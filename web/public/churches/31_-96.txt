@@ -1,14 +1,14 @@
 n12798949721|Convenient Church on the Hill|31.8236|-95.1697|nondenom||Rusk|TX
-n1436443516|Beall Chapel Baptist Church|31.9410|-95.2551|baptist||Jacksonville|TX
-n1436453651|First United Methodist Church|31.9397|-95.2359|methodist||Jacksonville|TX
-n1436496488|Our Lady of Sorrows Catholic Church|31.9504|-95.2549|catholic||Jacksonville|TX
-n1689920029|Rising Star Missionary Baptist Church|31.9755|-95.2740|baptist|908 North Ragsdale Street|Jacksonville|TX|75766
-n1691363085|Central Baptist Church|31.9686|-95.2355|baptist||Jacksonville|TX
-n1691363099|Fellowship Bible Church|31.9676|-95.2390|nondenom||Jacksonville|TX
-n356698483|Afton Grove Church|31.9774|-95.1966|||Jacksonville|TX
+n1436443516|Beall Chapel Baptist Church|31.9410|-95.2551|baptist|1861 S Jackson St|Jacksonville|TX|75766|(903) 586-8415|http://www.beallchapel.com/
+n1436453651|First United Methodist Church|31.9397|-95.2359|methodist|1031 SE Loop 456|Jacksonville|TX|75766|(903) 586-2494|http://jacksonvillemethodist.org/
+n1436496488|Our Lady of Sorrows Catholic Church|31.9504|-95.2549|catholic|1023 Corinth Rd|Jacksonville|TX|75766|(903) 586-4538|http://www.oloschurch.com/
+n1689920029|Rising Star Missionary Baptist Church|31.9755|-95.2740|baptist|908 North Ragsdale Street|Jacksonville|TX|75766|(903) 586-2071|http://www.risingstarbaptist.org
+n1691363085|Central Baptist Church|31.9686|-95.2355|baptist|1909 E Rusk St|Jacksonville|TX|75766|(903) 586-2215|http://www.cbcjax.net/
+n1691363099|Fellowship Bible Church|31.9676|-95.2390|nondenom|1817 E Rusk St|Jacksonville|TX|75766|(903) 586-6520|http://fellowshipjacksonville.com/
+n356698483|Afton Grove Church|31.9774|-95.1966|baptist|360 County Road 4208|Jacksonville|TX|75766|(903) 586-2819|http://aftongrovebaptistchurch.org/
 n356700046|Bethel Church|31.8127|-95.0911|||Rusk|TX
 n356700495|Blounts Church|31.8382|-95.0499|||Reklaw|TX
-n356702721|Corinth Church|31.9227|-95.1922|||Gallatin|TX
+n356702721|Corinth Church|31.9227|-95.1922||10660 FM 768 N|Gallatin|TX|75766
 n356708071|Highway Church|31.8257|-95.8044|||Palestine|TX
 n356708227|Holly Springs Church|31.8121|-95.2474|||Rusk|TX
 n356710548|Lowes Church|31.8463|-95.0930|||Rusk|TX
@@ -16,7 +16,7 @@ n356711893|Mount Cove Church|31.7688|-95.0047|||Rusk|TX
 n356712572|Myrtle Springs Church|31.7913|-95.0455|||Rusk|TX
 n356719027|Pleasant Holly Church|31.8110|-95.0419|||Rusk|TX
 n356719282|Providence Church|31.8841|-95.2469|||Jacksonville|TX
-n356720037|Rocky Springs Church|31.8545|-95.2399|||Rusk|TX
+n356720037|Rocky Springs Church|31.8545|-95.2399|baptist||Rusk|TX|75785|(903) 683-2859
 n356720623|Saint John Church|31.8121|-95.8238|||Palestine|TX
 n356723860|Shady Grove Church|31.8504|-95.0362|||Reklaw|TX
 n356726481|Union Church|31.8413|-95.8036|||Palestine|TX
@@ -27,25 +27,25 @@ n356728299|Adams Chapel|31.6746|-95.2252|||Rusk|TX
 n356728316|African Church|31.3135|-95.9041|||Centerville|TX
 n356728466|Anderson Chapel United Methodist Church|31.2257|-95.4855|methodist||Crockett|TX
 n356728481|Anderson Chapel|31.7681|-95.5549|||Palestine|TX
-n356728565|Antioch Church|31.0982|-95.5049|||Lovelady|TX
+n356728565|Antioch Church|31.0982|-95.5049|baptist|4416 Fm 230|Lovelady|TX|75851|(936) 636-7279|https://www.abclovelady.com/
 n356728568|Antioch Church|31.7568|-95.4644|||Palestine|TX
 n356728571|Antioch Church|31.8837|-95.3151|||Jacksonville|TX
 n356728635|Ash Church|31.2010|-95.6552|||Crockett|TX
 n356728681|Austin Church|31.1838|-95.6391|||Crockett|TX
-n356729024|Bethel Church|31.8657|-95.6966|||Palestine|TX
+n356729024|Bethel Church|31.8657|-95.6966||6333 Anderson County Rd 403|Palestine|TX|75803
 n356729080|Beulah Church|31.6907|-95.6075|||Palestine|TX
-n356729690|Bois D' Arc Church|31.9560|-95.7486|||Palestine|TX
+n356729690|Bois D' Arc Church|31.9560|-95.7486|baptist|310 County Rd 465|Palestine|TX|75803|(903) 549-2373
 n356730021|Brown Spring Church|31.8682|-95.5827|||Neches|TX
-n356730035|Broyles Chapel|31.7643|-95.7119|||Palestine|TX
+n356730035|Broyles Chapel|31.7643|-95.7119|baptist|130 An County Rd 425|Palestine|TX|75803|(903) 723-8330|https://broyles-chapel-baptist-church.hub.biz/
 n356730280|Cairo Church|31.1613|-95.8358|||Leona|TX
 n356730496|Campground Church|31.6374|-95.1886|||Alto|TX
-n356731053|Cedar Branch Church|31.4407|-95.6916|||Crockett|TX
+n356731053|Cedar Branch Church|31.4407|-95.6916|baptist|10563 Co Rd 2210|Crockett|TX|75844|(936) 687-2557
 n356731075|Cedar Creek Church|31.6549|-95.6480|||Elkhart|TX
 n356731892|Concord Church|31.9107|-95.6808|||Palestine|TX
 n356732026|Cooper Church|31.2430|-95.5808|||Crockett|TX
 n356732093|Corinth Church|31.4332|-95.5950|||Crockett|TX
 n356732767|Dalys Church|31.4593|-95.6113|||Grapeland|TX
-n356732912|Days Chapel|31.6593|-95.5150|||Elkhart|TX
+n356732912|Days Chapel|31.6593|-95.5150|||Elkhart|TX|75801|(903) 948-0448
 n356733173|Dixon Hopewell Church|31.3182|-95.5891|||Crockett|TX
 n356733391|Earles Chapel|31.9332|-95.3419|||Jacksonville|TX
 n356733556|Ebenezer Church|31.7068|-95.7108|||Palestine|TX
@@ -57,7 +57,7 @@ n356734197|Fielder Chapel|31.5046|-95.3919|||Grapeland|TX
 n356734200|Fields Chapel|31.7588|-95.4500|||Palestine|TX
 n356734366|Flint Hill Church|31.8510|-95.4683|||Neches|TX
 n356734627|Freewill Church|31.8802|-95.8652|||Palestine|TX
-n356734717|Friendship Church|31.9252|-95.8497|||Palestine|TX
+n356734717|Friendship Church|31.9252|-95.8497|baptist|7220 FM-860|Palestine|TX|75853|(903) 549-2542|http://fbckcmo.org
 n356734813|Galilee Church|31.5449|-95.6691|||Elkhart|TX
 n356734949|Georgia Camp Church|31.1674|-95.6102|||Crockett|TX
 n356735281|Gossett Chapel|31.9996|-95.2716|||Jacksonville|TX
@@ -88,26 +88,26 @@ n356741095|Mount Pleasant Church|31.9063|-95.5511|||Neches|TX
 n356741113|Mount Vernon Baptist Church|31.4087|-95.0872|baptist||Kennard|TX
 n356741168|Mount Zion Church|31.1891|-95.6991|||Crockett|TX
 n356741182|Mount Zion Church|31.9824|-95.6150|||Poynor|TX
-n356741306|Muse Church|31.6260|-95.3341|||Rusk|TX
+n356741306|Muse Church|31.6260|-95.3341|baptist|275 AN County Road 1219|Rusk|TX|75844|(903) 478-2657
 n356741572|New Bethel Church|31.8935|-95.9144||||TX
 n356741593|New Chapel|31.8599|-95.6297|||Palestine|TX
 n356741650|New Hope Church|31.8549|-95.8819|||Palestine|TX
-n356741651|New Hope Church|31.9853|-95.3080|||Jacksonville|TX
+n356741651|New Hope Church|31.9853|-95.3080||2120 Co Rd 3301|Jacksonville|TX|75766|(903) 586-6403
 n356741665|New Prospect Church|31.5216|-95.5536|||Grapeland|TX
 n356741675|New Salem Church|31.2463|-95.8094|||Centerville|TX
 n356741676|New Salem Church|31.7010|-95.6525|||Palestine|TX
 n356742180|Oak Grove Church|31.2491|-95.7805|||Centerville|TX
-n356742187|Oak Grove Church|31.5185|-95.5044|||Grapeland|TX
+n356742187|Oak Grove Church|31.5185|-95.5044|baptist|1442 FM2968|Grapeland|TX|75844|(936) 687-4386|http://www.oakgrovegrapeland.com/
 n356742190|Oak Grove Church|31.9107|-95.5952|||Neches|TX
 n356742288|Old Bethel Church|31.8932|-95.9322|||Fairfield|TX
-n356742333|Old Mount Zion Church|31.4385|-95.6011|||Crockett|TX
+n356742333|Old Mount Zion Church|31.4385|-95.6011|baptist|12202 Old 229|Crockett|TX|75844|(936) 687-4433
 n356742417|Olive Branch Church|31.9624|-95.5982|||Poynor|TX
 n356742516|Owens Chapel|31.6685|-95.9466|||Oakwood|TX
 n356742898|Pennington Chapel|31.4763|-95.5883|||Grapeland|TX
 n356742904|Pentecostal Church|31.3593|-95.1963|pentecostal||Kennard|TX
 n356742975|Philadelphia Church|31.4224|-95.3838|||Crockett|TX
 n356743023|Pickle Chapel|31.9585|-95.7766|||Palestine|TX
-n356743037|Pierces Chapel|31.8782|-95.3750|||Jacksonville|TX
+n356743037|Pierces Chapel|31.8782|-95.3750|pentecostal|7210 FM 747|Jacksonville|TX|75766|(903) 586-9076|http://www.pierceschapelaog.org
 n356743090|Pilgrim Church|31.5924|-95.5877|||Elkhart|TX
 n356743095|Pilgrim Hill Church|31.7363|-95.6452|||Palestine|TX
 n356743109|Pilgrim Rest Church|31.7260|-95.9316|||Fairfield|TX
@@ -130,43 +130,43 @@ n356744527|Rock Hill Church|31.5257|-95.6311|||Elkhart|TX
 n356744584|Rocky Mound Church|31.5855|-95.5647|||Elkhart|TX
 n356744586|Rocky Mount Church|31.3324|-95.4961|||Crockett|TX
 n356744917|Saint Anna Church|31.5268|-95.6880|||Elkhart|TX
-n356745008|Saint James Church|31.6493|-95.4450|||Elkhart|TX
+n356745008|Saint James Church|31.6493|-95.4450|baptist|2533 ACR 1204|Elkhart|TX|75839|(903) 478-3839|http://www.saint-james-missionary-baptist-church.org/
 n356745105|Saint Johns Church|31.8307|-95.4616|||Neches|TX
 n356745262|Saint Luke Church|31.8054|-95.5700|||Palestine|TX
 n356745363|Saint Mathew Church|31.3002|-95.5313|||Crockett|TX
-n356745673|Salem Church|31.4302|-95.5111|||Latexo|TX
+n356745673|Salem Church|31.4302|-95.5111|baptist||Latexo|TX
 n356745681|Salmon Church|31.6096|-95.5141|||Elkhart|TX
-n356745872|San Pedro Church|31.4757|-95.3794|||Grapeland|TX
+n356745872|San Pedro Church|31.4757|-95.3794|baptist|10733 Farm to Market 2022 N|Grapeland|TX|75844|(936) 687-4011|https://san-pedro-baptist-church-tx.hub.biz/
 n356745885|Sand Flat Church|31.5902|-95.4163|||Grapeland|TX
-n356745898|Sand Hill Church|31.6327|-95.9983|||Fairfield|TX
+n356745898|Sand Hill Church|31.6327|-95.9983||591 Co Rd 360|Fairfield|TX|75840
 n356745922|Sand Springs Church|31.6871|-95.4116|||Palestine|TX
 n356746003|Sardis Church|31.7066|-95.2524|||Rusk|TX
 n356746355|Shiloh Church|31.4396|-95.7500|||Oakwood|TX
 n356746356|Shiloh Church|31.5035|-95.4336|||Grapeland|TX
-n356746359|Shiloh Church|31.6365|-95.9662|||Oakwood|TX
+n356746359|Shiloh Church|31.6365|-95.9662|baptist|1410 EAST FM 489|Oakwood|TX|75855|(903) 389-4354|http://www.shilohbaptistchurch.net
 n356746361|Shiloh Church|31.8349|-95.5838|||Palestine|TX
 n356746646|South Hillside Church|31.2363|-95.4819|||Crockett|TX
 n356746700|Southside Church|31.7496|-95.6194|||Palestine|TX
-n356747181|Sunset Church|31.5066|-95.4469|||Grapeland|TX
+n356747181|Sunset Church|31.5066|-95.4469||FM 227 &|Grapeland|TX|75844|(936) 687-4422
 n356747253|Swanson Hill Church|31.7268|-95.5711|||Palestine|TX
 n356747286|Sweet Union Church|31.4888|-95.0304|||Wells|TX
-n356747318|Tabernacle Church|31.5343|-95.6827|||Elkhart|TX
+n356747318|Tabernacle Church|31.5343|-95.6827|baptist|9060 FM319|Elkhart|TX|75839|(903) 764-2284
 n356747337|Tabor Church|31.0702|-95.9233|||Madisonville|TX
-n356747506|Thornton Church|31.0459|-95.2877|||Trinity|TX
+n356747506|Thornton Church|31.0459|-95.2877||1711 Thornton Church Rd|Trinity|TX|75862
 n356747791|Twomile Church|31.1327|-95.9038|||Leona|TX
 n356747822|Union Chapel|31.3521|-95.6225|||Crockett|TX
 n356747823|Union Chapel|31.4757|-95.4363|||Grapeland|TX
 n356747847|Union Grove Church|31.1038|-95.6361|||Midway|TX
 n356747848|Union Grove Church|31.8691|-95.2883|||Jacksonville|TX
 n356747862|Union Prairie Church|31.2771|-95.6452|||Crockett|TX
-n356748041|Victory Church|31.3191|-95.8175|||Centerville|TX
+n356748041|Victory Church|31.3191|-95.8175|baptist|10584 State Highway 7 E|Centerville|TX|75833|(903) 536-4567
 n356748103|Vistula Church|31.1138|-95.6449|||Midway|TX
 n356748225|Walston Springs Church|31.7018|-95.5738|||Palestine|TX
 n356748284|Watkins Chapel|31.9860|-95.6033|||Poynor|TX
 n356748298|Waymon Chapel|31.7113|-95.9200|||Fairfield|TX
 n356748458|West Shady Grove Church|31.8243|-95.3644|||Jacksonville|TX
 n356748579|White Rock Church|31.0491|-95.3813|||Lovelady|TX
-n356748782|Wilson Chapel|31.1188|-95.8288|||Midway|TX
+n356748782|Wilson Chapel|31.1188|-95.8288|pentecostal|14848 FM-1119|Midway|TX|75850|(903) 344-3409
 n356749048|Zion Hill Church|31.0909|-95.3085|||Lovelady|TX
 n356749228|Brown Chapel|31.5955|-95.9977|||Oakwood|TX
 n356749429|Concord Missionary Church|31.5491|-95.8113|||Oakwood|TX
@@ -175,12 +175,12 @@ n356750192|Mount Pilgrim Church|31.4437|-95.7529|||Oakwood|TX
 n356750195|Mount Pisgah Church|31.5116|-95.8397|||Oakwood|TX
 n356750211|Mount Zion Church|31.5152|-95.9541|||Buffalo|TX
 n356750213|Mount Zion Church|31.7149|-95.0833|||Alto|TX
-n356750234|New Hope Church|31.6671|-95.0805|||Alto|TX
+n356750234|New Hope Church|31.6671|-95.0805||15976 US-69|Alto|TX|75925|(936) 858-4167|https://www.newhopechurch.tv
 n356750236|New Prospect Church|31.9521|-95.3197|||Jacksonville|TX
 n356750292|Old Palestine Church|31.6574|-95.0099|||Alto|TX
 n356750330|Pilgrims Rest Church|31.5205|-95.7777|||Oakwood|TX
 n356750339|Pleasant Grove Church|31.7243|-95.1138|||Rusk|TX
-n356750448|Rocky Mount Church|31.6099|-95.8972|||Oakwood|TX
+n356750448|Rocky Mount Church|31.6099|-95.8972|baptist|621 County Road 300|Oakwood|TX|75855|(903) 545-1591|http://rockymountbc.org
 n356751288|Smith Grove Church of Christ|31.1393|-95.3861|churchofchrist||Lovelady|TX
 n356751290|Union Chapel Baptist Church|31.3596|-95.6380|baptist||Crockett|TX
 n356751294|Pleasant Grove Methodist Church|31.3499|-95.6330|methodist||Crockett|TX
@@ -198,18 +198,18 @@ n356751909|Cross Roads Church|31.1880|-95.1905|||Groveton|TX
 n356751951|Durden Church|31.2316|-95.2313|||Kennard|TX
 n356751956|East Prairie Church|31.1969|-95.1627|||Groveton|TX
 n356751967|Enon Church|31.3653|-95.0799|||Kennard|TX
-n356751982|Flat Prairie Baptist Church|31.1549|-95.2627|baptist||Groveton|TX
+n356751982|Flat Prairie Baptist Church|31.1549|-95.2627|baptist|8259 Groveton Flat Prairie Rd|Groveton|TX|75845
 n356752033|Hawthorne Church|31.0455|-95.0105|||Groveton|TX
 n356752079|Jenkins Chapel|31.5146|-95.3447|||Grapeland|TX
 n356752123|Lake Creek Church|31.2496|-95.2683|||Crockett|TX
-n356752188|Liberty Hill Church|31.5596|-95.2930|||Grapeland|TX
+n356752188|Liberty Hill Church|31.5596|-95.2930|methodist|594 CR 1597|Grapeland|TX|75844|(936) 687-3624
 n356752290|Mount Olive Church|31.0327|-95.0855|||Groveton|TX
 n356752298|Mount Pleasant C.M.E. Methodist Church|31.1813|-95.2936|methodist||Crockett|TX
 n356752301|Mount Senore Baptist Church|31.2235|-95.2510|baptist||Crockett|TX
-n356752321|New Hope Church|31.1085|-95.0958|||Groveton|TX
+n356752321|New Hope Church|31.1085|-95.0958||790 FM3317|Groveton|TX|75845|(936) 642-6991
 n356752328|New Light Church|31.0821|-95.1991|||Groveton|TX
 n356752333|North Creek Church|31.1785|-95.0105|||Diboll|TX
-n356752337|Oaklawn Church|31.1207|-95.1019|||Groveton|TX
+n356752337|Oaklawn Church|31.1207|-95.1019|baptist|4833 TX-94|Groveton|TX|75845|(936) 642-1314|http://oaklawnbaptistchurch.net
 n356752340|Old Ivy Baptist Church|31.3141|-95.1074|baptist||Kennard|TX
 n356752366|Pentecostal Church|31.2716|-95.0855|pentecostal||Kennard|TX
 n356752372|Pine Grove Baptist Church|31.1541|-95.2847|baptist||Lovelady|TX
@@ -221,10 +221,10 @@ n356752547|Scrub Creek Church|31.1849|-95.0669|||Groveton|TX
 n356752619|Tadmor Church|31.4288|-95.1822|||Kennard|TX
 n356752623|Thankful Missionary Baptist Church|31.1832|-95.3541|baptist||Lovelady|TX
 n356752679|White Rock United Methodist Church|31.1649|-95.3277|methodist||Lovelady|TX
-n356752738|New Energy Church|31.4305|-95.3252|||Crockett|TX
+n356752738|New Energy Church|31.4305|-95.3252||9722 TX-21|Crockett|TX|75835|(936) 544-5384
 n356752784|Shady Grove Baptist Church|31.2343|-95.3230|baptist||Crockett|TX
 n356752808|Bethel Church|31.2930|-95.3433|||Crockett|TX
-n356752820|Ratcliff Baptist Church|31.3916|-95.1394|baptist||Kennard|TX
+n356752820|Ratcliff Baptist Church|31.3916|-95.1394|baptist|18436 State Highway 7 E|Kennard|TX|75847|(936) 655-4045|https://ratcliff-baptist-church-tx.hub.biz
 n356752825|Center Hill Methodist Church|31.3796|-95.2466|methodist||Kennard|TX
 n356752833|Bethel Methodist Church|31.4330|-95.2497|methodist||Kennard|TX
 n356752843|Copperas Springs Missionary Baptist Church|31.4768|-95.2172|baptist||Kennard|TX
@@ -233,8 +233,8 @@ n356752878|Augusta Union Church|31.5310|-95.3324|||Grapeland|TX
 n356787199|Judson Church|31.9749|-95.9733|||Athens|TX
 n356787202|Lone Pine Church|31.9846|-95.9166|||Athens|TX
 n356787205|Bethel Church|31.8929|-95.9169|||Fairfield|TX
-n356787208|Brushy Creek Church|31.9563|-95.6219|||Poynor|TX
-n356787211|Pert Church|31.9216|-95.5480|||Neches|TX
+n356787208|Brushy Creek Church|31.9563|-95.6219|methodist|11262 E FM 837|Poynor|TX|75803|(903) 549-3148|http://www.umc.org
+n356787211|Pert Church|31.9216|-95.5480|methodist|1733 AN County Road 436|Neches|TX|75763|(903) 574-4850
 n356787225|Brisby Chapel|31.9102|-95.4175|||Neches|TX
 n356787249|Jasper Church|31.8141|-95.6611|||Palestine|TX
 n356787268|Oak Grove Church|31.8716|-95.6180|||Palestine|TX
@@ -242,7 +242,7 @@ n356787280|Zion Hill Church|31.8260|-95.6208|||Palestine|TX
 n356787284|New Canaan Church|31.8163|-95.5988|||Palestine|TX
 n356787294|McDonald Church|31.8277|-95.5469|||Neches|TX
 n356787306|Mount Olive Church|31.7674|-95.5313|||Palestine|TX
-n356787369|Antioch Church|31.7407|-95.5075|||Palestine|TX
+n356787369|Antioch Church|31.7407|-95.5075|baptist|139 ACR 389|Palestine|TX|75801|(903) 723-4256
 n356787373|Great Pine Hill Church|31.7049|-95.5127|||Palestine|TX
 n356787377|Pine Hill Church|31.7043|-95.5205|||Palestine|TX
 n356787394|Union Hope Church|31.6713|-95.4813|||Elkhart|TX
@@ -252,64 +252,311 @@ n356788163|Pigsah Church|31.9577|-95.6205|||Poynor|TX
 n356788193|Bewen Church|31.8188|-95.5997|||Palestine|TX
 n356788415|Hardshell Church|31.9788|-95.5241|||Frankston|TX
 n356788434|Asberry Church|31.7455|-95.4913|||Palestine|TX
-n356817956|Mount Vernon African Methodist Episcopal Church|31.7682|-95.6230|methodist||Palestine|TX
-n356817958|Bassett Road Baptist Church|31.7452|-95.6777|baptist||Palestine|TX
-n356817964|First Hispanic Baptist Church|31.7663|-95.6363|baptist||Palestine|TX
-n356817970|Morning Star Baptist Church|31.7610|-95.6472|baptist||Palestine|TX
-n356817972|Mount Calvary Baptist Church|31.7593|-95.6441|baptist||Palestine|TX
-n356817975|North Jackson Baptist Church|31.7710|-95.6391|baptist||Palestine|TX
-n356817977|Norwood Heights Baptist Church|31.7954|-95.6163|baptist||Palestine|TX
-n356817980|Pilgrim Rest Baptist Church|31.7504|-95.6366|baptist||Palestine|TX
+n356817956|Mount Vernon African Methodist Episcopal Church|31.7682|-95.6230|methodist|913 Calhoun St|Palestine|TX|75801|(903) 723-6164|http://mtvernoname.weebly.com
+n356817958|Bassett Road Baptist Church|31.7452|-95.6777|baptist|907 Bassett Rd|Palestine|TX|75803|(903) 723-3618|https://www.wbcpalestine.org
+n356817964|First Hispanic Baptist Church|31.7663|-95.6363|baptist|510 W Kolstad St|Palestine|TX|75801|(903) 723-3853|http://firsthispanicbaptistchurch1.placeweb.site
+n356817970|Morning Star Baptist Church|31.7610|-95.6472|baptist|1500 W Palestine Ave|Palestine|TX|75801|(617) 298-0278
+n356817972|Mount Calvary Baptist Church|31.7593|-95.6441|baptist||Palestine|TX|75801|(903) 723-7269
+n356817975|North Jackson Baptist Church|31.7710|-95.6391|baptist|1213 N Jackson St|Palestine|TX|75803|(903) 393-5240|http://www.directionus.com/tx/palestine/north-jackson-baptist-church.html
+n356817977|Norwood Heights Baptist Church|31.7954|-95.6163|baptist||Palestine|TX||(903) 729-4938|http://www.norwoodheights.com/
+n356817980|Pilgrim Rest Baptist Church|31.7504|-95.6366|baptist|1007 S Fulton St|Palestine|TX|75801|(903) 729-5927|http://www.pilgrimrestdallas.org
 n356817982|Sand Flat Baptist Church|31.7682|-95.6202|baptist||Palestine|TX
-n356817988|Sheridan Terrace Baptist Church|31.7471|-95.6513|baptist||Palestine|TX
-n356817990|South Union Missionary Baptist Church|31.7535|-95.6361|baptist||Palestine|TX
+n356817988|Sheridan Terrace Baptist Church|31.7471|-95.6513|baptist|117 Romallen Dr|Palestine|TX|75801|(903) 216-8285|https://www.6725sheridan.com
+n356817990|South Union Missionary Baptist Church|31.7535|-95.6361|baptist|807 S Dorrance St|Palestine|TX|75801|(903) 723-7294|http://www.sumbc.org
 n356817992|West Union Baptist Church|31.7629|-95.6438|baptist||Palestine|TX
-n356817995|Church of Christ|31.7416|-95.6352|churchofchrist||Palestine|TX
+n356817995|Church of Christ|31.7416|-95.6352|churchofchrist|1612 S Jackson St|Palestine|TX|75801|(903) 729-4311|http://www.church-of-christ.org
 n356817997|Church of Christ|31.7491|-95.6205|churchofchrist||Palestine|TX
 n356818000|Church of God of Prophecy|31.7704|-95.6413|pentecostal||Palestine|TX
 n356818002|Grace Temple Church of God in Christ|31.7683|-95.6167|pentecostal||Palestine|TX
 n356818009|Smith Chapel Church of God in Christ|31.7577|-95.6405|pentecostal||Palestine|TX
-n356818013|Saint Philips Episcopal Church|31.7632|-95.6312|episcopal||Palestine|TX
-n356818015|Bethlehem Lutheran Church|31.7404|-95.6068|lutheran||Palestine|TX
+n356818013|Saint Philips Episcopal Church|31.7632|-95.6312|episcopal|106 E Crawford St|Palestine|TX|75801|(903) 729-4214|http://www.stphilipspalestine.com/
+n356818015|Bethlehem Lutheran Church|31.7404|-95.6068|lutheran|1515 TX-256 Loop|Palestine|TX|75801|(903) 729-6362|http://www.belctx.org
 n356818017|Grace United Methodist Church|31.7667|-95.6344|methodist||Palestine|TX
 n356818019|Saint Pauls Methodist Church|31.7585|-95.6441|methodist||Palestine|TX
-n356818021|Westwood United Methodist Church|31.7354|-95.6691|methodist||Palestine|TX
+n356818021|Westwood United Methodist Church|31.7354|-95.6691|methodist|110 Ridgewood Dr|Palestine|TX|75803|(903) 729-4713|http://www.umc.org
 n356818024|Lighthouse Pentecostal Church|31.7491|-95.6347|pentecostal||Palestine|TX
-n356818026|New Life Seventh Day Adventist Church|31.7527|-95.6500|adventist||Palestine|TX
-n356818328|Calvary Baptist Church|31.9493|-95.2724|baptist||Jacksonville|TX
+n356818026|New Life Seventh Day Adventist Church|31.7527|-95.6500|adventist|308 N Variah St|Palestine|TX|75803|(903) 729-1112|http://www.adventist.org
+n356818328|Calvary Baptist Church|31.9493|-95.2724|baptist|122 Tena St|Jacksonville|TX|75766|(903) 586-1081
 n356818331|Carter Chapel Baptist Church|31.9693|-95.2749|baptist||Jacksonville|TX
-n356818334|First Baptist Church|31.9642|-95.2486|baptist||Jacksonville|TX
+n356818334|First Baptist Church|31.9642|-95.2486|baptist|210 Philip St|Jacksonville|TX|75766|(903) 586-4844|http://www.firstjax.org/
 n356818336|First Baptist Church|31.7932|-95.1527|baptist||Rusk|TX
 n356818343|First Hispanic Baptist Church|31.9446|-95.2708|baptist||Jacksonville|TX
-n356818351|Greater New Zion Baptist Church|31.9768|-95.2777|baptist||Jacksonville|TX
-n356818366|Saint Paul Baptist Church|31.9696|-95.2749|baptist||Jacksonville|TX
-n356818374|Tyler Street Baptist Church|31.9555|-95.2584|baptist||Jacksonville|TX
-n356818382|Zion Hill Baptist Church|31.9788|-95.2711|baptist||Jacksonville|TX
+n356818351|Greater New Zion Baptist Church|31.9768|-95.2777|baptist|922 Crockett St|Jacksonville|TX|75766|(903) 586-8211|http://www.gnzbc.net/
+n356818366|Saint Paul Baptist Church|31.9696|-95.2749|baptist|558 N Main St|Jacksonville|TX|75766|(903) 586-6006|http://stpaulbutler.org
+n356818374|Tyler Street Baptist Church|31.9555|-95.2584|baptist|910 Tyler St|Jacksonville|TX|75766|(903) 586-2151
+n356818382|Zion Hill Baptist Church|31.9788|-95.2711|baptist|1301 Skyline Blvd|Jacksonville|TX|75766|(903) 586-0572|https://zion-hill-baptist-church-tx-4.hub.biz/
 n356818389|Corinth Road Church of Christ|31.9487|-95.2515|churchofchrist||Jacksonville|TX
-n356818394|Whites Temple Church of God in Christ|31.9724|-95.2749|pentecostal||Jacksonville|TX
-n356818397|First Church of the Nazarene|31.9527|-95.2593|nazarene||Jacksonville|TX
-n356818402|Trinity Episcopal Church|31.9552|-95.2655|episcopal|1000 South Jackson Street|Jacksonville|TX|75766
-n356818405|First Congreational Methodist Church|31.7946|-95.1526|methodist||Rusk|TX
-n356818413|Saint Johns United Methodist Church|31.9482|-95.2579|methodist||Jacksonville|TX|||||w
+n356818394|Whites Temple Church of God in Christ|31.9724|-95.2749|pentecostal|603 N Ragsdale St|Jacksonville|TX|75766|(903) 586-8674
+n356818397|First Church of the Nazarene|31.9527|-95.2593|nazarene|1708 Beaumont St|Jacksonville|TX|75766|(903) 586-8027
+n356818402|Trinity Episcopal Church|31.9552|-95.2655|episcopal|1000 South Jackson Street|Jacksonville|TX|75766|(903) 586-4336|http://www.TrinityEpiscopalJacksonville.org/
+n356818405|First Congreational Methodist Church|31.7946|-95.1526|methodist|255 Henderson Ave|Rusk|TX|75785|(903) 683-4675|https://www.youtube.com/@RuskFUMC/videos
+n356818413|Saint Johns United Methodist Church|31.9482|-95.2579|methodist|2020 Beaumont St|Jacksonville|TX|75766|(903) 586-4689|http://jacksonvillemethodist.org||w
 n356818416|First Pentecostal Church of God|31.9566|-95.2655|pentecostal||Jacksonville|TX
-n356818420|First Presbyterian Church|31.9610|-95.2727|presbyterian||Jacksonville|TX
+n356818420|First Presbyterian Church|31.9610|-95.2727|presbyterian|411 S Bolton|Jacksonville|TX|75766|(903) 586-4975
 n356818425|First Presbyterian Church of Rusk|31.7932|-95.1505|presbyterian||Rusk|TX
-n356852277|Sacred Heart Catholic Church|31.7629|-95.6348|catholic||Palestine|TX
-n356852329|First Presbyterian Church|31.7627|-95.6293|presbyterian||Palestine|TX
-n6192466611|First Christian Church|31.7638|-95.6305|disciples||Palestine|TX
-w1108407876|Harmony Baptist Church|31.7570|-95.7942|baptist|8848 FM 645|Palestine|TX||||Su 11:00
-w1467488045|New Beginnings Worship Center|31.9561|-95.9749|pentecostal|21530 North US Highway 287|Cayuga|TX|75832
+n356852277|Sacred Heart Catholic Church|31.7629|-95.6348|catholic|503 N Queen St|Palestine|TX|75801|(903) 729-2463|http://www.shpalestine.org/
+n356852329|First Presbyterian Church|31.7627|-95.6293|presbyterian|410 Avenue A|Palestine|TX|75801|(903) 729-5730|https://www.fpcpalestine.org
+n6192466611|First Christian Church|31.7638|-95.6305|disciples|113 E Crawford St|Palestine|TX|75801|(903) 729-5440|http://fccpalestine.org/
+o101241819463269|Antioch Church of Christ|31.0678|-95.7124|churchofchrist|15821 TX-21|Midway|TX|75852|(936) 348-6364|http://www.church-of-christ.org
+o101590375837317|First Baptist Church Rusk|31.7930|-95.1453|baptist|372 E 4th St|Rusk|TX|75785|(903) 683-5494|http://www.ruskfbc.com/
+o101802252569871|Earle's Chapel Methodist Church|31.9402|-95.3440|methodist|436 County Road 3221|Jacksonville|TX|75766|(903) 539-6960|http://earleschapel.org/Earles%20Chapel%20Contact%20Info.htm
+o101971775580522|Church Las Buenas Nuevas|31.9581|-95.2809||710 Sunset Ave|Jacksonville|TX|75766|(903) 714-4001
+o102222125304519|Rusk Church of Christ|31.7919|-95.1503|churchofchrist|397 S Main St|Rusk|TX|75785|(903) 683-4003|http://www.ruskcoc.org/
+o102696694658396|Grants Chapel AME Church|31.7579|-95.6389|methodist|708 W South St|Palestine|TX|75801|(903) 729-6845|http://www.cdmadhatter640.wix.com/grantchapelamepaltx
+o104167671563359|Christ Chapel Baptist Church|31.0203|-95.7578|baptist|11574 TX-21|Midway|TX|75852|(936) 300-2230|http://christchapelmidway.org/
+o10516433280735|Montalba Baptist Church|31.8775|-95.7327|baptist|SH-19 &|Montalba|TX|75803|(903) 549-2319|https://montalbabaptist.church
+o105816169144560|New Behold Church|31.8416|-95.5867||5180 State Highway 155|Palestine|TX|75803|(903) 948-0883
+o107073708601146|Westwood Baptist Church|31.7333|-95.6744|baptist|1809 Bassett Rd|Palestine|TX|75803|(903) 723-8297|http://www.wbcpalestine.org/
+o107816298258661|The River a Church for Whosoever|31.6442|-95.0697||595 S Marcus St|Alto|TX|75925|(936) 858-4862|http://theriveralto.com/
+o109892922722856|Our Lady of Guadalupe Church|31.9798|-95.0909|catholic|304 FM 235|New Summerfield|TX|75766|(903) 726-7272
+o111534082746662|Calvary Missionary Baptist Church|31.9882|-95.2410|baptist|2617 N State Highway 135|Jacksonville|TX|75766|(903) 372-8250
+o111552503867664|Trinity Valley Community Church|31.7635|-95.6318|nondenom|511 Sycamore St|Palestine|TX|75801|(903) 731-4663|http://tvcchurch.blogspot.com
+o113212196255198|Iglesia Cristiana Dios Con Nosotros Emmanuel|31.9320|-95.2610||425 TX-456-LOOP|Jacksonville|TX|75766|(903) 245-7093||||es
+o113604713399921|Percilla Community Church|31.5487|-95.3944|nondenom|16005 FM-2022|Grapeland|TX|75844|(936) 687-9798|http://www.percillacc.org/
+o11412751669061|St Francis of the Tejas Catholic Church|31.3232|-95.4580|catholic|609 N 4th St|Crockett|TX|75835|(936) 544-5338|http://www.stfranciscrockett.com
+o11790942694598|Glendale Baptist Church|31.0134|-95.2969|baptist|230 Paaske Rd|Trinity|TX|75862|(936) 594-2250
+o118010302762841|Seminary Heights Church of Christ|31.9802|-95.2636|churchofchrist|1208 Arnold St|Jacksonville|TX|75766|(903) 586-5033|http://seminaryheights.org/
+o119078835993380|Solid Rock Baptist Church|31.8408|-95.1781|baptist|29720 US Highway 69 N|Rusk|TX|75785|(817) 219-0484|http://www.sldrk.com/
+o119195679636225|Calvary Baptist Church|31.3159|-95.4530|baptist|210 S 8th St|Crockett|TX|75835|(936) 544-7569|https://cbccrockett.com/
+o12009284585634|Grace & Truth Worship Center|31.7672|-95.6402|pentecostal|924 N Esplanade St|Palestine|TX|75801|(903) 480-1713
+o121126541200929|Christ the Redeemer|31.7938|-95.1526||247 S Barron St|Rusk|TX|75785|(903) 683-1404
+o121287530655984|Life Recovery Church|31.9553|-95.2228||1153 E Loop 456|Jacksonville|TX|75766|(903) 521-4825|https://liferecoverychurch.info/
+o122991920003493|Iglesia Adventista de Montalba|31.8570|-95.7560|adventist|1081 An|Montalba|TX|75853|(903) 549-2159|http://montalba22.adventistchurchconnect.org/|||es
+o123275518396231|Calvary Tabernacle|31.6518|-95.0682|pentecostal|372 E San Antonio St|Alto|TX|75925|(936) 858-4360|http://calvarytabindy.com
+o124958899709520|Christ the Saviour Antiochian Orthodox Church|31.9637|-95.2726|orthodox|207 E Commerce St|Jacksonville|TX|75766|(903) 586-1640|http://CTSORTHODOX.COM/
+o125282632632964|First Baptist Church|31.6219|-95.5849|baptist|424 W Parker St|Elkhart|TX|75839|(903) 764-5110|https://www.facebook.com/profile.php
+o126468984085955|North Loop Missionary Baptist Church|31.3351|-95.4486|baptist|415 TX-304 Loop|Crockett|TX|75835|(936) 522-7157
+o127243944596631|Greater Saint Paul Baptist Church|31.3162|-95.4595|baptist|307 S 2nd St|Crockett|TX|75835|(936) 544-7345
+o12740225986499|Bountiful Blessings Groveton Campus|31.0327|-95.0857||1780 Kesinger Rd|Groveton|TX|75845|(936) 671-0996
+o130868320321840|Back To the Bible Church|31.5862|-95.8496|nondenom|214 N Main St|Oakwood|TX|75855|(903) 545-2692
+o130868668350805|Emmanuel Baptist Church|31.9849|-95.2756|baptist|1322 N Bolton St|Jacksonville|TX|75766|(903) 586-4919|http://www.emmanuelbc.net/
+o131141841968666|New Haven Missionary Baptist|31.6219|-95.5324|baptist|1220 TX-294|Elkhart|TX|75839|(903) 764-1046
+o131953560384695|Full Gospel Bilingual Worship Center|31.9900|-95.2746|pentecostal||Jacksonville|TX|||http://www.bizapedia.com/tx/FULL-GOSPEL-BILINGUAL-WORSHIP-CENTER.html
+o132245148567570|New Fellowship Christian Church|31.7519|-95.6432||1500 W Reagan St|Palestine|TX|75801|(903) 729-4364|https://www.zeffy.com/donation-form/tithesgeneral-offering
+o133129979845614|Kingdom Christian Center|31.9607|-95.2728||411 S Bolton St|Jacksonville|TX|75766|(512) 751-0854|http://www.kccministriestx.org/
+o135497011318065|Primera Iglesia de Crockett|31.3157|-95.4555||401 S 7th St|Crockett|TX|75835|||||es
+o137129391232272|Simpson Chapel Baptist Church|31.4266|-95.1727|baptist|23488 FM-227 E|Kennard|TX|75847|(936) 655-2742|https://simpson-chapel-baptist-church.hub.biz/
+o137372987883706|Denson Springs Missionary Baptist|31.6297|-95.3767|baptist|11269 TX-294|Grapeland|TX|75844|(903) 478-2154
+o139930914483240|Salem Baptist Church|31.7592|-95.1384|baptist|1500 FM 241|Rusk|TX|75785
+o141503037945457|Woodland Heights Baptist Church|31.9546|-95.2181|baptist|273 E State Highway 204|Jacksonville|TX|75766|(903) 586-6019|http://www.whbcjacksonvilletx.org
+o143052701952664|Community Full Gospel Church|31.3471|-95.2377|pentecostal|11724 TX-7 E|Kennard|TX|75847|(936) 655-2422|http://www.kennardcfg.com/
+o144093643362448|First Pentecostal Co|31.9807|-95.2605|pentecostal|1509 Jeff Davis St|Jacksonville|TX|75766|(903) 586-1689|https://first-pentecostal-co-g-i-c.hub.biz/
+o144430827314800|Triple S Cowboy Church|31.7899|-95.6874||755 N US Highway 287|Palestine|TX|75803|(903) 723-2032|http://www.triplescc.com/
+o147654496125765|Evans Chapel Cogic|31.2620|-95.9780|pentecostal|204 E Carrington|Centerville|TX|75833|(903) 536-3750
+o147914158180092|Eastside Baptist Church|31.8138|-95.1269|baptist|400 Academy St|Rusk|TX|75785|(903) 683-2566|http://eastsidebaptistrusk.com/
+o150631279088176|First United Pentecostal Church Crockett Texas|31.4050|-95.4745|pentecostal|5093 US Highway 287 N|Grapeland|TX|75844|(936) 544-2742
+o15228431907436|First Congregational Methodist|31.8169|-95.1632|ucc|27854 US Highway 69 N|Rusk|TX|75785|(903) 683-5489
+o153036620309766|St John Baptist Church|31.4791|-95.4849|baptist|502 Old Crockett Rd|Grapeland|TX|75844|(936) 687-2711|http://stjohnbaptistchurch.org
+o153595465934260|Ambassadors For Christ|31.9726|-95.2663||1015 Border St|Jacksonville|TX|75766|(903) 284-6165
+o155776609845687|Truly Gods Country Cowboy Church|31.3231|-95.3790||3199 TX-7|Crockett|TX|75835
+o156188871512365|Iglesia Cristiana Monte Sinai|31.7859|-95.1244||Post Rd|Rusk|TX|75785|(214) 394-6473||||es
+o157706629312903|Lovelady Assembly Of God|31.1085|-95.4355|pentecostal||Lovelady|TX||(936) 676-4975|https://loveladyag.org/
+o157981260297058|Iglesia bautista virtual de Jesucristo|31.0567|-95.1266|baptist||Groveton|TX||(936) 222-0241|http://radiocristianaebenezer.org/|||es
+o15832978211264|Jacksonville Church of Christ|31.9708|-95.2289|churchofchrist|2114 E Rusk St|Jacksonville|TX|75766|(903) 589-4942
+o158350364206649|Mount Haven Christian Methodist Episcopal Church|31.9598|-95.3329|methodist|15807 FM 747 N|Jacksonville|TX|75766|(903) 586-9583
+o159075729976770|New Community United Methodist Church|31.9758|-95.2718|methodist|920 Martin Luther King Jr Blvd|Jacksonville|TX|75766|(903) 586-0928|http://www.jcumc.com/
+o159091748766470|Grace United Methodist Church|31.7958|-95.6300|methodist|2130 Country Club Rd|Palestine|TX|75803|(903) 723-6143|http://www.palestinegrace.com/
+o1593486378822|Memorial Baptist Church|31.5853|-95.8506|baptist|215 Love St|Oakwood|TX|75855|(903) 545-2627|https://oakwoodmemorialbaptist.churchtrac.com/
+o162219509760502|Memorial Missionary Baptist|31.7823|-95.1606|baptist|927 Crockett St|Rusk|TX|75785|(903) 683-9838|https://memorial-missionary-baptist-church-tx.hub.biz/
+o162636595087465|Pennel Chapel CME Church|31.8773|-95.3384||7025 County Rd 1804|Jacksonville|TX|75766
+o167447610350918|Josserand Baptist Church|31.0365|-95.0889|baptist|449 Josserand Rd|Groveton|TX|75845|(936) 642-1403|https://www.yellowpages.com/groveton-tx/mip/josserand-baptist-church-462042494
+o168019270285515|Tabernacle Of Praise|31.9225|-95.1927|pentecostal|10660 FM 768 N|Jacksonville|TX|75766|(903) 721-9703
+o168904722819116|North Creek Baptist Church|31.3749|-95.8260|baptist|8153 FM3178|Centerville|TX|75833|(903) 536-7051|http://northcreekbaptist.com/
+o1704801943035|Long Lake Baptist Church|31.6559|-95.7574|baptist|10517 TX-294|Palestine|TX|75801|(903) 538-2373
+o173895061988729|First Baptist Church|31.3172|-95.4526|baptist|801 E Goliad Ave|Crockett|TX|75835|(936) 544-3420|http://www.firstcrockett.org/
+o173934391183781|Old Palestine Baptist Church Est. 1844 SB|31.6556|-95.0295|baptist|290 County Road 2610|Alto|TX|75925|(936) 858-2257|https://goo.gl/RZzQyb
+o173993158976974|The Cowboy Church of Houston County|31.5111|-95.4748||12328 US Highway 287 N|Grapeland|TX|75844||http://www.tcchctx.org/
+o179056036444898|Hwy 69 North Church of Christ|31.6466|-95.0713|churchofchrist|Hwy 69 North|Alto|TX|75925|(936) 858-3839
+o180419865588506|Tabernáculo Palabra Viva|31.9606|-95.2734||416 S Bonner St|Jacksonville|TX|75766|(903) 749-4757
+o183018474766453|Bolton Street Christian Church|31.9722|-95.2763||702 N Bolton St|Jacksonville|TX|75766|(903) 586-7073|http://www.disciples.org/congregation/listing/north-bolton-street-christian-church/claim
+o184899364009227|Church On the Rock|31.7989|-95.1420||800 E 9th Ave|Rusk|TX|75785|(903) 683-8680|https://www.youtube.com/channel/UC4ge3c5Tb0GSM7EBUKiHlKw
+o18541166527529|The River Jacksonville, A Church For Whosoever|31.9494|-95.2752||321 W Tena St|Jacksonville|TX|75766|(903) 721-6480|http://www.theriveralto.com/
+o186649785799301|Peoples Church|31.9719|-95.2201||14089 US-79|Jacksonville|TX|75766|(903) 589-2900|http://www.peopleschurchtx.org/
+o186788358233211|Family of Faith Church|31.6532|-95.5809||647 US-287|Elkhart|TX|75839|(903) 764-2554|https://www.familyoffaithetx.com/
+o18740551282657|Ebenezer Baptist Church|31.2504|-95.9724|baptist|1501 S Cass St|Centerville|TX|75833|(903) 536-5000
+o187443666774027|Eastgate Family Church|31.3150|-95.4405||1245 E Goliad Ave|Crockett|TX|75835|(281) 731-2636|http://www.eastgatefamily.com/
+o188131461772581|Branded by Christ Cowboy Church, Rusk - Texas|31.8776|-95.0941||5592 TX-110|Rusk|TX|75785|(903) 969-0426|http://www.brandedbychristcowboychurch.org/
+o188564661708640|New Life Community Church|31.7879|-95.6198|nondenom|2320 N State Highway 155|Palestine|TX|75803|(903) 723-6522|https://www.youtube.com/@newlifecommunitychurch6346
+o188866265910354|Dogwood Hills Baptist Church|31.7920|-95.6002|baptist|3400 US-79|Palestine|TX|75801|(903) 723-1642|http://DogwoodHills.org/
+o190017904987264|Calvary Temple Assembly of God|31.0638|-95.1417|pentecostal|1239 W 1st St|Groveton|TX|75845|(936) 642-1693|https://calvary-temple-assembly-of-god-tx-5.hub.biz/
+o192238154694485|Mt Olive Baptist Church|31.7888|-95.1394|baptist|215 Collins St|Rusk|TX|75785|(903) 683-2100|https://www.news-journal.com/news/2015/feb/28/religion-events
+o192348309717723|Templo Siloé Centro nueva vida|31.9710|-95.2820||926 Washington Ave|Jacksonville|TX|75766|(903) 586-0670|https://www.ag.org|||es
+o193922175317092|Rosehill Baptist Church|31.0493|-95.1409|baptist|129 Rosehill Church Rd|Groveton|TX|75845|(936) 642-1880
+o194084590953790|Mt. Olive Church - Tennessee Colony, Tx|31.7594|-95.6622||3090 AN County Road 2701|Tennessee Colony|TX|75861|(903) 928-2191|http://mountolivebaptist.org
+o194693876161778|Crockett United Pentecostal Church|31.3148|-95.4311|pentecostal|2202 E Goliad Ave|Crockett|TX|75835|(936) 544-2742|https://crockettupc.com/
+o194746116014363|Palestine Full Gospel Church|31.7382|-95.6261|pentecostal|1907 S Sycamore St|Palestine|TX|75801|(903) 723-0231|http://www.pfgc-us.org
+o195640866006683|Sweet Union Baptist Church|31.9667|-95.2743|baptist|302 N Main St|Jacksonville|TX|75766|(903) 586-4578|https://teams.live.com/dl/launcher/launcher.html
+o195879290734831|New Prospect Baptist Church|31.9656|-95.2571|baptist|8465 FM-747|Jacksonville|TX|75766|(903) 586-3060
+o196096576810418|Palestine Church|31.7633|-95.6320|methodist|109 W Crawford St|Palestine|TX|75801|(903) 221-5969|http://www.palestinechurch.com/
+o196844045745377|House of Deliverance Ministry|31.9559|-95.2769|pentecostal|1405 N Bolton St|Jacksonville|TX|75766|(903) 521-7122|http://houseofdeliveranceministry.com/
+o197239117634639|Bowens Temple Church Jacksonville Tx.|31.9670|-95.2754||308 N Bolton St|Jacksonville|TX|75766|(936) 676-1478
+o197561491507651|Flo Community Baptist Church|31.4206|-95.9133|baptist|17159 FM-831|Buffalo|TX|75831|(903) 322-1366|https://www.flobaptistchurch.com/
+o197609607884654|Iglesia De Dios Pentecostal M.i.|31.9507|-95.2563|pentecostal|1001 Corinth Rd|Jacksonville|TX|75766|(903) 245-6021||||es
+o198101361359103|Jerusalem Baptist Church|31.9744|-95.2674|baptist|904 Looney St|Jacksonville|TX|75766|(903) 541-0821|http://jerusalembaptistchurch.org
+o198340978938118|First Baptist Church|31.1252|-95.4448|baptist|229 S Read St|Lovelady|TX|75851|(936) 636-7869|http://www.fbclovelady.org
+o198872000348801|Flat Prairie Congregational Methodist Church|31.1120|-95.2314|ucc|Groveton Flat Prairie Rd|Groveton|TX|75845
+o199379010957728|Sacred Heart Catholic Church|31.7856|-95.1505|catholic|760 S Main St|Rusk|TX|75785|(903) 683-1862|http://sacredheartcatholicchurch165.placeweb.site
+o199555689581625|United Pentecostal Church|31.7431|-95.6046|pentecostal|1400 S Loop 256|Palestine|TX|75801|(903) 729-2388|http://www.upci.org
+o199557602244724|Redeemed Christian Church of God|31.7749|-95.6302|pentecostal|1217 N Link St|Palestine|TX|75803|(903) 723-2900
+o199941712890312|Hampton Memorial|31.3301|-95.4543||1106 Peach St|Crockett|TX|75835|(936) 545-2050|http://www.hmcogic.org
+o203382592986477|Tabernacle of Praise|31.3592|-95.1885|pentecostal|170 TX-7|Kennard|TX|75847|(936) 655-2026|http://www.iamtop.org/
+o204564142150580|Wesleyan Methodist Church|31.3182|-95.4581|methodist|101 S Fourth St|Crockett|TX|75835|(409) 651-3397|https://wesleyanmethodistcrockett.com/
+o20543829618037|Central Baptist Church|31.3190|-95.4549|baptist|102 N 7th St|Crockett|TX|75835|(936) 544-3677|http://www.cbcrockett.org/
+o20904081010083|First United Methodist Church|31.3279|-95.4491|methodist|410 Cordell St|Crockett|TX|75835|(936) 544-2772|http://www.umc.org
+o209113986054098|The Antioch Church|31.7670|-95.6236||907 E Murchison St|Palestine|TX|75801|(903) 723-7261|http://www.theantioch.church/
+o209897511044542|First Christian Church|31.3204|-95.4504|disciples|200 N Gordon Dr|Crockett|TX|75835|(936) 544-7810|http://fcclife.me/
+o210561833631012|Covenant Church of East Texas|31.8234|-95.1697||475 County Road 1619|Rusk|TX|75785|(903) 683-4509|https://www.ccoet.org/cm-conference
+o210635417226463|First Methodist Church|31.6266|-95.5787|methodist|202 E Parker St|Elkhart|TX|75839|(903) 764-2347|http://www.umc.org
+o212489028106018|Elwood Baptist Church|31.0586|-95.8274|baptist|14527 TX-OSR|Midway|TX|75852|(936) 348-3337
+o215560179563220|Grapeland Church of Christ|31.4971|-95.4786|churchofchrist|504 N Market St|Grapeland|TX|75844|(832) 390-1736|https://www.grapelandchurchofchrist.org/
+o217249654010273|New Zion Baptist Church|31.3227|-95.9014|baptist|4563 Co Rd 209|Centerville|TX|75833|(903) 536-4013|http://newzion-baptistchurch.org
+o217669608313595|Redemption Rock Church|31.7988|-95.3002||214 County Rd 2131|Rusk|TX|75785|(903) 922-9537
+o218098328171129|Church of Christ|31.3087|-95.4369|churchofchrist|Loop 304 S|Crockett|TX|75835|(936) 544-2923|http://www.crockettchurch.org
+o22001270131815|Church of The Living God|31.3058|-95.4640||1017 S 1st St|Crockett|TX|75835|(936) 714-5760
+o220765694316321|Holy Ground Worship Center|31.7528|-95.5888||2522 US-84|Palestine|TX|75801|(903) 830-0721
+o220895358171247|New Life UPC , Jacksonville TX|31.9647|-95.2253||204 Bellaire St|Jacksonville|TX|75766|(708) 548-2897|https://nlcapostolic.breezechms.com/give/online
+o223103211595568|Centerville Church of Christ|31.2555|-95.9781|churchofchrist|430 S Commerce St|Centerville|TX|75833|(903) 536-2511|http://centervillechurchofchrist.net
+o224151758258816|First Christian Church|31.9515|-95.2581|disciples|1920 Beaumont St|Jacksonville|TX|75766|(903) 586-0517|https://fccjville.org/
+o224534512633037|Friendship Baptist Church|31.3300|-95.4637|baptist|337 W Patterson St|Crockett|TX|75835|(936) 544-5326|http://www.churchangel.com/church/Friendship-Baptist-Church-236834.htm
+o224585724669330|First Baptist Church|31.4908|-95.4820|baptist|408 W Chestnut St|Grapeland|TX|75844|(936) 687-2558|http://www.fbcgrapeland.org/
+o225860690827897|Trinity Church Palestine|31.7414|-95.6044||526 Benbrook Dr|Palestine|TX|75801|(903) 729-8117|http://www.trinitychurchpalestine.com/
+o226208884250593|Greater Gethsemane Baptist Church|31.3169|-95.4669|baptist||Crockett|TX
+o228137605852145|Broyles Chapel Baptist Church|31.8679|-95.4974|baptist|130 ACR 425|Palestine|TX|75803|(903) 723-8330|http://www.broyleschapelbaptistchurch.org/home.html
+o228246189474574|Grace Bible Church|31.7834|-95.6166|nondenom|315 Gardner Dr|Palestine|TX|75803|(903) 731-9549|http://www.gbcpalestine.org/
+o229949464739605|House of Prayer|31.5016|-95.4783||712 N Market St|Grapeland|TX|75844|(936) 687-5220
+o230691736367760|Green Bay African Methodist Episcopal Church|31.6737|-95.7480|methodist|County Rd 2133|Palestine|TX|75801
+o231344602754326|Grace Fellowship|31.7921|-95.1686||2904 Loop 343|Rusk|TX|75785|(903) 683-6550|http://www.gracefellowshiprusk.com/
+o231481434769531|Disciple Church|31.7664|-95.6331||150 W Kolstad St|Palestine|TX|75801|(903) 394-8545|https://disciple-church-516037.churchcenter.com/login
+o233805437214322|Palestine CGOP|31.7724|-95.6352||1413 N John St|Palestine|TX|75803|(903) 391-3501|http://palestinecgop.wixsite.com/church
+o23569074321249|Williams Chapel Colg Pgt|31.3035|-95.4608||309 Rose St|Crockett|TX|75835|(936) 544-3405|http://www.crockettcolg.com/
+o236264686996669|Grace Baptist Church|31.7741|-95.6218|baptist|1020 E Palestine Ave|Palestine|TX|75801|(903) 729-5308|http://palestine-tx.grace-baptist.us/
+o237597729918150|First Baptist Church Neches|31.8674|-95.4980|baptist|200 Anderson Dr|Palestine|TX|75779|(903) 584-3453|http://www.fbcneches.com/
+o237820345430093|New Birth-Jacksonville|31.9778|-95.2813||321 Dorothy St|Jacksonville|TX|75766|(903) 586-1701
+o238229938523021|Pilgrim Hill Baptist Church|31.7529|-95.6511|baptist|301 Lowe St|Palestine|TX|75803|(903) 729-6877
+o240387627127125|Providence Missionary Baptist Church|31.8640|-95.7730|baptist|2404 W FM 321|Montalba|TX|75853|(903) 549-2984|http://www.pmbcfellowship.org/
+o240402360831970|Leona United Methodist Church|31.1559|-95.9692|methodist|189 N Leona Blvd|Leona|TX|75850
+o240839536323152|The Dwelling Place Church|31.0481|-95.9433||2185 Waldrip Rd|Madisonville|TX|77864|(936) 348-4101
+o241087707675296|First Christian Memorial, Inc.|31.4934|-95.4793||213 N Market St|Grapeland|TX|75844|(903) 510-2448|http://www.FirstChristianMemorial.org/
+o241190265479045|West Side Baptist Church|31.3119|-95.4741|baptist|1101 W Goliad Ave|Crockett|TX|75835|(936) 544-8783|https://www.cwsbc.com/
+o241316695226254|South Side Church of Christ|31.0184|-95.7478|churchofchrist|6050 FM-247|Midway|TX|75852
+o241438812786160|Cayuga Baptist Church|31.9814|-95.9729|baptist|679 County Rd 4915|Athens|TX|75751
+o243712564902441|Bethel Baptist Church|31.3268|-95.4551|baptist|904 N 6th St|Crockett|TX|75835|(936) 544-2897|http://bethelonline.org/
+o244114404234162|St Leo the Great Catholic Church|31.2545|-95.9790|catholic|549 S Commerce St|Centerville|TX|75833|(903) 536-5012|http://www.stleocenterville.org
+o24474071350211|Grace Lutheran Church|31.3168|-95.4815|lutheran|925 W Loop 304|Crockett|TX|75835|(936) 544-3508|http://www.glcpa.org
+o244820065284826|River of Life Church|31.3345|-95.7528||14637 E TX-7|Centerville|TX|75833|(903) 536-1367|http://rolmason.org
+o245658707845853|First United Methodist Church Parsonage|31.0547|-95.1245|methodist|221 Church Ave|Groveton|TX|75845|(936) 642-1249|http://www.umc.org
+o246144655083620|Calvary Baptist Church Centerville, TX|31.2469|-95.9776|baptist||Centerville|TX|||https://sites.google.com/view/calvarybaptistchurchcville/home
+o246181990868159|Baldwin Chapel Baptist Church|31.0564|-95.1331|baptist|288 Martin Luther King Jr Dr|Groveton|TX|75845|(936) 642-1466
+o246557005132129|Atoy Baptist Church|31.7840|-95.0201|baptist|206 County Road 1210|Rusk|TX|75785|(903) 683-4792
+o248707564909387|Living Springs Assembly of God|31.7678|-95.6514|pentecostal|1601 W Spring St|Palestine|TX|75803|(903) 729-3475|https://linktr.ee/livingspringsag
+o248717738641323|Emmanuel Baptist Church|31.7560|-95.6034|baptist|1419 E US Highway 84|Palestine|TX|75801|(903) 723-6198|https://www.emmanuel-baptist-church.com
+o249047749637553|Grace Street Church of Christ|31.3177|-95.4421|churchofchrist|124 S Grace St|Crockett|TX|75835|(936) 544-3325|http://www.gracestreetcoc.us/
+o250923490140294|Rising Star Baptist Church|31.4952|-95.4748|baptist|327 Market St|Grapeland|TX|75844|(936) 687-2915|https://rising-star-baptist-church-tx-7.hub.biz
+o251786958171577|New Hope Missionary Baptist Church|31.5175|-95.4771|baptist|284 Private Road 5085|Grapeland|TX|75844||http://www.newhopemissionarybaptistchurch.org/about-us
+o252057251675548|Calvary Baptist Church|31.7387|-95.6354|baptist|703 E Gillespie St|Palestine|TX|75801|(903) 729-5924|http://calvaryes.org
+o254261929921192|First Presbyterian Church, Crockett, TX|31.3181|-95.4532|presbyterian|713 E Houston Ave|Crockett|TX|75835|(936) 544-2668
+o254482595503463|Grapeland Baptist Church|31.5003|-95.4728|baptist|501 Augusta Rd|Grapeland|TX|75844|(936) 687-2445|http://www.grapelandbaptistchurch.com/
+o254553766914226|Springfield Methodist Church, Springfield, Texas|31.9970|-95.7778|methodist|837 CR-488|Montalba|TX|75853
+o255307046639396|Grace Baptist Church|31.7015|-95.5739|baptist|hwy 76|Palestine|TX|65616
+o256316520831396|Springfield United Methodist Church|31.9887|-95.8090|methodist|2399 Anderson County Rd 468|Montalba|TX|75853|(903) 521-0860|http://sf-church.com/
+o258471410526989|First Baptist Church Ponta|31.8973|-95.0782|baptist|7282 State Highway 110 N|Jacksonville|TX|75766|(903) 586-7192
+o259150853902733|Church of Christ of Palestine|31.8054|-95.6124|churchofchrist|2779 State Hwy 155|Palestine|TX|75802|(903) 731-3038|http://www.cocpalestine.com/
+o26039196032978|Craft Baptist Church|31.9184|-95.2382|baptist|245 County Rd 1629|Jacksonville|TX|75766|(903) 702-3468|http://craftjacksonville.com/
+o261877133123669|Blount Chapel Church|31.8456|-95.0254||22939 US Highway 84 E|Rusk|TX|75785|(903) 683-4805
+o262076461619598|First Assembly of God Church|31.6252|-95.5702|pentecostal|319 US-287|Elkhart|TX|75839|(903) 764-5484|http://www.firstnlr.com
+o262659142521914|Elkhart Holy Temple|31.6245|-95.5801||113 W Parker St|Elkhart|TX|75839|(903) 764-1005
+o262865200592373|Slocum First Baptist Church|31.6313|-95.4611|baptist|5875 TX-294|Elkhart|TX|75839|(903) 478-2354
+o263489011547303|By God's Grace Ministries|31.7749|-95.6321||119 Kickapoo St|Palestine|TX|75803|(903) 723-5323
+o263584217260676|Pennington Baptist Church|31.1909|-95.2357|baptist|Trinity County|Pennington|TX|75856|(936) 638-4311|https://www.sermonaudio.com/go/penningtonbaptist
+o267304275259151|Ibneiah Missionary Baptist|31.9706|-95.2632|baptist|1000 Pierce Ln|Jacksonville|TX|75766|(903) 586-1330|https://ibneiah-missionary-baptist.hub.biz/
+o269413152763509|Trail To Christ Cowboy Church|31.9308|-95.3481||5858 US-79 West|Jacksonville|TX|75766|(903) 589-1296|http://www.t2c3.org/
+o269798212715045|Primera Iglesia Bautista|31.9474|-95.2720|baptist|1500 S Bolton St|Jacksonville|TX|75766|(903) 586-7192||||es
+o273224541214659|Bible Baptist Church Duncan Ok|31.9522|-95.6250|baptist|3012 E Elk Ave|Duncan|OK|73533|(580) 255-2095|http://www.bbcduncan.com/
+o273387068077574|Good Shepherd Fellowship|31.3156|-95.4557||401 S 7th St|Crockett|TX|75835|(936) 544-2662
+o274813935167759|Gallatin Church of Christ|31.8826|-95.1425|churchofchrist|806 S Dry Creek Rd|Gallatin|TX|75785|(936) 537-2448|http://Gallatincofc.org/
+o278868839387132|Our Savior Lutheran Church|31.2681|-95.9816|lutheran|171 TX-75|Centerville|TX|75833|(903) 536-2019|http://www.oursaviortx.org/
+o279067381815042|Mt Zion Mssnary Baptist Ch|31.5149|-95.9805|baptist|5853 E US Highway 79|Buffalo|TX|75831|(903) 322-1131
+o279297328023094|Elkhart Church of Christ|31.6343|-95.5772|churchofchrist|206 N US Highway 287|Elkhart|TX|75839|(903) 764-2975|https://elkhart.churchofchrist.info
+o27942305885166|Andrew Chapel Baptist Church|31.5770|-95.8562|baptist|1414 W Academy Hl|Oakwood|TX|75855|(903) 545-1863
+o28545289263653|Union Chapel Baptist Church|31.4759|-95.4449|baptist|2133 FM-2423|Grapeland|TX|75844
+o30931447813229|First United Methodist Church|31.2568|-95.9790|methodist|245 S Commerce St|Centerville|TX|75833|(903) 536-2945|http://www.fumccenterville.org/
+o31526166177685|Gallatin Missionary Baptist Church|31.8917|-95.1449|baptist|252 Melton St|Gallatin|TX|75764|(903) 683-0324
+o31844619784790|Benson Memorial CME Church|31.9754|-95.2644||902 Ellis St|Jacksonville|TX|75766|(903) 586-3331
+o33680510687362|New Summerfield United Methodist Church|31.9811|-95.0964|methodist|John Wesley Ln|New Summerfield|TX|75780
+o34388902508544|West Union Faith Ministry|31.7855|-95.1429||372 Beale St|Rusk|TX|75785|(903) 683-5876
+o3694378521861|Cornerstone Worship Center Outreach Center|31.7517|-95.6604||1100 Salt Works Rd|Palestine|TX|75803|(903) 729-6896|http://www.cwcpalestine.com/
+o37906452029802|Harvest Church|31.3088|-95.4373||1403 E Loop 304|Crockett|TX|75835|(936) 544-9945|https://harvest-church-tx-1.hub.biz/
+o38091427762306|First Congregational Methodist Church|31.6474|-95.5797|ucc|510 N St|Elkhart|TX|75839
+o40082195394648|Cornerstone Worship Center Church of God|31.7277|-95.6800|pentecostal|104 Cedarvale St|Palestine|TX|75801|(903) 729-6016|http://www.cwcpalestine.com/
+o42043990714117|Primera Iglesia Bautista of Crockett|31.3071|-95.4570|baptist|405 Fairview St|Crockett|TX|75835|(936) 546-0170|https://www.sbc.net/|||es
+o43649697917895|Porter Springs Baptist Church|31.2714|-95.6104|baptist|161 Co Rd 3070|Crockett|TX|75835|(936) 624-9961|https://give.tithe.ly/
+o45193448298583|Calvary Baptist Church|31.7953|-95.1566|baptist|449 W 6th St|Rusk|TX|75785|(903) 683-2851|http://www.cbcrew.com
+o45416002128344|Church of Christ|31.1266|-95.4442|churchofchrist|150 Read St|Lovelady|TX|75851|(936) 636-7659
+o46558958791582|Sale Barn Sunday Cowboy Fellowship|31.9924|-95.0582||23733 US-79|Jacksonville|TX|75780|(903) 646-1890|https://www.youtube.com/@salebarnsundaycowboyfellowship
+o47008288402643|First Baptist Church|31.9792|-95.0915|baptist|201 Church St|New Summerfield|TX|75780|(903) 726-3398|http://www.abc-usa.org
+o48228561149099|Alto Missionary Baptist Church|31.6496|-95.0791|baptist||Alto|TX|75925|(936) 858-2304
+o48842000124001|Assembly of God Church|31.6499|-95.0704|pentecostal||Alto|TX|75925|(936) 858-4626|http://www.ag.org
+o50197641687349|New Jerusalem Church|31.7643|-95.6438|baptist|814 N Spencer St|Palestine|TX|75801|(903) 729-4847|http://www.churchfinder.com/churches/tx/palestine/new-jerusalem-church
+o51759944609256|Ministerio Envangelistico Cristo Viene|31.9995|-95.2752||3014 N Jackson St|Jacksonville|TX|75766|(903) 810-5863||||es
+o52447786475613|Antioch Baptist Church|31.1265|-95.4464|baptist|4416 FM 230|Lovelady|TX|75851|(936) 636-7279|https://abclovelady.com/
+o55256640982857|Miles Chapel C.M.E. Church|31.3161|-95.4589||289 E Fannin Ave|Crockett|TX|75835
+o577741300708|Lone Pine Baptist Church|31.7904|-95.6803|baptist|299 N US Highway 287|Palestine|TX|75803|(903) 729-2480|https://www.youtube.com/channel/UCGWauEHsFFOwCi0Qu7eSROA
+o57951833451362|Cowboy Church of Leon County|31.2637|-95.9561||1419 TX-7|Centerville|TX|75833|(903) 536-8020|http://www.cowboychurchleoncounty.org
+o58500267380543|Rusk Bible Church|31.7938|-95.1502|nondenom|245 S Main St|Rusk|TX|75785|(903) 683-0383|http://ruskbiblechurch.com/
+o58590307596206|Rocky Mt Baptist Church|31.6141|-95.9015|baptist|621 County Road 300|Oakwood|TX|75855|(903) 545-1591|http://rockymountbc.org
+o60047462959980|Oakland Baptist Church|31.8191|-95.2224|baptist|205 Co Rd 1718|Rusk|TX|75785|(903) 683-4845
+o60565264409782|New Pleasant Grove Baptist Church|31.2421|-95.4793|baptist||Crockett|TX|||http://www.yellowpages.com/crockett-tx/mip/new-pleasant-grove-church-11350986
+o61461334875510|Washington Chapel Church|31.6198|-95.5943|||Elkhart|TX||(903) 948-8891
+o61540777320396|First Baptist Church|31.6515|-95.0707|baptist|235 E San Antonio St|Alto|TX|75925|(936) 858-4826|http://www.fbcalto.net/
+o62787096198250|House of Prayer Ministries|31.6473|-95.0727||408 Commerce St|Alto|TX|75925|(936) 858-3132
+o62931264786160|East Side Baptist Church|31.9593|-95.2221|baptist|1100 E Loop 456|Jacksonville|TX|75766|(903) 586-3074|http://eastsidebaptistjacksonville.com/
+o64682871524409|Progressive Baptist Church|31.3099|-95.4686|baptist|311 W Oak St|Crockett|TX|75835|(936) 544-2890|https://progressive-baptist-church-tx-3.hub.biz
+o65143868334075|Salt Works Road Church of Christ|31.7534|-95.6535|churchofchrist|804 Salt Works Rd|Palestine|TX|75803|(903) 729-4295|http://www.church-of-christ.org
+o6551149909873|Light On A Hill Church|31.5081|-95.4698||631 E FM 228|Grapeland|TX|75844|(936) 687-5624|http://www.LOAH.org/
+o65978285207418|Faith Tabernacle Ministries|31.7572|-95.6409||904 W South St|Palestine|TX|75801|(903) 723-0763
+o66946279317636|Lifechurch 477 FM 977 W Leona Texas 75850|31.1426|-95.9994|baptist|477 FM 977 W|Leona|TX|75850|(903) 344-2283|http://www.leonabaptist.org
+o66948910174918|Greater Mt. Horeb Baptist Church|31.9623|-95.2867|baptist|211 Gillespie Ave|Jacksonville|TX|75766|(903) 586-9483
+o69713331839713|Wilson Chapel-Church of God In Christ|31.1870|-95.8811|pentecostal|8098 FM-1119|Centerville|TX|75833|(903) 344-3409
+o71604948680168|New Hope Baptist Church|31.9237|-95.3100|baptist|12580 FM 747|Jacksonville|TX|75766|(903) 721-1599
+o72283836411420|Calvary Christian Center|31.5616|-95.9025||US-79|Oakwood|TX|75831|(903) 322-1054
+o73103143456952|First Baptist Church|31.0552|-95.1253|baptist|126 Devine Ave|Groveton|TX|75845|(936) 642-1478|http://www.fbcgroveton.com/
+o73727590246379|Jerusalem Missionary Baptist Church|31.8668|-95.6943|baptist|2112 Anderson|Palestine|TX|75803
+o73756315319141|Lovelady Church|31.1291|-95.4440|methodist|170 Noble St|Lovelady|TX|75851|(936) 636-7125|http://www.realtruthforchrist.wixsite.com/website
+o75170163543928|New Testament Church of Jesus Christ|31.3042|-95.4616|||Crockett|TX||(936) 544-7881
+o79080368757664|Hilltop Baptist Church|31.6482|-95.0695|baptist|325 Mill St|Alto|TX|75925|(936) 858-3002|http://www.hilltopalto.com
+o80281701066976|Grapeland First Methodist Church|31.5023|-95.4755|methodist|715 US-287|Grapeland|TX|75844|(936) 687-4730
+o83913757253602|Harmony Missionary Baptist Church|31.7507|-95.1674|baptist|250 Co Rd 2303|Rusk|TX|75785|(903) 721-1023
+o85219920984776|United Pentecostal Church|31.3970|-95.4195|pentecostal|222 Private Road 5035|Crockett|TX|75835|(936) 544-2742|http://www.upci.org
+o85357352881490|Court Drive Church|31.7492|-95.6634||1434 Court Dr|Palestine|TX|75803|(903) 729-0196|http://www.courtdrivechurch.org/
+o85500608610132|Friendship Baptist Church|31.9792|-95.3968|baptist|6065 Co Rd 3305|Jacksonville|TX|75766
+o89016148700476|Calvary Nogalus Baptist Church|31.2399|-95.0048|baptist|2945 FM 357|Apple Springs|TX|75926|(936) 831-2314
+o89276555397141|Centro Cristiano de Alabanza|31.9887|-95.2719||1418 Elberta St|Jacksonville|TX|75766|(903) 589-0400
+o89756163904512|Smith Chapel Church of God|31.7710|-95.6385|pentecostal|421 W Coronaca St|Palestine|TX|75803|(903) 723-2836
+o91222009456841|Lifepointe Church|31.3062|-95.4388||1417 E Loop 304|Crockett|TX|75835|(936) 544-8562|https://www.lifepointecrockett.com/ministries/life-groups
+o9209519839087|New Faith|31.0936|-95.9282||12143 State Highway 75 S|Midway|TX|75850|(903) 344-1143
+o92967392498978|Midway Church of Christ|31.0277|-95.7488|churchofchrist|14453 TX-21|Midway|TX|75852|(936) 348-5575
+o94256042957078|Acceptance Ministries Jacksonville Texas|31.9716|-95.2757||107 E Lincoln St|Jacksonville|TX|75766
+o94538501743698|Cornerstone Baptist Church|31.9425|-95.2691|baptist|1720 S Bolton St|Jacksonville|TX|75766|(903) 393-1715|http://www.thestone3.com/
+o94948875384674|Bible Baptist Church|31.8561|-95.7179|baptist|7817 N State Hwy S #19|Palestine|TX|75803|(903) 549-2293
+o97452216741827|Palestine Church Of The Nazarene|31.7521|-95.6001|nazarene|1850 E US Highway 84|Palestine|TX|75801|(903) 723-5215|http://www.nazarene.org/
+o98180891137570|Grace Temple Church of God in Christ|31.7400|-95.6768|pentecostal|1403 Bassett Rd|Palestine|TX|75803|(936) 877-8068
+o98410967401949|Latexo Baptist Church|31.3954|-95.4755|baptist|3962 US Highway 287 N|Latexo|TX|75849|(936) 544-2489|http://www.inallthingspray.org/biblepathway&id=17
+o98424636589092|Southside Church of Christ|31.9536|-95.2640|churchofchrist|602 Henderson St|Jacksonville|TX|75766|(903) 586-3121|http://youtube.com/@southside-church/live
+o98854102587810|Lakeside Baptist Church|31.6213|-95.4843|baptist|4202 E State Highway 294|Elkhart|TX|75839|(903) 478-2112|http://www.lakesideslocum.com/
+o99137289040844|The Haven|31.3185|-95.4582||304 E Houston Ave|Crockett|TX|75835
+w1108407876|Harmony Baptist Church|31.7570|-95.7942|baptist|8848 FM 645|Palestine|TX|75803|(903) 723-5172||Su 11:00
+w1467488045|New Beginnings Worship Center|31.9561|-95.9749|pentecostal|21530 North US Highway 287|Cayuga|TX|75832|(903) 499-2262
 w472133423|Saint Thomas Chapel|31.6148|-95.1279|||Alto|TX
-w487524721|Lone Star Baptist Church|31.6756|-95.8821|baptist||Oakwood|TX
-w661453929|Templo Calvario Asamblea De Dios|31.7651|-95.6317|pentecostal||Palestine|TX||||||es
-w661454917|First Baptist Church|31.7720|-95.6080|baptist|5700 Loop 256|Palestine|TX|75801
-w661455361|Christ Community Church|31.7704|-95.6108|nondenom|5625 Loop 256|Palestine|TX|75801
-w662199774|Southside Baptist Church|31.7467|-95.6173|baptist||Palestine|TX
-w662199892|Crockett Road Church of Christ|31.7430|-95.6171|churchofchrist||Palestine|TX
-w662200403|Memory Lane Missionary Baptist Church|31.7327|-95.6046|baptist||Palestine|TX
+w487524721|Lone Star Baptist Church|31.6756|-95.8821|baptist|110 Co Rd 280|Oakwood|TX|75855|(903) 389-4854|https://giv.li/j7pxs0
+w661453929|Templo Calvario Asamblea De Dios|31.7651|-95.6317|pentecostal|612 N Sycamore St|Palestine|TX|75801|(903) 393-0312||||es
+w661454917|First Baptist Church|31.7720|-95.6080|baptist|5700 Loop 256|Palestine|TX|75801|(903) 729-0204|http://www.fbcpalestine.com/
+w661455361|Christ Community Church|31.7704|-95.6108|nondenom|5625 Loop 256|Palestine|TX|75801|(903) 729-3178|http://youtube.com/@ChristCC
+w662199774|Southside Baptist Church|31.7467|-95.6173|baptist|1500 Crockett Rd|Palestine|TX|75801|(903) 729-6064|http://ssbcpalestine.com/
+w662199892|Crockett Road Church of Christ|31.7430|-95.6171|churchofchrist|1717 Crockett Rd|Palestine|TX|75801|(903) 723-6291|http://www.crockettroadchurchofchrist.org
+w662200403|Memory Lane Missionary Baptist Church|31.7327|-95.6046|baptist|2213 Crockett Rd|Palestine|TX|75801|(903) 729-1489
 w689755226|Mount Zion Church|31.1581|-95.9795|||Leona|TX
 w689755227|Hillery Chapel|31.1587|-95.9807|||Leona|TX
-w734018097|Evangelistic Temple|31.7754|-95.6475||3011 Loop 256|Palestine|TX|75803
-w817270722|Freedom Fellowship Church|31.7752|-95.6318||125 Kickapoo Street|Palestine|TX|75803
-w882660370|First Baptist Church|31.2583|-95.9813|baptist|409 West Saint Mary's Street|Centerville|TX|75833
+w734018097|Evangelistic Temple|31.7754|-95.6475||3011 Loop 256|Palestine|TX|75803|(903) 729-2863|http://www.etpalestine.com/
+w817270722|Freedom Fellowship Church|31.7752|-95.6318||125 Kickapoo Street|Palestine|TX|75803|(903) 729-8000|http://www.freedomfellowshipchurch.net/
+w882660370|First Baptist Church|31.2583|-95.9813|baptist|409 West Saint Mary's Street|Centerville|TX|75833|(903) 536-2302|http://www.fbccenterville.com/
 w995579540|Pleasant Hill Church|31.4387|-95.3486|||Crockett|TX

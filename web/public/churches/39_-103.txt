@@ -1,18 +1,30 @@
 n13300300098|In Christ Ministries|39.3039|-102.2676|||Burlington|CO
 n358930251|Mennonite Brethren Church|39.6564|-102.6502|mennonite|||CO
-n358930263|Saint John Church|39.6742|-102.2602||||CO
+n358930263|Saint John Church|39.6742|-102.2602||28591 County Road 7||CO|80735|(970) 354-7288|http://www.ucc.org
 n358930268|Armel Church|39.7321|-102.1234|||Saint Francis|CO
-n358930343|Immanuel Church|39.4453|-102.4091|||Burlington|CO
-n358952220|Burlington Christian Church|39.3025|-102.2657|||Burlington|CO
-n358952224|Burlington United Methodist Church|39.3031|-102.2664|methodist||Burlington|CO
-n358952228|Evangelical Free Church|39.3033|-102.2579|other||Burlington|CO
-n358952241|Trinity Lutheran Church|39.3044|-102.2583|lutheran||Burlington|CO
-r19836412|First Christian Church|39.3050|-102.2702|disciples||Burlington|CO
+n358930343|Immanuel Church|39.4453|-102.4091|lutheran|27911 Co Rd 41|Burlington|CO|80805|(719) 346-7523|http://www.immanuellutheranchurch.com/
+n358952220|Burlington Christian Church|39.3025|-102.2657||205 12th St|Burlington|CO|80807|(719) 346-7140|http://burlingtonchurchofchrist.org
+n358952224|Burlington United Methodist Church|39.3031|-102.2664|methodist||Burlington|CO|80807|(719) 346-8713|https://burlington-united-methodist-church-co.hub.biz/
+n358952228|Evangelical Free Church|39.3033|-102.2579|other|274 7th St|Burlington|CO|80807|(719) 346-7474|http://burlingtonefc.com/
+n358952241|Trinity Lutheran Church|39.3044|-102.2583|lutheran|338 7th St|Burlington|CO|80807|(719) 346-7401|http://www.trinitylutheranburlington.org/
+o10380901192770|First St Paul's Lutheran Church|39.3047|-102.2838|lutheran|2660 Senter Ave|Burlington|CO|80807|(719) 346-8966
+o103847263971032|Cope Community Church|39.6633|-102.8512|nondenom|45466 Main St|Cope|CO|80812|(970) 357-4281|http://ggfusa.org/directory/listing/cope-community-church
+o132640682660204|First Baptist Church|39.3040|-102.7436|baptist|1383 1st Ave|Vona|CO|80861|(970) 664-2278
+o195341910548401|Stratton Church of God|39.3038|-102.6035|pentecostal|213 2nd St|Stratton|CO|80836|(719) 343-0616|http://strattoncog.com/
+o196086623259630|Liberty Baptist Church|39.6560|-102.6501|baptist|7967 US Highway 36|Joes|CO|80822|(970) 358-4513|https://sites.google.com/view/libertychurchofjoes
+o2064225493346|Hope Congregational Church|39.4654|-102.4143|ucc|40981 County Road GG|Bethune|CO|80805|(719) 346-8007|https://hopechurchbethune.com/
+o241038140254760|Trinity Hill Church|39.2979|-102.8726||307 Kansas Ave|Seibert|CO|80834|(970) 664-2319|http://www.trinityhillchurch.org/
+o2431918674763|Heritage Baptist Church|39.2982|-102.6010|baptist|765 Illinois Ave|Stratton|CO|80836|(719) 348-5004|http://hbc-lakecharles.com/
+o249131686176447|Iglesia Camino Divino|39.2946|-102.4222||225 2nd Ave|Bethune|CO|80805|(719) 645-5974|http://gmail.com/|||es
+o72690066302565|Iglesia De Salvación & Liberación Fuentes De Agua Viva|39.3025|-102.2657||205 12th St|Burlington|CO|80807|||||es
+o79210625046967|Evangelical Church|39.3103|-102.2495||287 6th St|Burlington|CO|80807|(719) 346-7474
+o96753024750824|Kanorado United Methodist Church|39.3372|-102.0365|methodist|307 Main St|Kanorado|KS|67741|(785) 399-2468
+r19836412|First Christian Church|39.3050|-102.2702|disciples|1564 Senter Ave|Burlington|CO|80807|(719) 346-8382|http://disciples.org/congregation/listing/first-christian-church-105/claim
 w1092219802|Church of Christ|39.3021|-102.2878|churchofchrist||Burlington|CO
-w1092219954|First Baptist Church|39.3027|-102.2743|baptist||Burlington|CO
-w1450106336|Free Life Church|39.3000|-102.2684|nondenom||Burlington|CO
-w425246156|Clough Valley Church|39.8439|-102.0317|||Saint Francis|KS
-w676841852|Hope Church|39.4612|-102.4089|||Burlington|CO
+w1092219954|First Baptist Church|39.3027|-102.2743|baptist|250 Cherry St|Burlington|CO|80807|(719) 346-7218|https://www.sbc.net/
+w1450106336|Free Life Church|39.3000|-102.2684|nondenom|111 S 14th St|Burlington|CO|80807|(719) 346-5115|http://www.myfreelifechurch.org/
+w425246156|Clough Valley Church|39.8439|-102.0317||190 Co Rd T|Saint Francis|KS|67756
+w676841852|Hope Church|39.4612|-102.4089|ucc|40981 County Road Gg|Burlington|CO|80805|(719) 346-8007|https://www.hopechurchbethune.com
 w676842698|New Freidonburg Church|39.1995|-102.7901|||Seibert|CO
 w804745416|Saint Catherine of Siena Catholic Church|39.3055|-102.2533|catholic|450 3rd Street|Burlington|CO|80807|(719) 346-7156|http://www.stcatherineofsienacos.org
 w815967128|Saint Charles Borromeo Catholic Church|39.3004|-102.6045|catholic|513 Colorado Avenue|Stratton|CO|80836|(719) 348-5336|http://www.stcharlesborromeocos.org

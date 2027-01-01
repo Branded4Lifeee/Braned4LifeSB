@@ -1,28 +1,60 @@
-n13298343401|Chubbuck United Methodist Church|42.9272|-112.4565|methodist||Chubbuck|ID
-n8997377586|Central Christian Church|42.8689|-112.4403|||Pocatello|ID
-n8997377635|Mountain Valley Baptist Church|42.8671|-112.4401|baptist||Pocatello|ID
+n13298343401|Chubbuck United Methodist Church|42.9272|-112.4565|methodist|5147 Whitaker Rd|Chubbuck|ID|83202|(208) 237-5742|http://www.chubbuckumc.org/
+n8997377586|Central Christian Church|42.8689|-112.4403||918 E Center St|Pocatello|ID|83201|(208) 232-2000|http://www.cccpoky.org/
+n8997377635|Mountain Valley Baptist Church|42.8671|-112.4401|baptist|202 S 7th Ave|Pocatello|ID|83201|(208) 840-9876|http://www.mountainvalleybaptist.org/
 n8999196016|The First Congregational United Church of Christ|42.8624|-112.4550|ucc|309 North Garfield Avenue|Pocatello|ID|83204|(208) 232-3056|https://uccpocatello.org/
-n8999196027|Trinity Episcopal Church|42.8630|-112.4529|episcopal|248 North Arthur Avenue|Pocatello|ID|||https://trinitypocatello.org/
-n8999196069|First Baptist Church|42.8641|-112.4542|baptist||Pocatello|ID
-n8999706532|Rock Foursquare Church|42.8592|-112.4556|pentecostal||Pocatello|ID
+n8999196027|Trinity Episcopal Church|42.8630|-112.4529|episcopal|248 North Arthur Avenue|Pocatello|ID|83204|(208) 233-2640|https://trinitypocatello.org/
+n8999196069|First Baptist Church|42.8641|-112.4542|baptist|408 N Arthur Ave|Pocatello|ID|83204|(208) 232-6305|http://www.fbcpoky.com
+n8999706532|Rock Foursquare Church|42.8592|-112.4556|pentecostal|740 W Center St|Pocatello|ID|83204|(208) 233-8400|http://www.foursquare.org/churches/89897
 n9000160789|University Bible Church|42.8632|-112.4330|nondenom||Pocatello|ID
-w372608533|Willow Bay Baptist Church|42.7920|-112.8493|baptist||American Falls|ID
-w372609837|Templo Emanuel Asamblea de Dios|42.7811|-112.8542|pentecostal||American Falls|ID||||||es
-w372609838|Aberdeen United Methodist Church|42.7817|-112.8565|methodist||American Falls|ID
+o118360282427991|Victory Baptist Church|42.1759|-112.2429|baptist|448 S Main St|Malad City|ID|83252|(208) 766-4288|https://www.sbc.net/
+o118954268850454|The Highway Cross|42.9093|-112.4373||1300 Saratoga St|Pocatello|ID|83201|(208) 232-3946
+o131722220609349|Community of Christ|42.8248|-112.4161||4588 Bannock Hwy|Pocatello|ID|83204|(208) 223-1247|http://cofchrist.org/
+o13210035397909|Christ's Love Vineyard|42.8624|-112.4550|nondenom|309 N Garfield Ave|Pocatello|ID|83204|(208) 851-9555|https://www.christslovevineyard.com/
+o15336858506067|Gateway Apostolic Tabernacle|42.8796|-112.4587|pentecostal|1800 Garrett Way Ste 8|Pocatello|ID|83201|(901) 607-9572
+o176824823736715|Bethel Baptist Church|42.8689|-112.4464|baptist|401 N 5th Ave|Pocatello|ID|83201|(208) 233-8281|https://www.igbconvention.org
+o179581112751244|American Falls Community Church|42.7780|-112.8508|nondenom|745 Bennett Ave|American Falls|ID|83211|(208) 643-4175|http://www.afcommunitychurch.org/
+o186516826954744|Watersprings Church of Pocatello|42.8980|-112.4493||1250 Pershing Ave|Pocatello|ID|83201|(208) 497-5221|https://waterspringspocatello.net/
+o194522220130199|Powerhouse Christian Fellowship|42.7757|-112.8485||2905 Sunbeam Rd|American Falls|ID|83211|(208) 226-5998|http://www.phcf.org
+o20652644525407|Assembly of God|42.7846|-112.8508|pentecostal|329 Harrison St|American Falls|ID|83211|(208) 226-5254|http://www.ag.org
+o217292147304690|FBCPoky|42.8640|-112.4543||408 N Arthur Ave|Pocatello|ID|83204|(208) 232-6305|http://www.fbcpoky.com/
+o219374176447594|St John's Lutheran Church|42.7818|-112.8539|lutheran|656 Tyhee Ave|American Falls|ID|83211|(208) 226-2398|http://www.stjohnsaf.com/
+o227671852071577|Pocatello UU Fellowship|42.8605|-112.4513||426 W Lewis St|Pocatello|ID|83204|(208) 233-2602|http://www.pocatellouu.org/
+o231082105855586|Catholic Church St Marys|42.7820|-112.8509|catholic|376 Roosevelt St|American Falls|ID|83211|(208) 226-5217|http://www.presentationofthelord.org
+o242629945780137|Mission Church|42.9047|-112.4328||1633 Olympus Dr|Pocatello|ID|83201||http://www.missionchurch.co/
+o245455706734907|Holy Spirit Catholic Community|42.8714|-112.4451|catholic|524 N 7th Ave|Pocatello|ID|83201|(208) 232-1196|http://www.hscc.org/
+o254928989179168|Calvary Community Church|42.9383|-112.8418|nondenom|552 S 2nd W|Aberdeen|ID|83210|(208) 241-7287|http://www.calvarykirk.com/
+o258100211464791|Blazing Grace Church|42.8786|-112.4419||191 Jefferson Ave|Pocatello|ID|83201|(208) 251-4708|https://blazinggrace.church/
+o262794988936667|Marsh Valley Bible Church|42.4281|-112.1230|nondenom|46 S 1st St E|Downey|ID|83234
+o264302975236354|Shepherd of the Falls Lutheran Church|42.7920|-112.8493|lutheran|246 Lee St|American Falls|ID|83211|(208) 226-7352
+o273161485796866|First United Presbyterian Church|42.1862|-112.2435|presbyterian|5 Chapel Lane|Malad City|ID|83252|(208) 766-2764|http://www.pcusa.org/
+o276951916073906|Transformation Church|42.8581|-112.4339||1211 S 5th Ave|Pocatello|ID|83201|(208) 232-3946|http://experiencetransformationchurch.com/
+o27797807590560|Pocatello Christian Outreach Center|42.8721|-112.4632||1435 N Main St|Pocatello|ID|83206|(208) 237-9264|http://www.pcocchurch.org/
+o32717629113019|Ancient of Days Church|42.8871|-112.4498||690 Pershing Ave|Pocatello|ID|83201
+o35568913712982|First Mennonite Church|42.9429|-112.8442|mennonite|381 W Washington Ave|Aberdeen|ID|83210|(208) 397-4239|http://www.aberdeenmennonites.org/
+o46379606649106|Gate City Baptist Church|42.8809|-112.4567|baptist|500 W Maple St|Pocatello|ID|83201|(208) 232-8693|http://Gatecitybaptistchurch.org/
+o56486846438834|Harvest Church|42.8950|-112.4201||1100 Booth Dr|Pocatello|ID|83201|(208) 237-1405|http://www.harvestchurchidaho.org/
+o58991350154611|Inkom Community Bible Church|42.7979|-112.2546|nondenom|251 Grant Ave|Inkom|ID|83245|(208) 775-4420|http://inkombible.org/
+o7273950125588|Pocatello Seventh-day Adventist Church|42.9120|-112.4829|adventist|1451 Jessie Clark Ln|Pocatello|ID|83202|(208) 258-9010|https://www.pocatellosda.org/
+o82210217559104|First Presbyterian Church|42.8757|-112.4315|presbyterian|215 N 18th Ave|Pocatello|ID|83201|(208) 232-3439|http://www.pokypres.com/
+o8986917122484|Blessed Sacrament Chapel|42.9376|-112.8436|catholic|677 S 4th St W|Aberdeen|ID|83210|(208) 397-7036|https://blessedsacramentcc.org
+o94056767731525|Iglesia Del Camino|42.8730|-112.4677||1729 N Garfield Annex|Pocatello|ID|83204|(208) 339-3383||||es
+w372608533|Willow Bay Baptist Church|42.7920|-112.8493|baptist|246 Lee St|American Falls|ID|83211|(208) 776-7638|http://www.eisba.org/
+w372609837|Templo Emanuel Asamblea de Dios|42.7811|-112.8542|pentecostal|280 Polk St|American Falls|ID|83211|(208) 226-9620||||es
+w372609838|Aberdeen United Methodist Church|42.7817|-112.8565|methodist|710 Fort Hall Ave # U|American Falls|ID|83211|(208) 226-2365
 w373099221|Lava Community Church|42.6186|-112.0138|nondenom||Lava Hot Springs|ID
-w546194562|Evangelical Lutheran Church of the Good Sheperd|42.8756|-112.4317|lutheran||Pocatello|ID
-w578943039|United Methodist Church|42.8744|-112.4342|methodist||Pocatello|ID
-w580974101|Pocatello Baptist Church|42.8959|-112.4533|baptist||Pocatello|ID
-w584762645|Calvary Chapel|42.9049|-112.4329|nondenom||Pocatello|ID
-w584771939|Grace Lutheran Church|42.9052|-112.4352|lutheran||Pocatello|ID
-w584771943|Calvary Alliance Church|42.9041|-112.4426|||Chubbuck|ID
+w546194562|Evangelical Lutheran Church of the Good Sheperd|42.8756|-112.4317|lutheran|215 N 18th Ave|Pocatello|ID|83201|(208) 232-7740|http://www.elcagoodshepherd.org/
+w578943039|United Methodist Church|42.8744|-112.4342|methodist|200 N 15th Ave|Pocatello|ID|83201|(208) 232-1353|http://www.pocatelloumc.org
+w580974101|Pocatello Baptist Church|42.8959|-112.4533|baptist|190 W Chapel Rd|Pocatello|ID|83201|(208) 237-4915
+w584762645|Calvary Chapel|42.9049|-112.4329|nondenom|1633 Olympus Dr|Pocatello|ID|83201|(208) 237-9500|http://www.ccpocatello.com/
+w584771939|Grace Lutheran Church|42.9052|-112.4352|lutheran|1350 Baldy Ave|Pocatello|ID|83201|(208) 237-0467|http://glc.gracepocatello.org/
+w584771943|Calvary Alliance Church|42.9041|-112.4426||800 Marinus Ln|Chubbuck|ID|83201|(208) 237-2120|http://www.calvaryalliance.com/
 w584771978|Rocky Mountain Ministries|42.8890|-112.4370|||Pocatello|ID
 w584775597|City on a Hill|42.9500|-112.4671|||Tyhee|ID
-w584775599|Gate City Christian Church|42.9354|-112.4695|||Chubbuck|ID
+w584775599|Gate City Christian Church|42.9354|-112.4695||202 W Siphon Rd|Chubbuck|ID|83202|(208) 237-5002|http://www.gatecitychristian.com/
 w584775600|Pioneer Bible Baptist Church|42.9298|-112.4729|baptist||Chubbuck|ID|||||w
-w584965806|Faith Lutheran Church|42.8954|-112.4677|lutheran||Pocatello|ID
-w584965811|Church of Christ|42.8918|-112.4756|churchofchrist||Pocatello|ID
-w591053336|University Bible Church|42.9187|-112.4952|nondenom||Chubbuck|ID
-w844677990|Assumption of the Blessed Virgin Mary Greek Orthodox Church|42.8698|-112.4470|orthodox|518 North 5th Avenue|Pocatello|ID||(208) 232-5519|https://www.assumptionpocatello.net/
-w962420913|Saint Joseph Chapel|42.8627|-112.4572|catholic|439 North Hayes Avenue|Pocatello|ID|83204
+w584965806|Faith Lutheran Church|42.8954|-112.4677|lutheran|856 W Eldredge Rd|Pocatello|ID|83201|(208) 237-2391|http://www.faithpocatello.org/
+w584965811|Church of Christ|42.8918|-112.4756|churchofchrist|3224 Hawthorne Rd|Pocatello|ID|83201|(208) 237-0758|http://churchofchristpocatello.org/
+w591053336|University Bible Church|42.9187|-112.4952|nondenom|4700 N Philbin Rd|Chubbuck|ID|83202|(208) 234-1971|http://universitybible.org/
+w844677990|Assumption of the Blessed Virgin Mary Greek Orthodox Church|42.8698|-112.4470|orthodox|518 North 5th Avenue|Pocatello|ID|83201|(208) 232-5519|https://www.assumptionpocatello.net/
+w962420913|Saint Joseph Chapel|42.8627|-112.4572|catholic|439 North Hayes Avenue|Pocatello|ID|83204|(208) 232-1196|http://www.hscc.org
 w972433810|Saint John Catholic Student Center|42.8631|-112.4339|catholic|917 East Lovejoy Street|Pocatello|ID|83201

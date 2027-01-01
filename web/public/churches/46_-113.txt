@@ -1,105 +1,133 @@
-n10279596053|First Chirstian Church|46.5927|-112.0417|||Helena|MT
+n10279596053|First Chirstian Church|46.5927|-112.0417|disciples|311 Power St|Helena|MT|59601|(406) 442-3525
 n13341067795|Cathedral of Saint Helena|46.5901|-112.0336|catholic|530 North Ewing Street|Helena|MT|59601|(406) 442-5825|https://www.sthelenas.org/
-n13900340400|St. Peter's Cathedral|46.5924|-112.0398|||Helena|MT
-n357923419|Saint Mark Lutheran Church|46.0102|-112.5397|lutheran||Butte|MT
+n13900340400|St. Peter's Cathedral|46.5924|-112.0398|episcopal|511 N Park Ave|Helena|MT|59601|(406) 442-5175|http://spchelena.org/
+n357923419|Saint Mark Lutheran Church|46.0102|-112.5397|lutheran|223 S Montana St|Butte|MT|59701|(406) 782-5935|https://mtstandard.com/places/st-mark-lutheran-church/business_4000030401.html
 n357940915|Assembly of God Church|46.1271|-112.9503|pentecostal||Anaconda|MT
-n357940923|Butte Church of God-Cleveland Tennessee Affiliates|46.0032|-112.5451|pentecostal||Butte|MT
+n357940923|Butte Church of God-Cleveland Tennessee Affiliates|46.0032|-112.5451|pentecostal|630 W Iron St|Butte|MT|59701|(406) 782-3730|http://www.theuptownchurch.net
 n357940926|Butte Unity Truth Church|46.0098|-112.5389|||Butte|MT
 n357940958|Evangelical Covenant Church|46.0063|-112.5350|||Butte|MT
-n357940963|First Baptist Church|46.0136|-112.5397|baptist||Butte|MT
-n357940972|First Church of Christ Scientist|46.0148|-112.5398|||Butte|MT
-n357940980|First Presbyterian Church|46.0072|-112.5500|presbyterian||Butte|MT
-n357940992|Gold Hill Lutheran Church|46.0016|-112.5376|lutheran||Butte|MT
-n357941009|Hope Lutheran Church|46.1355|-112.9723|lutheran||Anaconda|MT
-n357941039|Mountain View United Methodist Church|46.0154|-112.5397|methodist||Butte|MT
-n357941067|Saint Peters|46.1258|-112.9478|||Anaconda|MT
+n357940963|First Baptist Church|46.0136|-112.5397|baptist|201 W Broadway St|Butte|MT|59701|(406) 723-4277|http://www.firstbaptistchurchofbutte.org
+n357940972|First Church of Christ Scientist|46.0148|-112.5398||229 N Montana St|Butte|MT|59701||http://www.christianscienceinmissoula.com
+n357940980|First Presbyterian Church|46.0072|-112.5500|presbyterian|901 W Platinum St|Butte|MT|59701|(406) 782-6595
+n357940992|Gold Hill Lutheran Church|46.0016|-112.5376|lutheran|934 Placer St|Butte|MT|59701|(406) 723-4242|http://www.GoldHillELCA.org/
+n357941009|Hope Lutheran Church|46.1355|-112.9723|lutheran|1506 W Pennsylvania Ave|Anaconda|MT|59711|(406) 563-7381|http://www.anacondahope.wordpress.com
+n357941039|Mountain View United Methodist Church|46.0154|-112.5397|methodist|203 W Quartz St|Butte|MT|59701|(406) 723-7966|http://www.umc.org
+n357941067|Saint Peters|46.1258|-112.9478|catholic|401 Alder St|Anaconda|MT|59711|(406) 563-8406|http://www.anacondacatholiccommunity.com
 n357941071|Temple Baptist Church|46.0049|-112.5375|baptist||Butte|MT
 n357956900|Queen of the Rosary Church|46.7794|-112.4759|||Helena|MT
 n357980579|Foursquare Gospel Church|46.1255|-112.9484|pentecostal||Anaconda|MT
-n357980641|Helena Nazarene Church|46.6151|-112.0465|nazarene||Helena|MT
+n357980641|Helena Nazarene Church|46.6151|-112.0465|nazarene|117 Valley Dr|Helena|MT|59601|(406) 442-7386|http://www.helenanaz.com/
 n357980657|First Church of Christ Scientist|46.5835|-112.0086|||Helena|MT
 n357980662|Helena Alliance Church|46.5996|-112.0511|||Helena|MT
-n357980668|Our Redeemers Lutheran Church|46.6250|-112.0428|lutheran||Helena|MT
-n357980671|Bridge Assembly of God Church|46.6012|-112.0741|pentecostal||Helena|MT
+n357980668|Our Redeemers Lutheran Church|46.6250|-112.0428|lutheran|3580 Benton Ave|Helena|MT|59602|(406) 442-7842|http://www.ourredeemerlives.org/
+n357980671|Bridge Assembly of God Church|46.6012|-112.0741|pentecostal|725 Granite Ave|Helena|MT|59601|(406) 442-8523|http://www.bridgehelena.com/
 n357980718|Grace Gospel Church|46.6513|-112.0161|||Helena|MT
 n357980727|Salvation Army Church|46.6079|-112.0513|salvation||Helena|MT
 n357980732|Green Meadow Community Church|46.6417|-112.0481|nondenom||Helena|MT
-n357980739|Liberty Baptist Church|46.6612|-112.0477|baptist||Helena|MT
-n357980757|Holy Cross Traditional Church|46.5883|-112.0254|||Helena|MT
+n357980739|Liberty Baptist Church|46.6612|-112.0477|baptist|210 Sierra Rd W|Helena|MT|59602|(406) 458-6300|http://www.lbchelena.com
+n357980757|Holy Cross Traditional Church|46.5883|-112.0254|catholic|449 N Hoback St|Helena|MT|59624|(406) 449-3701
 n357980759|Church of Gladtidings|46.5883|-112.0260|||Helena|MT
-n357980789|New Life Lutheran Church|46.6602|-112.0220|lutheran||Helena|MT
+n357980789|New Life Lutheran Church|46.6602|-112.0220|lutheran|5980 N Montana Ave|Helena|MT|59602|(406) 458-6377|https://www.newlifehelena.org/
 n357981018|Freedom Church Spiritual Community|46.5763|-112.0508|||Helena|MT
 n357981040|Helena Valley Baptist Church|46.6597|-112.0191|baptist||Helena|MT
 n357981042|Church of God of Prophecy|46.6087|-112.0589|pentecostal||Helena|MT
 n357981044|Church of God|46.6003|-112.0452|pentecostal||Helena|MT
 n357981054|Saint Andrews Anglican Catholic Church|46.5862|-112.0259|episcopal||Helena|MT
-n357981072|Lincoln Baptist Church|46.9571|-112.6794|baptist||Lincoln|MT
+n357981072|Lincoln Baptist Church|46.9571|-112.6794|baptist|207 Sleepy Hollow Ln|Lincoln|MT|59639|(406) 362-4137|http://montanalincolnbaptistchurch.org/
 n357984774|Church of God of Prophecy|46.0069|-112.5403|pentecostal||Butte|MT
 n357984790|Salvation Army Church|46.0141|-112.5331|salvation||Butte|MT
-n357984793|United Pentecostal Church of Butte|46.0002|-112.5353|pentecostal||Butte|MT
-n357984816|Abundant Life Fellowship Church|46.0032|-112.5447|||Butte|MT
+n357984793|United Pentecostal Church of Butte|46.0002|-112.5353|pentecostal|1027 S Main St|Butte|MT|59701|(406) 723-5433|http://www.upci.org
+n357984816|Abundant Life Fellowship Church|46.0032|-112.5447||630 W Iron St|Butte|MT|59701|(406) 782-3730|http://www.theuptownchurch.net/
 n357984820|First Christian Church|46.0029|-112.5110|disciples||Butte|MT
-n357984827|Park Street Baptist Church|46.0126|-112.5503|baptist||Butte|MT
+n357984827|Park Street Baptist Church|46.0126|-112.5503|baptist|915 W Park St|Butte|MT|59701|(406) 723-9488|http://parkstreetbaptistbutte.com/
 n357984834|Grace Bible Baptist Church|46.0104|-112.5435|baptist||Butte|MT
-n357984841|Saint Lawrence O'Toole Church|46.0272|-112.5346|||Walkerville|MT
-n357985703|First Baptist Church|46.4130|-112.7214|baptist||Deer Lodge|MT
+n357984841|Saint Lawrence O'Toole Church|46.0272|-112.5346||1308 N Main St|Walkerville|MT|59701|(406) 565-0936
+n357985703|First Baptist Church|46.4130|-112.7214|baptist|127 Sam Beck Rd|Deer Lodge|MT|59722|(406) 846-2623|http://www.firstbaptistdl.org
 n357985709|Community Evangelical Free Church|46.3988|-112.7390|||Deer Lodge|MT
 n357985713|First Christian Church|46.3966|-112.7342|disciples||Deer Lodge|MT
-n357985720|Saint Johns Lutheran Church|46.3985|-112.7325|lutheran||Deer Lodge|MT
-n357985723|First Presbyterian Church|46.3974|-112.7317|presbyterian||Deer Lodge|MT
-n357985735|Saint James Episcopal Church|46.4002|-112.7339|episcopal||Deer Lodge|MT
+n357985720|Saint Johns Lutheran Church|46.3985|-112.7325|lutheran|410 Missouri Ave|Deer Lodge|MT|59722|(406) 846-1755|https://www.lcms.org/
+n357985723|First Presbyterian Church|46.3974|-112.7317|presbyterian|500 Milwaukee Ave|Deer Lodge|MT|59722|(406) 846-2121|http://yellowstonepcusa.org/directory.html
+n357985735|Saint James Episcopal Church|46.4002|-112.7339|episcopal|307 Cottonwood Ave|Deer Lodge|MT|59722|(406) 846-3425|http://stjamesepiscopalchurch54.placeweb.site
 n357985758|Helmville Community Fellowship|46.8624|-112.9656|baptist||Drummond|MT
 n357985775|Saint Mary Mission|46.5813|-112.9295|||Drummond|MT
-n357985794|Avon Church|46.5980|-112.6006|||Deer Lodge|MT
+n357985794|Avon Church|46.5980|-112.6006||215 Main St|Deer Lodge|MT|59713
 n7737904386|Church of Christ|46.5909|-112.0330|churchofchrist||Helena|MT
-n7737904387|First Presbyterian Church|46.5904|-112.0317|presbyterian||Helena|MT
+n7737904387|First Presbyterian Church|46.5904|-112.0317|presbyterian|535 N Ewing St|Helena|MT|59601|(406) 442-4775|http://www.fpchelena.org/
 n7737904389|Saint Paul's United Methodist Church|46.5906|-112.0356|methodist|512 Logan Street|Helena|MT|59601|(406) 442-5643|https://www.stpaulshelena.org/
 n7737904390|United Pentecostal Church|46.5910|-112.0355|pentecostal||Helena|MT
-n7768328142|Calvary Chapel of Helena|46.5989|-112.0163|nondenom||Helena|MT
+n7768328142|Calvary Chapel of Helena|46.5989|-112.0163|nondenom|1421 N Roberts St|Helena|MT|59601|(406) 443-6592
 n7768714993|Christs Church|46.5865|-112.0245|||Helena|MT
-n7775496519|Calvary Baptist Church|46.5992|-112.0550|baptist||Helena|MT
-n7775529845|Helena Alliance Church|46.5989|-112.0585|||Helena|MT
-n7777240252|Valley View Evangelical Lutheran Church|46.6159|-112.0422|lutheran||Helena|MT
-n7777251303|Reformed Baptist Church of Helena|46.6170|-112.0507|baptist||Helena|MT
+n7775496519|Calvary Baptist Church|46.5992|-112.0550|baptist|1225 Knight St|Helena|MT|59601|(406) 442-5149|http://www.calvaryhelena.com/
+n7775529845|Helena Alliance Church|46.5989|-112.0585||1400 Stuart St|Helena|MT|59601|(406) 442-1301|http://www.helenaalliance.org/
+n7777240252|Valley View Evangelical Lutheran Church|46.6159|-112.0422|lutheran|3000 N Benton Ave|Helena|MT|59601|(406) 443-6663|https://www.valleyviewlutheran.org
+n7777251303|Reformed Baptist Church of Helena|46.6170|-112.0507|baptist|75 Dunbar Ave|Helena|MT|59602|(406) 422-1110|http://reformedbaptistchurchofhelena.org/
 n7786209531|First Lutheran Church|46.5839|-112.0003|lutheran||Helena|MT
-n7795326228|Fortress of Joy Church|46.6290|-112.0307|||Helena|MT
+n7795326228|Fortress of Joy Church|46.6290|-112.0307||720 Faw Rd|Helena|MT|59602|(406) 442-1819|http://fortressofjoychurch.com/
 n7795757423|Mountain View Church of Christ|46.6073|-112.0647|churchofchrist||Helena|MT
-n8132878207|Big Sky Fellowship|46.7083|-112.0225|||Helena|MT
-n8133018891|Mountain Family Fellowship|46.6621|-112.0200|||Helena|MT
-n8307978038|St. John's Episcopal Church|46.0131|-112.5409|episcopal||Butte|MT
+n8132878207|Big Sky Fellowship|46.7083|-112.0225||7610 Roughsawn Dr|Helena|MT|59602|(406) 502-1676|http://www.bigskyfellowship.org/
+n8133018891|Mountain Family Fellowship|46.6621|-112.0200||6145 N Montana Ave|Helena|MT|59602|(406) 422-4730|http://mtfamilyfellowship.com/
+n8307978038|St. John's Episcopal Church|46.0131|-112.5409|episcopal|15 N Idaho St|Butte|MT|59701|(406) 723-4017|http://www.stjohnsbutte.com
 n8767210012|Kid's First Assembly of God|46.6074|-112.0232|pentecostal||Helena|MT
-n8767210013|Helena First Assembly of God Church|46.6071|-112.0225|pentecostal||Helena|MT
-n9291839408|Life Covenant Church|46.5922|-112.0261|||Helena|MT
-n9291839410|Hannaford Street Bible Church|46.5930|-112.0078|baptist||Helena|MT
-n9687181186|Set Free Helena|46.5934|-112.0360|||Helena|MT
+n8767210013|Helena First Assembly of God Church|46.6071|-112.0225|pentecostal|2210 Dodge Ave|Helena|MT|59601|(406) 442-6851|http://www.helenafirstassembly.com
+n9291839408|Life Covenant Church|46.5922|-112.0261||800 N Hoback St|Helena|MT|59601|(406) 442-6813|http://www.lifecchelena.org/
+n9291839410|Hannaford Street Bible Church|46.5930|-112.0078|baptist|830 N Hannaford St|Helena|MT|59601|(406) 449-2273|http://www.hannaford.org/
+n9687181186|Set Free Helena|46.5934|-112.0360|||Helena|MT||(406) 227-8845
 n9687225388|Montana Catholic Conference|46.5942|-112.0355|catholic||Helena|MT
+o104152576392529|Grace Baptist Church|46.4083|-112.7337|baptist|Grace Baptist Church|Deer Lodge|MT|59722|(406) 846-3979|http://www.gbcdl.org/
+o136586533235389|Valley View Lutheran Church|46.5958|-112.0283|lutheran|1000 N Ewing St|Helena|MT|59601|(406) 431-0148|http://www.valleyviewlutheran.org/
+o141893421042426|Life Church|46.5858|-112.0356||15 N Ewing St|Helena|MT|59601|(406) 465-8851|http://lifechurchmt.org
+o144040841429694|Echo Church|46.6070|-112.0224||2210 Dodge Ave|Helena|MT|59601|(406) 442-6851|http://echochurchmt.com/
+o14788518514125|Boulder United Methodist Church|46.2368|-112.1211|methodist|211 W Centennial Ave|Boulder|MT|59632|(406) 696-0886
+o157609390292909|Emmanuel Church|46.6417|-112.0481||4790 Green Meadow Dr|Helena|MT|59602|(406) 594-1577|https://emmanuelchurchhelena.org/
+o158242021760489|Faith Lutheran Church|46.2332|-112.1210|lutheran|317 S Main St|Boulder|MT|59632|(402) 243-3185|https://www.faithlutheranboulder.com/
+o166456280869469|Christ Fellowship Church|46.3966|-112.7340||600 4th St|Deer Lodge|MT|59722|(406) 846-1086|http://www.christfellowshipchurchdl.org/
+o171674726190855|Resurrection Montana|46.6231|-112.0251||3440 Ptarmigan Ln|Helena|MT|59602|(406) 304-6247|http://resurrectionmontana.org/
+o179121304807045|Life Church, Boulder|46.2418|-112.1236||502 N Jackson St|Boulder|MT|59632||http://www.lifechurchboulder.org/
+o18064692362085|The Well Church|46.5834|-112.0086||1800 Highland St|Helena|MT|59601|(406) 559-2202|http://www.well.church/
+o18306109093791|Buffalo Church|46.6209|-112.0217||3323 Dredge Dr|Helena|MT|59602|(406) 422-0466|http://www.buffalo.church/
+o188499107743622|Berean Baptist Church|46.6003|-112.0452|baptist|601 Wilder Ave|Helena|MT|59601|(406) 285-1631|http://www.bbchelena.org/
+o19721552696493|Christ Church Anglican|46.0029|-112.5109|episcopal|1200 Texas Ave|Butte|MT|59701|(406) 782-2877|https://cupofblessing.org
+o212955112276555|Capstone Church Helena|46.6372|-112.0205||4405 N Montana Ave|Helena|MT|59601|(406) 461-8192|http://capstonehelena.com/
+o216776923061350|Last Chance Chapel|46.6920|-112.1824||6240 Raven Rd|Helena|MT|59602|(406) 495-9250|http://lastchancechapel.org/
+o238469398736851|Apostolic Life Center UPC|46.7005|-112.0412|pentecostal|405 Griffin Rd|Helena|MT|59602|(406) 461-4522|http://www.alchelena.net/
+o241976609144450|Episcopal Diocese of Montana|46.5927|-112.0400|episcopal|515 N Park Ave|Helena|MT|59601|(406) 442-2230|https://diomontana.com/
+o246930667953379|Gateway Christian Fellowship|46.1269|-112.9506||300 E 4th St|Anaconda|MT|59711|(406) 563-3534|http://gatewaymt.com/
+o273181368242708|Christ the Redeemer|46.5927|-112.0417||311 Power St|Helena|MT|59601|(843) 855-0795
+o274741338227924|New Life Pentecostal Church|46.1271|-112.9405|pentecostal|921 Park Ave|Anaconda|MT|59711|(406) 561-3156|http://newlifepentecostalchurch.churchonline.net
+o43751312859137|Fresh Life Church - Helena|46.5952|-112.0369||802 Front St|Helena|MT|59601|(406) 257-3339|http://freshlife.church
+o46888189252594|Russian Orthodox Church|46.0086|-112.0958|orthodox|78 Wapiti Rd|Whitehall|MT|59759|(406) 287-9272
+o51229358130973|Victory Baptist Church|46.7287|-112.0216|baptist|8169 Avocet Dr|Helena|MT|59602|(406) 431-9408|http://www.ccbchelena.org/
+o63431644390166|Narrate Church|46.5902|-112.0401||325 N Park Ave|Helena|MT|59601|(406) 465-5869|http://www.narratechurch.org/
+o72812129993454|Headwaters Covenant Church|46.5995|-112.0513||1030 Choteau St|Helena|MT|59601|(406) 324-7273|http://www.helenaheadwaters.org/
+o88258529890342|Anaconda Revive Church|46.1256|-112.9486||416 E 5th St|Anaconda|MT|59711|(406) 563-7567
+o98451804907125|The Light of the World Church|46.5994|-112.0459||601 Euclid Ave Ste A&B|Helena|MT|59601|(626) 840-7762
 w259087775|Lincoln Community Methodist Church|46.9549|-112.6757|methodist||Lincoln|MT
-w324169998|Capital Baptist Fellowship|46.5862|-112.0376|baptist||Helena|MT
+w324169998|Capital Baptist Fellowship|46.5862|-112.0376|baptist|S Warren St|Helena|MT|59601|(406) 431-4258|http://www.capitalbaptistfellowship.com/
 w334895001|First Assembly of God|46.2423|-112.1231|pentecostal||Boulder|MT
 w334951366|Saint Catherine Catholic Church|46.2335|-112.1151|catholic|214 South Elder Street|Boulder|MT|59632|(406) 225-3222
 w334951368|Seventh Day Adventist Church|46.2331|-112.1211|adventist||Boulder|MT
-w334951369|First Baptist Church|46.2412|-112.1189|baptist||Boulder|MT
+w334951369|First Baptist Church|46.2412|-112.1189|baptist|107 W Hauser St|Boulder|MT|59632||http://BVBCMontana.com/
 w335232056|Holy Family Catholic Church|46.1325|-112.9545|catholic|217 West Pennsylvania Street|Anaconda|MT|59711|(406) 563-8406|https://www.anacondacatholiccommunity.com/
-w335262362|Saint Mark Episcopal Church|46.1252|-112.9541|episcopal||Anaconda|MT
-w335262365|Grace Baptist Church|46.1255|-112.9494|baptist||Anaconda|MT
+w335262362|Saint Mark Episcopal Church|46.1252|-112.9541|episcopal|601 Main St|Anaconda|MT|59711|(406) 563-3625|http://episcopalchurch.org/parish/st-marks-episcopal-church-anaconda-mt
+w335262365|Grace Baptist Church|46.1255|-112.9494|baptist|501 Cedar St|Anaconda|MT|59711|(406) 563-6632|http://www.anacondagbc.com
 w335262369|First Christian Church|46.1249|-112.9504|disciples||Anaconda|MT
-w335284857|First Baptist Church|46.1270|-112.9571|baptist||Anaconda|MT
-w335284866|Redeemer Lutheran Church|46.1292|-112.9723|lutheran||Anaconda|MT
+w335284857|First Baptist Church|46.1270|-112.9571|baptist|300 W 5th St|Anaconda|MT|59711|(406) 563-5186|http://www.firstb.org
+w335284866|Redeemer Lutheran Church|46.1292|-112.9723|lutheran|1321 W 5th St|Anaconda|MT|59711|(406) 797-7211
 w335284868|United Methodist Church|46.1283|-112.9517|methodist||Anaconda|MT
-w335284871|First Presbyterian Church|46.1276|-112.9532|presbyterian||Anaconda|MT
-w335381892|Church of Christ|46.1362|-112.9873|churchofchrist||Anaconda|MT
-w493738879|First Baptist Church of Montana|46.5890|-112.0350|baptist||Helena|MT
-w508716753|Mount Helena Community Church|46.6030|-112.0242|nondenom||Helena|MT
+w335284871|First Presbyterian Church|46.1276|-112.9532|presbyterian|319 Main St|Anaconda|MT|59711|(406) 563-6953|http://yellowstonepcusa.org/
+w335381892|Church of Christ|46.1362|-112.9873|churchofchrist|1 Stumptown Rd|Anaconda|MT|59711|(406) 563-7810|http://www.belgradechurchofchrist.com
+w493738879|First Baptist Church of Montana|46.5890|-112.0350|baptist|201 8th Ave|Helena|MT|59601|(406) 442-2090|http://www.fbcmontana.com
+w508716753|Mount Helena Community Church|46.6030|-112.0242|nondenom|1710 National Ave|Helena|MT|59601|(406) 449-7771|http://www.mounthelena.org/
 w637322865|Saint Mary Catholic Community|46.5936|-112.0110|catholic|1700 Missoula Avenue|Helena|MT|59601|(406) 442-5268|https://www.stmaryhelena.org/
-w637623937|Saint John's Lutheran Church|46.5961|-112.0271|lutheran||Helena|MT
-w734755116|Plymouth Congregational Church|46.5805|-112.0112|ucc||Helena|MT
+w637623937|Saint John's Lutheran Church|46.5961|-112.0271|lutheran|1000 Helena Ave|Helena|MT|59601|(406) 442-6270|http://www.helenastjohns.org/
+w734755116|Plymouth Congregational Church|46.5805|-112.0112|ucc|400 S Oakes St|Helena|MT|59601|(406) 442-9883|http://plymouthmontanaucc.org/
 w753162625|Emmanuel Church|46.5958|-112.0283|||Helena|MT
 w835950686|Our Lady of the Valley Catholic Church|46.6650|-112.0127|catholic|1502 Shirley Road|Helena|MT|59602|(406) 458-6114|https://www.olvmt.org/
-w884968140|Saint Patrick Catholic Church|46.0113|-112.5416|catholic|329 West Mercury Street|Butte|MT|59701|(406) 723-5407
-w885336299|Immaculate Conception Catholic Church|46.0164|-112.5554|catholic|North Western Avenue|Butte|MT||(406) 723-5407
+w884968140|Saint Patrick Catholic Church|46.0113|-112.5416|catholic|329 West Mercury Street|Butte|MT|59701|(406) 723-5407|https://www.Butteccn.org/
+w885336299|Immaculate Conception Catholic Church|46.0164|-112.5554|catholic|North Western Avenue|Butte|MT|59701|(406) 723-5407|http://Butteccn.org/
 w885346313|Butte Rescue Mission|46.0293|-112.5394|||Walkerville|MT
-w885352191|Trinity United Methodist Church|46.0255|-112.5361|methodist||Walkerville|MT
-w935117858|Assembly of God Church|46.3965|-112.7318|pentecostal||Deer Lodge|MT
+w885352191|Trinity United Methodist Church|46.0255|-112.5361|methodist|971 N Main St|Walkerville|MT|59701|(406) 723-7966
+w935117858|Assembly of God Church|46.3965|-112.7318|pentecostal|601 5th St|Deer Lodge|MT|59722|(406) 846-1056
 w960606768|Immaculate Conception Catholic Church|46.3965|-112.7301|catholic|605 Clark Street|Deer Lodge|MT|59722|(406) 846-4114|https://www.icdeerlodge.org/
 w960903199|Saint Thomas the Apostle Catholic Church|46.8677|-112.9587|catholic|108 Main Street|Helmville|MT|59843|(406) 793-5697
 w960910306|Saint Theodore Catholic Church|46.5981|-112.6002|catholic|200 Main Street West|Avon|MT|59713|(406) 846-4114|https://www.icdeerlodge.org/

@@ -1,9 +1,9 @@
 n11303865425|Methodist Church|39.0329|-90.6577|methodist||Batchtown|IL
 n3430895525|St. Anselm Church|39.2981|-90.6112|catholic|212 Oak Street|Kampsville|IL|62053
-n354050212|Asbury Church|39.6653|-90.1759|||Woodson|IL
-n354051538|Bethel Church|39.9512|-90.3415|||Bluff Springs|IL
+n354050212|Asbury Church|39.6653|-90.1759||1005 Asbury Rd|Woodson|IL|62650|(800) 782-5277
+n354051538|Bethel Church|39.9512|-90.3415|nazarene|13068 E Bethel Church Rd|Bluff Springs|IL|62611|(217) 323-4038
 n354051623|Bethany Baptist Church|39.1706|-90.4368|baptist||Jerseyville|IL
-n354052144|Bethel Church|39.1892|-90.2473|||Jerseyville|IL
+n354052144|Bethel Church|39.1892|-90.2473|baptist|29515 Kane Rd|Jerseyville|IL|62052|(618) 498-3190|http://www.betheljerseyville.com/
 n354052150|Bethel Church|39.3345|-90.0918|||Hettick|IL
 n354098694|Carrollton Ridge Church|39.4073|-90.7973|||Nebo|IL
 n354102651|Ebenezer Church|39.7855|-90.2538|||Jacksonville|IL
@@ -13,14 +13,14 @@ n354110581|Harts Prairie Church|39.5345|-90.0929|||Scottville|IL
 n354115140|Indian Creek Church|39.1992|-90.7021|||Hamburg|IL
 n354121108|New Hope Church|39.5579|-90.0294|||Franklin|IL
 n354121316|Mound Prairie Church|39.7925|-90.9799|||Beverly|IL
-n354123984|Martins Prairie Church|39.4837|-90.2826|||Roodhouse|IL
+n354123984|Martins Prairie Church|39.4837|-90.2826||800 NE 1300 St|Roodhouse|IL|62082
 n354128994|Panther Creek Church|39.5067|-90.0571|||Scottville|IL
-n354129011|Paradise Church|39.0925|-90.2071|||Jerseyville|IL
+n354129011|Paradise Church|39.0925|-90.2071|baptist|21417 Grange Hall Rd|Jerseyville|IL|62052|(618) 580-3298|http://www.paradise1852.org/
 n354132922|Providence Church|39.2906|-90.3148|||Carrollton|IL
 n354136695|Rubicon Church|39.3717|-90.1707|||Greenfield|IL
 n354143114|Sandy Creek Church|39.5645|-90.5198|||Glasgow|IL
-n354144459|Saint Peters Church|39.9009|-90.3985|||Hagener|IL
-n354145000|Saint Paul's Lutheran Church|39.8033|-90.4349|lutheran||Chapin|IL
+n354144459|Saint Peters Church|39.9009|-90.3985|lutheran|9876 St Peters Rd|Hagener|IL|62611|(217) 997-2289|http://www.StPetersArenzville.org/
+n354145000|Saint Paul's Lutheran Church|39.8033|-90.4349|lutheran|1930 St Pauls Church Rd|Chapin|IL|62628|(217) 472-7651|http://www.lcms.org/
 n354151057|Trinity Lutheran Church|39.8362|-90.4654|lutheran||Meredosia|IL
 n354156950|Summit Grove Church|39.2887|-90.6662|||Kampsville|IL
 n354158274|Woodburn Church|39.0142|-90.0107|||Bunker Hill|IL
@@ -30,145 +30,279 @@ n354185276|Holy Family Church|39.7088|-90.7148|||Griggsville|IL
 n354188030|Black Oak Church|39.5067|-90.8960|||Martinsburg|IL
 n354192126|Saint Marys Church|39.1123|-90.4735|||Fieldon|IL
 n354192180|Union Forest Church|39.0792|-90.4309|||Otterville|IL
-n354192767|Durbin Church|39.6148|-90.1246|||Franklin|IL
+n354192767|Durbin Church|39.6148|-90.1246|methodist|2546 Woodson Franklin Rd|Franklin|IL|62638|(217) 675-2644
 n354192814|East Union Church|39.5314|-90.2826|||Manchester|IL
 n354192930|Liberty Church|39.7389|-90.3279|||Jacksonville|IL
-n354193153|Youngblood Church|39.5640|-90.1425|||Murrayville|IL
-n354193656|Charity Church|39.3528|-90.2134|||Greenfield|IL
-n354193742|Saint Michaels Church|39.3439|-90.2201|||Greenfield|IL
+n354193153|Youngblood Church|39.5640|-90.1425|baptist|2449 Nortonville Rd|Murrayville|IL|62668|(217) 370-2212|http://youngbloodbaptist.org/
+n354193656|Charity Church|39.3528|-90.2134|baptist|101 Prairie St|Greenfield|IL|62044|(217) 368-2100
+n354193742|Saint Michaels Church|39.3439|-90.2201|catholic|1011 Chestnut|Greenfield|IL|62044|(217) 368-2081
 n354193918|Believers Church|39.2637|-90.4607|||Carrollton|IL
 n354193969|Oak Grove Church|39.4678|-90.4501|||White Hall|IL
 n354194024|Mount Gilead Church|39.2403|-90.4654|||Carrollton|IL
 n354194035|New Life Church|39.3823|-90.4087|||White Hall|IL
-n354194109|Richwoods Church|39.4837|-90.2357|||White Hall|IL
+n354194109|Richwoods Church|39.4837|-90.2357||1052 E Roodhouse Rd|White Hall|IL|62082
 n354194120|Pleasant Point Church|39.4056|-90.2115|||Greenfield|IL
 n354194505|Woodland Church|39.7742|-90.8848|||Baylis|IL
 n354194512|Fairmount Church|39.8159|-90.8376|||Perry|IL
-n354196733|Pleasant Hill Church|39.5392|-90.4301|||Alsey|IL
-n354196960|Bible Baptist Church|39.1087|-90.3309|baptist||Jerseyville|IL
+n354196733|Pleasant Hill Church|39.5392|-90.4301|baptist|122 IL-106|Alsey|IL|62082|(217) 742-3202|http://www.phbsbc.com/
+n354196960|Bible Baptist Church|39.1087|-90.3309|baptist|910 W County Rd|Jerseyville|IL|62052|(618) 498-6201
 n354196965|Bethel Church|39.0181|-90.3137|||Jerseyville|IL
-n354196980|Jerseyville Church of Christ|39.1373|-90.3398|churchofchrist||Jerseyville|IL
+n354196980|Jerseyville Church of Christ|39.1373|-90.3398|churchofchrist|24439 US Highway 67|Jerseyville|IL|62052|(618) 498-5609|https://www.jerseyvillechurchofchrist.com/
 n354197498|Mount Zion Church|39.7612|-90.3223|||Jacksonville|IL
 n354197579|Arcadia Church|39.8425|-90.2483|||Jacksonville|IL
 n354197621|Berea Church|39.8200|-90.0421|||Ashland|IL
 n354197677|Trinity Church|39.7528|-90.4862|||Bluffs|IL
 n354198202|Mount Pleasant Church|39.9498|-90.6868|||Mount Sterling|IL
-n354212848|First Baptist Church|39.9485|-90.2118|baptist||Virginia|IL
+n354212848|First Baptist Church|39.9485|-90.2118|baptist|140 E Washington St|Virginia|IL|62691|(217) 452-3644|http://www.fbcjc.org
 n354212859|Assembly of God Church|39.9484|-90.2079|pentecostal||Virginia|IL
-n354212863|Saint Lukes Catholic Church|39.9509|-90.2073|catholic||Virginia|IL
-n354212867|Virginia United Methodist Church|39.9417|-90.2121|methodist||Virginia|IL
-n354212871|First Presbyterian Church|39.9474|-90.2106|presbyterian||Virginia|IL
-n354212875|Grace Lutheran Church|39.9489|-90.2116|lutheran||Virginia|IL
+n354212863|Saint Lukes Catholic Church|39.9509|-90.2073|catholic|240 E Myrtle St|Virginia|IL|62691|(217) 452-7529|http://www.dio.org/parishes/st-luke-virginia.html
+n354212867|Virginia United Methodist Church|39.9417|-90.2121|methodist|401 E Broadway St|Virginia|IL|62691|(217) 452-3534|http://www.virginiailumc.org/
+n354212871|First Presbyterian Church|39.9474|-90.2106|presbyterian|281 E Hardin St|Virginia|IL|62691|(217) 452-3431|http://imkfpc.org
+n354212875|Grace Lutheran Church|39.9489|-90.2116|lutheran|261 S Main St|Virginia|IL|62691|(217) 452-7262
 n354217233|Saint Catherine Church|39.3103|-90.0784|||Hettick|IL
-n354217280|Mount Zion Church|39.1159|-90.1196|||Fidelity|IL
+n354217280|Mount Zion Church|39.1159|-90.1196|baptist|1467 Route 16|Fidelity|IL|62079|(618) 729-4295|http://www.mtzionpiasa.com/
 n354225757|Berean Church|39.5075|-90.0054|||Modesto|IL
-n354228881|First Christian Church|39.6089|-90.8079|disciples||Pittsfield|IL
-n354228887|Calvary Baptist Church|39.6060|-90.8135|baptist||Pittsfield|IL
+n354228881|First Christian Church|39.6089|-90.8079|disciples|225 N Memorial St|Pittsfield|IL|62363|(217) 285-4129|http://www.fccpittsfield.org/
+n354228887|Calvary Baptist Church|39.6060|-90.8135|baptist|180 S Franklin St|Pittsfield|IL|62363|(217) 285-4282|http://calvarypittsfield.com
 n354228896|First Baptist Church|39.6066|-90.8073|baptist||Pittsfield|IL
-n354228912|Church of Christ|39.6037|-90.8082|churchofchrist||Pittsfield|IL
-n354228938|Saint Marys Catholic Church|39.6081|-90.8032|catholic||Pittsfield|IL
+n354228912|Church of Christ|39.6037|-90.8082|churchofchrist|307 S Memorial St|Pittsfield|IL|62363|(713) 669-0137
+n354228938|Saint Marys Catholic Church|39.6081|-90.8032|catholic|226 E Adams St|Pittsfield|IL|62363|(217) 285-4321|http://stmaryspittsfield.org/
 n354230397|Church of the Nazarene|39.1198|-90.3237|nazarene||Jerseyville|IL
 n354230401|Community Christian Church|39.1206|-90.3251|||Jerseyville|IL
-n354230407|Delhi Baptist Church|39.0458|-90.2551|baptist||Jerseyville|IL
-n354230411|Dow Southern Baptist Church|39.0137|-90.3368|baptist||Elsah|IL
-n354230426|First Baptist Church of Jerseyville|39.1186|-90.3286|baptist||Jerseyville|IL
-n354230432|First Presbyterian Church|39.1153|-90.3245|presbyterian||Jerseyville|IL
+n354230407|Delhi Baptist Church|39.0458|-90.2551|baptist|18151 Church Ln|Jerseyville|IL|62052|(618) 885-5352|http://www.delhibaptistchurch.org/
+n354230411|Dow Southern Baptist Church|39.0137|-90.3368|baptist|24735 Dow Rd|Elsah|IL|62022|(618) 885-5029|https://www.sbc.net/
+n354230426|First Baptist Church of Jerseyville|39.1186|-90.3286|baptist|200 W Pearl St|Jerseyville|IL|62052|(618) 639-3602|http://Www.firstbaptistjerseyville.com/
+n354230432|First Presbyterian Church|39.1153|-90.3245|presbyterian|400 S State St|Jerseyville|IL|62052|(618) 498-5423|http://jcpresbyterians.org/
 n354230436|First Church of Christ Scientist|39.1164|-90.3273|||Jerseyville|IL
-n354230440|First United Methodist Church of Jerseyville|39.1070|-90.3297|methodist||Jerseyville|IL
+n354230440|First United Methodist Church of Jerseyville|39.1070|-90.3297|methodist|1200 S Liberty St|Jerseyville|IL|62052|(618) 498-2621|https://j1umc.com/
 n354230444|First Southern Baptist Church|39.1209|-90.3268|baptist||Jerseyville|IL
-n354230447|Gospel Assembly Church|39.1103|-90.3232|||Jerseyville|IL
+n354230447|Gospel Assembly Church|39.1103|-90.3232|||Jerseyville|IL||(618) 498-7356|http://www.gospelassembly.org/
 n354230802|Open Door Fellowship Church|39.1184|-90.3221|||Jerseyville|IL
 n354230804|Newbern Cumberland Presbyterian Church|39.0075|-90.3365|presbyterian||Elsah|IL
-n354230806|Saint Francis Xavier Church|39.1160|-90.3256|catholic||Jerseyville|IL
-n354231239|Holy Ghost Church|39.1207|-90.3300|catholic||Jerseyville|IL
+n354230806|Saint Francis Xavier Church|39.1160|-90.3256|catholic|506 S State St|Jerseyville|IL|62052|(618) 498-3518|https://jerseycountycatholicchurches.org/churches/st-francis-xavier/
+n354231239|Holy Ghost Church|39.1207|-90.3300|catholic|306 N Washington St|Jerseyville|IL|62052|(618) 498-3416|https://jerseycountycatholicchurches.org/churches/holy-ghost/
 n354231240|Victory Baptist Church|39.1198|-90.3357|baptist||Jerseyville|IL
-n354231252|Hope Lutheran Church|39.1275|-90.3323|lutheran||Jerseyville|IL
-n354253724|Saint Johns Catholic Church|39.1759|-90.1421|catholic||Medora|IL
-n354253729|Kane Baptist Church|39.1887|-90.3529|baptist||Kane|IL
+n354231252|Hope Lutheran Church|39.1275|-90.3323|lutheran|1009 N State St|Jerseyville|IL|62052|(618) 498-3423|http://hopejerseyville.com
+n354253724|Saint Johns Catholic Church|39.1759|-90.1421|catholic|203 N Main St|Medora|IL|62063|(618) 729-9905
+n354253729|Kane Baptist Church|39.1887|-90.3529|baptist|163 S Main St|Kane|IL|62054|(217) 942-5196
 n354254947|Saint Bartholomew Church|39.5859|-90.2535|||Murrayville|IL
-n354254983|Murrayville Baptist Church|39.5795|-90.2521|baptist||Murrayville|IL
-n354254989|Murrayville United Methodist Church|39.5801|-90.2521|methodist||Murrayville|IL
-n354259763|Emmanuel Baptist Church|39.4821|-90.3662|baptist||Roodhouse|IL
-n354259770|First Baptist Church|39.4825|-90.3713|baptist||Roodhouse|IL
-n354259839|First Christian Church|39.4384|-90.4038|disciples||White Hall|IL
+n354254983|Murrayville Baptist Church|39.5795|-90.2521|baptist|508 Main St|Murrayville|IL|62668|(217) 882-3851|http://sandycreekbaptist.us
+n354254989|Murrayville United Methodist Church|39.5801|-90.2521|methodist|504 Main St|Murrayville|IL|62668|(217) 882-4041
+n354259763|Emmanuel Baptist Church|39.4821|-90.3662|baptist|334 E Franklin St|Roodhouse|IL|62082|(217) 801-0046|http://emmanuel-baptist-church.com
+n354259770|First Baptist Church|39.4825|-90.3713|baptist|220 Worcester St|Roodhouse|IL|62082|(217) 320-1982|http://www.abc-usa.org/
+n354259839|First Christian Church|39.4384|-90.4038|disciples|201 N Main St|White Hall|IL|62092|(217) 374-2927
 n354265002|Salem Evangelical Lutheran Church|39.7314|-90.2271|lutheran||Jacksonville|IL
-n354265008|Our Saviours Roman Catholic Church|39.7347|-90.2211|catholic||Jacksonville|IL
-n354265014|Trinity Episcopal Church|39.7340|-90.2336|episcopal||Jacksonville|IL
-n354265025|Mount Emory Baptist Church|39.7306|-90.2337|baptist||Jacksonville|IL
+n354265008|Our Saviours Roman Catholic Church|39.7347|-90.2211|catholic|453 E State St|Jacksonville|IL|62650|(217) 245-6184|http://www.oursaviourparish.org/
+n354265014|Trinity Episcopal Church|39.7340|-90.2336|episcopal|359 W State St|Jacksonville|IL|62650|(217) 245-5901|http://www.trinitychurchjax.org/
+n354265025|Mount Emory Baptist Church|39.7306|-90.2337|baptist|424 S Church St|Jacksonville|IL|62650|(217) 243-1944|http://www.mtemory.org/
 n354265038|House Of Worship|39.7352|-90.2349|||Jacksonville|IL
-n354265077|Westminster Presbyterian Church|39.7328|-90.2412|presbyterian||Jacksonville|IL
-n354265321|Bethel African Methodist Episcopal Church|39.7431|-90.2248|methodist||Jacksonville|IL
+n354265077|Westminster Presbyterian Church|39.7328|-90.2412|presbyterian|870 W College Ave|Jacksonville|IL|62650|(217) 245-4189|http://www.firstpresjax.org/
+n354265321|Bethel African Methodist Episcopal Church|39.7431|-90.2248|methodist|905 N Clay Ave|Jacksonville|IL|62650|(217) 243-1175|http://ame-church.com/
 n354265328|Brooklyn United Methodist Church|39.7248|-90.2268|methodist||Jacksonville|IL
-n354265343|First Christian Church|39.7400|-90.2239|disciples||Jacksonville|IL
-n354265350|Central Christian Church|39.7322|-90.2336|||Jacksonville|IL
-n354265356|Christ Lutheran Church|39.7353|-90.2523|lutheran||Jacksonville|IL
-n354265363|Grace United Methodist Church|39.7339|-90.2346|methodist||Jacksonville|IL
-n354265443|Calvary Baptist Church|39.7434|-90.2298|baptist||Jacksonville|IL
-n354265453|Centenary United Methodist Church|39.7339|-90.2257|methodist||Jacksonville|IL
-n354276644|Trinity Lutheran Church|39.7527|-90.4861|lutheran||Bluffs|IL
-n354279497|Ashland United Methodist Church|39.8884|-90.0096|methodist||Ashland|IL
-n354279509|Saint Augustine Catholic Church|39.8901|-90.0154|catholic||Ashland|IL
+n354265343|First Christian Church|39.7400|-90.2239|disciples||Jacksonville|IL||(217) 243-6445
+n354265350|Central Christian Church|39.7322|-90.2336||359 W College Ave|Jacksonville|IL|62650|(217) 243-7461|http://www.centralchristianjax.com/
+n354265356|Christ Lutheran Church|39.7353|-90.2523|lutheran|104 Finley St|Jacksonville|IL|62650|(217) 245-0180
+n354265363|Grace United Methodist Church|39.7339|-90.2346|methodist|400 W Morgan St # 2422|Jacksonville|IL|62650|(217) 245-9521|https://www.peopleofgrace.org
+n354265443|Calvary Baptist Church|39.7434|-90.2298|baptist|859 N Main St|Jacksonville|IL|62650|(217) 243-4749|http://calvarybaptistchurch.com
+n354265453|Centenary United Methodist Church|39.7339|-90.2257|methodist|331 E State St|Jacksonville|IL|62650|(217) 245-8417|http://www.jaxcentenary.org/
+n354276644|Trinity Lutheran Church|39.7527|-90.4861|lutheran|1585 Trinity Rd|Bluffs|IL|62621|(217) 754-3517|http://www.trinitylutheranchurch.com
+n354279497|Ashland United Methodist Church|39.8884|-90.0096|methodist|300 W Editor St|Ashland|IL|62612|(217) 476-8858|http://ashlandunitedmethodist.placeweb.site
+n354279509|Saint Augustine Catholic Church|39.8901|-90.0154|catholic|800 W Main St|Ashland|IL|62612|(217) 476-8856|http://www.staugustineashland.org/
 n354279515|First Church of God|39.8875|-90.0057|pentecostal||Ashland|IL
-n354279947|Concord United Methodist Church|39.8166|-90.3696|methodist||Concord|IL
-n354279975|Concord Christian Church|39.8146|-90.3707|||Concord|IL
-n354280106|Ashland Church of Christ|39.8875|-90.0101|churchofchrist||Ashland|IL
-n354280417|First Baptist Church|39.8339|-90.5576|baptist||Meredosia|IL
+n354279947|Concord United Methodist Church|39.8166|-90.3696|methodist|207 E Main St|Concord|IL|62631|(217) 457-2532
+n354279975|Concord Christian Church|39.8146|-90.3707||201 Morgan St|Concord|IL|62631
+n354280106|Ashland Church of Christ|39.8875|-90.0101|churchofchrist|320 W Washington St|Ashland|IL|62612|(217) 476-3333|https://ailcc.churchcenter.com/home
+n354280417|First Baptist Church|39.8339|-90.5576|baptist|222 Marion St|Meredosia|IL|62665|(217) 584-1486|http://fbctyler.org
 n354280424|Bluffs United Methodist Church|39.7519|-90.5354|methodist||Bluffs|IL
 n354280430|Saint John's Lutheran Church|39.7512|-90.5365|lutheran||Bluffs|IL
 n354280436|Saint Patrick Catholic Church|39.7513|-90.5378|catholic||Bluffs|IL
-n354281101|Holy Family Catholic Church|39.9895|-90.7715|catholic||Mount Sterling|IL
+n354281101|Holy Family Catholic Church|39.9895|-90.7715|catholic|401 W North St|Mount Sterling|IL|62353|(217) 773-3233|http://www.smseagle.org/holyfamilychurch
 n358030248|First United Church|39.0231|-90.9838|||Troy|MO
 n358032782|Holiness Church|39.0842|-90.9821|pentecostal||Silex|MO
-n358037750|New Galilee Church|39.0025|-90.8685|||Fountain N' Lakes|MO
-n358046723|Ramsey Creek Church|39.2937|-90.9151|||Clarksville|MO
-n358051773|New Hope Baptist Church|39.1387|-90.8643|baptist||Elsberry|MO
-n358051996|Corinth Church|39.0542|-90.7557|||Foley|MO
+n358037750|New Galilee Church|39.0025|-90.8685||1769 E Hwy 47|Fountain N' Lakes|MO|63389|(636) 528-7268|http://www.newgalilee.org/
+n358046723|Ramsey Creek Church|39.2937|-90.9151|baptist|20389 MO-W|Clarksville|MO|63336|(573) 973-1018|http://www.ramseycreek.org/
+n358051773|New Hope Baptist Church|39.1387|-90.8643|baptist|11 Cardinal Ln|Elsberry|MO|63343|(573) 898-2236|https://newhopeacademy.org
+n358051996|Corinth Church|39.0542|-90.7557||324 McIntosh Hill Rd|Foley|MO|63347|(636) 662-2399
 n358052223|Mill Creek Church|39.1559|-90.9857|||Silex|MO
-n358052275|New Salem Church|39.0300|-90.8154|||Foley|MO
-n358052460|Smith Chapel|39.2162|-90.8771|||Elsberry|MO
-n358052472|Star Hope Church|39.1167|-90.7751|||Elsberry|MO
+n358052275|New Salem Church|39.0300|-90.8154|baptist|1383 Mo-EE|Foley|MO|63389|(636) 668-8108|http://www.nsbcwinfield.com/
+n358052460|Smith Chapel|39.2162|-90.8771|methodist|1866 Highway CC|Elsberry|MO|63343|(573) 898-3600|http://www.moumethodist.org/churchdetail/697297
+n358052472|Star Hope Church|39.1167|-90.7751|baptist|1953 N Highway 79|Elsberry|MO|63343|(573) 898-6077|http://www.StarHope.Church/
 n358054494|Corinth Church|39.3345|-90.9782|||Clarksville|MO
 n358084726|Sacred Heart Catholic Church|39.1639|-90.7892|catholic|714 Lincoln Street|Elsberry|MO|63343|(573) 898-2202|https://sacredheartparishelsberry.org/
-n3809996268|Shipman United Methodist Church|39.1178|-90.0416|methodist||Shipman|IL
-n4403513077|Methodist Church|39.2988|-90.4074|methodist|426 Maple Street|Carrollton|IL|62016||https://www.umc.org/find-a-church/church?id=47810&distance=0.419938413215955
-n4534210794|First Christian Church|39.7005|-90.2282|disciples|2106 South Main Street|South Jacksonville|IL|62650
+n3809996268|Shipman United Methodist Church|39.1178|-90.0416|methodist|278 Keating St|Shipman|IL|62685|(618) 836-5891|http://shipmanumc.org/
+n4403513077|Methodist Church|39.2988|-90.4074|methodist|426 Maple Street|Carrollton|IL|62016|(217) 942-3445|https://www.umc.org/find-a-church/church?id=47810&distance=0.419938413215955
+n4534210794|First Christian Church|39.7005|-90.2282|disciples|2106 South Main Street|South Jacksonville|IL|62650|(217) 243-6445|http://www.1c.church/
 n7287003824|Beverly United Methodist Church|39.7958|-90.9915|methodist||Beverly|IL
 n7425725409|First Assembly of God|39.1138|-90.3354|pentecostal||Jerseyville|IL
-n8272489345|Milton Christian Church|39.5637|-90.6473||247 Pittsfield Street|Milton|IL|62352|(217) 723-4034
-w103713950|First Baptist Church|39.4371|-90.4051|baptist||White Hall|IL
-w103719316|White Hall Pentecostal Church|39.4415|-90.3992|pentecostal||White Hall|IL
-w104146126|New Life Church|39.4440|-90.3927|||White Hall|IL
-w104147500|All Saints Catholic Church|39.4344|-90.4041|catholic||White Hall|IL
-w104154950|Calvary Baptist Church|39.4392|-90.4016|baptist||White Hall|IL
+n8272489345|Milton Christian Church|39.5637|-90.6473||247 Pittsfield Street|Milton|IL|62352|(217) 723-4034|http://Www.miltonchristian.com/
+o105370478713558|Winchester United Methodist Church Winchester Illinois|39.6307|-90.4543|methodist|20 N Walnut St|Winchester|IL|62694|(217) 742-3610|http://winchesterilumc.org/
+o108541821473766|New Beginnings Christian Fellowship|39.8930|-90.0055|baptist|201 E Buchanan St|Ashland|IL|62612|(815) 355-2083|http://www.newbeginningschristianfellowship.net/
+o108851383728638|Sandridge Baptist Church|39.6008|-90.5052|baptist|539 Moore Rd|Winchester|IL|62694
+o111792705437127|Crossroads Community Church of Brighton|39.0414|-90.1440|nondenom|305 N Maple St|Brighton|IL|62012|(618) 372-8844|http://www.brightoncrossroads.org/
+o114207785519290|St. Paul Lutheran Church|39.1554|-90.6202|lutheran|200 S County Rd|Hardin|IL|62047
+o115662208202262|Country Bible Church|39.0142|-90.0111|nondenom|1068 Huette Rd|Bunker Hill|IL|62014|(618) 593-3396
+o116137881099901|First Church of Christ Scientist|39.7351|-90.2350||424 W Court St|Jacksonville|IL|62650
+o117183223107286|Sandy Creek Baptist Associates|39.5869|-90.2482|baptist|215 Cunningham St|Murrayville|IL|62668|(217) 882-2231|http://sandycreekbaptist.us/
+o117786340864428|Bethlehem Tabernacle|39.3435|-90.2130||605 Chestnut St|Greenfield|IL|62044|(217) 368-2042|http://www.upci.org
+o118077046603237|Detroit Christian Church|39.6200|-90.6814||400 Main St|Detroit|IL|62363|(217) 407-1812
+o119485486659470|Rosedale United Methodist Church|39.0410|-90.5427|methodist||Rosedale|IL
+o120983111428460|Mt Sterling First United Methodist|39.9848|-90.7651|methodist|120 S Capitol Ave|Mt Sterling|IL|62353|(217) 773-2047|http://www.umc.org/
+o123462962149972|Apostolic Pentecostal Church Elsberry|39.1766|-90.7891|pentecostal|394 Lovelace Ln|Elsberry|MO|63343|(573) 898-5529|http://www.upci.org
+o124659366459122|Liter Baptist Church|39.8532|-90.2014|baptist|2264 Chestnut St|Jacksonville|IL|62650|(217) 886-2217|http://www.abc-usa.org/
+o130928693050580|Cornerstone Independent Church|39.5655|-90.6542||825 Blue St|Milton|IL|62363||https://www.cornerstone-independent-church.org/contact-us/
+o132114012330820|First Baptist Church|39.8879|-90.0123|baptist|221 W Washington St|Ashland|IL|62612|(217) 476-3678|http://fbctyler.org
+o132206992871208|Spirit of Faith Faith Center|39.7398|-90.2282||105 E Dunlap St|Jacksonville|IL|62650|(217) 243-1047|http://spiritoffaithministries.com
+o13705094794052|Calvary Baptist Church|39.0477|-90.0131|baptist|3469 Chestnut St|Bunker Hill|IL|62014|(618) 278-4544|http://www.calvarybaptistchurch.com
+o138115309862616|First Baptist Church|39.9848|-90.7630|baptist|140 E Main St|Mt Sterling|IL|62353|(217) 773-3562|http://www.abc-usa.org
+o140790473425347|St John the Evangelist Catholic Church|39.3006|-90.4039|catholic|414 3rd St|Carrollton|IL|62016|(217) 942-3551|http://www.stjohntheevangelistcarrollton.com/
+o144758059980092|The Crossing|39.7244|-90.2389||803 S Diamond St|Jacksonville|IL|62650|(217) 203-6443|http://www.thecrossing.net/
+o1457330628030|Literberry Christian Church|39.8529|-90.2015||2263 West St|Jacksonville|IL|62660|(217) 886-2543|http://libertychristianchurch.com
+o146097685750267|First Baptist Church|39.3031|-90.4078|baptist|203 Fifth St|Carrollton|IL|62016|(217) 942-6633|http://carrolltonfbc.org/
+o150145861217362|LifePoint Church Carrollton|39.2971|-90.4063||703 Fourth St|Carrollton|IL|62016|(217) 942-6274|https://lifepointcarrollton.com/im-new-here/times-directions
+o150381836762484|Peace United Church of Christ|39.1180|-90.3570|ucc|23098 Glenda Ave|Jerseyville|IL|62052|(618) 498-2262|http://www.ucc.org
+o150410661231551|Lynnville Christian Church - Disciples of Christ|39.6871|-90.3448|disciples|32 Albion St|Jacksonville|IL|62650|(217) 473-9259|http://www.disciples.org/congregation/listing/lynnville-christian-church/claim
+o152623500002237|Redeemer Church|39.0554|-90.9848||181 Davis Rd|Troy|MO|63379|(636) 699-0774|http://redeemertroy.com/
+o152631107546441|Versailles Christian Church Illinois|39.8857|-90.6581||401 N Maple St|Versailles|IL|62378|(217) 225-3549
+o155206674546259|Charity Southern Baptist Church|39.3464|-90.2142|baptist|267 Prairie St|Greenfield|IL|62044|(217) 368-2100
+o156853521180510|Zion Lutheran Church|39.1185|-90.0464|lutheran|238 Virginia St|Shipman|IL|62685|(618) 836-5575
+o160074626072061|Pittsfield Campus Church|39.6067|-90.8074||104 S Memorial St|Pittsfield|IL|62363|(217) 730-2533|http://www.columbusroad.org/Pittsfield
+o162120121019438|House of Worship Cogic|39.7351|-90.2350|pentecostal|424 W Court St|Jacksonville|IL|62650|(217) 479-8272
+o165217514017382|Woodburn Bible Church|39.0483|-90.0110|nondenom|7318 Walnut St|Bunker Hill|IL|62014|(618) 278-4230|http://www.woodburnbiblechurch.org/
+o167197656351199|Community Temple Cogic|39.7401|-90.2239|pentecostal|710 N Clay Ave|Jacksonville|IL|62650|(217) 245-0262|https://community-temple-cogic.hub.biz
+o169122386877938|Jacksonville Bible Church|39.7403|-90.2539|nondenom|403 Finley St|Jacksonville|IL|62650|(217) 718-3164|http://www.jbchurch.org/
+o169407950191697|Trinity Ev. Lutheran Church|39.8774|-90.3710|lutheran|200 W Frederick St|Arenzville|IL|62611|(217) 997-5535|http://trinityarenzville.org/
+o17091304163494|Church of Christ at Brighton|39.0401|-90.1421|churchofchrist|106 North St|Brighton|IL|62012
+o17162942532362|Congregational Church UCC|39.7330|-90.2360|ucc|520 W College Ave|Jacksonville|IL|62650|(217) 245-8213|http://jaxucc.org/
+o172741763341004|Faith Baptist Church SBC|39.2920|-90.4038|baptist|1026 3rd St|Carrollton|IL|62016|(217) 942-5115
+o173069332659867|St Alphonsus Catholic Church|39.0483|-90.1415|catholic|918 N Main St|Brighton|IL|62012|(618) 372-3352|http://sap-brighton.org/
+o17640337531495|St John's Lutheran Church|39.6257|-90.4578|lutheran|112 W Walker St|Winchester|IL|62694|(217) 754-3611
+o176426577242307|Pittsfield United Methodist Church|39.6088|-90.8044|methodist|222 N Monroe St|Pittsfield|IL|62363|(217) 285-9613|http://pittsfieldumc.com/
+o182559664210917|First Baptist Church of Brighton|39.0417|-90.1452|baptist|304 N Maple St|Brighton|IL|62012|(618) 372-3201|http://fbcbrighton.org/
+o182716501460474|Lord's Congregation|39.7233|-90.2811||2248 W Morton Ave|Jacksonville|IL|62650|(217) 243-5579|http://mytlcchurch.org/
+o183774541393004|Chesterfield Bible Church|39.2559|-90.0630|nondenom|106 Dunn St|Chesterfield|IL|62630|(618) 753-3128
+o188155510332663|Go Church|39.7250|-90.2318||767 S West St|Jacksonville|IL|62650|(217) 243-1355|http://www.gochurchjax.com/
+o188202319004122|First Baptist Church|39.8845|-90.6586|baptist|111 W 1st St|Versailles|IL|62378|(217) 225-3555|http://www.abc-usa.org
+o188515288449270|Jacksonville Church of Christ|39.7215|-90.2861|churchofchrist|2365 W Morton Ave|Jacksonville|IL|62650|(217) 245-5001|http://www.church-of-christ.org
+o189092784707661|The Pantry at FBCJax|39.7300|-90.2579||1701 Mound Rd|Jacksonville|IL|62650|(217) 245-6119|http://www.jacksonvillefirstbaptist.org/
+o189511578186294|Hope City Ministries|39.6069|-90.8062||108 W Washington St|Pittsfield|IL|62363
+o195149650564398|Annie Merner Chapel|39.7328|-90.2240||428 E College Ave|Jacksonville|IL|62650|(217) 883-1004|http://thechapel.me/
+o196272346113226|Lighthouse Baptist Church|39.7364|-90.2243|baptist|310 N Clay Ave|Jacksonville|IL|62650|(217) 245-0287
+o196445242106241|Alsey Baptist Church|39.5600|-90.4335|baptist|155 Church Blvd|Alsey|IL|62610|(217) 742-3908|http://www.superpages.com/bp/alsey-il/alsey-baptist-church-L2074253659.htm
+o19812149095011|Open Door House of Praise|39.1143|-90.3117||512 June St|Jerseyville|IL|62052|(618) 498-5432|http://chamberofcommerce.com
+o199469801658342|Life Family Church|39.9709|-90.2793||16607 IL Route 125|Virginia|IL|62691|(217) 452-7979|http://www.lifefamily.church/
+o200742001145128|Chapin Christian Church|39.7676|-90.4025||512 Poplar St|Chapin|IL|62628|(217) 472-7371|http://www.chapinchristianchurch.com
+o208668321024934|Griggsville Nazarene Church|39.7086|-90.7250|nazarene|106 E Quincy St|Griggsville|IL|62340|(217) 473-8915
+o209338018312060|First Fruits MBTC|39.1148|-90.2725||28251 State Highway 16|Jerseyville|IL|62052|(618) 212-8366|http://missionteens.com/
+o210748461020236|Elsberry First Baptist Church|39.1672|-90.7865|baptist|401 N 5th St|Elsberry|MO|63343|(573) 898-2293|http://www.firstbaptistelsberry.com/
+o210763281466629|Fieldon United Church of Christ|39.1071|-90.4991|ucc|205 S 1st St|Fieldon|IL|62031|(618) 376-4641|http://www.fieldonucc.org/
+o212572767568364|Harvest Temple UPCI|39.7278|-90.2290|pentecostal|530 S Main St|Jacksonville|IL|62650|(217) 243-7050|http://www.harvesttempleupci.org/
+o214482705287764|Barrow Baptist Church|39.5060|-90.4021|baptist|1496 NE 160 Ave|Roodhouse|IL|62082|(217) 248-7503
+o218006151335941|Mt. Pleasant Baptist Church|39.1747|-90.1432|baptist|107 Jefferson St|Medora|IL|62063|(618) 729-3821|http://www.mtpleasantmedora.com/
+o219893651848406|Presbyterian Church|39.3002|-90.4093|presbyterian|431 S 6th St|Carrollton|IL|62016|(217) 942-6808|http://www.pcusa.org/
+o22013380614111|Grace Baptist Church|39.6297|-90.4533|baptist|100 E Cherry St|Winchester|IL|62694|(217) 742-3382
+o221816341345976|Presbyterian Church of Christ|39.9864|-90.7638|churchofchrist|101 E North St|Mt Sterling|IL|62353|(217) 773-3876|http://www.pccms.org/
+o222364280036823|House of Restoration|39.4823|-90.3720||208 W Franklin St|Roodhouse|IL|62082|(217) 883-1523|https://www.houseofrestorationchurch.org/
+o222389141315273|Bright Star Parish|39.7081|-90.7254|methodist|115 S Stanford St|Griggsville|IL|62340|(217) 833-2575
+o223090617473676|St John's United Church Of Christ|39.0400|-90.1445|ucc|216 North St|Brighton|IL|62012|(618) 372-3737|http://www.stjohnsbrighton.churchtrac.com/
+o228115627998380|Roodhouse Pentecostal Church|39.4862|-90.3736|pentecostal||Roodhouse|IL
+o229415084268048|New Life Church|39.9603|-90.2043||20090 Garner Rd|Virginia|IL|62691|(217) 452-3992|http://www.newlifevirginia.org/
+o22952272822208|St John's Lutheran Church|39.2946|-90.6113|lutheran|316 St Louis Ave|Kampsville|IL|62053|(618) 653-4649|http://stjohnsdsm.org
+o229568313200975|First Christian Church|39.1645|-90.7859|disciples|101 N 6th St|Elsberry|MO|63343|(573) 898-2681|http://fcclife.me
+o229657793161108|Piasa United Methodist Church, Piasa, IL|39.1160|-90.1270|methodist|1021 Route 16|Piasa|IL|62079
+o23025208749205|Arenzville United Methodist|39.8769|-90.3687|methodist|202 E Frederick St|Arenzville|IL|62611|(217) 997-2347
+o231446184793983|Westfair Baptist Church|39.7369|-90.2656|baptist|1815 W Lafayette Ave|Jacksonville|IL|62650|(217) 243-5429|http://www.youtube.com/@westfairministries
+o233576538241923|Mt. Pleasant Baptist Church|39.1141|-90.3200|baptist|107 N Jefferson St|Jerseyville|IL|62063|(618) 729-3821|http://www.mtpleasantmedora.com/
+o236141260330817|Crossing Church - Pike County|39.6759|-90.7641||28842 State Highway 107|Griggsville|IL|62340|(217) 833-2766
+o237331717601049|United Methodist Church|39.4389|-90.4037|methodist|239 N Main St|White Hall|IL|62092|(217) 374-2528|http://christumcwh.org/
+o241586585116525|Northern Methodist Episcopal Church of Clarksville|39.3671|-90.9041|methodist||Clarksville|MO
+o241894842838234|Millcreek Baptist Church|39.1568|-90.9852|baptist|645 Millcreek Church Rd|Silex|MO|63377|(573) 384-5118|http://www.millcreekbaptistmo.org/
+o243692080414212|St Paul United Methodist Church|39.0422|-90.1410|methodist|401 N Main St|Brighton|IL|62012|(618) 372-3255|http://www.stpaulbrighton.org/
+o246092975762221|Bluff Spring United Methodist Church|39.9805|-90.3447|methodist||Bluff Springs|IL
+o250449167695321|Our Redeemer Lutheran Church|39.7245|-90.2679|lutheran|405 Massey Ln|Jacksonville|IL|62650|(217) 243-3939|https://www.orlcjaxil.org/
+o250533011946810|Oxville United Methodist Church|39.7051|-90.5616|methodist|482 Phillips Ferry Rd|Bluffs|IL|62621
+o252386596679957|1st Presbyterian Church of Brighton|39.0423|-90.1418|presbyterian|402 N Main St|Brighton|IL|62012|(618) 372-8241
+o254591571777655|Jacksonville Deaf Bible Church|39.7374|-90.2641|nondenom|1815 W Lafayette Ave|Jacksonville|IL|62650|(217) 408-2158
+o257117440239106|United Methodist Church of Perry|39.7816|-90.7446|methodist|106 E South St|Perry|IL|62362|(217) 236-9931
+o258543103148959|LIFE Church of Jacksonville|39.7526|-90.2371||520 Nazarene Rd|Jacksonville|IL|62650|(217) 243-5096|http://Lifechurchil.org/
+o258839772530930|Cell Tech|39.9838|-90.7548||441 E Main St|Mount Sterling|IL|62353|(217) 773-2553|http://www.checkcelltech.com
+o259039092007217|Grace Baptist Church|39.6263|-90.8091|baptist|1500 Lakeview Heights|Pittsfield|IL|62363|(217) 285-5230|http://gbcpittsfield.com/
+o263151434272041|Sacred Heart Parish Hall|39.6229|-90.0437|catholic|420 Wyatt Ave|Franklin|IL|62638|(217) 675-2631|http://quadpastoralunit.com/
+o265003458506413|Church of the Nazarene|39.6067|-90.8085|nazarene|227 W Washington St|Pittsfield|IL|62363|(217) 285-4091|http://www.pittsfieldnazarene.church/
+o267036794881075|Grafton Full Gospel Church|39.0008|-90.3985|pentecostal|15065 Elm St|Grafton|IL|62037|(618) 786-3474|http://www.graftonfullgospelchurch.org/
+o269502185755202|Batchtown Cornerstone Church|39.0329|-90.6577||Batchtown Rd. & Mississippi Rd.|Batchtown|IL|62006
+o270317532136709|Christ Centered Church|39.0707|-90.9746||2221 Alexandria Crossing|Troy|MO|63379|(636) 283-0273|http://www.c3troy.com/
+o272442961745265|Wesley Chapel United Methodist Church|39.7090|-90.3284|methodist|1447 Merritt Rd|Jacksonville|IL|62650|(217) 245-7312|http://wesleychapeljax.com/
+o272466228663407|Chambersburg Christian Church|39.8160|-90.6578||102 Main St|Chambersburg|IL|62323|(217) 327-4373|https://vmchurches.org/c/chambersburg-christian-church/
+o272699827459957|Virginia Church Of Christ|39.9489|-90.2093|churchofchrist|282 E Beardstown St|Virginia|IL|62691|(217) 452-7440
+o273809126166986|Cross Church|39.3585|-90.0373||679 Boy Scout Road|Hettick|IL|62649|(217) 854-2837|http://www.thecrossmatters.org
+o274702849438069|Greenfield United Methodist Church|39.3444|-90.2138|methodist|400 Prairie St|Greenfield|IL|62044|(217) 368-2366|http://www.umc.org/
+o276341129696054|Our Redeemer Lutheran Church|39.3032|-90.4106|lutheran|208 Seventh St|Carrollton|IL|62016|(217) 942-3168|http://our-redeemer-lutheran-church.org/
+o280118330934775|Gates To Glory Ministries|39.5934|-90.2967||490 Thady Rd|Murrayville|IL|62668||https://www.nonprofitfacts.com/IL/Bible-Way-Association-Gates-To-Glory...
+o31778950319533|Otterville Southern Baptist|39.0510|-90.3980|baptist|103 Main St|Otterville|IL|62052|(618) 498-2204|http://www.ottervillesbc.com/
+o31820397204536|Souls Harbor Apostolic Church|39.4764|-90.3739|pentecostal|1003 Thompson St|Roodhouse|IL|62082|(217) 730-4814
+o35846229882149|Eldred Baptist Church|39.2882|-90.5570|baptist|233 Cedar St|Eldred|IL|62027|(217) 983-2841|http://eldredbaptistchurch.com/
+o36809063698562|Faith Temple Pentecostal Church|39.1344|-90.3379|pentecostal|24263 U.S. Hwy 67|Jerseyville|IL|62052|(618) 498-4544
+o37244905225423|St. Barbara|39.0354|-90.6570|catholic|104 Hanna Ave|Batchtown|IL|62006
+o39941476176181|Charity Christian Center|39.1012|-90.3233|||Jerseyville|IL|62052|(618) 498-4756
+o50342388691217|Rockbridge Methodist Church|39.2706|-90.2016|methodist|222 Olive St|Rockbridge|IL|62081|(217) 368-2366
+o52606476264343|Franklin United Methodist Church|39.6225|-90.0466|methodist|102 State St|Franklin|IL|62638|(217) 675-2644|http://www.franklinhigh.com
+o55982857791033|Baylis Baptist Church|39.7275|-90.9111|baptist|410 Second St|Baylis|IL|62314|(217) 430-3139|http://www.youtube.com/@BaylisBaptistChurch
+o58249683212354|Faith Tabernacle Church|39.7423|-90.2485|pentecostal|571 Sandusky St|Jacksonville|IL|62650|(217) 245-2903|http://faithtabernacle.org.ng
+o59412801107140|Auburn Presbyterian Church|39.1252|-90.9742|presbyterian|59 Auburn Church Rd|Elsberry|MO|63343|(573) 384-6302|http://www.pcusa.org
+o59897541162816|St. Francis of Assisi Parish|39.1577|-90.6192|catholic|304 French St|Hardin|IL|62047|(618) 576-2628|http://sfacalhoun.com/
+o65021539323569|Eastland Baptist Church|39.1163|-90.2954|baptist|23027 Cherry Ln|Jerseyville|IL|62052|(618) 498-6819
+o65132603008462|Clarksville United Methodist Church|39.3708|-90.9053|methodist|101 N 2nd St|Clarksville|MO|63336|(573) 754-4412|http://cumclamo.org/
+o6591042838249|City Church|39.7083|-90.2276||129 E Vandalia Rd|South Jacksonville|IL|62650|(217) 245-9197|http://www.citychurchjaxil.com/
+o6606759197452|Cornerstone Baptist Church|39.6369|-90.4597|baptist|226 Cornerstone Dr|Winchester|IL|62694|(217) 742-8000|http://www.cornerstonewinchester.org/
+o68124617047881|Church of Christ (Perry, Illinois)|39.7830|-90.7454|churchofchrist||Perry|IL|||http://en.wikipedia.org/wiki/index.html
+o69095775271220|Belleview Community Church|39.3513|-90.7842|nondenom|3058 Belleview Hollow Rd|Nebo|IL|62355
+o7023410277545|Shiloh Presbyterian Church|39.9710|-90.2576|presbyterian|7722 Shiloh Rd|Virginia|IL|62691|(217) 452-3802|http://shilohcpc.net
+o72516635320182|1AG|39.1138|-90.3352||500 Cross Ave|Jerseyville|IL|62052|(618) 498-9597|http://www.1ag.tv/
+o7944093052165|First Christian Church|39.9881|-90.7657|disciples|117 W Washington St|Mt Sterling|IL|62353|(217) 773-3247|http://www.fccmtsterling.com
+o80401588202583|Elsberry Assembly of God|39.1772|-90.7877|pentecostal|271 Lovelace Ln|Elsberry|MO|63343|(573) 898-5747|http://www.ag.org
+o80973229569380|Hope Assembly|39.0027|-90.8610||3698 MO-W|Winfield|MO|63389|(636) 668-8804|http://www.hopeassemblywinfield.org/
+o84420952867272|Faith Lutheran Church|39.7450|-90.2523|lutheran|1385 W Walnut St|Jacksonville|IL|62650|(217) 245-8919|http://faithlutheranjacksonville.com/
+o88938308434655|Faith Bible Church|39.3421|-90.2106|nondenom|602 Main St|Greenfield|IL|62044|(217) 204-2815
+o89796018713821|Green Pastures Christian Retreat Center|39.8040|-90.4947||1936 US Highway 67|Meredosia|IL|62665|(217) 584-1374|http://greenpasturesretreatcenter.org/
+o91575844395450|Grafton United Methodist Church|39.0506|-90.3983|methodist|100 Main St|Grafton|IL|62037|(618) 786-3572|http://www.umc.org/
+o91642478138940|Mt Zion|39.0979|-90.9293||861 Highway V|Troy|MO|63379|(573) 898-5737
+o93524915268301|Gentle Shepherd Fellowship|39.4333|-90.3961||649 E Carlinville St|White Hall|IL|62092|(217) 374-6298
+o94210228992884|Community Christian Church|39.7404|-90.2538||405 Finley St|Jacksonville|IL|62650|(217) 245-0307|http://www.cccjacksonville.org/
+o97640964930715|First Baptist Church of Clarksville|39.3686|-90.9034|baptist|405 S 2nd St|Clarksville|MO|63336|(573) 242-3030
+w103713950|First Baptist Church|39.4371|-90.4051|baptist|109 N Carrollton St|White Hall|IL|62092
+w103719316|White Hall Pentecostal Church|39.4415|-90.3992|pentecostal|325 Douglas St|White Hall|IL|62092|(217) 374-2715|http://www.upci.org
+w104146126|New Life Church|39.4440|-90.3927||626 Curtis Pl|White Hall|IL|62092|(217) 374-2787|http://www.newlifechurch.org
+w104147500|All Saints Catholic Church|39.4344|-90.4041|catholic|125 S Main St|White Hall|IL|62092|(217) 374-6884|http://www.stjohntheevangelistcarrollton.com/all-saints.html
+w104154950|Calvary Baptist Church|39.4392|-90.4016|baptist|130 Raines Dr|White Hall|IL|62092|(618) 946-9517
 w104155917|Souls Harbor Apostolic Church|39.4451|-90.4002|pentecostal||White Hall|IL
 w1079346872|Bethel Church|39.6564|-90.7044|||Griggsville|IL
 w1085609596|New Life Church of the Nazarene|39.1137|-90.3412|nazarene|285 Maple Summit Road|Jerseyville|IL|62052|(618) 315-9008|https://www.newlifecotn.com/|Su 10:00-12:00
-w1085614587|Fieldon Baptist Church|39.1081|-90.5028|baptist|104 Public Road|Fieldon|IL|62031||https://www.fieldonbaptist.church|Su 10:00-13:00
+w1085614587|Fieldon Baptist Church|39.1081|-90.5028|baptist|104 Public Road|Fieldon|IL|62031|(618) 376-3710|https://www.fieldonbaptist.church|Su 10:00-13:00
 w1267577584|GreenPond Church|39.4959|-90.6422|||Pearl|IL
-w1318221271|First Baptist Church|39.7299|-90.2579|baptist||Jacksonville|IL
-w1330443397|Foley Baptist Church|39.0448|-90.7429|baptist||Foley|MO
+w1318221271|First Baptist Church|39.7299|-90.2579|baptist|1701 Mound Rd|Jacksonville|IL|62650|(217) 245-6119|http://www.jacksonvillefirstbaptist.org/
+w1330443397|Foley Baptist Church|39.0448|-90.7429|baptist|517 Elm St|Foley|MO|63347|(636) 662-2295|https://fbcfoley.com
 w1336582869|Zion Church|39.8504|-90.7584|||Perry|IL
 w1342468834|Nebo Church of Christ|39.4423|-90.7840|churchofchrist|165 Alton Street|Nebo|IL|62355|(217) 734-2031
 w1342479114|Nebo Church of the Nazarene|39.4440|-90.7810|nazarene|13172 County Highway 7|Nebo|IL|62355|(217) 734-2803|https://www.nebochurchofthenazarene.com/|Su 10:30
-w1342708268|Nebo Baptist Church|39.4437|-90.7884|baptist||Nebo|IL||||Su 11:00
-w1345293403|Saint Mark Roman Catholic Church|39.6312|-90.4539|catholic|108 East Pearl Street|Winchester|IL|62694|(217) 285-4321||Mo,Th 08:00; Sa 16:00; Su 10:30
-w1345293443|First Christian Church|39.6306|-90.4559|disciples||Winchester|IL
-w1347902165|Elsberry United Methodist Church|39.1656|-90.7844|methodist|109 North 4th Street|Elsberry|MO|63343
+w1342708268|Nebo Baptist Church|39.4437|-90.7884|baptist|245 Park St|Nebo|IL|62355|(217) 734-2572|http://www.mtnebombc.org/|Su 11:00
+w1345293403|Saint Mark Roman Catholic Church|39.6312|-90.4539|catholic|108 East Pearl Street|Winchester|IL|62694|(217) 285-4321|http://stmarkscatholicchurch4.placeweb.site|Mo,Th 08:00; Sa 16:00; Su 10:30
+w1345293443|First Christian Church|39.6306|-90.4559|disciples|20 N Main St|Winchester|IL|62694|(217) 742-3600|https://www.firstchristianwinchester.org
+w1347902165|Elsberry United Methodist Church|39.1656|-90.7844|methodist|109 North 4th Street|Elsberry|MO|63343|(573) 898-3174|http://www.umc.org
 w1353262911|Pearl Christian Church|39.4600|-90.6260||600 Hill Street|Pearl|IL|62361|||Su 10:00
 w1353433937|Pearl Church of Christ|39.4610|-90.6305|ucc|306 Hill Street|Pearl|IL|62361|(217) 829-4517|https://shepherdsstream.com/illinois-church-directory/church-of-christ-pearl
-w1368830701|Old Alexandria United Methodist Church|39.0467|-90.9711|methodist|87 Old Alexandria Road|Troy|MO|63379
+w1368830701|Old Alexandria United Methodist Church|39.0467|-90.9711|methodist|87 Old Alexandria Road|Troy|MO|63379|(636) 528-4070|https://old-alexandria-methodist-church.hub.biz/
 w1467180558|Hillview Southern Baptist Church|39.4525|-90.5443|baptist|Smith Street|Hillview|IL|62050|(217) 945-6238||Su 10:30,19:00; We 09:00
 w1467364535|First Baptist Church|39.4510|-90.8681|baptist|302 Parkview Street|Pleasant Hill|IL|62366|(217) 734-2145|https://www.fbcphill.org/
-w1467364544|Christian Church|39.4433|-90.8726||100 South Main Street|Pleasant Hill|IL|62366|(217) 734-9280
+w1467364544|Christian Church|39.4433|-90.8726||100 South Main Street|Pleasant Hill|IL|62366|(217) 734-9280|http://www.pleasanthillchristianchurch.com
 w1467364552|Pleasant Hill United Methodist Church|39.4423|-90.8723|methodist|South Main Street|Pleasant Hill|IL|62366|(217) 734-2919||Su 10:30
 w1467492614|Manchester United Methodist Church|39.5424|-90.3300|methodist|509 East Street|Manchester|IL|62663|||Su 10:00
-w1467492615|Manchester Baptist Church|39.5414|-90.3299|baptist|404 East Street|Manchester|IL|62663|(217) 587-2761||Su 10:30,18:00
+w1467492615|Manchester Baptist Church|39.5414|-90.3299|baptist|404 East Street|Manchester|IL|62663|(217) 587-2761|http://www.manchesterbaptistchurch.com/|Su 10:30,18:00
 w1539836574|Black Oak Church|39.9408|-90.4567|||Hagener|IL
-w544249803|Lincoln Avenue Church|39.7244|-90.2491|baptist||Jacksonville|IL
-w642335610|Asbury United Methodist Chruch|39.0456|-90.8611|methodist||Troy|MO
+w544249803|Lincoln Avenue Church|39.7244|-90.2491|baptist|951 Lincoln Ave|Jacksonville|IL|62650|(217) 243-6436|https://open.spotify.com/show/588kc4qvblK8QD50laiJln
+w642335610|Asbury United Methodist Chruch|39.0456|-90.8611|methodist|2698 S Highway W|Troy|MO|63347|(636) 668-8855|http://www.asburychapel.org/
 w793855674|St. Nobert's Catholic Church|39.1572|-90.6203|catholic||Hardin|IL
-w793855677|First Presbyterian Church|39.1571|-90.6198|presbyterian||Hardin|IL
+w793855677|First Presbyterian Church|39.1571|-90.6198|presbyterian|400 Main St|Hardin|IL|62047|(618) 576-2238|http://www.pcusa.org
 w820226467|Fishhook United Bretheren Church|39.8061|-90.8850|methodist||Baylis|IL||||Su 09:30,11:00|w
 w911705553|St Therese The Little Flower Chapel|39.1931|-90.9763|catholic||Eolia|MO
 w961005585|First Baptist Church|39.6277|-90.4575|baptist|30 West Cross Street|Winchester|IL|62694|(217) 742-3480|http://www.fbcwinchester.com/|Su 10:00
-w961005586|Christ Lutheran Church|39.6348|-90.4586|lutheran|125 West Jefferson Street|Winchester|IL|62694|(217) 836-6826
+w961005586|Christ Lutheran Church|39.6348|-90.4586|lutheran|125 West Jefferson Street|Winchester|IL|62694|(217) 836-6826|http://www.lcms.org

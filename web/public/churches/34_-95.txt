@@ -1,16 +1,16 @@
 n12018553192|The Crossing|34.5894|-94.2395||106 Mena Street|Mena|AR|71953|(479) 394-7600|https://crossingmena.com/|Su 09:00,11:00
-n12018553194|Christ Community Fellowship|34.5864|-94.1755||2837 AR-88|Mena|AR|71953||https://www.ccfmena.com/|Su 10:30
+n12018553194|Christ Community Fellowship|34.5864|-94.1755||2837 AR-88|Mena|AR|71953|(479) 385-9619|https://www.ccfmena.com/|Su 10:30
 n12449986152|Harmony Freewill Baptist Church|34.8494|-94.0619|baptist|5156 Highway 71 South|Waldron|AR|72958
-n12449986269|First Church of the Nazarene|34.9046|-94.1114|nazarene||Waldron|AR
-n14443702163|Packsaddle Community Church|34.9947|-94.1042|nondenom||Waldron|AR
+n12449986269|First Church of the Nazarene|34.9046|-94.1114|nazarene|1816 Rice St|Waldron|AR|72958|(479) 545-1950|http://www.nazarene.org/
+n14443702163|Packsaddle Community Church|34.9947|-94.1042|nondenom|10158 US-71|Waldron|AR|72944|(479) 206-2080
 n357386255|Bethel Hill Church|34.3602|-94.8891||||OK
 n357387294|Buck Creek Church|34.0626|-94.4966|||De Queen|OK
-n357391582|Ellis Chapel|34.9971|-94.7310|||Wister|OK
+n357391582|Ellis Chapel|34.9971|-94.7310|||Wister|OK|74966|(918) 413-7824
 n357393398|Goodwater Church|34.0315|-94.6888|||Broken Bow|OK
-n357393640|Green Chapel|34.0665|-94.9461|||Wright City|OK
+n357393640|Green Chapel|34.0665|-94.9461|pentecostal|555 Herndon Rd|Wright City|OK|74766|(580) 981-2879|http://www.ag.org
 n357395245|Independence Church|34.8854|-94.6977|||Heavener|OK
 n357397513|Luksokla Church|34.0662|-94.9833|||Wright City|OK
-n357398012|McGee Chapel|34.0046|-94.7599|||Broken Bow|OK
+n357398012|McGee Chapel|34.0046|-94.7599||99 Chapel Cir|Broken Bow|OK|74728|(580) 306-0181|http://mcgeechapel.placeweb.site
 n357399087|Mount Pleasant Church|34.8984|-94.6324|||Heavener|OK
 n357399177|Mount Zion Church|34.4034|-94.9766||||OK
 n357399375|Naniah Chito Church|34.0765|-94.9302|||Wright City|OK
@@ -29,11 +29,11 @@ n357411073|Prairie Grove Church|34.7236|-94.9645|||Talihina|OK
 n357411275|Wadesville Church|34.7120|-94.9297|||Talihina|OK
 n357411308|Page Church|34.7123|-94.5538||||OK
 n357411311|Zafra Church|34.5154|-94.5080|||Hatfield|OK
-n357411330|Perry Chapel|34.8393|-94.6841|||Heavener|OK
+n357411330|Perry Chapel|34.8393|-94.6841|baptist|47062 Perry Chapel Ln|Heavener|OK|74939
 n357413231|Two Mile Church of Christ|34.6665|-94.7501|churchofchrist|||OK||(479) 394-6708
 n357413527|North Highway Church|34.0462|-94.7327|||Broken Bow|OK
 n357413540|Oka Achukma Church|34.0315|-94.6891|||Broken Bow|OK
-n357457454|Panther Creek Church|34.4337|-94.4910|||Cove|OK
+n357457454|Panther Creek Church|34.4337|-94.4910||10441 State Highway 4|Cove|OK|74963|(580) 244-3381|http://trinitywoodlands.org
 n357457862|Chihowaichuka Church|34.0662|-94.9583|||Wright City|OK
 n357457865|Luksoka Church|34.0662|-94.9830|||Wright City|OK
 n357457868|Landmark Missionary Church|34.0301|-94.9999|||Wright City|OK
@@ -43,24 +43,24 @@ n357457966|Community Church|34.9854|-94.6207|nondenom||Howe|OK
 n357458015|Jesus Name Church|34.7760|-94.5128|||Heavener|OK
 n357458024|Big Creek Church|34.7693|-94.5172|||Heavener|OK
 n357458793|Calvary Church|34.8987|-94.6327|||Heavener|OK
-n357458795|Faith Church|34.9493|-94.6261|||Howe|OK
-n357458801|Victory Church|34.9365|-94.6822|||Howe|OK
-n357458804|Bethel Church|34.9743|-94.7219|||Wister|OK
+n357458795|Faith Church|34.9493|-94.6261|baptist|39437 Old Pike Rd|Howe|OK|74940|(918) 721-1525
+n357458801|Victory Church|34.9365|-94.6822||23967 Nobles Rd|Howe|OK|74940
+n357458804|Bethel Church|34.9743|-94.7219|baptist|502 US-271|Wister|OK|74966|(918) 655-7913|https://give.idonate.com/bethel-wister/give
 n357458806|Mountain View Church|34.9229|-94.7093|||Wister|OK
 n357458812|Kullichito Church|34.3808|-94.8365||||OK
 n357458814|Cumberland Church|34.3757|-94.8702||||OK
-n357458910|Hi-Way Assembly Church|34.0226|-94.7508|||Broken Bow|OK
+n357458910|Hi-Way Assembly Church|34.0226|-94.7508|pentecostal|1207 W Choctaw St|Broken Bow|OK|74728|(580) 584-6113|http://www.ag.org
 n357458912|Yashau Church|34.0426|-94.7652|||Broken Bow|OK
 n357458917|Colbert Chapel|34.0412|-94.7841|||Broken Bow|OK
-n357458920|Cumberland Church|34.0407|-94.8316|||Broken Bow|OK
+n357458920|Cumberland Church|34.0407|-94.8316||3238 Old Golden Hwy|Broken Bow|OK|74728
 n357460507|Lighthouse Christian Center|34.0226|-94.7485|||Broken Bow|OK
 n357465249|Assembly of God Church|34.8854|-94.6047|pentecostal||Heavener|OK
 n357465251|Church of Christ|34.8895|-94.5991|churchofchrist||Heavener|OK
-n357465253|First Baptist Church|34.8898|-94.6047|baptist||Heavener|OK
+n357465253|First Baptist Church|34.8898|-94.6047|baptist|200 W Ave C|Heavener|OK|74937|(918) 653-7788|https://www.fbcheavener.org
 n357465255|First United Methodist Church|34.8907|-94.6022|methodist||Heavener|OK
 n357465257|Free Will Baptist Church|34.8879|-94.5977|baptist||Heavener|OK
-n357465260|Heavener Church of Nazarene|34.8907|-94.5999|nazarene||Heavener|OK
-n357465263|Trinity Baptist Church|34.8923|-94.5966|baptist||Heavener|OK
+n357465260|Heavener Church of Nazarene|34.8907|-94.5999|nazarene||Heavener|OK|74937|(918) 653-2590|https://heavener-church-of-nazarene.hub.biz/
+n357465263|Trinity Baptist Church|34.8923|-94.5966|baptist|601 Creek St|Heavener|OK|74937|(918) 653-2401|http://www.trinityheavener.com/
 n358966578|Alder Springs Church|34.5629|-94.3924|||Hatfield|AR
 n358966654|Almond Church|34.1512|-94.2566|||Gillham|AR
 n358967057|Baker Church|34.2687|-94.2830|||Grannis|AR
@@ -81,46 +81,46 @@ n358993337|Bethany Baptist Church|34.0793|-94.0202|baptist||Dierks|AR
 n358994547|Board Camp Baptist Church|34.5384|-94.0955|baptist||Mena|AR
 n358994552|Board Camp Primitive Baptist Church|34.5359|-94.1044|baptist||Mena|AR
 n358994569|Christs Church|34.4562|-94.3983|||Cove|AR
-n358994571|Concord Baptist Church|34.5889|-94.1211|baptist||Mena|AR
-n358994583|Grannis Baptist Church|34.2416|-94.3349|baptist||Grannis|AR
-n358994621|Old Dallas Methodist Church|34.5362|-94.2180|methodist||Mena|AR
+n358994571|Concord Baptist Church|34.5889|-94.1211|baptist|3467 AR-88|Mena|AR|71953|(903) 238-1617
+n358994583|Grannis Baptist Church|34.2416|-94.3349|baptist|8551 US-71|Grannis|AR|71944|(870) 385-7855
+n358994621|Old Dallas Methodist Church|34.5362|-94.2180|methodist|3478 Polk Rd 44|Mena|AR|71953
 n358994624|Old Potter Presbyterian Church|34.5524|-94.3077|presbyterian||Mena|AR
 n358994646|Rocky Methodist Church|34.5914|-94.3696|methodist||Mena|AR
 n358994653|United Church of Grannis|34.2504|-94.3399|||Grannis|AR
 n358996612|Board Camp Assembly of God Church|34.5368|-94.0863|pentecostal||Mena|AR
-n358996615|Calvary Baptist Church|34.5896|-94.2363|baptist||Mena|AR
+n358996615|Calvary Baptist Church|34.5896|-94.2363|baptist||Mena|AR||(479) 394-7730|http://www.calvarybaptistchurch.com
 n358996620|Christ Episcopal Church|34.5851|-94.2416|episcopal|803 Church Avenue|Mena|AR|71953
 n358996625|Christ's Church at Mountain Fork|34.6400|-94.4192||5540 Highway 8 West|Mena|AR|71593|(479) 437-3624|http://www.netministries.org/see/churches/ch05840
-n358996628|Covenant of Life Church|34.5759|-94.2383||1101 Pine Avenue|Mena|AR||(479) 394-6763
+n358996628|Covenant of Life Church|34.5759|-94.2383||1101 Pine Avenue|Mena|AR|71953|(479) 394-6763|http://www.colfamilychurch.com/
 n358996631|Dallas Avenue Baptist Church|34.5798|-94.2291|baptist|300 Dallas Avenue|Mena|AR|71953|(479) 394-2697|https://www.dabcmena.com/|Su 10:30
 n358996633|Faith Missionary Baptist Church|34.5882|-94.2587|baptist|2407 Sutherland Avenue|Mana|AR|71953|(479) 394-5294|https://www.fmbcmena.net/page/our_beliefs
-n358996641|First Freewill Baptist Church|34.5801|-94.2274|baptist||Mena|AR
-n358996645|First United Methodist Church|34.5834|-94.2419|methodist|501 9th Street|Mena|AR|71953|(479) 394-3051
+n358996641|First Freewill Baptist Church|34.5801|-94.2274|baptist|411 Petros Ave|Mena|AR|71953|(479) 394-2383
+n358996645|First United Methodist Church|34.5834|-94.2419|methodist|501 9th Street|Mena|AR|71953|(479) 394-3051|http://www.umc.org
 n358996649|Harmony Primitive Baptist Church|34.5809|-94.2294|baptist||Mena|AR
 n358996651|Hatfield First Baptist Church|34.4868|-94.3774|baptist|4802 US 71 South|Hatfield|AR|71945||https://www.hatfieldfbc.org/|Su 11:00
 n358996654|Hatfield Freewill Baptist Church|34.4865|-94.3847|baptist||Hatfield|AR
 n358996664|Mena Bible Church|34.5779|-94.2272|nondenom||Mena|AR
-n358996668|Mena Church of the Nazarene|34.5829|-94.2227|nazarene||Mena|AR
-n358996671|Mountain View United Methodist Church|34.5879|-94.2513|methodist|1711 Sutherland Avenue|Mena|AR|71953
+n358996668|Mena Church of the Nazarene|34.5829|-94.2227|nazarene|503 Morrow St S|Mena|AR|71953|(479) 394-5987|http://www.nazarene.org
+n358996671|Mountain View United Methodist Church|34.5879|-94.2513|methodist|1711 Sutherland Avenue|Mena|AR|71953|(479) 394-2515|http://www.umc.org
 n358996676|Rich Mountain Church|34.6898|-94.3374|||Mena|AR
-n358996686|Salem Baptist Church|34.5397|-94.1604|baptist||Mena|AR
-n358996689|South 71 Church of Christ|34.5648|-94.2622|churchofchrist||Mena|AR
+n358996686|Salem Baptist Church|34.5397|-94.1604|baptist|115 Polk County Rd 56|Mena|AR|71953|(479) 394-2810|https://www.salem-mena.com/
+n358996689|South 71 Church of Christ|34.5648|-94.2622|churchofchrist||Mena|AR|71953|(479) 339-6075
 n358996692|Trinity Lutheran Church|34.5804|-94.2344|lutheran|1010 DeQueen Street|Mena|AR|71953|(479) 394-1290|https://www.trinitylutheranmena.com/
 n358996698|Word of Faith Church|34.5793|-94.2447|||Mena|AR
-n359000851|Boles Freewill Baptist Church|34.7823|-94.0483|baptist||Waldron|AR
+n359000851|Boles Freewill Baptist Church|34.7823|-94.0483|baptist|2728 Dooley Rd|Waldron|AR|72926|(479) 577-1777
 n359000920|Long View Church|34.7545|-94.0763|||Waldron|AR
-n359000968|Needmore Assembly of God Church|34.8091|-94.0386|pentecostal||Waldron|AR
+n359000968|Needmore Assembly of God Church|34.8091|-94.0386|pentecostal|10017 Antioch Rd|Waldron|AR|72950|(479) 970-4878
 n359001011|Pleasant Hill Primitive Baptist Church|34.9043|-94.1244|baptist||Waldron|AR
 n359001027|Shiloh Missionary Baptist Church|34.7606|-94.1832|baptist||Waldron|AR
 n359002154|Chapel Hill Church|34.0326|-94.3952|||De Queen|AR
-n359006379|Y City Union Church|34.7323|-94.0769|||Waldron|AR
+n359006379|Y City Union Church|34.7323|-94.0769||18424 US-71|Waldron|AR|72926
 n359006863|Beauchamp Church|34.8045|-94.2774|||Waldron|AR
 n359007014|Bethel Chapel|34.3932|-94.3283|||Vandervoort|AR
 n359007023|Bethel Church|34.5573|-94.3355|||Mena|AR
 n359007643|Center Church|34.3632|-94.1358|||Mena|AR
 n359007649|Center Point Church|34.6284|-94.3699|||Mena|AR
 n359008158|Gann Chapel|34.5470|-94.3444|||Mena|AR
-n359008322|Haw Creek Church|34.8870|-94.1249|||Waldron|AR
+n359008322|Haw Creek Church|34.8870|-94.1249|baptist|3224 W Highway 248|Waldron|AR|72958|(479) 637-0720
 n359008326|Haws Creek Church|34.8004|-94.4049|||Mena|AR
 n359008718|McCauley Church|34.4268|-94.3080|||Vandervoort|AR
 n359008755|Midway Church|34.3237|-94.0266||||AR
@@ -128,13 +128,13 @@ n359008840|Morgan Spring Church|34.8932|-94.3341|||Waldron|AR
 n359009473|Piney Church|34.7665|-94.3558|||Mena|AR
 n359009747|Shady Grove Church|34.5934|-94.3152|||Mena|AR
 n359010021|Union Church|34.4668|-94.3438|||Hatfield|AR
-n359010033|Unity Church|34.8590|-94.2880|||Waldron|AR
+n359010033|Unity Church|34.8590|-94.2880|||Waldron|AR|||https://www.joinmychurch.com/churches/Unity-Church-of-Little-Rock-Little-Rock-Arkansas-United-States/291421
 n359010099|West Harmony Church|34.9851|-94.4224|||Hartford|AR
 n359011406|Acorn Methodist Church|34.6301|-94.1991|methodist||Mena|AR
 n359011574|Birdsview United Methodist Church|34.9298|-94.0631|methodist||Waldron|AR
 n359011814|Corinth Church of God|34.5848|-94.1855|pentecostal||Mena|AR
 n359011985|Fairs Chapel Methodist Church|34.9029|-94.0108|methodist||Waldron|AR
-n359012067|Geneva Missionary Baptist Church|34.0171|-94.2352|baptist||De Queen|AR
+n359012067|Geneva Missionary Baptist Church|34.0171|-94.2352|baptist|188 Geneva Church Rd|De Queen|AR|71832|(870) 642-8899
 n359012125|Greens Chapel Methodist Church|34.1012|-94.0971|methodist||Dierks|AR
 n359012231|Holly Grove Missionary Baptist Church|34.2282|-94.2708|baptist||Grannis|AR
 n359012411|Liberty Hill Church|34.1884|-94.0238|||Dierks|AR
@@ -145,40 +145,160 @@ n359013852|Two Mile Baptist Church|34.5107|-94.3474|baptist||Hatfield|AR
 n359013860|Union Church|34.0643|-94.3488|||De Queen|AR
 n359014105|Yocana Baptist Church|34.5884|-94.0533|baptist||Mena|AR
 n359014259|Midway Independent Baptist Church|34.4115|-94.4083|baptist||Cove|AR
-n359014260|Pleasant Grove Church|34.4229|-94.4074|||Cove|AR
-n8331348581|Harvest Church|34.9109|-94.1083|nondenom|712 Highway 71 Bypass North|Waldron|AR|72958||https://harvestchurch.xyz
+n359014260|Pleasant Grove Church|34.4229|-94.4074||370 Polk Rd 32|Cove|AR|71937|(870) 387-6161|http://www.nazarene.org
+n8331348581|Harvest Church|34.9109|-94.1083|nondenom|712 Highway 71 Bypass North|Waldron|AR|72958|(479) 207-4617|https://harvestchurch.xyz
 n9499726645|Saint Jude Thaddeus Catholic Church|34.8880|-94.0843|catholic|680 Saint Jude Drive|Waldron|AR|72958|(501) 358-1238
-r12996488|Octavia Baptist Church|34.5269|-94.6871|baptist|||OK|||http://www.octaviabaptistchurch.org
-w1019870456|First Baptist Church|34.8960|-94.0917|baptist|57 West 6th Street|Waldron|AR|72958
-w1028545941|Saint Barbara Catholic Church|34.0381|-94.3429|catholic|503 Dequeen Avenue|De Queen|AR|71832|(870) 642-2256
+o102546186805760|The Oak Grove Missionary Baptist Church|34.0633|-94.9978|baptist|E 5th St|Wright City|OK|74766|(580) 236-2188
+o105881854700712|Summerfield Church of Christ|34.8943|-94.8664|churchofchrist|34541 Reichert Summerfield Rd|Wister|OK|74966|(918) 677-2376
+o106801209830228|First United Methodist Church|34.0390|-94.3425|methodist|424 W Heynecker Ave|De Queen|AR|71832|(870) 642-2433|https://www.dequeenfumc.org/
+o108155764405572|Church of Christ, Hatfield, AR|34.5017|-94.3628|churchofchrist|Highway 71 South PO Box 176|Hatfield|AR|71945|(479) 437-5276
+o11190872763600|First Assembly of God Church In Waldron|34.8922|-94.0899|pentecostal|879 S Main St|Waldron|AR|72958|(479) 637-4751|http://www.ag.org
+o113916495128637|Catholic Mission of Sacred Heart|34.8879|-94.6008|catholic|515 E 1st St|Heavener|OK|74937|(918) 653-7253
+o11790133130122|Howe Assembly of God|34.9467|-94.6355|pentecostal|39670 Texas Ave|Howe|OK|74940|(918) 658-2599|http://howeag.com/
+o127642311665640|Gillham United Methodist Church|34.1704|-94.3142|methodist|108 N 2nd St|Gillham|AR|71841|(501) 626-9220|http://www.dequeenfumc.org/
+o129429027791267|Centro Cristiano Nueva Esperanza|34.9500|-94.6401||21523 Main St|Howe|OK|74940|(918) 658-3354
+o133751519767757|Faithbridge|34.8905|-94.6004||109 E Avenue B|Heavener|OK|74937|(918) 653-2232|https://www.faithbridgejourneywithjesus.com/blog
+o149315291996065|Acorn Baptist Church ABC|34.6296|-94.1996|baptist|196 Polk 188 Rd|Mena|AR|71953|(479) 234-2046
+o151551959396941|Mena Seventh-day Adventist Church|34.5650|-94.2535|adventist|149 Polk Rd|Mena|AR|71953|(479) 216-0439
+o152801876477560|Whitesboro Baptist Church|34.6937|-94.8851|baptist|57080 Cedar St|Whitesboro|OK|74577|(918) 635-0725
+o152878401596191|Broken Bow Church of God|34.0325|-94.7338|pentecostal|309 E 6th St|Broken Bow|OK|74728|(580) 584-6978|http://www.brokenbowchurchofgod.com
+o156391175432100|Solid Rock Pentecostal Church of God|34.7498|-94.0779|pentecostal|16820 Highway 71 S|Boles|AR|72926|(479) 207-0616
+o157334990858064|Cedar Creek Baptist Church|34.8992|-94.0915|baptist|32492 Weeks Rd|Waldron|AR|72958
+o158444223463717|First Christian Church|34.0366|-94.3425|disciples|423 W Stillwell Ave|De Queen|AR|71832|(870) 642-2644
+o159136123512118|First Baptist Church|34.0446|-94.3726|baptist|1535 W Collin Raye Dr|De Queen|AR|71832|(870) 642-2151|http://www.firstbaptistdequeen.com/
+o160118884905067|Ouachita Baptist Assembly|34.5014|-94.0887|baptist|715 Polk Road 61|Mena|AR|71953|(479) 394-2019|http://www.ouachitabaptistassociation.com
+o16166747699199|Temple Baptist Church|34.9102|-94.0927|baptist|24 City Lake Rd|Waldron|AR|72958|(479) 637-2346
+o165144240978401|Apostolic Church In Action|34.9024|-94.0910|pentecostal|131 N Main St|Waldron|AR|72958|(479) 637-1513|https://www.7cups.com/local/us/ar/waldron/faith/apostolic-church-in-84626711990
+o166173264144705|First Assembly of God Church|34.0461|-94.3641|pentecostal|1440 W Collin Raye Dr|De Queen|AR|71832|(870) 584-3435|http://www.dqfirst.com/
+o166889701023301|New Life|34.0459|-94.2456|||De Queen|AR|71832|(870) 642-8228|http://www.newlifedq.com/
+o166967037877346|Bates Assembly of God|34.9082|-94.3893|pentecostal|28852 AR-28|Waldron|AR|72958|(479) 637-3453|http://www.ag.org
+o171646808181144|Bethel Missionary Baptist Church|34.3599|-94.8399|baptist||Bethel|OK|74724
+o1729004736232|RPM Overdrive Church|34.1640|-94.7568||98 Stevens Gap Rd|Broken Bow|OK|74728
+o17305878905632|Grace Baptist Church|34.0731|-94.3229|baptist|487 US-71 N|De Queen|AR|71832|(870) 584-4064
+o175596149671963|Apostolic Lighthouse Church|34.8961|-94.1100|pentecostal|1697 W 6th St|Waldron|AR|72958|(479) 207-3778
+o176540142267343|Word of His Grace Ministries|34.4302|-94.3195||1197 Polk Road 23|Cove|AR|71937
+o177125067926806|First Pentecostal Church of God|34.0468|-94.3337|pentecostal|1117 N Maple St|De Queen|AR|71832|(870) 584-7122|http://www.pcg.org
+o178307687051881|Chapel Hill Baptist Church|34.0358|-94.3991|baptist|502 Chapel Hill Rd|De Queen|AR|71832|(870) 642-7661
+o181592883030423|Church of Christ|34.0295|-94.7231|churchofchrist|1201 E 2nd St|Broken Bow|OK|74728||https://1cuphistory.church/home.asp
+o182231187400614|Westline Holiness Church|34.0065|-94.4630|pentecostal|678 W Line Rd|De Queen|AR|71832|(870) 832-3621
+o183040209980777|Mt View Baptist Church|34.9021|-94.7393|baptist|27315 Lost Lake Dr|Heavener|OK|74937|(918) 655-7441
+o185738387405392|Family Praise and Worship Center|34.9025|-94.6051|pentecostal|201 noble|Heavener|OK|74937|(918) 413-3099
+o1922490980279|Grace Bible Church|34.5859|-94.2115|nondenom|1911 N U.S. 71|Mena|AR|71953|(479) 394-4092|http://www.gracebiblemena.org/
+o194171139688782|Green Country Cowboy Church|34.9857|-94.6809||23980 Kerr Mansion Rd|Poteau|OK|74953|(918) 649-3905|http://www.greencountrycowboychurch.com/
+o195614758318333|Iglesia Pentecostal Libertad Divina|34.0436|-94.3473|pentecostal|722 N 9th St|De Queen|AR|71832|(870) 784-1391|https://ipldchurchupci.wixsite.com/iglesia-pentecostal|||es
+o198211907314126|First United Methodist Church|34.9672|-94.7226|methodist|104 S Grand Ave|Wister|OK|74966|(918) 655-7989|http://www.fumcshelbyville.wordpress.com
+o201068091377893|First Missionary Baptist|34.9508|-94.6296|baptist|39411 S Old 59|Howe|OK|74940|(918) 658-3993|http://www.superpages.com/bp/howe-ok/first-missionary-baptist-L0127410560.htm
+o203808871142077|Cove First Baptist Church|34.4367|-94.4089|baptist|114 N Middle St|Cove|AR|71937|(870) 387-6631
+o204882136096936|Church of God Seventh Day|34.9701|-94.7199|pentecostal|606 Ryan St|Wister|OK|74966|(918) 655-7400|http://www.churchofgod.cc
+o209206923466067|First United Methodist Church|34.0128|-94.7354|methodist|209 E Memorial St|Broken Bow|OK|74728|(580) 584-6013|http://www.umc.org
+o213099994103029|StMatthew Baptist Church|34.0260|-94.5788|baptist|Parker Rd|Eagletown|OK|74734|(580) 236-2245
+o21370880586129|Rose Hill Baptist Church|34.0385|-94.3308|baptist|204 Church St|De Queen|AR|71832|(870) 584-3570|http://www.rosehillbaptistchurch.net/
+o213750260938903|The Bridge Community Church|34.5805|-94.2444|nondenom|1122 Maple Ave|Mena|AR|71953
+o214084666220737|Templo de Alabanza|34.0378|-94.3500||129 W Locke Ave|De Queen|AR|71832|(870) 642-2590|https://es.pinterest.com/c_jesus/alabanzas-al-que-vive-y-reina|||es
+o214579560668135|Westside Church of Christ|34.1149|-94.0306|churchofchrist||Dierks|AR
+o214843235548061|Chihowa I Chuka|34.0659|-94.9584|pentecostal|3622 State Highway 98|Wright City|OK|74766|(580) 981-2611
+o219312513105264|Church of the Nazarene|34.3061|-94.3422|nazarene|7618 US-71|Wickes|AR|71973|(870) 385-2271|http://soarnaz.org/
+o220074713569405|Wickes First Baptist Church|34.3029|-94.3362|baptist|107 N 2nd St|Wickes|AR|71973|(770) 487-8133|http://www.sbc.net/church/181-71973/wickes-first-baptist-church
+o220792632139125|First Baptist Church|34.9494|-94.6371|baptist|39497 Texas Ave|Howe|OK|74940|(918) 658-2007
+o222388607143501|Story Creek Baptist Church|34.0559|-94.3297|baptist|231 US|De Queen|AR|71832|(479) 216-3752
+o222629882112882|Smithville Assembly of God|34.4823|-94.6617|pentecostal|39961 N US Highway 259|Smithville|OK|74957|(580) 244-7492
+o227163836037155|First Baptist Church|34.1212|-94.0167|baptist|422 Main Ave|Dierks|AR|71833|(870) 286-2850|http://fbcdierks.com/
+o229584835868934|The Shepherd's Word Church|34.5806|-94.2444||1122 Maple Ave|Mena|AR|71953|(479) 385-0606|http://shepherdswordchurch.com/
+o229675672926337|The Remodeled Church|34.2381|-94.3281||170 Frachiseur Rd|Grannis|AR|71944|(870) 582-2402|http://theremodeledchurch.co/i-m-new
+o232212561565629|Loving Baptist Church|34.8653|-94.4824|baptist|12710 Lovings Rd|Heavener|OK|74937|(918) 653-2681
+o232619506079964|Pleasant Grove #3 Baptist Church|34.9229|-94.0241|baptist|2358 Dove Creek Rd|Waldron|AR|72958|(479) 637-4007
+o237676432527565|Church of the Nazarene|34.9680|-94.7222|nazarene|401 Highland Ave|Wister|OK|74966|(918) 655-7433|http://wisternaz.org/
+o238112288724227|Crossing Church|34.8989|-94.0929||162 W 4th St|Waldron|AR|72958
+o238528803645151|First Presbyterian Church|34.0396|-94.3428|presbyterian|321 N 5th St|De Queen|AR|71832|(870) 642-2739|http://imkfpc.org
+o238615045986027|Jubilee Church|34.8923|-94.0799||817 McEntire St|Waldron|AR|72958|(479) 637-4841|https://jubileechurch479.wixsite.com/website
+o239560101191886|Christ's Church Little River Valley|34.5140|-94.9145||36460 S Indian Trl|Honobia|OK|74549
+o240155283737789|Church of Christ|34.8963|-94.0924|churchofchrist|131 W 6th St|Waldron|AR|72958|(479) 637-3737|http://www.church-of-christ.org
+o245095464337862|Hatfield United Methodist Church|34.4836|-94.3778|methodist|100 Polk County Rd 35|Hatfield|AR|71945|(870) 389-6307|http://www.umc.org/
+o245219480740177|Lewis Temple Church of God In Christ|34.0341|-94.3424|pentecostal|422 W Collins Ave|De Queen|AR|71832|(870) 642-7667
+o247601014786035|All Saints of America Orthodox Church|34.0700|-94.3998|orthodox|193 Brooks Rd|De Queen|AR|71832|(870) 642-3973
+o247752150783231|Iglesia El Centro Cristiano|34.0380|-94.3399|pentecostal|218 W De Queen Ave|De Queen|AR|71832|(870) 584-2045|https://www.facebook.com/CentroCristianoDeQueen|||es
+o250608998734254|Memorial Baptist Church|34.0398|-94.3294|baptist|802 E Vandervoort Ave|De Queen|AR|71832|(870) 584-3242|http://www.dequeen-memorial.com/
+o251963845720391|New Hope Baptist Church|34.4496|-94.1229|baptist|113 Shady Ln|Mena|AR|71953
+o253525120317472|Northside church of Christ|34.5860|-94.2099|churchofchrist|2009 N U.S. 71|Mena|AR|71953|(479) 394-2036|http://northsidecofc.org
+o256494384856713|Yasho United Methodist Church|34.0424|-94.7652|methodist|1195 W Sherry Ln|Broken Bow|OK|74728
+o257632860090909|Abundant Life United Pentecostal Church|34.5650|-94.2622|pentecostal|2708 US-71|Mena|AR|71953|(479) 394-7305|http://www.upci.org
+o258866518139166|Iglesia Bautista Eben-Ezer|34.0353|-94.3425|baptist|421 W Gilson Ave|De Queen|AR|71832|||||es
+o260218194064003|Battiest Assembly of God Church|34.0220|-94.7391|pentecostal||Broken Bow|OK||(580) 967-2112
+o260502515660412|Mena Church of God|34.5854|-94.1827|pentecostal|2771 Highway 88 E|Mena|AR|71953|(479) 216-1622
+o262147462326797|The Altar|34.8875|-94.6009||101 Division St|Heavener|OK|74937|(918) 839-0811
+o263665665109403|4C Cowboy Church|34.0482|-94.4109|||De Queen|AR|71832|(870) 279-0246
+o267306730638693|Iglesia Nueva Vida|34.8969|-94.0897||433 Featherston St|Waldron|AR|72958|||||es
+o269502425674080|Sulphur Springs Missionary Baptist Church|34.4324|-94.5211|baptist|OK-4|Watson|OK|74963
+o271577531851354|Abundant Life United Pentecostal Church|34.6012|-94.2039|pentecostal|2708 US-71 N|Mena|AR|71953||http://dustinhorn40.wix.com/abundantlifeupc
+o27227709947220|Church of the Nazarene|34.0378|-94.3501|nazarene|129 W Locke Ave|De Queen|AR|71832|(870) 584-4482|http://www.nazarene.org/
+o279066500693065|Hatfield Church Of Christ|34.4866|-94.3777|churchofchrist|4758 Highway 71 S|Hatfield|AR|71945|(870) 389-6837|http://www.church-of-christ.org
+o31208221842608|Chapel Of The Pines Baptist Church Broken Bow|34.2321|-94.7759|baptist|Highway 259 N|Broken Bow|OK|74728|(580) 494-6316
+o32205607122117|Lakeview Baptist Church|34.5704|-94.2445|baptist|1904 Cordie Dr|Mena|AR|71953|(479) 394-5870|http://lakeviewbaptist.com
+o37277381367391|Pleasant Hill Church|34.0686|-94.1086||125 McHorse Rd|Lockesburg|AR|71846|(870) 286-2174
+o38266289058796|Waldron Seventh-day Adventist Church|34.8988|-94.0913|adventist|234 S Main St|Waldron|AR|72958|(479) 287-1316
+o38640685582805|Christ's Church of Cove|34.0590|-94.3025||5234 Highway 71 S|Cove|AR|71937|(870) 490-2687|https://www.youtube.com/channel/UCMOBF2-Kw4M68sw-qWFRLzA
+o4105423767445|Mena First Assembly of God|34.5878|-94.2551|pentecostal|2111 Sutherland Ave|Mena|AR|71953|(479) 394-1229|http://www.menafirstag.org/
+o42412198753957|Bible Believers Baptist Church Mena Ar|34.5779|-94.2269|baptist|501 Deridder Ave|Mena|AR|71953|(479) 394-2618
+o43914112801467|Christ Church at Cove|34.4563|-94.3984||5234 Highway 71 S|Cove|AR|71937|(870) 490-2687|https://www.youtube.com/channel/UCMOBF2-Kw4M68sw-qWFRLzA
+o44117085564493|Big Creek Baptist Church|34.7691|-94.5091|baptist|51918 Haw Creek Rd|Heavener|OK|74937|(918) 653-7558|http://bigcreekbc.org/
+o45194117260833|Old Pathway Baptist Church|34.8949|-94.6108|baptist|607 US-270 Scenic|Heavener|OK|74937|(918) 653-4862|http://opbcheavener.com/
+o46207277921675|Holly Creek Baptist Church|34.1241|-94.0170|baptist|705 Main Ave|Dierks|AR|71833|(870) 286-2010|http://hollycreekbaptistchurch.placeweb.site/
+o46307168874402|De Queen Church of Christ|34.0461|-94.3524|churchofchrist|1305 W Collin Raye Dr|De Queen|AR|71832|(870) 584-3226|http://dqcoc.com/
+o46613543873608|New Hope Church|34.9501|-94.6378||21523 W Main St|Howe|OK|74940|(918) 413-2645|https://linktr.ee/newhopechurch.ok
+o46913757479115|Light & Hope Fellowship|34.8858|-94.6046||101 W Ave G|Heavener|OK|74937|(918) 649-7555|http://lighthopefellowship.sermon.net/
+o5241466438873|Trinity Baptist Church|34.5269|-94.7055|baptist|24686 Octavia Rd|Smithville|OK|74957|(580) 743-0177|http://www.tbcoctavia.com/
+o5560866295294|Christ's Church at Lenox|34.6955|-94.8252||31503 OK-63|Muse|OK|74949
+o57429633912293|Hatfield Assembly of God Church|34.4827|-94.3767|pentecostal|100 Polk County Rd 282|Hatfield|AR|71945|(870) 389-6058|http://www.ag.org
+o67747189508526|Forrester Baptist Church|34.8747|-94.5269|baptist|15234 OK-128|Heavener|OK|74937|(918) 653-4531|https://www.lefloreassociation.org/church/6089
+o69098390715824|Freedom House Fellowship|34.8840|-94.6275||20977 Independence Rd|Heavener|OK|74937|(918) 647-6551
+o69467641802472|First United Pentecostal Church|34.0306|-94.3552|pentecostal|1515 W Coulter Dr|De Queen|AR|71832|(870) 642-8228|http://www.pentecostalsofdequeen.com
+o74757637514569|Cornerstone Pentecostal Church Mena|34.5754|-94.2402|pentecostal|1129 US-71|Mena|AR|71953|(479) 234-5007|http://cornerstonechurchmena.com/
+o81744509720412|Faith and Deliverance Center|34.0396|-94.3401|pentecostal|322 N 3rd St|De Queen|AR|71832|(870) 584-3340|https://www.yellowpages.com/de-queen-ar/mip/the-faith-deliverence-center...
+o81825345447303|Friendship Baptist Church|34.0482|-94.3487|baptist|1121 N 9th St|De Queen|AR|71832|(870) 642-5055
+o81963829651778|The Refine Church|34.4189|-94.5698|pentecostal|528 Tennessee St|Vallejo|CA|94590|(707) 655-7362
+o83477898583996|FBC Heavener|34.8897|-94.6049||200 W Avenue C|Heavener|OK|74937|(918) 653-7788|http://www.fbcheavener.org/
+o86905995637697|Chapel of the Pines|34.1532|-94.7509||9276 N US Hwy 259|Hochatown|OK|74728|(580) 236-5927|https://www.chapelofthepines.org/
+o88306734053621|Kern Heights Baptist Church|34.0448|-94.3469|baptist|822 N 9th St|De Queen|AR|71832|(870) 584-4361|http://www.kernheights.com/
+o89832059225983|633 Recovery Inc.|34.9881|-94.6792||P.O. Box 272|Poteau|OK|74953|(918) 658-2033|https://www.633recovery.com/
+o90732439081463|Chosen Ministry|34.5841|-94.2516||1711 Church Ave|Mena|AR|71953|(479) 437-3033
+o91607065783990|Honobia Baptist Church|34.5395|-94.9383|baptist|170715 Indian Hwy|Honobia|OK|74549|(580) 244-3642
+o94060378714126|Dierks First Assembly of God|34.1249|-94.0158|pentecostal|809 Herman Ave|Dierks|AR|71833|(870) 286-2625|https://tithe.ly/give_new/www/
+o9419145927809|New Life Center Church|34.8931|-94.0957||440 W 8th St|Waldron|AR|72958|(479) 637-3093|http://www.waldronnlc.com
+o94940479696621|Monroe Baptist Church|34.9918|-94.5185|baptist|14763 Short St|Poteau|OK|74947|(918) 658-2574|http://www.fbcmonroeok.org/
+o95425468299380|The Legacy Center|34.0359|-94.3401||121 S 3rd St|De Queen|AR|71832|(870) 642-8937|http://legacycenterlife.org/
+o98947960464592|Gillham First Baptist|34.1705|-94.3188|baptist|203 College|Gillham|AR|71841|(580) 298-7725
+o99420586856582|Myrtlewood Baptist Church|34.0478|-94.7908|baptist||Broken Bow|OK
+r12996488|Octavia Baptist Church|34.5269|-94.6871|baptist|68623 N US Hwy 259||OK|74957|(580) 244-3515|http://www.octaviabaptistchurch.org
+w1019870456|First Baptist Church|34.8960|-94.0917|baptist|57 West 6th Street|Waldron|AR|72958|(479) 637-3610
+w1028545941|Saint Barbara Catholic Church|34.0381|-94.3429|catholic|503 Dequeen Avenue|De Queen|AR|71832|(870) 642-2256|http://info.kofc.org/2019-Landing-Page-Council-11908_Landingpage.html
 w1030573611|Saint Juan Diego Catholic Church|34.3021|-94.3372|catholic|113 Main Street|Wickes|AR|71973|(870) 642-2256
 w1034010478|Big Lick Church|34.4729|-94.6389|baptist|168 Big Lick Road|smithville|OK|74957
-w1036337785|Indian Mission Baptist Church|34.4474|-94.6254|baptist||Cove|OK
+w1036337785|Indian Mission Baptist Church|34.4474|-94.6254|baptist|11 Nani Chito Rd|Cove|OK|74957|(580) 244-3000
 w1068591866|Holly Springs Church|34.6166|-94.1432|||Mena|AR
 w1138185600|Pilot Prairie Presbyterian Church|34.9044|-94.0284|presbyterian||Waldron|AR
-w1138187753|Mount Pleasant Methodist Church|34.9229|-94.0242|methodist||Waldron|AR
+w1138187753|Mount Pleasant Methodist Church|34.9229|-94.0242|methodist||Waldron|AR|72958|(479) 637-4007
 w1138187842|Square Rock Methodist Church|34.9472|-94.1021|methodist||Waldron|AR
 w1152313131|Saint Paul Church|34.0268|-94.5715|||Broken Bow|OK
 w1152313284|Mountain Fork Church|34.0186|-94.5476|||Broken Bow|OK
 w1195241459|Vandervoort Methodist Church|34.3815|-94.3641|methodist||Vandervoort|AR
-w1195241467|Vandervoort First Baptist Church|34.3822|-94.3649|baptist||Vandervoort|AR
-w1270323928|Waldron United Methodist Church|34.8961|-94.0903|methodist|536 Featherston Street|Waldron|AR|72958
+w1195241467|Vandervoort First Baptist Church|34.3822|-94.3649|baptist|107 4th St|Vandervoort|AR|71972|(479) 234-9424
+w1270323928|Waldron United Methodist Church|34.8961|-94.0903|methodist|536 Featherston Street|Waldron|AR|72958|(479) 637-3734|http://www.waldronumc.blogspot.com
 w1278870647|Piney Grove Methodist Church|34.0635|-94.1610|methodist||Lockesburg|AR
-w1353849401|Waldron Pentecostal Church of God|34.8956|-94.0788|pentecostal|511 East 6th Street|Waldron|AR
-w1456029573|Union Mission Pentecostal Church of God|34.5849|-94.2357|pentecostal|405 Janssen Avenue|Mena|AR
+w1353849401|Waldron Pentecostal Church of God|34.8956|-94.0788|pentecostal|511 East 6th Street|Waldron|AR|72958|(479) 806-0711|http://waldronpcg.com/
+w1456029573|Union Mission Pentecostal Church of God|34.5849|-94.2357|pentecostal|405 Janssen Avenue|Mena|AR|71953|(479) 394-5647|http://www.unionmissionmena.org/
 w1456029578|First Baptist Church|34.5845|-94.2416|baptist|811 Port Arthur Avenue|Mena|AR|71953|(479) 394-2541|https://firstbaptistchurchmena.com/
-w1456029596|First Christian Church|34.5825|-94.2432|disciples|1010 Port Arthur Avenue|Mena|AR|71953
+w1456029596|First Christian Church|34.5825|-94.2432|disciples|1010 Port Arthur Avenue|Mena|AR|71953|(479) 394-1456|http://roseburgfcc.org
 w1456029597|First Presbyterian Church|34.5842|-94.2425|presbyterian|904 Church Avenue|Mena|AR|71953|(479) 394-3583|https://firstchurchmena.org/
 w1456362208|Free Jesus Name Pentecostal Holiness Church|34.5768|-94.2391|pentecostal||Mena|AR
-w406629216|Springhill Baptist Church|34.9849|-94.5789|baptist||Poteau|OK
+w406629216|Springhill Baptist Church|34.9849|-94.5789|baptist|18210 State Highway 83|Poteau|OK|74940|(918) 658-2086|http://www.springhill.us/
 w481890978|victory life church|34.0201|-94.7384||201 James Butler Drive|Broken Bow|OK|74728|(580) 245-6081|https://victorylifechurch.com/locations/brokenbow/|Su 10:00; We 18:30
 w661495528|Chapel|34.0546|-94.4490|||De Queen|AR
 w711645296|Broken Bow First Assembly of God|34.0111|-94.7384|pentecostal|1501 South Park Drive|Broken Bow|OK|74728|(580) 584-6546|http://www.brokenbowfirst.org/|Su 09:30 "Sunday school", Su 10:30 "Worship"; We 19:00 "Classes"
 w761528196|Saint Agnes Catholic Church|34.5864|-94.2428|catholic|203 8th Street|Mena|AR|71953|(479) 394-1017|https://www.stagneschurchmena.org/
-w965765487|Good News Fellowship|34.0290|-94.7207|||Broken Bow|OK
+w965765487|Good News Fellowship|34.0290|-94.7207||1533 E Martin Luther King Dr|Broken Bow|OK|74728|(580) 584-2944
 w965765488|First Presbyterian Church|34.0252|-94.7410|presbyterian|204 South Costilow Street|Broken Bow|OK|74728|(580) 584-6111|http://www.fpc-brokenbow.org/
-w965765512|First Baptist Church|34.0320|-94.7387|baptist|505 North Broadway Street|Broken Bow|OK|74728
-w965778745|Hochatown Assembly of God|34.1567|-94.7516|pentecostal|9512 US 259|Hochatown|OK|74728|(580) 494-7355
+w965765512|First Baptist Church|34.0320|-94.7387|baptist|505 North Broadway Street|Broken Bow|OK|74728|(580) 584-6353|http://FBCbrokenbow.com/
+w965778745|Hochatown Assembly of God|34.1567|-94.7516|pentecostal|9512 US 259|Hochatown|OK|74728|(580) 494-7355|http://brokenbowfirst.org
 w966040522|Sweet Home Church|34.0550|-94.7447|||Broken Bow|OK
 w966040542|Mt. Herman Free Holiness Church|34.3033|-94.8126|pentecostal|||OK
 w969446530|Broken Bow Church of Christ|34.0195|-94.7444|churchofchrist|400 West Airport Road|Broken Bow|OK|74728|(580) 584-9248|https://www.bbchurchofchrist.org/
@@ -187,7 +307,7 @@ w990212826|Faith Christian Center|34.0420|-94.7385||100 Tanglewood Drive|Broken 
 w990444503|Eastside Baptist Church|34.0291|-94.7321|baptist|210 Lukfata Street|Broken Bow|OK|74728
 w991185647|New Life United Pentecostal Church|34.0277|-94.7423|pentecostal|101 North McClure Street|Broken Bow|OK|74728|(580) 584-9383|https://www.upci.org
 w991185648|Lakeside Christian Church|34.0302|-94.7367||322 North Main Street|Broken Bow|OK|74728|(580) 584-3670
-w991185650|Oak Grove Church|34.0259|-94.6618|||Broken Bow|OK
+w991185650|Oak Grove Church|34.0259|-94.6618|baptist|2464 Red Arrow Rd|Broken Bow|OK|74728|(580) 584-9363|http://oakgrovembchurch.net
 w991185660|Saint Matthew Church|34.0210|-94.6576|||Broken Bow|OK
-w991565887|Lukfata Church|34.0193|-94.7741||1444 Lukfata Church Road|Broken Bow|OK|74728|(580) 584-6788|https://www.lukfatabaptistchurch.org
-w991568145|Charity Baptist Church|34.0429|-94.7388|baptist|1400 North Park Drive|Broken Bow|OK|74728|(580) 584-3144
+w991565887|Lukfata Church|34.0193|-94.7741|baptist|1444 Lukfata Church Road|Broken Bow|OK|74728|(580) 584-6788|https://www.lukfatabaptistchurch.org
+w991568145|Charity Baptist Church|34.0429|-94.7388|baptist|1400 North Park Drive|Broken Bow|OK|74728|(580) 584-3144|http://charitybaptistbb.com/

@@ -1,16 +1,16 @@
-n2699255260|Grierson Hill Chapel|34.6560|-98.4234|catholic|3280 Crane Avenue|Ft. Sill|OK|73503|(580) 442-5001
-n356731677|Clara Church|34.0890|-98.6987|||Burkburnett|TX
+n2699255260|Grierson Hill Chapel|34.6560|-98.4234|catholic|3280 Crane Avenue|Ft. Sill|OK|73503|(580) 442-5001|http://sill-www.army.mil/usag/chapel
+n356731677|Clara Church|34.0890|-98.6987|lutheran|11867 FM 1813|Burkburnett|TX|76367|(940) 569-3097|http://www.trinitylutheranchurchofclara.org
 n356841571|First Assembly of God of Burkburnett Church|34.0934|-98.5681|pentecostal||Burkburnett|TX
 n356841584|Bethel Baptist Church|34.0231|-98.9076|baptist||Electra|TX
 n356844068|Apostolic Faith United Pentecostal Church|34.0965|-98.5751|pentecostal||Burkburnett|TX
 n356844097|Electra Community Church|34.0145|-98.9234|nondenom||Electra|TX
-n356844177|Grace Lutheran Church of Burkburnett|34.0980|-98.5698|lutheran||Burkburnett|TX
-n356844189|First United Methodist Church of Burkburnett|34.0988|-98.5724|methodist||Burkburnett|TX
-n356844245|Burkburnett Church of Christ|34.0959|-98.5710|churchofchrist||Burkburnett|TX
+n356844177|Grace Lutheran Church of Burkburnett|34.0980|-98.5698|lutheran|410 E 3rd St|Burkburnett|TX|76354|(940) 569-2706|https://www.lcms.org/
+n356844189|First United Methodist Church of Burkburnett|34.0988|-98.5724|methodist|301 E 4th St|Burkburnett|TX|76354|(940) 569-3348|http://www.fumcburkburnett.org
+n356844245|Burkburnett Church of Christ|34.0959|-98.5710|churchofchrist|204 N Ave C|Burkburnett|TX|76354|(940) 569-2593|http://churchofchrist793.placeweb.site/
 n356844247|Central Church of Christ of Burkburnett|34.0801|-98.5889|churchofchrist||Burkburnett|TX
-n356844249|Church of Christ|34.0248|-98.9220|churchofchrist||Electra|TX
-n356844259|Eastside Church of Christ|34.0240|-98.9092|churchofchrist||Electra|TX
-n356844318|Hillside Baptist Church|34.0390|-98.9037|baptist||Electra|TX
+n356844249|Church of Christ|34.0248|-98.9220|churchofchrist|601 S Main St|Electra|TX|76360|(940) 495-2589
+n356844259|Eastside Church of Christ|34.0240|-98.9092|churchofchrist|708 E Railroad Ave|Electra|TX|76360|(940) 495-4550|http://www.churchofchrist.org/
+n356844318|Hillside Baptist Church|34.0390|-98.9037|baptist|1105 Douglas Rd|Electra|TX|76360|(940) 495-3886
 n357385374|Antioch Church|34.2326|-98.9581|||Davidson|OK
 n357385377|Antioch Church|34.5070|-98.4706|||Lawton|OK
 n357385711|Banner Church|34.4915|-98.0873|||Duncan|OK
@@ -19,73 +19,73 @@ n357386022|Bellview Church|34.8984|-98.4614|||Apache|OK
 n357386299|Bible Church|34.3637|-98.5562|nondenom||Faxon|OK
 n357387115|Brown Church|34.2951|-98.3114|||Walters|OK
 n357387718|Cache Creek Indian Mission|34.9573|-98.5681|||Caddo|OK
-n357387792|Calvary Church|34.5992|-98.3995|||Lawton|OK
+n357387792|Calvary Church|34.5992|-98.3995|baptist|715 SW H Ave|Lawton|OK|73501|(580) 353-2006|http://www.calvarybaptistlawton.org/
 n357389442|Comanche Indian Mission|34.6333|-98.3883|||Lawton|OK|73507
-n357390435|Denton Church|34.6667|-98.1264|||Central High|OK
-n357390489|Deyo Memorial Chapel|34.5901|-98.5451|||Lawton|OK
+n357390435|Denton Church|34.6667|-98.1264|baptist|279070 Ballpark Rd|Central High|OK|73055|(940) 498-2498|http://dentonbaptistchurch.blogspot.com
+n357390489|Deyo Memorial Chapel|34.5901|-98.5451|baptist|sw|Lawton|OK|73527
 n357391811|Emerson Mission|34.3626|-98.4267|||Walters|OK|73572
 n357392134|Fair Church|34.4345|-98.0884|||Empire City|OK
 n357395755|Johnson Chapel|34.5895|-98.4220|||Lawton|OK
-n357396501|Laverty Church|34.9884|-98.0764|||Cement|OK
+n357396501|Laverty Church|34.9884|-98.0764|baptist|2776 County Street 2760|Cement|OK|73017|(405) 222-1141
 n357397064|Little Washita Indian Church|34.8415|-98.2028|||Fletcher|OK
 n357397208|Lone Star Church|34.4037|-98.2067|||Walters|OK
-n357399107|Mount Scott Comache United Methodist Church|34.7467|-98.4573|methodist|9538 4 Mile Road|Lawton|OK
-n357399110|Mount Scott Kiowa Methodist Church|34.7728|-98.5117|methodist||Lawton|OK
+n357399107|Mount Scott Comache United Methodist Church|34.7467|-98.4573|methodist|9538 4 Mile Road|Lawton|OK|73507|(580) 492-5339
+n357399110|Mount Scott Kiowa Methodist Church|34.7728|-98.5117|methodist|11312 NW Miller Rd|Lawton|OK|73507|(580) 492-6949|http://nativenationsministries.com
 n357402802|Rainy Mountain Church|34.9423|-98.9548|||Hobart|OK
 n357404691|Sheridan Road Chapel|34.6537|-98.4214|||Lawton|OK
-n357407937|Wesley Chapel|34.5515|-98.5437|||Lawton|OK
-n357409596|New Post Chapel|34.6737|-98.4015|||Lawton|OK
+n357407937|Wesley Chapel|34.5515|-98.5437|methodist|12604 SW Woodlawn Rd|Lawton|OK|73505|(580) 536-0316|http://Love-Grows-Here.org/
+n357409596|New Post Chapel|34.6737|-98.4015||1005 Shade Ave|Lawton|OK|73503|(580) 442-5001
 n357409599|Old Post Chapel|34.6716|-98.3847|||Lawton|OK
 n357409609|Cache Road Church|34.6270|-98.4567|||Lawton|OK
 n357409613|Westwood Church|34.6315|-98.4401|||Lawton|OK
-n357409618|Holy Cross Church|34.6298|-98.4395|||Lawton|OK
+n357409618|Holy Cross Church|34.6298|-98.4395|lutheran|2105 NW 38th St|Lawton|OK|73505|(580) 357-7684|http://www.holycrosslawton.org/
 n357409626|Pollard Avenue Church|34.6345|-98.3845|||Lawton|OK
 n357409632|Hartell Boulevard Chapel|34.6490|-98.4142|||Lawton|OK
 n357409640|Primitive Church|34.7381|-98.4751|||Medicine Park|OK
 n357409648|Rogers Lane Church|34.6370|-98.4001|||Lawton|OK
 n357409655|Mission Village Church|34.6340|-98.3933|||Lawton|OK
 n357409662|South Church|34.6340|-98.4067|||Lawton|OK
-n357409668|Comanche Church|34.6329|-98.3883|||Lawton|OK
+n357409668|Comanche Church|34.6329|-98.3883|reformed|201 NW Mission Blvd|Lawton|OK|73507|(580) 355-4939|https://comanche-reformed-church.hub.biz
 n357409699|Community Church|34.9717|-98.5848|nondenom||Carnegie|OK
 n357409719|Cache Creek Full Gospel Church|34.9490|-98.6031|pentecostal||Lawton|OK
-n357409724|Pete Coffey Church|34.6262|-98.6372|||Cache|OK
+n357409724|Pete Coffey Church|34.6262|-98.6372|mennonite|501 10th St|Cache|OK|73527|(580) 429-8496
 n357409739|Cache Indian Church of the Nazarine|34.6231|-98.6626|||Cache|OK
-n357409818|Southside Church|34.6479|-98.9552|||Snyder|OK
+n357409818|Southside Church|34.6479|-98.9552|baptist|205 18th St|Snyder|OK|73566|(580) 569-4249|https://www.sbc.net/
 n357409868|Pioneer Church|34.9853|-98.0167|||Chickasha|OK
-n357409877|Post Oak Church|34.6215|-98.7565|||Indiahoma|OK
+n357409877|Post Oak Church|34.6215|-98.7565|mennonite|115 NW Indiahoma Rd|Indiahoma|OK|73552|(580) 246-3566|http://usmb.org
 n357409892|Midway Church|34.6341|-98.2121|||Lawton|OK
 n357409906|Full Gospel Church|34.9509|-98.3184|pentecostal||Apache|OK
 n357409909|Assembly of God Church|34.9509|-98.3062|pentecostal||Apache|OK
 n357409914|Pentecostal Church|34.8992|-98.3523|pentecostal||Apache|OK
-n357409923|Banner Assembly Church|34.5059|-98.0145|||Duncan|OK
-n357409927|Hulen Church|34.5067|-98.2245|||Lawton|OK
-n357409937|Komah Memorial Church|34.6298|-98.5995|||Cache|OK
+n357409923|Banner Assembly Church|34.5059|-98.0145|pentecostal|5450 W Beech Ave|Duncan|OK|73533|(580) 255-4182|https://www.duncanagchurch.org
+n357409927|Hulen Church|34.5067|-98.2245|methodist|Highway 65 and|Lawton|OK|73572|(580) 512-4781
+n357409937|Komah Memorial Church|34.6298|-98.5995|||Cache|OK|73527|(580) 429-8462
 n357409952|Memorial Church|34.8981|-98.4589|||Apache|OK
 n357409956|Mount Zion Church|34.9859|-98.4014|||Apache|OK
 n357409993|Southside Church|34.5690|-98.4039|||Lawton|OK
-n357409997|Barnett Chapel|34.5730|-98.4017|||Lawton|OK
-n357410002|Liberty Heights Church|34.6187|-98.4176|||Lawton|OK
+n357409997|Barnett Chapel|34.5730|-98.4017|methodist|3418 SW Overland Dr|Lawton|OK|73501|(580) 353-6607
+n357410002|Liberty Heights Church|34.6187|-98.4176||1802 NW Elm Ave|Lawton|OK|73507|(580) 353-0922|http://www.disciples.org/congregation/listing/liberty-heights-christian-church/claim
 n357410005|Jefferson Church|34.5987|-98.4264|||Lawton|OK
-n357410010|Salem Church|34.5984|-98.4251|||Lawton|OK
-n357410015|Rose Hill Church|34.5825|-98.4075|||Lawton|OK
+n357410010|Salem Church|34.5984|-98.4251|baptist|2406 SW H Ave|Lawton|OK|73505|(580) 248-5051
+n357410015|Rose Hill Church|34.5825|-98.4075|churchofchrist|1212 SW Tennessee Ave|Lawton|OK|73501|(580) 357-6768|http://www.church-of-christ.org
 n357410019|Greater Galilee Church|34.5923|-98.4023|||Lawton|OK
 n357410024|Saint Elmo Church|34.5917|-98.4051|||Lawton|OK
 n357410029|Saint Johns Church|34.6073|-98.3989|||Lawton|OK
-n357410034|Central Church|34.6067|-98.4023|||Lawton|OK
-n357410039|Trinity Church|34.6084|-98.4178|||Lawton|OK
-n357410063|Calvary Church|34.6123|-98.4259|||Lawton|OK
+n357410034|Central Church|34.6067|-98.4023|baptist|901 SW B Ave|Lawton|OK|73501|(580) 353-6750|https://lawtoncentral.com/
+n357410039|Trinity Church|34.6084|-98.4178|baptist|1916 W Gore Blvd|Lawton|OK|73501|(580) 353-5304|http://www.lawtontrinity.org
+n357410063|Calvary Church|34.6123|-98.4259|pentecostal|2402 NW Bell Ave|Lawton|OK|73505|(580) 353-0420|http://www.lawtoncalvary.com/
 n357410068|Saint Pauls Church|34.6176|-98.4409|||Lawton|OK
-n357410074|Gore Boulevard Church|34.6094|-98.4692|||Lawton|OK
+n357410074|Gore Boulevard Church|34.6094|-98.4692|churchofchrist|6235 W Gore Blvd|Lawton|OK|73505|(580) 536-7410|http://lawtonchurchofchrist.com/
 n357410080|Boulevard Church|34.6095|-98.4592|||Lawton|OK
 n357410087|Saint Margets Church|34.6212|-98.4545|||Lawton|OK
-n357410094|Western Hills Church|34.6211|-98.4594|||Lawton|OK
+n357410094|Western Hills Church|34.6211|-98.4594|churchofchrist|1108 NW 53rd St|Lawton|OK|73505|(580) 353-4890|http://www.whchurch.com/
 n357410101|Emmanuel Church|34.6190|-98.4603|||Lawton|OK
-n357410106|Brockland Church|34.6231|-98.4748|||Lawton|OK
-n357410112|Olivet Church|34.6048|-98.4742|||Lawton|OK
+n357410106|Brockland Church|34.6231|-98.4748|baptist|6515 NW Maple Ave|Lawton|OK|73505|(580) 536-8097|http://www.shider.com
+n357410112|Olivet Church|34.6048|-98.4742|baptist|320 SW 67th St|Lawton|OK|73505|(580) 536-2529|http://www.olivetbaptistlawton.com
 n357410119|Crystal Hills Church|34.6084|-98.4884|||Lawton|OK
-n357410125|Holy Family Church|34.6204|-98.4948|||Lawton|OK
+n357410125|Holy Family Church|34.6204|-98.4948|catholic|1010 NW 82nd St|Lawton|OK|73505|(580) 536-6351|http://www.holyfamilylawton.org/
 n357410131|Indian Memorial Church|34.5659|-98.3862|||Lawton|OK
-n357410301|The Holy City of the Wichitas (historic church)|34.7428|-98.5911||262 Holy City Rd|Cache|OK|73527
+n357410301|The Holy City of the Wichitas (historic church)|34.7428|-98.5911||262 Holy City Rd|Cache|OK|73527|(580) 429-3361|http://www.theholycityofthewichitas.org/
 n357411914|United Methodist Church of Apache|34.8712|-98.3737|methodist||Apache|OK
 n357411946|Saint Ann's Church|34.7828|-98.2887|||Elgin|OK
 n357411963|Midway Church|34.9667|-98.2334|||Anadarko|OK
@@ -95,76 +95,76 @@ n357457433|Seventh Day Adventist Church|34.2629|-98.0170|adventist||Addington|OK
 n357457448|Community Church|34.3190|-98.0781|nondenom||Hastings|OK
 n357457452|Friendship Church|34.3179|-98.0345|||Comanche|OK
 n357457685|Church of Apache|34.8715|-98.3742|||Apache|OK
-n357457813|Old Post Church|34.6717|-98.3848|||Lawton|OK
+n357457813|Old Post Church|34.6717|-98.3848||425 Hamilton Rd|Lawton|OK|73503|(580) 442-2636
 n357458093|Saint Andrew Church|34.6045|-98.4056|||Lawton|OK
-n357458095|Saint Andrew Church|34.6072|-98.3980|||Lawton|OK
-n357458100|Saint Paul Church|34.6173|-98.4401|||Lawton|OK
+n357458095|Saint Andrew Church|34.6072|-98.3980|lutheran|102 SW 7th St|Lawton|OK|73501|(580) 353-0556|http://stjohnlawton.com/
+n357458100|Saint Paul Church|34.6173|-98.4401|methodist|910 NW 38th St|Lawton|OK|73505|(580) 355-5757|http://stpaulslawton.org/
 n357458455|East Church|34.6001|-98.3406|||Lawton|OK
 n357458459|Aldersgate Church|34.6009|-98.3401|||Lawton|OK
-n357458468|Carriage Hills Church|34.6081|-98.3481|||Lawton|OK
-n357458484|Church of Christ|34.5886|-98.3290|churchofchrist||Lawton|OK
+n357458468|Carriage Hills Church|34.6081|-98.3481||3211 E Gore Blvd|Lawton|OK|73501|(580) 678-4591|http://chcclawton.com/
+n357458484|Church of Christ|34.5886|-98.3290|churchofchrist|4906 SE Avalon Ave|Lawton|OK|73501|(580) 357-2915|http://www.church-of-christ.org
 n357458810|Ahpeatone Church|34.3465|-98.5517|||Faxon|OK
 n357458881|Valley View Church|34.3626|-98.2089|||Walters|OK
 n357461883|First United Methodist Church|34.7759|-98.2923|methodist||Elgin|OK
 n357463346|First Baptist Church|34.3556|-98.3075|baptist||Walters|OK
 n357463356|Saint Patrick Catholic Church|34.3612|-98.3075|catholic||Walters|OK
-n357463359|Open Door Church of God|34.3626|-98.3075|pentecostal||Walters|OK
+n357463359|Open Door Church of God|34.3626|-98.3075|pentecostal|225 E Arlington Ave|Walters|OK|73572|(580) 875-2348
 n357463363|First Christian Church|34.3570|-98.3089|disciples||Walters|OK
-n357463367|Walters Church of Christ|34.3570|-98.3095|churchofchrist||Walters|OK
-n357463371|Walters First United Methodist Church|34.3601|-98.3078|methodist||Walters|OK
-n357465490|First Baptist Church|34.6190|-98.7523|baptist||Indiahoma|OK
-n357465641|Bethel Assembly of God Church|34.6042|-98.4059|pentecostal||Lawton|OK
-n357465644|Bethel Baptist Church|34.6131|-98.4170|baptist||Lawton|OK
-n357465648|Bethlehem Baptist Church|34.6104|-98.3973|baptist||Lawton|OK
+n357463367|Walters Church of Christ|34.3570|-98.3095|churchofchrist|400 S Broadway St|Walters|OK|73572|(580) 875-3360|http://www.church-of-christ.org
+n357463371|Walters First United Methodist Church|34.3601|-98.3078|methodist|202 E Oklahoma Ave|Walters|OK|73572|(580) 875-2536|http://waltersumc.com/
+n357465490|First Baptist Church|34.6190|-98.7523|baptist|305 Main St|Indiahoma|OK|73552|(580) 246-3406|http://www.firstb.org
+n357465641|Bethel Assembly of God Church|34.6042|-98.4059|pentecostal|1115 SW D Ave|Lawton|OK|73501|(580) 355-1924|http://www.ag.org
+n357465644|Bethel Baptist Church|34.6131|-98.4170|baptist|1902 NW Columbia Ave|Lawton|OK|73507|(580) 713-6404|http://LBClawton.org/
+n357465648|Bethlehem Baptist Church|34.6104|-98.3973|baptist|602 NW Arlington Ave|Lawton|OK|73507|(580) 355-7818|http://www.bbclawton.org/
 n357465653|Bible Baptist Church|34.6054|-98.4139|baptist||Lawton|OK
-n357465656|Blessed Sacrament Catholic Church|34.6083|-98.3981|catholic||Lawton|OK
-n357465666|Cameron Baptist Church|34.6053|-98.4307|baptist||Lawton|OK
+n357465656|Blessed Sacrament Catholic Church|34.6083|-98.3981|catholic|12 SW 7th St|Lawton|OK|73501|(580) 355-2054|http://www.lawtoncatholic.com/
+n357465666|Cameron Baptist Church|34.6053|-98.4307|baptist|2621 SW C Ave|Lawton|OK|73505|(580) 355-4854|http://www.cameronbaptist.com/
 n357465669|Cameron Church of God|34.6062|-98.4276|pentecostal||Lawton|OK
 n357465675|Christ Gospel Church|34.6379|-98.4401|||Lawton|OK
-n357465680|Centenary United Methodist Church|34.6037|-98.3987|methodist||Lawton|OK
+n357465680|Centenary United Methodist Church|34.6037|-98.3987|methodist|704 SW D Ave|Lawton|OK|73501|(580) 355-5660|http://www.lawtoncentenary.org/
 n357465683|Christ Holy Sanctified Church|34.5879|-98.4114|||Lawton|OK
 n357465686|Christ Temple Pentecostal Church|34.5909|-98.4156|pentecostal||Lawton|OK
-n357465690|Christian Center|34.5945|-98.4248|||Lawton|OK
-n357465693|Church of Christ-Sullivan Village|34.6048|-98.3351|churchofchrist||Lawton|OK
-n357465696|Church of God|34.6001|-98.4248|pentecostal||Lawton|OK
-n357465702|Church of Christ|34.5945|-98.4003|churchofchrist||Lawton|OK
+n357465690|Christian Center|34.5945|-98.4248||2405 SW Lee Blvd|Lawton|OK|73505|(580) 357-4498|http://lawtonchristiancenter.org
+n357465693|Church of Christ-Sullivan Village|34.6048|-98.3351|churchofchrist|531 SE 45th St|Lawton|OK|73501|(580) 248-1020|http://sullivanvillage.churchofchrist.info/
+n357465696|Church of God|34.6001|-98.4248|pentecostal|2401 SW H Ave|Lawton|OK|73505|(580) 355-4810
+n357465702|Church of Christ|34.5945|-98.4003|churchofchrist|1205 SW 8th St|Lawton|OK|73501|(580) 355-1779
 n357465705|Cornerstone Fellowship Church|34.5942|-98.3573|||Lawton|OK
-n357465707|Saint Johns Baptist Church|34.5884|-98.4164|baptist||Lawton|OK
-n357465710|Church of the Living God|34.5890|-98.4109|||Lawton|OK
-n357465721|Faith Bible Church|34.5981|-98.4381|nondenom||Lawton|OK
-n357465725|Faith Family Fellowship Church|34.6020|-98.3873|||Lawton|OK
-n357465733|First Baptist Church|34.6067|-98.3956|baptist||Lawton|OK
-n357465752|First Christian Church|34.6043|-98.3987|disciples||Lawton|OK
-n357465756|First Baptist West Church|34.6223|-98.4818|baptist||Lawton|OK
-n357465765|First Presbyterian Church|34.6073|-98.4087|presbyterian||Lawton|OK
+n357465707|Saint Johns Baptist Church|34.5884|-98.4164|baptist|1504 SW NH Jones Ave|Lawton|OK|73501|(580) 357-3542|http://www.sjmbclawton.com/
+n357465710|Church of the Living God|34.5890|-98.4109||1529 SW N H Jones Ave|Lawton|OK|73501|(580) 355-1678|https://cotlgok.churchtrac.com/give
+n357465721|Faith Bible Church|34.5981|-98.4381|nondenom||Lawton|OK||(580) 357-6600|https://faithbiblelawton.churchtrac.com/
+n357465725|Faith Family Fellowship Church|34.6020|-98.3873||14 SW F Ave|Lawton|OK|73501|(580) 353-8400|http://fffchurch.org/
+n357465733|First Baptist Church|34.6067|-98.3956|baptist|501 SW B Ave|Lawton|OK|73501|(580) 353-1770|https://simplebooklet.com/whengodwhispers
+n357465752|First Christian Church|34.6043|-98.3987|disciples|701 SW D Ave|Lawton|OK|73501|(580) 355-2437|http://www.fcclawton.org
+n357465756|First Baptist West Church|34.6223|-98.4818|baptist|7302 NW Cache Rd|Lawton|OK|73505|(580) 536-4227|https://www.instagram.com/fbwlawton/
+n357465765|First Presbyterian Church|34.6073|-98.4087|presbyterian|1302 SW A Ave|Lawton|OK|73501|(580) 355-0215|https://firstpresbyterianlawton.com/
 n357465769|First Church of God|34.6326|-98.4189|pentecostal||Lawton|OK
-n357465773|First Church of the Nazarene|34.6101|-98.4098|nazarene||Lawton|OK
-n357465777|First Free Will Baptist Church|34.6084|-98.4253|baptist||Lawton|OK
-n357465786|First United Methodist Church|34.6179|-98.4726|methodist||Lawton|OK
+n357465773|First Church of the Nazarene|34.6101|-98.4098|nazarene|1402 NW Arlington Ave|Lawton|OK|73507|(580) 355-0649|http://www.lawtonnaz.com/
+n357465777|First Free Will Baptist Church|34.6084|-98.4253|baptist|10 SW 24th St|Lawton|OK|73505|(580) 355-4668|http://www.FFWBCLawtonOK.org/
+n357465786|First United Methodist Church|34.6179|-98.4726|methodist|6616 NW Ferris Ave|Lawton|OK|73505|(580) 536-6884|http://www.umc.org/
 n357465790|First World Outreach Church|34.6254|-98.4801|||Lawton|OK
 n357465793|Free Gospel Church-Our Lord|34.6079|-98.4064|||Lawton|OK
-n357465798|Friendship Pentecostal Church|34.5859|-98.4098|pentecostal||Lawton|OK
-n357465802|Full Gospel Lawton Korean Church|34.6129|-98.4020|pentecostal||Lawton|OK||||||ko
-n357465806|Grace Fellowship Church|34.6204|-98.4603|||Lawton|OK
+n357465798|Friendship Pentecostal Church|34.5859|-98.4098|pentecostal|1408 SW Pennsylvania Ave|Lawton|OK|73501|(580) 357-4148|http://thefphc.com/
+n357465802|Full Gospel Lawton Korean Church|34.6129|-98.4020|pentecostal|902 NW Columbia Ave|Lawton|OK|73507|(580) 355-9758||||ko
+n357465806|Grace Fellowship Church|34.6204|-98.4603||5333 NW Liberty Ave|Lawton|OK|73505|(580) 353-3096|http://www.gracelawton.org/
 n357465810|Grace United Methodist Church|34.6167|-98.4678|methodist||Lawton|OK
-n357465816|Greater Faith Apostolic Church|34.6187|-98.4681|pentecostal||Lawton|OK
-n357465820|Grant Chapel African Methodist Episcopal Church|34.5895|-98.4137|methodist||Lawton|OK
-n357465828|Seventh Day Adventist Church|34.5898|-98.4142|adventist||Lawton|OK
-n357465833|Immanuel Baptist Church|34.5934|-98.4048|baptist||Lawton|OK
+n357465816|Greater Faith Apostolic Church|34.6187|-98.4681|pentecostal||Lawton|OK||(580) 536-2219|https://gfattoplawton.org/
+n357465820|Grant Chapel African Methodist Episcopal Church|34.5895|-98.4137|methodist|1628 SW McKinley Ave|Lawton|OK|73501|(580) 353-2229|https://www.ame-church.com/
+n357465828|Seventh Day Adventist Church|34.5898|-98.4142|adventist|170 SW McKinley Ave|Lawton|OK|73501|(580) 353-0753|http://adventistgiving.org/donate/ANWBNH
+n357465833|Immanuel Baptist Church|34.5934|-98.4048|baptist|1314 SW 11th St|Lawton|OK|73501|(580) 353-6753|http://www.ibcmarshall.com
 n357465852|Korean First Baptist Church|34.5926|-98.4406|baptist||Lawton|OK||||||ko
-n357465855|Korean Presbyterian Church|34.6176|-98.4403|presbyterian||Lawton|OK||||||ko
+n357465855|Korean Presbyterian Church|34.6176|-98.4403|presbyterian|920 NW 38th St|Lawton|OK|73505|(580) 699-3555||||ko
 n357465858|Lawton Baptist Tabernacle|34.6206|-98.4684|baptist||Lawton|OK
 n357465863|Lawton District Office Methodist Church|34.6234|-98.4726|methodist||Lawton|OK
 n357465867|Lawton Heights Church-Nazarene|34.6315|-98.4156|nazarene||Lawton|OK
-n357465871|Lawton Heights United Methodist Church|34.6279|-98.4131|methodist||Lawton|OK
-n357465879|Locust Grove Baptist Church|34.6520|-98.2492|baptist||Lawton|OK
+n357465871|Lawton Heights United Methodist Church|34.6279|-98.4131|methodist|1514 NW Andrews Ave|Lawton|OK|73507|(580) 353-5602|http://www.umc.org
+n357465879|Locust Grove Baptist Church|34.6520|-98.2492|baptist|11848 NE Townley Rd|Lawton|OK|73538|(580) 678-4227|http://locustgrovebaptistchurch.com
 n357465892|Living Word Church of God|34.5956|-98.4092|pentecostal||Lawton|OK
-n357465903|Mount Calvery Baptist Church|34.5926|-98.4109|baptist||Lawton|OK
-n357465910|New Hope Church of God-Christ|34.5917|-98.4109|pentecostal||Lawton|OK
-n357465916|Northside Southern Baptist Church|34.6270|-98.4162|baptist||Lawton|OK
-n357465920|New Zion Baptist Church|34.5887|-98.4201|baptist||Lawton|OK
+n357465903|Mount Calvery Baptist Church|34.5926|-98.4109|baptist|1403 SW Summit Ave|Lawton|OK|73501|(580) 355-0090
+n357465910|New Hope Church of God-Christ|34.5917|-98.4109|pentecostal|1502 SW Monroe Ave|Lawton|OK|73501|(580) 355-3237
+n357465916|Northside Southern Baptist Church|34.6270|-98.4162|baptist|1715 NW Taylor Ave|Lawton|OK|73507|(580) 355-6631|https://www.sbc.net/
+n357465920|New Zion Baptist Church|34.5887|-98.4201|baptist|2101 SW NH Jones Ave|Lawton|OK|73501|(580) 355-6763|http://newzion-baptistchurch.org
 n357465922|Open Door Church of God-Christ|34.5879|-98.4126|pentecostal||Lawton|OK
-n357465924|Powerhouse Church of God|34.5826|-98.4105|pentecostal||Lawton|OK
+n357465924|Powerhouse Church of God|34.5826|-98.4105|pentecostal|2502 Jesse L Davenport St|Lawton|OK|73501|(580) 248-1397
 n357465929|Outreach Ministries Church|34.5945|-98.4142|||Lawton|OK
 n357465931|Pentecostal Church of God|34.5998|-98.3973|pentecostal||Lawton|OK
 n357465933|Red Barn Church|34.6231|-98.4578|||Lawton|OK
@@ -172,50 +172,225 @@ n357465937|Spring Valley Bible Church|34.6215|-98.4545|nondenom||Lawton|OK
 n357465941|Skyline Missionary Baptist Church|34.5937|-98.3559|baptist||Lawton|OK
 n357465949|Saint James Baptist Church|34.5862|-98.4126|baptist||Lawton|OK
 n357465952|Un Neuvo Amanecer Con Cristo Church|34.5945|-98.4237|||Lawton|OK||||||es
-n357465957|Union Baptist Church|34.5906|-98.4123|baptist||Lawton|OK
-n357465965|United Pentecostal Church|34.6004|-98.4014|pentecostal||Lawton|OK
+n357465957|Union Baptist Church|34.5906|-98.4123|baptist|1601 Charles Whitlow Ave|Lawton|OK|73501|(580) 355-3224|http://unionbaptistchurchlawton.com/
+n357465965|United Pentecostal Church|34.6004|-98.4014|pentecostal|816 SW G Ave|Lawton|OK|73501|(580) 355-1772|http://www.upci.org/
 n357465969|University Church of God|34.6078|-98.4329|pentecostal||Lawton|OK
-n357465971|Western Hills Christian Church|34.6245|-98.4920|||Lawton|OK
-n357465974|Westside Church of God|34.6220|-98.4698|pentecostal||Lawton|OK
+n357465971|Western Hills Christian Church|34.6245|-98.4920||1401 NW 82nd St|Lawton|OK|73505|(580) 536-1880|https://www.youtube.com/@whcclawton
+n357465974|Westside Church of God|34.6220|-98.4698|pentecostal|1203 NW 63rd St|Lawton|OK|73505|(580) 536-2130|http://maranathacog.org
 n357471452|First Assembly of God|34.6585|-98.9496|pentecostal||Snyder|OK
-n357471456|Church of Christ|34.6544|-98.9515|churchofchrist||Snyder|OK
+n357471456|Church of Christ|34.6544|-98.9515|churchofchrist|1102 E St|Snyder|OK|73566|(580) 569-2382|http://www.church-of-christ.org
 n357471460|Faith Tabernacle Miracle Church|34.6504|-98.9516|||Snyder|OK
-n5409464735|First Assembly of God Church|34.7777|-98.2878|pentecostal|921 3rd Street|Elgin|OK|73538
+n5409464735|First Assembly of God Church|34.7777|-98.2878|pentecostal|921 3rd Street|Elgin|OK|73538|(580) 492-4648|http://ag.org/
 n6968217897|Chapel|34.9007|-98.5017|||Apache|OK
-r13588699|St Paul Catholic Church|34.0358|-98.9207|catholic|500 North Bailey Street|Electra|TX|76360
-w1014965506|First Baptist Church|34.0341|-98.9208|baptist|406 West Garrison Avenue|Electra|TX|76360
-w1016430672|Red River Cowboy Church|34.0837|-98.5567||617 South Red River Expressway|Burkburnett|TX|76354
+o105979539881172|God's Family Community Church|34.6336|-98.4520|nondenom|4814 NW Floyd Ave|Lawton|OK|73505|(580) 248-8902|http://cometothefamily.org/
+o109322100181948|Wichita Baptist Church|34.6343|-98.6308|baptist|6th & Ash|Cache|OK|73527|(580) 429-8252|http://wichitabaptistchurch.placeweb.site/
+o110567371545599|Irving Baptist Church|34.0464|-98.0524|baptist||Ryan|OK
+o110815707133454|Beaver Creek Cowboy Church|34.4909|-98.1400||271847 E 1740 Rd|Duncan|OK|73533
+o111976619404177|Grace Community Church|34.7791|-98.2897|nondenom|420 I St|Elgin|OK|73538|(580) 492-4249
+o113767165813647|Word Alive Church|34.6073|-98.4211||2202 SW A Ave|Lawton|OK|73501|(580) 250-4232
+o114630901691181|Fletcher Christian Church|34.8234|-98.2300||102 Sycamore St|Fletcher|OK|73541|(580) 549-6652|http://www.fletcherchristianchurch.com/
+o115894028706320|Methodist Church First United|34.6048|-98.3899|methodist|301 SW C Ave|Lawton|OK|73501|(580) 429-3323|http://fumcshelbyville.wordpress.com
+o11602343366606|United Methodist Church|34.2283|-98.6830|methodist|401 Main|Grandfield|OK|73546|(580) 479-3289|http://www.umc.org
+o116814705586771|Abundant Life Christian Church|34.4768|-98.3840||13423 S Railroad St|Geronimo|OK|73543|(580) 355-9406
+o118277459305177|Mind of Christ Church Multiethnic|34.6240|-98.4084||1408 NW 13th St|Lawton|OK|73507|(580) 581-1505
+o119010560320018|Restoration Faith Kingdom International Worship Center|34.5940|-98.3944||408 SW Lee Blvd|Lawton|OK|73505|(650) 491-9374
+o124583061807421|First Baptist Church|34.8920|-98.3627|baptist|307 E Franklin Ave|Apache|OK|73006|(580) 588-2369|http://www.firstbaptistchurchapache.com/
+o1267494806173|First Baptist Church|34.0655|-98.1932|baptist|309 Washington St|Byers|TX|76357|(940) 529-6283|http://www.abc-usa.org
+o128851611018444|Randlett Baptist Church|34.1786|-98.4670|baptist|743 C Ave|Randlett|OK|73562|(580) 281-3477
+o130525184267900|New Life Fellowship Church|34.5748|-98.4041||3310 SW 11th St|Lawton|OK|73501|(580) 357-4740|http://newlifelawton.com/
+o13132460915500|Faith Apostolic Church|34.5993|-98.4058|pentecostal|1116 SW H Ave|Lawton|OK|73501
+o131966497567705|Crossroad Family Church|34.0343|-98.9180||221 W Harrison Ave|Electra|TX|76360|(940) 495-2660
+o135082676115027|One in the Spirit Christian Church|34.6162|-98.4050||702 NW Fort Sill Blvd|Lawton|OK|73507|(580) 319-9101|https://linktr.ee/oitscc
+o135739429395708|The UMC of Apache|34.9358|-98.3572|methodist|5000 S Hwy 281|Apache|OK|73006||http://www.umc-oimc.org/
+o138152798181547|Nu Rie Nun Church|34.6341|-98.4085||2512 NW 13th St|Lawton|OK|73507|(580) 919-9990
+o140838138903995|Heaven Way Apostolic Church|34.6357|-98.3995|pentecostal|911 NW Hilltop Dr|Lawton|OK|73507|(580) 585-2402
+o142375872793276|St Elmo Baptist Church|34.5915|-98.4124|baptist|1601 SW Monroe Ave|Lawton|OK|73501|(580) 355-6352|http://www.stelmobc.org/
+o143612674806918|Church of Christ Youth Minister|34.0273|-98.9284|churchofchrist|501 West Ave|Electra|TX|76360|(940) 495-2568|http://www.church-of-christ.org
+o144600756997035|PVBC Lawton|34.7829|-98.4746|baptist|4974 NW Meers Porter Hill Rd|Lawton|OK|73507|(580) 492-4428|http://www.pvbclawton.com/
+o145209882903989|All Tribes Assembly of God, Inc|34.6287|-98.6287|pentecostal|419 W C Ave|Cache|OK|73527
+o145242099204260|Abundant Life Christian Church|34.6341|-98.3934||509 NW Woodridge Dr|Lawton|OK|73507|(580) 355-9406|https://abundantlifechristianchurchlawton.org/
+o147270683714606|Sherwood Tsotigh United Methodist Church|34.6263|-98.6316|methodist|501 S 7th St|Cache|OK|73527|(580) 458-8009
+o147288719131187|Hunting Horse United Methodist Church|34.6024|-98.4273|methodist|611 SW 25th St|Lawton|OK|73505|(405) 401-0601|http://www.yellowpages.com/lawton-ok/hunting-horse-united-methodist-church
+o147441255311296|Apache Reformed Church|34.8880|-98.3654|reformed|524 S Coblake St|Apache|OK|73006|(580) 588-3370|http://www.ccmhonline.com
+o148664445882627|Lawton First United Methodist Church|34.6153|-98.4262|methodist|2602 NW Ferris Ave|Lawton|OK|73505|(580) 355-5204|http://www.lawtonfumc.org
+o15578357328373|Arena Cowboy Church|34.7942|-98.5155||7323 NW Wolf Rd|Lawton|OK|73507|(580) 492-4856|https://www.reverbnation.com/venue/153260
+o156005247701157|Evergreen Korean Church|34.6043|-98.4018||901 SW D Ave|Lawton|OK|73501|(580) 919-5113||||ko
+o156235184044593|Salt of the Earth Ministries|34.6322|-98.4296||2209 NW 25th St|Lawton|OK|73505|(580) 248-3170|http://www.soteminc.org/
+o158070244577653|Ninnekah Church Of Christ|34.9418|-98.0078|churchofchrist|609 W Highway 277|Ninnekah|OK|73067|(405) 222-0544
+o158083020116607|First Baptist Church of Cement|34.9323|-98.1399|baptist|106 Main St|Cement|OK|73017|(405) 489-3243|http://www.cementfbc.org/
+o159901598851857|First Baptist Church|34.4200|-98.1046|baptist|204 3rd St|Loco|OK|73442|(580) 467-2744
+o160498394413899|Church of Christ|34.7766|-98.2918|churchofchrist|317 2nd St|Elgin|OK|73538|(580) 464-3270|http://www.cyrilchurchofchrist.org
+o161943764287385|Cyril Church of Christ|34.8936|-98.2012|churchofchrist|317 2nd St|Cyril|OK|73029|(580) 464-3270|http://www.cyrilchurch.com/
+o162295670116578|Providence Missionary Baptist Church|34.5944|-98.3871|baptist|2 SE Lee Blvd|Lawton|OK|73501|(580) 647-9078
+o163001009668595|Letitia Baptist Church|34.5805|-98.2113|baptist|2606 S State Highway 65|Lawton|OK|73501|(580) 355-5110|http://www.lbclawton.com/
+o163655527477635|Emmanuel Lutheran Church|34.6188|-98.4754|lutheran|1022 NW 67th St|Lawton|OK|73505|(580) 536-5673
+o164330741891232|Bible Baptist Church|34.0354|-98.9111|baptist|310 E Glisson Ave|Electra|TX|76360|(940) 495-2622|https://bible-baptist-church-study-tx.hub.biz
+o169557071397898|First Christian Church|34.0963|-98.5698|disciples|214 N Ave D|Burkburnett|TX|76354|(940) 569-2062|http://www.burkfcc.org/
+o172406437736540|Greater Galilee Baptist Church|34.5921|-98.4101|baptist|1428 SW Jefferson Ave|Lawton|OK|73501|(580) 353-4676|http://www.ggalileebaptistchurch.com
+o173512019556677|Cache Full Gospel|34.6336|-98.6314|pentecostal|701 Walnut Ave|Cache|OK|73527|(580) 583-3626
+o174027896630881|Church of Christ|34.8907|-98.3644|churchofchrist|401 S Oak St|Apache|OK|73006|(580) 588-3405|http://www.church-of-christ.org
+o174593730334585|House of Christ Mission|34.5967|-98.3910||205 SW Park Ave|Lawton|OK|73501|(580) 248-4294
+o175304778371929|Freedom Christian Fellowship|34.5935|-98.3546||2527 SE Lee Blvd|Lawton|OK|73501|(580) 353-5745|http://www.freedomlawton.org
+o175892648557674|Landmark Holiness Church|34.6083|-98.2792|pentecostal|9301 E Gore Blvd|Lawton|OK|73501|(580) 238-9636|http://www.landmarkholiness.org/
+o177043093260686|ZOE Christian Center|34.5826|-98.4048||1108 SW Tennessee Ave|Lawton|OK|73501|(580) 357-5288|http://zoechristiancenter.org
+o177095346219502|First Baptist Church|34.2713|-98.2375|baptist|203 W Main St|Temple|OK|73568|(580) 342-6875|http://garbc.org
+o177612900467598|Baptist Collegiate Ministries|34.6033|-98.4307|baptist|2614 SW E Ave|Lawton|OK|73505|(580) 353-4197|http://www.tnbaptist.org
+o177865577080063|Bible Baptist Church|34.5955|-98.4844|baptist|7501 SW Lee Blvd|Lawton|OK|73505|(580) 536-6272|http://www.biblebaptistlawton.org
+o177948981872752|Mt Zion Baptist Church|34.6654|-98.9529|baptist|201 D St|Snyder|OK|73566|(580) 569-4144|http://mtzionbaptistchurch79.placeweb.site
+o180450032544816|Central Church Of Christ|34.0797|-98.5807|churchofchrist|908 W Kramer Rd|Burkburnett|TX|76354|(940) 569-5014|http://www.church-of-christ.net
+o180682348864166|Lawton First Assembly|34.6320|-98.4907||2201 NW 82nd St|Lawton|OK|73505|(580) 536-9325|https://lawtonfirst.churchcenter.com/registrations/events/
+o181080014760173|Another Chance Outreach Ministers|34.6359|-98.4216||2707 NW Sheridan Rd|Lawton|OK|73507|(580) 730-1017
+o181247958487657|Westside Baptist Church|34.3547|-98.3195|baptist||Walters|OK|73572|(580) 875-2344|http://fbcwalters.com/
+o181878671249045|Methodist Church|34.8931|-98.2049|methodist|401 5th St|Cyril|OK|73029|(580) 464-3335
+o181952366096153|Petrolia United Methodist Church|34.0143|-98.2330|methodist|106 E Reed St|Petrolia|TX|76377|(940) 524-3202|https://secure.myvanco.com/L-ZEDD/home
+o182011643046095|Apache 1st PHC|34.8991|-98.3522||Highway 19 E|Apache|OK|73006|(580) 588-3861|http://apachefirstphc.org/
+o183504947632950|Our Lady Of Perpetual Help Catholic Church|34.7523|-98.1667|catholic|122 A Ave|Sterling|OK|73538|(580) 492-5914
+o185720456912498|Corum Baptist Church|34.3602|-98.1044|baptist|183149 N 2740 Rd|Comanche|OK|73529|(580) 313-0128|http://www.corumbaptistchurch.org/
+o187300545201280|All Nations Baptist Church|34.6163|-98.4666|baptist|6104 NW Ferris Ave|Lawton|OK|73505|(580) 512-6090|http://Lawtonanbc.church360.net/
+o187318561241969|First Baptist Church of Geronimo|34.4812|-98.3842|baptist||Geronimo|OK||(580) 353-0002|http://www.geronimofbc.com/
+o187603253752293|Faith Journey Church|34.6212|-98.4678||6201 NW Elm Ave|Lawton|OK|73505|(580) 536-0533|https://www.fjclawton.com/
+o18944658455822|Northwest Church of Christ|34.6302|-98.4735|churchofchrist|6602 NW Quanah Parker Trailway|Lawton|OK|73505|(580) 353-4230|http://www.nwcoclawton.org/
+o192712445073329|Petarsy Indian Mission|34.6158|-98.3948|||Lawton|OK||(405) 638-0156|http://oimc.wikidot.com/petarsy-mission-umc
+o193890985251168|Peace Lutheran Church|34.8906|-98.1987|lutheran|427 S Basket St|Cyril|OK|73029|(580) 588-3844|http://www.peacelutheranchurch.com
+o194383097652799|Pollard Ave Baptist Church|34.6346|-98.4256|baptist|2204 NW Pollard Ave|Lawton|OK|73505|(580) 355-4347|https://sites.google.com/view/pollardavechurch/home
+o20083491147460|St John the Divine Anglican Church|34.0774|-98.5604|episcopal|1000 S Berry St|Burkburnett|TX|76354|(940) 569-3558|http://www.stjohnburkburnett.org
+o200850133479010|Living Faith Christian Center|34.8919|-98.3619||321 E Franklin Ave|Apache|OK|73006|(580) 588-5069|http://www.lfccok.com
+o203032482103636|Church of the Nazarene|34.3584|-98.3074|nazarene|211 E Colorado Ave|Walters|OK|73572|(580) 875-2112|http://www.nazarene.org
+o20371791489667|Fletcher Assembly of God|34.8216|-98.2414|pentecostal|202 S Martin St|Fletcher|OK|73541|(580) 574-5644|http://www.ag.org/
+o203988358040587|Grandfield Church of Christ|34.2318|-98.6976|churchofchrist||Grandfield|OK||(580) 305-0506|http://churchofchrist802.placeweb.site/
+o204114473833864|First Baptist Church|34.6559|-98.9524|baptist|923 E St|Snyder|OK|73566|(580) 569-2944|http://fbcsnyder.com/
+o20463641901012|Snyder United Methodist Church|34.6561|-98.9517|methodist|918 E St|Snyder|OK|73566|(580) 569-2734|http://www.snyderchurch.com
+o207413287882271|Lawton Church of God|34.6086|-98.4270|pentecostal|2417 SW Cornell Ave|Lawton|OK|73505|(580) 536-4007|https://www.youtube.com/ChurchofGodLawton
+o208184451244675|Harvest Plenty House of Prayer|34.6003|-98.3405||3826 SE Elmhurst Ln|Lawton|OK|73501|(580) 248-2317|http://harvestplentyhouseofprayer.com/
+o208623503128698|Byers Assembly|34.0645|-98.1908||208 Main St|Byers|TX|76357|(940) 529-6533|http://byersassembly.com/
+o208777879219441|Lawton Seventh-day Adventist Church|34.6259|-98.4190|adventist|1610 NW 19th St|Lawton|OK|73507|(580) 357-1616|http://lawtonok.adventistchurch.org/
+o209948529259168|Meet Thy Neighbor- Lawton|34.6084|-98.4014||--|Lawton|OK|73501|(580) 678-2834|https://www.instagram.com/meetthyneighborlawton/
+o212287371388623|Jubilee Christian Center|34.0889|-98.5698||403 S Ave D|Burkburnett|TX|76354|(940) 569-7344
+o212403492656013|Saint James Baptist Church|34.5998|-98.4493|baptist|714 SW 45th St|Lawton|OK|73505|(580) 595-7222|http://stjamesbaptistchurchlawton.com
+o213329470595033|Cache First Church of The Nazarene|34.6228|-98.6618|nazarene||Cache|OK|||https://www.churchangel.com/church/Cache-First-Indian-416504.htm
+o213642402511570|Church of The Lord Jesus Christ Temple,Oklahoma|34.2695|-98.2275||201 N Poplar Ave|Temple|OK|73568|(580) 342-6845
+o218578520017357|St. Patrick Catholic Church - Walters, OK|34.3505|-98.3079|catholic|112 E Ohio Ave|Walters|OK|73572|(580) 875-3626|https://www.lawtoncatholic.com/mass-times
+o219098334748495|First Baptist Church|34.4226|-98.6555|baptist|601 3rd St|Chattanooga|OK|73528|(580) 597-3337|http://fbcchatty.com/
+o219687750689151|University Church of Christ|34.6079|-98.4329|churchofchrist|2716 SW Cornell Ave|Lawton|OK|73505|(580) 353-8780|http://www.ucoclawton.org/
+o220943159073817|Community Church|34.6249|-98.4499|nondenom|4415 NW Cache Rd|Lawton|OK|73505|(580) 699-2393|http://www.thecommunity.tv
+o220981043237275|Great Plains Apostolic Church|34.5920|-98.3570|pentecostal|1505 SE Skyline Dr|Lawton|OK|73501|(580) 370-1349|https://gpapostolic.com/
+o222880930461086|Mercy Seat Ministries|34.6209|-98.4539||1105 NW 50th St|Lawton|OK|73505|(580) 581-3803|http://www.mercyseatministries.com/
+o225262454720365|Family Life Church|34.8957|-98.2020||3rd St|Cyril|OK|73029|(580) 464-2224|https://linktr.ee/FamilyLifeChurchCyrilOk
+o226689269055568|Cement Assembly of God|34.9379|-98.1400|pentecostal|101 W 7th St|Cement|OK|73017|(405) 489-3325
+o229171527251246|First Baptist Church|34.2295|-98.6832|baptist|101 E 3rd St|Grandfield|OK|73546|(580) 479-3161
+o230365751314311|Heritage Oaks Church of the Nazarene|34.5077|-98.0055|nazarene|4601 W Beech Ave|Duncan|OK|73533|(580) 255-2869|http://www.nazarene.org/nyi
+o231926866160047|The Heart of Truth Church|34.2691|-98.2349||121 E Ohio St|Temple|OK|73568|(580) 342-5535
+o234329566020301|Fair Baptist Church|34.4671|-98.0530|baptist|175775 N 2770 Rd|Duncan|OK|73533|(580) 252-5600|https://fairbaptist.org/
+o235540024206679|Walters First Baptist Church|34.3611|-98.3319|baptist|2006 W MISSOURI|Walters|OK|73572
+o240229215843904|Iglesia De Dios Casa De Oracion|34.5875|-98.4130||1607 SW Douglas Ave|Lawton|OK|73501|(580) 647-6970||||es
+o241165279056297|Fletcher First Baptist Church|34.8223|-98.2420|baptist|301 W Hornaday|Fletcher|OK|73541|(580) 549-6256|https://www.facebook.com/groups/970501613935875/
+o242658073146259|Pleasant Hill Baptist Church|34.9417|-98.0223|baptist|525 US Highway 277|Ninnekah|OK|73067|(405) 222-3403
+o242668966722526|Bethel Church|34.5937|-98.1592||19503 SE Lee Blvd|Lawton|OK|73501|(580) 353-1279
+o245119607402616|RRMC|34.0937|-98.5711||211 E College St|Burkburnett|TX|76354|(940) 343-8002|https://youtube.com/@rrmcchurch
+o246269581862119|Finding Truth Ministry|34.5733|-98.3026||156 SE Sunnyside Dr|Lawton|OK|73501|(580) 583-7698|http://findingtruthministry.com/
+o246344096322346|First Baptist Church|34.0139|-98.2340|baptist|205 N Central Ave|Petrolia|TX|76377|(940) 524-3553|http://www.firstdallas.org
+o247513908603759|Friendship Baptist Church|34.5850|-98.4105|baptist|1421 SW New York Ave|Lawton|OK|73501|(580) 357-7479|http://www.fbc-lawton.org/
+o248432974112494|Newhaven Church|34.6217|-98.4490||1202 NW 47th St|Lawton|OK|73505|(580) 695-5671|http://newhaven.church
+o250297573187680|Bethel Church of God In Christ|34.6052|-98.4146|pentecostal|1712 SW C Ave|Lawton|OK|73501|(580) 355-0040|http://www.live2rundarrin.wix.com/bethel-cogic
+o251179522047580|Living Christmas Tree Lawton Fort Sill|34.6065|-98.3955||501 SW B Ave|Lawton|OK|73501|(580) 353-1770|http://www.fbclawton.org/
+o251836168673264|First United Methodist Church|34.0206|-98.9243|methodist|1107 S Bailey St|Electra|TX|76360|(940) 495-3691
+o252601735183000|The Cowboy Church|34.8337|-98.3891||15513 US-62|Apache|OK|73006|(319) 795-2954|http://www.cowboychurch62.com
+o253519850462700|Life Church Burkburnett|34.0966|-98.5760||217 W 3rd St|Burkburnett|TX|76354|(940) 692-6091|http://lifeburk.church/
+o253874167459262|Dayspring Community Church|34.6221|-98.5001|nondenom|8612 NW Cache Rd|Lawton|OK|73505|(580) 510-0300|http://www.dayspringcc.net/
+o255319746935246|Apache First United Methodist|34.8938|-98.3618|methodist|120 Forrest St|Apache|OK|73006|(580) 588-2426|https://umcmission.org
+o25548008234204|Ministry Penetrating the Heart|34.6019|-98.4034||1001 SW F Ave|Lawton|OK|73501|(580) 357-0401
+o25999683189430|St Peters Lutheran Church|34.8919|-98.3621|lutheran|321 E Franklin|Apache|OK|73006|(580) 588-2480
+o261370190667897|Davis Chapel African Methodist Episcopal Church|34.6184|-98.4681|methodist|6202 NW Birch Ave|Lawton|OK|73505|(580) 536-4062|https://davis-chapel-african-methodist-episcopal.hub.biz
+o262089318806542|Living Word Ministries Church|34.5945|-98.4024||909 SW Lee Blvd|Lawton|OK|73501|(580) 595-9795|https://living-word-ministries-church-of-god-in-christ.hub.biz/
+o262141644260250|New Life Assembly of God|34.6298|-98.6293|pentecostal|501 W B Ave|Cache|OK|73527|(580) 429-3342|https://www.youtube.com/channel/UC6nk7wRmoQ-B2B3Pn7T7IdA
+o266447642708648|Bible Baptist Church|34.3499|-98.3051|baptist|317 E Virginia Ave|Walters|OK|73572|(580) 875-2077|https://www.kjvchurches.com/churches/united-states/oklahoma/walters/bible-baptist-church-140
+o266693931165240|Iglesia Pastoreanos Espiritu Santo|34.6272|-98.4248||1431 NW 23rd St|Lawton|OK|73505|(580) 284-8053||||es
+o268378636711561|Lighthouse Church of God|34.6371|-98.3995|pentecostal|800 NW Rogers Ln|Lawton|OK|73507|(580) 595-4810|http://www.lighthousecog.us
+o268478736862666|Prayer Teepee|34.8876|-98.3654|||Apache|OK|73006
+o268763529976053|Restoration Church of God|34.6237|-98.6216|pentecostal|117 E H Ave|Cache|OK|73527|(580) 585-7391|http://www.churchangel.com/church/Restoration-Church-Of-God-195223.htm
+o269027766058175|Southside Assembly Of God|34.5984|-98.3934|pentecostal|902 SW 4th St|Lawton|OK|73501|(580) 355-1681
+o270746942411306|Waurika's Faith Fellowship|34.1632|-98.0014||113 S Main St|Waurika|OK|73573|(580) 656-3000
+o271243551057150|Cache Creek Cowboy Church|34.5817|-98.3062|||Lawton|OK|73501||https://www.army.mil/article/125130
+o273643324234591|Azimuth Fort Sill|34.6535|-98.4099||4121 Thomas St|Fort Sill|OK|73503
+o273894711936137|New Hope UPC|34.0295|-98.9158||300 E Bryan Ave|Electra|TX|76360|(214) 551-1297
+o274938784923821|New Testament Christian Church|34.6073|-98.4087||Erwin Chapel - West Wing|Lawton|OK|73501|(602) 435-1358|https://www.myntcc.org/lawtonok
+o274982487168579|Grace and Truth Kingdom Harvest|34.6054|-98.3908||209 SW 2nd St|Lawton|OK|73501|(580) 699-3310
+o276815834977801|Jesus Is Lord Christian Center|34.5954|-98.4248||2405 SW Lee Blvd|Lawton|OK|73505|(580) 595-9110|http://www.thechristian-center.org
+o276986992936634|Mt Calvary Baptist Church|34.5941|-98.4018|baptist|902 SW Lee Blvd|Lawton|OK|73501|(580) 355-0441
+o277699643524308|Church Of Christ|34.6305|-98.6337|churchofchrist|100 S 8TH St|Cache|OK|73527|(580) 429-8114|http://cachecoc.org
+o279061128308021|Restoration Love Center|34.5935|-98.3547||2527 SE Lee Blvd|Lawton|OK|73501|(580) 308-4745|https://www.restorationlovecenter.org/
+o280674451691027|Heavenly Highway Pentecostal Church|34.0938|-98.5714|pentecostal|211 E College St|Burkburnett|TX|76354
+o280774764252457|Lighthouse Baptist Church|34.6286|-98.4781|baptist|1907 NW 72nd St|Lawton|OK|73505|(580) 531-5065|http://www.light2lawton.org
+o280808064013537|Tabernacle of Praise|34.6164|-98.4732|pentecostal|6616 NW Ferris Ave|Lawton|OK|73505|(580) 280-2633|http://www.tabernacleofpraiseafc.vpweb.com
+o281218719500178|Pentecostal Church Indian Mission|34.6181|-98.4718|pentecostal|6402 NW Birch Ave|Lawton|OK|73505
+o41419241605173|First Baptist Church of Cache|34.6269|-98.6281|baptist|401 W E Ave|Cache|OK|73527|(580) 429-3434|http://www.fbccache.org/
+o41652429160971|Community Presbyterian Church|34.4233|-98.6561|presbyterian|309 Monroe Ave|Chattanooga|OK|73528|(580) 597-3358|http://www.chattypresbyterian.org/
+o42578394830307|True Love Church|34.6005|-98.3946||420 SW G Ave|Lawton|OK|73501|(580) 248-3668|http://www.truelovechurchlawton.com/
+o4338126075961|The life community church|34.6285|-98.4585|nondenom|1826 NW 52nd St|Lawton|OK|73505|(580) 448-0167|http://thelifecommunity.church/
+o43439552710459|International Apostolic Church|34.0259|-98.6756|pentecostal|6750 FM 368|Iowa Park|TX|76367|(940) 592-5752
+o4482256839820|Faith Based Church of God|34.6019|-98.4053|pentecostal|1105 SW F Ave|Lawton|OK|73501|(580) 357-3203
+o44979774288533|The Light of the World|34.6301|-98.4220||2103 NW Sheridan Rd A|Lawton|OK|73505|(773) 991-3004|http://eng.bereainternacional.com/
+o45241496544265|First United Methodist Church Of Burkburnett Parsonage|34.0794|-98.5614|methodist|802 Meadow Dr|Burkburnett|TX|76354|(940) 569-2386|http://www.fumcburkburnett.org
+o45984796805619|Samoan Congregational Christian Church|34.5914|-98.3567|ucc|1511 SE Skyline Rd|Lawton|OK|73501|(580) 583-5202
+o46990650323998|Walters Calvary Baptist Church|34.3519|-98.3015|baptist|601 Indiana|Walters|OK|73572|(580) 875-2061|http://www.calvarybaptist.org/
+o47651629168778|Iglesia El Aposento Alto Ministries|34.6082|-98.4271||2417 SW Cornell Ave|Lawton|OK|73505|(580) 284-8073|http://iglesiaelaposentoalto.com/|||es
+o53148368043561|Hastings Baptist Church|34.2285|-98.1089|baptist|221 Commercial Ave|Hastings|OK|73548|(580) 963-2071|http://www.hastingsbaptist.com
+o55051895878405|Central Baptist Church|34.0873|-98.5620|baptist|814 Tidal St|Burkburnett|TX|76354|(940) 569-1518|http://www.cbcburk.org/
+o55580579660799|First Baptist Church|34.7493|-98.1692|baptist|29 Oliver St|Sterling|OK|73567|(580) 365-4416|http://www.fbcsterlingok.com/
+o59601429938962|Sterling church of Christ|34.7489|-98.1750|churchofchrist|4th Ave and|Sterling|OK|73567|(580) 365-4501
+o61963029913323|New Jerusalem Baptist Church|34.5865|-98.4101|baptist|1410 SW Georgia Ave|Lawton|OK|73501|(580) 355-4818|https://www.ttm.com
+o62804545742713|First Baptist Church|34.0986|-98.5716|baptist|316 E 4th St|Burkburnett|TX|76354|(940) 569-1434|http://www.fbcburk.com/
+o63173204751648|Indiahoma United Methodist Church|34.6183|-98.7530|methodist|401 Potter St|Indiahoma|OK|73552|(580) 246-3532|http://indiahomaumc.blogspot.com/
+o63235786165836|Calvary Temple Outreach Ministries|34.8964|-98.2006||124 W Main St|Cyril|OK|73029|(580) 464-3180
+o63781157562632|First Assembly of God Church|34.0320|-98.9128|pentecostal|401 E Harrison Ave|Electra|TX|76360|(940) 224-1604|https://www.facebook.com/electratexasroyalrangers
+o68843870849258|Randlett Church of Christ|34.1761|-98.4606|churchofchrist|5th St & Ave E|Randlett|OK
+o72591857796681|The Church - Lawton|34.5940|-98.4073||1130 SW Lee Blvd|Lawton|OK|73501|(580) 699-2669|https://linktr.ee/thechurch.lawton
+o76868916250137|Devol First Baptist Church|34.1967|-98.5898|baptist|900 Wichita Ave|Devol|OK|73531|(580) 299-3289
+o77507995203625|New Season House of Worship|34.0837|-98.5569||617 S Red River Expy|Burkburnett|TX|76354|(940) 224-7648
+o8120358412668|Northwest Baptist Church|34.6276|-98.4561|baptist|1601 NW 52nd St|Lawton|OK|73505|(580) 353-1632|https://www.nwvbc.org
+o82666094745134|Hope Church Lawton|34.6085|-98.4176||1916 W Gore Blvd|Lawton|OK|73501||https://linktr.ee/hopechurchlawton
+o87471202858530|FGC (Free Gospel Church)|34.5975|-98.4313||1201 SW 27th St|Lawton|OK|73505|(580) 357-8606|https://www.fgclawton.com/
+o904144368444|Connection Church|34.7845|-98.2925||13 NE Windy Rd|Elgin|OK|73538|(580) 492-6322|http://connectionchurchelgin.org
+o90971388620020|Electra Community Church|34.0418|-98.9174|nondenom|1210 N Bailey St|Electra|TX|76360|(940) 495-3088
+o95710202223643|Destiny Church|34.5897|-98.4053||1713 SW 11th St|Lawton|OK|73501|(580) 699-2506|http://www.destinychurchlawton.org
+o98459029166602|Spoken Word Ministries|34.5988|-98.4250||2420 SW I Ave|Lawton|OK|73505|(580) 291-7743|https://www.chamberofcommerce.com/.../8381599-spoken-word-ministries
+o98964212043142|Church of the Living God, CWFF, Temple 144|34.5889|-98.4047||1704 SW 11th St|Lawton|OK|73501|(580) 574-1020
+o99011781748582|First Baptist Church of Geronimo|34.4677|-98.3129|baptist||Geronimo|OK||(580) 353-0002|http://www.geronimofbc.com/
+o99566554339763|Walters Assemblys of God|34.3501|-98.3118|pentecostal|225 W Virginia Ave|Walters|OK|73572|(580) 695-7363|https://www.ag.org/
+r13588699|St Paul Catholic Church|34.0358|-98.9207|catholic|500 North Bailey Street|Electra|TX|76360|(940) 569-1222|http://stjudeburkburnett.org/saint-paul-electra
+w1014965506|First Baptist Church|34.0341|-98.9208|baptist|406 West Garrison Avenue|Electra|TX|76360|(940) 495-2641|http://fbcelectra.net/
+w1016430672|Red River Cowboy Church|34.0837|-98.5567||617 South Red River Expressway|Burkburnett|TX|76354|(940) 569-9195|http://www.rrcc-burkburnett.org/
 w1029104067|Nanurie Church|34.6336|-98.4061|presbyterian||Lawton|OK|73507|||Su 11:00, We 19:30, Th 06:30, Fr 06:30
 w1057512586|New Life Fellowship Church|34.6055|-98.3955|||Lawton|OK
-w1072115807|Galilee Missionary Baptist Church|34.6117|-98.3862|baptist|7 Northeast Bell Avenue|Lawton|OK|73507
-w1080382641|Providence Baptist Church|34.1001|-98.5776|baptist||Burkburnett|TX
+w1072115807|Galilee Missionary Baptist Church|34.6117|-98.3862|baptist|7 Northeast Bell Avenue|Lawton|OK|73507|(580) 353-0683
+w1080382641|Providence Baptist Church|34.1001|-98.5776|baptist|612 Floyd St|Burkburnett|TX|76354|(940) 569-1231|http://www.pbc1.net
 w1080384410|Burkburnett Church of God|34.0954|-98.5686|pentecostal||Burkburnett|TX
 w1089973141|Peace Congregational Church|34.5082|-98.7652|ucc||Indiahoma|OK
 w1089973678|New Salem Church|34.4051|-98.3653|||Walters|OK
 w1089985554|Greenfield Church|34.9860|-98.5155|||Fort Cobb|OK
 w1089985659|Paradise Valley Church|34.7832|-98.4745|||Medicine Park|OK
-w1154394272|Cashion Baptist Church|34.0610|-98.5312|baptist|1931 Sheppard Road|Burkburnett|TX|76354
-w1167847809|Cache Creek Chappel|34.6607|-98.3779|||Lawton|OK
-w1241461390|Trinity Assembly of God Church|34.6059|-98.3340|pentecostal||Lawton|OK
-w1242683224|Elgin Methodist Church|34.7812|-98.2918|methodist|420 I Street|Elgin|OK|73538
+w1154394272|Cashion Baptist Church|34.0610|-98.5312|baptist|1931 Sheppard Road|Burkburnett|TX|76354|(940) 569-4740|https://cashionbaptistchurch.webs.com
+w1167847809|Cache Creek Chappel|34.6607|-98.3779||6043 Rothwell St|Lawton|OK|73503|(580) 442-3302
+w1241461390|Trinity Assembly of God Church|34.6059|-98.3340|pentecostal|202 SE 45th St|Lawton|OK|73501|(580) 351-7776|http://lawtontrinity.com/
+w1242683224|Elgin Methodist Church|34.7812|-98.2918|methodist|420 I Street|Elgin|OK|73538|(580) 492-4305|https://www.youtube.com/@elginmethodist
 w1242683225|Community United Methodist Church|34.7809|-98.2921|methodist|604 G Street|Elgin|OK|73538
 w1286648285|First Baptist Church|34.7347|-98.4996|baptist|76 East Oak Avenue|Medicine Park|OK|73557
-w1292669068|Liberty Heights Chapel|34.6165|-98.4141||706 Northwest 17th Street|Lawton|OK|73507|(580) 355-7433
-w1352621460|New Light|34.5953|-98.4653|methodist|5901 Southwest Lee Boulevard|Lawton|OK|73505
-w1416393270|Saint Ann's Catholic Church|34.7831|-98.2886|catholic|8492 OK-17|Elgin|OK|73538
-w1470158086|Calvary Baptist Church|34.0942|-98.5814|baptist|108 North Preston Road|Burkburnett|TX|76354
-w1471810961|New Hope Church of the Nazarene|34.0797|-98.5697|nazarene|100 East Kramer Road|Burkburnett|TX|76354
-w1471810967|Jan Lee Baptist Church|34.0798|-98.5722|baptist|1004 Jan Lee Drive|Burkburnett|TX|76354
-w1471814734|Abundant Life Church|34.0863|-98.5701||509 Davy Drive|Burkburnett|TX|76354
-w1475436829|The River Assembly of God|34.0780|-98.5837|pentecostal|1110 South Preston Road|Burkburnett|TX|76354
-w1488750416|Westminster Presbyterian Church|34.6083|-98.4829|presbyterian||Lawton|OK
-w1491007633|Saint Andrew's Episcopal Church|34.6049|-98.4088|episcopal|1313 Southwest D Avenue|Lawton|OK|73501
+w1292669068|Liberty Heights Chapel|34.6165|-98.4141||706 Northwest 17th Street|Lawton|OK|73507|(580) 355-7433|https://www.facebook.com/LibertyHeightsChapel
+w1352621460|New Light|34.5953|-98.4653|methodist|5901 Southwest Lee Boulevard|Lawton|OK|73505|(580) 536-6884|http://www.lawtonnewlightumc.org/
+w1416393270|Saint Ann's Catholic Church|34.7831|-98.2886|catholic|8492 OK-17|Elgin|OK|73538|(580) 492-5914|https://triparishok.org/
+w1470158086|Calvary Baptist Church|34.0942|-98.5814|baptist|108 North Preston Road|Burkburnett|TX|76354|(940) 569-4408
+w1471810961|New Hope Church of the Nazarene|34.0797|-98.5697|nazarene|100 East Kramer Road|Burkburnett|TX|76354|(940) 569-2687|http://www.nazarene.org
+w1471810967|Jan Lee Baptist Church|34.0798|-98.5722|baptist|1004 Jan Lee Drive|Burkburnett|TX|76354|(940) 569-1211|http://JLBCBurk.com/
+w1471814734|Abundant Life Church|34.0863|-98.5701||509 Davy Drive|Burkburnett|TX|76354|(940) 569-0300|https://linktr.ee/alcburkburnett
+w1475436829|The River Assembly of God|34.0780|-98.5837|pentecostal|1110 South Preston Road|Burkburnett|TX|76354|(940) 569-2607|http://www.theriverag.com/
+w1488750416|Westminster Presbyterian Church|34.6083|-98.4829|presbyterian|7110 W Gore Blvd|Lawton|OK|73505|(580) 536-0444|https://www.wpclawton.com/
+w1491007633|Saint Andrew's Episcopal Church|34.6049|-98.4088|episcopal|1313 Southwest D Avenue|Lawton|OK|73501|(580) 355-9543|https://www.saintandrewslawton.org/
 w1597777297|Saint Jude Thaddeus Catholic Church|34.0852|-98.5687|catholic|600 Davy Drive|Burkburnett|TX|76354|(940) 569-1222|http://www.stjudeburkburnett.org/
 w314903940|First Church of Christ|34.6031|-98.3972|churchofchrist||Lawton|OK
-w561628026|Crossroads Baptist Church|34.7743|-98.3002|baptist||Elgin|OK
+w561628026|Crossroads Baptist Church|34.7743|-98.3002|baptist|11423 NE 75th St|Elgin|OK|73538|(580) 492-4408|http://www.crossroadselgin.com/
 w561629146|Elgin First Baptist Church|34.7788|-98.2895|baptist||Elgin|OK
-w561629147|Grace Reformed Baptist Church|34.7791|-98.2896|baptist|420 I Street|Elgin|OK|73538
-w592544439|Central Baptist Church|34.6092|-98.0902|baptist||Central High|OK
-w662559732|First Baptist East Lawton|34.5954|-98.3500|baptist||Lawton|OK
-w709082424|Lighthouse Church|34.0856|-98.5566||603 South Red River Expressway|Burkburnett|TX|76354
-w941764444|United Pentecostal Church|34.0294|-98.9157|pentecostal||Electra|TX
+w561629147|Grace Reformed Baptist Church|34.7791|-98.2896|baptist|420 I Street|Elgin|OK|73538|(580) 492-4249|http://theconnectionchurch.net
+w592544439|Central Baptist Church|34.6092|-98.0902|baptist|274970 Broncho Rd|Central High|OK|73055|(580) 658-6311|http://centralbaptist.co/
+w662559732|First Baptist East Lawton|34.5954|-98.3500|baptist|3302 SE Lee Blvd|Lawton|OK|73501|(580) 355-6190|http://www.firstbaptisteast.com/
+w709082424|Lighthouse Church|34.0856|-98.5566||603 South Red River Expressway|Burkburnett|TX|76354|(940) 569-2999|https://lighthousechurchdilley.com
+w941764444|United Pentecostal Church|34.0294|-98.9157|pentecostal|300 E Bryan Ave|Electra|TX|76360|(940) 495-2340|http://newhopeupc.org

@@ -2,8 +2,8 @@ n12569142214|Church of the Nazarene|45.6400|-84.4853|nazarene|714 Court Street|C
 n353916707|Bliss Pioneer Memorial Church|45.6828|-84.9178|||Bliss|MI
 n353932540|Free Church|45.3700|-84.4706|||Indian River|MI
 n353952094|Mennonite Church|45.4936|-84.8017|mennonite||Alanson|MI
-n353961330|Pleasant Valley Church|45.0531|-84.0217|||Rust|MI
-n353964263|Sacred Heart Church|45.5629|-84.5900|catholic||Cheboygan|MI
+n353961330|Pleasant Valley Church|45.0531|-84.0217|methodist|19109 Pleasant Valley Rd|Rust|MI|49746|(989) 742-4120|https://pleasant-valley-free-methodist-parsonage.hub.biz/
+n353964263|Sacred Heart Church|45.5629|-84.5900|catholic|4989 Polish Line Rd|Cheboygan|MI|49721|(231) 627-9663|https://sacred-heart-church-mi-10.hub.biz/
 n353966525|Saint John Church|45.5836|-84.5923|||Cheboygan|MI
 n353970002|Saint Nichols Church|45.6079|-84.9555|||Cross Village|MI
 n353992110|Church of God|45.6650|-84.8734|pentecostal||Bliss|MI
@@ -15,74 +15,110 @@ n354032068|Saint Thomas Church|45.0667|-84.8583|||Elmira|MI
 n354034478|Transfiguration Episcopal Church|45.7333|-84.4781|episcopal||Cheboygan|MI
 n354034517|Parr Memorial Baptist Church|45.3727|-84.9527|baptist||Petoskey|MI
 n354034521|First Church of Christ Scientist|45.3731|-84.9533|||Petoskey|MI
-n354034525|Saint Francis Xavier Church|45.3721|-84.9550|||Petoskey|MI
+n354034525|Saint Francis Xavier Church|45.3721|-84.9550|catholic|513 Howard St|Petoskey|MI|49770|(231) 348-2210|http://www.petoskeysfx.org
 n354034532|Agape Lighthouse Church|45.7494|-84.7331|||Mackinaw City|MI
 n354034568|Word of Life Community Church|45.3486|-84.9850|nondenom||Petoskey|MI
-n354034619|Landmark Baptist Church|45.3349|-84.9647|baptist||Petoskey|MI
+n354034619|Landmark Baptist Church|45.3349|-84.9647|baptist|1182 Kemp Rd|Petoskey|MI|49770|(231) 347-2654|http://LBCPETOSKEY.COM/
 n354034627|Family of Christ Church|45.3686|-84.9647|||Petoskey|MI
-n354034630|Country Bible Baptist Church|45.3694|-84.7714|baptist||Alanson|MI
+n354034630|Country Bible Baptist Church|45.3694|-84.7714|baptist|278 S Ellsworth Rd|Alanson|MI|49770|(231) 348-3424
 n354034667|First Union Church|45.9966|-84.3592||150 East Hoedock Street|Cedarville|MI|49719|(906) 484-3638|https://www.facebook.com/FirstUnionChurch/
 n354034671|Trinity Missionary Church|45.3722|-84.9581|||Petoskey|MI
 n354034675|Hilltop Mennonite Fellowship|45.3696|-84.9575|mennonite|812 Petoskey Street|Petoskey|MI|49770|(231) 675-1624|http://hilltop.mi.us.mennonite.net/
 n354034690|Harbor Springs Wesleyan Church|45.4361|-84.9767|methodist||Harbor Springs|MI
-n354034693|Emmanuel Evangelical Church|45.3710|-84.9592|||Petoskey|MI
+n354034693|Emmanuel Evangelical Church|45.3710|-84.9592||620 Emmet St|Petoskey|MI|49770|(231) 347-2933|https://meetemmanuel.com/
 n354034696|White Stone Chapel|45.3717|-84.9581|||Petoskey|MI
 n354034710|Shepherd in the Pines Lutheran Church|45.4411|-84.9406|lutheran||Harbor Springs|MI
-n354034713|Holy Childhood Church|45.4292|-84.9911|||Harbor Springs|MI
-n354034730|United Methodist Church|45.4306|-84.9858|methodist||Harbor Springs|MI
-n354034786|Saint Johns Episcopal Church|45.4300|-84.9917|episcopal||Harbor Springs|MI
-n354034790|Main Street Baptist Church|45.4314|-84.9797|baptist||Harbor Springs|MI
-n354034804|Saint Clement Catholic Church|45.5536|-84.7800|catholic||Pellston|MI
+n354034713|Holy Childhood Church|45.4292|-84.9911|catholic|150 W Main St|Harbor Springs|MI|49740|(231) 526-2017|https://cclcparishes.org
+n354034730|United Methodist Church|45.4306|-84.9858|methodist|343 E Main St|Harbor Springs|MI|49740|(231) 526-2414|http://www.umcharborsprings.com
+n354034786|Saint Johns Episcopal Church|45.4300|-84.9917|episcopal|278 W 3rd St|Harbor Springs|MI|49740|(231) 526-3914|http://www.stjohnshs.com
+n354034790|Main Street Baptist Church|45.4314|-84.9797|baptist|544 E Main St|Harbor Springs|MI|49740|(231) 526-6733|http://mainstreetbaptistchurch.net/
+n354034804|Saint Clement Catholic Church|45.5536|-84.7800|catholic|202 Maple St|Pellston|MI|49769|(231) 539-8805|http://stclementpc.org
 n354034873|Grace Community Church|45.5569|-84.7839|nondenom||Pellston|MI
 n354034942|Liberty Baptist Church|45.5053|-84.7814|baptist||Pellston|MI
-n354034945|Carp Lake Seventh Day Adventist Church|45.6950|-84.7869|adventist||Carp Lake|MI
+n354034945|Carp Lake Seventh Day Adventist Church|45.6950|-84.7869|adventist||Carp Lake|MI||(231) 537-2500|http://www.adventist.org
 n354034988|Pentecostal Church of God|45.5047|-84.7814|pentecostal||Pellston|MI
 n354034990|United Methodist Church|45.3727|-84.9323|methodist||Petoskey|MI
 n354035001|Alanson United Methodist Church|45.4933|-84.8167|methodist||Alanson|MI
 n354035009|Church of the Nazarene|45.4275|-84.7606|nazarene||Alanson|MI
-n354035470|Free Methodist Church|45.2175|-84.9925|methodist||Boyne City|MI
-n354035738|First Baptist Church|45.2169|-84.9950|baptist||Boyne City|MI
-n354035765|Boyne Falls United Methodist Church|45.1681|-84.9144|methodist||Boyne Falls|MI
+n354035470|Free Methodist Church|45.2175|-84.9925|methodist|839 State St|Boyne City|MI|49712|(231) 582-6843|http://boynecityfmc.org/
+n354035738|First Baptist Church|45.2169|-84.9950|baptist|875 State St|Boyne City|MI|49712|(231) 582-9561|http://www.fbcboynecity.com/
+n354035765|Boyne Falls United Methodist Church|45.1681|-84.9144|methodist|3057 Mill St|Boyne Falls|MI|49713|(231) 549-5511|http://bcbfumc.jimdo.com
 n354035860|Saint Charles Borromeo Church|45.5728|-84.4283|||Aloha|MI
-n354036122|Northern Michigan Bible Church|45.4361|-84.7000|nondenom||Alanson|MI
-n354036203|Church of the Straits|45.7840|-84.7251|||Mackinaw City|MI
-n354036282|Wolverine Baptist Church|45.2733|-84.6131|baptist||Wolverine|MI
-n354036295|Wolverine Free Methodist Church|45.2731|-84.6053|methodist||Wolverine|MI
-n354036301|Wolverine Congregational Church|45.2733|-84.6064|ucc||Wolverine|MI
-n354036350|Joy Fellowship Assembly of God Church|45.3383|-84.6300|pentecostal||Wolverine|MI
+n354036122|Northern Michigan Bible Church|45.4361|-84.7000|nondenom|1833 Mcmichael Rd|Alanson|MI|49706|(231) 548-2216|http://www.northernbible.org/
+n354036203|Church of the Straits|45.7840|-84.7251||307 N Huron Ave|Mackinaw City|MI|49701|(231) 436-8682|http://www.churchofthestraits.com/
+n354036282|Wolverine Baptist Church|45.2733|-84.6131|baptist|6020 Main St|Wolverine|MI|49799|(231) 525-8674
+n354036295|Wolverine Free Methodist Church|45.2731|-84.6053|methodist|5751 Main St|Wolverine|MI|49799|(231) 330-4922|http://www.wolverinefmc.com/
+n354036301|Wolverine Congregational Church|45.2733|-84.6064|ucc|5830 W Main St|Wolverine|MI|49799
+n354036350|Joy Fellowship Assembly of God Church|45.3383|-84.6300|pentecostal|8290 S Straits Hwy|Wolverine|MI|49749|(231) 238-2331|http://www.joyfellowshipag.com/
 n354036359|United Methodist Church|45.4761|-84.6258|methodist||Topinabee|MI
-n354036381|Inland Lighthouse Church of God|45.3814|-84.5644|pentecostal||Indian River|MI
+n354036381|Inland Lighthouse Church of God|45.3814|-84.5644|pentecostal|3810 M-68|Indian River|MI|49749|(231) 238-8220
 n354036603|Northern Michigan Restoration Branch Church|45.0150|-84.1589|||Atlanta|MI
 n354036636|Pleasant Valley Free Methodist Church|45.0583|-84.0142|methodist||Hillman|MI
-n354036763|Big Rock Congregational Church|45.0075|-84.2292|ucc||Atlanta|MI
+n354036763|Big Rock Congregational Church|45.0075|-84.2292|ucc|8258 M-32|Atlanta|MI|49709|(989) 785-2062|http://bigrockchurchatlantamichigan.org/
 n354045481|Victory Bible Church|45.0564|-84.7761|nondenom||Gaylord|MI
-n354045507|Pigeon River Baptist Church|45.1411|-84.6631|baptist||Vanderbilt|MI
-n354045510|Holy Redeemer Church|45.1439|-84.6642|||Vanderbilt|MI
+n354045507|Pigeon River Baptist Church|45.1411|-84.6631|baptist|7887 Old US 27 Mill Street|Vanderbilt|MI|49795|(989) 350-6200
+n354045510|Holy Redeemer Church|45.1439|-84.6642|catholic|8075 Lincoln St|Vanderbilt|MI|49795|(989) 983-3007|https://www.stmarycathedral.org
 n354045514|Northern Lights Christian Church|45.1653|-84.6733|||Vanderbilt|MI
-n354045534|Vanderbilt Community Church|45.1428|-84.6642|nondenom||Vanderbilt|MI
+n354045534|Vanderbilt Community Church|45.1428|-84.6642|nondenom|455 W Main St|Vanderbilt|MI|49795|(989) 983-3421|https://www.vanderbiltcc.org
 n354046334|Mount Hope Church|45.0235|-84.6333|pentecostal|1672 M 32 East|Gaylord|MI|49735|(989) 732-4245|https://www.gaylordchurch.com/
 n354046347|Gaylord Community Church|45.0258|-84.6475|nondenom||Gaylord|MI
-n354046350|Church of Christ|45.0061|-84.6781|churchofchrist||Gaylord|MI
-n354046375|Alpine Village Baptist Church|45.0286|-84.7358|baptist||Gaylord|MI
+n354046350|Church of Christ|45.0061|-84.6781|churchofchrist|1760 S Otsego Ave|Gaylord|MI|49735|(989) 732-2821
+n354046375|Alpine Village Baptist Church|45.0286|-84.7358|baptist|158 N Townline Rd|Gaylord|MI|49735|(989) 732-4602
 n354046377|Life Tabernacle Apostolic Church|45.0281|-84.7378|pentecostal||Gaylord|MI
 n354046389|Church of the Nazarene|45.0271|-84.6457|nazarene|1399 Wilkinson Road|Gaylord|MI|49735|(989) 448-2334|http://gaylordnaz.com/
 n844682065|Tenant Chapel|45.1900|-84.7523|methodist||Vanderbilt|MI
 n844682384|The Firebowl|45.1895|-84.7497|methodist||Vanderbilt|MI
-r19012351|Black River Full Gospel Community Church|45.5591|-84.4399|pentecostal|2732 Orchard Beach Road|Cheboygan|MI|49721|(231) 445-9152
+o110773073021216|Burt Lake Christian Church|45.4091|-84.6136||10989 W. M-68 Hwy.|Indian River|MI|49717|(231) 548-5503
+o11126748036691|Millersburg United Methodist Church|45.3343|-84.0604|methodist|5484 Main St|Millersburg|MI|49759|(989) 733-8811|http://www.onawayunitedmethodist.org
+o133544030583355|Cheboygan, Pellston, and Riggsville Catholic Parishes|45.6445|-84.4687|catholic|117 N E St|Cheboygan|MI|49721|(231) 627-2105|http://cprparishes.org/
+o142587071155453|Bridge St. Church|45.3688|-84.9646||30 Bridge St|Petoskey|MI|49770|(231) 838-9811|https://www.focpetoskey.org/copy-of-healing-ministries
+o161290515266407|Faith Bible Church|45.8579|-84.7104|nondenom|260 Bertrand St|Saint Ignace|MI|49781|(906) 643-7026
+o170871360736240|Bay View Methodist Church|45.3836|-84.9264|methodist|2100 Terrace Ave|Petoskey|MI|49770|(231) 487-0218|http://www.bayviewassociation.org
+o177326957002684|First Baptist Church|45.3564|-84.2233|baptist|20473 Elsden St|Onaway|MI|49765|(989) 733-8013|http://onawayfirstbaptistchurch.com/
+o194285967179838|Pleasant Valley Free Methodist Parsonage|45.0365|-84.0222|methodist|19109 Pleasant Valley Rd|Hillman|MI|49746|(989) 742-4120
+o204057081685293|Alanson United Methodist Church|45.4442|-84.7885|methodist|7330 Chicago St|Alanson|MI|49706|(231) 548-5709|http://archives.umc.org/directory/churchdetails.asp
+o207752795150213|New Life Anglican Church|45.3720|-84.9579|episcopal|219 State St|Petoskey|MI|49770|(231) 347-3448|https://www.newlifeanglicanchurch.org/
+o215570504689383|Bliss Missionary Church|45.6810|-84.9119||15 E Sturgeon Bay Trl|Levering|MI|49755|(231) 537-4986|http://www.blissmissionarychurch.org/
+o218748674784430|HOME Group Media|45.3710|-84.9589||620 Emmet St|Petoskey|MI|49770|(231) 373-2545
+o22139406335761|Liberty Baptist Church|45.4456|-84.7854|baptist|7246 us 31|Alanson|MI|49706|(231) 548-5836
+o221410547459417|Boyne Valley Catholic Community|45.2051|-84.9926|catholic|1303 Boyne Ave|Boyne City|MI|49712|(231) 582-7718|http://jamcc.org/
+o227788350332677|St Andrew's Anglican Church|45.3710|-84.9529|episcopal|619 Waukazoo Ave|Petoskey|MI|49770|(231) 330-3307|http://standrewspetoskey.com/
+o229813112717987|Chapel of Our Guardian Angels|45.3698|-84.9575||812 Petoskey St|Petoskey|MI|49770||http://thechapel812.com/
+o230741580689156|St. Francis Solanus Indian Mission Church|45.3753|-84.9673||101 E Lake St|Petoskey|MI|49770|(231) 347-2500|http://www.michigan.org/property/st-francis-solanus-indian-mission-church/
+o244088186412127|Eastern Upper Peninsula church of Christ|45.9993|-84.3591|churchofchrist|202 M-134|Cedarville|MI|49719|(906) 647-1616|https://eupchurchofchrist.com/
+o249350923710998|Presbytery of Mackinac|45.3751|-84.9242||2206 Mitchell Park Dr|Petoskey|MI|49770|(231) 347-5556|http://presbymac.org/
+o249613280310584|Gros Cap Church, Moran Township, MI|45.8694|-84.8147|||St Ignace|MI||(906) 643-8027
+o25968918975015|Bay Harbor Church|45.3734|-84.9534|||Petoskey|MI|||https://bayharborchurch.org/
+o260865251830356|Zion Evangelical Lutheran Church (Petoskey, Michigan)|45.3697|-84.9575|lutheran||Petoskey|MI
+o266845797619019|Native American Church Morning Star|45.3565|-84.3107||8947 M-68|Onaway|MI|49765|(989) 733-9894|http://Www.nativeamericanchurchmorningstar.org/
+o273273525183093|Church of Christ|45.4316|-84.9774|churchofchrist|160 Zoll St|Harbor Springs|MI|49740|(231) 526-2315|http://www.harborspringscoc.org
+o30415625834539|Evangelical Free Church Gaylord Campus|45.0221|-84.6349||1649 E State Rd|Gaylord|MI|49735|(989) 732-2647|http://www.miefree.org/
+o30498810140978|First Baptist Church of Petoskey|45.3621|-84.9409|baptist|1250 Atkins Rd|Petoskey|MI|49770|(231) 347-2038|https://www.fbctag.com/
+o36463164683794|Crosspoint church|45.0228|-84.6388||1467 M-32|Gaylord|MI|49735|(989) 732-9202|http://www.crosspointnorth.com/
+o55728904132224|Family of Christ Church|45.3446|-84.9951||2275 Resort Pike Rd|Petoskey|MI|49770|(231) 347-0141|http://focpetoskey.org/
+o60740389595035|Fr. Donard Paulus, OFM Center|45.3978|-84.6316||7078 M-68|Indian River|MI|49749|(231) 238-8542|http://www.crossinthewoods.com/
+o7425971644343|New Hope Community Church|45.3714|-84.9781|nondenom|1106 Charlevoix Ave|Petoskey|MI|49770|(231) 348-6905|http://www.newhopenorth.church/
+o79534916039153|Beautiful Savior Lutheran Church|45.3627|-84.9783|lutheran|1825 W Sheridan Rd|Resort Twp|MI|49770|(231) 347-2368|http://bslc-petoskey.org/
+o92306043779030|Salvation Army|45.3693|-84.9716|salvation|712 Pleasant St|Petoskey|MI|49770|(231) 347-3531|http://www.salvationarmy.com
+o9392874406696|Mackinaw City Bible Church|45.7818|-84.7379|nondenom|308 W Central Ave|Mackinaw City|MI|49701|(231) 436-5112
+o94640888358752|Zion Lutheran Church|45.9848|-84.8312|lutheran|1946 Brevort Lake Rd|Moran|MI|49760|(906) 430-2753|http://www.elca.org/
+o95780583150979|Saint Monica Catholic Church|45.3739|-84.5014|catholic|210-001-100-002-00|Ellis Twp|MI|49705|(989) 733-6053
+o99020490754211|Life Worship Center|45.6125|-84.5070||901 VFW Rd|Cheboygan|MI|49721|(231) 597-9723|http://www.life-worship-center.org/
+r19012351|Black River Full Gospel Community Church|45.5591|-84.4399|pentecostal|2732 Orchard Beach Road|Cheboygan|MI|49721|(231) 445-9152|http://blackriverfullgospel.com
 w1022728034|Atlanta Congregational Church|45.0051|-84.1453|ucc|12385 Jerome Street|Atlanta|MI|49709|(989) 785-3231|https://www.atlantamiucc.org/
 w1022728039|Atlanta Bible Church|45.0101|-84.1463|nondenom|11697 M-33|Atlanta|MI|49709|(989) 785-2088|https://www.atlantabible.org/
-w1022728040|Church of Christ|45.0097|-84.1456|churchofchrist|11651 M-33|Atlanta|MI|49709||https://upnorthcoc.org/atlanta.html|Su 11:00-12:00
-w1022728043|Saint Marks Episcopal Church|45.0128|-84.1519|episcopal||Atlanta|MI
-w1155075548|Friendship Church|45.0318|-84.6844||415 North Ohio Avenue|Gaylord|MI|49735|(989) 732-3621|https://www.friendshipchurchgaylord.com/|Su 10:00-11:00|w
+w1022728040|Church of Christ|45.0097|-84.1456|churchofchrist|11651 M-33|Atlanta|MI|49709|(989) 785-4561|https://upnorthcoc.org/atlanta.html|Su 11:00-12:00
+w1022728043|Saint Marks Episcopal Church|45.0128|-84.1519|episcopal|11847 M-33|Atlanta|MI|49709|(989) 785-5339|http://stmarks-sa.org
+w1155075548|Friendship Church|45.0318|-84.6844|reformed|415 North Ohio Avenue|Gaylord|MI|49735|(989) 732-3621|https://www.friendshipchurchgaylord.com/|Su 10:00-11:00|w
 w1173682220|Huron Beach Community Church|45.5009|-84.1095|nondenom|17178 US-23|Millersburg|MI|49759|(989) 734-3827
-w1189981880|Trinity Lutheran Church|45.4453|-84.0877|lutheran|4512 North Ocqueoc Road|Ocqueoc|MI|49759
+w1189981880|Trinity Lutheran Church|45.4453|-84.0877|lutheran|4512 North Ocqueoc Road|Ocqueoc|MI|49759|(989) 733-9696|http://www.trinitylutheranchurch.com
 w1203380978|Children's Television Ministries, Incorporated|45.3582|-84.2040||19420 M-68|Onaway|MI|49765||https://childrenstelevisionministries.com
-w1203978556|Joy Community Church|45.3561|-84.2467|nondenom|3845 County Line Road|Onaway|MI|49765
+w1203978556|Joy Community Church|45.3561|-84.2467|nondenom|3845 County Line Road|Onaway|MI|49765|(989) 306-6118|http://www.joycommunitychurch.net/
 w1212550293|Ocqueoc Baptist Church|45.3549|-84.0638|baptist|12675 Tonkey Highway|Millersburg|MI|49759|(989) 733-8219
 w1213319355|Awaken Church|45.3447|-84.2358||4644 M-33|Onaway|MI|49765|(989) 474-1491|https://www.onawaychurch.com
 w1214367798|Saint James Episcopal Church|45.6426|-84.4800|episcopal|202 South Huron Street|Cheboygan|MI|49721|(231) 627-6011|https://www.stjamescheboygan.org|Su 10:00-11:00
 w1214367799|First Congregational Church|45.6410|-84.4803|presbyterian|308 South Main Street|Cheboygan|MI|49721|(231) 627-2564
-w1214664294|Northern Michigan House of Prayer|45.5146|-84.3569||4161 South River Road|Cheboygan|MI|49721|(816) 213-6428
+w1214664294|Northern Michigan House of Prayer|45.5146|-84.3569||4161 South River Road|Cheboygan|MI|49721|(816) 213-6428|http://www.nmhop.com/
 w1216095402|Christian Science Church Cheboygan|45.6407|-84.4816|other|326 South Huron Street|Cheboygan|MI|49721|(231) 346-7034|https://www.christianscience.com/
 w1217560537|Zion Evangelical Lutheran Church|45.8574|-84.7069|lutheran|999 South State Street|Saint Ignace|MI|49781|(906) 643-7870|http://www.zionstignace.com/|Su 11:00-12:00
 w1226566927|Saint Thomas Lutheran Church|45.6436|-84.4884|lutheran|332 South Western Avenue|Cheboygan|MI|49721|(231) 627-3167|https://www.stthomas-elca.org/
@@ -91,16 +127,16 @@ w1226567037|Huron Street Tabernacle|45.6435|-84.4795|methodist|102 South Huron S
 w1233217508|Hetherton Reformed Presbyterian Church|45.0099|-84.3702|reformed|1200 Meridian Line Road|Johannesburg|MI|49751
 w1267277242|Gaylord Seventh-day Adventist Church|45.0217|-84.6765|adventist|206 West 5th Street|Gaylord|MI|49735|(989) 705-1755|https://gaylord22.adventistchurchconnect.org/
 w1302309635|City on a Hill Community Church|45.4154|-84.6127|nondenom|3228 Gatewood Avenue|Indian River|MI|49749|(231) 238-2223|https://www.cityonahillir.com/
-w1302309649|Indian River Baptist Church|45.4159|-84.6131|baptist|6194 Hemlock Street|Indian River|MI|49749
+w1302309649|Indian River Baptist Church|45.4159|-84.6131|baptist|6194 Hemlock Street|Indian River|MI|49749|(231) 238-7324|https://www.youtube.com/@IndianRiverBaptistChurch
 w1302867345|Indian River Catholic Shrine|45.3985|-84.6318|catholic|7078 West M-68 Highway|Indian River|MI|49749
-w1303522545|Hope Lutheran Church|45.3721|-84.6298|lutheran|6193 South Straits Highway|Indian River|MI|49749
+w1303522545|Hope Lutheran Church|45.3721|-84.6298|lutheran|6193 South Straits Highway|Indian River|MI|49749|(810) 210-6767
 w1303522573|Transfiguration Episcopal Church|45.3971|-84.6531|episcopal|8119 West M-68 Highway|Indian River|MI|49749|(231) 238-2188|https://www.transfigepiscopal.org/
 w1310878401|Gaylord Methodist Church|45.0260|-84.6732|methodist|215 South Center Avenue|Gaylord|MI|49735|(989) 732-5380|https://www.gaylordmethodist.org/
 w1310878406|Community of Christ Church|45.0257|-84.6741||220 South Center Avenue|Gaylord|MI|49735|(989) 833-1000|https://cofchrist.org/
 w1311331256|Saint Andrew Episcopal Church|45.0280|-84.6633|episcopal|525 Weiss Street|Gaylord|MI|49735|(989) 734-4163|https://www.standrewgaylord.org/|Su 10:00-11:00
-w1312072947|Calvary Baptist Church|45.0246|-84.6820|baptist|225 South Wisconsin Avenue|Gaylord|MI||(989) 732-4001|https://www.cbcgaylord.com/|Su 11:00-12:00
+w1312072947|Calvary Baptist Church|45.0246|-84.6820|baptist|225 South Wisconsin Avenue|Gaylord|MI|49735|(989) 732-4001|https://www.cbcgaylord.com/|Su 11:00-12:00
 w1312245905|North Life Church|45.0277|-84.6731||115 East Main Street|Gaylord|MI|49735|(989) 731-5433|https://www.northlifechurch.org/|Su 09:00-10:00, 10:30-11:30
-w1312465062|New Beginning Apostolic Church|45.0180|-84.6770|pentecostal|845 South Otsego Avenue|Gaylord|MI|49735|||Su 11:00-12:00
+w1312465062|New Beginning Apostolic Church|45.0180|-84.6770|pentecostal|845 South Otsego Avenue|Gaylord|MI|49735|(989) 448-8888|http://www.newbeginningchurch.com|Su 11:00-12:00
 w1312709805|Gaylord Family Fellowship Church|45.0370|-84.6862||848 Schreur Street|Gaylord|MI|49735|(989) 732-7727|https://gaylordfamilyfellowship.org/|Su 10:30-11:30
 w1314208961|Life Tabernacle Apostolic Church|45.0280|-84.7274|pentecostal|2622 M-32 West|Gaylord|MI|49735|(989) 732-9435|https://www.gaylordlifetabernacle.org/
 w1314208965|Grace Baptist Church|45.0253|-84.7283|baptist|232 South Townline Road|Gaylord|MI|49735|(989) 732-5676|https://www.gracebaptist.us/|Su 11:00-12:00,17:00-18:00
@@ -108,74 +144,74 @@ w1315415879|Our Savior Lutheran Church|45.0217|-84.6755|lutheran|128 West 5th St
 w1335119112|North Country Baptist Church|45.3562|-84.1003|baptist|14392 M-68|Millersburg|MI|49759|(989) 733-8000|https://www.northcountrybaptist.com/|Su 11:00-12:00
 w1351017874|Graham Chapel|45.4735|-84.9498|||Harbor Springs|MI
 w1358171065|Cheboygan Church of Christ|45.6447|-84.4906|churchofchrist|208 South Palmyra Street|Cheboygan|MI|49721|(231) 445-7029|http://www.cheboyganchurchofchrist.com/|Su 11:00-12:00
-w1362003791|Northshore Community Church|45.6400|-84.4901|nondenom|617 South Palmyra Street|Cheboygan|MI|49721|(231) 627-3766
-w1381688048|Topinabee Community Church|45.4841|-84.5952|nondenom|5230 East Numbers Road|Topinabee|MI|49791||https://topinabeechurch.org|Su 10:30-11:30
+w1362003791|Northshore Community Church|45.6400|-84.4901|nondenom|617 South Palmyra Street|Cheboygan|MI|49721|(231) 627-3766|http://northshore-church.org/
+w1381688048|Topinabee Community Church|45.4841|-84.5952|nondenom|5230 East Numbers Road|Topinabee|MI|49791|(231) 238-8161|https://topinabeechurch.org|Su 10:30-11:30
 w1382024140|Berean Bible Church|45.4870|-84.5958|nondenom|1764 Topinabee Mail Route|Topinabee|MI|49791|(231) 238-8552|https://topinabeebereanchurch.org/|Su 11:00-12:00
 w1384363218|Living Waters|45.4485|-84.6132|methodist|956 Eagles Nest Road|Indian River|MI|49749|(231) 238-7764|https://livingwatersgmc.org/|Su 09:00-10:00,11:00-12:00
-w1389682108|Alanson Community Church|45.4457|-84.7854|nondenom|7274 South US-31 Highway|Alanson|MI|49706||https://www.walloonchurch.com/alanson.html|Su 10:30-11:30
+w1389682108|Alanson Community Church|45.4457|-84.7854|nondenom|7274 South US-31 Highway|Alanson|MI|49706|(231) 548-5836|https://www.walloonchurch.com/alanson.html|Su 10:30-11:30
 w1391853730|Alanson Church of the Nazarene|45.4424|-84.7501|nazarene|7489 Mission Road|Alanson|MI|49706|(231) 548-5462|https://alansonnazarenechurch.com/|Su 11:00-12:00
 w1479291781|Lighthouse Assembly Church|45.8577|-84.7099|baptist|260 Bertrand Street|Saint Ignace|MI|49781|(906) 984-2003|https://lighthouseassembly.net/|Su 10:00-11:00
 w1534318318|Glen Memorial Baptist Church|45.8663|-84.7292|baptist|219 East Truckey Street|Saint Ignace|MI|49781|(906) 643-8608|https://gmbcnet.org/
 w1546064498|Straits Evangelical Free Church|45.8668|-84.7366||324 North 1st Street|Saint Ignace|MI|49781|(906) 643-8778|https://www.straitsefc.org/
-w1551458159|Saint Matthews Church|45.2055|-84.9927|||Boyne City|MI
-w1551458223|Christ Lutheran Church|45.2044|-84.9957|lutheran||Boyne City|MI
-w194523878|Mission Church|45.8498|-84.6088||Mission Street|Mackinac Island|MI|49797
-w223364851|Little Stone Congregational Church|45.8490|-84.6224|ucc||Mackinac Island|MI
-w364043529|Mackinac Island Bible Church|45.8499|-84.6090|nondenom|6688 Main Street|Mackinac Island|MI|49797
+w1551458159|Saint Matthews Church|45.2055|-84.9927|catholic|1303 Boyne Ave|Boyne City|MI|49712|(231) 582-7718|http://jamcc.org/
+w1551458223|Christ Lutheran Church|45.2044|-84.9957|lutheran|1250 Boyne Ave|Boyne City|MI|49712|(231) 582-9301|http://www.clcboyne.org/
+w194523878|Mission Church|45.8498|-84.6088||Mission Street|Mackinac Island|MI|49797|(906) 847-3328|http://mackinacisland.net
+w223364851|Little Stone Congregational Church|45.8490|-84.6224|ucc|1590 Cadotte Ave|Mackinac Island|MI|49757|(906) 847-3877|http://littlestonechurch.com/
+w364043529|Mackinac Island Bible Church|45.8499|-84.6090|nondenom|6688 Main Street|Mackinac Island|MI|49797|(906) 847-0217|http://www.mibc.org/
 w364048545|Saint Anne's Catholic Church|45.8503|-84.6113|catholic|6836 Main Street|Mackinac Island|MI|49797|(906) 847-3507|http://www.steanneschurch.org/
 w364264383|Trinity Episcopal Church|45.8510|-84.6183|episcopal|1637 Fort Street|Mackinac Island|MI|49757|(906) 847-3798|https://www.trinitymackinac.org/
 w435396258|Saint Ignace United Methodist Church|45.8605|-84.7152|methodist|615 US-2 Highway West|Saint Ignace|MI|49781|(906) 643-8088|https://stignaceumc.wixsite.com/stignaceumc|Su 10:30-11:30
 w493116255|Saint Paul Catholic Church|45.3565|-84.2299|catholic|20811 Washington Street|Onaway|MI|49765|(989) 733-6053|https://stpaul-onaway.com/
-w493231825|Faith Baptist Church|45.6347|-84.4883|baptist|616 West Lincoln Avenue|Cheboygan|MI|49721||https://faithbaptistupnorth.org/
-w515056022|Petoskey Church of Christ|45.3526|-84.9703|churchofchrist||Petoskey|MI
+w493231825|Faith Baptist Church|45.6347|-84.4883|baptist|616 West Lincoln Avenue|Cheboygan|MI|49721|(231) 627-2135|https://faithbaptistupnorth.org/
+w515056022|Petoskey Church of Christ|45.3526|-84.9703|churchofchrist||Petoskey|MI||(231) 347-6181|https://www.petoskeychurchofchrist.com/
 w558053381|Emmanuel Episcopal Church|45.3736|-84.9441|episcopal|1020 East Mitchell Street|Petoskey|MI|49770|(231) 347-2350|https://www.eecpetoskey.org/|Apr-Sep Su 08:00-09:00,10:00-11:00; Oct-Mar Su 08:30-09:30,10:00-11:00
 w558053389|Petoskey United Methodist Church|45.3731|-84.9326|methodist|1804 East Mitchell Street|Petoskey|MI|49770|(231) 347-2733|https://petoskeyumc.org/|Su 10:00-11:00
 w558053393|Cross of Christ Lutheran Church|45.3735|-84.9398|lutheran|1450 East Mitchell Road|Petoskey|MI|49770|(231) 347-5448|https://www.crossofchristpetoskey.com/|Su 09:30-10:30
-w558923161|Zion Lutheran Church|45.3743|-84.9675|lutheran||Petoskey|MI
+w558923161|Zion Lutheran Church|45.3743|-84.9675|lutheran|500 W Mitchell St|Petoskey|MI|49770|(231) 347-3438|http://www.zionlutheranpetoskey.org/
 w559235363|First Presbyterian Church|45.3742|-84.9520|presbyterian|501 East Mitchell Street|Petoskey|MI|49770|(231) 347-4792|https://sites.google.com/view/firstprespetoskey/home|Su 09:45-11:00
-w565542509|Seventh Day Adventist Church|45.3626|-84.9562|adventist||Petoskey|MI
-w576882407|Word of Life Community Church|45.3734|-84.9660|nondenom||Petoskey|MI
-w576882408|First Christian Church|45.3729|-84.9642|disciples||Petoskey|MI
-w580682389|Trinity Missionary Church|45.3791|-84.9236|||Petoskey|MI
-w580693560|True North Community Church|45.3748|-84.9081|nondenom|3003 Mitchell Road|Petoskey|MI||(231) 347-6228|https://www.truenorthcommunitychurch.com/|Su 09:00,11:00
-w584514163|Harbor Light Community Chapel|45.4309|-84.9038|||Harbor Springs|MI
+w565542509|Seventh Day Adventist Church|45.3626|-84.9562|adventist|1404 Howard St|Petoskey|MI|49770|(231) 347-6651|https://www.petoskeysda.org/
+w576882407|Word of Life Community Church|45.3734|-84.9660|nondenom|403 Madison St|Petoskey|MI|49770|(231) 348-8186
+w576882408|First Christian Church|45.3729|-84.9642|disciples|308 Monroe St|Petoskey|MI|49770|(231) 347-6181|http://fccpetoskey.org
+w580682389|Trinity Missionary Church|45.3791|-84.9236||600 Division Rd|Petoskey|MI|49770|(231) 347-3362|http://www.tmchurch.com/
+w580693560|True North Community Church|45.3748|-84.9081|nondenom|3003 Mitchell Road|Petoskey|MI|49770|(231) 347-6228|https://www.truenorthcommunitychurch.com/|Su 09:00,11:00
+w584514163|Harbor Light Community Chapel|45.4309|-84.9038||8333 Clayton Rd|Harbor Springs|MI|49740|(231) 347-5001|http://www.harborlight.org/
 w586150963|Sacramentine Monastery - Augustine Center|45.4107|-84.8654|catholic|2798 US-31|Conway|MI|49722|(231) 347-3657|https://augustinecenter.weebly.com/
 w598444207|Oden Community Church|45.4246|-84.8273|nondenom|4293 High Street|Alanson|MI|49706
-w598446048|Lake Life Church|45.4443|-84.7884||7330 Chicago Street|Alanson|MI|49706
-w603136039|Walloon Lake Community Church|45.2655|-84.9296|nondenom||Walloon Lake|MI
-w615345195|Fresh Start Church|45.4061|-84.8726|nondenom|2501 North US-31 Highway|Petoskey|MI|49770|(231) 347-0083
-w618959933|Genesis Church|45.3672|-84.9413|||Petoskey|MI
-w640276035|Saint Augustine Church|45.1697|-84.9116|catholic|2347 Grove Street|Boyne Falls|MI|49713|(231) 582-7718
+w598446048|Lake Life Church|45.4443|-84.7884||7330 Chicago Street|Alanson|MI|49706|(231) 412-0130|http://lakelife.church/
+w603136039|Walloon Lake Community Church|45.2655|-84.9296|nondenom|4320 M-75 N|Walloon Lake|MI|49796|(231) 535-2288|http://walloonchurch.com/starthere
+w615345195|Fresh Start Church|45.4061|-84.8726|nondenom|2501 North US-31 Highway|Petoskey|MI|49770|(231) 347-0083|http://www.fresh-start-church.org/
+w618959933|Genesis Church|45.3672|-84.9413||1124 Northmen Dr|Petoskey|MI|49770|(231) 487-0081|http://www.genesispetoskey.com/
+w640276035|Saint Augustine Church|45.1697|-84.9116|catholic|2347 Grove Street|Boyne Falls|MI|49713|(231) 582-7718|https://dioceseofgaylord.org/parish/st-augustine-boyne-falls
 w689043544|Saint Paul United Methodist Church|45.6342|-84.4707|methodist|531 East Lincoln Avenue|Cheboygan|MI|49721|(231) 627-5262|https://www.stpaulscheboygan.org/
-w707037187|Saint Anthony of Padua Catholic Church|45.7823|-84.7448|catholic|600 West Central Avenue|Mackinaw City|MI|49701|(231) 436-5561
-w710690214|Burt Lake Christian Church|45.4406|-84.7107||10989 M-68|Alanson|MI|49706
-w721218576|Epsilon Community Church|45.3630|-84.8014|methodist|8251 Mitchell Road|Petoskey|MI|49770||https://epsiloncommunitychurch.com/
+w707037187|Saint Anthony of Padua Catholic Church|45.7823|-84.7448|catholic|600 West Central Avenue|Mackinaw City|MI|49701|(231) 436-5561|http://www.thecatholicdirectory.com/directory.cfm
+w710690214|Burt Lake Christian Church|45.4406|-84.7107||10989 M-68|Alanson|MI|49706|(231) 548-5503
+w721218576|Epsilon Community Church|45.3630|-84.8014|methodist|8251 Mitchell Road|Petoskey|MI|49770|(231) 347-6608|https://epsiloncommunitychurch.com/
 w724421527|Pioneer Memorial Church|45.6799|-84.8848|||Bliss|MI
 w725878155|Onaway Seventh-day Adventist Church|45.3548|-84.2430|adventist|21440 M 68|Onaway|MI|49765|(989) 733-8012|https://onawaymi.adventistchurch.org/
 w735267363|Saint John Lutheran Church (LCMS)|45.5865|-84.4951|lutheran|8757 North Straits Highway|Cheboygan|MI|49721|(231) 627-5149|https://stjohncheboygan.org/|Su 09:30-10:30
-w740442584|New Hope United Methodist Church|45.6162|-84.7793|methodist|4516 US-31|Levering|MI|49755|(231) 537-2000||Su 09:00
-w740442645|Zion Church|45.5079|-84.7919|||Pellston|MI
+w740442584|New Hope United Methodist Church|45.6162|-84.7793|methodist|4516 US-31|Levering|MI|49755|(231) 537-2000|http://www.newhopeum.org/contact.html|Su 09:00
+w740442645|Zion Church|45.5079|-84.7919|||Pellston|MI||(231) 529-6571|http://zionchristianfellowship.org/
 w749062374|Saint Thomas Aquinas Parish|45.0668|-84.8586||2567 Buell Road|Elmira|MI|49730|(989) 732-5448||Sa 19:00
-w763521649|Saint Ignatius Loyola Church|45.8657|-84.7224|catholic|120 Church Street|Saint Ignace|MI|49781||https://stigchurch.org/
+w763521649|Saint Ignatius Loyola Church|45.8657|-84.7224|catholic|120 Church Street|Saint Ignace|MI|49781|(906) 643-7671|https://stigchurch.org/
 w772677139|Saint Mary Cathedral|45.0336|-84.6829|catholic|606 North Ohio Avenue|Gaylord|MI|49735|(989) 732-5448|https://www.stmarycathedral.org/
 w803106258|Wesleyan Community Church|45.6419|-84.4662|methodist|625 6th Street|Cheboygan|MI|49721|(231) 627-9501|https://www.cheboyganwesleyan.com
 w803528256|Calvary Outreach Fellowship|45.6435|-84.4667||525 East State Street|Cheboygan|MI|49721|||Su 11:00-12:00
-w803528267|Saint Mary and Saint Charles Catholic Church|45.6450|-84.4679|catholic|120 North D Street|Cheboygan|MI|49721||https://dioceseofgaylord.org/parish/st-mary-st-charles-cheboygan
+w803528267|Saint Mary and Saint Charles Catholic Church|45.6450|-84.4679|catholic|120 North D Street|Cheboygan|MI|49721|(231) 627-2105|https://dioceseofgaylord.org/parish/st-mary-st-charles-cheboygan
 w832999778|Covenant Church|45.6386|-84.4237||3424 East US Highway 23|Cheboygan|MI|49721|(231) 627-9889|https://www.covchurchcheboygan.com|Su 10:30
 w840364446|Trinity Lutheran Church|45.0119|-84.6785|lutheran|1354 South Otsego Avenue|Gaylord|MI|49735|(989) 732-4816|http://www.trinitygaylord.com/
 w840364466|First Congregational United Church of Christ|45.0257|-84.6768|ucc|218 West 2nd Street|Gaylord|MI|49735|(989) 732-5726|https://www.firstuccgaylord.org/|Su 10:00-11:00
-w842382602|Coast Guard Chapel|45.7489|-84.3730||914 Huron Drive|Bois Blanc Island|MI|49775||http://www.bbicf.org/CG_Chapel.php
-w877340623|River of Life Chapel|45.6386|-84.4820||430 South Main Street|Cheboygan|MI|49721|(231) 627-7713
+w842382602|Coast Guard Chapel|45.7489|-84.3730||914 Huron Drive|Bois Blanc Island|MI|49775|(231) 634-7121|http://www.bbicf.org/CG_Chapel.php
+w877340623|River of Life Chapel|45.6386|-84.4820||430 South Main Street|Cheboygan|MI|49721|(231) 627-7713|http://www.riveroflifechurch.com
 w877340659|Calvary Seventh-Day Adventist Church|45.6372|-84.4630|adventist|459 Lafayette Street|Cheboygan|MI|49721|(231) 597-8593|https://www.cheboyganchurch.com/
 w877379491|Holy Cross Lutheran Church|45.3570|-84.2139|lutheran|3786 Glasier Road|Onaway|MI|49765|(989) 733-8412|https://www.holycrossonaway.com
-w877379800|United Methodist Church|45.3590|-84.2231|methodist|3647 North Lynn Street|Onaway|MI|49765
+w877379800|United Methodist Church|45.3590|-84.2231|methodist|3647 North Lynn Street|Onaway|MI|49765|(989) 733-8811|https://www.onawayunitedmethodist.net/
 w877380696|Remnant Church of Jesus Christ|45.3535|-84.2349||21045 M-68|Onaway|MI|49765
 w877380720|Community of Christ|45.3514|-84.2335||1419 Michigan Avenue|Onaway|MI|49765|(989) 370-6038|https://cofchrist.org/groupfinder/group-detail/164278
-w940984353|Cross in the Woods Chapel|45.3977|-84.6312|catholic|7078 West M-68 Highway|Indian River|MI|49749
+w940984353|Cross in the Woods Chapel|45.3977|-84.6312|catholic|7078 West M-68 Highway|Indian River|MI|49749|(231) 238-8973|http://www.crossinthewoods.com
 w962644599|Brutus Mennonite Church|45.4958|-84.7837|mennonite|3834 Euclid Street|Brutus|MI|49716|(231) 529-6720
-w962644600|Calvary Baptist Church|45.4946|-84.7838|baptist|3922 Euclid Street|Brutus|MI|49716|(231) 529-7330
+w962644600|Calvary Baptist Church|45.4946|-84.7838|baptist|3922 Euclid Street|Brutus|MI|49716|(231) 529-7330|http://www.calvarybaptistchurchbrutus.org
 w971215162|Full Gospel Assembly|45.0070|-84.1583|pentecostal|11775 M-32|Atlanta|MI|49709|(989) 785-4791|https://www.atlantamichurch.org/
-w978179163|Immaculate Conception Catholic Church|45.9937|-84.8313|catholic||Moran|MI||||Su 11:00
-w981082585|Tower Baptist Church|45.3536|-84.2986|baptist|7119 Black River Avenue|Onaway|MI|49765||https://towerbaptistonaway.com/|We 18:00-19:00; Su 11:00-12:00,18:00-19:00
+w978179163|Immaculate Conception Catholic Church|45.9937|-84.8313|catholic|1942 Church Rd W1934|Moran|MI|49760|(906) 643-7671|http://www.stigchurch.org/contact-maps.htm|Su 11:00
+w981082585|Tower Baptist Church|45.3536|-84.2986|baptist|7119 Black River Avenue|Onaway|MI|49765|(989) 733-2315|https://towerbaptistonaway.com/|We 18:00-19:00; Su 11:00-12:00,18:00-19:00
 w981087125|His Word Christian Fellowship|45.3555|-84.3005||6989 Banks Avenue|Onaway|MI|49765
 w991780785|New Life Pentecostal Church Of God|45.4496|-84.7854|pentecostal|7000 South US-31 Highway|Alanson|MI|49706

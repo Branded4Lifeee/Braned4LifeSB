@@ -1,66 +1,176 @@
-n10078789913|First Free Will Baptist Church|34.7365|-76.6356|baptist|1947 Live Oak Street|Beaufort|NC|28516|(252) 728-3165
-n11246239937|Core Creek Methodist Church|34.8268|-76.6931|methodist||Morehead City|NC
-n12979938431|First Christian Church|34.7242|-76.7335|disciples|2210 Bridges Street|Morehead City|NC
+n10078789913|First Free Will Baptist Church|34.7365|-76.6356|baptist|1947 Live Oak Street|Beaufort|NC|28516|(252) 728-3165|https://www.beaufortchurch.org/
+n11246239937|Core Creek Methodist Church|34.8268|-76.6931|methodist|124 Hardesty Loop Rd|Morehead City|NC|28570|(252) 342-5562|http://corecreekmc.org/
+n12979938431|First Christian Church|34.7242|-76.7335|disciples|2210 Bridges Street|Morehead City|NC|28557|(252) 622-9410
 n13072599496|Life Church|34.7014|-76.7398||122 West Fort Macon Road|Atlantic Beach|NC
-n357773146|Freewill Church|34.9625|-76.2833|||Atlantic|NC
+n357773146|Freewill Church|34.9625|-76.2833|baptist|621 State Rd 1388|Atlantic|NC|28520
 n357778172|Merrimon Church|34.9507|-76.6314|||Oriental|NC
-n357780781|Oak Grove Church|34.9029|-76.7333|||Minnesott Beach|NC
+n357780781|Oak Grove Church|34.9029|-76.7333|methodist|3070 Adams Creek Rd|Minnesott Beach|NC|28532|(252) 447-4391
 n357783372|Reels Chapel|34.9446|-76.6452|||Oriental|NC
-n357789681|Woodville Church|34.7872|-76.5929|||Beaufort|NC
+n357789681|Woodville Church|34.7872|-76.5929|baptist|450 Hwy 70 Bettie|Beaufort|NC|28516|(252) 728-1414|http://woodvillebaptistchurch.yolasite.com/
 n357789870|Zion Church|34.9271|-76.6752|||Oriental|NC
 n357797267|Bettie Church|34.7909|-76.5958|||Beaufort|NC
 n357800927|Brice Creek Church|34.9761|-76.9778|||New Bern|NC
-n357801385|Craven Cor Church|34.8642|-76.7509|||Newport|NC
-n357801997|Harlowe Church|34.8224|-76.7333|||Morehead City|NC
+n357801385|Craven Cor Church|34.8642|-76.7509|baptist|1050 Adams Creek Road|Newport|NC|28532|(252) 447-8495
+n357801997|Harlowe Church|34.8224|-76.7333|methodist|4261 NC-101|Morehead City|NC|28570|(252) 447-1779
 n357802208|Hymans Chapel|34.8704|-76.8399|||Havelock|NC
-n357802448|Live Oak Grove Church|34.7643|-76.6594|||Beaufort|NC
+n357802448|Live Oak Grove Church|34.7643|-76.6594||166 Russells Creek Rd|Beaufort|NC|28516|(252) 728-4939|https://liveoakgrovechristianchurch.com/
 n357803148|Pilgrims Rest Church|34.8671|-76.7902|||Havelock|NC
-n357803175|Piney Grove Church|34.8943|-76.7860|||Havelock|NC
-n357803546|Saint Marks Chapel|34.7374|-76.8027|||Pine Knoll Shores|NC
-n357803728|Soundview Church|34.7324|-76.8845|||Newport|NC
-n357803841|Tattles Grove Church|34.7888|-76.6688|||Beaufort|NC
+n357803175|Piney Grove Church|34.8943|-76.7860|methodist|1430 Temples Point Rd|Havelock|NC|28532|(252) 447-1600|https://calendar.google.com/calendar/u/1
+n357803546|Saint Marks Chapel|34.7374|-76.8027|methodist|5106 Arendell St|Pine Knoll Shores|NC|28557|(252) 240-4554
+n357803728|Soundview Church|34.7324|-76.8845||1734 Highway 24|Newport|NC|28570|(252) 725-2354
+n357803841|Tattles Grove Church|34.7888|-76.6688|methodist|1989 NC Highway 101|Beaufort|NC|28516|(252) 838-0070|http://umc.org
 n357804018|Weeping Mary Church|34.9863|-76.7891|||Minnesott Beach|NC
-n357814647|Liberty Christian Church|34.8569|-76.8965|||Havelock|NC
-n357814670|McCotter Boulevard Baptist Church|34.8812|-76.8870|baptist||Havelock|NC
-n357814690|Refuge Fellowship Church|34.7023|-76.5713|||Harkers Island|NC
+n357814647|Liberty Christian Church|34.8569|-76.8965||81 Shepard St|Havelock|NC|28532|(252) 447-7839|http://www.libertync.org/
+n357814670|McCotter Boulevard Baptist Church|34.8812|-76.8870|baptist|103 McCotter Blvd|Havelock|NC|28532|(252) 444-1199
+n357814690|Refuge Fellowship Church|34.7023|-76.5713||109 Mullens Dr|Harkers Island|NC|28531|(252) 728-1406|https://www.mapquest.com/.../refuge-fellowship-church-290996742
 n357814730|Lake Road Baptist Church|34.8751|-76.9291|baptist||Havelock|NC
-n357814744|Mount Tabor Missionary Baptist Church|34.8101|-76.6321|baptist||Beaufort|NC
-n357814776|First Baptist Church of Beaufort|34.7185|-76.6643|baptist||Beaufort|NC
-n357814798|First United Methodist Church|34.8831|-76.9192|methodist||Havelock|NC
+n357814744|Mount Tabor Missionary Baptist Church|34.8101|-76.6321|baptist|890 Merrimon Rd|Beaufort|NC|28516|(252) 728-2016
+n357814776|First Baptist Church of Beaufort|34.7185|-76.6643|baptist|403 Ann St|Beaufort|NC|28516|(252) 728-4879|http://fbcbeaufort.org/
+n357814798|First United Methodist Church|34.8831|-76.9192|methodist|324 Miller Blvd|Havelock|NC|28532|(252) 447-3541|https://havelockfirst.org/
 n357814880|Body of Christ Holiness Church|34.8738|-76.7856|pentecostal||Havelock|NC
-n357814929|Cherry Point Church of Christ|34.8813|-76.8904|churchofchrist||Havelock|NC
+n357814929|Cherry Point Church of Christ|34.8813|-76.8904|churchofchrist|279 Shipman Rd|Havelock|NC|28532|(252) 447-3494|http://www.cherrypointchurchofchrist.com/
 n357814941|Abundant Life Full Gospel Baptist Church|34.8721|-76.8891|baptist||Havelock|NC
-n357815026|New Hope Missionary Baptist Church|34.8602|-76.7539|baptist||Newport|NC
+n357815026|New Hope Missionary Baptist Church|34.8602|-76.7539|baptist|895 Adams Creek Rd|Newport|NC|28532|(252) 444-4182
 n357815071|Harlow Community Chapel Church|34.8718|-76.7739|||Havelock|NC
-n357815097|Island Road Baptist Church|34.7447|-76.5595|baptist||Harkers Island|NC
-n357815143|North River United Methodist Church|34.7548|-76.6314|methodist|2494 US-70|Beaufort|NC|28516|(252) 504-2337
+n357815097|Island Road Baptist Church|34.7447|-76.5595|baptist|836 Harkers Island Rd|Harkers Island|NC|28516|(252) 728-1934
+n357815143|North River United Methodist Church|34.7548|-76.6314|methodist|2494 US-70|Beaufort|NC|28516|(252) 504-2337|http://www.umc.org
 n357815180|Otway Free Will Baptist Church|34.7807|-76.5676|baptist||Beaufort|NC
-n357815218|Purvis Chapel African Methodist Episcopal Zion Church|34.7181|-76.6635|methodist||Beaufort|NC
-n357815252|Saint Timothy Lutheran Church|34.8929|-76.9236|lutheran||Havelock|NC
+n357815218|Purvis Chapel African Methodist Episcopal Zion Church|34.7181|-76.6635|methodist|417 Ann St|Beaufort|NC|28516|(252) 728-4279|http://annstreetumc.org/
+n357815252|Saint Timothy Lutheran Church|34.8929|-76.9236|lutheran|140 U.S. Hwy 70 W|Havelock|NC|28532|(252) 447-7535
 n4094599261|SNL Church|34.7846|-76.8757|baptist|6923-A US 70 - Westbound|Newport|NC|28570
-n4410390818|St. Paul Lutheran Church|34.9037|-76.9334|lutheran||Havelock|NC
-n5423618219|Smyrna Pentecostal Holiness Church|34.7608|-76.5291|pentecostal||Harkers Island|NC||(252) 729-7729
-w1090923018|Straits United Methodist Church|34.7369|-76.5529|methodist||Harkers Island|NC
-w1090932788|New Hope Baptist Church|34.7501|-76.6302|baptist|2370 US-70|Beaufort|NC|28516|(252) 728-3129
+n4410390818|St. Paul Lutheran Church|34.9037|-76.9334|lutheran|305 US-70 W|Havelock|NC|28532|(252) 447-3826|http://www.stpaulhavelock.com
+n5423618219|Smyrna Pentecostal Holiness Church|34.7608|-76.5291|pentecostal|85 US-70|Harkers Island|NC|28579|(252) 729-7729|http://smyrnaphc.com/
+o100571023726134|Harvest Missionary Baptist Church|34.7345|-76.8885|baptist|1422 Hibbs Rd|Newport|NC|28570|(252) 617-2680|http://harvestmbc.info/
+o102182760800932|Purpose Church|34.7412|-76.6336|||Beaufort|NC||(252) 702-6373
+o103098939794003|Cherry Point Base Chapel|34.9063|-76.8977||100 E St|Havelock|NC|28532|(252) 466-4000|http://www.cherrypoint.marines.mil
+o105550780370390|Croatan Free Will Baptist Church|34.9563|-76.9487|baptist|7028 US-70 E|New Bern|NC|28560|(252) 635-1377|http://croatanfwb.org
+o109601544045372|Life Church|34.7847|-76.8756||6923 US-70 east|Newport|NC|28570|(252) 773-0001
+o109852824059495|Carteret Baptist Church|34.7257|-76.9315|baptist|2841 Highway 24|Newport|NC|28570|(252) 229-7321
+o114351411603130|Bethel Missionary Baptist Church|34.9916|-76.9879|baptist|5381 County Line Rd|New Bern|NC|28562|(252) 633-0546|http://www.newbernnow.com/
+o117475654921427|Sea Level Methodist Church|34.8605|-76.3873|methodist|442 Nelson Neck Rd|Sealevel|NC|28577||http://cedarislandsealevel.com/
+o118011358220959|New Commission Fellowship|34.8820|-76.8900||600 Fontana Blvd|Havelock|NC|28532|(252) 808-5107|https://www.newcommissionfellowship.org/
+o122305329046527|New Beginnings Ministry|34.8843|-76.9150||30 Park Ln O|Havelock|NC|28532|(252) 444-5433|http://newbeginings.mymobisite.us/
+o125498650963308|Woodville Baptist Church|34.7192|-76.6598|baptist|450 Cedar St|Beaufort|NC|28516|(252) 728-1414|https://www.youtube.com/@WoodvilleBaptistChurch0
+o12949311195735|Beaufort Bridge|34.7224|-76.6721||US Hwy 70|Beaufort|NC|28516
+o131169045280184|Mt. Pilgrim Missionary Baptist Church|34.8152|-76.8645|baptist|Post Office Box 1101|Newport|NC|28570|(252) 223-6296
+o132218547564859|Cherry Point United Methodist Church|34.8770|-76.8966|methodist|103 Methodist Dr|Havelock|NC|28532|(252) 447-3039|http://www.cherrypointumc.org
+o138744402725626|Moores Chapel Missionary Baptist Church|34.7853|-76.8538|baptist|1208 Hargett St|Newport|NC|28570|(252) 223-2033|http://www.townofnewport.com
+o138884722767761|Reece's Chapel Baptist Church|34.7758|-76.7540|baptist|171 Old Winberry Rd|Newport|NC|28570|(252) 726-3276|http://www.reeceschapel.com/
+o143834514636284|H2O Student Ministries|34.7357|-76.7833||4621 Country Club Rd|Morehead City|NC|28557|(252) 727-0727|http://gladtidingschurchnc.com
+o148848274123288|Atlantic Missionary Baptist Church|34.8802|-76.3411|baptist|926 Seashore Dr|Atlantic|NC|28511|(252) 225-3981
+o150968304397021|Shabach Zamar Christian Church|34.7660|-76.5607||9874 NC-55|Grantsboro|NC|28529|(252) 670-0507
+o152528243251631|Broad Creek Church Of God Parsonage|34.7210|-76.9264|pentecostal|394 Broad Creek Loop Rd|Newport|NC|28570|(252) 726-5128
+o155120315914790|Purvis Chapel AME Zion Church|34.7191|-76.6632|methodist|215 Craven St|Beaufort|NC|28516|(252) 504-2605
+o155700291994802|Salvation Army|34.7230|-76.7259|salvation|1702 Arendell St|Morehead City|NC|28557|(252) 726-5214|http://www.salvationarmyusa.org
+o156209927016220|St James United Methodist Church|34.7851|-76.8568|methodist|1011 Orange St|Newport|NC|28570|(252) 223-4231|http://stjamesnewportnc.com/
+o157583461341959|Atlantic United Methodist Church|34.8825|-76.3406|methodist|146 School Dr|Atlantic|NC|28511|(252) 225-7701|http://www.umc.org
+o158200445498350|First Apostolic of Morehead City|34.7236|-76.7280|pentecostal|1812 Bridges St|Morehead City|NC|28557|(252) 269-0904|http://upcmoreheadcity.org/
+o160116095786308|Multitude Of Praise|34.8902|-76.9206||404 W Main St|Havelock|NC|28532|(252) 249-5849|http://www.multitudeofpraise.org
+o162327695519850|Newport Baptist Church|34.7938|-76.8594|baptist|312 Chatham St|Newport|NC|28570|(252) 223-4210|http://www.newportbaptist.com/
+o163680369124762|Salter Path Methodist|34.6887|-76.8869|methodist|1200 Salter Path Rd|Atlantic Beach|NC|28512|(252) 247-3253
+o172060585584444|Cornerstone Gospel Baptist Church|34.7260|-76.9337|baptist|2896 NC-24|Newport|NC|28570|(252) 422-0633|http://www.cornerstonechurchnewport.com/
+o173114236819675|Otway Christian Church|34.7711|-76.5605||242 Gillikin Rd|Beaufort|NC|28516|(252) 728-3574|http://www.disciples.org/congregation/listing/otway-christian-church/claim
+o181269171981049|First Methodist Church|34.7219|-76.7143|methodist|900 Arendell St|Morehead City|NC|28557|(252) 726-7102|http://www.firstmethodist.life/
+o185700742444286|Shepherd the Sea Lutheran Church|34.7010|-76.7353|lutheran|201 E Fort Macon Rd|Atlantic Beach|NC|28512|(252) 726-7465|http://www.soselca.org/
+o188417362407548|Victory Baptist Church|34.7463|-76.8792|baptist|1051 Hibbs Rd|Newport|NC|28570|(252) 726-7128
+o192004202397588|Bread & Barley Church|34.7912|-76.8593||228 Chatham St|Newport|NC|28570
+o198790474353887|Beaufort By The Sea Community Church|34.7194|-76.6638|nondenom|214 Turner St|Beaufort|NC|28516|(252) 269-5978|https://www.beaufortcommunitychurch.org/
+o199973727612271|New Life in the Community|34.7304|-76.7682||301 Friendly Rd|Morehead City|NC|28557|(252) 247-2058|http://www.ag.org
+o200828580652192|Pillar Church of Havelock|34.8813|-76.8870||103 McCotter Blvd|Havelock|NC|28532|(252) 733-9009|http://www.pillarhavelock.com/
+o204270162187020|St. Egbert Catholic Church|34.7217|-76.7263|catholic|1706 Evans St|Morehead City|NC|28557|(252) 726-3559|http://www.crystalcoastcatholic.org/
+o209205003776404|Hands Extended Ministries|34.7287|-76.6395||1704 Live Oak St|Beaufort|NC|28516|(252) 838-1184
+o210963265930053|Green Chapel Missionary Baptist Church|34.9250|-76.9483|baptist|450 Hickman Hill Loop Rd|Havelock|NC|28532|(252) 447-4654
+o211506998857585|Redemtion Family Life Ministries|34.7330|-76.7532||e|Morehead City|NC|28557
+o214104518156746|Abundant Life Full Gospel Baptist Church|34.8874|-76.9166|pentecostal|308 W Main St|Havelock|NC|28532|(252) 444-5800
+o214408682479494|Iglesia De Dios Pentecostal M.I New Bern, NC|34.9686|-76.9695|pentecostal|6375 US-70|New Bern|NC|28562|||||es
+o215323774525865|Praise International Church|34.8599|-76.8979||1222 E Main St|Havelock|NC|28532|(252) 342-4123|http://www.praiseinternational.net/
+o216115837642777|One Harbor Church|34.7379|-76.6370||105 Professional Park Dr|Beaufort|NC|28516|(252) 422-2899|http://www.oneharborchurch.com/east
+o216373503440442|Franklin Memorial Methodist Church|34.7220|-76.7182|methodist|1112 Arendell St|Morehead City|NC|28557|(252) 726-6010|http://www.franklinmemorialmethodistchurch.com/
+o217449678591168|St. Christopher's Episcopal Church|34.8629|-76.8993|episcopal|1100 E Main St|Havelock|NC|28532|(252) 447-3912|http://www.havelockepiscopal.com
+o223507805715930|Newport Church of Christ|34.7965|-76.8612|churchofchrist|2101 S Lakeview Dr|Newport|NC|28570|(252) 223-4933|http://www.church-of-christ.org/
+o223535208774570|Annunciation Catholic Parish|34.8761|-76.9042|catholic|246 E Main St|Havelock|NC|28532|(252) 447-2112|http://www.annunciationparish.org/
+o225042526427244|Davis First Baptist Church|34.7969|-76.4602|baptist|130 Community Rd|Davis|NC|28524|(252) 729-8771|http://davisfirstbaptist.org/
+o227217752094366|Small Chapel United Church of Christ|34.9992|-76.7925|ucc|2672 Don Lee Rd|Arapahoe|NC|28510|(252) 249-0420|http://www.ucc.org
+o22769377555224|Free Grace Wesleyan Church|34.6966|-76.5587|methodist|140 Old Ferry Dock Rd|Harkers Island|NC|28531|(252) 728-5382
+o229624786766295|Croatan Presbyterian Church|34.9685|-76.9696|presbyterian|6375 US Highway 70 E|New Bern|NC|28562|(252) 637-3394
+o229745263030262|Harvest Church|34.7893|-76.8604||801 Mann St|Newport|NC|28570|(252) 777-0147|http://www.newportharvest.com
+o230055862561860|New Beginnings Church Down East, Inc|34.6907|-76.5453||1344 Island Rd|Harkers Island|NC|28531|(252) 503-3768
+o230747951906648|Open Door Baptist Church|34.7336|-76.8052|baptist|227 NC Highway 24|Morehead City|NC|28557|(252) 726-1990|http://www.OpenDoor-MHC.org/
+o233771398454565|St. James Orthodox Anglican Church|34.9729|-76.9771|orthodox|203 Croatan Woods Dr|New Bern|NC|28562|(252) 422-4339|http://www.stjamesanglican.church/
+o236645208905792|Great Joy Worship Center|34.7375|-76.6349||102 Professional Park Dr|Beaufort|NC|28516|(252) 838-1704|http://www.greatjoyworshipcenter.org/
+o236878749003947|Harkers Island Methodist Church|34.6956|-76.5613|methodist|603 Cape Lookout Dr|Harkers Island|NC|28531|(252) 728-7015|http://harkersislandmethodist.org/
+o238763679770523|Davis Free Will Baptist Church|34.7924|-76.4635|baptist|279 Community Rd|Davis|NC|28524|(252) 729-8961|https://www.zeffy.com/en-US/donation-form/offering-21
+o239334444996797|Huggins Memorial Baptist Church|34.6937|-76.5545|baptist|1104 Island Rd|Harkers Island|NC|28531|(252) 728-2287
+o239414390384390|Broad Creek Methodist Church|34.7211|-76.9336|methodist|562 Broad Creek Loop Rd|Newport|NC|28570|(252) 647-0377|http://broadcreekmethodistchurch.com/
+o239590480387178|Morehead City Church|34.7286|-76.7431|churchofchrist|209 Barbour St|Morehead City|NC|28557|(252) 499-0234|http://www.moreheadcitychurch.com/
+o24195526751381|Upper Room Church|34.8649|-76.8969||925 E Main St|Havelock|NC|28532|(252) 447-2042|http://upperroom.org/
+o243045640673033|IMPACT church|34.7434|-76.8225|||Morehead City|NC|28567||http://impactmorehead.com/
+o244392741234278|First Baptist Church|34.7224|-76.7136|baptist|810 Bridges St|Morehead City|NC|28557|(252) 726-4142|http://www.fbcmhc.org/
+o245049555377283|New Life Christian Fellowship|34.8628|-76.8892||388 McCotter Blvd|Havelock|NC|28532|(252) 652-7225|http://www.nlcf.net
+o249054633424949|St. Peter's United Methodist|34.7333|-76.7967|methodist|111 Hodges St|Morehead City|NC|28557|(252) 726-2175|http://www.stpetersumc.com/
+o251088390238428|Victory Chapel Havelock NC|34.8707|-76.8952||214 Charles St|Havelock|NC|28532|(252) 772-5671|https://www.havelockvc.com/
+o255683512944493|Cherry Branch Community Church|34.9151|-76.8135|nondenom|1490 Ferry Rd|Havelock|NC|28532|(252) 447-2242|http://cherrybranchcommunitychurch.weebly.com
+o259380300061190|Hyman Chapel AME Zion Church|34.8705|-76.8398|methodist|2180 NC-101|Havelock|NC|28532|(252) 447-3755
+o259570345728549|Crystal Coast Worship Center Pentecostal Holiness Church|34.6881|-76.8838|pentecostal|1101 Salter Path Rd|Atlantic Beach|NC|28512
+o261480159166641|Williston Methodist Church|34.7854|-76.5096|methodist|473 US-70|Smyrna|NC|28579|(252) 729-6831|https://www.youtube.com/@wmcnc/playlists
+o267078117577266|Community Baptist Church|34.8107|-76.8791|baptist|7648 Highway 70|Newport|NC|28570|(252) 223-5313|http://www.communitybaptistchurch.com/
+o267203370645119|Faith Tabernacle of Praise|34.8833|-76.9147|pentecostal|206 Miller Blvd|Havelock|NC|28532|(252) 504-2646|https://ftopnc.com/
+o269411856689438|The Sanctuary of Newport|34.8256|-76.8773||8125 US-70|Newport|NC|28570|(252) 223-5721
+o276548596224794|Harlowe Community Chapel Church|34.8721|-76.7734||639 Blades Rd|Havelock|NC|28532|(252) 447-3040|https://harlowecommunity.wixsite.com/mysite
+o276816486866937|Parkview Baptist Church|34.7330|-76.7850|baptist|4738 Arendell St|Morehead City|NC|28557|(252) 726-2259|http://www.parkviewnow.com/
+o3077255689080|Lighthouse Chapel|34.6960|-76.5605||957 Island Rd|Harkers Island|NC|28531|(252) 504-6147|http://www.lighthousechapel.org
+o31333876934830|Grace Holiness Church|34.6935|-76.5385|pentecostal|127 Porter Cross Rd|Harkers Island|NC|28531|(570) 765-4064|https://www.higraceholiness.com/
+o334033608528|Riverdale United Methodist Church|34.9972|-76.9859|methodist|5195 US-70|New Bern|NC|28562|(252) 633-3714|http://www.umc.org
+o34281520120395|Cedar Island Methodist Church|34.9962|-76.3100|methodist|2943 Cedar Island Rd|Cedar Island|NC|28520|(252) 225-8901|http://cedarislandsealevel.com
+o34878173491348|St.Stephens Congregational Church|34.7199|-76.6617|ucc|500 Cedar St|Beaufort|NC|28516|(252) 422-1931
+o40192593197678|Crab Point Free Will Church|34.7600|-76.7299||2301 Crab Point Loop Rd|Morehead City|NC|28557|(252) 726-6726
+o42334599450047|Episcopal Diocese of Eastern Carolina|34.6915|-76.8616|episcopal|618 Salter Path Rd|Pine Knoll Shores|NC|28512|(252) 247-2118|https://www.diocese-eastcarolina.org
+o42772290186734|Wildwood Presbyterian Church|34.7493|-76.8262|presbyterian|276 Wildwood Rd|Newport|NC|28570|(252) 726-9118
+o45276744784470|Local Point Church|34.7737|-76.8617||500 E Chatham St|Newport|NC|28570|(252) 665-6490|https://localpointchurch.churchcenter.com/
+o4581898753429|Life Point Church|34.7410|-76.8816|baptist|1185 Hibbs Rd|Newport|NC|28570||https://www.lifepointtoday.net/
+o46147230806590|Stacy Free Will Baptist Church|34.8500|-76.4157|baptist|1290 US-70|Stacy|NC|28581|(252) 225-7711
+o48519556225171|One Harbor Church|34.7238|-76.7249||1605 Fisher St|Morehead City|NC|28557|(252) 422-2899|http://www.oneharborchurch.com/
+o50695391033281|Community Baptist Church|34.7377|-76.7984|baptist|5058 Hwy 70 W E4-5|Morehead City|NC|28557|(252) 223-5313|http://www.communitybaptistchurch.com/
+o52295467315976|Chosen Ministries Christian Center|34.8651|-76.8977||925 E Main St|Havelock|NC|28532|(252) 652-6195|http://www.chosenministriescc.com/
+o53813768304619|Smyrna United Methodist Church|34.7586|-76.5280|methodist|136 Marshallberg Rd|Smyrna|NC|28579|(252) 418-0111|http://www.umc.org/
+o53885217975291|Walter's Chapel AME Zion Church|34.7830|-76.8563|methodist|200 Walker St|Newport|NC|28570|(252) 223-3820
+o55438415066117|Harlowe United Methodist Church|34.8426|-76.7580|methodist|4261 Highway 101|Newport|NC|28570|(252) 447-1779|http://harlowe.nccumc.net
+o63406841723661|First Presbyterian Church|34.7229|-76.7247|presbyterian|1604 Arendell St|Morehead City|NC|28557|(252) 247-2202|https://www.firstpresmhc.org/preschool
+o63928906954138|Bogue Banks Baptist Church|34.6992|-76.7607|baptist|1417 W Fort Macon Rd|Atlantic Beach|NC|28512|(252) 247-5870|https://www.boguebanksbaptist.com
+o64180043168265|Temple Baptist Church|34.7437|-76.7296|baptist|1411 N 20th St|Morehead City|NC|28557|(252) 726-5653
+o65959560462179|Mt. Pleasant Free Will Baptist Church|34.7769|-76.7473|baptist|2413 Mill Creek Rd|Newport|NC|28570
+o66929206619721|All Saints Anglican Church|34.7417|-76.8394|episcopal|292 McCabe Rd|Newport|NC|28570|(252) 247-6909|http://www.allsaints.live/
+o69600476001701|Ambassadors for Christ Reunion|34.8595|-76.8940||102 Brown Blvd|Havelock|NC|28532|(252) 447-8821
+o71914937499540|Holly Springs Original Free Will Baptist Church-252 324 1131|34.8006|-76.9051|baptist|163 Holly Springs Rd|Newport|NC|28570|(252) 342-1131|http://www.hollyspringsofwb.com/
+o76815317688864|He Cares Outreach Ministry|34.8624|-76.7470||435 Frazier Town Rd|Havelock|NC|28532|(252) 447-0557
+o79836607551062|Havelock Community Missionary Baptist Church|34.9019|-76.9293|baptist|262 U.S. Hwy 70 W|Havelock|NC|28532|(252) 444-2515|https://havelockcommunitymbc.com/
+o86922352696280|Harkers Island Pentecostal Holiness Church|34.6968|-76.5670|pentecostal|464 Cape Lookout Dr|Harkers Island|NC|28531|(252) 728-6222|http://www.hiphc.org
+o87443292794060|Fountain of Life Ministries|34.9057|-76.9386||301 Greenfield Heights Blvd|Havelock|NC|28532|(252) 447-6596|http://folmnc.com/
+o8839453207829|Grace Baptist Church Guest House|34.7782|-76.8794|baptist|120 Grace Baptist St|Newport|NC|28570|(252) 223-2643|http://www.grace4newport.com
+o91892701178778|Glad Tidings Church|34.7357|-76.7833||4621 Country Club Rd|Morehead City|NC|28557|(252) 726-0160|http://www.gladtc.com/
+o9667397451508|New Creations Worship Center|34.8798|-76.8858||109 McCotter Blvd|Havelock|NC|28532|(252) 447-6978
+o99741546672654|Faith Evangelical Bible Church|34.8287|-76.8791|nondenom|8170 US-70|Newport|NC|28570|(252) 223-5416|http://faithevangelical.org/
+w1090923018|Straits United Methodist Church|34.7369|-76.5529|methodist|311 Straits Rd|Harkers Island|NC|28516|(252) 729-1685|http://umc.org
+w1090932788|New Hope Baptist Church|34.7501|-76.6302|baptist|2370 US-70|Beaufort|NC|28516|(252) 728-3129|https://www.youtube.com/@BeaufortNewHope
 w1090933870|Bridgeway Church|34.7269|-76.6398|||Beaufort|NC
 w1090936604|Freewill Church|34.7612|-76.6572|||Beaufort|NC
-w1091042463|Graham Chapel|34.7932|-76.7385|||Morehead City|NC
-w1091969341|Marshallberg Baptist Church|34.7285|-76.5155|baptist||Harkers Island|NC
-w1101356535|Maranatha Pentecostal Holiness Church|34.7342|-76.6523|pentecostal||Beaufort|NC
-w1101356537|Calvary Baptist Church|34.7337|-76.6497|baptist||Beaufort|NC
+w1091042463|Graham Chapel|34.7932|-76.7385|pentecostal|3448 Mill Creek Rd|Morehead City|NC|28570|(252) 772-9535|https://grahammemorialphc.com/
+w1091969341|Marshallberg Baptist Church|34.7285|-76.5155|baptist|1043 Marshallberg Rd|Harkers Island|NC|28553|(252) 729-1772|https://www.mapquest.com/.../marshallberg-baptist-church-355013618
+w1101356535|Maranatha Pentecostal Holiness Church|34.7342|-76.6523|pentecostal|413 NC Highway 101|Beaufort|NC|28516|(252) 504-2646|https://ftopnc.com/
+w1101356537|Calvary Baptist Church|34.7337|-76.6497|baptist|119 Bunch Rd|Beaufort|NC|28516|(252) 728-2680|https://www.sbc.net/
 w1101356542|The Beaufort Original Freewill Baptist Church|34.7257|-76.6564|baptist||Beaufort|NC
-w1101356544|Queen Street Missionary Baptist Church|34.7212|-76.6591|baptist||Beaufort|NC
-w1101362486|Grace Presbyterian Church|34.7409|-76.6335|presbyterian|2101 Live Oak Street|Beaufort|NC|28516|(252) 728-7057
-w1289732031|Crystal Coast Church|34.7355|-76.7746|nazarene||Morehead City|NC
-w1311300976|South Banks Community Church|34.7438|-76.8236|baptist|5386 Highway 70 W|Morehead City|NC|28557||https://southbankschurch.com/|Su 10:00-12:00|w
-w1311565772|Arapahoe Methodist Church|34.9865|-76.8137|methodist|45 Bennett Road|Minnesott Beach|NC|28510
+w1101356544|Queen Street Missionary Baptist Church|34.7212|-76.6591|baptist|510 Queen St|Beaufort|NC|28516|(252) 728-6118
+w1101362486|Grace Presbyterian Church|34.7409|-76.6335|presbyterian|2101 Live Oak Street|Beaufort|NC|28516|(252) 728-7057|http://gracepresbeaufort.com/
+w1289732031|Crystal Coast Church|34.7355|-76.7746|nazarene|4311 Country Club Rd|Morehead City|NC|28557|(252) 726-1818|http://www.ccnaz.com/
+w1311300976|South Banks Community Church|34.7438|-76.8236|baptist|5386 Highway 70 W|Morehead City|NC|28557|(252) 222-0777|https://southbankschurch.com/|Su 10:00-12:00|w
+w1311565772|Arapahoe Methodist Church|34.9865|-76.8137|methodist|45 Bennett Road|Minnesott Beach|NC|28510|(252) 249-1024|http://www.arapaho-umc.org/
 w1319873221|Smalls Chapel Christian Church|34.9991|-76.7927||2672 Don Lee Road|Arapahoe|NC|28510
-w1343003617|New Beginning Ministries|34.9863|-76.7888||3581 Don Lee Road|Arapahoe|NC|28510
-w1343495643|Mount Zion Missionary Baptist Church|34.9975|-76.7852|baptist|67 Martin Road|Arapahoe|NC|28510
-w1490322068|Saint Paul's Episcopal Church|34.7197|-76.6667|episcopal|215 Ann Street|Beaufort|NC|28516
-w295110400|Mount Zion Baptist Church|34.7208|-76.6624|baptist||Beaufort|NC
-w352811640|Saint Antioch Missionary Baptist Church|34.9324|-76.6686|baptist||Oriental|NC
-w742984612|Cherry Point Baptist Church|34.8874|-76.9242|baptist||Havelock|NC
-w758200479|First Baptist Church|34.8704|-76.9038|baptist||Havelock|NC
-w849304754|Saint Andrew's Episcopal Church|34.7224|-76.7306|episcopal|2005 Arendell Street|Morehead City|NC|28557
-w914871324|St Francis by the Sea Episcopal Church|34.6896|-76.8777|episcopal|920 Salter Path Road|Indian Beach|NC|28512||https://stfrancisbythesea.org/
+w1343003617|New Beginning Ministries|34.9863|-76.7888||3581 Don Lee Road|Arapahoe|NC|28510|(252) 249-2880|http://www.disciples.org/congregation/listing/new-beginning-ministries/claim
+w1343495643|Mount Zion Missionary Baptist Church|34.9975|-76.7852|baptist|67 Martin Road|Arapahoe|NC|28510|(252) 249-0000
+w1490322068|Saint Paul's Episcopal Church|34.7197|-76.6667|episcopal|215 Ann Street|Beaufort|NC|28516|(252) 728-3324|http://www.stpaulsbeaufort.org/
+w295110400|Mount Zion Baptist Church|34.7208|-76.6624|baptist|405 Cedar St|Beaufort|NC|28516|(252) 728-7972
+w352811640|Saint Antioch Missionary Baptist Church|34.9324|-76.6686|baptist|5770 Adams Creek Rd|Oriental|NC|28532|(252) 447-1409
+w742984612|Cherry Point Baptist Church|34.8874|-76.9242|baptist|212 Church Rd|Havelock|NC|28532|(252) 447-5462|https://www.cherrypointbaptist.com
+w758200479|First Baptist Church|34.8704|-76.9038|baptist|111 Hollywood Blvd|Havelock|NC|28532|(252) 447-8478|https://www.youtube.com/@firstbaptistchurchhavelock
+w849304754|Saint Andrew's Episcopal Church|34.7224|-76.7306|episcopal|2005 Arendell Street|Morehead City|NC|28557|(252) 727-9093|http://www.StAndrewsMHC.org/
+w914871324|St Francis by the Sea Episcopal Church|34.6896|-76.8777|episcopal|920 Salter Path Road|Indian Beach|NC|28512|(252) 240-2388|https://stfrancisbythesea.org/

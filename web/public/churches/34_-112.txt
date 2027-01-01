@@ -1,19 +1,82 @@
 n10727991708|Alefield church|34.8639|-111.7794|||Sedona|AZ
-n12496659530|Church for the Nations Payson|34.2565|-111.3328||700 West Airport Road|Payson|AZ|||https://www.churchforthenationspayson.com
-n12586202735|First Baptist Church|34.2309|-111.3299|baptist|303 West Main Street|Payson|AZ|85541
-n12586202742|Restoration Church of Payson|34.2336|-111.3464||1100 West Lake Drive|Payson|AZ|85541
-n12586202748|Shepherd of The Pines-Ev Lutheran Church|34.2355|-111.3308|lutheran|507 West Wade Lane|Payson|AZ|85541
-n12586202754|Expedition Church|34.2373|-111.3252||302 South Ash Street|Payson|AZ|85541
-n305490170|Saint Philip The Apostle|34.2350|-111.3118|catholic||Payson|AZ
+n12496659530|Church for the Nations Payson|34.2565|-111.3328||700 West Airport Road|Payson|AZ|85541|(928) 580-7652|https://www.churchforthenationspayson.com
+n12586202735|First Baptist Church|34.2309|-111.3299|baptist|303 West Main Street|Payson|AZ|85541|(928) 474-3530|https://www.paysonfirstbaptistchurch.info
+n12586202742|Restoration Church of Payson|34.2336|-111.3464|pentecostal|1100 West Lake Drive|Payson|AZ|85541|(928) 474-2302|http://www.restorationpayson.com/
+n12586202748|Shepherd of The Pines-Ev Lutheran Church|34.2355|-111.3308|lutheran|507 West Wade Lane|Payson|AZ|85541|(928) 474-5440|http://www.shepherdofthepineslutheran.com/
+n12586202754|Expedition Church|34.2373|-111.3252||302 South Ash Street|Payson|AZ|85541|(928) 474-9128|https://expedition.church/
+n305490170|Saint Philip The Apostle|34.2350|-111.3118|catholic|511 S St Phillips St|Payson|AZ|85541|(928) 474-2392|https://catholicpayson.com/
+o114007449648866|Crossroads Foursquare Church|34.2289|-111.3271|pentecostal|114 E Cedar Ln|Payson|AZ|85541|(928) 474-2602|http://www.crossroads4square.com
+o114187738545404|Montezuma Chapel|34.6343|-111.7912||3450 Rusty Spurs Rd|Rimrock|AZ|86335|(928) 567-4804|https://montezumachapel.weebly.com/
+o118476121948448|Christ Lutheran Church|34.8326|-111.7764|lutheran|25 Chapel Rd|Sedona|AZ|86336|(928) 282-1022|http://www.christsedona.org/
+o123743478839233|Payson SDA Church|34.2345|-111.3133|adventist|700 E Wade Ln|Payson|AZ|85541|(928) 474-9209|http://www.paysonsda.org/
+o131134732360059|Cross Church Cornville|34.7187|-111.8996||11340 Circle Dr|Cornville|AZ|86325|(623) 544-0561|http://crosschurchcares.com/cornville
+o131388964352777|Gracepointeofsedona|34.8661|-111.7645|||Sedona|AZ|||https://gracepointeofsedona.org/
+o140338025980265|Christ Center Wesleyan Church|34.8588|-111.7691|methodist|580 Brewer Rd|Sedona|AZ|86336|(928) 282-9767
+o15193052731623|Rim View Community Church|34.2555|-111.2572|nondenom|4180 AZ-260|Star Valley|AZ|85541|(928) 474-5557|http://www.rimviewcommunitychurch.org/
+o153444413784883|PASSION Vineyard Fellowship|34.7211|-111.9878|nondenom|3605 E Zalesky Rd|Cottonwood|AZ|86326|(928) 634-2459|http://www.passionvineyard.life/
+o156654952562684|Sedona Seventh-day Adventist Church|34.8548|-111.7947|adventist|680 Sunset Dr|Sedona|AZ|86336|(928) 282-5121|https://www.adventistdirectory.org
+o160653116959851|Payson United Methodist Church|34.2459|-111.3200|methodist|414 N Easy St # 4414|Payson|AZ|85541|(928) 474-0485|https://www.paysonumc.org
+o166730171151434|Rock of Ages Lutheran Church|34.8667|-111.8181|lutheran|390 Dry Creek Rd|Sedona|AZ|86336|(928) 282-4091
+o16983796450490|Cathedral Rock Catholic Church.|34.7860|-111.7637|catholic||Sedona|AZ
+o173573702569568|Living Waters Baptist Church|34.5997|-111.8947|baptist|2400 W Horseshoe Bend Dr|Camp Verde|AZ|86322
+o173616168710598|Blue Ridge Community Church|34.6354|-111.1096|nondenom|5706 N Worship Wy|Happy Jack|AZ|86024|(602) 769-0758
+o175707028216122|Church of Christ Verde Valley|34.5989|-111.8698|churchofchrist|2001 N Arena Del Loma|Camp Verde|AZ|86322|(928) 567-5317
+o176479733823699|Desert Willow Church|34.5293|-111.7839|pentecostal|AZ-260|Camp Verde|AZ|86322|(928) 301-4359|http://desertwillowchurch.org/
+o181470802455940|SummitLIFE|34.8667|-111.8181||Rock of Ages Church building|Sedona|AZ|86336|(928) 239-4555|http://www.summitlifesedona.com/
+o187392054203968|St Gregory Palamas Orthodox Mission of Cornville|34.7546|-111.8972|orthodox|11440 E Willow Point Rd|Cornville|AZ|86325
+o188191137922686|Beaver Creek Baptist Church|34.6453|-111.7837|baptist|3705 E Beaver Creek Rd|Rimrock|AZ|86335|(928) 567-4557|http://www.beavercreekbaptistchurch.org/
+o190599303924573|The Church of the Red Rocks|34.8499|-111.7669||54 Bowstring Dr|Sedona|AZ|86336|(928) 282-7963|http://www.churchoftheredrocks.com/
+o192537309293790|Church of Christ|34.8621|-111.8083|churchofchrist|2757 W State Route 89A|Sedona|AZ|86336|(928) 282-7707|http://www.churchofchristsedona.com/
+o206978557997327|East Verde Baptist Church|34.3780|-111.2844|baptist|East Verde Baptist Church|Payson|AZ|85541|(928) 474-9385|https://evbcatwp.org/
+o212699366310411|Spoken Word Tabernacle|34.5809|-111.8607||856 N Garner Ln|Camp Verde|AZ|86322|(928) 567-3789|http://www.tosw.org
+o213088715230958|Calvary Chapel|34.2547|-111.3213|nondenom|1103 N Beeline Hwy|Payson|AZ|85541|(928) 468-0801|http://calvarypayson.com/
+o216464431892599|Gateway House of Prayer & Worship|34.7031|-111.9905||2080 AZ-260|Cottonwood|AZ|86326|(928) 961-2437
+o223499358972718|Sedona United Methodist Church|34.8262|-111.7778|methodist|110 Indian Cliffs Rd|Sedona|AZ|86336|(928) 282-1780|https://www.sedonaumc.org/
+o224349229111163|Our Shepherd Lutheran Church|34.7195|-111.9041|lutheran|1090 S Page Springs Rd|Cornville|AZ|86325|(928) 634-0065|http://www.verdevalleychurch.com/
+o226153389189932|Middle Verde Rock Church|34.6192|-111.8909||2221 Reservation Loop Rd|Camp Verde|AZ|86322|(928) 554-0232|http://mvrockchurch.org/
+o228745572928118|Church of the Golden Age|34.8366|-111.7793||45 Castle Rock Trl|Sedona|AZ|86336|(928) 203-0564
+o230348373763540|New Beginnings Church of the Nazarene|34.5600|-111.8614|nazarene|644 S 7th St|Camp Verde|AZ|86322|(928) 567-6336|http://newbeginningsnaz.com/
+o233260875907615|Cathedral Rock Catholic Church.|34.8452|-111.7765|catholic||Sedona|AZ
+o233501954656988|Cathedral Rock Catholic Church.|34.8715|-111.7591|catholic||Sedona|AZ
+o233842728198122|The Word Church|34.2327|-111.3259||200 W Frontier St|Payson|AZ|85541|(928) 474-8606|http://thewordchurchaz.com/
+o23807676524849|Tao Fellowship|34.8855|-111.9852||3500 E Bill Gray Rd|Sedona|AZ|86336|(928) 204-3382|http://www.sedonamagoretreat.org
+o238760309407880|Payson First Church of the Nazarene|34.2677|-111.3208|nazarene|200 E Tyler Pkwy|Payson|AZ|85541|(928) 474-5890|http://www.paysonnazarenechurch.org/
+o247552510959184|CCV Payson|34.2306|-111.3282||201 W Main St|Payson|AZ|85541|(928) 951-5890|http://ccvpayson.church/
+o249608791473281|Ponderosa Bible Church|34.2637|-111.3231|nondenom|1800 N Beeline Hwy|Payson|AZ|85541|(928) 474-9279|http://pbcpayson.org
+o254554725763106|First Southern Baptist Church|34.7186|-111.8996|baptist|11340 Circle Dr|Cornville|AZ|86325|(928) 634-4750|https://www.sbc.net/
+o254930308657206|Parkside Church|34.5847|-111.8613||401 Camp Lincoln Rd|Camp Verde|AZ|86322|(928) 567-3577|http://www.parksidecampverde.com
+o256849976840824|Community Presbyterian Church|34.2316|-111.3409|presbyterian|800 W Main St|Payson|AZ|85541|(928) 474-2059|http://www.youtube.com/
+o258783967053558|Payson Family Church|34.2599|-111.3160||501 E Rancho Rd|Payson|AZ|85541|(928) 474-3138|http://paysonfamilychurch.org/
+o261348802735338|Mt Cross Lutheran Church|34.2408|-111.3141|lutheran|601 AZ-260|Payson|AZ|85541|(928) 474-2552|http://www.mountcross.org/
+o26154245350867|St. Andrews Episcopal Church|34.8596|-111.8145|episcopal|100 Arroyo Pinon Dr|Sedona|AZ|86336|(928) 282-4457|https://www.youtube.com/@St.AndrewsEpiscopalChurchSedon
+o263450667288099|Strawberry Chapel In the Pines|34.4068|-111.5043||8579 W Fossil Creek Rd|Pine|AZ|85544|(928) 476-3893|http://www.strawberrychapel.com/
+o269292492683682|St Luke's Anglican Church|34.8306|-111.7782|episcopal|2700 AZ-179|Sedona|AZ|86336|(928) 282-7366|http://www.episcopalnet.org/DBS/Sedona/SedonaAZ.html
+o281186214715532|Christopher Creek Community Bible Fellowship|34.3166|-111.0181|nondenom|1036 E Christopher Creek Loop|Payson|AZ|85541|(928) 478-4857|https://www.christophercreekcommunitybiblefellowship.org/
+o281455056330995|Body of Christ Church|34.5287|-111.8291||2763 S Verde Park Dr|Camp Verde|AZ|86322|(928) 399-4730|https://www.bodyofchristlord.org/
+o29233638375848|Faith Baptist Church|34.6909|-111.9842|baptist|2650 S Union Dr|Cottonwood|AZ|86326|(928) 649-1252|https://podcasters.spotify.com/pod/show/faithbaptist
+o2968635696719|Grace Community Lutheran Church|34.6435|-111.7949|lutheran|5100 Stevenson Dr|Rimrock|AZ|86335|(928) 567-4608
+o33634829435385|Canyon Trails Cowboy Church|34.8632|-111.8159||3132 White Bear Rd|Sedona|AZ|86336|(928) 282-7463|http://www.canyontrailscowboychurch.com/
+o57383654414188|St Paul's Episcopal Church|34.2657|-111.3168|episcopal|401 E Tyler Pkwy|Payson|AZ|85541|(928) 474-3834|http://www.stpaulspayson.org
+o62396546704633|Chapel of the holy cross, Sedona, Arizona|34.8637|-111.7818|catholic||Sedona|AZ
+o62891444834887|Iglesia Evangélica Libre Poder En Cristo|34.2411|-111.3141||601 AZ-260|Payson|AZ|85541|(928) 517-0085||||es
+o65704141198812|Holy Nativity Catholic Church|34.2611|-111.3121|catholic|1414 N Easy St|Payson|AZ|85541|(512) 815-4760|http://www.holynativitypayson.org/
+o68376368111632|Called Along Side|34.2805|-111.2970||7325 N Caballero Rd|Payson|AZ|85541|(928) 478-4041|https://infaith.org/ministries/bobby-lois-jones
+o72363860898360|Tonto Village Chapel|34.3167|-111.1327||711 W Haught Ave|Tonto Village|AZ|85541|(928) 478-5076|http://www.tontovillagechapel.com
+o75080609344529|Mountain Bible Church|34.2585|-111.3192|nondenom|302 E Rancho Rd|Payson|AZ|85541|(928) 472-7800|http://mountainbible.org/
+o77313316226573|Faith Baptist Church Rimrock|34.6316|-111.7770|baptist|4250 Zuni Way|Rimrock|AZ|86335|(704) 466-5594
+o81141774811237|VOC Community Church of the Nazarene|34.7690|-111.7667|nazarene|55 Rojo Dr|Sedona|AZ|86351|(928) 284-0015|http://www.vocnaz.org/
+o83141603327484|Verde Valley Church of the Nazarene|34.7085|-111.9955|nazarene|1710 AZ-260|Cottonwood|AZ|86326|(928) 646-6024|http://www.verdevalleynazarene.org/
+o85623326232029|Aletheia Church|34.8638|-111.7797|nondenom|1090 W State Rte 89A #1|Sedona|AZ|86336|(928) 282-7405|http://www.aletheiasedona.com/
+o88433515422867|Rock of Ages Lutheran Church|34.2572|-111.3259|lutheran|204 W Airport Rd|Payson|AZ|85541|(928) 474-2098|http://www.rockofages-payson.com/
 r5243135|Unity Church of Sedona|34.8609|-111.8117||65 Deer Trail Drive|Sedona|AZ|86336|(928) 282-7181
-w1147394723|First Baptist Church of Pine|34.3899|-111.4544|baptist|4027 North Az Highway 87|Pine|AZ|85544
-w1209260725|St Frances Cabrini Catholic Church|34.5581|-111.8636|catholic||Camp Verde|AZ
+w1147394723|First Baptist Church of Pine|34.3899|-111.4544|baptist|4027 North Az Highway 87|Pine|AZ|85544|(928) 476-3552|http://www.fbcpine.com
+w1209260725|St Frances Cabrini Catholic Church|34.5581|-111.8636|catholic|781 Cliffs Pkwy|Camp Verde|AZ|86322|(928) 567-3543|https://dphx.org/parish/st-frances-cabrini-parish-camp-verde
 w1266262935|Chapel of the Holy Cross|34.8320|-111.7668|catholic|780 Chapel Road|Sedona|AZ|86336|(928) 282-4069|https://chapeloftheholycross.com/
-w1462583784|Payson Church of God|34.2380|-111.3348|pentecostal|208 South Mclane Road|Payson|AZ|85541
-w167478773|Tlaquepaque Chapel|34.8620|-111.7632|||Sedona|AZ|||||w
+w1462583784|Payson Church of God|34.2380|-111.3348|pentecostal|208 South Mclane Road|Payson|AZ|85541|(573) 315-5882|https://paysonazcog.churchtrac.com/
+w167478773|Tlaquepaque Chapel|34.8620|-111.7632|||Sedona|AZ|||http://www.tlaq.com/weddings||w
 w352001892|Wayside Bible Chapel|34.8723|-111.7591||401 North State Route 89A|Sedona|AZ|86336|(928) 282-4262|https://www.waysidechapelsedona.com/
-w443079606|Immaculate Conception Catholic Church|34.7445|-111.9699|catholic|700 North Bill Grey Road|Cottonwood|AZ|86326||https://www.ic-cc.org/
+w443079606|Immaculate Conception Catholic Church|34.7445|-111.9699|catholic|700 North Bill Grey Road|Cottonwood|AZ|86326|(928) 634-2933|https://www.ic-cc.org/
 w580323451|Village Park Baptist Church|34.7832|-111.7626|baptist|55 Canyon Diablo Road|Sedona|AZ|86336|(928) 284-3000|http://villageparkbaptistchurch.org
-w782874879|The Master's Bible Church|34.8620|-111.7940|baptist|175 Kallof Place|Sedona|AZ|86336||https://www.mastersbible.org/
+w782874879|The Master's Bible Church|34.8620|-111.7940|baptist|175 Kallof Place|Sedona|AZ|86336|(928) 282-2155|https://www.mastersbible.org/
 w782876427|St John Vianney Catholic Church|34.8650|-111.7810|catholic|180 Saint John Vianney Lane|Sedona|AZ|86336|(928) 282-7545|https://www.sjvsedona.org/
-w902859488|Munds Park Community Church|34.9417|-111.6558|nondenom|17670 S Munds Ranch Rd|Munds Park|AZ|86017
+w902859488|Munds Park Community Church|34.9417|-111.6558|nondenom|17670 S Munds Ranch Rd|Munds Park|AZ|86017|(928) 286-2022|http://mundsparkcc.org

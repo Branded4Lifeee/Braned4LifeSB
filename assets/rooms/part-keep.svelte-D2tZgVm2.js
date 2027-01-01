@@ -1,0 +1,2 @@
+b4lGive("part-keep.svelte-D2tZgVm2.js",function(require,module,exports){const e=require("./part-host-BM0S4IxO.js");function t(t,n){let r=e.d(t,{}),i=e.Dt({...n,...r}),a=e.vt(()=>JSON.stringify(i));return e.xt(()=>{let n=JSON.stringify(i);n!==a&&(a=n,e.u(t,JSON.parse(n)))}),i}Object.defineProperty(exports,"t",{enumerable:!0,get:function(){return t}});
+});

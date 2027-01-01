@@ -1,21 +1,21 @@
-n1033656077|Salem United Methodist Church|36.3000|-98.0331|methodist||Drummond|OK
-n1033659395|Drummond United Church of Christ|36.2992|-98.0339|ucc||Drummond|OK
+n1033656077|Salem United Methodist Church|36.3000|-98.0331|methodist|402 Kansas Ave|Drummond|OK|73735|(580) 493-2292
+n1033659395|Drummond United Church of Christ|36.2992|-98.0339|ucc|419 Missouri Ave|Drummond|OK|73735|(405) 788-1944|https://www.chamberofcommerce.com/drummond-ok/religious-organizations
 n10795503392|Saint Cornelius Catholic Church|36.7545|-98.3531|catholic|404 South Massachusetts Avenue|Cherokee|OK|73728|(580) 327-0339
 n12426113341|Vining Community Church|36.7676|-98.1649|nondenom||Jet|OK
-n12426993574|First Baptist Church|36.7519|-98.3569|baptist||Cherokee|OK
+n12426993574|First Baptist Church|36.7519|-98.3569|baptist|614 Sourh Grand|Cherokee|OK|73728|(580) 596-3475|http://garbc.org
 n357385393|Antioch Church|36.2320|-98.1670|||Ames|OK
 n357385424|Apostolic Church|36.8950|-98.4142|pentecostal||Burlington|OK
 n357385542|Assembly of God Church|36.0581|-98.5162|pentecostal||Canton|OK
-n357388404|Cedar Grove Church|36.9428|-98.8329|||Alva|OK
+n357388404|Cedar Grove Church|36.9428|-98.8329|methodist|35021 Major Rd|Alva|OK|73717|(918) 720-9829
 n357388827|Cheyenne Valley Church|36.3464|-98.6404|||Fairview|OK
 n357391018|Eagle Grove Church|36.7245|-98.0548|||Nash|OK
 n357391260|Eden Church|36.1589|-98.0859|||Hennessey|OK
 n357391268|Eden Church|36.1878|-98.0965|||Ames|OK
 n357391644|Elm Flat Church|36.4481|-98.5156|||Cleo Springs|OK
-n357391684|Elm Grove Church|36.2385|-98.9734|||Seiling|OK
+n357391684|Elm Grove Church|36.2385|-98.9734|nondenom|53502 S County Road 226|Seiling|OK|73838|(580) 764-3514|http://www.elmgrovecc.org/
 n357392330|Fairview Church|36.8547|-98.0212|||Wakita|OK
 n357393676|Green Valley Church|36.5786|-98.6226|||Dacoma|OK
-n357395213|Immanuel Church|36.0000|-98.1920|||Okeene|OK
+n357395213|Immanuel Church|36.0000|-98.1920|baptist|12000 N 2700 Rd|Okeene|OK|73756||http://www.ibcloyal.org
 n357398322|Mennonite Church|36.2459|-98.4242|mennonite||Fairview|OK
 n357398467|Midway Church|36.2170|-98.6895|||Fairview|OK
 n357398617|Missionary Church|36.4050|-98.3376|||Ringwood|OK
@@ -26,9 +26,9 @@ n357399955|Oak Glade Church|36.1731|-98.1576|||Ames|OK
 n357400143|Oakdale Church|36.4636|-98.5687|||Aline|OK
 n357400830|Parker Church|36.2753|-98.2387|||Ames|OK
 n357402274|Pleasant View Church|36.6381|-98.6301|||Dacoma|OK
-n357402593|Prairie Valley Church|36.6234|-98.3609|||Lambert|OK
-n357403614|Rosedale Church|36.9852|-98.1297|||Manchester|OK
-n357404326|Saron Church|36.3481|-98.4804|||Fairview|OK
+n357402593|Prairie Valley Church|36.6234|-98.3609||E 270 Rd and N 2610 rd|Lambert|OK
+n357403614|Rosedale Church|36.9852|-98.1297||39963 County Road 740|Manchester|OK|73758
+n357404326|Saron Church|36.3481|-98.4804||45945 S County Road 254|Fairview|OK|73737
 n357406531|Timber Lake Church|36.6075|-98.2167|||Jet|OK
 n357406687|Trinity Church|36.4196|-98.0332|||Enid|OK
 n357407074|Union Valley Church|36.8400|-98.2006|||Manchester|OK
@@ -37,46 +37,105 @@ n357408525|Wildwood Church|36.4603|-98.3198|||Helena|OK
 n357408739|Willow Glen Church|36.8992|-98.1631|||Manchester|OK
 n357413263|Staint James Church|36.1306|-98.0373|||Hennessey|OK
 n357460545|Christian Church|36.0580|-98.5898|||Canton|OK
-n357463472|Baptist Church|36.5828|-98.8798|baptist||Waynoka|OK
+n357463472|Baptist Church|36.5828|-98.8798|baptist|1769 E Elm St|Waynoka|OK|73860|(580) 824-3521|http://www.fbcwaynoka.org/
 n357463477|Christian Church|36.5839|-98.8768|||Waynoka|OK
-n357463480|Church of Christ|36.5823|-98.8776|churchofchrist||Waynoka|OK
-n357463485|United Methodist Church|36.5673|-98.8798|methodist||Waynoka|OK
+n357463480|Church of Christ|36.5823|-98.8776|churchofchrist|1288 Murrow St|Waynoka|OK|73860|(580) 824-7901|http://churchofchristwaynoka.com/
+n357463485|United Methodist Church|36.5673|-98.8798|methodist||Waynoka|OK||(580) 824-5211|http://www.umc.org
 n357463490|Church of God|36.5795|-98.8731|pentecostal||Waynoka|OK
 n357464955|Church of Christ|36.2736|-98.4776|churchofchrist||Fairview|OK
-n357464958|Central Christian Church|36.2695|-98.4787|||Fairview|OK
-n357467047|Church of Christ|36.1211|-98.3141|churchofchrist||Okeene|OK
-n357467051|First Baptist Church|36.1206|-98.3180|baptist||Okeene|OK
+n357464958|Central Christian Church|36.2695|-98.4787||223 E Broadway St|Fairview|OK|73737|(580) 227-4595|http://www.fairviewccc.com/
+n357467047|Church of Christ|36.1211|-98.3141|churchofchrist|515 N 6th St|Okeene|OK|73763|(580) 822-3201|http://www.church-of-christ.org
+n357467051|First Baptist Church|36.1206|-98.3180|baptist|502 N 3rd St|Okeene|OK|73763|(580) 822-3129
 n357467056|First Christian Church|36.1134|-98.3162|disciples||Okeene|OK
-n357467058|First United Methodist Church|36.1131|-98.3162|methodist||Okeene|OK
+n357467058|First United Methodist Church|36.1131|-98.3162|methodist|302 S 5th St|Okeene|OK|73763|(580) 822-3404|https://globalmethodist.org/
 n357467060|Okeene Assembly of God Church|36.1204|-98.3187|pentecostal||Okeene|OK
-n357467062|Seventh Day Adventist Church|36.1189|-98.3290|adventist||Okeene|OK
-n357467064|Saint Anthonys Catholic Church|36.1139|-98.3159|catholic||Okeene|OK
-n357467066|Saint John United Church|36.1195|-98.3166|||Okeene|OK
-n357471174|First Christian Church|36.1459|-98.9234|disciples||Seiling|OK
+n357467062|Seventh Day Adventist Church|36.1189|-98.3290|adventist|104 Hickory St|Okeene|OK|73763|(580) 822-3185|http://okeeneok.adventistchurch.org/
+n357467064|Saint Anthonys Catholic Church|36.1139|-98.3159|catholic|211 S 5th St|Okeene|OK|73763|(580) 822-3523|http://archokc.org/
+n357467066|Saint John United Church|36.1195|-98.3166||506 N Main St|Okeene|OK|73763
+n357471174|First Christian Church|36.1459|-98.9234|disciples|111 N Walnut St|Seiling|OK|73663|(405) 422-0010|http://www.seilingfcc.com/
 n357471180|Mennonite Indian Church|36.1420|-98.9243|mennonite||Seiling|OK
 n4794125833|Church of Christ|36.0539|-98.5940|presbyterian||Canton|OK|73724
-w1056535459|Fairview Church of the Nazarene|36.2684|-98.4845|nazarene|400 West Central Street|Fairview|OK|73737
+o101785941655026|132 Bible Church Hennessey, OK|36.1307|-98.0323|nondenom|10014 E 610 Rd|Hennessey|OK|73742|(405) 853-5378
+o102121545778833|New Covenant Fellowship|36.5325|-98.1525||112 E Main|Goltry|OK|73739|(580) 496-2462
+o108589523934629|New Beginnings Wesleyan Fellowship|36.3803|-98.2482|methodist|615 Main St|Ringwood|OK|73768|(580) 883-4423|http://ringwoodwesleyan.worthyofpraise.org
+o112053420672348|Community Bible Church|36.3657|-98.0873|nondenom|2818 S Stabe Rd|Lahoma|OK|73754|(580) 796-2223|http://www.communitybible.com
+o120242101596924|Canton Church of Christ|36.0539|-98.5943|churchofchrist|102 N Armour St|Canton|OK|73724|(580) 886-3406|http://church-of-christ.org
+o128109424560327|One Life Church 306 N Walnut St Seiling Ok|36.1489|-98.9230||306 N Walnut St|Seiling|OK|73663||http://www.1lifechurch.tv/
+o129432732441759|Elevate Youth Church|36.3925|-98.1759||201 S Meno Ave|Meno|OK|73760|(580) 776-2200|http://faithcenterpeople.com/
+o14049629124614|St. Ann's Catholic Church|36.2650|-98.4784|catholic|417 S 6th Ave|Fairview|OK|73737|(580) 227-2270
+o141996176068229|Orion Baptist Church|36.2169|-98.7701|baptist|9426 Highway 60|Fairview|OK|73737|(580) 764-3691
+o148465252871734|Cleo Springs Baptist Church|36.4080|-98.4424|baptist|115 Town Square St|Cleo Springs|OK|73729|(580) 438-2641
+o158641993525720|Cedar Springs Church of the Nazarene|36.2159|-98.5836|nazarene|19843 US-60|Fairview|OK|73737|(580) 227-3155|http://www.nazarene.org/
+o163167116701407|Christian Church|36.5808|-98.4576||221 N 3rd St|Carmen|OK|73726|(580) 884-0132
+o176696122534726|Alva Wesleyan Church|36.8015|-98.6623|methodist|302 Church St|Alva|OK|73717|(580) 327-2636|http://www.alvawesleyan.org/
+o17876289549547|Assembly of God Church Parsonage|36.2560|-98.9025|pentecostal|72 RR 1|Chester|OK|73838
+o184361864414232|FBC Okeene|36.1193|-98.3170||401 N Main St|Okeene|OK|73763|(580) 822-3129|http://www.fbcokeene.com/
+o184810684916237|Assembly of God Church|36.0407|-98.9611|pentecostal|108 Hickok St|Taloga|OK|73667|(580) 328-5538|https://www.ag.org/
+o18741649596749|Iglesia Maranatha|36.3898|-98.2572||42715 Highway 412|Ringwood|OK|73768|||||es
+o189935951636544|Canton Christian Church|36.0581|-98.5898||503 N Washington St|Canton|OK|73724|(580) 886-2497|http://Cantoncc.com/
+o205126520965526|L & F Ministries & Bethel Baptist|36.7403|-98.3596|baptist||Cherokee|OK||(580) 596-6669
+o205285593980491|First Baptist Church|36.6706|-98.0519|baptist|104 Hazel St|Nash|OK|73761|(580) 839-2325|http://www.firstb.org
+o209993613535614|Capron Church|36.8964|-98.5780||1217 1st Ave|Capron|OK|73717
+o214249784392209|Cherokee Methodist Church|36.7543|-98.3567|methodist|400 S Grand Ave|Cherokee|OK|73728|(580) 596-2400|https://cherokeemethodistchurch.carrd.co/
+o21493751559043|Hopeton Wesleyan Church|36.6868|-98.6661|methodist|19390 County Road 440|Hopeton|OK|73746|(580) 435-2400|http://www.hopetonchurch.com/
+o21820982704726|Helena First Christian Church|36.5462|-98.2686||201 3rd St|Helena|OK|73741|(580) 852-3850
+o218975548336599|Faith Center Fellowship|36.7581|-98.3562||148 E Main St|Cherokee|OK|73728|(580) 596-3592|http://www.faithcenterpeople.com/cherokee
+o222152495713236|Fairview Mennonite Brethren Church|36.2746|-98.4613|mennonite|1600 E State Rd|Fairview|OK|73737|(580) 227-4730|http://www.fairviewmb.com
+o232015337534528|Washington Chapel CME Church Parkville Missouri|36.2581|-98.2990||1137 West St|Medford|OK|73759
+o237963310680913|Cheyenne Valley Methodist Church|36.3695|-98.6584|methodist|44477 S County Rd 244|Fairview|OK|73737
+o241316443705504|First Baptist Church of Longdale|36.1374|-98.5460|baptist|250091 E 605 Rd|Longdale|OK|73755|(580) 274-3469|https://tithely.app.link/longdale-first-baptist-church
+o249983884605438|Crossroads Community Church|36.1480|-98.9298|nondenom|209 N Cedar St|Seiling|OK|73663|(580) 922-4950
+o250530614191176|Church of God|36.1126|-98.3168|pentecostal|403 S Main St|Okeene|OK|73763|(580) 822-3547|http://www.thechurchofgod.cc
+o259234647157133|First Christian Church|36.7566|-98.3555|disciples|202 S Kansas Ave|Cherokee|OK|73728|(580) 596-2208|http://fcccherokee.carrd.co/
+o259568026038630|Extreme|36.8039|-98.6669||425 College Ave|Alva|OK|73717|(580) 327-5433|http://www.hopetonchurch.com/
+o262495313132012|Aline United Methodist Church|36.5104|-98.4496|methodist|414 5th St|Aline|OK|73716|(580) 463-2515
+o266023786975|First Baptist Church|36.0599|-98.5906|baptist|301 W Poplar|Canton|OK|73724|(580) 886-2967|http://www.firstb.org
+o270892452181966|Homestead Bible Church|36.1501|-98.3891|nondenom|258968 East|Okeene|OK|73763|(580) 822-3284
+o271747663436252|St. Michael's Catholic Church|36.5325|-98.1517|catholic|100 E Main|Goltry|OK|73739
+o274788317256592|First Baptist Church|36.3907|-98.0884|baptist|111 Lahoma Rd|Lahoma|OK|73754|(580) 796-2272|http://www.abc-usa.org
+o279767523323130|Seiling Church of Christ|36.1443|-98.9276|churchofchrist|303 Shepherd St|Seiling|OK|73663|(580) 922-3671|http://www.church-of-christ.org
+o281052676001651|Family Worship Center|36.0606|-98.5890||604 N Broadway|Canton|OK|73724
+o30535753496329|Richmond Church|36.1487|-98.9244||26771 S. County Rd. 2225|Seiling|OK|73853|(580) 273-5595
+o32700890719689|First Baptist Church|36.5471|-98.2669|baptist|4th St & Bond St|Helena|OK|73741|(580) 852-3800|https://www.fbcmontana.com/contact-us
+o34612941393775|United Methodist Church|36.5789|-98.4623|methodist|404 N Grand Ave|Carmen|OK|73726|(580) 987-2218|http://www.umc.org
+o38975983699227|United Methodist Church First|36.7456|-98.3542|methodist|1208 S Pennsylvania Ave|Cherokee|OK|73728|(580) 596-2528|http://umc.org/
+o4223984763806|Chisholm Trail Cowboy Church|36.3911|-98.0312||11802 W Owen K Garriott Rd|Enid|OK|73703|(580) 541-7815
+o48123878744100|New-Song Church|36.5836|-98.8769||1971 Waynoka St|Waynoka|OK|73860|(918) 766-1701|http://www.new-song.church/
+o53699873634998|Speak Life Fellowship|36.7985|-98.6651||904 5th St|Alva|OK|73717|(580) 980-0659|http://Speakliferadio.org/
+o61524801314480|Methodist Church|36.2723|-98.4698|methodist|811 E Elm St|Fairview|OK|73737|(580) 227-4769|https://giving.servantkeeper.com/fairviewfumc
+o71482656014147|Driftwood Christian Church|36.8776|-98.3595||32516 State Highway 8|Cherokee|OK|73728|(580) 431-2395|http://www.driftwoodchristianchurch.com/
+o76885680401232|Ringwood First Baptist Church|36.3818|-98.2451|baptist|501 N Main St|Ringwood|OK|73768|(580) 403-5535|http://www.ringwoodfbc.com/
+o78612140881296|Mennonite Brethren Church of Okeene|36.1189|-98.3214|mennonite|320 1st St|Okeene|OK|73763|(580) 822-5811
+o80554671464917|United Church of Lahoma|36.3860|-98.0892||213 Main St|Lahoma|OK|73754|(580) 796-2696
+o80993025898158|Ames Baptist Church|36.2471|-98.1872|baptist|101 E Cleo|Ames|OK|73718|(580) 753-4254|https://www.amesbaptistchurch.org/
+o84555533778216|Jet United Methodist Church|36.6685|-98.1796|methodist|301 3rd St|Jet|OK|73749|(580) 626-4502|http://www.umc.org/
+o90226288923564|New Hopedale Mennonite Church|36.3924|-98.1757|mennonite|213 N Meno Ave|Meno|OK|73760|(580) 776-2256|https://usmb.org/church/new-hopedale-mennonite-church/
+o93087651803650|Christian Church|36.0390|-98.9605||307 Ruble Ave|Taloga|OK|73667|(580) 328-5420|http://www.talogachristianchurch.weebly.com/
+o94674911267322|Elm Flat Christian Church|36.4048|-98.4430||225 N 1st St|Cleo Springs|OK|73729|(580) 438-2266
+o97748603273064|Dacoma Church of God|36.6596|-98.5670|pentecostal|1225 Broadway St|Dacoma|OK|73731|(580) 430-1593
+o98503752775527|Zion Lutheran Church|36.3887|-98.0923|lutheran|518 Oklahoma St|Lahoma|OK|73754|(580) 796-2243|http://www.zionlahoma.com/
+w1056535459|Fairview Church of the Nazarene|36.2684|-98.4845|nazarene|400 West Central Street|Fairview|OK|73737|(580) 227-4474|http://www.nazarene.org
 w1068063000|Indian Church|36.0286|-98.5825|||Canton|OK
-w1069808568|First Baptist Church|36.2695|-98.4754|baptist||Fairview|OK
+w1069808568|First Baptist Church|36.2695|-98.4754|baptist|405 E Broadway St|Fairview|OK|73737|(580) 227-4421|http://fairviewfbc.com/
 w1069808569|First United Methodist Church|36.2694|-98.4778|methodist||Fairview|OK
-w1069808638|First Assembly of God Church|36.2662|-98.4782|pentecostal||Fairview|OK
+w1069808638|First Assembly of God Church|36.2662|-98.4782|pentecostal|321 S 6th Ave|Fairview|OK|73737|(580) 744-2050|https://www.kindridgiving.com/app/giving/Fair9999370
 w1155675859|Saint Thomas Apostle Catholic Church|36.1451|-98.9258|catholic|105 West McAlester Street|Seiling|OK|73663|(580) 922-4376
 w1287201861|Baptist Church|36.1514|-98.9224|baptist||Seiling|OK
 w1287201868|First United Methodist Church|36.1469|-98.9235|methodist||Seiling|OK
 w1479482921|Assembly of God Church|36.1504|-98.9260|pentecostal||Seiling|OK
-w1590029876|Riverside Church of Christ|36.8998|-98.4247|churchofchrist|602 6th Avenue|Burlington|OK|73722
-w514852929|Bethel Hawley Baptist Church|36.7544|-98.0193|baptist||Nash|OK
-w925447011|Bible Baptist Church|36.8064|-98.6640|baptist||Alva|OK||(580) 327-1582|https://bbcalva.com/
-w925447013|Alva Church of God|36.8029|-98.6720|pentecostal||Alva|OK|||https://www.alvachurchofgod.org/
-w925447015|Sacred Heart Catholic Church|36.8026|-98.6774|catholic||Alva|OK||(580) 327-0339|https://www.sacredheartalva.org/
-w985363249|Alva Seventh-day Adventist Church|36.7994|-98.6584|adventist||Alva|OK|||https://alvaok.adventistchurch.org/
-w985363274|Zion Evangelical Lutheran Church of Alva|36.7989|-98.6615|lutheran||Alva|OK
-w985657913|First Assembly of God Church|36.7982|-98.6650|pentecostal||Alva|OK|||https://ag.org/es-ES/Church?g=983cb4e5-ea9a-4144-92cc-6f1668725e21&d=False
-w987827406|First United Methodist Church of Alva|36.8020|-98.6662|methodist||Alva|OK|||http://www.alvafumc.com/
-w987827408|Alva Friends Church|36.8022|-98.6666|other||Alva|OK|||https://fwccamericas.org/visitation/find-friends.aspx?n=Alva+Friends+Church
-w987827409|Nazarene Church of Alva|36.8003|-98.6660|nazarene||Alva|OK|||https://www.alvanaz.com/
-w987827410|First Baptist Church of Alva|36.8012|-98.6659|baptist||Alva|OK|||https://www.fbcalva.com/
-w987827411|First Christian Church|36.7989|-98.6662|disciples||Alva|OK|||http://www.fccalva.net/
-w987827420|First Presbyterian Church|36.8017|-98.6679|presbyterian||Alva|OK|||http://www.cimarronpresbytery.org/congregations.html
-w987827492|Town and Country Christian Church|36.8011|-98.6715||829 Church Street|Alva|OK|73717
-w992076166|College Hill Church of Christ in Alva|36.7958|-98.6657|churchofchrist||Alva|OK|||https://www.alvachurchofchrist.org/
+w1590029876|Riverside Church of Christ|36.8998|-98.4247|churchofchrist|602 6th Avenue|Burlington|OK|73722|(580) 431-2517|http://www.riversidefamily.net/
+w514852929|Bethel Hawley Baptist Church|36.7544|-98.0193|baptist|24078 County Rd 800|Nash|OK|73761|(580) 839-2480|http://www.bethelhawley.com
+w925447011|Bible Baptist Church|36.8064|-98.6640|baptist|402 Choctaw St|Alva|OK|73717|(580) 327-1582|https://bbcalva.com/
+w925447013|Alva Church of God|36.8029|-98.6720|pentecostal|517 9th St|Alva|OK|73717|(580) 327-2846|https://www.alvachurchofgod.org/
+w925447015|Sacred Heart Catholic Church|36.8026|-98.6774|catholic|627 12th St|Alva|OK|73717|(580) 327-0339|https://www.sacredheartalva.org/
+w985363249|Alva Seventh-day Adventist Church|36.7994|-98.6584|adventist|806 1st St|Alva|OK|73717|(707) 548-9956|https://alvaok.adventistchurch.org/
+w985363274|Zion Evangelical Lutheran Church of Alva|36.7989|-98.6615|lutheran|218 Maple St|Alva|OK|73717|(580) 327-0510|http://www.zionalva.org/
+w985657913|First Assembly of God Church|36.7982|-98.6650|pentecostal|904 5th St|Alva|OK|73717|(580) 327-0894|https://ag.org/es-ES/Church?g=983cb4e5-ea9a-4144-92cc-6f1668725e21&d=False
+w987827406|First United Methodist Church of Alva|36.8020|-98.6662|methodist|Church and College|Alva|OK|73717|(580) 327-2571|http://www.alvafumc.com/
+w987827408|Alva Friends Church|36.8022|-98.6666|other|525 Center St|Alva|OK|73717|(580) 327-2524|https://fwccamericas.org/visitation/find-friends.aspx?n=Alva+Friends+Church
+w987827409|Nazarene Church of Alva|36.8003|-98.6660|nazarene|728 College Ave|Alva|OK|73717|(580) 327-2566|https://www.alvanaz.com/
+w987827410|First Baptist Church of Alva|36.8012|-98.6659|baptist|714 College Ave|Alva|OK|73717|(580) 327-2623|https://www.fbcalva.com/
+w987827411|First Christian Church|36.7989|-98.6662|disciples|821 College Ave|Alva|OK|73717|(580) 327-0194|http://www.fccalva.net/
+w987827420|First Presbyterian Church|36.8017|-98.6679|presbyterian|628 Church St|Alva|OK|73717|(580) 327-3895|http://www.cimarronpresbytery.org/congregations.html
+w987827492|Town and Country Christian Church|36.8011|-98.6715||829 Church Street|Alva|OK|73717|(580) 327-0811
+w992076166|College Hill Church of Christ in Alva|36.7958|-98.6657|churchofchrist|1108 College Blvd|Alva|OK|73717|(580) 327-4511|https://www.alvachurchofchrist.org/

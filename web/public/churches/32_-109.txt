@@ -1,6 +1,6 @@
 n12920788163|The Hearth|32.7849|-108.2701|||Silver City|NM
 n357581580|Valley View Church|32.1521|-108.8795||Mc Cants Road|Cotton City|NM|88020
-n357589646|Gila Valley Baptist Church|32.9659|-108.5767|baptist||Silver City|NM
+n357589646|Gila Valley Baptist Church|32.9659|-108.5767|baptist|402 State Highway 211|Silver City|NM|88038|(575) 535-2977|https://www.youtube.com/@gilavalleybaptistchurchGilaNM
 n357589799|Valley View Community Church|32.0884|-108.8792|nondenom||Animas|NM
 n357590266|Apostolic Assembly of the Faith in Jesus Christ|32.7773|-108.2745|pentecostal||Silver City|NM
 n357590270|Apostolic Church|32.7796|-108.1503|pentecostal||Santa Clara|NM
@@ -11,36 +11,59 @@ n357606763|Gospel Line Church|32.8634|-108.2214|||Pinos Altos|NM
 n357607028|Church of Christ|32.8134|-108.0911|churchofchrist||Santa Clara|NM
 n357607030|Church of the Nazarene|32.7699|-108.2845|nazarene||Silver City|NM
 n357607032|Church of God|32.7701|-108.2845|pentecostal||Silver City|NM
-n357607035|Church of Christ|32.7858|-108.2788|churchofchrist|1920 Little Walnut Road|Silver City|NM|88061
+n357607035|Church of Christ|32.7858|-108.2788|churchofchrist|1920 Little Walnut Road|Silver City|NM|88061|(575) 342-1772|http://www.silvercitychurchofchrist.org
 n357607038|First Church of the Nazarene|32.7717|-108.2845|nazarene||Silver City|NM
 n357607042|Gospel Line Church|32.7796|-108.1503|||Santa Clara|NM
 n357607447|Santa Clara Parish|32.7796|-108.1503|||Santa Clara|NM
-n357607460|Messiah Lutheran Church|32.7711|-108.2845|lutheran||Silver City|NM
-n357608133|First Baptist Church|32.7882|-108.2694|baptist||Silver City|NM
+n357607460|Messiah Lutheran Church|32.7711|-108.2845|lutheran||Silver City|NM||(575) 538-9446|http://messiahlutheransc.com/
+n357608133|First Baptist Church|32.7882|-108.2694|baptist|2300 N Swan St|Silver City|NM|88061|(575) 388-1582|https://www.fbcsilvercity.org/
 n357608137|Baptist Student Center|32.7705|-108.2845|baptist||Silver City|NM
 n357608485|First Assembly of God Church|32.7714|-108.2845|pentecostal||Silver City|NM
 n357608492|The Bible Church|32.7796|-108.1503|nondenom||Santa Clara|NM
-n357608504|Calvary Baptist Church|32.7703|-108.2845|baptist||Silver City|NM
+n357608504|Calvary Baptist Church|32.7703|-108.2845|baptist||Silver City|NM||(575) 538-4378|http://WWW.cbcsilvercity.org/
 n357608507|Indian Hills Baptist Church|32.7708|-108.2845|baptist||Silver City|NM
 n357608509|Prima Iglesia Buatista|32.7706|-108.2845|||Silver City|NM||||||es
 n357613027|Gold Avenue Methodist Episcopal Church Historic Site|32.8634|-108.2214|methodist||Pinos Altos|NM
 n4937556095|Our Lady of Guadalupe Benedictine Monastery|32.8802|-108.2658|catholic|142 Joseph Blane Rd|Pinos Altos|NM||(575) 388-9279
 n7451301386|Saint Isidore Catholic Church|32.9659|-108.5781|catholic|Turkey Creek Road|Gila|NM|88038
-n7603493383|Harvest|32.7802|-108.2728|||Silver City|NM
-w1033105263|Our Lady of Fatima Catholic Church|32.7605|-108.1353|catholic|340 Mayo Street|Bayard|NM|88023|(575) 537-2421
-w1033107759|Infant Jesus Parish|32.6994|-108.1295|catholic|204 Cortez Avenue|Hurley|NM||(575) 537-3691
+n7603493383|Harvest|32.7802|-108.2728||1500 N Hudson St|Silver City|NM|88061|(575) 538-3619|http://www.harvestsc.com/
+o118016240604848|Rio Mimbres Baptist Church|32.3360|-108.7169|baptist|29 Cactus Drive|Lordsburg|NM|88049
+o134709288269876|Word of Truth Fellowship|32.7584|-108.1417||1203 Tom Foy Blvd|Bayard|NM|88023|(575) 912-3071|http://www.Wordoftruthfellowship.com/
+o143745036657826|Bayard church of Christ|32.7569|-108.1381|churchofchrist|804 Tom Foy Blvd|Bayard|NM|88023|(575) 537-5201
+o159820671931662|Victory Assembly Church|32.7814|-108.1529||413 Pinon St|Santa Clara|NM|88026|(575) 537-9085
+o180598343191686|Silver City Church Of God|32.7846|-108.2350|pentecostal|3804 hwy 180 E|Silver City|NM|88061|(928) 322-1348
+o182269012892579|Delta Landmark Missionary Baptist Church|32.4859|-108.2621|baptist||Delta|CO
+o196691056795581|The Oak Centre|32.7710|-108.2773||315 N Texas St|Silver City|NM|88061|(575) 224-2367|https://theoakcentre.org/
+o197328994598431|Cross Point Church Assembly of God|32.7844|-108.2305|pentecostal|11600 US-180|Silver City|NM|88061|(575) 388-1584|http://www.crosspointsilver.org/
+o208320505080257|New Church of the SW Desert|32.7737|-108.2758||714 N Bullard St|Silver City|NM|88061||http://www.swedenborg.com/
+o214494686755573|Bible Baptist Church|32.7951|-108.2572|baptist|1735 E 32nd St|Silver City|NM|88061|(575) 574-2509|http://bbcsilvercity.com/
+o229150157199895|Church of the Good Shepherd|32.7732|-108.2773||615 N Texas St|Silver City|NM|88061|(575) 538-2015|https://goodshepsilver.org/
+o234134332523328|The Door Church|32.7839|-108.2264||1910 Peterson Dr|Silver City|NM|88061|(575) 242-9942|https://www.silvercitydoor.church/
+o235743856567310|First Presbyterian Church|32.7848|-108.2700|presbyterian|1915 N Swan St|Silver City|NM|88061|(575) 538-3513|https://www.firstpresofsc.org
+o241755641839036|Bayard Baptist Church|32.7503|-108.1364|baptist|601 Dayhill St|Bayard|NM|88023|(575) 727-9383
+o247127039369939|Copper Ridge Fellowship at the Ranch|32.7794|-108.2034||20 Flury Ln|Silver City|NM|88061|(575) 574-2382
+o254931552718917|Silver City Seventh Day Church|32.7833|-108.2269||12 Peterson Dr|Silver City|NM|88061|(575) 538-3882|https://silvercitynm.adventistchurch.org/
+o263839473058035|Mountain View Church|32.7695|-108.2638||210 Mountain View Rd|Silver City|NM|88061|(575) 313-5748|http://www.nazarene.org
+o265112773187180|Indian Hills Baptist Church|32.7847|-108.2369|baptist|2 Arroyo Seco Rd|Silver City|NM|88061|(575) 538-3558|http://www.ihbcsilvercity.org
+o271345494001761|Assembly of God Church|32.3447|-108.7070|pentecostal|701 Animas St|Lordsburg|NM|88045|(575) 542-9829|http://ag.org
+o46323072158164|Arenas Valley Church Of Christ|32.7818|-108.2010|churchofchrist|5 Racetrack Rd|Silver City|NM|88022|(575) 538-2971|https://avchurchofchrist.org
+o54599302026284|Brewer Hill Missionary Baptist Church|32.7722|-108.2719|baptist|600 N Corbin St|Silver City|NM|88061|(575) 534-0048|http://bhchurchcatering.com/
+o55242037056731|Grace Bible Fellowship|32.7776|-108.2725|nondenom|1216 N Bennett St|Silver City|NM|88061|(575) 538-3475|http://www.gracebiblefellowship.org/
+o74875577093983|Calvary Chapel of Silver City|32.7433|-108.2944|nondenom|Hwy 90 South|Silver City|NM|88061|(575) 388-1031|http://www.calvarysilver.com/
+w1033105263|Our Lady of Fatima Catholic Church|32.7605|-108.1353|catholic|340 Mayo Street|Bayard|NM|88023|(575) 537-2421|http://www.fatimaincasper.org
+w1033107759|Infant Jesus Parish|32.6994|-108.1295|catholic|204 Cortez Avenue|Hurley|NM|88043|(575) 537-3691
 w1033108433|Saint Joseph Catholic Church|32.3482|-108.7048|catholic|416 East Second Street|Lordsburg|NM|88045|(575) 542-3268
-w1033108736|Santa Clara Catholic Church|32.7746|-108.1523|catholic|707 Bayard Street|Santa Clara|NM||(575) 537-3713
+w1033108736|Santa Clara Catholic Church|32.7746|-108.1523|catholic|707 Bayard Street|Santa Clara|NM|88026|(575) 537-3713
 w1033109554|Saint Francis Newman Center|32.7793|-108.2853|catholic|914 West 13th Street|Silver City|NM|88061|(575) 538-3662|https://stfrancisnewman.wixsite.com/saint-francis-newman
 w1033110167|Saint Vincent de Paul Catholic Church|32.7717|-108.2791|catholic|420 West Market Street|Silver City|NM|88061|(575) 538-9373|https://svdpsc.com/
 w1374441491|FBC|32.7883|-108.2690||North Swan Street|Silver City|NM
 w1459844802|Lordsburg Cavalry|32.3470|-108.7077||301 East 5th Street|Lordsburg|NM|88045|(575) 650-1006|https://www.lordsburgcalvary.org|Su 10:00
-w1526546986|Valley Community Church|32.7796|-108.2002|nondenom|19 Racetrack Road|Silver City|NM
+w1526546986|Valley Community Church|32.7796|-108.2002|nondenom|19 Racetrack Road|Silver City|NM|88061|(575) 388-1430|http://www.valleycommunitychurchnm.com/
 w186937510|Holy Cross|32.8666|-108.2175|catholic|4801 Church Street|Pinos Altos|NM|88053
 w186957117|First United Methodist Church|32.7751|-108.2792|methodist|300 West College Avenue|Silver City|NM|88061|(575) 538-2371|http://fumcsc.org/
 w321633001|First United Methodist Church of Lordsburg|32.3492|-108.7101|methodist||Lordsburg|NM|88045
 w361899775|Our Lady of Guadalupe|32.8806|-108.2660|catholic||Pinos Altos|NM
-w669863449|Community Christian Fellowship|32.9618|-108.6117|||Silver City|NM
+w669863449|Community Christian Fellowship|32.9618|-108.6117||8413 US-180|Silver City|NM|88038|(575) 535-2547
 w669863450|Trinity Presbyterian|32.9599|-108.6129|presbyterian||Silver City|NM
-w852283076|First Baptist Church|32.3477|-108.7061|baptist||Lordsburg|NM||(575) 542-3783|https://fbclordsburg.org/
+w852283076|First Baptist Church|32.3477|-108.7061|baptist|332 E 3rd St|Lordsburg|NM|88045|(575) 542-3783|https://fbclordsburg.org/
 w852284119|Lordsburg Apostolic Church|32.3529|-108.7054|pentecostal|401 North Street|Lordsburg|NM|88045

@@ -3,71 +3,100 @@ n358211723|Berean Church|43.9848|-69.6814|||Wiscasset|ME
 n358219642|First Church|43.8845|-69.9159|||Brunswick|ME
 n358223265|Queen of the Mission Chapel|43.8540|-69.8892|||Bath|ME
 n358223417|Ridge Church|43.9462|-69.2445|||Port Clyde|ME
-n358224167|Small Point Church|43.7631|-69.8381|||Sebasco|ME
+n358224167|Small Point Church|43.7631|-69.8381|baptist|1754 Main Rd|Sebasco|ME|04562|(207) 389-2129|http://www.smallpointbaptistchurch.com/
 n358225334|Union Church|43.7687|-69.9710|||Orrs Island|ME
-n358225344|United Church|43.9140|-69.8325|||Bath|ME
+n358225344|United Church|43.9140|-69.8325|ucc|150 Congress Ave|Bath|ME|04530|(207) 443-2187|http://faithinbath.org
 n358225557|West Bath Church|43.8623|-69.8453|||Bath|ME
 n358225594|West Point Church|43.7512|-69.8575|||Sebasco|ME
-n358225626|Westport Church|43.9598|-69.6792|||Wiscasset|ME
+n358225626|Westport Church|43.9598|-69.6792|baptist|Main Rd|Wiscasset|ME|04578|(207) 882-5078
 n358228954|Bath Foursquare Church|43.9126|-69.7631|pentecostal||Bath|ME
 n358229021|First Church of Christ Scientist|43.9190|-69.8156|||Bath|ME
 n358229072|United Methodist Church|43.9259|-69.8142|methodist||Bath|ME
 n358230401|The White Church|43.9467|-69.4623|||Round Pond|ME
-n4569106003|Kellogg Church|43.7998|-69.9863|ucc||Harpswell|ME
+n4569106003|Kellogg Church|43.7998|-69.9863|ucc|917 Harpswell Neck Rd|Harpswell|ME|04079|(207) 833-6026|http://www.elijahkelloggchurch.org
 n6804164035|Pentocostals of Brunswick|43.9069|-69.9317|||Brunswick|ME
-n7270629624|Topsham Baptist Church|43.9230|-69.9323|baptist|52 Roman Road|Topsham|ME|04086
-n7270630491|TnT Bible Church|43.9209|-69.9317|nondenom|213 Foreside Road|Topsham|ME|04086
-w1061580032|Port Clyde Christian Church|43.9275|-69.2580||861 Port Clyde Road|Saint George|ME|04860
-w1061582661|Port Clyde Baptist Chruch|43.9284|-69.2566|baptist|843 Port Clyde Road|Saint George|ME|04860
-w1073445430|Five Island Second Baptist Church|43.8224|-69.7175|baptist|6 Old Schoolhouse Road|Georgetown|ME|04548
+n7270629624|Topsham Baptist Church|43.9230|-69.9323|baptist|52 Roman Road|Topsham|ME|04086|(207) 504-3711|http://www.topshambaptist.com/
+n7270630491|TnT Bible Church|43.9209|-69.9317|nondenom|213 Foreside Road|Topsham|ME|04086|(207) 725-0213|http://tntbible.org/
+o133867976842840|Phippsburg Congregational Church|43.8194|-69.8098|ucc|10 Church Ln|Phippsburg|ME|04562|(207) 389-1767|http://www.phippsburgucc.org/
+o145549440906557|Open Bible Baptist Church|43.9292|-69.8555|baptist|12 Lenfest Ln|Bath|ME|04530|(207) 443-9766|http://www.obbcbath.org/
+o146439500881601|Church of the Midcoast|43.9111|-69.8273||45 Floral St|Bath|ME|04530|(207) 656-1213|https://www.churchofthemidcoast.com/
+o147337750276817|The Anchor Church|43.8629|-69.6246||66 Montgomery Rd|Boothbay Harbor|ME|04538|(517) 719-5626|http://www.anchorboothbay.com/
+o150466080663661|Great Island Church of the Nazarene|43.8064|-69.9320|nazarene|806 Harpswell Islands Rd|Harpswell|ME|04079|(207) 833-5175|http://nazarene.org
+o153822786197743|Church of the Good Samaritan|43.9124|-69.9763||4 Stanwood St|Brunswick|ME|04011|(207) 751-5690|http://Churchofthegoodsamaritan.org/
+o160767117103550|North Harbor Community Church|43.9312|-69.8889|nondenom|381 Old Bath Rd|Brunswick|ME|04011|(207) 312-7245|http://www.northharbor.org/
+o172184562412868|Cundy's Harbor Church of the Nazarene|43.7962|-69.8933|nazarene|863 Cundy's Harbor Rd|Harpswell|ME|04079|(207) 729-1466|http://nazarene.org
+o179810042174237|Church Of The New Jerusalem|43.9155|-69.8182||876 Middle St|Bath|ME|04530|(207) 389-4080|https://www.bathnewchurch.org/donate/
+o183797788533498|North Harbor Community Church|43.9474|-69.9655|nondenom|50 Republic Ave|Topsham|ME|04086|(207) 319-7065|http://www.northharbor.org
+o190661730564657|St. Cuthbert’s Chapel|43.8423|-69.7085||MacMahan Island|Georgetown|ME|04548
+o193205743129148|Faith Apostolic Church of Topsham|43.9354|-69.9685|pentecostal|12 1st St|Topsham|ME|04086|(207) 725-2200
+o195593729643927|Bath Seventh-day Adventist Church|43.9158|-69.8188|adventist|889 High St|Bath|ME|04530|(207) 443-9333|http://bath22.adventistchurchconnect.org/
+o203499172703930|Church of the Nazarene Brunswick|43.8320|-69.7182|nazarene||Georgetown|ME||(207) 509-8353
+o206679943403224|Hope Church|43.9131|-69.9774||94 Pleasant St|Brunswick|ME|04011|(207) 886-1191|http://www.hopechurchmaine.com/
+o212299857884644|Freedom Fellowship Church|43.9715|-69.7134||721 Bath Rd|Wiscasset|ME|04578|(207) 841-2867|http://freedommaine.org/index.htm
+o245807109302058|Living Hope Presbyterian Church - OPC|43.9126|-69.9848|presbyterian|142 Pleasant St|Brunswick|ME|04011|(207) 841-3328|http://www.livinghopemaine.org/
+o249251435052601|Union Church (Round Pond, Maine)|43.9469|-69.4611|||Round Pond|ME|||http://en.wikipedia.org/wiki/index.html
+o250021381548195|Congregational Church of Bristol|43.9576|-69.5095|ucc|1261 Bristol Rd|Bristol|ME|04539|(207) 563-6843|http://www.ccobucc.org
+o260102502866774|UU Church of Brunswick Maine|43.9139|-69.9669||1 Middle St|Brunswick|ME|04011|(207) 729-8515
+o263265193444415|Bath United Methodist Church|43.9280|-69.8299|methodist|340 Oak Grove Ave|Bath|ME|04530|(207) 443-4707|http://bathumc.org/
+o273901777276327|Advent Christian Church|43.9857|-69.3305||19 Cushing Rd|Friendship|ME|04547|(207) 832-4924|http://friendshipacchurch.com/
+o65453563574601|The Harbour Light Full Gospel Church|43.9254|-69.9533|pentecostal|63 Elm St suite G|Topsham|ME|04086|(207) 721-0018
+o67311917602058|Friendship United Methodist Church|43.9850|-69.3327|methodist|24 Main St|Friendship|ME|04547|(207) 832-5022|https://www.neumc.org/churchdetail/555833
+o76750422899406|Gospel Light Fellowship|43.9103|-69.8681|pentecostal|412 State Rd|West Bath|ME|04530|(207) 443-1300|https://glfministries.org
+o78139558619119|Corliss Street Baptist Church|43.8991|-69.8181|baptist|402 Middle St|Bath|ME|04530|(207) 443-4747|https://www.corlissstreetbaptist.com/
+o89479506163908|Westport Co.munity Church|43.8989|-69.7088|||Westport Island|ME|04578
+o89667568811011|Wilson Memorial Chapel|43.8391|-69.6557||49 Shore Rd|Brunswick|ME|04011|(207) 633-5048|http://www.boothbayharbor.com/All-Members/Wilson-Memorial-Chapel.aspx
+o96257406407858|All Saints Episcopal Chapel|43.7568|-69.9814|episcopal|9 Cooper Ln|Orr's Island|ME|04066|(207) 833-7745
+w1061580032|Port Clyde Christian Church|43.9275|-69.2580||861 Port Clyde Road|Saint George|ME|04860|(207) 372-8292|http://portclydechurch.org/
+w1061582661|Port Clyde Baptist Chruch|43.9284|-69.2566|baptist|843 Port Clyde Road|Saint George|ME|04860|(207) 372-8283
+w1073445430|Five Island Second Baptist Church|43.8224|-69.7175|baptist|6 Old Schoolhouse Road|Georgetown|ME|04548|(207) 607-1899
 w1073445443|First Baptist Church of Georgetown|43.8008|-69.7570|baptist|53 Bay Point Road|Georgetown|ME|04548
-w1073445566|Popham Chapel|43.7518|-69.7854|nondenom|969 Popham Road|Phippsburg|ME|04562
-w1106092614|Saint Columba's Episcopal Church|43.8621|-69.6304|episcopal|32 Emery Lane|Boothbay Harbor|ME|04538
+w1073445566|Popham Chapel|43.7518|-69.7854|nondenom|969 Popham Road|Phippsburg|ME|04562|(207) 389-2089|http://www.pophamchapel.org/
+w1106092614|Saint Columba's Episcopal Church|43.8621|-69.6304|episcopal|32 Emery Lane|Boothbay Harbor|ME|04538|(207) 633-6313|http://www.stcolumbasmaine.org/
 w1107135560|Southport United Methodist Church|43.8260|-69.6713|methodist|372 Hendricks Hill Road|Southport|ME|04576
 w1107237227|Squirrel Island Chapel|43.8090|-69.6323|||Newagen|ME
 w1107419038|All Saints by-the-Sea|43.8180|-69.6529|episcopal|22 All Saints Road|Southport|ME|04576
-w1134521934|First United Methodist Church of Boothbay Harbor|43.8542|-69.6260|methodist|81 Townsend Avenue|Boothbay Harbor|ME|04538
-w1134540919|Boothbay Baptist Church|43.8770|-69.6335|baptist|999 Wiscasset Road|Boothbay|ME|04537
-w1136533037|Barter's Island Baptist Church|43.8863|-69.6750|baptist|475 West Side Road|Boothbay|ME|04571
-w1136533326|East Boothbay United Methodist Church|43.8645|-69.5848|methodist|2 Church Street|Boothbay|ME|04544
+w1134521934|First United Methodist Church of Boothbay Harbor|43.8542|-69.6260|methodist|81 Townsend Avenue|Boothbay Harbor|ME|04538|(207) 633-3414|http://www.umc.org
+w1134540919|Boothbay Baptist Church|43.8770|-69.6335|baptist|999 Wiscasset Road|Boothbay|ME|04537|(207) 633-7378|http://boothbaybaptist.com/
+w1136533037|Barter's Island Baptist Church|43.8863|-69.6750|baptist|475 West Side Road|Boothbay|ME|04571|(207) 315-1305|http://www.bartersislandbaptistchurch.com/
+w1136533326|East Boothbay United Methodist Church|43.8645|-69.5848|methodist|2 Church Street|Boothbay|ME|04544|(207) 633-3124|http://the-ebc.org/
 w1136533611|Wilson Memorial Chapel|43.8141|-69.5985|nondenom|49 Shore Road|East Boothbay|ME|04544
 w1138164102|Saint John the Baptist Catholic Church|43.9134|-69.9691|catholic|39 Pleasant Street|Brunswick|ME|04011|(207) 725-2624|https://allsaintsmaine.com/st-john-the-baptist
-w1149484319|Brunswick Church of Christ|43.9144|-69.9618|churchofchrist|43 Federal Street|Brunswick|ME|04011
-w1149941910|Berean Baptist Church|43.9153|-69.9677|baptist|15 Cumberland Street|Brunswick|ME|04011
-w1149942626|First Church of Christ Scientist|43.9030|-69.9670||288 Maine Street|Brunswick|ME|04011
-w1198420037|Edgecomb Community Church|43.9863|-69.6454|ucc|15 Cross Point Road|Edgecomb|ME|04556
+w1149484319|Brunswick Church of Christ|43.9144|-69.9618|churchofchrist|43 Federal Street|Brunswick|ME|04011|(207) 725-5294|http://mainechurchofchrist.org
+w1149941910|Berean Baptist Church|43.9153|-69.9677|baptist|15 Cumberland Street|Brunswick|ME|04011|(207) 725-2648|https://thebereans.org/
+w1149942626|First Church of Christ Scientist|43.9030|-69.9670||288 Maine Street|Brunswick|ME|04011|(207) 729-1045|http://christiansciencebrunswick.org/
+w1198420037|Edgecomb Community Church|43.9863|-69.6454|ucc|15 Cross Point Road|Edgecomb|ME|04556|(207) 882-4060|http://www.cityseekr.com/edgecomb/practical-information/poi-congregational-church-of-edgecomb-818578.html
 w1218860858|Linekin Chapel|43.8404|-69.5895||594 Ocean Point Road|East Boothbay|ME|04544
-w1249738665|Pathway Vineyard Church of Brunswick|43.9170|-69.9585|nondenom|2 Columbus Drive|Brunswick|ME|04011
-w1280410148|Woolwich-Wiscasset Baptist Church|43.9545|-69.7369|baptist|15 Fellowship Drive|Woolwich|ME|04579
-w1280739083|East Brunswick Baptist Church|43.9087|-69.9140|baptist|87 Farley Road|Brunswick|ME|04011
-w1282291675|Grace Reformed Baptist Church|43.9124|-69.9108|baptist|34 Grover Lane|Brunswick|ME|04011||https://grbcme.org/
-w1313815031|Grace Episcopal Church|43.9235|-69.8146|episcopal|1100 Washington Street|Bath|ME|04530
-w1318875076|New City Church|43.9142|-69.8321|baptist|150 Congress Avenue|Bath|ME|04530
-w1328476209|Bath Foursquare Gospel Church|43.9128|-69.8302|pentecostal|405 Centre Street|Bath|ME|04530
-w1335119584|United Baptist Church of Topsham|43.9258|-69.9631|baptist|1 Elm Street|Topsham|ME|04086
-w1335119585|Mid-Coast Presbyterian Church|43.9319|-69.9654|presbyterian|84 Main Street|Topsham|ME|04086
-w1335119586|Topsham Seventh-day Adventist Church|43.9299|-69.9784|adventist|214 Topsham Fair Mall Road|Topsham|ME|04086
-w1356431654|Bible Baptist Church|43.9897|-69.6939|baptist|143 Beechnut Hill Road|Wiscasset|ME|04578
+w1249738665|Pathway Vineyard Church of Brunswick|43.9170|-69.9585|nondenom|2 Columbus Drive|Brunswick|ME|04011|(207) 784-9500|https://www.instagram.com/pathwayvineyard/
+w1280410148|Woolwich-Wiscasset Baptist Church|43.9545|-69.7369|baptist|15 Fellowship Drive|Woolwich|ME|04579|(207) 443-2532|https://www.wwbcchurch.org/
+w1280739083|East Brunswick Baptist Church|43.9087|-69.9140|baptist|87 Farley Road|Brunswick|ME|04011|(207) 440-3300
+w1282291675|Grace Reformed Baptist Church|43.9124|-69.9108|baptist|34 Grover Lane|Brunswick|ME|04011|(207) 370-9512|https://grbcme.org/
+w1313815031|Grace Episcopal Church|43.9235|-69.8146|episcopal|1100 Washington Street|Bath|ME|04530|(207) 443-3792|http://www.gracebath.org/
+w1318875076|New City Church|43.9142|-69.8321|baptist|150 Congress Avenue|Bath|ME|04530|(207) 730-0535|http://www.bathnewcity.church/
+w1328476209|Bath Foursquare Gospel Church|43.9128|-69.8302|pentecostal|405 Centre Street|Bath|ME|04530|(207) 443-5874
+w1335119584|United Baptist Church of Topsham|43.9258|-69.9631|baptist|1 Elm Street|Topsham|ME|04086|(207) 725-7389|http://ubctopsham.org/
+w1335119585|Mid-Coast Presbyterian Church|43.9319|-69.9654|presbyterian|84 Main Street|Topsham|ME|04086|(207) 729-3193|http://mcpconline.org/
+w1335119586|Topsham Seventh-day Adventist Church|43.9299|-69.9784|adventist|214 Topsham Fair Mall Road|Topsham|ME|04086|(207) 725-2218|https://www.adventistdirectory.org
+w1356431654|Bible Baptist Church|43.9897|-69.6939|baptist|143 Beechnut Hill Road|Wiscasset|ME|04578|(207) 882-6941|http://www.wbbchurch.org/
 w1356471451|Tenants Harbor Baptist Church|43.9667|-69.2181|baptist|7 Wallston Road|Saint George|ME|04860
-w1382025294|Saint Paul's Episcopal Church|43.9137|-69.9681|episcopal|27 Pleasant Street|Brunswick|ME|04011
-w1382026432|Our Lady Queen of Peace Catholic Church|43.8469|-69.6231|catholic|82 Atlantic Avenue|Boothbay Harbor|ME|04538|(207) 633-2680
-w1387674899|Congregational Church of Boothbay Harbor|43.8568|-69.6247|ucc|125 Townsend Avenue|Boothbay Harbor|ME|04538
-w1388395698|Saint Charles Borromeo Catholic Church|43.9068|-69.9856|catholic|132 McKeen Street|Brunswick|ME|04011|(207) 725-2624
-w1388674994|Maine Street Baptist Church|43.8969|-69.9702|baptist|326 Maine Street|Brunswick|ME|04011
-w1388675496|Brunswick Seventh-day Adventist Church|43.8948|-69.9707|adventist|333 Maine Street|Brunswick|ME|04011
-w1390277734|First Baptist Church of Woolwich|43.9687|-69.7827|baptist|812 Middle Road|Woolwich|ME|04579
-w1390277870|Days Ferry Congregational Church|43.9503|-69.8051|ucc|50 Old Stage Road|Woolwich|ME|04579
-w1391972300|Union Church of South Bristol|43.8591|-69.5558|ucc|2171 State Route 129|South Bristol|ME|04568
-w1514427956|Saint Katharine Drexel Catholic Church|43.8043|-69.9378|catholic|419 Mountain Road|Harpswell|ME|04079|(207) 725-2624
-w1525012717|New Harbor United Methodist Church|43.8734|-69.5001|methodist|6 Southside Road|New Harbor|ME|04554
+w1382025294|Saint Paul's Episcopal Church|43.9137|-69.9681|episcopal|27 Pleasant Street|Brunswick|ME|04011|(207) 725-5342|http://www.stpaulsmaine.org/
+w1382026432|Our Lady Queen of Peace Catholic Church|43.8469|-69.6231|catholic|82 Atlantic Avenue|Boothbay Harbor|ME|04538|(207) 633-2680|http://www.allsaintsmaine.com/churches/our-lady-queen-peace
+w1387674899|Congregational Church of Boothbay Harbor|43.8568|-69.6247|ucc|125 Townsend Avenue|Boothbay Harbor|ME|04538|(207) 633-4757|http://www.congochurchbbh.org/
+w1388395698|Saint Charles Borromeo Catholic Church|43.9068|-69.9856|catholic|132 McKeen Street|Brunswick|ME|04011|(207) 725-2624|http://allsaintsmaine.com/churches/st-charles-borromeo
+w1388674994|Maine Street Baptist Church|43.8969|-69.9702|baptist|326 Maine Street|Brunswick|ME|04011|(207) 725-7303|https://www.mainestreetchurch.com/watch
+w1388675496|Brunswick Seventh-day Adventist Church|43.8948|-69.9707|adventist|333 Maine Street|Brunswick|ME|04011|(207) 729-3346|https://www.brunswicksdachurch.org/
+w1390277734|First Baptist Church of Woolwich|43.9687|-69.7827|baptist|812 Middle Road|Woolwich|ME|04579|(207) 446-0703|http://www.fbcwoolwich.com
+w1390277870|Days Ferry Congregational Church|43.9503|-69.8051|ucc|50 Old Stage Road|Woolwich|ME|04579|(207) 443-4401|http://daysferrycongregational.org/
+w1391972300|Union Church of South Bristol|43.8591|-69.5558|ucc|2171 State Route 129|South Bristol|ME|04568|(207) 644-8242
+w1514427956|Saint Katharine Drexel Catholic Church|43.8043|-69.9378|catholic|419 Mountain Road|Harpswell|ME|04079|(207) 725-2624|https://allsaintsmaine.com/st-katharine-drexel
+w1525012717|New Harbor United Methodist Church|43.8734|-69.5001|methodist|6 Southside Road|New Harbor|ME|04554|(207) 677-3055|https://www.neumc.org
 w426703473|Spruce Point Chapel|43.9028|-69.6206|||Boothbay|ME
-w430610844|Brunswick Church of the Nazarene|43.9066|-69.9805|nazarene|96 McKeen Street|Brunswick|ME|04011
+w430610844|Brunswick Church of the Nazarene|43.9066|-69.9805|nazarene|96 McKeen Street|Brunswick|ME|04011|(207) 725-4243|http://bcotn.com
 w725138983|Good Shepard Church|43.8951|-69.9720|lutheran|336 Maine Street|Brunswick|ME|04011|(207) 725-6561|https://www.goodshepherdme.org/
-w725467836|First Parish Church|43.9107|-69.9627|ucc|217 Maine Street|Brunswick|ME|04011||https://www.firstparish.net/
-w734930671|First Baptist Church|43.9145|-69.8163|baptist||Bath|ME
-w734930673|First Apostolic Church|43.9169|-69.8156|pentecostal|921 Washington Street|Bath|ME|04530
-w734930675|Church of the Nazarene|43.9120|-69.8208|nazarene|191 Centre Street|Bath|ME|04530
+w725467836|First Parish Church|43.9107|-69.9627|ucc|217 Maine Street|Brunswick|ME|04011|(207) 729-7331|https://www.firstparish.net/
+w734930671|First Baptist Church|43.9145|-69.8163|baptist|851 Washington St|Bath|ME|04530|(207) 443-5356|http://FirstbaptistofBath.org/
+w734930673|First Apostolic Church|43.9169|-69.8156|pentecostal|921 Washington Street|Bath|ME|04530|(207) 443-6829|https://facbath.com/
+w734930675|Church of the Nazarene|43.9120|-69.8208|nazarene|191 Centre Street|Bath|ME|04530|(207) 386-1655|http://www.bathnazarenechurch.com
 w763991608|Winter Street Church|43.9157|-69.8169||880 Washington Street|Bath|ME|04530
 w763996001|Saint Mary Catholic Church|43.9160|-69.8250|catholic|146 Lincoln Street|Bath|ME|04530|(207) 443-3423|https://www.allsaintsmaine.com/|We-Fr 08:00; Sa 16:00; Sa[1] 08:00; Su 09:30
-w769499592|Bowdoin Chapel|43.9084|-69.9620|nondenom|14 North Campus Drive|Brunswick|ME|04011
+w769499592|Bowdoin Chapel|43.9084|-69.9620|nondenom|14 North Campus Drive|Brunswick|ME|04011|(207) 725-3000
 w771653767|East Harpswell Free Will Baptist Church|43.8341|-69.8988|baptist|308 Cundys Harbor Road|Harpswell|ME|04079

@@ -1,18 +1,18 @@
-n10696056487|First Christian Church|46.8457|-114.0189|disciples||Missoula|MT
+n10696056487|First Christian Church|46.8457|-114.0189|disciples|2701 S Russell St|Missoula|MT|59801|(406) 549-7221|http://www.fccmissoula.org/
 n12879709903|Mosiac Church|46.2472|-114.1577|||Hamilton|MT
 n13242475501|Petra Church|46.9005|-114.0435||3501 West Broadway Street|Missoula|MT|59808||https://www.petrachurch.net/
 n13358597446|Victory Babtist Church|46.0182|-114.1779|||Darby|MT
-n13903400323|Cornerstone Church|46.7600|-114.0825||11625 US-93|Lolo|MT|59847||https://www.cclolo.com/
-n13903400324|Set Free Christian Fellowship|46.7600|-114.0810||101 Ann's Lane|Lolo|MT|59847
+n13903400323|Cornerstone Church|46.7600|-114.0825||11625 US-93|Lolo|MT|59847|(406) 578-1000|https://www.cclolo.com/
+n13903400324|Set Free Christian Fellowship|46.7600|-114.0810||101 Ann's Lane|Lolo|MT|59847|(406) 880-7235|http://www.setfreemissoula.com
 n13903400325|Spirit of Christ Catholic Church|46.7579|-114.0726|catholic|5475 Farm Lane|Lolo|MT|59847|(406) 273-2748|https://www.blessedtrinitymissoula.org/
 n13908556987|Blessed Trinity Catholic Church|46.8575|-114.0350|catholic|1475 Eaton Street|Missoula|MT|59801|(406) 721-2405|https://blessedtrinitymissoula.org/
 n357978634|Glad Tidings Assembly of God Church|46.8540|-114.0388|pentecostal||Missoula|MT
 n357978670|Emmanuel Baptist Church|46.8477|-114.0023|baptist||Missoula|MT
-n357978714|Christian Assembly Foursquare Church|46.8583|-114.0154|pentecostal||Missoula|MT
+n357978714|Christian Assembly Foursquare Church|46.8583|-114.0154|pentecostal|1001 Cleveland St|Missoula|MT|59801|(406) 721-6884|http://www.4bible.com
 n357978733|Mount Zion Lutheran Church|46.8546|-114.0057|lutheran||Missoula|MT
-n357978755|Grace United Methodist Church|46.8608|-114.0239|methodist||Missoula|MT
-n357978784|Lords Church|46.8627|-114.0221|||Missoula|MT
-n357978798|Christian and Missionary Alliance Church|46.8189|-114.0279|||Missoula|MT
+n357978755|Grace United Methodist Church|46.8608|-114.0239|methodist|1756 S 10th St W|Missoula|MT|59801|(406) 549-3855|http://graceumcmissoula.org/
+n357978784|Lords Church|46.8627|-114.0221|||Missoula|MT|59801||http://www.lordlawoffice.com/
+n357978798|Christian and Missionary Alliance Church|46.8189|-114.0279||100 E Foss Ct|Missoula|MT|59803|(406) 251-3983|http://www.macmissoula.com/
 n357978804|Solid Rock Church|46.8273|-114.0401|||Missoula|MT
 n357978808|Living Savior Lutheran Church|46.8299|-114.0418|lutheran|4616 Gharrett Street|Missoula|MT|59803
 n357978811|Lighthouse Baptist Church|46.8208|-114.0434|baptist|5425 Gharrett Street|Missoula|MT|59803|(406) 327-7428|http://lbc-missoula.com/|Su 09:45 "Sunday school for all ages"; Su 11:00 "Morning service"; Su 18:00 "Evening service"; We 19:00 "Prayer & Bible Study"
@@ -20,89 +20,141 @@ n357978821|Prince of Peace Lutheran Church|46.8582|-114.0401|lutheran||Missoula|
 n357978824|Missoula Bible Church|46.8584|-114.0411|nondenom||Missoula|MT
 n357978829|Faith Evangelical Free Church of Missoula|46.8581|-114.0410|||Missoula|MT
 n357978843|Mountain View Baptist Church|46.8944|-114.1176|baptist||Missoula|MT
-n357978859|Missoula Gospel Assembly|46.8666|-114.0001|||Missoula|MT
+n357978859|Missoula Gospel Assembly|46.8666|-114.0001||201 S 3rd St W|Missoula|MT|59801|(406) 543-8144|https://www.missoulafoodbank.org
 n357978883|Central Christian Church|46.8649|-114.0017|||Missoula|MT
 n357978887|Garden City Church of Christ|46.8649|-114.0018|churchofchrist||Missoula|MT
 n357978901|Bethel Baptist Church|46.8641|-114.0209|baptist||Missoula|MT
 n357978903|Mountainview Chapel|46.8619|-114.0334|||Missoula|MT
 n357978906|Cornerstone Orthodox Church|46.8624|-114.0343|orthodox||Missoula|MT
 n357978911|Reformed Baptist Church|46.8610|-114.0282|baptist||Missoula|MT
-n357985194|Assembly of God Church|46.2463|-114.1634|pentecostal||Hamilton|MT
-n357985223|Christ Bible Church|46.2437|-114.1617|nondenom||Hamilton|MT
+n357985194|Assembly of God Church|46.2463|-114.1634|pentecostal|601 W Main St|Hamilton|MT|59840|(406) 363-2510|http://www.hamiltonag.org/
+n357985223|Christ Bible Church|46.2437|-114.1617|nondenom|319 S 5th St|Hamilton|MT|59840|(406) 381-8699|http://www.rmbible.org
 n357985251|Faith Lutheran Church|46.2299|-114.1537|lutheran||Hamilton|MT
 n357985257|Refreshing Springs Ministries|46.2352|-114.1495|||Hamilton|MT
-n357985287|Seventh Day Adventist Church|46.2474|-114.1837|adventist||Hamilton|MT
-n357985295|Charlos Heights Community Church|46.1392|-114.1761|nondenom||Hamilton|MT
-n357985300|Stevensville Seventh Day Adventist Church|46.4871|-114.0843|adventist||Stevensville|MT
-n357985304|Our Savior Lutheran Church|46.4871|-114.0829|lutheran||Stevensville|MT
-n357985317|LIght of the Valley Assembly of God Church|46.5384|-114.1113|pentecostal||Stevensville|MT
-n357985346|House of Praise|46.3976|-114.1464|||Victor|MT
+n357985287|Seventh Day Adventist Church|46.2474|-114.1837|adventist|117 Westbridge Rd|Hamilton|MT|59840|(406) 363-0575|https://hamiltonmt.adventistchurch.org/contact
+n357985295|Charlos Heights Community Church|46.1392|-114.1761|nondenom|230 Russell Dr|Hamilton|MT|59840|(406) 363-2896|http://charlosheightscommunitychurch.org
+n357985300|Stevensville Seventh Day Adventist Church|46.4871|-114.0843|adventist|146 Pine Hollow Rd|Stevensville|MT|59870|(406) 777-2296|http://stevensvillemt.adventistchurch.org/
+n357985304|Our Savior Lutheran Church|46.4871|-114.0829|lutheran|184 Pine Hollow Rd|Stevensville|MT|59870|(406) 777-5625|http://www.oslcmt.weebly.com/
+n357985317|LIght of the Valley Assembly of God Church|46.5384|-114.1113|pentecostal|103 N Kootenai Creek Rd|Stevensville|MT|59870|(406) 777-5859|http://www.lightofthevalleyag.com/
+n357985346|House of Praise|46.3976|-114.1464|pentecostal|2189 Meridian Rd|Victor|MT|59875|(406) 642-6885
 n357985396|Family Fellowship Church|46.0188|-114.1781|||Darby|MT
-n7579427545|Zootown Church|46.8385|-114.0372|||Missoula|MT
-n7674873843|Unity Church of Missoula|46.8491|-114.0058|||Missoula|MT
+n7579427545|Zootown Church|46.8385|-114.0372||3623 Brooks St|Missoula|MT|59801|(406) 333-0535|http://zootownchurch.com/
+n7674873843|Unity Church of Missoula|46.8491|-114.0058||546 South Ave W|Missoula|MT|59801|(406) 728-0187|http://www.UnityofMissoula.org/
 n7700645103|Annunciation Greek Orthodox Church|46.8638|-114.0008|orthodox|301 South 6th Street West|Missoula|MT|59801|(406) 303-9783|https://www.annunciationmt.com/|Sa 17:00-17:45; Su 10:00-11:45
-n7711900409|Church of the Living God|46.8780|-114.0200|||Missoula|MT
+n7711900409|Church of the Living God|46.8780|-114.0200||1555 Liberty Ln|Missoula|MT|59808||https://www.tlotw.org
 n7744800322|Discovery Alliance Church|46.8903|-114.0461|||Missoula|MT
-n7746141900|Revive Church|46.8895|-114.0337|||Missoula|MT
-n7924865064|Lolo Community Church|46.7578|-114.0769|nondenom||Lolo|MT
-n8072401110|First Lutheran Church and Schools|46.8493|-114.0481|lutheran||Missoula|MT
+n7746141900|Revive Church|46.8895|-114.0337||2811 Latimer St|Missoula|MT|59808|(406) 721-7804|http://www.revivemso.org/
+n7924865064|Lolo Community Church|46.7578|-114.0769|nondenom|11897 Lewis and Clark Dr|Lolo|MT|59847|(406) 273-6367|http://www.lolocommunitychurch.org/
+n8072401110|First Lutheran Church and Schools|46.8493|-114.0481|lutheran|2808 South Ave W|Missoula|MT|59804
 n8933914559|Solid Rock Baptist Church|46.3161|-114.1132|baptist||Corvallis|MT
-n9750772716|Mission Ridge Church|46.9211|-114.0714|nondenom|5145 Airway Blvd|Missoula|MT|59808|||Su 10:00
-w1306504398|First Christian Church|46.2555|-114.1415|disciples||Hamilton|MT
-w1306504399|Riverside Christian Center|46.2554|-114.1440|||Hamilton|MT
-w1306504400|Cornerstone Bible Church|46.2557|-114.1464|nondenom||Hamilton|MT
-w1306923601|Community Baptist Church|46.5081|-114.0954|baptist||Stevensville|MT
-w1307346457|The Place Church|46.2547|-114.1468|||Hamilton|MT
+n9750772716|Mission Ridge Church|46.9211|-114.0714|nondenom|5145 Airway Blvd|Missoula|MT|59808|(406) 290-9650|https://www.missionridge.church|Su 10:00
+o100341601978177|Sun Valley Church|46.6824|-114.0813||6023 Sun Valley Rd|Florence|MT|59833|(406) 207-2033|http://www.sunvalleychurchmt.com/
+o106415252399140|Kings Christian Church|46.7750|-114.0874||9830 Valley Grove Dr|Lolo|MT|59847|(406) 273-0682
+o106671426445378|Missoula Landmark Missionary Baptist Church|46.8515|-114.0103|baptist|819 W Kent Ave|Missoula|MT|59801|(406) 370-8607|https://www.missoulabaptist.com/
+o114721979148166|Fresh Life Church|46.9014|-114.0444||TBD|Missoula|MT|59808|(406) 257-3339|https://www.freshlife.church
+o129335581083506|Explore Church|46.8637|-114.0209||1601 S 6th St W|Missoula|MT|59801||http://explorechurch.cc/
+o13071141223201|New Hope Christian Fellowship|46.8480|-114.0021||336 Livingston Ave|Missoula|MT|59801|(406) 721-7717|http://www.newhopemissoula.com/
+o140821983987123|Faith Harvest Fellowship|46.8573|-114.0415||2526 Sunset Ln|Missoula|MT|59804|(406) 360-5341|https://www.missoulafaithharvest.com
+o145892793808017|Big Sky Baptist Church|46.2457|-114.1602|baptist|201 S 4th St|Hamilton|MT|59840|(406) 363-3781|https://www.bigskybaptistchurch.com/
+o149869041818936|Five Valleys Church of Christ|46.8458|-114.0190|churchofchrist|2701 S Russell St|Missoula|MT|59801|(951) 543-1628|http://Fivevalleyscoc.org/
+o150291860337128|Faith Baptist Church|46.8300|-114.0496|baptist|2853 Briggs St|Missoula|MT|59803|(406) 251-2796|https://www.faithbaptistmissoula.net/
+o152875080862860|Community of Saint Columba|46.8543|-114.0055|episcopal|402 Strand Ave|Missoula|MT|59801|(406) 219-1352|http://www.stcolumbamissoula.org/
+o154472241959791|The Sanctuary Church|46.8274|-114.0400||2415 Arcadia Dr|Missoula|MT|59803|(406) 493-1005|https://www.tscmsla.org/
+o160498282334042|Freedom Bible Church|46.8869|-114.0250|nondenom|2301 Palmer St Ste 1|Missoula|MT|59808|(406) 880-4648|http://www.fbcmt.com/
+o162653426504278|Engaging Heaven Church Missoula|46.9011|-114.0445||TBD|Missoula|MT|59808|(406) 210-1742|http://Ehcmissoula.com/
+o166480509894744|Darby Seventh-Day Adventist Church|46.0219|-114.1777|adventist|684 E Miles Ave|Darby|MT|59829|(406) 360-6428|https://darbymt.adventistchurch.org
+o19839822921646|Anchor Church|46.8456|-114.0196||1515 Fairview Ave|Missoula|MT|59801||http://anchorchurchmissoula.com/
+o20006125826263|One Missoula Church|46.8544|-114.0391||1714 S Reserve St|Missoula|MT|59801|(406) 370-4844|https://onemissoulachurch.com/
+o205320954788393|The Lion's Den|46.8823|-114.0214||1900 W Broadway St|Missoula|MT|59808|(406) 239-6612|http://www.lionsdenministries.com/
+o210347323710127|Church of God at Hamilton Montana|46.2495|-114.1576|pentecostal|307 N 2nd St|Hamilton|MT|59840|(406) 381-7268
+o212964695631111|Heart Church|46.8582|-114.0154||1001 Cleveland St|Missoula|MT|59801|(406) 721-6884|http://www.heartchurch406.org/
+o214994130996799|The Journey Christian Fellowship|46.8649|-114.0019||345 S 5th St W|Missoula|MT|59801|(406) 251-8181|https://www.thejourneymissoula.org
+o220105887989375|Wellsprings of Life|46.9156|-114.0344||2775 Expo Pkwy|Missoula|MT|59808|(406) 203-4463|http://wellspringslife.com/
+o231919512520690|Mount Helena Community Church|46.8462|-114.0169|nondenom|national|Helena|MT|59601
+o23327779199422|Bitterroot Valley Calvary Chapel|46.2534|-114.1606|nondenom|700 N 4th St|Hamilton|MT|59840|(406) 363-3431|http://bvcalvary.com/
+o235898834797726|Galilee Baptist Church|46.4727|-114.0879|baptist|208 Higgins Ln|Stevensville|MT|59870|(406) 777-5223|http://galileebcs.org/
+o236466675499457|zootown|46.8763|-114.0182|||Missoula|MT|59801|(406) 880-4862
+o236807260655083|Sovereign Hope Church|46.8671|-114.0297||2010 S 3rd St W Ste A|Missoula|MT|59801|(406) 327-7432|https://sovereignhope.church/
+o236946919141541|CrossPoint Church - Corvallis, MT|46.3136|-114.1477||76 Woodside Cutoff Rd|Victor|MT|59875|(406) 552-8343|https://linktr.ee/crosspointcorvallis
+o242219947237696|Barnabas Christian Ministries|46.2547|-114.1469||273 Fairgrounds Rd|Hamilton|MT|59840|(406) 381-6314
+o250957487529382|Revive Bitterroot|46.5220|-114.1159||3885 US-93|Stevensville|MT|59870|(406) 304-2053|https://linktr.ee/revivebitterroot
+o258009787830427|Corvallis United Methodist Church|46.2990|-114.1134|methodist|352 Corvallis Cemetery Rd|Corvallis|MT|59828|(406) 961-3099|http://www.corvallisumc.org/
+o264785578158690|Grace Church|46.7524|-114.0837|baptist|12345 US-93|Lolo|MT|59847|(406) 880-6070|https://GraceChurchMt.com/
+o265339299747503|Bitterroot Family Church|46.5079|-114.0924|baptist|402 Church St|Stevensville|MT|59870|(406) 777-5677|http://bitterrootfamilychurch.com/
+o276445391842331|Open Door Baptist Church|46.8494|-114.0533|baptist|3020 South Ave W|Missoula|MT|59804|(406) 728-5562|https://gofund.me/fc998eeb8
+o281333046865120|Summit Church|46.7750|-114.0874||9830 Valley Grove Dr|Lolo|MT|59847|(406) 240-5188|https://summitchurchmt.com
+o34365001101763|Montana Church of Christ|46.8925|-114.0735|churchofchrist|2322 Tender Foot Way|Missoula|MT|59808
+o37047504357062|Covenant Reformed Church|46.8582|-114.0403|reformed|2512 Sunset Ln|Missoula|MT|59804|(406) 203-2515|http://missoulaurc.com/
+o45568861729134|Canvas Church Missoula|46.8503|-114.0374||2425 W Central Ave|Missoula|MT|59801|(406) 752-6426|https://www.canvas.church/missoula/
+o46400494637165|Beth Tephila Messianic Congregation|46.7582|-114.0771||11897 Lewis Clark Dr|Lolo|MT|59847|(406) 273-0070|http://www.bethtephila.org/
+o51194416085625|Redeeming Grace Church|46.8869|-114.0245||2301 Palmer St|Missoula|MT|59808|(406) 210-2861|http://www.rgcmissoula.com/
+o51751301217522|Christ's Church in the Clark Fork|46.8498|-114.0537||3020 South Ave W|Missoula|MT|59804|(406) 544-7600|https://youtu.be/zKQeJq84SJY
+o53238449289139|The River|46.2294|-114.1508||354 Cooper Ln|Hamilton|MT|59840|(406) 363-3735|http://therivermt.net/
+o54052245318077|Corvallis Community Church|46.3099|-114.1135|nondenom|1030 Eastside Hwy|Corvallis|MT|59828|(406) 961-3443|http://www.corvalliscommunitychurch.org/
+o5681256313909|Methodist Episcopal Church South (Corvallis, Montana)|46.3249|-114.0885|methodist||Corvallis|MT|||http://en.wikipedia.org/wiki/Methodist_Episcopal_Church_South_(Corvallis,_Montana)
+o56921056731845|Christian Nation Church of Missoula|46.9656|-114.1705||12208 Co Rte 12|Missoula|MT|59808|(406) 546-9144
+o62076856845590|Word of Life|46.9005|-114.0358||2825 Stockyard Rd D6|Missoula|MT|59808|(406) 210-7419|http://wolacmissoula.org/
+o66778750224844|Grace Gospel Church|46.8635|-114.0209|nondenom|1601 S 6th St W|Missoula|MT|59801|(406) 721-2780|http://www.GGCmissoula.com/
+o67145885292750|Solid Rock Baptist Church|46.3423|-114.1521|baptist|150 Sheafman Creek Rd|Victor|MT|59875|(406) 381-1719|https://brushfire.com/biblicalministries/conference/616233/details
+o73460265502727|Missoula Church of the Nazarene|46.8489|-114.0424|nazarene|2339 26th Ave|Missoula|MT|59804|(406) 728-2993|http://www.missoulanaz.org/
+o80123315453296|Celebrate Community Church|46.8831|-114.0086|nondenom|1200 Shakespeare St Ste. #2|Missoula|MT|59801|(406) 478-6695|http://CelebrateMissoula.church/
+o88700622473236|Mosaic Church MT|46.2473|-114.1574||206 W Main St|Hamilton|MT|59840|(406) 361-5455|http://www.MosaicChurchMT.com/
+o96652712045709|Highway Baptist Church|46.6401|-114.0398|baptist|225 Eight Mile Creek Rd|Florence|MT|59833|(406) 273-2041
+w1306504398|First Christian Church|46.2555|-114.1415|disciples|328 Fairgrounds Rd|Hamilton|MT|59840|(406) 363-1213|http://www.fcchamiltonmt.org/
+w1306504399|Riverside Christian Center|46.2554|-114.1440||290 Fairgrounds Rd|Hamilton|MT|59840|(406) 363-4148
+w1306504400|Cornerstone Bible Church|46.2557|-114.1464|nondenom|280 Fairgrounds Rd|Hamilton|MT|59840|(406) 363-5075|http://cornerstonebiblemt.com/
+w1306923601|Community Baptist Church|46.5081|-114.0954|baptist|409 Buck St|Stevensville|MT|59870|(406) 777-5573|http://www.cbcstevi.com/
+w1307346457|The Place Church|46.2547|-114.1468||273 Fairgrounds Rd|Hamilton|MT|59840|(406) 350-2360|http://h2hm.org/
 w1313648996|Mountain View Wesleyan Church|46.2367|-114.1498|methodist||Hamilton|MT
-w1314289350|Faith Lutheran Church|46.2293|-114.1476|lutheran||Hamilton|MT
+w1314289350|Faith Lutheran Church|46.2293|-114.1476|lutheran|171 Lewis Ln|Hamilton|MT|59840|(406) 363-2964
 w1315599522|Victory Baptist Church|46.0182|-114.1779|baptist||Darby|MT
-w1332788990|Crossroads Christian Fellowship|46.3387|-114.1564|||Corvallis|MT
-w1333154066|Roots Christian Fellowship|46.3615|-114.1474|||Corvallis|MT
-w1420818127|Outdoorsmen Church|46.9656|-114.1705||12208 Pulp Mill Road|Missoula|MT|59808
+w1332788990|Crossroads Christian Fellowship|46.3387|-114.1564||1297 Meridian Rd|Corvallis|MT|59875|(406) 961-5299|http://www.crossroadsmt.org/
+w1333154066|Roots Christian Fellowship|46.3615|-114.1474||1625 US Highway 93 N|Corvallis|MT|59875|(406) 642-9994|http://www.Rootsfellowship.com/
+w1420818127|Outdoorsmen Church|46.9656|-114.1705||12208 Pulp Mill Road|Missoula|MT|59808|(406) 626-4168|http://www.outdoorsmenchurch.com/
 w327957061|Alberton AWM Church|46.9946|-114.4629|||Alberton|MT
-w335825443|American Baptist - United Methodist Church|46.2481|-114.1637|methodist||Hamilton|MT
-w335825444|First Presbyterian Church|46.2467|-114.1734|presbyterian||Hamilton|MT
+w335825443|American Baptist - United Methodist Church|46.2481|-114.1637|methodist|211 N 6th St|Hamilton|MT|59840|(406) 363-2465|http://www.umabchurch.com/
+w335825444|First Presbyterian Church|46.2467|-114.1734|presbyterian|1220 W Main St|Hamilton|MT|59840|(406) 363-1232|http://hamiltonfirstpresbyterianchurch.com/index.html
 w335829241|First Christian Church|46.2534|-114.1607|disciples||Hamilton|MT
-w335979923|St Augustine Anglican Church|46.2432|-114.1535|episcopal||Hamilton|MT
-w336098563|Saint Paul's Episcopal Church|46.2415|-114.1577|episcopal||Hamilton|MT
+w335979923|St Augustine Anglican Church|46.2432|-114.1535|episcopal|206 E Ravalli St|Hamilton|MT|59840|(406) 363-4090
+w336098563|Saint Paul's Episcopal Church|46.2415|-114.1577|episcopal|600 S 3rd St|Hamilton|MT|59840|(406) 363-3025|http://hamiltonepiscopalchurch.org/
 w336098564|Grace Gospel Fellowship|46.2416|-114.1568|||Hamilton|MT
 w336101036|Calvary Chapel|46.2382|-114.1463|nondenom||Hamilton|MT
-w336101046|First Baptist Church|46.2295|-114.1506|baptist||Hamilton|MT
+w336101046|First Baptist Church|46.2295|-114.1506|baptist|354 Cooper Ln|Hamilton|MT|59840|(406) 363-3735|http://www.firstbaptistchurchhamilton.com
 w336101913|Grace Lutheran Church|46.2443|-114.1480|lutheran||Hamilton|MT
-w344013304|Canyon View Church|46.2015|-114.1568|||Hamilton|MT
-w344018136|New Hope Baptist Church|46.1918|-114.1559|baptist|869 Sleeping Child Road|Hamilton|MT|59840
+w344013304|Canyon View Church|46.2015|-114.1568||195 Skalkaho Hwy|Hamilton|MT|59840|(406) 363-4244|http://www.canyonviewchurch.org/
+w344018136|New Hope Baptist Church|46.1918|-114.1559|baptist|869 Sleeping Child Road|Hamilton|MT|59840|(406) 363-4109
 w371380312|Florence-Carlton Church|46.6787|-114.0788|||Florence|MT
-w371380313|Florence-Carlton Community Church|46.6777|-114.0792|nondenom||Florence|MT
-w371501491|Florence Baptist Church|46.6395|-114.0784|baptist||Florence|MT
-w371501497|Dayspring Foursquare Church|46.6371|-114.0755|pentecostal|185 Westgate Way|Florence|MT|59833||http://www.dayspring-church.org/
+w371380313|Florence-Carlton Community Church|46.6777|-114.0792|nondenom|20075 Old Hwy 93|Florence|MT|59833|(406) 273-6811|http://www.florencecarltonchurch.com/
+w371501491|Florence Baptist Church|46.6395|-114.0784|baptist|5561 Old Hwy 93|Florence|MT|59833|(406) 273-2772|http://florencebaptistchurch.org
+w371501497|Dayspring Foursquare Church|46.6371|-114.0755|pentecostal|185 Westgate Way|Florence|MT|59833|(406) 273-4650|http://www.dayspring-church.org/
 w371517163|Saint Mary Catholic Church|46.5088|-114.0978|catholic|333 Charlos Street|Stevensville|MT|59870|(406) 777-5257|https://www.stmarymissionchurch.org/
 w371517165|Historic Saint Marys Mission|46.5091|-114.0977|catholic||Stevensville|MT|||https://www.saintmarysmission.org
-w371517169|Jesus Community Church|46.5086|-114.0909|nondenom||Stevensville|MT
-w371517172|Stevensville United Methodist Church|46.5100|-114.0900|methodist||Stevensville|MT
-w371605746|St. Stephan's Episcopal Church|46.5110|-114.0935|episcopal||Stevensville|MT
+w371517169|Jesus Community Church|46.5086|-114.0909|nondenom|318 College St|Stevensville|MT|59870|(406) 777-2710|http://www.youtube.com/churchjesuscommunity
+w371517172|Stevensville United Methodist Church|46.5100|-114.0900|methodist|216 College St|Stevensville|MT|59870|(406) 777-5443|http://www.steviumc.org/
+w371605746|St. Stephan's Episcopal Church|46.5110|-114.0935|episcopal|203 Main St|Stevensville|MT|59870|(406) 640-9871|https://stevensville-mt-episcopal.com
 w371608881|First Baptist Church of Stevensville|46.5082|-114.0921|baptist||Stevensville|MT
 w371626865|Stephensville Bible Chapel|46.5059|-114.0947|||Stevensville|MT
 w371629765|Calvary Baptist Church|46.4147|-114.1487|baptist||Victor|MT
 w371755028|Bitterroot Chapel of the Society of Saint Pius X|46.4152|-114.1542|catholic||Victor|MT
-w371755029|Bitterroot Valley Church of the Nazarene|46.4161|-114.1584|nazarene|803 5th Avenue|Victor|MT|59875
-w371755031|Victor Community Church|46.4169|-114.1506|nondenom||Victor|MT
-w371819504|Big Sky Christian Center|46.2806|-114.1651|||Hamilton|MT
+w371755029|Bitterroot Valley Church of the Nazarene|46.4161|-114.1584|nazarene|803 5th Avenue|Victor|MT|59875|(406) 642-3838|http://bitnaz.org/
+w371755031|Victor Community Church|46.4169|-114.1506|nondenom|258 Martin St S|Victor|MT|59875|(406) 642-3458
+w371819504|Big Sky Christian Center|46.2806|-114.1651||116 Bowman Rd|Hamilton|MT|59840|(406) 363-5000|https://reignfmg.com
 w572250220|Church of Christ|46.2546|-114.1662|churchofchrist||Hamilton|MT|||||w
-w642158064|First Baptist Church|46.0224|-114.1792|baptist||Darby|MT
-w653297757|Church at the Gates|46.8355|-114.0144|||Missoula|MT
-w810654829|Atonement Lutheran Church|46.8375|-114.0322|lutheran|2205 34th Street|Missoula|MT|59801
+w642158064|First Baptist Church|46.0224|-114.1792|baptist|107 W Missoula Ave|Darby|MT|59829|(406) 821-3234|http://www.firstbaptistdarby.org
+w653297757|Church at the Gates|46.8355|-114.0144||3821 Stephens Ave S|Missoula|MT|59801|(406) 549-3350|http://www.churchinmissoula.com/
+w810654829|Atonement Lutheran Church|46.8375|-114.0322|lutheran|2205 34th Street|Missoula|MT|59801|(406) 549-7792|http://atonementmissoulamt.org/
 w810897596|United Pentecostal Church|46.8396|-114.0373|pentecostal||Missoula|MT
-w817935807|Christian Life Center|46.8357|-114.0199||3801 South Russell Street|Missoula|MT|59801
-w818605359|Immanuel Lutheran Church|46.8492|-114.0110|lutheran|830 South Avenue West|Missoula|MT|59801
+w817935807|Christian Life Center|46.8357|-114.0199||3801 South Russell Street|Missoula|MT|59801|(406) 542-0353|https://www.missoulachurch.com/
+w818605359|Immanuel Lutheran Church|46.8492|-114.0110|lutheran|830 South Avenue West|Missoula|MT|59801|(406) 549-0736|http://www.imluchurch.org/
 w818605362|Seventh Day Adventist Church|46.8491|-114.0100|adventist|800 South Avenue West|Missoula|MT|59801
 w824692167|Saint Anthony Catholic Church|46.8622|-114.0015|catholic|217 Tremont Street|Missoula|MT|59801|(406) 543-3129|https://stacp.org/
 w832943252|Missoula Friends Meeting|46.8583|-114.0260|quaker|1861 South 12th Street West|Missoula|MT|59801|(406) 549-6276|https://www.quakercloud.org/cloud/missoula-friends-meeting
 w838329053|First Church of Christ, Scientist|46.8384|-114.0046|other|509 Southwest Higgins Avenue|Missoula|MT|59801
-w839145316|Christ Church Missoula|46.8495|-114.0532|reformed|3020 South Avenue West|Missoula|MT|59804
-w843295934|Elevate Church|46.8248|-114.0808|nondenom|4907 Blue Mountain Road|Missoula|MT|59804|||Su 10:30
+w839145316|Christ Church Missoula|46.8495|-114.0532|reformed|3020 South Avenue West|Missoula|MT|59804|(406) 529-3839
+w843295934|Elevate Church|46.8248|-114.0808|nondenom|4907 Blue Mountain Road|Missoula|MT|59804|(406) 251-6874|http://www.elevatemt.org/|Su 10:30
 w844411481|Life of Faith Church|46.9137|-114.0700||4455 West Broadway Street|Missoula|MT|59808||https://www.lifeoffaithchurch.com/
 w865736778|Crosspoint Community Church|46.8914|-114.1000|nondenom|7500 Mullan Road|Missoula|MT|59808|(406) 728-4910|https://www.crosspointmt.com/
-w888303611|Slavic Pentecostal Church of Missoula|46.9058|-114.1426|pentecostal|10275 Mullan Road|Missoula|MT|59808
+w888303611|Slavic Pentecostal Church of Missoula|46.9058|-114.1426|pentecostal|10275 Mullan Road|Missoula|MT|59808|(406) 543-6762|https://slavic-pentecostal-church-mt.hub.biz
 w958731013|Saint Francis of Assisi Catholic Church|46.2428|-114.1615|catholic|411 South 5th Street|Hamilton|MT|59840|(406) 363-1385|https://www.stfrancishamilton.org/|Sa 17:30; Su 07:30, 09:00
 w960606283|Saint Philip Benizi Mission|46.0216|-114.1746|catholic|312 East Miles Avenue|Darby|MT|59829|(406) 363-1385
 w960610341|Saint Joseph Catholic Mission|46.6288|-114.0831|catholic|224 Linder Street|Florence|MT|59833|(406) 777-5257

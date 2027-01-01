@@ -1,17 +1,17 @@
-n12199471120|Elvins Baptist Church|37.8368|-90.5349|baptist|202 West Elvins Boulevard|Park Hills|MO
-n12861117127|Holy Cross Lutheran Church|37.9788|-90.0446|lutheran||Sainte Genevieve|MO
-n12861533452|Doe Run Methodist Church|37.7438|-90.4958|methodist||Doe Run|MO
-n13014736501|Fredericktown United Methodist Church|37.5573|-90.2947|methodist|216 South Main Street|Fredericktown|MO|63645||https://www.fredericktownumc.org/|Su 09:00
+n12199471120|Elvins Baptist Church|37.8368|-90.5349|baptist|202 West Elvins Boulevard|Park Hills|MO|63601|(573) 431-1323|https://sites.google.com/site/elvinsbaptistchurch/
+n12861117127|Holy Cross Lutheran Church|37.9788|-90.0446|lutheran|200 Market St|Sainte Genevieve|MO|63670|(573) 883-5361|http://www.holycrossstegen.org/
+n12861533452|Doe Run Methodist Church|37.7438|-90.4958|methodist|3132 Hwy 221|Doe Run|MO|63637|(573) 783-1558
+n13014736501|Fredericktown United Methodist Church|37.5573|-90.2947|methodist|216 South Main Street|Fredericktown|MO|63645|(573) 783-2173|https://www.fredericktownumc.org/|Su 09:00
 n13459334601|Park Hills Assembly|37.8612|-90.5025||1104 N St Joe Dr|Park Hills|MO|63601|(314) 375-6341|https://parkhillsassembly.com/
 n13459340101|Restoration Worship Center|37.8781|-90.5082||6375 Eagle St|Desloge|MO|63628|(573) 327-8678|https://www.restorationworshipcenter-ph.org/
 n13607949257|Gospel Light Free Will Baptist|37.9172|-90.5214|baptist|7422 Stormy Lane|Bonne Terre|MO|63628|(573) 358-7837|https://www.gospellightfwbc.org/
 n14485798001|St Joseph Catholic Church|37.9242|-90.5541|catholic|15 St Joseph St|Bonne Terre|MO|63628|(573) 358-2112|https://saintjosephchurch.org/
 n14500963201|Orthodox Fellowship of Farmington|37.8674|-90.5289|orthodox|400 Brim St, Desloge|Desloge|MO|63601|(314) 536-3493|https://www.oca.org/DIRlisting.asp?SID=9&KEY=OCA-MW-DESNHV
-n151404579|Esther|37.8503|-90.4987|baptist||Leadington|MO
-n2164402852|The Bridge Community Church|37.8313|-90.4813|nondenom||Leadington|MO
+n151404579|Esther|37.8503|-90.4987|baptist|412 7th St|Leadington|MO|63601|(573) 431-1265|https://www.ebcfamilies.org/
+n2164402852|The Bridge Community Church|37.8313|-90.4813|nondenom|301 Lore Ln|Leadington|MO|63601|(573) 518-1131|http://www.bridgelife360.com/
 n358022281|Abernathy Chapel|37.0842|-90.1020|||Advance|MO
 n358023004|Antioch Church|37.2192|-90.1054|||Advance|MO
-n358023085|Apostolic Church of Jesus Christ|37.9831|-90.6701|pentecostal||Mineral Point|MO
+n358023085|Apostolic Church of Jesus Christ|37.9831|-90.6701|pentecostal|15559 State Hwy 47|Mineral Point|MO|63630
 n358023406|Balch Church|37.1545|-90.0143|||Advance|MO
 n358024009|Berrong Church|37.1342|-90.1337|||Advance|MO
 n358024208|Bethel Church|37.0898|-90.0329|||Brownwood|MO
@@ -24,7 +24,7 @@ n358025903|Camelite Church|37.3073|-90.9962|||Ellington|MO
 n358027475|Clubb Creek Church|37.2089|-90.0237|||Advance|MO
 n358028057|Corinth Church|37.1162|-90.2326|||Poplar Bluff|MO
 n358028164|Cowan Church|37.1725|-90.2281|||Advance|MO
-n358029981|Fairview Church|37.9109|-90.4154|||Farmington|MO
+n358029981|Fairview Church|37.9109|-90.4154|baptist|2011 Fairview Church Rd|Farmington|MO|63628|(573) 429-7330
 n358030478|Full Gospel Tabernacle|37.9589|-90.7393|pentecostal||Mineral Point|MO
 n358030615|Friendship Church|37.2577|-90.1311|||Marble Hill|MO
 n358030706|Full Gospel Church|37.3289|-90.5796|pentecostal||Des Arc|MO
@@ -56,25 +56,25 @@ n358044054|Trace Creek Church|37.3456|-90.1271|||Marquand|MO
 n358044294|Union Hill Church|37.1795|-90.0643|||Advance|MO
 n358044392|Unity Southern Baptist Church|37.9030|-90.6937|baptist||Mineral Point|MO
 n358047184|Millers Chapel|37.2862|-90.2140|||Marquand|MO
-n358047196|Moores Chapel|37.3648|-90.1568|||Marquand|MO
+n358047196|Moores Chapel|37.3648|-90.1568|baptist|1178 Madison 320|Marquand|MO|63655|(573) 238-4597
 n358047630|Lodi Nazarene Church|37.2553|-90.4535|nazarene||Greenville|MO
 n358047656|Hickory Grove Church|37.1609|-90.3471|||Greenville|MO
 n358047771|Point Pleasant Church|37.2462|-90.0490|||Marble Hill|MO
 n358052204|Lower Doe Run Church|37.1603|-90.8529|||Ellington|MO
 n358052367|Pine Valley Church|37.1434|-90.9901|||Ellington|MO
 n358052505|Yount Church|37.0659|-90.9101|||Van Buren|MO
-n358052719|Genevieve Church|37.8370|-90.2985|||Farmington|MO
-n358052723|Little Vine Church|37.8884|-90.3357|||Farmington|MO
+n358052719|Genevieve Church|37.8370|-90.2985|||Farmington|MO|63670|(573) 760-1289|http://www.fbcsg.com
+n358052723|Little Vine Church|37.8884|-90.3357|baptist|16341 MO-EE|Farmington|MO|63670|(573) 483-9242
 n358052730|Pleasant Hill Church|37.7689|-90.2685|||Farmington|MO
 n358052739|Salem Church|37.8826|-90.4054|||Farmington|MO
-n358052757|Three Rivers Baptist Church|37.8609|-90.4215|baptist||Farmington|MO
+n358052757|Three Rivers Baptist Church|37.8609|-90.4215|baptist|2026 State Rd Hh|Farmington|MO|63640|(573) 431-6904
 n358052869|Beulah Church|37.3298|-90.5026|||Des Arc|MO
-n358052969|Bates Creek Baptist Church|37.9025|-90.8196|baptist||Potosi|MO
-n358052979|Hopewell Union Church|37.8856|-90.7026|||Irondale|MO
+n358052969|Bates Creek Baptist Church|37.9025|-90.8196|baptist|10350 Bates Creek Church Rd|Potosi|MO|63664|(573) 438-3244|http://www.batescreekcamp.com
+n358052979|Hopewell Union Church|37.8856|-90.7026|nondenom|11203 Hopewell Rd|Irondale|MO|63660|(573) 436-2143|http://www.hopewellchurchofgod.net
 n358053025|Saint Lawrences Catholic Church|37.9656|-90.3054|catholic||Bloomsdale|MO
-n358053027|Our Lady Help of Christians Catholic Church|37.8945|-90.2123|catholic||Farmington|MO
-n358053028|Saint Josephs Catholic Church|37.9512|-90.1437|catholic||Sainte Genevieve|MO
-n358053036|Chestnut Ridge Baptist Church|37.7976|-90.3368|baptist||Farmington|MO
+n358053027|Our Lady Help of Christians Catholic Church|37.8945|-90.2123|catholic|13370 Highway 32|Farmington|MO|63670|(573) 883-3796|http://ourladys.com
+n358053028|Saint Josephs Catholic Church|37.9512|-90.1437|catholic|11824 Zell Rd|Sainte Genevieve|MO|63670|(573) 883-3481|http://www.stjzell.org/
+n358053036|Chestnut Ridge Baptist Church|37.7976|-90.3368|baptist|6460 State Highway 32|Farmington|MO|63640|(573) 756-3810|http://www.sbc.net/
 n358053047|Sacred Heart Catholic Church|37.8653|-90.0343|catholic||Sainte Genevieve|MO
 n358053048|Saline Baptist Church|37.7984|-90.0504|baptist||Perryville|MO
 n358054991|Copper Mines Church|37.6009|-90.3271|||Fredericktown|MO
@@ -83,10 +83,10 @@ n358055057|Pine Log Church|37.7584|-90.1835|||Farmington|MO
 n358055118|Saints Phillip and James Church|37.8781|-90.1240|||Sainte Genevieve|MO
 n358056265|Mount Hope Church|37.2570|-90.3312|||Greenville|MO
 n358056280|Zion Church|37.3062|-90.2576|||Marquand|MO
-n358056288|Big Creek Church|37.3420|-90.2876|||Marquand|MO
+n358056288|Big Creek Church|37.3420|-90.2876|baptist|1271 Madison 316|Marquand|MO|63655|(573) 944-6376|http://www.yoursfba.org/
 n358056292|Buckhorn Church|37.3312|-90.2859|||Marquand|MO
 n358056302|New Home Church|37.3667|-90.4382|||Fredericktown|MO
-n358056307|Oak Dale Church|37.3314|-90.3898|||Fredericktown|MO
+n358056307|Oak Dale Church|37.3314|-90.3898|baptist|13201 Highway 67|Fredericktown|MO|63964|(573) 783-3645|http://www.generalbaptist.com/
 n358056316|Rocky Grove Church|37.2745|-90.4934|||Des Arc|MO
 n358057005|New Salem Church|37.3495|-90.0057|||Marble Hill|MO
 n358063030|Baptist Church|37.5906|-90.0318|baptist||Sedgewickville|MO
@@ -102,7 +102,7 @@ n358063465|Carson Hill Church|37.0201|-90.6837|||Mill Spring|MO
 n358063504|Cedar Grove Church|37.7062|-90.8018|||Caledonia|MO
 n358063505|Cedar Grove Church|37.7406|-90.0082|||Perryville|MO
 n358063558|Church of God|37.8440|-90.7833|pentecostal||Caledonia|MO
-n358063561|Church of Jesus Christ|37.6028|-90.1298|||Fredericktown|MO
+n358063561|Church of Jesus Christ|37.6028|-90.1298||10375 Highway J|Fredericktown|MO|63775|(573) 547-5439
 n358063595|Community Church|37.1059|-90.2987|nondenom||Greenville|MO
 n358063614|Cornwall Church|37.5159|-90.2012|||Fredericktown|MO
 n358063638|Crossroads Church|37.1278|-90.3312|||Greenville|MO
@@ -113,14 +113,14 @@ n358063806|Fellowship Church|37.9618|-90.8485|||Potosi|MO
 n358063835|Free United Church|37.3803|-90.6037|||Annapolis|MO
 n358063836|Mine La Motte Church|37.6084|-90.2748|||Junction City|MO
 n358063850|Full Gospel Chapel|37.7062|-90.8157|pentecostal||Caledonia|MO
-n358063866|Glory Hill Church|37.9687|-90.8696|||Potosi|MO
+n358063866|Glory Hill Church|37.9687|-90.8696|pentecostal|17834 State Hwy AA|Potosi|MO|63664|(573) 438-6210|http://www.ag.org
 n358063886|Plainview Church|37.3914|-90.0123|||Marble Hill|MO
 n358063890|Grassy Hollow Church|37.9035|-90.9554|||Potosi|MO
 n358063942|Hazel Creek Church|37.8245|-90.9440|||Caledonia|MO
 n358064031|Ijams Hill Church|37.0156|-90.6543|||Mill Spring|MO
 n358064119|Kime Church|37.0581|-90.3984|||Greenville|MO
 n358064152|Lebanon Church|37.1928|-90.6179|||Piedmont|MO
-n358064165|Liberty Church|37.4548|-90.0918|||Marquand|MO
+n358064165|Liberty Church|37.4548|-90.0918|ucc|BCR 858|Marquand|MO|63655|(573) 270-1891
 n358064170|Liberty United Church|37.4470|-90.5765|||Annapolis|MO
 n358064185|Little Lake Creek Church|37.1381|-90.5048|||Greenville|MO
 n358064192|Little Vine Church|37.5112|-90.3979|||Fredericktown|MO
@@ -145,10 +145,10 @@ n358064571|Oak Grove Church|37.0906|-90.8079|||Mill Spring|MO
 n358064616|Ottery Church|37.6631|-90.9024|||Caledonia|MO
 n358064639|Peachtree Church|37.2139|-90.6401|||Des Arc|MO
 n358064679|Pine Hill Church|37.5753|-90.1094|||Fredericktown|MO
-n358064704|Pleasant Grove Church|37.7673|-90.8190|||Caledonia|MO
+n358064704|Pleasant Grove Church|37.7673|-90.8190|baptist|12609 Webster Rd|Caledonia|MO|63631|(636) 288-6104|https://sites.google.com/view/pleasant-grove-church/home
 n358064726|Pleasant Valley Church|37.4581|-90.0787|||Marquand|MO
 n358064810|Reagan Chapel|37.5503|-90.0307|||Sedgewickville|MO
-n358064841|Rhodes Chapel|37.4778|-90.1812|||Marquand|MO
+n358064841|Rhodes Chapel|37.4778|-90.1812|methodist|1952 Highway V|Marquand|MO|63645|(573) 783-9889
 n358064857|Rings Creek Church|37.1770|-90.5504|||Greenville|MO
 n358064899|Roland Church|37.1167|-90.8565|||Piedmont|MO
 n358064977|Shady Nook Church|37.0689|-90.7487|||Mill Spring|MO
@@ -158,7 +158,7 @@ n358065071|Spring Valley Church|37.5345|-90.1751|||Fredericktown|MO
 n358065087|Stouts Creek Church|37.5962|-90.6810|||Pilot Knob|MO
 n358065116|Tabernacle Church|37.5981|-90.5140|||Farmington|MO
 n358065133|Thomas Chapel|37.7475|-90.8696|||Caledonia|MO
-n358065180|Twin Oak Church|37.5967|-90.2513|||Fredericktown|MO
+n358065180|Twin Oak Church|37.5967|-90.2513|baptist|Co Rd 221|Fredericktown|MO|63645|(573) 783-5180|http://www.twinoakfwb.com/
 n358065200|Union Church|37.1806|-90.4462|||Greenville|MO
 n358065202|Old Union Church|37.3848|-90.0979|||Marquand|MO
 n358065206|Union Grove Church|37.1309|-90.4251|||Greenville|MO
@@ -170,7 +170,7 @@ n358065272|Walnut Grove Church|37.4409|-90.2148|||Marquand|MO
 n358065298|Wesley Chapel|37.1781|-90.3254|||Greenville|MO
 n358065299|Wesley Chapel|37.5287|-90.3835|||Fredericktown|MO
 n358065312|White Hollow Church|37.2106|-90.3851|||Greenville|MO
-n358065316|White Oak Grove Church|37.9101|-90.9079|||Potosi|MO
+n358065316|White Oak Grove Church|37.9101|-90.9079|baptist|10111 Whistle Rd|Potosi|MO|63664|(636) 297-5060|http://www.whiteoakgrovebaptistchurch.org/
 n358065319|Whitewater Church|37.6309|-90.0862|||Fredericktown|MO
 n358065390|Twelvemile Church|37.4053|-90.3162|||Fredericktown|MO
 n358065508|Cedar Bottom Church|37.5037|-90.4460|||Fredericktown|MO
@@ -188,57 +188,278 @@ n358065912|Shetley Creek Church|37.3945|-90.2440|||Marquand|MO
 n358066035|Lost Creek Church|37.9226|-90.9863|||Potosi|MO
 n358066813|Mount Pisgah Church|37.3767|-90.3954|||Fredericktown|MO
 n358066863|Assembly of God Church|37.7120|-90.6168|pentecostal||Iron Mountain|MO
-n358066869|Aulsbury Chapel|37.9434|-90.4007|||Farmington|MO
+n358066869|Aulsbury Chapel|37.9434|-90.4007||5248 Aulsbury Chapel Rd|Farmington|MO|63628|(573) 358-3462
 n358066911|Bible Chapel|37.8192|-90.4540|||Farmington|MO
 n358067044|Wachita Church|37.6665|-90.4746|||Farmington|MO
 n358067168|Happy Grove Church of God|37.9484|-90.6393|pentecostal||Bonne Terre|MO
-n358068081|Marvin Chapel|37.9306|-90.4551|||Bonne Terre|MO
-n358068646|Providence Church|37.9312|-90.6146|||Bonne Terre|MO
-n358068755|Russell Chapel|37.8862|-90.4748|||Park Hills|MO
-n358068932|Silver Springs Church|37.9987|-90.5096|||Bonne Terre|MO
+n358068081|Marvin Chapel|37.9306|-90.4551|methodist|4003 Hwy K|Bonne Terre|MO|63628|(573) 358-7820
+n358068646|Providence Church|37.9312|-90.6146|baptist|539 State Highway 47|Bonne Terre|MO|63628|(573) 358-1060|https://providencebt.com/
+n358068755|Russell Chapel|37.8862|-90.4748|||Park Hills|MO|63628
+n358068932|Silver Springs Church|37.9987|-90.5096|baptist|9605 Berry Rd|Bonne Terre|MO|63628|(573) 358-5218
 n358068976|Stono Union Church|37.7056|-90.5554|||Farmington|MO
 n358069328|Brightstone Community Church|37.6607|-90.4116|nondenom||Farmington|MO
 n358069400|Crossroads Church|37.6853|-90.2682|||Farmington|MO
-n358069439|Pendleton Church|37.7426|-90.4876|||Doe Run|MO
-n358070017|Primrose Temperance Missionary Baptist Church|37.9914|-90.5657|baptist||Bonne Terre|MO
+n358069439|Pendleton Church|37.7426|-90.4876|baptist|3388 Hildebrecht Rd|Doe Run|MO|63637|(573) 760-0204
+n358070017|Primrose Temperance Missionary Baptist Church|37.9914|-90.5657|baptist|9308 MO-E|Bonne Terre|MO|63628|(573) 358-2648
 n358070037|Saint Annes Catholic Church|37.9735|-90.3892|catholic||Farmington|MO
 n358070059|Sacred Heart Catholic Church|37.8481|-90.5248|catholic||Park Hills|MO
 n358070064|Saint Francois Missionary Baptist Church|37.7787|-90.5193|baptist||Farmington|MO
-n358070110|Oak Grove Free Will Baptist Church|37.8389|-90.4893|baptist||Leadington|MO
-n358070155|Libertyville Christian Church|37.7053|-90.2887|||Farmington|MO
+n358070110|Oak Grove Free Will Baptist Church|37.8389|-90.4893|baptist|218 Woodlawn Dr|Leadington|MO|63601|(573) 431-3860|https://fellowshipfwbc.org
+n358070155|Libertyville Christian Church|37.7053|-90.2887|methodist|7776 Highway DD|Farmington|MO|63640|(573) 535-4015|http://www.umc.org
 n358084241|Shirley Union Church|37.9148|-90.9179|||Potosi|MO
 n358084362|Sunlight Church|37.7787|-90.8999|||Caledonia|MO
 n358084394|United Methodist Church|37.9420|-90.7265|methodist||Mineral Point|MO
 n358084396|Church of Jesus Christ|37.9645|-90.7374|||Mineral Point|MO
 n358084397|Cadet Baptist Church|37.9876|-90.6821|baptist||Mineral Point|MO
-n358084401|Stoney Point Missionary Baptist Church|37.8781|-90.6623|baptist||Irondale|MO
+n358084401|Stoney Point Missionary Baptist Church|37.8781|-90.6623|baptist|13129 Old 8 E|Irondale|MO|63660|(573) 562-7036
 n358084402|Hopewell Church of God|37.8881|-90.7007|pentecostal||Irondale|MO
-n4709190085|Saint Marie du Lac|37.5959|-90.6291|catholic||Ironton|MO|63650
-n4709190086|Arcadia Valley United Methodist Church|37.5948|-90.6307|methodist||Ironton|MO|63650
+n4709190085|Saint Marie du Lac|37.5959|-90.6291|catholic|350 S Main St|Ironton|MO|63650|(573) 546-2611
+n4709190086|Arcadia Valley United Methodist Church|37.5948|-90.6307|methodist|521 W Park Dr|Ironton|MO|63650|(573) 546-7985|http://www.avchapel.org/
 n9320002021|Love & Purity Ministry|37.1465|-90.4882|other|5027 County Road 380|Patterson|MO|63956
+o101075245921437|Redeemer Lutheran Church|37.9333|-90.7826|lutheran|312 E High St|Potosi|MO|63664|(573) 438-7161
+o102521827183612|Liberty Baptist Church|37.7857|-90.8471|baptist|14014 State Highway C |Belgrade|MO|63622|(573) 766-5367
+o104381912711842|Bismarck United Methodist Church|37.7698|-90.6222|methodist|906 Mulberry St|Bismarck|MO|63624|(573) 734-2221|https://give.tithe.ly/
+o109537058820075|D J Edwards Ministries|37.8514|-90.4978||507 Dix Ave|Park Hills|MO|63601|(573) 431-9200|http://theriverworshipcenter.org
+o109780157954829|Bismarck Assembly of God Church|37.7711|-90.6237|pentecostal|702 Veterans Dr|Bismarck|MO|63624|(573) 734-2479|http://www.bismarckfirstassembly.org/
+o110157380265488|Crossroads 1st Church of God|37.6661|-90.2457|pentecostal|8200 Old Jackson Rd|Fredericktown|MO|63645
+o110473042840315|First Baptist Church|37.1645|-90.6881|baptist|1325 N Main St|Piedmont|MO|63957|(573) 223-7322|http://fbctyler.org
+o11077945081281|Immanuel Lutheran Church|37.6263|-90.6413|lutheran|301 Zeigler St|Pilot Knob|MO|63650|(573) 546-2373|http://en.wikipedia.org/wiki/index.html
+o111173314416458|Lakewood Baptist Church|37.9165|-90.9456|baptist|10177 State Hwy AA|Potosi|MO|63664|(573) 438-8812
+o112088586815918|Faith Family Worship Center|37.5679|-90.2779||600 Sargent Dr|Fredericktown|MO|63645|(573) 783-6680
+o11259311588324|New Life Church-Farmington|37.8425|-90.4710||3787 College Rd|Farmington|MO|63640|(573) 431-4070|http://newlifeagchurch.org/
+o114112036915841|First Baptist Church|37.5575|-90.2933|baptist|115 E College Ave|Fredericktown|MO|63645|(573) 783-6322|http://www.firstbaptistfredericktown.org/
+o114283985438381|Alive in Christ Church|37.1430|-90.7028||112 Lane Ave|Piedmont|MO|63957|(573) 223-2882
+o114291198236733|Doe Run First Baptist Church|37.7419|-90.4992|baptist|3067 Missouri W|Doe Run|MO|63637|(573) 756-1117
+o116350113826606|Knob Lick Church of God|37.6762|-90.3651|pentecostal|6018 Highway Dd|Farmington|MO|63640|(573) 756-5996|http://www.churchofgod.cc
+o116706834260222|Reagan's Chapel United Methodist Church|37.5382|-90.0814|methodist||Patton|MO
+o117609837497770|Church of God of Prophecy|37.5565|-90.2871|pentecostal|502 Franklin St|Fredericktown|MO|63645|(573) 783-3113|https://www.hacogop.org/
+o121126631894935|Potosi Community Church|37.9497|-90.7801|nondenom|10193 Riverton Rd|Potosi|MO|63664|(573) 438-2710|https://www.potosichurchcommunity.com/
+o125058568651055|Faith Christian Church|37.1566|-90.6943||303 N Main St|Piedmont|MO|63957|(573) 223-7112
+o125182414128950|Evangel Baptist Church|37.2048|-90.4203|baptist|202 Sycamore Dr|Silva|MO|63964|(573) 413-4403
+o1254180949424|Purpose Church|37.7670|-90.4560||4024 Hwy 221|Farmington|MO|63640|(573) 440-0945|https://tithe.ly/give
+o126034845170275|St Paul's Episcopal Church|37.5998|-90.6269|episcopal|106 N Knob St|Ironton|MO|63650|(573) 546-2397|http://www.episcopalchurch.org/parish/st-pauls-episcopal-church-ironton-mo
+o12648490763664|Grace Gospel Church|37.7733|-90.4295||504 Yale Ave|Farmington|MO|63640|(314) 605-3671
+o127167930180883|Harvest Full Gospel Church|37.2928|-90.6319|pentecostal|59219 MO-49|Des Arc|MO|63636|(573) 598-1130
+o127910578278586|Coppermines Freewill Baptist Church|37.6009|-90.3275|baptist|1300 Madison 220 # 1300|Fredericktown|MO|63645|(573) 783-2723
+o129753965198835|Twelve Mile Baptist Church|37.4054|-90.3163|baptist|10103 U.S. Hwy 67|Fredericktown|MO|63645
+o12987166692109|Cobalt Village Grace Community Church|37.5463|-90.2866|nondenom|1010 Marlowe St|Fredericktown|MO|63645|(573) 944-1466
+o129888810366799|Esther United Methodist Church|37.8502|-90.4977|methodist|501 Jefferson St|Park Hills|MO|63601|(573) 431-2262|http://www.umc.org
+o133524576013123|Grace Lutheran Church|37.1553|-90.6944|lutheran|114 E Green St|Piedmont|MO|63957|(573) 223-7545|http://gracelutheranchurch.com
+o133622424852136|Bethany Baptist Church in Ironton|37.6111|-90.6269|baptist|355 County Road 42|Ironton|MO|63650|(573) 546-6266
+o135550720972145|Victory Worship Center|37.9233|-90.5449||530 Benham St|Bonne Terre|MO|63628|(573) 358-7880|https://www.victorybonneterre.org/
+o136738349297285|Abundant Life Family Church|37.7664|-90.4595||3954 Hwy 221|Farmington|MO|63640|(573) 756-7949|https://give.tithe.ly/
+o139438209349285|Springtown Baptist Church|37.9232|-90.7536|baptist|10065 Vintage Rd|Mineral Point|MO|63660|(573) 438-3917
+o139843121539067|St Matthew Lutheran Church|37.9176|-90.5456|lutheran|340 Summit St|Bonne Terre|MO|63628|(573) 358-3105|http://stmatthewbt.com/
+o139956779373321|Unity Christ Center|37.7777|-90.4058||1101 Sainte Genevieve Ave|Farmington|MO|63640|(573) 756-7810|http://unity-farmington.org/
+o140612065651220|Twin Oaks Church|37.5832|-90.2745||1688 Madison 217|Fredericktown|MO|63645|(573) 783-6798
+o141170371312059|First Baptist Church|37.9636|-90.0540|baptist|101 Basler Dr|Ste Genevieve|MO|63670|(573) 883-2274|http://www.onewayonline.com/
+o141203792394674|Sunny View Church of Christ|37.7464|-90.4281|churchofchrist|2801 State Rte H|Farmington|MO|63640|(573) 756-5925|http://sunnyview.churchofchrist.info
+o143063604526633|First Baptist Church of Irondale|37.8341|-90.6770|baptist|107 Cherry St|Irondale|MO|63648|(573) 749-3515|http://www.fbcirondale.com/
+o143627748737301|Calvary Church|37.5641|-90.2447||1725 E Highway 72|Fredericktown|MO|63645|(573) 783-5731|http://www.mycalvary.cc/
+o144691913442363|Fresh Anointing United Pentecostal Church|37.5487|-90.2984|pentecostal|301 Delmar St|Fredericktown|MO|63645|(573) 783-2220|https://www.freshanointingupc.org/
+o144768070177537|Rose of Sharon Apostolic Church|37.9509|-90.7534|pentecostal||Potosi|MO||(573) 854-2869|http://roseofsharon0238.wix.com/rosac
+o144893128517831|Gospel Trinity|37.6469|-90.6630||3431 Co Rd 6|Ironton|MO|63650|(417) 483-6116|http://www.pcg.org
+o14765901576419|Patterson Baptist Church|37.1953|-90.6176|baptist|990 Wayne 312|Patterson|MO|63956|(573) 440-3237
+o148284049997577|New Beginnings Worship Centre|37.8526|-90.4252||4665 Highway O|Farmington|MO|63640|(573) 218-2931|https://www.linkedin.com/in/tim-morgan-49879929
+o151409431085429|Greenville Baptist Church|37.1273|-90.4472|baptist|124 Oak St|Greenville|MO|63944|(573) 224-3191|https://www.psbcgreenville.org
+o152694561414867|Leadwood First Baptist Church|37.8630|-90.5933|baptist|905 Hoffman St|Leadwood|MO|63653|(573) 562-7404
+o152916074999227|Farmington Church of the Nazarene|37.7877|-90.4156|nazarene|801 N Middle St|Farmington|MO|63640|(573) 756-6277|http://www.farmingtonnaz.com/
+o154293925391201|Happy Zion General Baptist Church|37.3618|-90.6976|baptist|211 Allen St|Annapolis|MO|63620|(573) 604-4007
+o154564604003288|Flat River Church of Christ|37.8529|-90.5136|churchofchrist|220 Crane St|Park Hills|MO|63601|(573) 431-2366|http://parkhillscoc.com/
+o156228145576702|Hurryville Free Will Baptist Church|37.8433|-90.4583|baptist|5345 Hurryville Rd|Farmington|MO|63640|(573) 431-5525|https://www.chamberofcommerce.com/farmington-mo/baptist-churches
+o157510336180321|Arcadia Valley Community Church|37.6214|-90.6456|nondenom|114 St Mary St|Pilot Knob|MO|63663|(573) 546-6110|http://bio.site/avcc
+o158323324355256|New Hope Baptist Church|37.1776|-90.4630|baptist|200 Wayne Ave|Silva|MO|63964|(573) 224-3654
+o159469936341485|Parkland Chapel|37.7679|-90.3955||1260 E Karsch Blvd|Farmington|MO|63640|(573) 701-9510|https://linktr.ee/parklandchapel
+o160139353470448|Open Door Baptist Church|37.8740|-90.5121|baptist|202 N State St|Desloge|MO|63601|(573) 315-5288|http://www.odbc-mo.org/
+o161223228416888|Marquand First Baptist Church|37.4299|-90.1686|baptist||Marquand|MO||(573) 944-4356|http://www.yoursfba.org/
+o161555553415308|Leadwood United Methodist Church|37.8652|-90.5913|methodist|201 Church St|Leadwood|MO|63653|(573) 562-7050|http://www.umc.org
+o161923748592070|Potosi Full Gospel Church|37.9444|-90.7840|pentecostal|402 Clara Ave|Potosi|MO|63664
+o163752083778798|Lively Stone Tabernacle|37.8744|-90.5258||404 N Grant St|Desloge|MO|63601|(573) 431-3635|https://www.instagram.com/livelystonetabernacle/
+o16673031446911|Vulcan Assembly of God|37.3218|-90.6705|pentecostal|56010 MO-49|Vulcan|MO|63675|(573) 598-3398|http://www.vulcanassembly.org/
+o167272848802890|Corner Stone Tabernacle|37.5654|-90.2922||400 N Mine la Motte St|Fredericktown|MO|63645|(573) 783-2448|http://www.cornerstonetabernacle.com/index2.php
+o169844824277675|St Paul's Lutheran Church|37.6024|-90.6278|lutheran|101 E Dent St|Ironton|MO|63650|(573) 546-2171|http://stpaulsfallschurch.org
+o174099165966631|First Presbyterian Church|37.8585|-90.5046|presbyterian|1000 N Saint Joe Dr|Park Hills|MO|63601|(573) 431-3135
+o174344794911059|3 Crosses Cowboy Church|37.8516|-90.4265||4560 Hwy O|Farmington|MO|63640|(573) 880-9317
+o174731155754312|Old Paths Missionary Baptist Church|37.4994|-90.3097|baptist|1050 Madison St #9450|Fredericktown|MO|63645
+o17763767123545|Pleasant Hill Christian Church|37.9869|-90.8505||10085 Pleasant Hill Rd|Potosi|MO|63664|(573) 438-0551|http://www.ph-cc.org/
+o178364777037699|Annapolis First Baptist Church|37.3602|-90.6933|baptist|407 E 2nd St|Annapolis|MO|63620|(573) 598-3343|http://www.annapolisfbc.com/
+o179977439274156|St Paul Lutheran Church|37.7799|-90.4141|lutheran|609 E Columbia St|Farmington|MO|63640|(573) 756-7872|http://www.stpaulfarmington.com
+o180622802814443|Mount Pleasant United Baptist|37.6931|-90.7618|baptist|4427 County Road 72|Belleview|MO|63623|(573) 269-1006
+o183455465365216|Palmore General Baptist Chapel|37.2088|-90.0581|baptist|HWY H & COUNTY ROAD 538|Marble Hill|MO|63764
+o185376203635588|First Assembly of God Church|37.4359|-90.9600|pentecostal|2124 MO-21|Centerville|MO|63633|(573) 648-2383
+o185999395239674|New Heights Church|37.8297|-90.4648||4982 Flat River Rd|Farmington|MO|63640|(573) 327-8001|http://gotonewheights.com/
+o186268580506830|First Church of the Nazarene|37.6044|-90.6281|nazarene|423 N Main St|Ironton|MO|63650|(573) 546-2321|http://nazarene.org/
+o188197381162637|Belgrade First Church of God|37.7876|-90.8528|pentecostal|14380 State Hwy C|Belgrade|MO|63622|(573) 766-5663
+o19016333023682|Pine Valley Full Gospel Church|37.8584|-90.7637|pentecostal|15306 S State Highway 21|Potosi|MO|63664|(573) 436-1817
+o192079760737034|Peachtree General Baptist Church|37.1545|-90.6957|baptist|RR 2|Piedmont|MO|63957|(573) 223-4093
+o192093395309404|Emmanuel Baptist Church|37.7422|-90.5017|baptist|3041 2nd St|Doe Run|MO|63637|(573) 756-6979|http://ebcdoerun.com/
+o19222932704311|First Baptist Church|37.7704|-90.6244|baptist|1017 Spruce St|Bismarck|MO|63624|(573) 734-2610|https://bismarckfbc.org/
+o196283405017696|Flat River Christian Church|37.8501|-90.5212||15 N Coffman St|Park Hills|MO|63601|(573) 747-9571|http://flatriverchristianchurch.online/
+o196413283692764|Church of Christ|37.5486|-90.2957|churchofchrist|112 Delmar St|Fredericktown|MO|63645|(573) 783-3622|http://church-of-christ.org
+o197198538808175|Farmington Crestview Seventh-day Adventist Church|37.7489|-90.4250|adventist|2867 State Rte H|Farmington|MO|63640|(573) 756-6848|https://www.crestviewsda.org/
+o19744889185274|Sonrise Baptist Church|37.9293|-90.5411|baptist|454 Berry Rd|Bonne Terre|MO|63628|(573) 358-4302|http://sonrisebaptist.church/
+o197467264477206|Church of the Narrow Gate|37.9204|-90.5562||301 S Division St|Bonne Terre|MO|63628
+o198120532259074|First Baptist Church of Farmington|37.7824|-90.4240|baptist|210 N A St|Farmington|MO|63640|(573) 756-4654|http://www.farmingtonfbc.org/
+o200448500849559|AV Chapel Youth|37.5940|-90.6281||472 S Main St|Ironton|MO|63650|(573) 604-3275|https://avchapel.com/
+o203837768925554|Penuel Fellowship Church|37.5948|-90.5653||72 Killarney Dr|Ironton|MO|63650|(573) 546-7159
+o203871266621340|First Baptist Church of Desloge|37.8774|-90.5214|baptist|411 N Harding St|Desloge|MO|63601|(573) 431-2926|http://www.fbcdesloge.net/
+o206225218858120|True Life Family Church|37.8495|-90.5156||3 Crane St|Park Hills|MO|63601|(314) 210-9021
+o206897805514017|Black River Baptist Church|37.5297|-90.9392|baptist|43 Co Rd 818|Black|MO|63625|(573) 269-4689
+o207577375246794|FUSE Special Needs Ministry|37.8254|-90.5582||1925 MO-32|Park Hills|MO|63601|(573) 431-3266|http://www.reapnow.org/
+o20817727274756|All Saints Episcopal Church|37.7751|-90.4374|episcopal|1151 W Columbia St|Farmington|MO|63640|(573) 756-3225|http://allsaintsepiscopalbayside.org
+o209653015030026|Marble Creek United Baptist Church|37.5044|-90.6029|baptist|16277 State Hwy E|Arcadia|MO|63621|(573) 546-3741
+o21137295162722|Church of Christ|37.1600|-90.6921|churchofchrist|109 Oak St|Piedmont|MO|63957|(573) 223-7727|http://www.churches-of-christ.net
+o213278004905159|1st Free Will Baptist Church of Park Hills|37.8499|-90.5090|baptist|300 Emerson St|Park Hills|MO|63601|(573) 327-9708|https://www.1stfreewillbaptist.church/
+o214923665920965|Breton Creek Baptist Church|37.9494|-90.7822|baptist|10161 Simmental Ln|Potosi|MO|63664|(573) 438-1072
+o215190138363805|Lil Country Church of Mineral Point MO|37.9419|-90.7264||302 Main St|Mineral Point|MO|63660
+o216839869854436|First Steps Church Of God|37.7823|-90.4139|pentecostal|306 N Carleton St|Farmington|MO|63640|(573) 756-4204|https://1ststepsdaycare.com
+o218245296755473|First Baptist Church|37.8517|-90.5194|baptist|12 Coffman St|Park Hills|MO|63601|(573) 431-3576|http://www.fbcparkhills.com/
+o219032443372190|Lesterville First Baptist Church|37.4527|-90.8447|baptist|237 Center St|Lesterville|MO|63654|(573) 637-2446|http://familybaptistchurch.org
+o219867961507343|Open Door House of Prayer|37.4276|-90.6989||47000 MO-49|Annapolis|MO|63620|(573) 598-3588|http://www.opendoorhpc.com
+o220384903692017|Jesus Church|37.5557|-90.2958||401 Park Dr|Fredericktown|MO|63645|(573) 366-9561
+o223997422109424|HOPE Church of Caledonia|37.7761|-90.8283|pentecostal|10359 State Highway BB|Caledonia|MO|63631|(573) 779-3561|http://www.HopeInCaledonia.com/
+o224610924119049|Grace Bible Church|37.9667|-90.1604|nondenom|10777 Tri-Acre Ln|Ste Genevieve|MO|63670|(573) 608-0763|https://gracebaptistchurchstegenevieve.blogspot.com
+o225595384429669|Blessed Hope Baptist Church|37.7625|-90.4472|baptist|1710 Doubet Rd|Farmington|MO|63640|(573) 366-6966|https://blessedhopebc.org/
+o226306527070153|First Baptist Church|37.2392|-90.9687|baptist|300 S 2nd St|Ellington|MO|63638|(573) 663-7430|http://fbcellington.com/
+o228391981005256|Life Church Farmington|37.7560|-90.4228||3053 State Rte H|Farmington|MO|63640|(573) 756-9101|http://www.lifechurchfarmington.com/
+o22909765585458|Grace Family Outreach Church|37.8452|-90.5066||521 E Main St|Park Hills|MO|63601|(573) 330-8451|http://www.gfo-parkhills.com/
+o229483695064492|Flat River Church of God|37.8487|-90.5086|pentecostal|400 Houser St|Park Hills|MO|63601|(573) 327-8053|https://www.churchofgod.org/
+o229815492443155|Hope Church|37.9680|-90.0579||30 Triangle Dr|Ste Genevieve|MO|63670|(573) 883-0063|http://hopechurchstegen.net/
+o232692540812393|St Joseph Catholic Church|37.7801|-90.4152|catholic|10 N Long Ave St|Farmington|MO|63640|(573) 756-4250|http://stjosephfarmington.com/
+o233998022208533|Bismarck Free Will Baptist Church|37.7672|-90.6262|baptist|1001 Walnut St|Bismarck|MO|63624|(573) 734-2880
+o234372924391799|Mercy and Truth Ministries|37.9246|-90.5370||14 Northwood Dr|Bonne Terre|MO|63628|(314) 560-7817
+o235921739012505|Frankclay Nazarene Church|37.8599|-90.6153|nazarene|583 Grand Ave|Park Hills|MO|63601|(573) 562-2728|http://www.nazarene.org/
+o236925227817868|Covenant Bible Church|37.8338|-90.4205|nondenom|5165 Highway D|Farmington|MO|63640|(573) 713-2533|http://ReforgedinJoy.com/
+o23837346801699|Belgrade Methodist Church|37.7881|-90.8556|methodist|14540 State Highway C|Belgrade|MO|63622|(573) 766-5371|https://www.instagram.com/belgrademethodist
+o239586350202118|Ste Genevieve Catholic Church Ste Genevieve|37.9791|-90.0472|catholic|20 N 4th St|Ste Genevieve|MO|63670|(573) 883-2731|https://www.stegenevieveparish.com
+o241431069581307|Methodist Parsonage|37.5519|-90.2959|methodist|701 Farrar St|Fredericktown|MO|63645|(573) 783-2173
+o2415823860779|United Assembly of God|37.8631|-90.5598|pentecostal|1789 Old Hwy 8|Park Hills|MO|63601|(573) 431-1003|http://www.ag.org
+o241884961632508|First Assembly of God|37.2402|-90.9662|pentecostal|435 College Ave|Ellington|MO|63638|(573) 663-7190|http://www.ourchurch.com/member/e/EllingtonAG
+o242018094572560|New Life Fellowship Sbc|37.7807|-90.4226||115 W Columbia St|Farmington|MO|63640|(573) 760-9460|http://www.newlifeassemblyofgod.org/
+o243172651242435|Parkview Free Will Baptist-Desloge|37.8705|-90.5316|baptist|400 W Chestnut St|Desloge|MO|63601|(573) 431-4787
+o243230681090886|Eastside Church of God|37.8627|-90.5880|pentecostal|905 East St|Leadwood|MO|63653|(573) 562-7762|https://www.churchofgod.org/
+o244266095099312|Fredericktown Church of the Nazarene|37.4889|-90.3176|nazarene|1252 State Hwy C|Fredericktown|MO|63645|(573) 944-3130|http://www.monaz.org/
+o245412603797943|Copper Mines FWB Church|37.6067|-90.3153|baptist||Fredericktown|MO||(573) 561-4741
+o245936072575583|Grace United Methodist Church, Greenville, MO|37.1271|-90.4493|methodist|303 Maple St|Greenville|MO|63944
+o246900113555208|Oak Hill Chapel & Intelligent Design Resource Center|37.9802|-90.4217|nondenom|4685 Highway Y|Valles Mines|MO|63087|(573) 358-7909|http://www.oakhillchapel.com/
+o249914911119684|New Life Apostlic Church|37.6264|-90.6450||314 Tilden St|Pilot Knob|MO|63663|(573) 432-2041
+o250049455001670|Thrive Church|37.5535|-90.2942||505 S Main St|Fredericktown|MO|63645|(573) 561-4758|http://thrivechurch.life/
+o251031754947040|Dogwood Chapel|37.9997|-90.5380||9696 E Lakeview Dr|Bonne Terre|MO|63628|(314) 556-8242
+o252875841289560|Open Heart Assembly|37.7999|-90.4194||1803 N Washington St|Farmington|MO|63640|(573) 756-6444|http://www.openheartassembly.org/
+o25315956119855|Providence Baptist Church|37.9311|-90.6059|baptist|539 State Highway 47|Bonne Terre|MO|63628|(573) 358-1060|http://musingupchurch.blogspot.com/
+o25413142819403|First Baptist Church|37.4340|-90.9558|baptist|2356 Buford St N|Centerville|MO|63633|(573) 648-2393
+o255119642262031|Brushy Bible Baptist Church|37.7413|-90.0683|baptist|26510 Holmes Rd|St Mary|MO|63673|(573) 605-2654
+o255520538216246|Second Baptist Church Of EBT|37.9227|-90.5268|baptist|2490 Warren St|Bonne Terre|MO|63628|(573) 358-7812|http://2ndbaptistchurch.com
+o255524022280314|Higdon Christian Church|37.5929|-90.1680||2148 Madison 257|Fredericktown|MO|63645|(573) 366-9561
+o256027400572119|Faith Cowboy Church|37.8725|-90.5010||6108 E Outer Rd|Desloge|MO|63601|(573) 431-4288|http://www.faithcowboychurch.faith/
+o260859222444243|Leadwood First Church of God|37.8625|-90.5933|pentecostal|205 10th St|Leadwood|MO|63653|(573) 562-7022|http://www.cggc.org/
+o262199523663073|Desloge United Methodist Church|37.8663|-90.5213|methodist|800 S Grant St|Desloge|MO|63601|(573) 431-1286|http://www.umc.org/
+o26349750683831|Gods Country Cowboy Church|37.5709|-90.3206|||Fredericktown|MO|63645|(573) 768-5694
+o266684591174109|Big Creek Baptist Church|37.3425|-90.3019|baptist|1271 Madison 316|Marquand|MO|63655|(573) 944-6376|http://www.yoursfba.org/
+o267309973401533|New Beginnings Full Gospel|37.9224|-90.7510|pentecostal|11253 Spring Town Rd|Mineral Point|MO|63660|(573) 438-7771
+o267543078185450|New Offenburg First Baptist Church|37.9081|-90.1991|baptist|General Delivery|Ste Genevieve|MO|63670|(573) 547-2997
+o267933858111244|The River Worship Centre|37.8680|-90.5917||300 Main St|Leadwood|MO|63653|(573) 327-9460|https://www.theriverworshipcenter.org
+o269392547403748|Frankclay Assembly of God Church|37.8576|-90.6188|pentecostal|496 Highway M|Park Hills|MO|63601|(573) 562-2630
+o269600806881606|Grace Church of the Heartland|37.5695|-90.3348||1835 MO-72|Fredericktown|MO|63645|(573) 783-9875|http://www.findinggracechurch.com/
+o271714757969275|First Baptist Church of Iron Mountain|37.6929|-90.6393|baptist|1284 Iron Mountain Cemetery Rd|Ironton|MO|63650|(573) 734-2451
+o271821023767822|First Baptist Church of DeLassus|37.7628|-90.4550|baptist|4086 2nd St|Farmington|MO|63640|(573) 756-6710|https://sites.google.com/site/delassusfbc
+o272769068831480|Reviving Hope Church|37.9428|-90.7974||10121 W State Highway 8|Potosi|MO|63664|(573) 438-2902|http://www.revivinghopechurch.com/
+o274737549360711|Faith Baptist Church|37.7962|-90.4045|baptist|625 Burks Rd|Farmington|MO|63640|(573) 756-1908|https://fbcmo.com/
+o275025417462760|Grace Christian Fellowship|37.5867|-90.6299||103 S Main St|Arcadia|MO|63621|(573) 546-2904|https://avgcf.com/
+o275074221236187|Church of God at Doe Run|37.7294|-90.5189|pentecostal|2004 Old Vandergriff Rd|Doe Run|MO|63637
+o275184849585617|FBC Bismarck Youth Group|37.7702|-90.6244||1017 Spruce St|Bismarck|MO|63624||http://www.fbcbismarck.com/youth
+o27567871660072|The Bridge - Bonne Terre|37.9224|-90.5577|disciples|47 W Johnson St|Bonne Terre|MO|63628|(573) 358-3174|http://www.bridgelife360.com/
+o276033347441283|Sturdivant Baptist Church|37.0504|-90.0139|baptist|State Hwy V|Sturdivant|MO|63782
+o277922897584081|River Christian Center|37.9335|-90.7786||506 Austin St #17|Potosi|MO|63664|(573) 438-6040|http://www.theriverchristiancentre.org
+o278199702990470|Jesus Worship Center|37.7687|-90.4212|||Farmington|MO|63640|(573) 631-5752
+o278405287048064|Grace Fellowship PCA|37.8625|-90.4942|presbyterian|1414 Jennings Rd|Park Hills|MO|63601|(573) 212-7637|http://www.gracepresfellowship.org/
+o280492730152212|Yount Memorial General Baptist Church|37.0283|-90.9155|baptist|Highway 34|Van Buren|MO|63965
+o28051035945232|Patton United Methodist Church|37.5080|-90.0573|methodist|Hwy 51 & Co Rd 876|Patton|MO|63662
+o29098444996598|Community Christian Church|37.7865|-90.4133||700 N Carleton St|Farmington|MO|63640|(573) 756-2658
+o29269217855282|W D Snyder|37.5553|-90.2895||312 Henry St|Fredericktown|MO|63645|(573) 783-6418
+o30476889002685|GraceWay Ministries|37.8289|-90.4671||5006 Flat River Rd|Farmington|MO|63640|(573) 327-8660|https://www.gracewayconnect.com/
+o32323724596933|Pentecostal Church Of God|37.7873|-90.8439|pentecostal|10219 Eaton St|Belgrade|MO|63622|(573) 766-5386
+o33107916565926|Trinity Lutheran Church|37.5555|-90.3061|lutheran|601 Kingsbury Blvd|Fredericktown|MO|63645|(573) 783-2405|http://www.lcms.org/
+o34719635618492|Arcadia Valley Assembly of God|37.5873|-90.6112|pentecostal|12301 MO-72|Ironton|MO|63650|(573) 546-3205|https://ag.org/church
+o35440122049221|Generations Church|37.7810|-90.4248|baptist|305 W Columbia St|Farmington|MO|63640|(573) 756-8933|http://www.farmingtonfreewill.com/
+o3585684648639|West County Community Fellowship Church|37.8611|-90.5920||1122 Main St|Leadwood|MO|63653|(573) 576-3568
+o37816341013711|Missouri Church of God Executive Office|37.8847|-90.5087|pentecostal|6502 Dunn Rd|Desloge|MO|63628|(573) 431-6984|http://www.mocog.church/
+o37864342575284|Parkland House of Prayer|37.9208|-90.5367||2 Bonneville Plz|Bonne Terre|MO|63628|(573) 315-3232
+o39890399338428|Trinity Lutheran Church|37.8524|-90.5203|lutheran|309 Taylor Ave|Park Hills|MO|63601|(573) 431-3442|http://trinitylutheranchurchparkhills.com/
+o44131144207365|Praise Temple|37.4869|-90.2654||2131 State Hwy A|Fredericktown|MO|63645|(573) 887-0111
+o44134791989885|Centenary United Methodist Church|37.9232|-90.5541|methodist|20 Park St|Bonne Terre|MO|63628|(573) 358-2238|http://www.centenarybonneterre.org/
+o44337378327190|Bethel General Baptist Church|37.8500|-90.4967|baptist|605 Jefferson St|Park Hills|MO|63601|(573) 431-5916
+o44368031850987|First Baptist Church of Ironton|37.6008|-90.6264|baptist|111 N Knob St|Ironton|MO|63650|(573) 546-7596|http://www.irontonfbc.org/
+o51868786283239|Clearwater United Baptist Church|37.1560|-90.6944|baptist|220 N Main St|Piedmont|MO|63957|(573) 200-6047|https://www.cwb.church/
+o51905697273369|Farmington Presbyterian Church|37.7806|-90.4266|presbyterian|403 W Columbia St|Farmington|MO|63640|(573) 756-4482|http://farmingtonpresby.org/
+o52762571389857|Arcadia Valley Church of Christ|37.6018|-90.6238|churchofchrist|206 N Hancock St|Ironton|MO|63650|(573) 546-3464
+o53392302784296|Annapolis Church of the Nazarene|37.3605|-90.6962|nazarene|201 E 2nd St|Annapolis|MO|63620|(573) 598-4392|http://www.nazarene.org
+o53468813836467|First United Methodist Church|37.8533|-90.5204|methodist|401 Taylor Ave|Park Hills|MO|63601|(573) 431-3124|https://sites.google.com/site/fumcph/home
+o54648031520202|His Church|37.5164|-90.0158||44406 State Highway 51|Patton|MO|63662|(573) 238-7434|https://tithe.ly/give_new/www/
+o5697588296303|Grace Point Providence Church|37.8529|-90.4835||3435 Rosener Rd|Park Hills|MO|63601|(573) 366-9629
+o59019630368448|Mineral Area Baptist Church|37.8644|-90.5481|baptist|2024 Church Rd|Park Hills|MO|63601|(573) 315-1590
+o5931099500453|Living Waters Community Church|37.8719|-90.5265|nondenom|110 N Desloge Dr|Desloge|MO|63601|(573) 431-5061|https://lwcchurch.net/2020/06/18/748
+o59362838520935|Webb Creek Baptist Church|37.1543|-90.8264|baptist|9252 State Hwy H|Ellington|MO|63638|(573) 604-0150|http://www.fbcellington.com
+o60244570694116|Rock Church|37.9319|-90.7809||417 E High St|Potosi|MO|63664|(573) 438-7625|http://therockwfp.com
+o60350474336847|Washita Baptist Church|37.6665|-90.4747|baptist|473 Highway AA|Farmington|MO|63640|(573) 701-0730
+o61493154124902|First Presbyterian Church|37.9782|-90.0427|presbyterian|160 S Main St|Ste Genevieve|MO|63670|(573) 883-3272|http://www.stegenpresbyterian.com/
+o62119623934607|Fellowship Free Will Baptist Church|37.8577|-90.5214|baptist|601 Buckley St|Park Hills|MO|63601|(573) 431-3235|http://www.fellowshipfwbc.org/
+o62991029494831|Zalma Church|37.1424|-90.0813||9369 Maple St|Zalma|MO|63787
+o67703768020721|Potosi United Methodist Church|37.9495|-90.7857|methodist|1202 Richeson Rd|Potosi|MO|63664|(573) 438-4976
+o70421928514029|New Providence United Baptist Church|37.5511|-90.2944|baptist|709 S Main St|Fredericktown|MO|63645|(573) 783-7280
+o7117747553239|Remnant Church|37.9807|-90.0433||25 N Main St|Ste Genevieve|MO|63670|(573) 883-5202|http://remnant-church.net
+o73174594924747|DOE Run Assembly of God|37.7453|-90.4947|pentecostal|3259 Highway 221|Doe Run|MO|63637|(573) 756-8630
+o75050686628870|Memorial United Methodist Church|37.7875|-90.4260|methodist|425 North St|Farmington|MO|63640|(573) 756-4565|http://memorialumc.church/
+o75571014020526|Wortham Church of God|37.8447|-90.6064|pentecostal|791 Wortham Rd|Park Hills|MO|63601|(573) 562-7606
+o76547819695841|Washita Baptist Church|37.7764|-90.4222|baptist|473 Highway AA|Farmington|MO|63640
+o76890984347718|Piedmont First Church of the Nazarene|37.1694|-90.6750|nazarene|34 Highway AA|Piedmont|MO|63957|(573) 223-7500
+o77018593828652|Meadow Heights Church|37.5685|-90.2460||1138 Highway J|Fredericktown|MO|63645|(573) 783-5114|http://www.meadowheights.com/
+o7789248614879|Faith Baptist Church|37.0001|-90.2871|baptist|16350 Wayne Hwy D|Wappapello|MO|63966|(573) 222-8522
+o78423717835421|Charity Missionary Baptist Church|37.7755|-90.6258|baptist||Bismarck|MO|63624|(573) 701-6223
+o7871708615030|Temple Missionary Baptist Church|37.7853|-90.8456|baptist|13938 State Hwy C|Belgrade|MO|63622|(573) 766-5467
+o80988659675189|St. Vincent's Episcopal Church|37.8718|-90.2275|episcopal|12323 Rottler Ln|Ste Genevieve|MO|63670||https://www.stvincentsinthevineyard.org/
+o83842085479335|Solid Rock Family Church|37.8029|-90.4474||126 Holly Tree Ln|Farmington|MO|63640|(573) 756-7526|https://solidrockfamilychurch.org/
+o85057522410078|Friendship Baptist Church|37.1517|-90.6986|baptist|415 S Main St|Piedmont|MO|63957|(573) 223-2023
+o86080550269137|Live Wire Kids Caledonia|37.7768|-90.7823||10359 State Highway C|Caledonia|MO|63631|(573) 779-3561|http://www.hopeincaledonia.com
+o87498806880364|First Assembly of God|37.5561|-90.2910|pentecostal|305 Franklin St|Fredericktown|MO|63645|(573) 783-2674|http://Fredericktownfirstag.com/
+o88017411350511|Faith Assembly of God|37.1260|-90.4495|pentecostal|137 Main St|Greenville|MO|63944|(573) 224-5272|http://www.ag.org
+o89043698420671|1st Baptist Church Bonne Terre|37.9225|-90.5537|baptist|41 E School St|Bonne Terre|MO|63628|(573) 358-3279
+o89587744810863|Caledonia Methodist Church|37.7630|-90.7728|methodist|106 Alexander St|Caledonia|MO|63631|(573) 779-3851
+o89911643707104|Church of Christ|37.9250|-90.5623|churchofchrist|128 N Norwine St|Bonne Terre|MO|63628|(501) 827-2350|http://bonneterrechurchofchrist.com
+o91060930116075|Church of Many Blessings|37.5576|-90.2913||217 E College Ave|Fredericktown|MO|63645|(417) 372-3094
+o91409610145344|Fellowship Baptist Church|37.9626|-90.8498|baptist|19075 State Hwy AA|Potosi|MO|63664|(573) 436-8808|http://www.fellowshipbaptistchurch.com
+o92710243287946|Ozark Heights Baptist Church|37.8534|-90.7612|baptist|15698 MO-21|Potosi|MO|63664|(573) 779-3763|https://ozark-heights-baptist-church.hub.biz/
+o94103598630668|First Assembly of God|37.8605|-90.5023|pentecostal|st joe drive|Park Hills|MO|63601|(573) 431-2509|https://assembly-of-god-church-mo-93.hub.biz/
+o95100929436562|Bar None Cowboy Church|37.8514|-90.4978||507 Dix Ave|Park Hills|MO|63601|(573) 516-0296
+o95341694330220|Tabernacle Baptist Church|37.1527|-90.6924|baptist|402 Daniels St|Piedmont|MO|63957|(573) 223-4423
+o9582309383520|Apostolic Light Church|37.7935|-90.4342|pentecostal|772 Weber Rd|Farmington|MO|63640|(573) 756-8188|http://www.upci.org
+o96007345774185|Farmington Church of God|37.7949|-90.4067|pentecostal|639 State Hwy EE|Farmington|MO|63640|(573) 756-0390|http://www.thechurchofgod.cc
+o97208003932206|Irondale Assembly of God|37.8358|-90.6781|pentecostal|205 Hickory St|Irondale|MO|63648|(573) 650-3715
+o99843529794288|River of Life Church|37.2426|-90.9736||195 Logan St|Ellington|MO|63638|(573) 663-2105
+o99990197688445|Harvest Baptist Church|37.1389|-90.6962|baptist|1606 S Main St|Piedmont|MO|63957|(573) 223-7433|https://harvest-baptist-church-mo-1.hub.biz
 w1103974738|Redford Baptist Church|37.3208|-90.9002|baptist||Ellington|MO
-w1103974742|Redford Church of the Nazarene|37.3237|-90.8978|nazarene||Ellington|MO
+w1103974742|Redford Church of the Nazarene|37.3237|-90.8978|nazarene|4659 State Hwy O|Ellington|MO|63665|(573) 558-2422|http://www.nazarene.org/
 w1254400465|Arcadia Academy Chapel|37.5832|-90.6294|catholic||Arcadia|MO
-w1311143980|Christian Church Life|37.8229|-90.4584|||Farmington|MO
+w1311143980|Christian Church Life|37.8229|-90.4584||4905 Flat River Rd|Farmington|MO|63640|(573) 431-7300|http://www.clcfarmington.com/
 w1317892856|First Baptist Church|37.3203|-90.0327|baptist||Marble Hill|MO
 w1390738235|Patterson Baptist Church|37.1871|-90.5420|baptist||Patterson|MO|63956|(573) 856-4611|http://pattersonbaptistchurch1.com/
 w1391457148|St. Catherine's Catholic Church|37.1658|-90.6864|catholic|109 MO 34|Piedmont|MO|63957|(573) 287-3552|https://www.stcatherineofsiena.us/
 w1413581284|Jesus Name Apostolic United Pentecostal Church|37.0992|-90.6600|pentecostal|2389 MO V|Piedmont|MO|63957||https://www.jesusname.church/|Su 10:00,17:00; We 19:00|w
 w1583836100|Texas Baptist Church|37.6759|-90.3659|baptist||Farmington|MO
-w1593922592|Saint Michaels Catholic Church|37.5601|-90.2980|catholic||Fredericktown|MO
-w1594080017|Cobalt Village General Baptist Church|37.5463|-90.2866|baptist||Fredericktown|MO
-w1594080020|Second Baptist Church|37.5473|-90.2881|baptist||Fredericktown|MO
-w299855994|Bismarck Church of God|37.7674|-90.6318|pentecostal|1101 Gifford Street|Bismarck|MO
-w546700826|Potosi Southern Baptist|37.9432|-90.7999|baptist||Potosi|MO
-w546706600|Life Church|37.9385|-90.7860|||Potosi|MO
-w546706603|First Assembly Of God|37.9412|-90.7822|pentecostal||Potosi|MO
+w1593922592|Saint Michaels Catholic Church|37.5601|-90.2980|catholic|304 W Main St|Fredericktown|MO|63645|(573) 783-2182|http://www.stmichaelfredericktown.com/
+w1594080017|Cobalt Village General Baptist Church|37.5463|-90.2866|baptist|1010 Marlowe St|Fredericktown|MO|63645|(573) 783-7330
+w1594080020|Second Baptist Church|37.5473|-90.2881|baptist|1002 High St|Fredericktown|MO|63645|(573) 783-7211
+w299855994|Bismarck Church of God|37.7674|-90.6318|pentecostal|1101 Gifford Street|Bismarck|MO|63624|(573) 734-6468
+w546700826|Potosi Southern Baptist|37.9432|-90.7999|baptist|10165 W State Highway 8|Potosi|MO|63664|(573) 438-2276|https://www.supersaas.com/schedule/Potosisbc/Judgement_House_2024
+w546706600|Life Church|37.9385|-90.7860||402 N Missouri St|Potosi|MO|63664|(573) 438-5433|http://www.lifechurch-online.org/
+w546706603|First Assembly Of God|37.9412|-90.7822|pentecostal|803 N Missouri St|Potosi|MO|63664|(573) 438-2889|http://potosifirst.org/
 w546706712|Book Of Acts|37.9334|-90.7858|||Potosi|MO
-w546710133|Covenant Grace|37.9236|-90.7614|pentecostal||Potosi|MO
-w546710140|Hopewell Assembly Of God Church|37.9121|-90.7032|pentecostal||Mineral Point|MO
-w546710142|Gumbo Church|37.8635|-90.5598|||Park Hills|MO
+w546710133|Covenant Grace|37.9236|-90.7614|pentecostal|10706 Spring Town Rd|Potosi|MO|63660|(573) 438-3276|http://www.churchofgod.cc
+w546710140|Hopewell Assembly Of God Church|37.9121|-90.7032|pentecostal|10385 Old 8 D|Mineral Point|MO|63660|(573) 438-3410|http://hopewellchurchofgod.net
+w546710142|Gumbo Church|37.8635|-90.5598|pentecostal|5914 Spruce St|Park Hills|MO|63601|(573) 431-6345|https://winebrenner.edu/
 w546710744|First Baptist Church|37.9213|-90.7797|baptist|10479 State Highway P|Potosi|MO|63664|(573) 438-2389|https://firstbaptistpotosi.com
 w546711591|St James Catholic Church|37.9373|-90.7863|catholic||Potosi|MO
-w556542540|Presbyterian church|37.9374|-90.7878|presbyterian||Potosi|MO
+w556542540|Presbyterian church|37.9374|-90.7878|presbyterian|104 W Breton St|Potosi|MO|63664|(573) 438-4687
 w582255063|Lively Stone Tabernacle|37.8412|-90.4969|||Leadington|MO
-w582255065|Church of the Nazarene|37.8474|-90.4985|nazarene||Leadington|MO
-w582255091|Immaculate Conception Church|37.8615|-90.5331|catholic||Park Hills|MO
+w582255065|Church of the Nazarene|37.8474|-90.4985|nazarene|400 6th St|Leadington|MO|63601|(573) 431-2631|http://parkhillsnaz.vpweb.com
+w582255091|Immaculate Conception Church|37.8615|-90.5331|catholic|1020 W Main St|Park Hills|MO|63601|(573) 431-2427|https://www.icsja.net/

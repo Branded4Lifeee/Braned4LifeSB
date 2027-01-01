@@ -1,23 +1,48 @@
-n10975111954|Bucklin Free Methodist Church|37.5482|-99.6324|methodist||Bucklin|KS
-n3422145023|St. Andrew's Catholic Church|37.7793|-99.8880|catholic||Dodge City|KS
-n358624712|Antioch Church|37.1056|-99.3254|||Coldwater|KS
+n10975111954|Bucklin Free Methodist Church|37.5482|-99.6324|methodist|204 S Ford Ave|Bucklin|KS|67834|(620) 826-3638|http://www.bucklinfreemethodistchurch.com/
+n3422145023|St. Andrew's Catholic Church|37.7793|-99.8880|catholic|10893 St Andrews Rd|Dodge City|KS|67882|(620) 227-3363|http://www.saintandrewwright.org/
+n358624712|Antioch Church|37.1056|-99.3254|nondenom|797 Highway 1|Coldwater|KS|67029|(620) 582-2045|https://vmchurches.org/page/antioch-community-church
 n358627239|Saint Marys Church|37.9853|-99.6421|||Spearville|KS
 n358628116|Bethel Church|37.5575|-99.3398|||Greensburg|KS
-w1090592131|Baptist Church|37.2011|-99.4845|baptist|101 North Broadway Avenue|Protection|KS|67127
-w1090592132|Methodist Church|37.2016|-99.4832|methodist|105 North Washington Avenue|Protection|KS|67127
+o13813102691699|Kinsley Church of the Nazarene|37.9210|-99.4041|nazarene|718 E 8th St|Kinsley|KS|67547|(620) 408-8534
+o138195993480098|Assembly of God|37.2677|-99.3287|pentecostal|302 S Central Ave|Coldwater|KS|67029|(620) 582-2463|http://www.ag.org
+o14527996479297|Mullinville Church of Christ|37.5857|-99.4669|churchofchrist|100 S Maple St|Mullinville|KS|67109|(620) 548-2611|http://www.mullinvillecoc.net/
+o163604939870125|St. Bernard Catholic Church|37.9494|-99.0972|catholic|203 Hudson Ave|Belpre|KS|67519|(620) 285-2035|http://www.dcdiocese.org/parishes/parish-listing/61-st-bernard-parish-belpre
+o16417105421688|First Church of God|37.1923|-99.7683|pentecostal|408 S Maple St|Ashland|KS|67831|(620) 635-2590
+o172428999939867|Protection Christian Church|37.2018|-99.4852||107 W Pine St|Protection|KS|67127|(620) 622-4259
+o183553921699358|Cornerstone Fellowship|37.5938|-99.2925||1210 S Main St|Greensburg|KS|67054|(620) 723-2507|http://www.cornerstonefellowshipks.com/
+o199993881692572|St Nicholas Catholic Church|37.9231|-99.4048|catholic|706 E 6th St|Kinsley|KS|67547|(620) 659-2692|http://www.dcdiocese.org/parishes/parish-listing/75-parishes/81-st-nicholas-church-kinsley
+o209978537254976|Holy Spirit Catholic Church|37.2713|-99.3254|catholic|200 N Philadelphia Ave|Coldwater|KS|67029|(620) 635-2338
+o219913876280151|Lewis United Methodist Church|37.9363|-99.2527|methodist|406 Lewis St|Lewis|KS|67552|(620) 324-5440
+o236764275200251|faith tabernacle Greensburg|37.6070|-99.2999||611 W Illinois Ave|Greensburg|KS|67054|(620) 723-2745|http://greensburgftc.com/
+o260655352671618|Ford Community Church|37.6373|-99.7539|nondenom|701 Main St|Ford|KS|67842|(620) 369-2353|http://www.community-christian.org
+o260745658412532|Kinsley United Methodist Church|37.9206|-99.4110|methodist|803 Marsh Ave|Kinsley|KS|67547|(620) 659-2273|http://www.umc.org
+o266103118707034|Kingsdown Presbyterian Church|37.5271|-99.7577|presbyterian|101 Church St|Ford|KS|67842|(620) 255-4452|http://www.pcusa.org
+o278899428872411|First Christian Church|37.9216|-99.4097|disciples|701 Niles Ave|Kinsley|KS|67547|(620) 659-2543|http://fcclife.me
+o47198436568925|Congregational Church of Kinsley|37.9216|-99.4101|ucc|702 Niles Ave|Kinsley|KS|67547|(620) 659-3220|http://www.ucc.org
+o48731199899086|Immaculate Heart of Mary Catholic Church|37.7852|-99.6418|catholic|131 Spur Rd|Spearville|KS|67876|(620) 659-3470|http://www.windthorstks.org/
+o52217933169611|First Christian Church|37.1913|-99.7673|disciples|507 Highland St|Ashland|KS|67831|(620) 635-2885
+o60441507678820|Zion Lutheran Church|37.7779|-99.6142|lutheran|13307 Jewell Rd|Offerle|KS|67563|(620) 659-2078
+o75577679371167|Coldwater United Methodist Church|37.2714|-99.3251|methodist|203 N Philadelphia Ave|Coldwater|KS|67029|(620) 582-2132|http://www.umc.org/
+o80093981904639|Volunteer Assist Ministries|37.1866|-99.7640||219 W 10th Ave|Ashland|KS|67831
+o81775657216438|Fort Dodge Chapel|37.7316|-99.9376||714 Sheridan St # 128|Fort Dodge|KS|67843|(620) 227-2121|http://fortdodgechapel.placeweb.site
+o83312648087232|Mullinville United Methodist Church|37.5885|-99.4777|methodist|220 N Locust St|Mullinville|KS|67109|(620) 548-2585|http://www.umc.org/
+o90399957870123|The Sanctuary Dodge City|37.7650|-99.9953|pentecostal|11209 Comanche Rd|Dodge City|KS|67801|(620) 255-2125|http://dcpentecostals.com/
+o98649336828124|St. John the Baptist Catholic Church|37.8473|-99.7547|baptist|100 S Main St|Spearville|KS|67876|(620) 385-2202|http://www.stjohnspearville.com/
+w1090592131|Baptist Church|37.2011|-99.4845|baptist|101 North Broadway Avenue|Protection|KS|67127|(620) 622-4386|http://www.westernkansasbaptist.com/church/1080
+w1090592132|Methodist Church|37.2016|-99.4832|methodist|105 North Washington Avenue|Protection|KS|67127|(620) 622-4244|http://www.umc.org/
 w1090592133|Church of Christ|37.2016|-99.4853|churchofchrist|106 North Lincoln Avenue|Protection|KS|67127
 w1156466280|Grace Bible Church|37.1963|-99.4835|nondenom|510 South Broadway Avenue|Protection|KS|67127|(620) 622-7751|https://protectionchurch.com/
-w1156836715|First Christian Church|37.2713|-99.3277|disciples|104 East Cottonwood Street|Coldwater|KS|67029
-w1411916188|St Joseph Catholic Church|37.8924|-99.5603|catholic|221 West 1st Avenue|Offerle|KS|67563
+w1156836715|First Christian Church|37.2713|-99.3277|disciples|104 East Cottonwood Street|Coldwater|KS|67029|(620) 582-2440|http://www.disciples.org/congregation/listing/first-christian-church-318/claim
+w1411916188|St Joseph Catholic Church|37.8924|-99.5603|catholic|221 West 1st Avenue|Offerle|KS|67563|(620) 659-2692|http://www.stjosephofferle.org/
 w1471290747|Golden Plains Mennonite Church|37.7223|-99.9340|mennonite|11293 River Road|Dodge City|KS|67801
-w619611735|First Baptist Church|37.6066|-99.2949|baptist||Greensburg|KS
-w619930744|Greensburg Mennonite Church|37.6121|-99.2964|mennonite||Greensburg|KS
+w619611735|First Baptist Church|37.6066|-99.2949|baptist|200 W Kansas Ave|Greensburg|KS|67054|(620) 723-2747
+w619930744|Greensburg Mennonite Church|37.6121|-99.2964|mennonite|310 W Pennsylvania Ave|Greensburg|KS|67054|(620) 723-2620|https://www.youtube.com/@GreensburgMennoniteChurch
 w619932567|Lighthouse Worship Center|37.6036|-99.3030||804 Wisconsin Drive|Greensburg|KS|67054|(620) 723-3028|https://www.lighthouseks.com/
 w620143356|Peace Lutheran Church|37.6034|-99.2959|lutheran||Greensburg|KS
-w633941690|First United Methodist Church|37.5989|-99.2993|methodist||Greensburg|KS
-w633946158|Saint Joseph Catholic Church|37.5977|-99.2951|catholic||Greensburg|KS
+w633941690|First United Methodist Church|37.5989|-99.2993|methodist|600 W Lincoln Ave|Greensburg|KS|67054|(620) 723-3338|http://fumcshelbyville.wordpress.com/
+w633946158|Saint Joseph Catholic Church|37.5977|-99.2951|catholic|820 S Walnut St|Greensburg|KS|67054||https://stjosephcatholicchurch.weebly.com
 w694795403|Spearville Federated Church|37.8512|-99.7542|presbyterian||Spearville|KS
-w731125652|St. Joseph|37.1912|-99.7640|catholic||Ashland|KS
+w731125652|St. Joseph|37.1912|-99.7640|catholic|512 Cedar St|Ashland|KS|67831|(620) 635-2338
 w731125669|Ashland Methodist Church|37.1932|-99.7655|methodist||Ashland|KS
-w914082705|Haviland Friends Church|37.6167|-99.1046|quaker|205 Kingman Avenue|Haviland|KS|67059||http://havilandfriends.org/
-w914082708|Haviland United Methodist Church|37.6181|-99.1067|methodist|322 North Main Street|Haviland|KS|67059
+w914082705|Haviland Friends Church|37.6167|-99.1046|quaker|205 Kingman Avenue|Haviland|KS|67059|(620) 862-5258|http://havilandfriends.org/
+w914082708|Haviland United Methodist Church|37.6181|-99.1067|methodist|322 North Main Street|Haviland|KS|67059|(620) 862-5267|http://www.umc.org/

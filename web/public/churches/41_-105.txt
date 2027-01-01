@@ -1,57 +1,103 @@
 n10958640641|South Goshen Community Church|41.9171|-104.2942|nondenom||Yoder|WY
-n14422737150|Albin Baptist Church|41.4188|-104.1018|baptist||Albin|WY
+n14422737150|Albin Baptist Church|41.4188|-104.1018|baptist|315 Cheyenne Ave|Albin|WY|82050|(307) 246-3254|http://www.bgcworld.org
 n356499164|Bear Creek Church|41.6330|-104.4775||||WY
 n356500203|Christ Church|41.1354|-104.7736|||Cheyenne|WY
-n356501454|Golden Prairie America Church|41.3755|-104.3305|||Albin|WY
-n356502754|North Cheyenne Church|41.1733|-104.8136|||Cheyenne|WY
+n356501454|Golden Prairie America Church|41.3755|-104.3305|baptist|4992 Co Rd 226|Albin|WY|82053|(307) 246-3293|http://goldenprairiechurch.org
+n356502754|North Cheyenne Church|41.1733|-104.8136|baptist|5912 Weaver Rd #1|Cheyenne|WY|82009|(307) 634-6702|http://www.ncbccheyenne.com
 n356503171|Pleasantview Church|41.2742|-104.3295|||Burns|WY
 n356510933|Full Gospel Church|41.1239|-104.8029|pentecostal||Cheyenne|WY
 n357777308|Lyman Christian Church|41.9164|-104.0427|||Lyman|NE
-n357777311|Immanuel United Church|41.9164|-104.0443|||Lyman|NE
-n6779468428|Blessed Hope Baptist Church|41.2142|-104.4631|baptist||Burns|WY
+n357777311|Immanuel United Church|41.9164|-104.0443|ucc|417 W O St|Lyman|NE|69352|(308) 787-1277|http://ucc.org
+n6779468428|Blessed Hope Baptist Church|41.2142|-104.4631|baptist|1477 Co Rd 143|Burns|WY|82060|(307) 547-2383|http://www.blessedhopebaptist.net/
+o101344452857349|New Kingdom Church of God in Christ|41.1324|-104.8287|pentecostal|1120 W 20th St|Cheyenne|WY|82001|(307) 635-8473
+o101818557604991|Allen Chapel African Methodist Episcopal Church|41.1339|-104.8267|methodist|917 W 21st St|Cheyenne|WY|82001|(307) 632-1489|http://allenchapeljax.org/
+o102507962194186|Trucker's Christian Chapel Ministries, Cheyenne, Wyoming|41.1601|-104.5204||4000 I-80 Service Rd|Burns|WY|82053|(307) 634-6702|http://www.tccministries.org/
+o103027526237611|New Testament Christian Church|41.1459|-104.7632||3800 E Pershing Blvd|Cheyenne|WY|82001|(307) 509-9345|https://linktr.ee/NTCCofCheyenne
+o108523391059536|Beautiful Zion Church|41.1140|-104.8140||909 W Jefferson Rd #1|Cheyenne|WY|82007|(307) 426-4262|https://www.eventseeker.com/venue/918495-beautiful-zion-church-cheyenne-wy
+o122619118178081|Sun Valley Community Church Cheyenne Wy.|41.1389|-104.7560|nondenom|4406 E 14th St|Cheyenne|WY|82001|(307) 275-0801|http://www.sunvalleycheyenne.org/
+o126263917980264|Apostolic Church of Jesus Christ|41.1684|-104.8389|pentecostal|5307 Hynds Blvd|Cheyenne|WY|82009|(307) 634-8227|http://www.cheyenneapostolic.com
+o134344180260307|Calvary South Cheyenne 1317 Parsley BLVD. at 10 am Sunday.|41.1245|-104.8255||1317 Parsley Blvd|Cheyenne|WY|82007|(307) 635-2977|http://www.calvarysouth.org/
+o140566259436323|Cheyenne Korean Lord's Church|41.1430|-104.8280||614 Randall Ave|Cheyenne|WY|82001|(307) 514-4385||||ko
+o156960848645245|Homestead Baptist Church|41.1734|-104.8137|baptist|5907 Syracuse Rd|Cheyenne|WY|82009|(307) 632-6684
+o157242313637445|Chey. Biker Churh|41.1272|-104.8104||906 Central Ave|Cheyenne|WY|82007|(307) 365-2347|http://Cheyennebikerchurch.com/
+o163730710648404|Cheyenne Evangelical Free Church|41.1823|-104.7637||7006 N College Dr|Cheyenne|WY|82009|(307) 637-3733|http://www.cheyennefree.org/
+o177222233037080|United Pentecostal Church of Cheyenne|41.1021|-104.8140|pentecostal|1708 Park Ave|Cheyenne|WY|82007|(307) 635-2072|http://www.upci.org
+o179194846882279|Son Rise Church|41.1373|-104.7822||2811 E 13th St #1|Cheyenne|WY|82001|(307) 634-6679|http://sonrisecon.org/
+o196546732610660|Beacon Hill Baptist Church|41.1192|-104.8092|baptist|110 Central Ave|Cheyenne|WY|82007|(307) 637-4630|http://www.beaconhillbc.org
+o198635380870047|Chugwater United Methodist Church|41.7595|-104.8262|methodist|505 Clay Ave|Chugwater|WY|82210|(307) 422-3395|http://www.umc.org
+o199928587251934|Cross T Cowboy Ministries|41.2014|-104.8233||9141 Yellowstone Rd|Cheyenne|WY|82009|(307) 287-7843|http://crosstcowboy.com/
+o200552679517502|Salt Life Christian Fellowship|41.1388|-104.7561||4406 E 14th St|Cheyenne|WY|82001||http://salt-lifechristianfellowship.com/
+o20390188704546|Ascension Lutheran Church|41.1750|-104.8169|lutheran|712 Storey Blvd|Cheyenne|WY|82009|(307) 634-6575|http://ascensioncheyenne.org/
+o206081858945453|Redemption Bible Church|41.1022|-104.7901|nondenom|College Ave|Cheyenne|WY|82007|(970) 568-3884|http://www.rbcbible.org/
+o206851475392363|Cheyenne Korean Presbyterian Church|41.1430|-104.7664|presbyterian|3524 Myers Ct|Cheyenne|WY|82001|(307) 637-6737|http://www.pcusa.org|||ko
+o215541220623490|Rhema Covenant Church|41.1686|-104.8387||5307 Hynds Blvd|Cheyenne|WY|82009|(307) 514-2121|http://www.rhemacccheyenne.com/
+o216411537787811|Our Savior Lutheran Church, Cheyenne, WY|41.1820|-104.8045|lutheran|5101 Dell Range Blvd|Cheyenne|WY|82009|(307) 632-2580
+o230937652702834|Oasis|41.1889|-104.3581||315 S Main St|Burns|WY|82053|(970) 290-1742|http://www.oasiswy.com/
+o236863242160544|Lagrange Bible Church|41.6364|-104.1648|nondenom|401 State Highway 151 # B|Lagrange|WY|82221|(307) 834-2248|http://lagrangebiblechurch.net
+o23958958030346|Blessed Hope Baptist Church|41.1880|-104.3584|baptist|327 S Main St|Burns|WY|82053|(307) 547-2383|http://www.blessedhopebaptist.net
+o244030775000759|Frontier United Methodist Church|41.1899|-104.8005|methodist|1888 E Four Mile Rd|Cheyenne|WY|82009|(307) 778-3098|http://frontierumc.org/
+o252533626859415|Creative Ministries Fellowship - Jason Brittain Phd|41.1357|-104.8066||721 E 16th St|Cheyenne|WY|82001|(307) 638-7571|http://www.creativeministrieschurch.com
+o269668540504086|Cheyenne Berean Church|41.1720|-104.8097||5716 Powderhouse Rd|Cheyenne|WY|82009|(307) 634-1238|http://www.cheyenneberean.org/
+o27199525103673|True Vine Community Church|41.1192|-104.8092|nondenom|110 Central Ave|Cheyenne|WY|82007|(307) 514-0124|http://truevineccwy.com/
+o273584025417123|Faith Baptist Church|41.1062|-104.7929|baptist|708 E Prosser Rd|Cheyenne|WY|82007|(307) 634-9113|http://www.FaithBaptistCheyenne.org/
+o279415070699497|Restoration Fellowship International Church|41.1235|-104.8098||522 Capitol Ave|Cheyenne|WY|82007|(307) 635-3184|http://www.rficheyenne.org/
+o32423236384207|Capital City Church Cheyenne Wyoming|41.1460|-104.7969|baptist|1800 E Pershing Blvd|Cheyenne|WY|82001|(307) 632-9334|http://www.capitalcity.church/
+o37061084550081|Victory Missionary Baptist Church|41.1425|-104.7911|baptist|2202 Cheyenne Pl #1|Cheyenne|WY|82001|(307) 637-7848|https://rccrain.wixsite.com/richard-crain
+o39646597609222|St. Christopher's Episcopal Church|41.1454|-104.7850|episcopal|2602 Deming Blvd|Cheyenne|WY|82001|(307) 632-4488|http://stchrischeyenne.diowy.org/
+o44864750292450|Lighthouse Baptist Church|41.1102|-104.7715|baptist|810 S College Dr|Cheyenne|WY|82007|(307) 635-5677
+o46926343218205|Beacon Hill Cheyenne|41.1475|-104.7553||3411 Cleveland Ave|Cheyenne|WY|82001|(307) 292-1240|http://beaconhillcheyenne.com/
+o50878961889036|Bethesda Free SDA Church|41.1210|-104.8152|adventist|567 W 5th St|Cheyenne|WY|82007
+o55729559232086|Truckers Christian Chapel|41.1801|-104.6060||3560 Whirlaway Rd|Cheyenne|WY|82009|(307) 630-8748
+o56944253744815|Iglesia Cristiana Pentecostes Movimiento Misionero Mundial|41.1342|-104.8207|pentecostal|Second Floor|Cheyenne|WY|82007|(720) 808-3099|https://www.youtube.com/channel/UCLU_Pp5nKVwFqwnwW0AyBMw|||es
+o64616459456628|Grace Bible Church|41.2031|-104.8287|nondenom|9204 Yellowstone Rd|Cheyenne|WY|82009|(307) 635-0352|http://gracewy.org/
+o70019552513902|Evident Church|41.1363|-104.8216||2113 Thomes Ave|Cheyenne|WY|82001|(307) 514-1781|https://www.evidentchurch.us
+o84487634500021|Faith United Methodist Church|41.1264|-104.8031|methodist|522 E 6th St|Cheyenne|WY|82007|(307) 638-3184|http://www.faithcheyenne.org/
+o86140837846687|Pine Bluffs Baptist Church|41.1802|-104.0658|baptist|418 Pine St|Pine Bluffs|WY|82082|(307) 245-3534|http://crossroadscommunitychurchwyo.org
+o86925710560316|Unity Missionary Baptist Church|41.1157|-104.8233|baptist|1340 W Leisher Rd|Cheyenne|WY|82007|(307) 634-0272
+o9761377834770|IPYAH Cheyenne Wyoming|41.1047|-104.8011|pentecostal|1408 S Greeley Hwy|Cheyenne|WY|82007|(307) 220-0348
 w1103935000|Cheyenne Church of Christ|41.1611|-104.7023|churchofchrist|4707 Allan Road|Cheyenne|WY|82009|(307) 632-8428|https://www.cheyennechurchofchrist.org|Su 10:30-11:40
 w1150865664|Presbytarian Church of Burns|41.1914|-104.3565|presbyterian|104 South Wyoming Avenue|Burns|WY
 w1150865665|Immanuel Lutheran Church|41.1909|-104.3545|lutheran||Burns|WY
 w1239518744|First United Methodist Church|41.9984|-104.0492|methodist|1458 Yorick Avenue|Henry|NE|69358
 w1268431099|Grace English Lutheran Church|41.1769|-104.0729|lutheran||Pine Bluffs|WY
-w1268789742|Pine Bluffs United Methodist Church|41.1786|-104.0686|methodist||Pine Bluffs|WY
-w1268789769|Lighthouse Assembly of God|41.1800|-104.0694|pentecostal|411 Market Street|Pine Bluffs|WY|82082
-w1269115482|Cross Roads Community Church|41.1803|-104.0658|nondenom|418 Pine Street|Pine Bluffs|WY|82082||https://cccwyo.org/
+w1268789742|Pine Bluffs United Methodist Church|41.1786|-104.0686|methodist|600 Main St|Pine Bluffs|WY|82082|(307) 245-3781|http://umcpinebluffs.org/
+w1268789769|Lighthouse Assembly of God|41.1800|-104.0694|pentecostal|411 Market Street|Pine Bluffs|WY|82082|(307) 245-3822
+w1269115482|Cross Roads Community Church|41.1803|-104.0658|nondenom|418 Pine Street|Pine Bluffs|WY|82082|(307) 245-3534|https://cccwyo.org/
 w1575957588|High Prairie Mennonite Church|41.1004|-104.5125|mennonite|4083 County Road 207|Carpenter|WY|82054|(307) 649-2277
 w231108162|Cathedral of Saint Mary|41.1377|-104.8179|catholic|2107 Capitol Avenue|Cheyenne|WY|82001|(307) 635-9261|https://www.stmarycathedral.com
-w240742502|Family Harvest Church|41.1384|-104.8215|||Cheyenne|WY
+w240742502|Family Harvest Church|41.1384|-104.8215||320 W 23rd St #1|Cheyenne|WY|82001|(307) 638-8880|http://www.fhccheyenne.org/
 w240742524|First Presbyterian Church|41.1380|-104.8195|presbyterian|220 West 22nd Street|Cheyenne|WY|82001|(307) 638-3345|https://www.firstprescheyenne.org/|Su 08:00,10:00
 w305313237|Saint Marks|41.1360|-104.8164|episcopal|1908 Central Avenue|Cheyenne|WY|82001|(307) 634-7709|https://www.stmarkscheyenne.org/
 w313030373|Calvary Chapel Cheyenne|41.2030|-104.7660|other|9209 Ridge Road|Cheyenne|WY|82009|(307) 635-2977|https://cheyenne.church/
-w317609008|Element Church|41.1724|-104.8198||600 East Carlson Street|Cheyenne|WY|82009||https://elementchurch.life/
-w349385849|Cheyenne Hills Church|41.1577|-104.7175||7505 US Highway 30|Cheyenne|WY|82001||https://cheyennehills.org/
-w403687118|First United Methodist Church|41.1353|-104.8151|methodist|108 East 18th Street|Cheyenne|WY|82001|(307) 632-1410
-w445131350|Chugwater Valley Church|41.7566|-104.8258||120 3rd Street|Chugwater|WY||(307) 422-3332|https://www.chugwater.com/
+w317609008|Element Church|41.1724|-104.8198||600 East Carlson Street|Cheyenne|WY|82009|(307) 635-1316|https://elementchurch.life/
+w349385849|Cheyenne Hills Church|41.1577|-104.7175||7505 US Highway 30|Cheyenne|WY|82001|(307) 778-6431|https://cheyennehills.org/
+w403687118|First United Methodist Church|41.1353|-104.8151|methodist|108 East 18th Street|Cheyenne|WY|82001|(307) 632-1410|http://www.fumccheyenne.org/
+w445131350|Chugwater Valley Church|41.7566|-104.8258||120 3rd Street|Chugwater|WY|82210|(307) 422-3332|https://www.chugwater.com/
 w533907841|Sacred Heart Catholic Church|41.9165|-104.0372|catholic||Lyman|NE
-w547473898|Destiny Church|41.1262|-104.8078|||Cheyenne|WY
-w548000694|Second Baptist Church|41.1374|-104.8276|baptist||Cheyenne|WY
-w548208922|Cheyenne Baptist Temple|41.1457|-104.8004|baptist|1612 East Pershing Boulevard|Cheyenne|WY|82001||https://www.cheyennebaptisttemple.com/
-w548210395|Redeemer Church|41.1435|-104.7944|||Cheyenne|WY
-w548211629|Grace United Methodist Church|41.1429|-104.7782|methodist|2950 Spruce Drive|Cheyenne|WY|82001||https://www.cheyennegraceumc.com/
-w548396390|North Christian Church|41.1776|-104.7917|||Cheyenne|WY|||https://northchristian.com/
-w548424002|Meadowbrooke Church|41.1422|-104.7732||3161 Omaha Road|Cheyenne|WY|82001||https://www.meadowbrooke.org/
-w548424013|CrossBridge Alliance Church|41.1451|-104.7748|||Cheyenne|WY|||https://www.crossbridgealliance.church/
+w547473898|Destiny Church|41.1262|-104.8078||711 Warren Ave|Cheyenne|WY|82007|(307) 634-4657|http://www.destinywy.com/
+w548000694|Second Baptist Church|41.1374|-104.8276|baptist|2403 Snyder Ave|Cheyenne|WY|82001|(307) 632-4813|http://2ndbaptistchurch.org
+w548208922|Cheyenne Baptist Temple|41.1457|-104.8004|baptist|1612 East Pershing Boulevard|Cheyenne|WY|82001|(307) 632-1996|https://www.cheyennebaptisttemple.com/
+w548210395|Redeemer Church|41.1435|-104.7944|lutheran|1906 Garrett St|Cheyenne|WY|82001|(307) 638-8006|https://www.clclutherancheyenne.com/
+w548211629|Grace United Methodist Church|41.1429|-104.7782|methodist|2950 Spruce Drive|Cheyenne|WY|82001|(307) 634-7472|https://www.cheyennegraceumc.com/
+w548396390|North Christian Church|41.1776|-104.7917||2015 Tranquility Rd|Cheyenne|WY|82009|(307) 632-2331|https://northchristian.com/
+w548424002|Meadowbrooke Church|41.1422|-104.7732||3161 Omaha Road|Cheyenne|WY|82001|(307) 778-8709|https://www.meadowbrooke.org/
+w548424013|CrossBridge Alliance Church|41.1451|-104.7748||3501 Forest Dr|Cheyenne|WY|82001|(307) 635-1014|https://www.crossbridgealliance.church/
 w548424236|Church of the Holy Trinity|41.1423|-104.7859|catholic|1836 Hot Springs Avenue|Cheyenne|WY|82001|(307) 632-5872|https://holytrinitycheyenne.org/
 w548424487|Holy Temple Church of God in Christ|41.1396|-104.7830|pentecostal|1517 Walnut Drive|Cheyenne|WY|82001|(307) 634-2563|http://www.holytemplecogicwy.com/
-w548424619|Cheyenne Brethren Church|41.1368|-104.7850|mennonite||Cheyenne|WY
+w548424619|Cheyenne Brethren Church|41.1368|-104.7850|mennonite|2600 E 12th St|Cheyenne|WY|82001|(307) 638-6411|http://www.cheyennebrethren.org/
 w548424968|SonRise Church of the Nazarene|41.1373|-104.7822|nazarene|2811 East 13th Street|Cheyenne|WY|82001|||Su 09:30,10:45
 w548428761|Trinity Lutheran Church & School|41.1426|-104.8058|lutheran|1111 East 22nd Street|Cheyenne|WY|82009|(307) 635-2802|https://trinitycheyenne.org
 w548430174|Saints Constantine and Helen Greek Orthodox Church|41.1409|-104.8252|orthodox|501 West 27th Street|Cheyenne|WY|82001|(307) 635-5929|https://www.orthodoxcheyenne.org/|Su 09:30
-w548431229|First Christian Church|41.1420|-104.8222|disciples|522 Capitol Avenue|Cheyenne|WY|82007
-w548431352|Agape Baptist Church|41.1376|-104.8147|baptist||Cheyenne|WY
-w548432225|St. Paul's Lutheran Church|41.1369|-104.8143|lutheran||Cheyenne|WY
-w548437710|St. Peter's Church Cheyenne|41.1645|-104.8241|episcopal|252 Dell Range Boulevard|Cheyenne|WY|82009|(307) 635-6868
+w548431229|First Christian Church|41.1420|-104.8222|disciples|522 Capitol Avenue|Cheyenne|WY|82007|(307) 634-7878|http://www.cheyennefcc.org/
+w548431352|Agape Baptist Church|41.1376|-104.8147|baptist|210 E 20th St #1|Cheyenne|WY|82001|(307) 778-6007|https://give.tithe.ly/
+w548432225|St. Paul's Lutheran Church|41.1369|-104.8143|lutheran|218 E 19th St|Cheyenne|WY|82001|(307) 632-9212|http://www.stpaulscheyenne.org/
+w548437710|St. Peter's Church Cheyenne|41.1645|-104.8241|episcopal|252 Dell Range Boulevard|Cheyenne|WY|82009|(307) 635-6868|http://www.stpeterscheyenne.org/
 w548444830|Highlands ​Presbyterian Church|41.1682|-104.7812|presbyterian|2390 Pattison Avenue|Ch|WY|82009||https://www.highlandsofcheyenne.com/
-w548444831|Good Shepherd Lutheran Church|41.1623|-104.7838|lutheran|4776 Mountain Road|Cheyenne|WY|82009||https://www.cheyennechristian.com/
-w548445197|Northwoods Presbyterian Church|41.1615|-104.7583|presbyterian|4723 Griffith Avenue|Cheyenne|WY|82009||https://northwoodspca.org
-w548445198|Harvest Time Christian Fellowship & Child Care Center|41.1616|-104.7559|||Cheyenne|WY|||https://harvesttimecf.com/
-w548445864|Our Savior Lutheran Church|41.1592|-104.7479|lutheran||Cheyenne|WY|||https://oursaviorcheyenne.org/
-w548445867|Saint Andrew's Anglican Church|41.1467|-104.7632|episcopal|3325 McCann Avenue|Cheyenne|WY|82001
+w548444831|Good Shepherd Lutheran Church|41.1623|-104.7838|lutheran|4776 Mountain Road|Cheyenne|WY|82009|(307) 635-2257|https://www.cheyennechristian.com/
+w548445197|Northwoods Presbyterian Church|41.1615|-104.7583|presbyterian|4723 Griffith Avenue|Cheyenne|WY|82009|(307) 637-4817|https://northwoodspca.org
+w548445198|Harvest Time Christian Fellowship & Child Care Center|41.1616|-104.7559||4700 Ocean Loop|Cheyenne|WY|82009|(307) 632-4265|https://harvesttimecf.com/
+w548445864|Our Savior Lutheran Church|41.1592|-104.7479|lutheran|5101 Dell Range Blvd|Cheyenne|WY|82009|(307) 632-2580|https://oursaviorcheyenne.org/
+w548445867|Saint Andrew's Anglican Church|41.1467|-104.7632|episcopal|3325 McCann Avenue|Cheyenne|WY|82001|(307) 778-7709|http://standrewscheyenne.com/
 w676721501|Iowa Center Flats Church|41.7547|-104.7405|||Chugwater|WY
 w701222239|Saint Joseph Catholic Church|41.1256|-104.8060|catholic|603 House Avenue|Cheyenne|WY|82007|(307) 634-4625|https://dioceseofcheyenne.org
 w701717669|Chapel Number 1|41.1550|-104.8628|||Warren Air Force Base|WY|82005
@@ -60,7 +106,7 @@ w709839811|Saint Joseph Catholic Mission|41.4182|-104.0926|catholic|Hwy 215 and 
 w710384286|Saint Peter Catholic Mission|41.0452|-104.3611|catholic|316 4th Street|Carpenter|WY|82054|(307) 245-3761|https://dioceseofcheyenne.org
 w710384939|Mary Queen of Heaven Catholic Mission|41.7604|-104.8226|catholic|401 5th Street|Chugwater|WY|82210|(307) 322-8160|https://dioceseofcheyenne.org
 w722732348|Hillsdale Methodist Church|41.2114|-104.4776|methodist|4235 Hills Street|Hillsdale|WY|82060
-w722732351|Cheyenne Christian Fellowship|41.0702|-104.8011|baptist||Cheyenne|WY||||Su 10:00-12:30
+w722732351|Cheyenne Christian Fellowship|41.0702|-104.8011|baptist|107 Robert Ave|Cheyenne|WY|82007||http://ccfwyo.org|Su 10:00-12:30
 w784966180|Holy Apostles Orthodox Church|41.2058|-104.8360|orthodox|9505 Hynds Boulevard|Cheyenne|WY|82009|(307) 514-5347|https://holyapostles.online/
-w784966181|King of Glory Lutheran Church|41.1999|-104.8301|lutheran|8806 Yellowstone Road|Cheyenne|WY|82009
+w784966181|King of Glory Lutheran Church|41.1999|-104.8301|lutheran|8806 Yellowstone Road|Cheyenne|WY|82009|(307) 632-1247|http://kingofglorylutheranchurch.org/
 w814003483|Base Chapel|41.1546|-104.8644|||Warren Air Force Base|WY||(307) 773-3434

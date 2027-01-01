@@ -1,37 +1,37 @@
 n13825026962|Church Of Christ Old Union Community|31.4104|-96.4287|churchofchrist||Groesbeck|TX
-n14489870708|Iglesia Camino|31.6823|-96.4841|pentecostal|111 East Palestine Street|Mexia|TX|||https://caminoministries.org/|||es
+n14489870708|Iglesia Camino|31.6823|-96.4841|pentecostal|111 East Palestine Street|Mexia|TX|76667|(254) 366-3700|https://caminoministries.org/|||es
 n14489870741|Nueva Vida Assembly of God|31.6813|-96.4835|pentecostal||Mexia|TX
-n14492723109|Greater Haynes Memorial Church of God in Christ|31.6846|-96.4895|pentecostal||Mexia|TX
-n14492725295|Mexia Family Church|31.6739|-96.4948|||Mexia|TX|||https://mexiafc.churchtrac.com/
+n14492723109|Greater Haynes Memorial Church of God in Christ|31.6846|-96.4895|pentecostal|601 N Denton St|Mexia|TX|76667|(254) 562-0177
+n14492725295|Mexia Family Church|31.6739|-96.4948||221 S Martin Luther King Jr Hwy|Mexia|TX|76667|(254) 472-5140|https://mexiafc.churchtrac.com/
 n356698844|Antioch Church|31.9046|-96.7783|||Dawson|TX
 n356700047|Bethel Church|31.8143|-96.0919|||Fairfield|TX
 n356700232|Birdston Valley Church|31.9211|-96.3204|||Streetman|TX
 n356700775|Bowman Church|31.7785|-96.8180|||Mount Calm|TX
 n356701025|Brushie Prairie Church|31.9796|-96.7447|||Dawson|TX
 n356701316|Cade Chapel|31.8693|-96.3514|||Streetman|TX
-n356701481|Caney Church|31.8004|-96.2997|||Kirvin|TX
-n356706087|Friendship Church|31.9913|-96.2616|||Eureka|TX
+n356701481|Caney Church|31.8004|-96.2997|baptist|438 FM 833|Kirvin|TX|75859|(903) 390-9220|http://www.caneybaptist.com/
+n356706087|Friendship Church|31.9913|-96.2616||130 SE County Rd 2231|Eureka|TX|75109
 n356707067|Greenbriar Church|31.9254|-96.2097|||Eureka|TX
 n356707473|Harp Church|31.9282|-96.1191|||Fairfield|TX
 n356708126|Hillery Chapel|31.8702|-96.2683|||Streetman|TX
 n356709846|Lebanon Church|31.7593|-96.3747|||Kirvin|TX
 n356710444|Longs Church|31.7960|-96.2397|||Fairfield|TX
 n356712899|New Hope Church|31.8385|-96.8619|||Hubbard|TX
-n356712901|New Hope Church|31.9396|-96.1858|||Eureka|TX
-n356718756|Petersburg Church|31.9982|-96.1466|||Eureka|TX
+n356712901|New Hope Church|31.9396|-96.1858|baptist|581 FM-416|Eureka|TX|75859|(903) 599-3364
+n356718756|Petersburg Church|31.9982|-96.1466|||Eureka|TX|75144
 n356718979|Pleasant Grove Church|31.7777|-96.2233|||Fairfield|TX
 n356719011|Pleasant Hill Church|31.9513|-96.2086|||Eureka|TX
 n356719663|Rhode Island Church|31.8288|-96.2344|||Fairfield|TX
 n356720403|Round Prairie Church|31.8407|-96.0830|||Fairfield|TX
 n356721086|Saint Peters Church|31.9438|-96.8822|lutheran|121 County Road 3446|Malone|TX|76660||https://www.stpeterslc.com/
-n356723862|Shady Grove Church|31.8646|-96.5567|||Purdon|TX
+n356723862|Shady Grove Church|31.8646|-96.5567|baptist|10040 SW 4220|Purdon|TX|76679|(903) 673-2301
 n356723993|Shiloh Church|31.7760|-96.3419|||Kirvin|TX
 n356723995|Shiloh Church|31.8760|-96.6522|||Dawson|TX
 n356724055|Silent Grove Church|31.9560|-96.3519|||Navarro|TX
 n356725486|Tehuacana Grove Church|31.8666|-96.2658|||Streetman|TX
 n356726461|Union Chapel|31.7918|-96.1625|||Fairfield|TX
 n356728566|Antioch Church|31.3255|-96.7322|||Kosse|TX
-n356728567|Antioch Church|31.7082|-96.0450|||Fairfield|TX
+n356728567|Antioch Church|31.7082|-96.0450||198 FM-1364|Fairfield|TX|75840|(903) 275-4696|https://antiochchurchfairfield.com/
 n356728920|Beck Prairie Church|31.0994|-96.5878|||Franklin|TX
 n356729001|Bethanna Church|31.1688|-96.1158|||Leona|TX
 n356729059|Bethesda Church|31.6682|-96.5572|||Mexia|TX
@@ -39,11 +39,11 @@ n356729068|Bethlehem Church|31.0769|-96.7389|||Bremond|TX
 n356729070|Bethlehem Church|31.6682|-96.5405|||Mexia|TX
 n356729364|Billington Church|31.6888|-96.8761|||Mount Calm|TX
 n356729863|Bowman Chapel|31.2371|-96.8442|||Marlin|TX
-n356730504|Canaan Chapel|31.5907|-96.5189|||Groesbeck|TX
+n356730504|Canaan Chapel|31.5907|-96.5189||587 Lcr 405|Groesbeck|TX|76667
 n356730737|Carter Munsch Church|31.2341|-96.9586|||Marlin|TX
 n356731070|Cedar Creek Church|31.4510|-96.1055|||Buffalo|TX
 n356731110|Cedar Grove Church|31.4363|-96.1136|||Buffalo|TX
-n356731186|Cedar Springs Church|31.1660|-96.9208|||Marlin|TX
+n356731186|Cedar Springs Church|31.1660|-96.9208|methodist|1365 FM-2027|Marlin|TX|76570
 n356731531|China Grove Church|31.2409|-96.9656|||Marlin|TX
 n356731698|Clay Hill Church|31.6963|-96.2325|||Fairfield|TX
 n356731729|Clear Creek Church|31.1813|-96.1744|||Marquez|TX
@@ -53,7 +53,7 @@ n356732898|Davis Church|31.4527|-96.5130|||Groesbeck|TX
 n356733068|Dennis Chapel|31.5218|-96.5422|methodist||Groesbeck|TX
 n356733554|Ebenezer Church|31.2689|-96.5008|||Kosse|TX
 n356733777|Elm Grove Church|31.0556|-96.3654|||Franklin|TX
-n356733896|Ephesus Church|31.3343|-96.2019|||Jewett|TX
+n356733896|Ephesus Church|31.3343|-96.2019|baptist|4564 County Road 346|Jewett|TX|77865|(903) 626-4736|https://tithe.ly/getApp/
 n356733936|Eutaw Church|31.3046|-96.6058|||Kosse|TX
 n356733954|Evans Chapel|31.1315|-96.0277|||Leona|TX
 n356734071|Fairview Church|31.3827|-96.6714|||Kosse|TX
@@ -74,14 +74,14 @@ n356739237|Little Rock Church|31.3746|-96.2639|||Jewett|TX
 n356739312|Locust Grove Church|31.4166|-96.7011|||Thornton|TX
 n356739908|Macedonia Church|31.1227|-96.7530|||Bremond|TX
 n356740226|Marvin Allen Church|31.3685|-96.8408|||Marlin|TX
-n356740444|Meier Settlement Church|31.5096|-96.9142|||Riesel|TX
+n356740444|Meier Settlement Church|31.5096|-96.9142||150 Meier Settlement|Riesel|TX|76682
 n356740510|Middle Branch Church|31.0944|-96.0200|||Leona|TX
 n356740776|Morning Star Church|31.0349|-96.7175|||Calvert|TX
 n356740786|Morning Star Church|31.0754|-96.8538|||Rosebud|TX
 n356740889|Mount Antioch Church|31.7296|-96.8494|||Mount Calm|TX
 n356741012|Mount Lily Church|31.2796|-96.0516|||Centerville|TX
 n356741013|Mount Marriah Church|31.5077|-96.9550|||Hallsburg|TX
-n356741020|Mount Moriah Church|31.0369|-96.7000|||Calvert|TX
+n356741020|Mount Moriah Church|31.0369|-96.7000||11268 S Tidwell Prairie Rd|Calvert|TX|77837|(979) 364-2984
 n356741092|Mount Pleasant Church|31.0221|-96.4235|||Franklin|TX
 n356741165|Mount Zion Church|31.0369|-96.8028|||Calvert|TX
 n356741173|Mount Zion Church|31.6617|-96.1298|||Fairfield|TX
@@ -92,29 +92,29 @@ n356741649|New Hope Church|31.7293|-96.5483|||Tehuacana|TX
 n356741674|New Salem Church|31.1553|-96.9654|||Lott|TX
 n356741682|New Spring Seat Church|31.4860|-96.1822|||Donie|TX
 n356741725|New Zion Church|31.4254|-96.9603|||Riesel|TX
-n356742293|Old Bowlin Church|31.2077|-96.1816|||Marquez|TX
+n356742293|Old Bowlin Church|31.2077|-96.1816|||Marquez|TX|77865
 n356742385|Old Union Church|31.4067|-96.4055|||Groesbeck|TX
-n356742415|Olive Branch Church|31.7060|-96.9822|||Leroy|TX
-n356742944|Perry Church|31.4349|-96.8908|||Riesel|TX
+n356742415|Olive Branch Church|31.7060|-96.9822|baptist|1996 Olive Branch Rd|Leroy|TX|76624|(254) 230-5608
+n356742944|Perry Church|31.4349|-96.8908|methodist|193 County Road 127|Riesel|TX|76682|(254) 896-3053
 n356742967|Petteway Church|31.1783|-96.5517|||Bremond|TX
 n356743362|Pleasant Grove Church|31.1957|-96.6622|||Bremond|TX
 n356743470|Post Oak Church|31.6791|-96.1350|||Fairfield|TX
 n356743492|Powers Chapel|31.1163|-96.8917|||Rosebud|TX
 n356743548|Primitive Church|31.6563|-96.4280|||Mexia|TX
-n356744194|Redland Church|31.2463|-96.0516|||Centerville|TX
+n356744194|Redland Church|31.2463|-96.0516||4798 TX-7|Centerville|TX|75846|(903) 536-2550
 n356744523|Rock Crossing Church|31.6171|-96.5661|||Groesbeck|TX
 n356744628|Rose Hill Church|31.0766|-96.6139|||Franklin|TX
 n356744774|Russell Church|31.3833|-96.1154|||Jewett|TX
 n356745057|Saint John Church|31.5791|-96.5022|||Groesbeck|TX
-n356745169|Saint Joseph Church|31.6188|-96.9311|||Axtell|TX
+n356745169|Saint Joseph Church|31.6188|-96.9311|catholic|9656 Elk Rd|Axtell|TX|76624
 n356745255|Saint Luke Church|31.0718|-96.9839|||Rosebud|TX
 n356745455|Saint Paul Church|31.0202|-96.6744|||Calvert|TX
 n356745462|Saint Paul Church|31.2352|-96.8511|||Marlin|TX
 n356745467|Saint Paul Church|31.2666|-96.6897|||Kosse|TX
 n356745523|Saint Pauls Church|31.3804|-96.8944|||Marlin|TX
 n356745956|Sandy Church|31.6850|-96.6416|||Coolidge|TX
-n356745959|Sandy Grove Church|31.6949|-96.6367|||Coolidge|TX
-n356746000|Sardis Church|31.3730|-96.1947|||Jewett|TX
+n356745959|Sandy Grove Church|31.6949|-96.6367|baptist|1131 FM 2310|Coolidge|TX|76635
+n356746000|Sardis Church|31.3730|-96.1947|baptist|14737 FM 1512|Jewett|TX|75846|(903) 626-5778|https://www.sardisbaptistchurch.com
 n356746001|Sardis Church|31.6518|-96.5633|||Mexia|TX
 n356746236|Shady Grove Church|31.2788|-96.5839|||Kosse|TX
 n356746239|Shady Grove Church|31.3727|-96.7767|||Marlin|TX
@@ -126,77 +126,275 @@ n356746790|Springhill Church|31.2941|-96.8533|||Marlin|TX
 n356746791|Springhill Church|31.4805|-96.9930|||Waco|TX
 n356747177|Sunset Church|31.4187|-96.9809|||Riesel|TX
 n356747531|Tidus Chapel|31.6282|-96.3347|||Teague|TX
-n356747654|Trinity Church|31.4512|-96.8826|||Riesel|TX
+n356747654|Trinity Church|31.4512|-96.8826|lutheran|264 County Rd 143|Riesel|TX|76682|(254) 896-6043|https://www.tlcriesel.org/
 n356747680|True-Vine Church|31.1146|-96.7714|||Bremond|TX
-n356747836|Union Church|31.0132|-96.0488|||Normangee|TX
+n356747836|Union Church|31.0132|-96.0488|baptist|7610 FM2289|Normangee|TX|77871|(936) 396-6300
 n356747865|Union Prim Church|31.6507|-96.3630|||Teague|TX
 n356748289|Watson Chapel|31.1360|-96.2616|||Marquez|TX
 n356748383|Wesley Church|31.6774|-96.2964|||Teague|TX
 n356748409|West Boone Prairie Church|31.1549|-96.4956|||Franklin|TX
 n356748783|Wilson Chapel|31.4312|-96.2288|||Donie|TX
 n356749087|Antioch Church|31.5493|-96.1996|||Teague|TX
-n356749312|Cedar Creek Church|31.5685|-96.2853|||Teague|TX
+n356749312|Cedar Creek Church|31.5685|-96.2853|baptist|430 S FM 80|Teague|TX|75860|(254) 739-3147
 n356749990|Little Star Church|31.5155|-96.0850|||Buffalo|TX
-n356750063|Lost Prairie Church|31.4992|-96.3709|||Groesbeck|TX
+n356750063|Lost Prairie Church|31.4992|-96.3709|baptist|514 FM 3371|Groesbeck|TX|76642|(254) 729-5331
 n356750201|Mount Pleasant Church|31.5651|-96.0072|||Buffalo|TX
 n356750531|Saint Johns Church|31.4577|-96.8206|||Mart|TX
 n356750563|Salem Church|31.5716|-96.2647|||Teague|TX
 n356750564|Salem Church|31.5749|-96.1744|||Teague|TX
 n356750791|Union Church|31.5259|-96.2682|||Donie|TX
 n356750848|Webb Chapel|31.5477|-96.4647|||Groesbeck|TX
-n356825754|Calvary Baptist Church|31.7266|-96.1580|baptist||Fairfield|TX
-n356825757|Faith Hope Love Baptist Church|31.7068|-96.1652|baptist||Fairfield|TX
-n356825759|First Baptist Church|31.7241|-96.1605|baptist||Fairfield|TX
-n356825763|Round Prairie Baptist Church|31.7285|-96.1444|baptist||Fairfield|TX
-n356825765|Saint Marys Catholic Church|31.6279|-96.2814|catholic||Teague|TX
-n356825767|Church of Christ|31.6352|-96.2783|churchofchrist||Teague|TX
-n356825770|Westside Church of Christ|31.6254|-96.2878|churchofchrist||Teague|TX
-n356825775|Trinity Lutheran Church|31.7213|-96.1400|lutheran||Fairfield|TX
-n356825777|Saint James United Methodist Church|31.6216|-96.2883|methodist||Teague|TX
-n356826059|Spanish Assembly of God Church|31.3143|-96.8833|pentecostal||Marlin|TX
-n356826063|First Mexican Baptist Mission Church|31.3052|-96.8900|baptist||Marlin|TX
-n356826065|Providence Baptist Church|31.3021|-96.8925|baptist||Marlin|TX
-n356826068|Saint Pauls Baptist Church|31.3091|-96.8830|baptist||Marlin|TX
-n356826074|Bernard Steet Church of Christ|31.3021|-96.8889|churchofchrist||Marlin|TX
-n356826076|Power House Church of God in Christ|31.2988|-96.8903|pentecostal||Marlin|TX
-n356826078|Grace Lutheran Church|31.3121|-96.8917|lutheran||Marlin|TX
-n356826082|Davis Chapel United Methodist Church|31.3005|-96.8939|methodist||Marlin|TX
-n356826086|Bible Way Church|31.3017|-96.8843|pentecostal|804 Jackson Street|Marlin|TX|76661
+n356825754|Calvary Baptist Church|31.7266|-96.1580|baptist|220 E Main St|Fairfield|TX|75840|(903) 389-2613|http://www.calvaryfairfield.com/
+n356825757|Faith Hope Love Baptist Church|31.7068|-96.1652|baptist||Fairfield|TX|75840|(903) 389-6500
+n356825759|First Baptist Church|31.7241|-96.1605|baptist|303 S Mount St|Fairfield|TX|75840|(903) 389-3518
+n356825763|Round Prairie Baptist Church|31.7285|-96.1444|baptist|932 Main St #2238|Fairfield|TX|75840|(903) 389-4842|http://rpbcfairfield.org/
+n356825765|Saint Marys Catholic Church|31.6279|-96.2814|catholic|611 Cedar St|Teague|TX|75860|(903) 390-3890|https://www.chamberofcommerce.com/.../7306389-st-marys-catholic-church
+n356825767|Church of Christ|31.6352|-96.2783|churchofchrist|1001 N 8th Ave|Teague|TX|75860|(254) 739-2092|http://www.teaguechurch.com
+n356825770|Westside Church of Christ|31.6254|-96.2878|churchofchrist|401 Jefferson St|Teague|TX|75860|(254) 739-5949|http://www.church-of-christ.org
+n356825775|Trinity Lutheran Church|31.7213|-96.1400|lutheran|1100 E Commerce St|Fairfield|TX|75840|(903) 389-4005|https://www.trinitylutheranchurch.com
+n356825777|Saint James United Methodist Church|31.6216|-96.2883|methodist|415 Tyler St|Teague|TX|75860|(254) 739-2621|http://www.umc.org
+n356826059|Spanish Assembly of God Church|31.3143|-96.8833|pentecostal|910 Foster St|Marlin|TX|76661|(254) 883-3160|http://ag.org
+n356826063|First Mexican Baptist Mission Church|31.3052|-96.8900|baptist|309 Coleman St|Marlin|TX|76661|(254) 883-2516|http://www.fbcmarlin.com
+n356826065|Providence Baptist Church|31.3021|-96.8925|baptist|412 Commerce St|Marlin|TX|76661|(254) 883-5559|http://pbc1.net
+n356826068|Saint Pauls Baptist Church|31.3091|-96.8830|baptist|920 Capps St|Marlin|TX|76661|(254) 883-2605|http://marlintx.net/index.aspx
+n356826074|Bernard Steet Church of Christ|31.3021|-96.8889|churchofchrist|519 Rickelman St|Marlin|TX|76661|(254) 883-6079|https://bernard-st-church-of-christ.hub.biz
+n356826076|Power House Church of God in Christ|31.2988|-96.8903|pentecostal|701 Commerce St|Marlin|TX|76661|(254) 883-6668
+n356826078|Grace Lutheran Church|31.3121|-96.8917|lutheran|432 Houghton Ave|Marlin|TX|76661|(254) 803-2475
+n356826082|Davis Chapel United Methodist Church|31.3005|-96.8939|methodist|300 Conoly St|Marlin|TX|76661|(254) 883-2953|http://umc.org/
+n356826086|Bible Way Church|31.3017|-96.8843|pentecostal|804 Jackson Street|Marlin|TX|76661|(254) 803-5093|https://www.cureandfrancis.com
 n356826088|First Presbyterian Church|31.3099|-96.8942|presbyterian||Marlin|TX
 n356826090|Church Saint Pauls|31.3024|-96.8925|||Marlin|TX
-n356832402|First Church of God|31.8454|-96.7922|pentecostal||Hubbard|TX
-n356832554|First Baptist Church|31.8490|-96.7983|baptist||Hubbard|TX
+n356832402|First Church of God|31.8454|-96.7922|pentecostal|205 NW 2nd St|Hubbard|TX|76648|(903) 229-3092|http://faithlife.com/fcog-hubbard/activity
+n356832554|First Baptist Church|31.8490|-96.7983|baptist|501 N Magnolia Ave|Hubbard|TX|76648|(254) 576-2539|http://www.fbcgraham.com
 n356832566|Primitive Baptist Church|31.8543|-96.7903|baptist||Hubbard|TX
 n356832814|Meier Settlement United Methodist Church|31.4932|-96.9069|methodist||Riesel|TX
-n356832850|Church of Christ of Mart|31.5413|-96.8322|churchofchrist||Mart|TX
+n356832850|Church of Christ of Mart|31.5413|-96.8322|churchofchrist|509 E Limestone St|Mart|TX|76664|(254) 876-2620|http://www.church-of-christ.org/
 n356832863|North Side Church of Christ|31.5396|-96.8419|churchofchrist||Mart|TX
-n356833032|Saint Marys Baptist Church|31.5402|-96.8408|baptist||Mart|TX
-n356833105|First Baptist Church of Mart|31.5432|-96.8322|baptist||Mart|TX
-n356833171|Mount Pleasant Baptist Church|31.5338|-96.8336|baptist||Mart|TX
-n356833178|Mount Zion Baptist Church|31.5388|-96.8408|baptist||Mart|TX
-n356833795|Northside Baptist Church|31.6907|-96.4801|baptist||Mexia|TX
-n356833797|South McKinney Street Baptist Church|31.6688|-96.4818|baptist||Mexia|TX
-n356833801|Sweet Home Baptist Church|31.6838|-96.4661|baptist||Mexia|TX
-n356833804|Temple Baptist Church|31.6739|-96.4751|baptist||Mexia|TX
-n356833807|Union Baptist Church|31.6781|-96.4894|baptist||Mexia|TX
+n356833032|Saint Marys Baptist Church|31.5402|-96.8408|baptist|302 W Texas Ave|Mart|TX|76664|(254) 723-5618
+n356833105|First Baptist Church of Mart|31.5432|-96.8322|baptist|601 E Texas Ave|Mart|TX|76664|(254) 876-2521|http://fbcmart.org/
+n356833171|Mount Pleasant Baptist Church|31.5338|-96.8336|baptist|703 S Elm St|Mart|TX|76664|(254) 876-2971|http://www.mtpleasantorlando.org
+n356833178|Mount Zion Baptist Church|31.5388|-96.8408|baptist|500 W Texas Ave|Mart|TX|76664|(254) 876-2724|http://www.mountzion.net
+n356833795|Northside Baptist Church|31.6907|-96.4801|baptist|910 N Kaufman St|Mexia|TX|76667|(254) 562-6341|http://www.nsbcweatherford.com
+n356833797|South McKinney Street Baptist Church|31.6688|-96.4818|baptist|828 S McKinney St|Mexia|TX|76667
+n356833801|Sweet Home Baptist Church|31.6838|-96.4661|baptist|311 N Baker St|Mexia|TX|76667|(254) 562-3330
+n356833804|Temple Baptist Church|31.6739|-96.4751|baptist|719 S Red River St|Mexia|TX|76667|(254) 562-6314|http://templebcmexia.net/
+n356833807|Union Baptist Church|31.6781|-96.4894|baptist||Mexia|TX|76667|(254) 562-2612|https://www.unionbaptistchurch.org
 n356833813|Church of Christ|31.6774|-96.4825|churchofchrist||Mexia|TX
-n356833816|Westside Church of Christ|31.6792|-96.4891|churchofchrist|102 South Herman Street|Mexia|TX||(254) 562-5740
-n356833819|Grace Tabernacle Church of God in Christ|31.5252|-96.5252|pentecostal||Groesbeck|TX
-n356833822|Faith Lutheran Church|31.6664|-96.4974|lutheran||Mexia|TX
-n356833825|Saint Luke United Methodist Church|31.6768|-96.4871|methodist|405 South Belknap Street|Mexia|TX
-n356833830|First Presbyterian Church|31.6832|-96.4832|presbyterian||Mexia|TX
-n356833899|Saint John African Methodist Episcopal Church|31.6838|-96.4887|methodist||Mexia|TX
-n356833902|Glad Tidings Assembly of God Church|31.6869|-96.4954|pentecostal||Mexia|TX
-n356833905|Alexander Chapel Primitive Baptist Church|31.6825|-96.4660|baptist||Mexia|TX
-n356833908|Antioch Baptist Church|31.6852|-96.4888|baptist||Mexia|TX
-n356833916|First Baptist Church Mexia|31.6829|-96.4804|baptist|East Carthage Street|Mexia|TX||(254) 562-5576|https://firstbaptistmexia.com/|Su 10:15
-n356833919|Ford Chapel Primitive Baptist Church|31.6825|-96.4949|baptist||Mexia|TX||(254) 562-6275
-n356833922|Little Zion Baptist Church|31.6823|-96.4647|baptist|1214 East Commerce Street|Mexia|TX
-n6461168811|Stewart Memorial United Methodist Church|31.4619|-96.0589|methodist|315 South Fairfield Street|Buffalo|TX||(903) 322-4319
-w1036375034|First United Methodist Church of Dawson|31.8956|-96.7158|methodist|208 North Main Street|Dawson|TX|76639
-w1113202670|Reagan United Methodist|31.2204|-96.7829|methodist||Reagan|TX
+n356833816|Westside Church of Christ|31.6792|-96.4891|churchofchrist|102 South Herman Street|Mexia|TX|76667|(254) 562-5740
+n356833819|Grace Tabernacle Church of God in Christ|31.5252|-96.5252|pentecostal|601 Washington Ave|Groesbeck|TX|76642|(254) 729-3929|http://www.churchofgod.cc
+n356833822|Faith Lutheran Church|31.6664|-96.4974|lutheran|401 S Martin L King Jr Hwy|Mexia|TX|76667|(254) 562-7756|https://www.lcms.org/
+n356833825|Saint Luke United Methodist Church|31.6768|-96.4871|methodist|405 South Belknap Street|Mexia|TX|76667|(254) 562-3162|http://www.umc.org
+n356833830|First Presbyterian Church|31.6832|-96.4832|presbyterian|Carthage St|Mexia|TX|76667|(254) 562-3344|https://sites.google.com/site/1stpresbyterianchurchmexiatx/
+n356833899|Saint John African Methodist Episcopal Church|31.6838|-96.4887|methodist|308 W Milam St|Mexia|TX|76667|(254) 562-2405|https://www.ame-church.com/
+n356833902|Glad Tidings Assembly of God Church|31.6869|-96.4954|pentecostal|829 State Hwy 171|Mexia|TX|76667|(254) 562-6125
+n356833905|Alexander Chapel Primitive Baptist Church|31.6825|-96.4660|baptist|201 N Baker St|Mexia|TX|76667|(254) 562-3163|https://www.yellowpagesgoesgreen.org/Mexia-TX/Alexander
+n356833908|Antioch Baptist Church|31.6852|-96.4888|baptist|600 N Denton St|Mexia|TX|76667|(254) 747-4234|http://antiochbaptistchurchga.com
+n356833916|First Baptist Church Mexia|31.6829|-96.4804|baptist|East Carthage Street|Mexia|TX|76667|(254) 562-5576|https://firstbaptistmexia.com/|Su 10:15
+n356833919|Ford Chapel Primitive Baptist Church|31.6825|-96.4949|baptist||Mexia|TX|76667|(254) 562-6275
+n356833922|Little Zion Baptist Church|31.6823|-96.4647|baptist|1214 East Commerce Street|Mexia|TX|76667|(254) 562-7598
+n6461168811|Stewart Memorial United Methodist Church|31.4619|-96.0589|methodist|315 South Fairfield Street|Buffalo|TX|75831|(903) 322-4319|https://outlook.live.com/owa/calendar/f586a394-888b-4c69-b8f4-e02b0f3c4c3d/59f85b00-2816-43a5-bbdf-3e6c817ecdc8/cid-91042AC17F2A9BC9/calendar.ics
+o10296147552720|Upon This Rock Missionary Church|31.6475|-96.4281||124 County Road 502|Mexia|TX|76667|(254) 203-2498
+o103317726495304|Point Enterprise First Baptist Church|31.6599|-96.4260|baptist|375 LCR 498|Mexia|TX|76667|(254) 562-5016
+o103524988587923|First Lutheran Church|31.0764|-96.9760|lutheran|105 Avenue E|Rosebud|TX|76570|(254) 583-7505|https://www.lcms.org/
+o104427121277123|Buffalo Church of Christ|31.4613|-96.0665|churchofchrist|100 S Buffalo St|Buffalo|TX|75831|(903) 322-5659|http://church-of-christ.org
+o104856399303471|Central Baptist Church|31.4121|-96.5723|baptist|203 E 10th St|Thornton|TX|76687|(254) 385-6421|http://www.thorntoncbc.org/
+o105709893388404|Grayson Chapel Baptist Church|31.6263|-96.2892|baptist|235 FM 1365|Teague|TX|75860|(254) 739-2139
+o106582394935233|Spirit Filled Church of Hubbard|31.8525|-96.7908|pentecostal|301 N Miller Ave|Hubbard|TX|76648|(254) 205-5284
+o106885681666730|First Methodist Church|31.5440|-96.8312|methodist|701 E Texas Ave|Mart|TX|76664|(254) 876-2751|http://fmcmart.org/
+o10793812350850|Living Proof Church|31.5270|-96.5340||401 W Sabine St|Groesbeck|TX|76642|(254) 729-5453|http://www.lpcgroesbeck.com
+o108744882569163|Jones Chapel Church|31.7095|-96.1638||360 Church St|Fairfield|TX|75840|(903) 389-3451|https://joneschapel.org/
+o108765743139750|Iglesia Bautista Betel|31.0697|-96.9767|baptist|409 US-77|Rosebud|TX|76570|||||es
+o109047136198608|Williams Chapel Church Of God In Christ|31.0741|-96.9849|pentecostal|907 W Avenue E|Rosebud|TX|76570|(254) 444-8751
+o109541888471659|Iglesia De Dios Cristo Viene|31.7541|-96.6494||105 S 2ND St|Coolidge|TX|76635|(972) 741-7459||||es
+o115934008141442|Antioch Missionary Baptist Church - Marlin|31.3095|-96.8768|baptist|1222 Capps St|Marlin|TX|76661|(254) 883-5251
+o116276320750252|First United Methodist Church of Riesel|31.4763|-96.9176|methodist|510 E Frederick St|Riesel|TX|76682|(254) 896-3431
+o117318672026975|First Assembly of God|31.4086|-96.1093|pentecostal|2912 N Main St|Jewett|TX|75846|(903) 626-4231|http://www.ag.org
+o119031665241528|Church of Christ|31.3052|-96.6311|churchofchrist|300 S Narcissus St|Kosse|TX|76653|(254) 375-2300|http://church-of-christ.org/
+o121190428984729|Word of Life Family Worship Center|31.5413|-96.5241||193 County Rd 412|Groesbeck|TX|76642|(254) 729-2743|http://www.wolgroesbeck.com/
+o121891648612437|Heritage of Faith Family Worship Center|31.6282|-96.4891||1347 Lcr 462|Mexia|TX|76667
+o122871917666158|Church Of Christ|31.3040|-96.8996|churchofchrist||Marlin|TX||(214) 535-1972|https://www.marlincoc.org/
+o124215796336240|Corinth Baptist Church|31.5936|-96.1428|baptist|FM 489|Teague|TX|75860|(903) 389-8398|http://www.yellowpages.com/teague-tx/mip/corinth-baptist-church-19896353
+o125194561374157|First Baptist Church - Wortham|31.7861|-96.4641|baptist|300 S 3rd St|Wortham|TX|76693|(254) 765-8878|http://www.fbcwortham.com
+o130266480273522|Faith Fellowship Baptist Church|31.7027|-96.1744|baptist|814 I-45|Fairfield|TX|75840|(430) 800-5131|https://faithfellowshipff.com/
+o132551970909677|Covenant Life Fellowship|31.6759|-96.4774||515 S Canton St|Mexia|TX|76667|(254) 562-6636|http://welovemexia.org
+o133396999181320|Ebenezer Baptist Church|31.3064|-96.8911|baptist|419 Live Oak St|Marlin|TX|76661|(254) 883-3248|http://www.ebenezerbaptistchurch.net
+o13441885720690|Iglesia Del Dios De La Profecia Palabra De Vida|31.5289|-96.5303||610 N Ellis St|Groesbeck|TX|76642|(903) 390-5132||||es
+o135424541865748|Cedar Stone Family Worship|31.6383|-96.2807|||Teague|TX|75860|(903) 388-6035|http://Cedarstonefamilyworship.org/
+o136202281823218|Franklin Church of Christ|31.0292|-96.4866|churchofchrist|517 Bremond St #1175|Franklin|TX|77856|(979) 828-4205|http://www.franklincofc.com/
+o136330886189162|Evergreen Primitive Baptist Church|31.8966|-96.7076|baptist|311 FM 709|Dawson|TX|76639|(254) 578-1566|http://evergreenbaptistchurch.us
+o137095130080459|First Assembly of God Church|31.8985|-96.7235|pentecostal|409 W TX-31|Dawson|TX|76639|(254) 578-3004|http://dawsonassembly.org/
+o137247893794476|Saint Kateri Tekakwitha Roman Catholic Church|31.4596|-96.0700|catholic|208 N Merrill St|Buffalo|TX|75831|(903) 322-3705|http://www.DioceseOfTyler.org/
+o13962649612030|Jewett United Methodist Church|31.3598|-96.1470|methodist|223 S Broadway St|Jewett|TX|75846|(903) 626-4003|http://www.nyac.com/
+o140345655059687|Upper Zion Missionary Baptist Church|31.2906|-96.8817|baptist|120 County Rd 2863|Marlin|TX|76661|(254) 803-5285|https://marlintx.net/index.aspx
+o141102891282075|First United Methodist Church|31.6818|-96.4788|methodist|203 N Canton St|Mexia|TX|76667|(254) 562-5567|http://fumcmexia.org/
+o143271979184026|First Methodist Church|31.0296|-96.1187|methodist|402 Main St|Normangee|TX|77871|(936) 396-3431|http://www.fmcngee.org/
+o144835660852626|Point of Faith Church|31.8504|-96.7987|pentecostal|105 NE 6th St|Hubbard|TX|76648|(254) 799-1448
+o151008109182311|First Baptist Church|31.3076|-96.6312|baptist|107 N Myrtle St|Kosse|TX|76653|(254) 376-2326|http://www.abc-usa.org
+o151135703667944|Unlimited Praises Ministries|31.6813|-96.4845||115 E Commerce St|Mexia|TX|76667|(254) 472-9383|https://www.youinweb.com/ZIP/76667/Unlimited-Praise-Ministry
+o151175108661745|Union Memorial UMC, Sandy Texas|31.7277|-96.6759|methodist|414 LCR 180|Coolidge|TX|76635|(254) 353-2250|http://unionmemorial8.wix.com/unionmemorialsandy1
+o152175669736433|First Baptist Church|31.0308|-96.1184|baptist|202 4th St|Normangee|TX|77871|(936) 396-2181|http://www.fbcnormangee.com/
+o155245257715880|Andrew Chapel Baptist Church|31.5267|-96.5279|baptist|Cypress St|Groesbeck|TX|76642|(254) 729-2861
+o160626409328476|Church Christian Lighthouse|31.8434|-96.7966||401 SW 1st St|Hubbard|TX|76648|(254) 576-3004
+o161431361775110|New Jerusalem Baptist Church|31.6587|-96.9663|baptist|204 S Lake St|Axtell|TX|76624|(254) 863-9977|http://www.njbcaxtelltx.org/
+o163462070991957|Franklin Methodist|31.0260|-96.4879|methodist|116 W Decherd St|Franklin|TX|77856|(979) 828-3355|http://franklinmethodist.org/
+o164135401311993|GLC Marlin|31.3065|-96.8816||1009 Live Oak St|Marlin|TX|76661||http://www.churchfinder.com/churches/tx/marlin/gospel-lighthouse-church
+o165443969682730|Fairfield No.1 Church of God in Christ|31.7001|-96.1653|pentecostal|100 TX-75|Fairfield|TX|75840|(281) 732-2082
+o16557175599174|St. John's Episcopal Church|31.3112|-96.8923|episcopal|514 Carter St|Marlin|TX|76661|(254) 803-3800
+o166187883383127|Axtell Baptist Church|31.6599|-96.9717|baptist|255 N 4th St|Axtell|TX|76624|(254) 863-5377|https://axtellbaptist.org/
+o16645520369802|Stone Church|31.6816|-96.4823||307 E Commerce St|Mexia|TX|76667|(254) 299-7121|http://stonechurch.net/
+o166816541965134|Groesbeck Church of Christ|31.5226|-96.5361|churchofchrist|201 S Ellis St|Groesbeck|TX|76642|(254) 729-5355|http://Www.groesbeckcoc.com/
+o170055141125202|Robertson County Cowboy Church|31.0100|-96.5384||3470 FM1644|Franklin|TX|77856|(979) 218-4975|http://www.RobertsonCountyCowboyChurch.com/
+o170609526013156|Greater Truth Church|31.3062|-96.8962||212 Live Oak St|Marlin|TX|76661
+o170730117636670|Common Ground Cowboy Church|31.2385|-96.6457||890 TX-14|Kosse|TX|76653|(832) 840-1085|http://www.commongroundcowboychurch.org/
+o170821682876379|First Street Holland Baptist Church|31.4601|-96.0616|baptist|303 Railroad St|Buffalo|TX|75831|(903) 322-4618|http://www.fbcbuffalo.org
+o17085792335398|Rosebud Church of Christ|31.0752|-96.9739|churchofchrist|109 Main St|Rosebud|TX|76570|(254) 583-4413|http://www.church-of-christ.org/
+o171617054448991|House Of Prayer Ministries|31.6269|-96.2826||520 Main St|Teague|TX|75860|(254) 739-2897
+o173488976720699|Iglesia Jesucristo Es Mi Refugio|31.6801|-96.4839||110 E Main St|Mexia|TX|76667|(214) 864-5859||||es
+o174093515766451|Wortham Methodist Church|31.7880|-96.4642|methodist|301 W Main Ave|Wortham|TX|76693|(254) 765-3777|http://www.fumcwortham.blogspot.com
+o17454818128389|First Christian Church|31.3077|-96.8633|disciples|5099 TX-7|Marlin|TX|76661|(254) 883-2157|https://disciples.org/congregations/claiming-their-names
+o175358738123096|First Baptist Church Parsonage|31.8907|-96.7130|baptist|305 S Main St|Dawson|TX|76639|(254) 578-3000|http://fbctyler.org
+o17792220661111|Iglesia Monte Carmelo|31.5186|-96.5391||607 S Ellis St|Groesbeck|TX|76642|||||es
+o178863217402425|Zion Baptist Church|31.0321|-96.1093|baptist|108 E Main St|Normangee|TX|77871|(936) 396-9917
+o179095468590641|Pleasant Olive Baptist Church|31.9195|-96.8911|baptist|300 Pear St|Malone|TX|76660|(254) 533-5627
+o179552792697218|Rocky Creek Baptist Church|31.5420|-96.8402|baptist|215 N Elm St|Mart|TX|76664|(254) 876-3139
+o179675371861802|U-Turn Church Rosebud|31.0717|-96.9816||811 W Main St|Rosebud|TX|76570|(254) 749-2981
+o180044695323418|Abundant Life Church|31.3051|-96.8901||200 Kennedy St|Marlin|TX|76661|(254) 316-8522|http://alcmarlin.org/
+o182203905329464|Marquez Methodist Church|31.2387|-96.2554|methodist|306 S Austin St|Marquez|TX|77865|(903) 952-2030
+o190252578345176|Richland FBC|31.9276|-96.4309|baptist|100 Normandy Ave|Richland|TX|76681|(903) 602-0182
+o191355065668595|First Baptist Church of Flynn|31.1525|-96.1237|baptist|11085 Farm to Market 977 West|Normangee|TX|77871|(936) 396-6611
+o191438958504009|First Baptist Church of Jewett|31.3624|-96.1480|baptist|509 Division St|Jewett|TX|75846|(903) 626-5571|http://www.fbcjewett.org/
+o192720140974051|Lone Star Cowboy Church of Limestone County|31.6773|-96.5329||2244 US-84|Mexia|TX|76667||https://mexiacowboychurch.com/
+o193336160712988|St James PB Church|31.7510|-96.6535||606 Bell St|Coolidge|TX|76635|(254) 786-4874
+o193410781432322|Fairfield Christian Center|31.7222|-96.1357||180 Freestone County Rd 237|Fairfield|TX|75840|(903) 389-2040|http://www.romans24.com/
+o193437161635061|God's House of Deliverance|31.6761|-96.4921|pentecostal|530 W Hopkins St|Mexia|TX|76667|(254) 562-9101
+o194984858580963|Normangee Church of Christ|31.0293|-96.1182|churchofchrist|323 Main St|Normangee|TX|77871|(903) 421-8137|https://www.normangeechurchofchrist.com/
+o195155661414161|St John Baptist Church|31.3556|-96.1384|baptist|320 Sugar St|Jewett|TX|75846|(903) 626-5546
+o197633174207132|Landmark Baptist Church|31.7011|-96.5181|baptist|Highway 171 FM 2838|Mexia|TX|76667|(254) 562-2400|http://www.lbcmexia.org/
+o1994666909644|Destination Church Franklin|31.0228|-96.4220|||Franklin|TX||(979) 820-1783|http://www.destinationchurchfranklin.com/
+o202544761956962|First Assembly of God of Teague, Tx|31.6360|-96.2828|pentecostal|1016 N 4th Ave|Teague|TX|75860|(254) 739-3867|http://www.ag.org
+o203401628933238|Pentecostals of Franklin|31.0293|-96.4811|pentecostal|614 US-79|Franklin|TX|77856|(979) 828-4952|http://www.pentecostalsoffranklin.com/
+o203747299363290|Hopewell Missionary Baptist Church|31.6515|-96.9775|baptist|124 E Seley|Axtell|TX|76624|(254) 863-5350
+o204047264205522|Secret Place Family Worship Center|31.0276|-96.4808||510 Park St|Franklin|TX|77856|(706) 575-7933|https://secretplace.churchvisit.org/
+o204722277281688|Shepherd of the Prairie Lutheran Church|31.0265|-96.4867|lutheran|105 E Decherd St|Franklin|TX|77856|(979) 828-3807
+o205713001615537|Northcrest Church of Christ|31.6906|-96.4978|churchofchrist|918 Techuacana Rd|Mexia|TX|76667|(254) 562-3533|https://www.nc-coc.org/
+o207722067581760|Marlin Missionary First Baptist|31.3009|-96.8964|baptist|507 Bennett St|Marlin|TX|76661|(254) 883-2381|http://www.marlindemocrat.com
+o208012496888980|Teague Bible Church|31.6342|-96.2621|nondenom|390 Co Rd 553|Teague|TX|75860|(254) 203-0489|http://www.teaguebiblechurch.org/
+o208598917522602|Hubbard Cowboy Church|31.8281|-96.7798||877 State Hwy 171|Hubbard|TX|76648|(254) 855-3843|http://www.hubbardcowboychurch.com/
+o208836719466453|Reagan Baptist Church|31.2204|-96.7857|baptist|206 County Rd 2901|Reagan|TX|76680
+o20914341703693|Kosse Methodist Church, Kosse, Texas|31.3058|-96.6324|methodist|305 W Monroe|Kosse|TX|76653|(254) 375-2426|https://www.globalmethodist.org/
+o211318028642355|Church of The Living God PGT|31.3016|-96.8971||115 George St|Marlin|TX|76661|(254) 883-2080|http://ctlgcwff.org
+o21159211414139|South New Hope Baptist Church|31.0202|-96.4869|baptist|611 S Calvert St|Franklin|TX|77856|(979) 828-5359|http://southnewhopebaptistchurch.placeweb.site/
+o211593429782639|Paul Francis Ministries and the House of Salvation and Deliverance|31.8982|-96.7210|pentecostal|611 N Smith Ave|Dawson|TX|76639|(903) 467-6370
+o211732896057063|Malone Baptist Church|31.9193|-96.8973|baptist|306 W Mesquite St|Malone|TX|76660|(254) 530-1316
+o213254870192043|First United Methodist Church|31.6290|-96.2829|methodist|420 Walnut St|Teague|TX|75860|(254) 739-2095
+o213399944076550|Flynn United Methodist Church|31.1512|-96.1265|methodist|FM 39 &|Normangee|TX|77865|(979) 450-1316|http://www.fumcngee.org/
+o213938796087606|New Life Tabernacle|31.6760|-96.5451||1679 US-84 W|Mexia|TX|76667|(254) 652-7665|http://www.newlife4u.net/
+o217269923956071|Cameron Chapel Cogic|31.6816|-96.4627|pentecostal|1304 E Main St|Mexia|TX|76667
+o217965227792882|Gift Street Church of Christ|31.3107|-96.8862|churchofchrist|717 Gift St|Marlin|TX|76661|(254) 881-5882
+o219890834621666|Bethsadie Missionary Baptist|31.6676|-96.5574|baptist|373 County Road 480|Mexia|TX|76667|(254) 562-6777|http://thebethchurchnmexia.org/
+o220701421943308|Victory Full Gospel Fellowship|31.7824|-96.4653|pentecostal|620 S 3rd St|Wortham|TX|76693|(254) 765-3002
+o220825121343308|Pursley Missionary Baptist Church|31.9119|-96.5457|baptist|8120 FM 642|Purdon|TX|76679|(903) 673-2322
+o221332030001005|Cornerstone Fellowship Church|31.4752|-96.9237||207 E Frederick St|Riesel|TX|76682|(254) 896-5021|http://cornerstoneweb.org
+o22149430790828|Lonestar Cowboy Church|31.6859|-96.4595||1335 E Milam St|Mexia|TX|76667|(254) 562-2700|http://www.lonestarcowboychurch.com
+o223357970818693|Eighth Avenue Baptist Church|31.6255|-96.2793|baptist|201 S 8th Ave|Teague|TX|75860|(254) 739-2450|http://www.churchfinder.com/churches/tx/teague/eighth-avenue-baptist-church
+o22632485944813|Pleasant Grove Baptist Church|31.1300|-96.9041|baptist|809 FM 2027|Rosebud|TX|76570|(254) 583-2363
+o226518806343383|Trinity Memorial Baptist Church Marlin Tx|31.3182|-96.8883|baptist||Marlin|TX
+o227566246806907|Ward Street Church of Christ|31.3206|-96.8984|churchofchrist|1305 Ward St|Marlin|TX|76661|(254) 883-3190
+o229755545880895|Prairie Hill Baptist Church|31.6620|-96.7947|baptist|5152 FM339|Prairie Hill|TX|76678|(254) 344-2373
+o233529479980432|Heaven Bound Cowboy Church|31.5370|-96.8582||5481 7 Mile Ln|Mart|TX|76664|(254) 876-3195
+o233988026172663|First Baptist South Teague|31.6241|-96.2867|baptist|400 J. A. Brooks Dr|Teague|TX|75860
+o234190131702015|Titus Chapel United Methodist Church|31.6279|-96.3349|methodist|300 FM1365|Teague|TX|75860
+o235243872329919|FBC Riesel|31.4765|-96.9234|baptist|301 Edwards Dr|Riesel|TX|76682|(254) 896-3421|http://www.fbcriesel.org/
+o238172424382490|Above The Fold Ministries|31.7008|-96.5177||140 Ranch Rd 2838|Mexia|TX|76667|(254) 424-2499
+o239789384965605|Inspiring Word Christian Center|31.7210|-96.1652||352 S Fairway|Fairfield|TX|75840|(903) 644-8395
+o242655093988361|First Baptist Church|31.7531|-96.6514|baptist|307 Bell St|Coolidge|TX|76635|(254) 786-2232|http://fbccool.org/
+o243617651228174|The Lord's Living Ministry|31.8537|-96.7929||701 NE 5th St|Hubbard|TX|76648|(254) 576-2561
+o244164562469447|Jubilee Church|31.5280|-96.5376||310 N Leon St|Groesbeck|TX|76642|(254) 729-2823
+o245034137156132|Mission Pentacostal|31.6806|-96.4803|pentecostal|E Main St|Mexia|TX|76667|(254) 562-6427
+o245638799383872|Christ Episcopal Church|31.6817|-96.4803|episcopal|505 E Commerce St|Mexia|TX|76667|(903) 303-2550|https://christchurchmexia.org
+o249839707959249|Fairfield Harmony Presbyterian Church|31.7261|-96.1613|presbyterian|119 W Main St|Fairfield|TX|75840|(903) 389-4272|https://fairfield-harmony-presbyterian-church.hub.biz/
+o249915032617825|Hubbard Missionary Baptist Church|31.8483|-96.7953|baptist|200 NE 3rd St|Hubbard|TX|76648|(903) 851-2429
+o249971984227935|Grace Gospel Church|31.6559|-96.9731||4385 E Old Axtell Rd|Axtell|TX|76624|(254) 717-8742|http://ggcaxtell.org/
+o250273812480694|Head Branch Baptist Church|31.5288|-96.5312|baptist|605 McClintic Dr|Groesbeck|TX|76642|(254) 729-5505|https://head-branch-baptist.hub.biz/
+o251050497652260|Mt. Gideon Primitive Baptist Church|31.5775|-96.5071|baptist|132 County Road 410|Groesbeck|TX|76642|(254) 729-2337
+o252996790091685|First Baptist Church North|31.6363|-96.2877|baptist|112 Grayson St|Teague|TX|75860|(254) 739-3309
+o253385289925716|Church On the Rock|31.5428|-96.5265||1470 TX-14|Groesbeck|TX|76642|(254) 729-3828|https://twitter.com/cotrgroesbeck
+o258517965079574|Tabernacle-Faith PB Church|31.6858|-96.4798||600 E Sumpter St|Mexia|TX|76667|(254) 472-0013
+o260744711292920|Mexia First Assembly|31.6940|-96.4755||1100 N Ross Ave|Mexia|TX|76667|(940) 594-3644|http://mexia.org/
+o26083267289885|Calvary Baptist Church|31.6753|-96.4814|baptist|519 S McKinney St|Mexia|TX|76667|(254) 562-2269|http://calvarymexia.com/
+o261191800529050|Faith Baptist|31.6553|-96.3208|baptist|1295 W US Highway 84|Teague|TX|75860|(903) 644-0605|http://faith-baptist-online.com/
+o263246487199396|St. Bernard Catholic Church|31.7267|-96.1720|catholic|630 W Main St|Fairfield|TX|75840|(903) 389-4616|http://stbernardfairfield.catholicweb.com
+o265384399099260|One Church Mexia|31.6865|-96.4669||1126 E Sumpter St|Mexia|TX|76667|(254) 237-3286|https://linktr.ee/onechurchmexia
+o265626357900964|Hilltop Lakes Chapel|31.0750|-96.2120||2 Hill Top Lakes Dr|Normangee|TX|77871|(936) 855-2386|http://hilltoplakeschapel.org/
+o268334424673912|Faith Temple Ministries|31.7989|-96.2331||686 State Highway 75 N|Fairfield|TX|75840|(903) 389-5153
+o269455120833185|Ministerio El Buen Pastor|31.6881|-96.4809|pentecostal|503 E Grayson St|Mexia|TX|76667
+o269955814935637|River of Life Family Worship Center|31.7259|-96.1566||406 E Commerce St|Fairfield|TX|75840|(903) 389-5433|http://riveroflifefwc.org
+o271286724941384|Apostolic Life|31.4695|-96.0474|pentecostal|2429 Commerce St E|Buffalo|TX|75831|(903) 322-1409|https://apostoliclifebuffalotx.weebly.com/contact.html
+o272454500710240|First United Methodist Church|31.3077|-96.8921|methodist|411 Coleman St|Marlin|TX|76661|(254) 883-3152|http://www.fmcmarlin.com/
+o272567917554233|Mustang Baptist Church|31.6587|-96.7917|baptist|5021 N FM 339|Prairie Hill|TX|76678|(254) 344-2370
+o274256194139982|Trinity Full Gospel Fellowship|31.4174|-96.5803|pentecostal|4555 S State Highway 14|Thornton|TX|76687|(254) 252-4867|http://ag.org/
+o275129056785152|Shepherd's Way Church|31.3684|-96.1407||1304 N Main St|Jewett|TX|75846|(469) 337-9519|http://www.shepherdsway.org/
+o278233550676569|Hubbard Church of Christ|31.8504|-96.7988|churchofchrist|105 NE 6th St|Hubbard|TX|76648|(254) 576-1076|http://hubbardcowboychurch.org
+o279671762383050|First Methodist Church|31.5227|-96.5343|methodist|203 W State St|Groesbeck|TX|76642|(254) 729-5137|http://www.groesbeckfmc.org/
+o30150811992041|Antioch Church Fairfield|31.7042|-96.0489||198 FM-1364|Fairfield|TX|75840|(903) 275-4696|https://antiochchurchfairfield.com/
+o32066555321374|Church of a New Beginning|31.8951|-96.7146||105 N Waco Ave|Dawson|TX|76639|(254) 578-1005|http://www.nbchurch.com
+o33664867919896|First Baptist Church|31.0270|-96.4891|baptist|215 Morgan St|Franklin|TX|77856|(979) 828-4120|http://www.firstbaptistfranklin.org/
+o356058554635|True Vine Baptist Church|31.2974|-96.8976|baptist|20590 FM 1373|Bremond|TX|76629|(254) 214-6017
+o37032441230059|New Life Church|31.7237|-96.1480|pentecostal|641 E Commerce St|Fairfield|TX|75840|(903) 251-3052|http://www.nlcfairfield.org/
+o37036774017793|Living Water Church|31.5279|-96.5378||308 N Leon St|Groesbeck|TX|76642|(254) 640-7971
+o38984672031128|Cornerstone Full Gospel Church|31.7623|-96.1953|pentecostal|303 State Highway 75 N|Fairfield|TX|75840|(903) 389-9595|http://www.cfgchurch.org/
+o39142675917369|New Life Tabernacle|31.6764|-96.3877|pentecostal|1679 US Hwy 84 W|Mexia|TX|76667|(254) 652-7665|http://www.newlife4u.net/
+o39518477967497|Dew United Methodist Church|31.7319|-96.1407|methodist|101 FM-488|Fairfield|TX|75840|(903) 322-4319|http://www.dewumc.org/
+o40897306119217|Navarro Mills Baptist Church|31.9571|-96.6834|baptist|1095 FM 667|Purdon|TX|76679|(254) 578-1560|https://www.navarromills.com/visit
+o42916624981319|Peace Ministries|31.6350|-96.2831||812 N 4th Ave|Teague|TX|75860|(254) 739-5806
+o4501020504144|Forest Glade Baptist Church|31.6129|-96.5218|baptist|4275 Highway 14 N|Mexia|TX|76667|(254) 562-2426
+o45095013252162|First Baptist Church Teague|31.6282|-96.2816|baptist|209 N 6th Ave|Teague|TX|75860|(254) 739-2353
+o48375752844943|Central Presbyterian Church|31.7870|-96.4643|presbyterian|201 S 3rd St|Wortham|TX|76693|(254) 765-3632
+o48822952350522|Lake Limestone Baptist Church|31.3242|-96.3716|baptist|17905 Sterling Robertson Dam Rd|Thornton|TX|76687|(254) 237-3285|http://lakelimestonebaptist.com/
+o49428928446767|Elm Grove Missionary Baptist Church|31.2953|-96.8969|baptist|1005 Bennett St|Marlin|TX|76661|(254) 883-3374
+o5110451637817|Cowboy Heritage Church of Freestone County|31.6799|-96.2077||309 US Highway 84 W|Teague|TX|75860|(903) 388-1035|http://www.cowboyheritagechurch.com
+o54776746073465|Shiloh church of Christ|31.5889|-96.4199|churchofchrist|259 LCR 430|Mexia|TX|76667|(254) 562-5957|http://www.shilohchurchofchrist.org/
+o55806524853394|First United Methodist Church|31.7277|-96.1608|methodist|201 N Mount St|Fairfield|TX|75840|(903) 389-2225|http://www.fumcfairfield.org/
+o57737444228227|First Baptist Church|31.1624|-96.6812|baptist|705 S Austin St|Bremond|TX|76629|(254) 746-7080|http://www.fbcgraham.com
+o60257051261703|Friendly Church of God in Christ|31.1641|-96.6706|pentecostal|605 E Collins St|Bremond|TX|76629|(254) 746-7049
+o61193750122764|Little Flock Baptist Church|31.4779|-96.2204|baptist|20190 FM-1512|Jewett|TX|75846|(903) 626-5175|http://www.littleflockbc.org/
+o61555805011687|Lovely Hope Baptist Church|31.8400|-96.7984|baptist|701 SW 2nd St|Hubbard|TX|76648|(254) 576-2040
+o64796420615594|Flynn Assembly of God|31.1530|-96.1266|pentecostal|Farm to Market Rd 39|Normangee|TX|77855|(936) 396-5013|http://www.ag.org
+o65403742499088|United Methodist Church|31.7541|-96.6513|methodist|306 Jester St|Coolidge|TX|76635|(254) 786-2212|http://www.umc.org
+o65959943629259|Dew Methodist Church - Dew, Texas|31.5764|-96.1612|methodist|222 FM-489|Teague|TX|75860|(903) 391-2864
+o66835114952839|Angus Baptist Church TX|31.9936|-96.4270|baptist|6155 S Interstate Hwy 45 E|Angus|TX|75109|(903) 875-6366
+o6690578270088|First Baptist Church|31.0481|-96.4302|baptist|3662 New Baden-Mt Pleasant Rd|Franklin|TX|77856|(979) 828-3662|http://fbcnewbaden.com
+o70308367220787|First Baptist Church of Donie|31.4756|-96.2225|baptist|309 Worthy St|Donie|TX|75838|(254) 359-4332
+o72796956009459|Hubbard Methodist Church|31.8457|-96.7973|methodist|208 NW 2nd St|Hubbard|TX|76648|(254) 576-2313|http://umc.org/
+o72945411041291|Greater Mt Hope Church|31.7515|-96.8853||816 N 1st St W|Mt Calm|TX|76673|(254) 993-2010
+o73463392942450|Progress Baptist Church|31.1724|-96.6691|baptist|808 N Anderson St|Bremond|TX|76629|(254) 746-7787
+o75513765656899|Purpose Life Church|31.0184|-96.5005||231 Cooks Ln|Franklin|TX|77856|(979) 828-3461
+o7608162201113|Bible Baptist Church|31.4692|-96.0977|baptist|7104 TX-164|Buffalo|TX|75831|(903) 388-6821
+o76121772217967|LS World Travels|31.8470|-96.7955||103 NE 2nd St|Hubbard|TX|76648
+o76902116708916|Community Chapel|31.8515|-96.7933||502 NE 4th St|Hubbard|TX|76648|(254) 576-2006|http://www.communitychapelhubbard.org/
+o7744997410147|Mount of Ararat Pentecostal church|31.7060|-96.4791|pentecostal|1611 LCR 243|Mexia|TX|76667
+o77742558013223|The Way|31.4570|-96.0802||1109 Hill St|Buffalo|TX|75831|(903) 322-2300|http://www.thewayjesus.com/
+o77913682774364|Old Time Baptist Church|31.4703|-96.9217|baptist|200 Old Time St|Riesel|TX|76682|(254) 204-1208|https://www.youtube.com/@OldTimeBaptistChurchRiesel
+o80539053742202|Church of Christ|31.2389|-96.2555|churchofchrist|145 S Austin St|Marquez|TX|77865|(903) 529-3505|http://www.church-of-christ.org
+o83004931244377|Outreach Ministries|31.7511|-96.6503||401 Askew St|Coolidge|TX|76635|(254) 786-2552|http://www.outreachministrieschurch.com
+o83317314370119|Prairie Grove Baptist Church|31.5710|-96.4171|baptist|2678 FM1953|Mexia|TX|76667|(254) 562-3730|https://prairiegrovebaptist.com/
+o87273320450795|Iglesia Lirio de los Valles|31.6345|-96.2830||721 N 4th Ave|Teague|TX|75860|||||es
+o87277712492048|Friedens Church|31.4745|-96.9238||107 S Wiebusch St|Riesel|TX|76682|(254) 896-2381|https://www.youtube.com/channel/UCmhTJxUNOOQu1WLGetQ5_Dw
+o88726376078504|True Vine Doxa Center|31.7116|-96.1659||917 S Fairway|Fairfield|TX|75840|(903) 390-9181|https://www.bizapedia.com/tx/true-vine-doxa-center.html
+o89118847450678|New Hope Baptist Church|31.1750|-96.6733|baptist|N Commerce St|Bremond|TX|76629|(254) 746-7253|https://newhopebremond.wordpress.com
+o89369719428605|Freestone Baptist Church|31.5427|-96.2485|baptist|738 S FM 80|Teague|TX|75860|(903) 284-3588|http://freestonebaptist.com/
+o90297388151107|First United Methodist Church|31.5089|-96.5212|methodist|1213 Joel St|Groesbeck|TX|76642|(254) 729-5139|http://www.umc.org
+o91714172077914|Mt Zion Baptist Church|31.7005|-96.1743|baptist|700 S Interstate 45|Fairfield|TX|75840|(903) 389-1823
+o93930935122666|Salvation Lighthouse Church|31.6915|-96.4732|pentecostal|915 N Lena St|Mexia|TX|76667|(254) 562-6205
+o96367115305342|Hiway Tabernacle Church of God|31.4510|-96.0504|pentecostal|2437 S Buffalo Ave|Buffalo|TX|75831|(903) 322-5265
+o96743936957421|Kingdom Faith Community Church|31.7068|-96.1651|nondenom|1150 S Fairway|Fairfield|TX|75840|(903) 389-3281
+o96887598037865|Fairfield Church of Christ|31.7157|-96.1399|churchofchrist|700 Post Oak Rd|Fairfield|TX|75840|(903) 389-4337
+o96924230051196|St. Paul AME Church|31.3030|-96.8913|methodist|400 Aycock St|Marlin|TX|76661|(254) 803-3732
+o97346567221478|Salem Lutheran Church|31.9528|-96.8965|lutheran|718 HCR 3424 E|Malone|TX|76660|(254) 533-2330|http://salemlutheranchurch.net/
+w1036375034|First United Methodist Church of Dawson|31.8956|-96.7158|methodist|208 North Main Street|Dawson|TX|76639|(254) 578-1305|http://www.umc.org
+w1113202670|Reagan United Methodist|31.2204|-96.7829|methodist||Reagan|TX|76680
 w1228370175|First Baptist Church of Streetman|31.8777|-96.3226|baptist|103 South Ross Avene|Streetman|TX|75859
-w1232843645|Marquez Baptist Church|31.2387|-96.2540|baptist||Marquez|TX
+w1232843645|Marquez Baptist Church|31.2387|-96.2540|baptist|138 N Trinity St|Marquez|TX|77865|(903) 529-1539|https://marquezbaptist.org/
 w1503213701|Kingdom Fellowship Bible Church|31.6378|-96.2729|nondenom|858 hwy 84 w|Teague|TX|75860||||w
 w1579981844|Nativity of the Blessed Virgin Mary Catholic Church|31.8590|-96.9311|catholic|219 West Magnolia Street|Penelope|TX|76676|(254) 533-2325|https://nbvm.org/
 w362332908|First Baptist Church of Rosebud|31.0746|-96.9749|baptist|111 Main Street|Rosebud|TX|76570|(254) 583-7563
@@ -204,18 +402,18 @@ w362336497|Saint Michael Catholic Church|31.0144|-96.9991|catholic|85 Church Str
 w362336498|Saint Ann Catholic Church|31.0713|-96.9712|catholic|511 Stallworth Street|Rosebud|TX|76519|(254) 869-2169
 w362336934|First United Methodist Church Rosebud|31.0753|-96.9747|methodist||Rosebud|TX
 w459204991|Midway Church|31.9422|-96.2519|||Eureka|TX
-w472096895|Jerusalem Church|31.6327|-96.1860|||Teague|TX
+w472096895|Jerusalem Church|31.6327|-96.1860||290 County Road 661|Teague|TX|75860
 w472796864|Criswell Church|31.4375|-96.7535|||Marlin|TX
 w473436798|Hopewell Church|31.8192|-96.0515|||Fairfield|TX
 w473660402|Rocky Branch Church|31.7405|-96.3953|||Kirvin|TX
-w671906357|First Baptist Church of Dawson|31.8967|-96.7176|baptist|407 North Main Street|Dawson|TX|76639
+w671906357|First Baptist Church of Dawson|31.8967|-96.7176|baptist|407 North Main Street|Dawson|TX|76639|(830) 321-0108|http://www.fbcgraham.com
 w684487938|Saint Francis of Assisi Catholic Church|31.0190|-96.5036|catholic|1371 FM 1644|Franklin|TX|77856|(979) 828-1269|https://www.stfrancisofassisiparish.org/
 w684880001|Saint Mary Catholic Church|31.6857|-96.4808|catholic|606 North Bonham Street|Mexia|TX|76667|(254) 562-3619|https://www.stmarysmexia.org/
 w684880072|Saint Mary Catholic Church|31.1720|-96.6723|catholic|715 North Main Street|Bremond|TX|76629|(254) 746-7789|https://catholicbremond.us/
-w685111928|First Baptist Church|31.5258|-96.5330|baptist||Groesbeck|TX
-w685112478|Bethel Baptist Church|31.5197|-96.5305|baptist||Groesbeck|TX
-w685115684|Lone Star Baptist Church|31.5288|-96.5242|baptist||Groesbeck|TX
+w685111928|First Baptist Church|31.5258|-96.5330|baptist|306 N Ellis St|Groesbeck|TX|76642|(254) 729-5120|http://www.fbcgroesbeck.com/
+w685112478|Bethel Baptist Church|31.5197|-96.5305|baptist||Groesbeck|TX|76642|(254) 729-5924
+w685115684|Lone Star Baptist Church|31.5288|-96.5242|baptist|629 N Grayson St|Groesbeck|TX|76642|(254) 729-3649
 w799453664|Saint Joseph Catholic Church|31.3094|-96.8948|catholic|311 Oakes Street|Marlin|TX|76661|(254) 803-8888
-w799463272|St Thomas More Catholic Mission|31.0531|-96.2136|catholic||Normangee|TX
+w799463272|St Thomas More Catholic Mission|31.0531|-96.2136|catholic|1 Ranch Rd|Normangee|TX|77871|(936) 855-2612|https://colwog.wixsite.com/stmcatholicmission
 w882977351|Bethel Baptist Church|31.4671|-96.0825|baptist|6168 Donie Road|Buffalo|TX|75831
 w92265706|The Branch|31.5959|-96.9879|adventist||Waco|TX

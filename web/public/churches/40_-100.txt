@@ -1,24 +1,24 @@
-n13926163987|Evangelical Free Church|40.9741|-99.0852|||Pleasanton|NE
+n13926163987|Evangelical Free Church|40.9741|-99.0852||806 N Hackberry St|Pleasanton|NE|68866|(308) 388-5995|http://pleasantonefree.church
 n13945446552|Grace Evangelical Lutheran Church|40.9497|-99.5098|lutheran||Sumner|NE
 n13945446748|United Church of Sumner|40.9496|-99.5113|||Sumner|NE
 n357751647|Adullam Church|40.6269|-99.5868|||Lexington|NE
-n357752273|Bethany Church|40.4675|-99.0854|||Axtell|NE
+n357752273|Bethany Church|40.4675|-99.0854|lutheran|903 25 Rd|Axtell|NE|68924|(308) 743-2597|http://bethanyaxtell.org/
 n357752334|Bethel Church|40.1039|-99.6490|||Stamford|NE
 n357752342|Bethel Church|40.2783|-99.4420|||Atlanta|NE
 n357752409|Bethpage Mission|40.4870|-99.1215|||Axtell|NE
-n357752883|Buffalo Grove Church|40.8734|-99.8267|||Lexington|NE
+n357752883|Buffalo Grove Church|40.8734|-99.8267|presbyterian||Lexington|NE|68850|(308) 325-0192
 n357753403|Chapel of the Lake|40.6786|-99.8298|||Lexington|NE
 n357755153|Emmanuel Church|40.2789|-99.0281|||Hildreth|NE
-n357755173|Emmaus Free Church|40.5256|-99.2745|||Funk|NE
+n357755173|Emmaus Free Church|40.5256|-99.2745||11907 738 Rd|Funk|NE|68940|(308) 263-4991|http://keeneefc.blogspot.com
 n357755364|Fairhaven Church|40.8014|-99.5787|||Lexington|NE
-n357756145|Grace Church|40.9616|-99.0824|||Pleasanton|NE
+n357756145|Grace Church|40.9616|-99.0824|lutheran|29577 Highway 10|Pleasanton|NE|68866|(308) 388-2040|http://www.lcms.org
 n357756220|Grandview Church|40.9889|-99.3359|||Miller|NE
-n357756640|Havens Chapel|40.8295|-99.0454|||Kearney|NE
-n357757016|Holcomb Church|40.5628|-99.4173|||Holdrege|NE
-n357757146|Hope Church|40.5675|-99.6796|||Smithfield|NE
+n357756640|Havens Chapel|40.8295|-99.0454|methodist|15945 Antelope Rd|Kearney|NE|68847
+n357757016|Holcomb Church|40.5628|-99.4173||74059 L Rd|Holdrege|NE|68949|(308) 995-4617|http://www.holcombchurch.org/
+n357757146|Hope Church|40.5675|-99.6796|lutheran|74094 County Rd 436|Smithfield|NE|68976|(308) 472-5014|http://www.hopelutheranchurch.co/
 n357757366|Immanuel Church|40.3364|-99.3209|||Ragan|NE
 n357757402|Immanuel Lutheran Church|40.9036|-99.2926|lutheran||Amherst|NE
-n357759317|Moses Hill Church|40.5106|-99.4419|||Loomis|NE
+n357759317|Moses Hill Church|40.5106|-99.4419||11071 737 Rd|Loomis|NE|68958|(308) 995-8316|https://covchurch.org
 n357760892|Pleasant View Church|40.2200|-99.1231|||Franklin|NE
 n357762094|Saint Johns Church|40.9014|-99.8746|||Cozad|NE
 n357762339|Saint Matthews Church|40.3517|-99.9626|||Arapahoe|NE
@@ -29,141 +29,183 @@ n357763423|Sunny Slope Church|40.0239|-99.6479|||Long Island|NE
 n357763964|Union Church|40.3520|-99.7173|||Edison|NE
 n357764586|Williamsburg Church|40.6489|-99.4543|||Elm Creek|NE
 n357781719|Evangelical Free Church|40.3672|-99.1698|||Wilcox|NE
-n357781721|Saint Johns Lutheran Church|40.3647|-99.1654|lutheran||Wilcox|NE
-n357781740|Keene Evangelical Free Church|40.4245|-99.0693|||Axtell|NE
-n357781758|Trinity Lutheran Church|40.4806|-99.1229|lutheran||Axtell|NE
-n357781764|First Presbyterian Church|40.4803|-99.1276|presbyterian||Axtell|NE
-n357781892|North Park Assembly of God Church|40.4482|-99.3789|pentecostal||Holdrege|NE
-n357781894|Trinity Evangelical Free Church|40.4533|-99.3714|other||Holdrege|NE
-n357781911|First Baptist Church|40.4550|-99.3753|baptist||Holdrege|NE
-n357781966|Westmark Evangelical Free Church|40.5981|-99.5312|||Lexington|NE
+n357781721|Saint Johns Lutheran Church|40.3647|-99.1654|lutheran|102 S Stockton St|Wilcox|NE|68982|(308) 478-5466|http://www.stjohnslutheranwilcox.org
+n357781740|Keene Evangelical Free Church|40.4245|-99.0693||662 F Rd|Axtell|NE|68924|(308) 743-2611|http://www.keeneefc.blogspot.com
+n357781758|Trinity Lutheran Church|40.4806|-99.1229|lutheran|104 E 5th St|Axtell|NE|68924|(308) 743-2196|https://www.trinitylutheranchurch.com
+n357781764|First Presbyterian Church|40.4803|-99.1276|presbyterian|406 A Ave|Axtell|NE|68924|(308) 743-2472|http://firstpresbyterianaxtell.org
+n357781892|North Park Assembly of God Church|40.4482|-99.3789|pentecostal|110 14th Ave|Holdrege|NE|68949|(308) 995-2261|http://www.mynorthpark.church/
+n357781894|Trinity Evangelical Free Church|40.4533|-99.3714|other|613 18th Ave|Holdrege|NE|68949|(308) 995-6588|https://trinityholdrege.org/
+n357781911|First Baptist Church|40.4550|-99.3753|baptist|2110 Sunset Dr|Holdrege|NE|68949|(308) 995-2228|http://www.fbcholdrege.com
+n357781966|Westmark Evangelical Free Church|40.5981|-99.5312||10597 743 Rd|Lexington|NE|68958|(308) 876-3313|https://linktr.ee/westmarkchurch
 n357781968|Loomis United Methodist Church|40.4784|-99.5069|methodist||Loomis|NE
-n357781970|Loomis Evangelical Free Church|40.4783|-99.5070|||Loomis|NE
-n357781979|Fridhem Lutheran Church|40.4625|-99.2490|lutheran||Funk|NE
+n357781970|Loomis Evangelical Free Church|40.4783|-99.5070||102 Saxon St|Loomis|NE|68958|(308) 876-2221|https://loomisefc.org/calendar/
+n357781979|Fridhem Lutheran Church|40.4625|-99.2490|lutheran|224 Lincoln St|Funk|NE|68940|(308) 263-2465
 n357781984|United Methodist Church|40.5268|-99.6338|methodist||Bertrand|NE
-n357781986|Saint Pauls Lutheran Church|40.5267|-99.6334|lutheran||Bertrand|NE
+n357781986|Saint Pauls Lutheran Church|40.5267|-99.6334|lutheran|401 Marshfield Ave|Bertrand|NE|68927|(308) 472-3711
 n357781989|Immanuel Lutheran Church|40.5268|-99.6337|lutheran||Bertrand|NE
 n357781993|Adullam Lutheran Church|40.5267|-99.6336|lutheran||Bertrand|NE
 n357782001|Atlanta United Methodist Church|40.3669|-99.4732|methodist||Atlanta|NE
 n357782027|Christian Church|40.5880|-99.8650|||Elwood|NE
-n357782029|Our Redeemer Lutheran Church|40.5856|-99.8618|lutheran||Elwood|NE
+n357782029|Our Redeemer Lutheran Church|40.5856|-99.8618|lutheran|704 Smith Ave|Elwood|NE|68937|(308) 785-2875|http://ourredeemerelwood.org/
 n357783130|Calvary Assembly of God Church|40.7870|-99.7487|pentecostal||Lexington|NE
 n357783132|Northside Church of Christ|40.7839|-99.7432|churchofchrist||Lexington|NE
-n357783134|First Presbyterian Church|40.7811|-99.7432|presbyterian||Lexington|NE
-n357783137|Berean Fundamental Church|40.7792|-99.7440|||Lexington|NE
-n357783139|First Baptist Church|40.7806|-99.7351|baptist||Lexington|NE
-n357783142|Parkview Baptist Church|40.7847|-99.7540|baptist||Lexington|NE
-n357783144|Church of Christ|40.7864|-99.7362|churchofchrist||Lexington|NE
+n357783134|First Presbyterian Church|40.7811|-99.7432|presbyterian|801 N Lincoln St|Lexington|NE|68850|(308) 324-5507|http://www.lexpresbyterian.com/
+n357783137|Berean Fundamental Church|40.7792|-99.7440|nondenom|210 W 7th St|Lexington|NE|68850|(308) 324-3095|http://berean-shoreline.org
+n357783139|First Baptist Church|40.7806|-99.7351|baptist|713 N Monroe St|Lexington|NE|68850|(308) 324-2909|http://firstbaptistlex.org/
+n357783142|Parkview Baptist Church|40.7847|-99.7540|baptist||Lexington|NE||(308) 324-4410|http://www.parkviewfamily.com/
+n357783144|Church of Christ|40.7864|-99.7362|churchofchrist|1211 N Tyler St|Lexington|NE|68850|(308) 324-3191|http://www.facebook.com/LexChurchofChrist
 n357783147|Evangelical Free Church|40.7688|-99.7411|||Lexington|NE
-n357783149|Saint Anns Catholic Church|40.7792|-99.7384|catholic||Lexington|NE
-n357783151|Trinity Lutheran Church|40.7800|-99.7396|lutheran||Lexington|NE
-n357783154|First United Methodist Church|40.7814|-99.7398|methodist||Lexington|NE
+n357783149|Saint Anns Catholic Church|40.7792|-99.7384|catholic|306 E 6th St|Lexington|NE|68850|(308) 324-4647|http://www.lexstanns.com/
+n357783151|Trinity Lutheran Church|40.7800|-99.7396|lutheran|205 E 7th St|Lexington|NE|68850|(308) 324-4341|http://www.tlclex.org/
+n357783154|First United Methodist Church|40.7814|-99.7398|methodist|201 E 8th St|Lexington|NE|68850|(308) 324-2397|http://www.firstchurchlex.org/
 n357783156|Saint Peters Episcopal Church|40.7870|-99.7309|episcopal||Lexington|NE
-n357783161|First Christian Church|40.7864|-99.7573|disciples||Lexington|NE
+n357783161|First Christian Church|40.7864|-99.7573|disciples|1206 N Erie St|Lexington|NE|68850|(308) 324-3084|https://www.lexchristianchurch.com/
 n357783163|Grace Lutheran Church|40.7911|-99.7407|lutheran||Lexington|NE
 n357783166|First Baptist Church|40.9501|-99.5051|baptist||Sumner|NE
-n357783174|Holy Rosary Church|40.7387|-99.5376|catholic||Overton|NE
+n357783174|Holy Rosary Church|40.7387|-99.5376|catholic|503 D St|Overton|NE|68863|(308) 856-4375|http://icelmcreek.wordpress.com
 n357783178|United Methodist Church|40.7386|-99.5375|methodist||Overton|NE
-n357783260|First United Methodist Church|40.8662|-99.9793|methodist||Cozad|NE
+n357783260|First United Methodist Church|40.8662|-99.9793|methodist|1515 B St|Cozad|NE|69130|(308) 784-2887|http://cozadumc.org/
 n357783262|Saint Christopher Episcopal Church|40.8667|-99.9785|episcopal||Cozad|NE
 n357783264|Cozad Presbyterian Church|40.8604|-99.9835|presbyterian|819 E Street|Cozad|NE|69130|(308) 784-2717|https://www.cozadpresbyterian.com/
 n357783266|Cozad Christian Church|40.8603|-99.9848||821 F Street|Cozad|NE|69130|(308) 784-4808|https://cozadchristianchurch.com/
 n357783268|First Church of the Nazarene|40.8613|-99.9876|nazarene|919 H Street|Cozad|NE|69130|(308) 784-3738
-n357783270|Christ the King Catholic Church|40.8640|-99.9930|catholic||Cozad|NE
-n357783276|Primitive Baptist Church|40.8621|-99.9902|baptist||Cozad|NE
+n357783270|Christ the King Catholic Church|40.8640|-99.9930|catholic|613 W 13th St|Cozad|NE|69130|(308) 784-4161|http://christthekingcatholicchurch11.placeweb.site
+n357783276|Primitive Baptist Church|40.8621|-99.9902|baptist|75851 Rd 419|Cozad|NE|69130|(308) 784-4320
 n357783277|Church of Christ West Twelfth Street|40.8630|-99.9916|churchofchrist||Cozad|NE
-n357783279|American Lutheran Church|40.8633|-99.9837|lutheran||Cozad|NE
+n357783279|American Lutheran Church|40.8633|-99.9837|lutheran|200 E 12th St|Cozad|NE|69130|(308) 784-3264|http://www.nebraskasynod.org/
 n357783281|Church of God|40.8653|-99.9837|pentecostal||Cozad|NE
-n357783283|Living Hope Assembly of God Church|40.8689|-99.9923|pentecostal||Cozad|NE
+n357783283|Living Hope Assembly of God Church|40.8689|-99.9923|pentecostal|1800 Kiowa Ln|Cozad|NE|69130|(308) 784-4761|http://www.livinghopecozad.org/
 n357783285|Church of Christ|40.8719|-99.9775|churchofchrist||Cozad|NE
 n357783287|Saint Johns Lutheran Church|40.8597|-99.9873|lutheran||Cozad|NE
 n357783289|Community Bible Church|40.8597|-99.9873|nondenom||Cozad|NE
 n357783450|Pentecostal Church of Kearney|40.7039|-99.0712|pentecostal||Kearney|NE
-n357783454|First United Methodist Church|40.7181|-99.0766|methodist||Kearney|NE
-n357783457|Faith United Methodist Church|40.6911|-99.0815|methodist||Kearney|NE
+n357783454|First United Methodist Church|40.7181|-99.0766|methodist|4500 Linden Dr|Kearney|NE|68847|(308) 237-3158|http://www.kearneyfirstumc.org/
+n357783457|Faith United Methodist Church|40.6911|-99.0815|methodist|1623 Central Ave|Kearney|NE|68847|(308) 237-2550|http://www.kearneyfaith.org
 n357783459|Salvation Army|40.6922|-99.0815|salvation|1719 Central Avenue|Kearney|NE|68847|(308) 234-9998|https://centralusa.salvationarmy.org/western/Kearney
 n357783462|Church of Christ|40.6922|-99.0822|churchofchrist||Kearney|NE
-n357783464|Saint James Catholic Church|40.7133|-99.0795|catholic||Kearney|NE
+n357783464|Saint James Catholic Church|40.7133|-99.0795|catholic|3801 Avenue A|Kearney|NE|68847|(308) 234-5536|http://stjameschurchkearney.org
 n357783466|Kearney Seventh-day Adventist Church|40.7088|-99.0786|adventist|3312 Avenue B|Kearney|NE|68847|(308) 234-3910|http://kearney22.adventistchurchconnect.org/
 n357783469|Zion Lutheran Church|40.7001|-99.0771|lutheran||Kearney|NE
 n357783471|Victory Foursquare Church|40.7109|-99.0781|pentecostal||Kearney|NE
-n357783476|First Lutheran Church|40.7088|-99.0716|lutheran||Kearney|NE
+n357783476|First Lutheran Church|40.7088|-99.0716|lutheran|3315 G Ave|Kearney|NE|68847|(308) 237-5544|http://www.firstlutherankearney.org/
 n357783478|First Christian Church|40.7086|-99.0690|disciples||Kearney|NE
-n357783483|Church of the Nazarene|40.7068|-99.0616|nazarene||Kearney|NE
+n357783483|Church of the Nazarene|40.7068|-99.0616|nazarene|3211 Q Avenue|Kearney|NE|68847|(308) 234-9047|http://kearneynaz.com/
 n357783486|Open Bible Church|40.6922|-99.0836|nondenom||Kearney|NE
-n357783488|Saint Lukes Episcopal Church|40.6989|-99.0848|episcopal||Kearney|NE
-n357783492|Family of Christ Lutheran Church|40.6881|-99.0884|lutheran||Kearney|NE
-n357783494|First Presbyterian Church|40.7189|-99.0900|presbyterian||Kearney|NE
-n357783500|Holy Cross Lutheran Church|40.7094|-99.0964|lutheran||Kearney|NE
-n357783503|First Church of God|40.7189|-99.1034|pentecostal||Kearney|NE
+n357783488|Saint Lukes Episcopal Church|40.6989|-99.0848|episcopal|2304 2nd Ave|Kearney|NE|68847|(308) 236-5821|https://youtube.com/@st.lukesepiscopalchurchkea7833
+n357783492|Family of Christ Lutheran Church|40.6881|-99.0884|lutheran|1319 5th Ave|Kearney|NE|68845|(308) 236-7704|https://www.youtube.com/@FamilyofChristKearney/live
+n357783494|First Presbyterian Church|40.7189|-99.0900|presbyterian|4511 6th Ave|Kearney|NE|68845|(308) 234-4543|http://www.fpckearney.org
+n357783500|Holy Cross Lutheran Church|40.7094|-99.0964|lutheran|3315 11th Ave|Kearney|NE|68845|(308) 237-2944|http://www.holycrosskearney.org/
+n357783503|First Church of God|40.7189|-99.1034|pentecostal|4310 17th Ave|Kearney|NE|68845|(308) 234-3116
 n357783511|Prince of Peace Church|40.6860|-99.0667|||Kearney|NE
-n357783514|Calvary Baptist Church|40.6974|-99.0869|baptist||Kearney|NE
-n357783517|Church of Christ|40.7008|-99.0772|churchofchrist||Kearney|NE
-n357783525|First Baptist Church|40.7134|-99.1025|baptist|1616 West 39th Street|Kearney|NE|68845|||Su 08:00,11:00
-n357783531|New Life Assembly of God Church|40.7152|-99.1178|pentecostal||Kearney|NE
-n357783536|Good Shepherd Lutheran Church|40.7235|-99.0651|lutheran||Kearney|NE
+n357783514|Calvary Baptist Church|40.6974|-99.0869|baptist|225 W 22nd St|Kearney|NE|68845|(308) 206-0512|http://calvarykearney.com/
+n357783517|Church of Christ|40.7008|-99.0772|churchofchrist|302 E 25th St|Kearney|NE|68847|(308) 234-9145|http://www.kearneychurchofchrist.org/
+n357783525|First Baptist Church|40.7134|-99.1025|baptist|1616 West 39th Street|Kearney|NE|68845|(308) 234-2311|http://www.kearneyfb.org|Su 08:00,11:00
+n357783531|New Life Assembly of God Church|40.7152|-99.1178|pentecostal|2715 W 39th St|Kearney|NE|68845|(308) 234-1881|http://www.mynewlifechurch.com/
+n357783536|Good Shepherd Lutheran Church|40.7235|-99.0651|lutheran|1208 E 47th St|Kearney|NE|68847|(614) 625-0049|http://www.goodshepherdkearney.org/
 n357783538|Kearney Baptist Church|40.7279|-99.0735|baptist||Kearney|NE
-n357783624|Saint Marys Catholic Church|40.9709|-99.0877|catholic||Pleasanton|NE
-n357783629|Pleasanton United Methodist Church|40.9731|-99.0882|methodist||Pleasanton|NE
+n357783624|Saint Marys Catholic Church|40.9709|-99.0877|catholic|502 Sycamore St|Pleasanton|NE|68866|(308) 388-2181|http://oll-Ravenna.com/
+n357783629|Pleasanton United Methodist Church|40.9731|-99.0882|methodist|702 Sycamore St|Pleasanton|NE|68866|(308) 388-2500|https://umcpleasanton.wordpress.com/
 n357783644|United Methodist Church|40.9264|-99.3904|methodist||Miller|NE
-n357783647|Miller Christian Church|40.9263|-99.3906|||Miller|NE
+n357783647|Miller Christian Church|40.9263|-99.3906|methodist|200 W Washington Ave|Miller|NE|68858||http://www.umc.org/find-a-church/church/71592
 n357783673|Immaculate Conception Catholic Church|40.7195|-99.3722|catholic||Elm Creek|NE
-n357783684|Trinity Lutheran Church|40.8386|-99.2669|lutheran||Amherst|NE
+n357783684|Trinity Lutheran Church|40.8386|-99.2669|lutheran|107 N Cherry St|Amherst|NE|68812|(308) 826-3421|https://www.trinitylutheranchurch.com
 n357783689|Saint John Capistran Catholic Church|40.8390|-99.2691|catholic||Amherst|NE
 n357783750|Saint Mary Catholic Church|40.0767|-99.1415|catholic||Naponee|NE
 n357783757|Saint Peters Church|40.3361|-99.0448|||Hildreth|NE
 n357783760|Saint Pauls Evangelical Lutheran Church|40.3361|-99.0448|lutheran||Hildreth|NE
 n357783788|Sacred Heart Catholic Church|40.0942|-99.0370|catholic||Bloomington|NE
-n357783841|Trinity Lutheran Church|40.1332|-99.5930|lutheran||Stamford|NE
+n357783841|Trinity Lutheran Church|40.1332|-99.5930|lutheran|241 Platte Ave|Stamford|NE|68977|(308) 868-2235|http://www.trinitylutheranchurch.com
 n357783843|Evangelical Free Church|40.1332|-99.5929|||Stamford|NE
-n357783853|United Methodist Church|40.0995|-99.2212|methodist||Republican City|NE
+n357783853|United Methodist Church|40.0995|-99.2212|methodist|203 Center Ave|Republican City|NE|68971
 n357783862|Evangelical Free Church|40.1294|-99.4554|||Orleans|NE
 n357783865|Saint Mary Catholic Church|40.1292|-99.4553|catholic||Orleans|NE
-n357783871|Orleans Presbyterian Church|40.1293|-99.4553|presbyterian||Orleans|NE
+n357783871|Orleans Presbyterian Church|40.1293|-99.4553|presbyterian|206 S Republican Ave|Orleans|NE|68966|(308) 473-8388
 n357783879|Huntley Methodist Church|40.2081|-99.2943|methodist||Huntley|NE
-n357783896|United Methodist Church|40.0997|-99.3618|methodist||Alma|NE
+n357783896|United Methodist Church|40.0997|-99.3618|methodist||Alma|NE||(308) 928-2414|http://www.umc.org
 n357783898|Free Methodist Church|40.1025|-99.3582|methodist||Alma|NE
-n357783901|Peace Lutheran Church|40.1008|-99.3693|lutheran||Alma|NE
+n357783901|Peace Lutheran Church|40.1008|-99.3693|lutheran|310 US-183|Alma|NE|68920|(308) 928-2455|http://peacelcalma.com
 n357783903|First Christian Church|40.0997|-99.3604|disciples||Alma|NE
-n357783905|Saint Joseph Catholic Church|40.1014|-99.3645|catholic||Alma|NE
+n357783905|Saint Joseph Catholic Church|40.1014|-99.3645|catholic|810 4th St|Alma|NE|68920|(308) 928-2575|http://www.stjosephs-alma.com
 n357783908|Alma Evangelical Free Church|40.0972|-99.3670|||Alma|NE
-n357783954|United Methodist Church|40.2578|-99.6332|methodist||Oxford|NE
-n357783957|First Baptist Church|40.2556|-99.6365|baptist||Oxford|NE
-n357783959|Saint Johns Lutheran Church|40.2506|-99.6309|lutheran||Oxford|NE
+n357783954|United Methodist Church|40.2578|-99.6332|methodist||Oxford|NE||(308) 824-3135|http://www.umc.org
+n357783957|First Baptist Church|40.2556|-99.6365|baptist|810 Odell St|Oxford|NE|68967|(308) 824-3744|http://www.abc-usa.org
+n357783959|Saint Johns Lutheran Church|40.2506|-99.6309|lutheran||Oxford|NE||(308) 824-3269|http://stjohnoxford.church/
 n357783961|Saint Michaels Catholic Church|40.2506|-99.6309|catholic||Oxford|NE
-n357783964|Oxford Evangelical Free Church|40.2592|-99.6348|||Oxford|NE
+n357783964|Oxford Evangelical Free Church|40.2592|-99.6348||1019 Central St|Oxford|NE|68967|(308) 824-3490|http://www.mrc-oxford.org
 n357784007|Edison Christian Church|40.2773|-99.7771|||Edison|NE
 n357784012|First Christian Church|40.1372|-99.8267|disciples||Beaver City|NE
 n357784015|First United Methodist Church|40.1356|-99.8312|methodist||Beaver City|NE
 n357784018|Evangelical Wesleyan Church|40.1378|-99.8340|methodist|Q Street|Beaver City|NE
-n357784020|First Presbyterian Church|40.1375|-99.8285|presbyterian||Beaver City|NE
+n357784020|First Presbyterian Church|40.1375|-99.8285|presbyterian|822 Q St|Beaver City|NE|68926|(308) 268-2041|http://www.pcusa.org/
 n357784024|Friendship Center for Christian Living|40.1350|-99.8254|||Beaver City|NE
 n357784026|Grace Brethren Church|40.1375|-99.8296|mennonite||Beaver City|NE
 n357784030|Free Methodist Church|40.1375|-99.8296|methodist||Beaver City|NE
 n357784032|Beaver City Seventh-day Adventist Church|40.1368|-99.8254|adventist|1106 P Street|Beaver City|NE|68926|(316) 993-0227|http://beavercity22.adventistchurchconnect.org/
-n357784050|Christian Church of Christ|40.3036|-99.9023|churchofchrist||Arapahoe|NE
-n357784052|First United Methodist Church|40.3058|-99.8953|methodist||Arapahoe|NE
-n357784054|Saint Germanus Catholic Church|40.3064|-99.9032|catholic||Arapahoe|NE
+n357784050|Christian Church of Christ|40.3036|-99.9023|churchofchrist|902 Locust St|Arapahoe|NE|68922|(308) 962-7949|http://www.church-of-christ.org
+n357784052|First United Methodist Church|40.3058|-99.8953|methodist||Arapahoe|NE|68922|(308) 962-7278|http://www.umc.org
+n357784054|Saint Germanus Catholic Church|40.3064|-99.9032|catholic|912 Chestnut St|Arapahoe|NE|68922|(308) 962-7989|https://www.lincolndiocese.org/directory/parishes/667-st-germanus-arapahoe
 n357784058|Saint Pauls Episcopal Church|40.3081|-99.8935|episcopal||Arapahoe|NE
-n357784060|Trinity Lutheran Church|40.3088|-99.9023|lutheran||Arapahoe|NE
-r14764230|All Saints Catholic Church|40.4471|-99.3655|catholic||Holdrege|NE
-w1109882979|Bethel Lutheran Church|40.4414|-99.3710|lutheran||Holdrege|NE
-w1109882980|First United Methodist Church of Holdrege|40.4403|-99.3709|methodist||Holdrege|NE
+n357784060|Trinity Lutheran Church|40.3088|-99.9023|lutheran|1005 9th St|Arapahoe|NE|68922|(308) 962-7667|http://www.trinityarapahoe.org/
+o104309519865974|River Valley Evangelical Free Church|40.3046|-99.9070||1210 Elm St|Arapahoe|NE|68922|(308) 962-7770|http://www.rivervalleyefree.com/
+o107992386653313|Lutheran Church Parsonage|40.2508|-99.6238|lutheran|420 Globe St|Oxford|NE|68967|(308) 824-3437
+o108856459462508|Elm Creek First Christian Church|40.7201|-99.3731|methodist|330 N Tyler St|Elm Creek|NE|68836|(308) 856-4530|https://www.disciples.org
+o129854582672143|Alma Berean Church|40.0995|-99.3608||202 Jewell St|Alma|NE|68920|(308) 470-1718|http://www.almaberean.org/
+o130380739397030|Northside Community Church|40.7189|-99.1035|nondenom|4310 17th Ave|Kearney|NE|68845|(308) 234-3116|http://www.northsidekearney.church/
+o143297335511891|Cozad Church of Christ|40.8664|-99.9772|churchofchrist|2117 Newell St|Cozad|NE|69130|(308) 784-2700|http://www.cozadchurchofchrist.com/
+o148410505831322|Church of God of Propecy|40.7838|-99.7432|pentecostal|1011 N Lincoln St|Lexington|NE|68850||http://www.yellowpages.com/lexington-nc/church-of-god-of-prophecy
+o150627402309301|Naponee Wesleyan Church|40.0758|-99.1427|methodist|201 Broadway St|Naponee|NE|68960|(308) 269-2067
+o152877446912603|Spirit of Life Open Bible Church|40.7062|-99.1805|nondenom|3148 Dove Hill Ave|Kearney|NE|68845|(308) 234-1185|http://www.spiritoflifekearney.com/
+o162159471227433|Wilcox Community Church|40.3674|-99.1705|nondenom|106 W Detroit St|Wilcox|NE|68982|(308) 478-5236|http://www.wilcoxcommunitychurch.org/
+o166480969671958|Lex 5th 016|40.7690|-99.7414||810 S Washington St|Lexington|NE|68850|(308) 324-3825|https://lexefc.com/
+o167161564825281|Iglesia de Dios Nueva Jerusalem|40.7786|-99.7311||720 E 6th St|Lexington|NE|68850|(308) 325-8686|https://youtube.com/channel/UCDd1d2_hXKZzUV2L-ORxaLg|||es
+o169747422597692|Centro Familiar Cristiano Nuevo Pacto|40.8590|-99.9711||728 Locust St|Cozad|NE|69130|(308) 258-7013
+o184813994365741|Iglesia Adventista del Septimo Dia|40.7739|-99.7457|adventist|400 S Harrison St|Lexington|NE|68850|(308) 325-8034||||es
+o186536901763149|Countryside Christian Church|40.7077|-99.0918||3203 8th Ave|Kearney|NE|68845|(308) 236-5916|http://countrysidekearney.com/
+o188130507752131|Citylight Kearney|40.6974|-99.0807||13 E 22nd St Ste. 4|Kearney|NE|68847||http://citylightkearney.org/
+o198234642968226|Church of God 7th Day|40.6922|-99.0816|pentecostal|1719 Central Ave|Kearney|NE|68847|(888) 667-7154
+o205843030785840|Trinity Lutheran Church|40.3347|-99.0400|lutheran|502 Sanders Ave|Hildreth|NE|68947|(308) 938-3395|http://www.trinityhildreth.com/
+o209512460686752|Spirit of Grace Church|40.4386|-99.3717||507 West Ave|Holdrege|NE|68949|(308) 995-8019|http://www.SOG.Church/
+o213140058833744|Joy World Universal Church|40.9799|-99.1406||1121 Lowry Ave NE|Minneapolis|MN|55418|(612) 235-4022
+o218507039807906|St Mary's Catholic Church|40.1353|-99.4554|catholic|109 W Linn St|Orleans|NE|68966|(308) 473-3475|http://www.dioceseoflincoln.org/yellow/parishes_orleans.htm
+o219468308820360|Iglesia Dios Es Amor|40.7785|-99.7444||511 N Madison St|Lexington|NE|68850|(308) 325-7391||||es
+o228740123169647|New Wine Fellowship|40.1268|-99.4551||620 S Orleans Ave|Orleans|NE|68966|(308) 473-1215
+o231455467549239|Iglesia deDios septimo dia|40.7781|-99.7390||209 5th E 1 #2|Lexington|NE|68850|(308) 324-2783|https://www.iglesia.com/|||es
+o243476694354985|Cornerstone Berean Church|40.6845|-99.1246||1004 30th Ave|Kearney|NE|68845|(308) 237-3628|http://cornerstoneberean.org/
+o255132070433818|Family Tabernacle|40.6922|-99.0833||1724 1st Ave|Kearney|NE|68847|(308) 234-1400
+o258429267772471|Church of Christ of Kearney Nebraska|40.6902|-99.0681|churchofchrist|1004 E 16th St|Kearney|NE|68847|(308) 240-4622|http://www.churchofchrist.us/
+o263473419040049|spirit of the rock church|40.2493|-99.6342||331 Ogden St|Oxford|NE|68967|(308) 824-3137
+o266280664943273|Friendship Center Non Denominational Church|40.1354|-99.8268||1020 O St|Beaver City|NE|68926|(308) 268-7395|http://www.friendshipcenter.com/
+o268078896047725|Assemblies of God Conference Grounds|40.7835|-99.7666|pentecostal|1006 N Airport Rd|Lexington|NE|68850|(308) 324-2361|http://www.neag.org
+o273804753426239|Iglesia pentecostes|40.7787|-99.7410|pentecostal|110 E 6th St|Lexington|NE|68850|(308) 999-9916||||es
+o274207477872901|Faith Community Beaver City|40.1329|-99.8328||207 6th St|Beaver City|NE|68926
+o274681497817218|Immanuel-Adullam|40.5252|-99.6323||404 Medina Ave|Bertrand|NE|68927|(308) 472-3310|http://www.lutheransonline.com
+o277830810631915|Word Teaching Center|40.1038|-99.3677|||Alma|NE||(308) 928-2266
+o38557024997378|Iglesia Cristiana Familias Para Cristo Jesus Hechos 1:8|40.6821|-99.0803||100 E 8th St|Kearney|NE|68847||http://FPCJ.org/|||es
+o51914385757876|The Outpost|40.7108|-99.0734||3520 F Ave|Kearney|NE|68847|(308) 237-2535|http://www.kearneyoutpost.com/
+o66716202882548|Kearney eFree Church|40.7155|-99.0919||4010 7th Ave|Kearney|NE|68845|(308) 237-5968|http://kearneyefree.com/
+o72247162954527|St James Catholic Church Kearney Ne|40.6654|-99.0824|catholic|39 S Central Ave|Kearney|NE|68847
+o75263564890179|Living Faith Fellowship|40.7085|-99.0692||3311 I Avenue|Kearney|NE|68847|(308) 234-2210|http://lffkearney.org/
+o7934712978579|Hope Evangelical Free Church|40.6832|-99.0774||907 C Ave|Kearney|NE|68847|(308) 234-4673|http://www.kearneyhope.org/
+o81188210151592|Summit Church|40.7005|-99.0691||910 E 25th St|Kearney|NE|68847|(308) 237-0220
+o83580530346010|Lighthouse Baptist Church|40.4761|-99.5070|baptist|112 Commercial St|Loomis|NE|68958|(308) 876-2126|http://preachin.com
+r14764230|All Saints Catholic Church|40.4471|-99.3655|catholic|1204 Logan St|Holdrege|NE|68949|(308) 995-4590|http://ascholdrege.com
+w1109882979|Bethel Lutheran Church|40.4414|-99.3710|lutheran|704 West Ave|Holdrege|NE|68949|(308) 995-5361|http://www.bethellcmc.org/
+w1109882980|First United Methodist Church of Holdrege|40.4403|-99.3709|methodist|604 West Ave|Holdrege|NE|68949|(308) 995-8691|http://www.holdregemethodistchurch.org/
 w1109882981|Cornerstone Community Church of the Nazarene|40.4398|-99.3764|nazarene||Holdrege|NE
-w1109882982|Saint Elizabeths Episcopal Church|40.4392|-99.3736|episcopal||Holdrege|NE
-w1109883761|Mount Calvary Lutheran Church|40.4495|-99.3697|lutheran||Holdrege|NE
-w1109883764|First Presbyterian Church|40.4458|-99.3637|presbyterian||Holdrege|NE
+w1109882982|Saint Elizabeths Episcopal Church|40.4392|-99.3736|episcopal|512 Tilden St|Holdrege|NE|68949|(308) 995-4528|http://stelizabeths.episcopal-ne.org
+w1109883761|Mount Calvary Lutheran Church|40.4495|-99.3697|lutheran|1419 East Ave|Holdrege|NE|68949|(308) 995-2208|http://mtcalvaryholdrege.org/
+w1109883764|First Presbyterian Church|40.4458|-99.3637|presbyterian|1103 Sheridan St|Holdrege|NE|68949|(308) 995-4068|http://www.pcusa.org/
 w1109884604|United Methodist Church|40.5895|-99.8581|methodist||Elwood|NE
 w143764837|Grace Fellowship Church|40.7186|-99.1062||4305 19th Avenue|Kearney|NE|68845|||Su 09:00,11:00
 w251849608|Evangelical Free Church|40.7154|-99.0924|other|4010 7th Avenue|Kearney|NE
-w251849609|Immanuel Baptist Church|40.7120|-99.0849|baptist||Kearney|NE
+w251849609|Immanuel Baptist Church|40.7120|-99.0849|baptist|3621 3rd Ave|Kearney|NE|68845|(308) 237-5237|http://faithbaptistofkearney.com/
 w446011720|Holdrege Seventh-day Adventist Church|40.4436|-99.3825|adventist|208 West 9th Avenue|Holdrege|NE|68949|(308) 237-0695|http://holdrege22.adventistchurchconnect.org/
 w528576103|Saint John Catholic Church|40.5737|-99.7413|catholic||Smithfield|NE
-w548465991|Trinity Presbyterian Church|40.7143|-99.1120|presbyterian|3910 22nd Avenue|Kearney|NE|68845
-w548521409|Berean Church|40.8671|-99.9952||1602 Avenue O|Cozad|NE|69130
+w548465991|Trinity Presbyterian Church|40.7143|-99.1120|presbyterian|3910 22nd Avenue|Kearney|NE|68845|(308) 234-3142|http://tpckearney.org/
+w548521409|Berean Church|40.8671|-99.9952||1602 Avenue O|Cozad|NE|69130|(308) 784-3675|http://berean.us
 w681993750|Saint George Orthodox Christian Church|40.6894|-99.0720|orthodox|1505 Avenue G|Kearney|NE|68847|(308) 234-6969|https://www.saintgeorgekearney.com/|Sa 17:00-17:45; Su 10:00-11:45
 w712581821|Holy Cross Campus Ministry|40.6992|-99.1046|lutheran|1814 West 24th Street|Kearney|NE|68845|(308) 236-8253
-w850276073|Campus Lutheran Ministry|40.7034|-99.0936|lutheran|2715 9th Avenue|Kearney|NE|68845|(308) 234-1828
+w850276073|Campus Lutheran Ministry|40.7034|-99.0936|lutheran|2715 9th Avenue|Kearney|NE|68845|(308) 234-1828|http://campus-lutheran.com/
 w850287985|Catholic Newman Center|40.7029|-99.0936|catholic|821 West 27th Street|Kearney|NE|68845|(308) 234-1539|https://www.lopercatholic.org/
 w850289092|United Campus Ministry at Kearney|40.7019|-99.0932|disciples|811 West 26th Street|Kearney|NE|68845||https://ucmunk.org/
-w929920681|Prince of Peace Catholic Church|40.7298|-99.1122|catholic|2407 West 56th Street|Kearney|NE|68845
+w929920681|Prince of Peace Catholic Church|40.7298|-99.1122|catholic|2407 West 56th Street|Kearney|NE|68845|(308) 236-9171|http://www.princeofpeacekearney.org/

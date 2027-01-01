@@ -1,168 +1,342 @@
 n11825040860|Lakeside City Baptist Church|33.8293|-98.5290|baptist||Lakeside City|TX
 n13195181740|Church|33.2655|-98.9983|||Olney|TX
-n14371268801|Texoma Cowboy Church|33.8244|-98.4843|||Wichita Falls|TX
+n14371268801|Texoma Cowboy Church|33.8244|-98.4843||919 US Highway 281|Wichita Falls|TX|76310|(940) 687-2237|http://www.texomacowboychurch.com/
 n3542808513|First Baptist Church|33.2198|-98.1603|baptist|200 North Knox Street|Jacksboro|TX|76458|(940) 567-3741|http://fbcjacksboro.com/
 n3542808515|Jacksboro Parish - Memorial Christian Church|33.2191|-98.1603||115 North Knox Street|Jacksboro|TX|76458|(940) 567-3735|https://www.jacksboroparish.com/
 n356699568|Bartons Chapel|33.0651|-98.2356|||Jacksboro|TX
 n356700027|Bethany Church|33.2287|-98.3189|||Bryson|TX
 n356700145|Bibleway Chapel|33.2159|-98.1598|||Jacksboro|TX
 n356705855|Flint Creek Mission|33.1784|-98.4964|||Graham|TX
-n356711163|Medlan Chapel|33.0754|-98.6837|||Graham|TX
-n356712432|Mountain Home Missionary Church|33.1773|-98.2950|baptist||Bryson|TX
-n356724594|Sparks Spring Church|33.0771|-98.1267|||Perrin|TX
-n356725880|Tonk Valley Church|33.0534|-98.6342|||Graham|TX
-n356734650|Friberg Cooper Church|33.9998|-98.4567|||Wichita Falls|TX
+n356711163|Medlan Chapel|33.0754|-98.6837|baptist|2159 Medlan Chapel Rd|Graham|TX|76450
+n356712432|Mountain Home Missionary Church|33.1773|-98.2950|baptist|221 Mountain Home Rd|Bryson|TX|76458|(940) 229-8349|http://www.mountainhomembc.org/
+n356724594|Sparks Spring Church|33.0771|-98.1267||7404 Pump Station Rd|Perrin|TX|76458
+n356725880|Tonk Valley Church|33.0534|-98.6342||154 Upper Tonk Valley Rd|Graham|TX|76450|(940) 549-8230
+n356734650|Friberg Cooper Church|33.9998|-98.4567||5511 Friberg Church Rd|Wichita Falls|TX|76305|(940) 322-7209|http://www.fribergcooperumctx.org/
 n356738411|Lake Creek Church|33.7465|-98.4742|||Wichita Falls|TX
 n356739783|Lynn Creek Chapel|33.3265|-98.3359|||Jacksboro|TX
 n356743401|Pleasant Mound Church|33.5237|-98.1395|||Bellevue|TX
 n356743416|Pleasant Valley Church|33.3307|-98.6817|||Olney|TX
 n356743424|Plum Grove Church|33.3662|-98.4470||||TX
 n356745264|Saint Luke Church|33.3843|-98.7806|||Olney|TX
-n356818238|First Baptist Church|33.8137|-98.1964|baptist||Henrietta|TX
-n356818240|Grace Temple Baptist Church|33.8207|-98.1912|baptist||Henrietta|TX
+n356818238|First Baptist Church|33.8137|-98.1964|baptist|208 S Graham St|Henrietta|TX|76365|(940) 538-5617|http://fbchenrietta.org/
+n356818240|Grace Temple Baptist Church|33.8207|-98.1912|baptist|700 N California St|Henrietta|TX|76365|(940) 538-5244|http://www.gracehenrietta.com/
 n356818242|Henrietta Primitive Baptist Church|33.8226|-98.1923|baptist||Henrietta|TX
-n356831976|Southwest Baptist Church|33.2138|-98.1700|baptist||Jacksboro|TX
+n356831976|Southwest Baptist Church|33.2138|-98.1700|baptist|718 W Mesquite St|Jacksboro|TX|76458|(940) 567-5621
 n356841565|Anderson Chapel African Methodist Episcopal Church|33.9177|-98.4778|methodist||Wichita Falls|TX
-n356841567|Fairview Assembly of God Church|33.8879|-98.5378|pentecostal||Wichita Falls|TX
-n356841569|First Assembly of God Iowa Park Church|33.9513|-98.6615|pentecostal||Iowa Park|TX
+n356841567|Fairview Assembly of God Church|33.8879|-98.5378|pentecostal|2604 Baltimore Rd|Wichita Falls|TX|76309|(940) 696-1565
+n356841569|First Assembly of God Iowa Park Church|33.9513|-98.6615|pentecostal|601 E Cash St|Iowa Park|TX|76367|(940) 592-4522|http://www.aogip.org/
 n356841573|Floral Heights Assembly of God Church|33.8937|-98.5256|pentecostal||Wichita Falls|TX
-n356841578|Antioch Baptist Church|33.9145|-98.4789|baptist||Wichita Falls|TX
+n356841578|Antioch Baptist Church|33.9145|-98.4789|baptist|601 Bonner St|Wichita Falls|TX|76301|(940) 766-2577|https://antioch-church.org
 n356841580|Barnett Road Baptist Church|33.8718|-98.5473|baptist||Wichita Falls|TX
 n356841590|Camp Chaparral Baptist Assembly Church|33.8995|-98.6445|baptist||Iowa Park|TX
-n356843680|Church of the Nazarene|33.1082|-98.5742|nazarene||Graham|TX
+n356843680|Church of the Nazarene|33.1082|-98.5742|nazarene|404 Summitt Ave|Graham|TX|76450|(940) 229-0713|http://www.nazarene.org
 n356843682|Holy Spirit Episcopal Church|33.0926|-98.5796|episcopal||Graham|TX
-n356843684|Faith Lutheran Church|33.1165|-98.5628|lutheran||Graham|TX
-n356843688|Salem Methodist Church|33.0975|-98.5765|methodist||Graham|TX
-n356843690|Cumberland Presbyterian Church|33.3685|-98.7653|presbyterian||Olney|TX
-n356843692|Grace Chapel Church|33.1123|-98.5684|||Graham|TX
+n356843684|Faith Lutheran Church|33.1165|-98.5628|lutheran|1740-1800 US-380|Graham|TX|76450|(940) 549-5155|http://www.flcgraham.org
+n356843688|Salem Methodist Church|33.0975|-98.5765|methodist|929 Texas St|Graham|TX|76450|(940) 456-9529|http://www.salemcrestviewumc.org
+n356843690|Cumberland Presbyterian Church|33.3685|-98.7653|presbyterian|210 S Avenue M|Olney|TX|76374|(940) 564-2882|http://cumberland.org
+n356843692|Grace Chapel Church|33.1123|-98.5684|baptist|1515 Old Jacksboro Rd|Graham|TX|76450|(940) 549-8308|http://graham.grace-baptist.us
 n356843694|Olney Assembly Church|33.3707|-98.7562|||Olney|TX
-n356843816|Bethel Baptist Church|33.1121|-98.5795|baptist||Graham|TX
-n356843819|Faith Baptist Church|33.1168|-98.5650|baptist||Graham|TX
+n356843816|Bethel Baptist Church|33.1121|-98.5795|baptist|209 Tennessee St|Graham|TX|76450|(940) 549-0619|https://bethelbaptistchurchgraham.wordpress.com/calendar-2/
+n356843819|Faith Baptist Church|33.1168|-98.5650|baptist||Graham|TX||(940) 549-0247|https://faith-baptist-church-tx-38.hub.biz/
 n356843821|Immanuel Baptist Church|33.3765|-98.7553|baptist||Olney|TX
-n356843823|Morningside Baptist Church|33.1067|-98.5757|baptist||Graham|TX
+n356843823|Morningside Baptist Church|33.1067|-98.5757|baptist|500 Indiana St|Graham|TX|76450|(940) 549-2177|https://www.morningsidebaptistchurchgraham.com/
 n356843825|Saint Marys Catholic Church|33.0890|-98.5706|catholic||Graham|TX
-n356843827|Church of Christ|33.1057|-98.5928|churchofchrist||Graham|TX
+n356843827|Church of Christ|33.1057|-98.5928|churchofchrist|705 Indiana St|Graham|TX|76450|(940) 549-0217|http://www.esccgraham.com
 n356843830|Church of Christ|33.3688|-98.7544|churchofchrist||Olney|TX
-n356843832|Loving Highway Church of Christ|33.1176|-98.5806|churchofchrist||Graham|TX
-n356843834|Church of God|33.1093|-98.5714|pentecostal||Graham|TX
+n356843832|Loving Highway Church of Christ|33.1176|-98.5806|churchofchrist|1025 Loving Hwy|Graham|TX|76450|(940) 549-0486|http://www.lovinghighway.com/
+n356843834|Church of God|33.1093|-98.5714|pentecostal|1417 Remington St|Graham|TX|76450|(940) 549-3308|http://www.grahamchurchofgod.net/
 n356843836|Church of God|33.3698|-98.7640|pentecostal||Olney|TX
-n356844065|Wesley United Methodist Church|33.8678|-98.4985|methodist||Wichita Falls|TX
+n356844065|Wesley United Methodist Church|33.8678|-98.4985|methodist|1526 Weeks St|Wichita Falls|TX|76302|(940) 767-1954|http://www.wesleywf.org/
 n356844071|Cornerstone Pentecostal Church of God|33.9532|-98.6845|pentecostal||Iowa Park|TX
 n356844072|First Pentecostal Church|33.9047|-98.4786|pentecostal||Wichita Falls|TX
-n356844074|First Pentecostal Church of God|33.9198|-98.5017|pentecostal||Wichita Falls|TX
-n356844078|Pentecostal Church of God in Christ|33.9145|-98.4773|pentecostal||Wichita Falls|TX
-n356844082|Good Shepherd Lutheran Church|33.9569|-98.6759|lutheran||Iowa Park|TX
+n356844074|First Pentecostal Church of God|33.9198|-98.5017|pentecostal|412 N Travis St|Wichita Falls|TX|76306|(940) 228-7362|http://www.firstpcgwf.org/
+n356844078|Pentecostal Church of God in Christ|33.9145|-98.4773|pentecostal|714 Bonner St|Wichita Falls|TX|76301|(940) 766-1536|http://www.pcg.org
+n356844082|Good Shepherd Lutheran Church|33.9569|-98.6759|lutheran|801 N 1st St|Iowa Park|TX|76367|(940) 592-5605|http://www.goodshepherdlcms.org
 n356844091|Trinity Presbyterian Church|33.8664|-98.5526|presbyterian||Wichita Falls|TX
 n356844093|Westminster Presbyterian Church|33.8729|-98.5242|presbyterian||Wichita Falls|TX
 n356844095|Emmanuel Seventh Day Adventist Church|33.9154|-98.4748|adventist||Wichita Falls|TX
 n356844099|Metropolitan Community Church of Wichita Falls|33.8882|-98.4923|nondenom||Wichita Falls|TX
 n356844102|Mitchells Chapel Church|33.9168|-98.4823|||Wichita Falls|TX
 n356844179|Grace Tabernace UPC|33.9580|-98.6760|pentecostal||Iowa Park|TX
-n356844184|Beverly Drive United Methodist Church|33.9262|-98.5326|methodist||Wichita Falls|TX
-n356844194|First United Methodist Church of Iowa Park|33.9532|-98.6667|methodist||Iowa Park|TX
-n356844198|Mount Calvary United Methodist Church|33.9182|-98.4889|methodist||Wichita Falls|TX
-n356844200|Saint Marks United Methodist Church|33.8667|-98.5481|methodist||Wichita Falls|TX
-n356844210|Pecanway Baptist Church|33.9384|-98.4684|baptist||Wichita Falls|TX
-n356844212|Pilgrims Rest Baptist Church|33.9009|-98.4806|baptist||Wichita Falls|TX
-n356844214|Pleasant Valley Baptist Church|33.9437|-98.5898|baptist||Pleasant Valley|TX
-n356844216|Progressive Baptist Church|33.9227|-98.4875|baptist||Wichita Falls|TX
-n356844218|Saint Matthews Baptist Church|33.9020|-98.4820|baptist||Wichita Falls|TX
-n356844227|Southside Baptist Church|33.8934|-98.4945|baptist||Wichita Falls|TX
+n356844184|Beverly Drive United Methodist Church|33.9262|-98.5326|methodist|813 N Beverly Dr #3533|Wichita Falls|TX|76306|(940) 761-5937|http://beverlydriveunitedmethodistchurch.com/
+n356844194|First United Methodist Church of Iowa Park|33.9532|-98.6667|methodist|201 E Bank St|Iowa Park|TX|76367|(940) 592-4116|http://www.iowaparkumc.org/
+n356844198|Mount Calvary United Methodist Church|33.9182|-98.4889|methodist|300 5th St|Wichita Falls|TX|76301|(940) 723-1400|http://www.umc.org
+n356844200|Saint Marks United Methodist Church|33.8667|-98.5481|methodist|4319 McNiel Ave|Wichita Falls|TX|76308|(940) 692-1646|http://www.stmarksmc.org/
+n356844210|Pecanway Baptist Church|33.9384|-98.4684|baptist|1417 Pecanway Dr|Wichita Falls|TX|76305|(940) 723-0538
+n356844212|Pilgrims Rest Baptist Church|33.9009|-98.4806|baptist|513 Fort Worth St|Wichita Falls|TX|76301|(940) 767-6597|https://www.pilgrimrestbaptwf.com/about
+n356844214|Pleasant Valley Baptist Church|33.9437|-98.5898|baptist||Pleasant Valley|TX||(940) 855-3439|http://www.pleasantvalleybaptist.com
+n356844216|Progressive Baptist Church|33.9227|-98.4875|baptist||Wichita Falls|TX|76301|(940) 723-0621
+n356844218|Saint Matthews Baptist Church|33.9020|-98.4820|baptist|412 Dallas St|Wichita Falls|TX|76301|(940) 766-0316|http://stmatthewbaptistchurch.com
+n356844227|Southside Baptist Church|33.8934|-98.4945|baptist|2210 Holliday Rd|Wichita Falls|TX|76301|(940) 767-3503|https://www.youtube.com/@SouthsideBaptistWF
 n356844235|Unity Missionary Baptist Church|33.9379|-98.5467|baptist||Wichita Falls|TX
 n356844237|Assumption of Mary Catholic Church|33.9212|-98.5014|catholic||Wichita Falls|TX
-n356844257|Church of Christ of Iowa Park|33.9523|-98.6656|churchofchrist||Iowa Park|TX
+n356844257|Church of Christ of Iowa Park|33.9523|-98.6656|churchofchrist|300 E Park Ave|Iowa Park|TX|76367|(940) 592-5415|http://www.iowaparkcoc.org/
 n356844263|Grant Street Church of Christ|33.8790|-98.5323|churchofchrist||Wichita Falls|TX
-n356844265|Welch Street Church of Christ|33.9115|-98.4789|churchofchrist||Wichita Falls|TX
+n356844265|Welch Street Church of Christ|33.9115|-98.4789|churchofchrist|607 Welch St|Wichita Falls|TX|76301|(940) 766-4807|https://welchstreetcoc.church/
 n356844273|Church of God of Prophecy|33.8915|-98.4951|pentecostal||Wichita Falls|TX
 n356844275|First Church of God|33.9020|-98.5306|pentecostal||Wichita Falls|TX
 n356844278|Highland Church of God|33.8878|-98.5313|pentecostal||Wichita Falls|TX
-n356844282|Pillar Ground Truth Church of God|33.9189|-98.4782|pentecostal||Wichita Falls|TX
+n356844282|Pillar Ground Truth Church of God|33.9189|-98.4782|pentecostal|1218 Gladiolus St|Wichita Falls|TX|76301|(940) 767-0632|http://chofthelivinggodchurch1.placeweb.site
 n356844284|Full Gospel Powerhouse Church of God in Christ|33.9207|-98.4839|pentecostal||Wichita Falls|TX
 n356844290|Episcopal Church Saint Stephens|33.8604|-98.5695|episcopal||Wichita Falls|TX
-n356844299|Fairway Baptist Church|33.8557|-98.5617|baptist||Wichita Falls|TX
-n356844304|Faith Freewill Baptist Church|33.8779|-98.4859|baptist||Wichita Falls|TX
-n356844310|First Primitive Baptist Church|33.9204|-98.5326|baptist||Wichita Falls|TX
-n356844322|Iglesia Libertad Bautista Church|33.8782|-98.4899|baptist||Wichita Falls|TX||||||es
-n356844332|Morning Star Baptist Church|33.9282|-98.4920|baptist||Wichita Falls|TX
-n3794629492|Holy Cross Greek Orthodox Church|33.8916|-98.5449|orthodox|3804 Seymour Road|Wichita Falls|TX||(940) 500-4459|https://www.holycross.tx.goarch.org/
+n356844299|Fairway Baptist Church|33.8557|-98.5617|baptist||Wichita Falls|TX||(940) 692-0735|http://www.fairwaybaptist.com/
+n356844304|Faith Freewill Baptist Church|33.8779|-98.4859|baptist|1202 36th St|Wichita Falls|TX|76302|(940) 767-3265|http://faithfreewillbaptistchurch.com/
+n356844310|First Primitive Baptist Church|33.9204|-98.5326|baptist|500 N Beverly Dr|Wichita Falls|TX|76306|(940) 723-7430
+n356844322|Iglesia Libertad Bautista Church|33.8782|-98.4899|baptist|1310 36th St|Wichita Falls|TX|76302|||||es
+n356844332|Morning Star Baptist Church|33.9282|-98.4920|baptist|204 E Carolina St|Wichita Falls|TX|76306|(940) 761-1393
+n3794629492|Holy Cross Greek Orthodox Church|33.8916|-98.5449|orthodox|3804 Seymour Road|Wichita Falls|TX|76309|(940) 500-4459|https://www.holycross.tx.goarch.org/
 n3794629494|Saint Benedict Orthodox Church|33.8916|-98.5455|orthodox|3808 Seymour Road|Wichita Falls|TX|76309|(940) 692-3392|https://www.saintbenedictorthodox.com/
-n3794631490|Our Redeemer Lutheran Church|33.8640|-98.5701|lutheran||Wichita Falls|TX
-w1014967596|Lakeview Church of God|33.9648|-98.6660|pentecostal|1408 North Victoria Avenue|Iowa Park|TX|76367
-w1051072186|First Baptist Church|33.1612|-98.3869|baptist|100 South College Avenue|Bryson|TX|76427
+n3794631490|Our Redeemer Lutheran Church|33.8640|-98.5701|lutheran|4605 Cypress Ave|Wichita Falls|TX|76310|(940) 692-3690|http://www.orlcwf.org/
+o102109160785989|Perrin Church of Christ|33.0333|-98.0693|churchofchrist|105 W Eberhart St|Perrin|TX|76486|(940) 798-2344
+o102326897752842|Word Of Grace IP|33.9652|-98.6815||807 SW Access Rd|Iowa Park|TX|76367|(940) 631-4994
+o105039897489289|Living Stone Presbyterian Church of Wichita Falls|33.8808|-98.5297|presbyterian|3115 Buchanan St|Wichita Falls|TX|76308|(214) 293-7820|http://www.livingstonewf.org/
+o109297570349090|Antelope United Methodist Church|33.4416|-98.3715|methodist|183 W Antelope Rd|Windthorst|TX|76389|(940) 476-2473
+o113547598106930|Covenant Faith Center|33.9326|-98.5238||2904 Borton St|Wichita Falls|TX|76306|(940) 613-0009
+o113741765509857|Olney Family Worship Center|33.3754|-98.7517||507 N Ave B|Olney|TX|76374|(940) 250-9093|http://Olneyfwc.com/
+o115737769946355|The Refuge|33.9490|-98.6689||211 S Yosemite St|Iowa Park|TX|76367|(239) 231-0652|https://tithe.ly/give
+o116191192438557|First Baptist Church of Dean|33.9495|-98.3481|baptist|7241 TX-79|Dean|TX|76305|(940) 767-0109|http://firstdean.org/
+o1163296436730|Western Heritage Cowboy Church|33.9637|-98.3181||9210 TX-79|Wichita Falls|TX|76305|(940) 224-6116
+o116878775223236|Church of Christ Pastor's Study|33.6364|-98.0173|churchofchrist|500 King St|Bellevue|TX|76228|(940) 928-9157|http://www.church-of-christ.org
+o118083967980695|First Baptist Church Newport|33.4703|-98.0161|baptist|295 W Bugscuffle Rd|Bowie|TX|76230|(940) 928-2397|http://firstbaptistnorthadams.org
+o12243912233422|Broken Chains Freedom Church|33.8490|-98.4941||5200 Old Jacksboro Hwy|Wichita Falls|TX|76302|(940) 766-6464|https://radionwtn.com
+o123821397410765|The Wesley of Wichita Falls|33.8767|-98.5174||3405 Taft Blvd|Wichita Falls|TX|76308|(940) 202-0142
+o12795274564498|Trinity Lutheran Church|33.8760|-98.5293|lutheran|3505 Kemp Blvd|Wichita Falls|TX|76308|(940) 692-4100|https://trinitylutheranwf.net/
+o128495051605096|Ministerio De Gracia|33.8887|-98.4639||1600 Sunnyside Ln|Wichita Falls|TX|76301|(940) 716-0095
+o128684250264407|First United Methodist Church of Henrietta|33.8135|-98.1955|methodist|301 S Bridge St|Henrietta|TX|76365|(940) 538-4254
+o129770947442112|Graham Bible Church|33.1170|-98.5958|nondenom|118 FM 61|Graham|TX|76450|(940) 521-0600|http://grahambible.org
+o130935236104523|Newcastle Methodist Church|33.1917|-98.7389|methodist|603 Monroe Ave|Newcastle|TX|76372|(940) 846-3352|https://newcastlemethodist.churchcenter.com/home
+o131826107351675|First Baptist Church|33.1068|-98.5874|baptist|515 Cherry St|Graham|TX|76450|(940) 549-2360|http://www.fbcgraham.com/
+o132120783326577|Jean Baptist Church|33.2978|-98.6135|baptist|199 Buchanan St|Olney|TX|76374|(940) 564-2727
+o13228321244223|Journey of Faith|33.9099|-98.5299||3100 Seymour Hwy Ste 104|Wichita Falls|TX|76301|(940) 247-4019|http://journeyoffaithwf.org/
+o132696372478448|Mt Zion Church Baptist|33.1193|-98.5795|baptist|123 Elm St|Graham|TX|76450|(940) 549-4946
+o133120831762609|Cross Timbers Church|33.1118|-98.5647||1549 4th St|Graham|TX|76450|(940) 549-2273|https://www.crosstimberschurch.tv
+o134034333381306|Perrin Community Church|33.0318|-98.0726|nondenom|300 S Mark St|Perrin|TX|76486|(940) 463-5171
+o135475334296533|Greater Gospel Temple Cogicu|33.9040|-98.4604||317 Hilltop Ave|Wichita Falls|TX|76301|(940) 761-2420
+o135627368268658|First United Methodist Church|33.3720|-98.7548|methodist|110 W Elm St|Olney|TX|76374|(940) 564-5622|http://fumcolneytx.org/
+o13647812364505|Victory Baptist Church|33.8775|-98.4917|baptist|1400 Midwestern Pkwy|Wichita Falls|TX|76302|(940) 767-2640|http://www.victorybaptist-wf.org/bus-ministry.html
+o136530814939468|The Church Of God Of The Firstborn|33.1020|-98.5804|pentecostal|1000 1st St|Graham|TX|76450|(940) 550-5632
+o136655954312620|City Hope Church|33.8682|-98.5160||4301 Cedar Elm Ln|Wichita Falls|TX|76308|(940) 263-1171|http://www.cityhopefamily.com/
+o141137110819995|Iglesia Nueva Esperanza|33.8750|-98.5790||3800 Barnett Rd|Wichita Falls|TX|76310|(940) 642-0933||||es
+o141149524962011|ReGeneration Church|33.8520|-98.5367||4822 Kemp Blvd|Wichita Falls|TX|76308|(940) 687-8291|http://www.regenerationwf.com
+o142386593207645|Mount Pisgah Christian Methodist Church|33.2158|-98.1611|methodist|239 Shelton St|Jacksboro|TX|76458|(940) 252-4116
+o144572567110621|Gospel Culture|33.8958|-98.5256||1814 Buchanan St|Wichita Falls|TX|76309|(940) 337-1356|http://www.gospelculturewf.org/
+o147777582599598|Red River Chapter of Child Evangelism Fellowship|33.9010|-98.5126||1100 Harrison St|Wichita Falls|TX|76309|(940) 687-3344|http://www.cefwesttexas.com/
+o147820214918509|Bluegrove Baptist Church|33.6743|-98.2317|baptist|1980 FM 172|Henrietta|TX|76365|(940) 895-3341|http://www.bluegrovebc.org/
+o14798693319338|Horizon Country Church|33.3712|-98.7226||841 TX-114|Olney|TX|76374|(940) 456-5732
+o150851014491251|Jermyn Baptist Church|33.2651|-98.3908|baptist|150 N Wise St|Jermyn|TX|76459|(940) 342-2441
+o151138284943042|Landing Zone Worship Service|33.9681|-98.5100||424 H Ave|Sheppard AFB|TX|76311|(940) 676-0014
+o15250001279014|First Assembly of God, Jacksboro, Texas|33.2211|-98.1658|pentecostal|321 N 2nd St|Jacksboro|TX|76458|(940) 488-9080|http://www.jacksborofirst.org/
+o153875538622620|Jacksboro Church of Christ|33.2187|-98.1560|churchofchrist|215 E Belknap St|Jacksboro|TX|76458|(940) 229-5138|http://www.jacksborochurch.com/
+o155716299257930|Renuevo Church|33.8942|-98.4911||2124 Broad St|Wichita Falls|TX|76301|(940) 882-4614|https://renuevochurchwf.com/
+o156301380054589|Lakeview Church|33.8550|-98.5605||4815 Fairway Blvd|Wichita Falls|TX|76310|(940) 692-2800|http://lakeviewnaz.com/
+o15709553066708|Crossway Church of Wichita Falls, TX|33.9094|-98.5100||Falls Ride|Wichita Falls|TX|76301|(225) 953-3067
+o158862023745760|Fresh Manna Ministries|33.9012|-98.4914||1509 Bluff St|Wichita Falls|TX|76301|(888) 551-5266|http://www.freshmannaministries.net
+o160631557646513|Loving Baptist Church|33.2663|-98.5096|baptist|148 Hawkins St|Loving|TX|76460|(940) 378-2261|http://www.lovingbaptistchurch.org/
+o162065098160772|Graham FUMC Youth Ministries|33.1058|-98.5872|methodist|700 3rd St|Graham|TX|76450|(940) 549-0970|http://www.fumcgraham.org/
+o165257197733971|Oasis of Grace|33.1050|-98.5880||622 Cherry St|Graham|TX|76450|(817) 637-9046
+o165411322206804|Windthorst St. Mary's Parish|33.5749|-98.4388|catholic|302 St Marys St|Windthorst|TX|76389||http://www.stmaryhuntington.org/
+o165745940577297|FBCWF West Campus|33.8700|-98.5773||4317 Barnett Rd|Wichita Falls|TX|76310|(940) 723-2764|http://www.fbcwf.org/west
+o167931702905068|Redeemer Church|33.1168|-98.5961||118 FM Road 61|Graham|TX|76450|(940) 532-6116|http://www.RedeemerGraham.org/
+o168879671610163|Arrowhead Baptist Church|33.7640|-98.3698|baptist|9697 FM 2606|Henrietta|TX|76365|(940) 642-7362
+o173046903118947|Love Sanctuary Church of God in Christ (COGIC)|33.9010|-98.4779|pentecostal|700 Fort Worth St|Wichita Falls|TX|76301|(940) 767-8195|http://www.lovesanctuary.org
+o173589252647617|The Hill FBC|33.9087|-98.4979||711 Bluff St|Wichita Falls|TX|76301
+o173841812840349|Pacific Avenue Missionary Baptist|33.9640|-98.6739|baptist|1400 N Pacific Ave|Iowa Park|TX|76367|(940) 592-9711
+o175603175346869|Perrin Assembly of God Church|33.0348|-98.0679|pentecostal|124 E Davis St|Perrin|TX|76486|(940) 798-2431
+o1787211887072|Cowboy Church of Young County|33.1212|-98.5506||237 W Industrial Blvd|Graham|TX|76450|(940) 278-1020|http://www.cowboychurchccyc.com/
+o179856683819334|Bethel Assembly|33.2429|-98.1625||1150 US Highway 148|Jacksboro|TX|76458|(940) 567-2095
+o181196970516791|Iglesia Bautista Emanuel|33.9206|-98.5020|baptist|Lincoln St|Wichita Falls|TX|76306|(940) 716-9210|https://start.cortera.com/.../l3q0kqn7s/iglesia-bautista-emanuel|||es
+o183440476440727|Fain presbyterian church|33.8874|-98.5143|presbyterian|2201 Speedway Ave|Wichita Falls|TX|76308|(940) 767-2527|http://fainpres.org
+o183853371601338|The Church at Norman|33.8704|-98.7451||900 24th Ave NW|Norman|OK|73069
+o185772865799779|Safe Harbor Church (for. Wichita Falls MCC)|33.9045|-98.4891||1401 Travis St|Wichita Falls|TX|76301|(940) 322-4100|http://www.safeharbormcc.org/
+o187672688240172|Scotland Baptist Church|33.6495|-98.4643|baptist|13207 US Highway 281|Scotland|TX|76389|(940) 541-2269
+o187962973928087|Joy Baptist Church|33.5743|-98.2157|baptist|8805 Old Joy Shannon Rd|Henrietta|TX|76365|(940) 476-2535|http://joy-baptist.com/
+o189659941194572|Cornerstone Baptist Church|33.8744|-98.5338|baptist|3615 Arthur St|Wichita Falls|TX|76308|(940) 234-0975|https://www.kjvchurches.com/churches/united-states/texas/wichita-falls/cornerstone-baptist-church-wichita-falls-tx
+o190907843545594|Ministerio Restauracion|33.9355|-98.5665|baptist|4010 Old Iowa Park Rd|Wichita Falls|TX|76305
+o192381865783579|Christian Hope Church|33.1964|-98.7413|pentecostal|205 Lubbock St|Newcastle|TX|76372|(940) 846-3412|http://christianhopechurch.com
+o193122229332668|Grace Community Church|33.5938|-98.6289|nondenom|218 S Ash St|Archer City|TX|76351|(940) 574-4171|http://www.archercitygrace.com/
+o19337655200743|Christ's Community Fellowship|33.7915|-98.4109||1143 Nakomis Trail|Wichita Falls|TX|76310|(940) 720-0028|http://www.ccfwf.org/
+o193905977982203|First Christian Church|33.9517|-98.6662|disciples|210 E Cash St|Iowa Park|TX|76367|(940) 592-2721
+o193977215421069|Oak Street Baptist Church|33.1024|-98.5908|baptist|505 1st St|Graham|TX|76450|(940) 549-3313|http://www.oakstreet.church/
+o194609273945408|Catholic Campus Center at Midwestern State|33.8769|-98.5238|catholic|3410 Louis J Rodriguez Dr|Wichita Falls|TX|76308|(940) 692-9778|http://www.msu-catholics.com/
+o195296522352775|Loving Assembly of God|33.2631|-98.5073|pentecostal|222 Shoop St|Loving|TX|76460
+o196361427806550|FBCWF Sheppard (Church at Sheppard)|33.9735|-98.5275||2101 Puckett Rd|Wichita Falls|TX|76306|(940) 723-2764|http://www.fbcwf.org/sheppard
+o199408518101364|First United Methodist Church|33.5862|-98.6305|methodist|808 S Ash St|Archer City|TX|76351|(940) 574-4265|http://www.archercityfumc.com
+o199488506469016|House Of Prayer|33.9102|-98.5293||3100 Seymour Hwy|Wichita Falls|TX|76301|(940) 500-4052
+o200866028421499|Lamar Baptist Church|33.9010|-98.5124|baptist|1100 Harrison St|Wichita Falls|TX|76309|(940) 723-4371|http://www.LamarBaptistWF.org/
+o202032000064167|Temple of Joy COGIC|33.9063|-98.4540|pentecostal|303 Star Ave|Wichita Falls|TX|76301|(940) 767-5015
+o202569865216202|Nehemiah Bible Based Church|33.9258|-98.4986||800 Burkburnett Rd|Wichita Falls|TX|76306|(940) 237-2010|http://dandb.com
+o203538556257828|Joplin Baptist Church|33.2289|-98.1886|baptist|199 US-281|Jacksboro|TX|76458|(361) 876-1300
+o20562702686055|Church 2:42|33.8152|-98.6948||107 N Main St|Holliday|TX|76366
+o205633344629791|Epic Kids Ministry|33.8585|-98.5224|pentecostal|2216 Southwest Pkwy|Wichita Falls|TX|76308|(940) 767-5333|http://www.heritageag.org/
+o206746606677388|Henrietta Church of God|33.8183|-98.1891|pentecostal|408 N Harston St|Henrietta|TX|76365|(940) 538-4706|http://www.MyHenrietta.church/
+o207575825587646|Hillside Church of Christ|33.1179|-98.5547|churchofchrist|151 Carol St|Graham|TX|76450|(940) 549-1137|http://www.grahamchurch.com/
+o208000352036584|First Baptist Church of Jolly|33.8646|-98.3495|baptist|321 Mowery St|Wichita Falls|TX|76310|(940) 761-0040
+o21093401748219|Vashti Methodist Church|33.5556|-98.0361|methodist|E|Bellevue|TX|76228|(940) 928-2457|http://vashtimethodistchurch.org/
+o212508156764192|New Hope Presbyterian Church|33.9604|-98.5169|presbyterian|1701 Enterprise St|Wichita Falls|TX|76306|(940) 767-2527|https://newhopepresbyterian.org/
+o214548157036528|Calvary Baptist Church|33.8910|-98.4679|baptist|1961 Old Windthorst Rd|Wichita Falls|TX|76301|(940) 766-2016|http://www.calvary-baptist-church.us
+o222173104819321|Kingdom Life Church|33.8902|-98.5304||2800 Hollywood Ave|Wichita Falls|TX|76309|(940) 228-1852|http://www.mykingdomlife.org/
+o224216547305904|Grace Baptist Church|33.8525|-98.5028|baptist|5109 Professional Dr|Wichita Falls|TX|76302|(940) 322-8436|https://gbcwftx.org/
+o225811528796033|Bible Baptist Church|33.9081|-98.4944|baptist|908 Austin St|Wichita Falls|TX|76301|(940) 322-1642|https://www.bbcotx.org
+o227872141550241|SICK Ministries of TCC|33.9040|-98.5121||2100 9th St|Wichita Falls|TX|76301|(940) 687-5010
+o230304922536319|Post Oak Baptist Church|33.4575|-98.1465|baptist||Bowie|TX|76230|(432) 923-3892
+o231088004602615|Iglesia Bautista Jerusalem|33.1120|-98.5748|baptist|1308 Old Jacksboro Rd|Graham|TX|76450|||||es
+o232237293017613|Brazos Valley Baptist Church|33.1039|-98.5916|baptist|722 Oak St|Graham|TX|76450|(940) 521-0844
+o23506711074332|Mercy Baptist Church|33.8983|-98.4832|baptist|1007 Old Jacksboro Hwy|Wichita Falls|TX|76301|(940) 613-1644|http://www.mercybaptistchurch.com
+o237482403125288|Crossroads Church|33.9016|-98.5138||1100 Tyler St|Wichita Falls|TX|76309|(940) 257-6005|http://www.crossroads-wf.org/
+o238270976507769|Cowboy Church Henrietta TX|33.8029|-98.2078||1784 Hwy 287 South|Henrietta|TX|76365|(940) 631-4173|http://cowboychurch.embarqspace.com
+o238311333848155|Church Starts International|33.8138|-98.1975||301 S Graham St|Henrietta|TX|76365|(940) 538-5665|http://churchstarts.com/contacts/
+o240425974361231|Casa De Oracion Jacksboro|33.2211|-98.1607||321 N Knox St|Jacksboro|TX|76458
+o240461005655147|POEM Christian Center|33.9416|-98.5305||1801 Loop 11|Wichita Falls|TX|76306|(940) 882-6133
+o242273828110769|Christ Gospel Church|33.8918|-98.4968|pentecostal|1600 23rd St|Wichita Falls|TX|76301|(940) 322-6002|http://cgcwichitafalls.com/
+o242774413029825|Eastside Baptist Church|33.9142|-98.4493|baptist|1632 Harding St|Wichita Falls|TX|76301|(940) 766-0097
+o243026804654493|First Baptist Church of Perrin|33.0335|-98.0636|baptist|400 FM 2210|Perrin|TX|76486|(940) 798-2310|http://www.firstdallas.org
+o243076765219711|Grace Church|33.8499|-98.5170||5214 Stone Lake Dr|Wichita Falls|TX|76310|(940) 692-4251|http://www.gracechurch.com/
+o24709902250814|Floral Heights United Methodist Church|33.9033|-98.5142|methodist|2214 10th St|Wichita Falls|TX|76309|(940) 723-7151|http://www.fhumcwf.org
+o247263992802053|First Christian Church|33.8725|-98.5173|disciples|3701 Taft Blvd|Wichita Falls|TX|76308|(940) 692-2282|http://www.firstchristianwf.com/
+o247760701150601|First Presbyterian Church of Iowa Park|33.9494|-98.6690|presbyterian|211 S Yosemite St|Iowa Park|TX|76367|(940) 592-4220|http://pcusa.org
+o251888561213603|Highland Heights Baptist Church|33.8879|-98.5313|baptist|3003 York St|Wichita Falls|TX|76309|(940) 696-1015|http://Highlandheightsbaptist.simplesite.com/
+o254975967958011|True Life Church of Graham|33.0955|-98.5731|pentecostal|1319 Calaveras St|Graham|TX|76450|(573) 315-9071|https://give.tithe.ly/
+o255436732280847|FBC Student Building|33.9092|-98.4986|baptist|1300 N 8th St|Wichita Falls|TX|76306|(940) 723-2764|http://www.fbcwf.org/
+o25552869266839|Floral Heights Church Of Christ|33.8964|-98.5253|churchofchrist|1814 Buchanan St|Wichita Falls|TX|76309|(940) 322-1650|http://floralheightschurchofchrist.org
+o256472704885875|Pleasant Gap Christian Church|33.7243|-98.4375||3101 SE State Route O|Butler|MO|64730
+o258187151183134|New Birth Baptist Church|33.9103|-98.4759|baptist|301 N Rosewood Ave|Wichita Falls|TX|76301|(940) 723-4904|http://www.wichitafallscommerce.com/
+o264129293119091|Monte Sion & Heraldos Del Rey|33.1045|-98.5782||701 Carolina St|Graham|TX|76450|(940) 642-2543
+o265798535856886|First Assembly Of God|33.3708|-98.7571|pentecostal|312 W Main St|Olney|TX|76374|(940) 564-2300
+o267418322708508|Compassion Church|33.8930|-98.5261||2014 Kemp Blvd|Wichita Falls|TX|76309|(940) 234-0064|http://compassion.cc/
+o270178705700905|The Old Path Community Church|33.8973|-98.4677|nondenom|1501 Rowland Rd|Wichita Falls|TX|76301||https://www.paypal.com/ncp/payment/ETBCKKBZZ8HTW
+o271272229767252|Eastside|33.1042|-98.5747||705 Indiana St|Graham|TX|76450|(940) 549-0217|https://www.esccgraham.com/
+o273357294341437|Western Hills Baptist Church|33.8503|-98.5691|baptist|5107 Ridgecrest Dr|Wichita Falls|TX|76310|(940) 692-6141|http://www.whbcwf.com
+o274033018869289|Evangel Temple|33.8750|-98.5789||3800 Barnett Rd|Wichita Falls|TX|76310|(940) 691-5501|http://www.evangelchurch.life/
+o276444922285308|Mt Pleasant Baptist Church|33.9137|-98.4753|baptist|809 Harding St|Wichita Falls|TX|76301|(940) 766-2865|http://www.mountpleasantwf.com/the-pastor
+o278517313067161|First Baptist Church|33.6357|-98.0142|baptist|715 Campbell St|Bellevue|TX|76228|(940) 928-2354|http://www.bellevuefirstbaptist.org
+o281065561731351|Cowboy Church|33.9142|-98.6236||2635 Haws Rd|Iowa Park|TX|76367|(940) 855-3494
+o28306706657298|Christian Missions|33.1925|-98.2091||2381 US-380|Jacksboro|TX|76458
+o29177068939782|Calvary Baptist Church|33.0763|-98.5809|baptist|2609 TX-16|Graham|TX|76450|(940) 549-4287
+o30463132875180|Holliday Assembly of God|33.8127|-98.6943|pentecostal|110 W Live Oak St|Holliday|TX|76366|(940) 583-1140
+o3064132357603|Haws Road Community Church|33.9142|-98.6237|nondenom|2635 Haws Rd|Iowa Park|TX|76367
+o30750775233240|Live Oak Baptist Church|33.2241|-98.1747|baptist|1014 Wichita Ave|Jacksboro|TX|76458|(940) 567-2204|http://www.lobc.family/
+o3218874516362|The Rock Worship Center|33.8841|-98.5400||2900 Lawrence Rd|Wichita Falls|TX|76309|(940) 386-9303
+o32435122935839|Bible Baptist Church|33.2226|-98.1615|baptist|241 W Live Oak St|Jacksboro|TX|76458|(940) 394-3205|http://www.bbcjacksboro.com
+o32582993756638|The Light Church|33.2209|-98.1658||321 N 2nd St|Jacksboro|TX|76458|(940) 277-0002|http://www.thelightjacksboro.com/
+o3276473055309|Onelife Community Church|33.9097|-98.4949|nondenom|807 Austin St|Wichita Falls|TX|76301|(940) 249-5004|https://onelifecc.org/
+o33717270092309|First Christian Church|33.5959|-98.6278|disciples|216 W Main St|Archer City|TX|76351|(940) 574-4676
+o35194306072210|Faith Village Church of Christ|33.8725|-98.5482|churchofchrist|4100 McNiel Ave|Wichita Falls|TX|76308|(940) 692-0032|https://youtube.com/@FaithVillageChurch
+o37646127732793|Faith Baptist Church|33.9472|-98.6676|baptist|411 S Wall St|Iowa Park|TX|76367|(940) 592-2716|http://www.faithbaptistip.com/
+o37904724497406|First Christian Church of Henrietta|33.8147|-98.1977|disciples|303 W Omega St # 418|Henrietta|TX|76365|(940) 538-4854|http://disciples.org/congregation/listing/first-christian-church-894/claim
+o40296684262591|City View Baptist Church|33.9318|-98.5417|baptist|3400 Old Iowa Park Rd|Wichita Falls|TX|76306|(940) 855-2572|https://cvbcwf.org/
+o40585600092546|Gilbert Memorial CME Church|33.9142|-98.4791||713 Redwood Ave|Wichita Falls|TX|76301|(940) 500-4548
+o41483393084|Sale Barn Cowboy Church|33.8781|-98.3937||12914 US-287 n|Wichita Falls|TX|76305|(940) 636-9158
+o42187769661911|Covenant Baptist Church - Wichita Falls|33.8590|-98.5853|baptist|5820 Southwest Pkwy|Wichita Falls|TX|76310|(940) 263-1231|https://www.covenantbaptistwf.com/
+o42446693477400|St Theresa Rectory|33.3724|-98.7558||209 W Oak St|Olney|TX|76374|(940) 564-5426
+o437030306063|Crestview Church of Christ|33.8410|-98.5109|churchofchrist|2111 TX-79|Wichita Falls|TX|76310|(940) 322-2211|http://www.crestviewcocwf.com/
+o45974291978800|Jean United Methodist Church|33.2983|-98.6155|methodist|Jean|Olney|TX|76374
+o47003941545331|Redemption Church|33.8914|-98.4946||2300 Holliday Rd|Wichita Falls|TX|76301|(940) 247-4266|http://REDEMPTIONWF.org/
+o48774688506858|St Paul Missionary Baptist Church|33.9141|-98.4642|baptist|1318 Harding St|Wichita Falls|TX|76301|(940) 767-2011|https://st-paul-missionary-baptist-church-tx-2.hub.biz/
+o529517293653|Redeemer Church|33.8541|-98.5142||5001 Bartley Dr|Wichita Falls|TX|76302||https://redeemerwf.com
+o53527125525934|Falls Pointe Church|33.8931|-98.5263||2014 Kemp Blvd|Wichita Falls|TX|76309|(940) 322-6304|http://www.fallspointechurch.com
+o57328360358283|Connect Church|33.8809|-98.5473||3101 McNiel Ave|Wichita Falls|TX|76309|(940) 631-3781
+o59175488711433|Saint Johns Baptist Church|33.9151|-98.4733|baptist|1009 Flood St|Wichita Falls|TX|76301|(940) 766-1747|http://stjohnsbaptistchurch18.placeweb.site
+o61488148276533|Church of Purpose|33.9286|-98.4914||204 E Carolina St|Wichita Falls|TX|76306|(972) 399-9733
+o64758231322616|Encounter Church|33.8518|-98.5366||4822 Kemp Blvd #1100|Wichita Falls|TX|76308|(940) 285-5064|https://encounterpeople.tv/project/childrens-ministry/
+o65521521552686|Vashti Baptist Church|33.5547|-98.0411|baptist|6119 FM 1288|Bellevue|TX|76228|(940) 928-2289|https://youtube.com/@vashtibaptistchurch
+o67603809406714|Perrin United Methodist Church|33.0330|-98.0682|methodist|102 S Wilder St|Perrin|TX|76486|(817) 996-9235
+o69452157783444|Trinity Lutheran Church of Clara|33.8763|-98.5418|lutheran|11867 FM 1813|Iowa Park|TX|76367|(940) 636-7433
+o70109207303610|Horsemen for Christ|33.6476|-98.4809||219 Kliegel Ln|Scotland|TX|76379|(940) 541-2359|https://www.paypal.com/us/cgi-bin/webscr
+o75768842147030|Turning Point of Grace|33.9293|-98.5277||2828 Old Iowa Park Rd|Wichita Falls|TX|76306|(888) 515-2120|http://www.turningpointofgrace.com/
+o78756005656103|New Hope Baptist|33.9845|-98.5280|baptist|5505 Hooper Dr|Wichita Falls|TX|76306|(940) 855-2264
+o78811204726450|Jackson Memorial Cogic|33.9128|-98.4776|pentecostal|615 Marconi St|Wichita Falls|TX|76301|(940) 767-8676|http://www.netministries.org/see/churches.exe/ch03203
+o79057427629420|Wichita Falls Church of Christ|33.8686|-98.5614|churchofchrist|4318 Fairway Blvd|Wichita Falls|TX|76308|(210) 875-8445|http://www.wfcofc.org/
+o80796935721470|Journey Baptist Church|33.9378|-98.5457|baptist|1401 Harris Ln|Wichita Falls|TX|76306|(940) 733-5999
+o80980551234926|Grace Baptist Church|33.9459|-98.6715|baptist|509 S Colorado St|Iowa Park|TX|76367|(940) 592-5632
+o81329808082096|Temple of Praise|33.8946|-98.5263||1914 Buchanan St|Wichita Falls|TX|76309|(940) 767-8608|https://tithely.app.link/templo-de-alabanza
+o84650427598164|Downtown Men's Bible Class|33.3712|-98.7525||116 N Avenue C|Olney|TX|76374|(940) 564-3787
+o86490329300447|HighRidge Church Graham|33.1115|-98.5652||1545 4th St|Graham|TX|76450|(940) 230-2111|http://highridgegr.com/
+o86894165692916|Park Place Christian Church|33.8725|-98.5540|disciples|4400 Call Field Rd #2446|Wichita Falls|TX|76308|(940) 692-0165|http://www.ppccwf.org/
+o893627746172|Woodhaven Baptist Church|33.8470|-98.4911|baptist|5200 Henry S Grace Fwy|Wichita Falls|TX|76302|(940) 767-3290|http://www.woodhavenbcwf.org
+o94828200323116|Church Of Good News|33.9122|-98.5171||300 Taylor St|Wichita Falls|TX|76301|(940) 882-2914|http://cgnministry.com/
+o94910035673974|Faith Fellowship Church|33.7995|-98.4112||22510 FM 2393|Wichita Falls|TX|76310|(940) 704-2478|http://www.faithfellowshipare.org/
+o96213470769301|Faith Memorial Baptist Church|33.5911|-98.6224|baptist|316 E Chestnut St|Archer City|TX|76351|(940) 574-4271|http://www.fairview-baptist-church.org
+o97249186135337|Southside Baptist Church|33.3568|-98.7596|baptist|1006 Mockingbird Ln|Olney|TX|76374|(940) 564-2128|https://www.kjvchurches.com/.../texas/olney/southside-baptist-church-8
+o97681870519796|Poem Christian Center|33.9121|-98.5034||306 Broad St|Wichita Falls|TX|76301
+o98229983055575|House of Empowerment Ministries|33.9038|-98.4846||511 Mississippi Ave|Wichita Falls|TX|76301|(940) 882-1291
+o98426157482494|First Baptist Church|33.1937|-98.7373|baptist|501 Graham St|Newcastle|TX|76372|(940) 846-3244|http://www.fbcgraham.com
+o98475111980929|St. Mary's Catholic Church, Windthorst, Tx|33.8624|-98.4951|catholic||Wichita Falls|TX
+w1014967596|Lakeview Church of God|33.9648|-98.6660|pentecostal|1408 North Victoria Avenue|Iowa Park|TX|76367|(940) 592-2776|https://lakeviewpeople.com
+w1051072186|First Baptist Church|33.1612|-98.3869|baptist|100 South College Avenue|Bryson|TX|76427|(940) 392-3051|http://www.fbcgraham.com
 w1051072187|Bryson United Methodist Church|33.1609|-98.3872|methodist|103 South Center Street|Bryson|TX|76427
-w1051251484|First United Methodist Church|33.2222|-98.1583|methodist|406 North Main Street|Jacksboro|TX|76458
-w1080638619|Country Chapel|33.9526|-98.5761||5808 Northwest Freeway|Wichita Falls|TX|76305
-w1080642593|Grace Church|33.9639|-98.6725||1401 North Pacific Avenue|Iowa Park|TX|76367
-w1081022511|First Baptist Church of Iowa Park|33.9530|-98.6696|baptist|300 North Yosemite Street|Iowa Park|TX|76367
+w1051251484|First United Methodist Church|33.2222|-98.1583|methodist|406 North Main Street|Jacksboro|TX|76458|(940) 567-2483|http://www.jacksborofumc.org
+w1080638619|Country Chapel|33.9526|-98.5761||5808 Northwest Freeway|Wichita Falls|TX|76305|(940) 249-0078|https://country-chapel-tx-1.hub.biz
+w1080642593|Grace Church|33.9639|-98.6725||1401 North Pacific Avenue|Iowa Park|TX|76367|(940) 592-4275|http://gracechurchip.com/
+w1081022511|First Baptist Church of Iowa Park|33.9530|-98.6696|baptist|300 North Yosemite Street|Iowa Park|TX|76367|(940) 592-2151|http://www.fbcip.org/
 w1081622588|Our Lady of Guadalupe Catholic Church|33.9134|-98.4807|catholic|421 Marconi Street|Wichita Falls|TX|76301|(940) 766-2735|http://guadalupewf.org/
-w1090866874|Hamilton Street Church of Christ|33.3699|-98.7550|churchofchrist|120 West Hamilton Street|Olney|TX|76374||https://hamiltonstreet.churchofchrist.info/
-w1090867352|First Baptist Church of Olney|33.3703|-98.7556|baptist|201 West Main Street|Olney|TX|76374||https://fbcolney.com/
-w1127958481|Faith Center Assembly of God|33.1168|-98.5611|pentecostal|1601 US 380 Bypass|Graham|TX|76450
-w1127960495|First Presbyterian Church|33.0850|-98.5726|presbyterian|1400 Randy Drive|Graham|TX|76450
+w1090866874|Hamilton Street Church of Christ|33.3699|-98.7550|churchofchrist|120 West Hamilton Street|Olney|TX|76374|(940) 564-5242|https://hamiltonstreet.churchofchrist.info/
+w1090867352|First Baptist Church of Olney|33.3703|-98.7556|baptist|201 West Main Street|Olney|TX|76374|(940) 564-5594|https://fbcolney.com/
+w1127958481|Faith Center Assembly of God|33.1168|-98.5611|pentecostal|1601 US 380 Bypass|Graham|TX|76450|(940) 549-8730|https://faithcentergraham.com/
+w1127960495|First Presbyterian Church|33.0850|-98.5726|presbyterian|1400 Randy Drive|Graham|TX|76450|(940) 549-1008|http://www.fpcgraham.com/
 w1154326473|Mercy Church|33.8811|-98.5473||3101 McNiel Avenue|Wichita Falls|TX|76309
-w1154810743|Sunnyside Baptist Church|33.8967|-98.4684|baptist|1904 Old Windthorst Road|Wichita Falls|TX|76301
+w1154810743|Sunnyside Baptist Church|33.8967|-98.4684|baptist|1904 Old Windthorst Road|Wichita Falls|TX|76301|(940) 767-1585
 w1155066724|Three Angels Seventh Day Adventist Church|33.8590|-98.5855|adventist|5820 Southwest Parkway|Wichita Falls|TX|76310
-w1155066725|Trinity United Methodist Church|33.8587|-98.5834|methodist|5800 Southwest Parkway|Wichita Falls|TX|76310
-w1155133813|First United Methodist Church Holliday|33.8127|-98.6927|methodist|304 South Elm Street|Holliday|TX|76366
-w1155135646|First Baptist Church Holliday|33.8124|-98.6890|baptist|403 South College Avenue|Holliday|TX|76366
-w1155154103|Mankins Baptist Church|33.7802|-98.7964|baptist||Holliday|TX
-w1155893325|First Baptist Church Archer City|33.5940|-98.6268|baptist|225 South Center Street|Archer City|TX|76351
+w1155066725|Trinity United Methodist Church|33.8587|-98.5834|methodist|5800 Southwest Parkway|Wichita Falls|TX|76310|(940) 692-9995|http://www.trinitywf.org/
+w1155133813|First United Methodist Church Holliday|33.8127|-98.6927|methodist|304 South Elm Street|Holliday|TX|76366|(940) 586-0111|http://www.firstmethodistchurchholliday.com/
+w1155135646|First Baptist Church Holliday|33.8124|-98.6890|baptist|403 South College Avenue|Holliday|TX|76366|(940) 586-1232|https://www.fbcholliday.org/
+w1155154103|Mankins Baptist Church|33.7802|-98.7964|baptist||Holliday|TX|76366|(940) 586-0055|http://mankinsbaptistchurch.placeweb.site
+w1155893325|First Baptist Church Archer City|33.5940|-98.6268|baptist|225 South Center Street|Archer City|TX|76351|(940) 574-4923|http://www.fbcactx.org/
 w1155893326|First United Methodist Chruch Archer City|33.5939|-98.6257|methodist|224 South Center Street|Archer City|TX|76351
-w1155931261|Archer City Cowboy Church|33.5911|-98.6225||316 East Chestnut Street|Archer City|TX|76351
-w1247767970|Saint Luke Lutheran Church|33.3735|-98.7708|lutheran|1302 West Oak Street|Olney|TX|76374
+w1155931261|Archer City Cowboy Church|33.5911|-98.6225||316 East Chestnut Street|Archer City|TX|76351|(940) 250-9771
+w1247767970|Saint Luke Lutheran Church|33.3735|-98.7708|lutheran|1302 West Oak Street|Olney|TX|76374|(940) 564-5466|http://stlukeolney.com/
 w1408853600|Saint Mary Catholic Church|33.5755|-98.4398|catholic|302 Saint Mary's Street|Windthorst|TX|76389|(940) 423-6687|https://stmarysstboniface.com/
-w1434932675|Immaculate Conception of Mary Catholic Church|33.8878|-98.5769|catholic|2901 Barnett Road|Wichita Falls|TX|76310|(940) 692-1825
-w1441655221|Faith Baptist Church|33.8573|-98.5433|baptist|3001 Southwest Parkway|Wichita Falls|TX|76308||https://www.faithwf.com/
-w1451024045|Trinity Episcopal Church|33.8158|-98.1871|episcopal||Henrietta|TX
+w1434932675|Immaculate Conception of Mary Catholic Church|33.8878|-98.5769|catholic|2901 Barnett Road|Wichita Falls|TX|76310|(940) 692-1825|http://fwdioc.org
+w1441655221|Faith Baptist Church|33.8573|-98.5433|baptist|3001 Southwest Parkway|Wichita Falls|TX|76308|(940) 692-4220|https://www.faithwf.com/
+w1451024045|Trinity Episcopal Church|33.8158|-98.1871|episcopal|902 E Gilbert St|Henrietta|TX|76365|(940) 538-5143|http://www.episcopalchurch.org
 w1529379841|Our Lady Queen of Peace Catholic Church|33.8875|-98.5452|catholic|2601 Lansing Boulevard|Wichita Falls|TX|76309|(940) 696-1253|https://www.olqpwf.org/
 w1567223556|Christ the King Catholic Church|33.9607|-98.6759|catholic|1008 North 1st Street|Iowa Park|TX|76367|(940) 569-1222|http://www.stjudeburkburnett.org/
 w1595861179|Saint Boniface Catholic Church|33.6568|-98.4705|catholic|FM 172|Scotland|TX|76379|(940) 423-6687|https://stmarysstboniface.com/st-boniface
 w1597835869|Saint Mary Catholic Church|33.0940|-98.5724|catholic|1218 South Rodgers Drive|Graham|TX|76450|(940) 549-4314|https://stmarygraham.org/
 w1597971151|Saint Mary Catholic Church|33.2435|-98.1625|catholic|1186 State Highway 148|Jacksboro|TX|76458|(940) 683-2743|http://jbdcatholics.org/
 w1597974423|Saint Mary of the Assumption Catholic Church|33.4559|-98.9370|catholic|705 14th Street|Megargel|TX|76370|(940) 889-5252|http://sacredheartseymour.org/
-w228612199|First United Methodist Church|33.9085|-98.4921|methodist|909 10th Street|Wichita Falls|TX|76301
-w335887752|Lakeview Independent Baptist Church|33.8406|-98.5618|baptist|5206 Fairway Boulevard|Wichita Falls|TX|76310
+w228612199|First United Methodist Church|33.9085|-98.4921|methodist|909 10th Street|Wichita Falls|TX|76301|(940) 766-4231|http://fumcwf.org/
+w335887752|Lakeview Independent Baptist Church|33.8406|-98.5618|baptist|5206 Fairway Boulevard|Wichita Falls|TX|76310|(940) 692-6494
 w336053656|Life Church|33.8917|-98.5558|pentecostal||Wichita Falls|TX
-w709093616|Overcoming Word Praise Center|33.9503|-98.5192||1801 Airport Drive|Wichita Falls|TX|76306
-w709367204|Anchor Baptist Church|33.8700|-98.4867|baptist|4298 Armory Road|Wichita Falls|TX|76302
-w709384789|University United Methodist Church|33.8773|-98.5180|methodist|3405 Taft Boulevard|Wichita Falls|TX|76308
+w709093616|Overcoming Word Praise Center|33.9503|-98.5192||1801 Airport Drive|Wichita Falls|TX|76306|(940) 692-9673|http://www.overcomingword.net/
+w709367204|Anchor Baptist Church|33.8700|-98.4867|baptist|4298 Armory Road|Wichita Falls|TX|76302|(940) 763-0333|https://anchorwf.com/
+w709384789|University United Methodist Church|33.8773|-98.5180|methodist|3405 Taft Boulevard|Wichita Falls|TX|76308|(940) 767-8511|http://www.uumcwf.org/
 w709384790|Baptist Student Ministry|33.8757|-98.5181|baptist|3505 Taft Boulevard|Wichita Falls|TX|76308
-w709384791|First Presbyterian Church|33.8746|-98.5178|presbyterian|3601 Taft Boulevard|Wichita Falls|TX|76308
-w709536929|Rephidim Church|33.8683|-98.5967||4430 Allendale Road|Wichita Falls|TX|76310
-w709794212|Jefferson Street Baptist Church|33.9270|-98.4981|baptist|401 Jefferson Street|Wichita Falls|TX|76306
-w724235419|Greater Saint Mark Baptist Church|33.9089|-98.4701|baptist||Wichita Falls|TX
-w724235420|Bethlehem Missionary Baptist Church|33.9079|-98.4671|baptist||Wichita Falls|TX
-w724235425|Miracle Church of God in Christ|33.9050|-98.4790|pentecostal||Wichita Falls|TX
-w724235426|Church of the Living God|33.9048|-98.4779|||Wichita Falls|TX
-w733972378|Heritage Church|33.8582|-98.5225||2216 Southwest Parkway|Wichita Falls|TX|76308
-w734013579|Edgemere Church of Christ|33.8590|-98.4979|churchofchrist|4728 Neta Lane|Wichita Falls|TX|76302
-w734014509|Church of Christ of Henrietta|33.8155|-98.2069|churchofchrist|101 South Burnett Street|Henrietta|TX|76365||https://henriettachurchofchrist.com/|Su 10:30, Su 18:00, We 18:30
+w709384791|First Presbyterian Church|33.8746|-98.5178|presbyterian|3601 Taft Boulevard|Wichita Falls|TX|76308|(940) 767-2547|http://www.myfirstpres.org
+w709536929|Rephidim Church|33.8683|-98.5967||4430 Allendale Road|Wichita Falls|TX|76310|(940) 691-1166|http://rephidim.org/
+w709794212|Jefferson Street Baptist Church|33.9270|-98.4981|baptist|401 Jefferson Street|Wichita Falls|TX|76306|(940) 322-1851|http://www.jsbcdublin.com
+w724235419|Greater Saint Mark Baptist Church|33.9089|-98.4701|baptist|1200 Trout St|Wichita Falls|TX|76301|(940) 766-1497
+w724235420|Bethlehem Missionary Baptist Church|33.9079|-98.4671|baptist|112 Scurry St|Wichita Falls|TX|76301|(940) 766-0317|http://bmbcwf.org/
+w724235425|Miracle Church of God in Christ|33.9050|-98.4790|pentecostal|402 S Rosewood Ave|Wichita Falls|TX|76301|(940) 767-3579|http://www.expectamiraclechurch.org
+w724235426|Church of the Living God|33.9048|-98.4779||700 Walnut St|Wichita Falls|TX|76301|(940) 632-9567
+w733972378|Heritage Church|33.8582|-98.5225||2216 Southwest Parkway|Wichita Falls|TX|76308|(940) 767-5333|http://www.heritageag.org
+w734013579|Edgemere Church of Christ|33.8590|-98.4979|churchofchrist|4728 Neta Lane|Wichita Falls|TX|76302|(940) 766-0107|https://edgemere.org/
+w734014509|Church of Christ of Henrietta|33.8155|-98.2069|churchofchrist|101 South Burnett Street|Henrietta|TX|76365|(940) 538-4564|https://henriettachurchofchrist.com/|Su 10:30, Su 18:00, We 18:30
 w734014541|Saint Mary Catholic Church|33.8153|-98.1906|catholic|105 South Barret Street|Henrietta|TX|76365|(940) 538-4214|https://stmarycatholichenrietta.org/
 w734238285|Fitst Baptist Church|33.1061|-98.5883|baptist||Graham|TX
-w734887681|Church of the Good Shepherd|33.9072|-98.4946|episcopal|1007 Burnett Street|Wichita Falls|TX|76301
-w734887684|Sacred Heart Catholic Church|33.9053|-98.5003|catholic|1501 9th Street|Wichita Falls|TX|76301||http://www.sacredheartwf.org/
-w747985129|New Harvest Church|33.9384|-98.5156||1401 Red Fox Road|Wichita Falls|TX|76306
+w734887681|Church of the Good Shepherd|33.9072|-98.4946|episcopal|1007 Burnett Street|Wichita Falls|TX|76301|(940) 723-5493|http://anglicangoodshepherd.com/
+w734887684|Sacred Heart Catholic Church|33.9053|-98.5003|catholic|1501 9th Street|Wichita Falls|TX|76301|(940) 723-5288|http://www.sacredheartwf.org/
+w747985129|New Harvest Church|33.9384|-98.5156||1401 Red Fox Road|Wichita Falls|TX|76306|(940) 716-0134
 w748016487|Spiritual Development Center|33.9653|-98.5061||724 1st Avenue|Wichita Falls|TX|76311
-w748908397|Legacy Church of God|33.9377|-98.5356|pentecostal|1420 Loop 11|Wichita Falls|TX|76306
-w748910545|Solid Rock House of God|33.9361|-98.5256||2201 Maurine Street|Wichita Falls|TX|76306
-w748915650|Liberty Baptist Church|33.9333|-98.5310|baptist|3116 Borton Street|Wichita Falls|TX|76306
-w748915658|Emmanuel Baptist Church|33.9134|-98.5368|baptist|220 Loop 11|Wichita Falls|TX|76306
-w749115938|Shiloh Baptist Church|33.9447|-98.5144|baptist|2505 Sheppard Access Road|Wichita Falls|TX|76306
+w748908397|Legacy Church of God|33.9377|-98.5356|pentecostal|1420 Loop 11|Wichita Falls|TX|76306|(940) 723-7533|http://www.legacycog.com
+w748910545|Solid Rock House of God|33.9361|-98.5256||2201 Maurine Street|Wichita Falls|TX|76306|(940) 228-5689
+w748915650|Liberty Baptist Church|33.9333|-98.5310|baptist|3116 Borton Street|Wichita Falls|TX|76306|(940) 781-8058|https://www.paypal.com/donate/
+w748915658|Emmanuel Baptist Church|33.9134|-98.5368|baptist|220 Loop 11|Wichita Falls|TX|76306|(940) 723-8818|http://www.ebcwf.org/
+w749115938|Shiloh Baptist Church|33.9447|-98.5144|baptist|2505 Sheppard Access Road|Wichita Falls|TX|76306|(940) 723-4983|http://smbcmesa.org/
 w749307970|Bethel Asamblea de Dios|33.9478|-98.5146|pentecostal|2706 Sheppard Access Road|Wichita Falls|TX|76306|||||es
-w809992490|First Church of the Nazarene|33.8930|-98.5020|nazarene|1667 Kell East Boulevard|Wichita Falls|TX|76301
-w844135996|Christ United Presbyterian Church|33.9417|-98.5306|presbyterian|1801 Loop 11|Wichita Falls|TX|76306
-w844155155|Tenth and Broad Church of Christ|33.9056|-98.4972|churchofchrist|1319 10th Street|Wichita Falls|TX|76301
-w844155156|St Paul Lutheran Church|33.9038|-98.4981|lutheran|1417 11th Street|Wichita Falls|TX|76301
-w844836849|Freedom Baptist Church|33.9450|-98.5395|baptist|3800 Shasta Drive|Wichita Falls|TX|76306
-w844844759|Ebenezer Mexican Baptist Church|33.9177|-98.5052|baptist|1223 North 3rd Street|Wichita Falls|TX|76306
+w809992490|First Church of the Nazarene|33.8930|-98.5020|nazarene|1667 Kell East Boulevard|Wichita Falls|TX|76301|(940) 767-8237|http://www.fallsnaz.org
+w844135996|Christ United Presbyterian Church|33.9417|-98.5306|presbyterian|1801 Loop 11|Wichita Falls|TX|76306|(940) 855-3781
+w844155155|Tenth and Broad Church of Christ|33.9056|-98.4972|churchofchrist|1319 10th Street|Wichita Falls|TX|76301|(940) 723-2731|http://www.tnbkids.org/
+w844155156|St Paul Lutheran Church|33.9038|-98.4981|lutheran|1417 11th Street|Wichita Falls|TX|76301|(940) 322-6112|http://www.stpaulwftx.org/
+w844836849|Freedom Baptist Church|33.9450|-98.5395|baptist|3800 Shasta Drive|Wichita Falls|TX|76306|(940) 782-1211
+w844844759|Ebenezer Mexican Baptist Church|33.9177|-98.5052|baptist|1223 North 3rd Street|Wichita Falls|TX|76306|(940) 322-3265
 w844844760|Broadway Church of Christ|33.9186|-98.5057|churchofchrist|310 North Broadway Street|Wichita Falls|TX|76306
-w844844761|Powerhouse Church of God|33.9191|-98.5051|pentecostal|403 North Broadway Street|Wichita Falls|TX|76306
-w845223467|New Jerusalem Baptist Church|33.9328|-98.5225|baptist|1420 Borton Street|Wichita Falls|TX|76306
-w845882171|Agape Church|33.9866|-98.5205||5600 Burkburnett Road|Wichita Falls|TX|76306
-w846163947|First Baptist Church|33.9086|-98.4970|baptist|1200 9th Street|Wichita Falls|TX|76301
-w846245268|Allendale Baptist Church|33.8600|-98.5972|baptist|4650 Allendale Road|Wichita Falls|TX|76310
-w846308867|Faith Lutheran Church|33.8538|-98.5026|lutheran|1437 Southwest Parkway|Wichita Falls|TX|76302
-w902723358|Southwest Baptist Church|33.8691|-98.5651|baptist|4608 Coronado Avenue|Wichita Falls|TX|76310||https://www.facebook.com/SWBCWF
-w903088766|New Haven Christian Center|33.9091|-98.4682||1300 Trout Street|Wichita Falls|TX|76301
-w903090412|Eastside Faith Center|33.9073|-98.4638||1530 Martin Luther King Jr Boulevard|Wichita Falls|TX|76301
-w903187210|First Mexican Baptist Church|33.9173|-98.4860|baptist|601 Farris Street|Wichita Falls|TX|76301
+w844844761|Powerhouse Church of God|33.9191|-98.5051|pentecostal|403 North Broadway Street|Wichita Falls|TX|76306|(940) 761-2449|http://powerhousechurchofgodinchrist1.placeweb.site
+w845223467|New Jerusalem Baptist Church|33.9328|-98.5225|baptist|1420 Borton Street|Wichita Falls|TX|76306|(940) 767-2067|https://www.njbcwf.org/
+w845882171|Agape Church|33.9866|-98.5205||5600 Burkburnett Road|Wichita Falls|TX|76306|(940) 851-6727|https://agape-church-of-wichita-falls.hub.biz/
+w846163947|First Baptist Church|33.9086|-98.4970|baptist|1200 9th Street|Wichita Falls|TX|76301|(940) 723-2764|http://www.fbcwf.org/
+w846245268|Allendale Baptist Church|33.8600|-98.5972|baptist|4650 Allendale Road|Wichita Falls|TX|76310|(940) 692-8152|http://www.abcwf.org/
+w846308867|Faith Lutheran Church|33.8538|-98.5026|lutheran|1437 Southwest Parkway|Wichita Falls|TX|76302|(940) 766-1009|http://www.FaithLutheranWF.com/
+w902723358|Southwest Baptist Church|33.8691|-98.5651|baptist|4608 Coronado Avenue|Wichita Falls|TX|76310|(940) 692-0965|https://www.facebook.com/SWBCWF
+w903088766|New Haven Christian Center|33.9091|-98.4682||1300 Trout Street|Wichita Falls|TX|76301|(940) 761-6117|https://new-haven-christian-center-tx.hub.biz
+w903090412|Eastside Faith Center|33.9073|-98.4638||1530 Martin Luther King Jr Boulevard|Wichita Falls|TX|76301|(940) 761-2399
+w903187210|First Mexican Baptist Church|33.9173|-98.4860|baptist|601 Farris Street|Wichita Falls|TX|76301|(940) 322-9428

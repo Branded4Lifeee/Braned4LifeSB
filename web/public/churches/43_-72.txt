@@ -1,244 +1,417 @@
 n10092117946|First Congregational Church|43.1896|-71.5493|ucc|79 Clinton Street|Concord|NH|03301||https://www.concordsfirstchurch.org/|Su 10:30
 n10092117947|Wesley United Methodist Church|43.1897|-71.5492|methodist|79 Clinton Street|Concord|NH|03301|(603) 224-7413|https://concordwumc.org/|Su 10:30
-n11592938912|Exeter Methodist Church|43.0126|-71.0051|methodist||Exeter|NH||(603) 772-6625
-n11592938914|Calvary Baptist Church (Reformed)|43.0126|-71.0053|baptist||Exeter|NH||(603) 765-1255|https://www.sermonaudio.com/cbcexeter
-n12450549627|Countryside Community Church|43.2215|-71.7107|nondenom||Hopkinton|NH
-n12669376971|Good Shepherd Lutheran Church|43.5771|-71.4949|lutheran||Laconia|NH
-n12669376972|Saint James Episcopal Church|43.5771|-71.4948|episcopal||Laconia|NH
+n11592938912|Exeter Methodist Church|43.0126|-71.0051|methodist|307 Epping Rd|Exeter|NH|03833|(603) 772-6625|http://www.exeterumc.org
+n11592938914|Calvary Baptist Church (Reformed)|43.0126|-71.0053|baptist|307 Epping Rd|Exeter|NH|03833|(603) 765-1255|https://www.sermonaudio.com/cbcexeter
+n12450549627|Countryside Community Church|43.2215|-71.7107|nondenom|815 Main St|Hopkinton|NH|03229|(603) 746-4043|http://countrysidenh.org/
+n12669376971|Good Shepherd Lutheran Church|43.5771|-71.4949|lutheran|2238 Parade Rd|Laconia|NH|03246|(603) 528-4078|http://www.goodshepherdnh.org/
+n12669376972|Saint James Episcopal Church|43.5771|-71.4948|episcopal|2238 Parade Rd|Laconia|NH|03246|(603) 524-5800|http://saintjameslaconia.org/
 n1731333147|Northfield Union Church|43.3775|-71.6184|other||Tilton|NH
 n357720111|East Sandwich Chapel|43.8096|-71.3534|||Moultonborough|NH
 n357720674|Friends Church|43.8615|-71.3662|quaker||Moultonborough|NH
 n357720817|Gerrish Chapel|43.2665|-71.0320|||Rochester|NH
-n357721185|Grace Church|43.2348|-71.5365|||Concord|NH
+n357721185|Grace Church|43.2348|-71.5365|episcopal|30 Eastman St|Concord|NH|03301|(603) 224-2252|http://www.graceeastconcord.org
 n357727547|Smith Meeting House|43.4156|-71.3637|||Gilmanton|NH
 n357730707|Saint Johns Chapel|43.9231|-71.8929|||Warren|NH
-n357731019|Wentworth Church|43.9036|-71.9626|||Wentworth|NH
+n357731019|Wentworth Church|43.9036|-71.9626|baptist|260 Cape Moonshine Rd|Wentworth|NH|03282|(603) 764-9800|http://wentworthbaptistchurchnh.blogspot.com
 n357731196|Thornton United Methodist Church|43.9175|-71.6792|methodist||Thornton|NH
-n357734998|Candia Congregational Church|43.0634|-71.3031|ucc||Candia|NH
+n357734998|Candia Congregational Church|43.0634|-71.3031|ucc|1 South Rd|Candia|NH|03034|(603) 483-0506|http://www.candiacongregational.org/
 n357735794|Barrington Evangelical Church|43.2279|-71.0526|||Barrington|NH
-n357735815|Canaan Chapel|43.2045|-71.1023|||Northwood|NH
-n357735828|Chapel of the Nativity|43.2154|-71.0065|||Barrington|NH
+n357735815|Canaan Chapel|43.2045|-71.1023|||Northwood|NH|03825
+n357735828|Chapel of the Nativity|43.2154|-71.0065||731 NH-9|Barrington|NH|03825|(603) 742-4837|http://www.assumptiondovernh.org/index.php
 n357735911|Farmington Pentecostal Church|43.3887|-71.0603|pentecostal||Farmington|NH
-n357735918|First Congregational Church|43.2159|-71.0076|ucc|710 Franklin Pierce Highway|Barrington|NH|03825
-n357735945|Free Will Baptist Church|43.4004|-71.1587|baptist||New Durham|NH
-n357736039|Lee Congregational Church|43.1243|-71.0095|ucc||Lee|NH
-n357736083|Meaderboro Community Church|43.2977|-71.0535|nondenom||Rochester|NH
+n357735918|First Congregational Church|43.2159|-71.0076|ucc|710 Franklin Pierce Highway|Barrington|NH|03825|(603) 664-9340|http://www.fccbnh.org
+n357735945|Free Will Baptist Church|43.4004|-71.1587|baptist|56 Ridge Rd|New Durham|NH|03855|(603) 859-6088
+n357736039|Lee Congregational Church|43.1243|-71.0095|ucc|17 Mast Rd|Lee|NH|03861|(603) 659-2861|http://www.leechurch.org/
+n357736083|Meaderboro Community Church|43.2977|-71.0535|nondenom||Rochester|NH||(603) 332-0652
 n357736098|New Durham Meetinghouse|43.4351|-71.1634|||New Durham|NH
-n357736257|Third Free Will Baptist Church|43.2679|-71.1213|baptist||Rochester|NH
-n357736362|Belmont Baptist Church|43.4479|-71.4809|baptist||Belmont|NH
-n357736385|Calvary Assembly of God Church|43.5213|-71.4704|pentecostal||Laconia|NH
+n357736257|Third Free Will Baptist Church|43.2679|-71.1213|baptist|30 Strafford Rd|Rochester|NH|03884|(603) 664-7750|http://tbcstrafford.weebly.com
+n357736362|Belmont Baptist Church|43.4479|-71.4809|baptist|49 Church St|Belmont|NH|03220|(603) 267-8185|http://belmontbaptistnh.com/
+n357736385|Calvary Assembly of God Church|43.5213|-71.4704|pentecostal|100 Academy St|Laconia|NH|03246|(603) 524-8442|https://www.facebook.com/Calvary-Assembly-of-God-Laconia-NH-100293465726290
 n357736449|First Church of Christ Science|43.5290|-71.4748|||Laconia|NH
-n357736453|First Congregational Church|43.4548|-71.2217|ucc||Alton|NH
-n357736484|Laconia Seventh-day Adventist Church|43.5160|-71.4581|adventist|241 Province Street|Laconia|NH|03246
+n357736453|First Congregational Church|43.4548|-71.2217|ucc||Alton|NH|||http://en.wikipedia.org/wiki/index.html
+n357736484|Laconia Seventh-day Adventist Church|43.5160|-71.4581|adventist|241 Province Street|Laconia|NH|03246|(603) 528-4008|http://www.goiadventistchurch.com/
 n357736553|Lakeport Advent Christian Church|43.5509|-71.4656|||Laconia|NH
-n357736556|Lakes Christian Center|43.4406|-71.4817|||Belmont|NH
-n357736614|New Hampton Community Church|43.6059|-71.6479|nondenom||New Hampton|NH
-n357736636|The Evangelical Baptist Church|43.5500|-71.4685|baptist||Laconia|NH
-n357736646|Praise Assembly of God Church|43.4551|-71.5904|pentecostal||Tilton|NH
+n357736556|Lakes Christian Center|43.4406|-71.4817||58 School St|Belmont|NH|03220
+n357736614|New Hampton Community Church|43.6059|-71.6479|nondenom|14 Church Ln|New Hampton|NH|03256|(603) 744-8252|http://www.newhamptoncc.org/
+n357736636|The Evangelical Baptist Church|43.5500|-71.4685|baptist||Laconia|NH||(603) 524-2277|http://laconiachurch.com
+n357736646|Praise Assembly of God Church|43.4551|-71.5904|pentecostal|180 School St|Tilton|NH|03276|(603) 286-3007|http://www.praiseag.org/
 n357736684|Saint Joan of Arc Church|43.4573|-71.2223|||Alton|NH
-n357736689|Saint Joseph Church|43.4456|-71.4789|||Belmont|NH
-n357736712|Sanbornton Congregational Church|43.4940|-71.5834|ucc||Sanbornton|NH
+n357736689|Saint Joseph Church|43.4456|-71.4789|catholic|96 Main St|Belmont|NH|03220|(603) 267-8174|http://www.stjosephbelmont.org/
+n357736712|Sanbornton Congregational Church|43.4940|-71.5834|ucc|21 Meeting House Hill Rd|Sanbornton|NH|03269|(603) 286-3018|https://uccsanbornton.org/
 n357736723|Second Free Baptist Church|43.4551|-71.2201|baptist||Alton|NH
 n357736775|United Church of Gilmanton|43.4184|-71.2967|||Alton|NH
-n357736802|Lakes Region Church of Christ|43.4419|-71.5976|churchofchrist||Northfield|NH
-n357736833|Amoskeag Presbyterian Church|43.0005|-71.4595|presbyterian|85 Brook Street|Manchester|NH
-n357737035|Deering Community Church|43.0748|-71.8459|nondenom||Deering|NH
-n357737299|Hillsboro United Methodist Church|43.1154|-71.8946|methodist|16 Henniker Street|Hillsborough|NH|03244
-n357737869|Saint Mary's Catholic Church|43.1134|-71.8989|catholic|38 Church Street|Hillsborough|NH|03244
-n357737872|Saint Matthews Episcopal Church|43.0204|-71.6008|episcopal|5 North Mast Road|Goffstown|NH
+n357736802|Lakes Region Church of Christ|43.4419|-71.5976|churchofchrist|1 Mill St|Northfield|NH|03276|(603) 286-7878|http://www.lakesregioncoc.com/
+n357736833|Amoskeag Presbyterian Church|43.0005|-71.4595|presbyterian|85 Brook Street|Manchester|NH|03104|(603) 644-8435|https://www.amoskeagchurch.org/
+n357737035|Deering Community Church|43.0748|-71.8459|nondenom|763 Deering Center Rd|Deering|NH|03244|(603) 464-5643|http://www.deeringcommunitychurch.org/
+n357737299|Hillsboro United Methodist Church|43.1154|-71.8946|methodist|16 Henniker Street|Hillsborough|NH|03244|(603) 464-3056
+n357737869|Saint Mary's Catholic Church|43.1134|-71.8989|catholic|38 Church Street|Hillsborough|NH|03244|(603) 464-5565|http://showerofroses.org
+n357737872|Saint Matthews Episcopal Church|43.0204|-71.6008|episcopal|5 North Mast Road|Goffstown|NH|03045|(603) 497-2003|http://www.stmattsepiscopal.org/
 n357738153|Weare Congregational Church|43.1104|-71.7517|ucc||Weare|NH
-n357738226|Church of Saint John the Baptist Episcopal Church|43.5573|-71.0295|baptist||Wakefield|NH
+n357738226|Church of Saint John the Baptist Episcopal Church|43.5573|-71.0295|baptist|118 High St|Wakefield|NH|03872|(603) 522-3329|http://www.stjohntb.org/
 n357738253|Evangelical Bible Church|43.5859|-71.2109|nondenom||Wolfeboro|NH
-n357738266|First Christian Church|43.5854|-71.2162|disciples||Wolfeboro|NH
-n357738269|First Christian Church|43.8134|-71.0362|disciples||Freedom|NH
-n357738279|First Congregational Church|43.5841|-71.2093|ucc||Wolfeboro|NH
+n357738266|First Christian Church|43.5854|-71.2162|disciples|83 N Main St|Wolfeboro|NH|03894|(603) 569-4272|http://www.firstchristianwolfeboro.org/
+n357738269|First Christian Church|43.8134|-71.0362|disciples|12 Elm St|Freedom|NH|03836|(603) 539-6484|http://www.firstchristianchurchoffreedom.org/
+n357738279|First Congregational Church|43.5841|-71.2093|ucc|115 S Main St|Wolfeboro|NH|03894|(603) 569-1555|http://www.wolfeboroucc.org/
 n357738470|Saint Andrews Church|43.8240|-71.2081|||Ossipee|NH
-n357738477|Saint Margaret Anglican Church|43.9762|-71.1170|episcopal||Conway|NH
+n357738477|Saint Margaret Anglican Church|43.9762|-71.1170|episcopal|85 Pleasant St|Conway|NH|03818|(603) 447-2404|http://www.stmargaretconway.org/
 n357738516|Tuftonboro United Methodist Church|43.6620|-71.2198|methodist||Tuftonboro|NH
 n357738537|Valley Christian Church|43.9817|-71.1009|||Conway|NH
-n357738540|Wakefield Congregational Church|43.5701|-71.0295|ucc||Wakefield|NH
-n357738556|Wolfeboro Centre Community Church|43.6188|-71.1701|nondenom||Wolfeboro|NH
+n357738540|Wakefield Congregational Church|43.5701|-71.0295|ucc|2718 Wakefield Rd|Wakefield|NH|03872|(603) 522-3189|http://www.fccwakefieldnh.org/
+n357738556|Wolfeboro Centre Community Church|43.6188|-71.1701|nondenom|8 Governor John Wentworth Hwy|Wolfeboro|NH|03894||http://en.wikipedia.org/wiki/index.html
 n357738563|Wolfeboro Full Gospel Fellowship|43.5917|-71.2045|pentecostal||Wolfeboro|NH
-n357738832|Bristol Baptist Church|43.5915|-71.7354|baptist||Bristol|NH
-n357738839|Bristol Federated Church|43.5893|-71.7352|||Bristol|NH
-n357738849|Campton Church|43.8159|-71.6504|||Campton|NH
-n357739173|Plymouth Congregational Church|43.7578|-71.6887|ucc||Plymouth|NH
+n357738832|Bristol Baptist Church|43.5915|-71.7354|baptist|30 Summer St|Bristol|NH|03222|(603) 744-3885|http://bristolbaptistchurch.org/
+n357738839|Bristol Federated Church|43.5893|-71.7352|ucc|15 Church St|Bristol|NH|03222|(603) 744-8132|http://www.bristolucc.org/
+n357738849|Campton Church|43.8159|-71.6504|ucc|495 New Hampshire Rte 175|Campton|NH|03223|(603) 536-2536|https://www.camptoncongregationalchurch.org/
+n357739173|Plymouth Congregational Church|43.7578|-71.6887|ucc|4 Post Office Square|Plymouth|NH|03264|(603) 536-2626|http://www.uccplymouth.org/
 n357739216|Saint Agnes Church|43.6976|-71.6329|||Ashland|NH
 n357739301|Unification Church|43.5698|-71.9287|||Grafton|NH
 n357739311|Warren Methodist Church|43.9253|-71.8923|methodist||Warren|NH
 n357739351|Advent Christian Church|43.3037|-71.3254|||Pittsfield|NH
-n357739371|Baptist Church of Franklin|43.4437|-71.6462|baptist||Franklin|NH
+n357739371|Baptist Church of Franklin|43.4437|-71.6462|baptist|21 Church St|Franklin|NH|03235|(603) 934-0230|https://www.youtube.com/@BaptistChurchofFranklin
 n357739411|Bradford Congregational Church|43.2376|-71.9704|ucc||Bradford|NH
-n357739522|Concordia Lutheran Church|43.2153|-71.5417|lutheran||Concord|NH
-n357739550|Dormition of the Theotokos Orthodox Christian Church|43.2079|-71.5406|orthodox||Concord|NH|||http://www.dormitioninconcord.com/
-n357739567|Episcopal Church of Saint Andrews|43.4144|-71.9825|episcopal||New London|NH
-n357739583|First Baptist Church|43.2698|-71.9595|baptist||Bradford|NH
+n357739522|Concordia Lutheran Church|43.2153|-71.5417|lutheran|211 N Main St|Concord|NH|03301|(603) 224-0277|http://www.concordialutheranchurch.org
+n357739550|Dormition of the Theotokos Orthodox Christian Church|43.2079|-71.5406|orthodox|4 Union St|Concord|NH|03301|(603) 225-4909|http://www.dormitioninconcord.com/
+n357739567|Episcopal Church of Saint Andrews|43.4144|-71.9825|episcopal|52 Gould Rd|New London|NH|03257|(603) 526-6344|https://www.standrewsnl.org/
+n357739583|First Baptist Church|43.2698|-71.9595|baptist|88 W Main St|Bradford|NH|03221|(603) 938-5313|http://fbcnlnh.org
 n357739603|First Church of the Nazarene|43.1826|-71.5351|nazarene||Concord|NH
-n357739607|First Congregational Church|43.1922|-71.6749|ucc||Hopkinton|NH
+n357739607|First Congregational Church|43.1922|-71.6749|ucc|1548 Hopkinton Rd|Hopkinton|NH|03229|(603) 746-4235
 n357739668|Hill Center Church|43.5238|-71.7407|||Hill|NH
-n357739673|Hill Village Bible Church|43.5226|-71.7010|nondenom||Hill|NH
+n357739673|Hill Village Bible Church|43.5226|-71.7010|nondenom|36 Crescent St|Hill|NH|03243|(603) 934-3500|http://www.hillvillagebiblechurch.com/
 n357739748|Immaculate Conception Church|43.4354|-71.8579|catholic||Andover|NH
-n357739861|North Wilmot Congregational Church|43.4523|-71.9131|ucc||Wilmot|NH
+n357739861|North Wilmot Congregational Church|43.4523|-71.9131|ucc|19 N Wilmot Rd|Wilmot|NH|03287|(603) 526-7715|http://wilmotucc.org/
 n357739870|Old Baptist Church|43.3915|-71.7459|baptist||Salisbury|NH
-n357739956|Saint Andrews Episcopal Church|43.1915|-71.6738|episcopal||Hopkinton|NH
-n357739974|Saint Gabriel Parish|43.4429|-71.6473|catholic|108 School Street|Franklin|NH|03235
+n357739956|Saint Andrews Episcopal Church|43.1915|-71.6738|episcopal|354 Main St|Hopkinton|NH|03229|(603) 746-3415|http://standrewshopkinton.org/
+n357739974|Saint Gabriel Parish|43.4429|-71.6473|catholic|108 School Street|Franklin|NH|03235|(603) 934-5013|http://www.stgabrielnh.org/
 n357739996|Saint Theresas Catholic Church|43.1809|-71.8212|catholic||Henniker|NH
-n357740053|South Newbury Union Church|43.2942|-71.9965|||Bradford|NH
-n357740112|Trinity Bible Church|43.3206|-71.9348|nondenom||Sutton|NH
-n357740134|United Baptist Church|43.2009|-71.5387|baptist||Concord|NH
-n357741950|Faith Pointe Church|43.5556|-71.4865|||Laconia|NH
+n357740053|South Newbury Union Church|43.2942|-71.9965||162 Village Rd|Bradford|NH|03255|(603) 938-5369|https://southnewburychurch.wixsite.com/website-169
+n357740112|Trinity Bible Church|43.3206|-71.9348|nondenom||Sutton|NH||(603) 927-4384|http://www.trinitybiblechurch.us
+n357740134|United Baptist Church|43.2009|-71.5387|baptist|39 Fayette St|Concord|NH|03301|(603) 224-7755|http://www.ubc-concordnh.com/
+n357741950|Faith Pointe Church|43.5556|-71.4865|||Laconia|NH||(603) 545-5437|http://www.myfaithpointe.com
 n3931569798|Chocorua Island Chapel|43.7560|-71.5422|||Holderness|NH
-n6172168808|Open Door Bible Church|43.8203|-71.2001|nondenom||Ossipee|NH
-n651561232|Campton Baptist Church|43.8646|-71.6366|baptist||Campton|NH
-n7464984416|Congregational Church of Goffstown|43.0202|-71.6004|catholic|8 Main Street|Goffstown|NH|03045|(603) 497-2365
+n6172168808|Open Door Bible Church|43.8203|-71.2001|nondenom|2324 Route 16|Ossipee|NH|03890|(603) 455-4399|http://www.theopendoorbiblechurch.org
+n651561232|Campton Baptist Church|43.8646|-71.6366|baptist|1345 Main St|Campton|NH|03223|(603) 726-4662|http://www.camptonchurch.org/
+n7464984416|Congregational Church of Goffstown|43.0202|-71.6004|catholic|8 Main Street|Goffstown|NH|03045|(603) 497-2365|http://www.conggoffstown.org/
 n7997223166|New Covenant Christian Church|43.5200|-71.4724||31 Lindsay Court|Laconia|NH|03246
 n8630067545|Real Life Church|43.5278|-71.4709|pentecostal||Laconia|NH
-n8755987069|Restoration Foursquare Church|43.2026|-71.5355|pentecostal|28 South Main Street|Concord|NH|03301||https://www.rfcnh.com/
+n8755987069|Restoration Foursquare Church|43.2026|-71.5355|pentecostal|28 South Main Street|Concord|NH|03301|(603) 230-2292|https://www.rfcnh.com/
 n8993636764|Cross Roads Church|43.8118|-71.1892|||Ossipee|NH
-n9176962921|Hope in Christ Chichester Congregational Church|43.2525|-71.3872|ucc||Chichester|NH
-n9178385274|Our Lady of Lourdes Catholic Church|43.3076|-71.3304|catholic||Pittsfield|NH
+n9176962921|Hope in Christ Chichester Congregational Church|43.2525|-71.3872|ucc|153 Main St|Chichester|NH|03258|(603) 798-4220|https://www.hicnh.com/contact
+n9178385274|Our Lady of Lourdes Catholic Church|43.3076|-71.3304|catholic|20 River Rd|Pittsfield|NH|03263|(603) 435-6242|http://www.ourladyoflourdes-stjosephs.org/oll
+o102854313852898|Wolfeboro Centre Community Church|43.6072|-71.1350|nondenom|18 Governor Wentworth Hwy|Wolfeboro|NH|03894|(603) 569-5463
+o103001334259764|Moultonville Methodist Church|43.7554|-71.1682|methodist|96 Moultonville Rd|Center Ossipee|NH|03814|(603) 539-6422
+o10470234580424|St. Anthony's Catholic Church|43.5515|-71.0345|catholic|251 Meadow St|Sanbornville|NH|03872|(603) 522-3304|http://www.stanthonystjoseph.org/
+o105312912006088|Concord Bible Fellowship|43.1828|-71.5351|nondenom|25 Rockingham St|Concord|NH|03301|(603) 228-3344|http://cbfnh.org
+o108233959122119|New Beginnings Church|43.2546|-71.4576||33 Staniels Rd|Loudon|NH|03307|(603) 224-1311|http://LNB.CHURCH/
+o113016173082920|Restoration Church|43.7688|-71.7197||319 Highland St|Plymouth|NH|03264|(603) 664-3494|http://www.restorationchurch.cc/
+o113600701913554|Third Baptist Church of Center Strafford|43.2953|-71.0408|baptist|30 Strafford Rd|Rochester|NH|03867|(603) 664-7750|https://tbcstrafford.weebly.com/
+o113735746365864|Gnostic Chapel of St. Chevillon|43.5469|-71.9423||51 Barney Hill Rd|Grafton|NH|03240
+o11704326570664|Cornerstone Community Church|43.2881|-71.5824|nondenom|2 Whitney Rd|Concord|NH|03301|(603) 225-2550|http://www.CornerstoneNH.org/
+o117253609103595|St Theresa's Catholic Church|43.1846|-71.7811|catholic|158 Old W Hopkinton Rd|Henniker|NH|03242|(603) 428-3325|https://showerofroses.org
+o119950481499095|Pure Springs Church|43.0574|-71.2645||291 Raymond Rd|Candia|NH|03034|(603) 301-5102|https://puresprings.org/
+o120375404498183|South Danbury Christian Church|43.4824|-71.8862||675 US-4|Danbury|NH|03216|(603) 381-7324|https://www.ucc.org/church/south-danbury-christian-church-ucc
+o121283532862457|Little White Church In Eaton Center|43.8272|-71.0743||2371 Eaton Rd|Freedom|NH|03836|(603) 447-1881|https://www.littlewhitechurch.com
+o121645498706442|Liberty Bible Baptist Church|43.0962|-71.4652|baptist|10 Riverside St|Hooksett|NH|03106|(603) 785-6157|http://libertybiblebaptistchurch.com/
+o130974887654382|LifeQuest Church|43.5236|-71.4713||115 Court St|Laconia|NH|03246|(603) 524-6860|http://www.lifequestchurchnh.org/
+o131507370111959|St. John the Baptist Catholic Church|43.1270|-71.4538|baptist|10 School St|Allenstown|NH|03275|(603) 485-3113|http://www.catholicsuncook.org/
+o133124737464594|Calvary Wolfeboro|43.5860|-71.2148||43 Mill St|Wolfeboro|NH|03894|(603) 998-6814|http://calvarywolfeboro.org/about
+o133294719602680|MCC Concord|43.2132|-71.5012||37 Regional Dr|Concord|NH|03301
+o135163192215656|Abundant Harvest Family Church|43.6765|-71.0816||NH-16|Ossipee|NH|03864|(603) 539-1800|http://abundantharvestnh.org/
+o137260440196184|New Light Chapel|43.8515|-71.6418||24 Southmayd St|Campton|NH|03223|(603) 731-1673|https://www.newlightchapel.com/contact
+o137933617887557|First Baptist Church|43.5916|-71.2040|baptist|116 Center St|Wolfeboro|NH|03894|(603) 569-4448|http://www.fbcwolfeboro.org/
+o138237849160803|Mountain View Church|43.5377|-71.5366||322 Upper Bay Rd|Sanbornton|NH|03269|(603) 524-5996|https://www.youtube.com/@MountainViewSanbornton
+o138918882929191|Campton Congregational Church|43.8589|-71.6333|ucc||Campton Lower Village|NH
+o143236488145968|St Katharine Drexel Parish|43.5829|-71.2054|||Mirror Lake|NH||(603) 875-2548|http://www.stkdrexel.org/
+o145726516955660|Bethel Christian Church|43.0647|-71.4090||206 Whitehall Rd|Hooksett|NH|03106|(603) 669-6712
+o149481413274441|New Hampshire Conference, United Church of Christ|43.1974|-71.4820|ucc|140 Sheep Davis Rd|Pembroke|NH|03275|(603) 225-6647|http://nhcucc.org/
+o154415416419005|Campton Congregational Church|43.8720|-71.7072|ucc||Campton Lower Village|NH
+o154536764291912|Family Bible Church|43.3787|-71.4257|nondenom|676 Loudon Ridge Rd|Loudon|NH|03307|(603) 520-0669|http://familybiblechurchofloudon.org/
+o15728219502270|Alton Community Church|43.4547|-71.2218|nondenom|20 Church St|Alton|NH|03809|(603) 875-5561
+o158789313122954|The Commons Covenant Church|43.2154|-71.0061||710 Franklin Pierce Hwy|Barrington|NH|03825||http://churchofthecommons.org/
+o158797399291708|Harvest Church of the Lakes Region|43.7149|-71.4659||Rt 109|Moultonborough|NH|03227|(603) 476-7037|http://www.harvestchurchnh.org/
+o159836661983507|Water Village Community Church|43.6822|-71.1833|nondenom|370 Water Village Rd|Ossipee|NH|03864|(603) 539-3707|http://www.abc-usa.org
+o160590010890289|Calvary Independent Baptist Church Of Plymouth, Nh|43.7631|-71.7505|baptist|115 Yeaton Rd|Plymouth|NH|03264|(603) 536-3024|https://cibcnh.org
+o160798835979940|Amazing Grace Fellowship Laconia, NH|43.9009|-71.2292||1167|Chocorua|NH|03886|(508) 527-4765
+o163212881589611|Ashland Community Church|43.6950|-71.6328|nondenom|55 Main St|Ashland|NH|03217|(603) 968-9464|http://ashlandcommunitychurch.com/
+o164746315766442|St Andrews Church|43.8295|-71.2490||678 Whittier Rd|Tamworth|NH|03886|(603) 323-8515|http://www.standrewsinthevalley.org/
+o167005602146374|Reformation Bible Church|43.2476|-71.4125|nondenom|190 Dover Rd|Chichester|NH|03258|(603) 798-3197|http://www.reformationbible.church/
+o16706076134622|Wakefield Church of Nazarene|43.5769|-71.0365|nazarene|3363 White Mountain Hwy|Sanbornville|NH|03872|(603) 522-3900|http://app.nazarene.org/FindAChurch/details.jsp
+o167254862287236|Hillside Baptist Church|43.1753|-71.4835|baptist|547 Pembroke St|Pembroke|NH|03275|(603) 224-6972|https://www.hillsidebaptistchurch.org/
+o169524469467151|Wolfeboro Bible Church|43.6106|-71.1785|nondenom|533 Center St|Wolfeboro|NH|03894|(603) 569-4722|http://wolfeborobible.org/
+o170218842288955|Melvin Village Community Church|43.6888|-71.3056|nondenom|470 Governor Wentworth Hwy|Melvin Village|NH|03850|(603) 544-9661|http://www.mvccnh.org/
+o170966950081752|All Saints' Anglican Church|43.1814|-71.5238|episcopal|124 Hall St STE F|Concord|NH|03301|(603) 545-9079
+o173398229024356|Newfound Way Church|43.5261|-71.8640||15 High St|Danbury|NH|03230||https://thenewfoundway-nh.com/
+o17498998016991|Christ The King Parish|43.2133|-71.5431||135 N State St|Concord|NH|03301|(603) 224-2328|http://christthekingnh.org
+o175747703328220|Plymouth United Methodist Church|43.7766|-71.7147|methodist|334 Fairgrounds Rd|Plymouth|NH|03264|(603) 536-1941|http://plymouthumc.wordpress.com/
+o178641075300570|Congregational Church of North Barnstead|43.3714|-71.2113|ucc|504 N Barnstead Rd|Barnstead|NH|03225|(603) 776-1820|http://www.ccnorthbarnstead.com
+o180098737398461|Little White Church In Eaton|43.9089|-71.0804||2371 Eaton Rd|Eaton Center|NH|03832|(603) 447-1881|http://littlewhitechurch.com
+o18031559246800|Tuftonboro Methodist Church|43.6957|-71.2208|methodist|129 Mountain Rd|Tuftonboro|NH|03816|(603) 539-8058
+o183294004089610|Church Tsidkenu New Hampshire|43.1984|-71.5380||40 Thorndike St|Concord|NH|03301|(603) 848-4803|https://www.churchtknh.org/
+o184877558066879|Hooksett Christian Fellowship|43.0722|-71.4706||290 W River Rd|Hooksett|NH|03106|(603) 290-3050|https://hooksettchurch.org/
+o185594128708709|Church of the Woods|43.3567|-71.5276||92 Foster Rd|Canterbury|NH|03224|(603) 504-5232|http://www.churchofthewoodsnh.church/
+o187812873122053|Tamworth Congregational Church|43.8591|-71.2674|ucc|28 Cleveland Hill Rd|Tamworth|NH|03886|(603) 323-9292|http://www.Tamworthchurch.com/
+o18961863139883|The Light of the World Church|43.2808|-71.6005||328 Village St|Concord|NH|03303|(909) 243-5195
+o193515555543464|Trinity Episcopal|43.6628|-71.4921|episcopal|93 NH Route 25|Meredith|NH|03253|(603) 279-6689|http://www.trinitymeredith.org/
+o193709878306627|St. Peter's Church|43.3884|-71.0733||94 Central St|Farmington|NH|03835|(603) 332-1869|http://www.stpeterchurch.webs.com
+o194518833458424|Restore Church|43.0198|-71.6008||2 Church St Stark Hall|Goffstown|NH|03045|(603) 769-0174|http://Www.restorechurchnh.com/
+o195700277737412|Union Church of Meredith Neck|43.6531|-71.4411|baptist|258 Meredith Neck Rd|Meredith|NH|03253||http://www.unionchurchmeredith.com/
+o195783129367202|Grace Capital Church|43.3094|-71.3181||55 Barnstead Rd|Pittsfield|NH|03263|(603) 415-4000|http://www.gccnh.com
+o196724110423988|Incarnation Anglican Church|43.0141|-71.4655|episcopal|2291 Elm St|Manchester|NH|03104|(603) 600-1806|https://www.incarnationnh.com/
+o199274957139085|Lakes Region Vineyard Church|43.5899|-71.2054|nondenom|85 Center St|Wolfeboro|NH|03894|(603) 569-0036|http://www.wolfeborovineyard.com/
+o201925665125158|Community Baptist Church of Sandwich|43.8080|-71.4390|baptist|12 Church St|Sandwich|NH|03227|(603) 284-6151|http://www.freesites.ourchurch.com/c/CommunityChurchofSandwich/
+o202296704394159|The River Church Assemblies of God|43.9977|-71.0246|pentecostal|2600 E Main St|Conway|NH|03813|(603) 447-6686|http://TRCNH.ORG/
+o20373790374348|West Rumney Community Church|43.8151|-71.8727|nondenom|1218 Old RT-25|Rumney|NH|03266|(603) 786-9728
+o204089924527569|Manchester Christian Church|43.0077|-71.4113||1308 Wellington Rd|Manchester|NH|03104|(603) 622-9677|http://www.manchesterchristian.com
+o204729220448502|Cotton Mountain Community Church|43.6145|-71.0863|nondenom|Stoneham Rd|Wolfeboro|NH|03894||http://en.wikipedia.org/wiki/index.html
+o205423523018725|Harvest Bible Church|43.4046|-71.3049|nondenom|729 Stage Rd|Gilmanton|NH|03837|(603) 290-5646|http://www.hbc-nh.org/
+o209187717642296|Calvary Fellowship Concord|43.2278|-71.5078||14 Windham Dr|Concord|NH|03301|(313) 437-2833
+o209575291013585|Crossroads Bible Church|43.0580|-71.2898|nondenom|54 Main St|Candia|NH|03034|(603) 289-2907|http://www.crossroadsbiblechurchNH.org/
+o211612875875380|Conway Church of Christ|43.9814|-71.1052|churchofchrist|348 E Main St|Conway|NH|03818|(603) 447-8855|https://www.conwaychurchofchrist.net
+o21452275469328|Awakening Spirit Christian Church|43.4398|-71.6204||177 Cross Mill Rd|Tilton|NH|03276|(603) 369-1757|https://jeffreylstevens235.wixsite.com/ascc
+o216337888164481|BeFree Church|43.2279|-71.0527||118 RT-126|Barrington|NH|03825||http://barrington.befree.church/
+o217799411987477|Advent Christian Church|43.3946|-71.0677||47 Orange St|Farmington|NH|03835|(603) 755-2245|http://adventchristianchurch.com/
+o218282657240102|Gateway Alliance Church|43.7735|-71.6852||9 Fairgrounds Rd|Plymouth|NH|03264|(603) 346-4122|http://gatewayalliancechurch.org/
+o220386447466855|Journey Church Conway|43.9906|-71.0845||15 Hutchins Dr|Conway|NH|03813|(603) 447-5068|http://www.conwayjourney.com/
+o222746792361006|One Church|43.0076|-71.4111||1308 Wellington Rd|Manchester|NH|03104|(603) 486-1678|http://church.one/kids
+o225573026245545|Effingham Falls Bible Baptist Church|43.7928|-71.0588|baptist|45 Iron Works Rd|Effingham|NH|03882|(207) 256-4128|http://www.sermonaudio.com/solo/evgmgospel
+o231556664410560|The Over Comers Church of God|43.2032|-71.5095|pentecostal|90 Airport Rd|Concord|NH|03301|(603) 715-0844|https://overcomerschurchofgod.org/
+o231650685033179|Living Hope Lakeport|43.5500|-71.4683||50 Washington St|Laconia|NH|03246|(603) 524-2277|https://livinghope603.org/
+o233764771260449|St John's Episcopal|43.1385|-71.6267|episcopal|270 Stark Hwy N|Dunbarton|NH|03046|(603) 831-0439|http://www.stjohndunbarton.org
+o235572889633192|Center Conway Baptist Church|43.9988|-71.0039|baptist|3071 E Main St|Conway|NH|03813|(603) 447-2878|http://www.centerconwaybaptist.org
+o238026633443309|CrossRoads Church|43.8116|-71.1887||2205 NH-16|Ossipee|NH|03890|(603) 539-4805|https://www.CrossRoadsOssipee.org/
+o240758304124656|New Hope Church|43.1084|-71.1054||34 Raymond Rd|Nottingham|NH|03290|(603) 285-3533|http://www.new-hopechurch.com/
+o241213410616660|fbcfnh|43.3901|-71.0681|baptist|4 Church St|Farmington|NH|03835|(603) 755-2266|http://fbcfnh.com/
+o241232062717698|Higher Ground Church|43.1673|-71.0860||100 Old Turnpike Rd|Nottingham|NH|03290|(877) 580-3026|https://hgremnant.com/
+o241620072891873|Fountain of Life Church|43.6037|-71.4540||36 Endicott St E|Laconia|NH|03246|(603) 393-3568|http://folcnh.church/
+o241633845428610|Antrim Baptist Church|43.0318|-71.9383|baptist|85 Main St|Antrim|NH|03440|(603) 588-6614|http://www.antrimbaptist.org/
+o241980959019689|All Saints Wolfeboro|43.5804|-71.1998|episcopal|258 S Main St|Wolfeboro|NH|03894|(603) 569-3453|http://www.wolfesaints.com/
+o242468630421244|Goffstown Harvest Christian Church|43.0011|-71.5180||542 Mast Rd Ste 9|Goffstown|NH|03045|(603) 641-5993|http://IHCNH.online/
+o242647767109022|Redeemer Church of Boscawen|43.3331|-71.6549||235 High St|Boscawen|NH|03303|(603) 975-0079|http://www.rcbnh.org/
+o242867586293796|Joy Church|43.3097|-71.3183||55 Barnstead Rd|Pittsfield|NH|03263|(603) 755-6357|http://www.joychurchnh.com/
+o243400304885881|Boscawen Congregational Church Ucc|43.2802|-71.5989|ucc|12 High St|Concord|NH|03303|(603) 796-2565|http://boscawencongregationalchurch.com
+o244778773971694|Valley Bible Chapel|43.1140|-71.8956||14 W Main St|Hillsborough|NH|03244|(603) 464-3511|http://www.valleybiblechapel.net/
+o245286339646535|Advent Christian Church|43.2287|-71.2475||113 School St|Northwood|NH|03261|(603) 942-7725|http://www.northwoodadventchirstianchurch.webs.com/
+o24628212436176|First Congregational Church of Ossipee|43.7538|-71.1405|ucc|50 NH-16B|Ossipee|NH|03814|(603) 539-6003|http://www.firstossipee.org/
+o247212178725131|Faith Alive Christian Fellowship|43.5427|-71.4880||72 Primrose Dr S|Laconia|NH|03246|(603) 273-4147|http://www.faithalivenh.org/
+o24879044635520|River of Grace Church|43.2029|-71.5413||17 N Spring St|Concord|NH|03301|(603) 722-0672|https://rogchurch.com/
+o249983490788053|Baker River Bible Church|43.8736|-71.9330|nondenom|259 NH Route 25A|Wentworth|NH|03282|(603) 530-2866|http://brbcnh.org/
+o250019758960068|Next Level Church Epping|43.0235|-71.0772||24 Calef Hwy|Epping|NH|03042|(603) 841-5781|http://www.nlc.tv
+o252313494224810|Tower Hill Church|43.0268|-71.3677||45 Myles Dr|Auburn|NH|03032|(603) 483-2272|https://thchurch.churchcenter.com/registrations/events/3286948
+o252402342899786|Quaker Meeting House|43.1401|-71.8289|quaker|529 Quaker St|Henniker|NH|03242|(603) 995-4311|http://neym.org/wearemeeting.html
+o252468135526806|Salvation Army Laconia Corps Community Center|43.5293|-71.4657|salvation|177 Union Ave|Laconia|NH|03246|(603) 524-1834|https://nne.salvationarmy.org/portland-me
+o253672145892264|Christ Community Church Weare|43.0523|-71.7051|nondenom|727 S Stark Hwy|Weare|NH|03281|(603) 529-2009|http://www.christcommunitynh.com/
+o255725742962495|Raymond Congregational Church|43.0346|-71.0760|ucc|1 Church St|Epping|NH|03042|(603) 895-2362
+o256357782274366|Newfound Life Assembly Of God|43.5914|-71.7398|pentecostal|20 Lake St|Bristol|NH|03222|(603) 744-2446
+o256742363883789|Gospel Light Church of God|43.1815|-71.5239|pentecostal|124 Hall St # K5|Concord|NH|03301|(603) 225-7373
+o256768647438587|Emmanuel Church of Hooksett|43.0199|-71.4370||14 Mammoth Rd|Hooksett|NH|03106|(603) 668-6473|http://www.emmanuelbaptistchurch.com
+o257393975698822|Landmark Baptist Church|43.2714|-71.4534|baptist|103 Chichester Rd|Loudon|NH|03307|(603) 798-3818|https://www.youtube.com/@landmarkbaptistchurchNH/featured
+o259156835553719|Danbury United Church|43.5252|-71.8596||37 Ragged Mountain Hwy|Danbury|NH|03230|(603) 768-3451|http://unitedchurchofdanburynh.com
+o260180952821449|Second Congregational Church|43.6861|-71.1186|ucc|19 Courthouse Square|Ossipee|NH|03864|(603) 539-6145
+o261096762069568|Grace Capital Church, Laconia Campus|43.5272|-71.4689||14 Beacon St E|Laconia|NH|03246|(603) 415-4000|http://www.gccnh.com
+o263245950605540|Liberal Catholic Church Diocese of New England|43.9198|-71.1472|catholic|263 Maple Grove Rd|Madison|NH|03849|(603) 733-6000|http://www.lccinewengland.org
+o264469703457137|Heritage Baptist Church|43.5700|-71.4994|baptist|349 Meredith Center Rd|Laconia|NH|03246|(603) 528-8400|http://www.heritagebaptistlaconia.org/
+o266831647214311|Alpine Church|43.5411|-71.3632||117 Scenic Dr|Gilford|NH|03249||http://alpinechurch603.com/
+o267770292138664|Concord Church of Christ|43.2621|-71.5832|churchofchrist|141 Fisherville Rd|Concord|NH|03303|(603) 224-0370|http://concordchurchofchrist.com
+o268291469662706|LIVE Church|43.2538|-71.4562||301 S Main St|Manchester|NH|03102|(603) 229-3220|http://www.livechurchnh.org/
+o268771059888635|First Free Will Baptist Church in Meredith|43.6467|-71.5375|baptist||Meredith|NH|||http://en.wikipedia.org/wiki/index.html
+o271150251646929|Chapel of the Holy Cross|43.7586|-71.6752||45 Chapel Ln|Holderness|NH|03245||http://en.wikipedia.org/wiki/index.html
+o271223904719866|Mercy Hill Church|43.0065|-71.4618||750 Pine St|Manchester|NH|03104|(603) 624-4080|http://mercyhillchurch.church/
+o271490514268061|Wonalancet Union Chapel|43.9078|-71.3493||3436 Chinook Trail|Tamworth|NH|03897
+o271855566995892|First Baptist Church of New Durham|43.4321|-71.1630|baptist|20 Depot Rd|New Durham|NH|03855|(603) 859-6088|http://www.newdurhamchurch.org/
+o274973527750896|St. Joseph Parish|43.0382|-71.1038|catholic|200 Pleasant St|Epping|NH|03042|(603) 679-8805|http://stjosepheppingnh.com/
+o275228928222151|St. André Bessette Parish|43.5325|-71.4624||291 Union Ave|Laconia|NH|03246|(603) 524-9609|http://www.standrebessette.org/
+o276963385662109|Grace Bible Church of the White Mountains|43.8372|-71.9017|nondenom|259 Mt Moosilauke Hwy|Wentworth|NH|03282|(603) 530-2866|http://www.gbcnh.org/
+o278786579544426|South Tamworth United Methodist Church|43.8253|-71.3037|methodist|1348 Bearcamp Hwy|Tamworth|NH|03883|(603) 651-8922
+o280569310526912|Epping Bible Church|43.0413|-71.1132|nondenom|243 Pleasant St|Epping|NH|03042|(603) 247-0405|http://www.eppingbible.org/
+o280624080896528|St. Peter's Church|43.2133|-71.5430||135 N State St|Concord|NH|03301|(603) 225-2131|http://stpetersconcordnh.4lpi.com
+o28426402439344|The Episcopal Church of the Holy Spirit|43.7610|-71.6874|episcopal|170 Main St|Plymouth|NH|03264|(603) 536-1321|http://www.holyspiritplymouth.org/
+o28502924820895|First Baptist Church of Gilmanton|43.3810|-71.3536|baptist|1469 Province Rd|Gilmanton|NH|03237
+o28594211524066|Harvest Church of the Lakes Region|43.7554|-71.3949|lutheran|Rt 109|Moultonborough|NH|03227|(603) 476-7037|http://www.harvestchurchnh.org/
+o37237673700782|Pinnacle Mountain Church|43.3356|-71.9762||250 Chalk Pond Rd|Sutton|NH|03221|(603) 927-6038
+o38705324756736|First Presbyterian Church|43.0303|-71.9376|presbyterian|73 Main St|Antrim|NH|03440|(603) 588-2209|http://antrimfpc.org/
+o40536381096985|Sovereign Grace Fellowship|43.3328|-71.6534||235 High St|Boscawen|NH|03303|(603) 796-2607|http://www.sovereigngracenh.com
+o40978442839976|Destiny Christian Church|43.1923|-71.5368||21 Dunklee St|Concord|NH|03301|(603) 767-0696|https://www.dcc-nh.org/
+o41021810360181|Trinity Episcopal Church|43.2071|-71.5403|episcopal|63 Green St|Concord|NH|03301|(603) 224-1914|http://www.nhepiscopal.org/
+o41213743854088|Ashland United Methodist Church|43.6915|-71.6286|methodist|18 Washington St|Ashland|NH|03217|(603) 968-3725|http://www.umc.org/
+o4251348136222|St Joseph's Catholic Church|43.7546|-71.1560|catholic|23 Moultonville Rd|Ossipee|NH|03814|(603) 522-3304|https://www.stjosephparish.org
+o42968811227038|Christian Science Society|43.7597|-71.6942||7 Emerson St|Plymouth|NH|03264|(603) 536-3997|http://cs-plymouth-nh.org
+o45101846678966|All Nations Church Benin City Nigeria|43.8125|-71.0791||27|Freedom|NH
+o46033954801906|Contoocook United Methodist Church|43.2217|-71.7135|methodist|24 Maple St|Hopkinton|NH|03229|(603) 746-4894|http://www.umc.org/
+o48342411655170|Episcopal Mission of Franklin NH|43.4439|-71.6481|episcopal|237 Central St|Franklin|NH|03235
+o5479550245235|Grace Presbyterian Church|43.5187|-71.4593|presbyterian|174 Province St|Laconia|NH|03246|(603) 409-6023|http://gracepcanh.org
+o55311467203217|First Baptist Church of Sanbornton|43.5071|-71.6150|baptist|17 Church Ln|Sanbornton|NH|03269|(603) 286-3874|https://fbcsanbornton.com/
+o5798990626547|Hillsboro Baptist Church|43.1184|-71.9532|baptist|337 2nd New Hampshire Turnpike|Hillsborough|NH|03244|(603) 478-3929|http://www.hillsborobaptistchurch.com/
+o58093340159973|United Methodist Church|43.9956|-71.0609|methodist|1626 E Main St|Conway|NH|03813|(603) 447-2085|http://umc.org
+o58691126684514|Grace Bible Fellowship|43.4434|-71.5934|nondenom|322 W Main St #255|Tilton|NH|03276|(603) 748-4005|https://www.gbfnh.com/
+o58798539548523|Conway Seventh-day Adventist Church|43.9963|-71.0754|adventist|1257 E Main St|Center Conway|NH|03813|(603) 447-6298|https://m.youtube.com/@conwaynhseventh-dayadventi2253
+o64328740235437|Ragged Mountain Bible Church|43.5262|-71.8645|nondenom|15 High St|Danbury|NH|03230|(603) 768-3497|http://raggedmountainbiblechurch.com/
+o64622899014680|Chocorua Community Church|43.8783|-71.2191|nondenom|40 Deer Hill Rd|Tamworth|NH|03886|(603) 323-7186|http://chocoruachurch.org
+o69296780029662|Iglesia Faro De Luz Asambleas De Dios|43.0065|-71.4620|pentecostal|750 Pine St|Manchester|NH|03104|(978) 398-2001|https://linktr.ee/IglesiaFDL_LighthouseChurch|||es
+o69479219792207|Oasis Christian Church|43.2072|-71.4888||45 Chenell Dr|Concord|NH|03301|(603) 225-2009|https://occbr.org
+o69694310495391|South Newbury Union Church|43.1991|-71.7949||162 Brook Village Rd|Nashua|NH|03062|(603) 938-5369|https://www.southnewburyunionchurch.org
+o74070366460235|Grace New England|43.0515|-71.6676||217 Colby Rd|Weare|NH|03281|(603) 933-3973|http://gracenewengland.org/
+o74692448791762|Family Worship Center of Plymouth|43.7688|-71.7197||319 Highland St|Plymouth|NH|03264|(603) 536-1966|http://www.fwcplymouthag.org
+o77419760170257|St. Peter Catholic Church|43.2057|-71.0412|catholic||Barrington|NH
+o77503766062253|Immaculate Heart of Mary Church|43.2187|-71.5007|catholic|180 Loudon Rd|Concord|NH|03301|(603) 224-4393|https://www.ihmnh.org/
+o78577649835060|Faithbridge Church|43.1893|-71.5320||301 S Main St|Manchester|NH|03102|(603) 623-5292|https://www.faithbridge.org
+o79725264930889|Lakes Region Vineyard Church|43.5475|-71.4612|nondenom|175 Mechanic St|Laconia|NH|03246|(603) 527-2662|http://www.lakesregionvineyard.com/
+o81774962670688|Bible Speaks|43.5509|-71.4657||40 Belvidere St|Laconia|NH|03246|(603) 528-1549|https://wmur.com
+o82282456768723|Full Gospel Bible Church|43.0088|-71.4657|pentecostal|2013 Elm St|Manchester|NH|03104|(603) 782-5625
+o82848052466399|West Epping Friends - Quaker Meeting|43.0370|-71.1240|quaker|10 Friend St|Epping|NH|03042||http://neym.org/meetings/west-epping/
+o83047614853557|Iglesia Ebenezer|43.0323|-71.4362||1134 Hooksett Rd|Hooksett|NH|03106|(603) 626-0044||||es
+o8355015980076|Next Level Church|43.2341|-71.5139||53 S Curtisville Rd|Concord|NH|03301|(603) 841-5741|http://www.nlc.tv
+o91074882737994|Union Congregational Church|43.4963|-71.0276|ucc|80 Main St|Union|NH|03887|(603) 473-2446|http://ucc.org
+o93354670038317|Trinity Baptist Church|43.1906|-71.5504|baptist|80 Clinton St|Concord|NH|03301|(603) 225-3999|http://www.tbcnh.org/
+o94426085782768|Water's Edge- A Church of Christ|43.5273|-71.4737|churchofchrist|94 New Salem St|Laconia|NH|03246|(603) 366-8727|http://www.watersedgecofc.com/
+o94739171562524|Cornerstone Community Church|43.2038|-71.5353|nondenom|11 S Main St|Concord|NH|03301|(603) 225-2550|http://www.cornerstonenh.org
+o95015967354266|Smith Memorial Church UCC|43.1134|-71.8963|ucc|30 W Main St|Hillsborough|NH|03244|(603) 464-3529|http://Smithmemorialucc.org/
+o97298473535508|Laconia Christian Fellowship|43.5997|-71.5188||1386 Meredith Center Rd|Laconia|NH|03246|(603) 524-1935|http://www.laconiachristianfellowship.com
+o9787458087285|Elm Street Church, Farmington, NH|43.3890|-71.0585||32 Elm St|Farmington|NH|03835
+o98667209256047|At the Cross|43.0502|-71.9648||223 Clinton Rd|Antrim|NH|03440|(603) 464-9682|https://giving.servantkeeper.com/at-the-cross
+o98934143333869|Crownpoint Baptist Church|43.2949|-71.0786|baptist|274 First Crown Point Rd|Strafford|NH|03884|(603) 332-8218|http://www.crownpointchurch.net/
+o99217428592183|Harvest Baptist Church|43.0480|-71.4859|baptist|361 Hackett Hill Rd|Hooksett|NH|03106|(860) 373-6504|https://harvestnh.org/
+o99818305333792|ACC of Farmington|43.3936|-71.0668||47 Orange St|Farmington|NH|03835|(603) 755-1586
 w1012495301|Our Lady of Fatima|43.4072|-71.9726|catholic|724 Main Street|New London|NH|03257|(603) 526-4484|https://www.olfic.org
-w1013088803|Gethsemane Lutheran Church|43.0021|-71.4614|lutheran|60 Pennacook Street|Manchester|NH|03101
-w1025276872|Saint Catherine Roman Catholic Church|43.0072|-71.4535|catholic||Manchester|NH
-w1036853794|Pemi Valley Church|43.9772|-71.6840|||Woodstock|NH
+w1013088803|Gethsemane Lutheran Church|43.0021|-71.4614|lutheran|60 Pennacook Street|Manchester|NH|03101|(603) 623-3451|https://www.glcmanchester.org
+w1025276872|Saint Catherine Roman Catholic Church|43.0072|-71.4535|catholic|207 Hemlock St|Manchester|NH|03104|(603) 622-4966|https://saintcatherineparishnh.com/
+w1036853794|Pemi Valley Church|43.9772|-71.6840||1091 Daniel Webster Hwy|Woodstock|NH|03262|(603) 745-6241|http://www.pemivalleychurch.org/
 w1112271388|Kearsarge Community Presbyterian Church|43.3978|-71.9639|presbyterian|82 King Hill Road|New London|NH|03257|(603) 526-4800|https://www.kcpcnlnh.com
-w1168372783|Middleton Gospel Chapel|43.4777|-71.0701|nondenom|175 Kings Highway|Middleton|NH|03887|||Su 10:00
-w1187629474|United Methodist Church|43.6125|-71.7934|methodist||Alexandria|NH|03222
+w1168372783|Middleton Gospel Chapel|43.4777|-71.0701|nondenom|175 Kings Highway|Middleton|NH|03887|(603) 473-7042|http://www.middletongospelchapel.org/|Su 10:00
+w1187629474|United Methodist Church|43.6125|-71.7934|methodist|12 Washburn Rd|Alexandria|NH|03222|(603) 744-8104|http://www.alexandriachurch.org
 w1216025482|Immaculate Conception Apostolic Church|43.7098|-71.4692|pentecostal||Meredith|NH
-w1218866091|St. Charles Borromeo|43.6853|-71.4652|catholic|300 NH 25|Meredith|NH|||https://stcharlesnh.org/
-w1219104031|Moultonboro United Methodist Church|43.7549|-71.3959|methodist||Moultonborough|NH
+w1218866091|St. Charles Borromeo|43.6853|-71.4652|catholic|300 NH 25|Meredith|NH|03253|(603) 279-4403|https://stcharlesnh.org/
+w1219104031|Moultonboro United Methodist Church|43.7549|-71.3959|methodist|1018 Whittier Hwy|Moultonborough|NH|03254|(603) 476-5152|http://www.moultonboroumc.org/
 w1219339990|Federated Church|43.8073|-71.4390|||Center Sandwich|NH
-w1219339992|Community Church of Sandwich|43.8080|-71.4390|nondenom||Center Sandwich|NH
-w1219375159|Meredith Congregational Church|43.6569|-71.5020|ucc||Meredith|NH
-w1219532787|Trinity Church|43.7569|-71.6696|||Plymouth|NH
-w1219642774|First Freewill Baptist Church|43.5189|-71.1994|baptist||Alton|NH
+w1219339992|Community Church of Sandwich|43.8080|-71.4390|nondenom|12 Church Street Center Sandwich|Center Sandwich|NH|03227|(603) 284-6151|http://freesites.ourchurch.com/c/communitychurchofsandwich
+w1219375159|Meredith Congregational Church|43.6569|-71.5020|ucc|4 Highland St|Meredith|NH|03253|(603) 279-6271|http://www.fccmeredith.org/
+w1219532787|Trinity Church|43.7569|-71.6696|||Plymouth|NH||(202) 354-2211|http://www.trinitywallstreet.org/
+w1219642774|First Freewill Baptist Church|43.5189|-71.1994|baptist|347 Drew Hill Rd|Alton|NH|03809
 w1221036717|East Missionary Baptist Church|43.7182|-71.4344|baptist||Moultonborough|NH
-w1221046178|Holderness Community Church|43.7307|-71.5924|nondenom||Holderness|NH
+w1221046178|Holderness Community Church|43.7307|-71.5924|nondenom|919 Daniel Webster Hwy|Holderness|NH|03245|(603) 968-3219|http://www.holdernesscommunitychurch.org
 w1238664611|Albany Chapel|43.9604|-71.1948|||Conway|NH
 w1298140321|Hidden Valley Chapel|43.4803|-71.3264|||Laconia|NH
-w1306617658|First Free Will Baptist Church|43.3643|-71.9405|baptist|State Route 114|North Sutton|NH|03260|(603) 927-4150
-w1327089549|Franklin United Methodist Church|43.4426|-71.6452|methodist||Franklin|NH
-w1346678385|Goffstown Christian Fellowship|43.0150|-71.5496|||Goffstown|NH||||Su 10:30
-w1368197927|Immaculate Conception Church|43.5534|-71.4361|catholic|501 Morrill Street|Gilford|NH|03249
-w1378984510|First Baptist Church of Candia|43.0734|-71.2812|baptist|188 Deerfield Road|Candia|NH
-w1395717910|Wilmot Flat Baptist Church|43.4175|-71.8949|baptist||Wilmot|NH
+w1306617658|First Free Will Baptist Church|43.3643|-71.9405|baptist|State Route 114|North Sutton|NH|03260|(603) 927-4150|https://www.ffwbcsutton.org
+w1327089549|Franklin United Methodist Church|43.4426|-71.6452|methodist|88 Franklin St|Franklin|NH|03235|(603) 934-6110|http://franklinfumc.org/
+w1346678385|Goffstown Christian Fellowship|43.0150|-71.5496||67 Henry Bridge Rd|Goffstown|NH|03045|(603) 497-4432|http://goffstownchristianfellowship.com/|Su 10:30
+w1368197927|Immaculate Conception Church|43.5534|-71.4361|catholic|501 Morrill Street|Gilford|NH|03249|(603) 528-8556|https://latinmassnh.wordpress.com
+w1378984510|First Baptist Church of Candia|43.0734|-71.2812|baptist|188 Deerfield Road|Candia|NH|03034|(603) 483-5590|http://www.abc-usa.org
+w1395717910|Wilmot Flat Baptist Church|43.4175|-71.8949|baptist|61 Village Rd|Wilmot|NH|03287|(603) 731-9533|http://www.wilmotbaptistchurch.org
 w1410466407|Calvary Bible Church|43.6579|-71.5017|nondenom||Meredith|NH
-w1419342749|Barnstead Parade Church|43.3340|-71.2926|||Barnstead Parade|NH
+w1419342749|Barnstead Parade Church|43.3340|-71.2926||1 Parade Cir|Barnstead Parade|NH|03218
 w1427425451|New Life Church|43.0574|-71.1509|nondenom|84 Nottingham Road|Raymond|NH|03077|(603) 895-6041|https://www.nlcnh.org/|Su 08:30, 11:00
 w1429129706|Congregational Church of Raymond|43.0364|-71.1821|ucc|1 Church Street|Raymond|NH|03077||https://congregationalchurchofraymond.com/
 w1456141897|Saint George Chapel|43.2146|-71.7723|orthodox||Henniker|NH
-w1530365403|Trinity United Methodist Church|43.6080|-71.4611|methodist|35 Tower Street|Laconia|NH|03246
-w155831841|Concord Seventh-day Adventist Church|43.2285|-71.4754|adventist|310 Sheep Davis Road|Concord|NH|03301
+w1530365403|Trinity United Methodist Church|43.6080|-71.4611|methodist|35 Tower Street|Laconia|NH|03246|(603) 366-4490|http://www.neumc.org/
+w155831841|Concord Seventh-day Adventist Church|43.2285|-71.4754|adventist|310 Sheep Davis Road|Concord|NH|03301|(603) 224-3641|https://www.concordadventistchurch.org
 w1558886628|Bow Community Baptist Church|43.1316|-71.5475|baptist||Bow|NH
-w159850958|Word of Life Christian Fellowship|43.2311|-71.4834|nondenom|95 Old Loudon Road|Concord|NH|03301||https://www.wordoflifenh.org/
-w204156001|Canterbury United Community Church|43.3377|-71.5649|nondenom||Canterbury|NH
-w219656163|Raymond Baptist Church|43.0409|-71.1914|baptist|145 NH 27|Raymond|NH|03077
-w235341139|Union Congregational Church|43.6945|-71.8059|ucc||Hebron|NH
-w257149422|Saint Peter Catholic Church|43.0050|-71.3906|catholic|567 Manchester Road|Auburn|NH|03032||https://www.stpeteraub.org/
+w159850958|Word of Life Christian Fellowship|43.2311|-71.4834|nondenom|95 Old Loudon Road|Concord|NH|03301|(603) 228-2444|https://www.wordoflifenh.org/
+w204156001|Canterbury United Community Church|43.3377|-71.5649|nondenom|5 Center Rd|Canterbury|NH|03224|(603) 783-9365|https://canterburychurch.org/
+w219656163|Raymond Baptist Church|43.0409|-71.1914|baptist|145 NH 27|Raymond|NH|03077|(603) 895-2859|http://www.raymondbaptistchurch.com/
+w235341139|Union Congregational Church|43.6945|-71.8059|ucc|16 Church Ln|Hebron|NH|03241|(603) 744-5883|http://www.hebronchurchnh.org/
+w257149422|Saint Peter Catholic Church|43.0050|-71.3906|catholic|567 Manchester Road|Auburn|NH|03032|(603) 623-5429|https://www.stpeteraub.org/
 w270364261|Bennington Congregational Church|43.0020|-71.9231|ucc|5 Main Street|Bennington|NH|03442||https://benningtoncongregationalchurch.org/
 w322923575|Raymond United Methodist Church|43.0363|-71.1836|methodist||Raymond|NH
-w330174102|The Madison Church|43.9008|-71.1466||53 Conway Road|Madison|NH|03849
-w331218531|Main Street Baptist Church|43.9784|-71.1235|baptist|121 Main Street|Conway|NH|03818||https://www.mainstbaptist.org/
+w330174102|The Madison Church|43.9008|-71.1466||53 Conway Road|Madison|NH|03849|(603) 367-4705|http://www.themadisonchurch.org
+w331218531|Main Street Baptist Church|43.9784|-71.1235|baptist|121 Main Street|Conway|NH|03818|(603) 662-0083|https://www.mainstbaptist.org/
 w332911631|Our Lady of Grace Chapel|43.6172|-71.7374|catholic|2 West Shore Drive|Bristol|NH|03222|(603) 744-2700|https://www.holytrinityparishnh.org/
 w339423555|Brookside Congregational Church|43.0091|-71.4650|ucc|2013 Elm Street|Manchester|NH|03105|(603) 669-2807|https://www.brooksidecc.org/
 w362312444|Epping Community Church|43.0380|-71.0739|nondenom|4 Pleasant Street|Epping|NH|03042|(603) 679-5542|https://www.eppingcommunitychurch.org/
-w363481276|First Baptist Church of Brentwood|43.0085|-71.0751|baptist||Epping|NH
+w363481276|First Baptist Church of Brentwood|43.0085|-71.0751|baptist|201 North Road|Epping|NH|03833|(603) 679-5259|http://www.firstbaptistbrentwood.com/
 w368558972|Chapel of St. Paul|43.1943|-71.5772|||Concord|NH
-w368559453|Chapel of Saint Peter and Saint Paul|43.1950|-71.5767|||Concord|NH
-w369074115|Henniker Congregational Church|43.1807|-71.8236|ucc||Henniker|NH
+w368559453|Chapel of Saint Peter and Saint Paul|43.1950|-71.5767||46 Rectory Rd|Concord|NH|03301|(603) 229-4600|http://www.sps.edu/podium/default.aspx
+w369074115|Henniker Congregational Church|43.1807|-71.8236|ucc|43 Maple St|Henniker|NH|03242|(603) 428-3747|https://www.hennikerucc.org/
 w370263860|Providence Baptist Church|43.0374|-71.1418|baptist|410 Pleasant Street|Epping|NH|03042|(603) 679-8918|https://www.pbcnh.com
-w395793690|Nute Ridge Bible Chapel|43.4023|-71.0212|||Milton|NH
+w395793690|Nute Ridge Bible Chapel|43.4023|-71.0212||99 Nutes Rd|Milton|NH|03851|(603) 652-9383|http://nute-chapel.org/
 w425652377|St. John’s-on-the-Lake Chapel|43.6360|-71.4010|nondenom||Laconia|NH
-w438947761|Center Barnstead Christian Church|43.3395|-71.2589|||Barnstead|NH
-w449794739|Park Street Baptist Church|43.3054|-71.3265|baptist||Pittsfield|NH||||Su 10:00
-w465070149|United Church of Warner|43.2794|-71.8130|||Warner|NH
-w474275717|Weare Bible Baptist Church|43.0998|-71.7335|baptist||Weare|NH
-w479610964|Holy Cross Episcopal Church|43.1093|-71.7382|episcopal||Weare|NH
-w479610965|Weare Christian Church|43.1107|-71.7515|||Weare|NH
-w481566538|Saint Pauls Episcopal Church|43.2078|-71.5381|episcopal|21 Centre Street|Concord|NH
+w438947761|Center Barnstead Christian Church|43.3395|-71.2589||116 S Barnstead Rd|Barnstead|NH|03225|(603) 269-8831|https://centerbarnsteadcc.org/
+w449794739|Park Street Baptist Church|43.3054|-71.3265|baptist|11 Park St|Pittsfield|NH|03263|(603) 435-8036|http://psbcnh.blogspot.com|Su 10:00
+w465070149|United Church of Warner|43.2794|-71.8130||43 E Main St|Warner|NH|03278|(603) 456-3447|http://www.ucwarner.org/
+w474275717|Weare Bible Baptist Church|43.0998|-71.7335|baptist|82 N Stark Hwy|Weare|NH|03281|(603) 212-1600|http://www.wearebiblebaptist.com/
+w479610964|Holy Cross Episcopal Church|43.1093|-71.7382|episcopal|118 Center Rd|Weare|NH|03281|(603) 529-1042|http://www.holycross-weare.org
+w479610965|Weare Christian Church|43.1107|-71.7515||10 Concord Stage Rd|Weare|NH|03281|(603) 529-7729|http://www.529pray.org/
+w481566538|Saint Pauls Episcopal Church|43.2078|-71.5381|episcopal|21 Centre Street|Concord|NH|03301|(603) 224-2523|http://www.stpaulsconcord.org/
 w494918085|Nottingham Community Church|43.1138|-71.1005|other|106 Church Street|Nottingham|NH|03290|(603) 679-8400|https://www.nottinghamuu.com/|Su 10:00
-w547772061|Saint Joseph Church|43.5303|-71.4696|catholic||Laconia|NH
-w549444104|Congregational Church of Laconia|43.5285|-71.4715|ucc||Laconia|NH|||https://www.laconiaucc.org/
-w568510977|Taxiarchai Greek Orthodox Church|43.5333|-71.4735|orthodox|811 North Main Street|Laconia|NH||(603) 524-9415|https://www.taxiarchainh.org/
-w571352938|South Baptist Church|43.5247|-71.4704|baptist|85 Court Street|Laconia|NH|03246|||Su 10:30
+w547772061|Saint Joseph Church|43.5303|-71.4696|catholic|30 Church St|Laconia|NH|03246|(603) 524-1442|http://www.standrebessette.org
+w549444104|Congregational Church of Laconia|43.5285|-71.4715|ucc|18 Veterans Square|Laconia|NH|03246|(603) 524-0668|https://www.laconiaucc.org/
+w568510977|Taxiarchai Greek Orthodox Church|43.5333|-71.4735|orthodox|811 North Main Street|Laconia|NH|03246|(603) 524-9415|https://www.taxiarchainh.org/
+w571352938|South Baptist Church|43.5247|-71.4704|baptist|85 Court Street|Laconia|NH|03246|(603) 524-7740|https://www.sbcreformed.org/|Su 10:30
 w571352950|The Christian Missionary Alliance|43.5240|-71.4714|||Laconia|NH
-w572388342|United Baptist Church of Lakeport|43.5490|-71.4628|baptist||Laconia|NH
+w572388342|United Baptist Church of Lakeport|43.5490|-71.4628|baptist|35 Park St|Laconia|NH|03246|(603) 524-8775|http://www.ubclakeport.com/
 w573729757|Rumney Baptist Church|43.8048|-71.8132|baptist||Rumney|NH|||https://www.rumneybaptist.org/
 w579264623|Sacred Heart Church|43.5323|-71.4627|catholic||Laconia|NH
 w589995275|Deerfield Community Church|43.1341|-71.2447|ucc|15 Church St|Deerfield|NH|03037|(603) 463-7734|https://www.deerchurch.org/contact/|Su 10:15-11:00
-w614909379|First Congregational Church of Pembroke|43.1490|-71.4590|ucc|301 Pembroke Street|Pembroke|NH|03275
-w615406617|Suncook United Methodist Church|43.1319|-71.4530|methodist|152 Main Street|Pembroke|NH|03275
-w621537029|Epsom Bible Church|43.2028|-71.3695|nondenom|398 Black Hall Road|Epsom|NH|03234
-w628156591|Bow Lake Baptist Church|43.2418|-71.1483|baptist||Northwood|NH
+w614909379|First Congregational Church of Pembroke|43.1490|-71.4590|ucc|301 Pembroke Street|Pembroke|NH|03275|(603) 485-9639|http://Pembroke.church/
+w615406617|Suncook United Methodist Church|43.1319|-71.4530|methodist|152 Main Street|Pembroke|NH|03275|(603) 485-9707|http://www.suncookumc.org
+w621537029|Epsom Bible Church|43.2028|-71.3695|nondenom|398 Black Hall Road|Epsom|NH|03234|(603) 736-9354|http://www.epsombiblechurch.com/
+w628156591|Bow Lake Baptist Church|43.2418|-71.1483|baptist|530 Province Rd|Northwood|NH|03884|(603) 664-7401|http://blfwbc.org
 w628156632|Third Baptist Church|43.2679|-71.1213|baptist||Rochester|NH
-w642656735|Saint Pauls United Methodist Church|43.0059|-71.4452|methodist|335 Smyth Road|Manchester|NH
-w642946623|Center Harbor Congregational Church|43.7076|-71.4638|ucc|52 Main Street|Center Harbor|NH|03226
-w688573847|CenterPoint Church|43.2054|-71.5377||20 North State Street|Concord|NH|03301
+w642656735|Saint Pauls United Methodist Church|43.0059|-71.4452|methodist|335 Smyth Road|Manchester|NH|03104|(603) 647-7322|https://www.stpaulsumcnh.org/
+w642946623|Center Harbor Congregational Church|43.7076|-71.4638|ucc|52 Main Street|Center Harbor|NH|03226|(603) 253-7698|https://youtube.com/@chccuccnh
+w688573847|CenterPoint Church|43.2054|-71.5377||20 North State Street|Concord|NH|03301|(603) 224-7427|http://www.centerpointnh.org/
 w688586284|First Church of Christ, Scientist|43.2056|-71.5385|other|33 School Street|Concord|NH|03301|(603) 224-0818|https://www.christianscienceconcordnh.org/
 w713271837|North Wilmot Church|43.4997|-71.9424|||Wilmot|NH
-w717441997|First Baptist Church|43.6554|-71.5009|baptist||Meredith|NH
+w717441997|First Baptist Church|43.6554|-71.5009|baptist|89 Main St & High Street|Meredith|NH|03253|(603) 279-8108|http://www.fbcmeredith.com
 w721935844|Saint Matthew Catholic Church|43.7592|-71.6916|catholic|11 School Street|Plymouth|NH|03264|(603) 536-4700|https://www.holytrinityparishnh.org/
 w741934202|Warren United Methodist Church|43.9252|-71.8922|methodist||Warren|NH
 w742295013|Grace Capital Church|43.1739|-71.4847|pentecostal|542 Pembroke Street|Pembroke|NH|03275|(603) 415-4000|https://www.gccnh.com/|Su 10:00
 w746425909|St. Stephen's Episcopal Church|43.3046|-71.3265|episcopal||Pittsfield|NH||||Su 09:30
-w746425918|First Congregational Church|43.3056|-71.3283|ucc||Pittsfield|NH||||Su 10:00
-w751344771|Chichester United Methodist Church|43.2495|-71.3994|methodist||Chichester|NH
-w751385780|New Rye Union Congregational Church|43.1799|-71.3641|ucc|289 New Rye Road|Epsom|NH|03234|||Su 10:00
-w753682684|Sunrise Community Church|43.1301|-71.4379|nondenom||Allenstown|NH
-w754143029|Calvary Independent Baptist Church|43.4509|-71.5905|baptist||Tilton|NH
-w754640572|Northwood Congregational Church|43.2173|-71.2091|ucc||Northwood|NH
-w757719632|Dunbarton Congregational Church|43.1032|-71.6173|ucc||Dunbarton|NH
-w761290665|Immaculate Conception Church|43.2788|-71.5982|catholic|9 Bonney Street|Penacook|NH|03303||https://www.icpenacook.org/|Sa 16:00; Su 08:00; Su 10:30
-w761291355|South Church|43.2033|-71.5376|ucc|27 Pleasant Street|Concord|NH||(603) 224-2521|https://www.southchurchconcord.org/|Su 08:00; Su 10:00; We 07:30
+w746425918|First Congregational Church|43.3056|-71.3283|ucc|24 Main St|Pittsfield|NH|03263|(603) 435-7471|https://fccpnh.sk-sites.com/|Su 10:00
+w751344771|Chichester United Methodist Church|43.2495|-71.3994|methodist|45 Main St|Chichester|NH|03258|(603) 798-3220|http://www.umc.org/
+w751385780|New Rye Union Congregational Church|43.1799|-71.3641|ucc|289 New Rye Road|Epsom|NH|03234|(603) 554-0928||Su 10:00
+w753682684|Sunrise Community Church|43.1301|-71.4379|nondenom|44 Pinewood Rd|Allenstown|NH|03275|(603) 485-8133
+w754143029|Calvary Independent Baptist Church|43.4509|-71.5905|baptist|128 School St|Tilton|NH|03276|(603) 286-4525|http://cibcnh.org/index.html
+w754640572|Northwood Congregational Church|43.2173|-71.2091|ucc|881 1st New Hampshire Turnpike|Northwood|NH|03261|(603) 942-7116|https://www.youtube.com/@northwoodcongregationalchu3361
+w757719632|Dunbarton Congregational Church|43.1032|-71.6173|ucc|6 Stark Hwy N|Dunbarton|NH|03046|(603) 774-4601|http://dunbartonucc.org/
+w761290665|Immaculate Conception Church|43.2788|-71.5982|catholic|9 Bonney Street|Penacook|NH|03303|(603) 565-5049|https://www.icpenacook.org/|Sa 16:00; Su 08:00; Su 10:30
+w761291355|South Church|43.2033|-71.5376|ucc|27 Pleasant Street|Concord|NH|03301|(603) 224-2521|https://www.southchurchconcord.org/|Su 08:00; Su 10:00; We 07:30
 w762076363|Fred Andrew Small Chapel|43.4450|-71.5876|||Tilton|NH
 w762101567|Baker River Bible Church|43.8369|-71.9027|nondenom||Wentworth|NH
-w762539301|Holy Trinity Greek Orthodox Church|43.2105|-71.5403|orthodox|68 North State Street|Concord|NH||(603) 225-2961|https://www.holytrinitynh.org/
+w762539301|Holy Trinity Greek Orthodox Church|43.2105|-71.5403|orthodox|68 North State Street|Concord|NH|03301|(603) 225-2961|https://www.holytrinitynh.org/
 w763405256|First Congregational Church|43.1474|-71.9359|ucc||Hillsborough|NH
 w767731558|Bow Mills United Methodist Church|43.1730|-71.5351|methodist|505 South Street|Bow|NH|03304|(603) 224-0884|https://www.bowmillsumc.org/|Su 08:00,10:30
-w767813079|Saint Lawrence Church|43.0174|-71.5980|||Goffstown|NH
+w767813079|Saint Lawrence Church|43.0174|-71.5980|catholic|1 E Union St|Goffstown|NH|03045|(603) 497-2651|http://www.stlawrencegoffstown.org/
 w775320304|Loudon Center Freewill Baptist Church|43.3327|-71.4306|baptist||Loudon|NH||||Su 09:30
-w778068747|Saint John the Evangelist Church|43.1991|-71.5329|catholic||Concord|NH
+w778068747|Saint John the Evangelist Church|43.1991|-71.5329|catholic|72 S Main St|Concord|NH|03301|(603) 224-2062|https://www.christthekingnh.org
 w788299499|Higher Ground Ministries|43.3168|-71.2312|||Barnstead|NH
-w803902392|Boscawen Congregational Church|43.3220|-71.6289|ucc|12 High Street|Boscawen|NH|03303
-w814771545|Congregational Christian Church of Franklin|43.4410|-71.6591|ucc||Franklin|NH
+w803902392|Boscawen Congregational Church|43.3220|-71.6289|ucc|12 High Street|Boscawen|NH|03303|(603) 796-2565|http://boscawencongregationalchurch.com/
+w814771545|Congregational Christian Church of Franklin|43.4410|-71.6591|ucc|25 S Main St|Franklin|NH|03235|(603) 934-3577|http://www.cccfranklinnh.org/
 w815476906|Family Bible Church of Loudon|43.3787|-71.4257|adventist||Gilmanton|NH
 w826623388|St. John the Baptist Parish|43.1272|-71.4541|catholic|10 School Street|Allenstown|NH|03275
-w826627288|St. Katharine Drexel Church|43.5069|-71.2191|catholic|40 Hidden Spring Road|Alton|NH|03809||https://stkdrexel.org/
-w830100975|West Congregational Church|43.2443|-71.5718|ucc||Concord|NH
-w830156519|Merrimack Valley Church|43.2356|-71.3612|pentecostal||Epsom|NH
-w830419516|East Congregational Church|43.2419|-71.5383|ucc||Concord|NH
-w830420541|Abundant Life Ministry|43.2711|-71.5550||339 Mountain Road|Concord|NH|03301||https://abundantlifeministrieschurchofgodinchrist.org/welcome_page|Su 11:00
-w833891744|Holy Rosary Catholic Church|43.0942|-71.4624|catholic||Hooksett|NH
-w833955179|Hooksett Congregational Church|43.0931|-71.4631|ucc||Hooksett|NH
+w826627288|St. Katharine Drexel Church|43.5069|-71.2191|catholic|40 Hidden Spring Road|Alton|NH|03809|(603) 875-2548|https://stkdrexel.org/
+w830100975|West Congregational Church|43.2443|-71.5718|ucc|499 N State St|Concord|NH|03301|(603) 224-4142|http://www.westcongr.org/
+w830156519|Merrimack Valley Church|43.2356|-71.3612|pentecostal|1034 Suncook Valley Hwy|Epsom|NH|03234|(603) 736-8561|http://www.mvchurch.net/
+w830419516|East Congregational Church|43.2419|-71.5383|ucc|51 Mountain Rd|Concord|NH|03301|(603) 224-9242|http://www.eastchurchucc.org/
+w830420541|Abundant Life Ministry|43.2711|-71.5550|pentecostal|339 Mountain Road|Concord|NH|03301|(603) 369-1704|https://abundantlifeministrieschurchofgodinchrist.org/welcome_page|Su 11:00
+w833891744|Holy Rosary Catholic Church|43.0942|-71.4624|catholic|21 Main St|Hooksett|NH|03106|(603) 485-3523|http://www.catholicnh.org/find-a-parish/display/57
+w833955179|Hooksett Congregational Church|43.0931|-71.4631|ucc|5 Veterans Dr|Hooksett|NH|03106|(603) 485-9009|http://www.hooksettucc.org
 w834369179|Immanuel Community Church|43.2136|-71.5107|ucc|5 Grover Street|Concord|NH|03301|(603) 224-9238|https://www.immanuelcommchurch.org/|Su 10:00
 w834704509|Concord Friends (Quaker) Meetinghouse|43.2971|-71.5831|quaker|11 Ox Bow Pond Road|Canterbury|NH|03224||https://concordfriendsmeeting.org/
-w835616728|Salisbury Community Church|43.3797|-71.7168|nondenom||Salisbury|NH
-w836146988|Andover Community Church|43.4598|-71.7474|episcopal|5 Chase Hill Road|Andover|NH|03231
-w836432820|Hope Community Chapel|43.4627|-71.6614||108 Hill Road|Franklin|NH|03235||https://www.hope4franklin.com/
-w836497642|Tilton-Northfield United Methodist Church|43.4416|-71.6003|methodist||Northfield|NH
-w836837963|Saint Mary of the Assumption Church|43.4447|-71.5933|catholic||Tilton|NH
-w836837999|Northfield Tilton Congregational Church|43.4429|-71.5898|ucc||Tilton|NH
-w837922216|Faith Community Bible Church|43.3076|-71.4753|nondenom||Loudon|NH
-w837927092|Loudon Congregational Church|43.2883|-71.4693|ucc||Loudon|NH
-w838287751|Grace Chapel Church of the Nazarene|43.0294|-71.4356|nazarene||Manchester|NH
-w843714766|Saint Josephs Church|43.2167|-71.2047|||Northwood|NH
+w835616728|Salisbury Community Church|43.3797|-71.7168|nondenom|13 Franklin Rd|Salisbury|NH|03268|(603) 648-2733|http://www.ucc.org
+w836146988|Andover Community Church|43.4598|-71.7474|episcopal|5 Chase Hill Road|Andover|NH|03231|(603) 735-5160|http://www.andovercommunitynh.org/
+w836432820|Hope Community Chapel|43.4627|-71.6614||108 Hill Road|Franklin|NH|03235|(603) 671-5986|https://www.hope4franklin.com/
+w836497642|Tilton-Northfield United Methodist Church|43.4416|-71.6003|methodist|400 W Main St|Northfield|NH|03276|(603) 286-4443|http://www.umc.org
+w836837963|Saint Mary of the Assumption Church|43.4447|-71.5933|catholic|16 Chestnut St|Tilton|NH|03276|(603) 934-5013|http://www.churchfinder.com/churches/nh/tilton/st-mary-assumption
+w836837999|Northfield Tilton Congregational Church|43.4429|-71.5898|ucc|283 Main St|Tilton|NH|03276|(603) 286-4253
+w837922216|Faith Community Bible Church|43.3076|-71.4753|nondenom|334 N Village Rd|Loudon|NH|03307|(603) 783-4045|http://www.fcbcnh.org/
+w837927092|Loudon Congregational Church|43.2883|-71.4693|ucc|Church St|Loudon|NH|03307|(603) 783-9478|https://loudoncongregational.org
+w838287751|Grace Chapel Church of the Nazarene|43.0294|-71.4356|nazarene|7 Silver Ave|Manchester|NH|03106|(603) 627-2971|http://gracechapelnh.org
+w843714766|Saint Josephs Church|43.2167|-71.2047||844 1st New Hampshire Turnpike|Northwood|NH|03261|(603) 435-6242|https://www.ourladyoflourdes-stjosephs.org
 w843719491|Free Will Baptist Church|43.2089|-71.1797|baptist||Northwood|NH
-w843727016|First Baptist Church of Northwood|43.1947|-71.1506|baptist||Northwood|NH
-w846761469|Living Hope Community Church|43.2814|-71.5981|nondenom|31 Summer Street|Penacook|NH|03303||https://livinghopeconcord.com/
-w846761472|United Church of Penacook|43.2817|-71.5991|||Penacook|NH|||http://ucpnh.org/index.html|Su 10:00
-w850674298|Granite State Baptist Church|43.2105|-71.4828|baptist||Concord|NH
-w856065278|Saint Marks Episcopal Church|43.6964|-71.6318|episcopal||Ashland|NH
+w843727016|First Baptist Church of Northwood|43.1947|-71.1506|baptist|166 1st NH Tpke|Northwood|NH|03261|(603) 942-8321|http://www.abc-usa.org
+w846761469|Living Hope Community Church|43.2814|-71.5981|nondenom|31 Summer Street|Penacook|NH|03303|(603) 753-6712|https://livinghopeconcord.com/
+w846761472|United Church of Penacook|43.2817|-71.5991||21 Merrimack St|Penacook|NH|03303|(603) 753-4072|http://ucpnh.org/index.html|Su 10:00
+w850674298|Granite State Baptist Church|43.2105|-71.4828|baptist|236 Sheep Davis Rd|Concord|NH|03301|(603) 573-6659|http://www.gsbcnh.com/
+w856065278|Saint Marks Episcopal Church|43.6964|-71.6318|episcopal|18 Highland St|Ashland|NH|03217|(603) 968-7640|https://www.ecpbv.org/
 w856535779|Danbury Christian Church|43.5262|-71.8657|||Danbury|NH
 w856546232|Dorchester Community Church|43.7572|-71.9498|nondenom|28 Town House Road|Dorchester|NH|03266
-w857357347|Gilford Community Church|43.5480|-71.4051|nondenom|19 Potter Hill Road|Gilford|NH|03249
+w857357347|Gilford Community Church|43.5480|-71.4051|nondenom|19 Potter Hill Road|Gilford|NH|03249|(603) 524-6057|http://www.gilfordcommunitychurch.org/
 w857358077|Gilmanton Community Church|43.4255|-71.4140|ucc|497 Province Road|Gilmanton|NH|03237|(603) 267-6150|https://www.gilmantoncommunitychurch.com/
-w862365460|Hillside United Methodist Church|43.0211|-71.5462|methodist|82 Center Street|Goffstown|NH|03045||http://www.hillsideumcgoffstown.org|Su 09:00
+w862365460|Hillside United Methodist Church|43.0211|-71.5462|methodist|82 Center Street|Goffstown|NH|03045|(603) 497-4163|http://www.hillsideumcgoffstown.org|Su 09:00
 w865516309|1st Free Will Baptist Church|43.6745|-71.0207|baptist||Wakefield|NH
 w868971697|Center Effingham Baptist Church|43.7391|-71.0087|baptist||Effingham|NH
 w876011995|Sanbornville United Methodist Church|43.5529|-71.0322|methodist|173 Meadow Street|Sanbornville|NH|03872
-w906957136|Deerfield Bible Church|43.1339|-71.2428|other|9 Church Street|Deerfield|NH|03037||https://www.deerfieldbiblechurch.org/|Su 09:30-11:00
-w908416702|Webster Congregational Church|43.3300|-71.7159|ucc||Webster|NH
+w906957136|Deerfield Bible Church|43.1339|-71.2428|other|9 Church Street|Deerfield|NH|03037|(603) 463-7938|https://www.deerfieldbiblechurch.org/|Su 09:30-11:00
+w908416702|Webster Congregational Church|43.3300|-71.7159|ucc|1011 Long St|Webster|NH|03303|(603) 648-2128|http://www.ucc.org
 w925789130|First United Methodist Church of Gilford-Laconia|43.5367|-71.4356|methodist|18 Wesley Way|Gilford|NH|03249|(603) 524-3289|https://nhhope.org/
 w936548838|Wentworth Congregational Church|43.8693|-71.9091|ucc|38 Wentworth Village Road|Wentworth|NH|03282|(603) 764-9081|http://wentworthcongregationalchurch.org/|Jun-Aug Su 09:15; Sep-May Su 10:15
-w956664553|First Baptist Church|43.4127|-71.9799|baptist||New London|NH||(603) 526-6511|https://www.firstbaptistchurchnewlondon.org/
-w992073672|Conway Village Congregational Church|43.9790|-71.1240|ucc||Conway|NH
+w956664553|First Baptist Church|43.4127|-71.9799|baptist|461 Main St|New London|NH|03257|(603) 526-6511|https://www.firstbaptistchurchnewlondon.org/
+w992073672|Conway Village Congregational Church|43.9790|-71.1240|ucc|132 Main St|Conway|NH|03818|(603) 447-3851|http://www.thebrownchurch.org/

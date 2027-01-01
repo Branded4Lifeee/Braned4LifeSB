@@ -1,2 +1,0 @@
-b4lGive("part-Photo-0V_q_gwz.js",function(require,module,exports){const e=require("./part-host-CLlXJ-30.js");var t=e.lt(`<img/>`);function n(n,r){e.It(r,!0);let i=e.At(``);e.bt(()=>{e.a.kept(r.id).then(t=>{t&&e.kt(i,URL.createObjectURL(t),!0)}).catch(()=>{})}),e.N(()=>URL.revokeObjectURL(e.gt(i)));var a=e.ct(),o=e.Ct(a),s=n=>{var a=t();e.yt(()=>{e.H(a,`src`,e.gt(i)),e.H(a,`alt`,r.alt)}),e.st(n,a)};e.rt(o,t=>{e.gt(i)&&t(s)}),e.st(n,a),e.Ft()}Object.defineProperty(exports,"t",{enumerable:!0,get:function(){return n}});
-});

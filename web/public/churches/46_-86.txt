@@ -1,36 +1,42 @@
 n2738692891|Holy Rosary Catholic Church|46.6687|-85.9783|catholic||Grand Marais|MI
-n353916371|Bethlehem Church|46.1872|-85.5721|||Engadine|MI
+n353916371|Bethlehem Church|46.1872|-85.5721|lutheran|N8696 M-117|Engadine|MI|49827|(906) 293-9340
 n353926875|Divine Infant of Prague Church|46.0475|-85.9671|||Manistique|MI
 n353933693|Germfask Church|46.2047|-85.9274|||Germfask|MI
-n353934678|Grace Church|46.2426|-85.9271|||Germfask|MI
-n353945704|Lakefield Church|46.2744|-85.7237|||McMillan|MI
+n353934678|Grace Church|46.2426|-85.9271|lutheran|7920 Pine St|Germfask|MI|49836|(906) 586-6900
+n353945704|Lakefield Church|46.2744|-85.7237|baptist|24230 Co Rd 98|McMillan|MI|49853|(906) 586-3551
 n353949584|Maple Grove Church|46.0525|-85.9632|||Manistique|MI
-n353985260|Wildwood Church|46.2164|-85.6448|||Curtis|MI
-n353999634|Baptist Church|46.6149|-85.0391|baptist|||MI
+n353985260|Wildwood Church|46.2164|-85.6448|mennonite|W15403 Sandtown Rd|Curtis|MI|49827|(906) 586-3336|https://wildwood-mennonite-church-mi.hub.biz/
+n353999634|Baptist Church|46.6149|-85.0391|baptist|7481 N M 123||MI|49768|(906) 492-3471|http://www.fbcop.org
 n354018488|United Methodist Church|46.6080|-85.0399|methodist|||MI
 n354018637|Hulbert Baptist Church|46.3550|-85.1469|baptist||Hulbert|MI
-n354018998|First Lutheran Church|46.6726|-85.9898|lutheran||Grand Marais|MI
-n354019113|Germfask United Methodist Church|46.2494|-85.9270|methodist||Germfask|MI
+n354018998|First Lutheran Church|46.6726|-85.9898|lutheran|E21677 Brazel St|Grand Marais|MI|49839|(906) 494-2709|http://www.flcpittsburgh.org/
+n354019113|Germfask United Methodist Church|46.2494|-85.9270|methodist|1212 Morrison St|Germfask|MI|49836|(906) 494-2653
 n354034054|Rexton Mennonite Church|46.1614|-85.2406|mennonite||Trout Lake|MI
-n354034070|Naubinway Christian Fellowship|46.0931|-85.4483|||Naubinway|MI
+n354034070|Naubinway Christian Fellowship|46.0931|-85.4483||W11621 Main St|Naubinway|MI|49762|(906) 477-6553|http://www.rextonmc.com
 n354034337|Our Lady of Lourdes Catholic Church|46.1164|-85.5749|catholic||Engadine|MI
-n354034346|Engadine United Methodist Church|46.1181|-85.5694|methodist||Engadine|MI
-n354034433|Curtis Baptist Church|46.2067|-85.7475|baptist||Curtis|MI
-n354035238|Living Water Assembly of God Church|46.3328|-85.4881|pentecostal||Newberry|MI
+n354034346|Engadine United Methodist Church|46.1181|-85.5694|methodist|W13970 Park Ave|Engadine|MI|49827|(906) 477-5630|http://www.gbgm-umc.org/engadineumc
+n354034433|Curtis Baptist Church|46.2067|-85.7475|baptist||Curtis|MI||(906) 586-4100|https://www.youtube.com/@CurtisBaptistChurch
+n354035238|Living Water Assembly of God Church|46.3328|-85.4881|pentecostal||Newberry|MI||(906) 293-8868|http://www.aogmi.org/
 n354035247|Church of Christ|46.3108|-85.6136|churchofchrist||Newberry|MI
-n354035272|Bethel Church|46.3256|-85.5097|||Newberry|MI
+n354035272|Bethel Church|46.3256|-85.5097|nondenom|6509 State Highway M123|Newberry|MI|49868|(906) 293-8964
 n354035280|Lakefield Baptist Church|46.2750|-85.7817|baptist||Curtis|MI
 n354035289|Seventh-Day Adventist Church|46.3200|-85.7472|adventist||McMillan|MI
-n354035300|Northstar Baptist Church|46.3317|-85.6872|baptist||McMillan|MI
-n354035328|Our Redeemer Lutheran Church|46.3547|-85.5144|lutheran||Newberry|MI
-n354035340|First Presbyterian Church|46.3547|-85.5111|presbyterian||Newberry|MI
-n354035349|United Methodist Church|46.3531|-85.5111|methodist||Newberry|MI
+n354035300|Northstar Baptist Church|46.3317|-85.6872|baptist|7254 County Road 415|McMillan|MI|49853|(906) 293-3682
+n354035328|Our Redeemer Lutheran Church|46.3547|-85.5144|lutheran|321 W John St|Newberry|MI|49868|(906) 293-8331|http://www.redeem-me.org
+n354035340|First Presbyterian Church|46.3547|-85.5111|presbyterian|113 W John St|Newberry|MI|49868|(906) 293-5631|https://www.firstprescos.org
+n354035349|United Methodist Church|46.3531|-85.5111|methodist|110 W Harrie St|Newberry|MI|49868|(906) 293-5711|http://www.umc.org
 n354035354|All Saints Episcopal Church|46.3541|-85.5142|episcopal||Newberry|MI
-n354035363|Saint Gregory's Catholic Church|46.3531|-85.5133|catholic||Newberry|MI
-n354035424|Trinity Lutheran Church|46.3500|-85.5083|lutheran||Newberry|MI
-n354035445|McMillan United Methodist Church|46.3378|-85.6872|methodist||McMillan|MI
-w1531241952|Trinity Evangelical Lutheran Church|46.0205|-85.0435|lutheran||Brevort|MI
+n354035363|Saint Gregory's Catholic Church|46.3531|-85.5133|catholic|212 W Harrie St|Newberry|MI|49868|(906) 293-5511|https://stgregorysmissions.com/
+n354035424|Trinity Lutheran Church|46.3500|-85.5083|lutheran|711 Newberry Ave|Newberry|MI|49868|(906) 293-9340|http://www.trinitynewberrylcms.org
+n354035445|McMillan United Methodist Church|46.3378|-85.6872|methodist|7406 Co Rd 415|McMillan|MI|49853|(906) 494-2653
+o106573555979605|St John Lutheran Church LCMS|46.5589|-85.7812|lutheran|244 N Ridge|Port Sanilac|MI|48469|(586) 808-3927
+o135283595596891|Trailside Chapel Caffey Corner|46.1620|-85.1853||W6671 Hiawatha Trl|Naubinway|MI|49762|(989) 838-2536
+o15645808221324|River of Life Worship Center|46.3474|-85.4997||1020 E Limits Rd|Newberry|MI|49868|(906) 291-2002|http://www.riveroflifeworship.com
+o244005970672485|Piatt Lake Bible Conference|46.4041|-85.0107||6986 S Piatt Lake Rd|Eckerman|MI|49728|(906) 274-5565|http://plbca.com
+o70451860425869|Calvary Bible Church|46.1167|-85.5724|nondenom|104 Melville St|Garfield Twp|MI|49827|(906) 298-0901
+o92201334277052|Companions of Christ the Lamb|46.6831|-85.0347||12161 N Whitefish Point Rd|Whitefish Twp|MI|49768|(906) 492-3647|https://companions-of-christ-the-lamb.hub.biz/
+w1531241952|Trinity Evangelical Lutheran Church|46.0205|-85.0435|lutheran|4531 Fisherman's Dr|Brevort|MI|49760|(906) 643-7870
 w433774115|St. Stephen Catholic Mission|46.0938|-85.4508|catholic|W11675 US 2|Naubinway|MI|49762|(906) 477-6117
-w434687677|Grand Marais United Methodist Church|46.6698|-85.9846|methodist||Grand Marais|MI
+w434687677|Grand Marais United Methodist Church|46.6698|-85.9846|methodist|N14226 Lake Ave|Grand Marais|MI|49839|(906) 494-2653
 w434692626|First Baptist Church|46.3515|-85.5086|baptist|116 East McMillan Avenue|Newberry|MI|49868|(906) 293-5641|https://www.firstbaptistnewberry.com/
-w688669706|our Lady of Victory Church|46.6104|-85.0379|catholic|7208 North M 123|Paradise|MI|49768
+w688669706|our Lady of Victory Church|46.6104|-85.0379|catholic|7208 North M 123|Paradise|MI|49768|(906) 492-3324

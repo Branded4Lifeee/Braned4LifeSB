@@ -1,371 +1,901 @@
-n10013233546|Horton Congregational Church|42.1495|-84.5190|ucc||Horton|MI
-n10220059517|Immanuel Bible Church - Chelsea|42.3068|-84.0251|nondenom|20501 West Old US Highway 12|Chelsea|MI|48118||https://ibcchelsea.com/|Su 10:00; We 18:00
-n10571425642|Tithe Missionary Baptist Church|42.6971|-84.5722|baptist||Lansing|MI
-n11023957521|Korean New Hope Baptist Church|42.7349|-84.5007|baptist|149 Highland Avenue|East Lansing|MI|48823|||||ko
+n10013233546|Horton Congregational Church|42.1495|-84.5190|ucc|110 S Moscow Rd|Horton|MI|49246|(517) 563-8555|http://hortonchurch.org/
+n10220059517|Immanuel Bible Church - Chelsea|42.3068|-84.0251|nondenom|20501 West Old US Highway 12|Chelsea|MI|48118|(734) 475-8936|https://ibcchelsea.com/|Su 10:00; We 18:00
+n10571425642|Tithe Missionary Baptist Church|42.6971|-84.5722|baptist|1415 W Holmes Rd|Lansing|MI|48910|(517) 887-1592|https://tithe-missionary-baptist-church.hub.biz/
+n11023957521|Korean New Hope Baptist Church|42.7349|-84.5007|baptist|149 Highland Avenue|East Lansing|MI|48823|(517) 337-0961|http://www.newhopelansing.com|||ko
 n11174837974|Doors of Healing Tabernacle Church|42.7116|-84.5396||900 East Mount Hope Avenue|Lansing|MI|48910
-n11174837975|Glad Tiding Church|42.7090|-84.5401|pentecostal|2202 Donora Street|Lansing|MI|48910
-n11231137478|Sycamore Creek|42.7603|-84.5200|methodist|2200 Lake Lansing Road|Lansing|MI|||https://sycamorecreekchurch.org/eastwood/|Su 10:30
+n11174837975|Glad Tiding Church|42.7090|-84.5401|pentecostal|2202 Donora Street|Lansing|MI|48910|(517) 290-9882|http://gladtidingslansing.com/
+n11231137478|Sycamore Creek|42.7603|-84.5200|methodist|2200 Lake Lansing Road|Lansing|MI|48912|(517) 484-5794|https://sycamorecreekchurch.org/eastwood/|Su 10:30
 n1123499711|Saint Mary Church|42.5513|-84.8290|catholic|807 Saint Mary's Boulevard|Charlotte|MI|48813|(517) 543-4319|https://www.stmarycharlotte.org/
-n11240121837|Lansing Seventh-Day Adventist Church|42.7272|-84.6268|adventist||Lansing|MI|||https://lansingadventist.org/
-n11390849553|Delta Presbyterian Church|42.7350|-84.6368|presbyterian|6100 West Michigan Avenue|Lansing|MI||(517) 321-3569|https://deltapresby.org/|Su 10:00
-n11429270595|Messiah Lutheran Church|42.6411|-84.5723|lutheran|5740 Holt Road|Holt|MI|48842
+n11240121837|Lansing Seventh-Day Adventist Church|42.7272|-84.6268|adventist|5400 W St Joseph Hwy|Lansing|MI|48917|(517) 321-1963|https://lansingadventist.org/
+n11390849553|Delta Presbyterian Church|42.7350|-84.6368|presbyterian|6100 West Michigan Avenue|Lansing|MI|48917|(517) 321-3569|https://deltapresby.org/|Su 10:00
+n11429270595|Messiah Lutheran Church|42.6411|-84.5723|lutheran|5740 Holt Road|Holt|MI|48842|(517) 694-1280|http://MessiahHolt.org/
 n11432999237|St. Augustine of Canterbury|42.5754|-84.4525|||Mason|MI
-n11766554843|1st Congregational Church of Bancroft|42.8735|-84.0659|ucc||Bancroft|MI
+n11766554843|1st Congregational Church of Bancroft|42.8735|-84.0659|ucc|Maple Street|Bancroft|MI|48414|(989) 634-9336
 n11768704411|Jackson Free Methodist Church|42.2033|-84.3719|methodist||Vandercook Lake|MI
-n11768995133|Grass Lake Baptist Church|42.2522|-84.1978|baptist||Grass Lake|MI
-n11783639372|First Baptist Church|42.8866|-84.3410|baptist||Laingsburg|MI
-n11784019195|Laingsburg United Methodist Church|42.8931|-84.3518|methodist||Laingsburg|MI
-n11784019234|St. Isidore Catholic Church|42.8950|-84.3516|catholic||Laingsburg|MI
+n11768995133|Grass Lake Baptist Church|42.2522|-84.1978|baptist|939 E Michigan Ave|Grass Lake|MI|49240|(517) 522-8000|http://www.grasslakebaptistchurch.org/
+n11783639372|First Baptist Church|42.8866|-84.3410|baptist|901 E Grand River Rd|Laingsburg|MI|48848|(517) 651-6166|https://www.lfb.church/
+n11784019195|Laingsburg United Methodist Church|42.8931|-84.3518|methodist|210 Crum St|Laingsburg|MI|48848|(517) 651-5531|http://www.laingsburg-umc.org/
+n11784019234|St. Isidore Catholic Church|42.8950|-84.3516|catholic|310 N Crum St|Laingsburg|MI|48848|(517) 651-6722|https://www.saintisidoreholyfamily.org/
 n11919766472|St. Mary's Catholic Church|42.9307|-84.7996|catholic||Westphalia|MI
-n11920196066|Bath Baptist Church|42.8199|-84.4477|baptist||East Lansing|MI
+n11920196066|Bath Baptist Church|42.8199|-84.4477|baptist|13527 Webster Rd|East Lansing|MI|48808|(517) 641-6695|http://www.bathbaptistchurch.com/
 n12021385864|Faith Baptist Chapel|42.1783|-84.2868|baptist||Napoleon|MI
-n12151022701|Leslie United Methodist Church|42.4471|-84.4318|methodist||Leslie|MI
+n12151022701|Leslie United Methodist Church|42.4471|-84.4318|methodist|401 S Main St|Leslie|MI|49251|(517) 589-9211|http://umc.org
 n12155600527|Liberty Christian Fellowship|42.1025|-84.4027|||Liberty|MI
-n12255213989|Aurelius Baptist Church|42.5238|-84.5193|baptist||Mason|MI
+n12255213989|Aurelius Baptist Church|42.5238|-84.5193|baptist|4419 W Barnes Rd|Mason|MI|48854|(517) 628-2085|https://www.aureliusbaptist.org/
 n12288966636|Church Of The Nazarine|42.6442|-84.0735|||Fowlerville|MI
-n12344146283|Springbrook Church of Christ|42.8430|-84.5830|churchofchrist|11960 Norris Road|DeWitt|MI
-n12344155594|North Pointe Community Church|42.8375|-84.5635|nondenom||DeWitt|MI
-n12344256879|Hope Lutheran Church|42.8283|-84.5467|lutheran||DeWitt|MI
-n1260097831|St. John's SDA Church|42.9883|-84.5565|adventist||St. Johns|MI
-n1260156502|First Baptist Church|42.9967|-84.5517|baptist||St. Johns|MI
-n1260156542|St. Johns Lutheran Church|42.9947|-84.5509|lutheran||St. Johns|MI
-n12626346824|Lansing Area Church of Christ|42.7056|-84.5377|churchofchrist||Lansing|MI
-n12626346825|Sycamore Creek Church|42.7111|-84.5377|||Lansing|MI
-n1264400550|Faith Church|42.8466|-84.5422||11733 Old US 27|DeWitt|MI|48820||https://www.wearefaithchurch.com/
-n12762366006|Church of Christ of Charlotte|42.5407|-84.8338|churchofchrist||Charlotte|MI
+n12344146283|Springbrook Church of Christ|42.8430|-84.5830|churchofchrist|11960 Norris Road|DeWitt|MI|48820|(989) 251-9526|http://www.springbrookhills-churchofchrist.com
+n12344155594|North Pointe Community Church|42.8375|-84.5635|nondenom|505 E Webb Dr|DeWitt|MI|48820|(517) 669-5133|https://northpointecc.org/
+n12344256879|Hope Lutheran Church|42.8283|-84.5467|lutheran|1180 W Herbison Rd|DeWitt|MI|48820|(517) 669-3930|https://www.hopelutherandewitt.com/
+n1260097831|St. John's SDA Church|42.9883|-84.5565|adventist|1400 S Oakland St|St. Johns|MI|48879|(989) 224-3530|http://www.adventist.org
+n1260156502|First Baptist Church|42.9967|-84.5517|baptist|512 S Whittemore St|St. Johns|MI|48879|(989) 224-3110|http://www.stjohnsfbc.com/
+n1260156542|St. Johns Lutheran Church|42.9947|-84.5509|lutheran|511 E Sturgis St|St. Johns|MI|48879|(989) 224-6796|http://www.stjohns1869.org/
+n12626346824|Lansing Area Church of Christ|42.7056|-84.5377|churchofchrist|1000 Lincoln Ave|Lansing|MI|48910|(708) 945-6825|http://www.lansingchurch.org/
+n12626346825|Sycamore Creek Church|42.7111|-84.5377||1919 S Pennsylvania Ave|Lansing|MI|48910|(517) 394-6100
+n1264400550|Faith Church|42.8466|-84.5422||11733 Old US 27|DeWitt|MI|48820|(517) 482-8660|https://www.wearefaithchurch.com/
+n12762366006|Church of Christ of Charlotte|42.5407|-84.8338|churchofchrist|64 Vansickle Dr|Charlotte|MI|48813|(517) 541-9930|http://charlottechurch.org/
 n12762366219|Real Life Church|42.5405|-84.8366|||Charlotte|MI
-n12762366288|General Assembly of God|42.5319|-84.8382|pentecostal||Charlotte|MI
-n12762438198|First Baptist Church|42.5490|-84.8376|baptist||Charlotte|MI
-n12762438540|First Lutheran Church|42.5524|-84.8286|lutheran||Charlotte|MI
-n12762438568|Crossroads Church of the United Brethren in Christ|42.5535|-84.8248|mennonite||Charlotte|MI
+n12762366288|General Assembly of God|42.5319|-84.8382|pentecostal|2470 S Cochran Rd|Charlotte|MI|48813|(517) 543-3293
+n12762438198|First Baptist Church|42.5490|-84.8376|baptist|1110 S Cochran Ave|Charlotte|MI|48813|(517) 543-6900|http://fbcchar.org/
+n12762438540|First Lutheran Church|42.5524|-84.8286|lutheran|550 E Shepherd St|Charlotte|MI|48813|(517) 543-4360|http://www.firstlutherancharlotte.org/
+n12762438568|Crossroads Church of the United Brethren in Christ|42.5535|-84.8248|mennonite|813 E Shepherd St|Charlotte|MI|48813|(517) 543-0167
 n12762438607|Charlotte Pentecostal Church|42.5544|-84.8263|pentecostal||Charlotte|MI
-n12762555206|St. John's Episcopal Church|42.5533|-84.8376|episcopal||Charlotte|MI
-n12813464698|Grace Baptist Church|42.2798|-84.9564|baptist|500 Cosmopolitan Avenue|Marshall|MI|49068||https://www.gracebaptistmarshall.com/
-n12830401668|Faith Assembly of God|42.4652|-84.4422|pentecostal||Leslie|MI
-n12915966403|Sycamore Creek|42.6260|-84.7419|||Potterville|MI
-n13235618001|Radiant Church|42.2280|-84.4511||2700 Spring Arbor Road|Jackson|MI|49203||https://radiantjxn.com/
-n13411391536|Immanuel Community Reformed Church|42.7613|-84.5931|reformed||Edgemont Park|MI
-n13840681388|Lawrence Avenue United Methodist|42.5637|-84.8343|methodist||Charlotte|MI
+n12762555206|St. John's Episcopal Church|42.5533|-84.8376|episcopal|201 W Shepherd St|Charlotte|MI|48813|(517) 543-4430
+n12813464698|Grace Baptist Church|42.2798|-84.9564|baptist|500 Cosmopolitan Avenue|Marshall|MI|49068|(269) 781-3558|https://www.gracebaptistmarshall.com/
+n12830401668|Faith Assembly of God|42.4652|-84.4422|pentecostal|4020 N Main St|Leslie|MI|49251|(517) 589-9121|http://www.FaithChurchLeslie.com/
+n12915966403|Sycamore Creek|42.6260|-84.7419||105 N Church St|Potterville|MI|48876|(517) 645-7701
+n13235618001|Radiant Church|42.2280|-84.4511||2700 Spring Arbor Road|Jackson|MI|49203|(517) 879-1813|https://radiantjxn.com/
+n13411391536|Immanuel Community Reformed Church|42.7613|-84.5931|reformed|3200 Delta River Dr|Edgemont Park|MI|48906|(517) 321-2495|http://www.icrclansing.org/
+n13840681388|Lawrence Avenue United Methodist|42.5637|-84.8343|methodist|210 E Lawrence Ave|Charlotte|MI|48813|(517) 543-4670|http://www.umc.org
 n14029074301|Queen of the Miraculous Medal Catholic Church|42.2417|-84.4274|catholic|1111 Carlton Boulevard|Jackson|MI|49203|(517) 783-2748|https://queenschurch.com/
 n14140693306|Capitol City Baptist Church And School|42.6542|-84.5493|baptist|5100 Willoughby Road|Delhi Charter Township|MI|48842|(517) 694-1216|http://ccbholt.com
 n14165386996|St. Peters Catholic Church|42.9224|-84.7017|catholic||Riley|MI
-n14203631701|Holt Christian Church|42.6520|-84.5651||2424 South Washington Road|Delhi Charter Township|MI|48911|(517) 694-3960
+n14203631701|Holt Christian Church|42.6520|-84.5651||2424 South Washington Road|Delhi Charter Township|MI|48911|(517) 694-3960|http://holtchristian.org/
 n14203631902|Holt Seventh Day Adventist Church|42.6407|-84.5706|adventist|5682 Holt Road|Delhi Charter Township|MI|48842|(517) 699-8550|http://holtmi.adventistchurch.org
 n14203693102|Life Christian Church|42.6563|-84.5982||2560 Eaton Rapids Road|Delhi Charter Township|MI|48911|(517) 394-5433|http://lifechristianchurch.org
 n14204645602|Immanuel’s Temple|42.6797|-84.5746||5400 South Martin Luther King Jr Boulevard|Lansing|MI|48911|(517) 394-1988|http://immanuelstemple.com
-n1435052485|Mason Community Church|42.5818|-84.4259|baptist||Mason|MI
-n2087714108|Riverview Church|42.6534|-84.4880|nondenom|3585 Willoughby Road|Holt|MI||(517) 694-3400|https://rivchurch.com/venue/holt/|Su 10:00
-n2629484538|Zion Lutheran Church|42.2708|-84.9609|lutheran||Marshall|MI
-n2629484539|Saint Mary's|42.2707|-84.9614|catholic||Marshall|MI
-n2894912687|Holt United Methodist Church|42.6492|-84.5240|methodist|2321 Aurelius Road|Holt|MI|48842
-n2911618926|First Presbyterian Church of Holt|42.6409|-84.5240|presbyterian|2021 Aurelius Road|Holt|MI|48842
-n2911618927|Holt Baptist Church|42.6406|-84.5294|baptist|2020 Dean Avenue|Holt|MI|48842
-n2911618928|Holt Church of the Nazarene|42.6394|-84.5374|nazarene|4851 Holt Road|Holt|MI|48842
-n2911618929|Holt Assembly of God|42.6399|-84.5422|pentecostal|4973 Holt Road|Holt|MI|48842
-n2911618932|St. Matthew Lutheran Church|42.6530|-84.5228|lutheran|2418 Aurelius Road|Holt|MI|48842
-n2911618933|Journey Life Church|42.6477|-84.5261||2289 Cedar Street|Holt|MI|48842
+n1435052485|Mason Community Church|42.5818|-84.4259|baptist|1000 E Columbia St|Mason|MI|48854|(517) 676-5322
+n2087714108|Riverview Church|42.6534|-84.4880|nondenom|3585 Willoughby Road|Holt|MI|48842|(517) 694-3400|https://rivchurch.com/venue/holt/|Su 10:00
+n2629484538|Zion Lutheran Church|42.2708|-84.9609|lutheran|135 W Green St|Marshall|MI|49068|(269) 781-8982|http://www.soundcloud.com/voltattorni
+n2629484539|Saint Mary's|42.2707|-84.9614|catholic|212 W Hanover St|Marshall|MI|49068|(269) 781-3949|https://www.stmarymarshall.org/
+n2894912687|Holt United Methodist Church|42.6492|-84.5240|methodist|2321 Aurelius Road|Holt|MI|48842|(517) 694-8168|https://www.holtumc.org/
+n2911618926|First Presbyterian Church of Holt|42.6409|-84.5240|presbyterian|2021 Aurelius Road|Holt|MI|48842|(517) 694-8151|http://www.fpc-holt.org/
+n2911618927|Holt Baptist Church|42.6406|-84.5294|baptist|2020 Dean Avenue|Holt|MI|48842|(517) 694-7461|https://youtube.com/@holtbaptistchurch
+n2911618928|Holt Church of the Nazarene|42.6394|-84.5374|nazarene|4851 Holt Road|Holt|MI|48842|(517) 694-8552|http://www.holtnaz.org/
+n2911618929|Holt Assembly of God|42.6399|-84.5422|pentecostal|4973 Holt Road|Holt|MI|48842|(305) 394-4299|http://www.ag.org
+n2911618932|St. Matthew Lutheran Church|42.6530|-84.5228|lutheran|2418 Aurelius Road|Holt|MI|48842|(517) 694-0978|http://www.smlministries.net/
+n2911618933|Journey Life Church|42.6477|-84.5261||2289 Cedar Street|Holt|MI|48842|(517) 694-1002|http://journeylifechurch.com/
 n2911618971|Chapel Pointe Holt|42.6325|-84.5091||1705 Cedar Street|Holt|MI|48842||https://chapel-pointe.org/locations/holt/|Su 10:00
-n3081659957|St. Mary Star of the Sea|42.2450|-84.4054|catholic|120 East Wesley Street|Jackson|MI|49201
-n3312916261|Immaculate Heart of Mary|42.6933|-84.5476|catholic|3815 South Cedar Street|Lansing|MI|48910||||w
-n3466305199|First Congregational Church of Eaton Rapids|42.5101|-84.6564|ucc|300 South Main Street|Eaton Rapids|MI|48827|(517) 663-3134
-n3466390316|Grace United Methodist Church|42.7118|-84.5766|methodist|1900 Boston Boulevard|Lansing|MI||(517) 482-5750|https://www.lansinggrace.com/||w
+n3081659957|St. Mary Star of the Sea|42.2450|-84.4054|catholic|120 East Wesley Street|Jackson|MI|49201|(517) 783-2571|http://www.jacksonareacatholicschools.com
+n3312916261|Immaculate Heart of Mary|42.6933|-84.5476|catholic|3815 South Cedar Street|Lansing|MI|48910|(517) 393-3030|http://ihmlansing.org/||w
+n3466305199|First Congregational Church of Eaton Rapids|42.5101|-84.6564|ucc|300 South Main Street|Eaton Rapids|MI|48827|(517) 663-3134|http://fcceatonrapids.com/
+n3466390316|Grace United Methodist Church|42.7118|-84.5766|methodist|1900 Boston Boulevard|Lansing|MI|48910|(517) 482-5750|https://www.lansinggrace.com/||w
 n353914522|Anathoth Church|42.4703|-84.0255|||Pinckney|MI
 n353914631|Antioch Church|42.2770|-84.4527|||Jackson|MI
-n353914653|Antrim Church|42.7781|-84.0694|||Morrice|MI
-n353914681|Apostolic Church|42.3128|-84.7578|pentecostal||Albion|MI
+n353914653|Antrim Church|42.7781|-84.0694|baptist|4509 W Lovejoy Rd|Morrice|MI|48418|(517) 223-3126|http://antrimbaptist.com/
+n353914681|Apostolic Church|42.3128|-84.7578|pentecostal|16475 28 Mile Rd|Albion|MI|49224|(517) 795-0419
 n353914689|Apostolic Church|42.2845|-84.3702|pentecostal||Jackson|MI
 n353915988|Bengal Church|42.9731|-84.6211|||St. Johns|MI
-n353916005|Bennett Church|42.2986|-84.4975|||Jackson|MI
-n353916295|Bethel Church|42.2759|-84.4350|||Jackson|MI
+n353916005|Bennett Church|42.2986|-84.4975|nondenom|5990 Springport Rd|Jackson|MI|49201|(517) 782-9550|http://www.edwinutzdmin.blogspot.com/
+n353916295|Bethel Church|42.2759|-84.4350||1691 Springport Rd|Jackson|MI|49202|(517) 787-8612|https://www.betheljackson.org/
 n353916431|Bible Church|42.8561|-84.5383|nondenom||DeWitt|MI
-n353916466|Bible Missionary Church|42.7998|-84.9636|||Sunfield|MI
+n353916466|Bible Missionary Church|42.7998|-84.9636||5587 E Musgrove Hwy|Sunfield|MI|48890|(517) 566-8406
 n353917039|Brethren Church|42.7264|-84.9950|mennonite||Sunfield|MI
 n353919134|Chapel in the Woods|42.2709|-84.8022|||Albion|MI
-n353919474|Christ Lutheran Church|42.2784|-84.9828|lutheran|440 West Dr North|Marshall|MI|49068
-n353919890|Church of the Bible Covenant|42.7942|-84.3644|||Haslett|MI
+n353919474|Christ Lutheran Church|42.2784|-84.9828|lutheran|440 West Dr North|Marshall|MI|49068|(269) 781-5842|https://www.christlutheranmarshall.com/
+n353919890|Church of the Bible Covenant|42.7942|-84.3644||9974 Old M 78|Haslett|MI|48840
 n353920072|Church of Jesus Christ|42.4498|-84.2572|||Stockbridge|MI
 n353921001|Conway Church|42.7056|-84.1341|||Webberville|MI
 n353921832|Cooks Prairie Church|42.1603|-84.8461|||Homer|MI
 n353925911|Dayburg Church|42.0153|-84.9066|||Butler|MI
-n353928923|East Eckford Church|42.2175|-84.8675|||Eckford|MI
+n353928923|East Eckford Church|42.2175|-84.8675|nondenom|9995 22 Mile Rd|Eckford|MI|49068|(269) 781-2403
 n353929167|Eaton Center Church|42.5353|-84.7947|||Charlotte|MI
-n353930573|Felt Plains Church|42.4825|-84.3558|||Leslie|MI
+n353930573|Felt Plains Church|42.4825|-84.3558||3500 Meridian Rd|Leslie|MI|49251|(517) 589-0217
 n353930664|Faith Bible Church|42.7850|-84.9581|nondenom||Sunfield|MI
 n353930670|Faith Bible Church|42.2978|-84.4141|nondenom||Jackson|MI
 n353932558|Free Methodist Church|42.6992|-84.0755|methodist||Fowlerville|MI
 n353934562|Gospel Hall Church|42.7017|-84.3439|||Williamston|MI
 n353934662|Grace Church|42.5812|-84.6216|||Delhi Charter Township|MI
-n353934740|Graham Church|42.8342|-84.3330|||East Lansing|MI
+n353934740|Graham Church|42.8342|-84.3330||8920 Britton Rd|East Lansing|MI|48848|(517) 675-5401|http://www.grahamchurch.org
 n353935943|Grovenburg Church|42.6223|-84.5819|||Delhi Charter Township|MI
-n353937230|Harmony Church|42.2764|-84.3016|||Jackson|MI
+n353937230|Harmony Church|42.2764|-84.3016|baptist|6475 Ann Arbor Rd|Jackson|MI|49201|(517) 764-0342|https://www.youtube.com/@harmonychurchjackson
 n353941873|Hope Church|42.1945|-84.3558|||Jackson|MI
-n353945332|Maple Grove Church|42.3425|-84.3847|||Jackson|MI
-n353945337|Maple Grove Church|42.1598|-84.9339|||Clarendon|MI
+n353945332|Maple Grove Church|42.3425|-84.3847|baptist|6508 Cooper St|Jackson|MI|49201|(517) 769-2220|http://www.mgbcjackson.com/
+n353945337|Maple Grove Church|42.1598|-84.9339|nondenom|18511 L Dr S|Clarendon|MI|49068|(269) 781-4932|http://knowgreaterlove.org/
 n353947800|Little Polly Church|42.2334|-84.9147|||Marshall|MI
-n353948747|Loomis Park Church|42.2809|-84.3836|||Jackson|MI
-n353948857|Lyon Lake Church|42.1959|-84.9625|||Marshall|MI
-n353949573|Maranatha Church|42.7581|-84.6016|||Edgemont Park|MI
-n353951221|Mason Road Church|42.5992|-84.1080|||Fowlerville|MI
-n353952601|Middlebury Church|42.9559|-84.3266|||Ovid|MI
-n353954551|Family Bible Church|42.2898|-84.9647|nondenom|725 US Highway 27 North|Marshall|MI|49068||https://www.familybiblechurchmarshall.org/|Su 08:30 open "traditional", Su 10:30 open "modern"
+n353948747|Loomis Park Church|42.2809|-84.3836|baptist|2301 N Elm Ave|Jackson|MI|49201|(517) 782-3647|http://www.loomisparkbaptistchurch.com/
+n353948857|Lyon Lake Church|42.1959|-84.9625|methodist|8491 17 Mile Rd|Marshall|MI|49068|(269) 789-0017|http://umc.org/
+n353949573|Maranatha Church|42.7581|-84.6016|baptist|2300 N Waverly Rd|Edgemont Park|MI|48906|(517) 321-2565|https://www.youtube.com/@maranathabaptistchurchlansing
+n353951221|Mason Road Church|42.5992|-84.1080|nondenom|9981 Mason Rd|Fowlerville|MI|48836|(248) 318-8901|https://www.mrbchurch.org/
+n353952601|Middlebury Church|42.9559|-84.3266|methodist|8100 W Hibbard Rd|Ovid|MI|48866|(989) 834-2573
+n353954551|Family Bible Church|42.2898|-84.9647|nondenom|725 US Highway 27 North|Marshall|MI|49068|(269) 781-8400|https://www.familybiblechurchmarshall.org/|Su 08:30 open "traditional", Su 10:30 open "modern"
 n353955103|Mount Olive Church|42.5014|-84.1900|||Stockbridge|MI
 n353958534|Northwest Stockbridge Community Church|42.5031|-84.2408|nondenom||Stockbridge|MI
 n353960011|North Sharon Church|42.2196|-84.0741|||Sharon Township|MI
-n353960294|Page Ave Church|42.2328|-84.3094|||Jackson|MI
+n353960294|Page Ave Church|42.2328|-84.3094|baptist|5023 Page Ave|Jackson|MI|49201|(517) 764-1255|http://www.secondbaptistdetroit.org
 n353960457|Partello Road Church|42.3056|-84.8866|||Marengo|MI
-n353960768|Peters Church|42.5134|-84.6466|||Eaton Rapids|MI
-n353961303|Pleasant Lake Church|42.3870|-84.3394|||Jackson|MI
-n353961304|Pleasant Lake Church|42.4117|-84.3491|||Jackson|MI
+n353960768|Peters Church|42.5134|-84.6466|catholic|515 E Knight St|Eaton Rapids|MI|48827|(517) 663-4735|http://www.SPCEatonRapids.org/
+n353961303|Pleasant Lake Church|42.3870|-84.3394|baptist|10130 Resort Rd|Jackson|MI|49272|(517) 769-2183
+n353961304|Pleasant Lake Church|42.4117|-84.3491||4700 E Territorial Rd|Jackson|MI|49272
 n353961498|Portland Church|42.8420|-84.9944|||Portland|MI
-n353962722|Robbins Church|42.5528|-84.5986|||Eaton Rapids|MI
+n353962722|Robbins Church|42.5528|-84.5986|methodist|6419 Bunker Rd|Eaton Rapids|MI|48827|(517) 663-5226|http://www.robbinsumc.org/
 n353963727|Rose Lake Church|42.7992|-84.3989|||East Lansing|MI
-n353964714|Saint Davids Church|42.7517|-84.6233|||Lansing|MI
+n353964714|Saint Davids Church|42.7517|-84.6233|episcopal|1519 Elmwood Rd|Lansing|MI|48917|(517) 323-2272|http://www.stdavidslansing.org/
 n353964833|Christ United Church|42.8325|-84.5440||1000 West Webb Road|Dewitt|MI|48820|(517) 669-9308|https://www.christuniteddewitt.com
-n353964842|Saint Aidans Church|42.2223|-84.3222|||Jackson|MI
-n353965113|Saint Barnabas Church|42.3074|-84.0251|||Chelsea|MI
+n353964842|Saint Aidans Church|42.2223|-84.3222|episcopal|361 E Grove Ave|Jackson|MI|49254|(517) 764-2950|http://www.staidansepiscopalchurchmc.com
+n353965113|Saint Barnabas Church|42.3074|-84.0251|episcopal|20500 W Old US Hwy 12|Chelsea|MI|48118|(734) 475-8818|http://www.stbarnabaschelsea.org/
 n353967968|Saint Joseph Church|42.0726|-84.8568|||Butler|MI
 n353969017|Saint Katherine Church|42.7167|-84.3627|||Meridian Charter Township|MI
 n353970118|Saint Pauls Church|42.2398|-84.7650|||Albion|MI
-n353970253|Saint Paul Church|42.3064|-84.0163|||Chelsea|MI
-n353970395|Saint Rita Church|42.1095|-84.3166|||Cement City|MI
-n353974422|Skiff Lake Church|42.1234|-84.4122|||Liberty|MI
+n353970253|Saint Paul Church|42.3064|-84.0163|ucc|14600 E Old US Hwy 12|Chelsea|MI|48118|(734) 475-2545|http://stpaulchelsea.com/
+n353970395|Saint Rita Church|42.1095|-84.3166|catholic|10516 Hayes Rd|Cement City|MI|49234|(517) 592-5470|http://www.stritacatholicparish.com
+n353974422|Skiff Lake Church|42.1234|-84.4122|nondenom|8277 S Jackson Rd|Liberty|MI|49234|(517) 529-9022|http://www.skifflakebible.org/
 n353975378|South Bingham Church|42.9579|-84.5521|||St. Johns|MI
-n353975743|South Litchfield Church|42.0150|-84.8089|||Litchfield|MI
-n353978978|Sycamore Church|42.2583|-84.3488|||Jackson|MI
+n353975743|South Litchfield Church|42.0150|-84.8089|baptist|10100 W Sterling Rd|Litchfield|MI|49252|(517) 542-3165|https://open.spotify.com/show/2iiZI223n3wxQDQdK7UWhH
+n353978978|Sycamore Church|42.2583|-84.3488|baptist|142 Sycamore St|Jackson|MI|49202|(517) 764-1680|https://sycamorebaptistjackson.com
 n353980764|Trinity Church|42.5675|-84.0722|||Howell|MI
 n353980803|Town Line Church|42.4798|-84.8361|||Charlotte|MI
-n353981555|Union Church|42.7664|-84.8186|||Grand Ledge|MI
-n353981608|United Methodist Church|42.7438|-84.3183|methodist||Williamston|MI
+n353981555|Union Church|42.7664|-84.8186||13740 Benton Rd|Grand Ledge|MI|48837
+n353981608|United Methodist Church|42.7438|-84.3183|methodist|5491 Zimmer Rd|Williamston|MI|48895|(517) 655-1466|https://umccrossroads.com
 n353981786|United Pentecostal Church|42.2612|-84.8608|pentecostal||Marengo|MI
 n353982462|Victory Church|42.1589|-84.8080|||Homer|MI
 n353983990|Wayside Chapel|42.8081|-84.5572|||DeWitt|MI
-n353984104|West Benton Church|42.6262|-84.8171|||Charlotte|MI
+n353984104|West Benton Church|42.6262|-84.8171||1011 E Vermontville Hwy|Charlotte|MI|48813
 n353984112|Wesleyan Church|42.7803|-84.5483|methodist||Lansing|MI
 n353984120|Wesleyan Church|42.2573|-84.9928|methodist||Marshall|MI
-n353984469|West Eckford Church|42.2037|-84.9108|||Eckford|MI
+n353984469|West Eckford Church|42.2037|-84.9108||19697 F Dr S|Eckford|MI|49068|(269) 781-4171|https://west-eckford-missionary-church-mi-1.hub.biz/
 n353984612|West Locke Church|42.7439|-84.2727|||Williamston|MI
-n353984834|West Columbia Church|42.5828|-84.5200|||Mason|MI
+n353984834|West Columbia Church|42.5828|-84.5200|||Mason|MI|48854|(517) 676-5977|http://www.nazarene.org/
 n353985130|Wheatfield Church|42.6436|-84.3394|||Williamston|MI
 n353988376|Zion Church|42.3564|-84.3844|||Jackson|MI
-n354008576|Chester Gospel Church|42.6267|-84.9103|||Chester|MI
-n354008859|Needmore Church|42.6828|-84.8436|||Grand Ledge|MI
-n354008889|Five Corners Church|42.5089|-84.8374|||Charlotte|MI
+n354008576|Chester Gospel Church|42.6267|-84.9103||3744 W Vermontville Hwy|Chester|MI|48813|(517) 543-5488|http://www.chestergospelchurch.org/
+n354008859|Needmore Church|42.6828|-84.8436|baptist|351 W Needmore Hwy|Grand Ledge|MI|48813|(517) 541-0908
+n354008889|Five Corners Church|42.5089|-84.8374||4012 Marshall Rd|Charlotte|MI|48813|(517) 543-2054|https://www.fivecornerschurch.ca
 n354008894|The Local Church|42.6253|-84.8628|||Chester|MI
 n354008898|West Carmel Church|42.5536|-84.9353|||Charlotte|MI
 n354008907|Who-Wit-Tah Church|42.7281|-84.9847|||Sunfield|MI
 n354008914|Center Easton Church|42.5350|-84.7947|||Charlotte|MI
 n354008920|Howe Church|42.2947|-84.5681|||Parma|MI
-n354008963|North Parma Church|42.3133|-84.6194|||Parma|MI
-n354009003|Childs Bible Church|42.4658|-84.5408|nondenom||Onondaga|MI
+n354008963|North Parma Church|42.3133|-84.6194|methodist|11970 Devereaux Rd|Parma|MI|49269|(517) 531-4619|https://north-parma-united-methodist-church.hub.biz/
+n354009003|Childs Bible Church|42.4658|-84.5408|nondenom|4950 Kinneville Rd|Onondaga|MI|49264|(517) 993-3409
 n354011448|Full Gospel Church|42.4031|-84.7686|pentecostal||Springport|MI
-n354011496|Assembly of God Church|42.2631|-84.7394|pentecostal||Albion|MI
+n354011496|Assembly of God Church|42.2631|-84.7394|pentecostal|28900 B Dr N|Albion|MI|49224|(517) 629-9132|http://www.albionmich.com
 n354011500|Canaans Hope Church|42.3783|-84.8192|||Springport|MI
-n354011792|Pope Church|42.3789|-84.5992|||Tompkins|MI
-n354016293|Peace Chapel|42.4986|-84.6419|||Eaton Rapids|MI
-n354016304|Griffith Church|42.4222|-84.6358|||Onondaga|MI
+n354011792|Pope Church|42.3789|-84.5992|methodist|10025 N Parma Rd|Tompkins|MI|49284|(517) 857-3655|http://www.umc.org
+n354016293|Peace Chapel|42.4986|-84.6419||710 Chapel Rd|Eaton Rapids|MI|48827
+n354016304|Griffith Church|42.4222|-84.6358||10347 Griffith Rd|Onondaga|MI|48827
 n354016338|Wheaton Road Church|42.6189|-84.8558|||Charlotte|MI
 n354016393|Hillside Church|42.1214|-84.5067|||Horton|MI
-n354016423|Hilltop Chapel|42.1931|-84.6108|||Concord|MI
+n354016423|Hilltop Chapel|42.1931|-84.6108||11700 Spring Arbor Rd|Concord|MI|49237|(517) 524-7589|http://www.hilltopchapelconcord.com/
 n354016457|The Kings Chapel|42.2189|-84.5640|||Spring Arbor|MI
 n354016461|Fairview Church|42.2328|-84.5811|||Parma|MI
 n354016470|Shining Light Church|42.1811|-84.5008|||Horton|MI
 n354016509|Romanian Orthodox Episcopate|42.2256|-84.2297|orthodox||Grass Lake|MI
 n354016659|Grace Bible Church|42.0114|-84.0244|nondenom||Tecumseh|MI
-n354017689|Faith Community Church|42.1398|-84.0903|nondenom||Manchester Township|MI
-n354031886|Somerset Congregational Church|42.0498|-84.3764|ucc||Somerset|MI
-n354031999|Somerset Center Methodist Church|42.0511|-84.4189|methodist||Somerset|MI
-n354032036|Grace Baptist Church|42.0517|-84.4158|baptist||Somerset|MI
-n354037031|Springville United Methodist Church|42.0347|-84.1694|methodist||Onsted|MI
-n354037053|Irish Hills Community Church|42.0119|-84.1883|nondenom||Onsted|MI
-n354037081|Gateway Community Church|42.0017|-84.1897|nondenom||Onsted|MI
-n354044290|New Life Baptist Church|42.0294|-84.3500|baptist||Somerset|MI
-n354044433|Church of God|42.0494|-84.0069|pentecostal||Clinton|MI
-n354044785|Saint Joseph's Catholic Church|42.0570|-84.1651|catholic||Onsted|MI
-n3674167725|St Casmir Catholic Church|42.7158|-84.5634|catholic|815 Sparrow Avenue|Lansing|MI||(517) 484-5331|https://stcas.org/|closed|w
-n3696017284|Bethel Baptist Church|42.7434|-84.6006|baptist|810 Edgemont Boulevard|Edgemont Park|MI||(517) 321-3922|https://faithfamilyjesus.com/churchprofile.php?ChurchID=201856|Su 11:00-12:00
-n3698630126|Red Cedar Friends Meeting|42.7497|-84.5494|quaker|1400 Turner Street|Lansing|MI||(517) 371-1047|https://redcedarfriends.org/|Su 09:00-10:00, 10:30-11:30
-n4070304122|Trinity African Methodist Episcopal Church|42.6982|-84.5989|methodist|3500 West Holmes Road|Lansing|MI||(517) 882-5722|https://www.tamec-lansing.org/
+n354017689|Faith Community Church|42.1398|-84.0903|nondenom|8400 Sharon Hollow Rd|Manchester Township|MI|48158|(734) 530-1800|http://communitybiblemanchester.org/
+n354031886|Somerset Congregational Church|42.0498|-84.3764|ucc|10449 Somerset Rd|Somerset|MI|49233|(517) 547-7732|http://www.somersetchurch.com/
+n354031999|Somerset Center Methodist Church|42.0511|-84.4189|methodist|12091 E Chicago Rd|Somerset|MI|49282|(517) 688-4330|http://www.umc.org
+n354032036|Grace Baptist Church|42.0517|-84.4158|baptist|12240 E Chicago Rd|Somerset|MI|49282|(517) 688-9648|http://www.gbc-mi.com
+n354037031|Springville United Methodist Church|42.0347|-84.1694|methodist|10341 Springville Hwy|Onsted|MI|49265|(517) 467-4471|http://springvilleumc.net/
+n354037053|Irish Hills Community Church|42.0119|-84.1883|nondenom||Onsted|MI||(517) 467-7011|http://www.irishhillschurch.org/
+n354037081|Gateway Community Church|42.0017|-84.1897|nondenom|268 S Main St|Onsted|MI|49265|(517) 467-2324|http://atthegate.net
+n354044290|New Life Baptist Church|42.0294|-84.3500|baptist|9856 US Highway 127|Somerset|MI|49220|(517) 547-5155|http://newlifeaddison.org
+n354044433|Church of God|42.0494|-84.0069|pentecostal|11204 N Adrian Hwy|Clinton|MI|49236|(517) 902-5556|http://michigancog.org/
+n354044785|Saint Joseph's Catholic Church|42.0570|-84.1651|catholic|8743 US Highway 12|Onsted|MI|49230|(517) 467-2183|https://www.stjoenash.org
+n3674167725|St Casmir Catholic Church|42.7158|-84.5634|catholic|815 Sparrow Avenue|Lansing|MI|48910|(517) 484-5331|https://stcas.org/|closed|w
+n3696017284|Bethel Baptist Church|42.7434|-84.6006|baptist|810 Edgemont Boulevard|Edgemont Park|MI|48917|(517) 321-3922|https://faithfamilyjesus.com/churchprofile.php?ChurchID=201856|Su 11:00-12:00
+n3698630126|Red Cedar Friends Meeting|42.7497|-84.5494|quaker|1400 Turner Street|Lansing|MI|48906|(517) 371-1047|https://redcedarfriends.org/|Su 09:00-10:00, 10:30-11:30
+n4070304122|Trinity African Methodist Episcopal Church|42.6982|-84.5989|methodist|3500 West Holmes Road|Lansing|MI|48911|(517) 882-5722|https://www.tamec-lansing.org/
 n4103944583|New Covenant Christian Church|42.7261|-84.6119|pentecostal||Lansing|MI||(517) 323-8180|https://nccclansing.org/|Su 10:30-12:00|w
-n459408953|Second Baptist Church|42.4514|-84.4305|baptist||Leslie|MI
+n459408953|Second Baptist Church|42.4514|-84.4305|baptist|204 E Bellevue St|Leslie|MI|49251|(517) 589-8056|http://lesliefirst.com/
 n459409375|Holy Dormition Monastery|42.3833|-84.4537|orthodox|Rives Eaton Road|Rives Junction|MI|49277|(517) 569-2873|https://www.dormitionmonastery.org/
-n459409990|Grace Church|42.2730|-84.3667|||Jackson|MI
-n459413386|St. John the Evangelist Catholic Church|42.2545|-84.4037|catholic||Jackson|MI
+n459409990|Grace Church|42.2730|-84.3667||2692 N Dettman Rd|Jackson|MI|49201|(517) 789-6155|http://www.lifeatgrace.org/
+n459413386|St. John the Evangelist Catholic Church|42.2545|-84.4037|catholic|711 N M.L.K. Jr Dr|Jackson|MI|49201|(517) 784-0553|http://www.saintjohnjackson.org/
 n4640145196|Loch Erin Church Of God|42.0154|-84.1410|pentecostal||Onsted|MI
-n4857976857|Community Baptist Church|42.7131|-84.6667|baptist|7832 West Mount Hope Hightway|Grand Ledge|MI|48837|||Su 09:45, 11:00, 18:00
-n5196580463|Pilgrim Congregational United Church of Christ|42.7328|-84.5377|ucc||Lansing|MI
+n4857976857|Community Baptist Church|42.7131|-84.6667|baptist|7832 West Mount Hope Hightway|Grand Ledge|MI|48837|(517) 322-0808|http://communitybaptistlansing.com|Su 09:45, 11:00, 18:00
+n5196580463|Pilgrim Congregational United Church of Christ|42.7328|-84.5377|ucc|125 S Pennsylvania Ave|Lansing|MI|48912|(517) 484-7434|http://www.PilgrimUCC.com/
 n5560525580|The Potters House|42.6418|-84.5222|||Holt|MI
 n5730621221|Faith Fellowship Bible Church|42.9292|-84.4841|nondenom||St. Johns|MI
-n5732631458|Cavalry Baptist|42.8023|-84.5221|baptist||Lansing|MI
-n5787789850|Trinity United Methodist Church|42.9907|-84.1772|methodist||Owosso|MI
-n6484346134|Impact Church|42.7435|-84.6287|||Lansing|MI
+n5732631458|Cavalry Baptist|42.8023|-84.5221|baptist|14769 Wood Rd|Lansing|MI|48906|(517) 482-1135|https://www.cbclansing.org
+n5787789850|Trinity United Methodist Church|42.9907|-84.1772|methodist|720 S Shiawassee St|Owosso|MI|48867|(989) 723-2664|http://www.trinityumcowosso.org
+n6484346134|Impact Church|42.7435|-84.6287||5330 W Saginaw Hwy|Lansing|MI|48917||http://livetoimpact.com/
 n6938490272|The Door|42.6961|-84.5665|||Lansing|MI
 n6992600467|Delta Community Christian Church - Thursday Branch|42.7542|-84.6356|churchofchrist|6016 Bradford Lane|Lansing|MI|48917|||Th 17:45-19:30
 n7002820842|Delta Community Christian Church - Outreach Service|42.7543|-84.6386|churchofchrist|6211 West Willow Highway|Lansing|MI||||Su 09:30-11:30|w
 n7002820853|Delta Community Christian Church - Trampoline Branch|42.7328|-84.6124|churchofchrist|130 Elmshaven Drive|Lansing|MI||||We 17:30-19:30
-n7042952092|Pennway Church of God|42.6905|-84.5363|pentecostal||Lansing|MI
-n722102421|Wisconsin Weslyan|42.2977|-84.4315|lutheran||Jackson|MI
+n7042952092|Pennway Church of God|42.6905|-84.5363|pentecostal|1101 E Cavanaugh Rd|Lansing|MI|48910|(517) 882-0223|https://pennway.org/
+n722102421|Wisconsin Weslyan|42.2977|-84.4315|lutheran|3501 Morrill Rd|Jackson|MI|49201|(517) 782-0114|http://stlukewelsjackson.org/
 n7285978936|Mary Sabina Memorial Chapel|42.7349|-84.5541|||Lansing|MI
 n7738692269|Sacred Heart of Jesus Catholic Chapel|42.0793|-84.2152|catholic||Brooklyn|MI
-n7797650606|Maple Grove Baptist Church|42.6728|-84.5784|baptist||Lansing|MI
+n7797650606|Maple Grove Baptist Church|42.6728|-84.5784|baptist|5907 S Martin Luther King Jr Blvd|Lansing|MI|48911|(517) 882-8918|http://maplegrovelansing.com/
 n7955994915|St. Gabriel Ethiopian Orthodox Tewahedo Church|42.7611|-84.5697|orthodox|2710 North Grand River Avenue|Lansing|MI
-n8143024579|Epicenter of Worship|42.6824|-84.5601|||Lansing|MI
+n8143024579|Epicenter of Worship|42.6824|-84.5601||517 W Jolly Rd|Lansing|MI|48910|(517) 482-8910|https://www.youtube.com/epworship
 n8309591309|Village Hope Church|42.2591|-84.5996|nondenom|100 East Main Street|Parma|MI|49269|(517) 768-5004|https://www.villagehopechurch.org/
 n8619240107|We Church|42.7269|-84.6020||635 South Waverly Road|Lansing|MI||||Su 11:00-12:00
-n8762076052|Eden United Brethren Church|42.5259|-84.4291|mennonite||Mason|MI
-n9095221364|Oasis of Love|42.2405|-84.3995|||Jackson|MI
-n9095232783|Southside Church|42.2328|-84.3928|||Jackson|MI
-n9095270217|First Presbyterian|42.2469|-84.4211|presbyterian||Jackson|MI
-n9114102114|Second Missionary Baptist Church|42.2278|-84.3967|baptist||Jackson|MI
-n9132831516|First Baptist Church|42.2345|-84.7371|baptist||Albion|MI
+n8762076052|Eden United Brethren Church|42.5259|-84.4291|mennonite|1938 Eden Rd|Mason|MI|48854|(517) 676-1376|http://www.edenubchurch.com/
+n9095221364|Oasis of Love|42.2405|-84.3995|pentecostal|800 S Cooper St|Jackson|MI|49203|(517) 789-6577|https://oasisoflovefgc.org/
+n9095232783|Southside Church|42.2328|-84.3928|baptist|419 E High St|Jackson|MI|49203|(517) 789-6202
+n9095270217|First Presbyterian|42.2469|-84.4211|presbyterian|743 W Michigan Ave|Jackson|MI|49201|(517) 784-9175|http://jacksonfirstpres.org/
+n9114102114|Second Missionary Baptist Church|42.2278|-84.3967|baptist|304 E Prospect St|Jackson|MI|49203|(517) 783-3982|http://smbcjackson.org/
+n9132831516|First Baptist Church|42.2345|-84.7371|baptist|980 Haven Rd|Albion|MI|49224|(517) 629-2654|http://www.fbcalbion.com/
 n9214644078|Tipton Community Church|42.0175|-84.0645|nondenom|9240 Tipton Highway|Tipton|MI|49287|(517) 431-2460|https://tiptoncommunitychurch.org/
 n9802173400|Church of God|42.6900|-84.5681|pentecostal||Lansing|MI
-r10555506|All Saints Episcopal Church|42.7423|-84.4825|episcopal||East Lansing|MI
-r11956418|Grace Lutheran Church|42.7397|-84.5669|lutheran||Lansing|MI
-r13343427|First Church - Christ Scientist|42.7330|-84.4746|other|709 Grand River Avenue|East Lansing|MI|48823
-r15458937|First United Methodist Church|42.6593|-84.0715|methodist|201 South 2nd Street|Fowlerville|MI|48836
+o100091773270485|King's Highway Deliverance Church International|42.7211|-84.5288|pentecostal|1142 Lathrop St|Lansing|MI|48912|(517) 574-3869
+o100433613850732|St. Andrew Dung-Lac Parish|42.7426|-84.5737|catholic|1611 W Oakland Ave|Lansing|MI|48915|(517) 580-7557|https://www.dioceseoflansing.org/parish/st-andrew-dung-lac-lansing
+o101031353469766|Morrell Ministries|42.7134|-84.5882||1730 Nottingham Rd|Lansing|MI|48911|(517) 715-7132
+o101318046268559|Redeemed Christian Center|42.2413|-84.7527|||Albion|MI||(517) 499-7455
+o101573632915954|Williamston SDA Church|42.6807|-84.2834|adventist|916 S Putnam St|Williamston|MI|48895|(517) 655-1676|https://williamstonmi.adventistchurch.org/
+o102001340823849|Diocese of Lansing, Council of Catholic Nurses|42.2449|-84.4042|catholic|120 E Wesley St|Jackson|MI|49201|(517) 784-7184|http://www.dioceseoflansing.org
+o103752542347615|Walker Bible Baptist Church|42.7676|-84.5479|baptist|400 E Frederick Ave #3230|Lansing|MI|48906|(517) 482-8025|http://wbbcmichigan.com/
+o103819026543681|Cedarway Free Methodist Church|42.6878|-84.5474|methodist|4515 S Cedar St|Lansing|MI|48910|(517) 882-3896|http://www.freemethodistchurch.org
+o104624059135527|Kingdom Life Ministries|42.2389|-84.4362||1825 Spring Arbor Rd|Jackson|MI|49203|(517) 962-2029|http://www.kingdom-life-ministries.org/
+o105515486417725|Brooklyn Presbyterian Church|42.1075|-84.2483|presbyterian|160 N Main St|Brooklyn|MI|49230|(517) 592-2801|http://brooklynpres.org/
+o105848027953820|Mt. Zion Church Of Deliverance Jackson MI|42.2440|-84.4032|pentecostal|208 E Franklin St|Jackson|MI|49201|(517) 787-4662|https://www.mzcod.org/
+o106015653638219|St James Catholic Church|42.5707|-84.4446|catholic|1010 S Lansing St|Mason|MI|48854|(517) 676-9111|http://www.saintsjcc.org/
+o106797390173666|Grand Ledge Church of the Nazarene|42.7547|-84.7700|nazarene|3432 Jefferson Hwy|Grand Ledge|MI|48837|(517) 627-6608|http://www.glnaz.com/
+o10691148704592|Greater Lansing Church Of Christ|42.7345|-84.4619|churchofchrist|310 N Hagadorn Rd|East Lansing|MI|48823|(517) 898-3600|http://www.greaterlansingcoc.org/
+o106969079428987|Mount Hope Church Portland|42.8784|-84.9157||845 Ionia Rd|Portland|MI|48875|(517) 647-4136|https://linktr.ee/MountHopePortland
+o107259169690633|Onondaga Community Church|42.4521|-84.5616|nondenom|4474 S Onondaga Rd|Onondaga|MI|49264|(517) 628-3086|http://onondagacommunitychurch.org/
+o107390940610270|Pilgrim Global Methodist Church|42.9718|-84.5814|methodist|2965 W Parks Rd|St Johns|MI|48879|(989) 224-6865|http://www.stjohnspilgrim.org/
+o107624709614241|Christian Church Disciples|42.7442|-84.5120||2820 Covington Ct|Lansing|MI|48912|(517) 372-3220|http://www.michigandisciples.org/
+o107687681035120|Webberville United Methodist Church|42.6447|-84.1980|methodist|4215 Holt Rd|Webberville|MI|48892|(517) 521-3631|http://webbervilleumc.church/
+o108091591770012|House of Prayer East Lansing|42.7332|-84.4758||619 E Grand River Ave|East Lansing|MI|48823|(517) 974-1342|http://www.houseofprayereastlansing.com/
+o108249479663639|Restoration Church Of Christ|42.9424|-84.4918|churchofchrist|3600 E Centerline Rd|Saint Johns|MI|48879|(989) 224-6969|http://www.church-of-christ.org
+o108493684760632|Riverside Baptist Church|42.1479|-84.8007|baptist|25255 M-60|Homer|MI|49245|(517) 568-4131|http://www.riversidebaptist.com
+o108885317057484|Lee Center United Methodist Church|42.4079|-84.8885|methodist|23058 21 Mile Rd|Lee Twp|MI|49076|(517) 857-3447
+o109350833196276|Lighthouse Baptist Church of Jackson|42.2122|-84.4363|baptist|1800 Park Rd|Jackson|MI|49203|(734) 412-5707|http://lighthousebaptistjax.com/
+o109791285242953|Prepare The Way Ministries|42.6796|-84.5433||635 Armstrong Rd|Lansing|MI|48911|(517) 993-5435
+o110324019291988|Ganson Street Baptist Church|42.2543|-84.4209|baptist|637 W Ganson St|Jackson|MI|49201|(517) 782-8574|http://www.gansonstreet.org/
+o110860444489260|Kingdom Life Church|42.6898|-84.5672||4303 S Martin Luther King Jr Blvd|Lansing|MI|48910|(517) 882-4660|http://www.klifechurch.org/
+o110904012129837|Calvary Evangelical Lutheran|42.5089|-84.6315|lutheran|10500 Plains Rd|Eaton Rapids|MI|48827|(517) 663-4143
+o113417372334840|Our Lady of Fatima|42.2210|-84.3085|catholic|913 Napoleon Rd|Michigan Center|MI|49254|(517) 764-2088|http://www.fatimaparish.net/
+o113525902035835|Cornerstone Community Church|42.0991|-84.2537|nondenom|201 Constitution Ave|Brooklyn|MI|49230|(517) 592-4657|http://cccbrooklyn.com/
+o113780665315856|Red Cedar Church|42.7132|-84.3740||550 Grand River Ave|Okemos|MI|48864|(517) 349-6519|http://redcedarchurch.org/
+o114098430504603|His House Christian Fellowship|42.7196|-84.4996||1171 Trowbridge Rd #1|East Lansing|MI|48823|(517) 351-7844|http://hhcf.org/
+o11500630469757|Ministerio Proclamacion Internacional|42.7434|-84.6007||810 Edgemont Blvd|Lansing|MI|48917|(517) 894-1070
+o115167056981178|Hope Christian Ministries|42.7377|-84.6317||5710 Ivan St|Lansing|MI|48917|(517) 323-4146
+o115717085098707|Good Shepherd Mission|42.5087|-84.1585||5050 M-36|Stockbridge|MI|49285|(517) 851-9800
+o116039876350744|Grace Temple Church|42.2521|-84.7613||711 Grace St|Albion|MI|49224|(517) 629-9275|http://www.GraceTempleAlbion.org/
+o116198876953510|Roea Assistant Treasurer|42.2257|-84.2284|orthodox|2535 Grey Tower Rd|Jackson|MI|49201|(517) 522-3656|https://www.roea.org
+o117014014675891|Fragrance Church|42.6816|-84.4615||3448 Hagadorn Rd|Alaiedon Twp|MI|48864|(517) 862-7072|http://fragrancechurch.com/
+o117738062368753|Spanish Church of God|42.7583|-84.5371|pentecostal|2326 N High St|Lansing|MI|48906|(517) 482-2597|https://www.casaderestauracion.org
+o118077874914175|Ellis Tabernacle|42.7234|-84.5778||1916 Olds Ave|Lansing|MI|48915|(517) 482-8834
+o118188623388368|Advancing God's Kingdom Ministries|42.6530|-84.5275||2450 Delhi Commerce Dr|Holt|MI|48842|(517) 906-6125|http://agkm.net/
+o119303248090225|Fowlerville Freedom Center|42.6623|-84.0709||203 N Collins St|Fowlerville|MI|48836|(517) 223-4303|http://ffcbiblestudy.blogspot.com/
+o119669398217732|City Life Lansing|42.7388|-84.5243||626 Marshall St|Lansing|MI|48912|(517) 292-6022|http://citylifelansing.com
+o12010703297063|Liberty Church Of Charlotte|42.5622|-84.8344|pentecostal|202 E Lovett St|Charlotte|MI|48813|(517) 980-3086|http://www.thecharlottelibertychurch.com/
+o120400224241022|Greater Bible Way Temple|42.2644|-84.4135||322 Madison St|Jackson|MI|49202|(517) 784-2079|https://give.tithe.ly/
+o120541264216375|Joshua Generation Cornerstone Church|42.7108|-84.5523||2000 Forest Ave|Lansing|MI|48910|(517) 515-5342|https://squishyyily2012.wixsite.com/joshuagenerationcc/visit-us
+o12069893662118|Fowlerville UB Church|42.6629|-84.0986||9300 W Grand River Rd|Fowlerville|MI|48836|(517) 223-9490|http://fowlervilleub.org/
+o121299599797834|New Life Assembly of God|42.7494|-84.7541|pentecostal|400 W South St|Grand Ledge|MI|48837|(517) 627-2001|http://www.newlifegl.org/
+o121427224349796|Westminster United Presbyterian Church|42.1993|-84.4472|presbyterian|2301 Ridgeway Rd|Jackson|MI|49203|(517) 787-4017|http://www.wpcjackson.org/
+o121803080420674|Concord Baptist Church|42.1758|-84.6399|baptist|216 Michigan St|Concord|MI|49237|(517) 524-7535|http://www.concordbaptist.com
+o122220890244336|Village Hope Church|42.2678|-84.4059||123 W Porter St|Jackson|MI|49202|(517) 768-5004|http://www.villagehopechurch.org/
+o122307305964448|Celebration Church - Charlotte, MI|42.5090|-84.8375||4012 Marshall Rd|Charlotte|MI|48813|(517) 231-3362
+o122462774455294|Cornerstone Christian Church|42.2324|-84.4406||2395 W High St|Jackson|MI|49203|(517) 782-1774|http://www.jacksoncornerstone.org/
+o123236365954884|Beginning In Grace Church|42.7530|-84.7444||200 E River St|Grand Ledge|MI|48837|(517) 627-5171
+o123476778856654|Bright Hope Bible Church|42.6262|-84.7338|nondenom|475 E Vermontville Hwy|Potterville|MI|48876|(517) 645-4060|http://brighthopebiblechurch.org/
+o124179046751564|Christ the King Anglican|42.7836|-84.5322|episcopal|1500 E State Rd|Lansing|MI|48906|(517) 455-7094|http://CTKAchurch.org/
+o124228446517068|Judson Baptist Church|42.6960|-84.5469|baptist|531 Glendale Ave|Lansing|MI|48910|(517) 882-5961|http://www.ChurchLansing.com/
+o124403284312138|Agnus Dei Lutheran Church|42.2733|-84.9506|lutheran|719 E Mansion St|Marshall|MI|49068|(419) 324-5535|https://www.agnusdeimarshall.com/
+o125871804619008|Arise Assembly of God|42.1984|-84.4369|pentecostal|4425 S Jackson Rd|Jackson|MI|49201|(517) 782-8100|http://ariseagmi.com/
+o125996715076522|Towar Hart Baptist Church|42.7594|-84.4755|baptist|6157 Towar Ave|Meridian Twp|MI|48823|(517) 337-0727
+o127377754183734|Learning To Live Outreach Ministries|42.6841|-84.5754||1726 W Jolly Rd|Lansing|MI|48910|(517) 619-1101
+o127535089941453|Vandercook Baptist Church|42.1965|-84.3944|baptist|703 E McDevitt Ave|Jackson|MI|49203|(517) 782-2891|https://vandercookbaptist.org/
+o127546218769961|Griffith United Methodist Church|42.4282|-84.6497|methodist|9537 S Clinton Trl|Eaton Rapids|MI|48827|(517) 663-6262
+o127888225786771|East Jackson Nazerene Church|42.2764|-84.3186||5549 Ann Arbor Rd|Jackson|MI|49201|(517) 748-9201
+o128173358560758|Sleepytime Baptist|42.7271|-84.5643|baptist||Lansing|MI
+o128445691927625|New Horizons Community Church|42.3025|-84.4138|nondenom|4300 Lansing Ave|Jackson|MI|49201|(517) 783-4218|http://mynewhorizons.org/
+o12888738518964|Church of Jubilee|42.9373|-84.2426||3910 S Ruess Rd|Bennington Twp|MI|48867|(810) 813-4168|https://www.churchofjubilee.com/
+o129306290470184|hope baptist church|42.6398|-84.4588|baptist|2899 Holt Rd|Mason|MI|48854|(517) 525-1669
+o129478439775034|The Refuge Bible Church|42.2306|-84.2687|nondenom|2155 S Portage Rd|Jackson|MI|49201|(517) 522-6659
+o12960140142300|Gethsemane Temple Church of God In Christ|42.2564|-84.7615|pentecostal|1018 N Albion St|Albion|MI|49224|(517) 465-7079|https://www.youtube.com/user/GethsemaneTemple
+o129914510894268|North Westminster Presbyterian|42.7426|-84.5678|presbyterian|743 N Martin Luther King Jr Blvd|Lansing|MI|48915|(517) 484-8433|http://NWPCLansing.org/
+o130241724514244|First Baptist Church|42.8560|-84.5696|baptist|11068 S Dewitt Rd|Dewitt|MI|48820|(517) 669-3851|https://www.sbc.net/
+o130676813135079|St Martha's Catholic Church|42.7148|-84.3873|catholic|1100 W Grand River Ave|Okemos|MI|48864|(517) 349-1763|http://st-martha.org/
+o13081192239344|New Hope Community Church|42.5653|-84.8412|nondenom|436 W Harris St|Charlotte|MI|48813|(517) 543-8603|http://www.charlottenewhopechurch.com
+o132578021697875|First Congregational Church|42.8680|-84.9002|ucc|421 E Bridge St|Portland|MI|48875|(517) 647-6441|http://fccportland.weebly.com/
+o132623072700563|Mosherville Community Church|42.0614|-84.6592|nondenom|1600 North St|Scipio Twp|MI|49258|(517) 398-4838
+o133433388747638|Freeway Church|42.2633|-84.7394||28900 B Dr N|Albion|MI|49224|(517) 798-0571|http://www.freeway.church/
+o133802726344605|St. Mark's Church|42.0595|-84.2151||11151 US-12|Cambridge Twp|MI|49230|(517) 467-7565|http://stmarksih.org/
+o133821579712029|Jesus of Nazareth Church of God In Christ|42.6361|-84.5170|pentecostal|4331 Sycamore St|Holt|MI|48842|(517) 694-9090|http://www.jesusofnazarethcogic.com/
+o133963338001423|Calvary Christian Fellowship|42.7300|-84.5268||1611 E Kalamazoo St|Lansing|MI|48912|(517) 372-9673
+o134269203336481|Pentecostal Church of God|42.2467|-84.4362|pentecostal|1814 Cortland Blvd|Summit Twp|MI|49203|(517) 782-3772|https://www.thepentecostalchurchofgod-district1.com/
+o134274440872793|Found Church|42.2473|-84.4047||141 E Michigan Ave|Jackson|MI|49201|(517) 315-4451|http://www.areyoufound.com/
+o134323940145471|Redeemer Lutheran Church|42.2247|-84.4653|lutheran|3637 Spring Arbor Rd|Jackson|MI|49201|(517) 750-3100|http://redeemerjackson.org/
+o134588413603654|Waterloo Methodist Church|42.3522|-84.1379|methodist|8110 Washington St|Grass Lake|MI|49240|(734) 475-1171
+o135274160056616|Christian Assembly|42.2526|-84.3990||506 Harris St|Jackson|MI|49201|(517) 789-7307
+o136684694831812|Rebirth Outreach Church of Ministries|42.7717|-84.5419||16871 S Old US 27|Lansing|MI|48906
+o137417235995353|The Tarrington|42.6664|-84.6430||6801 Creyts Rd|Dimondale|MI|48821|(517) 525-6285|http://www.thetarrington.com/
+o137836790477848|Wayside Chapel Ministries|42.5972|-84.4820||518 College Rd|Alaiedon Twp|MI|48854|(517) 676-2056
+o138075520954446|St John Parish|42.2373|-84.7736|catholic|1020 Irwin Ave|Albion|MI|49224|(517) 629-6132|http://www.stjohn-church.org
+o138426084643698|Global Prayer Center|42.7325|-84.6446||202 S Creyts Rd|Lansing|MI|48917||http://www.mounthopechurch.org/Become/Prayer
+o139496979522127|Anchor Baptist Church|42.1596|-84.8459|baptist|6020 23 Mile Rd|Eckford Twp|MI|49245|(517) 568-3160|http://www.visitanchorbaptist.com/
+o139692351022479|living water church of god|42.6381|-84.5150|pentecostal|1940 Hall St|Holt|MI|48842|(517) 694-7480|http://www.livingwaterchurchofgod.org/index.html
+o139885758959205|Lansing Calvary Assembly Of God|42.6834|-84.5913|pentecostal|3006 W Jolly Rd|Lansing|MI|48911|(517) 393-5223|https://www.lansingcalvaryag.org
+o140364349137820|Spiritual Episcopal Church|42.9967|-84.1790|episcopal|610 Clinton St|Owosso|MI|48867|(989) 729-9757|http://spiritualist-church.com/
+o140377727222120|Central Wesleyan Church|42.2485|-84.4252|methodist|119 N Webster St|Jackson|MI|49202|(517) 750-2654|http://www.wesleyan.org
+o140744308841483|Grace Pointe Baptist Church|42.6603|-84.1791|baptist|2567 Elm Rd N|Webberville|MI|48892|(517) 294-9791|https://www.gracepointebaptist.com/
+o141069123411385|New Life International Church|42.6345|-84.5098||1795 Cedar St|Holt|MI|48842|(989) 502-2203
+o141909965689778|Lighthouse Church of Michigan Center|42.2295|-84.3276|pentecostal|125 W Lockwood St|Michigan Center|MI|49254|(517) 414-9425
+o142181049526269|St Stephen's Community Church|42.7443|-84.5129|nondenom|1007 Kimberly Dr|Lansing|MI|48912|(517) 484-2180|http://ststephenscc.org/
+o142389048487703|Sts Cornelius and Cyprian Church|42.4895|-84.3067||1320 Catholic Church Rd|Leslie|MI|49251|(517) 589-8492|http://saintsccleslie.com
+o142998040041278|Alumni Memorial Chapel|42.7285|-84.4740||636 Auditorium Rd|East Lansing|MI|48824|(517) 355-0155|http://union.msu.edu/weddings/alumnichapel
+o143086449565262|St Joseph Oratory|42.2572|-84.3954|catholic|707 N Waterloo St|Jackson|MI|49202|(517) 784-0553|http://www.stjosephjackson.catholicweb.com
+o143146017089234|Bethlehem Temple Church|42.2465|-84.3878||1403 Pringle Ave|Jackson|MI|49203|(517) 888-6530|http://www.thebreadhouse.org
+o143412649338097|Columbia Road Baptist Church|42.5825|-84.5435|baptist|5000 W Columbia Rd|Mason|MI|48854|(517) 676-5707|http://www.columbiaroadbaptist.org/
+o143475470531137|Solid Rock Baptist Church|42.8141|-84.5398|baptist|7501 Coleman Rd|East Lansing|MI|48823|(517) 668-6317|https://solidrockbaptistchurch.net/
+o143654155284108|Valley Farms Baptist Church|42.7844|-84.5406|baptist|1141 E State Rd|Lansing|MI|48906|(517) 485-3095|http://www.lansingchinbaptistchurch.com/
+o143859521786300|Vandercook Missionary Church|42.1965|-84.3963||511 E McDevitt Ave|Jackson|MI|49203|(517) 782-6646
+o144091163268452|242 Community Church|42.6984|-84.4442|nondenom|2600 Bennett Rd|Okemos|MI|48864|(810) 231-0190|http://www.242community.com/
+o144184818060707|Brooklyn Restoration Church/Crosspointe Church|42.0617|-84.2211||13191 M 50|Brooklyn|MI|49230|(517) 592-2128|http://BrooklynRestoration.org/
+o144445423982237|New Life Fellowship|42.4452|-84.4422||4691 Hull Rd|Leslie|MI|49251|(517) 410-9405
+o144474852661463|ENCC Church Michigan|42.6879|-84.5474||4515 S Cedar St|Lansing|MI|48910|(517) 574-6839|https://www.youtube.com/channel/UCZSZ9g4Wsvqd2bZFB12V6Cw
+o145843701664709|Walk In Truth Ministries|42.7387|-84.5559||505 Seymour Ave|Lansing|MI|48933|(517) 708-7745|http://walkintruthministries.org/
+o146450089488371|Encounter Church|42.2393|-84.4640||620 Robinson Rd|Jackson|MI|49203|(517) 750-2654|https://www.encounter620.com/
+o14710755353902|Iglesia Resplandor de Gloria - Lansing, MI|42.6962|-84.5642||913 W Holmes Rd|Lansing|MI|48910|(616) 329-9461||||es
+o147117883579358|Central United Methodist Church|42.7350|-84.5541|methodist|215 N Capitol Ave|Lansing|MI|48933|(517) 485-9477|http://www.lansingcentralumc.org/
+o147465557159111|Jackson Gospel Hall|42.2595|-84.4200||910 Bennett St|Jackson|MI|49202|(612) 787-2833|http://areyousaved.com/
+o147877949077150|Plymouth Congregational Church|42.7439|-84.5220|ucc|2001 E Grand River Ave|Lansing|MI|48912|(517) 484-9495|http://www.plymouthlansing.org
+o148152157070912|Fellowship Bible Church|42.2705|-84.8123|nondenom|25013 W Michigan Ave|Albion|MI|49224
+o148929842529740|First Baptist Church|42.9817|-84.1355|baptist|1120 Legion Rd|Corunna|MI|48817|(989) 743-5400|http://www.fbcorunna.com/
+o149348332450115|Northwest Baptist Church|42.3601|-84.4191|baptist|7600 Lansing Ave|Jackson|MI|49201|(517) 782-9258|https://northwestbaptist.cc/
+o149525385526543|Marshall Church of Christ|42.2856|-84.9353|churchofchrist|14734 18 1/2 Mile Rd|Marengo Twp|MI|49068|(269) 781-4752|http://marshallcofc.org/
+o149732154048718|Lane Memorial CME Church|42.2372|-84.4010||141 Moore St|Jackson|MI|49203|(517) 784-8584
+o151493589708681|Iglesia Generacion Avivamiento|42.6962|-84.5665||3525 S Martin Luther King Jr Blvd Ste C|Lansing|MI|48910|(517) 214-4389|http://www.mgvn.org/|||es
+o152102950705372|Grand Ledge Baptist Church|42.7469|-84.7333|baptist|1120 Willow Hwy|Grand Ledge|MI|48837|(517) 627-9056|http://www.glbc.org/
+o152646046975373|Dansville Baptist Church|42.5550|-84.2968|baptist|1534 Mason St|Dansville|MI|48819|(517) 623-6020|http://www.dansvillebaptist.org
+o152742807190928|Grace Bible Church|42.9964|-84.1746|nondenom|201 Michigan Ave|Owosso|MI|48867|(989) 723-1000|http://graceowosso.org/
+o152861149893341|Grace Bible Church|42.7220|-84.6624|nondenom|1000 S Canal Rd|Lansing|MI|48917|(517) 622-4722|https://www.gracebiblelansing.org
+o153252262135007|Bread of Life Ministries|42.2532|-84.7529||916 N Superior St|Albion|MI|49224|(517) 630-0760
+o153750075766388|Springport Bible Church|42.3804|-84.6984|nondenom|240 Mechanic St|Springport|MI|49284|(517) 857-4008|http://springportmi.com
+o15380705765562|Stockbridge United Methodist Church|42.4500|-84.1779|methodist|219 E Elizabeth St|Stockbridge|MI|49285|(517) 851-7676|http://www.umc.org
+o154005077738126|New Hope Worship Center|42.2703|-84.7553||13600 28 Mile Rd|Albion|MI|49224|(517) 629-4862|https://www.newhopealbion.com
+o154026503167896|Mt Hope Presbyterian Church|42.6669|-84.5313|presbyterian|1778 Coal Mine Rd|Lansing|MI|48901|(540) 465-5594
+o154884406372180|Jeruel Baptist Church|42.4005|-84.2414|baptist|11400 Plum Orchard Rd|Munith|MI|49259|(517) 596-2128|http://www.jeruelbaptist.org
+o155999296129051|Church of Christ of Grand Ledge|42.7627|-84.7403|churchofchrist|4980 Burt Ave|Grand Ledge|MI|48837|(517) 321-3549|http://cocogl.net/
+o156245532776052|Main Street Church|42.3201|-84.0205||320 N Main St|Chelsea|MI|48118|(734) 680-7122|http://mainstreetchelsea.com/
+o156294624028167|Bible Baptist Church|42.9987|-84.1940|baptist|119 Hoyt St|Owosso|MI|48867|(989) 725-6804|http://timothyjwhalen.com/
+o15650536604766|Blaze Church|42.2304|-84.4041||1508 Martin Luther King Jr Dr|Jackson|MI|49203|(888) 552-5293
+o157078362212732|Faith Temple|42.2618|-84.4123||1020 N Blackstone St|Jackson|MI|49202|(517) 783-4837
+o157168668100701|Owosso Church of Christ|42.9678|-84.1924|churchofchrist|2005 S M-52|Owosso|MI|48867|(989) 723-5407|http://Owossocc.com/
+o157992666220610|St. Therese Catholic Church|42.7603|-84.5533|catholic|102 W Randolph St|Lansing|MI|48906|(517) 487-3749|http://www.sttherese.org/
+o158906119162420|Grace Orthodox Presbyterian Church|42.7805|-84.5483|presbyterian|1301 W Wieland Rd|Lansing|MI|48906|(517) 703-3291|http://all-of-grace.org/
+o159326516891087|Discover Life Church|42.6862|-84.5422||711 Kendon Dr|Lansing|MI|48910|(517) 484-1331|https://www.facebook.com/DiscoverLifeLansing/photos/a.2084801234911402/2084817204909805/
+o159573035637223|Community of Christ|42.7994|-84.3988||14980 Upton Rd|East Lansing|MI|48823|(816) 833-1000|http://www.cofchrist.org/
+o159884125978664|Faith Bible Church|42.7259|-84.6239|nondenom|5211 W St Joseph Hwy|Lansing|MI|48917|(517) 321-4225|https://www.faithbiblelansing.org/
+o160604021096312|Delta Mills United Methodist Church|42.7647|-84.6480|methodist|6809 Delta River Dr|Lansing|MI|48906|(517) 321-8100|https://www.deltamillsumc.org/
+o160877854531200|New Life International Church|42.6981|-84.4458||2630 Bennett Rd|Okemos|MI|48864|(517) 332-5433
+o161496050178525|Mount Hope Church Williamston|42.6799|-84.2319||3417 E Grand River Ave|Williamston|MI|48895|(517) 655-4673|http://Mhcw.com/
+o162230587194806|Our Saviour's Lutheran Church|42.2996|-84.0235|lutheran|1515 S Main St|Chelsea|MI|48118|(734) 475-1404|http://oursaviorchelsea.com/
+o163370697178232|All Saints Lutheran Church|42.5756|-84.4558|lutheran|720 W South St|Mason|MI|48854|(517) 676-2610|http://www.allsaintsmason.org/
+o163652152034479|Grand River Community Church|42.4362|-84.4418|nondenom|2443 Olds Rd|Leslie|MI|49251|(517) 589-5448|https://grcc.churchcenter.com/home
+o163783586356160|Community A M E Church|42.2441|-84.4029|episcopal|218 E Franklin St|Jackson|MI|49201|(517) 782-5512|https://www.ame-church.com/
+o163927152898316|Cascades Church of God|42.2322|-84.4419|pentecostal|1404 Rowan St|Jackson|MI|49203|(517) 784-2474|http://www.cascadescrcjaxon.org/
+o164646301494443|Crossroads Community Church|42.4403|-84.1805|nondenom|950 S Clinton St|Stockbridge|MI|49285|(517) 851-7075|http://www.c3michigan.com/
+o164788734808082|New Hope Church|42.8390|-84.2096||2562 W Lansing Rd|Morrice|MI|48857|(517) 625-0324
+o165163915677921|Connection Church|42.9968|-84.1696||123 E Comstock St|Owosso|MI|48867|(989) 666-3411|http://www.connectionchurchmi.com/
+o165387746666505|Capital Congregation - Community of Christ|42.6694|-84.5735||1514 W Miller Rd|Lansing|MI|48911|(517) 882-3122|http://www.cofchrist.org/
+o165944607676807|Lighthouse Village Chapel|42.0882|-84.8271||1001 24 Mile Rd|Homer Twp|MI|49245
+o166263628726734|Albion Church of Christ|42.2590|-84.7464|churchofchrist|1106 Maple St|Albion|MI|49224||https://www.church.org/
+o1671138354184|Mayflower Congregational Church|42.7117|-84.5894|ucc|2901 W Mt Hope Ave|Lansing|MI|48911|(517) 484-3139|http://www.mayflowerchurch.com/
+o167455671141275|Iglesia Restauración en Cristo|42.6962|-84.5470|pentecostal|531 Glendale Ave|Lansing|MI|48910|(269) 425-9336||||es
+o168058783431319|Heritage Baptist Church|42.8564|-84.5382|baptist|1380 E Round Lake Rd|Dewitt|MI|48820|(517) 914-0477|http://www.hbcdewitt.com/
+o169990096953649|Peace Lutheran Church|42.5768|-84.8348|lutheran|830 N Cochran Ave|Charlotte|MI|48813|(517) 543-1503|http://www.peacelutherancharlottemi.org/
+o170233301118992|Mt Zion Church|42.8627|-84.5021||10575 Krepps Rd|Dewitt|MI|48820|(517) 668-2622|https://www.kam.church
+o170333524831641|Bath United Methodist Church|42.8161|-84.4491|methodist|13777 Main St|Bath|MI|48808|(517) 641-6551|https://www.youtube.com/@BathUMC
+o170576638188788|Greater Love Apostolic Temple|42.7238|-84.5732|pentecostal|919 Riverview Ave|Lansing|MI|48915|(517) 371-5890|https://www.greaterlovelansing.org/
+o170863723241054|True Light Missionary Baptist Church|42.7458|-84.5693|baptist|1145 W Maple St|Lansing|MI|48915|(517) 484-6110
+o171335347748307|Sandstone Road Church of Christ|42.2507|-84.5179|churchofchrist|424 S Sandstone Rd|Jackson|MI|49201|(517) 750-4750|https://sandstonecofc.org/
+o171356584191715|Bethlehem Lutheran Church|42.7120|-84.5455|lutheran|549 E Mt Hope Ave|Lansing|MI|48910|(517) 482-3225|http://www.bethlutheran.org/
+o171356863826299|Bretton Woods Covenant Church|42.7444|-84.6153||925 Bretton Rd|Lansing|MI|48917|(517) 323-3316|http://www.bwcc.net/
+o171474346630531|Greater Bible Way Temple of Albion|42.2523|-84.7582||402 Austin Ave|Albion|MI|49224|(517) 816-1563|https://youtube.com/@greaterbiblewaytemplealbio5263
+o171814966819415|Williamston Free Methodist Church|42.7122|-84.2846|methodist|4400 N Williamston Rd|Williamston|MI|48895|(517) 655-3668|http://www.williamstonchurch.org/
+o172389205487128|Portland Seventh-day Adventist Church|42.8634|-84.9093|adventist|810 Kent St|Portland|MI|48875|(269) 223-9245|https://portland-michigan.seventhdayadventist.church/
+o172544456507948|Woodview Church of Nazarene|42.7835|-84.5322|nazarene|1500 E State Rd|Lansing|MI|48906|(517) 372-7341|http://www.woodviewnaz.org/
+o173094705590014|St. Joseph Melkite Catholic Church|42.7118|-84.5628|catholic|725 W Mt Hope Ave|Lansing|MI|48910|(517) 253-7680|http://www.melkitechurch.org/
+o173111487399077|Glory Ministries Church|42.7485|-84.5930||3200 W Willow St|Lansing|MI|48917|(517) 214-3142
+o173649321578028|Marshall Seventh-day Adventist Church|42.2754|-84.9780|adventist|1115 Verona Rd|Marshall|MI|49068|(269) 781-7033|https://marshallcommunityservice.org/
+o173845552722247|Rivers of Life Church|42.6529|-84.5344||2495 Cedar St Ste 21-23C|Holt|MI|48842|(517) 889-5453|http://www.riversoflifelansing.com/
+o174199032090022|Pennsylvania Avenue Church of God|42.6964|-84.5387|pentecostal|3500 S Pennsylvania Ave|Lansing|MI|48910|(517) 882-4114|https://paocoglansing.wixsite.com/pennaveocog
+o174353417923836|Michigan District Church of the Nazarene|42.7971|-84.7401|nazarene|15180 Wright Rd|Grand Ledge|MI|48837|(517) 622-8450|http://www.minaz.org/
+o174372362764683|Convergent Church|42.9986|-84.1733||215 N Water St #4|Owosso|MI|48867|(989) 726-4379|http://www.convergentowosso.com/
+o174514947768440|Ascension Lutheran Church|42.7464|-84.4524|lutheran|2780 Haslett Rd|East Lansing|MI|48823|(517) 337-9703|http://www.ascensioneastlansing.org/
+o174647701205488|Victory Church of Chelsea|42.3138|-84.0085||12376 Waters Rd|Chelsea|MI|48118|(734) 478-2393|http://www.foundationbuildingchurch.org/
+o175263824360772|Faith Tabernacle of Lansing|42.7119|-84.5651||921 W Mt Hope Ave|Lansing|MI|48910|(517) 372-2240|http://www.nonprofitfacts.com/MI/Faith-Tabernacle-Of-Lansing.html
+o175284431628685|Immanuel Baptist Church|42.9980|-84.1132|baptist|2680 E M 21|Corunna|MI|48817|(989) 743-6700
+o17562050927108|Lansing Spanish Seventh-day Adventist Church|42.7341|-84.5202|adventist|111 N Magnolia Ave|Lansing|MI|48912||https://adventistasdelansing.org/
+o177046178042814|Growth and Change Ministries|42.6992|-84.5717||3222 S Martin Luther King Jr Blvd|Lansing|MI|48910|(517) 393-4711|http://www.allyssanarvaez.com/
+o177514134692369|First Baptist Church of Brooklyn|42.1102|-84.2407|baptist|402 S Mill St|Brooklyn|MI|49230|(517) 592-2240|https://linktr.ee/fbc.brooklyn
+o178339840455092|Trinity Lutheran Church|42.2449|-84.4072|lutheran|122 W Wesley St|Jackson|MI|49201|(517) 784-3135|http://www.tlmjackson.com/
+o179042052679053|Crossroads Community Church|42.8145|-84.7898|nondenom|13940 S Grange Rd|Eagle|MI|48822|(517) 626-6902|http://www.eaglecrossroads.com
+o179280145007149|Spring Life Wesleyan|42.2948|-84.5685|methodist|9421 Benn Rd|Parma|MI|49269|(517) 531-4540|http://springlifechurch.org/
+o179465788619530|Michigan Conference of The United Methodist Church|42.7930|-84.5416|methodist|1011 Northcrest Rd|Lansing|MI|48906|(517) 347-4030|http://michiganumc.org/
+o179925982585682|Parma United Methodist Church|42.2591|-84.5996|methodist|100 E Main St|Parma|MI|49269|(517) 250-1879
+o180175098268277|Voice of Power Deliverance Ministry|42.7292|-84.5363|pentecostal|1033 Hickory St|Lansing|MI|48912|(517) 993-6421|http://vopdm.org
+o180472270533637|True North Community Church|42.7485|-84.5930|nondenom|3200 W Willow St|Lansing|MI|48917|(517) 323-1832|http://truenorthlansing.org/
+o181038604828360|Marshall Prayer Room|42.2804|-84.9320||18625 Centennial Rd Ste A|Marengo Twp|MI|49068|(269) 358-8266
+o181698692273541|Realife Student Ministries|42.6199|-84.4985||1284 N Cedar Rd|Mason|MI|48854|(517) 694-1002|http://journeylifechurch.com/
+o181779380854022|Community of Christ|42.2655|-84.4021||123 Marshall St|Jackson|MI|49202|(517) 782-0928|http://www.cofchrist.org
+o182411998400519|Inner Ascended Masters Ministries|42.6744|-84.5624||5705 S Washington Ave|Lansing|MI|48911|(517) 455-3902|http://www.lightiam.org
+o182669020889118|Deeper Life Bible Church - Lansing, MI|42.7341|-84.4829|nondenom|Lake Erie|East Lansing|MI|48824|(517) 515-4833|http://dclm.org/
+o182731768666838|First Presbyterian Church|42.2731|-84.9615|presbyterian|200 W Mansion St|Marshall|MI|49068|(269) 781-5161|http://www.fpcmarshall.org
+o182936873047776|Christian Science Church|42.7331|-84.4747||709 E Grand River Ave|East Lansing|MI|48823|(517) 332-2117|https://christiansciencelansing.org
+o183435378876964|Millville United Methodist Church|42.5278|-84.1911|methodist|1932 N M-52|Stockbridge|MI|49285|(517) 851-7853|http://www.millville.church
+o183524067982166|Calvary Church|42.6717|-84.1767||500 N Howard|Webberville|MI|48892|(517) 521-4700|https://calvarychurch.xyz/
+o184113843563491|Church of Christ|42.6975|-84.5497|churchofchrist|321 E Holmes Rd|Lansing|MI|48910|(517) 882-8105|http://michigancocconference.com/
+o185095328482439|St Andrew Dung L.Ac.|42.6781|-84.5634||5430 S Washington Ave|Lansing|MI|48911|(517) 882-8205|https://www.doldata.com/PublicParish.asp
+o185124773014981|Transformation Thru Gods Word Ministries|42.2545|-84.7646||726 Austin Ave|Albion|MI|49224|(517) 629-4723
+o187749323765114|UKirk at Michigan State|42.7485|-84.4864||1315 Abbot Rd|East Lansing|MI|48823|(517) 897-1482|http://www.ukirkmsu.org/
+o190978522241959|St. Mary Catholic Church Williamston (Official)|42.6897|-84.2809|catholic|157 High St|Williamston|MI|48895|(517) 655-2620|https://www.stmarywilliamston.org/
+o191831229133742|First Congregational Church|42.8893|-84.3483|ucc|401 E Grand River Rd|Laingsburg|MI|48848|(517) 651-6741|http://www.fcclaingsburg.com/
+o191839581877075|Ainger Bible Church|42.4880|-84.9351|nondenom|5484 S Ainger Rd|Olivet|MI|49076|(269) 749-9321|http://aingerbible.org/
+o192376735581671|Gresham United Methodist Church|42.6410|-84.8957|methodist|5055 Mulliken Rd|Chester Twp|MI|48813|(517) 543-9630|https://gresham-united-methodist-church.hub.biz/
+o192577733108567|Faith Baptist Church|42.1810|-84.5010|baptist|6010 Horton Rd|Spring Arbor Twp|MI|49201|(517) 315-7171
+o193033697284811|Fowlerville Church of the Nazarene|42.6442|-84.0733|nazarene|8040 Country Corner Dr|Fowlerville|MI|48836|(517) 223-7111|http://www.fowlervillenazarene.org/wordpress
+o194450189953272|Heritage United Brethren|42.5546|-84.3081|mennonite|1050 Dakin St|Dansville|MI|48819|(517) 281-8931|http://hubchurch.weebly.com/
+o195359835374572|Christ Episcopal Church|42.3792|-84.3495|episcopal|9900 N Meridian Rd|Henrietta Twp|MI|49272|(517) 769-2333|http://episcopalchurch.org/
+o195840085876340|Perry Assembly of God|42.8119|-84.2226|pentecostal|12523 S M-52|Perry|MI|48872|(517) 625-7333|https://perryassembly.org
+o196265545583908|Bethlehem Temple Church|42.7164|-84.5526||1518 S Washington Ave|Lansing|MI|48910|(517) 485-4209|http://www.breadhouseministries.org/
+o196788091411357|First Presbyterian Church of Homer|42.1434|-84.8078|presbyterian|309 S Sophia St|Homer|MI|49245|(517) 568-4852|http://homerfpc.com/
+o198232061556802|Jackson Summit Seventh-day Adventist Church|42.2322|-84.3957|adventist|320 Damon St|Jackson|MI|49203|(517) 783-2914|http://www.summit22.adventistchurchconnect.org/
+o198322963106488|Compass Church|42.5751|-84.4621||1030 W South St|Mason|MI|48854|(517) 273-2173|https://www.youtube.com/@CompassChurchMason
+o198351631254665|Caring Community Wesleyan Church|42.2359|-84.7739|methodist|1015 Irwin Ave|Albion|MI|49224|(517) 629-6469|http://www.caringcommunity.church/
+o198479650988816|St Andrew Lutheran Church|42.8589|-84.9126|lutheran|8867 Kent St|Portland|MI|48875|(517) 647-4473|http://portlandstandrew.com/
+o198580477986798|Brookfield Eaton United Methodist Church|42.4549|-84.7969|methodist|7681 Brookfield Rd|Charlotte|MI|48813|(517) 543-4225
+o199135468112250|Congregational Christian Church|42.8251|-84.2179|ucc|130 E 2nd St|Perry|MI|48872|(517) 625-6106|https://perrycongregationalchurch.org
+o200502941048859|Maranatha Bilingual Assembly of God Church|42.7519|-84.5391|pentecostal|927 E North St|Lansing|MI|48906|(517) 372-4106|http://mymaranathachurch.com/
+o201160964831|Little Vineyard Church|42.5432|-84.7186|nondenom|1687 S Royston Rd|Eaton Rapids|MI|48827
+o201293062640768|New Wine Church|42.5754|-84.4524||546 W South St|Mason|MI|48854|(517) 618-1709|http://www.newwinepeople.org/
+o201975938870980|Charlotte Seventh-day Adventist Church|42.5427|-84.8366|adventist|1516 S. Cochran Rd|Charlotte|MI|48813|(517) 543-0445|http://www.charlottemisda.org/
+o202057894476222|Promise Church by CMJC|42.3009|-84.4344||3737 Clinton Rd|Jackson|MI|49201|(517) 395-2652|https://www.cmjackson.org/davids-promise
+o20215227816927|Restoration Family Life Church (RFLC)|42.7140|-84.6234||5222 Dumond Ct|Lansing|MI|48917|(517) 800-3357
+o203313523979386|Agape Christian Center Church|42.2627|-84.4131||316 Adams St|Jackson|MI|49202|(517) 513-5925
+o203715396721338|Christ's Kingdom Builders Church|42.7475|-84.5419||719 E Cesar E Chavez Ave|Lansing|MI|48906|(517) 657-3509|https://www.christskbc.org/contact
+o204244023659759|New Covenant Living Full Gospel Church|42.2449|-84.4439|pentecostal|2405 W Washington Ave|Jackson|MI|49203|(517) 782-0507|http://newcovenantliving.org/
+o204839000756593|Holy Cross Church|42.7425|-84.5739||1611 W Oakland Ave|Lansing|MI|48915|(517) 484-7768
+o204973531860556|Hope Vineyard Church|42.9991|-84.2066|nondenom|119 N Delaney Rd|Owosso|MI|48867|(989) 723-6000|http://www.hopevineyardowosso.com/
+o205307897539318|First Baptist Church|42.2719|-84.9630|baptist|305 W Michigan Ave|Marshall|MI|49068|(269) 781-2208|https://first-baptist-church-of-marshall.hub.biz/
+o206184361955885|Eagle United Methodist Church|42.8106|-84.7901|methodist|14258 Michigan St|Eagle|MI|48822|(517) 627-6376
+o206253957027252|Reachout Christian Center Church|42.6750|-84.5942||5628 Wise Rd|Lansing|MI|48911|(517) 887-8185|http://reachoutccc.com/
+o206317966327852|Mason First Church of the Nazarene|42.5731|-84.4104|nazarene|1706 W Dansville Rd|Mason|MI|48854|(517) 676-5680|https://open.spotify.com/user/31djvivei326f2hxrubgalpkr7gm
+o207435226344085|Faith Fellowship Baptist Church|42.7238|-84.5307|baptist|1001 Dakin St|Lansing|MI|48912|(517) 853-9897|http://ffbc.us/
+o208601086032795|Corunna United Methodist Church|42.9812|-84.1188|methodist|200 W McArthur St|Corunna|MI|48817|(989) 743-5050|https://sites.google.com/site/corunnaumc/
+o208876444087496|GracePoint Church|42.6381|-84.5151||1940 Hall St|Holt|MI|48842|(517) 930-8878|http://Gracepoint.xyz/
+o209796384959407|Wacousta Community United Methodist Church|42.8282|-84.7041|methodist|9180 W Herbison Rd|Grand Ledge|MI|48822|(517) 626-6623|http://www.wacoustaumc.org/
+o210613820374116|Perry Baptist Church|42.8234|-84.2188|baptist|217 S Main St|Perry|MI|48872|(517) 625-3123|http://www.perrybaptist.com/
+o210909282933980|Portland United Methodist Church|42.8683|-84.9015|methodist|310 E Bridge St|Portland|MI|48875|(517) 647-4649|http://www.portlandumc.org/
+o21097857997430|Napoleon United Methodist Church|42.1605|-84.2456|methodist|210 Nottawasepee|Napoleon|MI|49261|(517) 536-8609|http://napumc.com/
+o211426208653369|Faith Evangelical Lutheran Church|42.2209|-84.4012|lutheran|2620 Francis St|Jackson|MI|49203|(517) 787-1411|http://faithlutheranofjackson.com/
+o211613523614383|St Gerard Catholic Church|42.7477|-84.6121|catholic|4437 W Willow Hwy|Lansing|MI|48917|(517) 323-2379|http://www.stgerard.org/
+o212004874169463|Pentecostals of Williamston|42.7441|-84.2648|pentecostal|2652 E Haslett Rd|Locke Twp|MI|48895|(517) 655-7772|http://www.pentecostalsofwilliamston.org/
+o212090831486541|Agape Grace Church|42.7487|-84.5930||3200 W Willow St|Lansing|MI|48917|(517) 894-7211
+o213063554621706|First Evangelistic COGIC|42.2303|-84.4040|pentecostal|1508 Francis St|Jackson|MI|49203|(517) 787-1480|https://first-evangelistic-cogic.hub.biz
+o214874785576619|Free Methodist Church|42.2554|-84.7460|methodist|1014 Maple St|Albion|MI|49224|(517) 629-8346|http://fmchurch.com
+o214952710143649|Greater Philadelphia Church|42.2255|-84.3979||265 E South St|Summit Twp|MI|49203|(517) 782-7496|https://greater-philadelphia-church-mi-1.hub.biz/
+o216405463237280|Remnant International Ministries|42.6764|-84.5748||5606 S Martin Luther King Jr Blvd|Lansing|MI|48911|(517) 203-5765|https://trevino30thanniversary.eventbrite.com/
+o216741653488452|JFM Church|42.2032|-84.3722||2829 Park Dr|Jackson|MI|49203|(517) 784-3133|https://jfmmissions.blogspot.com/
+o217192795008631|East Chestnut Street Church|42.2491|-84.7506||214 E Chestnut St|Albion|MI|49224|(517) 629-3833|http://www.church-of-christ.org
+o217630347129360|Faith Family|42.9834|-84.1239||457 Emma Dr|Corunna|MI|48817|(989) 627-8084|https://mcusa.org/
+o217780348187417|Divine Wings Fellowship Spiritualist Church|42.2507|-84.4064||400 N Mechanic St|Jackson|MI|49201|(734) 926-8570|https://independentspiritualists.org/divine-wings-fellowship
+o218867167600751|Place of Refuge Ministries|42.6590|-84.0517||6909 E Grand River Rd|Fowlerville|MI|48836|(517) 223-3660
+o220059971760110|Central Free Methodist Church|42.7432|-84.5513|methodist|828 N Washington Ave|Lansing|MI|48906|(517) 485-2232|http://www.centralfreemethodist.org/
+o220146461492260|Heart O' The Lakes Church|42.1092|-84.2856||7031 Jefferson Rd|Brooklyn|MI|49230|(517) 592-8623|https://linktr.ee/HOTL
+o221723907077048|Solid Rock Grace Bible Church|42.7755|-84.4132|nondenom|7501 Coleman Rd|East Lansing|MI|48823|(810) 728-6313
+o221988626961875|Church of Christ|42.4376|-84.1719|churchofchrist|4783 M-52|Stockbridge|MI|49285|(517) 851-8141|http://www.stockbridgechurchofchrist.com
+o222307306903232|First Christian Church Lansing|42.6403|-84.5142|disciples|P.O. Box 137|Holt|MI|48842|(517) 482-6063|https://lansingdisciples.org/
+o222330042540629|Church Apostolic Ark Noah's|42.2329|-84.3942|pentecostal|345 E High St|Jackson|MI|49203|(517) 795-1118
+o222433310289952|Living Word Church|42.7404|-84.5589||501 W Saginaw St|Lansing|MI|48933|(517) 372-1631|https://livingwordlansing.com/
+o222991598122866|Olivet New Beginnings Church|42.4365|-84.9290||4767 Butterfield Hwy W|Walton Twp|MI|49076|(269) 280-6029|http://www.olivetnewbeginnings.com/
+o223053416624422|Kingdom Ministries|42.6694|-84.5905||3000 W Miller Rd|Lansing|MI|48911|(517) 394-3100|http://www.kminfo.org/
+o223768519866646|Valley of Blessings|42.7318|-84.6453|pentecostal|202 S Creyts Rd|Lansing|MI|48917
+o224179505803674|Covenant Church|42.3033|-84.0053||50 N Freer Rd|Chelsea|MI|48118|(734) 475-2508
+o224345296929847|St. Stephen Lutheran Church|42.7633|-84.6020|lutheran|2900 N Waverly Rd|Lansing|MI|48906|(517) 321-2244|http://www.ststephenonline.org
+o22452616619145|Holy Bible Church of Murray Rd|42.4984|-84.2755|nondenom|2018 Murray Rd|Dansville|MI|48819|(517) 851-2290|http://Www.murrayrdholybiblechurch.com/
+o224807320371999|St. Michael Roman Catholic Church|42.7447|-84.7464|catholic|345 Edwards St|Grand Ledge|MI|48837|(517) 627-8493|http://www.stmichaelgl.org/
+o225524638281521|Mason First United Methodist Church|42.5793|-84.4412|methodist|201 E Ash St|Mason|MI|48854|(517) 676-9449|http://www.masonfirst.org/
+o226183474237310|Grand Ledge SDA Church|42.7626|-84.7400|adventist|4980 Burt Ave|Grand Ledge|MI|48837|(517) 627-4917|https://www.adventistdirectory.org
+o226417324991765|Bethel Community SDA Church|42.6850|-84.5744|adventist|4817 Bristol St|Lansing|MI|48910|(517) 484-2943|https://bethelsda.church/
+o22643924119763|Abundant Life Assembly|42.0652|-84.3644||14977 Harper Rd|Cement City|MI|49281|(517) 592-2232|http://alaog.org/
+o226612107909880|Apostolic Tabernacle|42.2516|-84.3148|pentecostal|1249 Ambs Dr|Jackson|MI|49201|(870) 897-6601
+o227180341777188|Macedonia Baptist Church|42.2370|-84.4041|baptist|1020 Francis St|Jackson|MI|49203|(517) 787-0606|http://www.macedoniabaptistchurch.org
+o227702547903874|Congregational Christian Church|42.9997|-84.7412|ucc|410 S Maple St|Fowler|MI|48835|(989) 682-4165|http://www.mrccchurch.org
+o227892773313869|Morrice United Methodist Church|42.8371|-84.1777|methodist|214 Main St|Morrice|MI|48857|(517) 625-7715|http://www.bmpumc.org
+o228204695085234|Siloam Nepali Church|42.7613|-84.5931||3200 Delta River Dr|Lansing|MI|48906|(517) 894-7959
+o228661609587396|Christ Temple Church|42.7111|-84.5669||1033 Lenore Ave|Lansing|MI|48910|(517) 484-0578|http://www.ctclansing.org/
+o229297485225512|Vantown Community Church|42.6002|-84.2227|nondenom|3504 E Howell Rd|White Oak Twp|MI|48892|(517) 521-3386|http://www.vantownchurch.com
+o230196750109821|Grace Lutheran Church|42.4485|-84.4406|lutheran|212 S Sherman St|Leslie|MI|49251|(517) 589-0250|https://www.gracelutheranleslie.org
+o230880514545836|Potterville United Methodist Church|42.6260|-84.7418|methodist|105 N Church St|Potterville|MI|48876|(517) 645-7701|http://www.umc.org
+o231264976803533|Pious Union of St Joseph|42.2533|-84.1966||953 E Michigan Ave|Grass Lake|MI|49240|(517) 522-8017|http://www.piousunionofstjoseph.org/
+o231475444509208|Springport United Methodist Church|42.3782|-84.7000|methodist|127 W Main St|Springport|MI|49284|(517) 857-2777
+o233775048114786|Franklin Avenue Presbyterian Church|42.7474|-84.5521|presbyterian|1200-1298 N Washington Ave|Lansing|MI|48906
+o234334678796915|Cornerstone Community Church|42.7657|-84.4225|nondenom|1997 Towner Rd|Haslett|MI|48840|(517) 339-4442|https://www.youtube.com/@churchontowner
+o234922322076366|Bethel Seventh-Day Adventist Church|42.7462|-84.5374|adventist|1120 N Pennsylvania Ave|Lansing|MI|48906|(517) 484-2943|http://adventist.org/
+o235116842211343|The Center for New Testament Church Development|42.2546|-84.7559||1006 N Eaton St|Albion|MI|49224|(517) 629-6870|http://www.newlifeministriesinternational.com
+o236709104710030|Concord United Methodist Church|42.1771|-84.6445|methodist|119 S Main St|Concord|MI|49237|(517) 524-6156|http://www.concordumc.net/
+o23692030029384|First Baptist Church of Napoleon|42.1606|-84.2459|baptist|108 East Street|Napoleon|MI|49261|(517) 536-4012|http://fbcnapoleon.com/location.html
+o237221597555652|prince of peace baptist church|42.6686|-84.5928|baptist|3125 W Miller Rd|Lansing|MI|48911|(517) 882-5180|http://www.princeofpeacebaptistchurch.com
+o237857755809140|Hope Community Church|42.7123|-84.5472|nondenom|501 E Mt Hope Ave|Lansing|MI|48910|(517) 482-1549|https://www.hopegmc.church/
+o237914268901860|South Riley Bible Church|42.8713|-84.6518|nondenom|6517 W Chadwick Rd|Riley Twp|MI|48820|(517) 242-8611|https://www.southrileybiblechurch.org/
+o238330277757309|Discovery Fellowship|42.5517|-84.8361||804 S Cochran Ave|Charlotte|MI|48813|(269) 578-9441|https://www.youtube.com/@DiscoveryFellowship
+o238336355715390|Grace Baptist Church|42.5294|-84.6414|baptist|2592 S Michigan Rd|Eaton Rapids|MI|48827|(517) 663-5690
+o2399018749451|Lyons Baptist Church|42.9828|-84.9438|baptist|507 Hunt St|Lyons|MI|48851|(989) 855-3898|http://lbchunt507.com/
+o240076363673471|Trinity Church|42.6775|-84.5163||3355 Dunckel Rd|Lansing|MI|48911|(517) 272-3820|http://wearetrinity.com/
+o240162539989438|Noah Tabernacle Church|42.7337|-84.6050||4021 W Michigan Ave|Lansing|MI|48917|(517) 657-2495|https://nocolorlines.wixsite.com/noahstabernaclechurc
+o240490755972490|Iglesia Misionera Nueva Vida|42.7443|-84.6025||900 N Waverly Rd|Lansing|MI|48917|||||es
+o240667306270668|New Life Chapel|42.2180|-84.2685||8001 Lee Rd|Leoni Twp|MI|49201|(517) 262-4924
+o240760857408527|Clarklake Community Church|42.1221|-84.3449|nondenom|9224 Hyde Rd|Clarklake|MI|49234|(517) 529-9359
+o240819565842664|Bunker HIll Seventh-Day Adventist Church|42.4728|-84.3171|adventist|3820 Williamston Rd|Stockbridge|MI|49285|(517) 589-0659|http://bunkerhill22.adventistchurchconnect.org/
+o240828500051334|The UpperRoom Ministries of Michigan|42.7403|-84.6062||4995 W Musgrove Hwy|Lansing|MI|48849
+o241749584856823|Carriage Hill Bible Chapel|42.7554|-84.4606||2960 E Lake Lansing Rd|East Lansing|MI|48823|(616) 828-7631|http://www.carriagehillbiblechapel.com/
+o242189500731359|FBC of Fowlerville|42.6593|-84.0734|baptist|214 S Grand Ave|Fowlerville|MI|48836|(517) 223-9084|https://www.fowlervillebaptist.org/
+o242460404284432|Family Tabernacle Church of God|42.4654|-84.0338|pentecostal|15901 M-36|Unadilla Twp|MI|48169|(734) 498-2225|http://www.ftcog.net/
+o2427098034303|Liberty Christian Church|42.7339|-84.5191||2215 E Michigan Ave|Lansing|MI|48912|(517) 485-5483|http://www.libertycc.net
+o242736568003577|Lansing Avenue Baptist Church|42.2980|-84.4139|baptist|4000 Lansing Ave|Jackson|MI|49202|(517) 783-3676|http://www.labcjackson.org/
+o24287218573008|First Baptist Church|42.8679|-84.9006|baptist|406 E Bridge St|Portland|MI|48875|(517) 647-7197|http://www.portlandfbc.org/
+o24398889059411|Mt Calvary house of prayer|42.2251|-84.3795||1217 E South St|Summit Twp|MI|49203|(517) 490-5580
+o244026519130221|ER NAZ|42.5350|-84.6349|nazarene|2225 S Michigan Rd|Eaton Rapids|MI|48827|(517) 663-1229|https://www.eatonrapids.church/
+o244366520199244|Fragrance Church|42.7442|-84.5130||1007 Kimberly Dr|Lansing|MI|48912|(517) 862-7072|http://fragrancechurch.com/
+o244740958678515|Immanuel Lutheran Church|42.2472|-84.4325|lutheran|1505 W Michigan Ave|Jackson|MI|49202|(517) 782-6081|http://www.immanueljackson.org/
+o244795361464207|Spring Arbor Church of the Nazarene|42.2191|-84.5636|nazarene|8200 King Rd|Spring Arbor|MI|49283|(517) 531-4421|http://www.springarbornaz.org/
+o245067619395617|Family Worship Center Church - Apostle Harvey Hester|42.7122|-84.5622||700 W Mt Hope Ave|Lansing|MI|48910|(517) 894-4087|https://youtube.com/channel/UCk12nTMK8IZYmiDN2t11rqQ
+o245874533959090|Berean Bible Baptist Church|42.2252|-84.4037|baptist|2104 Francis St|Summit Twp|MI|49204|(517) 879-8808
+o246871969120628|Riverview Church MSU Venue|42.7268|-84.4780||620 Farm Ln|East Lansing|MI|48824||http://rivchurch.com/msu
+o246966710359058|Follow Church|42.7464|-84.6803|nondenom|12406 Broadbent Rd|Lansing|MI|48917|(517) 622-3203|https://follow-church.com/
+o247967878919947|Light Mission Pentecotal Church Of Lansing|42.7362|-84.5257|pentecostal|240 Marshall St|Lansing|MI|48912|(844) 409-3220|http://www.pentecostalchurchl.com
+o248911730899725|Grace Freewill Baptist Church|42.2579|-84.7119|baptist|16680 W Michigan Ave|Parma Twp|MI|49224|(517) 629-6587|http://gracea2.org
+o249470451958925|Highest Praise Worship Center|42.4384|-84.1784||5107 S M 106|Stockbridge|MI|49285|(517) 851-7758|http://www.hpwcfamily.org/
+o250083737851551|First Congregational Church|42.5636|-84.8376|ucc|106 Bostwick St S|Charlotte|MI|48813|(517) 543-1310|http://uccCharlotte.org/
+o251670707218449|Perry Church of the Nazarene|42.8129|-84.2206|nazarene|3100 Ellsworth Rd|Perry|MI|48872|(517) 625-3400|http://www.perrynazarene.com/
+o252145444513552|St Mary's Church|42.8409|-84.1783||509 Main St|Morrice|MI|48857|(517) 625-4260|http://www.stmarymorrice.org/
+o25254565571877|Clinton Road Bible Baptist Church|42.3268|-84.4707|baptist|4401 Van Horn Rd|Jackson|MI|49201|(517) 937-5512|https://linktr.ee/crbbchurch
+o253480591462525|Cascades Baptist Church|42.2333|-84.4264|baptist|1012 W High St|Jackson|MI|49203|(517) 782-9497|http://www.cascadeschurch.com/
+o25455099288024|United Peoples Community Church|42.2308|-84.4004|nondenom|1500 Carl Breeding Wy|Jackson|MI|49203|(517) 787-1363|http://upcc.churchtrac.com/
+o254870589114984|Calvary Baptist Church|42.2127|-84.3981|baptist|3301 Francis St|Jackson|MI|49203|(517) 782-6344|https://www.sbc.net/
+o254938916870975|Sunfield United Methodist Church, Sunfield, MI|42.7600|-84.9910|methodist|227 Logan St|Sunfield|MI|48890|(517) 566-8448|http://Find-a-Church.org/
+o255111066288681|All Saints Episcopal Church|42.1076|-84.2475|episcopal|151 N Main St|Brooklyn|MI|49230|(517) 592-2244|http://www.allsaintsbrooklyn.org
+o25523201074846|Amazing Grace Temple Apostolic Church|42.7002|-84.5643|pentecostal|808 Southland Ave|Lansing|MI|48910|(517) 574-2278
+o255364188579057|Gregory Community Church|42.4582|-84.0834|nondenom|126 Church St|Gregory|MI|48137|(734) 498-2591|http://www.gregorycc.org/
+o255471078113122|Pastor Jerome Edwards Sr. Ministries|42.7415|-84.6286||5568 W Saginaw Hwy|Lansing|MI|48917|(517) 894-2466|https://mychurch.biz/
+o255507046892690|Pittsburg United Methodist Church|42.8926|-84.2211|methodist|2960 W Grand River Rd|Owosso|MI|48867|(989) 634-5291|http://www.bmpumc.org
+o255584321778039|Fearless Faith Church Ministries|42.7458|-84.5683||1119 W Maple St|Lansing|MI|48915|(517) 367-0644
+o256252158398860|St. Joseph Shrine Brooklyn, MI|42.0578|-84.1704||8743 US Highway 12|Brooklyn|MI|49230|(517) 467-2183|https://www.stjosephbrooklynmi.com/
+o25687127382259|Parma Baptist Church|42.2586|-84.5908|baptist|10320 E Michigan Ave|Parma|MI|49269|(517) 531-3645
+o257040989219290|First Baptist Church Of Okemos|42.7174|-84.4234|baptist|4684 Marsh Rd|Okemos|MI|48864|(517) 349-2830
+o257052073370199|Pathway Community Church|42.3190|-84.4537|nondenom|5225 Clinton Rd|Jackson|MI|49201|(517) 784-5388|http://www.ourpathwayfamily.com
+o257221035519204|Shiawassee Harvest Church|42.9778|-84.1045||322 S Dutcher St|Corunna|MI|48817|(989) 743-4091
+o258327698571081|Imagine This Church|42.7557|-84.7422||215 N Bridge St|Grand Ledge|MI|48837|(517) 420-1464
+o259098401277743|St Matthew AME Church|42.7462|-84.5596|methodist|522 W Maple St|Lansing|MI|48906|(517) 482-5329
+o259146663992638|First Spiritualist Church|42.6885|-84.5447||611 Samantha Ave|Lansing|MI|48910|(517) 882-5188|http://www.lansingspirit.com/
+o259348628483009|Brookside United Methodist Church|42.2037|-84.4020|methodist|4000 Francis St|Jackson|MI|49203|(517) 782-5167|http://www.umc.org
+o259480304278620|Marshall United Methodist Church|42.2864|-84.9656|methodist|721 US Hwy 27 N|Marshall|MI|49068|(269) 781-5107|http://www.umcmarshall.org/
+o259491074002612|New Life Worship|42.1970|-84.3365||4532 Brooklyn Rd|Jackson|MI|49201|(517) 764-1307|http://www.newlifechurch.org
+o260040246642430|Calvary Baptist Church|42.5764|-84.8363|baptist|825 N Cochran Ave|Charlotte|MI|48813|(517) 543-4028|http://www.calvarycharlotte.org/
+o261613311671344|Crossroads Church and Ministries|42.2844|-84.9658||717 US Hwy 27 N|Marshall|MI|49068|(269) 781-9094|http://www.ccmonline.org/
+o261847584879923|St.Isaac of Nineveh Syriac Catholic Church -Lansing|42.7488|-84.5396|catholic|1314 Ballard St|Lansing|MI|48906|(248) 818-2886|https://en.wikipedia.org/wiki/Isaac_of_Nineveh
+o261988486057890|First Baptist Church|42.1001|-84.9856|baptist|914 N Main St|Tekonsha|MI|49092|(517) 767-3155|http://tekonshafbc.com/
+o263676720181990|Solid Rock Baptist Church|42.7063|-84.5387|baptist|2410 S Pennsylvania Ave|Lansing|MI|48910|(517) 367-8929|http://www.solidrockbaptist.com
+o263932337352128|Unity Spiritual Center of Lansing|42.6517|-84.5683||2395 S Washington Rd|Lansing|MI|48911|(517) 371-3010|https://mailchi.mp/8fc14b40e8b6/services-and-announcements-whats-new-at-unity-17979647
+o26498656347324|Dominion Ministries International Church|42.2295|-84.4131||260 W Euclid Ave|Jackson|MI|49203|(517) 392-1248
+o266660636647119|Crossroads Assembly of God|42.7562|-84.4382|pentecostal|2400 E Lake Lansing Rd|East Lansing|MI|48823|(517) 347-7778|https://crossroadsag.church/
+o267020689193398|St Paul's Episcopal Church|42.9792|-84.1178|episcopal|111 S Shiawassee St|Corunna|MI|48817|(989) 743-4190|http://stpaulskaty.org/
+o268385120183461|Apostolic Tabernacle|42.2631|-84.3567|pentecostal|526 Fairyland Ave|Jackson|MI|49202|(517) 764-4131|https://www.aljcmi.org/church.php
+o269353668412014|Calvary Baptist Church|42.9840|-84.1785|baptist|650 W South St|Owosso|MI|48867|(989) 723-6663|http://cbcowosso.org/
+o269741583916254|St Stanislaus Kostka|42.2464|-84.3846|catholic|608 S Elm Ave|Jackson|MI|49203|(517) 784-0551|http://www.ststanislauskostkajackson.catholicweb.com
+o271046169312483|Church of the Nazarene|42.8569|-84.8868|nazarene|9466 Cutler Rd|Portland|MI|48875|(517) 647-6578|https://www.nazarene.org/
+o271250589933835|Pilgrim Rest Baptist Church|42.6815|-84.5828|baptist|5200 Pleasant Grove Rd|Lansing|MI|48911|(517) 882-8012
+o271892281642376|Bethesda Church of God In Christ|42.2308|-84.3974|pentecostal|1500 Merriman St|Jackson|MI|49203|(517) 784-1720|https://bethesda-church-of-god-in-christ.hub.biz/
+o2727210405770|First Presbyterian Church of Concord|42.1779|-84.6437|presbyterian|201 Hanover St|Concord|MI|49237|(517) 524-8914|https://first-presbyterian-church-of-concord.square.site/
+o272938222300973|Liberty Church|42.7514|-84.7658||12745 Georgia Ave|Grand Ledge|MI|48837|(517) 627-9434|http://www.libertyupc.org/
+o273174112340623|Owosso Church of God - Seventh Day|42.9322|-84.2278|pentecostal|4150 S M-52|Owosso|MI|48867|(989) 725-2251|http://cog7owosso.com/
+o273430540087337|St Paul Lutheran Church|42.2387|-84.7652|lutheran|100 Luther Blvd|Albion|MI|49224|(517) 629-8379|http://www.stpaulalbion.org/
+o274725475945272|Faith Baptist Church|42.2962|-84.0964|baptist|4030 Kalmbach Rd|Chelsea|MI|48118|(734) 433-1356|http://fbcchelsea.org/
+o275010548070454|Rivertree Community Church|42.2871|-84.4127|nondenom|3113 Lansing Ave|Jackson|MI|49202|(517) 395-4127|http://www.rivertree.church/
+o275323052129093|Apostolic Bible Church|42.7303|-84.6007|pentecostal|360 Clement Rd|Lansing|MI|48917|(517) 484-6490|http://abclansing.com/
+o275926162286200|The Light House Chapel|42.7639|-84.5720||1501 Windsor St|Lansing|MI|48906|(517) 712-2622|https://www.zeffy.com/en-US/donation-form/raise-the-roof-7
+o275958096301117|City Church|42.6633|-84.5932||6228 Bishop Rd|Lansing|MI|48911|(517) 887-2717|https://citychurchlansing.org/
+o276314492599582|First Baptist Church of Jackson|42.2462|-84.4086|baptist|201 S Jackson St|Jackson|MI|49201|(517) 784-3151
+o276322380670357|Apostolic Outreach Center|42.2568|-84.4367|pentecostal|807 Longfellow Ave|Blackman Twp|MI|49202|(517) 787-6030
+o277068229314233|Dimondale United Methodist Church|42.6665|-84.6430|methodist|6801 Creyts Rd|Dimondale|MI|48821|(517) 646-0641|https://umcdimondale.org
+o277590253346199|St. Luke Lutheran Church|42.7328|-84.5385|lutheran|122 S Pennsylvania Ave|Lansing|MI|48912|(517) 482-2252|http://www.christlansing.com
+o278011272561382|University Christian Church|42.7346|-84.4619||310 N Hagadorn Rd|East Lansing|MI|48823|(517) 332-5193|http://www.universitychristianwired.com
+o278145284640544|Pentecostals of East Lansing|42.7801|-84.4843|pentecostal|16262 Chandler Rd|East Lansing|MI|48823|(517) 337-7635|http://pentecostalel.com/
+o27861858889785|Weavers Of The Web, Atc|42.7429|-84.5485||809 Center St Ste 7a|Lansing|MI|48906|(517) 657-5800|http://www.weaversoftheweb.org
+o278716930714054|First Baptist Church Of Bancroft|42.8796|-84.0645|baptist|406 Grand River Rd|Bancroft|MI|48414|(989) 634-5943
+o278897266859984|Four Winds Christian Fellowship|42.2708|-84.9562||310 E Green St|Marshall|MI|49068|(269) 781-2359|http://www.fourwindschristianfellowship.com
+o278938804770044|Compass Church|42.5824|-84.5436||5000 W Columbia Rd|Aurelius Twp|MI|48854|(517) 898-4862|http://compasschristians.com/
+o279058098671168|House of Prayer PCG|42.2613|-84.4395|pentecostal|1056 Bryant Ave|Jackson|MI|49202|(517) 745-1265|http://www.houseofprayerpcg.org/
+o280135039901204|Bethel Baptist Church|42.2459|-84.7603|baptist|523 Washington St|Albion|MI|49224|(517) 629-9022|http://bethelonline.org/
+o28014157694124|Hope Lutheran Church|42.8425|-84.8661|lutheran|10521 E Grand River Ave|Portland|MI|48875|(517) 647-1910|http://www.hopeportlandmi.org
+o280749903654174|House of Prayer|42.7942|-84.3643||9974 E M-78|Haslett|MI|48840|(517) 339-6530|http://www.houseofprayerhaslett.com/
+o281004632360651|Hillside United Methodist Church|42.1162|-84.5188|methodist|6100 Folks Rd|Horton|MI|49246|(517) 563-2835|https://www.hillsideunitedmethodist.com/
+o281191824551547|Found Church Ministries|42.2766|-84.3190||5549 Ann Arbor Rd|Jackson|MI|49201
+o281288269635807|Christ Lutheran Church|42.2361|-84.3368|lutheran|4250 Page Ave|Michigan Center|MI|49254|(517) 764-3101|http://www.clcmc.org/
+o281355540934690|First Baptist Church|42.6790|-84.2843|baptist|3185 N Williamston Rd|Williamston|MI|48895|(517) 655-2139|https://firstbaptistlifeblog.wordpress.com/contact
+o2814598638001|Bancroft United Methodist Church|42.8757|-84.0635|methodist|101 S Beach St|Bancroft|MI|48414|(989) 634-5291|http://www.bmpumc.org
+o29103518110323|Mission Driven Churches|42.7144|-84.4618|baptist|4578 S Hagadorn Rd|East Lansing|MI|48823|(517) 332-3594|http://www.MissionDrivenChurches.org/
+o29245096333026|Community Faith Church|42.6545|-84.5355||4801 E Willoughby Rd|Delhi Twp|MI|48842|(517) 709-3248|http://www.cfcholt.com/
+o30701801808786|Spirit of Peace Church of the Brethren|42.7215|-84.4947|mennonite|1118 S Harrison Rd|East Lansing|MI|48823|(517) 394-7693|http://www.lansingcob.org/
+o30877040510975|Our Savior Lutheran Church|42.8334|-84.2254|lutheran|3333 W Britton Rd|Perry|MI|48872|(517) 625-3870|https://oursaviorperry.wixsite.com/osp2024
+o31067675538221|City Harvest Church|42.7404|-84.6378||402 Haven St|Eaton Rapids|MI|48827|(517) 706-1200
+o32168958441636|The Redemption Center Church|42.6669|-84.5360||7759 Fenkell St|Detroit|MI|48238|(313) 360-6021
+o32236105364905|New Faith Church of the Nazarene|42.5623|-84.8332|nazarene|302 E Lovett St|Charlotte|MI|48813|(517) 719-3862|http://newfaithnaz.org/
+o32821220546340|St James Lutheran Church|42.1984|-84.4370|lutheran|4425 S Jackson Rd|Jackson|MI|49201|(517) 782-8297|https://www.stjamesmontague.com
+o33214782725645|Build Them On The Rock Ministries|42.2439|-84.7495||305 E Porter St|Albion|MI|49224|(517) 465-7055
+o3343841002650|Mt Calvary Baptist Church|42.2552|-84.7660|baptist|1200 State St|Albion|MI|49224|(517) 629-5911|https://www.mtcalvarybaptistchurch.org
+o35010493954282|Unity Spiritual Center of Lansing|42.7313|-84.5332||230 S Holmes St|Lansing|MI|48912|(517) 371-3010|http://www.unitylansing.org
+o35965845300308|Sanctuary Gate Church|42.9688|-84.5656||2265 W Parks Rd Lot 426|Saint Johns|MI|48879|(517) 980-6603
+o36250738307435|Solid Rock Church of Brooklyn|42.1068|-84.2503||124 Julian St|Brooklyn|MI|49230|(517) 456-9600|http://www.srcbrooklyn.org/
+o37114111378548|All In One Outreach COGIC|42.7349|-84.5566|pentecostal|322 W Ottawa St|Lansing|MI|48933|(517) 925-8853|http://www.hopoc.webs.com/
+o37317616986269|Calvary Apostolic Church|42.2324|-84.5817|pentecostal|9009 McCain Rd|Parma|MI|49269|(517) 531-5308|http://www.cacop.net
+o37797903507517|Union Missionary Baptist Church|42.7283|-84.5684|baptist|500 S Martin Luther King Jr Blvd|Lansing|MI|48915|(517) 485-7705|http://www.umbcwebsite.org
+o38192538238134|Psalm 91 Church|42.7754|-84.4132||7501 Coleman Rd|Bath Twp|MI|48823|(517) 641-4935|http://www.Psalm91Church.org/
+o384978598893|New Living Christian Church|42.3354|-84.5462||1000 S Parma Rd|Parma|MI|49269||http://www.newlivingchristianchurch.com/
+o39588466979400|Michop|42.7349|-84.5566||322 W Ottawa St|Lansing|MI|48933|(517) 775-1637|http://www.MICHOP.org/
+o40223898411142|Trinity Episcopal Church|42.2732|-84.9588|episcopal|101 E Mansion St|Marshall|MI|49068|(269) 781-7881|http://trinityofmarshall.org/
+o40636654991144|Iglesia de Dios Casa de Restauración|42.6630|-84.5922||6228 Bishop Rd|Lansing|MI|48911|||||es
+o40700317610202|Jackson Church Of God|42.2430|-84.4607|pentecostal|565 Robinson Rd|Jackson|MI|49203|(517) 784-1829|https://churchofgodjacksonmichigan.com
+o40765729907833|The House of Restoration|42.1273|-84.5152|pentecostal|9229 Moscow Rd|Horton|MI|49246
+o4094392607307|Leggett Chapel AME Zion Church|42.2537|-84.7619|methodist|806 N Albion St|Albion|MI|49224|(517) 629-9722|http://www.churchfinder.com/churches/mi/albion/leggett-chapel-ame-zion-church
+o41142589745593|Spirit of Christ Vineyard|42.7740|-84.4011|nondenom|8170 Coleman Rd|Haslett|MI|48840|(517) 339-7052|http://SOCV.church/
+o41790841257731|Union Church - United Church of Christ - Tekonsha, MI|42.0954|-84.9877|ucc|206 W Randall St|Tekonsha|MI|49092|(517) 767-4199
+o42154497060546|Sandstone Congregational Church|42.2496|-84.5182|ucc|710 S Sandstone Rd|Jackson|MI|49201|(517) 750-4245|http://sandstonechurch.org/
+o42470727392371|Christ's Kingdom Ministries|42.2473|-84.3843||501 S Elm Ave|Jackson|MI|49203|(517) 879-5680
+o42576468899382|Grass Lake Assembly of God Church|42.2762|-84.2047|pentecostal|2900 Mt Hope Rd|Grass Lake|MI|49240|(517) 522-4088|http://www.GrassLakeAssembly.org/
+o42704198676928|Lewis Chapel Church|42.2446|-84.7605|episcopal|522 W Center St|Albion|MI|49224|(517) 629-3510|http://albionwmslewischapelame.blogspot.com
+o42972010948582|Family Worship Center|42.2631|-84.2037||1901 Mount Hope Rd|Grass Lake|MI|49240|(517) 522-4062|http://grasslakefwc.org/
+o43354888760003|New Directions Healing Ministries|42.6733|-84.5417||5802 Orchard Ct|Lansing|MI|48911|(517) 763-2581
+o43624230569203|Saint James Episcapol|42.2375|-84.7569|episcopal|311 Irwin Ave|Albion|MI|49224|(517) 629-0059|http://www.stjamesalbion.org/
+o43732779128669|The BEACON Church|42.1770|-84.5026||6000 Reynolds Rd|Jackson|MI|49201|(517) 937-0234|http://www.mybeaconchurch.org/
+o44177393995036|Greater Harvest New Testament Church|42.6833|-84.5785||1936 W Jolly Rd|Lansing|MI|48910|(517) 272-4911|http://greaterharvestnewtestament.org/
+o4429959972796|Trinity United Methodist Church|42.2309|-84.4180|methodist|1508 Greenwood Ave|Jackson|MI|49203|(517) 782-7937|https://www.jacksontrinity.com/
+o44550438186427|Vernon United Methodist Church|42.9390|-84.0305|methodist|202 E Main St|Vernon|MI|48476|(989) 288-4187|https://www.facebook.com/durandarealoavesandfishes
+o46803940187904|Jackson Seventh-day Adventist Church|42.2769|-84.4644|adventist|3600 County Farm Rd|Jackson|MI|49201|(517) 784-2957|http://www.jacksonsdachurch.org/
+o47540031406689|Hutchins Mark W|42.9081|-84.0658||4915 Mill Rd|Bancroft|MI|48414|(989) 634-5943
+o47763383105881|Mt Hope Community Church|42.2747|-84.4173|nondenom|562 Shirley Dr|Jackson|MI|49202|(517) 782-2273
+o48276217173382|Somerset Free Methodist Church|42.0417|-84.4333|methodist|12883 E Chicago Road|Jerome|MI|49282||https://share.google/0yIUqOuN5B4nPqtL2
+o48344171377693|Stream In The Desert Ministries|42.2546|-84.3793||145 N Gorham St|Jackson|MI|49202|(517) 784-7111
+o50539186918330|St. Joseph Tabernacle (The Love Church)|42.7362|-84.5256||240 Marshall St|Lansing|MI|48912|(313) 935-9970
+o51946990037498|Hillside Parsonage|42.1159|-84.5203||6094 Folks Rd|Horton|MI|49246|(517) 563-8920
+o53066331898844|Bible Methodist Church|42.1939|-84.3848|methodist|401 Comstock St|Jackson|MI|49203|(517) 465-3445|http://www.biblemethodist.org
+o53630020966318|St Luke Lutheran Church|42.7440|-84.3809|lutheran|5589 Van Atta Rd|Haslett|MI|48840|(517) 339-9119|http://www.KnowingJesus.org/
+o5414448116395|HOTL Jackson|42.3190|-84.4541||5225 Clinton Rd|Jackson|MI|49201|(517) 734-5388|https://linktr.ee/HOTL
+o54223805829395|Trinity Wesleyan Church|42.2391|-84.4647|methodist|620 Robinson Rd|Jackson|MI|49203||https://trinity-wesleyan.hub.biz
+o54405251255401|Church of the Spirits|42.4278|-84.1507||5339 Shepper Rd|Stockbridge|MI|49285
+o54482511254337|Gunnisonville United Methodist Church|42.8133|-84.5227|methodist|2031 Clark Rd|Bath|MI|48808|(517) 482-7987|https://gunnisonvilleumc.com/
+o54566439891365|University SDA Church|42.7353|-84.4779|adventist|504 Ann St|East Lansing|MI|48823|(517) 709-2042
+o54800952644705|Community Of Christ|42.5621|-84.8344||223 S Washington St|Charlotte|MI|48813|(517) 543-0003|http://www.cofchrist.org
+o54946728867317|Christ the King Reformed Church|42.5558|-84.8514|reformed|421 State St|Charlotte|MI|48813|(517) 588-9129|http://charlottereformed.org
+o55107938198487|Eaton Rapids Assembly of God|42.5270|-84.6441|pentecostal|2764 S Michigan Rd|Eaton Rapids|MI|48827|(517) 663-1377|https://www.erag.org/
+o56372520575648|Rives Church|42.3796|-84.4394||2800 W Berry Rd|Rives Junction|MI|49277|(517) 569-3457|https://www.riveschurch.org/
+o56911209727711|Impact Community Church|42.7533|-84.7458|nondenom|227 S Bridge St|Grand Ledge|MI|48837|(517) 622-3838|http://livetoimpact.com
+o56972843601895|Victory Apostolic Church|42.8081|-84.5563|pentecostal||Dewitt|MI
+o57208717598577|Graham Church|42.8052|-84.2992||7320 W Beard Rd|Perry|MI|48872|(517) 675-5401|http://www.grahamchurch.org/
+o57590870109147|Saint Gregory the Great Community|42.7015|-84.5615|catholic|3020 S Washington Ave|Lansing|MI|48910|(517) 574-4921
+o57608046329467|Faith Assembly of God|42.4226|-84.8365|pentecostal|9800 S Cochran Rd|Olivet|MI|49076|(517) 543-2719|http://www.faithagolivet.org/
+o5924067698958|Olivet Congregational Church|42.4426|-84.9231|ucc|125 College St|Olivet|MI|49076|(269) 749-2631|http://www.olivetcongregational.org/
+o59540065301794|Light of Liberty Bible Church|42.1243|-84.4624|nondenom|3220 Tygh Rd|Horton|MI|49246|(517) 563-0777|http://lightoflibertybc.org/
+o59814670150211|Eaton Rapids Community Christian Church|42.5304|-84.6391||2487 S Michigan Rd|Eaton Rapids|MI|48827|(517) 231-6773
+o59970679896718|Williams Chapel Original Church of God|42.7677|-84.5548|pentecostal|3330 Turner St|Lansing|MI|48906|(517) 484-1484
+o60589573911905|Fellowship Baptist Church|42.1395|-84.3601|baptist|3200 Reed Rd|Clarklake|MI|49234|(517) 740-6645|https://fbcclarklake.org/
+o6220276256208|Epic Community Church|42.8633|-84.8872|nondenom|1455 E Grand River Ave|Portland|MI|48875|(517) 647-7750|http://www.epic-community.org/
+o62301987798688|Woodland Church Marshall|42.2572|-84.9930||15510 A Dr N|Marshall|MI|49068|(269) 962-6644|https://mytt.ag/PBqhx3ns
+o62898854573058|City on a Hill Community Church|42.4473|-84.9229|nondenom|206 N Main St|Olivet|MI|49076|(269) 749-9334|http://www.chccmi.com/
+o64024153395397|New Hope Missionary Church|42.2123|-84.4364||1800 Park Rd|Jackson|MI|49203|(517) 782-0627|https://newhopejackson.com
+o6409854762120|The Chapel at Hawk Hollow|42.7946|-84.4733||15101 Hawk Hollow Dr E|Bath|MI|48808|(517) 641-4295|http://www.hawkhollow.com
+o64553958537679|Zion Evangelical Lutheran Church|42.6921|-84.5376|lutheran|4001 S Pennsylvania Ave|Lansing|MI|48910|(517) 882-0176|http://zionlansing.com/
+o6465720965526|Hope Alive|42.3118|-84.0289||337 Wilkinson St|Chelsea|MI|48118|(734) 709-0862|https://www.hopealivechurch.website
+o65288008690651|Southwest Church of the Nazarene|42.4495|-84.0933|nazarene|14555 Holmes Rd|Gregory|MI|48137|(734) 498-2682|http://www.nazarene.org
+o65326853509246|Higby Street Church of Christ|42.2418|-84.4321|churchofchrist|706 S Higby St|Jackson|MI|49203|(517) 784-5535|http://www.church-of-christ.org
+o65695880286209|Victory Manchester (Mosaic Church)|42.1432|-84.0405|baptist|419 S Macomb St|Manchester|MI|48158|(734) 428-7506|https://www.mosaica2.org/manchester
+o65759440038916|Saints Church of Jesus Christ|42.5667|-84.8355||125 E Stoddard St|Charlotte|MI|48813
+o66358775286915|Pittsburg United Methodist Church|42.8355|-84.2201|methodist||Perry|MI|||http://bmpumc.org/
+o67230327769378|South Church of the Nazarene|42.6971|-84.5567|nazarene|401 W Holmes Rd|Lansing|MI|48910|(517) 882-5775|http://www.southnaz.org/
+o6897231593981|City Of Zion Ministries|42.2671|-84.4340||1275 Wayne St|Jackson|MI|49202|(517) 789-7910
+o69788595803352|God's Worship Center Church|42.7433|-84.5727|||Lansing|MI|48915|(517) 898-3071
+o71451934105488|1208 Greenwood Free Methodist Church|42.2347|-84.4151|methodist|1208 Greenwood Ave|Jackson|MI|49203|(517) 962-5353|https://www.youtube.com/@1208GREENWOOD
+o71933957647135|St. John's Catholic Church|42.2549|-84.4235|catholic||Jackson|MI
+o7196879411324|Trinity Lutheran Church|42.4714|-84.0218|lutheran|5758 M-36|Putnam Twp|MI|48169|(734) 878-5977|http://www.trinitypinckney.org
+o7199633064198|Mind Body & Soul Ministries Outreach Center Bishop Nathaniel Thomas|42.6829|-84.5808||2045 W Jolly Rd|Lansing|MI|48911|(517) 974-1515
+o72083329174686|The Commons Church|42.7195|-84.4908|||East Lansing|MI
+o7209701890388|Charlotte Assembly of God|42.5512|-84.8175|pentecostal|1100 E Clinton Trl|Charlotte|MI|48813|(517) 543-0649|http://www.charlotteag.org/
+o72493689861300|Crusade For Christ Ministries|42.3242|-84.2101||6288 Mount Hope Rd|Grass Lake|MI|49240|(517) 522-4337
+o7321852514028|Central Chuch Of The Nazarene|42.7320|-84.5327|nazarene|1300 Eureka St|Lansing|MI|48912|(517) 485-3729|http://centralchurchofnazarene.placeweb.site
+o7377537705061|Haslett Community Church|42.7459|-84.3999|nondenom|1427 Haslett Rd|Haslett|MI|48840|(517) 339-8383|http://www.haslettcommunitychurch.org
+o75912249705634|Jackson Baptist Church|42.2480|-84.3652|baptist|540 S Dettman Rd|Jackson|MI|49203|(517) 748-9123
+o76130509941687|Grace and Truth Student Ministry|42.7340|-84.4989||1140 Michigan Ave|East Lansing|MI|48823||https://linktr.ee/graceandtruthmsu
+o76820830286077|Lily Missions Center|42.2480|-84.3909|baptist|1117 WG Wade Dr|Jackson|MI|49201|(517) 783-5568|http://www.lilymissionscenter.org/
+o77458017965506|Jesus Church|42.8466|-84.5424||11733 Old U.S. 27|Dewitt|MI|48820||https://www.jesuschurchmi.com/
+o78147692927085|Munith United Methodist Church|42.3922|-84.2507|methodist|102 7th St|Henrietta Twp|MI|49259|(517) 596-2410|http://www.umc.org/
+o78235595403725|Owosso Bible Church|42.6966|-84.5918|nondenom|10575 Krepps Rd|Dewitt|MI|48820||http://mtziononline.com
+o78513524204553|Cristo Rey Church|42.6689|-84.5551|catholic|201 W Miller Rd|Lansing|MI|48911|(517) 394-4639|http://www.cristoreychurch.org/
+o78532944040618|Church of Christ|42.2055|-84.4317|churchofchrist|1341 Horton Rd|Jackson|MI|49203|(517) 782-1760|https://hortonrdcofc.com/
+o78897691830916|St. John's United Church of Christ|42.2784|-84.1426|ucc|270 Bohne Rd|Grass Lake|MI|49240|(517) 522-5353|http://ucc.org
+o81321682286732|St Catherine Laboure Church|42.1678|-84.6418|catholic|211 Harmon St|Concord|MI|49237|(517) 524-7578|http://stcatherinelaboureconcord.org/
+o81900159205540|Tekonsha Area Church of God|42.0994|-84.9856|pentecostal|985 N Main St|Tekonsha|MI|49092|(517) 767-4660|https://tekonsha-area-church-of-god.hub.biz
+o81957214150561|Dansville Free Methodist Church|42.5557|-84.3045|methodist|1340 E Mason St|Dansville|MI|48819|(517) 623-0365|http://dansvillefmc.com
+o82652902679082|Heeney rd Baptist Church|42.4498|-84.2571|baptist|2510 Heeney Rd|Stockbridge|MI|49285|(517) 565-3121
+o82737901616099|Laingsburg Church of the Nazarene|42.8885|-84.3470|nazarene|504 E Grand River Rd|Laingsburg|MI|48848|(517) 651-5595|http://laingsburg.org
+o82868057313528|GracePoint Church|42.2700|-84.9767||924 W Hanover St|Marshall|MI|49068|(269) 209-0282|http://www.gracepointmarshall.com/
+o8309109389311|Macedonia Missionary Baptist Church|42.2544|-84.7602|baptist|1010 Chauncey St|Albion|MI|49224|(517) 629-2818|http://www.macedoniambcalbion.org/
+o83210280579445|First Baptist Church of Owosso|42.9997|-84.1715|baptist|114 W Mason St|Owosso|MI|48867|(989) 723-1670|http://www.fbcowosso.org/
+o8329581248786|Mount Hope Church Corunna|42.9780|-84.1181||220 S Shiawassee St|Corunna|MI|48817|(989) 743-4900|http://www.mounthopecorunna.com/
+o83575372478125|Church of the Nazarene|42.6886|-84.2770|nazarene|518 High St|Williamston|MI|48895|(517) 655-2767|http://www.nazarene.org/
+o83813806683934|Arbor Grove Congregational Church|42.2327|-84.4463|ucc|2621 McCain Rd|Jackson|MI|49203|(517) 784-4824|http://www.arborgrovechurch.org/
+o84084124926512|Grace Tabernacle Baptist Church|42.7480|-84.5760|baptist|1819 W Willow St|Lansing|MI|48915|(517) 487-6047
+o84308964687465|West Lansing Church of God|42.7250|-84.5746|pentecostal|819 West St|Lansing|MI|48915|(517) 482-8104|https://www.westlansingchurch.com
+o85075627637854|House of Glory International|42.6947|-84.6040||3700 S Waverly Rd Ste H|Lansing|MI|48911
+o86553196462488|Webberville Church of Christ|42.6695|-84.1751|churchofchrist|340 N Summit St|Webberville|MI|48892|(517) 521-3219
+o86938862525313|St. Katherine's Episcopal Church|42.7174|-84.3618|episcopal|4650 Meridian Rd|Williamston|MI|48895|(517) 349-4120
+o87060032877141|New Community Tabernacle Church|42.6842|-84.5754||1726 W Jolly Rd|Lansing|MI|48910|(517) 394-8109
+o87195046177700|Unadilla Presbyterian Church|42.4293|-84.0602|presbyterian|20175 Williamsville Rd|Gregory|MI|48137|(517) 851-7296|http://www.pcusa.org
+o87621701552832|The Hub|42.2387|-84.4363||1825 Spring Arbor Rd|Jackson|MI|49203|(517) 917-0485|http://www.hubjackson.org
+o87800315508234|Mason First Presbyterian Church|42.5806|-84.4417|presbyterian|131 E Maple St|Mason|MI|48854|(517) 676-9333|http://www.masonpresbyterian.org/
+o8803313815876|South Jackson Community Church|42.1605|-84.4284|nondenom|1024 W Kimmel Rd|Jackson|MI|49201|(517) 784-1459|http://www.southjacksoncommunitychurch.org
+o88580500146965|Lakeland Trails Baptist Church|42.4701|-84.0260|baptist|5989 M-36|Putnam Twp|MI|48169|(734) 878-9431
+o88745220530460|Element Church|42.7317|-84.4934||219 S Harrison Rd|East Lansing|MI|48823|(517) 614-7646|http://theelement.church/
+o88868887331839|Morning Star Church of God in Christ|42.7202|-84.5252|pentecostal|1226 Leslie St|Lansing|MI|48912|(517) 485-0229
+o88894835000466|Wildfire Ministries|42.8398|-84.1323||10624 S State Rd|Morrice|MI|48857|(248) 508-1092|http://wildfireministriesusa.com/
+o89558551410252|Congregational United Church of Christ|42.4513|-84.4331|ucc|114 W Bellevue St|Leslie|MI|49251|(517) 589-5130|http://www.leslieucc.com
+o90644383339010|New Creation Church|42.9871|-84.1478||1800 Corunna Ave|Owosso|MI|48867|(989) 723-8118|http://www.ncconline.com/
+o9149600194701|Westwinds Church|42.2348|-84.4638||1000 Robinson Rd|Jackson|MI|49203|(517) 750-1111|http://westwinds.org/
+o91740636249854|New Home Missionary Baptist|42.6999|-84.5820|baptist|3133 Pleasant Grove Rd|Lansing|MI|48910|(517) 882-0300|http://www.newhomelansing.org/
+o91926194940201|Calvary Apostolic Church|42.2282|-84.4126|pentecostal|260 W Prospect St|Jackson|MI|49203|(888) 233-4816|http://www.cacjxn.net/
+o92505344374539|Northeast Missionary Church|42.2629|-84.3938||903 Virginia St|Jackson|MI|49202|(517) 782-9221|http://www.churchfinder.com/churches/mi/jackson/northeast-missionary-church
+o92824263281465|Agape Christian Church|42.7644|-84.5560||3021 Turner St|Lansing|MI|48906|(517) 394-2663|http://www.agape4u.org/
+o93504390239300|Muir Church of Christ|42.9997|-84.9411|churchofchrist|138 E Garden|Muir|MI|48860|(989) 855-2029|http://fcclife.me/
+o93518188751340|Memorial Lutheran Church|42.6878|-84.2979|lutheran|1022 W Grand River Ave|Williamston|MI|48895|(517) 655-2294|http://www.memorialwilliamston.org/
+o93758141065323|Word of Life Grand Ledge|42.7572|-84.8178||13130 Benton Rd|Grand Ledge|MI|48837|(517) 507-0165|https://www.youtube.com/@wordoflifegrandledge8031
+o96368992956134|Good Shepherd|42.6834|-84.6088|baptist|11715 W Jolly Rd|Lansing|MI|48911|(517) 393-7242|https://www.sbc.net/
+o96609352726262|Thrive Church|42.4793|-84.6616|methodist|6044 S Clinton Trl|Eaton Rapids|MI|48827|(517) 663-3154|http://eatonrapidschurch.com
+o97976564269557|Believers Christian Church|42.7964|-84.7373||10837 W Grand River Hwy|Grand Ledge|MI|48837|(517) 622-0719|http://www.believerschristianchurch.com/
+o99912723803290|Church of God|42.2257|-84.4054|pentecostal|140 W South St|Jackson|MI|49203|(517) 782-1431|https://www.youtube.com/@ChurchofGodJacksonMi
+r10555506|All Saints Episcopal Church|42.7423|-84.4825|episcopal|800 Abbot Rd|East Lansing|MI|48823|(517) 351-7160|http://www.allsaintseastlansing.org/
+r11956418|Grace Lutheran Church|42.7397|-84.5669|lutheran|528 N Martin Luther King Jr Blvd|Lansing|MI|48915|(517) 372-5830|http://www.gracelutheranlansing.org/
+r13343427|First Church - Christ Scientist|42.7330|-84.4746|other|709 Grand River Avenue|East Lansing|MI|48823|(517) 324-5709|https://www.csmonitor.com/
+r15458937|First United Methodist Church|42.6593|-84.0715|methodist|201 South 2nd Street|Fowlerville|MI|48836|(517) 223-8824|http://www.fowlervillefumc.org/
 r17881797|River Terrace Church|42.7227|-84.4610||1509 River Terrace Drive|East Lansing|MI|48823|(517) 351-9059|https://riverterrace.org|Mo-Th 09:00-14:00
 r17881798|Crossway Multinational Church|42.7224|-84.4615||4828 South Hagadorn Road|East Lansing|MI|48823|(517) 917-0498|https://www.crosswaymchurch.org|Su 10:00
-r19128188|Faith Community Church|42.8075|-84.3130|nondenom||East Lansing|MI||(517) 675-1567|https://wearefaithcommunitychurch.weebly.com|Su 10:00
-r7945340|First United Methodist Church|42.3169|-84.0189|methodist|128 Park Street|Chelsea|MI|||https://chelseaumc.org/
+r19128188|Faith Community Church|42.8075|-84.3130|nondenom|12821 Warner Rd|East Lansing|MI|48872|(517) 675-1567|https://wearefaithcommunitychurch.weebly.com|Su 10:00
+r7945340|First United Methodist Church|42.3169|-84.0189|methodist|128 Park Street|Chelsea|MI|48118|(734) 475-8119|https://chelseaumc.org/
 w1007130814|Grace International Outreach Church|42.7544|-84.5361|nondenom|1901 Massachusetts Avenue|Lansing|MI|48906|(517) 580-4133|https://www.graceinternational.us|Su 10:00 "Christian Education"; Su 11:30 "Worship Service"; We 18:30 "Bible Study"
 w1007137486|Soul Winning for the Lord Outreach Ministries|42.7534|-84.5375||1717 New York Avenue|Lansing|MI|48906|||Th 19:00 "Bible Study"; Su 10:15 "Sunday School", 12:15 "Worship"
 w1007141643|Lively Faith Temple|42.7518|-84.5336|pentecostal|1601 Illinois Avenue|Lansing|MI|48906|||Su 12:00 open "Sunday Service"
-w1007787962|New Hope Church|42.7658|-84.4314||2170 Saginaw Street|East Lansing|MI|48823
-w1011565014|Memoral Building;Promise Assembly of God|42.8415|-84.5712|pentecostal|206 West Washington Street|DeWitt|MI||(517) 281-1272|https://www.promiseag.org/|We 07:00;Su 10:30
-w1014093536|Lake Lansing Church|42.7546|-84.4269|||Haslett|MI
-w1015709150|Bible Church|42.2307|-84.3257|nondenom|150 Broad Street|Michigan Center|MI|49254
-w1085816485|Covenant Life Community Church|42.7441|-84.5224|nondenom|2001 East Grand River Avenue|Lansing|MI|48912||https://clcclansing.com|Su 10:30
+w1007787962|New Hope Church|42.7658|-84.4314||2170 Saginaw Street|East Lansing|MI|48823|(517) 339-9000|https://linkin.bio/nhchurchbiblical
+w1011565014|Memoral Building;Promise Assembly of God|42.8415|-84.5712|pentecostal|206 West Washington Street|DeWitt|MI|48820|(517) 281-1272|https://www.promiseag.org/|We 07:00;Su 10:30
+w1014093536|Lake Lansing Church|42.7546|-84.4269|baptist|5960 Okemos Rd|Haslett|MI|48823|(517) 332-0864|http://www.lakelansingbaptist.org/
+w1015709150|Bible Church|42.2307|-84.3257|nondenom|150 Broad Street|Michigan Center|MI|49254|(517) 764-2504|http://www.micenterbible.org/
+w1085816485|Covenant Life Community Church|42.7441|-84.5224|nondenom|2001 East Grand River Avenue|Lansing|MI|48912|(517) 485-2488|https://clcclansing.com|Su 10:30
 w109964524|Saint Andrew Orthodox Church|42.7473|-84.4607|orthodox|1216 Greencrest Avenue|East Lansing|MI|48823|(517) 351-4627|https://www.standreworthodoxchurch.us/
-w1142320129|St. John Lutheran Church|42.6599|-84.0669|lutheran|132 South Benjamin Street|Fowlerville|MI|48836
-w1144350709|St. Agnes Catholic Church|42.6620|-84.0612|catholic|855 East Grand River Avenue|Fowlerville|MI|48836
-w1152643184|First Baptist Church of Eaton Rapids|42.4931|-84.6567|baptist|9220 Kinneville Road|Eaton Rapids|MI|48827||https://fbcofer.org/
-w1208313894|Community Baptist Church|42.1585|-84.1819|baptist||Norvell|MI|||||w
-w1311344218|Countryside Bible Church|42.0433|-84.6268|other|1651 E. Litchfield Road|Jonesville|MI|49250|(517) 849-9338||Su 09:00,10:45
+w1142320129|St. John Lutheran Church|42.6599|-84.0669|lutheran|132 South Benjamin Street|Fowlerville|MI|48836|(517) 223-9108|http://www.stjohnsfowlerville.org/
+w1144350709|St. Agnes Catholic Church|42.6620|-84.0612|catholic|855 East Grand River Avenue|Fowlerville|MI|48836|(517) 223-8684|https://www.stagnesmi.com/
+w1152643184|First Baptist Church of Eaton Rapids|42.4931|-84.6567|baptist|9220 Kinneville Road|Eaton Rapids|MI|48827|(517) 663-5451|https://fbcofer.org/
+w1208313894|Community Baptist Church|42.1585|-84.1819|baptist|204 E Commercial Dr|Norvell|MI|49263|(517) 536-8919|http://www.jacksonmich.com||w
+w1311344218|Countryside Bible Church|42.0433|-84.6268|other|1651 E. Litchfield Road|Jonesville|MI|49250|(517) 849-9338|http://www.cbcjonesville.org/|Su 09:00,10:45
 w1356602356|St. John's United Church of Christ|42.2410|-84.4052|ucc|801 South Mechanic Street|Jackson|MI|49203|(517) 784-7580|https://partnership.place|Su 10:00-12:00|w
 w1449907782|Saint Demetrius Orthodox Church|42.2835|-84.3679|orthodox|3043 Seymour Road|Jackson|MI|49201|(517) 784-0116|https://www.stdemetrius.com/|Su 09:30
 w1451006447|Holy Ascension Orthodox Church|42.2549|-84.7660|orthodox|810 Austin Avenue|Albion|MI|49224|(517) 629-6345|https://orthodoxchurchalbion.org/|Su 10:00
 w1454300266|St. Romanos Orthodox Hermitage|42.6825|-84.2832|orthodox|804 South Putnam Street|Williamston|MI|48895||https://stromanos.org/|Su 08:50
-w150404959|Litchfield Congregational Church|42.0458|-84.7579|ucc||Litchfield|MI
-w150405143|First Baptist Church|42.0445|-84.7424|baptist||Litchfield|MI
+w150404959|Litchfield Congregational Church|42.0458|-84.7579|ucc|203 N Chicago St|Litchfield|MI|49252|(517) 542-3674
+w150405143|First Baptist Church|42.0445|-84.7424|baptist|6630 W Litchfield Rd|Litchfield|MI|49252|(517) 542-3388|https://bio.site/litchfieldfbc
 w150405893|Litchfield United Methodist Church|42.0458|-84.7595|methodist||Litchfield|MI
 w1582205950|Redeemer United Methodist Church|42.8140|-84.5911|methodist|13980 Schavey Road|Dewitt|MI|48820|(517) 669-3430|https://www.myredeemer.church/|Su 08:15
 w1597025623|Tabernacle|42.2770|-84.2140|pentecostal||Grass Lake|MI
-w171389335|Christ Apostolic Church|42.2487|-84.7534|pentecostal||Albion|MI
-w171553101|First United Methodist Church|42.2464|-84.7451|methodist||Albion|MI
-w185326031|Salem United Church of Christ|42.2498|-84.7539|ucc||Albion|MI
+w171389335|Christ Apostolic Church|42.2487|-84.7534|pentecostal|501 N Superior St|Albion|MI|49224|(517) 629-6857|http://www.cacalbion.org/
+w171553101|First United Methodist Church|42.2464|-84.7451|methodist|600 E Michigan Ave|Albion|MI|49224|(517) 629-9425|http://albionfirst.org/
+w185326031|Salem United Church of Christ|42.2498|-84.7539|ucc|113 W Pine St|Albion|MI|49224|(517) 629-6355|http://www.ucc.org
 w186211250|Church of the Nazarene|42.2522|-84.7247|nazarene||Albion|MI
-w232497293|Mt. Hope Church in the City|42.7384|-84.5567||319 West Genesee Street|Lansing|MI|48933
-w256791232|Emanuel United Church of Christ|42.1483|-84.0434|ucc||Manchester|MI
-w256791233|St. Mary's|42.1489|-84.0426|catholic||Manchester|MI
-w256791237|Manchester United Methodist Church|42.1556|-84.0400|methodist||Manchester|MI
+w232497293|Mt. Hope Church in the City|42.7384|-84.5567||319 West Genesee Street|Lansing|MI|48933|(517) 371-4838|http://lansingcitc.org
+w256791232|Emanuel United Church of Christ|42.1483|-84.0434|ucc|324 W Main St|Manchester|MI|48158|(734) 428-8359|http://www.emanuelucc.org/
+w256791233|St. Mary's|42.1489|-84.0426|catholic|210 W Main St|Manchester|MI|48158|(734) 428-8811|http://www.stmarymanchester.org/
+w256791237|Manchester United Methodist Church|42.1556|-84.0400|methodist|501 Ann Arbor St|Manchester|MI|48158|(734) 428-8495|http://www.manchesterumchurch.org/
 w259222791|University Reformed Church|42.7433|-84.4531|reformed|841 Timberlane Street|East Lansing|MI|48823|(517) 351-6810|https://www.universityreformedchurch.org/|Su 09:15, 11:00, 18:00|w
-w259258978|Oneida Gospel Church|42.6972|-84.7782|nondenom||Grand Ledge|MI||(517) 627-8685|https://www.oneidagospel.org/
-w259758003|Trinity Episcopal Church|42.7526|-84.7447|episcopal|201 East Jefferson Street|Grand Ledge|MI|48837
-w259802153|Immanuel Lutheran Church|42.7436|-84.7391|lutheran|517 South Clinton Street|Grand Ledge|MI|48837
+w259258978|Oneida Gospel Church|42.6972|-84.7782|nondenom|3048 E Strange Hwy|Grand Ledge|MI|48837|(517) 627-8685|https://www.oneidagospel.org/
+w259758003|Trinity Episcopal Church|42.7526|-84.7447|episcopal|201 East Jefferson Street|Grand Ledge|MI|48837|(517) 627-6287|http://www.trinitypeople.org/
+w259802153|Immanuel Lutheran Church|42.7436|-84.7391|lutheran|517 South Clinton Street|Grand Ledge|MI|48837|(517) 627-6310|http://immanuel-gl.org/
 w259806089|First Congregational United Church of Christ|42.7413|-84.7513|ucc|210 West Saginaw Highway|Grand Ledge|MI|48837|(517) 627-2336|https://grandledgeucc.org/
 w260004953|Good Shepherd Lutheran Church|42.7415|-84.6529|lutheran|7000 West Saginaw Highway|Lansing|MI|48917|(517) 321-6100|https://gslansing.org
-w260115548|First United Methodist Church|42.7530|-84.7484|methodist|912 East Scott Street|Grand Ledge|MI|48837
+w260115548|First United Methodist Church|42.7530|-84.7484|methodist|912 East Scott Street|Grand Ledge|MI|48837|(517) 627-3256|http://www.grandledgefirstumc.org/
 w264631352|Our Savior Lutheran Church and School|42.7258|-84.6826|lutheran|7910 Saint Joseph Highway|Lansing|MI|48917||http://www.oursaviorchurch.org/school/school.htm
-w272060813|Church of the Resurrection|42.7339|-84.5288|catholic|1505 East Michigan Avenue|Lansing|MI|48912||https://www.corlansing.org/|Su 08:30,11:00,17:00 "Mass"; Mo 08:15 "Mass"; We 18:00 "Mass"; Th-Fr 08:15 "Mass"; Sa 08:15,17:00 "Mass"; We 18:30-19:30 "Confession"; Th 07:45-08:05 "Confessio
-w295564289|People's Church|42.7359|-84.4856||200 West Grand River Avenue|East Lansing|MI|48823||https://www.thepeopleschurch.com/
+w272060813|Church of the Resurrection|42.7339|-84.5288|catholic|1505 East Michigan Avenue|Lansing|MI|48912|(517) 482-4749|https://www.corlansing.org/|Su 08:30,11:00,17:00 "Mass"; Mo 08:15 "Mass"; We 18:00 "Mass"; Th-Fr 08:15 "Mass"; Sa 08:15,17:00 "Mass"; We 18:30-19:30 "Confession"; Th 07:45-08:05 "Confessio
+w295564289|People's Church|42.7359|-84.4856||200 West Grand River Avenue|East Lansing|MI|48823|(517) 332-5073|https://www.thepeopleschurch.com/
 w295567799|Martin Luther Chapel|42.7380|-84.4834|lutheran|444 Abbot Road|East Lansing|MI|48823|(517) 332-0778|https://martinlutherchapel.org/
-w297226525|Sharon United Methodist Church|42.1918|-84.0327|methodist||Sharon Township|MI
+w297226525|Sharon United Methodist Church|42.1918|-84.0327|methodist|19980 W Pleasant Lake Rd|Sharon Township|MI|48158|(734) 428-0996|https://www.sharongmchurch.org/
 w308985962|South Church|42.7186|-84.6247||5250 Cornerstone Dr|Lansing|MI|48917|(517) 322-2000|https://southlife.org/about-us||w
 w327122354|Emanuel First Lutheran|42.7453|-84.5546|lutheran|101 North Capitol Avenue|Lansing|MI||(517) 485-4118|https://emanuelfirst.org/
-w338018466|Friendship House of Prayer Baptist Church|42.6902|-84.6022|baptist|4301 South Waverly Road|Lansing|MI||(517) 882-0661|http://www.youtube.com/@friendshiphouseofprayerbap6466|Su 10:00|w
-w339463784|LifeWay Community Church|42.7110|-84.5767|baptist|2010 Boston Boulevard|Lansing|MI||(517) 484-4446|http://www.facebook.com/LifeWay.Lansing|Su 11:00|w
-w340441646|Eliezer Temple Church|42.6825|-84.6010||3637 West Jolly Road|Lansing|MI||(517) 394-2544||Su 11:30
-w340441650|Shiloh Baptist Church|42.6814|-84.6026|baptist|5225 South Waverly Road|Lansing|MI||(517) 887-7557
+w338018466|Friendship House of Prayer Baptist Church|42.6902|-84.6022|baptist|4301 South Waverly Road|Lansing|MI|48911|(517) 882-0661|http://www.youtube.com/@friendshiphouseofprayerbap6466|Su 10:00|w
+w339463784|LifeWay Community Church|42.7110|-84.5767|baptist|2010 Boston Boulevard|Lansing|MI|48910|(517) 484-4446|http://www.facebook.com/LifeWay.Lansing|Su 11:00|w
+w340441646|Eliezer Temple Church|42.6825|-84.6010||3637 West Jolly Road|Lansing|MI|48911|(517) 394-2544||Su 11:30
+w340441650|Shiloh Baptist Church|42.6814|-84.6026|baptist|5225 South Waverly Road|Lansing|MI|48911|(517) 887-7557|http://canva.com/
 w345146507|Mount Hope Church|42.3242|-84.2101|||Waterloo Village|MI
-w345406346|Mt. Hope Bible Church|42.3370|-84.1756|nondenom||Waterloo Village|MI
-w345700013|Saint Jacob Lutheran Church|42.3583|-84.1798|lutheran||Waterloo Village|MI
-w349509792|Rowley Wesleyan Church|42.6927|-84.2216|methodist||Williamston|MI
+w345406346|Mt. Hope Bible Church|42.3370|-84.1756|nondenom|12884 Trist Rd|Waterloo Village|MI|49240|(517) 684-9614|http://www.mounthopebible.com/
+w345700013|Saint Jacob Lutheran Church|42.3583|-84.1798|lutheran|12501 Riethmiller Rd|Waterloo Village|MI|49240|(517) 522-4187|http://www.stjacobgrasslake.org/
+w349509792|Rowley Wesleyan Church|42.6927|-84.2216|methodist|3720 Rowley Rd|Williamston|MI|48895|(517) 655-4684|http://www.m52church.com/
 w377922635|Waterloo First United Methodist Church|42.4116|-84.1907|methodist||Stockbridge|MI
-w397189821|Grass Lake United Methodist Church|42.2518|-84.2074|methodist|449 East Michigan Avenue|Grass Lake|MI|49240
-w40505831|first assembly of god|42.7632|-84.5092|pentecostal||East Lansing|MI
+w397189821|Grass Lake United Methodist Church|42.2518|-84.2074|methodist|449 East Michigan Avenue|Grass Lake|MI|49240|(517) 522-8040|http://www.grasslakefederated.com/
+w40505831|first assembly of god|42.7632|-84.5092|pentecostal|2717 West Rd|East Lansing|MI|48823|(517) 201-2717|http://www.glfirst.org/
 w42504709|Saint Mary Cathedral|42.7357|-84.5561|catholic|219 Seymour Avenue|Lansing|MI|48933|(517) 484-5331|https://stmarylansing.org/
 w42504912|St. Paul's Episcopal Church|42.7348|-84.5551|episcopal|218 West Ottawa Street|Lansing|MI|48933|(517) 482-9454|https://stpaulslansing.org/|Su 10:00
-w450840380|JaxNaz Church|42.3012|-84.4343|nazarene|3905 Cunningham Road|Jackson|MI|49201
+w450840380|JaxNaz Church|42.3012|-84.4343|nazarene|3905 Cunningham Road|Jackson|MI|49201|(517) 782-7084|http://www.jaxnazchurch.com/
 w450840911|David's Promise|42.2996|-84.4360||3737 Clinton Road|Jackson|MI|49201
 w487780314|Restoration Life Church|42.6545|-84.5611|baptist|5455 Willoughby Road|Lansing|MI|48911|(517) 887-0988|http://www.obclansing.org/
-w502226515|Spring Arbor Free Methodist Church|42.2064|-84.5524|methodist|120 East Main Street|Spring Arbor|MI|49283||https://www.springarborfm.org/
-w502451723|Lansing First Christian Church|42.7447|-84.5119||1001 Chester Road|Lansing|MI|48912|(517) 482-6063|https://lansingdisciples.org/
-w506047414|Grove Bible Church|42.9287|-84.4252|nondenom||Laingsburg|MI
+w502226515|Spring Arbor Free Methodist Church|42.2064|-84.5524|methodist|120 East Main Street|Spring Arbor|MI|49283|(517) 750-2400|https://www.springarborfm.org/
+w502451723|Lansing First Christian Church|42.7447|-84.5119|disciples|1001 Chester Road|Lansing|MI|48912|(517) 482-6063|https://lansingdisciples.org/
+w506047414|Grove Bible Church|42.9287|-84.4252|nondenom|6990 E Price Rd|Laingsburg|MI|48879|(517) 651-5729|http://grovebiblechurch.org/
 w514930605|The Commons Church|42.7171|-84.4245||4684 Marsh Road|Okemos|MI|48864||https://thecommonschurch.org|Su 09:00, 11:00
-w515093536|First Congregational Church|42.2483|-84.4093|ucc||Jackson|MI|||||w
-w515093571|First United Methodist Church|42.2471|-84.4109|methodist||Jackson|MI
-w515309077|St. Paul's Episcopal Church|42.2452|-84.4084|episcopal||Jackson|MI
-w538529490|First Presbyterian Church|42.4510|-84.1787|presbyterian||Stockbridge|MI
+w515093536|First Congregational Church|42.2483|-84.4093|ucc|120 N Jackson St|Jackson|MI|49201|(517) 784-8577|https://bit.ly/3TMEH5V||w
+w515093571|First United Methodist Church|42.2471|-84.4109|methodist|275 W Michigan Ave|Jackson|MI|49201|(517) 787-6460|http://www.firstumcjackson.org
+w515309077|St. Paul's Episcopal Church|42.2452|-84.4084|episcopal|309 S Jackson St|Jackson|MI|49201|(517) 787-3370|http://www.stpaulsjxn.org/
+w538529490|First Presbyterian Church|42.4510|-84.1787|presbyterian|101 S Center St|Stockbridge|MI|49285|(517) 851-7015|http://www.stockbridgechurch.com/
 w542194745|Okemos Community Church|42.7181|-84.4277|methodist|4734 Okemos Road|Okemos|MI|48864|(517) 349-4220|http://www.okemosocc.org/
 w542307134|Okemos Church of the Nazarene|42.7169|-84.4185|methodist|1906 Hamilton Road|Okemos|MI|48864|(517) 349-0710|http://www.okemosnazarene.com|Su 11:00
-w543212694|Paradise Missionary Baptist Church|42.7681|-84.6037|baptist|3403 Franette Road|Lansing|MI||(517) 321-7328|https://www.facebook.com/pg/paradisemissionarybaptistchurch/about/
-w544545088|St. Patrick Catholic Church|42.8720|-84.9083|catholic||Portland|MI|||https://portlandstpats.com/church/|Sa 16:30; Su 08:00,10:00
-w544674081|Calvery Luthern|42.7262|-84.6411|lutheran|6301 West Saint Joseph Highway|Lansing|MI|48917|||closed "permanently closed"
-w544674128|Mount Hope Church|42.7325|-84.6447||202 South Creyts Road|Lansing|MI
-w548650344|North Lake United Methodist Church|42.3854|-84.0088|methodist||Dexter Township|MI
-w556516371|Riverview Church|42.7255|-84.6610|nondenom|7533 West Saint Joseph Highway|Lansing|MI||(517) 694-3400|https://rivchurch.com/venue/westside/|Su 10:00
-w556516375|Shepherd of the Hills Lutheran Church|42.7270|-84.6648|lutheran||Lansing|MI
+w543212694|Paradise Missionary Baptist Church|42.7681|-84.6037|baptist|3403 Franette Road|Lansing|MI|48906|(517) 321-7328|https://www.facebook.com/pg/paradisemissionarybaptistchurch/about/
+w544545088|St. Patrick Catholic Church|42.8720|-84.9083|catholic|140 Church St|Portland|MI|48875|(517) 647-6505|https://portlandstpats.com/church/|Sa 16:30; Su 08:00,10:00
+w544674081|Calvery Luthern|42.7262|-84.6411|lutheran|6301 West Saint Joseph Highway|Lansing|MI|48917|(517) 321-4292|http://www.calvarylansing.org/|closed "permanently closed"
+w544674128|Mount Hope Church|42.7325|-84.6447||202 South Creyts Road|Lansing|MI|48917|(517) 327-4673|https://www.youtube.com/@MountHopeChurch/featured
+w548650344|North Lake United Methodist Church|42.3854|-84.0088|methodist|14111 N Territorial Rd|Dexter Township|MI|48118|(734) 475-7569|https://www.youtube.com/@northlakeumc
+w556516371|Riverview Church|42.7255|-84.6610|nondenom|7533 West Saint Joseph Highway|Lansing|MI|48917|(517) 694-3400|https://rivchurch.com/venue/westside/|Su 10:00
+w556516375|Shepherd of the Hills Lutheran Church|42.7270|-84.6648|lutheran|7740 W St Joseph Hwy|Lansing|MI|48917|(517) 627-3913|http://www.sothlansing.org/
 w557443153|Michigan Conference of Seventh-day Adventists|42.7333|-84.6337|adventist||Lansing|MI|||https://www.misda.org/
 w560543671|Saint Mary Catholic Church|42.3048|-84.0108|catholic|14200 East Old US 12|Chelsea|MI|48118|(734) 475-7561|https://www.stmarychelsea.org/
-w565917333|Williamston United Methodist Church|42.6879|-84.2828|methodist||Williamston|MI
+w565917333|Williamston United Methodist Church|42.6879|-84.2828|methodist|211 S Putnam St|Williamston|MI|48895|(517) 655-2430|http://www.williamstonumc.org/
 w566481365|University Baptist Church|42.7150|-84.4613|baptist||East Lansing|MI
-w576051709|New Life Community Church of God in Christ|42.6972|-84.5811|pentecostal||Lansing|MI
-w577614783|Cement City Baptist Church|42.0743|-84.3219|baptist||Cement City|MI
+w576051709|New Life Community Church of God in Christ|42.6972|-84.5811|pentecostal|2107 W Holmes Rd|Lansing|MI|48910|(517) 327-7519
+w577614783|Cement City Baptist Church|42.0743|-84.3219|baptist|16788 Cement City Rd|Cement City|MI|49233|(517) 435-1555|https://give.tithe.ly/
 w583726635|St. James Orthodox Church|42.6868|-84.2832|orthodox|310 South Putnam Street|Williamston|MI|48895|(517) 655-4788|https://saintjamesorthodoxchurch.net/|Su 10:00
-w584876548|Saint Michael Church|42.6625|-84.5427|||Delhi Charter Township|MI
-w585504550|Lansing Chinese Christian Church|42.6870|-84.4300|nondenom|3654 Okemos Road|Okemos|MI|48864||https://www.lccchurch.org|Su 09:30,10:45||zh
-w588261921|South Lansing Christian Church|42.6663|-84.5249|churchofchrist|6300 Aurelius Road|Holt|MI||(517) 394-3220|https://www.seekstudyserve.org/|Su 09:00-10:30,11:00-12:30|w
+w584876548|Saint Michael Church|42.6625|-84.5427|episcopal|6500 Amwood Dr|Delhi Charter Township|MI|48911|(517) 882-9733|https://www.paypal.me/stmichaelslansing
+w585504550|Lansing Chinese Christian Church|42.6870|-84.4300|nondenom|3654 Okemos Road|Okemos|MI|48864|(616) 920-0307|https://www.lccchurch.org|Su 09:30,10:45||zh
+w588261921|South Lansing Christian Church|42.6663|-84.5249|churchofchrist|6300 Aurelius Road|Holt|MI|48911|(517) 394-3220|https://www.seekstudyserve.org/|Su 09:00-10:30,11:00-12:30|w
 w589810191|First United Methodist Church|42.5073|-84.6566|methodist|600 South Main Street|Eaton Rapids|MI|48827|(517) 663-3524|https://www.fumer.org/
-w593552619|First Presbyterian Church|42.6465|-84.6473|presbyterian|162 North Bridge Street|Dimondale|MI|48821
+w593552619|First Presbyterian Church|42.6465|-84.6473|presbyterian|162 North Bridge Street|Dimondale|MI|48821|(517) 646-6183|http://www.fpcdimondale.org/
 w594695967|Riverview Church|42.7213|-84.5520|nondenom|1115 South Washington Avenue|Lansing|MI|48910|(517) 694-3400|https://rivchurch.com/venue/reo-town/|Su 10:00
-w600875251|Crossroads Church|42.7477|-84.5526|nondenom|102 West Cesar E. Chavez Avenue|Lansing|MI||(517) 258-2141|https://www.lansingcrossroads.com/
+w600875251|Crossroads Church|42.7477|-84.5526|nondenom|102 West Cesar E. Chavez Avenue|Lansing|MI|48906|(517) 258-2141|https://www.lansingcrossroads.com/
 w603869139|Calvary Christian Fellowship|42.6978|-84.6260||5324 Millett Highway|Lansing|MI|48917|(517) 372-9673|https://www.cclansing.com/|Su 11:00+
-w604351040|Robinson Memorial Church of God in Christ|42.7283|-84.5136|pentecostal||Lansing|MI
-w604355974|New Faith Missionary Baptist Church|42.7273|-84.5161|baptist|601 South Francis Avenue|Lansing|MI|48912|||Su 09:30 "Sunday School", Su 11:00 "Morning Service"; We 18:30 "Wednesday Prayer and Bible Study"
-w604689557|Little Rock Baptist Church|42.7288|-84.5199|baptist||Lansing|MI
-w604762875|Friendship Baptist Church|42.7042|-84.5852|baptist|2912 Pleasant Grove Road|Lansing|MI||(517) 394-6369|https://www.facebook.com/FriendshipBaptistChurchLansing/
-w619871049|Grace Bible Baptist Church|42.6684|-84.6024|baptist|6121 South Waverly Road|Lansing|MI||(517) 882-0307|https://gbbfellowship.com/|Su 11:00
-w619871050|New Mount Calvary Baptist Church|42.6699|-84.6019|baptist|3800 West Miller Road|Lansing|MI||(517) 272-3800|https://www.sites.google.com/site/nmcbaptistchurch/||w
-w619871051|New Hope Church in God in Christ|42.6707|-84.6023|pentecostal|6025 South Waverly Road|Lansing|MI||(517) 394-0050||Su 11:30
+w604351040|Robinson Memorial Church of God in Christ|42.7283|-84.5136|pentecostal|509 Charles St|Lansing|MI|48912|(517) 482-3478|http://www.rmcogic.com/
+w604355974|New Faith Missionary Baptist Church|42.7273|-84.5161|baptist|601 South Francis Avenue|Lansing|MI|48912|(517) 485-3983||Su 09:30 "Sunday School", Su 11:00 "Morning Service"; We 18:30 "Wednesday Prayer and Bible Study"
+w604689557|Little Rock Baptist Church|42.7288|-84.5199|baptist|433 S Magnolia Ave|Lansing|MI|48912|(517) 346-9948|https://pastorstokeslrbc.wixsite.com/website
+w604762875|Friendship Baptist Church|42.7042|-84.5852|baptist|2912 Pleasant Grove Road|Lansing|MI|48910|(517) 394-6369|https://www.facebook.com/FriendshipBaptistChurchLansing/
+w619871049|Grace Bible Baptist Church|42.6684|-84.6024|baptist|6121 South Waverly Road|Lansing|MI|48911|(517) 882-0307|https://gbbfellowship.com/|Su 11:00
+w619871050|New Mount Calvary Baptist Church|42.6699|-84.6019|baptist|3800 West Miller Road|Lansing|MI|48911|(517) 272-3800|https://www.sites.google.com/site/nmcbaptistchurch/||w
+w619871051|New Hope Church in God in Christ|42.6707|-84.6023|pentecostal|6025 South Waverly Road|Lansing|MI|48911|(517) 394-0050|https://new-hope-church-of-god-in-christ-mi.hub.biz/|Su 11:30
 w624654133|First Congregational Church of Chelsea|42.3186|-84.0198|ucc|121 East Middle Street|Chelsea|MI|48118|(734) 475-1844|https://www.chelseafcc.com/index.html
-w654878683|One Church|42.6779|-84.5166||3355 Dunckel Road|Lansing|MI|48911
-w655226774|New St. Paul Church of God In Christ|42.6905|-84.5275|pentecostal|1717 East Cavanaugh Road|Lansing|MI
-w655780223|Tabernacle of David Church of God|42.6961|-84.5870|pentecostal|2645 West Holmes Road|Lansing|MI
-w655780232|Redeemer Lutheran E. L. C. A.|42.6970|-84.5888|lutheran|2727 West Holmes Road|Lansing|MI
-w683256314|Holy Trinity Greek Orthodox Church|42.7419|-84.5253|orthodox|1701 East Saginaw Street|Lansing|MI||(517) 482-7341|https://www.holytrinity-lansing.org/
-w685528900|Mask Memorial Christian Methodist Episcopal Church|42.6762|-84.6026|methodist|5601 South Waverly Road|Lansing|MI||(517) 364-6900|https://www.facebook.com/maskmemorialcme/|Su 11:00
-w725701513|Parker Memorial Baptist Church|42.6897|-84.5250|baptist|1902 East Cavanaugh Road|Lansing|MI|48910|||Su 11:00 "Worship Service", 10:00 "Sunday School", 19:00 "Evening Service"; We 19:00 "Midweek Service"
-w733860958|St. Jude Catholic Church|42.8483|-84.5700|catholic||DeWitt|MI
-w733872431|DeWitt Christian Church|42.8265|-84.5793|||DeWitt|MI
+w654878683|One Church|42.6779|-84.5166||3355 Dunckel Road|Lansing|MI|48911|(517) 220-0382|http://weareonechurch.org/
+w655226774|New St. Paul Church of God In Christ|42.6905|-84.5275|pentecostal|1717 East Cavanaugh Road|Lansing|MI|48910|(517) 882-1313|http://newstpaul.4t.com
+w655780223|Tabernacle of David Church of God|42.6961|-84.5870|pentecostal|2645 West Holmes Road|Lansing|MI|48911|(517) 882-6866|http://todc.org/
+w655780232|Redeemer Lutheran E. L. C. A.|42.6970|-84.5888|lutheran|2727 West Holmes Road|Lansing|MI|48911|(517) 882-8000|http://redeemerlansing.com
+w683256314|Holy Trinity Greek Orthodox Church|42.7419|-84.5253|orthodox|1701 East Saginaw Street|Lansing|MI|48912|(517) 482-7341|https://www.holytrinity-lansing.org/
+w685528900|Mask Memorial Christian Methodist Episcopal Church|42.6762|-84.6026|methodist|5601 South Waverly Road|Lansing|MI|48911|(517) 364-6900|https://www.facebook.com/maskmemorialcme/|Su 11:00
+w725701513|Parker Memorial Baptist Church|42.6897|-84.5250|baptist|1902 East Cavanaugh Road|Lansing|MI|48910|(517) 882-2280||Su 11:00 "Worship Service", 10:00 "Sunday School", 19:00 "Evening Service"; We 19:00 "Midweek Service"
+w733860958|St. Jude Catholic Church|42.8483|-84.5700|catholic|801 N Bridge St|DeWitt|MI|48820|(517) 669-8335|http://www.stjudedewitt.com
+w733872431|DeWitt Christian Church|42.8265|-84.5793||2931 W Herbison Rd|DeWitt|MI|48820|(517) 669-5000
 w735018687|Faith Lutheran Church|42.7126|-84.4112|lutheran|4515 Dobie Road|Okemos|MI|48864|(517) 349-0620|https://faithlutheranokemos.org/
-w749116020|Abundant Grace Faith Church|42.6732|-84.5488|||Delhi Charter Township|MI
+w749116020|Abundant Grace Faith Church|42.6732|-84.5488||5750 S Cedar St|Delhi Charter Township|MI|48911|(517) 999-3116|http://www.agfcinc.org/
 w758011259|St. Thomas Aquinas Catholic Church|42.7439|-84.4742|catholic|955 Alton Road|East Lansing|MI|48823||https://elcatholics.org/
 w759670523|New Hope Church|42.7474|-84.3970|nondenom|1340 Haslett Road|Haslett|MI|48840|(517) 339-9000
 w775857629|St. Paul's Catholic Church|42.9981|-84.1798|catholic|111 North Howell Street|Owosso|MI|48867|(989) 723-4277|https://stpaulowosso.org/
-w779832031|Pulaski Free Methodist Church|42.1159|-84.6398|methodist|9975 Miller Road|*|MI|49241
+w779832031|Pulaski Free Methodist Church|42.1159|-84.6398|methodist|9975 Miller Road|*|MI|49241|(517) 524-6581|http://www.pulaskifmc.com/
 w809995745|Plainfield United Methodis Church|42.4966|-84.1117|methodist|17845 M 36|Gregory|MI|48137|(517) 223-9601|https://www.umc.org/en/find-a-church/church/?id=52022|Su 11:15
-w813765117|Lansing Church of God in Christ|42.6802|-84.5934|pentecostal|5304 Wise Road|Lansing|MI||(517) 882-2335|https://www.lansingcogic.org/|Su 10:30-13:00
-w819203617|Antioch Church|42.6781|-84.5633|||Lansing|MI
-w828319550|Lansing Christian Center|42.6754|-84.6038||5640 South Waverly Road|Lansing|MI||(517) 646-8077|https://lansingchristiancenterchurch.org/|Su 10:30
-w828319555|Waverly Church of the Nazarene|42.6742|-84.6025|nazarene|5701 South Waverly Road|Lansing|MI||(616) 453-5550|https://linaz.org/|Su 08:00
-w828925276|Galilee Baptist Church|42.6863|-84.5865|baptist||Lansing|MI||||Su 11:00-12:30
+w813765117|Lansing Church of God in Christ|42.6802|-84.5934|pentecostal|5304 Wise Road|Lansing|MI|48911|(517) 882-2335|https://www.lansingcogic.org/|Su 10:30-13:00
+w819203617|Antioch Church|42.6781|-84.5633||5430 S Washington Ave|Lansing|MI|48911|(517) 394-5611|http://antiochoflansing.org
+w828319550|Lansing Christian Center|42.6754|-84.6038||5640 South Waverly Road|Lansing|MI|48911|(517) 646-8077|https://lansingchristiancenterchurch.org/|Su 10:30
+w828319555|Waverly Church of the Nazarene|42.6742|-84.6025|nazarene|5701 South Waverly Road|Lansing|MI|48911|(616) 453-5550|https://linaz.org/|Su 08:00
+w828925276|Galilee Baptist Church|42.6863|-84.5865|baptist|2511 Reo Rd|Lansing|MI|48911|(517) 887-0770|http://www.galileebaptistlansing.com|Su 11:00-12:30
 w850221121|Light of Calvary|42.6833|-84.4418||2490 Jolly Road|Okemos|MI|48864|(517) 944-4973
 w877703856|St John Catholic Student Center|42.7365|-84.4811|catholic||East Lansing|MI
 w877705717|Edgewood United Church of Christ|42.7362|-84.4631|ucc|469 North Hagadorn Road|East Lansing|MI|48823|(517) 332-8693|https://edgewooducc.org/
-w877706652|University Lutheran Church|42.7232|-84.4946|lutheran|1020 South Harrison Road|East Lansing|MI|48823
+w877706652|University Lutheran Church|42.7232|-84.4946|lutheran|1020 South Harrison Road|East Lansing|MI|48823|(517) 332-2559|http://www.ulcel.org/
 w877706653|University United Methodist Church|42.7214|-84.4946|methodist|1120 South Harrison Road|East Lansing|MI|48823|(517) 351-7030|https://www.universitychurchhome.org/
-w894009479|Salem Grove United Methodist Church|42.2964|-84.1236|methodist|3320 Notten Road|Grass Lake Township|MI|49240
-w906789857|St. Michael and All Angels Episcopal Church|42.0555|-84.2192|episcopal||Onsted|MI
+w894009479|Salem Grove United Methodist Church|42.2964|-84.1236|methodist|3320 Notten Road|Grass Lake Township|MI|49240|(734) 475-2370
+w906789857|St. Michael and All Angels Episcopal Church|42.0555|-84.2192|episcopal|11646 Old Monroe Pike|Onsted|MI|49265|(517) 467-7855|http://www.stmichaelaaa.com/
 w907039135|New Jerusalem Christian Church|42.0654|-84.3644|||Somerset|MI
 w907855655|2/42 Church|42.6982|-84.4458|||East Lansing|MI
 w908941560|Presbyterian Church of Okemos|42.6984|-84.4332|presbyterian|2258 Bennett Road|Okemos|MI|48864|(517) 349-9536|https://www.okemospres.org|Su 10:00-11:00|w
-w930704249|Assembly of God Church|42.5757|-84.4357|pentecostal||Mason|MI
+w930704249|Assembly of God Church|42.5757|-84.4357|pentecostal|425 E South St|Mason|MI|48854|(517) 676-2308|http://www.masonag.org/
 w949154931|UU Church of East Liberty|42.1179|-84.3770||2231 Jefferson Road|Clarklake|MI|49234|(517) 529-4221|https://libertyuu.org/
-w950227568|Harvest Baptist Church|42.2205|-84.0742|baptist|17999 Washburne Road|Grass Lake|MI|49240|(734) 428-7222
-w965266672|St Paul Lutheran Church|42.7583|-84.4779|lutheran||East Lansing|MI
-w966811495|Faith Church|42.7594|-84.5186|nondenom|2300 Lake Lansing Road|Lansing|MI||(517) 482-8660|https://www.wearefaithchurch.com/|Su 09:00,11:00
-w967039791|Eastminster Presbyterian Church|42.7486|-84.4865|presbyterian|1315 Abbot|East Lansing|MI|48823|||Su 10:00
-w981237318|Capital City Vineyard Church|42.7514|-84.5038|nondenom||East Lansing|MI
-w98562213|Christ Community Church;Community Church|42.7356|-84.5543|baptist|227 North Capitol Avenue|Lansing|MI||(517) 482-0600|https://www.christcommunitylansing.org/|Su 10:00
-w99156203|First Presbyterian Church|42.7350|-84.5593|presbyterian|510 W Ottawa St|Lansing|MI|||https://lansingfirstpres.org/
-w996493901|Lakeside Chapel|42.7934|-84.4466|||East Lansing|MI
+w950227568|Harvest Baptist Church|42.2205|-84.0742|baptist|17999 Washburne Road|Grass Lake|MI|49240|(734) 428-7222|http://www.hbcgrasslake.com/
+w965266672|St Paul Lutheran Church|42.7583|-84.4779|lutheran|3383 E Lake Lansing Rd|East Lansing|MI|48823|(517) 351-8541|http://stpaul-el.org/
+w966811495|Faith Church|42.7594|-84.5186|nondenom|2300 Lake Lansing Road|Lansing|MI|48912|(517) 482-8660|https://www.wearefaithchurch.com/|Su 09:00,11:00
+w967039791|Eastminster Presbyterian Church|42.7486|-84.4865|presbyterian|1315 Abbot|East Lansing|MI|48823|(517) 337-0893|https://www.eastminsterchurch.org/|Su 10:00
+w981237318|Capital City Vineyard Church|42.7514|-84.5038|nondenom|1635 Coolidge Rd|East Lansing|MI|48823|(517) 337-9121|http://ccvine.org/
+w98562213|Christ Community Church;Community Church|42.7356|-84.5543|baptist|227 North Capitol Avenue|Lansing|MI|48933|(517) 482-0600|https://www.christcommunitylansing.org/|Su 10:00
+w99156203|First Presbyterian Church|42.7350|-84.5593|presbyterian|510 W Ottawa St|Lansing|MI|48933|(517) 482-0668|https://lansingfirstpres.org/
+w996493901|Lakeside Chapel|42.7934|-84.4466||5800 Park Lake Rd|East Lansing|MI|48808|(517) 641-6291|https://lakesidechapelofbath.org/home

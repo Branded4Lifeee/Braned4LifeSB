@@ -1,11 +1,11 @@
 n10173632953|St Francis Xavier Catholic Church|44.2988|-75.7997|catholic||Theresa|NY
-n1397214769|St. Paul's|44.0165|-75.8013|catholic||Black River|NY
-n1681174312|Fowler Baptist Church|44.2777|-75.3878|baptist||Fowler|NY
+n1397214769|St. Paul's|44.0165|-75.8013|catholic|208 Leray St|Black River|NY|13612|(315) 773-5672
+n1681174312|Fowler Baptist Church|44.2777|-75.3878|baptist|8 Balmat-Fowler Rd|Fowler|NY|13642|(315) 287-4503|https://subsplash.com/u/-SG6T5M/login
 n2635379638|Stone Road Baptist Church|44.1817|-75.3382|baptist||Harrisville|NY
-n2905088229|St. Lawrence Catholic Church|44.9004|-75.0142|catholic||Louisville|NY
-n354793302|Dekalb United Methodist|44.5030|-75.2759|methodist||De Kalb|NY
+n2905088229|St. Lawrence Catholic Church|44.9004|-75.0142|catholic|30 Willard Rd|Louisville|NY|13662|(315) 764-0488
+n354793302|Dekalb United Methodist|44.5030|-75.2759|methodist|4302 US Highway 11|De Kalb|NY|13630|(315) 347-3383|http://www.umc.org/
 n354793314|Faith Bible Church|44.3732|-75.4210|nondenom||Gouverneur|NY
-n357556498|Densmore Bay Church|44.3223|-75.9538|||Alexandria Bay|NY
+n357556498|Densmore Bay Church|44.3223|-75.9538||45129 Thousand Island Park Rd|Alexandria Bay|NY|13640|(315) 523-1680|http://www.densmorechurch.org/
 n357602842|Beach Plains Church|44.5126|-75.0724|||Pierrepont|NY
 n357602979|Brown Church|44.8212|-75.2935|||Iroquois|NY
 n357603075|Christian Fellowship Center|44.7437|-75.1352||County Route 14|Madird|NY|13660
@@ -13,33 +13,114 @@ n357603103|Chippewa Station Church|44.5051|-75.7022|||Brockville|NY
 n357603407|Fullerville Church|44.2640|-75.3460|||Fowler|NY
 n357603854|Nevin Memorial Church|44.7764|-75.2680|||Lisbon|NY
 n357603877|North Gouverneur Church|44.4353|-75.4566|||Gouverneur|NY
-n357604343|Stone Church|44.5987|-75.5477|||Brockville|NY
+n357604343|Stone Church|44.5987|-75.5477|presbyterian|533 Stone Church Rd|Brockville|NY|13669|(315) 393-0426
 n357604491|Welch Church|44.4095|-75.3994|||Gouverneur|NY
 n357604558|White Church|44.7437|-75.3519|||Lisbon|NY
-n357636062|First Presbyterian Church|44.6986|-75.4903|presbyterian||Ogdensburg|NY
-n357636076|Saint John's Episcopal Church|44.6961|-75.4889|episcopal||Ogdensburg|NY
+n357636062|First Presbyterian Church|44.6986|-75.4903|presbyterian|423 Ford St|Ogdensburg|NY|13669|(315) 393-2510|https://fpcogdensburg.weebly.com/
+n357636076|Saint John's Episcopal Church|44.6961|-75.4889|episcopal|500 Caroline St|Ogdensburg|NY|13669|(315) 393-5470|http://www.stjohnsogdensburg.org/
 n357636088|Sacred Heart Convent|44.7006|-75.4867|catholic||Ogdensburg|NY
-n357636094|Saint Mary's Cathedral|44.6989|-75.4855|catholic||Ogdensburg|NY||(315) 393-3930|https://www.ogdensburgcatholics.org/
-n357636106|First Methodist Church|44.6939|-75.4883|methodist||Ogdensburg|NY
-n357636109|First Baptist Church|44.6939|-75.4900|baptist||Ogdensburg|NY
-n357636111|Wesleyan Methodist Church|44.6886|-75.4892|methodist||Ogdensburg|NY
-n357636113|First Congregational Church|44.6914|-75.4971|ucc||Ogdensburg|NY
+n357636094|Saint Mary's Cathedral|44.6989|-75.4855|catholic|415 Hamilton St|Ogdensburg|NY|13669|(315) 393-3930|https://www.ogdensburgcatholics.org/
+n357636106|First Methodist Church|44.6939|-75.4883|methodist|627 Caroline St|Ogdensburg|NY|13669|(315) 393-1289|http://www.umc.org/
+n357636109|First Baptist Church|44.6939|-75.4900|baptist|617 State St|Ogdensburg|NY|13669|(315) 393-6642|http://www.usachurches.org/church/first-baptist-church-of-ogdensburg-ny.htm
+n357636111|Wesleyan Methodist Church|44.6886|-75.4892|methodist|31 David St|Ogdensburg|NY|13669|(315) 393-2783|http://www.ogdensburgwc.com
+n357636113|First Congregational Church|44.6914|-75.4971|ucc|300 New York Ave|Ogdensburg|NY|13669|(315) 393-3857|https://www.firstcitizens.com
 n357641359|Saint Mary's Roman Catholic Church|44.5167|-75.1808|catholic||Canton|NY
-n357642186|Saint John's Roman Catholic Church|44.7494|-75.1350|catholic||Potsdam|NY
+n357642186|Saint John's Roman Catholic Church|44.7494|-75.1350|catholic|29 North St|Potsdam|NY|13660|(315) 322-5661
 n357645974|First Church of Christ Scientist|44.3369|-75.4689|||Gouverneur|NY
 n357645978|Trinity Episcopal Church|44.3368|-75.4667|episcopal||Gouverneur|NY
-n357645980|First Presbyterian Church|44.3347|-75.4683|presbyterian||Gouverneur|NY
-n357645985|First Methodist Church|44.3347|-75.4664|methodist|34 Grove Street|Gouverneur|NY|13642
-n357645993|Saint James Roman Catholic Church|44.3362|-75.4643|catholic||Gouverneur|NY
+n357645980|First Presbyterian Church|44.3347|-75.4683|presbyterian|22 Church St|Gouverneur|NY|13642|(315) 287-0560|http://www.firstpresbyterianchurchgouverneur.org
+n357645985|First Methodist Church|44.3347|-75.4664|methodist|34 Grove Street|Gouverneur|NY|13642|(315) 287-2440|http://gouverneurumc.org
+n357645993|Saint James Roman Catholic Church|44.3362|-75.4643|catholic|164 E Main St|Gouverneur|NY|13642|(315) 287-0114|http://www.oswegatchiecatholics.org/
 n357645999|Free Methodist Church|44.3345|-75.4732|methodist||Gouverneur|NY
 n357646001|Church of the Nazarene|44.3283|-75.4775|nazarene||Gouverneur|NY
 n357646007|Westside Baptist Church|44.3300|-75.4806|baptist||Gouverneur|NY
 n357646009|Gouverneur Church|44.3317|-75.4756|adventist|190 West Main Street|Gouverneur|NY|13642|(315) 287-2324|https://gouverneurny.adventistchurch.org/
-n357646012|Christian Life Fellowship Church|44.3350|-75.4673||48 Church Street|Gouverneur|NY|13642
-n365321333|Natural Bridge Seventh Day Adventists|44.0696|-75.4980|adventist||Natural Bridge|NY
+n357646012|Christian Life Fellowship Church|44.3350|-75.4673||48 Church Street|Gouverneur|NY|13642|(315) 287-7656
+n365321333|Natural Bridge Seventh Day Adventists|44.0696|-75.4980|adventist|43735 State Rte 3|Natural Bridge|NY|13665|(315) 644-5032|http://naturalbridgeny.adventistchurch.org/
 n4142641183|St. Brendan's Catholic Church|44.3788|-75.9348|catholic||Rockport|NY
 n6759838169|City on a Hill Church|44.5878|-75.6896||23 Perth Street|Brockville|NY
 n9605905156|Oxbow Community Church|44.2858|-75.6252|nondenom||Gouverneur|NY
+o100717402047957|Brick Chapel Church|44.5600|-75.1161||5501 CR-27|Canton|NY|13617|(315) 386-3129|http://www.pcusa.org
+o105089142118780|Main Post Chapel|44.0390|-75.8156||10785A Chapel Dr|Le Ray|NY|13603|(315) 772-5591|http://www.drum.army.mil/iso/Pages/ReligiousSupport_lv2.aspx
+o106382836249099|The City of Refuge Christian Church Northern New York|44.0319|-75.7225||32551 State Route 26|Great Bend|NY|13643|(315) 493-6463|http://www.thecorccnny.com/
+o10706630100371|East Pitcairn Wesleyan Church|44.2167|-75.2229|methodist|148 County Route 23A|Harrisville|NY|13648|(315) 543-2723|http://epwes.com/
+o108440720135352|First Baptist Church of Black River, Watertown/Fort Drum Area|44.0127|-75.7922|baptist|122 Maple St|Black River|NY|13612|(315) 773-4091|https://www.fbcblackriver.net
+o109421568819597|The Salvation Army|44.6973|-75.4894|salvation|401 Franklin St|Ogdensburg|NY|13669|(315) 393-3351|https://easternusa.salvationarmy.org/empire/ogdensburg/
+o113216012819053|First Presbyterian Church of Dailey Ridge|44.7493|-75.1188|presbyterian||Madrid|NY
+o116513926429605|Kendrew Methodist Church|44.5512|-75.3463|methodist|707 Stevenson Rd|Rensselaer Falls|NY|13680|(315) 276-8725
+o121122426935277|St Huberts Church|44.1610|-75.0542|catholic|1046 Oswegatchie Trail Rd|Fine|NY|13690|(315) 848-3612|http://sthubertschurch.placeweb.site
+o121499025270263|First Baptist Church|44.4657|-75.2309|baptist|118 Church St|Hermon|NY|13652|(315) 347-3647|https://www.kjvchurches.com/churches/category/baptist-churches-in-columbia-sc/united-states/new-york/hermon-1
+o121578981076510|Indian River Baptist Church|44.1566|-75.7075|baptist|42 N Main St|Philadelphia|NY|13673|(315) 642-6006|http://www.irbcny.net/
+o122872676551409|Stepping Stone Ministries|44.2702|-75.4968||165 Smith Rd|Gouverneur|NY|13642|(315) 816-2883|http://steppingstoneministries.us/contact/
+o126950823450445|Evans Mills United Methodist Church|44.0864|-75.8063|methodist|8668 Church St|Evans Mills|NY|13637|(315) 642-3204
+o130676644652817|Woolworth Memorial United Methodist Church|44.0333|-75.7186|methodist|25120 County Rd 197|Champion|NY|13643|(315) 493-1781
+o133672234852389|Agape House Fellowship|44.1910|-75.9687||36085 NY-180|La Fargeville|NY|13656|(315) 783-5610|http://agapehouseny.com
+o136226531333369|United Methodist Church|44.8625|-75.2037|methodist|116 Lincoln Ave|Waddington|NY|13694|(315) 388-5568|http://www.umc.org
+o145239559324174|Stone Mills Union Church|44.1144|-75.9742|||La Fargeville|NY
+o148222010968258|New Testament Church - Ogdensburg|44.6992|-75.4964|||Ogdensburg|NY||(315) 355-7553|http://www.ntcogdensburg.com/
+o150408880588666|First Congregational United Church of Christ of Lisbon, NY|44.7278|-75.3190|ucc|5 Maiden Lane Rd|Lisbon|NY|13658|(315) 605-8626|https://www.ucc.org
+o151010687745791|United Church of Madrid|44.7506|-75.1313||6 Cross St|Madrid|NY|13660|(315) 322-4089|https://www.ucc.org/church/united-church-of-madrid
+o154093088970313|Star Lake God's Missionary Church|44.1614|-75.0303||4274 State Rte 3|Star Lake|NY|13690|(518) 744-0361|https://starlakegmc.com/
+o154655782161880|Western Adirondack Presbyterian Church|44.1597|-75.0336|presbyterian|11 Youngs Rd|Star Lake|NY|13690|(315) 848-2926
+o159664712583228|Covenant Church Black River NY|44.0184|-75.8086||28060 Leray St|Le Ray|NY|13612|(315) 783-5136|https://covenantchurchny.com/
+o162725082810176|Calcium Community Church|44.0311|-75.8348|nondenom|26816 State Route 342|Calcium|NY|13616|(315) 788-3823|http://www.calciumchurch.com
+o167134889141053|Church of the Nazarene|44.2008|-75.9684|nazarene|36758 NY-180|Orleans|NY|13656|(315) 658-2402|https://nazarene.org
+o171589946211113|New Life Assembly of God Church|44.6957|-75.4751|pentecostal|929 Park St|Ogdensburg|NY|13669|(315) 713-4737|http://www.newlifeogdensburg.church/
+o172162122332846|Deferiet Union Church|44.0397|-75.6837||45 Anderson Ave|Deferiet|NY|13628|(315) 486-1297|http://deferietunionchurch.org/
+o175469715674742|Lighthouse Community Church|44.4211|-75.3896|nondenom|209 Main St|Richville|NY|13681|(315) 287-0259
+o175638310766237|United Presbyterian Church (Lisbon, New York)|44.7497|-75.2930|presbyterian||Lisbon|NY
+o180456426183113|Grace Covenant Church|44.6646|-75.5380||7 Laboda Ln|Ogdensburg|NY|13669|(315) 393-1510|http://www.gccnny.org
+o180458883036056|St Paul's Lutheran Church|44.3001|-75.7984|lutheran|43668 Lake St|Alexandria|NY|13679|(315) 482-2006
+o186103244635641|First Congregational Church of Morristown|44.5053|-75.7024|ucc|541 Sand Street Rd|Hammond|NY|13646|(315) 375-6599
+o189304272640943|Harrisville Christian Church|44.1482|-75.3205|methodist|8252 State Rte 3|Harrisville|NY|13648|(315) 347-4199|https://harrisvillechristianchurch.com/
+o191323530140402|Saint Paul's Episcopal Church|44.0045|-75.9812|episcopal|210 Washington St|Brownville|NY|13615|(315) 788-3730
+o195287803818267|Black River United Methodist Church|44.0076|-75.7964|methodist|148 S Main St|Black River|NY|13612|(315) 773-5014|http://www.umc.org
+o19546464543931|United Presbyterian Church (Lisbon, New York)|44.7297|-75.3214|presbyterian||Lisbon|NY
+o200518309045146|Bible Baptist Church of Ogdensburg|44.6836|-75.4979|baptist|403 Spruce St|Ogdensburg|NY|13669|(315) 393-3422|http://bbcogdensburg.com/
+o205234076434884|Grace Community Church|44.2167|-75.7783|nondenom|110 Antwerp Rd|Theresa|NY|13691|(315) 628-3028
+o205547123600677|Thousand Islands Christian Church|44.2627|-75.8398|pentecostal|26631 Simpson Rd|Plessis|NY|13675|(315) 482-6756|http://tichurch.org
+o207170676725199|Mercy Point Church Gouverneur|44.3441|-75.4629||214 Rock Island St|Gouverneur|NY|13642|(315) 272-4505|https://www.mpcg.online/
+o207697170282487|Congregational Church (Rensselaer Falls, New York)|44.5902|-75.3184|ucc||Rensselaer Falls|NY
+o209673436478875|Grace Baptist Church|44.7043|-75.4732|baptist|1817 Greene St|Ogdensburg|NY|13669|(315) 393-5610|http://www.gracebaptistchurchny.org
+o213260472049511|Antioch Bible Baptist Church|44.0229|-75.9011|baptist|24650 Hinds Rd|Watertown|NY|13601|(352) 598-2817|http://antiochbiblebaptistchurch.com/
+o220306665973130|St John's Episcopal Church|44.0074|-75.8000|episcopal|143 W Remington St|Black River|NY|13612|(315) 773-4047|http://episcopalchurch.org
+o222935977440620|St Mary's Catholic Church|44.0851|-75.8092|catholic|8408 S Main St|Evans Mills|NY|13637|(315) 629-4678|http://www.rcdony.org/
+o223454719994093|Alexandria Bay Baptist Church|44.3364|-75.9108|baptist|41 Bolton Ave|Alexandria Bay|NY|13607|(315) 482-3426|http://www.alexandria-bay.ny.us/
+o22488333028619|Bible Baptist Church|44.3354|-75.4688|baptist|15 E Main St|Gouverneur|NY|13642|(315) 287-2131|http://www.kjb1611av.com
+o226981894314073|New Beginnings Assembly of God|44.2784|-75.2047|pentecostal|1156 East Pitcairn-South Edwards Rd|Edwards|NY|13635|(315) 562-3255
+o228297392219389|Indian River church of Christ|44.1195|-75.7473|churchofchrist|31291 Town Line Rd|Philadelphia|NY|13673|(315) 767-8699|http://www.indianriverchurchofChrist.com/
+o228324995206393|Evangelical Lutheran Church|44.1911|-75.8999|lutheran|36135 County Rd 15|Orleans|NY|13656||https://tithe.ly/give
+o230957878285852|Louisville Community Church|44.9009|-75.0210|nondenom|885 County Rd 39|Louisville|NY|13621|(863) 514-3849
+o231022369802283|Methodist Episcopal Church|44.2621|-75.9762|methodist|41163 NY-180|Orleans|NY|13624
+o237007774515171|La Fargeville United Methodist Church|44.1910|-75.9688|methodist|36085 State Route 180|La Fargeville|NY|13656|(315) 658-8004
+o237103942236246|Holiness Chapel|44.5441|-75.2306|pentecostal|5001 US Rt. 11|Canton|NY|13674|(315) 872-0058
+o244102322703801|CFC Madrid|44.7433|-75.1352||3662 County Route 14|Madrid|NY|13660|(315) 262-0222|http://www.cfconline.org/
+o253979438152559|St. Paul's Episcopal|44.1906|-75.9681|episcopal|36084 NY-180|Orleans|NY|13656
+o254366547535837|Redwood United Methodist Church|44.3008|-75.7997|methodist|43735 Stine Rd|Alexandria|NY|13679|(315) 286-2400
+o256297922447857|St. Peter's Church|44.4463|-75.6960|catholic|47 S Main St|Hammond|NY|13646|(315) 375-6571
+o260838912198948|Richville United Church|44.4171|-75.3913||152 Main St|Richville|NY|13681|(315) 287-0647|http://caseandleader.com
+o268847352347745|Lisbon Wesleyan Church|44.7262|-75.3212|methodist|48 Church St|Lisbon|NY|13658|(315) 393-1079|http://www.lisbonwc.org/
+o269133183627053|Crary Mills Presbyterian Church|44.5766|-75.0681|presbyterian|159 Co Rd 35|Canton|NY|13617|(315) 681-7627|http://www.pcusa.org
+o270999011080993|Brownville United Methodist|44.0065|-75.9845|methodist|Brown Blvd|Brownville|NY|13615|(315) 788-9076|http://www.brownvilleumc.org
+o271876720268995|Evans Mills Community Church|44.0869|-75.8064|nondenom|8673 Church St|Evans Mills|NY|13637|(315) 629-4800|http://www.evansmillschurch.com/
+o274176304900079|North Country Christian Fellowship|44.3727|-75.4215||1800 US-11|Gouverneur|NY|13642|(315) 323-2686|https://www.nccf-church.com/
+o279742421021550|Our Lady of Grace Parish|44.5884|-75.6477|catholic|506 Gouverneur St|Morristown|NY|13664|(315) 375-6571|http://www.stjohnpeterpatrick.org/
+o29412192405676|CFC Canton|44.5964|-75.1701||25 Court St|Canton|NY|13617|(315) 262-0222|https://www.cfconline.org/canton
+o40521709822766|Rock Island Assembly of God|44.3442|-75.4625|pentecostal|216 Rock Island St|Gouverneur|NY|13642|(315) 287-0367
+o46419130613053|New Testament Christian Church|44.0203|-75.7626||30675 State Route 3|Felts Mills|NY|13638|(315) 405-8648
+o4983255413376|Saints Philip and James Church|44.7288|-75.3208|catholic|8 Church St|Lisbon|NY|13658|(315) 344-2383|http://home.catholicweb.com/SSPJ/index.cfm/bulletins
+o61627987767272|St Paul's Church Episcopal|44.8637|-75.2019|episcopal|129 Lincoln Ave|Waddington|NY|13694|(315) 388-5680|http://www.episcopalchurch.org/parish/st-pauls-episcopal-church-waddington-ny
+o62337450492254|Galilee United Methodist Church|44.6187|-75.5089|methodist|5129 County Rte 6|Oswegatchie|NY|13669|(315) 393-2715|http://umc.org
+o66870972009552|Young Memorial Church|44.5318|-75.6630||2683 NY-37|Brier Hill|NY|13614
+o68614938991685|New Life Presbyterian Church|44.6072|-75.1566|presbyterian|155 State Highway 310|Canton|NY|13617|(315) 379-1578|http://www.cantonnewlife.org/
+o73488068137102|First Baptist Church|44.1945|-75.0688|baptist|469 Oswegatchie Trl|Oswegatchie|NY|13670|(315) 848-2267|http://www.fbcoswegatchie.com/
+o92173009876399|Hammond Presbyterian Church|44.4500|-75.6967|presbyterian|215 St Lawrence Ave|Hammond|NY|13646|(315) 324-5665|http://www.hammondpresbyterian.org/
+o93967557790191|Scotch Presbyterian Church|44.7833|-75.1966|presbyterian|35 CR-33|Madrid|NY|13660|(315) 322-5629|https://greensteeple.org
+o94605957536322|Chapel Next Fort Drum|44.0434|-75.8174||10785 Chapel Dr|Fort Drum|NY|13602|(315) 772-5591
+o95329321582405|St Francis Solanus Church|44.1516|-75.3208|catholic|14355 Maple St|Harrisville|NY|13648|(315) 543-2421
+o97343515278420|Grace Presbyterian Church (OPC)|44.7108|-75.3299|presbyterian|6671 County Rd 10|Lisbon|NY|13658|(315) 393-0723|https://www.sermonaudio.com/source_detail.asp
+o97458707209703|Natural Bridge United Methodist Church|44.0682|-75.4931|methodist|44035 Church St|Natural Bridge|NY|13665|(315) 543-2906
+o97521034463888|Buck's Bridge Community Church|44.7027|-75.1603|nondenom|2927 CR-14|Canton|NY|13617|(315) 322-4066
 w116642686|Wall Street United Church|44.5915|-75.6849||5 Wall Street|Brockville|NY
 w116642687|St. Lawrence Anglican Church|44.5934|-75.6813|episcopal|80 Pine Street|Brockville|NY
 w116642692|St. John's United Church|44.5922|-75.6806||32 Park Street|Brockville|NY
@@ -48,18 +129,18 @@ w1575905434|St. Paul's Anglican Church|44.7879|-75.3777|episcopal|3038 John Stre
 w206938282|St. Francis Xavier Catholic Church|44.5895|-75.6887|catholic|60 Church Street|Brockville|NY
 w207136785|Iroquois United Church|44.8482|-75.3141|||Iroquois|NY
 w207207551|St. Mary's Catholic Church|44.8942|-75.1884|catholic||Morrisburg|NY
-w251616449|Notre Dame De La Victoire Roman Catholic Church|44.6926|-75.5001|catholic|119 Ford Avenue|Ogdensburg|NY|13669
+w251616449|Notre Dame De La Victoire Roman Catholic Church|44.6926|-75.5001|catholic|119 Ford Avenue|Ogdensburg|NY|13669|(315) 393-5050
 w290404478|Knox Presbyterian Church|44.8954|-75.1828|presbyterian||Morrisburg|NY
 w373657423|St. James Anglican Church|44.8947|-75.1850|episcopal|St James Lane|Morrisburg|NY|||http://www.seawayanglicans.com/
-w406634829|First Methodist Episcopal Church|44.3355|-75.9169|methodist|2 Rock Street|Alexandria Bay|NY|13607
-w406634832|Saint Cyril's Roman Catholic Church|44.3366|-75.9161|catholic||Alexandria Bay|NY
-w406634834|Reformed Church of the Thousand Isles|44.3354|-75.9178|reformed|54 Church Street|Alexandria Bay|NY|13607
-w406643902|Saint Lawrence Episcopal Church|44.3364|-75.9212|episcopal|7 Fuller Street|Alexandria Bay|NY|13607
-w443682125|Redemption Lutheran Church|44.0031|-75.8983|lutheran|22500 United States Route 11|Watertown|NY|13601
+w406634829|First Methodist Episcopal Church|44.3355|-75.9169|methodist|2 Rock Street|Alexandria Bay|NY|13607|(315) 482-9357|http://www.umc.org
+w406634832|Saint Cyril's Roman Catholic Church|44.3366|-75.9161|catholic|28 Walton St|Alexandria Bay|NY|13607|(315) 482-2670|https://stcyrils.org
+w406634834|Reformed Church of the Thousand Isles|44.3354|-75.9178|reformed|54 Church Street|Alexandria Bay|NY|13607|(315) 629-9575|http://www.reformed1000.org/
+w406643902|Saint Lawrence Episcopal Church|44.3364|-75.9212|episcopal|7 Fuller Street|Alexandria Bay|NY|13607|(609) 610-8075|http://www.churchofstlawrence.com/
+w443682125|Redemption Lutheran Church|44.0031|-75.8983|lutheran|22500 United States Route 11|Watertown|NY|13601|(315) 523-7454|http://www.nnyredemption.com
 w461635240|Trinity Church|44.6621|-75.2005|episcopal|2180 County Road 14|Canton|NY|13617
-w461636553|Morley Wesleyan Church|44.6668|-75.1992|methodist|7254 County Road 27|Canton|NY|13617
-w568809222|North Jefferson Christian Fellowship|44.2139|-75.7981||219 Commercial Street|Theresa|NY|13691
-w592256353|St Theresa of Avila Church|44.2175|-75.8015||318 Main Street|Theresa|NY|13691
+w461636553|Morley Wesleyan Church|44.6668|-75.1992|methodist|7254 County Road 27|Canton|NY|13617|(315) 386-3342|http://www.morleywesleyanchurch.org/
+w568809222|North Jefferson Christian Fellowship|44.2139|-75.7981||219 Commercial Street|Theresa|NY|13691|(315) 628-1915
+w592256353|St Theresa of Avila Church|44.2175|-75.8015|catholic|318 Main Street|Theresa|NY|13691|(315) 628-4512|http://sttheresanewberlinny.org
 w636009647|Lakeshore Drive United Church|44.8935|-75.1821|||Morrisburg|NY
 w636531864|St. Paul's United Church|44.7102|-75.5180|||Prescott|NY
 w636531914|St. Johns|44.7114|-75.5163|||Prescott|NY
@@ -82,19 +163,19 @@ w680252827|Thousand Islands Baptist Church|44.5987|-75.6875|baptist|229 Park Str
 w680368447|Brockville Wesleyan Church|44.6004|-75.6923|methodist|33 Central Avenue West|Brockville|NY
 w680454809|Greek Orthodox Church|44.5940|-75.6953|orthodox|206 Perth Street|Brockville|NY
 w780355218|First Presbyterian Church Brockville|44.5905|-75.6866|presbyterian|10 Church Street|Brockville|NY
-w808996743|Theresa Presbyterian Church|44.2145|-75.7956|presbyterian|117 Riverside Avenue|Theresa|NY|13691
-w812925799|Grace Point Church|44.6202|-75.4082|methodist|18 York Street|Heuvelton|NY|13654
+w808996743|Theresa Presbyterian Church|44.2145|-75.7956|presbyterian|117 Riverside Avenue|Theresa|NY|13691|(315) 628-5026|http://www.theresapres.org/
+w812925799|Grace Point Church|44.6202|-75.4082|methodist|18 York Street|Heuvelton|NY|13654|(315) 393-1079|http://www.gracepointlwc.org/
 w812926042|Heuvelton United Methodist Church|44.6174|-75.4079|methodist|44 Lisbon Street|Heuvelton|NY|13654
-w812926047|Heuvelton First Presbyterian Church|44.6192|-75.4066|presbyterian|63 Lisbon Street|Heuvelton|NY|13654
-w812926238|St. Raphael's|44.6190|-75.4082|catholic|3 Clinton Street|Heuvelton|NY|13654
-w812986485|Dailey Ridge Church|44.7467|-75.0632||411 Elliott Road|Norwood|NY|13668
+w812926047|Heuvelton First Presbyterian Church|44.6192|-75.4066|presbyterian|63 Lisbon Street|Heuvelton|NY|13654|(315) 344-2440|http://www.heuveltonfirstpresbyterian.org/
+w812926238|St. Raphael's|44.6190|-75.4082|catholic|3 Clinton Street|Heuvelton|NY|13654|(315) 344-2383
+w812986485|Dailey Ridge Church|44.7467|-75.0632|presbyterian|411 Elliott Road|Norwood|NY|13668
 w813486820|First Congregational Church|44.7507|-75.1313|ucc|6 Cross Street|Madrid|NY|13660
 w813488802|Lisbon Reformed Presbyterian Church|44.6834|-75.3560|reformed|291 Cemetery Road|Ogdensburg|NY|13669||https://www.lisbonrpc.org|Su 11:00
-w813751270|First Presbyterian Church|44.5948|-75.1681|presbyterian|17 Park Street|Canton|NY|13617
-w813755613|Second Adventist Church|44.5996|-75.1693|adventist|52 Court Street|Canton|NY|13617
-w813755733|Saint Mary's Roman Catholic Church|44.6011|-75.1694|catholic|66 Court Street|Canton|NY|13617
-w813755983|Calvary Baptist Church|44.5973|-75.1560|baptist|77a East Main Street|Canton|NY|13617
-w813756002|First Methodist Episcopal Church|44.5974|-75.1699|methodist|41 Court Street|Canton|NY|13617
-w813756085|Grace Episcopal Church|44.5961|-75.1664|episcopal|9 East Main Street|Canton|NY|13617
-w849935272|First Baptist Church|44.5961|-75.1672|baptist|5 1/2 East Main Street|Canton|NY|13617
+w813751270|First Presbyterian Church|44.5948|-75.1681|presbyterian|17 Park Street|Canton|NY|13617|(315) 386-2570|http://churchonthepark.org/
+w813755613|Second Adventist Church|44.5996|-75.1693|adventist|52 Court Street|Canton|NY|13617|(315) 386-3550|http://apictureofgod.com/
+w813755733|Saint Mary's Roman Catholic Church|44.6011|-75.1694|catholic|66 Court Street|Canton|NY|13617|(315) 386-2543|http://cantoncatholics.com/
+w813755983|Calvary Baptist Church|44.5973|-75.1560|baptist|77a East Main Street|Canton|NY|13617|(315) 386-4110|https://cbcofcanton.wordpress.com/
+w813756002|First Methodist Episcopal Church|44.5974|-75.1699|methodist|41 Court Street|Canton|NY|13617|(315) 386-4500|http://www.cantonumcny.org/
+w813756085|Grace Episcopal Church|44.5961|-75.1664|episcopal|9 East Main Street|Canton|NY|13617|(315) 386-3714|https://www.gracechurchcanton.org/
+w849935272|First Baptist Church|44.5961|-75.1672|baptist|5 1/2 East Main Street|Canton|NY|13617|(315) 386-8608
 w930423739|Morrisburg Pentecostal Tabernacle|44.8934|-75.1843|pentecostal||Morrisburg|NY

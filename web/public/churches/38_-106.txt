@@ -1,33 +1,98 @@
 n11239800799|Lifeway Baptist Church|38.4250|-105.2295|baptist|1007 Elm Avenue|Canon City|CO|81212
-n11239800802|Living Stone Calvary Chapel|38.4320|-105.2321|nondenom|830 Bridge Street|Canon City|CO|81212||https://lscalvary.org/
+n11239800802|Living Stone Calvary Chapel|38.4320|-105.2321|nondenom|830 Bridge Street|Canon City|CO|81212|(719) 276-0863|https://lscalvary.org/
 n13052390380|Calvary Baptist Church|38.4254|-105.2167|baptist||Lincoln Park|CO
 n13325181454|Protection of the Holy Virgin Monastery|38.8867|-105.3742|orthodox|2343 County Road 403|Lake George|CO|80827|(719) 748-3999
 n358927451|Union Church|38.4406|-105.8392|||Howard|CO
 n358927809|New Hope Church|38.2650|-105.0730|||Cañon City|CO
 n358927916|Rito Alto Church|38.0578|-105.8031|||Moffat|CO
-n3596929240|St Andrews Episcopal Church|38.7478|-105.1749|episcopal|367 East Carr Avenue|Cripple Creek|CO|80813
+n3596929240|St Andrews Episcopal Church|38.7478|-105.1749|episcopal|367 East Carr Avenue|Cripple Creek|CO|80813|(719) 689-2920|https://www.standrewsepiscopalcc.org
+o100601852264070|Cody Park Community Church|38.3047|-105.4890|nondenom|157 County Road 27A|Cotopaxi|CO|81223|(719) 942-3462|http://codyparkcommunitychurch.placeweb.site
+o103910116498151|Skyline Mennonite Church|38.4487|-105.2307|mennonite|1331 Harrison Ave|Canon City|CO|81212||http://www.skylinemennonite.org/
+o107257914093701|Fellowship of Christian Cowboys|38.4438|-105.2355||120 N 9th St|Canon City|CO|81212|(719) 275-7636|https://www.christiancowboys.com/
+o113550488473792|The Wellspring Church|38.3780|-105.1037||950 Victory Ln|Florence|CO|81226|(719) 784-2149|http://www.thewellspring.net/
+o118000216563290|Centennial Park Church|38.4361|-105.2425||614 S 4th St|Canon City|CO|81212|(719) 275-3722
+o125430672970298|St. Patrick's Anglican Church|38.1322|-105.4682|episcopal|405 S 2nd St|Westcliffe|CO|81252|(719) 431-9979
+o127447404774057|Living Word Foursquare Church|38.4165|-105.2482|pentecostal|1710 Mariposa Rd|Canon City|CO|81212|(719) 290-2299|https://www.lw4c.com/donate
+o129256903542916|Thunderbird Perch|38.4465|-105.0385||240 3rd St|Penrose|CO|81240|(719) 310-1138|http://www.thunderbirdperch.com/
+o134021763466174|Grandview Christian Church|38.4396|-105.1824||3245 Grandview Ave|Canon City|CO|81212|(719) 269-3930|http://grandviewcc.com/
+o14382595136482|Grace Family Church|38.4428|-105.2423||320 N 5th St|Canon City|CO|81212|(719) 315-2381|https://www.gracefamilychurchcanoncity.com/
+o149901197461511|Mountain Hope Baptist Church|38.9978|-105.0490|baptist|410 N Boundary St|Woodland Park|CO|80863|(719) 686-7360
+o152854232369258|Apostolic Lighthouse|38.4490|-105.2418|pentecostal|701 Floral Ave|Canon City|CO|81212|(719) 778-9705
+o155261510444683|Faith Bible Fellowship|38.4476|-105.2390|nondenom|830 Pine Ave|Canon City|CO|81212|(719) 276-0443|https://faithbiblefellowsh6.wixsite.com/faithbiblefellowship
+o165990551598816|Hope Lutheran Church|38.1327|-105.4677|lutheran|312 3rd St|Westcliffe|CO|81252|(719) 783-2323|http://hopelutheranwestcliffe.org
+o167147452067404|Ladyminster|38.5213|-105.4797||4712 Cabin Creek Rd|Canon City|CO|81212|(719) 345-2571|http://www.ladyminster.com/
+o170346748098078|Christ First Canon City Community Church|38.4428|-105.2368|nondenom|801 Main St|Canon City|CO|81212|(719) 275-0681|http://umc.org/
+o171887166832520|Sangre de Cristo Fellowship|38.1389|-105.4690||120 Jerry Dr|Westcliffe|CO|81252|(719) 783-0903|http://sangredecristofellowship.com/|||es
+o172920104195779|Faith Journey Church of the Nazarene|38.3921|-105.1229|nazarene|416 W 2nd St|Florence|CO|81226|(719) 201-3881|http://www.nazarene.org/
+o183780058127340|Christian Family Fellowship|38.4616|-105.2368||1011 Monroe Ave|Canon City|CO|81212|(719) 275-1074|http://cffcc.net/
+o184325530649596|Penrose Baptist Church|38.4278|-105.0239|baptist|502 Fremont Ave|Penrose|CO|81240|(719) 372-0211
+o186445011565384|Catalyst Church|38.4647|-105.2063||890 Field Ave|Canon City|CO|81212|(719) 465-8403|https://catalyst.church/
+o191726921277413|Charis Family Church|38.9914|-105.0595||785 Gold Hill Pl S|Woodland Park|CO|80863|(832) 779-0001|http://www.charisfamily.org/
+o193917094648997|Community United Methodist Church|38.1346|-105.4639|methodist|206 S 6th St|Westcliffe|CO|81252|(719) 783-2511|http://cumcwestcliffe.org/
+o205233170365031|Bridge to Life Kids|38.4495|-105.2172||222 N Orchard Ave|Canon City|CO|81212|(719) 275-1035|http://www.bridge2lifeag.com/
+o205646239676884|Christ Chapel of the Sangres|38.4377|-105.8380||8754 US-50|Howard|CO|81233|(720) 288-0742|http://WWW.christchapelofthesangres.com/
+o212764844836700|Emmaus Fellowship|38.9955|-105.0555||205 Pine St|Woodland Park|CO|80863|(719) 687-6061|http://emmausfellowship.org/
+o219518702252469|Pulse Church Of Florence|38.3921|-105.1209||215 Maple Ave|Florence|CO|81226|(719) 406-0875|http://www.pulsechurchflorence.com/
+o228071342799877|Grace and Faith Bible Church of Woodland Park|38.9948|-105.0516|nondenom|210 E Midland Ave|Woodland Park|CO|80863||http://www.graceandfaithwp.com/
+o228503748023903|A Church Salida's Venue|38.5321|-105.9921||419 D St|Salida|CO|81201|(719) 221-1114|https://www.achurchsalida.org/achurchcalender-tickets
+o234601221566468|Lake George Bible Church|38.9900|-105.3665|nondenom|8989 Co Rd 90|Lake George|CO|80827|(719) 748-9088|http://lgbiblechurch.org/
+o235716883264765|Expedition Church|38.4435|-105.1828||200 Justice Center Rd|Canon City|CO|81212|(719) 341-3900|http://ItsAnExpedition.com/
+o23604380501017|Woodland Park Church of the Nazarene|38.9998|-105.0692|nazarene|900 Evergreen Heights Dr|Woodland Park|CO|80863|(719) 789-7575|https://youtube.com/@woodlandparknazarene
+o239175356725863|Florence Church of Christ|38.3917|-105.1201|churchofchrist|220 W 2nd St|Florence|CO|81226|(719) 784-0515|http://www.church-of-christ.org/
+o244591934708260|Woodland Park Church of Christ|38.9919|-105.0627|churchofchrist|816 Browning Ave|Woodland Park|CO|80863|(719) 687-2323|http://woodlandparkchurchofchrist.org/
+o2453933225826|Lincoln Park Church of the Nazarene|38.4305|-105.2147|nazarene|1301 McKinley St|Canon City|CO|81212|(719) 275-1324|https://canoncitylincolnpark.churchfoyer.com
+o245740795183417|Praise Community Church|38.3916|-105.1174|nondenom|215 N Pikes Peak Ave|Florence|CO|81226|(719) 784-1184|http://praiseflorence.com/
+o251022982137798|Beaver Park Friends Church|38.4233|-105.0198|quaker|140 Illinois St|Penrose|CO|81240|(719) 372-6849
+o251659570285889|Salida Vineyard Church|38.5239|-105.9886|nondenom|1201 E Rainbow Blvd|Salida|CO|81201|(719) 539-3359|http://salidavineyard.org/
+o253233335374103|Cotopaxi Community Church|38.3707|-105.6861|nondenom|20326 US Highway 50|Cotopaxi|CO|81223|(719) 371-6770
+o258580012696776|Mountain Life Church|38.7833|-105.2084||4031 Teller County Road 1|Cripple Creek|CO|80813|(719) 641-8535|https://tithe.ly/give
+o26022735823468|Sangre de Cristo Cowboy Church|38.1538|-105.4765||60260 State Highway 69|Westcliffe|CO|81252|(719) 232-5372|http://SangreDeCristoCowboyChurch.com/|||es
+o269500650843553|Mountain View Community Church|38.4437|-105.1825|nondenom|200 Justice Center Rd|Canon City|CO|81212|(719) 276-3000|https://mountainviewchurchcanoncity.com/contact
+o270778187942689|First United Methodist Church|38.3871|-105.1010|methodist|1032 E Main St|Florence|CO|81226|(719) 784-4219|https://umcmission.org
+o274580637304441|Joyland Church|38.9382|-105.0148||10605 Green Mountain Falls Rd|Green Mountain Falls|CO|80819|(719) 291-8064|http://www.joylandlife.com/
+o280720586146994|Church in the Wildwood|38.9348|-105.0163||10585 Ute Pass Ave|Green Mountain Falls|CO|80819|(719) 684-9427|http://www.WildwoodUCC.org/
+o29656723236588|Victory Life Woodland Park|38.9801|-105.0812||Sanctuary at Charis Bible College|Woodland Park|CO|80863|(719) 300-4730|https://woodlandpark.vl.church/
+o37951847919244|Custer County Church of Christ|38.1353|-105.4414|churchofchrist|818 Ohio St|Silver Cliff|CO|81252|(719) 783-4601|http://www.custercountychurchofchrist.com/
+o41681674859623|Living Waters Church|38.5096|-105.9746||5300 E US Highway 50|Salida|CO|81201|(719) 539-6826
+o46599922994237|Peak Life Church|38.9953|-105.0484||201 N Boundary St|Woodland Park|CO|80863|(719) 687-8888|https://www.peakbible.org
+o49280761862328|Greydene Independent Baptist Church|38.4514|-105.2112|baptist|333 Greydene Ave|Canon City|CO|81212|(719) 275-0449|http://www.greydenebaptist.org
+o58119497788836|New Beginnings Baptist Church|38.9441|-105.1540|baptist|11361 US-24|Divide|CO|80814|(719) 210-7028
+o62270925141560|Valley Bible Fellowship|38.1340|-105.4556|nondenom|116 Hermit Ln|Silver Cliff|CO|81252|(719) 581-7572|http://www.valleybiblefellowship.net/
+o63657516101216|Kirkwood Presbyterian Church|38.4263|-105.0224|presbyterian|407 5th Ave|Penrose|CO|81240|(719) 372-3830|https://kirkwoodmemorialpresbyterianpenrose.churchfoyer.com
+o64516688188631|Canon Community Baptist Church|38.4617|-105.2350|baptist|1111 Monroe Ave|Canon City|CO|81212|(719) 275-0696|http://www.canoncommunitybaptist.com/
+o69557894712555|First Baptist Church|38.4423|-105.2386|baptist|107 N 7th St|Canon City|CO|81212|(719) 275-7487|http://www.firstbaptistofcanoncity.com/
+o75485079932415|Remnant Seed Gospel Ministries|38.9927|-105.0586||721 Gold Hill Pl S|Woodland Park|CO|80863|(719) 661-3465|http://remnantseedgospelministries.org/
+o76189659479608|Connect Church|38.4542|-105.2371||1500 N 10th St|Canon City|CO|81212|(719) 275-2303|http://Connectchurchcc.com/
+o82812569538878|Peak View Baptist Church|38.9484|-105.2958|baptist|2001 Co Rd 31|Florissant|CO|80816|(719) 748-3272|https://www.peakviewbaptist.org/
+o82953574327909|Florence Bible Church|38.3917|-105.1135|nondenom|303 E 3rd St|Florence|CO|81226|(719) 784-6352|https://www.sbc.net/
+o83043430794011|Mercy Today Ministries and Church|38.4414|-105.2339||302 S 9th St unit 3|Canon City|CO|81212|(719) 276-9242|http://www.mercytodayministries.com/
+o85886639621001|Royal Gorge Vineyard Church|38.4443|-105.2402|nondenom|629 Harrison Ave|Canon City|CO|81212|(719) 315-4769|http://www.royalgorgechurch.org/
+o8977908145212|First Southern Baptist Church of Penrose|38.4294|-105.0119|baptist|722 N Broadway|Penrose|CO|81240|(719) 372-3670|http://firstbaptistdurango.org
+o90313589891867|Little Chapel of the Hills|38.9428|-105.1579||69 Co Rd 5|Divide|CO|80814|(719) 686-1234|http://www.littlechapel.life/
+o93611725973356|Church of Christ|38.4494|-105.2234|churchofchrist|1718 Franklin Ave|Canon City|CO|81212|(719) 275-9696|http://www.canoncitychurchofchrist.com
+o9900236498859|Canon City Free Methodist Church|38.4349|-105.2388|methodist|503 Griffin Ave|Canon City|CO|81212|(719) 276-2693
 w131680812|Salida First Baptist Church|38.5322|-105.9921|baptist|419 D Street|Salida|CO
-w131680819|First United Methodist Church of Salida|38.5328|-105.9923|methodist|228 East 4th Street|Salida|CO
-w131680824|First Christian Church|38.5326|-105.9918|disciples|302 East 4th Street|Salida|CO
-w131680827|Church of Christ|38.5303|-105.9921|churchofchrist||Salida|CO
+w131680819|First United Methodist Church of Salida|38.5328|-105.9923|methodist|228 East 4th Street|Salida|CO|81201|(719) 539-2755|http://www.salidaumc.org/
+w131680824|First Christian Church|38.5326|-105.9918|disciples|302 East 4th Street|Salida|CO|81201|(719) 539-2388
+w131680827|Church of Christ|38.5303|-105.9921|churchofchrist|114 Dodge St|Salida|CO|81201|(719) 539-6703|http://www.church-of-christ.org
 w131680836|Saint Joseph Catholic Church|38.5316|-105.9926|catholic|320 East 5th Street|Salida|CO|81201|(719) 539-6419|http://www.stjosephsalida.org
-w131682316|First Presbyterian Church|38.5365|-105.9965|presbyterian|7 Poncha Boulevard|Salida|CO
-w131682317|Ascension Church|38.5333|-105.9926|episcopal|349 E Street|Salida|CO
-w131682319|Temple Baptist Church|38.5325|-105.9951|baptist|509 F Street|Salida|CO
+w131682316|First Presbyterian Church|38.5365|-105.9965|presbyterian|7 Poncha Boulevard|Salida|CO|81201|(719) 539-6422|http://www.salidapresbyterian.org/
+w131682317|Ascension Church|38.5333|-105.9926|episcopal|349 E Street|Salida|CO|81201|(719) 207-4578|http://www.ascensionsalida.org/
+w131682319|Temple Baptist Church|38.5325|-105.9951|baptist|509 F Street|Salida|CO|81201|(719) 539-2412|http://www.templebaptistlife.com/
 w1434305455|Villa Grove Fellowship Church|38.2472|-105.9466|||Saguache|CO
-w319591354|Community Fellowship of Christians|38.9689|-105.3396|||Florissant|CO
+w319591354|Community Fellowship of Christians|38.9689|-105.3396||39633 US-24|Florissant|CO|80827|(719) 748-5552|http://communityfellowshipofchristians.org
 w389135651|Evangelical Free Church|38.4458|-105.1989|||Cañon City|CO
-w408043864|First Baptist Church Westcliffe|38.1314|-105.4643|baptist|410 South Sixth Street Westcliffe|Westcliffe|CO
-w483347164|St. John Lutheran Church|38.4591|-105.2102|lutheran||Cañon City|CO
+w408043864|First Baptist Church Westcliffe|38.1314|-105.4643|baptist|410 South Sixth Street Westcliffe|Westcliffe|CO|81252|(719) 783-2498|https://www.firstbaptistwestcliffe.com/
+w483347164|St. John Lutheran Church|38.4591|-105.2102|lutheran|790 Greydene Ave|Cañon City|CO|81212|(719) 275-0111|http://www.StJohnCanonCity.org/
 w569776704|Saint Michael Catholic Church|38.4483|-105.2367|catholic|1016 Mystic Avenue|Cañon City|CO|81212|(719) 275-7549|http://www.stmikescanoncity.com
-w570079921|Shepherd of the Hills Church|38.4538|-105.2308|||Cañon City|CO
-w657395104|Wetmore Community Church|38.2370|-105.0853|nondenom|699 County Road 395|Wetmore|CO|81253
+w570079921|Shepherd of the Hills Church|38.4538|-105.2308||801 Sheridan Ave|Cañon City|CO|81212|(719) 275-6797|https://www.sothlutherancc.com/
+w657395104|Wetmore Community Church|38.2370|-105.0853|nondenom|699 County Road 395|Wetmore|CO|81253|(719) 784-0596|http://www.wetmorehistoricalsociety.com
 w657395136|Wetmore Baptist Church|38.2379|-105.0862|baptist||Cañon City|CO
 w683816850|Saint Benedict Catholic Church|38.3937|-105.1256|catholic|622 West 2nd Street|Florence|CO|81226|(719) 784-4879|https://stbenedictco.org/
-w781626174|Christ Episcopal Church|38.4446|-105.2382|episcopal||Cañon City|CO
+w781626174|Christ Episcopal Church|38.4446|-105.2382|episcopal|802 Harrison Ave|Cañon City|CO|81212|(719) 275-2028|http://www.christchurchcc.org/
 w784818089|Our Lady of the Assumption Catholic Church|38.1350|-105.4646|catholic|109 South 5th Street|Westcliffe|CO|81252|(719) 783-3507|https://www.olawestcliffe.org/
 w802068494|Saint Peter Catholic Church|38.7492|-105.1761|catholic|318 North 3rd Street|Cripple Creek|CO|80813|(719) 687-9345|https://tellercatholic.org/
 w803147739|Our Lady of the Woods Catholic Church|38.9928|-105.0574|catholic|220 South West Street|Woodland Park|CO|80863|(719) 687-9345|https://tellercatholic.org/
-w905837957|First Presbyterian Church|38.4430|-105.2387|presbyterian||Cañon City|CO
-w95047650|Cripple Creek Baptist Church|38.7472|-105.1806|baptist|137 North 1st Street|Cripple Creek|CO|80813
-w95568772|Saint David of the Hills Episcopal Church|38.9629|-105.0865|episcopal|36 Edlowe Road|Woodland Park|CO|80863||https://stdavidofthehills.org/
+w905837957|First Presbyterian Church|38.4430|-105.2387|presbyterian|701 Macon Ave|Cañon City|CO|81212|(719) 275-2456|http://www.unitedprescanoncity.org
+w95047650|Cripple Creek Baptist Church|38.7472|-105.1806|baptist|137 North 1st Street|Cripple Creek|CO|80813|(719) 689-3723|http://www.CrippleCreekBaptistChurch.org/
+w95568772|Saint David of the Hills Episcopal Church|38.9629|-105.0865|episcopal|36 Edlowe Road|Woodland Park|CO|80863|(719) 687-9195|https://stdavidofthehills.org/

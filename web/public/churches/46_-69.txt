@@ -1,27 +1,54 @@
 n358211698|Belvedere Church|46.0056|-68.3034|||Island Falls|ME
-n358230556|Assembly of God Church|46.8598|-68.0175|pentecostal||Caribou|ME
+n358230556|Assembly of God Church|46.8598|-68.0175|pentecostal|116 Sweden St|Caribou|ME|04736|(207) 493-3158
 n358230589|Christ Gospel Pentecostal Church|46.6823|-68.0103|pentecostal||Presque Isle|ME
-n358230618|First Baptist Church|46.9418|-68.1344|baptist|23 Westmanland Road|New Sweden|ME|04762
+n358230618|First Baptist Church|46.9418|-68.1344|baptist|23 Westmanland Road|New Sweden|ME|04762|(207) 896-3392|http://www.fbcns.com
 n358230622|First United Pentecostal Church|46.6900|-68.0184|pentecostal||Presque Isle|ME
-n358230639|Full Gospel Assembly Church|46.6839|-68.0075|pentecostal||Presque Isle|ME
+n358230639|Full Gospel Assembly Church|46.6839|-68.0075|pentecostal|5 Dudley St|Presque Isle|ME|04769|(207) 764-4207|http://www.presqueislechurches.homestead.com
 n358230730|New Life Church|46.6825|-68.0953|||Presque Isle|ME
 n358230739|Oakfield Seventh Day Adventist Church|46.0992|-68.1514|adventist||Oakfield|ME
-n358230748|Perham First Baptist Church|46.8445|-68.1973|baptist||Washburn|ME
+n358230748|Perham First Baptist Church|46.8445|-68.1973|baptist|681 Perham Rd|Washburn|ME|04766|(207) 455-4817|https://www.perhambaptist.org/
 n358230817|Seventh Day Adventist Church|46.6862|-68.0210|adventist||Presque Isle|ME
 n358230828|Smyrna Mills United Methodist Church|46.1303|-68.1636|methodist||Smyrna|ME
 n358230835|State Road Church|46.7356|-68.0925|||Presque Isle|ME
-n358230887|Woodland Church|46.8995|-68.1378|||Caribou|ME
+n358230887|Woodland Church|46.8995|-68.1378|||Caribou|ME|04736|(207) 492-2631|http://woodlandbaptistchurch.weebly.com/
 n3948130090|Camp Nomacca|46.7494|-68.0695|adventist|64 Nomacca Drive|Mapleton|ME|04757|(207) 227-0522|https://www.nomacca.com/
-w1088700378|Dyer Brook Community Church|46.0892|-68.1838|nondenom|950 Dyer Brook Road|Dyer Brook|ME|04747|||Su 10:00-12:00
-w1164260404|Ashland Advent Christian Church|46.6312|-68.4015||42 Exchange Street|Ashland|ME|04732
+o108359655643200|Westleyan Church Of Crystal|46.0210|-68.3749||360 Winding Hill Rd|Crystal|ME|04747|(207) 463-2052|https://secure.wesleyan.org/district/atlantic/churches
+o115944742830553|Caribou Seventh-Day Adventist Church|46.8572|-68.0110|adventist|650 Main St|Caribou|ME|04736|(207) 492-0049|https://www.adventistdirectory.org
+o135675115324712|Gray Memorial United Methodist Church|46.8603|-68.0166|methodist|2 Prospect St|Caribou|ME|04736|(207) 498-2103|http://www.bgmumc.com/
+o142524572996447|New Song Church|46.7521|-68.0463||36 Chandler Rd|Presque Isle|ME|04769|(207) 551-6223
+o144337988442349|Dunntown Advent Christian Church|46.8304|-68.1805||13 N Wade Rd|Wade|ME|04786|(207) 455-5970|http://www.dunntown.org/
+o158387585564065|Ashland Congregational Church|46.6325|-68.4049|ucc|48 Sheridan Rd|Ashland|ME|04732
+o160233368874015|County Road Baptist Church|46.1252|-68.0028|baptist|1643 County Rd|New Limerick|ME|04761|(207) 532-3381
+o172991939392547|Caribou United Baptist Church|46.8608|-68.0100|baptist|74 High St|Caribou|ME|04736|(207) 496-7881|https://unitedbaptist.org
+o173655590769466|Church of Christ in Caribou|46.8678|-68.0052|churchofchrist|9 Laurette Cir|Caribou|ME|04736|(207) 496-5361|http://churchofchristcaribou.weebly.com/
+o183513263889183|New Sweden Covenant Church|46.9416|-68.1364||40 Westmanland Rd|New Sweden|ME|04762|(207) 896-5297|http://newswedencovenant.org
+o190020414369404|Bethel Church Oakfield|46.1220|-68.1623||111 Oakfield Smyrna Rd|Oakfield|ME|04763|(207) 757-8263|https://www.betheloakfield.org/giving
+o196346032967891|Mapleton United Baptist Church|46.6821|-68.1500|baptist|1633 Main St|Mapleton|ME|04757|(207) 764-6034|http://www.abc-usa.org/
+o206660399101859|Holy Rosary Catholic Church|46.8556|-68.0078|catholic|34 Vaughn St|Caribou|ME|04736|(207) 498-2536|https://holy-rosary-church-me-1.hub.biz/
+o209134126719728|Patten Pentecostal Church|46.0022|-68.4467|pentecostal|101 Rte 11|Patten|ME|04765|(207) 528-2512|http://www.pattenpentecostalchurch.com
+o22121089976994|Turning Point Pentecostals of Perham|46.8582|-68.2079|pentecostal|961 Perham Rd|Perham|ME|04766
+o231321481116219|St Catherines Church|46.7903|-68.1607||24 Mc Manus St|Washburn|ME|04786|(207) 455-0907
+o23290685748211|Gustaf Adolph Lutheran Church|46.9387|-68.1201|lutheran|29 Capitol Hill Rd|New Sweden|ME|04762|(207) 896-3437|http://www.galc.org/
+o272023095841241|Freedom Church Maine|46.6900|-68.0182||53 Wilson St|Presque Isle|ME|04769|(207) 760-7491|https://freedomchurchmaine.online.church/
+o275137245383497|Oakfield Baptist Church|46.0991|-68.1515|baptist|72 Ridge Rd|Oakfield|ME|04763|(207) 757-8266
+o277455215378905|Lidstone Memorial United Methodist Church|46.7917|-68.1586|methodist|4 Hines St|Washburn|ME|04786|(207) 455-4726|http://www.umc.org
+o41131937045797|Washburn Pentecostal Church|46.7836|-68.1562|pentecostal|1202 Main St|Washburn|ME|04786|(207) 455-8511
+o54645809783365|Sacred Heart Catholic Church|46.9443|-68.0227|catholic|1143 Van Buren Rd|Caribou|ME|04736|(207) 498-2763|http://sacredheartcatholicchurch195.placeweb.site
+o6942140406689|Mapleton United Methodist Church|46.6818|-68.1623|methodist|1755 Main St|Mapleton|ME|04757|(207) 764-4241|http://www.umc.org/
+o73440968144682|Intervention Church|46.8449|-68.1392|pentecostal|584 Carson Rd|Woodland|ME|04736|(207) 227-9837
+o80230609768985|Calvary Chapel of Southern Aroostook County|46.0048|-68.2671|nondenom|58 Sherman St|Island Falls|ME|04747|(207) 356-4099
+o94529815550812|Assembly of Salvation Baptist Church|46.7873|-68.1503|baptist|20 Kim St|Washburn|ME|04786|(207) 227-2126
+o99311479711100|New Hope Global Methodist Church|46.6978|-68.0209|methodist|191 Parsons St|Presque Isle|ME|04769|(207) 768-0684|http://newhopegmc.com/
+w1088700378|Dyer Brook Community Church|46.0892|-68.1838|nondenom|950 Dyer Brook Road|Dyer Brook|ME|04747|(207) 757-8371|http://dyerbrookchurch.org/Home_Page.html|Su 10:00-12:00
+w1164260404|Ashland Advent Christian Church|46.6312|-68.4015||42 Exchange Street|Ashland|ME|04732|(207) 435-6669
 w1341043780|Masardis Pentacostal Church|46.5234|-68.3950|pentecostal||Masardis|ME
-w1341655080|Whittier Congregational Church|46.0101|-68.2692|ucc|15 Burleigh Street|Island Falls|ME|04747
-w1341655081|Island Falls United Baptist Church|46.0103|-68.2709|baptist|64 Cleaves Street|Island Falls|ME|04747
+w1341655080|Whittier Congregational Church|46.0101|-68.2692|ucc|15 Burleigh Street|Island Falls|ME|04747|(207) 433-7637
+w1341655081|Island Falls United Baptist Church|46.0103|-68.2709|baptist|64 Cleaves Street|Island Falls|ME|04747|(207) 463-2224
 w1517266625|Saint Agnes Catholic Church|46.0108|-68.2727|catholic|76 Sewall Street|Island Falls|ME|04747|(207) 532-2871
 w306171007|Aroostook Episcopal Church|46.8588|-68.0112|episcopal|3 Grove Street|Caribou|ME|04736
 w388346372|Saint Mark Catholic Church|46.6337|-68.4022|catholic|13 Allen Farm Road|Ashland|ME|04732|(207) 435-3591
-w473570845|Saint John's Episcopal Church|46.6799|-68.0145|episcopal|52 Second Street|Presque Isle|ME|04769
-w498657501|Nativity of the Blessed Virgin Mary Catholic Church|46.6787|-68.0162|catholic|333 Main Street|Presque Isle|ME|04769|(207) 498-2536
-w498849840|State Street Baptist Church|46.6814|-68.0138|baptist|221 State Street|Presque Isle|ME|04769
-w498852833|Bethany Baptist Church|46.6823|-68.0142|baptist|24 Second Street|Presque Isle|ME|04769
-w498852845|Presque Isle Congregational Church|46.6827|-68.0131|ucc|27 Church Street|Presque Isle|ME|04769
+w473570845|Saint John's Episcopal Church|46.6799|-68.0145|episcopal|52 Second Street|Presque Isle|ME|04769|(207) 764-4298|https://www.episcopalassetmap.org/dioceses/diocese-maine/list/st-johns-episcopal-church-1
+w498657501|Nativity of the Blessed Virgin Mary Catholic Church|46.6787|-68.0162|catholic|333 Main Street|Presque Isle|ME|04769|(207) 498-2536|http://stmaryscatholicchurch.com
+w498849840|State Street Baptist Church|46.6814|-68.0138|baptist|221 State Street|Presque Isle|ME|04769|(207) 768-3041|http://statestreetbaptist.com/
+w498852833|Bethany Baptist Church|46.6823|-68.0142|baptist|24 Second Street|Presque Isle|ME|04769|(207) 768-8811|https://bethany-baptist-church-study-second.hub.biz
+w498852845|Presque Isle Congregational Church|46.6827|-68.0131|ucc|27 Church Street|Presque Isle|ME|04769|(207) 764-4743|https://piucc.org/

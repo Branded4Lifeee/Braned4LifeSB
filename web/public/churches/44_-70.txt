@@ -1,20 +1,20 @@
-n14282512880|Bread Of Life Community Church|44.7446|-69.0132|nondenom|363 Lindsey Road|Newburgh|ME|04444|||Su 10:30; Th 18:30 "Bible study"
+n14282512880|Bread Of Life Community Church|44.7446|-69.0132|nondenom|363 Lindsey Road|Newburgh|ME|04444|(207) 341-0262|http://www.breadoflifecomchurch.com/|Su 10:30; Th 18:30 "Bible study"
 n1636037579|Way Side Chapel|44.2584|-69.9068|pentecostal||West Gardiner|ME
 n1692589082|Manchester Community Church|44.3259|-69.8620|nondenom|21 Readfield Road|Manchester|ME|04351|(207) 622-0738|http://www.manchestercommunitychurch.com/
 n2624211656|Kings Mills Whitefield Union Church|44.1705|-69.6274||25 Pittston Road|Whitefield|ME|04353
-n358211500|Bayshore Union Church|44.2909|-69.0084|||Lincolnville|ME|||||w
+n358211500|Bayshore Union Church|44.2909|-69.0084|baptist|2636 Atlantic Hwy|Lincolnville|ME|04849|(207) 789-5859|http://www.bayshorebaptistchurch.org/||w
 n358211670|Beedle Road Church|44.1431|-69.7928|||Richmond|ME
-n358212687|Bunker Hill Church|44.1309|-69.5145|||Nobleboro|ME
+n358212687|Bunker Hill Church|44.1309|-69.5145|baptist|1185 Bunker Hill Rd|Nobleboro|ME|04348|(207) 563-3449|https://www.bunkerhillbaptistchurch.com
 n358213154|Center Church|44.5951|-69.2339|||Thorndike|ME
 n358213240|Crossroads Church|44.9548|-69.1834|||Exeter|ME
 n358213748|Cornville Church|44.8559|-69.6514|||Cornville|ME
 n358220183|Greely Church|44.3784|-69.4531|||Palermo|ME
-n358221251|Knox Ridge Church|44.5395|-69.2659|||Knox|ME
+n358221251|Knox Ridge Church|44.5395|-69.2659|baptist|115 Knox Rdg N|Knox|ME|04986|(207) 568-3760|http://www.knoxridgechurch.org
 n358222115|Faith Church|44.5926|-69.0431|||Monroe|ME
 n358222417|North Montville Church|44.5009|-69.2803|||Freedom|ME
-n358222612|Old South Church|44.4503|-69.8528|||Belgrade|ME
+n358222612|Old South Church|44.4503|-69.8528||9 West Rd|Belgrade|ME|04917|(207) 624-2612|https://www.facebook.com/BelgradeOldSouthChurch/
 n358223259|South Unity Community Church|44.5828|-69.3267|nondenom||Unity|ME
-n358223690|Saint Giles Church|44.1995|-69.4920|||Jefferson|ME
+n358223690|Saint Giles Church|44.1995|-69.4920|episcopal|72 Gardiner Rd|Jefferson|ME|04348|(207) 242-2262|http://www.stgilesjefferson.org/
 n358223715|Saint Margarets Church|44.4201|-69.0023|||Belfast|ME
 n358223721|Saint Pauls Chapel|44.0481|-69.3778|||Bremen|ME
 n358224119|Tiffany Hill Chapel|44.4862|-69.7509|||Sidney|ME
@@ -23,170 +23,355 @@ n358225340|Union Church|44.8512|-69.7581|||Skowhegan|ME
 n358226136|Kendall Chapel|44.1721|-69.8536|||Gardiner|ME
 n358226196|First Union Church|44.3717|-69.7523|||Augusta|ME
 n358226202|Friends Church|44.3649|-69.7883|quaker|410 Old Belgrade Road|Augusta|ME|04330
-n358229061|Shepherd of the Faith Church|44.0881|-69.8048|||Richmond|ME
+n358229061|Shepherd of the Faith Church|44.0881|-69.8048||124 Main St|Richmond|ME|04357|(207) 656-3149
 n358229068|Holy Cross Ukrainian Orthodox Church|44.0809|-69.8056|orthodox|Sampson Street|Richmond|ME
 n358229071|United Methodist Church|44.0817|-69.8023|methodist||Richmond|ME
-n358229430|All Saints Episcopal Church|44.7873|-69.6981|episcopal||Skowhegan|ME
+n358229430|All Saints Episcopal Church|44.7873|-69.6981|episcopal|169 Malbons Mills Rd|Skowhegan|ME|04976|(207) 474-2629|https://allsaintsskowhegan.org/
 n358229522|Calvary Presbyterian Church|44.7856|-69.8833|presbyterian||Madison|ME
-n358229547|Fairfield United Methodist Church|44.5835|-69.6005|methodist||Fairfield|ME
-n358229549|First Baptist Church|44.7797|-69.3849|baptist||Pittsfield|ME
-n358229551|First Congregational Church|44.8553|-69.8992|ucc||Anson|ME
-n358229562|Hartland First Baptist Church|44.8853|-69.4475|baptist||Hartland|ME
+n358229547|Fairfield United Methodist Church|44.5835|-69.6005|methodist||Fairfield|ME||(207) 453-7505|http://umc.org/
+n358229549|First Baptist Church|44.7797|-69.3849|baptist|245 Main St|Pittsfield|ME|04967|(207) 487-5075|http://www.pittsfieldfbc.org/
+n358229551|First Congregational Church|44.8553|-69.8992|ucc|21 Elm St|Anson|ME|04958|(207) 635-2748|http://naccc.com
+n358229562|Hartland First Baptist Church|44.8853|-69.4475|baptist|10 Elm St|Hartland|ME|04943|(207) 938-4250|http://www.hartlandfirstbaptist.com/
 n358229564|Hartland Methodist Church|44.8828|-69.4467|methodist||Hartland|ME
 n358229578|Madison Congregational Church|44.7978|-69.8803|ucc||Madison|ME
 n358229581|Madison Methodist Church|44.7984|-69.8823|methodist||Madison|ME
 n358229610|Riverfront Church of God|44.7584|-69.7273|pentecostal||Skowhegan|ME
-n358229625|Saint Martins Episcopal Church|44.8469|-69.3581|episcopal||Palmyra|ME
-n358229639|Trinity Evangelical Free Church|44.7590|-69.7231|||Skowhegan|ME
+n358229625|Saint Martins Episcopal Church|44.8469|-69.3581|episcopal|900 Main St|Palmyra|ME|04965|(207) 938-3385|http://www.stmartinspalmyra.episcopalmaine.org
+n358229639|Trinity Evangelical Free Church|44.7590|-69.7231||12 McLellan St|Skowhegan|ME|04976|(207) 474-8833
 n358229640|United Baptist Church of Madison|44.7992|-69.8828|baptist||Madison|ME
-n358230094|Appleton Baptist Church|44.2917|-69.2500|baptist||Appleton|ME
-n358230113|Assembly of God Church|44.0781|-69.1745|pentecostal||Thomaston|ME
-n358230125|Chestnut Street Baptist Church|44.2087|-69.0648|baptist||Camden|ME
-n358230128|Christian Science Reading Room|44.2076|-69.0670|||Camden|ME
+n358230094|Appleton Baptist Church|44.2917|-69.2500|baptist|108 Searsmont Rd|Appleton|ME|04862|(207) 785-4921|https://appletonbaptistchurch.com/
+n358230113|Assembly of God Church|44.0781|-69.1745|pentecostal|14 Roxbury St|Thomaston|ME|04861|(207) 354-6671|https://thomastonag.org
+n358230125|Chestnut Street Baptist Church|44.2087|-69.0648|baptist|29 Chestnut St|Camden|ME|04843|(207) 236-2195|http://www.chestnutstreetbaptist.org/
 n358230130|Church of the Nazarene|44.2876|-69.2473|nazarene||Appleton|ME
-n358230145|Federated Church in Thomaston|44.0770|-69.1828|||Thomaston|ME
+n358230145|Federated Church in Thomaston|44.0770|-69.1828||8 Hyler St|Thomaston|ME|04861|(207) 354-6105|http://federatedchurchthomaston.com/
 n358230155|Grace Bible Fellowship Building|44.1015|-69.1359|nondenom||Rockland|ME
 n358230156|Grace Pentecostal Church|44.0932|-69.1104|pentecostal||Rockland|ME
 n358230162|Harmony Bible Baptist Church|44.0106|-69.1317|baptist|17 Village Road|Spruce Head|ME|04859
-n358230166|Hope Community Bible Church|44.2656|-69.1570|nondenom||Hope|ME
-n358230191|Littlefield Memorial Baptist Church|44.1197|-69.1008|baptist||Rockland|ME
-n358230209|Owls Head Baptist Church|44.0802|-69.0575|baptist||Owls Head|ME
-n358230216|Peoples United Methodist Church|44.0510|-69.1272|methodist||South Thomaston|ME
-n358230243|Saint Thomas Episcopal Church|44.2076|-69.0645|episcopal||Camden|ME
-n358230246|Second Congregational Church|44.1201|-69.2387|ucc||Warren|ME
-n358230250|South Hope Community Church|44.2151|-69.1962|nondenom||West Rockport|ME
+n358230166|Hope Community Bible Church|44.2656|-69.1570|nondenom|16 Church St|Hope|ME|04847|(207) 763-4567|http://www.hopecommunitybiblechurch.org
+n358230191|Littlefield Memorial Baptist Church|44.1197|-69.1008|baptist|1 Waldo Ave|Rockland|ME|04841|(207) 594-5093|http://www.littlefieldbaptistchurch.org/
+n358230209|Owls Head Baptist Church|44.0802|-69.0575|baptist|37 S Shore Dr|Owls Head|ME|04854|(207) 594-2363|http://www.owlsheadbaptistchurch.com/
+n358230216|Peoples United Methodist Church|44.0510|-69.1272|methodist|13 Chapel St|South Thomaston|ME|04858|(207) 594-5518|http://www.umc.org/find-a-church/church/10108
+n358230243|Saint Thomas Episcopal Church|44.2076|-69.0645|episcopal|33 Chestnut St|Camden|ME|04843|(207) 236-3680|http://www.stthomascamdenme.org/
+n358230246|Second Congregational Church|44.1201|-69.2387|ucc|252 Main St|Warren|ME|04864|(207) 273-2338|https://www.youtube.com/playlist
+n358230250|South Hope Community Church|44.2151|-69.1962|nondenom||West Rockport|ME||(207) 785-4426|http://www.southhopecommunitychurch.org/index.html
 n358230260|Vesper Hill Childrens Chapel|44.1779|-69.0586|||Rockport|ME
-n358230267|Warren Baptist Church|44.1206|-69.2353|baptist||Warren|ME
-n358230271|Washington Village Baptist Church|44.2759|-69.3673|baptist||Washington|ME
-n358230294|Bremen Union Church|44.0170|-69.4207|||Bremen|ME
+n358230267|Warren Baptist Church|44.1206|-69.2353|baptist||Warren|ME||(207) 273-4400|http://www.baptistchurchofwarren.org/
+n358230271|Washington Village Baptist Church|44.2759|-69.3673|baptist|33 Liberty Rd|Washington|ME|04574|(207) 845-2447|http://www.washingtonvillagechurch.org
+n358230294|Bremen Union Church|44.0170|-69.4207||523 Waldoboro Rd|Bremen|ME|04551|(207) 529-5020|http://www.bremenchurch.org/
 n358230318|First Baptist Church|44.0879|-69.3739|baptist||Waldoboro|ME
-n358230320|First Baptist Church|44.2045|-69.4753|baptist||Jefferson|ME
-n358230331|Head Tide Church|44.1140|-69.6245||29 Head Tide Church Road|Alna|ME|04535
-n358230357|Newcastle Alna Baptist Church|44.1076|-69.6056|baptist|254 Head Tide Road|Alna|ME|04535
+n358230320|First Baptist Church|44.2045|-69.4753|baptist|24 Waldoboro Rd|Jefferson|ME|04348|(443) 465-8106
+n358230331|Head Tide Church|44.1140|-69.6245||29 Head Tide Church Road|Alna|ME|04535|(207) 687-7010|http://headtidechurch.placeweb.site
+n358230357|Newcastle Alna Baptist Church|44.1076|-69.6056|baptist|254 Head Tide Road|Alna|ME|04535|(207) 586-6107|http://www.abc-usa.org
 n358230363|Old German Meeting House|44.0940|-69.3853|||Waldoboro|ME
 n358234731|Carmel Bible Conference|44.7992|-69.0639|||Carmel|ME
-n358234798|Emmanuel Church|44.7670|-69.2078|||Plymouth|ME
+n358234798|Emmanuel Church|44.7670|-69.2078|baptist|1913 Moosehead Trl|Plymouth|ME|04969|(207) 341-0341|http://www.churchinplymouth.net/
 n358234805|Exeter Church|44.9678|-69.1398|||Exeter|ME
-n358234947|Newport Full Gospel Church|44.8303|-69.2662|pentecostal||Newport|ME
+n358234947|Newport Full Gospel Church|44.8303|-69.2662|pentecostal|111 Elm St|Newport|ME|04953|(207) 368-5712
 n358235035|South Levant Baptist Church|44.8545|-69.0106|baptist||Levant|ME
-n358235058|United Methodist Church|44.9237|-69.2648|methodist||Corinna|ME
+n358235058|United Methodist Church|44.9237|-69.2648|methodist|16 Dexter Rd|Corinna|ME|04928|(207) 278-5000|http://www.corinnaumc.org/
 n358235074|West Levant Church of God|44.9031|-69.0106|pentecostal||Kenduskeag|ME
 n358235088|Glory Chapel|44.7967|-69.0550|||Carmel|ME
-n4042844240|Church of the Nazarene|44.0092|-69.8997|nazarene|Main Street|Bowdoinham|ME|04008
+n4042844240|Church of the Nazarene|44.0092|-69.8997|nazarene|Main Street|Bowdoinham|ME|04008|(207) 751-6888|https://www.facebook.com/groups/1375467129381382/
 n4044975916|The Old Bowdoinham Meetinghouse|44.0235|-69.8461||Abagadassette Road|Bowdoinham|ME|04008
-n4936747553|Solid Rock Church of God|44.7814|-69.3847|pentecostal||Pittsfield|ME
+n4936747553|Solid Rock Church of God|44.7814|-69.3847|pentecostal|122 Manson St|Pittsfield|ME|04967|(207) 487-5016|https://www.churchofgod.org/
 n5930780288|Cornerstone Church|44.0984|-69.1086|||Rockland|ME
-n7185322308|Norridgewock Seventh-Day Adventist Church|44.7137|-69.7997|adventist|30 Upper Main Street|Norridgewock|ME|04957
-n7242811615|Apostolic Christian Life Church|44.0836|-69.1431|pentecostal|16 Thomaston Street|Rockland|ME|04841||http://apostolicchristianlifecenter.org/
+n7185322308|Norridgewock Seventh-Day Adventist Church|44.7137|-69.7997|adventist|30 Upper Main Street|Norridgewock|ME|04957|(207) 634-5054|https://norridgewockme.adventistchurch.org/
+n7242811615|Apostolic Christian Life Church|44.0836|-69.1431|pentecostal|16 Thomaston Street|Rockland|ME|04841|(207) 596-0270|http://apostolicchristianlifecenter.org/
 n7549440610|First Baptist Church of Mount Vernon|44.5033|-69.9884|baptist|321 Pond Road|Mount Vernon|ME|04352|||Su 10:00-11:00
-n7549534817|Windsor Christian Fellowship|44.2977|-69.5855||9 Reed Road|Windsor|ME|04363||https://windsorchristianfellowship.me/|Su 10:00
+n7549534817|Windsor Christian Fellowship|44.2977|-69.5855||9 Reed Road|Windsor|ME|04363|(207) 213-8845|https://windsorchristianfellowship.me/|Su 10:00
 n7566919147|Kingdom Life Church|44.5555|-69.7365||191 High Street|Oakland|ME|04963|(207) 692-7707|https://www.klcmaine.com/|Su 09:00-10:30,11:00-12:30,18:00-20:00
-n7566920303|Blood Bought Church|44.5436|-69.6910|pentecostal|866 Kennedy Memorial Drive|Oakland|ME|04963
-w1010369074|First Baptist Church of Rome|44.5853|-69.8674|baptist||Rome|ME
-w1114978022|Dixmont Corner Church|44.6806|-69.1615|||Dixmont|ME
-w1153384259|First Congregational Church of Wiscasset|44.0041|-69.6681|ucc|28 High Street|Wiscasset|ME|04578
-w1153385309|Saint Philip's Episcopal Church|44.0053|-69.6670|episcopal|12 Hodge Street|Wiscasset|ME|04578
-w1163476114|Canaan Calvary Church|44.7626|-69.5597||299 Main Street|Canaan|ME|04924
+n7566920303|Blood Bought Church|44.5436|-69.6910|pentecostal|866 Kennedy Memorial Drive|Oakland|ME|04963|(207) 649-0807
+o101970242366681|New Beginnings Church of Rockland|44.0985|-69.1086||37 Water St|Rockland|ME|04841|(207) 598-0674|http://www.nbcrockland.com/
+o102213837083205|Rockland Congregational Church|44.1043|-69.1203|ucc|180 Limerock St|Rockland|ME|04841|(207) 594-8656|http://www.rocklandcongregationalchurch.org/
+o102672947023743|Cox Memorial United Methodist Church|44.2863|-69.7936|methodist|29 Middle St|Hallowell|ME|04347|(207) 622-6636|https://www.zeffy.com/en-US/donation-form/rooted-in-faith-growing-together-2
+o104391916264766|Safe Harbor Community Chapel|44.0997|-69.3807||50 Mill Street|Waldoboro|ME|04572|(207) 350-7992
+o107646169625896|The Light Of The World Church, Augusta Maine|44.3301|-69.7849||179 Mt Vernon Ave #6|Augusta|ME|04330
+o110267944191471|Swanville Community Church|44.5221|-69.0022|nondenom|15 Town House Rd|Swanville|ME|04915|(207) 338-3723|http://swanvillechurch.org/
+o111816286489310|Lakes Christian Fellowship|44.4791|-69.8468||744 Augusta Rd|Belgrade|ME|04917|(207) 495-2200|http://www.lakescf.org/
+o111931876437226|Clinton Baptist Church|44.6384|-69.5044|baptist|10 Spring St|Clinton|ME|04927|(207) 426-2211|http://www.clintonbaptistchurch.com/
+o112019100163627|Holy Archangels Orthodox Church|44.5565|-69.6380|orthodox|54 North St|Waterville|ME|04901|(207) 737-4378|http://www.holyarchangelsmaine.org/
+o112752608548124|Deeper Life Assembly|44.7827|-69.4287||97 Higgins Rd|Pittsfield|ME|04967|(207) 487-3085|http://deeperlifeassembly.org
+o113331168550143|Sheepscot Community Church|44.0497|-69.6089|nondenom|8 The Kings Hwy|Newcastle|ME|04553|(207) 882-5450|http://sites.google.com/site/sheepscottcommunitychurch/
+o113773666302677|Augusta Gospel Hall|44.3657|-69.7880||421 Old Belgrade Rd|Augusta|ME|04330|(207) 485-5672|http://Augustagospelhall.com/
+o11529371587473|Winthrop United Methodist Church|44.3060|-69.9749|methodist|58 Main St|Winthrop|ME|04364|(207) 377-8620|http://www.winthropumc.org
+o116327120846092|Grace Bible Church of Oakland|44.5690|-69.7104|nondenom|333 Oak St|Oakland|ME|04963|(207) 465-2699
+o116526360064425|Community United Methodist Church of North Anson|44.8555|-69.8969|methodist|31 N Main St|North Anson|ME|04958|(207) 635-2122|http://www.neumc.org/
+o117989890338350|Corinna Seventh-day Adventist Church|44.9240|-69.2540|adventist|68 Exeter Rd|Corinna|ME|04928|(207) 341-3687|https://corinname.adventistchurch.org/
+o121255990479633|New Beginnings Church of God|44.5727|-69.6419|pentecostal|392 Main St|Waterville|ME|04901|(207) 873-1554|http://newbeginningscog.org/
+o122468230566628|Lutheran Church of the Resurrection in Waterville ME|44.5558|-69.6191|lutheran|36 Cool St|Waterville|ME|04901|(207) 872-5208
+o126424892054565|Calvary Pentecostal Church|44.7855|-69.8836|pentecostal|160 Old Point Ave|Madison|ME|04950|(207) 696-3316|https://ag.org/church
+o132275692979022|Unity Union Church|44.6133|-69.3315||13 Depot St|Unity|ME|04988|(207) 948-3473|http://unityunionchurch.homestead.com
+o133053761337689|Grace Linn Memorial UMC|44.8851|-69.4478|methodist|8 Seekins St|Hartland|ME|04943|(207) 938-2025|http://www.gracelinnumc.org/
+o134473933663075|East Pittston United Methodist|44.1792|-69.6721|methodist|1083 E Pittston Rd|Pittston|ME|04345|(207) 582-5188|https://epumcrumc.wordpress.com
+o140229691021900|Aldersgate United Methodist Church|44.1379|-69.1224|methodist|15 Wesley Ln|Rockland|ME|04841|(207) 596-5715|https://www.neumc.org/persondetail/556508
+o140567958279876|Calvary Baptist Church|44.7915|-69.3649|baptist|573 Oxbow Rd|Pittsfield|ME|04967|(207) 487-5569|https://www.pittsfieldhistoricalsociety.org/calvary-baptist-church
+o141449109254936|Riverside Baptist Church of Pishon Ferry|44.6866|-69.6288|baptist|1 Pishon Ferry Rd|Clinton|ME|04927|(207) 649-4494
+o143443345602078|Granite Hill Church|44.2957|-69.8162||76 Town Farm Rd|Hallowell|ME|04347|(207) 626-0595|https://granitehillchurch.churchcenter.com/
+o147063656137810|Stetson Union Church|44.8918|-69.1590||1059 Mullen Rd|Stetson|ME|04488|(207) 277-3413
+o148410375685103|Veracity Chapel|44.4414|-69.1477|baptist|26 S Main St|Morrill|ME|04952|(207) 342-5238|http://www.veracitychapel.com/
+o151078483702993|Living Water Community Church|44.5661|-69.6738|nondenom|169 Rice Rips Rd|Oakland|ME|04963|(207) 200-8223|https://www.livingwaterchurch.me/
+o159077103153878|Waterville Seventh Day Adventist Church|44.5823|-69.6367|adventist|102 Ridge Rd|Fairfield|ME|04937|(207) 872-9900|http://watervilleme.adventistchurch.org/
+o161139560598254|United Baptist Church|44.5446|-69.7210|baptist|45 Church St|Oakland|ME|04963|(207) 465-7828|http://www.oaksumc.org/
+o162319001915166|Church Of The Holy Light|44.4258|-69.0066||96 Main St|Belfast|ME|04915|(207) 322-7898
+o164749924008591|First Baptist Church of Fairfield|44.5894|-69.5963|baptist|12 Newhall St|Fairfield|ME|04937|(207) 453-0170|http://www.firstbaptistfairfield.com/
+o16845079822136|Riverside Assembly|44.5830|-69.5963||32 Water St|Fairfield|ME|04937|(207) 453-7342|http://riversideassembly.org/
+o168765340094568|East Monmouth Methodist Church|44.2432|-69.9788|methodist|573 ME-135|Monmouth|ME|04259|(207) 933-6573|http://eastmonmouthumc.org/
+o172984097116338|The Church of the Nazarene|44.2143|-69.2752|nazarene|85 Town House Rd|Union|ME|04862|(207) 785-5600|http://nazarene.org
+o175748009822951|Union Church of Belgrade Lakes|44.5255|-69.8863||67 Main St|Belgrade Lakes|ME|04918|(207) 495-3599|http://www.unionchurchmaine.org/
+o179491293503981|CenterPoint Community Church|44.7988|-69.8915|nondenom|16 Church St|Anson|ME|04911|(207) 696-8188
+o180152769205883|Winthrop Congregational Church|44.3069|-69.9736|ucc|10 Bowdoin St|Winthrop|ME|04364|(207) 377-2063|http://www.wccucc.org/
+o180389014493231|Cornerstone Christian Fellowship|44.4746|-69.6757||2539 Riverside Dr|Vassalboro|ME|04989|(207) 877-7661|http://www.ccfmaine.com/
+o18259370218482|The Anchor Church|44.1843|-69.0853||245 Commercial St|Rockport|ME|04856|(207) 230-8126|https://theanchor.me/
+o184769084458479|Calvary Chapel Penobscot Valley|44.8258|-69.1117|nondenom|1116 Lakins Rd|Etna|ME|04434|(207) 275-6892|http://www.ccpenobscotvalley.com/
+o185734435084808|United Methodist Church|44.6381|-69.5014|methodist|36 Church St|Clinton|ME|04927|(207) 426-9519|http://www.umc.org/
+o187902923231271|Fresh Start Ministries|44.4253|-69.0070||9 Beaver St|Belfast|ME|04915|(207) 485-5507|http://freshstartministries.net/
+o18795100070970|Hartland Full Gospel Church|44.8786|-69.4430|pentecostal|164 Elm St|Hartland|ME|04943|(207) 938-4659
+o190298337861967|Vassalboro United Methodist Church|44.4655|-69.6149|methodist|614 Main St|Vassalboro|ME|04989|(207) 873-5564|https://secure.myvanco.com/L-ZWKT/home
+o190340126887538|Central Church|44.4008|-69.5568||627 ME-3|China|ME|04358|(207) 623-0911
+o19057841920646|Gardiner Church of the Nazarene|44.1887|-69.8177|nazarene|6 Nazarene Way|Gardiner|ME|04345|(207) 582-5107|http://www.gardinernazarene.org/
+o19106529650861|Calvary Baptist Church|44.0807|-69.2233|baptist|185 Atlantic Hwy|Warren|ME|04864|(207) 273-2061|http://cbcwarren.org/
+o191369485652718|Christ Chapel Maine|44.7544|-69.0689||60 Swett Rd|Carmel|ME|04401||http://Christchapelme.org/
+o191859232021587|St Patrick Celtic Orthodox Mission|44.2028|-69.7578|orthodox|47 Turner Dr|Pittston|ME|04345|(207) 512-2229|http://www.orthodoxie-celtique.net/index_english.html
+o19373739544164|Harmony Bible Church|44.0328|-69.1404|nondenom|337 Spruce Head Rd|South Thomaston|ME|04858|(207) 808-0596
+o196444839371668|Evergreen Wilderness Chapel|44.9338|-69.8395||1790 River Rd|Solon|ME|04979|(207) 643-2636
+o197655150683448|Crossroads Community Baptist Church|44.2947|-69.1104|baptist|523 Hope Rd|Lincolnville|ME|04849|(207) 706-6502|https://crossroadsbc.org
+o198271745919439|South Liberty Baptist Church|44.3207|-69.3590|baptist|2895 Burkettville Rd|Liberty|ME|04949|(207) 845-6013|https://slbme.org/
+o198335403814759|Church of the Open Bible|44.9188|-69.6807||105 S Main St|Athens|ME|04912|(207) 654-2344|http://www.athensopenbible.org
+o199493365000280|Shawmut Chapel|44.6237|-69.5872||57 Bray Ave|Fairfield|ME|04937|(207) 238-0061
+o199840947067622|Salvation Army Church|44.0992|-69.1289|salvation|27 Payne Ave|Rockland|ME|04841|(207) 594-5326|https://easternusa.salvationarmy.org/northern-new-england/rockland/
+o203266899797117|Brooks Bible Church|44.5558|-69.1268|nondenom|30 Jewell St|Brooks|ME|04921|(207) 722-3731|https://brooksbiblechurch.org/
+o205921312313966|Second Baptist Church|44.3784|-69.4525|baptist|30 Sidney Rd|Palermo|ME|04354|(207) 313-1383|http://sbcpalermo.podbean.com/
+o206758425877775|Randolph United Methodist Church|44.2389|-69.7642|methodist|16 Asbury St|Randolph|ME|04346|(207) 582-5188|https://www.neumc.org/
+o20856942595447|Waterville UCC|44.5546|-69.6300|ucc|21 College Ave|Waterville|ME|04901|(207) 872-8976
+o210947974395938|Apostolic Church|44.3197|-69.8265|pentecostal|500 Western Ave|Augusta|ME|04330|(207) 622-1414|http://apostolicchurch.org
+o213066310028722|St Theresa's Catholic Church|44.5452|-69.7207|catholic|35 Church St|Oakland|ME|04963|(207) 465-3856|http://sttheresaoakland.org
+o214898687454298|Liberty Baptist Church|44.3907|-69.3042|baptist|96 Main St|Liberty|ME|04949|(207) 299-0402|http://www.lbcmaine.org/
+o216961690486228|Winslow Baptist Church|44.5120|-69.6585|baptist|1040 Augusta Rd|Winslow|ME|04901|(207) 873-0531|http://www.winslowbaptistchurch.org/
+o220851009613055|South China Community Church|44.3958|-69.5736|nondenom|246 Village St|China|ME|04358|(207) 445-4111|http://www.southchinacommunitychurch.org
+o221982995713641|Pleasant Street Christian Church|44.9220|-69.2645||33 St Albans Rd|Corinna|ME|04928|(207) 399-1246
+o222381826307657|Lakeview Orthodox Presbyterian Church|44.1558|-69.1137|presbyterian|188 Rockland St|Rockport|ME|04856|(207) 594-2264|http://lopcme.org
+o223706584591923|Grace Community Chapel|44.2106|-69.8186||187 Lewiston Rd|West Gardiner|ME|04345|(207) 582-7145|http://www.grace-chapel.org/
+o22416593855177|Transfiguration Hermitage|44.3319|-69.5459||197 Windsor Neck Rd|Windsor|ME|04363|(207) 445-8031|http://www.transfigurationhermitage.org/
+o226394640311165|East Dixmont Community Church|44.6727|-69.0722|nondenom|34 Churchhill Rd|Dixmont|ME|04932|(207) 234-4272
+o226753907582087|Sheepscot Valley Community Church|44.1703|-69.6273|nondenom|25 Pittston Rd|Whitefield|ME|04353|(207) 446-9705|http://www.sheepscotchurch.com/
+o227399968165117|Kennebec Valley Baptist Church|44.5722|-69.6667|baptist|91 Marston Rd|Waterville|ME|04901|(207) 872-7021|http://kvbchurch.org/
+o230724325920949|United Pentecostal Church|44.5054|-69.6827|pentecostal|1 Trafton Rd|Waterville|ME|04901|(207) 509-9126|http://www.upci.org
+o232398661455450|East Benton Christian Church|44.5831|-69.4752||500 E Benton Rd|Benton|ME|04901|(207) 453-6120
+o232794110360354|North Windsor Baptist Church|44.3413|-69.5816|baptist|955 Ridge Rd|Windsor|ME|04363|(207) 445-2231|https://sites.google.com/northwindsorbaptistchurch.org/northwindsorbaptistchurch/home
+o233135627556198|Wayside Chapel|44.2583|-69.9068||75 Neck Rd|West Gardiner|ME|04345|(207) 215-8801
+o234788463644106|First Baptist Church|44.1047|-69.1209|baptist|215 Limerock St|Rockland|ME|04841|(207) 594-8363|http://www.fbcrockland.org
+o236234858738429|Morse's Corner Baptist Church|44.9387|-69.2299|baptist|4 White Rd|Corinna|ME|04928|(207) 278-8601|http://www.abc-usa.org
+o238084476390556|Fairfield Center United Methodist Church|44.6096|-69.6614|methodist|3 Ohio Hill Rd|Fairfield|ME|04937|(207) 453-4471|https://www.facebook.com/FCUMCCBP
+o238161068283563|North Waldoboro Church of the Nazarene|44.1838|-69.3759|nazarene|1640 Old Augusta Rd|Waldoboro|ME|04572|(913) 577-0500
+o239413378162684|Unity Church of Christ|44.6119|-69.3371|churchofchrist|59 School St|Unity|ME|04988|(207) 948-2111|http://www.churches-of-christ.net/usa/me_churches.html
+o242095586308337|Graceway|44.3044|-69.7640||5 Glenridge Dr|Augusta|ME|04330|(207) 203-0080
+o242450167043855|Belfast Church of the Nazarene|44.4470|-69.0001|nazarene|95 Swan Lake Ave|Belfast|ME|04915|(207) 338-3740|http://www.nazarene.org
+o243317354903103|First United Pentecostal Church of Augusta|44.3718|-69.7949|pentecostal|15 Wilson St|Augusta|ME|04330|(207) 622-1721|https://www.facebook.com/firstupc
+o244015461937337|Calvary Four Square Church|44.2094|-69.7885||109 Old Brunswick Rd|Gardiner|ME|04345|(207) 582-5728|http://www.gardinerfoursquare.org/
+o245982925656142|Spruce Head Community Church|44.0105|-69.1315|nondenom|18 Village Rd|South Thomaston|ME|04859|(207) 691-8536|http://www.spruceheadcommunitychurch.com
+o246320701603431|First Congregational Church|44.7843|-69.3830|ucc|132 Somerset Ave|Pittsfield|ME|04967|(207) 487-6947|https://www.pittsfieldhistoricalsociety.org/first-congregational-church-of-the-united-church-of-christ
+o249096452502166|Brooks Pentecostal Church|44.5609|-69.1105|pentecostal|178 Monroe Hwy|Brooks|ME|04921|(207) 722-3197|http://brookspentecostalchurch.org
+o249153129929998|Albion Christian Church|44.5330|-69.4370||51 Main St|Albion|ME|04910|(207) 437-2329|http://albionchristianchurch.com/
+o249311580741595|Church Hill Baptist Church|44.3346|-69.7304|baptist|258 Church Hill Rd|Augusta|ME|04330|(207) 622-4248|http://churchhillbaptist.com/
+o250914910814949|High Street Congregational Church|44.8366|-69.2775|ucc|24 High St|Newport|ME|04953|(207) 368-5292|https://www.ucc.org/church/high-street-congregational-ucc
+o251854303140285|First Congregational Church Pittston Maine|44.1988|-69.7539|ucc|21 Arnold Rd|Pittston|ME|04345|(207) 200-6024|http://www.pittstonchurch.org/
+o252867976097757|Midcoast Friends Meeting|44.0493|-69.5099|quaker|77 Belvedere Rd|Damariscotta|ME|04543|(207) 563-3757|http://midcoastfriendsmeeting.org/
+o253322880640332|Searsmont United Methodist Church|44.3681|-69.1747|methodist||Searsmont|ME||(207) 785-4140
+o255579402000443|High Praises Lighthouse|44.8007|-69.8450||514 Main St|Madison|ME|04950|(207) 399-0143
+o256021839859202|Christ Community Fellowship|44.7994|-69.8832||43 Maple St|Madison|ME|04950|(207) 431-3171|http://www.ccfmadison.org/
+o256423988730949|Christ Reformed Church|44.5431|-69.7314|reformed|107 Belgrade Rd|Oakland|ME|04963|(207) 716-7957|https://www.crcmaine.church/
+o257573925727723|A Healing Place|44.2296|-69.7751||17 Brunswick Ave|Gardiner|ME|04345|(207) 592-0687|http://www.Awakennow.me/
+o258496960070519|Vassalboro Friends Meeting|44.4496|-69.6033|quaker|48 S Stanley Hill Rd|Vassalboro|ME|04989|(570) 580-4989|https://www.vassalboroquakers.org/
+o259329634254237|Dunn's Corner Baptist Church|44.4154|-69.9171|baptist|238 Wings Mills Rd|Mt Vernon|ME|04352|(207) 897-8619|http://www.dcbc.church/
+o259836100918207|Highland Avenue United Methodist Church|44.2323|-69.7752|methodist|31 Highland Ave|Gardiner|ME|04345|(207) 582-2303|http://www.winthropumc.org
+o259960252359259|RezLife Church|44.5811|-69.6388||66 Ridge Rd|Waterville|ME|04901|(207) 994-2194|http://mainechurch.org/
+o260583466941494|Crossing Life Church and Community Center|44.8072|-69.0648||87 Damascus Rd|Carmel|ME|04419|(207) 267-4528
+o261240307602639|South Gardiner Baptist Church|44.1865|-69.7576|baptist|641 River Ave|Gardiner|ME|04345|(207) 582-3751|http://www.sgbchurch.org
+o261655820191612|Abundant Grace Ministries|44.3715|-69.1706||3 Brierley Road|Searsmont|ME|04973|(207) 323-3883|http://www.abundantgraceministries.us
+o261761619549804|Bowdoin Center Baptist Church|44.0149|-69.9739|baptist|964 E Burrough Rd|Bowdoin|ME|04287|(207) 666-8163|http://www.biblefundamentals.org/BCBC/
+o262333967971643|Central Church|44.3183|-69.7472|nondenom|20 Mission Ave|Augusta|ME|04330|(207) 623-0911|http://www.centralchurch.me/
+o26263291958566|Etna Foursquare Church|44.8258|-69.1120|pentecostal|1116 Lakins Rd|Etna|ME|04434|(207) 269-2111|http://www.foursquare.org/churches/30588
+o265245652679000|American Baptist Churches Me|44.4632|-69.5338|baptist|283 Neck Rd|South China|ME|04358|(207) 622-6291|https://www.abcom.org
+o265680834255423|First Congregational Church Of Brooks UCC|44.5515|-69.1215|ucc|22 Veterans Hwy|Brooks|ME|04921|(207) 722-3295
+o265961415345478|St. Andrew's Winthrop|44.2976|-69.9971||9 Turkey Ln|Winthrop|ME|04364|(207) 395-2015|http://standrewswinthrop.org/
+o268773080206864|First Congregational Church of Benton Falls|44.5782|-69.5521|ucc|106 Falls Rd|Benton|ME|04901||https://www.midmainechamber.com/cms/index.php/user-profile/userprofile/bentonfalls
+o271326272994815|Quaker Hill Christian Church|44.5830|-69.3267|quaker|1827 Quaker Hill Rd|Unity|ME|04988|(207) 948-2468|http://www.quakerhillchristianchurch.com
+o275055132388441|South Solon Meeting House|44.9131|-69.7786||1 Meeting House Rd|Solon|ME|04979|(207) 431-0528|http://www.southsolonmeetinghouse.org
+o276842566104783|North Vassalboro Baptist Church|44.4881|-69.6236|baptist|996 Main St|Vassalboro|ME|04989|(207) 242-3614|http://www.northvassalborobaptistchurch.com
+o27790234410637|Calvary Chapel Kennebec Valley|44.6105|-69.5967|nondenom|165 Skowhegan Rd|Fairfield|ME|04937|(207) 453-7846|http://www.plowboyministries.org/
+o280285818435779|Cornerstone Baptist Church|44.2183|-69.0906|baptist|164 Cobb Rd|Camden|ME|04843|(207) 236-0687|http://cornerstonecamden.org
+o280866030889231|CrossPointe|44.0356|-69.5370||4 Mills Rd|Newcastle|ME|04553|(207) 350-1716|https://www.crosspointeme.org/
+o31370310046770|Searsmont Seventh-day Adventist Church|44.4058|-69.2242|adventist|18 Belfast Augusta Rd|Searsmont|ME|04973|(207) 342-2075|https://searsmontme.adventistchurch.org/
+o33785858692101|Jesse Lee Church|44.3622|-69.9116||198 Plains Rd|Readfield|ME|04355|(207) 685-4211|http://en.wikipedia.org/wiki/Jesse_Lee_Church
+o33835086825948|Truth Baptist Church|44.2120|-69.4868|baptist|154 Augusta Rd|Jefferson|ME|04348|(207) 557-5832|http://tbcmaine.org/
+o34219956694598|Grace Baptist Church|44.2403|-69.7334|baptist|28 Togus Rd|Chelsea|ME|04330|(207) 582-5087|https://www.youtube.com/channel/UCgyNivdsWdusTaWT6zpd_Lw
+o34769662709302|Palermo Christian Church|44.3994|-69.4709||322 Branch Mills Rd|Palermo|ME|04354|(207) 993-2636|http://www.palermochristianchurch.org/
+o36919009047624|Peoples United Methodist Church|44.8351|-69.2766|methodist|131 Main St|Newport|ME|04953|(207) 368-4404|http://www.neumc.org
+o37157222984383|Sandy River Chapel|44.7177|-69.9006||544 Sandy River Rd|Starks|ME|04911|(207) 696-4968|https://www.youtube.com/@sandyriverchapel431
+o38288193321785|Faith Baptist Church|44.0443|-69.5321|baptist|144 Mills Rd|Newcastle|ME|04553|(207) 563-1104|https://www.youtube.com/channel/UC_Qg7Cte6ihZ4rjoCx0REsg/
+o39362437706208|Saint Helena Church - Corpus Christi Parish|44.5244|-69.8850|catholic|43 Augusta Rd|Belgrade|ME|04918|(207) 872-2281|http://www.corpuschristimaine.org/
+o40211011690031|Faith Christian Church|44.2184|-69.7797|pentecostal|280 Brunswick Ave|Gardiner|ME|04345|(207) 582-5432|http://www.faithchristianchurch.me/
+o41532275197404|Second Baptist Church|44.4403|-69.7025|baptist|3022 W River Rd|Sidney|ME|04330|(207) 547-3376|http://www.abc-usa.org
+o41619198040018|North Baptist Church|44.1910|-69.9392|baptist|1881 Hallowell Rd|Litchfield|ME|04350|(207) 268-4676|https://www.historicalsocietyoflitchfieldmaine.org/churches.htm
+o42904650303578|Moody Memorial Chapel|44.6692|-69.6313||Hinckley Rd|Clinton|ME
+o43302481691270|Augusta Baptist Church|44.3336|-69.7125|baptist|2567 N Belfast Ave|Augusta|ME|04330|(207) 622-5039|http://AugustaBaptist.org/
+o43634709117464|Litchfield Plains Baptist Church|44.1527|-69.9396|baptist|56 Plains Rd|Litchfield|ME|04350|(207) 268-4794|http://www.abc-usa.org
+o43959977076958|Breakwater Chapel|44.1168|-69.1035||91 Camden St Ste 307|Rockland|ME|04841|(207) 404-9592|http://www.breakwaterchapel.org/
+o44879835622709|Hope Baptist Church|44.3210|-69.8435|baptist|726 Western Ave|Manchester|ME|04351|(207) 623-1341|http://www.hbcmanchester.org/
+o48753428192442|St. Mark's Episcopal Church|44.5636|-69.6455|episcopal|60 Eustis Pkwy|Waterville|ME|04901|(207) 872-7869|http://stmarkswaterville.org/
+o4904599158584|Winslow Congregational Church|44.5371|-69.6327|ucc|12 Lithgow St|Winslow|ME|04901|(207) 872-2544|http://www.winslowucc.net/
+o49541298166052|Augusta Spiritualist Church|44.3394|-69.7866||113 Townsend Rd|Augusta|ME|04330|(207) 622-8980|http://www.augustaspiritualistchurch.org/
+o50761501658709|Camden Seventh-day Adventist Church|44.1981|-69.0762|adventist|132 Camden St|Rockport|ME|04856|(207) 236-4322|https://camdensda.org/
+o52569742790476|Carmel Congregational Church|44.7966|-69.0545|ucc|37 Plymouth Rd|Carmel|ME|04419|(207) 848-3191|http://www.cccme.org/Churches/tabid/1733/Default.aspx
+o55618720282201|Rockville Community Chapel|44.1567|-69.1163||87 Old Rockland St|Rockport|ME|04856|(207) 596-6291|http://www.rockvillecommunitychapel.org/
+o60199705444707|Richmond Corner Baptist Church|44.1032|-69.8903|baptist|974 Main St|Richmond|ME|04357|(207) 737-8630|https://www.youtube.com/channel/UCdN3MX1mscOoT3vlb-b-5_g
+o61510622065548|Centerpoint Community Church|44.5280|-69.6660|nondenom|155 W River Rd|Waterville|ME|04901|(207) 872-2084|https://www.centerpointme.org/
+o63764218616604|Calvary Chapel Belfast|44.4100|-69.0267|nondenom|189 Lincolnville Ave|Belfast|ME|04915|(207) 404-9083|http://www.ccbelfast.org/
+o64110090241450|Freedom Congregational Church|44.5271|-69.2951|ucc|45 Pleasant St|Freedom|ME|04941|(207) 437-2680|https://secure.anedot.com/freedom-congregational-church/donate
+o68670594014756|Gateway Pentecostal Church|44.8592|-69.2829|pentecostal|363 Moosehead Trail|Newport|ME|04953|(207) 512-5119|http://www.gatewaypentecostal.com/
+o69532127323232|Church of the Nazarene|44.4094|-69.5341|nazarene|898 ME-3|China|ME|04358|(207) 445-4838|https://www.chinaregnazarene.org/about-us-1
+o69726258332680|Weeks Mills Baptist Church|44.3590|-69.5420|baptist|13 Deer Hill Rd|China|ME|04358|(207) 445-2386
+o70612863020016|Monroe Community Church, UCC - Monroe, Maine|44.5886|-69.0811|ucc|805 W Main St|Monroe|ME|04951|(207) 525-3256|http://www.maineucc.org/giving
+o71398196309890|Harmony Baptist Church|44.9746|-69.5441|baptist|20 High St|Harmony|ME|04942|(207) 683-2863
+o75890971527251|Mercer United Methodist Church|44.6778|-69.9353|methodist||Mercer|ME||(207) 441-7086
+o76026143026887|Winter Street Baptist Church|44.2301|-69.7782|baptist|32 Winter St|Gardiner|ME|04345|(207) 582-2818|http://winterstreetbaptistchurch.org
+o76184314431468|New Life Community Church|44.3742|-69.2655|nondenom|833 Woodmans Mill Rd|Montville|ME|04941|(207) 323-1499|http://newlifecommunity.church/locations
+o77507390018262|Gardiner Free Methodist Church|44.2327|-69.7812|methodist|134 Highland Ave|Gardiner|ME|04345|(207) 583-2546|https://fmcusa.org/webelieve
+o78618555163216|Centenary United Methodist Church - Skowhegan, Maine|44.7827|-69.7072|methodist|103 Dr Mann Rd|Skowhegan|ME|04976|(207) 474-3915
+o78877537543523|Truth & Life Bible Church|44.8821|-69.4469|nondenom|38 Elm St|Hartland|ME|04943|(207) 416-6555
+o80379410695077|Cross and Crown Church|44.1916|-69.9931||163 S Monmouth Rd|Monmouth|ME|04259|(207) 933-8053|https://calendar.google.com/calendar/embed
+o80916160142842|First Congregational Church|44.7184|-69.7939|ucc|36 River Rd|Norridgewock|ME|04957|(207) 634-5313|https://first-congregational-church-of-norridgewock-me.ueniweb.com
+o81011192404162|Faith Temple Church|44.4100|-69.0267||189 Lincolnville Ave|Belfast|ME|04915|(207) 338-3473|http://www.faithtemplebelfast.com/
+o81312133478654|First Baptist Church|44.0198|-69.2025|baptist|15 Snows Point Rd|Saint George|ME|04860|(207) 372-8441|http://www.abc-usa.org
+o81397884537096|Faith Alliance Church|44.3053|-69.9662||18 Pleasant St|Winthrop|ME|04364|(207) 377-2700
+o81993747379514|West Sidney Baptist Church|44.3990|-69.8008|baptist|51 Pond Rd|Sidney|ME|04330|(207) 547-3466
+o8355170272265|Beacon of Hope on the Hill|44.4403|-69.0076||21 Patterson Hill Rd|Belfast|ME|04915|(207) 338-5899
+o83748241376589|Old South Church Parish House|44.2835|-69.7923||135 2nd St|Hallowell|ME|04347|(207) 622-1220|https://oldsouthhallowell.org/
+o84476305707138|Full Gospel Church of Exeter|44.9834|-69.1445|pentecostal|1741 Exeter Rd|Exeter|ME|04435|(207) 379-2661
+o84766577460164|West Waldoboro Community Church|44.0764|-69.3999|nondenom|850 Bremen Rd|Waldoboro|ME|04572|(207) 790-0136
+o84992079147767|Cornerstone Community Church|44.3070|-69.9716|nondenom|Main Street|Winthrop|ME|04364||http://cornerstonewinthrop.org
+o85231121573539|Palmyra Baptist Worship Center|44.8474|-69.3643|baptist|768 Main St|Palmyra|ME|04965|(207) 938-2556|http://www.palmyrabaptistworshripcenter.webs.com/
+o85831217813930|New Life Church Of God|44.3851|-69.9447|pentecostal|874 Main St|Readfield|ME|04355|(207) 685-4572|http://www.churchofgod.cc
+o87278033573150|Carmel Full Gospel Church of Restoration|44.8004|-69.0600|pentecostal|961 Main Rd|Carmel|ME|04419|(207) 848-3945
+o88513141510901|Jubilee Family Worship Center|44.8303|-69.2661||163 Elm St|Newport|ME|04953|(207) 368-5037|https://www.jubilee-newport.org/
+o88561465686616|John Street United Methodist Church|44.2061|-69.0863|methodist|98 John St|Camden|ME|04843|(207) 236-3829|http://johnstreetumc.org/
+o89260051426379|New Hope Church|44.9564|-69.8612||111 N Main St|Solon|ME|04979|(207) 643-5601|http://newhopefreechurch.com/
+o89568469937441|Bible Baptist Church|44.5728|-69.3742|baptist|669 Albion Rd|Unity|ME|04988|(207) 948-4009|http://www.bbcmaine.org/
+o89693412992135|Oakland-Sidney United Methodist Church|44.5450|-69.7189|methodist|14 W School St|Oakland|ME|04963|(207) 465-5259|http://www.oaksumc.org/
+o90928317324053|Smithfield Baptist Church|44.6327|-69.8288|baptist|25 Lake View Dr|Smithfield|ME|04978|(207) 362-5891|https://www.youtube.com/channel/UCShZmnZoKpdM_7WwByv4t9w
+o91971534060572|South Somerville Baptist Church|44.2621|-69.4594|baptist|15 Hewett Rd|Somerville|ME|04348|(207) 549-5658|http://www.southsomervillebaptist.com
+o9335065405648|St Matthew's Church|44.2855|-69.7925|episcopal|20 Union St|Hallowell|ME|04347|(207) 623-3041|https://stmatthewlimerick.org
+o93675492686176|East Winthrop Baptist Church|44.3216|-69.9057|baptist|55 Old Village Rd|Winthrop|ME|04364|(207) 395-4442|http://eastwinthropbaptist.org
+o93779658927745|Troy Union Church|44.6651|-69.2397||515 Bangor Rd|Troy|ME|04987|(207) 948-2841
+o93779969310432|Church of Christ|44.5480|-69.6762|churchofchrist|22 Washington St|Waterville|ME|04901|(207) 872-0815|http://www.thewatervillechurchofchrist.org/
+o95077671447742|St Alexander Nevsky Orthodox Church|44.1661|-69.7707|orthodox|1001 River Ave|Gardiner|ME|04345|(207) 588-2048|https://www.saintalexandernevskychurch.org/
+o9759827691400|New Life Christian Fellowship Augusta Maine|44.3011|-69.7860||187 Sewall St|Augusta|ME|04330|(207) 485-1018
+o99341270196765|Arapahoe Free Will Baptist Church|44.1312|-69.1215|baptist|7970 NC Highway 306 S|Rockland|ME|28510|(252) 249-1630
+w1010369074|First Baptist Church of Rome|44.5853|-69.8674|baptist||Rome|ME|04963|(207) 592-1468
+w1114978022|Dixmont Corner Church|44.6806|-69.1615|||Dixmont|ME|||http://en.wikipedia.org/wiki/Dixmont_Corner_Church
+w1153384259|First Congregational Church of Wiscasset|44.0041|-69.6681|ucc|28 High Street|Wiscasset|ME|04578|(207) 882-7544|http://www.uccwiscasset.org/
+w1153385309|Saint Philip's Episcopal Church|44.0053|-69.6670|episcopal|12 Hodge Street|Wiscasset|ME|04578|(207) 882-7184|https://stphilipswiscasset.org/
+w1163476114|Canaan Calvary Church|44.7626|-69.5597||299 Main Street|Canaan|ME|04924|(207) 474-3406|http://canaancalvary.org/
 w1163476120|Union Church|44.7637|-69.5589||314 Main Street|Canaan|ME|04924
-w1178791849|The Pursuit Church|44.1054|-69.1217|baptist||Rockland|ME
+w1178791849|The Pursuit Church|44.1054|-69.1217|baptist|215 Limerock St|Rockland|ME|04841|(207) 594-8363|https://www.thepursuitmaine.com/
 w1178791850|Saint Euphemia Orthodox Christian Chapel|44.1044|-69.1203|orthodox|172 Limerock Street|Rockland|ME|04841
-w1178792009|Saint Bernard Catholic Church|44.1028|-69.1186|catholic|150 Broadway|Rockland|ME|04841|(207) 236-4785
-w1178792098|Life Church|44.1079|-69.1310|||Rockland|ME
-w1178792185|Salvage Church|44.1172|-69.1309|nondenom||Rockland|ME
-w1178793457|West Rockport Baptist Church|44.1831|-69.1350|baptist||West Rockport|ME
-w1193768918|Nativity Lutheran Church|44.1343|-69.1001|lutheran|179 Old County Road|Rockland|ME|04841||http://www.nativityrockport.org/
+w1178792009|Saint Bernard Catholic Church|44.1028|-69.1186|catholic|150 Broadway|Rockland|ME|04841|(207) 236-4785|http://stbrendanparish.net
+w1178792098|Life Church|44.1079|-69.1310||336 Limerock St|Rockland|ME|04841|(207) 593-7973|https://www.livinginfreedomeveryday.us
+w1178792185|Salvage Church|44.1172|-69.1309|nondenom|30 Sherers Ln|Rockland|ME|04841|(207) 596-7117|http://www.Salvage.Church/
+w1178793457|West Rockport Baptist Church|44.1831|-69.1350|baptist|545 Park St|West Rockport|ME|04865|(207) 236-8643|http://www.westrockportbaptist.org/
+w1193768918|Nativity Lutheran Church|44.1343|-69.1001|lutheran|179 Old County Road|Rockland|ME|04841|(207) 594-4665|http://www.nativityrockport.org/
 w1201714581|First Congregational Church|44.2080|-69.0679|ucc|55 Elm Street|Camden|ME|04843|(207) 236-4821|https://www.camdenucc.org/
 w1206032425|Church of the Nazarene|44.0219|-69.6691|nazarene|255 Gardiner Road|Wiscasset|ME|04578
-w1219780931|Second Congregational Church of Newcastle|44.0346|-69.5374|ucc|51 Main Street|Newcastle|ME|04543||https://secondcongo.org
-w1219780932|Saint Andrew's Episcopal Church|44.0343|-69.5339|episcopal|11 Glidden Street|Newcastle|ME|04543||https://www.standrewsnewcastle.org
-w1285436197|Broad Bay Congregational Church|44.0960|-69.3739|ucc|941 Main Street|Waldoboro|ME|04572
-w1285442353|Midcoast Church of God|44.0960|-69.3768|nondenom|235 Jefferson Street|Waldoboro|ME|04572
+w1219780931|Second Congregational Church of Newcastle|44.0346|-69.5374|ucc|51 Main Street|Newcastle|ME|04543|(207) 563-3379|https://secondcongo.org
+w1219780932|Saint Andrew's Episcopal Church|44.0343|-69.5339|episcopal|11 Glidden Street|Newcastle|ME|04543|(207) 563-3533|https://www.standrewsnewcastle.org
+w1285436197|Broad Bay Congregational Church|44.0960|-69.3739|ucc|941 Main Street|Waldoboro|ME|04572|(207) 832-6898|http://broadbaychurch.org/
+w1285442353|Midcoast Church of God|44.0960|-69.3768|nondenom|235 Jefferson Street|Waldoboro|ME|04572|(207) 832-1133
 w1287100342|Waldoboro Word of Life Church|44.0991|-69.3687|nondenom|41 Old Route 1|Waldoboro|ME|04572
 w1290631499|Saint Sebastian Catholic Church|44.7977|-69.8783|catholic|161 Main Street|Madison|ME|04950|(207) 474-2039
-w1301198433|Twin Villages Church|44.0333|-69.5260|nondenom|40 Church Street|Damariscotta|ME|04543
+w1301198433|Twin Villages Church|44.0333|-69.5260|nondenom|40 Church Street|Damariscotta|ME|04543|(207) 975-9632|https://twinvillageschurch.org/
 w1304553550|First Baptist Church|44.4251|-69.0040|baptist|95 High Street|Belfast|ME|04915|(207) 338-2544|https://fbcbelfast.weebly.com/|Su 09:30
-w1304561707|First Church in Belfast United Church of Christ|44.4245|-69.0073|ucc|8 Court Street|Belfast|ME|04915||https://firstchurchinbelfast.org/
-w1309521583|Second Baptist Church|44.5385|-69.6372|baptist|Water Street|Waterville|ME|04901
+w1304561707|First Church in Belfast United Church of Christ|44.4245|-69.0073|ucc|8 Court Street|Belfast|ME|04915|(207) 338-2282|https://firstchurchinbelfast.org/
+w1309521583|Second Baptist Church|44.5385|-69.6372|baptist|Water Street|Waterville|ME|04901|(207) 660-0051|http://the2nd.com
 w1313881951|Solid Rock Trinity Baptist Missionary Church|44.0788|-69.1762|baptist|65 Gleason Street|Thomaston|ME|04861|(207) 691-9663|https://solidrockthomaston.churchcenter.com/home|Su 10:00-12:00; We 18:00-19:30
-w1328182373|Skowhegan Foursquare Church|44.7570|-69.7414|pentecostal|202 Norridgewock Avenue|Skowhegan|ME|04976
-w1336983879|Church of the Nazarene|44.3182|-69.8103|nazarene|30 Nazarene Drive|Augusta|ME|04330
-w1340396023|First Baptist Church of Nobleboro|44.0795|-69.4845|baptist|8 Back Meadow Road|Nobleboro|ME|04555
-w1356772454|Saint Mark's Episcopal Church|44.3164|-69.7782|episcopal|14 Pleasant Street|Augusta|ME|04330
-w1363230497|Life Community Church|44.2283|-69.7729|nondenom||Gardiner|ME
-w1363231148|Saint Joseph Catholic Church|44.2260|-69.7749|catholic|110 School Street|Gardiner|ME|04345|(207) 623-8823
-w1363235810|First Baptist Church|44.2286|-69.7737|baptist|47 Church Street|Gardiner|ME|04345
+w1328182373|Skowhegan Foursquare Church|44.7570|-69.7414|pentecostal|202 Norridgewock Avenue|Skowhegan|ME|04976|(207) 474-8229|https://www.skowheganfoursquare.org/
+w1336983879|Church of the Nazarene|44.3182|-69.8103|nazarene|30 Nazarene Drive|Augusta|ME|04330|(207) 622-7529|http://www.augustafirstchurch.org/
+w1340396023|First Baptist Church of Nobleboro|44.0795|-69.4845|baptist|8 Back Meadow Road|Nobleboro|ME|04555|(207) 563-5816|https://fbcnobleboro.org
+w1356772454|Saint Mark's Episcopal Church|44.3164|-69.7782|episcopal|14 Pleasant Street|Augusta|ME|04330|(207) 622-2424|http://www.stmarksaugusta.org
+w1363230497|Life Community Church|44.2283|-69.7729|nondenom|46 Church St|Gardiner|ME|04345|(207) 756-4515|http://LifeCommunity.me/
+w1363231148|Saint Joseph Catholic Church|44.2260|-69.7749|catholic|110 School Street|Gardiner|ME|04345|(207) 623-8823|https://stmichaelmaine.org
+w1363235810|First Baptist Church|44.2286|-69.7737|baptist|47 Church Street|Gardiner|ME|04345|(207) 582-4747|https://www.fbcgardiner.org/
 w1376578010|Emmanual Baptist Church|44.4179|-69.0154|baptist|24 Faith Lane|Belfast|ME|04915
-w1383050441|Thomaston Baptist Church|44.0782|-69.1844|baptist|212 Main Street|Thomaston|ME|04861
-w1386146098|Our Lady of Good Hope Catholic Church|44.2065|-69.0675|catholic|5 Union Street|Camden|ME|04843|(207) 236-4785
-w1390278161|North Woolwich Church|44.0007|-69.8035|methodist|941 River Road|Woolwich|ME|04579
-w1393710171|Water of Life Lutheran Church|44.0259|-69.5637|lutheran|618 Route 1|Newcastle|ME|04553
-w1408649296|First Baptist Church of Waldoboro|44.1033|-69.3643|baptist|71 Grace Avenue|Waldoboro|ME|04572
-w1424698137|People's United Methodist Church|44.2108|-69.2747|methodist|21 Depot Street|Union|ME|04862
-w1450741049|Saint Euphemia Orthodox Christian Church|44.1021|-69.1259|orthodox|231 Park Street|Rockland|ME|||https://www.midcoastorthodoxchurch.com/|Su 09:30
-w1454345530|First Church of Christ, Scientist|44.2120|-69.0658|other||Camden|ME
-w1470069143|Saint Francis of Assisi Catholic Church|44.4208|-69.0032|catholic|81 Court Street|Belfast|ME|04915|(207) 236-4785
+w1383050441|Thomaston Baptist Church|44.0782|-69.1844|baptist|212 Main Street|Thomaston|ME|04861|(207) 354-6706|http://thomastonbaptist.org/
+w1386146098|Our Lady of Good Hope Catholic Church|44.2065|-69.0675|catholic|5 Union Street|Camden|ME|04843|(207) 236-4785|http://stbrendanparish.net/
+w1390278161|North Woolwich Church|44.0007|-69.8035|methodist|941 River Road|Woolwich|ME|04579|(207) 442-9564|http://www.northwoolwichmc.org
+w1393710171|Water of Life Lutheran Church|44.0259|-69.5637|lutheran|618 Route 1|Newcastle|ME|04553|(207) 563-1142|https://wateroflifelutheranchurch.wordpress.com/
+w1408649296|First Baptist Church of Waldoboro|44.1033|-69.3643|baptist|71 Grace Avenue|Waldoboro|ME|04572|(207) 832-7659|https://fbcwaldoboro.org
+w1424698137|People's United Methodist Church|44.2108|-69.2747|methodist|21 Depot Street|Union|ME|04862|(207) 785-4114|http://pumcunion.org/
+w1450741049|Saint Euphemia Orthodox Christian Church|44.1021|-69.1259|orthodox|231 Park Street|Rockland|ME|04841|(203) 788-2945|https://www.midcoastorthodoxchurch.com/|Su 09:30
+w1454345530|First Church of Christ, Scientist|44.2120|-69.0658|other|1 Central St|Camden|ME|04843|(207) 236-4040|http://cscamden.org/
+w1470069143|Saint Francis of Assisi Catholic Church|44.4208|-69.0032|catholic|81 Court Street|Belfast|ME|04915|(207) 236-4785|https://belfaststfrancis.wordpress.com
 w1470069148|Saint Margaret’s Episcopal Church|44.4202|-69.0020|episcopal|95 Court Street|Belfast|ME|04915|(207) 338-2412|https://stmargaretsbelfast.org/|Su 08:00; Su 10:15; We 09:30; Fr 08:15
 w1509891621|Episcopal Church of St. John Baptist|44.0784|-69.1839|episcopal|200 Main Street|Thomaston|ME|04861
-w1513988309|Saint Francis Xavier Catholic Church|44.3062|-69.9775|catholic|130 ME 133|Winthrop|ME|04364|(207) 377-2222
-w1514420892|Saint Patrick Catholic Church|44.0586|-69.5327|catholic|380 Academy Hill Road|Newcastle|ME|04553|(207) 563-3240
-w1514425831|Saint Ambrose Catholic Church|44.0902|-69.8023|catholic|28 Kimball Street|Richmond|ME|04357|(207) 725-2624
-w1514445574|Sacred Heart Catholic Church|44.2821|-69.7932|catholic|14 Summer Street|Hallowell|ME|04347|(207) 623-8823
-w1514904841|Saint John the Baptist Catholic Church|44.5441|-69.6230|catholic|26 Monument Street|Winslow|ME|04901|(207) 872-2281
-w1525637511|Word Of Faith Healing Ministries|44.2625|-69.7817||646 Maine Avenue|Farmingdale|ME|04344
-w1525637602|Farmingdale Seventh-day Adventist Church|44.2593|-69.7777|adventist|584 Maine Avenue|Farmingdale|ME|04344
-w1525638290|Lighthouse Baptist Church|44.2650|-69.8001|baptist|108 Maple Street|Farmingdale|ME|04344
-w1552940200|Cavalry Bible Baptist Church|44.2222|-69.6021|baptist|150 Grand Army Road|Whitefield|ME|04353
-w215673530|Monroe Community Church|44.6146|-69.0207|nondenom|26 West Main Street|Monroe|ME
+w1513988309|Saint Francis Xavier Catholic Church|44.3062|-69.9775|catholic|130 ME 133|Winthrop|ME|04364|(207) 377-2222|http://stmichaelmaine.org
+w1514420892|Saint Patrick Catholic Church|44.0586|-69.5327|catholic|380 Academy Hill Road|Newcastle|ME|04553|(207) 563-3240|http://www.allsaintsmaine.com/st-patrick-history
+w1514425831|Saint Ambrose Catholic Church|44.0902|-69.8023|catholic|28 Kimball Street|Richmond|ME|04357|(207) 725-2624|http://stambroserectory.placeweb.site
+w1514445574|Sacred Heart Catholic Church|44.2821|-69.7932|catholic|14 Summer Street|Hallowell|ME|04347|(207) 623-8823|http://www.stmichaelmaine.org/
+w1514904841|Saint John the Baptist Catholic Church|44.5441|-69.6230|catholic|26 Monument Street|Winslow|ME|04901|(207) 872-2281|http://corpuschristimaine.org/
+w1525637511|Word Of Faith Healing Ministries|44.2625|-69.7817||646 Maine Avenue|Farmingdale|ME|04344|(207) 458-1170|https://tithe.ly/give_new/www/
+w1525637602|Farmingdale Seventh-day Adventist Church|44.2593|-69.7777|adventist|584 Maine Avenue|Farmingdale|ME|04344|(207) 582-2116|http://farmingdalesdachurch.org/
+w1525638290|Lighthouse Baptist Church|44.2650|-69.8001|baptist|108 Maple Street|Farmingdale|ME|04344|(207) 622-9930|http://lbchurchfarmingdale.org/
+w1552940200|Cavalry Bible Baptist Church|44.2222|-69.6021|baptist|150 Grand Army Road|Whitefield|ME|04353|(207) 549-7555|https://give.tithe.ly/
+w215673530|Monroe Community Church|44.6146|-69.0207|nondenom|26 West Main Street|Monroe|ME|04951|(207) 525-3256|https://www.ucc.org/church/monroe-community-church-ucc
 w278128668|Norridgewock Baptist Church|44.7137|-69.7947|baptist|22 Main Street|Norridgewock|ME|04957|(207) 634-2646
-w278131861|Life Church|44.7308|-69.7690|pentecostal|344 Skowhegan Road|Norridgewock|ME|04976||https://mainelifechurch.com/|Su 10:00,11:00; We 19:00
+w278131861|Life Church|44.7308|-69.7690|pentecostal|344 Skowhegan Road|Norridgewock|ME|04976|(207) 634-4214|https://mainelifechurch.com/|Su 10:00,11:00; We 19:00
 w278131880|Federated Church|44.7636|-69.7199||13 Island Avenue|Skowhegan|ME|04976|(207) 474-2776|https://skowheganfederatedchurch.org/
-w278132234|Notre Dame de Lourdes Catholic Church|44.7676|-69.7145|catholic|283 Water Street|Skowhegan|ME|04976|(207) 474-2039
-w279187720|Church of the Nazarene|44.7852|-69.7278|nazarene|31 East Madison Road|Skowhegan|ME|04976|(207) 474-2957
+w278132234|Notre Dame de Lourdes Catholic Church|44.7676|-69.7145|catholic|283 Water Street|Skowhegan|ME|04976|(207) 474-2039|http://ctkparishonline.com/
+w279187720|Church of the Nazarene|44.7852|-69.7278|nazarene|31 East Madison Road|Skowhegan|ME|04976|(207) 474-2957|https://newhorizonscommunitychurch.org/
 w360431855|Saint Augustine Catholic Church|44.3240|-69.7738|catholic|75 Northern Avenue|Augusta|ME|04330|(207) 623-8823|https://www.stmichaelmaine.org/
 w363396505|Penney Memorial United Baptist Church|44.3111|-69.7774|baptist|393 Water Street|Augusta|ME|04330|(207) 622-6401|https://www.pmubc.org/
 w367178289|Pleasant Street United Methodist Church|44.5528|-69.6342|methodist|61 Pleasant Street|Waterville|ME|04901|(207) 872-7564|https://pleasantstreetumc.com/|Su 08:30 "Chapel Service"; Su 10:30 "Sanctuary Service"; Su 09:00 "Summer Sanctuary Service only"
 w367178915|Getchell Street United Baptist Church|44.5552|-69.6308|baptist|3 Getchell Street|Waterville|ME|04901|(207) 872-6047|https://getchellstreetbaptistchurch.org/
 w373350893|Saint Alexander Nevsky Church|44.0871|-69.8023|orthodox|15 Church Street|Richmond|ME|04357|(207) 588-2048|https://www.saintalexandernevskychurch.org/
-w378820312|Daystar Chapel|44.8174|-69.7697||574 Lakewood Road|Madison|ME|04950|(207) 474-3976|https://www.daystarchapel.org/
+w378820312|Daystar Chapel|44.8174|-69.7697|pentecostal|574 Lakewood Road|Madison|ME|04950|(207) 474-3976|https://www.daystarchapel.org/
 w378829364|Crossroads Bible Church|44.8139|-69.7643|nondenom|705 White School House Road|Madison|ME|04950|(207) 474-7178|https://madisoncbc.org/
-w379676493|Church of Faith|44.7779|-69.6337||798 Canaan Road|Skowhegan|ME|04976|(207) 474-3382
+w379676493|Church of Faith|44.7779|-69.6337||798 Canaan Road|Skowhegan|ME|04976|(207) 474-3382|http://churchoffaithme.wixsite.com/coff
 w385193312|Skowhegan Orthodox Presbyterian Church|44.7691|-69.7172|presbyterian|36 North Avenue|Skowhegan|ME|04976|(207) 474-5789
 w388356379|Green Street United Methodist Church|44.3128|-69.7772|methodist|13 Green Street|Augusta|ME|04330|(207) 622-0843|https://greenstreetumc.net/
 w388358962|Richmond Church of the Nazarene|44.0963|-69.8110|nazarene|91 Alexander Reed Road|Richmond|ME|04357|(207) 737-8641
-w388358963|Dresden Richmond United Methodist Church|44.0878|-69.8034|methodist|121 Pleasant Street|Richmond|ME|04357|(207) 737-2507
+w388358963|Dresden Richmond United Methodist Church|44.0878|-69.8034|methodist|121 Pleasant Street|Richmond|ME|04357|(207) 737-2507|http://dresdenrichmondunitedmethodist.placeweb.site
 w388361082|Saint Matthias Episcopal Church|44.0860|-69.8042|episcopal|1 Spruce Street|Richmond|ME|04357|(207) 737-7044
-w388967301|First Congregational Church|44.5628|-69.6365|ucc|7 Eustis Parkway|Waterville|ME|04901
-w396339574|Augusta Church of Christ|44.3094|-69.7613|churchofchrist|91 Eastern Avenue|Augusta|ME|04330|(207) 622-4031
-w39762927|Faith Evangelical Free Church|44.5424|-69.6646||250 Kennedy Memorial Drive|Waterville|ME|04901
+w388967301|First Congregational Church|44.5628|-69.6365|ucc|7 Eustis Parkway|Waterville|ME|04901|(207) 872-8976|http://www.wtvlucc.org
+w396339574|Augusta Church of Christ|44.3094|-69.7613|churchofchrist|91 Eastern Avenue|Augusta|ME|04330|(207) 622-4031|http://church-of-christ.org
+w39762927|Faith Evangelical Free Church|44.5424|-69.6646||250 Kennedy Memorial Drive|Waterville|ME|04901|(207) 873-0343|http://www.faithwaterville.org/
 w39885168|Lorimer Chapel|44.5624|-69.6634|nondenom||Waterville|ME
-w403543612|Saint Peter's Episcopal Church|44.1049|-69.1124|episcopal|11 White Street|Rockland|ME|04841
+w403543612|Saint Peter's Episcopal Church|44.1049|-69.1124|episcopal|11 White Street|Rockland|ME|04841|(207) 594-8191|https://www.stpetersrockland.org
 w412112181|Maine Conference United Church of Christ|44.2972|-69.7832|ucc|337 State Street|Augusta|ME|04330
 w415174019|The Church at 209|44.3078|-69.7514|lutheran|209 Eastern Avenue|Augusta|ME|04330|(207) 623-9486|http://twoonine.org/
 w421300273|Church of the Living Word|44.0350|-69.9594||1210 Main Street|Bowdoin|ME|04287|(207) 666-8180
-w505646293|Notre Dame du Perpetuel Secours Catholic Church|44.5432|-69.6405|catholic|116 Silver Street|Waterville|ME|04901|(207) 872-2281
-w547466334|Readfield United Methodist Church|44.4031|-69.9980|methodist|1564 Main Street|Readfield|ME|04355
-w549915062|United Church|44.1743|-69.5425|||Whitefield|ME
+w505646293|Notre Dame du Perpetuel Secours Catholic Church|44.5432|-69.6405|catholic|116 Silver Street|Waterville|ME|04901|(207) 872-2281|http://www.corpuschristimaine.org/
+w547466334|Readfield United Methodist Church|44.4031|-69.9980|methodist|1564 Main Street|Readfield|ME|04355|(207) 685-4211|https://www.readfieldumchurch.org/
+w549915062|United Church|44.1743|-69.5425|baptist|495 S Clary Rd|Whitefield|ME|04348
 w559470611|German Church|44.0899|-69.3887||235 Bremen Road|Waldoboro|ME|04572
 w611315929|Saint Denis Catholic Church|44.2285|-69.6139|catholic|298 Grand Army Road|Whitefield|ME|04353|(207) 623-8823
 w629284735|Broad Cove Church|44.0153|-69.2509||87 Pleasant Point Road|Cushing|ME|04563
-w637719621|Crossroads Church of the Nazarene|44.1151|-69.1053|nazarene|50 Camden Street|Rockland|ME|04841
-w706806261|Saint Mary of the Assumption Catholic Church|44.3117|-69.7839|catholic|41 Western Avenue|Augusta|ME|04330|(207) 623-8823
-w706806262|South Parish Congregational Church UCC|44.3170|-69.7760|ucc|9 Church Street|Augusta|ME|04330
-w711058041|Christ Church Episcopal|44.2276|-69.7746|episcopal|2 Dresden Avenue|Gardiner|ME|04345||https://christchurchgardiner.org/
-w761818779|Second Baptist Church|44.0102|-69.8968|baptist|1 Church Street|Bowdoinham|ME|04008
-w764004244|Damariscotta Baptist Church|44.0316|-69.5291|baptist|4 Bristol Road|Damariscotta|ME|04543
-w764008294|Saint John's Episcopal Church|44.1066|-69.7234|episcopal|530 Gardiner Road|Dresden|ME|04342
-w767984127|First Baptist Church|44.8950|-69.1199|baptist|249 Village Road|Stetson|ME
-w850570896|St. Joseph's Maronite Catholic Church|44.5518|-69.6289|catholic|5 Appleton Street|Waterville|ME|04901
-w851564332|First Baptist Church|44.5515|-69.6328|nondenom|1 Park Street|Waterville|ME|04901||https://www.firstchurchwaterville.com/
-w862222126|Church of the Nazarene|44.7847|-69.3856|nazarene|200 Central Street|Pittsfield|ME|04967
-w881432320|Saint Albans Union Church|44.9110|-69.4107||15 Main Street|Saint Albans|ME|04971
-w881439211|Saint Agnes Catholic Church|44.7843|-69.3749|catholic|238 Detroit Street|Pittsfield|ME|04967|(207) 924-7104
-w881443783|Calvary Baptist Church|44.8384|-69.2687|baptist|39 Grove Street|Newport|ME|04953
-w883998628|China Baptist Church|44.4790|-69.5144|baptist|36 Causeway Road|China Village|ME|04926
+w637719621|Crossroads Church of the Nazarene|44.1151|-69.1053|nazarene|50 Camden Street|Rockland|ME|04841|(207) 449-7109|http://www.nazarene.org
+w706806261|Saint Mary of the Assumption Catholic Church|44.3117|-69.7839|catholic|41 Western Avenue|Augusta|ME|04330|(207) 623-8823|https://stmichaelmaine.org
+w706806262|South Parish Congregational Church UCC|44.3170|-69.7760|ucc|9 Church Street|Augusta|ME|04330|(207) 622-0552|https://southparishchurch.com/
+w711058041|Christ Church Episcopal|44.2276|-69.7746|episcopal|2 Dresden Avenue|Gardiner|ME|04345|(207) 582-3354|https://christchurchgardiner.org/
+w761818779|Second Baptist Church|44.0102|-69.8968|baptist|1 Church Street|Bowdoinham|ME|04008|(207) 666-5523|http://www.bowdoinhamsecondbaptist.org/
+w764004244|Damariscotta Baptist Church|44.0316|-69.5291|baptist|4 Bristol Road|Damariscotta|ME|04543|(207) 563-3587|https://www.youtube.com/@damariscottabaptistchurch316
+w764008294|Saint John's Episcopal Church|44.1066|-69.7234|episcopal|530 Gardiner Road|Dresden|ME|04342|(207) 737-2618
+w767984127|First Baptist Church|44.8950|-69.1199|baptist|249 Village Road|Stetson|ME|04488|(207) 296-3500|https://www.kjvchurches.com/churches/united-states/maine/stetson/first-baptist-church-118
+w850570896|St. Joseph's Maronite Catholic Church|44.5518|-69.6289|catholic|5 Appleton Street|Waterville|ME|04901|(207) 872-8515|https://www.sjmaronite.org/index.php/en-us
+w851564332|First Baptist Church|44.5515|-69.6328|nondenom|1 Park Street|Waterville|ME|04901|(207) 872-5741|https://www.firstchurchwaterville.com/
+w862222126|Church of the Nazarene|44.7847|-69.3856|nazarene|200 Central Street|Pittsfield|ME|04967|(207) 487-7123|http://pittsfieldnazarene.org
+w881432320|Saint Albans Union Church|44.9110|-69.4107||15 Main Street|Saint Albans|ME|04971|(207) 938-4484|https://find.griefshare.org/groups/309730
+w881439211|Saint Agnes Catholic Church|44.7843|-69.3749|catholic|238 Detroit Street|Pittsfield|ME|04967|(207) 924-7104|http://www.facebook.com/stagnesladiesguild
+w881443783|Calvary Baptist Church|44.8384|-69.2687|baptist|39 Grove Street|Newport|ME|04953|(207) 368-5838|http://www.calvarybaptist.org/
+w883998628|China Baptist Church|44.4790|-69.5144|baptist|36 Causeway Road|China Village|ME|04926|(207) 968-2120|http://www.chinabaptist.org
 w893168755|First Baptist Church of West Gardiner|44.2485|-69.8700|baptist|658 Litchfield-Hallowell Road|West Gardiner|ME|04345
 w913839595|Solon Congregational Church|44.9536|-69.8616|ucc|64 North Main Street|Solon|ME|04979|||Su 09:00
-w941121282|Fellowship Baptist Church|44.3077|-69.7496|baptist|237 Eastern Avenue|Augusta|ME|04330
-w941506160|Augusta Seventh Day Adventist Church|44.3067|-69.7496|adventist|235 Eastern Avenue|Augusta|ME|04330
-w941560805|Kennebec Valley Assembly of God|44.2859|-69.7728|pentecostal|44 Hallowell Road|Chelsea|ME|04330|||Su 10:30
-w970386109|Blessed Hope Advent Christian Church|44.5488|-69.6376||10 Pleasant Street|Waterville|ME|04901
+w941121282|Fellowship Baptist Church|44.3077|-69.7496|baptist|237 Eastern Avenue|Augusta|ME|04330|(207) 622-4817|http://www.fellowshipbaptist-me.org/
+w941506160|Augusta Seventh Day Adventist Church|44.3067|-69.7496|adventist|235 Eastern Avenue|Augusta|ME|04330|(207) 622-3215|https://www.adventistdirectory.org
+w941560805|Kennebec Valley Assembly of God|44.2859|-69.7728|pentecostal|44 Hallowell Road|Chelsea|ME|04330|(207) 622-1572|https://www.KVAG.org/|Su 10:30
+w970386109|Blessed Hope Advent Christian Church|44.5488|-69.6376||10 Pleasant Street|Waterville|ME|04901|(207) 872-9498|http://www.blessedhopechurch.org

@@ -1,4 +1,4 @@
-n10747430531|Sacred Heart Catholic Church|36.4424|-99.2051|catholic|301 North Main Street|Mooreland|OK|73852|(580) 256-5305
+n10747430531|Sacred Heart Catholic Church|36.4424|-99.2051|catholic|301 North Main Street|Mooreland|OK|73852|(580) 256-5305|http://www.stpeternwok.com
 n10747430933|Holy Name Catholic Church|36.2709|-99.8812|catholic|600 South Main Street|Shattuck|OK|73858|(580) 256-5305
 n357387844|Camp Creek Church|36.0575|-99.1329|||Camargo|OK
 n357388272|Catesby Church|36.4934|-99.9460|||Laverne|OK
@@ -7,38 +7,79 @@ n357396706|Liberty Church|36.2464|-99.6448|||Gage|OK
 n357397348|Lookout Church|36.9148|-99.2771||||OK
 n357399054|Mount Olive Church|36.5224|-99.6634|||Fort Supply|OK
 n357401432|Paruna Church|36.9725|-99.5557|||Buffalo|OK
-n357405072|South Persimmon Church|36.2281|-99.3468|||Sharon|OK
-n357460859|United Methodist Church|36.1331|-99.7721|methodist||Arnett|OK
-n357463745|First Assembly of God Church|36.4103|-99.3715|pentecostal||Woodward|OK
-n357463777|Lincoln Avenue Baptist Church|36.4448|-99.4048|baptist||Woodward|OK
-n357463785|Nazarene Church|36.4196|-99.3843|nazarene||Woodward|OK
-n357463790|New Horizon Methodist Church|36.4334|-99.4507|methodist||Woodward|OK
+n357405072|South Persimmon Church|36.2281|-99.3468|baptist|54251 S County Rd 205|Sharon|OK|73857|(580) 866-3385
+n357460859|United Methodist Church|36.1331|-99.7721|methodist|221 S Washington St|Arnett|OK|73832|(580) 885-7771|http://www.umc.org/
+n357463745|First Assembly of God Church|36.4103|-99.3715|pentecostal|3906 Lakeview Dr|Woodward|OK|73801|(580) 256-3860|http://www.woodwardfirstag.org/
+n357463777|Lincoln Avenue Baptist Church|36.4448|-99.4048|baptist|1620 Lincoln Ave|Woodward|OK|73801|(580) 256-4637|http://www.lincolnavenuebaptistchurch.com/
+n357463785|Nazarene Church|36.4196|-99.3843|nazarene|400 Downs Ave|Woodward|OK|73801|(580) 254-3316|http://woodwardnaz.org/woodwardnaz/Home.html
+n357463790|New Horizon Methodist Church|36.4334|-99.4507|methodist|5115 Oklahoma Ave|Woodward|OK|73801|(580) 254-3771|https://www.nhumcwoodward.com/
 n357463818|Sure Foundation Church of God|36.4348|-99.3851|pentecostal||Woodward|OK
-n357463825|Trinity Lutheran Church|36.4314|-99.3973|lutheran||Woodward|OK
-n357463846|Woodward Free Will Baptist Church|36.4364|-99.4316|baptist||Woodward|OK
+n357463825|Trinity Lutheran Church|36.4314|-99.3973|lutheran|1518 14th St|Woodward|OK|73801|(580) 256-2524|http://trinitylutheranchurch.com
+n357463846|Woodward Free Will Baptist Church|36.4364|-99.4316|baptist|1010 40th St|Woodward|OK|73801|(580) 256-6631|http://www.woodwardfreewill.org/
 n357463851|Woodward Missionary Baptist Church|36.4334|-99.4468|baptist||Woodward|OK
 n357465005|First Christian Church|36.3203|-99.7587|disciples||Gage|OK
 n357465637|Church of Christ|36.7120|-99.8940|churchofchrist||Laverne|OK
-n357466463|Assembly of God Church|36.4370|-99.2051|pentecostal||Mooreland|OK
-n357466466|First Baptist Church|36.4364|-99.2062|baptist||Mooreland|OK
+n357466463|Assembly of God Church|36.4370|-99.2051|pentecostal|410 S Main St|Mooreland|OK|73852|(580) 994-2182|http://ag.org/top
+n357466466|First Baptist Church|36.4364|-99.2062|baptist|418 S Elm St|Mooreland|OK|73852|(580) 994-5420|http://fbcmoorelandok.com/
 n357466468|United Methodist Church|36.4378|-99.2062|methodist||Mooreland|OK
-n357471232|Methodist Church|36.2770|-99.3393|methodist||Sharon|OK
-n357471239|Assembly of God Church|36.2759|-99.8793|pentecostal||Shattuck|OK
-n357471242|Ebenezer Baptist Church|36.2739|-99.8746|baptist||Shattuck|OK
-n357471245|First Baptist Church|36.2714|-99.8807|baptist||Shattuck|OK
+n357471232|Methodist Church|36.2770|-99.3393|methodist|211 Main St|Sharon|OK|73857|(580) 866-3371|http://www.okumc.org/
+n357471239|Assembly of God Church|36.2759|-99.8793|pentecostal|119 Santa Fe St|Shattuck|OK|73858|(580) 938-2951|http://www.ag.org
+n357471242|Ebenezer Baptist Church|36.2739|-99.8746|baptist|501 S Charles St|Shattuck|OK|73858|(515) 778-7099|https://ebenezershattuck.org/
+n357471245|First Baptist Church|36.2714|-99.8807|baptist|520 S Locust St|Shattuck|OK|73858|(580) 938-2342|http://www.abc-usa.org
 n357471250|First Christian Church|36.2723|-99.8782|disciples||Shattuck|OK
-n357471255|Seventh Day Adventist Church|36.2714|-99.8796|adventist||Shattuck|OK
-n357471261|United Methodist Church|36.2700|-99.8798|methodist||Shattuck|OK
-r15728816|First Christian Church of Woodward|36.4329|-99.3901|disciples||Woodward|OK
+n357471255|Seventh Day Adventist Church|36.2714|-99.8796|adventist|511 Santa Fe St|Shattuck|OK|73858|(580) 938-2978|https://www.shattucksdachurch.com/
+n357471261|United Methodist Church|36.2700|-99.8798|methodist|701 S Olive St|Shattuck|OK|73858|(580) 938-2186|http://shattuckfmc.org/
+o110607532880412|Church of the Nazarene|36.2794|-99.8658|nazarene||Shattuck|OK|73858|(580) 216-2279|http://www.nazarene.org
+o112920291078447|Trinity Faith Fellowship|36.7054|-99.8935|pentecostal|501 S Broadway|Laverne|OK|73848|(417) 291-3457|https://tinyurl.com/tffonline
+o117668113612843|First United Methodist Church|36.8338|-99.6280|methodist|223 SE 2nd St|Buffalo|OK|73834|(580) 735-2620|http://buffaloumc.mypldi.net/
+o125096859884228|First Assembly of God - Laverne|36.7074|-99.8952|pentecostal|306 S Oklahoma Ave|Laverne|OK|73848|(580) 921-5495
+o126225381225737|1000 Hills Ranch Church|36.3745|-99.3913||44101 S County Rd 203|Woodward|OK|73801|(580) 216-6427|http://1000hillsranch.church/
+o132187943127139|San Jose Luis del Rio Catholic Church|36.7089|-99.8921|catholic|123 Ohio Ave|Laverne|OK|73848
+o139585327562444|New Covenant Church|36.4147|-99.4008||3116 Edgewood Dr|Woodward|OK|73801|(580) 808-0025|http://www.newcov.tv
+o141163356177301|First Presbyterian church|36.4333|-99.3890|presbyterian|721 Oklahoma Ave|Woodward|OK|73801|(580) 256-7358|http://pcusa.org
+o145118961975619|First Assembly of God Church Buffalo, OK|36.8392|-99.6286|pentecostal|419 NE 1st St|Buffalo|OK|73834|(580) 735-2298|https://www.ag.org
+o163376201957341|Mutual United Methodist Church|36.2208|-99.0885|methodist|200 S Broadway St|Weatherford|OK|73096|(580) 866-3371
+o176476357447942|Gaskins City Missionary Baptist Church|36.3718|-99.7031|baptist|Water Street|Harrisburg|IL|62946|(618) 841-7427|https://www.salinebaptist.com/
+o190977313449814|Bible Baptist Church|36.4338|-99.4013|baptist|1704 Oklahoma Ave|Woodward|OK|73801|(580) 256-7254|http://www.biblebaptistww.org/
+o194283555582506|Woodward Church of Christ|36.4041|-99.3970|churchofchrist|1315 Hanks Trail|Woodward|OK|73801|(580) 256-7156|http://www.woodwardchurchofchrist.com/
+o200457015008223|First Baptist Church|36.1369|-99.7724|baptist|226 N Main St|Arnett|OK|73832|(580) 885-7665|http://www.fbcarnett.com/
+o208652247061697|Ascent Church|36.4105|-99.3801||102 E 7th St|Fargo|OK|73840||http://ascentchurch.org/
+o213556212088473|CrossPointe Church - Mooreland, OK|36.4383|-99.2072||214 S Laird|Mooreland|OK|73852|(580) 994-5608|http://crosspointemooreland.com/
+o216347596123923|Faith United Methodist Church|36.4349|-99.3976|methodist|1402 Texas Ave|Woodward|OK|73801|(580) 256-1402|http://woodwardfaithumc.com/
+o217601896860653|Woodward First Methodist Church|36.4184|-99.3935|methodist|1111 Downs Ave|Woodward|OK|73801|(580) 256-5515|https://fmcwoodward.org/
+o231567200696620|Fargo Global United Methodist Church|36.3758|-99.6245|methodist|118 Walnut St|Fargo|OK|73840|(580) 334-6686|http://archives.umc.org/directory/churchdetails.asp
+o231730899529230|Harmon Church of the Nazarene|36.1462|-99.5608|nazarene|59895 S County Rd 193|Arnett|OK|73832|(405) 550-4699
+o248650037453746|Lenora Church|36.0411|-99.0617||N 2210 Rd|Taloga|OK|73667
+o250820807361556|Rosston United Methodist Church|36.6997|-99.8966|methodist||Laverne|OK|||http://www.okumc.org/churchdetail/178697
+o258110157502346|First Baptist Church|36.7104|-99.8962|baptist|121 Texas Ave|Laverne|OK|73848|(580) 921-5111|http://www.fbclaverne.org/
+o262209816560162|First Baptist Church|36.4056|-99.3795|baptist|202 E Hanks Trail|Woodward|OK|73801|(580) 256-2837|http://www.fbcwoodward.org/
+o267602500333159|Vici Church of the Nazarene|36.1484|-99.3017|nazarene|310 W 5th St|Vici|OK|73859|(580) 995-4525|https://vicichurchofthenazarene.com/
+o272988169422959|Casa De Esperanza|36.4368|-99.4115||2427 Santa Fe St|Woodward|OK|73801|(580) 505-0342|http://www.casadeesperanzawoodward.com/
+o274965973511739|Ignite Church|36.4335|-99.3851||421 Oklahoma Ave|Woodward|OK|73801|(405) 779-6251|http://www.ignitechurchwoodward.com/
+o276330391341137|First Christian Church|36.8362|-99.6321|disciples|121 NW 2nd St|Buffalo|OK|73834|(580) 735-2042|http://www.fccbuffalo.org/
+o277549373781436|Mutual United Methodist Church|36.2300|-99.1681|methodist|200 S Broadway St|Mutual|OK|73853|(580) 866-3371
+o3190543723329|Crown Heights Baptist Church|36.4324|-99.4156|baptist|2803 Maple Ave|Woodward|OK|73801|(580) 256-2133|https://www.crownheightsbaptist.org/contact-us/
+o43173730974701|Sharon First Baptist Church|36.3304|-99.3538|baptist|24008 St Hwy 34|Sharon|OK|73857|(580) 866-3282|https://www.youtube.com/channel/UC6pYSLRZL_c1nkI5VB1fZ6g
+o52854383038064|Christ Lutheran Church|36.2745|-99.8740|lutheran|212 S Charles St|Shattuck|OK|73858|(580) 938-5208|https://christlincoln.org
+o56802552504254|Shattuck-Gage Church of Christ|36.2749|-99.8819|churchofchrist|201 S Main St|Shattuck|OK|73858|(580) 938-2018
+o6796521940512|Woodward Seventh-day Adventist Church|36.4326|-99.4467|adventist|1321 Enterprise Ave|Woodward|OK|73801|(580) 256-9292|http://woodwardok.adventistchurch.org/
+o68366180593165|Freedom Christian Church|36.7694|-99.1141|methodist|500 Frontier Dr|Freedom|OK|73842|(580) 515-8997|http://freedomchristian.org/
+o75936293713730|Woodward United Methodist|36.4345|-99.4152|methodist|2704 Texas Ave|Woodward|OK|73801|(580) 254-3913
+o78967147879532|Vici United Methodist Church|36.1468|-99.2985|methodist|302 N Main St|Vici|OK|73859|(580) 995-4439
+o91777848963243|New Horizon United Methodist Church|36.4339|-99.4375|methodist|5115 Oklahoma Ave|Woodward|OK|73801|(580) 254-3771|https://www.nhumcwoodward.com
+o93112123826361|First Christian Church|36.7038|-99.8955|disciples|702 S Oklahoma St|Laverne|OK|73848|(580) 921-5514|http://www.fcc-online.org
+o9548323142946|1000 Hills Ranch Church|36.4367|-99.3705||900 Lakeview Dr|Woodward|OK|73801|(580) 216-6427|http://1000hillsranchchurch.com
+o99983312889556|Fort Supply Baptist Church|36.5730|-99.5743|baptist|219 Sheridan Ave|Fort Supply|OK|73841|(580) 766-2451
+r15728816|First Christian Church of Woodward|36.4329|-99.3901|disciples|1316 9th St|Woodward|OK|73801|(580) 256-7896|http://www.fccwoodward.org/
 w1278741756|Saint Joseph Catholic Church|36.8326|-99.6320|catholic|324 Southwest 2nd Street|Buffalo|OK|73834|(580) 256-5305
 w1287201784|Church of the First Born|36.1438|-99.1865|||Vici|OK
-w1491070309|Saint John's Episcopal Church|36.4346|-99.3917|episcopal|923 Texas Avenue|Woodward|OK|73801
+w1491070309|Saint John's Episcopal Church|36.4346|-99.3917|episcopal|923 Texas Avenue|Woodward|OK|73801|(580) 256-7713|http://stjohnsepiscopalchurch.epiok.org/
 w1498684214|Camargo Mega Church|36.0187|-99.2888||405 Black Street|Camargo|OK|73835|(580) 926-3340|https://themegachurchcc.com/
 w1498684215|First Christian Church|36.0187|-99.2884|disciples|401 Black Street|Camargo|OK|73835
-w1578694848|First Free Methodist Church|36.4374|-99.4012|methodist||Woodward|OK
+w1578694848|First Free Methodist Church|36.4374|-99.4012|methodist|1700 Kansas Ave|Woodward|OK|73801|(580) 256-2117
 w1578695550|Bible Missionary Church|36.4374|-99.4092|||Woodward|OK
-w477119793|Arnett Christian Church|36.1341|-99.7683||122 Jefferson Street|Arnett|OK||(580) 885-7200
+w477119793|Arnett Christian Church|36.1341|-99.7683|churchofchrist|122 Jefferson Street|Arnett|OK|73832|(580) 885-7200|http://www.arnettfcc.church/
 w539451829|Church of God Holiness|36.6164|-99.7457|pentecostal||Laverne|OK
 w990998682|Saint Peter Catholic Church|36.4341|-99.4058|catholic|2020 Oklahoma Avenue|Woodward|OK|73801|(580) 256-5305|http://www.stpeternwok.com/
-w990998693|Living Word Fellowship Church|36.4399|-99.3916|||Woodward|OK
+w990998693|Living Word Fellowship Church|36.4399|-99.3916||922 Webster Ave|Woodward|OK|73801|(580) 256-1844|http://www.lwfchurch.com/
 w990998705|First United Methodist Church|36.4345|-99.3892|methodist||Woodward|OK

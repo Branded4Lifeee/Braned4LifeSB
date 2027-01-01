@@ -1,15 +1,15 @@
 n10879629340|Mercy Gate Church|44.0373|-103.1789||2136 Marlin Drive|Rapid City|SD
-n12450670233|Foothills Community Church|44.4293|-103.5454|nondenom||Sturgis|SD
-n12450670252|Blessed Emmanuel Lutheran Church|44.3915|-103.5162|lutheran||Sturgis|SD
-n12450670266|Grace United Methodist Church|44.2281|-103.3879|methodist||Piedmont|SD
-n12450670267|Hills View Evangelical Free Church|44.2126|-103.3659|||Piedmont|SD
+n12450670233|Foothills Community Church|44.4293|-103.5454|nondenom|3501 Avalanche Rd|Sturgis|SD|57785|(605) 347-8356|https://foothillsccpca.org/map-and-directions
+n12450670252|Blessed Emmanuel Lutheran Church|44.3915|-103.5162|lutheran|2942 Pine Tree Trail|Sturgis|SD|57785|(605) 423-5870|http://www.blessedemmanuelsturgis.com/
+n12450670266|Grace United Methodist Church|44.2281|-103.3879|methodist|10060 Foothill Dr|Piedmont|SD|57769|(605) 787-4858|http://www.gracepiedmont.com/
+n12450670267|Hills View Evangelical Free Church|44.2126|-103.3659||13776 Sturgis Rd|Piedmont|SD|57769|(605) 787-4451|http://hillsview.org/
 n12450670274|Our Lady of the Black Hills|44.1992|-103.3561|catholic|12365 Sturgis Road|Piedmont|SD|57769
-n14288685629|Landmark Community Church|44.0479|-103.1156|other|3777 Anderson Rd|Rapid City|SD|57703|(605) 393-6013||Su 10:00
-n1436074352|Zion Lutheran Church|44.0391|-103.2446|lutheran||Rapid City|SD|||||w
-n1436074354|Calvary Baptist Church|44.0381|-103.2480|baptist||Rapid City|SD
-n1436074356|First Assembly of God|44.0347|-103.2484|pentecostal||Rapid City|SD
+n14288685629|Landmark Community Church|44.0479|-103.1156|other|3777 Anderson Rd|Rapid City|SD|57703|(605) 393-6013|http://landmarkcommunity.church/|Su 10:00
+n1436074352|Zion Lutheran Church|44.0391|-103.2446|lutheran|4550 Mt Rushmore Rd|Rapid City|SD|57701|(605) 342-5749|http://www.zionrc.org||w
+n1436074354|Calvary Baptist Church|44.0381|-103.2480|baptist|4601 S Highway 16|Rapid City|SD|57701|(605) 342-3384
+n1436074356|First Assembly of God|44.0347|-103.2484|pentecostal|4905 Mt Rushmore Rd|Rapid City|SD|57701|(605) 342-8265|http://www.firstagrc.com/
 n14400738102|LifeSpring Wesleyan Church|44.4176|-103.5259|methodist|Lazelle Street|Sturgis|SD|57785|(605) 720-5448|https://lifespringsturgis.com/
-n2619431560|Canyon Lake United Methodist Church|44.0727|-103.2775|methodist||Rapid City|SD
+n2619431560|Canyon Lake United Methodist Church|44.0727|-103.2775|methodist|3500 Canyon Lake Dr|Rapid City|SD|57702|(605) 348-1080|http://clumc.com/
 n3006180287|Renewal MB Church|44.1036|-103.2136|baptist|30 Knollwood Drive|Rapid City|SD|57701|(605) 939-7916|https://www.renewalmb.church
 n3007953210|Evening Light Tabernacle|44.0914|-103.2080||232 East Adams Street|Rapid City|SD
 n3355303886|Freedom Motorcycle Church|44.0891|-103.2996||4813 South Canyon Road|Rapid City|SD|57702|(605) 877-6033|https://fmcrc.net/
@@ -17,52 +17,178 @@ n357082278|Empire Church|44.6055|-103.3066|||Vale|SD
 n357083531|Holy Family Church|44.2019|-103.1513|||Rapid City|SD
 n357085851|Pleasant Valley Church|44.3194|-103.3530|||Piedmont|SD
 n357094873|Slate Prairie Church|44.0108|-103.7169|||Hill City|SD
-n4679543830|First Presbyterian Church|44.4597|-103.6387|presbyterian||Whitewood|SD
+n4679543830|First Presbyterian Church|44.4597|-103.6387|presbyterian|901 Laurel St|Whitewood|SD|57793|(605) 269-9232|http://www.whitewoodpresbyterianchurch.org/
+o10222541488744|Christ Church Episcopal|44.3513|-103.7712|episcopal|631 W Main St|Lead|SD|57754|(605) 717-7529|https://christchurchlead.org/
+o104394818923268|First Church of God|44.0906|-103.1998|pentecostal|706 E Monroe St|Rapid City|SD|57701|(605) 342-4309|https://www.jesusisthesubject.org
+o115265960477497|Believers Fellowship|44.3944|-103.4965||180 Old Stone Rd|Sturgis|SD|57785|(605) 347-4866|http://www.believers.us.com/
+o121425642876041|Mountain View Baptist Church|44.4918|-103.8489|baptist|720 N 12th St|Spearfish|SD|57783|(605) 642-4036|http://mvspearfish.com
+o123007117945669|Christian Life Center|44.6536|-103.8528||2020 Vista St|Belle Fourche|SD|57717|(605) 892-4767|https://www.christianlifecenterbf.org/
+o124195812787909|Vale Community Country Church|44.6196|-103.4025||402 Pierre Rd|Vale|SD|57788|(605) 210-0512
+o12830809204725|Grace Reformed Church|44.1390|-103.2276|reformed|5626 Haines Ave|Rapid City|SD|57701|(605) 399-1711|http://gracereformedchurch.com
+o129752810073854|Marvel Mountain Church|44.1553|-103.2757||3394 Marvel Mountain Rd|Rapid City|SD|57702|(605) 431-4555|http://marvelmountainchurch.com/
+o130431722875725|Restored Life Outreach Fellowship|44.0708|-103.1923||1601 Cambell St|Rapid City|SD|57701|(605) 718-7563|http://www.restoredlifeoutreach.com
+o133650638970644|Valley Community Church|44.0534|-103.1311|nondenom|5718 Long View Rd|Rapid City|SD|57703|(605) 415-9823|https://vccrc.churchtrac.com/
+o135298213319981|Piedmont Valley Lutheran Church|44.2352|-103.3846|lutheran|16155 Spring Valley Rd|Piedmont|SD|57769|(605) 787-5588|https://www.piedmontvalleylutheran.org/
+o136241210008475|Redeeming Grace Church|44.0680|-103.2054||640 E Saint Patrick St|Rapid City|SD|57701|(605) 808-1008|http://rgcrc.org/
+o136577529166194|Redemption Church|44.2211|-103.3771||14727 Sturgis Rd|Piedmont|SD|57769|(901) 314-5943|https://www.rcpiedmont.org/
+o137658988755620|Destiny Foursquare Church|44.0856|-103.1945|pentecostal|1001 E Philadelphia St|Rapid City|SD|57701|(605) 348-7958|https://www.mydestiny.family/
+o140664156896506|Gentle Eagle Ministries|44.4182|-103.4093||13194 Alkali Rd|Sturgis|SD|57785|(605) 423-9912
+o141651798958666|Spearfish Seventh-Day Adventist Church|44.5182|-103.8794|adventist|290 W Highway 14|Spearfish|SD|57783|(605) 642-0874|https://spearfishsd.adventistchurch.org/
+o142091987347837|Connection Church Spearfish|44.4919|-103.8490||720 N 12th St|Spearfish|SD|57783|(605) 559-1020|http://www.ccspearfish.com/
+o143056826160716|Common Ground Church CMA|44.0787|-103.2300||713 7th St|Rapid City|SD|57701|(605) 343-6198|https://youtube.com/@commongroundchurchcma7488
+o145221920909783|Saint Andrew's Episcopal Church|44.0781|-103.2760|episcopal|910 Sioux San Dr|Rapid City|SD|57702|(605) 343-4210|https://standrewsepiscopalchurch.org/
+o148678754557441|First Presbyterian Church|44.4112|-103.5093|presbyterian|1319 Junction Ave|Sturgis|SD|57785|(605) 347-2395|http://www.fpcsturgissd.com/
+o149672990934408|First Baptist Church|44.6702|-103.8488|baptist|807 8th Ave|Belle Fourche|SD|57717|(605) 892-4178|http://www.fbc-bf.org/
+o150385823656826|Hills of Grace Fellowship|44.0968|-103.2063||330 E Anamosa St|Rapid City|SD|57701|(800) 340-6701|http://www.hillsofgrace.com/
+o150980885225980|Bible Christian Church|44.0677|-103.1465||4286 Twilight Dr|Rapid City|SD|57703|(605) 388-0742|https://youtube.com/@BibleChristianChurchRC
+o151563119752175|Rapid Valley Baptist Church|44.0650|-103.1583|baptist|3450 School Dr|Rapid City|SD|57703|(605) 545-0310|http://rapidvalleybaptist.com/
+o152016272030507|The Light of the World Church|44.0866|-103.1959||917 E North St|Rapid City|SD|57701|(213) 399-5382|http://bereainternacional.com/
+o152404120900400|Shiloh Church|44.1920|-103.3390||11700 J B Rd|Blackhawk|SD|57718|(605) 787-1934
+o152781959255562|The Apostolic Church Nigeria- Akamkpa Zone|44.0655|-103.2182|pentecostal|27 Ofutane Street|Rapid City|SD
+o152946736793047|Liberty Baptist Tabernacle|44.0999|-103.2301|baptist|1515 Space Ave|Rapid City|SD|57701|(605) 342-6930|http://www.lightsofliberty.us/
+o154059780376541|Faith Lutheran Church|44.0620|-103.2180|lutheran|17 Indiana St|Rapid City|SD|57701|(605) 342-9234|https://www.faithlutherancr.org
+o154787096363914|Trinity Lutheran Church|44.0786|-103.2243|lutheran|402 Kansas City St|Rapid City|SD|57701|(605) 342-9302|https://trinityrapidcity.360unite.com/home
+o156682535311782|Rapid Valley United Methodist|44.0523|-103.1359|methodist|5103 Longview Dr|Rapid City|SD|57703|(605) 393-1526|http://www.rapidvalleyumc.com/
+o159642366098793|Atonement Lutheran Church|44.1306|-103.2248|lutheran|602 Auburn Dr|Rapid City|SD|57701|(605) 343-3155|https://www.atonementrapidcity.org/
+o160150003548488|First Presbyterian Church|44.3491|-103.7751|presbyterian|12 Baltimore St|Lead|SD|57754|(605) 584-1455|http://www.pcusa.org/
+o162834033789489|Trinity Lutheran Church|44.4030|-103.5051|lutheran|2109 Baldwin St|Sturgis|SD|57785|(605) 347-5376|http://trinitylutheran-sturgis.com/
+o169432162826099|Women's Ministry of the Foundry|44.0786|-103.2314||730 Quincy St|Rapid City|SD|57701|(605) 342-5707|http://www.thefoundryrc.church/
+o172363131545899|South Park United Church of Christ|44.0642|-103.2246|ucc|2201 3rd St|Rapid City|SD|57701|(605) 342-2017|http://southparkucc.org/
+o178507831015420|Black Hills Baptist Church|44.4745|-103.6381|baptist|12205 SD Highway 34|Whitewood|SD|57793|(605) 641-1352|http://bhbaptist.church/
+o178587488062557|Christ Church|44.0669|-103.2770||1900 Evergreen Dr|Rapid City|SD|57702|(605) 791-5591|http://www.christchurchrc.com/
+o181907806443182|Nemo Community Church|44.1927|-103.5046|nondenom|12755 Nemo Rd|Nemo|SD|57759|(605) 578-1447
+o182295791073106|Mercy Gate Church - Box Elder|44.1402|-103.0657|baptist|400 225th St|Box Elder|SD|57719|(605) 431-0108|http://www.MGBE.church/
+o186234715628505|St. Jacob's Church|44.3517|-103.7667||308 Julius St|Lead|SD|57754|(605) 269-8883|http://www.saintjacobs.org/
+o188501228635132|Big Bend Presbyterian Church|44.0658|-103.4122|presbyterian|10944 SD-44|Rapid City|SD|57702|(605) 341-0987
+o189260309015993|Three Rivers Nations House of Prayer|44.4903|-103.8581||128 E Illinois St|Spearfish|SD|57783|(605) 641-8097|http://threerivershouseofprayer.org/
+o189464994830613|Bethel Church|44.0971|-103.2110||1202 N Maple Ave|Rapid City|SD|57701|(605) 342-5415|http://www.Bethel.ag/
+o190024440153822|Black Hills Community Church|44.0527|-103.2062|nondenom|618 E Elk St|Rapid City|SD|57701|(605) 341-9090|http://www.blackhillscommunitychurch.org
+o190431593934678|Word of Life Family Church|44.0981|-103.2210||1430 Haines Ave Ste 108|Rapid City|SD|57701|(605) 209-0854
+o190484803772715|South Canyon Baptist Church|44.0851|-103.2752|baptist|3333 W Chicago St #2317|Rapid City|SD|57702|(605) 342-9000|http://southcanyonbaptist.org/
+o19142269716851|Open Bible Sturgis Church|44.4051|-103.5131||2121 Colorado Dr|Sturgis|SD|57785|(605) 347-4381|http://openbiblesturgis.net/
+o191606380255640|Grace Church of the Black Hills|44.0774|-103.2682||2900 Canyon Lake Dr|Rapid City|SD|57702|(605) 415-9401|https://gracechurchblackhills.org/
+o193962535774139|St. Lawrence O'Toole Catholic Church|44.3694|-103.7661|catholic||Lead|SD
+o19421536050947|Base Chapel|44.1423|-103.0795||1554 Ellsworth St|Box Elder|SD|57706|(605) 385-1598|https://www.ellsworth.af.mil/Units/Helping-Agencies/Chapel
+o195230368447999|Hope Church|44.4078|-103.5088||1638 Junction Ave|Sturgis|SD|57785|(605) 206-3115|http://hopeinsturgis.com/
+o195411134044359|Diocese of Rapid City|44.0796|-103.2207|catholic|225 Main St Ste 100|Rapid City|SD|57701|(605) 343-3541
+o200095682279750|St Paul's Lutheran Church|44.0524|-103.2027|lutheran|835 E Fairmont Blvd|Rapid City|SD|57701|(605) 342-8804|http://www.stpaulsrapidcity.org/
+o200500478134588|Victory Chapel|44.1098|-103.2121||2403 N Maple Ave|Rapid City|SD|57701|(605) 348-4184|https://www.victorychapel.com
+o201025948431003|All Angels Episcopal Church|44.4939|-103.8615|episcopal|1044 N 5th St|Spearfish|SD|57783|(605) 642-4349|http://www.allangelsspearfish.org/
+o201169974342042|Iglesia Pentecostal Ipul Rapid City (EspaÑOl)|44.0991|-103.2024|pentecostal|1375 N Lacrosse St|Rapid City|SD|57701|(786) 834-3875||||es
+o207910299058705|Christian Reformed Church|44.0858|-103.2094|reformed|202 E Philadelphia St|Rapid City|SD|57701|(605) 348-4766|http://www.rchopecrc.com/
+o208462755492254|South Canyon Lutheran Church|44.0788|-103.2921|lutheran|700 S 44th St|Rapid City|SD|57702|(605) 343-4887|http://www.sclc-rc.org/
+o209208873387685|Word of Truth Family Church|44.1748|-103.2330||9595 Haines Ave|Rapid City|SD|57701|(605) 923-9043|http://www.wordoftruthrc.com/
+o210354522493117|New Life Rapid City|44.1979|-103.3358||7039 Stagestop Rd|Blackhawk|SD|57718|(605) 400-3715|https://www.newlifeblackhills.church/
+o21323563962770|Lifeway Church|44.0859|-103.2091||210 E Philadelphia St|Rapid City|SD|57701|(605) 209-7356|http://www.lifewaychurchrc.com/
+o219412231999292|Harvest Foursquare Church|44.0840|-103.2158|pentecostal|15 New York St|Rapid City|SD|57701|(605) 791-0303|https://www.bjmi.us
+o223807538016779|First Baptist Church|44.4046|-103.5072|baptist|1942 Davenport St|Sturgis|SD|57785|(605) 347-3327|http://www.firstbaptiststurgis.com
+o224718103930392|Word of Hope Wesleyan Church|44.0720|-103.1520|methodist|1351 Jolly Ln|Rapid City|SD|57703|(605) 391-3949|http://www.wordofhope.info/
+o225990686979705|New Covenant Presbyterian Church|44.4945|-103.8616|presbyterian|1120 N 5th St|Spearfish|SD|57783|(605) 642-1122|http://www.newcovenantspearfish.com/
+o228528035387942|Black Hills Gospel Assembly|44.6456|-103.8531||19020 Gospel Ln|Belle Fourche|SD|57717|(605) 892-3558
+o23101813449513|Southside church of Christ|44.0536|-103.1944|churchofchrist|1302 E Fairmont Blvd|Rapid City|SD|57701|(605) 646-2241|http://www.southsidecoc.org
+o231624435191963|St James Episcopal Church|44.6698|-103.8528|episcopal|806 6th Ave|Belle Fourche|SD|57717|(605) 892-2446|http://www.episcopalchurch.org/parish/st-james-episcopal-church-belle-fourche-sd
+o232220740213710|Berean Bible Church|44.6621|-103.8539|nondenom|1407 5th Ave|Belle Fourche|SD|57717|(605) 569-8380|http://bereanbibleofbelle.wixsite.com/bereanbible
+o232846778771920|Crossroads Wesleyan Church|44.0679|-103.2630|methodist|1823 Sheridan Lake Rd|Rapid City|SD|57702|(605) 342-3873|http://www.rccrossroads.com/
+o232929962864198|Bethlehem Lutheran Church|44.0705|-103.2782|lutheran|1630 Rushmore St|Rapid City|SD|57702|(605) 343-2011|http://www.bethlehemlcms.net/
+o233333127525870|Journey Church Assemblies of God|44.0744|-103.1798|pentecostal|1981 Centre St|Rapid City|SD|57703|(605) 791-3821|http://www.journeyrapidcity.com/
+o233516725546349|Emmanuel Episcopal Church|44.0780|-103.2310|episcopal|717 Quincy St|Rapid City|SD|57701|(605) 342-0909|http://emmanuelrc.org/
+o235699927595055|Messianic Fellowship of Rapid City|44.0855|-103.1945||1001 E Philadelphia St|Rapid City|SD|57701|(605) 939-0677|https://yirathashem.com/
+o238742640828306|Rapid City First Wesleyan Church|44.0451|-103.1682|methodist|3040 Marlin Dr|Rapid City|SD|57703|(605) 718-1115|http://rcfirst.org/
+o239641058384692|Lord of Life Lutheran Church|44.0671|-103.1629|lutheran|2000 Lancer Dr|Rapid City|SD|57703|(605) 393-0700|http://lordoflifelutheranrc.org/
+o240036527101906|Trinity United Methodist Church|44.3494|-103.7747|methodist|111 S Main St|Lead|SD|57754|(605) 584-1328|http://www.leadtumc.com/
+o241603281070382|Crossroads Assembly of God|44.4125|-103.5134|pentecostal|1201 Cedar St|Sturgis|SD|57785|(605) 720-2306|http://www.sturgiscrossroads.com/
+o242545720414498|Grace Fellowship Church|44.4910|-103.8658||524 W Jackson Blvd|Spearfish|SD|57783|(605) 717-1155|http://www.gracespearfish.com/
+o242619519250628|Newell Community Baptist Church|44.7111|-103.4225|baptist|205 Ash St|Newell|SD|57760|(605) 641-9088
+o243660714417915|MidTown Church|44.1138|-103.2213||2872 Haines Ave|Rapid City|SD|57701|(605) 787-8795|http://www.midtownchurch.info
+o244245569250904|Woyatan Lutheran Church|44.0971|-103.2231|lutheran|522 Anamosa St|Rapid City|SD|57701|(605) 205-5092|https://woyatanlutheranchurch.org/
+o245006133191224|Hills View Evangelical Free Church|44.1289|-103.2974||4650 Sturgis Rd|Rapid City|SD|57702|(605) 787-4451|http://www.hillsview.org
+o24518776984299|Emmanuel Baptist Church|44.1148|-103.0863|baptist|200 N Ellsworth Rd|Box Elder|SD|57719|(605) 923-2852|https://boxelderemmanuelbaptist.church
+o246196360195413|Rock Point Church|44.1043|-103.2356||1213 Harmony Heights Ln|Rapid City|SD|57701|(605) 348-0670|http://www.rockpointrc.com/
+o247598572697135|The Filling Station|44.3983|-103.5067||717 Anna St|Sturgis|SD|57785|(605) 590-0596|http://www.dimension4.org
+o248646765556856|Rapid City Faith Community Church|44.0865|-103.2185|nondenom|222 New York St|Rapid City|SD|57701|(605) 608-0226|https://aldersgatesd.org/rapid-city-faith-community
+o250986432249288|Children First|44.4911|-103.8615||236 W Jackson Blvd|Spearfish|SD|57783|(605) 642-1191|https://spearfishumc.org
+o253506440335372|Westminster Presbyterian Church|44.0772|-103.2755|presbyterian|1012 Sioux San Dr|Rapid City|SD|57702|(605) 343-2164|http://www.rcwestminster.com/
+o253658406070318|Nisland Independent Community Church|44.6760|-103.5524|nondenom|402 Olin St|Nisland|SD|57762|(605) 569-6877|http://nisland-church.org/
+o254506567381863|Chapel In The Hills|44.0489|-103.2998||3788 Chapel Ln|Rapid City|SD|57702|(605) 342-8281|http://www.churchofthehillsrc.com/
+o264542977321935|Knollwood Heights United Methodist Church|44.0952|-103.2070|methodist|320 E College Ave|Rapid City|SD|57701|(605) 343-7145|http://knollwoodumc.org/
+o265473061639580|Calvary Temple Assembly of God|44.5194|-103.8759|pentecostal|W 240 US-14|Spearfish|SD|57783|(605) 642-3844|http://www.calvaryspearfish.com/
+o267579543228160|The Potter's House Christian Center|44.1038|-103.2141||30 Knollwood Dr|Rapid City|SD|57701
+o26919244752251|Rochford Chapel|44.1247|-103.7197||22585 N Rochford Rd|Hill City|SD|57745|(605) 340-0516|http://www.rochfordchapel.com/
+o273924501927100|Connection Church Belle Fourche|44.6720|-103.8521||613 6th Ave|Belle Fourche|SD|57717|(605) 210-2150|http://www.bellefourcheconnection.com/
+o273953183851792|Rapid City Seventh-day Adventist Church|44.0706|-103.1579|adventist|1636 Concourse Ct|Rapid City|SD|57703|(605) 343-7369|https://rapidcitysd.adventistchurch.org/
+o274706644941557|Golden Hills Baptist Church|44.3576|-103.7514|baptist|908 Washington St|Lead|SD|57754|(605) 717-2277|https://goldenhillsbaptistchurch.wordpress.com
+o275139585950316|Northern Hills Church of Christ|44.5837|-103.8615|churchofchrist|10945 Summer Creek Ln|Belle Fourche|SD|57717|(605) 642-7167|http://northernhillscofc.org/
+o275414865850423|Good Shepherd CLC Lutheran|44.0535|-103.1411|lutheran|4709 Apres Vous Ct|Rapid City|SD|57703|(605) 393-1311|http://www.rapidcitylutheranchurch.com/
+o275855708674068|St. Carlo Acutis|44.0761|-103.2105|catholic|316 E Kansas City St|Rapid City|SD|57701|(605) 716-4130|https://www.stcarlocsc.org/
+o276477325475706|Rapid Valley Faith Baptist Church|44.0686|-103.1471|baptist|1786 N Neel St|Rapid City|SD|57703|(605) 593-3776|http://www.rapidvalleyfaithbaptistchurch.com
+o277214087265113|Rapid City church of Christ|44.1002|-103.2336|churchofchrist|1529 Nickel St|Rapid City|SD|57701|(605) 343-4183|http://www.churchofchrist-sd.com
+o277364062247463|Harvest Time Free Will Baptist Church|44.1158|-103.1076|baptist|616 Box Elder Rd W|Box Elder|SD|57719|(605) 415-3668|https://harvesttimefwb.com/
+o277735768756215|Faith Temple Church of God In Christ|44.0792|-103.2303|pentecostal|715 Kansas City St|Rapid City|SD|57701|(605) 342-4448|http://www.faithtemplerc.com/
+o280246255653295|Hillsview Church of the Nazarene|44.4967|-103.8539|nazarene|1200 N 10th St|Spearfish|SD|57783|(605) 642-3436|http://www.nazarene.org/
+o31010454167343|Faith Bible Church of Spearfish|44.4740|-103.7870|nondenom|4425 E Colorado Blvd|Spearfish|SD|57783|(605) 340-0704|http://www.fbcspearfish.org/
+o35754107964150|Bethel Baptist Church|44.0703|-103.2566|baptist|2212 Lance St|Rapid City|SD|57702|(605) 343-3408|http://www.bethelbaptistchurchrc.com/
+o38169986877646|Calvary Baptist Church|44.4174|-103.5193|baptist|707 7th St|Sturgis|SD|57785|(605) 347-6191|http://www.calvarybaptist.org
+o39429278626290|Open Heart United Methodist Church|44.0625|-103.2139|methodist|202 E Indiana St|Rapid City|SD|57701|(605) 343-1813|http://www.openheartumc.org/
+o40977761398463|Calvary Chapel Community Church|44.0681|-103.2105|nondenom|320 E Saint Patrick St|Rapid City|SD|57701|(605) 394-5799|http://www.calvarychapelrapidcity.com/
+o47627596830109|Bible Fellowship Church|44.0541|-103.1957|nondenom|1212 E Fairmont Blvd|Rapid City|SD|57701|(605) 343-3604|http://www.bfcrc.com/
+o50744890623494|He Sapa New Life Wesleyan Church|44.0973|-103.2212|methodist|415 Mac Arthur St|Rapid City|SD|57701|(605) 391-1507|http://www.hesapa.org
+o53362599562915|St. Paul Lutheran Church|44.4921|-103.8577|lutheran|846 N 7th St|Spearfish|SD|57783|(605) 642-2929|http://StPaul-Spearfish.org/
+o53365444289451|Lead Assembly of God|44.3515|-103.7652|pentecostal|105 Wall St|Lead|SD|57754|(605) 584-2960|http://www.leadassemblyofgod.com/
+o55737155924376|West Main Church of Christ|44.0810|-103.2499|churchofchrist|1823 W Main St|Rapid City|SD|57701|(605) 646-3347
+o58096216459308|Victory Bible Baptist Church|44.1488|-103.3095|baptist|5407 Cedar St|Blackhawk|SD|57718|(605) 791-2989
+o59227225391501|Black Hawk Community Church|44.1536|-103.3050|nondenom|5112 Mc-2 Rd|Blackhawk|SD|57718|(605) 787-4335|http://www.blackhawkcommunitychurch.com/
+o65959703533326|harvest hills community church|44.1923|-103.3386|nondenom|11700 J B Rd|Black Hawk|SD|57718|(605) 791-8888|http://www.harvesthillscc.org
+o70231722669016|Fountain Springs Church|44.0827|-103.2286|nondenom|321 7th St|Rapid City|SD|57701|(605) 343-4181|http://www.fountainspringschurch.com
+o76979616657461|Open Bible Church|44.0666|-103.1777|nondenom|2225 E Saint Patrick St|Rapid City|SD|57703|(605) 342-4496|http://www.openbiblerc.org/upward
+o78551735981778|Rimrock Downtown|44.0802|-103.2260||507 Main St|Rapid City|SD|57701|(605) 342-5373|https://rimrockchurch.com/
+o79230197497971|Shepherd of the Hills Lutheran Church|44.3506|-103.7734|lutheran|825 W Main St|Lead|SD|57754|(605) 722-1206|http://www.leadshepherd.org/
+o84019135538504|WestGate Community Church|44.0829|-103.2891|nondenom|414 S Canyon Rd|Rapid City|SD|57702|(605) 858-1657|http://westgaterc.com/
+o97333919189877|Newell Christian Fellowship|44.7159|-103.4242||308 4th St|Newell|SD|57760|(605) 456-2544|https://newellcf.church/
 r3424931|Terra Sancta|44.1056|-103.3040|catholic|2101 City Springs Road|Rapid City|SD|57702
-r3986654|St. Francis of Assisi Catholic Church|44.4129|-103.5109|catholic|1049 Howard Street|Sturgis|SD|57785
-r4488060|St. Therese Catholic Church|44.0921|-103.2238|catholic|538 Adams Street|Rapid City|SD
-w1087313080|St. Onge United Church of Christ|44.5454|-103.7229|ucc||St. Onge|SD
-w1107223540|Calvary Luthern Church|44.0321|-103.2729|lutheran||Rapid City|SD
+r3986654|St. Francis of Assisi Catholic Church|44.4129|-103.5109|catholic|1049 Howard Street|Sturgis|SD|57785|(605) 720-3579|http://www.sturgissaintfrancis.org/
+r4488060|St. Therese Catholic Church|44.0921|-103.2238|catholic|538 Adams Street|Rapid City|SD|57701|(605) 342-1556|http://www.sainttheresechurch.org/
+w1087313080|St. Onge United Church of Christ|44.5454|-103.7229|ucc|423 Elm St|St. Onge|SD|57779|(605) 642-8980|http://www.ucc.org
+w1107223540|Calvary Luthern Church|44.0321|-103.2729|lutheran|5311 Sheridan Lake Rd|Rapid City|SD|57702|(605) 342-9043|http://www.calvaryrapidcity.org/
 w1154789215|St. Martin's Chapel|44.4140|-103.5178|catholic||Sturgis|SD
-w1250620736|Immanuel Luthern Church|44.4666|-103.6380|lutheran||Whitewood|SD
-w1352803259|North Point Christian Church|44.5610|-103.8574|nondenom|10959 Kellam Lane|Spearfish|SD|57783||https://www.northpointcc.net/
+w1250620736|Immanuel Luthern Church|44.4666|-103.6380|lutheran|920 Fillmore St|Whitewood|SD|57793|(605) 269-2104|http://www.immanuellutheranwhitewoodsd.com/
+w1352803259|North Point Christian Church|44.5610|-103.8574|nondenom|10959 Kellam Lane|Spearfish|SD|57783|(605) 717-6770|https://www.northpointcc.net/
 w1371198590|St. John's Episcopal Church|44.3770|-103.7311|episcopal|401 Williams Street|Deadwood|SD|57732|(605) 920-8818|https://stjohnsdeadwood.com/|Sa 17:00; Su 10:00
-w1586068815|Sturgis United Methodist Church|44.4072|-103.5215|methodist||Sturgis|SD
+w1586068815|Sturgis United Methodist Church|44.4072|-103.5215|methodist|1755 Ballpark Rd|Sturgis|SD|57785|(605) 720-5578|http://www.sturgisumc.org/
 w1592996886|Dane Church|44.5252|-103.6705|||St. Onge|SD
-w228528009|Saint Joseph's Catholic Church|44.4917|-103.8606|catholic|844 North 5th Street|Spearfish|SD|57783|(605) 642-2306||Sa 17:30; Su 07:30,10:30; Mo,Fr 07:00; We 07:00,09:00; Jan,Mar,May,Sep,Nov Sa[1] 08:00
+w228528009|Saint Joseph's Catholic Church|44.4917|-103.8606|catholic|844 North 5th Street|Spearfish|SD|57783|(605) 642-2306|https://www.youtube.com/@st.joseph.spearfish6641|Sa 17:30; Su 07:30,10:30; Mo,Fr 07:00; We 07:00,09:00; Jan,Mar,May,Sep,Nov Sa[1] 08:00
 w238627364|St. Paul's Catholic Church|44.6681|-103.8526|catholic||Belle Fourche|SD
-w238628201|St. Ambrose Catholic Church|44.3745|-103.7329|catholic||Deadwood|SD
-w238632456|St. Patrick's Catholic Church|44.3505|-103.7664|catholic||Lead|SD
+w238628201|St. Ambrose Catholic Church|44.3745|-103.7329|catholic|760 Main St|Deadwood|SD|57732|(605) 584-2002|http://www.rapidcitydiocese.org/parishes/deadwood.htm
+w238632456|St. Patrick's Catholic Church|44.3505|-103.7664|catholic|141 Siever St|Lead|SD|57754|(605) 584-2002|https://www.rapidcitydiocese.org/location/141-siever-st
 w238811134|Cathedral of Our Lady of Perpetual Help|44.0599|-103.2278|catholic|520 Cathedral Drive|Rapid City|SD|57701|(605) 342-0507|https://www.cathedralolph.org/
-w255792610|Blessed Sacrament Church|44.0619|-103.2945|catholic|4500 Jackson Boulevard|Rapid City|SD|57702||https://blessedsacramentchurch.org/
-w292107600|St James Lutheran Church|44.6582|-103.8441|lutheran|1100 Stanley Street|Belle Fourche|SD|57717
-w292119017|United Methodist Church|44.6585|-103.8524|methodist|7th Avenue|Belle Fourche|SD|57717
+w255792610|Blessed Sacrament Church|44.0619|-103.2945|catholic|4500 Jackson Boulevard|Rapid City|SD|57702|(605) 342-3336|https://blessedsacramentchurch.org/
+w292107600|St James Lutheran Church|44.6582|-103.8441|lutheran|1100 Stanley Street|Belle Fourche|SD|57717|(605) 723-3923|http://www.sjlcbellefourche.org/
+w292119017|United Methodist Church|44.6585|-103.8524|methodist|7th Avenue|Belle Fourche|SD|57717|(605) 892-2405|http://www.bellefourchegmc.org/
 w292128128|United Church of Christ & Congregational|44.6671|-103.8496|ucc|717 Jackson Street|Belle Fourche|SD|57717
-w292140680|Emmanuel Baptist Church|44.6642|-103.8470|baptist|Lawrence Street|Belle Fourche|SD|57717
-w292246201|United Church of Christ|44.4927|-103.8593|ucc||Spearfish|SD
-w292246937|United Methodist Church|44.4916|-103.8614|methodist||Spearfish|SD
-w292473818|Grace Lutheran Church|44.4137|-103.5110|lutheran|1061 Sherman Street|Sturgis|SD|57785
-w292657744|Countryside Church|44.4881|-103.8204|||Spearfish|SD
-w292821766|Summit Open Bible Fellowship|44.6561|-103.8510|nondenom|Summit Street|Belle Fourche|SD|57717
-w293248459|Hope Lutheran Church|44.4682|-103.8050|lutheran|913 South 34th Street|Spearfish|SD|57783
-w296951152|St. Isaac Jogues Catholic Church|44.1026|-103.2175|catholic||Rapid City|SD
-w296969807|Our Redeemer Lutheran Church|44.0938|-103.2200|lutheran||Rapid City|SD
-w296969808|St. Matthew's Episcopal Church|44.0902|-103.2215|episcopal||Rapid City|SD
+w292140680|Emmanuel Baptist Church|44.6642|-103.8470|baptist|Lawrence Street|Belle Fourche|SD|57717|(605) 569-6692|http://www.youtube.com/@generationsspeak7116
+w292246201|United Church of Christ|44.4927|-103.8593|ucc|920 N Main St|Spearfish|SD|57783|(605) 642-8253|http://www.ucc.org
+w292246937|United Methodist Church|44.4916|-103.8614|methodist|845 N 5th St|Spearfish|SD|57783|(605) 642-3457|http://www.spearfishumc.org/
+w292473818|Grace Lutheran Church|44.4137|-103.5110|lutheran|1061 Sherman Street|Sturgis|SD|57785|(605) 347-2713|http://www.sturgisglc.org/
+w292657744|Countryside Church|44.4881|-103.8204||625 Woodland Dr|Spearfish|SD|57783|(605) 642-0585|http://teamcountryside.com/
+w292821766|Summit Open Bible Fellowship|44.6561|-103.8510|nondenom|Summit Street|Belle Fourche|SD|57717|(605) 892-4389|http://summitopenbiblefellowship.churchspring.org/
+w293248459|Hope Lutheran Church|44.4682|-103.8050|lutheran|913 South 34th Street|Spearfish|SD|57783|(605) 722-3857|https://www.youtube.com/@hopelutheranchurch2270
+w296951152|St. Isaac Jogues Catholic Church|44.1026|-103.2175|catholic|221 Knollwood Dr|Rapid City|SD|57701|(605) 343-2165|https://www.stisaacjoguesrc.org/
+w296969807|Our Redeemer Lutheran Church|44.0938|-103.2200|lutheran|910 Wood Ave|Rapid City|SD|57701|(605) 388-0032
+w296969808|St. Matthew's Episcopal Church|44.0902|-103.2215|episcopal|620 Haines Ave|Rapid City|SD|57701|(605) 342-6199|http://stmattsrc.org
 w296971305|First Christian Church|44.0787|-103.2313|disciples|730 Quincy Street|Rapid City|SD|57701
-w296971310|First Congregational Church of Christ|44.0747|-103.2416|ucc|1200 Clark Street|Rapid City|SD|57701|||Su 09:30
-w296971321|First Baptist Church|44.0672|-103.2307|baptist|707 Saint Patrick Street|Rapid City|SD|57701||https://www.rcfbc.org/
-w371063375|Our Savior's Lutheran Church|44.4944|-103.8551|lutheran||Spearfish|SD
-w390060993|Solid Rock Church|44.4665|-103.8085|||Spearfish|SD
+w296971310|First Congregational Church of Christ|44.0747|-103.2416|ucc|1200 Clark Street|Rapid City|SD|57701|(605) 342-5787|http://www.renofirstcongregational.org|Su 09:30
+w296971321|First Baptist Church|44.0672|-103.2307|baptist|707 Saint Patrick Street|Rapid City|SD|57701|(605) 343-0342|https://www.rcfbc.org/
+w371063375|Our Savior's Lutheran Church|44.4944|-103.8551|lutheran|1020 State St|Spearfish|SD|57783|(605) 642-3715|http://www.oslcspearfish.com/
+w390060993|Solid Rock Church|44.4665|-103.8085||3025 10th Ave|Spearfish|SD|57783|(605) 642-0955|http://spearfishsrc.com/
 w503136772|First United Methodist Church|44.0789|-103.2291|methodist|629 Kansas City Street|Rapid City|SD|57701|(605) 342-4498|https://www.rapidcityfirst.org/|Su 07:15,08:00,09:30,11:00
 w503137162|First Presbyterian Church|44.0797|-103.2297|presbyterian|710 Kansas City Street|Rapid City|SD|57701|(605) 343-6171|https://www.fpcrc.org/|Su 09:00
 w515659013|Old Apostolic Lutheran Church|44.5301|-103.8939|pentecostal|2040 Vista Hills Place|Spearfish|SD|57783||https://www.oldapostoliclutheranchurch.org/spearfish
 w521951586|Parkview Evangelical Free Church|44.0362|-103.2108||333 Sandra Lane|Rapid City|SD|57701|(605) 343-1485|https://parkviewefc.churchcenter.com/home
-w531123971|Immaculate Conception Catholic Church|44.0756|-103.2263|catholic|922 5th Street|Rapid City|SD|57701
-w579745780|Real Life|44.0451|-103.2678|nazarene|4024 Sheridan Lake Road|Rapid City|SD|57702
+w531123971|Immaculate Conception Catholic Church|44.0756|-103.2263|catholic|922 5th Street|Rapid City|SD|57701|(605) 341-1578|http://fssp-rapidcity.org/
+w579745780|Real Life|44.0451|-103.2678|nazarene|4024 Sheridan Lake Road|Rapid City|SD|57702|(605) 716-7325
 w681970206|Saint John the Theologian Orthodox Church|44.0643|-103.2284|orthodox|601 Flormann Street|Rapid City|SD|57701|(605) 716-0519|https://www.stjohnrc.org/|We 17:00-17:45; Su 10:00-11:45
-w761576304|Fountain Springs Church|44.1055|-103.2532|||Rapid City|SD
-w813330855|Rimrock Church|44.0841|-103.4368|||Johnson Siding|SD||||Su 09:30,11:00
-w815008528|First Baptist Church|44.3736|-103.7288|baptist|110 Sherman Street|Deadwood|SD|57732
-w815951972|Grace Lutheran Church|44.3725|-103.7360|lutheran|827 Upper Main Street|Deadwood|SD|57732
-w889345826|Stavekirke Chapel|44.0484|-103.2989|||Rapid City|SD
+w761576304|Fountain Springs Church|44.1055|-103.2532||2100 N Plaza Dr|Rapid City|SD|57702|(605) 343-4181|http://www.fountainspringschurch.com/
+w813330855|Rimrock Church|44.0841|-103.4368||12200 W Highway 44|Johnson Siding|SD|57702|(605) 342-5373|http://www.rimrockchurch.com/|Su 09:30,11:00
+w815008528|First Baptist Church|44.3736|-103.7288|baptist|110 Sherman Street|Deadwood|SD|57732|(605) 578-3660|http://www.abc-usa.org
+w815951972|Grace Lutheran Church|44.3725|-103.7360|lutheran|827 Upper Main Street|Deadwood|SD|57732|(605) 578-2219|https://www.gracelutherandeadwood.org/
+w889345826|Stavekirke Chapel|44.0484|-103.2989||3788 Chapel Ln|Rapid City|SD|57702|(605) 342-8281|https://www.chapel-in-the-hills.org
 w980243406|Our Lady of Good Counsel Newman Center|44.4925|-103.8708|catholic|814 West King Street|Spearfish|SD|57783||https://www.stjosephspearfish.com/|Sep-May Tu 08:30; Th 18:00; Su 18:00; Jun-Aug Sa[1] 08:30

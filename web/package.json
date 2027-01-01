@@ -33,6 +33,7 @@
     "@simplewebauthn/browser": "^14.2.0",
     "@simplewebauthn/server": "^14.2.0",
     "idb": "^8.0.4",
+    "maplibre-gl": "^6.23.1",
     "onnxruntime-web": "^1.31.1",
     "phonemizer": "^1.2.1",
     "qrcode-generator": "^2.0.4",

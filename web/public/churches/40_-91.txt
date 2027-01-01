@@ -1,10 +1,10 @@
 n12686558596|St Marys Baptist Church|40.3470|-90.9376|baptist||Plymouth|IL
 n354049566|Aldersgate Free Methodist Church|40.4562|-90.7061|methodist||Macomb|IL
-n354050144|Argyle Bible Church|40.4633|-90.8075|nondenom||Colchester|IL
+n354050144|Argyle Bible Church|40.4633|-90.8075|nondenom|5135 N 1250th Rd|Colchester|IL|62326|(309) 776-3073|http://www.argylebiblechurch.org/
 n354050598|Barker Church|40.4153|-90.4276|||Table Grove|IL
-n354052168|Bethel Church|40.1073|-90.1296|||Chandlerville|IL
-n354097471|Scotland Trinity Presbyterian Church|40.4112|-90.6196|presbyterian||Macomb|IL
-n354100413|Coal Creek Bible Church|40.6695|-90.2146|nondenom||Fairview|IL
+n354052168|Bethel Church|40.1073|-90.1296|baptist|11942 CR 320N|Chandlerville|IL|62627|(217) 710-2895|https://oldbethelbaptistchurch.wordpress.com
+n354097471|Scotland Trinity Presbyterian Church|40.4112|-90.6196|presbyterian|14950 N 900th Rd|Macomb|IL|61455|(309) 837-1918|http://www.scotlandtrinity.org/
+n354100413|Coal Creek Bible Church|40.6695|-90.2146|nondenom|Coal Creek Cemetery|Fairview|IL|61432|(309) 778-2395|http://coalcreekbible.org
 n354102403|Elba Chapel|40.8450|-90.0626|||Yates City|IL
 n354102663|Ebenezer Presbyterian Church|40.3817|-90.6568|presbyterian||Macomb|IL
 n354102671|Ebenezer Church|40.1462|-90.6085|||Rushville|IL
@@ -17,12 +17,12 @@ n354105796|Fall Creek Church|40.9739|-90.8096|||Rozetta|IL
 n354106802|Free Will Church|40.5600|-90.2154|||Cuba|IL
 n354108062|Hills Grove United Methodist Church|40.3892|-90.8818|methodist||Tennessee|IL
 n354111213|Howard Christian Church|40.3275|-90.2668|||Ipava|IL
-n354112303|Jerusalem United Methodist Church|40.5237|-90.5985|methodist||Bardolph|IL
+n354112303|Jerusalem United Methodist Church|40.5237|-90.5985|methodist|16665 E 1600th St|Bardolph|IL|61438|(309) 456-3724|http://www.umc.org
 n354118069|Locust Lane United Methodist Church|40.5678|-90.1099|methodist||Canton|IL
 n354118898|Moores Chapel|40.1831|-90.5948|||Rushville|IL
 n354120527|Majorville Church|40.4598|-90.9454|||Fountain Green|IL
 n354120951|Nazarene Church|40.4448|-90.0310|nazarene||Dunfermline|IL
-n354121298|Mount Zion Church|40.1369|-90.0701|||Kilbourne|IL
+n354121298|Mount Zion Church|40.1369|-90.0701|baptist|5196 N Co Rd 1500E|Kilbourne|IL|62655|(217) 331-2845
 n354121301|Mount Zion Primitive Baptist Church|40.2237|-90.2537|baptist||Astoria|IL
 n354121523|Mud Valley Church|40.1817|-90.3379|||Astoria|IL
 n354121551|Mount Horeb Church|40.1198|-90.9326|||Golden|IL
@@ -34,18 +34,18 @@ n354128096|Orange Chapel|40.8386|-90.2629|||Galesburg|IL
 n354130686|Pleasant Dale Church|40.3125|-90.3629|||Ipava|IL
 n354132859|Providence Chapel|40.6550|-90.1010|||Fairview|IL
 n354140163|Scott Church|40.2987|-90.7924|||Brooklyn|IL
-n354140717|Shields Chapel|40.5245|-90.0862|||Canton|IL
+n354140717|Shields Chapel|40.5245|-90.0862|methodist|19044 E Shields Chapel Ln|Canton|IL|61520|(309) 647-0337
 n354142127|Ridgeville Church|40.1439|-90.3960|||Browning|IL
 n354142800|Union Chapel|40.2720|-90.3451|||Astoria|IL
 n354145076|Saint Patricks Church|40.7181|-90.8085|||Raritan|IL
 n354149671|Sugar Grove Church|40.0299|-90.5726|||Rushville|IL
 n354155168|West Prairie Cumberland Presbyterian Church|40.3370|-90.5251|presbyterian||Industry|IL
-n354155497|Wiley Evangelical Lutheran Church|40.5756|-90.2765|lutheran||Smithfield|IL
+n354155497|Wiley Evangelical Lutheran Church|40.5756|-90.2765|lutheran|26500 Co Rd 2|Smithfield|IL|61431|(309) 293-4212
 n354156035|Providence Church|40.4064|-90.2448|||Lewistown|IL
 n354156045|McNeil Church|40.4298|-90.1618|||Lewistown|IL
-n354158974|Woodland Church of the Brethren|40.2384|-90.3176|mennonite||Astoria|IL
-n354176861|Sugar Tree Grove Church|40.9528|-90.7190|||Monmouth|IL
-n354177056|Fairview Center Church|40.8481|-90.6132|||Monmouth|IL
+n354158974|Woodland Church of the Brethren|40.2384|-90.3176|mennonite|3485 Co Rd 2|Astoria|IL|61501|(309) 759-4883|http://www.iwdcob.org
+n354176861|Sugar Tree Grove Church|40.9528|-90.7190|presbyterian|2210 M A M Trl|Monmouth|IL|61462
+n354177056|Fairview Center Church|40.8481|-90.6132||1495 90th St|Monmouth|IL|61462|(309) 734-2300|http://fairviewcenter.org/
 n354177187|Center Prairie Church|40.9967|-90.0146|||Truro|IL
 n354177322|South Henderson Church|40.8731|-90.9140|||Gladstone|IL
 n354177694|Maxey Chapel|40.9686|-90.1848|||Galesburg|IL
@@ -58,87 +58,87 @@ n354198580|Shiloh Church|40.1489|-90.8426|||Huntsville|IL
 n354198628|Bethany Church|40.1334|-90.7179|||Rushville|IL
 n354198811|Full Gospel Church|40.0300|-90.5866|pentecostal||Rushville|IL
 n354198889|Christian Neck Church|40.1839|-90.4712|||Rushville|IL
-n354198947|Saint Johns Lutheran Church|40.0148|-90.4307|lutheran||Beardstown|IL
-n354198950|Saint Alexius Catholic Church|40.0139|-90.4337|catholic||Beardstown|IL
+n354198947|Saint Johns Lutheran Church|40.0148|-90.4307|lutheran|214 E 6th St|Beardstown|IL|62618|(217) 323-1288|http://stjohnsbeardstown.weebly.com/
+n354198950|Saint Alexius Catholic Church|40.0139|-90.4337|catholic|215 W 5th St|Beardstown|IL|62618|(217) 323-4345|http://www.dio.org/parishes/st-alexius-beardstown.html
 n354198975|First Congregational United Church of Christ|40.0159|-90.4343|ucc||Beardstown|IL
-n354198982|First Evangelical Lutheran Church|40.0148|-90.4351|lutheran||Beardstown|IL
-n354199007|First Southern Baptist Church|40.0095|-90.4371|baptist||Beardstown|IL
-n354199013|First United Methodist Church|40.0156|-90.4326|methodist||Beardstown|IL
-n354199039|Beardstown Church of the Nazarene|40.0100|-90.4335|nazarene||Beardstown|IL
+n354198982|First Evangelical Lutheran Church|40.0148|-90.4351|lutheran|301 W 4th St|Beardstown|IL|62618|(217) 323-1770|https://www.firstlutheranbeardstown.org/
+n354199007|First Southern Baptist Church|40.0095|-90.4371|baptist|900 Grand Ave|Beardstown|IL|62618|(217) 323-5480|https://www.fsbchurch.com/
+n354199013|First United Methodist Church|40.0156|-90.4326|methodist|415 State St|Beardstown|IL|62618|(217) 323-1257|https://www.facebook.com/help/276177272409629/
+n354199039|Beardstown Church of the Nazarene|40.0100|-90.4335|nazarene|919 Jackson St|Beardstown|IL|62618|(217) 323-1614|http://nazarene.org
 n354199062|Union Baptist Church|40.0178|-90.4190|baptist||Beardstown|IL
 n354199476|Beardstown Church of Christ|40.0139|-90.4271|churchofchrist||Beardstown|IL
 n354199524|Free Methodist Church|40.5628|-90.0079|methodist||Canton|IL
-n354213632|Mount Carmel Baptist Church|40.5506|-90.0279|baptist||Canton|IL
-n354213638|First Presbyterian Church|40.5706|-90.0309|presbyterian||Canton|IL
+n354213632|Mount Carmel Baptist Church|40.5506|-90.0279|baptist|420 S 5th Ave|Canton|IL|61520|(309) 647-8402|http://www.mountcarmelministries.org
+n354213638|First Presbyterian Church|40.5706|-90.0309|presbyterian|275 Linden St|Canton|IL|61520|(309) 647-1256
 n354213642|Saint Marys Covent|40.5603|-90.0298|||Canton|IL
-n354213649|Trinity Lutheran Church|40.5573|-90.0298|lutheran||Canton|IL
-n354213653|Temple Baptist Church|40.5737|-90.0365|baptist||Canton|IL
+n354213649|Trinity Lutheran Church|40.5573|-90.0298|lutheran|301 E Chestnut St|Canton|IL|61520|(309) 647-0724|http://www.mytrinitylutheran.org/
+n354213653|Temple Baptist Church|40.5737|-90.0365|baptist|10 Van Dyke Dr|Canton|IL|61520|(309) 647-3727|http://www.tbccanton.com/
 n354213691|Canton Seventh-day Adventist Church|40.5439|-90.0357|adventist|980 South Main Street|Canton|IL|61520|(309) 647-6265|https://canton25.adventistchurchconnect.org/
-n354213695|South Park United Methodist Church|40.5481|-90.0340|methodist||Canton|IL
-n354214019|Canton Assembly of God Church|40.5769|-90.0314|pentecostal||Canton|IL
+n354213695|South Park United Methodist Church|40.5481|-90.0340|methodist|667 S 2nd Ave|Canton|IL|61520|(309) 647-1242|http://umc.org
+n354214019|Canton Assembly of God Church|40.5769|-90.0314|pentecostal|200 Stonegate Dr|Canton|IL|61520|(309) 647-3286|http://www.cantonag.org
 n354214040|Christian Life Center|40.5436|-90.0273|||Canton|IL
 n354214065|Church of God of Prophecy|40.5536|-90.0284|pentecostal||Canton|IL
-n354214070|Evangelical Free Church|40.5567|-90.0159|||Canton|IL
-n354214083|Eastside Church of the Nazarene|40.5603|-90.0229|nazarene||Canton|IL
-n354214096|First Christian Church|40.5562|-90.0387|disciples||Canton|IL
-n354218235|Saint Barnabas Episcopal Church|40.3023|-90.0621|episcopal||Havana|IL
+n354214070|Evangelical Free Church|40.5567|-90.0159||1300 E Chestnut St|Canton|IL|61520|(309) 647-4278|http://www.cantonefree.com/
+n354214083|Eastside Church of the Nazarene|40.5603|-90.0229|nazarene|325 N 8th Ave|Canton|IL|61520|(309) 647-2697|http://nazarene.org
+n354214096|First Christian Church|40.5562|-90.0387|disciples|215 W Elm St|Canton|IL|61520|(309) 647-1363|http://www.cantonfcc.org/
+n354218235|Saint Barnabas Episcopal Church|40.3023|-90.0621|episcopal|420 N Plum St|Havana|IL|62644|(309) 543-2430|https://stbarnabashavana.org/contact-us
 n354220019|Church of Christ|40.9589|-90.3860|churchofchrist||Galesburg|IL
 n354220049|Bethany Baptist Church|40.9409|-90.3765|baptist||Galesburg|IL
-n354220057|Bethesda Baptist Church|40.9450|-90.3519|baptist||Galesburg|IL
+n354220057|Bethesda Baptist Church|40.9450|-90.3519|baptist|210 S Whitesboro St|Galesburg|IL|61401|(309) 343-1288|http://bethesdakjv.com
 n354220064|First Christian Church|40.7989|-90.3990|disciples||Abingdon|IL
 n354220072|First Church of Christ Scientist|40.9550|-90.3712|||Galesburg|IL
 n354220076|First Congregational Church|40.8039|-90.3999|ucc||Abingdon|IL
-n354220079|First Church of the Nazarene|40.9378|-90.3468|nazarene||Galesburg|IL
-n354220083|Covenant Church|40.9665|-90.3805|||Galesburg|IL
-n354220094|First Methodist Church|40.8056|-90.3996|methodist||Abingdon|IL
-n354220098|Faith United Methodist Church|40.9398|-90.3574|methodist||Galesburg|IL
+n354220079|First Church of the Nazarene|40.9378|-90.3468|nazarene|1501 Webster St|Galesburg|IL|61401|(309) 342-9012|http://galesburgnazarene.com/
+n354220083|Covenant Church|40.9665|-90.3805||1520 Jefferson St|Galesburg|IL|61401|(309) 344-1711|https://docs.google.com/forms/d/e/1FAIpQLSfjwHBbvsd9rPL2E3dzZwApSEwxd-UHMRmkTDaTn5urKJYQaw/viewform
+n354220094|First Methodist Church|40.8056|-90.3996|methodist|401 N Washington St|Abingdon|IL|61410|(309) 462-3444|http://www.abingdonumc.net/
+n354220098|Faith United Methodist Church|40.9398|-90.3574|methodist|876 E Knox St|Galesburg|IL|61401|(309) 343-8805|http://www.umc.org
 n354220105|Greater Life Pentecostal Church|40.9471|-90.3514|pentecostal||Galesburg|IL
-n354220108|Harmony Baptist Church|40.9564|-90.3893|baptist|746 North Hawkinson Avenue|Galesburg|IL|61401
+n354220108|Harmony Baptist Church|40.9564|-90.3893|baptist|746 North Hawkinson Avenue|Galesburg|IL|61401|(309) 344-2144|http://www.hbcgalesburg.org/
 n354220121|First Bible Missionary Church|40.9550|-90.3457|||Galesburg|IL
 n354220143|Foursquare Gospel Church|40.9439|-90.3596|pentecostal||Galesburg|IL
-n354220169|Grace Church (Anglican)|40.9772|-90.3677|episcopal||Galesburg|IL
-n354223772|Saint James Episcopal Church|40.3989|-90.1518|episcopal||Lewistown|IL
+n354220169|Grace Church (Anglican)|40.9772|-90.3677|episcopal|151 E Carl Sandburg Dr|Galesburg|IL|61401|(309) 344-1556|http://gracegalesburg.com
+n354223772|Saint James Episcopal Church|40.3989|-90.1518|episcopal|420 E MacArthur Ave|Lewistown|IL|61542|(309) 547-3352|http://en.wikipedia.org/wiki/St._James_Episcopal_Church_(Lewistown,_Illinois)
 n354223800|Checkrow Community Church|40.5545|-90.3779|nondenom||Prairie City|IL
 n354223850|First Methodist Episcopal Church|40.6270|-90.0318|methodist||Norris|IL
 n354223868|Saint Matthews Catholic Church|40.6967|-90.0043|catholic||Farmington|IL
-n354223872|Lewistown Church of the Nazarene|40.3962|-90.1526|nazarene||Lewistown|IL
-n354224265|Table Grove Community Church|40.3666|-90.4256|nondenom||Table Grove|IL
+n354223872|Lewistown Church of the Nazarene|40.3962|-90.1526|nazarene||Lewistown|IL||(309) 547-2023
+n354224265|Table Grove Community Church|40.3666|-90.4256|nondenom|204 N Broadway St|Table Grove|IL|61482|(309) 758-5242|http://tablegroveil.wil.myareaguide.com
 n354224278|Saint David Methodist Church|40.4925|-90.0485|methodist||Dunfermline|IL
-n354224324|Saint David Nazarene Church|40.4912|-90.0510|nazarene||Dunfermline|IL
-n354224341|Saint Michaels Roman Catholic Church|40.4917|-90.0510|catholic||Dunfermline|IL
+n354224324|Saint David Nazarene Church|40.4912|-90.0510|nazarene|523 4th St|Dunfermline|IL|61563|(309) 668-2190|http://www.stdavidnaz.org/
+n354224341|Saint Michaels Roman Catholic Church|40.4917|-90.0510|catholic|528 4th St|Dunfermline|IL|61520|(309) 668-2096
 n354224345|Isabel Church|40.3250|-90.1910|||Lewistown|IL
-n354224352|Summum Dunkard Church|40.2673|-90.2801|||Astoria|IL
-n354225062|Church of Christ|40.1242|-90.5529|churchofchrist||Rushville|IL
+n354224352|Summum Dunkard Church|40.2673|-90.2801||8910 E Turner Hwy|Astoria|IL|61501|(309) 759-4236
+n354225062|Church of Christ|40.1242|-90.5529|churchofchrist|717 E Adams St|Rushville|IL|62681|(309) 331-0200|https://open.spotify.com/show/56A6tU2E2Gf9FnerOY4C4i
 n354225239|Saint Johns Lutheran Church|40.1213|-90.5679|lutheran||Rushville|IL
-n354225242|Saint Rose Catholic Church|40.1237|-90.5696|catholic||Rushville|IL
+n354225242|Saint Rose Catholic Church|40.1237|-90.5696|catholic|319 N Franklin St|Rushville|IL|62681|(217) 322-3424|http://cdop.org
 n354225248|Free Methodist Church|40.1178|-90.5623|methodist||Rushville|IL
-n354225264|First Christian Church|40.1237|-90.5629|disciples||Rushville|IL
+n354225264|First Christian Church|40.1237|-90.5629|disciples|390 N Liberty St|Rushville|IL|62681|(217) 322-3363|http://disciples.org/congregation/listing/first-christian-church-213/claim
 n354225267|First United Presbyterian Church|40.1218|-90.5655|presbyterian||Rushville|IL
 n354225271|First United Methodist Church|40.1227|-90.5638|methodist||Rushville|IL
-n354225285|Church of the Nazarene|40.1217|-90.5537|nazarene||Rushville|IL
-n354225288|First Southern Baptist Church|40.1245|-90.5657|baptist||Rushville|IL
-n354225989|First Assembly of God Church|40.2898|-90.0689|pentecostal|925 South 10th Street|Havana|IL|62644||https://ag.org/church?g=e9de450e-d55a-47e4-b910-6856d0b93583&d=False
+n354225285|Church of the Nazarene|40.1217|-90.5537|nazarene|621 E Washington St|Rushville|IL|62681|(217) 322-3095|http://www.nazarene.org
+n354225288|First Southern Baptist Church|40.1245|-90.5657|baptist|426 Maple Ave|Rushville|IL|62681|(217) 322-4113|https://www.sbc.net/
+n354225989|First Assembly of God Church|40.2898|-90.0689|pentecostal|925 South 10th Street|Havana|IL|62644|(217) 430-8690|https://ag.org/church?g=e9de450e-d55a-47e4-b910-6856d0b93583&d=False
 n354226193|Bible Missionary Church|40.9200|-90.6435|||Monmouth|IL
 n354226199|Calvary Baptist Church|40.9015|-90.6477|baptist||Monmouth|IL
-n354226431|Immaculate Conception Roman Catholic Church|40.9123|-90.6507|catholic||Monmouth|IL
-n354226435|Lighthouse Baptist Church|40.9081|-90.6468|baptist||Monmouth|IL
+n354226431|Immaculate Conception Roman Catholic Church|40.9123|-90.6507|catholic|200 W Broadway|Monmouth|IL|61462|(309) 734-7533|http://iccmonmouth.org/
+n354226435|Lighthouse Baptist Church|40.9081|-90.6468|baptist|409 S 1st St|Monmouth|IL|61462|(309) 734-6742|http://gomcbc.com
 n354226442|First United Presbyterian Church|40.9123|-90.6454|presbyterian||Monmouth|IL
-n354226447|First United Methodist Church|40.9117|-90.6460|methodist||Monmouth|IL
+n354226447|First United Methodist Church|40.9117|-90.6460|methodist|221 E Broadway|Monmouth|IL|61462|(309) 734-9437|http://www.comejourneywithus.com
 n354226511|Church of the Nazarene|40.9120|-90.6518|nazarene||Monmouth|IL
-n354226559|Immanuel Baptist Church|40.9136|-90.6610|baptist||Monmouth|IL
-n354226638|Trinity Episcopal Church|40.9128|-90.6454|episcopal||Monmouth|IL
-n354227512|Bushnell Assembly of God Church|40.5497|-90.5074|pentecostal||Bushnell|IL
+n354226559|Immanuel Baptist Church|40.9136|-90.6610|baptist|206 N Sunny Ln|Monmouth|IL|61462|(309) 734-4293|http://www.immanuelbgc.com/index.php
+n354226638|Trinity Episcopal Church|40.9128|-90.6454|episcopal|125 N 2nd St|Monmouth|IL|61462|(309) 734-7429|http://www.trinitywheaton.org
+n354227512|Bushnell Assembly of God Church|40.5497|-90.5074|pentecostal|295 E Barnes St|Bushnell|IL|61422|(309) 772-3246|http://www.ag.org
 n354227516|Blandinsville United Methodist Church|40.5554|-90.8685|methodist||Blandinsville|IL
 n354227523|Bushnell United Methodist Church|40.5506|-90.5077|methodist|390 North Crafford Street|Bushnell|IL|61422
 n354227544|Church of God Abrahamic Faith|40.4526|-90.6804|pentecostal||Macomb|IL
-n354227548|Church of Christ|40.4522|-90.6851|churchofchrist||Macomb|IL
+n354227548|Church of Christ|40.4522|-90.6851|churchofchrist|850 W McDonough St|Macomb|IL|61455|(309) 836-5665|http://www.faithchurchmacomb.com/
 n354227568|Colchester United Methodist Church|40.4267|-90.7960|methodist||Colchester|IL
 n354227632|Doddsville Community Methodist Church|40.2789|-90.6524|methodist||Littleton|IL
 n354227657|First Christian Church|40.5563|-90.8685|disciples||Blandinsville|IL
 n354227664|First Baptist Church of Blandinsville|40.5530|-90.8639|baptist||Blandinsville|IL
-n354227667|Fandon Christian Church|40.3678|-90.7632|||Colchester|IL
-n354227671|First Baptist Church|40.4401|-90.6547|baptist||Macomb|IL
-n354227678|Faith Temple Assembly of God Church|40.4245|-90.7926|pentecostal||Colchester|IL
+n354227667|Fandon Christian Church|40.3678|-90.7632||7485 N 600th Rd|Colchester|IL|62326|(309) 776-4661|https://www.youtube.com/channel/UCMRUZbId4pzSSb59_X0hB_Q
+n354227671|First Baptist Church|40.4401|-90.6547|baptist|1515 S Candy Ln|Macomb|IL|61455|(309) 833-2479|http://fbcmacomb.com/
+n354227678|Faith Temple Assembly of God Church|40.4245|-90.7926|pentecostal|102 S Coal St|Colchester|IL|62326|(309) 255-5162
 n354227681|Good Hope United Methodist Church|40.5582|-90.6792|methodist||Good Hope|IL|||||w
 n354227712|Bardolph United Methodist Church|40.4939|-90.5632|methodist||Bardolph|IL
 n354227716|Bardolph Presbyterian Church|40.4950|-90.5618|presbyterian||Bardolph|IL
@@ -146,120 +146,234 @@ n354227733|Holiness Outreach Ministry|40.4622|-90.6635|pentecostal||Macomb|IL
 n354227873|Trinity Methodist Church|40.4660|-90.6573|methodist||Macomb|IL
 n354227876|Tennessee United Methodist Church|40.4113|-90.8365|methodist||Tennessee|IL
 n354227896|Victory Baptist Church|40.4608|-90.6619|baptist||Macomb|IL
-n354227898|University Baptist Church|40.4617|-90.6832|baptist||Macomb|IL
-n354227914|Wesley United Methodist Church|40.4617|-90.6887|methodist||Macomb|IL
-n354227917|Walnut Grove United Methodist Church|40.6134|-90.5599|methodist||Bushnell|IL
-n354228106|Shepherd's Gate Foursquare Church|40.4622|-90.7017|pentecostal||Macomb|IL
+n354227898|University Baptist Church|40.4617|-90.6832|baptist|315 N Sherman Ave|Macomb|IL|61455|(309) 837-2550|http://www.ubcmacomb.com/
+n354227914|Wesley United Methodist Church|40.4617|-90.6887|methodist|1212 W Calhoun St|Macomb|IL|61455|(309) 833-2153|http://www.macombwesleyumc.com/ministry/youth/youth-group
+n354227917|Walnut Grove United Methodist Church|40.6134|-90.5599|methodist|22801 E 1800th St|Bushnell|IL|61470|(309) 772-2328|https://secure.myvanco.com/L-ZMHQ
+n354228106|Shepherd's Gate Foursquare Church|40.4622|-90.7017|pentecostal|318 Robin Rd|Macomb|IL|61455|(309) 833-4042|http://thegatemacomb.com/
 n354228128|New Philadelphia United Methodist Church|40.4895|-90.4712|methodist||Bushnell|IL
 n354228145|Prairie City Presbyterian Church|40.6236|-90.4641|presbyterian||Prairie City|IL
 n354228166|Immanuel Lutheran Church|40.4485|-90.6608|lutheran|906 East Grant Street|Macomb|IL|61455|(309) 833-5483|https://immanuelmacomb.com/
-n354228176|Industry Assembly of God Church|40.3264|-90.6065|pentecostal||Industry|IL
-n354228180|Industry United Methodist Church|40.3278|-90.6068|methodist||Industry|IL
+n354228176|Industry Assembly of God Church|40.3264|-90.6065|pentecostal|108 E Hickory St|Industry|IL|61440|(309) 254-3341|http://industryassembly.org/
+n354228180|Industry United Methodist Church|40.3278|-90.6068|methodist|102 E Main St|Industry|IL|61440|(309) 254-3661|http://industryUMC.breezechms.com/give/online
 n354228269|Sacred Heart Catholic Church|40.4137|-90.8402|catholic||Tennessee|IL
-n354228272|Saint Bernard Catholic Church|40.5545|-90.5135|catholic||Bushnell|IL
-n354228290|Saint George's Anglican Church|40.4597|-90.6693|episcopal||Macomb|IL
+n354228272|Saint Bernard Catholic Church|40.5545|-90.5135|catholic|376 W Hail St|Bushnell|IL|61422|(309) 772-2333|https://discovermass.com/church/st-bernard-bushnell-il/
+n354228290|Saint George's Anglican Church|40.4597|-90.6693|episcopal|231 E Carroll St|Macomb|IL|61455|(309) 833-4249|http://stgeorgemacomb.org
 n354230078|First Baptist Church|40.9098|-90.6474|baptist||Monmouth|IL
-n354230085|Saint James African Methodist Episcopal Church|40.9028|-90.6451|methodist||Monmouth|IL
+n354230085|Saint James African Methodist Episcopal Church|40.9028|-90.6451|methodist|900 S 3rd St|Monmouth|IL|61462|(309) 734-7416
 n354230107|Foursquare Gospel Church|40.9078|-90.6532|pentecostal||Monmouth|IL
 n354230110|First Church of Christ Scientist|40.9098|-90.6487|||Monmouth|IL
 n354230114|First Christian Church|40.9092|-90.6465|disciples||Monmouth|IL
-n354230122|First Lutheran Church|40.9114|-90.6512|lutheran||Monmouth|IL|||||w
+n354230122|First Lutheran Church|40.9114|-90.6512|lutheran|116 S B St|Monmouth|IL|61462|(309) 734-2106|http://www.flcmonmouth.org/||w
 n354230125|First Assembly of God Church|40.9115|-90.6580|pentecostal||Monmouth|IL
 n354230129|First Apostolic Church of Monmouth|40.9092|-90.6432|pentecostal||Monmouth|IL
-n354230170|Maple City Baptist Church|40.9014|-90.6452|baptist||Monmouth|IL
-n354252025|Faith Lutheran Church|40.2331|-90.9440|lutheran||Augusta|IL
+n354230170|Maple City Baptist Church|40.9014|-90.6452|baptist|325 E 9th Ave|Monmouth|IL|61462|(309) 734-2054|http://gomcbc.com/
+n354252025|Faith Lutheran Church|40.2331|-90.9440|lutheran|901 Prairie St|Augusta|IL|62311|(217) 392-2258|http://christchurchplano.org
 n354254622|Chandlerville Baptist Church|40.0503|-90.1471|baptist||Chandlerville|IL
 n354254643|Salem Lutheran Church|40.0475|-90.1498|lutheran||Chandlerville|IL
-n354254920|Federated Church|40.6598|-90.4346|||Avon|IL
-n354254925|Avon United Methodist Church|40.6623|-90.4332|methodist||Avon|IL
+n354254920|Federated Church|40.6598|-90.4346||206 S Main St|Avon|IL|61415|(309) 465-3831|http://avonfederatedchurch.com/
+n354254925|Avon United Methodist Church|40.6623|-90.4332|methodist|200 E Washington St|Avon|IL|61415|(309) 465-3419|http://www.umc.org
 n354254936|First Baptist Church of Avon|40.6612|-90.4346|baptist||Avon|IL
 n354255995|Houston Church|40.2056|-90.5476|||Rushville|IL
 n354256882|Kilbourne Baptist Church|40.1514|-90.0134|baptist||Kilbourne|IL
-n354267111|First Presbyterian Church|40.6995|-90.0021|presbyterian||Farmington|IL
+n354267111|First Presbyterian Church|40.6995|-90.0021|presbyterian|83 N Cone St|Farmington|IL|61531|(309) 245-2914|http://www.firstpresfarmington.com
 n354267117|First Methodist Episcopal Church|40.7000|-90.0079|methodist||Farmington|IL
 n354267153|First Baptist Church|40.6999|-90.0067|baptist||Farmington|IL
-n354271440|Good Shepherd Lutheran Church|40.0284|-90.9579|lutheran||Clayton|IL
-n354271470|Clayton Christian Church|40.0314|-90.9569|||Clayton|IL
-n354271492|First Federated Church|40.0309|-90.9585|||Clayton|IL
-n354278843|Faith United Presbyterian Church|40.7800|-90.0157|presbyterian||Yates City|IL
-n354278866|Westminster Church|40.8667|-90.7504|||Kirkwood|IL
-n354278880|Maquon United Methodist Church|40.7981|-90.1640|methodist||Maquon|IL
+n354271440|Good Shepherd Lutheran Church|40.0284|-90.9579|lutheran|103 E Morgan St|Clayton|IL|62324|(217) 894-7717|http://www.goodshepherdrockford.org
+n354271470|Clayton Christian Church|40.0314|-90.9569||202 E Main St|Clayton|IL|62324|(217) 894-7105
+n354271492|First Federated Church|40.0309|-90.9585||101 E Main St|Clayton|IL|62324
+n354278843|Faith United Presbyterian Church|40.7800|-90.0157|presbyterian|107 W Bishop St|Yates City|IL|61572|(309) 358-1170
+n354278866|Westminster Church|40.8667|-90.7504|presbyterian|200 E Cedar St|Kirkwood|IL|61447|(309) 768-2004
+n354278880|Maquon United Methodist Church|40.7981|-90.1640|methodist|322 East St|Maquon|IL|61458|(309) 875-3572|http://www.MODsquadumc.org/
 n354279376|Biggsville United Methodist Church|40.8523|-90.8649|methodist||Biggsville|IL
-n354279381|Biggsville United Presbyterian Church|40.8539|-90.8654|presbyterian||Biggsville|IL
-n354279725|Kirkwood United Methodist Church|40.8664|-90.7504|methodist||Kirkwood|IL
-n354280608|United Methodist Church|40.6998|-90.0079|methodist||Farmington|IL
+n354279381|Biggsville United Presbyterian Church|40.8539|-90.8654|presbyterian|101 W Adams St|Biggsville|IL|61418|(309) 627-2091|http://biggsville-upc.org/index.html
+n354279725|Kirkwood United Methodist Church|40.8664|-90.7504|methodist|215 S Kellogg St|Kirkwood|IL|61447|(309) 768-2294|http://www.umc.org
+n354280608|United Methodist Church|40.6998|-90.0079|methodist|187 W Fulton St|Farmington|IL|61531|(309) 245-4310|http://www.umcfarmington.org
 n4559391105|Mt. Calvary Lutheran Church|40.9618|-90.3924|lutheran|1372 W. Fremont St|Galesburg|IL
-n4559391106|Colonial Baptist Church|40.9619|-90.3903|baptist|1232 W. Fremont St.|Galesburg|IL|61401
-n4565274881|Park View SDA Church|40.9548|-90.3961|adventist|1626 West Losey Street|Galesburg|IL|61401
-n5371546637|Mt Calvary Church of God in Christ|40.4648|-90.6505|pentecostal||Macomb|IL
-n5371578112|St Francis of Assisi Catholic Newman Center|40.4698|-90.6916|catholic||Macomb|IL
+n4559391106|Colonial Baptist Church|40.9619|-90.3903|baptist|1232 W. Fremont St.|Galesburg|IL|61401|(309) 343-8732
+n4565274881|Park View SDA Church|40.9548|-90.3961|adventist|1626 West Losey Street|Galesburg|IL|61401|(309) 343-6797|http://www.adventist.org/
+n5371546637|Mt Calvary Church of God in Christ|40.4648|-90.6505|pentecostal|1500 E Pierce St|Macomb|IL|61455|(309) 833-4305
+n5371578112|St Francis of Assisi Catholic Newman Center|40.4698|-90.6916|catholic|1401 W University Dr|Macomb|IL|61455|(309) 837-3989|http://wiucatholic.org/
 n5371578528|Wesley Foundation of WIU|40.4698|-90.6907|||Macomb|IL
 n5373981188|Salvation Army|40.4637|-90.6699|salvation||Macomb|IL
-n5388011054|Church of the Nazarene|40.4471|-90.6948|nazarene||Macomb|IL
-n8585679285|1st Apostolic Tabernacle of Galesburg|40.9508|-90.3798|pentecostal|562 West North Street|Galesburg|IL|61401|||Su 10:00
-n9514565414|Coldbrook Christian Church|40.9475|-90.5158|||Coldbrook|IL
-n9532152430|River of Life Assembly of God Church|40.8918|-90.6325|pentecostal|1803 80th Street|Monmouth|IL|61462|(618) 314-4056
-n9574744738|St James Catholic Church|40.9248|-90.0124|catholic||Williamsfield|IL
+n5388011054|Church of the Nazarene|40.4471|-90.6948|nazarene|1415 W Grant St|Macomb|IL|61455|(309) 833-2569|https://www.macnaz.org/
+n8585679285|1st Apostolic Tabernacle of Galesburg|40.9508|-90.3798|pentecostal|562 West North Street|Galesburg|IL|61401|(309) 342-8970|http://www.firstat.org/|Su 10:00
+n9514565414|Coldbrook Christian Church|40.9475|-90.5158||1428 State Highway 164|Coldbrook|IL|61423|(309) 342-8915|http://coldbrookchurch.com/
+n9532152430|River of Life Assembly of God Church|40.8918|-90.6325|pentecostal|1803 80th Street|Monmouth|IL|61462|(618) 314-4056|http://www.rlimonmouth.com/
+n9574744738|St James Catholic Church|40.9248|-90.0124|catholic|2240 E Legion Rd|Williamsfield|IL|61489|(309) 446-3275|https://www.incarnationcatholic.org/
 n9688009771|Cottonwoods Fire Ring|40.1874|-90.3482|mennonite||Astoria|IL
-r11294655|Bethel Baptist Church|40.9620|-90.3761|baptist|1196 North Academy Street|Galesburg|IL|61401
-w1084554282|Wesley United Methodist Church|40.5575|-90.0369|methodist||Canton|IL
+o105107823099889|Monmouth Chin Christian Church|40.9119|-90.6512||317 W Broadway|Monmouth|IL|61462|(309) 631-0296|http://www.mcccil.org/contact.html
+o105463035656|Grace Bible Church|40.2267|-90.3502|nondenom|702 E Broadway|Astoria|IL|61501|(309) 329-2253|https://gbc-astoria.com/
+o105709336797743|Pleasant Prairie Church|40.6254|-90.4639||mailing address|Prairie City|IL|61415|(309) 255-3046|https://sites.google.com/site/ppc61470/
+o106635934208161|First Christian Church Disciples of Christ Parso|40.1191|-90.5749|disciples|190 Grandview Dr|Rushville|IL|62681|(217) 322-6754
+o109030204469257|Abingdon Christian Church, Abingdon, IL|40.7988|-90.3986||409 S Main St|Abingdon|IL|61410|(309) 462-3344|https://www.ccabingdon.org/
+o110624120147743|Harvest Church International|40.2922|-90.9075||40 IL-61|Plymouth|IL|62367|(309) 458-6677|http://www.harvestchurchinternational.com/
+o117178837937074|Cameron Christian Church|40.8879|-90.5158||547 Church St|Cameron|IL|61423|(309) 563-9886|http://disciples.org/congregation/listing/cameron-christian-church/claim
+o117302391359626|The Ascent Church|40.9452|-90.3690||169 S Cherry St|Galesburg|IL|61401|(309) 342-1550|http://wearetheascent.church/
+o119558723622051|Houston United Methodist Church|40.1948|-90.5554|methodist|15282 Vermont Rd|Rushville|IL|62681|(217) 248-3055
+o120198460473306|Iglesia Cristiana Fuente De Agua Viva|40.9410|-90.3529||1130 E Brooks St|Galesburg|IL|61401|||||es
+o125552962177596|Panther Creek New Beginnings|40.0470|-90.1510||148 Church St|Chandlerville|IL|62627|(217) 458-2736
+o125780475199303|Good News Baptist Church|40.9605|-90.3819|baptist|1074 Monroe St|Galesburg|IL|61401|(309) 371-8521|https://www.kjvchurches.com
+o126796756939926|Greater Heights Worship Center|40.9548|-90.3812||656 W Losey St|Galesburg|IL|61401|(309) 472-5959
+o127308936797186|Astoria Church of Christ|40.2292|-90.3587|churchofchrist|W|Astoria|IL|61501|(309) 329-9984|http://www.astoriachurchofchrist.com/
+o128411931377046|Midwest New Hope Community Church|40.6210|-90.4653|nondenom|110 S Center St|Prairie City|IL|61470
+o128669252400418|Webster Community Church|40.4662|-90.9965|nondenom|2631 E County Road 1850 N|Carthage|IL|62321|(217) 654-2260
+o131701588776003|Grace Baptist Church|40.3059|-90.0140|baptist|18178 Co Rd 1700N|Havana|IL|62644|(309) 640-0111|http://www.havanagracebaptistchurch.com/
+o132933409985572|Grace Bible Church|40.9115|-90.6581|nondenom|121 S H St|Monmouth|IL|61462|(309) 299-2352|http://www.gbcmonmouth.org/
+o137247996013799|Oasis of Praise|40.9490|-90.3472||137 Arnold St|Galesburg|IL|61401|(309) 255-9776
+o138501763704623|Stronghurst Christian Church|40.7424|-90.9065|methodist|401 S Broadway St|Stronghurst|IL|61480|(309) 924-1345|http://www.umc.org/
+o13913992576573|Rushville FUMC|40.1227|-90.5639|methodist|210 W Jefferson St|Rushville|IL|62681|(217) 322-3328|https://rushvillefirstumc.com/
+o139904729934207|The Harvest Church|40.5843|-90.0369|nondenom|1920 N Main St|Canton|IL|61520|(309) 668-0302|http://wearetheharvest.church/
+o150558966788048|Bader Christian Church|40.1732|-90.3707||28224 N Bader Rd|Browning|IL|62624|(309) 329-2564|https://schuyler-ilgw.genealogyvillage.com/schuylernewhome/church/BaderChristianChurch.html
+o157685728917176|New Life Foursquare Church|40.9093|-90.6468|pentecostal|201 E 2nd Ave|Monmouth|IL|61462|(309) 734-3020|http://www.foursquare.org
+o160907742322647|The Episcopal Church of the Good Shepherd Macomb IL|40.4726|-90.6742|episcopal|321 1/2|Macomb|IL|61455|(309) 421-0142|http://www.macombepiscopal.org/
+o164480822486402|Carman United Methodist Church|40.7454|-90.9117|methodist|200 N Elizabeth St|Stronghurst|IL|61480|(309) 924-1208
+o164685839055020|London Mills United Methodist Church|40.7100|-90.2680|methodist|202 Plato St|London Mills|IL|61544|(309) 486-3454
+o166659552978710|Faith Bible Church|40.9335|-90.9468|nondenom|807 Warren St|Oquawka|IL|61469|(309) 867-2771|https://give.tithe.ly/
+o169024940778652|Raritan Baptist Church|40.6957|-90.8255|baptist|201 E Main St|Raritan|IL|61471|(309) 746-6260|http://www.abc-usa.org
+o169862049599263|Browning Central Christian Church|40.1286|-90.3764||200 Massachusetts St|Browning|IL|62624|(309) 696-1500
+o176118132263266|United Methodist Church Cuba, Illinois|40.4931|-90.1921|methodist|626 E Main St|Cuba|IL|61427|(309) 785-3811|http://occasionalword.blogspot.com
+o176636853863252|First Baptist Church of Plymouth|40.2927|-90.9161|baptist|106 N Union St|Plymouth|IL|62367|(309) 458-6443|https://firstbaptistofplymouth.com/
+o17793375880000|Sacred Church of God|40.9400|-90.3811|pentecostal|600 Holton St|Galesburg|IL|61401|(309) 343-1047
+o182806893121309|Greater Life Pentecostal Church|40.4602|-90.6729|pentecostal|136 W Carroll St|Macomb|IL|61455|(309) 335-2244|http://www.greaterlifepentecostalchurch.com
+o18293460819982|First Christian Church|40.0041|-90.4310|disciples|1421 Beard St|Beardstown|IL|62618|(217) 323-1677|http://fccbeardstown.org/
+o1837082535512|Newness of Life Christian Community Church|40.9119|-90.6460|nondenom|221 E Broadway|Monmouth|IL|61462|(217) 577-3716|https://www.thesanctuaryqc.com/
+o184153547414368|Church of the Nazarene|40.2976|-90.0390|nazarene|1170 E Laurel Ave|Havana|IL|62644|(309) 543-4200
+o186115753153802|United Methodist Church|40.2329|-90.6197|methodist|147 S Main St|Littleton|IL|61452|(309) 257-2224|http://www.umc.org
+o18957409034685|New Home Missionary Baptist Church Youth Department|40.9387|-90.3640|baptist|433 E 1st St|Galesburg|IL|61401|(309) 342-4666|http://www.churchfinder.com/.../new-home-missionary-baptist-church-0
+o192907482074975|Sugar Tree Grove United Presbyterian Church|40.9525|-90.7129|presbyterian|2210 M A M Trl|Monmouth|IL|61462
+o196098391104389|Highpoint Church|40.9136|-90.6610||206 N Sunny Ln|Monmouth|IL|61462|(309) 715-7153|http://www.highpoint.church/
+o19831712308637|Roseville-Swan Creek United Methodist Church|40.7365|-90.6669|methodist|201 W Union St|Roseville|IL|61473|(309) 426-2900|http://www.umc.org
+o198505528369834|Star of Bethlehem Missionary Baptist Church|40.9647|-90.3802|baptist|1390 Jefferson St|Galesburg|IL|61401|(319) 752-7834|https://www.sbc.net/
+o202314666959563|Road to Freedom Church|40.9456|-90.3436||1701 Mulberry St|Galesburg|IL|61401|(309) 343-2323|https://www.localprayers.com/US/Galesburg/108110026026304/Road-To-Freedom-B.C
+o204736844658327|Berwick Baptist Church|40.8000|-90.5379|baptist|1173 130th St|Berwick|IL|61417|(309) 462-5225|http://www.abc-usa.org
+o205146528061734|Ipava United Presbyterian Church|40.3516|-90.3238|presbyterian|190 E Main St|Ipava|IL|61441|(309) 753-8554
+o206441860090098|Agape Christian Fellowship|40.5820|-90.9665||303 E 1st Ave|La Harpe|IL|61450|(217) 659-3809|https://agapechristianfellowshipoflaharpeillinois.com
+o208865894355239|Augusta Assembly of God Church|40.2355|-90.9485|pentecostal|605 Railroad St|Augusta|IL|62311|(217) 392-2567|https://www.ag.org/
+o210145465859841|The Remnant Bible Church|40.9407|-90.3766|nondenom|590 S Academy St|Galesburg|IL|61401||http://theremnantbiblechurch.org/
+o214906339715785|The Crossing|40.9106|-90.6470||215 S 1st St|Monmouth|IL|61462|(217) 203-6443
+o217129726637764|Dahinda United Methodist Church|40.9268|-90.1117|methodist|1739 Victoria St|Dahinda|IL|61428|(309) 639-2389
+o218543955880204|Grace Lutheran Church|40.9071|-90.2837|lutheran|108 S Timber St|Knoxville|IL|61448|(309) 289-4664|http://www.graceknoxville.org
+o220724429158388|Roseville Church of the Nazarene|40.7300|-90.6683|nazarene|295 S Hall St|Roseville|IL|61473|(309) 536-3403|http://rosenaz.net/
+o224595132072293|Lighthouse Baptist Church|40.9504|-90.3539|baptist|247 Blaine Ave|Galesburg|IL|61401|(309) 342-4615
+o226921951735169|First Baptist Church|40.5415|-90.4896|baptist|90 Murphy Rd|Bushnell|IL|61422|(309) 772-2774|http://www.youtube.com/@firstbaptistchurch7794
+o228781932234560|Calvary Baptist Church|40.0208|-90.4209|baptist|1315 E 4th St|Beardstown|IL|62618|(217) 323-1137|http://www.calvarybaptist.org
+o231573145463100|Iglesia Casa de Dios para las Naciones|40.0168|-90.4353||200 Washington St|Beardstown|IL|62618|(217) 909-4780||||es
+o233068115165081|Roseville Nazarene Parsonage|40.7361|-90.6615|nazarene|215 E Union St|Roseville|IL|61473|(309) 426-1648|http://www.nazarene.org
+o2338396710758|Hope Church|40.1179|-90.5623||217 S Liberty St|Rushville|IL|62681|(217) 322-3717
+o235258770389006|The Rock Apostolic Community Church|40.9467|-90.3714|pentecostal|60 Public Square|Galesburg|IL|61401|(309) 368-4411
+o236327862574385|Bryant Christian Church|40.4654|-90.0951||109 State St|Bryant|IL|61519|(309) 668-2502|https://bryantchristianchurch.weebly.com
+o2437944882375|First Presbyterian Church|40.3970|-90.1544|presbyterian|101 N Main St|Lewistown|IL|61542|(309) 547-2805|http://www.pcusa.org
+o248354603519571|Church Of God Of Prophecy|40.8040|-90.3999|pentecostal|207 N Washington St|Abingdon|IL|61410|(309) 368-6357|http://www.cogop.org/
+o248779844464117|Graceway Church Of God|40.9484|-90.3107|pentecostal|205 N State St|East Galesburg|IL|61430|(309) 343-8288|http://www.graceway720.com
+o249504000688981|Christian Church|40.5562|-90.8685||230 W Washington St|Blandinsville|IL|61420|(309) 652-3253|http://www.fccbville.com
+o250337476580728|Havana Southern Baptist Church|40.3042|-90.0592|baptist|425 N Pearl St|Havana|IL|62644|(309) 543-6164|http://www.havanasouthern.org/
+o250397439131997|Community Temple Church of God|40.9737|-90.3620|pentecostal|2231 Windish Dr|Galesburg|IL|61401|(309) 509-8880
+o251954028899832|Williamsfield United Methodist|40.9279|-90.0170|methodist|430 N Chicago Ave|Williamsfield|IL|61489|(309) 639-2389
+o252861942837089|faith Christian Family Church|40.1179|-90.5664||Highway 24|Rushville|IL|62681|(217) 322-6929|http://churchinthecornfield.org
+o25456821685133|Northwoods Community Church|40.5698|-90.0360|nondenom|1001 N Main St|Canton|IL|61520|(309) 668-0302|http://northwoods.church/
+o255679330266986|United Methodist Church|40.9369|-90.9535|methodist|304 N Third St|Oquawka|IL|61469|(309) 867-6021|http://www.umc.org
+o256471620938969|Ellisville Christian Church|40.6267|-90.3066|||Ellisville|IL|61431|(309) 402-1001|http://www.simplychristians.com
+o258878370092771|Rushville AG|40.1328|-90.5624||956 N Liberty St|Rushville|IL|62681|(217) 322-4931|http://rushvilleag.com/index.html
+o263951285633462|Iglesia Ebenezer Encuentro Con Dios|40.0175|-90.4298|pentecostal|415 E 4th St|Beardstown|IL|62618|(217) 370-2843||||es
+o26740484348888|Astoria United Methodist Church|40.2271|-90.3613|methodist|305 W Broadway|Astoria|IL|61501|(309) 329-2040|https://www.astoriachristian.com/
+o272244537228692|Iglesia Roca de Salvacion|40.9078|-90.6531||416 W 4th Ave|Monmouth|IL|61462|||||es
+o27356963572266|Calvary Baptist Church|40.5573|-90.0575|baptist|20 N Avenue I|Canton|IL|61520|(309) 647-3444|https://www.cbcanton.com
+o27548905368002|Maples Mill United Methodist Church|40.4286|-90.0306|methodist|22015 E County 8 Hwy|Lewistown|IL|61542|(309) 668-3213
+o275779023508470|Community Bible Church|40.8915|-90.2807|nondenom|1369 Knox Hwy 8|Knoxville|IL|61448|(309) 289-6401|https://cbcknoxville.churchcenter.com/home
+o276238421755654|Faith Christian Family Church|40.5580|-90.0346||127 N Main St|Canton|IL|61520|(309) 326-8398
+o276347625576012|Mt. Olive Baptist Church Chandlerville|40.0622|-90.0657|baptist|27334 Oakford Rd|Chandlerville|IL|62627|(217) 720-7403
+o27905307839865|Oquawka House of Prayer|40.9325|-90.9515||1/2 Block South of 6th and|Oquawka|IL|61469|(309) 867-6767|http://oquawkahouseofprayer.blogspot.com
+o29244158213417|First Baptist Church|40.2323|-90.6193|baptist|104 Church St|Littleton|IL|61452|(309) 257-2290|https://littletonbaptist.com/
+o35029804863642|Brock United Methodist Church|40.4752|-90.2897|methodist|180 Brock St|Smithfield|IL|61477|(309) 783-3171|http://brockumc.com
+o35259124566044|GraceWay Church|40.9535|-90.3669||510 N Kellogg St|Galesburg|IL|61401|(309) 221-9809|https://graceway.churchtrac.com/give
+o35848242856615|Faith Tabernacle United Pentecostal Church|40.5596|-90.0291|pentecostal|322 N 4th Ave|Canton|IL|61520|(309) 231-4712|http://Cantonfaithtab.com/
+o38141063675636|Iglesia del Nazareno Libertad|40.0094|-90.4189||1600 Wall St|Beardstown|IL|62618|(217) 719-9673|https://libertadchurch.com/|||es
+o38706801081465|Church of the Nazarene|40.4720|-90.2919|nazarene|155 S Main St|Smithfield|IL|61477|(309) 783-3471
+o39430160023994|Fiatt Independent Christian Church|40.5611|-90.1823||13960 IL-9|Fiatt|IL|61433|(309) 789-6643|http://fiattchurch.org/
+o39820563966599|Berean Christian Church|40.3457|-90.3146||10750 Co Rd 2|Ipava|IL|61441|(309) 753-8534
+o40092562249405|Douglas United Methodist Church|40.7847|-90.0846|methodist|484 3rd St|Yates City|IL|61572|(309) 875-3572|http://www.umdata.org/ChurchProfile.aspx
+o41969812258790|Christ's Church|40.4280|-90.7919||201 N Hun St|Colchester|IL|62326|(309) 776-3475|http://fcclife.me/
+o52350448632373|Full Gospel Pentecostal Church|40.9403|-90.3825|pentecostal|719 W Knox St|Galesburg|IL|61401|(309) 342-4295|https://full-gospel-pentecostal-church-il.hub.biz
+o53408355429812|First Presbyterian Church|40.5524|-90.5113|presbyterian|170 W Hurst St|Bushnell|IL|61422|(309) 772-2315
+o58268796209869|Illinois Street Christian Church|40.3965|-90.1530||101 N Illinois St|Lewistown|IL|61542|(309) 547-3460
+o59948552113336|United Methodist Church|40.3974|-90.1564|methodist|204 W Washington Ave|Lewistown|IL|61542|(309) 547-2398|http://lewistownumc.org/
+o61129785984862|Victory Baptist Church|40.4560|-90.7061|baptist|10460 N 1200th Rd|Macomb|IL|61455|(309) 833-3094|http://www.youtube.com/@victorybaptist7152
+o64958976825248|Grace Episcopal Church|40.9476|-90.3658|episcopal|304 E Ferris St|Galesburg|IL|61401|(309) 342-1995|http://www.graceepiscopalgalesburg.org/
+o65686539932303|Torrent kerith church galesburg|40.9611|-90.3842||1134 N Henderson St|Galesburg|IL|61401|(217) 481-6992|http://www.torrentdekerith-ag.org
+o68276451188828|Winds of Mercy Ministries|40.9376|-90.3400||2035 Grand Ave|Galesburg|IL|61401|(309) 299-8568
+o6839429942950|Hope Wesleyan Church|40.9572|-90.3449|methodist|857 N Farnham St|Galesburg|IL|61401|(309) 342-9119|http://www.galesburghope.org/
+o70500843315542|La Harpe Christian Church|40.5837|-90.9678||200 E Main St|La Harpe|IL|61450|(217) 659-7813|http://www.laharpechristianchurch.com/
+o72338515393474|First Christian Church|40.9067|-90.2818|disciples|201 S Broad St|Knoxville|IL|61448|(309) 289-2538
+o73254504841873|East Galesburg Community Chapel|40.9434|-90.3066||106 2nd St|East Galesburg|IL|61430|(309) 221-1023|https://nspencer.weebly.com
+o75997757933573|First Baptist Church|40.2998|-90.0500|baptist|101 S Charlotte St|Havana|IL|62644|(309) 543-3115|http://www.havanafbc.com/
+o79175206586437|Northwoods Community Church|40.9615|-90.3857|nondenom|940 W Fremont St|Galesburg|IL|61401|(309) 342-1550
+o79315208962928|The Quest Worship Center|40.9506|-90.3699||261 N Broad St Ste 31|Galesburg|IL|61401|(309) 335-6480|http://www.thequest.life/
+o79421357753628|Cuba Church of the Nazarene|40.4898|-90.1957|nazarene|605 S 3rd St|Cuba|IL|61427|(309) 785-4171|http://cubanazarene.weebly.com
+o82825558151650|Centre Evangelique la Resurrection|40.9541|-90.3545||1054 E Losey St|Galesburg|IL|61401|(309) 536-1450|http://www.laresurrection.org/
+o85445984940730|Elohim Church|40.9551|-90.3455||1591 E Losey St|Galesburg|IL|61401||http://www.elohimchurch.com/
+o89690140437894|First United Presbyterian Church|40.9082|-90.2853|presbyterian|105 W Main St|Knoxville|IL|61448|(309) 289-2928|http://firstunitedpc.org/
+o90535113246604|First Assembly Of God|40.8021|-90.4122|pentecostal|835 W Martin St|Abingdon|IL|61410|(309) 462-2235|http://abingdonfirstassembly.com
+o98703795902548|Fairview Reformed Church|40.6319|-90.1643|reformed|175 Church St|Fairview|IL|61432|(309) 778-2475|http://www.fairviewreformed.com/
+o98914380149722|Faith Bible Fellowship|40.9347|-90.3646|nondenom|1021 S Seminary St|Galesburg|IL|61401|(859) 553-6664
+r11294655|Bethel Baptist Church|40.9620|-90.3761|baptist|1196 North Academy Street|Galesburg|IL|61401|(309) 342-3166|http://www.mybethel.com/
+w1084554282|Wesley United Methodist Church|40.5575|-90.0369|methodist|60 N Avenue A|Canton|IL|61520|(309) 647-6181|http://www.cantonwesley.org
 w1084554283|First Church of Christ Scientist|40.5574|-90.0377|other||Canton|IL
-w1211056729|Saint Pauls Evangelical Lutheran Church|40.3010|-90.0589|lutheran||Havana|IL
-w1211065604|First United Methodist Church|40.2998|-90.0605|methodist||Havana|IL
+w1211056729|Saint Pauls Evangelical Lutheran Church|40.3010|-90.0589|lutheran|121 N Pearl St|Havana|IL|62644|(309) 543-4850|http://www.stpaulslutheranhavana.com/
+w1211065604|First United Methodist Church|40.2998|-90.0605|methodist|101 S Broadway St|Havana|IL|62644|(309) 543-4725|http://havanaumc.org/
 w1211113501|Saint Patrick Catholic Church|40.2955|-90.0633|catholic||Havana|IL
-w1211363636|Waterford Union Church|40.3453|-90.1248|||Lewistown|IL
+w1211363636|Waterford Union Church|40.3453|-90.1248|||Lewistown|IL|61542
 w1222379705|First Church of the Nazarene|40.8065|-90.3980|nazarene||Abingdon|IL
 w1222379707|Sacred Hearth Catholic Church|40.8067|-90.3989|catholic||Abingdon|IL
 w1222384046|All Souls Roman Catholic Church|40.8012|-90.4023|catholic||Abingdon|IL
 w1222819585|Nazerene Church|40.4715|-90.2918|other||Smithfield|IL
-w1223324750|St Augustine Catholic Church|40.7166|-90.4109|catholic||Avon|IL
-w1278364375|Saint Peters Episcopal Church|40.5580|-90.0322|episcopal||Canton|IL
+w1223324750|St Augustine Catholic Church|40.7166|-90.4109|catholic|186 W Church St|Avon|IL|61474||http://www.saintaugustinechristianchurch.org/
+w1278364375|Saint Peters Episcopal Church|40.5580|-90.0322|episcopal|21 East Side Square|Canton|IL|61520|(309) 404-4708|https://www.stpeterscanton.org/
 w1278364393|First Congretional United Church Of Christ|40.5579|-90.0317|ucc|159 North 2nd Avenue|Canton|IL|61520|(309) 647-0271
 w1278678680|Canton church of Christ|40.5591|-90.0333|churchofchrist|255 North 1st Avenue|Canton|IL|61520|(309) 669-7668|https://churchofchristcantonil.com/
-w1284797497|Vermont United Methodist Church|40.2974|-90.4268|methodist||Vermont|IL
-w1284806936|Vermont Christian Church|40.2957|-90.4287||100 West 3rd Street|Vermont|IL
+w1284797497|Vermont United Methodist Church|40.2974|-90.4268|methodist|104 E 1st S|Vermont|IL|61484|(309) 784-8661|http://www.umc.org
+w1284806936|Vermont Christian Church|40.2957|-90.4287||100 West 3rd Street|Vermont|IL|61484|(309) 784-5621|https://www.vccfaith.com/
 w1413613150|West Bethel Baptist Church|40.3463|-90.7573|baptist||Colchester|IL
 w1415006730|Gladstone United Methodist Church|40.8630|-90.9562|methodist|529 East Walnut Street|Gladstone|IL|61437
 w1419557365|Sinnett Chapel|40.5278|-90.2537|||Cuba|IL
 w1419557470|Buckeye Church|40.5324|-90.2948|||Smithfield|IL
 w1419558263|Point Pleasant United Methodist Church|40.4817|-90.4265|methodist||Bushnell|IL
-w1472788509|First Baptist Church|40.5562|-90.0298|baptist||Canton|IL
-w1472788538|Saint Marys Roman Catholic Church|40.5573|-90.0322|catholic|139 East Chestnut Street|Canton|IL|61520|(309) 647-1473
-w1472788539|Church of the Brethren|40.5573|-90.0306|mennonite||Canton|IL
+w1472788509|First Baptist Church|40.5562|-90.0298|baptist|301 E Elm St|Canton|IL|61520|(309) 647-7241|http://cantonfbc.org
+w1472788538|Saint Marys Roman Catholic Church|40.5573|-90.0322|catholic|139 East Chestnut Street|Canton|IL|61520|(309) 647-1473|https://st-mary-s-roman-catholic-church-il.hub.biz
+w1472788539|Church of the Brethren|40.5573|-90.0306|mennonite|269 E Chestnut St|Canton|IL|61520|(309) 649-6008|http://www.cantonchurchofthebrethren.org/
 w1472788551|Berean Missionary Baptist Church|40.5575|-90.0361|baptist||Canton|IL
-w184521763|Immaculate Heart of Mary Roman Catholic Church|40.9775|-90.3705|catholic||Galesburg|IL
-w188256135|Second Baptist Church|40.9437|-90.3694|baptist||Galesburg|IL
-w188256139|First Methodist Church|40.9489|-90.3670|methodist||Galesburg|IL
-w188256141|First United Presbyterian Church|40.9488|-90.3676|presbyterian||Galesburg|IL
-w188256144|Central Congregational Church|40.9467|-90.3716|ucc||Galesburg|IL
-w188256150|First Baptist Church|40.9455|-90.3692|baptist||Galesburg|IL
-w188256153|Trinity Lutheran Church|40.9484|-90.3660|lutheran||Galesburg|IL
-w188256156|Allen Chapel African Methodist Episcopal Church|40.9453|-90.3688|methodist||Galesburg|IL
-w188257461|First Lutheran Church|40.9496|-90.3651|lutheran||Galesburg|IL
-w188391360|Corpus Christi Roman Catholic Church|40.9440|-90.3676|catholic|273 South Prairie Street|Galesburg|IL|61401||https://www.galesburgcatholic.com/corpus-christi
-w188394008|Calvary Assembly of God|40.9535|-90.4041|pentecostal||Galesburg|IL
+w184521763|Immaculate Heart of Mary Roman Catholic Church|40.9775|-90.3705|catholic|2401 N Broad St|Galesburg|IL|61401|(309) 344-3108|http://www.parishesonline.com/find/immaculate-heart-of-mary-church-61402
+w188256135|Second Baptist Church|40.9437|-90.3694|baptist|305 S Cherry St|Galesburg|IL|61401|(309) 342-3001|http://the2nd.com
+w188256139|First Methodist Church|40.9489|-90.3670|methodist|120 N Kellogg St|Galesburg|IL|61401|(309) 342-3197|http://www.firstumcgalesburg.org/
+w188256141|First United Presbyterian Church|40.9488|-90.3676|presbyterian|101 N Prairie St|Galesburg|IL|61401|(309) 342-1200|http://www.fpcgalesburg.com/
+w188256144|Central Congregational Church|40.9467|-90.3716|ucc|60 Public Square|Galesburg|IL|61401|(309) 343-5145|http://galesburgchurch.org/
+w188256150|First Baptist Church|40.9455|-90.3692|baptist|169 S Cherry St|Galesburg|IL|61401|(309) 342-0149
+w188256153|Trinity Lutheran Church|40.9484|-90.3660|lutheran|304 E Ferris St|Galesburg|IL|61401|(309) 343-4191|http://www.trinitygalesburg.org/
+w188256156|Allen Chapel African Methodist Episcopal Church|40.9453|-90.3688|methodist|153 E Tompkins St|Galesburg|IL|61401|(309) 343-6325
+w188257461|First Lutheran Church|40.9496|-90.3651|lutheran|364 E Water St|Galesburg|IL|61401|(309) 343-3176|http://www.galesburgfirstlutheran.org/
+w188391360|Corpus Christi Roman Catholic Church|40.9440|-90.3676|catholic|273 South Prairie Street|Galesburg|IL|61401|(309) 344-3108|https://www.galesburgcatholic.com/corpus-christi
+w188394008|Calvary Assembly of God|40.9535|-90.4041|pentecostal|432 N Linwood Rd|Galesburg|IL|61401|(309) 343-8568|http://www.calvarygalesburg.com/
 w188394011|Salvation Army|40.9536|-90.3667|salvation||Galesburg|IL
-w188395572|First Christian Church|40.9513|-90.3706|disciples||Galesburg|IL
-w188426805|First Church of God|40.9602|-90.3534|pentecostal|1080 Harrison Street|Galesburg|IL|61401
-w194427681|Saint Patrick's Roman Catholic Church|40.9366|-90.3766|catholic|858 South Academy Street|Galesburg|IL|61401||https://www.galesburgcatholic.com/st-patrick-s
-w557730600|First Christian Church|40.4591|-90.6735|disciples||Macomb|IL
-w557730602|Saint Paul Catholic Church|40.4586|-90.6755|catholic||Macomb|IL
-w557813505|Trinity Evangelical Lutheran Church|40.4580|-90.6685|lutheran||Macomb|IL
-w558035482|First Presbyterian Church|40.4603|-90.6668|presbyterian||Macomb|IL
-w558115323|Macomb Assembly of God|40.4599|-90.7024|pentecostal||Macomb|IL
+w188395572|First Christian Church|40.9513|-90.3706|disciples|301 N Broad St|Galesburg|IL|61401|(309) 343-9960|http://www.fccgalesburg.org/
+w188426805|First Church of God|40.9602|-90.3534|pentecostal|1080 Harrison Street|Galesburg|IL|61401|(309) 343-2179|http://www.fcoggalesburg.com/
+w194427681|Saint Patrick's Roman Catholic Church|40.9366|-90.3766|catholic|858 South Academy Street|Galesburg|IL|61401|(309) 343-9874|https://www.galesburgcatholic.com/st-patrick-s
+w557730600|First Christian Church|40.4591|-90.6735|disciples|120 N McArthur St|Macomb|IL|61455|(309) 837-6473|http://www.fccmacomb.org/
+w557730602|Saint Paul Catholic Church|40.4586|-90.6755|catholic|309 W Jackson St|Macomb|IL|61455|(309) 833-2496|http://stpaulmacomb.com/church/
+w557813505|Trinity Evangelical Lutheran Church|40.4580|-90.6685|lutheran|123 S Campbell St|Macomb|IL|61455|(309) 833-2909|http://www.trinitylutheranmacomb.org/
+w558035482|First Presbyterian Church|40.4603|-90.6668|presbyterian|400 E Carroll St|Macomb|IL|61455|(309) 833-3333|http://www.firstpresmacomb.org/
+w558115323|Macomb Assembly of God|40.4599|-90.7024|pentecostal|112 Robin Rd|Macomb|IL|61455|(309) 575-4505|http://macombassembly.org/
 w558115324|The Crossing Church|40.4601|-90.6961|||Macomb|IL
-w558115337|Maple Avenue Christian Church|40.4406|-90.6718|||Macomb|IL
+w558115337|Maple Avenue Christian Church|40.4406|-90.6718||1300 Maple Ave|Macomb|IL|61455|(309) 837-9318|https://www.youtube.com/@MapleAvenue
 w558629340|Immanuel Lutheran Student Center|40.4615|-90.6806|lutheran|303 North Clay Street|Macomb|IL|61455
-w559941983|Bushnell Christian Church|40.5485|-90.5166|||Bushnell|IL
-w560143486|Calvary Baptist Church|40.4402|-90.6702|baptist||Macomb|IL
-w560192181|First Baptist Church|40.4248|-90.7898|baptist||Colchester|IL
-w582396438|Faith United Presbyterian Church|40.9102|-90.6381|presbyterian||Monmouth|IL
-w606454922|Timewell Baptist Church|40.0096|-90.8740|baptist||Mount Sterling|IL
-w674105818|Covenant Community Fellowship|40.5931|-90.0337|nondenom||Canton|IL|||https://ccfcanton.org/
-w860227787|Church of the Open Bible|40.9552|-90.3791||521 West Losey Street|Galesburg|IL|61401
-w860330779|Mt Zion Missionary Baptist Church|40.9483|-90.3653|baptist|360 East Ferris Street|Galesburg|IL|61401
-w868294325|Gerlaw Christian Church|40.9856|-90.6018|disciples||Monmouth|IL
-w872062291|Faith Baptist Church|40.9322|-90.3451|baptist||Galesburg|IL
-w878386727|Havana Church of Christ|40.2962|-90.0614|churchofchrist||Havana|IL
+w559941983|Bushnell Christian Church|40.5485|-90.5166||285 S Jackson St|Bushnell|IL|61422|(309) 772-2698
+w560143486|Calvary Baptist Church|40.4402|-90.6702|baptist|1315 Maple Ave|Macomb|IL|61455|(309) 836-3680
+w560192181|First Baptist Church|40.4248|-90.7898|baptist|301 E South St|Colchester|IL|62326|(309) 431-1687|http://www.firstbaptistcolchester.org/
+w582396438|Faith United Presbyterian Church|40.9102|-90.6381|presbyterian|200 S 8th St|Monmouth|IL|61462|(309) 734-5129|http://faithpresmonmouth.org/
+w606454922|Timewell Baptist Church|40.0096|-90.8740|baptist|101 Main St|Mount Sterling|IL|62375
+w674105818|Covenant Community Fellowship|40.5931|-90.0337|nondenom|2075 N Main St|Canton|IL|61520|(309) 647-7771|https://ccfcanton.org/
+w860227787|Church of the Open Bible|40.9552|-90.3791|nondenom|521 West Losey Street|Galesburg|IL|61401|(309) 343-2111|http://www.openbiblegalesburg.com
+w860330779|Mt Zion Missionary Baptist Church|40.9483|-90.3653|baptist|360 East Ferris Street|Galesburg|IL|61401|(309) 342-4281
+w868294325|Gerlaw Christian Church|40.9856|-90.6018|disciples|948 245th Ave|Monmouth|IL|61435|(309) 760-0647|http://disciples.org/congregation/listing/gerlaw-christian-church/claim
+w872062291|Faith Baptist Church|40.9322|-90.3451|baptist|1247 S Farnham St|Galesburg|IL|61401|(309) 341-0878|https://www.sbc.net/
+w878386727|Havana Church of Christ|40.2962|-90.0614|churchofchrist|350 S Broadway St|Havana|IL|62644|(309) 543-2854|http://havanachurch.org/
 w878386743|Central Christian Church|40.2984|-90.0601|||Havana|IL
 w880246986|Oaks Community Church|40.9819|-90.1547|nondenom||Galesburg|IL

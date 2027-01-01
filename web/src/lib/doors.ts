@@ -95,11 +95,11 @@ export const DOORS: Door[] = [
     under: msg('Your church, your ride, things to give away'),
     art: '092',
     lit: 1.2,
-    first: ['riders/rideday', 'parish/weekstudy', 'giveout/prints'],
+    first: ['riders/findchurch', 'riders/rideday', 'parish/weekstudy'],
     sections: [
       { key: 'road', title: msg('On the road'), pages: ['riders/rideday', 'riders/gothome', 'riders/needhand', 'riders/near', 'riders/chain', 'riders/adopt', 'riders/sister', 'riders/marks', 'giveout/captain', 'giveout/bikes'] },
       { key: 'ride', title: msg('While you ride'), pages: ['riders/pack', 'riders/wayweather', 'riders/ridelog', 'riders/riderdown', 'riders/enginepsalm', 'riders/leftcard', 'riders/stones', 'riders/roadbible'] },
-      { key: 'church', title: msg('Church'), pages: ['parish/weekstudy', 'parish/monday', 'parish/screens', 'church', 'sermons', 'live/sermon', 'parish/visitor', 'parish/serving', 'parish/prayerdesk', 'parish/homebound', 'parish/services'] },
+      { key: 'church', title: msg('Church'), pages: ['riders/findchurch', 'parish/weekstudy', 'parish/monday', 'parish/screens', 'church', 'sermons', 'live/sermon', 'parish/visitor', 'parish/serving', 'parish/prayerdesk', 'parish/homebound', 'parish/services'] },
       { key: 'group', title: msg('Your group'), pages: ['giveout/startgroup', 'home/kit', 'live/voices', 'parish/mentor', 'parish/beforementor', 'parish/fiveparts', 'parish/baptism', 'parish/breakfast', 'parish/womenstable', 'parish/carry', 'parish/secretgood'] },
       { key: 'gather', title: msg('At a gathering'), pages: ['parish/rally', 'parish/bikeday', 'parish/chords', 'parish/altarcard', 'parish/campnight', 'parish/bigscreen', 'parish/wristcards', 'parish/quizmaker', 'parish/ownrally', 'parish/chaplains', 'parish/goal', 'parish/roar'] },
       { key: 'give', title: msg('Hand it out'), pages: ['giveout/prints', 'giveout/flyer', 'giveout/streetcards', 'giveout/shelter', 'home/street', 'home/card', 'discover/stickers', 'make/tap', 'make/print'] },

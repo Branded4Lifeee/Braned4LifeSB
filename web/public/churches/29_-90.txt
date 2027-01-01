@@ -1,41 +1,97 @@
 n3502778489|Saint Andrew The Apostle Catholic Church|29.9211|-89.9989|catholic|3101 Eton Street|New Orleans|LA|70131|(504) 393-2334|https://standrewparish.net/
 n358364998|Apostolic Church|29.4524|-89.6340|pentecostal||Port Sulphur|LA
-n358365332|Bethlehem Church|29.8122|-89.9976|||Belle Chasse|LA
+n358365332|Bethlehem Church|29.8122|-89.9976|baptist|111 Bethlehem Ln|Belle Chasse|LA|70040|(504) 682-0675|https://www.youtube.com/@BethlehemBC111
 n358367857|Hope Chapel|29.5683|-89.7790|||Pointe à la Hache|LA
 n358385042|Jerusalem Full Gospel Church of God in Christ|29.9241|-89.9848|pentecostal||Chalmette|LA
-n358385048|Second Baptist Church|29.9224|-89.9853|baptist||Chalmette|LA
+n358385048|Second Baptist Church|29.9224|-89.9853|baptist|2836 Sullen Pl|Chalmette|LA|70131|(504) 394-1741|http://businessfinder.nola.com/1609181
 n358385049|Second Nazarene Baptist Church of Algiers|29.9205|-89.9845|baptist||Chalmette|LA
-n358385050|Saint Stephen Lutheran Church|29.9177|-89.9862|lutheran||Chalmette|LA
-n358385052|Woodland Presbyterian Church|29.9183|-89.9937|presbyterian||Chalmette|LA
+n358385050|Saint Stephen Lutheran Church|29.9177|-89.9862|lutheran|6336 Berkley Dr|Chalmette|LA|70131|(504) 394-4956|https://www.lcms.org/
+n358385052|Woodland Presbyterian Church|29.9183|-89.9937|presbyterian|5824 Berkley Dr|Chalmette|LA|70131|(504) 394-7877|http://www.wcnola.org/
 n358393553|Bethlehem Church|29.5563|-89.7667|baptist||Pointe à la Hache|LA
 n358393555|Blessed Martin Church|29.6085|-89.8520|||Pointe à la Hache|LA
-n358393560|City Price Baptist Church|29.5322|-89.7576|baptist||Port Sulphur|LA
+n358393560|City Price Baptist Church|29.5322|-89.7576|baptist|24989 Diamond Rd|Port Sulphur|LA|70083
 n358393562|First Baptist Church|29.5591|-89.7690|baptist||Pointe à la Hache|LA
 n358393574|Our Lady of Lourdes Church|29.5222|-89.7348|catholic||Port Sulphur|LA
-n358393585|Saint John Church|29.6474|-89.9384|||New Orleans|LA
-n358393589|Saint Joseph Church|29.6458|-89.9362|||New Orleans|LA
+n358393585|Saint John Church|29.6474|-89.9384|baptist||New Orleans|LA||(970) 484-3356|http://saintjohn.church/
+n358393589|Saint Joseph Church|29.6458|-89.9362||185 W Schayot Rd|New Orleans|LA|70040|(985) 333-9009
 n358393590|Saint Jude Church|29.5455|-89.7742|||Pointe à la Hache|LA
 n358394200|Creedmore Church|29.8652|-89.8428|||Poydras|LA
 n358395587|Assembly of God Tabernacle|29.9552|-89.9592|pentecostal||Chalmette|LA
-n358395600|First Baptist Church|29.9358|-89.9637|baptist||Chalmette|LA
+n358395600|First Baptist Church|29.9358|-89.9637|baptist|305 E Saint Bernard Hwy|Chalmette|LA|70043|(504) 509-5900
 n358395602|First Baptist Church of Arabi|29.9591|-89.9940|baptist||Arabi|LA
-n358395603|Greater Round Hill Baptist Church|29.8974|-89.8981|baptist||Poydras|LA
+n358395603|Greater Round Hill Baptist Church|29.8974|-89.8981|baptist|2213 Canal St|Poydras|LA|70092|(504) 682-0638
 n358395605|Gethsemane Lutheran Church|29.9449|-89.9620|lutheran||Chalmette|LA
-n358395608|Mount Olive Church|29.8761|-89.8969|||Poydras|LA
-n358395622|Saint Bernard United Methodist Church|29.9416|-89.9640|methodist||Chalmette|LA
+n358395608|Mount Olive Church|29.8761|-89.8969|baptist|1904 Goodwill Dr|Poydras|LA|70092|(504) 272-0392|http://gmochurch.org
+n358395622|Saint Bernard United Methodist Church|29.9416|-89.9640|methodist|115 E Damour St|Chalmette|LA|70043|(504) 271-3763|https://globalmethodist.org/
 n358395627|Saint Marys Episcopal Church|29.9483|-89.9620|episcopal||Chalmette|LA
 n358395628|Sinclair Church|29.9263|-89.9256|||Chalmette|LA
-r5369118|Aurora United Methodist Church|29.9185|-89.9976|methodist|3300 Eton Street|New Orleans|LA|70131
-w1016640470|Mount Olive Church|29.3413|-89.4172|baptist||Boothville|LA
+o104556442978844|Cornerstone Church|29.9163|-89.9120|||Violet|LA|70092|(504) 382-1144
+o110432136885371|Lighthouse Pentecostal Church|29.8781|-89.8963|pentecostal|7724 E St Bernard Hwy|Violet|LA|70092|(504) 272-0785|http://www.thelpc.org
+o113353339786823|Right Direction Church|29.9079|-89.8914||2900 Oak Ridge Blvd|Violet|LA|70092||https://rightdirectionchurch.org/
+o116580859243033|First Baptist Church of Venice|29.2787|-89.3579|baptist|127 Ellzey Ln|Venice|LA|70091|(504) 534-2288
+o120146353198530|Exceleration Church|29.8665|-89.9969||202 Woodland Hwy|Belle Chasse|LA|70037|(504) 394-8780|http://www.excelerationchurch.com
+o122841407760912|Greater Mount Sinai Baptist Church|29.4795|-89.6936|baptist|27954 Highway 23|Port Sulphur|LA|70083|(504) 451-9533
+o124114960065317|The Tabernacle Church|29.9326|-89.9208||4302 E Judge Perez Dr|Meraux|LA|70075|(504) 356-6901|https://TheTabChurch.net/
+o126648464636781|Trinity United Methodist Church|29.3401|-89.4999|methodist|36674 Parish Road 11|Buras|LA|70041|(318) 481-2108
+o13348034179271|River Of Life Ministries|29.5246|-89.7417||25640 LA-23|Port Sulphur|LA|70083|(985) 564-0032
+o135824946671132|Belle Chasse United Methodist Church|29.8539|-89.9853|methodist|8375 LA-23|Belle Chasse|LA|70037|(504) 394-1976|http://www.umc.org
+o141017249330195|Love - St Bernard|29.9155|-89.9111||5009 E Saint Bernard Hwy|Chalmette|LA|70092|(504) 475-4024|http://www.thecityoflovestbernard.com
+o148906876625880|Salvacao de Almas Church|29.9587|-89.9916||7617 W Judge Perez Dr|Arabi|LA|70032|(504) 442-7009
+o149646389588949|Encounter Church|29.9590|-89.9939|pentecostal|7500 W Judge Perez Dr|Arabi|LA|70032|(504) 422-6405|http://yourencounter.churchtrac.com/
+o157526297833359|Chalmette church of Christ|29.9526|-89.9736|churchofchrist|200 De La Ronde Dr|Chalmette|LA|70043|(504) 279-9438|http://chalmettecoc.org/
+o161355012883572|Trinity Christian Community Church|29.3403|-89.4998|nondenom|36674 Hwy 11|Buras|LA|70041|(504) 657-9584
+o165216472835509|St. Patrick's Catholic Church (West Pointe à la Hache, Louisiana)|29.4525|-89.6261|catholic||Buras|LA
+o16534247726455|Greater Morning Star|29.7015|-89.9875||14747 LA-23|Belle Chasse|LA|70037|(504) 656-2639
+o16896140438502|House Of Refuge Assembly Of God Church|29.8732|-89.8536|pentecostal|1561 LA-46|St Bernard|LA|70085|(504) 494-7378
+o178951378527623|Living Cornerstone Church|29.8646|-89.9056||714 St Bernard Park Way|Braithwaite|LA|70040|(504) 228-6401|http://www.livingcornerstonechurch.org/
+o179961530821577|House of Judah Sanctuary|29.9032|-89.9029||5909 E St Bernard Hwy|Violet|LA|70092
+o181548486744337|First Baptist Church of Belle Chasse|29.8452|-89.9945|baptist|8828 LA-23|Belle Chasse|LA|70037|(504) 394-1707|http://www.fbcbellechasse.com/
+o182904412789971|Poydras Baptist Church|29.8684|-89.8930|baptist|8213 Saro Ln|St Bernard|LA|70085|(504) 460-2979|http://poydrasbaptist.org/
+o201476704896407|Israelite Missionary Baptist Church|29.8539|-89.9919|baptist|144 Villary St|Belle Chasse|LA|70037|(504) 350-4029|http://www.churchangel.com/church/Israelite-Baptist-Church-101183.htm
+o204261871341661|Iglesia del Nazareno Camino de Santidad|29.9529|-89.9820||3015 Jean Lafitte Pkwy|Chalmette|LA|70043|(972) 832-6356||||es
+o207973687295586|Greater Macedonia Baptist Church|29.4815|-89.6980|baptist|27796 Highway 23|Port Sulphur|LA|70083|(985) 564-2181|https://reater-macedonia-baptist-church.hub.biz
+o212844308731162|Restoration Ministry|29.9244|-89.9898||208 Norland Ave|New Orleans|LA|70131|(504) 393-2210|http://restorationministry.com
+o217286835344800|Ministerio Cristiano Ciudad Refugio|29.9489|-89.9596||120 E Solidell St|Chalmette|LA|70043|(504) 329-9000
+o225997456136744|First Baptist Church|29.8618|-89.7792|baptist|3737 Bayou Rd|St Bernard|LA|70085|(504) 682-0743|http://businessfinder.nola.com/first-baptist-church-saint-bernard-la.html
+o226939842611568|St Bernard Parish Mosquito Control|29.9153|-89.8919||3400 Stacie Dr # 3398|Violet|LA|70092|(504) 278-1503
+o22764100713564|Asbury United Methodist Church|29.9231|-89.9823|methodist|2725 Ernest St|New Orleans|LA|70131|(504) 394-5415|http://www.umc.org
+o238285828728789|St Paul Missionary Baptist Church|29.6491|-89.9619|baptist|133 Bradish St|Port Sulphur|LA|70083|(504) 656-7542|http://www.nonprofitfacts.com/LA/St-Paul-Missionary-Baptist-Church.html
+o240275202146741|Word Of Truth Fellowship|29.9005|-89.9990||5333 Tullis Dr|New Orleans|LA|70131|(504) 444-8131|https://www.wotfellowship.com/weekly-services
+o243653503415880|High Praise Fellowship South|29.9390|-89.9552||1010 E Judge Perez Dr|Chalmette|LA|70043|(985) 726-0595|http://highpraisefellowship.org
+o244527585739123|St Bernard Baptist Church|29.9385|-89.9419|baptist|2615 Jacob Dr|Chalmette|LA|70043|(504) 684-3739|https://m.facebook.com/StBernardBaptist
+o246461254260863|Celebration Church|29.9591|-89.9938||7500 W Judge Perez Dr|Arabi|LA|70032|(504) 267-4254|http://celebrationchurch.org/stbernard
+o251032543519796|Christ Lutheran Church|29.9529|-89.9691|lutheran|3300 Jupiter Dr|Chalmette|LA|70043|(504) 302-9728|https://christchurchplano.org
+o25106625934066|The Crossroads Church|29.8596|-89.9842||308 Ave J|Belle Chasse|LA|70037|(504) 394-5111
+o252866718256792|Greater Mount Sinai Baptist Church Of Port Sulphur|29.5247|-89.7424|baptist|27954 Highway 23|Port Sulphur|LA|70083|(504) 391-0852|http://www.greatermountsinaibc.org
+o277345762728019|World Prayer Tabernacle South|29.9570|-89.9578||4030 Paris Rd|Chalmette|LA|70043|(504) 356-6901|http://www.worldprayertabernacle.com
+o278644950410279|Resurrection Church|29.9602|-89.9956|||Arabi|LA|70032|(504) 419-7410
+o279465725259179|St John Missionary Baptist Church, Pheonix, La|29.6201|-89.9377|baptist||Braithwaite|LA||(970) 484-3356|http://saintjohn.church/
+o31897333735062|Church of Christ of Belle Chasse|29.8590|-89.9867|churchofchrist|105 Kimble St|Belle Chasse|LA|70037|(504) 392-2941|http://www.church-of-christ.org
+o33935786970887|Port Sulphur Baptist Church|29.4964|-89.7131|baptist|27080 Highway 23|Port Sulphur|LA|70083|(504) 564-0303|https://port-sulphur-baptist-church.hub.biz/
+o35143988264323|Christian Fellowship Family Worship Center|29.9100|-89.8982||5816 E Judge Perez Dr|Violet|LA|70092|(504) 324-4092|https://pushpay.com/pay/christianfellowshipviolet
+o3741534117803|Corinne Missionary Baptist Church|29.9123|-89.8994|baptist|5620 E Judge Perez Dr|Violet|LA|70092|(504) 272-0558|http://www.corinnemissionarybaptistchurch.org/
+o38531221652357|Second Nazarene Baptist Church|29.9208|-89.9844|nazarene|3062 Boyd St|New Orleans|LA|70131|(504) 394-9526|http://www.usachurch.com/louisiana/new_orleans/churches/church_210065.htm
+o44050927134348|First Asia Baptist Church|29.9354|-89.9335|baptist|2408 Walkers Ln|Meraux|LA|70075|(504) 324-6501|http://www.nonprofitfacts.com/LA/First-Asia-Baptist-Church.html
+o63204567156581|Celebration Church Lower St Bernard Campus|29.9117|-89.8974||5709 E Judge Perez Dr|Violet|LA|70092|(504) 831-9673
+o67692891363876|Ministerio Internacional Profetico Filadelfia|29.9445|-89.9681||613 W Judge Perez Dr|Chalmette|LA|70043|(504) 875-8632
+o68766235437857|Third Missionary Baptist Church|29.8687|-89.8609|baptist|206 Armstrong Ln|St Bernard|LA|70085|(504) 682-2201
+o71828235964208|St. Philip's Episcopal Church|29.9149|-89.9886|episcopal|3643 Aurora Dr|New Orleans|LA|70131|(504) 394-2408|http://www.edola.org
+o738207901705|Delacroix Hope Baptist Church|29.8651|-89.8425|baptist|1932 Bayou Rd|St Bernard|LA|70085|(504) 237-3538
+o79537880348029|Zion Hill Christian Church of Boothville|29.3434|-89.4198||137 Zion Hill Lane|Buras|LA|70038|(985) 534-7775
+o87486274436047|Miracle Assembly of God|29.3358|-89.4788|pentecostal|37393 LA-23|Buras|LA|70041
+o90675121353946|Second Missionary Baptist Church|29.9087|-89.9029|baptist|2109 Caluda Ln|Violet|LA|70092|(504) 278-2338|http://businessfinder.nola.com/LA-Violet/Baptist-Churches
+o93233079269384|St Andrew Baptist Church|29.8763|-89.9590|baptist|2823 English Turn Rd|Braithwaite|LA|70040|(504) 682-3862
+r5369118|Aurora United Methodist Church|29.9185|-89.9976|methodist|3300 Eton Street|New Orleans|LA|70131|(504) 394-5483|http://www.auroraumc.org/
+w1016640470|Mount Olive Church|29.3413|-89.4172|baptist||Boothville|LA|70041
 w1035245889|Our Lady of Lourdes Catholic Church|29.9056|-89.8950|catholic|2621 Colonial Boulevard|Violet|LA|70092|(504) 682-7070|https://www.olol-church.com/
 w1035247049|Our Lady of Perpetual Help Catholic Church|29.8418|-89.9991|catholic|8968 Highway 23|Belle Chasse|LA|70037|(504) 394-0314|https://olphbc.org/
 w1035248965|Our Lady of Prompt Succor Catholic Church|29.9401|-89.9656|catholic|2320 Paris Road|Chalmette|LA|70043|(504) 271-3441|https://olps-chalmette.org/
 w1035816003|Saint Bernard Catholic Church|29.8675|-89.8181|catholic|2805 Bayou Road|Saint Bernard|LA|70085|(504) 281-2267|https://stbernard-stbla.com/
-w1037268303|Saint Thomas Catholic Church|29.5859|-89.8060|catholic|17605 Highway 15|Pointe a la Hache|LA|70082|(504) 682-5607
+w1037268303|Saint Thomas Catholic Church|29.5859|-89.8060|catholic|17605 Highway 15|Pointe a la Hache|LA|70082|(504) 682-5607|https://st-thomas-church-la.hub.biz
 w1189735893|Lake Park Chapel|29.8582|-89.9953||201 Schlief Drive|Belle Chasse|LA|70037|(504) 393-7083|https://lakeparkchapel.weebly.com/|Su 09:30, 10:45; Tu 18:30; Th 19:00
-w342739731|Saint Joseph Catholic Church|29.9080|-89.9859|catholic|6450 Kathy Court|Algiers|LA|70131|(504) 266-2386
+w342739731|Saint Joseph Catholic Church|29.9080|-89.9859|catholic|6450 Kathy Court|Algiers|LA|70131|(504) 266-2386|http://www.stjosephchurch-no.org
 w343446496|Holy Spirit Catholic Church|29.9121|-89.9880|catholic|6201 Stratford Place|New Orleans|LA|70131|(504) 394-5492|https://holyspiritchurchnola.org/
 w405921909|Saint Patrick Catholic Church|29.4645|-89.6776|catholic|28698 LA-23|Port Sulphur|LA|70083|(985) 564-6792|https://stpatrickportsulphur.com/
-w608694409|Carolyn Park Presbyterian Church|29.9593|-89.9947|presbyterian||Arabi|LA
-w689644517|Faith Baptist Church|29.9169|-89.9125|baptist|4825 East Saint Bernard Highway|Chalmette|LA
+w608694409|Carolyn Park Presbyterian Church|29.9593|-89.9947|presbyterian|7408 W Judge Perez Dr|Arabi|LA|70032|(504) 682-9007
+w689644517|Faith Baptist Church|29.9169|-89.9125|baptist|4825 East Saint Bernard Highway|Chalmette|LA|70092|(504) 682-1144|http://faith-baptist.info
 w924798907|Our Lady of the Isle Catholic Church|29.2343|-89.9991|catholic|195 Ludwig Lane|Grand Isle|LA|70358|(985) 787-2385|https://www.ourladyoftheisle.com

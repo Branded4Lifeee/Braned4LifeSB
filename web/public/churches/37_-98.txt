@@ -1,27 +1,27 @@
 n1003333782|Freeport Presbyterian Church 1884|37.2004|-97.8543|presbyterian||Argonia|KS
-n10975111949|Woodlawn United Methodist Church|37.5397|-97.2630|methodist||Derby|KS
-n10975111953|Belle Plaine Global Methodist Church|37.4001|-97.2785|methodist||Belle Plaine|KS
-n10975111955|Cheney Methodist Church|37.6297|-97.7859|methodist|406 West 3rd Avenue|Cheney|KS|67025
-n11787436824|Incarnation Anglican Church|37.6945|-97.2751|episcopal|5221 East Elm Street|Wichita|KS|67208||https://www.incarnationwichita.com|Su 10:00
+n10975111949|Woodlawn United Methodist Church|37.5397|-97.2630|methodist|431 S Woodlawn Blvd|Derby|KS|67037|(316) 788-1507|http://www.woodlawnumc.net/
+n10975111953|Belle Plaine Global Methodist Church|37.4001|-97.2785|methodist|124 E 10th Ave|Belle Plaine|KS|67013|(620) 488-3422|http://www.umc.org
+n10975111955|Cheney Methodist Church|37.6297|-97.7859|methodist|406 West 3rd Avenue|Cheney|KS|67025|(316) 542-3511|https://www.cheneykscommunitychurch.com/
+n11787436824|Incarnation Anglican Church|37.6945|-97.2751|episcopal|5221 East Elm Street|Wichita|KS|67208|(316) 461-1902|https://www.incarnationwichita.com|Su 10:00
 n12035246306|Fairmount Ministries|37.7153|-97.2913|lutheran|3815 East 17th Street North|Wichita|KS|||https://www.fairmountcoffee.com/
 n12758773453|St. Catherine of Sienna Catholic Church|37.7495|-97.4237|catholic||Wichita|KS
-n13260055768|Vima Church|37.7224|-97.2601|||Minneha|KS
+n13260055768|Vima Church|37.7224|-97.2601||2120 N Woodlawn St|Minneha|KS|67208|(316) 285-0521|http://vima.church/
 n1346096420|Word of Life Church|37.7527|-97.3725|nondenom||Wichita|KS
 n13759793802|Jubilee Church|37.6428|-97.3245||2741 Laura Street|Wichita|KS|67216
-n1402657661|The Journey Church|37.6642|-97.2224|nondenom||Wichita|KS|||https://www.journeywichita.com
-n14210438989|Genesis Evangelical Free Church|37.6493|-97.3060|other|2611 East Pawnee Street|Wichita|KS|67211||https://genesisefc.org/
+n1402657661|The Journey Church|37.6642|-97.2224|nondenom|9999 E Harry St|Wichita|KS|67207|(316) 247-0042|https://www.journeywichita.com
+n14210438989|Genesis Evangelical Free Church|37.6493|-97.3060|other|2611 East Pawnee Street|Wichita|KS|67211|(316) 871-4210|https://genesisefc.org/
 n14489781110|Church's Chicken|37.7067|-97.6404|catholic||Garden Plain|KS
-n1684119740|First Baptist Church|37.2757|-97.1682|baptist||Oxford|KS
-n1684119763|St Mary's Catholic Church|37.2806|-97.1687|catholic||Oxford|KS
-n1684120862|United Methodist Church|37.2750|-97.1709|methodist||Oxford|KS
-n1684122575|Oxford Christian Church|37.2735|-97.1700|||Oxford|KS
-n1684122582|Maple Street Baptist Church|37.2790|-97.1741|baptist||Oxford|KS
+n1684119740|First Baptist Church|37.2757|-97.1682|baptist|113 E Myrtle St|Oxford|KS|67119|(620) 455-2527|http://fbctyler.org
+n1684119763|St Mary's Catholic Church|37.2806|-97.1687|catholic|608 N Sumner Ave|Oxford|KS|67119|(620) 455-9955|http://holyname.org
+n1684120862|United Methodist Church|37.2750|-97.1709|methodist|117 N Kansas Ave|Oxford|KS|67119|(620) 455-2547
+n1684122575|Oxford Christian Church|37.2735|-97.1700|baptist|120 W Clark St|Oxford|KS|67119|(620) 455-3659|https://oxfordcc.churchtrac.com/
+n1684122582|Maple Street Baptist Church|37.2790|-97.1741|baptist|415 W Maple St|Oxford|KS|67119|(620) 455-3516
 n1684126811|Church of Christ|37.2739|-97.1711|churchofchrist||Oxford|KS
 n1873452403|Revelation Ministries Church|37.6654|-97.2175|nondenom||Wichita|KS
 n2348609740|South Haven United Methodist Church|37.0526|-97.4008|methodist|314 North Main Street|South Haven|KS|67140|(620) 892-5430|https://sites.google.com/site/southhavenmethodistchurch/home
-n2641658989|Hilltop Urban Church|37.6714|-97.2871|||Wichita|KS
-n2699304055|Heartland Community Church|37.6806|-97.2631|nondenom||Eastborough|KS
-n358623056|Mount Zion Church|37.0278|-97.0928|||Arkansas City|KS
+n2641658989|Hilltop Urban Church|37.6714|-97.2871||910 S Bluffview Dr|Wichita|KS|67218|(316) 686-2131|http://www.hilltopurban.org/
+n2699304055|Heartland Community Church|37.6806|-97.2631|nondenom|457 S Woodlawn Blvd|Eastborough|KS|67218|(316) 686-0060|http://www.heartlandpca.org/
+n358623056|Mount Zion Church|37.0278|-97.0928||31948 31st Rd|Arkansas City|KS|67005|(620) 446-2200
 n358624162|Mount Hope Church|37.0275|-97.2025|||Arkansas City|KS
 n358624193|Evangelical Church|37.1106|-97.8237|||Anthony|KS
 n358624264|Chicaskia Church|37.3275|-97.9498|||Harper|KS
@@ -29,30 +29,30 @@ n358624268|Walnut Valley Church|37.3759|-97.0150|||Udall|KS
 n358624294|Council Hill Church|37.4642|-97.3492||1268 North Seneca Road|Waco|KS|67120
 n358624357|Slate Valley Church|37.1726|-97.1678|||Geuda Springs|KS
 n358627316|Pleasant View Church|37.9258|-97.9770|||Hutchinson|KS
-n358627322|Saint Pauls Church|37.8970|-97.7945|||Haven|KS
-n358627330|Pleasant Grove Church|37.9561|-97.7570|||Haven|KS
-n358627333|Yoder Church|37.9550|-97.8667|||Yoder|KS
-n358627350|Bethany Church|37.8975|-97.5828|||Bentley|KS
+n358627322|Saint Pauls Church|37.8970|-97.7945|lutheran|8513 E Arlington Rd|Haven|KS|67543|(620) 465-3427|http://www.stpaulshaven.com/
+n358627330|Pleasant Grove Church|37.9561|-97.7570|methodist|11303 E Longview Rd|Haven|KS|67020|(620) 463-3811|http://www.pleasantgroveumc.net
+n358627333|Yoder Church|37.9550|-97.8667|mennonite|3605 E Long View Rd|Yoder|KS|67543|(620) 663-2657|http://www.shmc-online.net
+n358627350|Bethany Church|37.8975|-97.5828|baptist|20705 W 117th St N|Bentley|KS|67016|(316) 796-0408|http://wearebethany.com
 n358627354|Grace Church|37.9997|-97.5373|||Halstead|KS
-n358627356|Pleasant Valley Church|37.8837|-97.4826|||Bentley|KS
+n358627356|Pleasant Valley Church|37.8837|-97.4826||12002 W 109th St N|Bentley|KS|67135|(316) 796-0184|http://www.nonprofitfacts.com/KS/Pleasant-Valley-Church.html
 n358627398|Emmaus Church|37.9856|-97.0998|||Whitewater|KS
-n358627461|First Mennonite Church|37.7781|-97.9639|mennonite||Pretty Prairie|KS
+n358627461|First Mennonite Church|37.7781|-97.9639|mennonite||Pretty Prairie|KS|||https://first-mennonite-church-ks-9.hub.biz/
 n358627497|Hillcrest Church|37.8028|-97.3125|||Park City|KS
-n358627522|Palmyra Church|37.8395|-97.1345|||Benton|KS
+n358627522|Palmyra Church|37.8395|-97.1345|baptist|999 NW Butler Rd|Benton|KS|67017|(316) 778-1816|http://www.palmyrabaptist.org/
 n358628071|Anchor Baptist Church|37.6653|-97.1680|baptist|14704 East Harry Street|Wichita|KS|67230|(316) 733-1978|http://anchor.bapt-church.com/
-n358628237|Friends Church|37.5631|-97.0987|quaker||Rose Hill|KS
-n358636217|Unity Missionary Baptist Church|37.6528|-97.2903|baptist||Wichita|KS
-n358636226|Sunnyside Baptist Church|37.6739|-97.3053|baptist||Wichita|KS
+n358628237|Friends Church|37.5631|-97.0987|quaker|14062 SW 180th St|Rose Hill|KS|67133|(316) 776-2409|http://www.rhfc.org
+n358636217|Unity Missionary Baptist Church|37.6528|-97.2903|baptist|2211 S Bluff St|Wichita|KS|67218|(316) 260-9111
+n358636226|Sunnyside Baptist Church|37.6739|-97.3053|baptist|2618 E Morris St|Wichita|KS|67211|(316) 682-7932
 n358636228|Woodlawn Avenue Baptist Church|37.6764|-97.2623|baptist||Eastborough|KS
-n358636233|Community Baptist Church|37.6872|-97.3062|baptist||Wichita|KS
+n358636233|Community Baptist Church|37.6872|-97.3062|baptist|2525 E 1st St N|Wichita|KS|67214|(316) 684-7087|https://www.wichitacbc.org/
 n358636235|The Dwelling Church|37.6943|-97.2751|nazarene|5221 East Elm Street|Wichita|KS|67208|(316) 285-0653|https://thedwelling.church|Su 17:00
 n358636237|First Bible Baptist Church|37.7028|-97.2809|baptist||Wichita|KS
 n358636242|Mizpah Baptist Church|37.7139|-97.3156|baptist||Wichita|KS
-n358636243|Saint James Baptist Church|37.7081|-97.3103|baptist||Wichita|KS
-n358636246|Shiloh Baptist Church|37.7108|-97.3109|baptist||Wichita|KS
-n358636248|New Jerusalem Baptist Church|37.7128|-97.3103|baptist||Wichita|KS
+n358636243|Saint James Baptist Church|37.7081|-97.3103|baptist|1350 N Ash St #2638|Wichita|KS|67214|(316) 265-6301|http://www.stjamesmbcinc.org/ContactUs
+n358636246|Shiloh Baptist Church|37.7108|-97.3109|baptist||Wichita|KS||(316) 264-8585|http://smbcmesa.org/
+n358636248|New Jerusalem Baptist Church|37.7128|-97.3103|baptist|1625 N Madison Ave|Wichita|KS|67214|(316) 262-1361|http://www.cityseekr.com/wichita/practical-information/poi-new-jerusalem-missionary-baptist-church-900171.html
 n358636251|New Foundation Baptist Church|37.7201|-97.3182|baptist||Wichita|KS
-n358636255|Progressive Missionary Baptist Church|37.7295|-97.3039|baptist||Wichita|KS
+n358636255|Progressive Missionary Baptist Church|37.7295|-97.3039|baptist|2727 E 25th St N|Wichita|KS|67219|(316) 685-1328
 n358636258|University Baptist Church|37.7216|-97.2800|baptist||Wichita|KS
 n358636259|Wichita Baptist Tabernacle|37.6920|-97.3225|baptist||Wichita|KS
 n358636261|Tabernacle Baptist Church|37.7320|-97.3087|baptist||Wichita|KS
@@ -60,53 +60,53 @@ n358636266|Christs Anglican Church|37.7106|-97.2975|episcopal||Wichita|KS
 n358636268|Holy Everlasting Baptist Church|37.7139|-97.3281|baptist||Wichita|KS
 n358636269|Paradise Baptist Church|37.7272|-97.3384|baptist||Wichita|KS
 n358636272|First Thessalonia Bible Church|37.7414|-97.3420|nondenom||Wichita|KS
-n358636274|Woodland Baptist Church|37.7350|-97.3503|baptist||Wichita|KS
+n358636274|Woodland Baptist Church|37.7350|-97.3503|baptist|2835 N Woodland St|Wichita|KS|67204|(316) 210-5120|https://www.youtube.com/channel/UC4fomdm6BLRnDpHeM7NU91g/videos
 n358636277|Amidon Street Baptist Church|37.7311|-97.3625|baptist||Wichita|KS
 n358636279|Seventeenth Street Baptist Church|37.7317|-97.3100|baptist||Wichita|KS
-n358636283|Mount Zion Baptist Church|37.7247|-97.3481|baptist||Wichita|KS
+n358636283|Mount Zion Baptist Church|37.7247|-97.3481|baptist||Wichita|KS||(316) 262-6294
 n358636286|Wellington Place Baptist Church|37.7225|-97.3409|baptist||Wichita|KS
-n358636293|Saint John Baptist Church|37.7128|-97.3112|baptist||Wichita|KS
+n358636293|Saint John Baptist Church|37.7128|-97.3112|baptist|1640 N Piatt Ave|Wichita|KS|67214|(316) 264-4285
 n358636295|Glad Tidings Assembley of God Church|37.7114|-97.3387|pentecostal||Wichita|KS
 n358636297|Morning Chapel|37.7078|-97.3239|||Wichita|KS
 n358636303|New Testament Baptist Church|37.7136|-97.3253|baptist||Wichita|KS
-n358636308|Antioch Missionary Baptist Church|37.6925|-97.3212|baptist||Wichita|KS
-n358636318|West Side Baptist Church|37.6817|-97.3526|baptist||Wichita|KS
+n358636308|Antioch Missionary Baptist Church|37.6925|-97.3212|baptist||Wichita|KS||(316) 262-1374|http://antiochbasketball.com
+n358636318|West Side Baptist Church|37.6817|-97.3526|baptist|304 S Seneca St|Wichita|KS|67213|(316) 262-7244|https://wsbcwichita.org/
 n358636319|Allerton Baptist Church|37.6800|-97.3734|baptist||Wichita|KS
 n358636322|First Assembly of God Church|37.6725|-97.3381|pentecostal||Wichita|KS
 n358636327|New Testament Baptist Church|37.6733|-97.3550|baptist||Wichita|KS
 n358636329|Shiloh Baptist Temple|37.6600|-97.3398|baptist||Wichita|KS
 n358636330|Grace Baptist Church|37.6522|-97.3570|baptist|1414 West Pawnee Street|Witchita|KS|67213|(316) 264-6644|https://www.gracewichita.com/
 n358636333|Mid-Continent Baptist Church|37.6520|-97.3334|baptist||Wichita|KS
-n358636344|South City Baptist Church|37.6297|-97.3190|baptist||Wichita|KS
-n358636345|Antioch Baptist Church|37.6520|-97.3312|baptist||Wichita|KS
+n358636344|South City Baptist Church|37.6297|-97.3190|baptist|1513 E Galena St|Wichita|KS|67216|(316) 524-8886
+n358636345|Antioch Baptist Church|37.6520|-97.3312|baptist|2102 S Emporia St|Wichita|KS|67211|(316) 263-2493
 n358636348|Trinity Assembly of God Church|37.6395|-97.2987|pentecostal||Wichita|KS
-n358636349|Indian Southern Baptist Church|37.6442|-97.3187|baptist||Wichita|KS
-n358636352|Fellowship Missionary Baptist Church|37.6547|-97.3275|baptist||Wichita|KS
-n358636354|Bridgeport Missionary Baptist Church|37.7417|-97.3378|baptist||Wichita|KS
+n358636349|Indian Southern Baptist Church|37.6442|-97.3187|baptist|1550 E Denker St|Wichita|KS|67216|(316) 263-3986|https://www.sbc.net/
+n358636352|Fellowship Missionary Baptist Church|37.6547|-97.3275|baptist|2200 S Mosley Ave|Wichita|KS|67211
+n358636354|Bridgeport Missionary Baptist Church|37.7417|-97.3378|baptist|3233 N Market St|Wichita|KS|67219|(316) 832-9189|http://BridgeportMBC.com/
 n358636359|Mexican American Baptist Church|37.7250|-97.3378|baptist||Wichita|KS
-n358636367|Israelite Church of God in Christ|37.7361|-97.2917|pentecostal||Bel Aire|KS
-n358636369|Community Church of God in Christ|37.7145|-97.3175|pentecostal||Wichita|KS
+n358636367|Israelite Church of God in Christ|37.7361|-97.2917|pentecostal|3702 E Charron Ln|Bel Aire|KS|67220|(316) 681-0659
+n358636369|Community Church of God in Christ|37.7145|-97.3175|pentecostal|1731 N Hydraulic Ave|Wichita|KS|67214|(316) 239-6611
 n358636371|Trinity Baptist Church|37.6500|-97.3256|baptist||Wichita|KS
 n358636373|Christ the King Lutheran Church|37.7103|-97.2814|lutheran||Wichita|KS
-n358636394|Grace Brethren Church|37.7061|-97.2842|mennonite||Wichita|KS
+n358636394|Grace Brethren Church|37.7061|-97.2842|mennonite||Wichita|KS|67208
 n358636399|Trinity Chapel Foursquare Church|37.6980|-97.2706|pentecostal||Eastborough|KS
-n358636404|Plymouth Congregational Church|37.6889|-97.2939|ucc||Wichita|KS
+n358636404|Plymouth Congregational Church|37.6889|-97.2939|ucc|202 N Clifton Ave|Wichita|KS|67208|(316) 684-0221|https://www.youtube.com/@plymouth-church/videos
 n358636410|Redeemer Lutheran Church|37.6800|-97.2709|lutheran||Eastborough|KS
-n358636415|Trinity Lutheran Church|37.6808|-97.3025|lutheran||Wichita|KS
+n358636415|Trinity Lutheran Church|37.6808|-97.3025|lutheran|611 S Erie St|Wichita|KS|67211|(316) 685-1571|http://www.tlcwichita.org/
 n358636421|First Church of Religious Science|37.6714|-97.2839|||Wichita|KS
 n358636427|Faith Chapel Full Gospel Church|37.6651|-97.2562|pentecostal||Eastborough|KS
 n358636432|Evangelical Covenant Church|37.6628|-97.2798|||Wichita|KS
-n358636448|Eastridge Church of the Nazarene|37.6733|-97.2617|nazarene||Eastborough|KS
+n358636448|Eastridge Church of the Nazarene|37.6733|-97.2617|nazarene|800 S Woodlawn St|Eastborough|KS|67207|(316) 682-1987
 n358636452|Emmanuel Temple Gospel Assembly Pentecostal Church|37.6661|-97.3189|pentecostal||Wichita|KS
-n358636454|Bibleway Pentecostal Assembly Church|37.6298|-97.3249|pentecostal|1203 East Galena Street|Wichita|KS|67216
-n358636455|First Church of the Nazarene|37.6796|-97.3206|nazarene||Wichita|KS
+n358636454|Bibleway Pentecostal Assembly Church|37.6298|-97.3249|pentecostal|1203 East Galena Street|Wichita|KS|67216|(316) 260-2152
+n358636455|First Church of the Nazarene|37.6796|-97.3206|nazarene|1400 E Kellogg Dr|Wichita|KS|67211|(316) 858-1400|http://www.firstnaz.org/
 n358636458|Linwood Church of the Nazarene|37.6639|-97.3192|nazarene||Wichita|KS
-n358636460|Lorraine Avenue Mennonite Church|37.6803|-97.3175|mennonite||Wichita|KS
+n358636460|Lorraine Avenue Mennonite Church|37.6803|-97.3175|mennonite||Wichita|KS||(316) 682-4555|http://lorraine.church/
 n358636470|Crestway Free Methodist Church|37.6771|-97.2855|methodist||Wichita|KS
 n358636472|Rainbow Tabernacle Pentecostal Holiness Church|37.7211|-97.3403|pentecostal||Wichita|KS
 n358636474|Gospel Lighthouse Pentecostal Church|37.7264|-97.3450|pentecostal||Wichita|KS
 n358636476|Emmanuel Pentecostal Temple|37.7047|-97.3145|pentecostal||Wichita|KS
-n358636478|The Source Wichita|37.6929|-97.3374|nondenom|445 North Market Street|Wichita|KS|67202
+n358636478|The Source Wichita|37.6929|-97.3374|nondenom|445 North Market Street|Wichita|KS|67202|(316) 530-2313|http://www.thesourcewichita.com/
 n358636481|North Ash Church of the Nazarene|37.2056|-97.3123|nazarene||Wellington|KS
 n358636483|Indian Hills Church of the Nazarene|37.2122|-97.3550|nazarene||Wellington|KS
 n358636484|Riverside Free Methodist Church|37.7167|-97.3584|methodist||Wichita|KS
@@ -126,31 +126,31 @@ n358636545|Zion Mennonite Church|37.6952|-97.3126|mennonite||Wichita|KS
 n358636546|Progressive Missionary Baptist Church|37.7297|-97.2906|baptist|2727 East 25th Street North|Wichita|KS|67219|(316) 685-1328|http://www.pmbcks.com/
 n358636549|Holy Cross Lutheran Church|37.7020|-97.2814|lutheran||Wichita|KS
 n358636550|Saint Marks Church of God in Christ|37.7228|-97.3031|pentecostal||Wichita|KS
-n358636551|Tabernacle Church of God in Christ|37.7153|-97.3209|pentecostal||Wichita|KS
-n358636555|New Convent Church of God in Christ|37.7153|-97.3056|pentecostal||Wichita|KS
-n358636558|Holy Temple Church of God in Christ|37.7042|-97.3198|pentecostal||Wichita|KS
-n358636559|Pine Valley Christian Church|37.7234|-97.2712|||Wichita|KS
-n358636560|Faith Mission Church of God in Christ|37.7215|-97.3159|pentecostal||Wichita|KS
+n358636551|Tabernacle Church of God in Christ|37.7153|-97.3209|pentecostal|1502 E 17th St N|Wichita|KS|67214|(316) 265-4063|https://tabernacle-church-of-god-in-christ-ks.hub.biz/
+n358636555|New Convent Church of God in Christ|37.7153|-97.3056|pentecostal|1752 N Green St|Wichita|KS|67214|(316) 685-3287
+n358636558|Holy Temple Church of God in Christ|37.7042|-97.3198|pentecostal|1706 E 11th St N|Wichita|KS|67214|(316) 688-1942|http://www.gpcogic.org
+n358636559|Pine Valley Christian Church|37.7234|-97.2712||5620 E 21st St N|Wichita|KS|67208|(316) 685-2421|http://www.pvcconline.org/
+n358636560|Faith Mission Church of God in Christ|37.7215|-97.3159|pentecostal|2118 N Kansas St|Wichita|KS|67214|(316) 264-6575
 n358636565|North Madison Avenue Church of Christ|37.7150|-97.3106|churchofchrist||Wichita|KS
 n358636574|Dellrose Church of God|37.6973|-97.2902|pentecostal||Wichita|KS
-n358636582|Poplar Avenue Church of Christ|37.6772|-97.3070|churchofchrist||Wichita|KS
+n358636582|Poplar Avenue Church of Christ|37.6772|-97.3070|churchofchrist|600 S Poplar St|Wichita|KS|67211|(316) 682-7494|http://www.church-of-christ.org
 n358636585|Church of God in Christ Revival Center|37.6736|-97.2781|pentecostal||Eastborough|KS
 n358636589|Elpyco Church of Christ|37.6611|-97.2784|churchofchrist||Wichita|KS
 n358636594|Plainview Church of Christ|37.6436|-97.2900|churchofchrist||Wichita|KS
-n358636599|Victorious Cross Church of God in Christ|37.7167|-97.3125|pentecostal||Wichita|KS
-n358636605|Our Lady of Perpetual Help Church|37.7267|-97.3375|catholic||Wichita|KS
-n358636607|Evening Light Church of God|37.7142|-97.3125|pentecostal||Wichita|KS
+n358636599|Victorious Cross Church of God in Christ|37.7167|-97.3125|pentecostal|1837 N Ash St|Wichita|KS|67214|(316) 636-7190
+n358636605|Our Lady of Perpetual Help Church|37.7267|-97.3375|catholic|2351 N Market St|Wichita|KS|67219|(316) 838-8373|https://www.olphwichitaks.com
+n358636607|Evening Light Church of God|37.7142|-97.3125|pentecostal|1701 N Ash St|Wichita|KS|67214
 n358636610|Northeast Heights Church of Christ|37.7306|-97.2981|churchofchrist||Wichita|KS
-n358636612|North Heights Christian Church|37.7320|-97.3087|||Wichita|KS
-n358636615|Mount Horeb Church of God in Christ|37.7328|-97.3020|pentecostal||Wichita|KS
+n358636612|North Heights Christian Church|37.7320|-97.3087|||Wichita|KS||(316) 652-0229|http://northheightschristian.church/
+n358636615|Mount Horeb Church of God in Christ|37.7328|-97.3020|pentecostal|2725 N Chautauqua St|Wichita|KS|67219|(316) 295-3397|https://linktr.ee/NewPhillyKs
 n358636617|Pentecostal Church of God in Christ|37.6972|-97.3225|pentecostal||Wichita|KS
 n358636619|Mount Olive Church of God in Christ|37.6983|-97.3406|pentecostal||Wichita|KS
-n358636622|Mount Carmel Church of God in Christ|37.7109|-97.3193|pentecostal||Wichita|KS
-n358636623|Galilee Church of God in Christ|37.7142|-97.3159|pentecostal||Wichita|KS
+n358636622|Mount Carmel Church of God in Christ|37.7109|-97.3193|pentecostal|1550 N New York St|Wichita|KS|67214|(316) 262-2904|https://mcrccogic.wixsite.com/mt-carmel-refuge-ce
+n358636623|Galilee Church of God in Christ|37.7142|-97.3159|pentecostal|1701 N Minneapolis St|Wichita|KS|67214|(316) 263-8832
 n358636630|Northside Church of Christ|37.7208|-97.3437|churchofchrist||Wichita|KS
 n358636632|East Side Church of God in Christ|37.7078|-97.3158|pentecostal||Wichita|KS
 n358636634|Eleventh Street Church of Christ|37.7042|-97.3175|churchofchrist||Wichita|KS
-n358636636|Riverside Christian Church|37.7020|-97.3567|||Wichita|KS
+n358636636|Riverside Christian Church|37.7020|-97.3567||1001 N Litchfield St|Wichita|KS|67203|(316) 263-0900|http://www.riversidedisciples.org/
 n358636650|Our Lady of Guadalupe Roman Catholic Church|37.6753|-97.3320|catholic||Wichita|KS
 n358636661|Central Community Church of God|37.6722|-97.3375|pentecostal||Wichita|KS
 n358636663|Clark Street Church of Christ|37.6558|-97.3392|churchofchrist||Wichita|KS
@@ -160,301 +160,775 @@ n358636673|South Glenn Church of God|37.6453|-97.3620|pentecostal||Wichita|KS
 n358636675|Harry Street Church of God|37.6664|-97.3553|pentecostal||Wichita|KS
 n358636680|Bible Christian Church|37.6489|-97.3228|||Wichita|KS
 n358636682|Fundamental Church of God|37.6731|-97.3114|pentecostal||Wichita|KS
-n358636684|Saint Margaret Mary Roman Catholic Church|37.6448|-97.3228|catholic||Wichita|KS
+n358636684|Saint Margaret Mary Roman Catholic Church|37.6448|-97.3228|catholic|2701 S Pattie St|Wichita|KS|67216|(316) 262-1821|http://www.smmwichita.com/
 n358636689|Holy Savior Roman Catholic Church|37.7092|-97.3021|catholic|3000 East 13th Street North|Wichita|KS|67214|(316) 682-8712|https://holy-savior.org/
 n358636695|First Mennonite Brethren Church|37.7147|-97.3823|mennonite||Wichita|KS
 n358636705|Rolling Hills Church of God|37.6792|-97.4531|pentecostal||Wichita|KS
 n358636710|Saint Elizabeth Ann Seton Church|37.6778|-97.4631|||Wichita|KS
 n358636713|Saint Matthias Episcopal Church|37.6900|-97.4487|episcopal||Wichita|KS
 n358636722|Westlink Baptist Church|37.6949|-97.4495|baptist|720 North Westlink Avenue|Wichita|KS|67212
-n358636729|Town West Baptist Church|37.7191|-97.4622|baptist||Wichita|KS
+n358636729|Town West Baptist Church|37.7191|-97.4622|baptist|2000 N Maize Rd|Wichita|KS|67212|(316) 722-8947|http://www.westtownebaptist.com
 n358636733|Olivet Church of the Nazarene|37.6806|-97.4448|nazarene||Wichita|KS
-n358636744|Bethel Baptist Church|37.6880|-97.3867|baptist||Wichita|KS
+n358636744|Bethel Baptist Church|37.6880|-97.3867|baptist|3600 West 2nd St N|Wichita|KS|67203|(316) 943-1392|https://www.bethelbaptistwichita.org
 n358636746|Salem Missionary Baptist Church|37.6942|-97.3962|baptist||Wichita|KS
 n358636749|Orchard Valley Christian Church|37.6936|-97.4006|||Wichita|KS
-n358636752|Calvary Apostolic Pentecostal United Church|37.7017|-97.3762|pentecostal||Wichita|KS
+n358636752|Calvary Apostolic Pentecostal United Church|37.7017|-97.3762|pentecostal|909 N St Paul St|Wichita|KS|67203|(316) 267-5875
 n358636755|Heartland Baptist Church|37.7058|-97.4262|baptist||Wichita|KS
 n358636757|Memory Lane Baptist Church|37.7045|-97.3920|baptist||Wichita|KS
-n358636763|Antioch Christian Church|37.7121|-97.3870|||Wichita|KS|||http://www.antioch-wichita.org/
-n358636791|Countryside Christian Church|37.6580|-97.2457|||Wichita|KS
-n358636818|Grace Community Baptist Church|37.6979|-97.2234|baptist||Minneha|KS
+n358636763|Antioch Christian Church|37.7121|-97.3870||3741 W 15th St N|Wichita|KS|67203|(316) 943-2784|http://www.antioch-wichita.org/
+n358636791|Countryside Christian Church|37.6580|-97.2457||1919 S Rock Rd|Wichita|KS|67207|(316) 686-7206|http://countrysidechristian.com/
+n358636818|Grace Community Baptist Church|37.6979|-97.2234|baptist|9736 E Chamberlin St|Minneha|KS|67206|(954) 673-6252|https://www.wkbc.co.kr/
 n358636999|Oaklawn Place Baptist Church|37.6058|-97.2848|baptist||Wichita|KS
 n358637002|Bel Aire Church of the Nazarene|37.7653|-97.2712|nazarene||Bel Aire|KS
-n358637003|Church of the Resurrection|37.7728|-97.2623|||Bel Aire|KS
+n358637003|Church of the Resurrection|37.7728|-97.2623||4910 N Woodlawn Blvd|Bel Aire|KS|67220|(316) 744-2776|http://www.resurrectionwichita.com
 n358637006|Town and Country Christian Church|37.7514|-97.2725|||Bel Aire|KS
-n358637008|Church of the Resurrection|37.7527|-97.2744|||Bel Aire|KS
-n358637011|Christ Lutheran Church|37.7808|-97.2981|lutheran||Park City|KS
-n358637013|Grace Church of the Nazarene|37.7817|-97.3525|nazarene||Park City|KS
-n358637014|Riverview Baptist Church|37.7817|-97.3484|baptist||Park City|KS
+n358637008|Church of the Resurrection|37.7527|-97.2744||5318 37th St E|Bel Aire|KS|67220|(316) 619-4681
+n358637011|Christ Lutheran Church|37.7808|-97.2981|lutheran|5356 N Hillside St|Park City|KS|67219|(316) 744-1242|http://christ-lutheran.org/
+n358637013|Grace Church of the Nazarene|37.7817|-97.3525|nazarene|1024 West 53rd St N|Park City|KS|67204|(316) 838-1774|http://ksnazarene.org/
+n358637014|Riverview Baptist Church|37.7817|-97.3484|baptist|844 W 53rd St N|Park City|KS|67204|(316) 838-4861
 n358637019|Good Shepherd Lutheran Church|37.6070|-97.2356|lutheran||Derby|KS
-n358637022|Arkansas Valley Christian Church|37.6247|-97.3166||3865 South Hydraulic Avenue|Wichita|KS|67216
+n358637022|Arkansas Valley Christian Church|37.6247|-97.3166||3865 South Hydraulic Avenue|Wichita|KS|67216|(316) 641-9317
 n358637026|South Seneca Church of Christ|37.6139|-97.3523|churchofchrist||Wichita|KS
-n358637037|Harmony Baptist Church|37.6061|-97.3165|baptist|4907 South Hydraulic Avenue|Wichita|KS|67216
-n358637039|Glenville Bible Baptist Church|37.6113|-97.3516|baptist||Haysville|KS
-n358642067|Rose Hill Church|37.5789|-97.1323|||Rose Hill|KS
-n358642750|Halstead Baptist Church|37.9997|-97.5134|baptist||Halstead|KS
-n358642775|Bentley United Methodist Church|37.8864|-97.5164|methodist||Bentley|KS
+n358637037|Harmony Baptist Church|37.6061|-97.3165|baptist|4907 South Hydraulic Avenue|Wichita|KS|67216|(316) 522-5516|https://www.sbc.net/
+n358637039|Glenville Bible Baptist Church|37.6113|-97.3516|baptist|4604 S Seneca St|Haysville|KS|67217|(316) 524-6801|http://www.glenvillechurch.com
+n358642067|Rose Hill Church|37.5789|-97.1323|nondenom|1410 N Main St|Rose Hill|KS|67133|(316) 776-2272|http://rosehillbiblechurch.org/
+n358642750|Halstead Baptist Church|37.9997|-97.5134|baptist|525 Harvey St|Halstead|KS|67056|(316) 835-2840|http://www.halsteadbaptist.com/
+n358642775|Bentley United Methodist Church|37.8864|-97.5164|methodist|128 N Wichita St|Bentley|KS|67016|(316) 796-1566
 n358647066|Wesley United Methodist Church|37.7223|-97.3429|methodist||Wichita|KS
-n358647077|Clearwater Evangelical Free Church|37.5113|-97.4953|||Clearwater|KS
-n358647091|Church of the Nazarene|37.5044|-97.4999|nazarene||Clearwater|KS
-n358647158|Greater Pentecostal Church of God in Christ|37.6972|-97.3216|pentecostal||Wichita|KS
+n358647077|Clearwater Evangelical Free Church|37.5113|-97.4953||450 N 4th St|Clearwater|KS|67026|(620) 584-2367|http://www.clearwaterefree.com/
+n358647091|Church of the Nazarene|37.5044|-97.4999|nazarene|529 E Ross Ave|Clearwater|KS|67026|(620) 584-2452|http://www.nazarene.org
+n358647158|Greater Pentecostal Church of God in Christ|37.6972|-97.3216|pentecostal|730 N Cleveland St|Wichita|KS|67214|(316) 262-7155|http://gpcogic.org/
 n358647161|New Dimensions of Christ Church|37.6973|-97.3177|||Wichita|KS
 n358647169|St. George Orthodox Christian Cathedral|37.7081|-97.2500|orthodox|7515 East 13th Street North|Wichita|KS|67206|(316) 636-4676|https://www.stgeorgecathedral.net/|Tu-Th 18:45-19:30; Sa 18:00-18:45; Su 10:00-11:45
-n358647193|Church of the Savior|37.6991|-97.3519|||Wichita|KS
+n358647193|Church of the Savior|37.6991|-97.3519||875 N Spaulding Ave|Wichita|KS|67203|(316) 263-2391|http://cotsks.com
 n358647209|Grace United Methodist Church|37.6750|-97.3339|methodist||Wichita|KS
-n358647218|Resurrection Lutheran Church|37.5655|-97.3872|lutheran|3850 West 71st Street South|Haysville|KS|67060
-n358647227|Haysville United Methodist Church|37.5637|-97.3448|methodist|601 East Grand Avenue|Haysville|KS|67060
-n358647228|First Christian Church of Haysville|37.5594|-97.3713|disciples||Haysville|KS
-n358647231|East Point Church of Christ|37.6979|-97.1905|churchofchrist||Minneha|KS
+n358647218|Resurrection Lutheran Church|37.5655|-97.3872|lutheran|3850 West 71st Street South|Haysville|KS|67060|(316) 522-1091|http://www.rxluth.com/
+n358647227|Haysville United Methodist Church|37.5637|-97.3448|methodist|601 East Grand Avenue|Haysville|KS|67060|(316) 524-4162|http://www.haysvilleumc.org/
+n358647228|First Christian Church of Haysville|37.5594|-97.3713|disciples|7465 S Meridian St|Haysville|KS|67060|(316) 524-5884|http://www.fcchaysville.org/
+n358647231|East Point Church of Christ|37.6979|-97.1905|churchofchrist|747 N 127th St E|Minneha|KS|67206|(316) 684-3723|http://www.epcofc.org/
 n358647236|Countryside Pentecostal Holiness Church|37.7233|-97.4969|pentecostal||Wichita|KS
-n358647241|Valley Center Christian Church|37.8384|-97.3522|||Valley Center|KS
-n358647406|Kechi United Methodist Church|37.7955|-97.2841|methodist||Park City|KS
-n358647427|Saint Michaels Catholic Church|37.4741|-97.2371|catholic||Mulvane|KS
-n358647509|First Baptist Church|37.6595|-97.5760|baptist||Goddard|KS
-n358647532|Clearwater United Methodist Church|37.5052|-97.5003|methodist||Clearwater|KS
-n358647535|Park City Baptist Church|37.7953|-97.3215|baptist||Park City|KS
-n358647542|Viola Presbyterian Church|37.4829|-97.6455|presbyterian||Viola|KS
+n358647241|Valley Center Christian Church|37.8384|-97.3522||1801 E 5th St|Valley Center|KS|67147|(316) 755-1233|http://www.vccks.org/
+n358647406|Kechi United Methodist Church|37.7955|-97.2841|methodist|4533 East 61st St N|Park City|KS|67067|(316) 744-1221|https://www.kechiumc.org/
+n358647427|Saint Michaels Catholic Church|37.4741|-97.2371|catholic|525 E Main St|Mulvane|KS|67110|(316) 777-4221|http://stmichaelmulvane.org/
+n358647509|First Baptist Church|37.6595|-97.5760|baptist|124 W 2nd Ave|Goddard|KS|67052|(316) 794-2985|http://www.firstb.org
+n358647532|Clearwater United Methodist Church|37.5052|-97.5003|methodist|130 N 1st St|Clearwater|KS|67026|(620) 584-2456|https://clearwaterumc.com/
+n358647535|Park City Baptist Church|37.7953|-97.3215|baptist|1301 East 61st St N|Park City|KS|67219|(316) 744-1152|http://www.parkcityks.com
+n358647542|Viola Presbyterian Church|37.4829|-97.6455|presbyterian|304 S Grice St|Viola|KS|67149|(620) 584-6652|http://violapresbyterianchurch.org/
 n358647558|Faith United Church|37.6940|-97.3119|||Wichita|KS
 n358647579|Park City Church of the Nazarene|37.7963|-97.3126|nazarene||Park City|KS
-n358647611|Pleasant Grove Missionary Baptist Church|37.7209|-97.3390|baptist||Wichita|KS
-n358647613|Bibleway Community of Faith Church|37.7211|-97.3437|||Wichita|KS
+n358647611|Pleasant Grove Missionary Baptist Church|37.7209|-97.3390|baptist|2104 N Wellington Pl|Wichita|KS|67203|(316) 262-3509
+n358647613|Bibleway Community of Faith Church|37.7211|-97.3437||2105 N Jackson Ave|Wichita|KS|67203|(316) 263-0828|http://www.bcof.org/
 n358647620|MercyHill Church|37.6122|-97.3661||2110 West 45th Street South|Wichita|KS|67217
-n358647658|Park City Christian Church|37.7964|-97.3101|||Park City|KS
-n358647674|Garden Plain Community Church|37.6551|-97.6793|nondenom||Garden Plain|KS
-n358647675|Sacred Heart Catholic Church|37.7800|-97.5415|catholic||Colwich|KS
+n358647658|Park City Christian Church|37.7964|-97.3101||2230 E 61st St N|Park City|KS|67219|(316) 744-0493
+n358647674|Garden Plain Community Church|37.6551|-97.6793|nondenom|230 Section Line Rd|Garden Plain|KS|67050|(913) 271-2690|http://gardenplaincommunitychurch.com/
+n358647675|Sacred Heart Catholic Church|37.7800|-97.5415|catholic|311 S 5th St|Colwich|KS|67030|(316) 796-1224|http://sacredheartcolwich.org/
 n358647682|Brotherhood Presbyterian Church|37.7084|-97.3084|presbyterian|2328 East 13th Street North|Wichita|KS|67214|(316) 263-5360|http://bpcusa.yolasite.com/
 n358647684|Reach Out Ministries Baptist Church|37.6510|-97.3428|baptist||Wichita|KS
-n358647698|Church of God|37.7288|-97.3087|pentecostal||Wichita|KS
-n358647721|Saint Anthonys of Padua Catholic Church|37.6589|-97.6844|catholic|607 North Main Street|Garden Plain|KS|67050
+n358647698|Church of God|37.7288|-97.3087|pentecostal|2509 N Grove St|Wichita|KS|67219|(316) 267-9582|http://www.churchofgodeveninglight.com
+n358647721|Saint Anthonys of Padua Catholic Church|37.6589|-97.6844|catholic|607 North Main Street|Garden Plain|KS|67050|(316) 531-2252|http://www.parishesonline.com/find/st-anthony-of-padua-church-67050
 n358647727|Zion Outpost Church|37.7978|-97.3098|||Park City|KS
-n358647730|Wichita Heights Baptist Church|37.7996|-97.3168|baptist||Park City|KS
-n358647737|Randall Road Baptist Church|37.8029|-97.3127|baptist||Park City|KS
-n358647838|Mulvane Christian Church|37.4734|-97.2424|||Mulvane|KS
-n358647878|Harvest Chapel Community Church|37.5930|-97.3513|nondenom|1011 West 55th Street South|Wichita|KS|67217
-n358647890|First Baptist Church|37.4848|-97.2436|baptist|1020 North 2nd Avenue|Mulvane|KS|67110
+n358647730|Wichita Heights Baptist Church|37.7996|-97.3168|baptist|6400 N Hydraulic Ave|Park City|KS|67219|(316) 744-0823
+n358647737|Randall Road Baptist Church|37.8029|-97.3127|baptist|6556 N Randall Dr|Park City|KS|67219
+n358647838|Mulvane Christian Church|37.4734|-97.2424||223 S 4th Ave|Mulvane|KS|67110|(316) 777-1116|http://mulvanechristian.org/
+n358647878|Harvest Chapel Community Church|37.5930|-97.3513|nondenom|1011 West 55th Street South|Wichita|KS|67217|(316) 522-8065|http://www.wichitahop.com/
+n358647890|First Baptist Church|37.4848|-97.2436|baptist|1020 North 2nd Avenue|Mulvane|KS|67110|(316) 777-1147|http://www.fbcmulvane.com/
 n358647915|New Beginnings Baptist Church|37.7025|-97.3192|baptist||Wichita|KS
 n358647917|Calvary Presbyterian Church|37.7156|-97.3377|presbyterian||Wichita|KS
 n358647952|Living Word Christian Church|37.4730|-97.2418|||Mulvane|KS
 n358647956|Goddard Community Church|37.6655|-97.4670|nondenom||Wichita|KS
-n358647959|Faith Lutheran Church|37.5417|-97.2662|lutheran||Derby|KS
-n358647965|Mulvane United Methodist Church|37.4746|-97.2412|methodist||Mulvane|KS
-n358647966|Northwest Christian Church|37.7240|-97.4681|||Wichita|KS
-n358647978|Mulvane First Church of the Nazarene|37.4806|-97.2455|nazarene||Mulvane|KS
+n358647959|Faith Lutheran Church|37.5417|-97.2662|lutheran|214 S Derby Ave|Derby|KS|67037|(316) 788-1715|http://www.flcderby.com/
+n358647965|Mulvane United Methodist Church|37.4746|-97.2412|methodist|107 S Central Ave|Mulvane|KS|67110|(316) 777-0125|http://www.mulvaneumc.com/
+n358647966|Northwest Christian Church|37.7240|-97.4681||10850 W 21st St N|Wichita|KS|67205|(316) 721-2659|http://www.northwestchristianchurch.com
+n358647978|Mulvane First Church of the Nazarene|37.4806|-97.2455|nazarene|110 W Collier St|Mulvane|KS|67110|(316) 777-1486|http://www.nazarene.org
 n358647984|Orchard Community Church|37.5658|-97.3390|nondenom||Haysville|KS
 n358648014|Lord of Life Lutheran Church|37.7083|-97.4720|lutheran||Wichita|KS
 n358648028|Evangelical Assembly of God|37.7238|-97.4755|pentecostal|11444 West 21st Street North|Wichita|KS|67205|(316) 749-1111|https://evangelwichita.org/|Su 10:00; We 19:00
 n358648037|Church of God Seventh Day|37.7036|-97.3313|adventist||Wichita|KS
-n358648040|Viola Baptist Church|37.4829|-97.6426|baptist||Viola|KS
+n358648040|Viola Baptist Church|37.4829|-97.6426|baptist|105 Grice St|Viola|KS|67149|(316) 210-9689|http://violabaptist.org/
 n358648061|El Mesias United Methodist Church|37.7042|-97.3250|methodist||Wichita|KS
-n358648064|Greater Mount Zion Baptist Church|37.6714|-97.3372|baptist||Wichita|KS
-n358648073|Morning Chapel Baptist Church|37.7068|-97.3235|baptist||Wichita|KS
-n358648086|Heritage Baptist Church|37.7084|-97.4980|baptist||Wichita|KS
+n358648064|Greater Mount Zion Baptist Church|37.6714|-97.3372|baptist|1201 S Market St|Wichita|KS|67211|(316) 263-7623|http://mzbc.org
+n358648073|Morning Chapel Baptist Church|37.7068|-97.3235|baptist|1317 N Indiana Ave|Wichita|KS|67214|(316) 262-7185
+n358648086|Heritage Baptist Church|37.7084|-97.4980|baptist|13500 W 13th St N|Wichita|KS|67235|(316) 729-2700
 n358648432|East Evangelical Free Church|37.6642|-97.1674||14725 East Harry Street|Wichita|KS|67230
-n358648444|Saint Mark United Methodist Church|37.7109|-97.3008|methodist||Wichita|KS
-n358648592|Martinson Avenue Christian Church|37.6645|-97.3565|||Wichita|KS
-n358648652|Greater Mispah Baptist Church|37.7050|-97.3167|baptist||Wichita|KS
-n358648671|Church of Christ of Madison Avenue|37.7149|-97.3102|churchofchrist||Wichita|KS
+n358648444|Saint Mark United Methodist Church|37.7109|-97.3008|methodist|1525 N Lorraine Ave|Wichita|KS|67214|(316) 681-2214|http://www.saintmarkumc.com/
+n358648592|Martinson Avenue Christian Church|37.6645|-97.3565||1653 S Martinson St|Wichita|KS|67213|(316) 262-4125|http://members.cox.net/macc_Doc
+n358648652|Greater Mispah Baptist Church|37.7050|-97.3167|baptist|1701 E 11th St N|Wichita|KS|67214|(316) 260-9111
+n358648671|Church of Christ of Madison Avenue|37.7149|-97.3102|churchofchrist|1740 N Madison Ave|Wichita|KS|67214|(316) 265-0583
 n358648678|Saint Luke Presbyterian Church|37.6604|-97.3259|presbyterian||Wichita|KS
 n358648696|True Church of the First Born|37.6590|-97.3409|||Wichita|KS
-n358648808|Saint Cecilia Church|37.5649|-97.3730|catholic|1830 West Grand Avenue|Haysville|KS|67060
-n358648818|Saint Marks Catholic Church|37.7364|-97.5637|catholic||Colwich|KS
+n358648808|Saint Cecilia Church|37.5649|-97.3730|catholic|1830 West Grand Avenue|Haysville|KS|67060|(316) 522-7514|http://stceciliachurch.org
+n358648818|Saint Marks Catholic Church|37.7364|-97.5637|catholic|19230 W 29th St N|Colwich|KS|67030|(316) 796-1604|http://www.stmarkcolwich.org
 n358648828|Central Christian Church|37.7367|-97.2434|||Bel Aire|KS
-n358648846|Goddard Methodist Church|37.6597|-97.5733|methodist||Goddard|KS
-n358648866|Church of Christ of Mulvane|37.4730|-97.2418|churchofchrist|302 South 4th Avenue|Mulvane|KS|67110||https://www.mulvanechurch.com/|Su 11:00
-n358648881|First Baptist Church|37.5050|-97.5029|baptist||Clearwater|KS
+n358648846|Goddard Methodist Church|37.6597|-97.5733|methodist|300 N Cedar St|Goddard|KS|67052|(316) 794-2207|http://www.thegoddardchurch.org/
+n358648866|Church of Christ of Mulvane|37.4730|-97.2418|churchofchrist|302 South 4th Avenue|Mulvane|KS|67110|(316) 777-1913|https://www.mulvanechurch.com/|Su 11:00
+n358648881|First Baptist Church|37.5050|-97.5029|baptist|306 Ross Ave|Clearwater|KS|67026|(620) 584-2058|http://www.fbcclearwater.org/
 n358648890|Mulvane Brethren Church|37.4726|-97.2406|mennonite||Mulvane|KS
-n358648946|The River Valley Community Church|37.5091|-97.4972|nondenom||Clearwater|KS
+n358648946|The River Valley Community Church|37.5091|-97.4972|nondenom|321 N 4th St|Clearwater|KS|67026|(620) 584-6708|http://www.riverks.com/
 n358648949|Heartland Church of Christ|37.6776|-97.5301|churchofchrist||Goddard|KS
-n358648968|Metro East Baptist Church|37.6893|-97.1727|baptist|333 North 143rd Street East|Wichita|KS|67230|||Su 09:15,10:45
+n358648968|Metro East Baptist Church|37.6893|-97.1727|baptist|333 North 143rd Street East|Wichita|KS|67230|(316) 733-5088|http://metroeastbaptist.com/christmasatmetro|Su 09:15,10:45
 n3744145137|Spiritual Life Center|37.7680|-97.2550|catholic|7100 East 45th Street North|Bel Aire|KS|67226|(316) 744-0167|https://www.slcwichita.org/
 n4935860221|First Baptist Church|37.0625|-97.0371|baptist|220 East Central Avenue|Arkansas City|KS|67005|(620) 442-3510|https://www.fbcarkcity.com/
 n515438037|The Foundry Christian Church|37.6709|-97.2003||11801 East Lincoln Street|Wichita|KS|67207
 n5565502146|Reformation Lutheran Church|37.7081|-97.2489|lutheran|7601 East 13th Street North|Wichita|KS|67206|(316) 634-0586|http://www.reformation-lutheran.org/
-n5676351402|Winfield Church of Christ|37.2374|-97.0241|churchofchrist|1113 Country Club Road|Winfield|KS|67156
-n634338882|Furley United Methodist Church|37.8800|-97.2109|methodist||Park City|KS
+n5676351402|Winfield Church of Christ|37.2374|-97.0241|churchofchrist|1113 Country Club Road|Winfield|KS|67156|(620) 221-9465|http://www.winfield-church.com/
+n634338882|Furley United Methodist Church|37.8800|-97.2109|methodist||Park City|KS||(316) 744-0318|http://furleyumc.org
 n7511585681|Pathway Church Westlink|37.7195|-97.4649|nondenom|2001 North Maize Road|Wichita|KS|67212|||Sa 17:00; Su 09:00,10:30
-n761251397|Hope Community Church|37.7221|-97.1147|nondenom||Andover|KS
-n761252891|Woodland Lakes Community Church|37.6737|-97.2061|nondenom|770 South Greenwich Road|Wichita|KS|67207
+n761251397|Hope Community Church|37.7221|-97.1147|nondenom|1831 E 21st St|Andover|KS|67002|(316) 858-9100|https://welcome2hope.churchcenter.com/registrations/events/3813377
+n761252891|Woodland Lakes Community Church|37.6737|-97.2061|nondenom|770 South Greenwich Road|Wichita|KS|67207|(316) 682-9522|http://www.woodlandlakescc.com/
 n761253419|Maranatha Worship Center|37.6728|-97.2247|pentecostal|888 South Webb Road|Wichita|KS|67207|(316) 685-1202
-n761343776|Newspring Church|37.7251|-97.1965|||Minneha|KS
-n761343850|Church of the Magdalen|37.7244|-97.1920|||Minneha|KS
+n761343776|Newspring Church|37.7251|-97.1965||12200 E 21st St N|Minneha|KS|67206|(316) 630-8500|http://www.newspring.org/
+n761343850|Church of the Magdalen|37.7244|-97.1920|catholic|12626 E 21st St N|Minneha|KS|67206|(316) 634-2315|https://magdalenwichita.com
 n7769844744|Word Of Life wolm.org|37.6376|-97.3506||928 West 31st Street South|Wichita|KS|67217
 n810776686|Saint Anthony Church|37.2670|-97.3959|catholic|201 North B Street|Wellington|KS|67152|(620) 326-2522|https://stanthonychurchwellington.org/
-r18771451|Ascension Lutheran Church|37.6971|-97.4431|lutheran|842 North Tyler Road|Wichita|KS|67212||https://www.ascension-lcms.org/
-r19566401|West Evangelical Free Church|37.7040|-97.4634||1161 North Maize Road|Wichita|KS|67212||https://westefc.org/
-r19626746|Country Acres Baptist Church|37.7024|-97.4451|baptist|8810 West 10th Street North|Wichita|KS|67212||https://www.cabcwichita.com/
-r5970504|East Heights United Methodist Church|37.6854|-97.2846|methodist||Eastborough|KS
-w1067997265|Saint Elizabeth Ann Seton Catholic Church|37.6913|-97.4815|catholic|645 North 119th Street West|Wichita|KS|67235|||Sa 17:30 "Sunday Masses"; Su 07:30,09:00,11:00,12:30,18:00 "Sunday masses"; Mo-Fr 06:30,08:00 "Daily masses"; Sa 08:00 "Daily masses"
+o100216294351376|Onward Church|37.7129|-97.2514||1544 N Governeour Rd|Wichita|KS|67206||http://www.onward.church/
+o100226689514442|Connect Church Wichita|37.7300|-97.2803||2512 N Oliver St|Wichita|KS|67220|(316) 302-5657|http://www.newlifewichita.com/
+o100850311899806|Temple Baptist Church|37.6711|-97.2003|baptist|11801 E Lincoln St|Wichita|KS|67207|(316) 348-0260|http://tbcwichita.com/
+o101804585553286|Church of Christ|37.3990|-97.2721|churchofchrist|932 N Foulk Dr|Belle Plaine|KS|67013|(620) 488-2417|http://www.churches-of-christ.net
+o103020501294704|Friendship Baptist Church|37.6493|-97.3113|baptist|2209 E Pawnee St|Wichita|KS|67211|(316) 263-0269|http://fbcwichita.org/
+o104754117300244|Iglesia De Milagros|37.6568|-97.2996||3115 E Mount Vernon St|Wichita|KS|67211|(316) 461-4498||||es
+o106304278478264|New Life Fellowship Church|37.0613|-97.0362||124 S B St|Arkansas City|KS|67005
+o106368481660220|Gracerevolutionchurch.net|37.6728|-97.2799||812 S Oliver Ave|Wichita|KS|67218|(316) 990-5819|http://gracerevolutionchurch.net
+o106561116034870|Iglesia Cristo Vive|37.7229|-97.3566||1620 W 21st St N|Wichita|KS|67203|(316) 832-0606|http://www.cristovive.org/|||es
+o106897245939173|Central English Congregation|37.7369|-97.2665||6007 East 29th St N|Wichita|KS|67220|(316) 652-7000
+o10697043521422|Milton United Methodist Church|37.4574|-97.7696|methodist|1378 N Argonia Rd|Milton|KS|67106|(620) 478-2668|http://www.umc.org
+o107166080543831|Udall Church of the Nazarene|37.3864|-97.1181|nazarene|208 S Church St|Udall|KS|67146|(620) 782-3683|http://www.nazarene.org/
+o108082125773242|28:19 Ministries Ark City|37.0519|-97.0342||1002 S D St|Arkansas City|KS|67005|(620) 660-9839
+o108933917506360|Break Through Ministries|37.7224|-97.3077|||Wichita|KS|67260|(316) 927-3930
+o109199286284774|Christ Life Ministries|37.6907|-97.4003||4907 W St Louis St|Wichita|KS|67212|(316) 259-9265|http://christpeople.church/christkids
+o109834889747017|SouthLife Church|37.5932|-97.3512||1011 W 55th St S|Wichita|KS|67217|(316) 235-1551|https://southlifechurch.org/
+o11014998929639|Harvest Community Church|37.7240|-97.4393|nondenom|8340 W 21st St N|Wichita|KS|67205|(316) 729-9736|http://www.wichitaharvest.com
+o110272545515801|Heartland Friends Meeting|37.6659|-97.5098|quaker|14505 W Sandwedge Cir|Wichita|KS|67235|(316) 239-4711|https://www.greatplainsyearlymeeting.org/heartlandfriends
+o11091140159903|The Bridge Church|37.7044|-97.2796||1156 N Oliver Ave|Wichita|KS|67208|(316) 512-1413|http://www.thebridgewichita.com
+o111197964532507|Iglesia Pentecostes|37.0498|-97.0391|pentecostal|1107 S Summit St|Arkansas City|KS|67005|(417) 294-7269||||es
+o111513654274337|Presbytery of Southern Kansas|37.7236|-97.4126||8918 W 21st St N|Wichita|KS|67205
+o113080476104624|College Hill United Methodist Church|37.6886|-97.3018|methodist|2930 E 1st St N|Wichita|KS|67214|(316) 683-4643|http://www.collegehillumc.org/
+o113642836127627|Planeview Church of God In Christ|37.6452|-97.2950|pentecostal|2701 S Vassar Ct|Wichita|KS|67210|(316) 681-2453|https://planeview-church-of-god-in-christ.hub.biz/
+o11367779493724|Redemption Church|37.7498|-97.4278||3631 N Ridge Rd|Wichita|KS|67205
+o1138031922206|Norwich Christian Church|37.4565|-97.8494|methodist|339 S Main St|Norwich|KS|67118|(620) 478-2677|https://www.facebook.com/share/1FuphqqsDP/
+o113907112373763|Jesus Life Church|37.6933|-97.3026||2903 E Central Ave # 2|Wichita|KS|67214|(316) 218-5325|https://jesuslifechurch.net
+o113975980376194|FCCWichita|37.7157|-97.3816|nondenom|1750 N Gow St|Wichita|KS|67203|(316) 946-9671|http://www.fccwichita.org/
+o114110767041275|Bethany Revival Center|37.7225|-97.3429||427 W 21st St N|Wichita|KS|67203|(316) 269-1555|http://bethanyrevival.com/
+o114235600687605|Christ's Missionary Church|37.0469|-97.0295||1326 S G St|Arkansas City|KS|67005|(620) 660-5669|http://violetsvictorianchristianteaguild.com/
+o114323273329665|Journey Church|37.7525|-97.4583||3810 N Walker Ave|Maize|KS|67101|(316) 644-1735|http://journeychurchmaize.org
+o114553437554378|Unity of Wichita|37.6796|-97.4648||10616 W Maple St Ste 100|Wichita|KS|67209|(316) 682-7511|https://linktr.ee/unityofwichita
+o114640270852088|Praise Assembly of God Church|37.5324|-97.2451|pentecostal|1125 S Rock Rd|Derby|KS|67037|(316) 788-5523|http://www.rockofpraise.org
+o115142021953534|First Baptist Church Annex|37.3974|-97.2766|baptist|801 N Logan St|Belle Plaine|KS|67013|(620) 488-3333|https://fbcbp.com
+o115895257483453|Haven United Methodist Church|37.9031|-97.7829|methodist|201 N Kansas St|Haven|KS|67543|(620) 465-3838|http://www.umc.org
+o116796951753907|First United Methodist Church Valley Center|37.8390|-97.3729|methodist|560 N Park Ave|Valley Center|KS|67147|(316) 755-1112|http://www.fumcvc.org/
+o116886449516377|Restoration Church Wichita|37.6323|-97.3561||1408 W 34th St S|Wichita|KS|67217|(316) 313-2019|https://linktr.ee/restorationchurchwichitaks
+o117160612883209|Liberty Hall Church|37.7035|-97.3137||2023 E Chisholm St|Wichita|KS|67214|(316) 806-5178
+o117167652416198|New Hope Christian Church|37.6665|-97.3015||1400 S George Washington Dr|Wichita|KS|67211|(316) 262-3425|http://www.newhopeccwichita.org/
+o117411868844607|Holy Cross Lutheran Church|37.6971|-97.2063|lutheran|600 N Greenwich Rd|Wichita|KS|67206|(316) 684-5201|https://HolyCrossLutheran.net/
+o118228598311719|First Church of the Nazarene|37.0843|-97.0525|nazarene|1928 N 11th St|Arkansas City|KS|67005|(620) 446-0409|http://nazarene.org
+o118265679778525|St Andrews Lutheran Church|37.7298|-97.3786|lutheran|2555 N Hyacinth Ln|Wichita|KS|67204|(316) 838-0944|http://standrewswichita.org/
+o118660894273716|Iglesia Monte Calvario|37.6574|-97.3649||2000 W Jewell St|Wichita|KS|67213|||||es
+o11965824518589|TAAG Church|37.6650|-97.5801||20700 W Kellogg Ave|Goddard|KS|67052|(316) 794-7994|http://taag.church/
+o120034924262847|Hope Church|37.0377|-97.6081||424 N Market St|Caldwell|KS|67022|(316) 684-4006|http://www.hopekansas.church/
+o121972657167490|Seventh Day Adventist Church|37.2709|-97.3985|adventist|121 W 11th St|Wellington|KS|67152|(620) 326-2732|https://www.adventist.org
+o122145351296561|Amani Community Church|37.6567|-97.2704|nondenom|5701 E Mt Vernon St|Wichita|KS|67218
+o12226354113412|Mercy Hill Church|37.6121|-97.3661||2110 W 45th St S|Wichita|KS|67217|(316) 974-3967|http://www.mercyhillchurchks.com/
+o122512146023374|FellowshipChurch|37.5558|-97.1343|baptist|400 S Rose Hill Rd|Rose Hill|KS|67133|(316) 747-9001|https://www.fcrosehill.com/
+o122622678645110|Foundry Christian Church|37.6786|-97.2573||6809 E Kellogg Dr S|Wichita|KS|67207|(316) 681-3990|http://www.thewichitafoundry.com/
+o123049504038073|Triumphant Faith Center|37.6027|-97.3524||5103 S Seneca St|Wichita|KS|67217|(316) 522-2204|http://www.tfaithcenter.org/
+o123264940567299|Greater St Mary's Baptist Church|37.7155|-97.3180|baptist|1648 E 17th St N|Wichita|KS|67214|(316) 265-2044
+o123322730053742|Calvary Baptist Church|37.8355|-97.3810|baptist|320 N Sheridan Ave|Valley Center|KS|67147|(316) 755-2343|http://www.calvaryvc.org/
+o123714237002759|Vima Church|37.6916|-97.3311||9112 E Central Ave|Wichita|KS|67206|(316) 285-0521|http://vima.church/
+o12392427863342|Grace Chapel|37.6662|-97.3565||1302 W Harry St|Wichita|KS|67213|(316) 263-1306
+o12420388833134|Maize United Methodist Church|37.7738|-97.4664|methodist|208 E Academy Ave|Maize|KS|67101|(316) 722-0413|http://www.maizeumc.com/
+o124273974590831|Mt Vernon Presbyterian Church|37.6578|-97.2925|presbyterian|3700 E Mount Vernon St|Wichita|KS|67218|(316) 683-7535|http://www.mtvernonpresby.org
+o124482245997414|Phat an temple|37.6246|-97.3889||3854 S West St|Wichita|KS|67217|(316) 522-0385
+o124556295535069|Calvary United Methodist Church|37.7312|-97.2456|methodist|2525 N Rock Rd|Wichita|KS|67226|(316) 683-3913|http://www.calvarywichita.org/
+o124748787850457|Bethel Life Center|37.6274|-97.3746||3777 S Meridian Ave|Wichita|KS|67217|(316) 522-7148|http://blcwichita.com/
+o125285016899761|Harbor Church|37.6888|-97.4415||571 S Tyler Rd|Wichita|KS|67209||http://www.harborchurch.live/
+o125930576269928|H2O Church TV|37.7959|-97.0041||304 Main St|Towanda|KS|67144|(316) 536-6161|http://www.h2ochurch.tv/
+o126221664337163|The 316 Church|37.6657|-97.2663||6000 E Harry St|Wichita|KS|67218|(316) 302-4613|http://www.the316church.com/
+o126508161782995|Church of God|37.0251|-97.6073|pentecostal|14 W 7TH Ave|Caldwell|KS|67022|(620) 845-2248|http://www.caldwellkansas.com/content/local-churches&ved=0ahUKEwjOy8TSvffSAhVI2IMKHcm5A5YQ_UUIBDAB&usg=AFQjCNFhK_WoyUTIdMFXcQ3eskAIT68AYw&sig2=A3EuQYmxSDKRctKNN7QXMw
+o127225866254995|Primera Iglesia Bautista Fundamental De Wichita|37.6709|-97.3552|baptist|1127 S Dodge Ave|Wichita|KS|67213|(316) 794-6217|https://pibfwichita.com|||es
+o127765641171920|First Baptist Church|37.3883|-97.1156|baptist|207 E Lewis St|Udall|KS|67146|(620) 782-3429|https://first-baptist-church-of-udall-ks.hub.biz
+o128037990276392|Templo de Alabanza y Adoracion|37.7510|-97.3458||3713 N Arkansas Ave|Wichita|KS|67204|(316) 304-2042|http://www.templodealabanzayadoracion.com/|||es
+o129022563330705|Faith Church|37.8355|-97.3663||325 N Emporia Ave|Valley Center|KS|67147|(316) 755-0687|https://linktr.ee/faithchurchvc
+o129126753289689|Rising Star Baptist Church|37.6442|-97.2958|baptist|3401 Roseberry Ct|Wichita|KS|67210|(316) 685-4122
+o129294616541349|Embrace Grace at Rose Hill Christian Church|37.5620|-97.1345||314 N Rose Hill Rd|Rose Hill|KS|67133|(757) 828-9987|https://embracegrace.com/
+o130315680115603|Vima Church|37.6948|-97.2314||9112 E Central Ave|Wichita|KS|67206|(316) 285-0521|http://vima.church
+o131235226845299|Todas Las Naciones Church of the Nazarene|37.6770|-97.4447|nazarene|421 S Tyler Rd|Wichita|KS|67209|(316) 612-2158
+o13198773726908|New Life Chapel First Foursquare Church|37.3949|-97.1190|pentecostal|2654 58th Dr|Udall|KS|67146|(620) 782-3793|http://www.nlcworship.org
+o13229943794007|Iglesia Cristiana Nueva Jerusalen|37.6629|-97.3352||1650 S Broadway St|Wichita|KS|67211|(316) 686-0089|http://www.yellowpages.com/wichita-ks/iglesia-cristiana-nueva-jerusalem|||es
+o132418708628523|Iglesia Cristiana Pentecostal Peniel|37.6409|-97.3178|pentecostal|2841 S Hydraulic Ave|Wichita|KS|67216|(256) 417-1302|http://www.iglesiapeniel.net/|||es
+o133326180424542|Wichita Korean Presbyterian Church|37.6751|-97.2428|presbyterian|8035 E Gilbert St|Wichita|KS|67207|(316) 652-9631||||ko
+o13354772719313|Beacon Community Church|37.6653|-97.5666|nondenom|810 Casado Rd|Goddard|KS|67052|(316) 794-2424
+o134545550470674|Pleasant Valley United Methodist|37.7344|-97.3618|methodist|1600 W 27th St N|Wichita|KS|67204|(316) 838-1600|http://pvumc.com/
+o135452979268421|Hope Christian Church|37.6629|-97.3355||1650 S Broadway|Wichita|KS|67211|(316) 648-0495|http://www.hope4wichita.org/
+o136940781736458|Central Christian Church|37.0349|-97.6081||206 N Market St|Caldwell|KS|67022|(620) 845-2413|http://www.ccccaldwell.com/
+o137900948003667|Iglesia Adventista Del Septimo Dia|37.6773|-97.2854|adventist|601 S Crestway St|Wichita|KS|67218|(316) 684-8329|http://iglesiaadventistadeuniondale.es.tl/|||es
+o138456139927662|United Methodist Church|37.0761|-97.8775|methodist|1200 Central Ave|Bluff City|KS|67018
+o138715808909503|Dellrose United Methodist Church|37.7103|-97.2809|methodist|1502 Dellrose|Wichita|KS|67208|(316) 684-5182|http://www.dellroseumc.org/
+o138771097689136|Berean Baptist Church|37.7057|-97.4072|baptist|1230 N Hoover Rd|Wichita|KS|67212|(316) 943-9551|http://www.bbcwichita.org/
+o139315836086942|South Rock Christian Church Powerhouse|37.5457|-97.2686||302 N Georgie Ave|Derby|KS|67037|(316) 788-5503|http://derbyfcc.org/
+o139643626716118|Calvary Baptist Church|37.6949|-97.3396|baptist|601 N Water St|Wichita|KS|67203||http://www.calvarybaptist.org/
+o140566184705467|Mosaic Life Church|37.6354|-97.3550||3245 S Exposition Ave|Wichita|KS|67217|(972) 333-2094|http://www.Mosaiclife.church/
+o142032381029687|Paradise Baptist Church|37.7153|-97.2843|baptist|4401 E 17th St N|Wichita|KS|67208|(316) 684-8313|https://www.paradisembcwichitaks.org/
+o143170134226918|Newman University - St. John's Chapel|37.6724|-97.3792||3100 W McCormick St|Wichita|KS|67213
+o143606515679014|Heart of Mercy Ministries|37.6933|-97.3096||2225 E Central Ave|Wichita|KS|67214|(661) 577-2779
+o143766077653892|Northside Bible Chapel|37.7967|-97.2841||4510 East 61st St N|Kechi|KS|67067|(316) 744-8089|http://www.northsidebiblechapel.org/
+o143864867485660|Kansas Communities Ministry|37.6985|-97.4439||920 N Tyler Rd|Wichita|KS|67212|(316) 264-8819|https://kansasnavs.org
+o144100938549213|Community Bible Chapel|37.7657|-97.2709||4551 Auburn St|Bel Aire|KS|67220|(918) 277-0939
+o144789500722152|Southwest Community Church|37.6364|-97.3738|nondenom|3214 S Edwards Ave|Wichita|KS|67217|(316) 943-8251
+o145134529176606|St Marks Church|37.7017|-97.2815||1018 Dellrose|Wichita|KS|67208|(316) 684-5597|http://www.smccogic.org/
+o145178808422824|City Church Assembly of God|37.7313|-97.3627|pentecostal|2634 N Amidon Ave|Wichita|KS|67204|(316) 618-7700|http://www.wichitacitychurch.com/
+o145379719560237|Innovo Vineyard Church|37.7514|-97.3218|nondenom|1441 E 37th St N|Wichita|KS|67219|(316) 765-1730|http://innovovineyard.com
+o145744665815942|Hope Bible Church of Wichita 2017|37.6577|-97.2674|nondenom|5920 E Mt Vernon St|Wichita|KS|67218|(316) 260-4676|http://www.hopewichita.com/
+o145904833948458|Central Avenue United Methodist Church|37.6948|-97.4008|methodist|4920 W Central Ave|Wichita|KS|67212|(316) 942-0330|http://www.umc.org
+o146379670226113|Tree of Life Church Inc|37.6645|-97.3299||702 E Harry St|Wichita|KS|67211|(316) 260-9330
+o146554828725609|First Salem Church|37.6704|-97.2985||952 S Hillside St|Wichita|KS|67211|(316) 683-7635|http://firstsalemchurch.net
+o147170503591733|Blessing Heights Church of God|37.0846|-97.0580|pentecostal|1529 W Radio Ln|Arkansas City|KS|67005|(620) 442-2940|http://blessingheights.com/
+o147208806636180|St. Anthony Catholic church of Wichita,KS|37.7513|-97.4252|catholic||Wichita|KS
+o147419035651140|Wichita United Church of Christ|37.6359|-97.2751|ucc|5200 E 31st St S|Wichita|KS|67210|(316) 685-4451|http://www.wichitaucc.org/
+o147901893029839|Grace Believers Apostolic Church|37.6937|-97.3110|pentecostal|2116 E Central Ave|Wichita|KS|67214|(601) 720-5213|https://brand.site/gracebelieversapostolicchurch
+o148620937025045|New Beginnings Church of God in Christ|37.7242|-97.2798|pentecostal|4911 E 21st St N|Wichita|KS|67208
+o148912124053292|Resurrection Community Church|37.6756|-97.3318|nondenom|944 S|Wichita|KS|67211|(316) 202-8490|http://resurrectioncc.net/
+o14928028574498|Wichita Indian United Methodist Church|37.7043|-97.3716|methodist|1111 N Meridian Ave|Wichita|KS|67203|(316) 351-7515|http://umc.org/
+o149390960855042|Prairie Hills Southern Baptist Church|37.6803|-97.0512|baptist|9959 SW Pampas Rd|Augusta|KS|67010|(316) 347-7422|http://www.prairiehillssbc.com/
+o149452211633997|Northside Church of Christ|37.7655|-97.3728|churchofchrist|4545 N Meridian Ave|Wichita|KS|67204|(316) 838-5200|http://www.northsidecoc.org/
+o149806337831297|Antioch Wichita|37.6828|-97.3048||255 S Estelle St|Wichita|KS|67211|(316) 425-5654|https://linktr.ee/antiochwichita
+o150025593610453|GraceFirst Church|37.6642|-97.1672||14725 E Harry St|Wichita|KS|67230|(316) 733-5058|http://www.GraceFirst.church/
+o150464705212898|Church of the Nazarene|37.7060|-97.3118|nazarene|1245 N Ash Ave|Wichita|KS|67214|(316) 267-9854|http://www.nazarene.org
+o151275778967608|Missionary Baptist Church|37.0928|-97.0384|baptist|210 E Windsor Rd|Arkansas City|KS|67005|(620) 307-6741|http://www.arkcitymbc.org
+o151411962228012|Southeast Asian Baptist Church|37.6392|-97.2985|baptist|2938 S Hillside St|Wichita|KS|67216|(316) 612-1201
+o154313287681574|River Community Church|37.7216|-97.2798|nondenom|2130 N Oliver Ave|Wichita|KS|67208|(316) 652-9601|https://www.rivercc.org/
+o154444888932357|Restoration Minisries Church|37.7199|-97.3354||2022 N Broadway Ave|Wichita|KS|67214|(316) 269-2029|https://www.rmcks.org
+o15640460795370|Zaik Church|37.6729|-97.2248||888 S Webb Rd|Wichita|KS|67207|(316) 685-1203|https://linktr.ee/zaikchurch
+o156614965046303|Calvary Bible Church|37.6823|-97.3503|nondenom|220 S Handley St|Wichita|KS|67213|(316) 263-4582|http://www.calvarybiblechurch.org
+o156740108602908|N' Step Ministries|37.6628|-97.5300||16171 W US Highway 54|Goddard|KS|67052
+o158249453729092|Victory Community of Faith|37.6500|-97.3253||1016 E Pawnee St|Wichita|KS|67211|(316) 612-0485|http://www.victorychurchwichita.com/
+o160022903450602|Catholic Diocese|37.7132|-97.4607|catholic|1640 N Maize Rd|Wichita|KS|67212|(316) 729-5803|http://www.catholicdioceseofwichita.org
+o160359313538534|Mount Gilead Missionary Baptist Church|37.7302|-97.2980|baptist|2601 N Holyoke St|Wichita|KS|67220|(316) 651-5585|http://www.mtgileadwichita.com/
+o161115556397471|The Well|37.5578|-97.2728||200 W Greenway St B|Derby|KS|67037|(316) 295-4210|http://www.TheWellWC.church/
+o161773891706466|Beacon of Hope Missionary Baptist Church|37.7077|-97.3157|baptist|1357 N Minneapolis St|Wichita|KS|67214|(316) 351-5775
+o162527242982146|Soul's Harbor Pentecostal Church|37.7309|-97.3718|pentecostal|2601 N Meridian Ave|Wichita|KS|67204|(316) 838-5390|http://soulsharborwichita.org/
+o163222704890300|Iglesia Cristiana Rey De Reyes|37.7155|-97.3377||106 E 17th St N|Wichita|KS|67214|(316) 260-5454|http://www.youtube.com/@Reydereyes2016|||es
+o16352345281775|United Methodist Church|37.3853|-97.1188|methodist|305 S Church St|Udall|KS|67146|(620) 782-3310|http://evansvilleumc.org
+o164231594573159|Iglesia Bautista Lincoln - Wichita|37.6717|-97.2465|baptist|780 S Longfellow St|Wichita|KS|67207|(316) 768-1881|http://lincolnbaptistchurchks.com/|||es
+o165699253933519|Dunamis Church|37.2463|-97.0967||16805 31st Rd|Winfield|KS|67156|(620) 221-6655
+o1658227497670|Westside Bible Chapel|37.6940|-97.4817||12050 W Central Ave|Wichita|KS|67235|(316) 721-3649|http://www.westsidebiblechapel.net
+o166451157064838|Unity ICT YFM|37.7224|-97.2800||2160 N Oliver St|Wichita|KS|67208|(316) 682-7511|https://unityofwichita.org/
+o166645303452393|Berean Assembly Wichita Ks|37.6259|-97.3544||1215 W Carey Ln|Wichita|KS|67217|(316) 393-6315|http://www.bereanassembly.org/
+o166861760894508|Grace Assembly|37.6992|-97.3756||796 N St Paul St|Wichita|KS|67203|(316) 942-5468|http://graceassembly.com
+o166938927097654|Celebration Baptist Church|37.7016|-97.2548|baptist|7202 E 9th St N|Wichita|KS|67206|(316) 684-2030|http://www.celebrationbaptist.org/
+o166944214105013|Christian Science Church, Wichita|37.6859|-97.2840||4501 E Douglas Ave|Wichita|KS|67218|(316) 684-3121|http://www.christiansciencewichita.com/
+o169477305771612|Lao International Church|37.6665|-97.3012||1400 S George Washington Dr|Wichita|KS|67211
+o16977559320854|The Place Of Worship Church|37.6832|-97.3561||128 S Martinson St|Wichita|KS|67213
+o169908649431052|Iglesia Cristiana Encuentro con Cristo|37.7091|-97.3836||3440 W 13th St N|Wichita|KS|67203|(316) 209-5851|https://www.encuentroconcristowichita.com/|||es
+o170230783561882|Faith Baptist Church|37.6935|-97.1397|baptist|417 W Central Ave|Andover|KS|67002|(316) 733-5207|https://www.youtube.com/channel/UCeEOI7EV7uehxhTlxSUIhDg
+o171639879692882|Calvary's Rock|37.6460|-97.3714||2661 S Meridian Ave|Wichita|KS|67217|(316) 943-1155|http://calvarysrock.org
+o171932948613336|New Hope Community Church|37.8322|-97.3729|nondenom|109 W Main St|Valley Center|KS|67147|(316) 613-9560
+o172489351136356|Christian Family Ministries|37.6138|-97.3517||4502 S Seneca St|Wichita|KS|67217|(316) 522-6957|http://cfmwichita.com/
+o17252375649129|First MB Church|37.7241|-97.4364||8000 W 21st St N|Wichita|KS|67205|(316) 722-5885|http://firstmbchurch.org
+o173307157048017|Spoken Word Tabernacle|37.6895|-97.3920||4200 W 3rd St N|Wichita|KS|67212|(316) 945-7095|http://www.spokenwordtabernacle.com/
+o174427068904595|Corbin Country Church|37.1243|-97.5435||1126 S Robin Rd|Caldwell|KS|67022|(620) 863-2412
+o174519281924197|Glorious Bible Church|37.7021|-97.3903|nondenom|1001 N West St|Wichita|KS|67203|(316) 943-6200|http://www.gloriousbiblechurch.com/
+o175018384703368|Wichita South Seventh-day Adventist Church|37.6453|-97.3488|adventist|820 W 27th St S|Wichita|KS|67217|(316) 264-2665|http://www.WichitaAdventist.org/
+o17556039112831|South Haven Baptist Church|37.0493|-97.3997|baptist|100 Frederick St|South Haven|KS|67140|(620) 892-5806|http://www.southhavenbaptistchurch.org/
+o175831121338736|Wichita, KS, Evening Community Lighthouse|37.7314|-97.3625||2634 N Amidon Ave|Wichita|KS|67204|(316) 806-1915|http://www.aglow.org
+o17627465270664|The Seed Church|37.6847|-97.2993||147 S Hillside St|Wichita|KS|67211||http://theseedchurch.org/
+o176417355643208|New Testament Christian Church|37.6538|-97.3369||2153 S Market St|Wichita|KS|67211|(316) 518-0450|http://www.myntcc.org/wichitaks
+o176568059596527|Legacy Worship Center|37.6262|-97.3812||3310 W MacArthur Rd|Wichita|KS|67217|(316) 352-7143
+o177574121021794|Iglesia Pentecostal Unida Hispana de Wichita|37.6575|-97.3521|pentecostal|2042 S Seneca St|Wichita|KS|67213|(316) 204-5625|https://goo.gl/cvKg2X|||es
+o17760781985240|North Woodlawn Baptist Church|37.5615|-97.2625|baptist|1409 N Woodlawn Blvd|Derby|KS|67037|(316) 788-3729|http://www.northwoodlawnbaptist.org/
+o177985195913439|El Camino City Church|37.6687|-97.3714||1325 S Meridian Ave|Wichita|KS|67213|(316) 871-0838
+o178564909198765|Open Door Church of God in Christ|37.6921|-97.4500|pentecostal|560 N Peterson Ave|Wichita|KS|67212|(316) 722-2912|http://odcfwichita.wixsite.com/odcf
+o178782536774211|Wheatland Mission Church|37.6738|-97.3055||2618 E Morris St|Wichita|KS|67211|(316) 992-1540|http://wheatlandmission.com/
+o180080062721179|first baptist church|37.5641|-97.2717|baptist|1525 N Buckner St|Derby|KS|67037
+o181542778823114|West Side Christian Church|37.6835|-97.3622||1819 W Douglas Ave|Wichita|KS|67213|(316) 263-5269
+o182154890049214|Breakthrough Community Church|37.6576|-97.3534|nondenom|2023 S Seneca St|Wichita|KS|67213|(316) 300-8987|http://disciples.org/congregation/listing/breakthrough-community-church-1/claim
+o183078074817858|Grace Connections Church|37.8351|-97.3742||300 N Ash Ave|Valley Center|KS|67147|(316) 755-1855|http://www.journeyofgrace.info/
+o183298986113036|Cornerstone Church of God|37.6476|-97.3616|pentecostal|2706 S Glenn Ave|Wichita|KS|67217|(316) 265-4904|https://www.netministries.org/see/churches.exe/ch10651
+o184209908355671|First Christian Church of Sedgwick|37.9180|-97.4256|disciples|514 N Franklin Ave #8834|Sedgwick|KS|67135|(316) 772-0211|https://fccsedgwick.church/
+o184310217497495|Westside Church of Christ|37.6082|-97.3725|churchofchrist|2626 W 47th St S|Wichita|KS|67217|(316) 524-1611|http://cocwestside.com/
+o185673936924318|Trinity Temple Church Of God In Christ|37.6589|-97.3138|pentecostal|1901 S Kansas St|Wichita|KS|67211|(918) 852-4752
+o18576110897095|Compassion Church Wichita|37.7372|-97.4841||12000 West 29th St N|Maize|KS|67223||http://www.compassionict.cc/
+o186192857694369|Grace Presbyterian Church|37.6873|-97.2778|presbyterian|5002 E Douglas Ave|Wichita|KS|67208|(316) 684-5215|http://www.mygpc.org
+o186649813869868|Chisholm Trail Church of Christ|37.7519|-97.2694|churchofchrist|5833 E 37th St N|Wichita|KS|67220|(316) 683-1313|http://www.chisholmtrailcofc.org/
+o186990190905552|St. Joseph Catholic Church|37.3930|-97.6424|catholic|217 N 6th St|Conway Springs|KS|67031|(620) 456-2276|https://stjoecs.org/about-us/contact-us
+o187414268305846|United Methodist Church|37.4580|-97.8430|methodist|207 Morningside|Norwich|KS|67118|(620) 478-2462|http://www.umc.org/
+o188031211915942|The District Church Delano|37.6888|-97.3362|||Wichita|KS
+o188087570094590|Wichita Chinese Church|37.7188|-97.2631||1825 N Woodlawn St|Wichita|KS|67208|(316) 681-0664|https://sites.google.com/view/wichitacc/|||zh
+o188104619260802|New life Church|37.6946|-97.2752||5221 E Elm St|Wichita|KS|67208|(316) 682-0637
+o188471732913529|Haysville Christian Church|37.5652|-97.3684||1306 W Grand Ave|Haysville|KS|67060|(316) 524-5000|https://haysvillechristianchurch.org/
+o188904869876835|Mary Immaculate Church|37.6605|-97.3262|catholic|1800 S Washington Ave|Wichita|KS|67211|(316) 425-6095|http://www.sspx.org
+o18906344981642|Iglesia Biblica Gracia y Verdad|37.6701|-97.3206||1248 S Lulu St|Wichita|KS|67211|(316) 295-0192||||es
+o189348454915759|Iglesia casa de Dios|37.6478|-97.3706||2540 S Meridian Ave|Wichita|KS|67217|||||es
+o189713773640894|Refuge Church|37.7240|-97.4681||10850 W 21st St N|Wichita|KS|67205|(316) 721-2659|http://www.refugewichita.com/
+o190353029750106|Crossroads Baptist Church|37.6935|-97.2045|baptist|11441 E Central Ave|Wichita|KS|67206|(316) 204-3024|https://www.cbc-ks.church/
+o190916954316317|Trinity Covenant Church|37.6820|-97.2092||11010 E Kellogg Ave|Wichita|KS|67207||http://trinitycovenantict.com/
+o191631925308014|LifePoint Church|37.8282|-97.3703||400 S Abilene Ave|Valley Center|KS|67147|(316) 755-2331|http://www.lpcag.org/
+o191784880910583|Totus Tuus|37.6920|-97.3354|catholic|400 N Broadway St|Wichita|KS|67202|(316) 269-3940|http://totustuus.church/
+o192886915966321|Turning Point Apostolic Center|37.0788|-97.0517|pentecostal|1014 W Kansas Ave|Arkansas City|KS|67005
+o193332331599968|Iglesia Cristiana Refugio Adulam|37.7278|-97.3450||2455 N Arkansas Ave|Wichita|KS|67204|(316) 831-9090|https://www.refugioadulam.org|||es
+o194001469475184|Christ Lutheran Church|37.7354|-97.3170|lutheran|5356 N Hillside Ave|Wichita|KS|67219|(316) 744-1242|http://www.christ-lutheran.org
+o194295867677716|New Hope Full Gospel Church|37.7451|-97.3383|pentecostal|3401 N Park Pl|Wichita|KS|67204|(316) 838-3518
+o194757316815417|Ephesians MT COGIC|37.7086|-97.2754|pentecostal|1404 N Pinecrest St|Wichita|KS|67208|(316) 686-1010
+o195597140948676|First Baptist Church|37.5193|-97.0181|baptist|107 S Maple|Douglass|KS|67039|(316) 746-2929|https://subsplash.com/u/-DM67TC/give
+o195701423248931|Gospel Mission Church of Wichita Ks|37.7117|-97.3106|||Wichita|KS
+o196610902087249|Church of God In Christ|37.0689|-97.0466|pentecostal|611 N 6th St|Arkansas City|KS|67005|(620) 442-1830|https://www.givelify.com/donate/MjI3NzE=/donation/amount
+o197103315417968|Rock United Methodist Church|37.4417|-97.0056|methodist|201 Strong|Rock|KS|67131|(316) 308-5030
+o197604084491703|St. Paul University Parish at Wichita State|37.7161|-97.2912|catholic|1810 N Roosevelt St|Wichita|KS|67208|(316) 684-6896|http://www.stpaulwsu.com/
+o197844925803524|Wichita Grace Global Methodist Church|37.6543|-97.2252|methodist|2130 S Webb Rd|Wichita|KS|67207|(816) 518-8267|http://www.wkgmc.org/
+o197907143414070|Indian Hills Church of the Nazarene|37.7118|-97.3638|nazarene|1555 N McLean Blvd|Wichita|KS|67203|(316) 943-6021|http://indianhillsnaz.org/
+o198315242541868|Radiant Church Wichita|37.6374|-97.2994||3033 S Hillside St|Wichita|KS|67216|(316) 512-1707|http://www.radiantchurchwichita.com/
+o198370380514220|Argonia Friends Church|37.2670|-97.7615|quaker|202 N Pine St|Argonia|KS|67004|(620) 435-6622|http://www.argoniafriends.org/
+o199025546204934|True Life Church|37.6147|-97.4066||4400 S Hoover Rd|Wichita|KS|67215|(316) 708-2126|http://www.experiencetlc.com
+o200738946037886|Evangel Presbyterian Church|37.6649|-97.5015|presbyterian|1545 S 135th St W|Wichita|KS|67235|(316) 942-5882|http://youtube.com/@EvangelPresWichita
+o201380430611359|Vietnamese Metropolitan Baptist Church|37.6703|-97.2987|baptist|952 S Hillside St|Wichita|KS|67211|||||vi
+o201697486394259|Landmark Christian Church|37.6926|-97.1367|||Andover|KS||(316) 708-7368
+o203119931854145|Greater Faith Ministries|37.6818|-97.3537||302 S Dodge Ave|Wichita|KS|67213|(316) 264-3320|https://greater-faith-ministries-ks.hub.biz/
+o203449467526632|Westside Freewill Baptist Church|37.6284|-97.3810|baptist|3310 W MacArthur Rd|Wichita|KS|67217|(316) 524-8283|http://www.westsidefwbc.com
+o20538432875567|St John's Lutheran Church|37.2703|-97.4109|lutheran|1031 Mission Rd|Wellington|KS|67152|(620) 326-3089|https://www.stjohnknits.com
+o20540415098174|Mount Olive Missionary Baptist Church|37.7060|-97.3164|baptist|1270 N Kansas St|Wichita|KS|67214|(316) 260-2243
+o207002389333585|Douglass United Methodist Church|37.5181|-97.0133|methodist|204 S Willow St|Douglass|KS|67039|(316) 747-3134|https://www.douglassumc.com/
+o207157796805288|Onechurch|37.5447|-97.2671||201 N Derby Ave|Derby|KS|67037|(316) 788-3734|https://aviatorchurch.com
+o209983650233524|Praise Chapel Wichita|37.6650|-97.2562||6808 E Harry St|Wichita|KS|67207|(316) 204-7533|https://praisechapelwichita.org/
+o210329505845247|Charis Community Church|37.9550|-97.8661|nondenom|3605 E Long View Rd|Haven|KS|67543
+o210591977482890|Cornerstone Fellowship|37.7475|-97.3447||3520 N Arkansas Ave|Wichita|KS|67204|(316) 838-3542|http://www.cornerstonewichita.com/
+o210655031524526|Grace Assembly Of Jesus Christ Church|37.7025|-97.3191||1052 N New York Ave|Wichita|KS|67214|(316) 516-9867|http://www.graceassemblyofjesuschrist.org
+o210786044304471|First Christian Church (Disciples of Christ), Douglass, KS|37.5158|-97.0144|disciples|4th & Walnut|Douglass|KS|67039|(316) 746-2221|http://www.douglassfcc.com/
+o211039070059436|Iglesia Coraza De Dios|37.6646|-97.3221||1306 E Harry St|Wichita|KS|67211|||||es
+o211136188560257|Grace Communion Derby|37.5405|-97.2667||321 S Derby Ave|Derby|KS|67037|(316) 440-0889|https://www.gcderby.org
+o213236132812292|Wellington Church of Christ|37.2728|-97.4006|churchofchrist|217 W 13th St|Wellington|KS|67152|(620) 326-7511|http://wellingtonchurchofchrist.com/
+o213311983279387|Pilgrim Rest Baptist Church|37.0680|-97.0455|baptist|525 N 5th St|Arkansas City|KS|67005|(602) 258-0831|http://pilgrimrestbh.org
+o213381832773420|Clearwater Church of Christ|37.5130|-97.5003|churchofchrist|13900 W Diagonal Rd|Clearwater|KS|67026|(620) 584-6301|http://www.cwchurchofchrist.com/
+o213773921566388|Canaan Community Church|37.6644|-97.3708|nondenom|1650 S Meridian Ave Ste 4|Wichita|KS|67213|(785) 783-0495|http://kansascanaan.org/about-us/
+o21434485358541|Andover Church of Christ|37.7000|-97.1350|churchofchrist|802 N Andover Rd|Andover|KS|67002|(316) 733-0933|http://andoverchurchofchrist.net
+o215730841217277|Cross of Glory Lutheran Church|37.5295|-97.2452|lutheran|1315 S Rock Rd|Derby|KS|67037|(316) 789-8200|http://www.cogderby.org
+o215970571747121|Victory Temple Outreach Ministries COGIC|37.7270|-97.2998|pentecostal|2459 N Hillside St|Wichita|KS|67219|(316) 512-9007
+o216303099615010|Pathway Church|37.8249|-97.3718||800 S Meridian Ave|Valley Center|KS|67147||http://pathwaychurch.com/valleycenter
+o216713256439028|Pilgrim Congregational Church|37.6653|-97.2668|ucc|6000 E Harry St|Wichita|KS|67218|(316) 685-4451|http://www.pilgrimuccwichita.org
+o216826131446912|Base Chapel|37.6332|-97.2503||53150 Kansas St|McConnell Air Force Base|KS|67221|(316) 759-3561|https://acceptiva.com/afcc
+o217172675238794|Haven Baptist Church|37.9031|-97.7773|baptist|502 E 4th St|Haven|KS|67543|(620) 560-3459|http://www.havenbaptist.church/
+o217347181635698|Tabernacle Bible Church|37.7158|-97.3038|nondenom|1817 N Volutsia|Wichita|KS|67214|(316) 681-3954|http://www.tabernaclebiblewichita.com/
+o217395722131998|Centre Point Church|37.9621|-97.1493||212 S Main St|Whitewater|KS|67154|(316) 799-1168|http://efcamidwest.org/
+o217582239493610|St. Rose Catholic Church|37.7179|-97.8447|catholic|4813 NE 150 Ave|Cheney|KS|67025|(316) 500-1940|https://strosemtvernon.com/strose
+o218761137075276|Milton Baptist Church|37.4320|-97.7719|baptist|1213 N Sycamore Rd|Milton|KS|67106|(620) 478-2486|https://milton-baptist-church.hub.biz/
+o2194045676852|Redeemer Church|37.6733|-97.3632||1900 W McCormick St|Wichita|KS|67213|(316) 264-8133
+o219682231656411|Joy Fellowship Church|37.2716|-97.4036||507 W 12th St|Wellington|KS|67152|(620) 326-2669
+o221668078187761|Prairie Trail Cowboy Church|37.5394|-97.3337||8552 S Broadway St|Haysville|KS|67060|(316) 260-5283|http://www.prairietrailcowboychurch.com/
+o221837467967441|Grace Hill Mennonite Church|37.9995|-97.0281|mennonite|10218 SE 12th St|Whitewater|KS|67154|(316) 799-2238|http://www.gracehillmc.org/
+o221926586492307|Garden Community Church|37.9976|-97.5076|nondenom|6520 N Halstead Rd|Halstead|KS|67107|(620) 327-4413|http://gardencommunitychurch.org/
+o222118797230199|Live Oaks Church|37.7258|-97.4082|nondenom|2301 N Hoover Rd|Wichita|KS|67205|(316) 773-4400|http://www.liveoaks.org/
+o222144139326732|True Light Church|37.6935|-97.4013||616 N Clara St|Wichita|KS|67212|(316) 942-6396
+o222401327653643|Hillside Christian Church|37.6871|-97.2386||8330 E Douglas Ave|Wichita|KS|67206|(316) 683-6577|http://www.hillsidecc.org/
+o223449394171098|First Presbyterian Church|37.0321|-97.6098|presbyterian|1 S Osage St|Caldwell|KS|67022|(620) 845-2244|http://blackwellpresbyterian.org
+o223533340556280|Great Grace Family Worship Center|37.0613|-97.0363||122 S B St|Arkansas City|KS|67005|(505) 610-5177
+o224569223497417|River Church|37.5659|-97.3390||1100 E Grand Ave|Haysville|KS|67060|(316) 524-4981
+o226604751662768|Praise Chapel Derby|37.5465|-97.2648||421 N Westview Dr|Derby|KS|67037
+o226963806000246|St. Joseph Catholic Church Ost Mt. Hope Kansas|37.6188|-97.3207|catholic|Mount Hope|Wichita|KS|67216
+o227237588497656|Arkansas City Spanish Seventh|37.0740|-97.0504||1027 N 9th St|Arkansas City|KS|67005|(620) 660-1348
+o227572497133482|IBC Student Ministries|37.6676|-97.3349||1415 S Topeka Ave|Wichita|KS|67211|(316) 262-1452|http://www.ibcwichita.com
+o228056573194902|Peck Church of Christ|37.4771|-97.3715|churchofchrist|1498 N C Rd|Peck|KS|67120|(316) 524-5002
+o228536409595016|Family Church|37.7225|-97.4250||7001 W 21st St N|Wichita|KS|67205|(316) 722-1252|http://www.familychurch.com/
+o229998944779137|Rock Christian Fellowship|37.7474|-97.2432||3500 N Rock Rd Bldg 500|Wichita|KS|67226|(316) 364-3774|https://rockchristianfellowship.churchcenter.com/home
+o230130238629116|Plains Church|37.2713|-97.7650||102 N Argonia Rd|Argonia|KS|67004|(620) 435-6744|http://www.plainschurch.org/
+o230156730767876|Kirk Of The Plains, Presbyterian Church In America|37.6926|-97.1365|presbyterian|127 W Central Ave Ste 1050|Andover|KS|67002|(316) 854-5200|https://kotp.org
+o231397576942408|Sisters of St. Joseph|37.6710|-97.2914|catholic|3700 E Lincoln St|Wichita|KS|67218|(316) 686-7171|http://www.csjoseph.org
+o231706483471395|Iglesia Apostolica Tierra Fertil|37.7475|-97.3446|pentecostal|3520 N Arkansas Ave|Wichita|KS|67204|(561) 758-8087||||es
+o231877343648377|Whole Truth Tabernacle Inc|37.7229|-97.3021||2932 E 21st St N|Wichita|KS|67214|(316) 686-1400
+o232259462382833|Solutio|37.7829|-97.5383|catholic|240 W Wichita Ave|Colwich|KS|67030|(888) 414-1031|http://www.SolutioSoftware.com/
+o232350462305223|Lakeside Church|37.7082|-97.4936||13100 W 13th St N|Wichita|KS|67235|(316) 729-0665|http://www.wol.org
+o232393066903002|Iglesia La Resurreccion|37.7258|-97.3385|pentecostal|2345 N Park Pl|Wichita|KS|67204|(316) 558-1230||||es
+o232546382256113|First Presbyterian Church|37.0592|-97.0405|presbyterian|321 S 1st St|Arkansas City|KS|67005|(620) 442-5700
+o23277611046390|RCCG VH Wichita|37.6639|-97.3702||1701 S Sedgwick St|Wichita|KS|67213|(316) 267-2673|http://rccgvhwichita.com/
+o233962436799694|Redeemer's Grace Church|37.6147|-97.4065||4400 S Hoover Rd|Wichita|KS|67215|(316) 530-7729|http://www.redeemersgracewichita.com/
+o23515051285668|First Pentecostal Church|37.6221|-97.3146|pentecostal|1755 E MacArthur Rd|Wichita|KS|67216|(316) 529-0600|http://www.fpcwichita.org
+o235433733931088|Upper Room Apostolic Church|37.7201|-97.3184|pentecostal|2036 N Pennsylvania Ave|Wichita|KS|67214|(316) 262-6053|https://youtube.com/playlist
+o235635368105198|Haven Church of Christ|37.9028|-97.7764|churchofchrist|111 N Salina St|Haven|KS|67543|(620) 465-2333|http://www.church-of-christ.org
+o235859801830164|Epic Church|37.6927|-97.2557||7011 E Central Ave|Wichita|KS|67206|(316) 239-1220|https://linktr.ee/epicchurchus
+o236097135522581|Wings As Eagles|37.2454|-97.0602||16921 51st Rd|Winfield|KS|67156|(620) 229-8393
+o238111990778143|Antiochian Orthodox Chancery|37.7118|-97.2628|orthodox|1559 N Woodlawn St|Wichita|KS|67208|(316) 687-3169|http://antiochianorthodoxchancery.placeweb.site
+o238522255746791|The Movement Church|37.6818|-97.3681||200 S St Clair St|Wichita|KS|67213|(316) 200-2382|http://themovementwichita.com/
+o239037234420279|Faith and Family|37.5782|-97.1519||16976 SW County Line Rd|Rose Hill|KS|67133|(316) 558-8458|http://www.faithandfamilywc.com/
+o23921716662872|St. Bartholomew's Episcopal Church|37.6436|-97.3581|episcopal|1511 W 27th St S|Wichita|KS|67217|(316) 941-4744|http://www.stbartholomew-episcopal.com/
+o239337033106862|Rivercrest Free Methodist Church|37.7044|-97.3170|methodist|1701 E 11th St N|Wichita|KS|67214|(316) 682-3855|https://rivercrestfmc.org/
+o239673910645498|Church In Wichita|37.6510|-97.2809||2311 S Oliver Ave|Wichita|KS|67218|(316) 685-4350|http://www.ebenezerwichitakansas.org/
+o24028401142007|Ministerio Internacional Renovados en Cristo|37.6373|-97.3544||1110 W 31st St S|Wichita|KS|67217|(316) 282-5794|https://www.renovadosencristo.org/|||es
+o241285834531945|Unity Temple Church of God in Christ|37.7113|-97.2985|pentecostal|1538 N Hillside St|Wichita|KS|67214|(316) 685-2556|https://unity-temple-church-of-god-in-christ-ks-2.hub.biz/
+o241343014408063|Freedom Bible Fellowship|37.7878|-97.1100|nondenom|270 W Henrie St|Benton|KS|67017|(316) 778-1510
+o2422409343812|St Mark's Presbyterian Church|37.5648|-97.3665|presbyterian|1200 W Grand Ave|Haysville|KS|67060|(316) 524-8015|http://st-mark-s-presbyterian-church.hub.biz/
+o242489021887631|Plymouth Congregational Church|37.9159|-97.4243|ucc|402 N Commercial Ave|Sedgwick|KS|67135|(316) 772-5895|https://www.plymouthucc.org
+o243723434950561|Moses John|37.7423|-97.3372||3233 N Market St|Wichita|KS|67219|(316) 832-9189
+o245908671029590|Aviator Church|37.5576|-97.2728||200 W Greenway St|Derby|KS|67037|(316) 252-1508|http://aviatorchurch.com
+o246943664316117|First Baptist Church of Caldwell|37.0344|-97.6085|baptist|123 N Market St|Caldwell|KS|67022|(620) 845-2713
+o247949212568411|Iglesia Cristiana Genesis|37.6354|-97.2944||3504 E 31st St S|Wichita|KS|67216|(316) 687-1147||||es
+o248702029728069|Iglesia Lluvias De Gracia|37.6586|-97.3645||2009 W May St|Wichita|KS|67213|(316) 303-7220||||es
+o249596839360911|Haysville Iglesia Del Nazareno Betel|37.5639|-97.3573||409 W Grand Ave|Haysville|KS|67060|(316) 524-8432|http://www.nazarene.org|||es
+o25007743929766|Norwich Methodist Church|37.4586|-97.8420|methodist|623 E Burns Ave|Norwich|KS|67118|(620) 478-2322|http://www.greatplainsumc.org
+o250563882066147|Mission Christian Church|37.6733|-97.4428||606 S Tyler Rd|Wichita|KS|67209|(316) 882-9046
+o251825695290370|Area51 Student Ministries|37.6805|-97.3208||1400 E Kellogg Dr N|Wichita|KS|67211|(316) 858-1400|http://www.areafiveone.org/
+o252050375515082|Iglesia vertical ict|37.6728|-97.2797||812 S Oliver St|Wichita|KS|67110|(316) 300-8767|https://iglesiaverticalict.com/|||es
+o252203406895099|Steps To Life|37.5981|-97.2308||9330 E Prairie Meadows Cir|Derby|KS|67037|(316) 788-5559|https://www.stepstolife.org
+o252964100425606|Murdock United Methodist Church|37.6119|-97.9309|methodist|2425 SE Murdock Ave|Murdock|KS|67111|(620) 297-3371
+o252977502439151|Arkansas City church of Christ|37.0916|-97.0385|churchofchrist|2700 N Summit St|Arkansas City|KS|67005|(620) 442-5442|http://www.church-of-christ.org
+o254457006546241|The Center Church|37.6478|-97.3705||2540 S Meridian Ave|Wichita|KS|67217|(316) 312-6989|http://www.foursquare.org/churches/32447
+o25462111850495|Northwest Free Methodist Church|37.7414|-97.4427|methodist|3224 N Tyler Rd|Wichita|KS|67205|(316) 722-3125|http://northwestfmc.org
+o254769328635749|Trinity Christian Center|37.7258|-97.3445||2356 N Arkansas Ave|Wichita|KS|67204|(316) 838-6800
+o25488695094085|First Church Wichita Kansas|37.6369|-97.3400||327 W 31st St S|Wichita|KS|67217|(580) 977-8500
+o255481160991459|Bible Christian Church|37.0905|-97.0500||2411 N 8th St|Arkansas City|KS|67005|(620) 442-1760|http://biblechristianchurch.org/
+o255646137918339|Living Word Outreach|37.6296|-97.3186||1513 E Galena St|Wichita|KS|67216|(316) 683-8641
+o256019288688269|Gospel Life Church|37.6831|-97.3562||128 S Martinson St|Wichita|KS|67213|(316) 308-4810|http://glcwichita.com/
+o256166385732808|Faith Lutheran Church – Derby|37.8814|-97.4560|lutheran|214 S Derby Ave|Derby|KS|67037|(316) 788-1715
+o256401344208140|Andover United Methodist Church|37.7116|-97.1355|methodist|1429 N Andover Rd|Andover|KS|67002|(316) 733-1644|http://www.andoverumc.com/
+o2567260747178|Woodridge Christian Church|37.7082|-97.1966||12111 E 13th St N|Wichita|KS|67206|(316) 688-5460|http://www.woodridgecc.org
+o257817168991730|Westwood Presbyterian Church|37.6791|-97.4358|presbyterian|8007 W Maple St|Wichita|KS|67209|(316) 722-3753|http://www.westwoodpc.org/
+o257841573395997|Shiloh Pentecostal Church|37.5645|-97.3454|pentecostal|554 E Grand Ave|Haysville|KS|67060|(316) 522-2366|http://www.spcks.com/
+o258514965661928|Eastside Cathedral of Praise|37.7369|-97.2674||5955 East 29th St N|Wichita|KS|67220|(316) 264-6253|http://www.ecopministries.org
+o258721303901941|Table Of Hope MCC|37.6846|-97.3156||156 S Kansas St|Wichita|KS|67211|(316) 267-1852|http://www.godlovesyouperiod.com/
+o259427752255498|Kingdom Harvest Church of Wichita|37.6709|-97.2004||11801 E Lincoln St|Wichita|KS|67207|(316) 685-5343|http://www.khcwichita.org
+o260094614726190|ROCK Christian Fellowship|37.7012|-97.3107||3500 N. Rock Rd. Bld:500 Wichita Ks. 67226|Wichita|KS|67226||https://rockchristianfellowship.churchcenter.com/home
+o261127099496820|Rock of Christ|37.7173|-97.3555|baptist|1406 W 18th St N|Wichita|KS|67203|(316) 768-7359|http://www.rockofchrist.com/
+o262009093333883|First Congregational Christian|37.7732|-97.4686|ucc|101 W Academy Ave|Maize|KS|67101|(316) 722-0193|http://www.maizecc.com
+o262467626800855|Chapel of the Sorrowful Mother|37.6999|-97.3320||929 N Saint Francis Ave|Wichita|KS|67214
+o262841316510004|The Spirit-Filled Church On The Way|37.6738|-97.2782||4909 E Morris St|Wichita|KS|67218
+o264264313918290|First Baptist Church|37.7701|-97.4694|baptist|627 S James Ave|Maize|KS|67101|(316) 722-0152|http://fbcmaize.org/
+o264335826164576|Exodus Church|37.6946|-97.1617||15200 E Central Ave|Wichita|KS|67230|(316) 364-4600|http://www.ExodusChurch.net/
+o264682458369426|First Presbyterian Church|37.2716|-97.4151|presbyterian|1419 Western Ave|Wellington|KS|67152|(620) 326-3581|http://websites.sumnercomm.net/~bwallace/
+o26587541500085|Kirk of the Plains|37.7909|-97.1071||309 Kansas St N|Benton|KS|67017|(316) 854-5200|https://KOTP.org/
+o266590536568706|Harvest Church|37.5602|-97.2749||230 W Fernell St|Derby|KS|67037|(316) 221-0206|https://www.harvestchurchks.com/
+o267682379639557|New Life Wichita|37.7362|-97.2779||5015 E 29th St N|Wichita|KS|67220
+o268207031139123|Great Plains Church|37.6761|-97.3771||2901 W Taft St|Wichita|KS|67213|(316) 942-8293|http://greatplainschurch.net/
+o270039777265485|Gloryland Missionary Bapt|37.6936|-97.3203|baptist|1510 E Central Ave|Wichita|KS|67214
+o270237507294195|Cross Road Church|37.6545|-97.4635||2139 S Maize Rd|Wichita|KS|67209|(316) 722-7011|http://www.crossroad.live/
+o270835787931895|Calvary Chapel West Wichita|37.6533|-97.4630|nondenom|2223 S Maize Rd|Wichita|KS|67209|(316) 882-6830
+o271597684311444|First Baptist Church|37.3900|-97.6449|baptist|101 8th St|Conway Springs|KS|67031|(620) 456-2815|http://fbcconwaysprings.com
+o272452641587120|First Baptist Church|37.5633|-97.3472|baptist|125 S Delos Ave|Haysville|KS|67060|(316) 524-4254|https://www.fbchaysville.org/
+o272827980319328|Mayfield Church Parsonage|37.2629|-97.5456||102 W Garfield Ave|Mayfield|KS|67103
+o272864236710391|Baha'i Faith|37.7440|-97.3638||3319 N Amidon Ave|Wichita|KS|67204|(316) 516-1274|https://Bahai-Faith.com
+o273262611200572|Udall Countryview Baptist Church|37.4037|-97.0985|baptist|3795 52nd Rd|Udall|KS|67146|(620) 782-3035
+o273456912499188|The Salvation Army Worship & Community Center|37.6600|-97.3670|salvation|1910 S Everett St|Wichita|KS|67213
+o273811240717655|In His Image Church - Outreach|37.0732|-97.0389|||Arkansas City|KS
+o273915045844205|True Life Church|37.6740|-97.4446||571 S Tyler Rd|Wichita|KS|67209|(316) 337-5966|http://www.experienceTLC.com/
+o274074629768953|First Free Will Baptist|37.2767|-97.4094|baptist|1219 N Plum St|Wellington|KS|67152|(620) 326-5521|http://www.wellingtonfwbc.com
+o275393701568589|Wichita West Hispanic Seventh-Day Adventist Church|37.6872|-97.3984|adventist|4715 W 2nd St N|Wichita|KS|67212|(316) 943-6939|http://wichitawestspanish22.adventistchurchconnect.org
+o276490658829754|Revival Way Mission Church|37.7615|-97.2292||9327 E 42nd St N|Wichita|KS|67226|(316) 636-5053
+o277040025146662|New Life Covenant Church|37.6836|-97.3621||1819 W Douglas Ave|Wichita|KS|67213|(316) 945-4878|http://www.newlifecovenant.org/
+o277837611845995|Zion Lutheran Church|37.2680|-97.7650|lutheran|101 E Cherry St|Argonia|KS|67004|(620) 435-6524
+o277894002717597|Potwin christianChurch|37.9395|-97.0177||224 Violet Ave|Potwin|KS|67123|(620) 752-3331|http://disciples.org/congregations/claiming-their-names
+o279527380594693|Chapel at Via Christi St Francis|37.6999|-97.3323||929 St Francis|Wichita|KS|67214||https://www.viachristi.org/blog/mass-celebrates-125th-anniversary...
+o279839063788225|Peace Lutheran Church, Andover|37.7230|-97.1390|lutheran|405 W 21st St|Andover|KS|67002|(316) 733-2633|http://www.peacelutheranandover.com/
+o280875064201286|Gospel Assembly Church|37.7608|-97.2800||4230 N Oliver St|Bel Aire|KS|67220|(316) 744-1913|https://www.chamberofcommerce.com/.../2192460-gospel-assembly-church
+o2862514843542|Brixwichita|37.7527|-97.3725||3811 N Meridian Cir|Wichita|KS|67204|(316) 655-4484|https://brixwichita.com
+o28750575191824|Faith Renewal Church|37.7189|-97.4623||2000 N Maize Rd|Wichita|KS|67212|(316) 722-8947|http://www.faithrenewalchurch.org/
+o28966206149480|Glorious Victory Worship Center|37.0646|-97.0395||107 W Walnut Ave|Arkansas City|KS|67005|(620) 442-4892
+o29500816616047|Jubilee Presbyterian Church|37.8603|-97.2808|presbyterian|9740 N Oliver St|Valley Center|KS|67147|(316) 744-0399|http://www.jubileepresbyterianchurch.org
+o29556507417744|Redeemer Lutheran Church|37.0625|-97.0426|lutheran|320 W Central Ave|Arkansas City|KS|67005|(620) 442-5240|http://www.rlcarkcity.com/
+o30561434016924|Church The Book Of Acts|37.6719|-97.3378|pentecostal|1144 S Main St|Wichita|KS|67213|(316) 303-9535
+o30662883737179|Anchor Church|37.6949|-97.3970||704 N Baehr St|Wichita|KS|67212|(316) 945-7411
+o30796272517316|Argonia United Methodist Church|37.2683|-97.7658|methodist|307 N Main St|Argonia|KS|67004|(620) 435-6431|http://www.ArgoniaUMC.com/
+o30814957958874|First Baptist Church|37.2648|-97.3998|baptist|201 W Lincoln Ave|Wellington|KS|67152|(620) 326-5964|https://www.abc-usa.org/
+o31370422540862|Perfect Peace Christian Church|37.6642|-97.3068||2533 E Harry St|Wichita|KS|67211|(316) 440-4588|http://thedecorcenter.com
+o31842718965481|Hillside Baptist Church|37.2871|-97.3960|baptist|2034 N B St|Wellington|KS|67152|(620) 326-8917|https://hbc-wellington.com/
+o32396693911003|Living Word Christian Center|37.7033|-97.3256||1121 N Wabash Ave|Wichita|KS|67214
+o32639188936658|Riverlawn Christian Church|37.7610|-97.3731||4243 N Meridian Ave|Wichita|KS|67204|(316) 838-9388|http://www.riverlawn.org/
+o33488352524767|Compass Church Wichita|37.7080|-97.3941||4415 W Zoo Blvd|Wichita|KS|67212|(316) 559-0940|http://www.compasschurchwichita.com/
+o35288281808274|St Mary Catholic Parish Church|37.5643|-97.2338|catholic|2300 E Meadowlark Rd|Derby|KS|67037|(316) 788-5525|http://stmarysderby.com
+o35400651002212|Bethel Apostolic Church|37.6645|-97.3227|pentecostal|1224 E Harry St|Wichita|KS|67211|(316) 262-2520|https://local.yahoo.com/info-30617829-bethel-apostolic-church-wichita
+o35539142873231|House of Faith Ministries|37.6782|-97.3741||545 S Edwards St|Wichita|KS|67213|(316) 945-5090|https://www.mapquest.com/us/kansas/business-wichita/house-of-faith...
+o35552234246832|Christ Centered Worship Center|37.7962|-97.3099||2230 East 61st St N|Park City|KS|67219|(316) 744-0259
+o35898392563631|Mennonite Church of the Servant|37.7264|-97.3495|mennonite|2401 N Woodland St|Wichita|KS|67204|(316) 260-9095
+o36421282994682|Iglesia de Jesucristo monte de los olivos|37.6643|-97.3066||2529 E Harry St|Wichita|KS|67211|(316) 559-4800||||es
+o37201406585031|Working Men Of Christ Ministry|37.6739|-97.3370||1017 S Market St|Wichita|KS|67201|(316) 440-0141|http://www.workingmenofchristministry.com
+o37349456089784|First Christian Church|37.5086|-97.5000|disciples|524 E Wood Ave|Clearwater|KS|67026|(620) 584-2458|https://www.clearwaterfcc.com/
+o37610542047461|Anchor of Hope Baptist Church|37.6730|-97.3686|baptist|2231 W McCormick St|Wichita|KS|67213|(316) 942-4202
+o38622058876961|St Mary's Catholic Church|37.7069|-97.6363|catholic|25741 W 13th St N|Garden Plain|KS|67050|(316) 531-2662|http://www.stmarynewton.org
+o38741642102427|Oatville Community Church|37.6253|-97.4071|nondenom|3814 S Hoover Rd|Wichita|KS|67215|(316) 390-3591|https://www.youtube.com/channel/UCLiIrzYVgwFD0rIEYQoGC5A
+o39033734626016|Pawnee Avenue Church of God|37.6494|-97.3060|pentecostal|2611 E Pawnee St|Wichita|KS|67211|(316) 683-5648|http://www.pacogfamily.com/
+o39462351377295|Harvest Baptist Church|37.2754|-97.4098|baptist|1022 N Plum St|Wellington|KS|67152|(620) 326-5331|https://wellingtonbaptisttemple.org/
+o39970867267212|Our Savior Lutheran Church, Mulvane, Kansas|37.4795|-97.2347|lutheran|503 SE Louis Dr|Mulvane|KS|67110|(316) 777-1691|http://oursaviorchurch.org
+o41640316719338|Breakthrough Community Church|37.7266|-97.2087|nondenom|1704 Oliver|Wichita|KS|67218
+o42362841745799|Cornerstone Christian Church|37.7513|-97.2722||5531 E 37th St N|Wichita|KS|67220|(316) 686-0208|http://www.cornerstoneict.church/
+o42645255868423|Calvary Chapel Fellowship|37.6848|-97.2430|nondenom|190 S Rock Rd|Wichita|KS|67207|(316) 688-1626|http://www.ccfwichita.com
+o43813371643804|Caldwell United Methodist Church|37.0326|-97.6086|methodist|100 W Central Ave|Caldwell|KS|67022|(620) 845-2616|http://www.caldwellumc.com/
+o43823184560449|United Methodist Church At The Well|37.7082|-97.4722|methodist|11215 W 13th St N|Wichita|KS|67212|(316) 640-1268|http://www.aldersgaterenew.org
+o44017142355900|Greater Harvest Tabernacle Christian Fellowship|37.6623|-97.3363||1700 S Market St|Wichita|KS|67211||https://greaterharvesttabcf.org/
+o44245139175387|Rose Hill Victory Fellowship Church|37.5560|-97.1314||326 E School St|Rose Hill|KS|67133|(316) 747-0027|http://www.victoryrosehill.com/
+o45734305802354|Victory Lutheran Church|37.7220|-97.1949|lutheran|12345 E 21st St N|Wichita|KS|67206||https://www.victoryict.com/
+o46163245951464|World Harvest Church|37.7063|-97.3000||1258 N Lorraine Ave|Wichita|KS|67214|(316) 687-6858
+o46546300602178|Greater New Testament Baptist Church|37.7165|-97.3175|baptist|1833 N Hydraulic St|Wichita|KS|67214|(316) 264-5001|http://netministries.org
+o46665570976265|District Church|37.6813|-97.3526||304 S Seneca St|Wichita|KS|67213|(316) 333-7716|http://www.districtchurchwichita.com/
+o46777067191217|Free Full Gospel|37.7028|-97.3135|pentecostal|2006 E 10th St N|Wichita|KS|67214|(316) 264-6953
+o47574614841900|Friendly Second Baptist Church|37.2644|-97.3963|baptist|206 E Lincoln Ave|Wellington|KS|67152|(620) 326-5167
+o48987935691523|Potwin United Methodist Church|37.9393|-97.0214|methodist|123 Anita St|Potwin|KS|67123|(620) 752-3656|http://fumcshelbyville.wordpress.com/
+o50031435757215|Calvary Temple Assembly of God|37.7968|-97.3153|pentecostal|6227 N Longmont St|Park City|KS|67219|(316) 323-2512|http://www.ag.org
+o50156031715874|Word of Life South|37.6518|-97.3123||2020 E Blake St|Wichita|KS|67211|(316) 838-9200|https://wolm.org/
+o50336538916701|Veritas Church|37.6445|-97.3623||2757 S Glenn Ave|Wichita|KS|67217|(316) 943-4283|http://www.veritaswichita.com/
+o53389004593490|St Peter Claver Complex|37.7050|-97.3232||1209 N Indiana Ave|Wichita|KS|67214|(316) 263-6780|http://www.cdowk.org
+o53417273551198|Impact Church|37.5727|-97.1358||1009 N Rose Hill Rd|Rose Hill|KS|67133|(316) 253-7822|http://impactrosehill.com
+o53450325673761|Free Church of the Living God|37.5900|-97.3525||5807 S Seneca St|Wichita|KS|67217
+o53521068935189|Rolling Hills Community Church|37.6794|-97.4419|nondenom|8605 W Maple St|Wichita|KS|67209|(316) 722-1251|http://www.rhcc.church/
+o54124988879540|St. Louis Catholic Church|37.6761|-97.9397|catholic|9820 NE 20th St|Murdock|KS|67111|(316) 500-1940
+o54485420312375|East Waterman Church of Christ|37.6827|-97.1995|churchofchrist|11921 E Waterman St|Wichita|KS|67207|(316) 682-3858|http://www.church-of-christ.org
+o54840637805150|Evidence Church|37.6636|-97.4706||11135 W Kellogg Dr|Wichita|KS|67209|(316) 364-4006|https://www.youtube.com/@evidencechurch1052
+o54982741440191|Wichita Oneighty|37.7833|-97.4649||5501 N Maize Rd|Maize|KS|67101|(316) 721-6688|http://www.WichitaOneighty.com/
+o56047342157159|Bridgeport Missionary Baptist Church|37.5847|-97.3714|baptist|6161 S Meridian Ave|Wichita|KS|67217|(316) 832-9189|http://BridgeportMBC.com/
+o5638382732936|Believers Tabernacle|37.6568|-97.2982||2000 S Hillside St|Wichita|KS|67211|(316) 684-4006|http://www.believerstabernacle.com/
+o56966880601726|Immanuel Vietnamese Baptist Church|37.6804|-97.3567|baptist|1401 W Maple St|Wichita|KS|67213|(316) 263-0388||||vi
+o57232712861739|Calvary Bible Church|37.7709|-97.2977|nondenom|4830 N Hillside Ave|Wichita|KS|67219
+o57266412762289|Church Today Ministries|37.6355|-97.3182||3161 S Hydraulic Ave|Wichita|KS|67216|(316) 522-5050|http://thechurchtoday.org
+o57329421756394|Vinelife Family Church|37.0625|-97.0429||101 N 3rd St|Arkansas City|KS|67005|(620) 442-9190
+o57430686622471|Pleasantview Baptist Church|37.5596|-97.2717|baptist|1335 N Buckner St|Derby|KS|67037|(316) 788-3734|http://pbcderby.com/
+o57490551338561|Catacombs Youth Ministry|37.6830|-97.3050||255 S Estelle St|Wichita|KS|67211|(316) 689-8410
+o57611704105151|The Altar Church Wichita|37.6775|-97.5296||321 S 162nd St W|Goddard|KS|67052|(316) 550-6777|http://theAltar.church/
+o57696565397100|Evangelical Friends Church|37.6806|-97.3650|quaker|2018 W Maple St|Wichita|KS|67213|(316) 267-0391|http://www.efcmaym.org/
+o59016566358989|The Lighthouse Church ICT|37.6522|-97.3565||1414 W Pawnee St|Wichita|KS|67213|(316) 347-1750|https://linktr.ee/thelighthousechurchict
+o61518527747054|Iglesia Universal|37.7294|-97.3461||2557 N Shelton Ave|Wichita|KS|67204|(913) 283-7461|https://www.instagram.com/wichitaks2557|||es
+o61745180575038|CALVARY HILL CHURCH 2225 E. Central Avenue|37.6935|-97.3096|||Wichita|KS|67208|(316) 265-2593
+o6192496867903|Living Water Worship Center COGIC|37.6955|-97.3126|pentecostal|606 N Piatt Ave|Wichita|KS|67214|(316) 264-0875
+o6198039484683|Brookside United Methodist Church|37.6447|-97.2902|methodist|2760 S Roosevelt St|Wichita|KS|67210|(316) 682-9034|http://umc.org/
+o62215175812956|St Joseph of Glastonbury Church|37.6547|-97.3541|episcopal|1309 W Lydia St|Wichita|KS|67213|(316) 858-2825
+o6231094191615|Danville Immaculate Conception Catholic Church|37.2878|-97.8936|catholic|116 Ashman St|Danville|KS|67036|(620) 962-5466
+o62671930236246|Church of God Holiness|37.0588|-97.0459|pentecostal|612 W Adams Ave|Arkansas City|KS|67005|(620) 442-6083
+o63974060599444|Nu Heart - Nu Start Ministries Inc|37.6829|-97.3228||1200 E Waterman St|Wichita|KS|67211|(316) 239-5126
+o64265093365026|First Baptist Church|37.4573|-97.8480|baptist|243 Briarwood|Norwich|KS|67118|(620) 478-2258|http://www.abc-usa.org
+o65062832354676|The Life Transformation Church|37.7204|-97.3849||2040 N Westridge Dr|Wichita|KS|67203|(316) 680-1884
+o65215150078636|The Center Church|37.6981|-97.4015||750 N Clara St|Wichita|KS|67212|(316) 636-7087|https://thecenter.cls.co/
+o65430501415140|First Assembly of God|37.6326|-97.7783|pentecostal|609 N Washington St|Cheney|KS|67025|(316) 542-9999|http://www.ag.org/
+o65502413358976|Perfect Peace Christian Church|37.6980|-97.4014||750 N Clara St|Wichita|KS|67212|(316) 558-5658|https://www.perfectpeacechurch.net
+o65714924273109|College Crest Church of Christ|37.7307|-97.2943|churchofchrist|2615 N Wellesley St|Wichita|KS|67220|(316) 686-1981|https://church-of-christ.org
+o66717580503009|Living Waters House of Prayer|37.6375|-97.2991||3033 S Hillside St|Wichita|KS|67216|(316) 262-7729|http://www.lwoict.com
+o67875825741732|Cornerstone Bible Church|37.7296|-97.3635|nondenom|2535 N Amidon Ave|Wichita|KS|67204|(316) 838-0400|http://www.cornerstonewichita.org/
+o68049328665892|Argonia Cornerstone Church|37.2658|-97.7630||103 N Elm St|Argonia|KS|67004|(620) 435-6267
+o68265747740752|Apostolic Church|37.6940|-97.1025|pentecostal|2352-|Andover|KS|67002
+o68339172977309|Community Life Church|37.7330|-97.2089||11110 E 26th St N|Wichita|KS|67226
+o69868951467019|Iglesia Rios De Agua Viva En Cristo|37.6317|-97.3575||3515 S Elizabeth Ave|Wichita|KS|67217|||||es
+o71411920946458|In God’s Hands Church|37.7031|-97.2802||1108 N Oliver St|Wichita|KS|67208|(316) 399-3776
+o71651712231416|House of Prayer|37.6955|-97.3106||607 N Madison Ave|Wichita|KS|67214|(316) 461-0327
+o7172965991682|Radiant Church Wichita|37.6782|-97.4002||4600 W Kellogg Dr|Wichita|KS|67209|(937) 417-1823|http://www.radiantchurchwichita.com/
+o71775668458334|Hackney Community Baptist Church|37.1675|-97.0232|baptist|22288 71st Rd|Winfield|KS|67156|(620) 221-4445|http://www.abc-usa.org
+o7199255025669|GraceFellowship GMC|37.9186|-97.4243||600 N Commercial Ave|Sedgwick|KS|67135|(316) 772-5252
+o72011061434402|Heritage Evangelical Free Church|37.3881|-97.1188||113 N Church St|Udall|KS|67146|(620) 782-3650|https://modelchrist.org
+o72436133287835|Christ Church East|37.7247|-97.1735||14242 E 21st St N|Wichita|KS|67230|(316) 733-7011|http://christpeople.church/
+o73550580664471|NewLife Covenant Church|37.7175|-97.4074||Sedgwick County Zoo|Wichita|KS|67212
+o73698058269787|Graceway Church|37.6818|-97.3679||200 S Saint Clair St|Wichita|KS|67213
+o73852650698134|Woodlawn Baptist Church|37.6706|-97.2617|baptist|960 S Woodlawn Blvd|Wichita|KS|67218|(316) 684-6296|http://www.woodlawnbaptistchurch960.com/
+o73853864846816|Harvest Fellowship Foursquare|37.0834|-97.0318|pentecostal|1900 N F St|Arkansas City|KS|67005|(620) 442-8240|http://www.foursquare.org
+o74149847988371|Wichita Cornerstone Seventh-day Adventist Church|37.6718|-97.1901|adventist|903 S 127th St E|Wichita|KS|67207|(316) 688-5789|http://www.wichitacornerstone.org/
+o75269905877256|Summit Church|37.6765|-97.2189||10225 E Kellogg Dr|Wichita|KS|67207|(316) 676-3004|http://www.summitchurchkansas.com/
+o7571298050356|New Anthem Community Church|37.7951|-97.3341|nondenom|425 E 61st St N Ste 3|Park City|KS|67219|(316) 260-5048|http://www.newanthemchurch.com
+o765986909225|Lighthouse Community Church|37.6045|-97.2959|nondenom|3401 E 47th St S|Wichita|KS|67216|(316) 554-8924|http://lhcchurch.com
+o76653909732084|Derby Church of Christ|37.5453|-97.2672|churchofchrist|225 N Derby Ave|Derby|KS|67037|(316) 788-2672|http://derbychurchofchrist.com/
+o78467509035842|Iglesia El Faro Wichita KS Pagina Oficial|37.6533|-97.2886||2215 S Fountain St|Wichita|KS|67218|||||es
+o78697378901183|Federated Church of Whitewater|37.9636|-97.1478||207 E Central St|Whitewater|KS|67154|(316) 799-2092
+o78888854169626|Calvary Lutheran Church|37.2777|-97.3973|lutheran|1300 N C St|Wellington|KS|67152|(620) 326-7715
+o8216593621318|Cross Point Free Will Baptist Church|37.6643|-97.3190|baptist|1515 E Harry St|Wichita|KS|67211|(316) 260-5565|http://www.crosspointfwbc.com/
+o832739851118|Liberty Baptist Church|37.7092|-97.2819|baptist|4610 E 13th St N|Wichita|KS|67208
+o83673780640883|The Harvest Time Church|37.6160|-97.3527||4343 S Seneca St|Wichita|KS|67217|(316) 226-1155
+o83737424087038|Arkansas City United Methodist Church|37.0900|-97.0374|methodist|2448 Edgemont Dr|Arkansas City|KS|67005|(620) 442-4530
+o83927673801049|Encounter Church Wichita|37.6376|-97.3505||928 W 31st St S|Wichita|KS|67217|(316) 285-0808|https://pazcliff1-community-church-ser.editor.wix.com/edit/od/26a1253e-9a33-4f43-934e-0df124188ce8
+o86641538623890|R3fuge NORTH|37.7805|-97.3270||915 East 53rd St N|Park City|KS|67219|(316) 838-9200
+o86692489997537|Community of Christ|37.6300|-97.2254||3500 S Webb Rd|Wichita|KS|67210|(316) 685-7391|http://www.cofchrist.org
+o87623919441205|Orchard Community Church|37.8029|-97.3130|nondenom|6556 N Randall Dr|Park City|KS|67219|(316) 712-4872|http://www.orchardccwichita.org/
+o8764536183999|Redeemer's Grace Church|37.6647|-97.5107||14700 W Kellogg Dr|Wichita|KS|67235|(316) 530-7729|http://www.redeemersgracewichita.com/
+o88085889058997|Searchlight Ministry|37.6156|-97.3347||4345 S Broadway Ave|Wichita|KS|67216
+o88177123275856|Northside Baptist Church|37.0673|-97.0451|baptist|500 N 5th St|Arkansas City|KS|67005|(620) 442-8100|http://www.northsideac.org/
+o88216941378722|Wichita Greenwich United Methodist Church|37.7832|-97.2078|methodist||Wichita|KS||(316) 833-0333
+o88324862464070|LifeChange Church Wichita|37.6764|-97.2189||10225 E Kellogg Dr|Wichita|KS|67207|(316) 652-0031|http://maltym.podbean.com/
+o88555523667019|St. Paul's Lutheran Church Wichita, KS|37.6843|-97.3497|lutheran|810 W Douglas Ave|Wichita|KS|67203|(316) 263-0810|http://www.stpaulswichita.org/
+o88927709465103|Iglesia Nueva Vida|37.7115|-97.3391||1557 N Park Pl|Wichita|KS|67203||https://templonuevavida.churchcenter.com/giving|||es
+o88941045626159|Gathering of Grace|37.7011|-97.4463||8908 W 9th St N|Wichita|KS|67212||http://westlink.church/
+o89303873568161|Wellington Methodist Church|37.2655|-97.4000|methodist|202 W Harvey Ave|Wellington|KS|67152|(620) 326-7403|http://www.wellingtonmethodist.com/
+o8965246004661|Grace Church|37.6596|-97.2458||1855 S Rock Rd|Wichita|KS|67207|(316) 258-6847|http://gracechurchks.com/
+o89750413419125|Champion Church|37.7043|-97.2796||1156 N Oliver Ave|Wichita|KS|67208
+o89986197388335|PowerHouse Church Wichita|37.7105|-97.3354||1520 N Broadway St|Wichita|KS|67214
+o9117085016788|Destiny Ministries|37.0790|-97.0511||1014 W Kansas Ave|Arkansas City|KS|67005|(620) 442-5339|http://www.destinyministries.com
+o91295428079434|Wichita Korean Church of Hope|37.6657|-97.2185||1541 S Todd St|Wichita|KS|67207|(316) 993-3554|http://www.wichitahope.org/|||ko
+o9155279414298|Wichita Bible Church|37.6762|-97.2628|nondenom|633 S Woodlawn Blvd|Wichita|KS|67218|(316) 686-1102|http://www.wichitabible.org/
+o91940536205586|United Church of God|37.5787|-97.3492|pentecostal|901 W 63rd St S|Wichita|KS|67217
+o92830236655503|Messiah's Branch Mission Church|37.6759|-97.3354||900 S Broadway St|Wichita|KS|67211|(316) 619-4886|http://wichitahomeless.com/
+o93058253085705|Good Harvest Christian Church|37.7105|-97.3730||1501 N Meridian Ave|Wichita|KS|67203|(316) 204-6576
+o93843627154005|Church on The Street - Wichita, KS|37.6950|-97.3319|baptist|601 N St Francis St|Wichita|KS|67214|(316) 440-0869|https://www.venmo.com/u/Cots2006
+o94051996186184|New Hope Fellowship Church|37.2129|-97.0415||19195 61st Rd|Winfield|KS|67156|(620) 506-1028|https://www.newhopeatthecross.org/
+o94936050633777|New Life Church Of Wichita|37.7041|-97.2798||1156 N Oliver St|Wichita|KS|67208|(316) 558-3003
+o95564265715661|Iglesia Principe de Paz AD|37.8346|-97.3750||229 N Ash St|Valley Center|KS|67147|||||es
+o95851966082149|University Congregational Church|37.7373|-97.2301|ucc|9209 East 29th St N|Wichita|KS|67226|(316) 634-0430|http://www.ucchurch.org/
+o95940410738050|First Pentecostal Church of Wellington|37.2645|-97.3946|pentecostal|324 E Lincoln Ave|Wellington|KS|67152|(316) 612-7216
+o95985735838338|Conway Springs Methodist Church|37.3853|-97.6445|methodist|411 S 8th St|Conway Springs|KS|67031|(620) 456-2300|http://globalmethodistchurch.org/
+o96085595497327|Wichita Church of Christ|37.7049|-97.3912|churchofchrist|4100 W Memory Ln|Wichita|KS|67212|(316) 945-4890|http://www.wichitachurchofchrist.org
+o96168523826282|The Potter's House Church|37.6631|-97.2800||1646 S Oliver Ave|Wichita|KS|67218
+o9704799921615|Vine Community Church|37.6646|-97.3436|nondenom|504 W Harry St|Wichita|KS|67213|(316) 570-5820
+o98275719754585|Christian Faith Centre|37.6505|-97.2968||3310 E Pawnee St|Wichita|KS|67218|(316) 682-3534|https://local.yahoo.com/info-17990702-christian-faith-center-wichita
+o99066777210036|Andover Baptist Church|37.6690|-97.1360|baptist|1043 S Andover Rd|Andover|KS|67002|(316) 733-2455|https://secure.subsplash.com/ui/access/2M9QSB
+r18771451|Ascension Lutheran Church|37.6971|-97.4431|lutheran|842 North Tyler Road|Wichita|KS|67212|(316) 722-4694|https://www.ascension-lcms.org/
+r19566401|West Evangelical Free Church|37.7040|-97.4634||1161 North Maize Road|Wichita|KS|67212|(316) 721-3653|https://westefc.org/
+r19626746|Country Acres Baptist Church|37.7024|-97.4451|baptist|8810 West 10th Street North|Wichita|KS|67212|(316) 722-1239|https://www.cabcwichita.com/
+r5970504|East Heights United Methodist Church|37.6854|-97.2846|methodist|4407 E Douglas Ave|Eastborough|KS|67218|(316) 682-6518|http://www.ehumc.org/
+w1067997265|Saint Elizabeth Ann Seton Catholic Church|37.6913|-97.4815|catholic|645 North 119th Street West|Wichita|KS|67235|(316) 721-1686|http://www.seaswichita.com/school|Sa 17:30 "Sunday Masses"; Su 07:30,09:00,11:00,12:30,18:00 "Sunday masses"; Mo-Fr 06:30,08:00 "Daily masses"; Sa 08:00 "Daily masses"
 w1134338359|Chapel Hill|37.7112|-97.2020|methodist|1550 North Chapel Hill Street|Wichita|KS|67206||https://www.chwichita.org/|Su 09:30,11:00
-w120105747|Amazing Grace Baptist Church|37.6615|-97.2254|baptist||Wichita|KS
-w1215449192|Trinity Presbyterian Church|37.7246|-97.3667|presbyterian|2258 North Marigold Lane|Wichita|KS
-w1219606743|Mount Hope United Methodist Church|37.8684|-97.6630|methodist||Mount Hope|KS
+w120105747|Amazing Grace Baptist Church|37.6615|-97.2254|baptist|1758 S Webb Rd|Wichita|KS|67207|(316) 685-7257|http://amazingwichita.com/
+w1215449192|Trinity Presbyterian Church|37.7246|-97.3667|presbyterian|2258 North Marigold Lane|Wichita|KS|67204|(316) 838-4261|https://wichitatpc.org/
+w1219606743|Mount Hope United Methodist Church|37.8684|-97.6630|methodist|105 S King St|Mount Hope|KS|67108||https://www.youtube.com/channel/UCGZyjQyWexgWsaSTWVQ1MOA
 w1219606904|Mount Hope Federated Church|37.8684|-97.6664|||Mount Hope|KS
-w1219606905|Mount Hope Bible Fellowship|37.8681|-97.6672|nondenom|111 South Thomas Street|Mount Hope|KS|67108||https://www.facebook.com/mhfedchurch/
-w1231718380|The Benton Church|37.7968|-97.1054|||Benton|KS
-w1247711620|Derby Friends Church|37.5549|-97.2618|quaker|1034 North Woodlawn Boulevard|Derby|KS|67037
-w1253913200|Fairmount Congretional Church|37.7135|-97.2968|||Wichita|KS
-w1270182234|All Saints Catholic Church|37.6657|-97.2974|catholic|3205 East Grand Street|Wichita|KS|67218
-w1277118329|Risen Savior Lutheran Church|37.7474|-97.2583|lutheran||Bel Aire|KS
+w1219606905|Mount Hope Bible Fellowship|37.8681|-97.6672|nondenom|111 South Thomas Street|Mount Hope|KS|67108|(316) 661-2563|https://www.facebook.com/mhfedchurch/
+w1231718380|The Benton Church|37.7968|-97.1054||14300 SW 20th St|Benton|KS|67017|(316) 778-1001|https://thebentonchurch.org/
+w1247711620|Derby Friends Church|37.5549|-97.2618|quaker|1034 North Woodlawn Boulevard|Derby|KS|67037|(316) 788-1751|http://www.derbyfriendschurch.com/
+w1253913200|Fairmount Congretional Church|37.7135|-97.2968||1655 Fairmount St|Wichita|KS|67208|(316) 201-4373|https://www.fairmount-ucc.org
+w1270182234|All Saints Catholic Church|37.6657|-97.2974|catholic|3205 East Grand Street|Wichita|KS|67218|(316) 682-1415|http://www.allsaintswichita.com/
+w1277118329|Risen Savior Lutheran Church|37.7474|-97.2583|lutheran|6770 E 34th St N|Bel Aire|KS|67226|(316) 683-5538|https://www.risensavior.net/
 w1308684183|Midland Baptist Church|37.7178|-97.4440|baptist|1860 North Tyler Road|Wichita|KS|67212
-w1313918061|Saint Stephen's Episcopal Church|37.6999|-97.2507|episcopal|7404 East Killarney Place|Wichita|KS|67206
-w1318791636|First Evangelical Free Church|37.7187|-97.2631|||Minneha|KS
-w1334352942|Calvary Baptist Church|37.5784|-97.2482|baptist|1613 East 63rd Street South|Derby|KS|67037
-w1382818007|Rose Hill United Methodist Church|37.5409|-97.1374|methodist|19551 Southwest Butler Road|Rose Hill|KS
-w1383740239|Life.Church|37.5787|-97.2728|nondenom|2801 North Buckner Street|Derby|KS|67037
-w1389442931|South Rock Christian Church|37.5347|-97.2429||900 South Rock Road|Derby|KS|67037
-w139052600|Morningstar Community Church|37.6818|-97.2093|nondenom|11010 East Kellog Drive|Wichita|KS|67207||https://mstarcc.org
+w1313918061|Saint Stephen's Episcopal Church|37.6999|-97.2507|episcopal|7404 East Killarney Place|Wichita|KS|67206|(316) 634-2513|http://www.ststephensec.org/
+w1318791636|First Evangelical Free Church|37.7187|-97.2631||1825 N Woodlawn St|Minneha|KS|67208|(316) 681-0664|http://www.firstfreewichita.org/
+w1334352942|Calvary Baptist Church|37.5784|-97.2482|baptist|1613 East 63rd Street South|Derby|KS|67037|(316) 788-0864|https://rock.cbcks.org/
+w1382818007|Rose Hill United Methodist Church|37.5409|-97.1374|methodist|19551 Southwest Butler Road|Rose Hill|KS|67133|(316) 776-2212|http://rhksumc.com/
+w1383740239|Life.Church|37.5787|-97.2728|nondenom|2801 North Buckner Street|Derby|KS|67037|(316) 395-2126|https://linktr.ee/Life.Church.Derby
+w1389442931|South Rock Christian Church|37.5347|-97.2429||900 South Rock Road|Derby|KS|67037|(316) 788-5503|https://southrock.cc/
+w139052600|Morningstar Community Church|37.6818|-97.2093|nondenom|11010 East Kellog Drive|Wichita|KS|67207|(316) 682-6545|https://mstarcc.org
 w140213542|Grace Memorial Chapel|37.7192|-97.2944|||Wichita|KS
-w1411262787|First Presbyterian Church|37.5463|-97.2696|presbyterian||Derby|KS
-w1416725782|College Hill Church of Christ|37.4773|-97.2390|churchofchrist|438 East Emery Street|Mulvane|KS|67110
-w1418072359|Oakview Christian Church|37.6124|-97.2993||4502 South Juniper Avenue|Wichita|KS|67216
-w1424138663|University Friends Church|37.6783|-97.3624|quaker|1840 West University Street|Wichita|KS|67215
-w1425040060|Ark Church|37.7834|-97.4648||5501 North Maize Road|Maize|KS|67101||https://www.arkchurchwichita.com/
-w1430768913|Westlink Church of Christ|37.6932|-97.4594|churchofchrist|10025 West Central Avenue|Wichita|KS|67212||https://www.westlink.church/
-w1431051365|West Heights United Methodist Church|37.6954|-97.4519|methodist|745 North Westlink Avenue|Wichita|KS|67212||https://www.westheightsumc.org/
-w1432608991|Church of the Holy Spirit|37.6661|-97.5518||18218 South 183rd Street West|Goddard|KS|67052
-w1433830498|Hope Mennonite Church|37.6986|-97.4619|mennonite|868 North Maize Road|Wichita|KS|67212||https://hopemennonite.org/
-w1454797089|Midland Baptist Church|37.7606|-97.4208|baptist|4200 North Church Circle|Wichita|KS|67205||https://midlandbc.org/
-w1455048852|West Ridge Community Church|37.7081|-97.4283|nondenom|7315 West 13th Street North|Wichita|KS|67212||https://westridgecc.org/|Su 09:00, 10:30
-w1491876214|Saint Andrew's Episcopal Church|37.5340|-97.2559|episcopal|1062 Chet Smith Avenue|Derby|KS|67037
-w1532936684|Reliance Community Church|37.6509|-97.4798|nondenom|11910 West Pawnee Avenue|Wichita|KS|67215|||Su 09:00,11:00
-w203540373|First Assembly of God|37.0967|-97.0419|pentecostal|3125 North Summit Street|Arkansas City|KS|67005
-w203542517|Hillcrest Bible Baptist Church|37.0884|-97.0394|baptist|2440 North Summit Street|Arkansas City|KS|67005||https://www.hillcrestbiblebaptist.com/index.html
-w203542534|First United Pentecostal Church|37.0901|-97.0396|pentecostal|2610 North Summit Street|Arkansas City|KS|67005
-w203679644|First Southern Church|37.0786|-97.0382|baptist|138 East Kansas Avenue|Arkansas City|KS|67005
-w203832703|Church of God|37.0779|-97.0432|pentecostal|403 West Kansas Avenue|Arkansas City|KS|67005
+w1411262787|First Presbyterian Church|37.5463|-97.2696|presbyterian|324 N Baltimore Ave|Derby|KS|67037|(316) 788-2831|http://www.fpcderby.org/
+w1416725782|College Hill Church of Christ|37.4773|-97.2390|churchofchrist|438 East Emery Street|Mulvane|KS|67110|(316) 777-4155|http://collegehill.weebly.com/
+w1418072359|Oakview Christian Church|37.6124|-97.2993||4502 South Juniper Avenue|Wichita|KS|67216|(316) 749-8018|http://oakviewcc.org/
+w1424138663|University Friends Church|37.6783|-97.3624|quaker|1840 West University Street|Wichita|KS|67215|(316) 262-0471|http://wichitaquakers.org/
+w1425040060|Ark Church|37.7834|-97.4648||5501 North Maize Road|Maize|KS|67101|(316) 721-6688|https://www.arkchurchwichita.com/
+w1430768913|Westlink Church of Christ|37.6932|-97.4594|churchofchrist|10025 West Central Avenue|Wichita|KS|67212|(316) 722-1111|https://www.westlink.church/
+w1431051365|West Heights United Methodist Church|37.6954|-97.4519|methodist|745 North Westlink Avenue|Wichita|KS|67212|(316) 722-3805|https://www.westheightsumc.org/
+w1432608991|Church of the Holy Spirit|37.6661|-97.5518|catholic|18218 South 183rd Street West|Goddard|KS|67052|(316) 794-3496|http://www.holyspiritwichita.com/
+w1433830498|Hope Mennonite Church|37.6986|-97.4619|mennonite|868 North Maize Road|Wichita|KS|67212|(316) 722-0903|https://hopemennonite.org/
+w1454797089|Midland Baptist Church|37.7606|-97.4208|baptist|4200 North Church Circle|Wichita|KS|67205|(316) 721-1860|https://midlandbc.org/
+w1455048852|West Ridge Community Church|37.7081|-97.4283|nondenom|7315 West 13th Street North|Wichita|KS|67212|(316) 202-5346|https://westridgecc.org/|Su 09:00, 10:30
+w1491876214|Saint Andrew's Episcopal Church|37.5340|-97.2559|episcopal|1062 Chet Smith Avenue|Derby|KS|67037|(316) 788-2595|http://www.standrewsderby.org/
+w1532936684|Reliance Community Church|37.6509|-97.4798|nondenom|11910 West Pawnee Avenue|Wichita|KS|67215|(316) 776-5757|http://www.reliancecommunity.org/|Su 09:00,11:00
+w203540373|First Assembly of God|37.0967|-97.0419|pentecostal|3125 North Summit Street|Arkansas City|KS|67005|(620) 442-8087|http://www.ag.org
+w203542517|Hillcrest Bible Baptist Church|37.0884|-97.0394|baptist|2440 North Summit Street|Arkansas City|KS|67005|(620) 442-2609|https://www.hillcrestbiblebaptist.com/index.html
+w203542534|First United Pentecostal Church|37.0901|-97.0396|pentecostal|2610 North Summit Street|Arkansas City|KS|67005|(620) 442-7997|http://www.upci.org/
+w203679644|First Southern Church|37.0786|-97.0382|baptist|138 East Kansas Avenue|Arkansas City|KS|67005|(620) 442-5180|http://www.members.cox.net/fsbcac/arkcity_001.htm
+w203832703|Church of God|37.0779|-97.0432|pentecostal|403 West Kansas Avenue|Arkansas City|KS|67005|(620) 446-1268
 w203832713|In His Image Church|37.0783|-97.0448||502 West Kansas Avenue|Arkansas City|KS|67005
 w203837994|Ark City Christian Mission Church|37.0480|-97.0393|other|1217 South Summit Street|Arkansas City|KS|67005
-w203838357|Shepherd's Grace Church|37.0488|-97.0395||1129 South Summit Street|Arkansas City|KS|67005
-w203843956|Sacred Heart Catholic Church|37.0590|-97.0362|catholic||Arkansas City|KS
-w203843995|Saint Paul United Methodist Church|37.0602|-97.0369|methodist|220 East Washington Avenue|Arkansas City|KS|67005
-w203845605|Calvary Chapel Ark City|37.0509|-97.0426|other|1001 South 3rd Street|Arkansas City|KS|67005
-w203960960|Trinity Baptist Church|37.0478|-97.0380|baptist|1301 South A Street|Arkansas City|KS|67005
-w204509319|Central Christian Church|37.0631|-97.0407||206 West Central Avenue|Arkansas City|KS|67005
-w253691337|Eastminster Presbyterian Church|37.7176|-97.2250|presbyterian||Minneha|KS||||Su 08:00, 09:30, 11:00
-w271072295|Sharon Baptist Church|37.6530|-97.2810|baptist|2221 South Oliver Street|Wichita|KS|67218
-w331904948|Covenant Presbyterian Church|37.7154|-97.4437|presbyterian|1750 North Tyler Road|Wichita|KS|67212||http://www.covenantwichita.org/
+w203838357|Shepherd's Grace Church|37.0488|-97.0395||1129 South Summit Street|Arkansas City|KS|67005|(620) 393-0060
+w203843956|Sacred Heart Catholic Church|37.0590|-97.0362|catholic|302 S B St|Arkansas City|KS|67005|(620) 442-0566|http://www.sacredheartac.com
+w203843995|Saint Paul United Methodist Church|37.0602|-97.0369|methodist|220 East Washington Avenue|Arkansas City|KS|67005|(620) 442-4530|https://arkcityumc.com/
+w203845605|Calvary Chapel Ark City|37.0509|-97.0426|other|1001 South 3rd Street|Arkansas City|KS|67005|(620) 442-8397|http://www.calvarychapelarkcity.org/
+w203960960|Trinity Baptist Church|37.0478|-97.0380|baptist|1301 South A Street|Arkansas City|KS|67005|(620) 442-5307|https://www.trinitychurchkelowna.ca
+w204509319|Central Christian Church|37.0631|-97.0407||206 West Central Avenue|Arkansas City|KS|67005|(620) 442-9500|http://www.centralchristianarkcity.com/
+w253691337|Eastminster Presbyterian Church|37.7176|-97.2250|presbyterian|1958 N Webb Rd|Minneha|KS|67206|(316) 634-0337|http://www.eastminster.org/|Su 08:00, 09:30, 11:00
+w271072295|Sharon Baptist Church|37.6530|-97.2810|baptist|2221 South Oliver Street|Wichita|KS|67218|(316) 684-5156|http://www.sharonwichita.com/
+w331904948|Covenant Presbyterian Church|37.7154|-97.4437|presbyterian|1750 North Tyler Road|Wichita|KS|67212|(316) 722-7613|http://www.covenantwichita.org/
 w394266452|Good Shepherd Episcopal Church|37.7225|-97.4362|episcopal|8021 West 21st Street North|Wichita|KS|67205|(316) 721-8096|https://www.goodshepherdwichita.org/|Sa 17:30; Su 10:00
-w394266454|Ridgepoint Church|37.7241|-97.4366||8000 West 21st Street North|Wichita|KS|67205||https://ridgepointwichita.com/
+w394266454|Ridgepoint Church|37.7241|-97.4366||8000 West 21st Street North|Wichita|KS|67205|(316) 722-5885|https://ridgepointwichita.com/
 w397404354|Blessed Sacrament Catholic Church|37.6869|-97.2919|catholic|124 North Roosevelt Avenue|Wichita|KS|67208|(316) 682-4557|http://www.blessedsacramentwichita.org
-w397404362|Saint James Episcopal Church|37.6869|-97.2929|episcopal|3750 East Douglas Avenue|Wichita|KS|67208
-w397404363|Second Church Christ, Scientist|37.6862|-97.2840|other||Eastborough|KS
-w401135525|Metropolitan Baptist Church|37.6840|-97.3447|baptist||Wichita|KS
-w402582067|RiverWalk Church of Christ|37.6885|-97.3429|churchofchrist||Wichita|KS
+w397404362|Saint James Episcopal Church|37.6869|-97.2929|episcopal|3750 East Douglas Avenue|Wichita|KS|67208|(316) 683-5686|http://www.stjameswichita.org/
+w397404363|Second Church Christ, Scientist|37.6862|-97.2840|other|4407 E Douglas Ave|Eastborough|KS|67218|(316) 945-9838
+w401135525|Metropolitan Baptist Church|37.6840|-97.3447|baptist|525 W Douglas Ave|Wichita|KS|67213|(316) 264-2354|https://metrobaptist.com
+w402582067|RiverWalk Church of Christ|37.6885|-97.3429|churchofchrist|225 N Waco St|Wichita|KS|67202|(316) 265-9653|http://rwcofc.org/
 w404666879|New Covenant United Methodist Church|37.6842|-97.3611|methodist|1718 West Douglas Avenue|Witchita|KS|67203|(316) 943-1884|https://www.newcovumc.org/
-w404797315|West Douglas Church of Christ|37.6843|-97.3639|churchofchrist||Wichita|KS
-w404844930|Douglas Avenue Assembly of God Church|37.6834|-97.3955|pentecostal||Wichita|KS
-w454860769|Gracepoint Church|37.6928|-97.4482||9035 West Central Avenue|Wichita|KS|67212
-w462199797|First Presbyterian Church|37.6944|-97.3361|presbyterian|525 North Broadway Street|Wichita|KS|67214
+w404797315|West Douglas Church of Christ|37.6843|-97.3639|churchofchrist|1924 W Douglas Ave|Wichita|KS|67203|(316) 262-6892|http://www.westdouglascoc.com/
+w404844930|Douglas Avenue Assembly of God Church|37.6834|-97.3955|pentecostal|4501 W Douglas Ave|Wichita|KS|67209|(316) 943-4193|http://www.douglasagk.com/
+w454860769|Gracepoint Church|37.6928|-97.4482||9035 West Central Avenue|Wichita|KS|67212|(316) 201-1771|http://www.gracepointchurch.tv
+w462199797|First Presbyterian Church|37.6944|-97.3361|presbyterian|525 North Broadway Street|Wichita|KS|67214|(316) 263-0248|http://firstchurchwichita.org/
 w462387524|International Church of the Four Square Gospel|37.6980|-97.4014|||Wichita|KS
 w462387595|Trinity Church of the Nazarene|37.6984|-97.3913|nazarene|769 North Colorado Street|Wichita|KS|67212
-w469979912|Colonial Heights Assembly of God Church|37.6000|-97.3325|pentecostal|5200 South Broadway Avenue|Wichita|KS|67216
+w469979912|Colonial Heights Assembly of God Church|37.6000|-97.3325|pentecostal|5200 South Broadway Avenue|Wichita|KS|67216|(316) 524-3068|http://www.colonialheightschurch.com/
 w470262216|Wichita South Foursquare Church|37.5891|-97.3335|pentecostal|5828 South Broadway Avenue|Wichita|KS|67216|(316) 524-0908|http://www.foursquare.org/churches/30815
-w470262267|West Haysville Baptist Church|37.5655|-97.3557|baptist|141 North Lamar Avenue|Haysville|KS|67060
+w470262267|West Haysville Baptist Church|37.5655|-97.3557|baptist|141 North Lamar Avenue|Haysville|KS|67060|(316) 524-6302|https://www.westhaysville.church/
 w515701954|The Assembly at Goddard|37.6654|-97.5798|||Goddard|KS
-w51571922|Central Community Church|37.6816|-97.4150|nondenom|6100 West Maple Street|Wichita|KS|67209||https://centralcommunity.church/
-w535402210|Cedar Pointe Baptist Church|37.6345|-97.2303|baptist|9221 East 31st Street South|Wichita|KS|67210
-w537781399|Church of the Nazarene|37.2672|-97.4060|nazarene||Wellington|KS
+w51571922|Central Community Church|37.6816|-97.4150|nondenom|6100 West Maple Street|Wichita|KS|67209|(316) 943-1800|https://centralcommunity.church/
+w535402210|Cedar Pointe Baptist Church|37.6345|-97.2303|baptist|9221 East 31st Street South|Wichita|KS|67210|(316) 682-6006|http://www.cedarpointebc.org
+w537781399|Church of the Nazarene|37.2672|-97.4060|nazarene|702 W 8th St|Wellington|KS|67152|(620) 326-5117|http://www.nazarene.org/
 w537982449|Saint Jude's Episcopal Church|37.2797|-97.3995|episcopal|1323 North Jefferson Avenue|Wellington|KS|67152
-w538075739|Free Will Baptist Church|37.2746|-97.3880|baptist||Wellington|KS
+w538075739|Free Will Baptist Church|37.2746|-97.3880|baptist|802 E 16th St|Wellington|KS|67152|(620) 326-5521|http://www.wellingtonfreewill.com/
 w541095441|Newman Center|37.7162|-97.2911|||Wichita|KS
-w558316222|Saint Joseph Catholic Church|37.7938|-97.6301|catholic||Andale|KS||||Su 08:00,10:00; Sa 17:00
-w560100275|Saint Francis of Assisi Catholic Church|37.6970|-97.4398|catholic|861 North Socora Street|Wichita|KS|67212|||Mo-Fr 08:00, 17:30; Sa 08:00, 17:00, 19:00; Su 07:00, 08:30, 10:00, 11:30, 13:00
-w560113433|Believer's Southern Baptist Church|37.7210|-97.5030|baptist|13909 West 21st Street North|Wichita|KS|67235
-w574135081|Midway Southern Baptist Church|37.6018|-97.3360|baptist|5135 South Broadway Avenue|Wichita|KS|67216
-w574135087|Forty Seventh Street Church of Christ|37.6068|-97.3462|churchofchrist|601 West 47th Street South|Wichita|KS|67217
-w574957260|First United Methodist Church|37.6908|-97.3352|methodist||Wichita|KS
-w574957265|City Life Church|37.6903|-97.3362|baptist||Wichita|KS
-w575205585|Asbury Methodist Church|37.7116|-97.3753|methodist||Wichita|KS
-w575215457|Olivet Baptist Church|37.7093|-97.3834|baptist||Wichita|KS
-w577073129|Christ the King Roman Catholic Church|37.6798|-97.3956|catholic||Wichita|KS
-w577710768|Saint Anne Catholic Church|37.6429|-97.3533|catholic|1101 West Regal Street|Wichita|KS|67217
+w558316222|Saint Joseph Catholic Church|37.7938|-97.6301|catholic|318 Rush Ave|Andale|KS|67001|(316) 444-2196|http://www.stjosephandale.com/|Su 08:00,10:00; Sa 17:00
+w560100275|Saint Francis of Assisi Catholic Church|37.6970|-97.4398|catholic|861 North Socora Street|Wichita|KS|67212|(316) 722-5171|http://www.stfranciswichita.com/index.php/school|Mo-Fr 08:00, 17:30; Sa 08:00, 17:00, 19:00; Su 07:00, 08:30, 10:00, 11:30, 13:00
+w560113433|Believer's Southern Baptist Church|37.7210|-97.5030|baptist|13909 West 21st Street North|Wichita|KS|67235|(316) 729-5399|http://www.go2believers.com/
+w574135081|Midway Southern Baptist Church|37.6018|-97.3360|baptist|5135 South Broadway Avenue|Wichita|KS|67216|(316) 524-4237|http://midwaywichita.com/
+w574135087|Forty Seventh Street Church of Christ|37.6068|-97.3462|churchofchrist|601 West 47th Street South|Wichita|KS|67217|(316) 524-6085|http://www.47th.org
+w574957260|First United Methodist Church|37.6908|-97.3352|methodist|330 N Broadway St|Wichita|KS|67202|(316) 267-6244|http://www.firstwichita.org/
+w574957265|City Life Church|37.6903|-97.3362|baptist|216 E 2nd St N|Wichita|KS|67202|(316) 263-5285|http://www.citylifechurch.org/
+w575205585|Asbury Methodist Church|37.7116|-97.3753|methodist|2801 W 15th St N|Wichita|KS|67203|(316) 942-1491|http://www.asburychurch.org/
+w575215457|Olivet Baptist Church|37.7093|-97.3834|baptist|3440 W 13th St N|Wichita|KS|67203|(316) 942-2246|http://www.olivetwichita.com/
+w577073129|Christ the King Roman Catholic Church|37.6798|-97.3956|catholic|4411 W Maple St|Wichita|KS|67209|(316) 943-4353|http://www.ctkwichita.org/
+w577710768|Saint Anne Catholic Church|37.6429|-97.3533|catholic|1101 West Regal Street|Wichita|KS|67217|(316) 522-2383|https://www.youtube.com/@StAnneWichita/live
 w581733944|Saint Thomas Aquinas Catholic Church|37.7079|-97.2594|catholic|1321 North Stratford Lane|Wichita|KS|67206|(316) 683-6569|https://stthomaswichita.com/
 w615421696|Generations Church|37.6930|-97.1476||425 Greenvalley Drive|Andover|KS|67002
-w636518053|Cheney Baptist Church|37.6403|-97.7799|baptist|1502 North Main Street|Cheney|KS|67025
-w638228784|Family Church|37.6636|-97.4706||11135 West Kellogg Street|Wichita|KS|67209
-w656498166|Whitewater Community Church|37.9630|-97.1398|nondenom||Whitewater|KS
-w662232137|Life.Church East Wichita|37.6912|-97.1876||338 North 127th Street East|Wichita|KS|67206
-w665785698|Madison Avenue United Methodist Church|37.5484|-97.2603|methodist|900 East Madison Avenue|Derby|KS|67037
-w668440901|Ninth Street Church of God|37.7006|-97.3203|pentecostal||Wichita|KS
-w669442357|New Testament Church|37.6872|-97.3709|||Wichita|KS
-w676185622|Saint Paul African Methodist Episcopal Church|37.7150|-97.3125|methodist||Wichita|KS
-w676185624|First Church of God in Christ|37.7088|-97.3125|pentecostal||Wichita|KS
+w636518053|Cheney Baptist Church|37.6403|-97.7799|baptist|1502 North Main Street|Cheney|KS|67025|(316) 540-6022|https://www.youtube.com/@cheneybaptistchurch50
+w638228784|Family Church|37.6636|-97.4706||11135 West Kellogg Street|Wichita|KS|67209|(316) 722-1252|http://www.familychurch.cc
+w656498166|Whitewater Community Church|37.9630|-97.1398|nondenom|703 E Central St|Whitewater|KS|67154
+w662232137|Life.Church East Wichita|37.6912|-97.1876||338 North 127th Street East|Wichita|KS|67206|(316) 202-6640|http://life.church/eastwichita
+w665785698|Madison Avenue United Methodist Church|37.5484|-97.2603|methodist|900 East Madison Avenue|Derby|KS|67037|(316) 788-1073|http://www.maumc.org/
+w668440901|Ninth Street Church of God|37.7006|-97.3203|pentecostal|956 Mathewson St|Wichita|KS|67214|(316) 871-5164
+w669442357|New Testament Church|37.6872|-97.3709||250 N Meridian Ave|Wichita|KS|67203|(316) 264-7235|http://www.churchangel.com/church/New-Testament-Church-94971.htm
+w676185622|Saint Paul African Methodist Episcopal Church|37.7150|-97.3125|methodist|1756 N Piatt Ave|Wichita|KS|67214|(316) 265-5881|http://stpaulamecwichita.com/
+w676185624|First Church of God in Christ|37.7088|-97.3125|pentecostal|1418 N Piatt Ave|Wichita|KS|67214|(316) 265-8715|http://www.netministries.org/frames.asp
 w676312055|Glenn Park Christian Church|37.6444|-97.3623|||Wichita|KS
 w676329416|Northwest Heights Baptist Church|37.7307|-97.3720|baptist||Wichita|KS
-w676329420|Northridge Friends Church|37.7320|-97.3771|quaker||Wichita|KS
-w676333203|Gloria Dei Lutheran Church|37.7033|-97.3579|lutheran||Wichita|KS
+w676329420|Northridge Friends Church|37.7320|-97.3771|quaker|2655 N Bullinger St|Wichita|KS|67204|(316) 838-7724|http://www.northridgefriends.org/
+w676333203|Gloria Dei Lutheran Church|37.7033|-97.3579|lutheran|1101 N River Blvd|Wichita|KS|67203|(316) 263-0872|http://www.gloriadeiwichita.com/
 w676383677|Saint Marks Episcopal Church|37.7204|-97.3848|episcopal||Wichita|KS
-w676409777|Mount Vernon United Methodist Church|37.6568|-97.2703|methodist||Wichita|KS
-w676438014|Saint Mathew Christian Methodist Episcopal Church|37.6988|-97.3223|methodist||Wichita|KS
-w676438017|New Hope Baptist Church|37.7010|-97.3247|baptist||Wichita|KS
-w676438020|Saint Luke Church of God in Christ|37.7046|-97.3256|pentecostal||Wichita|KS
-w676441971|Saint Paul's Methodist Church|37.7077|-97.3353|methodist|1356 North Broadway Street|Wichita|KS|67214
-w676459832|Cathedral of the Immaculate Conception|37.6929|-97.3353|catholic|307 East Central Avenue|Wichita|KS|67202|(316) 263-6574
+w676409777|Mount Vernon United Methodist Church|37.6568|-97.2703|methodist|5701 E Mount Vernon St|Wichita|KS|67218|(316) 684-6141|http://www.wichitamtvernonumc.org/
+w676438014|Saint Mathew Christian Methodist Episcopal Church|37.6988|-97.3223|methodist|841 N Cleveland|Wichita|KS|67214|(316) 500-7871
+w676438017|New Hope Baptist Church|37.7010|-97.3247|baptist|1002 N Ohio Ave|Wichita|KS|67214|(316) 794-6184|https://ppay.co/bTlcyYO8fiE
+w676438020|Saint Luke Church of God in Christ|37.7046|-97.3256|pentecostal|1203 N Wabash Ave|Wichita|KS|67214|(316) 267-6553
+w676441971|Saint Paul's Methodist Church|37.7077|-97.3353|methodist|1356 North Broadway Street|Wichita|KS|67214|(316) 267-3263|https://www.stpaulsumcwichita.org/
+w676459832|Cathedral of the Immaculate Conception|37.6929|-97.3353|catholic|307 East Central Avenue|Wichita|KS|67202|(316) 263-6574|http://www.catholicdioceseofwichita.org/
 w676459884|Saint Paul's Lutheran Church|37.6997|-97.3425|lutheran||Wichita|KS
-w676645626|First Church of the Brethren|37.7032|-97.3464|mennonite||Wichita|KS
-w676686147|Immanuel Lutheran Church|37.6758|-97.3372|lutheran||Wichita|KS
+w676645626|First Church of the Brethren|37.7032|-97.3464|mennonite|1103 N Jefferson St|Wichita|KS|67203|(316) 263-0274|http://www.firstcobwichita.org/
+w676686147|Immanuel Lutheran Church|37.6758|-97.3372|lutheran|909 S Market St|Wichita|KS|67211|(316) 264-0639|http://www.ilchurch.org/
 w676695173|Broadway Christian Church|37.6722|-97.3354|||Wichita|KS
-w676695180|Emporia Avenue Church of Christ|37.6721|-97.3325|churchofchrist||Wichita|KS
-w676719866|Woodland United Methodist Church|37.7119|-97.3523|methodist||Wichita|KS
-w676719870|Faith Temple Church|37.7133|-97.3514|||Wichita|KS
-w676939166|Tyler Road Southern Baptist Church|37.6742|-97.4448|baptist||Wichita|KS
-w676954151|Messiah Evangelical Lutheran Church|37.7059|-97.4270|lutheran||Wichita|KS
-w677178430|Pleasant Valley Church of Christ|37.7435|-97.3637|churchofchrist||Wichita|KS
-w677178434|Saint Jude Roman Catholic Church|37.7398|-97.3627|catholic||Wichita|KS
-w677178439|Pleasant Valley Baptist Church|37.7398|-97.3613|baptist||Wichita|KS
-w677178458|Heritage Family Church|37.7555|-97.3520|||Wichita|KS
-w677184896|Bethany Missionary Baptist Church|37.7247|-97.3502|baptist||Wichita|KS
-w677184900|Emmanuel Church of God in Christ|37.7282|-97.3468|pentecostal||Wichita|KS
-w677197559|Saint Patrick Roman Catholic Church|37.7195|-97.3454|catholic||Wichita|KS
-w677202878|New Beginnings Seventh Day Adventist Church|37.7223|-97.3398|adventist||Wichita|KS
-w677291267|Vintage Faith|37.7085|-97.3675|nondenom||Wichita|KS
-w677302538|University United Methodist Church|37.7232|-97.2932|methodist||Wichita|KS
-w677302573|Grant Chapel African Methodist Episcopal Church|37.7333|-97.2984|methodist||Wichita|KS
-w677302596|Church of the Living God|37.7328|-97.2995|||Wichita|KS
-w677302605|Calvary Baptist Church|37.7320|-97.3001|baptist||Wichita|KS
+w676695180|Emporia Avenue Church of Christ|37.6721|-97.3325|churchofchrist|1144 S Emporia St|Wichita|KS|67211|(316) 262-8045|http://www.thechurch.cc/
+w676719866|Woodland United Methodist Church|37.7119|-97.3523|methodist|1100 W 15th St N|Wichita|KS|67203|(316) 265-6669|http://www.woodlandumc.com/
+w676719870|Faith Temple Church|37.7133|-97.3514||1652 Salina St|Wichita|KS|67203
+w676939166|Tyler Road Southern Baptist Church|37.6742|-97.4448|baptist|571 S Tyler Rd|Wichita|KS|67209|(316) 722-4511|http://tylerroad.org/
+w676954151|Messiah Evangelical Lutheran Church|37.7059|-97.4270|lutheran|1241 N Ridge Rd|Wichita|KS|67212|(316) 722-1771|https://www.messiahlutheranwichita.com/
+w677178430|Pleasant Valley Church of Christ|37.7435|-97.3637|churchofchrist|3317 N Amidon Ave|Wichita|KS|67204|(316) 838-4195|http://www.pvcocwichita.org/
+w677178434|Saint Jude Roman Catholic Church|37.7398|-97.3627|catholic|3030 N Amidon Ave|Wichita|KS|67204|(316) 838-8051|http://stjudewichita.org
+w677178439|Pleasant Valley Baptist Church|37.7398|-97.3613|baptist|3101 N Coolidge Ave|Wichita|KS|67204|(316) 838-6123|http://pvb.church/
+w677178458|Heritage Family Church|37.7555|-97.3520||3840 N Seneca St|Wichita|KS|67204|(316) 942-6652|http://heritagefamilychurch.us
+w677184896|Bethany Missionary Baptist Church|37.7247|-97.3502|baptist|2340 Burns N|Wichita|KS|67204|(316) 260-3950|http://www.go2bethany.com
+w677184900|Emmanuel Church of God in Christ|37.7282|-97.3468|pentecostal|2502 N Mascot Ave|Wichita|KS|67204|(316) 832-0441
+w677197559|Saint Patrick Roman Catholic Church|37.7195|-97.3454|catholic|2007 N Arkansas Ave|Wichita|KS|67203|(316) 262-4683|http://stpatswichita.org/
+w677202878|New Beginnings Seventh Day Adventist Church|37.7223|-97.3398|adventist|209 W 21st St N|Wichita|KS|67203|(316) 267-6504|http://www.newbeginningssda.org/
+w677291267|Vintage Faith|37.7085|-97.3675|nondenom|2135 W 13th St N|Wichita|KS|67203|(316) 943-8953|https://vintagewichita.com/
+w677302538|University United Methodist Church|37.7232|-97.2932|methodist|2220 N Yale Ave|Wichita|KS|67220|(316) 686-6765|http://www.uumc.net/
+w677302573|Grant Chapel African Methodist Episcopal Church|37.7333|-97.2984|methodist|2750 N Hillside St|Wichita|KS|67219|(316) 685-2682|http://www.grantchapelwichita.org/
+w677302596|Church of the Living God|37.7328|-97.2995||2725 N Hillside St|Wichita|KS|67219|(316) 683-4301|http://www.ctlgcwff.org
+w677302605|Calvary Baptist Church|37.7320|-97.3001|baptist|2653 N Hillside St|Wichita|KS|67219|(316) 684-6569|http://calvarybaptistks.org/
 w677332475|Planeview Community Church|37.6359|-97.2967|nondenom||Wichita|KS
-w677332478|Plainview Baptist Church|37.6394|-97.2961|baptist||Wichita|KS
-w677355966|Mount Vernon Church of God|37.6569|-97.3000|pentecostal||Wichita|KS
-w677355968|Calvary Chapel of Wichita|37.6550|-97.2997|nondenom||Wichita|KS
-w677355975|Southside Baptist Church|37.6578|-97.3084|baptist||Wichita|KS
+w677332478|Plainview Baptist Church|37.6394|-97.2961|baptist|2890 S Rutan St|Wichita|KS|67210|(316) 734-3076
+w677355966|Mount Vernon Church of God|37.6569|-97.3000|pentecostal|3115 S Hillside Ave|Wichita|KS|67211
+w677355968|Calvary Chapel of Wichita|37.6550|-97.2997|nondenom|2161 S Hillside St|Wichita|KS|67211|(316) 263-3804|http://www.ccwichita.org/
+w677355975|Southside Baptist Church|37.6578|-97.3084|baptist|1931 S Grove St|Wichita|KS|67211|(316) 267-2694|https://www.southriversidebaptistwichita.org
 w677355992|Saint Christopher's Episcopal Church|37.6534|-97.2901|episcopal||Wichita|KS
-w677496888|Church of the Cross|37.6761|-97.3775|nondenom||Wichita|KS
+w677496888|Church of the Cross|37.6761|-97.3775|nondenom|2901 W Taft St|Wichita|KS|67213|(316) 942-8293|http://www.churchatthecross.us
 w677496893|Iglesia Bautista Getsemani|37.6810|-97.3733|baptist||Wichita|KS||||||es
-w677496928|Meridian Avenue Baptist Church|37.6860|-97.3708|baptist||Wichita|KS
+w677496928|Meridian Avenue Baptist Church|37.6860|-97.3708|baptist|200 N Meridian Ave|Wichita|KS|67203|(316) 943-2397|https://mymabc.com/
 w677551527|West Side Church of God|37.6735|-97.3632|pentecostal||Wichita|KS
-w677551550|Westview Baptist Church|37.6686|-97.3715|baptist||Wichita|KS
-w677565489|Immanuel Baptist Church|37.6681|-97.3349|baptist||Wichita|KS
-w677567917|Bethany United Methodist Church|37.6639|-97.3386|methodist||Wichita|KS
+w677551550|Westview Baptist Church|37.6686|-97.3715|baptist|1325 S Meridian Ave|Wichita|KS|67213|(316) 943-1725|http://www.westviewwichita.com/
+w677565489|Immanuel Baptist Church|37.6681|-97.3349|baptist|1415 S Topeka St|Wichita|KS|67211|(316) 262-1452|http://www.ibcwichita.com/
+w677567917|Bethany United Methodist Church|37.6639|-97.3386|methodist|1601 S Main St|Wichita|KS|67213|(316) 264-4240|http://bethanyvision.com/
 w677744584|Saint Joseph Roman Catholic Church|37.6824|-97.3606|catholic|132 South Millwood|Witchita|KS|67213|(316) 261-5800|https://stjosephwichita.com/
-w677744589|Temple Baptist Church|37.6808|-97.3624|baptist||Wichita|KS
+w677744589|Temple Baptist Church|37.6808|-97.3624|baptist|1826 W Maple St|Wichita|KS|67213|(316) 477-1700|http://dcwichita.com/
 w677744593|St. Mary Orthodox Christian Church|37.6809|-97.3561|orthodox|344 South Martinson Street|Wichita|KS|67213|(316) 264-1576|https://stmarywichita.org/|Sa 17:00-17:45; Su 10:00-11:45
-w678271851|First Metropolitan Community Church of Kansas|37.6847|-97.3156|nondenom||Wichita|KS
-w678278253|Apostolic Christian Church|37.6714|-97.3208|pentecostal||Wichita|KS
-w678315671|West Side United Methodist Church|37.6547|-97.3546|methodist||Wichita|KS
-w678337302|Southwest Baptist Church|37.6375|-97.3506|baptist||Wichita|KS
-w678518205|Saint Anthony Roman Catholic Church|37.6896|-97.3238|catholic||Wichita|KS
-w678534441|New Salem Missionary Baptist Church|37.6880|-97.3105|baptist||Wichita|KS
-w678798564|Saint John's Episcopal Church|37.6919|-97.3340|episcopal|402 North Topeka Avenue|Wichita|KS|67202
+w678271851|First Metropolitan Community Church of Kansas|37.6847|-97.3156|nondenom|156 S Kansas St|Wichita|KS|67211|(316) 267-1852|http://mccwichita.com/
+w678278253|Apostolic Christian Church|37.6714|-97.3208|pentecostal|1202 S Lulu St|Wichita|KS|67211|(316) 267-4021|http://www.apostolicchristian.org
+w678315671|West Side United Methodist Church|37.6547|-97.3546|methodist|2300 S Seneca St|Wichita|KS|67213|(316) 264-9158|http://www.wnaz.org/
+w678337302|Southwest Baptist Church|37.6375|-97.3506|baptist|928 W 31st St S|Wichita|KS|67217|(316) 522-2341|http://www.southwestbaptistchurch.org
+w678518205|Saint Anthony Roman Catholic Church|37.6896|-97.3238|catholic|258 N Ohio Ave|Wichita|KS|67214|(316) 269-4101|http://www.stanthonywichita.com/
+w678534441|New Salem Missionary Baptist Church|37.6880|-97.3105|baptist|158 N Madison Ave|Wichita|KS|67214|(316) 265-4741|http://newsalemmissionarybaptistchurch1.placeweb.site/
+w678798564|Saint John's Episcopal Church|37.6919|-97.3340|episcopal|402 North Topeka Avenue|Wichita|KS|67202|(316) 262-0897|http://www.stjohnswichita.org/
 w681528706|Holy Trinity Church|37.6977|-97.2821|orthodox|805 North Dellrose|Wichita|KS|67208|(316) 681-1165|https://www.holytrinity.ks.goarch.org/||w
 w681532563|St. Michael the Archangel Orthodox Church|37.7964|-97.3042|orthodox|2710 East 61st Street North|Park City|KS|67219|(316) 734-6248|https://www.saintmichaelorthodoxchurch.com/|We 18:00-18:45; Su 10:00-11:45
-w681750974|St. John the Evangelist Catholic Church|37.5640|-97.5558|catholic||Clearwater|KS
-w691406630|Church of Christ|37.6621|-97.2067|churchofchrist|1746 South Greenwich Road|Wichita|KS|67207
-w692609201|Grace Baptist Church|37.9551|-97.1692|baptist||Whitewater|KS
-w704998073|Methodist Church|37.9186|-97.4242|methodist||Sedgwick|KS
+w681750974|St. John the Evangelist Catholic Church|37.5640|-97.5558|catholic|18630 W 71st St S|Clearwater|KS|67149|(620) 545-7171|http://www.stjohnsclonmel.org/
+w691406630|Church of Christ|37.6621|-97.2067|churchofchrist|1746 South Greenwich Road|Wichita|KS|67207|(316) 684-6536|http://www.greenwichroadchurchofchrist.org/
+w692609201|Grace Baptist Church|37.9551|-97.1692|baptist|10907 K-196 Hwy|Whitewater|KS|67154|(316) 799-2063|http://gbcwhitewater.org/
+w704998073|Methodist Church|37.9186|-97.4242|methodist|600 N Commercial Ave|Sedgwick|KS|67135|(316) 215-0060|http://sedgwickmethodist.org
 w742672725|Church of Christ|37.2375|-97.0241|churchofchrist||Winfield|KS
-w764632587|Emmaus Mennonite Church|37.9577|-97.0960|mennonite||Whitewater|KS
-w805463042|Pathway Church Goddard|37.6655|-97.5582|nondenom|18800 West Kellogg Drive|Goddard|KS|67052|||Su 09:00,10:30,12:00,17:30
+w764632587|Emmaus Mennonite Church|37.9577|-97.0960|mennonite|9070 NW Meadowlark Rd|Whitewater|KS|67154|(316) 799-1900|https://www.emmauschurchks.com/
+w805463042|Pathway Church Goddard|37.6655|-97.5582|nondenom|18800 West Kellogg Drive|Goddard|KS|67052|(316) 550-6099|http://pathwaychurch.com/goddard|Su 09:00,10:30,12:00,17:30
 w842641345|Saint Vincent de Paul Church|37.6875|-97.1364|catholic|123 North Andover Road|Andover|KS|67002||https://svdpks.org
-w854255549|South Riverside Baptist Church|37.6174|-97.3161|baptist|4235 South Hydraulic Avenue|Wichita|KS|67216
+w854255549|South Riverside Baptist Church|37.6174|-97.3161|baptist|4235 South Hydraulic Avenue|Wichita|KS|67216|(316) 524-8724|https://www.southriversidebaptistwichita.org/
 w854903877|SouthRock Power House|37.5456|-97.2685|||Derby|KS
 w854903879|Crosswinds Community Evangelical Free Church|37.5447|-97.2683|||Derby|KS
-w854903880|Derby Church of the Nazarene|37.5453|-97.2671|nazarene||Derby|KS
+w854903880|Derby Church of the Nazarene|37.5453|-97.2671|nazarene||Derby|KS||(316) 788-1801|http://www.derbynaz.org/
 w854903881|Gathering Church|37.5447|-97.2670|||Derby|KS
 w931223628|Grace Calvary Fellowship|37.2682|-97.3990|||Wellington|KS
-w931223629|First Christian Church|37.2692|-97.3992|disciples||Wellington|KS
-w962978083|Trinity Episcopal Church|37.0644|-97.0374|episcopal|224 North A Street|Arkansas City|KS|67005
-w965256061|Strangers Rest Baptist Church|37.7294|-97.3086|baptist||Wichita|KS
-w967915625|Aldersgate United Methodist Church|37.7226|-97.4347|methodist|7901 West 21st Street North|Wichita|KS|67205
-w981180843|Parkview Baptist Church|37.6324|-97.3701|baptist|3430 South Meridian Avenue|Wichita|KS|67217
-w983968824|Life.Church|37.7409|-97.4601||3210 North Maize Road|Wichita|KS|67205||https://www.life.church/westwichita/
+w931223629|First Christian Church|37.2692|-97.3992|disciples|123 W 9th St|Wellington|KS|67152|(620) 326-2203|http://fccwellingtonks.org/
+w962978083|Trinity Episcopal Church|37.0644|-97.0374|episcopal|224 North A Street|Arkansas City|KS|67005|(620) 442-1720|http://www.arkcityepiscopal.org/
+w965256061|Strangers Rest Baptist Church|37.7294|-97.3086|baptist|2521 N Grove St|Wichita|KS|67219|(316) 265-9116|http://strangersrestmissionarybaptistchurch.yolasite.com/
+w967915625|Aldersgate United Methodist Church|37.7226|-97.4347|methodist|7901 West 21st Street North|Wichita|KS|67205|(316) 722-8504|http://www.aldersgatechurch.org/
+w981180843|Parkview Baptist Church|37.6324|-97.3701|baptist|3430 South Meridian Avenue|Wichita|KS|67217|(316) 943-7321|http://pvbiblealive.com/
+w983968824|Life.Church|37.7409|-97.4601||3210 North Maize Road|Wichita|KS|67205|(316) 339-0640|https://www.life.church/westwichita/

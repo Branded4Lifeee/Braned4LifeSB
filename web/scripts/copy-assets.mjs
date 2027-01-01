@@ -3,6 +3,7 @@
 import { cpSync, mkdirSync, existsSync, readdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { churches } from './churches.mjs';
 
 const web = join(dirname(fileURLToPath(import.meta.url)), '..');
 const root = join(web, '..');
@@ -46,3 +47,5 @@ for (const [from, to] of copies) {
 mkdirSync(join(out, 'tongue'), { recursive: true });
 for (const f of ['translator-worker.js', 'bergamot-translator-worker.js', 'bergamot-translator-worker.wasm']) cpSync(join(web, 'node_modules/@browsermt/bergamot-translator/worker', f), join(out, 'tongue', f));
 console.log(`copied ${copies.length} shared files`);
+// The churches by state, and how many lie where (churches.mjs).
+console.log(`churches: ${churches(join(out, 'churches')).size} states`);

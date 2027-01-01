@@ -1,7 +1,7 @@
 n11822217152|Living Waters Christian Church|42.7833|-91.1002||119 US 52|Guttenberg|IA|52052|||Su 10:00
 n2503438141|St. Patrick Catholic Church|42.6371|-91.2038|catholic||Colesburg|IA
 n2503440397|St. John Catholic Church|42.4264|-91.3314|catholic||Delhi|IA
-n2506659123|SS. Peter & Paul Catholic Church|42.5551|-91.2139|catholic||Dyersville|IA
+n2506659123|SS. Peter & Paul Catholic Church|42.5551|-91.2139|catholic||Dyersville|IA||(563) 875-7992|http://spiresoffaith.com/
 n354294746|Antioch Church|42.0853|-91.2112|||Anamosa|IA
 n354295290|Bay Church|42.3908|-91.3774|||Delhi|IA
 n354295966|Bethel Church|42.7040|-91.1685|||Colesburg|IA
@@ -9,262 +9,336 @@ n354296066|Bible Church|42.3180|-91.7755|nondenom||Walker|IA
 n354297793|Cass Center Church|42.1683|-91.3109||16192 County Road X31|Anamosa|IA|52205
 n354298072|Center Church|42.0192|-91.2268|||Morley|IA
 n354300333|East Clermont Church|42.9961|-91.5910|||Clermont|IA
-n354302210|First Evangelical Church|42.9718|-91.1765|||Wyalusing|IA
+n354302210|First Evangelical Church|42.9718|-91.1765|lutheran|31743 175th St|Wyalusing|IA|52157|(563) 873-2471|http://firstlutheranri.org
 n354302286|First United Church|42.1364|-91.2288|||Anamosa|IA
 n354302510|Forest Chapel|42.0514|-91.2674|||Anamosa|IA
-n354303673|Golden Church|42.3605|-91.4229|||Ryan|IA
+n354303673|Golden Church|42.3605|-91.4229||2959 190th Ave|Ryan|IA|52330|(563) 932-2545|https://www.ucc.org/church/golden-congregational-ucc
 n354303730|Goshen Church|42.6905|-91.0565|||Cassville|IA
 n354303735|Gospel Message Church|42.9869|-91.7196|||West Union|IA
-n354305660|Highland Church|42.8987|-91.5332|||Elkader|IA
-n354306145|Hoover Church|42.3397|-91.7060|||Quasqueton|IA
+n354305660|Highland Church|42.8987|-91.5332|lutheran|13724 225th St|Elkader|IA|52043|(563) 245-1124|http://highlandlutheranchurch.com
+n354306145|Hoover Church|42.3397|-91.7060|methodist|2900 310th St|Quasqueton|IA|52352|(319) 929-6372|https://hooverwesleyanchurch.com/
 n354306219|Hope Church|42.8028|-91.9629|||Westgate|IA
 n354306435|Immaculate Conception Church|42.2822|-91.3099|catholic||Monticello|IA
-n354312279|Norway Church|42.9358|-91.4304|||Farmersburg|IA
+n354312279|Norway Church|42.9358|-91.4304|lutheran|18829 200th St|Farmersburg|IA|52072|(563) 783-7714
 n354312295|Norwegian Church|42.9644|-91.1761|||Wyalusing|IA
-n354312438|Oak Grove Church|42.1384|-91.8771|||Shellsburg|IA
-n354313496|Parkers Grove Church|42.0606|-91.9098|||Shellsburg|IA
+n354312438|Oak Grove Church|42.1384|-91.8771||6101 32nd Ave|Shellsburg|IA|52332|(319) 453-2065|http://www.oakgrove.cc/
+n354313496|Parkers Grove Church|42.0606|-91.9098|baptist|6612 30th Avenue Dr|Shellsburg|IA|52332|(319) 436-2064|http://parkersgrovebaptist.org/
 n354313868|Pine Creek Mission Church|42.4174|-91.7864|||Quasqueton|IA
-n354315004|Prairie Creek Church|42.2250|-91.9591|||Vinton|IA
-n354317296|Saint John's Church|42.2074|-91.1417|||Monticello|IA
-n354317953|Saint Josephs Church|42.1139|-91.3550|||Anamosa|IA
-n354319254|Saints Peter and Paul Church|42.2392|-91.3202|||Monticello|IA
+n354315004|Prairie Creek Church|42.2250|-91.9591||2755 55th St|Vinton|IA|52349|(319) 443-3359|http://www.prairiecreekchristianchurch.com/
+n354317296|Saint John's Church|42.2074|-91.1417|lutheran|18927 IA-38|Monticello|IA|52310|(319) 465-4842|https://stjohnslutheranmonticello.com/
+n354317953|Saint Josephs Church|42.1139|-91.3550|catholic||Anamosa|IA
+n354319254|Saints Peter and Paul Church|42.2392|-91.3202|lutheran|21069 Prairie Hill Rd|Monticello|IA|52310|(319) 465-4868
 n354319481|Scotch Grove Church|42.1628|-91.0640||15791 95th Avenue|Scotch Grove|IA|52310
 n354319741|Silver Creek Church|42.3697|-91.5790|||Ryan|IA
 n354322291|Union Church|42.6720|-91.7207|||Aurora|IA
 n354322305|Union Church|42.8186|-91.9991|||Westgate|IA
 n354325234|Zion Church|42.6380|-91.2393|||Colesburg|IA
-n354335907|Zion Church|42.1646|-91.1808|||Monticello|IA
-n354342280|Holy Name Catholic Church|42.9625|-91.8060|catholic|120 North Walnut Street|West Union|IA|52175||https://stjosephtheworkercluster.com/
+n354335907|Zion Church|42.1646|-91.1808|lutheran|15531 County Road E17|Monticello|IA|52310|(319) 465-4834|http://www.waynezion.org/
+n354342280|Holy Name Catholic Church|42.9625|-91.8060|catholic|120 North Walnut Street|West Union|IA|52175|(563) 422-3184|https://stjosephtheworkercluster.com/
 n354342284|Victory Christian Church|42.9605|-91.8049||112 South Pine Street|West Union|IA|52175||https://www.westunion.com/business/victory-christian-church
-n354342287|Valleyview Wesleyan Church|42.9511|-91.8085|methodist||West Union|IA
+n354342287|Valleyview Wesleyan Church|42.9511|-91.8085|methodist|103 E Franklin St|West Union|IA|52175|(563) 422-5804|http://choosecrossfirechurch.com/
 n354342293|United Methodist Church|42.9649|-91.8010|methodist|301 Hansen Boulevard|West Union|IA|52175|(563) 422-5277|http://www.umcofwestunioniowa.org/
 n354342297|Bethany Lutheran Church|42.9703|-91.8079|lutheran||West Union|IA
-n354342990|Saint Peters Lutheran Church|42.7693|-91.9922|lutheran||Westgate|IA
+n354342990|Saint Peters Lutheran Church|42.7693|-91.9922|lutheran|280 Main St|Westgate|IA|50681|(563) 578-8664
 n354343009|United Methodist Church|42.8622|-91.8849|methodist||Fayette|IA
 n354343343|Faith Baptist Church|42.6858|-91.9188|baptist||Oelwein|IA
 n354343348|Church of Christ - West Side|42.6780|-91.9243|churchofchrist||Oelwein|IA
-n354343351|Sacred Heart Catholic Church|42.6700|-91.9139|catholic||Oelwein|IA
-n354343460|Illyria Community Church|42.8980|-91.6346|nondenom||Wadena|IA
-n354343483|Lighthouse Assembly of God Church|42.6505|-91.9143|pentecostal||Oelwein|IA
+n354343351|Sacred Heart Catholic Church|42.6700|-91.9139|catholic|600 1st Ave SW|Oelwein|IA|50662|(319) 283-3743|http://www.sacredheartoelwein.com/
+n354343460|Illyria Community Church|42.8980|-91.6346|nondenom|2431 Filmore Rd|Wadena|IA|52141|(563) 426-5115
+n354343483|Lighthouse Assembly of God Church|42.6505|-91.9143|pentecostal|2210 S Frederick Ave|Oelwein|IA|50662|(319) 283-4202|https://www.panoralighthouseassemblyofgod.com
 n354343487|Wadena Community Church|42.8383|-91.6572|presbyterian||Wadena|IA
 n354343520|United Methodist Church|42.7478|-91.6702|methodist||Arlington|IA
-n354343575|Zion American Lutheran Church|42.6783|-91.9077|lutheran||Oelwein|IA
-n354343584|Peace Lutheran Church|42.6787|-91.8945|lutheran||Oelwein|IA
+n354343575|Zion American Lutheran Church|42.6783|-91.9077|lutheran|402 E Charles St|Oelwein|IA|50662|(319) 283-1207|http://www.zionlutheranoelwein.org/
+n354343584|Peace Lutheran Church|42.6787|-91.8945|lutheran|1308 E Charles St|Oelwein|IA|50662|(319) 283-5778|https://www.lcms.org/
 n354343603|United Methodist Church|42.9397|-91.9496|methodist||Hawkeye|IA
-n354343611|Trinity Lutheran Church|42.9355|-91.9529|lutheran||Hawkeye|IA
+n354343611|Trinity Lutheran Church|42.9355|-91.9529|lutheran|116 W Wilbur St|Hawkeye|IA|52147|(563) 427-3358|http://trinitylutheranchurch.com
 n354343626|Abundant Life Christian Fellowship|42.8367|-91.8011|||Fayette|IA
-n354343678|United Methodist Church|42.8425|-91.7999|methodist||Fayette|IA
-n354343713|Saint John Lutheran Church|42.7467|-91.6757|lutheran||Arlington|IA
+n354343678|United Methodist Church|42.8425|-91.7999|methodist|207 E Clark St|Fayette|IA|52142|(563) 425-4126|http://www.umc.org/
+n354343713|Saint John Lutheran Church|42.7467|-91.6757|lutheran|115 Park Ave|Arlington|IA|50606|(563) 633-3885|https://trinityroselle.com
 n354343719|Church of Christ|42.7492|-91.6724|churchofchrist||Arlington|IA
-n354343733|First Baptist Church|42.9569|-91.6313|baptist||Elgin|IA
+n354343733|First Baptist Church|42.9569|-91.6313|baptist|300 Main St|Elgin|IA|52141|(563) 426-5656|http://www.elginfirstbaptist.org
 n354343738|Apostolic Christian Church|42.9555|-91.6257|pentecostal||Elgin|IA
 n354343743|Saint Pauls United Methodist Church|42.9578|-91.6343|methodist||Elgin|IA
-n354343747|Elgin Lutheran Church|42.9552|-91.6332|lutheran||Elgin|IA
-n354343764|West Clermont Lutheran Church|42.9990|-91.6550|lutheran||Clermont|IA
-n354343773|Saint Francis Catholic Church|42.8430|-91.8104|catholic||Fayette|IA
-n354343778|Grace Lutheran Church|42.8430|-91.8029|lutheran||Fayette|IA
-n354343782|Fayette Church|42.8433|-91.8041|||Fayette|IA
+n354343747|Elgin Lutheran Church|42.9552|-91.6332|lutheran|405 Franklin St|Elgin|IA|52141|(563) 426-5776|https://highelgin.wixsite.com/elginlutheran
+n354343764|West Clermont Lutheran Church|42.9990|-91.6550|lutheran|221 Larrabee St|Clermont|IA|52135|(563) 423-7170|https://www.westclermontlutheranchurch.com/contact-info.html
+n354343773|Saint Francis Catholic Church|42.8430|-91.8104|catholic|205 Lovers Ln|Fayette|IA|52142|(563) 425-3228
+n354343778|Grace Lutheran Church|42.8430|-91.8029|lutheran|201 King St|Fayette|IA|52142|(563) 425-3544|http://www.uiu.edu/support/ministry.html
+n354343782|Fayette Church|42.8433|-91.8041|nondenom|205 W State St|Fayette|IA|52142||http://www.fayette.church/
 n354347775|Saint Michaels Catholic Church|42.7429|-91.2618|catholic||Elkader|IA
-n354347782|Saint John Lutheran Church|42.9612|-91.3679|lutheran||Farmersburg|IA
+n354347782|Saint John Lutheran Church|42.9612|-91.3679|lutheran|1 S Main St|Farmersburg|IA|52047|(563) 536-2313|http://www.stjohn-farmersburg.org/
 n354347787|Zion Lutheran Church|42.8597|-91.4043|lutheran||Elkader|IA
 n354347795|Immanuel Hope Lutheran Church|42.7398|-91.2778|lutheran||Elkader|IA
-n354347804|Saint Johns Congregational Church|42.7419|-91.2621|ucc||Elkader|IA
-n354347963|Saint Joseph Catholic Church|42.8642|-91.2354|catholic||Garnavillo|IA
-n354347973|Garnavillo Gospel Hall|42.8622|-91.2340|||Garnavillo|IA
+n354347804|Saint Johns Congregational Church|42.7419|-91.2621|ucc|701 Zapf St|Elkader|IA|52048|(563) 255-2636
+n354347963|Saint Joseph Catholic Church|42.8642|-91.2354|catholic|204 W Oak St|Garnavillo|IA|52049|(563) 964-2234|http://maryicjoseph.org
+n354347973|Garnavillo Gospel Hall|42.8622|-91.2340||506 S Washington St|Garnavillo|IA|52049|(563) 880-0520|http://www.garnavillogospelhall.com/
 n354348012|Peace Evangelical Lutheran Church|42.8680|-91.2349|lutheran||Garnavillo|IA
-n354348223|Saint Pauls Lutheran Church|42.7841|-91.0979|lutheran||Guttenberg|IA
-n354348232|Trinity Lutheran Church|42.7858|-91.0974|lutheran||Guttenberg|IA
-n354348237|Saint Johns Lutheran Church|42.7846|-91.0993|lutheran||Guttenberg|IA
-n354348256|Saint Marys Catholic Church|42.7810|-91.0978|catholic||Guttenberg|IA
-n354348285|United Methodist Church|42.7846|-91.0975|methodist||Guttenberg|IA
+n354348223|Saint Pauls Lutheran Church|42.7841|-91.0979|lutheran|214 S 1st St|Guttenberg|IA|52052|(563) 252-2494|http://www.stjohnsguttenberg.com
+n354348232|Trinity Lutheran Church|42.7858|-91.0974|lutheran|106 S River Park Dr|Guttenberg|IA|52052|(563) 252-1476|https://www.lcms.org/
+n354348237|Saint Johns Lutheran Church|42.7846|-91.0993|lutheran|203 Pearl St|Guttenberg|IA|52052|(563) 252-2355|https://www.stjohnsguttenberg.com/home
+n354348256|Saint Marys Catholic Church|42.7810|-91.0978|catholic|520 S 2nd St|Guttenberg|IA|52052|(563) 252-1247|http://www.maryicjoseph.org
+n354348285|United Methodist Church|42.7846|-91.0975|methodist|200 S 1st St|Guttenberg|IA|52052|(563) 252-2153|http://www.umc.org
 n354351672|Saint Sebalds Lutheran Church|42.7386|-91.5465|lutheran||Strawberry Point|IA
-n354351678|Saint Marys Catholic Church|42.6844|-91.5410|catholic||Strawberry Point|IA
-n354351730|Emmanuel Lutheran Church|42.6878|-91.5349|lutheran||Strawberry Point|IA
-n354351735|Community Bible Church|42.6778|-91.5418|nondenom||Strawberry Point|IA
-n354351751|United Methodist Church|42.6836|-91.5371|methodist||Strawberry Point|IA
+n354351678|Saint Marys Catholic Church|42.6844|-91.5410|catholic|314 W Mission St|Strawberry Point|IA|52076|(563) 933-6166|http://www.vibrantcatholic.com/
+n354351730|Emmanuel Lutheran Church|42.6878|-91.5349|lutheran|305 Elkader St|Strawberry Point|IA|52076|(563) 933-4518|https://www.emanuellutheran.church/
+n354351735|Community Bible Church|42.6778|-91.5418|nondenom|307 Lincoln St|Strawberry Point|IA|52076|(563) 933-2043|http://strawberrycbc.com/gospel
+n354351751|United Methodist Church|42.6836|-91.5371|methodist|202 W Mission St|Strawberry Point|IA|52076|(563) 933-4746|http://www.umc.org/
 n354351757|Ceres Church|42.8225|-91.1879|||Garnavillo|IA
-n354353781|Bethany Lutheran Church|42.8580|-91.4032|lutheran||Elkader|IA
-n354353790|Grace Evangelical Free Church|42.8667|-91.3993|||Elkader|IA
-n354353795|First Congregational Church|42.8547|-91.4012|ucc||Elkader|IA
-n354353799|Saint Josephs Catholic Church|42.8517|-91.4038|catholic||Elkader|IA
-n354353804|Peace United Church of Christ|42.8561|-91.4068|ucc||Elkader|IA
+n354353781|Bethany Lutheran Church|42.8580|-91.4032|lutheran|307 3rd St NE|Elkader|IA|52043|(563) 245-1856|http://www.bethanylutheranelkader.com/
+n354353790|Grace Evangelical Free Church|42.8667|-91.3993|||Elkader|IA||(563) 245-1779|http://elkaderefree.net
+n354353795|First Congregational Church|42.8547|-91.4012|ucc||Elkader|IA|52043|(563) 245-1226|http://lanecompany.com
+n354353799|Saint Josephs Catholic Church|42.8517|-91.4038|catholic|330 1st St SW|Elkader|IA|52043|(563) 245-1214|http://www.vibrantcatholic.com/
+n354353804|Peace United Church of Christ|42.8561|-91.4068|ucc|301 N Main St|Elkader|IA|52043|(563) 245-2126|http://www.peacechurchelkader.org/
 n354353817|Trinity United Methodist Church|42.6444|-91.4015|methodist||Edgewood|IA
-n354353831|United Methodist Church|42.6455|-91.4026|methodist||Edgewood|IA
-n354379907|First Lutheran Church|42.4846|-91.4545|lutheran||Manchester|IA
-n354379913|Saint Mary's Catholic Church|42.4853|-91.4593|catholic||Manchester|IA
-n354379932|First Presbyterian Church|42.4861|-91.4543|presbyterian||Manchester|IA
+n354353831|United Methodist Church|42.6455|-91.4026|methodist|201 W Madison St|Edgewood|IA|52042|(563) 928-6823|http://trinitygnv.org
+n354379907|First Lutheran Church|42.4846|-91.4545|lutheran|313 E Fayette St|Manchester|IA|52057|(563) 927-3420|http://www.firstlutheranmch.com/
+n354379913|Saint Mary's Catholic Church|42.4853|-91.4593|catholic|119 W Fayette St|Manchester|IA|52057|(563) 927-4710|https://www.stmarysrichmond.org
+n354379932|First Presbyterian Church|42.4861|-91.4543|presbyterian|312 E Butler St|Manchester|IA|52057|(563) 927-3762|http://www.fpmanchester.com/
 n354379937|First Baptist Church|42.4855|-91.4568|baptist||Manchester|IA
-n354380301|United Methodist Church|42.4855|-91.4535|methodist||Manchester|IA
+n354380301|United Methodist Church|42.4855|-91.4535|methodist|413 E Butler St|Manchester|IA|52057|(563) 927-4439|http://manchestermethodistchurch.org/
 n354380306|Community Congregational Church|42.4864|-91.4563|ucc||Manchester|IA
 n354380352|New Life Assembly of God Church|42.4847|-91.4363|pentecostal||Manchester|IA
 n354380366|Manchester Evangelical Free Church|42.4839|-91.4585|||Manchester|IA
 n354380371|Living Hope Evangelical Free Church|42.4839|-91.4577|||Manchester|IA
 n354380405|Manchester Gospel Hall|42.5008|-91.4613|||Manchester|IA
-n354384258|Calvary Baptist Church|42.1055|-91.0179|baptist||Onslow|IA
+n354384258|Calvary Baptist Church|42.1055|-91.0179|baptist|107 3rd St|Onslow|IA|52321|(563) 485-2478
 n354384269|Presbyterian Church|42.1097|-91.0140|presbyterian||Onslow|IA
-n354384283|Martelle Christian Church|42.0210|-91.3599|||Martelle|IA
+n354384283|Martelle Christian Church|42.0210|-91.3599||214 S Military St|Martelle|IA|52305|(319) 482-4641|http://www.martellechristianchurch.org/
 n354384422|Presbyterian Church|42.1139|-91.0890|presbyterian||Center Junction|IA
 n354384928|Calvary Foursquare Church|42.1044|-91.2727|pentecostal||Anamosa|IA
-n354384933|First Baptist Church|42.1055|-91.2697|baptist||Anamosa|IA
-n354384942|Saint Pauls Lutheran Church|42.1104|-91.2852|lutheran||Anamosa|IA
-n354384946|First Congregational Church|42.1062|-91.2847|ucc||Anamosa|IA
-n354384951|United Methodist Church|42.1061|-91.2853|methodist||Anamosa|IA
+n354384933|First Baptist Church|42.1055|-91.2697|baptist|1302 E 3rd St|Anamosa|IA|52205|(319) 462-3127|http://www.freewebs.com/anamosabaptistchurch
+n354384942|Saint Pauls Lutheran Church|42.1104|-91.2852|lutheran|103 E Cedar St|Anamosa|IA|52205|(319) 462-4841|http://www.stpaulanamosa.com/
+n354384946|First Congregational Church|42.1062|-91.2847|ucc|107 E 1st St|Anamosa|IA|52205|(319) 462-3796|https://firstcongregationalucc.org/
+n354384951|United Methodist Church|42.1061|-91.2853|methodist|201 S Ford St|Anamosa|IA|52205|(319) 462-3951|http://www.umc.org
 n354384956|Saint Marks Episcopal Church|42.1061|-91.2865|episcopal|107 West 1st Street|Anamosa|IA|52205
-n354385563|Saint Matthews Lutheran Church|42.2402|-91.1898|lutheran||Monticello|IA
-n354385699|Monticello Baptist Church|42.2372|-91.1878|baptist||Monticello|IA
+n354385563|Saint Matthews Lutheran Church|42.2402|-91.1898|lutheran|226 N Cedar St|Monticello|IA|52310|(319) 465-3262|http://stmatthewmonticello.com/
+n354385699|Monticello Baptist Church|42.2372|-91.1878|baptist|201 S Sycamore St|Monticello|IA|52310|(319) 481-9445|http://www.monticellobaptist.com
 n354385703|First Presbyterian Church|42.2378|-91.1917|presbyterian|211 West 1st Street|Monticello|IA|52310|(319) 465-3393|https://fpcmonticello.org/|Su 10:00
-n354385709|Peace United Church of Christ|42.2400|-91.1846|ucc||Monticello|IA
-n354385755|Church of the Nazarene|42.2242|-91.1918|nazarene|16159 County Road E16|Monticello|IA|52310||http://www.newlifechurchnaz.org/
+n354385709|Peace United Church of Christ|42.2400|-91.1846|ucc|410 E Cherry St|Monticello|IA|52310|(319) 465-4438|https://peaceuccmonticellocom.wordpress.com/
+n354385755|Church of the Nazarene|42.2242|-91.1918|nazarene|16159 County Road E16|Monticello|IA|52310|(319) 465-4622|http://www.newlifechurchnaz.org/
 n354385765|First Congregational Church|42.2386|-91.1926|ucc||Monticello|IA
-n354391932|Saint Bonifaces Catholic Church|42.5506|-91.1150|catholic||New Vienna|IA
-n354391989|Saint Pauls Catholic Church|42.3956|-91.1215|catholic||Worthington|IA
-n354392223|Saint Matthias Catholic Church|42.2993|-91.0185|catholic||Cascade|IA
+n354391932|Saint Bonifaces Catholic Church|42.5506|-91.1150|catholic|7401 Columbus St|New Vienna|IA|52065|(563) 921-2465|http://en.wikipedia.org/wiki/Saint_Boniface_Church_
+n354391989|Saint Pauls Catholic Church|42.3956|-91.1215|catholic|301 2nd Ave SW|Worthington|IA|52078|(563) 855-2405|http://spiresoffaith.com/
+n354392223|Saint Matthias Catholic Church|42.2993|-91.0185|catholic|408 3rd Ave SW|Cascade|IA|52033|(563) 852-3524|http://www.stmatthiasparish.com
 n354392319|Evangelical Free Church|42.4844|-91.1090|||Dyersville|IA
 n354392323|New Hope Lutheran Church|42.4708|-91.1190|lutheran||Dyersville|IA
 n354394415|Victory Christian Church|42.0342|-91.6018|||Marion|IA
-n354394452|Church of God Seventh Day|42.0360|-91.5303|pentecostal||Marion|IA
+n354394452|Church of God Seventh Day|42.0360|-91.5303|pentecostal|1691 Marion Airport Rd|Marion|IA|52302|(319) 377-8505|https://www.marioncog7.org
 n354394468|Faith Lutheran Church|42.0458|-91.6288|lutheran|155 Boyson Road Northeast|Marion|IA|52302|(319) 377-9700|https://www.faithlutheran.org/
-n354394475|Church of Christ|42.0350|-91.6032|churchofchrist||Marion|IA
+n354394475|Church of Christ|42.0350|-91.6032|churchofchrist|610 9th Ave|Marion|IA|52302|(319) 377-5175|http://www.marioncoc.com/
 n354394492|Trinity Bible Church|42.0458|-91.5830|nondenom||Marion|IA
 n354398298|First Presbyterian Church|42.6172|-91.9071|presbyterian||Hazleton|IA
 n354398302|First Baptist Church|42.5986|-91.6421|baptist||Lamont|IA
 n354398462|Saint Mary's Catholic Church|42.6028|-91.6449|catholic||Lamont|IA
-n354398498|Grace United Methodist Church|42.5986|-91.6421|methodist||Lamont|IA
-n354398509|Trinity United Methodist Church|42.6200|-91.9041|methodist||Hazleton|IA
-n354398599|Living Water Church|42.4692|-91.8935|||Independence|IA
-n354398601|Saint James Episcopal Church|42.4702|-91.8930|episcopal||Independence|IA
-n354398606|Bethel Baptist Church|42.4711|-91.8867|baptist||Independence|IA
-n354398614|Immanuel Lutheran Church|42.4728|-91.8882|lutheran||Independence|IA
-n354398617|Hope Wesleyan Church|42.4728|-91.8907|methodist||Independence|IA
+n354398498|Grace United Methodist Church|42.5986|-91.6421|methodist|745 Washington St|Lamont|IA|50650|(563) 924-2870|http://www.umc.org
+n354398509|Trinity United Methodist Church|42.6200|-91.9041|methodist|207 1st St N|Hazleton|IA|50641|(319) 636-2784|http://trinityumcfd.org
+n354398599|Living Water Church|42.4692|-91.8935||113 2nd Ave NE|Independence|IA|50644|(319) 334-6723
+n354398601|Saint James Episcopal Church|42.4702|-91.8930|episcopal|202 2nd Ave NE|Independence|IA|50644|(319) 334-4297|http://facebook.com/st.jamesindee
+n354398606|Bethel Baptist Church|42.4711|-91.8867|baptist|614 3rd St NE|Independence|IA|50644|(319) 334-6617|https://t.me/bethelbaptist
+n354398614|Immanuel Lutheran Church|42.4728|-91.8882|lutheran|512 5th St NE|Independence|IA|50644|(319) 334-2511|http://www.immanuelindee.com/
+n354398617|Hope Wesleyan Church|42.4728|-91.8907|methodist|505 4th Ave NE|Independence|IA|50644|(319) 334-7148|http://hopewesleyan.org/
 n354398620|Our Redeemer Church|42.4694|-91.8916|||Independence|IA
-n354398642|Saint John's Catholic Church|42.4702|-91.8900|catholic||Independence|IA
+n354398642|Saint John's Catholic Church|42.4702|-91.8900|catholic|209 5th Ave NE|Independence|IA|50644|(319) 334-7191|https://stjohnstpat.org/
 n354398646|Freedom Baptist Church|42.4680|-91.8929|baptist||Independence|IA
-n354398842|Zion Lutheran Church|42.0907|-91.8713|lutheran||Shellsburg|IA
-n354398853|United Methodist Church|42.2232|-91.8702|methodist||Urbana|IA
-n354398862|First Presbyterian Church|42.0944|-91.8666|presbyterian||Shellsburg|IA
+n354398842|Zion Lutheran Church|42.0907|-91.8713|lutheran|209 Grand Ave SW|Shellsburg|IA|52332|(319) 436-2524|http://stmarkandzion.org/
+n354398853|United Methodist Church|42.2232|-91.8702|methodist||Urbana|IA|52345|(319) 443-2191|https://www.iaumc.org/churchdetail/461833
+n354398862|First Presbyterian Church|42.0944|-91.8666|presbyterian|300 Main St E|Shellsburg|IA|52332|(319) 436-2452|http://www.shellsburg.com/
 n354398997|Delhi United Methodist Church|42.4289|-91.3317|methodist|304 Market Street|Delhi|IA|52223|(563) 922-2791|http://delhimethodist.com/
-n354399032|Colesburg United Methodist Church|42.6396|-91.2024|methodist||Colesburg|IA
+n354399032|Colesburg United Methodist Church|42.6396|-91.2024|methodist|500 1st St|Colesburg|IA|52035|(563) 856-4145|http://www.umc.org
 n354399065|United Methodist Church|42.3466|-91.2463|methodist||Hopkinton|IA
-n354399077|Saint Luke Catholic Church|42.3424|-91.2460|catholic||Hopkinton|IA
-n354399242|Union Protestant Community Church|42.3933|-91.7588|nondenom||Quasqueton|IA
-n354399295|Independence United Methodist Church|42.4675|-91.8904|methodist||Independence|IA
+n354399077|Saint Luke Catholic Church|42.3424|-91.2460|catholic|206 SE 1st St|Hopkinton|IA|52237|(563) 926-2613|http://www.sacredheartstluke.com
+n354399242|Union Protestant Community Church|42.3933|-91.7588|nondenom|212 E Cedar St|Quasqueton|IA|52326|(319) 934-3558
+n354399295|Independence United Methodist Church|42.4675|-91.8904|methodist|313 2nd St SE|Independence|IA|50644|(319) 334-3689|http://www.firstumcindee.com/
 n354399298|United Pentecostal Church|42.4667|-91.8841|pentecostal||Independence|IA
 n354399309|Grace Evangelical Church|42.4667|-91.9013|||Independence|IA
 n354399316|First Baptist Church|42.4675|-91.8916|baptist||Independence|IA
 n354399319|First United Methodist Church|42.4675|-91.8904|methodist||Independence|IA
-n354399358|United Church of Christ|42.4755|-91.7332|ucc||Winthrop|IA
+n354399358|United Church of Christ|42.4755|-91.7332|ucc|354 2nd St N|Winthrop|IA|50682|(319) 935-3353|http://churchofchristunited.com/
 n354399364|Saint Joseph Catholic Church|42.5858|-91.3415|catholic||Greeley|IA
-n354399368|Greeley United Methodist Church|42.5858|-91.3415|methodist||Greeley|IA
+n354399368|Greeley United Methodist Church|42.5858|-91.3415|methodist|201 N Front St|Greeley|IA|52050|(563) 925-2006|http://www.umc.org
 n354399390|First Presbyterian Church|42.3709|-91.8466|presbyterian||Rowley|IA
-n354399405|Edgewood Bible Church|42.6436|-91.4015|nondenom||Edgewood|IA
-n354399444|Saint Mark's Catholic Church|42.6430|-91.3993|catholic||Edgewood|IA
-n354401958|United Church of Christ|42.2045|-91.5230|ucc||Central City|IA
+n354399405|Edgewood Bible Church|42.6436|-91.4015|nondenom|107 S Washington St|Edgewood|IA|52042|(563) 928-6228
+n354399444|Saint Mark's Catholic Church|42.6430|-91.3993|catholic|203 S Locust St|Edgewood|IA|52042|(563) 928-7200|http://www.smproths.org/
+n354401958|United Church of Christ|42.2045|-91.5230|ucc|38 N 5th St|Central City|IA|52214|(319) 438-3065
 n354401980|Calvary Baptist Church|42.2805|-91.5304|baptist||Coggon|IA
-n354401989|United Parish|42.2810|-91.5293|||Coggon|IA
-n354401993|Saint John's Catholic Church|42.2815|-91.5287|catholic||Coggon|IA
+n354401989|United Parish|42.2810|-91.5293||208 3rd St N|Coggon|IA|52218|(319) 435-2202|http://www.umc.org
+n354401993|Saint John's Catholic Church|42.2815|-91.5287|catholic|211 3rd St N|Coggon|IA|52218|(319) 435-2236|http://www.northlinncc.org
 n354402068|New Song Community Church|42.0494|-91.6849|nondenom||Hiawatha|IA
 n354402071|Friendship Baptist Church|42.0481|-91.6796|baptist||Hiawatha|IA
 n354402735|Faith Christian Fellowship|42.0594|-91.4427|||Springville|IA
 n354402742|Bible Presbyterian Church|42.3175|-91.7763|presbyterian||Walker|IA
-n354402756|Zion Presbyterian Church|42.2804|-91.5294|presbyterian||Coggon|IA
+n354402756|Zion Presbyterian Church|42.2804|-91.5294|presbyterian|110 3rd St N|Coggon|IA|52218|(319) 435-2387|https://zionpresia.org
 n427551354|Camp EWALU|42.6730|-91.5931|lutheran||Strawberry Point|IA
 n6636159831|Hope Christian Fellowship|42.0176|-91.6645|||Hiawatha|IA
-n878257770|Living Water United Methodist Church|42.0197|-91.5976|methodist|1155 Grand Avenue|Marion|IA|52302
-n878258041|Prairie Chapel United Methodist Church|42.1089|-91.5418|methodist||Marion|IA
-n878258043|Ascension Lutheran Church|42.0207|-91.5878|lutheran||Marion|IA
+n878257770|Living Water United Methodist Church|42.0197|-91.5976|methodist|1155 Grand Avenue|Marion|IA|52302|(319) 365-6273|http://eastcentral.iaumc.org
+n878258041|Prairie Chapel United Methodist Church|42.1089|-91.5418|methodist|1817 Prairie Chapel Rd|Marion|IA|52302|(319) 377-7506|http://www.prairiechapelmarion.org/
+n878258043|Ascension Lutheran Church|42.0207|-91.5878|lutheran|2210 Grand Ave|Marion|IA|52302|(319) 373-1444
 n878258081|Bible Community Baptist Church|42.2052|-91.4704|baptist||Central City|IA
 n878258099|Christ Community United Methodist Church|42.0524|-91.6147|methodist||Marion|IA
 n878258109|Robins Church of The Brethen|42.0697|-91.6674|||Robins|IA
-n878258268|Church of Covington|42.0070|-91.7630|||Cedar Rapids|IA
-n878258479|New Life Community Church|42.0499|-91.6127|nondenom||Marion|IA
+n878258268|Church of Covington|42.0070|-91.7630||1974 1st Ave|Cedar Rapids|IA|52324|(319) 409-0068|https://www.youtube.com/channel/UCyT8fe-H0RPdDEI2ywvfy1Q
+n878258479|New Life Community Church|42.0499|-91.6127|nondenom|275 W 29th Ave|Marion|IA|52302|(319) 294-9477|http://www.newlifecr.com
 n878258558|Mobile Home Ministries United Methodist|42.0348|-91.5682|methodist||Marion|IA
 n878258560|First Baptist & Cong Church|42.2045|-91.5230|baptist||Central City|IA
 n878258599|Church of Christ of Marion|42.0366|-91.6034|churchofchrist||Marion|IA
 n878258722|First Christian Church|42.2811|-91.5295|disciples||Coggon|IA
 n9747772577|Liberty Baptist Church|42.0320|-91.6289|baptist|5331 North Park Place|Marion|IA||(319) 560-8350|https://crlibertybaptistchurch.org/
-r15093907|First Baptist Church of Marion|42.0390|-91.5818|baptist||Marion|IA
-r18419234|Fairview Baptist Church|42.0782|-91.3300|baptist||Anamosa|IA
+o10215002854937|harvest Baptist Church|42.6920|-91.9127|baptist|1105 N Frederick Ave|Oelwein|IA|50662|(319) 509-0303
+o104623692460013|Wind & Fire Ministries|42.0981|-91.6578||3243 Wind and Fire Dr|Marion|IA|52302|(319) 294-5307|http://www.wfmmissionsbase.org
+o1058618330309|Iglesia de Dios Fuente de Vida|42.0100|-91.6335||144 32nd St Dr SE|Cedar Rapids|IA|52403|(563) 379-1469||||es
+o106247632956425|Spirit of Life Church|42.3934|-91.7564||406 Cedar St E|Quasqueton|IA|52326
+o107535085111868|Living Water Bible Fellowship|42.7845|-91.1010|nondenom|119 US-52|Guttenberg|IA|52052|(563) 252-3677|http://livingwaterbible.com/
+o115240721250968|Troy Mills Christian Church|42.2930|-91.6838||3257 Wieckham St|Walker|IA|52344|(319) 329-6407|https://www.youtube.com/@TroyMillsChristianChurch
+o116071821801002|Believers in Grace Fellowship|42.6827|-91.5321|||Strawberry Point|IA|52076|(563) 933-4007
+o119118846795048|Connections Church|42.4696|-91.1170||633 16th Ave SE|Dyersville|IA|52040|(563) 239-3411|https://www.youtube.com/@ConnectionsChurchDyersville
+o123678458807752|Christian Life Church|42.4829|-91.8892||1312 5th Ave NE|Independence|IA|50644|(319) 334-6978
+o128474466284209|Greater Works Church|42.0214|-91.6813||2531 42nd St NE|Cedar Rapids|IA|52402
+o132591810842173|Lafayette Bible Fellowship|42.1460|-91.6769|nondenom|3196 Lafayette Rd|Alburnett|IA|52202|(319) 343-6148|http://www.lafayettechristianchurch.com/
+o134015474372413|Springs of Life Foursquare Church - Anamosa|42.1043|-91.2746|pentecostal|1001 E 3rd St|Anamosa|IA|52205|(319) 462-2886|http://www.springsanamosa.com/
+o139899629318451|ConnectPoint Church|42.0576|-91.6370||2773 E Robins Rd|Marion|IA|52402|(319) 310-9909|http://connectpoint.church/
+o144242426030857|Good Shepherd Baptist Church|42.0133|-91.6376|baptist|327 35th St NE|Cedar Rapids|IA|52402|(515) 573-0379|http://www.goodshepherdbaptistcr.com/
+o144867227991980|Urbana Christian Church|42.2232|-91.8703||108 E Jefferson Ave S|Urbana|IA|52345|(319) 443-2288|http://urbanachristianchurch.com
+o150272814007647|Highland Lutheran Church|42.8466|-91.4073|lutheran|225 Reimer St SW|Elkader|IA|52043|(563) 245-1124
+o150448339875189|Berean Bible Church|42.2248|-91.1906|nondenom|County Home Rd|Monticello|IA|52310|(319) 480-8065|https://bbcmonticello.com/
+o153020099643602|Creekside Bible Church|42.0391|-91.5642|nondenom|1410 44th St|Marion|IA|52302|(319) 377-4307|http://creeksideon44th.com/
+o155632059875747|Prairie Lakes Church Independence|42.4550|-91.9192||2320 Iowa Ave|Independence|IA|50644|(319) 332-2600|https://prairielakeschurch.org/independence
+o15744706158861|Faith Bible Fellowship|42.9642|-91.7850|nondenom|10024 Golden Rd|West Union|IA|52175|(253) 339-5637|https://www.faithbiblewu.com/
+o16230981135379|Grace Street Church|42.0324|-91.6096||121 Marion Blvd|Marion|IA|52302|(319) 804-8687|https://gracestreet.church/
+o162815170279290|St Mark's Parish Center|42.6826|-91.5398||207 Locust St|Strawberry Point|IA|52076|(563) 928-7200
+o164051220866592|Cornerstone Church|42.0320|-91.6162||925 Blairs Ferry Rd|Marion|IA|52302|(319) 447-1688|https://open.spotify.com/show/11x4njGjs3immVYP9qV0fm
+o165061976674828|Lighthouse Baptist Church|42.1071|-91.2760|baptist|109 S Linn St|Anamosa|IA|52205|(319) 777-1910|http://www.lbcanamosa.com/
+o16686709623977|St. Luke's Methodist Church|42.2406|-91.1883|methodist||Monticello|IA
+o167041896045038|Community Baptist Church|42.0540|-91.6006|baptist|3290 9th St|Marion|IA|52302|(319) 431-6241|http://cbc-marion.org/
+o175831725459174|Evangelical Free Church|42.6539|-91.9041||225 20th St SE|Oelwein|IA|50662|(319) 283-3101|https://sites.google.com/site/oelweinefree
+o179005764743917|theStone Church|42.4683|-91.4376||18175 222nd St|Manchester|IA|52057|(563) 927-2851|http://thestone.life/
+o184320746412781|Hawkeye Seventh-day Adventist Church|42.9373|-91.9499|adventist|203 S 2nd St|Hawkeye|IA|52147|(563) 427-5324|http://hawkeyechurch.org/
+o186744520865736|New Beginnings Church|42.0462|-91.6765||910 Boyson Ct|Hiawatha|IA|52233|(319) 294-5393|http://newbeginchurch.com
+o187286273372954|Twin Pines Baptist Church|42.0698|-91.6587|baptist|95 S Mentzer Rd|Robins|IA|52328|(319) 393-7642|http://twinpinesbaptist.com
+o189404181347545|Servants of Christ Lutheran Church|42.0703|-91.6674|lutheran|265 S 2nd St|Robins|IA|52328|(563) 682-7359|https://servantsofchristnalc.org/
+o191851077259569|First Baptist Church Elgin IA|42.9576|-91.6463|baptist|22526 Canoe Rd|Elgin|IA|52141|(563) 426-5272|http://elginfirstbaptist.org/
+o201908524264471|Riverview Bible Church|42.2053|-91.5270|nondenom|216 Commercial St|Central City|IA|52214|(319) 438-3022|https://riverviewbiblechurch.churchtrac.com/
+o206648425699439|Springs of Life Church|42.0020|-91.7077||2300 26th St NW|Cedar Rapids|IA|52405|(319) 261-1023|http://springscr.church/
+o210148284094571|St. Francis of Assisi, Fayette|42.8428|-91.8116|catholic|206 Lovers Ln|Fayette|IA|52142||http://www.stjosephtheworkercluster.com/
+o210778742512719|Christian Church|42.1517|-91.6183||305 N Main Ave|Alburnett|IA|52202|(319) 842-2392|https://www.albicc.com/
+o213216344638806|First Light Christian Fellowship|42.0433|-91.5985||1050 McGowan Blvd|Marion|IA|52302|(319) 377-9710
+o223180226933137|Clermont Presbyterian Church|42.9999|-91.6558|presbyterian||Clermont|IA
+o224569854484760|Jazzercise|42.0238|-91.6268||4444 1st Ave NE|Cedar Rapids|IA|52402|(319) 362-3866|http://jazzercise.com
+o22858464352371|Radiant Church|42.4811|-91.4758||1208 W Marion St|Manchester|IA|52057|(319) 393-6353|http://radiantchurch.live/
+o234660063499720|Winners Chapel International Iowa|42.0160|-91.7007||4211 Glass Rd NE|Cedar Rapids|IA|52402|(309) 498-8017
+o236285017874865|Oelwein Christian Church|42.6498|-91.9145||2210 S Frederick Ave|Oelwein|IA|50662|(319) 284-9916|http://oelweinchurch.com/
+o247033102520405|Iglesia Refugio|42.0071|-91.6341|pentecostal|115 30th St Dr SE|Cedar Rapids|IA|52403|(319) 651-4833||||es
+o256011313126803|Ministries of Francis Frangipane|42.0308|-91.6296||5270 N Park Pl NE #114|Cedar Rapids|IA|52402|(319) 395-7833|https://www.goodreads.com/author/show/67.Francis_Frangipane
+o258001457932316|Veritas Church / Urbana|42.2269|-91.8855||104 Towne Centre Dr|Urbana|IA|52345|(319) 320-1314|http://veritasurbana.com/
+o260180129960569|Lima Church|42.8699|-91.7399||16550 Heron Rd|Fayette|IA|52142|(563) 425-3225|http://www.limachurch.com
+o268861283948937|Oasis Church|42.0268|-91.6260|||Cedar Rapids|IA|||http://www.oasisfamily.org/
+o273573727299564|Triumphant Church|42.4476|-91.8916||2383 Jamestown Ave #9714|Independence|IA|50644|(319) 334-2407|http://iamtriumphant.com
+o275867469668513|Kingdom Encounter Church|42.0041|-91.6446||701 25th St NE|Cedar Rapids|IA|52402|(319) 200-5040|https://www.kingdomencounterchurch.com
+o31467492156264|Christ Community Church|42.4866|-91.4562|nondenom|205 E Howard St|Manchester|IA|52057|(563) 927-4772|http://www.christcommdelcoia.org/
+o33331429450729|Iglesia de Restauracion Internacional|42.0323|-91.6674||5400 Center Point Rd NE|Cedar Rapids|IA|52402|(319) 451-9933||||es
+o35887917888310|Calvary Bible Church|42.8033|-91.5409|nondenom|413 Washington St|Volga|IA|52077|(563) 767-2925|http://vmchurches.org/c/calvary-bible-church/
+o38170047953940|New Life Outreach Worship Center COGIC|42.0220|-91.6885|pentecostal|3300 42nd St NE|Cedar Rapids|IA|52402|(319) 826-1233
+o38476951884954|Peace Evangelical Lutheran|42.9026|-91.1487|lutheran|410 Main St|Clayton|IA|52049|(563) 964-9111|http://www.peaceevangelical.com
+o39466680358971|Iglesia Puente de Salvación, ACM|42.0221|-91.6614||1622 42nd St NE|Cedar Rapids|IA|52402|(319) 651-9052||||es
+o40460443891259|Community of Christ|42.0356|-91.6946||1500 Blairs Ferry Rd|Hiawatha|IA|52233|(319) 393-5154|http://joyhopelovepeace.com/
+o41305934964047|Grace Fellowship Christian Church|42.0734|-91.3341||23456 CR|Anamosa|IA|52205
+o50626801552316|The Church of Grace|42.0956|-91.8736||301 Grove St NW|Shellsburg|IA|52332|(319) 436-3691|https://churchofgrace.snappages.site/
+o53873816985312|First Pentecostal|42.0239|-91.6449|pentecostal|749 Old Marion Rd NE|Cedar Rapids|IA|52402|(319) 378-1820|http://www.fpc-cr.org
+o53921262305433|New Hope church|42.2856|-91.7791||101 Ely St|Walker|IA|52352|(319) 448-4689
+o58481307018292|Marion Methodist|42.0565|-91.5534|methodist|5050 Rec Dr|Marion|IA|52302|(319) 377-4856|http://www.marionmethodist.org/
+o62502370493509|Indee Community Bible Church|42.4674|-91.8915|nondenom|301 2nd St SE|Independence|IA|50644|(319) 334-2135|http://www.indeechurch.org/
+o64110041264250|United Church of Monticello|42.2402|-91.1902||123 N Chestnut St|Monticello|IA|52310|(319) 465-3473|https://www.iaumc.org/churchdetail/462206
+o64663056543482|Boundary Community Church|42.0383|-91.6000|nondenom|943 13th Ave|Marion|IA||(250) 575-0116|https://www.boundarycommunitychurch.com/
+o72611373720810|New Glory International Church|42.0341|-91.6956||3801 Blairs Ferry Rd NE|Cedar Rapids|IA|52402|(315) 706-6105
+o76596462587002|Grace Evangelical Free Church|42.8220|-91.4063||27802 Highway 13|Elkader|IA|52043|(563) 245-1779|http://www.elkaderefree.com/
+o78508311311704|Calvary Evangelistic Center|42.4816|-91.8871|pentecostal|700 13th St NE|Independence|IA|50644|(319) 334-2743|http://calvary-center.com/
+o78547285820830|Marion Lutheran Church-Gunder|42.9700|-91.5130|lutheran|14734 Agate Rd|Elgin|IA|52141|(563) 864-3180
+o80365181963648|Radiant Church|42.0300|-91.6865||3233 Blairs Ferry Rd NE|Cedar Rapids|IA|52402|(319) 393-6353|http://radiantchurch.live/
+o82431481419843|Risen Hope Church Anamosa|42.1049|-91.2625||103 Chamber Dr|Anamosa|IA|52205||https://www.risenhopechurch.us/
+o86720161039672|Mission In Christ Lutheran Church|42.6802|-91.5238|lutheran|312 E Mission St|Strawberry Point|IA|52076|(563) 933-6525|http://www.missioninchristlutheran.org/
+o94236269808447|Victorious Life Church Marion|42.0199|-91.5975||1155 Grand Ave|Marion|IA|52302
+o9945628762835|CR Sanctuary|42.0482|-91.6621||1700 Boyson Rd NE|Cedar Rapids|IA|52402|(319) 241-7199|http://crsanctuary.com/
+r15093907|First Baptist Church of Marion|42.0390|-91.5818|baptist|1260 29th St|Marion|IA|52302|(319) 377-3275
+r18419234|Fairview Baptist Church|42.0782|-91.3300|baptist|23194 County Road E34|Anamosa|IA|52205|(319) 821-1526|https://www.fairviewmennonite.com
 r9683984|Christ Episcopal Church|42.0202|-91.6358|episcopal|220 40th Street Northeast|Cedar Rapids|IA|52402|(319) 363-2029|https://christepiscopal.org|Su 08:00,10:30
-w1001611180|Gospel Light Baptist Church|42.0280|-91.6069|baptist||Marion|IA
+w1001611180|Gospel Light Baptist Church|42.0280|-91.6069|baptist|305 2nd Ave|Marion|IA|52302|(319) 373-2470|https://gospellightmarion.com/
 w101225086|Zion Lutheran Church|42.0364|-91.6713|lutheran|201 1st Avenue|Hiawatha|IA|52233|(319) 393-2013|https://zionhiawatha.org/|Su 09:00; Sa 18:00
 w1014968306|Discovery Christian Center|42.0328|-91.6311||463 Northview Place Northeast|Marion|IA|52302|(319) 431-4752|https://dccvision.com/
-w1018944842|Grace Baptist Church|42.0162|-91.5983|baptist||Marion|IA
+w1018944842|Grace Baptist Church|42.0162|-91.5983|baptist|1461 E Post Rd|Marion|IA|52302|(319) 377-9448|http://www.gbcmarion.com/
 w1085909153|Community Presbyterian Church|42.2990|-91.0095|presbyterian||Cascade|IA
 w1089740657|Holy Trinity Roman Catholic Church|42.6022|-91.0745|catholic||Luxemburg|IA
-w1104551453|Saint Josephs Catholic Church|42.0418|-91.5952|catholic||Marion|IA
+w1104551453|Saint Josephs Catholic Church|42.0418|-91.5952|catholic|1790 14th St|Marion|IA|52302|(319) 377-4869|http://www.stjoesmarion.org/
 w1108066959|Emmanuel United Methodist Church|42.7751|-91.8806|methodist||Maynard|IA
-w1108066969|Saint Paul Lutheran Church|42.7747|-91.8841|lutheran||Maynard|IA
-w1108444211|Stanley Union Church|42.6433|-91.8108|||Oelwein|IA
-w1109070728|Sacred Heart Catholic Church|42.8020|-91.5436|catholic||Volga|IA
+w1108066969|Saint Paul Lutheran Church|42.7747|-91.8841|lutheran|160 6th St N|Maynard|IA|50655|(563) 637-2265|http://www.stpaulmaynard.com
+w1108444211|Stanley Union Church|42.6433|-91.8108||126 Winslow St N|Oelwein|IA|50671|(319) 634-3757|https://vmchurches.org/page/stanley-union-church/
+w1109070728|Sacred Heart Catholic Church|42.8020|-91.5436|catholic||Volga|IA|52077|(563) 928-7200|http://www.vibrantcatholic.com/
 w1109070735|Calvary Baptist Church|42.8033|-91.5408|baptist||Volga|IA
 w1109153628|United Methodist Church of Volga|42.8052|-91.5414|methodist||Volga|IA
-w1109153629|Saint Paul Lutheran Church|42.8012|-91.5416|lutheran||Volga|IA
-w1115503973|Saint Patrick Catholic Church|42.3490|-91.4832|catholic||Ryan|IA
-w1115528633|Peace Lutheran Church|42.3500|-91.4828|lutheran||Ryan|IA
+w1109153629|Saint Paul Lutheran Church|42.8012|-91.5416|lutheran|700 Washington St|Volga|IA|52077|(563) 933-6127
+w1115503973|Saint Patrick Catholic Church|42.3490|-91.4832|catholic|615 Howard St|Ryan|IA|52330|(563) 932-2151|http://www.blessedtrinitycluster.org
+w1115528633|Peace Lutheran Church|42.3500|-91.4828|lutheran|504 Franklin St|Ryan|IA|52330|(563) 932-2262|http://elc-elyria.org
 w1122106436|Marion Gospel Hall|42.0203|-91.6026|||Marion|IA
-w1133514183|Squaw Creek Baptist Church|42.0392|-91.5639|baptist||Marion|IA
-w1134972260|First Christian Church|42.1916|-91.7826|disciples||Center Point|IA
-w1136239494|Center Point United Methodist Church|42.1933|-91.7953|methodist||Center Point|IA
+w1133514183|Squaw Creek Baptist Church|42.0392|-91.5639|baptist|1410 44th St|Marion|IA|52302|(319) 377-4307|http://www.squawcreekchurch.com/
+w1134972260|First Christian Church|42.1916|-91.7826|disciples|530 E State St|Center Point|IA|52213|(319) 849-1525|https://firstchristiancp.wordpress.com
+w1136239494|Center Point United Methodist Church|42.1933|-91.7953|methodist||Center Point|IA||(319) 849-2518|http://www.iaumc.org
 w1153914149|Open Door Christian Church|42.0252|-91.5943|||Marion|IA
-w1154894481|Alburnett United Methodist Church|42.1468|-91.6190|methodist||Alburnett|IA
-w1157475714|Antioch Christian Church|42.6856|-91.9029|||Oelwein|IA|||https://lifeisforliving.org/
-w1157476052|Grace United Methodist Church|42.6802|-91.9130|methodist||Oelwein|IA|||https://www.umc.org/en/find-a-church/church?id=131214
-w1157476347|First Baptist Church|42.6796|-91.9118|baptist||Oelwein|IA|||http://fbcoelwein.weebly.com/
-w1160585444|Immaculate Conception Catholic Church|42.4772|-91.5902|catholic||Masonville|IA
-w1160952411|Saint Patrick Catholic Church|42.4690|-91.7314|catholic||Winthrop|IA
+w1154894481|Alburnett United Methodist Church|42.1468|-91.6190|methodist|221 S Main Ave|Alburnett|IA|52202|(319) 842-2388
+w1157475714|Antioch Christian Church|42.6856|-91.9029||531 8th Ave NE|Oelwein|IA|50662|(319) 377-3410|https://lifeisforliving.org/
+w1157476052|Grace United Methodist Church|42.6802|-91.9130|methodist|9 1st St NE|Oelwein|IA|50662|(319) 283-3910|https://www.umc.org/en/find-a-church/church?id=131214
+w1157476347|First Baptist Church|42.6796|-91.9118|baptist|31 1st Ave NE|Oelwein|IA|50662|(319) 283-1760|http://fbcoelwein.weebly.com/
+w1160585444|Immaculate Conception Catholic Church|42.4772|-91.5902|catholic|608 Bernhart St|Masonville|IA|50654|(563) 927-4710|http://blessedtrinitycluster.org
+w1160952411|Saint Patrick Catholic Church|42.4690|-91.7314|catholic|555 1st St S|Winthrop|IA|50682|(319) 334-7191|https://stjohnstpat.org/
 w1163952552|Faith United Methodist Church;Morley City Hall|42.0066|-91.2481|methodist||Morley|IA
-w1167428856|Alice United Methodist Church|42.1987|-91.6955|methodist||Center Point|IA
-w1168373717|Saint John's Lutheran Church|42.5767|-91.5452|lutheran||Dundee|IA
-w1168874375|Saint Joseph Catholic Church|42.2362|-91.4257|catholic||Prairieburg|IA
-w1169695484|Methodist Church|42.0596|-91.0059|methodist||Wyoming|IA
+w1167428856|Alice United Methodist Church|42.1987|-91.6955|methodist|4617 Alice Rd|Center Point|IA|52213|(319) 849-2561|http://umc.org
+w1168373717|Saint John's Lutheran Church|42.5767|-91.5452|lutheran|214 S Main St|Dundee|IA|52038|(563) 932-2262
+w1168874375|Saint Joseph Catholic Church|42.2362|-91.4257|catholic|300 West Ave|Prairieburg|IA|52219|(319) 437-2161|http://northlinncc.org/contacts
+w1169695484|Methodist Church|42.0596|-91.0059|methodist|107 N Washington St|Wyoming|IA|52362|(563) 488-3402|http://wmchurchiowa.org/
 w1169697966|Lutheran Church|42.0592|-91.0089|lutheran||Wyoming|IA
-w1169697995|Presbyterian Church|42.0600|-91.0117|presbyterian||Wyoming|IA
-w1189752111|Saint Paul's Lutheran Church|42.6178|-91.7284|lutheran||Aurora|IA
-w1189754892|Aurora Methodist Church|42.6225|-91.7296|methodist||Aurora|IA
-w1202345026|Walker United Methodist Church|42.2855|-91.7792|methodist||Walker|IA
-w1202345047|Sacred Heart Catholic Church|42.2870|-91.7798|catholic||Walker|IA
+w1169697995|Presbyterian Church|42.0600|-91.0117|presbyterian|201 N Maple St|Wyoming|IA|52362|(563) 488-3328|http://www.first-pres.org
+w1189752111|Saint Paul's Lutheran Church|42.6178|-91.7284|lutheran|109 Prospect St|Aurora|IA|50607|(319) 634-3602|http://www.stpaulaurora.org
+w1189754892|Aurora Methodist Church|42.6225|-91.7296|methodist|506 Luella St|Aurora|IA|50607|(319) 634-3333
+w1202345026|Walker United Methodist Church|42.2855|-91.7792|methodist|Ely Street|Walker|IA|52352|(319) 448-4689|http://www.walkeriaumc.org
+w1202345047|Sacred Heart Catholic Church|42.2870|-91.7798|catholic|516 Rowley St|Walker|IA|52352|(319) 448-4241|http://www.heartofmary.org/
 w1202345049|Scared Heart Parish Center|42.2873|-91.7798|||Walker|IA
-w1202379233|Walker Bible Church|42.2917|-91.7802|nondenom||Walker|IA
-w1204306655|United Methodist Church|42.3715|-91.8444|methodist||Rowley|IA
-w1206224734|Center Point Rd Church of Christ|42.0994|-91.6978|churchofchrist||Robins|IA
+w1202379233|Walker Bible Church|42.2917|-91.7802|nondenom|510 Linn St|Walker|IA|52352|(319) 448-4452
+w1204306655|United Methodist Church|42.3715|-91.8444|methodist|201 Rowley St|Rowley|IA|52329|(319) 938-2605|https://www.iaumc.org/churchdetail/462558
+w1206224734|Center Point Rd Church of Christ|42.0994|-91.6978|churchofchrist|3264 N Center Point Rd|Robins|IA|52302|(319) 393-5502|http://cpr-coc.org/
 w1210515072|Spirit & Truth Apostolic Fellowhip|42.0312|-91.5996|pentecostal||Marion|IA
-w1214591236|Salem Church|42.1604|-91.6725|||Alburnett|IA
-w1223293083|Martelle United Methodist Church|42.0201|-91.3599|methodist||Martelle|IA
-w1232474621|Linn Grove Presbyterian Church|42.0057|-91.4047|presbyterian||Martelle|IA|||||w
-w1232814878|Whittier Friends Meeting|42.0933|-91.4636|quaker||Springville|IA
+w1214591236|Salem Church|42.1604|-91.6725||4098 E Otter Rd|Alburnett|IA|52202|(319) 842-2624
+w1223293083|Martelle United Methodist Church|42.0201|-91.3599|methodist|107 South St|Martelle|IA|52305|(319) 482-3361|http://www.umc.org
+w1232474621|Linn Grove Presbyterian Church|42.0057|-91.4047|presbyterian|2000 Linn Grove Rd|Martelle|IA|52314|(319) 482-7611|https://www.dandb.com/.../linngrovechurch-mountvernon-ia-22032072.html||w
+w1232814878|Whittier Friends Meeting|42.0933|-91.4636|quaker|3200 Whittier Rd|Springville|IA|52336|(319) 895-8133|https://www.fgcquaker.org/connect/quaker-finder/whittier-friends-meeting-con
 w1234122239|Apostolic Assembly of Anamosa|42.0724|-91.3463|pentecostal||Anamosa|IA
-w1234176683|New Covenant Bible Church|42.0861|-91.6979|nondenom||Robins|IA
-w1239264935|Toddville Free Methodist Church|42.0980|-91.7180|methodist||Robins|IA
+w1234176683|New Covenant Bible Church|42.0861|-91.6979|nondenom|3090 N Center Point Rd|Robins|IA|52411|(319) 395-0021|https://ncbc.church/
+w1239264935|Toddville Free Methodist Church|42.0980|-91.7180|methodist|309 Johnson Dr|Robins|IA|52341|(319) 393-1490|https://toddville-free-methodist-church.hub.biz/
 w1239264938|Toddville Church of Christ|42.0993|-91.7189|churchofchrist||Robins|IA
-w1300845894|Blair Ridge Baptist Church|42.0419|-91.7264|baptist||Hiawatha|IA
-w1318203789|Saint Pauls Lutheran Church|42.8664|-91.2382|lutheran||Garnavillo|IA
-w1318282149|Saint Peter Lutheran Church|42.8688|-91.2392|lutheran||Garnavillo|IA
+w1300845894|Blair Ridge Baptist Church|42.0419|-91.7264|baptist|4502 Blairs Ferry Rd|Hiawatha|IA|52411|(319) 393-3900|https://www.blairridge.org
+w1318203789|Saint Pauls Lutheran Church|42.8664|-91.2382|lutheran|104 S Adams St|Garnavillo|IA|52049|(563) 964-2468|http://www.firststpaul.net/
+w1318282149|Saint Peter Lutheran Church|42.8688|-91.2392|lutheran|301 N Adams St|Garnavillo|IA|52049|(563) 964-2459|http://stpetergarnavillo.com/
 w1318283731|First Congregational Church|42.8634|-91.2347|ucc||Garnavillo|IA
-w1327980896|Zion Lutheran Church|42.9067|-91.1032|lutheran|225 North Bagley Avenue|Bagley|WI|53801
-w1375461228|First Presbyterian Church|42.4691|-91.9009|presbyterian||Independence|IA
-w1376642341|Cornerstone Foursquare Church|42.4628|-91.9204|pentecostal||Independence|IA
+w1327980896|Zion Lutheran Church|42.9067|-91.1032|lutheran|225 North Bagley Avenue|Bagley|WI|53801|(608) 996-2672
+w1375461228|First Presbyterian Church|42.4691|-91.9009|presbyterian|115 6th Ave NW|Independence|IA|50644|(319) 334-3523|http://www.pcusa.org/
+w1376642341|Cornerstone Foursquare Church|42.4628|-91.9204|pentecostal|707 20th Ave SW|Independence|IA|50644|(319) 334-4489|http://www.cornerstonefoursquarechurch.org/
 w1465783386|Saint Josephs Catholic Church|42.4414|-91.0047|catholic||Farley|IA
 w1465783387|New Hope Lutheran Mission|42.4414|-91.0114|lutheran|502 2nd Avenue Southwest|Farley|IA|52046
 w1507529566|St. Matthew Lutheran Church|42.2401|-91.1898|lutheran||Monticello|IA
 w1597863119|Saint Peter Lutheran Church|42.6013|-91.6407|lutheran|615 Church Street|Lamont|IA|50650
-w243362940|First Presbyterian Church|42.0345|-91.5973|presbyterian||Marion|IA
+w243362940|First Presbyterian Church|42.0345|-91.5973|presbyterian|802 12th St|Marion|IA|52302|(319) 377-7309|http://www.fpcmarion.org
 w243364769|St Pius X Catholic Church|42.0281|-91.6596|catholic|4949 Council Street Northeast|Cedar Rapids|IA|52402||https://www.crpiusx.org
-w243482312|First United Methodist Church|42.0341|-91.5965|methodist||Marion|IA
-w323350331|Redemption Ministries|42.0041|-91.6445||701 25th Street Northeast|Cedar Rapids|IA|52402||https://www.redemptioniowa.com
+w243482312|First United Methodist Church|42.0341|-91.5965|methodist|1298 7th Ave|Marion|IA|52302|(319) 377-4856
+w323350331|Redemption Ministries|42.0041|-91.6445||701 25th Street Northeast|Cedar Rapids|IA|52402|(319) 265-4463|https://www.redemptioniowa.com
 w323350545|Grace Brethren Church of Cedar Rapids|42.0068|-91.6398|mennonite|2905 D Avenue Northeast|Cedar Rapids|IA|52402
 w339197279|Alburnett Christian Church|42.1518|-91.6183|||Alburnett|IA
 w369275151|Noelridge Park Church|42.0227|-91.6527|baptist|1147 Clifton Street Northeast|Cedar Rapids|IA|52402|(319) 393-8841|https://noelridge.net/|Su 10:15
 w384532399|Saint Patricks Catholic Church|42.1107|-91.2864|catholic||Anamosa|IA
 w541368122|Buffalo Evan United Brethren|42.0344|-91.7027|mennonite||Hiawatha|IA
-w560488794|Saint Francis Xavier Roman Catholic Basilica|42.4843|-91.1263|catholic||Dyersville|IA
-w638722264|Christ United Presbyterian Church|42.6782|-91.9117|presbyterian||Oelwein|IA
+w560488794|Saint Francis Xavier Roman Catholic Basilica|42.4843|-91.1263|catholic|104 3rd St SW|Dyersville|IA|52040|(563) 875-7325|http://www.xavierbasilica.com
+w638722264|Christ United Presbyterian Church|42.6782|-91.9117|presbyterian|100 E Charles St|Oelwein|IA|50662|(319) 283-1656
 w641637956|First Assembly of God Church|42.0301|-91.6869|pentecostal|3233 Blairs Ferry Rd NE|Cedar Rapids|IA|52402|(319) 393-6553|https://crfirst.org/|Su 09:00,10:30
 w642010026|River of Life Ministries|42.0342|-91.6957||3801 Blairs Ferry Road Northeast|Cedar Rapids|IA|52402|(319) 393-3709|https://riveroflife.org|Su 10:00-11:35
 w642010045|Unity Center of Cedar Rapids|42.0344|-91.6941||3791 Blairs Ferry Road Northeast|Cedar Rapids|IA|52402|(319) 393-5422|https://unitycr.org
 w643177624|Northbrook Baptist Church|42.0483|-91.6622|baptist|1700 Boyson Road Northeast|Cedar Rapids|IA|52402|(319) 393-8669|https://northbrookbaptist.church
-w643177641|Living Hope Wesleyan Church|42.0473|-91.6592|methodist|1500 Boyson Road Northeast|Cedar Rapids|IA|52402
-w684486524|Our Saviors Lutheran Church|42.0157|-91.6357|lutheran|3634 1st Avenue East|Cedar Rapids|IA|52402||https://www.crsaviors.org/
-w687167884|Saint Joseph Catholic Church|42.4839|-91.2683|catholic||Earlville|IA|||https://spiresoffaith.com/parishes/st-joseph-earlville
+w643177641|Living Hope Wesleyan Church|42.0473|-91.6592|methodist|1500 Boyson Road Northeast|Cedar Rapids|IA|52402|(319) 378-6906|https://lhwc.net/
+w684486524|Our Saviors Lutheran Church|42.0157|-91.6357|lutheran|3634 1st Avenue East|Cedar Rapids|IA|52402|(319) 365-9159|https://www.crsaviors.org/
+w687167884|Saint Joseph Catholic Church|42.4839|-91.2683|catholic|307 Mary St|Earlville|IA|52041|(563) 923-3135|https://spiresoffaith.com/parishes/st-joseph-earlville
 w687260888|Sacred Heart Catholic Church|42.2409|-91.1890|catholic|210 East 3rd Street|Monticello|IA|52310|(319) 465-5944|https://sacredheartstluke.com/
 w688070270|Earlville United Parish|42.4822|-91.2715|ucc|111 North West Street|Earlville|IA|52041|(563) 923-5460|https://www.eup91.net/
 w688997015|Calvary Community Church|42.0133|-91.6375|nondenom|327 35th Street Northeast|Cedar Rapids|IA|52402|(319) 363-3683|https://calvarycedarrapids.com
@@ -272,22 +346,22 @@ w690331086|Our Saviour's Lutheran Church|42.4927|-91.4566|lutheran|116 Guetzko C
 w690523365|Saint Paul's Lutheran Church|42.0352|-91.5828|lutheran|915 27th Street|Marion|IA|52302|(319) 377-4687|https://www.mystpauls.org/|Su 08:00,10:00
 w690544878|King of Kings Lutheran Church|42.0888|-91.6903|lutheran|3275 North Center Point Road|Robins|IA|52411|(319) 393-2438|https://www.kingofkingscr.org/|Su 08:00,09:30,11:00,13:00; We 18:30
 w690830446|St. John Lutheran Church|42.1939|-91.7869|lutheran|1115 Water Street|Center Point|IA|52213|(319) 849-1251|https://www.stjohnlutherancp.com/|Su 09:00
-w690936462|St. Paul's Lutheran Church|42.4751|-91.3430|lutheran|200 4th Street|Delaware|IA|52036|(563) 922-2364||Su 09:00
+w690936462|St. Paul's Lutheran Church|42.4751|-91.3430|lutheran|200 4th Street|Delaware|IA|52036|(563) 922-2364|https://www.stpaulsdelawareia.com/|Su 09:00
 w691066351|Word of God Lutheran Church for the Deaf|42.0065|-91.6582|lutheran|1515 29th Street Northeast|Cedar Rapids|IA|52402||https://www.iowaeastdeaf.org/cedarrapids.shtml|Su 10:00
 w691109589|St Matthew Catholic Church|42.0000|-91.6366|catholic|2310 1st Avenue East|Cedar Rapids|IA|52402|(319) 363-8269|https://www.stmatthewcr.org/|Su 08:00,10:30; Tu-Fr 08:00; Sa 16:00
-w696550151|Saint Andrew Lutheran Church|42.0240|-91.6657|lutheran|4420 Center Point Road Northeast|Cedar Rapids|IA|52402|||Sa 17:30; Su 09:30
+w696550151|Saint Andrew Lutheran Church|42.0240|-91.6657|lutheran|4420 Center Point Road Northeast|Cedar Rapids|IA|52402|(319) 393-4021|http://www.standrewlutheran.org/|Sa 17:30; Su 09:30
 w696811932|The Alliance Church|42.0221|-91.6615||1622 42nd Street Northeast|Cedar Rapids|IA|52402|(319) 393-4606|https://www.facebook.com/cedarrapidsalliance/|Su 10:30
 w698806256|LIFEchurch Cedar Rapids|42.0280|-91.6465||727 Collins Road Northeast|Cedar Rapids|IA|52402|(319) 435-8090|https://www.lifechurchnow.org/cedarrapids|Su 09:00; Su 11:00
 w698806260|Ia Dist East - Lutheran Church Ms Synod|42.0323|-91.6205|lutheran|1100 Blairs Ferry Road|Marion|IA|52302|(319) 373-2112|https://lcmside.org/
 w700372090|Covenant Seventh Day Adventist Church|42.0257|-91.6413|adventist|601 Old Marion Road Northeast|Cedar Rapids|IA|52402|(319) 294-1840|https://covenantia.adventistchurch.org/|Sa 11:00
-w701441749|Ellis Park Church of God|42.0010|-91.7100|pentecostal|2260 Edgewood Road Northwest|Cedar Rapids|IA|52405||https://m.facebook.com/pages/Ellis-Park-Church-of-God/113493255352068
-w702294397|Seventh Day Adventist Church|42.0212|-91.7030|adventist|4401 42nd Street Northeast|Cedar Rapids|IA|52411||https://crsda.org
-w702341768|Cedar Rapids Bible Chapel|42.0134|-91.6565||3412 Oakland Road Northeast|Cedar Rapids|IA|52402||https://crbiblechapel.org/
-w702342179|Buffalo United Methodist Church|42.0088|-91.6486|methodist|1000 30th Street Northeast|Cedar Rapids|IA|52402||https://www.umc.org/find-a-church/church/50204|Su 08:45
-w702343353|Kenwood Park United Methodist Church|42.0114|-91.6373|methodist|175 34th Street Northeast|Cedar Rapids|IA|52402||https://www.kenwoodparkumc.org
+w701441749|Ellis Park Church of God|42.0010|-91.7100|pentecostal|2260 Edgewood Road Northwest|Cedar Rapids|IA|52405|(319) 206-8355|https://m.facebook.com/pages/Ellis-Park-Church-of-God/113493255352068
+w702294397|Seventh Day Adventist Church|42.0212|-91.7030|adventist|4401 42nd Street Northeast|Cedar Rapids|IA|52411|(319) 393-6127|https://crsda.org
+w702341768|Cedar Rapids Bible Chapel|42.0134|-91.6565||3412 Oakland Road Northeast|Cedar Rapids|IA|52402|(319) 365-4474|https://crbiblechapel.org/
+w702342179|Buffalo United Methodist Church|42.0088|-91.6486|methodist|1000 30th Street Northeast|Cedar Rapids|IA|52402|(319) 378-4258|https://www.umc.org/find-a-church/church/50204|Su 08:45
+w702343353|Kenwood Park United Methodist Church|42.0114|-91.6373|methodist|175 34th Street Northeast|Cedar Rapids|IA|52402|(319) 365-6933|https://www.kenwoodparkumc.org
 w703247793|First Baptist Church of the Brethren|42.0304|-91.6327|baptist|5200 Northland Avenue Northeast|Cedar Rapids|IA|52402|(319) 377-8020|https://www.thechurchonnorthland.com
 w703247839|First Church of Christ, Scientist|42.0356|-91.6435|other|640 Blairs Ferry Road Northeast|Cedar Rapids|IA|52402|(319) 393-1207|https://www.cschurchcedarrapids.com
-w703781036|Mt. Zion Missionary Baptist Church|42.0446|-91.6396|baptist|6621 C Avenue Northeast|Cedar Rapids|IA|52402||https://www.mzmbccedarrapids.com
+w703781036|Mt. Zion Missionary Baptist Church|42.0446|-91.6396|baptist|6621 C Avenue Northeast|Cedar Rapids|IA|52402|(319) 364-6592|https://www.mzmbccedarrapids.com
 w704160339|Noelridge Christian Church|42.0503|-91.6398||7111 C Avenue Northeast|Cedar Rapids|IA|52402|(319) 393-9532|https://noelridgechristian.org/
 w704161208|Friendship Baptist Church|42.0477|-91.6443|baptist|700 Boyson Road Northeast|Cedar Rapids|IA|52402|(319) 393-6990|https://fbc-online.org|Su 10:45,18:00
 w707534571|St. Mary Catholic Church|42.2243|-91.8763|catholic|402 Ash Avenue|Urbana|IA|52345|(319) 443-2447|https://heartofmary.org
@@ -299,23 +373,23 @@ w710376118|Echo Hill Presbyterian Church|42.0666|-91.6357|presbyterian||Robins|I
 w714965871|Marion Christian Church|42.0438|-91.5983|disciples|1050 McGowan Boulevard|Marion|IA|52302|(319) 377-7329|http://www.marionchristian.com/|Su 09:00,10:00,11:00|w
 w722355209|Faith Bible Church|42.0258|-91.6643|nondenom|1800 46th Street Northeast|Cedar Rapids|IA|52402|(319) 393-7790|https://www.faithb.org
 w725186195|Faith Lutheran Church|42.0433|-91.6108|lutheran|155 Boyson Road|Marion|IA|52302|(319) 377-9700|https://www.faithlutheran.org
-w727337354|Bible Baptist Church|42.0298|-91.6684|baptist|5037 Center Point Road Northeast|Cedar Rapids|IA|52402
+w727337354|Bible Baptist Church|42.0298|-91.6684|baptist|5037 Center Point Road Northeast|Cedar Rapids|IA|52402|(319) 393-4638|https://www.crbiblebaptist.com
 w727337849|Lovely Lane Methodist Church|42.0225|-91.6785|methodist|2424 42nd Street Northeast|Cedar Rapids|IA|52402|(319) 393-6674|https://www.lovelylane.org|Su 08:00,09:15,10:30
 w727564021|Gospel Tabernacle Church Of Jesus Christ|42.0214|-91.6809|pentecostal|2531 42nd Street Northeast|Cedar Rapids|IA|52402|(319) 393-0118|https://www.gtcworship.org|Su 10:30
 w727576216|Good Shepherd Evangelical Lutheran Church|42.0223|-91.6838|lutheran|2900 42nd Street Northeast|Cedar Rapids|IA|52402|(319) 393-5656|https://www.gslcr.org|Sa 09:00; Mo 19:00
 w727590762|Oakland Church of the Nazarene|42.0224|-91.6851|pentecostal|3000 42nd Street Northeast|Cedar Rapids|IA|52402|(319) 393-7399|https://www.oaklandnaz.org|Su 10:30
-w731723874|Lutheran Church of The Resurrection|42.0510|-91.5737|lutheran||Marion|IA
+w731723874|Lutheran Church of The Resurrection|42.0510|-91.5737|lutheran|3500 29th Ave|Marion|IA|52302|(319) 377-4689|http://lcrmarion.org/
 w732497516|Marion Free Methodist Church|42.0477|-91.5840|methodist|2690 25th Avenue|Cedar Rapids|IA|52402|(319) 447-1604|https://sites.google.com/view/marionfmchurch
 w734034532|Palo United Methodist Church|42.0675|-91.7967|methodist|118 Clinton Street|Palo|IA|52324|(319) 851-4731|https://www.paloumc.org/
-w753755975|Hope United Church of Christ|42.0374|-91.6820|ucc||Hiawatha|IA
-w802244865|Saint Stephen's Catholic Church|42.2153|-91.5268|catholic||Central City|IA
+w753755975|Hope United Church of Christ|42.0374|-91.6820|ucc|150 9th Ave|Hiawatha|IA|52233|(319) 393-2400|http://www.hope-ucc.org/contact/
+w802244865|Saint Stephen's Catholic Church|42.2153|-91.5268|catholic||Central City|IA||(319) 438-6625|http://www.northlinncc.org
 w802246235|United Methodist Church|42.2054|-91.5268|methodist||Central City|IA
 w877716213|First Baptist Church|42.9629|-91.8086|baptist||West Union|IA|52175
-w877716219|Bethel United Presbyterian Church|42.9635|-91.8080|presbyterian|208 North Vine Street|West Union|IA||(563) 422-3238|https://www.westunion.com/business/bethel-united-presbyterian-church
-w877716224|Zion Lutheran Church|42.9604|-91.8098|lutheran|130 Washington|West Union|IA|52175
+w877716219|Bethel United Presbyterian Church|42.9635|-91.8080|presbyterian|208 North Vine Street|West Union|IA|52175|(563) 422-3238|https://www.westunion.com/business/bethel-united-presbyterian-church
+w877716224|Zion Lutheran Church|42.9604|-91.8098|lutheran|130 Washington|West Union|IA|52175|(563) 422-3295|http://www.zionwestunion.org/
 w877716237|Good Shepherd Lutheran Mission|42.9580|-91.8146|lutheran||West Union|IA|||https://www.neiasynod.org/congregations/
-w877730998|Redeemer Lutheran Church|42.9638|-91.8157|lutheran|407 West Bradford Street|West Union|IA|52175||https://www.taalc.org/church-finder/church/61/redeemer-lutheran-church
-w913918500|Saint Isidore Catholic Church|42.0514|-91.4450|catholic||Springville|IA|||||w
+w877730998|Redeemer Lutheran Church|42.9638|-91.8157|lutheran|407 West Bradford Street|West Union|IA|52175|(563) 422-3340|https://www.taalc.org/church-finder/church/61/redeemer-lutheran-church
+w913918500|Saint Isidore Catholic Church|42.0514|-91.4450|catholic|603 6th St S|Springville|IA|52336|(319) 854-6141|http://www.stisidorespringville.org/||w
 w913939263|Springville Presbyterian Church|42.0574|-91.4437|presbyterian|165 Broadway Street|Springville|IA|52336|(319) 854-6611|https://svpres.org
 w913939264|United Methodist Church|42.0577|-91.4437|methodist|169 Broadway Street|Springville|IA|52336|(319) 854-7355|https://www.facebook.com/SUMchurchia||w
 w997325168|Spencer's Grove Community Church|42.2844|-91.8659|nondenom||Walker|IA

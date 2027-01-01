@@ -1,0 +1,2 @@
+b4lGive("part-Sent-D0HxosQP.js",function(require,module,exports){const e=require("./part-host-BM0S4IxO.js");var t=e.lt(`<button class="btn soft wide"> </button>`);function n(n,r){e.Lt(r,!0);let i=e.F(r,`words`,3,``);var a=t(),o=e.Tt(a,!0);e.bt(t=>e.ot(o,t),[()=>r.x.p.sent?e.M(`Copied or sent.`):r.label??e.M(`Send the link`)]),e.pt(`click`,a,()=>r.x.send(i())),e.st(n,a),e.It()}e.ft([`click`]),Object.defineProperty(exports,"t",{enumerable:!0,get:function(){return n}});
+});

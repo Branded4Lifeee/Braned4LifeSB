@@ -1,26 +1,40 @@
 n12944462565|Christ Lutheran Church|45.0705|-99.7714|lutheran||Lebanon|SD
-n12944463239|Glory Bound Baptist Church|45.2371|-99.7753|baptist||Hoven|SD
-n12944463252|Bowdle Seventh-day Adventist Church|45.4488|-99.6584|adventist||Bowdle|SD
-n12944463253|Redeemer Lutheran Church|45.4489|-99.6621|lutheran||Bowdle|SD
-n12944463254|St. John's Lutheran Church|45.4511|-99.6528|lutheran||Bowdle|SD
-n12944463255|St. Augustine Catholic Church|45.4505|-99.6533|catholic||Bowdle|SD
-n12944908074|St. Thomas the Apostle Catholic Church|45.4537|-99.3376|catholic||Roscoe|SD
-n12944908604|Holy Cross Catholic Church|45.4441|-99.0317|catholic||Ipswich|SD
+n12944463239|Glory Bound Baptist Church|45.2371|-99.7753|baptist|780 S Davlin St|Hoven|SD|57450|(605) 769-4179
+n12944463252|Bowdle Seventh-day Adventist Church|45.4488|-99.6584|adventist|4024 Meaking Ave|Bowdle|SD|57428|(605) 660-5969|http://bowdlesdachurch.org/
+n12944463253|Redeemer Lutheran Church|45.4489|-99.6621|lutheran|8074 5th St|Bowdle|SD|57428|(605) 285-6379|http://clclutheran.org
+n12944463254|St. John's Lutheran Church|45.4511|-99.6528|lutheran|2024 2nd Ave|Bowdle|SD|57428|(605) 287-4142
+n12944463255|St. Augustine Catholic Church|45.4505|-99.6533|catholic|3023 3rd Ave|Bowdle|SD|57428|(605) 285-6160|https://staugustinebowdle.com/category/bishops-bulletin
+n12944908074|St. Thomas the Apostle Catholic Church|45.4537|-99.3376|catholic|605 N Andrews St|Roscoe|SD|57471|(605) 287-4378
+n12944908604|Holy Cross Catholic Church|45.4441|-99.0317|catholic|20 6th St|Ipswich|SD|57451|(605) 971-4556|http://www.holycrossipswich.org/
 n12944908610|Grace Center at Holy Cross|45.4440|-99.0327|||Ipswich|SD
 n12945324791|Holy Trinity Catholic Church|45.5794|-99.4782|catholic||Hosmer|SD
-n12945325241|Saint Joseph Catholic Church of McPherson County|45.7705|-99.6134|catholic||Eureka|SD
-n12945325243|Zion American Lutheran Church|45.7692|-99.6238|lutheran||Eureka|SD
+n12945325241|Saint Joseph Catholic Church of McPherson County|45.7705|-99.6134|catholic|602 2nd St|Eureka|SD|57437|(605) 284-5190
+n12945325243|Zion American Lutheran Church|45.7692|-99.6238|lutheran|909 G Ave|Eureka|SD|57437|(605) 284-2161|http://bit.ly/zion57437
 n12945325257|First Baptist Church|45.7677|-99.6216|baptist||Eureka|SD
 n12945325258|United Methodist Church|45.7674|-99.6215|methodist||Eureka|SD
 n357096132|German Baptist Church|45.7444|-99.9657|baptist||Mound City|SD
 n357098202|Immanuel Church|45.1866|-99.0948|||Faulkton|SD
 n357099460|United Methodist Church|45.3433|-99.6865|methodist||Bowdle|SD
-n9888543612|St John's Lutheran Church|45.5774|-99.4750|lutheran||Hosmer|SD
+n9888543612|St John's Lutheran Church|45.5774|-99.4750|lutheran|1948 Chapman Ave|Hosmer|SD|57448|(605) 283-2310|https://www.stpaullutheran-bowdle.com/great-plains-parish
+o109107981165048|Grace Bible Church|45.0087|-99.9501|nondenom|310 S Broadway St|Gettysburg|SD|57442|(605) 765-9301|https://gracebiblesd.org/
+o169529759545148|Salem Emmanuel Lutheran Church, Long Lake, South Dakota|45.8568|-99.2099|lutheran|210 Main St|Long Lake|SD|57457|(605) 577-6232
+o17574675996522|St Paul ELCA|45.4487|-99.6504|lutheran|1050 5th St|Bowdle|SD|57428|(605) 285-6328|http://www.StPaulLutheran-Bowdle.com/
+o177679232359523|United Church of Faulkton|45.0327|-99.1274|methodist|1011 St John St|Faulkton|SD|57438|(605) 598-6580|https://www.ucfaulkton.com
+o1798771561468|St. Paul's Lutheran Church|45.4504|-99.3370|lutheran|206 N Andrews St|Roscoe|SD|57471|(605) 287-4142|http://www.stpaulsroscoe.com/
+o195072537631347|Wheatland Parish|45.0137|-99.9554||101 E Garfield Ave|Gettysburg|SD|57442|(605) 765-9702|http://www.facebook.com/wheatlandparish
+o243174512479213|Venturia Baptist Church|45.9986|-99.5483|baptist||Venturia|ND
+o245978295866345|First Baptist Church|45.4465|-99.0282|baptist|305 N Main St|Ipswich|SD|57451|(605) 426-6769
+o255328345634389|Our Savior Lutheran Church|45.0320|-99.1348|lutheran|308 15th Ave S|Faulkton|SD|57438|(605) 598-4337|https://sites.google.com/site/oursaviorlutheranfaulkton/home
+o263724284708769|United Church of Christ|45.4455|-99.0297|ucc|203 S 4th St|Ipswich|SD|57451|(605) 426-6955|http://www.church-of-christ.org
+o266307855989060|Sacred Heart Catholic Church|45.0141|-99.9540|catholic||Gettysburg|SD||(605) 765-2359|http://www.getshc.org/
+o36247988320119|Ipswich Baptist Church|45.4447|-99.0256|baptist||Ipswich|SD
+o3997434775564|Tolstoy Seventh-day Adventist Church|45.2082|-99.6129|adventist|401 Trefz St|Tolstoy|SD|57475|(605) 442-2566|http://adventist.org/
+o84123377436982|St. Bernard's Catholic Church|45.2463|-99.9178|catholic||Hoven|SD
 w1003835160|Salem MB Church|45.0085|-99.9503|||Gettysburg|SD
-w1079364426|Emmanuel Lutheran Church|45.0108|-99.9478|lutheran||Gettysburg|SD
-w1079364427|Gettysburg United Methodist Church|45.0139|-99.9552|methodist||Gettysburg|SD
+w1079364426|Emmanuel Lutheran Church|45.0108|-99.9478|lutheran|601 E Logan Ave|Gettysburg|SD|57442|(605) 765-9201|http://www.emmanuellutherangettysburg.com/
+w1079364427|Gettysburg United Methodist Church|45.0139|-99.9552|methodist|101 E Garfield Ave|Gettysburg|SD|57442|(605) 765-9702|https://www.youtube.com/channel/UCl_ngM9i7f4-lnikz7L-KlQ
 w1434489046|Seneca United Methodist Church|45.0617|-99.5107|methodist|||SD
-w248140272|Tolstoy Wesleyan Church|45.2079|-99.6120|methodist||Hoven|SD
-w257847236|Cathedral of the Prairie|45.2394|-99.7765|catholic||Hoven|SD
-w515233877|St. Andrew's Catholic Church|45.9707|-99.8286|catholic||Zeeland|ND
+w248140272|Tolstoy Wesleyan Church|45.2079|-99.6120|methodist|305 Dufloth St|Hoven|SD|57475|(605) 442-2515|http://www.tolstoywesleyan.org/
+w257847236|Cathedral of the Prairie|45.2394|-99.7765|catholic|570 Main St|Hoven|SD|57450|(605) 948-2451|https://holyrosarysd.org/
+w515233877|St. Andrew's Catholic Church|45.9707|-99.8286|catholic|305 1st Ave SE|Zeeland|ND|58581|(701) 423-5494|http://www.fargodiocese.org
 w687536728|Zion Lutheran Church|45.4503|-99.0317|lutheran||Ipswich|SD

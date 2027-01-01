@@ -1,55 +1,120 @@
 n11953840053|Saint Johns|42.6006|-114.7653|||Buhl|ID
 n13660136548|Magic Valley Worship Center|42.5552|-114.4658|||Twin Falls|ID
 n358660785|Ascension Priory|42.7060|-114.4161|catholic||Jerome|ID
-n358660795|Bliss Community Church|42.9234|-114.9444|nondenom||Bliss|ID
+n358660795|Bliss Community Church|42.9234|-114.9444|nondenom|503 US-30|Bliss|ID|83314|(541) 954-5531|https://www.vmchurches.org/c/bliss-community-church/
 n358660989|Trinity Lutheran Church|42.5623|-114.2098|lutheran||Eden|ID
-n9953835330|OverComers Church|42.7253|-114.5193|||Jerome|ID
-w1086328935|Living Waters Presbyterian Church|42.7738|-114.6897|presbyterian||Wendell|ID
-w1338442301|First Baptist Church|42.5204|-114.8712|baptist|290 Winesap Avenue|Castleford|ID|83321
+n9953835330|OverComers Church|42.7253|-114.5193||126 1st Ave W|Jerome|ID|83338|(208) 212-3931
+o10046037538745|Immaculate Conception Rectory|42.5970|-114.7694|catholic|1701 Poplar St|Buhl|ID|83316|(208) 543-5136|http://www.icbuhl.org/
+o107908187234969|XrossWay LifeChurch|42.5305|-114.3579||400 Irene St|Kimberly|ID|83341|(208) 423-5139|https://www.XrossWay.org/
+o108797374882045|Calvary Tabernacle|42.5332|-114.5673||2439 E 3700 N Apt A|Filer|ID|83328|(208) 733-1453
+o110184912647815|Buhl Calvary Assembly of God|42.5958|-114.7716|pentecostal|110 Fruitland Ave|Buhl|ID|83316|(208) 543-5559|http://www.calvaryagbuhl.com/
+o113444014605936|Lighthouse Church|42.5604|-114.4393||960 Eastland Dr|Twin Falls|ID|83301|(208) 737-4667|https://www.lighthousetwin.com
+o119816813878900|Episcopal Holy Trinity Church|42.6012|-114.7614|episcopal|229 9th Ave N|Buhl|ID|83316|(208) 543-8496
+o125478683029333|First Baptist Church|42.5644|-114.6062|baptist|254 Highway 30|Filer|ID|83328|(208) 326-3972|http://www.filerfirstbaptistchurch.com/
+o12612871419113|Oasis Christian Fellowship|42.9413|-114.4024||310 E 6th St|Shoshone|ID|83352|(208) 886-9858|http://www.oasischristianfellowship.com/
+o132249111601330|The Place Where the Church Meets|42.5662|-114.4525||1708 Heyburn Ave E|Twin Falls|ID|83301|(208) 751-9068|http://thechurchtwinfalls.com/
+o142115915391896|Centro De Oracion Y Alabanza|42.5544|-114.4677||259 Main Ave E|Twin Falls|ID|83301|(208) 735-2249|http://www.coainternacional.com
+o154185759227035|Magic Valley Ev Free Church|42.7167|-114.5061||821 E Ave H|Jerome|ID|83338|(208) 324-1100|http://jeromeevangelicalchurch.org
+o156323347630110|Buhl Church of the Nazarene|42.6010|-114.7622|nazarene|300 Broadway Ave N|Buhl|ID|83316|(208) 468-0888|http://www.nazarene.org
+o159686442189882|Church of God In Christ Mennonite|42.5940|-114.8316|pentecostal|4103 N 1100 E|Buhl|ID|83316|(208) 543-4978|http://www.churchofgod.cc
+o160445860939863|New Life Community Church|42.7766|-114.7167|nondenom|800 W Main St|Wendell|ID|83355|(208) 536-6223|https://www.youtube.com/channel/UCbRye_ybBYzsQja9MBxi4Lw
+o161403003756919|Taproot Church: Twin Falls|42.5596|-114.4655||601 Shoshone St N|Twin Falls|ID|83301|(208) 404-5839|http://www.taprootchurchtwinfalls.com
+o164668070251726|Ministerios Roca de Salvacion|42.7219|-114.5152||279 E Ave B|Jerome|ID|83338|(986) 220-6748|https://www.paypal.com/cgi-bin/webscr
+o167221496373608|Calvary Chapel Jerome|42.7316|-114.5178|nondenom|900 N Lincoln Ave|Jerome|ID|83338|(208) 644-9709|http://calvarychapeljerome.com
+o16809457240415|Church of Christ|42.7201|-114.5152|churchofchrist|513 S Buchanan St|Jerome|ID|83338|(208) 324-9131|http://www.ci.jerome.id.us/residents/churches.html
+o171342414582881|First Assembly Of God|42.5644|-114.4561|pentecostal|189 Locust St N|Twin Falls|ID|83301|(208) 733-5349
+o173798703759846|Magic Valley Baptist Church|42.6027|-114.7625|baptist|400 9th Ave N|Buhl|ID|83316|(208) 543-8033|http://www.magicvalleybaptist.org/
+o177988638529645|Crossroads United Methodist Church|42.5427|-114.3638|methodist|131 Syringa Ave|Kimberly|ID|83341|(208) 423-4311|http://www.umc.org
+o188707788313060|United Methodist Church|42.6015|-114.7617|methodist|908 Maple St|Buhl|ID|83316|(208) 543-5498|http://www.umc.org
+o189531730465089|Solid Rock Baptist Church|42.9256|-114.7127|baptist|2148 Main St|Gooding|ID|83330|(208) 644-0720|http://ww38.solidrockbaptistchurchgooding.com
+o194861086565900|Grace Church Twin Falls|42.5717|-114.4656||681 Filer Ave|Twin Falls|ID|83301|(208) 650-0247|http://www.gracechurchtf.com/
+o196099111741368|Twin Falls Community Church|42.5800|-114.4691|nondenom|999 Frontier Rd|Twin Falls|ID|83301|(208) 613-3213|http://www.TwinFallsCC.org/
+o197901751432787|St Catherine Catholic Church|42.8132|-114.8988|catholic|446 S State St|Hagerman|ID|83332|(208) 837-6592
+o197953079389312|Clover Trinity Lutheran Church|42.5134|-114.6872|lutheran|3552 N 1825 E|Buhl|ID|83316|(208) 326-4950|http://www.clovertlc.org/
+o198094147010913|Filer Mennonite Church|42.5692|-114.6048|mennonite|109 W 5th St|Filer|ID|83328|(208) 326-5150|http://www.aberdeenmennonites.org
+o201382655250108|Valley View Mennonite Church|42.5658|-114.6739|mennonite|3925 N 1900 E|Filer|ID|83328|(208) 326-3456
+o206415818918878|Assembly Of God|42.9436|-114.7100|pentecostal|204 Montana St|Gooding|ID|83330|(208) 934-8860
+o210113621845758|Higher Ground Ministries|42.5500|-114.4558||179 Locust St|Twin Falls|ID|83301|(715) 338-6040|http://highergroundinc.com
+o211141566217162|Community of Christ|42.8147|-114.8966||211 E Orchard St|Hagerman|ID|83332|(816) 833-1000|http://www.cofchrist.org/
+o213668289822383|Sanctuary of Truth|42.5345|-114.3633||201 Madison St E|Kimberly|ID|83341|(208) 404-3417
+o214999970422299|Hazelton Presbyterian Church|42.5954|-114.1343|presbyterian||Hazelton|ID
+o21670766626488|NorthRidge Fellowship|42.6582|-114.5174||2 Ridge Loop|Jerome|ID|83338|(208) 324-4962|https://nrfellowship.org/
+o227597769273036|In His Name Christian Fellowship|42.5626|-114.6095||405 US-30|Filer|ID|83328|(208) 326-3960|http://www.ihncf.org/
+o229217569373802|New Covenant United Reformed Church|42.5703|-114.4576|reformed|1306 Filer Ave E|Twin Falls|ID|83301|(208) 735-8285|http://newcovenanturc.org/
+o232396627833313|Filer Nazarene Church|42.5695|-114.6073|nazarene|315 Yakima Ave|Filer|ID|83328|(208) 326-4490
+o235403948285327|First Christian Church|42.9418|-114.7163|disciples|334 W 4th Ave|Gooding|ID|83330|(208) 934-4542|https://goodingfirst.com/
+o236934931803065|Calvary Chapel Buhl Youth|42.5943|-114.7554|nondenom|1004 Burley Ave|Buhl|ID|83316|(208) 543-9959
+o242674001660180|Gooding Springs Calvary Chapel|42.9278|-114.7120|nondenom|1730 Main St|Gooding|ID|83330|(208) 358-5518|http://www.goodingsprings.com/
+o243354992051039|Gooding United Methodist Church|42.9372|-114.7131|methodist|805 Main St|Gooding|ID|83330|(208) 934-4633|http://www.umc.org/
+o244541392563180|Faith Assembly Of God|42.5708|-114.4823|pentecostal|178 Filer Ave W|Twin Falls|ID|83301|(208) 734-8434|http://ag.org
+o246900625609304|Hansen Assembly of God Church|42.5305|-114.2983|pentecostal|319 2nd St E|Hansen|ID|83334|(208) 423-5224|http://www.hansenassemblyofgod.org
+o258438210002269|Valley Baptist Church|42.8190|-114.8991|baptist|390 N State St|Hagerman|ID|83332|(208) 423-1114|http://www.hagermanvalleybaptist.org/
+o259008793833448|Kimberly Apostolic Rock Church|42.5285|-114.4628|pentecostal|1210 Harmony Rd|Twin Falls|ID|83301|(208) 734-3087
+o274884848143951|Rock Baptist Jerome, Idaho|42.7254|-114.5137|baptist|308 1st Ave E|Jerome|ID|83338|(208) 324-5938
+o280300466484704|Castleford United Methodist Church|42.5195|-114.8716|methodist|303 Elm St|Castleford|ID|83321|(208) 537-6735|https://www.umoi.org
+o29663873437733|Buhl First Assembly of God|42.6015|-114.7582|pentecostal|703 Locust St|Buhl|ID|83316|(208) 543-5191|http://www.buhlassemblyofgod.com
+o29698145936272|Kimberly Christian Church|42.5345|-114.3620|baptist|307 Madison St E|Kimberly|ID|83341|(208) 423-5334|http://www.kccid.org/
+o3518507321227|5th Avenue Church|42.9404|-114.7114|baptist|504 Washington St|Gooding|ID|83330|(208) 934-8881|http://5thavenuechurch.com/
+o38489174693503|Iglesia Cristiana Esperanza De Vida|42.6025|-114.7718||728 14th Ave N|Buhl|ID|83316|(208) 647-9574||||es
+o42935597486986|Believers Church|42.5971|-114.4736||330 Canyon Crest Dr|Twin Falls|ID|83301|(208) 293-8740|http://believerschurchidaho.com/
+o45105026047595|Desert Hills Community Church|42.9394|-114.7139|nondenom|129 6th Ave W|Gooding|ID|83330|(208) 934-4543
+o56843695288350|Kimberly Church of the Nazarene|42.5410|-114.3487|nazarene||Kimberly|ID
+o65396377510142|Worship Center.|42.5552|-114.4657||302 3rd Ave E|Twin Falls|ID|83301|(208) 732-2594|http://www.mvwc.church/
+o68356524192540|St Paul's Lutheran Church|42.7347|-114.5121|lutheran|1301 N Davis St|Jerome|ID|83338|(208) 324-2842
+o71818721796543|Olive Tree Ministry Center|42.5559|-114.4649||338 Idaho St E|Twin Falls|ID|83301|(208) 734-6288|http://www.radioassistministry.com/
+o74210538560962|Calvary Chapel Canyon Springs|42.5681|-114.6148|nondenom|600 Stevens Ave|Filer|ID|83328|(208) 934-6742|https://www.cccanyonsprings.org/
+o76139247292094|Filer Community Church|42.5695|-114.6095|nondenom|318 Union Ave|Filer|ID|83328||http://www.filercc.org/
+o76389045746136|Kimberly Church of Christ|42.5338|-114.3729|churchofchrist|712 Center St W|Kimberly|ID|83341|(208) 544-0300|http://Kimberlychurchofchrist.org/
+o76755226118360|Agape|42.5628|-114.4929||181 Morrison St|Twin Falls|ID|83301|(208) 733-6255|http://newhopechristianfellowship.org
+o82278268994989|Jerome Free Will Baptist Church|42.7170|-114.5131|baptist|810 S Cleveland St|Jerome|ID|83338|(208) 324-8143|http://jfwbc.blogspot.com
+o90182932462806|First Baptist Church|42.5613|-114.4622|baptist|910 Shoshone St E|Twin Falls|ID|83301|(208) 733-2936|https://www.firstbaptistburley.com
+o95860461396134|Life Church of the Magic Valley|42.7092|-114.5124||425 E Nez Perce Ave|Jerome|ID|83338|(208) 324-5876|http://lifechurchmv.com/
+w1086328935|Living Waters Presbyterian Church|42.7738|-114.6897|presbyterian|821 E Main St|Wendell|ID|83355|(208) 536-6270|http://www.livingwatersepc.org
+w1338442301|First Baptist Church|42.5204|-114.8712|baptist|290 Winesap Avenue|Castleford|ID|83321|(208) 537-6825|http://www.fbcford.com/
 w317617948|Shoshone Assembly of God Church|42.9394|-114.4062|pentecostal||Shoshone|ID
-w317617957|First Baptist Church|42.9403|-114.4033|baptist||Shoshone|ID
-w368690289|Community Christian Church|42.5607|-114.4989|||Twin Falls|ID
-w372102651|Jerome Bible Baptist Church|42.7264|-114.5174|baptist||Jerome|ID
-w372102681|First Presbyterian Church|42.7235|-114.5152|presbyterian||Jerome|ID
-w372102686|First Christian Church|42.7219|-114.5152|disciples||Jerome|ID
-w372102691|Saint Jerome Catholic Church|42.7266|-114.5158|catholic|216 2nd Avenue East|Jerome|ID|83338|(208) 324-8794
-w372102721|Jerome United Methodist Church|42.7229|-114.5152|methodist||Jerome|ID
-w372116800|Believers Church|42.7205|-114.5181|||Jerome|ID
-w372116808|Calvary Episcopal Church|42.7230|-114.5170|episcopal||Jerome|ID
-w480856778|First Church of the Nazarene|42.5840|-114.4809|nazarene|1231 Washington Street North|Twin Falls|ID|83301
-w545940697|Saint Elizabeth Catholic Church|42.9298|-114.7160|catholic|1515 California Street|Gooding|ID|83330||http://stelizabethgooding.com
-w556163556|Bethel Temple|42.5602|-114.4219|||Twin Falls|ID
-w560420225|River Christian Fellowship|42.5783|-114.4004|||Twin Falls|ID
-w560547449|Our Savior Lutheran Church|42.5695|-114.4305|lutheran||Twin Falls|ID
+w317617957|First Baptist Church|42.9403|-114.4033|baptist|205 E 5th St|Shoshone|ID|83352|(208) 886-2545|http://www.abc-usa.org
+w368690289|Community Christian Church|42.5607|-114.4989||303 Grandview Dr|Twin Falls|ID|83301|(208) 733-2886|http://www.twinfallsccc.com/
+w372102651|Jerome Bible Baptist Church|42.7264|-114.5174|baptist|132 2nd Ave E|Jerome|ID|83338|(208) 324-2804|http://www.jeromebbc.com/
+w372102681|First Presbyterian Church|42.7235|-114.5152|presbyterian|262 E Ave A|Jerome|ID|83338|(208) 324-2972|http://www.pcusa.org
+w372102686|First Christian Church|42.7219|-114.5152|disciples|279 E Avenue B|Jerome|ID|83338|(208) 324-5301|http://fcclife.me
+w372102691|Saint Jerome Catholic Church|42.7266|-114.5158|catholic|216 2nd Avenue East|Jerome|ID|83338|(208) 324-8794|http://www.catholicidaho.org/
+w372102721|Jerome United Methodist Church|42.7229|-114.5152|methodist|211 S Buchanan St|Jerome|ID|83338|(208) 324-2981|http://www.tffumc.com
+w372116800|Believers Church|42.7205|-114.5181||100 E Avenue D|Jerome|ID|83338|(208) 293-8740|http://believerschurchidaho.com
+w372116808|Calvary Episcopal Church|42.7230|-114.5170|episcopal|201 S Adams St|Jerome|ID|83338|(986) 216-7177|https://calvaryjerome.org/
+w480856778|First Church of the Nazarene|42.5840|-114.4809|nazarene|1231 Washington Street North|Twin Falls|ID|83301|(208) 733-6610|http://tfnaz.church/
+w545940697|Saint Elizabeth Catholic Church|42.9298|-114.7160|catholic|1515 California Street|Gooding|ID|83330|(208) 825-1868|http://stelizabethgooding.com
+w556163556|Bethel Temple|42.5602|-114.4219|pentecostal|929 Hankins Rd|Twin Falls|ID|83301|(208) 733-4162|http://www.betheltempletwinfalls.org
+w560420225|River Christian Fellowship|42.5783|-114.4004||4002 N 3300 E|Twin Falls|ID|83301|(208) 733-3133|https://rcfchurch.rocks/
+w560547449|Our Savior Lutheran Church|42.5695|-114.4305|lutheran|464 Carriage Ln N|Twin Falls|ID|83301|(208) 733-3774|http://www.oursaviorlutherantf.org/
 w560562276|Airport Road Freewill Baptist Church|42.5359|-114.4792|baptist|869 Washington Street South|Twin Falls|ID|83301|(208) 734-7149
-w560562289|Magic Valley Bible Church|42.5572|-114.4713|nondenom||Twin Falls|ID
-w560562292|First United Methodist Church of Twin Falls|42.5575|-114.4673|methodist||Twin Falls|ID
+w560562289|Magic Valley Bible Church|42.5572|-114.4713|nondenom|204 Main Ave N|Twin Falls|ID|83301|(208) 733-5248|http://www.mvbiblechurch.org/
+w560562292|First United Methodist Church of Twin Falls|42.5575|-114.4673|methodist|360 Shoshone St E|Twin Falls|ID|83301|(208) 733-5872|http://www.twin.church/
 w560562295|Saint Edward the Confessor Catholic Church|42.5588|-114.4642|catholic|161 6th Avenue East|Twin Falls|ID|83301|(208) 733-3907|https://stedschurch.org/|Sa 17:00; Su 08:30,10:30,17:30; Sa 19:00 "Spanish"; Su 12:30 "Spanish"; Sa 15:00 "Confession"; We 17:00 "Confession"
-w560562298|First Christian Church|42.5597|-114.4656|disciples||Twin Falls|ID
-w560562301|High Plains Community Church|42.5566|-114.4645|nondenom||Twin Falls|ID|||https://highplains.cc
-w560570089|First Presbyterian Church|42.5597|-114.4686|presbyterian||Twin Falls|ID
+w560562298|First Christian Church|42.5597|-114.4656|disciples|601 Shoshone St N|Twin Falls|ID|83301|(208) 733-2209|http://www.fcc-online.org
+w560562301|High Plains Community Church|42.5566|-114.4645|nondenom|262 5th Ave E|Twin Falls|ID|83301|(208) 734-5268|https://highplains.cc
+w560570089|First Presbyterian Church|42.5597|-114.4686|presbyterian|209 5th Ave N|Twin Falls|ID|83301|(208) 733-7023|http://www.twinfallsfpc.org/
 w560570090|Heritage Alliance Church|42.5620|-114.4699||401 6th Avenue North|Twin Falls|ID|83301
-w560570092|Cornerstone Baptist Church|42.5649|-114.4856|baptist||Twin Falls|ID
+w560570092|Cornerstone Baptist Church|42.5649|-114.4856|baptist|315 Shoup Ave W|Twin Falls|ID|83301|(208) 733-5312|https://cbctwinfalls.com
 w560570096|Saint Ignatius Orthodox Christian Church|42.5626|-114.4927|orthodox|181 Morrison Street|Twin Falls|ID|83301|(208) 734-3664|https://www.orthodoxtwinfalls.org/
-w560570097|Twin Falls Seventh-day Adventist Church|42.5635|-114.4984|adventist||Twin Falls|ID
+w560570097|Twin Falls Seventh-day Adventist Church|42.5635|-114.4984|adventist|131 Grandview Dr|Twin Falls|ID|83301|(208) 733-0799|http://twinfallsadventist.org/
 w560570098|Church of the Brethren|42.5703|-114.4889|mennonite||Twin Falls|ID
-w560570101|First Southern Baptist Church|42.5702|-114.4794|baptist|492 Washington Street North|Twin Falls|ID|83301
+w560570101|First Southern Baptist Church|42.5702|-114.4794|baptist|492 Washington Street North|Twin Falls|ID|83301|(208) 733-4806|https://www.sbc.net/
 w560570102|Bible Missionary Church|42.5694|-114.4754|||Twin Falls|ID
 w560570103|Asamblea Apostolica De La Fe|42.5657|-114.4736|pentecostal||Twin Falls|ID||||||es
 w560570104|Iglesia Bautista La Puerta Hermosa|42.5666|-114.4686|baptist||Twin Falls|ID||||||es
-w560570105|Full Life Family Church|42.5642|-114.4562||189 Locust Street North|Twin Falls|ID|83301||https://flfc.church/
-w560575622|Valley Christian Church|42.5663|-114.4525|||Twin Falls|ID
-w560575628|Magic Valley Church of Christ|42.5700|-114.4453|churchofchrist||Twin Falls|ID
+w560570105|Full Life Family Church|42.5642|-114.4562||189 Locust Street North|Twin Falls|ID|83301|(208) 733-5349|https://flfc.church/
+w560575622|Valley Christian Church|42.5663|-114.4525||1708 Heyburn Ave E|Twin Falls|ID|83301|(208) 733-3222|http://vcctwin.com/
+w560575628|Magic Valley Church of Christ|42.5700|-114.4453|churchofchrist|2002 Filer Ave E|Twin Falls|ID|83301|(208) 733-5931|http://www.magicvalleychurchofchrist.org/
 w560575631|Immanuel Lutheran Church|42.5709|-114.4442|lutheran||Twin Falls|ID
-w560575636|Episcopal Church of Ascension|42.5681|-114.4421|episcopal||Twin Falls|ID
-w560575638|Eastside Southern Baptist|42.5650|-114.4398|baptist||Twin Falls|ID
+w560575636|Episcopal Church of Ascension|42.5681|-114.4421|episcopal|371 Eastland Dr N|Twin Falls|ID|83301|(208) 733-1248|http://ascension.episcopalidaho.org
+w560575638|Eastside Southern Baptist|42.5650|-114.4398|baptist|204 Eastland Dr N|Twin Falls|ID|83301|(208) 734-7041|http://www.paulthompsonblog.com/
 w560575642|Kingdom Church|42.5612|-114.4621|nondenom|910 Shoshone Street East|Twin Falls|ID|83301||https://www.kingdomchurch.life/|Su 08:30,10:00,11:30
-w560575643|Grace Baptist Church|42.5753|-114.4398|baptist||Twin Falls|ID
-w560577191|Amazing Grace Fellowship|42.5813|-114.4415|||Twin Falls|ID
-w561660245|Twin Falls Reformed Church|42.5907|-114.5013|reformed||Twin Falls|ID
+w560575643|Grace Baptist Church|42.5753|-114.4398|baptist|798 Eastland Dr N|Twin Falls|ID|83301|(208) 733-1452|http://www.tfcawarriors.com/
+w560577191|Amazing Grace Fellowship|42.5813|-114.4415||1061 Eastland Dr N|Twin Falls|ID|83301|(208) 736-0727|http://www.agf.org/
+w561660245|Twin Falls Reformed Church|42.5907|-114.5013|reformed|1631 Grandview Dr N|Twin Falls|ID|83301|(208) 733-6128
 w883899698|Saint Peter Catholic Church|42.9343|-114.4103|catholic|215 West B Street|Shoshone|ID|83352||http://stelizabethgooding.com
-w883900161|Shoshone United Methodist Church|42.9333|-114.4102|methodist||Shoshone|ID
-w883920389|First Southern Baptist Church|42.9252|-114.7159|baptist||Gooding|ID
+w883900161|Shoshone United Methodist Church|42.9333|-114.4102|methodist|203 W C St|Shoshone|ID|83352|(208) 934-4633
+w883920389|First Southern Baptist Church|42.9252|-114.7159|baptist|2245 California St|Gooding|ID|83330|(208) 934-8556
 w935048878|New Journey Church|42.5333|-114.4800||978 Washington Street South|Twin Falls|ID|83301|||Su 10:00-13:00
 w935050453|Eternal Life Christian Center|42.5355|-114.4710||451 Orchard Drive|Twin Falls|ID|83301
 w961475495|Saint Anthony Catholic Church|42.7772|-114.6955|catholic|585 2nd Avenue East|Wendell|ID|83355||http://stelizabethgooding.com

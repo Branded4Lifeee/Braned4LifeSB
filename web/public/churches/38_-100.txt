@@ -3,45 +3,90 @@ n358629594|Mennonite Church|38.1453|-99.7623|mennonite||Hanston|KS
 n358629599|Hodgeman Community Church|38.2325|-99.6804|nondenom||Hanston|KS
 n358629678|Saints Peter and Paul Church|38.0003|-99.4590|||Kinsley|KS
 n358629682|Zook Church|38.0583|-99.0962|||Larned|KS
-n4025273874|First Baptist Church|38.0840|-99.9022|baptist|521 Clay Street|Jetmore|KS|67854|(620) 253-2891||Su 10:00
-n4728229816|Burdett United Methodist Church|38.1951|-99.5268|methodist||Burdett|KS
+n4025273874|First Baptist Church|38.0840|-99.9022|baptist|521 Clay Street|Jetmore|KS|67854|(620) 253-2891|http://www.abc-usa.org|Su 10:00
+n4728229816|Burdett United Methodist Church|38.1951|-99.5268|methodist|502 Elm St|Burdett|KS|67523|(620) 525-6232|http://www.umc.org
+o107848930989303|Zion Lutheran Church|38.8843|-99.8922|lutheran|27005 283 Hwy|Wakeeney|KS|67672|(785) 743-6629|http://www.prairiefaith.com
+o109159687170054|First Christian Church|38.1813|-99.0972|disciples|716 Broadway St|Larned|KS|67550|(620) 285-2964|https://first-christian-church-ks-7.hub.biz/
+o11445374418008|Hope Lutheran Church|38.4629|-99.3102|lutheran|308 S Walnut St|Rush Center|KS|67575|(785) 372-4410|https://www.lcms.org
+o13997439039449|Holy Trinity Catholic Church|38.4699|-99.1799|catholic|103 Main St|Timken|KS|67575|(785) 355-2250|http://rushcountycatholicchurches.com
+o147724353617296|United Methodist Church|38.9346|-99.5602|methodist|1201 Washington St|Ellis|KS|67637|(785) 726-3372|http://www.umc.org/
+o152519412507219|Jetmore United Methodist Church|38.0845|-99.8923|methodist|205 E Hwy St|Jetmore|KS|67854|(620) 357-6237|https://sites.google.com/jetmoremethodistchurch.org/jetmoremethodistchurch/home
+o153348881759178|Ellis Baptist Church|38.9386|-99.5608|baptist|107 W 9th St|Ellis|KS|67637|(785) 726-3657|http://www.ellisbc.org/
+o154186379851874|First Baptist Church|38.4537|-99.9020|baptist|104 S School St|Ness City|KS|67560|(785) 798-3229|http://fbctyler.org
+o15559162316896|First Southern Baptist Church|38.1868|-99.1092|baptist|1224 Corse Ave|Larned|KS|67550|(620) 285-3294|https://www.sbc.net/
+o156672279159631|Gorham Community Church|38.8783|-99.0213|nondenom|101 Clifford St|Gorham|KS|67640|(785) 637-5323|http://www.gorhamcommunitychurch.org/
+o164265813222855|Sacred Heart Catholic Church|38.1852|-99.1039|catholic|1111 State St|Larned|KS|67550|(620) 285-2035|http://sacredheartlarned.org/
+o171177322789367|Ogallah Christian Church|38.9898|-99.7330||305 Centre St|Ogallah|KS|67656|(785) 743-2298
+o173561591011402|St Aloysius Parish|38.6377|-99.9318||107 S Vermont Ave|Ransom|KS|67572|(785) 731-2497|https://www.dcdiocese.org/parishes/parish-listing/98-st-aloysius-church-ransom
+o174646345174946|Church of the Nazarene|38.1845|-99.0980|nazarene|108 E 11th St|Larned|KS|67550|(620) 285-6392|http://www.nazarene.org/
+o177838558846239|Seventh Day Adventist Church|38.5310|-99.3070|adventist|804 Columbia St|La Crosse|KS|67548|(785) 222-2833|https://lacrosseks.adventistchurch.org
+o191054145328971|Grace Lutheran Church|38.1794|-99.1064|lutheran|524 Carroll Ave|Larned|KS|67550|(620) 285-2013|https://grace-hastings.org
+o196202786192904|Valley Community Church - Ness City|38.4531|-99.9048|nondenom|116 S Pennsylvannia Ave|Ness City|KS|67560||https://valleycommunitychurch.net/
+o202793228840941|St Mary's Catholic Church|38.9420|-99.5574|catholic|703 Monroe St|Ellis|KS|67637|(785) 726-4522|http://www.stmarysofellis.org/church
+o216870323935642|Agape Southern Baptist Church|38.8717|-99.2912|baptist|1300 Harvest Rd|Hays|KS|67601|(785) 625-5373|http://www.crosspointnow.net/
+o218974653873875|United Presbyterian Church|38.0869|-99.8972|presbyterian|303 West Best St|Jetmore|KS|67854|(620) 357-8739|https://www.pcusa.org
+o224216746545637|Bazine Seventh-Day Adventist Church|38.4429|-99.6927|adventist|213 N Lawrence St|Bazine|KS|67516|(785) 398-2498|http://www.bazinesdachurch.com/
+o225443539463285|Iglesia La Luz del Mundo Bazine, Kansas|38.4429|-99.6908||304 S Main St|Bazine|KS|67516|(908) 966-8489||||es
+o225871213722515|CrossPoint Hays|38.8717|-99.2914||1300 Harvest Rd|Hays|KS|67601|(620) 663-4164|http://embracegrace.com/find-a-group/
+o237210499897920|St Michael's Catholic Church|38.5324|-99.3050|catholic|918 Lincoln St|La Crosse|KS|67548|(785) 222-3292|http://stmichaelschurch.com/
+o239212795833883|Bazine United Methodist Church|38.4421|-99.6920|methodist|316 S Lawrence St|Bazine|KS|67516|(785) 398-2405|http://www.umc.org
+o247719707708213|Larned Assembly of God Church|38.1835|-99.0988|pentecostal|921 Broadway St|Larned|KS|67550|(620) 285-3077|http://larnedchurch.com
+o250956178596056|Baptist Church|38.1233|-99.7161|baptist|203 N Highway Ave|Hanston|KS|67849|(620) 623-4561|http://www.abc-usa.org
+o252234938605894|Living Waters Prayer Chapel|38.8872|-99.2430||1410 Toulon Ave|Hays|KS|67601|(785) 434-6160|https://hayslivingwatersprayerchapelks.adventistchurch.org/
+o262931191609622|Hays Family Worship Center|38.9222|-99.4321||1651 Yocemento Ave|Hays|KS|67601|(785) 650-0488|http://haysfwc.com/
+o263420183059710|St Francis of Assisi Church|38.8111|-99.2652|catholic|883 Moscow St|Hays|KS|67601|(785) 625-5314|https://stfrancis-church.com/index.html
+o267444926928842|St Anthony Catholic Church|38.1218|-99.7104|catholic|106 S Douglas St|Hanston|KS|67849|(620) 623-4791|http://www.dcdiocese.org/parishes/parish-listing/75-st-anthony-church-hanston
+o270024411833061|Ness City United Methodist Church|38.4570|-99.9048|methodist|316 N Pennsylvania Ave|Ness City|KS|67560|(785) 798-2717|http://www.umc.org
+o274024770408063|Escue Chapel|38.1868|-99.1065||1220 Carroll Ave|Larned|KS|67550|(620) 285-6611|https://www.chamberofcommerce.com/larned-ks/2318809-escue-chapel
+o276470030231338|McCracken United Methodist Church|38.5855|-99.5717|methodist|307 1st St|McCracken|KS|67556|(785) 394-2337|http://www.umc.org
+o278778691789356|The Place|38.1818|-99.1184|pentecostal|1300 W 8th St|Larned|KS|67550|(620) 285-3077
+o35140505962953|Saint Lawrence Catholic Rectory|38.0850|-99.8888|catholic|413 Niederacher St|Jetmore|KS|67854|(620) 357-8791|https://stlawrencejetmore.wixsite.com/website
+o39947041596102|Father's House of Larned|38.1839|-99.0968||221 E 10th St #1|Larned|KS|67550|(620) 285-7377|http://www.fathershouse.net
+o51457426526634|United Methodist Church|38.1976|-99.4033|methodist|308 W Grand Ave|Rozel|KS|67574|(620) 527-4375|http://www.umc.org
+o55514755674051|Faith Fellowship Church|38.1646|-99.6438||27311 NE 232 Rd|Hanston|KS|67849|(620) 525-6261|http://faithfellowship.me/
+o6036973608202|First Lutheran Church|38.5264|-99.3071|lutheran|304 Columbia St|La Crosse|KS|67548|(785) 222-3339|http://www.flcpittsburgh.org
+o71019653403656|Christ Lutheran Church|38.9402|-99.5594|lutheran|106 E 8th St|Ellis|KS|67637|(785) 726-2670|http://www.clcellis.org/
+o71203743622942|St Joseph's Catholic Church|38.8750|-99.3323|catholic|215 W 13th St|Hays|KS|67601|(785) 625-7356|http://www.stj-church.com/
+o78460454487662|Valley Community Church|38.1951|-99.5269|nondenom|502 Elm St|Burdett|KS|67523|(620) 525-6232|https://www.valleycommunitychurch.net/
+o83017453414957|First Christian Church|38.5296|-99.3121|disciples|619 Oak St|La Crosse|KS|67548|(785) 222-3237|http://christchurchnj.org
+o8919812573973|Ransom Church Of Christ|38.6386|-99.9331|churchofchrist|119 S Tennessee Ave|Ransom|KS|67572|(785) 731-2400
 w1139116612|Pleasant Hill Methodist Church at Ash Valley|38.3041|-99.2147|methodist||Larned|KS
-w1492717232|Saints Mary and Martha Episcopal Church|38.1819|-99.1001|episcopal|803 Main Street|Larned|KS|67550
-w417055317|United Methodist Church|38.1810|-99.1003|methodist||Larned|KS
-w417067352|First Presbyterian Church|38.1820|-99.1133|presbyterian||Larned|KS
-w577690113|Basilica of Saint Fidelis|38.8565|-99.1506|catholic|900 Cathedral Avenue|Victoria|KS|||https://www.stfidelischurch.com/
-w577697016|St Catherine's Catholic Church|38.9273|-99.2166|catholic|1681 Saint Joseph Street|Hays|KS
+w1492717232|Saints Mary and Martha Episcopal Church|38.1819|-99.1001|episcopal|803 Main Street|Larned|KS|67550|(620) 285-6503|https://www.diowks.org/
+w417055317|United Methodist Church|38.1810|-99.1003|methodist|701 Main St|Larned|KS|67550|(620) 285-3183|http://larnedumc.org/
+w417067352|First Presbyterian Church|38.1820|-99.1133|presbyterian|1004 W 8th St|Larned|KS|67550|(620) 285-6033|http://www.pcusa.org
+w577690113|Basilica of Saint Fidelis|38.8565|-99.1506|catholic|900 Cathedral Avenue|Victoria|KS|67671|(785) 735-2777|https://www.stfidelischurch.com/
+w577697016|St Catherine's Catholic Church|38.9273|-99.2166|catholic|1681 Saint Joseph Street|Hays|KS|67627|(785) 650-1746|http://heartlandparishes.org/church5.htm
 w577697313|Saint Joseph Catholic Church|38.6538|-99.3184|catholic|202 Main Street|Liebenthal|KS
 w577710646|First Baptist Church|38.8734|-99.3320|baptist||Hays|KS
-w577720254|Holy Cross Catholic Shrine|38.7085|-99.1651|catholic||Hays|KS
-w577993521|First United Methodist Church|38.8715|-99.3355|methodist|305 West 7th Street|Hays|KS
-w581777179|New Beginnings Church|38.1845|-99.0979|episcopal||Larned|KS
+w577720254|Holy Cross Catholic Shrine|38.7085|-99.1651|catholic|1391 Hwy 40|Hays|KS|67671|(785) 735-2550
+w577993521|First United Methodist Church|38.8715|-99.3355|methodist|305 West 7th Street|Hays|KS|67601|(785) 625-3408|http://haysfumc.com/
+w581777179|New Beginnings Church|38.1845|-99.0979|episcopal|1010 Broadway St|Larned|KS|67550|(620) 285-6392
 w598696480|High Plains Baptist Church|38.8859|-99.2986|baptist|2700 Canterbury Drive|Hays|KS|67601|(785) 628-2558|https://www.hpbchays.com/
 w629094642|Emanuel Church|38.8804|-99.7437|||Ogallah|KS
-w651685940|Larned Independent Baptist Church|38.1879|-99.0976|baptist||Larned|KS
-w677072033|Peace Lutheran Church|38.3838|-99.0335|lutheran||Albert|KS
-w695594499|Hays Christian Church|38.8780|-99.3112|||Hays|KS||(785) 625-3100|http://www.hayschristianchurch.org/|Su 10:45
-w695599855|Saint Nicholas of Myra Church|38.8717|-99.2876|catholic|2901 East 13th Street|Hays|KS||(785) 628-1446|https://stn-church.com/
-w710563495|Trinity Lutheran Church|38.8860|-99.3234|lutheran|2703 Fort Street|Hays|KS
-w710564608|North Oak Community Church|38.8905|-99.3208|nondenom|3000 Oak Street|Hays|KS|||https://www.northoak.net/
-w715552854|Celebration Community Church|38.9171|-99.3538|nondenom|5790 230th Avenue|Hays|KS|||https://celebratejesus.org/locations/hays|Su 08:00
-w715561679|Westview Church of Hays|38.8992|-99.3568||3000 West 41st Street|Hays|KS
-w734767125|Trinity Lutheran Church|38.5352|-99.0531|lutheran|200 Ellen Avenue|Otis|KS
+w651685940|Larned Independent Baptist Church|38.1879|-99.0976|baptist|124 E 14th St|Larned|KS|67550|(785) 826-6397
+w677072033|Peace Lutheran Church|38.3838|-99.0335|lutheran|1243 County Road 400|Albert|KS|67511|(620) 923-4624|http://www.peacelutheranchurch.com
+w695594499|Hays Christian Church|38.8780|-99.3112||1318 E 22nd St|Hays|KS|67601|(785) 625-3100|http://www.hayschristianchurch.org/|Su 10:45
+w695599855|Saint Nicholas of Myra Church|38.8717|-99.2876|catholic|2901 East 13th Street|Hays|KS|67601|(785) 628-1446|https://stn-church.com/
+w710563495|Trinity Lutheran Church|38.8860|-99.3234|lutheran|2703 Fort Street|Hays|KS|67601|(785) 625-2044
+w710564608|North Oak Community Church|38.8905|-99.3208|nondenom|3000 Oak Street|Hays|KS|67601|(785) 628-8887|https://www.northoak.net/
+w715552854|Celebration Community Church|38.9171|-99.3538|nondenom|5790 230th Avenue|Hays|KS|67601|(785) 625-5483|https://celebratejesus.org/locations/hays|Su 08:00
+w715561679|Westview Church of Hays|38.8992|-99.3568||3000 West 41st Street|Hays|KS|67601|(785) 261-0922|http://www.westviewchurch.tv/
+w734767125|Trinity Lutheran Church|38.5352|-99.0531|lutheran|200 Ellen Avenue|Otis|KS|67565|(785) 387-2434|http://trinitylutheranchurch.com
 w734767126|Otis United Methodist Church|38.5346|-99.0529|methodist||Otis|KS
-w735186724|St. Anthony Church|38.7131|-99.3319|catholic|206 Church Street|Schoenchen|KS
+w735186724|St. Anthony Church|38.7131|-99.3319|catholic|206 Church Street|Schoenchen|KS|67667|(785) 735-2777|https://salinadiocese.org/parish/st-anthony-parish-schoenchen/
 w735187886|Our Lady, Help of Christians Catholic Church|38.7834|-99.3933|catholic|699 210th Avenue|Hays|KS
-w736713386|First Presbyterian Church|38.8894|-99.3353|presbyterian|2900 Hall Street|Hays|KS
-w736716065|Messiah Lutheran Church|38.8794|-99.3249|lutheran|2000 Main Street|Hays|KS
-w743584318|Centennial Boulevard Church of Christ|38.8817|-99.3158|churchofchrist|1100 Centennial Boulevard|Hays|KS
+w736713386|First Presbyterian Church|38.8894|-99.3353|presbyterian|2900 Hall Street|Hays|KS|67601|(785) 259-2851
+w736716065|Messiah Lutheran Church|38.8794|-99.3249|lutheran|2000 Main Street|Hays|KS|67601|(785) 625-2057|http://www.messiahlutheranhays.com/
+w743584318|Centennial Boulevard Church of Christ|38.8817|-99.3158|churchofchrist|1100 Centennial Boulevard|Hays|KS|67601|(785) 625-3966|http://www.hayschurchofchrist.com/
 w748901242|Church of God High Plains|38.9006|-99.3110|pentecostal|765 41st Street|Hays|KS
 w748901964|Church of the Nazarene|38.8715|-99.3394|nazarene|507 Elm Street|Hays|KS
-w748901965|Comeau Catholic Campus Center|38.8717|-99.3398|catholic|506 West 6th Street|Hays|KS
-w748902068|Cornerstone Southern Baptist Church|38.8895|-99.3076|baptist|1065 East 29th Street|Hays|KS
-w748904437|Immaculate Heart of Mary Catholic Church|38.8757|-99.3200|catholic|1805 Vine Street|Hays|KS
-w748904756|Liberty Foursquare Church|38.8675|-99.3271|pentecostal|400 East 7th Street|Hays|KS|||http://libertyis.com/
-w748905462|New Life Center Assembly of God|38.8786|-99.3057|pentecostal||Hays|KS|||https://www.newlifecenterhays.com/|Su 10:30
-w748906329|Saint Michael's Episcopal Church|38.8886|-99.3327|episcopal|2900 Canal Boulevard|Hays|KS|67601
-w755881920|St. Ann Parish|38.8663|-99.0775|catholic|1275 Walker Avenue|Gorham|KS|||https://salinadiocese.org/diocesan-directory/parishes-list/parish-listing/522-st-ann-parish-walker
-w755882494|St. Mary Help of Christians Catholic Church|38.8831|-99.0242|catholic|66 Chicago Street|Gorham|KS|||https://stmaryrussell.com/st-mary-parish-gorham|Su 08:00
-w827768535|Old Paths Baptist Church|38.8775|-99.3183|baptist|2009 Vine Street|Hays|KS|||https://www.opbchays.com/contact-us
-w849113576|Saint Boniface Catholic Church|38.7727|-99.1157|catholic|619 Vincent Avenue|Hays|KS|||https://stbonifacevincent.com/
+w748901965|Comeau Catholic Campus Center|38.8717|-99.3398|catholic|506 West 6th Street|Hays|KS|67601|(785) 625-7396|http://www.catholictigers.org/
+w748902068|Cornerstone Southern Baptist Church|38.8895|-99.3076|baptist|1065 East 29th Street|Hays|KS|67601|(785) 625-9500|http://www.hayscornerstonesbc.com/
+w748904437|Immaculate Heart of Mary Catholic Church|38.8757|-99.3200|catholic|1805 Vine Street|Hays|KS|67601|(785) 625-7339|http://www.ihm-church.com/
+w748904756|Liberty Foursquare Church|38.8675|-99.3271|pentecostal|400 East 7th Street|Hays|KS|67601|(785) 625-6245|http://libertyis.com/
+w748905462|New Life Center Assembly of God|38.8786|-99.3057|pentecostal|1701 E 22nd St|Hays|KS|67601|(785) 625-5528|https://www.newlifecenterhays.com/|Su 10:30
+w748906329|Saint Michael's Episcopal Church|38.8886|-99.3327|episcopal|2900 Canal Boulevard|Hays|KS|67601|(785) 259-2851|http://www.stmichaelshays.org/
+w755881920|St. Ann Parish|38.8663|-99.0775|catholic|1275 Walker Avenue|Gorham|KS|67674|(785) 735-2322|https://salinadiocese.org/diocesan-directory/parishes-list/parish-listing/522-st-ann-parish-walker
+w755882494|St. Mary Help of Christians Catholic Church|38.8831|-99.0242|catholic|66 Chicago Street|Gorham|KS|67640|(785) 637-5241|https://stmaryrussell.com/st-mary-parish-gorham|Su 08:00
+w827768535|Old Paths Baptist Church|38.8775|-99.3183|baptist|2009 Vine Street|Hays|KS||(785) 498-9663|https://www.opbchays.com/contact-us
+w849113576|Saint Boniface Catholic Church|38.7727|-99.1157|catholic|619 Vincent Avenue|Hays|KS|67671||https://stbonifacevincent.com/

@@ -1,26 +1,26 @@
-n10012536418|Minden Evangelical Free Church|40.4964|-98.9683|||Minden|NE
+n10012536418|Minden Evangelical Free Church|40.4964|-98.9683||1310 W 1st St|Minden|NE|68959|(308) 832-1574|http://mindenefc.org
 n10234511391|McShan Church|40.7503|-98.8378|||Gibbon|NE
-n10861357763|Westminster United Presbyterian Church|40.2958|-98.7314|presbyterian|442 Broad Street|Campbell|NE|68932
-n11128534808|Grace Community Evangelical Free Church|40.0207|-98.0669|||Superior|NE
+n10861357763|Westminster United Presbyterian Church|40.2958|-98.7314|presbyterian|442 Broad Street|Campbell|NE|68932|(402) 756-8116|http://www.pcusa.org
+n11128534808|Grace Community Evangelical Free Church|40.0207|-98.0669|||Superior|NE|68978|(402) 879-4126|https://www.gracecommunityefc.com/
 n11360686309|Iglesia|40.9248|-98.3431|||Grand Island|NE||||||es
 n12289139643|Iglesia Pentecostal|40.9262|-98.3449|pentecostal|360 North Walnut Street|Grand Island|NE|68801|(308) 210-2324||||es
 n14525605071|Grace Life Church|40.6054|-98.3990||1220 West 18th Street|Hastings|NE|68901||http://gracelifene.org/|Su 10:30-12:00
-n2050779544|Northridge Assembly of God|40.9565|-98.4067|pentecostal||Grand Island|NE
+n2050779544|Northridge Assembly of God|40.9565|-98.4067|pentecostal|3025 Independence Ave|Grand Island|NE|68803|(308) 381-7985|https://linktr.ee/northridgechurchgi
 n357753087|Cameron Church|40.9025|-98.6501|||Wood River|NE
 n357753974|Crosier Monastery|40.6014|-98.3787|catholic||Hastings|NE
 n357754180|Dane Church|40.1903|-98.5951|||Cowles|NE
 n357755787|Fredricksburg Church|40.4256|-98.9301|||Minden|NE
 n357756450|Hanover Church|40.4808|-98.3351|||Hastings|NE
 n357756847|Highland Church|40.6847|-98.4715|||Hastings|NE
-n357757374|Immanuel Church|40.5247|-98.4576|||Hastings|NE
-n357759221|Monroe Church|40.9453|-98.1117|||Grand Island|NE
+n357757374|Immanuel Church|40.5247|-98.4576||5515 W Oak Ridge Rd|Hastings|NE|68901
+n357759221|Monroe Church|40.9453|-98.1117||1001 W 18 Rd|Grand Island|NE|68865|(402) 854-2212|http://www.monroefree.com/
 n357759641|New Hope Church|40.1614|-98.2923|||Guide Rock|NE
 n357759669|New Virginia Church|40.1975|-98.6501|||Campbell|NE
 n357760130|Osco Church|40.3795|-98.8381|||Upland|NE
 n357760898|Pleasant View Church|40.8289|-98.0828|||Aurora|NE
-n357762220|Saint Martin Church|40.3647|-98.1953|||Fairfield|NE
-n357762417|Saint Paul Church|40.6697|-98.7626|||Denman|NE
-n357762510|Saint Pauls Church|40.5100|-98.2870|||Glenvil|NE
+n357762220|Saint Martin Church|40.3647|-98.1953|catholic||Fairfield|NE|||http://saintmartinschurch.org/index.html
+n357762417|Saint Paul Church|40.6697|-98.7626|lutheran|2294 X Rd|Denman|NE|68956|(308) 647-6733
+n357762510|Saint Pauls Church|40.5100|-98.2870|lutheran|6075 E Assumption Rd|Glenvil|NE|68941|(402) 771-2257|http://stpaulbeatrice.org
 n357762615|Saint Wenceslaus Church|40.9161|-98.8729|||Ravenna|NE
 n357762648|Salem Church|40.1250|-98.0667|||Nelson|NE
 n357763177|Spring Valley Church|40.1675|-98.7987|||Riverton|NE
@@ -29,171 +29,223 @@ n357764006|United Brethren Church|40.9458|-98.8170|mennonite||Ravenna|NE
 n357764764|Zion Church|40.2053|-98.9720|||Franklin|NE
 n357764774|Zion Church|40.5328|-98.6290|||Holstein|NE
 n357764779|Zion Church|40.9164|-98.7767|||Ravenna|NE
-n357781673|Bethany Lutheran Church|40.4983|-98.9467|lutheran||Minden|NE
+n357781673|Bethany Lutheran Church|40.4983|-98.9467|lutheran|437 E 4th St|Minden|NE|68959|(308) 832-1886|http://bethanyminden.org/
 n357781675|Evangelical Free Church|40.5002|-98.9501|||Minden|NE
 n357781678|First Christian Church|40.4992|-98.9515|disciples||Minden|NE
 n357781680|Saint John Catholic Church|40.5008|-98.9418|catholic||Minden|NE
-n357781682|Saint Paul Lutheran Church|40.4969|-98.9486|lutheran||Minden|NE
-n357781685|United Methodist Church|40.4980|-98.9410|methodist||Minden|NE
-n357781687|Westminster United Presbyterian Church|40.4961|-98.9496|presbyterian||Minden|NE
-n357781736|Holy Family Catholic Church|40.5708|-98.7908|catholic||Heartwell|NE
-n357782078|Peace Lutheran Church|40.9363|-98.3986|lutheran||Grand Island|NE
-n357782080|Saint Stephens Episcopal Church|40.9235|-98.3436|episcopal||Grand Island|NE
+n357781682|Saint Paul Lutheran Church|40.4969|-98.9486|lutheran|206 N Colorado Ave|Minden|NE|68959|(308) 832-1343|http://www.stpaulserving.com/
+n357781685|United Methodist Church|40.4980|-98.9410|methodist|340 N Newell Ave|Minden|NE|68959|(308) 832-1995|http://mindenumc.org/
+n357781687|Westminster United Presbyterian Church|40.4961|-98.9496|presbyterian|109 N Colorado Ave|Minden|NE|68959|(308) 832-2170
+n357781736|Holy Family Catholic Church|40.5708|-98.7908|catholic|245 Jefferson St|Heartwell|NE|68945|(308) 832-1245|http://holyfamilycatholicchurch68.placeweb.site
+n357782078|Peace Lutheran Church|40.9363|-98.3986|lutheran|1710 North Rd N|Grand Island|NE|68803|(308) 384-5673|http://www.peacegi.org/
+n357782080|Saint Stephens Episcopal Church|40.9235|-98.3436|episcopal|422 W 2nd St|Grand Island|NE|68801|(308) 382-4961|http://ststephengi.org/
 n357782087|First Church of the Nazarene|40.9261|-98.3540|nazarene||Grand Island|NE
 n357782090|Bethel Baptist Church|40.9356|-98.3301|baptist||Grand Island|NE
 n357782092|Latin American Assembly of God Church|40.9336|-98.3403|pentecostal||Grand Island|NE
-n357782094|First Baptist Church|40.9303|-98.3531|baptist||Grand Island|NE
+n357782094|First Baptist Church|40.9303|-98.3531|baptist|811 10th St W|Grand Island|NE|68801|(308) 382-6129
 n357782099|Seventh Day Adventist Church|40.9342|-98.3512|adventist||Grand Island|NE
 n357782102|Faith United Methodist Church|40.9328|-98.3545|methodist||Grand Island|NE
-n357782104|Calvary Baptist Church|40.9310|-98.3779|baptist||Grand Island|NE
-n357782106|First Christian Church|40.9327|-98.3668|disciples||Grand Island|NE
-n357782115|First Presbyterian Church|40.9095|-98.3567|presbyterian||Grand Island|NE
+n357782104|Calvary Baptist Church|40.9310|-98.3779|baptist|3221 W 13th St|Grand Island|NE|68803|(308) 381-1072|https://solidrockbaptistchurch.org
+n357782106|First Christian Church|40.9327|-98.3668|disciples|2400 W 14th St|Grand Island|NE|68803|(308) 382-6738|http://firstchristianchurch273.placeweb.site/
+n357782115|First Presbyterian Church|40.9095|-98.3567|presbyterian|2103 W Anna St|Grand Island|NE|68803|(308) 382-0930|http://www.gipresby.org/
 n357782118|Harvest Time Baptist Church|40.9375|-98.3359|baptist||Grand Island|NE
-n357782121|United Congregational Church|40.9162|-98.3342|ucc||Grand Island|NE
+n357782121|United Congregational Church|40.9162|-98.3342|ucc|405 E Bismark Rd|Grand Island|NE|68801|(308) 382-6166
 n357782124|Grand Island Church of God|40.9162|-98.3314|pentecostal||Grand Island|NE
 n357782127|Saint Leos Catholic Church|40.8978|-98.3642|catholic||Grand Island|NE
-n357782131|Evangelical Free Church|40.8944|-98.3620|||Grand Island|NE
-n357782133|Church of God of Prophecy|40.9355|-98.3592|pentecostal||Grand Island|NE
-n357782137|Resurrection Catholic Church|40.9389|-98.4026|catholic||Grand Island|NE
-n357782139|Berean Bible Church|40.9468|-98.4035|nondenom||Grand Island|NE
-n357782141|First United Methodist Church|40.9467|-98.4063|methodist||Grand Island|NE
-n357782147|Calvary Lutheran Church|40.9320|-98.3691|lutheran||Grand Island|NE
-n357782150|Immanuel Baptist Church|40.9379|-98.3692|baptist||Grand Island|NE
-n357782152|Calvary Assembly of God Church|40.9347|-98.3565|pentecostal||Grand Island|NE
-n357782156|Trinity United Methodist Church|40.9276|-98.3477|methodist||Grand Island|NE
-n357782158|Abundant Life Christian Center|40.9239|-98.3778|pentecostal||Grand Island|NE
+n357782131|Evangelical Free Church|40.8944|-98.3620||2609 S Blaine St|Grand Island|NE|68801|(308) 382-1898|http://www.gifree.org/
+n357782133|Church of God of Prophecy|40.9355|-98.3592|pentecostal|1618 N Broadwell Ave #1620|Grand Island|NE|68803|(308) 380-5227|https://www.cogop.org
+n357782137|Resurrection Catholic Church|40.9389|-98.4026|catholic|4110 Cannon Rd|Grand Island|NE|68803|(308) 382-8644|http://www.giresurrection.com/
+n357782139|Berean Bible Church|40.9468|-98.4035|nondenom|4116 W Capital Ave|Grand Island|NE|68803|(308) 382-7881|http://giberean.org/
+n357782141|First United Methodist Church|40.9467|-98.4063|methodist|4190 W Capital Ave|Grand Island|NE|68803|(308) 384-5620|http://firstfaithumcgi.org/
+n357782147|Calvary Lutheran Church|40.9320|-98.3691|lutheran|1304 N Custer Ave|Grand Island|NE|68803|(308) 382-5446|http://calvary.org
+n357782150|Immanuel Baptist Church|40.9379|-98.3692|baptist|2525 State St|Grand Island|NE|68803|(308) 370-2594|http://beaconofhopegi.church/
+n357782152|Calvary Assembly of God Church|40.9347|-98.3565|pentecostal|1424 Eddy St N|Grand Island|NE|68801|(308) 379-3772
+n357782156|Trinity United Methodist Church|40.9276|-98.3477|methodist|511 N Elm St|Grand Island|NE|68801|(308) 382-1952|https://www.trinityumcgi.org/
+n357782158|Abundant Life Christian Center|40.9239|-98.3778|pentecostal|3411 W Faidley Ave|Grand Island|NE|68803|(308) 382-4861|http://abundantlifegi.com/
 n357782160|Worldwide Church of God|40.8895|-98.3642|pentecostal||Grand Island|NE
-n357782164|Christ Lutheran Church|40.9317|-98.3620|lutheran||Grand Island|NE
+n357782164|Christ Lutheran Church|40.9317|-98.3620|lutheran|1300 N Grand Island Ave|Grand Island|NE|68803|(308) 382-1988|https://www.youtube.com/@ChristLutheranGI
 n357782166|Community Bible Church of the Christian and Missionary Alliance|40.9456|-98.3740|nondenom||Grand Island|NE
-n357782168|Saint Pauls Lutheran Church|40.9061|-98.3534|lutheran||Grand Island|NE
+n357782168|Saint Pauls Lutheran Church|40.9061|-98.3534|lutheran|1515 S Harrison St|Grand Island|NE|68803|(308) 382-2973|https://sites.google.com/view/stpaulsgi
 n357782171|Evangelical Wesleyan Church|40.9317|-98.3406|methodist||Grand Island|NE
 n357782178|Holy Trinity Greek Orthodox Church|40.9292|-98.3559|orthodox|1015 West 10th Street|Grand Island|NE|68802|(308) 382-6567||closed
-n357782183|Messiah Lutheran Church|40.9311|-98.3448|lutheran||Grand Island|NE
-n357782187|Grace Lutheran Church|40.9183|-98.3295|lutheran||Grand Island|NE
-n357782190|Third City Christian Church|40.9525|-98.3816|||Grand Island|NE
-n357782192|Calvary Tabernacle Church|40.9181|-98.3338|||Grand Island|NE
+n357782183|Messiah Lutheran Church|40.9311|-98.3448|lutheran|122 W 7th St|Grand Island|NE|68801|(308) 382-3471|http://www.messiahgi.org/
+n357782187|Grace Lutheran Church|40.9183|-98.3295|lutheran|545 Memorial Dr|Grand Island|NE|68801|(308) 382-1190|http://www.netministries.org/churches.aspx/
+n357782190|Third City Christian Church|40.9525|-98.3816|||Grand Island|NE||(308) 384-5038|http://www.thirdcitychristian.org/
+n357782192|Calvary Tabernacle Church|40.9181|-98.3338||515 S Oak St|Grand Island|NE|68801|(308) 383-7701
 n357782195|Church of Christ|40.9478|-98.3815|churchofchrist||Grand Island|NE
 n357782197|New Life Wesleyan Church|40.9345|-98.3640|methodist||Grand Island|NE
-n357782201|Blessed Sacrament Catholic Church|40.9389|-98.3553|catholic|518 West State Street|Grand Island|NE|68802||https://blessedsacramentgi.org/
-n357782203|Stolley Park Church of Christ|40.9028|-98.3726|churchofchrist||Grand Island|NE
+n357782201|Blessed Sacrament Catholic Church|40.9389|-98.3553|catholic|518 West State Street|Grand Island|NE|68802|(308) 384-0532|https://blessedsacramentgi.org/
+n357782203|Stolley Park Church of Christ|40.9028|-98.3726|churchofchrist|2822 W Stolley Park Rd|Grand Island|NE|68801|(308) 384-2613|http://stolleycofc.com/
 n357782206|Salvation Army Church|40.9320|-98.3423|salvation||Grand Island|NE
-n357782208|Grace Baptist Church|40.9108|-98.3323|baptist||Grand Island|NE
-n357782334|First United Methodist Church|40.8228|-98.6012|methodist||Wood River|NE
-n357782336|First United Presbyterian Church|40.8239|-98.6001|presbyterian||Wood River|NE
-n357782339|Grace Lutheran Church|40.8222|-98.5998|lutheran|1100 East Street|Wood River|NE|68883|(308) 583-2820||Su 09:00
-n357782341|Saint Marys Catholic Church|40.8228|-98.6067|catholic||Wood River|NE
-n357782381|United Methodist Church|40.8718|-98.4669|methodist||Alda|NE
-n357783593|Sacred Heart Catholic Church|40.7757|-98.7328|catholic||Shelton|NE
-n357783596|Saint Pauls Lutheran Church|40.7738|-98.7307|lutheran||Shelton|NE
-n357783598|United Methodist Church|40.7822|-98.7315|methodist||Shelton|NE
+n357782208|Grace Baptist Church|40.9108|-98.3323|baptist|1115 S Vine St|Grand Island|NE|68801|(308) 384-1966|http://www.gracebaptistgi.com/
+n357782334|First United Methodist Church|40.8228|-98.6012|methodist|1105 Main St|Wood River|NE|68883|(308) 583-2716|http://www.woodriverumc.org/
+n357782336|First United Presbyterian Church|40.8239|-98.6001|presbyterian|202 E 12th St|Wood River|NE|68883|(308) 583-2556|http://www.fpchastings.org/
+n357782339|Grace Lutheran Church|40.8222|-98.5998|lutheran|1100 East Street|Wood River|NE|68883|(308) 583-2820|http://locator.lcms.org/nchurches_frm/c_detail.asp|Su 09:00
+n357782341|Saint Marys Catholic Church|40.8228|-98.6067|catholic|408 W 11th St|Wood River|NE|68883|(308) 583-2464|http://stmaryscatholicchurch.com
+n357782381|United Methodist Church|40.8718|-98.4669|methodist|202 E Pine St|Alda|NE|68810|(308) 381-7008|http://www.umc.org/
+n357783593|Sacred Heart Catholic Church|40.7757|-98.7328|catholic|508 S B St|Shelton|NE|68876|(308) 583-2464|https://www.gidiocese.org/about-us/parishes/sacred-heart-shelton
+n357783596|Saint Pauls Lutheran Church|40.7738|-98.7307|lutheran|S A St|Shelton|NE|68876|(308) 647-6733|https://www.stpaulqc.org
+n357783598|United Methodist Church|40.7822|-98.7315|methodist|207 A St|Shelton|NE|68876|(308) 647-6741|http://www.umc.org
 n357783655|Bethel United Methodist Church|40.7641|-98.9321|methodist|9240 Lakota Road|Gibbon|NE|68840
-n357783665|Gibbon Baptist Church|40.7422|-98.8451|baptist||Gibbon|NE
-n357783668|Faith United Church|40.7481|-98.8406|||Gibbon|NE
+n357783665|Gibbon Baptist Church|40.7422|-98.8451|baptist|705 Court St|Gibbon|NE|68840|(308) 468-5323|https://GibbonBaptist.org/
+n357783668|Faith United Church|40.7481|-98.8406|methodist|203 Garfield St|Gibbon|NE|68840|(308) 468-5521|http://www.gibbonfaithunited.com/
 n357783735|Saint Catherine Catholic Church|40.0900|-98.7573|catholic||Riverton|NE
 n357783739|Assembly of God Church|40.0883|-98.7587|pentecostal||Riverton|NE
-n357783772|Trinity Evangelical Lutheran Church|40.2951|-98.7330|lutheran|378 Stewart Street|Campbell|NE|68932
-n357783773|Saint Anne's Catholic Church|40.2964|-98.7329|catholic|518 Stewart Street|Campbell|NE|68932
-n357783802|Congregational United Church of Christ|40.0961|-98.9526|ucc||Franklin|NE
+n357783772|Trinity Evangelical Lutheran Church|40.2951|-98.7330|lutheran|378 Stewart Street|Campbell|NE|68932|(402) 756-8552
+n357783773|Saint Anne's Catholic Church|40.2964|-98.7329|catholic|518 Stewart Street|Campbell|NE|68932|(402) 756-8006|http://www.stanneholytrinity.org/
+n357783802|Congregational United Church of Christ|40.0961|-98.9526|ucc|601 14th Ave|Franklin|NE|68939|(308) 425-3612|http://www.ucc.org
 n357783805|First Christian Center|40.0964|-98.9529|||Franklin|NE
 n357783807|Franklin Missionary Church|40.0961|-98.9526|||Franklin|NE
-n357783809|First United Methodist Church|40.0964|-98.9556|methodist||Franklin|NE
+n357783809|First United Methodist Church|40.0964|-98.9556|methodist|1302 M St|Franklin|NE|68939|(308) 425-6874|http://www.umc.org
 n357783812|Grace Lutheran Church|40.0975|-98.9567|lutheran||Franklin|NE
-n357785928|United Methodist Church|40.9000|-98.2128|methodist||Phillips|NE
+n357785928|United Methodist Church|40.9000|-98.2128|methodist|414 3rd St|Phillips|NE|68865|(402) 886-2415|http://www.umc.org
 n357785972|Saint Joseph Catholic Church|40.7723|-98.1581|catholic||Giltner|NE
-n357785975|United Methodist Church|40.7746|-98.1573|methodist||Giltner|NE
-n357786005|United Methodist Church|40.8572|-98.0039|methodist||Aurora|NE
+n357785975|United Methodist Church|40.7746|-98.1573|methodist|418 N Derby Ave|Giltner|NE|68841|(402) 849-2820|http://www.umc.org
+n357786005|United Methodist Church|40.8572|-98.0039|methodist|1104 A St|Aurora|NE|68818|(402) 694-6471|http://www.umcaurora.org/
 n357786007|Evangelical Free Church|40.8573|-98.0022|||Aurora|NE
-n357786009|United Church of Christ|40.8658|-98.0056|ucc||Aurora|NE
+n357786009|United Church of Christ|40.8658|-98.0056|ucc|930 K St|Aurora|NE|68818|(402) 694-2254|https://www.ucc.org/church/presbyterian-ucc
 n357786011|Messiah Lutheran Church|40.8664|-98.0039|lutheran||Aurora|NE
-n357786013|First Christian Church|40.8675|-98.0048|disciples||Aurora|NE
-n357786017|Evangelical Covenant Church|40.8661|-98.0173|||Aurora|NE
-n357786020|Assembly of God Church|40.8667|-98.0098|pentecostal||Aurora|NE
-n357786022|Saint Marys Catholic Church|40.8706|-98.0059|catholic||Aurora|NE
+n357786013|First Christian Church|40.8675|-98.0048|disciples|1015 L St|Aurora|NE|68818|(402) 694-2521|http://fcclife.me
+n357786017|Evangelical Covenant Church|40.8661|-98.0173||1009 1st St|Aurora|NE|68818|(402) 694-6191|http://www.westsidecovenantaurora.org/
+n357786020|Assembly of God Church|40.8667|-98.0098|pentecostal|1019 7th St|Aurora|NE|68818|(402) 694-3184|http://www.ag.org/
+n357786022|Saint Marys Catholic Church|40.8706|-98.0059|catholic|1420 9th St|Aurora|NE|68818|(402) 694-3427|http://stmarysaurora.org/
 n357786024|Faith Community Church|40.8647|-98.0028|nondenom||Aurora|NE
 n357786026|Aurora Seventh-day Adventist Church|40.8717|-98.0031|adventist|1504 12th Street|Aurora|NE|68818|(402) 694-6214|http://aurora22.adventistchurchconnect.org/
-n357786871|United Church of Christ|40.6150|-98.0959|ucc||Harvard|NE
-n357786874|United Methodist Church|40.6211|-98.0989|methodist||Harvard|NE
-n357786876|Saint Joseph Catholic Church|40.6225|-98.0948|catholic||Harvard|NE
-n357786883|Community Presbyterian Church|40.4317|-98.1059|presbyterian||Fairfield|NE
-n357786947|Christian Church|40.6794|-98.2733|||Trumbull|NE
-n357786952|United Methodist Church|40.6794|-98.2735|methodist||Trumbull|NE
-n357786976|Immanuel Lutheran Church|40.5042|-98.2531|lutheran||Glenvil|NE
-n357787008|Zion Lutheran Church|40.5217|-98.0564|lutheran||Clay Center|NE
-n357787012|United Church of Christ|40.5200|-98.0562|ucc||Clay Center|NE
-n357787248|Saint Josephs Catholic Church|40.0306|-98.0728|catholic||Superior|NE
-n357787251|Living Faith Fellowship Church|40.0195|-98.0717|||Superior|NE
-n357787253|First Presbyterian Church|40.0217|-98.0717|presbyterian||Superior|NE
+n357786871|United Church of Christ|40.6150|-98.0959|ucc|206 S Adams Ave|Harvard|NE|68944|(402) 772-5161|http://www.ucc.org
+n357786874|United Methodist Church|40.6211|-98.0989|methodist|501 N Harvard Ave|Harvard|NE|68944|(402) 772-4151|http://www.umc.org
+n357786876|Saint Joseph Catholic Church|40.6225|-98.0948|catholic|611 N Kearney Ave|Harvard|NE|68944|(402) 772-3511|http://www.st-joseph-harvard.com/
+n357786883|Community Presbyterian Church|40.4317|-98.1059|presbyterian|601 D St|Fairfield|NE|68938|(402) 726-2493|http://www.communitypresbyterian.com/
+n357786947|Christian Church|40.6794|-98.2733||226 Courtland St|Trumbull|NE|68980|(402) 743-2353|http://www.esu9.org
+n357786952|United Methodist Church|40.6794|-98.2735|methodist|730 Hubbard St|Trumbull|NE|68980|(402) 743-2232|http://www.umc.org/
+n357786976|Immanuel Lutheran Church|40.5042|-98.2531|lutheran|403 Sturgis Street|Glenvil|NE|68941|(402) 771-2119|http://concordia-satx.com
+n357787008|Zion Lutheran Church|40.5217|-98.0564|lutheran|204 W Johnson St|Clay Center|NE|68933|(402) 762-3723
+n357787012|United Church of Christ|40.5200|-98.0562|ucc|220 S Alexander Ave|Clay Center|NE|68933|(402) 762-3614
+n357787248|Saint Josephs Catholic Church|40.0306|-98.0728|catholic|1415 California St|Superior|NE|68978|(402) 879-3735|https://www.lincolndiocese.org/directory/parishes/782-st-joseph-superior
+n357787251|Living Faith Fellowship Church|40.0195|-98.0717|||Superior|NE|68978|(402) 879-3814|https://www.lffcsuperior.org/
+n357787253|First Presbyterian Church|40.0217|-98.0717|presbyterian|549 N Central Ave|Superior|NE|68978|(402) 879-3733|http://first-pres.org
 n357787255|First Baptist Church|40.0217|-98.0698|baptist||Superior|NE
-n357787258|Centennial Lutheran Church|40.0248|-98.0677|lutheran||Superior|NE
-n357787260|United Methodist Church|40.0206|-98.0681|methodist||Superior|NE
+n357787258|Centennial Lutheran Church|40.0248|-98.0677|lutheran|855 N Dakota St|Superior|NE|68978|(402) 879-3137|http://www.centenniallutheransuperior.com/
+n357787260|United Methodist Church|40.0206|-98.0681|methodist|448 N Kansas St|Superior|NE|68978|(402) 879-3341
 n357787263|Our Redeemer Lutheran Church|40.0211|-98.0689|lutheran||Superior|NE
-n357787265|Church of Christ|40.0203|-98.0656|churchofchrist||Superior|NE
+n357787265|Church of Christ|40.0203|-98.0656|churchofchrist|564 E 4th St|Superior|NE|68978|(402) 879-4067|https://www.superiorchurchofchrist.org
 n357787270|Church of the Nazarene|40.0233|-98.0625|nazarene||Superior|NE
 n357787303|Nelson Community United Church of Christ|40.2042|-98.0689|ucc||Nelson|NE
 n357787306|Church of Christ|40.2008|-98.0623|churchofchrist||Nelson|NE
 n357787308|Sacred Heart Catholic Church|40.2053|-98.0678|catholic||Nelson|NE
-n357787328|Sacred Heart Catholic Church|40.2923|-98.2589|catholic||Lawrence|NE
-n357787334|Saint Stephens Catholic Church|40.2542|-98.2553|catholic||Lawrence|NE
-n357789498|Redeemer Lutheran Church|40.5904|-98.4027|lutheran||Hastings|NE
-n357789500|Saint Pauls Lutheran Church|40.5878|-98.3919|lutheran||Hastings|NE
-n357789502|Saint Marks Episcopal Pro-Cathedral Church|40.5881|-98.3928|episcopal||Hastings|NE
+n357787328|Sacred Heart Catholic Church|40.2923|-98.2589|catholic|141 E 2nd St|Lawrence|NE|68957|(402) 756-7393|http://sacredheartcatholicchurch154.placeweb.site
+n357787334|Saint Stephens Catholic Church|40.2542|-98.2553|catholic|1838 Rd 2600|Lawrence|NE|68957|(402) 756-7393|http://ststephenscatholicchurch12.placeweb.site
+n357789498|Redeemer Lutheran Church|40.5904|-98.4027|lutheran|709 N Baltimore Ave|Hastings|NE|68901|(402) 462-9623|https://yearbook.wels.net/unitpage/24557
+n357789500|Saint Pauls Lutheran Church|40.5878|-98.3919|lutheran|501 N Burlington Ave|Hastings|NE|68901|(402) 771-2257|http://www.stpaulandimmanuellutheran.org/
+n357789502|Saint Marks Episcopal Pro-Cathedral Church|40.5881|-98.3928|episcopal|422 N Burlington Ave|Hastings|NE|68901|(402) 462-4126|http://www.stmarkshastings.church/
 n357789504|Saint Michael's Catholic Church|40.5907|-98.4256|catholic|715 Creighton Avenue|Hastings|NE|68901|(402) 463-1023|http://www.stmichaelshastings.com/
-n357789510|Faith Lutheran Church|40.5930|-98.4136|lutheran||Hastings|NE
-n357789516|Church of Christ|40.5970|-98.4151|churchofchrist||Hastings|NE
-n357789518|Berean Bible Church|40.5869|-98.3934|nondenom||Hastings|NE
-n357789520|First Baptist Church|40.5873|-98.3915|baptist||Hastings|NE
-n357789524|First Presbyterian Church|40.5897|-98.3920|presbyterian||Hastings|NE
-n357789527|Congregational New York Avenue Church|40.5803|-98.3997|ucc||Hastings|NE
-n357789529|Evangelical Free Church|40.6067|-98.3880|||Hastings|NE
-n357789530|Lutheran Church of the Good Shepherd|40.6003|-98.3964|lutheran||Hastings|NE
-n357789533|First Christian Church|40.5975|-98.4101|disciples||Hastings|NE
-n357789535|Church of Christ South Street|40.5825|-98.3801|churchofchrist||Hastings|NE
+n357789510|Faith Lutheran Church|40.5930|-98.4136|lutheran|837 Chestnut Ave|Hastings|NE|68901|(402) 462-5044|http://www.afamilyoffaith.com
+n357789516|Church of Christ|40.5970|-98.4151|churchofchrist|1131 N Laird Ave|Hastings|NE|68901|(402) 462-8469|http://www.hastingschurch.org/
+n357789518|Berean Bible Church|40.5869|-98.3934|nondenom|316 N Lexington Ave|Hastings|NE|68901|(402) 462-6365|http://hastingsberean.org/
+n357789520|First Baptist Church|40.5873|-98.3915|baptist|401 N Lincoln Ave|Hastings|NE|68901|(402) 519-5060|http://www.fbchastings.org
+n357789524|First Presbyterian Church|40.5897|-98.3920|presbyterian|621 N Lincoln Ave|Hastings|NE|68901|(402) 462-5147|http://www.fpchastings.org/
+n357789527|Congregational New York Avenue Church|40.5803|-98.3997|ucc||Hastings|NE|68901|(402) 469-3047
+n357789529|Evangelical Free Church|40.6067|-98.3880||2015 N St Joseph Ave|Hastings|NE|68901|(402) 463-1441|https://www.hastingsefc.org/
+n357789530|Lutheran Church of the Good Shepherd|40.6003|-98.3964|lutheran|1338 N Saunders Ave|Hastings|NE|68901|(402) 463-2087|http://lcgs-hastings.org/
+n357789533|First Christian Church|40.5975|-98.4101|disciples|1201 Sheridan Dr|Hastings|NE|68901|(402) 463-7121|http://www.fccdoc.hastings/
+n357789535|Church of Christ South Street|40.5825|-98.3801|churchofchrist|200 E South St|Hastings|NE|68901|(402) 462-5804|http://www.southstreetchurch.org/
 n357789538|Living Faith Center|40.5876|-98.3823|||Hastings|NE
 n357789540|Church of the Nazarene|40.5883|-98.3973|nazarene||Hastings|NE
-n357789542|Saint Cecilias Church|40.5895|-98.3857|catholic||Hastings|NE
+n357789542|Saint Cecilias Church|40.5895|-98.3857|catholic|301 W 7th St|Hastings|NE|68901|(402) 463-1336|https://www.stceciliahastings.org/
 n357789545|Hastings Seventh-day Adventist Church|40.5938|-98.3801|adventist|201 East 9th Street|Hastings|NE|68901|(402) 463-1066|https://hastings23.adventistchurchconnect.org/
-n357789547|Grace United Methodist Church|40.5939|-98.4081|methodist||Hastings|NE
+n357789547|Grace United Methodist Church|40.5939|-98.4081|methodist|1832 W 9th St|Hastings|NE|68901|(402) 463-5696|https://www.hastingsgrace.com/
 n357789549|Keystone Baptist Church|40.5807|-98.4082|baptist||Hastings|NE
 n357789552|United Pentecostal Church|40.5778|-98.3853|pentecostal||Hastings|NE
 n357789557|First Assembly of God Church|40.5803|-98.3928|pentecostal||Hastings|NE
 n357789559|Salvation Army Church|40.5785|-98.3928|salvation||Hastings|NE
 n357789561|Light of the World Ministries|40.5806|-98.3881|||Hastings|NE
 n357789564|Pentecostal Temple|40.5775|-98.3901|pentecostal||Hastings|NE
-n357789566|Second Presbyterian Church|40.5806|-98.3878|presbyterian||Hastings|NE
+n357789566|Second Presbyterian Church|40.5806|-98.3878|presbyterian|400 S St Joseph Ave|Hastings|NE|68901|(402) 463-3338|http://www.pcusa.org
 n357789569|Zion Lutheran Church|40.5779|-98.4202|lutheran||Hastings|NE
 n357789633|Sacred Heart Catholic Church|40.6182|-98.6575|catholic|100 West Pine Street|Kenesaw|NE|68956|(402) 845-2707|https://sacredheartkenesaw.org/
 n357789635|Kenesaw Lutheran Church|40.6228|-98.6534|lutheran||Kenesaw|NE
 n357789637|Kenesaw Presbyterian Church|40.6208|-98.6547|presbyterian||Kenesaw|NE
-n357789640|United Methodist Church|40.6217|-98.6547|methodist||Kenesaw|NE
-n357789655|United Methodist Church|40.5889|-98.5042|methodist||Juniata|NE
+n357789640|United Methodist Church|40.6217|-98.6547|methodist|208 N Doane Ave|Kenesaw|NE|68956|(402) 752-3560|http://www.umc.org
+n357789655|United Methodist Church|40.5889|-98.5042|methodist|610 N Adams Ave|Juniata|NE|68955|(402) 751-2713|http://juniataumc.com/
 n357789668|Sacred Heart Church|40.4703|-98.5592|catholic||Roseland|NE
-n357789678|Saint Paul Lutheran Church|40.4664|-98.6565|lutheran||Holstein|NE
+n357789678|Saint Paul Lutheran Church|40.4664|-98.6565|lutheran|18260 W Sundown Rd|Holstein|NE|68950|(402) 756-5621|https://www.lcms.org/
 n357789680|Grace United Methodist Church|40.4657|-98.6483|methodist||Holstein|NE
-n357789733|Zion Lutheran Church|40.0933|-98.5273|lutheran||Red Cloud|NE
-n357789736|Wesleyan Church|40.0950|-98.5189|methodist||Red Cloud|NE
+n357789733|Zion Lutheran Church|40.0933|-98.5273|lutheran|802 N Franklin St|Red Cloud|NE|68970|(402) 746-2859|http://www.lcms.org
+n357789736|Wesleyan Church|40.0950|-98.5189|methodist|942 N Webster St|Red Cloud|NE|68970|(402) 746-2459|https://giv.li/p5n76l
 n357789741|Congregational Church|40.0911|-98.5203|ucc||Red Cloud|NE
-n357789747|Sacred Heart Catholic Church|40.0890|-98.5224|catholic||Red Cloud|NE
+n357789747|Sacred Heart Catholic Church|40.0890|-98.5224|catholic|413 N Seward St|Red Cloud|NE|68970|(402) 746-3750|https://www.lincolndiocese.org
 n357789811|Calvary Lutheran Church|40.3325|-98.4487|lutheran||Hastings|NE
-n357789814|Holy Trinity Catholic Church|40.3278|-98.4484|catholic||Hastings|NE
-n357789817|Saint Paul Lutheran Church|40.3328|-98.4473|lutheran||Hastings|NE
-n357789820|United Methodist Church|40.3303|-98.4473|methodist||Hastings|NE
-n357789822|Trinity Lutheran Church|40.3347|-98.4470|lutheran||Hastings|NE
+n357789814|Holy Trinity Catholic Church|40.3278|-98.4484|catholic|509 S Liberty St|Hastings|NE|68930|(402) 756-8006|http://www.stanneholytrinity.org/
+n357789817|Saint Paul Lutheran Church|40.3328|-98.4473|lutheran|310 W Gage St|Hastings|NE|68930|(402) 756-3801|http://www.bhstpaullutheran.org/
+n357789820|United Methodist Church|40.3303|-98.4473|methodist|302 S Webster St|Hastings|NE|68930|(402) 756-2091|http://bluehillbladenumc.org/
+n357789822|Trinity Lutheran Church|40.3347|-98.4470|lutheran|301 N Pine St|Hastings|NE|68930|(402) 756-2102|http://lcmsbluehill.com/
 n357789832|United Methodist Church|40.3222|-98.5948|methodist||Bladen|NE
 n3816647208|Iglesia del Nazareno Principe de Paz|40.9300|-98.3593|||Grand Island|NE||||||es
-n3818179090|Salvation Army Worship Center & Grimminger Service Center|40.9228|-98.3482|salvation|818 3rd Street West|Grand Island|NE|68801
+n3818179090|Salvation Army Worship Center & Grimminger Service Center|40.9228|-98.3482|salvation|818 3rd Street West|Grand Island|NE|68801|(308) 382-4855|https://centralusa.salvationarmy.org/grandisland
 n4406266701|First Church of God|40.5903|-98.3916|pentecostal||Hastings|NE
-n5631542138|Juniata Community Church|40.5909|-98.5091|nondenom|900 North Platte Avenue|Juniata|NE|68955
-w1008968761|Methodist Church|40.0923|-98.5230|methodist||Red Cloud|NE
-w1021315813|St. Leo's Catholic Church|40.8980|-98.3646|catholic||Grand Island|NE
-w1030992254|First Congregational United Church of Christ|40.5902|-98.4214|ucc||Hastings|NE
-w1031314840|Peace Lutheran Church|40.5938|-98.3777|lutheran||Hastings|NE
-w1043677845|Wood River Church|40.8884|-98.6266|||Wood River|NE
+n5631542138|Juniata Community Church|40.5909|-98.5091|nondenom|900 North Platte Avenue|Juniata|NE|68955|(402) 751-2440|http://juniatavillage.com
+o102256704752825|Grace Episcopal Church|40.0907|-98.5204|episcopal|500 N Cedar St|Red Cloud|NE|68970|(402) 746-2653
+o103485122808625|Clay Center Christian Church|40.5356|-98.0524||31371 Woodland Rd|Clay Center|NE|68933|(402) 762-3824|https://www.claycenterchristian.org/
+o105550246057632|Apostolic Assembly United|40.9317|-98.3429|pentecostal|705 Sycamore St N|Grand Island|NE|68801|(308) 258-2064
+o115817946597052|Guide Rock Baptist Church|40.0740|-98.3322|baptist|415 High St|Guide Rock|NE|68942|(970) 389-0404
+o118287630564432|Spirit of Life Church|40.9434|-98.4029||2304 Macron St|Grand Island|NE|68803|(308) 384-6880|http://www.spiritoflifene.com/
+o124565179768458|Lakeside Community Church|40.6087|-98.3903|nondenom|700 W 22nd St|Hastings|NE|68901|(402) 463-6776|http://lcchastings.com/
+o126523618229063|New Life UPC of Hastings|40.5773|-98.3853||304 W E St|Hastings|NE|68901|(402) 519-0185|http://www.newlifeupc.faith/
+o127288767502846|Cristo Cordero De Dios|40.9273|-98.3346||512 E 2nd St|Grand Island|NE|68801|(308) 218-1041||||es
+o1307577789994|Wood River Mennonite Church|40.8878|-98.5660|mennonite|14988 W Husker Hwy|Wood River|NE|68883|(308) 583-2087|http://www.woodrivermennonite.org
+o13463710159245|Iglesia De Dios Pentecostal M.I Puerta Del Cielo|40.5804|-98.3885|pentecostal|401 S Denver Ave|Hastings|NE|68901|(303) 909-4905||||es
+o152336559717232|Iglesia Pentecostés Dios es Amor|40.6028|-98.3864|pentecostal|1609 N Kansas Ave|Hastings|NE|68901|(402) 460-8013||||es
+o157186200508929|Iglesia Adventista del Septimo Dia|40.8885|-98.3646|adventist|3205 Garland St|Grand Island|NE|68801|(308) 675-0838|https://linktr.ee/adventistasdegine|||es
+o157820366268743|Fredericksburg Lutheran Church|40.4248|-98.9298|lutheran|616 33 Rd|Minden|NE|68959|(402) 202-1226
+o164825379410458|Red Cloud Bible Church|40.0911|-98.5203|nondenom|6th and Cedar St.|Red Cloud|NE|68970|(402) 746-2480|https://vmchurches.org/page/red-cloud-bible-church/
+o167802223505562|The Open Door Fellowship Church in Gibbon, NE|40.7481|-98.8475||13 West Ave|Gibbon|NE|68840|(308) 216-1562
+o172102326897965|Forge Christian Church|40.5824|-98.3691||922 E South St|Hastings|NE|68901|(402) 677-5030|http://forgechurchhastings.com/
+o172351201326017|New Hope Baptist Church|40.5882|-98.3974|baptist|1204 W 5th St|Hastings|NE|68901|(402) 462-0902|https://www.chamberofcommerce.com/.../41846119-new-hope-babtist-church
+o176150125912498|Iglesia Evangelica Bethania Pentecostes|40.9313|-98.3371|pentecostal|523 E 5th St|Grand Island|NE|68801|(308) 339-1039||||es
+o192256469763722|Iglesia Libre Evangelica EL-Shaddai|40.6066|-98.3874||2015 N St Joseph Ave|Hastings|NE|68901|(402) 519-8312|http://www.hastingsefc.org/hispanic-ministries/|||es
+o195099657754964|Fellowship House|40.9199|-98.3439||622 W Koenig St|Grand Island|NE|68801|(308) 381-6856
+o208879494287183|Risen Life Fellowship Church|40.0217|-98.0697||558 N Commercial Ave|Superior|NE|68978|(620) 640-9364
+o210395747414777|Faith Community Tabernacle|40.5882|-98.3913||503 N Lincoln Ave|Hastings|NE|68901|(402) 463-8188
+o211461829830995|Iglesia Monte Sinai Inc.|40.9164|-98.3314||603 E Bismark Rd|Grand Island|NE|68801|(308) 370-1901||||es
+o216708862463985|Grace Baptist Church|40.5817|-98.3919|baptist|235 S Burlington Ave D|Hastings|NE|68902|(402) 831-0910
+o225691186911627|Resurrection Catholic Church|40.8894|-98.4023|catholic|4117 Indianhead Dr|Grand Island|NE|68803|(308) 675-0743
+o230799156591483|Christ Lutheran Church|40.6546|-98.5789|lutheran|13175 W 70th St|Juniata|NE|68955|(402) 744-4991|http://christjuniata.org/
+o235490118611125|Iglesia Peña de Horeb|40.7813|-98.7337|pentecostal|107 S C St|Shelton|NE|68876|(308) 850-4466||||es
+o240717872840080|Grand Island Seventh-day Adventist Church|40.9182|-98.3026|adventist|636 S Shady Bend Rd|Grand Island|NE|68801|(308) 384-1480|https://grandislandsdachurch.org/
+o244632366695005|St Ann's Catholic Church|40.7731|-98.3750|catholic|202 N 5th St|Doniphan|NE|68832|(402) 845-2707|http://www.dioceseoflincoln.org/yellow/Parishes_doniphan.htm
+o248405147324270|Ministerio Lluvias De Gracia|40.9342|-98.3315||1104 E 5th St|Grand Island|NE|68801
+o249890597441186|Ministerios Casa Del Dios De Israel|40.5829|-98.3663||1117 E South St|Hastings|NE|68901|(402) 705-7072|https://www.google.com/maps/place/1117+E+South+St,+Hastings,+NE+68901/@40.5829234,-98.3663098,16z/data=!4m2!3m1!1s0x8799a38fad4ea0cd:0x91d022888d539204|||es
+o251869484652629|St John the Baptist Catholic Church|40.5008|-98.9421|baptist|624 N Garber Ave|Minden|NE|68959|(308) 832-1245|http://dioceseoflincoln.org
+o261997170067069|Guide Rock United Methodist Church|40.0744|-98.3321|methodist|455 High St|Guide Rock|NE|68942
+o268027422837999|New Life Community Church|40.9238|-98.3415|nondenom|301 W 2nd St|Grand Island|NE|68801|(308) 384-5369|https://www.nlgi.church/
+o271692626048654|Christian Fellowship Evangelical Free Church|40.0917|-98.9507||1705 I St|Franklin|NE|68939|(308) 425-3383|http://www.efcamidwest.org/
+o274141532085406|Iglesia Ebenezer|40.9462|-98.3465||502 E Capital Ave|Grand Island|NE|68801|(308) 384-4463|https://eben-ezer-church-522838.churchcenter.com/giving|||es
+o279135596087394|Grace Covenant Church|40.9321|-98.3695||418 W 12th St|Grand Island|NE|68801|(308) 384-5625|http://gracegi.org/
+o281267062924381|Bible Church Of Hastings|40.5907|-98.3846|nondenom|728 N Colorado Ave|Hastings|NE|68901|(402) 705-9056
+o32563992459457|Community SDA Church|40.4326|-98.1040|adventist|205 E 6th St|Fairfield|NE|68938|(402) 726-2112|https://www.communitysdachurchne.org/
+o42512632351320|North Shore Church|40.6195|-98.3850||100 W 33rd St|Hastings|NE|68901|(402) 462-5742|https://www.mynsag.com/
+o48292833108654|Destiny Church|40.8958|-98.4120||4306 US-30|Grand Island|NE|68803|(308) 675-1380|http://destinychurchgi.com/
+o60920933524210|Harvest Christian Church|40.0204|-98.0658||564 E 4th St|Superior|NE|68978|(402) 879-4067|https://www.harvestchristian.church/
+o63427896771368|United Brethren Church|40.8663|-98.0037|mennonite|1109 K St|Aurora|NE|68818
+o73138124314029|Life Pointe Church of the Nazarene|40.9299|-98.3591|nazarene|1124 Broadwell Ave N|Grand Island|NE|68803|(308) 380-1574
+o74303380409341|Restoration Worship Center|40.9302|-98.3536||811 W 10th St|Grand Island|NE|68801|(308) 856-9662|http://RestorationWorshipGI.com/
+o78476315153368|Ministerio Cristo Poder De Dios|40.5942|-98.4082||1832 W 9th St|Hastings|NE|68901|(402) 249-2348|https://cristopoderdedios.us/|||es
+o87200388715764|Iglesia De Dios La Hermosa|40.9276|-98.3438||221 W 4th St|Grand Island|NE|68801|(308) 383-9305||||es
+o91610036037479|True North Church|40.9387|-98.3598||1804 State St|Grand Island|NE|68803|(308) 646-6388
+o94056459718698|Lifehouse Church|40.5941|-98.4223||3001 W 12th St|Hastings|NE|68901|(402) 834-0400|http://www.ilifehouse.org
+o97791401899280|Pleasant View Bible Church|40.8714|-98.0141|nondenom|307 Manor Dr|Aurora|NE|68818|(402) 694-2680|http://pleasantviewchurch.org/
+o98581759717270|Assembly of God Church|40.0880|-98.5237|pentecostal|305 N Walnut St|Red Cloud|NE|68970|(402) 746-5115|http://www.ag.org
+o99806133348627|The Well Church|40.5806|-98.4076||1814 W B St|Hastings|NE|68901|(402) 705-3680|http://www.thewellhastings.com/
+w1008968761|Methodist Church|40.0923|-98.5230|methodist|341 W 7th Ave|Red Cloud|NE|68970|(402) 746-3457|http://www.umc.org
+w1021315813|St. Leo's Catholic Church|40.8980|-98.3646|catholic|2410 S Blaine St|Grand Island|NE|68801|(308) 382-4753|http://www.saintleos.org/
+w1030992254|First Congregational United Church of Christ|40.5902|-98.4214|ucc|2810 W 7th St|Hastings|NE|68901|(402) 462-4136|http://www.fcucchastings.org/
+w1031314840|Peace Lutheran Church|40.5938|-98.3777|lutheran|906 N California Ave|Hastings|NE|68901|(402) 462-9023|http://www.peacelutheranhastings.org/
+w1043677845|Wood River Church|40.8884|-98.6266|mennonite|14988 W Husker Hwy|Wood River|NE|68883|(308) 583-2087
 w1137016743|Cathedral of the Nativity of the Blessed Virgin Mary|40.9210|-98.3428|catholic|204 South Cedar Street|Grand Island|NE|68801|(308) 384-2523|https://stmarysgi.com/||w
 w442045932|Calvin H French Memorial Chapel|40.5916|-98.3733|||Hastings|NE
 w491343846|Word of Faith Grand Island Family Church|40.9435|-98.4032|||Grand Island|NE
-w528967010|Trinity Lutheran Church|40.9352|-98.3489|lutheran||Grand Island|NE
-w549182374|Iglesia Evangelica|40.9266|-98.3474||524 West 4th Street|Grand Island|NE|68801|||||es
-w59161632|Saint Mary's Cathedral|40.9217|-98.3438|catholic|204 South Cedar Street|Grand Island|NE|68801||https://www.stmarysgi.com/
+w528967010|Trinity Lutheran Church|40.9352|-98.3489|lutheran|212 W 12th St|Grand Island|NE|68801|(308) 382-0753|http://trinitylutherangi.org/
+w549182374|Iglesia Evangelica|40.9266|-98.3474|pentecostal|524 West 4th Street|Grand Island|NE|68801|(308) 850-5555||||es
+w59161632|Saint Mary's Cathedral|40.9217|-98.3438|catholic|204 South Cedar Street|Grand Island|NE|68801|(308) 384-2523|https://www.stmarysgi.com/
 w729765613|Tabernáculo de Adoración y Oracion|40.9250|-98.3472||611 West North Front Street|Grand Island|NE|68801
 w790014202|United Church of Christ|40.0895|-98.7567|ucc||Riverton|NE
-w983078286|First United Methodist Church|40.5896|-98.3893|methodist||Hastings|NE
+w983078286|First United Methodist Church|40.5896|-98.3893|methodist|614 N Hastings Ave|Hastings|NE|68901|(402) 463-6733|http://hastingsfirstmethodist.org/

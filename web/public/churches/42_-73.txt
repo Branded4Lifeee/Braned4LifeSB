@@ -1,485 +1,886 @@
-n10680206059|IDDP Pentecostal Church of God|42.1357|-72.5177|pentecostal||Ludlow|MA||||||es
+n10680206059|IDDP Pentecostal Church of God|42.1357|-72.5177|pentecostal|37 Wilkes St|Ludlow|MA|01119|(413) 731-6507|http://www.iddp.us/|||es
 n11938567671|Pioneer Valley Mennonite Fellowship|42.2007|-72.8584|mennonite||Russell|MA
-n11943592936|Quaboag Church|42.1683|-72.1271|||Brookfield|MA||(508) 867-5920|https://www.quaboagchurch.org/
-n11965980117|TWR House of Prayer|42.6858|-72.0444||10 Pond Street|Winchendon|MA|01475
-n12148811281|Warren Seventh-day Adventist Chruch|42.1800|-72.1631|adventist||Warren|MA||(413) 436-7858|https://warrenma.adventistchurch.org/
-n13771880490|Holy Family Roman Catholic Church|42.4747|-72.6038|catholic||Sunderland|MA
-n13858674672|Tabernacle of David|42.1234|-72.7485|||Westfield|MA
-n14277622591|First Baptist Church|42.3852|-72.5223|baptist||Amherst|MA
-n1686573981|St Valentine's Polish National Catholic Church|42.3232|-72.6321|catholic|King Street|Northampton|MA|01060
-n1747227382|Saint Elizabeth Ann Seton|42.3223|-72.6317|catholic||Northampton|MA
-n2368850203|St. Michael's Romanian Orthodox Church of Southbridge|42.0712|-72.0251|orthodox|16 Roumanian Avenue|Southbridge|MA|01550||https://stmichaelorth.org/
-n2405700035|Pioneer Valley Church of Christ|42.2026|-72.5799|churchofchrist||Holyoke|MA
+n11943592936|Quaboag Church|42.1683|-72.1271||175 Fiskdale Rd|Brookfield|MA|01506|(508) 867-5920|https://www.quaboagchurch.org/
+n11965980117|TWR House of Prayer|42.6858|-72.0444||10 Pond Street|Winchendon|MA|01475|(508) 335-1693|https://houseofprayerhub.com/
+n12148811281|Warren Seventh-day Adventist Chruch|42.1800|-72.1631|adventist|1570 Southbridge Rd|Warren|MA|01585|(413) 436-7858|https://warrenma.adventistchurch.org/
+n13771880490|Holy Family Roman Catholic Church|42.4747|-72.6038|catholic|29 Sugarloaf St|Sunderland|MA|01373|(413) 665-3254|https://www.holyfamilysd.org/
+n13858674672|Tabernacle of David|42.1234|-72.7485|pentecostal|130 Elm St|Westfield|MA|01085|(413) 459-3807|http://www.rccgtabernacleofdavidma.org/
+n14277622591|First Baptist Church|42.3852|-72.5223|baptist|434 N Pleasant St|Amherst|MA|01002|(413) 549-3596|http://www.fbcamherst.org/
+n1686573981|St Valentine's Polish National Catholic Church|42.3232|-72.6321|catholic|King Street|Northampton|MA|01060|(413) 584-0133|http://stvalentinepncc.com/
+n1747227382|Saint Elizabeth Ann Seton|42.3223|-72.6317|catholic|99 King St|Northampton|MA|01060|(413) 584-7310|http://www.saintelizabethannseton.net
+n2368850203|St. Michael's Romanian Orthodox Church of Southbridge|42.0712|-72.0251|orthodox|16 Roumanian Avenue|Southbridge|MA|01550|(508) 909-6607|https://stmichaelorth.org/
+n2405700035|Pioneer Valley Church of Christ|42.2026|-72.5799|churchofchrist|85 Montcalm St|Holyoke|MA|01020|(413) 348-4148|https://shorturl.at/gnYph
 n257584357|Village Congregational Church|42.4608|-72.8932|ucc|32 Main Street|Cummington|MA|01026|(413) 634-5508|https://cummingtonvillagechurch.org/
 n2605000624|Nelson Congregational Church|42.9901|-72.1275|ucc|830 Nelson Road|Nelson|NH|03457
 n3144740776|Saint Mary’s Parish|42.0571|-72.5801|catholic|Longmeadow Street|Longmeadow|MA|01106|(413) 567-3124|https://www.stmarylong.org/
-n356557326|Agape Christian Fellowship|42.8334|-72.5573|||Brattleboro|VT
+n356557326|Agape Christian Fellowship|42.8334|-72.5573|||Brattleboro|VT||(802) 257-4069|http://www.acfellowship.net/
 n356557329|Alls Souls Church|42.8515|-72.6031|||Brattleboro|VT
 n356557341|Bethel Chapel Assembly of God Church|42.8476|-72.5645|pentecostal||Brattleboro|VT
-n356557375|East Dover Baptist Church|42.9492|-72.7715|baptist||Dover|VT
-n356557389|First Congregational Church|42.8520|-72.5987|ucc||Brattleboro|VT
-n356557391|First United Methodist Church|42.8704|-72.5565|methodist||Brattleboro|VT
-n356557401|Green Mountain Chapel|42.8499|-72.5841|||Brattleboro|VT
-n356557406|Guilford Community Church|42.8176|-72.5750|nondenom||Guilford|VT
+n356557375|East Dover Baptist Church|42.9492|-72.7715|baptist|34 Dover Hill Rd|Dover|VT|05341|(802) 348-6366|https://eastdoverbaptistchurch.org/about-us
+n356557389|First Congregational Church|42.8520|-72.5987|ucc|880 VT-9|Brattleboro|VT|05301|(802) 254-9767|http://www.firstcongregationalwb.org/
+n356557391|First United Methodist Church|42.8704|-72.5565|methodist|18 Town Crier Dr|Brattleboro|VT|05301|(802) 254-4218|http://fumcob.wordpress.com/
+n356557401|Green Mountain Chapel|42.8499|-72.5841||480 Western Ave|Brattleboro|VT|05301|(802) 254-5258|http://www.greenmountainchapel.org/
+n356557406|Guilford Community Church|42.8176|-72.5750|nondenom|38 Church Dr|Guilford|VT|05301|(802) 257-0994|http://guilfordchurch.org/
 n356557450|Newfane Congregational Church|42.9854|-72.6559|ucc||Newfane|VT
 n356557472|Putney Federated Church|42.9751|-72.5234|||Putney|VT
-n356557537|West Brattleboro Baptist Church|42.8551|-72.6012|baptist||Brattleboro|VT
-n356557538|West Dover Congregational Church|42.9392|-72.8509|ucc||Dover|VT
-n356557541|West Dummerston Baptist Church|42.9298|-72.6134|baptist||Putney|VT
+n356557537|West Brattleboro Baptist Church|42.8551|-72.6012|baptist|979 Western Ave|Brattleboro|VT|05301|(802) 257-0187
+n356557538|West Dover Congregational Church|42.9392|-72.8509|ucc|104 Vermont Rte 100|Dover|VT|05356|(802) 464-1195|http://westdoverchurch.org/
+n356557541|West Dummerston Baptist Church|42.9298|-72.6134|baptist|200 West St|Putney|VT|05301
 n357726954|Saint Francis Church|42.8992|-72.1580|||Marlborough|NH
-n357740894|Advent Lutheran Church|42.7662|-72.0368|lutheran||Rindge|NH
-n357740922|Asbury United Methodist Church|42.8881|-72.4704|methodist||Chesterfield|NH
-n357740940|Assembly of God Church|42.9398|-72.3059|pentecostal||Keene|NH
+n357740894|Advent Lutheran Church|42.7662|-72.0368|lutheran||Rindge|NH||(603) 899-3095|http://adventlutheranchurch.org/
+n357740922|Asbury United Methodist Church|42.8881|-72.4704|methodist|532 NH-63|Chesterfield|NH|03443|(603) 762-0764|http://www.umc.org/
+n357740940|Assembly of God Church|42.9398|-72.3059|pentecostal|121 Park Ave #1535|Keene|NH|03431|(603) 357-3677|http://www.KAG.Church/
 n357740979|Center Church|42.7734|-72.3826||5 Michigan Street|win|NH|03470||https://www.centerchurchnh.org/
-n357741021|Church of Christ|42.9381|-72.3065|churchofchrist||Keene|NH
-n357741039|Village Church|42.8648|-72.3440|||Swanzey|NH
-n357741086|Community Church of Harrisville and Chesham -- Harrisville Church|42.9461|-72.0957|nondenom||Harrisville|NH
-n357741091|Federated Church of Marlborough|42.9017|-72.2051|||Marlborough|NH
+n357741021|Church of Christ|42.9381|-72.3065|churchofchrist|12 Arch St|Keene|NH|03431|(603) 352-3814|http://www.keenecoc.org
+n357741039|Village Church|42.8648|-72.3440||121 Cobble Hill Rd|Swanzey|NH|03446|(603) 357-4772
+n357741086|Community Church of Harrisville and Chesham -- Harrisville Church|42.9461|-72.0957|nondenom|13 Canal St|Harrisville|NH|03450|(603) 827-3733|https://www.ucc.org/church/the-community-church-of-harrisville-chesham-ucc
+n357741091|Federated Church of Marlborough|42.9017|-72.2051||16 Pleasant St|Marlborough|NH|03455|(603) 876-3863|http://federatedchurchmarlborough.org
 n357741095|First Baptist Church of Keene|42.9530|-72.3175|baptist|105 Maple Avenue|Keene|NH|03431|(603) 352-0340|http://home.myfairpoint.net/fbckeene/
-n357741099|First Baptist Church of Troy|42.8294|-72.1847|baptist||Troy|NH
+n357741099|First Baptist Church of Troy|42.8294|-72.1847|baptist|17 N Main St|Troy|NH|03465|(603) 803-3253|http://www.troybaptist.com
 n357741104|First Church of Christ Scientist|42.9362|-72.2779|other||Keene|NH
-n357741108|First Congregational Church|42.8684|-72.2829|ucc||Swanzey|NH
+n357741108|First Congregational Church|42.8684|-72.2829|ucc|679 Old Homestead Hwy|Swanzey|NH|03446|(603) 352-6689|http://www.swanzeyucc.org/
 n357741118|First Congregational Church|42.8284|-72.0560|ucc||Jaffrey|NH
 n357741213|Immaculate Conception Church|42.8296|-72.1823|catholic||Troy|NH
-n357741339|North Hinsdale Community Church|42.8259|-72.5187|nondenom||Brattleboro|NH
+n357741339|North Hinsdale Community Church|42.8259|-72.5187|nondenom|127 Meetinghouse Rd|Brattleboro|NH|03451|(603) 256-6930
 n357741391|Reformed Bible Church|42.9620|-72.4416|nondenom||Westmoreland|NH
 n357741415|Richmond Community Church|42.7545|-72.2706|nondenom||Richmond|NH
 n357741434|Sacred Heart Church|42.9056|-72.2120|catholic||Marlborough|NH
 n357741447|Saint Denis Church|42.9445|-72.0941|||Harrisville|NH
 n357741470|Saint Margaret Mary Church|42.9009|-72.4606|||Chesterfield|NH
-n357741474|Saint Margaret Mary Parish Church|42.9390|-72.3112|||Keene|NH
+n357741474|Saint Margaret Mary Parish Church|42.9390|-72.3112|catholic|35 Arch St|Keene|NH|03431|(603) 352-3525|https://www.swnhcatholics.com
 n357741478|Saint Michaels Church|42.7817|-72.4298|||Winchester|NH
-n357741492|Saint Stanislaus Church|42.7704|-72.3768|||Winchester|NH
+n357741492|Saint Stanislaus Church|42.7704|-72.3768|catholic|82 Richmond Rd|Winchester|NH|03470|(603) 803-4015|http://www.winchesterlatinmass.com/
 n357741502|Seventh Day Adventist Church|42.9365|-72.2995|adventist||Keene|NH
 n357741514|Spofford United Methodist Church|42.9051|-72.4201|methodist||Chesterfield|NH
-n357741524|Sturtevant Chapel|42.9440|-72.2754|||Keene|NH
-n357741528|Summer Knight Chapel|42.9432|-72.2686|||Keene|NH
-n357741551|Crossway Church|42.9381|-72.3093|nondenom|28 Arch Street|Keene|NH|03431||https://keenecrossway.org
+n357741524|Sturtevant Chapel|42.9440|-72.2754||15 Washington Ave|Keene|NH|03431|(603) 357-3430|https://sturtevantchapel.org/
+n357741528|Summer Knight Chapel|42.9432|-72.2686||74 Beech St|Keene|NH|03431|(603) 357-9829|http://www.keenemusicfestival.squarespace.com
+n357741551|Crossway Church|42.9381|-72.3093|nondenom|28 Arch Street|Keene|NH|03431|(603) 283-0041|https://keenecrossway.org
 n357741557|Troy Congregational Church|42.8230|-72.1799|ucc||Troy|NH
-n357741575|United Church of Winchester|42.7720|-72.3837|||Winchester|NH
-n357741636|West Swanzey Community Church|42.8692|-72.3298|nondenom||Swanzey|NH
-n357741652|Westport Community Church|42.8437|-72.3445|nondenom||Swanzey|NH
+n357741575|United Church of Winchester|42.7720|-72.3837||99 Main St|Winchester|NH|03470|(603) 239-4465|https://www.theunitedchurchofwinchester.com/
+n357741636|West Swanzey Community Church|42.8692|-72.3298|nondenom|46 S Winchester St|Swanzey|NH|03446|(603) 762-7703|http://intothewordministry.org/
+n357741652|Westport Community Church|42.8437|-72.3445|nondenom|109 Westport Village Rd|Swanzey|NH|03446|(603) 357-4650|https://www.neumc.org/churchdetail/556027
 n358261559|Community Church|42.6579|-72.4618|nondenom||Northfield|MA
 n358261843|Saint Rose De LIma|42.1715|-72.5973|||Chicopee|MA
 n358262038|Pine Acres Church|42.6087|-72.5986|||Greenfield|MA
-n358262252|Wyben Chapel|42.1843|-72.7793|||Westfield|MA
+n358262252|Wyben Chapel|42.1843|-72.7793||678 Montgomery Rd|Westfield|MA|01085|(413) 568-6473|http://www.wybenunionchurch.org/
 n358263665|Saint Annes Shrine|42.1182|-72.1140|catholic|16 Church Street|Fiskdale|MA|01518||https://www.stannestpat.org/
-n358263858|Athol Seventh-day Adventist Church|42.5552|-72.2403|adventist||Athol|MA
-n358263921|United Church|42.1199|-72.4312|||Wilbraham|MA
+n358263858|Athol Seventh-day Adventist Church|42.5552|-72.2403|adventist|3200 S Athol Rd|Athol|MA|01331|(978) 249-3490|http://www.atholsdachurch.org/
+n358263921|United Church|42.1199|-72.4312||500 Main St|Wilbraham|MA|01095|(413) 596-2511|http://WilbrahamUnitedChurch.org/
 n358268910|Church in the Wildewood|42.5315|-72.0262|||East Templeton|MA
 n358268998|Mount Toby Friends Meeting (Quaker)|42.4559|-72.5259|quaker||Leverett|MA||||Su 10:00
 n358280283|Bethany Evangelical Lutheran Church|42.5863|-72.3109|lutheran||Orange|MA
-n358280287|Central Congregational Church|42.5873|-72.3095|ucc||Orange|MA
-n358280289|Central Congregational Church|42.5004|-72.3317|ucc||New Salem|MA
+n358280287|Central Congregational Church|42.5873|-72.3095|ucc|93 S Main St|Orange|MA|01364|(978) 544-6895|http://Centralchurchorange.com/
+n358280289|Central Congregational Church|42.5004|-72.3317|ucc|22 S Main St|New Salem|MA|01355|(978) 544-7300|https://www.ucc.org
 n358280292|Christian and Missionary Church|42.6034|-72.6034|||Greenfield|MA
 n358280294|Community Bible Church|42.6415|-72.9143|nondenom||Charlemont|MA
 n358280298|First Assembly of God Church|42.5784|-72.3073|pentecostal||Orange|MA
-n358280304|First Congregational Church|42.5353|-72.5323|ucc||Montague Center|MA
-n358280306|First Congregational Church|42.5265|-72.7911|ucc||Ashfield|MA
+n358280304|First Congregational Church|42.5353|-72.5323|ucc|4 North St|Montague Center|MA|01351|(413) 367-9467|http://www.montaguechurch.org
+n358280306|First Congregational Church|42.5265|-72.7911|ucc|429 Main St|Ashfield|MA|01330|(413) 628-4470|http://ashfielducc.org/
 n358280307|First Congregational Church|42.6054|-72.5834|ucc||Greenfield|MA
-n358280314|Grace Church|42.6035|-72.5605|||Montague|MA
+n358280314|Grace Church|42.6035|-72.5605||41 K St|Montague|MA|01376|(413) 863-2771|http://www.gracechurchofdover.com
 n358280326|Living Water Assembly of God Church|42.6051|-72.6029|pentecostal||Greenfield|MA
 n358280329|Mary Lyon Church|42.5923|-72.7906|ucc|17 Upper Street|Buckland|MA|01338|(413) 625-9440|http://www.marylyonchurch.org|Su 10:30
-n358280334|Moores Corner Church|42.4954|-72.4670|||Leverett|MA
-n358280338|North Congregational Church|42.5431|-72.3170|ucc||Orange|MA
+n358280334|Moores Corner Church|42.4954|-72.4670||Church Hill Rd|Leverett|MA|01054|(413) 367-9361|http://moorescornerchurch.com/contact
+n358280338|North Congregational Church|42.5431|-72.3170|ucc|60 Elm St|Orange|MA|01355|(978) 544-6324|http://ccccusa.com
 n358280351|Roaring Brook Camp Church|42.4984|-72.6687|||Conway|MA
-n358280354|Saint Andrews Episcopal Church|42.6048|-72.5573|episcopal||Montague|MA
-n358280359|Saint Marys Parish Church|42.5851|-72.3101|||Orange|MA
-n358280371|Shutesbury Community Church|42.4529|-72.4097|nondenom||Shutesbury|MA
-n358280375|Trinitarian Congregational Church|42.7037|-72.4514|ucc||Northfield|MA|||https://www.tccnorthfield.org/
-n358280406|All Saints Episcopal Church|42.2595|-72.5738|episcopal||South Hadley|MA
+n358280354|Saint Andrews Episcopal Church|42.6048|-72.5573|episcopal|2 Prospect St|Montague|MA|01376|(413) 863-4602|http://www.standrewstf.org
+n358280359|Saint Marys Parish Church|42.5851|-72.3101||19 Congress St|Orange|MA|01364|(978) 544-2900|http://stmaryorange.online/
+n358280371|Shutesbury Community Church|42.4529|-72.4097|nondenom|6 Town Common Rd|Shutesbury|MA|01072|(413) 349-8444|https://www.youtube.com/channel/UC8BhODPKcEUrSGfabaHvc9Q
+n358280375|Trinitarian Congregational Church|42.7037|-72.4514|ucc|147 Main St|Northfield|MA|01360|(413) 498-5839|https://www.tccnorthfield.org/
+n358280406|All Saints Episcopal Church|42.2595|-72.5738|episcopal|7 Woodbridge St|South Hadley|MA|01075|(413) 532-8917|http://www.allsaintsallwelcome.org/
 n358280408|Alliance Church of the Pioneer|42.3576|-72.5790|||Hadley|MA
-n358280426|Church of Christ|42.2565|-72.5174|churchofchrist|235 State Street|Granby|MA
-n358280431|Cornerstone Chapel|42.3394|-72.6565||572 Bridge Road|Florence|MA|01062
-n358280439|Easthampton Congregational Church|42.2701|-72.6726|ucc||Easthampton|MA
+n358280426|Church of Christ|42.2565|-72.5174|churchofchrist|235 State Street|Granby|MA|01033|(413) 467-9742|http://www.churchofchristgranbyma.org/
+n358280431|Cornerstone Chapel|42.3394|-72.6565||572 Bridge Road|Florence|MA|01062|(413) 584-5168|https://cornerstone-chapel-ma.hub.biz/
+n358280439|Easthampton Congregational Church|42.2701|-72.6726|ucc|112 Main St|Easthampton|MA|01027|(413) 527-4790|http://www.easthamptonucc.org/
 n358280446|First Church of Christ Scientist|42.3193|-72.6327|||Northampton|MA
-n358280450|First Congregational Church|42.2586|-72.5748|ucc||South Hadley|MA
+n358280450|First Congregational Church|42.2586|-72.5748|ucc|1 Church St #1|South Hadley|MA|01075|(413) 532-2262|http://www.centerchurchsouthhadley.org/
 n358280455|Florence Congregational Church|42.3314|-72.6748|ucc|130 Pine Street|Florence|MA|01062|(413) 584-1325|https://www.fccnorthampton.org/|Su 10:00
-n358280460|God is Love Believers Church|42.2695|-72.6462|||Easthampton|MA
-n358280462|Goodwin African Methodist Episcopal Zion Church|42.3709|-72.5223|methodist||Amherst|MA
+n358280460|God is Love Believers Church|42.2695|-72.6462|pentecostal|285 East St|Easthampton|MA|01027|(413) 695-0603|https://www.godisloveeasthampton.com/
+n358280462|Goodwin African Methodist Episcopal Zion Church|42.3709|-72.5223|methodist|41 Woodside Ave|Amherst|MA|01002|(413) 256-1885|https://www.facebook.com/profile.php
 n358280480|Helen Hills Chapel|42.3209|-72.6401|||Northampton|MA
-n358280488|Hope Community Church|42.3743|-72.5220|nondenom||Amherst|MA
+n358280488|Hope Community Church|42.3743|-72.5220|nondenom|16 Gaylord St|Amherst|MA|01002|(413) 835-0185|http://www.hope-community-church.com
 n358280507|Lighthouse Baptist Church|42.2590|-72.2312|baptist||Ware|MA
 n358280524|Mount Carmel Church|42.2665|-72.2387|||Ware|MA
 n358280531|North Congregational Church|42.4265|-72.5304|ucc||Cushman|MA
-n358280533|North Hadley Congregational Church|42.3887|-72.5804|ucc||North Hadley|MA
-n358280559|Pioneer Valley Assembly Church|42.2395|-72.9005|||Huntington|MA
+n358280533|North Hadley Congregational Church|42.3887|-72.5804|ucc|243 River Dr|North Hadley|MA|01035|(413) 270-2319|http://northhadleycongregationalchurch.org/
+n358280559|Pioneer Valley Assembly Church|42.2395|-72.9005|pentecostal|63 Old Chester Rd|Huntington|MA|01050|(413) 667-3196
 n358280564|Quabbin Valley Baptist Church|42.2576|-72.2404|baptist||Ware|MA
-n358280568|Saint Johns Episcopal Church|42.3190|-72.6368|episcopal||Northampton|MA
+n358280568|Saint Johns Episcopal Church|42.3190|-72.6368|episcopal|48 Elm St|Northampton|MA|01060|(413) 584-1757|http://www.stjohnsnorthampton.org/
 n358280571|Saint Michaels Catholic Church|42.2306|-72.5848|catholic||Holyoke|MA
-n358280582|Sovereign Grace Baptist Church|42.2423|-72.2745|baptist||Ware|MA
-n358280585|Stony Brook Community Church|42.2606|-72.5801|nondenom|5 Ferry Street|South Hadley|MA|01075||http://www.stonybrookchurch.org/|Su 10:00
-n358280594|Trinity Lutheran Church|42.2643|-72.6623|lutheran||Easthampton|MA
-n358280623|Agawam Baptist Church|42.0671|-72.6164|baptist|760 Main Street|Agawam|MA|01001||https://www.firstbaptistagawam.org/
+n358280582|Sovereign Grace Baptist Church|42.2423|-72.2745|baptist|314 Palmer Rd|Ware|MA|01082|(413) 967-3792
+n358280585|Stony Brook Community Church|42.2606|-72.5801|nondenom|5 Ferry Street|South Hadley|MA|01075|(413) 427-2643|http://www.stonybrookchurch.org/|Su 10:00
+n358280594|Trinity Lutheran Church|42.2643|-72.6623|lutheran|2 Clark St|Easthampton|MA|01027|(413) 527-3311|http://www.tlceasthampton.org/
+n358280623|Agawam Baptist Church|42.0671|-72.6164|baptist|760 Main Street|Agawam|MA|01001|(413) 786-7300|https://www.firstbaptistagawam.org/
 n358280624|Agawam Church of the Bible|42.0598|-72.6168|||Agawam|MA
 n358280626|Agawam Congregational Church|42.0512|-72.6151|ucc||Agawam|MA
-n358280630|Agawam United Methodist Church|42.0712|-72.6467|methodist||West Springfield|MA
+n358280630|Agawam United Methodist Church|42.0712|-72.6467|methodist|459 Mill St|West Springfield|MA|01030|(413) 786-4174|http://www.agawamworship.org
 n358280642|Assembly of Christian Church|42.2448|-72.5918|||South Hadley|MA
-n358280650|Bethany Assembly of God Church|42.0742|-72.6185|pentecostal||Agawam|MA
-n358280651|Bethel African Methodist Church|42.1051|-72.5718|methodist||Springfield|MA
+n358280650|Bethany Assembly of God Church|42.0742|-72.6185|pentecostal|580 Main St|Agawam|MA|01001|(413) 789-2930|http://www.bethany-ag.org/
+n358280651|Bethel African Methodist Church|42.1051|-72.5718|methodist|27 Pendleton Ave|Springfield|MA|01109|(413) 734-7611|http://ourchurch.com/member/b/bethelspfld
 n358280653|Bethesda Church of God|42.1137|-72.5615|pentecostal||McKnight|MA
-n358280657|Beulah Baptist Church|42.2015|-72.5766|baptist||Holyoke|MA
-n358280664|Blessed Hope Advent Christian Church|42.0926|-72.5287|||Springfield|MA
-n358280678|Calvary Assembly of God Church|42.0665|-72.6790|pentecostal||Feeding Hills|MA
+n358280657|Beulah Baptist Church|42.2015|-72.5766|baptist|755 Prospect St|Holyoke|MA|01020|(413) 536-0544|http://www.beulahbaptistchicopee.org/
+n358280664|Blessed Hope Advent Christian Church|42.0926|-72.5287|||Springfield|MA||(413) 782-2080|http://www.blessedhopechurchac.org/
+n358280678|Calvary Assembly of God Church|42.0665|-72.6790|pentecostal|18 S Westfield St|Feeding Hills|MA|01030|(413) 302-0654|http://calvarywb.org
 n358280682|Canaan Baptist Church of Christ|42.1384|-72.5690|baptist||Chicopee|MA
-n358280702|Chicopee Church of God|42.1913|-72.6010|pentecostal||Holyoke|MA
-n358280709|Christ Lutheran Church|42.0601|-72.7651|lutheran||Southwick|MA
-n358280710|Christ Presbyterian Church|42.0943|-72.5104|presbyterian||East Longmeadow|MA
-n358280711|Christ the King Lutheran Church|42.1041|-72.4352|lutheran||Wilbraham|MA
+n358280702|Chicopee Church of God|42.1913|-72.6010|pentecostal|993 Chicopee St|Holyoke|MA|01013|(413) 533-9895
+n358280709|Christ Lutheran Church|42.0601|-72.7651|lutheran|568 College Hwy|Southwick|MA|01077|(413) 569-5151|https://www.youtube.com/@ChristChurch568
+n358280710|Christ Presbyterian Church|42.0943|-72.5104|presbyterian|1597 Allen St|East Longmeadow|MA|01118|(413) 782-9872|http://www.christ-pres.org/
+n358280711|Christ the King Lutheran Church|42.1041|-72.4352|lutheran|758 Main St|Wilbraham|MA|01095|(413) 596-3045|http://www.ctke.org/
 n358280713|Christadelphian Chapel|42.0827|-72.5429|||Springfield|MA
 n358280717|Christian Embassy Church|42.1126|-72.5701|||McKnight|MA
 n358280719|Christian Hill Baptist Church|42.1140|-72.5712|baptist||McKnight|MA
-n358280720|Christian Life Center|42.0923|-72.5287|||Springfield|MA
+n358280720|Christian Life Center|42.0923|-72.5287|||Springfield|MA||(413) 782-7171|http://www.CLC413.com/
 n358280727|West Springfield Church of Christ|42.1029|-72.6387|churchofchrist|61 Upper Church Street|West Springfield|MA|01089|(413) 736-1006|https://westspringfieldchurchofchrist.org/
 n358280730|Church of Jesus Christ|42.1190|-72.5623|||McKnight|MA
 n358280731|Church of Redemption|42.1373|-72.5281|||Springfield|MA
-n358280734|Church of the Good Shepherd|42.1072|-72.6513|||West Springfield|MA
+n358280734|Church of the Good Shepherd|42.1072|-72.6513|||West Springfield|MA||(413) 734-1976|http://goodshepherdws.org
 n358280747|Crossroads Christian Church|42.0676|-72.6806|||Feeding Hills|MA
-n358280751|Daniels New Bethel Church|42.1143|-72.6018|||Springfield|MA
+n358280751|Daniels New Bethel Church|42.1143|-72.6018||1321 Dwight St|Springfield|MA|01107|(413) 788-6088|https://www.chamberofcommerce.com/.../3083802-daniels-new-bethel-cogic
 n358280757|East Church Congregational Church|42.1448|-72.5615|ucc||Chicopee|MA
-n358280761|Ebenezer Assembly of God Church|42.2019|-72.6048|pentecostal||Holyoke|MA
-n358280762|Ebenezer Missionary Baptist Church|42.1141|-72.5583|baptist||McKnight|MA
-n358280767|Evangelical Covenant Church|42.1037|-72.5181|||Springfield|MA
+n358280761|Ebenezer Assembly of God Church|42.2019|-72.6048|pentecostal|200 Main St|Holyoke|MA|01040|(413) 536-0630|http://ag.org
+n358280762|Ebenezer Missionary Baptist Church|42.1141|-72.5583|baptist||McKnight|MA||(413) 732-7745|http://ebenezerbaptist.org
+n358280767|Evangelical Covenant Church|42.1037|-72.5181||915 Plumtree Rd|Springfield|MA|01119|(413) 782-5212|https://www.eccattleboro.org
 n358280768|Evangelist Temple Church|42.1162|-72.5826|||Springfield|MA
-n358280774|Faith Bible Church|42.0487|-72.6537|nondenom||Agawam|MA
+n358280774|Faith Bible Church|42.0487|-72.6537|nondenom|370 Shoemaker Ln|Agawam|MA|01001|(413) 786-1681|http://www.faithbible-church.org
 n358280775|Faith Tabernacle Church|42.0740|-72.5112|||East Longmeadow|MA
-n358280776|Faith United Church|42.0837|-72.5745|||Springfield|MA
-n358280782|Feeding Hills Congregational Church|42.0679|-72.6706|ucc||Feeding Hills|MA
-n358280786|First Baptist Church|42.0472|-72.4710|baptist||East Longmeadow|MA
-n358280787|First Baptist Church|42.1951|-72.6298|baptist||Holyoke|MA
+n358280776|Faith United Church|42.0837|-72.5745||52 Sumner Ave|Springfield|MA|01108|(413) 739-4728
+n358280782|Feeding Hills Congregational Church|42.0679|-72.6706|ucc||Feeding Hills|MA||(413) 786-5061|http://www.fhccucc.org
+n358280786|First Baptist Church|42.0472|-72.4710|baptist|50 Parker St|East Longmeadow|MA|01028|(413) 525-7866|http://www.fbcel.org/
+n358280787|First Baptist Church|42.1951|-72.6298|baptist|1976 Northampton St|Holyoke|MA|01040|(413) 533-7728|https://www.abc-usa.org
 n358280803|First Central Baptist Church|42.1571|-72.5815|baptist||Chicopee|MA
 n358280866|First Church of Christ Scientist|42.1012|-72.5876|||Springfield|MA
 n358280883|First Congregational Church|42.1568|-72.5065|ucc||Ludlow|MA
-n358280887|First Congregational Church|42.1227|-72.2041|ucc||Brimfield|MA
-n358280890|First Congregational Church of East Longmeadow|42.0642|-72.5122|ucc||East Longmeadow|MA
+n358280887|First Congregational Church|42.1227|-72.2041|ucc|20 Main St|Brimfield|MA|01010|(413) 245-7162|http://www.brimfielducc.org/
+n358280890|First Congregational Church of East Longmeadow|42.0642|-72.5122|ucc|7 Somers Rd|East Longmeadow|MA|01028|(413) 525-4121|http://www.churchontherotary.org/
 n358280891|First Korean Church of the Nazarene|42.1004|-72.6054|nazarene||Springfield|MA||||||ko
-n358280896|First Park Memorial Baptist Church|42.0862|-72.5695|baptist||Springfield|MA
+n358280896|First Park Memorial Baptist Church|42.0862|-72.5695|baptist|4 Garfield St|Springfield|MA|01108|(413) 734-1715|http://www.fpmbc.org
 n358280898|First United Church of Jesus|42.1123|-72.5606|||McKnight|MA
 n358280901|First United Methodist Church|42.0970|-72.5818|methodist||Springfield|MA
-n358280904|Forest Memorial Church|42.1157|-72.5004|||Springfield|MA
-n358280910|Friendship Baptist Church|42.1097|-72.1477|baptist||Sturbridge|MA
-n358280919|Gethsemane Church of Jesus|42.1390|-72.5231|||Springfield|MA
+n358280904|Forest Memorial Church|42.1157|-72.5004||1791 Wilbraham Rd|Springfield|MA|01119|(413) 782-2112|http://fostermemorial.org/
+n358280910|Friendship Baptist Church|42.1097|-72.1477|baptist|9 E Brimfield Holland|Sturbridge|MA|01010|(508) 784-1416|http://www.friendshipma.com
+n358280919|Gethsemane Church of Jesus|42.1390|-72.5231||47 Harvey St|Springfield|MA|01119|(413) 783-8255|https://gethsemanecjc.org/
 n358280923|Grace Baptist Church|42.1062|-72.5868|baptist||Springfield|MA
 n358280926|Grace Community Baptist Church|42.1276|-72.5356|baptist||Springfield|MA
-n358280932|Greater Springfield Korean Church|42.0814|-72.5928|||Springfield|MA||||||ko
-n358280933|Saints Constantine and Helen Greek Orthodox Church|42.1613|-72.5830|orthodox|30 Grattan Street|Chicopee|MA|||https://www.stsconstantinehelen.ma.goarch.org/
-n358280943|Harvest Fellowship Church|42.0893|-72.5568|||Springfield|MA
-n358280946|Heritage Baptist Church|42.0995|-72.5251|baptist||Springfield|MA
+n358280932|Greater Springfield Korean Church|42.0814|-72.5928||22 Hunt St|Springfield|MA|01001|(413) 789-4522|http://www.gskchurch.com|||ko
+n358280933|Saints Constantine and Helen Greek Orthodox Church|42.1613|-72.5830|orthodox|30 Grattan Street|Chicopee|MA|01020|(413) 592-3401|https://www.stsconstantinehelen.ma.goarch.org/
+n358280943|Harvest Fellowship Church|42.0893|-72.5568|||Springfield|MA||(413) 781-5100|http://hfcma.org/
+n358280946|Heritage Baptist Church|42.0995|-72.5251|baptist|640 Plumtree Rd|Springfield|MA|01118|(413) 782-5433|http://www.hbclife.org
 n358280957|Holy Mother of the Rosary Church|42.1472|-72.6002|||Chicopee|MA
-n358280959|Holy Name Church|42.0879|-72.5587|||Springfield|MA
-n358280961|Holy Temple Church of God|42.1126|-72.5704|pentecostal||McKnight|MA
+n358280959|Holy Name Church|42.0879|-72.5587|catholic|323 Dickinson St|Springfield|MA|01108|(413) 733-5823|http://www.holynamespringfield.org
+n358280961|Holy Temple Church of God|42.1126|-72.5704|pentecostal|57 Bay St|McKnight|MA|01109|(413) 732-9665
 n358280970|Iglesia Bautista Sinai|42.1193|-72.6145|baptist||West Springfield|MA||||||es
-n358280972|Immaculate Conception Parish Church|42.0915|-72.5793|catholic||Springfield|MA
-n358281001|Liberty United Methodist Church|42.1254|-72.5837|methodist||Springfield|MA
-n358281002|Lighthouse Church|42.1026|-72.5618|||Springfield|MA
+n358280972|Immaculate Conception Parish Church|42.0915|-72.5793|catholic||Springfield|MA||(413) 736-4071|http://www.diospringfield.org/parishes/index.html
+n358281001|Liberty United Methodist Church|42.1254|-72.5837|methodist||Springfield|MA|01104|(413) 734-4389
+n358281002|Lighthouse Church|42.1026|-72.5618||201 King St|Springfield|MA|01109|(413) 734-4736|http://www.lighthousechurch.com/
 n358281005|Lily of the Valley Christian Center|42.0907|-72.3109|||Monson|MA
 n358281056|Missionary Church|42.2045|-72.6031|||Holyoke|MA
-n358281060|Mittineague Congregational Church|42.1049|-72.6638|ucc||West Springfield|MA
+n358281060|Mittineague Congregational Church|42.1049|-72.6638|ucc|1840 Westfield St|West Springfield|MA|01089|(413) 734-1290|http://www.mittcong.org/
 n358281062|Mittineague United Methodist Church|42.1237|-72.6518|methodist||West Springfield|MA
-n358281076|Mount Zion Baptist Church|42.1184|-72.5654|baptist||McKnight|MA
+n358281076|Mount Zion Baptist Church|42.1184|-72.5654|baptist|368 Bay St|McKnight|MA|01109|(413) 785-5664|http://wearemtzion.com/
 n358281078|Mount Calvary Church|42.0857|-72.5581|||Springfield|MA
 n358281082|Movement Pentecostal Church|42.1559|-72.5776|pentecostal||Chicopee|MA
 n358281090|New Beginning Church of God|42.2156|-72.5912|pentecostal||South Hadley Falls|MA
-n358281098|New Hope Church of God in Christ|42.1079|-72.5698|pentecostal||McKnight|MA
-n358281100|New Hope Pentecostal Church|42.0970|-72.5704|pentecostal||Springfield|MA
-n358281102|New Jerusalem Church of God and Christ|42.1084|-72.5662|pentecostal||McKnight|MA
-n358281105|New Life Baptist Church|42.0615|-72.5298|baptist||East Longmeadow|MA
+n358281098|New Hope Church of God in Christ|42.1079|-72.5698|pentecostal|104 Hancock St|McKnight|MA|01109|(413) 737-9274
+n358281100|New Hope Pentecostal Church|42.0970|-72.5704|pentecostal|364 Central St|Springfield|MA|01105|(413) 733-4871|http://www.newhopepentecostalchurch.com/
+n358281102|New Jerusalem Church of God and Christ|42.1084|-72.5662|pentecostal|209 Quincy St|McKnight|MA|01109|(413) 737-6772
+n358281105|New Life Baptist Church|42.0615|-72.5298|baptist|317 Westwood Ave|East Longmeadow|MA|01028|(413) 454-9920|http://www.newlife317.com/
 n358281106|New Life Church of God|42.1004|-72.5676|pentecostal||Springfield|MA
 n358281139|Presbyterian First Church|42.2026|-72.6112|presbyterian||Holyoke|MA
-n358281148|Resurrection Life Church|42.1235|-72.7409|||Westfield|MA
-n358281150|Revival Time Deliverance Church|42.0998|-72.5673|pentecostal||Springfield|MA
+n358281148|Resurrection Life Church|42.1235|-72.7409||118 Meadow St|Westfield|MA|01085|(413) 562-0344|http://newlifewestfield.org/
+n358281150|Revival Time Deliverance Church|42.0998|-72.5673|pentecostal|116 Florence St|Springfield|MA|01105|(413) 734-4861|http://www.revivaltimeministries.org/
 n358281159|Sacred Heart Church|42.1298|-72.5359|catholic||Springfield|MA
-n358281161|Sacred Heart Parish Center|42.0690|-72.6643|catholic||Feeding Hills|MA
+n358281161|Sacred Heart Parish Center|42.0690|-72.6643|catholic|1081 Springfield St|Feeding Hills|MA|01030|(413) 786-8200|http://sacredheartfeedinghills.org
 n358281169|Saint Catherine of Siena Parish Church|42.1231|-72.4968|||Ludlow|MA
-n358281170|Saint Cecilias Parish Church|42.1476|-72.4265|||North Wilbraham|MA
-n358281172|Saint Christophers Episcopal Church|42.1945|-72.5773|episcopal||Holyoke|MA
-n358281173|Saint Davids Episcopal Church|42.0690|-72.6643|episcopal||Feeding Hills|MA
-n358281175|Saint Francis of Assisi Chapel|42.1040|-72.5913|||Springfield|MA
-n358281176|Saint Gregory Armenian Church|42.1536|-72.4959|||Ludlow|MA
+n358281170|Saint Cecilias Parish Church|42.1476|-72.4265|catholic|42 Main St|North Wilbraham|MA|01095|(413) 596-4232|http://saintceciliawilbraham.org/
+n358281172|Saint Christophers Episcopal Church|42.1945|-72.5773|episcopal|27 Streiber Dr|Holyoke|MA|01020|(413) 533-7872|http://www.saintchristophers-chicopee.org
+n358281173|Saint Davids Episcopal Church|42.0690|-72.6643|episcopal||Feeding Hills|MA||(413) 786-6133|https://www.stdavidsagawam.org/
+n358281175|Saint Francis of Assisi Chapel|42.1040|-72.5913||262 Bridge St|Springfield|MA|01103|(413) 733-3101
+n358281176|Saint Gregory Armenian Church|42.1536|-72.4959|pentecostal|135 Goodwin St|Ludlow|MA|01151|(413) 543-4763|https://saintgregoryarmenianchurch.org/
 n358281180|Saint Josephs Church|42.0726|-72.5298|||East Longmeadow|MA
 n358281181|Saint Jude Church|42.1593|-72.5092|||Ludlow|MA
-n358281184|Saint Luke Greek Orthodox Church|42.0483|-72.5050|orthodox|400 Prospect Street|East Longmeadow|MA||(413) 525-4551|https://www.stlukego.org/
+n358281184|Saint Luke Greek Orthodox Church|42.0483|-72.5050|orthodox|400 Prospect Street|East Longmeadow|MA|01028|(413) 525-4551|https://www.stlukego.org/
 n358281192|Saint Matthews Church|42.1593|-72.5093|||Ludlow|MA
-n358281195|Saint Patricks Church|42.0887|-72.4979|||East Longmeadow|MA
-n358281204|Saint Peters Episcopal Church|42.1120|-72.5673|episcopal||McKnight|MA
-n358281205|Saint Peters Lutheran Church|42.2190|-72.6404|lutheran||Holyoke|MA
-n358281206|Saint Rachels Holiness Church|42.1059|-72.5629|pentecostal||Springfield|MA
+n358281195|Saint Patricks Church|42.0887|-72.4979||1900 Allen St|East Longmeadow|MA|01118|(413) 783-6201|http://www.saintpatricks-springfield.org
+n358281204|Saint Peters Episcopal Church|42.1120|-72.5673|episcopal|45 Buckingham St|McKnight|MA|01109|(413) 736-8567|https://stpetersma.com/
+n358281205|Saint Peters Lutheran Church|42.2190|-72.6404|lutheran|34 Jarvis Ave|Holyoke|MA|01040|(413) 536-3369|http://www.stpetersholyoke.org/
+n358281206|Saint Rachels Holiness Church|42.1059|-72.5629|pentecostal|171 Eastern Ave|Springfield|MA|01109|(413) 788-4351|http://twitter.com/
 n358281209|Saint Theresa of Infant Jesus Church|42.0990|-72.6006|||Springfield|MA
 n358281211|Saint Thomas Aquinas Church|42.1186|-72.6062|||West Springfield|MA
 n358281212|Salvation Army|42.2048|-72.6091|salvation|271 Appleton Street|Holyoke|MA|01040|(413) 532-6312|https://massachusetts.salvationarmy.org/MA/Holyoke
 n358281213|Salvation Army|42.1095|-72.5843|salvation|170 Pearl Street|Springfield|MA|01101|(413) 733-1518|http://www.use.salvationarmy.org/use/www_Springfield-Mas.nsf
-n358281216|Seventh Day Adventist Church|42.0904|-72.5373|adventist||Springfield|MA
-n358281219|Shiloh Freewill Baptist Church|42.1156|-72.5620|baptist||McKnight|MA
-n358281220|Shiloh Seventh Day Adventist Church|42.1104|-72.5651|adventist||McKnight|MA
-n358281224|Slavic Pentecostal Church|42.1034|-72.6345|pentecostal||West Springfield|MA
-n358281226|Solid Rock Community Baptist Church|42.1273|-72.5845|baptist||Springfield|MA
-n358281228|South Congregational Church|42.1026|-72.5831|ucc||Springfield|MA
+n358281216|Seventh Day Adventist Church|42.0904|-72.5373|adventist|1118 Sumner Ave|Springfield|MA|01118|(413) 782-6260|http://www.adventist.org/
+n358281219|Shiloh Freewill Baptist Church|42.1156|-72.5620|baptist|26 Burr St|McKnight|MA|01109|(413) 737-3523
+n358281220|Shiloh Seventh Day Adventist Church|42.1104|-72.5651|adventist|797 State St|McKnight|MA|01109|(413) 734-0103|http://www.shilohsdachurch.org/
+n358281224|Slavic Pentecostal Church|42.1034|-72.6345|pentecostal|22 Pleasant St|West Springfield|MA|01089|(413) 734-4704|https://slavic-pentecostal-church.hub.biz
+n358281226|Solid Rock Community Baptist Church|42.1273|-72.5845|baptist|821 Liberty St|Springfield|MA|01104|(413) 734-5441|http://www.solidrockministries.com/
+n358281228|South Congregational Church|42.1026|-72.5831|ucc|45 Maple St|Springfield|MA|01105|(413) 732-0117|http://www.sococh.org
 n358281231|Southwick Assembly of God Church|42.0259|-72.7862|pentecostal||Congamond|MA
-n358281235|Spanish Apostolate All Souls Church|42.1195|-72.6145|||West Springfield|MA
-n358281237|Spanish Christian Church|42.1148|-72.6151|||West Springfield|MA
+n358281235|Spanish Apostolate All Souls Church|42.1195|-72.6145||445 Plainfield St|West Springfield|MA|01107|(413) 736-0076|https://all-souls-church-ma.hub.biz
+n358281237|Spanish Christian Church|42.1148|-72.6151|||West Springfield|MA||(413) 734-5707|https://www.spanishchristian565.com/
 n358281241|Springfield Church of God|42.1134|-72.5498|pentecostal||Springfield|MA
-n358281246|Springfield Wesleyan Church|42.0948|-72.5593|methodist||Springfield|MA
-n358281252|Third Baptist Church|42.1054|-72.5734|baptist||Springfield|MA
-n358281257|Trinity Lutheran Church|42.1134|-72.5494|lutheran||Springfield|MA
-n358281259|Trinity United Methodist Church|42.0848|-72.5625|methodist||Springfield|MA
-n358281260|True Deliverance Church of God|42.2069|-72.6071|pentecostal||Holyoke|MA
-n358281262|True Vine Church|42.1154|-72.5634|||McKnight|MA
-n358281264|Union Church|42.1276|-72.5351|||Springfield|MA
-n358281266|Union Church of Christ|42.1598|-72.4845|churchofchrist||Ludlow|MA
+n358281246|Springfield Wesleyan Church|42.0948|-72.5593|methodist|98 White St|Springfield|MA|01108|(413) 732-5144|https://springfieldwesleyan.org/
+n358281252|Third Baptist Church|42.1054|-72.5734|baptist|149 Walnut St|Springfield|MA|01105|(413) 734-4143|http://www.thirdbaptistspringfield.org
+n358281257|Trinity Lutheran Church|42.1134|-72.5494|lutheran|400 Wilbraham Rd|Springfield|MA|01109|(413) 783-9112|http://tlcspringfield.org/
+n358281259|Trinity United Methodist Church|42.0848|-72.5625|methodist|361 Sumner Ave|Springfield|MA|01108|(413) 737-5311|https://www.trinityspringfield.org/
+n358281260|True Deliverance Church of God|42.2069|-72.6071|pentecostal|525 Dwight St|Holyoke|MA|01040|(413) 539-9952
+n358281262|True Vine Church|42.1154|-72.5634||140 Andrew St|McKnight|MA|01109|(413) 737-8605
+n358281264|Union Church|42.1276|-72.5351||15 Wilton St|Springfield|MA|01109|(413) 328-0160
+n358281266|Union Church of Christ|42.1598|-72.4845|churchofchrist|51 Center St|Ludlow|MA|01056|(413) 583-5717|http://www.church-of-christ.org
 n358281270|United Church of Christ|42.1601|-72.4845|ucc||Ludlow|MA
-n358281274|United House of Prayer Church|42.1131|-72.5526|||Springfield|MA
-n358281275|United Pentecostal Church|42.1378|-72.6003|pentecostal||Chicopee|MA
-n358281277|Universal Temple Family Church|42.1151|-72.5673|||McKnight|MA
+n358281274|United House of Prayer Church|42.1131|-72.5526||331 Wilbraham Rd|Springfield|MA|01109|(413) 782-7477|https://united-house-of-prayer-ma-1.hub.biz/
+n358281275|United Pentecostal Church|42.1378|-72.6003|pentecostal|40 Newbury St|Chicopee|MA|01013|(413) 336-5844|http://www.crossroadsupc.com/
+n358281277|Universal Temple Family Church|42.1151|-72.5673||245 Bay St|McKnight|MA|01109|(413) 731-1288|http://familychurch-spfld-ma.org
 n358281282|Victory Chapel|42.1893|-72.5729|||Holyoke|MA
 n358281284|Victory Church|42.1095|-72.5662|||McKnight|MA
 n358281286|Wachogue Congregational Church|42.0940|-72.5368|ucc||Springfield|MA
-n358281289|Wales Baptist Church|42.0684|-72.2220|baptist||Wales|MA
-n358281295|Wesley United Methodist Church|42.1099|-72.5670|methodist||McKnight|MA
+n358281289|Wales Baptist Church|42.0684|-72.2220|baptist|24 Main St|Wales|MA|01081|(413) 245-3109
+n358281295|Wesley United Methodist Church|42.1099|-72.5670|methodist|741 State St|McKnight|MA|01109|(413) 734-3233|http://www.wesley413.com/
 n358281296|West Springfield Covenant Community Church|42.1129|-72.6342|nondenom|112 Amostown Road|West Springfield|MA|01089|(413) 733-2828|https://westspringfieldchurch.org/
 n358281299|Westfield Alliance Church|42.1279|-72.7772|||Westfield|MA
-n358281300|New Life Christian Center|42.1355|-72.7361|||Westfield|MA
+n358281300|New Life Christian Center|42.1355|-72.7361|pentecostal|157 Dartmouth St|Westfield|MA|01085|(413) 568-1588|http://www.nlccwestfield.com/
 n358281307|Wilbraham Bible Church|42.1370|-72.4370|nondenom||Wilbraham|MA
 n358281321|Word of Life Ministries Church|42.0907|-72.5534|||Springfield|MA
-n358281325|Zion Community Baptist Church|42.1147|-72.5505|baptist||Springfield|MA
-n358282163|Athol-Orange Baptist Church|42.5951|-72.2330|baptist||Athol|MA
-n358282255|Brookfield Congregational Church|42.2153|-72.1023|ucc||Brookfield|MA|||https://bcc1857.org/
-n358282303|Christ Memorial Church|42.2679|-72.0842|||North Brookfield|MA
-n358282363|East Brookfield Baptist Church|42.2267|-72.0514|baptist||East Brookfield|MA
-n358282385|Evangelical Congregational Church|42.4787|-72.0122|ucc||Hubbardston|MA
-n358282441|First Congregational Church|42.2371|-72.1388|ucc||West Brookfield|MA||(508) 867-7078|https://westbrookfieldcongregationalucc.org/
-n358282454|First Congregational Church|42.2673|-72.0851|ucc||North Brookfield|MA
-n358282529|Holy Trinity Episcopal Church|42.0822|-72.0410|episcopal|446 Hamilton Street|Southbridge|MA||(508) 765-9559|https://www.holytrinitysouthbridge.org/
+n358281325|Zion Community Baptist Church|42.1147|-72.5505|baptist|1140 Roosevelt Ave|Springfield|MA|01109|(413) 782-4518|https://zion-community-baptist-church.hub.biz
+n358282163|Athol-Orange Baptist Church|42.5951|-72.2330|baptist|131 Ridge Ave|Athol|MA|01331|(978) 249-8697|http://www.aobc.net/
+n358282255|Brookfield Congregational Church|42.2153|-72.1023|ucc|8 Common St|Brookfield|MA|01506|(508) 867-6262|https://bcc1857.org/
+n358282303|Christ Memorial Church|42.2679|-72.0842||135 N Main St|North Brookfield|MA|01535|(508) 867-2789|http://www.christmemorialnbm.com/
+n358282363|East Brookfield Baptist Church|42.2267|-72.0514|baptist|262 E Main St|East Brookfield|MA|01515|(508) 867-7725|https://EBBC1786.com/
+n358282385|Evangelical Congregational Church|42.4787|-72.0122|ucc|2 Williamsville Rd|Hubbardston|MA|01452|(978) 820-1430|https://hubbardstonchurch.com/
+n358282441|First Congregational Church|42.2371|-72.1388|ucc|36 N Main St|West Brookfield|MA|01585|(508) 867-7078|https://westbrookfieldcongregationalucc.org/
+n358282454|First Congregational Church|42.2673|-72.0851|ucc|144 N Main St|North Brookfield|MA|01535|(508) 867-8428|http://firstchurchnb.org/
+n358282529|Holy Trinity Episcopal Church|42.0822|-72.0410|episcopal|446 Hamilton Street|Southbridge|MA|01550|(508) 765-9559|https://www.holytrinitysouthbridge.org/
 n358282543|Iglesia Pentecostal Alpha Iota Omega|42.0737|-72.0367|pentecostal||Southbridge|MA||||||es
-n358282707|Phillipston Congregational Church|42.5497|-72.1322|ucc||Phillipston|MA
+n358282707|Phillipston Congregational Church|42.5497|-72.1322|ucc|64 The Common|Phillipston|MA|01331|(978) 249-8583
 n358282771|Sacred Heart of Jesus Church|42.2334|-72.1445|catholic||West Brookfield|MA
-n358282796|Saint Francis of Assisi Church|42.5930|-72.2372|||Athol|MA
-n358282807|Saint Johns Episcopal Church|42.5935|-72.2218|episcopal||Athol|MA
+n358282796|Saint Francis of Assisi Church|42.5930|-72.2372|catholic|101 Main St|Athol|MA|01331|(978) 249-2738|http://www.stfrancisschoolnh.org
+n358282807|Saint Johns Episcopal Church|42.5935|-72.2218|episcopal|15 Park Ave|Athol|MA|01331|(978) 249-9553|http://www.stjohnsathol.com/
 n358282828|Saint Martins Church|42.5981|-72.0526|||Gardner|MA
 n358282842|Emmanuel Orthodox Church|42.2132|-72.1011|orthodox|11 Lincoln Street|Brookfield|MA|||https://eorthodox.org/
-n358282859|Saint Peter's Church|42.4972|-72.1818||18 North Street|Petersham|MA
-n358282873|Saint Vincent De Paul Church|42.6087|-72.0769|||Gardner|MA
-n358282913|South Athol Methodist Church|42.5306|-72.2627|methodist||Athol|MA
-n358282926|Southbridge Methodist Church|42.0770|-72.0368|methodist||Southbridge|MA
-n358282931|Starrett Memorial Methodist Church|42.5945|-72.2294|methodist||Athol|MA
+n358282859|Saint Peter's Church|42.4972|-72.1818|catholic|18 North Street|Petersham|MA|01366|(978) 249-2738|https://www.achurchnearyou.com/petersham-st-peter
+n358282873|Saint Vincent De Paul Church|42.6087|-72.0769|catholic|1 Forest St|Gardner|MA|01436|(978) 939-8290|http://SaintVincentCatholicChurch.com/
+n358282913|South Athol Methodist Church|42.5306|-72.2627|methodist|65 Morgan Ave|Athol|MA|01331|(978) 249-3167
+n358282926|Southbridge Methodist Church|42.0770|-72.0368|methodist|437 Main St|Southbridge|MA|01550|(508) 764-6501
+n358282931|Starrett Memorial Methodist Church|42.5945|-72.2294|methodist|40 Island St|Athol|MA|01331|(978) 249-6235|http://www.starrettmemorialumc.org/
 n358283104|Living Gate Evangelical Free Church|42.2408|-72.5106|||Granby|MA
 n358283135|Hubbardston Federated Church|42.4751|-72.0056|||Hubbardston|MA
-n358283145|Faith Baptist Church|42.0687|-72.0570|baptist||Southbridge|MA|||https://www.fbcsouthbridge.com
-n358283159|Community Church of North Orange|42.6356|-72.2634|nondenom||Athol|MA
+n358283145|Faith Baptist Church|42.0687|-72.0570|baptist|515 Dennison Dr|Southbridge|MA|01550|(508) 764-6132|https://www.fbcsouthbridge.com
+n358283159|Community Church of North Orange|42.6356|-72.2634|nondenom|48 Main St|Athol|MA|01364|(978) 575-0342|https://ccnot.com/
 n3591068632|Community Church of Harrisville and Chesham -- Chesham Church|42.9304|-72.1472|nondenom||Marlborough|NH
 n562214225|Fitzwilliam Baptist Church|42.7784|-72.1458|baptist||Fitzwilliam|NH
-n562214297|Fitzwiliam Community Church|42.7785|-72.1451|nondenom||Fitzwilliam|NH
-n6976495861|Agawam Congregational Church|42.0680|-72.6148|ucc|745 Main Street|Agawam|MA|01001||https://agawamcongregationalchurch.com/
-n6976495862|Saint John the Evangelist|42.0650|-72.6158|catholic|833 Main Street|Agawam|MA|01001||https://stjohnagawam.com/
-n699376457|Northampton Friends Meeting|42.3197|-72.6328|quaker||Northampton|MA
-r12245891|Most Holy Redeemer Catholic Church|42.3428|-72.5936|catholic|120 Russell Street|Hadley|MA
-r16007822|Keene Church of the Nazarene|42.9502|-72.3207|nazarene|55 Maple Avenue|Keene|NH|03431||https://www.keenenaz.org/|Su 10:00
-r2836283|Athol Congregational Church|42.5886|-72.2162|ucc||Athol|MA
+n562214297|Fitzwiliam Community Church|42.7785|-72.1451|nondenom|85 NH-119|Fitzwilliam|NH|03447|(603) 585-3352|http://trinityvail.com/
+n6976495861|Agawam Congregational Church|42.0680|-72.6148|ucc|745 Main Street|Agawam|MA|01001|(413) 786-7111|https://agawamcongregationalchurch.com/
+n6976495862|Saint John the Evangelist|42.0650|-72.6158|catholic|833 Main Street|Agawam|MA|01001|(413) 786-8105|https://stjohnagawam.com/
+n699376457|Northampton Friends Meeting|42.3197|-72.6328|quaker|43 Center Ct Ste 202|Northampton|MA|01060|(413) 587-4622|https://northampton.areaconnect.com
+o100252285978507|Greater New Life Christian Center|42.1578|-72.4998||1323 Worcester St|Indian Orchard|MA|01151|(413) 209-9820|http://www.greaternewlife.net/
+o100300403899613|Eternal Light Church|42.0995|-72.5736||8 Florence St|Springfield|MA|01105
+o100778918991246|Maple Ridge Church|42.4308|-72.5442||659 Amherst Rd|Sunderland|MA|01375|(413) 206-9497|https://www.mapleridge.net/
+o104215843493999|Church In the Wyldewood|42.5306|-72.0254||214 Shady Ln|Templeton|MA|01468|(978) 632-7559|https://calendar.google.com/calendar/embed
+o104233541908219|Full Gospel Church|42.1307|-72.7328|pentecostal|110 Union St|Westfield|MA|01085|(413) 642-5372
+o104446664468188|Upper Room Christian Fellowship|42.2337|-72.1422||18 Central St|West Brookfield|MA|01585|(413) 436-7559
+o105593668528293|Amherst Korean Church|42.3853|-72.5223||434 N Pleasant St|Amherst|MA|01002|(413) 549-6495|http://amherstkoreanchurch.org/|||ko
+o105682605902012|Anugrah Church Of Western Mass|42.1030|-72.6381||61 Upper Church St|West Springfield|MA|01089|(413) 250-8041
+o107040235715970|Breakthrough Worship Center|42.0847|-72.5764||133 Longhill St|Springfield|MA|01108|(413) 319-3800
+o10727794554394|Iglesia Pacto Eterno|42.1222|-72.4634||20 Highland Ave|Wilbraham|MA|01095|(413) 386-1913|https://pactoeternoma.com/|||es
+o109157102164222|Word of Grace Church|42.1795|-72.7060||848 North Rd|Westfield|MA|01085|(413) 572-3054|https://www.wordofgracewestfield.org/
+o110178224680314|Iglesia Moradora De Sion|42.2017|-72.6054||235 Main St|Holyoke|MA|01040|(413) 210-5093||||es
+o110277505839402|Iglesia Odres Nuevos|42.0636|-72.5107||30 Somers Rd|East Longmeadow|MA|01028|(413) 886-9513|http://www.minodresnuevos.com/|||es
+o111062636703289|Iglesia Casa De Misericordia|42.0941|-72.5812||576 Main St|Springfield|MA|01105|(787) 709-5044||||es
+o113740692998040|North Congregational Church of New Salem|42.5581|-72.3169|ucc|6 Mattawa Cir|Orange|MA|01364|(978) 544-2614|http://ccccusa.com
+o117118417198617|Iglesia De Dios|42.1482|-72.6071||10 Center St #204|Chicopee|MA|01013|(413) 437-8090||||es
+o117182956025336|Casa Profetica de Adoracion|42.0908|-72.5762||77 Mill St|Springfield|MA|01108|(413) 686-7911|https://www.spreaker.com/show/me-myself-and-god
+o117495601461564|Casa de Restauracion Senderos de Luz|42.1863|-72.6088||714 Chicopee St|Chicopee|MA|01013|(413) 315-8574
+o118187891252284|Iglesia Pentecostal Despierta Cristo Es El Camino|42.1689|-72.5940|pentecostal||Chicopee|MA||(413) 315-9586|http://ag.org|||es
+o118827338835555|Iglesia Oasis de Bendicion|42.1007|-72.5659||355 Walnut St|Springfield|MA|01105|||||es
+o119370942783311|Baptist Jim & Carol|42.7306|-72.4269|baptist|583 Burt Hill Rd|Winchester|NH|03470|(603) 239-8961
+o119903133957667|Hcf Church|42.8142|-72.0225||1 Main St|Jaffrey|NH|03452||http://www.jaffreyharvest.org/
+o120102482448542|Progressive Community Baptist Church|42.1094|-72.5729|baptist|599 State St|Springfield|MA|01109|(413) 736-8844|http://www.progressivecbc.org/
+o120134615825836|Mirando al calvario|42.1409|-72.5582||610 pageboulevar|Springfield|MA|01104|(413) 364-1958
+o121389046595552|Iglesia Cristiana Puerta Al Cielo Inc.|42.1136|-72.1024||450a Main St|Sturbridge|MA|01518|(508) 873-0245||||es
+o121840250319616|Faith Church|42.6075|-72.6047||331 Silver St|Greenfield|MA|01301|(413) 774-6438|http://discoverfaithchurch.com
+o122120526144851|Casa de Dios Impactando Las Naciones|42.2055|-72.6113|pentecostal|324 Appleton St|Holyoke|MA|01040|(787) 478-3300|https://g.co/kgs/mj6baHP|||es
+o122366169568392|Iglesia Camino al Cielo Pentecostal Inc.|42.0962|-72.5819|pentecostal|744 Main St|Springfield|MA|01105|(413) 732-4203|https://plus.google.com/112668958162784944133/posts|||es
+o124067440245823|Church of the Valley|42.2148|-72.5586||603 New Ludlow Rd|Chicopee|MA|01020|(413) 536-2775|https://valley.online/
+o124362992924716|Bethlehem Church|42.0643|-72.4488||123 Allen St|Hampden|MA|01036|(413) 566-5572|http://www.bethlehemhampden.org/
+o124396540103735|First Congregational Church|42.7501|-72.0094|ucc|6 Payson Hill Rd|Rindge|NH|03461|(603) 899-5722|https://www.rindgechurch.org/
+o125813344090794|Luz en las Tinieblas TV|42.0873|-72.0634|pentecostal|71 Main St Unit 7|Sturbridge|MA|01566|(774) 242-7011
+o125970129106053|Second Congregational Church|42.1560|-72.3257|ucc|1080 Pleasant St|Palmer|MA|01069|(413) 283-6958
+o126948046001518|Joshua Generation Fellowship|42.2859|-72.5439||616 Amherst Rd|South Hadley|MA|01075|(413) 378-8440|https://www.youtube.com/@joshuageneration3412
+o127760275996462|Iglesia El Mesias|42.0758|-72.0375||20 Dupaul St|Southbridge|MA|01550|(774) 230-1555|http://www.ElMesias.org/|||es
+o128559011987802|Hope Northampton SDA Church|42.3248|-72.6494|adventist|354 Elm St|Northampton|MA|01060|(413) 782-6260|https://hopenorthampton.org/
+o12861615513611|Church of Jesus Christ Apostolic of Springfield, MA|42.1043|-72.5460|pentecostal|455 Island Pond Rd|Springfield|MA|01118|(413) 366-1463
+o128616667648031|New Life Christian Fellowship|42.5783|-72.3074||349 S Main St|Orange|MA|01364|(978) 544-7324|https://www.youtube.com/channel/UCyynM46zliwMGH59W7qjbBA
+o128660893299853|Tri-State Bible Baptist Church|42.9002|-72.4612|baptist|745 NH-63|Chesterfield|NH|03443|(603) 363-8881|https://tsbbc.org/
+o128675911207691|Iglesia Casa De Amor y Gloria|42.0764|-72.0349||3 Hamilton St|Southbridge|MA|01550|(508) 980-9123||||es
+o128695676652793|Assembly of Christian Churches|42.2123|-72.5872||18 Hartford St|South Hadley|MA|01075|(413) 535-2509|http://assemblyofchristians.com
+o129038197498623|Pentecostal Bethel Church|42.1117|-72.5893|pentecostal|8 Cass St|Springfield|MA|01104|(413) 733-7079|http://www.iglesiapentecostalbethel.com
+o129413872421420|Iglesia bethsaida inc springfield|42.1212|-72.6158||6 Talcott Ave|Springfield|MA|01107|(774) 406-6405|http://www.iglesiabethsaida.com/|||es
+o12976905134205|St. Mark Armenian Apostolic Church|42.1154|-72.4789|pentecostal|2427 Wilbraham Rd|Springfield|MA|01129|(413) 783-5793|http://www.stmarkarmenianchurch.org/
+o130065857246197|Holy Name of Jesus Parish|42.4732|-72.6053|catholic|15 Thayer St|South Deerfield|MA|01373|(413) 665-2129|http://www.holynamesouthdeerfield.org/
+o130725746847188|Church In the Acres|42.1171|-72.5140||1383 Wilbraham Rd|Springfield|MA|01119|(413) 782-2577|http://www.churchintheacres.org/
+o130874152146564|St Nicholas Orthodox Church|42.1094|-72.6187|orthodox|23 Southworth St|West Springfield|MA|01089|(413) 746-1114|http://www.saintnicholasorthodox.com
+o131384976776982|Faith Baptist Church|42.1688|-72.3312|baptist|251 Shearer St|Palmer|MA|01069|(413) 283-7560|http://www.faithbaptistchurchpalmer.com/
+o131547073500533|My Fathers House|42.1902|-72.3304||4058 Church St|Palmer|MA|01079|(413) 289-6766|http://MilestoneMinistry.com/
+o132362085006335|First Baptist Church|42.8538|-72.5591|baptist|190 Main St|Brattleboro|VT|05301|(802) 254-9566|http://www.firstbaptistchurchofbrattleborovt.com
+o132460893049849|Mountain View Bible Church|42.8796|-72.0364|nondenom|81 Page Rd|Dublin|NH|03444|(603) 563-8069|http://www.mtnviewbible.org/
+o132574323627338|Our Lady of Mercy and the West River Missions|42.9742|-72.5220|catholic|123 Main St|Putney|VT|05346|(802) 387-5861|https://ourladyofmercy.vermontcatholic.org/
+o133472350206603|Healing Hands of Light Spiritualist Church|42.1585|-72.5989||465 Granby Rd|Chicopee|MA|01013|(413) 592-0300
+o135939007306223|River Valley Christian Church|42.6984|-72.6661||345 W Leyden Rd|Colrain|MA|01340|(413) 774-7169
+o136489632512891|Goshen Congregational Church|42.4417|-72.8004|ucc|45 Main St|Goshen|MA|01032|(413) 268-7427|http://www.gcclife.org
+o136934822925008|First Congregational Church of Leverett|42.4523|-72.5016|ucc|4 Montague Rd|Leverett|MA|01054|(413) 548-9199|http://www.ucc.org/
+o137149003949296|Galilean Baptist Church|42.0070|-72.3078|baptist|197 Old Monson Rd|Stafford|CT|06076|(860) 684-9902|http://www.galileanbaptistchurchct.com/
+o138564611473207|Christ Lutheran Church|42.8229|-72.1801|lutheran|4 Fitzwilliam Rd|Troy|NH|03465|(603) 242-7283|http://www.clctroy.org/
+o139687592061676|Keene Baptist Church|42.9335|-72.2771|baptist|25 Roxbury St|Keene|NH|03431|(603) 274-9338|http://keenebaptist.church/
+o139970681714464|Grace Presbyterian Church - PCA|42.0905|-72.5366|presbyterian|1118 Sumner Ave|Springfield|MA|01118|(413) 214-2406|http://presgrace.org/
+o140740613405698|Fairwood Bible Chapel|42.8985|-72.1103||18 Fairwood Dr|Dublin|NH|03444|(603) 563-8492
+o141269355423777|House of Destiny|42.0717|-72.0340||104 Everett St|Southbridge|MA|01550|(774) 200-6095|http://www.hodministries.org/
+o143194299427979|St. Paul's Church|42.1580|-72.3257||1060 Central St|Palmer|MA|01069|(413) 283-8185|http://www.stpaulspalmer.org/
+o143351158738131|Richmond Community United Methodist Church|42.7543|-72.2707|methodist|11 Fitzwilliam Rd|Richmond|NH|03470|(603) 239-7369|http://www.umc.org
+o143371315852634|Orchard Covenant Church|42.1569|-72.5065||95 Berkshire St|Springfield|MA|01151|(413) 543-4204|http://www.orchardcovenant.org/
+o143790326225652|Emanuel Springfield|42.1435|-72.5374||435 Cottage St|Springfield|MA|01104|(508) 229-3507
+o144060723478631|Sacred Heart of Jesus|42.2574|-72.1846|catholic|10 Mill Rd|West Brookfield|MA|01585|(508) 867-6469|http://sacredheart.com
+o144592923085859|Iglesia Bautista Quechua Nueva Vida.|42.2132|-72.6200|baptist|474 Pleasant St|Holyoke|MA|01040|(413) 459-3447|https://iglesiaquechuanuevavida.org/|||es
+o144985108844990|Iglesia Pentecostal de Avivamiento La Ultima Cosecha|42.0891|-72.5567|pentecostal|100 Alderman St|Springfield|MA|01108|(413) 313-4459||||es
+o145079871298131|Gen. 28:17 Casa de Dios, Puerta del Cielo Inc.|42.1300|-72.7442||16 Union Ave|Westfield|MA|01085|(413) 507-4444||||es
+o145295274319241|Deliverance Church of God|42.1593|-72.5092|pentecostal|1060 Worcester St|Indian Orchard|MA|01151|(413) 543-1264|http://www.churchofgod.cc
+o146255450780739|Casa De Fe Cristo es Mi Rey|42.1476|-72.6095|pentecostal|43 Perkins St|Chicopee|MA|01013|||||es
+o146663889414795|Saint Marys of the Mountain Episcopal Church|42.8677|-72.8701|episcopal|13 E Main St|Wilmington|VT|05363|(802) 464-9341|http://www.smmvt.org/
+o147973838254699|West Rindge United Methodist Church|42.7662|-72.0366|methodist|9 Mountain Rd|Rindge|NH|03461|(603) 762-0764
+o14826866608570|Way Biblical Church|42.1757|-72.9343||12651 SE 21st Pl|Morriston|FL|32668|(413) 241-1757|http://WayBiblicalChurch.org/
+o149707478575532|Christ Community of Hampshire County|42.2362|-72.7246||169 College Hwy|Southampton|MA|01073|(413) 636-8967|http://www.cchc.church/
+o15042187030601|Southwick Community Episcopal Church|42.0549|-72.7691|episcopal|488 College Hwy|Southwick|MA|01077|(413) 569-9650|http://www.southwickchurch.com/
+o150635338653888|St. Joseph’s of Wesfield|42.1474|-72.6000|catholic|73 Main St|Chicopee|MA|01085|(413) 562-4403|https://www.stjosephsncc.org/
+o150651087018582|New Hope Bible Chapel|42.5886|-72.0741||Narragansett Middle School Auditorium|Templeton|MA|01436|(508) 873-1567|http://www.newhopebiblechapel.com/
+o151266625444914|Advent Christian Church|42.1210|-72.7520||11 Washington St|Westfield|MA|01085|(413) 568-1020|http://www.westfieldadventchristian.com
+o152216929748057|West Halifax Bible Church|42.7860|-72.7695|nondenom|137 Branch Rd|West Halifax|VT|05358|(802) 368-2701|https://youtube.com/@westhalifaxbiblechurch
+o153157530809809|Casa De Bendición|42.1032|-72.5182||915 Plumtree Rd|Springfield|MA|01119|(617) 905-6554|http://www.cdbchurch.org/
+o153415679467045|Saint Benedict Center|42.7443|-72.2208|catholic|95 Fay Martin Rd|Richmond|NH|03470|(603) 239-6485|http://www.catholicism.org/
+o153602303564808|New Beginning Church|42.1486|-72.6003||17 Quarry Ave|Chicopee|MA|01013|(413) 530-2901
+o154271385651800|Grace Community Evangelical Free Church|42.8976|-72.4170||49 Old Swanzey Rd|Chesterfield|NH|03462|(603) 363-4277|http://www.gracefreechurch.org/
+o154380430986594|Robbins Memorial Congregational Church|42.5807|-72.6234|ucc|55 Munson St|Greenfield|MA|01301|(413) 774-2559|https://www.youtube.com/@RobbinsMemorialCongregationalC
+o155592603014274|St Pauls Church|42.2133|-72.1978||1050 Main St|Warren|MA|01083|(413) 436-5394
+o155967047559720|Springfield Hispanic SDA Church|42.1417|-72.5686|adventist|124 Putnam Cir|Springfield|MA|01104|(413) 788-9130|https://youtube.com/@A7DON
+o158217308017872|Green River Bible Church|42.6054|-72.5837|nondenom|43 Silver St|Greenfield|MA|01301|(413) 522-4857|https://greenriverbible.com/
+o158408354998359|Straitway to Heaven|42.0861|-72.5693||4 Garfield St|Springfield|MA|01108|(413) 785-1626|http://www.straitwaytoheaven.org/
+o158496659114903|Healing Temple Church|42.0987|-72.6054||9 Willard Ave|West Springfield|MA|01089|(413) 733-5573
+o158908158947991|Iglesia Unión Cristiana Tabernáculo Pentecostal|42.2054|-72.6096|pentecostal|349 High St|Holyoke|MA|01040|(413) 219-4419|http://www.iuctpi.org|||es
+o15908877148931|Apostolic Christian Church of Bethsaida Springfield|42.0915|-72.5753|pentecostal|109 Mill St|Springfield|MA|01108|(413) 301-8261
+o159255862407587|Anchor Church|42.1840|-72.6807||297 Apremont Hwy|Holyoke|MA|01040|(413) 218-5161
+o15969227170054|First Congregational Church of Chesterfield|42.3919|-72.8406|ucc|404 Main Rd|Chesterfield|MA|01012|(413) 296-4453|https://www.chesterfieldchurch.org/
+o159693266336685|Amherst Korean Methodist Church|42.3743|-72.5221|methodist|16 Gaylord St|Amherst|MA|01002|(973) 879-7703||||ko
+o161617642179413|The United Church of Winchester NH|42.7228|-72.4109||99 Main St|Winchester|NH|03470|(603) 239-4465|https://www.theunitedchurchofwinchester.com/
+o162373628649123|Hope Chapel|42.9131|-72.2672||667 Main St|Keene|NH|03431|(603) 355-1302|http://hopechapel.us/
+o164591744535972|Our Lady Of Czestochowa Church|42.6035|-72.5605|catholic|84 K St|Turners Falls|MA|01376|(413) 863-4748|http://www.chroniclesofczestochowa.webs.com/
+o16475054956779|Iglesia Pentecostal La Senda Antigua Inc|42.1887|-72.6053|pentecostal|840 Chicopee St|Chicopee|MA|01013|(413) 536-1394|http://iglesiasendaantigua.com/|||es
+o164935566754651|St. Thomas the Apostle Parish|42.1058|-72.6402|catholic|47 Pine St|West Springfield|MA|01089|(413) 739-4779|http://StThomasWestSpringfield.org/
+o165182470364387|First Congregational Church|42.5909|-72.6883|ucc|21 Church|Shelburne|MA|01370|(413) 400-3055|http://www.shelburnechurch.org/
+o165848254196922|Kingdom Minded International Ministries|42.1392|-72.5620||496 Page Blvd|Springfield|MA|01104|(413) 214-4140|https://kmimfellowshipcenter.wixsite.com/website
+o16598455697550|Catholic Church in Warren|42.2139|-72.2360|catholic|W Warren|West Warren|MA|01092|(413) 436-7327|http://warrenmass.org/
+o167071420285325|Saint Paul's Luthern Church|42.0747|-72.5094||181 Elm St|East Longmeadow|MA|01028|(413) 525-6084|http://www.stpaulelong.org
+o167981798654679|Iglesia Perfecto Amor|42.1375|-72.6050||257 Hampden St|Chicopee|MA|01013|(413) 735-3127||||es
+o16811726957177|Light of Restoration Ministries|42.2069|-72.6108||98 Suffolk St|Holyoke|MA|01040|(413) 540-9805
+o169158840036947|Tabernaculo Cristiano Misionero|42.1095|-72.5697||25 Terrence St|Springfield|MA|01109|(413) 736-2890|http://www.asociacioncristiana.com/
+o170350379917820|Divine Faith Ministries Inc.|42.1042|-72.5457||455 Island Pond Rd|Springfield|MA|01118|(413) 433-9608
+o171223143641006|Mother Elouise Franklin Church|42.1947|-72.6092||629 S Summer St|Holyoke|MA|01040
+o171599355886925|St Paul's Lutheran Church|42.6069|-72.5864|lutheran|23 Long Ave|Greenfield|MA|01301|(413) 773-5242|http://www.stpaulslutheran.com/
+o172370939805974|Iglesia Centro De La Familia Cristiana|42.0932|-72.5686||10 Dickinson St|Springfield|MA|01108|(413) 310-2683||||es
+o173757353468312|Glow Church|42.1158|-72.4837||2306 Wilbraham Rd|Springfield|MA|01129|(413) 433-3473
+o173974813842340|Our Lady Of The Cross Parish Church|42.2112|-72.6051|catholic|15 Maple St|Holyoke|MA|01040|(413) 532-5661|http://www.ourladyofthecross.com/
+o17407021623940|Westmoreland United Church|42.9616|-72.4423||9 S Village Common|Westmoreland|NH|03467|(603) 399-4880|http://www.westmorelandunitedchurch.org/
+o175410761671757|Love &Grace Church|42.1517|-72.5846||918 Front St|Chicopee|MA|01020|(508) 450-2850
+o175606106560655|Movimiento Misionero Mundial|42.1857|-72.6098|pentecostal|680 Chicopee St #2|Chicopee|MA|01013|(413) 538-7239|https://mmmchicopee.com/
+o176139928554211|The Christian Cathedral|42.1052|-72.5625||205 Eastern Ave|Springfield|MA|01109|(800) 459-0991|https://www.thechristiancathedral.org
+o177052342000743|Reign Fire Church|42.1593|-72.5092||1060 Worcester St|Springfield|MA|01151|(413) 271-7235|https://www.bravehearted413.com/
+o17906774237590|Holy Ghost Temple Church|42.0033|-72.5915||723 Enfield St|Enfield|CT|06082|(860) 745-5066|http://hcpchurchpncc.tripod.com
+o179149965775436|Halifax Union Society|42.7697|-72.7446||44 Stowe Mountain Rd|West Halifax|VT|05358|(802) 368-2455
+o180663549082457|Our Lady of the Hills Parish|42.3728|-72.6973|catholic|173 Main St|Haydenville|MA|01039|(413) 268-7212|http://www.olothhaydenville.org/
+o18239082630601|Church of Christ|42.0755|-72.0365|churchofchrist|6 Dupaul St|Southbridge|MA|01550|(508) 764-4314|http://www.allaboutchrist.net/
+o182425880517708|East Longmeadow United Methodist Church|42.0564|-72.5016|methodist|215 Somers Rd|East Longmeadow|MA|01028|(413) 525-7416|http://www.elumc.org/
+o182798059712611|Gospel Power Church|42.0945|-72.5728|pentecostal|393 Maple St #2|Springfield|MA|01105|(413) 557-8376
+o183281064452132|Grace United Church|42.2130|-72.6201||474 Pleasant St|Holyoke|MA|01040
+o183354604926324|La Iglesia De Dios Inc.|42.1129|-72.5612||9 Andrew St|Springfield|MA|01109|(413) 433-2249||||es
+o183687133517379|Indian Orchard Sda Church|42.1597|-72.5054|adventist|105 Main St|Indian Orchard|MA|01151
+o184405939197558|Colrain Community Church|42.6486|-72.7152|nondenom|306 Main Rd|Colrain|MA|01340|(413) 624-3808|http://www.colrain-ma.gov
+o185460359515469|George Whitefield United Methodist Church|42.2340|-72.1452|methodist|33 W Main St|West Brookfield|MA|01585|(508) 867-5978|http://www.georgewhitefieldumc.weebly.com/
+o185604821044916|Iglesia Betel Casa De Restauración & Adoración|42.1053|-72.5796||140 High St|Springfield|MA|01105|||||es
+o185635400006028|Franciscan Missionary Sisters of Assisi|42.2313|-72.6299||1039 Northampton St|Holyoke|MA|01040|(413) 532-8156|https://sfmaus.org/contact
+o186157164981111|Lighthouse Christian Church|42.0825|-72.6468||522 Springfield St|Feeding Hills|MA|01030|(413) 821-0937|http://www.LighthouseMA.com/
+o186864387554642|St. Joseph's Church (Springfield, Massachusetts)|42.0978|-72.5878|||Springfield|MA
+o187088009009487|Living Hope Church|42.0332|-72.7855||267 College Hwy|Southwick|MA|01077|(413) 569-1882
+o187416682387450|Christ Life Fellowship|42.2303|-72.5846||15 Lincoln Ave|South Hadley|MA|01075|(413) 533-6300|http://Christlifefellowship.org/
+o187966671060005|Sacred Heart Church|42.2005|-72.6156|catholic|435 Maple St|Holyoke|MA|01040|(413) 532-2182|http://www.diospringfield.org
+o188338404167531|Saint Marys Church|42.2134|-72.1009|||Brookfield|MA|01506|(508) 867-3188
+o189340034608259|Bible Baptist Church|42.3069|-72.6748|baptist|722 Florence Rd|Florence|MA|01062|(413) 586-2290|http://www.bbchurch.org/
+o190163474320443|Greenfield Russian Evangelical Baptist Church|42.6240|-72.5749|baptist|805 Bernardston Rd|Greenfield|MA|01301|(413) 552-1920
+o190246712508433|Iglesia Apostólica Cristiana de Bethsaida|42.1943|-72.6304||1985 Northampton St|Holyoke|MA|01040|(413) 533-2878|http://montedesantidad.org/|||es
+o190851894330889|Covenant Church|42.5787|-72.4945||19 Bridge St|Montague|MA|01349|(413) 659-3430|https://www.covenantchurchmf.org/
+o191105221938859|Grace Union Church|42.1524|-72.4216||10 Chapel St|Wilbraham|MA|01095|(413) 596-4397|http://www.graceunionchurch.org/
+o19123581308497|Cogic Family Services|42.1015|-72.5659|pentecostal|35 Alden St|Springfield|MA|01109|(413) 736-1310
+o191318326360993|Our Lady of the Blessed Sacrament|42.1380|-72.7307|catholic|127 Holyoke Rd|Westfield|MA|01085|(413) 562-3450|http://www.diospringfield.org/subdomain/olbs/bsschedule.html
+o192370323833517|Iglesia El León De Judá Ruge Amós 3:8 Inc.|42.1946|-72.6263||504 South St|Holyoke|MA|01040|||||es
+o192429713564195|First Congregational Church-Ucc|42.9438|-72.2753|ucc|15 Washington Ave|Keene|NH|03431|(603) 756-4075
+o192834949262416|Keene Seventh-day Adventist Church|42.8747|-72.2260|adventist|42 Forbush Ln|Swanzey|NH|03446|(603) 358-3332|http://keene22.adventistchurchconnect.org/
+o192910446563828|Iglesia De Dios Pentecostal|42.1567|-72.5039|pentecostal|149 Berkshire St|Springfield|MA|01151|(802) 989-6202||||es
+o194859126072517|LifeStream Church|42.0698|-72.4521||216 Allen St|Hampden|MA|01036|(413) 566-1501|https://pushpay.com/g/lifestream
+o195442652265725|St Johns Church|42.0647|-72.6144||823 Main St|Agawam|MA|01001|(413) 786-8105|http://www.stjohnagawam.org
+o195480392634114|Iglesia Pentecostal Sol De Justica|42.2059|-72.6131|pentecostal|193 Elm St|Holyoke|MA|01040|(413) 219-7586||||es
+o195680835713488|The Freedom House of God Church|42.1077|-72.5709||563 Union St|Springfield|MA|01109|(413) 734-0273|https://charityadvantage.com/inActive.html
+o196646879427732|Tumaini Community Church|42.0955|-72.5816|nondenom|700 Main St|Springfield|MA|01105|(413) 304-2344
+o197225855112217|Vox Church Springfield MA|42.1028|-72.5932||150 Bridge St|Springfield|MA|01103||https://Voxchurch.org
+o197522949688668|Legacy Church|42.1880|-72.6069||780 Chicopee St|Chicopee|MA|01013|(413) 536-3800|http://legacychurchofficial.com/
+o198221528612931|Old First Church|42.1005|-72.5881||Court Square|Springfield|MA|01103|(413) 737-1411
+o198935722089692|Restoration Worship Center|42.1119|-72.5747||30 Bowdoin St|Springfield|MA|01109|(413) 209-8188|https://rwcchurch.com/contact
+o198972974201607|Mountain View Baptist Church|42.1830|-72.6810|baptist|310 Apremont Hwy|Holyoke|MA|01040|(413) 532-0381|http://www.mvbcholyoke.com/
+o199270868466792|Friendship Baptist Church|42.1122|-72.6009|baptist|68 Church St|Springfield|MA|01107|(413) 734-1373|http://www.abc-usa.org/
+o199328426139663|Casa del Padre City Church|42.1344|-72.5241||16 Arnold Ave|Springfield|MA|01119|(413) 507-4749
+o199901438030388|Forgiven Heart Fellowship Church|42.5940|-72.6060||163 Wells St|Greenfield|MA|01301
+o200408961393252|United Congregational Church|42.5049|-72.6969|ucc|44 Whately Rd|Conway|MA|01341|(413) 369-2502|http://uccofconway.org/
+o20084090520250|Vineyard Christian Church 11:00 AM Sunday Service|42.7662|-72.0368|nondenom|9 Mountain Rd|Rindge|NH|03461|(603) 899-9700|http://nhvineyardchristian.com/
+o203925744238069|Saint Elizabeth Ann Seton Parish|42.3325|-72.6686||87 Beacon St|Florence|MA|01062|(413) 586-1111|https://saintelizabethannseton.net
+o203939628104407|Healing Grace Ministries|42.8361|-72.5654||580 Canal St|Brattleboro|VT|05301|(802) 855-7055|http://www.healinggraceministries.org/
+o206263623888641|St Jospeh's Rectory|42.7858|-72.4895||35 Brattleboro Rd|Hinsdale|NH|03451|(603) 336-5414
+o206546840015061|First Congregational Church|42.9366|-72.5718|ucc|1535 Middle Rd|Dummerston|VT|05301|(802) 257-0544|http://www.dummerstonchurch.org/
+o207835187758421|Primera Iglesia Hispana,Asambleas de Dios Amherst, MA|42.3753|-72.5163|pentecostal|165 Main St|Amherst|MA|01002|(413) 259-1639||||es
+o208437653454903|Pope John Paul Ii Church|42.0765|-72.0353|catholic|374 Main St|Southbridge|MA|01550
+o208538531834876|First Baptist Church|42.1190|-72.6378|baptist|337 Piper Rd|West Springfield|MA|01089|(413) 737-3753|http://www.fbcws.com
+o208738736107840|First Church Of Deerfield|42.5053|-72.5992||110 N Hillside Rd|South Deerfield|MA|01373|(413) 773-5323|https://www.firstchurchofdeerfield.org
+o209458778201819|ViewPoint Christian Church|42.0905|-72.0003||26 Ellis Rd|Southbridge|MA|01550|(508) 764-2219|http://viewpointchristianchurch.org/
+o210007300306642|St Patrick's Church|42.2155|-72.5971|catholic|30 Main St|South Hadley|MA|01075|(413) 532-2850|https://saintpatrick.cc/
+o210383562826314|Living Waters Assembly of God|42.6086|-72.5985|pentecostal|450 Davis St|Greenfield|MA|01301|(413) 773-9506
+o210864363327728|St. Patrick's Rectory|42.0947|-72.3130|catholic|22 Green St|Monson|MA|01057|(413) 267-3622|http://www.stpatrickmonson.org/
+o210896552076803|God's Way Ministries|42.1455|-72.6044||156 Springfield St|Chicopee|MA|01013|(413) 592-7000
+o21177731779007|Christ United Methodist Church|42.3049|-72.6659|methodist|271 Rocky Hill Rd|Florence|MA|01062|(413) 584-5935|https://www.xumc.org
+o212128023710599|Moldovian Baptist Church|42.0970|-72.6352|baptist|66 Bridge St|Agawam|MA|01001|(413) 218-1558
+o212438119829133|Ludlow Christian Fellowship|42.1619|-72.4681||485 East St|Ludlow|MA|01056|(413) 348-6487
+o212936632782567|Whole Truth Temple|42.1128|-72.5505||8 Norfolk St|Springfield|MA|01109|(413) 796-8000
+o215605046205931|Worthington Congregational Church|42.3992|-72.9375|ucc|159 Huntington Rd|Worthington|MA|01098|(413) 238-7793
+o216760669997253|St. Bernard Church Keene NH|42.9625|-72.3086|catholic||Keene|NH
+o216816670864459|Gill Church|42.6415|-72.4993||6 Center Rd|Gill|MA|01354|(413) 768-9543|https://gillchurch.net/
+o217312403983700|Champion Of Christ Church International|42.0832|-72.6185||270 Main St|Agawam|MA|01001|(413) 221-6223|https://www.tiktok.com/@esupen7
+o218319495001670|Admissão Longmeadow|42.1913|-72.6010||317 Westwood Ave|East Longmeadow|MA|01028|(203) 360-0364
+o219139267579416|Atmik jeevan Church|42.0621|-72.5306||317 Westwood Ave|East Longmeadow|MA|01028|(413) 777-5045
+o219433140008199|New Life Assembly of God Church|42.3843|-72.0992|pentecostal|60 Main St|Barre|MA|01074|(978) 355-6407|http://www.newlifebarre.org/
+o219518638277303|Glorious Gospel Church|42.1094|-72.5717||627 State St|Springfield|MA|01109|(413) 785-1891|http://ggclife.com
+o219739322566717|Monson United Methodist Church|42.0982|-72.3140|methodist|162 Main St|Monson|MA|01057|(413) 267-3798|http://www.umcmg.org/
+o220019637375160|Fare-Thee-Well Wholeness Center|42.2823|-72.8217||153 Pond Brook Rd|Huntington|MA|01050|(413) 667-3600|https://faretheewellwholeness.com/
+o221597402454531|All Souls Church|42.5875|-72.5989||399 Main St|Greenfield|MA|01301|(413) 773-5018|http://www.uugreenfield.org/
+o221841706282241|Fresh Anointing Ministries Church of God in Christ|42.1349|-72.5677|pentecostal|961 St James Ave|Springfield|MA|01104|(413) 426-3912
+o222018967121645|Heart of God Ministries|42.2920|-72.6776||131 Sheltons Loop|Crossett|AR|71635|(870) 364-7314|http://hgmhamburg.org/
+o222078572193298|Iglesia el sion|42.1119|-72.6025||17 Morgan St|Springfield|MA|01107|(413) 737-2040|http://www.iglesiaelsiloe.org|||es
+o222630751845372|Grace Slavic Pentecostal Church|42.1860|-72.6087|pentecostal|5 Meadow St|Chicopee|MA|01013|(413) 533-4035
+o223200227703347|Jubilee Family Outreach Center|42.1552|-72.6565||670 Prospect Ave|West Springfield|MA|01089|(413) 734-8848|https://linktr.ee/jubileefamilyoc
+o223407147590702|Celestial Praise Church of God|42.1125|-72.5524|pentecostal|321 Wilbraham Rd|Springfield|MA|01109|(413) 783-4763|http://www.celestialpraisecog.org/
+o22376744310571|Faith Community Chapel|42.1618|-72.4683||485 East St|Ludlow|MA|01056|(413) 583-7875|http://www.faithcommunitychapel.org/
+o223818660690615|Sacred Heart Of Jesus Parish|42.2679|-72.6601|catholic|34 Franklin St|Easthampton|MA|01027|(413) 527-9036|http://www.sacredhearteasthampton.org
+o224594149802698|Winchester Assembly Of God|42.7747|-72.3850|pentecostal|23 Elm St|Winchester|NH|03470|(603) 239-4095
+o224647573545962|Greenfield Alliance Church|42.6050|-72.6030||385 Chapman St|Greenfield|MA|01301|(413) 773-8798|http://www.greenfieldcma.net
+o225802122673849|Fuentes De Salvacion|42.1231|-72.5842||739 Liberty St|Springfield|MA|01104|(413) 736-1685
+o22635045099|Commuity Bible Church|42.6984|-72.4540|nondenom|105 Main St|Northfield|MA|01360|(413) 498-4404|http://www.cbcnorthfield.com/
+o226352051495478|Valley Life Assembly of God|42.4833|-72.6054|pentecostal|113 N Main St|South Deerfield|MA|01373|(413) 397-3797
+o226657510140227|Ministerio: El Mundo Bajo Las Alas Del Espiritu.|42.0744|-72.0274||37 Crystal St|Southbridge|MA|01550|(508) 909-6310|https://facebook.com/www.m.emblade.com
+o227987119753430|Valley Brook Community Church|42.0105|-72.8426|nondenom|160 Granville Rd|Granby|CT|06060|(860) 844-0001|http://www.valleybrook.cc/
+o228076593329435|Holy Cross Church|42.5592|-72.0403|catholic|17-99 Lake Ave|Templeton|MA|01468|(978) 632-2121|https://www.holycrossparishet.org/for-youth.html
+o228853555246154|Holy Grounds Coffee House|42.1075|-72.5775||455 State St|Springfield|MA|01105|(413) 301-0918|http://redemptiongate.org
+o230560840963170|Kingdom Business Realistic|42.2598|-72.2407||58 Main St|Ware|MA|01082|(413) 967-3335|http://www.kb-rm.org
+o232732765202343|The National Spiritual Alliance|42.5571|-72.5151||2 Montague Ave|Montague|MA|01347|(413) 367-0138|http://spiritualallianceusa.org
+o234331287292835|2nd Iglesia Pentecostal Alpha & Omega|42.5869|-72.5972|pentecostal|463 Main St|Greenfield|MA|01301|(413) 772-2905||||es
+o234800647680692|Our Lady of Peace Church|42.6045|-72.5580|catholic|90 7th St|Turners Falls|MA|01376|(413) 863-2585|http://ourladyofpeacetf.org/
+o236020628747802|The White Church of Blandford|42.1819|-72.9289||4 North St|Blandford|MA|01008|(413) 848-0108|http://www.thewhitechurch.org
+o236092910228405|Charlemont Federated Church|42.6281|-72.8688||175 Main St|Charlemont|MA|01339|(413) 339-4294|http://www.charlemontforum.org/
+o236991723102084|Sovereign Grace Church|42.1445|-72.5616||60 Bowles Park|Springfield|MA|01104|(413) 781-0332|http://www.sgcspringfield.org/
+o237169893377666|Christ United Methodist Chirch|42.0272|-72.7850|methodist|222 College Hwy|Southwick|MA|01077|(413) 569-5206|http://www.christchurchsouthwick.org
+o237867582427134|Grace Christian Fellowship|42.7722|-72.3913||81 Ashuelot St|Winchester|NH|03470|(603) 239-7441|http://www.gcfnh.org/
+o239685813856293|Crossroads Ministries|42.1377|-72.6003||40 Newbury St|Chicopee|MA|01013|(413) 336-5844|http://crossroadsupc.org/
+o239697328073209|Emmanuel Protestant Episcopal Church|42.9080|-72.0625|episcopal||Dublin|NH|03444|(603) 563-8328|https://www.emmanuelchurchdublin.org/
+o239900172818003|Centro Cristiano Nacion de Jesus|42.0836|-72.5721||124 Sumner Ave|Springfield|MA|01108|(413) 386-4304|http://www.weareccnj.com/
+o240200324713485|Iglesia Rescatando Las Ovejas Perdidas|42.1988|-72.6053||550 S East St|Holyoke|MA|01040||https://www.buenasnuevashosting.com|||es
+o241155562106851|Faith Lutheran Church|42.5732|-72.0069|lutheran|1 Church St|Gardner|MA|01440|(978) 632-1602
+o241441452209590|Agape Global Mission|42.1211|-72.7522||11 Washington St|Westfield|MA|01085|(413) 204-9336
+o241820879907695|Iglesia Bethsaida Inc.|42.1479|-72.6081||238 Exchange St|Chicopee|MA|01013|||||es
+o241884520751285|Iglesia Adventista Faro de Esperanza Chicopee|42.1480|-72.6026|adventist|374 Front St|Chicopee|MA|01013|(862) 247-7012||||es
+o24337942841680|First Congregational Church|42.4662|-72.5798|ucc|91 S Main St|Sunderland|MA|01375|(413) 665-7987|http://scc1717.wordpress.com/
+o24385525047835|St Stanislaus Rectory|42.2122|-72.2391|catholic|2270 Main St|West Warren|MA|01092|(413) 436-5110|https://ststanislauswestwarrenmass.org/
+o244542658030604|St Anthony of Padua Social Center|42.1811|-72.6135|catholic|56 St Anthony St|Chicopee|MA|01013|(413) 538-9859
+o244940826993491|Pilgrim Baptist Church|42.2504|-72.0953|baptist|W Brookfield Rd|North Brookfield|MA|01535|(508) 867-8012|http://www.pilgrimbaptistchurch.net/
+o244962716301311|Iglesia El Evangelio de Cristo Ministerio Dios es Bueno|42.1155|-72.5676||253 Bay St|Springfield|MA|01109|(413) 693-4346|https://www.paypal.me/elevangeliodecristo|||es
+o246088008819711|Holy Redeemer Cathedral|42.1160|-72.5989||38 Prospect St|Springfield|MA|01107|(413) 746-5569|http://www.hrcadultchoir.org
+o246511413358179|Trinity Episcopal Church|42.2600|-72.2373|episcopal|Park & Pleasant St|Ware|MA|01082|(413) 967-6100|http://www.trinityware.org/
+o247186438530755|Jaffrey Bible Church|42.8112|-72.0108|nondenom|133 Turnpike Rd|Jaffrey|NH|03452|(603) 532-6931|http://jbcyouthgroup.com/
+o247232582971186|St Philip's Episcopal Church|42.2692|-72.6729|episcopal|128 Main St|Easthampton|MA|01027|(413) 527-0862|http://www.stphilipseasthampton.org/
+o247672986341893|Grace Lutheran Church|42.1072|-72.6513|lutheran|1552 Westfield St Rear|West Springfield|MA|01089|(413) 734-9268|http://gracelutheranonline.com/
+o247967634670752|Our Lady of Rosary|42.1145|-72.5898|catholic|28 Underwood St|Springfield|MA|01104||http://www.ladyoftherosary.org
+o248422690125639|Redeeming Grace Ministries|42.8340|-72.1558||335 Monadnock St|Troy|NH|03465|(603) 499-3554|http://www.redeeminggracenh.com/
+o249770533470924|Calvary Baptist church|42.6041|-72.5566|baptist|143 7th St|Montague|MA|01376|(413) 863-9083
+o249868611670303|Westhampton Congregational United Church of Christ|42.3045|-72.7752|ucc|1 Tob Hill Rd|Westhampton|MA|01027|(413) 527-4204|https://westhamptonchurchucc.org/
+o250204704431193|Christ the King Catholic Church|42.1640|-72.4819|catholic|41 Warsaw Ave|Ludlow|MA|01056|(413) 583-2630|http://www.diospringfield.org/parishes/index.html
+o250212560727913|Jacksonville Community Church|42.7955|-72.8214|nondenom||Jacksonville|VT|05342|(802) 368-7626
+o251649679279994|Our Savior's Lutheran Church|42.2285|-72.5703|lutheran|319 Granby Rd|South Hadley|MA|01075|(413) 533-1925|http://www.oursaviorssouthhadley.org/
+o252522918540721|Emmanuel Orthodox Church|42.2137|-72.1919|orthodox|25 Winthrop Ter|Warren|MA|01083|(413) 436-5582|http://www.eochurch.org
+o252759764858282|Parish of the Holy Spirit, Keene NH|42.9298|-72.2784|catholic|173 Main St|Keene|NH|03431|(603) 352-3525|http://swnhcatholics.com/
+o253210596759244|Abundant Grace Fellowship Church|42.9416|-72.2861||50 Woodburn St|Keene|NH|03431|(802) 384-3993|https://tithe.ly/give
+o25322000415061|Mission Street Congregational Church|42.5790|-72.0033|ucc|15 Mission St|Gardner|MA|01440|(978) 632-4415|http://www.missionstreetchurch.org
+o253391741103270|Our Lady of the Elm's|42.1414|-72.6014|catholic|12 Fairview Ave|Chicopee|MA|01013|(413) 594-7787|http://elms.edu
+o254105825214065|Notre Dame Rectory|42.2725|-72.6679||35 Pleasant St|Easthampton|MA|01027|(413) 529-0517
+o254368011058153|First Baptist Church|42.6720|-72.7196|baptist|81 Foundry Village Rd|Colrain|MA|01340|(413) 624-8886|https://firstbaptistlapeer.org
+o254678586828161|Pioneer Valley Baptist Church|42.0949|-72.7548|baptist|265 Ponders Hollow Rd|Westfield|MA|01085|(413) 562-3376|http://www.pvbcma.com/
+o254793005113570|Family Church US|42.1600|-72.4796||123 Hubbard St|Ludlow|MA|01056|(413) 777-6017
+o254866678226893|Haitian Baptist Community of Springfield|42.1082|-72.5734|baptist|33 Oak St|Springfield|MA|01109|(617) 404-2664
+o255546337217357|Springfield Apostolic International Church|42.0932|-72.5575|pentecostal|322 Orange St|Springfield|MA|01108|(413) 301-7029|http://www.theapostolicchurch.org/
+o256261275001193|St. Anthony Catholic Church (Maronite Rite)|42.1022|-72.5463|catholic|375 Island Pond Rd|Springfield|MA|01118|(413) 732-0589|http://www.saintanthonyschurch.org/
+o256316401378133|Macedonia church of God in Christ|42.1097|-72.4848|pentecostal|215 Tinkham Rd|Springfield|MA|01129|(413) 734-4736
+o258067336264949|Iglesia Casa Adoradora En Espiritu Y Verdad|42.1544|-72.5848||155 Grove St|Chicopee|MA|01020|(413) 222-5743||||es
+o258238342496493|Restoration City Church|42.1431|-72.4934||1500 Boston Rd|Springfield|MA|01129|(413) 209-8456|https://myrestorationcity.com/
+o258350067836309|Deliverance Center Ministries COGIC|42.1294|-72.6006|pentecostal|336 Springfield St|Springfield|MA|01107|(413) 209-8715|http://www.dcmcogic.org/
+o258430392712640|Tri-Parish Community Church|42.3170|-72.1262|nondenom|3 Oakham Rd|New Braintree|MA|01531|(508) 867-3306
+o259009415252832|Putney Friends Meeting|42.9781|-72.5202|quaker|17 Bellows Falls Rd|Putney|VT|05346|(802) 387-0737|http://putneyfriendsmeeting.org/
+o259081988864519|Temple of Praise|42.0995|-72.5609||433 Eastern Ave|Springfield|MA|01109|(413) 731-5225|https://temple-of-praise-ma.hub.biz
+o259083217717114|Church Fountain Salvation|42.1856|-72.6099||676 Chicopee St|Chicopee|MA|01013|(413) 540-9495
+o259227819140539|Second Baptist Church|42.2399|-72.5567|baptist|589 Granby Rd|South Hadley|MA|01075|(413) 536-0626|http://www.sbcsouthhadley.com/
+o259282185293709|Christ Embassy Springfield, MA|42.1724|-72.5796||500 Memorial Dr|Chicopee|MA|01020|(413) 462-9992|https://christembassy.org/
+o259590703631926|Salvation Army Corps Worship and Service Center|42.9331|-72.2757|salvation|15 Roxbury Plaza|Keene|NH|03431|(603) 352-0607|http://nne.salvationarmy.org/keene
+o259683094574846|The Redeemed Christian Church of God|42.0930|-72.5749|pentecostal|156 Mill St|Springfield|MA|01108|(413) 372-4381|http://www.rccgspringfieldma.org/
+o259712136104137|Our Lady Of The Valley Parish|42.2675|-72.6654|catholic|33 Adams St|Easthampton|MA|01027|(413) 527-9778|http://www.youtube.com/@olveasthampton.org
+o26085132965217|Catholic Communications|42.1056|-72.5855|catholic|65 Elliot St|Springfield|MA|01105|(413) 452-0645|http://www.iobserve.org/
+o262584377514309|Cornerstone Baptist Church|42.8401|-72.2688|baptist|125 Goodell Ave|Swanzey|NH|03446|(603) 357-1229|http://www.cbc-nh.org/
+o262613092193485|Church of God|42.0838|-72.0430|pentecostal|132 Mill St #1|Southbridge|MA|01550|(774) 402-8777|https://www.churchofgod.org/
+o26263132838858|Grace Church of Christ|42.1293|-72.6006|churchofchrist|336 Springfield St|Springfield|MA|01107|(413) 531-9237|http://www.church-of-christ.org
+o262941610592878|Laikos International Church - Springfield|42.0936|-72.5823||851 E Columbus Ave|Springfield|MA|01105|(508) 615-9127|http://www.daghewardmills.org/
+o263448539547330|Greenfield Baptist Church|42.5878|-72.6042|baptist|138 Main St|Greenfield|MA|01301|(413) 376-4516|http://www.greenfieldbaptistchurch.net/
+o263905020320715|Holy Cross Church|42.0954|-72.5395|catholic|221 Plumtree Rd|Springfield|MA|01118|(413) 783-4111|https://www.holycrossparish.org/
+o264823361867182|Monadnock Bible Baptist Church|42.7774|-72.0317|baptist|210 S Woodbound Rd|Rindge|NH|03461|(603) 899-6679|http://monadnockbaptist.org/
+o265363110046544|Blessed Sacrament Catholic Church|42.1186|-72.6063|catholic|40 Waverly St|Springfield|MA|01107|(413) 736-0076|http://www.blessedsacramentholyoke.org/PARISH.htm
+o265668707312632|Mansion Celestial Pentecostal CLA|42.1129|-72.5613|pentecostal|9 Andrew St|Springfield|MA|01109|(413) 314-2041
+o26637760071200|Iglesia Pentecostal Fuente de Liberacion|42.1313|-72.5749|pentecostal|1115 Carew St|Springfield|MA|01104|(413) 348-9099||||es
+o266463888244535|Gardner Memorial AME Zion Church|42.1184|-72.5652|methodist|368 Bay St|Springfield|MA|01109|(413) 732-0401
+o268537420836005|St. Anne and St. Patrick Parish (Fiskdale MA)|42.1174|-72.1146|catholic|16 Church St|Fiskdale|MA|01518|(508) 347-7338|http://Stannestpatrickparish.com/
+o269328439329959|Evangel Assembly|42.1389|-72.4681||348 Stony Hill Rd|Wilbraham|MA|01095|(413) 599-1729|http://evangelassembly.org/
+o269486732932392|Mmm Iglesia Cristiana Pentecostés|42.1405|-72.5586|pentecostal|605 Page Blvd|Springfield|MA|01104|(413) 563-7009||||es
+o269953888956856|St Cecilia Parish Rectory|42.1510|-72.4254||7 Maple St|Wilbraham|MA|01095|(413) 596-5442|http://www.saintceciliawilbraham.org
+o270048433066264|Windham Community Chapel|42.9174|-72.5367||850 US-5|Dummerston|VT|05301|(802) 254-8872|http://www.wcc-info.org/
+o270716716674112|Source Of Life Church|42.0998|-72.6054||802 Main St|West Springfield|MA|01089|(413) 949-6671|https://sourceoflifechurch.business.site
+o270906910783238|Brattleboro Church of Christ|42.8510|-72.5781|churchofchrist|303 Western Ave|Brattleboro|VT|05301|(802) 254-6906
+o27119452006767|Monadnock Covenant Church|42.9234|-72.3122||90 Base Hill Rd|Keene|NH|03431|(603) 352-6816|https://linktr.ee/mcckeene
+o271209308293335|Shiloh Church|42.1277|-72.5356|pentecostal|91 Jasper St|Springfield|MA|01109|(413) 734-9300
+o271540915775210|Whately Congregational Church|42.4380|-72.6348|ucc|177 Chestnut Plain Rd|Whately|MA|01093|(413) 665-3537|http://whately.com/
+o274345892199483|Fyre House Church|42.2597|-72.5746||S Hadley|South Hadley|MA|01075||http://www.fyrehouse.church/
+o275065922009033|Next Generation Christian Center|42.1204|-72.5815||605 Liberty St|Springfield|MA|01104|(413) 285-7098|http://ngteam.org
+o275536509295273|New Life Fellowship United Pentecostal Church|42.0941|-72.5368|pentecostal|80 Arvilla St|Springfield|MA|01118|(413) 265-5586|http://www.nlfupc.org/
+o275829624949362|Templo Pentecoste Rescatando La Oveja Perdida Inc.|42.1002|-72.6059|pentecostal|758 Main St|West Springfield|MA|01089|(413) 304-2126||||es
+o276697417597707|Cornerstone Church|42.0546|-72.4928||15 Kibbe Rd|East Longmeadow|MA|01028|(413) 525-8802|http://www.cornerstonechurchma.com/
+o278753937020604|Greenfield Salvation Army|42.5901|-72.6034|salvation|72 Chapman St|Greenfield|MA|01301|(413) 773-3154|http://www.salvationarmyusa.org
+o279008736400095|Lakeview Church|42.1474|-72.5105||2071 Page Blvd|Springfield|MA|01151|(413) 732-0008|http://www.golakeview.org/
+o279336377610871|Iglesia Cristiana Herederos de Cristo|42.2040|-72.6031||85 Main St|Holyoke|MA|01040|(413) 532-1035||||es
+o280410077080814|Morning Star Baptist Church|42.2159|-72.5983|baptist|11 N Main St|South Hadley|MA|01075|(413) 534-5673|http://morningstarcbc.org
+o280574809425632|Orange United Methodist Church|42.5870|-72.3098|methodist|104 S Main St|Orange|MA|01364|(978) 544-3086|http://www.orangemassumc.org/
+o280811069467834|Beautiful Feet Ministries|42.0909|-72.5541||282 White St B|Springfield|MA|01108|(413) 896-7822|http://www.beautifulfeetministries.org/
+o28158482132528|New Creation Discipleship Ministries|42.1374|-72.5148||893 Boston Rd|Springfield|MA|01119|(413) 783-2231|http://newcreationchildcare.org
+o28250371679100|Petersham Congregational Church|42.4911|-72.1857|ucc|21 N Main St|Petersham|MA|01366|(978) 724-8808
+o28516959261253|Crossover Church|42.0929|-72.5071||1602 Allen St|Springfield|MA|01118|(413) 731-8087|http://www.crossoverspringfield.church/
+o29780970780116|Iglesia Pentecostal La Hermosa|42.2103|-72.6114|pentecostal|93 Pine St|Holyoke|MA|01040|(413) 536-8702|https://templo-pentacosta-la-hermosa-incorporated.hub.biz/|||es
+o30102428556001|Iglesia Bautista la Nueva Jerusalen|42.1204|-72.6150|baptist|134 Abbe Ave|Springfield|MA|01107|(413) 734-6023|https://www.sbc.net/|||es
+o3021804019021|Iglesia De Dios|42.1900|-72.6021|pentecostal|16 Bolduc Ln|Chicopee|MA|01013|(413) 533-9895|https://www.churchofgod.org/|||es
+o30485424234207|Vernon Union Church|42.7618|-72.5105||2631 Fort Bridgman Rd|Vernon|VT|05354|(802) 257-8523|http://vucvt.org
+o31120937226973|St. Christopher's Parish|42.1207|-72.1989|catholic|20 Sturbridge Rd|Brimfield|MA|01010|(413) 245-7274|http://www.stpatstchris.org/
+o31527704150334|Church of Redemption|42.0953|-72.6339||50 Maple St|Agawam|MA|01001|(413) 304-2313|http://churchor.com/
+o31962611837509|Holy Ghost Temple Church|42.1495|-72.6325||30 Massasoit Ave|West Springfield|MA|01089|(413) 781-3754|https://holy-ghost-temple-church.hub.biz
+o32885318693122|Movement Pentecostal Church|42.0750|-72.0345|pentecostal|56 Strand Pl|Southbridge|MA|01550|(508) 764-1954
+o33236646279548|Iglesia De Dios Pentecostes|42.0876|-72.5661|pentecostal|318 Belmont Ave|Springfield|MA|01108|(413) 328-0878||||es
+o35172108472141|Granville Federated Church|42.0661|-72.8609||16 Granby Rd|Granville|MA|01034|(413) 357-8583|https://calendar.google.com/calendar/embed
+o35991703081407|First Congregational Church|42.3936|-72.7307|ucc|4 N Main St|Williamsburg|MA|01096|(413) 268-7557|http://www.burgychurch.org
+o36313314079935|First Congregational Church of Southampton UCC|42.2290|-72.7303|ucc|212 College Hwy|Southampton|MA|01073|(413) 527-1173|http://www.shcong.org/
+o41403046527719|Iglesias Cristianas Rey de mi Vida|42.1079|-72.6231||214 Elm St|West Springfield|MA|01089|(413) 552-6037|http://icreydemivida.com/
+o42175991404223|First Baptist Readsboro|42.7720|-72.9480|baptist|7030 Main St|Readsboro|VT|05350|(802) 423-7530
+o42700885928766|St Thomas Parish Center|42.1617|-72.3291|catholic|1076 Thorndike St|Palmer|MA|01069|(413) 283-5091|https://st-thomas-rectory.hub.biz
+o42993282611319|Iglesia Ccob:Ccob Church|42.1581|-72.5833||84 Main St|Chicopee|MA|01020|(413) 328-8587||||es
+o44335755143973|Iglesia De Dios El Sinai|42.1068|-72.5738||74 Oak St|Springfield|MA|01109|(413) 746-9397|http://www.pcg.org|||es
+o46658008219248|RCCG Rise Church Amherst|42.3407|-72.5197||460 West St|Amherst|MA|01002|(413) 345-2840|http://www.risechurchamherst.org/
+o48328597524427|Iglesia Sanando Al Herido|42.0749|-72.0340||293 Main St|Southbridge|MA|01550|(475) 655-6723|http://www.radiosanandoalherido.net|||es
+o51965698066056|ROChurch|42.1190|-72.6377||337 Piper Rd|West Springfield|MA|01089|(413) 737-3573|http://redoakchurch.org/
+o51994783059515|Kingdom Bridge Church|42.0908|-72.0229||487 Worcester St|Southbridge|MA|01550|(413) 246-9934
+o52080421648817|Pioneer Valley Baptist Chapel|42.1473|-72.6097|baptist|56 Perkins St|Chicopee|MA|01013|(413) 219-8399|https://pioneervalleybaptistchapel2.cloversites.com/
+o52518081534048|St. Mark's Episcopal Church|42.0719|-72.5008|episcopal|1 Porter Rd|East Longmeadow|MA|01028|(413) 525-6341|http://www.stmarksma.org/
+o52645208971289|Calvary Baptist Church|42.2542|-72.6953|baptist|413 Main St|Easthampton|MA|01027|(413) 527-6252|http://www.cbceasthampton.com/
+o52765283922325|Solid Rock Church of God In Christ|42.1540|-72.5011|pentecostal|176 Pinevale St|Indian Orchard|MA|01151|(413) 273-5900
+o52921082780156|Glory House Church|42.0937|-72.5854|||Springfield|MA||(413) 750-8790
+o53586622410219|Iglesia De Dios Evangelica|42.2071|-72.6108||104 Suffolk St|Holyoke|MA|01040|(413) 777-0800||||es
+o53847460394186|Community Bible Church|42.6276|-72.8752|nondenom|108 Main St|Charlemont|MA|01339|(413) 339-4488|http://www.communitybible.com
+o55714285541241|Iglesia Pentecostal Dios Es Bueno|42.1552|-72.4882|pentecostal|26 Parker St|Indian Orchard|MA|01151|(413) 693-8194||||es
+o55912637344355|Divine Mercy Parish|42.1854|-72.3489|catholic|2267 Main St|Three Rivers|MA|01080|(413) 283-6030|https://www.churchofdivinemercy.org/
+o56587396785843|United Temple COGIC|42.1039|-72.5710|pentecostal|191 Walnut St|Springfield|MA|01105|(413) 747-0758|http://www.unitedway.org
+o56782110193303|Holy Cross Polish Nat'l Catholic Church|42.2569|-72.2354|catholic|61 Maple St|Ware|MA|01082|(413) 967-3782|https://pncc.org
+o56901858885666|Newday Church|42.0938|-72.5852||1000 W Columbus Ave|Springfield|MA|01105||http://www.newdaychurch.cc
+o56934969226414|Crossway Christian Church|42.1834|-72.3557||2230 Main St|Three Rivers|MA|01080|(413) 283-6557|http://thecrossway.org/
+o57409821711247|First Congregational Church of Chester|42.2860|-72.9210|ucc|334 Skyline Trl|Chester|MA|01011|(413) 667-5265|http://www.uccwebsites.net/
+o57510627574689|International Faith Outreach Ministry|42.0981|-72.5993||45 New Bridge St|West Springfield|MA|01089|(413) 733-6529
+o58634928106749|West Cummington Congregational Church|42.4915|-72.9668|ucc|27 W Main St|Cummington|MA|01026|(413) 634-2100|http://www.westcummingtonchurch.org/
+o58943718568285|Southwick Congregational Church|42.0551|-72.7691|ucc|488 College Hwy|Southwick|MA|01077|(413) 569-6362
+o59792967543401|WellSpring Church|42.1007|-72.5889||50 Elm St|Springfield|MA|01103|(413) 219-3058|http://www.wellspringchurch.org/
+o59844992795818|Pentecost International Worship Center - Springfield|42.1389|-72.5242|pentecostal|187 Stuart St|Springfield|MA|01119|(401) 829-0861
+o60655712802033|House of Refuge International|42.2129|-72.5695||292 New Ludlow Rd|Chicopee|MA|01020|(413) 437-8600|https://house-of-ma.cls.co/
+o60737559116492|Christian Faith Baptist Church|42.1125|-72.5752|baptist|54 Bowdoin St|Springfield|MA|01109|(413) 734-0942|http://www.churchfinder.com/.../ma/springfield/christian-hill-baptist-church
+o63019771467134|Ministries of Love and Hope|42.0022|-72.6005||75 Church St|Enfield|CT|06082|(860) 745-5092|http://minofloveandhope.com/
+o63028075588882|CML Iglesias|42.1052|-72.5623||54 Suffolk St|Holyoke|MA|01040|(413) 463-9003|http://www.cmliglesia.com/
+o63293055744369|Greater Love Church of God|42.1141|-72.6139|pentecostal|65 Newland St|Springfield|MA|01107|(413) 788-6540
+o63540103221295|Upper Room Christian Fellowship|42.2125|-72.2377||18 Central St|Warren|MA|01083|(413) 436-7559
+o64348266014340|Cornerstone Christian Church|42.2796|-72.9824||1 Middlefield Rd|Chester|MA|01011|(413) 354-7832|http://www.thechurchonthecorner.com
+o64439872008468|Iglesia Pentecostal Alpha & Omega|42.5865|-72.6111|pentecostal|21 Mohawk Trail|Greenfield|MA|01301|(413) 824-4365|http://facebook.com/|||es
+o65372861492656|St. Adalbert Church|42.0024|-72.5961|catholic|90 Alden Ave|Enfield|CT|06082|(860) 745-1787
+o65567603811553|New Life Calvary Baptist Church|42.1144|-72.5282|baptist|981 Wilbraham Rd|Springfield|MA|01109|(413) 796-1600
+o6560125720075|Sovereign Grace Chapel Ma|42.0770|-72.0369||449 Main St|Southbridge|MA|01550|(508) 892-1023|http://sovereigngracema.org
+o66223736822803|St. John's Congregational Church|42.1085|-72.5681|ucc|45 Hancock St|Springfield|MA|01109|(413) 734-2283|http://www.mysjcc.org/
+o66504458375818|Iglesia Pentecostal Labranza De Dios|42.1961|-72.6098|pentecostal|297 Clemente St|Holyoke|MA|01040|||||es
+o67184267452361|Crosslight Gospel Church|42.1074|-72.6867||2611 Westfield St|West Springfield|MA|01089|(413) 301-7355|http://crosslightgospelchurch.placeweb.site
+o67605938356217|Healing Word Ministries|42.1393|-72.5261||700 Berkshire Ave|Springfield|MA|01109|(855) 890-4325|http://Healing-word.org/
+o67646290633355|Holland Church|42.0659|-72.1621||11 Sturbridge Rd|Holland|MA|01521|(413) 245-9926|http://www.hollandchurch.com
+o67707793946024|St. John the Baptist|42.2263|-72.0601|baptist|131 Blaine Ave|East Brookfield|MA|01515|(508) 867-3738|http://www.worcesterdiocese.org
+o68125648064678|St. Mark CME Church|42.1130|-72.5536||64 Dresden St|Springfield|MA|01109|(413) 733-3355
+o68943698992431|Holyoke Spanish Sda Church|42.2075|-72.6120|adventist|140 Suffolk St|Holyoke|MA|01040|(413) 534-1120|https://holyokespanishma.adventistchurch.org
+o70839269676204|Sacred Heart Church|42.1123|-72.5951|catholic|395 Chestnut St|Springfield|MA|01104|(413) 732-3721|http://www.diospringfield.org
+o71595501096485|RCCG City of Light Belchertown|42.2909|-72.4092||39 Federal St|Belchertown|MA|01007|(413) 800-4444
+o72329278720110|MERCYhouse|42.3830|-72.5203||365 N Pleasant St|Amherst|MA|01002|(413) 200-8036|http://www.knowmercy.org
+o73054149511566|St James Rectory|42.4746|-72.6041||29 Sugarloaf St|Deerfield|MA|01342|(413) 665-4535
+o73136436521083|Greater Harvest Church Of God In Christ|42.1248|-72.5381|pentecostal|64 Boston Rd|Springfield|MA|01109|(413) 455-1107
+o73138876185687|Mission Covenant Church|42.5866|-72.3117||53 Pleasant St|Orange|MA|01364|(978) 544-2803
+o74771426883054|Iglesia Seguidores De Cristo|42.0876|-72.5661||318 Belmont Ave|Springfield|MA|01108|(413) 363-9036|http://IglesiaSDC.com/|||es
+o75436373571538|First Central Bible Church|42.1571|-72.5814|nondenom|50 Broadway St|Chicopee|MA|01020|(413) 592-5353|http://www.firstcentral.church/
+o7657359537899|Annunciation Church|42.3323|-72.6683|catholic|85 Beacon St|Northampton|MA|01062|(413) 584-7310
+o76980406467200|Redeeming the Times Ministries NDC|42.0675|-72.6166||760 Main St|Agawam|MA|01001|(413) 285-7732|http://www.rttministries.org/
+o78444188845804|All Nations Church|42.0882|-72.5773||70 Leete St|Springfield|MA|01108|(413) 736-9775|https://share.google/3eY2llZltpKmNG0B2
+o8043471915285|Covenant Evangelical Church|42.4067|-72.1121||611 South St|Barre|MA|01005|(978) 355-8843|http://www.barre.church/contact-us/
+o80638468878583|Centro De Adoración Familiar|42.0874|-72.6407||324 Springfield St|Agawam|MA|01001|(413) 886-9211|https://youtu.be/LNEtXpRUm68
+o80937670544615|Liberty Baptist Church LBC|42.1603|-72.3317|baptist|17 Highland St|Palmer|MA|01069|(413) 668-7041|http://lbc7.com/
+o81838651404513|Mission Church Ministries|42.1120|-72.5755||20 Bowdoin Terrace #22|Springfield|MA|01109|(413) 858-8111|http://www.missionchurchministries.org/
+o82854678026441|Iglesias Pentecostal Church De Dios Vivo|42.0763|-72.0377|pentecostal|125 Marcy St|Southbridge|MA|01550|(774) 289-1356||||es
+o83262958025841|Community Church of Westfield|42.1241|-72.7483|nondenom|170 Elm St|Westfield|MA|01085|(413) 889-3880|http://www.communitychurchwestfield.org/
+o83381420315165|Plumtree Church|42.1033|-72.5183||915 Plumtree Rd|Springfield|MA|01119|(413) 782-5212|http://www.youtube.com/@eccspringfield7615/streams
+o83498884146358|South Deerfield Congregational Church|42.4790|-72.6070|ucc|71 N Main St|Deerfield|MA|01373|(413) 665-3130|http://www.sodeerfieldcongregational.churchonline.net
+o84155252715830|West Springfield United Methodist Church|42.1251|-72.6520|methodist|800 Amostown Rd|West Springfield|MA|01089|(413) 788-0304|http://www.westspringfieldumc.org/
+o84270120425236|Iglesia De Dios Incorporada|42.1985|-72.6087|pentecostal|427 Main St|Holyoke|MA|01040|(413) 221-6087||||es
+o84325221284522|Sacred Heart Parish, Greenfield|42.5849|-72.6009|catholic||Greenfield|MA|||http://pl.wikipedia.org/wiki/Parafia_Naj%5Bwi%19tszego_Serca_Pana_Jezusa_w_Greenfield
+o85796876576510|Our Lady of Grace|42.3734|-72.5998|catholic|11 School St|Hatfield|MA|01038|(413) 247-9079|http://ourladyofgrace2.placeweb.site
+o86769312974821|Shri Ram Chandra Mission|42.4527|-72.5648||267 Amherst Rd|Sunderland|MA|01375|(413) 665-8080|http://www.sahajmarg.org
+o87060377923526|Calvary's Love Church|42.0858|-72.5634||19 Oakland St|Springfield|MA|01108|(413) 733-5300|http://calvaryslove.net/
+o89345322449805|Christian Hope Ministry|42.1045|-72.5939||1657 Main St|Springfield|MA|01103|(413) 737-1515
+o89615047996446|The Chapel|42.6866|-72.0445||286 Central St|Winchendon|MA|01475|(978) 297-1493|http://www.bbchapel.net/
+o89641671516764|Advent Christian Church|42.7278|-72.4657||4554 Fort Bridgman Rd|Vernon|VT|05354|(802) 257-2341|http://adventchristianchurch.com/
+o90596299466099|Second Baptist Church|42.1599|-72.3291|baptist|1050 Thorndike St|Palmer|MA|01069|(413) 283-3097|https://secondbaptist.org
+o91979108405051|Shelburne Falls Seventh-day Adventist Church|42.6032|-72.7417|adventist|2 Ashfield St|Buckland|MA|01370|(413) 625-2489|http://www.adventist.org
+o94265694012628|New Mercies Church of God In Christ|42.1394|-72.5416|pentecostal|185 Industry Ave|Springfield|MA|01104|(413) 426-3692
+o94714361080666|Cathedral in the Night|42.3193|-72.6313||129 Main St|Northampton|MA|01060||http://cathedralinthenight.org/
+o95257143565025|Erving Evangelical Church|42.5999|-72.3996||4 E Main St|Erving|MA|01344|(413) 834-0664
+o9734074853198|Wilmington Baptist Church|42.8681|-72.8714|baptist|Wilmington Baptist Church|Wilmington|VT|05363|(802) 780-0505|https://wilmingtonvtbaptist.com/
+o97573419545293|Mary Mother of Hope Church|42.1444|-72.5523|catholic|840 Page Blvd|Springfield|MA|01104|(413) 739-0456|https://www.mmohspringfield.org/
+o97908384978154|Agape Moldovian Baptist Church|42.6053|-72.5835|baptist|43 Silver St|Greenfield|MA|01301|(413) 475-2331|http://moldovianchurch.org/
+o98127471023559|Church of Christ|42.6038|-72.6111|churchofchrist|341 Conway St|Greenfield|MA|01301|(413) 772-0500|http://www.church-of-christ.org
+o9866630532332|St Aloysius Catholic Church|42.3124|-72.2024|catholic|64 Church St|Hardwick|MA|01031|(413) 477-6493|http://staloysiusstaugustine.com/
+r12245891|Most Holy Redeemer Catholic Church|42.3428|-72.5936|catholic|120 Russell Street|Hadley|MA|01035|(413) 584-1326|http://mhrhadley.org/
+r16007822|Keene Church of the Nazarene|42.9502|-72.3207|nazarene|55 Maple Avenue|Keene|NH|03431|(603) 357-5100|https://www.keenenaz.org/|Su 10:00
+r2836283|Athol Congregational Church|42.5886|-72.2162|ucc|1225 Chestnut St|Athol|MA|01331|(978) 249-6202|http://atholcongregational.com/
 r2847077|United Congregational Church|42.2049|-72.6105|ucc|300 Appleton Street|Holyoke|MA|01040|(413) 532-1483|https://www.uccholyoke.org/
 w1016025063|The Apostolic Church of Enfield|42.0240|-72.5428|pentecostal|1 Shaker Hill Road|Enfield|CT|06082|(860) 749-6678|https://www.the-apostolics.net
-w1016025149|First Baptist Church of Enfield|42.0234|-72.5609|baptist|253 Brainard Road|Enfield|CT|06082
+w1016025149|First Baptist Church of Enfield|42.0234|-72.5609|baptist|253 Brainard Road|Enfield|CT|06082|(860) 745-0158|http://www.fbcenfield.org/
 w1040424266|Our Lady of Fatima Catholic Church|42.8660|-72.8629|catholic|96 East Main Street|Wilmington|VT|05363|(802) 464-7329|https://ourladyfatima.vermontcatholic.org/
-w1040424267|Wilmington Congregational Church|42.8676|-72.8701|ucc|13 East Main Street|Wilmington|VT|05363
+w1040424267|Wilmington Congregational Church|42.8676|-72.8701|ucc|13 East Main Street|Wilmington|VT|05363|(802) 464-2736
 w1040424268|Wilimngton Baptist Church|42.8689|-72.8705|baptist|8 North Main Street|Wilmington|VT|05363
 w1047287193|Church of Christ|42.8511|-72.5781|nondenom|303 Western Avenue|Brattleboro|VT
-w1184079987|United Church of Christ|42.9346|-72.2788|ucc|23 Central Square|Keene|NH|03431
+w1184079987|United Church of Christ|42.9346|-72.2788|ucc|23 Central Square|Keene|NH|03431|(603) 352-4136|http://www.ucckeene.org/
 w118855960|First Church of Christ, Congregational|42.1006|-72.5892|churchofchrist||Springfield|MA
 w118861635|Saint Michael's Cathedral|42.1043|-72.5848|catholic|254 State Street|Springfield|MA|01103|(413) 739-0456|https://www.diospringfield.org/
 w118861660|Christ Church Cathedral|42.1034|-72.5859|episcopal|35 Chestnut Street|Springfield|MA|01103|(413) 736-2742|http://www.cccspfld.org/
 w1206764091|Trinity Lutheran Church|42.9538|-72.3187|lutheran|100 Maple Avenue|Keene|NH|03431|(603) 352-4446|https://www.trinitylutherankeene.org/
-w120909276|Abbey Chapel|42.2568|-72.5755|||South Hadley|MA
-w122140568|St. Mary's Parish|42.1254|-72.7454|catholic|86 Mechanic Street|Westfield|MA|01085
-w1255169059|Christ Church|42.8157|-72.5745|||Guilford|VT
-w1263521951|Saint Michaels Episcopal Church|42.8598|-72.5579|episcopal|16 Bradley Avenue|Brattleboro|VT
-w1263524463|Rivertown Church|42.8460|-72.5643|pentecostal|28 Birge Street|Brattleboro|VT
-w1316463089|St. James Episcopal Church|42.9333|-72.2801|episcopal||Keene|NH
-w1316463103|Saint George Greek Orthodox Church|42.9330|-72.2808|orthodox|70 West Street|Keene|NH||(603) 352-6424|https://www.stgeorgekeene.nh.goarch.org/
+w120909276|Abbey Chapel|42.2568|-72.5755||50 College St|South Hadley|MA|01075||https://www.mtholyoke.edu/facilities/abbeychapel
+w122140568|St. Mary's Parish|42.1254|-72.7454|catholic|86 Mechanic Street|Westfield|MA|01085|(413) 562-5477|http://www.saintmarymosj.com/
+w1255169059|Christ Church|42.8157|-72.5745||Melendy Hill Rd and|Guilford|VT|05301|(802) 257-2636
+w1263521951|Saint Michaels Episcopal Church|42.8598|-72.5579|episcopal|16 Bradley Avenue|Brattleboro|VT|05301|(802) 254-6048|http://www.stmichaelsvermont.org/
+w1263524463|Rivertown Church|42.8460|-72.5643|pentecostal|28 Birge Street|Brattleboro|VT|05301||http://www.rivertownchurch.org/contact-us
+w1316463089|St. James Episcopal Church|42.9333|-72.2801|episcopal|44 West St|Keene|NH|03431|(603) 352-1019|http://www.stjameskeene.com/
+w1316463103|Saint George Greek Orthodox Church|42.9330|-72.2808|orthodox|70 West Street|Keene|NH|03431|(603) 352-6424|https://www.stgeorgekeene.nh.goarch.org/
 w1317655468|United Parish of Winchendon|42.6804|-72.0483|methodist||Winchendon|MA
-w1326100538|United Church of Jaffrey|42.8166|-72.0263|||Jaffrey|NH
+w1326100538|United Church of Jaffrey|42.8166|-72.0263||54 Main St|Jaffrey|NH|03452|(603) 532-7047|http://www.unitedchurchofjaffrey.org/
 w1430047349|St. Patrick Chapel|42.2098|-72.6084||215 Hampden Street|Holyoke|MA
-w150064526|College Church|42.3206|-72.6232||58 Pomeroy Terrace|Northampton|MA|01060|(413) 586-0057
+w150064526|College Church|42.3206|-72.6232||58 Pomeroy Terrace|Northampton|MA|01060|(413) 586-0057|http://www.thecollegechurch.org/
 w151677626|Seventh Day Adventist Church|42.3364|-72.6732|adventist|35 North Main Street|Florence|MA|01062
-w1526014158|Trinitarian Congregational Church|42.8240|-72.1819|ucc||Troy|NH
-w1570967809|The Community Church of West Swanzey|42.8701|-72.3245|nondenom||Swanzey|NH
+w1526014158|Trinitarian Congregational Church|42.8240|-72.1819|ucc|11 S Main St|Troy|NH|03465|(603) 242-7800|http://trinitariancongregationalchurch.org/
+w1570967809|The Community Church of West Swanzey|42.8701|-72.3245|nondenom|7 Homestead Ave|Swanzey|NH|03446|(603) 352-6034|http://archive.org
 w181381906|The Salvation Army|42.9328|-72.2758|nondenom||Keene|NH
 w181382040|Elm City Church|42.9327|-72.2754|other|76 Railroad Street|Keene|NH|03431|(603) 903-9856|https://www.elmcitychurch.com/|Su 09:00,10:30
-w196501331|Saint Johns Episcopal Church|42.5258|-72.7898|episcopal|6 South Street|Ashfield|MA
-w196749620|Leyden United Methodist Church|42.7012|-72.6314|methodist|15 West Leyden Road|Leyden|MA||(413) 774-6441|https://leydenumc.weebly.com/
+w196501331|Saint Johns Episcopal Church|42.5258|-72.7898|episcopal|6 South Street|Ashfield|MA|01330|(413) 628-4402|http://www.stjohnsashfield.org/
+w196749620|Leyden United Methodist Church|42.7012|-72.6314|methodist|15 West Leyden Road|Leyden|MA|01337|(413) 774-6441|https://leydenumc.weebly.com/
 w196819230|Saint Bernards Church|42.9293|-72.2782|||Keene|NH
-w207132876|St Brigid's Church|42.3777|-72.5206|catholic|122 North Pleasant Street|Amherst|MA
+w207132876|St Brigid's Church|42.3777|-72.5206|catholic|122 North Pleasant Street|Amherst|MA|01002|(413) 256-6181|https://saintbrigidsamherst.org/
 w211802948|Hope Pentecostal Church|42.0606|-72.6565|pentecostal|176 Garden Street|Feeding Hills|MA||(413) 781-7178|http://russianchurchhope.org/
-w211805825|Hope Community Church|42.0613|-72.6781|nondenom|152 South Westfield Street|Feeding Hills|MA|||https://www.hopecommunity.cc/|Su 10:00 open "english", Su 13:00 open "español"|w
+w211805825|Hope Community Church|42.0613|-72.6781|nondenom|152 South Westfield Street|Feeding Hills|MA|01030|(413) 786-2445|https://www.hopecommunity.cc/|Su 10:00 open "english", Su 13:00 open "español"|w
 w211807049|Grace Baptist Church|42.0363|-72.6852|baptist|475 Pine Street|Feeding Hills|MA
-w211841835|Our Lady Immaculate Church|42.5937|-72.2249|catholic|192 School Street|Athol|MA
-w211841986|North Quabbin Bible Church|42.6272|-72.2254|nondenom|1314 West Royalston Road|Athol|MA
-w211965245|St. Francis Assisi Parish|42.3862|-72.0922||380;398 Vernon Avenue|South Barre|MA
+w211841835|Our Lady Immaculate Church|42.5937|-72.2249|catholic|192 School Street|Athol|MA|01331|(978) 249-2738|http://www.parishesonline.com/find/our-lady-immaculate-church
+w211841986|North Quabbin Bible Church|42.6272|-72.2254|nondenom|1314 West Royalston Road|Athol|MA|01331|(978) 249-7369
+w211965245|St. Francis Assisi Parish|42.3862|-72.0922|catholic|380;398 Vernon Avenue|South Barre|MA|01005|(978) 355-2228|https://www.saintfrancisofassisiparish.com/
 w211966408|Saint Josephs Church|42.4214|-72.1044||29 South Street|Barre|MA
-w211966419|Grace Reformation Bible Church|42.4231|-72.1044|nondenom|2 Exchange Street|Barre|MA
-w211966536|Barre Congregational Church|42.4241|-72.1064|ucc||Barre|MA
-w211992430|St. Francis Catholic Church|42.2764|-72.3960|catholic|24 Jabish Street|Belchertown|MA
+w211966419|Grace Reformation Bible Church|42.4231|-72.1044|nondenom|2 Exchange Street|Barre|MA|01005|(508) 603-9333|https://gracereformation.net/
+w211966536|Barre Congregational Church|42.4241|-72.1064|ucc|30 Park St|Barre|MA|01005|(978) 355-4041|http://www.barrechurch.com/
+w211992430|St. Francis Catholic Church|42.2764|-72.3960|catholic|24 Jabish Street|Belchertown|MA|01007|(413) 323-6272|http://www.StFrancisBelchertown.com/
 w211992829|Christ Life Fellowship Church|42.2773|-72.3988||9 Everett Avenue|Belchertown|MA
-w211993257|Belchertown United Church of Christ|42.2786|-72.4012|ucc|18 Park Street|Belchertown|MA|01007
-w211993697|Hope United Methodist Church|42.2783|-72.4025|methodist|31 Main Street|Belchertown|MA
-w212001428|Dwight Chapel|42.3293|-72.4508||885 Federal Street|Belchertown|MA
-w212002710|Christ Community Church|42.3489|-72.4688|nondenom|1255 Federal Street|Amherst|MA||||Su 10:00 "worship"
-w212030945|United Church of Bernardston|42.6712|-72.5487||58 Church Street|Bernardston|MA
-w212116941|First Congregational Church of Blandford|42.1797|-72.9258|ucc||Blandford|MA
-w212515934|Chester Baptist Church|42.2803|-72.9831|baptist|14 Middlefield Road|Chester|MA|||https://chesterbaptistchurch.org/
-w212521388|Lifepoint Church|42.2146|-72.5586||603 New Ludlow Road|Holyoke|MA
-w212526994|St. Anne Church|42.2078|-72.5693||499 Britton Street|Holyoke|MA
-w212532319|Faith United Methodist Church|42.2058|-72.5779|methodist|191 Montcalm Street|Holyoke|MA
-w212536212|Church of Christ|42.1674|-72.5848|churchofchrist|284 Montgomery Street|Chicopee|MA
-w212541171|Saint Stanislaus Church|42.1476|-72.5951|catholic|570 Front Street|Chicopee|MA
+w211993257|Belchertown United Church of Christ|42.2786|-72.4012|ucc|18 Park Street|Belchertown|MA|01007|(413) 732-1121|http://belchertownucc.org
+w211993697|Hope United Methodist Church|42.2783|-72.4025|methodist|31 Main Street|Belchertown|MA|01007|(413) 323-7584|http://hopebelchertown.org/
+w212001428|Dwight Chapel|42.3293|-72.4508||885 Federal Street|Belchertown|MA|01007|(413) 253-0292|http://www.dwightchapel.org
+w212002710|Christ Community Church|42.3489|-72.4688|nondenom|1255 Federal Street|Amherst|MA|01007|(413) 253-0292|http://gracefortheway.org/|Su 10:00 "worship"
+w212030945|United Church of Bernardston|42.6712|-72.5487||58 Church Street|Bernardston|MA|01337|(413) 648-9306|http://www.unitedchurchofbernardston.org/
+w212116941|First Congregational Church of Blandford|42.1797|-72.9258|ucc|91 Main St|Blandford|MA|01008|(413) 848-2052|https://www.sweetlybroken.org/
+w212515934|Chester Baptist Church|42.2803|-72.9831|baptist|14 Middlefield Road|Chester|MA|01011|(413) 354-7743|https://chesterbaptistchurch.org/
+w212521388|Lifepoint Church|42.2146|-72.5586||603 New Ludlow Road|Holyoke|MA|01020|(413) 536-2775|http://ourlifepoint.org/
+w212526994|St. Anne Church|42.2078|-72.5693|catholic|499 Britton Street|Holyoke|MA|01020|(413) 532-7503|http://www.saintanne.us/
+w212532319|Faith United Methodist Church|42.2058|-72.5779|methodist|191 Montcalm Street|Holyoke|MA|01020|(413) 533-6093|https://www.chicopeeumc.org
+w212536212|Church of Christ|42.1674|-72.5848|churchofchrist|284 Montgomery Street|Chicopee|MA|01020|(413) 592-3050|http://gs-churchofchrist.org/
+w212541171|Saint Stanislaus Church|42.1476|-72.5951|catholic|570 Front Street|Chicopee|MA|01013|(413) 594-6669|https://ststansbasilica.org/
 w212546942|Grace Episcopal Church|42.1454|-72.6045|episcopal|154 Springfield Street|Chicopee|MA|01013|(413) 594-4017|http://www.graceepiscopalchicopee.com/
 w212547280|Christ's Community Church|42.1469|-72.6049|nondenom|103 Springfield Street|Chicopee|MA|01013|(413) 209-9446|http://christscommunitychurch-ucc.org/
-w212547451|Holy Name of Jesus (closed)|42.1443|-72.6052|||Chicopee|MA
-w212547610|Assumption Church|42.1466|-72.6059|catholic|97 Springfield Street|Chicopee|MA|01013
+w212547451|Holy Name of Jesus (closed)|42.1443|-72.6052||33 South St|Chicopee|MA|01013|(413) 594-8700|https://www.parishesonline.com/find/holy-name-of-jesus-church-01013
+w212547610|Assumption Church|42.1466|-72.6059|catholic|97 Springfield Street|Chicopee|MA|01013|(413) 331-0407|http://stmaryscheshire.com
 w212548566|Movimiento Iglesia Christiana Church|42.1473|-72.6099||56 Perkins Street|Chicopee|MA||||||es
-w212553894|The First Congregational Church|42.1669|-72.6236|ucc|306 Chicopee Street|Chicopee|MA||(413) 592-0396|http://www.ucc-chicopee.org/
+w212553894|The First Congregational Church|42.1669|-72.6236|ucc|306 Chicopee Street|Chicopee|MA|01013|(413) 592-0396|http://www.ucc-chicopee.org/
 w212580286|East Colrain Church|42.6979|-72.6662|||Colrain|MA
-w212592025|St. Mark's|42.5078|-72.7103||169 Delabarre Avenue|Conway|MA
-w212601615|First Church of Deerfield|42.5463|-72.6047||71 Old Main Street|Deerfield|MA
+w212592025|St. Mark's|42.5078|-72.7103|catholic|169 Delabarre Avenue|Conway|MA|01341|(413) 665-4535
+w212601615|First Church of Deerfield|42.5463|-72.6047||71 Old Main Street|Deerfield|MA|01342|(413) 773-5323|http://www.firstchurchofdeerfield.org/
 w212915718|Union Chapel|42.1843|-72.0334||730 Podunk Road|East Brookfield|MA
 w212949837|Christian Hope Assembly of God|42.0746|-72.5095|pentecostal|181 Elm Street|East Longmeadow|MA
-w212952295|Saint Michael's Catholic Church|42.0613|-72.5205|catholic|Maple Street|East Longmeadow|MA|||||w
-w212956391|St Paul The Apostle Catholic Church|42.0752|-72.5380|catholic|225 Dwight Road|East Longmeadow|MA||(413) 737-4422
+w212952295|Saint Michael's Catholic Church|42.0613|-72.5205|catholic|Maple Street|East Longmeadow|MA|01028|(413) 525-4253|http://www.stmichaelsel.org/||w
+w212956391|St Paul The Apostle Catholic Church|42.0752|-72.5380|catholic|225 Dwight Road|East Longmeadow|MA|01108|(413) 737-4422
 w213308967|Iglesia Cristiana Siquem Inc.|42.5790|-72.0034||15 Mission Street|Gardner|MA||||||es
-w213310929|Bethany Baptist Church|42.5887|-72.0140|baptist|72 Ryan Street|Gardner|MA|01440
-w213352775|Immaculate Heart of Mary Church|42.2585|-72.5154|catholic|256 State Street|Granby|MA
+w213310929|Bethany Baptist Church|42.5887|-72.0140|baptist|72 Ryan Street|Gardner|MA|01440|(978) 632-5097|http://www.bethanygardner.org/
+w213352775|Immaculate Heart of Mary Church|42.2585|-72.5154|catholic|256 State Street|Granby|MA|01033|(413) 467-9821|https://www.ihmparishgranby.org/
 w213370456|Blessed Sacrament Catholic Church|42.5969|-72.5963|catholic|221 Federal Street|Greenfield|MA|01301|(413) 219-2734|http://www.blessedsacramentgreenfieldma.org/
-w213384683|Wesley United Methodist Church|42.3745|-72.5500|methodist|98 North Maple Street|Hadley|MA||(413) 549-1550|https://wesleyfamily.org/
-w213390459|First Congregational Church of Hadley|42.3419|-72.5884|ucc|102 Middle Street|Hadley|MA|||http://firstchurchhadley.org/
-w213398286|Federated Community Church|42.0635|-72.4152|nondenom|594 Main Street|Hampden|MA|01036
-w213399365|Saint Mary's Catholic Church|42.0569|-72.4392|catholic|27 Somers Road|Hampden|MA|01036||https://stmaryshampden.org/
-w213423470|First Congregational Church|42.3704|-72.5973|ucc|41 Main Street|Hatfield|MA
-w213455250|Union Evangelical Church of Heath|42.6738|-72.8211||5 East Main Street|Charlemont|MA
-w213615870|Immaculate Conception Catholic Church|42.2053|-72.5952|catholic|54 North Summer Street|Holyoke|MA|01040
-w213616452|Iglesia Cristiana Pentecostal|42.2002|-72.6078|pentecostal||Holyoke|MA||||||es
-w213616468|Holy Trinity Greek Orthodox Church|42.1984|-72.6082|orthodox|410;412 Main Street|Holyoke|MA||(413) 533-9880|https://www.holytrinityholyoke.ma.goarch.org/
-w213616489|St. Jerome Church|42.2096|-72.6083||215 Hampden Street|Holyoke|MA
-w213616886|Church of God|42.2069|-72.6126|pentecostal|377 Appleton Street|Holyoke|MA
-w213616949|Centro de Restauracion Emanuel|42.2039|-72.6137||237 Chestnut Street|Holyoke|MA
-w213617383|Bethlehem Baptist Church|42.2020|-72.6164|baptist|304 Elm Street|Holyoke|MA
-w213617449|Saint Pauls Episcopal Church|42.2094|-72.6171|episcopal|485 Appleton Street|Holyoke|MA
-w213617944|Holy Cross Church|42.2104|-72.6186|||Holyoke|MA
-w213623236|First Lutheran Church|42.2014|-72.6302|lutheran|1810 Northampton Street|Holyoke|MA
-w213623484|Blessed Sacrament Church|42.1957|-72.6309|catholic|1945 Northampton Street|Holyoke|MA
-w213756420|North Leverett Baptist Church|42.5081|-72.4916|baptist|70 North Leverett Road|Montague Center|MA|||https://www.nlbcma.org/
-w213797536|First Church of Monson|42.1034|-72.3193||5 High Street|Monson|MA|||http://office12806.wixsite.com/mysite
-w213813337|Montgomery Community Church|42.2140|-72.8165|nondenom||Montgomery|MA
-w213979470|Russian Evangelical Baptist Church|42.1799|-72.7044|pentecostal|866 North Road|Westfield|MA|||https://wrebc.org/
-w213986951|Saint Peter and Saint Casimir Parish|42.1173|-72.7435|catholic|32 State Street|Westfield|MA|01085
-w213987308|St. Joseph's National Catholic Church|42.1199|-72.7451|catholic|75 Main Street|Westfield|MA
-w213988024|Holy Trinity Church|42.1270|-72.7463|catholic||Westfield|MA
-w213988039|New Life Church|42.1338|-72.7468|pentecostal|30 Montgomery Street|Westfield|MA
-w213988292|St. John's Lutheran Church|42.1170|-72.7475|lutheran|60 Broad Street|Westfield|MA||||Su 10:00; We 19:00
-w213988473|Central Baptist Church|42.1231|-72.7481|baptist|115 Elm Street|Westfield|MA
-w213988677|First Congregational Church of Westfield|42.1201|-72.7480|ucc|18 Broad Street|Westfield|MA
-w213989304|First United Methodist Church|42.1195|-72.7500|methodist|16 Court Street|Westfield|MA|01085
-w213989865|Episcopal Church of the Atonement|42.1197|-72.7516|episcopal|36 Court Street|Westfield|MA
-w213993238|Westfield Evangelical Free Church|42.0916|-72.7615||568 Southwick Road|Westfield|MA
-w213997653|Second Congregational Church|42.1290|-72.7911|ucc|487 Western Avenue|Westfield|MA
+w213384683|Wesley United Methodist Church|42.3745|-72.5500|methodist|98 North Maple Street|Hadley|MA|01035|(413) 549-1550|https://wesleyfamily.org/
+w213390459|First Congregational Church of Hadley|42.3419|-72.5884|ucc|102 Middle Street|Hadley|MA|01035|(413) 584-4117|http://firstchurchhadley.org/
+w213398286|Federated Community Church|42.0635|-72.4152|nondenom|594 Main Street|Hampden|MA|01036|(413) 566-3711|http://www.hampdenfederatedchurch.org/
+w213399365|Saint Mary's Catholic Church|42.0569|-72.4392|catholic|27 Somers Road|Hampden|MA|01036|(413) 566-8843|https://stmaryshampden.org/
+w213423470|First Congregational Church|42.3704|-72.5973|ucc|41 Main Street|Hatfield|MA|01038|(413) 247-9540|http://www.hatfieldchurch.org/
+w213455250|Union Evangelical Church of Heath|42.6738|-72.8211||5 East Main Street|Charlemont|MA|01346|(413) 337-4019|https://heathunionchurch.org/
+w213615870|Immaculate Conception Catholic Church|42.2053|-72.5952|catholic|54 North Summer Street|Holyoke|MA|01040|(413) 532-5784|http://www.icholyoke.com
+w213616452|Iglesia Cristiana Pentecostal|42.2002|-72.6078|pentecostal|96 Cabot St|Holyoke|MA|01040|(413) 785-1626||||es
+w213616468|Holy Trinity Greek Orthodox Church|42.1984|-72.6082|orthodox|410;412 Main Street|Holyoke|MA|01040|(413) 533-9880|https://www.holytrinityholyoke.ma.goarch.org/
+w213616489|St. Jerome Church|42.2096|-72.6083|catholic|215 Hampden Street|Holyoke|MA|01040|(413) 532-6381|http://stjeromeholyoke.org/
+w213616886|Church of God|42.2069|-72.6126|pentecostal|377 Appleton Street|Holyoke|MA|01040|(413) 533-6371
+w213616949|Centro de Restauracion Emanuel|42.2039|-72.6137||237 Chestnut Street|Holyoke|MA|01040|(413) 532-3980|https://centro-de-restauracion-emanuel-inc.hub.biz/
+w213617383|Bethlehem Baptist Church|42.2020|-72.6164|baptist|304 Elm Street|Holyoke|MA|01040|(413) 533-4590|http://www.abc-usa.org/
+w213617449|Saint Pauls Episcopal Church|42.2094|-72.6171|episcopal|485 Appleton Street|Holyoke|MA|01040|(413) 532-5060|http://www.stpaulsholyoke.org/
+w213617944|Holy Cross Church|42.2104|-72.6186|catholic|23 Sycamore St|Holyoke|MA|01040|(413) 532-5661|http://ourladyofthecross.com
+w213623236|First Lutheran Church|42.2014|-72.6302|lutheran|1810 Northampton Street|Holyoke|MA|01040|(413) 534-7071|http://firstcapecod.org
+w213623484|Blessed Sacrament Church|42.1957|-72.6309|catholic|1945 Northampton Street|Holyoke|MA|01040|(413) 532-0713|http://www.blessedsacramentholyoke.org/
+w213756420|North Leverett Baptist Church|42.5081|-72.4916|baptist|70 North Leverett Road|Montague Center|MA|01054|(413) 367-2619|https://www.nlbcma.org/
+w213797536|First Church of Monson|42.1034|-72.3193||5 High Street|Monson|MA|01057|(413) 267-3312|http://office12806.wixsite.com/mysite
+w213813337|Montgomery Community Church|42.2140|-72.8165|nondenom|161 Main Rd|Montgomery|MA|01085
+w213979470|Russian Evangelical Baptist Church|42.1799|-72.7044|pentecostal|866 North Road|Westfield|MA|01085|(413) 572-2748|https://wrebc.org/
+w213986951|Saint Peter and Saint Casimir Parish|42.1173|-72.7435|catholic|32 State Street|Westfield|MA|01085|(413) 568-5421|http://www.diospringfield.org
+w213987308|St. Joseph's National Catholic Church|42.1199|-72.7451|catholic|75 Main Street|Westfield|MA|01085|(413) 562-4403|https://www.stjosephsncc.org
+w213988024|Holy Trinity Church|42.1270|-72.7463|catholic|335 Elm St|Westfield|MA|01085|(413) 568-1506|http://www.salettekl.com/
+w213988039|New Life Church|42.1338|-72.7468|pentecostal|30 Montgomery Street|Westfield|MA|01085|(413) 562-1776|http://churchofgod.org/church_locator/churches.php
+w213988292|St. John's Lutheran Church|42.1170|-72.7475|lutheran|60 Broad Street|Westfield|MA|01085|(413) 568-1417||Su 10:00; We 19:00
+w213988473|Central Baptist Church|42.1231|-72.7481|baptist|115 Elm Street|Westfield|MA|01085|(413) 568-0429|http://www.centralbaptistchurchwestfield.com/
+w213988677|First Congregational Church of Westfield|42.1201|-72.7480|ucc|18 Broad Street|Westfield|MA|01085|(413) 568-2833|http://firstcongregationalchurchwestfieldma.org/
+w213989304|First United Methodist Church|42.1195|-72.7500|methodist|16 Court Street|Westfield|MA|01085|(413) 568-5818|http://www.fumc-westfield.org/
+w213989865|Episcopal Church of the Atonement|42.1197|-72.7516|episcopal|36 Court Street|Westfield|MA|01085|(413) 562-5461|http://www.atonementwestfield.org/
+w213993238|Westfield Evangelical Free Church|42.0916|-72.7615||568 Southwick Road|Westfield|MA|01085|(413) 562-1504|http://www.westfieldefc.com/
+w213997653|Second Congregational Church|42.1290|-72.7911|ucc|487 Western Avenue|Westfield|MA|01085|(413) 568-7557|http://www.secondchurchwestfield.org/
 w213997839|First Interfaith Center|42.1313|-72.7930|||Westfield|MA
 w214041774|Victory Temple Church of God in Christ|42.1007|-72.6128|pentecostal|521 Union Street|West Springfield|MA|01089|(413) 827-8088|https://www.victorycogic.org/
 w214042535|First Church, United Church of Christ|42.1067|-72.6195|ucc|20 Lathrop Street|West Springfield|MA|01089|(413) 739-6608|https://www.firstchurchws.org/
-w214046927|Emmanuel Baptist Church|42.1011|-72.6362|baptist|38 Front Street|West Springfield|MA
-w214050324|Bible Baptist Church|42.1311|-72.6473|baptist|575 Morgan Road|West Springfield|MA
-w214106075|Haydenville Congregational Church|42.3748|-72.7019|ucc|143 Main Street|Williamsburg|MA
-w214128082|Cornerstone Church|42.6311|-72.0067|pentecostal|122 Gardner Road|Gardner|MA
-w214130033|First Congregational Society|42.6622|-72.0417|ucc|10 Old Center|Winchendon|MA
-w214130930|Church of God|42.6812|-72.0469|pentecostal|30 Beech Street|Winchendon|MA
-w214131116|Immaculate Heart of Mary Church|42.6853|-72.0486|catholic|60 Spruce Street|Winchendon|MA
+w214046927|Emmanuel Baptist Church|42.1011|-72.6362|baptist|38 Front Street|West Springfield|MA|01089|(860) 621-6701|http://centralbaptistchurch.net/ministries/church-planting/churches/
+w214050324|Bible Baptist Church|42.1311|-72.6473|baptist|575 Morgan Road|West Springfield|MA|01089|(413) 733-0968|https://bible-baptist-church-ma-2.hub.biz
+w214106075|Haydenville Congregational Church|42.3748|-72.7019|ucc|143 Main Street|Williamsburg|MA|01039|(413) 268-9344|https://www.youtube.com/@haydenvillecongregationalc8830/streams
+w214128082|Cornerstone Church|42.6311|-72.0067|pentecostal|122 Gardner Road|Gardner|MA|01475|(978) 297-3125|http://www.cornerstoneag.net/
+w214130033|First Congregational Society|42.6622|-72.0417|ucc|10 Old Center|Winchendon|MA|01475
+w214130930|Church of God|42.6812|-72.0469|pentecostal|30 Beech Street|Winchendon|MA|01475|(978) 297-1274
+w214131116|Immaculate Heart of Mary Church|42.6853|-72.0486|catholic|60 Spruce Street|Winchendon|MA|01475|(978) 297-0280|http://www.immaculateheartofmary.net/
 w214352309|First Church in Ludlow|42.1918|-72.4604|ucc|859 Center Street|Ludlow|MA|01056|(413) 583-3339|http://ludlowfirst.com/
 w214353411|Our Lady of Fatima Church|42.1587|-72.4683|catholic|450 Winsor Street|Ludlow|MA
-w214353481|Saints Peter & Paul Ukrainian Catholic Church|42.1598|-72.4685|catholic|45 Newbury Street|Ludlow|MA|||https://www.facebook.com/StsPeterPaulUkrainianCatholicChurch/
-w214353611|Our Lady of Fatima Parish Center|42.1582|-72.4686|catholic|438 Winsor Street|Ludlow|MA
-w214356044|St. Elizabeth Parish|42.1599|-72.4771|catholic||Ludlow|MA
-w214356830|Saint Paul’s United Methodist Church|42.1603|-72.4798|methodist||Ludlow|MA
-w214356998|Saint Stephen Orthodox Church|42.1578|-72.4804|orthodox|44 Sewall Street|Ludlow|MA|||https://www.orthodoxspringfield.com/|Su 10:00
+w214353481|Saints Peter & Paul Ukrainian Catholic Church|42.1598|-72.4685|catholic|45 Newbury Street|Ludlow|MA|01056|(413) 583-2140|https://www.facebook.com/StsPeterPaulUkrainianCatholicChurch/
+w214353611|Our Lady of Fatima Parish Center|42.1582|-72.4686|catholic|438 Winsor Street|Ludlow|MA|01056|(413) 583-2312|http://www.ourladyoffatimaparish.org/
+w214356044|St. Elizabeth Parish|42.1599|-72.4771|catholic|191 Hubbard St|Ludlow|MA|01056|(413) 583-3467|http://www.stelizabethludlow.org/
+w214356830|Saint Paul’s United Methodist Church|42.1603|-72.4798|methodist|123 Hubbard St|Ludlow|MA|01056|(413) 583-5754
+w214356998|Saint Stephen Orthodox Church|42.1578|-72.4804|orthodox|44 Sewall Street|Ludlow|MA|01056|(413) 216-0550|https://www.orthodoxspringfield.com/|Su 10:00
 w214713337|New Braintree Congregational Church|42.3170|-72.1262|ucc|3 Oakham Road|North Brookfield|MA
-w214881414|Saint Joseph Parish|42.2730|-72.0841|catholic|296 North Main Street|North Brookfield|MA|||https://www.stjosephsnbma.org/
-w214884613|Northfield Baptist Church|42.6955|-72.4550|baptist|85 Main Street|Northfield|MA
-w214884669|Saint Patrick's Church|42.6955|-72.4563|catholic|82 Main Street|Northfield|MA
-w214930197|Oakham Congregational Church|42.3537|-72.0423|ucc|4 Coldbrook Road|Oakham|MA
+w214881414|Saint Joseph Parish|42.2730|-72.0841|catholic|296 North Main Street|North Brookfield|MA|01535|(508) 867-6811|https://www.stjosephsnbma.org/
+w214884613|Northfield Baptist Church|42.6955|-72.4550|baptist|85 Main Street|Northfield|MA|01360|(413) 498-2739|http://northfieldbaptist.org
+w214884669|Saint Patrick's Church|42.6955|-72.4563|catholic|82 Main Street|Northfield|MA|01360|(413) 498-2728|http://www.saintpatrickschurch.org
+w214930197|Oakham Congregational Church|42.3537|-72.0423|ucc|4 Coldbrook Road|Oakham|MA|01068|(508) 882-5537|http://www.oakhamchurch.org
 w214932136|Crossroads Church|42.5849|-72.2699||92 New Athol Road|Orange|MA
-w214969345|New Birth Christian Church|42.1907|-72.3317||4025 Church Street|Thorndike|MA
+w214969345|New Birth Christian Church|42.1907|-72.3317||4025 Church Street|Thorndike|MA|01079|(413) 283-4497|https://www.nbcpalmer.org/
 w215140878|Saint Andrews Episcopal Church|42.0616|-72.5785|episcopal|335 Longmeadow Street|Longmeadow|MA|01106|(413) 567-5901|https://st-andrews-longmeadow.org/
 w215141562|First Church of Christ|42.0502|-72.5816|churchofchrist|763 Longmeadow Street|Longmeadow|MA|01106|(413) 567-6287|https://www.firstchurchlongmeadow.org/
 w215680269|Orthodox Congregational Church|42.4913|-72.1859|orthodox|21 North Main Street|Petersham|MA
 w215680636|St. Peter's Church|42.4973|-72.1819||18 North Street|Petersham|MA
 w215882594|Second Congregational Church of South Royalston|42.6306|-72.1474|ucc|3 School Street|Athol|MA
-w215883358|First Congregational Church of Royalston|42.6759|-72.1882|ucc|15 On the Common|Royalston|MA|01368
-w215965950|Trinity Church|42.6052|-72.7333||17 Severance Street|Buckland|MA
-w216020823|Full Gospel Center|42.0906|-72.0001|pentecostal|26 Ellis Road|Southbridge|MA
+w215883358|First Congregational Church of Royalston|42.6759|-72.1882|ucc|15 On the Common|Royalston|MA|01368|(978) 249-3163
+w215965950|Trinity Church|42.6052|-72.7333||17 Severance Street|Buckland|MA|01370|(413) 625-2341|http://trinityshelburnefalls.org/
+w216020823|Full Gospel Center|42.0906|-72.0001|pentecostal|26 Ellis Road|Southbridge|MA|01550|(508) 764-2219|http://www.fullgospelcenter.com
 w216023084|Saint Nicholas Albanian Orthodox Church|42.0691|-72.0264|orthodox|126 Morris Street|Southbridge|MA|01550|(508) 764-6226|https://www.stnicholasma.org/|Su 10:00
-w216023784|Saint George Greek Orthodox Church|42.0770|-72.0299|orthodox|55 North Street|Southrbidge|MA||(774) 230-5572|https://stgeorge.ma.goarch.org/
-w216024151|Central Baptist Church|42.0750|-72.0329|baptist|256 Main Street|Southbridge|MA||(508) 764-6365
-w216024700|Elm Street Congregational Church|42.0731|-72.0345|ucc|61 Elm Street|Southbridge|MA|01550|(508) 764-8058
-w216025503|Saint Mary Church|42.0803|-72.0365|catholic|247 Hamilton Street|Southbridge|MA|||https://stjp2parish.org/
-w216025572|Notre Dame Catholic Church|42.0780|-72.0368|catholic|446 Main Street|Southbridge|MA|01550||https://stjp2parish.org/
-w216038317|Saint Theresa Church|42.2444|-72.5719||9 East Parkview Drive|South Hadley|MA
-w216049195|Falls Congregational Church|42.2159|-72.5984|ucc|11 North Main Street|South Hadley Falls|MA
-w216049234|United Methodist Church|42.2170|-72.5985|methodist|30 Carew Street|South Hadley Falls|MA
-w216062139|Our Lady of the Lake Church|42.0492|-72.7660|catholic|226 Sheep Pasture Road|Southwick|MA|01077|(413) 569-0161
-w216082046|Immaculate Conception Church|42.1550|-72.4870|catholic||Ludlow|MA|||https://indian-orchard-immaculate-conception.org/
-w216086994|St.Catherines of Sienna Church|42.1233|-72.4962|catholic|1001 Parker Street|Ludlow|MA|||https://stcatherinespringfield.org/
-w216107047|Our Lady of the Sacred Heart Church|42.1296|-72.5275|catholic||Springfield|MA
-w216118732|Cottage Hill Church|42.1435|-72.5418||315 Cottage Street|Chicopee|MA
-w216121765|Springfield First Korean Church of the Nazarene|42.1446|-72.5456|nazarene|212 Cottage Street|Chicopee|MA||||||ko
-w216122217|Bethesda Evangelical Lutheran Church|42.1042|-72.5457|lutheran||Springfield|MA
+w216023784|Saint George Greek Orthodox Church|42.0770|-72.0299|orthodox|55 North Street|Southrbidge|MA|01550|(774) 230-5572|https://stgeorge.ma.goarch.org/
+w216024151|Central Baptist Church|42.0750|-72.0329|baptist|256 Main Street|Southbridge|MA|01550|(508) 764-6365|http://www.cbcsouthbridge.org/
+w216024700|Elm Street Congregational Church|42.0731|-72.0345|ucc|61 Elm Street|Southbridge|MA|01550|(508) 764-8058|http://www.esccoffice.org
+w216025503|Saint Mary Church|42.0803|-72.0365|catholic|247 Hamilton Street|Southbridge|MA|01550|(508) 765-3701|https://stjp2parish.org/
+w216025572|Notre Dame Catholic Church|42.0780|-72.0368|catholic|446 Main Street|Southbridge|MA|01550|(508) 765-0601|https://stjp2parish.org/
+w216038317|Saint Theresa Church|42.2444|-72.5719|catholic|9 East Parkview Drive|South Hadley|MA|01075|(413) 532-3228|http://diospringfield.org/SUBDOMAIN/sttheresas/index.html
+w216049195|Falls Congregational Church|42.2159|-72.5984|ucc|11 North Main Street|South Hadley Falls|MA|01075|(413) 539-9373|https://www.sbc.net/
+w216049234|United Methodist Church|42.2170|-72.5985|methodist|30 Carew Street|South Hadley Falls|MA|01075|(413) 532-0500|http://thesteepleinthefalls.org
+w216062139|Our Lady of the Lake Church|42.0492|-72.7660|catholic|226 Sheep Pasture Road|Southwick|MA|01077|(413) 569-0161|http://ollsouthwick.org/
+w216082046|Immaculate Conception Church|42.1550|-72.4870|catholic|25 Parker St|Ludlow|MA|01151|(413) 543-3627|https://indian-orchard-immaculate-conception.org/
+w216086994|St.Catherines of Sienna Church|42.1233|-72.4962|catholic|1001 Parker Street|Ludlow|MA|01129|(413) 783-8619|https://stcatherinespringfield.org/
+w216107047|Our Lady of the Sacred Heart Church|42.1296|-72.5275|catholic|417 Boston Rd|Springfield|MA|01109|(413) 782-8042|http://www.olshspringfield.org
+w216118732|Cottage Hill Church|42.1435|-72.5418||315 Cottage Street|Chicopee|MA|01104|(413) 785-1891|https://cottagehillchurch.com
+w216121765|Springfield First Korean Church of the Nazarene|42.1446|-72.5456|nazarene|212 Cottage Street|Chicopee|MA|01104|(413) 781-2477|https://www.sfkc.cc/|||ko
+w216122217|Bethesda Evangelical Lutheran Church|42.1042|-72.5457|lutheran|455 Island Pond Rd|Springfield|MA|01118|(413) 733-4494|http://www.eastchurchspringfield.org
 w216128555|Saint Marys Church of Springfield|42.1445|-72.5525||830 Page Boulevard|Chicopee|MA
 w216140057|Saint Barnabas and All Saints Church|42.0858|-72.5633||17;19 Oakland Street|Springfield|MA
-w216149936|Alden Baptist Church|42.1095|-72.5709|baptist|649 State Street|McKnight|MA
-w216162046|Our Lady of Mount Carmel Church|42.0973|-72.5837|catholic|123 William Street|Springfield|MA
-w216163634|Iglesia Bautista Hispana|42.1061|-72.5866|baptist|18 Salem Street|Springfield|MA||||||es
+w216149936|Alden Baptist Church|42.1095|-72.5709|baptist|649 State Street|McKnight|MA|01109|(413) 276-4474|http://www.aldenbaptistchurch.org/
+w216162046|Our Lady of Mount Carmel Church|42.0973|-72.5837|catholic|123 William Street|Springfield|MA|01105|(413) 734-5433|http://www.olmcspringfield.org
+w216163634|Iglesia Bautista Hispana|42.1061|-72.5866|baptist|18 Salem Street|Springfield|MA|01105|(413) 731-8087|http://crossoverspringfield.church|||es
 w216165211|Our Lady of Hope Church|42.1214|-72.5889|catholic|577 Carew Street|Springfield|MA
-w216168635|Saint Peter & Saint Paul Orthodox Church|42.1127|-72.5986|orthodox|118 Carew Street|Springfield|MA|01104||https://www.stspp.org/|Su 09:30
+w216168635|Saint Peter & Saint Paul Orthodox Church|42.1127|-72.5986|orthodox|118 Carew Street|Springfield|MA|01104|(413) 734-8472|https://www.stspp.org/|Su 09:30
 w216169600|Holy Ghost Temple|42.1123|-72.6010||64 Church Street|Springfield|MA
 w216170298|Saint George Greek Orthodox Cathedral|42.1108|-72.6029|orthodox|2320 Main Street|Springfield|MA|01108|(413) 737-1496|https://www.stgeorgecath.org/
-w216170491|Mount Calvary Baptist Church|42.1101|-72.6040|baptist|17 John Street|West Springfield|MA
-w216280440|Sturbridge Federated Church|42.1086|-72.0803||8 Maple Street|Sturbridge|MA
-w216281300|Bethlehem Lutheran Church|42.1103|-72.0865|lutheran|345 Main Street|Sturbridge|MA|||https://bethlehemsturbridge.org/
-w216282141|Sturbridge Worship Center|42.0681|-72.0963||9 Mashapaug Road|Southbridge|MA|||https://sturbridgeworshipcenter.com/
-w216356635|First Church of Templeton|42.5560|-72.0686|other|1 Wellington Road|Templeton|MA|01468||https://www.uua.org/offices/organizations/first-church-templeton
-w216357449|Memorial Congregational Church|42.6075|-72.0754|ucc|4 Memorial Street|Gardner|MA
-w216446332|United Church of Ware|42.2625|-72.2372||49 Church Street|Ware|MA||(413) 967-9981|https://unitedchurchofware.org/
-w216447129|St. Mary's Church|42.2563|-72.2409|catholic|59 South Street|Ware|MA||(413) 967-5913|https://www.warecatholic.org/
-w216447210|All Saints Church of Ware|42.2613|-72.2410|||Ware|MA
-w217025511|Trinitarian Congregational Church|42.6832|-72.3367|ucc|32 Athol Road|Northfield|MA
+w216170491|Mount Calvary Baptist Church|42.1101|-72.6040|baptist|17 John Street|West Springfield|MA|01104|(413) 737-9583|http://www.mcbcspringfield.org/
+w216280440|Sturbridge Federated Church|42.1086|-72.0803||8 Maple Street|Sturbridge|MA|01566|(774) 304-1021|https://sturfed.org/
+w216281300|Bethlehem Lutheran Church|42.1103|-72.0865|lutheran|345 Main Street|Sturbridge|MA|01566|(508) 347-7297|https://bethlehemsturbridge.org/
+w216282141|Sturbridge Worship Center|42.0681|-72.0963||9 Mashapaug Road|Southbridge|MA|01566|(774) 314-1792|https://sturbridgeworshipcenter.com/
+w216356635|First Church of Templeton|42.5560|-72.0686|other|1 Wellington Road|Templeton|MA|01468|(978) 939-8688|https://www.uua.org/offices/organizations/first-church-templeton
+w216357449|Memorial Congregational Church|42.6075|-72.0754|ucc|4 Memorial Street|Gardner|MA|01436|(978) 939-8821|http://Www.baldwinvillecongochurch.org/
+w216446332|United Church of Ware|42.2625|-72.2372||49 Church Street|Ware|MA|01082|(413) 967-9981|https://unitedchurchofware.org/
+w216447129|St. Mary's Church|42.2563|-72.2409|catholic|59 South Street|Ware|MA|01082|(413) 967-5913|https://www.warecatholic.org/
+w216447210|All Saints Church of Ware|42.2613|-72.2410|catholic|17 North St|Ware|MA|01082|(413) 967-4963|https://discovermass.com/church/all-saints-ware-ma
+w217025511|Trinitarian Congregational Church|42.6832|-72.3367|ucc|32 Athol Road|Northfield|MA|01378|(978) 544-2630|https://www.ucc.org/
 w217071280|Wendell Meetinghouse|42.5487|-72.3965||3 Morse Village Road|Wendell|MA|||https://wendell-meetinghouse.org/
-w217090160|Our Lady of the Sacred Heart Parish|42.2338|-72.1440|catholic|22 West Main Street|West Brookfield|MA|01585
-w217237630|Amherst Chinese Christian Church|42.3566|-72.4837||611 Belchertown Road|Amherst|MA||||||zh
-w217239917|South Congregational Church|42.3404|-72.5032|ucc|1066 South East Street|Amherst|MA
-w217242221|First Congregational Church|42.3753|-72.5164|ucc||Amherst|MA
+w217090160|Our Lady of the Sacred Heart Parish|42.2338|-72.1440|catholic|22 West Main Street|West Brookfield|MA|01585|(508) 867-6469|https://www.ourladyofthesacredheart.org
+w217237630|Amherst Chinese Christian Church|42.3566|-72.4837||611 Belchertown Road|Amherst|MA|01002|(413) 259-1500|http://www.accch.org|||zh
+w217239917|South Congregational Church|42.3404|-72.5032|ucc|1066 South East Street|Amherst|MA|01002|(413) 253-2977
+w217242221|First Congregational Church|42.3753|-72.5164|ucc|165 Main St|Amherst|MA|01002|(413) 253-3456|http://www.firstchurchamherst.org/
 w217242440|Johnson Chapel|42.3709|-72.5180||11 Quadrangle|Amherst|MA
-w217242512|Grace Episcopal Church|42.3751|-72.5184|episcopal||Amherst|MA
+w217242512|Grace Episcopal Church|42.3751|-72.5184|episcopal|14 Boltwood Ave|Amherst|MA|01002|(413) 256-6754|https://www.gracechurchamherst.org/
 w217242849|Mercy House|42.3831|-72.5202||365 North Pleasant Street|Amherst|MA
-w217244547|Immanuel Lutheran Church|42.3996|-72.5267|lutheran|867 North Pleasant Street|Amherst|MA
-w217245331|Amherst Zion Church|42.4102|-72.5306||1193 North Pleasant Street|Cushman|MA
-w257722066|Mountain View Seventh-day Adventist Church|42.7993|-72.5377|adventist|1002 Fort Bridgman Road|Vernon|VT|05354
-w259755883|Dublin Community Church|42.9062|-72.0603|nondenom||Dublin|NH
+w217244547|Immanuel Lutheran Church|42.3996|-72.5267|lutheran|867 North Pleasant Street|Amherst|MA|01002|(413) 549-0322|https://www.immanuel-amherst.org/
+w217245331|Amherst Zion Church|42.4102|-72.5306|nazarene|1193 North Pleasant Street|Cushman|MA|01002|(413) 354-0010|http://amherstzionchurch.org
+w257722066|Mountain View Seventh-day Adventist Church|42.7993|-72.5377|adventist|1002 Fort Bridgman Road|Vernon|VT|05354|(802) 380-3862|https://www.mvsdachurch.com/
+w259755883|Dublin Community Church|42.9062|-72.0603|nondenom|1125 Main St|Dublin|NH|03444|(603) 563-8139|http://www.DublinChurch.org/
 w320467900|First Church of Christ, Scientist|42.8573|-72.5592|other|57 Putney Road|Brattleboro|VT|05301||https://www.csbrattleboro.org/
 w341247756|Marlboro Congregational Church|42.8594|-72.7258|ucc|524 South Road|Brattleboro|VT|05301||https://marlboromeetinghouse.com/
 w440558387|St. Joseph's church|42.2987|-72.0135|catholic||Spencer|MA
 w450148242|Grace United Methodist Church|42.9351|-72.2801|methodist||Keene|NH
-w50977759|First United Methodist Church|42.5905|-72.5972|methodist|25 Church Street|Greenfield|MA|01301
-w51128604|First Baptist Church|42.5915|-72.5986|baptist|118 Federal Street|Greenfield|MA
-w55284760|First Churches|42.3192|-72.6313||129 Main Street|Northampton|MA|01060
+w50977759|First United Methodist Church|42.5905|-72.5972|methodist|25 Church Street|Greenfield|MA|01301|(413) 772-6935|http://www.umc.org/
+w51128604|First Baptist Church|42.5915|-72.5986|baptist|118 Federal Street|Greenfield|MA|01301|(413) 772-6354
+w55284760|First Churches|42.3192|-72.6313||129 Main Street|Northampton|MA|01060|(413) 584-9392|http://www.firstchurches.org
 w55385321|Edwards Church UCC|42.3181|-72.6340|ucc|297 Main Street|Northampton|MA|01060|(413) 584-5500|https://www.edwardschurchnorthampton.org|Su 10:00 "worship, class"
-w561125419|Community Bible Chapel|42.8351|-72.5630||107 Atwood Street|Brattleboro|VT
+w561125419|Community Bible Chapel|42.8351|-72.5630||107 Atwood Street|Brattleboro|VT|05301|(802) 254-2910
 w570001969|First Congregational Church|42.9861|-72.6568|ucc|11 Church Street|Newfane|VT
 w615256216|Centre Church|42.8541|-72.5585|ucc|193 Main Street|Brattleboro|VT|05301|(802) 254-4730|http://www.centrechurchvermont.org/
-w615266848|Saint Michaels Church|42.8559|-72.5578||57 Walnut Street|Brattleboro|VT
+w615266848|Saint Michaels Church|42.8559|-72.5578|catholic|57 Walnut Street|Brattleboro|VT|05301|(802) 257-5101|http://www.stmichaelvt.com/
 w62736631|Saint James Episcopal Church|42.5901|-72.5986|episcopal|8 Church Street|Greenfield|MA|01301|(413) 773-3925|http://www.saintjamesgreenfield.org/
-w684284759|Hartland Second Congregational Church|42.0070|-72.9713|ucc|202 Center Street|Hartland|CT|06065||https://westhartlandchurch.com/
+w684284759|Hartland Second Congregational Church|42.0070|-72.9713|ucc|202 Center Street|Hartland|CT|06065|(860) 379-2884|https://westhartlandchurch.com/
 w75036000|Greenfield Second Congregational Church|42.5870|-72.6014|ucc|16 Court Square|Greenfield|MA|01301|(413) 774-4355|http://www.greenfieldsecondchurch.com/
 w75373639|Holy Trinity Church|42.5873|-72.6040|catholic|133 Main Street|Greenfield|MA|01301|(413) 774-2884|http://www.holytrinitychurchgfld.org
 w759058643|The Chapel - Downtown|42.6866|-72.0445|baptist||Winchendon|MA
-w782846039|Huntington Evangelical Church|42.2346|-72.8805||17 Russell Road|Huntington|MA
+w782846039|Huntington Evangelical Church|42.2346|-72.8805||17 Russell Road|Huntington|MA|01050|(413) 667-5774
 w843302346|Union Church|42.9857|-72.6561||5 Church Street|Newfane|VT
-w859056312|Christian Life Fellowship Church|42.8683|-72.2722||211 Whitcomb Road|Swanzey|NH|03446
-w869881736|First Congregational Church|42.7867|-72.4835|ucc||Hinsdale|NH
+w859056312|Christian Life Fellowship Church|42.8683|-72.2722||211 Whitcomb Road|Swanzey|NH|03446|(603) 352-9471|http://clfchurch.com/
+w869881736|First Congregational Church|42.7867|-72.4835|ucc|36 Main St|Hinsdale|NH|03451|(603) 336-7020|http://nmchurch.org
 w883848491|Saint Nicholas Russian Orthodox Church|42.0274|-72.5479|orthodox|343 North Maple Street|Enfield|CT|06082|(413) 388-3529|https://www.saintnicholasorthodox.com
-w883851203|New Life Christian Church International|42.0003|-72.6005||23 Church Street|Enfield|CT|06082|(860) 253-2835|https://newlifecci.org
-w883972380|Enfield United Methodist Church|42.0149|-72.5852|methodist|41 Brainard Road|Enfield|CT|06082
-w951575741|Trinity Lutheran Church|42.8519|-72.5727|lutheran|161 Western Avenue|Brattleboro|VT
-w96713733|Saint Martha Roman Catholic Church|42.0202|-72.5643|catholic||Shaker Pines|CT
+w883851203|New Life Christian Church International|42.0003|-72.6005|pentecostal|23 Church Street|Enfield|CT|06082|(860) 253-2835|https://newlifecci.org
+w883972380|Enfield United Methodist Church|42.0149|-72.5852|methodist|41 Brainard Road|Enfield|CT|06082|(860) 745-6241|http://www.umce.org/
+w951575741|Trinity Lutheran Church|42.8519|-72.5727|lutheran|161 Western Avenue|Brattleboro|VT|05301|(802) 254-4220|http://www.trinitybrattleboro.org/
+w96713733|Saint Martha Roman Catholic Church|42.0202|-72.5643|catholic|214 Brainard Rd|Shaker Pines|CT|06082|(860) 745-5616|https://www.saintmarthaparish.org/

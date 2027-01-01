@@ -3,7 +3,7 @@ n356705333|Eureka Church|31.8196|-99.2164|||Coleman|TX
 n356707464|Harmony Church|31.6579|-99.4748|||Valera|TX
 n356707465|Harmony Church|31.9743|-99.8376|||Winters|TX
 n356708295|Hopewell Church|31.9221|-99.7534|||Winters|TX
-n356719874|Rocky Creek Church|31.7694|-99.0849|||Bangs|TX
+n356719874|Rocky Creek Church|31.7694|-99.0849|baptist|4300 County Road 557|Bangs|TX|76801|(325) 261-9080|http://www.rockycreekchurch.org/
 n356723992|Shiloh Church|31.7590|-99.4187|||Coleman|TX
 n356733211|Double Gates Church|31.5924|-99.4237|||Coleman|TX
 n356733781|Elm Grove Church|31.4493|-99.0531||||TX
@@ -13,43 +13,100 @@ n356741115|Mount View Church|31.5991|-99.1680|||Bangs|TX
 n356749342|Church of the Nazarene|31.7271|-99.0051|nazarene||Brownwood|TX
 n356750878|White Chapel|31.8782|-99.5365|||Coleman|TX
 n356787803|Holt Church|31.3782|-99.0317|||Richland Springs|TX
-n356818258|Bible Baptist Church|31.8226|-99.4228|baptist||Coleman|TX
-n356818260|Central Baptist Church|31.8251|-99.4244|baptist||Coleman|TX
-n356818270|Northside Baptist Church|31.7432|-99.3242|baptist||Santa Anna|TX
-n356818273|Sacred Heart Catholic Church|31.8282|-99.4206|catholic||Coleman|TX
+n356818258|Bible Baptist Church|31.8226|-99.4228|baptist|1015 S Commercial Ave|Coleman|TX|76834|(325) 625-2712|http://biblebaptistsd.org
+n356818260|Central Baptist Church|31.8251|-99.4244|baptist|201 W Mesquite St|Coleman|TX|76834|(972) 480-4516|http://centralbc.net/
+n356818270|Northside Baptist Church|31.7432|-99.3242|baptist|706 Ave B|Santa Anna|TX|76878|(325) 348-3440|http://cullmanchurch.com
+n356818273|Sacred Heart Catholic Church|31.8282|-99.4206|catholic|303 E College Ave|Coleman|TX|76834|(325) 625-5773|http://www.sacredheartchurchcoleman.org/
 n356818278|Mount Calvary Church of God in Christ|31.8238|-99.4159|pentecostal||Coleman|TX
-n356818281|Coleman Church of the Nazarene|31.8226|-99.4240|nazarene||Coleman|TX
+n356818281|Coleman Church of the Nazarene|31.8226|-99.4240|nazarene|1016 S Concho St|Coleman|TX|76834|(325) 625-2667|http://nazarene.org/
 n356818283|Sims Chapel Methodist Church|31.8246|-99.4162|methodist||Coleman|TX
 n356818289|United Pentecostal Church|31.8124|-99.4201|pentecostal||Coleman|TX
-n356818293|Presbyterian Church|31.7421|-99.3270|presbyterian||Santa Anna|TX
-n356833220|First United Methodist Church of Brady|31.1327|-99.3339|methodist||Brady|TX
+n356818293|Presbyterian Church|31.7421|-99.3270|presbyterian||Santa Anna|TX|76878|(325) 348-3770|http://www.fpcsa.org
+n356833220|First United Methodist Church of Brady|31.1327|-99.3339|methodist|401 S Blackburn St|Brady|TX|76825|(325) 597-3436|http://www.bradymethodistchurch.org/
 n356833223|Leatherwood Memorial Chapel Church|31.1277|-99.3331|||Brady|TX
-n356833227|Saint Patricks Church|31.1318|-99.3348|||Brady|TX
+n356833227|Saint Patricks Church|31.1318|-99.3348|catholic|406 S Bridge St|Brady|TX|76825|(325) 597-2324|http://www.stpatrickbrady.org/
 n356833518|Bible Baptist Church|31.1310|-99.3331|baptist||Brady|TX
 n356833528|Central Baptist Church|31.1304|-99.3409|baptist||Brady|TX
-n356833537|Saint James Baptist Church|31.1266|-99.3273|baptist||Brady|TX
+n356833537|Saint James Baptist Church|31.1266|-99.3273|baptist|1106 S Plum St|Brady|TX|76825|(325) 597-2610|https://st-james-baptist-church-tx-5.hub.biz
 n356833541|Church of Christ|31.1177|-99.3367|churchofchrist||Brady|TX
-n356833544|Saint Pauls Episcopal Church|31.1266|-99.3342|episcopal||Brady|TX
+n356833544|Saint Pauls Episcopal Church|31.1266|-99.3342|episcopal|1105 S Blackburn St|Brady|TX|76825|(325) 597-1330|https://www.stpaulsbrady.org/
 n356838730|Catholic Church Hall|31.9657|-99.9626|catholic||Winters|TX
-n356838733|Church of Christ|31.7449|-99.9601|churchofchrist||Ballinger|TX
-n356838735|Church of Christ|31.9651|-99.9629|churchofchrist||Winters|TX
-n356838738|First Church of God|31.7427|-99.9648|pentecostal||Ballinger|TX
+n356838733|Church of Christ|31.7449|-99.9601|churchofchrist|1100 N 9th St|Ballinger|TX|76821|(325) 365-2330|http://www.church-of-christ.org
+n356838735|Church of Christ|31.9651|-99.9629|churchofchrist|502 N Main St|Winters|TX|79567|(325) 754-4183|http://www.winterschurch.com/
+n356838738|First Church of God|31.7427|-99.9648|pentecostal||Ballinger|TX|76821|(915) 365-5210
 n356838741|Church of the Nazarene|31.7418|-99.9545|nazarene||Ballinger|TX
-n356838744|Lutheran Church|31.9593|-99.9737|lutheran||Winters|TX
+n356838744|Lutheran Church|31.9593|-99.9737|lutheran|1100 W Parsonage St|Winters|TX|79567|(325) 754-4820|https://stjohnswinters.com/
 n356839152|First Baptist Church|31.7346|-99.9456|baptist||Ballinger|TX
-n8083084807|Bethel Church|31.6513|-99.9091|||Ballinger|TX
-w1184651488|United Christian & Presbyterian Church|31.8171|-99.4225|presbyterian|1609 South Commercial Avenue|Coleman|TX|76834
-w1184651491|Concho Baptist Church|31.8166|-99.4246|baptist|1700 South Concho Street|Coleman|TX|76834||https://www.conchobaptist.org/
-w1187964578|Coleman Community Baptist Church|31.8401|-99.4252|baptist|218 Lackland Street|Coleman|TX|76834
-w1268221202|Heartland Church|31.7470|-99.0089||2845 State Highway 279|Brownwood|TX|76801
-w1363726048|North Lake Community Church|31.9107|-99.0151|nondenom|3131 Harbor Drive|May|TX|76857
-w1415207350|Saint Boniface Church|31.6095|-99.9604|catholic|1118 County Road 234|Rowena|TX|||https://sanangelodiocese.org/olfen
-w220682911|Trinity United Methodist Church|31.8175|-99.4239|methodist|1609 South Concho Street|Coleman|TX|76834
-w220683051|First Baptist Church|31.8288|-99.4214|baptist|200 East College Avenue|Coleman|TX|76834
-w480924590|Brookesmith Baptist Church|31.5460|-99.1190|baptist||Brownwood|TX
-w728236628|Church of Christ|31.7511|-99.9621|churchofchrist|508 Avenue B|Ballinger|TX|76821
-w728239132|First Presbyterian Church|31.7416|-99.9492|presbyterian|301 North Broadway Street|Ballinger|TX|76821
-w728918216|First Baptist Church|31.7418|-99.9518|baptist|400 North 8th Street|Ballinger|TX|76821
+n8083084807|Bethel Church|31.6513|-99.9091|nondenom||Ballinger|TX
+o100987659139444|Leaday Baptist Church|31.5897|-99.6198|baptist|FM 2134|Voss|TX|76888|(325) 800-9291
+o103604768004714|Living Water Church Of God|31.9586|-99.9626|pentecostal|158 N Main St|Winters|TX|79567|(325) 794-8443
+o106657049305349|Grosvenor Baptist Church|31.8819|-99.1513|baptist|9501 FM1850|Brownwood|TX|76801|(325) 200-8310|http://www.grosvenorbaptistchurch.org/
+o108544621403930|Primera Iglesia Bautista|31.8216|-99.4170|baptist|1104 E 4th St|Coleman|TX|76834|(325) 625-3201||||es
+o110763332463206|Grace Fellowship Church|31.7416|-99.9543||609 N 9th St|Ballinger|TX|76821|(325) 659-3847|http://gracefellowshipballinger.org/
+o112503049973779|Assembly of God|31.9556|-99.9602|pentecostal|308 Wood St|Winters|TX|79567|(325) 977-8177
+o113964029021849|First Baptist Church|31.7120|-99.1310|baptist|401 2nd St|Bangs|TX|76823|(325) 752-6724|http://fbcbangs.com/
+o115932475483082|Redeemer Church|31.1317|-99.3367||200 W 4th St|Brady|TX|76825|(325) 307-7433|http://redeemerbrady.com/
+o116781573884761|Brazos St. Community Church|31.8244|-99.4179|nondenom|807 Brazos St|Coleman|TX|76834|(325) 636-7916
+o125263971306653|First Baptist Church of Santa Anna|31.7398|-99.3208|baptist|201 Lee St|Santa Anna|TX|76878|(325) 348-3725|http://www.fbcgraham.com
+o125480771526084|St. Charles Catholic Church|31.2132|-99.8402|catholic|302 Moss St|Eden|TX|76837|(325) 869-8311
+o126810047218612|First Christian Church|31.1328|-99.3336|disciples|210 E 2nd St|Brady|TX|76825|(325) 597-2264|http://roseburgfcc.org/
+o135862477729646|Concord Baptist Church|31.6540|-99.1759|baptist|6162 FM 586 S|Bangs|TX|76823|(325) 752-7433
+o141841829486466|First United Methodist Church|31.8312|-99.4278|methodist|500 W Liveoak St|Coleman|TX|76834|(325) 625-3501|http://www.colemanfirst.com/
+o142787840235200|Rochelle Baptist Church|31.2235|-99.2066|baptist|6102 SE 5th St|Rochelle|TX|76872|(325) 243-5551|http://www.rochellebc.org/
+o165025226167710|First United Methodist Church|31.7376|-99.3221|methodist|401 S 1st St|Santa Anna|TX|76878|(325) 348-3667|http://www.umc.org
+o166195026274578|Gateway Church Brady|31.1431|-99.3482||804 San Angelo Hwy|Brady|TX|76825|(325) 428-7907
+o174077884139611|First Baptist Church|31.2180|-99.8475|baptist|101 Burleson St|Eden|TX|76837|(325) 869-3681|http://firstbaptistchurch83.placeweb.site
+o17913428013855|First Baptist Church|31.9614|-99.9633|baptist|104 W Truett St|Winters|TX|79567|(325) 754-5521|https://fbcwinterstx.com/
+o190703503512291|Living Water Church|31.1423|-99.3350||805 N Bridge St|Brady|TX|76825
+o19176445230811|Bangs Church of Christ|31.7132|-99.1278|churchofchrist|306 5th St|Bangs|TX|76823|(325) 752-6464|http://www.bangschurchofchrist.com
+o210850923889329|Calvary Temple Assembly Of God|31.1473|-99.3409|pentecostal|1400 N Grant St|Brady|TX|76825|(325) 597-2667|https://ag.org/church
+o213090467377471|Lighthouse Community Church|31.9574|-99.9828|nondenom|617 Loop 438|Winters|TX|79567
+o213985486771219|Heart of Texas Cowboy Church Youth|31.5386|-99.0922||13909 Highway 377 S|Brookesmith|TX|76827|(325) 642-5245|https://heartoftexascowboychurch.com/youth-ministry
+o215513508435440|Mt Moriah Baptist Church Brady Texas|31.1252|-99.3293|baptist||Brady|TX
+o21808287638080|First Baptist Church|31.1200|-99.3482|baptist|1103 W 17th St|Brady|TX|76825|(325) 597-2956|https://m.youtube.com/@FBCBrady
+o220755778545412|Sunset Ridge Church of Christ|31.1096|-99.3378|churchofchrist|2203 Menard Hwy|Brady|TX|76825|(325) 597-1365|http://SunsetRidgeChurchofChrist.com/
+o224156459505174|First United Methodist Church|31.7131|-99.1324|methodist|304 S 1st St|Bangs|TX|76823|(325) 752-6323|http://www.umc.org
+o224486101703116|Trinity Lutheran Church|31.2161|-99.8496|lutheran|701 W Broadway St|Eden|TX|76837|(325) 869-4031|https://www.lcms.org/
+o236187463827187|Eden Church of Christ|31.2182|-99.8451|churchofchrist|308 W Bryan St|Eden|TX|76837|(325) 869-5262|http://www.church-of-christ.org
+o237663717763490|New Song Christian Fellowship|31.1320|-99.3366||200 W 4th St|Brady|TX|76825|(325) 597-7292|http://www.nusong.com
+o239569371439107|Renovate Youth Church|31.7471|-99.0089||2845 TX-279|Brownwood|TX|76801
+o240239691335050|First United Methodist Parsonage|31.9726|-99.9591|methodist|201 Hunters Glen Ln|Winters|TX|79567|(325) 754-4759
+o240962235420133|Valera Baptist Church|31.7554|-99.5487|baptist|560 Lipscomb St|Valera|TX|76884|(325) 636-4383|http://valerabaptistchurch.placeweb.site
+o244272786987011|Kerrville Solid Rock Church|31.3536|-99.1406||6656 State Highway 27|Comfort|TX|78013|(830) 739-4440
+o249332919149840|Hopewell Baptist Church|31.9311|-99.7586|baptist|14118 State Highway 153|Winters|TX|79567|(325) 723-2002
+o250420804983150|Emmanuel Baptist Church|31.8227|-99.4297|baptist|1000 Clow St|Coleman|TX|76834|(325) 625-4376|http://emmanuel-baptist-church.com
+o26037770391158|FBC Lake Brownwood|31.8062|-99.0930||7100 Highway 279|Brownwood|TX|76801|(325) 200-2610
+o273143229946543|First Methodist Church Ballinger|31.7485|-99.9612|methodist|1501 N Broadway St|Ballinger|TX|76821|(325) 365-2323|https://www.gbhem.org
+o30368818596884|New Testament Holiness Church|31.7190|-99.1202|pentecostal|7550 County Road 169|Bangs|TX|76823|(325) 752-6626|https://new-testament-holiness-church-tx.hub.biz
+o34815163053282|Paint Rock First United Methodist Church|31.5065|-99.9226|methodist|369 S Hall Ave|Paint Rock|TX|76866|(325) 732-2066
+o35159285427671|St Mary's Rectory|31.7450|-99.9507|catholic|608 N 6th St|Ballinger|TX|76821|(325) 365-2687|http://stmarystaroftheseaballinger.org
+o44155722153735|Christian Community Church|31.1430|-99.3358|nondenom|201 E Pearl St|Brady|TX|76825|(325) 597-3688|http://cccbrady.org
+o44748704065402|Church of Saint Joseph of Saint Joseph|31.9522|-99.8438||12 West Minnesota Street|Saint Joseph|MN|56374||http://www.churchstjoseph.org/
+o45318574545786|Our Lady of Mount Carmel Parish|31.9655|-99.9646|catholic|119 W College St|Winters|TX|79567|(325) 939-0968|http://www.catholic.org
+o53994526796755|GRACE United Methodist Church|31.1415|-99.3394|methodist|603 W White St|Brady|TX|76825|(512) 557-4170|http://www.graceumcbrady.org/
+o54186672412387|Mount Calvary Lutheran Church|31.1452|-99.3503|lutheran|814 San Angelo Hwy|Brady|TX|76825|(325) 597-2498|http://mclcbrady.wordpress.com/
+o55107239263992|Glen Cove Baptist Church|31.8643|-99.6378|baptist|107 Co Rd 449|Coleman|TX|76834|(325) 636-4506|https://glen-cove-baptist-church-tx.hub.biz
+o59982661401152|First Christian Church|31.7424|-99.9498|disciples|401 N Broadway St|Ballinger|TX|76821|(325) 365-2794|http://disciples.org/congregation/listing/first-christian-church-839/claim
+o60664851465543|Hords Creek Cowboy Church|31.8490|-99.5637||3851 State Highway 153|Coleman|TX|76834|(325) 660-3036
+o70841819071414|High Mesa Cowboy Church|31.7174|-99.0053||1100 High Mesa Dr|Brownwood|TX|76801|(325) 642-0474|http://www.highmesa.org/
+o71675443174331|The House of Jireh Brady|31.1260|-99.3289||800 E 11th St|Brady|TX|76825|(325) 998-6820|http://thehouseofjireh.org/
+o8668775039592|Vision Heights Church|31.1069|-99.3409||2300 Menard Hwy|Brady|TX|76825|(325) 597-0377|http://visionheightschurch.org/
+o91424234733739|Jesus Christ Church|31.7353|-99.9444||407 S 7th St|Ballinger|TX|76821|(325) 365-8711|http://www.churchfinder.com/churches/tx/ballinger/jesus-christ-church
+o91819510514010|Seventh Street Baptist Church|31.7466|-99.9580|baptist|1200 N 7th St|Ballinger|TX|76821|(325) 365-2741|https://www.7thstreetballinger.com/
+o92188686482378|St Mark's Episcopal Church|31.8262|-99.4271|episcopal|609 S Neches St|Coleman|TX|76834|(325) 625-4995|http://www.st-marks.com
+o97779292493207|First Methodist Church|31.9587|-99.9645|methodist|141 N Church St|Winters|TX|79567|(325) 754-5213|http://www.umc.org
+w1184651488|United Christian & Presbyterian Church|31.8171|-99.4225|presbyterian|1609 South Commercial Avenue|Coleman|TX|76834|(325) 625-2642|http://www.disciples.org/congregation/listing/united-christian-and-presbyterian-church/claim
+w1184651491|Concho Baptist Church|31.8166|-99.4246|baptist|1700 South Concho Street|Coleman|TX|76834|(325) 267-6893|https://www.conchobaptist.org/
+w1187964578|Coleman Community Baptist Church|31.8401|-99.4252|baptist|218 Lackland Street|Coleman|TX|76834|(325) 625-2819|http://www.fellowshipbaptistchurch.com
+w1268221202|Heartland Church|31.7470|-99.0089||2845 State Highway 279|Brownwood|TX|76801|(325) 646-7306|http://HeartlandChurchBrownwood.com/
+w1363726048|North Lake Community Church|31.9107|-99.0151|nondenom|3131 Harbor Drive|May|TX|76857|(325) 784-7482|https://www.northlakeonline.org
+w1415207350|Saint Boniface Church|31.6095|-99.9604|catholic|1118 County Road 234|Rowena|TX|76875|(325) 442-2893|https://sanangelodiocese.org/olfen
+w220682911|Trinity United Methodist Church|31.8175|-99.4239|methodist|1609 South Concho Street|Coleman|TX|76834|(325) 214-3129|http://www.trinityumcarlington.org
+w220683051|First Baptist Church|31.8288|-99.4214|baptist|200 East College Avenue|Coleman|TX|76834|(325) 625-3559|http://www.fbccoleman.org/
+w480924590|Brookesmith Baptist Church|31.5460|-99.1190|baptist|13500 FM 586|Brownwood|TX|76827|(903) 651-3916
+w728236628|Church of Christ|31.7511|-99.9621|churchofchrist|508 Avenue B|Ballinger|TX|76821|(325) 365-3587|http://www.church-of-christ.org
+w728239132|First Presbyterian Church|31.7416|-99.9492|presbyterian|301 North Broadway Street|Ballinger|TX|76821|(325) 365-2253|http://www.pcusa.org
+w728918216|First Baptist Church|31.7418|-99.9518|baptist|400 North 8th Street|Ballinger|TX|76821|(325) 365-3565|http://www.fbcballinger.com/
 w728919904|Kingdom Stream Ministries|31.7184|-99.9628||2019 Hutchings Avenue|Ballinger|TX|76821
 w772725011|Melvin Evangelical Free Church|31.1918|-99.5820|||Melvin|TX
 w772725012|Melvin United Methodist Church|31.1944|-99.5795|methodist||Melvin|TX

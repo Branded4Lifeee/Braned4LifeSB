@@ -1,9 +1,9 @@
-n13836342301|St Peter's Lutheran Church|48.1146|-98.8561|lutheran|623 7th Avenue Northeast|Devils Lake|ND|58301|||Su 11:00-12:00
-n13836344701|St Olaf Lutheran Church|48.1141|-98.8569|lutheran|601 6th Street Northeast|Devils Lake|ND|58301||https://www.stolafchurchdevilslake.com/
+n13836342301|St Peter's Lutheran Church|48.1146|-98.8561|lutheran|623 7th Avenue Northeast|Devils Lake|ND|58301|(701) 662-2245|http://stpeterslutheranchurch.com|Su 11:00-12:00
+n13836344701|St Olaf Lutheran Church|48.1141|-98.8569|lutheran|601 6th Street Northeast|Devils Lake|ND|58301|(701) 662-4911|https://www.stolafchurchdevilslake.com/
 n357752098|Aadalen Church|48.4714|-98.2298|||Adams|ND
 n357752111|Adolphus Church|48.4356|-98.1657|||Adams|ND
 n357752577|Bergen Church|48.3853|-98.9262|||Starkweather|ND
-n357752814|Big Pembina Church|48.9486|-98.2212|||Morden|ND
+n357752814|Big Pembina Church|48.9486|-98.2212|lutheran|11250 106th St NE|Morden|ND|58249|(701) 256-5375
 n357754728|Finnish Church|48.1811|-98.2526|||Lakota|ND
 n357754742|Fjalla Church|48.7336|-98.0257|||Osnabrock|ND
 n357755162|Goldberg Church|48.7539|-98.1018|||Osnabrock|ND
@@ -26,13 +26,40 @@ n357759761|Scandinavia Church|48.3256|-98.7440|||Devils Lake|ND
 n357762113|Soper Church|48.5583|-98.2359|||Osnabrock|ND
 n357762265|Stilwell Church|48.8806|-98.2779|||Langdon|ND
 n357762709|Vang Church|48.3692|-98.1942|||Adams|ND
-w1225091758|Adams Lutheran Church|48.4224|-98.0733|lutheran||Adams|ND
-w1228318204|Concordia Church|48.4100|-98.4534|||Edmore|ND
+o100088505001589|Presbyterian Church|48.7603|-98.3712|presbyterian|423 8th Ave|Langdon|ND|58249|(701) 256-2634|http://www.pcusa.org/
+o104611619541304|Michigan Lutheran Church|48.0281|-98.1229|lutheran|421 Broadway|Michigan|ND|58259|(701) 259-2479
+o119353902541564|United Methodist Church|48.1132|-98.8570|methodist|601 5th St NE|Devils Lake|ND|58301|(701) 662-2873|http://www.1stumcdl.com/
+o127187350387749|Grace Baptist Church|48.0949|-98.8536|baptist|4710 82nd Ave NE|Devils Lake|ND|58301|(701) 230-1332|http://www.gracebaptist.org
+o130925556495604|Lakota Lutheran Church|48.0417|-98.3441|lutheran|416 3rd St W|Lakota|ND|58344|(701) 247-2777|http://www.lakota-nd.com/index.asp
+o134972439623273|Our Savior's Lutheran Church|48.1128|-98.8431|lutheran|612 14th Ave NE|Devils Lake|ND|58301|(701) 662-5112|http://www.oursaviorsdevilslake.org/
+o141740918104379|Emmanuel Evangelical Church|48.7683|-98.3816||1120 15th Ave|Langdon|ND|58249|(701) 256-2602|https://tithely.app.link/langdon-evangelical
+o15688095894676|United Lutheran Church|48.7606|-98.3831|lutheran|1216 9th Ave|Langdon|ND|58249|(701) 256-2594|http://www.unitedlangdon.org/
+o168395111952498|Milton Lutheran Church|48.6271|-98.0462|lutheran|502 W Oakland Ave|Milton|ND|58260|(701) 496-3278
+o193555866722655|St Mary's Catholic Church|48.6683|-98.8348|catholic|607 Main St|Munich|ND|58352|(701) 682-5178|http://www.fargodiocese.org
+o198680108303509|Bethel Church - Devils Lake ND|48.1072|-98.8448||1312 Walnut St E|Devils Lake|ND|58301|(701) 662-3758|https://linktr.ee/bethelchurchdl
+o225945195929175|Lawton Lutheran Church|48.2874|-98.4654|lutheran|6039 100th Ave NE|Lawton|ND|58345|(701) 655-3888|https://stjohnlutheranlawton.com
+o252081253088609|Peace Lutheran Church|48.1250|-98.8584|lutheran|1700 5th Ave NE|Devils Lake|ND|58301|(701) 662-3565|http://www.peaceindl.org/
+o253463401278294|United Lutheran Church|48.2155|-98.3533|lutheran|303 Marlin St|Brocket|ND|58321|(701) 655-3601
+o255477130008510|Westminster Presbyterian Church|48.1130|-98.8585|presbyterian|501 5th St NE|Devils Lake|ND|58301|(701) 662-3584|http://www.pcusa.org
+o25590427506804|Petersburg Lutheran Church|48.0107|-98.0010|lutheran|310 5th St|Petersburg|ND|58272|(701) 345-8272|http://www.petersburglutheran.com/contact-us
+o256353400984293|Episcopal Church of the Advent|48.1141|-98.8585|episcopal|510 6th St NE|Devils Lake|ND|58301|(701) 662-3726
+o265803234554165|St Joseph's Catholic Church|48.1118|-98.8577|catholic|517 4th St NE|Devils Lake|ND|58301|(701) 662-7558|http://www.stjosephdlnd.com/
+o266368215984531|St Alphonsus Church|48.7625|-98.3685||1010 3rd St|Langdon|ND|58249|(701) 256-5966|http://stalphonsuslangdon.com/
+o273997900402750|Trinity Methodist Church|48.2005|-98.0321|methodist|108 Elizabeth Street West|Cavalier|ND|58220|(701) 265-4308|http://cavaliertrinitymethodist.org/
+o274103490749278|Abundant Faith Ministries Church|48.7584|-98.3685||624 3rd St|Langdon|ND|58249|(701) 256-3830
+o30477994185806|First Baptist Church|48.7640|-98.3715|baptist|1124 5th St|Langdon|ND|58249|(701) 256-5060|https://www.sbc.net/
+o41989513184536|United Methodist Church|48.7687|-98.3682|methodist|301 15th Ave|Langdon|ND|58249|(701) 256-2748|http://www.umc.org
+o55117505930056|Trinity Bergen Lutheran Church|48.4519|-98.8780|lutheran|313 Main St|Starkweather|ND|58377|(701) 292-4361|http://trinitybergenlutheranchurch.org/
+o70174103514386|Salem Bible Church|48.6664|-98.8364|nondenom|408 7th Ave|Munich|ND|58352|(701) 682-5225|http://salemchurchmunich.com/
+o79930198062286|River of Life Assembly of God|48.0892|-98.8774|pentecostal|1903 Highway 20|Devils Lake|ND|58301|(701) 662-4582|https://www.instagram.com/river_of_life_1903/
+o81061335155571|Church of God Seventh Day-Devils Lake ND|48.1049|-98.8570|pentecostal||Devils Lake|ND
+w1225091758|Adams Lutheran Church|48.4224|-98.0733|lutheran|603 3rd Ave|Adams|ND|58210|(701) 944-2224
+w1228318204|Concordia Church|48.4100|-98.4534|lutheran|203 Madison St|Edmore|ND|58330|(701) 644-2486|https://www.concordialutheran.org
 w1228321149|Living Word AFLC|48.4147|-98.4581||6th Avenue|Edmore|ND
 w1544199049|Bechyne Church|48.2536|-98.0432|||Lankin|ND
 w493374052|Dovre Lutheran Church|48.6684|-98.1465|lutheran|108 Broadway|Osnabrock|ND|58269|(701) 496-3301
-w676177785|Grace Lutheran Church|48.0426|-98.3494|lutheran||Lakota|ND
+w676177785|Grace Lutheran Church|48.0426|-98.3494|lutheran|415 C Ave W|Lakota|ND|58344||https://www.lcms.org/
 w676456524|United Church of Christ|48.0448|-98.3446|ucc||Lakota|ND
-w676708501|St. Mary's Church|48.0441|-98.3430|||Lakota|ND
+w676708501|St. Mary's Church|48.0441|-98.3430|catholic|410 Main|Lakota|ND|58344|(701) 247-2594|http://www.6.catholicfamilyservice.org
 w788090198|Grace Community Fellowship|48.0249|-98.1216|||Michigan City|ND
 w801618828|St. Lawrence O'Toole's Church|48.0260|-98.1224|catholic|214 Broadway N|Michigan City|ND|||https://fargodiocese.net/michigan-stlawrence

@@ -1,4 +1,4 @@
-n1685961101|Evangelical Free Church|41.4106|-99.6589|other||Broken Bow|NE
+n1685961101|Evangelical Free Church|41.4106|-99.6589|other|2079 Memorial Dr|Broken Bow|NE|68822|(308) 872-3000|http://bowefc.org/
 n357752354|Bethel Church|41.4808|-99.5887|||Broken Bow|NE
 n357752653|Boleszpn Church|41.6697|-99.1337|||Burwell|NE
 n357752788|Broken View Church|41.4795|-99.6173|||Broken Bow|NE
@@ -14,63 +14,70 @@ n357760807|Pleasant Valley Church|41.0900|-99.9890|||Gothenburg|NE
 n357762660|Salem Church|41.0897|-99.3601|||Mason City|NE
 n357780529|Taylor Evangelical Free Church|41.7685|-99.3792|||Taylor|NE
 n357780532|Calvary United Methodist Church|41.7686|-99.3821|methodist||Taylor|NE
-n357780534|Assembly of God Church|41.7706|-99.3787|pentecostal||Taylor|NE
-n357780609|Sacred Heart Church|41.7800|-99.1345|catholic||Burwell|NE
-n357780612|United Church of Christ|41.7808|-99.1332|ucc||Burwell|NE
-n357780614|Saint Johns Lutheran Church|41.7856|-99.1348|lutheran||Burwell|NE
+n357780534|Assembly of God Church|41.7706|-99.3787|pentecostal|201 Murray St|Taylor|NE|68879|(308) 942-6082|http://www.ag.org
+n357780609|Sacred Heart Church|41.7800|-99.1345|catholic|757 I St|Burwell|NE|68823|(308) 346-4190|https://shcburwell.wixsite.com/home
+n357780612|United Church of Christ|41.7808|-99.1332|ucc||Burwell|NE|68823|(308) 346-4622|http://www.ucc.org
+n357780614|Saint Johns Lutheran Church|41.7856|-99.1348|lutheran|350 N 8th Ave|Burwell|NE|68823|(308) 346-5060|http://stjohnslutheranburwell.org/
 n357780616|Berean Fundamental Church|41.7822|-99.1268|||Burwell|NE
 n357780619|Evangelical Wesleyan Church|41.7808|-99.1395|methodist||Burwell|NE
-n357780621|First Christian Church|41.7789|-99.1365|disciples||Burwell|NE
+n357780621|First Christian Church|41.7789|-99.1365|disciples|817 J St|Burwell|NE|68823|(308) 346-5185|http://fccburwell.org/
 n357780626|United Methodist Church|41.7800|-99.1373|methodist||Burwell|NE
-n357780628|Assembly of God Church|41.7839|-99.1318|pentecostal||Burwell|NE
+n357780628|Assembly of God Church|41.7839|-99.1318|pentecostal|210 N 6th Ave|Burwell|NE|68823|(308) 346-4173|http://www.ag.org/
 n357780633|Community Christian Church|41.7817|-99.1332|||Burwell|NE
 n357780969|Lillian Church of Christ|41.5900|-99.6454|churchofchrist||Broken Bow|NE
 n357781033|First Mennonite Church|41.4061|-99.6498|mennonite||Broken Bow|NE
-n357781035|First Baptist Church|41.4015|-99.6433|baptist||Broken Bow|NE
-n357781038|Church of God|41.4021|-99.6433|pentecostal||Broken Bow|NE
-n357781040|Our Saviour Lutheran Church|41.4021|-99.6447|lutheran||Broken Bow|NE
-n357781042|Saint Joseph Catholic Church|41.4021|-99.6467|catholic||Broken Bow|NE
-n357781047|First Presbyterian Church|41.4115|-99.6420|presbyterian||Broken Bow|NE
+n357781035|First Baptist Church|41.4015|-99.6433|baptist|1002 S E St|Broken Bow|NE|68822|(308) 872-2263|https://sites.google.com/site/bbfbcne
+n357781038|Church of God|41.4021|-99.6433|pentecostal|1105 S E St|Broken Bow|NE|68822|(308) 214-0839
+n357781040|Our Saviour Lutheran Church|41.4021|-99.6447|lutheran|1221 S E St|Broken Bow|NE|68822|(308) 872-5093|http://oursaviorchurch.org
+n357781042|Saint Joseph Catholic Church|41.4021|-99.6467|catholic|1407 S E St|Broken Bow|NE|68822|(308) 872-5809|http://stjoecatholic.org/
+n357781047|First Presbyterian Church|41.4115|-99.6420|presbyterian|925 N H St|Broken Bow|NE|68822|(308) 872-2302|http://www.fpcbb.org/
 n357781050|Berean Fundamental Church|41.3988|-99.6377|||Broken Bow|NE
 n357781053|Church of Christ|41.3995|-99.6307|churchofchrist||Broken Bow|NE
-n357781057|Custer United Methodist Parish|41.3972|-99.6327|methodist||Broken Bow|NE
-n357781059|Assembly of God Church|41.4007|-99.6331|pentecostal||Broken Bow|NE
-n357781062|Saint Pauls Lutheran Church|41.3994|-99.6410|lutheran||Broken Bow|NE
+n357781057|Custer United Methodist Parish|41.3972|-99.6327|methodist|1000 S 3rd Ave|Broken Bow|NE|68822|(308) 872-5963|https://bbumc.servantkeeper-sites.com/
+n357781059|Assembly of God Church|41.4007|-99.6331|pentecostal|606 S 3rd Ave|Broken Bow|NE|68822|(308) 872-5332
+n357781062|Saint Pauls Lutheran Church|41.3994|-99.6410|lutheran|Church: 741 South 9th Avenue Office:|Broken Bow|NE|68822|(308) 872-3158|http://www.splc-wels.net/
 n357781064|Christian Life Center|41.4083|-99.6357|||Broken Bow|NE
 n357781067|Church of the Nazarene|41.4121|-99.6409|nazarene||Broken Bow|NE
-n357781069|Saint Johns Episcopal Church|41.4115|-99.6413|episcopal||Broken Bow|NE
+n357781069|Saint Johns Episcopal Church|41.4115|-99.6413|episcopal|620 N 10th Ave|Broken Bow|NE|68822|(308) 872-5900
 n357781075|First Christian Church|41.3986|-99.6234|disciples||Broken Bow|NE
 n357781090|United Methodist Church|41.3960|-99.3820|methodist||Berwyn|NE
 n357781092|Weissert Church of God|41.4684|-99.4421|pentecostal||Broken Bow|NE
-n357781113|Assumption of Blessed Virgin Mary Church|41.6428|-99.3695|||Sargent|NE
-n357781115|United Methodist Church|41.6425|-99.3695|methodist||Sargent|NE
+n357781113|Assumption of Blessed Virgin Mary Church|41.6428|-99.3695|catholic|300 2nd St|Sargent|NE|68874|(308) 872-5809
+n357781115|United Methodist Church|41.6425|-99.3695|methodist|208 2nd St|Sargent|NE|68874|(308) 527-3421|http://www.umc.org/
 n357781118|Peace Lutheran Church|41.6425|-99.3682|lutheran||Sargent|NE
-n357781119|Church of Christ|41.6395|-99.3695|churchofchrist||Sargent|NE
-n357781121|Evangelical Free Church|41.6402|-99.3667|||Sargent|NE
+n357781119|Church of Christ|41.6395|-99.3695|churchofchrist|200 2nd St|Sargent|NE|68874|(308) 527-3509|http://www.church-of-christ.org
+n357781121|Evangelical Free Church|41.6402|-99.3667||106 W Main St|Sargent|NE|68874|(308) 527-3369|https://sargentefc.wordpress.com/
 n357781128|Saint Marys Catholic Church|41.1410|-99.7617|catholic||Oconto|NE
 n357781131|United Methodist Church|41.1420|-99.7650|methodist||Oconto|NE
-n357781143|Immanuel Lutheran Church|41.4831|-99.7614|lutheran|328 East Brotherton Avenue|Merna|NE
+n357781143|Immanuel Lutheran Church|41.4831|-99.7614|lutheran|328 East Brotherton Avenue|Merna|NE|68856|(308) 643-2302|https://www.lcms.org/
 n357781146|United Methodist Church|41.4859|-99.7617|methodist|356 North Thomas Street|Merna|NE
 n357781148|Saint Pauls Catholic Church|41.4841|-99.7604|catholic||Merna|NE
 n357781151|Saint Thomas Church|41.2231|-99.3005|||Mason City|NE
 n357781165|Westcott Baptist Church|41.5606|-99.2407|baptist||Comstock|NE
 n357781167|Comstock United Methodist Church|41.5606|-99.2407|methodist||Comstock|NE
-n357781177|Callaway Community Church|41.2945|-99.9165|nondenom||Callaway|NE
-n357781179|United Methodist Church|41.2892|-99.9232|methodist||Callaway|NE
-n357781182|Callaway Lutheran Church|41.2872|-99.9246|lutheran||Callaway|NE
-n357781184|Saint Boniface Catholic Church|41.2897|-99.9218|catholic||Callaway|NE
+n357781177|Callaway Community Church|41.2945|-99.9165|nondenom|705 E Stebbins St|Callaway|NE|68825|(308) 836-2795|http://www.callawaycommunitychurch.org/
+n357781179|United Methodist Church|41.2892|-99.9232|methodist|207 E Morse St|Callaway|NE|68825|(308) 836-2334|http://www.umc.org/
+n357781182|Callaway Lutheran Church|41.2872|-99.9246|lutheran|416 S Cameron Ave|Callaway|NE|68825|(308) 836-2644
+n357781184|Saint Boniface Catholic Church|41.2897|-99.9218|catholic|204 S Morgan Ave|Callaway|NE|68825|(308) 836-2606|https://st-boniface-catholic-church-ne.hub.biz
 n357781191|Sacred Heart Catholic Church|41.2878|-99.3818|catholic||Ansley|NE
 n357781201|Fundamental Baptist Church|41.2915|-99.3834|baptist||Ansley|NE
-n357781249|Saint Anselms Catholic Church|41.6186|-99.8650|catholic||Anselmo|NE
+n357781249|Saint Anselms Catholic Church|41.6186|-99.8650|catholic|201 W Rolla Ave|Anselmo|NE|68813|(308) 872-5809
 n357781251|Open Bible Standard Church|41.6186|-99.8651|||Anselmo|NE
 n357781418|United Methodist Church|41.4249|-99.1255|methodist||Arcadia|NE
 n357781485|Christian Church|41.1575|-99.1556|||Litchfield|NE
-n357781497|Faith Lutheran Church|41.0906|-99.0790|lutheran||Hazard|NE
-n357781502|Saint Gabriel Catholic Church|41.0905|-99.0791|catholic||Hazard|NE
+n357781497|Faith Lutheran Church|41.0906|-99.0790|lutheran|308 Munn St|Hazard|NE|68844|(308) 452-3013|http://www.faithgracelutheran.org
+n357781502|Saint Gabriel Catholic Church|41.0905|-99.0791|catholic|Hazard North East|Hazard|NE|68844
 n357783295|Saint Patricks Catholic Church|41.0100|-99.6226|catholic||Eddyville|NE
 n357783297|United Methodist Church|41.0136|-99.6246|methodist||Eddyville|NE
-w1170957407|Christian Church|41.2887|-99.3806|||Ansley|NE
-w1170957408|Ansley First Baptist Church|41.2882|-99.3793|baptist||Ansley|NE
+o263737799304028|Mason City First Baptist Church|41.2213|-99.2986|baptist|687 Prentiss St|Mason City|NE|68855|(308) 732-3232|https://www.masoncityfbc.com/
+o267078652193652|United Church of Christ|41.9371|-99.8651|ucc|215 Lincoln Ave|Brewster|NE|68821|(308) 547-0428|http://www.ucc.org
+o268405270005640|Forged In Faith Oak Ministries|41.4240|-99.1303||145 Hastings St|Arcadia|NE|68815|(308) 789-6510
+o33487646103450|Free Methodist Church of Broken Bow|41.3996|-99.6408|methodist|741 S 9th Ave|Broken Bow|NE|68822|(308) 546-7097
+o33801808035612|Third City Christian Church|41.3986|-99.6232|disciples|831 Buffalo Run Rd|Broken Bow|NE|68822|(308) 384-5038|http://www.thirdcityc.org/tcbb
+o36257770038180|Arcadia Methodist Church|41.4215|-99.1252|methodist|235 S Reynolds St|Arcadia|NE|68815|(308) 789-6613|http://www.umc.org
+o9401530972122|Broken Bow Berean Bible Church|41.4102|-99.6727|nondenom|2419 Memorial Drive|Broken Bow|NE|68822|(308) 872-6408|http://brokenbowberean.com/
+w1170957407|Christian Church|41.2887|-99.3806||821 Douglas St|Ansley|NE|68814|(308) 935-1359|https://ansleyne.com/ansley-church-directory
+w1170957408|Ansley First Baptist Church|41.2882|-99.3793|baptist|502 Main St|Ansley|NE|68814|(402) 413-1566|http://bit.ly/1OSC5Pn
 w1170957409|Ansley United Methodist Church|41.2872|-99.3807|methodist|602 Keene Street|Ansley|NE|68814|(308) 935-1979|http://www.allparish.org/ansley-umc/
-w1208387230|Burwell Baptist Church|41.7800|-99.1265|baptist||Burwell|NE
+w1208387230|Burwell Baptist Church|41.7800|-99.1265|baptist|137 I St|Burwell|NE|68823|(308) 346-4119|http://burwellbaptist.com/
 w446158648|Broken Bow Seventh-day Adventist Church|41.4084|-99.6421|adventist|403 North 10th Avenue|Broken Bow|NE|68822|(308) 872-5711|http://brokenbow22.adventistchurchconnect.org/

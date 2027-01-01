@@ -1,11 +1,11 @@
 n10577919906|Herod Springs Baptist Church|37.5805|-88.4356|baptist||Harrisburg|IL
-n11478252864|Grand Rivers Missionary Baptist Church|37.0040|-88.2360|baptist||Grand Rivers|KY
+n11478252864|Grand Rivers Missionary Baptist Church|37.0040|-88.2360|baptist|1699 J H O'Bryan Ave|Grand Rivers|KY|42045|(270) 362-8809|http://www.grandriverbaptist.com
 n11913739369|Hampton Methodist Church|37.2832|-88.3695|methodist|719 Hampton Road|Salem|KY|42047|||Su 09:30-11:30; We 18:00-19:00
-n2439751092|Calvert City church of Christ|37.0034|-88.3497|nondenom||Calvert City|KY
+n2439751092|Calvert City church of Christ|37.0034|-88.3497|nondenom|4625 US-62|Calvert City|KY|42029|(270) 395-4210|http://www.calvertchurchofchrist.com/
 n3237371156|Reidland Methodist Church|37.0169|-88.5319|methodist||Reidland|KY
-n3237384044|Reidland Baptist Church|37.0152|-88.5327|baptist|5559 Benton Road|Paducah|KY|42003
-n354049894|Anderson Church|37.2978|-88.9042|||Belknap|IL
-n354049974|Antioch Church|37.9067|-88.8266|||Hanaford|IL
+n3237384044|Reidland Baptist Church|37.0152|-88.5327|baptist|5559 Benton Road|Paducah|KY|42003|(270) 898-6243|http://reidlandbaptist.com/
+n354049894|Anderson Church|37.2978|-88.9042||6299-6273 Boaz Rd|Belknap|IL|62956
+n354049974|Antioch Church|37.9067|-88.8266|methodist|3013 Antioch Rd|Hanaford|IL|62896|(618) 937-4808|http://umc.org
 n354050219|Asbury Church|37.8639|-88.1728|||New Haven|IL
 n354050415|Audubon Church|37.1487|-88.4812|||Paducah|IL
 n354050682|Ballowe Church|37.3802|-88.9094|||Vienna|IL
@@ -20,8 +20,8 @@ n354052353|Bethlehem Church|37.8787|-88.3431|||Omaha|IL
 n354052410|Bethel Church|37.9434|-88.9426|||Orient|IL
 n354052464|Bethel Church|37.6442|-88.3923|||Equality|IL
 n354095848|Boner Chapel|37.8759|-88.9240|||West Frankfort|IL
-n354098061|Busby Church|37.5356|-88.9701|||Goreville|IL
-n354098159|Caldwell Church|37.9303|-88.8903|||West Frankfort|IL
+n354098061|Busby Church|37.5356|-88.9701|baptist|7715 IL-37|Goreville|IL|62939|(618) 995-9415|https://www.mapquest.com/.../busby-chapel-free-will-baptist-290618749
+n354098159|Caldwell Church|37.9303|-88.8903|baptist|4630 Deering Rd|West Frankfort|IL|62896|(618) 937-6032
 n354098598|Casey Spring Church|37.4462|-88.8426|||Vienna|IL
 n354099933|Church of God|37.8195|-88.8062|pentecostal||Pittsburg|IL
 n354100307|Chapman Grove Church|37.9553|-88.2178|||Emma|IL
@@ -29,34 +29,34 @@ n354100475|Cumberland Church|37.2209|-88.8106|||Joppa|IL
 n354100594|Cross Roads Church|37.9364|-88.5039|||Broughton|IL
 n354101117|Concord Church|37.4198|-88.8020|||Vienna|IL
 n354101280|Dillingham Church|37.8267|-88.7360|||Thompsonville|IL
-n354101332|Ditney Ridge Church|37.9889|-88.2828|||Norris City|IL
-n354101464|County Line Church|37.8631|-88.7848|||Thompsonville|IL
-n354102199|Dixon Springs Church|37.3798|-88.6626|||Paducah|IL
+n354101332|Ditney Ridge Church|37.9889|-88.2828|baptist|752 County Rd 500 E|Norris City|IL|62869|(618) 384-9307|https://ditney-ridge-baptist-church-522539.churchcenter.com/setup
+n354101464|County Line Church|37.8631|-88.7848||18400 Jordans Fort Rd|Thompsonville|IL|62890|(618) 932-6474
+n354102199|Dixon Springs Church|37.3798|-88.6626|baptist|978 State Highway 146 W|Paducah|IL|62938|(618) 949-3726
 n354102628|Ebenezer Church|37.9664|-88.3378|||Norris City|IL
-n354102642|Ebenezer Church|37.8567|-88.6967|||Galatia|IL
+n354102642|Ebenezer Church|37.8567|-88.6967|nondenom|1350 Ebenezer Church Rd|Galatia|IL|62890|(618) 499-7585
 n354102971|Eakin Grove Church|37.9820|-88.9559|||West City|IL
-n354103402|Fountain Church|37.6396|-88.9588|||Marion|IL
+n354103402|Fountain Church|37.6396|-88.9588|methodist|10805 Shadow Rd|Marion|IL|62959|(618) 964-1480|http://www.umc.org
 n354103409|Emma Concord Church|37.9801|-88.1208|||Emma|IL
 n354103830|Forest Church|37.9652|-88.9555|||Benton|IL
 n354104095|Evangelical Church|37.7956|-88.9412|||Johnston City|IL
 n354104965|Friendship Church|37.5748|-88.9929|||Goreville|IL
 n354105770|Fields Church|37.7439|-88.1823|||Shawneetown|IL
 n354106068|Gholson Grove Church|37.9073|-88.4850|||Broughton|IL
-n354106127|Gilead Church|37.4825|-88.7720|||Vienna|IL
+n354106127|Gilead Church|37.4825|-88.7720|presbyterian|4385 Gilead Church Rd|Vienna|IL|62985|(618) 695-2653|http://gileadcp.org/
 n354106927|Freedom Church|37.6701|-88.9467|||Marion|IL
-n354107348|Grange Church|37.6481|-88.9865|||Marion|IL
-n354107841|Hillerman Baptist Church|37.2287|-88.8903|baptist|4112 Hillerman Road|Grand Chain|IL|62941
+n354107348|Grange Church|37.6481|-88.9865|baptist|9950 Grassy Rd|Marion|IL|62959|(618) 964-1317
+n354107841|Hillerman Baptist Church|37.2287|-88.8903|baptist|4112 Hillerman Road|Grand Chain|IL|62941|(618) 543-9496|https://www.churchunion.us/company-hillerman-baptist-church-in-grand-chain-il-16581
 n354109144|Hickory Hill Church|37.9370|-88.5173|||Broughton|IL
 n354109152|Hickory Hill Church|37.7348|-88.2875|||Junction|IL
-n354109273|Hickory Grove Church|37.6178|-88.9926|||Goreville|IL
-n354110574|Harmony Church|37.8625|-88.8826|||West Frankfort|IL
+n354109273|Hickory Grove Church|37.6178|-88.9926||1559 Childers Rd|Goreville|IL|62959|(618) 964-1766|https://www.youtube.com/watch
+n354110574|Harmony Church|37.8625|-88.8826|baptist|14715 Harmony Church Rd|West Frankfort|IL|62896|(618) 937-2878
 n354110945|Hopewell Church|37.3787|-88.9892|||Cypress|IL
-n354112859|Jackson Grove Baptist Church|37.9939|-88.8123|baptist||Hanaford|IL
+n354112859|Jackson Grove Baptist Church|37.9939|-88.8123|baptist|9002 Bessie Rd|Hanaford|IL|62812|(618) 435-3041|http://www.churchangel.com/church/Jackson-Grove-Baptist-Church-72909.htm
 n354114827|Ingram Hill Church|37.7098|-88.5145|||Harrisburg|IL
 n354115155|Indian Camp Church|37.6878|-88.7403|||Carrier Mills|IL
 n354115842|Knob Prairie Church|37.9987|-88.7665|||Hanaford|IL
 n354117627|Liberty Church|37.9353|-88.6428|||Thompsonville|IL
-n354117637|Liberty Church|37.8204|-88.8364|||Pittsburg|IL
+n354117637|Liberty Church|37.8204|-88.8364|baptist|17582 Co Rd 2|Pittsburg|IL|62959|(618) 983-5194
 n354117648|Liberty Church|37.8893|-88.7407|||Thompsonville|IL
 n354117664|Liberty Church|37.7742|-88.7028|||Harrisburg|IL
 n354117989|Lone Oak Church|37.8053|-88.5531|||Raleigh|IL
@@ -67,14 +67,14 @@ n354121012|New Hope Church|37.3239|-88.7973|||Vienna|IL
 n354121071|New Hope Church|37.9792|-88.8998|||Benton|IL
 n354121253|New Salem Church|37.9950|-88.5684|||McLeansboro|IL
 n354121378|Mount Zion Church|37.6660|-88.6081|||Carrier Mills|IL
-n354121392|Mount Zion Church|37.8784|-88.7623|||Thompsonville|IL
+n354121392|Mount Zion Church|37.8784|-88.7623|baptist|1043 S Thompsonville Rd|Thompsonville|IL|62890|(618) 627-2556|https://www.mtzionchurch.org/
 n354121567|Mount Mission Church|37.1906|-88.7601|||Metropolis|IL
 n354121702|Mount Olive Church|37.4984|-88.9001|||Vienna|IL
 n354121709|Mount Olive Church|37.9112|-88.2628|||Omaha|IL
 n354121771|Mount Hebron Church|37.2217|-88.8059|||Joppa|IL
 n354121856|Mount Pleasant Church|37.7167|-88.8151|||Marion|IL
 n354121928|Mount Pleasant Church|37.6662|-88.3932|||Equality|IL
-n354122568|McKinney Chapel|37.6031|-88.9381|||Goreville|IL
+n354122568|McKinney Chapel|37.6031|-88.9381||532 McKinney Chapel Rd|Goreville|IL|62959|(618) 995-2476
 n354124004|Oak Grove Cumberland Presbyterian Church|37.2451|-88.8601|presbyterian||Joppa|IL
 n354124010|Oak Grove Church|37.4070|-88.9515|||Vienna|IL
 n354125167|North Fork Church|37.9409|-88.4075|||Broughton|IL
@@ -85,15 +85,15 @@ n354127197|Old Cottonwood Church|37.8564|-88.1931|||New Haven|IL
 n354127489|Old Village Church|37.9369|-88.2883|||Omaha|IL
 n354130234|Rock Springs Church|37.4587|-88.7289|||Vienna|IL
 n354130789|Pleasant Grove Church|37.9012|-88.4381|||Broughton|IL
-n354130992|Plumville Church|37.7520|-88.8359|||Pittsburg|IL
+n354130992|Plumville Church|37.7520|-88.8359|baptist|17652 Galatia Post Rd|Pittsburg|IL|62959
 n354131080|Poplar Church|37.8714|-88.3723|||Eldorado|IL
-n354131232|Pleasant Ridge Church|37.4559|-88.8570|||Vienna|IL
+n354131232|Pleasant Ridge Church|37.4559|-88.8570||495 Pleasant Ridge Rd|Vienna|IL|62995|(618) 771-7324|https://theridgeil.com/give
 n354131470|Perry Church|37.9667|-88.2395|||Norris City|IL
 n354132903|Providence Church|37.6924|-88.6855|||Carrier Mills|IL
 n354132970|Rector Church|37.9345|-88.5962|||Galatia|IL
-n354133964|Powell Church|37.9697|-88.2954|||Norris City|IL
-n354134954|Powers United Methodist Church|37.1912|-88.6764|methodist||Metropolis|IL
-n354135321|Saint Johns Church|37.2642|-88.7053|||Metropolis|IL
+n354133964|Powell Church|37.9697|-88.2954|baptist|423 County Rd 640 N|Norris City|IL|62869
+n354134954|Powers United Methodist Church|37.1912|-88.6764|methodist|3210 Illinois 145 Rd|Metropolis|IL|62960|(618) 524-9471|http://powersumc.org
+n354135321|Saint Johns Church|37.2642|-88.7053|lutheran|5187 Old Marion Rd|Metropolis|IL|62960|(618) 524-4796|http://www.sjlcmetro.com/
 n354137305|Sincere Church|37.3334|-88.6339|||Paducah|IL
 n354137428|South America Church|37.7089|-88.6762|||Carrier Mills|IL
 n354138732|Shiloh Church|37.9717|-88.3839|||Norris City|IL
@@ -102,7 +102,7 @@ n354138749|Shiloh Church|37.6817|-88.9240|||Marion|IL
 n354139130|Siloam Church|37.1220|-88.4964|||Paducah|IL
 n354139406|Smith Church|37.9659|-88.5726|||McLeansboro|IL
 n354141375|Ridenhower Church|37.4059|-88.8740|||Vienna|IL
-n354142215|Union Chapel|37.8046|-88.6050|||Galatia|IL
+n354142215|Union Chapel|37.8046|-88.6050||2210 Droit Rd|Galatia|IL|62935
 n354142498|Union Grove Church|37.7862|-88.8362|||Pittsburg|IL
 n354142657|Union Grove Church|37.8353|-88.6520|||Galatia|IL
 n354142835|Union Church|37.8831|-88.7901|||Thompsonville|IL
@@ -112,13 +112,13 @@ n354143784|Saline Valley Church|37.6764|-88.4987|||Harrisburg|IL
 n354145057|Saint Pauls Church|37.8412|-88.8959|||Johnston City|IL
 n354145357|Saint Patricks Church|37.8120|-88.1564|||Shawneetown|IL
 n354148169|Spring Grove Church|37.7384|-88.7201|||Carrier Mills|IL
-n354149029|Star Church|37.8739|-88.4534|||Eldorado|IL
-n354149110|Upper Salem Church|37.2203|-88.7301|||Metropolis|IL
-n354150563|Walnut Grove Church|37.6728|-88.5648|||Harrisburg|IL
+n354149029|Star Church|37.8739|-88.4534||4925 IL-142 N|Eldorado|IL|62930|(618) 273-3226|http://www.stargbchurch.com/
+n354149110|Upper Salem Church|37.2203|-88.7301|baptist|2997 North Ave|Metropolis|IL|62960|(618) 524-1777|http://www.myweavercreek.com
+n354150563|Walnut Grove Church|37.6728|-88.5648|baptist|2085 Walnut Grove Rd|Harrisburg|IL|62946|(618) 252-3312|http://walnutgrovebaptistchurch.org
 n354150840|Townmount Church|37.8959|-88.9606|||West Frankfort|IL
 n354152420|Webbtown Church|37.5395|-88.8992|||Goreville|IL
 n354154731|West Eden Church|37.3395|-88.9981|||Cypress|IL
-n354155333|Williams Prairie Church|37.8462|-88.8495|||Johnston City|IL
+n354155333|Williams Prairie Church|37.8462|-88.8495|nondenom|16960 Dean Rd|Johnston City|IL|62951
 n354156887|Sulphur Springs Church|37.6925|-88.4203|||Harrisburg|IL
 n354156956|Summers Church|37.8150|-88.7118|||Galatia|IL
 n354157149|Taylor Methodist Church|37.4834|-88.8459|methodist||Vienna|IL
@@ -130,20 +130,20 @@ n354166481|New Hope Church|37.5415|-88.4829|||Eddyville|IL
 n354166486|New Home Church|37.5268|-88.5691|||Eddyville|IL
 n354166505|New Salem Church|37.5720|-88.8373|||Creal Springs|IL
 n354166512|New Liberty Church|37.5425|-88.5245|||Eddyville|IL
-n354166520|New Liberty Church|37.4637|-88.5984|||Eddyville|IL
+n354166520|New Liberty Church|37.4637|-88.5984||20 Old Tannery Rd|Eddyville|IL|62928|(618) 672-4289
 n354166600|Mount Grove Church|37.6037|-88.4575|||Harrisburg|IL
-n354166617|Mount Moriah Church|37.6189|-88.7637|||New Burnside|IL
+n354166617|Mount Moriah Church|37.6189|-88.7637|baptist|1563 Palzo Rd|New Burnside|IL|62922|(618) 996-3466
 n354166624|Mount Pleasant Church|37.2117|-88.5773|||Paducah|IL
 n354166629|Mount Pleasant Church|37.4867|-88.4492|||Rosiclare|IL
-n354166634|Mount Sterling Church|37.1373|-88.5470|||Paducah|IL
+n354166634|Mount Sterling Church|37.1373|-88.5470||1780 Mount Sterling Rd|Paducah|IL|62910|(618) 564-2616|http://www.mtsterlingchurch.com/
 n354166641|Mount Zion Baptist Church|37.4056|-88.6109|baptist||Eddyville|IL
 n354166646|Pleasant Hill Church|37.5228|-88.6053|||Eddyville|IL
 n354166659|Pleasant Hill Church|37.5348|-88.3278|||Elizabethtown|IL
 n354166676|Potter Church|37.5106|-88.1436|||Cave-in-Rock|IL
 n354166707|Pleasant Ridge Church|37.5792|-88.5887|||Eddyville|IL
 n354168377|Wagman Chapel|37.3601|-88.4887|||Golconda|IL
-n354168382|Waldo Baptist Church|37.1748|-88.6134|baptist||Paducah|IL
-n354168436|Walnut Grove Church|37.5967|-88.7414|||New Burnside|IL
+n354168382|Waldo Baptist Church|37.1748|-88.6134|baptist|6970 Waldo Church Rd|Paducah|IL|62960|(618) 564-2180|http://www.waldobaptist.org
+n354168436|Walnut Grove Church|37.5967|-88.7414|baptist|16445 US-45|New Burnside|IL|62967|(618) 777-2934|http://walnutgrovebaptistchurch.org
 n354168440|Waltersburg Church|37.3851|-88.5762|||Golconda|IL
 n354168455|Yellow Springs Church|37.5770|-88.2320|||Shawneetown|IL
 n354168468|Zion Hill Church|37.5348|-88.6914|||New Burnside|IL
@@ -169,81 +169,81 @@ n354170230|Antioch Church|37.2831|-88.5878|||Paducah|IL
 n354170234|Antioch Church|37.5245|-88.1256|||Cave-in-Rock|IL
 n354186081|Community Church|37.9462|-88.9612|nondenom||Orient|IL
 n354208821|Central United Methodist Church|37.8992|-88.9181|methodist||West Frankfort|IL
-n354208824|Calvary Southern Baptist Church|37.8978|-88.9104|baptist||West Frankfort|IL
+n354208824|Calvary Southern Baptist Church|37.8978|-88.9104|baptist|1408 E Main St|West Frankfort|IL|62896|(618) 932-2614|http://www.gracebaptistfellowship.com/
 n354208832|Benton Christian Church|37.9909|-88.9209|||Benton|IL
 n354208836|Assembly of God Church|37.8939|-88.9223|pentecostal||West Frankfort|IL
-n354208854|Apostolic Faith Assembly Church|37.8978|-88.9031|pentecostal||West Frankfort|IL
-n354208857|First Presbyterian Church|37.9017|-88.9270|presbyterian||West Frankfort|IL
+n354208854|Apostolic Faith Assembly Church|37.8978|-88.9031|pentecostal|1904 E Main St|West Frankfort|IL|62896|(618) 932-2218|http://www.upci.org
+n354208857|First Presbyterian Church|37.9017|-88.9270|presbyterian|411 N Emma St|West Frankfort|IL|62896|(618) 937-4944
 n354208861|First Northern Baptist Church|37.8970|-88.9094|baptist||West Frankfort|IL
-n354208875|First Christian Church|37.8967|-88.9265|disciples||West Frankfort|IL
+n354208875|First Christian Church|37.8967|-88.9265|disciples||West Frankfort|IL||(618) 932-6360|https://www.instagram.com/firstchristianchurchwf/
 n354208883|First Church of the Nazarene|37.8998|-88.9159|nazarene||West Frankfort|IL
-n354208898|First Baptist Church of Benton|37.9956|-88.9209|baptist||Benton|IL
-n354208905|Church of God|37.8928|-88.9228|pentecostal||West Frankfort|IL
-n354208909|First Church of the Nazarene|37.9962|-88.9073|nazarene||Benton|IL
+n354208898|First Baptist Church of Benton|37.9956|-88.9209|baptist|201 S Main St|Benton|IL|62812|(618) 438-7661|https://bentonfirstbaptist.org
+n354208905|Church of God|37.8928|-88.9228|pentecostal||West Frankfort|IL||(618) 937-3559|http://tcogonline.org/
+n354208909|First Church of the Nazarene|37.9962|-88.9073|nazarene|109 N 9th St|Benton|IL|62812|(812) 307-8714|https://www.bentonnaz.com
 n354209729|Glad Tidings Church|37.9020|-88.9328|||West Frankfort|IL
-n354209733|Heights Church of God|37.8953|-88.9097|pentecostal||West Frankfort|IL
-n354209749|First Christian Church|37.9942|-88.9201|disciples||Benton|IL
-n354209780|Trinity United Methodist Church|37.9006|-88.9037|methodist||West Frankfort|IL
+n354209733|Heights Church of God|37.8953|-88.9097|pentecostal|1418 E Clark St|West Frankfort|IL|62896|(618) 932-6040
+n354209749|First Christian Church|37.9942|-88.9201|disciples|302 S Main St|Benton|IL|62812|(618) 438-5841|http://bentonfirstchristian.com/
+n354209780|Trinity United Methodist Church|37.9006|-88.9037|methodist|304 N Sunny Slope St|West Frankfort|IL|62896|(618) 932-2866|http://www.wftrinity.com/
 n354209794|Saint Pauls Lutheran Church|37.8987|-88.9155|lutheran||West Frankfort|IL
-n354209798|Second Baptist Church|37.8967|-88.9048|baptist||West Frankfort|IL
+n354209798|Second Baptist Church|37.8967|-88.9048|baptist|1902 E Oak St|West Frankfort|IL|62896|(618) 932-6969|http://secondbaptistwf.org/
 n354209809|First United Methodist Church|37.8981|-88.9334|methodist||West Frankfort|IL
 n354210154|Wesleyan Church|37.8931|-88.9051|methodist||West Frankfort|IL
 n354219220|Dutton Chapel|37.4948|-88.4734|||Eddyville|IL
 n354219378|Bay Valley United Methodist Church|37.3401|-88.6742|methodist||Paducah|IL
-n354219520|First Christian Church|37.4189|-88.8981|disciples||Vienna|IL
+n354219520|First Christian Church|37.4189|-88.8981|disciples|511 N 6th St|Vienna|IL|62995|(618) 658-3211
 n354219530|United Methodist Church of Vienna|37.4164|-88.8962|methodist||Vienna|IL
-n354219547|First Baptist Church|37.4164|-88.8992|baptist||Vienna|IL
+n354219547|First Baptist Church|37.4164|-88.8992|baptist|301 N 7th St|Vienna|IL|62995|(618) 658-3741|http://www.viennafirstbaptist.org/
 n354219565|Church of Christ|37.4128|-88.8956|churchofchrist||Vienna|IL
-n354219873|First Baptist Church|37.7972|-88.2579|baptist||Ridgway|IL
+n354219873|First Baptist Church|37.7972|-88.2579|baptist|306 S Valter St|Ridgway|IL|62979|(618) 272-5921|http://firstb.org
 n354220290|Free Methodist Church|37.8078|-88.4506|methodist||Eldorado|IL
 n354225900|Church of God|37.1245|-88.6270|pentecostal||Brookport|IL
-n354225904|Brookport United Methodist Church|37.1242|-88.6325|methodist||Brookport|IL
-n354225908|Church of Christ|37.1234|-88.6306|churchofchrist||Brookport|IL
+n354225904|Brookport United Methodist Church|37.1242|-88.6325|methodist||Brookport|IL|62910|(618) 564-2372
+n354225908|Church of Christ|37.1234|-88.6306|churchofchrist|508 Crockett St|Brookport|IL|62910|(618) 564-2843|http://www.church-of-christ.org/
 n354227045|First Assembly of God Church|37.7303|-88.9540|pentecostal||Marion|IL
-n354227048|First Apostolic Church|37.7394|-88.9375|pentecostal||Marion|IL
-n354227077|First Christian Church|37.8164|-88.9231|disciples||Johnston City|IL
-n354227079|First Church of the Nazarene|37.7359|-88.9348|nazarene||Marion|IL
-n354227092|First Baptist Church|37.7314|-88.9298|baptist||Marion|IL
-n354227096|First Baptist Church of Johnston City|37.8172|-88.9245|baptist||Johnston City|IL
+n354227048|First Apostolic Church|37.7394|-88.9375|pentecostal|923 N Bentley St|Marion|IL|62959|(618) 997-9461|http://marionfirstac.com/
+n354227077|First Christian Church|37.8164|-88.9231|disciples|505 E Broadway Blvd|Johnston City|IL|62951|(618) 983-6474
+n354227079|First Church of the Nazarene|37.7359|-88.9348|nazarene|809 W White St|Marion|IL|62959|(618) 993-6860|https://marion-first-church-of-the-nazarene.weebly.com/
+n354227092|First Baptist Church|37.7314|-88.9298|baptist|401 W Union St|Marion|IL|62959|(618) 997-9386|https://www.youtube.com/channel/UCp8m3gDsdg0daaw4j5UqfTQ
+n354227096|First Baptist Church of Johnston City|37.8172|-88.9245|baptist|401 E 7th St|Johnston City|IL|62951|(618) 983-6455|http://www.firstchurchgastonia.com/
 n354227098|First Church of Christ Scientist|37.7298|-88.9256|||Marion|IL
 n354227102|Church of God|37.7339|-88.9156|pentecostal||Marion|IL
 n354227120|Church of Christ|37.7271|-88.9344|churchofchrist||Marion|IL
-n354227124|Cedar Grove United Methodist Church|37.7642|-88.9334|methodist||Spillertown|IL
+n354227124|Cedar Grove United Methodist Church|37.7642|-88.9334|methodist|11631 Route 37|Spillertown|IL|62959|(618) 993-5115|http://www.umc.org
 n354227126|Church of God in Christ|37.7275|-88.9295|pentecostal||Marion|IL
-n354227129|Church of God of Prophecy|37.8228|-88.9303|pentecostal||Johnston City|IL
+n354227129|Church of God of Prophecy|37.8228|-88.9303|pentecostal|308 W 12th St|Johnston City|IL|62951|(618) 983-8158|http://www.cogop.org
 n354227169|Marion Christian Center|37.7325|-88.9359|||Marion|IL
-n354227172|Pauls Chapel Missionary Baptist Church|37.7250|-88.9298|baptist||Marion|IL
-n354227202|First United Methodist Church|37.7312|-88.9290|methodist||Marion|IL
+n354227172|Pauls Chapel Missionary Baptist Church|37.7250|-88.9298|baptist|902 S Monroe St|Marion|IL|62959|(618) 993-5124|http://www.churchfinder.com/churches/il/marion/pauls-chapel-baptist-church
+n354227202|First United Methodist Church|37.7312|-88.9290|methodist|208 W Main St|Marion|IL|62959|(618) 993-5421|http://www.umc.org/
 n354227204|Gospel Mission Church|37.8216|-88.9116|||Johnston City|IL
-n354227205|First Presbyterian Church|37.7189|-88.9470|presbyterian||Marion|IL
-n354227208|First United Methodist Church of Johnston City|37.8169|-88.9316|methodist||Johnston City|IL
+n354227205|First Presbyterian Church|37.7189|-88.9470|presbyterian|1200 S Carbon St|Marion|IL|62959|(618) 993-3640|http://marionpresbyterian.org/
+n354227208|First United Methodist Church of Johnston City|37.8169|-88.9316|methodist|400 W Broadway Blvd|Johnston City|IL|62951|(618) 983-5150|http://www.umc.org
 n354227322|Apostolic House of Worship|37.7288|-88.9403|pentecostal||Marion|IL
 n354227324|Bethel African Methodist Episcopal Church|37.7290|-88.9299|methodist||Marion|IL
-n354227793|Saint James Episcopal Church|37.7284|-88.9251|episcopal||Marion|IL
-n354227812|Second Baptist Church|37.7284|-88.9423|baptist||Marion|IL
-n354227819|Zion United Church of Christ|37.7292|-88.9362|ucc||Marion|IL
+n354227793|Saint James Episcopal Church|37.7284|-88.9251|episcopal|301 E Thorn St|Marion|IL|62959|(618) 993-2074
+n354227812|Second Baptist Church|37.7284|-88.9423|baptist|308 S Russell St|Marion|IL|62959|(618) 993-2338|http://www.sbcmarion.com/
+n354227819|Zion United Church of Christ|37.7292|-88.9362|ucc|930 W Cherry St|Marion|IL|62959|(618) 997-5190|http://www.zucc.org/
 n354227862|Warder Street Baptist Church|37.7278|-88.9256|baptist||Marion|IL
-n354227864|Washington Avenue Baptist Church|37.8187|-88.9263|baptist||Johnston City|IL
-n354265125|Church of Christ|37.9998|-88.9217|churchofchrist||Benton|IL
+n354227864|Washington Avenue Baptist Church|37.8187|-88.9263|baptist|304 E 9th St|Johnston City|IL|62951|(618) 983-5054
+n354265125|Church of Christ|37.9998|-88.9217|churchofchrist||Benton|IL||(618) 438-2911|http://www.bentoncoc.org/
 n354265166|First Church of Christ Scientist|37.9981|-88.9215|||Benton|IL
 n354265193|Trinity Baptist Church|37.9950|-88.9387|baptist||West City|IL
 n354265205|First Apostolic Church|37.9881|-88.9220|pentecostal||Benton|IL
-n358579937|Antioch Church|37.0284|-88.9528|||La Center|KY
+n358579937|Antioch Church|37.0284|-88.9528|baptist|315 Antioch Church Rd|La Center|KY|42024|(270) 665-5998|http://www.antiochlacenter.org/
 n358580747|Barnett Chapel|37.3998|-88.2950|||Elizabethtown|KY
-n358581265|Bellview Church|37.0328|-88.6289|||Paducah|KY
-n358581564|Bethel Church|37.0009|-88.8759|||Kevil|KY
-n358581572|Bethel Church|37.0922|-88.8552|||Kevil|KY
-n358581586|Bethel Church|37.3420|-88.3422|||Rosiclare|KY
+n358581265|Bellview Church|37.0328|-88.6289|baptist|4875 Old Mayfield Rd|Paducah|KY|42003|(270) 554-3173|http://www.bellviewbaptist.com/
+n358581564|Bethel Church|37.0009|-88.8759|presbyterian|12304 Wickliffe Rd|Kevil|KY|42053|(270) 876-7239|http://bethelcpchurch.org
+n358581572|Bethel Church|37.0922|-88.8552||12245 Woodville Rd|Kevil|KY|42053|(270) 462-3544|https://www.youtube.com/results
+n358581586|Bethel Church|37.3420|-88.3422|methodist|1416 Lola Rd|Rosiclare|KY|42078|(270) 988-2382|https://www.churchfinder.com/churches/ky/salem/bethel-methodist-church
 n358583622|Calvary Church|37.0634|-88.5967|||Paducah|KY
 n358583940|Carneal Chapel|37.1109|-88.7787|||Metropolis|KY
 n358584369|Cedar Grove Church|37.2238|-88.2931|||Salem|KY
-n358584853|Chestnut Grove Church|37.0395|-88.1709|||Kuttawa|KY
+n358584853|Chestnut Grove Church|37.0395|-88.1709|methodist|87 KY-1271|Kuttawa|KY|42055|(270) 388-2479
 n358584892|Chestnut Hill Church|37.0476|-88.4839|||Paducah|KY
 n358585809|Coon Chapel|37.1151|-88.3573|||Smithland|KY
-n358586314|Crooked Creek Church|37.3565|-88.0816|||Marion|KY
-n358586829|Deer Creek Church|37.3624|-88.2162|||Salem|KY
+n358586314|Crooked Creek Church|37.3565|-88.0816|baptist|261 Crooked Creek Church Dr|Marion|KY|42064|(270) 601-0965
+n358586829|Deer Creek Church|37.3624|-88.2162|baptist|69 Deer Creek Church Rd|Salem|KY|42064|(270) 965-2220|http://dcbcky.com/
 n358587101|Doom Chapel|37.0721|-88.1288|||Kuttawa|KY
-n358587520|Dyer Hill Church|37.2136|-88.3828|||Smithland|KY
+n358587520|Dyer Hill Church|37.2136|-88.3828|baptist|1243 US Highway 60 E|Smithland|KY|42081|(270) 928-4468
 n358587944|Elm Grove Church|37.0664|-88.1228|||Kuttawa|KY
 n358588051|Emmus Church|37.2451|-88.1808|||Salem|KY
 n358589288|Freedom Church|37.3451|-88.1077|||Marion|KY
@@ -252,71 +252,71 @@ n358589960|Glendale Church|37.3678|-88.1723|||Marion|KY
 n358589978|Glenn Chapel|37.1148|-88.1142|||Eddyville|KY
 n358590852|Groves Chapel|37.1645|-88.2084|||Salem|KY
 n358591182|Hamilton Chapel|37.0370|-88.6103|||Paducah|KY
-n358591876|Hebron Church|37.1301|-88.1245|||Eddyville|KY
-n358592302|Highland Church|37.0301|-88.6839|||Lone Oak|KY
+n358591876|Hebron Church|37.1301|-88.1245|baptist|4956 State Route 1943 W|Eddyville|KY|42038|(270) 388-2337|http://www.lifewaylink.com/404.aspx
+n358592302|Highland Church|37.0301|-88.6839|presbyterian|3950 Lovelaceville Rd|Lone Oak|KY|42001|(270) 554-3572|https://highlandcpchurch.com/
 n358592471|Hills Chapel|37.0087|-88.7695|||Paducah|KY
 n358592510|Hilltop Church|37.3284|-88.1911|||Salem|KY
-n358592948|Hopewell Church|37.0353|-88.2060|||Grand Rivers|KY
-n358595538|Lebanon Church|37.0381|-88.6292|||Paducah|KY
+n358592948|Hopewell Church|37.0353|-88.2060|baptist|Hopewell Rd|Grand Rivers|KY|42055|(270) 388-2541|http://www.churchfinder.com/churches/ky/kuttawa/hopewell-baptist-church
+n358595538|Lebanon Church|37.0381|-88.6292|methodist|4620 A T Massa Dr|Paducah|KY|42003|(270) 554-7952|http://umc.org
 n358595875|Liberty Church|37.0868|-88.0069|||Eddyville|KY
 n358595920|Liberty Grove Church|37.3531|-88.2373|||Salem|KY
 n358596124|Little Brown Church|37.3703|-88.2628|||Elizabethtown|KY
 n358596421|Livingston Chapel|37.1459|-88.3484|||Smithland|KY
 n358596779|Lovelace Church|37.2473|-88.2542|||Salem|KY
-n358597078|Macedonia Church|37.0861|-88.1818|||Kuttawa|KY
-n358597657|Maxon Church|37.0795|-88.7459|||Paducah|KY
-n358598034|McKendree Church|37.0527|-88.8119|||Kevil|KY
+n358597078|Macedonia Church|37.0861|-88.1818|baptist|3124 State Route 93 N|Kuttawa|KY|42055|(270) 388-8078|http://www.macedoniabc.org/
+n358597657|Maxon Church|37.0795|-88.7459||7920 Cairo Rd|Paducah|KY|42086|(270) 575-4924|http://www.disciples.org/congregation/listing/maxon-christian-church/claim
+n358598034|McKendree Church|37.0527|-88.8119||2860 McKendree Church Rd|Kevil|KY|42053|(270) 488-3770|http://www.mckendreetoday.com
 n358598500|Millburn Chapel|37.0528|-88.7692|||Paducah|KY
 n358598670|Mint Springs Missionary Church|37.1531|-88.3014|||Smithland|KY
 n358598692|Missionary Church|37.0273|-88.2411|||Grand Rivers|KY
 n358599114|Mount Carmel Church|37.0814|-88.2388|||Grand Rivers|KY
-n358599410|Mount Olive Church|37.6287|-88.0909|||Shawneetown|KY
+n358599410|Mount Olive Church|37.6287|-88.0909|baptist|3695 Mt Olive Rd|Shawneetown|KY|42459|(270) 952-5137
 n358599562|Mount Pleasant Church|37.0787|-88.1184|||Kuttawa|KY
-n358599566|Mount Pleasant Church|37.1106|-88.9467|||La Center|KY
-n358599838|Mount Zion Church|37.0130|-88.1591|||Kuttawa|KY
-n358599841|Mount Zion Church|37.0228|-88.7789|||Paducah|KY
+n358599566|Mount Pleasant Church|37.1106|-88.9467|baptist|576 Mount Pleasant Rd|La Center|KY|42056|(270) 224-2319
+n358599838|Mount Zion Church|37.0130|-88.1591|baptist|3492 State Route 810 S|Kuttawa|KY|42055|(270) 388-9554|https://www.mtzionkuttawa.com/prayer/
+n358599841|Mount Zion Church|37.0228|-88.7789|baptist|9701 Blandville Rd|Paducah|KY|42086|(270) 554-0518|http://www.mtzionpaducah.org/
 n358599860|Mount Zion Church|37.2601|-88.2448|||Salem|KY
 n358600589|New Liberty Church|37.1481|-88.8526|||Joppa|KY
-n358600706|New Union Church|37.3286|-88.2854|||Salem|KY
+n358600706|New Union Church|37.3286|-88.2854|baptist|726 New Union Church Rd|Salem|KY|42078|(270) 988-2122
 n358600730|New Zion Church|37.0237|-88.7709|||Paducah|KY
-n358600808|Newtons Creek Church|37.1585|-88.8761|||Joppa|KY
+n358600808|Newtons Creek Church|37.1585|-88.8761|baptist|12800 Ogden Landing Rd|Joppa|KY|42053|(270) 462-3353|http://linktr.ee/newtoncreekyth
 n358601152|Oak Grove Church|37.0847|-88.9013|||Kevil|KY
-n358601422|Ohio Valley Church|37.0467|-88.4637|||Paducah|KY
+n358601422|Ohio Valley Church|37.0467|-88.4637|baptist|1424 US-60 West|Paducah|KY|42058|(270) 898-3343|https://www.ovbchurch.org/
 n358601443|Old Bethel Church|37.5917|-88.0181|||Sturgis|KY
-n358601646|Old Salem Church|37.2654|-88.2903|||Salem|KY
+n358601646|Old Salem Church|37.2654|-88.2903|baptist|717 Old Salem Church Rd|Salem|KY|42078|(270) 988-4185|https://old-salem-baptist-church-ky.hub.biz/
 n358601751|Olivia Church|37.0978|-88.6864|||Paducah|KY
-n358602038|Palestine Church|37.0987|-88.7484|||Metropolis|KY
+n358602038|Palestine Church|37.0987|-88.7484|methodist|7925 Ogden Landing Rd|Metropolis|KY|42086|(270) 444-9813
 n358602068|Paradise Church|37.0967|-88.2886|||Calvert City|KY
-n358602948|Pinckneyville Church|37.2173|-88.2461|||Salem|KY
+n358602948|Pinckneyville Church|37.2173|-88.2461|baptist|1005 Pinckneyville Rd|Salem|KY|42078|(270) 988-2410
 n358603099|Piney Creek Church|37.2751|-88.0209|||Fredonia|KY
 n358603156|Pisgah Church|37.0164|-88.2431|||Grand Rivers|KY
 n358603278|Pleasant Grove Church|37.0562|-88.6781|||Lone Oak|KY
 n358603289|Pleasant Grove Church|37.3266|-88.2378|||Salem|KY
 n358603401|Pleasant Hill Church|37.0445|-88.9412|||La Center|KY
-n358603404|Pleasant Hill Church|37.0509|-88.0361|||Eddyville|KY
+n358603404|Pleasant Hill Church|37.0509|-88.0361|||Eddyville|KY|||https://www.explorekentuckylake.com/eddyville/churches.htm
 n358603426|Pleasant Hill Church|37.3275|-88.0487|||Marion|KY
 n358603600|Pleasant Valley Church|37.1851|-88.9453|||Joppa|KY
 n358604668|Reburn Church|37.7631|-88.0145|||Uniontown|KY
-n358605339|Rocky Ford Church|37.0326|-88.6109|||Paducah|KY
+n358605339|Rocky Ford Church|37.0326|-88.6109||3420 Pool Rd|Paducah|KY|42003|(931) 981-0411
 n358605539|Rosebowler Church|37.0041|-88.5012|||Reidland|KY
 n358605890|Saint Ambrose Church|37.6100|-88.0306|||Sturgis|KY
-n358606989|Schneidman Road Church|37.0423|-88.6195|||Paducah|KY
+n358606989|Schneidman Road Church|37.0423|-88.6195|baptist|4350 Schneidman Rd|Paducah|KY|42003
 n358607053|Scotts Chapel|37.1809|-88.3584|||Smithland|KY
 n358607137|Seven Branch Church|37.1937|-88.1717|||Salem|KY
 n358607457|Shiloh Church|37.6450|-88.0653|||Shawneetown|KY
 n358607631|Siloem Church|37.3320|-88.1806|||Marion|KY
 n358607739|Sisco Chapel|37.2958|-88.1406|||Marion|KY
-n358607893|Smith Avenue Church|37.0548|-88.5931|||Paducah|KY
-n358608266|Spring Bayou Church|37.0889|-88.8288|baptist|11205 Woodville Road|Kevil|KY|42053
+n358607893|Smith Avenue Church|37.0548|-88.5931||2033 Dixie Ave|Paducah|KY|42003
+n358608266|Spring Bayou Church|37.0889|-88.8288|baptist|11205 Woodville Road|Kevil|KY|42053|(270) 462-3014|http://www.springbayou.com/
 n358608489|Sugar Creek Mission Church|37.1389|-88.2853|||Smithland|KY
-n358608523|Sulphur Spring Church|37.2351|-88.1028|||Fredonia|KY
+n358608523|Sulphur Spring Church|37.2351|-88.1028|baptist|528 Mexico Rd|Fredonia|KY|42064|(270) 965-0005
 n358608808|Thompson Chapel|37.0899|-88.4036|||Smithland|KY
 n358608969|Tuckers Temple Church|37.1312|-88.2281|||Kuttawa|KY
 n358609049|Tyner Chapel|37.2594|-88.2079|||Salem|KY
 n358609081|Union Church|37.3027|-88.1826|||Salem|KY
 n358609265|Vaughn Chapel|37.0076|-88.4264|||Paducah|KY
 n358609579|West Paducah Church|37.0701|-88.7584|||Paducah|KY
-n358609710|White Oak Church|37.1003|-88.6734|||Paducah|KY
+n358609710|White Oak Church|37.1003|-88.6734|baptist|4428 Cairo Rd|Paducah|KY|42001|(270) 442-7319|http://whiteoak.church/
 n358609740|Whites Chapel|37.3895|-88.2500|||Elizabethtown|KY
 n358609968|Woodland Church|37.6870|-88.0134|||Morganfield|KY
 n358610138|Zion Church|37.7173|-88.0189|||Morganfield|KY
@@ -330,7 +330,7 @@ n358612770|Mount Pisgah Church|37.3117|-88.4550|||Golconda|KY
 n358612786|Mount Zion Church|37.4245|-88.0597|||Marion|KY
 n7929690561|Faith Lutheran Church|37.8107|-88.4428|lutheran|901 State Street|Eldorado|IL|62930
 n7949539390|Country Side Christian Church|37.4402|-88.8920|||Vienna|IL
-n7959770296|Freedom Outreach Ministries|37.4100|-88.7934||5515 State Route 146E|Vienna|IL|62995
+n7959770296|Freedom Outreach Ministries|37.4100|-88.7934||5515 State Route 146E|Vienna|IL|62995|(618) 658-2772|https://www.fomchurch.com/
 n8505748551|Little Saline Church|37.6064|-88.6779|||New Burnside|IL
 n9464215802|542 north St. Rosiclare Il.|37.4243|-88.3440|churchofchrist|542 North Street|Rosiclare|IL||||"none"
 n9464364556|First Christian Church|37.4216|-88.3429|methodist|Hopkinton Street|Rosiclare|IL|62982|(618) 285-6210
@@ -338,200 +338,556 @@ n9469475805|Union Pentacost|37.4227|-88.3438|pentecostal|Park Street|Rosiclare|I
 n9476366820|Rosiclare United Methodist Church|37.4221|-88.3452|methodist|303 5th Street|Rosiclare|IL|62982|||Su 09:00-10:00
 n9476424687|Community Independent Baptist Church|37.4437|-88.3483|baptist|248 Three Mile Creek Road|Rosiclare|IL|62982|(618) 285-2422||Su 10:00-12:00, 18:00-19:00; We 19:00-20:00
 n9566463838|Methodist|37.4489|-88.3035|methodist||Elizabethtown|IL
-n967193604|McKinley Ave. Baptist Church|37.7315|-88.5471|baptist||Harrisburg|IL
-n9684008869|Joppa Baptist Church|37.2082|-88.8430|baptist|215 Pearl Street|Jopppa|IL|62953
+n967193604|McKinley Ave. Baptist Church|37.7315|-88.5471|baptist|410 W Sloan St|Harrisburg|IL|62946|(618) 253-8312|http://mabchbg.com/
+n9684008869|Joppa Baptist Church|37.2082|-88.8430|baptist|215 Pearl Street|Jopppa|IL|62953|(618) 543-6610
+o100513745110546|Ohio Valley General Baptist Church|37.7165|-88.1836|baptist|110 Church St|Shawneetown|IL|62984
+o100753697177049|Mizpah General Baptist Church|37.7485|-88.5512|baptist|709 Roberts St|Harrisburg|IL|62946|(618) 252-3766
+o100798301583573|Stone Church Precinct, Hardin County, Illinois|37.4717|-88.3681|||Rosiclare|IL
+o101030639779915|Smithland United Methodist Church|37.1387|-88.4032|methodist|403 Court St|Smithland|KY|42081|(270) 928-2514
+o101146201588806|Heath Church of Christ|37.0859|-88.7985|churchofchrist|10025 Woodville Rd|Kevil|KY|42053|(270) 488-3182|http://heathchurchofchristky.org
+o102160001020616|First Pentecostal Church of Goreville|37.5641|-88.9701|pentecostal|915 N Broadway|Goreville|IL|62939
+o102401134818894|Kingdom Church Paducah|37.0714|-88.6183|baptist|604 S 21st St|Paducah|KY|42003|(270) 277-9122|http://kingdomchurch.live/
+o102542757298296|West Frankfort First Church of God|37.8723|-88.9328|pentecostal|609 State Highway 37|West Frankfort|IL|62896|(618) 927-6096
+o102725045177601|W. Baptist Imaging CT|37.0729|-88.6299|baptist||Paducah|KY
+o102821089121540|Lighthouse Pentecostal Church|37.0459|-88.5013|pentecostal|1598 US Highway 60 W|Ledbetter|KY|42058|(270) 519-2181|http://www.lighthousepentecostal.com/
+o104295981209743|Bandana Community Church|37.1463|-88.9494|nondenom|11524 Oscar Rd|La Center|KY|42022|(270) 224-2119
+o104620468796956|Emmanuel Baptist Church|37.3446|-88.0717|baptist|108 Hillcrest Dr|Marion|KY|42064|(270) 625-3081|http://www.ebcmarion.org
+o106080252155683|Ozark Baptist Church|37.5419|-88.7585|baptist|632 Ozark Road #496|Ozark|IL|62972|(618) 777-2555
+o106546751219446|Southside Baptist Church|37.0611|-88.6149|baptist|2800 Old Mayfield Rd|Paducah|KY|42003|(270) 442-8525
+o10701755654000|Kuttawa United Methodist Church|37.0630|-88.1335|methodist|98 Lake Shore Dr|Kuttawa|KY|42055|(270) 388-2491|http://kuttawaindependentchurch.org/
+o108420217717026|First Baptist Church|37.4468|-88.3046|baptist|198 W Market St|Elizabethtown|IL|62931|(618) 287-2861
+o108446449250600|Tower of Light Church|37.7356|-88.8992||1604 Adams Dr|Marion|IL|62959|(618) 727-8682
+o10925560663321|Caldwell Springs Baptist Church|37.0714|-88.1238|baptist|2212 State Route 855 N|Marion|KY|42064|(270) 988-4329
+o109565129892252|First Christian Church Of Brookport|37.1241|-88.6302|disciples|302 Crockett St|Brookport|IL|62910|(610) 564-2338|http://roseburgfcc.org
+o109600111343938|Living Hope Church of God|37.6862|-88.6328|pentecostal|406 N Main St|Carrier Mills|IL|62917|(815) 822-0710
+o109716090020578|All Nations Church|37.7909|-88.9340||13479 Route 37|Marion|IL|62959|(618) 983-8859|http://www.ancmarion.org/
+o1107088711575|Grace United Methodist Church|37.0779|-88.8737|methodist|325 Kentucky Ave|Kevil|KY|42053|(270) 665-5195
+o110759367301476|Emmaus Baptist Church|37.2435|-88.1840|baptist|315 Emmaus Church Rd|Salem|KY|42078|(270) 988-2354
+o111063356605674|United Church of Paducah|37.0740|-88.6936|methodist|5178 Hinkleville Rd|Paducah|KY|42001|(270) 442-3722|http://UnitedChurchPaducah.com/
+o111135335765173|Piney Fork CP Church|37.2921|-88.0042||4294 Copperas Springs Rd|Marion|KY|42064|(270) 205-1847
+o112618982835180|Oaklawn Baptist Church|37.0398|-88.5692|baptist|500 Oaks Rd|Paducah|KY|42003|(270) 442-1513|https://oaklawnbaptist.org/give
+o113394572710308|Grace Missionary Baptist Church|37.7332|-88.9368|baptist|306 N Vicksburg St|Marion|IL|62959
+o114429457122766|Broughton United Methodist Church|37.9362|-88.4599|methodist|1st St|Broughton|IL|62930|(618) 713-1273
+o115638472828359|Tate's Chapel United Methodist Church|37.8853|-88.6232|methodist|2726 Tates Chapel Rd|Galatia|IL|62935
+o116218980149045|Grangertown Missionary Baptist|37.5505|-88.0042|baptist|KY-109|Sturgis|KY|42459|(270) 333-6845|https://www.youtube.com/@GrangertownBaptistChurch
+o116924980041691|Mt Pleasant Baptist Church|37.0573|-88.5801|baptist|545 Locust Ave|Paducah|KY|42003|(270) 444-7388
+o117519139722316|Glenns Chapel United Methodist|37.1147|-88.1141|methodist|344 Glen Chapel Rd|Eddyville|KY|42038|(270) 388-2479|http://clicks.superpages.com/ct/clickThrough
+o119125094629201|Metro Connect Church|37.1651|-88.7294||2119 North Ave|Metropolis|IL|62960|(270) 331-5871
+o119256898701681|high point church|37.7307|-88.9293||305 W Main St|Marion|IL|62959|(618) 998-9939|http://highpointgrace.com
+o119498551177772|Lake Egypt Christian Church|37.6164|-88.9349||12102 Malibu Ln|Marion|IL|62959|(618) 964-9097|http://www.loecc.org
+o119500580067679|Paducah Seventh-day Adventist Church|37.0197|-88.5269|adventist|5320 Kentucky Dam Rd|Paducah|KY|42003|(270) 898-3010|https://paducahky.adventistchurch.org/
+o11984915622977|New Beginnings Baptist Church|37.1539|-88.7179|baptist|724 E 12th St|Metropolis|IL|62960|(270) 519-5566|http://www.churchfinder.com/churches/il/metropolis/new-beginnings
+o120609603013399|Refuge Temple Church of God in Christ|37.7343|-88.8950|pentecostal|1106 Phemister Dr|Marion|IL|62959|(618) 993-8110
+o12096628385814|Fountain Avenue United Methodist Church|37.0812|-88.6186|methodist|300 Fountain Ave|Paducah|KY|42001|(270) 443-1724|http://www.fountainavenuechurch.com/
+o121831569899320|Creal Springs Pentecostal Church|37.6154|-88.8393|pentecostal|300 W Borton Ave|Creal Springs|IL|62922|(618) 944-3401
+o122106362468790|Gilbertsville Baptist Church Activity Building|37.0237|-88.2994|baptist|2114 Gilbertsville Hwy|Gilbertsville|KY|42044|(270) 362-9474
+o122696631758853|Thompsonville Second Baptist Church|37.9163|-88.7555|baptist|21325 South St|Thompsonville|IL|62890|(618) 627-2361|http://petwellnesscenterpc.com
+o1230279277567|Vienna Church of Christ|37.4219|-88.9120|churchofchrist|560 Old Rte 146 Loop|Vienna|IL|62995|(618) 658-7181|http://www.viennachurchofchrist.com
+o127118712402620|Whiteash Free Will Baptist Church|37.7890|-88.9338|baptist|13339 IL-37|Whiteash|IL|62959|(618) 983-7011|http://www.whiteashchurch.com/
+o127808014089148|United Cumberland Presbyterian Church|37.9797|-88.3257|presbyterian|204 S Powell St|Norris City|IL|62869|(618) 378-3341
+o128234393382327|Pleasant Hill Church|37.0232|-88.0294|||Eddyville|KY|||https://www.explorekentuckylake.com/eddyville/churches.htm
+o128360563099346|The Refuge|37.1498|-88.7238||714 Filmore St|Metropolis|IL|62960|(270) 933-3466
+o129558931783831|Smithland First Baptist Church|37.1397|-88.4052|baptist|237 Court St|Smithland|KY|42081|(270) 928-2245|http://www.smithlandfirstbaptistchurch.com
+o130497256793823|Junction General Baptist Church|37.7113|-88.2275|baptist|9550 Sawmill Rd|Junction|IL|62954|(618) 841-5047
+o131201530504609|Good Shepherd Lutheran Church|37.7182|-88.9467|lutheran|1801 Westminster Dr|Marion|IL|62959|(618) 993-3649|http://gslcmarion.com/
+o131349268246534|Honey Comb Church of God|37.5735|-88.3956|pentecostal|99 Karbers Ridge Rd|Herod|IL|62947|(618) 264-7182|http://honeycombcog.org/
+o131357356091482|Lighthouse Baptist Church|37.7397|-88.6197|baptist|70 Lighthouse Rd|Harrisburg|IL|62946|(618) 252-7579|http://lighthousebaptisthbgillinois.com/
+o132509826581364|First Church of God|37.7005|-88.6350|pentecostal|119 Carrier Mills Rd|Carrier Mills|IL|62917|(618) 994-2545|http://www.firstchurchofgod.com
+o133844928075177|First Love Seventh-day Adventist Church|37.0780|-88.6032|adventist|1029 Oscar Cross Ave|Paducah|KY|42003|(270) 442-5777|http://firstlove22.adventistchurchconnect.org
+o134972425388669|Milburn Chapel Cumberland Presbyterian Church|37.0679|-88.7980|presbyterian|3760 Metropolis Lake Rd|West Paducah|KY|42086|(270) 488-2588|http://www.milburnchapelcpc.com/
+o134988808154181|Wasson Missionary Baptist Church|37.7408|-88.5755|baptist|18 Hickory St|Harrisburg|IL|62946|(618) 253-5026
+o135774633012122|Lutheran Church of the Cross|37.1729|-88.7293|lutheran|2601 North Ave|Metropolis|IL|62960|(618) 524-4628|http://www.lutheranchurchofcross.org/
+o135932273934674|First Pentecostal Church|37.2929|-88.9696|pentecostal|521 E 5th St|Karnak|IL|62956
+o136566123353968|Eddyville Assembly of God|37.0922|-88.0882|pentecostal|101 Amber Ct|Eddyville|KY|42038|(270) 398-6951|http://www.eddyvilleassembly.com/
+o136626153909576|Salt & Light Community Church|37.0306|-88.5449|nondenom|155 Pugh Rd|Paducah|KY|42003|(270) 898-6256|http://www.saltandlightcommunitychurch.org/
+o137309302239811|First Cumberland Presbyterian Church|37.3331|-88.0834|presbyterian|224 W Bellville St|Marion|KY|42064|(270) 965-4746
+o137546535096129|rest Church|37.0827|-88.6105||1200 Jefferson St|Paducah|KY|42001|(270) 619-0818|http://restchurch.net/
+o137796877533636|Chris Cody Ministries|37.0736|-88.7709||3250 Steele Rd|West Paducah|KY|42086
+o139604383157937|Lighthouse Assembly of God Church|37.1722|-88.7467|pentecostal|670 Airport Rd|Metropolis|IL|62960|(618) 524-2256|http://www.lighthouseag.org/
+o14204149199476|Olivet Baptist Church|37.0729|-88.6972|baptist|5186 Hinkleville Rd|Paducah|KY|42001|(270) 442-3267|http://www.obcpaducah.org/
+o142876573589240|Potters Church|37.4715|-88.1674||590 N Mill St|Cave-in-Rock|IL|62919|(618) 289-4869|http://www.yourpotterschurch.com/
+o143689639449931|Rosebower Baptist Church|37.0041|-88.5010|baptist|1120 Tyree Rd|Paducah|KY|42003|(270) 898-3385|http://rosebower.org
+o144039748969476|Family Worship Center|37.8238|-88.9304||400 W 13th St|Johnston City|IL|62951|(618) 983-6395|http://www.yellowpages.com/johnston-city-il/mip/family-worship-center-7319336
+o14457313994886|The 3rd Great Awakening|37.7528|-88.8808||15500 Buckley Rd|Marion|IL|62959||http://www.newhorizonscomchurch.net
+o145042675926216|Center Baptist Church|37.7297|-88.8033|baptist|19400 Crab Orchard Rd|Marion|IL|62959|(618) 982-2000
+o145064600123990|LaMaster Pentecost Church|37.7593|-88.9469|pentecostal|11281 Lamaster Rd|Marion|IL|62959
+o145963485657483|St. John AME Church|37.0914|-88.6308|methodist|1300 Atkins St|Paducah|KY|42001|(270) 933-1368
+o146224276696476|First Christian Church|37.8136|-88.4441|disciples|1125 Walnut St|Eldorado|IL|62930|(618) 273-8190|http://fcceldorado.com/
+o146626319651421|Revival Fire Tabernacle|37.7318|-88.9182||304 N Otis St|Marion|IL|62959|(618) 319-2291
+o148084026759727|SBTkidz|37.0509|-88.5761|baptist|927 Yarbro Ln|Paducah|KY|42003|(270) 444-9678|http://www.southlandbaptisttemple.com
+o149029406466969|New Life Christian Center|37.7399|-88.3434||519 N McHenry St|Equality|IL|62934|(618) 276-4236|https://nlccsi.com/
+o149157514127340|Broadway United Methodist Church|37.0854|-88.6024|methodist|701 Broadway St|Paducah|KY|42001|(270) 443-2401|http://bumcpaducah.org/
+o150541173601289|Marion Second Baptist Church|37.3297|-88.0693|baptist|730 E Depot St|Marion|KY|42064|(270) 625-9129
+o150869940610901|Woodlawn Church|37.0452|-88.5666|presbyterian|3402 Benton Rd|Paducah|KY|42003|(270) 442-7713|https://www.thechurchatwoodlawn.com/
+o15096721039724|Creal Springs United Methodist Church|37.6218|-88.8363|methodist|103 E Sterling St|Creal Springs|IL|62922|(618) 996-2034
+o151264236338846|Creal Springs First Baptist Church|37.6198|-88.8359|baptist|108 E Keely St|Creal Springs|IL|62922|(618) 996-2300|http://crealsprings.net/creal-springs-first-baptist-church.html
+o151325161922794|Calvert City United Methodist Church|37.0203|-88.3321|methodist|571 Oak Park Blvd|Calvert City|KY|42029|(270) 395-4746|http://www.calvertcityumc.com/
+o151528648688349|Steel City Missionary Baptist Church|37.9971|-88.8795|baptist|9241 Crawford St|Benton|IL|62812
+o151537052982302|Fairview Baptist Church|37.0775|-88.9673|baptist|373 Forest St|La Center|KY|42056|(270) 665-5084|https://give.tithe.ly/
+o153153854884968|Iuka First Baptist Church|37.0047|-88.5184|baptist|320 Castleton Pike|Paducah|KY|42003|(270) 898-5734
+o153251927708077|Ninth Street Tabernacle Baptist|37.0909|-88.6093|baptist|800 N 9th St|Paducah|KY|42001|(270) 442-3065|http://www.nstmin.org
+o153336714067435|Faith Assembly Fellowship|37.8896|-88.9389||1819 Everett St|West Frankfort|IL|62896|(618) 937-3943|http://www.christkingdom.net/
+o154599662620949|Souls Harbor Holiness Church|37.1386|-88.4019|pentecostal|510 Court St|Smithland|KY|42081|(270) 928-4700
+o156250139335201|Church of Christ at Suwanee|37.0392|-88.1682|churchofchrist|10 Molloy Rd|Kuttawa|KY|42055|(270) 293-4385|http://www.goyeintoalltheworld.com/
+o157163733561653|West City Church of God|37.9943|-88.9548|pentecostal|1231 IL-14|West City|IL|62812|(618) 439-4101
+o158057190341367|New Life Apostolic Tabernacle|37.0576|-88.6141|pentecostal|1117 Bell Ave|Paducah|KY|42003|(270) 559-2721
+o158944865686454|Lord's Sanctuary of Apostolic|37.0803|-88.6004|pentecostal|501 S 8th St|Paducah|KY|42003|(270) 441-0009
+o158979805502883|Shawnee Worship Center|37.4176|-88.8759||98 Oliver St|Vienna|IL|62995|(618) 658-8559|http://www.shawneeworship.org
+o159421313412596|Pleasant Grove Church|37.7467|-88.9592||20002 Galatia Post Rd P O Box 152|Marion|IL|62974
+o16032372013456|Refuge Temple Cogic|37.7271|-88.9343|pentecostal|411 S Hill St|Marion|IL|62959|(618) 993-8110|http://www.churchofgod.cc
+o161204131455840|Encounter House|37.7394|-88.9411||1301 Enterprise Way #50a|Marion|IL|62959||http://encounter-house.com/
+o16120470408760|Main Street Missionary Baptist Church|37.3236|-88.0826|baptist|718 S Main St|Marion|KY|42064|(270) 969-8747
+o163019001398076|New Covenant Community Church|37.0643|-88.9760|nondenom|6914 La Center Rd|La Center|KY|42056
+o163685726113807|Victory Full Gospel Church|37.1798|-88.7203|pentecostal|2795 Old Marion Rd|Metropolis|IL|62960|(618) 524-9511
+o163779445567583|Harbor Church|37.6260|-88.9254||12743 Sarilda Ln|Marion|IL|62959|(618) 751-5870|http://harborloe.com
+o164583396420105|Grace Church Metropolis|37.1626|-88.7259||102 E 20th St|Metropolis|IL|62960|(618) 683-0783|http://www.gracechurchmetropolis.com/
+o164614350513583|Church of the Living God|37.0770|-88.6057||1221 Oscar Cross Ave|Paducah|KY|42003|(270) 908-1137
+o164925331820107|Brownfield Baptist Church|37.3486|-88.6037|baptist|Brownfield Rd|Golconda|IL|62938
+o165973220193411|New Vision Church|37.5486|-88.7729||12615 US-45 N|Ozark|IL|62972|(618) 777-2829
+o167278514827534|Lola Pentecostal Church|37.3073|-88.2989|pentecostal|1100 Lola Rd|Salem|KY|42078|(270) 988-2160|https://lola-pentecostal-church.hub.biz
+o167758358411999|Life In Christ Church|37.2931|-88.0817||2925 Mott City Rd|Marion|KY|42064|(270) 965-1523|https://linktr.ee/lifeinchristchurch
+o167957800767958|Grace Baptist Fellowship|37.8969|-88.9265|baptist|202 E Oak St|West Frankfort|IL|62896|(618) 932-2140|http://gracebaptistfellowship.com
+o168317092273834|Marion.Church|37.7306|-88.9674||2706 W Main St|Marion|IL|62959||http://Marion.church/
+o168634291526653|Community of Christ|37.9164|-88.7554||3663 Chestnut St|Thompsonville|IL|62890|(816) 833-1000
+o169475899049567|King's House|37.0879|-88.6118||1119 Martin Luther King Jr Dr|Paducah|KY|42001|(270) 349-1588
+o169903254193773|East Baptist Church|37.0167|-88.5957|baptist|2985 Old Husbands Rd|Paducah|KY|42003|(270) 442-0616|http://www.eastbaptistpaducah.org/
+o170011176466684|The River Church|37.7769|-88.8513||203 W Pennsylvania Ave|Pittsburg|IL|62974|(618) 922-4440|https://www.youtube.com/channel/UCIgon7rLSkxSQ4n_PPIntTQ
+o171112695534724|St Luke-Aldersgate United Methodist Church|37.0768|-88.5923|methodist|1001 S 4th St|Paducah|KY|42003|(270) 442-8621|http://www.umc.org
+o171459653929769|Raleigh Methodist Church|37.8247|-88.5158|methodist|297 Raleigh Rd|Raleigh|IL|62977|(678) 910-9578
+o171606349324560|Bridge Church|37.1355|-88.6285||7021 S US 45 Rd|Brookport|IL|62910|(618) 564-2264|https://bridgechurchonline.org/
+o172261724672725|Reevesville Community Church|37.3426|-88.7194|nondenom|30 Willow St|Grantsburg|IL|62943
+o172653175025148|First Baptist Church|37.1270|-88.6207|baptist|700 Pell Rd|Brookport|IL|62910|(618) 564-2772|https://fbcbrookport.mere.church/
+o174775703796153|Anchor of Hope Pentecostal Church|37.1836|-88.7286|pentecostal|2748 North Ave|Metropolis|IL|62960
+o17483079674526|Thompsonville First Baptist Church|37.9180|-88.7642|baptist|21238 Shawneetown Rd|Thompsonville|IL|62890|(618) 627-2228
+o174889067908221|Busby Chapel|37.5465|-88.9379||7715 Illinois 37|Goreville|IL|62939
+o175508359793960|Destiny Church|37.0553|-88.6231||990 Berger Rd|Paducah|KY|42003|(270) 575-3973|http://www.hfcky.org/
+o175836206075184|Frazier Memorial COGIC|37.1606|-88.7333|pentecostal|600 W 18th St|Metropolis|IL|62960|(270) 243-8387
+o175841278178721|Bankston Fork Baptist Church|37.7392|-88.6391|baptist|5890 Old Route 13|Harrisburg|IL|62946|(618) 252-0191|http://www.salinebaptist.com/
+o175881933051436|Tyner's Chapel|37.2594|-88.2079||5379 Ky-855|Salem|KY|42078
+o176543691213348|Community of Christ|37.5395|-88.8959||5170 Tunnel Hill Rd|Ozark|IL|62972|(618) 995-2293|http://www.cofchrist.org
+o177448350009316|World Harvest Church|37.0737|-88.7709||3250 Steele Rd|West Paducah|KY|42086|(270) 442-8949|http://www.whcpaducah.com/
+o1779495060775|Corinth Christian Fellowship|37.8176|-88.7904||20107 Corinth Rd|Pittsburg|IL|62974|(618) 982-9507
+o178768836960251|Livingstone Community Church|37.6927|-88.8560|nondenom|16443 New Dennison Rd|Marion|IL|62959|(618) 889-9834|https://youtube.com/@livingstonecommunitychurch618
+o179702192009980|Smithland Second Baptist Church|37.0877|-88.4121|baptist|1057 US-60|Smithland|KY|42081|(270) 928-2981|http://truelife.org
+o181210877930885|St Paul's Lutheran Church|37.8969|-88.9523|lutheran|1 W Frankfort Plaza|West Frankfort|IL|62896|(618) 932-3450|http://www.stpaulwflcms.org/
+o181391739339516|Our Redeemer Lutheran Church|37.3647|-88.4883|lutheran|405 South Franklin St|Golconda|IL|62938|(618) 683-8621
+o182733115449494|Kuttawa First Baptist Church|37.0617|-88.1316|baptist|316 Walnut Dr|Kuttawa|KY|42055|(270) 388-7084|http://www.kuttawafbc.org/
+o183692453887325|Kevil First Baptist Church|37.0868|-88.8850|baptist|986 N 1st St|Kevil|KY|42053|(270) 462-3122|http://kevilfirstbaptist.org/
+o183877427891172|New Burnside Community Church|37.5795|-88.7723|nondenom||New Burnside|IL|62967|(618) 771-0190
+o183926962071008|Shawneetown First Baptist Church|37.8069|-88.4320|baptist|Shawneetown First Baptist Church|Shawneetown|IL|62984|(618) 269-3664|http://Shawneetownfirstbaptist.com/
+o185680855336834|Presbyterian Church-Equality|37.7344|-88.3416|presbyterian|184 N Calhoun St|Equality|IL|62934|(618) 276-4790|http://www.pcusa.org
+o186497224172295|Mt Pleasant Baptist Church|37.7402|-88.5369|baptist|331 E Walnut St|Harrisburg|IL|62946|(618) 252-8411
+o186567970166172|First Presbyterian Church|37.0217|-88.3415|presbyterian|639 Evergreen St|Calvert City|KY|42029|(270) 395-4700
+o186962797263687|High Point Church|37.6495|-88.9492||3712 IL-37|Marion|IL|62959|(618) 998-9939|http://highpointgrace.com/
+o186996693481871|Repton Baptist Church|37.2339|-88.1311|baptist||Marion|KY
+o187716353604324|Radiant Hope Ministries|37.0841|-88.6639||3551 Park Ave|Paducah|KY|42001|(270) 557-7905
+o189707576346929|Trinity Full Gospel Fellowship Church|37.9073|-88.9361|pentecostal|515 W 8th St|West Frankfort|IL|62896||https://www.youtube.com/channel/UC94rg2fubgvSSoeEqOVAChQ
+o189798145665790|World of Pentecost Upc Church|37.1650|-88.7297|pentecostal|2119 North Ave|Metropolis|IL|62960|(618) 524-9585|http://worldofpentecost.ca
+o190176143888943|River of Life United Pentecostal Church|37.7380|-88.5525|pentecostal|7 S Capitol St|Harrisburg|IL|62946|(618) 252-7645|http://www.riveroflifeillinois.com/
+o190849801645535|Spillertown Baptist Church|37.7679|-88.9191|baptist|110 N Spillertown Rd|Marion|IL|62959|(618) 997-3514|http://www.spillertownbaptistchurch.com/
+o190916709431189|New Geneva Community Church|37.0884|-88.6007|nondenom|433 Monroe St|Paducah|KY|42001|(270) 443-8866|http://newgenevapaducah.org/
+o193304076976408|West Frankfort Seventh-day Adventist Church|37.8983|-88.8865|adventist|2434 Taylor Rd|West Frankfort|IL|62896|(618) 937-1221|https://www.youtube.com/@WestFrankfortSDAChurch
+o194034375228876|Equip Church|37.0844|-88.6919||3661 James Sanders Blvd|Paducah|KY|42001|(270) 441-7900|http://www.weareequip.church/
+o19435487293023|The Potter's House Christian Fellowship Church|37.7405|-88.9113||1214 E Deyoung St|Marion|IL|62959|(928) 910-5273
+o194423598318900|Christ Community Church|37.0526|-88.7691|nondenom|8270 Old Hinkleville Rd|West Paducah|KY|42086|(270) 744-0397|https://www.youtube.com/channel/UC0kvUzTHwc-D78Q6LgHO2yg
+o196149425808487|Harrison Street Baptist Church|37.0863|-88.6112|baptist|1126 Harrison St|Paducah|KY|42001|(270) 442-8946|http://www.harrisonstreetbaptist.net/
+o196987787429033|First Baptist Church Golconda|37.3658|-88.4868|baptist|219 Monroe St|Golconda|IL|62938|(618) 218-1080
+o199121026322510|United Methodist Church|37.2935|-88.9765|methodist|302 Illinois St|Karnak|IL|62956|(618) 634-2552|https://www.umc.org/find-a-church/church/49024
+o199153030278307|Pittsburg Free Will Baptist Church|37.7868|-88.8546|baptist|16891 Pittsburg Rd|Marion|IL|62959|(618) 982-2230|http://pittsburgfwb.org/
+o199207806238889|Community Christian Church|37.1908|-88.7213||1150 Country Club Rd|Metropolis|IL|62960|(618) 524-8694|http://www.youtube.com/@CCCMetropolisIL
+o199738723338424|Weaver Creek Baptist Church|37.2202|-88.7295|baptist|2997 North Ave|Metropolis|IL|62960|(618) 309-5760
+o202268039432261|Baber Chapel|37.6864|-88.6220||202 E END St|Carrier Mills|IL|62917|(618) 994-2421
+o20249881592763|First Baptist Church|37.0772|-88.9743|baptist|421 Broadway|La Center|KY|42056|(270) 665-5408|https://www.zeffy.com/en-US/donation-form/general-tithe-first-baptist-la-center
+o202914194338865|Temple Hill Church|37.0959|-88.6950||Temple Hill Rd|Paducah|KY|62938
+o20367108023994|Grace United Methodist Church Parsonage|37.0706|-88.9844|methodist|344 Willow Dr|La Center|KY|42056|(270) 665-5461|http://www.mygracefamily.org
+o203676034527620|Reynoldsburg Baptist Church|37.4196|-88.8697|baptist|200 Franks Ln|Vienna|IL|62995|(618) 658-2172
+o204280147029765|Pathway Baptist Church|37.0273|-88.3570|baptist|229 W 5th Ave|Calvert City|KY|42029|(270) 395-5683|http://PathwayBaptist.org/
+o204349069118525|North Livingston Baptist Church|37.2845|-88.3725|baptist|967 Carrsville Rd|Hampton|KY|42047|(270) 988-2869|http://northlivingstonbaptist.org
+o204388299903073|Village Community Church|37.8408|-88.6040|nondenom|610 E Main St|Galatia|IL|62935|(618) 841-0076
+o206519265501486|Church 419|37.0572|-88.6346||3425 Oak St|Paducah|KY|42003|(270) 883-1758|https://church419.com/
+o209219263484662|Daniels Joe Rev|37.8952|-88.9097||1504 E Clark St|West Frankfort|IL|62896|(618) 937-4001
+o209739924941038|Tower of Light Ministry|37.8154|-88.9269||406 Washington Ave|Johnston City|IL|62951|(618) 983-8682
+o209932620769453|Safe Haven Church|37.0479|-88.5835||1233 Husband Rd|Paducah|KY|42003|(270) 415-5270|https://youtube.com/@safehavenpaducah
+o210761077693046|United Methodist Church|37.9802|-88.3302|methodist|108 S Forrest St|Norris City|IL|62869|(618) 378-3812|http://www.umc.org
+o212079160263859|Omaha General Baptist Church|37.8886|-88.3025|baptist|246 3rd St|Omaha|IL|62871|(618) 962-3516
+o212100070778415|Henshaw Christian Church|37.6175|-88.0551||237 Chapel Hill Rd|Morganfield|KY|42437|(270) 333-4439
+o212699148024905|The Cross Community Church|37.7217|-88.9107|nondenom|1505 E Boyton St|Marion|IL|62959|(618) 997-6634|http://www.thecrossmarion.com/
+o214037969062341|Western Baptist LDR|37.0737|-88.6279|baptist||Paducah|KY
+o21468508667504|First Church of God|37.7402|-88.9046|pentecostal|1409 Broeking Rd|Marion|IL|62959|(618) 993-6369|http://www.marionfcog.org/
+o214903781603735|Soul's Harbor House of Prayer|37.8963|-88.9606|||West Frankfort|IL|62896
+o216553004809742|Reynoldsburg Church|37.5274|-88.7820||1065 Reynoldsburg Rd|Ozark|IL|62972|(618) 922-0357
+o216668037593547|Calvary Baptist Church|37.0752|-88.3017|baptist|750 Dover Rd|Grand Rivers|KY|42045|(270) 928-2826|https://cbcky.org
+o216669272341500|Stonefort General Baptist Church|37.6163|-88.7067|baptist|30 Roosevelt St|Stonefort|IL|62987|(618) 777-2825
+o218792172823628|Grace Point|37.0045|-88.5306||6125 Benton Rd|Paducah|KY|42003|(270) 205-6609
+o219170029761817|Dycusburg United Methodist Church|37.1607|-88.1833|methodist|70 Spring St|Dycusburg|KY|42064|(270) 365-6599|http://www.dycusburg-umc.org/
+o219401801166049|Grove Center Faith Chapel|37.6403|-88.0120||6828 Ky-130 S|Morganfield|KY|42437
+o219926164333757|Heritage Fellowship|37.8226|-88.9305||308 W 12th St|Johnston City|IL|62951|(618) 638-2624
+o220022379947308|Faith Alive|37.4148|-88.8960||112 N 4th St|Vienna|IL|62995|(618) 658-7110|http://www.faithalive.net
+o221737664153202|Suwanee Furnace Baptist Church|37.0511|-88.1691|baptist|184 State Route 810 N|Kuttawa|KY|42055|(270) 388-9579
+o223555110578334|Glendale United Methodist Church|37.4518|-88.6690|methodist|464 IL-145|Golconda|IL|62985|(618) 695-3358
+o223933900662226|Heartland Christian Church|37.7222|-88.9182||900 E Boyton St|Marion|IL|62959|(618) 997-1283|https://www.youtube.com/@TheHeartlandChristianChurch
+o224325408143830|Harvest House UPCI|37.3363|-88.0852||1147 State Route 1077|Marion|KY|42064
+o224791811671936|Rugged Cross Chapel|37.8940|-88.9224||502 S Monroe St|West Frankfort|IL|62896|(618) 983-9835|http://www.ruggedcrosschapel.com
+o226276788405515|Land Street Baptist Church|37.7396|-88.5495|baptist|100 N Land St|Harrisburg|IL|62946|(618) 841-8277
+o226912901627801|St Stephen's Lutheran Church|37.2393|-88.6344|lutheran|6874 Midway Rd|Metropolis|IL|62960|(618) 524-5450|https://www.aflc.org/blog/location/st-stephens-lutheran-church
+o227253818179150|Four Rivers Church Calvert|37.0142|-88.3524||1199 S Main St|Calvert City|KY|42029|(270) 217-5638|https://leadthechurch.com/2012/03/29/new-4rc-calvert-city-facility
+o22759779811284|Massac United Methodist Church|37.0145|-88.7310|methodist|2065 Mayfield Metropolis Rd|Paducah|KY|42001|(270) 554-2921|http://Forministry.com/Uskyumetcmum2
+o227668132899803|Ambassadors for Christ Church Marion, KY|37.3325|-88.0827||113 Court St|Marion|KY|42064|(270) 508-2228
+o227844667221755|Dycusburg Baptist Church|37.1601|-88.1819|baptist|199 Spring St|Dycusburg|KY|42064|(270) 559-7595
+o228239935762824|Faith Church|37.2625|-88.2919||1849 US Highway 60 E|Salem|KY|42078|(270) 988-3222|http://fptministries.org
+o229064593143473|Altona Baptist Church|37.0042|-88.3714|baptist|5827 US-62|Calvert City|KY|42029|(270) 395-4342|http://www.altonabaptist.org/
+o229082815747058|Redemption Church|37.8487|-88.9321||17466 IL-37|Johnston City|IL|62951|(618) 983-5237|http://www.redemptionnow.com/
+o229281997397846|Marion Seventh-day Adventist Church|37.7309|-88.9953|adventist|9314 Old Rte 13|Marion|IL|62959|(618) 997-4443|http://marionadventist.org/
+o22987789348330|Cornerstone Church|37.7391|-88.9677||2705 Walton Wy|Marion|IL|62959|(618) 997-7884|http://www.cornerstonechurch.community/
+o230690101619867|Mt Zion Baptist Church|37.0716|-88.5983|baptist|1213 Walter Jetton Blvd|Paducah|KY|42003|(270) 442-8563|https://www.eventseeker.com/venue/913930-mount-zion-missionary-baptist-church-paducah
+o232384724703825|Scottsboro Baptist Church|37.7439|-88.9392|baptist|1209 Morgan Ave|Marion|IL|62959|(618) 997-1903|http://www.abc-usa.org
+o232437699634876|Southpoint Church of God|37.8651|-88.9333|pentecostal|149 State Highway 37|West Frankfort|IL|62896|(618) 937-4766|http://www.southpointcog.com/
+o23326413509191|Connexion Church|37.0928|-88.6793||5121 Charter Oak Dr|Paducah|KY|42001|(270) 558-4812|http://www.connexionchurch.tv
+o234217100166000|House of Prayer|37.0796|-88.9444||6070 Paducah Rd|La Center|KY|42056|(270) 665-9811
+o234278673628729|New Harvest Church|37.0528|-88.7694||8270 Old Hinkleville Rd|West Paducah|KY|42086|(270) 744-9047|http://www.christchurchpaducah.com
+o23477472530764|McMurray Chapel Methodist Church|37.1185|-88.3635|methodist|819 McMurray Rd|Smithland|KY|42081
+o235488111860780|Ninth Street Church of Christ|37.0771|-88.6003|churchofchrist|715 S 9th St|Paducah|KY|42003|(270) 442-3702|https://www.ninthstreetchurchofchrist.com/
+o235491281279650|Caldwell Springs Baptist Church|37.2161|-88.1080|baptist|2212 State Route 855 S|Marion|KY|42064|(270) 988-4329
+o23609988280600|Karnak Baptist Church|37.2928|-88.9730|baptist|309 Main St|Karnak|IL|62956|(618) 634-2436|http://www.karnakfirstbaptistchurch.org
+o236117725823779|Grace Ministries|37.8080|-88.4293||604 Boyd St|Eldorado|IL|62930|(618) 273-2220|http://www.none.com
+o237229724182407|St. Joseph Catholic|37.7335|-88.3483|catholic|455 Locust St|Equality|IL|62934|(618) 276-4252
+o238623426806035|Thompsonville Church of God|37.9164|-88.7697|pentecostal|20939 Willis St|Thompsonville|IL|62890|(618) 627-2526
+o239629554602071|LifeSource Church|37.9042|-88.9165||1011 E 6th St|West Frankfort|IL|62896|(618) 944-1019
+o239783756195541|Sabbath Baptist Church|37.9998|-88.9217|baptist|308 N Maple St|Benton|IL|62812|(618) 439-4397
+o24068541407604|Eddyville Church of Christ|37.0949|-88.0812|churchofchrist|210 W Fairview Ave|Eddyville|KY|42038|(270) 206-0009|http://churches-of-christ.net/usa/ky_e_k.html
+o241006355308320|West End Baptist Church|37.0706|-88.6292|baptist|324 S 28th St|Paducah|KY|42003|(270) 443-1043|https://www.wearewestend.org/
+o241565722230338|Harvest Field Church|37.8979|-88.9288||100 W Main St|West Frankfort|IL|62896|(618) 937-1189
+o241759710756278|Metropolis Seventh-day Adventist Church|37.1695|-88.7291|adventist|2324 North Ave|Metropolis|IL|62960|(618) 564-2265|http://metropolisil.adventistchurch.org
+o242984203382011|Salem United Methodist Church|37.2648|-88.2464|methodist|128 Lion Dr|Salem|KY|42078|(270) 988-3459|http://www.salemunitedmethodist.com
+o243881909653625|Fellowship Assembly Of Jesus Christ|37.0109|-88.5637||2154 Oaks Rd|Paducah|KY|42003|(270) 559-9187|http://pastordrhill.wix.com/fellowship
+o244741190637916|United Church Of God|37.0542|-88.5783|pentecostal|2410 Bridge St|Paducah|KY|42003|(616) 638-4043|https://www.ucg.org/congregations/paducah-ky
+o244851935810569|The Mission Church|37.7345|-88.9523||311 N 5th St|Marion|IL|62959||http://www.themissionchurchsi.org/
+o24571019021949|Harco Baptist Church|37.7979|-88.6511|baptist|4630 Harco Rd|Galatia|IL|62935|(618) 252-1031
+o245710770641732|12 Oaks Baptist Church|37.0589|-88.6944|baptist|2110 New Holt Rd|Paducah|KY|42001|(270) 554-4634|https://12oaksbaptist.com
+o246519515984911|Salem Baptist Church|37.2648|-88.2448|baptist|100 N Hayden Ave|Salem|KY|42078|(270) 988-3538|http://salembaptist.church/
+o247615226208068|New Beginnings Apostolic Church|37.0555|-88.5808|pentecostal|907 Husband Rd|Paducah|KY|42003|(270) 635-1429
+o248102631533482|New Hope Baptist Church|37.3275|-88.8019|baptist|6804 N 725 East Rd|Belknap|IL|62908|(618) 524-7649
+o24824381152400|Nehemiah Christian church|37.0776|-88.6014||626 Walter Jetton Blvd|Paducah|KY|42003|(270) 519-5734
+o249404515200191|Touching Hearts Ministries|37.9033|-88.9108||602 N Mulberry St|West Frankfort|IL|62896|(618) 937-4789
+o251803298980297|Highview Missionary Baptist Church|37.7041|-88.5551|baptist|784 Feazel Rd|Harrisburg|IL|62946|(618) 499-5982|http://www.highview.org
+o2519082196000|Ezra Church of God|37.8824|-88.9607|pentecostal|1345 Ezra St|West Frankfort|IL|62896|(618) 932-6988
+o252094911070154|Bible Baptist Church|37.7371|-88.5500|baptist|606 W Church St|Harrisburg|IL|62946|(618) 253-8651|http://www.harrisburgbiblebaptist.com/
+o252773831724684|Good Fight of Faith|37.7371|-88.9341||806 W Boulevard St|Marion|IL|62959|(618) 969-4033|http://www.goodfightoffaith.org
+o253059839164077|Saratoga United Methodist Church|37.0609|-88.0078|methodist|2449 State Route 293|Eddyville|KY|42038||http://www.umc.org/find-a-church/church/38604
+o253552277572201|High Point Pentecostal Church|37.1152|-88.7149|pentecostal|6165 Noble Rd|West Paducah|KY|42001|(270) 442-9753
+o25384459631667|Mexico Baptist Church|37.2347|-88.0967|baptist|175 Mexico Rd|Marion|KY|42064|(270) 965-4059|http://mexicobaptist.org/
+o253958691049572|Community Of Hope Church|37.5859|-88.8111||230 Birdwell Church Ln|Creal Springs|IL|62922|(618) 996-2208
+o258011278799729|Eddyville United Methodist Church|37.0954|-88.0767|methodist|214 Jenkins Rd|Eddyville|KY|42038|(270) 388-7853|http://www.eddyvillechurch.com/
+o260377063626180|Hillcrest Baptist Church|37.0668|-88.8188|baptist|10083 US Highway 60 W|Kevil|KY|42053|(270) 488-2688|http://hillcrestbaptistchurch.net
+o2612471324111|Abundant Life Assembly of God|37.7388|-88.9047|pentecostal|1409 E Deyoung St|Marion|IL|62959|(618) 997-2136|http://www.abundantlifemarion.org/
+o261569881717035|Souls Harbor Tabernacle|37.0625|-88.5890||445 Flora Ave|Paducah|KY|42003|(270) 443-5444|http://www.mission4christ.zoomshare.com/
+o261717205318811|Healing Word Ministry|37.0899|-88.4038||720 Fellowship Rd|Smithland|KY|42081|(270) 331-9191
+o262622087986154|Calvary Apostolic Church|37.0319|-88.6735|pentecostal|3545 Lovelaceville Rd|Paducah|KY|42001|(270) 554-8241
+o263762077294014|Heartland Church|37.0606|-88.6617||4777 Alben Barkley Dr|Paducah|KY|42001|(270) 534-1400|https://heartlandpaducah.com/
+o26515872446027|Macedonia Missionary Church|37.0788|-88.6007||830 Oscar Cross Ave|Paducah|KY|42003|(270) 443-1428|http://www.macedoniabc.org
+o265474817452491|New Horizon Community Church|37.7528|-88.8809|nondenom|15500 Buckley Rd|Marion|IL|62959|(618) 993-1327|http://www.nhccministries.com/
+o265924963594625|Washington Street Baptist Church|37.0830|-88.6015|baptist|721 Washington St|Paducah|KY|42003|(270) 442-8033|http://washingtonstreetbaptist.org/
+o266098618254110|Grace Covenant Presbyterian Church|37.0858|-88.6183|presbyterian|1526 Park Ave|Paducah|KY|42001|(270) 994-2545
+o266628117272319|Lola Missionary Baptist Church|37.3194|-88.3075|baptist|710 Ditney Road; P O Box 95|Salem|KY|42078|(270) 988-2128
+o268225877024739|Temple Baptist Church|37.0573|-88.6280|baptist|755 Berger Rd|Paducah|KY|42003|(270) 994-7662|http://www.templebaptist-online.com/
+o269222287872929|First United Methodist Church|37.7387|-88.5431|methodist|122 W Poplar St|Harrisburg|IL|62946|(618) 253-7023|http://www.umc.org
+o269280855036072|Fairview Baptist Church|37.0645|-88.6421|baptist|373 Forest Cir|Paducah|KY|42001|(270) 665-5084
+o272393343282708|Little Cypress Baptist Church|37.0056|-88.4516|baptist|10261 US Highway 62|Calvert City|KY|42029|(270) 898-3620|http://littlecypressbaptist.org
+o272502084960527|New Life Baptist Church|37.0986|-88.6547|baptist|120 Strathmoor Blvd|Paducah|KY|42001|(270) 217-0330
+o272604307873915|Mount Calvary Baptist Church|37.0461|-88.5093|baptist|1668 US-60|Ledbetter|KY|42058|(270) 217-5142
+o272927759605979|New Bethel Free Will Baptist Church|37.1239|-88.5697|baptist|7946 New Bethel Church Rd|Brookport|IL|62910|(618) 564-2300
+o273212196294092|Harrisburg Church of Christ|37.7392|-88.5580|churchofchrist|1112 W Poplar St|Harrisburg|IL|62946|(618) 252-7154|https://harrisburgcoc.com/
+o274175120727811|House of Hope Ministries|37.0932|-88.6265||1731 N 11th St|Paducah|KY|42001|(270) 933-1069|http://www.hohmin.org
+o2746811949899|Greater Lincoln Heights Missionary Baptist Church|37.0900|-88.6285|baptist|1324 Bloomfield Ave|Paducah|KY|42001|(270) 442-0070|https://greater-lincoln-height-missionary-baptist.hub.biz/
+o276579100390896|First Pentecostal Church|37.5438|-88.7630|pentecostal|90 Locust Rd|Ozark|IL|62972|(618) 777-0271|http://www.upci.org
+o277055818001078|Fredonia Unity Baptist Church|37.2102|-88.0589|baptist|20613 Marion Rd|Fredonia|KY|42411|(270) 625-2826
+o277813858164208|Paducah First Church of the Nazarene|37.0698|-88.6266|nazarene|2626 Adams St|Paducah|KY|42003|(270) 443-4490|http://www.nazarene.org
+o278634328299296|The Potter's House|37.0826|-88.3751|baptist|881 Cutoff Rd|Smithland|KY|42081|(270) 928-9905|https://youtube.com/@thepottershousebaptistchurchky
+o279138094160691|Miracle Word Church|37.2642|-88.2445||100 W Main St|Salem|KY|42078|(270) 988-2108
+o279615441544476|Dekoven Baptist Church|37.5736|-88.0740|baptist|1310 State Route 1508|Sturgis|KY|42459|(270) 333-0101
+o279851517958422|Holly Hills Baptist Church|37.0050|-88.4192|baptist|73 Mulberry Rd|Calvert City|KY|42029|(270) 395-7446
+o28387604059712|Oakalone Christian Church|37.1128|-88.7103||5930 Noble Rd|Paducah|KY|42001|(270) 442-8644
+o29739865924538|Point Township Church of the Nazarene|37.8536|-88.0032|nazarene|12611 Bonebank Rd|Mt Vernon|IN|47620|(812) 838-5182|http://www.nazarene.ch/pttownship
+o3061160529265|First Presbyterian Church|37.3676|-88.4881|presbyterian||Golconda|IL|62938|(618) 683-3383|https://golconda.presbyterian.website/
+o30756342164559|Faith Chapel Church|37.7381|-88.7055||9555 IL-13|Carrier Mills|IL|62917||https://podcasts.apple.com/us/podcast/faith-chapel-sermoncast/id1802528466
+o31395819675014|St James CME Church|37.0770|-88.5986||806 Tennessee St|Paducah|KY|42003|(270) 575-3498|https://st-james-cme-church-ky.hub.biz
+o31411269776115|Arise Church|37.7417|-88.9105||1300 Broeking Rd|Marion|IL|62959
+o31549972952500|Faith Lutheran Church|37.2028|-88.7195|lutheran|3464 Old Marion Rd|Metropolis|IL|62960|(618) 524-4243|http://faithlutheran62960.com
+o31718518804927|Dyer Hill Baptist Church|37.2383|-88.3668|baptist|711 Spicer Rd|Burna|KY|42028|(270) 928-4468
+o32636960653076|Holy House of Prayer Pentecostal Church|37.0769|-88.5921|pentecostal|1001 S 4th St|Paducah|KY|42003|(270) 331-0338|http://holyhouseofprayer.weebly.com
+o33513267501511|Shawneetown Church of God|37.7163|-88.1828|pentecostal|216 E Townsend Ave|Shawneetown|IL|62984|(618) 289-4867|https://give.tithe.ly/
+o33784164773379|Community Life Church|37.0704|-88.6959||5001 Village Square Dr|Paducah|KY|42001|(270) 933-1914|http://www.communitylife.church/
+o35392767187467|The Acts Church|37.7084|-88.6246|baptist|320 Salem Rd|Harrisburg|IL|62946||http://theactschurch.online/
+o3555845823395|Calvary Baptist Church|37.0644|-88.5856|baptist|270 Clements St|Paducah|KY|42003|(270) 443-1552|https://cbcky.org
+o37776887415430|Grace Church of La Center|37.0509|-88.6614||3752 W Kentucky Drive|Paducah|KY|42056|(270) 665-5195|http://gracechurchlacenter.org/
+o37788017179799|Highland Baptist Church|37.0422|-88.5840|baptist|1500 Husband Rd|Paducah|KY|42003|(270) 442-6444|https://highlandbaptistchurch.net
+o38252398199997|River Of Hope Paducah|37.0773|-88.5982||728 Tennessee St|Paducah|KY|42003
+o38731168933423|Faith Harvest Assembly of God|37.4144|-88.8943|pentecostal|202 Main St|Vienna|IL|62995|(618) 658-6681|http://www.ag.org
+o39475889470466|Gospel Mission Tabernacle|37.3651|-88.5209||166 IL-146|Golconda|IL|62938|(618) 683-8338|http://www.gmtgolconda.com/
+o3993385474808|Reidland Christian Church|37.0206|-88.5278||5300 Kentucky Dam Rd|Paducah|KY|42003|(270) 898-3904|http://www.reidlandchristian.org/
+o40072494051731|Pilgrim Missionary Baptist Church|37.0851|-88.6176|baptist|1520 Martin Luther King Jr Dr|Paducah|KY|42001|(270) 442-7247
+o41582219599740|Walnut Grove Baptist Church|37.6101|-88.6789|baptist|180 Beagle Rd|Stonefort|IL|62987|(618) 777-2934|http://www.walnutgrovebaptistchurch.org
+o41764939171380|First Christian Church|37.7381|-88.5434|disciples|20 S Webster St|Harrisburg|IL|62946|(618) 253-7971|http://www.harrisburgchristianchurch.org
+o41881848050624|Free Spirit Biker Church|37.0228|-88.5851||2380 John L Puryear Dr|Paducah|KY|42003|(270) 519-3263
+o42032969388604|Ware Memorial Church of God in Christ|37.0908|-88.6165|pentecostal|1145 N 11th St #2301|Paducah|KY|42001|(270) 575-0960
+o44328897368157|Dorrisville Social Brethren Church|37.7220|-88.5501|mennonite|1320 S Land St|Harrisburg|IL|62946|(618) 252-7116
+o44632595643796|Christian Life Fellowship|37.7458|-88.5437||901 N Webster St|Harrisburg|IL|62946|(618) 253-5433
+o45418903393458|Bethel Tabernacle|37.0605|-88.5845||2100 Bridge St|Paducah|KY|42003|(270) 442-2615|http://bethelpaducah.com/
+o46374480437811|Community Chapel Golconda|37.3797|-88.5812||534 State Highway 146 W|Golconda|IL|62938|(618) 285-6945|http://www.ccgolconda.com/
+o48663843170677|Bandana Baptist Church|37.1439|-88.9472|baptist|157 Allen St|Bandana|KY|42022|(270) 224-2391|http://www.bandanabaptist.org/
+o49495294365033|Akin Missionary Baptist Church|37.9860|-88.7494|baptist|22054 Black St|Thompsonville|IL|62890
+o49531676242922|First Baptist Church|37.0308|-88.3493|baptist|85 Ash St|Calvert City|KY|42029|(270) 395-4600|http://www.calvertfbc.org/
+o49560057273344|Straight Gate Ministries|37.8080|-88.4504||2402 Locust St|Eldorado|IL|62930
+o50073958114807|Vaughn's Chapel Manse|37.0075|-88.4264||4775 Calvert City Rd|Calvert City|KY|42029|(270) 395-7318
+o5023431294483|First Apostolic Church|37.9083|-88.1265|pentecostal|680 Front St|New Haven|IL|62867|(618) 265-3511
+o50276954735435|Johnston City United Pentecostal Church|37.8192|-88.9413|pentecostal|1101 W 10th St|Johnston City|IL|62951|(618) 983-5938|https://thechurch.shop/shop/jcupc/
+o50906723557359|Logan Church of God|37.9542|-88.8427|pentecostal|16888 Lowry Ave|Logan|IL|62856|(618) 439-3101|http://www.logancog.com/
+o52179395468515|North Williford Baptist Church|37.7508|-88.5619|baptist|1616 Green St|Harrisburg|IL|62946
+o52433009934048|Rickman Road Missionary Church|37.0696|-88.7585||3335 Rickman Rd|West Paducah|KY|42086|(270) 744-9298
+o52523089458267|Northside Church of God|37.0978|-88.6499|pentecostal|135 Jacobs Ln|Paducah|KY|42001|(270) 289-1171|http://www.northsidepaducah.org/
+o52808610036564|Freedom Center|37.0822|-88.6401||857 McGuire Ave|Paducah|KY|42001|(270) 442-0366|http://fcofky.com
+o52927366124382|Grace Baptist Fellowship|37.9451|-88.9302|baptist|5665 IL-37|Benton|IL|62812|(618) 923-4180|https://gracebaptistfellowship.churchcenter.com/home
+o55657020233174|Hardin County Church of Christ|37.4813|-88.1938|churchofchrist|258 1st St|Elizabethtown|IL|62931|(618) 287-8867|http://hchurchofchrist.com/
+o55922294246015|The Journey|37.7375|-88.9952||9835 Old Bainbridge Trl|Marion|IL|62959|(618) 515-5610|http://thejourneysi.org/
+o56624163029815|Central Church of Christ|37.0746|-88.6221|churchofchrist|2201 Washington St|Paducah|KY|42003|(270) 442-1017|http://www.centralpaducah.org/
+o57713841686743|Grace Valley Baptist|37.0782|-88.8754|baptist|403 Kentucky Ave|Kevil|KY|42053|(270) 462-2560|http://www.youtube.com/channel/UCej7VRCvvVbMNHEpo-ri-tQ
+o57852469992372|Paducah Holiness Chuch|37.0479|-88.6301|pentecostal|325 Elmdale Rd|Paducah|KY|42003
+o58092779075070|St. Charles Catholic Church|37.0131|-88.9672|catholic|6922 State Route 408 Bardwell|La Center|KY|42023|(270) 642-2596|http://www.stcharlescatholicchurch.weebly.com/
+o59997922371540|Southern Range Cowboy Church|37.6012|-88.9780||448 IL-37|Goreville|IL|62939|(618) 322-1147|http://www.srcowboychurch.com/
+o62269970478208|Marion Church of Christ|37.3307|-88.0893|churchofchrist|546 W Elm St|Marion|KY|42064|(270) 965-9450|http://www.church-of-christ.org
+o63045666490504|Raleigh - Restoration Church of God|37.8275|-88.5315|pentecostal|31 E Church St|Raleigh|IL|62977|(618) 521-2195
+o64077896949815|First Freewill Baptist Church|37.7225|-88.9406|baptist||Marion|IL
+o66498743866384|Calvary Missionary Baptist Church|37.1739|-88.4627|baptist|Bay City Rd|Brookport|IL|62910
+o69002475549677|Calvary Bible Church|37.8870|-88.9099|nondenom|1647 S Cherry St|West Frankfort|IL|62896|(618) 932-2441|https://www.calvarybiblechurch.org/default.asp
+o6974435509470|Eastside Holiness Church|37.0480|-88.5843|pentecostal||Paducah|KY
+o70344506559317|Burk's Chapel AME Church|37.0790|-88.5976|methodist|635 Ohio St|Paducah|KY|42003|(270) 442-5565|https://www.burkschapel.org/
+o72854209882489|Faith Apostolic Church|37.0064|-88.4188|pentecostal|8430 US Highway 62|Calvert City|KY|42029|(270) 395-1931|https://www.apostolicfaith.org
+o73732558037723|Equality Church of God|37.7371|-88.3416|pentecostal|319 Van Buren St|Equality|IL|62934|(618) 276-4873
+o75987893416077|First Christian Church|37.1487|-88.7282|disciples|420 Catherine St|Metropolis|IL|62960|(618) 524-7118|https://firstchristianmetro.wordpress.com/
+o76070926731013|Grace Baptist Church|37.0617|-88.6050|baptist|1625 Bloom Ave|Paducah|KY|42003|(270) 556-2298
+o76390634557196|Gospel Assembly Church|37.0705|-88.6183||2100 Ohio St|Paducah|KY|42003|(270) 444-6636|http://gospelassembly.org
+o78089967766380|Crossroads Methodist Church|37.0074|-88.4564|methodist|10540 US-62|Calvert City|KY|42029
+o78882247275601|Unity Free Will Baptist Church|37.8928|-88.9227|baptist|601 S Monroe St|West Frankfort|IL|62896|(618) 932-8449
+o78944733880922|Countryside Christian Church|37.4402|-88.8921||135 Dameron Ln|Vienna|IL|62995|(618) 658-4012|http://countrysidechristianchurch.org
+o79387788930459|Southside Holiness Church|37.0614|-88.5822|pentecostal|401 Thurman St|Paducah|KY|42003
+o80339471377031|Lone Oak Church of Christ|37.0368|-88.6636|churchofchrist|2960 Lone Oak Rd|Paducah|KY|42003|(270) 554-2511|http://www.loneoakchurchofchrist.com
+o809797639104|Harvest deliverance Center Church|37.7379|-88.5393|pentecostal|38 S Vine St|Harrisburg|IL|62946|(618) 252-0009
+o81045790040211|Apostolic Church of God|37.7402|-88.5346|pentecostal|209 N Lewis St|Harrisburg|IL|62946|(618) 252-7151
+o82645062213679|Gateway Christian Tabernacle “GCT”|37.0808|-88.6640||3524 Park Plaza Rd|Paducah|KY|42001
+o83595651357280|Dorrisville Baptist Church|37.7232|-88.5528|baptist|1300 S Feazel St|Harrisburg|IL|62946|(618) 252-1862|http://www.dorrisville.org/
+o83714750439063|Redemption Church of Eldorado|37.8080|-88.4293||604 Boyd St|Eldorado|IL|62930|(618) 922-4003
+o85360783143860|Little Union Missionary Baptist Church|37.1455|-88.9410|baptist|5601 Bandana Rd|Kevil|KY|42022|(270) 224-2155
+o86845016034510|Seven Springs Baptist Church|37.1932|-88.1727|baptist|219 Seven Springs Road|Marion|KY|42064|(270) 988-3016
+o86954511016532|Amazing Grace Lutheran Church|37.0808|-88.6161|lutheran|1601 Jefferson St|Paducah|KY|42001|(270) 933-1215|http://www.amazinggracepaducah.com/
+o87404002415826|Eddyville First Baptist Church|37.0965|-88.0765|baptist|216 Jenkins Rd|Eddyville|KY|42038|(270) 388-7693|http://eddyvillefbc.com/
+o89567466660461|Concord West Church of Christ|37.0639|-88.7424|churchofchrist|4715 Mayfield Metropolis Rd|Paducah|KY|42001|(270) 744-8440|http://www.church-of-christ.org
+o90340434666425|Marion Baptist Church Community Outreach|37.3333|-88.0828|baptist|211 W Bellville St|Marion|KY|42064|(270) 967-9075|http://www.marionbaptist.church/
+o91037740064743|Providence Baptist Church|37.1807|-88.9470|baptist|4409 Monkey Eyebrow Rd|Kevil|KY|42053|(270) 224-2602|http://www.fbcia.org
+o91212478212167|JCity Church|37.8172|-88.9236||609 Monroe Ave|Johnston City|IL|62951|(618) 983-5254|http://www.jcitychurch.com/
+o92483918793906|Grace Fellowship|37.0811|-88.6646||3510 Park Ave|Paducah|KY|42001|(270) 898-2135|http://www.gracefellowshippaducah.org/
+o93549556661512|Community of Care Ministry|37.8262|-88.9144||1409 Brush Ave|Johnston City|IL|62951|(618) 983-8371
+o94561041812164|St Paul Lutheran Church|37.0754|-88.6215|lutheran|211 S 21st St|Paducah|KY|42003|(270) 442-8343|https://www.youtube.com/@st.paullutheranchurchpaduc2692
+o94585477158775|Fellowship Baptist Church|37.4234|-88.8958|baptist|890 Senior Ave|Vienna|IL|62995|(618) 658-5581|http://www.fellowshipbaptistvienna.com/
+o95014126934044|The Rivers Church|37.0915|-88.6245||1606 N 12th St|Paducah|KY|42001|(270) 559-8500
+o95185427125320|St Stephens Episcopal Church|37.7368|-88.5393|episcopal|101 E Church St|Harrisburg|IL|62946|(618) 252-8239|http://www.ststephensepiscopal.com
+o95833549597542|Mount Moriah Missionary Baptist Church|37.0730|-88.5960|baptist|1201 S 8th St|Paducah|KY|42003|(270) 443-3714|http://www.mmmbc.com/
+o96300662585652|Grace Bible Church|37.9953|-88.9519|nondenom|107 N Court St|West City|IL|62812|(618) 439-2005
+o97799450112533|Faith Missionary Baptist Church|37.0513|-88.6775|baptist|5321 Blandville Rd|Paducah|KY|42001|(270) 628-9517|http://www.faithmissionarybaptist.com/
+o98786072999084|Victory Baptist Church|37.0546|-88.5934|baptist|1020 Smith Ave|Paducah|KY|42003|(270) 442-4249|http://vbcmd.org
+o99630118047702|Community Chapel Church|37.4185|-88.3468||130 RR 1|Rosiclare|IL|62938|(618) 285-6945|https://www.ccgolconda.com
+o99711472178305|Star Church - the Closet of 2nd Blessings|37.8134|-88.4383||1332 Locust St|Eldorado|IL|62930
 r16661940|The Roads Church - Norris City|37.9654|-88.3315|nondenom|583 US-45|Norris City|IL|62869|(618) 378-3959|https://theroads.church|Su 08:30,10:30
 r19215380|First Free Will Baptist Church|37.6847|-88.6184|baptist||Carrier Mills|IL
-r20113192|Third Baptist Church|37.7375|-88.9150|baptist||Marion|IL
-w1005927119|Unity Missionary Baptist Church|37.1278|-88.6319|baptist||Brookport|IL
-w1034900049|Rosiclare First Baptist Church|37.4270|-88.3420|baptist|1009 4th Street|Rosiclare|IL|62982
+r20113192|Third Baptist Church|37.7375|-88.9150|baptist|1102 E Boulevard St #3832|Marion|IL|62959|(618) 997-6623|http://www.tbcmarion.com/
+w1005927119|Unity Missionary Baptist Church|37.1278|-88.6319|baptist|316 W 7th St|Brookport|IL|62910
+w1034900049|Rosiclare First Baptist Church|37.4270|-88.3420|baptist|1009 4th Street|Rosiclare|IL|62982|(618) 285-3529
 w1041497945|Mount Moriah Church|37.7755|-88.6015|||Harrisburg|IL
-w1050875988|Plainview Church|37.9270|-88.2291|||Omaha|IL
-w1084251970|First Baptist Church|37.2085|-88.0581|baptist|208 Cassidy Avenue|Fredonia|KY|42411
-w1084251979|Fredonia Cumberland Presbyterian|37.2078|-88.0577|presbyterian|303 Cassidy Avenue|Fredonia|KY|42411
+w1050875988|Plainview Church|37.9270|-88.2291|baptist|792 County Rd 325 N|Omaha|IL|62869|(618) 265-3088|http://www.plainviewchurchofchrist.org/
+w1084251970|First Baptist Church|37.2085|-88.0581|baptist|208 Cassidy Avenue|Fredonia|KY|42411|(270) 545-3401
+w1084251979|Fredonia Cumberland Presbyterian|37.2078|-88.0577|presbyterian|303 Cassidy Avenue|Fredonia|KY|42411|(270) 545-3418
 w1092242267|Salem Church|37.7084|-88.6246|||Carrier Mills|IL
-w1105407043|Saint William of Vercelli Catholic Church|37.3185|-88.0828|catholic|860 South Main Street|Marion|KY|42064|(270) 965-2477
+w1105407043|Saint William of Vercelli Catholic Church|37.3185|-88.0828|catholic|860 South Main Street|Marion|KY|42064|(270) 965-2477|http://www.parishesonline.com/scripts/hostedsites/org.asp
 w1105930950|Rosary Chapel|37.0786|-88.5986|catholic|711 Ohio Street|Paducah|KY|42001|(270) 444-6383|https://rosarychapel.org/
 w1105935083|Saint Thomas More Catholic Church|37.0502|-88.6806|catholic|5645 Blandville Road|Paducah|KY|42001|(270) 534-9000|https://www.stmore.org/
-w1105945804|Pleasant Grove Missionary Baptist|37.0877|-88.6172|baptist||Paducah|KY||(270) 442-1000
+w1105945804|Pleasant Grove Missionary Baptist|37.0877|-88.6172|baptist|1110 N 14th St|Paducah|KY|42001|(270) 442-1000|http://pgmbchurch.50webs.com/
 w1108395469|Saint Pius X Catholic Church|37.0247|-88.3410|catholic|777 East 5th Avenue|Calvert City|KY|42029|(270) 395-4727|http://www.stpiusx.us/
-w1108420613|Saint Mark Catholic Church|37.0912|-88.0896|catholic|302 Peachtree Lane|Eddyville|KY|42038|(270) 388-2133
-w1110568767|Saint Anthony of Padua Catholic Church|37.0071|-88.2378|catholic|1518 J H O'Bryan Avenue|Grand Rivers|KY|42045|(270) 395-4727
-w1110577828|Saint Ambrose Catholic Church|37.6089|-88.0311|catholic|5194 KY 270|Morganfield|KY|42437|(270) 333-1832
-w1110582301|Saint Mary Catholic Church|37.0799|-88.9738|catholic|624 Broadway|La Center|KY|42056|(270) 665-5654
+w1108420613|Saint Mark Catholic Church|37.0912|-88.0896|catholic|302 Peachtree Lane|Eddyville|KY|42038|(270) 388-2133|http://stmarkeddyville.weconnect.com
+w1110568767|Saint Anthony of Padua Catholic Church|37.0071|-88.2378|catholic|1518 J H O'Bryan Avenue|Grand Rivers|KY|42045|(270) 395-4727|http://stanthonyofpadua2.placeweb.site
+w1110577828|Saint Ambrose Catholic Church|37.6089|-88.0311|catholic|5194 KY 270|Morganfield|KY|42437|(270) 333-1832|http://stambroseparish.org/
+w1110582301|Saint Mary Catholic Church|37.0799|-88.9738|catholic|624 Broadway|La Center|KY|42056|(270) 665-5654|https://sites.google.com/view/saint-mary-catholic-church/home
 w1127943743|Church of Christ|37.1810|-88.7600|churchofchrist||Metropolis|IL
-w1128100942|Cherry Street Pentecostal Church|37.1435|-88.7190|pentecostal||Metropolis|KY
-w1128127681|Immanuel Baptist Church|37.1575|-88.7286|baptist||Metropolis|IL
-w1131097759|Saint Johns Church|37.1757|-88.6490|||Paducah|IL
-w1134394950|Little Chapel Church|37.7955|-88.5431|||Raleigh|IL
+w1128100942|Cherry Street Pentecostal Church|37.1435|-88.7190|pentecostal|1015 E 2nd St|Metropolis|KY|62960|(618) 524-9802
+w1128127681|Immanuel Baptist Church|37.1575|-88.7286|baptist|1119 Market St|Metropolis|IL|62960|(618) 524-2729
+w1131097759|Saint Johns Church|37.1757|-88.6490|ucc|6201 Waldo Church Rd|Paducah|IL|62960|(618) 564-3201|http://www.ucc.org
+w1134394950|Little Chapel Church|37.7955|-88.5431||3859 IL-34|Raleigh|IL|62946|(618) 253-4522|https://www.littlechapelchurch.com/
 w1134419898|Saint Mary Catholic Church|37.7398|-88.5692|catholic|2000 West Poplar Street|Harrisburg|IL|62946|(618) 253-7408|https://www.holyfamilycatholics.com/
-w1134673122|Saline Ridge Church|37.6736|-88.5327|||Harrisburg|IL
-w1134673130|Rudement Church|37.6367|-88.4897|||Harrisburg|IL
+w1134673122|Saline Ridge Church|37.6736|-88.5327|baptist|205 Pierson Hill Rd|Harrisburg|IL|62946|(618) 518-9091
+w1134673130|Rudement Church|37.6367|-88.4897||2425 Highway 34 S|Harrisburg|IL|62946
 w1134673134|Honeycomb Church|37.5735|-88.3957|||Harrisburg|IL
 w1134682993|First General Baptist Church|37.7316|-88.5531|baptist|810 West Sloan Street|Harrisburg|IL|62946
-w1134919239|Oasis Community Chruch|37.7272|-88.5692||2101 McHaney Road|Harrisburg|IL|62946
+w1134919239|Oasis Community Chruch|37.7272|-88.5692|nazarene|2101 McHaney Road|Harrisburg|IL|62946|(618) 252-5065
 w1135335865|Saint Kateri Tekakwitha Catholic Church|37.7976|-88.2629|catholic|211 West Edwards Street|Ridgway|IL|62979|(618) 272-7059|https://stkateri.net/
-w1135608658|Scott Street Baptist Church|37.8096|-88.4518|baptist||Eldorado|IL
-w1135793267|Carrier Mills Social Brethren Church|37.6818|-88.6348|mennonite||Carrier Mills|IL
+w1135608658|Scott Street Baptist Church|37.8096|-88.4518|baptist|1116 Scott St|Eldorado|IL|62930|(618) 273-5312|http://www.sbc.net/
+w1135793267|Carrier Mills Social Brethren Church|37.6818|-88.6348|mennonite|7307 US-45 S|Carrier Mills|IL|62917|(618) 994-2730
 w1138043480|Oasis Christian Center and Retreat|37.0701|-88.6383|||Paducah|KY
 w1149024881|Macedonia Church|37.3321|-88.6425|||Paducah|IL
 w1155450993|Oak Grove Church|37.8405|-88.3657|||Eldorado|IL
-w1159784244|First Baptist Church|37.7179|-88.1856|baptist||Shawneetown|IL
+w1159784244|First Baptist Church|37.7179|-88.1856|baptist|590 Lincoln Ave|Shawneetown|IL|62984|(618) 269-3664|http://Shawneetownfirstbaptist.com/
 w1159784245|Emmanuel United Methodist Church|37.7174|-88.1856|methodist||Shawneetown|IL
 w1159784246|First Presbyterian Church|37.7177|-88.1869|presbyterian||Shawneetown|IL
 w1159803091|St. Mary's Catholic Church|37.7002|-88.1335|catholic||Old Shawneetown|IL|62984
 w1163679613|Calvary Baptist Church|37.2705|-88.0825|baptist||Crayne|KY|42033
-w1175159365|Pankeyville Baptist Church|37.7135|-88.5354|baptist||Harrisburg|IL
-w1175936909|Pulleys Mill Pentecostal Church|37.5997|-88.9813|pentecostal||Goreville|IL
-w1181001518|Mount Zion Missionary Baptist Church|37.4735|-88.9612|baptist||Buncombe|IL
+w1175159365|Pankeyville Baptist Church|37.7135|-88.5354|baptist|935 IL-145 S|Harrisburg|IL|62946|(618) 252-5247
+w1175936909|Pulleys Mill Pentecostal Church|37.5997|-88.9813|pentecostal|9559 Pulleys Mill Rd|Goreville|IL|62939|(662) 501-7985|http://www.upci.org
+w1181001518|Mount Zion Missionary Baptist Church|37.4735|-88.9612|baptist|5 Mount Zion Ln|Buncombe|IL|62912|(618) 658-2102
 w1181044562|Wolf Creek Prmitive Baptist Church|37.8192|-88.4582|baptist||Eldorado|IL
 w1193426197|Ralls Grove Church|37.6378|-88.8789|||Creal Springs|IL
-w1193882994|Union Grove Church|37.8048|-88.5030|||Raleigh|IL
+w1193882994|Union Grove Church|37.8048|-88.5030|baptist||Raleigh|IL|62946|(618) 841-9124|http://www.ugclife.com
 w1211160790|Pisgah Church|37.6610|-88.2725|||Shawneetown|IL
 w1215422793|Mt Zion Church|37.5546|-88.1751|||Cave-in-Rock|IL
-w1220374134|New Hope Church|37.8491|-88.2467|||Ridgway|IL
+w1220374134|New Hope Church|37.8491|-88.2467|baptist|18870 Jackson New Hope Rd|Ridgway|IL|62871|(765) 585-8046
 w1238970530|Saint Joseph Catholic Church|37.7358|-88.9423|catholic|600 North Russell Street|Marion|IL|62959|(618) 993-3194|https://www.stjoseph-stpaul.com/
 w1251673481|Sulphur Springs Missionary Baptist Church|37.4540|-88.5309|baptist||Eddyville|IL
 w1259510135|Apostolics of Wasson|37.7851|-88.4873|pentecostal|4340 US-45|Harrisburg|IL|62946||https://www.apostolicsofwasson.com/
 w1259510155|Wasson Missionary Baptist Church|37.7903|-88.4862|baptist||Eldorado|IL
 w1263118652|Gaskin City Missionary Baptist Church|37.7267|-88.5283|baptist||Harrisburg|IL
-w1263299604|Macedonia Church|37.6453|-88.5362|||Harrisburg|IL
-w1267525855|Messiah Christian Church|37.7204|-88.9249|||Marion|IL
+w1263299604|Macedonia Church|37.6453|-88.5362|baptist|610 Mitchellsville Rd|Harrisburg|IL|62946|(618) 253-3356
+w1267525855|Messiah Christian Church|37.7204|-88.9249||1408 S Buchanan St|Marion|IL|62959|(618) 998-0628
 w1270582080|Joppa UMC|37.2044|-88.8456|methodist|130 Church Street|Joppa|IL|62953
 w1290993993|Little Springs Church|37.9724|-88.6441|||McLeansboro|IL
 w1314520140|Wesley Chapel|37.8234|-88.3833|||Eldorado|IL
-w1335990331|First United Methodist Church|37.1506|-88.7317|methodist||Metropolis|IL
-w1347063143|Ohio Chapel|37.2423|-88.9743|||New Grand Chain|IL
+w1335990331|First United Methodist Church|37.1506|-88.7317|methodist|100 E 5th St|Metropolis|IL|62960|(618) 524-9325|http://firstmethodistmetro.com/
+w1347063143|Ohio Chapel|37.2423|-88.9743||2929 Tick Ridge Rd|New Grand Chain|IL|62941|(618) 634-9110
 w1347260845|Bethesda Church|37.5454|-88.4876|||Eddyville|IL
 w1363890143|Chapel|37.5177|-88.7543|||New Burnside|IL
 w1370925237|Saint Paul Cathotlic Church|37.4121|-88.8569|catholic|2020 IL 146|Vienna|IL|62995|(618) 658-4501|http://www.stpaulvienna.org/
-w1375123703|Liberty Baptist Church|37.7239|-88.5727|baptist||Harrisburg|IL
+w1375123703|Liberty Baptist Church|37.7239|-88.5727|baptist|250 Liberty Rd|Harrisburg|IL|62946|(618) 252-7520|https://www.sbc.net
 w1375423115|Bethel Church|37.7831|-88.7240|||Pittsburg|IL
-w1377052321|First United Methodist Church|37.3683|-88.4849|methodist|225 East Washington Street|Golconda|IL|62938
+w1377052321|First United Methodist Church|37.3683|-88.4849|methodist|225 East Washington Street|Golconda|IL|62938|(618) 683-4061|http://www.umc.org/
 w1395864437|Harrisburg First Church of God|37.7281|-88.5640|pentecostal|1520 McHaney Road|Harrisburg|IL|62946|(618) 715-1591|https://harrisburgfirst.faith/
 w1395996058|Saint Joseph Catholic Church|37.9965|-88.9253|catholic|506 West Main Street|Benton|IL|62812|(618) 438-9941|https://www.catholicchurchesofrendlake.com/
 w1411317922|Pentecostals of Western Kentucky|37.2150|-88.0599|pentecostal|265 Piney Lane|Fredonia|KY|42411
 w1422129906|New Hope Church|37.8322|-88.6926|||Galatia|IL
-w1434807249|Gospel Assembly Church|37.8104|-88.4376|||Eldorado|IL
+w1434807249|Gospel Assembly Church|37.8104|-88.4376||1401 Mahoney St|Eldorado|IL|62930|(618) 273-7581|http://www.gospelassembly.org
 w1434864924|Word of Life Now Ministries|37.8133|-88.4387||1323 Locust Street|Eldorado|IL|62930
-w1435521298|First Methodist Church|37.6860|-88.6316|methodist||Carrier Mills|IL
+w1435521298|First Methodist Church|37.6860|-88.6316|methodist|109 E Washington St|Carrier Mills|IL|62917|(618) 994-2071
 w1435526900|Galilee Missionary Baptist Church|37.6860|-88.6181|baptist||Carrier Mills|IL
-w1435532352|Ledford Baptist Church|37.7019|-88.5872|baptist||Harrisburg|IL
+w1435532352|Ledford Baptist Church|37.7019|-88.5872|baptist|Ledford Rd|Harrisburg|IL|62946|(618) 252-7971|https://www.bizapedia.com/il/ledford-baptist-church.html
 w1435657574|North American Church|37.7641|-88.6803|||Harrisburg|IL
 w1435661664|Parish Park Baptist Church|37.7216|-88.9106|baptist||Marion|IL
 w1435668035|Trinity Free Pentecostal Church|37.7320|-88.9183|pentecostal||Marion|IL
-w1435669513|Full Gospel Tabernacle|37.7405|-88.9301|pentecostal||Marion|IL
-w1435669525|Community of Christ|37.7413|-88.9276|||Marion|IL
-w1435671707|Our Redeemer Lutheran Church|37.7402|-88.9051|lutheran||Marion|IL
-w1435686035|Lake Creek Church|37.8003|-88.8915|||Johnston City|IL
+w1435669513|Full Gospel Tabernacle|37.7405|-88.9301|pentecostal|301 W Deyoung St|Marion|IL|62959|(618) 997-4461|http://www.churchfinder.com/churches/il/marion/full-gospel-tabernacle
+w1435669525|Community of Christ|37.7413|-88.9276|churchofchrist|100 W Deyoung St|Marion|IL|62959|(618) 993-5534|http://www.marionchurchofchrist.com/
+w1435671707|Our Redeemer Lutheran Church|37.7402|-88.9051|lutheran|1501 Broeking Rd|Marion|IL|62959|(618) 993-5919|http://www.orlmarion.org/
+w1435686035|Lake Creek Church|37.8003|-88.8915|baptist|14109 Hartwell Church Rd|Johnston City|IL|62959|(618) 923-2268
 w1435718706|Parish Park Christian Church|37.7225|-88.9184|||Marion|IL
-w1444416194|First Baptist Church|37.1499|-88.7283|baptist||Metropolis|IL
-w1446815585|Marion United Methodist Church|37.3322|-88.0795|methodist||Marion|KY
+w1444416194|First Baptist Church|37.1499|-88.7283|baptist|516 Girard St|Metropolis|IL|62960|(618) 638-0901|http://www.ohiovalleybaptist.org
+w1446815585|Marion United Methodist Church|37.3322|-88.0795|methodist|112 S College St|Marion|KY|42064|(270) 965-4580|http://www.the-press.com/marionunitedmethodist.html
 w1461341426|Saint Paul Catholic Church|37.8211|-88.9264|catholic|1103 Washington Street|Johnston City|IL|62951|(618) 983-5073|https://www.stjoseph-stpaul.com/
 w1461544346|Saint Rose of Lima Catholic Church|37.1468|-88.7298|catholic|405 East 3rd Street|Metropolis|KY|62960|(618) 524-8202|https://strosemetropolis.com/
 w1467741983|Mount Olive Church|37.9412|-88.9294|||Benton|IL
-w1467744944|Third Baptist Church|37.9044|-88.9409|baptist||West Frankfort|IL
-w1467871884|First Baptist Church|37.8968|-88.9293|baptist||West Frankfort|IL
+w1467744944|Third Baptist Church|37.9044|-88.9409|baptist|1100 W 6th St|West Frankfort|IL|62896|(618) 923-8023|http://www.thirdbaptist.com
+w1467871884|First Baptist Church|37.8968|-88.9293|baptist|212 W Main St|West Frankfort|IL|62896|(618) 724-7823|http://fbcwestfrankfort.org
 w1467871904|First Church of God|37.9001|-88.9345|pentecostal||West Frankfort|IL
-w1467874992|Saint Marks Episcopal Church|37.9000|-88.9295|episcopal||West Frankfort|IL
-w1467921427|First United Methodist Church|37.9960|-88.9221|methodist||Benton|IL
-w1467922126|West City First Baptist Church|37.9956|-88.9306|baptist||West City|IL
+w1467874992|Saint Marks Episcopal Church|37.9000|-88.9295|episcopal|212 N Ida St|West Frankfort|IL|62896|(618) 937-4976|https://www.episcopalassetmap.org/dioceses/diocese-springfield/list/st-marks-episcopal-church
+w1467921427|First United Methodist Church|37.9960|-88.9221|methodist|203 W Church St|Benton|IL|62812|(618) 435-4642|http://www.umc.org
+w1467922126|West City First Baptist Church|37.9956|-88.9306|baptist|706 W Church St|West City|IL|62812
 w1482100419|Harmony Church|37.1064|-88.7763|||Metropolis|KY
 w1484314819|Pleasant Grove Church|37.7608|-88.7969|||Pittsburg|IL
 w1486878573|Weaver Creek Church|37.1836|-88.7286|||Metropolis|IL
-w1492215844|Eastland Baptist Church|37.1451|-88.7246|baptist||Metropolis|KY
-w1492216416|Trinity Presbyterian Church|37.1517|-88.7299|presbyterian||Metropolis|IL
-w1492217176|Broadway Church of Christ|37.1558|-88.7327|churchofchrist||Metropolis|IL
-w1492217179|First Missionary Baptist Church|37.1556|-88.7349|baptist||Metropolis|IL
+w1492215844|Eastland Baptist Church|37.1451|-88.7246|baptist|716 E 3rd St|Metropolis|KY|62960|(618) 524-1062|http://www.eastlandlife.com/
+w1492216416|Trinity Presbyterian Church|37.1517|-88.7299|presbyterian|605 Metropolis St|Metropolis|IL|62960|(618) 524-2307|http://trinitycville.org
+w1492217176|Broadway Church of Christ|37.1558|-88.7327|churchofchrist|808 Broadway St|Metropolis|IL|62960|(618) 524-7678|http://www.church-of-christ.org/
+w1492217179|First Missionary Baptist Church|37.1556|-88.7349|baptist|413 W 7th St|Metropolis|IL|62960|(618) 524-2855|https://firstmb.wixsite.com/first-missionary-bc
 w1497565276|Saint John the Baptist Catholic Church|37.8983|-88.9200|catholic|703 East Main Street|West Frankfort|IL|62896|(618) 932-2828
-w1531192500|New Hope Baptist Church|37.9842|-88.9153|baptist|311 East Wastena Street|Benton|IL|62812
-w1554929950|Fairview Church|37.6517|-88.8216|||Creal Springs|IL
-w1554931304|Cana Church|37.6555|-88.8608|||Creal Springs|IL
-w1554941217|Arnold View Church|37.6706|-88.7818|||Creal Springs|IL
+w1531192500|New Hope Baptist Church|37.9842|-88.9153|baptist|311 East Wastena Street|Benton|IL|62812|(618) 439-9637|https://www.newhopebaptistchurch.org
+w1554929950|Fairview Church|37.6517|-88.8216|baptist|4315 Saraville Road|Creal Springs|IL|62922|(618) 559-9846
+w1554931304|Cana Church|37.6555|-88.8608|baptist|7729 Route 166|Creal Springs|IL|62922|(618) 996-3492|https://canabaptistchurch.org/
+w1554941217|Arnold View Church|37.6706|-88.7818|baptist|5115 Arnoldview Ln|Creal Springs|IL|62922|(618) 996-3411|http://www.arnoldview.com/
 w1554941353|Ferrell Church|37.6955|-88.7957|||Marion|IL
-w1566927490|Walnut Hill Church|37.7010|-88.8034|||Marion|IL
-w1586027042|Zion Church|37.1906|-88.7229|||Metropolis|IL
-w1586171563|Mount Horeb Freewilll Baptist Church|37.1562|-88.7308|baptist||Metropolis|IL
-w1586427801|Seven Mile Baptist Church|37.1682|-88.6770|baptist||Metropolis|IL
+w1566927490|Walnut Hill Church|37.7010|-88.8034||10815 Saraville Rd|Marion|IL|62959|(618) 982-9988
+w1586027042|Zion Church|37.1906|-88.7229||1132 Country Club Rd|Metropolis|IL|62960|(618) 524-2775|http://zion-metro.com/
+w1586171563|Mount Horeb Freewilll Baptist Church|37.1562|-88.7308|baptist|906 Pearl St|Metropolis|IL|62960|(618) 524-3018|http://mthorebexperience.org/
+w1586427801|Seven Mile Baptist Church|37.1682|-88.6770|baptist|2513 Illinois 145 Rd|Metropolis|IL|62960|(618) 524-7312
 w1595708365|Carrsville Missionary Baptist|37.3984|-88.3756|baptist|2012 Fleet Street|Smithland|KY|42081
-w1595938783|East Benton Baptist Church|37.9954|-88.9095|baptist||Benton|IL
+w1595938783|East Benton Baptist Church|37.9954|-88.9095|baptist|108 S McLeansboro St|Benton|IL|62812|(618) 438-3492|https://www.rbcbenton.com
 w1595938797|Abundant Life Church|37.9947|-88.9114|||Benton|IL
-w1596002807|Hopewell Church|37.3239|-88.3161||1235 Lola Road|Salem|KY|42078
-w264869329|Saint Francis de Sales Catholic Church|37.0855|-88.6002|catholic|116 South 6th Street|Paducah|KY|42001|(270) 442-1923
-w283220871|Lone Oak First Baptist Church|37.0266|-88.6722|baptist||Lone Oak|KY
-w317466677|Reidland United Methodiist Church|37.0169|-88.5319|methodist|5515 Reidland Road|Paducah|KY|42003
+w1596002807|Hopewell Church|37.3239|-88.3161||1235 Lola Road|Salem|KY|42078|(270) 988-3859
+w264869329|Saint Francis de Sales Catholic Church|37.0855|-88.6002|catholic|116 South 6th Street|Paducah|KY|42001|(270) 442-1923|http://www.stfrancisdesalespaducah.org/
+w283220871|Lone Oak First Baptist Church|37.0266|-88.6722|baptist|3601 Lone Oak Rd|Lone Oak|KY|42003|(270) 554-1441|http://loneoakfbc.org/
+w317466677|Reidland United Methodiist Church|37.0169|-88.5319|methodist|5515 Reidland Road|Paducah|KY|42003|(270) 898-2114|http://reidlandumc.org/
 w323485172|First Apostolic Church|37.4288|-88.3407|pentecostal|1216 Division Street|Rosiclare|IL|62982|(618) 285-6671||Su 11:00
 w326025635|Plaster Grove Church|37.9477|-88.7613|||Thompsonville|IL
-w326026267|Pleasant Hill Church|37.9306|-88.7239|||Thompsonville|IL
-w427314379|First Baptist Church of Goreville|37.5557|-88.9788|baptist||Goreville|IL
+w326026267|Pleasant Hill Church|37.9306|-88.7239|baptist|23448 Pleasant Hill Rd|Thompsonville|IL|62890|(618) 627-2940|http://phbcmv.org
+w427314379|First Baptist Church of Goreville|37.5557|-88.9788|baptist|608 W Main St|Goreville|IL|62939|(618) 995-2127
 w432868433|New Bethel Church|37.1423|-88.0571|||Eddyville|KY
-w486679707|Friendship Baptist Church|37.0353|-88.6645|baptist||Lone Oak|KY
-w507287376|Victory Assembly Worship Center|37.0460|-88.6683||1345 North Friendship Road|Paducah|KY
-w507670603|First Presbyterian Church|37.7386|-88.5418|presbyterian||Harrisburg|IL
-w509369474|First Baptist Church|37.6856|-88.6326|baptist||Carrier Mills|IL
-w512685409|The Word|37.7374|-88.9123|||Marion|IL
+w486679707|Friendship Baptist Church|37.0353|-88.6645|baptist|146 S Friendship Rd|Lone Oak|KY|42003|(270) 534-1900|http://www.friendshiponthenet.org/
+w507287376|Victory Assembly Worship Center|37.0460|-88.6683||1345 North Friendship Road|Paducah|KY|42001|(270) 554-7500|http://www.voiceofvictory.net/
+w507670603|First Presbyterian Church|37.7386|-88.5418|presbyterian|34 W Poplar St|Harrisburg|IL|62946|(618) 253-8955|http://www.harrisburgpresbyterian.org/
+w509369474|First Baptist Church|37.6856|-88.6326|baptist|306 Main St|Carrier Mills|IL|62917|(618) 994-2217|http://cantonfbc.org
+w512685409|The Word|37.7374|-88.9123||1302 E Boulevard St|Marion|IL|62959|(618) 313-2233|https://www.youtube.com/@TWCinMarion
 w518469585|Landmark Church|37.6837|-88.6189|||Carrier Mills|IL
 w518548444|Calvary Baptist Church|37.8143|-88.4400|baptist||Eldorado|IL
-w553001203|Arcadia United Methodist Church|37.0672|-88.6389|methodist||Paducah|KY
-w556184309|Paducah Immanuel Baptist Church|37.0681|-88.6436|baptist||Paducah|KY
-w556202750|Christ Temple|37.0866|-88.6130|||Paducah|KY
-w556202751|First Presbyterian Church|37.0868|-88.6024|presbyterian||Paducah|KY
-w556202752|Grace Episcopal Church|37.0842|-88.6035|episcopal||Paducah|KY
-w556375274|Faith Center Church|37.0668|-88.6890|||Paducah|KY
-w556591164|Church of God of Eldorado|37.8146|-88.4432|pentecostal||Eldorado|IL
-w556610279|First Christian Church|37.0595|-88.6523|disciples||Paducah|KY
-w556610283|Broadway Church of Christ|37.0731|-88.6329|churchofchrist||Paducah|KY
-w556610288|First Baptist Church|37.0714|-88.6336|baptist||Paducah|KY
+w553001203|Arcadia United Methodist Church|37.0672|-88.6389|methodist|261 Lone Oak Rd|Paducah|KY|42001|(270) 442-3313|https://www.arcadiaumc.org/
+w556184309|Paducah Immanuel Baptist Church|37.0681|-88.6436|baptist|3465 Buckner Ln|Paducah|KY|42001|(270) 443-5306|http://www.ibcpaducah.org/
+w556202750|Christ Temple|37.0866|-88.6130||523 N 12th St|Paducah|KY|42001|(270) 575-3823|http://www.christtemplepaducah.com/
+w556202751|First Presbyterian Church|37.0868|-88.6024|presbyterian|200 N 7th St|Paducah|KY|42001|(270) 442-3545|http://www.firstprespaducah.org/
+w556202752|Grace Episcopal Church|37.0842|-88.6035|episcopal|820 Broadway St|Paducah|KY|42001|(270) 443-1363|http://graceepiscopalpaducah.org/
+w556375274|Faith Center Church|37.0668|-88.6890||4465 Hansen Rd|Paducah|KY|42001|(270) 443-3110|http://www.faithcenter.tv
+w556591164|Church of God of Eldorado|37.8146|-88.4432|pentecostal|1600 Marshall St|Eldorado|IL|62930|(618) 273-8193|https://www.illinoiscog.org
+w556610279|First Christian Church|37.0595|-88.6523|disciples|415 Audubon Dr|Paducah|KY|42001|(270) 443-8251
+w556610283|Broadway Church of Christ|37.0731|-88.6329|churchofchrist|2855 Broadway St|Paducah|KY|42001|(270) 443-6206|https://www.broadwaycoc.com/
+w556610288|First Baptist Church|37.0714|-88.6336|baptist|2890 Broadway St|Paducah|KY|42001|(270) 442-2728|https://fbcpaducah.org/kids
 w556610289|Westminster Presbyterian Church|37.0732|-88.6306|presbyterian||Paducah|KY
-w556610290|St Matthew Chuch|37.0740|-88.6304|||Paducah|KY
-w556610326|Lone Oak United Methodist Church|37.0206|-88.6733|methodist||Lone Oak|KY
-w556610336|Trinity Methodist Church|37.0477|-88.6946|methodist||Lone Oak|KY
-w557164565|Norris City Christian Church|37.9824|-88.3236||211 North East Street|Norris City|IL|62869
-w557912147|First Baptist Church of Metropolis|37.1703|-88.7230|baptist||Metropolis|IL
-w558196892|Park Avenue Church|37.0831|-88.6491|||Paducah|KY
-w558196896|32nd Street Church|37.0814|-88.6481|||Paducah|KY
-w558196898|New Ebenezer Baptist Church|37.0777|-88.6429|baptist||Paducah|KY
-w558196901|Miles Chapel Christian Methodist Episcopal Church|37.0790|-88.6438|methodist||Paducah|KY
-w597937454|Broadway Baptist Church|37.0755|-88.6269|baptist||Paducah|KY
-w782696146|New Life Church|37.8399|-88.6137||111 South Hickory Street|Galatia|IL|62935
-w782696147|United Methodist Church|37.8405|-88.6135|methodist||Galatia|IL|||||w
-w782696151|First Baptist Church|37.8400|-88.6112|baptist|116 East Church Street|Galatia|IL|62935
+w556610290|St Matthew Chuch|37.0740|-88.6304|lutheran|2701 Broadway St|Paducah|KY|42001|(270) 442-8294|http://www.stmatthewpaducah.com/
+w556610326|Lone Oak United Methodist Church|37.0206|-88.6733|methodist|3835 US-45|Lone Oak|KY|42003|(270) 554-1272|http://www.loneoakumc.com/
+w556610336|Trinity Methodist Church|37.0477|-88.6946|methodist|6125 Blandville Rd|Lone Oak|KY|42001|(270) 534-9516|http://www.trinitypaducah.com/
+w557164565|Norris City Christian Church|37.9824|-88.3236|pentecostal|211 North East Street|Norris City|IL|62869|(618) 378-3131|http://www.churchofgod.org
+w557912147|First Baptist Church of Metropolis|37.1703|-88.7230|baptist|307 Massac Creek Rd|Metropolis|IL|62960|(618) 524-8681
+w558196892|Park Avenue Church|37.0831|-88.6491|baptist|3345 Park Ave|Paducah|KY|42001||http://www.nycroads.com/roads/park-avenue/
+w558196896|32nd Street Church|37.0814|-88.6481|churchofchrist|1028 N 32nd St|Paducah|KY|42001|(270) 444-9845|http://www.32stchurchofchrist.com/
+w558196898|New Ebenezer Baptist Church|37.0777|-88.6429|baptist|643 Cruse Ave|Paducah|KY|42001|(270) 444-7163|https://www.churchunion.us/company-new-ebenezer-baptist-church-in-paducah-ky-103432
+w558196901|Miles Chapel Christian Methodist Episcopal Church|37.0790|-88.6438|methodist|762 Levin Ave|Paducah|KY|42001|(931) 614-0355
+w597937454|Broadway Baptist Church|37.0755|-88.6269|baptist|2435 Broadway St|Paducah|KY|42001|(270) 442-3739|http://www.broadwaybaptistchurch.org/
+w782696146|New Life Church|37.8399|-88.6137||111 South Hickory Street|Galatia|IL|62935|(618) 268-4026|http://www.gnlc.life/
+w782696147|United Methodist Church|37.8405|-88.6135|methodist||Galatia|IL|62935||||w
+w782696151|First Baptist Church|37.8400|-88.6112|baptist|116 East Church Street|Galatia|IL|62935|(618) 268-4541
 w782871929|Fellowship Baptist Church|37.8410|-88.6034|baptist|610 East Main Street|Galatia|IL|62935
 w784085683|Lebanon Church|37.8814|-88.6532|||Galatia|IL
 w819665643|Cedar Grove Church|37.5019|-88.6383|||Eddyville|IL
 w819665682|Olive Church|37.5449|-88.6769|||New Burnside|IL
 w826190987|Grace Baptist Chruch|37.8322|-88.5407|baptist||Raleigh|IL
-w827746172|The Church of New Beginnings|37.8129|-88.4388||918 3rd Street|Eldorado|IL|62930||https://www.tcnbeldorado.com/
-w83076496|First Baptist Church Complex|37.7399|-88.5398|baptist||Harrisburg|IL|||https://www.fbcharrisburg.com/
-w836255238|First Baptist Church of Raleigh|37.8269|-88.5353|baptist||Raleigh|IL
-w836291370|Pleasant Valley Church|37.8893|-88.6898|||Thompsonville|IL
+w827746172|The Church of New Beginnings|37.8129|-88.4388||918 3rd Street|Eldorado|IL|62930|(618) 926-5502|https://www.tcnbeldorado.com/
+w83076496|First Baptist Church Complex|37.7399|-88.5398|baptist|204 N Main St|Harrisburg|IL|62946|(618) 252-7491|https://www.fbcharrisburg.com/
+w836255238|First Baptist Church of Raleigh|37.8269|-88.5353|baptist|30 W Church St|Raleigh|IL|62977|(618) 268-4171|http://fbcraleigh.org
+w836291370|Pleasant Valley Church|37.8893|-88.6898|baptist||Thompsonville|IL|62890
 w837588649|Good Hope Church|37.5739|-88.3654|||Shawneetown|IL
-w837653555|Aldersgate United Methodist Church|37.7411|-88.9145|methodist||Marion|IL
+w837653555|Aldersgate United Methodist Church|37.7411|-88.9145|methodist|1201 N Fair St|Marion|IL|62959|(618) 997-6065|http://www.marionaldersgate.org/
 w842887023|Brushy Church|37.7945|-88.6621|||Galatia|IL
-w842887025|Coal Bank Springs Church|37.7206|-88.7523|||Pittsburg|IL
+w842887025|Coal Bank Springs Church|37.7206|-88.7523||10054 Dykersburg Rd|Pittsburg|IL|62959|(618) 982-2771
 w842887031|Allens Chapel|37.8490|-88.7394|||Thompsonville|IL
 w843298407|Mount Pleasant Church|37.8419|-88.5140|||Raleigh|IL
 w844856314|Karbers Ridge Church|37.5836|-88.3319|||Shawneetown|IL
-w844861389|Equality United Methodist Church|37.7341|-88.3444|methodist||Equality|IL
+w844861389|Equality United Methodist Church|37.7341|-88.3444|methodist|274 W Lane St|Equality|IL|62934|(618) 499-2604|https://www.umc.org
 w845877090|Hazel Ridge Church|37.9047|-88.3576|||Omaha|IL
 w845892097|Union Church|37.9956|-88.3161|||Norris City|IL
 w846521588|Zion Church|37.5309|-88.7010|||New Burnside|IL
 w846521641|Cedar Bluff Church|37.5883|-88.5651|||Eddyville|IL
 w847397023|Apostolic Oasis Church|37.8133|-88.4389|pentecostal|1333 Locust Street|Eldorado|IL|62930|(618) 294-4589
-w847397032|First United Methodist Church|37.8135|-88.4403|methodist||Eldorado|IL
+w847397032|First United Methodist Church|37.8135|-88.4403|methodist|1007 3rd St|Eldorado|IL|62930|(618) 273-7811|http://eldoradoumc.org/
 w849970188|First Church of Christ|37.8136|-88.4438|churchofchrist||Eldorado|IL
 w849970221|Saint Mary Catholic Church|37.8148|-88.4416|catholic|1158 2nd Street|Eldorado|IL|62930|(618) 253-7408|https://www.holyfamilycatholics.com/
-w849970222|First Presbyterian Church|37.8160|-88.4416|presbyterian||Eldorado|IL
+w849970222|First Presbyterian Church|37.8160|-88.4416|presbyterian|1219 Pine St|Eldorado|IL|62930|(618) 273-6206|http://first-pres.org
 w854113471|Spring Valley Church|37.6289|-88.5081|||Harrisburg|IL
-w871851022|First Baptist Church|37.8136|-88.4417|baptist||Eldorado|IL
+w871851022|First Baptist Church|37.8136|-88.4417|baptist|1101 2nd St|Eldorado|IL|62930|(618) 273-8206|http://www.fbceldorado.com/
 w910288547|Little Chapel|37.8846|-88.5311|||Raleigh|IL
 w910288550|New Prospect Church|37.8809|-88.5231|||Raleigh|IL
-w915696539|Springhill Church|37.6484|-88.7643|||Creal Springs|IL
-w936760144|College Heights Baptist Church|37.8225|-88.4370|baptist|2321 Illinois Avenue|Eldorado|IL|62930
-w958643254|Saint Paul Lutheran Church|37.1517|-88.7309|lutheran||Metropolis|IL
+w915696539|Springhill Church|37.6484|-88.7643|baptist|3599 Palzo Rd|Creal Springs|IL|62922|(618) 996-2565
+w936760144|College Heights Baptist Church|37.8225|-88.4370|baptist|2321 Illinois Avenue|Eldorado|IL|62930|(618) 273-3884
+w958643254|Saint Paul Lutheran Church|37.1517|-88.7309|lutheran|520 Ferry St|Metropolis|IL|62960|(618) 524-8361|http://www.stpaullutheranmetropolis.com/
 w959869091|Hebron Church|37.9392|-88.5718|||Broughton|IL
 w965035034|Goreville Apostolic Church|37.5518|-88.9733|pentecostal||Goreville|IL
-w965035039|Goreville United Methodist Church|37.5529|-88.9728|methodist||Goreville|IL
+w965035039|Goreville United Methodist Church|37.5529|-88.9728|methodist|116 W Adams St|Goreville|IL|62939|(618) 995-2842|http://www.gumconline.org
 w965035071|Church of Christ|37.5548|-88.9719|churchofchrist||Goreville|IL
-w968280044|Community Chapel Church|37.7339|-88.9254|||Marion|IL
+w968280044|Community Chapel Church|37.7339|-88.9254||505 N Madison St|Marion|IL|62959|(618) 997-8155|http://communitychapelchurch.org
 w991747781|Thompsonville Seventh-day Adventist Church|37.9150|-88.7755|adventist|3577 Angel Ln|Thompsonville|IL|62890|(618) 627-2999|https://tvsdac.org|We 18:30-19:30; Sa 09:30-13:30

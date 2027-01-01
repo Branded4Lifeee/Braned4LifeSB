@@ -1,26 +1,26 @@
 n10233304924|St. William of Vercelli Catholic Church|44.1187|-97.2185|catholic|120 3rd Street West|Ramona|SD|57054
-n12745190926|St John's Lutheran Church|44.0066|-97.5265|lutheran||Howard|SD
-n12745190963|Bethany Lutheran Church|44.0093|-97.5129|lutheran||Howard|SD
-n12812478926|Oldham Lutheran Church|44.2269|-97.3116|lutheran||Oldham|SD
+n12745190926|St John's Lutheran Church|44.0066|-97.5265|lutheran|502 S Main St|Howard|SD|57349|(605) 772-5252
+n12745190963|Bethany Lutheran Church|44.0093|-97.5129|lutheran|43490 SD-34|Howard|SD|57349|(605) 772-5716|http://bethany-mp.org
+n12812478926|Oldham Lutheran Church|44.2269|-97.3116|lutheran|113 S Epton Ave|Oldham|SD|57051|(605) 482-8423
 n12817803081|Lake Preston Lutheran Church|44.3591|-97.3729|lutheran||Lake Preston|SD
-n12817881899|American Lutheran Church|44.3841|-97.5560|lutheran||De Smet|SD
-n12817881900|St. Thomas Aquinas Catholic Church|44.3863|-97.5573|catholic||De Smet|SD
+n12817881899|American Lutheran Church|44.3841|-97.5560|lutheran|411 4th St SW|De Smet|SD|57231|(605) 854-3684|http://www.americanlutherandesmet.org/
+n12817881900|St. Thomas Aquinas Catholic Church|44.3863|-97.5573|catholic|512 3rd St SW|De Smet|SD|57231|(605) 854-9961
 n12817881901|St. Thomas Rectory|44.3869|-97.5577|||De Smet|SD
-n12817881902|De Smet United Methodist Church|44.3852|-97.5531|methodist||De Smet|SD
-n12821006081|Badger Lutheran Church|44.4843|-97.2072|lutheran||Badger|SD
-n12824326508|First Presbyterian Church|44.7219|-97.0293|presbyterian||Castlewood|SD
+n12817881902|De Smet United Methodist Church|44.3852|-97.5531|methodist|301 3rd St SW|De Smet|SD|57231|(605) 854-3149|http://www.umc.org
+n12821006081|Badger Lutheran Church|44.4843|-97.2072|lutheran|198 South St W|Badger|SD|57214|(612) 300-2506|http://badgerlutheranchurch.org
+n12824326508|First Presbyterian Church|44.7219|-97.0293|presbyterian||Castlewood|SD||(605) 793-2414|http://www.castlewoodfpc.com/
 n12873426501|Orthodox Presbyterian Church|44.4901|-97.7503|presbyterian||De Smet|SD
-n12873426502|St John's Lutheran Church|44.4917|-97.7503|lutheran||De Smet|SD
+n12873426502|St John's Lutheran Church|44.4917|-97.7503|lutheran|105 5th St|De Smet|SD|57353|(605) 546-2115|http://www.sjlmadison.com
 n13242958313|Watertown First United Methodist Church|44.8978|-97.1152|methodist|4 2nd Avenue Southeast|Watertown|SD|57201|(605) 886-4427|https://watertownfirst.church/
 n357080979|Belleview Church|44.1122|-97.4687|||Howard|SD
 n357081111|Bethlehem Church|44.6994|-97.7551|||Willow Lake|SD
-n357081667|Clark Center Church|44.9502|-97.7893|||Clark|SD
+n357081667|Clark Center Church|44.9502|-97.7893|lutheran||Clark|SD
 n357082697|Garfield Church|44.5877|-97.3515|||Bryant|SD
 n357082774|Glen View Church|44.0819|-97.7904|||Carthage|SD
 n357082793|Good Hope Church|44.7469|-97.6370|||Clark|SD
-n357083761|Immanuel Church|44.2341|-97.9545|||Huron|SD
-n357084280|Lake Whitewood Church|44.3194|-97.2290|||Arlington|SD
-n357085291|North Preston Church|44.4400|-97.3106|||Badger|SD
+n357083761|Immanuel Church|44.2341|-97.9545|lutheran|21727 413th Ave|Huron|SD|57353|(605) 772-4146|http://immanuelenews.blogspot.com/
+n357084280|Lake Whitewood Church|44.3194|-97.2290|lutheran|21146 449th Ave|Arlington|SD|57212|(605) 983-3220
+n357085291|North Preston Church|44.4400|-97.3106||20309 445th Ave|Badger|SD|57249|(605) 847-4545
 n357085541|Our Saviours Church|44.8039|-97.4606|||Hazel|SD
 n357087878|Spirit Lake Church|44.5130|-97.6345|||De Smet|SD
 n357087914|Spring Lake Church|44.2689|-97.2290|||Oldham|SD
@@ -31,47 +31,97 @@ n357095660|Artesian Wesleyan Methodist Church|44.0116|-97.9220|methodist||Artesi
 n357095700|Ash Grove Church|44.1675|-97.1115|||Ramona|SD
 n357098085|East Norden Church|44.6077|-97.1284|||Hayti|SD
 n357098094|Emmanuel Church|44.8038|-97.2675|||Watertown|SD
-n357098214|Lake Madison Church|44.0808|-97.0439|||Rutland|SD
-n357098248|New Hope Church|44.6955|-97.2887|||Hayti|SD
+n357098214|Lake Madison Church|44.0808|-97.0439|lutheran|45828 228th St|Rutland|SD|57057|(605) 483-3226|https://lake-madison-lutheran-church.hub.biz
+n357098248|New Hope Church|44.6955|-97.2887||44604 New Hope Rd|Hayti|SD|57241|(605) 783-3312
 n357098313|Saint John's Church|44.0952|-97.2985|lutheran||Ramona|SD
 n357098465|Saint Anthonys Church|44.1483|-97.8337|||Carthage|SD
 n357098857|Clara Church|44.5283|-97.3865|||Bryant|SD
 n357098905|Saint Peters Church|44.4997|-97.2895|||Badger|SD
 n357098926|Artesian Presbyterian Church|44.0064|-97.9217|presbyterian||Artesian|SD
-n7200987688|River of Life Christian Fellowship|44.0082|-97.1067|||Madison|SD
+n7200987688|River of Life Christian Fellowship|44.0082|-97.1067||610 NE 3rd St|Madison|SD|57042|(480) 289-0844|http://www.madisonriveroflife.org/default.asp
 n9690095817|Evangelical Wesleyan Church|44.8328|-97.0967|methodist|45557 176th Street|Watertown|SD|57201
+o106156485095585|Embrace Madison|44.0049|-97.1107||305 E Center St|Madison|SD|57042||http://embracemadison.com
+o110366548722742|Prairie Baptist Church|44.3860|-97.5510|baptist|201 2nd St SW|De Smet|SD|57231|(605) 854-9362|https://prairiebaptistdesmet.org/
+o114346771154590|St John Lutheran Church|44.0061|-97.1060|lutheran|122 Grant Ave N|Madison|SD|57042|(605) 256-4855|http://www.sjlmadison.org/
+o115059536486052|Watertown Seventh-day Adventist Church|44.9111|-97.1079|adventist|305 9th Ave NE|Watertown|SD|57201|(605) 882-0544|https://watertownsd.adventistchurch.org/
+o115952788910324|Jesus Church|44.9190|-97.1217|pentecostal|500 14th Ave NW|Watertown|SD|57201|(605) 882-3814|https://linktr.ee/Jesus.church
+o118324674454966|GracePoint Watertown Church|44.9042|-97.0898||1616 3rd Ave NE|Watertown|SD|57201|(605) 886-3779|http://www.gracepointwatertown.org/
+o1203916356692|Christian & Missionary Alliance|44.3864|-97.5528||303 2nd St SW|De Smet|SD|57231|(605) 854-3065|https://desmetalliancechurch.com/
+o132913540154120|Grace Lutheran Church|44.6215|-97.5716|lutheran|135 SD Hwy. 28|Willow Lake|SD|57278
+o137781651427490|Evangelical United Brethren Church (Watertown, South Dakota)|44.9063|-97.1117|mennonite||Watertown|SD
+o137804498315554|Trinity Episcopal Church|44.9083|-97.1081|episcopal|612 3rd St NE|Watertown|SD|57201|(605) 868-2425|https://trinitywatertown.com/
+o146456570817836|Arlington Baptist Church|44.3642|-97.1341|baptist|106 S Main St|Arlington|SD|57212|(605) 983-7779|https://visitabc.com/
+o154499067827113|St Paul Lutheran Church|44.8751|-97.7347|lutheran|301 S Smith St|Clark|SD|57225|(605) 532-3784|http://clarkstpaul.com
+o157327890228672|Watertown Apostolic Lutheran Church|44.9032|-97.1454|pentecostal|101 McLaughlin St|Watertown|SD|57201|(605) 886-6694
+o186836871080384|St John Lutheran Church|44.2683|-97.3197|lutheran|44456 215th St|Oldham|SD|57051|(605) 482-8423
+o186865840106355|United Pentecostal Church|44.9073|-97.1338|pentecostal|509 11th St NW|Watertown|SD|57201|(605) 882-3814|http://www.upci.org
+o189221032905106|Fedora Endeavor Presbyterian Church|44.0069|-97.7908|presbyterian|23316 421st Ave|Fedora|SD|57337|(605) 527-2631
+o19477910845896|Sinai Lutheran Church|44.2436|-97.0449|lutheran|304 1st St W|Sinai|SD|57061|(605) 826-4241|https://sites.google.com/view/sinailutheranchurch/home
+o196317861633003|First Lutheran Church|44.0040|-97.9212|lutheran|410 S Main St|Artesian|SD|57314|(605) 772-4146
+o198869046709319|First Baptist Church of Clark|44.8922|-97.7391|baptist||Clark|SD
+o203635361545389|Trinity Lutheran Church|44.3603|-97.1383|lutheran|321 S Main St|Arlington|SD|57212|(605) 983-5581|http://Www.trinityarlington.com/
+o205773919039434|Family Worship Center|44.9144|-97.1060||1120 4th St NE|Watertown|SD|57201|(605) 886-2510|https://linktr.ee/FamilyWorshipCenterWatertown
+o207717941704817|The Light of the World Church|44.8905|-97.1173||25 9th Ave SE|Watertown|SD|57201||http://www.tlotw.org/index.html
+o214575558994401|Madison Church Of The Nazarene|44.0043|-97.1197|nazarene|422 SW 1st St|Madison|SD|57042|(605) 256-2277|http://www.nazarene.org
+o215516243688729|First Baptist Church of Clark|44.8601|-97.7371|baptist||Clark|SD
+o219803236418125|Plymouth Congregational Church, Clark SD|44.8779|-97.7353|ucc|112 N Smith St|Clark|SD|57225|(605) 532-3762|https://www.ucc.org/church/plymouth-congregational-ucc-7
+o221440880209210|Willow Lake Evangelical Lutheran Church|44.6285|-97.6381|lutheran|421 4th St|Willow Lake|SD|57278|(701) 212-3533
+o222195183840267|Our Savior Lutheran Church|44.0154|-97.1096|lutheran|1010 Washington Ave N|Madison|SD|57042|(605) 256-4483|https://oslcmadison.com/
+o222699109628874|De Smet Community Church|44.3684|-97.4905|nondenom|715 W HWY 14|De Smet|SD|57231|(605) 854-1409|http://www.desmetcommunitychurch.com/
+o229694029626751|Covenant Reformed Church|44.8913|-97.1315|reformed|810 10th St SW|Watertown|SD|57201|(605) 881-4997|https://www.watertownrcus.org/
+o230264864693770|Grace Episcopal Church|44.0083|-97.1173|episcopal|306 3rd St NW|Madison|SD|57042|(605) 256-2325|http://www.madison-episcopal.org/
+o23942029334238|Lake Preston United Methodist|44.3622|-97.3769|methodist|105 2nd St NE|Lake Preston|SD|57249|(605) 983-5471
+o243132302446367|Clark Assembly of God|44.8794|-97.7363|pentecostal|207 N Dakota St|Clark|SD|57225|(605) 351-2038|https://clarkag.churchtrac.com/give
+o244530880043417|Immaculate Conception Church|44.8998|-97.1196|catholic|110 3rd St SW|Watertown|SD|57201|(605) 886-9607|http://icparishwatertown.org
+o246341692688074|Our Redeemer Lutheran Church|44.5880|-97.4583|lutheran|212 Williams St|Bryant|SD|57221|(605) 628-2563|http://orlcbryant.com/
+o247863996550285|Calvary Free Lutheran Church|44.3653|-97.1279|lutheran|213 N|Arlington|SD|57212|(605) 983-5254|http://www.cflconline.org/
+o248422432527066|Clark United Methodist Church|44.8843|-97.7340|methodist|606 N Commercial St|Clark|SD|57225|(605) 532-3915|http://www.clarksdumc.org/
+o254192504070204|Living Hope Wesleyan Church|44.0084|-97.1207|methodist|520 3rd St NW|Madison|SD|57042|(605) 427-9235|http://www.lhwc.org/
+o259107353493784|Arlington Methodist Church|44.3650|-97.1374|methodist|202 S 4th St|Arlington|SD|57212|(605) 983-5471|http://www.arlingtonmethodistsd.org/
+o259330354492453|Lake Gospel Church|44.6254|-97.6391||105 Lincoln Ave|Willow Lake|SD|57278|(605) 625-5602|https://www.ucc.org/church/lake-gospel-church
+o267413574248075|New Life Evangelical Free Church|44.9178|-97.1401||1530 N Highway 20|Watertown|SD|57201|(605) 886-1977|http://www.NewLifeEFree.org/
+o271118430883539|Friendship Baptist Church|44.9091|-97.0995|baptist|905 7th Ave NE|Watertown|SD|57201|(605) 868-0643
+o276932991949223|Trinity Lutheran Church|44.1699|-97.7164|lutheran|201 S Buell St|Carthage|SD|57323|(605) 772-4137|http://carthagesd.net/churches.html
+o34782101051878|Lutheran Church of Our Redeemer|44.9281|-97.1189|lutheran|2001 2nd St NW|Watertown|SD|57201|(605) 886-2696|http://www.lcoorwatertown.org/
+o37799120698846|Trinity Evangelical Lutheran Church|44.8946|-97.0866|lutheran|1800 E Kemp Ave #2|Watertown|SD|57201|(605) 886-6887|http://TRINITYWATERTOWNSD.COM/
+o52156999772516|Calvary Assembly of God|44.0129|-97.5274|pentecostal|106 W College Ave|Howard|SD|57349|(605) 838-1021
+o57526169962612|Esmond Methodist Episcopal Church and Township Hall|44.2647|-97.7719|methodist||Iroquois|SD
+o63600758743123|Hayti Lutheran Church|44.6594|-97.2064|lutheran|203 Redbird Ave|Hayti|SD|57241|(605) 783-3312
+o64369047888599|United Church of Christ|44.3613|-97.3771|ucc|104 Main Ave N|Lake Preston|SD|57249|(605) 847-4103|http://netministries.org/see/churches/ch01362
+o74941984955650|Watertown Christian Church|44.9002|-97.1581||201 Golf Course Rd|Watertown|SD|57201|(605) 886-2418|http://www.watertownchristianchurch.com/
+o85158369795389|First Baptist Church|44.8734|-97.7329|baptist|201 4th Ave SE|Clark|SD|57225|(605) 532-4169|http://www.clarksd.com
 w1031526544|Faith Church of God in Christ, Mennonite|44.4561|-97.8627|mennonite|41754 202nd Street|Foster Township|SD|57353|||Su 10:45
 w1123929143|Graceland Church|44.9630|-97.4744|||Henry|SD
-w1209963417|Beach United Methodist Church|44.0118|-97.5330|methodist||Howard|SD
-w1258447342|Grace Luthern Church|44.8971|-97.1118|||Watertown|SD
+w1209963417|Beach United Methodist Church|44.0118|-97.5330|methodist|205 N Pleasant St|Howard|SD|57349|(605) 772-5383|http://beachumc.com/
+w1258447342|Grace Luthern Church|44.8971|-97.1118|lutheran|202 2nd St SE|Watertown|SD|57201|(605) 886-5737|http://www.glcwtn.org/
 w1258447391|Grace Bible Church|44.9015|-97.1146|nondenom||Watertown|SD
 w1343220389|Trinity Lutheran Church|44.5834|-97.2117|lutheran|405 3rd Avenue North|Lake Norden|SD|57248|(605) 785-3277|https://www.trinityln.org/
 w1345268708|Lake Norden Covenant Church|44.5850|-97.2115||809 Dakota Street|Lake Norden|SD|57248|(605) 880-8472|https://www.lakenordencovenant.com/
 w1349655280|Old Apostolic Lutheran Church|44.5887|-97.2560|pentecostal|44768 SD Highway 28|Lake Norden|SD|57248||https://www.oldapostoliclutheranchurch.org/lake_norden
-w1479097250|Church of Christ|44.9140|-97.1073|churchofchrist||Watertown|SD
-w1494665506|West Center Baptist Church|44.0053|-97.1179|baptist|322 West Center Street|Madison|SD|57042||https://westcenterbaptist.com/|Su 09:30
-w245017891|Holy Name Catholic Church|44.9123|-97.1226|catholic|1009 Skyline Drive|Watertown|SD|57201||https://holynamechurch.net
-w253622714|Iroquois United Methodist Church|44.3673|-97.8515|methodist||Iroquois|SD|57353|(605) 635-6911
+w1479097250|Church of Christ|44.9140|-97.1073|churchofchrist|1103 4th St NE|Watertown|SD|57201|(605) 886-4559|http://church-of-christ.org
+w1494665506|West Center Baptist Church|44.0053|-97.1179|baptist|322 West Center Street|Madison|SD|57042|(605) 256-3027|https://westcenterbaptist.com/|Su 09:30
+w245017891|Holy Name Catholic Church|44.9123|-97.1226|catholic|1009 Skyline Drive|Watertown|SD|57201|(605) 886-2628|https://holynamechurch.net
+w253622714|Iroquois United Methodist Church|44.3673|-97.8515|methodist|150 W Washita St|Iroquois|SD|57353|(605) 635-6911|https://www.eservicepayments.com/cgi-bin/Vanco_ver3.vps
 w253622716|Prairie Haven Church of God in Christ, Mennonite|44.3620|-97.8526|mennonite|100 East Sullivan Street|Iroquois|SD|57353||https://churchofgodinchristmennonite.net/|Su 10:45
 w292625177|Mt. Olive Lutheran Church|44.9097|-97.1102|lutheran|715 2nd Street Northeast|Watertown|SD|57201|(605) 886-5671|https://www.mtolivewatertownsd.org/
-w317969026|International Church of the Foursquare Gospel|44.9146|-97.1060|pentecostal|1120 4th Street Northeast|Watertown|SD|57201
+w317969026|International Church of the Foursquare Gospel|44.9146|-97.1060|pentecostal|1120 4th Street Northeast|Watertown|SD|57201|(605) 886-2510|http://foursquare.org
 w350179027|De Smet Community Church|44.3826|-97.5609|nondenom||De Smet|SD
-w385190723|Saint Martin's Lutheran Church|44.9154|-97.1105|lutheran|1200 2nd Street Northeast|Watertown|SD|57201
-w385191382|First Baptist Church of Watertown|44.9196|-97.1107|baptist|111 14th Avenue Northeast|Watertown|SD|57201
+w385190723|Saint Martin's Lutheran Church|44.9154|-97.1105|lutheran|1200 2nd Street Northeast|Watertown|SD|57201|(605) 886-2928|http://www.stmartinschurch.com/
+w385191382|First Baptist Church of Watertown|44.9196|-97.1107|baptist|111 14th Avenue Northeast|Watertown|SD|57201|(605) 886-4863|http://www.fbcaberdeen.com
 w403153691|Saint Thomas Aquinas Parish|44.0091|-97.1158|catholic|415 Van Eps Avenue North|Madison|SD|57042|(605) 256-2304|https://www.sttha.org/|Sa 09:00, 17:00, Su 07:30, 10:00, Su 13:00 open "Spanish service", Tu 17:00, We 08:00, Th 08:00, Fr 08:00
-w403153692|United Methodist Church|44.0075|-97.1137|methodist||Madison|SD
-w403153712|Trinity Lutheran Church|44.0064|-97.1130|lutheran||Madison|SD
+w403153692|United Methodist Church|44.0075|-97.1137|methodist|304 Egan Ave N|Madison|SD|57042|(605) 256-2162|http://www.madisonumc.com/
+w403153712|Trinity Lutheran Church|44.0064|-97.1130|lutheran|203 Harth Ave N|Madison|SD|57042|(605) 256-2771|http://www.tlcmadison.com/
 w489095557|First Congregational United Church of Christ|44.8990|-97.1121|ucc|121 1st Avenue Southeast|Watertown|SD|57201|(605) 886-6994|https://www.uccwatertown.com/|Su 10:00
-w533042623|Good Shepherd Free Lutheran Church|44.0031|-97.1151|lutheran|120 Southwest 2nd Street|Madison|SD|57042|||Su 10:00
-w544008070|Prairie Lakes Baptist Church|44.9163|-97.0861|baptist|1230 19th Street Northeast|Watertown|SD|57201|(605) 882-0946
-w546184289|Harvest Baptist Church|44.8989|-97.1078|baptist|402 East Kemp Avenue|Watertown|SD|57201
-w551973193|Cornerstone|44.9185|-97.0954|||Watertown|SD
-w551973219|Hosanna Lutheran Church|44.9196|-97.0898|lutheran||Watertown|SD
-w551975042|Imamaculate Conception Catholic Church|44.8978|-97.1098|catholic||Watertown|SD
-w560829286|Christian Life|44.8981|-97.1160|||Watertown|SD
-w566456100|American Lutheran Church|44.7200|-97.0274|lutheran||Castlewood|SD
-w566456101|St. John's Catholic Church|44.7214|-97.0300|catholic||Castlewood|SD
-w584030505|The Bridge|44.8884|-97.1037|||Watertown|SD
+w533042623|Good Shepherd Free Lutheran Church|44.0031|-97.1151|lutheran|120 Southwest 2nd Street|Madison|SD|57042|(605) 256-9400|http://www.goodshepherdfreelutheran.com/|Su 10:00
+w544008070|Prairie Lakes Baptist Church|44.9163|-97.0861|baptist|1230 19th Street Northeast|Watertown|SD|57201|(605) 882-0946|https://prairielakesbaptist.org/
+w546184289|Harvest Baptist Church|44.8989|-97.1078|baptist|402 East Kemp Avenue|Watertown|SD|57201|(605) 753-9609|http://www.thetruthfm.org/
+w551973193|Cornerstone|44.9185|-97.0954||1350 11th St NE|Watertown|SD|57201|(605) 886-2242|http://www.cornerstonewtn.com/
+w551973219|Hosanna Lutheran Church|44.9196|-97.0898|lutheran|1617 14th Ave NE|Watertown|SD|57201|(605) 237-8399|http://www.hosannalutheranwtn.com/
+w551975042|Imamaculate Conception Catholic Church|44.8978|-97.1098|catholic|309 2nd Ave SE|Watertown|SD|57201|(605) 886-4049|https://www.avemariapastorate.org/
+w560829286|Christian Life|44.8981|-97.1160|pentecostal|201 S Broadway|Watertown|SD|57201|(605) 886-3392|http://christianlifewtn.com/
+w566456100|American Lutheran Church|44.7200|-97.0274|lutheran|311 4th Ave|Castlewood|SD|57223|(605) 793-2444|https://www.castlewoodcity.com/venue/american-lutheran-church/
+w566456101|St. John's Catholic Church|44.7214|-97.0300|catholic|E|Castlewood|SD|57223|(605) 886-9166|http://www.diocese-of-sioux-falls.org/info/Parish_View.aspx
+w584030505|The Bridge|44.8884|-97.1037||810 Jenson Ave S|Watertown|SD|57201|(605) 878-1000|http://www.thebridgewatertown.com/
 w626712598|St. Ann's Catholic Church of Badus|44.1477|-97.1415|catholic||Ramona|SD
-w810355574|St.Agatha Catholic Church|44.0141|-97.5290|catholic||Howard|SD
-w840716625|First Presbyterian Church|44.0084|-97.1136|presbyterian||Madison|SD
+w810355574|St.Agatha Catholic Church|44.0141|-97.5290|catholic|202 W Washington Ave|Howard|SD|57349|(605) 772-4543
+w840716625|First Presbyterian Church|44.0084|-97.1136|presbyterian|400 Egan Ave N|Madison|SD|57042|(605) 256-2588|http://first-pres.org

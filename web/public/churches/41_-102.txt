@@ -1,38 +1,47 @@
 n357753312|Center Valley Church|41.6011|-101.4649|||Arthur|NE
 n357754988|Eclipse Church|41.7706|-101.2593||||NE
 n357755988|Glen Echo Church|41.3233|-101.3088||||NE
-n357762013|Saint John Church|41.0619|-101.5974|||Ogallala|NE
+n357762013|Saint John Church|41.0619|-101.5974|lutheran|470 Road East G S|Ogallala|NE|69153|(308) 284-6015
 n357778846|First Baptist Church|41.1282|-101.7196|baptist||Ogallala|NE
-n357778847|New Hope Chuch|41.1296|-101.7004|||Ogallala|NE
-n357778850|Saint Lukes Catholic Church|41.1273|-101.7155|catholic||Ogallala|NE
-n357778852|Church of Christ|41.1272|-101.7327|churchofchrist||Ogallala|NE
+n357778847|New Hope Chuch|41.1296|-101.7004||319 E O St|Ogallala|NE|69153|(308) 284-6550|http://newhopetogether.com/
+n357778850|Saint Lukes Catholic Church|41.1273|-101.7155|catholic|417 E 3rd St|Ogallala|NE|69153|(308) 284-3196|http://www.kccatholics.com/
+n357778852|Church of Christ|41.1272|-101.7327|churchofchrist|502 W K St|Ogallala|NE|69153|(308) 284-4489|http://www.church-of-christ.org/
 n357778854|Church of God|41.1305|-101.7277|pentecostal||Ogallala|NE
 n357778857|Saint Pauls Episcopal Church|41.1274|-101.7187|episcopal||Ogallala|NE
 n357778859|New Hope Church|41.1257|-101.7170|||Ogallala|NE
 n357778863|Saint Pauls Lutheran Church|41.1254|-101.7224|lutheran||Ogallala|NE
-n357778870|First Congregational United Church of Christ|41.1267|-101.7197|ucc||Ogallala|NE
+n357778870|First Congregational United Church of Christ|41.1267|-101.7197|ucc|302 N Spruce St|Ogallala|NE|69153|(308) 284-3601|http://www.ucc.org
 n357778872|Family Worship Center|41.1287|-101.7153|baptist||Ogallala|NE
 n357778875|Ogallala Seventh-day Adventist Church|41.1329|-101.7113|adventist|1004 East G Street|Ogallala|NE|69153|(308) 254-6135|http://ogallala22.adventistchurchconnect.org/
-n357778877|Lighthouse Baptist Church|41.1266|-101.7082|baptist||Ogallala|NE
-n357778879|Radiant Life Assembly of God Church|41.1338|-101.7284|pentecostal||Ogallala|NE
-n357778900|Trinity Evangelical Lutheran Church|41.1269|-101.3560|lutheran||Paxton|NE
-n357778902|Methodist Church|41.1258|-101.3574|methodist||Paxton|NE
+n357778877|Lighthouse Baptist Church|41.1266|-101.7082|baptist|951 E 1st St|Ogallala|NE|69153|(308) 284-4975|http://ogallalabaptist.com/
+n357778879|Radiant Life Assembly of God Church|41.1338|-101.7284|pentecostal||Ogallala|NE||(308) 284-8377|http://www.mynewlifechurch.com/
+n357778900|Trinity Evangelical Lutheran Church|41.1269|-101.3560|lutheran|412 N Spruce St|Paxton|NE|69155|(308) 239-4261
+n357778902|Methodist Church|41.1258|-101.3574|methodist|310 N Oak St|Paxton|NE|69155|(308) 239-4649|http://www.umc.org
 n357778905|Saint Patrick Catholic Church|41.1267|-101.3537|catholic||Paxton|NE
 n357778910|United Presbyterian Church|41.2725|-101.8131|presbyterian||Lemoyne|NE
 n357778915|Little Church at Keystone|41.2163|-101.5833|||Ogallala|NE
 n357778919|United Methodist Church|41.2161|-101.5835|methodist||Ogallala|NE
 n357778922|United Presbyterian Church|41.2161|-101.5835|presbyterian||Ogallala|NE
-n357778931|Saint Johns Lutheran Church|41.0945|-101.8878|lutheran||Brule|NE
-n357778934|United Church of Christ Congregational|41.0943|-101.8878|ucc||Brule|NE
+n357778931|Saint Johns Lutheran Church|41.0945|-101.8878|lutheran|411 W 6th St|Brule|NE|69127|(308) 287-2394|http://www.stjohnsbrule.org
+n357778934|United Church of Christ Congregational|41.0943|-101.8878|ucc|500 Olive St|Brule|NE|69127|(308) 289-6329|https://www.ucc.org/
 n357779107|Hyannis Seventh-day Adventist Church|41.9993|-101.7581|adventist|305 Morton Street|Hyannis|NE|69350|(308) 458-2461|https://hyannis22.adventistchurchconnect.org/
 n357779110|Congrational Church.|41.9999|-101.7629|||Hyannis|NE
 n357779216|United Methodist Church|41.1569|-101.0027|methodist||Hershey|NE
-n357779218|Maria Lutheran Church|41.1645|-101.0022|lutheran||Hershey|NE
-n357779223|Hershey Baptist Church|41.1612|-101.0069|baptist||Hershey|NE
-n357779362|Grace Lutheran Church|41.1582|-101.1281|lutheran||Sutherland|NE
+n357779218|Maria Lutheran Church|41.1645|-101.0022|lutheran|521 N Lincoln Ave|Hershey|NE|69143|(308) 368-5510|http://www.marialutheran.blogspot.com
+n357779223|Hershey Baptist Church|41.1612|-101.0069|baptist|321 Sunset Ave|Hershey|NE|69143|(308) 368-5582|http://www.hersheybaptist.com/
+n357779362|Grace Lutheran Church|41.1582|-101.1281|lutheran|1010 2nd St|Sutherland|NE|69165|(308) 386-2240|http://www.glcpa.org
 n5792883290|Paxton Mennonite|41.0918|-101.3596|mennonite||Paxton|NE
+o148496009563347|Spring Creek Church|41.5086|-101.9531||1215 Broadway St|Mitchell|NE|69357|(308) 631-1229|https://www.youtube.com/playlist
+o15110992217017|First United Methodist Church|41.1281|-101.7196|methodist|421 N Spruce St|Ogallala|NE|69153|(308) 284-8455|http://www.umc.org
+o162753053814897|St John's Lutheran Church|41.1293|-101.7111|lutheran|466 E G St|Ogallala|NE|69153|(308) 284-6015|https://www.stjohnsogallala.com
+o169377938721216|Hope Baptist Church|41.1606|-101.1184|baptist|400 N Prairie Trace Rd|Sutherland|NE|69165|(308) 386-4547
+o263639249347373|Pilgrim Holiness Church|41.5708|-101.6885|pentecostal|216 Cedar St|Arthur|NE|69121||http://en.wikipedia.org/wiki/index.html
+o29746912469906|Paxton New Life Lutheran Church|41.1245|-101.3483|lutheran|610 US-30|Paxton|NE|69155|(308) 239-4360
+o51845442533363|Shepherd of the Hills Lutheran|41.9984|-101.7486|lutheran|609 N Highway 61|Hyannis|NE|69350|(308) 458-2565
+o61421190665887|Victory Life Family Church|41.1209|-101.7156||55 River Rd #14|Ogallala|NE|69153|(308) 289-5584|http://www.vlfc.church/sermons
+o95056487697271|GracePoint Ogallala|41.1529|-101.7224||2612 W A St|Ogallala|NE|69153|(308) 284-4441|http://www.gracepointogallala.org/
 w1020822405|All Saints Catholic Church|41.9997|-101.7642|catholic|201 Manderson Avenue|Hyannis|NE|69350|(308) 546-2250|https://sandhillscatholic.org/
-w1286906167|Sacred Heart Catholic Church|41.1601|-101.1334|catholic|410 Poplar Street|Sutherland|NE|69165
+w1286906167|Sacred Heart Catholic Church|41.1601|-101.1334|catholic|410 Poplar Street|Sutherland|NE|69165|(308) 386-4300
 w1328213592|Methodist Church|41.1587|-101.1241|methodist|631 Pine Street|Sutherland|NE
-w1328213599|Presbyterian Church|41.1594|-101.1270|presbyterian|910 3 Street|Sutherland|NE
-w967993507|Baptist Church|41.5704|-101.6897|baptist||Arthur|NE
+w1328213599|Presbyterian Church|41.1594|-101.1270|presbyterian|910 3 Street|Sutherland|NE|69165|(308) 386-4362|http://www.pcusa.org
+w967993507|Baptist Church|41.5704|-101.6897|baptist|215 Elm St|Arthur|NE|69121|(308) 764-2439|http://www.abc-usa.org

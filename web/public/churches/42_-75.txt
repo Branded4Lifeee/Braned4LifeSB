@@ -1,24 +1,24 @@
-n12798396223|CrossRoads Community Church|42.9391|-74.1937|nondenom||Amsterdam|NY
-n14162604573|South Westerlo Congregational Christian Church|42.4487|-74.0281|ucc|282 County Route 405|Greenville|NY||(518) 966-5094||Mo-Sa off; Su 10:30-12:00
-n3161562623|St. John the Baptist Ukrainian Catholic Church|42.2406|-74.3203|catholic||Jewett|NY
-n357551850|Cabin Hill Church|42.2054|-74.8515|||Andes|NY
+n12798396223|CrossRoads Community Church|42.9391|-74.1937|nondenom|24 Division St|Amsterdam|NY|12010|(518) 627-4401|http://www.C3family.com/
+n14162604573|South Westerlo Congregational Christian Church|42.4487|-74.0281|ucc|282 County Route 405|Greenville|NY|12193|(518) 966-5094||Mo-Sa off; Su 10:30-12:00
+n3161562623|St. John the Baptist Ukrainian Catholic Church|42.2406|-74.3203|catholic|23 Ukraine Rd|Jewett|NY|12442|(518) 263-3867|http://www.ukrainianmountaintop.org
+n357551850|Cabin Hill Church|42.2054|-74.8515|presbyterian|7615 Andes-Delancey Rd|Andes|NY|13752|(845) 676-4155
 n357557275|Dutch Reformed Church|42.7554|-74.6057|reformed||Seward|NY
 n357557570|East Hill Church|42.5398|-74.2526|||Middleburgh|NY
 n357558919|Fairland Church|42.5948|-74.5029|||Cobleskill|NY
 n357560101|Forest Avenue Methodist Church|42.9508|-74.1751|methodist||Amsterdam|NY
 n357561022|Gates Hill Church|42.5092|-74.3379|||Middleburgh|NY
 n357569814|Lower East Jewett Church|42.2495|-74.1868|||Hunter|NY
-n357576002|Palatine Church|42.9692|-74.6285|||Nelliston|NY
+n357576002|Palatine Church|42.9692|-74.6285|||Nelliston|NY|13339|(888) 271-2681|https://www.eventseeker.com/venue/820807-palatine-church-albany-ny
 n357577465|Platte Clove Church|42.1429|-74.1035|||Haines Falls|NY
 n357577509|Pleasant Valley Church|42.1237|-74.8177|||Andes|NY
 n357578096|Princetown Church|42.8073|-74.0793|||Princetown|NY
 n357581934|Reparatrix Convent|42.9415|-74.3596|||Fultonville|NY
 n357584273|Saint Edmunds Chapel|42.3129|-74.0612|||Freehold|NY
-n357584440|Saint Francis De Sales Church|42.1754|-74.1451|||Tannersville|NY
-n357585083|Saint Johns Church|42.1826|-74.1474|||Tannersville|NY
+n357584440|Saint Francis De Sales Church|42.1754|-74.1451||627 Platte Clove Rd|Tannersville|NY|12427
+n357585083|Saint Johns Church|42.1826|-74.1474|||Tannersville|NY|||http://en.wikipedia.org/wiki/index.html
 n357585111|Saint Johns Church|42.7412|-74.5863|||Seward|NY
-n357586318|Saint Marys Church|42.3629|-74.0776|||East Durham|NY
-n357588451|West Charlton United Presbyterian Church|42.9727|-74.0300|presbyterian||Galway|NY
+n357586318|Saint Marys Church|42.3629|-74.0776||2052 Route 145|East Durham|NY|12423|(518) 634-7448
+n357588451|West Charlton United Presbyterian Church|42.9727|-74.0300|presbyterian|1331 Sacandaga Rd|Galway|NY|12010|(518) 882-9874
 n357588479|Scott Patent Church|42.4570|-74.2826|||Conesville|NY
 n357589207|Shavertown Church|42.0623|-74.8182|||Andes|NY
 n357592359|Tekakwitha Friary|42.9497|-74.3930|catholic||Fonda|NY
@@ -29,118 +29,307 @@ n357604882|Schoharie Valley Alliance Church|42.6320|-74.3560|||Middleburgh|NY
 n357626825|Lee Church|42.7164|-74.1458|||Quaker Street|NY
 n357631562|First Methodist Church|42.9394|-74.1942|methodist||Amsterdam|NY
 n357631585|Saint Josephs Roman Catholic Church|42.9402|-74.1928|catholic||Amsterdam|NY
-n357631598|Saint Lukes Lutheran Church|42.9425|-74.1972|lutheran||Amsterdam|NY
+n357631598|Saint Lukes Lutheran Church|42.9425|-74.1972|lutheran|24 Pine St|Amsterdam|NY|12010|(518) 843-2401|http://stlukesnewrochelle.org
 n357631846|Emanuel Presbyterian Church|42.9466|-74.2020|presbyterian||Amsterdam|NY
 n357633358|Brimstone Church|42.4644|-74.5403|||Jefferson|NY
-n357637762|Saint John's Episcopal Church|42.8536|-74.9897|episcopal||Richfield Springs|NY
+n357637762|Saint John's Episcopal Church|42.8536|-74.9897|episcopal|98 W Main St|Richfield Springs|NY|13439|(315) 858-1121
 n357637770|First Presbyterian Church|42.8547|-74.9833|presbyterian||Richfield Springs|NY
-n357640281|Victorious Life Church of RMI|42.9302|-74.6254|baptist||Fort Plain|NY|||https://www.facebook.com/VictoriousLifeChurchofFortPlain/
+n357640281|Victorious Life Church of RMI|42.9302|-74.6254|baptist|104 Main St|Fort Plain|NY|13339|(518) 362-6042|https://www.facebook.com/VictoriousLifeChurchofFortPlain/
 n357640284|Saint James Roman Catholic Church|42.9333|-74.6290|catholic|7 Martin Street|Fort Plain|NY|13339
-n357640286|Saint Pauls Lutheran Church|42.9317|-74.6277|lutheran||Fort Plain|NY
+n357640286|Saint Pauls Lutheran Church|42.9317|-74.6277|lutheran|38 Lydius St|Fort Plain|NY|13339|(518) 993-4442
 n357640292|Holy Cross Episcopal Church|42.9319|-74.6259|episcopal||Fort Plain|NY
-n357642942|First Methodist Episcopal Church|42.6982|-74.9306|methodist||Cooperstown|NY
-n357642956|First Baptist Church|42.6976|-74.9267|baptist||Cooperstown|NY
-n357645215|West Glenville Reformed Church|42.9295|-74.0526|reformed||Amsterdam|NY
-n357648190|Church of the Sacred Heart|42.1480|-74.6182|||Arkville|NY
+n357642942|First Methodist Episcopal Church|42.6982|-74.9306|methodist|66 Chestnut St|Cooperstown|NY|13326|(607) 547-9540
+n357642956|First Baptist Church|42.6976|-74.9267|baptist|21 Elm St|Cooperstown|NY|13326|(607) 547-9371|https://fbccooperstown.org/
+n357645215|West Glenville Reformed Church|42.9295|-74.0526|reformed|2172 W Glenville Rd|Amsterdam|NY|12010|(518) 399-9426|http://westgrc.org
+n357648190|Church of the Sacred Heart|42.1480|-74.6182|catholic||Arkville|NY||(845) 586-2665|http://catskill.net
 n357648196|Saint Margaret's Episcopal Church|42.1484|-74.6538|episcopal||Margaretville|NY
-n357648738|Saint Mark's Lutheran Church|42.5990|-74.3350|lutheran||Middleburgh|NY
-n357648744|Reformed Church of Middleburgh|42.6050|-74.3375|reformed||Middleburgh|NY
+n357648738|Saint Mark's Lutheran Church|42.5990|-74.3350|lutheran|326 Main St|Middleburgh|NY|12122|(518) 827-5318|http://stmarkslutheranmiddleburgh.com
+n357648744|Reformed Church of Middleburgh|42.6050|-74.3375|reformed|178 River St|Middleburgh|NY|12122|(518) 827-5134|http://www.middleburghreformed.org/
 n357651373|Fleischmanns United Methodist Church|42.1561|-74.5311|methodist||Fleischmanns|NY
-n357651385|First Presbyterian Church|42.2744|-74.9219|presbyterian||Delhi|NY
-n357651388|Saint John's Church|42.2786|-74.9156|||Delhi|NY
-n357651396|United Ministry of Delhi|42.2783|-74.9164|||Delhi|NY
-n357651399|Meredith Baptist Church|42.3592|-74.9322|baptist||Meredith|NY
+n357651385|First Presbyterian Church|42.2744|-74.9219|presbyterian|4 Clinton St|Delhi|NY|13753|(607) 746-2155|http://www.fpcdelhi.org
+n357651388|Saint John's Church|42.2786|-74.9156|episcopal|134 Main St|Delhi|NY|13753|(607) 746-3437|http://www.stjohnsdelhi.org/
+n357651396|United Ministry of Delhi|42.2783|-74.9164||1 Church St|Delhi|NY|13753|(607) 746-2191|http://www.umdelhi.org/
+n357651399|Meredith Baptist Church|42.3592|-74.9322|baptist|4219 Turnpike Rd|Meredith|NY|13753|(607) 746-8236|https://meredithbaptist.weebly.com/
 n4041234212|Maryland Baptist Church|42.5368|-74.8832|baptist|7575 Main Street|Maryland|NY|12116|(607) 638-5452|https://www.marylandbaptist.org/
-n4362306401|Tribes Hill Presbyterian Church|42.9491|-74.2944|presbyterian|116 Elizabeth Street|Tribes Hill|NY|12177
-n4792470443|Lord of the Harvest Church|42.9351|-74.1747||27 Teller Street|Amsterdam|NY|12010
+n4362306401|Tribes Hill Presbyterian Church|42.9491|-74.2944|presbyterian|116 Elizabeth Street|Tribes Hill|NY|12177|(518) 829-7012|http://www.pcusa.org
+n4792470443|Lord of the Harvest Church|42.9351|-74.1747||27 Teller Street|Amsterdam|NY|12010|(518) 577-0339|http://www.lordoftheharvestchurch.com/
 n5756461992|Catholic Charities|42.9401|-74.1927|catholic|1 Kimball Street|Amsterdam|NY|12010
-n5960851413|Fly Creek United Methodist Church|42.7196|-74.9827|methodist|852 County Highway 26|Fly Creek|NY|13337
-n5967863897|United Methodist Church|42.4713|-74.4437|methodist||Gilboa|NY
+n5960851413|Fly Creek United Methodist Church|42.7196|-74.9827|methodist|852 County Highway 26|Fly Creek|NY|13337|(607) 547-9946|http://flycreekumc.org
+n5967863897|United Methodist Church|42.4713|-74.4437|methodist|1881 NY-30|Gilboa|NY|12131|(518) 827-6677|http://www.umc.org
 n6746219523|Trinity Episcopal Church|42.5158|-74.1328|episcopal||Rensselaerville|NY
-n7573534740|Woestina Reformed Church|42.8800|-74.0587|reformed||Rotterdam Junction|NY
+n7573534740|Woestina Reformed Church|42.8800|-74.0587|reformed|Woestina Cemetery|Rotterdam Junction|NY|12150|(518) 887-5152|http://woestinareformedchurch.org
 n761470496|Prattsville Methodist Church|42.3129|-74.4296|methodist||Grand Gorge|NY
-n761470503|Prattsville Reformed Dutch Church|42.3170|-74.4354|reformed||Grand Gorge|NY|||https://prattsvillereformed.wordpress.com/
+n761470503|Prattsville Reformed Dutch Church|42.3170|-74.4354|reformed|14630 Main St|Grand Gorge|NY|12468|(518) 750-8225|https://prattsvillereformed.wordpress.com/
 n8401142089|Greenville Presbyterian Church|42.4168|-74.0228|presbyterian|11199 Route 32|Greenville|NY|12083||https://en.wikipedia.org/wiki/Greenville_Presbyterian_Church_(New_York)
 n8401143311|Calvary Church|42.3024|-74.0023|episcopal|24 Jerome Avenue|Cairo|NY|12413
 n8401150262|House Of Glory|42.4326|-74.0183||11693 Route 32|Greenville|NY|12083|(518) 966-4519
 n8473810005|Christian Mountain Fellowship|42.0834|-74.3123|||Phoenicia|NY||(845) 688-7886
-n8804390837|Cornerstone Bible Baptist Church|42.1574|-74.5490|baptist|985 Old Route 28|Fleischmanns|NY|12430
-w1001205904|First Baptist Church|42.9556|-74.2208|baptist|479 Guy Park Avenue|Amsterdam|NY|12010
+n8804390837|Cornerstone Bible Baptist Church|42.1574|-74.5490|baptist|985 Old Route 28|Fleischmanns|NY|12430|(845) 389-8924|http://www.cornerstonebiblebaptist.org/get-involved.html
+o100448450479544|West Fulton Methodist Church|42.5637|-74.4617|methodist||Fulton|NY|12194
+o101707609724463|Faith Bible Church|42.7802|-74.4598|nondenom|108 Crosby Rd|Sprakers|NY|12166|(518) 234-3497|https://www.fbcministriesny.com
+o101928004397203|St Peter Episcopal Church|42.3701|-74.6703|episcopal|RR 1 Box 63B|Hobart|NY|13788|(607) 746-3437
+o102507819106760|French Evangelical Church of NYC|42.5531|-74.5312||126 W 16th St|New York|NY|10011|(212) 929-6312|https://french-evangelical-church.hub.biz/
+o10278302079495|Duanesburg Florida Baptist|42.8087|-74.2158|baptist|7967 NY-30|Delanson|NY|12053|(518) 875-6762|http://duanesburgfloridabaptistchurch.org/
+o103026909121129|Zion Evangelical Lutheran Church|42.6787|-74.4822|lutheran|615 E Main St|Cobleskill|NY|12043|(518) 234-3381|http://www.zionfrewsburg.com
+o104383466031081|Church of Christ Uniting|42.8549|-74.9837|churchofchrist|22 Church St|Richfield Springs|NY|13439|(315) 858-1553|http://rscocu.org/
+o104918540958393|East Worcester United Methodist Church|42.6228|-74.6711|methodist|4 S Hill Rd|Worcester|NY|12064|(607) 397-9431
+o108137526563452|First Baptist Church|42.6773|-74.4876|baptist|492 W Main St|Cobleskill|NY|12043|(518) 234-2729|http://www.abc-usa.org
+o108345055059428|Valley Bible Baptist Church|42.6715|-74.4468|baptist|745 Mineral Springs Rd|Cobleskill|NY|12043|(518) 823-5224|http://www.valleybiblebaptist.com/
+o110188734107872|St. Paul's Lutheran Church|42.4080|-74.1513|lutheran|96 Oak Hill Rd|Durham|NY|12460|(518) 758-6526|http://www.tclparish.org/
+o110246170593101|Christ The Shepherd Lutheran Church|42.6643|-74.3123|lutheran|289 Main St #1|Schoharie|NY|12157|(518) 295-8102|http://www.ctslutheranchurch.org/
+o111121191679776|Christ's Lutheran Church|42.0404|-74.1173|lutheran|26 Mill Hill Rd #28|Woodstock|NY|12498|(845) 679-2336|http://www.christwoodstock.org/
+o111836793181708|Rock Road Chapel Ministries|42.6391|-74.1469||96 Rock Rd|Berne|NY|12023|(518) 872-2810|http://www.rockroadchapel.org/
+o112338415570589|Sonrise Bible Church|42.7781|-74.0029|nondenom|1082 Dunnsville Rd|Rotterdam|NY|12306|(518) 356-0963|http://www.sonrisebible.com/
+o117686296592929|Quaker Street Bible Church|42.7343|-74.1885|quaker|10328 Duanesburg Rd|Duanesburg|NY|12053|(518) 895-2543
+o11780791277613|Christian Community Church of Faith|42.6522|-74.6106|nondenom|355 State Route 7|Richmondville|NY|12149|(518) 827-6386
+o117886553132756|Schoharie Reformed Church|42.6625|-74.3135|reformed|258 Main St|Schoharie|NY|12157|(518) 295-8177|http://Schohariereformedchurch.org/
+o118256524362711|Fultonville Reformed Church|42.9026|-74.3485|reformed|State Highway 30A|Fultonville|NY|12072
+o119925213302530|Prattsville Community Church|42.3128|-74.4296|nondenom|14464 Main St|Prattsville|NY|12468|(518) 299-3321|https://prattsvillechurch.com/contact
+o12063661573273|Grandview Baptist Church|42.9319|-74.6259|baptist|15 Washington St|Fort Plain|NY|13339|(518) 993-9929|http://www.grandviewbaptchurch.com/
+o121102941434503|Thompson's Lake Reformed Church|42.6397|-74.0403|reformed|1210 Thacher Pk Rd|Berne|NY|12059|(518) 872-0432
+o121382908768318|St. John's and St. Mark's Lutheran Canajoharie|42.9078|-74.5715|lutheran|143 Church St|Canajoharie|NY|13317|(518) 673-2224|http://stjm-canajoharie.org/
+o123427893959495|Warnerville United Methodist Church|42.6610|-74.5060|methodist|1615 State Route 7|Warnerville|NY|12187|(518) 234-7688
+o123744017307918|Lordville Presbyterian Church|42.2208|-74.9053|presbyterian||De Lancey|NY|||http://www.lordvillepresbyterianchurch.org/
+o123907592375544|Valley Alliance Church|42.9262|-74.6032||85 E Main St|Nelliston|NY|13428|(518) 993-3458|http://www.valleyalliancechurch.org/
+o125904357221895|Richfield Springs Bible Church|42.8548|-74.9842|nondenom|17 Church St|Richfield Springs|NY|13439|(315) 858-2989|http://www.richfieldspringsbiblechurch.org/
+o129915341881365|International Accelerated Missions|42.6385|-74.1486||114 Rock Rd|Berne|NY|12023|(518) 872-0987|http://www.iamoutreach.org
+o129959427570416|Harpersfield United Methodist Church|42.4384|-74.6898|methodist|343 Col Harper Dr|Harpersfield|NY|13786|(607) 652-7484
+o131609696642357|Scotch Church|42.9727|-74.0300|||Charlton|NY|12074|(518) 882-1503
+o131811281567476|St. Mary's Episcopal Church|42.8289|-74.8769|episcopal|7690 NY-80|Springfield|NY|13468|(315) 858-4016
+o132372871203256|Waterville United Methodist Church|42.6297|-74.4572|methodist|401 Tower St|Waterville|NY|13480|(315) 841-0000|https://www.watervillemethodist.org/
+o132723273063840|Shady United Methodist Church|42.0653|-74.1627|methodist|13 Church Rd|Bearsville|NY|12409|(845) 679-9775|https://junerobinsonnall.wixsite.com/umcofshady
+o13345053206894|Oak Hill Methodist Church|42.4123|-74.1545|methodist|7886 NY-81|Durham|NY|12460
+o133971770102619|River of Jubilee Church|42.8912|-74.5146||5057 NY-5S|Root|NY|12166|(518) 322-1427|http://www.Riverofjubilee.org/
+o134492274825186|La Iglesia De Dios De La Profecia|42.9333|-74.1844||229 E Main St|Amsterdam|NY|12010|||||es
+o137209206667747|Latvian Evangelical Lutheran Church of Washington|42.1647|-74.1532|lutheran|231 Green Hill Rd|Hunter|NY|12427|(518) 589-9932|https://www.nylatvianconcertchoir.org
+o137325535141550|Church of the Good Shepherd (Cullen, New York)|42.8825|-74.9633|||Richfield Springs|NY|||http://en.wikipedia.org/wiki/index.html
+o137421965495634|South Berne Congregational Church|42.5574|-74.0970|ucc|101 Church Rd|Berne|NY|12023|(518) 872-9239
+o137991873962377|Medusa Church or Christ|42.4368|-74.1290||37 County Rte 351|Rensselaerville|NY|12120
+o142806063767346|Esperance-Sloansville United Methodist Church|42.7608|-74.2576|methodist|175 Main St|Esperance|NY|12066|(518) 875-6279
+o143994016173058|High Woods Reformed Church|42.0450|-74.0285|reformed|1290 Church Rd|Saugerties|NY|12477|(845) 246-3318|http://highwoodsreformedchurch.placeweb.site
+o144358175153337|All Angels Episcopal Church|42.1976|-74.0957|episcopal|69 Balsam Rd|Haines Falls|NY|12436|(518) 589-5292
+o145624711082448|Delhi Alliance Church|42.2969|-74.9123||16178 State Highway 28|Delhi|NY|13753|(607) 746-3714|http://www.delhialliance.org/
+o145905414998473|Pilgrim Holiness Church|42.9431|-74.1985|pentecostal|120 Division St|Amsterdam|NY|12010|(518) 842-1105|http://pilgrimholinesschurch.org/amsterdam.htm
+o146273342478823|Gallupville United Methodist Church|42.6625|-74.2342|methodist|121 Factory St|Schoharie|NY|12157|(518) 649-3371
+o14728873332870|Phoenicia Wesleyan Church|42.0825|-74.3161|methodist|24 Main St|Shandaken|NY|12464|(845) 688-5276|http://phoenicialibrary.org
+o154407724495426|Saint John the Baptist Hall|42.4141|-74.0286|baptist|5017 Route 81|Greenville|NY|12083|(518) 966-4439|http://sjbg.weebly.com
+o154587008618628|Evangelical Lutheran Church - Gallupville, NY|42.6631|-74.2340|lutheran|900 RT-443|Schoharie|NY|12157|(518) 702-4235|http://www.evangelicalgallupville.org/
+o155194981086084|Fountain of Life Christian Church|42.0049|-74.0012||71 Old Kings Hwy|Ulster|NY|12449|(845) 336-7333|http://www.thefountain.org
+o155788583116951|Schoharie Valley Gospel Church|42.7584|-74.3363||133 Sprakers Rd|Sloansville|NY|12160|(518) 868-2268|http://www.svgchurch.org/
+o156205383430305|New Day Fellowship|42.3028|-74.0071|pentecostal|670 Main St|Cairo|NY|12413|(518) 622-8079|http://NDF.church/
+o159695321944117|Barnerville United Methodist Church|42.6864|-74.4266|methodist|229 Shady Tree Ln|Howes Cave|NY|12092|(518) 827-5126
+o160058483164658|Saint James Church|42.2477|-74.8300||55 Lake Delaware Dr|Delhi|NY|13753|(607) 832-4401|http://saintjameslakedelaware.org/
+o160670721714311|Maetreum of Cybele|42.1751|-74.0213||3312 Route 23A|Palenville|NY|12463|(518) 678-9997|http://gallae.com/
+o161406615660788|Schoharie United Presbyterian Church|42.6646|-74.3105|presbyterian|314 Main St|Schoharie|NY|12157|(518) 295-8931|http://www.schohariepresbyterian.org/
+o162043759040581|All Souls Church|42.2245|-74.1339||1107 Co Rd 25|Hunter|NY|12485|(518) 589-0340|http://en.wikipedia.org/wiki/index.html
+o168197239414288|Chabad Jewish Center|42.0192|-74.0972||60 Witchtree Rd|Woodstock|NY|12498|(845) 684-0418|http://Jewishwoodstock.org/
+o169234337001020|St. John's Lutheran Church|42.8905|-74.6727|lutheran|774 State Highway 163|Fort Plain|NY|13339|(518) 993-4080
+o169948604981270|Covenant Presbyterian Church|42.9444|-74.1883|presbyterian|9 Trinity Pl|Amsterdam|NY|12010|(518) 203-3793|https://www.covenantamsterdam.org/
+o169976362878224|Blue Mountain Reformed Church|42.1087|-74.0195|reformed|10 Blue Mountain Church Rd|Saugerties|NY|12477|(845) 246-4008
+o170560400736269|United Methodist Church|42.7978|-74.7490|methodist|82 Main St|Cherry Valley|NY|13320|(607) 264-3087
+o17284519204982|Memorial United Methodist Church|42.1191|-74.3890|methodist|7356-7358 NY-28|Shandaken|NY|12480||http://www.nyac.com/churchdetail/270460
+o174919948026864|Reformed Presbyterian Church|42.7700|-74.1592|presbyterian|6512 Western Turnpike|Duanesburg|NY|12056|(518) 895-2448|http://www.duanesburgchurch.org/
+o176223003920433|United Methodist Church|42.4088|-74.6171|methodist|88 Main St|Stamford|NY|12167|(607) 652-7341|http://www.delawareheadwatersparish.com
+o176873058375155|Schenevus Methodist Church|42.5478|-74.8266|methodist|66 Main St|Schenevus|NY|12155|(607) 638-5867
+o177261478859100|First Presbyterian Church|42.4092|-74.6181|presbyterian|96 Main St|Stamford|NY|12167|(607) 652-7242|http://www.fishchurch.org/
+o179336848422705|Word of Faith Church|42.4931|-74.9480||6568 State Highway 7|Maryland|NY|12116|(607) 432-4287|https://www.wofcfc.org/
+o179713486841899|Delhi Community Church|42.2856|-74.7728|nondenom|210 Brush Hollow Rd|Bovina Center|NY|13740|(607) 746-0136
+o179727476702504|Calvary Reformed Church|42.9741|-74.1502|reformed|10 Church St|Hagaman|NY|12086|(518) 843-1647
+o181567340560178|Everlasting Joy Believers Fellowship|42.9979|-74.6780||14 Park Pl|St Johnsville|NY|13452|(315) 717-2771
+o182155550495699|Calvary Full Gospel Fellowship|42.5053|-74.6351|pentecostal|573 Moxley St|Jefferson|NY|12093|(607) 437-4798|http://www.cfgfjefferson.com
+o184557777164544|Advent Christian Church|42.1501|-74.6490||109 Maple Ave|Margaretville|NY|12455|(845) 586-4601|http://adventchristianchurch.com/
+o185159630095968|Jewett Presbyterian Church|42.2699|-74.3034|presbyterian|53 Church St|Jewett|NY|12444|(518) 734-6029|http://www.jewettpresbyterian.wordpress.com
+o185369961648181|Believers' Family Church|42.9987|-74.3599||150 S Comrie Ave|Johnstown|NY|12095|(518) 762-0185|http://believersfamilychurch.org/
+o186240279319076|Fonda Reformed Church|42.9550|-74.3773|reformed|19 Broadway|Fonda|NY|12068|(518) 853-3621|https://www.fondareformedchurch.org/
+o186397435862972|Jefferson Methodist Church|42.4810|-74.6116|methodist|158 Main Street|Jefferson|NY|12093|(607) 214-6550
+o186965815412365|Trinity Episcopal Church|42.2985|-74.2978|episcopal||Ashland|NY|12496||http://en.wikipedia.org/wiki/Trinity_Episcopal_Church_(Ashland,_New_York)
+o187678483684620|Gilboa United Methodist Church|42.3973|-74.4583|methodist|199 NY-990V|Gilboa|NY|12076|(607) 588-7533
+o187847288376097|Faith Hope and Love Christian|42.9068|-74.5719||87 Church St|Canajoharie|NY|13317|(518) 673-5128|http://faithhopeandlovechurch.org/
+o188171567182865|Centre Presbyterian Church|42.3066|-74.2521|presbyterian||Windham|NY
+o188363710154556|North Settlement Methodist Church|42.3378|-74.2961|methodist||Ashland|NY
+o188375647340263|St Christopher's Episcopal Church|42.6842|-74.4794|episcopal|121 St Christopher Pl|Cobleskill|NY|12043|(518) 234-3912|https://stchristophersepiscopalchurchc.godaddysites.com/
+o189796616032664|Centerville United Methodist Church|42.0818|-74.0074|methodist|Centerville Church Rd|Saugerties|NY|12477
+o190080865038345|Fonda Reformed Church|42.9362|-74.2129|reformed|21 Broadway|Amsterdam|NY|12010|(518) 853-3621|https://familysearch.org/wiki/en/Fonda,_New_York
+o190553109849577|Heavenly Vision Prayer Mountain|42.4442|-74.0228||203 County Route 405|Greenville|NY|12083|(518) 966-5781|http://www.heavenlyvision.org
+o191813563197661|Simpson Memorial United Methodist Church|42.1731|-74.0182|methodist|691 NY-32A|Catskill|NY|12463|(518) 943-2042|http://www.nyac.com/churchdetail/270708
+o191858802787348|Amazing Grace Baptist Church|42.9584|-74.7413|baptist|131 Clark Rd|Fort Plain|NY|13339|(518) 568-7606|http://AmazingGraceBC.org/
+o192385649462820|Iglesia Adventista del Séptimo Día|42.9466|-74.2020|adventist|214 Guy Park Ave #216|Amsterdam|NY|12010|(315) 723-3575|https://amsterdamhispanicny.adventistchurch.org/|||es
+o197039135968880|United Methodist Church of Canajoharie|42.9058|-74.5712|methodist|50 E Main St|Canajoharie|NY|13317|(518) 673-2717|http://www.umc.org
+o199334545952050|Delanson United Methodist Church|42.7422|-74.1871|methodist|112 E Shore Rd|Delanson|NY|12053|(518) 895-8905
+o199615727946763|First Reformed Church of Berne|42.6244|-74.1361|reformed|1664 Helderberg Trail|Berne|NY|12023|(518) 872-1553
+o203394768876074|Charlotte Valley Presbyterian Church|42.4703|-74.8478|presbyterian|15673 NY-23|Davenport|NY|13750|(607) 278-5677
+o203998284500947|The Upper Room Christian Church|42.4378|-74.7446||83 N Kortright Church Rd|Kortright|NY|13750|(607) 434-6558|http://TheUpperRoomChristianChurch.com/
+o204256157122365|Discover Life Church|42.3128|-74.4295||53 Church St|Jewett|NY|12444|(518) 947-8618|https://discoverlifechurchny.com/
+o204843463908298|Bethany Evangelical Lutheran Church|42.7092|-74.3377|lutheran|185 Church St|Schoharie|NY|12035|(518) 868-2868|http://www.bethanycentralbridge.com/
+o206393913034311|Livingstonville Community Church|42.4882|-74.2683|nondenom|1667 Hauverville Rd in|Broome|NY|12122|(518) 827-4607
+o210728596635554|St John's Reformed Church|42.9991|-74.6828|reformed|68 W Main St|St Johnsville|NY|13452|(518) 568-7396|http://stjohnsreformed.org
+o212017269996241|Esperance NY Presbyterian Church|42.7623|-74.2606|presbyterian|129 Church St|Esperance|NY|12066
+o212462745820322|Iglesia La Segunda Sinagoga CLAI|42.9417|-74.1802||44-46 Van Derveer St|Amsterdam|NY|12010|(518) 265-4261||||es
+o212705518180513|Christian Church|42.2991|-74.8787||47164 NY-10|Delhi|NY|13753||http://en.wikipedia.org/wiki/Christian_Church_(East_Delhi,_New_York)
+o218063373489309|AVM treatment and Hemorrhagic Stroke Recovery|42.3037|-74.2049|||Windham|NY
+o218065252781811|Saint Stanislaus Roman Catholic Church Complex|42.9442|-74.1828|catholic||Amsterdam|NY
+o218316897354227|First Baptist Church of Schenevus|42.5478|-74.8211|baptist|15 Monitor St|Maryland|NY|12155|(607) 638-5866|http://fbcschenevus.org/
+o219387986776392|Rhema Worship Center|42.6751|-74.3958||3608 NY-145|Schoharie|NY|12157|(518) 296-8644|http://www.rhemaworshipcenter.com
+o219401952725576|Fusion Community Church|42.6864|-74.4940|nondenom|375 N Grand St|Cobleskill|NY|12043|(518) 234-8339|http://www.FusionCommunity.Church/
+o22012152181982|Centro Cristiano Renacer|42.2425|-74.0291||489 Winter Clove Rd|Round Top|NY|12473|(518) 622-5790|http://centrocristianorenacer.org
+o221507074299694|Vast Church|42.9365|-74.1894||2610 Riverfront Center|Amsterdam|NY|12010|(518) 362-8438
+o222380444268514|Evangelical Lutheran Church|42.6445|-74.9649|lutheran|4636 NY-28|Hartwick|NY|13326|(607) 547-9613|http://www.elchs.homestead.com
+o224043594700332|Florida Reformed Church|42.8850|-74.2156|reformed|6255 NY-30|Amsterdam|NY|12010|(518) 842-5427
+o224201158659520|West Davenport Free Baptist Church|42.4538|-74.9209|baptist|211 Charlotte Creek Rd|Davenport|NY|13750|(607) 287-7914
+o226763573225501|St Paul's Episcopal Church|42.3313|-74.8044|episcopal|464 River St|Bloomville|NY|13739|(607) 865-3186|http://stpaulsbloomville.blogspot.com
+o227009145079669|Preston Hollow Baptist Church|42.4177|-74.2353|baptist|R.T. 145|Preston Hollow|NY|12469|(518) 291-2850
+o228579244821961|Methodist Episcopal Church of Windham Centre|42.3081|-74.2492|methodist||Windham|NY
+o230276493939184|Christ Episcopal Church|42.4170|-74.0221|episcopal|11206 NY-32|Greenville|NY|12083|(518) 966-5713|https://www.zeffy.com/en-US/donation-form/pledges-and-tithes--2025
+o231161964567381|Church of Christ|42.6880|-74.9344|churchofchrist|65 Linden Ave|Otsego|NY|13326|(607) 547-1020|http://www.cooperstownchurchofchrist.com
+o233415577260902|Cranesville Reformed Church|42.9180|-74.1350|reformed|105 Cranes Hollow Rd|Amsterdam|NY|12010|(518) 843-1058
+o237750419625682|United Methodist Church|42.5969|-74.3325|methodist|281 Main St|Middleburgh|NY|12122|(518) 827-5126|https://www.unyumc.org/resources/church/middleburgh-umc
+o239281720541848|Lawyersville Reformed Church|42.7028|-74.5051|reformed|109 Phillip Schuyler Rd|Cobleskill|NY|12043|(518) 234-2387|http://lawyersvillereformedchurch.org/
+o240177031136657|Mountaintop Christian Fellowship|42.4191|-74.7686||7687 County Highway 33|Bloomville|NY|13739|(607) 434-6008|http://www.mtntopcf.org/
+o243809103516894|Overlook United Methodist Church|42.0403|-74.1433|methodist|233 Tinker St|Woodstock|NY|12498|(845) 679-6800|http://www.umcwoodstockny.com/
+o245015577579879|First Summit Baptist Church|42.5651|-74.6695|baptist|385 Baptist Church Road|Charlotteville|NY|12036|(607) 397-9450|http://www.firstsummitbaptist.org
+o249979644094865|Community Church|42.2995|-74.8933|nondenom|46378 State Highway 10|Delhi|NY|13753|(607) 746-3858|http://www.delhicommunitychurch.com/
+o25224611106690|Durham - Oak Hill United Methodist Church|42.3996|-74.1739|methodist|552 Co Rte 22|Durham|NY|12422
+o25392503420288|Altamont Reformed Church|42.7046|-74.0328|reformed|129 Lincoln Ave|Altamont|NY|12009|(518) 861-8711|http://www.altamontreformed.org/
+o258745109505188|Greek Orthodox Church of the Assumption Windham, NY - Catskills|42.3038|-74.2047|orthodox|4752 State Route 23|Windham|NY|12496|(518) 734-4631|http://assumption.ny.goarch.org
+o260415063412348|The Potter Hollow Union Church|42.4231|-74.2179||4824 Potter Hollow Rd|Preston Hollow|NY|12469|(518) 239-8011|http://thepotterhollowchurch.weebly.com
+o260749163238695|Community Fellowship Church|42.8072|-74.0790||3616 Currybush Rd|Schenectady|NY|12306|(518) 864-5725
+o264250983464895|Abundant Life Church|42.2935|-74.9123|pentecostal|79 Assembly Ln|Delhi|NY|13753|(607) 746-7219|http://www.AbundantLifeChurchAG.org/
+o264570483915974|Christ Episcopal Church|42.7688|-74.1551|episcopal|132 Duanesburg Churches Rd|Duanesburg|NY|12056|(518) 895-2383|http://christchurchduanesburg.org/
+o264813461460571|Knox and Thompson's Lake Reformed Church|42.6700|-74.1171|reformed|2175 Berne Altamont Rd|Altamont|NY|12009|(518) 872-0432|http://www.ktlchurch.org/
+o267032637763010|Cornerstone Baptist Church|42.8469|-74.5998|baptist|7274 NY-10|Canajoharie|NY|13317|(518) 673-3405|https://www.youtube.com/@cornerstonebaptistchurch4163/streams
+o267646530491319|First Presbyterian Church of Jefferson|42.4805|-74.6133|presbyterian||Jefferson|NY
+o270652273232068|Amsterdam United Methodist Church|42.9680|-74.1914|methodist|347 Golf Course Rd|Amsterdam|NY|12010|(518) 843-2611|http://amsterdammethodistchurch.org/
+o272344107370809|First Methodist Episcopal Church|42.9986|-74.6791|methodist|2-16|St Johnsville|NY|13452
+o277487039698598|Faith Baptist Church|42.6607|-74.9577|baptist|4898 State Highway 28|Cooperstown|NY|13326|(607) 547-5067|http://www.faithbaptistcooperstown.com/
+o277557679346953|Andes United Methodist Church|42.1873|-74.7867|methodist|328 Lower Main St|Andes|NY|13731|(845) 676-3455
+o27811088944077|Milford United Methodist Church|42.5929|-74.9445|methodist|113 N Main St|Milford|NY|13807|(607) 286-7243|https://www.milford.church/
+o278977217653219|Milford Center Community Bible Church|42.5245|-74.9885|nondenom|2582 State Highway 28|Oneonta|NY|13820|(607) 432-2973|http://mccbchurch.org/
+o279735316851823|Bible Baptist Church|42.0076|-74.0035|baptist|509 Main St Ext|Lake Katrine|NY|12449|(845) 336-8521|https://www.biblebaptistny.com/
+o280474286993551|First Baptist Church|42.2775|-74.9187|baptist|21 2nd St|Delhi|NY|13753|(607) 746-3115|http://fbcdelhi.org/
+o30295075953842|Old Baptist Church|42.8486|-74.3449|baptist|390 Polin Rd|Charleston|NY|12072||http://en.wikipedia.org/wiki/First_Baptist_Church_(Charleston,_New_York)
+o30769582095633|Davenport United Methodist Church|42.4702|-74.8466|methodist|15696 NY-23|Davenport|NY|13750|(607) 278-5202
+o32423706717405|Old Lutheran Parsonage|42.6617|-74.3086|lutheran||Schoharie|NY|||http://en.wikipedia.org/wiki/index.html
+o35969570453488|Pastor Ray Barnett|42.9388|-74.1924||46 Market St|Amsterdam|NY|12010|(518) 843-2121|https://www.timefortruth.com/donations
+o3727358456967|Freysbush United Methodist Church|42.9101|-74.6676|methodist|620 Freysbush Rd|Fort Plain|NY|13339|(518) 993-3645
+o37837102932068|Immaculate Heart Seminary|42.2729|-74.0259|catholic|150 Co Rd 39|Round Top|NY|12473|(518) 622-9788|http://www.congregationofstpiusv.com/
+o38294335165840|St. John the Evangelist Church|42.0807|-74.0162||915 NY-212|Saugerties|NY|12477|(845) 246-9581|http://www.sjechurch.org
+o38536940310131|Family Bible Church|42.9012|-74.1702|nondenom|449 Thayer Rd|Amsterdam|NY|12010|(518) 842-1700|http://family-bible-church.org
+o38614516884199|Johnstown Church of Christ|42.9955|-74.3432|churchofchrist|107 Stoller Rd|Johnstown|NY|12095|(518) 762-7671|http://www.johnstownchurch.org
+o38927041885197|Zion Lutheran Church|42.7969|-74.6461|lutheran|267 Highway Route 20|Sharon Springs|NY|13459|(518) 284-2980
+o43961253427025|West Kortright Presbyterian Church|42.4022|-74.8522|presbyterian|E Meredith|East Meredith|NY|13757
+o44142184921440|East Stone Arabia United Methodist Church|42.9582|-74.5181|methodist|1254 Stone Arabia Rd|Fort Plain|NY|13339|(518) 993-3024
+o45063702000727|Mitchell Hollow Mission Church|42.3528|-74.2458||893 Mill St|Windham|NY|12496|(518) 332-7669|http://mhmconline.org/
+o45179776724466|Jordanville Federated Church|42.9154|-74.9473||209 Main St|Jordanville|NY|13361|(315) 858-2798|http://www.unyumc.org
+o50902158564239|Sacred Heart Church|42.1738|-74.0186|catholic|710 NY-32A|Catskill|NY|12463|(518) 589-5577
+o51235708857801|Charleston Christian Church|42.8030|-74.4031||1380 E Lykers Rd|Sprakers|NY|12166|(518) 922-9088|http://christianchurchcharlestonfourcorners.org/
+o51970635876347|Church St Paul Lutheran|42.6255|-74.1420|lutheran|1728 Helderberg Trl|Berne|NY|12023|(518) 872-1443|https://www.stpaulsfallschurch.org
+o55431133888915|Huntersland United Methodist Church|42.5698|-74.2557|methodist|1355 Huntersland Rd|Middleburgh|NY|12122|(518) 827-8533|http://www.unyumc.org
+o58294951346417|Flat Creek Baptist Church|42.4300|-74.4002|baptist|849 Flat Creek Rd|Gilboa|NY|12076|(518) 827-6186|https://flatcreekbaptist.org
+o58641295867104|South Kortright Community Church|42.3422|-74.7187|nondenom|10710 County Highway 18|South Kortright|NY|13842
+o59383046388128|First Presbyterian Church|42.3705|-74.6694|presbyterian|78 Maple Ave|Hobart|NY|13788|(607) 538-1677
+o59798780697111|Sharon Reformed Church|42.7952|-74.6171|reformed|6858 NY-10|Sharon Springs|NY|13459|(518) 241-3436|https://www.venmo.com/u/SharonReformedChurch
+o62085985051861|Trinity Christian Reformed Church|42.8531|-74.9810|reformed|187 E Main St|Richfield Springs|NY|13439|(315) 858-2448
+o6302080872416|Gallupville Gospel Church|42.6691|-74.2416||118 Gospel Ln|Schoharie|NY|12157|(518) 872-0788
+o63032892251167|Conesville UMC - Conesville, NY|42.3862|-74.3778|methodist|1295 State Route 990V|Gilboa|NY|12076|(607) 588-4200
+o63071092039376|Community Bible Chapel|42.6862|-74.9590||577 Greenough Rd|Cooperstown|NY|13326|(607) 547-9764|http://www.communitybiblechapel.com/
+o63268470746173|Stamford Baptist Church|42.4189|-74.6204|baptist|40 Lake St|Stamford|NY|12167|(607) 652-3713|http://www.sbchurch.org
+o65282561586135|Meridale Community Church|42.3672|-74.9524|nondenom|55 County Highway 10|Meridale|NY|13806||http://meridalecommunitychurch.org/
+o69390448618611|Hope Restoration Church|42.3022|-74.2263||117 Route 296|Windham|NY|12496|(518) 734-3826|https://www.youtube.com/@hoperestorationchristianfe9718/videos
+o74599741654442|Trinity Lutheran Church|42.4268|-74.6180|lutheran|126 NY-10|Stamford|NY|12167|(607) 652-2711|https://www.trinitylutheranchurch.com
+o75359323372461|Auriesville Shrine|42.9254|-74.3021||132 Shrine Rd|Fultonville|NY|12072|(518) 853-3939|http://www.ourladyofmartyrsshrine.org/
+o75723426959886|Cornerstone Baptist Church of East Durham|42.3767|-74.0917|baptist|127 Stonebridge Rd Ext|Durham|NY|12423|(518) 634-7095|http://www.cbceastdurham.org/
+o79680948404834|Schenectady Seventh-day Adventist Church|42.7589|-74.0279|adventist|1413 Quackenbush Rd|Schenectady|NY|12306|(518) 355-0959|https://schenectadyny.adventistchurch.org/
+o79780836482656|Touchpoint Fellowship Church|42.8532|-74.9849|||Richfield Springs|NY||(315) 360-9422
+o81046590327296|Catskill Christian Assembly|42.2735|-74.4131||185 Falke Rd|Prattsville|NY|12468|(518) 299-3611|http://www.ccacamp.com/
+o81198599463747|First Presbyterian Church|42.7954|-74.7550|presbyterian|56 Alden St|Cherry Valley|NY|13320|(607) 264-3109|http://www.firstprescos.org
+o81442801015351|Amsterdam Church|42.9523|-74.2141||379 Division St|Amsterdam|NY|12010|(518) 843-2577
+o81684170799026|Cornerstone Baptist Church|42.9023|-74.5765|baptist|7274 State Highway 10|Ames|NY|13317|(518) 673-3405|http://cornerstoneames.com/
+o84657857850421|Calvary Assembly of God, Cobleskill, NY|42.6716|-74.4229|pentecostal|960 Mineral Springs Rd|Cobleskill|NY|12043|(518) 234-4182|http://cagcobleskill.org/
+o85513720546594|First Baptist Church|42.5158|-74.0462|baptist|618 State Route 143|Westerlo|NY|12193|(518) 797-3927|http://www.westerlobaptist.com/
+o86074925293494|Saint Paul's Lutheran Church|42.6351|-74.5650|lutheran|265 W Main St|Richmondville|NY|12149|(518) 294-6656
+o89515658420513|Seekers Fellowship|42.9978|-74.6780||14 Park Pl|St Johnsville|NY|13452|(518) 568-7700
+o92185287229895|Cherry Valley Assembly of God|42.7947|-74.7563|pentecostal|37 Alden St|Cherry Valley|NY|13320|(607) 264-3306|http://www.ag.org/
+o95615703679767|St John the Baptist Catholic Church|42.2905|-74.1874|baptist|Route 23a|Maplecrest|NY|12442|(518) 263-9950|http://www.brama.com/stjohn
+o95754202092301|Grand Gorge United Methodist CHurch|42.3622|-74.4938|methodist|37270 State Highway 23|Grand Gorge|NY|12434|(607) 588-7533|http://www.umc.org/
+o97888229348574|Freedom Church|42.9418|-74.1884||123 Market St|Amsterdam|NY|12010|(518) 212-2842
+o98119619292802|Colchester Community Church|42.0798|-74.9945|nondenom|15229 Main St|Colchester|NY|13755|(607) 363-2362
+o98558981079034|Margaretville-New Kingston Church|42.2134|-74.6820||5177 County Route 6|New Kingston|NY|12459|(845) 586-3339
+o99380686530415|Canajoharie Reformed Church|42.9051|-74.5701|reformed|15 Front St|Canajoharie|NY|13317|(518) 673-2816
+w1001205904|First Baptist Church|42.9556|-74.2208|baptist|479 Guy Park Avenue|Amsterdam|NY|12010|(518) 843-3517|https://www.sbc.net/
 w1012315728|Saint Margaret of Cortona Catholic Church|42.8709|-74.0393|catholic|1228 Main Street|Rotterdam Junction|NY|12150|(518) 887-5288
-w1016729575|Sacred Heart Catholic Church|42.9520|-74.2917|catholic|111 Third Avenue|Tribes Hill|NY|12068|(518) 829-7301
-w1040001055|First Reformed Church|42.9332|-74.6249|reformed|165 Canal Street|Fort Plain|NY|13339
-w1040357223|First Methodist Church|42.9324|-74.6252|methodist|39 Center Street|Fort Plain|NY|13339
-w1044406287|Second Presbyterian Church|42.9374|-74.1904|presbyterian|25 Church Street|Amsterdam|NY|12010
+w1016729575|Sacred Heart Catholic Church|42.9520|-74.2917|catholic|111 Third Avenue|Tribes Hill|NY|12068|(518) 829-7301|https://www.rcda.org/parishes/parish/sacred-heart-church-tribes-hill-ny
+w1040001055|First Reformed Church|42.9332|-74.6249|reformed|165 Canal Street|Fort Plain|NY|13339|(518) 993-4302|http://fortplainandsprakersreformed.org/
+w1040357223|First Methodist Church|42.9324|-74.6252|methodist|39 Center Street|Fort Plain|NY|13339|(518) 993-3863
+w1044406287|Second Presbyterian Church|42.9374|-74.1904|presbyterian|25 Church Street|Amsterdam|NY|12010|(518) 842-5455|http://www.first-pres.org
 w1044406311|Saint Mary Catholic Church|42.9352|-74.1876|catholic|156 East Main Street|Amsterdam|NY|12010|(518) 842-4500|https://stmarysamsterdam.org/
-w1044406315|Calvary Assembly of God|42.9342|-74.1852|pentecostal|200 East Main Street|Amsterdam|NY|12010
+w1044406315|Calvary Assembly of God|42.9342|-74.1852|pentecostal|200 East Main Street|Amsterdam|NY|12010|(518) 842-1261|http://calvaryagc.org/
 w1071148800|Living Faith Community Church|42.2775|-74.1853|nondenom|54 Route 56|Maplecrest|NY|12454
 w1078359385|Saint Theresa of the Child Jesus Catholic Church|42.3103|-74.2387|catholic|5188 Route 23|Windham|NY|12496|(518) 734-3352|https://sainttheresas.weebly.com/
 w1092230649|Daughters of Mary, Mother of Our Savior|42.2604|-74.0237|catholic||Cairo|NY|||https://www.daughtersofmary.net/
-w1103240834|Rensselaerville Presbyterian Church|42.5162|-74.1362|presbyterian|1454 County Route 351|Rensselaerville|NY|12147
-w1180485905|Bloomville Methodist Epicopal Church|42.3331|-74.8095|methodist|35 Church Street|Bloomville|NY|13739
-w1204790770|Saint Vincent de Paul Catholic Church|42.6798|-74.4912|catholic|138 Washington Avenue|Cobleskill|NY|12043|(518) 234-2892
-w1204790858|Cobleskill United Methodist Church|42.6799|-74.4866|methodist|109;107 Chapel Street|Cobleskill|NY|12043
+w1103240834|Rensselaerville Presbyterian Church|42.5162|-74.1362|presbyterian|1454 County Route 351|Rensselaerville|NY|12147||http://www.rvillepres.org/
+w1180485905|Bloomville Methodist Epicopal Church|42.3331|-74.8095|methodist|35 Church Street|Bloomville|NY|13739|(607) 538-9440|https://www.delawareheadwatersparish.com
+w1204790770|Saint Vincent de Paul Catholic Church|42.6798|-74.4912|catholic|138 Washington Avenue|Cobleskill|NY|12043|(518) 234-2892|https://stvincentdepaulcobleskillny.com/
+w1204790858|Cobleskill United Methodist Church|42.6799|-74.4866|methodist|109;107 Chapel Street|Cobleskill|NY|12043|(518) 234-3671|http://www.cobleskillumc.org/
 w1295516377|Spraker's Reformed Church|42.8907|-74.5138|reformed|112 Sprakers Hill Road|Sprakers|NY|12166|(518) 774-5805|https://fortplainandsprakersreformed.org/home-page/churches/sprakers-reforomed-church/|Su[1] 09:00; Su[3] 09:00; Sa[2] 18:00; Sa[4] 18:00
-w1299875637|United Methodist Church|42.1495|-74.6489|methodist|55 Church Street|Margaretville|NY|12455
+w1299875637|United Methodist Church|42.1495|-74.6489|methodist|55 Church Street|Margaretville|NY|12455|(845) 586-4410|http://www.umc.org/
 w1300045344|Immaculate Conception Catholic Church|42.1977|-74.0963|catholic|67 North Lake Road|Haines Falls|NY|12436|(518) 589-5577|https://www.rcda.org/parishes/parish/sacred-heart-immaculate-conception-church-haines-falls-ny
-w1318841314|Trinity Lutheran Church|42.9401|-74.1935|lutheran||Amsterdam|NY
-w1318841317|Saint Ann's Episcopal Church|42.9398|-74.1937|episcopal||Amsterdam|NY
+w1318841314|Trinity Lutheran Church|42.9401|-74.1935|lutheran|42 Guy Park Ave|Amsterdam|NY|12010|(518) 842-6691|http://trinitylutheranchurch.com
+w1318841317|Saint Ann's Episcopal Church|42.9398|-74.1937|episcopal|37 Division St|Amsterdam|NY|12010|(518) 842-2363|http://www.saintannsamsterdam.org/
 w1318841321|Saint Michael's Roman Catholic Church|42.9364|-74.1867|catholic||Amsterdam|NY
 w1318841344|Trinity Reformed Church|42.9443|-74.1883|reformed||Amsterdam|NY
-w1340862899|Saint Stanislaus Catholic Church|42.9354|-74.1832|catholic|50 Cornell Street|Amsterdam|NY|12010|(518) 842-2771
-w1341391692|Church of the Holy Transfiguration of Christ-on-the-Mount|42.0699|-74.1240||325 Meads Mountain Road|Woodstock|NY|12498
+w1340862899|Saint Stanislaus Catholic Church|42.9354|-74.1832|catholic|50 Cornell Street|Amsterdam|NY|12010|(518) 842-2771|http://ststansamsterdam.org/
+w1341391692|Church of the Holy Transfiguration of Christ-on-the-Mount|42.0699|-74.1240||325 Meads Mountain Road|Woodstock|NY|12498|(845) 750-9303
 w1360213806|First Reformed Church|42.9327|-74.1977|reformed||Amsterdam|NY
 w1360227919|Princetown Church|42.7518|-74.0493|presbyterian|3662 Gifford Church Road|Duanesburg|NY|12056|(518) 355-0794|https://princetownchurch.com
-w1376528263|Saint Paul's Lutheran Church|42.9992|-74.6802|lutheran||Saint Johnsville|NY
+w1376528263|Saint Paul's Lutheran Church|42.9992|-74.6802|lutheran|32 W Main St|Saint Johnsville|NY|13452|(518) 568-3007
 w1380489265|St. John's Lutheran Church|42.7034|-74.0331|lutheran|140 Maple Avenue|Altamont|NY|12009|(518) 861-8862|https://stjohnsaltamont.org/
-w1382970016|Saint Joseph-Saint Michael the Archangel-Our Lady of Mount Carmel Catholic Parish|42.9283|-74.1960|catholic|39 Saint John Street|Amsterdam|NY|12010|(518) 843-3250
-w1383811713|Saints Lucy and Bernadette Catholic Church|42.7008|-74.0284|catholic|109;115 Grand Street|Altamont|NY|12009|(518) 861-8770
+w1382970016|Saint Joseph-Saint Michael the Archangel-Our Lady of Mount Carmel Catholic Parish|42.9283|-74.1960|catholic|39 Saint John Street|Amsterdam|NY|12010|(518) 843-3250|http://www.parishesonline.com/find/the-parish-of-saint-joseph-saint-michael-our-lady-of-mt-carmel
+w1383811713|Saints Lucy and Bernadette Catholic Church|42.7008|-74.0284|catholic|109;115 Grand Street|Altamont|NY|12009|(518) 861-8770|http://www.stlstb.org/
 w1383889856|Saint Ann Catholic Church|42.1913|-74.7793|catholic|375 Main Street|Andes|NY|13731
 w1384900841|Saint Thomas the Apostle Catholic Church|42.8001|-74.7513|catholic|1 Church Street|Cherry Valley|NY|13320|(607) 264-3779|http://www.turnpikecatholics.com/
-w1385228054|Our Lady of Fatima Catholic Church|42.7500|-74.1878|catholic|1735 Alexander Road|Delanson|NY|12053|(518) 895-2788
-w1385228485|Saint Peter Catholic Church|42.2758|-74.9211|catholic|Cross Street|Delhi|NY|13753|(607) 746-2503
+w1385228054|Our Lady of Fatima Catholic Church|42.7500|-74.1878|catholic|1735 Alexander Road|Delanson|NY|12053|(518) 895-2788|http://www.rcda.org/churches/ourladyoffatima
+w1385228485|Saint Peter Catholic Church|42.2758|-74.9211|catholic|Cross Street|Delhi|NY|13753|(607) 746-2503|http://stpeterschurch188.placeweb.site
 w1385385012|Holy Family Catholic Church|42.0797|-74.9976|catholic|14918 State Highway 30|Downsville|NY|13755|(607) 363-7214|https://stjohnthebaptistwalton.com/
-w1386017203|Shrine of Our Lady of Knock|42.3638|-74.0772|catholic|2060 Route 145|East Durham|NY|12423
-w1388900562|Saint Philip Neri Catholic Church|42.3616|-74.4975|catholic|60676 State Highway 30|Grand Gorge|NY|12434
-w1388902250|Saint John the Baptist Catholic Church|42.4142|-74.0281|catholic|5005 NY 81|Greenville|NY|12083
-w1389210277|Presbyterian Church of Andes|42.1900|-74.7862|presbyterian|70 Delaware Avenue|Andes|NY|13731
-w1390613610|Saint Stephen Catholic Church|42.9794|-74.1492|catholic|51 North Pawling Street|Hagaman|NY|12086|(518) 843-2951
-w1394893637|Our Lady of the Valley Catholic Church|42.5974|-74.3327|catholic|284 Main Street|Middleburgh|NY|12122|(518) 827-5132
+w1386017203|Shrine of Our Lady of Knock|42.3638|-74.0772|catholic|2060 Route 145|East Durham|NY|12423|(518) 622-3319|http://catholicplaces.org/knock.htm
+w1388900562|Saint Philip Neri Catholic Church|42.3616|-74.4975|catholic|60676 State Highway 30|Grand Gorge|NY|12434|(607) 652-7170
+w1388902250|Saint John the Baptist Catholic Church|42.4142|-74.0281|catholic|5005 NY 81|Greenville|NY|12083|(518) 966-8317|https://www.rcda.org/parishes/parish/st-john-baptist-church-greenville-ny
+w1389210277|Presbyterian Church of Andes|42.1900|-74.7862|presbyterian|70 Delaware Avenue|Andes|NY|13731|(845) 676-4493|http://presbyterianchurchofandes.com/
+w1390613610|Saint Stephen Catholic Church|42.9794|-74.1492|catholic|51 North Pawling Street|Hagaman|NY|12086|(518) 843-2951|http://www.ststephenshagaman.org/
+w1394893637|Our Lady of the Valley Catholic Church|42.5974|-74.3327|catholic|284 Main Street|Middleburgh|NY|12122|(518) 827-5132|http://www.rcda.org/churches/olvchurch
 w1395374674|Saint Joseph the Worker Catholic Church|42.8504|-74.9812|catholic|35 Canadarago Street|Richfield Springs|NY|13439|(315) 858-1682|https://www.stjoseph.work/
 w1395928344|Sacred Heart Catholic Church|42.4103|-74.6232|catholic|27 Harper Street|Stamford|NY|12167|(607) 652-7170|https://sacredheartstamford.org/
 w1396689605|Saint Joseph Catholic Church|42.5936|-74.7455|catholic|205 Main Street|Worcester|NY|12197|(607) 397-9373|https://www.stjosephworcester.com/
-w1396726071|Saint Nicholas Ukrainian Catholic Church|42.9353|-74.1779|catholic|24 Pulaski Street|Amsterdam|NY|12010
+w1396726071|Saint Nicholas Ukrainian Catholic Church|42.9353|-74.1779|catholic|24 Pulaski Street|Amsterdam|NY|12010|(518) 842-8731|http://www.automobile.com
 w1433114737|Lanesville United Methodist Church|42.1266|-74.2661|methodist|1513 Route 214|Lanesville|NY|12450
-w1434239118|Jay Gould Memorial Church|42.2882|-74.5629|||Roxbury|NY
+w1434239118|Jay Gould Memorial Church|42.2882|-74.5629||53837 NY-30|Roxbury|NY|12474|(607) 326-7101|http://www.churches.rca.org/gouldchurch/index.htm
 w1529266520|Saint John Catholic Church|42.0167|-74.1085|catholic|12 Holly Hills Drive|Woodstock|NY|12498|(845) 679-7696|https://stjohnstfrancis.org/
 w184689306|Coliseum Church|42.9255|-74.3020|catholic||Tribes Hill|NY
 w184689488|Martyrs and Kateri Chapels|42.9261|-74.3047|catholic||Tribes Hill|NY
 w184689575|René Goupil Memorial Chapel|42.9227|-74.3011|||Amsterdam|NY
 w184689849|National Saint Kateri Tekakwitha Shrine|42.9502|-74.3928|catholic|3628 State Highway 5|Fonda|NY|12068|(518) 853-3646|https://www.katerishrine.com/
-w191316144|Our Lady of Hope Catholic Church|42.9286|-74.6380|catholic|115 Reid Street|Fort Plain|NY|13339|(518) 993-3822
-w286783845|First Presbyterian Church|42.6985|-74.9246|presbyterian|65 Pioneer Street|Cooperstown|NY|13326
+w191316144|Our Lady of Hope Catholic Church|42.9286|-74.6380|catholic|115 Reid Street|Fort Plain|NY|13339|(518) 993-3822|http://www.home.catholicweb.com/ourladyofhope/index.cfm
+w286783845|First Presbyterian Church|42.6985|-74.9246|presbyterian|65 Pioneer Street|Cooperstown|NY|13326|(607) 547-8401|http://www.cooppres.org/
 w299861896|Saint John The Baptist Roman Catholic Church|42.9418|-74.1801|catholic||Amsterdam|NY
-w299861918|Step of Faith Church|42.9414|-74.1794||54 Van Derveer Street|Amsterdam|NY|12010
-w304812619|United Methodist Church|42.0847|-74.3149|methodist|29 Tremper Avenue|Phoenicia|NY|12464
+w299861918|Step of Faith Church|42.9414|-74.1794||54 Van Derveer Street|Amsterdam|NY|12010|(540) 972-3294|http://stepoffaith.com/
+w304812619|United Methodist Church|42.0847|-74.3149|methodist|29 Tremper Avenue|Phoenicia|NY|12464|(845) 688-7680
 w304814029|Saint Francis de Sales Catholic Church|42.0835|-74.3112|catholic|104 Main Street|Phoenicia|NY|12464|(845) 688-5617|https://stjohnstfrancis.org/
 w304847430|Woodstock Reformed Church|42.0412|-74.1192|reformed|16 Tinker Street|Woodstock|NY|12498|(845) 679-6610|https://www.woodstockreformedchurch.org/
 w540239237|East Delhi Christian Church|42.2991|-74.8786|||Delhi|NY
-w543920770|Jefferson Baptist Church|42.4810|-74.6064|baptist|1321 State Route 10|Jefferson|NY|12093
-w585128654|First Presbyterian Church|42.5921|-74.7478|presbyterian|174 Main Street|Worcester|NY|12197
+w543920770|Jefferson Baptist Church|42.4810|-74.6064|baptist|1321 State Route 10|Jefferson|NY|12093|(607) 214-6729|http://jeffersonbaptistchurch.org
+w585128654|First Presbyterian Church|42.5921|-74.7478|presbyterian|174 Main Street|Worcester|NY|12197|(607) 397-9260|http://firstpressanpedro.org
 w594355523|West Davenport United Methodist Church|42.4441|-74.9635|methodist|1115 County Highway 11|west Davenport|NY|13860
-w604411061|United Methodist Church|42.5918|-74.7533|methodist|111 Main Street|Worcester|NY|12197
-w604411062|Second Baptist Church|42.5911|-74.7515|baptist|132 Main Street|Worcester|NY|12197
-w694504129|Christ Episcopal Church|42.6981|-74.9227|episcopal|9 Church Street|Cooperstown|NY|13326
-w694504133|Saint Mary's Our Lady of the Lake Catholic Church|42.6978|-74.9271|catholic|31 Elm Street|Cooperstown|NY|13326|(607) 547-2213
-w728856400|Christ Church Of The Hills|42.8210|-74.0692||4809 Mariaville Road|Rotterdam|NY|12306
-w772627079|Christian Science Reading Room|42.0401|-74.1223|other|89 Tinker Street|Woodstock|NY|12498||https://christiansciencewoodstock.org
+w604411061|United Methodist Church|42.5918|-74.7533|methodist|111 Main Street|Worcester|NY|12197|(607) 397-9340|http://www.umc.org/
+w604411062|Second Baptist Church|42.5911|-74.7515|baptist|132 Main Street|Worcester|NY|12197|(607) 397-8353|http://www.fbc-worc.org
+w694504129|Christ Episcopal Church|42.6981|-74.9227|episcopal|9 Church Street|Cooperstown|NY|13326|(607) 547-9555|http://www.christchurchcooperstown.org/
+w694504133|Saint Mary's Our Lady of the Lake Catholic Church|42.6978|-74.9271|catholic|31 Elm Street|Cooperstown|NY|13326|(607) 547-2213|http://stmaryscoop.org/
+w728856400|Christ Church Of The Hills|42.8210|-74.0692||4809 Mariaville Road|Rotterdam|NY|12306|(518) 346-1900
 w772627080|First Church of Christ, Scientist|42.0400|-74.1221|other|85 Tinker Street|Woodstock|NY|12498|(845) 679-9534|https://christiansciencewoodstock.org
-w818478716|First Baptist Church|42.9962|-74.3686|baptist|325 South Comrie Avenue|Johnstown|NY|12095
+w818478716|First Baptist Church|42.9962|-74.3686|baptist|325 South Comrie Avenue|Johnstown|NY|12095|(518) 762-3902|https://jfb.church/
 w830327393|Catskill Mountain Christian Center|42.1471|-74.6511||629 Main Street|Margaretville|NY|12455|(845) 586-4848|https://www.cmcconline.org
 w863830043|Willow Community Church|42.0787|-74.2157|nondenom|4502 State Route 212|Willow|NY|12495
-w871917774|Immanuel Lutheran Church|42.2670|-74.9161|lutheran|565 Andes Road|Delhi|NY|13753||||w
-w883688874|Lighthouse Bible Church|42.2135|-74.2186|nondenom|7974 Main Street|Hunter|NY|12442
+w871917774|Immanuel Lutheran Church|42.2670|-74.9161|lutheran|565 Andes Road|Delhi|NY|13753|(607) 746-2098|http://www.immanueldelhi.org/||w
+w883688874|Lighthouse Bible Church|42.2135|-74.2186|nondenom|7974 Main Street|Hunter|NY|12442|(518) 912-1494|http://www.lighthousebiblechurchonline.org/
 w883688880|Kaaterskill United Methodist Church|42.2110|-74.2161|methodist|7889 Main Street|Hunter|NY|12442
-w884247106|Kaaterskill United Methodist Church|42.1960|-74.1302|methodist|5942 Main Street|Tannersville|NY|12485
+w884247106|Kaaterskill United Methodist Church|42.1960|-74.1302|methodist|5942 Main Street|Tannersville|NY|12485|(518) 589-5787|http://kaaterskillumc.org/
 w933154994|Saint Gregory's Espiscopal Church|42.0378|-74.1031|episcopal|2578 State Route 212|Woodstock|NY|12498|(845) 679-8800|https://www.stgregoryswoodstock.com
-w966330223|Saint Cecilia Catholic Church|42.9554|-74.3770|catholic|24 Broadway|Fonda|NY|12068|(518) 853-4195
+w966330223|Saint Cecilia Catholic Church|42.9554|-74.3770|catholic|24 Broadway|Fonda|NY|12068|(518) 853-4195|http://parishes.rcda.org/StCecilias&SacredHeart/index.php

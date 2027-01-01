@@ -2,7 +2,7 @@ n2368059695|Christian Church|39.5660|-97.2780|||Clifton|KS
 n358626265|Saints Peter and Paul Church|39.9158|-97.1634|||Morrowville|KS
 n358626466|Tabor Chapel|39.8592|-97.5187|||Munden|KS
 n358626733|Saint Bernards Church|39.7411|-97.2773|||Haddam|KS
-n358626746|Covenant Church|39.6833|-97.3334|||Clyde|KS
+n358626746|Covenant Church|39.6833|-97.3334||287 8th Rd|Clyde|KS|66938|(785) 446-3346
 n358626751|Zion Church|39.6956|-97.3309|||Clyde|KS
 n358626994|Morgan Chapel|39.5536|-97.4998|||Concordia|KS
 n358629775|Sulphur Springs Church|39.4081|-97.4992|||Miltonvale|KS
@@ -14,37 +14,114 @@ n358630076|Antioch Church|39.2378|-97.4267|||Miltonvale|KS
 n358630077|Sun Valley Church|39.1478|-97.4081|||Manchester|KS
 n358630079|Bethany Church|39.2269|-97.4998|||Minneapolis|KS
 n358630087|Wesley Chapel|39.2058|-97.2592|||Manchester|KS
-n358630277|Zion Church|39.0319|-97.2050|||Buckeye|KS
+n358630277|Zion Church|39.0319|-97.2050|mennonite|997 KS-18|Buckeye|KS|67410|(785) 598-2450|http://zionbic.org/
 n358630281|Zion Church|39.0900|-97.0550|||Buckeye|KS
 n358630288|Bethel Church|39.0023|-97.1113|||Buckeye|KS
 n358642497|Highland Church|39.7111|-97.7073|||Norway|KS
-n4231042995|Landmark Church|39.8224|-97.6304|||Belleville|KS
+n4231042995|Landmark Church|39.8224|-97.6304||1314 19th St|Belleville|KS|66935|(785) 527-8251|http://mylandmarkchurch.com
+o101248282526078|Courtland United Methodist Church|39.7839|-97.8954|methodist|308 Main St|Courtland|KS|66939|(785) 374-4520
+o112890638150701|Methodist Church Parsonage|39.3935|-97.1295|methodist|2252 Eisenhower Dr|Clay Center|KS|67432|(785) 632-2377
+o116727693261072|Faith Connection Covenant Church|39.8041|-97.0486||1803 Wilson Dr|Washington|KS|66968|(785) 510-6008
+o123926351009013|First United Methodist Church|39.5657|-97.6719|methodist|740 W 11th St|Concordia|KS|66901|(785) 243-4560|http://www.concordiafumc.com/
+o125456397429086|Scottsville Community Church|39.5416|-97.9543|nondenom|2320 Commercial Ave|Scottsville|KS|67420|(785) 439-6474
+o129126195690947|Immaculate Conception of the Blessed Virgin Mary Catholic Church|39.1190|-97.7050|catholic|216 Cherry St|Minneapolis|KS|67467|(785) 392-2079|http://www.salinadiocese.org/parishes/parishdetails.asp
+o130623676083506|Zion Lutheran Church|39.6807|-97.0889|lutheran|210 Church St|Linn|KS|66953|(785) 348-5332|http://zionlinn.org/
+o135203364868684|Living Cornerstone Fellowship|39.2658|-97.7662||2120 88th Rd|Delphos|KS|67436|(785) 523-4567|http://yogali.lakiso.com/
+o141071635245351|St Paul Lutheran Church|39.6340|-97.1435|lutheran|325 W 3rd St|Palmer|KS|66962|(785) 692-4564
+o141993628098945|Grace Baptist Church|39.8195|-97.0539|baptist|101 D St|Washington|KS|66968|(785) 325-2994
+o145003348640606|United Methodist Church|39.8160|-97.0512|methodist|400 C St|Washington|KS|66968|(785) 325-2158|http://www.umc.org
+o14733054700550|Clay Center Christian Church|39.3814|-97.1170|methodist|1021 Crawford St|Clay Center|KS|67432|(620) 482-6886|http://claycenterchristian.org
+o148097555965320|Madura Congregational Church|39.2182|-97.0175|ucc|802 Grove St|Wakefield|KS|67487|(785) 461-5357|http://www.wakefieldks.com
+o14896231130712|Republic United Methodist Church|39.9227|-97.8218|methodist|501 Pawnee Ave|Republic|KS|66964|(785) 361-2664|https://republicumc04.wixsite.com/republicumc
+o149565265280198|Clyde Christian Church|39.5924|-97.4000||209 N Grant St|Clyde|KS|66938
+o157029995214183|First Presbyterian Church|39.3792|-97.1243|presbyterian|602 Clarke St|Clay Center|KS|67432|(785) 632-2813
+o159432482662562|Lexington Berean Bible Church|39.3683|-97.0312|nondenom|210 W. 7th St|Lexington|NE|68850|(308) 324-3095
+o165454202064744|Baptist Church|39.5708|-97.6646|baptist|333 W 7th St|Concordia|KS|66901|(785) 243-3756|http://www.thebaptistchurchofconcordiaks.com/
+o168971977692487|Ccnaz|39.3687|-97.1216||730 Bridge St|Clay Center|KS|67432|(785) 630-9858|http://www.jcnaz.org/locations/clay-center
+o175579234987498|Hope Church Miltonvale|39.3481|-97.4527||102 W 3rd St|Miltonvale|KS|67466|(785) 413-0054
+o186349446285426|Idana Presbyterian Church|39.3591|-97.2654|presbyterian|214 Lincoln St|Clay Center|KS|67432||https://idanapresbyterian.com/
+o18714061721079|Living Hope Foursquare Church|39.5719|-97.6606|pentecostal|129 W 6th St|Concordia|KS|66901|(785) 243-2289|http://www.concordiafoursquare.com
+o187391746892105|4J Cowboy Church|39.5759|-97.6620||221 W 2nd St|Concordia|KS|66901|(785) 275-2392
+o190550781793358|American Lutheran Church|39.8195|-97.6314|lutheran|2304 M St|Belleville|KS|66935|(785) 527-5841|http://alc-sc-az.org
+o193197121179305|Sunset Spiritualist Church|39.1423|-97.5524||103 Hanes St|Minneapolis|KS|67467|(785) 488-3929
+o193659979447987|First Presbyterian Church|39.2762|-97.7656|presbyterian|307 N Main St|Delphos|KS|67436|(785) 523-4561|http://www.fpcjackson.org
+o195271820373915|Presbyterian Church|39.1222|-97.7057|presbyterian|102 E 2nd St|Minneapolis|KS|67467|(785) 392-2875|http://www.pcusa.org/
+o195879593977699|St. Paul's Lutheran Church|39.0104|-97.8807|lutheran|406 W 1st St|Tescott|KS|67484|(785) 283-4729|http://spldecatur.org
+o199430405386756|Antioch Baptist Church|39.1526|-97.8901|baptist||Minneapolis|KS|67467
+o200530021291719|Talmage Community Church|39.0264|-97.2573|nondenom|2970 Francis St|Talmage|KS|67482|(785) 388-2430
+o20398504236319|Immanuel Lutheran Church|39.6697|-97.2183|lutheran|712 Heritage Rd|Linn|KS|66953|(785) 348-5892|http://www.lcms.org/
+o20784515160599|Minneapolis United Methodist Church|39.1250|-97.7058|methodist|418 N Rock St|Minneapolis|KS|67467|(785) 392-6388|http://minneapolisfumc.com/
+o209539568607292|Our Savior's Lutheran Church|39.6971|-97.7753|lutheran|945 Highway K148|Scandia|KS|66966|(785) 335-2628|http://our-saviors.org
+o210178180021489|Washington Christian Church|39.8203|-97.0512||16 C St|Washington|KS|66968|(785) 325-3225|http://www.washingtonchristianchurch.org/
+o210726955529738|Community Church|39.5237|-97.9726|nondenom|3762 D Rd|Beloit|KS|67420|(785) 439-6474
+o21095098458987|First United Methodist Church|39.5982|-97.8626|methodist|503 Walnut St|Jamestown|KS|66948|(785) 439-6488|http://www.umc.org
+o212595831111841|Beverly Community Church|39.0156|-97.9738|nondenom|200 Agnes|Beverly|KS|67423|(785) 436-2273
+o22708157770812|St John's Lutheran Church|39.6114|-97.1060|lutheran|304 National Rd|Palmer|KS|66962|(785) 692-4228|http://stjohnpalmer.net/
+o228087633676057|St Augustine Catholic Church|39.8157|-97.0486|catholic|410 B St|Washington|KS|66968|(785) 325-3147|https://sites.google.com/site/washcountycatholics/home/worship
+o229769230579216|SS Peter & Paul|39.3771|-97.1211|catholic|730 Court St|Clay Center|KS|67432|(785) 632-5011|http://claycentercatholics.parishesonline.com/
+o230685359793983|Emmanuel Independent Baptist Church|39.3450|-97.1288|baptist|1557 Navajo Rd|Clay Center|KS|67432|(785) 632-5822|http://www.eibchurch.org
+o232310606545119|St Anthony's Catholic Church|39.3537|-97.4540|catholic|612 W 4th St|Miltonvale|KS|67466
+o234046372527531|First Baptist Church|39.3784|-97.1258|baptist|902 5th St|Clay Center|KS|67432|(785) 632-5474|http://www.youtube.com/@firstbaptistchurchclaycenterks
+o234663102111564|First Baptist Church|39.1225|-97.7036|baptist|213 E 2nd St|Minneapolis|KS|67467|(785) 392-2061|https://www.fbcminneapolisks.com/
+o23511886003254|Evangelical Covenant Church of Clay Center|39.3835|-97.1093||1330 15th St|Clay Center|KS|67432|(785) 632-5653|http://www.claycentercovenant.com/
+o236767387284267|Formoso Community Church|39.7789|-97.9944|nondenom|203 Balch St|Formoso|KS|66942|(785) 794-2490|https://vmchurches.org/c/formoso-community-church/
+o238182902825672|Bennington Bible Church|39.0397|-97.5931|nondenom|824 N Nelson St|Bennington|KS|67422|(785) 488-3783|http://www.benningtonbible.church/
+o242351378432805|Christian Church|39.3507|-97.4527||314 W 3rd St|Miltonvale|KS|67466|(785) 427-2661|http://www.miltonvaleks.com/
+o242721058922442|Our Lady of Perpetual Help Catholic Church|39.5728|-97.6552|catholic|307 E 5th St|Concordia|KS|66901|(785) 243-1099|http://olphconcordia.org/
+o243849859993962|Pathway Church|39.1307|-97.6997||845 Woodland Ave|Minneapolis|KS|67467
+o249920758254982|Courtland Covenant Church|39.7818|-97.8936||505 Republic St|Courtland|KS|66939|(785) 374-4370|http://www.covchurch.org
+o257521408514472|The Main St Tabernacle|39.8252|-97.6312||1610 M St|Belleville|KS|66935|(785) 527-8001|https://youtube.com/@brentkirkpatrick
+o261200684840748|Faith Baptist Church|39.5593|-97.6512|baptist|526 E 18th St|Concordia|KS|66901|(785) 243-3230|http://faithbaptist1971.weebly.com/
+o2633815441067|Trinity United Methodist Church|39.5694|-97.6578|methodist|128 E 8th St|Concordia|KS|66901|(785) 243-3049|http://www.umc.org
+o263585257230804|Miltonvale Wesleyan Church|39.3471|-97.4559|methodist|520 W Tootle Ave|Miltonvale|KS|67466|(785) 427-2497|https://www.miltonvalewesleyan.xyz/
+o265420796866813|Fellowship Christian Church|39.5713|-97.6649||614 Cedar St|Concordia|KS|66901|(785) 243-3449|http://www.fellowshipchristian.church/
+o269278331211767|The Branch|39.5910|-97.4014|||Clyde|KS|66938|(785) 446-2122
+o270985551391688|Central Christian Church|39.8187|-97.6278||2329 O St|Belleville|KS|66935|(785) 527-2066|https://www.facebook.com/CCCBKS
+o273968917465298|Wakefield United Methodist Church|39.2165|-97.0150|methodist|406 6th St|Wakefield|KS|67487|(785) 461-5599|http://www.umc.org
+o32162746968755|Concordia Lutheran Church|39.5697|-97.6546|lutheran|325 E 8th St|Concordia|KS|66901|(785) 243-2476|https://www.zionconcordia.church/
+o38977014068054|St Paul Lutheran Church|39.6826|-97.0850|lutheran|300 1st St|Linn|KS|66953|(785) 348-5345|http://stpaullutheranchurchannapolis.org
+o44811450938994|Good Shepherd Lutheran Church|39.8162|-97.0540|lutheran|200 W 4th St|Washington|KS|66968|(785) 325-2944|http://gslc.com/
+o5131217028748|Living Waters Family Church|39.7842|-97.8920||303 Centennial St|Courtland|KS|66939
+o56470195010370|Zion Evangelical Church|39.9091|-97.5391||404 Main St|Munden|KS|66959|(785) 987-5510|http://www.zionevangelicalchurch.org
+o63912990745146|Victory Faith Church|39.5717|-97.6506||607 E 6th|Concordia|KS|66901|(785) 243-3043|http://Victoryfaithconcordia.com/
+o65404805436630|Calvary Baptist Church|39.3801|-97.1155|baptist|1014 11th St|Clay Center|KS|67432|(785) 447-1134|http://calvarybaptistclaycenter.weebly.com/
+o65854215378313|Ammana Church|39.7975|-97.7830||418 Grant St|Scandia|KS|66966|(785) 335-2265
+o67212222081180|Huscher United Methodist Church|39.5245|-97.5842|methodist|1840 Oat Rd|Concordia|KS|66901|(785) 243-2569|http://www.umc.org
+o71023885235871|Concordia Wesleyan Church|39.5612|-97.6646|methodist|1603 Cedar St|Concordia|KS|66901|(785) 243-4071|http://concordiawesleyan.com/
+o74358092064191|New Beginnings Christian Fellowship|39.1323|-97.7043||203 E Tenth St|Minneapolis|KS|67467|(785) 392-2858|https://www.nationalbreastcancer.org
+o74615307056021|First Presbyterian Church|39.5706|-97.6627|presbyterian|233 W 7th St|Concordia|KS|66901|(785) 243-3785|http://first-pres.org
+o78553031878529|St Mary Parish|39.3600|-97.8373||301 E 1st St|Glasco|KS|67445|(785) 738-2851|http://www.salinadiocese.org/parishes/parishdetails.asp
+o81333430107322|Industry United Methodist Church|39.1334|-97.3141|methodist|411 1st Rd|Longford|KS|67458|(785) 388-2711
+o88449738908564|Lovewell Lake Church|39.8664|-97.9828||Lovewell State Park|Webber|KS|66970
+o9344716342401|Clay Center United Methodist Church|39.3791|-97.1271|methodist|921 5th St|Clay Center|KS|67432|(785) 632-3106|http://claycenterumc.org/
+o97863727745944|Tescott United Methodist Church|39.0118|-97.8797|methodist|201 N Minnesota Ave|Tescott|KS|67484|(785) 283-4489|http://www.umc.org
+o98929972974768|United Methodist Church|39.7976|-97.7854|methodist|418 Cloud St|Scandia|KS|66966|(785) 335-2612|http://www.umc.org/
 w1052865165|Swedesburg Church|39.4913|-97.1461|||Morganville|KS
 w1052866832|Bethany Church|39.0613|-97.1293|||Buckeye|KS
 w1052866834|Uniondale Church|39.2388|-97.0915|||Wakefield|KS
 w1052866836|Mizpah Church|39.2061|-97.1237||1429 6th Road|Wakefield|KS|67487
 w1073441355|Danish Church|39.6535|-97.8103|||Norway|KS
 w1073442914|Sharon Church|39.6317|-97.8380|||Jamestown|KS
-w1073718757|Ada Church|39.7123|-97.8667|||Norway|KS
-w1126138630|Saint Isidore Church|39.7984|-97.4549|||Cuba|KS
+w1073718757|Ada Church|39.7123|-97.8667|lutheran|444 Valley Rd|Norway|KS|66939|(785) 527-1071|http://peaceparishelca.org/Ada_Lutheran.html
+w1126138630|Saint Isidore Church|39.7984|-97.4549|catholic|603 Linden St|Cuba|KS|66940|(785) 527-5559
 w1162735131|Mount Liberty Church|39.2486|-97.4353|||Miltonvale|KS
-w1167125249|Hall Church|39.2398|-97.6311|||Minneapolis|KS
+w1167125249|Hall Church|39.2398|-97.6311|methodist|1937 N 160th Rd|Minneapolis|KS|67436|(785) 523-4665
 w1222872496|Bethany Chapel|39.2494|-97.2402|||Clay Center|KS
-w1387403106|St Paul Lutheran Church|39.3779|-97.1189|lutheran|816 9th Street|Clay Center|KS|67432
+w1387403106|St Paul Lutheran Church|39.3779|-97.1189|lutheran|816 9th Street|Clay Center|KS|67432|(785) 632-5301|http://www.claycenterlutheran.com/
 w1482016995|Saint Lukes Church|39.6392|-97.9322|||Jamestown|KS
-w1491868243|Saint Paul's Episcopal Church|39.3797|-97.1243|episcopal|1010 6th Street|Clay Center|KS|67432
-w1492433184|United Church of Bennington|39.0325|-97.5933|methodist|222 North Nelson Street|Bennington|KS|67422
-w167952037|Bethlehem Lutheran Church|39.7113|-97.0028|lutheran||Greenleaf|KS
-w228137310|Saint John the Baptist Catholic Church|39.5929|-97.4070|catholic||Clyde|KS
+w1491868243|Saint Paul's Episcopal Church|39.3797|-97.1243|episcopal|1010 6th Street|Clay Center|KS|67432|(785) 632-3200|https://www.episcopalclaycenter.org/
+w1492433184|United Church of Bennington|39.0325|-97.5933|methodist|222 North Nelson Street|Bennington|KS|67422|(785) 488-3772|https://ucbennington.wix.com/home
+w167952037|Bethlehem Lutheran Church|39.7113|-97.0028|lutheran|2054 10th Rd|Greenleaf|KS|66943|(785) 747-2407|https://www.hopeunitedparish.com
+w228137310|Saint John the Baptist Catholic Church|39.5929|-97.4070|catholic|212 N High St|Clyde|KS|66938|(785) 446-3474|http://www.cliftonclydecatholic.com/
 w228137312|Summit Church|39.4811|-97.8628|||Asherville|KS
-w228171193|Faith United Presbyterian|39.5706|-97.2850|presbyterian||Clifton|KS
-w228171199|Saint Marys|39.5704|-97.2801|catholic||Clifton|KS
-w468907807|United Methodist Church|39.8212|-97.6307|methodist||Belleville|KS
-w468907808|First Baptist Church|39.8221|-97.6345|baptist||Belleville|KS
-w468907809|Belleville Wesleyan Church|39.8150|-97.6342|presbyterian||Belleville|KS
+w228171193|Faith United Presbyterian|39.5706|-97.2850|presbyterian|200 West St|Clifton|KS|66937|(785) 455-3482
+w228171199|Saint Marys|39.5704|-97.2801|catholic|213 Clifton St|Clifton|KS|66937|(785) 446-3474|http://www.cliftonclydecatholic.com/
+w468907807|United Methodist Church|39.8212|-97.6307|methodist|2013 M St|Belleville|KS|66935|(785) 527-5608|http://www.bellevillefumc.com/
+w468907808|First Baptist Church|39.8221|-97.6345|baptist|1847 I St|Belleville|KS|66935|(785) 527-2511|http://excitement.org
+w468907809|Belleville Wesleyan Church|39.8150|-97.6342|presbyterian|909 Wesleyan Dr|Belleville|KS|66935|(785) 527-5509|http://www.bellevillewesleyan.church/
 w470079361|United Presbyterian Church|39.8243|-97.6290|presbyterian||Belleville|KS
-w470079362|Crossroads Assembly of God|39.8247|-97.6266|pentecostal||Belleville|KS
-w470079363|St. Edwards Catholic Church|39.8233|-97.6258|catholic||Belleville|KS
+w470079362|Crossroads Assembly of God|39.8247|-97.6266|pentecostal|1702 Q St|Belleville|KS|66935|(785) 527-2780|http://www.ag.org/
+w470079363|St. Edwards Catholic Church|39.8233|-97.6258|catholic|1827 Q St|Belleville|KS|66935|(785) 527-5559|http://repcocatholic.com/
 w557003449|Bethel Church|39.3507|-97.7032|||Delphos|KS
 w570428104|Christian Church|39.5924|-97.3999|||Clyde|KS
 w886038550|Hebron Reformed Presbyterian Church|39.3834|-97.1113|reformed|1328 Goodin Drive|Clay Center|KS|67432|(785) 632-5861|https://claycenterreformed.org/|Su 10:45, 18:00

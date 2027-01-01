@@ -1,27 +1,64 @@
 n356817889|Trinity Lutheran Church|33.5839|-99.2612|lutheran||Seymour|TX
 n356817899|New Covenant Church|33.5868|-99.2615|||Seymour|TX
-n356829770|First Baptist Church|33.1657|-99.7376|baptist||Haskell|TX
-n356829774|Greater Independent Baptist Church|33.1595|-99.7318|baptist||Haskell|TX
-n356829776|Church of Christ|33.1604|-99.7340|churchofchrist||Haskell|TX
-n356829778|Church of God|33.1576|-99.7368|pentecostal||Haskell|TX
+n356829770|First Baptist Church|33.1657|-99.7376|baptist||Haskell|TX||(940) 864-2581|http://www.fbchaskell.com/
+n356829774|Greater Independent Baptist Church|33.1595|-99.7318|baptist|301 N Ave C|Haskell|TX|79521|(940) 863-4405|http://www.greaterindependentbaptist.com
+n356829776|Church of Christ|33.1604|-99.7340|churchofchrist|510 N Ave E|Haskell|TX|79521|(940) 864-3101|http://haskellchurchofchrist.org
+n356829778|Church of God|33.1576|-99.7368|pentecostal|9 Avenue E|Haskell|TX|79521|(806) 787-2414|http://godlovesyouministries.com/
 n356829780|First Presbyterian Church|33.1584|-99.7340|presbyterian||Haskell|TX
-n356834613|Church of Christ|33.4173|-99.8148|churchofchrist||Knox City|TX
+n356834613|Church of Christ|33.4173|-99.8148|churchofchrist|507 SE 2nd St|Knox City|TX|79529|(940) 657-3331|http://www.church-of-christ.org
 n5768043513|First Baptist Church|33.5892|-99.2662|baptist||Seymour|TX
-w1036498607|First United Methodist Church of Seymour|33.5950|-99.2785|methodist|1025 West California Street|Seymour|TX|76380
-w1054810158|First United Methodist Church|33.1811|-99.1785|methodist||Throckmorton|TX
-w1055378025|First Baptist Church|33.1807|-99.1778|baptist||Throckmorton|TX
+o100136977310415|East Side Baptist Church|33.1572|-99.7221|baptist|600 N 1st St|Haskell|TX|79521|(940) 864-2738|http://www.esbchaskell.org/
+o104368548255291|First Baptist Church of Woodson, TX|33.0186|-99.0526|baptist|200 E Oak St|Woodson|TX|76491|(940) 345-6673
+o107649500691832|First United Methodist Church|33.1589|-99.7353|methodist|201 N Ave F|Haskell|TX|79521|(940) 864-3202|http://www.umc.org
+o110537236617081|First Baptist Church|33.4477|-99.6269|baptist|220 S 5th Ave|Munday|TX|76371|(940) 422-4559|http://www.firstbaptistmunday.com/
+o121312655795384|First Baptist Church|33.9956|-99.7246|baptist|1122 N Main St|Crowell|TX|79227|(940) 684-1623|http://www.fbccrowell.org/
+o123771280814549|First United Methodist Church|33.4173|-99.8147|methodist|406 SE 2nd St|Knox City|TX|79529|(940) 658-3517|http://www.umc.org
+o133152506147555|Throckmorton Church of Christ|33.1819|-99.1771|churchofchrist|230 N Minter Ave St|Throckmorton|TX|76483|(940) 849-9881
+o137350485125045|First Baptist Church|33.3136|-99.8561|baptist|500 Main St|Rochester|TX|79544|(940) 743-3520|https://fbcrochestertx.wordpress.com/
+o137579622573263|Paint Creek Baptist Church|33.0625|-99.6707|baptist|4520 FM600|Haskell|TX|79521|(940) 864-3358
+o138319278028467|Church of Christ|33.4510|-99.6255|churchofchrist|330 N 3rd Ave|Munday|TX|76371|(940) 422-4731|https://www.sunset.bible/sunset-digital-library
+o140557424095092|First Christian Church|33.5913|-99.2592|disciples|401 N East St|Seymour|TX|76380|(940) 889-3282
+o166193073127328|Harvest Christian Fellowship|33.5894|-99.2605||211 N Main St|Seymour|TX|76380|(940) 889-3399|http://www.harvestseymour.com/
+o169927476347760|Faith Lutheran Church|33.0771|-99.9575|lutheran|2308 TX-283|Rule|TX|79548|(940) 997-2580|http://www.flcsl.org
+o175531666569112|Crowell United Methodist Church|33.9869|-99.7248|methodist|324 N Main St|Crowell|TX|79227|(940) 684-1585|https://tithe.ly/give
+o176790291735693|First Baptist Church Weinert|33.3206|-99.6733|baptist|100 E McConnell|Weinert|TX|76388|(940) 673-8310|http://www.fbcgraham.com
+o192214712326801|First Baptist Church|33.3792|-99.8439|baptist|904 Grand Central Ave|Obrien|TX|79539|(940) 658-3553|http://www.firstb.org
+o205538475374923|Liberty Community Church of God in Christ|33.4203|-99.8205|pentecostal|302 N Aspen Ave|Knox City|TX|79529|(940) 657-5569|https://www.knoxcountynewsonline.com
+o207354785715657|Believers Chapel of Knox Prairie|33.4476|-99.6564||12444 TX-222 W|Munday|TX|76371|(940) 422-4885|https://www.youtube.com/channel/UC6CzQKwTk0fzw34pjrbrlWA
+o208494020674170|East Side Baptist Church Parsonage|33.1574|-99.7148|baptist|107 Ave J E|Haskell|TX|79521|(940) 864-3659
+o218429928311430|Christian Center of Throckmorton|33.1884|-99.1768||704 N Minter Ave|Throckmorton|TX|76483|(940) 849-0191
+o236206186858747|Trinity Lutheran Church|33.1595|-99.7137|lutheran|7630 US-380|Haskell|TX|79521|(940) 864-2670|http://www.trinitystpete.homestead.com
+o253651593759485|Cornerstone Haskell|33.1586|-99.7472||1600 N 1st St|Haskell|TX|79521|(940) 864-5557|http://www.cornerstonehaskell.com/
+o257340180461696|Abundant Life Christian Fellowship|33.4183|-99.8159||308 E Main St|Knox City|TX|79529|(940) 658-3384
+o258287002740856|Calvary Baptist Church|33.5857|-99.2563|baptist|500 E Miller St|Seymour|TX|76380|(940) 888-2566|http://www.calvarybaptistseymour.org/
+o268030698705291|First Baptist Church|33.4167|-99.8193|baptist|200 S Central Ave|Knox City|TX|79529|(940) 657-3141|https://www.firstenergycorp.com/fehome.html
+o271484188889144|Amazing Grace|33.9828|-99.5370||302 S Main St|Truscott|TX|79227|(940) 782-9842
+o271784455699404|First Christian Church|33.1584|-99.7353|disciples|107 N Ave F|Haskell|TX|79521|(940) 864-3550|http://church-of-christ.org
+o278965011085317|New Life Assembly of God|33.1719|-99.1778|pentecostal|511 S Minter Ave|Throckmorton|TX|76483|(940) 849-0461|http://www.ag.org
+o279740902491528|Faith Chapel Church - Rochester Tx-|33.2941|-99.8523||Hwy 6|Rochester|TX|79544
+o280605733490615|First United Methodist Church|33.4487|-99.6286|methodist|630 W Main St|Munday|TX|76371|(940) 422-5144|https://youtube.com/@fmcmunday
+o29486634325584|First Presbyterian Church|33.5919|-99.2644|presbyterian|413 N Cedar St|Seymour|TX|76380|(940) 889-3643|http://forministry.com/76380fpc
+o40338924028074|First Baptist Church|33.4690|-99.5220|baptist|208 N 3rd St|Goree|TX|76363|(940) 422-5265
+o57834340566943|First Assembly of God Parsonage|33.1709|-99.7340|pentecostal|1501 Avenue E E|Haskell|TX|79521|(940) 864-2189|http://www.ag.org
+o62134451615629|Baylor county cowboy church|33.5961|-99.3020||902 US-82|Seymour|TX|76380
+o79276603420111|Trinity Baptist Church|33.1557|-99.7329|baptist|114 S Ave D|Haskell|TX|79521|(940) 864-5774|http://tbcnj.org
+o90114528074979|Weinert Foursquare Church|33.3239|-99.6742|pentecostal|200 W Guthrie|Weinert|TX|76388
+o98154157925038|Abundant Life Chapel|33.9839|-99.7185||609 E Commerce St|Crowell|TX|79227
+w1036498607|First United Methodist Church of Seymour|33.5950|-99.2785|methodist|1025 West California Street|Seymour|TX|76380|(940) 889-2425|http://www.fumcseymour.org
+w1054810158|First United Methodist Church|33.1811|-99.1785|methodist|220 N Reynolds Ave|Throckmorton|TX|76483|(940) 849-5491
+w1055378025|First Baptist Church|33.1807|-99.1778|baptist|211 N Minter Ave|Throckmorton|TX|76483|(940) 849-4231|http://home.valornet.com/throckmortonfbc
 w116574302|Vera Methodist Church|33.6332|-99.5588|methodist||Goree|TX
 w136001233|Gillespie Church|33.4214|-99.7246|||Knox City|TX
-w1511155962|Saint George Catholic Church|33.1715|-99.7388|catholic|901 North 16th Street|Haskell|TX|79521|(940) 864-3171
+w1511155962|Saint George Catholic Church|33.1715|-99.7388|catholic|901 North 16th Street|Haskell|TX|79521|(940) 864-3171|https://catholiclubbock.org/Parishes/HaskellSaintGeorge.html
 w1595453750|Santa Rosa Catholic Church|33.4200|-99.8107|catholic|210 North Avenue G|Knox City|TX|79529|(940) 658-5062|https://www.shojcc.org/
 w1597725912|Saint Joseph Catholic Church|33.5306|-99.6520|catholic|10180 County Road 6010|Rhineland|TX|76371|(940) 422-4270|http://www.stjosephrhineland.org/
 w734239584|Sacred Heart Catholic Church|33.5892|-99.2646|catholic|201 North Cedar Street|Seymour|TX|76380|(940) 889-5252|http://sacredheartseymour.org/
-w747957470|Church of Christ|33.5925|-99.2594|churchofchrist|500 North East Street|Seymour|TX|76380
-w747957471|First Baptist Church|33.5917|-99.2613|baptist|420 North Washington Street|Seymour|TX|76380
-w903398128|Saint Joseph Catholic Church|33.9945|-99.7253|catholic||Crowell|TX|79227|(940) 552-2895|https://holyfamilyccvernon.org/st-joseph-crowell
+w747957470|Church of Christ|33.5925|-99.2594|churchofchrist|500 North East Street|Seymour|TX|76380|(940) 888-3413
+w747957471|First Baptist Church|33.5917|-99.2613|baptist|420 North Washington Street|Seymour|TX|76380|(940) 889-3184|http://www.fbcseymour.com/
+w903398128|Saint Joseph Catholic Church|33.9945|-99.7253|catholic|1103 N Main St|Crowell|TX|79227|(940) 552-2895|https://holyfamilyccvernon.org/st-joseph-crowell
 w915924536|Benjamin United Methodist Church|33.5844|-99.7896|methodist|332 East Hays Street|Benjamin|TX|79505
-w916528848|Church Of Christ|33.1808|-99.8936|churchofchrist||Rule|TX
-w916528849|First Baptist Church|33.1794|-99.8935|baptist||Rule|TX
+w916528848|Church Of Christ|33.1808|-99.8936|churchofchrist|811 Union Ave|Rule|TX|79547|(940) 997-2141|http://www.church-of-christ.org
+w916528849|First Baptist Church|33.1794|-99.8935|baptist|1001 Union Ave|Rule|TX|79547|(940) 997-2321|http://www.dmbassociation.org
 w916528850|Primitive Baptist Church|33.1818|-99.8871|baptist||Rule|TX
 w916528851|Primera Iglesia Bautista Alfa y Omega|33.1845|-99.8880|baptist||Rule|TX||||||es
 w916528852|West Bethel Baptist Church|33.1866|-99.8949|baptist||Rule|TX

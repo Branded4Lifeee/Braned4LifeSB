@@ -1,34 +1,83 @@
 n13796968291|Needles Seventh-day Adventist Church|34.8288|-114.6122|adventist||Needles|CA
-n13849114868|St. John's Episcopal Church|34.8363|-114.6239|episcopal||Needles|CA
-n358841123|Assembly of God Church|34.8375|-114.6031|pentecostal||Needles|CA
-n358841129|Christian Church of Needles|34.8331|-114.6200|||Needles|CA
+n13849114868|St. John's Episcopal Church|34.8363|-114.6239|episcopal|2020 J St|Needles|CA|92363|(760) 326-3522|http://www.episcopalchurch.org/parish/st-john-evangelist-episcopal-church-needles-ca
+n358841123|Assembly of God Church|34.8375|-114.6031|pentecostal|601 W Broadway St|Needles|CA|92363|(760) 326-2751
+n358841129|Christian Church of Needles|34.8331|-114.6200||1409 Balboa St|Needles|CA|92363|(760) 326-2781|http://www.needleschristianchurch.org/
 n358841130|Church of Christ|34.8474|-114.6149|churchofchrist|417 Market Street|Needles|CA|92363|(760) 326-2441
 n358841141|Faith Chapel Church of God|34.8406|-114.6142|pentecostal|1510 Highland Avenue|Needles|CA|92363|(760) 590-1262
 n358841145|First Southern Baptist Church|34.8371|-114.6079|baptist||Needles|CA
-n358841153|Grace Lutheran Church|34.8395|-114.6153|lutheran||Needles|CA
-n358841174|Saint Anns Catholic Church|34.8376|-114.6047|catholic||Needles|CA
+n358841153|Grace Lutheran Church|34.8395|-114.6153|lutheran|1605 Washington St|Needles|CA|92363|(760) 326-3128|https://www.gracelutheran.us/
+n358841174|Saint Anns Catholic Church|34.8376|-114.6047|catholic|218 D St|Needles|CA|92363|(760) 326-2721|http://www.saintanncatholicchurch.catholicweb.com
 n358841180|Seventh Day Adventist Church|34.8344|-114.6066|adventist||Needles|CA
 n359246371|Harvest Mission|34.0906|-114.3897|||Big River|AZ
-n4740300069|Lake Havasu Church of Christ|34.5176|-114.3503|churchofchrist|2001 North Palo Verde Boulevard|Lake Havasu City|AZ
+n4740300069|Lake Havasu Church of Christ|34.5176|-114.3503|churchofchrist|2001 North Palo Verde Boulevard|Lake Havasu City|AZ|86404|(928) 855-7952|http://lakehavasucitycoc.com/
 n4744458510|Come as You Are Church|34.9854|-114.5973|||Fort Mohave|AZ
-n8236168716|First Baptist Church|34.1423|-114.2915|baptist||Parker|AZ
-w1027114696|Calvary Church of Needles|34.8361|-114.6188||1800 J Street|Needles|CA|92363|(760) 326-2904
+n8236168716|First Baptist Church|34.1423|-114.2915|baptist|1312 16th St|Parker|AZ|85344|(928) 669-8468|http://fbcparkeraz.com/
+o10029426988115|Set Free Church of Needles|34.8370|-114.6078||404 F St|Needles|CA|92363|(760) 877-3940|http://www.setfreeneedles.com/
+o107913955832615|Christ Alive Worship Center|34.5108|-114.3253||2644 Kiowa Blvd N|Lake Havasu City|AZ|86403|(928) 855-9505
+o133070279832766|Stonebridge Christian Fellowship|34.4654|-114.3016||2700 Jamaica Blvd S|Lake Havasu City|AZ|86406|(928) 855-4818|http://ag.org
+o135765851070196|Parker Nazarene Church|34.1361|-114.2984|nazarene||Parker|AZ||(928) 662-4718
+o136633772377552|Riverlife Christian Church|34.8833|-114.6381||4170 Needles Hwy|Needles|CA|92363||https://riverlifechristianchurch.com/
+o140842072864006|Light in The Desert Southern Baptist Church|34.8709|-114.1505|baptist|12320 S. 3rd Street|Yucca|AZ|86438|(928) 377-1016|http://churchofyucca.com/
+o141085728465144|Calvary Chapel Mohave|34.8512|-114.5936|nondenom|1620 E Plantation Rd|Mohave Valley|AZ|86440|(928) 788-3337|http://www.calvarychapel.com
+o148314271284318|Lamb of God Lutheran Church|34.4585|-114.2966|lutheran|2791 Inca Dr|Lake Havasu City|AZ|86406|(928) 854-7170|http://lambofgodlhcaz.org/
+o159274022273997|Calvary Baptist Church|34.4592|-114.2595|baptist|1605 McCulloch Blvd S|Lake Havasu City|AZ|86406|(928) 855-6533|http://www.calvarylhc.com
+o164998516300063|Calvary - Parker Campus|34.1423|-114.2915||1312 W 16th St|Parker|AZ|85344|(928) 575-8050|http://calvaryaz.com/
+o166517069753376|Havasu Alliance Church|34.4912|-114.3298||510 Acoma Blvd N|Lake Havasu City|AZ|86403|(928) 680-0872|http://www.havasualliancechurch.com
+o167523109098292|Havasu Bible Fellowship|34.5420|-114.3669|nondenom|3735 London Bridge Rd|Lake Havasu City|AZ|86404|(928) 764-0122
+o168285407103084|Grace Episcopal Church|34.4745|-114.3176|episcopal|111 Bunker Dr|Lake Havasu City|AZ|86403|(928) 855-2525|http://www.grace-episcopal.net/
+o168458878765223|Oasis Fellowship Church|34.7843|-114.4811||12812 Oatman-Topock Hwy|Topock|AZ|86436|(719) 240-4907
+o176866053427576|Living Word Family Church|34.4960|-114.3445||1890 W Acoma Blvd|Lake Havasu City|AZ|86403|(928) 855-2272|http://www.havasulivingword.org/
+o176968414116421|Golden Shores Community Baptist Church|34.7881|-114.4802|baptist|5084 Cibola Dr|Topock|AZ|86436|(928) 768-2515|http://www.gscbc.net/
+o185908917317233|Greek Orthodox Church of Lake Havasu|34.4747|-114.3249|orthodox|2164 McCulloch Blvd N Unit B2|Lake Havasu City|AZ|86403|(480) 991-3009|http://www.lakehavasuorthodoxchurch.org/
+o187251293634522|First Southern Baptist Church|34.9118|-114.5996|baptist|1421 E Commercial St|Mohave Valley|AZ|86440|(928) 519-2977|https://www.kingmanfirstsbc.com
+o194366689380702|City on a Hill|34.5053|-114.3402||2091 Sandwood Dr|Lake Havasu City|AZ|86403|(928) 855-4354|http://www.CityOnAHillaz.org/
+o195689637316117|Mohave Valley United Methodist|34.9829|-114.5947|methodist|1593 E Lipan Blvd|Fort Mohave|AZ|86426|(928) 768-3092
+o197452097159406|Mount Olive Lutheran Church|34.4964|-114.3327|lutheran|2170 Havasupai Blvd|Lake Havasu City|AZ|86403|(928) 855-2299|http://www.mtolc.com/
+o207959302102489|Saint Michael's United Methodist Church|34.4729|-114.2976|methodist|2895 Jamaica Blvd S|Lake Havasu City|AZ|86406|(928) 855-0323|http://tinyurl.com/stMikesSpringBoard
+o213164613484550|Christian Joy Church of the Nazarene|34.9965|-114.5912|nazarene|1746 Joy Ln|Fort Mohave|AZ|86426|(928) 235-8092|http://www.christianjoychurch.com/
+o219185608642910|Harvest Bible Church|34.9571|-114.5973|nondenom|6870 AZ-95|Mohave Valley|AZ|86440|(928) 788-2225|http://www.hbcaz.org/
+o224022339102478|Abundant Grace Assembly of God|34.4966|-114.2874|pentecostal|3516 McCulloch Blvd N|Lake Havasu City|AZ|86406|(928) 855-3689|https://myag.church/
+o228725623282961|Hilltop Community Church|34.4912|-114.2962|nondenom|3180 McCulloch Blvd N|Lake Havasu City|AZ|86403|(928) 855-2404|https://linktr.ee/Hilltoplhc
+o232820110867480|Christ Chapel|34.4769|-114.2807|presbyterian|3450 Chemehuevi Blvd|Lake Havasu City|AZ|86406|(928) 855-7230|http://www.christchapelhavasu.com/
+o241250574618422|Victory Chapel|34.4786|-114.3411||1711 Mesquite Ave|Lake Havasu City|AZ|86403|(928) 412-3390|https://www.victorychapelcg.com
+o242156611531920|River Church|34.1973|-114.2220||9098 Riverside Dr|Parker|AZ|85344|(928) 667-3891|http://www.riverchurchparker.com/
+o248232432331812|Lake Havasu City Seventh-day Adventist Church|34.4740|-114.2905|adventist|3130 Chemehuevi Blvd|Lake Havasu City|AZ|86406|(928) 846-5092|http://lakehavasu.adventistfaith.org/
+o254034423461205|Calvary Chapel|34.4965|-114.3450|nondenom|1881 Acoma Blvd. West|Lake Havasu City|AZ|86403|(928) 680-6808|http://www.cchavasu.com
+o255790419916645|The Sanctuary of Western Arizona|34.4628|-114.2703|pentecostal|3422 Oro Grande Blvd|Lake Havasu City|AZ|86406|(928) 453-5555|https://linktr.ee/thesanctuarywaz
+o272456716410667|New Life Church|34.8948|-114.5715||2214 Laguna Dr|Mohave Valley|AZ|86440|(928) 788-1772
+o27323254526867|Mohave Valley RiverPointe Church|34.9117|-114.5996||1421 E Commercial St|Mohave Valley|AZ|86440|(928) 768-4490|http://riverpointesbc.org/index.html
+o279461060966943|Oro Grande Church of Christ|34.4658|-114.2697|churchofchrist|3439 Oro Grande Blvd|Lake Havasu City|AZ|86406|(928) 680-0202
+o28305083610756|Lake Havasu Church of the Nazarene|34.4972|-114.3160|nazarene|2700 Rainbow Ave N|Lake Havasu City|AZ|86403|(928) 855-4868|http://www.lhnazarene.org/
+o46654283320934|Bridge Church Lake Havasu|34.4780|-114.3257||113 Acoma Blvd N|Lake Havasu City|AZ|86403|(928) 302-3000|http://www.Covenantlakehavasu.org/
+o52276568564528|Mohave Valley Assembly of God|34.8623|-114.5792|pentecostal|2020 Regents Rd|Mohave Valley|AZ|86440|(928) 768-3000|http://www.ag.org
+o57853966603523|Praise Fellowship Foursquare|34.4952|-114.2887|pentecostal|3430 McCulloch Blvd N|Lake Havasu City|AZ|86406|(928) 453-1515
+o60029900572512|Big River Baptist Church|34.1259|-114.3712|baptist|7144 Rio Mesa Dr|Earp|CA|92242|(760) 665-9111|https://www.sbc.net/
+o72845365202007|Southwest Baptist Church|34.5067|-114.3397|baptist|2150 N Kiowa Blvd #102b|Lake Havasu City|AZ|86403|(928) 505-8532|http://www.southwestbaptisthavasu.org/
+o78225195996305|Christ Alive Apostolic Worship Center|34.1516|-114.2904|pentecostal|820 California Ave|Parker|AZ|85344
+o79933089019499|Bethany Bible Church|34.5087|-114.3507|nondenom|1200 Park Terrace Ave|Lake Havasu City|AZ|86404|(928) 855-2661|http://www.bethanyhavasu.org/
+o88502122302673|Restoration Hope Church|34.4952|-114.2887||3430 McCulloch Blvd N|Lake Havasu City|AZ|86406|(928) 302-3264|https://www.restorationhopechurch.us
+o89561674552489|Inspire the Church|34.4737|-114.3236||2139 Swanson Ave|Lake Havasu City|AZ|86403|(928) 846-4649|http://inspirethechurch.com
+o91270243419951|Redemption Hill Calvary Chapel|34.5116|-114.3152|nondenom|2925 Kiowa Blvd N|Lake Havasu City|AZ|86404|(928) 680-6808|http://www.cchavasu.com/
+o92492952706079|Needles United Methodist Fellowship|34.8422|-114.6137|methodist|1524 4th St|Needles|CA|92363|(928) 575-6949|http://www.needlesunitedmethodist.org/
+o93848145346268|Parker Nazarene Church|34.0865|-114.3425|nazarene||Parker|AZ
+o93912836209|Parker Valley United Presbyterian Church|34.1294|-114.3088|presbyterian|26666 Mohave Rd|Parker|AZ|85344||http://www.akvisit.com
+w1027114696|Calvary Church of Needles|34.8361|-114.6188||1800 J Street|Needles|CA|92363|(760) 326-2904|https://calvaryneedles.org/
 w1209616157|Our Lady of the Lake Catholic Church|34.4699|-114.3280|catholic||Lake Havasu City|AZ|||https://ourladyofthelakeromancatholic.org/
 w1228228633|Parker Comunity Light House Church|34.1476|-114.2801|||Parker|AZ
-w1228237032|Apostolic Church|34.1507|-114.2809|pentecostal||Parker|AZ
-w1228242803|Lilly of the Valley Chruch|34.1539|-114.2852|||Parker|AZ
-w1228847700|Grace Assembaly of God|34.1394|-114.2897|||Parker|AZ
-w1228873227|Parker Methodist church|34.1436|-114.2947|methodist||Parker|AZ
-w1229456963|Parker church of Christ|34.1510|-114.2930|churchofchrist||Parker|AZ|||||w
-w1229677590|Parker Pentecostal Church|34.1556|-114.2983|pentecostal||Parker|AZ
-w1230587374|Messiah Luthren Church|34.1499|-114.2955|lutheran||Parker|AZ
+w1228237032|Apostolic Church|34.1507|-114.2809|pentecostal|1221 S Desert Ave|Parker|AZ|85344|(928) 388-4775|http://Www.parkerapostolicchurch.com/
+w1228242803|Lilly of the Valley Chruch|34.1539|-114.2852|pentecostal|812 S Eagle Ave|Parker|AZ|85344|(928) 669-2919|http://lilyofthevalleycogic.net
+w1228847700|Grace Assembaly of God|34.1394|-114.2897|pentecostal|1821 S Navajo Ave|Parker|AZ|85344|(928) 669-8465|http://www.grace-assembly.com/
+w1228873227|Parker Methodist church|34.1436|-114.2947|methodist|1300 Ocotillo Ave|Parker|AZ|85344|(928) 669-8193|http://www.parkeraz-umc.com/
+w1229456963|Parker church of Christ|34.1510|-114.2930|churchofchrist|800 S Kofa Ave|Parker|AZ|85344|(928) 669-2132|http://www.church-of-christ.org||w
+w1229677590|Parker Pentecostal Church|34.1556|-114.2983|pentecostal|217 S Mohave Ave|Parker|AZ|85344|(928) 482-2238|https://parkerpentecostalchurch.com
+w1230587374|Messiah Luthren Church|34.1499|-114.2955|lutheran|800 S Mohave Ave|Parker|AZ|85344|(928) 669-8964
 w1513405537|Under Coast Church of God in Christ|34.8474|-114.6135|pentecostal|318 Market Street|Needles|CA|92363
-w638959592|Calvary Chapel of Parker|34.1472|-114.2976|nondenom||Parker|AZ
-w638961731|Sacred Heart Catholic Church|34.1488|-114.2893|catholic||Parker|AZ
+w638959592|Calvary Chapel of Parker|34.1472|-114.2976|nondenom|1512 W Agency Ave|Parker|AZ|85344|(928) 916-9955|http://www.calvarychapel.com
+w638961731|Sacred Heart Catholic Church|34.1488|-114.2893|catholic|1101 S Joshua Ave|Parker|AZ|85344|(928) 669-2502|http://www.sacredheartparker.org/
 w638961732|The Upper Romm Church|34.1497|-114.2872|||Parker|AZ
-w877384408|Lake Havasu Baptist Church|34.5177|-114.3462|baptist||Lake Havasu City|AZ
-w877983090|Calvary Baptist Church - Sweetwater Campus|34.4562|-114.2838|baptist||Lake Havasu City|AZ
-w878006585|Lakeview Community Church|34.4968|-114.3501|nondenom||Lake Havasu City|AZ
-w879379712|Our Saviour Lutheran Church|34.4576|-114.2849|lutheran||Lake Havasu City|AZ
-w879394661|Havasu Christian Church|34.4646|-114.3297|||Lake Havasu City|AZ
-w886864280|New Hope Calvary Chrurch|34.5421|-114.3668|||Desert Hills|AZ
+w877384408|Lake Havasu Baptist Church|34.5177|-114.3462|baptist|2101 Palo Verde Blvd N|Lake Havasu City|AZ|86404|(928) 855-3154|https://www.lakehavasubaptistchurch.com
+w877983090|Calvary Baptist Church - Sweetwater Campus|34.4562|-114.2838|baptist|3100 Sweetwater Ave|Lake Havasu City|AZ|86406|(928) 855-6533|http://calvarylhc.com/
+w878006585|Lakeview Community Church|34.4968|-114.3501|nondenom|1699 W Acoma Blvd|Lake Havasu City|AZ|86403|(928) 855-1942|http://lvcc.net/
+w879379712|Our Saviour Lutheran Church|34.4576|-114.2849|lutheran|3163 Maricopa Ave|Lake Havasu City|AZ|86406|(928) 855-8811|http://www.havasulutherans.org/
+w879394661|Havasu Christian Church|34.4646|-114.3297||341 Mulberry Ave|Lake Havasu City|AZ|86403|(928) 855-2590|http://havasuchristian.org/
+w886864280|New Hope Calvary Chrurch|34.5421|-114.3668|baptist|3735 London Bridge Rd|Desert Hills|AZ|86404|(928) 855-6533|http://CalvaryAZ.com/

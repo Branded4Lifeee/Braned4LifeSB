@@ -1,65 +1,195 @@
 n10715826468|Iglesia Sagrados Corazones|27.4816|-99.5092|||Nuevo Laredo|TX||+52 867 714 8020|http://www.sagradoscorazones.mx/|||es
 n356750168|Mission Dolores a Vista|27.2139|-99.4331|||Nuevo Laredo|TX
-n356841490|Lighthouse Assembly of God Church|27.5311|-99.5042|pentecostal||Laredo|TX
+n356841490|Lighthouse Assembly of God Church|27.5311|-99.5042|pentecostal|3508 San Bernardo Ave|Laredo|TX|78041|(956) 718-2464
 n356841496|Iglesia Bautista - Loma Alta Church|27.5222|-99.4903|baptist||Laredo|TX||||||es
 n356841504|Iglesia Bautista - Nueva Vida Church|27.5292|-99.4562|baptist||Laredo|TX||||||es
 n356841513|Iglesia Bautista - Nuevo Nacimiento Church|27.5256|-99.5092|baptist||Laredo|TX||||||es
 n356841517|Iglesia Bautista Hispana de Mines Road Church|27.5906|-99.5162|baptist||Laredo|TX||||||es
-n356841521|Primera Iglesia Bautista Church|27.5109|-99.5042|baptist||Laredo|TX||||||es
-n356841527|Church of Christ|27.5150|-99.4684|churchofchrist||Laredo|TX
-n356841529|Episcopal Christ Church|27.5139|-99.4734|episcopal||Laredo|TX
-n356841533|El Mesias United Methodist Church|27.5070|-99.4856|methodist||Laredo|TX
+n356841521|Primera Iglesia Bautista Church|27.5109|-99.5042|baptist|1320 San Bernardo Ave|Laredo|TX|78040|(956) 723-9475|http://www.primeralaredo.com/|||es
+n356841527|Church of Christ|27.5150|-99.4684|churchofchrist|2107 N Arkansas Ave|Laredo|TX|78043|(956) 727-7764|http://cwclaredo.com
+n356841529|Episcopal Christ Church|27.5139|-99.4734|episcopal|2320 Lane St|Laredo|TX|78043|(956) 242-0448|http://www.christchurchlaredo.org/
+n356841533|El Mesias United Methodist Church|27.5070|-99.4856|methodist|1220 McClelland Ave|Laredo|TX|78040|(956) 722-5334|http://www.fumclaredo.org/
 n356841539|First Presbyterian Church|27.5131|-99.4712|presbyterian||Laredo|TX
-n356841541|Presbyterian Church Sinai|27.5090|-99.4991|presbyterian||Laredo|TX
-n356841544|Iglesia Adventista del Séptimo Día|27.5317|-99.4845|adventist||Laredo|TX||||||es
+n356841541|Presbyterian Church Sinai|27.5090|-99.4991|presbyterian|420 Washington St|Laredo|TX|78040|(956) 723-3505|http://www.pcusa.org
+n356841544|Iglesia Adventista del Séptimo Día|27.5317|-99.4845|adventist|3919 McPherson Ave|Laredo|TX|78041|(956) 724-3645|https://www.adventistdirectory.org|||es
 n356841547|Seventh Day Adventist Church|27.4682|-99.4679|adventist||Nuevo Laredo|TX
 n356841550|King of Kings Church|27.5450|-99.4795|||Laredo|TX
 n356841671|Apostolic Assembly Church|27.4836|-99.4714|pentecostal||Nuevo Laredo|TX
 n356841675|El Buen Pastor Assembly of God Church|27.5334|-99.4967|pentecostal||Laredo|TX
-n356841684|IglesiaelSalvador Assembly of God Church|27.5367|-99.5117|pentecostal||Laredo|TX
+n356841684|IglesiaelSalvador Assembly of God Church|27.5367|-99.5117|pentecostal|4117 Main Ave|Laredo|TX|78041
 n5757203508|La Luz del Mundo|27.4941|-99.4975|||Nuevo Laredo|TX||+52 33 3770 2000
 n5757203509|Seminario de Nuevo Laredo|27.4940|-99.4958|||Nuevo Laredo|TX||+52 867 712 2409
 n5757203514|Iglesia de San José|27.4917|-99.4909|||Nuevo Laredo|TX||||||es
 n5758241893|Santisima Trinidad|27.4922|-99.5343|catholic||Nuevo Laredo|TX
 n5828712862|St. Jude Thaddeus Parish|27.4343|-99.5180|catholic||Nuevo Laredo|TX||+52 867 717 1400
-w1138554776|Iglesia Cristiana Misericordia|27.5869|-99.4351||4519 East Del Mar Boulevard|laredo|TX|78045|||||es
+o101028367950129|Good News Church Laredo|27.5044|-99.5087||500 Salinas Ave|Laredo|TX|78040|(956) 319-8420
+o102343514952598|Gateway City Fellowship|27.4995|-99.4585||3714 State Highway 359|Laredo|TX|78043|(956) 489-2676|https://open.spotify.com/show/3IWZvQL1Xom9U2qmF2K8Hf
+o102684144506018|Centro de Esperanza|27.4890|-99.4698||2520 Ligarde St|Laredo|TX|78043|(956) 229-2547
+o103155875923680|La Trinidad United Methodist|27.5143|-99.4853|methodist|1120 E Fremont St|Laredo|TX|78040|(956) 723-8184|http://www.latrinidadiglesiametodista.weebly.com/
+o105323600950746|Templo Cristiano Berea|27.5135|-99.4637||1911 N Smith Ave|Laredo|TX|78043|||||es
+o105782359044350|Iglesia Cristiana Ebenezer|27.5256|-99.5099||1420 Frankfort St|Laredo|TX|78040|(956) 307-1907||||es
+o106168845675546|Templo Jerusalén Asambleas de Dios|27.5288|-99.5062|pentecostal|3217 Flores Ave|Laredo|TX|78040|(956) 652-1067||||es
+o107063705009391|ICMS Piedra Viva|27.5034|-99.5069||1107 Iturbide St|Laredo|TX|78040|(956) 413-1962
+o109584040010744|Iglesia Cristiana Casa de Restauración|27.3628|-99.4758||1301 Espejo Molina Rd|Rio Bravo|TX|78046|(956) 635-3447||||es
+o112226509610644|Home Church Laredo|27.5297|-99.5217||3300 Anna Ave|Laredo|TX|78041|(956) 815-2606|https://linktr.ee/homechurchlrd
+o114028007569701|Centro Familiar de Alabanza|27.4985|-99.4800||1606 Piedra China St|Laredo|TX|78043|(956) 220-6072|http://www.cfalaredo.com/
+o115314704636349|The Pentecostals Of Laredo|27.5339|-99.5130|pentecostal|1820 Boston St|Laredo|TX|78041|(956) 729-8311
+o116497074392916|Iglesia Evangelica Cristiana Espiritual|27.5084|-99.4579||3719 Corpus Christi St|Laredo|TX|78043|(956) 573-7982||||es
+o117252479420281|Iglesia Apostolica de la Fe en Cristo Jesus|27.5063|-99.4668|pentecostal|2901 Guadalupe St|Laredo|TX|78043|(214) 770-3456|http://iafcj.org/|||es
+o119069285705419|First Nazarene Church|27.5304|-99.4878|nazarene|819 E Saunders St|Laredo|TX|78041|(956) 722-4735|https://tithe.ly/give_new/www/
+o121146171625532|Buen Pastor Asamblea De Dios|27.5335|-99.4980|pentecostal|302 W San Carlos St|Laredo|TX|78041|(956) 723-9775|http://ag.org|||es
+o12150955997821|Iglesia Bautista Fundamental Hefziba|27.5332|-99.4898|baptist|4020 Cedar Ave|Laredo|TX|78041|(956) 286-5488|https://www.ibhz.org|||es
+o130211378195519|Iglesia Palabra Viva|27.5092|-99.4864||1419 Hendricks Ave|Laredo|TX|78040|||||es
+o133794768701832|Laredo Church - The Crossroads|27.5921|-99.4694||1301 International Blvd|Laredo|TX|78045|(956) 727-4774|http://www.thecrossroads.org/
+o133893148778548|Faith Lutheran Church|27.5184|-99.4813|lutheran|2419 N Seymour Ave|Laredo|TX|78040|(956) 602-0175|http://FaithLutheranLaredo.org/
+o137672191243510|Laredo Stepping Stone|27.6738|-99.6005||377 Palomino Rd|Laredo|TX|78045|(956) 417-3300|http://laredosteppingstone.com/
+o138301722739839|Korean Baptist Church|27.5104|-99.4790|baptist|1702 Mier St|Laredo|TX|78043|(956) 333-9700||||ko
+o145041618969626|CornerStone Laredo|27.5362|-99.5104||4020 Santa Maria Ave|Laredo|TX|78041|(956) 791-3020
+o146148498769862|Templo Cristiano Sion|27.4434|-99.4665||4745 Costello Lp|Laredo|TX|78046|(956) 701-1136||||es
+o148056771037531|Iglesia Bautista El Faro|27.4577|-99.4772|baptist|4109 S Zapata Hwy|Laredo|TX|78046|(956) 722-1980||||es
+o150446699776252|Iglesia Bautista Santa Fe|27.4449|-99.4827|baptist|620 Canones Blvd|Laredo|TX|78046|(956) 724-1202|http://www.churchfinder.com/.../tx/laredo/iglesia-bautista-nueva-santa-fe|||es
+o151394852871141|Iglesia Cristiana Soldados de la Cruz|27.4385|-99.4800||666 Prada Machin Dr|Laredo|TX|78046|(956) 333-3139||||es
+o154832995392433|Family Baptist Church|27.4846|-99.3822|baptist|7091 TX-359|Laredo|TX|78043|(956) 763-4999|https://fbclaredo.com/
+o156186916227367|Christ Miracle Center|27.5363|-99.4949||4400 Sanders Ave|Laredo|TX|78041|(956) 723-1783|http://www.christmiraclecenter.com/
+o158575935358246|Iglesia Sends De Gloria Hwy. 359 Pueblo Nuevo|27.4982|-99.3128|||Laredo|TX||||||es
+o16040516194477|Casa de Oracion , Sanidad y Liberación.|27.5077|-99.4900||1302 Cedar Ave|Laredo|TX|78040|(956) 471-1801
+o163436874840010|Iglesia Isaías 35|27.5450|-99.4727||1720 E Hillside Rd|Laredo|TX|78041|(956) 898-1867|http://www.iglesiai35.com/|||es
+o164172303628654|Centro Fe Victoriosa|27.5560|-99.4839||5904 West Dr STE 20|Laredo|TX|78041|(956) 462-8822
+o16741700250302|Iglesia Misión Betel Asambleas de Dios|27.4820|-99.4661|pentecostal|2901 Pecan St|Laredo|TX|78046|(956) 602-0533||||es
+o167467314300105|Iglesia Mana Del Cielo|27.4945|-99.3864||265 Los Altos Drive|Laredo|TX|78043|(956) 744-0164||||es
+o170854053914513|Iglesia Cristiana Nueva Esperanza|27.5000|-99.4791|||Laredo|TX||(956) 857-5801||||es
+o173812902515738|Grace Bible Church|27.6033|-99.4871|nondenom|9901 Springfield Ave|Laredo|TX|78045|(956) 726-3899|http://www.gracelaredo.org/
+o175727039437505|Iglesia Bautista Nuevo Pacto|27.4686|-99.4625|baptist|3124 Potomac Ct|Laredo|TX|78046|(956) 324-2274||||es
+o176695881620118|Iglesia La Luz Del Mundo|27.5237|-99.5019||2706 San Eduardo Ave|Laredo|TX|78040|(956) 795-0481|http://lldm.org|||es
+o178153571839523|The Pentecostals of Laredo|27.4701|-99.4560|pentecostal|2911 Guaymas Ave|Laredo|TX|78046|(956) 729-8311|https://thepolchurch.wixsite.com/thepol
+o179735919586242|The Potter's House Christian Church of Laredo|27.5308|-99.4871||906 E Saunders St|Laredo|TX|78041|(956) 286-0579|http://pottershouselaredo.com/
+o180158617251500|Church of God 7th day Laredo Yireh|27.5081|-99.5111|pentecostal|1520 Victoria St|Laredo|TX|78040|(956) 480-8746
+o184621108845051|Grace Community Church of Laredo|27.5132|-99.4704|nondenom|2520 Lane St|Laredo|TX|78043|(956) 242-7329|http://GCCLaredo.com/
+o186284583375172|Iglesia El Cuerpo de Cristo|27.4776|-99.4600||3430 Queretaro Loop|Laredo|TX|78046|(956) 319-0896||||es
+o186507348001873|Strongtree Church|27.5158|-99.4851||1112 E Gustavus St|Laredo|TX|78040||http://www.strongtree.org/
+o187922177898326|Bethel Lutheran Church|27.5317|-99.5083|lutheran|3520 Salinas Ave|Laredo|TX|78041|(956) 722-4047|https://lutheranmission.org
+o188785826853117|Templo Cristo la Roca|27.3646|-99.4747||1231 Paseo De Neva Rd|Rio Bravo|TX|78046|(956) 754-1835|http://www.iglesiacristolaroca.weebly.com/|||es
+o189580937044045|Laredo First Assembly of God|27.5575|-99.4752|pentecostal|6103 McPherson Rd|Laredo|TX|78041|(956) 727-7954|http://www.laredofirstassembly.com/
+o190301651556849|Renacer Iglesia Cristiana|27.4924|-99.4553||3911 Jaime Zapata Memorial Hwy Unit 3|Laredo|TX|78046|(956) 251-7042||||es
+o190313755899751|Comunidad Cristiana Agape|27.4882|-99.4550||102 Century Dr N|Laredo|TX|78046|(956) 285-5521
+o191439171529353|Rio Bravo Church|27.3648|-99.4687||516 Rio Rojo Rd|Rio Bravo|TX|78046|(956) 771-1841|http://non-profit-organizations.findthebest.com/l/1401793/Sendero-Hacia-La-Cruz-Church-Incorporated
+o198916643128749|Iglesia De Cristo Marcella Ave.|27.5109|-99.4941||1620 Marcella Ave|Laredo|TX|78040|(956) 433-3040|http://www.iglesiadecristolaredo.com|||es
+o199315188859518|I-35 Church|27.5463|-99.5103|||Laredo|TX|||http://www.i35church.com/
+o199572448259436|Iglesia Cristiana Adonai|27.4786|-99.4585||2009 Zamora Loop|Laredo|TX|78046|(956) 319-3833||||es
+o200902910076105|CDR Laredo Tx.|27.5463|-99.4900||404 E Hillside Rd|Laredo|TX|78041
+o201575603075593|Global Impact Prayer House|27.5880|-99.4898|pentecostal|408 Shiloh Dr Ste 114|Laredo|TX|78045|(956) 242-4989|https://www.stxmn.org/region-2
+o20346269648549|Iglesia Adventista Laredo Sur|27.4691|-99.4640|adventist|3108 Columbia Dr|Laredo|TX|78046|(956) 645-0793|http://www.laredospanishsouth22.adventistchurchconnect.org|||es
+o205876330664855|Holy Spirit Retreat Center|27.4844|-99.4534||501 Century Dr S|Laredo|TX|78046|(956) 324-6473|https://www.opendi.us/laredo-tx/3826488.html
+o206034140240894|Victorious Christian Harvesters|27.5566|-99.4834||1303 C. del Norte #300|Laredo|TX|78041|(956) 727-0059|http://vcharvesters.org/
+o208627726248087|Ministerio de Salvacion|27.5478|-99.5070||5216 Tesoro Plaza|Laredo|TX|78041|(956) 235-0016
+o210078760210161|Templo Vida Nueva|27.5064|-99.4661||1120 N Canada Ave|Laredo|TX|78043|(956) 795-0222|http://www.templovidanueva.com|||es
+o211592258911264|Zoe Family Chapel|27.5319|-99.4529||111 Casa Blanca Lake Rd|Laredo|TX|78041|(956) 220-1910|https://youtube.com/@zoefamilytv
+o212219747606249|Lighthouse Assembly of God|27.5927|-99.4761|pentecostal|1220 Shiloh Dr|Laredo|TX|78045|(956) 718-2426
+o215507026751627|Laredo Church of Christ|27.5998|-99.4556|churchofchrist|9202 Backwoods Trail|Laredo|TX|78045|(956) 333-2426|http://laredochurchofchrist.org/
+o217504814223892|La Casa De Mi Padre|27.5571|-99.4553||6415 Polaris Drive|Laredo|TX|78041|(956) 333-7358|http://www.casamipadre.com/
+o218532172527557|Iglesia Universal|27.5090|-99.4745||2100 Corpus Christi St|Laredo|TX|78043|(713) 665-6115|http://universalchurchusa.org/es|||es
+o219729320188166|Templo Roca Fuerte|27.4890|-99.4698||2520 Ligarde St|Laredo|TX|78043|||||es
+o219736837401184|Iglesia Eben-ezer|27.4808|-99.4683||2702 Pine St|Laredo|TX|78046|(956) 645-6439||||es
+o220635442778096|Iglesia Cristiana Vision Vida|27.3631|-99.4746|||Rio Bravo|TX|78046|(956) 415-4499||||es
+o220810587940952|Cristo Terapia Ministries|27.5565|-99.4802||1510 C. del Norte|Laredo|TX|78041||https://cristoterapia.my.canva.site/|||es
+o221749535259332|Iglesia Cristiana El Faro|27.3320|-99.4981||608 Cadena St|El Cenizo|TX|78046||http://IGFCENIZO.COM/|||es
+o23178012005685|Templo Buenas Nuevas|27.5424|-99.4893||600 E Calton Rd|Laredo|TX|78041|(956) 220-2966|https://templobuenasnuevas.com/|||es
+o231781272358462|Templo Alfa Y Omega|27.4693|-99.4766||3101 S Buena Vista Ave|Laredo|TX|78046|(956) 206-8111|http://www.temploalfayomega.com/|||es
+o234621667960675|Iglesia De Cristo Misonera|27.5101|-99.4894||703 Mier St|Laredo|TX|78040|(956) 722-4919||||es
+o236840999665833|Jordan River Church|27.5171|-99.4948||2301 Sanders Ave|Laredo|TX|78040|(956) 334-9204|http://JRCLaredo.org/
+o237615796477162|The Potter's House Christian Church|27.5887|-99.4884||414 Shiloh Dr UNIT 8|Laredo|TX|78045|(956) 337-1055
+o240819119720112|Iglesia Salmo 23|27.4642|-99.4748||2110 Lomas Del Sur Boulevard #210|Laredo|TX|78046|(956) 333-7221|https://youtube.com/@salmo23laredo|||es
+o241492038701930|Iglesia Bautista Emanuel|27.4849|-99.4683|baptist|2719 Napoleon St|Laredo|TX|78043|(956) 753-3431||||es
+o243014514457589|Vida Eterna En Jesus|27.5321|-99.4895||3917 Cedar Ave|Laredo|TX|78040|(956) 333-1599|http://www.vidaeternaenjesus.org/
+o245308689596177|Templo Cristiano Piedra|27.5362|-99.5102||4020 Santa Maria Ave|Laredo|TX|78041|(956) 791-1322|http://www.mipiedraangular.com|||es
+o246362139537117|Iglesia Cristiana Adonai|27.5463|-99.5061||500 Tesoro Ln|Laredo|TX|78041|(956) 635-1224||||es
+o249032004291677|Comunidad Cristiana Reino De Los Cielos|27.5458|-99.5070||1000 Tesoro Ln|Laredo|TX|78041|(956) 771-0509
+o249831280285847|Warriors for Christ Church|27.5966|-99.4816||9652 McPherson Rd|Laredo|TX|78045|(956) 441-1828
+o252177370662324|Tabernaculo De Reunion Iglesia De Cristo Misionera Mi|27.5049|-99.4950||1004 Sanders Ave|Laredo|TX|78040|||||es
+o25358738251294|Iglesia Cristiana Magdiel|27.5558|-99.4809||1510 Calle del Norte|Laredo|TX|78041|(956) 774-0294|https://tithe.ly/give|||es
+o254275186803449|La Iglesia del Pueblo -Laredo|27.5083|-99.4788||1705 Corpus Christi St|Laredo|TX|78043|(956) 774-2373||||es
+o256381925423782|New Vision Community Church|27.5248|-99.4803|nondenom|3119 N Meadow Ave|Laredo|TX|78040|(956) 712-0655
+o262445271940458|Laredo New Life Assembly Of God|27.5460|-99.5069|pentecostal|1000 Tesoro Ln|Laredo|TX|78041|(956) 337-7580
+o262570682272559|Principe De Paz - Youth Ministry|27.4716|-99.4666||2808 Thurman St|Laredo|TX|78046|(956) 285-6646|https://principe-de-paz-christian-church-of-laredo-inc.hub.biz/
+o269064300319196|412 Society|27.5868|-99.4349||4519 E Del Mar Blvd|Laredo|TX|78041|(956) 712-2484|https://linktr.ee/412Youth
+o270590981983622|Ministerio Jesus Fuente Inagotable|27.4798|-99.4666||2820 Chestnut St|Laredo|TX|78046|(956) 220-0586|https://start.cortera.com/.../ministerio-jesus-fuente-inagotable
+o272756004514991|Ministerios De Fe Y Poder|27.5276|-99.4661||2919 E Montgomery St|Laredo|TX|78043|(956) 753-5396
+o273443165211985|Iglesia Cristiana La Puerta Es Cristo|27.5349|-99.4840||1213 E Eistetter St|Laredo|TX|78041|||||es
+o274874532651168|Centro De Avivamiento Apostolico|27.4829|-99.4700|pentecostal|2507 Santa Clara St|Laredo|TX|78046|(956) 206-7940|http://centrodeavivamientoapostolico.com/
+o274982829074065|Casa De Oracion|27.5036|-99.5007||5119 Fairfield Drive|Laredo|TX|78040|(956) 568-7136|http://laredochurch.com/
+o278422929484940|Laredo Sp Mines Seventh-Day Adventist Church|27.5887|-99.4884|adventist|414 Shiloh Dr Unit 4|Laredo|TX|78045|(956) 220-6520
+o30907919564759|Templo Revelacion|27.4874|-99.4773||1102 S Meadow Ave|Laredo|TX|78043|(956) 206-7216||||es
+o38995171848915|Rey De Reyes Iglesia|27.5450|-99.4790||1399 Hillside Rd|Laredo|TX|78041|(956) 727-9296||||es
+o39648987991627|Iglesia De Cristo|27.5289|-99.4898||620 E San Jose St|Laredo|TX|78040|(956) 728-1228|https://youtube.com/@iglesiadecristooflaredo9724|||es
+o399894473483|Trinity Christian Center|27.5185|-99.5133||1818 Bruni St|Laredo|TX|78040|(956) 724-1498|https://church-trinity-christian-center.hub.biz/
+o40524625833265|Iglesia Cristiana Manantial de Dios con Vida|27.5159|-99.4851||1112 E Gustavus St|Laredo|TX|78040|(956) 568-9791||||es
+o42042041162479|Casa Guadalupe Catholic Seminary|27.5087|-99.4729|catholic|2302 Corpus Christi St|Laredo|TX|78043|(956) 568-0463|http://www.dioceseoflaredo.org/
+o47540862686849|Agua Viva Laredo|27.5321|-99.5084||3602 Salinas Ave|Laredo|TX|78040|(956) 401-1909
+o48040603787460|Iglesia Cristiana Yahweh|27.5145|-99.4812||2015 N Seymour Ave|Laredo|TX|78040|(956) 206-9537||||es
+o49278343445001|Templo Cristiano|27.5167|-99.4987|pentecostal|1917 San Enrique Ave|Laredo|TX|78040|(956) 723-0035||||es
+o49283014102100|Iglesia Bautista Nueva Vida en Jesus|27.5080|-99.4738|baptist|1319 N Bartlett Ave|Laredo|TX|78043|(956) 726-4575|https://www.nuevavidaenjesuschurch.org/|||es
+o51121013753190|Dunamis Ministries|27.5953|-99.4660||1601 Shiloh Dr|Laredo|TX|78045|(956) 712-1171|http://www.dunamistx.com/
+o54027843219413|Living Word Fellowship|27.5525|-99.4822||5702 McPherson Rd #8a|Laredo|TX|78041|(956) 615-0433|http://livingwordlaredo.church/
+o54175397643166|Sunrise Baptist Ministries|27.0181|-99.4056|baptist||Whittier|NC||(956) 206-8139
+o54937674649241|Casa De Oracion (house Of Prayer)|27.5216|-99.4450||5119 Fairfield Dr|Laredo|TX|78043||https://www.laredochurch.com
+o60720796553071|Ic Fe Y Alabanza|27.5059|-99.4852|pentecostal|1102 Chihuahua St|Laredo|TX|78040
+o62379614561144|Iglesia Metodista Libre|27.4931|-99.4806||416 S Meadow Ave|Laredo|TX|78040|(956) 723-4489||||es
+o64039849368816|Iglesia Cristiana Nuevo Amanecer|27.3633|-99.4884||1600 Patricia Ln|Rio Bravo|TX|78046|(956) 645-4730||||es
+o64743033397921|Iglesia Admirable Consejero, Principe de Paz|27.4979|-99.4693||216 N Zapata Hwy|Laredo|TX|78043|(956) 415-5248||||es
+o66087122598784|Centro Cristiano de Alabanza y Adoracion|27.5318|-99.4919||420 E Olive St|Laredo|TX|78041
+o69818973870761|Bible Baptist Church|27.5090|-99.5106|baptist|1102 Santa Maria Ave|Laredo|TX|78040|(903) 590-9669|https://biblebaptistlaredo.org/
+o70369005657779|Laredo Christian Center|27.5229|-99.4681||2920 N Arkansas Ave|Laredo|TX|78043|(956) 722-0373|https://laredo-christian-center.hub.biz
+o70693435086207|La Casa De Israel|27.5227|-99.5070|pentecostal|1118 Constantinople St|Laredo|TX|78040|(956) 753-6977|http://www.LcdiPentecostal.org/
+o71027052802989|LLDM Laredo TX|27.5237|-99.5019||2706 San Eduardo Ave|Laredo|TX|78040|(602) 410-0901|http://www.bereainternacional.com/
+o71692637609616|Templo Fuente de Salvacion Laredo|27.5088|-99.4776||1818 Corpus Christi St|Laredo|TX|78043|(956) 612-1187||||es
+o79004089671294|Rio Bravo Baptist Church|27.3659|-99.4636|baptist|506 Rio Amur|Laredo|TX|78046|(956) 723-1892
+o81475749951903|New Creation Family Church Laredo TX|27.5119|-99.4718||2409 Guerrero St|Laredo|TX|78043|(956) 645-5180|https://newcreationfamilychurch.org/
+o83705238148550|Iglesia Emmanuel|27.5590|-99.4561||6424 Polaris Drive|Laredo|TX|78041|(956) 729-9595|https://www.emmanuellaredo.com/|||es
+o87940029459412|Templo Cristiano Nissi|27.5626|-99.4498||2414 Jacaman Rd #2|Laredo|TX|78041|(956) 509-3040|http://www.templocristianonissi.com/|||es
+o90548969847166|CCAA Church Laredo|27.5318|-99.4919||420 E Olive St|Laredo|TX|78041|(956) 441-1730|http://Jovenesapasiona2ccaalaredotx.emiweb.es/
+o92815801758917|Iglesia Santa Monica El Cenizo Texas|27.4456|-99.4794|||Laredo|TX|||https://discovermass.com/church/santa-monica-el-cenizo-tx|||es
+o92822552158492|Saint Jude's Catholic Church|27.5856|-99.5218|catholic||Laredo|TX
+o93048268180173|Iglesia Cristo Rey Asambleas de Dios|27.4917|-99.4652|pentecostal|3002 Cleveland St|Laredo|TX|78043|(956) 727-4946|https://www.yutube.com/|||es
+o93173848808964|Plenitud de Vida|27.5296|-99.5213||3320 Anna Ave|Laredo|TX|78040|(956) 857-1371
+o99969293396603|Centro de Avivamiento Emmanuel Laredo|27.5179|-99.4817||1420 Okane St|Laredo|TX|78040|(956) 285-9424|https://caechurch.org/
+w1138554776|Iglesia Cristiana Misericordia|27.5869|-99.4351||4519 East Del Mar Boulevard|laredo|TX|78045|(956) 712-2484|http://www.icm.church/|||es
 w1150100860|Parroquia Santo Niño|27.4969|-99.5064|||Nuevo Laredo|TX||+52 867 712 0382
 w1299637056|Albergue Nazaret|27.4898|-99.4983|||Nuevo Laredo|TX
-w1304206156|Saint Peter the Apostle Catholic Church|27.5068|-99.5106|catholic|1510 Matamoros Street|Laredo|TX|78040|(956) 723-6301
-w1329624723|San Francisco Javier Catholic Church and Cursillo Center|27.5026|-99.5207|catholic|2502 Zaragoza Street|Laredo|TX|78040|(956) 723-3850
+w1304206156|Saint Peter the Apostle Catholic Church|27.5068|-99.5106|catholic|1510 Matamoros Street|Laredo|TX|78040|(956) 723-6301|http://www.kofc.org/
+w1329624723|San Francisco Javier Catholic Church and Cursillo Center|27.5026|-99.5207|catholic|2502 Zaragoza Street|Laredo|TX|78040|(956) 723-3850|http://www.dioceseoflaredo.org/parishes/san-francisco-javier-independent-mission-laredo
 w1342361798|Iglesia Plenitud de Vida|27.3314|-99.4951|||El Cenizo|TX||||||es
 w1358898344|Cathedral of San Agustin|27.5025|-99.5052|catholic|201 San Agustin Avenue|Laredo|TX|78040|(956) 722-1382|https://sanagustincathedral.com/about-us/
-w1531316197|Nuestra Señora del Rosario Catholic Church|27.4453|-99.4720|catholic|420 Sierra Vista Boulevard|Laredo|TX|78046|(956) 753-8764
-w1531321348|Santa Margarita de Escocia Catholic Church|27.4395|-99.4854|catholic|320 Segovia Drive|Laredo|TX|78046|(956) 724-9669
-w1531374776|Santo Niño Catholic Church|27.4683|-99.4668|catholic|2801 Cross Street|Laredo|TX|78046|(956) 724-6638
-w1531376283|Saint Frances Cabrini Catholic Church|27.5267|-99.5117|catholic|3018 Davis Avenue|Laredo|TX|78040|(956) 722-2919
-w1531378653|Saint Joseph Catholic Church|27.4967|-99.4802|catholic|109 North Meadows Avenue|Laredo|TX|78040|(956) 723-4172
-w1531380831|Saint Jude Catholic Church|27.5851|-99.5128|catholic|2031 Lowry Road|Laredo|TX|78045|(956) 722-2280
-w1531384520|Saint Vincent de Paul Catholic Church|27.4871|-99.4678|catholic|2710 Boulanger Street|Laredo|TX|78403|(956) 722-3034
+w1531316197|Nuestra Señora del Rosario Catholic Church|27.4453|-99.4720|catholic|420 Sierra Vista Boulevard|Laredo|TX|78046|(956) 753-8764|http://www.dioceseoflaredo.org/
+w1531321348|Santa Margarita de Escocia Catholic Church|27.4395|-99.4854|catholic|320 Segovia Drive|Laredo|TX|78046|(956) 724-9669|https://santamargaritalaredo.org/
+w1531374776|Santo Niño Catholic Church|27.4683|-99.4668|catholic|2801 Cross Street|Laredo|TX|78046|(956) 724-6638|https://santo-nino-mission.hub.biz/
+w1531376283|Saint Frances Cabrini Catholic Church|27.5267|-99.5117|catholic|3018 Davis Avenue|Laredo|TX|78040|(956) 722-2919|https://dioceseoflaredo.org/cpt_parishes/st-frances-cabrini-church/
+w1531378653|Saint Joseph Catholic Church|27.4967|-99.4802|catholic|109 North Meadows Avenue|Laredo|TX|78040|(956) 723-4172|https://www.dioceseoflaredo.org/parishes/laredo
+w1531380831|Saint Jude Catholic Church|27.5851|-99.5128|catholic|2031 Lowry Road|Laredo|TX|78045|(956) 722-2280|http://dioceseoflaredo.org/
+w1531384520|Saint Vincent de Paul Catholic Church|27.4871|-99.4678|catholic|2710 Boulanger Street|Laredo|TX|78403|(956) 722-3034|http://svdp-houston.org
 w1531530401|Santa Rita de Casia Catholic Church|27.3631|-99.4755|catholic|1001 Espejo Molina Road|Rio Bravo|TX|78046|(956) 725-7215
 w1531816461|Santa Teresita Catholic Church|27.6289|-99.2001|catholic|15014 US 59|Laredo|TX|78044|(956) 723-5215
 w1531817349|Santa Cruz Catholic Church|27.5176|-99.5205|catholic|2002 Lee Avenue|Laredo|TX|78040|(956) 723-7171
 w1531819174|San Carlos Catholic Church|27.4855|-99.3688|catholic|State Highway 359|Laredo|TX|78043|(956) 723-4267
-w1531825201|Sagrado Corazón de Jesus Catholic Church|27.6833|-99.5888|catholic|1306 Las Tiendas Road|Laredo|TX|78045|(956) 722-2280
-w1532135490|Saint Agnes Catholic Church|27.4396|-99.0034|catholic|324 Linder Avenue|Mirando City|TX|78369|(361) 527-3865
+w1531825201|Sagrado Corazón de Jesus Catholic Church|27.6833|-99.5888|catholic|1306 Las Tiendas Road|Laredo|TX|78045|(956) 722-2280|https://www.gcatholic.org/churches/usa-10/34182.htm
+w1532135490|Saint Agnes Catholic Church|27.4396|-99.0034|catholic|324 Linder Avenue|Mirando City|TX|78369|(361) 527-3865|http://www.OLGHebbronville.com/
 w1532139848|Our Lady of Refuge Catholic Church|27.0443|-99.4412|catholic|407 Washington Street|San Ygnacio|TX|78371|(956) 765-4216
-w472258830|First Baptist Church of Laredo|27.5765|-99.4590|baptist||Laredo|TX
+w472258830|First Baptist Church of Laredo|27.5765|-99.4590|baptist|7610 Bartlett Ave|Laredo|TX|78041|(956) 723-8374|http://www.fbclaredo.org/
 w472261732|Saint John Neumann Catholic Church|27.5469|-99.4916|catholic|102 West Hillside Road|Laredo|TX|78041|(956) 726-9488|https://sjneumannlaredo.org/
-w472261884|Grace Bible Church|27.5475|-99.4936|nondenom||Laredo|TX
-w472268418|San Martin de Porres Catholic Church|27.5415|-99.4737|catholic|1704 Sandman Street|Laredo|TX|78041|(956) 723-5215
+w472261884|Grace Bible Church|27.5475|-99.4936|nondenom|5303 Alabama Ave|Laredo|TX|78041|(956) 726-3899|http://somosgrace.org/
+w472268418|San Martin de Porres Catholic Church|27.5415|-99.4737|catholic|1704 Sandman Street|Laredo|TX|78041|(956) 723-5215|http://www.sanmartincatholicchurch.org/
 w590653608|Iglesia La Vid|27.5425|-99.4969|presbyterian|4801 Gallagher Avenue|Laredo|TX|78041|||||es
 w607515335|Catedral del Espíritu Santo|27.4681|-99.5062|catholic||Nuevo Laredo|TX
-w635910873|Lighthouse Assemblies of God Church|27.5858|-99.4844|pentecostal||Laredo|TX
-w636649984|United Baptist Church of Laredo|27.5833|-99.4828|baptist|811 International Boulevard|Laredo|TX|78045||https://www.ubclaredo.org/
-w734026324|Blessed Sacrament Catholc Church|27.5106|-99.4735|catholic|2219 Galveston Street|Laredo|TX|78043|(956) 722-1231
+w635910873|Lighthouse Assemblies of God Church|27.5858|-99.4844|pentecostal|8731 Belize Dr|Laredo|TX|78045|(956) 718-2464|https://www.ag.org/
+w636649984|United Baptist Church of Laredo|27.5833|-99.4828|baptist|811 International Boulevard|Laredo|TX|78045|(956) 727-7729|https://www.ubclaredo.org/
+w734026324|Blessed Sacrament Catholc Church|27.5106|-99.4735|catholic|2219 Galveston Street|Laredo|TX|78043|(956) 722-1231|https://blessedsacramentlaredo.com/
 w734026350|Christ The King Catholic Church|27.5062|-99.4874|catholic|1105 Tilden Avenue|Laredo|TX|78040|(956) 723-4267|https://christthekinglaredotx.org/index-en.html
-w739848989|Our Lady of Guadalupe Catholic Church|27.5147|-99.5000|catholic|1718 San Jorge Avenue|Laredo|TX|78040|(956) 723-6954
-w739881427|Holy Family Catholic Church|27.5206|-99.4838|catholic|2702 North Stone Avenue|Laredo|TX|78040|(956) 724-6881
-w739882244|San Luis Rey Catholic Church|27.5283|-99.4952|catholic|2502 Sanders Avenue|Laredo|TX|78040|(956) 723-6587
+w739848989|Our Lady of Guadalupe Catholic Church|27.5147|-99.5000|catholic|1718 San Jorge Avenue|Laredo|TX|78040|(956) 723-6954|http://www.dioceseoflaredo.org/
+w739881427|Holy Family Catholic Church|27.5206|-99.4838|catholic|2702 North Stone Avenue|Laredo|TX|78040|(956) 724-6881|https://www.dioceseoflaredo.org/parishes/holy-family-church-laredo
+w739882244|San Luis Rey Catholic Church|27.5283|-99.4952|catholic|2502 Sanders Avenue|Laredo|TX|78040|(956) 723-6587|https://www.sanluisreychurchlaredo.org
 w746713043|Devine Mercy Catholic Church|27.5976|-99.4887|catholic|9350 Amber Avenue|Laredo|TX|78045|(956) 726-0210|https://divinemercylaredo.com/
-w746730740|Holy Redeemer Catholic Church|27.5136|-99.5119|catholic|1602 Garcia Street|Laredo|TX|78040|(956) 723-7171
-w782769529|Santa Mónica Catholic Mission|27.3315|-99.5026|catholic|507 Morales Street|El Cenizo|TX|78046|(956) 725-7215
+w746730740|Holy Redeemer Catholic Church|27.5136|-99.5119|catholic|1602 Garcia Street|Laredo|TX|78040|(956) 723-7171|http://www.holyredeemerchurch.org/
+w782769529|Santa Mónica Catholic Mission|27.3315|-99.5026|catholic|507 Morales Street|El Cenizo|TX|78046|(956) 725-7215|https://www.chamberofcommerce.com/.../6238198-santa-monica-mission
 w807385461|Capilla del Sagrado Corazón de Jesús|27.7027|-99.7587|||Colombia|TX
-w837411470|Iglesia Bautista Trinidad|27.5921|-99.5134|baptist|10108 Mines Road|Laredo|TX|78045|||||es
+w837411470|Iglesia Bautista Trinidad|27.5921|-99.5134|baptist|10108 Mines Road|Laredo|TX|78045|(956) 753-5022|http://www.ibtrinidad.org|||es
 w885439591|Iglesia de la Santa Cruz|27.4483|-99.5069|||Nuevo Laredo|TX||+52 867 714 7760||||es
 w922927005|Saint Patrick Catholic Church|27.5706|-99.4816|catholic|555 Del Mar Boulevard|Laredo|TX|78041|(956) 722-6215|https://www.stpatricklaredo.org/

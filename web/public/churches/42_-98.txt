@@ -1,9 +1,9 @@
-n10947829559|St Benedict Catholic Church|42.9067|-97.4183|catholic||Yankton|SD
+n10947829559|St Benedict Catholic Church|42.9067|-97.4183|catholic|1500 St Benedict Dr|Yankton|SD|57078|(605) 664-6214|https://stmartintours.org/st-vincent-depaul-springfield
 n13239614177|St. Paul Lutheran Church|42.2757|-97.1925|lutheran||Carroll|NE
-n3202179244|Trinity Lutheran Church|42.8719|-97.3975|lutheran|403 Broadway Street|Yankton|SD|57078
-n3202183425|Sacret Heart Parish|42.8727|-97.3910||509 Capital Street|Yankton|SD|57078
-n3202187320|Christ Episcopal Church|42.8735|-97.3926|episcopal|517 Douglas Avenue|Yankton|SD|57078
-n3202187321|United Church of Christ|42.8728|-97.3940|ucc|210 West 5th Street|Yankton|SD|57078
+n3202179244|Trinity Lutheran Church|42.8719|-97.3975|lutheran|403 Broadway Street|Yankton|SD|57078|(605) 665-7415|http://www.tlcyankton.com/
+n3202183425|Sacret Heart Parish|42.8727|-97.3910|catholic|509 Capital Street|Yankton|SD|57078|(605) 665-3655|https://stmartintours.org/mass-confession-adoration
+n3202187320|Christ Episcopal Church|42.8735|-97.3926|episcopal|517 Douglas Avenue|Yankton|SD|57078|(605) 665-2677|http://christepiscopalchurchyankton.com/
+n3202187321|United Church of Christ|42.8728|-97.3940|ucc|210 West 5th Street|Yankton|SD|57078|(605) 665-7320|http://www.yanktonucc.org/
 n357081212|Bon Homme Church|42.8942|-97.7631|||Tyndall|SD
 n357089232|Zion Church|42.9967|-97.2234|||Volin|SD
 n357097758|Bethel Scandinavian Baptist Church|42.9528|-97.0378|baptist||Wakonda|SD
@@ -14,12 +14,12 @@ n357752289|Bethany Church|42.3217|-97.9128|||Brunswick|NE
 n357752505|Blessed Redeemer Church|42.6806|-97.8128|||Center|NE
 n357753933|Crawford Valley Church|42.2778|-97.8745|||Plainview|NE
 n357753970|Crofton United Church|42.8008|-97.5501|||Crofton|NE
-n357756070|Golgotha Church|42.4733|-97.6603|||Wausa|NE
+n357756070|Golgotha Church|42.4733|-97.6603|lutheran|87242 543rd Ave|Wausa|NE|68786|(402) 586-2412
 n357757264|Hurst Stafford Church|42.6333|-97.5053|||Crofton|NE
 n357757336|Immanuel Church|42.1631|-97.2509|||Winside|NE
 n357758299|Logan Center Church|42.4964|-97.0350|||Laurel|NE
 n357761976|Saint Helena Chapel|42.7864|-97.2678|||Yankton|NE
-n357762114|Saint Johns Church|42.2069|-97.4834|||Pierce|NE
+n357762114|Saint Johns Church|42.2069|-97.4834|lutheran|55203 854th Rd|Pierce|NE|68767|(402) 329-4298|https://www.stjohnspierce.org/
 n357763275|Stark Valley Church|42.2497|-97.7576|||Plainview|NE
 n357763687|Theophilus Church|42.1925|-97.0973|||Wayne|NE
 n357764769|Zion Church|42.6583|-97.5392|||Crofton|NE
@@ -28,67 +28,67 @@ n357764798|Zion Church|42.2794|-97.2539|||Carroll|NE
 n357782522|Church of Christ|42.0706|-97.9678|churchofchrist||Oakdale|NE
 n357782525|United Methodist Church|42.0686|-97.9670|methodist||Oakdale|NE
 n357782607|Saint Ignatius Catholic Church|42.3340|-97.9703|catholic||Brunswick|NE
-n357782609|Brunswick Community Church|42.3372|-97.9725|nondenom||Brunswick|NE
-n357782645|United Presbyterian Church|42.4269|-97.0934|presbyterian||Laurel|NE
-n357782648|Saint Marys Church|42.4264|-97.0914|||Laurel|NE
+n357782609|Brunswick Community Church|42.3372|-97.9725|nondenom||Brunswick|NE||(402) 842-9021
+n357782645|United Presbyterian Church|42.4269|-97.0934|presbyterian|401 Wakefield St|Laurel|NE|68745|(402) 256-3387|http://presbyterianchurchunited.placeweb.site/
+n357782648|Saint Marys Church|42.4264|-97.0914||408 Elm St|Laurel|NE|68745|(402) 256-3303|http://www77.stmaryschurch.org
 n357782651|United Methodist Church|42.4283|-97.0914|methodist||Laurel|NE
-n357782653|United Lutheran Church|42.4281|-97.0948|lutheran||Laurel|NE
+n357782653|United Lutheran Church|42.4281|-97.0948|lutheran|305 W 3rd St|Laurel|NE|68745|(402) 256-3622|http://www.laurelulc.org/
 n357782657|Church of the Open Bible|42.4283|-97.0989|||Laurel|NE
-n357782659|Immanuel Lutheran Church|42.4283|-97.0920|lutheran||Laurel|NE
-n357782671|Immaculate Conception Catholic Church|42.8094|-97.2481|catholic||Yankton|NE
-n357782684|First United Methodist Church|42.3811|-97.3559|methodist||Randolph|NE
-n357782686|Saint Johns Lutheran Church|42.3790|-97.3609|lutheran||Randolph|NE
-n357782688|Saint Frances de Chantal Catholic Church|42.3821|-97.3489|catholic||Randolph|NE
+n357782659|Immanuel Lutheran Church|42.4283|-97.0920|lutheran|301 Alma St|Laurel|NE|68745|(402) 256-3314|http://www.immanuellutheranlaurelne.com/
+n357782671|Immaculate Conception Catholic Church|42.8094|-97.2481|catholic|108 E 9th St|Yankton|NE|68774|(402) 254-3311
+n357782684|First United Methodist Church|42.3811|-97.3559|methodist|110 E Jackson St|Randolph|NE|68771|(402) 337-0433|http://www.umc.org
+n357782686|Saint Johns Lutheran Church|42.3790|-97.3609|lutheran|310 W Broadway St|Randolph|NE|68771|(402) 337-0414|https://members.myeoffering.com/
+n357782688|Saint Frances de Chantal Catholic Church|42.3821|-97.3489|catholic|402 N Bridge St|Randolph|NE|68771|(402) 337-0644|https://sjf.stm.weconnect.com
 n357782723|Magnet Christian Church|42.4540|-97.4717|||Wausa|NE
 n357782726|Magnet Methodist Church|42.4550|-97.4718|methodist||Wausa|NE
-n357782768|Trinity Lutheran Church|42.6208|-97.2651|lutheran||Hartington|NE
-n357782772|Holy Trinity Catholic Church|42.6167|-97.2653|catholic||Hartington|NE
-n357782777|Saints Peter and Paul Catholic Church|42.7142|-97.2514|catholic||Hartington|NE
-n357782782|Saint John the Baptist Catholic Church|42.6979|-97.3656|catholic||Fordyce|NE
+n357782768|Trinity Lutheran Church|42.6208|-97.2651|lutheran|106 W Centre St|Hartington|NE|68739|(402) 254-6606|http://tlchartington.org
+n357782772|Holy Trinity Catholic Church|42.6167|-97.2653|catholic|406 S Broadway Ave|Hartington|NE|68739|(402) 254-6559|http://www.holytrinityhartington.com/
+n357782777|Saints Peter and Paul Catholic Church|42.7142|-97.2514|catholic|103 889 Rd|Hartington|NE|68739|(402) 357-2465|http://ccholyfamily.org
+n357782782|Saint John the Baptist Catholic Church|42.6979|-97.3656|catholic|311 Omaha St|Fordyce|NE|68736|(402) 357-3506|http://stbonifaceparish.org
 n357782795|Immanuel Lutheran Church|42.5039|-97.2033|lutheran||Coleridge|NE
-n357782797|Saint Michaels Catholic Church|42.5033|-97.2070|catholic||Coleridge|NE
+n357782797|Saint Michaels Catholic Church|42.5033|-97.2070|catholic|315 S Madison St|Coleridge|NE|68727|(402) 283-4614|https://www.holyspiritfamily.org/
 n357782800|Congregational Church|42.5060|-97.2055|ucc||Coleridge|NE
-n357782833|Zion Lutheran Church|42.3511|-97.7820|lutheran||Plainview|NE
-n357782836|Saint Paul Catholic Church|42.3511|-97.7859|catholic||Plainview|NE
-n357782838|Our Saviors Lutheran Church|42.3518|-97.7880|lutheran||Plainview|NE
-n357782841|United Methodist Church|42.3531|-97.7881|methodist||Plainview|NE
+n357782833|Zion Lutheran Church|42.3511|-97.7820|lutheran|102 N 6th St|Plainview|NE|68769|(402) 582-3312|http://www.zionlutheranplainview.org
+n357782836|Saint Paul Catholic Church|42.3511|-97.7859|catholic|203 E Park Ave|Plainview|NE|68769|(402) 582-4414|http://www.archomaha.com/parishes/nebraska/plainview.html
+n357782838|Our Saviors Lutheran Church|42.3518|-97.7880|lutheran||Plainview|NE|68769|(402) 582-3650
+n357782841|United Methodist Church|42.3531|-97.7881|methodist|103 W Woodland Ave|Plainview|NE|68769|(402) 582-3373|http://www.umc.org/
 n357782843|Friends Church|42.3497|-97.7862|quaker||Plainview|NE
-n357782845|Congregational Church|42.3511|-97.7931|ucc||Plainview|NE
-n357782863|Zion Lutheran Church|42.1986|-97.5206|lutheran||Pierce|NE
-n357782865|United Church of Christ|42.1969|-97.5276|ucc||Pierce|NE
-n357782867|Christ Lutheran Church|42.1955|-97.5259|lutheran||Pierce|NE
-n357782870|United Methodist Church|42.1981|-97.5295|methodist||Pierce|NE
-n357782872|Saint Josephs Catholic Church|42.1961|-97.5276|catholic||Pierce|NE
-n357782884|Osmond United Methodist Church|42.3622|-97.5967|methodist||Osmond|NE
-n357782893|Immanuel Lutheran Church|42.3651|-97.6005|lutheran||Osmond|NE
-n357782909|Saint Mary of the Seven Dolors Church|42.3614|-97.5942|||Osmond|NE
-n357782915|Immanuel Lutheran Church|42.1050|-97.4492|lutheran||Hadar|NE
-n357782922|Trinity Lutheran Church|42.2739|-97.6645|lutheran||Osmond|NE
+n357782845|Congregational Church|42.3511|-97.7931|ucc|405 W Park Ave|Plainview|NE|68769|(402) 582-4985
+n357782863|Zion Lutheran Church|42.1986|-97.5206|lutheran|501-599 E Nebraska St|Pierce|NE|68767|(402) 329-4313|http://zionlutheranpierce.com
+n357782865|United Church of Christ|42.1969|-97.5276|ucc|303 S Brown St|Pierce|NE|68767|(402) 329-6901|http://www.ucc.org
+n357782867|Christ Lutheran Church|42.1955|-97.5259|lutheran|506 S 2nd St|Pierce|NE|68767|(402) 239-6356
+n357782870|United Methodist Church|42.1981|-97.5295|methodist|222 W Nebraska St|Pierce|NE|68767|(402) 329-4710|http://www.umc.org
+n357782872|Saint Josephs Catholic Church|42.1961|-97.5276|catholic|118 W Willow St|Pierce|NE|68767|(402) 329-4200|http://parishworld.org/web/
+n357782884|Osmond United Methodist Church|42.3622|-97.5967|methodist|601 N State St|Osmond|NE|68765|(402) 748-3302|http://www.umc.org
+n357782893|Immanuel Lutheran Church|42.3651|-97.6005|lutheran|808 N Fulton St|Osmond|NE|68765|(402) 748-3301|http://www.immanuelosmond.com
+n357782909|Saint Mary of the Seven Dolors Church|42.3614|-97.5942|catholic|208 E 5th St|Osmond|NE|68765||https://stmaryofthesevendolors.com/
+n357782915|Immanuel Lutheran Church|42.1050|-97.4492|lutheran|105 W Main St|Hadar|NE|68701|(402) 371-6939|http://www.ilc-sc.com/
+n357782922|Trinity Lutheran Church|42.2739|-97.6645|lutheran|301 W Schneider St|Osmond|NE|68765|(402) 329-4262|http://www.trinitylutheranchurch.com
 n357784149|Saint Peters Lutheran Church|42.0064|-97.0509|lutheran||Pilger|NE
-n357784155|Saint Johns Lutheran Church|42.0087|-97.0494|lutheran||Pilger|NE
+n357784155|Saint Johns Lutheran Church|42.0087|-97.0494|lutheran|150 N Monroe St|Pilger|NE|68768||https://www.trinityroselle.com
 n357784262|New Hope of Norfolk Church of the Nazarene|42.0303|-97.4089|nazarene||Norfolk|NE
 n357784266|Sacred Heart Catholic Church|42.0314|-97.4142|catholic||Norfolk|NE
-n357784269|Trinity Episcopal Church|42.0317|-97.4189|episcopal||Norfolk|NE
+n357784269|Trinity Episcopal Church|42.0317|-97.4189|episcopal|111 S 9th St|Norfolk|NE|68701|(402) 371-3080|http://trinitynorfolk.net/
 n357784272|Faith Hope and Love Church|42.0319|-97.4208|||Norfolk|NE
-n357784275|First Presbyterian Church|42.0320|-97.4208|presbyterian||Norfolk|NE
+n357784275|First Presbyterian Church|42.0320|-97.4208|presbyterian|104 S 10th St|Norfolk|NE|68701|(402) 371-1635|https://www.firstpresnorfolk.com/
 n357784279|First Congregational United Church of Christ|42.0331|-97.4221|ucc|1102 West Norfolk Avenue|Norfolk|NE|68701|(402) 371-0701|http://www.firstcongoucc.org/
-n357784282|Our Savior Lutheran Church|42.0332|-97.4470|lutheran||Norfolk|NE
-n357784286|Westridge United Methodist Church|42.0331|-97.4359|methodist||Norfolk|NE
-n357784289|Mount Olive Lutheran Church|42.0186|-97.4088|lutheran||Norfolk|NE
-n357784292|Grace Lutheran Church|42.0294|-97.4134|lutheran||Norfolk|NE
+n357784282|Our Savior Lutheran Church|42.0332|-97.4470|lutheran|2500 W Norfolk Ave|Norfolk|NE|68701|(402) 371-9005|http://oursav.org
+n357784286|Westridge United Methodist Church|42.0331|-97.4359|methodist|2000 W Norfolk Ave|Norfolk|NE|68701|(402) 371-9630|http://www.norfolkwestridgeumc.org
+n357784289|Mount Olive Lutheran Church|42.0186|-97.4088|lutheran|1212 S 2nd St|Norfolk|NE|68701|(402) 371-0814|http://www.mountolivenorfolk.com
+n357784292|Grace Lutheran Church|42.0294|-97.4134|lutheran|416 W Park Ave|Norfolk|NE|68701|(402) 371-1044|http://gracelutherannorfolk.com/
 n357784297|Grace by Faith Evangelical Lutheran Church|42.0286|-97.4212|lutheran||Norfolk|NE
 n357784300|New Life Church of God|42.0265|-97.4132|pentecostal||Norfolk|NE
 n357784304|Salvation Army Church|42.0261|-97.4212|salvation||Norfolk|NE
-n357784307|Christ Lutheran Church|42.0261|-97.4139|lutheran||Norfolk|NE
-n357784310|First United Methodist Church|42.0306|-97.4123|methodist||Norfolk|NE
-n357784314|Victory Road Assembly of God Church|42.0349|-97.3869|pentecostal||Norfolk|NE
-n357784317|Victory Road Evangelical Free Church|42.0467|-97.3884|||Norfolk|NE
-n357784320|Saint Marys Catholic Church|42.0320|-97.4417|catholic||Norfolk|NE
+n357784307|Christ Lutheran Church|42.0261|-97.4139|lutheran|605 S 5th St|Norfolk|NE|68701|(402) 371-1210|http://www.clnorfolk.org/
+n357784310|First United Methodist Church|42.0306|-97.4123|methodist|406 W Phillip Ave|Norfolk|NE|68701|(402) 371-2785|http://www.norfolkumc.org/
+n357784314|Victory Road Assembly of God Church|42.0349|-97.3869|pentecostal|200 N Victory Rd|Norfolk|NE|68701|(402) 371-6288|http://victoryroad.org/
+n357784317|Victory Road Evangelical Free Church|42.0467|-97.3884||1201 N Victory Rd|Norfolk|NE|68701|(402) 379-1338|http://www.victoryefc.com/
+n357784320|Saint Marys Catholic Church|42.0320|-97.4417|catholic|2301 W Madison Ave|Norfolk|NE|68701|(402) 371-2621|http://www.norfolkcatholic.org
 n357784325|Northern Heights Baptist Church|42.0439|-97.4173|baptist||Norfolk|NE
-n357784328|Saint Pauls Lutheran Church|42.0439|-97.4223|lutheran||Norfolk|NE
+n357784328|Saint Pauls Lutheran Church|42.0439|-97.4223|lutheran|1100 Georgia Ave|Norfolk|NE|68701|(402) 371-1233
 n357784337|Norfolk Restoration Branch of the Church of Jesus Christ|42.0122|-97.4103|||Norfolk|NE
-n357784339|Community Bible Church|42.0286|-97.4017|nondenom||Norfolk|NE
-n357784345|First Baptist Church|42.0480|-97.4120|baptist||Norfolk|NE|||||w
+n357784339|Community Bible Church|42.0286|-97.4017|nondenom|401 E Park Ave|Norfolk|NE|68701|(402) 371-5000|http://www.mycbcnorfolk.com/
+n357784345|First Baptist Church|42.0480|-97.4120|baptist|404 W Benjamin Ave|Norfolk|NE|68701|(402) 371-5609|http://firstbaptistnorfolk.com/||w
 n357784347|Saint John's Lutheran Church|42.0477|-97.4276|lutheran|1300 West Benjamin Avenue|Norfolk|NE|68701|(402) 371-1985|https://stjohnsnorfolk.com/
 n357784349|Christ the Servant Lutheran Church|42.0470|-97.3898|lutheran|1100 East Benjamin Avenue|Norfolk|NE|68701|(402) 379-1775|http://www.christtheservantnorfolk.com/
 n357784358|Covenant Life Christian Center|42.0336|-97.4123|||Norfolk|NE
@@ -96,67 +96,112 @@ n357784360|Norfolk Seventh-day Adventist Church|42.0344|-97.4178|adventist|204 N
 n357784366|Christ is King Community Church|42.0311|-97.4176|nondenom||Norfolk|NE
 n357784368|First Christian Church|42.0466|-97.3841|disciples|1408 East Benjamin Avenue|Norfolk|NE|68701|(402) 371-5734|https://firstchristiannorfolk.org/||w
 n357784373|Glen Park Church of Christ|42.0502|-97.4273|churchofchrist|1501 North 13th Street|Norfolk|NE|68701|(402) 371-4332|https://norfolkcofc.com/
-n357784376|Shepherd of Peace Lutheran Church|42.0373|-97.4649|lutheran||Norfolk|NE
+n357784376|Shepherd of Peace Lutheran Church|42.0373|-97.4649|lutheran|502 N 37th St|Norfolk|NE|68701|(402) 379-1846|http://www.sopnorfolk.com/
 n357784378|Norfolk Baptist Church|42.0274|-97.4160|baptist||Norfolk|NE
 n357784385|Faith Christian Fellowship|42.0278|-97.4161|||Norfolk|NE
 n357784471|Church of Christ|42.0406|-97.8342|churchofchrist||Tilden|NE
-n357784474|Peace United Church of Christ|42.0458|-97.8317|ucc||Tilden|NE
-n357784478|Immanuel Lutheran Church|42.0431|-97.8344|lutheran||Tilden|NE
+n357784474|Peace United Church of Christ|42.0458|-97.8317|ucc|101 W 4th St|Tilden|NE|68781|(402) 368-5955|http://www.ucc.org
+n357784478|Immanuel Lutheran Church|42.0431|-97.8344|lutheran|500 S Center St|Tilden|NE|68781|(402) 368-5690|http://www.ilctilden.com/
 n357784480|Faith United Methodist Church|42.0450|-97.8334|methodist||Tilden|NE
-n357784484|Our Lady of Mount Carmel Church|42.0473|-97.8312|catholic||Tilden|NE
-n357784563|Saint Matthews Lutheran Church|42.0315|-97.7332|lutheran||Meadow Grove|NE
+n357784484|Our Lady of Mount Carmel Church|42.0473|-97.8312|catholic|300 E 2nd St|Tilden|NE|68781|(402) 368-7710|http://www.olmctilden.org/
+n357784563|Saint Matthews Lutheran Church|42.0315|-97.7332|lutheran|216 1st St|Meadow Grove|NE|68752|(402) 634-2933|http://stmatthewslutheranchurch13.placeweb.site/
 n357784566|United Methodist Church|42.0289|-97.7339|methodist||Meadow Grove|NE
 n357784630|Saint Patricks Catholic Church|42.0002|-97.5998|catholic||Battle Creek|NE
-n357784695|First Baptist Church|42.2327|-97.0182|baptist||Wayne|NE
-n357784697|First United Methodist Church|42.2344|-97.0183|methodist||Wayne|NE
-n357784700|First Presbyterian Church|42.2317|-97.0205|presbyterian||Wayne|NE
-n357784703|Faith Baptist Church|42.2328|-97.0159|baptist||Wayne|NE
+n357784695|First Baptist Church|42.2327|-97.0182|baptist|400 Main St|Wayne|NE|68787|(402) 375-3608|https://www.firstenergycorp.com/fehome.html.html
+n357784697|First United Methodist Church|42.2344|-97.0183|methodist|516 Main St|Wayne|NE|68787|(402) 375-2231|http://www.waynefirstumc.org/
+n357784700|First Presbyterian Church|42.2317|-97.0205|presbyterian|216 W 3rd St|Wayne|NE|68787|(402) 375-2669|http://www.fpcwayne.org/
+n357784703|Faith Baptist Church|42.2328|-97.0159|baptist|208 E 4th St|Wayne|NE|68787|(402) 661-0026
 n357784705|First Church of Christ|42.2362|-97.0026|churchofchrist||Wayne|NE
-n357784708|Saint Mary's Catholic Church|42.2369|-97.0124|catholic||Wayne|NE
+n357784708|Saint Mary's Catholic Church|42.2369|-97.0124|catholic|412 E 8th St|Wayne|NE|68787|(402) 375-2000|http://www.familyofic.org/
 n357784710|Praise Assembly of God Church|42.2378|-97.0108|pentecostal||Wayne|NE
-n357784716|Calvary Bible Evangelical Free Church|42.2338|-97.0213|||Wayne|NE
-n357784719|Grace Lutheran Church|42.2378|-97.0167|lutheran||Wayne|NE
-n357784722|Our Savior Lutheran Church|42.2332|-97.0189|lutheran||Wayne|NE
-n357784757|United Methodist Church|42.1770|-97.1816|methodist||Winside|NE
-n357784761|Trinity Lutheran Church|42.1794|-97.1750|lutheran||Winside|NE
-n357784763|Saint Pauls Lutheran Church|42.1773|-97.1749|lutheran||Winside|NE
+n357784716|Calvary Bible Evangelical Free Church|42.2338|-97.0213||502 Lincoln St|Wayne|NE|68787|(402) 375-4946|https://linktr.ee/calvarywayne
+n357784719|Grace Lutheran Church|42.2378|-97.0167|lutheran|904 Logan St|Wayne|NE|68787|(402) 375-1905|http://www.gracewayne.com/
+n357784722|Our Savior Lutheran Church|42.2332|-97.0189|lutheran|421 N Pearl St|Wayne|NE|68787|(402) 375-2899|http://oslcwayne.org/
+n357784757|United Methodist Church|42.1770|-97.1816|methodist|207 Jones St|Winside|NE|68790|(402) 286-4481|http://www.winsideumc.com/
+n357784761|Trinity Lutheran Church|42.1794|-97.1750|lutheran|412 Miner St|Winside|NE|68790|(402) 286-4223
+n357784763|Saint Pauls Lutheran Church|42.1773|-97.1749|lutheran|218 Miner St|Winside|NE|68790|(402) 286-4929
 n357784778|Hoskins Trinity Lutheran Church|42.1105|-97.3094|lutheran||Hoskins|NE
-n357784790|Carroll Methodist Church|42.2745|-97.1917|methodist||Carroll|NE
-n357789936|United Methodist Church|42.4969|-97.5395|methodist||Wausa|NE
-n357789938|Evangelical Covenant Church|42.4969|-97.5370|||Wausa|NE
-n357789940|Thabor Lutheran Church|42.4979|-97.5410|lutheran||Wausa|NE
+n357784790|Carroll Methodist Church|42.2745|-97.1917|methodist|202 Ericson St|Carroll|NE|68723|(402) 585-4562|http://www.carrollumc.org/
+n357789936|United Methodist Church|42.4969|-97.5395|methodist|300 S Sherman St|Wausa|NE|68786|(402) 586-2174|http://www.umc.org
+n357789938|Evangelical Covenant Church|42.4969|-97.5370||600 E Grant St|Wausa|NE|68786|(402) 586-2582|http://www.wausacovenant.org
+n357789940|Thabor Lutheran Church|42.4979|-97.5410|lutheran|301 Norris St|Wausa|NE|68786|(402) 586-2533
 n357790015|Saint Rose of Lima Catholic Church|42.7292|-97.5009|catholic|1316 West 5th Street|Crofton|NE|68730|(402) 388-4814|https://strosestandrew.com/
 n357790018|United Church of Christ|42.7322|-97.5001|ucc||Crofton|NE
 n357790020|Trinity Lutheran Church|42.7311|-97.4970|lutheran||Crofton|NE
 n357790037|Saint Marks Episcopal Church|42.4653|-97.9059|episcopal||Creighton|NE
 n357790042|Grace Bible Church|42.4661|-97.9101|nondenom||Creighton|NE
 n357790046|Congregational Baptist United Church of Christ|42.4646|-97.9066|methodist||Creighton|NE
-n357790049|United Methodist Church|42.4672|-97.9081|methodist||Creighton|NE
+n357790049|United Methodist Church|42.4672|-97.9081|methodist|702 Bryant Ave|Creighton|NE|68729|(402) 992-8601|http://www.umc.org
 n357790059|Center United Church of Christ|42.6106|-97.8784|ucc||Center|NE
-n357790074|Saint Andrews Catholic Church|42.5964|-97.6423|catholic||Bloomfield|NE
-n357790076|United Methodist Church|42.5973|-97.6428|methodist||Bloomfield|NE
-n357790078|First Trinity Lutheran Church|42.5986|-97.6409|lutheran||Bloomfield|NE
-n357790081|Saint Marks Lutheran Church|42.5983|-97.6517|lutheran||Bloomfield|NE
-n3790047407|Journey Christian Church|42.2361|-97.0040|||Wayne|NE
-n5365134388|Discovery Church|42.8696|-97.3942||205 West 3rd Street|Yankton|SD|57078||https://www.discoverychurchyankton.org/
+n357790074|Saint Andrews Catholic Church|42.5964|-97.6423|catholic|304 S McNamara St|Bloomfield|NE|68718|(402) 668-2331|https://ourcatholicfamily.org/
+n357790076|United Methodist Church|42.5973|-97.6428|methodist||Bloomfield|NE|68718|(402) 373-2270|http://www.umc.org/
+n357790078|First Trinity Lutheran Church|42.5986|-97.6409|lutheran|402 E Main St|Bloomfield|NE|68718|(402) 373-4797|http://firsttrinitylutheranchurch.com/
+n357790081|Saint Marks Lutheran Church|42.5983|-97.6517|lutheran|202 S 1st St|Bloomfield|NE|68718|(402) 373-4371
+n3790047407|Journey Christian Church|42.2361|-97.0040||1110 E 7th St|Wayne|NE|68787|(402) 375-4743|http://www.jccwayne.org/
+n5365134388|Discovery Church|42.8696|-97.3942||205 West 3rd Street|Yankton|SD|57078|(605) 689-2211|https://www.discoverychurchyankton.org/
+o100520410720168|St Leo The Great Catholic Church|42.9960|-97.8620|catholic|100 E Nebraska St|Tyndall|SD|57066|(605) 589-3504|http://www.stleotyndall.com/
+o104170100683286|Iglesia Maranatha|42.0331|-97.4101||230 W Norfolk Ave|Norfolk|NE|68701|(402) 380-5253||||es
+o108865443213430|Faith Community Church of Laurel, NE|42.4282|-97.0916|nondenom|302 Elm St|Laurel|NE|68745|(402) 256-3781|https://www.faithcommunitychurchoflaurelne.com/
+o110747572855433|Gospel Grounds|42.8845|-97.4002||1603 Locust St|Yankton|SD|57078|(605) 215-1818|http://www.myrestore.church/
+o111481162030241|Iglesia Nueva Esperanza|42.0288|-97.4215||401 S 11th St|Norfolk|NE|68701|(402) 281-8719||||es
+o114069933264938|Elkhorn River Parish|42.0452|-97.8333||304 S Madison St|Tilden|NE|68781|(402) 928-0384|http://elkhornriverparish.com/
+o12656230983773|St. Wenceslaus Church, Tabor, SD|42.9504|-97.6587|catholic|205 N Lidice St|Tabor|SD|57063|(605) 463-2336|https://stmartintours.org/st-wenceslaus-tabor
+o131606784660777|Good Shepherd Lutheran Church|42.7333|-97.7417|lutheran|89037 539th Ave|Bloomfield|NE|68718|(402) 373-2279|http://gselclindy.weebly.com/
+o132472419497884|Abundant Life Ministries|42.8734|-97.3830||517 Burleigh St|Yankton|SD|57078|(605) 665-0889
+o133440285780415|Springfield UCC|42.8565|-97.8967|ucc||Springfield|SD||(605) 369-2360
+o140927353425365|Harvest Ind Baptist Church|42.9239|-97.2794|baptist|100 W 3rd St|Mission Hill|SD|57046|(605) 668-0708|http://www.harvestindbaptist.org
+o140994048666143|Community of Believers CHURCH|42.4664|-97.9055|||Creighton|NE
+o145068449550940|Iglesia Biblica Palabra de Vida|42.8845|-97.4002||1603 Locust St|Yankton|SD|57078|(402) 851-9874||||es
+o147803264147343|St Paul Lutheran Church - Buffalo Creek, Rural Tilden|42.0311|-97.7341|lutheran||Meadow Grove|NE||(402) 634-2933|http://www.saint-paul-lutheran.com/
+o148161313196150|St. Paul Lutheran|42.3950|-97.0041|lutheran|58085 867 Rd|Concord|NE|68728|(402) 584-2557
+o151320265542450|The Balcony|42.5040|-97.2035|lutheran|Coleridge Middle School|Coleridge|NE|68727|(402) 283-4361|http://immanuellutherancoleridge.org/
+o151971414630887|Faith United Lutheran Church|42.9965|-97.2232|lutheran|44874 303rd St|Volin|SD|57072|(605) 267-2277|https://www.faithunitedlutheranelca.com/
+o166780727106601|Yankton Seventh-Day Adventist Church|42.8759|-97.3998|adventist|722 Locust St|Yankton|SD|57078|(605) 665-1032|https://www.adventistdirectory.org
+o167594902812139|Grace of God Church of Bloomfield Nebraska|42.5997|-97.6466||101 N Washington St|Bloomfield|NE|68718|(402) 841-4281
+o199694884456425|Gayville Lutheran Church|42.8907|-97.1721|lutheran|307 Washington St|Gayville|SD|57031|(605) 267-4342
+o204041642092200|Faith Alive Church|42.8727|-97.3955||501 Cedar St|Yankton|SD|57078|(605) 665-4797|http://www.faithaliveyankton.com/
+o204125828792149|Yankton church of Christ|42.8816|-97.4118|churchofchrist|1114 W 12th St|Yankton|SD|57078|(605) 665-6379|https://sites.google.com/site/yanktonchurchofchrist/home
+o208762063863496|Refuge Church|42.0379|-97.4179||515 Queen City Blvd|Norfolk|NE|68701|(402) 347-5828|https://www.refugechurchnorfolkne.com/
+o211076031415842|Pleasant Valley Lutheran Church|42.9247|-97.0194|lutheran|45918 308th St|Vermillion|SD|57069|(605) 267-2402|http://www.churchfinder.com/.../sd/vermillion/pleasant-valley-lutheran-church
+o21434082378255|Heartland Baptist Church|42.0311|-97.3884|baptist|1213 E Phillip Ave|Norfolk|NE|68701|(402) 371-6372|http://hcnorfolk.com/
+o217992101271956|Church of Our Most Merciful Savior|42.8410|-97.8379||N River Rd|Santee|NE|68760||http://en.wikipedia.org/wiki/index.html
+o220233548586868|Calvary Baptist Church|42.8964|-97.4009|baptist|2407 Broadway Ave|Yankton|SD|57078|(605) 665-5594|http://www.cbchurch.com/
+o23287985630991|Prince of Peace Lutheran Church|42.9096|-97.3893|lutheran|206 E 31st St|Yankton|SD|57078|(605) 657-1033|http://princeofpeacelutheranchurch.com/
+o236873459894794|Harvest Church|42.0110|-97.3737||1810 S Channel Rd|Norfolk|NE|68701|(402) 379-2355|http://www.harvestchurchne.org/
+o243102251096619|Faith Hope & Love Fellowship Creighton, NE|42.4579|-97.9082||504 Oak Street|Creighton|NE|68729|(320) 260-7536
+o247978158650566|Ransom Church - Yankton|42.8865|-97.3963||1804 Broadway Ave|Yankton|SD|57078|(605) 339-3733|https://qr.ransom.church/b69afbe4
+o248486535242913|Restore Church|42.8925|-97.4005||2101 Broadway Ave|Yankton|SD|57078|(605) 215-1818|https://linktr.ee/myrestore.church
+o24945227726559|Congregational Church and Manse (Santee Nebraska)|42.8386|-97.8461|ucc|Niobrara North East|Niobrara|NE|68760||http://en.wikipedia.org/wiki/index.html
+o256722804216185|Celebrate Community Church|42.8696|-97.3926|nondenom|103 W 3rd St|Yankton|SD|57078|(605) 679-7224|http://yankton.church/
+o260762505250955|Kids Campus|42.8832|-97.3844||607 E 15th St|Yankton|SD|57078|(605) 215-1818|https://www.myrestore.church/kidscampus
+o26091683697231|Northern Heights Baptist Church|42.0531|-97.4551|baptist|708 Georgia Ave|Norfolk|NE|68701|(402) 371-6253|https://www.northernheightsbc.com/
+o272166006346274|LifePoint Church|42.0312|-97.4177||715 W Madison Ave|Norfolk|NE|68701|(402) 371-7455|http://www.lifepointne.com/
+o34436716339838|House of Mary Shrine|42.8698|-97.5232|catholic|142 Drees Dr|Yankton|SD|57078|(605) 668-0121|http://www.thehouseofmaryshrine.org
+o35824954155811|Christ the King Lutheran Church|42.8976|-97.3951|lutheran|305 W 25th St|Yankton|SD|57078|(605) 665-8848|http://yanktonchurch.com/
+o38216230308127|New Life Church Of Yankton|42.8813|-97.3973||1101 Broadway Ave Ste 123|Yankton|SD|57078|(605) 760-1389|http://www.newlifeyankton.com
+o46577114952216|Norfolk Baptist Church|42.0393|-97.3783|baptist|1001 N State Highway 35|Norfolk|NE|68701|(402) 640-0260
+o64901369182120|St John's Lutheran Church|42.9986|-97.8637|lutheran|108 W Van Tassel St|Tyndall|SD|57066|(605) 589-3195|http://stjohnstyndalllcms.org/
+o87422204849114|Iglesia Evangelica Linaje Escogido|42.0331|-97.4221||1102 W Norfolk Ave|Norfolk|NE|68701|(402) 860-8094|https://www.youtube.com/@iglesiaevangelicale/streams|||es
+o90315574200106|Tyndall Presbyterian Church|42.9934|-97.8640|presbyterian|200 W 18th Ave|Tyndall|SD|57066|(605) 660-3159|http://tyndallsd.com
+o92756622927374|First Assembly of God|42.8958|-97.4117|pentecostal|801 W 25th St|Yankton|SD|57078|(605) 665-6362|http://www.yanktonassembly.com
 r3565713|Sacred Heart Monastary|42.8720|-97.4100|catholic||Yankton|SD
-w1178221634|Redeeming Grace|42.8874|-97.3828|other||Yankton|SD
-w1276288060|Vangen Lutheran Churc|42.9239|-97.2822|lutheran||Mission Hill|SD
-w1276289452|Vangen Church|42.9261|-97.2648|||Mission Hill|SD
+w1178221634|Redeeming Grace|42.8874|-97.3828|other|708 E 19th St|Yankton|SD|57078|(605) 665-6317|http://www.redeeminggracebc.org/
+w1276288060|Vangen Lutheran Churc|42.9239|-97.2822|lutheran|300 3rd St|Mission Hill|SD|57046|(605) 665-5426|http://vangenlutheranchurch.placeweb.site
+w1276289452|Vangen Church|42.9261|-97.2648|||Mission Hill|SD||(605) 665-2686|http://en.wikipedia.org/wiki/index.html
 w1306920465|Sacred Heart Church|42.7435|-97.1720|catholic||Wynot|NE
-w1314664181|Zion Lutheran Church|42.4631|-97.9058|lutheran||Creighton|NE
-w1314664488|Saint Ludgers Catholic Church|42.4700|-97.9082|catholic||Creighton|NE
-w1357173318|Emmanuel Reformed Church|42.8582|-97.8966|reformed||Springfield|SD
-w1357173322|Our Savior Lutheran Church|42.8583|-97.8936|lutheran||Springfield|SD
+w1314664181|Zion Lutheran Church|42.4631|-97.9058|lutheran|1101 Redick Ave|Creighton|NE|68729|(402) 358-5228
+w1314664488|Saint Ludgers Catholic Church|42.4700|-97.9082|catholic|407 Clark Ave|Creighton|NE|68729|(402) 358-3443
+w1357173318|Emmanuel Reformed Church|42.8582|-97.8966|reformed|1112 College St|Springfield|SD|57062|(605) 369-5596|http://www.emmanuelreformed.com/
+w1357173322|Our Savior Lutheran Church|42.8583|-97.8936|lutheran|12th St|Springfield|SD|57062|(605) 369-2386
 w166535882|Bergen Church|42.7897|-97.0918|||Vermillion|SD
-w265345334|Bishop Marty Chapel|42.8725|-97.4093|||Yankton|SD
-w314169057|First United Methodist Church|42.8808|-97.3947|methodist||Yankton|SD
-w315417828|NewLife Church|42.8726|-97.3809|nondenom|800 East 4th Street|Yankton|SD|57078||https://newlifeyankton.com/|Su 11:00|w
+w265345334|Bishop Marty Chapel|42.8725|-97.4093|catholic|1005 W 8th St|Yankton|SD|57078|(605) 668-6000|http://yanktonbenedictines.org
+w314169057|First United Methodist Church|42.8808|-97.3947|methodist|207 W 11th St|Yankton|SD|57078|(605) 665-2991|http://www.firstumcyankton.org/
+w315417828|NewLife Church|42.8726|-97.3809|nondenom|800 East 4th Street|Yankton|SD|57078|(605) 760-1389|https://newlifeyankton.com/|Su 11:00|w
 w544691533|Union Presbyterian Church|42.4119|-97.2068|presbyterian||Belden|NE
 w566002416|St. Patrick's Catholic Church|42.0003|-97.5999|catholic|109 North 3rd Street|Battle Creek|NE|68715
-w593215103|River City Assembly of God Church|42.8975|-97.4053|pentecostal||Yankton|SD
-w593215169|Riverview Reformed|42.8854|-97.3814|reformed||Yankton|SD
+w593215103|River City Assembly of God Church|42.8975|-97.4053|pentecostal|801 W 25th St|Yankton|SD|57078|(605) 665-6362|https://rivercityag.life/
+w593215169|Riverview Reformed|42.8854|-97.3814|reformed|1700 Burleigh St|Yankton|SD|57078|(605) 665-9204|http://www.riverviewreformed.org
 w686232567|First Congregational Church|42.6193|-97.2687|ucc||Hartington|NE
 w723838194|Lakeport Church|42.9146|-97.5829|||Yankton|SD
 w769404598|Peace Church|42.0795|-97.3293||84512 560 Avenue|Norfolk|NE|68701
-w781581621|Faith Hope and Love Fellowship|42.4581|-97.9016|||Creighton|NE
+w781581621|Faith Hope and Love Fellowship|42.4581|-97.9016||504 Oak St|Creighton|NE|68729|(402) 358-3780

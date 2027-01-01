@@ -1,47 +1,83 @@
-n3452373826|Hope Lutheran Church|47.8718|-94.2793|lutheran||Northome|MN
+n3452373826|Hope Lutheran Church|47.8718|-94.2793|lutheran|12234 3rd St|Northome|MN|56661|(218) 897-5654
 n4532585221|Immanuel Lutheran Church & School|47.0536|-94.5252|lutheran|4656 MN-200|Walker|MN|56484|(218) 547-3156|http://immanuellutheranwalker.org/
 n4544412160|Kabekona Community Church|47.2216|-94.8673|nondenom|23966 Old Cemetary Road|Laporte|MN|56461|(218) 224-2827|https://kabekona.org/
-n4801372790|Faith Lutheran Church|47.7358|-94.5424|lutheran|4th Street Northeast|Blackduck|MN|56630
+n4801372790|Faith Lutheran Church|47.7358|-94.5424|lutheran|4th Street Northeast|Blackduck|MN|56630|(218) 835-6296|http://www.faithlutheranchurchblackduck.org/
 n6603240668|Saint Antipas Episcopal Church|47.8786|-94.9128|episcopal||Redby|MN
 n6617116813|Tolgen Church|47.9727|-94.6675|||Kelliher|MN
-n6629030239|Gemmel Community Church|47.9723|-94.1249|nondenom||Northome|MN
+n6629030239|Gemmel Community Church|47.9723|-94.1249|nondenom|10609 Ut 20|Northome|MN|56660|(218) 897-5966
 n6703832093|Chapel in the Pines|47.5092|-94.9650|||Bemidji|MN
 n6814455042|St Michael's Catholic Church|47.8732|-94.2769|catholic||Northome|MN
 n6814455043|Northome Community Church|47.8744|-94.2797|nondenom||Northome|MN
 n8235232104|St Catherine's Catholic Church|47.6340|-94.1376|catholic||Max|MN
 n9346511307|Bena Alliance Church|47.3421|-94.2092|||Bena|MN
-w1076175633|St. Charles Catholic Church|47.3807|-94.6036|catholic||Cass Lake|MN
-w1381634870|Northern Bible Church|47.5528|-94.8842|nondenom|8612 Irvine Avenue Northwest|Bemidji|MN|56601
-w1418169671|Northwoods Church|47.0962|-94.5869||500 8th Street|Walker|MN|56484|(218) 547-6312||Mo 09:00-03:30; Sa off
-w309128161|Calvary Lutheran Church|47.4371|-94.8626|lutheran|2508 Washington Avenue South|Bemidji|MN|56601|(218) 751-1893|||w
-w381427765|Bemidji Seventh-day Adventist Church|47.5118|-94.9694|adventist||Bemidji|MN
-w387030464|First Assembly of God|47.4582|-94.8541|pentecostal||Bemidji|MN
-w387030466|Mt. Zion Church;Mt Zion Church|47.4573|-94.8586|||Bemidji|MN
-w390746251|Hope Lutheran Church|47.0971|-94.5895|lutheran||Walker|MN
+o102749287181148|Church of Christ|47.4616|-94.9078|churchofchrist|692 Mag Seven Ct SW|Bemidji|MN|56601|(218) 444-7895|http://bemidjichurch.com/
+o107363303363665|St Johns Catholic Church Nebish MN|47.7718|-94.8503|catholic|27867 Irvine Ave NE|Puposky|MN|56667|(218) 647-8300|https://www.triparish.org/
+o112456348559937|Cornerstone Church|47.0419|-94.5389||6500 MN-371|Walker|MN|56484|(218) 547-1919|http://www.cornerstonewalker.org/
+o124336648107146|United Methodist Church|47.3804|-94.6048|methodist|302 Elm Ave NW|Cass Lake|MN|56633|(218) 335-2373|http://www.umc.org
+o125101397287737|Churches United|47.4571|-94.8590||414 Lincoln Ave SE|Bemidji|MN|56601|(218) 444-1380|http://bemidjicu.org/
+o128961460424833|Faith Baptist Church|47.4546|-94.8313|baptist|2531 Roosevelt Rd SE|Bemidji|MN|56601|(218) 751-4506|http://faithbaptistbemidji.com/
+o131664735824768|Our Saviour's Lutheran Church|47.9421|-94.4510|lutheran|249 Main St W|Kelliher|MN|56650|(218) 647-8606|https://www.youtube.com/@oursaviorslutherankelliher6903
+o139139895504107|Kitchi Pines Mennonite Church|47.5094|-94.4872|mennonite||Pennington|MN|56630|(218) 835-6589|http://kitchipineschurch.placeweb.site/
+o179495856487434|Ridgewood Baptist Church|47.4844|-94.9211|baptist|2795 15th St NW|Bemidji|MN|56601|(218) 444-4723|http://www.ridgewoodbaptist.com/
+o183379956551497|Zion Lutheran Church|47.7320|-94.5488|lutheran|217 Main St|Blackduck|MN|56630|(218) 835-4530|http://Www.nbelp.org/
+o186973560159475|Lake George Bible Chapel|47.2033|-94.9889||37285 US-71|Lake George|MN|56458|(920) 471-3545|https://www.youtube.com/@LakeGeorgeBibleChapel
+o198652803545456|Presbyterian Church|47.7442|-94.5492|presbyterian|23285 Gate Ln NE|Blackduck|MN|56630|(218) 835-6651|http://www.pcusa.org
+o200001855701117|Trinity Lutheran Church|47.4970|-94.8792|lutheran|123 29th St NE|Bemidji|MN|56601|(218) 444-4441|http://www.trinitybemidji.org/
+o200007059346530|Malvik Lutheran Church|47.3446|-94.7822|lutheran|27689 474th St|Laporte|MN|56461|(218) 444-4112
+o206446960875747|Aardahl Lutheran Church|47.4319|-94.7994|lutheran|2920 Van Buren Ave SE|Bemidji|MN|56601|(218) 444-8865|http://www.aardahllutheran.com/
+o227522351960831|St Patrick's Catholic Church|47.9450|-94.4483|catholic|131 5th St NE|Kelliher|MN|56650|(218) 647-8300|http://www.triparish.org/
+o23101281084079|Our Redeemer's Lutheran Church|47.6773|-94.9069|lutheran|PO Box 9|Puposky|MN|56667||http://ourredeemers.blogspot.com/
+o231620189361902|Guthrie Community Bible Church|47.2952|-94.7908|nondenom|43948 275th Ave|Laporte|MN|56461|(218) 224-2110
+o232398298521335|St John's Lutheran Church|47.0030|-94.7252|lutheran|110 Pleasant Ave SE|Akeley|MN|56433|(218) 652-3779|http://www.stjohnspr.org
+o248667889551754|The Reach|47.3804|-94.6049||302 Elm Ave NW|Cass Lake|MN|56633|(214) 727-6070
+o24970465223762|Redby St. Antipas Cementry Episcopal Church|47.8772|-94.9200|episcopal||Redby|MN
+o256588776203049|Alvwood Evangelical Free Church|47.7256|-94.2669||58712 County Road 131|Blackduck|MN|56630|(218) 659-4681
+o264430246791415|First Lutheran Church|47.0039|-94.7250|lutheran|10 Pleasant Ave SE|Akeley|MN|56433|(218) 652-3335|http://flcakeley.org/
+o279401617060266|Chippewa Bible Church|47.0516|-94.4373|nondenom|2981 State 200 NW|Walker|MN|56484|(218) 335-6590
+o36813146021059|Calvary Convenant Church|47.8267|-94.1105||65839 County Road 26|Northome|MN|56661|(218) 897-5684|http://www.calvarycovchurch.org
+o40826043279751|Akeley Methodist Church|47.0020|-94.7275|methodist|17 1st St SE|Akeley|MN|56433|(218) 652-2572|http://www.akeleyumc.org/
+o43735499960948|Boy River Log Chapel|47.1676|-94.1213||329 E 2nd Ave|Boy River|MN|56672|(218) 889-2237
+o47124558197687|St Ann Parish Hall|47.7336|-94.5469||372 1st St NE|Blackduck|MN|56630|(218) 835-6676|https://www.triparish.org
+o49915347870906|Kabekona Free Methodist Church|47.2353|-94.8749|methodist|23576 398th St|Laporte|MN|56461|(218) 224-2548|http://fmcusa.org
+o54039410685160|Tenstrike Community Church Pastor|47.6606|-94.7349|nondenom|10051 S Gull Lake Rd NE|Tenstrike|MN|56683|(218) 586-2854|http://tenstrikechurch.com
+o65671157918013|Steven Williams Precisely Sharp|47.3865|-94.7770||50274 279th Ave|Bemidji|MN|56601|(218) 444-7895|http://preciselysharp.com
+o74052312331957|Community Church Walker UCC|47.1018|-94.5922|ucc|1100 Minnesota Ave W|Walker|MN|56484|(218) 547-1093|http://www.uccwalker.com/
+o81491836179268|New Salem Lutheran Church|47.5972|-94.7666|lutheran|7491 Island View Dr NE|Turtle River|MN|56601|(218) 586-2262|https://www.newsalemlutheran.org/index.html
+o91452852242500|Cass Lake Alliance|47.3795|-94.6022||21 2nd St NE|Cass Lake|MN|56633|(218) 335-8892|http://www.casslakealliancechurch.org/
+o916874683133|Northern Bible Church|47.4948|-94.8850|nondenom|2618 Irvine Ave NW|Bemidji|MN|56601|(218) 444-2654
+o94921917506370|St Peters Episcopal Church|47.3805|-94.6058|episcopal|301 Cedar Ave|Cass Lake|MN|56633|(218) 335-3933
+w1076175633|St. Charles Catholic Church|47.3807|-94.6036|catholic|308 Central Ave|Cass Lake|MN|56633|(218) 335-2359|http://www.dioceseduluth.org/Cass-Lake--St--Charles
+w1381634870|Northern Bible Church|47.5528|-94.8842|nondenom|8612 Irvine Avenue Northwest|Bemidji|MN|56601|(218) 444-2654|http://www.NorthernBible.com/
+w1418169671|Northwoods Church|47.0962|-94.5869||500 8th Street|Walker|MN|56484|(218) 547-6312|https://www.youtube.com/@NorthwoodsChurchWalkerMN|Mo 09:00-03:30; Sa off
+w309128161|Calvary Lutheran Church|47.4371|-94.8626|lutheran|2508 Washington Avenue South|Bemidji|MN|56601|(218) 751-1893|http://www.calvarybemidji.org/||w
+w381427765|Bemidji Seventh-day Adventist Church|47.5118|-94.9694|adventist|4400 Eckles Rd NW|Bemidji|MN|56601|(218) 333-7322|http://www.bemidjisdachurch.com/
+w387030464|First Assembly of God|47.4582|-94.8541|pentecostal|1015 4th St SE|Bemidji|MN|56601|(218) 751-2485|http://bemidjiag.org/
+w387030466|Mt. Zion Church;Mt Zion Church|47.4573|-94.8586||414 Lincoln Ave SE|Bemidji|MN|56601|(218) 751-8000|http://mtzionbemidji.org/
+w390746251|Hope Lutheran Church|47.0971|-94.5895|lutheran|305 10th St S|Walker|MN|56484|(218) 547-1850|http://www.hopelutheranchurch-walker.com/
 w487702214|Blackduck Evangelical Free Church|47.7276|-94.5562||241 Oscar Ave SW|Blackduck|MN|56630
 w542998574|Trinity Lutheran Church|47.3824|-94.6458|lutheran|6810 US 2 W|Cass Lake|MN|56633|(218) 335-6393|||w
 w592453179|Bethel Lutheran Church|47.5190|-94.8841|lutheran|5232 Irvine Avenue Northwest|Bemidji|MN|56601|(218) 444-4746|https://www.bethelbemidji.org|Su 09:00-10:00
-w618980261|Tenstrike Community Church|47.6580|-94.6797|nondenom||Tenstrike|MN
-w639174476|Crossroads Church|47.5002|-94.9124|||Bemidji|MN
+w618980261|Tenstrike Community Church|47.6580|-94.6797|nondenom|145 Dudrey St|Tenstrike|MN|56683|(218) 586-2960|https://www.tenstrikecommunitychurch.com/
+w639174476|Crossroads Church|47.5002|-94.9124||3354 Laurel Dr NW|Bemidji|MN|56601|(218) 444-8205|http://www.crossroadsnorth.org/
 w639174489|St. Mark's Lutheran Church|47.5047|-94.9138|lutheran||Bemidji|MN
-w672433405|Trinity Lutheran Church|47.1999|-94.9962|lutheran||Lake George|MN
+w672433405|Trinity Lutheran Church|47.1999|-94.9962|lutheran|37115 US-71|Lake George|MN|56458|(218) 699-3693|http://trinitylakegeorge.org/
 w672572469|Laporte Community Baptist Church|47.2133|-94.7543|baptist|155 Main Street West|Laporte|MN|56461|(218) 224-2542|https://www.manta.com/c/mmd9tgl/laporte-community-baptist-chr
-w672574090|Trinity Lutheran Church|47.2159|-94.7520|lutheran|2nd St NE|Laporte|MN|56461|(218) 224-3266
-w673132607|Northwoods Baptist Church|47.4701|-94.8809|baptist||Bemidji|MN
-w673156167|Saint Philip's Catholic Church|47.4749|-94.8806|catholic|702 Beltrami Avenue Northwest|Bemidji|MN|||https://stphilipsbemidji.org/
-w673165779|People's Church|47.4765|-94.8840|lutheran||Bemidji|MN
-w673165780|Bemidji United Methodist Church|47.4769|-94.8810|methodist||Bemidji|MN
-w673165781|First Lutheran Church|47.4769|-94.8790|lutheran||Bemidji|MN
-w692655609|First Presbyterian Church|47.4729|-94.8832|presbyterian||Bemidji|MN
+w672574090|Trinity Lutheran Church|47.2159|-94.7520|lutheran|2nd St NE|Laporte|MN|56461|(218) 224-3266|http://www.tlclaporte.com/
+w673132607|Northwoods Baptist Church|47.4701|-94.8809|baptist|216 Beltrami Ave NW|Bemidji|MN|56601|(218) 444-7142|https://www.youtube.com/@northwoodsbaptistchurch4948
+w673156167|Saint Philip's Catholic Church|47.4749|-94.8806|catholic|702 Beltrami Avenue Northwest|Bemidji|MN|56601|(218) 444-4262|https://stphilipsbemidji.org/
+w673165779|People's Church|47.4765|-94.8840|lutheran|824 America Ave NW|Bemidji|MN|56601|(218) 444-8240|http://www.peopleschurch-elca.org/contact-us.html
+w673165780|Bemidji United Methodist Church|47.4769|-94.8810|methodist|924 Beltrami Ave NW|Bemidji|MN|56601|(218) 751-3503|https://bemidjiumc.com/
+w673165781|First Lutheran Church|47.4769|-94.8790|lutheran|900 Bemidji Ave N|Bemidji|MN|56601|(218) 444-5302|https://www.flcbemidji.org/worshipwithus
+w692655609|First Presbyterian Church|47.4729|-94.8832|presbyterian|501 Minnesota Ave NW|Bemidji|MN|56601|(218) 444-5016|http://www.firstpresbji.com
 w692657173|Calvary Chapel|47.4730|-94.8851|nondenom||Bemidji|MN
-w692658738|St Bartholomew's Church|47.4865|-94.8850|||Bemidji|MN
-w699696583|House of Prayer Bemidji|47.4851|-94.8757|||Bemidji|MN
+w692658738|St Bartholomew's Church|47.4865|-94.8850||1800 Irvine Ave NW|Bemidji|MN|56601|(218) 444-7131|http://stbartsbemidji.org
+w699696583|House of Prayer Bemidji|47.4851|-94.8757||1701 Birch Ln NE|Bemidji|MN|56601|(218) 368-7998|http://bemidjihop.com/
 w711534058|Christian Science Society|47.4815|-94.8809|||Bemidji|MN
-w711534064|Bethany Free Lutheran Church|47.4807|-94.8809|lutheran|1300 Beltrami Avenue Northwest|Bemidji|MN|56601
-w713143574|Evangelical Coventant Church|47.5090|-94.9575|||Bemidji|MN
-w713150125|First Baptist Church|47.4945|-94.9026|baptist||Bemidji|MN
-w714070669|Evangelical Free Church of Bemidji|47.4399|-94.8659|||Bemidji|MN
-w714464865|Bemidji Baptist Church|47.4411|-94.8425|baptist||Bemidji|MN
+w711534064|Bethany Free Lutheran Church|47.4807|-94.8809|lutheran|1300 Beltrami Avenue Northwest|Bemidji|MN|56601|(218) 759-9188
+w713143574|Evangelical Coventant Church|47.5090|-94.9575||5405 Hart Ln NW|Bemidji|MN|56601|(218) 751-3699|http://bemidjicovenant.com/
+w713150125|First Baptist Church|47.4945|-94.9026|baptist|1555 Paul Bunyan Dr NW|Bemidji|MN|56601|(218) 444-6556|http://fbcbemidji.org/
+w714070669|Evangelical Free Church of Bemidji|47.4399|-94.8659||115 Carr Lake Rd SW|Bemidji|MN|56601|(218) 751-8834|https://efcbemidji.org
+w714464865|Bemidji Baptist Church|47.4411|-94.8425|baptist|2130 Paul Bunyan Dr SE|Bemidji|MN|56601|(218) 751-9311|https://www.bemidjibaptist.com/
 w719378338|New Life Church|47.4554|-94.8620|||Bemidji|MN
 w960163704|St Agnes Catholic Church|47.1001|-94.5769|catholic|210 Division Street|Walker|MN|56484|(218) 547-1054|https://www.stagnesandsacredheart.com/
 w962688595|Calvary Evangelical Free Church|47.1021|-94.5975||5925 Oberly Loop Northwest|Walker|MN|56484|(218) 547-1897|https://www.calvarychurchwalker.org/|Mo-Th 09:00-17:00; Fr 09:00-12:00; Sa off; Su 08:30-12:00

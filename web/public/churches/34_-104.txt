@@ -1,34 +1,117 @@
 n10046294609|Saint Catherine of Siena|34.4273|-103.6335|catholic||Melrose|NM
 n10046294647|Melrose Methodist Church|34.4292|-103.6310|methodist||Melrose|NM||(575) 253-4508
-n11060746934|First Church Of God In Christ|34.4109|-103.2466|pentecostal||Clovis|NM
-n11704810957|Victory Life Church|34.1709|-103.3370||605 West 18th Street|Portales|NM|88130
-n13847968200|Forrest Community Church|34.7959|-103.6014|nondenom|217 NM 210|Forrest|NM|88427
+n11060746934|First Church Of God In Christ|34.4109|-103.2466|pentecostal|3400 Vinton St|Clovis|NM|88101|(254) 217-3880|http://www.fcogic.org/
+n11704810957|Victory Life Church|34.1709|-103.3370||605 West 18th Street|Portales|NM|88130|(575) 356-4901|https://tithe.ly/give
+n13847968200|Forrest Community Church|34.7959|-103.6014|nondenom|217 NM 210|Forrest|NM|88427|(405) 532-7374|http://forrestcommunitych.wixsite.com/2020
 n357571792|Central Church|34.1273|-103.5019|||Portales|NM
 n357573485|Fairview Church|34.4201|-103.1986|||Clovis|NM
-n357573927|Forest Heights Church|34.3802|-103.1961|||Clovis|NM
+n357573927|Forest Heights Church|34.3802|-103.1961|baptist|1701 S Prince St|Clovis|NM|88101|(575) 763-7860
 n357589555|Advent Christian Church|34.4190|-103.1736|||Clovis|NM
 n357606504|Church of the Nazarene|34.8199|-103.2147|nazarene||Grady|NM
-n357606605|Place of Prayer;Faith Christian Fellowship Church|34.4330|-103.1775|||Clovis|NM
+n357606605|Place of Prayer;Faith Christian Fellowship Church|34.4330|-103.1775||3401 N Norris St|Clovis|NM|88101|(575) 762-7751|https://www.legacychurch.com/cloviscampus
 n357608046|First Baptist Church|34.4328|-103.6296|baptist|102 West Wisconsin|Melrose|NM|88124|(575) 253-4403|https://fbctyler.org/
 n357608117|Rosedale Baptist Church|34.8212|-103.2143|baptist||Grady|NM
-w1159998406|House First Baptist Church|34.6479|-103.9043|baptist|304 North Ash Street|House|NM
+o106403045099189|Triangle Baptist Church|34.4097|-103.2460|baptist|3211 Cesar Chavez Dr|Clovis|NM|88101|(575) 693-4928|http://www.trianglebaptist.com/
+o1083780885464|Third and Kilgore Church of Christ|34.1875|-103.3169|churchofchrist|1701 E 3rd St|Portales|NM|88130|(575) 356-6150|http://www.3kchurch.org/
+o109654783833938|Restoration Baptist Church of Clovis NM|34.4011|-103.2029|baptist|302 Gidding St|Clovis|NM|88101|(575) 762-2926|https://restorationclovis.com/
+o109890614040273|Empowerment Temple Church|34.4065|-103.2169||816 Davis St|Clovis|NM|88101|(575) 218-3000
+o119148737573192|Sandia Church Clovis|34.4282|-103.2228||1100 W Manana Blvd|Clovis|NM|88101|(575) 763-3471|http://www.sandiachurchclovis.com/
+o11924140109014|First Methodist Church|34.4135|-103.1869|methodist|1501 Sycamore St|Clovis|NM|88101|(575) 763-3461|http://www.firstclovis.com/
+o123133206583383|Hillside Christian Church|34.4122|-103.2080||300 W 14th St|Clovis|NM|88101|(575) 935-8463|http://hillsideonline.com/clovis
+o123883191432000|Oasis Church Of The Way|34.4021|-103.2063||122 W 4th St|Clovis|NM|88101|(575) 222-8985|http://www.jesusistight.com
+o124598057157364|Living Stones Nazarene Church|34.4159|-103.1796|nazarene|1800 N Norris St|Clovis|NM|88101|(575) 769-1971|http://livingstonesnaz.com/
+o136785057650651|Clovis Church of the Brethren|34.4280|-103.2058|mennonite|101 Acoma Dr|Clovis|NM|88101|(575) 271-8665|http://www.brethren.org/church/40045-clovis.html
+o137787710412380|New Life Assembly Of God|34.4191|-103.2113|pentecostal|517 W 21st St|Clovis|NM|88101|(575) 763-3221|http://www.clovisnewlife.org/
+o142407944760597|Gone Fishin Ministry|34.4208|-103.1926||1108 Oakhurst Rd|Clovis|NM|88101|(575) 762-9100
+o144156521537093|GracePointe Church|34.1805|-103.3465||207 S Avenue K|Portales|NM|88130|(575) 226-1940|https://www.gracepointenm.com/
+o149239082270401|Faith In Christ Lutheran Church|34.1769|-103.3451|lutheran|1024 W 14th Ln|Portales|NM|88130|(575) 356-2510|http://www.lcms.org
+o15143061400375|Westbrook Baptist Church|34.4132|-103.2144|baptist|1420 N Thornton St|Clovis|NM|88101|(575) 762-2152|http://www.wbcclovis.com/
+o153201774270019|Clovis Landmark Missionary Baptist Church|34.4212|-103.2216|baptist|2300 Williams Ave|Clovis|NM|88101|(575) 218-6240|http://clovislandmark.com/
+o155573666245117|Living Faith Church|34.1676|-103.3351||8234 State Hwy 206|Portales|NM|88130|(575) 356-6734
+o157369992567072|St Johns Baptist Church|34.4107|-103.2362|baptist|1215 Gila St|Clovis|NM|88101|(575) 762-2266|http://www.stjohnmbcclovis.org/index.html
+o157515303444792|St. James Episcopal Church in Clovis|34.4095|-103.2050|episcopal|1117 N Main St|Clovis|NM|88101|(575) 760-6257|https://stjameschurchclovis.com/
+o159465603679237|Central Christian Church|34.1750|-103.3293||1528 S Main Ave|Portales|NM|88130|(575) 356-6001|https://www.centralwired.org/
+o160450241304629|Apostolic Truth|34.3908|-103.0488|pentecostal||Texico|NM|88135
+o162352469132495|Church of Christ|34.4197|-103.2249|churchofchrist|1720 W 21st St|Clovis|NM|88101|(575) 769-2138|http://www.21ststreetcoc.org
+o162814097767929|Calvary Baptist Church|34.4054|-103.2169|baptist|720 Davis St|Clovis|NM|88101|(575) 762-1350|http://www.calvarybaptist.org/
+o16303285246652|4th and Cameo Street Church|34.4015|-103.2228||321 Cameo St|Clovis|NM|88101|(575) 763-2296|http://www.church-of-christ.org
+o165133187338329|Grace Covenant Reformed Church|34.4189|-103.2238|reformed|1705 W 21st St|Clovis|NM|88101|(575) 268-3978|http://clovisreformed.com/
+o166119758325909|Community Bible Church - E NM and W TX|34.3907|-103.0476|nondenom|221 Anderson St|Texico|NM|88135|(575) 742-8522|https://cbcnmtx.org/
+o169813583105943|Gracia Church|34.4060|-103.2120||800 Hinkle St|Clovis|NM|88101|(575) 219-7357|http://graciachurchclovis.org/
+o172617893944597|Parkland Baptist Church|34.4224|-103.1940|baptist|921 Parkland Dr|Clovis|NM|88101|(575) 762-1779|http://www.parklandonline.net/
+o177625546973393|Orthodox Church Fellowship of Clovis|34.4091|-103.2034|orthodox|1101 Pile St|Clovis|NM|88101|(575) 693-0703|http://www.clovisorthodox.org/
+o180372682786959|St Helen Catholic Church|34.1742|-103.3526|catholic|1600 S Avenue O|Portales|NM|88130|(575) 356-4241|http://www.sthelenportales.org/
+o187588824238422|Grace Fellowship Baptist Church|34.1687|-103.3294|baptist|2000 S Main Ave|Portales|NM|88130|(575) 226-3839|http://www.gfbcportales.com/
+o188602834493124|First Baptist Church|34.1842|-103.3400|baptist|100 S Avenue C|Portales|NM|88130|(575) 356-6761
+o189690757541905|The Redemmed Christian Church of God|34.4339|-103.2268|pentecostal|2225 W Llano Estacado Blvd|Clovis|NM|88101|(575) 219-4487|http://rccg.org
+o192230016551027|Servant's Heart Chapel|34.4283|-103.2054||101 Acoma Dr|Clovis|NM|88101|(575) 737-8310|http://www.servantsheartchapel.org/
+o192477215983546|Iglesia Apostolica de la Fe en Cristo Jesus|34.3795|-103.1962|pentecostal|1711 S Prince St|Clovis|NM|88101|(915) 820-7569|https://www.iafcj.org/|||es
+o196790820461940|Grace Fellowship Church|34.4019|-103.1693||500 Schepps Blvd|Clovis|NM|88101|(575) 762-9300|https://gracefellowshipclovis.com/
+o198033605737101|Portales Valley Church of Christ|34.1742|-103.3555|churchofchrist|1809 W 2nd St|Portales|NM|88130|(575) 226-3333
+o202855228983667|Apostolic Bible Center|34.4025|-103.2140|pentecostal|421 N Thornton St|Clovis|NM|88101
+o203163465647145|Generations Building|34.1758|-103.3355||529 W 15th St #501|Portales|NM|88130|(575) 359-1559|https://generations.snappages.site/
+o205806403783820|San Jose Mission|34.3904|-103.0480||216 Anderson St|Texico|NM|88135|(575) 763-4445
+o207844224368745|Arch Baptist Church|34.1136|-103.1445|baptist|1566 NM-88|Portales|NM|88130|(575) 276-8295
+o212308551058369|Portales Church of the Nazarene|34.1787|-103.3416|nazarene|823 W University Dr|Portales|NM|88130|(575) 356-6255
+o216024643977537|Portales Seventh-Day Adventist Church|34.1833|-103.3431|adventist|112 N Avenue F|Portales|NM|88130|(505) 717-7604|https://www.adventistdirectory.org
+o217917427298760|Pleasant Hill Baptist Church|34.5208|-103.0713|baptist|291 NM-77|Texico|NM|88135|(575) 389-5334|http://www.pleasanthillbc.net
+o220955909556229|Ancla Clovis|34.4014|-103.2041||320 Pile St|Clovis|NM|88101|(575) 218-3501|http://www.anclaclovis.com/
+o221059111600183|Highland Baptist Church|34.4207|-103.2053|baptist|2201 N Main St|Clovis|NM|88101|(575) 763-7942|http://www.HighlandClovis.com/
+o222298969542784|Trinity Lutheran Church|34.4188|-103.2237|lutheran|1705 W 21st St|Clovis|NM|88101|(575) 763-4816|http://tlcelca.org
+o224055276239906|The Potter's House Christian Fellowship Church|34.4019|-103.2055||400 N Main St|Clovis|NM|88101|(575) 799-0284|https://www.mapquest.com/.../potters-house-christian-center-364107529
+o230710071424419|Now Glory Ministries|34.4091|-103.1937||1101 N Oak St|Clovis|NM|88101|(505) 742-8655|http://www.nowgloryministries.org
+o232885019873587|Portales Church of God|34.1898|-103.3220|pentecostal|1427 E Amazon St|Portales|NM|88130|(575) 356-8484|http://www.portalescog.com/
+o236402663612225|Clovis Bethel|34.4141|-103.1785||1521 N Norris St|Clovis|NM|88101|(575) 762-4100|http://www.clovisbethel.com/
+o237120206669365|Living Water Church|34.4117|-103.2056||1314 N Main St|Clovis|NM|88101
+o252119062863773|First Christian Church|34.4152|-103.2056|disciples|1700 N Main St|Clovis|NM|88101|(575) 763-7113|http://www.fccclovis.com/
+o255161233917011|High Plains Baptist Church|34.4200|-103.1686|baptist|2800 E 21st St|Clovis|NM|88101|(575) 769-1382|http://www.highplainsbaptist.com/
+o257580510217437|Clovis Seventh-Day Adventist Church|34.4335|-103.1880|adventist|1501 E Llano Estacado Blvd|Clovis|NM|88101|(575) 762-2322|http://www.adventist.org/
+o25795393180607|Church of Christ|34.4260|-103.6283|churchofchrist|221 Main St|Melrose|NM|88124|(575) 253-4209
+o271629938939451|Ranchvale Baptist Church|34.4925|-103.3191|baptist|1696 C R 16|Clovis|NM|88101|(575) 985-2437|http://www.ranchvalebaptistchurch.com/
+o276752358437968|Southside church of Christ|34.1712|-103.3320|churchofchrist|221 W 18th St|Portales|NM|88130|(575) 359-0559|http://www.church-of-christ.org
+o277462062251090|Prince Street Baptist Church|34.4028|-103.1961|baptist|421 N Prince St #7734|Clovis|NM|88101|(575) 762-4220|http://www.psbcnm.com
+o277902658446265|Calvary Church|34.4003|-103.1907|pentecostal|212 Ash St|Clovis|NM|88101|(575) 769-0329|http://www.upci.org
+o280647646833931|Iglesia Monte de Sion Pentecostal|34.4037|-103.2447|pentecostal|169 El Camino St|Clovis|NM|88101|(323) 873-5991||||es
+o28843391772082|Trinity United Methodist Church|34.4199|-103.2217|methodist|1320 W 21st St|Clovis|NM|88101|(575) 763-7450|http://www.trinityumc.org/
+o31502022482611|Living Word Church of God|34.4191|-103.1735|pentecostal|2101 E 21st St|Clovis|NM|88101|(575) 763-6796
+o31542652496184|Legacy Church|34.1718|-103.3411||820 W 18th St|Portales|NM|88130|(575) 562-7761|https://www.legacychurch.com/portalescampus
+o32858964100695|Legacy Life Family Church|34.4045|-103.2056||622 N Main St|Clovis|NM|88101|(575) 769-2461|http://www.legacyclovis.com/
+o33712853141343|Iglesia De Dios|34.4108|-103.2131||1220 Calhoun St|Clovis|NM|88101|(575) 762-2135||||es
+o33985376173125|Korean Full Gospel Church|34.4021|-103.2076|pentecostal|405 N Connelly St|Clovis|NM|88101|(575) 791-1453||||ko
+o3564037550204|Fellowship Baptist Church|34.1735|-103.3411|baptist|820 W 17th St|Portales|NM|88130|(575) 356-5373
+o39239716904142|First United Methodist Church|34.4306|-103.6311|methodist|611 N 2nd St|Melrose|NM|88124|(575) 253-4507|http://www.umc.org
+o47714131700423|Spirit of Life Church of God|34.4012|-103.1950|pentecostal|904 E Grand Ave|Clovis|NM|88101|(407) 692-0027|http://Clovischurchgod.com/
+o48770351423319|Portales Church|34.1816|-103.3346|pentecostal|601 S Avenue B|Portales|NM|88130|(575) 356-5778|https://www.portales.church/
+o49310457735631|Central Baptist Church|34.4243|-103.1772|baptist|2501 N Norris St|Clovis|NM|88101|(575) 762-4727|http://www.Connect2Central.com/
+o5110369203859|Kingswood Methodist Church|34.4246|-103.2065|methodist|2600 N Main St|Clovis|NM|88101|(575) 762-1253|http://www.kingswoodclovis.com/
+o52122897221122|St. Paul Community Church of God In Christ|34.4139|-103.2148|pentecostal|1500 N Thornton St|Clovis|NM|88101|(575) 693-0686
+o53382575385079|Brazos Street Church of Christ|34.1904|-103.3295|churchofchrist|841 E Brazos St|Portales|NM|88130|(575) 356-4515
+o62836922019510|Emmanuel Baptist Church|34.1930|-103.3262|baptist|524 N Globe Ave|Portales|NM|88130|(575) 356-8275|http://emmanuelportales.com/
+o67344312367877|Trinity Episcopal Church|34.1799|-103.3456|episcopal|1116 W 3rd St|Portales|NM|88130|(575) 356-6860|http://www.episcopalchurch.org/parish/trinity-episcopal-church-portales-nm
+o73519028215755|Waypoint Christian Church|34.4337|-103.1887||1401 E Llano Estacado Blvd|Clovis|NM|88101|(575) 799-0657|https://www.waypointclovis.com/
+o75945395022125|Calvary Chapel Clovis|34.4202|-103.2212|nondenom|1320 W 21st St|Clovis|NM|88101|(575) 218-5701|http://www.calvarychapelclovis.com/
+o76728759572834|Hamlin Memorial Methodist Church|34.3854|-103.0380|methodist|324 5th St|Farwell|TX|79325|(806) 481-3689|http://Hamlinmemorial.com/
+o77544363096020|Bethlehem Baptist Church|34.3990|-103.2134|baptist|104 Calhoun St|Clovis|NM|88101|(575) 762-4223|https://bethlehembaptistchurchclovis.org/
+o81286631224127|Fbc Farwell|34.3840|-103.0383|baptist|404 Avenue E|Farwell|TX|79325|(806) 481-3202|http://www.fbcfarwell.org/
+o91800600637046|Immanuel Lutheran Church|34.4087|-103.1961|lutheran|1021 N Prince St|Clovis|NM|88101|(575) 763-4526|http://immanuellutheranclovisnm.org/
+w1159998406|House First Baptist Church|34.6479|-103.9043|baptist|304 North Ash Street|House|NM|88121|(575) 279-7893
 w1159998413|First Baptist Church|34.6467|-103.9042|baptist|||NM
-w1256064926|First Presbyterian Church|34.1824|-103.3428|presbyterian|108 South Avenue F|Portales|NM|88130||http://portalespresbyterian.org/
+w1256064926|First Presbyterian Church|34.1824|-103.3428|presbyterian|108 South Avenue F|Portales|NM|88130|(575) 356-5533|http://portalespresbyterian.org/
 w1256646369|Apostolic Lighthouse Church|34.1863|-103.3364|pentecostal|121 South Main Avenue|Portales|NM|88130
-w1256928959|Calvary Baptist Church|34.1703|-103.3459|baptist|1101 West 18th Street|Portales|NM|88130||https://calvarybaptistportales.com/
+w1256928959|Calvary Baptist Church|34.1703|-103.3459|baptist|1101 West 18th Street|Portales|NM|88130|(575) 356-4273|https://calvarybaptistportales.com/
 w1259125253|Revelation Ministries|34.1681|-103.3366||2012 South Avenue D|Portales|NM|88130
-w1295401893|Iglesia Bautista Betel|34.1673|-103.3520|baptist|633 South Roosevelt Road S|Portales|NM|88130|||||es
-w1377137768|Westminster Presbyterian Church|34.4307|-103.2147|presbyterian||Clovis|NM
+w1295401893|Iglesia Bautista Betel|34.1673|-103.3520|baptist|633 South Roosevelt Road S|Portales|NM|88130|(575) 226-0489||||es
+w1377137768|Westminster Presbyterian Church|34.4307|-103.2147|presbyterian|3112 N Thornton St|Clovis|NM|88101|(575) 762-1217|http://www.facebook.com/Westminsterpresclovis
 w227688968|Baptist Student Union|34.1785|-103.3465|baptist|1307 South Avenue K|Portales|NM|88130
 w227688972|Christian Campus House|34.1804|-103.3463||223 South Avenue K|Portales|NM|88130|(575) 356-6001|https://www.centralwired.org/
-w227688973|Church of Christ Student Center|34.1806|-103.3463|churchofchrist|207 South Avenue K|Portales|NM|88130
+w227688973|Church of Christ Student Center|34.1806|-103.3463|churchofchrist|207 South Avenue K|Portales|NM|88130|(575) 356-6150|http://www.3kchurch.org/
 w227688980|Presbyterian Center|34.1789|-103.3464|presbyterian||Portales|NM
 w227688983|Wesley Foundation|34.1770|-103.3466|methodist|1417 South Avenue K|Portales|NM
 w365464408|Grady Baptist Church|34.8223|-103.3160|baptist|210 East Franklin Street|Grady|NM|88120|(575) 357-2525
 w365614699|Grady United Methodist Church|34.8228|-103.3147|methodist|Franklin Street & Barton Avenue|Grady|NM|88120|(575) 799-8530
-w755771042|First Baptist Church of Texico|34.3906|-103.0460|baptist|224 Turner Street|Texico|NM|88135
-w755774167|First Baptist Church|34.3842|-103.0383|baptist|404 Avenue E South|Farwell|TX|79325
+w755771042|First Baptist Church of Texico|34.3906|-103.0460|baptist|224 Turner Street|Texico|NM|88135|(575) 482-3632|http://www.firstbaptisttexico.org
+w755774167|First Baptist Church|34.3842|-103.0383|baptist|404 Avenue E South|Farwell|TX|79325|(806) 481-3201
 w759457276|Our Lady of Guadalupe Catholic Church|34.3994|-103.2174|catholic|108 North Davis Street|Clovis|NM|88101|(575) 763-4445|https://www.ologsj.org/
-w759458597|Sacred Heart Catholic Church|34.4073|-103.2098|catholic|921 North Merriwether Street|Clovis|NM|88101|(575) 763-6947
+w759458597|Sacred Heart Catholic Church|34.4073|-103.2098|catholic|921 North Merriwether Street|Clovis|NM|88101|(575) 763-6947|http://www.sacredheartclovis.com/contact-us
 w812446068|Floyd United Church|34.2150|-103.5738||1536 NM Highway 267|Floyd|NM|88118
-w812446100|Floyd Baptist Church|34.2124|-103.5814|baptist|314 South Roosevelt Road Ag|Floyd|NM|88118
+w812446100|Floyd Baptist Church|34.2124|-103.5814|baptist|314 South Roosevelt Road Ag|Floyd|NM|88118|(575) 226-0153

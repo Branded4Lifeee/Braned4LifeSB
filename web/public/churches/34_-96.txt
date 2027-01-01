@@ -1,17 +1,17 @@
-n12720645623|North Town Church of Christ|34.9518|-95.7616|churchofchrist||McAlester|OK||(918) 423-7332|http://www.mcalesterchurchofchrist.org/
-n13714475703|Cornerstone Baptist Church|34.9425|-95.7311|baptist||Krebs|OK
-n13714477510|Northside Assembly of God|34.9619|-95.7238|pentecostal||McAlester|OK
+n12720645623|North Town Church of Christ|34.9518|-95.7616|churchofchrist|2400 N Main St|McAlester|OK|74501|(918) 423-7332|http://www.mcalesterchurchofchrist.org/
+n13714475703|Cornerstone Baptist Church|34.9425|-95.7311|baptist|2137 N George Nigh Expy|Krebs|OK|74501|(918) 426-4005|http://www.cbcmcalester.com
+n13714477510|Northside Assembly of God|34.9619|-95.7238|pentecostal|3602 N George Nigh Expy|McAlester|OK|74501|(918) 423-5392|http://northsideassembly.tv/
 n13714487809|Lakewood Church & School|34.9015|-95.7481|||McAlester|OK
-n13714618427|Frink Baptist Church|34.8837|-95.7899|baptist||McAlester|OK
-n13802816794|New Beginnings Church|34.8976|-95.7535|||McAlester|OK
+n13714618427|Frink Baptist Church|34.8837|-95.7899|baptist|4121 Frink Rd|McAlester|OK|74501|(918) 423-5230|http://www.frinkbaptist.com
+n13802816794|New Beginnings Church|34.8976|-95.7535||1402 Tanglewood Dr|McAlester|OK|74501|(918) 423-8383|https://www.nbchurch.online/
 n3518444007|Miller Baptist Church|34.3202|-95.7444|baptist||Antlers|OK
 n357385531|Ash Creek Church|34.9892|-95.5687|||McAlester|OK
 n357386503|Blackjack Church|34.1865|-95.2611|||Rattan|OK
-n357386700|Boiling Springs Church|34.9298|-95.3230|||Wilburton|OK
+n357386700|Boiling Springs Church|34.9298|-95.3230|baptist|1092 NW 1003 Ave|Wilburton|OK|74578
 n357386851|Box Springs Church|34.0622|-95.3264|||Sawyer|OK
 n357387184|Brushy Church|34.7562|-95.7233|||Blanco|OK
 n357387387|Buffalo Church|34.6598|-95.3305|||Clayton|OK
-n357387818|Cambria Church|34.8834|-95.5050|||Hartshorne|OK
+n357387818|Cambria Church|34.8834|-95.5050||10796 SW 120th Rd|Hartshorne|OK|74578
 n357388467|Center Point Church|34.2507|-95.8144|||Antlers|OK
 n357389296|Cloudy Church|34.3068|-95.2733|||Rattan|OK
 n357389757|Countyline Church|34.3962|-95.0380||||OK
@@ -20,14 +20,14 @@ n357390061|Cupco Church|34.6960|-95.3096|||Clayton|OK
 n357390208|Darwin Church|34.2434|-95.7578|||Antlers|OK
 n357392970|Friendship Church|34.6329|-95.2216|||Albion|OK
 n357393401|Goodwater Church|34.1801|-95.2641|||Rattan|OK
-n357393657|Green Hill Church|34.7384|-95.0030|||Talihina|OK
+n357393657|Green Hill Church|34.7384|-95.0030|baptist|41641 Greenhill Rd|Talihina|OK|74571
 n357393804|Gum Creek Church|34.8257|-95.3578|||Wilburton|OK
 n357394113|Harpers Valley Church|34.7165|-95.9872|||Kiowa|OK
 n357394371|Head Church|34.6512|-95.0338|||Albion|OK
 n357394621|High Hill Church|34.9593|-95.6314|||Krebs|OK
 n357394917|Homers Chapel|34.0257|-95.9286|||Boswell|OK
 n357395934|Kellond Church|34.2443|-95.6408|||Antlers|OK
-n357398017|McGee Church|34.5215|-95.7936||||OK
+n357398017|McGee Church|34.5215|-95.7936|baptist|11014 Gabbart Rd||OK|74569|(940) 399-7069
 n357398589|Mission Church|34.6659|-95.4058|||Clayton|OK
 n357398978|Mount Nebo Church|34.8873|-95.5478|||Haileyville|OK
 n357399357|Myrtle Day Church|34.2118|-95.9272|||Atoka|OK
@@ -54,110 +54,250 @@ n357406963|Union Chapel|34.8873|-95.5080|||Hartshorne|OK
 n357408365|White Sands Church|34.0559|-95.0875|||Valliant|OK
 n357409240|Zion Church|34.9790|-95.8958|||McAlester|OK
 n357411766|Saint James Church Number 2|34.0620|-95.8625|||Boswell|OK
-n357459550|Church of Christ|34.2326|-95.6197|churchofchrist||Antlers|OK
+n357459550|Church of Christ|34.2326|-95.6197|churchofchrist|201 NE A St|Antlers|OK|74523|(580) 298-2220|http://www.church-of-christ.org
 n357459557|Church of the Nazarene|34.2326|-95.6194|nazarene||Antlers|OK
 n357459565|First Christian Church|34.2373|-95.6202|disciples||Antlers|OK
 n357459581|Souls Harbor Church|34.2362|-95.6197|||Antlers|OK
-n357459587|Saint Agnes Catholic Church|34.2319|-95.6153|catholic||Antlers|OK
+n357459587|Saint Agnes Catholic Church|34.2319|-95.6153|catholic|102 NE D St|Antlers|OK|74523|(580) 298-5204
 n357463187|First Assembly of God Church|34.0051|-95.0929|pentecostal||Valliant|OK
 n357463196|J. Leland Burkett Ministries Church|34.0076|-95.0883|||Valliant|OK
-n357463207|United Methodist Church|34.0039|-95.0950|methodist||Valliant|OK
-n357463213|Valliant Church of God|34.0061|-95.0927|pentecostal||Valliant|OK
-n357463618|First Baptist Church|34.9218|-95.3102|baptist||Wilburton|OK
-n357463647|First Baptist Church|34.0626|-95.0019|baptist||Wright City|OK
-n357465441|First Baptist Church|34.0105|-95.5096|baptist||Hugo|OK
-n357465444|First Christian Church|34.0121|-95.5096|disciples||Hugo|OK
-n357465446|First United Methodist Church|34.0120|-95.5141|methodist||Hugo|OK
+n357463207|United Methodist Church|34.0039|-95.0950|methodist|101 N Burris St|Valliant|OK|74764|(580) 933-4393|http://www.umc.org/
+n357463213|Valliant Church of God|34.0061|-95.0927|pentecostal|612 N Dalton Ave|Valliant|OK|74764|(580) 933-4366|http://www.ag.org/
+n357463618|First Baptist Church|34.9218|-95.3102|baptist|101 W Blair Ave|Wilburton|OK|74578|(918) 465-3472|http://www.fbcwilburton.com/
+n357463647|First Baptist Church|34.0626|-95.0019|baptist|200 E 4th St|Wright City|OK|74766|(580) 981-2296|http://fbcwrightcity.org
+n357465441|First Baptist Church|34.0105|-95.5096|baptist|300 E Jackson St|Hugo|OK|74743|(580) 326-9663|http://www.fbchugo.org
+n357465444|First Christian Church|34.0121|-95.5096|disciples|301 E Kirk St|Hugo|OK|74743|(580) 326-2533|http://firstchristianparis.com/
+n357465446|First United Methodist Church|34.0120|-95.5141|methodist|201 E Kirk St|Hugo|OK|74743|(580) 326-6392|http://www.umc.org/
 n357465458|Wesley United Methodist Church|34.0069|-95.5193|methodist||Hugo|OK
 n357465460|West Kiamichi Church|34.0070|-95.5282|||Hugo|OK
 n357466000|Abounding Grace Fellowhip Church|34.9154|-95.7728|||McAlester|OK
-n357466004|Calvary Baptist Church|34.9268|-95.7594|baptist||McAlester|OK
-n357466008|Central Christian Church|34.9080|-95.7610|||McAlester|OK
+n357466004|Calvary Baptist Church|34.9268|-95.7594|baptist|429 S 9th St|McAlester|OK|74501|(918) 423-4532|http://www.cbcmok.com/
+n357466008|Central Christian Church|34.9080|-95.7610||920 E Central Ave|McAlester|OK|74501|(918) 423-1995|http://www.centralcc.us
 n357466010|Christ United Methodist Church|34.9545|-95.7653|methodist||McAlester|OK
 n357466012|Church of Christ|34.9132|-95.7730|churchofchrist||McAlester|OK
-n357466019|East Lawn Church of God|34.9232|-95.7608|pentecostal||McAlester|OK
-n357466021|Emmanuel Baptist Church|34.9554|-95.7722|baptist||McAlester|OK
+n357466019|East Lawn Church of God|34.9232|-95.7608|pentecostal|900 E Comanche Ave|McAlester|OK|74501|(918) 558-0678|http://ahcogok.churchtrac.com/
+n357466021|Emmanuel Baptist Church|34.9554|-95.7722|baptist|2625 N Hickory St|McAlester|OK|74501|(918) 470-5753|http://www.emmanuel-baptist-church.com
 n357466024|Fellowship Free Will Baptist Church|34.9473|-95.7572|baptist||McAlester|OK
 n357466026|First Assembly of God Church|34.9073|-95.7630|pentecostal||McAlester|OK
-n357466027|First Baptist Church|34.9343|-95.7697|baptist||McAlester|OK
+n357466027|First Baptist Church|34.9343|-95.7697|baptist|100 E Washington Ave|McAlester|OK|74501|(918) 423-0990|http://firstbaptist.info/
 n357466030|First Christian Church|34.9337|-95.7683|disciples||McAlester|OK
-n357466033|First Church of the Nazarene|34.9376|-95.7796|nazarene||McAlester|OK
-n357466046|Hillcrest Baptist Church|34.9279|-95.7780|baptist||McAlester|OK
-n357466052|Living Word Church|34.9456|-95.7694|||McAlester|OK
-n357466054|Mount Triumph Baptist Church|34.9112|-95.7658|baptist||McAlester|OK
+n357466033|First Church of the Nazarene|34.9376|-95.7796|nazarene|700 W Adams Ave|McAlester|OK|74501|(918) 423-7999|https://secure.subsplash.com/ui/access/4Q8FT5/
+n357466046|Hillcrest Baptist Church|34.9279|-95.7780|baptist|610 S C St|McAlester|OK|74501|(918) 423-0329|http://hillcrestbaptistchurch.net
+n357466052|Living Word Church|34.9456|-95.7694||103 W Taylor Ave|McAlester|OK|74501|(918) 426-4580|http://www.livingwordmca.com/
+n357466054|Mount Triumph Baptist Church|34.9112|-95.7658|baptist||McAlester|OK||(918) 423-4249|https://www.mapquest.com/.../mount-triumph-baptist-church-278604063
 n357466057|New Life Assembly of Faith Church|34.9384|-95.7667|||McAlester|OK
 n357466060|North McAlester Baptist Church|34.9623|-95.7650|baptist||McAlester|OK
-n357466063|Northgate Baptist Church|34.9443|-95.7722|baptist||McAlester|OK
+n357466063|Northgate Baptist Church|34.9443|-95.7722|baptist|1110 N Hickory St|McAlester|OK|74501|(918) 423-2027|http://www.myngbc.com
 n357466065|Friendship Seventh-day Adventist Church|34.9413|-95.7713|adventist|300 West Jackson Avenue|McAlester|OK|74501|(918) 423-4202|https://friendship23.adventistchurchconnect.org/
-n357466068|Seventh - Day Adventist Church|34.9263|-95.7633|adventist||McAlester|OK
-n357466073|Saint Johns Catholic Church|34.9330|-95.7649|catholic||McAlester|OK
+n357466068|Seventh - Day Adventist Church|34.9263|-95.7633|adventist|620 E Delaware Ave|McAlester|OK|74501|(918) 820-0116|https://www.adventistdirectory.org
+n357466073|Saint Johns Catholic Church|34.9330|-95.7649|catholic|300 E Washington Ave|McAlester|OK|74501|(918) 423-0810|http://stjohn-mcalester.org/
 n357466081|Trinity Baptist Church|34.9225|-95.7697|baptist||McAlester|OK
-n357466083|United Pentecostal Church|34.9399|-95.7705|pentecostal||McAlester|OK
-n357466089|Victory Park Baptist Church|34.9397|-95.7571|baptist||McAlester|OK
+n357466083|United Pentecostal Church|34.9399|-95.7705|pentecostal|201 W Jackson Ave|McAlester|OK|74501|(918) 423-8747|http://www.upci.org
+n357466089|Victory Park Baptist Church|34.9397|-95.7571|baptist|601 E Harrison Ave|McAlester|OK|74501|(918) 423-3120|http://victorypark.church/
 n357466097|West Bethel Baptist Church|34.9326|-95.7805|baptist||McAlester|OK
 n357466106|Wilberton Congregation Church|34.9270|-95.7622|||McAlester|OK
 n3577362428|Immaculate Conception Catholic Church|34.0031|-95.4861|catholic|196 Bearden Springs Road|Hugo|OK|74743|(580) 326-3602|https://www.dioceseoftulsa.org/index.cfm?load=org&org=45
 n4742282151|New Life Apostolic Church|34.2275|-95.6249|pentecostal|402 Southwest 4th Street|Antlers|OK|74523|(580) 298-9893|https://www.newlifeantlers.com/|Su 10:00; We 19:00
-n9918216801|Savanna Baptist Church|34.8294|-95.8427|baptist||Savanna|OK
+n9918216801|Savanna Baptist Church|34.8294|-95.8427|baptist|9418 US-69|Savanna|OK|74565|(918) 470-7398|http://www.fbc-sav.org/
+o101043178940529|New Hope Freewill Baptist Worship Center|34.7526|-95.0317|baptist|103 Roberts St|Talihina|OK|74571||https://www.youtube.com/channel/UCf70vTvoadAy1-U6O5s6Klg
+o101961309121559|Rufe Baptist Church|34.1230|-95.1470|baptist|1 Main St|Rufe|OK|74755|(580) 876-3670
+o104163516276734|First Assembly of God|34.0682|-95.0029|pentecostal|1000 Main St|Wright City|OK|74766|(580) 981-2754
+o107223316031292|First Baptist Church Clayton, Oklahoma|34.5895|-95.3560|baptist|309 N 3rd St|Clayton|OK|74536||http://www.firstclayton.com/
+o115418644567949|First Baptist Church|34.7517|-95.0462|baptist|404 Emmert St|Talihina|OK|74571|(918) 567-2758|http://www.talihina.church/
+o117263756231137|Felker Freewill Baptist Church|34.0412|-95.0512|baptist||Valliant|OK|74764|(580) 933-7177
+o117748526400877|New Hope Church Of God|34.0013|-95.4862|pentecostal|238 Bearden Spring Rd|Hugo|OK|74743|(580) 743-6065|https://bbcfde2e.churchtrac.com/
+o118830142492629|Living Word Fellowship|34.2305|-95.6238||215 W Main St|Antlers|OK|74523|(580) 271-0854
+o121413946148196|Moyers Baptist Church|34.3253|-95.6537|baptist|414196 E 1855 Rd|Moyers|OK|74557
+o122677949519639|First Bible Baptist Church|34.9074|-95.7737|baptist|Rt 6|McAlester|OK|74501|(918) 421-9424
+o123632537720111|Tabernacle of Praise Worship Center|34.9272|-95.7545|pentecostal|1121 E Chickasaw Ave|McAlester|OK|74501|(918) 715-3123|http://www.topworshipcenter.org/
+o12687652949923|Mt. Olive Missionary Baptist Church|34.4571|-95.9237|baptist|8942 E Greasy Bend Rd|Stringtown|OK|74569
+o127650840905617|Church of God - Seventh Day of McAlester|34.9450|-95.7647|pentecostal|5 E Taylor Ave|McAlester|OK|74501|(918) 423-4248|http://www.mcalestercog7d.com/
+o131603163943272|Mount Nebo Baptist Church|34.8429|-95.5635|baptist|404 S 7th St|Hartshorne|OK|74547|(918) 916-4490|https://bit.ly/3pxWu32
+o134861686318731|First Assembly of God|34.9191|-95.3037|pentecostal|401 E Main St|Wilburton|OK|74578|(918) 465-3659
+o135100863021004|St Catherine of Siena|34.7539|-95.0447||2nd St|Talihina|OK|74571|(918) 567-2587
+o135358082226496|Shoals Baptist Church|34.0162|-95.2689|baptist|1683 N 4290 Rd|Fort Towson|OK|74735
+o136370773319329|Trinity Baptist Church|34.0093|-95.1310|baptist|US-70|Valliant|OK|74764|(580) 933-4869
+o137578942989321|Oasis McAlester|34.9411|-95.7713||201 W Jackson Ave|McAlester|OK|74501|(918) 820-0429|https://instagram.com/oasismcalester
+o140462591194269|Grace Indian Baptist Church|34.7502|-95.0298|baptist|1403 8th St|Talihina|OK|74571|(918) 658-8885
+o141104605398939|Falfa Church|34.5907|-95.3511|||Clayton|OK|||https://www.yellowpagesgoesgreen.org/Talihina-OK/Falfa
+o141450571442080|Fresh Beginnings Church|34.3336|-95.4685||184690 US-271|Finley|OK|74543|(580) 317-3902
+o143865486887895|Calvary Temple Church|34.2289|-95.8219||1950 E Sandy Spring Rd|Atoka|OK|74525||https://www.punchbowl.com/vendors/ok-oklahoma/atoka/2027811
+o14386842755359|Valliant Church of Christ|34.0161|-95.0884|churchofchrist|1001 N|Valliant|OK|74764|(580) 933-4800
+o148227136022771|Second Baptist Church|34.9559|-95.7581|baptist|416 E Smith Ave|McAlester|OK|74501|(918) 423-4385|http://secondb.org
+o149128023470612|Assembly of God Church|34.7484|-95.0434|pentecostal|807 Dallas St|Talihina|OK|74571|(918) 567-3355|http://www.ag.org/
+o150979276876634|Christ's Church of Nashoba|34.4827|-95.2145||Christ Church|Nashoba|OK|74558|(918) 424-8251
+o151727401170349|Pathway To Truth Church|34.9251|-95.7107||324 SE Monroe Ave|Krebs|OK|74501|(918) 302-0202|http://pathwaytotruthchurch.net
+o152046556559660|Soper Assembly of God|34.0322|-95.6964|pentecostal|421 Clay St|Soper|OK|74759
+o157977891765968|North A Street Church of Christ|34.9503|-95.7680|churchofchrist|2120 N A St|McAlester|OK|74501|(918) 423-3445|http://www.northacoc.org/
+o159466058199478|Peace of the Rock|34.9326|-95.7688||113 N 1st St|McAlester|OK|74501|(918) 423-2000
+o161115224905811|St Joseph's Catholic Church|34.9326|-95.7185|catholic|290 NW Church St|Krebs|OK|74554|(918) 423-6695|http://stjoseph-krebs.org/
+o162091638719357|Corinth Baptist Church|34.0160|-95.5371|baptist|141 W Main St|Hugo|OK|74743|(580) 326-0810|http://www.corinthbaptistchurch.com
+o165416285792381|Elevate Student Ministries|34.1997|-95.3409||Hwy 3|Rattan|OK|74562|(580) 587-2480|http://www.victoryassembly.net
+o167500697593063|Rattan First Baptist Church|34.2009|-95.4211|baptist|101 W Main St|Rattan|OK|74562
+o169618814619684|Methodist Church|34.2338|-95.6211|methodist|243 N High St|Antlers|OK|74523|(580) 298-3137|http://elsberryumchurch.org
+o170534767946985|WESTSIDE Church Of Christ|34.0070|-95.5282|churchofchrist|1306 W Kiamichi St|Hugo|OK|74743|(903) 249-1537|http://www.churches-of-christ.net
+o173108471933161|The Bible Church Ministries, Inc.|34.8901|-95.5473|nondenom|409 Nebo Rd|Hartshorne|OK|74547|(918) 421-0688
+o173492606390875|Buffalo Valley Baptist Church|34.7316|-95.2497|baptist|4152 SE Highway 63|Talihina|OK|74571|(918) 522-4335|http://www.buffalovalleybaptist.com/
+o174079263870869|Victory Life Boswell|34.0288|-95.8781||611 West St|Boswell|OK|74727|(580) 566-2885|http://www.victorylifechurch.com/
+o174093440512088|First Indian Baptist Church|34.9441|-95.7785|baptist|608 W Tyler Ave|McAlester|OK|74501|(918) 302-0501|https://first-indian-baptist-church-ok-2.hub.biz
+o174657017018387|First Baptist Church|34.0288|-95.8690|baptist|600 6th St|Boswell|OK|74727|(580) 566-2410|http://FBCBoswell.com/
+o178629732658776|First Christian Church|34.8447|-95.5563|disciples|127 S 10th St|Hartshorne|OK|74547|(918) 297-2248|https://disciples.org/congregations/claiming-their-names
+o178673482835931|Arpela Nazarene Church|34.9359|-95.9658|nazarene|420 S Arpelar Rd|McAlester|OK|74501|(918) 429-8655
+o183510401004806|War Cry Ministries|34.7522|-95.0449||400 Church St|Talihina|OK|74571|(918) 448-9797
+o184224163743572|The Gate, I am the gate for the sheep. John 10:7|34.9331|-95.7691||18 E Carl Albert Pkwy|McAlester|OK|74501|(918) 916-6457
+o189343618365465|Unity Baptist Church|34.0163|-95.5209|baptist|806 W Arthur St|Hugo|OK|74743|(580) 326-3759|https://www.emmanuel-baptist-church.com
+o191927431970318|Haileyville Christian Church|34.8559|-95.5783||613 Parkway Ave|Haileyville|OK|74546|(918) 297-3214
+o192339286731439|Faith Tabernacle Church|34.9283|-95.7718|pentecostal|1 W Kiowa Ave|McAlester|OK|74501|(918) 423-7839|http://faithtabernacle.org.ng
+o192704301854336|McAlester Missionary Baptist Church|34.9561|-95.7472|baptist|1265 W Hereford Ln|McAlester|OK|74501|(918) 318-5937|https://youtube.com/@mcalestermbc
+o192745035207130|Victory Baptist Church of Drummonds, TN|34.4521|-95.1256|baptist||Drummonds|TN||(901) 835-2880|http://vbcdrummonds.com/
+o196123558364654|Roundup Cowboy Church|34.2343|-95.6410||100 SW O St|Antlers|OK|74523|(580) 317-3406|http://www.cowboychurchantlers.org
+o196965339483582|First Presbyterian Church|34.9333|-95.7656|presbyterian|222 E Washington Ave|McAlester|OK|74501|(918) 423-2186|http://fpcmcalester.com/
+o197419635765130|First Baptist Church|34.0022|-95.0921|baptist|101 E Wilson St|Valliant|OK|74764|(580) 933-7128|http://www.fbcvalliant.com/
+o197483492473762|Living Water Church|34.2370|-95.6204||510 N High St|Antlers|OK|74523|(580) 298-3225
+o208483322358402|Haywood Baptist Church|34.8862|-95.9499|baptist|72 S Prince St|McAlester|OK|74501|(918) 424-5660|http://haywoodbaptist.com/
+o209334364802532|Nolia Assembly Of God Church|34.5267|-95.1737|pentecostal|442970 E 1750 Rd|Nashoba|OK|74558|(918) 755-4369
+o213134737417194|Apostolic Tabernacle (Hugo, OK)|34.0419|-95.5792|pentecostal|PO Box 691/ Hwy 70 W (2 Miles West of Bypass)|Hugo|OK|74743
+o220850544865333|C & Tyler Church of Christ|34.9439|-95.7746|churchofchrist|429 W Tyler Ave|McAlester|OK|74501|(918) 916-0628
+o225705423164795|Bob Myers Church-Antlers, Ok|34.2338|-95.6133||1106 NE E St|Antlers|OK|74523
+o225814250918732|First Presbyterian Church|34.0109|-95.5103|presbyterian|219 E Jackson St|Hugo|OK|74743|(580) 326-2390|https://rebecca7172.wixsite.com/hugopresbyterian
+o227372002010008|First Baptist Church|34.7233|-95.8990|baptist|525 S Grand St|Kiowa|OK|74553|(918) 432-5304|http://www.abc-usa.org
+o228645010456562|Life Church|34.8942|-95.7693||1300 S George Nigh Expy|McAlester|OK|74501|(918) 423-7773|https://lifechurchok.churchcenter.com/registrations/events/3399374
+o229007269290990|McAlester First United Methodist Church|34.9086|-95.7568|methodist|1501 S 13th St|McAlester|OK|74501|(918) 423-6136|http://www.mcalesterfirst.com/
+o229272146942181|Arpelar Faith AG Church|34.8556|-95.5909||12776 E US Highway 270|McAlester|OK|74501||http://www.arpelarfaithag.com/
+o229743339307575|St George's Anglican Church, McAlester OK|34.9325|-95.7722|episcopal|200 W Choctaw Ave|McAlester|OK|74501||http://www.anglicanmcalester.org/
+o230412585291070|Farris AG|34.2594|-95.8666||9012 S Farris Rd|Atoka|OK|74525|(580) 364-3231|http://Oasischurchfarris.org/
+o231699792433939|Hugo Seventh-Day Adventist Church|34.0119|-95.4822|adventist|2627 Kirk St|Hugo|OK|74743|(580) 326-6812|http://www.hugook.adventistchurch.org/
+o23314246832862|Victory Baptist Church|34.7537|-95.0417|baptist|200 5th St|Talihina|OK|74571|(918) 567-2220|http://www.victorybaptisttalihina.net
+o233573954457691|Catholic Parish|34.9234|-95.3205|catholic|102 Center Point Rd|Wilburton|OK|74578|(918) 465-3996
+o236525580003970|First Pentacostal Church of Hartshorne|34.8532|-95.5557||900 N 9th St|Hartshorne|OK|74547|(918) 297-2893
+o23763618422375|First Baptist Church|34.8438|-95.5553|baptist|1023 Lehigh Ave|Hartshorne|OK|74547|(918) 297-3931|http://www.inallthingspray.org/biblepathway&id=17
+o239331106102247|Eosc Bcm|34.9127|-95.3257||1116 W Main St|Wilburton|OK|74578|(918) 465-3884|https://easternbcm.wordpress.com
+o241535079430356|William-Anderson UMC|34.0218|-95.5178|methodist|1209 N D St|Hugo|OK|74743|(580) 372-4771|http://www.umc-oimc.org/churches/southeast-region/william-anderson-united-methodist-church
+o241786120441094|First United Methodist Church|34.9200|-95.3067|methodist|209 E Ada Ave|Wilburton|OK|74578|(918) 465-3322
+o242983544030586|Soper First Baptist Church! (:|34.0357|-95.6947|baptist|800 Clay St|Soper|OK|74759|(580) 345-2543|https://www.mapquest.com/.../first-baptist-church-of-soper-350396052
+o24298724456739|Finley Church of Christ|34.3419|-95.4567|churchofchrist|US-271|Finley|OK|74543|(580) 372-7020
+o243431365505940|Blanco Baptist Church|34.7514|-95.7769|baptist|SH 63 & Blanco RD|Blanco|OK
+o243900591586273|Church of Christ Main & Oklahoma|34.9072|-95.7728|churchofchrist|1700 S Main St|McAlester|OK|74501|(918) 423-4743|http://www.mcalesterchurch.com/
+o244723105967934|Church of the Rock|34.2985|-95.9880||East Highway 3 across from Dollar General|Lane|OK|74555|(580) 889-3658|https://www.paypal.com/ncp/payment/S62ENU8ZWPTUL
+o249490476265013|Lakewoodok|34.9014|-95.7482||840 S George Nigh Expy|McAlester|OK|74501|(918) 423-2736|http://lakewoodok.com/
+o252093928477657|Victory Baptist KJV Church|34.0222|-95.5180|baptist|506 W Osage St|Hugo|OK|74743|(580) 326-9192
+o252210683646923|Victory Life Hugo|34.0008|-95.4828||2600 E Jackson St|Hugo|OK|74743|(580) 372-2228|https://victorylifechurch.com/hugo
+o252938526120331|First Baptist Church, Fort Towson, Oklahoma|34.0085|-95.1293|baptist||Valliant|OK||(580) 873-1072|https://fbcforttowson.com
+o25404889061880|Salt of the Earth Church|34.8967|-95.3231||1105 Highway 2 S|Wilburton|OK|74578||https://salt-of-the-earth.printify.me/products
+o256701111404874|The River Church|34.9174|-95.3207||298 SW 9th St|Wilburton|OK|74578||http://Riverchurchwilburton.org/
+o258794790221517|First United Methodist Church|34.7510|-95.0467|methodist|200 Church St|Talihina|OK|74571|(918) 567-2374
+o260533196781238|Lane Baptist Church|34.2986|-95.9882|baptist|621 S Iron Stob Rd|Lane|OK|74555|(580) 889-7049|https://lane-baptist-church.hub.biz/
+o260915807636517|Sawyer Baptist Church|34.0239|-95.3636|baptist|917 N 4310 Rd|Sawyer|OK|74756
+o261184719122773|Red Oak Lighthouse A/G|34.9544|-95.0852||400 NW 3rd St|Red Oak|OK|74563|(918) 470-4961
+o261695322674856|Ti Valley Baptist Church|34.7081|-95.6604|baptist|5608 Pine Top Rd|Blanco|OK|74528|(918) 424-2929
+o264129817721079|Tannehill Free Will Baptist Church|34.9698|-95.8112|baptist|5200 Tannehill Rd|McAlester|OK|74501
+o264170159082739|First Baptist Church|34.9540|-95.0803|baptist|301 N Main St|Red Oak|OK|74563|(918) 754-2681|https://redoakfirstbaptistchurch.snappages.site/
+o264473148865543|Haileyville Church of Christ|34.8503|-95.5746|churchofchrist|4th St & Turner Ave|Haileyville|OK|74547|(918) 426-4153
+o268469983527764|Panola Baptist Church|34.9287|-95.2135|baptist|Panola Rd|Wilburton|OK|74559|(918) 465-2513
+o269743550889056|First Freewill Baptist Church|34.9169|-95.3118|baptist|214 W Ash Ave|Wilburton|OK|74578|(918) 465-2285
+o277705842210620|Kiowa Church of Christ|34.7264|-95.8988|churchofchrist|19129 US-69|Kiowa|OK|74553|(918) 432-5632|http://www.church-of-christ.org/
+o28808578346008|Pickens Assembly of God Church|34.3965|-95.0125|pentecostal|10737 Battiest Pickens Rd|Broken Bow|OK|74728|(918) 308-0108
+o32411588380977|Galilee Church Of God In Christ|34.0068|-95.5192|pentecostal|502 South F Street (US Hwy.271B)|Hugo|OK|74743|(580) 317-9001
+o3358579873713|Talihina Gateway Church|34.7550|-95.0353||105 Nelson Rd|Talihina|OK|74571
+o35974607867449|New Haven Bible Baptist Church|34.9286|-95.7136|baptist|55 NE 1st St|Krebs|OK|74554|(918) 916-6652
+o38185340319854|Fellowship Freewill Baptist|34.9471|-95.7562|baptist|524 E Lincoln Ave|McAlester|OK|74502|(918) 423-1111|https://fellowship-free-will-baptist.hub.biz/
+o3925451367409|Church of Nazarene|34.7542|-95.0348|nazarene|105 Nelson Dr|Talihina|OK|74571|(918) 567-2909|http://www.nazarene.org
+o40659290850733|Corinth Baptist Church At Fort Towson Ok|34.0200|-95.2794|baptist||Fort Towson|OK
+o44192023637518|Kiamichi Community Church|34.2300|-95.6333|nondenom|106 SW I St|Antlers|OK|74523|(405) 556-1226
+o45722438364005|Church of Christ|34.7522|-95.0429|churchofchrist|801 Hellen St|Talihina|OK|74571|(918) 264-5095|https://www.youtube.com/@TalihinaOKchurchofChrist
+o46663729237744|Emmanuel Full Gospel Church|34.2357|-95.6144|pentecostal|409 NE E St|Antlers|OK|74523|(580) 298-9990
+o48783205877555|Wright City United Methodist Church|34.0615|-95.0030|methodist|3 Main St|Wright City|OK|74766|(580) 768-1353|http://www.wrightcityumc.org/
+o53143526429528|Harper Valley Baptist Church|34.9605|-95.7262|baptist|33 Harper Valley Rd|Kiowa|OK|74553|(580) 212-7278
+o54593783439684|St. Jude Catholic Church|34.0272|-95.8619|catholic|510 11th St.|Boswell|OK|74727|(580) 326-7300
+o58616026337736|Apostolic Jesus Name Church|34.0295|-95.8699|pentecostal|520 Washington St|Boswell|OK|74727
+o58884976188694|Holy Trinity Catholic Church|34.5892|-95.3529|catholic|Highway 271 S|Clayton|OK|74536|(918) 569-4767
+o60398062898649|Holy Rosary Catholic Church|34.8503|-95.5552|catholic|912 Cherokee Ave|Hartshorne|OK|74547|(918) 308-3312|http://www.dioceseoftulsa.org
+o60861434917632|Christ’s Church at Stanley|34.5379|-95.4722|||Clayton|OK
+o6154163441569|Calvary Baptist Church|34.9170|-95.3081|baptist|204 E Ash Ave|Wilburton|OK|74578|(918) 465-2548|http://www.CalvaryBaptistwilok.com/
+o64677684997084|Center Point Baptist Church|34.9455|-95.3140|baptist|2245 NE 1000th Ave|Wilburton|OK|74578|(918) 465-5224
+o65270523111032|God's Country Cowboy Church|34.7543|-95.0484||201 Emmert|Talihina|OK|74571|(918) 413-5894|http://www.godscountrycowboychurch.com
+o66851967044297|First Baptist Church|34.7556|-95.0822|baptist|69 Highway|Savanna|OK|74565|(918) 548-3552|https://www.fbc-sav.org
+o67061803893172|Grace Country Cowboy Church|34.9051|-95.3257||1108 W Stovall Rd|Wilburton|OK|74578|(918) 465-7394
+o70418579648890|Dream City Church - McAlester|34.9161|-95.7778||124 V Hubert Smith Dr|McAlester|OK|74501|(918) 423-3630|http://www.dreamcityok.church/
+o73630180629381|831 Church|34.9229|-95.7600||309 W Miami Ave|McAlester|OK|74501|(918) 318-9008
+o75675997129904|Yanush Assembly of God Church|34.7095|-95.3137|pentecostal|13581 OK-2|Tuskahoma|OK|74578|(918) 522-4828|http://www.yanushaog.org/
+o78151929130821|The River of Life Church|34.2289|-95.8217||19556 E Sandy Spring Rd|Atoka|OK|74525|(580) 889-0995
+o79027386961175|Bowers Baptist Church|34.9124|-95.3124|baptist||Wilburton|OK|||http://www.churchangel.com/church/Bowers-Baptist-Church-200022.htm
+o82767605690833|Renewal Church|34.9424|-95.7414||1655 Diesel Dr|McAlester|OK|74501||https://rcom.breezechms.com/form/d3d3be
+o8435599998427|New Beginnings Church of God|34.0687|-95.0171|pentecostal|34 Old OK-98|Wright City|OK|74766|(580) 236-3429
+o8450773470089|New Life Family Church|34.0321|-95.8694||841 6th St|Boswell|OK|74727|(580) 566-2052|http://nlfcboswell.com/
+o86553000451918|Ebenezer Missionary Baptist Church/Hugo|34.0030|-95.5139|baptist|112 W Lowery St|Hugo|OK|74743|(678) 602-6520
+o86597287169658|Clebit Baptist Church|34.3904|-95.0194|baptist|564 Clebit Rd|Broken Bow|OK|74722|(580) 241-7730
+o88108318331342|St. Paul's Methodist Church|34.7513|-95.0403|methodist|401 7th St|Talihina|OK|74571
+o88219554095298|Pittsburg First Baptist Church|34.7120|-95.8513|baptist||Pittsburg|OK|74560|(918) 432-5500
+o89197268178157|Sonshine Fellowship Church|34.9236|-95.3270|||Wilburton|OK
+o8982486591747|Darwin Baptist Church|34.2312|-95.6199|baptist||Antlers|OK|||http://www.darwinbaptistchurch.com/
+o91441644348673|Catholic Churches Saint John's|34.9276|-95.7109|catholic|300 E Washington Ave|McAlester|OK|74501|(918) 423-0810|https://www.stjohn-mcalester.org/contact
+o93685716307201|Genesis Baptist Church|34.9172|-95.2957|baptist|1104 E Rock Island Ave|Wilburton|OK|74578|(405) 367-9480|https://genesisbc.weebly.com/
+o94995347583949|Apostolic Church of the Rock|34.9252|-95.3273|pentecostal|204 Leland St|Wilburton|OK|74578|(918) 917-5491|https://giv.li/6vhqip
+o9572010197271|First Baptist Church of Krebs|34.9312|-95.5533|baptist|275 One Ln|McAlester|OK|74501|(918) 423-5742|http://firstbaptistnorthadams.org
+o97352039469889|Calvery Baptist Church|34.2317|-95.6140|baptist|201 SE E St|Antlers|OK|74523|(580) 298-3101
+o99566579433733|Richville Baptist Church|34.8850|-95.5979|baptist|Richville Adamson Rd.|McAlester|OK|74501|(918) 424-5113
+o99654291139372|Victory Assembly of God|34.2001|-95.4094|pentecostal|E Main St|Rattan|OK|74562|(580) 587-2480
 w1035874671|Wilburton Seventh-day Adventist Church|34.9214|-95.3215|adventist|121 Jensen Street|Wilburton|OK|74578|(918) 465-0247|https://wilburton22.adventistchurchconnect.org/
 w1035874715|First Baptist Church|34.9225|-95.3268|baptist||Wilburton|OK
 w1035902677|Hailyville Christian Church|34.8561|-95.5782|||Haileyville|OK||||Su 10:45
-w1035902768|First Assembly of God|34.8439|-95.5514|pentecostal||Hartshorne|OK
+w1035902768|First Assembly of God|34.8439|-95.5514|pentecostal|1235 Pennsylvania Ave|Hartshorne|OK|74547|(918) 297-3388|http://www.ag.org/
 w1035905271|Dow United Methodist Church|34.8763|-95.5995|methodist||Haileyville|OK
-w1035905273|Dow Baptist Church|34.8748|-95.5982|baptist||Haileyville|OK
+w1035905273|Dow Baptist Church|34.8748|-95.5982|baptist||Haileyville|OK||(918) 297-7451|http://www.churchfinder.com/churches/il/dow/dow-southern-baptist-church
 w1050077694|Center Point Church Ministry|34.9016|-95.6955|||Alderson|OK
 w1090650922|Mount Calvary Baptist Church|34.0098|-95.5318|baptist||Hugo|OK
-w1090651684|Emmanuel Baptist Church|34.0036|-95.5228|baptist|811 South I Street|Hugo|OK|74743
-w1090651866|Clayton Ave Baptist Church|34.0124|-95.5202|baptist|210 North H Street|Hugo|OK|74743
+w1090651684|Emmanuel Baptist Church|34.0036|-95.5228|baptist|811 South I Street|Hugo|OK|74743|(580) 372-0699
+w1090651866|Clayton Ave Baptist Church|34.0124|-95.5202|baptist|210 North H Street|Hugo|OK|74743|(580) 326-2510|https://clayton-avenue-baptist-church.hub.biz
 w1090651867|Hugo Church of the Nazarene|34.0111|-95.5206|nazarene|100 North H Street|Hugo|OK|74743
-w1091124895|Arpelar Church|34.9359|-95.9660|||McAlester|OK
+w1091124895|Arpelar Church|34.9359|-95.9660||537 S Arpelar Rd|McAlester|OK|74501|(918) 429-3944|http://www.cornerstoneofarpelar.com/
 w1091126589|Blue Church|34.9474|-95.8817|||McAlester|OK
 w1091954442|Falfa Church|34.7345|-95.1306|||Talihina|OK
 w1126784816|Cravens Church|34.8979|-95.1674|||Wilburton|OK
-w1126786528|Bethel Baptist Church|34.9553|-95.0831|baptist||Red Oak|OK
+w1126786528|Bethel Baptist Church|34.9553|-95.0831|baptist|310 NW 2nd St|Red Oak|OK|74563|(918) 754-2884|http://bethelofhartselle.org
 w1126786935|Rock Creek Church|34.9922|-95.0831|||Red Oak|OK
-w1141823704|The Rock Assembly of God|34.0199|-95.2686|pentecostal||Fort Towson|OK|||https://ag.org/church?g=fabe390b-645e-4cea-9882-88201904eb2c&d=False
-w1141823706|Northside Church of Christ|34.0208|-95.2688|churchofchrist||Fort Towson|OK
+w1141823704|The Rock Assembly of God|34.0199|-95.2686|pentecostal|103 W 2nd St|Fort Towson|OK|74735|(903) 249-7734|https://ag.org/church?g=fabe390b-645e-4cea-9882-88201904eb2c&d=False
+w1141823706|Northside Church of Christ|34.0208|-95.2688|churchofchrist|303 W Boston St|Fort Towson|OK|74735||https://forttowsonchurch.info/
 w1141823711|First Baptist Church of Fort Towson|34.0204|-95.2702|baptist||Fort Towson|OK
 w1141929265|Calvary Full Gospel Church|34.0242|-95.2754|pentecostal||Fort Towson|OK
-w1253463333|Community Culture Church|34.9327|-95.7659|||McAlester|OK
-w1253463502|All Saints Episcopal Church|34.9333|-95.7640|episcopal|325 East Washington Avenue|McAlester|OK|74501
+w1253463333|Community Culture Church|34.9327|-95.7659||225 E Carl Albert Pkwy|McAlester|OK|74501|(918) 707-5233|http://www.communityculture.church/
+w1253463502|All Saints Episcopal Church|34.9333|-95.7640|episcopal|325 East Washington Avenue|McAlester|OK|74501|(918) 423-1915|https://www.allsaintsmcalester.org/
 w1382918000|Whitesand Church|34.0274|-95.9603|||Bennington|OK
 w1382918021|County Line Church|34.0265|-95.9386|||Boswell|OK
-w1386166141|Apostolics of McAlester|34.9319|-95.7655|pentecostal||McAlester|OK
+w1386166141|Apostolics of McAlester|34.9319|-95.7655|pentecostal|300 E Carl Albert Pkwy|McAlester|OK|74501|(918) 413-4859
 w1391009636|Hampton Church|34.1501|-95.3141|||Rattan|OK
 w1459986450|Pierce Church|34.1273|-95.7430|||Antlers|OK
-w1469942600|Lighthouse Cathedral|34.5955|-95.3495|pentecostal|Sardis Lake Road|Clayton|OK
-w1490453730|Iron Stob Church|34.2591|-95.9883|||Atoka|OK
-w1490708389|Farris Baptist Church|34.2644|-95.8671|baptist||Antlers|OK
+w1469942600|Lighthouse Cathedral|34.5955|-95.3495|pentecostal|Sardis Lake Road|Clayton|OK|74536|(918) 569-4242
+w1490453730|Iron Stob Church|34.2591|-95.9883|||Atoka|OK|74555
+w1490708389|Farris Baptist Church|34.2644|-95.8671|baptist|865 S Farris Rd|Antlers|OK|74525|(580) 889-5565
 w1490708418|Farris church of Christ|34.2632|-95.8693|churchofchrist||Antlers|OK
 w1490763955|Saint James' Episcopal Church|34.2377|-95.6210|episcopal|600 North High Street|Antlers|OK|74523
-w1490998514|Saint Mark's Episcopal Church|34.0027|-95.5101|episcopal|803 South 3rd Street|Hugo|OK|74743
-w1491226139|Trinity Lutheran Church|34.9254|-95.7302|lutheran|190 East State Highway 31|McAlester|OK|74501
-w1498369505|Arpelar Baptist Church|34.9413|-95.9827|baptist||Arpelar|OK
+w1490998514|Saint Mark's Episcopal Church|34.0027|-95.5101|episcopal|803 South 3rd Street|Hugo|OK|74743|(580) 924-7972
+w1491226139|Trinity Lutheran Church|34.9254|-95.7302|lutheran|190 East State Highway 31|McAlester|OK|74501|(918) 426-4544|http://www.trinitymcalester.com/
+w1498369505|Arpelar Baptist Church|34.9413|-95.9827|baptist||Arpelar|OK|74501|(918) 424-6155
 w1498934635|Little Cedar Church|34.3030|-95.5886|||Antlers|OK
 w1501237980|Finley Baptist Church|34.3288|-95.4948|baptist|185260 US 271|Finley|OK|74543|(580) 513-8197|https://finleybaptistchurch.com/
 w1502717654|Antlers First Assembly of God|34.2313|-95.6137|pentecostal|600 Southeast 1st Street|Antlers|OK|74523|(580) 298-2576|https://www.facebook.com/Antlers-First-Assembly-of-God-460430107464375/?rf=109908435712292
 w1502717656|Lakewood Baptist Church|34.2306|-95.6138|baptist|201 Southeast E Street|Antlers|OK|74523||https://www.facebook.com/lbcantlers/|Su 10:00,11:00,18:00; Th 19:00
 w1502731131|First Presbyterian Church|34.2314|-95.6169|presbyterian|402 East Main Street|Antlers|OK|74523|(580) 298-2146
-w1508696131|First Baptist Church|34.2326|-95.6186|baptist||Antlers|OK
+w1508696131|First Baptist Church|34.2326|-95.6186|baptist|208 NE B St|Antlers|OK|74523|(580) 298-3374|http://www.fbcantlers.com/
 w1533754210|Calvary Baptist Church|34.9403|-95.7951|baptist||McAlester|OK
-w1535106322|First Free Will Baptist Church|34.9343|-95.7747|baptist||McAlester|OK
-w1535624433|Family Worship Center|34.9253|-95.7267|||Krebs|OK
+w1535106322|First Free Will Baptist Church|34.9343|-95.7747|baptist|332 W Carl Albert Pkwy|McAlester|OK|74501|(918) 423-5914
+w1535624433|Family Worship Center|34.9253|-95.7267||2598 E US Highway 270|Krebs|OK|74501|(918) 426-2636|https://www.tiptopwebsite.com
 w1535660795|Word of Life Church|34.8933|-95.6323|||Alderson|OK
-w1535734636|Edgewood United Methodist Church|34.8521|-95.5696|methodist||Haileyville|OK|||https://www.umc.org/en/find-a-church/church?id=001Um00000PFEiAIAX|Su 11:50
-w1537062462|Faith Assembly of God|34.8823|-95.4934|pentecostal||Hartshorne|OK
+w1535734636|Edgewood United Methodist Church|34.8521|-95.5696|methodist|101 Sioux Ave|Haileyville|OK|74547|(918) 297-7167|https://www.umc.org/en/find-a-church/church?id=001Um00000PFEiAIAX|Su 11:50
+w1537062462|Faith Assembly of God|34.8823|-95.4934|pentecostal|10256 SW Highway 270|Hartshorne|OK|74578|(918) 297-3032
 w1537500731|Bowers Church|34.9091|-95.4279|||Wilburton|OK
 w1537552086|New Life Church|34.9141|-95.3611|||Wilburton|OK
 w1537813444|Eastern Baptist Collegate Ministry Worship Center|34.9127|-95.3257|baptist||Wilburton|OK
 w681770531|SS. Cyril and Methodius Orthodox Church|34.8435|-95.5707|orthodox|501 3rd Street|Hartshorne|OK|74547|(918) 297-2872|https://oca.org/parishes/oca-so-harscm|Su 09:30
-w764324757|4th & Jackson Church of Christ|34.0110|-95.5084|churchofchrist|401 East Jackson Street|Hugo|OK|74743
-w911685306|LIving Faith Church INC|34.7466|-95.0420||1303 Hellen Street|Talihina|OK|74571
+w764324757|4th & Jackson Church of Christ|34.0110|-95.5084|churchofchrist|401 East Jackson Street|Hugo|OK|74743|(580) 326-3457|http://church-of-christ.org
+w911685306|LIving Faith Church INC|34.7466|-95.0420||1303 Hellen Street|Talihina|OK|74571|(918) 567-3062|http://www.faithok.org/
 w911686172|Living Faith Church INC - Youth Building|34.7471|-95.0422||1301 Hellen Street|Talihina|OK|74571
 w916304821|Church of Christ|34.6630|-95.0965|churchofchrist||Albion|OK
-w916304822|Trinity Gospel Church|34.6596|-95.0972|||Albion|OK
+w916304822|Trinity Gospel Church|34.6596|-95.0972||Mc Curtain St|Albion|OK|74521|(918) 567-2204
 w916477172|Albion First Baptist Church|34.6635|-95.0984|baptist||Albion|OK
 w916534759|Richville Church|34.9296|-95.6809|||Krebs|OK
 w916534770|Turner Chapel|34.9019|-95.6879|||Alderson|OK
-w916534777|High Hill Church|34.8689|-95.6612|||Alderson|OK
+w916534777|High Hill Church|34.8689|-95.6612|baptist|4276 High Hill Rd|Alderson|OK|74501|(918) 423-3495|http://highhill.org
 w916534778|Peaceable Valley Church|34.8598|-95.7371|||McAlester|OK

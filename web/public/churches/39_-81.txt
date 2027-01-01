@@ -1,13 +1,13 @@
 n11555341165|Pruntytown United Methodist Church|39.3339|-80.0790|methodist||Grafton|WV||(681) 214-1155|https://www.cornerstoneministriesumc.org/pruntytown.html
-n13645578300|White Hall Church of Christ|39.4046|-80.1674|churchofchrist||Whitehall|WV
+n13645578300|White Hall Church of Christ|39.4046|-80.1674|churchofchrist|3546 Fairmont Ave RR 250|Whitehall|WV|26554|(304) 363-3333|http://www.whitehallcoc.com/
 n13924440347|Olive United Methodist Church|39.7106|-80.1554|methodist|4367 Mason Dixon Highway|Core|WV|26541|(304) 879-5992|http://oliveumc.com/
 n14361573486|Reigning Word International Ministries|39.5133|-80.2488|||Farmington|WV
 n14448965501|Centerbranch Church|39.3100|-80.2782||2301 Meadowbrook Mall Road|Bridgeport|WV|26330|(304) 622-1038|http://centerbranch.org|Mo-Th 09:00-17:00; Su 09:00-13:00
-n2325030965|Robert's Chapel|39.9007|-80.1872|||Waynesburg|PA
+n2325030965|Robert's Chapel|39.9007|-80.1872||51 W College St|Waynesburg|PA|15370|(800) 225-7393|http://www.waynesburg.edu
 n2497813932|Mount Morris United Methodist Church|39.7320|-80.0654|methodist||Mount Morris|PA||(724) 324-2876
 n2618213917|Washington Church of Christ|39.5925|-80.2452|churchofchrist||Fairview|WV
-n2640641700|The Christian and Missionary Alliance|39.2827|-80.5581|||Salem|WV
-n2641610804|West Union Baptist Church|39.2944|-80.7758|baptist||West Union|WV
+n2640641700|The Christian and Missionary Alliance|39.2827|-80.5581||141 E Main St|Salem|WV|26426|(304) 782-4885|https://www.awf.nu
+n2641610804|West Union Baptist Church|39.2944|-80.7758|baptist|204 Cottage Ave|West Union|WV|26456|(304) 873-2328|http://www.westunionbaptistchurch.net/
 n356515085|Archers Chapel|39.4943|-80.9446|||Middlebourne|WV
 n356515097|Arnold Creek Church|39.2620|-80.7957|||West Union|WV
 n356515110|Ash Church|39.4481|-80.9137|||Middlebourne|WV
@@ -27,7 +27,7 @@ n356515552|Blackshere Chapel|39.5445|-80.3240|||Mannington|WV
 n356515639|Bowls Chapel|39.5884|-80.1945|||Grant Town|WV
 n356515700|Brown Church|39.3848|-80.0284|||Grafton|WV
 n356515746|Buckhannon Run Church|39.0387|-80.3284|||Buckhannon|WV
-n356515776|Bunners Ridge Church|39.4642|-80.0406|||Fairmont|WV
+n356515776|Bunners Ridge Church|39.4642|-80.0406|churchofchrist|2035 Bunner Ridge Rd|Fairmont|WV|26554||http://ltbstv.org/
 n356515814|Cabin Run Church|39.2362|-80.8665|||West Union|WV
 n356515830|Calvary United Methodist Church|39.8201|-80.7956|methodist||Powhatan Point|WV
 n356515880|Campbell Run Church|39.6048|-80.3692|||Mannington|WV
@@ -41,7 +41,7 @@ n356516316|Curtis Church|39.5165|-80.4462|||Mannington|WV
 n356516365|Davisson Run Church|39.2656|-80.3912|||Country Club|WV
 n356516392|Dents Run Church|39.5579|-80.4037|||Mannington|WV
 n356516450|Doyle Chapel|39.0231|-80.6882|||Glenville|WV
-n356516486|Duck Creek Church|39.1593|-80.3951|||Lost Creek|WV
+n356516486|Duck Creek Church|39.1593|-80.3951||3439 Duck Creek Rd|Lost Creek|WV|26385
 n356516546|East Run Church|39.5040|-80.2920|||Rachel|WV
 n356516551|East View Church|39.6542|-80.5106|||Littleton|WV
 n356516557|Ebenezer Church|39.2195|-80.0012|||Philippi|WV
@@ -66,10 +66,10 @@ n356517218|Grass Run Church|39.3348|-80.5081|||Clarksburg|WV
 n356517249|Green Valley Church|39.2643|-80.2006|||Bridgeport|WV
 n356517256|Greenbrier Seventh Day Baptist Church|39.2465|-80.5832|baptist||Salem|WV
 n356517318|Hackers Creek Baptist Church|39.1815|-80.0876|baptist||Philippi|WV
-n356517403|Harmony Church|39.0984|-80.3909|||Jane Lew|WV
+n356517403|Harmony Church|39.0984|-80.3909||1347 Hackers Creek Rd|Jane Lew|WV|26378||http://www.harmonychurchwv.com/
 n356517404|Harmony United Methodist Church|39.1676|-80.8212|methodist||Auburn|WV
-n356517405|Harmony Church|39.6598|-80.4265|||Hundred|WV
-n356517406|Harmony Grove Church|39.3456|-80.1251|||Grafton|WV
+n356517405|Harmony Church|39.6598|-80.4265|baptist|78 Burton St|Hundred|WV|26562|(304) 775-2706|https://www.harmonysbc.com
+n356517406|Harmony Grove Church|39.3456|-80.1251|baptist|480 Harmony Grove|Grafton|WV|26354|(304) 782-4814
 n356517429|Harter Hill Church|39.4523|-80.2904|||Hutchinson|WV
 n356517456|Haughts Chapel United Methodist Church|39.6165|-80.2724|methodist||Fairview|WV
 n356517495|Hebron Church|39.4030|-80.0387|||Grafton|WV
@@ -89,11 +89,11 @@ n356518034|Knights Chapel|39.3642|-80.7357|||West Union|WV
 n356518062|Lambert Run Church|39.3401|-80.3443|||Hepzibah|WV
 n356518072|Laurel Church|39.6049|-80.7867|||New Martinsville|WV
 n356518087|Laurel Lick Church|39.0307|-80.3548|||Weston|WV
-n356518092|Laurel Point Church|39.6187|-80.0301||1 Hillview Estate|Morgantown|WV|26501
+n356518092|Laurel Point Church|39.6187|-80.0301|methodist|1 Hillview Estate|Morgantown|WV|26501|(304) 278-5764
 n356518095|Law Chapel|39.1373|-80.5740|||Weston|WV
 n356518096|Lawler Church|39.3837|-80.1240|||Fairmont|WV
 n356518113|Lawson Church|39.4526|-80.9462|||Middlebourne|WV
-n356518158|Levels Church|39.4184|-80.1184|||Fairmont|WV
+n356518158|Levels Church|39.4184|-80.1184|methodist|1051 Levels Rd|Fairmont|WV|26554|(681) 214-1155|https://www.cornerstoneministriesumc.org/
 n356518196|Liberty Church|39.0804|-80.6793|||Weston|WV
 n356518197|Liberty Baptist Church|39.3365|-80.6695|baptist||West Union|WV
 n356518224|Liming Ridge Church|39.6609|-80.3945|||Hundred|WV
@@ -105,9 +105,9 @@ n356518327|Long Run Church|39.2912|-80.0867|||Flemington|WV
 n356518354|Lovett Chapel|39.0215|-80.0329|||Elkins|WV
 n356518357|Low Gap Church|39.3837|-80.8015|||West Union|WV
 n356518358|Low Gap Church|39.6345|-80.5734|||Littleton|WV
-n356518386|Lowman Church|39.5790|-80.5948|||Pine Grove|WV
+n356518386|Lowman Church|39.5790|-80.5948|baptist|8118 North Fork Rd|Pine Grove|WV|26419|(304) 889-3279|http://www.lowmanbaptist.org/contact-us.html
 n356518403|Lyda Chapel United Methodist Church|39.2412|-80.6190|methodist||Salem|WV
-n356518406|Lynch Chapel United Methodist Church|39.6231|-80.0848|methodist||Morgantown|WV
+n356518406|Lynch Chapel United Methodist Church|39.6231|-80.0848|methodist|1686 Little Indian Creek Rd|Morgantown|WV|26501|(304) 278-5764|http://lynchchapelunitedmethodist.placeweb.site
 n356518410|Lynn Chapel|39.3726|-80.1048|||Fairmont|WV
 n356518417|Macedonia Church|39.0254|-80.1759|||Buckhannon|WV
 n356518418|Macedonia Church|39.7054|-80.6431|||Littleton|WV
@@ -120,7 +120,7 @@ n356518794|Meadowdale Church|39.7283|-80.5877|||Littleton|WV
 n356518832|Meyers Church|39.5704|-80.2895|||Fairview|WV
 n356518863|Middle Fork Church|39.5484|-80.7884|||Middlebourne|WV
 n356518865|Middle Island Seventh Day Baptist Church|39.2465|-80.6940|baptist||West Union|WV|||http://middleislandsdbchurch.synthasite.com/
-n356518872|Middleville Church|39.3145|-80.1913|||Bridgeport|WV
+n356518872|Middleville Church|39.3145|-80.1913||1327 Middleville Rd|Bridgeport|WV|26330
 n356518893|Miles Chapel|39.0487|-80.5273|||Weston|WV
 n356518948|Minnie Church|39.5792|-80.8087|||New Martinsville|WV
 n356518953|Miracle Run United Methodist Church|39.6729|-80.2650|methodist||Blacksville|WV
@@ -147,7 +147,7 @@ n356519182|Mount Olive Baptist Church|39.1640|-80.0695|baptist||Philippi|WV
 n356519184|Mount Olive Church|39.2234|-80.4834|||Clarksburg|WV
 n356519194|Mount Olivet Church|39.0070|-80.1006|||Buckhannon|WV
 n356519204|Mount Pisgah Church|39.1949|-80.9708|||Pullman|WV
-n356519239|Mount Sharon Church|39.4784|-80.0476|||Fairmont|WV
+n356519239|Mount Sharon Church|39.4784|-80.0476|methodist|1131 Mt Zion Rd|Fairmont|WV|26554|(304) 367-8123
 n356519263|Mount Union Church|39.1131|-80.8043|||Auburn|WV
 n356519274|Mount Vernon United Methodist Church|39.1065|-80.0931|methodist||Philippi|WV
 n356519275|Mount Vernon Baptist Church|39.1918|-80.6145|baptist||Clarksburg|WV
@@ -160,7 +160,7 @@ n356519327|Mount Zion United Methodist Church|39.4873|-80.0454|methodist||Fairmo
 n356519329|Mount Zion Church|39.5806|-80.8384|||New Martinsville|WV
 n356519399|Murphy Creek Church|39.0306|-80.5265|||Weston|WV
 n356519409|Myers Chapel|39.5895|-80.4809|||Hundred|WV
-n356519470|New Bethel United Methodist Church|39.1770|-80.4396|methodist||West Milford|WV
+n356519470|New Bethel United Methodist Church|39.1770|-80.4396|methodist||West Milford|WV|26385|(304) 745-4040
 n356519487|New Mount Olive Church|39.0440|-80.9315|||Auburn|WV
 n356519537|Nutter Fork Church|39.3359|-80.7820|||West Union|WV
 n356519561|Oak Grove Church|39.3123|-80.8873|||West Union|WV
@@ -185,7 +185,7 @@ n356520358|Point Pleasant Baptist Church|39.2095|-80.0948|baptist||Philippi|WV
 n356520359|Point Pleasant Church|39.2848|-80.4868|||Wolf Summit|WV
 n356520361|Point Pleasant Church|39.3812|-80.4445|||Clarksburg|WV
 n356520376|Poplar Church|39.3006|-80.9012|||Pennsboro|WV
-n356520532|Quiet Dell Church|39.4215|-80.0815|||Fairmont|WV
+n356520532|Quiet Dell Church|39.4215|-80.0815|baptist|2272 E Grafton Rd|Fairmont|WV|26554|(304) 363-9587
 n356520597|Red Oak Grove United Methodist Church|39.3290|-80.7348|methodist||West Union|WV
 n356520629|Reger Church|39.0659|-80.1484|||Buckhannon|WV
 n356520646|Rhea Church|39.4620|-80.1890|||Fairmont|WV
@@ -204,19 +204,19 @@ n356521146|Saint Johannes Church|39.1254|-80.7015|||West Union|WV
 n356521209|Saint Pauls Church|39.0151|-80.5090|||Weston|WV
 n356521246|Salt Lick Chapel|39.5120|-80.3218|||Rachel|WV
 n356521253|Samaria Church|39.4481|-80.0573|||Fairmont|WV
-n356521258|Sancho Church|39.6829|-80.4192|||Hundred|WV
+n356521258|Sancho Church|39.6829|-80.4192|churchofchrist|1635 Church Fork Rd|Hundred|WV|26575
 n356521313|Sarietta Church|39.4176|-80.1515|||Whitehall|WV
 n356521484|Shinns Run Baptist Church|39.3476|-80.2518|baptist||Clarksburg|WV
 n356521664|Smith Chapel|39.1126|-80.9993|||Harrisville|WV
 n356521671|Smith Chapel|39.2606|-80.6176|||Salem|WV
-n356521672|Smith Chapel|39.3293|-80.2890|||Clarksburg|WV
-n356521676|Smith Baptist Church|39.4009|-80.4798|baptist||Clarksburg|WV
+n356521672|Smith Chapel|39.3293|-80.2890||1739 Meadowbrook Rd|Clarksburg|WV|26330|(304) 842-7051|https://www.eventseeker.com/venue/927264-smith-chapel-united-methodist-bridgeport-wv
+n356521676|Smith Baptist Church|39.4009|-80.4798|baptist|826 Trouser Leg Rd|Clarksburg|WV|26448|(304) 796-4863
 n356521708|Smith Run Church|39.0457|-80.4193|||Weston|WV
-n356521726|Sniders Temple United Methodist Church|39.5942|-80.0895|methodist||Morgantown|WV
+n356521726|Sniders Temple United Methodist Church|39.5942|-80.0895|methodist|3899 Fairmont Rd|Morgantown|WV|26501
 n356521753|South Branch Church|39.1665|-80.8407|||Auburn|WV
 n356521818|Spruce Creek Church|39.0809|-80.9079|||Auburn|WV
 n356521917|Stewart Chapel|39.2568|-80.3643|||Country Club|WV
-n356521936|Stonecoal United Methodist Church|39.0150|-80.4089|methodist||Weston|WV
+n356521936|Stonecoal United Methodist Church|39.0150|-80.4089|methodist|1251 Old Route 33|Weston|WV|26452|(304) 269-7341
 n356521996|Sugar Grove Presbyterian Church|39.6454|-80.0570|presbyterian||Cassville|WV
 n356522112|Tenmile Baptist Church|39.3020|-80.4818|baptist||Wolf Summit|WV
 n356522123|Tevebaugh United Methodist Church|39.4709|-80.2875|methodist||Carolina|WV
@@ -233,24 +233,24 @@ n356522410|Victor Chapel|39.4151|-80.2462|||Enterprise|WV
 n356522503|Walnut Fork Church|39.4704|-80.7368|||Middlebourne|WV
 n356522519|Walnut Grove Church|39.1518|-80.8562|||Auburn|WV
 n356522520|Walnut Grove United Methodist Church|39.4505|-80.0960|methodist||Fairmont|WV
-n356522541|Ward Church|39.0987|-80.1590|||Philippi|WV
+n356522541|Ward Church|39.0987|-80.1590||11508 Clarksburg Rd|Philippi|WV|26238|(304) 622-4394
 n356522625|Welcome Baptist Church|39.3529|-80.6259|baptist||West Union|WV
 n356522653|Wesley Chapel|39.5570|-80.8348|||Middlebourne|WV
 n356522665|West Hill Church|39.2793|-80.0273|||Grafton|WV
 n356522699|West Warren Church|39.6756|-80.3401|||Hundred|WV
 n356522788|White Rock Hill Church|39.4898|-80.2209|||Fairmont|WV
-n356522855|Willow Tree Church|39.5145|-80.2251|||Farmington|WV
+n356522855|Willow Tree Church|39.5145|-80.2251|baptist|77 Dunkard Mill Rd|Farmington|WV|26571|(304) 825-7060
 n356522930|Woodland Hill Church|39.7890|-80.8154|||Clarington|WV
-n356523077|Zoar Church|39.6304|-80.0412|||Morgantown|WV
+n356523077|Zoar Church|39.6304|-80.0412||450 Sugar Grove Rd|Morgantown|WV|26501|(304) 983-7729|https://www.youtube.com/channel/UCSAJ8_MRSgSothtJKJfErpg
 n356523347|Buck Run Church|39.5715|-80.9115|||Paden City|WV
-n356524280|Paden Fork Chapel|39.5965|-80.9109|||Paden City|WV
+n356524280|Paden Fork Chapel|39.5965|-80.9109||1596 Paden Fork Rd|Paden City|WV|26155|(304) 337-9878|http://padenforkchapel.com/
 n356524310|Pleasant Valley Church|39.6065|-80.8773|||New Martinsville|WV
 n356524440|Smith Ridge Chapel|39.5315|-80.9915|||Sistersville|WV
 n356530780|Church of Christ|39.5662|-80.9940|churchofchrist||Sistersville|WV
-n356530782|Church of the Nazarene|39.5609|-80.9982|nazarene||Sistersville|WV
-n356530796|First Methodist Episcopal Church|39.5654|-80.9962|methodist||Sistersville|WV
-n356530798|First Presbyterian Church|39.5629|-80.9965|presbyterian||Sistersville|WV
-n356530808|Holy Rosary Catholic Church|39.5654|-80.9951|catholic||Sistersville|WV
+n356530782|Church of the Nazarene|39.5609|-80.9982|nazarene|810 Wells St|Sistersville|WV|26175|(304) 401-2501|http://nazarene.org
+n356530796|First Methodist Episcopal Church|39.5654|-80.9962|methodist|610 Main St|Sistersville|WV|26175|(304) 652-2794
+n356530798|First Presbyterian Church|39.5629|-80.9965|presbyterian|801 Chelsea St|Sistersville|WV|26175|(304) 652-2634|http://uovpresby.org/
+n356530808|Holy Rosary Catholic Church|39.5654|-80.9951|catholic||Sistersville|WV|26175|(304) 652-6381|http://www.mdhrcatholic.org/
 n356531535|Pullman Church|39.1881|-80.9482|||Pullman|WV
 n356531880|Avon United Methodist Church|39.1943|-80.6373|methodist||Clarksburg|WV
 n356531888|Big Isaac United Methodist Church|39.2009|-80.5437|methodist||Clarksburg|WV
@@ -258,19 +258,19 @@ n356531896|Blandville United Methodist Church|39.2579|-80.7137|methodist||West U
 n356531909|Center Point Christian Church|39.3877|-80.6342|||West Union|WV
 n356531997|Oxford United Methodist Church|39.2056|-80.8646|methodist||Pullman|WV
 n356532047|South Fork Baptist Church|39.1993|-80.8621|baptist||Pullman|WV
-n356532253|Blueville United Methodist Church|39.3470|-80.0001|methodist||Grafton|WV
-n356532260|Church of the Covenant|39.3420|-80.0206|||Grafton|WV
-n356532265|Evans Chapel United Methodist Church|39.2676|-80.0881|methodist||Flemington|WV
-n356532267|Fetterman United Methodist Church|39.3526|-80.0379|methodist||Grafton|WV
-n356532268|First Baptist Church|39.3418|-80.0228|baptist||Grafton|WV
-n356532270|First Christian Church|39.3384|-80.0262|disciples||Grafton|WV
-n356532272|First Grace Brethren Church|39.3448|-80.0192|mennonite||Grafton|WV
+n356532253|Blueville United Methodist Church|39.3470|-80.0001|methodist|210 Blueville Dr|Grafton|WV|26354|(304) 265-0106
+n356532260|Church of the Covenant|39.3420|-80.0206||16 E Washington St|Grafton|WV|26354|(304) 265-1422
+n356532265|Evans Chapel United Methodist Church|39.2676|-80.0881|methodist|2590 Simpson Rd|Flemington|WV|26347
+n356532267|Fetterman United Methodist Church|39.3526|-80.0379|methodist|41 Country Club Rd|Grafton|WV|26354|(681) 214-1155
+n356532268|First Baptist Church|39.3418|-80.0228|baptist|2034 Webster Pike|Grafton|WV|26354|(304) 265-3482|https://www.fbcgraftonwv.org
+n356532270|First Christian Church|39.3384|-80.0262|disciples|109 Mc Graw Ave|Grafton|WV|26354|(304) 265-3596|http://www.fcc-online.org
+n356532272|First Grace Brethren Church|39.3448|-80.0192|mennonite|45 W St Charles St|Grafton|WV|26354|(304) 265-0043|http://www.gracebrethrenschools.com
 n356532289|Grafton Seventh-day Adventist Church|39.3419|-80.0291|adventist|405 West Main Street|Grafton|WV|26354|(304) 265-2361|http://grafton22.adventistchurchconnect.org/
-n356532290|Grafton Wesleyan Holiness Church|39.2923|-80.0442|pentecostal||Grafton|WV
+n356532290|Grafton Wesleyan Holiness Church|39.2923|-80.0442|pentecostal|3679 Webster Pke|Grafton|WV|26354|(304) 672-7234
 n356532299|Hepzibah Baptist Church|39.3495|-80.1696|baptist||Fairmont|WV
-n356532324|Park View Church of the Nazarene|39.3181|-80.0262|nazarene||Grafton|WV
+n356532324|Park View Church of the Nazarene|39.3181|-80.0262|nazarene|1082 Parkview Rd|Grafton|WV|26354|(304) 265-3928|http://www.taylorwvchamber.com
 n356532340|Saint Johns United Methodist Church|39.3412|-80.0187|methodist||Grafton|WV
-n356532342|Saint Matthias Episcopal Church|39.3418|-80.0240|episcopal||Grafton|WV
+n356532342|Saint Matthias Episcopal Church|39.3418|-80.0240|episcopal|261 W Main St|Grafton|WV|26354|(304) 265-3112
 n356532351|Saint Pauls Methodist Church|39.3362|-80.0259|methodist||Grafton|WV
 n356532365|Trinity United Methodist Church|39.3354|-80.0273|methodist||Grafton|WV
 n356532368|Victory Valley Church|39.2681|-80.1556|||Flemington|WV
@@ -280,34 +280,34 @@ n356532376|West Main Street Methodist Church|39.3470|-80.0392|methodist||Grafton
 n356532382|Astor United Methodist Church|39.2406|-80.1426|methodist||Flemington|WV
 n356532578|Kesling Chapel Methodist Episcopal Church|39.0113|-80.1418|methodist||Buckhannon|WV
 n356532588|Lorentz Methodist Protestant Church|39.0109|-80.2998|methodist||Buckhannon|WV
-n356532917|Crim Memorial United Methodist Church|39.1490|-80.0571|methodist||Philippi|WV
+n356532917|Crim Memorial United Methodist Church|39.1490|-80.0571|methodist|90 Cole St|Philippi|WV|26416|(304) 457-4395|http://mansfieldcharge.org/
 n356532926|Ebenezer Church|39.1584|-80.1442|||Philippi|WV
 n356532949|Independence Church of Christ|39.1232|-80.0420|churchofchrist||Philippi|WV
 n356532991|Mount Hebron Church|39.0784|-80.0781|||Philippi|WV
 n356532997|Mount Vernon Baptist Church|39.2209|-80.1434|baptist||Flemington|WV
 n356533006|Overfield Community Church|39.1687|-80.2037|nondenom||Clarksburg|WV
-n356533009|Philippi Baptist Church|39.1532|-80.0387|baptist||Philippi|WV
+n356533009|Philippi Baptist Church|39.1532|-80.0387|baptist|69 Church St|Philippi|WV|26416|(304) 457-3206|http://pbcwv.net/
 n356533019|Philippi Presbyterian Church|39.1534|-80.0416|presbyterian||Philippi|WV
-n356533021|Philippi United Methodist Church|39.1518|-80.0373|methodist||Philippi|WV
+n356533021|Philippi United Methodist Church|39.1518|-80.0373|methodist|115 Mason St|Philippi|WV|26416
 n356533023|Pleasant Creek United Methodist Church|39.2434|-80.0356|methodist||Philippi|WV
-n356533359|Ash Avenue Church of God|39.9240|-80.7370|pentecostal||Moundsville|WV
-n356533360|Bethel African Methodist Episcopal Church|39.9240|-80.7331|methodist||Moundsville|WV
-n356533369|Church of God|39.9284|-80.7306|pentecostal||Moundsville|WV
-n356533372|Church of the Nazarene|39.9237|-80.7371|nazarene||Moundsville|WV
-n356533377|First United Presbyterian Church|39.9223|-80.7415|presbyterian||Moundsville|WV
+n356533359|Ash Avenue Church of God|39.9240|-80.7370|pentecostal|127 Ash Ave|Moundsville|WV|26041|(304) 845-5395|http://ashavenuechog.com/
+n356533360|Bethel African Methodist Episcopal Church|39.9240|-80.7331|methodist|1711 2nd St|Moundsville|WV|26041|(304) 845-8441
+n356533369|Church of God|39.9284|-80.7306|pentecostal|2401 1st St|Moundsville|WV|26041|(304) 845-7745|https://www.churchofgod.org
+n356533372|Church of the Nazarene|39.9237|-80.7371|nazarene|1801 1st St|Moundsville|WV|26041|(304) 845-2818|http://www.moundsvillenazarene.com/
+n356533377|First United Presbyterian Church|39.9223|-80.7415|presbyterian|1000 Third St|Moundsville|WV|26041|(304) 845-7155|http://FirstPresbyterianMoundsville.org/
 n356533379|Hughes Memorial Chapel|39.9123|-80.7501|||Moundsville|WV
-n356533384|Moundsville Baptist Church|39.9206|-80.7309|baptist||Moundsville|WV
+n356533384|Moundsville Baptist Church|39.9206|-80.7309|baptist|1911 4th St|Moundsville|WV|26041|(304) 845-5316|http://www.moundsvillebaptistchurch.com/
 n356533394|Praise Fellowship Church|39.9401|-80.7551|||Glen Dale|WV
 n356533500|Charity Independent Baptist Church|39.9898|-80.7292|baptist||McMechen|WV
 n356533505|Church of Christ|39.8915|-80.7579|churchofchrist||Moundsville|WV
 n356533507|Church of Christ|39.9898|-80.7306|churchofchrist||McMechen|WV
 n356533509|Church of God Seventh Day Adventist|39.9087|-80.7048|adventist||Moundsville|WV
 n356533511|Church of the Nazarene|39.9829|-80.7306|nazarene||McMechen|WV
-n356533522|First Christian Church|39.9917|-80.7301|disciples||McMechen|WV
+n356533522|First Christian Church|39.9917|-80.7301|disciples|30 4th St|McMechen|WV|26040|(304) 232-2580|http://fcclife.me
 n356533524|First Church of God|39.9873|-80.7301|pentecostal||McMechen|WV
-n356533534|Glen Dale United Methodist Church|39.9476|-80.7540|methodist||Glen Dale|WV
-n356533549|Holiness Church|39.9601|-80.6554|pentecostal||Wheeling|WV
-n356533573|McMechen United Methodist Church|39.9895|-80.7287|methodist||McMechen|WV
+n356533534|Glen Dale United Methodist Church|39.9476|-80.7540|methodist|700 Wheeling Ave|Glen Dale|WV|26038|(304) 845-1140|http://glendalewvumc.org/
+n356533549|Holiness Church|39.9601|-80.6554|pentecostal|80 Pine Hill Rd|Wheeling|WV|26003
+n356533573|McMechen United Methodist Church|39.9895|-80.7287|methodist|700 Marshall St|McMechen|WV|26040|(304) 232-1011
 n356533579|Middle Grave Creek Church of the Brethren|39.8931|-80.7018|mennonite||Moundsville|WV
 n356533608|Pleasant Valley Methodist Church|39.9159|-80.6262|methodist||Moundsville|WV
 n356533813|Lynn Camp United Methodist Church|39.7684|-80.7070|methodist||Moundsville|WV
@@ -315,9 +315,9 @@ n356533872|Rosbys Rock Methodist Church|39.8426|-80.7120|methodist||Moundsville|
 n356533935|Church of Christ|39.8348|-80.5981|churchofchrist||Cameron|WV
 n356533944|First Baptist Church|39.8273|-80.5673|baptist||Cameron|WV
 n356533945|First Brethren Church|39.8282|-80.5557|mennonite||Cameron|WV
-n356533947|First Christian Church|39.8276|-80.5667|disciples||Cameron|WV
-n356533949|First Presbyterian Church|39.8256|-80.5667|presbyterian||Cameron|WV
-n356533950|First United Methodist Church|39.8256|-80.5659|methodist||Cameron|WV
+n356533947|First Christian Church|39.8276|-80.5667|disciples|7 North Ave|Cameron|WV|26033|(304) 686-3505|http://www.fccdoccameron.com
+n356533949|First Presbyterian Church|39.8256|-80.5667|presbyterian|2 Church St|Cameron|WV|26033|(304) 686-2264|http://www.fpcjackson.org
+n356533950|First United Methodist Church|39.8256|-80.5659|methodist|8 Church St|Cameron|WV|26033|(304) 686-3503|http://www.umc.org
 n356533954|Glen Easton United Methodist Church|39.8337|-80.6450|methodist||Cameron|WV
 n356533964|House of Prayer Church|39.8276|-80.5748|||Cameron|WV
 n356533979|Saint Martins Catholic Church|39.8252|-80.5645|catholic||Cameron|WV
@@ -325,33 +325,33 @@ n356534001|Fairview Christian Church|39.7398|-80.7890|||Clarington|WV
 n356534016|Moundsville Christian Assembly of God Church|39.9167|-80.7384|pentecostal||Moundsville|WV
 n356534018|Moundsville City Church of Christ|39.9220|-80.7373|churchofchrist||Moundsville|WV
 n356534026|Rock Lick Church|39.8708|-80.5321|||Cameron|WV
-n356534038|Trinity Baptist Church|39.9237|-80.7370|baptist||Moundsville|WV
-n356534068|Church of Christ|39.6426|-80.8593|churchofchrist||New Martinsville|WV
+n356534038|Trinity Baptist Church|39.9237|-80.7370|baptist|1310 2nd St|Moundsville|WV|26041|(304) 843-1536|http://trinitymontville.org
+n356534068|Church of Christ|39.6426|-80.8593|churchofchrist|429 Pine St|New Martinsville|WV|26155|(304) 455-5978|http://www.pinestreetcoc.com/
 n356534072|Church of the Nazarene|39.6354|-80.8634|nazarene||New Martinsville|WV
-n356534074|Fifth Street Church of God|39.6509|-80.8548|pentecostal||New Martinsville|WV
-n356534075|First Baptist Church|39.6523|-80.8559|baptist||New Martinsville|WV
+n356534074|Fifth Street Church of God|39.6509|-80.8548|pentecostal|320 Monroe Ave|New Martinsville|WV|26155
+n356534075|First Baptist Church|39.6523|-80.8559|baptist|841 4th St|New Martinsville|WV|26155|(304) 455-1433|http://fbcnm.com
 n356534077|First Baptist Church|39.6481|-80.8573|baptist||New Martinsville|WV
-n356534079|First Christian Church|39.6454|-80.8615|disciples||New Martinsville|WV
+n356534079|First Christian Church|39.6454|-80.8615|disciples|521 Maple Ave|New Martinsville|WV|26155|(304) 455-4460|http://www.nmfcc.com
 n356534080|First Presbyterian Church|39.6445|-80.8623|presbyterian||New Martinsville|WV
 n356534082|First United Methodist Church|39.6434|-80.8657|methodist||New Martinsville|WV
-n356534097|Immanuel Baptist Church|39.6831|-80.8534|baptist||Steelton|WV
-n356534128|Saint Anns Episcopal Church|39.6440|-80.8618|episcopal||New Martinsville|WV
+n356534097|Immanuel Baptist Church|39.6831|-80.8534|baptist|815 Meadow Dr|Steelton|WV|26155|(304) 455-4909|http://www.ibcnm.org/
+n356534128|Saint Anns Episcopal Church|39.6440|-80.8618|episcopal|453 Maple Ave|New Martinsville|WV|26155|(304) 455-5143
 n356534130|Saint Johns United Methodist Church|39.6412|-80.8632|methodist||New Martinsville|WV
-n356534137|Steelton Church of Christ|39.6790|-80.8543|churchofchrist||Steelton|WV
-n356534138|Steelton United Methodist Church|39.6901|-80.8548|methodist||Steelton|WV
-n356534150|Wileyville Church of Christ|39.6306|-80.6734|churchofchrist||Pine Grove|WV
+n356534137|Steelton Church of Christ|39.6790|-80.8543|churchofchrist|69 E Thistle Dr|Steelton|WV|26155|(304) 455-2251|http://www.church-of-christ.org
+n356534138|Steelton United Methodist Church|39.6901|-80.8548|methodist|1249 N State Route 2|Steelton|WV|26155|(304) 455-2674
+n356534150|Wileyville Church of Christ|39.6306|-80.6734|churchofchrist|15633 Mountaineer Hwy|Pine Grove|WV|26581
 n356534204|Littleton Church of God|39.7080|-80.5324|pentecostal||Littleton|WV
-n356534301|Paden City Church of the Nazarene|39.6034|-80.9370|nazarene||Paden City|WV
+n356534301|Paden City Church of the Nazarene|39.6034|-80.9370|nazarene|104 S 5th Ave|Paden City|WV|26159|(304) 337-2368
 n356534307|Pricetown Church of Christ|39.5050|-80.5045|churchofchrist||Smithfield|WV
-n356534312|Saint Pauls Methodist Church|39.6029|-80.9359|methodist||Paden City|WV
+n356534312|Saint Pauls Methodist Church|39.6029|-80.9359|methodist|130 S 4th Ave|Paden City|WV|26159|(304) 337-9145
 n356534327|Burchfield Methodist Church|39.5851|-80.5409|methodist||Smithfield|WV
 n356534331|Church of Christ|39.6037|-80.9337|churchofchrist||Paden City|WV
 n356534343|Piney Methodist Church|39.5179|-80.6948|methodist||Pine Grove|WV
 n356534345|Porters Falls Methodist Church|39.5792|-80.7765|methodist||New Martinsville|WV
-n356534352|Reader Methodist Church|39.5690|-80.7309|methodist||Pine Grove|WV
+n356534352|Reader Methodist Church|39.5690|-80.7309|methodist|101 Crows Run Rd|Pine Grove|WV|26167|(304) 386-4210
 n356534353|Reader United Brethren Church|39.5701|-80.7337|mennonite||Pine Grove|WV
 n356534358|Trinity United Methodist Church|39.5701|-80.7334|methodist||Pine Grove|WV
-n356534365|Wesleyan Methodist Church|39.6067|-80.9282|methodist||Paden City|WV
+n356534365|Wesleyan Methodist Church|39.6067|-80.9282|methodist|509 6th Ave|Paden City|WV|26159
 n356534436|Calvary Baptist Church|39.5461|-80.3443|baptist||Mannington|WV
 n356534458|First United Presbyterian Church|39.5293|-80.3425|presbyterian||Mannington|WV
 n356534460|Flaggy Meadow Baptist Church|39.5109|-80.3426|baptist||Mannington|WV
@@ -360,76 +360,76 @@ n356534478|Mannington Christian Church|39.5278|-80.3446|||Mannington|WV
 n356534497|Rymer United Methodist Church|39.5409|-80.4395|methodist||Mannington|WV
 n356534534|Saint John Methodist Church|39.5869|-80.2351|methodist||Fairview|WV
 n356534540|Baxter United Methodist Church|39.5459|-80.1434|methodist||Baxter|WV
-n356534542|Bentons Ferry United Methodist Church|39.4351|-80.1700|methodist||Whitehall|WV
-n356534544|Bingamon United Methodist Church|39.4643|-80.3395|methodist||Shinnston|WV
-n356534545|Boothsville Baptist Church|39.3940|-80.1945|baptist||Whitehall|WV
-n356534547|Boothsville United Methodist Church|39.3940|-80.1940|methodist||Whitehall|WV
-n356534558|Colfax United Methodist Church|39.4361|-80.1282|methodist||Fairmont|WV
-n356534561|Eldora United Methodist Church|39.4173|-80.2031|methodist||Whitehall|WV
-n356534563|Everson Baptist Church|39.4473|-80.2459|baptist||Worthington|WV
+n356534542|Bentons Ferry United Methodist Church|39.4351|-80.1700|methodist|1126 Serene Dr|Whitehall|WV|26554|(304) 366-3982
+n356534544|Bingamon United Methodist Church|39.4643|-80.3395|methodist|2264 Flaggy Mdw Rd|Shinnston|WV|26591
+n356534545|Boothsville Baptist Church|39.3940|-80.1945|baptist|26 Rock Union Rd|Whitehall|WV|26554|(304) 584-3546|http://www.boothsvillebaptistchurch.org/
+n356534547|Boothsville United Methodist Church|39.3940|-80.1940|methodist|19 James St Boothsville|Whitehall|WV|26554|(681) 214-1155
+n356534558|Colfax United Methodist Church|39.4361|-80.1282|methodist|1841 Colfax Rd|Fairmont|WV|26554|(681) 214-1155|https://www.cornerstoneministriesumc.org/
+n356534561|Eldora United Methodist Church|39.4173|-80.2031|methodist|23 Sapps Run Rd|Whitehall|WV|26554|(681) 214-1155|https://www.umdata.org/ChurchProfile.aspx
+n356534563|Everson Baptist Church|39.4473|-80.2459|baptist|Manley Chapel Rd|Worthington|WV|26554|(304) 287-2410|https://www.yellowpages.com/fairmont-wv/everson-baptist-church
 n356534573|Fairview United Methodist Church|39.5940|-80.2471|methodist||Fairview|WV
-n356534574|Highland Avenue United Methodist Church|39.5004|-80.1345|methodist||Fairmont|WV
+n356534574|Highland Avenue United Methodist Church|39.5004|-80.1345|methodist|204 Highland Ave|Fairmont|WV|26554|(304) 366-1753|http://umc.org
 n356534581|Kingmont United Methodist Church|39.4462|-80.1748|methodist||Fairmont|WV
-n356534588|Monongah Baptist Church|39.4615|-80.2106|baptist||Monongah|WV
+n356534588|Monongah Baptist Church|39.4615|-80.2106|baptist|254 Lyndon Ave|Monongah|WV|26554|(304) 365-4253|https://monongahbaptistchurch.org/
 n356534591|Montana United Methodist Church|39.5239|-80.1100|methodist||Rivesville|WV
-n356534593|Mount Harmony Community Church|39.5101|-80.0731|nondenom||Fairmont|WV
+n356534593|Mount Harmony Community Church|39.5101|-80.0731|nondenom|493 Mt Harmony Rd|Fairmont|WV|26554|(304) 366-0690
 n356534600|Pitcher United Methodist Church|39.5168|-80.1351|methodist||Fairmont|WV
-n356534608|Rivesville United Methodist Church|39.5306|-80.1195|methodist||Rivesville|WV
+n356534608|Rivesville United Methodist Church|39.5306|-80.1195|methodist|Jasper St|Rivesville|WV|26554
 n356534616|White Hall Church of Christ|39.4215|-80.1806|churchofchrist||Whitehall|WV
-n356534630|Central United Methodist Church|39.4812|-80.1481|methodist||Fairmont|WV
+n356534630|Central United Methodist Church|39.4812|-80.1481|methodist|301 Fairmont Ave|Fairmont|WV|26554|(304) 366-3351|http://www.cumcwv.org/
 n356534631|Christ Church|39.4904|-80.1104|||Fairmont|WV
-n356534633|Christ Episcopal Church|39.4739|-80.1521|episcopal||Fairmont|WV
+n356534633|Christ Episcopal Church|39.4739|-80.1521|episcopal|824 Fairmont Ave|Fairmont|WV|26554|(304) 366-3471|https://www.fairmontepiscopal.com/
 n356534635|Christ United Methodist Church|39.4812|-80.1231|methodist||Fairmont|WV
 n356534638|Christian Church of North America|39.4806|-80.1359|||Fairmont|WV
 n356534640|Church of Christ|39.4834|-80.1431|churchofchrist||Fairmont|WV
-n356534647|Diamond Temple United Methodist Church|39.4809|-80.1373|methodist||Fairmont|WV
-n356534661|Farmington United Methodist Church|39.5148|-80.2505|methodist||Farmington|WV
-n356534663|First Baptist Church|39.4735|-80.1534|baptist||Fairmont|WV
+n356534647|Diamond Temple United Methodist Church|39.4809|-80.1373|methodist|301 Diamond St|Fairmont|WV|26554|(304) 363-7847|http://gatewaywv.org
+n356534661|Farmington United Methodist Church|39.5148|-80.2505|methodist|2206 Church St|Farmington|WV|26571
+n356534663|First Baptist Church|39.4735|-80.1534|baptist|901 Fairmont Ave|Fairmont|WV|26554|(304) 366-2391
 n356534664|First Church of God|39.4895|-80.1354|pentecostal||Fairmont|WV
-n356534666|First Church of the Nazarene|39.4847|-80.1135|nazarene||Fairmont|WV
+n356534666|First Church of the Nazarene|39.4847|-80.1135|nazarene|1604 Morgantown Ave|Fairmont|WV|26554|(304) 366-7109|http://www.fairmontfirstnaz.org/
 n356534668|First Pentecostal Church|39.4806|-80.1332|pentecostal||Fairmont|WV
-n356534675|Free United Methodist Church|39.5295|-80.1181|methodist||Rivesville|WV
-n356534682|Highlawn United Methodist Church|39.5323|-80.1262|methodist||Rivesville|WV
-n356534683|Hillview Baptist Chapel|39.4804|-80.1190|baptist||Fairmont|WV
+n356534675|Free United Methodist Church|39.5295|-80.1181|methodist|209 Main St|Rivesville|WV|26588|(304) 278-5567|http://www.freemethodistchurch.org
+n356534682|Highlawn United Methodist Church|39.5323|-80.1262|methodist||Rivesville|WV|26588||http://rhchargeumc.wordpress.com
+n356534683|Hillview Baptist Chapel|39.4804|-80.1190|baptist||Fairmont|WV||(304) 363-0530|http://www.hillviewchurchwv.com/
 n356534687|Hopewell United Methodist Church|39.4745|-80.0956|methodist||Fairmont|WV
 n356534700|Miles Chapel Methodist Church|39.4876|-80.1456|methodist||Fairmont|WV
 n356534706|Morningstar Baptist Church|39.4923|-80.1426|baptist||Fairmont|WV
 n356534714|Saint Josephs Roman Catholic Church|39.4896|-80.1410|catholic||Fairmont|WV
 n356534717|Shiloh Baptist Church|39.4840|-80.2768|baptist||Carolina|WV
 n356534721|The Apostics of God Church|39.4784|-80.1312|||Fairmont|WV
-n356534722|The Baptist Temple|39.4794|-80.1328|baptist||Fairmont|WV
+n356534722|The Baptist Temple|39.4794|-80.1328|baptist|430 Morgantown Ave #4012|Fairmont|WV|26554|(304) 363-0204|https://www.thebaptisttemplefairmont.org/
 n356534726|Trinity Tabernacle Church|39.4812|-80.1215|||Fairmont|WV
-n356534731|Valley Chapel United Methodist Church|39.4553|-80.1412|methodist||Pleasant Valley|WV
+n356534731|Valley Chapel United Methodist Church|39.4553|-80.1412|methodist|1511 Pleasant Valley Rd|Pleasant Valley|WV|26554|(304) 366-3982|http://stevebailes.org/blogs/home/cbumethodist/capon-bridge-united-methodist-church
 n356534733|New Testament Fellowship Church|39.4593|-80.2104|||Monongah|WV
 n356534734|Trinity United Methodist Church|39.4604|-80.2123|methodist||Monongah|WV
 n356534739|Winfield United Methodist Church|39.4806|-80.0817|methodist||Fairmont|WV
 n356534865|First Baptist Church|39.3093|-80.3468|baptist||Clarksburg|WV
-n356534872|Glen Falls Baptist Church|39.3087|-80.3256|baptist||Clarksburg|WV
+n356534872|Glen Falls Baptist Church|39.3087|-80.3256|baptist||Clarksburg|WV||(304) 838-4069
 n356534879|Hepzibah Baptist Church|39.3315|-80.3406|baptist||Hepzibah|WV
 n356534897|Saint Francis Roman Catholic Church|39.2551|-80.2898|catholic||Anmoore|WV
 n356534899|Saltwell Methodist Church|39.3629|-80.2704|methodist||Shinnston|WV
 n356534912|Gypsy Evangelical United Brethren Church|39.3676|-80.3151|mennonite||Gypsy|WV
-n356534915|Johnson Avenue United Methodist Church|39.2879|-80.2612|methodist||Bridgeport|WV
+n356534915|Johnson Avenue United Methodist Church|39.2879|-80.2612|methodist|323 Johnson Ave|Bridgeport|WV|26330|(304) 842-2305|https://www.eventseeker.com/venue/927280-johnson-avenue-united-methodist-church-bridgeport-wv
 n356534926|Bethany Baptist Church|39.3881|-80.4595|baptist||Clarksburg|WV
 n356534961|Long Run Evangelical United Brethren Church|39.4284|-80.2968|mennonite||Enterprise|WV
 n356534970|Peora Evangelical United Brethren Church|39.4201|-80.3490|mennonite||Shinnston|WV
 n356534972|Pine Bluff Evangelical United Brethren Church|39.4156|-80.3237|mennonite||Shinnston|WV
 n356534975|Rinehart Evangelical United Brethren Church|39.4234|-80.5145|mennonite||Clarksburg|WV
-n356534986|Brick Seventh Day Baptist Church|39.1704|-80.3426|baptist||Lost Creek|WV
+n356534986|Brick Seventh Day Baptist Church|39.1704|-80.3426|baptist|29 Metz Ln|Lost Creek|WV|26408|(304) 745-4481|http://www.facebook.com/TheBrickChurch
 n356534987|Center Branch Baptist Church|39.2468|-80.3159|baptist||Stonewood|WV
 n356534995|Gnatty Creek Presbyterian Church|39.1670|-80.2623|presbyterian||Clarksburg|WV
 n356535000|Isaacs Creek Baptist Church|39.1904|-80.4763|baptist||Clarksburg|WV
 n356535001|Johnstown United Methodist Church|39.1181|-80.2770|methodist||Clarksburg|WV
-n356535004|Lost Creek Methodist Church|39.1595|-80.3506|methodist||Lost Creek|WV
+n356535004|Lost Creek Methodist Church|39.1595|-80.3506|methodist|83 Church Cir|Lost Creek|WV|26385|(304) 745-3443|http://umc.org
 n356535006|Marshville Baptist Church|39.3231|-80.4662|baptist||Clarksburg|WV
 n356535009|McWhorter United Methodist Church|39.1281|-80.3815|methodist||Jane Lew|WV
-n356535013|Mount Clare United Methodist Church|39.2170|-80.3454|methodist||Clarksburg|WV
-n356535027|Reynoldsville Baptist Church|39.2873|-80.4387|baptist||Reynoldsville|WV
+n356535013|Mount Clare United Methodist Church|39.2170|-80.3454|methodist|29 Chub Run Rd|Clarksburg|WV|26408|(304) 624-3470|http://www.umc.org/find-a-church/church/17516
+n356535027|Reynoldsville Baptist Church|39.2873|-80.4387|baptist||Reynoldsville|WV||(304) 622-4378|https://reynoldsville-baptist-church.gracely.io/public/c/home
 n356535035|Sycamore Methodist Church|39.2334|-80.4312|methodist||Country Club|WV
 n356535040|Wolf Summit Methodist Church|39.2820|-80.4609|methodist||Wolf Summit|WV
-n356535910|Bethel Wesleyan Methodist Church|39.6534|-80.2115|methodist||Blacksville|WV
-n356535915|Bula Baptist Church|39.7033|-80.2567|baptist||Blacksville|WV
-n356535923|Daybrook Church of Christ|39.6648|-80.2140|churchofchrist||Blacksville|WV
+n356535910|Bethel Wesleyan Methodist Church|39.6534|-80.2115|methodist|2552 Daybrook Rd|Blacksville|WV|26570|(304) 798-3235
+n356535915|Bula Baptist Church|39.7033|-80.2567|baptist|7362 Mason Dixon Hwy|Blacksville|WV|26590|(304) 662-6855|http://www.bulabaptist.com/
+n356535923|Daybrook Church of Christ|39.6648|-80.2140|churchofchrist||Blacksville|WV|26541|(304) 798-3189
 n356535929|Dolls Run Christian Church|39.6804|-80.1081|||Cassville|WV
 n356535931|Jakes Run Methodist Church|39.6576|-80.1701|methodist||Morgantown|WV
 n356535933|MacDale Church of Christ|39.7181|-80.2337|churchofchrist||Blacksville|WV
@@ -441,48 +441,48 @@ n356535951|Tennant Memorial Chapel Methodist Church|39.6651|-80.1734|methodist||
 n356535953|Union Baptist Church|39.6598|-80.3023|baptist||Fairview|WV
 n356535960|Wadestown United Methodist Church|39.6753|-80.3375|methodist||Hundred|WV
 n356535966|Wana United Methodist Church|39.7048|-80.2985|methodist||Blacksville|WV
-n356536000|Hagans Christian Church|39.6198|-80.1290|||Morgantown|WV
-n356536001|Hagans Methodist Church|39.6212|-80.1303|methodist||Morgantown|WV
+n356536000|Hagans Christian Church|39.6198|-80.1290|nondenom|1637 Hagans Rd|Morgantown|WV|26541|(304) 278-2537|http://haganscc.com/
+n356536001|Hagans Methodist Church|39.6212|-80.1303|methodist|1637 Hagans Rd|Morgantown|WV|26541|(304) 278-2537|http://haganscc.com/
 n356536058|Arnettsville Assembly of God Church|39.5765|-80.0965|pentecostal||Fairmont|WV
-n356536060|Arnettsville United Methodist Church|39.5814|-80.0947|methodist||Fairmont|WV
+n356536060|Arnettsville United Methodist Church|39.5814|-80.0947|methodist|4331 Fairmont Rd|Fairmont|WV|26501
 n356536064|Booth United Methodist Church|39.5973|-80.0156|methodist||Booth|WV
-n356536073|Delmar Union Chapel|39.6031|-80.0073|||Booth|WV
+n356536073|Delmar Union Chapel|39.6031|-80.0073||76 Lower Hildebrand Rd|Booth|WV|26501|(304) 612-5984
 n356536076|Friendship Baptist Church|39.5623|-80.0642|baptist||Fairmont|WV
 n356536078|Grant Methodist Church|39.5712|-80.0148|methodist||Booth|WV
-n356536102|Pisgah United Methodist Church|39.5298|-80.0067|methodist||Morgantown|WV
+n356536102|Pisgah United Methodist Church|39.5298|-80.0067|methodist|2718 Smithtown Rd|Morgantown|WV|26508|(304) 906-8951|https://pisgahunitedmethodistchurch.com
 n356536109|Shilo Baptist Church|39.5729|-80.0492|baptist||Booth|WV
 n356536114|All Faith Chapel|39.0998|-80.4693|||Weston|WV
-n356536122|Bendale United Methodist Church|39.0157|-80.4809|methodist||Weston|WV
+n356536122|Bendale United Methodist Church|39.0157|-80.4809|methodist|1163 US-19|Weston|WV|26452|(304) 269-7341|http://bendaleunitedmethodistchurch.placeweb.site
 n356536125|Bible Deliverance Tabernacle|39.0025|-80.3844|pentecostal||Weston|WV
-n356536129|Broad Street United Methodist Church|39.0423|-80.4706|methodist||Weston|WV
-n356536142|Church of Christ|39.0504|-80.4851|churchofchrist||Weston|WV
-n356536143|Church of the Nazarene|39.0643|-80.4434|nazarene||Weston|WV
+n356536129|Broad Street United Methodist Church|39.0423|-80.4706|methodist|210 Broad St|Weston|WV|26452|(304) 269-5123|http://www.umc.org
+n356536142|Church of Christ|39.0504|-80.4851|churchofchrist|819 Camden Ave|Weston|WV|26452|(304) 269-2129|http://www.church-of-christ.org
+n356536143|Church of the Nazarene|39.0643|-80.4434|nazarene|1746 US Hwy 19 N|Weston|WV|26378|(304) 269-7452|http://www.nazarene.org
 n356536146|Clark Chapel|39.0570|-80.4615|||Weston|WV
-n356536155|First Baptist Church|39.0376|-80.4665|baptist||Weston|WV
+n356536155|First Baptist Church|39.0376|-80.4665|baptist|132 E 2nd St|Weston|WV|26452|(304) 269-1569|http://www.westonfbc.org/
 n356536161|Haleville Full Gospel Church|39.0500|-80.4649|pentecostal||Weston|WV
 n356536162|Haleville Union Mission Church|39.0470|-80.4651|||Weston|WV
 n356536171|Jacksons Mill Baptist Church|39.0957|-80.4736|baptist||Weston|WV
-n356536194|Main Avenue United Methodist Church|39.1126|-80.4079|methodist||Jane Lew|WV
+n356536194|Main Avenue United Methodist Church|39.1126|-80.4079|methodist|6345 Main St|Jane Lew|WV|26378|(304) 884-6728
 n356536206|Mount Hebron United Methodist Church|39.1090|-80.4154|methodist||Jane Lew|WV
-n356536208|New Life Southern Baptist Church|39.0140|-80.4104|baptist||Weston|WV
-n356536280|Word of Life Ministries|39.0870|-80.4759|||Weston|WV
+n356536208|New Life Southern Baptist Church|39.0140|-80.4104|baptist|206 Glady Fork Rd|Weston|WV|26452|(304) 269-6446|http://www.newlifeweston.com/
+n356536280|Word of Life Ministries|39.0870|-80.4759||2852 Old Mill Rd|Weston|WV|26452|(304) 269-6492|http://www.wordoflifewv.com/
 n356539421|Horizons Church (North at the House of Faith)|39.3347|-80.3312|||Hepzibah|WV
 n357276907|Bethel Church|39.7365|-80.2890|||Blacksville|PA
 n357277217|Beulah Church|39.9856|-80.3467|||East Finley|PA
-n357279516|Calvary Church|39.9398|-80.1195|||Mather|PA
-n357280095|Centennial Church|39.8037|-80.4098|||Aleppo|PA
+n357279516|Calvary Church|39.9398|-80.1195|baptist|745 Lippencott Rd|Mather|PA|15370|(724) 998-3873|http://www.calvarybaptist.org/
+n357280095|Centennial Church|39.8037|-80.4098|pentecostal|509 Aleppo Rd|Aleppo|PA|15310
 n357281235|Claylick Church|39.8804|-80.3645|||Wind Ridge|PA
 n357281371|Coal Lick Church|39.8876|-80.1270|||Morrisville|PA
 n357284724|Enon Church|39.9256|-80.3609|||Wind Ridge|PA
-n357284984|Fairall Church|39.8320|-80.1734|||Waynesburg|PA
+n357284984|Fairall Church|39.8320|-80.1734|methodist|583 White Barn Rd|Waynesburg|PA|15370|(724) 627-9575|http://umc.org
 n357285255|Fairview Church|39.7354|-80.3817|||Hundred|PA
-n357285272|Fairview Church|39.9092|-80.4076|||Wind Ridge|PA
+n357285272|Fairview Church|39.9092|-80.4076|methodist|331 Poland Run Rd|Wind Ridge|PA|15337|(724) 428-3610|https://www.wpaumc.org/churchdetail/218408
 n357291697|Hopewell Church|39.9231|-80.3048|||Waynesburg|PA
 n357293718|Kents Chapel|39.7267|-80.2623|||Blacksville|PA
 n357295611|Long Run Church|39.8648|-80.4109|||Aleppo|PA
 n357295930|Macedonia Church|39.8615|-80.3698|||Aleppo|PA
 n357301044|Muddy Creek Church|39.8914|-80.0583|||Jefferson|PA
-n357301482|Nebo Church|39.9487|-80.4587|||Wind Ridge|PA
+n357301482|Nebo Church|39.9487|-80.4587|methodist|736 Nebo Ridge Rd|Wind Ridge|PA|15377|(724) 428-3534|http://www.umc.org
 n357303900|Phillips Church|39.7726|-80.2503|||Blacksville|PA
 n357304019|Pin Oak Church|39.8006|-80.1940|||Waynesburg|PA
 n357304453|Pleasant Hill Church|39.7606|-80.3856|||Aleppo|PA
@@ -490,40 +490,334 @@ n357305260|Pursley Church|39.8212|-80.2576|||Waynesburg|PA
 n357311123|Salem Church|39.9626|-80.5134|||West Finley|PA
 n357312059|Shannon Run Church|39.7409|-80.1059|||Mount Morris|PA
 n357315376|Sugar Grove Church|39.8537|-80.4765|||Aleppo|PA
-n357318215|Union Valley Church|39.9748|-80.3909|||East Finley|PA
+n357318215|Union Valley Church|39.9748|-80.3909|methodist|180 Vly Church Rd|East Finley|PA|15337|(724) 663-5455
 n357318466|Valley Chapel Church|39.8312|-80.3345|||Aleppo|PA
-n357320577|Willow Grove Church|39.8290|-80.2942|||Waynesburg|PA
+n357320577|Willow Grove Church|39.8290|-80.2942|baptist|756 Hargus Creek Rd|Waynesburg|PA|15370|(724) 499-5527|https://www.kjvchurches.com/churches/united-states/pennsylvania/waynesburg
 n357320708|Winnett Church|39.9981|-80.1242|||Marianna|PA
 n357323188|Valley Chapel|39.7448|-80.1692|||Blacksville|PA
 n357364399|Bald Hill Church|39.7334|-80.0151|||Dunkard|PA
-n357386632|Amity Church|39.8701|-80.8384|||Powhatan Point|OH
-n357387964|Belmont United Church|39.9895|-80.8379|||Wheeling|OH
+n357386632|Amity Church|39.8701|-80.8384|methodist|53431 Steinersville Rd|Powhatan Point|OH|43942|(740) 795-5010
+n357387964|Belmont United Church|39.9895|-80.8379|presbyterian|52835 Key Bellaire Rd|Wheeling|OH|43906|(740) 676-8400
 n357388399|Bethel Church|39.8277|-80.9114|||Cameron|OH
 n357388409|Bethel Church|39.9757|-80.8735|||Wheeling|OH
 n357388413|Bethel Church|39.9909|-80.9612|||Saint Clairsville|OH
-n357392324|Concord Church|39.9745|-80.9562|||Saint Clairsville|OH
-n357396733|Grandview Christian Church|39.8774|-80.9066|||Powhatan Point|OH
-n357402537|Mellott Ridge Church|39.7890|-80.9720|||Cameron|OH
+n357392324|Concord Church|39.9745|-80.9562||46880 Main St|Saint Clairsville|OH|43933|(740) 686-2365
+n357396733|Grandview Christian Church|39.8774|-80.9066||54760 Clover Ridge Rd|Powhatan Point|OH|43942|(740) 926-1220
+n357402537|Mellott Ridge Church|39.7890|-80.9720||48500 Mellott Ridge Rd|Cameron|OH|43716|(740) 458-0237
 n357403568|Mount Vernon Church|39.7122|-80.8637|||Steelton|OH
-n357404809|Old Wegee Church|39.9551|-80.7993|||Glen Dale|OH
+n357404809|Old Wegee Church|39.9551|-80.7993|methodist|51999 Wegee Rd|Glen Dale|OH|43906|(740) 671-8787
 n357405949|Pleasant Hill Church|39.9165|-80.8509|||Moundsville|OH
-n357409145|Saint John’s Church|39.8438|-80.8710|||Powhatan Point|OH
+n357409145|Saint John’s Church|39.8438|-80.8710|ucc|51736 German Ridge Rd|Powhatan Point|OH|43942|(740) 458-1880
 n357415642|United Holiness Church|39.9204|-80.8193|pentecostal||Moundsville|OH
 n357415748|Valley Church|39.7359|-80.8523|||Clarington|OH
-n357479810|Hannibal United Methodist Church|39.6673|-80.8723|methodist||Hannibal|OH
+n357479810|Hannibal United Methodist Church|39.6673|-80.8723|methodist|52732 OH-536|Hannibal|OH|43915|(740) 483-2493
 n357483064|Chapel Hill Methodist Church|39.7374|-80.9600|methodist||Cameron|OH
 n357483799|Locust Grove Church|39.6112|-80.9909|||Paden City|OH
 n357483917|Morton Ridge Church|39.6654|-80.9497|||Paden City|OH
-n357483935|Mount Olive Church|39.6554|-80.9593|||Paden City|OH
+n357483935|Mount Olive Church|39.6554|-80.9593||39220 Mt Olive Rd|Paden City|OH|43946|(740) 483-1029|http://www.mtolivechurchsardis.weebly.com/
 n357483981|Narrows Run Church|39.6192|-80.9440|||Paden City|OH
 n357484372|Saint John’s Church|39.6689|-80.9220|methodist||New Martinsville|OH
 n357484428|Salem Church|39.7424|-80.9127|||Cameron|OH
 n357494696|Captina Church|39.8482|-80.9623|||Beallsville|OH
-n357510285|Church of Christ|39.9734|-80.7481|churchofchrist||Shadyside|OH
-n357510333|Lincoln Avenue Methodist Episcopal Church|39.9717|-80.7456|methodist||Shadyside|OH
-n357516783|Powhatan United Methodist Church|39.8662|-80.7979|methodist||Powhatan Point|OH
+n357510285|Church of Christ|39.9734|-80.7481|churchofchrist|3821 Leona St|Shadyside|OH|43947|(740) 676-3225|http://www.cofcshadyside.com/
+n357510333|Lincoln Avenue Methodist Episcopal Church|39.9717|-80.7456|methodist|3838 Lincoln Ave|Shadyside|OH|43947|(740) 676-5936
+n357516783|Powhatan United Methodist Church|39.8662|-80.7979|methodist|169 Main St|Powhatan Point|OH|43942|(740) 795-5148
 n6448702401|Message Of Freedom Church|39.3459|-80.0578|pentecostal|1008 George Washington Hwy|Grafton|WV|26354|(304) 265-4418|http://www.MessageOfFreedom.org|Su 09:30-13:00,18:00-20:00, We 19:00-21:00
-r14259280|Duff Street United Methodist Church|39.2796|-80.3557|methodist||Clarksburg|WV
+o101085990466933|Covenant Family Church|39.4139|-80.2794||66 Ritter Ave|Hepzibah|WV|26369
+o102088904291581|Freedom in Christ Church|39.2697|-80.3762||210 Oak Ridge Dr|Clarksburg|WV|26301|(304) 672-0621|http://www.ficwv.com/
+o102664874618857|StoneBridge Baptist Church|39.6294|-80.0018|baptist|6510 Mall Rd|Morgantown|WV|26501|(304) 291-2900|http://www.twitter.com/StoneBridgeBC
+o103396246395264|Llewellyn Baptist Church|39.5594|-80.3466|baptist|244 Flat Run Rd|Mannington|WV|26582
+o103639718683737|Faith Tabernacle|39.0414|-80.1803||19 Vanguard Ln|Buckhannon|WV|26201|(304) 472-0922|http://www.fmsfo.org/
+o104383178940027|Agape Life Ministries|39.4806|-80.1332||410 Morgantown Ave|Fairmont|WV|26554|(304) 367-9570|http://www.agapelifeministrieswv.org
+o107480123268817|Trinity Assembly of God|39.4197|-80.2002|pentecostal|70 Maranatha Dr|Fairmont|WV|26554|(304) 363-8237|http://www.tagchurch.org/
+o108082123461046|Riverside Baptist Church|39.7670|-80.8727|baptist|331 Ferry St|Clarington|OH|43915|(740) 458-1677|http://www.riversidebaptist.com
+o110073411882188|New Beginnings Church|39.1813|-80.4408||8901 Good Hope Pike|Lost Creek|WV|26385|(304) 745-4346|http://newbeginningswv.com
+o110520964067590|Fairmont Bible Methodist Church|39.4783|-80.1413|methodist|703 Diamond St|Fairmont|WV|26554|(304) 363-3628
+o112131904859598|Zion United Church of Christ|39.6816|-80.9088|ucc|50445 State Route 536|Sardis|OH|43946|(740) 483-2288|http://www.ucc.org
+o112825196125077|Jones Run Independent Church|39.3992|-80.4057||3925 Jones Run Rd|Lumberport|WV|26386|(304) 783-5279|http://jones-run-church.com/
+o113002331872846|West Milford United Methodist Church|39.1998|-80.4042|methodist|840 Main St|West Milford|WV|26451|(304) 745-4257|http://www.umc.org
+o114958758146758|Bridgeport Free Methodist Church|39.2949|-80.2432|methodist|601 Broadway Ave|Bridgeport|WV|26330|(304) 804-3695|http://bridgeportfmc.com/
+o115068509351265|Pentecostal Lighthouse|39.5047|-80.1350|pentecostal|1501 Pennsylvania Ave|Fairmont|WV|26554|(304) 363-1200|http://www.pentecostallighthouse.com/
+o11654256030137|Immanuel United Church of Christ|39.7772|-80.8645|ucc|124 Shepherd Pl|Clarington|OH|43915|(740) 458-1631|http://www.immanuelucc-clarington.org/
+o118613428749827|Grace Church|39.9162|-80.6261||8135 Waynesburg Pike Rd|Cameron|WV|26033|(304) 281-2228
+o118884901073271|Moundsville Apostolic Church|39.9136|-80.7373|pentecostal|1307 Diamond St|Moundsville|WV|26041|(304) 810-4071
+o120500337380385|St Mary's Church|39.9689|-80.7478|catholic|240 E 40th St|Shadyside|OH|43947|(740) 676-0051|http://www.bnspcatholic.org/
+o123691185494038|Sunrise Chapel|39.4539|-80.2067||96 Booths Creek Rd|Fairmont|WV|26554
+o123775967040595|CBC_StudentLife|39.2811|-80.3430||501 W Pike St|Clarksburg|WV|26301|(304) 624-6536|https://clarksburgbaptistchurch.com/
+o124043329086926|St. Barnabas Episcopal Chapel|39.2944|-80.2638|episcopal|721 Hall St|Bridgeport|WV|26330|(304) 622-3694|https://www.stbarnabaschapel.com
+o124799392708318|First Presbyterian Church|39.9707|-80.7506|presbyterian|4100 Central Ave|Shadyside|OH|43947|(740) 676-2800|https://first-presbyterian-church-of-shadyside.hub.biz/
+o125659774164073|New Testament Fellowship Church|39.3473|-80.0390||1100 W Main St|Grafton|WV|26354|(304) 265-5890|http://newtestamentfellowship.net
+o126295318332981|Sardis United Methodist Church|39.6226|-80.9115|methodist|37240 5th Ave|Sardis|OH|43946|(740) 483-2511|http://www.sardismethodistchurch.org
+o126418584245681|West Milford Baptist Church|39.2036|-80.3903|baptist|3657 Laurel Park Rd|Clarksburg|WV|26301|(304) 745-3995|http://www.wmbaptist.org/
+o127024502475167|First United Methodist Church|39.8978|-80.1898|methodist|112 N Richhill St|Waynesburg|PA|15370|(724) 627-5951|http://www.umc.org
+o127164639956432|Bridgeport Church of Christ|39.2866|-80.2509|churchofchrist|101 E Philadelphia Ave|Bridgeport|WV|26330|(304) 842-6738|http://www.churchofchrist-bridgeport.com
+o12865904782432|Calvary Baptist Church|39.3270|-80.0400|baptist|66 Calvary Ln|Grafton|WV|26354|(304) 265-5169
+o128941545099643|Central Hills Seventh Day Adventist Church|39.2649|-80.3680|adventist|208 Adena Ln|Clarksburg|WV|26301|(304) 669-3646|https://www.centralhillschurch.com/
+o129432215977596|Wallace First Baptist Church|39.4087|-80.4949|baptist|39 Main St|Wallace|WV|26448|(304) 796-4628
+o129732727121486|New Life Tabernacle Church|39.0093|-80.2330||518 Clarksburg Rd|Buckhannon|WV|26201|(304) 439-6459|http://newlifebuckhannon.wix.com/newlifebuckhannon
+o132051715201313|Galilean Baptist Church|39.4188|-80.1715|baptist|79 Jaynes Dr|Fairmont|WV|26554|(304) 363-7879|http://galileanbaptist.org
+o134615407583859|Higher Rock Church|39.3762|-80.3168||305 Haywood Rd|Shinnston|WV|26431|(304) 200-5077
+o136564305836949|Shinnston Church Of The Nazarene|39.3989|-80.2787|nazarene|585 Landing Way|Shinnston|WV|26431|(304) 592-5365
+o13671935242622|Church of God Mpgt|39.4925|-80.1278|pentecostal|900 Lewis St|Fairmont|WV|26554|(681) 753-1230|https://church-near-me.com/biz/new-beginning-worship-ctr-fairmont-wv-9610112
+o136804048495885|Refreshing Waters Church|39.2800|-80.3467|pentecostal|644 Washington Ave|Clarksburg|WV|26301|(304) 918-9067|http://biblechurchofgodwv.org/
+o137671706357233|Middle Grave Creek Church Of God|39.8930|-80.7015|pentecostal|3185 Middle Grave Creek Rd|Moundsville|WV|26041|(304) 845-9876
+o139323994949846|renovate|39.4793|-80.1328||430 Morgantown Ave #4012|Fairmont|WV|26554|(304) 816-6538|http://www.renovate.church/
+o139448815349457|Horizons Church Salem|39.2830|-80.5676||226 W Main St|Salem|WV|26426|(304) 627-4536|https://www.horizonschurch.net/salem
+o140298263195940|Radiant Church|39.2844|-80.9686||105 Broadway St|Pennsboro|WV|26415|(304) 659-3161|http://radiantchurch.life/
+o140777853137730|New Haven House of Prayer|39.3683|-80.1562|baptist|301 5th St|New Haven|WV|25265
+o143037576215515|Crim Memorial Methodist Church|39.1539|-80.0404|methodist|78 Pike St|Philippi|WV|26416|(304) 457-1123
+o143587561823628|St John's Evangelical Lutheran Church|39.2938|-80.2643|lutheran|721 Hall St|Bridgeport|WV|26330|(304) 608-3597|http://www.stjohnslutheranwv.org/
+o143721659400311|Lost Creek Church of God|39.1585|-80.3482|pentecostal|697 E Main St|Lost Creek|WV|26385|(304) 745-3126|http://prodigalcog.com/
+o146718079808140|Central Christian Church|39.4616|-80.1777||1640 Big Tree Dr|Fairmont|WV|26554|(304) 366-6143|http://www.cccfairmontwv.org/
+o14761998072217|Morning Star Baptist Church|39.4895|-80.1394|baptist|100 McKinney St|Fairmont|WV|26554|(304) 363-2978
+o148918646624518|Carolina United Methodist Church|39.2833|-80.3550|methodist|75 Main St|Clarksburg|WV|26563|(304) 287-7274|http://www.umc.org/find-a-church/church/18114
+o149763459957664|Calvary Tabernacle|39.4773|-80.1344||312 Haymond St|Fairmont|WV|26554
+o150342351886254|Harmony Presbyterian Church|39.9124|-80.4341|presbyterian|114 Rush Rd|Richhill Twp|PA|15380
+o150445713619033|The Salvation Army|39.3376|-80.0254|salvation|111 Beech St|Grafton|WV|26354|(304) 265-3565|http://www.salvationarmyusa.org
+o150638063079222|Pennsboro Apostolic Church|39.2770|-80.9434|pentecostal|586 Northwest Tpke|Pennsboro|WV|26415|(304) 659-2119
+o152581042377281|Middlebourne United Methodist Church|39.4942|-80.9014|methodist|306 East St|Middlebourne|WV|26149|(304) 758-4746|http://WVUMC.Org/
+o153825541592793|Church of God|39.0407|-80.4641|pentecostal|124 E 4th St|Weston|WV|26452|(304) 269-2947|http://www.churchofgod.org/
+o154746841625111|Freedom Apostolic Church|39.9208|-80.7419|pentecostal|1001 4th St|Moundsville|WV|26041|(304) 763-8372|http://www.freedomapostolic.com/
+o155236561415962|Cameron Baptist Church|39.8231|-80.5712|baptist|62 Squirrel Aly Ln|Cameron|WV|26033|(304) 686-3301|http://www.cameronbaptist.org/
+o156075987584624|Faith Church International|39.2662|-80.1361||51 Co Rte 77/2|Flemington|WV|26347||http://faithchurchtv.net/
+o156106493536855|Meadowdale H&H Chapel United Methodist Church|39.5042|-80.0854|methodist|141 Mt Harmony Rd|Fairmont|WV|26554|(304) 366-6123|https://www.meadowdaleumc.org/
+o156659487757564|Johnston Mitch|39.9876|-80.7302||32 10th St|McMechen|WV|26040|(304) 232-0388|http://www.churchofgod.cc
+o157766261229786|Mt. Beulah Missionary Baptist Church|39.5573|-80.1809|baptist||Grant Town|WV||(304) 278-5542
+o158486679155410|Emmanuel United Methodist Church|39.2931|-80.7756|methodist|123 Church St|West Union|WV|26456|(304) 873-1581
+o158673417733131|Crossroads Church|39.4468|-80.1486||1919 Nicki St|Fairmont|WV|26554|(304) 449-4942|https://www.amazon.com/hz/wishlist/ls/1UAN8UGHXLUO2
+o159427973326669|Centerbranch Church|39.2437|-80.3110||2551 Buckhannon Pike|Mount Clare|WV|26408|(304) 622-1038|http://www.centerbranch.org
+o15945924013302|Apostolic Christian Church|39.6605|-80.9337|pentecostal|49076 OH-255|Sardis|OH|43946|(740) 483-2532|http://www.apostolicchristian.org
+o161738508399326|First Church of Nazarene|39.2448|-80.2994|nazarene|9254 Cost Ave|Clarksburg|WV|26301|(304) 624-0430|http://www.faithstreet.com/.../clarksburg-church-of-the-nazarene-stonewood-wv
+o162089914239617|Freedom Fellowship Community Church|39.3664|-80.0667|nondenom|2714 Valley Falls Rd|Grafton|WV|26354
+o163617627841777|Norway Church of Christ|39.4657|-80.1878|churchofchrist|182 Norway Rd|Fairmont|WV|26554|(304) 627-7020
+o163811698859039|Transformation Christian Center|39.9227|-80.7430||245 Jefferson Ave|Moundsville|WV|26041|(304) 810-3213|http://tccwv.com/index.html
+o165735255677564|Grace Baptist Church|39.2784|-80.2264|baptist|861 Oral Lake Rd|Bridgeport|WV|26330|(304) 842-4842|http://gracebaptistinbridgeport.com/
+o166794005001560|Enon Baptist Church|39.2966|-80.5109|baptist|521 Flinderation Rd|Salem|WV|26426|(304) 782-3579|https://www.enonbaptistchurch.org
+o168262750851828|Church Alive|39.9870|-80.8410||52561 Key Bellaire Rd|Bellaire|OH|43906|(740) 325-1148|http://www.churchalivekeyridgeoh.com/
+o168403511226951|Duffy Church of Christ|39.6642|-80.8696|churchofchrist|40133 State Route 7|Hannibal|OH|43931|(740) 483-2268
+o169196236189920|Blueville Church of the Nazarene|39.3487|-80.0023|nazarene|169 Victory Ave|Grafton|WV|26354|(304) 265-4033|http://nazarene.org/
+o171107230688998|The Warrior's Chapel|39.3946|-80.3018||68 Main St|Shinnston|WV|26431|(304) 600-7732
+o171253913156592|Waynesburg First Church of the Nazarene|39.8876|-80.1418|nazarene|115 Deerfield Ln|Waynesburg|PA|15370|(724) 997-4673|http://www.waynesburgnaz.org/
+o171514774571328|Fellowship Bible Church|39.2750|-80.2565|nondenom|70 Deegan Lake Dr|Bridgeport|WV|26330|(304) 842-4044|http://www.fbcbridgeport.org/
+o172565697395495|Church of Christ at Rices Landing, PA 15357|39.9374|-80.0259|churchofchrist|1863 Jefferson Rd|Rices Landing|PA|15357|(724) 592-6335|http://churchofchristatriceslandingpa.yolasite.com/
+o173177492108604|Crosspoint Assembly of God|39.9056|-80.1260|pentecostal|200 Evergreene Dr|Waynesburg|PA|15370|(724) 242-7700|http://www.crosspointaog.com/
+o173254391842075|Horizons Church Grafton|39.3414|-80.0187||116 St John St|Grafton|WV|26354|(304) 745-5090|https://www.horizonschurch.net/grafton
+o173269459464111|Life United Methodist Church|39.4324|-80.1945|methodist|3000 Technology Dr|Fairmont|WV|26554|(304) 363-2104|https://www.lifeumc.org/
+o173999356697344|Covenant Church|39.5004|-80.1253||17 Everlasting Drive|Fairmont|WV|26554|(304) 367-9613|http://covenantwv.org/
+o174538502023207|Good Hope Baptist Church|39.5024|-80.1790|baptist|433 School St|Barrackville|WV|26559|(304) 367-0920|http://www.goodhopebaptistchurch.com/about.aspx
+o176512265355674|Middlebourne Baptist Church|39.4933|-80.9047|baptist|208 Fair St|Middlebourne|WV|26149|(304) 758-4222
+o176706226422829|Well Emc|39.3452|-80.0205||750 N Pike St|Grafton|WV|26354|(304) 265-0550|http://www.well.com
+o177575653475646|Bethesda Baptist Church|39.5027|-80.1654|baptist|502 Pike St|Barrackville|WV|26559||http://www.bethesdabaptistchurch.info
+o178893410964770|God's House of Deliverance|39.0134|-80.3120|pentecostal|40 Gods Mountain Drive|Buckhannon|WV|26201|(304) 472-0487
+o178996838931451|1st Presbyterian Church of Powhatan Point|39.8665|-80.7968|presbyterian|Carrie Street|Powhatan Point|OH|43942|(740) 795-5731|http://www.fpcjackson.org
+o17945759766213|Oak Mound Evangelical Church|39.2660|-80.3679||401 Oak Mound Rd|Clarksburg|WV|26301|(304) 623-1715|http://oakmoundchurch.org/
+o181422528525217|Christ's Church|39.0022|-80.3847|||Horner|WV|26372|(304) 613-9207
+o182025749122832|Oasis Worship Center|39.2480|-80.3103||8556 Cost Ave|Stonewood|WV|26301|(304) 918-9110|http://www.oasiswv.org/
+o182993998186232|Freedom Worship Center|39.7157|-80.2455||282 Frank Tennant Rd|Blacksville|WV|26521|(304) 694-5398
+o183804054803768|Temple of Christ|39.4928|-80.1296||320 Fitzgerald Ave|Fairmont|WV|26554|(304) 216-4117|http://www.thetempleofchristchurch.com/
+o184849710214112|Good Shepherd Church|39.3488|-80.0147||3025 Lucas Dairy Rd|Grafton|WV|26354|(304) 265-1705|https://shepherdwv.wixsite.com/cogswv
+o185689809095141|Mount Zion Community Church|39.5568|-80.1759|nondenom|102 Church St|Grant Town|WV|26574|(304) 365-2802|http://mountziongt.org/
+o185840522909883|Aleppo Brethren Church|39.8241|-80.4468|mennonite|1049 Greene Vly Rd|Aleppo Twp|PA|15310|(724) 428-5190
+o187851269099841|The Pentecostals Of Nashville|39.0762|-80.0061|pentecostal|60 Mount Liberty Rd|Nashville|IN|47448|(812) 200-3136|http://thepentecostalsofnashville.com
+o187905308126428|First Baptist Church|39.3160|-80.0471|baptist|2034 Webster Pike 119 S|Grafton|WV|26354|(304) 265-3482|http://fbcgraftonwv.org/
+o189725157091880|Beulah Baptist Church|39.3334|-80.0816|baptist|2746 George Washington Hwy|Grafton|WV|26354|(304) 265-0040|http://beulahbaptistbenson.com
+o191039856872371|Life Church of West Virginia|39.2562|-80.2907||56 Plainfield Ave|Anmoore|WV|26323|(304) 300-1224|http://www.lifechurchwv.com/
+o19186053960762|Chaplin Church|39.6532|-80.0147||357 Chaplin Rd|Morgantown|WV|26501|(304) 599-5498|https://chaplinchurch.life/events
+o192762762088004|Clarksburg House of Prayer|39.2547|-80.3207||9 Cherry Tree Dr|Nutter Fort|WV|26301|(304) 624-8884|http://www.clarksburghop.com
+o192890635597161|Lighthouse Community Church|39.6412|-80.8632|nondenom|249 Maple Ave|New Martinsville|WV|26155|(304) 398-4972|http://lighthousechurchwv.com
+o193384457660886|Salem Church|39.6654|-80.9498|||Sardis|OH
+o193400440698984|Southridge church|39.4363|-80.1824||3200 Fairmont Ave|Fairmont|WV|26554|(304) 363-0190
+o193627697973073|Lighthouse Baptist Church|39.2822|-80.5745|baptist|290 W Main St|Salem|WV|26426|(304) 782-2982|http://www.salemlbc.com/
+o194575167265240|Christian Church Disciples|39.9718|-80.7478||75 E 39th St|Shadyside|OH|43947|(740) 676-9655|http://www.shadysidefirstchristianchurch.com/
+o195259254541048|LIFT Grafton|39.3408|-80.0192||2 W Main St|Grafton|WV|26354
+o196204119004867|Tri-City Church of God|39.4634|-80.1647|pentecostal|Mary Lou Retton Dr|Fairmont|WV|26554|(304) 363-2890
+o196328219607295|Bridgeport Presbyterian Church|39.2977|-80.2567|presbyterian|1 John Calvin Dr|Bridgeport|WV|26330|(304) 842-2211|http://www.bridgeportpresbyterian.com
+o196334858835366|Red Oak Grove Church|39.3254|-80.7406||2865 Rock Run Rd|West Union|WV|26456|(304) 873-2250
+o196348571923643|Prince of Peace Episcopal Church|39.2925|-80.5656|episcopal|53 Sacred Heart Ln|Salem|WV|26426|(304) 906-7540|http://www.wvdiocese.org/
+o196408447382048|Calvary Temple|39.4574|-80.2461||28 Calvary Ln|Fairmont|WV|26554|(304) 287-7678|http://www.ctwv.org/
+o196425385377471|Enterprise United Methodist Church|39.4213|-80.2776|methodist|152 High St|Enterprise|WV|26568|(334) 347-1991|http://www.heritageunitedmethodist.org/
+o196802325703241|LifeWay BIBLE Fellowship|39.2809|-80.2817|nondenom|112 Tolley Dr|Clarksburg|WV|26330|(304) 842-6552|http://www.lifewaybiblefellowship.com/
+o19921828638479|First Baptist Church|39.3959|-80.2993|baptist|70 Rebecca St|Shinnston|WV|26431|(304) 592-0232|http://firstbaptistshinnston.com/
+o199397364450844|Duncan Run Full Gospel Church|39.4588|-80.4445|pentecostal|174 Quaker Fork Rd|Wallace|WV|26448
+o20027197236899|Living Water CMA|39.1556|-80.0409||41 Depot St|Philippi|WV|26416|(304) 470-0126|http://livingwatercma.org/
+o200498745801730|First United Brethren Christ|39.2791|-80.3311|mennonite|121 S Park Ave|Clarksburg|WV|26301|(304) 622-8517
+o200958944510375|Hope's Point Baptist Church|39.0400|-80.4653|baptist|322 Main Ave|Weston|WV|26452|(304) 269-7305|http://www.hopespoint.org/
+o201065525037012|Real Life Church|39.0523|-80.4696||385 Mid Ave|Weston|WV|26452|(304) 931-4456|http://www.reallifechurchwv.org
+o202542302374857|Pennsboro Baptist Church|39.2856|-80.9667|baptist|91 Mountain Dr|Pennsboro|WV|26415
+o202892076964310|New Beginnings Worship Center UPC|39.4489|-80.1465||1815 Sunnyview Ln|Fairmont|WV|26554|(304) 816-3390|http://nbwc.churchtrac.com/
+o203638582092426|Harvest EMC|39.1595|-80.4453|baptist|11208 Good Hope Pike|Jane Lew|WV|26378|(304) 745-3384|https://www.facebook.com/HarvestEMC/
+o203640518853915|Philippi Mennonite Church|39.1472|-80.0356|mennonite|397 S Main St|Philippi|WV|26416|(304) 470-0216|http://www.philippi.wv.us.mennonite.net/
+o203734633041001|Charity Baptist WV|39.4544|-80.4049|baptist|2915 Joetown Rd|Mannington|WV|26582|(304) 795-4373
+o204018193930415|Community Church of Jesus Christ|39.4131|-80.9642|nondenom|8337 Wick Rd|Middlebourne|WV|26149|(304) 410-6315
+o204195008192662|Grace Fellowship Southern Baptist Church|39.7037|-80.3011|baptist|34 Shamrock Rd|Wana|WV|26590|(304) 662-6474|https://www.sbc.net/
+o206313664097811|Bethel Baptist Church|39.4738|-80.1820|baptist|404 Fairlane Ave|Fairmont|WV|26554|(304) 551-2108|https://give.tithe.ly/
+o209595791980552|Grace Baptist Church of Bristol, IN|39.2467|-80.5958|baptist|53980 CR 17|Bristol|IN|46507|(574) 848-7596
+o21011362892520|Simpson Creek Baptist Church|39.2866|-80.2544|baptist|231 W Philadelphia Ave|Bridgeport|WV|26330|(304) 842-3589|http://www.simpsoncreek.org/
+o21072194450262|Clarksburg Church of God|39.2901|-80.3764|pentecostal|875 Limestone Rd|Clarksburg|WV|26301|(304) 673-8711|http://ccogwv.com
+o211501754720493|Clarksville Christian Church|39.9738|-80.0436||330 Market St|Clarksville|PA|15322|(724) 377-2406|http://disciples.org/congregation/listing/clarksville-christian-church-1/claim
+o214949494492078|First Christian Church|39.5279|-80.3446|disciples|210 Locust St|Mannington|WV|26582|(304) 986-3322|http://disciples.org/congregation/listing/first-christian-church-1023/claim
+o216596734160841|Holy Trinity Chapel|39.2802|-80.3082||125 Fleming St|Clarksburg|WV|26301|(304) 641-4422
+o216629497417276|Allegheny Wesleyan Methodist Church Parsonage|39.9188|-80.1980|methodist|355 Washington Rd|Waynesburg|PA|15370|(724) 627-5253
+o21693676631061|Jefferson Church of the Nazarene|39.9310|-80.0561|nazarene|168 Washington St|Jefferson|PA|15344|(724) 883-3456
+o21978079981601|Peoples Chapel Church|39.1684|-80.0083||579 Crestview Ln|Moatsville|WV|26405|(304) 457-1577
+o220230036370367|citychurchfairmont|39.4840|-80.1436||216 Monroe St|Fairmont|WV|26554|(304) 363-2090|http://citychurchfairmont.com/
+o220331724370804|Blue and Gold Christian Center|39.8248|-80.5641||7 Maple Ave|Cameron|WV|26033|(304) 686-2210
+o221200892355983|Upper Room Church|39.2902|-80.3561||320 S 24th St|Clarksburg|WV|26301|(304) 622-6557
+o221319490111464|Christian Apostolic Church|39.3048|-80.3442|pentecostal|334 Glen Falls Rd|Clarksburg|WV|26301|(304) 624-4459|http://cac.us.com/
+o222140316608433|Pennsboro Church of God|39.2857|-80.9644|pentecostal|107 Fream St|Pennsboro|WV|26415|(304) 991-0600
+o222396052823361|Eastside Church of Christ|39.4942|-80.1069|churchofchrist|1929 Morgantown Ave|Fairmont|WV|26554|(304) 612-5785|http://www.eastsidechurchofchristwv.com/
+o222623602323081|Evangel Baptist Church|39.2897|-80.2404|baptist|553 E Main St|Bridgeport|WV|26330|(304) 842-3876|http://evangelbaptistchurch2.placeweb.site/
+o223504031462664|Living Water Church|39.2973|-80.2429||1000 Hall Valley Dr|Bridgeport|WV|26330|(304) 848-2122|http://www.livingwaterchurchwv.com/
+o224673289218168|Philippi Church of God|39.1538|-80.0396|pentecostal|97 N High St|Philippi|WV|26416|(304) 641-0295|http://www.churchofgod.org/
+o225963403755587|Greenhill Community Church|39.1677|-80.2208|nondenom|9271 Elk Creek Rd|Philippi|WV|26416
+o226603486258366|Proctor Church of Christ|39.7122|-80.8242|churchofchrist|250 Plum St|Proctor|WV|26055|(304) 455-5351|http://www.church-of-christ.org
+o22709368218198|First Baptist Church of Fairmont|39.4774|-80.1487|baptist|600 Gaston Ave|Fairmont|WV|26554|(304) 534-8108|https://www.fbcfairmont.net/
+o227442715310267|First Church of God|39.6549|-80.8583|pentecostal|255 Russell Ave|New Martinsville|WV|26155|(304) 455-3453|http://www.fcognm.org/
+o228257716345079|Rushing Wind|39.3464|-80.3192||B St|Spelter|WV|26404|(304) 624-4777|http://rushingwind.placeweb.site
+o228760870624803|New Martinsvilille Church of God|39.6900|-80.8549|pentecostal|1249 N State Route 2|New Martinsville|WV|26155|(304) 455-2120|http://www.newmartinsvillecog.com
+o231025270533870|Connecting Point Community Church|39.2699|-80.3181|nondenom|401 Fowler Ave|Clarksburg|WV|26301|(304) 626-3200|https://www.chamberofcommerce.com/clarksburg-wv/5024955-connecting...
+o231480935201985|Flemington Baptist Church|39.2696|-80.1324|baptist|Berry Run Rd|Flemington|WV|26347|(304) 739-4729
+o232000692775011|Barrackville Church of Christ|39.5028|-80.1668|churchofchrist|405 Pike St|Barrackville|WV|26559|(304) 363-9060|http://www.barrackvillechurch.com/
+o232079806245757|Crimson River Baptist Church|39.2964|-80.7773|baptist|W Union|West Union|WV|26456
+o23247134829351|Pursley Church of Christ|39.5361|-80.9558|churchofchrist|Next Road|Sistersville|WV|26175
+o232865181216307|Southern Baptist Church|39.1771|-80.0566|baptist|4 Blackwater Ln|Philippi|WV|26416|(304) 457-2844|http://sbc.net/
+o23327483455155|Trinity Presbyterian Church, New Martinsville WV|39.6413|-80.8655|presbyterian|253 Main St|New Martinsville|WV|26155
+o233350754853336|Metz Church of God of Prophecy|39.5332|-80.3440|pentecostal|7950 Husky Highway|Mannington|WV|26585
+o234808569636154|Faith Baptist Church of Waynesburg|39.9385|-80.1160|baptist|793 Lippencott Rd|Waynesburg|PA|15370|(724) 627-8517|http://www.fbclafayette.org
+o235041301667361|East High Street United Methodist Church|39.5260|-80.3416|methodist|1 High St|Mannington|WV|26582
+o235604800609386|Lifepointe Church|39.2697|-80.3761||210 Oak Dr|Clarksburg|WV|26301|(304) 326-5433|http://www.lifepointecentral.com
+o235865196726354|Rogersville United Methodist Church|39.8809|-80.2728|methodist|3198 W Roy Furman Hwy|Rogersville|PA|15359|(724) 499-5590|http://www.rumcpa.org/
+o236879651959667|Pentecostal Church of Ford Run|39.1515|-80.0144|pentecostal|1099 Ford Run|Philippi|WV|26416
+o237828664447593|Rices Landing United Methodist Church|39.9514|-80.0029|methodist|125 Main St|Rices Landing|PA|15357|(724) 592-7407
+o238243097408084|Horizons Church Lewis County|39.0405|-80.4715||171 W 2nd St|Weston|WV|26452|(304) 838-4176|http://www.horizonschurch.net
+o238578384129730|Christian Asmbly New Hope|39.9195|-80.7323||416 Juniper Ave|Moundsville|WV|26041|(304) 810-0486
+o239037120915695|Fairmont Christian Assembly|39.5016|-80.1334||800 Fulton St|Fairmont|WV|26554|(304) 363-5669
+o240332389414658|Flemington Assembly of God|39.2646|-80.1463|pentecostal|1001 W Veterans Memorial Hwy|Flemington|WV|26347|(304) 506-3448|http://www.flemingtonassembly.org/
+o240456038671825|Jewel City Church|39.3578|-80.3075||511 Jewel City Blvd|Meadowbrook|WV|26404|(304) 592-5678|http://jccwv.org/
+o240565460052077|Church of God|39.8890|-80.1420|pentecostal|595 Rolling Meadows Rd|Waynesburg|PA|15370|(724) 627-9430|https://youtube.com/@rollingmeadowschurchofgod819
+o242061435295725|New Life Apostolic Church, UPCI|39.6443|-80.8642|pentecostal|446 Martin Ave|New Martinsville|WV|26155|(304) 794-9714|https://nlac.wvupci.com/
+o242072902778556|New Community Church|39.0113|-80.2991|nondenom|3496 Old Weston Rd|Buckhannon|WV|26201|(304) 460-9160|http://www.newcommunitywv.com/
+o242135203623427|Hillview Terrace Church of Christ|39.9207|-80.7194|churchofchrist|4th St & Willard Ave|Moundsville|WV|26041|(304) 845-7227|https://wvsop.com/hillview-terrace-church-of-christ-2/
+o242360846564566|Faith Fellowship|39.5665|-80.7345||8 Mile Rdg|Reader|WV|26167|(304) 386-4336|http://faithfellowshipreaderwv.org/
+o242582310025363|Cameron Church of Christ|39.8259|-80.5660|churchofchrist|2 Church St|Cameron|WV|26033|(304) 686-2614|http://www.churches-of-christ.net/
+o242653940776200|Victory Church|39.0238|-80.4242||65 Old Route 33|Weston|WV|26452|(304) 269-5674|http://www.wearevictory.church/
+o242759716292332|Greene Community Church|39.8969|-80.1780|nondenom|653 E High St|Waynesburg|PA|15370|(724) 249-6094
+o243810390125298|Message of Light Tabernacle|39.0330|-80.4403||35 Davisson Dr|Weston|WV|26452|(304) 884-7197|http://www.messageoflighttabernacle.org/
+o247319086218436|Mt. Salem Revival Grounds|39.3197|-80.6894|baptist|482 Joe Boyd Ln|New Milton|WV|26411|(304) 873-2315|http://www.mtsalemrevivalgrounds.com/
+o247737254110095|Harvest Time Ministries|39.2659|-80.3912||391 Old Davisson Run Rd|Clarksburg|WV|26301|(304) 624-9070
+o24946296577163|Coon's Run Baptist Church|39.3949|-80.2440|baptist|2142 Adamsville Rd|Shinnston|WV|26431|(304) 592-1852
+o249591437211586|Forward Church|39.2774|-80.3571|pentecostal|100 Nicholas St|Clarksburg|WV|26301|(304) 623-1481|http://www.forwardchurchag.org/
+o250686980148938|Christian Church|39.6035|-80.9337||105 E Main St|Paden City|WV|26159|(304) 337-8650
+o251175914382585|Restoration Church International|39.7120|-80.0513||2198 US-19|Morgantown|WV|26501|(304) 708-0127|http://www.RestorationChurchIntl.org/
+o253185415534321|Crimson River Baptist Church|39.3285|-80.8012|baptist|W Union|West Union|WV|26456
+o254032603257426|St Paul's Episcopal Church|39.5660|-80.9925|episcopal|313 N Wells St|Sistersville|WV|26175|(304) 652-4068|http://spec.lib.vt.edu
+o255213755929426|Oakwood Road Church of Christ|39.4793|-80.1557|churchofchrist|1 Oakwood Rd|Fairmont|WV|26554|(304) 363-1239|https://orcofc.com/
+o255330259189792|Teens For Christ Church|39.1747|-80.0559||19750 Barbour County Hwy|Philippi|WV|26416|(304) 739-2333|https://www.youtube.com/channel/UCkTHqVf-sQI_r5uBJhXNgDw
+o255407461405375|St. Marcellus Catholic Church|39.9267|-80.0652|catholic|1340 Jefferson Rd|Jefferson|PA|15344|(724) 377-2588|https://www.catholicdirectory.com
+o25606489995677|New Life Ministries|39.4371|-80.2331||Manley Chapel Rd|Fairmont|WV|26554|(304) 534-3150
+o256787783236251|Church Of The Nazarene|39.8575|-80.8178|nazarene|100 Highway 7 S|Powhatan Point|OH|43942|(740) 795-5185|http://www.nazarene.org
+o256817046413369|Fountain Of Life Church|39.4139|-80.1708||3221 Fairmont Ave|Fairmont|WV|26554|(304) 363-3405|https://www.fountainoflifewv.org/
+o257761921576193|Rivesville Baptist Church|39.5295|-80.1223|baptist|412 Main St|Rivesville|WV|26588|(304) 278-9756|http://kjvchurches.com
+o258127025033431|Covenant Family Church|39.3328|-80.3312||66 Ritter St|Hepzibah|WV|26369
+o258329337759313|Jakes Run Assembly of God|39.6731|-80.1645|pentecostal|1383 Jakes Run Rd|Fairview|WV|26570|(304) 879-5644|https://www.facebook.com/groups/107994162556219/user/61588577175979/
+o261514416336304|Bridgeport Baptist Church|39.2911|-80.2526|baptist|556 Worthington Dr|Bridgeport|WV|26330|(304) 842-5771|http://www.bridgeportwv.com/churches.cfm
+o261724619884608|Tree of Life Church|39.4812|-80.1230||1021 Fairfax St|Fairmont|WV|26554|(304) 363-2488|https://treeoflifewv.org/sermons
+o262984128285122|Quiet Dell United Methodist Church|39.2258|-80.2953|methodist|96 Trinity Rd|Mt Clare|WV|26408|(304) 622-6200|https://quietdellumc.org/
+o263644292752457|Sardis Baptist Church|39.3210|-80.4213|baptist|Address: Sardis-Katy Lick Run|Clarksburg|WV|26301|(304) 783-5149
+o264995125326983|Old Time Baptist Church|39.2727|-80.3307|baptist|318 Harrison St|Clarksburg|WV|26301|(304) 623-4388|http://www.otbcclarksburg.org
+o26517350875424|First Presbyterian Church|39.8994|-80.1897|presbyterian|169 W College St|Waynesburg|PA|15370|(724) 627-6006|http://www.firstpreswbg.com/
+o265879110752413|Life Builders Fellowship Church|39.2528|-80.2784||82 Grace Pointe Dr|Bridgeport|WV|26330|(304) 624-7744|http://www.lbfgracepoint.org
+o268814176534412|Waynesburg Bible Chapel|39.8952|-80.1759||800 E Greene St|Waynesburg|PA|15370|(724) 852-2611|https://heislove.org
+o269067925798607|Bristol United Methodist Church|39.2874|-80.5242|methodist|50 Raccoon Run Rd|Salem|WV|26426
+o269587246168374|Oasis Worship Center|39.2798|-80.3541||308 Stealey Ave|Clarksburg|WV|26301|(304) 669-2773
+o270995754979901|Church of Christ|39.4458|-80.1532|churchofchrist|2013 Pleasant Valley Rd|Fairmont|WV|26554|(304) 363-4940|http://church-of-christ.org
+o271841805773485|Landmark Baptist Church|39.8984|-80.1791|baptist|176 N Porter St|Waynesburg|PA|15370|(724) 627-4068|http://Lbcwaynesburg.net/
+o272223222116388|Apostolic Christian Temple|39.5044|-80.0866|pentecostal|464 Viola Rd|Fairmont|WV|26554|(304) 906-9406
+o272588141081094|Sardis Church of Christ|39.6240|-80.9097|churchofchrist|37266 7th Ave|Sardis|OH|43946|(740) 483-1601|http://www.church-of-christ.org
+o273736028734116|South Ridge Church|39.4565|-80.1681||1659 Fairmont Ave|Fairmont|WV|26554|(304) 363-0190|http://www.southridgechurch.net/
+o274754800280354|Harvest Baptist Church|39.9141|-80.7393|baptist|1207 Covert St|Moundsville|WV|26041|(304) 843-1260|http://harvest-baptist.org/
+o275171673233811|Worthington Baptist Church|39.4522|-80.2614|baptist|237 Main St|Worthington|WV|26554|(304) 287-7733|http://www.worthingtonbaptistchurch.com
+o275210559180755|Jefferson United Methodist Church|39.9321|-80.0569|methodist|190 Washington St|Jefferson|PA|15344|(724) 883-2161|http://jeffersonumc.com
+o275250671802269|Mountain Baptist Church|39.4446|-80.1563|baptist|2031 Pleasant Valley Rd|Fairmont|WV|26554|(304) 290-1420|http://mountainbaptist.org/
+o275782377241531|Family Life Fellowship|39.4213|-80.2797||124 Chestnut St|Enterprise|WV|26568|(304) 592-2133|http://www.familylife.church
+o275783889607364|Salem United Methodist Church|39.2850|-80.5481|methodist|260 E Main St|Salem|WV|26426|(304) 782-3246|http://www.salemunitedmethodist.com/
+o277927862774397|Carolina United Methodist Church|39.4795|-80.2730|methodist|75 Main St|Carolina|WV|26563|(304) 287-2305|http://www.umc.org/find-a-church/church/18114
+o279666516900159|Overflow Church|39.5996|-80.0084||1702 River Rd|Morgantown|WV|26501|(304) 983-2774|https://www.overflowchurchwv.online/
+o279795494395703|Sacred Heart Catholic Church|39.2831|-80.5585|catholic|55 E High St|Salem|WV|26426|(304) 782-2277
+o280588418974484|Pennsboro Church of Christ|39.2854|-80.9657|churchofchrist|205 E Penn Ave|Pennsboro|WV|26415|(304) 659-2542|http://pennsborocofc.com/
+o28078581590525|CrossHeirs Bridgeport|39.2854|-80.2594||133 Johnson Ave|Bridgeport|WV|26330|(304) 842-4852|http://www.crossheirsbridgeport.org/
+o280951963907789|Barrackville United Methodist Church|39.5031|-80.1663|methodist|409 Pike St|Barrackville|WV|26559|(304) 366-8342|http://www.barrackvilleumchurch.org/
+o281263716959854|Servant Song Ministries|39.8951|-80.1771||720 E Greene St|Waynesburg|PA|15370|(724) 852-2133|http://www.servantsongministries.org
+o281344361298692|Tollgate SDA Church|39.2738|-80.9169|adventist|325 Barber Hl|Pennsboro|WV|26415|(304) 659-3112
+o2988012438407|Shinnston Church of Christ|39.3866|-80.3049|churchofchrist|90 Pleasant Ave|Shinnston|WV|26431|(304) 592-3544|http://www.churchfinder.com/.../wv/shinnston/pleasant-avenue-church-christ
+o3294747717793|Bible Baptist Temple|39.2467|-80.2966|baptist|9436 Cost Ave|Stonewood|WV|26301|(304) 623-2630|http://www.biblebtemp.com/
+o35118745443720|First Christian Church|39.8976|-80.1881|disciples|N Morris St & Franklin Street|Waynesburg|PA|15370|(724) 627-5355|http://roseburgfcc.org/
+o36955595807286|Standing at the Alter Ministries|39.4729|-80.2594||628 Helens Run Rd|Worthington|WV|26591|(304) 816-7753
+o3892878406054|Bristoria Baptist Church|39.8736|-80.4087|baptist|899 Bristoria Rd|Holbrook|PA|15341|(724) 499-5555|https://bristoria-baptist-church.hub.biz
+o3970868430644|First Baptist Church Sistersv|39.5651|-80.9943|baptist|506 Wells St|Sistersville|WV|26175|(304) 652-2443|https://www.fbcsistersville.com/
+o40328711121328|West Fork Fellowship|39.4698|-80.0791||41 Orange Dr|Fairmont|WV|26554|(304) 816-2787|http://www.westforkfellowship.com/
+o42328388201947|Calvary Apostolic Church|39.5400|-80.8916|pentecostal|101 Temple Cir|Sistersville|WV|26175|(304) 771-1828
+o43704898611685|Pumpkin Center Church of Christ|39.6005|-80.2456|churchofchrist|18 Darrah Ln|Fairview|WV|26570|(304) 449-1168|http://www.church-of-christ.org
+o44328098620012|Philippian Chapel PCG|39.1346|-80.0994|pentecostal|1687 Elk Creek Rd|Philippi|WV|26416|(304) 314-2013|http://www.philippianchapelpcg.org/
+o46054079407741|Fellowship Baptist Church|39.4990|-80.0960|baptist|28 Fellowship Dr|Fairmont|WV|26554|(304) 363-2765|http://www.fbcwv.us
+o47191341369429|New Life Worship Center of Fairmont WV|39.4620|-80.1890||73 Norway Rd|Fairmont|WV|26554|(304) 363-8395
+o47447830309086|United Christian Fellowship - 675 Gorrells Run Road, Middlebourne WV 26149|39.4977|-80.8903||Gorrell'S Run|Middlebourne|WV|26149|(304) 758-2515|https://www.paypal.com/donate
+o47450749882193|Salem Baptist Church|39.2826|-80.5571|baptist|153 E Main St|Salem|WV|26426|(304) 782-1311|http://www.seventhdaybaptist.org/content/salem-sdb-church
+o47464207092198|Zion Assembly Church of God|39.4948|-80.2611|pentecostal|Second St|Idamay|WV|26576|(304) 287-2800
+o48067704758620|Shadyside Nazarene Church|39.9737|-80.7474|nazarene|3752 Leona St|Shadyside|OH|43947|(740) 671-9145|https://www.shadysidenazarene.com
+o48273316976007|Valley Church|39.5990|-80.9427|baptist|600 4th Ave|Paden City|WV|26159|(304) 337-9320|http://www.valleychurchwv.com/
+o49687594031776|Hampton Road Baptist Church|39.4986|-80.1537|baptist|211 Hampton Rd|Fairmont|WV|26554|(304) 368-9384|http://www.hamptonroadbaptist.com/
+o50294277133877|Church of Lord Jesus Christ|39.3970|-80.3042||124 Hood Ave|Shinnston|WV|26431|(304) 592-0377
+o50314970584160|Teverbaugh Chapel UMC|39.4786|-80.3070|methodist||Four States|WV
+o51205940466515|Monroe Chapel UMC|39.1669|-80.2623|methodist|352 Bisetown Rd|Lost Creek|WV|26385|(304) 623-6003|http://paypal.me/MonroeChapel
+o52175778886712|Ridge View Church|39.2841|-80.2741||164 Thompson Dr|Bridgeport|WV|26330|(304) 848-8177|https://www.facebook.com/groups/1369039700393705
+o52367663310124|Katy Church of God of Prophecy|39.5074|-80.2245|pentecostal|250 Katy Rd|Fairmont|WV|26554
+o53577345671008|The Way of Holiness Church|39.0074|-80.2796|pentecostal|2337 Old Weston Rd|Buckhannon|WV|26201|(304) 472-5727|http://www.thewayofholiness.org
+o54035795151184|Trinity Baptist Church|39.8925|-80.0958|baptist|821 E Roy Furman Hwy|Waynesburg|PA|15370|(724) 627-7783|https://youtube.com/@trinitybaptistwbg
+o55146156500669|Trinity Baptist Church|39.7153|-80.1967|baptist|5508 Mason Dixon Hwy|Pentress|WV|26541|(304) 276-5590
+o55982283527787|Immanuel Fellowship Church|39.2932|-80.7756||123 Church St|West Union|WV|26456|(304) 873-2052
+o55993646014145|Faith Church International|39.4906|-80.1163||600 The Dr|Fairmont|WV|26554|(866) 866-7314|http://www.faithchurchtv.net/
+o58444117727945|Hopewell Community Church|39.4748|-80.0955|nondenom|618 Hopewell Rd|Fairmont|WV|26554
+o58540129451711|Philippi Church of the Nazarene|39.1509|-80.0363|nazarene|113 Cross St|Philippi|WV|26416|(304) 457-3942|http://www.nazarene.org/
+o58769705411939|Solid Rock Baptist Church|39.6944|-80.4701|baptist|227 Rock Camp Rd|Hundred|WV|26575|(304) 775-5308|http://solidrockbaptist.com
+o58854265882629|Full Gospel Worship Center|39.2998|-80.1933|pentecostal|9801 George Washington Hwy|Bridgeport|WV|26330|(304) 848-0508
+o59360361320964|Family Community Church - 106 Harlan Drive, New Martinsville WV 26155|39.6382|-80.8630|nondenom|106 Harlan Dr|New Martinsville|WV|26155
+o62356556653532|Bridgeport United Methodist Church|39.2862|-80.2534|methodist|251 Worthington Dr|Bridgeport|WV|26330|(304) 842-6284|http://bridgeportumc.org/
+o62661725043825|Abundant Life Church|39.3094|-80.3466||161 Abundance Ln|Clarksburg|WV|26301|(304) 622-6959|http://www.abundantlifechurchwv.org/
+o62834777910471|Indian Creek Southern Baptist Church|39.5073|-80.9004|baptist|1603 Pleasant Ridge Rd|Sistersville|WV|26175|(304) 758-2838
+o62935240916573|King's Chapel|39.4110|-80.2065||732 Middletown Rd|Fairmont|WV|26554|(304) 991-8010|http://www.kcwestvirginia.com/
+o6309783207876|Lifepointe Church|39.2431|-80.3110||2551 Buckhannon Pike|Mt Clare|WV|26408|(304) 326-5433|https://linktr.ee/lpcwv
+o63767134651664|A-B College Wilcox Chapel|39.1583|-80.0471|baptist||Philippi|WV||(304) 457-1700
+o63787627311054|Rev Mark Staples of Mount Zion Church|39.4888|-80.1398||135 Maple Ave|Fairmont|WV|26554|(304) 368-9550
+o66600011881958|Rose of Sharon Church|39.4580|-80.1617||105 Maplewood Dr|Fairmont|WV|26554|(304) 844-6603
+o66997095148991|Good Shepherd Assembly of God|39.0338|-80.2141|pentecostal|312 Wilson St|Buckhannon|WV|26241|(304) 636-9290|https://gsagelkins.com/
+o68754768990655|First United Methodist Church|39.3961|-80.2994|methodist|64 Rebecca St|Shinnston|WV|26431|(304) 592-0214|http://www.umc.org
+o71791226850409|Free Methodist Church|39.9250|-80.0051|methodist|1499 Crucible Rd|Cumberland Twp|PA|15344|(724) 966-5184|http://www.freemethodistchurch.org
+o72378701653080|Paden City Church of God|39.6039|-80.9365|pentecostal|123 S 3rd Ave|Paden City|WV|26159|(304) 377-0880
+o74070217538509|Greater Zion Baptist Church of Jefferson, Pa|39.9309|-80.0599|baptist|202 Pine St|Jefferson|PA|15344|(724) 692-2013|http://www.jeffersonbaptist.com
+o75042972840115|Claughton Chapel United Methodist Church|39.7900|-80.1632|methodist|Claughton Cemetery|Whiteley Twp|PA|15370|(724) 852-6347
+o75134765172095|Sarrietta Church|39.4173|-80.1514||10 Sarrietta Dr|Fairmont|WV|26554|(304) 363-4433
+o75393924888677|Lumberport United Methodist Church|39.3729|-80.3468|methodist|100 Church St|Lumberport|WV|26386|(304) 584-4321|http://www.lportumc.org/
+o75486083803236|Grace Baptist Temple|39.1092|-80.4019|baptist|43 Parkway Dr|Jane Lew|WV|26378|(304) 884-6682|http://gracebaptisttemple.weebly.com/
+o77111139888220|Miracle Mission Church|39.7325|-80.0697|pentecostal|132 Main St|Mt Morris|PA|15349|(304) 328-5231|http://fb.me/MiracleMissionChurch
+o79478662454960|Linn Chapel Church|39.3724|-80.1046||2181 Lynn Chapel Rd|Grafton|WV|26354|(304) 365-0870
+o80448602512976|Swisher Hill Union Mission Church|39.4560|-80.2439||15 Koons Run Rd|Fairmont|WV|26554|(304) 290-2872|https://youtube.com/@swisherhillunionmissionchu3072
+o82513372654075|Pastor of TLC MINISTRIES|39.4711|-80.2887||747 Four States Rd|Worthington|WV|26591|(304) 476-8522
+o82605398953253|Living Water Baptist Church page|39.6232|-80.8989|baptist|37453 5th Ave|Sardis|OH|43946|(740) 483-2243|http://www.livingwaterbaptist.net/
+o82868398707896|Faith Baptist Church of Enterprise|39.4209|-80.2625|baptist|21 Downbridge Rd|Shinnston|WV|26431|(304) 592-1166|http://www.fbclafayette.org
+o86673692639727|Universal and Apostolic Church|39.3889|-80.8179|pentecostal|3516 Jefferson Run Rd|Alma|WV|26320
+o87012438309837|Middlebourne Church of Christ|39.4959|-80.9041|churchofchrist|111 Fair Ave|Middlebourne|WV|26149|(304) 758-4629|http://www.middlebournecoc.com/
+o88527874258291|Clouston United Methodist Church|39.8482|-80.5563|methodist|2880 Clouston Woods|Cameron|WV|26033
+o89477035004751|WWJD Christian Center|39.8996|-80.2012||313 Jennings Ave #7266|Franklin Twp|PA|15370|(724) 852-4206|http://www.abcopad.org/
+o92791531378230|The Church Without Walls International Fellowship|39.5276|-80.1186||202 Main St|Rivesville|WV|26588|(304) 236-9601
+o93712114380141|Noah's Ark Assembly of God|39.5836|-80.2436|pentecostal|2686 Jamison Rd|Fairview|WV|26570|(304) 694-8516|http://noahsarkag.com/
+o94369131088331|Word Life Assembly of God Church|39.2753|-80.4423|pentecostal|60 Gawthrop Ln|Clarksburg|WV|26301|(304) 623-1543|http://www.ag.org
+o95561952055222|New Hope Christian Church Reynoldsville,wv|39.2879|-80.4382|||Clarksburg|WV|||http://www.wvdisciples.net/congclerg.html
+o97645337483381|Salem Church of God|39.2812|-80.5748|pentecostal|119 State St|Salem|WV|26426|(304) 782-3070|http://salemchurchofgod.org
+o98046217863291|Restoration Church|39.4801|-80.1360||409 Market St|Fairmont|WV|26554|(304) 805-6399|http://www.greglilley.com/
+o99033736387260|Trinity Episcopal Church|39.9288|-80.7379|episcopal|1 Oak Ave|Moundsville|WV|26041|(304) 845-5982|https://trinitymoundsville.org/
+o99959639382769|Pennsboro United Methodist Church|39.2861|-80.9671|methodist|601 Main St|Pennsboro|WV|26415|(304) 659-2750|http://pennsboroumc.org/
+r14259280|Duff Street United Methodist Church|39.2796|-80.3557|methodist|400 Duff Ave|Clarksburg|WV|26301|(304) 624-7951|http://www.duffstreetchurch.org/
 w1014026637|Chestnut Ridge Church|39.1683|-80.0075|catholic||Philippi|WV
 w1024112019|Holy Spirit Catholic Church|39.4613|-80.2184|catholic|687 Maple Terrace|Monongah|WV|26554|(304) 534-3020|http://www.sahswv.org/
 w1024114240|Immaculate Conception Catholic Church|39.4821|-80.1319|catholic|329 Maryland Avenue|Fairmont|WV|26554|(304) 363-5796|http://www.icfairmont.com/
@@ -532,40 +826,40 @@ w1025050420|Saint Ann Catholic Church|39.3971|-80.2984|catholic|610 Pike Street|
 w1025052105|Saint Anthony Catholic Church|39.4561|-80.1755|catholic|1660 Mary Lou Retton Drive|Fairmont|WV|26554|(304) 363-1328|http://www.sahswv.org/
 w1025054366|Saint Augustine Catholic Church|39.3420|-80.0192|catholic|17 West Washington Street|Grafton|WV|26354|(304) 265-3861|https://www.saintagcc.org/
 w1025055529|Saint Boniface Catholic Church|39.0342|-80.6294|catholic|9140 US Highway 33 West|Camden|WV|26338|(304) 269-1767
-w1025396317|Saint Elizabeth Catholic Church|39.1631|-80.0504|catholic||Philippi|WV|26416|(304) 457-2641
-w1025938277|Saint James Catholic Church|39.9924|-80.7302|catholic|326 Logan Street|McMechen|WV|26040|(304) 232-1227
+w1025396317|Saint Elizabeth Catholic Church|39.1631|-80.0504|catholic|19 College Hill Rd|Philippi|WV|26416|(304) 457-2641
+w1025938277|Saint James Catholic Church|39.9924|-80.7302|catholic|326 Logan Street|McMechen|WV|26040|(304) 232-1227|http://www.saintsjamesandjohn.org
 w1026227491|Saint Jude Catholic Church|39.9468|-80.7508|catholic|710 Jefferson Avenue|Glen Dale|WV|26038|(304) 845-2646|https://stjudewv.com/
-w1026583705|Saint Patrick Catholic Church|39.5283|-80.3443|catholic|204 Furbee Avenue|Mannington|WV|26582|(304) 986-2321
-w1026870935|Saint Peter Catholic Church|39.4865|-80.1420|catholic||Fairmont|WV|26554|(304) 363-7434|https://thefisherman.org/
+w1026583705|Saint Patrick Catholic Church|39.5283|-80.3443|catholic|204 Furbee Avenue|Mannington|WV|26582|(304) 986-2321|http://www.parishesonline.com/find/st-patrick-church-26582
+w1026870935|Saint Peter Catholic Church|39.4865|-80.1420|catholic|407 Jackson St|Fairmont|WV|26554|(304) 363-7434|https://thefisherman.org/
 w1026871494|Saint Peter Catholic Church|39.5124|-80.2518|catholic|1304 Mill Street|Farmington|WV|26571|(304) 986-2321
 w1026904497|Saint Vincent de Paul Catholic Church|39.6722|-80.8584|catholic|21 Rosary Road|New Martinsville|WV|26155|(304) 455-4615|http://www.svdpnm.org/
-w1058981091|First Baptist Church|39.5300|-80.3446|baptist|110 Clarksburg Street|Mannington|WV|26582
-w1085424293|Washington Lands United Methodist Church|39.9036|-80.7937|methodist||Moundsville|WV
+w1058981091|First Baptist Church|39.5300|-80.3446|baptist|110 Clarksburg Street|Mannington|WV|26582|(304) 986-2957|http://fbcmannington.org/
+w1085424293|Washington Lands United Methodist Church|39.9036|-80.7937|methodist|242 Frontage Dr|Moundsville|WV|26041|(304) 845-3654
 w1134704504|Victory Baptist Church|39.2892|-80.6417|baptist||Salem|WV
-w1150999711|Clarington United Methodist Church|39.7676|-80.8707|methodist||Clarington|OH
-w1182374563|Blacksville United Methodist Church|39.7207|-80.2134|methodist||Blacksville|WV
+w1150999711|Clarington United Methodist Church|39.7676|-80.8707|methodist|106 Church St|Clarington|OH|43915|(740) 483-1749
+w1182374563|Blacksville United Methodist Church|39.7207|-80.2134|methodist|20 Daybrook Rd|Blacksville|WV|26521|(304) 879-5992
 w1182590793|Blacksville Baptist Church|39.7190|-80.2153|baptist||Blacksville|WV
-w1184904458|Mount Morris Gospel Tabernacle|39.7341|-80.0737||103 School Road|Mount Morris|PA|15349|(724) 324-2454|http://mmgt.org/
+w1184904458|Mount Morris Gospel Tabernacle|39.7341|-80.0737|pentecostal|103 School Road|Mount Morris|PA|15349|(724) 324-2454|http://mmgt.org/
 w1229551052|Lazears Chapel|39.5316|-80.8907|methodist|56 Church Drive|Middlebourne|WV|26149
 w1235345527|Saint James|39.4994|-80.5621|||Smithfield|WV
 w1235345531|Cornerstone Baptist Church|39.4996|-80.5623|baptist||Smithfield|WV
 w1239939759|Silent Grove Baptist Church|39.1256|-80.0016|baptist||Philippi|WV
 w1265928214|Bend Fork Church|39.9445|-80.9952|||Belmont|OH
 w1274529469|Long Valley Church of Christ|39.6272|-80.6009|churchofchrist||Pine Grove|WV||||Su 10:00-12:00 open "Morning Service "; Su 18:00-20:00 open "Evening Service "; We 19:00-22:00 open "Bible Study"
-w1274529470|Long Valley Baptist Church|39.6250|-80.6069|baptist||Pine Grove|WV
-w1292435591|Ruley Church|39.2728|-80.8114|||West Union|WV
+w1274529470|Long Valley Baptist Church|39.6250|-80.6069|baptist|19804 Mountaineer Hwy|Pine Grove|WV|26581|(304) 889-2190|http://longvalleybaptistchurch.com
+w1292435591|Ruley Church|39.2728|-80.8114||322 Arnolds Creek Rd|West Union|WV|26456|(304) 909-5533
 w1292436768|Pleasant Hill United Methodist Church|39.2126|-80.6178|methodist||Salem|WV
-w1292439005|Mount Olive Church|39.2468|-80.5716|||Salem|WV
-w1312509673|West Union Christian Church|39.2984|-80.7761|||West Union|WV
+w1292439005|Mount Olive Church|39.2468|-80.5716||4067 Miletus Rd|Salem|WV|26426|(304) 782-4129|http://www.moc.thischurch.org
+w1312509673|West Union Christian Church|39.2984|-80.7761||101 Wabash Ave|West Union|WV|26456|(304) 873-1582|http://westunionumc.org
 w1328655480|Upper Wolf Run Presbyterian Church|39.9141|-80.5834|presbyterian||Wheeling|WV
 w1340798556|Methodist Temple|39.4841|-80.1434|methodist|216 Monroe Street|Fairmont|WV
-w1340798571|First United Presbyterian Church|39.4861|-80.1432|presbyterian|301 Jackson Street|Fairmont|WV|26554
-w1341584700|First United Methodist Church|39.5296|-80.3449|methodist||Mannington|WV
-w1347043293|White Oak Church|39.1862|-80.9084|||Pullman|WV
+w1340798571|First United Presbyterian Church|39.4861|-80.1432|presbyterian|301 Jackson Street|Fairmont|WV|26554|(304) 366-2628|http://fpcfairmont.com/
+w1341584700|First United Methodist Church|39.5296|-80.3449|methodist|118 Clarksburg St|Mannington|WV|26582|(304) 986-1122|http://www.gbhem.org
+w1347043293|White Oak Church|39.1862|-80.9084|methodist|2383 Oxford Rd|Pullman|WV|26421
 w1382195752|Antioch Church|39.7034|-80.7396|||New Martinsville|WV
 w1382695818|Fairview Church|39.3702|-80.8084|||West Union|WV
-w1445236956|Grace Lutheran Church|39.4803|-80.1466|lutheran|300 Gaston Avenue|Fairmont|WV|26554||https://sites.google.com/site/gracelutheranchurchfairmont
-w1456178951|Calvary United Methodist Church|39.2883|-80.3551|methodist|390 South 22nd Street|Clarksburg|WV|26301
+w1445236956|Grace Lutheran Church|39.4803|-80.1466|lutheran|300 Gaston Avenue|Fairmont|WV|26554|(304) 366-4667|https://sites.google.com/site/gracelutheranchurchfairmont
+w1456178951|Calvary United Methodist Church|39.2883|-80.3551|methodist|390 South 22nd Street|Clarksburg|WV|26301|(304) 622-0924|http://umc.org
 w1456178987|Christ Church United Methodist|39.2905|-80.3577|methodist|1538 Farland Avenue|Clarksburg|WV|26301
 w1468659024|Green Hill United Methodist Church|39.1677|-80.2209|methodist||Clarksburg|WV
 w1468659204|Mount Tabor Church|39.1877|-80.1333|||Philippi|WV
@@ -574,76 +868,76 @@ w1469376289|Pine Grove Church|39.1472|-80.7710|||Auburn|WV
 w1469379210|Cascara United Methodist Church|39.3343|-80.5760|methodist||Salem|WV
 w1469389756|Saint Claras Church|39.1259|-80.7051|||West Union|WV
 w1472424072|Freedom Baptist Church|39.0731|-80.4606|baptist||Weston|WV
-w1472427084|Waldeck United Methodist Church|39.0485|-80.5099|methodist||Weston|WV
-w1472429769|Broad Run Church|39.1274|-80.4412|||Jane Lew|WV
+w1472427084|Waldeck United Methodist Church|39.0485|-80.5099|methodist|980 US-33|Weston|WV|26452|(304) 669-7755
+w1472429769|Broad Run Church|39.1274|-80.4412|baptist|95 Co Rd 8/2|Jane Lew|WV|26378|(304) 884-7413|https://broadrunchurch.com/
 w1472430325|McCann Run United Methodist Church|39.1161|-80.4636|methodist||Jane Lew|WV
-w1472432941|Gee Lick United Methodist Church|39.0787|-80.4765|methodist||Weston|WV
-w1472778204|Fairmont Free Methodist Church|39.4791|-80.1247|methodist||Fairmont|WV
+w1472432941|Gee Lick United Methodist Church|39.0787|-80.4765|methodist|21 Valley Ln|Weston|WV|26452|(304) 269-5889
+w1472778204|Fairmont Free Methodist Church|39.4791|-80.1247|methodist|910 Morgantown Ave|Fairmont|WV|26554|(304) 366-0846|http://www.yelp.com/biz/fairmont-free-methodist-church-fairmont
 w1472778939|Pleasant Hill Church|39.4193|-80.1115|||Fairmont|WV
-w1472794796|Fleming Memorial Church|39.4734|-80.1724|||Fairmont|WV
-w1472821353|Wood Hill United Methodist Church|39.9464|-80.6684|methodist||Moundsville|WV
+w1472794796|Fleming Memorial Church|39.4734|-80.1724||1493 Locust Ave|Fairmont|WV|26554|(304) 366-3848
+w1472821353|Wood Hill United Methodist Church|39.9464|-80.6684|methodist||Moundsville|WV|26038|(304) 639-5719
 w1472821624|Wolf Run Baptist Church|39.9059|-80.5664|baptist||Cameron|WV
 w1472822015|Fairview United Methodist Church|39.9364|-80.7083|methodist||Moundsville|WV
 w1472822773|Waymans Ridge United Methodist Church|39.9035|-80.6767|methodist||Moundsville|WV
 w1472823547|Mount Hope United Methodist Church|39.9381|-80.5449|methodist||Wheeling|WV
-w1472823605|Sand Hill United Methodist Church|39.9837|-80.5904|methodist||Wheeling|WV
-w1472824045|Allen Grove Presbyterian Church|39.9841|-80.6732|presbyterian||Wheeling|WV
+w1472823605|Sand Hill United Methodist Church|39.9837|-80.5904|methodist|3083 Viola Rd|Wheeling|WV|26003|(304) 547-5331
+w1472824045|Allen Grove Presbyterian Church|39.9841|-80.6732|presbyterian|113 Carrigan Dr|Wheeling|WV|26003|(304) 233-7743|https://uovpresby.org/membership-directory/allen-grove-presbyterian-church/
 w1472950876|Bowman United Methodist Church|39.8275|-80.6888|methodist||Moundsville|WV
 w1472951384|Ebenezer United Methodist Church|39.8728|-80.7591|methodist||Moundsville|WV
 w1472952571|Beelers Station Christian Church|39.8842|-80.5904|||Cameron|WV
 w1472953683|Shepherd United Methodist Church|39.7629|-80.6536|methodist||Cameron|WV
-w1472954351|Saint Josephs Catholic Church|39.7323|-80.7165|catholic||New Martinsville|WV
-w1472970660|Fork Ridge Church|39.8689|-80.6406|||Moundsville|WV
-w1472971054|Oak Grove United Methodist Church|39.8772|-80.7075|methodist||Moundsville|WV
+w1472954351|Saint Josephs Catholic Church|39.7323|-80.7165|catholic|64 Frohnapfel Ln|New Martinsville|WV|26055|(304) 447-3999
+w1472970660|Fork Ridge Church|39.8689|-80.6406||8681 Fork Ridge Rd|Moundsville|WV|26039|(304) 547-4264
+w1472971054|Oak Grove United Methodist Church|39.8772|-80.7075|methodist|Oak Grove Cemetery|Moundsville|WV|26041|(304) 845-7296
 w1472971319|Pleasant Ridge United Methodist Church|39.7425|-80.6684|methodist||Cameron|WV
 w1473648734|Nauvoo Church|39.8009|-80.6474|||Cameron|WV
 w1473650301|Mount Joy Church|39.7217|-80.6546|||Littleton|WV
 w1477884516|Pine Grove Church|39.1318|-80.9306|||Pullman|WV
-w1478708609|Union Baptist Church|39.2672|-80.0893|baptist||Flemington|WV
+w1478708609|Union Baptist Church|39.2672|-80.0893|baptist|2597 Simpson Rd|Flemington|WV|26347
 w1478708843|Bailey Memorial United Methodist Church|39.2674|-80.1505|methodist||Flemington|WV
-w1478711693|Janes Memorial United Methodist Church|39.3894|-80.1606|methodist||Whitehall|WV
+w1478711693|Janes Memorial United Methodist Church|39.3894|-80.1606|methodist|6500 Beverly Pike|Whitehall|WV|26554|(681) 214-1155
 w1479066904|Apostolic Christian Church|39.6342|-80.7816|pentecostal||New Martinsville|WV
 w1479068204|Mount Olive Church|39.5558|-80.7851|||New Martinsville|WV
 w1479068897|Craigs Chapel|39.6109|-80.8176|||New Martinsville|WV
 w1479071076|Mount Hermon Church|39.6330|-80.5373|||Littleton|WV
-w1479071156|Mount Zion Church|39.6466|-80.5519|||Littleton|WV
+w1479071156|Mount Zion Church|39.6466|-80.5519|baptist||Littleton|WV||(304) 775-2835
 w1488646527|Laurel Point Community Church|39.6189|-80.0298|nondenom|1 Hillview Estates|Morgantown|WV|26501
-w1496178345|Beegum Union Church|39.5559|-80.3541|||Mannington|WV
-w1549180147|Mannington Church of Christ|39.5251|-80.3373|churchofchrist||Mannington|WV
-w1558294845|Katy Church|39.5028|-80.2077|||Fairmont|WV
-w1558294865|Mount Zion Baptist Church|39.4864|-80.1472|baptist||Fairmont|WV
-w1558294867|Trinity Methodist Church|39.4853|-80.1463|methodist||Fairmont|WV
-w1560637438|Church of the Nazarene|39.5158|-80.3066|nazarene||Rachel|WV
+w1496178345|Beegum Union Church|39.5559|-80.3541|methodist|7002 Husky Hwy|Mannington|WV|26582
+w1549180147|Mannington Church of Christ|39.5251|-80.3373|churchofchrist|706 E Main St|Mannington|WV|26582|(304) 986-2924|http://www.church-of-christ.org/
+w1558294845|Katy Church|39.5028|-80.2077|baptist|1817 Husky Hwy|Fairmont|WV|26554
+w1558294865|Mount Zion Baptist Church|39.4864|-80.1472|baptist||Fairmont|WV||(304) 363-0669|https://mtzionfairmont.com/index.php/category/uncategorized
+w1558294867|Trinity Methodist Church|39.4853|-80.1463|methodist||Fairmont|WV|26554|(304) 363-1928
+w1560637438|Church of the Nazarene|39.5158|-80.3066|nazarene|31 Nazarene Ln|Rachel|WV|26582|(304) 986-1670|https://manningtonnaz.org/
 w218227060|Meadow Valley Church|39.2167|-80.5343|||Clarksburg|WV
 w287185340|First Baptist Church|39.8970|-80.1917|baptist|303 West High Street|Waynesburg|PA|15370|(724) 627-6444|https://www.fbcwaynesburg.org/
 w327704440|All Saints Catholic Church|39.2868|-80.2466|catholic|317 East Main Street|Bridgeport|WV|26330|(304) 842-2283|https://www.allsaintsbridgeport.com/
-w373355515|Christ Episcopal Church|39.2805|-80.3428|episcopal||Clarksburg|WV
-w373433857|First United Methodist Church|39.2804|-80.3373|methodist||Clarksburg|WV
-w373433868|First United Presbyterian Church|39.2786|-80.3378|presbyterian||Clarksburg|WV
+w373355515|Christ Episcopal Church|39.2805|-80.3428|episcopal|West Main Street &|Clarksburg|WV|26301|(304) 622-3694|http://www.christchurchclarksburg.com/
+w373433857|First United Methodist Church|39.2804|-80.3373|methodist|117 N 2nd St|Clarksburg|WV|26301|(304) 623-3397|http://www.cfumc.org/
+w373433868|First United Presbyterian Church|39.2786|-80.3378|presbyterian|175 W Main St|Clarksburg|WV|26301|(304) 622-6831|http://www.clarksburgfpc.org/
 w373437238|Immaculate Conception Catholic Church|39.2793|-80.3327|catholic|126 East Pike Street|Clarksburg|WV|26301|(304) 622-8243|https://www.icclarksburg.com/
-w373551756|Clarksburg Baptist Church|39.2811|-80.3430|baptist||Clarksburg|WV
-w373623762|Central Christian Church|39.2816|-80.3449|nondenom||Clarksburg|WV
-w373623763|Central Church of Christ|39.2795|-80.3456|nondenom||Clarksburg|WV
-w373623765|Clarksburg United Methodist Temple|39.2827|-80.3465|methodist||Clarksburg|WV
+w373551756|Clarksburg Baptist Church|39.2811|-80.3430|baptist|501 W Pike St|Clarksburg|WV|26301|(304) 624-6536|http://www.clarksburgbaptistchurch.com/
+w373623762|Central Christian Church|39.2816|-80.3449|nondenom|114 S Chestnut St|Clarksburg|WV|26301|(304) 695-0196
+w373623763|Central Church of Christ|39.2795|-80.3456|nondenom|232 S Chestnut St|Clarksburg|WV|26301|(304) 622-8225|http://www.theccofc.com/
+w373623765|Clarksburg United Methodist Temple|39.2827|-80.3465|methodist|665 Locust Ave|Clarksburg|WV|26301|(304) 622-4172|http://www.churchfinder.com/.../wv/clarksburg/united-methodist-temple-church
 w373623777|Saint Paul Methodist Church|39.2809|-80.3451|methodist||Clarksburg|WV
 w374384500|Saint Patrick Catholic Church|39.0378|-80.4656|catholic|210 Center Street|Weston|WV|26452|(304) 269-3048|http://www.spchurchweston.net/
-w374511008|St. Matthews United Methodist Church|39.0390|-80.4655|methodist||Weston|WV
-w374511009|Saint Paul Episcopal Church|39.0373|-80.4662|episcopal||Weston|WV
+w374511008|St. Matthews United Methodist Church|39.0390|-80.4655|methodist|120 E 3rd St|Weston|WV|26452|(304) 269-2428|http://www.stmatthewweston.org/
+w374511009|Saint Paul Episcopal Church|39.0373|-80.4662|episcopal|206 E 2nd St|Weston|WV|26452|(304) 269-5266|http://www.wvdiocese.org/
 w374511010|Saint Pauls African Methodist Episcopal Church|39.0405|-80.4639|methodist||Weston|WV
-w374623072|Main Avenue Presbyterian Church|39.0399|-80.4651|presbyterian||Weston|WV
-w391590964|Central Church of the Nazarene|39.4826|-80.1474|nazarene|1 Walnut Avenue|Fairmont|WV|26554
-w464595000|New Martinsville United Methodist Church|39.6710|-80.8589|methodist||Hannibal|WV|||http://www.nmumc.org/
-w465637402|Horizons Church|39.1730|-80.3377|||Lost Creek|WV
+w374623072|Main Avenue Presbyterian Church|39.0399|-80.4651|presbyterian|312 Main Ave|Weston|WV|26452|(304) 269-2801
+w391590964|Central Church of the Nazarene|39.4826|-80.1474|nazarene|1 Walnut Avenue|Fairmont|WV|26554|(304) 366-9271|http://www.centralnaz.com/
+w464595000|New Martinsville United Methodist Church|39.6710|-80.8589|methodist|10 Howard Jeffers Dr|Hannibal|WV|26155|(304) 455-1422|http://www.nmumc.org/
+w465637402|Horizons Church|39.1730|-80.3377||8302 Mount Clare Rd|Lost Creek|WV|26408|(304) 745-5090|https://www.horizonschurch.net/
 w496782353|Bethany Church|39.7995|-80.3730|methodist||New Freeport|PA|15352
 w497722727|Waynesburg First Assembly of God|39.8907|-80.2288|pentecostal|4131 Roy E. Furman Highway|Waynesburg|PA|15370|(724) 627-5356|https://www.waynesburgfirstassembly.org/
-w504877076|Smithburg United Methodist Church|39.2895|-80.7342|methodist||West Union|WV
-w507375854|Mount Pleasant Methodist Church|39.8588|-80.1396|methodist||Waynesburg|PA
+w504877076|Smithburg United Methodist Church|39.2895|-80.7342|methodist|2881 Smithton Rd|West Union|WV|26436
+w507375854|Mount Pleasant Methodist Church|39.8588|-80.1396|methodist|2298 Mount Morris Rd|Waynesburg|PA|15370
 w508504220|Bethlehem Baptist Church|39.9582|-80.1772|baptist|685 Washington Road|Prosperity|PA|15329|(724) 627-6218|http://www.bbcruffcreek.org
 w541351866|Victory Church|39.4460|-80.7667|||Middlebourne|WV
-w542809277|Ryerson South Wheeling Baptist Church|39.9054|-80.4579|baptist|397 West Roy Furman Highway|Wind Ridge|PA|15380|(724) 428-3832
+w542809277|Ryerson South Wheeling Baptist Church|39.9054|-80.4579|baptist|397 West Roy Furman Highway|Wind Ridge|PA|15380|(724) 428-3832|https://www.nbrbc.org/
 w544679742|Wind Ridge Christian Church|39.9139|-80.4330|||Wind Ridge|PA
 w580680628|Union Mission of Fairmont|39.4835|-80.1427|||Fairmont|WV
-w596608350|Seventh-Day Adventist Chruch|39.4793|-80.1557|adventist||Fairmont|WV
+w596608350|Seventh-Day Adventist Chruch|39.4793|-80.1557|adventist|9 Oakwood Rd|Fairmont|WV|26554|(304) 363-2079|https://www.adventistdirectory.org
 w662996427|St. Spyridon Greek Orthodox Church|39.2829|-80.3124|orthodox|1010 Factory Lane|Clarkesburg|WV|26302|(304) 624-5331|https://stspyridon.wv.goarch.org/|Su 10:30-12:15
 w662997454|Holy Trinity Serbian Orthodox Mission|39.4810|-80.1334|orthodox|408 Morgantown Street|Fairmont|WV|26544|(724) 966-7428
 w663002511|Saints Peter and Paul Orthodox Church|39.9138|-80.7445|orthodox|1109 Morton Avenue|Moundsville|WV|26041|(304) 233-7294|https://orthodoxmoundsville.org/|Su 10:00-11:45
@@ -651,77 +945,77 @@ w676044845|Oak Forest United Methodist Church|39.7037|-80.3969|methodist||Hundre
 w676045170|Mount Tabor United Methodist Church|39.7141|-80.3454|methodist||Hundred|WV
 w691690449|Pigott Church|39.3122|-80.8305|||West Union|WV
 w721011072|Andrews Methodist Church|39.3409|-80.0184|methodist|11 East Main Street|Grafton|WV
-w742447275|Saint Paul Baptist Church|39.5931|-80.2482|baptist||Fairview|WV
+w742447275|Saint Paul Baptist Church|39.5931|-80.2482|baptist|403 Main St|Fairview|WV|26570|(304) 449-1306|http://stpaulbaptistchurch6.placeweb.site
 w744282197|Saint Paul's Methodist Church|39.2561|-80.2907|methodist||Anmoore|WV
 w778340632|Hundred United Methodist Church|39.6847|-80.4578|methodist||Hundred|WV
-w810834504|Windy Gap Church|39.9999|-80.4562|||West Finley|PA
-w824688943|West Union Church of Christ|39.2963|-80.7750|churchofchrist||West Union|WV
-w829669285|Simpson United Methodist Church|39.9189|-80.7439|methodist||Moundsville|WV
-w829669288|Church of Christ|39.9229|-80.7346|churchofchrist||Moundsville|WV
-w838380281|Messiah Lutheran Church|39.9199|-80.7477|lutheran||Moundsville|WV
-w838827561|First Christian Church|39.9220|-80.7394|disciples||Moundsville|WV
-w839123916|First Baptist Church|39.9208|-80.7416|baptist||Moundsville|WV
+w810834504|Windy Gap Church|39.9999|-80.4562|presbyterian|132 Burnsville Ridge Rd|West Finley|PA|15377|(724) 302-7889|http://washpresby.presbychurch.org/newpage/church/windygap.htm
+w824688943|West Union Church of Christ|39.2963|-80.7750|churchofchrist|86 Marie St|West Union|WV|26456|(304) 873-1658|http://www.church-of-christ.org
+w829669285|Simpson United Methodist Church|39.9189|-80.7439|methodist|800 7th St|Moundsville|WV|26041|(304) 845-5080|http://www.simpsonchurch.com/
+w829669288|Church of Christ|39.9229|-80.7346|churchofchrist|210 Cedar Ave|Moundsville|WV|26041|(304) 238-3663|http://www.cedarsower.com/
+w838380281|Messiah Lutheran Church|39.9199|-80.7477|lutheran|503 Lafayette Ave|Moundsville|WV|26041|(304) 845-8764|http://clmwv.org/
+w838827561|First Christian Church|39.9220|-80.7394|disciples|1200 Third St|Moundsville|WV|26041|(304) 845-1750|https://www.facebook.com/MoundsvilleFirstChristianChurch
+w839123916|First Baptist Church|39.9208|-80.7416|baptist|1001 4th St|Moundsville|WV|26041|(304) 845-6865|http://sbccom.com/fbcmwv/index/html
 w839705939|United Pentecostal Church|39.9293|-80.7331|pentecostal||Moundsville|WV
 w839715864|Salvation Army Chapel|39.9184|-80.7428|salvation||Moundsville|WV
 w839715867|Saint Francis Xavier Catholic Church|39.9187|-80.7428|catholic|912 7th Street|Moundsville|WV|26041|(304) 845-1593|http://www.sfxmoundsville.org/
-w841493902|Calvary United Methodist Church|39.9258|-80.7353|methodist||Moundsville|WV
-w843640667|Temple Baptist Church|39.9258|-80.7287|baptist||Moundsville|WV
-w844390233|Bethel Christian Fellowship Church|39.9270|-80.7346|||Moundsville|WV|||https://bethelchristianfellowship.net/
+w841493902|Calvary United Methodist Church|39.9258|-80.7353|methodist|1601 1st St|Moundsville|WV|26041|(304) 845-2732|http://thewaytocalvary.com/
+w843640667|Temple Baptist Church|39.9258|-80.7287|baptist|2300 2nd St|Moundsville|WV|26041|(304) 845-8822|https://www.sbc.net/
+w844390233|Bethel Christian Fellowship Church|39.9270|-80.7346||36 Elm Ave|Moundsville|WV|26041|(304) 845-1845|https://bethelchristianfellowship.net/
 w848509228|Mount Hobart Church|39.7977|-80.7802|||Powhatan Point|WV
-w851343024|Christian Assembly|39.2649|-80.3279|nondenom||Nutter Fort|WV
+w851343024|Christian Assembly|39.2649|-80.3279|nondenom|316 Buckhannon Pike|Nutter Fort|WV|26301|(304) 622-5595|http://www.christianassemblychurchwv.com/
 w852198687|First Church of Christ Scientist|39.2825|-80.3463|churchofchrist||Clarksburg|WV
-w852198692|Stealey United Methodist Church|39.2758|-80.3578|methodist||Clarksburg|WV
+w852198692|Stealey United Methodist Church|39.2758|-80.3578|methodist|521 Milford St|Clarksburg|WV|26301|(304) 622-0211|http://www.stealeyumc.org/
 w852198710|Stealey Assembly of God|39.2774|-80.3570|nondenom|100 Nicholas Street|Clarksburg|WV|26301||http://stealeyag.org
 w852234282|Italian Christian Church|39.2801|-80.3467|||Clarksburg|WV
-w856114458|St. Marks Lutheran Church|39.2690|-80.3729|lutheran||Clarksburg|WV
+w856114458|St. Marks Lutheran Church|39.2690|-80.3729|lutheran|1766 Milford St|Clarksburg|WV|26301|(304) 624-6138|http://stmarkslutheranwv.com
 w857855887|Hammond United Methodist Church|39.2718|-80.3160|methodist||East View|WV
 w857855892|Apostolic Church of East View|39.2679|-80.3116|pentecostal||East View|WV
-w861322466|Limestone Church|39.9377|-80.6463|||Moundsville|WV
-w863540218|Congregational Missionary Church|39.2537|-80.3161|ucc||Stonewood|WV
-w863540222|Christian and Missionary Alliance Church|39.2530|-80.3122|||Stonewood|WV
+w861322466|Limestone Church|39.9377|-80.6463|presbyterian|5704 Waynesburg Pike Rd|Moundsville|WV|26041|(304) 845-8265|http://limestonepresbyterian.org
+w863540218|Congregational Missionary Church|39.2537|-80.3161|ucc|8095 Hazelwood Ave|Stonewood|WV|26301|(304) 622-7256|http://www.rchurch.com/Congregational-Missionary-Church-190623.html
+w863540222|Christian and Missionary Alliance Church|39.2530|-80.3122||8301 Hazelwood Ave|Stonewood|WV|26301|(304) 624-5966|http://stonewoodalliance.org/
 w863540228|Our Lady Of Perpetual Help Catholic Church|39.2507|-80.3157|catholic|8092 Third Street|Stonewood|WV|26301|(304) 623-2334|https://www.olphwv.com/
 w863540229|Trinity Baptist Church|39.2801|-80.3099|baptist||Despard|WV
-w863540230|Summit Park Baptist Church|39.2818|-80.3100|baptist||Despard|WV
+w863540230|Summit Park Baptist Church|39.2818|-80.3100|baptist|15 Monarch St|Despard|WV|26301
 w863540231|Church of Our Savior Italian Presbyterian Church|39.2789|-80.3225|presbyterian||Clarksburg|WV
 w863540232|Chestnut Street United Brethren Church|39.2697|-80.3520|mennonite||Clarksburg|WV
 w863540234|Saint James Catholic Church|39.2957|-80.3507|catholic|2107 Pride Avenue|Clarksburg|WV|26301|(304) 622-1668|https://stjamesparishclarksburg.org/
-w863540235|Barnes Memorial Baptist Church|39.2939|-80.3484|baptist||Clarksburg|WV
+w863540235|Barnes Memorial Baptist Church|39.2939|-80.3484|baptist|1319 N 19th St|Clarksburg|WV|26301|(304) 622-6670|http://www.faithstreet.com/.../barnes-memorial-baptist-church-clarksburg-wv
 w863540239|Reformation Church Clarksburg|39.2928|-80.3461|reformed|1318 North 16th Street|Clarksburg|WV|26301
 w863540240|Emmanuel Baptist Church|39.2929|-80.3462|baptist||Clarksburg|WV
-w863540241|North View Methodist Church|39.2949|-80.3482|methodist||Clarksburg|WV
+w863540241|North View Methodist Church|39.2949|-80.3482|methodist|1310 N 19th St|Clarksburg|WV|26301|(304) 622-7499|https://www.youtube.com/@northviewunitedmethodist8828
 w863540242|First Church of God|39.2921|-80.3461|pentecostal||Clarksburg|WV
 w863540243|Pilgrim Holiness Church|39.2911|-80.3497|pentecostal||Clarksburg|WV
-w863540244|Adamston Methodist Church|39.2904|-80.3579|methodist||Clarksburg|WV
-w863540247|Church of God|39.2904|-80.3558|pentecostal||Clarksburg|WV
+w863540244|Adamston Methodist Church|39.2904|-80.3579|methodist|1539 W Pike St|Clarksburg|WV|26301|(304) 624-4500|https://www.christchurchva.org
+w863540247|Church of God|39.2904|-80.3558|pentecostal||Clarksburg|WV||(304) 622-3885
 w863540248|Allen African Methodist Episcopal Church|39.2761|-80.3355|methodist||Clarksburg|WV
-w863540249|Mount Zion Baptist Church|39.2769|-80.3353|baptist||Clarksburg|WV
+w863540249|Mount Zion Baptist Church|39.2769|-80.3353|baptist|315 E B Saunders Way|Clarksburg|WV|26301|(304) 622-8080
 w863540250|Saint Mark's Lutheran Church|39.2787|-80.3317|lutheran||Clarksburg|WV
 w863540253|Church of the Nazarene|39.2728|-80.3308|nazarene||Clarksburg|WV
 w863540254|Calvary Baptist Church|39.2738|-80.3287|baptist||Clarksburg|WV
-w863540255|Broad Oaks United Methodist Church|39.2713|-80.3294|methodist||Clarksburg|WV
+w863540255|Broad Oaks United Methodist Church|39.2713|-80.3294|methodist|349 Haymond Hwy|Clarksburg|WV|26301|(304) 622-8745
 w863540256|Church of Christ|39.2707|-80.3121|churchofchrist||East View|WV
 w863540257|Eastview Evangelical Brethren Church|39.2701|-80.3103|baptist||East View|WV
-w863540260|Evangel Baptist Church|39.2693|-80.3202|baptist||Nutter Fort|WV
-w863540261|Nutter Fort Methodist Church|39.2604|-80.3230|methodist||Nutter Fort|WV
-w863540263|Vincent Memorial Methodist Church|39.2619|-80.3194|methodist||Nutter Fort|WV
-w863540268|Freedom Southern Baptist Church|39.2600|-80.3213|baptist||Nutter Fort|WV
-w863540269|First Baptist Church|39.2629|-80.3229|baptist||Nutter Fort|WV
-w865411561|Lumberport Baptist Church|39.3730|-80.3489|baptist||Lumberport|WV
+w863540260|Evangel Baptist Church|39.2693|-80.3202|baptist|1225 E Main St|Nutter Fort|WV|26301|(304) 622-7187|http://www.ecbc1907.org/
+w863540261|Nutter Fort Methodist Church|39.2604|-80.3230|methodist||Nutter Fort|WV|26301
+w863540263|Vincent Memorial Methodist Church|39.2619|-80.3194|methodist|401 Indiana Ave|Nutter Fort|WV|26301|(304) 622-2622
+w863540268|Freedom Southern Baptist Church|39.2600|-80.3213|baptist|107 Illinois Ave|Nutter Fort|WV|26301|(304) 623-5840|https://www.sbc.net/
+w863540269|First Baptist Church|39.2629|-80.3229|baptist|219 Maryland Ave|Nutter Fort|WV|26301|(304) 622-6648|http://www.wvbc.org
+w865411561|Lumberport Baptist Church|39.3730|-80.3489|baptist|1403 Main St|Lumberport|WV|26386|(304) 584-4758|http://www.lumberportbaptist.org/
 w877536371|Salem Church|39.8220|-80.6695|||Moundsville|WV
 w883980953|The Church of the Nations|39.3619|-80.3154|||Gypsy|WV
 w886656520|Fork Ridge Church|39.8677|-80.6323|||Cameron|WV
 w889878846|Thomas Chapel United Methodist Church|39.6605|-80.4852|methodist||Hundred|WV
-w890093560|Big Run Christian Church|39.7989|-80.5563|||Cameron|WV
-w891215640|Fork Ridge Church|39.8722|-80.5911|||Cameron|WV
+w890093560|Big Run Christian Church|39.7989|-80.5563||7208 Dragon Hwy|Cameron|WV|26033|(304) 686-2406|http://www.bigrunchristianchurch.weebly.com/
+w891215640|Fork Ridge Church|39.8722|-80.5911|baptist|11976 Fork Ridge Rd|Cameron|WV|26033|(304) 845-2828
 w897194464|Rice Ridge Community Church|39.7252|-80.5452|nondenom||Littleton|WV
 w897194467|Sand Hill United Methodist Church|39.7292|-80.4793|methodist||Littleton|PA
 w897194470|Miller Chapel|39.6998|-80.6134|||Littleton|WV
-w905273560|Church of Christ|39.6073|-80.9265|churchofchrist||Paden City|WV
+w905273560|Church of Christ|39.6073|-80.9265|churchofchrist|600 N 4th Ave|Paden City|WV|26159|(304) 337-2772|http://padencitychurchofchrist.com/
 w943065840|Union Mission Church|39.2594|-80.3219|||Nutter Fort|WV
 w946375643|Living Grace City Church|39.2546|-80.3206|||Stonewood|WV
 w946618664|Zion Methodist Church|39.7931|-80.9291|methodist||Cameron|OH
 w947817975|National Church of God|39.5855|-80.0364|pentecostal|1702 River Road|Morgantown|WV
 w970346484|Viola Church|39.5173|-80.0966|||Fairmont|WV
-w971812509|Victory Baptist Church|39.4929|-80.1089|baptist||Fairmont|WV
+w971812509|Victory Baptist Church|39.4929|-80.1089|baptist|1875 Morgantown Ave|Fairmont|WV|26554|(304) 366-5264|https://give.tithe.ly/
 w979714222|The Church of God|39.0706|-80.8348|pentecostal||Auburn|WV
 w979714225|Roseville Church|39.0202|-80.9547|||Glenville|WV

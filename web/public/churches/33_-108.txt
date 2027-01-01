@@ -1,4 +1,4 @@
-n1538479828|Fellowship Alliance Church|33.1359|-107.2334|||Truth or Consequences|NM
+n1538479828|Fellowship Alliance Church|33.1359|-107.2334||1601 E 6th Ave|Truth or Consequences|NM|87901|(575) 894-0507|http://fellowship-alliance-church.org/
 n3058388390|First Christian Church|33.1330|-107.2491|disciples||Truth or Consequences|NM
 n3058445914|Family Life Center|33.1334|-107.2421|||Truth or Consequences|NM
 n357576111|Las Palomas Church|33.0621|-107.2998|||Truth or Consequences|NM
@@ -6,20 +6,25 @@ n357578918|Reform Church|33.1245|-107.2839|||Williamsburg|NM
 n357579540|San Jose Church|33.2354|-107.3586|catholic||Truth or Consequences|NM
 n357579912|San Miguel Church|33.1940|-107.4475|||Truth or Consequences|NM
 n357590777|Seventh Day Adventist Church|33.1324|-107.2468|adventist||Truth or Consequences|NM
-n357590895|Desert Springs Lutheran Church|33.1329|-107.2329|lutheran||Truth or Consequences|NM
-n357591051|Saint Paul's Episcopal Church|33.1347|-107.2490|episcopal|407 North Cedar Street|Truth or Consequences|NM|87901
+n357590895|Desert Springs Lutheran Church|33.1329|-107.2329|lutheran|1685 Caballo Rd|Truth or Consequences|NM|87901|(575) 894-7576
+n357591051|Saint Paul's Episcopal Church|33.1347|-107.2490|episcopal|407 North Cedar Street|Truth or Consequences|NM|87901|(575) 894-9596
 n357591054|Sierra Church of Christ|33.1224|-107.2758|pentecostal||Truth or Consequences|NM
-n357591060|Church of Christ|33.1348|-107.2344|churchofchrist||Truth or Consequences|NM
+n357591060|Church of Christ|33.1348|-107.2344|churchofchrist|1500 E Third Ave|Truth or Consequences|NM|87901|(575) 894-3410|http://sjcoc.com/
 n357591451|United Pentecostal Church|33.1220|-107.2749|pentecostal||Truth or Consequences|NM
 n357598557|Saint Ignatius Church|33.3962|-107.4496|||Winston|NM
 n357598581|Saint Lorenzo Church|33.3767|-107.4325||175 Calle Del Norte Road|Monticello|NM|87901
 n357606699|Full Gospel Tabernacle|33.1215|-107.2676|pentecostal||Truth or Consequences|NM
-w1111927740|Lighthouse Chapel|33.2007|-107.2260|||Elephant Butte|NM
+o147547139571979|House of Renewal|33.1997|-107.2257||201 Rock Canyon Rd|Elephant Butte|NM|87935|(575) 740-9247|http://www.houseofrenewal.com/
+o182517614297950|Hope Springs Community Church|33.1350|-107.2519|nondenom|220 W 5th Ave|Truth or Consequences|NM|87901|(575) 894-3755|http://www.hopetorcnm.com/
+o209842869531229|New Hope Revival Church|33.1333|-107.2421||800 E Third Ave|Truth or Consequences|NM|87901|(575) 894-3771|http://www.newhoperevivalchurch.com/
+o246279643064555|A New Beginning Church|33.1330|-107.2491||203 E Third Ave|Truth or Consequences|NM|87901|(575) 840-5196
+o62958432057820|Truth Tabernacle UPC|33.1221|-107.2745||1911 S Broadway St|Truth or Consequences|NM|87901|(575) 740-1954|http://truthtabernacleupci.wordpress.com/
+w1111927740|Lighthouse Chapel|33.2007|-107.2260||307 Rock Canyon Rd|Elephant Butte|NM|87935|(575) 744-0000|http://www.lighthousechapel.org
 w365636390|Eagle Community Church|33.1763|-107.0295|nondenom||Truth or Consequences|NM
-w393051338|First Baptist Church|33.1283|-107.2525|baptist||Truth or Consequences|NM
+w393051338|First Baptist Church|33.1283|-107.2525|baptist|220 N Broadway St|Truth or Consequences|NM|87901|(575) 894-3005|http://www.firstb.org
 w393051339|Lighthouse Church of God|33.1275|-107.2515|pentecostal||Truth or Consequences|NM
-w519405448|New Testament Baptist Church|33.1542|-107.2455|baptist||Truth or Consequences|NM
+w519405448|New Testament Baptist Church|33.1542|-107.2455|baptist|201 NM-181|Truth or Consequences|NM|87901|(575) 894-2284|https://www.ntbctoc.com
 w521393791|Central Christian Church|33.1387|-107.2533||808 N Fir Street|Truth or Consequences|NM|87901
-w669196057|Church of the Nazarene|33.1350|-107.2519|nazarene||Truth or Consequences|NM
-w702175789|Our Lady of Perpetual Help Catholic Church|33.1359|-107.2502|catholic|103 East 6th Avenue|Truth or Consequences|NM|87901|(575) 894-7804
-w722388610|Church at the Butte|33.1864|-107.2221|baptist||Elephant Butte|NM
+w669196057|Church of the Nazarene|33.1350|-107.2519|nazarene|220 W 5th Ave|Truth or Consequences|NM|87901|(575) 894-3755|http://www.nazarene.org/
+w702175789|Our Lady of Perpetual Help Catholic Church|33.1359|-107.2502|catholic|103 East 6th Avenue|Truth or Consequences|NM|87901|(575) 894-7804|https://www.parishesonline.com/publication-page/our-lady-of-perpetual-help-catholic-church-87901
+w722388610|Church at the Butte|33.1864|-107.2221|baptist|516 NM-195|Elephant Butte|NM|87935|(575) 744-4487|http://churchatthebutte.com/

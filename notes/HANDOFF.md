@@ -18,6 +18,7 @@
 
 
 ## Working log (keep this current)
+- 2027-01-01: the church directory and map (`riders/findchurch`) is built: about 445,000 churches from two public lists, search by name anywhere, A to Z and by denomination, a real map, spoken directions inside the app, tied to Ride days, Weather on your way, Made it home and the Ride log, and "Add a missing church" for the owner's yes. Read notes/CHURCHES.md. The website's publish adds a table (0027). The app shows it from its next version.
 - 2027-01-01: 2.24.0 (build 97) goes out, owner asked: Churches nearby, the address on verse pictures, and the theme button in the screening room. Not tried on a real phone.
 - 2027-01-01: Churches nearby is built: churches of the United States from OpenStreetMap, in Groups and churches near you, with filters (city or place, distance, denomination, town, language, name, phone or website, service times, wheelchair), "This is my church" and "Remove it". Read notes/CHURCHES.md. Latter-day Saints and Jehovah's Witnesses are left out, and only admins and verified church heads take a church off (owner). Website and migration 0026, owner said publish on 2027-01-01; the app shows it from its next version.
 - 2027-01-01: admins get a notification when something is reported or waits for their yes (worker/admintell.ts, migration 0025; read "Telling the admins" in notes/OPENROOMS.md). Goes out together with the open rooms.

@@ -1,13 +1,13 @@
-n11124292268|Assembly of God|31.2604|-93.0072|pentecostal||Simpson|LA
-n13577011236|Six Mile Baptist Church|31.2493|-93.7737|baptist|9900 TX-87|Hemphill|TX|75948
+n11124292268|Assembly of God|31.2604|-93.0072|pentecostal|116 Shadywood Dr|Simpson|LA|71474|(337) 383-6154|https://www.youtube.com/channel/UC9cNZIiiTpIpc49EFwPzqCQ
+n13577011236|Six Mile Baptist Church|31.2493|-93.7737|baptist|9900 TX-87|Hemphill|TX|75948|(409) 420-4080
 n2052894138|Walk in the Faith Ministry|31.7543|-93.0936||605 Bossier Street|Natchitoches|LA|71457
 n2055617494|Choice and Changes Ministry|31.7442|-93.0806||317 South Dr|Natchitoches|LA|71457
-n2069360772|Church of Revelation|31.7595|-93.0869||116 Touline Street|Natchitoches|LA|71457
+n2069360772|Church of Revelation|31.7595|-93.0869||116 Touline Street|Natchitoches|LA|71457|(318) 354-7351|https://www.youtube.com/channel/UC_XP9HgNg-amYZgPIUPVwlQ
 n2069360775|Covenant Presbyterian Church|31.7513|-93.0890|presbyterian|100 Jefferson Street|Natchitoches|LA|71457|(318) 356-0307|https://cpcnatchitoches.org/
-n2071876386|Holy Cross Catholic Church|31.7534|-93.0918|catholic|109 2nd Street|Natchitoches|LA|71457|(318) 352-2615
-n2071876585|Wesley Campus Ministry|31.7526|-93.0931|methodist|702 University Parkway|Natchitoches|LA|71457
-n2072182585|River Community Church|31.7551|-93.1006|nondenom|1110 College Ave|Natchitoches|LA|71457
-n2197900019|Campti Baptist Church|31.9170|-93.0992|baptist||Campti|LA
+n2071876386|Holy Cross Catholic Church|31.7534|-93.0918|catholic|109 2nd Street|Natchitoches|LA|71457|(318) 352-2615|http://www.nsuholycross.org/
+n2071876585|Wesley Campus Ministry|31.7526|-93.0931|methodist|702 University Parkway|Natchitoches|LA|71457|(318) 352-2888|http://www.wesleynsula.org
+n2072182585|River Community Church|31.7551|-93.1006|nondenom|1110 College Ave|Natchitoches|LA|71457|(318) 238-3444|https://linktr.ee/rccnatchitoches
+n2197900019|Campti Baptist Church|31.9170|-93.0992|baptist|7687 LA-9|Campti|LA|71411|(318) 476-3739|http://unitedbaptistcampti.com
 n356734100|Faith Chapel|31.0021|-93.6843|||Burkeville|TX
 n356739896|Macedonia Church|31.0027|-93.7088|||Burkeville|TX
 n356740583|Mill Creek Church|31.0977|-93.9519|||Browndell|TX
@@ -32,12 +32,12 @@ n356751952|East Hamilton Church|31.6071|-93.8669|||Zwolle|TX
 n356751991|Friendship Church|31.2205|-93.7582|||Hemphill|TX
 n356752006|Gravel Hill Church|31.4041|-93.9285|||Bronson|TX
 n356752024|Harpers Chapel|31.3789|-93.7167|||Hemphill|TX
-n356752197|Liberty Springs Church|31.5132|-93.8280|||Zwolle|TX
+n356752197|Liberty Springs Church|31.5132|-93.8280|methodist|1280 Carters Ferry Rd E|Zwolle|TX|75959|(409) 625-1831|http://libertyspringsmc.org/index.html
 n356752208|Lone Star Church|31.2049|-93.9880|||Pineland|TX
 n356752209|Lone Star Church|31.7366|-93.9335|||Huxley|TX
 n356752212|Low Chapel|31.4273|-93.7579|||Hemphill|TX
 n356752217|Lydia Church|31.8005|-93.9146|||Huxley|TX
-n356752233|McMahan Chapel|31.4555|-93.9653|||Bronson|TX
+n356752233|McMahan Chapel|31.4555|-93.9653||2240 McMahans Chapel Rd Spur 35|Bronson|TX|75972|(936) 275-6843|http://mcmahanchapel.com/
 n356752291|Mount Olive Church|31.1566|-93.5732|||Leesville|TX
 n356752292|Mount Olive Church|31.5399|-93.8591|||Zwolle|TX
 n356752315|New Harmon Church|31.7449|-93.9694|||Huxley|TX
@@ -57,10 +57,10 @@ n356753004|Braggs Church|31.5191|-93.7724|||Zwolle|TX
 n356753367|Triumph Church|31.7180|-93.9777|||Shelbyville|TX
 n356787799|Black Ankle Church|31.5282|-93.9996|||San Augustine|TX
 n358364873|Ajax Church|31.8852|-93.3724|||Coushatta|LA
-n358364901|Alford Heights Church|31.5525|-93.4646|||Many|LA
+n358364901|Alford Heights Church|31.5525|-93.4646|baptist|235 Byles St|Many|LA|71449|(318) 256-5400|https://drive.google.com/drive/folders/1ayBf4SsY8p97Dsiu7HBkK5CYwocCiNpk
 n358364941|Anthony Church|31.7723|-93.3257|||Marthaville|LA
 n358364954|Antioch Church|31.4357|-93.5330|||Florien|LA
-n358364956|Antioch Church|31.8388|-93.5266|||Pleasant Hill|LA
+n358364956|Antioch Church|31.8388|-93.5266|baptist|586 Antioch Church Rd|Pleasant Hill|LA|71065|(318) 796-3678|http://www.antiochbc2.org/
 n358364957|Antioch Church|31.9574|-93.9244|||Logansport|LA
 n358365288|Bethany Church|31.9618|-93.2118|||Powhatan|LA
 n358365301|Bethel Church|31.8521|-93.4407|||Pleasant Hill|LA
@@ -71,49 +71,49 @@ n358365358|Beulah Church|31.8974|-93.7821|||Mansfield|LA
 n358365471|Blue Ridge Church|31.8227|-93.4666|||Pleasant Hill|LA
 n358365500|Boleyn Church|31.7485|-93.4416|||Marthaville|LA
 n358365614|Bright Morning Star Church|31.9107|-93.1727|||Powhatan|LA
-n358365817|Calvary Church|31.7888|-93.1466|||Natchitoches|LA
-n358365918|Carson Church|31.7024|-93.6221|||Zwolle|LA
+n358365817|Calvary Church|31.7888|-93.1466|baptist|312 LA-3191|Natchitoches|LA|71457|(318) 352-5017|http://www.cbcnatchitoches.org/
+n358365918|Carson Church|31.7024|-93.6221|baptist|266 Carson Rd|Zwolle|LA|71486|(318) 796-2512
 n358365933|Castor Spring Church|31.6949|-93.3329|||Robeline|LA
 n358365948|Cedar Grove Church|31.6679|-93.3816|||Robeline|LA
 n358365966|Central Church|31.6618|-93.3268|||Robeline|LA
 n358365974|Century Church|31.4318|-93.3582|||Florien|LA
-n358366038|Choctaw Church|31.7991|-93.0227|||Clarence|LA
+n358366038|Choctaw Church|31.7991|-93.0227|baptist|877 LA-1225|Clarence|LA|71457|(318) 352-8038
 n358366060|Clear Water Church|31.3721|-93.5466|||Florien|LA
 n358366222|Cross Roads Church|31.7577|-93.3622|baptist||Marthaville|LA
 n358366255|Cumberland Church|31.9454|-93.2643|||Powhatan|LA
 n358366279|Cypress Toro Church|31.4741|-93.4021|||Florien|LA
-n358366309|Davis Spring Church|31.9577|-93.1622|||Campti|LA
+n358366309|Davis Spring Church|31.9577|-93.1622|methodist|203 Davis Springs Rd|Campti|LA|71411|(318) 932-5820|https://thesmc.org/south-west-conference
 n358366416|Douglas Memorial Church|31.1021|-93.2604|||New Llano|LA
-n358366527|Ebenezer Church|31.4563|-93.4727|||Florien|LA
+n358366527|Ebenezer Church|31.4563|-93.4727|baptist|1225 Ebenezer Rd|Florien|LA|71429|(318) 586-7388|http://ebenezerbaptistchurch.net
 n358366550|Egypt Church|31.8921|-93.4538|||Pleasant Hill|LA
-n358366599|Emmanuel Church|31.7424|-93.1310|||Natchitoches|LA
+n358366599|Emmanuel Church|31.7424|-93.1310|baptist|4473 Highway 3278|Natchitoches|LA|71457|(318) 352-4652|http://www.ebcnla.net/
 n358366604|Enon Church|31.0360|-93.3288|||Leesville|LA
 n358366646|Evergreen Church|31.7971|-93.2877|||Powhatan|LA
-n358367007|Friendship Church|31.6404|-93.3643|||Robeline|LA
+n358367007|Friendship Church|31.6404|-93.3643|nazarene|88 Friendship Rd|Robeline|LA|71469|(318) 256-3842
 n358367258|Green Chapel|31.8735|-93.5655|||Pleasant Hill|LA
 n358367360|Grove Hill Church|31.9618|-93.5610|||Mansfield|LA
 n358367701|Holly Grove Church|31.6829|-93.3416|||Robeline|LA
-n358368129|Jennings Chapel|31.7846|-93.4213|||Marthaville|LA
+n358368129|Jennings Chapel|31.7846|-93.4213|methodist|368 LA-1221|Marthaville|LA|71450|(318) 472-8702
 n358368566|Lewing Chapel|31.4868|-93.4346|||Fisher|LA
 n358368569|Lewing Chapel|31.5288|-93.4488|||Many|LA
-n358368571|Lewis Church|31.7357|-93.4677|||Marthaville|LA
+n358368571|Lewis Church|31.7357|-93.4677|pentecostal|536 Little Egypt Rd|Marthaville|LA|71450|(318) 256-3574|http://www.upci.org
 n358368609|Limekiln Church|31.7202|-93.1316|||Natchitoches|LA
-n358368662|Little Flock Church|31.3729|-93.6183|||Many|LA
+n358368662|Little Flock Church|31.3729|-93.6183|baptist|1805 Little Flock Rd|Many|LA|71449|(318) 586-7593
 n358368666|Little Flock Church|31.6957|-93.4071|||Marthaville|LA
 n358368780|Lone Star Church|31.6827|-93.4874|||Many|LA
 n358369169|McCaskill Church|31.7882|-93.4466|||Pleasant Hill|LA
 n358369353|Middle Creek Church|31.5013|-93.2849|||Many|LA
 n358369432|Mitchell Church|31.2555|-93.3268|||Anacoco|LA
 n358369481|Morning Glory Church|31.9982|-93.7727|||Mansfield|LA
-n358369497|Morning Star Church|31.6035|-93.4902|||Many|LA
+n358369497|Morning Star Church|31.6035|-93.4902|baptist|107 Morning Star Rd|Many|LA|71449|(318) 256-9090
 n358369520|Morris Church|31.8221|-93.3307|||Marthaville|LA
 n358369551|Moss Ridge Church|31.5124|-93.5030|||Fisher|LA
 n358369612|Mount Carmel Church|31.7368|-93.3613|||Marthaville|LA
 n358369628|Mount Freedom Church|31.6257|-93.4666|||Many|LA
 n358369692|Mount Olive Church|31.5805|-93.5455|||Many|LA
-n358369696|Mount Olive Church|31.9652|-93.2743|||Coushatta|LA
+n358369696|Mount Olive Church|31.9652|-93.2743|||Coushatta|LA||(318) 932-3019|http://www.newmountolive.com
 n358369715|Mount Olive Church|31.7200|-93.1798|||Natchitoches|LA
-n358369871|Mount Zion Church|31.6493|-93.4891|||Many|LA
+n358369871|Mount Zion Church|31.6493|-93.4891|baptist|15064 LA-175|Many|LA|71449|(318) 256-6655
 n358369873|Mount Zion Church|31.9885|-93.5335|||Mansfield|LA
 n358369901|Mount Zion Church|31.8402|-93.0560|||Clarence|LA
 n358369988|New Bethany Church|31.9746|-93.8427|||Mansfield|LA
@@ -122,23 +122,23 @@ n358370026|New Hope Church|31.1932|-93.4924|||Leesville|LA
 n358370027|New Hope Church|31.7632|-93.4624|||Marthaville|LA
 n358370034|New Hope Church|31.9224|-93.3382|||Coushatta|LA
 n358370091|New Mount Zion Church|31.9729|-93.0165|||Campti|LA
-n358370098|New Pilgrim Star Church|31.4374|-93.4902|||Florien|LA
+n358370098|New Pilgrim Star Church|31.4374|-93.4902|baptist|180 Devil Branch Rd|Florien|LA|71429|(318) 586-7747|https://pilgrim-star-baptist.hub.biz
 n358370100|New Pleasant View Church|31.2921|-93.4079|||Hornbeck|LA
 n358370130|New Testament Church|31.7429|-93.1754|||Natchitoches|LA
 n358370163|New Zion Church|31.8482|-93.1727|||Powhatan|LA
-n358370217|North Star Church|31.8516|-93.2049|||Powhatan|LA
+n358370217|North Star Church|31.8516|-93.2049|baptist|734 LA-485|Powhatan|LA|71457|(318) 352-9856|https://www.northstarbristol.org
 n358370246|Oak Grove Church|31.0655|-93.4954|||Leesville|LA
 n358370256|Oak Grove Church|31.4730|-93.4191|||Florien|LA
-n358370269|Oak Grove Church|31.7685|-93.1587|||Natchitoches|LA
-n358370281|Oak Hill Church|31.5202|-93.5324|||Many|LA
+n358370269|Oak Grove Church|31.7685|-93.1587|methodist|210 8 Mile Loop|Natchitoches|LA|71457|(318) 357-0920
+n358370281|Oak Hill Church|31.5202|-93.5324|baptist|154 Pastors Dr|Many|LA|71449|(318) 256-5514
 n358370396|Old Union Church|31.8713|-93.7332|||Converse|LA
 n358370409|Orange Church|31.2521|-93.3399|||Anacoco|LA
 n358370496|Peason Church|31.4127|-93.2941|||Hornbeck|LA
 n358370694|Pine Grove Church|31.9468|-93.9544|||Logansport|LA
 n358370700|Pine Grove Church|31.7021|-93.1999|||Provencal|LA
-n358370733|Pisgah Church|31.2580|-93.5499|||Hornbeck|LA
-n358370734|Pisgah Church|31.7188|-93.4568|||Marthaville|LA
-n358370773|Pleasant Hill Church|31.3324|-93.5116|||Hornbeck|LA
+n358370733|Pisgah Church|31.2580|-93.5499|baptist|1420 Pisgah Church Loop|Hornbeck|LA|71429|(318) 581-6107|http://www.pisgahchurch.com
+n358370734|Pisgah Church|31.7188|-93.4568|baptist|15192 Highway 120|Marthaville|LA|71450|(318) 256-8839
+n358370773|Pleasant Hill Church|31.3324|-93.5116|baptist|1897 Rattan Rd|Hornbeck|LA|71429|(318) 586-7767
 n358370800|Pleasant View Church|31.2875|-93.3888|||Hornbeck|LA
 n358370897|Progress Church|31.7902|-93.5541|||Pleasant Hill|LA
 n358370983|Red Bayou Church|31.9657|-93.4505|||Coushatta|LA
@@ -148,179 +148,430 @@ n358371126|Rising Star Church|31.9316|-93.6382|||Mansfield|LA
 n358371173|Rock Spring Church|31.7007|-93.4224|||Marthaville|LA
 n358371187|Rocky Mount Church|31.6971|-93.3591|||Robeline|LA
 n358371193|Rosa Chapel|31.8596|-93.3771|||Marthaville|LA
-n358371362|Saint Charles Church|31.6707|-93.0104|||Natchez|LA
+n358371362|Saint Charles Church|31.6707|-93.0104||4078 LA-494|Natchez|LA|71456
 n358371424|Saint James Church|31.9238|-93.4460|||Pleasant Hill|LA
 n358371425|Saint James Church|31.9466|-93.4171|||Coushatta|LA
 n358371554|Saint Josephs Church|31.9032|-93.7310|||Mansfield|LA
 n358371608|Saint Lukes Church|31.8018|-93.1971|||Natchitoches|LA
 n358371632|Saint Marks Church|31.7416|-93.1924|||Natchitoches|LA
-n358371693|Saint Matthews Church|31.9166|-93.5260|||Pleasant Hill|LA
+n358371693|Saint Matthews Church|31.9166|-93.5260||2210 LA-346|Pleasant Hill|LA|71063|(318) 755-2404
 n358371822|Saint Petersburg Church|31.0605|-93.2649|||Fort Polk|LA
-n358371863|Saint Xavier Church|31.7284|-93.0479|||Natchitoches|LA
+n358371863|Saint Xavier Church|31.7284|-93.0479|baptist|137 John Gains Rd|Natchitoches|LA|71457|(318) 352-9163
 n358371883|Saline Church|31.7299|-93.7385|||Noble|LA
 n358371894|San Patricio Church|31.7363|-93.7419|||Converse|LA
-n358372091|Shady Grove Church|31.5102|-93.4380|||Fisher|LA
+n358372091|Shady Grove Church|31.5102|-93.4380|pentecostal|3312 Fisher Firetower Rd|Fisher|LA|71449|(318) 256-0260
 n358372197|Short Tree Church|31.5541|-93.5005|||Many|LA
 n358372999|Union Church|31.4216|-93.4405|||Florien|LA
 n358373009|Union Grove Church|31.2291|-93.1098|||Simpson|LA
-n358373011|Union Grove Church|31.3395|-93.3558|||Hornbeck|LA
+n358373011|Union Grove Church|31.3395|-93.3558|baptist|115 Oak Grove Church Rd|Hornbeck|LA|71439
 n358373013|Union Grove Church|31.7282|-93.3352|||Robeline|LA
 n358373014|Union Grove Church|31.8471|-93.4255|||Pleasant Hill|LA
-n358373018|Union Hall Church|31.9880|-93.2568|||Coushatta|LA
+n358373018|Union Hall Church|31.9880|-93.2568|baptist|127 Union Hall Church Rd|Coushatta|LA|71019|(318) 932-4295
 n358373026|United Church|31.0949|-93.4935|||Leesville|LA
 n358373029|United Church|31.7666|-93.6452|||Converse|LA
 n358373030|United Pentecostal Church|31.4335|-93.3099|pentecostal||Florien|LA
 n358373049|Victoria Church|31.3359|-93.5419|||Hornbeck|LA
 n358373061|Vines Church|31.5507|-93.6046|||Zwolle|LA
-n358373097|Wallace Church|31.8949|-93.4574|||Pleasant Hill|LA
-n358373115|Walnut Hill Church|31.1960|-93.0946|||Simpson|LA
-n358373129|Warren Church|31.5193|-93.3941|||Many|LA
-n358373210|White Park Church|31.1560|-93.3602|||Leesville|LA
+n358373097|Wallace Church|31.8949|-93.4574|baptist|4193 Highway 177|Pleasant Hill|LA|71063|(318) 796-3860|https://www.yellowpagesgoesgreen.org/Pelican-LA/Wallace
+n358373115|Walnut Hill Church|31.1960|-93.0946|pentecostal|192 Walnut Hill Rd|Simpson|LA|71446|(337) 226-4355
+n358373129|Warren Church|31.5193|-93.3941|baptist|4598 Warren Church Rd|Many|LA|71449|(318) 256-9755
+n358373210|White Park Church|31.1560|-93.3602|churchofchrist|17801 Nolan Trace|Leesville|LA|71446|(337) 424-9913|https://www.youtube.com/@whiteparkchurchofchrist/live
 n358373216|Whiteoak Church|31.0719|-93.3027|||New Llano|LA
 n358373244|Williams Chapel|31.7221|-93.1352|||Natchitoches|LA
 n358373362|Zion Rest Church|31.8652|-93.4674|||Pleasant Hill|LA
-n358374091|Antioch Church|31.4743|-93.5560|||Many|LA
-n358374100|Lakeside Church|31.3496|-93.6085|||Florien|LA
-n358374103|Macedonia Church|31.4596|-93.5313|||Florien|LA
-n358374109|Siloam Church|31.4541|-93.6255|||Many|LA
+n358374091|Antioch Church|31.4743|-93.5560|baptist|1365 Zion Hill Rd|Many|LA|71449|(318) 256-5062
+n358374100|Lakeside Church|31.3496|-93.6085|baptist|#2|Florien|LA|71449|(318) 586-4452|http://www.lakesidebaptistchurch.com
+n358374103|Macedonia Church|31.4596|-93.5313|methodist|957 Yellow Pine Rd|Florien|LA|71429|(318) 586-3764|http://www.umc.org
+n358374109|Siloam Church|31.4541|-93.6255|baptist|35432 Highway 191|Many|LA|71449|(318) 508-0064
 n358374114|Tom Sawyer Church|31.4966|-93.7149|||Zwolle|LA
-n358374254|Coldwater Church|31.7159|-93.2086|||Provencal|LA
+n358374254|Coldwater Church|31.7159|-93.2086|baptist|6558 LA-6|Provencal|LA|71457|(318) 354-1777|http://www.churchfinder.com/churches/la/natchitoches/coldwater-baptist-church
 n358374263|New Beulah Church|31.7216|-93.1302|||Natchitoches|LA
 n358374271|Antioch Church|31.5599|-93.2196|||Provencal|LA
 n358374296|Church of Christ|31.5943|-93.5316|churchofchrist||Many|LA
 n358374301|Christ Church|31.6618|-93.4835|||Many|LA
-n358374399|Coulee Bethel Church|31.9321|-93.1135|||Campti|LA
+n358374399|Coulee Bethel Church|31.9321|-93.1135|baptist|2146 LA-486|Campti|LA|71411|(318) 476-2180
 n358374414|Westwind Church|31.9366|-93.0435|||Campti|LA
 n358374417|Our Lady of the Rosary Church|31.9257|-93.0410|catholic||Campti|LA
 n358374423|Black Lake Church|31.9004|-93.0238|||Clarence|LA
 n358374432|House of Faith Church|31.8413|-93.2368|||Powhatan|LA
 n358374656|Zion Hill Church|31.8924|-93.2413|||Powhatan|LA
-n358374660|Fairview Church|31.9724|-93.1943|baptist||Powhatan|LA
+n358374660|Fairview Church|31.9724|-93.1943|baptist|104 US-71|Powhatan|LA|71019|(318) 932-5940|http://www.myfairviewbaptist.org/
 n358374662|Zion Church|31.9679|-93.1879|||Campti|LA
 n358374666|Calvary Church|31.9613|-93.1679|||Campti|LA
 n358374893|Antioch Church|31.6046|-93.0368|||Natchez|LA
-n358374895|Rockford Church|31.7118|-93.0938|||Natchitoches|LA
+n358374895|Rockford Church|31.7118|-93.0938|baptist|669 Old River Rd|Natchitoches|LA|71457|(318) 352-1506
 n358377368|Berean Church|31.7566|-93.1521|||Natchitoches|LA
 n358377375|Saint John Church|31.8743|-93.1882|||Powhatan|LA
 n358377382|Saint Anne Church|31.6409|-93.0658|||Natchez|LA
 n358380552|Shady Grove United Methodist Church|31.9468|-93.7810|methodist||Mansfield|LA
-n358381274|Belmont Baptist Church|31.7168|-93.5096|baptist||Zwolle|LA
-n358381304|First Methodist Church of Many|31.5674|-93.4813|methodist||Many|LA
-n358381380|Mount Carmel Baptist Church|31.4691|-93.3791|baptist||Florien|LA
+n358381274|Belmont Baptist Church|31.7168|-93.5096|baptist|Marshall Ln|Zwolle|LA|71486|(318) 256-5674
+n358381304|First Methodist Church of Many|31.5674|-93.4813|methodist|1000 Main St|Many|LA|71449|(318) 256-3632|http://fumc-many.com/
+n358381380|Mount Carmel Baptist Church|31.4691|-93.3791|baptist|5049 Highway 118|Florien|LA|71429|(318) 586-4680|http://www.mcbcflorien.org
 n358381450|Smithfield Church|31.6441|-93.5330|||Many|LA
-n358381465|Union Spring Church|31.8327|-93.7907|||Converse|LA
-n358382250|Aimwell Church|31.5352|-93.6849|||Zwolle|LA
+n358381465|Union Spring Church|31.8327|-93.7907|baptist|1032 Highway 191|Converse|LA|71419|(318) 548-6140
+n358382250|Aimwell Church|31.5352|-93.6849|baptist|1892 Highway 1215|Zwolle|LA|71486|(318) 645-9955
 n358382264|Antioch Church|31.5535|-93.2277|||Provencal|LA
-n358382409|Freedom Rest Church|31.1613|-93.5057|||Leesville|LA
+n358382409|Freedom Rest Church|31.1613|-93.5057|baptist|11796 Highway 111|Leesville|LA|71403|(337) 286-5990
 n358382425|Good Hope Church|31.5649|-93.1027|||Natchez|LA
-n358382441|Harmony Church|31.6110|-93.1596|||Provencal|LA
-n358382451|Henrietta Church|31.7913|-93.7821|||Converse|LA
+n358382441|Harmony Church|31.6110|-93.1596|baptist|350 Harmony Church Rd|Provencal|LA|71469|(318) 472-8630
+n358382451|Henrietta Church|31.7913|-93.7821|ucc|4242 Highway 191|Converse|LA|71419|(318) 567-3670
 n358382454|Hickory Grove Church|31.5602|-93.2449|||Provencal|LA
 n358382498|Kurthwood Church|31.3430|-93.1643|||Leesville|LA
 n358382636|Mount Nebo Church|31.5888|-93.2193|||Provencal|LA
-n358382748|Pendleton Church|31.4927|-93.6921|||Zwolle|LA
+n358382748|Pendleton Church|31.4927|-93.6921|pentecostal|14152 Texas Hwy|Zwolle|LA|71449|(318) 256-5847|http://ag.org
 n358382778|Pine Island Church|31.0285|-93.2435|||Fort Polk|LA
 n358382976|Saint Marys Church|31.5624|-93.0129|||Natchez|LA
 n358382989|Sandy Creek Church|31.1652|-93.5141|||Leesville|LA
 n358383002|Shady Grove Church|31.5193|-93.1654|||Provencal|LA
-n358383010|Silver Creek Baptist Church|31.2557|-93.1738|baptist||Leesville|LA
+n358383010|Silver Creek Baptist Church|31.2557|-93.1738|baptist|950 Silver Creek Rd|Leesville|LA|71446|(337) 238-5377|http://www.silvercreekbc.com
 n358383727|Robeline Methodist Church|31.6898|-93.3051|methodist||Robeline|LA
 n358384151|Pentecost Church|31.6246|-93.0546|pentecostal||Natchez|LA
-n358384591|East Leesville Baptist Church|31.1591|-93.2463|baptist||Leesville|LA
-n358384594|Emanuel Baptist Church|31.1330|-93.2699|baptist||Leesville|LA
-n358384598|First Assembly of God Church|31.1319|-93.2674|pentecostal||Leesville|LA
-n358384605|First Baptist Church|31.3262|-93.3944|baptist||Hornbeck|LA
-n358384606|First Baptist Church|31.1160|-93.2743|baptist||New Llano|LA
+n358384591|East Leesville Baptist Church|31.1591|-93.2463|baptist|266 Alexandria Hwy|Leesville|LA|71446|(337) 239-3733|http://www.elbchurch.org/
+n358384594|Emanuel Baptist Church|31.1330|-93.2699|baptist|1110 S 10th St|Leesville|LA|71446|(337) 239-3852|https://www.newbirthmissionarybc.com/
+n358384598|First Assembly of God Church|31.1319|-93.2674|pentecostal|1204 S 5th St|Leesville|LA|71446|(337) 239-6550|http://www.wearelfa.com
+n358384605|First Baptist Church|31.3262|-93.3944|baptist|2342 Stillwell Ave|Hornbeck|LA|71439|(318) 565-4321|http://www.fbchornbeck.org/
+n358384606|First Baptist Church|31.1160|-93.2743|baptist|329 2nd St|New Llano|LA|71461|(337) 537-1217|http://www.oldpathsbaptist.net/
 n358384610|First Church of God|31.2627|-93.0190|pentecostal||Simpson|LA
-n358384613|First Saint Paul Baptist Church|31.1512|-93.2690|baptist||Leesville|LA
+n358384613|First Saint Paul Baptist Church|31.1512|-93.2690|baptist|613 Nona St|Leesville|LA|71446|(337) 238-2680
 n358384624|Hornbeck United Methodist Church|31.3260|-93.3971|methodist||Hornbeck|LA
-n358384630|Leesville Church of the Nazarene|31.1507|-93.2635|nazarene||Leesville|LA
-n358384677|Saint Andrew Presbyterian Church|31.1413|-93.2816|presbyterian||Leesville|LA
-n358384693|Simpson Baptist Church|31.2599|-93.0257|baptist||Simpson|LA
-n358384696|Slagle Baptist Church|31.2003|-93.1338|baptist||Leesville|LA
+n358384630|Leesville Church of the Nazarene|31.1507|-93.2635|nazarene|103 Miller Ave|Leesville|LA|71446|(337) 239-7717|http://nazarene.org/find-a-church
+n358384677|Saint Andrew Presbyterian Church|31.1413|-93.2816|presbyterian|751 Abe Allen Memorial Dr|Leesville|LA|71446|(337) 238-3999
+n358384693|Simpson Baptist Church|31.2599|-93.0257|baptist|4790 Highway 8|Simpson|LA|71446|(337) 404-5729|http://www.simpsonbaptist.org/
+n358384696|Slagle Baptist Church|31.2003|-93.1338|baptist|8993 Highway 8|Leesville|LA|71446|(337) 238-4353|https://slagle-baptist-church.hub.biz
 n358386093|Eastside Church of God in Christ|31.7630|-93.0916|pentecostal|720 5th Street|Natchitoches|LA|71457
-n358386097|Gaines Chapel African Methodist Episcopal Church|31.7657|-93.0977|methodist||Natchitoches|LA
-n358386099|Trinity Baptist Church|31.7625|-93.0757|baptist||Natchitoches|LA
+n358386097|Gaines Chapel African Methodist Episcopal Church|31.7657|-93.0977|methodist|842 Anita St|Natchitoches|LA|71457|(318) 352-9356
+n358386099|Trinity Baptist Church|31.7625|-93.0757|baptist|527 Howard St|Natchitoches|LA|71457|(318) 352-6322|http://www.tbcnla.net/
 n358386101|Saint Anthony Catholic Church|31.7657|-93.0907|catholic|911 5th Street|Natchitoches|LA|71457|(318) 352-2559|https://www.stanthonyofpaduanatchitoches.com/
-n358389101|Old Anacoco Baptist Church|31.1977|-93.2865|baptist||Leesville|LA
+n358389101|Old Anacoco Baptist Church|31.1977|-93.2865|baptist|2386 E Hawthorne Rd|Leesville|LA|71446|(337) 239-6818
 n358389112|Antioch Baptist Church|31.2262|-93.1343|baptist||Leesville|LA
-n358389195|Bayou Scie Methodist Church|31.6691|-93.5735|methodist||Zwolle|LA
+n358389195|Bayou Scie Methodist Church|31.6691|-93.5735|methodist|3060 Bayou Scie Rd|Zwolle|LA|71486|(318) 645-7841|http://www.toledobendlakecountry.com
 n358389217|Beech Grove Congregational Methodist Church|31.1677|-93.4982|methodist||Leesville|LA
-n358389293|Beulah Church|31.4746|-93.6671|||Zwolle|LA
+n358389293|Beulah Church|31.4746|-93.6671|baptist|31665 Highway 191|Zwolle|LA|71449|(318) 256-2944|http://www.beulahatl.org
 n358389361|Bonnie Chapel|31.3030|-93.2882|||Anacoco|LA
 n358389534|Castor Baptist Church|31.1506|-93.1967|baptist||Leesville|LA
 n358389756|Cold Springs Baptist Church|31.2763|-93.2885|baptist||Anacoco|LA
-n358389788|Cooper Baptist Church|31.0357|-93.2963|baptist||Leesville|LA
+n358389788|Cooper Baptist Church|31.0357|-93.2963|baptist|853 Cooper Church Rd|Leesville|LA|71446|(337) 424-8081|https://www.cooperbaptist.org/
 n358389942|East Leesville Church|31.1621|-93.2424|||Leesville|LA
-n358390268|Good Hope Baptist Church|31.2213|-93.4635|baptist||Anacoco|LA
-n358390374|Holly Grove United Methodist Church|31.2296|-93.3581|methodist||Anacoco|LA
+n358390268|Good Hope Baptist Church|31.2213|-93.4635|baptist||Anacoco|LA|||https://louisianabaptists.org/church/good-hope-baptist-church-anacoco
+n358390374|Holly Grove United Methodist Church|31.2296|-93.3581|methodist|801 Holly Grove Rd|Anacoco|LA|71403|(337) 238-0564|http://hollygroveumc.com
 n358390472|Jackson Chapel Church of God|31.0669|-93.3243|pentecostal||Leesville|LA
-n358390556|Leonidas Polk Memorial Church|31.1413|-93.2813|||Leesville|LA
-n358390621|Magnolia Baptist Church|31.9024|-93.8682|baptist||Mansfield|LA
+n358390556|Leonidas Polk Memorial Church|31.1413|-93.2813|episcopal|805 Abe Allen Memorial Dr|Leesville|LA|71446|(337) 239-3083|http://www.episcopalchurch.org/parish/leonidas-polk-memorial-leesville-la
+n358390621|Magnolia Baptist Church|31.9024|-93.8682|baptist|173 Magnolia Ln|Mansfield|LA|71052|(318) 697-4888|http://huntermagnoliabaptist.org
 n358390719|Mount Bethel Baptist Church|31.1735|-93.1602|baptist||Leesville|LA
-n358390754|Mount Olivet Baptist Church|31.9616|-93.9166|baptist||Logansport|LA
-n358390757|Mount Olive Baptist Church|31.9660|-93.6841|baptist||Mansfield|LA
+n358390754|Mount Olivet Baptist Church|31.9616|-93.9166|baptist|14320 Highway 84|Logansport|LA|71049|(318) 697-4855|http://www.stanleymobc.org/
+n358390757|Mount Olive Baptist Church|31.9660|-93.6841|baptist|3273 Highway 513|Mansfield|LA|71052|(318) 872-4207|http://www.mountolivebc.net/index.cfm/PageID/1169/index.html
 n358390795|Old Mount Zion Church|31.9582|-93.0077|||Campti|LA
-n358390856|Oak Forest Baptist Church|31.1816|-93.2571|baptist||Leesville|LA
+n358390856|Oak Forest Baptist Church|31.1816|-93.2571|baptist||Leesville|LA||(864) 720-5629
 n358390950|Pine Hill Baptist Church|31.1566|-93.3373|baptist||Leesville|LA
 n358390999|Pruitts Chapel|31.3496|-93.3660|||Hornbeck|LA
 n358391048|Saint Annes Church|31.7860|-93.2857|||Robeline|LA
 n358391082|Saint Joseph Church|31.8245|-93.0694|||Clarence|LA
 n358391107|Saint Marys Church|31.9168|-93.4910|||Pleasant Hill|LA
-n358391110|Saint Marys Church|31.7516|-93.0594|||Natchitoches|LA
+n358391110|Saint Marys Church|31.7516|-93.0594|baptist|1451 Keyser Ave|Natchitoches|LA|71457|(318) 352-2301
 n358391126|Saint Pauls Church|31.9071|-93.5680|||Pleasant Hill|LA
-n358391127|Saint Paul Baptist Church|31.6732|-93.0118|baptist||Natchez|LA
+n358391127|Saint Paul Baptist Church|31.6732|-93.0118|baptist|391 St Paul Church Rd|Natchez|LA|71457|(318) 352-4057|http://www.kingsfuneral.com/lillie_mae_nargo.htm
 n358391145|Saint Peter Church of God in Christ|31.8746|-93.6285|pentecostal||Converse|LA
-n358391319|Shiloh Baptist Church|31.9757|-93.6460|baptist||Mansfield|LA
+n358391319|Shiloh Baptist Church|31.9757|-93.6460|baptist|1024 Antioch Rd|Mansfield|LA|71052|(318) 872-6239
 n358391356|Springhill Baptist Church|31.9174|-93.6577|baptist||Mansfield|LA
-n358391371|Sunny Hill Baptist Church|31.3327|-93.1736|baptist||Leesville|LA
+n358391371|Sunny Hill Baptist Church|31.3327|-93.1736|baptist|1270 Highway 117|Leesville|LA|71446|(337) 238-3833
 n358391389|Toro Missionary Baptist Church|31.4062|-93.3948|baptist||Florien|LA
-n358391485|Zion Hill Baptist Church|31.4666|-93.5757|baptist||Many|LA
+n358391485|Zion Hill Baptist Church|31.4666|-93.5757|baptist|4501 Highway 476|Many|LA|71449|(318) 256-2270
 n358391566|Bethel Church|31.7896|-93.0516|||Natchitoches|LA
-n358393194|Bright Star Church|31.4477|-93.4572|||Florien|LA
-n358393196|First Baptist Church|31.6346|-93.6430|baptist||Zwolle|LA
-n358393198|First Baptist Church of Florien|31.4441|-93.4571|baptist||Florien|LA
-n358393201|Plainview Baptist Church|31.3966|-93.3804|baptist||Hornbeck|LA
-n358393422|Gandy Baptist Church|31.4087|-93.4473|baptist||Florien|LA
+n358393194|Bright Star Church|31.4477|-93.4572|baptist|329 N Nolan Trce|Florien|LA|71429|(318) 586-7257
+n358393196|First Baptist Church|31.6346|-93.6430|baptist|2051 Port Arthur St|Zwolle|LA|71486|(318) 645-4492|http://www.abc-usa.org
+n358393198|First Baptist Church of Florien|31.4441|-93.4571|baptist|125 E Port Arthur Ave|Florien|LA|71429|(318) 586-3328|http://firstbaptistflorien.com/
+n358393201|Plainview Baptist Church|31.3966|-93.3804|baptist|7841 Plainview Rd|Hornbeck|LA|71439|(318) 586-3456
+n358393422|Gandy Baptist Church|31.4087|-93.4473|baptist|39775 Highway 171|Florien|LA|71429|(318) 586-4333
 n358393458|Old Pilgrim Star Church|31.4241|-93.4930|||Florien|LA
 n358393476|Prospect United Methodist Church|31.4291|-93.4793|methodist||Florien|LA
 n4685461821|MORe Community Church|31.1298|-93.2709|nondenom|1410 South 11th Street|Leesville|LA|71446
-w1062776148|Saint Michael the Archangel Catholic Church|31.1390|-93.2639|catholic|604 South 5th Street|Leesville|LA|71446|(337) 239-2656
-w1063763960|Nativity of the Blessed Virgin Mary Catholic Church|31.8933|-93.1225|catholic|119 Tally Street|Campti|LA|71411|(318) 476-2116
+o101413449604849|Oakhill Baptist Church|31.2484|-93.7685|baptist|300 Oakhill Rd|Hemphill|TX|75948|(409) 579-2127|http://www.oakhillbaptistchurch.org
+o103111734971715|Lakeside Church of Christ|31.4939|-93.6578|churchofchrist|12095 Texas Hwy|Many|LA|71449
+o103646754402411|Rosevine Church of God|31.4193|-93.9756|pentecostal|6455 State Highway 103|Bronson|TX|75930|(936) 275-3058
+o106847200005671|Plainview Church|31.3148|-93.9687||5176 Plainview Rd|Pineland|TX|75968|(409) 594-5103
+o107708337389480|New Life Evangelism Center|31.7333|-93.1400||4810 University Pkwy|Natchitoches|LA|71457|(318) 357-1911|http://www.nlecn.org/
+o108869304225081|Word Of Truth Family Church|31.5476|-93.5169||2252 Texas Hwy|Many|LA|71449|(318) 256-2733|https://wordoftruth.org
+o108931121171806|Souled Out for Christ Ministries|31.5097|-93.5724||6773 Texas Hwy|Many|LA|71449|(318) 590-2636|https://www.sbc.net/
+o109059590710845|Asbury United Methodist Church|31.7623|-93.0916|methodist|704 5th St|Natchitoches|LA|71457|(318) 352-2752|https://www.la-umc.org/churchdetail/849308
+o110875965728947|House of Blessings Church 2|31.1989|-93.3080||233 Alpha-Omega Rd|Leesville|LA|71446|(337) 238-1339|http://www.hobc.us/
+o111448362939973|Harmony Cove Baptist Church|31.3075|-93.5982|baptist|2879 Kites Landing Rd|Florien|LA|71429|(318) 586-0040
+o111460594520054|Hemphill Seventh-Day Adventist Church|31.3406|-93.8511|adventist|Church St|Hemphill|TX|75948|(409) 787-3243|http://hemphill22.adventistchurchconnect.org/
+o111517605201851|Leesville Korean United Methodist Church|31.0510|-93.2787|methodist|151 Kvvp Dr|Leesville|LA|71446|(337) 537-5977||||ko
+o11263205362872|Beech Grove Congregational|31.1677|-93.4983|ucc|195 Beech Grove Loop|Anacoco|LA|71403|(337) 286-5461
+o113729611006007|Christian Baptist Church|31.7577|-93.0970|baptist|315 North St|Natchitoches|LA|71457|(318) 357-0298
+o113800748156548|Oak Ridge Church|31.8912|-93.1146|||Campti|LA|||http://www.oakridgebaptistchurch.com
+o11421549018387|Evergreen Baptist Church|31.9064|-93.3320|baptist|4410 Highway 174|Coushatta|LA|71019|(318) 932-4403
+o117503564591547|Tabernacle of Love|31.6409|-93.6390||1540 Camelia St|Zwolle|LA|71486|(318) 645-7007
+o118480603750914|Southpark Baptist Church|31.1295|-93.2614|baptist|1401 University Pkwy|Leesville|LA|71446|(337) 238-0902
+o119236379390124|Blue Ridge Methodist|31.8050|-93.5095|methodist|3500 LA-175|Pleasant Hill|LA|71065|(318) 796-2962
+o119422870910608|Freedom Baptist Church|31.9884|-93.9949|baptist|1402 LA-5|Logansport|LA|71049|(318) 697-2028|http://freedombaptistchurch.com
+o122011159804209|Hicks First United Pentecostal Church|31.1855|-93.0150|pentecostal|3441 Highway 121|Leesville|LA|71446|(337) 239-4644|http://www.upci.org
+o122519025347024|Rivers of Living Water Church Leesville|31.1478|-93.2609||509 N 3rd St|Leesville|LA|71446|(337) 392-9168|http://riversoflivingwaterchurchleesville.org/
+o123502866443626|Fountain Of Life Church|31.7359|-93.1314|pentecostal|4500 University Pkwy|Natchitoches|LA|71457|(318) 352-6809|https://folupc.churchcenter.com/giving
+o124386764286720|Purpose Life Christian Center|31.0608|-93.2639||467 Entrance Rd|Leesville|LA|71446|(337) 487-0878
+o124754766540591|East Mayfield Baptist|31.3434|-93.8601|baptist|Linda & Italy St|Hemphill|TX|75948|(409) 787-3349
+o124858533722837|Bellwood Baptist Church|31.5308|-93.2060|baptist|5498 Highway 117|Provencal|LA|71468|(318) 652-4498
+o124925521410685|Restoration Apostolic Ministries|31.7400|-93.0857|pentecostal|175 Fairgrounds Rd|Natchitoches|LA|71457|(318) 238-3240
+o125965270485660|Bible Missionary Church (Wesleyan Holiness)|31.7444|-93.1265|pentecostal|4350 LA-3278|Natchitoches|LA|71457|(318) 315-4083|https://bible-missionary-church-parsonage-la.hub.biz/
+o126810607458512|Lydia Missionary Baptist Church|31.7831|-93.9097|baptist|Hwy|Shelbyville|TX|75973|(936) 368-2362|http://www.lydiachurch.org/
+o126945937955896|Mississippi River Ministry|31.5841|-93.4573|baptist|900 Natchitoches Hwy|Many|LA|71449|(318) 315-0743|http://www.mississippiriverministry.com/
+o127516817279456|Lighthouse Missionary Baptist Church|31.9472|-93.1463|baptist|386 LA-486|Campti|LA|71411|(318) 476-3336
+o12758487763057|New Life Outreach Center|31.1227|-93.2732||1611 Boone St|Leesville|LA|71446|(337) 208-4935
+o128275871157667|Trinity Lutheran Church|31.1597|-93.2634|lutheran|120 Alexandria Hwy|Leesville|LA|71446|(337) 239-2457|http://trinityleesville.org/
+o129286618826853|District Eight Missions Office|31.7456|-93.1248|baptist|143 Taylor Rd|Natchitoches|LA|71457|(318) 352-4090|http://www.districteightmissions.com/
+o12961291670658|The Refuge|31.4968|-93.8469||400 New Hope Dr|Milam|TX|75959|(409) 625-4223|http://www.milamrefuge.org/
+o131616894249895|St. Paul Christian Methodist Episcopal Church|31.9792|-93.9942|methodist|1200 Williams Street|Logansport|LA|71049|(318) 697-5846|http://www.experiencesplogan.org
+o133126222512856|Lewing Chapel Church|31.7014|-93.2918|||Robeline|LA|||http://www.cm-church.org/church-finder/louisiana
+o133186987843898|The Old Country Church|31.5264|-93.4466||1375 W B Lewing Rd|Many|LA|71449
+o140418846561067|Provencal First Baptist|31.6541|-93.2044|baptist|123 Maple St|Provencal|LA|71469|(318) 472-8464|http://firstbaptistchurch491.placeweb.site
+o141808016998396|United Missionary Baptist Church|31.6854|-93.0457|baptist|9167 LA-1|Natchez|LA|71457|(318) 352-5659|https://unitedbaptist.org
+o142131331899623|Provencal United Pentecostal Church|31.6541|-93.2016|pentecostal|1851 LA-117|Provencal|LA|71468|(318) 472-6334|https://www.youtube.com/@provencal_upc
+o143414583323568|Morning Glory Baptist Church|31.9852|-93.7724|baptist|788 Morning Glory Rd|Mansfield|LA|71052|(318) 872-4378|http://morningglorybaptistchurch.com
+o145570349326521|Bethel Baptist Church|31.5637|-93.4780|baptist|1095 W Georgia Ave|Many|LA|71449|(318) 256-2084|http://bethelministries.org
+o145779049205171|First Baptist Church|31.2510|-93.9741|baptist|112 Timberland Hwy|Pineland|TX|75968|(409) 584-2576|http://www.fbcgraham.com
+o145879418448259|Burr Ferry Pentecostal Church|31.0698|-93.4900|pentecostal|23606 Nolan Trce|Leesville|LA|71446|(337) 286-5279|http://www.upci.org
+o146329641557099|Kisatchie Baptist Church|31.4154|-93.1749|baptist|1809 Highway 118|Provencal|LA|71468|(337) 238-3432|https://louisianabaptists.org/church/kisatchie-baptist-church-provencal
+o146787313650574|Greater Bethel AME Church|31.1508|-93.2706|methodist|909 N Gladys St|Leesville|LA|71446|(337) 239-2374|https://greater-bethel-ame-church-la.hub.biz
+o147886433643790|Awaken Church|31.7513|-93.0624||1011 Keyser Ave|Natchitoches|LA|71457|(318) 663-3855
+o148095307568898|Family Worship Center|31.9197|-93.1137||2494 Highway 486|Campti|LA|71411|(318) 476-2263
+o151915028417989|Mt Calvary Baptist Church|31.6389|-93.6334|baptist|1508 Cherry St|Zwolle|LA|71486|(318) 645-4251|http://www.mountcalvarybaptist.com/
+o152205324941269|Cypress Baptist Church|31.6092|-93.0362|baptist|167 Old Highway 494|Natchitoches|LA|71457|(318) 379-9618|http://cypressbaptist.monkpreview3.com
+o153093133867100|Temple of Living Word Ministries|31.7743|-93.0875||1123 Willow St|Zwolle|LA|71486
+o153471002642827|Hickory Grove Congregational Church|31.7012|-93.2922|ucc|8673 Highway 6|Robeline|LA|71469|(318) 472-6988
+o154408840384565|Mallard Hill Cogic|31.7393|-93.2827|pentecostal|269 Mallard Hill Rd|Robeline|LA|71469|(318) 472-9139
+o155266392508973|First Baptist Church|31.7829|-93.6961|baptist|211 W Caddo Ave|Converse|LA|71419|(318) 567-2252|http://fbcbrunswick.com
+o15630214325471|Clarence Baptist Church|31.8209|-93.0330|baptist|186 LA-6|Clarence|LA|71414|(318) 560-8518
+o156410970362550|Friendship Baptist Church|31.7775|-93.0958|baptist|1415 Bivens St|Natchitoches|LA|71457|(318) 354-0071|http://fbckcmo.org
+o158266047840367|Summerhill Baptist Church|31.9856|-93.4440|baptist|268 Highway 177|Mansfield|LA|71052
+o158730371985790|Prospect Community Church|31.4294|-93.4795|nondenom|1401 Prospect Rd|Florien|LA|71429|(318) 332-3119|http://umc.org
+o159122565975068|Pleasant Hill United Methodist|31.8224|-93.5182|methodist|1826 W 1st St|Pleasant Hill|LA|71065|(318) 796-3664|http://www.pleasanthillmethodist.org/
+o16307303542000|First Baptist Church|31.8175|-93.5173|baptist|2258 W 3rd St|Pleasant Hill|LA|71065|(318) 796-3360|http://firstbaptistnorthadams.org
+o163590084278466|St Pius I Catholic Church|31.3445|-93.8552|catholic|309 Starr St|Hemphill|TX|75948|(936) 632-9100
+o165628189526771|New Beginning Baptist Church II|31.7641|-93.0911|baptist|815 5th St|Natchitoches|LA|71457|(318) 332-0982
+o166251532992319|Provencal Free Methodist Church|31.6520|-93.1995|methodist|4496 North Blvd|Provencal|LA|71468|(318) 472-8007
+o167348264033085|Beulah Baptist Church|31.8463|-93.7821|baptist|3417 Highway 481|Mansfield|LA|71052|(318) 872-9007
+o167889781352437|Glory Chapel|31.0577|-93.2075|||Fort Johnson|LA|71459|(337) 531-2590
+o16895124971936|Bethel Chapel Missionary Baptist|31.2599|-93.9880|baptist|854 US Highway 96 N|Pineland|TX|75968|(409) 584-2461|https://www.kjvchurches.com/churches/united-states/texas/pineland
+o169113195616516|Apostolic House of Refuge|31.1493|-93.2689|pentecostal|402 Havana St|Leesville|LA|71446|(337) 238-0588|http://www.apostolicassembliesofchrist.com
+o170062777501574|San Antonio Avenue Church of Christ|31.5740|-93.4726|churchofchrist|1750 San Antonio Ave|Many|LA|71449|(318) 256-3434
+o170883940529552|Mitchell Baptist Church|31.7928|-93.6230|baptist|15551 Highway 174|Converse|LA|71419|(318) 796-2680
+o171322917118588|Peason Church|31.4333|-93.3186||10888 Highway 118|Florien|LA|71429
+o171733601776320|Canaan Baptist Church|31.1258|-93.3805|baptist|19190 Nolan Trce|Leesville|LA|71446|(337) 238-0498|http://canaanstl.org/
+o173112497437041|United Pentecostal Church|31.6897|-93.6795|pentecostal|512 Marigold Ln|Noble|LA|71462|(318) 947-0933
+o175089546449581|St Hilda of Whitby|31.7555|-93.0833|episcopal|225 Scarborough Ave|Natchitoches|LA|71457|(318) 352-0403|http://anglicancatholic.org
+o175544826305778|Antioch Vine Baptist Church|31.9273|-93.4549|baptist|Haire Loop Rd|Pelican|LA|71063|(318) 658-2175
+o17728861690028|The Bridge Church|31.6035|-93.4347|baptist||Many|LA||(833) 328-4748|https://tbcmany.churchcenter.com/giving
+o178261125607078|Campti United Pentecostal Church|31.8925|-93.1119|pentecostal|3123 US-71|Campti|LA|71411|(318) 476-2166
+o178417420018115|St Peter Church of God in Christ|31.9850|-93.9902|pentecostal|1408 Lovell Ln|Logansport|LA|71049|(318) 697-5760
+o179129251264243|Prewitt's Chapel Baptist Church|31.3519|-93.3704|baptist|594 Prewitt Chapel Rd|Hornbeck|LA|71439|(318) 565-4522
+o179272256098139|Turning Point Tabernacle|31.2426|-93.9759||705 S Temple Ave|Pineland|TX|75968|(409) 584-3855
+o180042693565221|ChapelNext Fort Polk|31.0568|-93.2080||7217 Stannad St.|Fort Polk|LA|71459
+o180121620268948|Elizabeth Baptist Church|31.8224|-93.5227|baptist|8742 Old Mitchell Rd|Pleasant Hill|LA|71065|(318) 796-2067|http://elizabethbaptist.org/new/home.html
+o180785545357514|Sabine County Cowboy Church|31.2571|-93.9708||104 Booker St|Pineland|TX|75968|(409) 920-2271
+o1827076778029|Red River Cowboy Church|31.8761|-93.2080|baptist|Hwy 1/Hwy 174|Coushatta|LA|71019||https://www.redrivercowboychurch.org
+o183544260568452|Good Hope Full Gospel Baptist Church|31.8732|-93.2015|pentecostal||Powhatan|LA||(318) 357-3711
+o183709980345493|New Creation Ministry|31.6302|-93.6429||2460 Port Arthur St|Zwolle|LA|71486|(318) 645-8030|http://www.youtube.com/user/newcreationminist
+o185009242025231|Authentic Worship of God Ministries|31.9034|-93.7305||725 Norwood Rd|Mansfield|LA|71052
+o188435397683589|First Pentecostal Church Family Life Center|31.1425|-93.2652|pentecostal|200 W Lula St|Leesville|LA|71446|(337) 238-4880|http://www.firstpentecostalchurch.com/home
+o188962483731670|Comrade Baptist Church|31.2626|-93.0204|baptist|1052 Hwy 8|Simpson|LA|71474
+o189989514318732|St Luke Church of God|31.9183|-93.5674|pentecostal|3540 LA-346|Pelican|LA|71052|(318) 755-2121
+o190956929981382|Noble Baptist Church|31.6891|-93.6854|baptist|Rainbow Ln|Noble|LA|71462|(318) 645-9305|http://noblebaptist.placeweb.site
+o192544259625570|The Life Church|31.5398|-93.4579||30373 US-171|Many|LA|71449|(318) 256-5907|https://the-life-church-la-1.hub.biz
+o193448783909551|Spring Ridge Baptist Church|31.7800|-93.5094|baptist|5200 LA-175|Pleasant Hill|LA|71065|(318) 796-2356
+o194428902900886|St Luke Baptist Church|31.9784|-93.9948|baptist|306 Church Ln|Logansport|LA|71049|(318) 697-5229
+o195214239156438|Cenchrea Nazarene|31.4311|-93.3580|nazarene|2730 Cenchrea Rd|Florien|LA|71429|(318) 586-7976|http://www.toledobendlakecountry.com
+o195667414157884|Agape Evangelistic Ministries|31.1390|-93.2626||606 S 4th St|Leesville|LA|71446|(337) 238-1157|http://agapecogic.com/
+o195875392038881|Marthaville Seventh-day Adventist Church|31.7380|-93.3925|adventist|201 S Main St|Marthaville|LA|71450|(318) 704-2081|http://www.adventist.org/
+o198119017388057|Good Hope Baptist Church - Kisatchie|31.5119|-93.1010|baptist||Kisatchie|LA||(318) 201-2226
+o198539369226524|Mary Springfield Baptist Church|31.8655|-93.6959|baptist|162 Springfield Rd|Converse|LA|71419|(318) 872-1333
+o202121770125906|Heart After God Ministries, Pastor Robert Jackson, Jr.|31.6775|-93.0447||9369 Highway 1|Natchitoches|LA|71457|(318) 352-4555
+o20274899940319|St. James Baptist Church|31.9289|-93.4541|baptist|708 Reddix Rd|Pelican|LA|71063|(318) 755-2265
+o202995050786362|St Mark Baptist Church|31.8354|-93.2924|baptist|200 Allen-Beulah Rd|Robeline|LA|71469|(318) 352-1887|http://www.markbaptistchurch.com
+o203765325631447|Christ the King Lutheran Church|31.7480|-93.0814|lutheran|305 Royal St|Natchitoches|LA|71457|(318) 352-8708|http://ctknat.com/
+o205015547119227|New Light Baptist|31.7558|-93.0791|baptist|461 Jean Marie St|Natchitoches|LA|71457|(318) 354-1158|https://new-light-baptist-tx.hub.biz/
+o207047996874585|Crystal Springs Baptist Church|31.2551|-93.3270|baptist|4341 Highway 111|Anacoco|LA|71403|(318) 430-1001
+o209413125536252|Resurrection Life Worship Center|31.1441|-93.2704||608 Nolan Trce|Leesville|LA|71446|(337) 238-1151
+o213373663198888|Pine Grove Church of God|31.1952|-93.2885|pentecostal|159 Pine Grove Church Rd|Leesville|LA|71446|(337) 392-0789
+o214172870221233|Shady Grove Missionary Baptist Church|31.7359|-93.2597|baptist|361 Shady Grove Rd|Natchitoches|LA|71457|(318) 472-9211|https://shady-grove-missionary-baptist-church-la.hub.biz/
+o214421512000062|Calvary Church|31.5684|-93.4912|baptist|105 Peterson St|Many|LA|71449|(318) 256-2871|http://www.calvarymany.com/
+o214872873342763|First Baptist Church|31.1538|-93.9936|baptist|978 Old Highway 8 N|Brookeland|TX|75931|(409) 698-2827|http://www.abc-usa.org
+o216892424760224|Lakeside Church|31.7681|-93.7806||580 Recreation Site 4 Rd|Converse|LA|71419|(318) 822-9725
+o216980801042979|St Peter Baptist Church|31.8747|-93.6283|baptist|1157 LA-512|Pelican|LA|71063|(318) 755-2075
+o217754320013770|Preach For the Right Church Evangelistic Ministry|31.1129|-93.2736||349 Vernon St|New Llano|LA|71461|(337) 404-7718|http://www.preachfortheright.weebly.com
+o218912431192844|Grand Ecore Church of Christ|31.7811|-93.0862|churchofchrist|1509 Washington St|Natchitoches|LA|71457|(318) 352-9764|http://www.gercoc.org/
+o219222059824604|Patroon Baptist Church|31.6233|-93.9794|baptist|310 FM-2261|Shelbyville|TX|75973|(936) 572-1972|https://www.youtube.com/channel/UCXZUVeogbdbuoCOLpT1_Bmw
+o220083243986907|Korean Full Gospel Church Pastor|31.1132|-93.2834|pentecostal|405 Magnolia St|New Llano|LA|71461|(337) 238-2853||||ko
+o220699264547797|Brookeland United Methodist Church|31.1553|-93.9950|methodist|1117 Old Highway 8 N|Brookeland|TX|75931|(409) 698-7131|https://atlas.thc.texas.gov/
+o22172014923359|Pineland First United Methodist Church|31.2457|-93.9750|methodist|602 S Temple Ave|Pineland|TX|75968|(409) 584-2171
+o222210116584905|Grace Baptist Church|31.5804|-93.4737|baptist|290 Marthaville Rd|Many|LA|71449|(318) 256-5574|http://www.gracebaptist.org
+o224141994315310|The Abundant Life Church|31.7622|-93.0967||618 Ben Dr|Natchitoches|LA|71457|(318) 352-4777|http://www.alcnatchitoches.org/
+o224178642657471|Many Church of the Nazarene|31.5614|-93.4711|nazarene|225 Highland Dr|Many|LA|71449|(318) 256-2291|http://www.nazarene.org/
+o224620312134980|Harvest Temple Christian Center|31.2087|-93.3161||6629 US-171|Anacoco|LA|71403|(337) 424-9278|https://giv.li/nbfxsg
+o225998475149711|St Peter Baptist Church|31.9013|-93.1179|baptist|234 Barnum St|Campti|LA|71411|(318) 476-2197
+o226472294766693|Anacoco United Pentecostal Church|31.2541|-93.3419|pentecostal|4637 Main St|Anacoco|LA|71403|(337) 238-0873|http://www.upci.org
+o227114730216137|Faith Family Church|31.7780|-93.1117||131 Sorgee Rd|Natchitoches|LA|71457|(318) 357-1315|https://ffc131.duckdns.org/
+o227170557056980|Bethesda Apostolic Church|31.7644|-93.0887|pentecostal|851 3rd St #866|Natchitoches|LA|71457|(318) 356-7327
+o229231829392943|Hemphill Missionary Baptist|31.3397|-93.8499|baptist|276 S Texas St|Hemphill|TX|75948|(409) 787-2406
+o232633171588055|Kincel Chapel Church jasper County.|31.0578|-93.9808||255 E Recreational Road 255|Brookeland|TX|75931
+o233141588533016|Church of Christ Toledo Bend|31.4892|-93.6539|churchofchrist|30361 Highway 191|Many|LA|71449|(318) 256-0077|https://www.toledobendchurch.com/
+o233272352493178|Brookeland United Pentecostal Church|31.1270|-93.9900|pentecostal|117 Middleton Rd|Brookeland|TX|75931|(409) 698-2242
+o233476120395505|Bethany Baptist Church of Milam|31.4344|-93.8454|baptist|7078 TX-87 N|Milam|TX|75959|(409) 625-4941|http://www.go2bethany.com
+o234281874363279|Bethesda Outreach Ministries|31.0595|-93.2631||450 Entrance Rd|Leesville|LA|71446|(337) 535-0112
+o234675360215929|Stanley Church of Christ|31.9578|-93.9233|churchofchrist|109 Stanley Church Rd|Logansport|LA|71049|(409) 998-0833
+o235300247078109|Hornbeck United Pentecostal Church|31.3360|-93.4075|pentecostal|170 Hammond St|Hornbeck|LA|71429|(318) 430-0006|http://www.upci.org/
+o236467565697155|Hemphill First United Methodist Church|31.3457|-93.8480|methodist|181 Milam St|Hemphill|TX|75948|(409) 787-2183|http://fumchemphill.org/
+o236968321581015|Natchitoches First SDA Church|31.7697|-93.1040|adventist|825 Koonce St|Natchitoches|LA|71457|(318) 357-8717|http://natchitochesfirst22.adventistchurchconnect.org/
+o237960275267926|First Baptist Church of Fort Jesup|31.6146|-93.4014|baptist|957 LA-3118|Many|LA|71449|(318) 256-3618
+o238218144485919|Interdenomination of Faith|31.0295|-93.2334||1279 Pitkin Rd|Leesville|LA|71446|(337) 537-0301
+o239907546945936|Fairdale Baptist Church|31.2098|-93.6659|baptist|4820 Fairdale Rd|Hemphill|TX|75948|(409) 579-3388|http://fairdale.org/
+o24005339618705|Union Baptist Church|31.4160|-93.4527|baptist|39200 US-171|Florien|LA|71429|(318) 586-4540|http://www.unionbaptistflorien.org/
+o240363448465999|Harvest Assembly Of God Church|31.2539|-93.8100|pentecostal|Highway 87|Hemphill|TX|75948|(409) 787-4337|http://www.ag.org
+o240891443437156|Leesville Full Gospel Church|31.0687|-93.2573|pentecostal|190 Haymon Loop|Leesville|LA|71446|(337) 213-4108
+o241088572289671|Christian Baptist Church|31.2794|-93.5463|baptist|54100 LA-191|Florien|LA|71429|(318) 565-8900
+o241585361335147|Chapel On the Lake|31.4952|-93.7120|baptist|900 Merritt Mountain Rd|Many|LA|71449|(318) 645-6143|http://www.districteightmissions.com/district-eight-churches
+o243195387752383|Hope Springs UPC|31.1603|-93.2576||197 Alexandria Hwy|Leesville|LA|71446|(318) 479-3002|https://onrealm.org/HopeSpringsUPC/Give
+o243271429963253|Brookeland Missionary Baptist Church|31.1502|-93.9854|baptist|300 Loop 149|Brookeland|TX|75931|(409) 698-2865|https://www.kjvchurches.com
+o245059914800989|Oasis of Love|31.7253|-93.0815||7681 LA-1|Natchitoches|LA|71457|(318) 357-0487|http://www.oasisoflovefellowship.org/
+o245524258818764|Spring Creek Baptist Church|31.1422|-93.2877|baptist||Leesville|LA
+o245555835863591|Church of Jesus Christ House of Prayer|31.1508|-93.2748||1100 Nona St|Leesville|LA|71446|(337) 238-0314
+o246363286767114|Oak Grove United Methodist Chr|31.7492|-93.0782|methodist|514 Royal St|Natchitoches|LA|71457|(318) 357-5666
+o24695900315682|Power Source Christian Center|31.1396|-93.2621||202 E South St|Leesville|LA|71446|(337) 404-3948|http://www.powersourceccc.org
+o247482705559258|Church Of Christ Parsonage|31.2574|-93.9702|churchofchrist|10434 FM-83|Pineland|TX|75968|(409) 584-2121|http://churchofchristpt.tripod.com
+o248177501672109|Motion Church|31.1319|-93.2673||1204 S 5th St|Leesville|LA|71446|(337) 239-6550|http://www.motionleesville.com/
+o248949952684295|First Baptist Church of Leesville|31.1436|-93.2809|baptist|1400 Nolan Trce|Leesville|LA|71446|(337) 239-6535|http://fbc-leesville.org/
+o249322054184803|Pine Grove Baptist Church|31.4231|-93.3102|baptist|11806 LA-118|Florien|LA|71429|(318) 586-7491
+o251401932988615|Word of Truth Church|31.5032|-93.6613||-|Many|LA|71449
+o252474694231644|Mount Sinai Baptist Church|31.9012|-93.1138|baptist|2913 Highway 71|Campti|LA|71411|(318) 476-2099|http://www.mtsinai-baptistchurch.org
+o252689888105905|New Testament Christian Church|31.0781|-93.2385||138 Adeline Rd|Leesville|LA|71446|(337) 238-5449|http://ntcclla.org/
+o25364702020436|Leesville Korean Baptist Church|31.0457|-93.2789|baptist|187 Browns Ln|Leesville|LA|71446|(337) 537-7850||||ko
+o254210138077018|Starlight Baptist Church|31.9889|-93.3691|baptist|697 Martin Luther King Dr|Coushatta|LA|71019|(318) 932-3396|https://starlight-baptist-church-la.hub.biz/
+o255095797339577|Iglesia El Alfa Y La Omega|31.0756|-93.2740||12458 Lake Charles Hwy|Leesville|LA|71446|(337) 718-1750|http://www.ibalfayomega.com|||es
+o25614608642061|Many Church of Christ|31.5643|-93.4824|churchofchrist|920 W Alabama St|Many|LA|71449|(318) 256-5257|http://www.churchofchrist-tl.org/
+o256595723915980|Brookeland Missionary Baptist Church|31.0853|-93.9839|baptist||Brookeland|TX||(409) 698-2865|https://brookeland-missionary-baptist-church.hub.biz/
+o256700284807446|Pilgrim Rest Baptist Church|31.5111|-93.5737|baptist|94 Sportsmans Paradise Rd|Many|LA|71449|(602) 258-0831
+o257640997234740|Rosevine United Pentecostal Church|31.4219|-93.9794|pentecostal|8285 Gravelhill Rd #5573|Bronson|TX|75930|(936) 275-2871|https://youtube.com/@rosevineupc8285
+o257810143864933|Geneva Baptist Church|31.4823|-93.9169|baptist|505 Geneva Sexton Rd|San Augustine|TX|75959|(936) 275-7131
+o258454932699693|Flora Community Church|31.6122|-93.0982|nondenom|La-120|Flora|LA|71428
+o258978124377455|Branded for Christ Cowboy Church|31.1519|-93.2635||1001 N 5th St|Leesville|LA|71446|(337) 397-2523|http://americanfcc.org/
+o259558753854795|Christian Outreach Center|31.7980|-93.0877||106 Brickyard Rd|Natchitoches|LA|71457|(318) 352-2027|http://christianoutreachcenter.org
+o261585651193496|First Methodist Church Hornbeck|31.2322|-93.3858|methodist|2382 Port Arthur Ave|Hornbeck|LA|71439||http://www.la-umc.org/churches/detail/4738
+o263117373693965|New Birth Baptist Church|31.7610|-93.0864|baptist|108 Church St|Natchitoches|LA|71457|(318) 354-9427|http://www.churchfinder.com/churches/la/natchitoches/bethel-baptist-church
+o263829136974394|Zion Hill Baptist Church|31.9999|-93.6429|baptist|16008 Highway 175|Mansfield|LA|71052|(318) 872-5512
+o264232313992099|First United Methodist Church|31.6345|-93.6431|methodist|2037 Obrie St|Zwolle|LA|71486|(318) 645-6337|http://www.umc.org
+o265277163660312|Prather Street Cogic|31.7600|-93.1016|pentecostal|421 Prather St|Natchitoches|LA|71457|(318) 352-9006
+o267632321152337|Salvation Ministries Full Gospel Church|31.9200|-93.1221|pentecostal|2331 US-71|Campti|LA|71411|(318) 476-3177
+o270604886105360|Shady Grove UMC|31.8639|-93.7804|methodist|1630 Highway 481|Mansfield|LA|71052|(318) 872-2146|http://www.shadygrove71052.org/
+o271796396360273|Church of Transformation|31.1455|-93.2643||308 N 5th St|Leesville|LA|71446|(337) 238-0310
+o273714391134948|New Morning Glory Baptist Church|31.9862|-93.7640|baptist|9352 US-84|Mansfield|LA|71052|(318) 872-2590
+o273735151213693|Bethel Assembly of God|31.5752|-93.4680|pentecostal|186 Natchitoches Hwy|Many|LA|71449|(318) 256-6354|http://www.ag.org
+o277196789187000|Living Word Ministries|31.7760|-93.0993||1401 Welch St|Natchitoches|LA|71457|(318) 352-7733|https://pushpay.com/p/livingwordministries
+o27751340324456|Red River Cowboy Church|31.9217|-93.3061||LA-174|Coushatta|LA|71019|(318) 201-2626|https://americanfcc.org/
+o277686169768530|Johnson Thomas Church of Christ Rev|31.3509|-93.8139|churchofchrist|840 Thomas Johnson Rd|Hemphill|TX|75948|(409) 787-2910|http://www.church-of-christ.org
+o278134513119288|Grace Lutheran Church|31.4941|-93.6710|lutheran|12951 Texas Hwy|Many|LA|71449|(318) 256-3063
+o278668625840224|Friendship Baptist Church|31.6542|-93.4610|baptist|1922 Patton Rd|Many|LA|71449|(318) 256-9346
+o28588026666167|New Covenant Outreach|31.8013|-93.5175||481 Moffett Ln|Pleasant Hill|LA|71065|(318) 796-3565
+o30111057804342|Pinehill Baptist Church|31.1573|-93.3377|baptist|128 Pine Hill Church Rd|Leesville|LA|71446|(337) 239-6073
+o30196530055081|Warren Baptist Church|31.5092|-93.3852|baptist|Warren Church Rd|Many|LA|71449|(318) 586-7960
+o30418025709068|Emmanuel Gospel Church|31.4871|-93.4394|pentecostal|990 Shady Hill Rd|Florien|LA|71429|(318) 256-5679|http://www.upci.org
+o30920412839456|Shekinah Glory Church of God|31.7583|-93.0956|pentecostal|725 Amulet St|Natchitoches|LA|71457|(318) 354-1390
+o32019936232489|Temple Of God|31.2462|-93.9758|pentecostal|206 W Yaupon St|Pineland|TX|75968|(409) 584-1147|http://pinelandtempleofgod.com/
+o32201521515135|Sandy Hill Baptist Church|31.1590|-93.2434|baptist|1256 Pitkin Rd|Leesville|LA|71446|(337) 537-3239
+o33988712251850|Fort Hope Church|31.0287|-93.2429||962 Pitkin Rd|Leesville|LA|71446|(337) 535-1818
+o3421395264588|Sandy Hill Baptist Church|31.0287|-93.2343|baptist|1256 Pitkin Rd|Leesville|LA|71446|(337) 537-3239|http://www.churchfinder.com/churches/la/leesville/sandy-hill-baptist-church
+o35370748234291|St Mark Church of God & Christ|31.6359|-93.6343|pentecostal|1963 Sabine St|Zwolle|LA|71486|(318) 645-4161
+o37200960740375|Red Land Baptist Church|31.4583|-93.5483|baptist|6312 LA-474|Florien|LA|71429|(318) 586-4708
+o37265595680842|Free Methodist Church|31.3206|-93.8463|methodist|C Beall Dr|Hemphill|TX|75948|(409) 787-3820
+o374998020298|Jabez Missionary Baptist Church|31.7742|-93.1040|baptist|1706 Texas St|Natchitoches|LA|71457|(318) 352-0089|https://jabez-missionary-baptist-church.hub.biz/
+o37518146752571|Grand Ecore Road Baptist Church|31.7854|-93.0867|baptist|1700 Washington St|Natchitoches|LA|71457|(318) 352-6325|http://www.church-of-christ.org
+o3805231840406|Jackson Chapel Church of Christ|31.0765|-93.3128|churchofchrist|2361 Savage Forks Rd|Leesville|LA|71446|(337) 239-6682
+o41496915097592|Wayside Temple Church of God|31.5618|-93.4747|pentecostal|165 Fisher Rd|Many|LA|71449|(318) 256-9123
+o44332237739304|Soul Saving Ministries|31.8171|-93.5125||2518 W Main St|Pleasant Hill|LA|71065|(318) 796-3585|http://www.soulsavingla.org
+o45132704843876|Gum Springs Baptist Church|31.4049|-93.3695|baptist|9387 Plainview Rd|Florien|LA|71439|(318) 586-4600
+o46075132163393|Spring Ridge Baptist Church|31.8449|-93.5100|baptist|7 Highway 175|Pleasant Hill|LA|71065
+o48117120689988|Creston Baptist Church|31.9756|-93.0492|baptist|5315 LA-9|Saline|LA|71070|(318) 875-3347
+o48962147531677|Fellowship Baptist Church|31.7854|-93.6469|baptist|124 Fellowship Cir|Converse|LA|71419|(318) 796-2247
+o5167063509543|First United Pentecostal Church of Hemphill|31.3477|-93.8564|pentecostal|531 Starr St|Hemphill|TX|75948|(936) 201-7498|http://upci.org/
+o53201889089339|New Hope #3 Baptist Church|31.9610|-93.3450|baptist|118 Riverport Dr|Coushatta|LA|71019|(318) 932-5643
+o53275229635881|Morning Star Baptist Church|31.6730|-93.0472|baptist|170 Main St|Natchez|LA|71456|(318) 352-0004|http://morningstarbaptistchurch.org
+o5363910856049|East Hamilton Church|31.6572|-93.8456|||Shelbyville|TX
+o55173070497870|Macedonia Baptist Church|31.6410|-93.6322|baptist|1550 Oak St|Zwolle|LA|71486|(318) 645-6425|http://mbcchurch.org
+o55185120403491|Old Bethel Baptist Church|31.7608|-93.2162|baptist|504 Old Bethel Church Rd|Natchitoches|LA|71457|(318) 472-9698
+o56211845262236|Bethesda Ministries|31.0734|-93.2756||140 Section Line Rd|Leesville|LA|71446|(337) 239-9030
+o56531068843499|Toledo Bend Bible Baptist Church|31.1937|-93.4893|baptist|10374 LA-111|Anacoco|LA|71403|(337) 226-9603
+o59998894315504|Lake Street Church of Christ|31.7577|-93.1028|churchofchrist|1307 Lake St|Natchitoches|LA|71457|(318) 352-6474
+o60037314096019|Clara Springs Baptist Encampment|31.7678|-93.1632|baptist|4421 Highway 177|Pelican|LA|71063|(318) 796-3875|http://claraspringsbaptistencampment1.placeweb.site/
+o60451968392739|Toledo Baptist Church|31.1524|-93.5943|baptist|9339 Recreational Rd 255 E|Burkeville|TX|75932|(409) 565-4986
+o61848650219003|Pleasant Hill Church of God|31.8191|-93.5201|pentecostal|2010 W 4th St|Pleasant Hill|LA|71065|(318) 796-2279
+o64635920234617|King's Chapel African Methodist|31.5741|-93.4709|methodist|1810 San Antonio Ave|Many|LA|71449|(318) 256-9644|https://www.ame-church.com/
+o65934875507055|New Ebenezer Baptist Church|31.4662|-93.4335|baptist|1650 LA-118|Florien|LA|71429|(318) 586-4999|http://www.ebenezerstoneofhelp.com
+o66304132883252|Evening Light Tabernacle|31.5978|-93.4424||2220 Natchitoches Hwy|Many|LA|71449|(318) 256-5077|http://eveninglight.net
+o66437202508173|Haskins Chapel United Methodist|31.6386|-93.6321|methodist|1836 Sabine St|Zwolle|LA|71486|(318) 645-6785|http://www.umc.org
+o69696033667285|St John's Baptist Church|31.6399|-93.6403|baptist|1655 St John St|Zwolle|LA|71486|(318) 645-6410
+o7096932470511|Davis Springs Southern Methodist Church|31.9027|-93.1408|methodist|203 Davis Springs Rd|Campti|LA|71411|(318) 932-5820|https://thesmc.org/south-west-conference
+o72409985472128|Goodwill Baptist Church|31.7737|-93.0957|baptist|1312 Holmes St|Natchitoches|LA|71457|(318) 352-7357|https://giv.li/xs5i1r
+o73738670115003|Mitchell Activity & Community Center|31.7911|-93.6275||15848 LA-174|Converse|LA|71419|(318) 315-3708
+o78153851122041|Goodwill Baptist Church|31.2432|-93.9738|baptist|202 Yellow Pine Hwy|Pineland|TX|75968
+o78589005283361|Macedonia Baptist Church|31.3516|-93.8291|baptist|150 Macedonia Ln|Hemphill|TX|75948|(409) 787-2641|https://www.macedoniabaptistky.org
+o78645186405775|Greenville Baptist Church|31.8244|-93.0235|baptist|394 Clark Rd|Natchitoches|LA|71457|(318) 352-2983|https://grand-ecore-rd-baptist-church.hub.biz/
+o79830894545222|Pelican Baptist Church|31.8798|-93.5817|baptist|Commerce Street|Pelican|LA|71063|(318) 755-2210
+o8044879580222|Saint Savior Baptist Church|31.8032|-93.0897|baptist|161 Par Rd 427|Natchitoches|LA|71457|(318) 357-8000|http://www.st-savior-baptist-church-grand-ecore-rd.hub.biz
+o80791271405718|Kingdom Ministries|31.8029|-93.0882||1939 LA-6|Natchitoches|LA|71457|(318) 228-8381
+o83953690399367|The Bridge Church|31.7510|-93.0798||115 E 5th St|Natchitoches|LA|71457|(662) 471-8211
+o84166356834364|Leesville First Methodist Church|31.1444|-93.2640|methodist|202 N 5th St|Leesville|LA|71446|(337) 239-3828|http://leesvillefmc.org/
+o84563655892381|Cedar Hill Baptist Church|31.9739|-93.8408|baptist|12041 US-84|Grand Cane|LA|71052|(318) 872-1433
+o84695333332355|Temple of Living Word Ministries|31.6452|-93.6394||1123 Willow St|Zwolle|LA|71486
+o85290599827121|New Freedom Fellowship|31.5374|-93.6639||660 Highway 1215|Many|LA|71449|(318) 645-2323
+o85324430692014|Pentecost Baptist Church|31.6759|-93.0445|pentecostal|9425 Highway 1|Natchitoches|LA|71457|(318) 357-8711
+o86248708272668|Bennett Chapel Missionary Baptist Church|31.7422|-93.9645|baptist|674 County Road 2582|Shelbyville|TX|75973|(936) 368-7195|https://www.givelify.com/donate/bennett-chapel-family-outreach-center-center-tx-2j7wy5MjE3MDg=/donation/amount
+o86927705817831|Midway Baptist|31.7558|-93.6622|baptist|Leggett Rd|Converse|LA|71419|(318) 567-3509
+o87274449659404|Congregacion Esperanza Israel|31.0917|-93.2700||11831 Lake Charles Hwy|Leesville|LA|71446|(706) 536-4480
+o88667139336775|Cane River Missionary Baptist Church|31.7440|-93.0713|baptist|725 Woodyard Dr|Natchitoches|LA|71457|(318) 214-6260
+o88698370002538|Family Worship Center|31.8999|-93.0233||330 Sandy Point Rd|Campti|LA|71411|(318) 875-2231
+o89243387044668|Calvary Baptist Church|31.1424|-93.2967|baptist|2113 Nolan Trace|Leesville|LA|71446|(337) 239-7416|http://calvarybcleesville.org/
+o89446153968436|Memorial Baptist Church|31.6464|-93.6426|baptist|832 Larry St|Zwolle|LA|71486|(318) 645-9221|http://www.profinsur.com
+o90857835863761|New Willow Baptist Church|31.1247|-93.2654|baptist|443 Red Town Rd|Leesville|LA|71446|(337) 239-6267|https://www.youtube.com/watch
+o91843748064668|First Baptist Church|31.5677|-93.4814|baptist|990 Main St|Many|LA|71449|(318) 256-5655|http://www.fbcmany.org/
+o91984939666357|Pine Park UPC|31.3571|-93.9165|pentecostal|4701 State Highway 184|Hemphill|TX|75948|(936) 201-5827|http://upci.org/home
+o92078248475010|Rocky Mount Church|31.7473|-93.0809|baptist||Natchitoches|LA
+o94664441302296|United Pentecostal Church|31.6364|-93.6437|pentecostal|823 Birch St|Zwolle|LA|71486|(318) 645-6455|http://www.upci.org/
+o98139758109706|Belmont Church Christ Holiness|31.6679|-93.5025|pentecostal|13079 Highway 175|Many|LA|71449|(318) 256-0079
+o98203051768694|Rock Island Baptist Church|31.7643|-93.1023|baptist|635 Dixie St|Natchitoches|LA|71457|(318) 357-0345
+w1062776148|Saint Michael the Archangel Catholic Church|31.1390|-93.2639|catholic|604 South 5th Street|Leesville|LA|71446|(337) 239-2656|https://www.diocesealex.org
+w1063763960|Nativity of the Blessed Virgin Mary Catholic Church|31.8933|-93.1225|catholic|119 Tally Street|Campti|LA|71411|(318) 476-2116|http://www.diocesealex.org/churches/nativity-blessed-virgin-mary-catholic-church-campti
 w1063765420|Saint Francis Catholic Church|31.8706|-93.2025|catholic|179 Highway 485|Powhatan|LA|71457|(318) 352-8819
 w1081039888|Saint John the Baptist Catholic Church|31.5689|-93.4796|catholic|1130 San Antonio Avenue|Many|LA|71449|(318) 256-5680|https://www.stjohnmany.org/
-w1081040158|Saint Terence Catholic Church|31.3895|-93.5925|catholic|44847 Highway 191|Many|LA|71449|(318) 256-5680
+w1081040158|Saint Terence Catholic Church|31.3895|-93.5925|catholic|44847 Highway 191|Many|LA|71449|(318) 256-5680|http://www.stjohnsmanyla.com
 w1081041139|Saint Joseph Catholic Church|31.6330|-93.6514|catholic|307 West Hammond Street|Zwolle|LA|71486|(318) 645-6155|https://www.stjosephzwolle.org/
 w1081041830|Saint Ann Catholic Church|31.6305|-93.7505|catholic|5272 Highway 482|Noble|LA|71462|(318) 645-6155|https://www.stjosephzwolle.org/
-w1486740166|Mount Bethel Church|31.1918|-93.2128|||Leesville|LA
+w1486740166|Mount Bethel Church|31.1918|-93.2128|baptist|3255 Belview Rd|Leesville|LA|71446|(337) 239-9994|http://mountbethelbaptistchurch.org/
 w187814540|Baptist Collegiate Ministry (BCM)|31.7437|-93.0967|baptist||Natchitoches|LA
-w187831038|First Baptist Church|31.7599|-93.0885|baptist|508 2nd Street|Natchitoches|LA|71457
-w187831043|First United Methodist Church|31.7583|-93.0886|methodist|411 2nd Street|Natchitoches|LA|71457
+w187831038|First Baptist Church|31.7599|-93.0885|baptist|508 2nd Street|Natchitoches|LA|71457|(318) 352-3737|http://www.fbcnatchitoches.org/
+w187831043|First United Methodist Church|31.7583|-93.0886|methodist|411 2nd Street|Natchitoches|LA|71457|(318) 357-8296|https://www.fumcnla.org/
 w187863547|Rivers of Living Water|31.7660|-93.0952|||Natchitoches|LA
-w187863986|Agape Love Center|31.7721|-93.1001||1515 Texas St|Natchitoches|LA
+w187863986|Agape Love Center|31.7721|-93.1001||1515 Texas St|Natchitoches|LA|71457|(318) 357-1823
 w187864152|Church of the Lord Jesus Christ|31.7622|-93.0918|pentecostal|St Denis Street|Natchitoches|LA|71457
-w190615107|Trinity Episcopal Church|31.7601|-93.0878|episcopal|533 2nd Street|Natchitoches|LA|71457
+w190615107|Trinity Episcopal Church|31.7601|-93.0878|episcopal|533 2nd Street|Natchitoches|LA|71457|(318) 352-3113|http://TrinityNatchLA.org/
 w190615200|Dickerson House of Prayer|31.7645|-93.0953|pentecostal|821 Jordan St|Natchitoches|LA
-w190631556|First Presbyterian Church|31.7523|-93.0831|presbyterian|114 Bienville St|Natchitoches|LA|71457
-w194559782|Westside Baptist Church|31.7345|-93.1131|baptist|6834 Highway 1|Natchitoches|LA
-w194828323|Natchitoches Church of the Nazarene|31.7509|-93.0799|nazarene|112 E 5th St|Natchitoches|LA|71457
+w190631556|First Presbyterian Church|31.7523|-93.0831|presbyterian|114 Bienville St|Natchitoches|LA|71457|(318) 352-3016|http://www.fpcnatchitoches.org/
+w194559782|Westside Baptist Church|31.7345|-93.1131|baptist|6834 Highway 1|Natchitoches|LA|71457|(318) 352-2383|http://www.westside.life/
+w194828323|Natchitoches Church of the Nazarene|31.7509|-93.0799|nazarene|112 E 5th St|Natchitoches|LA|71457|(318) 352-8609|http://www.nazarene.org/
 w196628444|Minor Basilica of the Immaculate Conception|31.7612|-93.0873|catholic|145 Church Street|Natchitoches|LA|71457|(318) 352-3422|http://www.minorbasilica.org
 w271970908|Robeline Pentecostal Church|31.6907|-93.3045|pentecostal||Robeline|LA
 w271970909|Robeline Pentecostal Church Activity Building|31.6910|-93.3043|pentecostal||Robeline|LA
-w272013424|Marthaville First Baptist|31.7386|-93.3925|baptist||Marthaville|LA
+w272013424|Marthaville First Baptist|31.7386|-93.3925|baptist|10649 LA-120|Marthaville|LA|71450|(318) 472-9551|https://the-first-baptist-church-of-marthaville.hub.biz/
 w272013490|Crossroads Baptist Church|31.7575|-93.3622|baptist||Marthaville|LA
-w411894443|Robeline First Baptist Church|31.6896|-93.3040|baptist|7739 Oak Street|Robeline|LA|71469
-w484247693|First Baptist Church|31.2515|-93.3403|baptist||Anacoco|LA
-w490032179|New Jerusalem Baptist Churc|31.5702|-93.4758|baptist||Many|LA
-w533178167|Ellen Burr Baptist Church|31.1545|-93.2783|baptist||Leesville|LA
-w533178168|Pleasant Hill Baptist CHurch|31.1548|-93.2734|baptist||Leesville|LA
-w533503351|Grace Bible Church|31.1216|-93.2707|nondenom||New Llano|LA
-w533508644|Christian Living Fellowship|31.0615|-93.2718|nondenom||New Llano|LA
-w544339994|Johnson Temple Church of God in Christ|31.1524|-93.2657|pentecostal||Leesville|LA
-w544340001|Family Worship Center|31.1456|-93.2573|||Leesville|LA
-w544344126|First United Pentacostal|31.1428|-93.2644|pentecostal||Leesville|LA
-w545324533|First Christian Church|31.1459|-93.2628|disciples||Leesville|LA
-w545348877|Main Post Chapel|31.0508|-93.2118|||Fort Polk|LA
-w594309379|Freedom Life Church|31.7534|-93.0549|nondenom|1530 Keyser Avenue|Natchitoches|LA|71457|||Su 10:30
-w594309576|Christian Worship Center|31.7296|-93.0377|nondenom||Natchitoches|LA
-w982248462|First Baptist Church|31.9722|-93.9961|baptist||Logansport|LA
+w411894443|Robeline First Baptist Church|31.6896|-93.3040|baptist|7739 Oak Street|Robeline|LA|71469|(318) 472-8593
+w484247693|First Baptist Church|31.2515|-93.3403|baptist|4813 Port Arthur Ave|Anacoco|LA|71403|(337) 238-1877|https://anacocofbc.org
+w490032179|New Jerusalem Baptist Churc|31.5702|-93.4758|baptist|780 M.L.K. JR Dr|Many|LA|71449|(318) 256-3473|http://www.newjeruselembapt.com
+w533178167|Ellen Burr Baptist Church|31.1545|-93.2783|baptist|1480 Pine Rd|Leesville|LA|71446|(337) 238-2669
+w533178168|Pleasant Hill Baptist CHurch|31.1548|-93.2734|baptist|1210 Mw Harrison St|Leesville|LA|71446|(337) 238-1779|http://www.phbcministries.org/
+w533503351|Grace Bible Church|31.1216|-93.2707|nondenom|1101 Boone St|New Llano|LA|71446|(337) 238-9148
+w533508644|Christian Living Fellowship|31.0615|-93.2718|nondenom|12955 Lake Charles Hwy|New Llano|LA|71446|(337) 537-2058|http://www.christianlivingfellowship.org/
+w544339994|Johnson Temple Church of God in Christ|31.1524|-93.2657|pentecostal|200 Nona St|Leesville|LA|71446|(337) 239-3845|http://www.netministries.org/see/churches/ch14818
+w544340001|Family Worship Center|31.1456|-93.2573||601 E Mechanic St|Leesville|LA|71446|(337) 239-6066|http://leesvillefwc.com/
+w544344126|First United Pentacostal|31.1428|-93.2644|pentecostal|101 Nolan Trace|Leesville|LA|71446|(337) 239-3223|http://www.leesvilleupc.net/
+w545324533|First Christian Church|31.1459|-93.2628|disciples|400 N 4th St|Leesville|LA|71446|(337) 239-3612|https://www.disciples.org/congregations/claiming-their-names
+w545348877|Main Post Chapel|31.0508|-93.2118|||Fort Polk|LA||(337) 531-2232|http://mainpostchapel3.placeweb.site
+w594309379|Freedom Life Church|31.7534|-93.0549|nondenom|1530 Keyser Avenue|Natchitoches|LA|71457|(318) 352-1210|http://www.freedomlifepeople.org/|Su 10:30
+w594309576|Christian Worship Center|31.7296|-93.0377|nondenom|1513 Highway 494|Natchitoches|LA|71457|(318) 352-4593|http://www.cwcnatchitoches.org
+w982248462|First Baptist Church|31.9722|-93.9961|baptist|1204 Dennis St|Logansport|LA|71049|(318) 697-4336

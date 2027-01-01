@@ -1,28 +1,51 @@
-n12950750412|West Park Baptist Church|31.4188|-103.5031|baptist|601 South Eddy Street|Pecos|TX
-n12950750413|Pecos Church of Christ|31.4206|-103.5076|churchofchrist|1321 West 4th Street|Pecos|TX|79772
+n12950750412|West Park Baptist Church|31.4188|-103.5031|baptist|601 South Eddy Street|Pecos|TX|79772|(432) 445-2126
+n12950750413|Pecos Church of Christ|31.4206|-103.5076|churchofchrist|1321 West 4th Street|Pecos|TX|79772|(432) 445-3093|http://www.churches-of-christ.net
 n12950750717|Victory Temple Church|31.4210|-103.4851||811 East 11th Street|Pecos|TX|79772
 n13781785161|Nuestra Señora de Gudadalupe|31.0241|-103.6548|catholic||Saragosa|TX|||https://parishesonline.com/organization/santa-rosa-church
 n356838898|Lutheran Church Missouri|31.4144|-103.5022|lutheran||Pecos|TX
 n356838923|Seventh Day Adventist Church|31.4010|-103.5074|adventist||Pecos|TX
-n356843700|Church of Christ|31.8565|-103.0909|churchofchrist||Kermit|TX
-n356843702|Church of God|31.8523|-103.1002|pentecostal||Kermit|TX
+n356843700|Church of Christ|31.8565|-103.0909|churchofchrist|Office & Pantry|Kermit|TX|79745|(432) 586-2185|http://www.church-of-christ.org/
+n356843702|Church of God|31.8523|-103.1002|pentecostal|436 S Olive St|Kermit|TX|79745|(432) 586-6803
 n356843704|Church of God in Christ|31.8536|-103.1060|pentecostal||Kermit|TX
-n356844057|Northside Baptist Church|31.8610|-103.0968|baptist||Kermit|TX
-r17616896|First United Methodist Church|31.8506|-103.0908|methodist|1751 Jeffee Drive|Kermit|TX|79745
-w1447730807|Community Church|31.8554|-103.0929|nondenom||Kermit|TX
-w1448050790|Saint Thomas Catholic Church|31.8487|-103.0917|catholic|838 Bellaire Street|Kermit|TX|79745|(432) 586-3531
+n356844057|Northside Baptist Church|31.8610|-103.0968|baptist|439 N Mulberry St|Kermit|TX|79745|(432) 586-3542|http://northsidebaptist.com/
+o103145587101911|Community Church of Christ|31.4232|-103.4813|churchofchrist|882 Martinez St|Pecos|TX|79772|(432) 445-5623|http://www.cofchrist.org
+o105197958482403|Fuente De Vida Casa De Pan|31.4233|-103.4910||698-600 S Walnut St|Pecos|TX|79772|(432) 448-5885
+o110353715386|St. Isidore Catholic Church|31.2413|-103.0649|catholic|Farabee St|Coyanosa|TX|79730
+o113043826630461|First Baptist Church|31.4230|-103.4979|baptist|423 S Hickory St|Pecos|TX|79772|(432) 445-4921|http://www.fbcpecos.com/
+o119876850189089|Pyote Community Church|31.5331|-103.1271|nondenom|108 Woodard St|Pyote|TX|79777|(432) 389-5000
+o14884377070493|United Pentecostal Church|31.8665|-103.0838|pentecostal|402 N E Ave|Kermit|TX|79745|(432) 586-2925|http://kermitchurch.com/
+o153404274153796|Abundant Life Church|31.4172|-103.4893||1201-1299 S Ash St|Pecos|TX|79772|(432) 445-5010|https://www.abundantlifechurch.us
+o164451384091298|Word Of Hope Church|31.4272|-103.4912||505 E 3rd St|Pecos|TX|79772|(432) 940-4950|http://visitpecos.com/pecos-chamber/category/church
+o172787540661238|First Baptist Church Wickett|31.5697|-103.0022|baptist|302 Alpine Ave|Wickett|TX|79788|(432) 943-5028|http://www.fbcmonahans.com
+o179736813321906|El Shaddai Apostolic Church|31.8551|-103.1034|pentecostal|1000 W Austin St|Kermit|TX|79745
+o205410246712374|Iglesia Bautista Nueva Vida|31.4248|-103.4976|baptist|301 W 3rd St|Pecos|TX|79772|||||es
+o216018312341413|Calvary Church of Pecos|31.4021|-103.5006||2201 S Plum St|Pecos|TX|79772|(432) 447-3739|http://www.calvarychurchofpecos.com/
+o217983869507428|Belvue Baptist Church|31.8444|-103.0852|baptist|1101 S Poplar St|Kermit|TX|79745|(432) 586-6238|https://texasbaptists.org
+o22302952823508|Grace Temple Baptist Church|31.8538|-103.1006|baptist|220 S Olive St|Kermit|TX|79745|(432) 586-2841
+o223456404746148|Freewill Baptist Church|31.8666|-103.0965|baptist|727 N Poplar St|Kermit|TX|79745|(432) 586-2933
+o227094440674417|First Baptist Church|31.8566|-103.0903|baptist|400 E Bryan St|Kermit|TX|79745|(432) 586-6601|http://www.fbckermit.com
+o240264358379827|Saragosa SDA Church|31.0236|-103.6605|adventist|101 Ester Rd|Balmorhea|TX|79780|(228) 365-3552|https://saragosatx.adventistchurch.org/
+o255361538871472|Pentecostal Church|31.4160|-103.4954|pentecostal||Pecos|TX
+o53681559739106|St. Joseph|31.8526|-103.1020||401 S Sycamore St|Kermit|TX|79745|(432) 586-3922
+o55140698613643|First Assembly of God|31.4026|-103.5044|pentecostal|2209 S Eddy St|Pecos|TX|79772|(432) 447-2587|http://www.pecosassemblyofgod.com/
+o75364666824509|Toyah Baptist Church|31.3136|-103.7911|baptist||Toyah|TX||(432) 445-2126
+o77399286235903|First Assembly of God Church|31.8600|-103.0943|pentecostal|318 N Poplar St|Kermit|TX|79745|(432) 586-2130|http://www.firstnlr.com
+o99395411065618|Asamblea Apostólica|31.8553|-103.1034||1000 W Austin St|Kermit|TX|79745|||||es
+r17616896|First United Methodist Church|31.8506|-103.0908|methodist|1751 Jeffee Drive|Kermit|TX|79745|(432) 586-0189
+w1447730807|Community Church|31.8554|-103.0929|nondenom|302 S Poplar St|Kermit|TX|79745|(432) 586-2142|http://heygotchurch.com
+w1448050790|Saint Thomas Catholic Church|31.8487|-103.0917|catholic|838 Bellaire Street|Kermit|TX|79745|(432) 586-3531|http://www.saintthomaschurch.org
 w1504284924|Historic Church|31.7569|-103.1551|||Wink|TX
-w844216658|North Temple Baptist Church|31.4318|-103.4945|baptist||Pecos|TX
-w844216660|First Presbyterian Church|31.4223|-103.5011|presbyterian||Pecos|TX
-w844216663|Saint James Baptist Church|31.4269|-103.4888|baptist||Pecos|TX
-w844216667|Santa Rosa de Lima Catholic Church|31.4262|-103.4892|catholic|620 East 4th Street|Pecos|TX|79772|(432) 445-2309
-w844216668|Saint Marks Episcopal Church|31.4218|-103.5003|episcopal||Pecos|TX
-w844216669|Saint Catherine of Siena Catholic Church|31.4145|-103.4974|catholic|1201 South Plum Street|Pecos|TX|79772|(432) 445-2309
+w844216658|North Temple Baptist Church|31.4318|-103.4945|baptist|300 N Walthall St|Pecos|TX|79772|(432) 445-2680
+w844216660|First Presbyterian Church|31.4223|-103.5011|presbyterian|401 S Plum St|Pecos|TX|79772|(432) 445-3693|http://www.pcusa.org
+w844216663|Saint James Baptist Church|31.4269|-103.4888|baptist|324 S Peach St|Pecos|TX|79772|(432) 530-9385
+w844216667|Santa Rosa de Lima Catholic Church|31.4262|-103.4892|catholic|620 East 4th Street|Pecos|TX|79772|(432) 445-2309|http://www.topix.com/album/detail/pecos-tx/9BIEJPIA1KM97M8C
+w844216668|Saint Marks Episcopal Church|31.4218|-103.5003|episcopal||Pecos|TX|79772|(432) 445-3812|http://stmarks-upland.org
+w844216669|Saint Catherine of Siena Catholic Church|31.4145|-103.4974|catholic|1201 South Plum Street|Pecos|TX|79772|(432) 445-2309|https://www.elpasodiocese.org
 w844216670|Mount Zion Church|31.4171|-103.4842|||Pecos|TX
-w844216674|House of Prayer Baptist Church|31.4162|-103.4937|baptist||Pecos|TX
-w844216677|First Christian Church|31.4230|-103.4969|disciples||Pecos|TX
-w844216678|First United Methodist Church|31.4245|-103.4975|methodist||Pecos|TX
+w844216674|House of Prayer Baptist Church|31.4162|-103.4937|baptist|1123 S Elm St|Pecos|TX|79772|(432) 445-2067
+w844216677|First Christian Church|31.4230|-103.4969|disciples|423 S Elm St|Pecos|TX|79772|(432) 307-3774|http://disciples.org/find-congregation
+w844216678|First United Methodist Church|31.4245|-103.4975|methodist|301 S Elm St|Pecos|TX|79772|(432) 447-9225|https://nmconfum.com
 w958727519|Mentone Community Church|31.7080|-103.6010|nondenom|401 North Pecos Street|Mentone|TX|79754
 w959883214|First United Methodist Church|31.7556|-103.1532|methodist|312 Northeast 3rd Street|Wink|TX|79789
-w959883215|First Baptist Church|31.7547|-103.1548|baptist|217 North Cross Avenue|Wink|TX|79789
-w959883216|Wink Church of Christ|31.7533|-103.1537|churchofchrist|100 North Monahans Drive|Wink|TX|79789
+w959883215|First Baptist Church|31.7547|-103.1548|baptist|217 North Cross Avenue|Wink|TX|79789|(432) 527-3831|http://www.pecosvalleyba.com/church.php
+w959883216|Wink Church of Christ|31.7533|-103.1537|churchofchrist|100 North Monahans Drive|Wink|TX|79789|(806) 663-9599|https://youtube.com/@davlizert

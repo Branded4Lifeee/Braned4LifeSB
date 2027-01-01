@@ -513,7 +513,7 @@
     {:else if view === 'mine' || view === 'settings'}
       <Mine {visit} part={view === 'settings' ? 'settings' : 'yours'} sub={view === 'settings' ? subKey : null} openSettings={(k) => openSub('settings', k)} {books} go={(p) => go(p, 'pick')} {incoming} {syncCode} openMemory={() => show('memory')} openPaths={() => openPath(null)} openPlans={() => openPlan(null)} openView={(v) => (v === 'studies' ? openSub('studies', null) : show(v))} />
     {:else if view === 'together'}
-      {#await import('./lib/Together.svelte') then { default: Together }}<Together read={() => show('read')} openPlan={(k) => openPlan(k)} openStudy={(id) => openSub('studies', id)} openMessages={() => show('messages')} openLive={(k) => openSub('live', k)} />{/await}
+      {#await import('./lib/Together.svelte') then { default: Together }}<Together read={() => show('read')} openPlan={(k) => openPlan(k)} openStudy={(id) => openSub('studies', id)} openMessages={() => show('messages')} openLive={(k) => openSub('live', k)} openChurches={() => openSub('riders', 'findchurch')} />{/await}
     {:else if view === 'live'}
       {#await import('./lib/live/Live.svelte') then { default: Live }}<Live page={subKey} {books} go={(p) => go(p, 'pick')} open={(k) => openSub('live', k)} back={() => show('together')} openMessages={(id) => { history.pushState(null, '', at(id ? `messages/${id}` : 'messages')); view = 'messages'; subKey = null; }} openAccount={() => openSub('settings', 'account')} />{/await}
     {:else if view === 'messages'}

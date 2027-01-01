@@ -1,18 +1,18 @@
 n11381913475|Mosaic Church|39.1854|-78.1650||134 North Loudoun Street|Winchester|VA|22601|(540) 300-1229|https://www.mosaicofwinchester.org/
-n13537401837|Cumberland Bible Church|39.6348|-78.7596|nondenom||Cumberland|MD||(301) 724-1102
-n13537401840|Cumberland Church of Christ|39.6335|-78.7554|churchofchrist||Cumberland|MD
-n356515044|Alpine United Methodist Church|39.6804|-78.1617|methodist||Hancock|WV
+n13537401837|Cumberland Bible Church|39.6348|-78.7596|nondenom|400 E 3rd St|Cumberland|MD|21502|(301) 724-1102
+n13537401840|Cumberland Church of Christ|39.6335|-78.7554|churchofchrist|221 Memorial Ave|Cumberland|MD|21502|(240) 522-0580|http://www.coccmd.org/
+n356515044|Alpine United Methodist Church|39.6804|-78.1617|methodist|5181 Pious Ridge Rd|Hancock|WV|25411
 n356515053|Ambrose Chapel|39.5287|-78.2314|||Berkeley Springs|WV
-n356515294|Beaver Run Church|39.3468|-78.8678|||Romney|WV
+n356515294|Beaver Run Church|39.3468|-78.8678||1774 Beaver Run Rd|Romney|WV|26710|(304) 289-3087
 n356515419|Bethel Church|39.1648|-78.9753|||Moorefield|WV
-n356515420|Kirby Bethel Baptist Church|39.1820|-78.7267|baptist||Romney|WV
+n356515420|Kirby Bethel Baptist Church|39.1820|-78.7267|baptist|8 Grassy Lick Rd|Romney|WV|26755|(304) 822-6060|http://www.bereabethelbaptist.com
 n356515427|Bethel Church|39.4981|-78.4964|||Paw Paw|WV
 n356515815|Cabin Run Church|39.4520|-78.8581|||Keyser|WV
 n356516391|Dennison Church|39.4970|-78.7256|||Fort Ashby|WV
 n356516485|Dry Run Church|39.3526|-78.9497|||Keyser|WV
 n356516729|Romney SDA Church|39.3111|-78.7302|adventist||Romney|WV
-n356516734|Fairview Church|39.4701|-78.9283|||Dawson|WV
-n356516750|Faith Tabernacle|39.4035|-78.0878|||Inwood|WV
+n356516734|Fairview Church|39.4701|-78.9283||3283 Waxler Rd|Dawson|WV|26726
+n356516750|Faith Tabernacle|39.4035|-78.0878|pentecostal|7937 Apple Harvest Dr|Inwood|WV|25420|(304) 229-8475|http://www.ag.org
 n356517409|Harness Run Church|39.2609|-78.9995|||Keyser|WV
 n356517417|Harpers Chapel|39.0114|-78.9513|||Moorefield|WV
 n356517605|Highland United Methodist Church|39.5398|-78.1989|methodist||Berkeley Springs|WV
@@ -29,29 +29,29 @@ n356518759|Mead Church|39.4694|-78.8929|||Dawson|WV
 n356519149|Mount Nebo Church|39.5593|-78.3547|||Little Orleans|WV
 n356519181|Mount Olive Church|39.1528|-78.7844|||Moorefield|WV
 n356519186|Mount Olive United Methodist Church|39.2870|-78.8972|methodist||Romney|WV
-n356519187|Mount Olive Church|39.3637|-78.1244|||Inwood|WV
+n356519187|Mount Olive Church|39.3637|-78.1244||920 Abiding Way|Inwood|WV|25420
 n356519188|Mount Olive Church|39.5434|-78.6926|||Spring Gap|WV
 n356519190|Mount Olive Church|39.2600|-78.4952|||Capon Bridge|WV
-n356519248|Mount Tabor Church|39.3318|-78.0539|||Bunker Hill|WV
+n356519248|Mount Tabor Church|39.3318|-78.0539|baptist|40 Ebony Way|Bunker Hill|WV|25413|(304) 229-0314
 n356519318|Mount Zion United Methodist Church|39.2479|-78.6725|methodist|Augusta-Ford Hill Road|Augusta|WV|26704
-n356519326|Mount Zion Church|39.4641|-78.8979|||Dawson|WV
-n356519335|Mountain Chapel|39.3976|-78.0981|||Inwood|WV
-n356519360|Mountain View Church|39.3320|-78.0147|||Inwood|WV
+n356519326|Mount Zion Church|39.4641|-78.8979||7700 Knobley Rd|Dawson|WV|26726|(304) 788-0128
+n356519335|Mountain Chapel|39.3976|-78.0981||7188 Apple Harvest Dr|Inwood|WV|25420
+n356519360|Mountain View Church|39.3320|-78.0147|mennonite|2345 Middleway Pike|Inwood|WV|25413|(304) 229-3505
 n356519627|Okonoko Church|39.5012|-78.5628|||Green Spring|WV
 n356519722|Otterdin Church|39.2109|-78.9270|||Moorefield|WV
 n356519807|Patterson Creek Church|39.4740|-78.8037|||Fort Ashby|WV
 n356520208|Pleasant Grove Church|39.3118|-78.3781|||Lake Holiday|WV
 n356521159|Saint Johns Church|39.3687|-78.0297|||Inwood|WV
 n356521183|Saint Lukes Church|39.2193|-78.8528|||Romney|WV
-n356521299|Sandy Ridge Church|39.3398|-78.4606|||Capon Bridge|WV
-n356521743|Snyders Church|39.6052|-78.0737|||Martinsburg|WV
+n356521299|Sandy Ridge Church|39.3398|-78.4606||5329 Cold Stream Rd|Capon Bridge|WV|26711
+n356521743|Snyders Church|39.6052|-78.0737||10980 Martinsburg Rd|Martinsburg|WV|25427|(304) 258-3930
 n356521792|Sperry Run Church|39.0934|-78.6995|||Wardensville|WV
 n356521797|Spring Gap Church|39.4368|-78.5097|||Paw Paw|WV
 n356522100|Tear Coat Church|39.2976|-78.6017|||Romney|WV
-n356522256|Union Chapel United Methodist Church|39.4907|-78.2967|methodist||Berkeley Springs|WV
-n356522654|Wesley United Methodist Church|39.6268|-78.1922|methodist||Berkeley Springs|WV
-n356522851|Willow Dale Chapel|39.3840|-78.9700|||Keyser|WV
-n356523074|Zoar Baptist Church|39.2494|-78.6714|baptist|Augusta-Ford Hill Road|Augusta|WV|26704
+n356522256|Union Chapel United Methodist Church|39.4907|-78.2967|methodist|10123 Valley Rd|Berkeley Springs|WV|25411|(304) 258-2107|https://umcunionchapel.org/
+n356522654|Wesley United Methodist Church|39.6268|-78.1922|methodist|165 Pious Ridge Rd|Berkeley Springs|WV|25411||http://www.umcshortgap.com
+n356522851|Willow Dale Chapel|39.3840|-78.9700||14723 Knobley Rd|Keyser|WV|26726
+n356523074|Zoar Baptist Church|39.2494|-78.6714|baptist|Augusta-Ford Hill Road|Augusta|WV|26704|(304) 851-2900|http://zoarwv.com/
 n356523137|Asbury Church|39.1143|-78.8247|||Moorefield|WV
 n356523153|Baker Church|39.0469|-78.7669|||Moorefield|WV
 n356523412|Cave Valley Presbyterian Church|39.0868|-78.6883|presbyterian||Wardensville|WV
@@ -61,26 +61,26 @@ n356523581|Evergreen Church|39.0871|-78.8707|||Moorefield|WV
 n356523994|Marvin Chapel|39.0847|-78.5379|||Wardensville|WV
 n356524087|Mount Moriah Church|39.0139|-78.7426|||Moorefield|WV
 n356524293|Pine Grove Church|39.0515|-78.8120|||Moorefield|WV
-n356524413|Shiloh Church|39.1965|-78.4400|||Shawneeland|WV
+n356524413|Shiloh Church|39.1965|-78.4400||124 Back Creek Rd|Shawneeland|WV|26808
 n356524523|Union Church|39.2079|-78.5958|||Romney|WV
 n356526415|Union Church|39.2983|-78.6160|nondenom|Northwestern Turnpike|Augusta|WV|26704
 n356526458|Fort Run Church|39.0661|-78.9212|||Moorefield|WV
-n356527505|Church of the Nazarene|39.6378|-78.2176|nazarene||Berkeley Springs|WV
+n356527505|Church of the Nazarene|39.6378|-78.2176|nazarene|58 Truman St|Berkeley Springs|WV|25411|(304) 258-4412
 n356527508|First United Brethren Church|39.6670|-78.0828|mennonite||Hancock|WV
-n356527513|Trinity-Asbury Church|39.6279|-78.2280|methodist||Berkeley Springs|WV|||||w
+n356527513|Trinity-Asbury Church|39.6279|-78.2280|methodist|108 Wilkes St|Berkeley Springs|WV|25411|(304) 258-1033|||w
 n356527547|New Hope Presbyterian Church|39.5984|-78.1764|presbyterian||Berkeley Springs|WV
 n356527567|Trinity United Methodist Church|39.6311|-78.2214|methodist||Berkeley Springs|WV
-n356527569|Wesleyan Chapel Church|39.6346|-78.2189|methodist||Berkeley Springs|WV
-n356534373|Calvary United Methodist Church|39.4368|-78.9809|methodist||Keyser|WV
-n356534375|Church of God|39.4429|-78.9825|pentecostal||Keyser|WV
-n356534382|Emmanuel Episcopal Church|39.4362|-78.9819|episcopal||Keyser|WV
-n356534383|First Baptist Church|39.4409|-78.9795|baptist||Keyser|WV
-n356534386|First United Methodist Church|39.4398|-78.9761|methodist||Keyser|WV
-n356534399|Grace United Methodist Church|39.4398|-78.9781|methodist||Keyser|WV
-n356534401|Keyser Church of the Brethren|39.4374|-78.9784|mennonite||Keyser|WV
-n356534407|Keyser Presbyterian Church|39.4365|-78.9822|presbyterian||Keyser|WV
-n356534423|Trinity Lutheran Church|39.4406|-78.9753|lutheran||Keyser|WV
-n356534424|Wiley Ford Church of the Brethren|39.6190|-78.7756|mennonite||Wiley Ford|WV
+n356527569|Wesleyan Chapel Church|39.6346|-78.2189|methodist|76 Vernon St|Berkeley Springs|WV|25411|(717) 404-9173
+n356534373|Calvary United Methodist Church|39.4368|-78.9809|methodist|233 S Mineral St|Keyser|WV|26726|(304) 788-1595|http://umc.org/
+n356534375|Church of God|39.4429|-78.9825|pentecostal|277 W Piedmont St|Keyser|WV|26726|(304) 257-3776
+n356534382|Emmanuel Episcopal Church|39.4362|-78.9819|episcopal|301 S Mineral St|Keyser|WV|26726|(304) 788-4475|http://emmanuel-sa.org/
+n356534383|First Baptist Church|39.4409|-78.9795|baptist|25 Spring St|Keyser|WV|26726|(304) 788-2069|http://firstbaptistkeyser.com/
+n356534386|First United Methodist Church|39.4398|-78.9761|methodist|32 N Davis St|Keyser|WV|26726|(304) 788-2522
+n356534399|Grace United Methodist Church|39.4398|-78.9781|methodist|30 S Mineral St|Keyser|WV|26726|(304) 788-2561|http://www.graceumckeyser.org/
+n356534401|Keyser Church of the Brethren|39.4374|-78.9784|mennonite|152 S Main St|Keyser|WV|26726|(304) 788-3169|https://www.brethren.org/410-gone
+n356534407|Keyser Presbyterian Church|39.4365|-78.9822|presbyterian|300 S Mineral St|Keyser|WV|26726|(304) 788-2142|http://www.keyserchurch.com/
+n356534423|Trinity Lutheran Church|39.4406|-78.9753|lutheran|76 N Davis St #2|Keyser|WV|26726|(304) 788-3200|http://www.lutheranmountaineer.org
+n356534424|Wiley Ford Church of the Brethren|39.6190|-78.7756|mennonite|22 Springfield St|Wiley Ford|WV|26767|(301) 707-1221|http://www.brethren.org/church/46300-Wiley-Ford.html
 n356535054|Old Fields Church|39.1337|-78.9542|||Moorefield|WV
 n356535058|Tannery Presbyterian Church|39.0501|-78.9559|presbyterian||Moorefield|WV
 n356535061|Zion Lutheran Church|39.0743|-78.7297|lutheran||Wardensville|WV
@@ -90,84 +90,84 @@ n356535072|Capon Chapel Church of the Brethren|39.4518|-78.5406|mennonite||Green
 n356535074|Central United Methodist Church|39.2793|-78.5106|methodist||Capon Bridge|WV
 n356535088|Mount Bethel Presbyterian Church|39.4019|-78.6537|presbyterian|Jersey Mountain Road|Three Churches|WV
 n356535089|Branch Mountain United Methodist Church|39.3980|-78.6553|methodist|Jersey Mountain Road|Three Churches|WV
-n356535092|North River Mills United Methodist Church|39.3362|-78.5020|methodist||Capon Bridge|WV
-n356535101|Romney Christian Church|39.3443|-78.7594||132 North Charlevoix Place|Romney|WV|26757|(304) 822-7540
-n356535102|Romney Church of the Nazarene|39.3465|-78.7589|nazarene|339 Elk Place|Romney|WV|26757|(304) 822-5412
-n356535110|Slanesville Presbyterian Church|39.3748|-78.5236|presbyterian||Capon Bridge|WV
-n356535279|Arden United Methodist Church|39.4195|-78.0404|methodist||Martinsburg|WV
+n356535092|North River Mills United Methodist Church|39.3362|-78.5020|methodist|8152 Cold Stream Rd|Capon Bridge|WV|26711|(304) 856-2483|http://stevebailes.org/blogs/home/cbumethodist/nrivermillsumeth/
+n356535101|Romney Christian Church|39.3443|-78.7594|pentecostal|132 North Charlevoix Place|Romney|WV|26757|(304) 822-7540
+n356535102|Romney Church of the Nazarene|39.3465|-78.7589|nazarene|339 Elk Place|Romney|WV|26757|(304) 822-5412|http://www.nazarene.org
+n356535110|Slanesville Presbyterian Church|39.3748|-78.5236|presbyterian||Capon Bridge|WV|26704|(304) 822-0742
+n356535279|Arden United Methodist Church|39.4195|-78.0404|methodist|4464 Arden Nollville Rd|Martinsburg|WV|25403|(304) 267-6165|http://www.ardenumc.com/
 n356535286|Calvary United Brethren Church|39.4912|-78.0758|mennonite||Martinsburg|WV
-n356535302|Ganotown Methodist Church|39.4059|-78.1356|methodist||Martinsburg|WV
+n356535302|Ganotown Methodist Church|39.4059|-78.1356|methodist||Martinsburg|WV||(304) 229-2351
 n356535320|Johnsontown United Brethren Bible Church|39.5776|-78.0375|mennonite||Hedgesville|WV
 n356535322|Jones Springs Methodist Church|39.4923|-78.0950|methodist||Martinsburg|WV
-n356535560|Bunker Hill Presbyterian Church|39.3334|-78.0542|presbyterian||Bunker Hill|WV
-n356535563|First Baptist Church|39.3582|-78.0407|baptist||Inwood|WV
+n356535560|Bunker Hill Presbyterian Church|39.3334|-78.0542|presbyterian|9802 Winchester Ave|Bunker Hill|WV|25413|(304) 229-9358|https://www.bunkerhillpreswv.org
+n356535563|First Baptist Church|39.3582|-78.0407|baptist||Inwood|WV||(304) 229-3690|http://www.firstbaptistinwood.org/
 n356560208|Bethel Church|39.2646|-78.3781|||Gore|VA
 n356560652|Carpers Valley Church|39.1273|-78.1056|||Winchester|VA
 n356560702|Cedar Creek Church|39.0871|-78.3217|||Stephens City|VA
-n356560826|Chestnut Grove Church|39.3304|-78.2302|||Winchester|VA
+n356560826|Chestnut Grove Church|39.3304|-78.2302||140 Light Rd|Winchester|VA|22603
 n356561452|Epworth Chapel|39.0654|-78.2761|||Stephens City|VA
 n356561518|Fairview Church|39.2559|-78.2214|||Winchester|VA
 n356561612|Files Chapel|39.3783|-78.2514|||Reynolds Store|VA
 n356561784|Fremont Church|39.2084|-78.3081|||Shawneeland|VA
-n356561833|Galilee Church|39.2637|-78.1342|||Stephenson|VA
-n356562351|Hites Chapel|39.0723|-78.3222|||Stephens City|VA
+n356561833|Galilee Church|39.2637|-78.1342||1831 Welltown Rd|Stephenson|VA|22624|(540) 665-0816|https://www.galileechristianchurch.org/
+n356562351|Hites Chapel|39.0723|-78.3222|methodist|150 Chapel Rd|Stephens City|VA|22645|(540) 869-5002|http://www.hites.org/
 n356562419|Home Mission Tabernacle|39.2462|-78.2017|||Winchester|VA
 n356562461|Howard Chapel|39.3586|-78.2171|||Reynolds Store|VA
 n356562964|Little Chapel|39.0920|-78.0230|||Boyce|VA
-n356562986|Little Mountain Church|39.2727|-78.1890|||Winchester|VA
-n356563545|Mount Hebron Church|39.3435|-78.3058|||Reynolds Store|VA
-n356563651|Mount Olive Church|39.2266|-78.2867|||Winchester|VA
+n356562986|Little Mountain Church|39.2727|-78.1890||259 Littlemountain Church Rd|Winchester|VA|22603|(540) 667-0709
+n356563545|Mount Hebron Church|39.3435|-78.3058||7720 N Frederick Pike|Reynolds Store|VA|22625
+n356563651|Mount Olive Church|39.2266|-78.2867|methodist|303 Mt Olive Rd|Winchester|VA|22602|(540) 877-3424
 n356563726|Mount Sinai Church|39.2270|-78.0778|||Stephenson|VA
-n356564240|Old Bethel Church|39.2352|-78.2248|||Winchester|VA
-n356564245|Old Chapel|39.1074|-78.0142|||Berryville|VA
-n356564272|Old Stone Church|39.3013|-78.1678|||Winchester|VA
-n356564556|Pine Grove United Methodist Church|39.3511|-78.1859|methodist||Winchester|VA
-n356564964|Redbud Church|39.1920|-78.1019|||Winchester|VA
-n356564998|Refuge Church|39.0234|-78.1989|||Stephens City|VA
-n356565058|Ridings Chapel|39.0272|-78.2205|||Stephens City|VA
-n356565323|Sacred Heart Monastery|39.0959|-78.1381|catholic||Winchester|VA|||https://www.arlingtondiocese.org/san-damiano-retreat-center/
-n356565447|Saint Johns Church|39.1531|-78.3656|||Shawneeland|VA
+n356564240|Old Bethel Church|39.2352|-78.2248|methodist|560 Old Bethel Church Rd|Winchester|VA|22603|(540) 662-6061|http://www.umc.org
+n356564245|Old Chapel|39.1074|-78.0142|episcopal|3605 Bishop Meade Rd #4966|Berryville|VA|22620||http://en.wikipedia.org/wiki/index.html
+n356564272|Old Stone Church|39.3013|-78.1678|||Winchester|VA|22603||http://en.wikipedia.org/wiki/index.html
+n356564556|Pine Grove United Methodist Church|39.3511|-78.1859|methodist||Winchester|VA|||http://www.winchesterdistrictumc.org/
+n356564964|Redbud Church|39.1920|-78.1019||1551 Redbud Rd|Winchester|VA|22603
+n356564998|Refuge Church|39.0234|-78.1989||717 Refuge Church Rd|Stephens City|VA|22655|(540) 869-3889|http://www.umc.org
+n356565058|Ridings Chapel|39.0272|-78.2205||1635 Salem Church Rd|Stephens City|VA|22655|(540) 868-1657|http://ridingschapel.placeweb.site/
+n356565323|Sacred Heart Monastery|39.0959|-78.1381|catholic|125 Old Kitchen Rd|Winchester|VA|22663|(540) 868-9220|https://www.arlingtondiocese.org/san-damiano-retreat-center/
+n356565447|Saint Johns Church|39.1531|-78.3656|lutheran|3623 Back Mountain Rd|Shawneeland|VA|22602|(540) 877-9407|http://www.stjohnslutheranwinchester.org/
 n356565671|Salem Church|39.4279|-78.2903|||Reynolds Store|VA
 n356566008|Shiloh Church|39.0251|-78.3642|||Strasburg|VA
 n356566319|Stones Chapel|39.2269|-78.0104|||Summit Point|VA
 n356566580|Timber Ridge Church|39.3790|-78.3070|||Reynolds Store|VA
 n356566582|Timber Ridge Church|39.4223|-78.2931|||Reynolds Store|VA
-n356567126|Walnut Springs Church|39.0274|-78.3337|||Strasburg|VA
-n356567279|Wesley Church|39.2748|-78.1138|||Stephenson|VA
+n356567126|Walnut Springs Church|39.0274|-78.3337||1905 Oranda Rd|Strasburg|VA|22657|(540) 465-4693|https://www.disciples.org/congregations/claiming-their-names
+n356567279|Wesley Church|39.2748|-78.1138||224 Brown Ln|Stephenson|VA|22624
 n356573415|Mount Carmel Church|39.0072|-78.4239|||Strasburg|VA
 n356573631|Mountain View Church|39.1143|-78.4089|||Winchester|VA
-n356574551|Saint Stephens Church|39.0159|-78.4133|||Strasburg|VA
-n356590908|Reliance United Methodist Church|39.0033|-78.2457|methodist||Middletown|VA
-n356591019|Shenandoah Farms Baptist Church|39.0053|-78.0504|baptist||Shenandoah Farms|VA
+n356574551|Saint Stephens Church|39.0159|-78.4133|lutheran|15737 Back Rd|Strasburg|VA|22657|(540) 465-5460|https://www.northmountainlutheranparish.org
+n356590908|Reliance United Methodist Church|39.0033|-78.2457|methodist|1531 Reliance Rd|Middletown|VA|22649|(540) 869-3438|http://reliance-va.askyp.com
+n356591019|Shenandoah Farms Baptist Church|39.0053|-78.0504|baptist|5852 Howellsville Rd|Shenandoah Farms|VA|22630|(540) 837-2295|http://www.shenandoahfarmsbaptistchurch.org/
 n356592652|Ebenezer Primitive Baptist Church|39.0610|-78.1012|baptist||Boyce|VA
 n356592686|Mount Olive Baptist Church|39.0607|-78.1011|baptist||Boyce|VA
-n356592730|Zion Baptist Church|39.0901|-78.0625|baptist||Boyce|VA
-n356604859|Shockeysville United Methodist Church|39.3868|-78.2428|methodist||Reynolds Store|VA
-n356604911|Rest United Methodist Church|39.2909|-78.0828|methodist||Brucetown|VA
-n356604912|Brucetown United Methodist Church|39.2524|-78.0598|methodist||Brucetown|VA
+n356592730|Zion Baptist Church|39.0901|-78.0625|baptist|33 S Greenway Ave|Boyce|VA|22620|(540) 837-1562
+n356604859|Shockeysville United Methodist Church|39.3868|-78.2428|methodist|139 Holiday Rd|Reynolds Store|VA|22603|(540) 667-0709
+n356604911|Rest United Methodist Church|39.2909|-78.0828|methodist|4713 Martinsburg Pike|Brucetown|VA|22624|(540) 256-8974|http://www.umdata.org/ChurchProfile.aspx
+n356604912|Brucetown United Methodist Church|39.2524|-78.0598|methodist|2161 Brucetown Rd|Brucetown|VA|22624|(540) 667-5275|http://www.brucetownumc.net/
 n356604913|Clearbrook Presbyterian Church|39.2562|-78.0961|presbyterian||Stephenson|VA
-n356604914|Welltown United Methodist Church|39.2534|-78.1331|methodist||Stephenson|VA
-n356604965|Emmanuel Independent Baptist Church|39.1956|-78.2297|baptist||Winchester|VA
+n356604914|Welltown United Methodist Church|39.2534|-78.1331|methodist|1444 Welltown Rd|Stephenson|VA|22624|(540) 665-0433|http://www.welltownumc.org/
+n356604965|Emmanuel Independent Baptist Church|39.1956|-78.2297|baptist|2774 Northwestern Pike|Winchester|VA|22603|(540) 667-8924|http://ebcwinchester.com/
 n356604966|Hayfield Assembly of God Church|39.2354|-78.2922|pentecostal||Gore|VA
 n356605000|Round Hill Presbyterian Church|39.1901|-78.2397|presbyterian||Winchester|VA
-n356605028|Second Opequon Presbyterian Church|39.1579|-78.2472|presbyterian||Winchester|VA
-n356605058|Bethel Evangelical Lutheran Church|39.2198|-78.1961|lutheran||Winchester|VA
+n356605028|Second Opequon Presbyterian Church|39.1579|-78.2472|presbyterian|107 Miller Rd|Winchester|VA|22602|(540) 662-2112
+n356605058|Bethel Evangelical Lutheran Church|39.2198|-78.1961|lutheran|2077 N Frederick Pike|Winchester|VA|22603|(540) 662-3245|http://bethelwinchester.com/
 n356605142|House of Jacob|39.1951|-78.1039|||Winchester|VA
-n357275530|Antioch Church|39.8173|-78.1172|||Hancock|PA
-n357276444|Bedford Chapel|39.8254|-78.2097|||Hancock|PA
-n357276910|Bethel Church|39.7854|-78.1820|||Hancock|PA
-n357276915|Bethel Church|39.7993|-78.3653|||Hancock|PA
-n357276928|Bethel Church|39.8179|-78.4786|||Rainsburg|PA
+n357275530|Antioch Church|39.8173|-78.1172||7902 Timber Ridge Rd|Hancock|PA|17212|(717) 573-4238
+n357276444|Bedford Chapel|39.8254|-78.2097||186 Haven Ln|Hancock|PA|17267
+n357276910|Bethel Church|39.7854|-78.1820|nondenom|788 Bethel Church Rd|Hancock|PA|17267|(717) 372-1100|http://bethelcommunity.church/
+n357276915|Bethel Church|39.7993|-78.3653||1355 Big Creek Rd|Hancock|PA|15535|(814) 784-3595
+n357276928|Bethel Church|39.8179|-78.4786|pentecostal|3362 Ragged Mountain Rd|Rainsburg|PA|15535|(814) 784-3181
 n357277174|Bethlehem Church|39.9698|-78.0072|||McConnellsburg|PA
-n357277556|Black Oak Ridge Church|39.7462|-78.2383|||Hancock|PA
-n357277584|Black Valley Church|39.9373|-78.4270|||Clearville|PA
-n357278877|Buck Valley Church|39.7484|-78.2889|||Hancock|PA
+n357277556|Black Oak Ridge Church|39.7462|-78.2383||2244 Stoneybreak Rd|Hancock|PA|17267|(443) 975-1498
+n357277584|Black Valley Church|39.9373|-78.4270||1435 Horseman Branch Rd|Clearville|PA|15537
+n357278877|Buck Valley Church|39.7484|-78.2889||2281 Harmonia Rd|Hancock|PA|17267|(717) 294-3940|https://give.tithe.ly/
 n357282678|Damascus Church|39.7615|-78.1039|||Hancock|PA
-n357284232|Ebenezer Church|39.9259|-78.1396|||Breezewood|PA
+n357284232|Ebenezer Church|39.9259|-78.1396||226 Ebenezer Church Rd|Breezewood|PA|17238|(717) 987-3424
 n357286333|Frame Church|39.9045|-78.4300|||Clearville|PA
-n357286602|Friends Cove Church|39.9269|-78.4915|||Rainsburg|PA
+n357286602|Friends Cove Church|39.9269|-78.4915|ucc|944 Diehl Rd|Rainsburg|PA|15522|(814) 847-2593|http://ucc.org/
 n357287911|Grace Church|39.8776|-78.4245|||Clearville|PA
-n357294676|Laurel Ridge Church|39.8281|-78.0667|||Hancock|PA
+n357294676|Laurel Ridge Church|39.8281|-78.0667||3453 Laurel Ridge Rd|Hancock|PA|17212||http://laurelridgechurch.com/
 n357294762|Lebanon Church|39.7523|-78.4386|||Flintstone|PA
 n357295259|Little Cove Church|39.7445|-78.0325|||Hancock|PA
 n357295868|Lybarger Church|39.8952|-78.6736|||Hyndman|PA
@@ -177,31 +177,31 @@ n357300731|Mount Zion Church|39.7973|-78.4522|||Rainsburg|PA
 n357302532|Oakdale Church|39.7362|-78.5933|||Flintstone|PA
 n357302595|Oakley Church|39.8187|-78.1464|||Hancock|PA
 n357304094|Pine Grove Church|39.8179|-78.3861|||Clearville|PA
-n357304497|Pleasant Ridge Church|39.8848|-78.1200|||McConnellsburg|PA
-n357304504|Pleasant Union Church|39.8712|-78.3695|||Clearville|PA
+n357304497|Pleasant Ridge Church|39.8848|-78.1200||2507 Pleasant Ridge Rd|McConnellsburg|PA|17238|(717) 573-4193|https://www.brethren.org
+n357304504|Pleasant Union Church|39.8712|-78.3695||259 Pleasant Union Church Rd|Clearville|PA|15535|(814) 784-3232|http://www.realtor.com/.../584-Pleasant-Union-Church-Rd_Clearville_PA...41511
 n357305221|Prosperity Church|39.7599|-78.5208|||Flintstone|PA
 n357305634|Rehobeth Church|39.7506|-78.1223|||Hancock|PA
 n357306129|Rock Hill Church|39.8979|-78.0281|||McConnellsburg|PA
 n357309751|Saint Michaels Church|39.8868|-78.9895|||Berlin|PA
 n357310110|Saint Pauls Church|39.8498|-78.0522|||McConnellsburg|PA
 n357312471|Shreves Chapel|39.8506|-78.3442|||Clearville|PA
-n357312643|Sideling Hill Church|39.9498|-78.1283|||Breezewood|PA
+n357312643|Sideling Hill Church|39.9498|-78.1283|||Breezewood|PA|17228|(717) 485-5802|https://www.opendi.us/needmore-pa/2182240.html
 n357312662|Siloam Church|39.9643|-78.0742|||McConnellsburg|PA
 n357316561|Tonoloway Church|39.7293|-78.1681|||Hancock|PA
-n357316662|Trans Run Church|39.9564|-78.4980|||Bedford|PA
-n357317955|Union Church|39.8809|-78.0186|||McConnellsburg|PA
-n357319587|Wesley Chapel|39.9512|-78.2878|||Everett|PA
+n357316662|Trans Run Church|39.9564|-78.4980|methodist|454 Egolf Rd|Bedford|PA|15522|(814) 803-0294
+n357317955|Union Church|39.8809|-78.0186||17591 Great Cove Rd|McConnellsburg|PA|17233
+n357319587|Wesley Chapel|39.9512|-78.2878||1299 E Mattie Rd|Everett|PA|15533|(814) 735-3921
 n357321179|Zion Church|39.8526|-78.4197|||Clearville|PA
 n357336869|Wards Church|39.8531|-78.3378|||Clearville|PA
-n358238360|Centenary United Methodist Church|39.7218|-78.7058|methodist|14501 Bedford Road Northeast|Cumberland|MD
-n358238498|Dawson United Methodist Church|39.4843|-78.9436|methodist||Dawson|MD
+n358238360|Centenary United Methodist Church|39.7218|-78.7058|methodist|14501 Bedford Road Northeast|Cumberland|MD|21502|(301) 722-0383
+n358238498|Dawson United Methodist Church|39.4843|-78.9436|methodist|22515 McMullen Hwy SW|Dawson|MD|21557|(301) 786-4652|https://www.bwcumc.org/arena-group/21264/dawson-rawlings
 n358239245|Long Ridge Church|39.6723|-78.2758|||Berkeley Springs|MD
 n358239466|Mount Collier Church|39.6431|-78.6667|||Cumberland|MD
 n358239471|Mount Fairview Church|39.6459|-78.6839|||Cumberland|MD
-n358239478|Mount Hermon Church|39.6348|-78.7186|||Cumberland|MD
+n358239478|Mount Hermon Church|39.6348|-78.7186||13200 Williams Rd SE|Cumberland|MD|21502|(301) 777-7760|http://umc.org
 n358239508|Mount Olive Church|39.5854|-78.5900|||Cumberland|MD
-n358239513|Mount Olivet Presbyterian Church|39.6987|-78.2655|presbyterian||Hancock|MD
-n358239534|Mount Pleasant United Methodist Church|39.6850|-78.6994|methodist||Pleasant Grove|MD
+n358239513|Mount Olivet Presbyterian Church|39.6987|-78.2655|presbyterian||Hancock|MD||(301) 678-6038|https://www.yellowpages.com/hancock-md/mip/mt-olivet-prsbytrn-church-873615
+n358239534|Mount Pleasant United Methodist Church|39.6850|-78.6994|methodist|11509 Old Mt Pleasant Rd NE|Pleasant Grove|MD|21502
 n358239543|Mount Tabor United Methodist Church|39.5682|-78.7066|methodist||Spring Gap|MD
 n358239736|Old Mount Tabor Church|39.5684|-78.7020|||Spring Gap|MD
 n358239748|Olivers Grove Church|39.5856|-78.6658|||Cumberland|MD
@@ -209,159 +209,465 @@ n358239761|Orchard Ridge Methodist Church|39.6856|-78.0839|methodist||Hancock|MD
 n358239791|Paradise Church|39.6315|-78.5647|||Cumberland|MD
 n358239929|Pleasant Grove United Methodist Church|39.6793|-78.6792|methodist||Pleasant Grove|MD
 n358240119|Rush Baptist Church|39.6593|-78.6211|baptist||Cumberland|MD
-n358240729|Vale Summit United Methodist Church|39.6201|-78.9009|methodist||Vale Summit|MD
-n358240916|Zion United Methodist Church|39.6915|-78.7284|methodist||Bowmans Addition|MD
-n358252170|Barrelville Presbyterian Church|39.7018|-78.8428|presbyterian||Barrelville|MD
-n358252180|Centre Street United Methodist Church|39.6556|-78.7648|methodist||Cumberland|MD
+n358240729|Vale Summit United Methodist Church|39.6201|-78.9009|methodist|12629 Vale Summit Rd SW|Vale Summit|MD|21532|(301) 689-8822
+n358240916|Zion United Methodist Church|39.6915|-78.7284|methodist|12201 Bedford Rd NE|Bowmans Addition|MD|21502|(301) 722-6831|http://umc.org
+n358252170|Barrelville Presbyterian Church|39.7018|-78.8428|presbyterian|13110 Barrelville Rd NW #47|Barrelville|MD|21545|(301) 724-9095
+n358252180|Centre Street United Methodist Church|39.6556|-78.7648|methodist|217 N Centre St|Cumberland|MD|21502|(301) 722-5370
 n358252196|Dickerson African Methodist Episcopal Church|39.6598|-78.9335|methodist||Frostburg|MD
-n358252208|Eckhart United Methodist Church|39.6520|-78.9009|methodist||Eckhart Mines|MD
-n358252227|First Congregational Church|39.6518|-78.9273|ucc||Frostburg|MD
-n358252232|First Presbyterian Church of Frostburg|39.6568|-78.9293|presbyterian||Frostburg|MD
-n358252238|Frostburg Church of the Brethren|39.6554|-78.9294|mennonite||Frostburg|MD
-n358252240|Frostburg Church of the Nazarene|39.6527|-78.9273|nazarene||Frostburg|MD
-n358252259|Frostburg Seventh Day Adventist Church|39.6573|-78.9350|adventist||Frostburg|MD
-n358252287|Living Stone Church of the Brethren|39.6370|-78.7647|mennonite||Cumberland|MD
-n358252314|Saint Johns Episcopal Church|39.6557|-78.9299|episcopal||Frostburg|MD
+n358252208|Eckhart United Methodist Church|39.6520|-78.9009|methodist||Eckhart Mines|MD|21532
+n358252227|First Congregational Church|39.6518|-78.9273|ucc|103 Bowery St|Frostburg|MD|21532|(301) 689-8906
+n358252232|First Presbyterian Church of Frostburg|39.6568|-78.9293|presbyterian|33 S Broadway|Frostburg|MD|21532|(301) 689-3538|http://www.frostburgpresby.org
+n358252238|Frostburg Church of the Brethren|39.6554|-78.9294|mennonite|1 Beall St|Frostburg|MD|21532|(301) 689-2424|http://www.brethren.org/church/46085-frostburg.html
+n358252240|Frostburg Church of the Nazarene|39.6527|-78.9273|nazarene|150 Center St|Frostburg|MD|21532|(301) 689-5146|http://www.nazarene.org
+n358252259|Frostburg Seventh Day Adventist Church|39.6573|-78.9350|adventist|82 W College Ave|Frostburg|MD|21532|(301) 689-8894|http://www.frostburgsda.org/
+n358252287|Living Stone Church of the Brethren|39.6370|-78.7647|mennonite|114 N Cedar St|Cumberland|MD|21502|(301) 777-0344
+n358252314|Saint Johns Episcopal Church|39.6557|-78.9299|episcopal|52 S Broadway|Frostburg|MD|21532|(301) 689-6634|http://www.stjohnsfrostburg.org/
 n358252317|Saint Marks United Church of Christ|39.6509|-78.7567|ucc||Cumberland|MD
-n358252347|Shaft United Methodist Church|39.6270|-78.9414|methodist||Shaft|MD
-n358252410|Ebenezer Baptist Church|39.6535|-78.7685|baptist||Cumberland|MD
-n358252416|First Christian Church|39.6570|-78.7608|disciples||Cumberland|MD
-n358252417|First Church of Christ Scientist|39.6506|-78.7660|||Cumberland|MD
+n358252347|Shaft United Methodist Church|39.6270|-78.9414|methodist|19304 Shaft Rd SW|Shaft|MD|21532|(301) 689-2158
+n358252410|Ebenezer Baptist Church|39.6535|-78.7685|baptist||Cumberland|MD||(240) 362-7072|http://ebenezerbaptistchurch.net
+n358252416|First Christian Church|39.6570|-78.7608|disciples|312 Bedford St|Cumberland|MD|21502|(301) 777-3909|http://www.cumberlanddisciples.org
+n358252417|First Church of Christ Scientist|39.6506|-78.7660|presbyterian|11 Washington St|Cumberland|MD|21502|(301) 777-3700|http://www.fpc-cumberland.org/
 n358252441|McKendree Church|39.6493|-78.7692|||Cumberland|MD
 n358252450|Pentecost Church|39.6551|-78.7706|pentecostal||Cumberland|MD
 n358252454|Rawlings United Methodist Church|39.5353|-78.8816|methodist||Rawlings|MD
-n358252461|Saint Lukes Lutheran Church|39.6715|-78.7464|lutheran||Cumberland|MD
-n358252471|Trinity Evangelical Lutheran Church|39.6565|-78.7673|lutheran||Cumberland|MD
+n358252461|Saint Lukes Lutheran Church|39.6715|-78.7464|lutheran|1601 Frederick St|Cumberland|MD|21502|(301) 722-4190|http://www.stlukescumberland.org/
+n358252471|Trinity Evangelical Lutheran Church|39.6565|-78.7673|lutheran|328 N Centre St|Cumberland|MD|21502|(301) 777-1800|http://www.trinitylutheranchurch.com
 n358252479|Carlos United Methodist Church|39.6231|-78.9592|methodist||Midlothian|MD
-n358252483|Grace United Methodist Church|39.5926|-78.9487|methodist||Midland|MD
+n358252483|Grace United Methodist Church|39.5926|-78.9487|methodist|19915 Church St|Midland|MD|21542|(301) 463-6236
 n358252491|Saint Josephs Roman Catholic Church|39.5931|-78.9489|catholic||Midland|MD
 n358252497|Woodland United Methodist Church|39.6079|-78.9531|methodist||Midland|MD
-n358252524|Oldtown Baptist Church|39.5415|-78.6124|baptist||Green Spring|MD
+n358252524|Oldtown Baptist Church|39.5415|-78.6124|baptist|19011 Opessa St|Green Spring|MD|21555|(301) 478-5858
 n358252547|Church of the Nazarene|39.6979|-78.1925|nazarene||Hancock|MD
 n358252579|Grace Christian Fellowship|39.7025|-78.1810|||Hancock|MD
-n358252619|Parkhead United Methodist Church|39.6545|-78.0472|methodist||Hancock|MD
+n358252619|Parkhead United Methodist Church|39.6545|-78.0472|methodist|9512 US-40|Hancock|MD|21711|(301) 842-3212|http://bigpoolumc.wordpress.com
 n358252632|Saint Paul United Methodist Church|39.6266|-78.0191|methodist||Martinsburg|MD
-n358256503|Trinity Assembly of God|39.6349|-78.9520|pentecostal||Midlothian|MD
-n4020803430|The Refuge|39.6298|-78.2262|||Berkeley Springs|WV
-n4396367788|NorthStar Church|39.5367|-78.8835|||Rawlings|MD
-n4398033062|Calvary Baptist Church|39.5963|-78.8281|baptist||Cresaptown|MD
-n4510546727|Cornerstone Baptist Church|39.6637|-78.7545|baptist||Cumberland|MD
-n4927194621|Needmore Bible Church|39.8378|-78.1601|nondenom|6939 Great Cove Road|Hancock|PA|17238
+n358256503|Trinity Assembly of God|39.6349|-78.9520|pentecostal|Old Midlothian Rd SW|Midlothian|MD|21543|(301) 689-3100|https://www.3ag.org/
+n4020803430|The Refuge|39.6298|-78.2262|nondenom|33 Union St|Berkeley Springs|WV|25411|(304) 500-2683|http://www.refugewv.com/
+n4396367788|NorthStar Church|39.5367|-78.8835||18801 Northstar Dr|Rawlings|MD|21557|(301) 338-8372|http://www.northstarcampus.com
+n4398033062|Calvary Baptist Church|39.5963|-78.8281|baptist|14513 McMullen Hwy SW|Cresaptown|MD|21502|(301) 729-0784|http://www.calvarybaptist-towson.org
+n4510546727|Cornerstone Baptist Church|39.6637|-78.7545|baptist|930 Frederick St|Cumberland|MD|21502|(301) 777-2788|http://cumberlandcornerstone.org/
+n4927194621|Needmore Bible Church|39.8378|-78.1601|nondenom|6939 Great Cove Road|Hancock|PA|17238|(717) 573-2212|http://www.needmorebiblechurch.org/
 n5411462510|Otterbein United Methodist Church|39.5313|-78.6172|methodist|Norton Street|Green Spring|WV|26722
 n5411514974|Romney Presbyterian Manse|39.3439|-78.7570|presbyterian|165 North Marsham Street|Romney|WV|26757
-n5413555402|Capon Bridge United Methodist Church|39.2994|-78.4370|methodist|3236 Northwestern Turnpike|Capon Bridge|WV|26711
+n5413555402|Capon Bridge United Methodist Church|39.2994|-78.4370|methodist|3236 Northwestern Turnpike|Capon Bridge|WV|26711|(304) 856-2483|https://caponbridgeunitedmethodistcharge.org/
 n5576887719|Grahamtown Gospel Hall|39.6468|-78.9225|||Grahamtown|MD
-n6097721741|Gospel Light Tabernacle|39.6301|-78.2235|||Berkeley Springs|WV
-n6097889480|Wellspring Church|39.6284|-78.2269|||Berkeley Springs|WV
-n6101205619|Church of Christ|39.6225|-78.2291|churchofchrist||Berkeley Springs|WV
+n6097721741|Gospel Light Tabernacle|39.6301|-78.2235||21 Gospel Ln|Berkeley Springs|WV|25411|(717) 331-2842|http://pleasetryjesus.com/
+n6097889480|Wellspring Church|39.6284|-78.2269||109 N Washington St|Berkeley Springs|WV|25411||https://www.wellspringbs.com/
+n6101205619|Church of Christ|39.6225|-78.2291|churchofchrist|290 S Green St|Berkeley Springs|WV|25411|(304) 258-5175|http://berkeleyspringschurchofchrist.org/
 n6481830214|Central United Methodist Church|39.6515|-78.7596|methodist||Cumberland|MD
-n6765384452|Trinity United Church|39.9633|-78.6785||Glade Pike|New Baltimore|PA
-n7023149135|Lighthouse Assembly of God|39.9833|-78.2430|pentecostal|1092 Lighthouse Road|Breezewood|PA|15333
-n7141335204|Liberty Baptist Church|39.0745|-78.1673|baptist||Stephens City|VA
-r10712543|Fellowship Bible Church|39.1447|-78.2067|nondenom|3217 Middle Road|Winchester|VA|22602
-r14726776|Hancock Presbyterian Church|39.6984|-78.1768|presbyterian||Hancock|MD
-r16764651|Braddock Street United Methodist Church|39.1832|-78.1681|methodist||Winchester|VA
-r18885474|Boyce Methodist Church|39.0936|-78.0584|methodist||Boyce|VA
-r19351559|Emmanuel Church|39.2383|-78.1084||2732 Martinsburg Pike|Stephenson|VA
-w1001152171|Flintstone United Methodist Church|39.7044|-78.5703|methodist||Flintstone|MD
-w1001169874|Eckhart Baptist Church|39.6495|-78.9019|baptist|17104 Old National Pike|Frostburg|MD|21532
-w1003555386|Mountain City Church|39.6552|-78.9301||19 Beall Street|Frostburg|MD|21532
+n6765384452|Trinity United Church|39.9633|-78.6785|ucc|Glade Pike|New Baltimore|PA|15550|(814) 733-0077|https://www.ucc.org/church/trinity-ucc-58
+n7023149135|Lighthouse Assembly of God|39.9833|-78.2430|pentecostal|1092 Lighthouse Road|Breezewood|PA|15333|(814) 735-4420|https://breezewoodlighthouse.com/
+n7141335204|Liberty Baptist Church|39.0745|-78.1673|baptist|1400 Fairfax Pike|Stephens City|VA|22655|(540) 869-6595|http://l-b-c.org/
+o100138810128944|Moorefield Presbyterian Church|39.0616|-78.9694|presbyterian|109 S Main St|Moorefield|WV|26836|(304) 530-2307|http://www.moorefieldchurch.org/
+o101070151493111|Anthem Church|39.2353|-78.2922||5118 Northwestern Pike|Gore|VA|22637|(540) 877-1443|https://www.anthemchurchva.com/
+o101752362964554|Montague Avenue UMC|39.1723|-78.1717|methodist|102 Montague Ave|Winchester|VA|22601|(540) 662-5149|http://www.MontagueUMC.org/
+o10247387424118|Church of Christ at Mountain View|39.1150|-78.2037|churchofchrist|153 Narrow Ln|Winchester|VA|22602|(540) 869-2244|http://ccmv.com/
+o103311787623466|Iglesia Arbol de Vida|39.0611|-78.1391||275 Double Tollgate Rd|White Post|VA|22663|(703) 855-4139|https://youtube.com/@iglesia_adv|||es
+o103621903083287|Mt. Carmel Bible Church|39.3832|-78.1427|nondenom|1775 Apple Harvest Dr|Hedgesville|WV|25427
+o104993810881241|South Berkeley Baptist Church|39.3520|-78.0456|baptist|246 Mineral Dr|Inwood|WV|25428|(304) 229-3093|http://southberkeleybaptist.org/
+o105382054559883|First Baptist Church|39.0833|-78.5714|baptist|1502 N Mountain Rd|Wardensville|WV|26851
+o10561234461408|Hope Springs Christian Fellowship|39.6261|-78.8044||12400 Bowling St|Cumberland|MD|21502|(301) 697-4566|http://hopespringsmd.com/
+o105767867053640|Hope Christian Church Augusta|39.3001|-78.6114|churchofchrist|15338 Northwestern Pike|Augusta|WV|26704|(304) 496-7775|https://www.youtube.com/@hopechristianchurchaugusta181
+o106251553828698|Breezewood United Methodist Church|39.9986|-78.2431|methodist|184 N Main St|Breezewood|PA|15533|(814) 735-3218
+o108157512716132|Church At Waterlick|39.0328|-78.3380||2478 Minebank Rd|Strasburg|VA|22657|(540) 635-6355|http://waterlick.com
+o108701241505476|Misión Cristiana Elim Winchester|39.1576|-78.1790||2333 Roosevelt Blvd|Winchester|VA|22601
+o109544729462106|Catalpa United Methodist Church|39.6481|-78.2537|methodist|Willow Rd & Seavolt Rd|Hancock|MD|21750|(304) 258-6823
+o110768394218708|Pinto Mennonite Church|39.5707|-78.8419|mennonite|13822 Pinto Rd SW|Cumberland|MD|21502|(301) 729-2714|http://pintochurch.org/
+o114165098586803|Gateway Church|39.6319|-78.7605||401 W Industrial Blvd|Cumberland|MD|21502|(301) 724-2378|http://gatewaywest.org/
+o114534551714370|Bible Baptist Church|39.9347|-78.0158|baptist|954 Lincoln Way W|McConnellsburg|PA|17233|(717) 494-5880|https://www.youtube.com/channel/UCJiOFa0hY4tKq9wY09xwo8Q
+o114787771650518|Spirit and Word Fellowship|39.0956|-78.1808||1275 Tasker Rd|Stephens City|VA|22655|(540) 868-9110|https://swfhome.org/
+o115360646609213|Church of the Brethern|39.0632|-78.9643||115 Clay St|Moorefield|WV|26836|(304) 538-7311|http://www.brethren.org
+o115574033948364|On Fire Ministries|39.6528|-78.7504||477 Eastern Ave|Cumberland|MD|21502|(240) 362-7709|https://www.onfireministriesinternational.org/
+o118316613462901|New Covenant Christian Church|39.2323|-78.1363||165 Miracle Way|Winchester|VA|22603|(540) 533-3593|http://newcovenantwinchester.com/
+o118734562301627|Hope Community Church|39.5540|-78.0256|nondenom|6867 Hedgesville Rd|Hedgesville|WV|25427|(304) 754-8020|http://myhc.church/
+o119595898743682|New Life Christian Church|39.1521|-78.2020||2930 Middle Rd|Winchester|VA|22602|(540) 723-0030|http://www.newlife-christian.org/
+o119911778364243|New Hope Church|39.3294|-78.0291||41 Eurasian Dr|Bunker Hill|WV|25413||http://www.newhopewv.com/
+o12006029384446|First Baptist Church|39.5102|-78.0009|baptist|1087 Ridge Rd S|Martinsburg|WV|25403|(304) 263-5722|https://www.fbcmartinsburg.com
+o121876329652447|Wesleyan Fellowship Church|39.2287|-78.1230|methodist|2239 Martinsburg Pike|Winchester|VA|22603
+o122592218047329|Iglesia Pentecostal Una Fuente En El Desierto|39.1711|-78.1658|pentecostal|1356 Commerce St|Winchester|VA|22601|(540) 771-4807||||es
+o122855774965827|Johnsontown Bible Church|39.5630|-78.0387|nondenom|68 Camp Frame Rd|Hedgesville|WV|25427|(304) 754-7400|http://www.johnsontownbiblechurch.com/
+o123452080941560|Central Assembly of God|39.6784|-78.7397|pentecostal|2020 Bedford St|Cumberland|MD|21502|(301) 777-3105|http://www.centralaog.org/
+o125272122403702|Paynes Chapel United Methodist Church|39.2897|-78.0541|methodist|631 Avanti Dr|Bunker Hill|WV|25413|(304) 229-5220|https://payneschapel.weebly.com/
+o126957683306369|Highland Memorial Presbyterian Church|39.1890|-78.1586|presbyterian|446 Highland Ave|Winchester|VA|22601|(540) 662-0809|http://highland-pres.org/
+o1273311287655|Canvas Community Church|39.1577|-78.1788|nondenom|2333 Roosevelt Blvd|Winchester|VA|22601|(540) 662-3300|https://canvascommunity.church/
+o127687539363314|Duckwall Church of Christ|39.5664|-78.1842|churchofchrist|85 Duckwall Rd|Berkeley Springs|WV|25411|(304) 258-1826|https://matthew1618.com
+o129333569764845|Inwood United Methodist Church|39.3579|-78.0400|methodist|62 True Apple Way|Inwood|WV|25428
+o129558575116915|Mosaic Bible Church|39.1389|-78.1851|nondenom|3 Battaile Dr|Winchester|VA|22601|(540) 539-3898|http://www.mosaicmission.com
+o129669278189656|St. Cuthbert Orthodox Church|39.5539|-78.0335|orthodox|464 Executive Way|Hedgesville|WV|25427|(681) 258-5014|https://www.paypal.com/ncp/payment/3J6YPUNQRP7WE
+o129963944659253|Winchester Wesleyan Church|39.2556|-78.1313|methodist|178 Ole Orchard Dr|Clear Brook|VA|22624|(540) 722-5640
+o131259132659045|Asbury United Methodist Church|39.0646|-78.9717|methodist|119 Allegheny St|Moorefield|WV|26836|(304) 538-3126|http://www.umc.org/find-a-church/church/79670
+o131344824035994|Needmore Full Gospel|39.7507|-78.1848|pentecostal|13369 Buck Valley Rd|Bethel Twp|PA|17267|(717) 294-5529
+o131853258112541|Fountain United Brethren Church|39.4205|-78.9357|mennonite|11585 Knobley Rd|Keyser|WV|26726|(304) 788-5180|http://www.fountain-church.com/
+o132144206732330|St Stephen CME Church|39.1820|-78.1494||202 Maple St|Winchester|VA|22601|(540) 665-2906|https://www.chamberofcommerce.com/.../27063691-st-stephens-cme-church
+o133436217839881|St. Thomas Chapel|39.0277|-78.2776||7854 Church St|Middletown|VA|22645
+o135810289569854|Maranatha Christian Fellowship|39.6421|-78.7615||918 Gay St|Cumberland|MD|21502|(301) 724-6377
+o13586879732037|Brookside Church|39.0314|-78.2798||2425 1st St|Middletown|VA|22645|(540) 508-4785|https://brooksidechurchva.com/
+o137565321363144|Shenandoah Valley Metropolitan Community Church|39.1873|-78.1678|nondenom|203 N Washington St|Winchester|VA|22601|(703) 969-3008
+o138029995488405|Christ Reigns Church|39.2046|-78.1797||22602|Winchester|VA|22603|(540) 667-5978|http://www.crpchurch.com/
+o138365854118331|Columbia Baptist Retreat Center|39.4263|-78.3165|baptist|10861 N Frederick Pike|Cross Junction|VA|22625|(540) 888-7922
+o138524419522937|Bunker Hill United Methodist Church|39.3324|-78.0539|methodist|9863 Winchester Ave|Bunker Hill|WV|25413|(304) 229-8508|http://www.bhumcwv.com/
+o1387758241673|First United Methodist Church|39.8185|-78.7211|methodist|183 1st Ave|Hyndman|PA|15545|(814) 842-3830|http://www.umc.org
+o141044439266348|Lifegate Free Will Baptist Church|39.1238|-78.2108|baptist|127 Soldiers Rest Ln|Winchester|VA|22602|(540) 686-2783|http://Lifegatefwbchurch.org/
+o141776060953359|Danville Community Baptist Church|39.5058|-78.9286|baptist|18800 Middle Ridge Rd|Rawlings|MD|21557|(301) 786-4544|http://danvillecommunitybaptistchurch.com/
+o146011655697439|Hanging Rock Church of the Brethren|39.2760|-78.5480|mennonite|317 Hanging Rock Rd|Augusta|WV|26704|(304) 359-0652
+o146150729504307|St George's Episcopal Church|39.6975|-78.8782|episcopal|12811 St Georges Ln NW|Mt Savage|MD|21545|(301) 264-3524|http://www.stgeorgesmtsavage.org/
+o146463826445508|Brothersvalley Church Of The Brethren|39.9710|-78.9572|mennonite|7699 Glades Pike|Brothersvalley Twp|PA|15530|(814) 267-5656|http://service.convio.net/notfound.html
+o1476371480644|Living Faith Fellowship|39.4392|-78.9759||1 N Main St|Keyser|WV|26726|(304) 788-1910|http://www.communitydoor.org/
+o148586253444444|New Venture Christian Church|39.6642|-78.7239||10300 Country Club Rd NE|Cumberland|MD|21502|(301) 729-4112|http://www.newventurecc.org/
+o150074588309970|Frostburg Assembly of God Church|39.6547|-78.9282|pentecostal|126 Maple St|Frostburg|MD|21532|(301) 689-2996|http://www.ag.org
+o151255534717280|Iglesia pentecostal Unida Jesucristo El Verdadero Dios|39.1861|-78.1424|pentecostal|621 Atwell Ave|Winchester|VA|22601|(540) 398-8643||||es
+o151543451451119|First Church of Nazarene|39.6392|-78.7555|nazarene|508 E Oldtown Rd|Cumberland|MD|21502|(301) 777-1480|http://www.nazarene.org
+o151566059459794|Hostetler Church of the Brethren|39.7679|-78.9670|mennonite|2344 Sand Spring Rd|Meyersdale|PA|15552|(814) 521-4649|http://www.brethren.org/church/37230-Hostetler.html
+o152259310363132|Believers Victory Center|39.1010|-78.9909||160 Victory Ln|Moorefield|WV|26836|(304) 530-3299|http://believersvictorycenter.com/
+o15406229421968|What's New Worship|39.1603|-78.1819||2249 Valor Dr|Winchester|VA|22601|(540) 327-7746|http://www.whatsnewworship.com/
+o154774568808895|Iglesia Evangelica Nueva Visión|39.1889|-78.1585||446 Highland Ave|Winchester|VA|22601|||||es
+o15668980565567|Church of New Beginnings|39.1631|-78.0009||Chet Hobert Park Clarke County Senior Center|Berryville|VA|22611|(540) 931-7167|http://churchofnewbeginnings.net/
+o15738992393088|Winchester Bible Church|39.1791|-78.1689|nondenom|501 S Cameron St|Winchester|VA|22601|(571) 310-0119|https://winchesterbible.churchcenter.com/home
+o157415084506152|First Baptist Church|39.6558|-78.7612|baptist|212 Bedford St|Cumberland|MD|21502|(301) 777-0668|https://sites.google.com/view/firstbaptistchurchcumberland
+o160059583132692|Whips Cove Church|39.8558|-78.2385||5044 Moss Rd|Warfordsburg|PA|17267|(717) 294-3229|http://www.church-of-christ.org
+o161037857575909|Second Baptist Church|39.4252|-78.9612|baptist|209 Hollywood Rd|Keyser|WV|26726|(304) 788-0448
+o161160019749388|The Grace Place AG|39.5029|-78.7686||3 Fort Ashby Rd|Fort Ashby|WV|26719|(304) 298-4909|https://drive.google.com/drive/folders/1pszMlK3-pM_NnyBXH1iw59CvmGknYtzT
+o161951351253952|Covenant Life Church|39.5864|-78.8389||15300 McMullen Hwy SW|Cumberland|MD|21502|(301) 724-6130|https://covenantlifechurchmd.churchcenter.com/home
+o162203639468532|Fellowship Church of the Brethren|39.3912|-78.0092|mennonite|505 Blossom Dr|Martinsburg|WV|25405|(304) 263-7750
+o162561848119971|Bethel Tabernacle Assemblies of God|39.5648|-78.7613|pentecostal|2385 Old Furnace Rd|Ridgeley|WV|26753
+o164276217373981|Delray Christian Church|39.2077|-78.5956||6619 Co Rte 7/1|Augusta|WV|26704|(304) 496-7230
+o164324729551111|Love Church|39.1111|-78.1930||199 Agape Way|Stephens City|VA|22655|(703) 330-0881|https://welovechurch.com/
+o164923891884509|Clearville Community Church|39.9185|-78.3848|nondenom|147 Cherry Ln|Clearville|PA|15535|(814) 977-2038|https://www.clearvillecc.com/
+o165607019010575|Christ Church Millwood|39.0722|-78.0353||809 Bishop Meade Rd|Millwood|VA|22646|(540) 837-1112|http://www.cunninghamchapel.org
+o167155519838902|King of Kings Reformed Church|39.9364|-78.5826|reformed|8383 US-220|Bedford|PA|15522||https://kingofkingsreformed.com/
+o167632722800867|Prosperity United Methodist Church|39.7100|-78.6409|methodist|13505 Pleasant Valley Rd NE|Flintstone|MD|21530|(301) 722-0322|http://umc.org/
+o167982741685552|New Hope Church|39.8070|-78.9538||3404 Cumberland Hwy|Meyersdale|PA|15552|(814) 634-0733|http://newhopemeyersdale.doodlekit.com
+o167990145996508|Mount Hebron United Methodist Church|39.2885|-78.1384|methodist|160 Memory Ln|Winchester|VA|22603|(540) 869-5156
+o170657821910125|Flintstone Assembly Of God|39.7115|-78.4217|pentecostal|13401 Green Ridge Rd NE|Flintstone|MD|21530|(301) 478-2127
+o171288246565418|Victory Tabernacle|39.6290|-78.0927||34 Victory Ln|Hedgesville|WV|25427|(304) 258-7810|http://www.vtwv.org/
+o17153922220984|Shanksville Central City United Methodist Church|39.9205|-78.9553|methodist|701 Main St|Berlin|PA|15530|(814) 267-3861|https://www.wpaumc.org/churchdetail/218534
+o171938774306274|Holy Cross United Methodist|39.6314|-78.7856|methodist|3 Miller Ln|Carpendale|WV|26753|(304) 738-2206|http://umc.org
+o172617383578050|Grace Bible Fellowship Church|39.5606|-78.8002|nondenom|17 Hunt Club Dr|Ridgeley|WV|26753|(304) 726-4063|http://www.gbfwv.com/
+o172970209708103|Shenandoah Mountain Anglican Chapel|39.1009|-78.0811|episcopal|196 Bellevue Ln|Boyce|VA|22620|(540) 480-3580|http://www.shenmtnchapel.org/
+o174155321977754|Community Bible Assembly of God|39.3966|-78.7303|pentecostal|255 Poland Hollow Rd|Romney|WV|26763|(304) 822-7613
+o174838014766626|Valley Assembly of God Church|39.0279|-78.2828|pentecostal|2376 4th St|Middletown|VA|22645|(540) 869-6461|http://www.ag.org
+o175718348195223|The Life Center|39.6438|-78.7692||48 W Second Ave|Ridgeley|WV|26753|(301) 268-9993
+o175783975427688|Freedom Christian Church|39.6379|-78.7430|churchofchrist|936 Winifred Rd|Cumberland|MD|21502|(301) 722-6516|http://www.freedomchristian.church/
+o177423189610731|St Michaels Anglican Church|39.2559|-78.2219|episcopal|1489 Old Bethel Church Rd|Winchester|VA|22603|(540) 678-3930|http://ChurchWinchester.com/
+o177957390539515|Moorefield Seventh Day Adventists|39.1030|-78.9410|adventist|504 Trough Rd|Moorefield|WV|26836|(304) 538-3309|http://www.moorefield22.adventistchurchconnect.org
+o178109614987631|Graceland Baptist Church|39.5542|-78.8049|baptist|5121 Frankfort Hwy|Ridgeley|WV|26753|(304) 726-8420
+o182396379052636|Green Valley Baptist Church|39.0406|-78.2852|baptist|1838 Chapel Rd|Middletown|VA|22645|(540) 537-8627|http://www.gvbcvirginia.com/
+o183044707750294|First English Baptist Church|39.6556|-78.9241|baptist|136 E Main St|Frostburg|MD|21532|(301) 689-3232|http://www.firstenglishbaptistchurch.org/
+o183643405263115|Valley Baptist Church Lost City WV|39.0583|-78.9644|baptist|9361 State Road 259|Mathias|WV|26812|(304) 897-5522
+o184304752229141|Frostburg United Methodist Church|39.6581|-78.9298|methodist|48 W Main St #1346|Frostburg|MD|21532|(301) 689-6626|http://www.frostburgumc.org
+o184517947030018|Old Fields Baptist Church|39.1378|-78.9498|baptist|5406 US Highway 220 N|Old Fields|WV|26845|(304) 538-6943|http://www.oldfieldsbaptistchurch.org/
+o184960415574665|Hampshire United Methodist Chr|39.4483|-78.5986|methodist|12030 Jersey Mountain Rd|Levels|WV|25431|(304) 492-5934
+o186195825979804|Danville Covenant Brethren Church|39.5125|-78.9190|mennonite|20510 McMullen Hwy SW|Rawlings|MD|21557|(301) 697-3610|http://www.danvillecob.org
+o18674792729660|First Baptist Church|39.5047|-78.7676|baptist|58 N Old Mill Dr|Fort Ashby|WV|26719|(304) 298-4752
+o186899208716060|Salem United Church of Christ|39.6552|-78.9312|ucc|78 S Broadway|Frostburg|MD|21532|(301) 689-9695|http://ucc.org
+o188157734082275|Congregational Christian Church|39.1537|-78.2009|ucc|2908 Middle Rd|Winchester|VA|22602|(540) 722-4949|http://www.ccfc.faithweb.com
+o188212221323574|Abundant Life Full Gospel Pentecostal|39.5422|-78.2724|pentecostal|6350 Valley Rd|Berkeley Springs|WV|25411|(304) 261-6165
+o189038910149777|Our Savior Lutheran Church|39.1206|-78.1194|lutheran|2800 Millwood Pike|Winchester|VA|22602|(540) 667-1459|https://www.oursavior-lcms.org
+o190375420437959|Bethel Memorial, Incorporated|39.0295|-78.0465||117 Bethel Ln|Boyce|VA|22620||http://www.bethelmemorial.net/
+o191155107554871|Kirby Assembly of God|39.1880|-78.7025|pentecostal|Augusta-Ford Hill Rd|Rio|WV|26755|(304) 496-8363|https://ag.org/church
+o191664401691857|Clear Ridge Fellowship Church|39.9817|-78.3624||516 Stayer Rd #418|West Providence Twp|PA|15537|(814) 652-5203|http://www.clearridgefellowshipchurch.com/
+o194703814395364|Cumberland Community Church|39.7010|-78.7167|nondenom|12900 Bedford Rd NE|Cumberland|MD|21502|(301) 777-8839
+o195360579289597|Fairview Valley Baptist Church|39.5043|-78.8658|baptist|4273 Knobley Rd|Keyser|WV|26726|(304) 790-9066
+o195537520298644|Bunker Hill Brethren In Christ Church|39.3414|-78.0499|mennonite|9203 Winchester Ave|Bunker Hill|WV|25413|(540) 333-1337|https://mybunkerhillchurch.com/
+o197989762787472|Park Place United Methodist|39.6678|-78.7965|methodist|80 National Hwy|Cumberland|MD|21502|(301) 722-8145|http://gbgm-umc.org/parkplaceumc
+o198813634067027|Mountain View Mennonite Church|39.9132|-78.0088|mennonite|19842 Great Cove Rd|McConnellsburg|PA|17233|(717) 485-0757
+o198922224365835|Trinity United Methodist Church|39.5036|-78.7670|methodist|84 Dans Run Rd|Fort Ashby|WV|26719|(304) 298-3229|https://www.trinityfortashby.com/
+o199030809714636|Emmanuel Parish of the Episcopal Church|39.6507|-78.7653|episcopal|16 Washington St|Cumberland|MD|21502|(301) 777-3364|http://www.emmanuelparishofmd.org/
+o201028935081126|St Peter's Episcopal Church|39.5729|-78.9754|episcopal|6 St Peters Pl|Lonaconing|MD|21539|(301) 463-6144|http://stpeterslonaconing.org/
+o201822542688778|Emmanuel-Bethel United Methodist|39.6271|-78.7669|methodist|24 Humbird St|Cumberland|MD|21502|(301) 722-8101|http://www.emmanuelum.com/
+o202054502614483|Woodrow Union Church|39.4392|-78.4463||Route 9|Paw Paw|WV|25434|(304) 947-7585|https://disciples.org/congregations/claiming-their-names
+o203247379312287|The Potter's Place Christian Ministries|39.6557|-78.8997||27 S Water St|Frostburg|MD|21532|(240) 920-3506
+o203660606469517|Vibrant City Church|39.1661|-78.1705||35 E Jubal Early Dr|Winchester|VA|22601|(540) 409-4501|https://www.vibrantcitychurch.com/
+o204658006560988|Gravel Springs Lutheran Church|39.0837|-78.4492|lutheran|1870 S Pifer Rd|Star Tannery|VA|22654|(540) 465-4836|http://www.gravelspringslutheran.org
+o206056626353549|New Vision Baptist Church|39.4751|-78.3068|baptist|11346 Valley Rd|Berkeley Springs|WV|25411|(304) 258-3313|http://newvisionbaptistchurch.org
+o20650706171303|Holy Ground Church|39.1537|-78.2009||2908 Middle Rd|Winchester|VA|22602||http://holyground.church/
+o206764456792992|Inwood Assembly of God Church|39.3646|-78.0350|pentecostal|7400 Winchester Ave|Inwood|WV|25428|(304) 229-3931|http://www.ag.org
+o207364900062032|Fountain Gospel Chapel|39.4345|-78.9857|pentecostal||Keyser|WV||(304) 788-3966|https://fountaingospelchapel.org/
+o207402068883222|Wesley Chapel United Methodist|39.5458|-78.8119|methodist|128 Wesley Chapel Rd|Keyser|WV|26753|(304) 726-7215
+o209768669177070|Darkesville United Methodist Church|39.3723|-78.0266|methodist|6705 Winchester Ave|Inwood|WV|25428|(304) 229-2406
+o210157551611179|Chapel of Praise|39.7358|-78.1826||14457 Buck Valley Rd|Warfordsburg|PA|17267|(717) 294-3184|http://www.chapelofpraiseinc.com
+o211693381664583|Winchester Iglesia Mana del Cielo|39.1631|-78.1743||2021 S Loudoun St|Winchester|VA|22601|(571) 471-9882||||es
+o212834358936029|Grace Point Church|39.5645|-78.0773||889 Providence Church Rd|Hedgesville|WV|25427|(304) 261-1223|https://www.facebook.com/gracepointchurchhedgesville/posts/pfbid02zieDuVkVqs5iPPBMpir5SunXw6ay383s33cnrAC6W57VQoxsJ93j8J9u6B8yA8sKl
+o215033047003941|Good News Assembly of God|39.6570|-78.8099|pentecostal|525 National Hwy|Cumberland|MD|21502|(301) 724-0096
+o215231590014801|Iglesia Cristiana Fuente De Vida Eterna|39.0816|-78.2190||831 Green St|Stephens City|VA|22655|(571) 393-0132||||es
+o215300985918594|Mountain View Baptist Church|39.3852|-78.1560|baptist|83 Back Creek Valley Rd|Glengary|WV|25427|(304) 279-7259|https://youtube.com/@mv_bc
+o215610727693258|Mountain View United Methodist Church|39.0779|-78.1565|methodist|148 Richard Ln|Winchester|VA|22654|(540) 955-4569
+o216010505962137|Stephens City United Methodist Church|39.0855|-78.2164|methodist|5291 Main St|Stephens City|VA|22655|(540) 869-2348|http://www.stephenscityumc.org/
+o218283021025536|Trinity United Church of Christ|39.9472|-78.9035|ucc|9044 Glades Pike|Stonycreek Twp|PA|15530|(814) 267-6050|http://www.ucc.org
+o220419584801750|Metropolitan AME Church|39.6562|-78.7601|methodist|309 Frederick St|Cumberland|MD|21502|(301) 759-6398|http://metropolitanamecumberland.org/
+o221376637625327|Dickerson Ame Church|39.6602|-78.9324|methodist|146 W Mechanic St|Frostburg|MD|21532|(301) 689-5060
+o222474426220872|Lifehouse Shenandoah|39.1791|-78.1506||48 S Purcell Ave|Winchester|VA|22601|(540) 722-2478|http://www.lifehs.org/
+o222521430040340|Cornerstone UPC|39.2282|-78.1379|pentecostal|189 Parson Ct|Winchester|VA|22603|(540) 662-2562|http://cornerstoneupc.com/
+o224216823484553|Iglesia de Dios - Séptimo Día - Winchester, VA|39.1298|-78.1277||1171 Airport Rd|Winchester|VA|22602|(571) 426-4471|https://linktr.ee/idd7winchester|||es
+o224240073427243|House of prayer community church|39.0620|-78.9983|nondenom|861 Hutter Rd|Fisher|WV|26818|(304) 851-6529
+o226248434365488|Sugar Grove Church of the Brethren-Wardensville, WV|39.0246|-78.6645|mennonite|10579 Thorn Btm Rd|Wardensville|WV|26851|(304) 874-4067
+o226761441983813|Meadow Mills Church|39.0232|-78.3059||488 Meadow Mills Rd|Middletown|VA|22645|(540) 868-0732|http://brethren.org
+o227111332970502|Another Chance Church|39.1856|-78.1613||214 E Piccadilly St|Winchester|VA|22601|(540) 678-8867|http://www.anotherchancechurch.net
+o227276246596250|River Church|39.1661|-78.1707||35 E Jubal Early Dr|Winchester|VA|22601|(540) 869-8966|http://riverchurchwinchester.com
+o230236184198027|Mount Olive Baptist Church|39.0290|-78.2815|baptist|7893 Senseney Ave|Middletown|VA|22645
+o231465591504191|Bethel Holiness Church|39.5794|-78.9640|pentecostal|20701 Bethal Dr SW|Lonaconing|MD|21539|(301) 533-6213|http://Betheliphc.org/
+o23149521994908|Living Faith Church|39.1896|-78.1601||210 Kern St|Winchester|VA|22601|(540) 665-2335
+o233012323247208|Believers Fellowship|39.4403|-78.9725||155 East St|Keyser|WV|26726|(304) 788-2620|http://www.keyserbelievers.org/
+o233632470022391|Unity United Church of Christ|39.9951|-78.8678|ucc|2074 Huckleberry Hwy|Stonycreek Twp|PA|15530|(814) 267-4280|https://www.ucc.org/church/unity-united-church-of-christ
+o234388525264736|Agapé Christian Church|39.1123|-78.1935||199 Agape Way|Stephens City|VA|22655|(540) 869-6070|http://www.agapeva.com
+o234862463522106|Centro Cristiano Casa De Gloria|39.1803|-78.1690||423 S Braddock St|Winchester|VA|22601|(540) 723-0303|http://centrocristiano.org
+o235367708255396|God's House of Worship|39.4334|-78.8991||10321 Fort Ashby Rd|Keyser|WV|26726|(301) 707-3710
+o235460414548583|Family Ministry Church|39.6099|-78.7742||20 Foxall St|Wiley Ford|WV|26767|(304) 738-8871|https://youtube.com/@familyministrychurch
+o235551434927968|Warm Springs Baptist Church|39.6635|-78.1594|baptist|3683 Pious Ridge Rd|Berkeley Springs|WV|25411|(304) 258-1551|https://www.kjvchurches.com/churches/united-states/west-virginia/berkeley-springs/warm-springs-baptist-church
+o235813018943689|Rehoboth New Life|39.8491|-78.1439||8159 Great Cove Rd|Needmore|PA|17238|(717) 496-7558|http://rehobothnewlife.org/
+o236283598286825|Mt. Zion Orleans Community Church|39.6270|-78.3712|nondenom|4581 Orleans Rd|Great Cacapon|WV|25422|(304) 240-2817|https://www.pastortonysspace.com/
+o238106369343956|Hyndman Ministries Center|39.7264|-78.7727||232 Hyndman Rd|Londonderry Twp|PA|15545|(814) 767-9100|http://tristateministry.com/
+o238236035437000|Middletown Presbyterian Church|39.0274|-78.2827|presbyterian|7960 Senseney Ave|Middletown|VA|22645|(540) 508-0941|http://www.middletownchurch.com/
+o239120983965346|1st EMC of Little Orleans, MD|39.6866|-78.3551||11510 Price Rd NE|Little Orleans|MD|21766|(240) 609-6770
+o239623719298958|Crums Church|39.2093|-78.0016||2832 Crums Church Rd|Berryville|VA|22611|(540) 955-1852|http://Crumschurch.com/
+o241107421644226|Mountain Baptist Church|39.1552|-78.4017|baptist|319 Fox Run Ln|Winchester|VA|22602|(540) 955-4569
+o241423846091847|Oldtown United Methodist Church|39.5432|-78.6158|methodist|18811 Oldtown Rd SE|Oldtown|MD|21555|(301) 478-5869
+o241592248477227|National Lutheran Clock Tower|39.2019|-78.2130|lutheran|400 Clocktower Ridge Dr|Winchester|VA|22603|(540) 431-2732|http://www.thevillageatorchardridge.org
+o242280069743587|Bedford Valley Bible Church|39.8349|-78.6471|nondenom|3201 Reservoir Rd|Cumberland Valley Twp|PA|15522
+o242634254877051|Hostetler Church of the Bretheren|39.7539|-78.9531||473 Kendallwood Rd|Meyersdale|PA|15552|(814) 634-0403
+o242715536635675|Cumberland Grace Brethren Church|39.6458|-78.7392|mennonite|12004 Williams Rd|Cumberland|MD|21502|(301) 777-8362
+o242895187248624|Faith Presbyterian Church|39.6513|-78.8128|presbyterian|103 Mustaphal Dr|Cumberland|MD|21502|(301) 729-0100|http://www.faithpca-lavale.org/
+o243417218590104|New Covenant United Methodist Church|39.6727|-78.7458|methodist|New Covenant United Methodist Church|Cumberland|MD|21502|(301) 724-1150|https://www.ncmc.website/
+o243675313694641|God's Place|39.0821|-78.3210||7152 Middle Rd|Middletown|VA|22645|(540) 868-0055
+o243951589189651|Faith Assembly of God Church|39.8337|-78.2759|pentecostal|3297 Rice Rd|Brush Creek Twp|PA|17267|(717) 294-3070|http://ag.org
+o244752809227654|Victory Bible Church PA-C|39.8200|-78.9636|nondenom|2900 Cumberland Hwy|Meyersdale|PA|15552|(814) 634-0391|http://victorybiblebaptist.org
+o245755753287957|Mountain Top Church|39.6771|-78.7383||2005 Bedford St|Cumberland|MD|21502|(301) 722-2177
+o246887138163507|Saint Marina Coptic Orthodox Church|39.2919|-78.2735|orthodox|5629 N Frederick Pike|Winchester|VA|22603|(540) 313-7013|http://www.facebook.com/St.MarinaWinchester
+o247331677127835|Heritage Free Will Baptist Church|39.3312|-78.0132|baptist|2395 Middleway Pike|Bunker Hill|WV|25413|(304) 229-2210|http://www.heritage-fwb.org/
+o248597721508616|Faith Bible Church|39.5823|-78.0468|nondenom|9495 Hedgesville Rd|Hedgesville|WV|25427|(304) 754-3851
+o248920209978158|CityReach Cumberland|39.6417|-78.7495||610 Brookfield Ave|Cumberland|MD|21502|(301) 709-7622|https://www.cityreachcumberland.com/
+o249238702066087|Comp's Church|39.8012|-78.7847||267 Comps Church Rd|Hyndman|PA|15545
+o249913621873906|Calvary United Methodist Church|39.6445|-78.7692|methodist|28 Knobley St|Ridgeley|WV|26753|(304) 738-8940|http://www.umc.org
+o249997595623756|Native American Ministries Warriors for Christ|39.1996|-78.1567||B|Winchester|VA|22601|(540) 773-1541
+o250950133992927|Souls Harbor Church|39.6264|-78.7697||1308 River Ave|Cumberland|MD|21502|(301) 777-1025|http://www.soulsharbor.com/
+o251272416990209|White Post United Methodist Church|39.1196|-78.1962|methodist||Winchester|VA
+o251720829685518|Solid Rock Independent Baptist Church|39.6946|-78.7884|baptist|12510 Corrigan Dr|Cumberland|MD|21524|(301) 616-3541|http://www.solidrockibc.org/
+o25182991239130|Full Gospel Seventh Day Baptist Church|39.7214|-78.6939|pentecostal|14407 Hazen Rd NE|Cumberland|MD|21502|(301) 268-7491|http://www.fullgospelsdb.org/
+o252690599288217|Tabler Presbyterian Church|39.3977|-78.0086|presbyterian|5623 Tabler Station Rd|Inwood|WV|25428|(304) 267-2110|https://secure.myvanco.com/L-ZDCZ
+o252870949519941|Restoration Fellowship Church|39.0187|-78.3592||2128 John Marshall Hwy|Strasburg|VA|22657|(540) 390-0400|http://linktr.ee/rfellowship
+o254009756858966|Faith Mission Church|39.0758|-78.5939||30 Carpenters Ave|Wardensville|WV|26851|(304) 874-3409|http://www.faithmissionchurch.com/
+o255224364995608|Sunday Reckoning|39.3787|-78.0020||126 E Burke St|Martinsburg|WV|25401|(304) 229-8243|http://www.valleyviewchapel.net/
+o257137558308205|St Paul AME Church|39.1892|-78.1636|methodist|428 N Loudoun St|Winchester|VA|22601|(540) 665-2955|http://www.stpaulamewinc.org/
+o257452217763647|The Lord's Chapel|39.1572|-78.1233||1244 Greenwood Rd|Winchester|VA|22602|(540) 270-8713|https://TheLordsChapel.org
+o261201655197014|Lake Gordon Assembly of God|39.7340|-78.6795|pentecostal|569 Lake Gordon Rd|Bedford|PA|15522|(814) 767-9001
+o261331169810246|The Church of the Valley|39.0192|-78.3596||2128 John Marshall Hwy|Strasburg|VA|22657|(540) 465-3899|http://www.restorationfellowshipchurch.net
+o261458964663108|Blessed Hope Church of God in Christ|39.0852|-78.2161|pentecostal|5310 Mulberry St|Stephens City|VA|22655|(540) 664-9692
+o261519199879917|the exchange|39.1837|-78.1643||136 S Cameron St|Winchester|VA|22601||http://www.theexchangegathering.com/
+o26171057665987|Faith Bible Baptist Church|39.3032|-78.4110|baptist|214 Smokey Hollow Rd|Capon Bridge|WV|26711
+o261793409388840|Tearcoat Covenant Brethren Church|39.2975|-78.6015|mennonite|48 Dunkard Church Rd|Augusta|WV|26704|(304) 496-7841|http://www.tearcoat.com/
+o264456406537056|Winchester Baptist Church|39.1240|-78.1575|baptist|1437 Front Royal Pike|Winchester|VA|22602|(540) 450-8464|http://www.winchesterbaptist.com
+o264513389786422|Iglesia Pentecostes Monte Sinai|39.2000|-78.1573|pentecostal|819 N Loudoun St|Winchester|VA|22601|(571) 232-3751||||es
+o264643468810539|White Hall Church|39.2936|-78.1489||3265 Apple Pie Ridge Rd|Winchester|VA|22603|(540) 539-3044|http://whitehallchurch.org/
+o264926456916271|Bethel Assembly of God Church|39.5507|-78.6322|pentecostal|17908 Oldtown Rd SE|Oldtown|MD|21555|(301) 478-5035
+o265029354328475|Covenant Village Christian Center|39.7341|-78.5939||535 Flintstone Creek Rd|Clearville|PA|15535|(814) 458-3117|http://www.covenantvillageretreat.com
+o265659213897367|Moorefield Church of God|39.0573|-78.9671|pentecostal|223 S Elm St|Moorefield|WV|26836|(304) 538-7119|http://www.moorefieldchurchofgod.org/
+o265995169246676|Paw Paw Church of Christ|39.5322|-78.4587|churchofchrist|18 River St|Paw Paw|WV|25434|(304) 947-7642
+o267174353028843|CenterPointe Church|39.3476|-78.0493||105 Pride Ave|Bunker Hill|WV|25413|(304) 279-7233|http://centerpointe.tv/
+o268378329140698|Moorefield church of Christ|39.0603|-78.9676|churchofchrist|126 S Elm St|Moorefield|WV|26836|(304) 530-2835|http://moorefieldchurchofchrist.wordpress.com/
+o268635036440920|The Gathering Church|39.1876|-78.1630||329 N Cameron St|Winchester|VA|22601|(540) 888-4782|https://thegatheringchurch.churchtrac.com/
+o268916589043095|Moorefield Baptist Church|39.0661|-78.9211|baptist|525 Fort Run Rd|Moorefield|WV|26836|(304) 434-2795
+o269751937082961|Iglesia Pentecostes Shalom|39.1559|-78.1853|pentecostal|2604 Valley Ave|Winchester|VA|22601|(540) 431-9057|http://iglesiapentecosteshalom.com/|||es
+o271541084774458|Old Methodist District Parsonage|39.3454|-78.7549|methodist|351 N High St|Romney|WV|26757|(304) 822-7477|http://en.wikipedia.org/wiki/index.html
+o272794901052001|St. David Antiochian Orthodox Mission|39.5959|-78.8325|orthodox|13133 Warrior Dr|Cumberland|MD|21502|(301) 697-1070
+o272798842358069|New Hope Baptist Church|39.2851|-78.0854|baptist|4489 Martinsburg Pike|Clear Brook|VA|22624|(540) 535-0646
+o272837855793620|Impact Christian Church|39.0797|-78.1895||751 Fairfax Pike|Stephens City|VA|22655|(540) 686-7345|http://www.impact-cc.org/
+o273969179568488|Iglesia de Dios Pentecostal MI, Arca de Dios Stephens City, VA|39.0814|-78.2051|pentecostal|341 Fairfax Pike|Stephens City|VA|22655|(571) 989-8665||||es
+o274337373384495|Paw Paw Church Of God|39.4704|-78.4382|pentecostal|5400 Pawpaw Rd|Paw Paw|WV|25434|(304) 703-2529
+o274850633833990|Buffalo Mills United Methodist|39.9435|-78.6472|methodist|164 Church St|Buffalo Mills|PA|15534|(814) 623-5443|http://globalmethodist.org/
+o274948565964440|365 Church|39.3786|-78.0020||858 Nadenbousch Ln|Martinsburg|WV|25405|(681) 575-0129|https://www.365jesus.church/
+o275610072729674|Grace United Methodist Church|39.8237|-78.7226|methodist|222 Schellsburg St|Hyndman|PA|15545|(814) 842-3310|http://www.mygracefamily.org/
+o276879535648586|Redland Church|39.3141|-78.2889||6540 N Frederick Pike|Cross Junction|VA|22625|(540) 888-4418|http://www.redlandchurch.org/
+o277038102523338|Faith Fellowship Church|39.1744|-78.0053|baptist|371 Kimble Rd|Berryville|VA|22611|(540) 955-9020|http://farewell.nashvillesdb.org
+o277759912155259|Wills Mt Church of Christ|39.8252|-78.7244|churchofchrist|1370 Gooseberry Ave|Hyndman|PA|15545|(814) 842-9713|http://www.church-of-christ.org
+o278028954180609|Emmanuel Baptist Church|39.6197|-78.2906|baptist|5299 Central Ave|Great Cacapon|WV|25422|(304) 258-6097|http://www.gracepeaceandtruth.com/
+o278742571192573|Friendship Haven Church|39.6516|-78.7634||22 N Mechanic St|Cumberland|MD|21502|(301) 724-2382|http://friendshiphavenchurch.com/
+o278803558891583|Gospel Life Baptist Church|39.4466|-78.9897|baptist|651 W Piedmont St|Keyser|WV|26726|(304) 788-6357|http://www.GospelLife.us/
+o281315172892838|Word of Deliverance Church|39.5898|-78.2347|pentecostal|21 Honey Crest Ct|Berkeley Springs|WV|25411|(304) 258-2148|http://www.wodchurch.com/
+o30812230234386|Inwood Family Worship Center|39.3519|-78.0246||28 Lafayette Ln|Inwood|WV|25428|(304) 229-6715|https://inwood-family-worship-center-wv.hub.biz/
+o32105602849632|Word That Frees|39.1676|-78.1358||109 Boundary Ave|Winchester|VA|22602|(540) 533-4869|http://www.wtfonlinenow.com
+o3248598969836|Pleasant Ridge Church of the Nazarene|39.9277|-78.1086|nazarene|5806 Pleasant Ridge Rd|Licking Creek Twp|PA|17228|(717) 485-3973|https://pleasant-ridge-church-of-the-nazarene.hub.biz
+o3306913941290|Back Creek Valley Full Gospel Church|39.4463|-78.1315|pentecostal|131 Norman Silver Dr|Hedgesville|WV|25427|(304) 702-1584|https://tithe.ly/give_new/www/
+o33494644603535|Iglesia Bautista Hispana Winchester|39.1678|-78.1718|baptist|1819 S Loudoun St|Winchester|VA|22601|(540) 773-8154|http://ibhw.org/|||es
+o34446468105604|Christ Lutheran Church|39.9003|-78.6707|lutheran|7139 Hyndman Rd|Buffalo Mills|PA|15534|(814) 842-6462
+o35366602860703|Crossroads Community Church|39.1842|-78.1406|nondenom|1147 Berryville Ave|Winchester|VA|22601|(540) 722-4035|https://www.crossroadswinchester.com/
+o36504600475870|Amaranth Church of Brethren|39.7983|-78.2774|mennonite|2709 McKees Gap Rd|Warfordsburg|PA|17267|(717) 294-3325|http://www.brethren.org/church/34040-amaranth.html
+o36955787966013|Life Church of God In Christ|39.1902|-78.2395|pentecostal|200 Cather Ln|Winchester|VA|22602|(540) 445-1004|https://lifechurchwinchester.org/
+o37198002783165|Calvary Chapel Cumberland|39.6332|-78.7593|nondenom|416 Pennsylvania Ave|Cumberland|MD|21502|(301) 724-4000|http://calvarycumberland.org/
+o37337648071146|Trinity Lutheran Church of Glen Savage|39.9090|-78.7808|lutheran|630 Church Rd|Fairhope|PA|15538|(814) 267-4474|https://www.trinityofglensavage.org/
+o38304100045833|Spread The Word Full Gospel Church|39.0864|-78.2165|pentecostal|5263 Main St|Stephens City|VA|22655|(540) 327-6695|http://www.spreadthewordfgc.org/
+o38527354592808|Open Door Baptist Church|39.2621|-78.1002|baptist|333 Jeremiah Ln|Clear Brook|VA|22624|(540) 450-8464|http://www.opendoorbaptistchurch.org/
+o38535041332056|Cumberland Seventh-day Adventist Church|39.6410|-78.7329|adventist|12235 Williams Rd SE|Cumberland|MD|21502|(301) 724-3700|https://cumberlandmd.adventistchurch.org/
+o39111388403987|Bethel Church of Nazarene|39.6844|-78.7484|nazarene|11720 Valley Rd NE|Cumberland|MD|21502|(301) 724-9343
+o39508857171042|Emmanuel Church at Keyser|39.4333|-78.9870|pentecostal|231 Newton St|Keyser|WV|26726|(304) 813-2066|http://www.EmmanuelWorship.org/
+o40170486982607|Lighthouse Assembly Of God|39.5320|-78.4581|pentecostal|Rr 29|Paw Paw|WV|25434|(304) 947-7280|http://www.lighthouseag.net
+o40424009360841|Community Fellowship Church|39.4459|-78.6068||11545 Jersey Mountain Rd|Levels|WV|25431|(304) 492-5333
+o40446798785439|First United Methodist Church|39.5667|-78.9816|methodist|15 Church St|Lonaconing|MD|21539|(301) 463-6409|http://www.umc.org
+o43253664389727|Iglesia Apostolica De La Fe En Cristo Jesus|39.1821|-78.1495|pentecostal|202 Maple St|Winchester|VA|22601|(302) 853-0568|http://iafcj.org/|||es
+o44549149465847|St. Paul's Lutheran Church|39.6580|-78.9290|lutheran|34 W Main St|Frostburg|MD|21532|(301) 689-9244|http://stpaulsfrostburg.org/
+o45599634193591|Christ Community Church|39.2952|-78.6483|nondenom|74 Hollow Farm Lane|Augusta|WV|26704|(304) 496-8566|http://www.cccofaugusta.com
+o47397528144236|Berkeley Baptist Church|39.4157|-78.2617|baptist|172 Winchester Grade Rd|Berkeley Springs|WV|25411|(304) 258-4101|http://www.berkeleybaptistchurch.com
+o50335472835146|The Church At Winchester|39.1792|-78.1505||48 S Purcell Ave|Winchester|VA|22601|(540) 300-1229|http://www.winchesterchurch.com
+o50513503390527|New Hope Baptist Church|39.3332|-78.3299|baptist|864 Redland Rd|Cross Junction|VA|22625|(540) 751-3281
+o51204108673801|Grace Anglican Church|39.0605|-78.1009|episcopal|14401 Lord Fairfax Hwy|White Post|VA|22663|(540) 450-8545|http://www.grace-anglican.org/
+o53648430555705|Needmore Full Gospel Church|39.7769|-78.1609|pentecostal|4014 Thompson Rd|Thompson Twp|PA|17238|(717) 294-3100
+o53764795543654|Burnt Factory Church|39.1951|-78.0755||1943 Jordan Springs Rd|Stephenson|VA|22656|(540) 667-4993|http://burntfactory.org/
+o53791865185167|Compass Community Church|39.3114|-78.3271|nondenom|1045 Lakeview Dr|Cross Junction|VA|22625|(540) 390-0840|https://www.wercompass.com/
+o56286934463138|Grace Independent Bible Church|39.7700|-78.9131|nondenom|127 McKenzie Hollow Rd|Larimer Twp|PA|15552|(814) 634-9121|https://www.gibcmeyersdale.com/
+o56636579958196|Word of Life Ministries|39.2347|-78.1126||2562 Martinsburg Pike|Stephenson|VA|22656|(540) 667-1469|http://www.wordoflifewinchester.org
+o57201729411415|Lighthouse Full Gospel Church|39.0644|-78.2397|pentecostal|110 Conestoga Ln|Stephens City|VA|22655|(540) 869-8633
+o57386375728211|Radical Change Ministry|39.2834|-78.1805||1619 Cedar Grove Rd|Winchester|VA|22603|(305) 731-6834|https://rumble.com/user/RadicalChangeMinistry
+o57500996185113|Grace Ministry Church|39.6383|-78.7631||400 Seymour St|Cumberland|MD|21502|(301) 697-1801
+o59281948223682|Comunidad Luz y Vida|39.0545|-78.9737|baptist|137 Beans Ln|Moorefield|WV|26836|(304) 703-3177
+o6007884407063|Assembly of God Church|39.0765|-78.5946|pentecostal|112 State Road 259 N|Wardensville|WV|26851|(304) 874-3037|http://www.ag.org
+o61956538299685|Duffey Memorial United Methodist|39.0625|-78.9683|methodist|100 N Elm St|Moorefield|WV|26836|(304) 538-2024|http://duffeylife.org/
+o64321620573664|Living Waters of Capon Bridge|39.3019|-78.4368||155 Capon School St|Capon Bridge|WV|26711|(304) 856-3432|https://livingwaterscaponbridge.com/
+o64710591968916|Mountainside Ministries|39.6957|-78.8790||15714 St Patricks Church|Mt Savage|MD|21545|(301) 264-2139|https://www.youtube.com/channel/UC3W59cFmqq0EljtATw-a_Pg
+o6587158122089|Radiant Life Church|39.6508|-78.7569||212 Park St|Cumberland|MD|21502|(301) 777-8863
+o6606970461598|Connections Community Church|39.3586|-78.0453|nondenom|303 True Apple Way|Inwood|WV|25428|(304) 821-4541|https://connectionscommunitychurchwv.com/events/event/icon-winter-retreat-2018/
+o66299020107067|Evangel Assembly of God|39.9320|-78.0005|pentecostal|116 W Cherry St|McConnellsburg|PA|17233|(717) 485-5393|http://www.agmcbg.embarqspace.com
+o66501565291122|First Baptist Church|39.3916|-78.8568|baptist|Patterson Creek Rd|Burlington|WV|26710|(304) 289-3649|http://www.abc-usa.org
+o6738332311221|Swell Ministries|39.9221|-78.9550||1115|Berlin|PA|15530|(814) 483-9356|http://swellministries.com/
+o68063775774740|Hott's Chapel Pentecostal Church|39.1936|-78.0773|pentecostal|566 Burnt Factory Rd|Stephenson|VA|22656|(304) 596-3199
+o68234576651694|Finding Grace Church|39.5536|-78.2667||99 Business Park Cir|Berkeley Springs|WV|25411
+o70462264623591|St Ambrose Catholic Church|39.5960|-78.8270|catholic|14923 Winchester Rd SW|Cumberland|MD|21502|(301) 729-2790|http://www.olmcumberland.org
+o71644048869656|St Peter Lutheran Church|39.0759|-78.5965|lutheran||Wardensville|WV|26851|(540) 335-7106
+o71712884049446|Orchard Ridge First Church of God|39.7002|-78.0665|pentecostal|14128 Orchard Ridge Rd|Hancock|MD|21750|(301) 678-6149|http://www.churchofgod.cc
+o72343680507471|Iglesia de Dios Pentecostal MI cumberland MD|39.6435|-78.7687|pentecostal|418 Veterans Memorial Hwy|Ridgeley|WV|26753|(304) 726-2666||||es
+o74622278705143|McKendree United Methodist Church of Potomac Park|39.6116|-78.8106|methodist|13455 McMullen Hwy SW|Cumberland|MD|21502|(516) 841-8973|https://www.youtube.com/channel/UCsm0sZdaSD-HTps2S1vxTSg
+o74650946280151|Palo Alto United Methodist Church|39.7651|-78.7500|methodist|1798 Hyndman Rd|Hyndman|PA|15545|(814) 842-9555|http://www.umc.org
+o74729313216071|Guiding Light Gospel Church|39.1898|-78.1620|pentecostal|455 N Cameron St|Winchester|VA|22601|(540) 888-3714
+o75000784148933|Pleasant Grove Christian Church|39.8632|-78.1848||3013 Pleasant Grove Rd|Warfordsburg|PA|17267|(717) 573-4512|http://pleasantgroveministries.org/
+o75162922813388|Hancock Church of God|39.6898|-78.1184|pentecostal|7528 Millstone Rd|Hancock|MD|21750|(301) 678-5390|https://www.hancockcog.com/
+o75217504595366|Living Waters Christian Fellowship|39.1275|-78.2969||4137 Cedar Creek Grade|Winchester|VA|22602|(540) 542-1880
+o75739676747665|Lebanon Lutheran Church|39.0553|-78.3669|lutheran|10120 Middle Rd|Strasburg|VA|22641|(540) 465-5456|http://www.lebanonlutheranchurch.org/
+o76873221161897|Memorial Heights Baptist Church|39.6340|-78.7442|baptist|1419 E Oldtown Rd|Cumberland|MD|21502|(301) 724-5876|http://www.memorialheights.net/
+o77322961573228|Zion Lutheran Church, Buck Valley|39.7685|-78.2942|lutheran||Warfordsburg|PA
+o78409110706409|Methodist Charge Wolfsburg United|39.8967|-78.6013|methodist|6957 Bedford Valley Rd|Bedford|PA|15522|(814) 356-0077
+o79178662706534|Hopewell Friends Meeting|39.2563|-78.1151|quaker|604 Hopewell Rd|Clear Brook|VA|22624|(540) 667-9114|http://hopecentre.quaker.org
+o80445065730184|Shiloh Baptist Church|39.1904|-78.1602|baptist|522 N Kent St|Winchester|VA|22601|(540) 722-9076|http://shiloh-baptist-church-new-site.e-zekielcms.com
+o80590877940678|Allegany United Methodist Church|39.6687|-78.9138|methodist|17711 Mt Savage Rd NW|Frostburg|MD|21532
+o82435579834231|Grace Evangelical Lutheran Church|39.1843|-78.1665|lutheran|26 W Boscawen St|Winchester|VA|22601|(540) 662-6678|http://www.gracewin.org/
+o82745564970148|New Life Tabernacle|39.6335|-78.7573|pentecostal|400 Homer St|Cumberland|MD|21502|(301) 724-6101|http://www.upci.org
+o83283319636396|Church Triumphant|39.5626|-78.7978||62 Triumphant Ln|Ridgeley|WV|26753|(304) 738-3368|http://churcht.org
+o84810684054056|Canvas Church Offices|39.1954|-78.1610||662 N Loudoun St|Winchester|VA|22601|(540) 316-0425|http://canvaschurch.co
+o8490672527075|Living Waters Ministries|39.6261|-78.7670||30 E Mary St|Cumberland|MD|21502|(301) 707-5601|http://www.lwmcumberland.org/
+o86588918392147|Amazing Grace Fellowship Church|39.1676|-78.1357||109 Boundary Ave|Winchester|VA|22602|(540) 664-2708
+o87120331071643|Living Waters Church|39.5560|-78.9901||17222 Assembly Ln SW|Lonaconing|MD|21539|(240) 522-8380|https://livingwcmd.com/
+o87663776019642|Glory House Ministries|39.6894|-78.7450||12018 Valley Rd NE|Cumberland|MD|21502|(301) 777-0676
+o89482692046129|Winchester Grace Brethren Church|39.1870|-78.1126|mennonite|143 Greenwood Rd|Winchester|VA|22602|(540) 662-6360|http://www.winchestergbc.org/contact_us.html
+o90634533375482|Compass Bible Fellowship|39.0844|-78.2163|nondenom|5321 Mulberry St|Stephens City|VA|22655|(540) 771-4203
+o91411457406853|Ministry of Encouragement|39.6390|-78.8281||1076 National Hwy|Cumberland|MD|21502|(240) 920-7493|https://open.churchtrac.com/
+o93268266372810|Kelley Chapel Church of the Brethern|39.2795|-78.9363||Russeldale Road|Purgitsville|WV|26710
+o94707889392669|New Life Community Church|39.4097|-78.0325|nondenom|4102 Tabler Station Rd|Inwood|WV|25428|(304) 262-6522|http://nlccwv.org/
+o95576115718510|TLC Community|39.2987|-78.3651||411 Three Oaks Dr|Gore|VA|22637|(540) 858-3312|http://www.thelordschapel.org/
+o96203011391483|Shepherd of the Hills Lutheran Church|39.1142|-78.1989|lutheran|200 Sulky Dr|Winchester|VA|22602|(540) 551-4296|http://www.shepherdofthehillslutheran.net/
+o96955524308593|Catholic Campus Ministry Frostburg State University|39.6532|-78.9344|catholic|130 S Broadway|Frostburg|MD|21532|(240) 284-2079
+o97166601049872|828 Ministry Center|39.3416|-78.7577||72 S Marsham St|Romney|WV|26757|(540) 539-4988|https://828-ministry-center.business.site
+o98339401736636|Three Seasons Community Church|39.9195|-78.9588|nondenom|500 South St|Berlin|PA|15530|(814) 267-6599|http://www.threeseasons.org
+r10712543|Fellowship Bible Church|39.1447|-78.2067|nondenom|3217 Middle Road|Winchester|VA|22602|(540) 662-7743|https://fbcva.org/
+r14726776|Hancock Presbyterian Church|39.6984|-78.1768|presbyterian|17 E Main St|Hancock|MD|21750|(301) 678-5510|http://www.hancockpresbyterian.com/
+r16764651|Braddock Street United Methodist Church|39.1832|-78.1681|methodist|115 Wolfe St|Winchester|VA|22601|(540) 667-3366|https://www.justneighbors.org/
+r18885474|Boyce Methodist Church|39.0936|-78.0584|methodist|8 Old Chapel Ave|Boyce|VA|22620|(540) 550-2954
+r19351559|Emmanuel Church|39.2383|-78.1084|methodist|2732 Martinsburg Pike|Stephenson|VA|22656|(540) 662-1269|http://EUMC-Stephenson.net/
+w1001152171|Flintstone United Methodist Church|39.7044|-78.5703|methodist|21609 National Pike NE|Flintstone|MD|21530|(301) 478-2369
+w1001169874|Eckhart Baptist Church|39.6495|-78.9019|baptist|17104 Old National Pike|Frostburg|MD|21532|(301) 689-2117|http://eckhartbaptist.org/
+w1003555386|Mountain City Church|39.6552|-78.9301||19 Beall Street|Frostburg|MD|21532|(301) 689-6332|https://www.mountaincty.church/
 w1003701337|Saint Michael Catholic Church|39.6571|-78.9274|catholic|44 East Main Street|Frostburg|MD|21532|(301) 689-6767|https://divinemercymd.org/about/st-michael-frostburg/
-w1009603222|Winchester 1st Church of the Nazarene|39.1555|-78.1973|nazarene|181 Nazarene Drive|Winchester|VA|22601||https://www.w1naz.org/
-w1009758135|Creasaptown United Methodist Church|39.5929|-78.8349|methodist||Cresaptown|MD
-w1009758137|New Day Church|39.5894|-78.8402|||Cresaptown|MD
+w1009603222|Winchester 1st Church of the Nazarene|39.1555|-78.1973|nazarene|181 Nazarene Drive|Winchester|VA|22601|(540) 662-5165|https://www.w1naz.org/
+w1009758135|Creasaptown United Methodist Church|39.5929|-78.8349|methodist|14805 McMullen Hwy SW|Cresaptown|MD|21505|(301) 729-0052|http://www.twitter.com/cresapumc
+w1009758137|New Day Church|39.5894|-78.8402||15003 Wyoming Ave SW|Cresaptown|MD|21502|(301) 900-6602|https://newdayforall.org/giving/
 w1023994671|Annunciation Catholic Church|39.5195|-78.7703|catholic|8819 Frankfort Highway|Fort Ashby|WV|26719|(304) 298-3392|http://aoolsa.org/
 w1023996344|Assumption Catholic Church|39.4412|-78.9811|catholic|34 James Street|Keyser|WV|26726|(304) 788-2488|http://www.assumptionkeyserwv.org/
-w1024004291|Epiphany Catholic Church|39.0690|-78.9392|catholic|2029 State Route 55|Moorefield|WV|26836|(304) 434-2547
+w1024004291|Epiphany Catholic Church|39.0690|-78.9392|catholic|2029 State Route 55|Moorefield|WV|26836|(304) 434-2547|http://epiphanymn.org
 w1025053861|Saint Anthony Catholic Church|39.6436|-78.7717|catholic|121 Main Street|Ridgeley|MD|26753|(304) 298-3392|http://aoolsa.org/
-w1031308232|Eagle Heights Presbyterian Church|39.1804|-78.1674|presbyterian|403 South Loudoun Street|Winchester|VA|22601||https://www.eagleheightspca.org/
+w1031308232|Eagle Heights Presbyterian Church|39.1804|-78.1674|presbyterian|403 South Loudoun Street|Winchester|VA|22601|(540) 722-5650|https://www.eagleheightspca.org/
 w1057038641|Shiloh Baptist Church|39.0704|-78.0387|baptist||Boyce|VA
-w1070293819|Highland Baptist Church|39.6330|-78.7353|baptist||Cumberland|MD
-w1073332000|Mount Zion Church|39.7657|-78.0168|||Hancock|PA
-w1079805563|Bible Gospel Church|39.8450|-78.7136|||Hyndman|PA
+w1070293819|Highland Baptist Church|39.6330|-78.7353|baptist|11911 Messick Rd SE #8714|Cumberland|MD|21502|(301) 722-2699
+w1073332000|Mount Zion Church|39.7657|-78.0168|lutheran|10987 Little Cove Rd|Hancock|PA|17236|(717) 328-9001|http://www.elcm.org/Welcome.html
+w1079805563|Bible Gospel Church|39.8450|-78.7136||4866 Hyndman Rd|Hyndman|PA|15534|(814) 842-6255
 w1079837530|Mount Olive Church|39.9050|-78.7942|||Fairhope|PA
 w1079897081|Bedford Valley Church|39.8913|-78.6028|||Rainsburg|PA
 w1079897213|Bortz Church|39.8531|-78.6264|||Hyndman|PA
 w1079897402|Beans Cove Church|39.7924|-78.5776|||Cumberland|PA
-w1079897722|Bethel Church|39.7739|-78.6909|||Hyndman|PA
+w1079897722|Bethel Church|39.7739|-78.6909||2024 Bedford Valley Rd|Hyndman|PA|15522
 w1079900580|Wills Creek Church|39.7498|-78.7480|||Ellerslie|PA
 w1079900582|Union Gospel Mission|39.7719|-78.7979|||Cumberland|PA
-w1111926008|Christ Lutheran Church|39.6335|-78.8296|lutheran|1222 Vocke Road Southwest|LaVale|MD|21502
+w1111926008|Christ Lutheran Church|39.6335|-78.8296|lutheran|1222 Vocke Road Southwest|LaVale|MD|21502|(301) 729-1010|http://clclavale.org/
 w1115853150|Fellowship Ellerslie|39.7197|-78.7763|||Ellerslie|MD
-w1124038019|Ellerslie United Methodist Church|39.7197|-78.7772|methodist||Ellerslie|MD
-w1130939023|Calvary Bible Church|39.7132|-78.7798|nondenom||Ellerslie|MD
+w1124038019|Ellerslie United Methodist Church|39.7197|-78.7772|methodist|14309 Temple St|Ellerslie|MD|21529|(301) 724-4929|http://www.umc.org
+w1130939023|Calvary Bible Church|39.7132|-78.7798|nondenom|13901 S Gardner Ave|Ellerslie|MD|21529|(301) 722-2055|http://www.cbcellerslie.org/
 w1162510559|Church on National Highway|39.6570|-78.8099|||La Vale|MD
 w1188413181|Four Quarters Interfaith Sanctuary|39.7450|-78.3688||190 Walker Lane|Artemas|PA|17211
-w1188687365|Walnut Grove Church of the Brethren|39.0805|-78.9177|mennonite|3597 State Road 55|Moorefield|WV|26836
-w1192802322|Holy Trinity Evangelical Lutheran Church|39.9211|-78.9579|lutheran|525 Main Street|Berlin|PA|15530||https://www.holytrinityberlin.org/
+w1188687365|Walnut Grove Church of the Brethren|39.0805|-78.9177|mennonite|3597 State Road 55|Moorefield|WV|26836|(304) 434-2465
+w1192802322|Holy Trinity Evangelical Lutheran Church|39.9211|-78.9579|lutheran|525 Main Street|Berlin|PA|15530|(814) 267-5014|https://www.holytrinityberlin.org/
 w1192802371|Trinity United Church of Christ|39.9204|-78.9569|ucc|600 Main Street|Berlin|PA|15530|(814) 267-3234|https://www.berlinucc.org/
-w1192802374|Berlin Brethren Church|39.9203|-78.9561|mennonite|620 Main Street|Berlin|PA|15530||https://www.berlinbrethrenchurch.org/
-w1210178811|Gerrardstown United Methodist|39.3708|-78.0952|methodist||Inwood|WV
-w1210178814|Gerrardstown Presbyterian Church|39.3691|-78.0992|presbyterian||Inwood|WV
-w1210179210|Trinity Church|39.4237|-78.0455|||Martinsburg|WV
+w1192802374|Berlin Brethren Church|39.9203|-78.9561|mennonite|620 Main Street|Berlin|PA|15530|(814) 267-3863|https://www.berlinbrethrenchurch.org/
+w1210178811|Gerrardstown United Methodist|39.3708|-78.0952|methodist|110 Dominion Rd|Inwood|WV|25420|(304) 229-2351
+w1210178814|Gerrardstown Presbyterian Church|39.3691|-78.0992|presbyterian|318 Dominion Rd|Inwood|WV|25420|(304) 229-2316|http://gerrardstownpc.com
+w1210179210|Trinity Church|39.4237|-78.0455|lutheran|1643 Pitzers Chapel Rd|Martinsburg|WV|25403|(443) 800-5864|http://trinitylutheranarden.com
 w1227375594|First United Methodist Church|39.1875|-78.1657|methodist||Winchester|VA
 w1227389285|Old Stone Church|39.1854|-78.1599|presbyterian||Winchester|VA
-w1245949736|Wesley Chapel|39.3786|-78.2944||620 Chapel Hill Road|Cross Junction|VA|22625|(540) 888-8491
-w1256327789|Greenwood Church|39.1718|-78.1223|||Winchester|VA
-w1259149244|Central Chapel|39.4150|-78.1459||2546 Back Creek Valley Road|Hedgesville|WV|25427||https://centralchapel.com/
-w1265654169|Meade Memorial Episcopal Church|39.0580|-78.1038|episcopal||Boyce|VA
-w1265654175|White Post Methodist Church|39.0585|-78.1035|methodist||Boyce|VA
-w1275092950|Lighthouse of Hope Church|39.6098|-78.8029|pentecostal|11507 Moss Avenue|Cumberland|MD|21502||https://myloh.church|Su 10:00-11:45
-w1288064952|Asbury Methodist Church|39.9922|-78.0839|methodist||McConnellsburg|PA
+w1245949736|Wesley Chapel|39.3786|-78.2944|methodist|620 Chapel Hill Road|Cross Junction|VA|22625|(540) 888-8491|http://wesleychapel.org
+w1256327789|Greenwood Church|39.1718|-78.1223|baptist|779 Greenwood Rd|Winchester|VA|22602|(540) 665-0368|https://greenwoodbaptistwinc.multiscreensite.com/
+w1259149244|Central Chapel|39.4150|-78.1459||2546 Back Creek Valley Road|Hedgesville|WV|25427|(304) 229-3936|https://centralchapel.com/
+w1265654169|Meade Memorial Episcopal Church|39.0580|-78.1038|episcopal|192 White Post Rd|Boyce|VA|22663|(540) 821-7516|http://meadeepiscopal.org/
+w1265654175|White Post Methodist Church|39.0585|-78.1035|methodist|158 White Post Rd|Boyce|VA|22663|(540) 837-2154
+w1275092950|Lighthouse of Hope Church|39.6098|-78.8029|pentecostal|11507 Moss Avenue|Cumberland|MD|21502|(301) 729-2603|https://myloh.church|Su 10:00-11:45
+w1288064952|Asbury Methodist Church|39.9922|-78.0839|methodist|7404 Lincoln Hwy|McConnellsburg|PA|17228|(717) 485-9416
 w1301310949|Buck Valley Methodist Episcopal|39.7658|-78.2831|methodist||Hancock|PA
-w1301319633|Buck Valley New Testament Church|39.7709|-78.2893||6115 Buck Valley Road|Buck Valley|PA|17267
+w1301319633|Buck Valley New Testament Church|39.7709|-78.2893||6115 Buck Valley Road|Buck Valley|PA|17267|(814) 494-6789
 w1307305949|Mineral Church|39.4416|-78.8266|||Romney|WV
-w1310633899|Bedford Valley Assembly of God|39.8712|-78.6148|pentecostal||Rainsburg|PA
-w1317725493|Cedar Grove Church|39.8149|-78.1935|||Hancock|PA
-w133879971|Davis Memorial United Methodist Church|39.6017|-78.7327|methodist||Cumberland|MD
-w1341980649|Stines Chapel|39.2103|-78.1782||1482 North Frederick Pike|Winchester|VA
-w1341980659|Sunnyside Presbyterian Church|39.2078|-78.1707|presbyterian|1270 North Frederick Pike|Winchester|VA
-w1346217761|Iglesia Misión Cristiana Ciudad Deseada|39.1758|-78.0659|||Winchester|VA||||||es
-w1346217763|Keystone Baptist Church|39.1759|-78.0639|baptist||Winchester|VA
+w1310633899|Bedford Valley Assembly of God|39.8712|-78.6148|pentecostal|5973 Bedford Valley Rd|Rainsburg|PA|15522|(814) 356-3550|http://bedfordvalleyag.org/
+w1317725493|Cedar Grove Church|39.8149|-78.1935||5806 Flickerville Rd|Hancock|PA|17267|(717) 573-2330
+w133879971|Davis Memorial United Methodist Church|39.6017|-78.7327|methodist|14300 Uhl Hwy SE|Cumberland|MD|21502|(301) 724-3896
+w1341980649|Stines Chapel|39.2103|-78.1782||1482 North Frederick Pike|Winchester|VA|22603
+w1341980659|Sunnyside Presbyterian Church|39.2078|-78.1707|presbyterian|1270 North Frederick Pike|Winchester|VA|22603|(540) 662-4676|http://www.sunnysidepresbyterianchurch.org/
+w1346217761|Iglesia Misión Cristiana Ciudad Deseada|39.1758|-78.0659||72 Keystone Ln|Winchester|VA|22611|(540) 955-2393|https://www.misioncristianaciudaddeseada.com/|||es
+w1346217763|Keystone Baptist Church|39.1759|-78.0639|baptist|15 Keystone Ln|Winchester|VA|22611|(540) 955-3410|https://keystonebaptist.org/
 w1352445992|Pleasant Valley Church|39.2835|-78.1804||1619 Cedar Grove Road|Winchester|VA
 w1352667980|Salem Church of the Bretheren|39.0575|-78.2304|mennonite|435 Salem Church Road|Stephens City|VA|22655
-w1352669756|Fairview Church|39.0618|-78.1981||1132 Double Church Road|Stephens City|VA
+w1352669756|Fairview Church|39.0618|-78.1981||1132 Double Church Road|Stephens City|VA|22655|(540) 869-5156
 w1352669757|Friendship Church|39.0632|-78.1989||1086 Double Church Road|Stephens City|VA
 w1352688609|Cedar Cliff Church|39.0587|-78.2478||6460 Valley Pike|Vaucluse|VA
-w1352808601|Relief Church|39.1088|-78.2649||5275 Middle Road|Stephens City|VA
+w1352808601|Relief Church|39.1088|-78.2649|methodist|5275 Middle Road|Stephens City|VA|22602|(540) 869-5775|http://www.reliefumc.com/
 w1352810765|Lamps Memorial Church|39.1725|-78.2954||1772 Wardensville Gr|Winchester|VA
-w1352810766|Mount Pleasant United Methodist Church|39.1724|-78.2964|methodist|1800 Wardensville Gr|Winchester|VA
-w1352983113|Stephens City Mennonite Church|39.0778|-78.2237|mennonite|5522 Valley Pike|Stephens City|VA|22655
-w1352989541|Grace United Methodist Church|39.0278|-78.2793|methodist|7882 Main Street|Middletown|VA|22645||https://www.graceumcmiddletown-va.org/|Su 08:30,10:30
+w1352810766|Mount Pleasant United Methodist Church|39.1724|-78.2964|methodist|1800 Wardensville Gr|Winchester|VA|22602|(540) 877-1744|http://umc.org/
+w1352983113|Stephens City Mennonite Church|39.0778|-78.2237|mennonite|5522 Valley Pike|Stephens City|VA|22655|(540) 869-5037|https://www.stephenscitymennonite.org/
+w1352989541|Grace United Methodist Church|39.0278|-78.2793|methodist|7882 Main Street|Middletown|VA|22645|(540) 869-1008|https://www.graceumcmiddletown-va.org/|Su 08:30,10:30
 w1353222599|Saint Pauls Church|39.1275|-78.2968||4137 Cedar Creek|Winchester|VA
-w1353264330|Burnt Church|39.2275|-78.2020||168 Burnt Church Road|Winchester|VA
-w1359181132|Mount Hope Church|39.0866|-78.3437||1778 Coal Mine Road|Stephens City|VA
-w1359181168|Laurel Hill Church|39.0775|-78.3923||378 Laurel Hill Way|Strasburg|VA
-w1359206859|Woodbine Church|39.2877|-78.1192||626 Rest Church Road|Winchester|VA
-w1359209735|Grace Church|39.2640|-78.0623||643 Grace Church Road|Brucetown|VA
-w1359210385|Gainesboro United Methodist Church|39.2769|-78.2588|methodist|351 Gainesboro Road|Winchester|VA
-w1359212351|Round Hill United Methodist Church|39.1940|-78.2375|methodist|161 Northwestern Pike|Winchester|VA
-w1369707154|Boyce Baptist Church|39.0932|-78.0605|baptist||Boyce|VA
-w137165900|Saint Pauls Church|39.7175|-78.2525|||Hancock|MD
+w1353264330|Burnt Church|39.2275|-78.2020|presbyterian|168 Burnt Church Road|Winchester|VA|22603|(540) 662-7033|http://burntpres.org/
+w1359181132|Mount Hope Church|39.0866|-78.3437|presbyterian|1778 Coal Mine Road|Stephens City|VA|22657|(540) 465-5594
+w1359181168|Laurel Hill Church|39.0775|-78.3923||378 Laurel Hill Way|Strasburg|VA|22641|(540) 465-8058|https://www.instagram.com/laurelhillchristianchurch
+w1359206859|Woodbine Church|39.2877|-78.1192|pentecostal|626 Rest Church Road|Winchester|VA|22624|(540) 662-2471|http://www.woodbineag.org/
+w1359209735|Grace Church|39.2640|-78.0623|nondenom|643 Grace Church Road|Brucetown|VA|22624|(540) 662-1040|http://www.gbfchurch.com
+w1359210385|Gainesboro United Methodist Church|39.2769|-78.2588|methodist|351 Gainesboro Road|Winchester|VA|22603|(540) 888-1492|http://winchesterdistrictumc.org
+w1359212351|Round Hill United Methodist Church|39.1940|-78.2375|methodist|161 Northwestern Pike|Winchester|VA|22603|(540) 877-2317|http://www.roundhillchurch.com/
+w1369707154|Boyce Baptist Church|39.0932|-78.0605|baptist|1 W Main St|Boyce|VA|22620|(540) 837-1032|http://www.boycebaptistchurch.org/
+w137165900|Saint Pauls Church|39.7175|-78.2525|lutheran|3738 Resley Rd|Hancock|MD|21750|(301) 678-7180|http://www.stpaulhancockmd.org/
 w1375462166|Church on Graham, Shaw Street, and Rynex Avenue|39.6710|-78.9290|||Frostburg|MD
-w1376147172|Zion United Church of Christ|39.6551|-78.9224|ucc||Frostburg|MD
-w1376330420|Mt. Savage United Methodist Church|39.6960|-78.8793|methodist||Mount Savage|MD
+w1376147172|Zion United Church of Christ|39.6551|-78.9224|ucc|160 E Main St|Frostburg|MD|21532|(301) 689-2821|http://ucc.org/
+w1376330420|Mt. Savage United Methodist Church|39.6960|-78.8793|methodist|12619 New Row Rd NW|Mount Savage|MD|21545|(301) 264-3535
 w1378804997|Saint Joseph Catholic Church|39.5928|-78.9502|catholic|19925 Church Hill Road Southwest|Midland|MD|21542|(301) 463-6770|https://divinemercymd.org/about/st-joseph-midland/
 w1412535592|Seven Sorrows of the Blessed Virgin Mary Catholic Church|39.7760|-78.5993|catholic|2174 Beans Cove Road|Clearville|PA|15535|(814) 767-9522
-w142558696|Hancock United Methodist Church|39.6998|-78.1831|methodist||Hancock|MD
+w142558696|Hancock United Methodist Church|39.6998|-78.1831|methodist|170 W Main St|Hancock|MD|21750|(301) 678-6440|http://www.hancockumc.org
 w1428920681|Sarver Church|39.9545|-78.8307|||New Baltimore|PA
 w1446407242|Millwood Church|39.0739|-78.0415|||Boyce|VA
 w1446407406|Cunningham Parish Chapel|39.0722|-78.0360|||Boyce|VA
-w1446407477|Millwood United Methodist Church|39.0704|-78.0365|methodist||Boyce|VA
-w1446407597|Guilfield Church|39.0659|-78.0364|||Boyce|VA
+w1446407477|Millwood United Methodist Church|39.0704|-78.0365|methodist|700 Bishop Meade Rd|Boyce|VA|22620
+w1446407597|Guilfield Church|39.0659|-78.0364|baptist|21 Rocky Bank Rd|Boyce|VA|22620|(540) 837-2071
 w1450795917|Ss. Peter and Paul Orthodox Church|39.8907|-78.9765|orthodox|Tipple Road|Goodtown|PA|15530||https://www.saintmarysocacc.org/
 w1466927920|Saint James Church|39.0234|-78.4720|lutheran|21 Cedar Creek Road|Star Tannery|VA|22654
 w1466954003|Middletown Church|39.0405|-78.2854|||Middletown|VA
-w1468663229|Tomahawk Presbyterian Church|39.5302|-78.0439|presbyterian||Martinsburg|WV
+w1468663229|Tomahawk Presbyterian Church|39.5302|-78.0439|presbyterian|12896 Back Creek Valley Rd|Martinsburg|WV|25427|(304) 754-3898|http://www.tomahawkchurch.com/
 w1468663414|Mountain Side Tabernacle|39.4308|-78.0678|||Martinsburg|WV
 w1468667418|Salem United Methodist Church|39.4625|-78.0475|methodist||Martinsburg|WV
-w1468668024|Mount Pleasant Church|39.3342|-78.1340|||Inwood|WV
-w1468668142|Providence Church|39.5645|-78.0772|||Martinsburg|WV
-w1468668762|Buck Hill Church|39.4144|-78.1116|||Martinsburg|WV
+w1468668024|Mount Pleasant Church|39.3342|-78.1340|methodist|3654 Dominion Rd|Inwood|WV|25420|(540) 868-0404
+w1468668142|Providence Church|39.5645|-78.0772|nondenom|889 Providence Church Rd|Martinsburg|WV|25427|(304) 754-6144|http://www.providencebiblechurch.com/
+w1468668762|Buck Hill Church|39.4144|-78.1116|nondenom|2139 Buck Hill Rd|Martinsburg|WV|25420|(681) 900-3748
 w1468673531|Mount Carmel Church|39.3909|-78.1889|||Martinsburg|WV
-w1468675591|Johnsontown Brethren Church|39.5793|-78.0362|mennonite||Hedgesville|WV
-w1468676552|Tuscarora Presbyterian Church|39.4635|-78.0066|presbyterian||Martinsburg|WV
-w1468678454|Butlers Chapel|39.5065|-78.0160|||Martinsburg|WV
+w1468675591|Johnsontown Brethren Church|39.5793|-78.0362|mennonite|95 Conner Bowers Rd|Hedgesville|WV|25427|(304) 754-8668
+w1468676552|Tuscarora Presbyterian Church|39.4635|-78.0066|presbyterian|8854 Tuscarora Pike|Martinsburg|WV|25403|(304) 263-4579|http://www.tuscapres.org/
+w1468678454|Butlers Chapel|39.5065|-78.0160||29 Butlers Chapel Rd|Martinsburg|WV|25403|(304) 754-9788
 w1468681769|Payne Chapel|39.2898|-78.0538|||Brucetown|WV
 w1469459997|Bethel Church|39.2851|-78.7241|||Romney|WV
 w1469477134|Mountaindale Church|39.2491|-78.7093|||Romney|WV
@@ -370,176 +676,176 @@ w1475016325|Duckwalls Church|39.5664|-78.1841|||Berkeley Springs|WV
 w1475016873|Mount Pleasant United Methodist Church|39.5839|-78.2091|methodist||Berkeley Springs|WV
 w1475016968|Mount Tabor United Methodist Church|39.5404|-78.2626|methodist||Berkeley Springs|WV
 w1475686055|Souls Won Outreach|39.6366|-78.7624||130 Virginia Avenue|Cumberland|MD|21502
-w1476915602|Cumberland Gospel Hall|39.6359|-78.7521|||Cumberland|MD|||https://cumberlandgospelhall.wixsite.com/cumberlandgh
-w1476915623|Second Baptist Church|39.6386|-78.7603|baptist|1 Grand Avenue|Cumberland|MD|21502
-w1569471812|Old Salem Church|39.1302|-78.0826|||Winchester|VA
-w169487607|Piney Plains United Methodist Church|39.7029|-78.3564|methodist||Little Orleans|MD
-w197330777|Pentecostal Holiness Church|39.6533|-78.7791|pentecostal||Cumberland|MD
-w210676628|Church of the Shepherd|39.1849|-78.1520|||Winchester|VA
-w210689774|Iglesia Pentecostal Unida Hispana|39.1860|-78.1515|pentecostal|672 Virginia Avenue|Winchester|VA|22601|||||es
-w211077799|College Park Church of Christ|39.1593|-78.1480|churchofchrist||Winchester|VA
-w211404096|First Christian Church|39.1908|-78.1932|disciples|75 Merrimans Lane|Winchester|VA|22601
+w1476915602|Cumberland Gospel Hall|39.6359|-78.7521||700 E 1st St|Cumberland|MD|21502|(301) 707-4377|https://cumberlandgospelhall.wixsite.com/cumberlandgh
+w1476915623|Second Baptist Church|39.6386|-78.7603|baptist|1 Grand Avenue|Cumberland|MD|21502|(301) 722-5190|http://www.secondbaptistcumberland.org/contact-us
+w1569471812|Old Salem Church|39.1302|-78.0826|baptist|1362 Salem Church Rd|Winchester|VA|22620|(540) 837-1785|http://rumberger.com
+w169487607|Piney Plains United Methodist Church|39.7029|-78.3564|methodist||Little Orleans|MD|21766|(301) 478-2287|http://www.umc.org
+w197330777|Pentecostal Holiness Church|39.6533|-78.7791|pentecostal|660 Fayette St|Cumberland|MD|21502|(301) 876-4885
+w210676628|Church of the Shepherd|39.1849|-78.1520||645 Berryville Ave|Winchester|VA|22601|(540) 542-1776|http://www.churchofthegoodshepherdinc.com/
+w210689774|Iglesia Pentecostal Unida Hispana|39.1860|-78.1515|pentecostal|672 Virginia Avenue|Winchester|VA|22601|(219) 455-7359||||es
+w211077799|College Park Church of Christ|39.1593|-78.1480|churchofchrist|106 Purdue Dr|Winchester|VA|22602|(540) 662-9200|http://collegeparkva.com/
+w211404096|First Christian Church|39.1908|-78.1932|disciples|75 Merrimans Lane|Winchester|VA|22601|(540) 662-1334|http://www.firstchristianwinchester.org/
 w211404098|Dormition of the Virgin Mary Greek Orthodox Church|39.1921|-78.1884|orthodox|1700 Amherst Street|Winchester|VA|22601|(540) 667-1416|https://dormition.va.goarch.org/|Su 10:00-11:45
-w211846037|Shenandoah Valley Baptist Church|39.0993|-78.2070|baptist|4699 Valley Pike|Stephens City|VA|22655
+w211846037|Shenandoah Valley Baptist Church|39.0993|-78.2070|baptist|4699 Valley Pike|Stephens City|VA|22655|(540) 868-4020|http://www.svbcfamily.com/
 w212109385|Goodson Chapel & Recital Hall|39.1668|-78.1563|||Winchester|VA
-w213579864|Heritage Baptist Church|39.2239|-78.1266|baptist|2040 Martinsburg Pike|Winchester|VA
+w213579864|Heritage Baptist Church|39.2239|-78.1266|baptist|2040 Martinsburg Pike|Winchester|VA|22603|(540) 409-5552|https://tithely.app.link/heritage
 w222008359|Saint Patrick Catholic Church|39.6299|-78.3906|catholic|12517 Saint Patrick Road Southeast|Little Orleans|MD|21766|(301) 678-6339|https://sspeterpatrick.org/
-w236941715|Saint Vincent de Paul Catholic Church|39.6260|-78.2276|catholic|67 Liberty Street|Berkeley Springs|WV|25411|(304) 258-1311
-w237757481|Winchester Church of God|39.2200|-78.1937|pentecostal||Winchester|VA
+w236941715|Saint Vincent de Paul Catholic Church|39.6260|-78.2276|catholic|67 Liberty Street|Berkeley Springs|WV|25411|(304) 258-1311|https://www.stvincentdepaulcatholicchurchbs.com/
+w237757481|Winchester Church of God|39.2200|-78.1937|pentecostal|2080 N Frederick Pike|Winchester|VA|22603|(540) 667-8017|https://www.youtube.com/@wincog
 w256727320|Grace Community Church|39.1575|-78.1789|mennonite|2333 Roosevelt Boulevard|Winchester|VA|22601
 w295869662|Bethel Church|39.6570|-78.0778|||Hancock|WV
 w295873585|Pleasant Hill Church|39.6544|-78.0761|||Hancock|WV
 w295911836|Michaels Chapel United Methodist Church|39.6404|-78.1077|methodist||Hancock|WV
 w295935882|Chestnut Grove Church|39.6407|-78.0845|||Hancock|WV
 w302836042|Capon Chapel|39.2698|-78.4443|methodist|Christian Church Road|Capon Bridge|WV|26711
-w302876776|Hebron Baptist Church|39.2658|-78.3276|baptist||Gore|VA
-w302876831|Lighthouse Baptist Church|39.1927|-78.2208|baptist|2581 Northwestern Pike|Winchester|VA|22602||https://www.lighthousewinc.com/
+w302876776|Hebron Baptist Church|39.2658|-78.3276|baptist|208 Gore Rd|Gore|VA|22637|(540) 858-3112|http://hebronbaptistchurch.placeweb.site
+w302876831|Lighthouse Baptist Church|39.1927|-78.2208|baptist|2581 Northwestern Pike|Winchester|VA|22602|(540) 662-8873|https://www.lighthousewinc.com/
 w303420601|Sacred Heart Catholic Church|39.1889|-78.1898|catholic|130 Keating Drive|Winchester|VA|22601|(540) 662-5858|https://sacredheartwinchester.org/
 w303566227|Redland Church|39.3333|-78.3299|||Lake Holiday|VA
 w303822541|Mountain View Assembly of God|39.2771|-78.5028|pentecostal|7557 Northwestern Turnpike|Capon Bridge|WV|26711
-w304744074|Fairview Church|39.2901|-78.3782||464 Fairview Road|Gore|VA
-w352161539|Emmanuel Church|39.6870|-78.9695|||Frostburg|MD
-w356047774|Faith Independent Baptist Church|39.6710|-78.9290|baptist||Frostburg|MD
-w367832202|First Presbyterian Church Lonaconing|39.5681|-78.9799|presbyterian|1 East Main Street|Lonaconing|MD
+w304744074|Fairview Church|39.2901|-78.3782|lutheran|464 Fairview Road|Gore|VA|22637|(540) 858-2643
+w352161539|Emmanuel Church|39.6870|-78.9695|methodist|29 Pocahontas Rd|Frostburg|MD|21532|(301) 689-1570|http://www.umc.org
+w356047774|Faith Independent Baptist Church|39.6710|-78.9290|baptist|301 Shaw St|Frostburg|MD|21532|(301) 689-6294|http://fibaptistchurch.org
+w367832202|First Presbyterian Church Lonaconing|39.5681|-78.9799|presbyterian|1 East Main Street|Lonaconing|MD|21539|(301) 463-6759
 w376476929|Romney Church of Christ|39.3448|-78.7553|churchofchrist|293 North High Street|Romney|WV|26757
-w376533811|Our Lady of Grace Catholic Church|39.3460|-78.7629|catholic|299 School Street|Romney|WV|26757|(304) 822-5561
-w376534933|Romney Presbyterian Church|39.3438|-78.7572|presbyterian|100 West Rosemary Lane|Romney|WV|26757
+w376533811|Our Lady of Grace Catholic Church|39.3460|-78.7629|catholic|299 School Street|Romney|WV|26757|(304) 822-5561|http://www.ourladyofgraceromneywv.org
+w376534933|Romney Presbyterian Church|39.3438|-78.7572|presbyterian|100 West Rosemary Lane|Romney|WV|26757|(304) 822-5083|http://romneypresbyterianchurch.org/
 w376577756|Mooresville Church|39.6930|-78.0273|||Hancock|MD
-w376915166|Living Word Lutheran Church|39.6407|-78.7567|lutheran|800 Hill Top Drive|Cumberland|MD|21502||https://livingwordcumberland.org/
-w377688409|Berkeley Springs Seventh-day Adventist Church|39.5792|-78.2547|adventist|3606 Valley Road|Berkeley Springs|WV|25411
+w376915166|Living Word Lutheran Church|39.6407|-78.7567|lutheran|800 Hill Top Drive|Cumberland|MD|21502|(301) 777-0000|https://livingwordcumberland.org/
+w377688409|Berkeley Springs Seventh-day Adventist Church|39.5792|-78.2547|adventist|3606 Valley Road|Berkeley Springs|WV|25411|(304) 258-6620|http://www.berkeleyspringssda.org/
 w396468694|Zion Baptist Church|39.0181|-78.1645|baptist||White Post|VA|22663
 w396468695|Winchester Anglican Church|39.0612|-78.1389|episcopal|275 Double Tollgate Road|White Post|VA|22663
-w396485092|Nineveh Presbyterian Church|39.0124|-78.1679|presbyterian|5872 Winchester Road|Front Royal|VA|22630
-w396531941|Opequon Presbyterian Church|39.1392|-78.1955|presbyterian|217 Opequon Church Lane|Winchester|VA|22602
-w399345676|First United Methodist Church|39.6254|-78.2263|methodist|49 South Green Street|Berkeley Springs|WV|25411
+w396485092|Nineveh Presbyterian Church|39.0124|-78.1679|presbyterian|5872 Winchester Road|Front Royal|VA|22630|(540) 869-6422|http://ninevehpresbyterianchurch.org/
+w396531941|Opequon Presbyterian Church|39.1392|-78.1955|presbyterian|217 Opequon Church Lane|Winchester|VA|22602|(540) 662-1843|http://opequonchurch.org/
+w399345676|First United Methodist Church|39.6254|-78.2263|methodist|49 South Green Street|Berkeley Springs|WV|25411|(304) 258-2766|https://www.gofirst.org/
 w399345691|FUMC- The Blue|39.6091|-78.2191||440 Fearnow Road|Berkeley Springs|WV|25411
-w399547118|Love Assembly of God|39.5611|-78.2640|pentecostal||Berkeley Springs|WV
-w399560011|First United Methodist Church|39.6200|-78.2919|methodist||Berkeley Springs|WV
-w402273130|Berean Independent Baptist Church|39.5135|-78.7555|baptist||Fort Ashby|WV
+w399547118|Love Assembly of God|39.5611|-78.2640|pentecostal|42 Buzzard Acres Ln|Berkeley Springs|WV|25411|(304) 258-5151|http://www.ag.org
+w399560011|First United Methodist Church|39.6200|-78.2919|methodist|5317 Central Ave|Berkeley Springs|WV|25422|(304) 258-3455
+w402273130|Berean Independent Baptist Church|39.5135|-78.7555|baptist||Fort Ashby|WV||(304) 298-3922|http://www.bereanchurch.net
 w402273136|New Day Baptist Church|39.4948|-78.7594|baptist||Fort Ashby|WV
-w402273137|Springfield Assembly of God|39.4633|-78.7022|pentecostal||Fort Ashby|WV
-w417615862|Romney First Baptist Church|39.3433|-78.7600|baptist|325 West Main Street|Romney|WV|26757
-w417615868|Romney First United Methodist Church|39.3425|-78.7565|methodist|49 North High Street|Romney|WV|26757
+w402273137|Springfield Assembly of God|39.4633|-78.7022|pentecostal|9637 Cumberland Rd|Fort Ashby|WV|26763|(304) 822-5759|https://tithe.ly/give
+w417615862|Romney First Baptist Church|39.3433|-78.7600|baptist|325 West Main Street|Romney|WV|26757|(304) 822-3141|http://www.firstb.org
+w417615868|Romney First United Methodist Church|39.3425|-78.7565|methodist|49 North High Street|Romney|WV|26757|(304) 822-3023|http://firstunitedmethodistchurch.blogspot.com/
 w422222510|Stone Bridge Church|39.7219|-78.0591|||Hancock|PA
 w430803532|Methodist Church|39.3373|-78.9244|methodist||Keyser|WV
-w430817849|Covenant Baptist Church|39.3308|-78.7078|baptist|22554 Northwestern Turnpike, Romney, WV 26757 Northwestern Turnpike|Romney|WV|26757
+w430817849|Covenant Baptist Church|39.3308|-78.7078|baptist|22554 Northwestern Turnpike, Romney, WV 26757 Northwestern Turnpike|Romney|WV|26757|(304) 359-2684|http://cbcromney.org/
 w430817851|Ebenezer United Methodist Church|39.3299|-78.7062|methodist|22396 Northwestern Turnpike, Romney, WV 26757 Northwestern Turnpike|Romney|WV|26757
 w440798429|Saint Bridget of Ireland Catholic Chapel|39.1667|-78.0009|catholic|1020 West Main Street|Berryville|VA|22611|(540) 277-2943|https://sbichurch.org/
-w449417001|Calvary Bible Church|39.5997|-78.2402|nondenom|2065 Valley Road|Berkeley Springs|WV|25411
-w449418555|Berkeley Baptist Church|39.5942|-78.2412|baptist|172 Winchester Grade Road|Berkeley Springs|WV||(304) 258-4101|https://www.berkeleybaptistchurch.com/|Su 09:00-12:00
-w449434842|Berkeley Springs Presbyterian Church|39.6250|-78.2276|presbyterian|79 South Mercer Street|Berkeley Springs|WV|25411
-w468940985|Calvary Baptist Church|39.1887|-78.1787|baptist||Winchester|VA
-w472376049|Mount Carmel Baptist Church|39.1705|-78.1616|baptist||Winchester|VA|||https://mtcarmelbc.org/
-w474080068|First Presbyterian Church Sanctuary|39.1826|-78.1659|presbyterian||Winchester|VA
-w474081180|Market Street United Methodist Church|39.1820|-78.1652|methodist||Winchester|VA
+w449417001|Calvary Bible Church|39.5997|-78.2402|nondenom|2065 Valley Road|Berkeley Springs|WV|25411|(304) 258-1099|http://www.calvarybiblechurchwv.org
+w449418555|Berkeley Baptist Church|39.5942|-78.2412|baptist|172 Winchester Grade Road|Berkeley Springs|WV|25411|(304) 258-4101|https://www.berkeleybaptistchurch.com/|Su 09:00-12:00
+w449434842|Berkeley Springs Presbyterian Church|39.6250|-78.2276|presbyterian|79 South Mercer Street|Berkeley Springs|WV|25411|(304) 258-1352|http://bspcwv.com/
+w468940985|Calvary Baptist Church|39.1887|-78.1787|baptist|844 Amherst St|Winchester|VA|22601|(540) 667-2323|http://www.calvarywinchester.org/
+w472376049|Mount Carmel Baptist Church|39.1705|-78.1616|baptist|1317 S Pleasant Valley Rd|Winchester|VA|22601|(540) 667-6532|https://mtcarmelbc.org/
+w474080068|First Presbyterian Church Sanctuary|39.1826|-78.1659|presbyterian|116 S Loudoun St|Winchester|VA|22601|(540) 662-3824|https://linktr.ee/fpcwinc
+w474081180|Market Street United Methodist Church|39.1820|-78.1652|methodist|119 E Cork St|Winchester|VA|22601|(540) 667-7774|http://www.umc.org
 w479693354|Orleans Cross Roads Methodist Episcopal Church|39.6263|-78.3750|methodist||Little Orleans|MD
-w479705297|Woodrow Union Church|39.4992|-78.4367|||Paw Paw|WV
+w479705297|Woodrow Union Church|39.4992|-78.4367||3336 Pawpaw Rd|Paw Paw|WV|25434|(304) 947-7585|https://disciples.org/congregations/claiming-their-names
 w479708217|Forest Glen United Methodist Church|39.5171|-78.6347|methodist|5801 Green Spring Valley Road|Springfield|WV|26763
 w479728531|Salem Church|39.3904|-78.5517|||Romney|WV
 w480233240|Oakland United Methodist Church|39.4837|-78.2480|methodist||Martinsburg|WV
-w489179618|Mount Zion United Methodist Church|39.6348|-78.1478|methodist||Berkeley Springs|WV
-w560447791|Romney Assembly of God Church|39.3554|-78.7521|pentecostal|87 Mitchell Street|Romney|WV|26757
+w489179618|Mount Zion United Methodist Church|39.6348|-78.1478|methodist|5377 Martinsburg Rd|Berkeley Springs|WV|25411|(304) 433-6189
+w560447791|Romney Assembly of God Church|39.3554|-78.7521|pentecostal|87 Mitchell Street|Romney|WV|26757|(304) 822-4263|http://www.romneyassembly.org
 w560450403|Mount Pisgah United Methodist Church|39.3444|-78.7555|methodist|239 North High Street|Romney|WV|26757
-w560451988|Saint Stephen's Episcopal Church|39.3404|-78.7531|episcopal|316 East Main Street|Romney|WV|26757
+w560451988|Saint Stephen's Episcopal Church|39.3404|-78.7531|episcopal|316 East Main Street|Romney|WV|26757|(304) 822-5054|http://www.ststephensromney.org/
 w561141539|Springfield United Methodist Church|39.4497|-78.6950|methodist|25 Vine Street|Springfield|WV|26763
 w561141840|Springfield Presbyterian Church|39.4508|-78.6947|presbyterian|8325 Cumberland Road|Springfield|WV|26763
 w561145512|Levels United Methodist Church|39.4834|-78.5570|methodist|15595 Jersey Mountain Road|Levels|WV|25431
 w561146605|Mount Bethel Primitive Baptist Church|39.4013|-78.6544|baptist|Jersey Mountain Road|Three Churches|WV
 w561160845|Old Pine Church|39.2154|-78.9258|mennonite|Old Pine Church Road|Purgitsville|WV|26845
-w562337378|Augusta United Methodist Church|39.2941|-78.6412|methodist|17112 Northwestern Turnpike|Augusta|WV|26704
+w562337378|Augusta United Methodist Church|39.2941|-78.6412|methodist|17112 Northwestern Turnpike|Augusta|WV|26704|(304) 698-8098
 w564111415|Willow Chapel United Methodist Church|39.1388|-78.4907|methodist|9096 Back Creek Road|Capon Springs|WV|26823
 w564113636|Hebron Lutheran Church|39.1513|-78.5417|lutheran|10851 Carpers Pike|Yellow Spring|WV|26865
 w564114257|Hebron Lutheran Church Community Building|39.1508|-78.5421|lutheran|10851 Carpers Pike|Yellow Spring|WV|26865
-w566388440|Maranatha Baptist Church|39.3572|-78.7528|baptist|19 Parsons Avenue|Romney|WV|26757
+w566388440|Maranatha Baptist Church|39.3572|-78.7528|baptist|19 Parsons Avenue|Romney|WV|26757|(304) 822-3906|https://www.kjvchurches.com/churches/united-states/west-virginia/romney/maranatha-baptist-church-28
 w566391528|Romney Church of the Brethren|39.3576|-78.7521|mennonite|64 Parsons Avenue|Romney|WV|26757
-w583325639|God's Ark of Safety|39.6350|-78.9295|||Shaft|MD|||https://godsark.org/
+w583325639|God's Ark of Safety|39.6350|-78.9295||18606 Cherry Ln SW|Shaft|MD|21532|(301) 689-6655|https://godsark.org/
 w584494901|Glendale Church of the Brethren|39.7083|-78.5668|mennonite|21801 Flintstone Creek Road Northeast|Flintstone|MD|21530
-w603169822|LaVale Baptist Church|39.6398|-78.8299|baptist|1115 National Highway|Cumberland|MD|21502
-w618635273|Fairview Church|39.7540|-78.3834||1747 Crooked Run Road|Artemas|PA|17211
-w646993342|Old Furnace Church|39.5736|-78.7880|||Cumberland|WV
-w649286392|Saint Mark's Episcopal Church|39.6242|-78.2300|episcopal||Berkeley Springs|WV
-w649314916|Greenwood United Methodist Church|39.4408|-78.2354|methodist||Reynolds Store|WV
+w603169822|LaVale Baptist Church|39.6398|-78.8299|baptist|1115 National Highway|Cumberland|MD|21502|(301) 729-2364|http://lavalebaptist.com
+w618635273|Fairview Church|39.7540|-78.3834||1747 Crooked Run Road|Artemas|PA|17211|(717) 250-5858|https://newfairviewchurch.org/
+w646993342|Old Furnace Church|39.5736|-78.7880|mennonite|188 Old Furnace Rd|Cumberland|WV|26753|(304) 738-1650|https://oldfurnacechurch.org/
+w649286392|Saint Mark's Episcopal Church|39.6242|-78.2300|episcopal|180 S Washington St|Berkeley Springs|WV|25411|(304) 258-2440|http://stmarksberkeley.com/
+w649314916|Greenwood United Methodist Church|39.4408|-78.2354|methodist|12031 Winchester Grade Rd|Reynolds Store|WV|25411|(304) 267-2998
 w649319844|Mount Olivet United Methodist Church|39.5105|-78.2233|methodist||Berkeley Springs|WV
-w662218276|Mount Union Church|39.3843|-78.4913|||Capon Bridge|WV
-w666077967|Paw Paw Bible Church|39.5292|-78.4558|nondenom||Paw Paw|MD
+w662218276|Mount Union Church|39.3843|-78.4913||8888 Bloomery Pike|Capon Bridge|WV|25434|(540) 931-4855
+w666077967|Paw Paw Bible Church|39.5292|-78.4558|nondenom|185 Mc Coole Ave|Paw Paw|MD|25434||http://www.pawpawbiblechurch.com/
 w666173432|Paw Paw United Methodist Church|39.5338|-78.4583|methodist||Paw Paw|MD
-w666439239|Sulphur Springs United Methodist Church|39.5349|-78.4784|methodist||Paw Paw|MD
-w669529643|Kernstown United Methodist Church|39.1376|-78.1902|methodist|3239 Valley Pike|Winchester|VA|22602
+w666439239|Sulphur Springs United Methodist Church|39.5349|-78.4784|methodist|26600 Gorman Rd SE|Paw Paw|MD|21555|(301) 478-5007
+w669529643|Kernstown United Methodist Church|39.1376|-78.1902|methodist|3239 Valley Pike|Winchester|VA|22602|(540) 667-7298|http://kernstownumc.org/
 w670703015|Greenway Southern Baptist Church|39.0955|-78.1806|baptist||Stephens City|VA
 w671145469|Hostetter Church|39.7679|-78.9671|||Finzel|PA
-w671898288|Saint Patrick Catholic Church|39.6960|-78.8781|catholic|15706 Saint Patricks Church Road Northwest|Mount Savage|MD|21545|(301) 876-2800
+w671898288|Saint Patrick Catholic Church|39.6960|-78.8781|catholic|15706 Saint Patricks Church Road Northwest|Mount Savage|MD|21545|(301) 876-2800|http://www.saintpatrickschurch.org
 w673203008|White Oak Church|39.7694|-78.9130|||Finzel|PA
-w673203012|Mount Carmel Church|39.7693|-78.9123|||Wellersburg|PA
+w673203012|Mount Carmel Church|39.7693|-78.9123|lutheran|4829 Cumberland Hwy|Wellersburg|PA|15552|(814) 442-7364|https://mountainsaintslutheran.org/
 w673203014|Saint Johns Church|39.7741|-78.9120|||Wellersburg|PA
 w674423207|Saint Patrick Catholic Church|39.6555|-78.7641|catholic|201 North Centre Street|Cumberland|MD|21502|(301) 777-1750|https://www.olmcumberland.org/
 w674643155|Saints Peter and Paul Catholic Church|39.6526|-78.7673|catholic|125 Fayette Street|Cumberland|MD|21502|(301) 777-1750|https://www.olmcumberland.org/
-w674643996|Grace Baptist Church|39.6505|-78.7696|baptist|213 Greene Street|Cumberland|MD
-w675022491|Saint Paul's Lutheran Church|39.6518|-78.7681|lutheran||Cumberland|MD
-w676355870|Grace Memorial Church|39.6511|-78.7988|||La Vale|MD
+w674643996|Grace Baptist Church|39.6505|-78.7696|baptist|213 Greene Street|Cumberland|MD|21502|(301) 777-0823|http://www.gbcumberland.com
+w675022491|Saint Paul's Lutheran Church|39.6518|-78.7681|lutheran|15 N Smallwood St|Cumberland|MD|21502|(301) 722-6604|http://www.stpaulcumberland.org/
+w676355870|Grace Memorial Church|39.6511|-78.7988|nondenom|1005 Bishop Walsh Rd|La Vale|MD|21502|(301) 777-1670|http://www.graceuponthehill.com/
 w676477506|Holy Cross Episcopal Church|39.6416|-78.7494|episcopal||Cumberland|MD
 w676477510|Church of God|39.6382|-78.7494|pentecostal||Cumberland|MD
 w676534345|Zion United Church of Christ|39.6562|-78.7679|ucc||Cumberland|MD
-w676534346|Fairview Avenue United Methodist Church|39.6617|-78.7718|methodist||Cumberland|MD
+w676534346|Fairview Avenue United Methodist Church|39.6617|-78.7718|methodist|640 Fairview Ave|Cumberland|MD|21502|(301) 722-3300|http://umc.org/
 w676728081|First Brethren Church|39.6336|-78.7600|mennonite||Cumberland|MD
-w676728084|Bethel United Methodist Church|39.6360|-78.7595|methodist||Cumberland|MD
-w677815530|First Assembly of God Church|39.6277|-78.7668|pentecostal||Cumberland|MD
+w676728084|Bethel United Methodist Church|39.6360|-78.7595|methodist|336 Race St|Cumberland|MD|21502|(301) 777-1561|https://www.christchurchva.org
+w677815530|First Assembly of God Church|39.6277|-78.7668|pentecostal|21 E Elder St|Cumberland|MD|21502|(301) 777-2731|http://www.ag.org
 w677815557|Chapel Hill Temple Church|39.6389|-78.7615|||Cumberland|MD
 w677815625|Saint Mary of the Immaculate Conception Catholic Church|39.6395|-78.7582|catholic|300 East Oldtown Road|Cumberland|MD|21502|(301) 777-1750|https://www.olmcumberland.org/
-w677826637|Saint Johns Evangelical Lutheran Church|39.6341|-78.7623|lutheran||Cumberland|MD
+w677826637|Saint Johns Evangelical Lutheran Church|39.6341|-78.7623|lutheran|400 Arch St|Cumberland|MD|21502|(301) 724-7250
 w678173443|Mapleside United Methodist Church|39.6350|-78.7503|methodist||Cumberland|MD
-w678621794|Melvin United Methodist Church|39.6567|-78.7511|methodist||Cumberland|MD
+w678621794|Melvin United Methodist Church|39.6567|-78.7511|methodist|100 Reynolds St|Cumberland|MD|21502|(301) 777-3997|http://umc.org/
 w683476884|Morgan Chapel|39.3339|-78.0572|||Bunker Hill|WV
-w683476887|Hedges Chapel|39.5575|-78.0918|||Martinsburg|WV
-w699133622|Wesley United Methodist Church|39.1890|-78.1540|methodist||Winchester|VA
+w683476887|Hedges Chapel|39.5575|-78.0918||668 Mountain Lake Rd|Martinsburg|WV|25427|(304) 754-8258|https://hedges-chapel.org
+w699133622|Wesley United Methodist Church|39.1890|-78.1540|methodist|527 Van Fossen St|Winchester|VA|22601|(540) 667-7577|http://wesleywinchester.org/
 w700209453|Sherando Presbyterian Church|39.0798|-78.1897|presbyterian|751 Fairfax Pike|Stephens City|VA|22655
-w700209468|Valley Bible Church|39.0771|-78.2040|nondenom||Stephens City|VA|||https://www.valleybibleconnections.org/
-w700435123|Macedonia United Methodist Church|39.0979|-78.1577|methodist||Stephens City|VA
-w718209908|Christ Episcopal Church|39.1851|-78.1683|episcopal||Winchester|VA
-w718209910|First Baptist Church|39.1870|-78.1682|baptist||Winchester|VA
+w700209468|Valley Bible Church|39.0771|-78.2040|nondenom|578 Double Church Rd|Stephens City|VA|22655|(540) 869-7112|https://www.valleybibleconnections.org/
+w700435123|Macedonia United Methodist Church|39.0979|-78.1577|methodist|1941 Macedonia Church Rd|Stephens City|VA|22663|(540) 869-4874|http://www.macchurch.life/
+w718209908|Christ Episcopal Church|39.1851|-78.1683|episcopal|140 W Boscawen St|Winchester|VA|22601|(540) 662-5843|http://www.christchurchwinchester.org/
+w718209910|First Baptist Church|39.1870|-78.1682|baptist|205 W Piccadilly St|Winchester|VA|22601|(540) 662-5367|http://www.fbcwinc.org/
 w718500560|Saint John the Baptist Catholic Church|39.9836|-78.7755|catholic|101 Findley Street|New Baltimore|PA|15553|(814) 733-2210|https://www.newbaltimorecatholic.com
-w723888791|New Hope Alliance Church|39.1579|-78.1777|||Winchester|VA
-w730303698|Bethany House of the Lord|39.6346|-78.7602|mennonite||Cumberland|MD
-w732486891|Hancock Assembly of God|39.7177|-78.1752|pentecostal||Hancock|MD
-w733910417|Calvary Church of the Brethren|39.1496|-78.1616|mennonite||Winchester|VA
-w734204270|Southside Church of Christ|39.1424|-78.1731|churchofchrist||Winchester|VA
-w742859803|Church of the Brethren|39.0631|-78.9641|mennonite|115 Clay Street|Moorefield|WV|26836
+w723888791|New Hope Alliance Church|39.1579|-78.1777||2309 Papermill Rd|Winchester|VA|22601|(540) 722-4057|http://newhopewinchester.org
+w730303698|Bethany House of the Lord|39.6346|-78.7602|mennonite|306 Race St|Cumberland|MD|21502|(301) 722-0333|http://www.ub.org/
+w732486891|Hancock Assembly of God|39.7177|-78.1752|pentecostal|431 N Pennsylvania Ave|Hancock|MD|21750|(301) 678-5313|http://www.hancockag.com/
+w733910417|Calvary Church of the Brethren|39.1496|-78.1616|mennonite|578 Front Royal Pike|Winchester|VA|22602|(540) 662-2350|http://www.calvarycbc.org/
+w734204270|Southside Church of Christ|39.1424|-78.1731|churchofchrist|3136 Papermill Rd|Winchester|VA|22601|(540) 667-7511|http://www.cocsouthside.org/
+w742859803|Church of the Brethren|39.0631|-78.9641|mennonite|115 Clay Street|Moorefield|WV|26836|(304) 538-7311|http://www.brethren.org
 w750627941|Big Ridge Church|39.6866|-78.3551|||Little Orleans|MD
 w751151776|Saint Marks Church|39.9818|-78.4545|||Bedford|PA
-w751152966|Trinity Church|39.9700|-78.4637|||Bedford|PA
+w751152966|Trinity Church|39.9700|-78.4637|ucc|6701 Main Rd|Bedford|PA|15522|(814) 847-0025|http://Tithe.ly/give
 w751230838|McKendree Church|39.9198|-78.2492|||Breezewood|PA
 w751231865|Jerusalem Church|39.8516|-78.2501|||Hancock|PA
 w751232256|Sideling Hill Church|39.9070|-78.1538|||Breezewood|PA
 w751235781|Cedar Grove Church|39.9789|-78.2856|||Breezewood|PA
-w751235939|Mount Union Church|39.9738|-78.3228|||Everett|PA
+w751235939|Mount Union Church|39.9738|-78.3228|||Everett|PA|15537
 w751236442|Union Memorial Church|39.9570|-78.2973|||Everett|PA
-w751237272|Clear Creek Church|39.9959|-78.3561|||Everett|PA
+w751237272|Clear Creek Church|39.9959|-78.3561|mennonite|357 Eshelman Rd|Everett|PA|15537|(814) 652-6409|http://www.clearcreekbic.com/
 w751237505|Baughman Church|39.9690|-78.3462|||Everett|PA
-w751237648|Cherry Lane Church|39.9479|-78.3664|||Clearville|PA
+w751237648|Cherry Lane Church|39.9479|-78.3664|mennonite|1305 Cherry Ln|Clearville|PA|15535|(814) 652-6293|http://brethren.org
 w751238946|Mount Pleasant Church|39.9249|-78.2924|||Clearville|PA
 w751239081|Stevens Chapel|39.8985|-78.2922|||Clearville|PA
 w751239207|Rock Hill Church|39.9177|-78.3399|||Clearville|PA
 w751239486|Union Church|39.9224|-78.3873|||Clearville|PA
 w751251617|Mays Chapel|39.7685|-78.2305|||Hancock|PA
 w751432501|Pleasant Ridge Church|39.9277|-78.7429|||New Baltimore|PA
-w751433652|Greenville Church|39.7513|-78.9908|||Finzel|PA
+w751433652|Greenville Church|39.7513|-78.9908|lutheran|2706 Greenville Rd|Finzel|PA|15552|(814) 289-9512|https://greenville-lutheran-church.hub.biz
 w751434402|Saint Mary Catholic Church|39.7452|-78.9587|catholic|215 Warrens Mill Road|Meyersdale|PA|15552|(814) 662-2958||Su 11:00
-w751434969|Mount Olivet Church|39.8525|-78.8906|||Fairhope|PA
+w751434969|Mount Olivet Church|39.8525|-78.8906|methodist|178 Cook Rd|Fairhope|PA|15538|(814) 267-5873|https://www.mlumc.org
 w751435390|Saint Gregorys Church|39.9153|-78.9218|||Berlin|PA
 w752135658|Salem Mennonite Church|39.0108|-78.8255|mennonite||Moorefield|WV
 w753600812|Mount Salem Church|39.2186|-78.3862|||Shawneeland|VA
-w753605129|Ebenezer Church|39.2971|-78.3425|||Lake Holiday|VA
-w759192880|Yeager Church|39.9013|-78.5174|||Rainsburg|PA
+w753605129|Ebenezer Church|39.2971|-78.3425||2158 Ebenezer Church Rd|Lake Holiday|VA|22637|(317) 635-3318|http://www.disciples.org/congregation/listing/ebenezer-christian-church/claim
+w759192880|Yeager Church|39.9013|-78.5174|lutheran|3419 Main Rd|Rainsburg|PA|15522|(814) 847-2408|http://www.yeagerchurch.org/
 w759193009|Cove Church|39.9013|-78.5342|||Rainsburg|PA
 w762367843|Liberty Baptist Church|39.0812|-78.2198|baptist|Main Street|Stephens City|VA|22655
-w776307237|Saint Thomas Episcopal Church|39.7001|-78.1774|episcopal||Hancock|MD
+w776307237|Saint Thomas Episcopal Church|39.7001|-78.1774|episcopal|2 E High St|Hancock|MD|21750|(301) 678-6569|http://www.stthomashancock.org/
 w776307240|Saint Peter Catholic Church|39.7000|-78.1764|catholic|16 East High Street|Hancock|MD|21750|(301) 678-6339|https://sspeterpatrick.org/
-w815057202|Berlin Alliance Church|39.9243|-78.9619||725 Broadway Street|Berlin|PA|15530
-w821527162|Trinity Lutheran Church|39.0830|-78.2176|lutheran|810 Fairfax Street|Stephens City|VA|22655
-w849967802|Victory Church|39.1526|-78.1971|pentecostal|2870 Middle Road|Winchester|VA|22601
-w875150000|Blue Ridge Grace Brethren Church|39.1599|-78.1979|mennonite|1025 Cedar Creek Grade|Winchester|VA|22602||https://www.brgrace.com
-w933668484|LaVale United Methodist Church|39.6544|-78.8129|methodist||La Vale|MD
+w815057202|Berlin Alliance Church|39.9243|-78.9619||725 Broadway Street|Berlin|PA|15530|(814) 267-4663|http://www.berlinalliancechurch.org/
+w821527162|Trinity Lutheran Church|39.0830|-78.2176|lutheran|810 Fairfax Street|Stephens City|VA|22655|(540) 869-4019|https://subsplash.com/u/-37HHQC/give
+w849967802|Victory Church|39.1526|-78.1971|pentecostal|2870 Middle Road|Winchester|VA|22601|(540) 667-9400|http://www.victorywinchester.com/
+w875150000|Blue Ridge Grace Brethren Church|39.1599|-78.1979|mennonite|1025 Cedar Creek Grade|Winchester|VA|22602|(540) 667-9399|https://www.brgrace.com
+w933668484|LaVale United Methodist Church|39.6544|-78.8129|methodist|565 National Hwy|La Vale|MD|21502|(301) 722-6800
 w956961521|Winchester Wesleyan Church|39.1445|-78.1747|methodist||Winchester|VA
-w958319931|Warfordsburg Presbyterian Church|39.7547|-78.1897|presbyterian|12941 Buck Valley Road|Warfordsburg|PA|17267
+w958319931|Warfordsburg Presbyterian Church|39.7547|-78.1897|presbyterian|12941 Buck Valley Road|Warfordsburg|PA|17267|(717) 294-3028|http://www.wpc4faith.org/index.html
 w958825187|Centenary Reformed United Church of Christ|39.1815|-78.1647|ucc|202 South Cameron Street|Winchester|VA|22601
 w963623130|Emmanuel Episcopal Church|39.0620|-78.9652|episcopal|309 Winchester Avenue|Moorefield|WV|26836
-w989355752|Wardensville United Methodist Church|39.0765|-78.5938|methodist|125 East Main Street|Wardensville|WV|26851
+w989355752|Wardensville United Methodist Church|39.0765|-78.5938|methodist|125 East Main Street|Wardensville|WV|26851|(304) 874-3785|http://wardensville.net

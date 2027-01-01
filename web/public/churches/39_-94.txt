@@ -13,7 +13,7 @@ n358027249|Clear Creek Church|39.8861|-93.7891|||Jamesport|MO
 n358029491|Enoch Church|39.5764|-93.6366|||Blue Mound|MO
 n358029674|Eureka Church|39.8647|-93.3383|||Meadville|MO
 n358031149|Grand View Church|39.6981|-93.8369|||Breckenridge|MO
-n358032184|Hazel Grove Church|39.0078|-93.2772|||Marshall|MO
+n358032184|Hazel Grove Church|39.0078|-93.2772||21545 150th Trl|Marshall|MO|65351
 n358032452|Hickory Grove Church|39.3296|-93.9003|||Richmond|MO
 n358032659|Highland Church|39.7811|-93.7585|||Breckenridge|MO
 n358032861|Hopewell Church|39.6422|-93.9180|||Cowgill|MO
@@ -26,7 +26,7 @@ n358034595|Little Union Church|39.4972|-93.8660|||Cowgill|MO
 n358034883|Low Gap Church|39.5245|-93.7024|||Braymer|MO
 n358035367|Mc Corskie Church|39.6978|-93.7402|||Mooresville|MO
 n358035375|McBee Chapel|39.5244|-93.7555|||Braymer|MO
-n358035425|McCroskie Church|39.3839|-93.6194|||Carrollton|MO
+n358035425|McCroskie Church|39.3839|-93.6194|baptist|17350 CR 256|Carrollton|MO|64633|(660) 484-3157
 n358035597|Memorial Church|39.0478|-93.1027|||Marshall|MO
 n358035663|Midway Church|39.0292|-93.1960|||Marshall|MO
 n358036111|Morris Chapel|39.9692|-93.2522|||Purdin|MO
@@ -35,10 +35,10 @@ n358036265|Mount Carmel Church|39.4664|-93.6635|||Bogard|MO
 n358036586|Mount Olive Church|39.0570|-93.2099|||Marshall|MO
 n358036593|Mount Olive Church|39.4367|-93.7402|||Carrollton|MO
 n358036598|Mount Olive Church|39.9089|-93.8463|||Jamesport|MO
-n358036699|Mount Pleasant Church|39.3225|-93.7674|||Norborne|MO
+n358036699|Mount Pleasant Church|39.3225|-93.7674|baptist|49632 E 128th St|Norborne|MO|64668|(660) 484-3163|https://mobaptist.org/
 n358037762|New Garden Church|39.8509|-93.0513|||Brookfield|MO
 n358038002|New Salem Church|39.5714|-93.5652|||Blue Mound|MO
-n358038468|Oakland Church|39.6112|-93.4789|||Blue Mound|MO
+n358038468|Oakland Church|39.6112|-93.4789||10207 US-65|Blue Mound|MO|64643
 n358039365|Pisgah Church|39.0722|-93.4419|||Mount Leonard|MO
 n358039513|Pleasant Hill Church|39.4520|-93.4758|||Bogard|MO
 n358039606|Pleasant Point Church|39.8514|-93.2852|||Meadville|MO
@@ -53,7 +53,7 @@ n358041327|Salt Pond Church|39.0636|-93.3958|||Mount Leonard|MO
 n358041686|Shelburn Church|39.9657|-93.6479|||Trenton|MO
 n358041840|Shiloh Church|39.1147|-93.0958|||Marshall|MO
 n358041913|Siloam Church|39.5847|-93.0135|||Marceline|MO
-n358042068|Smith Chapel|39.0342|-93.1194|||Marshall|MO
+n358042068|Smith Chapel|39.0342|-93.1194||17010 Mahogany Ave|Marshall|MO|65340|(660) 886-7705
 n358042192|South Eagle Church|39.7275|-93.1199|||Brookfield|MO
 n358044247|Union Church|39.1825|-93.2835|||Marshall|MO
 n358044252|Union Church|39.4486|-93.7022|||Carrollton|MO
@@ -62,108 +62,212 @@ n358044858|Wakenda Church|39.3695|-93.3838|||Wakenda|MO
 n358045390|Wesley Chapel|39.4742|-93.8144|||Braymer|MO
 n358046368|Zion Church|39.5109|-93.0899|||Mendon|MO
 n358047735|Bethlehem Church|39.4131|-93.4391|||Carrollton|MO
-r14061321|Hamilton United Methodist Church|39.7465|-93.9990|methodist||Hamilton|MO
-w1053490298|Sacred Heart Parish|39.7408|-93.9969|catholic||Hamilton|MO
-w1053490300|Hamilton Federated Church|39.7417|-93.9986|||Hamilton|MO
+o102293061257052|Marshall church of Christ|39.1213|-93.1756|churchofchrist|159 Park Ave|Marshall|MO|65340|(727) 505-9109|http://www.marshallchurchofchrist.net/
+o103875127586163|Mt Calvary Baptist Church|39.2777|-93.9488|baptist|1601 E Main St|Richmond|MO|64085|(816) 776-6868|http://www.rmcb.org
+o104857374609378|First United Methodist Church|39.1203|-93.1937|methodist|225 E Arrow St|Marshall|MO|65340|(660) 886-9697|http://www.umc660.org/
+o105096609832821|Assembly of God Church|39.3686|-93.5032|pentecostal|906 N Ely St|Carrollton|MO|64633|(660) 542-1741|http://www.ag.org
+o106680080970276|Lexington United Methodist Church|39.1609|-93.8812|methodist|1211 S Business Hwy 13|Lexington|MO|64067|(660) 259-2483|http://www.lexmoumc.org/
+o106729400874637|Tina Baptist Church|39.5373|-93.4431|baptist|306 Miller St|Tina|MO|64682|(660) 622-4228
+o110147436736153|North Street United Methodist Church|39.1217|-93.2005|methodist|367 W North St|Marshall|MO|65340|(660) 886-5699|http://www.umc.org
+o111833672317229|Trinity Lutheran Church|39.0999|-93.5467|lutheran|310 Waverly Ave|Alma|MO|64001|(660) 674-2784|https://www.trinitylutheranchurch.com
+o112567873213176|Oasis Dinner Church in Corder|39.0960|-93.6379||315 N Elizabeth St|Corder|MO|64021|(660) 641-3412|http://oasisdinnerchurch.shutterfly.com/
+o113297026890989|God's Garden Church|39.7878|-93.0693||122 N Monroe St|Brookfield|MO|64628|(660) 258-2275|https://god-s-garden-church.hub.biz
+o114572121617885|Waverly Baptist Church|39.2073|-93.5144|baptist|208 E Walnut St|Waverly|MO|64096|(660) 493-2572|https://www.facebook.com/waverlybc/
+o120326180936737|First Baptist Church|39.7607|-93.7993|baptist|220 S 10th St|Breckenridge|MO|64625|(660) 644-5543|http://www.abc-usa.org
+o124192479947268|New Life Church|39.3580|-93.4954||13 E Washington St|Carrollton|MO|64633||http://mynewlifemo.com/
+o133124031792856|Second Missionary Baptist Church|39.1854|-93.8808|baptist|1201 Main St|Lexington|MO|64067|(660) 259-2793|http://www.secondb.org
+o136534974811508|Highview Baptist Church|39.7957|-93.5363|baptist|713 Milwaukee Ave|Chillicothe|MO|64601|(660) 646-7233|https://www.hvbcmo.org/
+o137078336892119|Southside Baptist Church|39.3556|-93.4919|baptist|301 E Shanklin St|Carrollton|MO|64633|(660) 542-3164|https://www.sbc.net/
+o137849873501704|Gallatin First Christian Church|39.9005|-93.9550||1501 S Main St|Gallatin|MO|64640|(660) 663-3415|http://gallatinmofcc.org/
+o138824411599370|St. Mary's Catholic Parish|39.3557|-93.4935|catholic|211 E Shanklin St|Carrollton|MO|64633|(660) 542-1259|http://carrollraycatholic.church/
+o141856560958574|Zion Mayview AME Church|39.0511|-93.8381|methodist|701 W Heth St|Mayview|MO|64071|(913) 944-1048
+o146402679754599|Faith View Ministries|39.9860|-93.8078||20524 314th St|Jamesport|MO|64648|(660) 654-2555
+o146630288362927|United Methodist Church|39.4241|-93.1306|methodist|201 N Jackson St|Brunswick|MO|65236|(660) 548-3264|http://www.umc.org
+o148482223488573|Meadville Methodist Parsonage|39.7883|-93.3014|methodist|105 E Crandall St|Meadville|MO|64659|(660) 938-4695|http://www.umc.org/
+o152276193386003|Lexington Restoration Branch|39.1690|-93.8772||616 S Business Hwy 13|Lexington|MO|64067|(660) 259-3237|http://www.ralphojones.com
+o155267047580127|Christ Episcopal Church|39.1846|-93.8797|episcopal|1300 Franklin Ave|Lexington|MO|64067|(505) 660-7786|http://www.christchurchlexington.diowestmo.org/
+o157715841246761|Brunswick First Christian Church|39.4239|-93.1315|baptist|109 N Polk St|Brunswick|MO|65236|(660) 548-3232|http://www.bbcny.org
+o158625358938374|Lexington First Assembly Of God|39.1668|-93.8778|pentecostal|2090 Berkeley St|Lexington|MO|64067|(573) 480-4145|http://www.lexington1ag.com/
+o161244254577969|Christ Evangelical Lutheran Church|39.2786|-93.9977|lutheran|39773 Business Highway 10|Richmond|MO|64085|(816) 615-0128|http://www.christlutheranrichmond.org/
+o167513760724749|Mendon United Methodist Church|39.5909|-93.1327|methodist|3rd St|Mendon|MO|64660|(660) 272-3368
+o167637218043872|First Baptist Church|39.7806|-93.0752|baptist|314 S Caldwell St|Brookfield|MO|64628|(660) 258-2119
+o167930195770786|First Baptist Church|39.5873|-93.7969|baptist|201 MO-116|Braymer|MO|64624|(660) 645-2724
+o169017190884227|United Faith Apostolic Church|39.2221|-93.0599|pentecostal|300 Walnut St|Slater|MO|65349|(660) 631-5333
+o17093591606378|Friends In Christ Church|39.9177|-93.9619||402 N Main St|Gallatin|MO|64640
+o171663952747484|Community Christian Center|39.1308|-93.9939||710 MO-224|Wellington|MO|64097|(816) 934-2707|http://cccforyou.org/
+o172425504220958|Iglesia El Monte Sinai|39.0961|-93.1958||2111 S Odell Ave|Marshall|MO|65340|(660) 202-0213||||es
+o173434675922052|First Christian Church|39.8009|-93.0754|disciples|1416 N Main St|Brookfield|MO|64628|(660) 258-2253|http://www.fccbrookfield.org/
+o176332981249814|Olivet Free Will Baptist Church|39.1287|-93.2023|baptist|644 N Franklin Ave|Marshall|MO|65340|(660) 886-8220|http://socket.net
+o176367663378280|St. Isidore's Anglican Catholic Church|39.1742|-93.8749|episcopal|601 S Business Hwy 13|Lexington|MO|64067|(660) 251-8684
+o178318823386586|Christian Fellowship Ministry|39.3290|-93.9836||40513 W 134th St|Richmond|MO|64085|(816) 776-3997|http://cfmchurch.com/
+o178832954534693|New Life Brookfield|39.7828|-93.0707||216 Market St|Brookfield|MO|64628|(660) 646-2500|http://mynewlifemo.com/
+o18311775443813|Family Worship Center|39.0874|-93.1986||225 W Drake Rd|Marshall|MO|65340|(660) 886-9576
+o18503734532785|Victory Christian Fellowship|39.2059|-93.5309||903 W Walnut St|Waverly|MO|64096|(660) 493-2434|http://vcfwaverly.com
+o185261994485031|Baptist Church First|39.0528|-93.8293|baptist|109 E Marshall St|Mayview|MO|64071|(660) 237-4336|http://firstb.org
+o185562252178839|Zion United Church of Christ|39.0531|-93.8290|ucc|105 N Mary St|Mayview|MO|64071|(660) 237-4355|http://ucc.org/
+o186266659323286|United Pentecostal Church|39.1159|-93.2054|pentecostal|669 W Vest St|Marshall|MO|65340|(660) 831-5363|http://www.upci.org
+o191648606718967|Open Door Baptist Church - Marshall|39.1079|-93.1762|baptist|1300 E Watermill Rd|Marshall|MO|65340|(660) 236-2977
+o192081581704817|Coloma Baptist Church|39.5325|-93.5228|baptist|15698 R 2250|Bogard|MO|64622|(660) 622-4337
+o192505419797719|Community of christ|39.1042|-93.2112||924 W Morrow St|Marshall|MO|65340|(660) 886-9580|http://www.cofchrist.org
+o193192351472620|Free Will Baptist Church of Pennytown|39.0164|-93.1797|baptist||Marshall|MO
+o202166706169444|Waverly United Methodist Church|39.2093|-93.5180|methodist|116 W Kelling Ave|Waverly|MO|64096|(660) 493-2630|https://www.youtube.com/@WaverlyMOUMC
+o203336771024964|Church Jamesport|39.9706|-93.8014||608 S Broadway St|Jamesport|MO|64648|(660) 684-6770
+o204401767477450|Zion United Methodist CH of Indn Grv|39.5086|-93.0352|methodist|23088 Highway F|Brunswick|MO|65236|(660) 272-3742
+o204495192602736|Messenger Chapel|39.2724|-93.9762||601 S Thornton St|Richmond|MO|64085|(816) 534-0465
+o211220225827774|Grace Baptist Church|39.7896|-93.0684|baptist|324 Grant St|Brookfield|MO|64628|(660) 258-2287|http://www.gracebc.net
+o211626226605143|Proctorville Community Church|39.6694|-93.7865|nondenom|13967 NE State Route O|Braymer|MO|64624
+o221335158521661|Mount Olive Baptist Church|39.1182|-93.1896|baptist|512 E Washington St|Marshall|MO|65340|(660) 886-9541|https://www.mtoliverectortown.org/who-we-are/history
+o226928549868649|Marshall Church of the Nazarene|39.1210|-93.2081|nazarene|782 W North St|Marshall|MO|65340|(660) 886-6464|http://marshallnazarene.com
+o22995824125559|Methodist Church|39.9138|-93.9622|methodist|111 S Market St|Gallatin|MO|64640|(660) 663-3431
+o231892383195509|Grand Oaks Baptist Assembly, Inc.|39.8273|-93.6085|baptist||Chillicothe|MO||(660) 646-1906|http://www.grandoaks.camp/
+o232971409564881|United Methodist Church|39.1326|-93.9830|methodist|Highway 131|Wellington|MO|64097|(816) 934-2400|http://www.umc.org
+o236478243604214|Enon Baptist Church|39.5764|-93.6363|baptist|12441 MO-F|Dawn|MO|64638
+o24007281318257|Richmond Christian Chapel|39.2690|-93.9573||801 Wollard Blvd|Richmond|MO|64085|(816) 776-3403|http://Go2RCC.com/
+o245287219721200|St. Paul's Church-Blackburn, MO|39.1104|-93.4833||607 N Main St|Blackburn|MO|65321
+o246669683551217|Powerhouse Ministries|39.1216|-93.2092||103 N Miami Ave|Marshall|MO|65340|(660) 886-8510|http://powerhouseministries.tv
+o247058104724989|Odessa Restoration Branch|39.0130|-93.9660||6783 MO-131|Odessa|MO|64076|(816) 633-7056
+o248682737227807|Southside Assembly of God|39.1047|-93.2109|pentecostal|925 W Morrow St|Marshall|MO|65340|(660) 886-9700|http://www.southsideag.church/
+o254166454754389|Mary Immaculate Catholic Church|39.9109|-93.9612|catholic|409 S Main St|Gallatin|MO|64640|(660) 663-2146|http://www.mi-gallatin.org/
+o254903312821802|Assembly of God Church|39.9132|-93.9583|pentecostal|208 S Willow St|Gallatin|MO|64640|(660) 663-3213|http://www.ag.org
+o257068404043682|Pleasant Ridge Baptist Church|39.8294|-93.7082|baptist|3774 Liv 526|Chillicothe|MO|64601
+o260002337342584|Saint Boniface Catholic Church|39.4239|-93.1292|catholic|203 E Harrison St|Brunswick|MO|65236|(660) 388-5590
+o2625620155137|Corder Baptist Church|39.1001|-93.6392|baptist|301 N Main St|Corder|MO|64021|(660) 394-2692
+o263824746420226|Faith Baptist Church|39.0152|-93.7338|baptist|7430 S Highway 13|Higginsville|MO|64037|(660) 584-3371|http://www.faith-higginsville.org/
+o265397889379090|Carrollton Church of the Nazarene|39.3698|-93.5000|nazarene|402 W 10th St|Carrollton|MO|64633|(660) 322-6055
+o269113129555444|Marshall Baptist Temple|39.1158|-93.2177|baptist|1595 W Vest St|Marshall|MO|65340|(660) 886-5054
+o269981706967104|Bethel Mennonite Church|39.3939|-93.9329|mennonite|16724 Highway B|Richmond|MO|64085|(816) 776-3900
+o270101719611850|St John Lutheran Church|39.4231|-93.1273|lutheran|319 E Broadway St|Brunswick|MO|65236|(660) 548-3642|https://stjohn.tv
+o277300742855905|Brookfield Church of the Nazerine|39.7769|-93.0664|nazarene|720 Ray Rd|Brookfield|MO|64628|(660) 258-5195|http://nazarene.org
+o278277360399483|Calvary Baptist Church|39.0096|-93.9618|baptist|7995 Outer Rd|Odessa|MO|64076|(816) 230-4200|http://www.cbcodmo.org/
+o281076339163135|Immanuel Lutheran Waverly MO|39.2093|-93.5180|lutheran|116 W Kelling Ave|Waverly|MO|64096|(660) 394-2337|http://www.immanuellutheranchurch.com
+o29177985494320|Harvest Bible Church|39.6681|-93.6345|nondenom|7743 Hwy C|Dawn|MO|64638|(660) 973-7657|https://myharvestbible.church/
+o31606563852931|Bosworth Christian Church|39.4693|-93.3358||106 Missouri Ave|Bosworth|MO|64623|(660) 534-7333
+o32328242811631|Cotton Creek Cowboy Chapel|39.3511|-93.9757||40706 E 144th St|Richmond|MO|64085|(816) 301-6909|http://www.cottoncreekcowboychapel.org/
+o32529441620340|Millville United Methodist Church|39.4055|-93.9190|methodist|43146 State Hwy K|Richmond|MO|64085|(816) 470-5102
+o3359470805968|Lifepoint Church|39.7915|-93.5526||434 Locust St|Chillicothe|MO|64601|(660) 973-2639|http://www.lifepoint-church.com/
+o34381346890125|Bethany Baptist Church|39.1050|-93.1884|baptist|1512 S Conway Ave|Marshall|MO|65340|(660) 886-2824|http://www.go2bethany.com/
+o37448698288993|St Paul Baptist Church|39.0762|-93.7191|baptist|110 W 19th St|Higginsville|MO|64037|(660) 584-2486
+o46794763298123|Braymer Christian Church|39.5897|-93.7949|methodist|E 4th St|Braymer|MO|64624|(660) 645-2055|https://www.moumethodist.org/churchdetail/1716700
+o47246919419557|First Baptist Church|39.9103|-93.9673|baptist|511 W Richardson St|Gallatin|MO|64640|(660) 663-2331|http://www.firstbaptistgallatinmo.org/
+o52149128452488|Tienda Eben Ezer|39.1198|-93.1974||165 S Lafayette Ave|Marshall|MO|65340|(660) 831-1330|https://www.restaurantji.com/mo/marshall/tienda-ebenezer-
+o52307873649604|Apostolic Lighthouse Church of Hamilton MO|39.7541|-93.9988|pentecostal|7835 MO-13|Hamilton|MO|64644|(816) 284-5161|https://alchamiltonmo.com/
+o53126516366010|First Baptist Church|39.1770|-93.8772|baptist|525 S Business Hwy 13 #1437|Lexington|MO|64067|(660) 259-3915|http://www.fbclexmo.com/
+o56157085303423|Gilliam Baptist Church|39.2340|-93.0045|baptist|205 W Main St|Gilliam|MO|65330|(660) 784-2370
+o58262505654232|United Church Of Tina|39.5383|-93.4390||400 N Main St|Tina|MO|64682|(660) 622-4125
+o58650051733809|Iglesia De Jesucristo Nueva Esperanza en Marshall Mo|39.1047|-93.2099||925 W Morrow St|Marshall|MO|65340|(682) 338-2056||||es
+o77741889391920|Iglesia De Dios Libres Por Cristo|39.1236|-93.1995||315 N Banquet Drive|Marshall|MO|65340|(660) 202-9744||||es
+o79503165523254|United Methodist Church|39.1010|-93.6398|methodist|316 Main St|Corder|MO|64021|(660) 394-2450|http://www.umc.org
+o79531202106536|Church of Christ|39.0766|-93.7343|churchofchrist|1061 W 19th St|Higginsville|MO|64037|(660) 584-3348|http://church-of-christ.org
+o80646260973861|Grace Church|39.2714|-93.9793||606 S Camden St|Richmond|MO|64085|(816) 776-5901
+o8174758692642|St John CME Church|39.2784|-93.9465||1625 E Main St|Richmond|MO|64085|(816) 776-6998
+o82001314916819|Dockery Baptist Church|39.3611|-93.9841|baptist|15049 Dockery Rd|Richmond|MO|64085|(816) 984-9944
+o84762428181766|First Assembly of God Church|39.0771|-93.7341|pentecostal|1050 W 19th St|Higginsville|MO|64037|(660) 584-2225|http://higginsvilleassembly.com/
+o85303010691054|Presbyterian Disciples Church|39.1846|-93.8837|presbyterian|914 Franklin Ave|Lexington|MO|64067|(660) 259-2102|http://www.pdclexmo.com/
+o87679491796308|Bridge To Hope Ministries|39.0791|-93.7185||203 W 16th St|Higginsville|MO|64037|(816) 463-5236|http://bridgetohope1.org/
+o88872290497471|Living Faith Christian|39.8937|-93.0337||27216 Ingel Rd|Brookfield|MO|64628|(660) 258-2201|http://www.thefaithoncedelivered.info
+o9016918656767|First Baptist Church|39.2370|-93.9379|baptist|100 W 6th St|Henrietta|MO|64036|(816) 494-5575|http://fbchenriettamo.org
+r14061321|Hamilton United Methodist Church|39.7465|-93.9990|methodist|505 N Davis St|Hamilton|MO|64644|(816) 583-2325|http://www.hamiltonmc.org/
+w1053490298|Sacred Heart Parish|39.7408|-93.9969|catholic|205 E Middle St|Hamilton|MO|64644|(816) 583-1117|http://www.sacredheart-hamilton.org
+w1053490300|Hamilton Federated Church|39.7417|-93.9986||210 S Davis St|Hamilton|MO|64644|(816) 583-2486|http://www.disciples.org/congregation/listing/hamilton-federated-church/claim
 w1053490317|Wells of Joy Church|39.6857|-93.9601|nondenom||Hamilton|MO||||Su 10:45
 w1103899951|Church of Christ|39.7454|-93.9992|churchofchrist||Hamilton|MO
-w1177952026|Turning Point Church|39.8256|-93.5477|||Chillicothe|MO
-w1182340156|Slater Christian Church|39.2224|-93.0617||348 North Main Street|Slater|MO|65349
+w1177952026|Turning Point Church|39.8256|-93.5477||2971 N Washington St|Chillicothe|MO|64601|(660) 240-0555|https://www.turningpoint-chilli.church/
+w1182340156|Slater Christian Church|39.2224|-93.0617||348 North Main Street|Slater|MO|65349|(660) 464-0332|http://www.lifechurchmo.church/
 w1182340181|Slater Methodist Church|39.2200|-93.0650|methodist|317 West Emma Street|Slater|MO|65349
 w1182340182|Saint Joseph Catholic Church|39.2197|-93.0659|catholic||Slater|MO|||https://stjosephslater.net/
-w1182340183|First Baptist Church of Slater|39.2196|-93.0647|baptist||Slater|MO|||http://www.slaterfbc.faithweb.com/
+w1182340183|First Baptist Church of Slater|39.2196|-93.0647|baptist|308 W Maple St|Slater|MO|65349|(660) 529-3611|http://www.slaterfbc.faithweb.com/
 w1182340230|Slater Assembly of God Church|39.2227|-93.0637|pentecostal||Slater|MO
-w1182386055|Peace Lutheran Church|39.2209|-93.0688|lutheran||Slater|MO
-w1182400765|Saint Paul's Free Will Baptist Church|39.2176|-93.0552|baptist||Slater|MO
+w1182386055|Peace Lutheran Church|39.2209|-93.0688|lutheran|408 Porter St|Slater|MO|65349|(660) 631-0221|http://plchurch.org
+w1182400765|Saint Paul's Free Will Baptist Church|39.2176|-93.0552|baptist|329 S Emmerson St|Slater|MO|65349|(660) 529-2844
 w1189282248|Norborne United Methodist Church|39.3025|-93.6757|methodist|108 East 2nd Street|Norborne|MO|64668
-w1189282287|First Baptist Church|39.3014|-93.6767|baptist||Norborne|MO
-w1189282299|Sacred Heart Catholic Church|39.3004|-93.6743|catholic||Norborne|MO
-w1189291269|Trinity Lutheran Church|39.3050|-93.6780|lutheran|204 North Pine Street|Norborne|MO|||https://www.facebook.com/TrinityNorborne/
-w1189930406|United Methodist Church|39.2787|-93.9788|methodist|212 West Main Street|Richmond|MO|64085|(816) 776-2122|||w
-w1189930419|First Baptist Church|39.2787|-93.9802|baptist|306 West Main Street|Richmond|MO|64085
-w1190054369|Lighthouse Baptist Church|39.2793|-93.9743|baptist|204 East North Main Street|Richmond|MO|64085
-w1190054389|Second Baptist Church|39.2786|-93.9757|baptist|112 East Main Street|Richmond|MO|64085
-w1190290716|Immaculate Conception Catholic Church|39.2730|-93.9795|catholic|602 South Camden Street|Richmond|MO
-w1190290724|Church of Christ|39.2756|-93.9768|churchofchrist|400 South Thornton Street|Richmond|MO|64085
-w1190290725|Assembly of God|39.2765|-93.9775|pentecostal|303 South College Street|Richmond|MO|64085
-w1190290729|New Beginnings Church|39.2754|-93.9748||407 South Shaw Street|Richmond|MO|64085
-w1190467009|Richmond Christian Union Church|39.2789|-93.9691||415 East North Main Street|Richmond|MO|64085
-w1190467015|United Christian Presbyterian Church|39.2827|-93.9700|presbyterian|501 North Spartan Drive|Richmond|MO
-w1190484036|Faith Lutheran Church|39.2733|-93.9639|lutheran|805 South Lexington Court|Richmond|MO|64085
-w1191274567|First Baptist Church|39.2698|-93.8321|baptist||Hardin|MO
+w1189282287|First Baptist Church|39.3014|-93.6767|baptist|300 S Pine St|Norborne|MO|64668|(660) 593-3451|http://www.abc-usa.org
+w1189282299|Sacred Heart Catholic Church|39.3004|-93.6743|catholic|403 S Walnut St|Norborne|MO|64668|(660) 593-3536|https://carrollraycatholic.church/sacred-heart
+w1189291269|Trinity Lutheran Church|39.3050|-93.6780|lutheran|204 North Pine Street|Norborne|MO|64668|(660) 593-3721|https://www.facebook.com/TrinityNorborne/
+w1189930406|United Methodist Church|39.2787|-93.9788|methodist|212 West Main Street|Richmond|MO|64085|(816) 776-2122|http://www.richmondunitedmethodist.com/||w
+w1189930419|First Baptist Church|39.2787|-93.9802|baptist|306 West Main Street|Richmond|MO|64085|(816) 776-2296|http://www.fbcrichmondmo.org/
+w1190054369|Lighthouse Baptist Church|39.2793|-93.9743|baptist|204 East North Main Street|Richmond|MO|64085|(816) 509-3480
+w1190054389|Second Baptist Church|39.2786|-93.9757|baptist|112 East Main Street|Richmond|MO|64085|(816) 776-5240|http://www.secondb.org
+w1190290716|Immaculate Conception Catholic Church|39.2730|-93.9795|catholic|602 South Camden Street|Richmond|MO|64085|(816) 470-2268|http://www.parishesonline.com/scripts/HostedSites/org.asp
+w1190290724|Church of Christ|39.2756|-93.9768|churchofchrist|400 South Thornton Street|Richmond|MO|64085|(816) 776-8635|http://www.richmondchurchofchrist.org/
+w1190290725|Assembly of God|39.2765|-93.9775|pentecostal|303 South College Street|Richmond|MO|64085|(816) 624-2557|https://www.richmondmoag.com/
+w1190290729|New Beginnings Church|39.2754|-93.9748||407 South Shaw Street|Richmond|MO|64085|(615) 430-8365|https://nbchurchrichmond.com
+w1190467009|Richmond Christian Union Church|39.2789|-93.9691||415 East North Main Street|Richmond|MO|64085|(816) 776-6488
+w1190467015|United Christian Presbyterian Church|39.2827|-93.9700|presbyterian|501 North Spartan Drive|Richmond|MO|64085|(816) 776-6494
+w1190484036|Faith Lutheran Church|39.2733|-93.9639|lutheran|805 South Lexington Court|Richmond|MO|64085|(816) 776-5550|http://www.faithlutheranrichmond.org
+w1191274567|First Baptist Church|39.2698|-93.8321|baptist|101 NE 2nd St|Hardin|MO|64035|(660) 398-4386|https://mobaptist.org/
 w1191274574|Hardin Christian Church|39.2691|-93.8310|||Hardin|MO
-w1191274575|Hardin United Methodist Church|39.2714|-93.8345|methodist|315 Northeast 1st Street|Hardin|MO|64035
-w1218924601|Baptist Church|39.4712|-93.3371|baptist||Bosworth|MO
-w1296234767|First Baptist Church of Wellington|39.1347|-93.9810|baptist||Wellington|MO|64097||https://fbcwellington.com/
-w1296234797|Saint Luke Evangelical Free Church|39.1312|-93.9927|||Wellington|MO
+w1191274575|Hardin United Methodist Church|39.2714|-93.8345|methodist|315 Northeast 1st Street|Hardin|MO|64035|(660) 398-4532|http://www.umc.org/
+w1218924601|Baptist Church|39.4712|-93.3371|baptist|213 N Kansas Ave|Bosworth|MO|64623|(660) 542-3424|http://www.leicestershirevillages.com
+w1296234767|First Baptist Church of Wellington|39.1347|-93.9810|baptist|201 MO-224|Wellington|MO|64097|(816) 934-2560|https://fbcwellington.com/
+w1296234797|Saint Luke Evangelical Free Church|39.1312|-93.9927||700 MO-224|Wellington|MO|64097|(816) 240-2312|http://stlukeefc.org/
 w1366626755|Hale Baptist Church|39.6059|-93.3455|baptist||Hale|MO
-w1366626760|Hale United Methodist Church|39.6058|-93.3467|methodist||Hale|MO
-w1382855269|Three Groves Church|39.1484|-93.5520|||Alma|MO
-w1385132776|Mount Olive Baptist Church|39.9655|-93.2914|baptist|14457 Clark Drive|Purdin|MO|64674
+w1366626760|Hale United Methodist Church|39.6058|-93.3467|methodist|406 Mulberry St|Hale|MO|64643|(660) 565-2280|http://northwest.moumethodist.org
+w1382855269|Three Groves Church|39.1484|-93.5520||16905 MO-23|Alma|MO|64001
+w1385132776|Mount Olive Baptist Church|39.9655|-93.2914|baptist|14457 Clark Drive|Purdin|MO|64674|(660) 938-4392
 w1385132781|Bear Branch Church|39.9385|-93.0387||17238 Inlet Drive|Purdin|MO|64674|(660) 244-5632
 w1385132784|Pleasant Grove United Methodist Church|39.9768|-93.0875|methodist|14727 Hawk Drive|Purdin|MO|64674|(660) 734-8110
 w1385154688|New Hope Church|39.4236|-93.8416|||Richmond|MO
 w1385154694|Pleasant Park Church|39.3713|-93.3098|||De Witt|MO
 w1385154697|Shilo Church|39.3440|-93.1417|||Miami|MO
-w1465180728|New Life Churchq|39.7783|-93.5550|||Chillicothe|MO
-w1465412112|Cornerstone Church|39.8173|-93.5541|||Chillicothe|MO
-w1472517527|Odessa Church of Christ|39.0027|-93.9560|churchofchrist|210 North 4th Street|Odessa|MO|64076||https://sites.google.com/view/odessa-church-of-christ/home
-w1484374447|Linneus Baptist Church|39.8793|-93.1851|baptist|240 East State Street|Linneus|MO|64653|(660) 895-5480
-w1484379132|First Baptist Church|39.7881|-93.1700|baptist||Laclede|MO|64651|(660) 963-2634
-w1484379142|Laclede United Methodist Church|39.7842|-93.1695|methodist|504 Pershing Drive|Laclede|MO|64651|(660) 963-2249
+w1465180728|New Life Churchq|39.7783|-93.5550|pentecostal|920 Green St|Chillicothe|MO|64601|(660) 646-2500|http://mynewlifemo.com/
+w1465412112|Cornerstone Church|39.8173|-93.5541||900 Adam Dr|Chillicothe|MO|64601|(660) 646-2231
+w1472517527|Odessa Church of Christ|39.0027|-93.9560|churchofchrist|210 North 4th Street|Odessa|MO|64076|(816) 633-5369|https://sites.google.com/view/odessa-church-of-christ/home
+w1484374447|Linneus Baptist Church|39.8793|-93.1851|baptist|240 East State Street|Linneus|MO|64653|(660) 895-5480|http://www.casaschurch.org
+w1484379132|First Baptist Church|39.7881|-93.1700|baptist|Worlow St|Laclede|MO|64651|(660) 963-2634|http://www.abc-usa.org
+w1484379142|Laclede United Methodist Church|39.7842|-93.1695|methodist|504 Pershing Drive|Laclede|MO|64651|(660) 963-2249|https://tithe.ly/give_new/www/
 w1506981471|Gospel Christian Center|39.5576|-93.9258||110 East 7th Street|Cowgill|MO|64637
-w1507031625|Cowgill Baptist Church|39.5603|-93.9276|baptist||Cowgill|MO||(660) 255-4422
-w1507031666|Cowgill United Methodist Church|39.5628|-93.9270|methodist|111 West 3rd Street|Cowgill|MO|64637
+w1507031625|Cowgill Baptist Church|39.5603|-93.9276|baptist|121 W 5th St|Cowgill|MO|64637|(660) 255-4422
+w1507031666|Cowgill United Methodist Church|39.5628|-93.9270|methodist|111 West 3rd Street|Cowgill|MO|64637|(660) 255-4411
 w1531741361|Locust Creek Mennonite Church|39.8794|-93.1539|mennonite|20790 MO-P|Linneus|MO|64653|(660) 734-2105
-w1531755665|Linneus Methodist Church|39.8809|-93.1895|methodist|308 North High Street|Linneus|MO|64653|(660) 895-5167
-w1532814210|Trinity United Methodist Church|39.7817|-93.0728|methodist|300 South Main Street|Brookfield|MO|64628|(660) 258-7719
-w1532828462|Park Baptist Church|39.7901|-93.0751|baptist|121 East Park Street|Brookfield|MO|64628|(660) 258-3391
-w1532828464|First Presbyterian Church|39.7882|-93.0764|presbyterian|123 West John Street|Brookfield|MO|64628|(660) 258-3949
-w1532828467|Immaculate Conception Church|39.7879|-93.0769|catholic|313 North Livingston Street|Brookfield|MO|64628|(660) 258-2507
-w1596721243|Pleasant Grove United Methodist Church|39.7770|-93.4816|methodist||Chillicothe|MO
+w1531755665|Linneus Methodist Church|39.8809|-93.1895|methodist|308 North High Street|Linneus|MO|64653|(660) 895-5167|https://www.moumethodist.org/churchdetail/1716897
+w1532814210|Trinity United Methodist Church|39.7817|-93.0728|methodist|300 South Main Street|Brookfield|MO|64628|(660) 258-7719|http://www.brookfieldtumc.org/
+w1532828462|Park Baptist Church|39.7901|-93.0751|baptist|121 East Park Street|Brookfield|MO|64628|(660) 258-3391|https://parkbaptist.com/
+w1532828464|First Presbyterian Church|39.7882|-93.0764|presbyterian|123 West John Street|Brookfield|MO|64628|(660) 258-3949|http://www.fpccolumbia.org
+w1532828467|Immaculate Conception Church|39.7879|-93.0769|catholic|313 North Livingston Street|Brookfield|MO|64628|(660) 258-2507|http://www.icbrookfield.org/
+w1596721243|Pleasant Grove United Methodist Church|39.7770|-93.4816|methodist|13882 Liv 255|Chillicothe|MO|64601|(660) 646-5864
 w396703229|Trinity United Church of Christ|39.1847|-93.8792|ucc|1312 Franklin Avenue|Lexington|MO|64067|(660) 259-2183|http://trinityucclexington.org
 w561139669|First Christian Church|39.3558|-93.4920|disciples|Shanklin Street|Carrollton|MO|64633
 w561139673|Baptist Church|39.3686|-93.5024|baptist|North Ely Street|Carrollton|MO|64633
 w561380622|nazerene|39.3700|-93.5003||Ruby Street|Carrollton|MO
-w571916526|Presbyterian Church|39.0715|-93.7188|presbyterian||Higginsville|MO
-w571916528|Central Christian Church|39.0753|-93.7180||16 West 20th Street|Higginsville|MO|64037
-w571916530|Salem United Church of Christ|39.0797|-93.7173|churchofchrist|1500 Main Street|Higginsville|MO|64037
-w571916531|Grace United Methodist Church|39.0804|-93.7181|methodist|16 West 15th Street|Higginsville|MO|64037
-w571916532|Immanuel Lutheran Church|39.0799|-93.7116|lutheran|1501 Lipper Avenue|Higginsville|MO|64037
-w571916533|First Baptist Church|39.0753|-93.7270|baptist|1907 North Peach Street|Higginsville|MO|64037
-w571916536|St. Mary's Catholic Church|39.0670|-93.7202|catholic|401 West Broadway Street|Higginsville|MO|64037
-w572214886|Covenant Presbyterian Church|39.1137|-93.1850|presbyterian|710 East Yerby Street|Marshall|MO|65340||https://www.marshallcovenant.com/
-w572224769|Gill Memorial Baptist Church|39.1170|-93.2091|baptist|475 South Miami Avenue|Marshall|MO|65340
-w572529503|First Assembly of God|39.1215|-93.2051|pentecostal||Marshall|MO
-w572537454|First Christian Church|39.1218|-93.1956|disciples|130 North Jefferson Avenue|Marshall|MO|65340
-w572537465|First Baptist Church|39.1205|-93.1945|baptist|8 North Odell Avenue|Marshall|MO|65340
-w572537476|First Presbyterian Church|39.1210|-93.1942|presbyterian||Marshall|MO
-w572752558|Our Redeemer Lutheran Church|39.1134|-93.2001|lutheran|361 West Summit Street|Marshall|MO|65340
+w571916526|Presbyterian Church|39.0715|-93.7188|presbyterian|111 Fairground Ave|Higginsville|MO|64037|(660) 584-3372
+w571916528|Central Christian Church|39.0753|-93.7180||16 West 20th Street|Higginsville|MO|64037|(660) 584-2309|http://centralhigginsville.org
+w571916530|Salem United Church of Christ|39.0797|-93.7173|churchofchrist|1500 Main Street|Higginsville|MO|64037|(660) 584-3603|http://SALEMUCCHIGGINSVILLE.ORG/
+w571916531|Grace United Methodist Church|39.0804|-93.7181|methodist|16 West 15th Street|Higginsville|MO|64037|(660) 584-2211|http://Grace4Higginsville.org/
+w571916532|Immanuel Lutheran Church|39.0799|-93.7116|lutheran|1501 Lipper Avenue|Higginsville|MO|64037|(660) 584-3541|http://www.immanuellutheranhigginsville.com/
+w571916533|First Baptist Church|39.0753|-93.7270|baptist|1907 North Peach Street|Higginsville|MO|64037|(660) 584-7165|http://www.fbchigginsville.com/
+w571916536|St. Mary's Catholic Church|39.0670|-93.7202|catholic|401 West Broadway Street|Higginsville|MO|64037|(660) 584-3038|http://stmaryscatholicchurch.com
+w572214886|Covenant Presbyterian Church|39.1137|-93.1850|presbyterian|710 East Yerby Street|Marshall|MO|65340|(660) 886-3474|https://www.marshallcovenant.com/
+w572224769|Gill Memorial Baptist Church|39.1170|-93.2091|baptist|475 South Miami Avenue|Marshall|MO|65340|(660) 886-5787|https://www.zeffy.com/donation-form/contribute-to-support-the-church
+w572529503|First Assembly of God|39.1215|-93.2051|pentecostal|675 W North St|Marshall|MO|65340|(660) 886-5313|https://maps.app.goo.gl/uFh46aw4DaSwCDEeA
+w572537454|First Christian Church|39.1218|-93.1956|disciples|130 North Jefferson Avenue|Marshall|MO|65340|(660) 886-3338|http://www.fccmarshallmo.org/
+w572537465|First Baptist Church|39.1205|-93.1945|baptist|8 North Odell Avenue|Marshall|MO|65340|(660) 886-5546|http://firstbaptistmarshall.org
+w572537476|First Presbyterian Church|39.1210|-93.1942|presbyterian|212 E North St|Marshall|MO|65340|(660) 886-5112|http://fpccolumbia.org
+w572752558|Our Redeemer Lutheran Church|39.1134|-93.2001|lutheran|361 West Summit Street|Marshall|MO|65340|(660) 886-2270|http://www.orlutheran.org/
 w572752594|Mount Sinai Church|39.1070|-93.2112|||Marshall|MO
-w572752596|Cumberland Presbyterian Church|39.1113|-93.2084|presbyterian|1000 South Miami Avenue|Marshall|MO|65340
-w572752599|Saint Peter's Catholic Church|39.1031|-93.2114|catholic||Marshall|MO
-w583795483|Immaculate Conception Catholic Church|39.1855|-93.8738|catholic||Lexington|MO
-w590293472|Virginia Street Baptist Church|39.3573|-93.4949|baptist|109 South Virginia Street|Carrollton|MO|64633
-w590293474|First Baptist Church|39.3603|-93.4966|baptist|124 North Folger Street|Carrollton|MO|64633
-w590893288|First Christian Church|39.3608|-93.4973|disciples||Carrollton|MO
+w572752596|Cumberland Presbyterian Church|39.1113|-93.2084|presbyterian|1000 South Miami Avenue|Marshall|MO|65340|(660) 886-2402|http://marshallcpc.com
+w572752599|Saint Peter's Catholic Church|39.1031|-93.2114|catholic|1801 S Miami Ave|Marshall|MO|65340|(660) 886-7960|http://www.stpeterchurch-marshallmo.org/
+w583795483|Immaculate Conception Catholic Church|39.1855|-93.8738|catholic|107 N 18th St|Lexington|MO|64067|(660) 259-3043|http://www.diocese-kcsj.org
+w590293472|Virginia Street Baptist Church|39.3573|-93.4949|baptist|109 South Virginia Street|Carrollton|MO|64633|(660) 542-0367
+w590293474|First Baptist Church|39.3603|-93.4966|baptist|124 North Folger Street|Carrollton|MO|64633|(660) 542-3006|https://www.zeffy.com/donation-form/ef42f776-8469-48c9-9850-5825150e892f
+w590893288|First Christian Church|39.3608|-93.4973|disciples|205 N Folger St|Carrollton|MO|64633|(660) 542-0247|http://www.fcccarrollton.com/
 w590893289|United Methodist Church|39.3612|-93.4968|methodist||Carrollton|MO
 w590894529|Church Of Christ|39.3686|-93.4937|churchofchrist||Carrollton|MO
-w591193547|Immanuel Lutheran Church|39.3545|-93.4974|lutheran||Carrollton|MO
+w591193547|Immanuel Lutheran Church|39.3545|-93.4974|lutheran|402 S Folger St|Carrollton|MO|64633|(660) 542-2064|http://www.immanuelcarrollton.com/
 w591292380|White Feather Prayer Chapel|39.3637|-93.4962|||Carrollton|MO
 w597937639|abandoned church|39.3602|-93.4958|||Carrollton|MO
-w627853599|Dover Christian Church|39.1938|-93.6882|||Dover|MO
-w845356466|Saint Columban Catholic Church|39.7987|-93.5491|catholic||Chillicothe|MO|||https://www.stcolumbanonline.org/
-w845482695|First Christian Church|39.7931|-93.5551|disciples|900 Jackson Street|Chillicothe|MO|64601
+w627853599|Dover Christian Church|39.1938|-93.6882||141-147 Locust St|Dover|MO|64022
+w845356466|Saint Columban Catholic Church|39.7987|-93.5491|catholic|1111 Trenton St|Chillicothe|MO|64601|(660) 646-0190|https://www.stcolumbanonline.org/
+w845482695|First Christian Church|39.7931|-93.5551|disciples|900 Jackson Street|Chillicothe|MO|64601|(660) 646-2602|http://www.ChillicotheChristian.com/
 w845482721|Grace Baptist Church|39.7956|-93.5512|baptist|815 Elm Street|Chillicothe|MO|64601
-w845523910|Calvary Baptist Church|39.7892|-93.5530|baptist|206 Locust Street|Chillicothe|MO|64601||https://www.chillicbc.org/
-w845552108|Church of Christ|39.7901|-93.5518|churchofchrist|308 Elm Street|Chillicothe|MO|64601
-w845552110|Grace Episcopal Church|39.7915|-93.5511|episcopal|421 Elm Street|Chillicothe|MO|64601
-w845552112|First Presbyterian Church|39.7910|-93.5511|presbyterian|401 Elm Street|Chillicothe|MO|64601||http://fpcchillicothe.org/
-w845552138|Free Methodist Church|39.7937|-93.5616|methodist|1441 Jackson Street|Chillicothe|MO|64601
-w845552154|Saint John's Lutheran Church|39.7953|-93.5563|lutheran|1001 West Calhoun Street|Chillicothe|MO|64601
-w845552156|Soul's Harbor Church of God|39.7895|-93.5484|pentecostal|302 West 3rd Street|Chillicothe|MO|64601
-w845578919|United Methodist Church|39.8016|-93.5570|methodist|1414 Walnut Street|Chillicothe|MO|64601||https://www.chillicotheumc.org/
-w845578953|First Baptist Church|39.7980|-93.5645|baptist|1601 Bryan Street|Chillicothe|MO|64601||https://www.fbchilli.com/
+w845523910|Calvary Baptist Church|39.7892|-93.5530|baptist|206 Locust Street|Chillicothe|MO|64601|(660) 646-3578|https://www.chillicbc.org/
+w845552108|Church of Christ|39.7901|-93.5518|churchofchrist|308 Elm Street|Chillicothe|MO|64601|(660) 646-2307|http://chillicothemochurchofchrist.org/
+w845552110|Grace Episcopal Church|39.7915|-93.5511|episcopal|421 Elm Street|Chillicothe|MO|64601|(660) 646-4288|http://gracechillicothe.diowestmo.org/
+w845552112|First Presbyterian Church|39.7910|-93.5511|presbyterian|401 Elm Street|Chillicothe|MO|64601|(660) 973-6878|http://fpcchillicothe.org/
+w845552138|Free Methodist Church|39.7937|-93.5616|methodist|1441 Jackson Street|Chillicothe|MO|64601|(660) 646-5596|http://www.fmcusa.org
+w845552154|Saint John's Lutheran Church|39.7953|-93.5563|lutheran|1001 West Calhoun Street|Chillicothe|MO|64601|(660) 646-5944|https://www.lcms.org/
+w845552156|Soul's Harbor Church of God|39.7895|-93.5484|pentecostal|302 West 3rd Street|Chillicothe|MO|64601|(660) 653-6250|http://www.mysoulsharbor.com/
+w845578919|United Methodist Church|39.8016|-93.5570|methodist|1414 Walnut Street|Chillicothe|MO|64601|(660) 646-2580|https://www.chillicotheumc.org/
+w845578953|First Baptist Church|39.7980|-93.5645|baptist|1601 Bryan Street|Chillicothe|MO|64601|(660) 646-2834|https://www.fbchilli.com/
 w845657517|House of Prayer|39.7851|-93.5472||144 Herriford Street|Chillicothe|MO|64601
 w846207906|Chula Baptist Church|39.9218|-93.4768|baptist||Chula|MO
-w968576436|Greenton Baptist Church|39.0499|-93.9639|baptist||Odessa|MO
+w968576436|Greenton Baptist Church|39.0499|-93.9639|baptist|9345 Greenton Rd|Odessa|MO|64076

@@ -1,13 +1,13 @@
 n11187089436|Hope 4 Life Foursquare Church|32.3952|-99.7685|pentecostal|3502 Rebecca Lane|Abilene|TX|79606|(325) 692-7009|https://hope4life.org/
-n13475649311|The Well Abilene|32.4507|-99.7344|||Abilene|TX
+n13475649311|The Well Abilene|32.4507|-99.7344||137 Mesquite St|Abilene|TX|79601|(325) 261-9125|http://thewellabilene.com/start
 n13629762208|Mackenzie Trail Cowboy Church|32.9512|-99.8099||602 West Handlan Street|Stamford|TX|79553|(325) 266-2896|https://www.reverbnation.com/venue/561810
 n13648562599|Trinity Church Stamford|32.9444|-99.8007||220 East McHarg Street|Stamford|TX|79553|(325) 668-4910|https://www.trinitychurchstamford.org/
-n356700068|Bethel Church|32.7507|-99.7998|||Anson|TX
+n356700068|Bethel Church|32.7507|-99.7998|baptist|8035 US Highway 180 E|Anson|TX|79501
 n356700372|Blake Church|32.0288|-99.0360|||Rising Star|TX
 n356701378|Calvary Church|32.9366|-99.8013|||Stamford|TX
 n356702520|Compere Church|32.5848|-99.9770|||Merkel|TX
 n356704725|Dewey Church|32.1112|-99.7898|||Lawn|TX
-n356705277|Saint Luke Orthodox Christian Church|32.4455|-99.7614|orthodox|501 Sunset Drive|Abilene|TX|||https://www.stlukeorthodox.net/|Su 10:00
+n356705277|Saint Luke Orthodox Christian Church|32.4455|-99.7614|orthodox|501 Sunset Drive|Abilene|TX|79605|(325) 704-2638|https://www.stlukeorthodox.net/|Su 10:00
 n356705513|Fairview Church|32.8943|-99.9520|||Stamford|TX
 n356707371|Hanna Church|32.8021|-99.9557|||Anson|TX
 n356708279|Hope Church|32.5737|-99.9387|||Merkel|TX
@@ -22,154 +22,318 @@ n356749980|Lindsay Chapel|32.9637|-99.5498|||Stamford|TX
 n356750446|Rockdale Church|32.9698|-99.5506|||Stamford|TX
 n356834356|West Davenport Church of Christ|32.9498|-99.8070|churchofchrist||Stamford|TX
 n356834360|Bethel Church of God in Christ|32.9507|-99.8078|pentecostal|407 West Handlan Street|Stamford|TX|79553|(325) 773-5730|http://www.churchofgod.cc
-n356834665|Living Grace Church|32.9467|-99.8001|||Stamford|TX
+n356834665|Living Grace Church|32.9467|-99.8001||301 E Moran St|Stamford|TX|79553|(936) 222-8858
 n356834686|New Covenant Baptist Church|32.9485|-99.8020|baptist||Stamford|TX
-n356834689|Solomon Temple Baptist Church|32.9486|-99.8087|baptist||Stamford|TX||(325) 773-2213
+n356834689|Solomon Temple Baptist Church|32.9486|-99.8087|baptist|315 N Haskell St|Stamford|TX|79553|(325) 773-2213
 n356834727|Temple Baptist Church|32.9489|-99.7993|baptist|309 East Campbell Street|Stamford|TX|79553|(325) 773-2550|http://templebaptist.faith|Su 10:00-12:00, 18:00-19:00; We 19:00-20:00
-n356834732|Church of Christ|32.7487|-99.9034|churchofchrist||Anson|TX
+n356834732|Church of Christ|32.7487|-99.9034|churchofchrist||Anson|TX||(325) 823-3421|http://sjcoc.com/
 n356834738|Orient Street Church of Christ|32.9398|-99.7950|churchofchrist|510 South Orient Street|Stamford|TX|79553|(325) 773-3419|https://stamfordtx.org/directory/orient-street-church-of-christ
-n356838436|Crescent Heights Baptist Church|32.4711|-99.7583|baptist||Abilene|TX
-n356838449|Grace Lutheran Church|32.4377|-99.7805|lutheran||Abilene|TX
+n356838436|Crescent Heights Baptist Church|32.4711|-99.7583|baptist|1902 N Mockingbird Ln|Abilene|TX|79603|(325) 677-3749
+n356838449|Grace Lutheran Church|32.4377|-99.7805|lutheran|1202 S Pioneer Dr|Abilene|TX|79605|(325) 692-1342|https://sites.google.com/gracelutheranabilene.com/gracelutheranchurchabilenetx/home
 n356838524|Presbyterian Church Nanse|32.7257|-99.2987|presbyterian||Albany|TX
 n356843233|United Methodist Church - Plum Street|32.4542|-99.7285|methodist||Abilene|TX
 n356843237|New Beginnings Pentecostal Church|32.4223|-99.7648|pentecostal||Abilene|TX
 n356843239|Trinity Chapel Pentecostal Church of God|32.3296|-99.6947|pentecostal||Abilene|TX
-n356843245|Westminster Presbyterian Church|32.4300|-99.7812|presbyterian||Abilene|TX
+n356843245|Westminster Presbyterian Church|32.4300|-99.7812|presbyterian|4515 S 14th St|Abilene|TX|79605|(325) 692-3544|https://www.youtube.com/@wpcabilene
 n356843247|Seventh Day Adventist Church|32.4162|-99.7595|adventist||Abilene|TX
-n356843252|Abilene Community Church|32.4469|-99.7392|nondenom||Abilene|TX
+n356843252|Abilene Community Church|32.4469|-99.7392|nondenom|1341 S 1st St|Abilene|TX|79602|(325) 333-7788|https://tithe.ly/give
 n356843254|Christ Prison Fellowship Church|32.4668|-99.7279|||Abilene|TX
 n356843256|Covenant of Hope Community Church|32.4504|-99.7415|nondenom||Abilene|TX
-n356843259|Emmanuel Community Church|32.4623|-99.7281|nondenom||Abilene|TX
+n356843259|Emmanuel Community Church|32.4623|-99.7281|nondenom||Abilene|TX||(325) 672-3515|http://eccwv.org
 n356843263|Metropolitan Community Church|32.4593|-99.7306|nondenom||Abilene|TX
-n356843302|Church of Christ - University|32.4657|-99.7120|churchofchrist||Abilene|TX
+n356843302|Church of Christ - University|32.4657|-99.7120|churchofchrist||Abilene|TX|79601|(325) 673-6497|http://uccabilene.org
 n356843304|Westgate Church of Christ|32.4463|-99.7800|churchofchrist|402 South Pioneer Drive|Abilene|TX|79605|(325) 692-2300|https://www.westgatecofc.com/
-n356843307|Church of Christ - Woodlawn|32.4615|-99.7601|churchofchrist||Abilene|TX
+n356843307|Church of Christ - Woodlawn|32.4615|-99.7601|churchofchrist|3185 N 10th St|Abilene|TX|79603|(325) 673-6776
 n356843313|Highland Church of Christ|32.4463|-99.7493|churchofchrist|425 Highland Avenue|Abilene|TX|79605|(325) 673-5295|https://www.highlandchurch.org/
 n356843327|Oakland Drive Church of Christ|32.4823|-99.7495|churchofchrist||Abilene|TX
 n356843330|Oakridge Church of Christ|32.3532|-99.7663|churchofchrist||Abilene|TX
 n356843334|Oldham Lane Church of Christ|32.3854|-99.7081|churchofchrist||Abilene|TX
 n356843339|South 14th and Oak Church of Christ|32.4321|-99.7337|churchofchrist||Abilene|TX
-n356843342|Southside Church of God|32.4165|-99.7595|pentecostal||Abilene|TX
+n356843342|Southside Church of God|32.4165|-99.7595|pentecostal|2826 Barrow St|Abilene|TX|79605|(325) 232-8048|http://www.abilenesouthsidecog.com
 n356843345|Bethel Church of God in Christ|32.4546|-99.7248|pentecostal||Abilene|TX
-n356843349|Southside Church of God in Christ|32.4748|-99.7520|pentecostal||Abilene|TX
+n356843349|Southside Church of God in Christ|32.4748|-99.7520|pentecostal|2490 Ambler Ave|Abilene|TX|79603|(325) 677-9527|http://thetempleofpraise.org/
 n356843353|First Church of the Nazarene|32.4324|-99.7448|nazarene||Abilene|TX
-n356843357|Heavenly Rest Episcopal Church|32.4443|-99.7454|episcopal||Abilene|TX
+n356843357|Heavenly Rest Episcopal Church|32.4443|-99.7454|episcopal|602 Meander St|Abilene|TX|79602|(325) 677-2091|http://heavenlyrestabilene.org/
 n356843360|Saint Marks Episcopal Church|32.4790|-99.7598|episcopal||Abilene|TX
-n356843362|Our Savior Lutheran Church|32.4433|-99.7854|lutheran||Abilene|TX
+n356843362|Our Savior Lutheran Church|32.4433|-99.7854|lutheran|4933 S 7th St|Abilene|TX|79605|(325) 692-6163|http://oursaviorabilene.org/
 n356843368|Bethel United Methodist Church|32.4646|-99.7520|methodist||Abilene|TX
 n356843372|Fairmont United Methodist Church|32.4137|-99.7731|methodist||Abilene|TX
 n356843374|Free Methodist Church|32.4301|-99.7398|methodist||Abilene|TX
-n356843376|Potosi Baptist Church|32.3327|-99.6577|methodist||Abilene|TX
-n356843379|Saint James United Methodist Church|32.4126|-99.7613|methodist||Abilene|TX
-n356843386|United Methodist Church - Elmwood West|32.4360|-99.7806|methodist||Abilene|TX
-n356843390|Berry Lane Baptist Church|32.4312|-99.7168|baptist||Abilene|TX
+n356843376|Potosi Baptist Church|32.3327|-99.6577|methodist|2826 Potosi Rd|Abilene|TX|79602|(325) 529-3227|http://potosibaptistchurch.com/
+n356843379|Saint James United Methodist Church|32.4126|-99.7613|methodist|3100 Barrow St|Abilene|TX|79605|(325) 692-0263|http://www.sjumc.com/
+n356843386|United Methodist Church - Elmwood West|32.4360|-99.7806|methodist|1302 S Pioneer Dr|Abilene|TX|79605|(325) 692-1173|http://www.elmwoodwest.com/
+n356843390|Berry Lane Baptist Church|32.4312|-99.7168|baptist|1515 Lakeside Dr|Abilene|TX|79602|(325) 273-0210|http://www.berrylanebaptist.com/
 n356843396|Community Baptist Church|32.4735|-99.7281|baptist||Abilene|TX
-n356843400|Elmwood Baptist Church|32.4437|-99.7598|baptist||Abilene|TX
-n356843403|Faith Baptist Church|32.4243|-99.7517|baptist||Abilene|TX
-n356843409|Friendship Baptist Church|32.4403|-99.7324|baptist||Abilene|TX
-n356843412|Galilee Baptist Church|32.4618|-99.7593|baptist||Abilene|TX
+n356843400|Elmwood Baptist Church|32.4437|-99.7598|baptist|2933 S 7th St|Abilene|TX|79605|(325) 677-7524|http://elmwoodbaptist.com
+n356843403|Faith Baptist Church|32.4243|-99.7517|baptist|2300 S 20th St|Abilene|TX|79605|(325) 692-1500|http://faithbaptistabilene.com/
+n356843409|Friendship Baptist Church|32.4403|-99.7324|baptist|802 Pecan St|Abilene|TX|79602
+n356843412|Galilee Baptist Church|32.4618|-99.7593|baptist|1011 Briarwood St|Abilene|TX|79603|(325) 676-5522
 n356843414|Good Shepherd Baptist Mission Church|32.4308|-99.7535|baptist||Abilene|TX
-n356843416|Hamby Baptist Church|32.5185|-99.6334|baptist||Abilene|TX
+n356843416|Hamby Baptist Church|32.5185|-99.6334|baptist|156 County Road 503|Abilene|TX|79601|(325) 548-2520|https://www.givelify.com/donate/MTkwMzUzMQ==
 n356843422|Immanuel Baptist Church|32.4632|-99.7329|baptist||Abilene|TX
-n356843424|King Solomon Baptist Church|32.4445|-99.7064|baptist||Abilene|TX
-n356843427|Lytle South Baptist Church|32.4010|-99.7056|baptist||Abilene|TX
+n356843424|King Solomon Baptist Church|32.4445|-99.7064|baptist|1050 Minda St|Abilene|TX|79602|(325) 677-5683
+n356843427|Lytle South Baptist Church|32.4010|-99.7056|baptist|1125 E Industrial Blvd|Abilene|TX|79602|(325) 695-6533|http://cpabilene.com/
 n356843429|The Miracle Independent Baptist Church|32.4740|-99.7553|baptist||Abilene|TX
-n356843431|Mount Moriah Baptist Church|32.4571|-99.7262|baptist||Abilene|TX
-n356843434|New Fellowship Baptist Church|32.4498|-99.7040|baptist||Abilene|TX
+n356843431|Mount Moriah Baptist Church|32.4571|-99.7262|baptist|520 Stafford Dr|Abilene|TX|79601|(325) 673-8495|http://mtzionnashville.org
+n356843434|New Fellowship Baptist Church|32.4498|-99.7040|baptist|1142 Tracy Lynn St|Abilene|TX|79601|(325) 677-1522
 n356843440|Ridgemont Baptist Church|32.3909|-99.7628|baptist||Abilene|TX
-n356843443|Saint John Baptist Church|32.4570|-99.7178|baptist|798 Carver Street|Abilene|TX
-n356843446|South Side Baptist Church|32.4426|-99.7395|baptist||Abilene|TX
+n356843443|Saint John Baptist Church|32.4570|-99.7178|baptist|798 Carver Street|Abilene|TX|79601|(325) 677-9636|https://st-john-baptist-church-tx-19.hub.biz/
+n356843446|South Side Baptist Church|32.4426|-99.7395|baptist|1425 S 7th St|Abilene|TX|79602|(325) 677-8185|http://www.ssbaptist.org/
 n356843448|Southern Hills Baptist Church|32.4140|-99.7440|baptist||Abilene|TX
 n356843450|Westside Baptist Church|32.4446|-99.7943|baptist||Abilene|TX
-n356843454|Holy Family Catholic Church|32.3843|-99.7681|catholic||Abilene|TX
+n356843454|Holy Family Catholic Church|32.3843|-99.7681|catholic|5410 Buffalo Gap Rd|Abilene|TX|79606|(325) 692-1820|http://www.holyfamilyabilene.org/
 n356843460|Church of Christ|32.4373|-99.7643|churchofchrist||Abilene|TX
-n356843462|Church of Christ|32.4685|-99.7287|churchofchrist||Abilene|TX
+n356843462|Church of Christ|32.4685|-99.7287|churchofchrist||Abilene|TX||(325) 672-7122|http://www.church-of-christ.org
 n356843465|Church of Christ|32.4535|-99.7412|churchofchrist||Abilene|TX
-n356843467|Church of Christ - Baker Heights|32.4245|-99.7948|churchofchrist||Abilene|TX
-n356843487|Bethel African Methodist Episcopal Church|32.4561|-99.7283|methodist||Abilene|TX
-n356843490|Abundant Life Apostolic Ministries Church|32.4371|-99.7321|pentecostal||Abilene|TX
+n356843467|Church of Christ - Baker Heights|32.4245|-99.7948|churchofchrist|5382 Texas Ave|Abilene|TX|79605|(325) 692-6974|http://www.bakerheights.org/
+n356843487|Bethel African Methodist Episcopal Church|32.4561|-99.7283|methodist|725 Plum St|Abilene|TX|79601|(325) 676-1439|http://www.ame-church.com
+n356843490|Abundant Life Apostolic Ministries Church|32.4371|-99.7321|pentecostal|741 S 11th St|Abilene|TX|79602|(325) 603-6217|http://abundantlifeapostolicabilene.org/
 n356843495|Apostolic Assembly Church|32.4848|-99.7348|pentecostal||Abilene|TX
 n356843505|Glad Tidings Assembly of God Church|32.4148|-99.7595|pentecostal||Abilene|TX
-n356843509|Lighthouse Assembly of God Church|32.4236|-99.7933|pentecostal||Abilene|TX
-n356843528|Ash Street Baptist Church|32.4643|-99.7265|baptist||Abilene|TX
-n356852279|Sacred Heart Catholic Church|32.4408|-99.7428|catholic||Abilene|TX
+n356843509|Lighthouse Assembly of God Church|32.4236|-99.7933|pentecostal|5325 Texas Ave|Abilene|TX|79605|(325) 676-9711|http://www.lighthouseabilene.org/
+n356843528|Ash Street Baptist Church|32.4643|-99.7265|baptist|1366 Ash St|Abilene|TX|79601|(325) 672-9752|http://ashstreetbaptist.com
+n356852279|Sacred Heart Catholic Church|32.4408|-99.7428|catholic|837 Jeanette St|Abilene|TX|79602|(325) 677-7951|http://www.sacredheartabilene.org/
 n356852327|First Presbyterian Church|32.4574|-99.7206|presbyterian||Abilene|TX
 n356852448|First Baptist Church|32.9473|-99.8026|baptist|214 North Swenson Street|Stamford|TX|79553|(325) 773-2781|http://fbcstamfordtx.com/
 n5259093266|Belmont Baptist|32.4230|-99.7409|baptist||Abilene|TX
-n6065752218|Harvest Baptist Church|32.4324|-99.7441|baptist||Abilene|TX
-n6065772394|Portland Ave Free Methodist Church|32.4307|-99.7542|methodist||Abilene|TX
-n6135885536|Southern Hills Church of Christ|32.4072|-99.7566|churchofchrist||Abilene|TX
+n6065752218|Harvest Baptist Church|32.4324|-99.7441|baptist|1389 Vine St|Abilene|TX|79602|(325) 437-1645|http://www.hbcabilene.com/
+n6065772394|Portland Ave Free Methodist Church|32.4307|-99.7542|methodist|1510 Portland Ave|Abilene|TX|79605|(325) 698-3217
+n6135885536|Southern Hills Church of Christ|32.4072|-99.7566|churchofchrist|3666 Buffalo Gap Rd|Abilene|TX|79605|(325) 692-2670|http://www.sohillschurch.org/
 n6187439062|Eula First Baptist Church|32.3426|-99.5634|baptist||Abilene|TX
-n6187439063|Eula Methodist Church|32.3453|-99.5618|methodist||Abilene|TX
+n6187439063|Eula Methodist Church|32.3453|-99.5618|methodist|5810 FM 603|Abilene|TX|79510|(325) 529-4241
 n6489986752|Abilene Korean Methodist Church|32.4452|-99.8049|methodist||Abilene|TX||||||ko
-n6494348275|Dyess AFB Chapel|32.4270|-99.8357||Avenue B|Abilene|TX|79606
+n6494348275|Dyess AFB Chapel|32.4270|-99.8357|catholic|Avenue B|Abilene|TX|79606|(325) 696-4224|https://www.dyess.af.mil/Units/Support-Agencies/Chapel/
+o10056073924592|Shining Star Fellowship Church|32.4469|-99.7401||301 Palm St|Abilene|TX|79602|(325) 672-7265|http://shiningstarfellowship.org/
+o105094711652149|Hope Eternal|32.4548|-99.7512||2347 N 6th St #4|Abilene|TX|79603|(325) 268-6268|http://www.legacy.com/obituaries/reporternews/obituary.aspx
+o105298627016701|First Christian Church|32.4524|-99.7383|disciples|1420 N 3rd St|Abilene|TX|79601|(325) 677-2186|http://www.fccabilene.com
+o106372284308001|Family Life Center|32.4510|-99.7386||1442 N 2nd St|Abilene|TX|79601|(325) 675-8144|https://apps.daysmartrecreation.com/dash/x/
+o107451759656356|Victory Church|32.4446|-99.7596||2943 S 6th St|Abilene|TX|79605|(325) 673-4041|http://www.randyestesministries.org/
+o108336673710413|Christ's Church|32.4757|-99.7452||2302 Old Anson Rd|Abilene|TX|79603|(325) 672-2908|http://christchurchnj.org
+o109839185799627|St. Mark's Episcopal Church|32.4308|-99.7646|episcopal|3301 S 14th St Ste 15|Abilene|TX|79605|(325) 261-1612|https://stmarks.dionwt.org/
+o110012611539576|Deliverance Tabernacle of Prayer|32.4739|-99.7638|pentecostal|3351 Ambler Ave|Abilene|TX|79603|(239) 300-7113
+o110219550554050|Brook Hollow Christian Church|32.4315|-99.7827||4606 S 14th St|Abilene|TX|79605|(325) 692-4446
+o110720673599123|Grace & Mercy Community Church|32.4656|-99.7406|nondenom|1402 Grape St|Abilene|TX|79601|(325) 672-8121|https://graceandmercycommunitychurch.com/
+o111171490456517|Bethel Temple Christian Center|32.4628|-99.7597||3101 N 12th St|Abilene|TX|79603|(325) 677-9720|http://www.btccabilene.com
+o111309285219213|Gunsight Baptist Church Youth Group|32.9406|-99.0098|baptist|10674 US Highway 183 N|Breckenridge|TX|76424|(254) 559-1620
+o112393464106467|Church of the Nazarene Trinity|32.4594|-99.7623|nazarene|3302 State St|Abilene|TX|79603|(325) 668-2146
+o114469683867776|Clyde Methodist Church|32.4079|-99.4932|methodist|217 Oak St|Clyde|TX|79510|(325) 893-4923|https://www.clydemethodist.com/
+o114970090957058|Lawn Baptist Church|32.1362|-99.7506|baptist|518 Ave D|Lawn|TX|79530|(325) 583-2349|http://www.lawnbaptist.com/
+o117397236967657|South Pointe Church|32.4134|-99.7528||3050 Buffalo Gap Rd|Abilene|TX|79605|(325) 691-1118|http://www.wearesouthpointe.com/
+o117881467346355|Minda Street Church of Christ|32.4436|-99.7123|churchofchrist|701 Minda St|Abilene|TX|79602|(325) 676-2151|http://www.mindastreet.org/
+o118504957095576|Shiloh Baptist Church|32.4512|-99.7535|baptist|135 Shelton St|Abilene|TX|79603|(325) 673-1206|https://shiloh-baptist-church-tx-24.hub.biz/
+o125779616485266|First Baptist Church|32.2110|-99.7968|baptist|702 Kent Ave|Tuscola|TX|79562|(325) 554-7443|http://www.fbctuscola.com/
+o126345332631722|Ovalo Baptist Church|32.1714|-99.8083|baptist|134 FM 382|Ovalo|TX|79541|(325) 554-7548
+o126676619612535|Church of Christ Activity Building|32.4438|-99.7295|churchofchrist|617 S 5TH St|Abilene|TX|79602|(325) 725-6117
+o128127625378207|Open Door United Methodist Church, Clyde|32.4153|-99.5132|methodist|808 Clack St|Clyde|TX|79510|(325) 893-0033|http://Opendoorclyde.org/
+o128393692478737|Brazos Bend Cowboy Church|32.7514|-99.7996||8032 US-180|Anson|TX|79501|(325) 725-0657
+o133531147421079|American Renewal Ministries at 'the Church'|32.4445|-99.7948||650 Corsicana Ave|Abilene|TX|79605|(325) 537-4824|http://davidgoadministries.wordpress.com/
+o138593350659929|Denton Valley Baptist Church|32.2624|-99.5391|baptist|11657 FM-604|Clyde|TX|79510|(325) 529-4497|http://www.dentonvalleyfarms.com
+o138950995372470|E220 Church|32.4634|-99.7326||1241 Cypress St|Abilene|TX|79601|(325) 603-6230|http://www.e220.church
+o139218544686056|The House of God|32.9367|-99.8006||802 S Ferguson St|Stamford|TX|79553
+o13954181992451|Grace Fellowship|32.4598|-99.7334||910 Cypress St|Abilene|TX|79601|(325) 673-5295|http://www.highlandchurch.org/grace-fellowship
+o144680081699799|Bible Way Church|32.4612|-99.7468||1002 Lillius St|Abilene|TX|79603|(325) 672-3344|https://biblewaychurchtexas.org/
+o145430427660277|Putnam church of Christ|32.3689|-99.1959|churchofchrist|209 Fannin St|Putnam|TX|76469|(325) 280-9252|http://putnamchristians.blogspot.com/
+o146997333920199|Connect Church Of Abilene|32.5036|-99.6310||901 N 1st St|Abilene|TX|79601|(325) 829-7237|http://connectchurchofabilene.com/
+o147507146014485|First Baptist Abilene|32.4517|-99.7374|baptist|1333 N 3rd St|Abilene|TX|79601|(325) 673-5031|http://www.fbcabilene.org/
+o149490981996324|First Church Of Christ-scientist|32.4375|-99.7799|churchofchrist|1201 S Pioneer Dr|Abilene|TX|79605|(325) 698-8578
+o15016547632155|Antioch CME Church|32.4572|-99.7283||801 Plum St|Abilene|TX|79601|(325) 676-0624|http://www.whitepages.com/business/antioch-c-m-e-church-abilene-tx
+o152056442565161|True Religion Church|32.4251|-99.7330||1939 S Treadaway Blvd|Abilene|TX|79602|(325) 627-6963
+o153004141369031|Elm Creek Baptist Church|32.2440|-99.9456|baptist|6110 FM 89|Tuscola|TX|79562|(325) 572-3295|https://www.churchfinder.com/churches/tx/tuscola/elm-creek-baptist-church
+o153168927376698|Connect Church Of Abilene|32.4506|-99.7300||901 N 1st St|Abilene|TX|79601|(325) 829-7237|http://connectchurchofabilene.com/
+o15415511103484|Clearfork Baptist Church|32.5898|-99.8084|baptist|14116 US-277 S|Hawley|TX|79525|(325) 537-3574|http://mycbc.church/
+o154265895198429|St. Francis of Assisi Catholic Community|32.4575|-99.7249|catholic|826 Cottonwood St|Abilene|TX|79601|(325) 672-6695|http://www.stfrancisabilene.com
+o154676455801053|Hwy 36 Church of Christ|32.2780|-99.6023|churchofchrist|10576 State Highway 36 S|Abilene|TX|79602|(325) 529-3818|http://www.hwy36churchofchrist.com/
+o15622014933232|Hodges Baptist Church|32.5871|-99.8688|baptist|13933 Co Rd 495|Hawley|TX|79525|(325) 537-9583|https://www.yellowpages.com/hawley-tx/mip/hodges-baptist-church-11968101
+o15802333542843|Chapel on the Hill|32.4695|-99.7073||1850 Teague Blvd|Abilene|TX|79699
+o161809178364812|Freedom Fellowship|32.4389|-99.7343||941 Chestnut St|Abilene|TX|79602|(325) 673-5295|https://www.highlandchurch.org/freedom-fellowship
+o162903438654878|Brushy Creek Cowboy Church|32.3756|-99.1757||12712 Interstate Hwy 20E|Baird|TX|76469|(325) 642-8653|http://brushycreekcowboychurch.org
+o16352468527843|Clyde First Assembly of God|32.4155|-99.5139|pentecostal|822 Red Oaks FM|Clyde|TX|79510|(325) 225-8005|http://clydefirstag.churchtrac.com/
+o16382913443371|Albany Pentecostal Church|32.7261|-99.3080|pentecostal|1331 Central St|Albany|TX|76430|(325) 287-2119|http://www.youtube.com/@albanyupc
+o167012400683527|Apostolic Gospel Church Of Moran TX|32.5470|-99.1658|pentecostal|542 Ground St|Moran|TX|76464
+o167783398332037|Abilene Christadelphian Church|32.4283|-99.7585||1702 Woodard St|Abilene|TX|79605|(325) 725-4303
+o168456130873124|Fort Phantom Baptist Church|32.6343|-99.6820|baptist|11343 FM1082|Abilene|TX|79601|(325) 537-9816|http://fortphantombaptistchurch.placeweb.site/
+o170273495840207|Three Crosses Cowboy Church|32.5061|-99.6434||4038 State Highway 351|Abilene|TX|79601|(325) 548-9309|http://www.3crossescowboychurch.net
+o170400369023051|Overflow Worship Center|32.4863|-99.7396||2958 Grape St|Abilene|TX|79601|(325) 725-2785
+o173399626617088|Victory Church of Clyde|32.4049|-99.4913||521 S 1st St|Clyde|TX|79510|(325) 998-2195
+o175744339297137|Primera Baptist|32.4528|-99.7265|baptist|442 N Treadaway Blvd|Abilene|TX|79601|(325) 677-3197
+o179594078079527|Bible Baptist Church|32.3995|-99.4977|baptist|557 Hunt St|Clyde|TX|79510|(325) 893-5851|http://clyde.bible-baptist-church.us/
+o181468607733796|Broadview Baptist Church|32.4178|-99.7538|baptist|2500 S 27th St|Abilene|TX|79605|(325) 692-2360|https://linktr.ee/bbcabilene
+o183289461357770|Lebanon Primitive Baptist Church|32.1353|-99.7536|baptist|740 Main St|Lawn|TX|79530
+o190169063860126|First Central Presbyterian Church|32.4536|-99.7378|presbyterian|400 Orange St|Abilene|TX|79601|(325) 677-3501|https://fcpc.net/
+o194039628475670|Elmcrest Baptist Church|32.4568|-99.7777|baptist|517 N Pioneer Dr|Abilene|TX|79603|(325) 673-3734|http://elmcrestbaptist.com
+o194268107708089|FBC Cross Plains|32.1276|-99.1659|baptist|301 N Main St|Cross Plains|TX|76443|(254) 725-7629|http://www.firstbaptistcp.com
+o195156626624654|University Church of Christ|32.4571|-99.7734|churchofchrist|774 Marsalis Dr|Abilene|TX|79603|(325) 672-8636
+o195368879798890|First Baptist Church, Moran TX|32.5464|-99.1685|baptist||Moran|TX
+o196762016460676|Grace Point Church|32.4469|-99.7324||221 Oak St|Abilene|TX|79602|(325) 701-8010|http://thegracepoint.com/
+o19728858794554|E220 Church: Heart Of God Ministry/Ministerio CorazÓN De Dios|32.4523|-99.7752||4147 N 1st St|Abilene|TX|79603|(325) 864-4358||||es
+o210308914672736|Country Side Baptist Church|32.5191|-99.9464|baptist|248 FM 1235|Merkel|TX|79536|(325) 928-5387|http://www.countrysidebaptist.org
+o211669945574153|The Ball Ranch Cowboy Church|32.3356|-99.7440||525 US Highway 83 84|Abilene|TX|79602|(325) 665-4354|http://ballranchcowboychurch.com/
+o214815454318143|FGF Youth Church|32.4597|-99.7633||909 N Willis St|Abilene|TX|79603|(325) 672-6151|https://fgfchurch.com/
+o216616466138493|Church of Christ at Remington Ridge|32.3232|-99.7531|churchofchrist|138 Remington Rd|Abilene|TX|79602||http://remingtonridge.org/
+o219553782262181|First Baptist Church|32.6109|-99.8137|baptist|350 5th St|Hawley|TX|79525|(325) 537-2243|http://www.fbcabilene.org
+o220703581118095|Second Chance Cowboy Church|32.2582|-99.5567||9005 W TX-36|Clyde|TX|79510|(325) 529-3000|http://secondchancecowboychurch.org/
+o220845371966806|Albany Methodist Church|32.7284|-99.2969|methodist|200 N Jacobs St|Albany|TX|76430|(325) 762-2423|http://www.albanyunitedmethodistchurch.com/
+o22282592726780|Bethsaida Baptist Church|32.7520|-99.8882|baptist|1601 Ave D|Anson|TX|79501|(325) 823-2860
+o226269012296293|Valley View Missionary Baptist Church|32.4925|-99.7427|baptist|3564 Clinton St|Abilene|TX|79603|(325) 672-3985
+o227096059859965|Potosi Community Church|32.3319|-99.6578|nondenom|2832 Potosi Rd|Abilene|TX|79602|(325) 267-7768|http://www.potosicommunitychurch.org/
+o228534535110805|Cherry Heights Baptist Church|32.4084|-99.4885|baptist|729 Gas House Rd|Clyde|TX|79510|(325) 893-5630
+o230317877947143|Living Water Ministries|32.4308|-99.7536||1501 Portland Ave|Abilene|TX|79605|(325) 280-2418|http://www.breadinternational.org
+o230720684111049|Refuge Ministries, Abilene Campus|32.4088|-99.8038||6010 US-277|Abilene|TX|79606|(325) 660-8886
+o230790272517069|Tuscola Methodist Church|32.2108|-99.7979|methodist|602 7th St|Tuscola|TX|79562|(325) 554-7960|http://www.tuscolatexasmethodist.com/
+o231790557019645|The Table Clyde|32.4057|-99.4955||209 S 1st St|Clyde|TX|79510||http://thetableclyde.church/
+o233607544530403|Christian Science Society|32.4375|-99.7796||1201 S Pioneer Dr|Abilene|TX|79605|(325) 677-4084|http://christianscienceabilene.com/
+o234097609291771|Gateway Baptist Church|32.2229|-99.7550|baptist|3733 US Highway 84|Tuscola|TX|79562|(325) 554-7100
+o235071167329206|College View Baptist Church|32.4797|-99.7454|baptist|2042 Anderson St|Abilene|TX|79603|(325) 672-6696
+o235691683233546|The Redeem Christian Church Of God|32.4445|-99.7971|pentecostal|662 Ruidosa Dr|Abilene|TX|79605|(972) 375-6472
+o237932893401770|Baptist Double Mountain Area|32.9443|-99.8040|baptist|120 W Hamilton St|Stamford|TX|79553|(325) 773-2462
+o238665887811030|Gateway Baptist Church|32.2140|-99.8043|baptist||Tuscola|TX
+o239266735376719|St. Paul UMC Abilene|32.4547|-99.7382|methodist|525 Beech St #2|Abilene|TX|79601|(325) 672-7814|https://www.stpaulabilene.org/
+o240350111573043|Christian Fellowship Foursquare Church|32.4384|-99.7428|pentecostal|1642 S 10th St|Abilene|TX|79602|(325) 676-8755|http://www.foursquare.org/churches/30003
+o240960629649960|House of Our Lord|32.3975|-99.7374||1102 Petroleum Dr|Abilene|TX|79602
+o244340029129983|First Baptist Church Anson|32.7522|-99.8965|baptist|1531 Commercial Ave|Anson|TX|79501|(325) 823-3681|http://www.fbcanson.com/
+o246645192340571|Buffalo Gap Church of Christ|32.2788|-99.8299|churchofchrist|741 Litel St|Buffalo Gap|TX|79508|(325) 572-3333|http://buffalogapchurch.com/
+o247326826844769|Trinity Abilene|32.4598|-99.7589|baptist|871 Woodlawn Dr|Abilene|TX|79603|(325) 673-4796|http://www.trinityabilene.com
+o247899500964253|New Beginnings Pentecostal Church|32.3816|-99.7698|pentecostal|5535 Buffalo Gap Rd|Abilene|TX|79606|(325) 695-5295|http://www.nbabilene.com/
+o248253645403195|First Baptist Church|32.4043|-99.4964|baptist|216 Austin St|Clyde|TX|79510|(325) 893-5814|https://www.fbcclyde.org/
+o251851257811392|Nugent Baptist Church|32.6947|-99.6678|baptist|6439 County Road 319|Abilene|TX|79601|(325) 228-4457|http://www.baptist411.com/churches/details/907
+o252291126133282|Lake Side Baptist Church|32.7671|-99.0178|baptist|108 County Road 221|Breckenridge|TX|76424|(254) 559-3722|http://www.lakesidebaptistchurch.org
+o254259913964764|Church On the Rock|32.4644|-99.7407||1228 Grape St|Abilene|TX|79601|(325) 672-5446
+o255096480348667|Lawn Church of Christ|32.1419|-99.7458|churchofchrist|6301 US-84|Lawn|TX|79530|(325) 583-2867|http://www.church-of-christ.org
+o255634521794562|N 5th St Church of Christ|32.4539|-99.7355|churchofchrist|1228 N 5th St|Abilene|TX|79601|(325) 280-0782
+o256208419834283|Iglesia Israel Bautista|32.4997|-99.7385|baptist|1660 Roosevelt St|Abilene|TX|79601|(325) 676-2649||||es
+o257520358660419|St Vincent Pallotti Catholic Church|32.4803|-99.7607|catholic|2525 Westview Dr|Abilene|TX|79603|(325) 672-1794|https://www.stvincent-pallotti.org/home
+o258471165029806|Salt Branch Cowboy Church|32.4755|-99.9572||1434 Wimberly Rd|Merkel|TX|79536|(325) 201-4812|http://SaltBranchCC.org/
+o25849754840738|Graham St Iglesia De Cristo|32.4742|-99.7465||2158 Graham St|Abilene|TX|79603|(325) 673-0895||||es
+o260485381027400|Zion Lutheran Church|32.3713|-99.7560|lutheran|2801 Antilley Rd|Abilene|TX|79606|(325) 690-0121|http://www.zion-abilene.org/
+o261435106192192|South Park Church of Christ|32.4297|-99.7408|churchofchrist|1634 Palm St|Abilene|TX|79602|(209) 360-3609|https://www.southparkchurchofchrist.org/
+o261502893196221|First Baptist Church|32.3932|-99.3972|baptist|240 Race St|Baird|TX|79504|(325) 854-1574|https://first-baptist-church-tx-953.hub.biz/
+o262701318094330|Spirit Life Church Abilene|32.4608|-99.7333|pentecostal|1010 Cypress St|Abilene|TX|79601|(325) 677-8803|https://linktr.ee/spiritlifechurch
+o264127257086978|Grace Baptist Church Potosi|32.3314|-99.6949|baptist|1036 Todd Trl|Abilene|TX|79602|(325) 660-2395|http://www.gracebaptistabilene.org/
+o266083795850341|Jim Ned Valley Church of Christ|32.2090|-99.7935|churchofchrist|509 Railroad Ave|Tuscola|TX|79562|(325) 554-7721|http://jimnedvalleychurchofchrist.com/
+o268449138078690|Life Church|32.4782|-99.7449||2465 Old Anson Rd|Abilene|TX|79603|(325) 676-2121|http://www.lifechurchtxag.org/
+o270923855399687|Abilene Baptist Social Ministries|32.4447|-99.7800|baptist|618 S Pioneer Dr|Abilene|TX|79605|(325) 672-4193|https://www.mychurchwebsite.net/suspend.php
+o271219011987841|The Life Church Abilene|32.4626|-99.7661||1165 Minter Ln|Abilene|TX|79603|(325) 238-6501|http://tlcabilene.com/
+o273751910314915|House of Restoration Apostolic Church|32.4857|-99.7346|pentecostal|2925 Hickory St|Abilene|TX|79601|(325) 514-4329|https://aaofcj.com/
+o27720486936825|Holiday Hills Baptist Church|32.4594|-99.7902|baptist|5309 Capitol Ave|Abilene|TX|79603|(325) 692-6681
+o277758580225436|United Family Church|32.4747|-99.7170||526 E Ambler Ave|Abilene|TX|79601
+o278751705979306|The Church @ the Cross|32.4146|-99.7611||3081 Edgemont Dr|Abilene|TX|79605|(325) 864-3022|http://www.churchatcross.org/
+o278976569749512|Big Country Baptist Assembly|32.7999|-99.6040|baptist|248 FM 142|Lueders|TX|79533|(325) 228-4542|http://bigcountrycamp.com/
+o279648987943092|Bethel Assembly Church|32.7673|-99.8963|pentecostal|101 Commercial Ave|Anson|TX|79501|(325) 823-2752|http://Bethel-anson.com/
+o280301604194715|Clyde Church of Christ|32.4028|-99.4961|churchofchrist|206 S 4th St|Clyde|TX|79510|(325) 893-4723|http://www.clydechurchofchrist.com/
+o29366792383444|Holy Cross Anglican Church|32.4107|-99.7666|episcopal|3232 S Willis St|Abilene|TX|79605|(325) 268-1707|https://www.holycrossabilene.com/
+o3012067087156|Old Paths Baptist Church|32.3876|-99.7698|baptist|3501 Chimney Rock Rd|Abilene|TX|79606|(325) 333-7326|http://www.opbca.org/
+o30609664722569|Mission Abilene|32.4521|-99.7588||3001 N 3rd St|Abilene|TX|79603|(325) 232-8258|http://abilenecfm.com/
+o30968297278630|Tye Baptist Church|32.4555|-99.8660|baptist|207 Morgan St|Tye|TX|79563|(325) 692-4805|http://tyebaptistchurch.placeweb.site
+o34381852412715|The Ridge - RBC|32.3909|-99.7631|baptist|4857 Buffalo Gap Rd|Abilene|TX|79606|(325) 698-4331|http://www.ridgechurchabi.org/
+o36771646407852|Don’t Use|32.4266|-99.8349||158 Avenue B|Dyess Air Force Base|TX|79607
+o39545944799790|Hamby Church of Christ|32.5191|-99.6305|churchofchrist|197 County Road 504|Abilene|TX|79601|(325) 548-2740|http://www.hambycoc.org/
+o40203066627072|Resonate Community Church|32.4186|-99.7802|nondenom|2642 Post Oak Rd|Abilene|TX|79605|(325) 267-5270|http://www.resonateabilene.com/
+o46922709437315|The Ridge Cowboy Church|32.7672|-99.0178||108 County Road 221|Breckenridge|TX|76424|(325) 370-7673
+o48068994986419|Midnight Worship|32.4598|-99.7636||909 N Willis St|Abilene|TX|79603||http://www.midnightworship.org/
+o49798325130768|Crossway Baptist Church|32.4312|-99.7564|baptist|1458 Sewell St|Abilene|TX|79605|(325) 692-9055|https://www.sbc.net/
+o49985654005751|Radiant Life Church|32.4534|-99.7340||473 Cypress St Ste 210|Abilene|TX|79601|(325) 672-7895|http://radiantlife.church
+o50228968305191|Bar Church|32.4390|-99.7343||941 Chestnut St|Abilene|TX|79602|(325) 794-8838|http://www.barchurchabilene.com/
+o52116050795380|Second Chance Baptist Church|32.4578|-99.7046|baptist|1128 Ruswood Dr|Abilene|TX|79601|(325) 672-7090
+o5331605268873|Southside Baptist Church|32.3966|-99.4981|baptist|604 Hunt St|Clyde|TX|79510|(325) 893-4611
+o56383440110837|Bethel Assembly of God|32.9381|-99.7831|pentecostal|1214 Compton St|Stamford|TX|79553
+o57249712823025|Bluff Creek Cowboy Church|32.0782|-99.9879||3802 FM 2405|Winters|TX|79567|(325) 660-7549|http://www.bluffcreekcowboychurch.com/
+o58554048106998|International Baptist Church|32.4435|-99.7406|baptist|602 Palm St|Abilene|TX|79602|(325) 677-3933|https://ibcabilene.org
+o58994902910325|Exodus Metropolitan Community Church|32.4149|-99.7462|nondenom|1933 S 27th St|Abilene|TX|79602|(325) 692-9830|http://www.exodusmcc.org/
+o59467842106794|Abounding Fellowship|32.4319|-99.7346||949 S 14th St|Abilene|TX|79602||http://aboundingfellowship.com/
+o63320301378555|Second Baptist Church|32.4601|-99.7452|baptist|901 Victoria St|Abilene|TX|79603|(325) 677-3087|https://www.sbc.net/
+o64600965971106|Hawley United Methodist Church|32.6103|-99.8149|methodist|325 4th St|Hawley|TX|79525|(325) 537-2595|http://www.umc.org
+o66846338525034|Herald of Truth Ministries|32.4533|-99.7656||3444 N 1st St|Abilene|TX|79603|(325) 698-4370|http://www.heraldoftruth.org/
+o67792275122716|First Methodist Church of Cross Plains|32.1347|-99.1649|methodist|1000 N Main St|Cross Plains|TX|76443|(254) 725-7377|http://www.crossplainsmethodist.org/
+o69100215004161|Church of the Headless Virgin|32.4408|-99.7671|||Abilene|TX
+o704728259341|Belonging Church|32.3241|-99.6926||215 Bigfoot Trl|Abilene|TX|79602|(325) 721-4369
+o72204033611618|Hamby Methodist Church|32.5186|-99.6328|methodist|128 Co Rd 503|Abilene|TX|79601|(325) 548-2014|http://Hambymethodist.org/
+o73890398068377|Avoca United Methodist Church|32.8663|-99.7157|methodist|Howard St|Avoca|TX|79503|(325) 773-3531|http://www.umc.org
+o75966348284461|SoHills Student Ministry|32.4074|-99.7566||3666 Buffalo Gap Rd|Abilene|TX|79605|(325) 692-2670|http://www.sohillschurch.org
+o76535342106672|Bethel Lutheran Church of Avoca, TX|32.9429|-99.7991|lutheran|10625 N FM 600|Avoca|TX|79503||https://secure.myvanco.com/L-ZNZ8/home
+o77053378370876|River of Life Church|32.3342|-99.7442||539 US-83|Abilene|TX|79602|(325) 698-8502|http://www.TheRiverAbilene.com/
+o79070804840005|Rowden Baptist Church|32.2042|-99.3445|baptist|2990 State Highway 36 E|Baird|TX|79504|(325) 668-0139|https://www.youtube.com/channel/UCeV-e2SWycJQ-Lo_CEc8efg
+o79515926468745|Hillcrest Church of Christ|32.4757|-99.7135|churchofchrist|650 E Ambler Ave|Abilene|TX|79601|(325) 691-4200|http://www.hillcrestonline.com/
+o80491083546394|Caps Baptist Church|32.4008|-99.8111|baptist|6610 US-277|Abilene|TX|79606|(325) 692-3948|http://www.capschurch.org
+o81573762502312|Logsdon Chapel|32.4749|-99.7318||1198 Ambler Ave|Abilene|TX|79601|(325) 670-1000
+o82646747726892|First United Methodist Church|32.7592|-99.8971|methodist|832 Commercial Ave|Anson|TX|79501|(325) 823-3881|http://fmcanson.com/
+o84698531536518|Cottonwood Baptist Church|32.2054|-99.2066|baptist|13033 County Road 437|Cross Plains|TX|76443|(254) 725-6266|http://www.cottonwoodbaptistchurch.com
+o85999881928776|Central Presbyterian Church|32.9394|-99.7801|presbyterian|601 Rowland Dr|Stamford|TX|79553|(325) 773-3381|http://www.stamford.com.au
+o86205705124294|Pleasant Hills Country Church|32.4980|-99.7222||134 Pleasant Hill Dr|Abilene|TX|79601|(325) 518-8146
+o8636457327898|Cowboy Heritage Church|32.4242|-99.5266||8468 County Rd 112 N|Clyde|TX|79510|(520) 507-1040
+o86388168774989|New Hope Baptist Church|32.7428|-99.8986|baptist|2500 Ave K|Anson|TX|79501|(325) 280-3554
+o8648092197737|Living Water Ministries|32.1219|-99.1710||548 Highway 36 W|Cross Plains|TX|76443|(254) 725-6619|http://www.whitedoveministries.org
+o90066447304436|All for One Missions|32.4445|-99.7946||650 Corsicana Ave|Abilene|TX|79605|(325) 232-8678|http://www.allforonemissions.org/
+o91226680705633|Macedonia Baptist Church|32.4555|-99.7277|baptist|608 N 7th St|Abilene|TX|79601|(325) 677-7039|http://macedoniabc-online.org/
+o93030004983933|Grace Baptist Church-Wichita Falls|32.2500|-99.0527|baptist|5109 Professional Dr|Wichita Falls|TX|76302|(940) 322-8436|https://gbcwftx.org/
+o94303382546458|Pasadena Heights Community Church|32.4495|-99.6986|nondenom|1710 Pasadena Dr|Abilene|TX|79601|(325) 704-5064
+o96270086888458|Eolian Community Church|32.6675|-99.0187|nondenom|7162 County Road 292|Breckenridge|TX|76424
 r10613214|Beltway Park Church|32.3500|-99.7761|baptist|4009 Beltway South|Abilene|TX|79606|(325) 692-6540|https://beltway.org
 r12929460|Calvary Baptist Church|32.4626|-99.7661|baptist|1165 Minter Lane|Abilene|TX|79603
-r12929522|New Light Baptist Church|32.4546|-99.7265|baptist|518 North 6th Street|Abilene|TX|79601
-r20257977|North Park Baptist Church|32.4866|-99.7380|baptist||Abilene|TX
-w1035507402|Ambler Baptist Church|32.4730|-99.7505|baptist||Abilene|TX
+r12929522|New Light Baptist Church|32.4546|-99.7265|baptist|518 North 6th Street|Abilene|TX|79601|(325) 677-5088|http://newlightabilene.com/
+r20257977|North Park Baptist Church|32.4866|-99.7380|baptist|1525 Anson Ave|Abilene|TX|79601|(325) 672-5300|http://www.northparkabilene.com/
+w1035507402|Ambler Baptist Church|32.4730|-99.7505|baptist|2150 Park Ave|Abilene|TX|79603|(325) 673-1998|https://ambler-baptist-church.hub.biz/
 w1035507450|Gethsemani Spanish Assembly of God Church|32.4724|-99.7508|pentecostal||Abilene|TX
-w1087089061|Wylie United Methodist Church|32.3739|-99.7658|methodist|3430 Antilley Road|Abilene|TX|79606
-w1087091104|Wylie Christian Church|32.3737|-99.7755||6250 Buffalo Gap Road|Abilene|TX|79606
-w1087091105|Wylie Baptist Church|32.3756|-99.7733|baptist|6097 Buffalo Gap Road|Abilene|TX|79606
-w1087091106|Wylie Church of Christ|32.3757|-99.7744|churchofchrist|6090 Buffalo Gap Road|Abilene|TX|79606
-w1124283048|The Sanctuary of Abilene|32.4747|-99.7656|pentecostal|2334 North Willis Street|Abilene|TX|79603
-w1124295327|Oldham Lane Church of Christ|32.3895|-99.7069|churchofchrist|5049 Oldham Lane|Abilene|TX|79602
-w1125318932|Elmdale Baptist Church|32.4291|-99.6393|baptist|233 Elmdale Road South|Abilene|TX|79602
-w1125958036|First United Methodist Church|32.4062|-99.3853|methodist|1600 US Highway 283 North|Baird|TX|79504
-w1130681762|Baird Church of Christ|32.4048|-99.4129|churchofchrist|1257 FM 2047|Baird|TX|79504
-w1130711985|Crossroads Church of God|32.3983|-99.4107|pentecostal|573 Thelma Avenue|Baird|TX|79504
-w1131271045|First Presbyterian Church|32.3945|-99.3934|presbyterian|140 East 4th Street|Baird|TX|79504
+w1087089061|Wylie United Methodist Church|32.3739|-99.7658|methodist|3430 Antilley Road|Abilene|TX|79606|(325) 698-3409|http://www.wyliemethodist.com/
+w1087091104|Wylie Christian Church|32.3737|-99.7755||6250 Buffalo Gap Road|Abilene|TX|79606|(325) 665-9241
+w1087091105|Wylie Baptist Church|32.3756|-99.7733|baptist|6097 Buffalo Gap Road|Abilene|TX|79606|(325) 692-3206|http://www.wyliebaptist.org/
+w1087091106|Wylie Church of Christ|32.3757|-99.7744|churchofchrist|6090 Buffalo Gap Road|Abilene|TX|79606|(325) 692-6881|https://www.wyliechurch.com/
+w1124283048|The Sanctuary of Abilene|32.4747|-99.7656|pentecostal|2334 North Willis Street|Abilene|TX|79603|(325) 864-4370|http://www.mysanctuaryofabilene.com/
+w1124295327|Oldham Lane Church of Christ|32.3895|-99.7069|churchofchrist|5049 Oldham Lane|Abilene|TX|79602|(325) 695-0055|http://www.olcoc.com/
+w1125318932|Elmdale Baptist Church|32.4291|-99.6393|baptist|233 Elmdale Road South|Abilene|TX|79602|(325) 672-5527|http://www.elmdalebaptist.org/
+w1125958036|First United Methodist Church|32.4062|-99.3853|methodist|1600 US Highway 283 North|Baird|TX|79504|(325) 854-1080|http://gbhem.org
+w1130681762|Baird Church of Christ|32.4048|-99.4129|churchofchrist|1257 FM 2047|Baird|TX|79504|(325) 854-1595|http://www.church-of-christ.org
+w1130711985|Crossroads Church of God|32.3983|-99.4107|pentecostal|573 Thelma Avenue|Baird|TX|79504|(325) 232-1220|http://www.crossroadsatbaird.com/
+w1131271045|First Presbyterian Church|32.3945|-99.3934|presbyterian|140 East 4th Street|Baird|TX|79504|(325) 854-1488
 w1182629520|Champions Church|32.3595|-99.7847||7474 Buffalo Gap Road|Abilene|TX|79606|(325) 695-0303|http://champschurch.com/
 w1183294972|First Christian Church|32.3726|-99.7886|disciples|5125 Antilley Road|Abilene|TX|79606|(325) 677-2186|https://fccabilenetx.com/
-w1193275677|First Church of the Nazarene|32.3496|-99.7572|nazarene||Abilene|TX
+w1193275677|First Church of the Nazarene|32.3496|-99.7572|nazarene|2849 Beltway S|Abilene|TX|79606|(325) 677-9429|http://www.fcnabilene.org/
 w1285824918|Aldersgate United Methodist Church|32.4281|-99.7472|methodist|1741 Sayles Boulevard|Abilene|TX|79605|(325) 672-7893|https://www.aldersgateabilene.org/
 w1486852000|Saint Ann Catholic Church|32.9343|-99.8027|catholic|104 New Braunfels Street|Stamford|TX|79553|(325) 773-2659|https://www.catholiclubbock.org/Parishes/StamfordSaintAnn.html
-w1511162151|Saint Michael Catholic Church|32.7443|-99.8990|catholic|2010 County Road 477|Anson|TX|79501|(325) 823-2777
+w1511162151|Saint Michael Catholic Church|32.7443|-99.8990|catholic|2010 County Road 477|Anson|TX|79501|(325) 823-2777|http://www.catholicfoundationlubbock.org
 w510930917|United Presbyterian|32.1263|-99.1639|presbyterian||Cross Plains|TX
 w511167633|First Baptist Church|32.1277|-99.1659|baptist||Cross Plains|TX
-w511167636|Church of Christ|32.1289|-99.1659|churchofchrist||Cross Plains|TX
-w544016930|Belmont Baptist Church|32.4227|-99.7408|baptist||Abilene|TX
-w544275271|New Hope Church|32.4127|-99.7767|||Abilene|TX
+w511167636|Church of Christ|32.1289|-99.1659|churchofchrist|433 N Main St|Cross Plains|TX|76443|(254) 725-6117|http://www.churchofchristcrossplains.com/
+w544016930|Belmont Baptist Church|32.4227|-99.7408|baptist|2117 Palm St|Abilene|TX|79602|(325) 268-1098|http://belmontbaptistchurch.net/
+w544275271|New Hope Church|32.4127|-99.7767||3122 S Clack St|Abilene|TX|79606|(325) 795-2222|http://newhope-ag.com/our-ministries/pure-hope
 w544290148|Faith Deliverance Community Church|32.4164|-99.7947|pentecostal|5501 US Highway 277 South|Abilene|TX|79606
-w544494329|Wyndrock Baptist Church|32.4164|-99.7816|baptist||Abilene|TX
-w568316592|Trinity Church|32.9382|-99.7870|||Stamford|TX
-w568316598|Saint Johns United Methodist Church|32.9439|-99.8001|methodist||Stamford|TX
-w603887389|First United Methodist Church|32.4480|-99.7386|methodist||Abilene|TX
+w544494329|Wyndrock Baptist Church|32.4164|-99.7816|baptist|4340 Edgemont Dr|Abilene|TX|79606|(325) 692-6109
+w568316592|Trinity Church|32.9382|-99.7870|baptist|1027 E Vanderbilt St|Stamford|TX|79553|(325) 773-2000|http://www.tbcnj.org
+w568316598|Saint Johns United Methodist Church|32.9439|-99.8001|methodist|201 S Ferguson St|Stamford|TX|79553|(325) 773-2561|http://en.wikipedia.org/wiki/index.html
+w603887389|First United Methodist Church|32.4480|-99.7386|methodist|202 Butternut St|Abilene|TX|79602|(325) 673-6769|http://www.fmcabilenetx.com/
 w605157929|Fountaingate Fellowship Church|32.4596|-99.7634||909 North Willis Street|Abilene|TX|79603
 w606944333|Seventh-day Adventist Church|32.4665|-99.6821|adventist|2542 East Overland Trail|Abilene|TX|79601
-w632773775|Abilene Baptist Church|32.4349|-99.8002|baptist||Abilene|TX
+w632773775|Abilene Baptist Church|32.4349|-99.8002|baptist|5601 Hartford St|Abilene|TX|79605|(325) 232-7939|http://www.abilenebaptistchurch.com/
 w635179068|Texas Avenue Baptist Church|32.4243|-99.8001|baptist||Abilene|TX
-w654386286|Caps Church|32.4017|-99.8084|methodist|6501 US Highway 277 South|Abilene|TX|79606|||Su 10:30
+w654386286|Caps Church|32.4017|-99.8084|methodist|6501 US Highway 277 South|Abilene|TX|79606|(325) 692-6241||Su 10:30
 w654386295|Mosaic Church|32.4010|-99.8113||6610 US Highway 277 South|Abilene|TX|79606
 w654841425|Southwest Park Baptist Church|32.4244|-99.7571|baptist|2901 South 20th Street|Abilene|TX|79605|(325) 692-3296|https://www.southwestpark.org/|Su 10:30
-w659449486|Abilene Primitive Baptist Church|32.4934|-99.7342|baptist||Abilene|TX
-w700761997|Abilene Bible Church|32.4132|-99.7069|nondenom|3125 Oldham Lane|Abilene|TX|79602
-w733420414|Minter Lane Church of Christ|32.4791|-99.7671|churchofchrist|2502 Minter Lane|Abilene|TX|79603
+w659449486|Abilene Primitive Baptist Church|32.4934|-99.7342|baptist|3565 Hickory St|Abilene|TX|79601|(325) 280-1005|http://www.abilenepbc.org
+w700761997|Abilene Bible Church|32.4132|-99.7069|nondenom|3125 Oldham Lane|Abilene|TX|79602|(325) 677-8653|http://Abilenebible.org/
+w733420414|Minter Lane Church of Christ|32.4791|-99.7671|churchofchrist|2502 Minter Lane|Abilene|TX|79603|(325) 677-8611|http://minterlane.org
 w733422609|Bible Chapel Church|32.4793|-99.7709||2549 North Danville Drive|Abilene|TX|79603
 w733930070|Breakaway Fellowship|32.4996|-99.7483||2249 Impact Drive|Impact|TX|79603
-w733930210|Rise Church|32.4569|-99.7781||517 North Pioneer Drive|Abilene|TX|79603
-w734240622|Church Of Christ|32.7290|-99.2938|churchofchrist||Albany|TX
-w734240632|Presbyterian Church|32.7238|-99.2985|presbyterian||Albany|TX
+w733930210|Rise Church|32.4569|-99.7781||517 North Pioneer Drive|Abilene|TX|79603|(325) 704-5380|http://Risechurchonline.org/
+w734240622|Church Of Christ|32.7290|-99.2938|churchofchrist|417 N Main St|Albany|TX|76430|(325) 762-2078|http://www.AlbanyTexasCoC.org/
+w734240632|Presbyterian Church|32.7238|-99.2985|presbyterian|211 S Jacobs St|Albany|TX|76430|(325) 762-2038|http://www.mmpcalbany.org/
 w734240641|First Christian Church|32.7232|-99.2953|disciples|201 South Walnut Street|Albany|TX|76430|(325) 762-3480|https://albanyfcc.org|Su 10:00 "Sunday school",Su 11:00 "Morning worship"
-w734240650|First Baptist Church|32.7267|-99.2963|baptist||Albany|TX||(325) 762-2019|https://m.facebook.com/firstbaptistalbanytx/
-w734240673|Friendship Baptist Church|32.7307|-99.2858|baptist|600 Greer Street|Albany|TX|76430|||Su 10:55
+w734240650|First Baptist Church|32.7267|-99.2963|baptist|109 N Main St|Albany|TX|76430|(325) 762-2019|https://m.facebook.com/firstbaptistalbanytx/
+w734240673|Friendship Baptist Church|32.7307|-99.2858|baptist|600 Greer Street|Albany|TX|76430|(325) 762-3241||Su 10:55
 w763286486|Trinity Lutheran Church|32.7309|-99.2829|lutheran|701 US 180|Albany|TX|76430|(325) 762-2557|https://albanylutheran.com/|Su 10:30
 w785197755|Maranatha Fellowship|32.7312|-99.2854|||Albany|TX
 w785223541|Jesus of Nazareth Catholic Church|32.7172|-99.3172|catholic|7095 West US Highway 180|Albany|TX|76430|(254) 559-2860|https://www.shojcc.org/
-w825312701|Hawley Church of Christ|32.6110|-99.8158|churchofchrist|410 4th Street|Hawley|TX|79525
-w914232428|Bethel Church|32.8949|-99.6527|||Stamford|TX
-w914601428|First Baptist Church|32.2762|-99.8305|baptist|1002 Litel Street|Buffalo Gap|TX|79508
-w914793889|Pioneer Drive Baptist Church|32.4429|-99.7795|baptist|701 South Pioneer Drive|Abilene|TX|79605
-w961198637|Victory Baptist Church|32.5122|-99.7430|baptist|4810 Jarman Street|Abilene|TX|79601
-w961211389|North Side Baptist Church|32.4782|-99.7719|baptist|2474 Westwood Drive|Abilene|TX|79603
-w961211394|Redeemer Church of Abilene|32.4897|-99.7399||3232 Grape Street|Abilene|TX|79601
-w961211400|North Park Assembly of God|32.4892|-99.7429|pentecostal|1918 Jameson Street|Abilene|TX|79603
-w962413895|True Light Global Ministries|32.4628|-99.7670||1164 Minter Lane|Abilene|TX|79603||https://www.truelightglobal.com/
-w962413898|Epworth United Methodist Church|32.4627|-99.7650|methodist|1102 North Willis Street|Abilene|TX|79603
-w962413905|Northwest Church of Christ|32.4627|-99.7638|churchofchrist|3357 North 12th Street|Abilene|TX|79603
-w962557382|Covenant Presbyterian Church|32.4164|-99.7516|presbyterian|2742 Buffalo Gap Road|Abilene|TX|79605
-w963747190|Abundant Life Assembly|32.4725|-99.9967||9565 West Interstate 20|Merkel|TX|79536
+w825312701|Hawley Church of Christ|32.6110|-99.8158|churchofchrist|410 4th Street|Hawley|TX|79525|(325) 537-9369|https://www.hawleychurchofchrist.com/
+w914232428|Bethel Church|32.8949|-99.6527|lutheran|10625 N FM 600|Stamford|TX|79503|(325) 773-2878|http://bethelwels.org
+w914601428|First Baptist Church|32.2762|-99.8305|baptist|1002 Litel Street|Buffalo Gap|TX|79508|(325) 269-5067|http://www.fbcbuffalogap.org/
+w914793889|Pioneer Drive Baptist Church|32.4429|-99.7795|baptist|701 South Pioneer Drive|Abilene|TX|79605|(325) 692-6776|http://www.pioneerdrive.org/
+w961198637|Victory Baptist Church|32.5122|-99.7430|baptist|4810 Jarman Street|Abilene|TX|79601|(325) 677-0903|https://youtube.com/@vbcabilene
+w961211389|North Side Baptist Church|32.4782|-99.7719|baptist|2474 Westwood Drive|Abilene|TX|79603|(325) 673-6243
+w961211394|Redeemer Church of Abilene|32.4897|-99.7399||3232 Grape Street|Abilene|TX|79601|(325) 261-3995|https://redeemerabilene.com/
+w961211400|North Park Assembly of God|32.4892|-99.7429|pentecostal|1918 Jameson Street|Abilene|TX|79603|(325) 673-4378|https://www.facebook.com/NorthParkAssemblyOfGod
+w962413895|True Light Global Ministries|32.4628|-99.7670||1164 Minter Lane|Abilene|TX|79603|(325) 672-1107|https://www.truelightglobal.com/
+w962413898|Epworth United Methodist Church|32.4627|-99.7650|methodist|1102 North Willis Street|Abilene|TX|79603|(325) 677-1408
+w962413905|Northwest Church of Christ|32.4627|-99.7638|churchofchrist|3357 North 12th Street|Abilene|TX|79603|(325) 677-7982|http://www.church-of-christ.org
+w962557382|Covenant Presbyterian Church|32.4164|-99.7516|presbyterian|2742 Buffalo Gap Road|Abilene|TX|79605|(325) 603-3563|http://www.covopc.org/
+w963747190|Abundant Life Assembly|32.4725|-99.9967||9565 West Interstate 20|Merkel|TX|79536|(325) 928-3033|http://www.abundantlifeassembly.org
 w963788300|Faith Tabernacle Church|32.4701|-99.8581||698 Spinks Road|Tye|TX|79563
-w964815119|Elm Valley Community Church|32.2515|-99.9901|nondenom|142 County Road 675|Tuscola|TX|79562
-w968018738|Beltway Park Church North Campus|32.4880|-99.6804|baptist|2850 Highway 351|Abilene|TX|79601||https://beltway.org
+w964815119|Elm Valley Community Church|32.2515|-99.9901|nondenom|142 County Road 675|Tuscola|TX|79562|(325) 572-3155
+w968018738|Beltway Park Church North Campus|32.4880|-99.6804|baptist|2850 Highway 351|Abilene|TX|79601|(325) 692-6540|https://beltway.org

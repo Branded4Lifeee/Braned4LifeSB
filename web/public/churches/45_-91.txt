@@ -1,41 +1,83 @@
-n2490554869|SS. Peter and Paul Catholic Church|45.1689|-90.8099|catholic||Gilman|WI
+n2490554869|SS. Peter and Paul Catholic Church|45.1689|-90.8099|catholic|315 E Davlin St|Gilman|WI|54433|(715) 447-8510
 n2493289912|St. Michael Catholic Church|45.3535|-90.8018|catholic||Jump River|WI
-n2494569062|St. Therese of Lisieux Catholic Church|45.6815|-90.3903|catholic||Phillips|WI
+n2494569062|St. Therese of Lisieux Catholic Church|45.6815|-90.3903|catholic|655 S Lake Ave|Phillips|WI|54555|(715) 339-2222|http://sttheresephillips.weebly.com/
 n2495227836|St. John the Apostle Catholic Church|45.3121|-90.9620|catholic||Sheldon|WI
-n2495674216|Sacred Heart of Jesus Catholic Church|45.0773|-90.3178|catholic||Stetsonville|WI
-n2495730806|Our Lady of Perpetual Help Catholic Church|45.2212|-90.3236|catholic||Medford|WI
-n2498946124|St. Louis Catholic Church|45.0035|-90.3345|catholic||Dorchester|WI
-n994642757|Medford United Methodist Church|45.1488|-90.3474|methodist||Medford|WI
-n994642763|St. Paul's Lutheran Church|45.1400|-90.3515|lutheran||Medford|WI
-n995640525|Medford United Church of Christ|45.1403|-90.3403|ucc||Medford|WI
+n2495674216|Sacred Heart of Jesus Catholic Church|45.0773|-90.3178|catholic|322 W E County Rd A|Stetsonville|WI|54480|(715) 678-2395|https://parishesonline.com/organization/holy-rosary-our-lady-of-perpetual-help-good-shepherd-and-sacred-heart-catholic-parishes
+n2495730806|Our Lady of Perpetual Help Catholic Church|45.2212|-90.3236|catholic|W5409 Whittlesey Ave|Medford|WI|54451|(715) 748-6644
+n2498946124|St. Louis Catholic Church|45.0035|-90.3345|catholic|335 E Business County Rd A|Dorchester|WI|54425|(715) 223-4026|https://www.abbydore.org/
+n994642757|Medford United Methodist Church|45.1488|-90.3474|methodist|287 E Allman St|Medford|WI|54451|(715) 748-2165|http://www.medfordchargeumc.com/
+n994642763|St. Paul's Lutheran Church|45.1400|-90.3515|lutheran|321 N Park Ave|Medford|WI|54451|(715) 748-4909|https://www.youtube.com/@st.paulslutheran-medfordwi
+n995640525|Medford United Church of Christ|45.1403|-90.3403|ucc|510 E Broadway Ave|Medford|WI|54451|(715) 748-3391|http://uccmedford.org/
 n996167665|United Pentecostal Church|45.1348|-90.3323|pentecostal||Medford|WI
-w1013519174|First Baptist Church|45.1377|-90.3577|baptist||Medford|WI
+o101415956584442|Zion Lutheran Church|45.5310|-90.5898|lutheran|W10363 Main St|Kennan|WI|54537|(715) 474-6664
+o106473763451781|St Peter Lutheran Church|45.2487|-90.1674|lutheran|N5868 Co Rd C|Greenwood|WI|54470|(715) 427-3315|https://www.saintpeters.org
+o12129301667179|Word of Life Family Church|45.7079|-90.4186||104 Fairway Dr|Phillips|WI|54555|(715) 339-2207|http://wordoflifefamilychurch.org/
+o13199000384181|Trinity Lutheran Church|45.7038|-90.4164|lutheran|103 Trinity Dr|Phillips|WI|54555|(715) 339-3495|http://trinzion.pctcnet.net/
+o143214610307634|South Lawrence Mennonite Church|45.4248|-90.8232|mennonite|N3795 WI-73|Lawrence|WI|54526|(715) 668-5519|http://slmconline.com/
+o149312832990812|Saint John Lutheran Church|45.6889|-90.4015|lutheran|120 Forest Ave|Phillips|WI|54555|(715) 339-2711|https://saintjohnphillips.org/
+o154000353307029|Estonian EV. Martin Luther Church, Gleason WI.|45.5833|-90.7031||1488 Estonian church rd|Gleason|WI|54435||http://www.firstestonianchurch.com/
+o157300274815912|First Lutheran Church|45.5471|-90.2906|lutheran|670 Main St|Prentice|WI|54556|(715) 428-2575|http://first-baptist.com/
+o162238243287586|New Hope Baptist Church|45.5296|-90.5867|baptist|N4290 Division St|Kennan|WI|54537|(715) 474-2212
+o167973424733756|Sheldon Church of Christ|45.3090|-90.9604|churchofchrist|W5578 Davlin St|Sheldon|WI|54766|(715) 452-5354|http://www.sheldonchurch.com/
+o168502310111536|St Peter Lutheran Church|45.0004|-90.3350|lutheran|275 S 3rd St|Dorchester|WI|54425|(715) 654-5055|http://stpeterdorchester.com
+o176328768536753|One Hope|45.3111|-90.9652|pentecostal|W5662 Main St|Sheldon|WI|54766|(715) 452-5286|http://www.onehopesheldon.org/
+o177781182950050|United Methodist Church of Phillips|45.6903|-90.4015|methodist|115 Center Ave|Phillips|WI|54555|(715) 339-3120|https://www.phillips-umc.org/
+o179618779214066|First Presbyterian Church|45.6891|-90.3981|presbyterian|144 N Avon Ave|Phillips|WI|54555|(715) 339-2234|http://www.phillipspresbyterianchurch.com/
+o181160626264428|Saint John's Catholic Church|45.3059|-90.9564|catholic|N657 CR-VV|Sheldon|WI|54766|(715) 452-5374|http://www.fivesaintscluster.com/
+o182600099272208|Goodrich Community Church|45.1514|-90.0545|nondenom|N3258 Spring Dr|Goodrich|WI|54411|(715) 302-4060
+o183313271118211|Thorp Mennonite Church|45.0057|-90.8002|mennonite|N16187 WI-73|Thorp|WI|54771|(715) 669-3066|https://www.pilgrimministry.org
+o184775823788787|Evangelical Covenant Church|45.9329|-90.4527||335 S 5th Ave|Park Falls|WI|54552|(715) 762-4732|http://www.covchurch.org/
+o195941500308823|First Baptist Church of Phillips|45.6921|-90.4055|baptist|426 Flambeau Ave|Phillips|WI|54555|(715) 339-3433|http://www.firstbaptistphillips.com/
+o20304337951146|Zion Lutheran Church|45.5605|-90.1148|lutheran|N5090 County Road D|Brantwood|WI|54513|(715) 564-3241
+o205511631067381|Spirit Baptist Church|45.4538|-90.1195|baptist|W1461 WI-86|Brantwood|WI|54513|(715) 564-2205|http://ogemabaptistchurch.org
+o230459081437511|Christ the Servant Lutheran Church|45.9199|-90.4502|lutheran|1185 4th Ave S|Park Falls|WI|54552|(715) 762-4107|http://www.ctslutheran.net/
+o236074623445567|Our Savior Lutheran Church|45.6754|-90.3917|lutheran|N8353 State Highway 13|Phillips|WI|54555|(715) 339-6766|https://oursaviorevangelicallutheran.com/
+o236545182977370|Iglesia - OASIS - Church|45.3093|-90.1912||287 E Allman St|Medford|WI|54451|(608) 214-9181|https://iglesia-oasis-church.com/|||es
+o243692032813607|Prentice First Baptist Church|45.5501|-90.2951|baptist|757 Cherry St|Prentice|WI|54556|(715) 428-2570|https://www.youtube.com/@fbcprentice
+o253611669942165|St Andrews Lutheran Church|45.1487|-90.0858|lutheran|N3187 Lemke Dr|Medford|WI|54451|(715) 748-4116
+o25928912026589|First Lutheran Church|45.3559|-90.2965|lutheran|N8909 Business Hwy 13|Westboro|WI|54490|(715) 427-3609|http://www.1stfamily.org
+o262067295782391|Word of Faith Church|45.9348|-90.4488||177 Division St Ste 5|Park Falls|WI|54552|(715) 762-1331
+o269855461081042|New Beginnings Lutheran Church|45.5456|-90.2879|lutheran|1223 Railroad Ave|Prentice|WI|54556|(715) 564-4800|https://www.newbeginningslcmc.com/
+o273635181778851|Our Saviour's Lutheran Holway|45.1033|-90.4443|lutheran|W7809 Apple Ave|Medford|WI|54451|(715) 785-7975|http://oursavioursholway.com/
+o35516390192081|First Lutheran Church|45.4462|-90.2936|lutheran|W4950 WI-86|Ogema|WI|54459|(715) 767-5155|http://1stfamily.org
+o4465746992311|Trinity Lutheran Church|45.2071|-90.3185|lutheran|W5334 Dassow Ave|Medford|WI|54451|(715) 748-4181|https://www.trinity-medford.org/contact.html
+o44758198498653|Victory Christian Center|45.6524|-90.3897||W6880 Liberty Ln|Phillips|WI|54555|(715) 339-7111|http://vccphillips.org/
+o46319528953389|Christ's Community Church|45.3536|-90.7943|nondenom|W14616 State Road 73|Sheldon|WI|54766|(715) 668-5540|http://www.jumpriverccc.com/
+o46752952679564|Bethel Lutheran Church|45.5146|-90.7151|lutheran|915 Main St|Hawkins|WI|54530|(715) 585-2303|https://bethanyandbethellutheran.wordpress.com/
+o55706604655616|Maranatha Baptist Church|45.7082|-90.4157|baptist|N9310 Old 13 Rd|Worcester|WI|54555|(715) 339-2620
+o63448777146292|Peace Lutheran Church|45.9406|-90.4486|lutheran|598 2nd Ave N|Park Falls|WI|54552|(715) 762-4541|http://peace2you.pctcnet.net
+o73055908629969|Faith Apostolic Church|45.9268|-90.4577|pentecostal|863 9th Ave S|Park Falls|WI|54552|(715) 730-0100|http://www.upci.org/
+o85847370006718|River of Hope|45.1416|-90.3708||1129 W Broadway Ave|Medford|WI|54451|(715) 785-5260|http://www.riverofhopeonline.com/
+o89349437624404|Zion Lutheran Church|45.4110|-90.0846|lutheran|N 897 S German Settlement Rd|Ogema|WI|54459|(715) 427-5209|http://wels.net
+o94903305446921|Trinity & Zion Lutheran Church, Wisconsin|45.3108|-90.9597|lutheran|W5568 Main St|Sheldon|WI|54766|(715) 452-5535|https://www.lcms.org
+o97127642505100|New Life Medford|45.1343|-90.3322||824 E Perkins St|Medford|WI|54451|(715) 748-9331|https://newlifemedford.church/
+w1013519174|First Baptist Church|45.1377|-90.3577|baptist|670 W Broadway Ave|Medford|WI|54451|(715) 748-4936|http://www.fbcmedford.com
 w1035938930|Holy Trinity Church|45.0307|-90.7806|orthodox||Lublin|WI
-w1185332818|Rib Lake United Methodist Church|45.3154|-90.2083|methodist|Church Street|Rib Lake|WI
-w1185332819|Good Shepherd Catholic Church|45.3155|-90.2110|catholic||Rib Lake|WI
-w1284790767|Zion Evangelical Lutheran Church|45.0768|-90.3132|lutheran||Stetsonville|WI
-w1352191551|St. Anthony de Padua Catholic Church|45.9336|-90.4535|catholic||Park Falls|WI
+w1185332818|Rib Lake United Methodist Church|45.3154|-90.2083|methodist|Church Street|Rib Lake|WI|54470|(715) 427-3670|http://www.umc.org
+w1185332819|Good Shepherd Catholic Church|45.3155|-90.2110|catholic|513 State Rd|Rib Lake|WI|54470|(715) 427-5259|https://www.goodshepherdriblake.org/
+w1284790767|Zion Evangelical Lutheran Church|45.0768|-90.3132|lutheran|203 E County Rd A|Stetsonville|WI|54480|(715) 678-2208|http://www.youtube.com/@ZionLutheranStetsonville
+w1352191551|St. Anthony de Padua Catholic Church|45.9336|-90.4535|catholic|276 S 5th Ave|Park Falls|WI|54552|(715) 762-4494|http://www.stanthonysparkfalls.com/
 w1356961482|St. Francis of Assisi Catholic Church|45.8788|-90.4225|catholic||Fifield|WI
 w1422911451|White Pine Old German Baptist Church|45.0779|-90.0875|baptist|243029 State Highway 97|Bern|WI|54411
 w1434979021|Northland Baptist Church|45.2531|-90.7892|baptist||Gilman|WI||||Su 09:30,10:30; We 19:00
-w1434979022|New Hope Presbyterian Church|45.2531|-90.7887|presbyterian||Gilman|WI||||Su 08:45|w
+w1434979022|New Hope Presbyterian Church|45.2531|-90.7887|presbyterian|W14520 County Road M|Gilman|WI|54433|(715) 239-6263||Su 08:45|w
 w1451018906|St. John's Orthodox Church|45.1191|-90.9899|orthodox|19195 County Highway G|Gilman|WI|54433
 w1544309717|Glen Flora Lutheran Church|45.4960|-90.8953|lutheran|W4312 US Highway 8|Glen Flora|WI|54526|(715) 322-5533|https://glenfloralutheranchurch.wordpress.com/
-w359908346|Good Shepherd Lutheran Church|45.4841|-90.9931|lutheran|North Avenue|Tony|WI|54563
-w359908349|St. Anthony de Padua Catholic Church|45.4808|-90.9945|catholic||Tony|WI
-w360064639|St. Paul the Apostle Catholic Church|45.5362|-90.5444|catholic||Catawba|WI
-w360115982|Ogema Baptist Church|45.4433|-90.3000|baptist|W5091 State Highway 86|Ogema|WI|54459||https://www.ogemabaptistchurch.org/
+w359908346|Good Shepherd Lutheran Church|45.4841|-90.9931|lutheran|North Avenue|Tony|WI|54563|(715) 403-3272
+w359908349|St. Anthony de Padua Catholic Church|45.4808|-90.9945|catholic|5323 Maple St|Tony|WI|54563|(715) 532-3051|http://ruskcountycatholiccommunity.org
+w360064639|St. Paul the Apostle Catholic Church|45.5362|-90.5444|catholic|W9485 US-8|Catawba|WI|54515|(715) 339-2222|https://sttheresephillips.weebly.com/st-johns---prentice.html
+w360115982|Ogema Baptist Church|45.4433|-90.3000|baptist|W5091 State Highway 86|Ogema|WI|54459|(715) 767-5157|https://www.ogemabaptistchurch.org/
 w360135396|St. John the Baptist Catholic Church|45.5448|-90.2913|catholic|1125 Town Street|Prentice|WI|54556
 w360138315|Trinity Evangelical Lutheran Church|45.5547|-90.2740|lutheran|W4594 USH 8|Prentice|WI|54556|(715) 428-2851|https://trinitylutheranprentice.weebly.com/
 w451417624|St. Mary of Czestochowa Catholic Church|45.5554|-90.7202|catholic||Hawkins|WI|||https://www.catholicdos.org/
-w598635705|First Baptist Church|45.1555|-90.3359|baptist|751 Grace Way|Medford|WI|54451
+w598635705|First Baptist Church|45.1555|-90.3359|baptist|751 Grace Way|Medford|WI|54451|(715) 748-4936|https://linktr.ee/firstbaptistchurchmedford
 w657097534|Trinity Lutheran Church|45.0348|-90.0760|lutheran|301 Elm Street|Athens|WI|54411
-w657097747|St. Anthony de Padua Catholic Church|45.0326|-90.0762|catholic|309 Mueller Street|Athens|WI|54411
-w657098301|Christ United Church|45.0289|-90.0783||712 Pine Street|Athens|WI|54411
-w657098302|Athens Assembly of God|45.0356|-90.0746|pentecostal|220 Kreutzer Street|Athens|WI|54411
+w657097747|St. Anthony de Padua Catholic Church|45.0326|-90.0762|catholic|309 Mueller Street|Athens|WI|54411|(715) 257-7684|http://www.stanthonyathens.com/
+w657098301|Christ United Church|45.0289|-90.0783||712 Pine Street|Athens|WI|54411|(715) 257-7777|http://www.ucc.org
+w657098302|Athens Assembly of God|45.0356|-90.0746|pentecostal|220 Kreutzer Street|Athens|WI|54411|(715) 257-7747|https://www.athensassemblyofgod.com/
 w85866503|Immanuel Lutheran Church & School|45.1416|-90.3412|lutheran||Medford|WI
-w85866530|Our Lady of the Holy Rosary Catholic Church & School|45.1348|-90.3500|catholic||Medford|WI
-w958636008|Woodland Community Church|45.3456|-90.3003|nondenom||Westboro|WI
+w85866530|Our Lady of the Holy Rosary Catholic Church & School|45.1348|-90.3500|catholic|215 S Washington Ave|Medford|WI|54451|(715) 748-3336|https://hrmedford.org/school
+w958636008|Woodland Community Church|45.3456|-90.3003|nondenom|N8609 WI-13-Br|Westboro|WI|54490|(715) 427-5855|https://www.woodlandcommunity.org/
 w995759170|St. Stanislaus Catholic Church|45.0747|-90.7280|catholic||Lublin|WI
 w996174488|St Mary's Polish National Catholic Church in Lublin|45.0769|-90.7267|catholic||Lublin|WI
-w996297964|Holy Assumption Orthodox Church|45.0769|-90.7195|orthodox|N1249 County Highway F|Lublin|WI|54447||https://holyassumptionwi.org/|Su 09:30
+w996297964|Holy Assumption Orthodox Church|45.0769|-90.7195|orthodox|N1249 County Highway F|Lublin|WI|54447|(715) 669-3855|https://holyassumptionwi.org/|Su 09:30

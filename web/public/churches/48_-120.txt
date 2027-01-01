@@ -1,39 +1,70 @@
-n13966707476|Loomis Community Church|48.8225|-119.6355|nondenom||Oroville|WA
-n8363284789|Crossroads Meeting Place|48.7039|-119.4398||415 South Whitcomb Avenue|Tonasket|WA|98855|(509) 486-2000
-w1270457067|Holy Rosary Catholic Church|48.7068|-119.4373|catholic|103 South Whitcomb Avenue|Tonasket|WA|98855
-w1290569020|Oroville Community Bible|48.9340|-119.4366|||Oroville|WA
+n13966707476|Loomis Community Church|48.8225|-119.6355|nondenom|13 Palmer Ave|Oroville|WA|98827|(509) 223-3542
+n8363284789|Crossroads Meeting Place|48.7039|-119.4398|pentecostal|415 South Whitcomb Avenue|Tonasket|WA|98855|(509) 486-2000|http://foursquare.org/
+o105324513442249|Faith Lutheran Church|48.9349|-119.4378|lutheran|1019 Ironwood St|Oroville|WA|98844|(509) 476-2426
+o110454913395997|New Life Church of Okanogan|48.3624|-119.5860||508 4th Ave S|Okanogan|WA|98840|(509) 422-4201|https://www.newlifechurch.tv
+o111246523530094|Iglesia Del Tercer día Oroville|48.9367|-119.4131||142 Eastside Oroville Rd|Oroville|WA|98844|(509) 560-0025||||es
+o114769733701571|Tonasket Community Church UCC|48.7041|-119.4389|ucc|24 4th St|Tonasket|WA|98855|(509) 486-2181|http://www.ucc.org/
+o12380808863777|Calvary Baptist Church|48.0999|-119.7857|baptist|115 6th St N|Brewster|WA|98812|(509) 800-7340|http://www.cbcbrewster.com/
+o127026612901833|Okanogan Valley Church of the Nazarene|48.3890|-119.5516|nazarene|2530 Elmway St|Okanogan|WA|98840|(509) 995-0944|http://www.nazarene.org/
+o1343886542234|Whitestone Community Church of the Brethren|48.8159|-119.5170|mennonite|577 Loomis-Oroville Rd|Tonasket|WA|98855
+o140183502965497|Malott United Methodist Church|48.2850|-119.7040|methodist||Malott|WA
+o144493973842258|New Hope Chapel of Omak - PCG|48.4137|-119.5309||114 Bartlett Ave W|Omak|WA|98841|(509) 429-6075
+o158607005942827|Immanuel Lutheran Church|48.8291|-119.2037|lutheran|1608 Havillah Rd|Tonasket|WA|98855|(509) 485-3342|http://www.digitalarchives.wa.gov/Collections/TitleInfo/1295
+o161196532798512|St. Anne Catholic Church|48.0023|-119.6685|catholic|1910 Tacoma Ave|Bridgeport|WA|98813|(509) 682-2433
+o162953439855153|New Beginnings Fellowship|48.4128|-119.5286||117 N Main St|Omak|WA|98841
+o171525130079565|New Life Fellowship in Christ|48.0095|-119.6776||1025 Douglas Ave|Bridgeport|WA|98813|(509) 686-7211
+o174755411501168|Our Savior Lutheran Church|48.3832|-119.5552|lutheran|2262 Burton Ave|Okanogan|WA|98840|(509) 422-2652
+o176103425998482|Bridgeport Community Church|48.0081|-119.6742|nondenom|1300 Foster Ave|Bridgeport|WA|98813|(509) 686-2200|https://bridgeport-community-church-wa.hub.biz
+o200376712365930|Ruth's House of Hope|48.9348|-119.4366||1019 Main St|Oroville|WA|98844|(509) 476-4673|http://www.ruthshouseofhope.org
+o202316044918238|Omak Church El Redimidor|48.4155|-119.5227||328 Riverside Dr|Omak|WA|98841|(509) 429-9255
+o202326459937357|Bethel Assembly of God|48.0070|-119.6700|pentecostal|1540 Columbia Ave|Bridgeport|WA|98813|(509) 686-4040|http://www.ag.org
+o228491597575863|Community Log Church|48.0979|-119.7827||209 4th St S|Brewster|WA|98812|(509) 689-2224|http://communitylogchurch.com/
+o230938122143067|First Baptist Church|48.7211|-119.4305|baptist|31614 Highway 97|Tonasket|WA|98855|(509) 486-2077
+o263260886431932|Riverside Community Bible Church|48.5001|-119.5059|nondenom|401 Kendall St|Riverside|WA|98849|(509) 826-1269
+o268166285524778|Trinity Episcopal Church|48.9384|-119.4326|episcopal|604 Central Ave|Oroville|WA|98844|(509) 476-3629|http://www.orovilleepiscopalchurch.com/
+o27181740367411|Pateros United Methodist Church|48.0555|-119.9009|methodist|124 Dawson St|Pateros|WA|98846|(509) 923-2591
+o37540081788559|Sacred Heart Catholic Church|48.0968|-119.7834|catholic|212 5th St S|Brewster|WA|98812|(509) 689-2931
+o49733334367283|Brewster Spanish Adventist Church|48.0990|-119.7874|adventist|825 W Main|Brewster|WA|98812|(509) 429-9163|http://brewsterspanishadventist.org
+o52143118604857|Brewster Seventh-day Adventist Church|48.1086|-119.7778|adventist|17 Hospital Way|Brewster|WA|98812|(509) 689-3537|http://www.brewstersda.com/
+o63688459790660|Ellisforde Church of the Brethren|48.7900|-119.3996|mennonite|32116 Highway 97|Tonasket|WA|98855|(509) 486-2629|http://www.ellisfordecob.org/
+o75238162467144|Immaculate Conception Catholic Church|48.9413|-119.4336|catholic|1715 Main St|Oroville|WA|98844|(509) 845-1919|http://www.okvalleycatholicparishes.org/
+o85545116884895|Faith Life Church|48.7051|-119.4250||1 Stanton Loop Rd|Tonasket|WA|98855|(509) 486-2194|http://www.tonasketfmc.org/
+o88605291362600|Iglesia del tercer dia Washington|48.7048|-119.4400||25 4th St E|Tonasket|WA|98855|(509) 322-1154|http://www.tercerdiatonasketwa.org/|||es
+o90175435436831|Chesaw Community Bible Church|48.9451|-119.0504|nondenom|2048 Chesaw Rd|Oroville|WA|98844|(509) 906-2668|http://chesawcbc.org/
+w1270457067|Holy Rosary Catholic Church|48.7068|-119.4373|catholic|103 South Whitcomb Avenue|Tonasket|WA|98855|(509) 422-5049|http://holyrosaryparish.net
+w1290569020|Oroville Community Bible|48.9340|-119.4366|adventist|922 Main St|Oroville|WA|98844|(509) 476-2552|https://www.orovilleadventist.org
 w1290992714|Saint Marys Mission|48.3744|-119.4489||25 Mission Road|Omak|WA|98841
-w1430796206|Hope Lutheran Church|48.7021|-119.4416|lutheran|623 South Whitcomb Avenue|Tonasket|WA|98855
+w1430796206|Hope Lutheran Church|48.7021|-119.4416|lutheran|623 South Whitcomb Avenue|Tonasket|WA|98855|(509) 486-2254|http://www.hopelutheranchurch.net
 w241875264|Tonasket Mennonite Church|48.7050|-119.4491|mennonite|513 Highway 7|Tonasket|WA|98855|||Su 10:00, 18:30
 w241882935|Tonasket Community Church|48.7039|-119.4389|nondenom||Tonasket|WA
-w241882941|Tonasket Bible Church|48.7026|-119.4412|lutheran||Tonasket|WA
-w241883025|Seventh Day Adventist Church|48.7072|-119.4370|adventist||Tonasket|WA
+w241882941|Tonasket Bible Church|48.7026|-119.4412|lutheran|6th St E|Tonasket|WA|98855||http://www.tonasketbiblechurch.org/
+w241883025|Seventh Day Adventist Church|48.7072|-119.4370|adventist|23 S Whitcomb Ave|Tonasket|WA|98855|(208) 640-1265|https://www.tonasketsda.org/
 w241883026|Free Methodist Church|48.7051|-119.4250|methodist||Tonasket|WA
-w242000450|Oroville Free Methodist Church|48.9383|-119.4330|methodist||Oroville|WA
-w242000451|Bible Faith Family Church|48.9349|-119.4348|||Oroville|WA
-w242000766|Oroville United Methodist Church|48.9337|-119.4346|methodist||Oroville|WA
-w242001533|Valley Christian Fellowship|48.9371|-119.4120|||Oroville|WA
-w242001536|Oroville Assembly of God Church|48.9390|-119.4334|pentecostal||Oroville|WA
-w259614759|Faithful Baptist Church|48.4116|-119.5347|baptist||Omak|WA
-w259614770|First Presbyterian Church|48.4105|-119.5311|presbyterian||Omak|WA
-w259802893|Trinity Lutheran Church|48.4061|-119.5305|lutheran||Omak|WA
-w259802894|Omak United Methodist Church|48.4132|-119.5328|methodist||Omak|WA
+w242000450|Oroville Free Methodist Church|48.9383|-119.4330|methodist|1516 Fir St|Oroville|WA|98844|(509) 476-2311|http://orovillefmc.org/
+w242000451|Bible Faith Family Church|48.9349|-119.4348||1012 Fir St|Oroville|WA|98844|(509) 476-3063|http://www.biblefaithfamilychurch.org/
+w242000766|Oroville United Methodist Church|48.9337|-119.4346|methodist|908 Fir St|Oroville|WA|98844|(509) 476-2681|http://www.orovilleumc.org/
+w242001533|Valley Christian Fellowship|48.9371|-119.4120||142 Eastside Oroville Rd|Oroville|WA|98844|(509) 476-2028|http://valleycf.com/
+w242001536|Oroville Assembly of God Church|48.9390|-119.4334|pentecostal|623 Central Ave|Oroville|WA|98844|(509) 476-2924|https://www.orovilleag.net/
+w259614759|Faithful Baptist Church|48.4116|-119.5347|baptist|19 Douglas St N|Omak|WA|98841|(509) 557-5540|http://faithfulbaptistchurch.com/
+w259614770|First Presbyterian Church|48.4105|-119.5311|presbyterian|9 Birch St S|Omak|WA|98841|(509) 826-1290|http://www.cpcomak.org/
+w259802893|Trinity Lutheran Church|48.4061|-119.5305|lutheran|100 4th Ave W|Omak|WA|98841|(509) 826-2311|http://www.omaklutherans.com
+w259802894|Omak United Methodist Church|48.4132|-119.5328|methodist|130 Cedar St N|Omak|WA|98841|(509) 429-3432|http://www.omakumc.org/
 w259802895|First Assembly of God of Omak|48.4136|-119.5275|pentecostal||Omak|WA
-w259802898|Seventh-Day Adventist Christian|48.4081|-119.5352|adventist||Omak|WA
-w259802899|Cornerstone Christian|48.4155|-119.5226|||Omak|WA
-w259802901|New Hope Chapel Pentecostal|48.4125|-119.5372|pentecostal||Omak|WA
-w259802902|Omak Foursquare Church|48.4225|-119.5217|pentecostal||Omak|WA
-w259805393|Okanogan Valley Alliance Church|48.3800|-119.5586|||Okanogan|WA
-w259805394|St Anne's Episcopal Church|48.3998|-119.5375|episcopal||Omak|WA
-w259805395|Okanogan Presbyterian Church|48.3645|-119.5794|presbyterian||Okanogan|WA
-w259805396|Omak First Baptist Church|48.4017|-119.5387|baptist||Omak|WA
-w259805397|Catholic Church-Omak Okanogan|48.3887|-119.5531|catholic||Omak|WA
-w259805398|First Baptist Church|48.3635|-119.5840|baptist||Okanogan|WA
-w259805400|Faith Missionary Baptist|48.3657|-119.5827|baptist||Okanogan|WA
-w259805401|Okanogan United Methodist Church|48.3583|-119.5894|methodist||Okanogan|WA
+w259802898|Seventh-Day Adventist Christian|48.4081|-119.5352|adventist|425 2nd Ave W|Omak|WA|98841|(509) 826-1770|http://www.omakadventist.org/
+w259802899|Cornerstone Christian|48.4155|-119.5226||328 Riverside Dr|Omak|WA|98841|(509) 826-2061|http://www.omakcornerstone.com/
+w259802901|New Hope Chapel Pentecostal|48.4125|-119.5372|pentecostal|218 W Bartlett Ave|Omak|WA|98841
+w259802902|Omak Foursquare Church|48.4225|-119.5217|pentecostal|46 Hopfer Rd|Omak|WA|98841|(509) 826-4734|http://www.omakriveroflife.com
+w259805393|Okanogan Valley Alliance Church|48.3800|-119.5586||111 John St|Okanogan|WA|98840|(509) 422-1021|http://www.ovachurch.com/
+w259805394|St Anne's Episcopal Church|48.3998|-119.5375|episcopal|639 Ridge Dr S|Omak|WA|98841|(509) 826-5815
+w259805395|Okanogan Presbyterian Church|48.3645|-119.5794|presbyterian|429 W Oak St|Okanogan|WA|98840|(509) 422-3411
+w259805396|Omak First Baptist Church|48.4017|-119.5387|baptist|620 Ridge Dr S|Omak|WA|98841|(509) 826-4141|http://omakfbc.org
+w259805397|Catholic Church-Omak Okanogan|48.3887|-119.5531|catholic|2511 Elmway|Omak|WA|98840|(509) 422-5049|https://okvalleycatholicparishes.org
+w259805398|First Baptist Church|48.3635|-119.5840|baptist|327 Rose St|Okanogan|WA|98840|(509) 422-3784|http://www.fbcokanoganwa.org/
+w259805400|Faith Missionary Baptist|48.3657|-119.5827|baptist|425 4th Ave S|Okanogan|WA|98840|(509) 422-6467|http://www.faithmissionarybaptist.com/
+w259805401|Okanogan United Methodist Church|48.3583|-119.5894|methodist||Okanogan|WA||(509) 422-2910|http://umc.org
 w259805402|St Mary's Mission|48.4064|-119.5183|||Omak|WA
-w260210933|Fare Albert|48.1074|-119.7813|baptist||Brewster|WA
-w260210935|New Testament Baptist Church|48.0975|-119.7820|baptist||Brewster|WA
+w260210933|Fare Albert|48.1074|-119.7813|baptist|402 Hospital Way|Brewster|WA|98812|(509) 689-3504
+w260210935|New Testament Baptist Church|48.0975|-119.7820|baptist|412 Hanson Ave|Brewster|WA|98812|(509) 689-2420|https://ntbcbrewster.com/
 w260223074|Church of Christ|48.0543|-119.9031|churchofchrist||Pateros|WA
-w304542790|Lighthouse Chapel Assembly of God|48.5011|-119.5110|pentecostal||Riverside|WA
+w304542790|Lighthouse Chapel Assembly of God|48.5011|-119.5110|pentecostal|102 Lower Tower St|Riverside|WA|98849|(509) 826-4082|http://www.riversidelighthouse.org/
 w304542795|New Fellowship Baptist Church|48.4993|-119.5056|baptist||Riverside|WA

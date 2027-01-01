@@ -1,25 +1,47 @@
 n356752520|Saint Marys Church|36.2723|-102.8783|||Texline|TX
 n356820742|Seventh Day Adventist Church|36.0573|-102.5244|adventist||Dalhart|TX
 n356820974|Calvary Assembly of God Church|36.0684|-102.5235|pentecostal||Dalhart|TX
-n356820976|Antioch Baptist Church|36.0670|-102.5146|baptist||Dalhart|TX
-n356820980|Lincoln Street Baptist Church|36.0703|-102.5219|baptist||Dalhart|TX
-n356820982|New Light Baptist Church|36.0650|-102.5157|baptist||Dalhart|TX
-n356820988|Central United Methodist Church|36.0598|-102.5243|methodist||Dalhart|TX
+n356820976|Antioch Baptist Church|36.0670|-102.5146|baptist|315 Texas St|Dalhart|TX|79022|(806) 249-8020|http://www.abcw.org
+n356820980|Lincoln Street Baptist Church|36.0703|-102.5219|baptist|2333 1019 Lincoln St l|Dalhart|TX|79022|(806) 249-2826|http://lincolnbaptistchurch.com
+n356820982|New Light Baptist Church|36.0650|-102.5157|baptist|104 Elm Ave|Dalhart|TX|79022|(806) 249-6340|http://www.newlightbaptistchurch.org
+n356820988|Central United Methodist Church|36.0598|-102.5243|methodist|601 Rock Island Ave|Dalhart|TX|79022|(806) 244-2306|http://www.cmcdalhart.com/
 n356829768|First Presbyterian Church|36.0484|-102.5180|presbyterian||Dalhart|TX
+o117588514017959|Dalhart Church of Christ|36.0513|-102.5223|churchofchrist|1420 Denver Ave|Dalhart|TX|79022|(806) 244-5561|http://www.dalhartchurchofchrist.com/
+o118288024032486|Grace Lutheran Church|36.0515|-102.5074|lutheran|1311 E 16th St|Dalhart|TX|79022|(806) 244-2606|http://www.gracelutheranchurch.com
+o121095500385342|Abundant Grace Church|36.7295|-102.5143||105 W Main St|Boise City|OK|73933|(580) 518-1277
+o132272212105968|First Baptist Church|36.3375|-102.0701|baptist|702 N 3rd St|Stratford|TX|79084|(806) 396-5554|http://www.fbcstratford.net/
+o134915348233131|First Christian Church|36.0602|-102.5222|disciples|602 Denver Ave|Dalhart|TX|79022|(806) 244-7500|http://fccdalhart.com/
+o1520942906494|People's Church|36.0436|-102.5052||1929 Apache Dr|Dalhart|TX|79022|(806) 244-4624|http://www.pcdalhart.com/
+o161981634338387|Texline Mennonite Church|36.3844|-102.9130|mennonite|14914 FM 296|Texline|TX|79087|(806) 362-4829
+o18079343248891|Heritage Bible Baptist Church|36.3314|-102.0684|baptist|302 S Main St|Stratford|TX|79084|(405) 204-3193
+o183825255676064|newlife dalhart|36.0692|-102.5129||910 Liberal St|Dalhart|TX|79022|(806) 244-5433|http://mynewlife.me/
+o191158305632890|Cactus International Church of The Nazarene|36.0474|-102.0003|nazarene|200 Palo Duro Dr|Cactus|TX|79013|(806) 421-0160
+o211786499832926|First United Methodist Church|36.3386|-102.0744|methodist|520 N Main St|Stratford|TX|79084|(806) 396-2178
+o228744821494938|New Life Church Borger.|36.0912|-102.7523||2 Amaryllis St|Borger|TX|79007|(806) 273-2371|https://newlifeborger.org/
+o237691550208005|First Christian Church|36.3379|-102.0733|disciples|420 N Main St|Stratford|TX|79084|(806) 366-2301|https://disciples.org/congregations/claiming-their-names
+o243666167288674|Church of Christ|36.3355|-102.0739|churchofchrist|315 N 3rd St|Stratford|TX|79084|(806) 753-6708|http://www.church-of-christ.org
+o254690817566373|Iglesia Overflow|36.0667|-102.5149||315 Texas St|Dalhart|TX|79022|(806) 731-2607|https://iglesiaoverflow.com/|||es
+o255095493567850|Liberty Baptist Church|36.0411|-102.4859|baptist|12020 US Hwy 87 S|Dalhart|TX|79022|(806) 249-5344|http://www.lbcdalhart.com/
+o266583608946267|Primera Iglesia Bautista|36.0635|-102.5063|baptist|221 Hillcrest Ave|Dalhart|TX|79022|(806) 244-5393|https://pibdalhart.com/|||es
+o31366617352417|Boise City Christian Church|36.7387|-102.5134||1017 N Cimarron Ave|Boise City|OK|73933|(580) 651-2962|http://www.boisecitychristianchurch.webstarts.com
+o34866054211504|First Assembly of God|36.3424|-102.0751|pentecostal|921 N Fulton St|Stratford|TX|79084|(806) 396-2340|http://www.stratford1ag.com
+o80615035483580|Hillside Christian Church - Dalhart Campus|36.0619|-102.5231||409 Denrock Ave|Dalhart|TX|79022|(806) 249-1417|http://hillsideonline.com/dalhart
+o80967173013012|Church of the Nazarene|36.0552|-102.5210|nazarene|1102 Keeler Ave|Dalhart|TX|79022|(806) 244-2110|http://www.nazarene.org
+o94954347827204|St James Anglican Church|36.0582|-102.5217|episcopal|801 Denver Ave|Dalhart|TX|79022|(806) 244-2396|http://www.episcopalchurch.org/parish/st-james-episcopal-church-dalhart-tx
 w1233883544|United Methodist Church|36.8078|-102.2548|methodist|401 Jefferson Avenue|Keyes|OK|73947
 w1233883647|Church of Christ|36.8089|-102.2493|churchofchrist|300 Jackson Avenue|Keyes|OK|73947
-w1233897086|Baptist Church|36.8085|-102.2510|baptist|311 Monroe Avenue|Keyes|OK|73947
+w1233897086|Baptist Church|36.8085|-102.2510|baptist|311 Monroe Avenue|Keyes|OK|73947||http://keysvalleybaptistchurch.com/
 w277621154|Kenton Baptist Church|36.9013|-102.9630|baptist|Central Avenue|Kenton|OK||(580) 426-2442
 w277621173|Kenton United Methodist Church|36.9010|-102.9661|methodist|Cedar Street|Kenton|OK||(580) 544-3032
-w313512994|First Baptist Church Dalhart|36.0502|-102.5114|baptist|1000 East 16th Street|Dalhart|TX|79022
+w313512994|First Baptist Church Dalhart|36.0502|-102.5114|baptist|1000 East 16th Street|Dalhart|TX|79022|(806) 244-5584|http://www.fbcdalhart.org/
 w313513003|Saint Anthony of Padua Catholic Church|36.0529|-102.5189|catholic|411 East Texas Boulevard|Dalhart|TX|79022|(806) 244-4128|https://stanthony-dalhart.org/
-w317870492|Felt Baptist Church|36.5635|-102.7935|baptist|||OK
+w317870492|Felt Baptist Church|36.5635|-102.7935|baptist|||OK|73937|(580) 426-2727|http://1stbaptfelt.com/site/cs/Index.asp
 w317870494|Felt United Methodist Church|36.5649|-102.7935|methodist|||OK
-w317984583|Hope Lutheran Church|36.7300|-102.5185|lutheran||Boise City|OK
-w317984586|Good Shepherd Catholic Church|36.7277|-102.5179|catholic||Boise City|OK||(580) 544-3443|https://www.panhandlecatholic.org/
-w318003074|First Baptist Church|36.7309|-102.5135|baptist||Boise City|OK
+w317984583|Hope Lutheran Church|36.7300|-102.5185|lutheran|408 W Main St|Boise City|OK|73933|(580) 544-2420|https://www.lcms.org/what-we-believe/beliefs
+w317984586|Good Shepherd Catholic Church|36.7277|-102.5179|catholic||Boise City|OK|73933|(580) 544-3443|https://www.panhandlecatholic.org/
+w318003074|First Baptist Church|36.7309|-102.5135|baptist|103 Cimarron Ave|Boise City|OK|73933|(580) 544-3001|http://www.fbcboisecity.org/
 w318426776|Boise City Church of Christ|36.7299|-102.5072|churchofchrist||Boise City|OK
-w318428160|Saint Paul United Methodist Church|36.7292|-102.5082|methodist||Boise City|OK
+w318428160|Saint Paul United Methodist Church|36.7292|-102.5082|methodist|400 E Main St|Boise City|OK|73933|(580) 544-3032
 w318431305|Nazarene Church|36.7286|-102.5082|nazarene||Boise City|OK
 w318656610|Marella Church|36.6323|-102.2114|||Keyes|OK
 w668329048|Saint Joseph Catholic Church|36.3302|-102.0649|catholic|515 South Pearl Street|Stratford|TX|79084|(806) 310-0438|https://stjosephstratfordtx.com/

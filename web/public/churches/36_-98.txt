@@ -1,17 +1,17 @@
-n12865124470|Hilltop County Church|36.2902|-97.0273|||Morrison|OK
-n1306855831|Life Center Church|36.7035|-97.1000|nondenom|1300 West Grand Avenue|Ponca City|OK|74601
+n12865124470|Hilltop County Church|36.2902|-97.0273||25301 John Wayne|Morrison|OK|73061|(580) 724-3656|http://htopc.org/
+n1306855831|Life Center Church|36.7035|-97.1000|nondenom|1300 West Grand Avenue|Ponca City|OK|74601|(580) 762-0110|http://www.pclifecenter.com/
 n13845626079|St. John's Lutheran Church|36.3107|-97.5848|lutheran||Covington|OK
 n145669015|West Side Baptist Church|36.3950|-97.9490|baptist||Enid|OK
-n2513304068|First United Methodist Church|36.7022|-97.0778|methodist||Ponca City|OK
+n2513304068|First United Methodist Church|36.7022|-97.0778|methodist|200 S 6th St|Ponca City|OK|74601|(580) 762-1681|http://www.fumcpc.org/
 n2513309104|Bethel Chapel|36.7021|-97.0758|nondenom||Ponca City|OK
 n357385529|Asbury Church|36.8984|-97.4448|||Braman|OK
 n357385719|Banner Church|36.4634|-97.9437|||Enid|OK
-n357386277|Bethlehem Church|36.3173|-97.7831|||Enid|OK
+n357386277|Bethlehem Church|36.3173|-97.7831|baptist|6418 E Southgate Rd|Enid|OK|73701
 n357389063|Church of Christ|36.0592|-97.9617|churchofchrist||Hennessey|OK
 n357389085|Church of God|36.9273|-97.2373|pentecostal||Braman|OK
 n357392926|Freedom Church|36.5809|-97.3723|||Billings|OK
 n357394084|Harmony Church|36.0445|-97.9787|||Hennessey|OK
-n357397381|Lost Creek Church|36.0287|-97.0692|||Stillwater|OK
+n357397381|Lost Creek Church|36.0287|-97.0692|methodist|8002 S Washington St|Stillwater|OK|74074|(405) 377-0927|http://lostcreekumc.org/
 n357397678|Maple Grove Church|36.1028|-97.9614|||Hennessey|OK
 n357398329|Mennonite Church|36.4642|-97.8617|mennonite||Enid|OK
 n357398911|Mount Carmel Church|36.0587|-97.5323|||Mulhall|OK
@@ -22,9 +22,9 @@ n357399846|North Star Church|36.9784|-97.5334|||Caldwell|OK
 n357400018|Oak Grove Church|36.0294|-97.7832|||Hennessey|OK
 n357400788|Paradise Church|36.0295|-97.1403|||Stillwater|OK
 n357402185|Pleasant Vale Church|36.3900|-97.7976|||Enid|OK
-n357402245|Pleasant Valley Church|36.2320|-97.7567|||Enid|OK
-n357402382|Ponca Church|36.6298|-97.0767|||Ponca City|OK
-n357402388|Ponca Church|36.6370|-97.0670|||Ponca City|OK
+n357402245|Pleasant Valley Church|36.2320|-97.7567||8326 E Reed Rd|Enid|OK|73733|(580) 242-5475
+n357402382|Ponca Church|36.6298|-97.0767|nazarene|550 Nazarene Church Rd|Ponca City|OK|74601|(580) 765-5765
+n357402388|Ponca Church|36.6370|-97.0670|baptist|6001 S Pleasant View Rd|Ponca City|OK|74601|(918) 718-4171
 n357402529|Potter Church|36.1814|-97.4962|||Orlando|OK
 n357402570|Prairie Chapel Church|36.7964|-97.1393|||Ponca City|OK
 n357402583|Prairie Queen Church|36.7959|-97.9301|||Wakita|OK
@@ -34,188 +34,347 @@ n357403992|Saint Johns Church|36.8256|-97.1923|||Blackwell|OK
 n357406973|Union Chapel|36.1306|-97.7995|||Hennessey|OK
 n357407254|Vassar Church|36.0581|-97.2964|||Stillwater|OK
 n357407501|Wanamaker Church|36.0006|-97.7828|||Hennessey|OK
-n357409278|Zion Lutheran Church|36.2895|-97.1934|lutheran||Perry|OK
-n357460094|First Baptist Church|36.5311|-97.4437|baptist||Billings|OK
-n357460156|Christs Church|36.7934|-97.2923|||Blackwell|OK
-n357460160|Church of Christ|36.7939|-97.2837|churchofchrist||Blackwell|OK
+n357409278|Zion Lutheran Church|36.2895|-97.1934|lutheran|15976 John Wayne|Perry|OK|73077|(580) 336-3433
+n357460094|First Baptist Church|36.5311|-97.4437|baptist|405 N Market St|Billings|OK|74630
+n357460156|Christs Church|36.7934|-97.2923||1203 S 6th St|Blackwell|OK|74631|(580) 363-3327|http://tools.thechristschurch.com/online-business-card
+n357460160|Church of Christ|36.7939|-97.2837|churchofchrist|1035 S Main St|Blackwell|OK|74631|(580) 363-1874|https://www.blackwellcoc.com/
 n357460163|First Assembly of God|36.8003|-97.2898|pentecostal||Blackwell|OK
-n357460166|First Christian Church|36.7900|-97.2792|disciples||Blackwell|OK
-n357460169|First Church of the Nazarene|36.8031|-97.2820|nazarene||Blackwell|OK
+n357460166|First Christian Church|36.7900|-97.2792|disciples|306 E Coolidge Ave|Blackwell|OK|74631|(580) 363-2532|http://www.fccblackwell.com/
+n357460169|First Church of the Nazarene|36.8031|-97.2820|nazarene|218 S A St|Blackwell|OK|74631|(580) 363-0710|http://www.nazarene.org/
 n357460175|First Church of God|36.8061|-97.2848|pentecostal||Blackwell|OK
 n357460179|First United Methodist Church|36.7898|-97.2892|methodist||Blackwell|OK
-n357460187|Immanuel Baptist Church|36.7864|-97.3012|baptist||Blackwell|OK
+n357460187|Immanuel Baptist Church|36.7864|-97.3012|baptist|1600 S 13th St|Blackwell|OK|74631|(580) 363-5058|http://ibcblackwell.com
 n357460193|Saint Joseph Catholic Church|36.8042|-97.2870|catholic|315 West Blackwell Avenue|Blackwell|OK|74631|(580) 363-0441
-n357460200|Trinity Lutheran Church|36.7861|-97.2839|lutheran||Blackwell|OK
+n357460200|Trinity Lutheran Church|36.7861|-97.2839|lutheran|125 Vinnedge Ave|Blackwell|OK|74631|(580) 363-4026|http://www.trinityblackwell.org/
 n357460203|Victory Fellowship Church|36.8023|-97.2873|||Blackwell|OK
 n357460208|Wesleyan Church|36.8039|-97.2934|methodist||Blackwell|OK
 n357460266|First Baptist Church|36.9259|-97.3337|baptist||Braman|OK
 n357463335|Christian Church|36.8825|-97.9209|||Wakita|OK
-n357463452|Waukomis Baptist Church|36.2820|-97.8992|baptist||Waukomis|OK
-n357463460|Waukomis United Methodist Church|36.2803|-97.8992|methodist||Waukomis|OK
+n357463452|Waukomis Baptist Church|36.2820|-97.8992|baptist|112 S Main St|Waukomis|OK|73773|(580) 758-3045|http://www.inallthingspray.org/biblepathway&id=17
+n357463460|Waukomis United Methodist Church|36.2803|-97.8992|methodist|221 N Main St|Waukomis|OK|73773|(580) 758-3608|http://www.waukomiscc.org
 n357464776|Baptist Country Church|36.4298|-97.8823|baptist||North Enid|OK
-n357464780|Bethany United Methodist Church|36.3981|-97.8662|methodist||Enid|OK
-n357464792|Calvary Assembly of God Church|36.4250|-97.8720|pentecostal||North Enid|OK
-n357464794|Calvary Baptist Church|36.3964|-97.8667|baptist||Enid|OK
-n357464798|Catholic Church-Saint Francis Xavier|36.3970|-97.8859|catholic||Enid|OK
+n357464780|Bethany United Methodist Church|36.3981|-97.8662|methodist|931 E Maple Ave|Enid|OK|73701|(580) 237-6611|http://umc.org
+n357464792|Calvary Assembly of God Church|36.4250|-97.8720|pentecostal|2929 N Emerson St|North Enid|OK|73701|(580) 237-4583|http://ag.org
+n357464794|Calvary Baptist Church|36.3964|-97.8667|baptist|831 E Broadway Ave|Enid|OK|73701|(580) 237-1336|http://www.cbcenid.org
+n357464798|Catholic Church-Saint Francis Xavier|36.3970|-97.8859|catholic|110 N Madison St|Enid|OK|73701|(580) 237-0812|http://www.stfrancisenid.com
 n357464805|Christ the King Christian Center|36.4092|-97.8801|||Enid|OK
-n357464807|Christ United Methodist Church|36.3983|-97.9084|methodist||Enid|OK
+n357464807|Christ United Methodist Church|36.3983|-97.9084|methodist|2418 W Randolph Ave|Enid|OK|73703|(580) 237-3938|https://www.enidnews.com/oklahoma/news/christ-umc-pumpkin-patch-starts-sunday/article_6ae6e6f8-c99d-5da4-a1ab-1ae4cb0d2c66.html
 n357464808|Enid Korean Church of Grace|36.3978|-97.8873|||Enid|OK||||||ko
-n357464816|Temple Baptist Church|36.3982|-97.9165|baptist||Enid|OK
+n357464816|Temple Baptist Church|36.3982|-97.9165|baptist|2918 W Randolph Ave|Enid|OK|73703|(580) 242-0977|http://www.gracewayenid.org/
 n357464818|West Side Baptist Church|36.3977|-97.9407|baptist||Enid|OK
 n357464821|Christs Wesleyan Church|36.3920|-97.9078|methodist||Enid|OK
 n357464832|David Park Christian Church|36.4045|-97.8628|||Enid|OK
 n357464844|Evangelistic Center Church|36.4111|-97.8820|||Enid|OK
-n357464853|First Presbyterian Church|36.3959|-97.8844|presbyterian||Enid|OK
+n357464853|First Presbyterian Church|36.3959|-97.8844|presbyterian|502 W Maine Ave|Enid|OK|73701|(580) 237-5413|http://www.fpcenid.com/
 n357464855|First Church of God|36.3981|-97.8928|pentecostal||Enid|OK
 n357464862|Free Methodist Church|36.3784|-97.8928|methodist||Enid|OK
 n357464865|Free Will Baptist Church|36.4303|-97.8906|baptist||Enid|OK
-n357464869|Garland Road Baptist Church|36.4169|-97.9448|baptist||Enid|OK
-n357464877|Liberty Southern Baptist Church|36.3800|-97.8893|baptist||Enid|OK
+n357464869|Garland Road Baptist Church|36.4169|-97.9448|baptist|2002 N Garland Rd|Enid|OK|73703|(580) 234-6193|http://www.grbcenid.com/
+n357464877|Liberty Southern Baptist Church|36.3800|-97.8893|baptist|1616 S Jackson St|Enid|OK|73701|(580) 233-4673|http://libertysouthern.org/
 n357464879|Madison Avenue Baptist Church|36.4228|-97.8851|baptist||Enid|OK
-n357464881|Maine Nazarene Church|36.3953|-97.8559|nazarene||Enid|OK
-n357464888|Olivet Baptist Church|36.4095|-97.8823|baptist||Enid|OK
+n357464881|Maine Nazarene Church|36.3953|-97.8559|nazarene|1517 E Maine Ave|Enid|OK|73701|(580) 234-7645|http://www.nazarene.org
+n357464888|Olivet Baptist Church|36.4095|-97.8823|baptist|1225 N Washington St|Enid|OK|73701|(580) 237-4300
 n357464890|Progressive Baptist Church|36.4039|-97.8689|baptist||Enid|OK
-n357464892|Redeemer Lutheran Church|36.3950|-97.9075|lutheran||Enid|OK
+n357464892|Redeemer Lutheran Church|36.3950|-97.9075|lutheran|215 S Cleveland St|Enid|OK|73703|(580) 234-6622|http://www.redeemerenid.com/
 n357464897|Salvation Army Church|36.4020|-97.8806|salvation||Enid|OK
-n357464901|Seventh Day Adventist Church|36.4337|-97.8988|adventist||Enid|OK
-n357464903|Saint Gregorys Catholic Church|36.4204|-97.9024|catholic||Enid|OK
+n357464901|Seventh Day Adventist Church|36.4337|-97.8988|adventist|1501 W Purdue Ave|Enid|OK|73703|(580) 234-4500|http://enid22.adventistchurchconnect.org
+n357464903|Saint Gregorys Catholic Church|36.4204|-97.9024|catholic|1924 W Willow Rd|Enid|OK|73703|(580) 233-4589|http://stgregoryenid.com/
 n357464905|Saint Lukes United Methodist Church|36.4117|-97.8806|methodist||Enid|OK
-n357464908|Saint Pauls Lutheran Church|36.3970|-97.8534|lutheran||Enid|OK
+n357464908|Saint Pauls Lutheran Church|36.3970|-97.8534|lutheran|1626 E Broadway Ave|Enid|OK|73701|(580) 234-6646|http://www.stpaulsenid.com
 n357464910|Trinity United Methodist Church|36.3970|-97.8520|methodist||Enid|OK
-n357464912|United Pentecostal Church|36.4053|-97.8614|pentecostal||Enid|OK
-n357464914|University Place Christian Church|36.3970|-97.8478|||Enid|OK
+n357464912|United Pentecostal Church|36.4053|-97.8614|pentecostal|1168 E Chestnut Ave|Enid|OK|73701|(580) 237-6848|https://open.spotify.com/show/1pZh7yZ7v5eLXVDsIGD0B7
+n357464914|University Place Christian Church|36.3970|-97.8478||2107 E Broadway Ave|Enid|OK|73701|(580) 234-5221|http://www.disciples.org/congregation/listing/university-place-christian-church-1/claim
 n357464916|Victory Christian Training Center|36.4286|-97.8906|||Enid|OK
 n357464920|West Willow Community Church|36.4198|-97.9323|nondenom||Enid|OK
-n357465009|Assembly of God Church|36.4339|-97.5828|pentecostal||Garber|OK
-n357465016|Baptist Church|36.4334|-97.5803|baptist||Garber|OK
+n357465009|Assembly of God Church|36.4339|-97.5828|pentecostal||Garber|OK|73738|(580) 231-0426|http://ag.org/top
+n357465016|Baptist Church|36.4334|-97.5803|baptist|315 E Garber Rd|Garber|OK|73738|(580) 863-2721|http://www.fbcgarber.com/
 n357465020|Christian Church|36.4373|-97.5845|||Garber|OK
-n357465026|Immanuel Lutheran Church|36.4361|-97.5845|lutheran||Garber|OK
-n357465033|Methodist Church|36.4370|-97.5814|methodist||Garber|OK
-n357465347|Hillsdale Bible Church|36.5642|-97.9915|nondenom||Enid|OK
-n357466222|First Christian Church|36.8059|-97.7359|disciples||Medford|OK
+n357465026|Immanuel Lutheran Church|36.4361|-97.5845|lutheran|609 Arapaho St|Garber|OK|73738|(580) 863-2722
+n357465033|Methodist Church|36.4370|-97.5814|methodist|506 Seneca St|Garber|OK|73738|(580) 863-2750|http://gbhem.org
+n357465347|Hillsdale Bible Church|36.5642|-97.9915|nondenom|200 Oak St|Enid|OK|73743|(580) 635-2226|http://www.hillsdalebiblechurch.org/
+n357466222|First Christian Church|36.8059|-97.7359|disciples|123 Pawnee St|Medford|OK|73759|(580) 395-2046|http://www.fccmedford.com/
 n357466224|Nazarene Church|36.8073|-97.7384|nazarene||Medford|OK
 n357466227|Saint Mary Church|36.8073|-97.7372|catholic|214 West Cherokee Street|Medford|OK|73759|(580) 395-2148
-n357466229|Saint Marys Parish Hall|36.8072|-97.7366|catholic||Medford|OK
+n357466229|Saint Marys Parish Hall|36.8072|-97.7366|catholic|214 W Cherokee St|Medford|OK|73759|(580) 395-2148|http://stmarypc.com
 n357466233|United Methodist Church|36.8078|-97.7365|methodist||Medford|OK
-n357466710|Christs Church|36.8764|-97.0584|||Newkirk|OK
-n357466714|First Baptist Church|36.8828|-97.0564|baptist||Newkirk|OK
+n357466710|Christs Church|36.8764|-97.0584|||Newkirk|OK||(405) 623-0303|https://christschurchnewki.wixsite.com/christ-1
+n357466714|First Baptist Church|36.8828|-97.0564|baptist|220 W 7th St|Newkirk|OK|74647|(580) 362-3136|http://firstb.org
 n357466716|Mount Olive Baptist Church|36.8873|-97.0492|baptist||Newkirk|OK
-n357470675|Church of Nazarene|36.2948|-97.2920|nazarene||Perry|OK
+n357470675|Church of Nazarene|36.2948|-97.2920|nazarene|829 Jackson St|Perry|OK|73077|(580) 336-2724
 n357470689|Lighthouse Center|36.2825|-97.2734|||Perry|OK
-n357470695|Albright United Methodist Church|36.7029|-97.0922|methodist||Ponca City|OK
+n357470695|Albright United Methodist Church|36.7029|-97.0922|methodist||Ponca City|OK|74601|(580) 765-6432|http://albrightumc.org/
 n357470703|Believers Fellowship Church|36.7036|-97.0858|||Ponca City|OK
-n357470709|Bible Baptist Church|36.7013|-97.1029|baptist||Ponca City|OK
+n357470709|Bible Baptist Church|36.7013|-97.1029|baptist|333 S Washington St|Ponca City|OK|74601|(580) 762-7255|http://www.bbcbismarck.o-f.com
 n357470714|Central Baptist Church|36.7238|-97.0766|baptist||Ponca City|OK
 n357470718|Christian Center|36.7419|-97.0841|||Ponca City|OK
 n357470723|Church of Christ Broadway|36.7067|-97.0919|churchofchrist||Ponca City|OK
-n357470727|Church of Christ Hartford Avenue|36.7244|-97.0714|churchofchrist||Ponca City|OK
-n357470732|Community Christian Church|36.7043|-97.1091|||Ponca City|OK
+n357470727|Church of Christ Hartford Avenue|36.7244|-97.0714|churchofchrist|1905 Joe St|Ponca City|OK|74601|(580) 765-3610|http://hartfordchurch.net/
+n357470732|Community Christian Church|36.7043|-97.1091||2109 W Grand Ave|Ponca City|OK|74601|(580) 765-8900|http://www.cccponcacity.org/
 n357470737|Evangel Christian Fellowship Church|36.7401|-97.0846|||Ponca City|OK
-n357470741|First Assembly of God|36.7308|-97.0690|pentecostal||Ponca City|OK
-n357470745|First Baptist Church|36.7017|-97.0783|baptist||Ponca City|OK
-n357470749|Connect Church|36.7047|-97.0974|methodist|1101 West Grand Avenue|Ponca City|OK|74601|||Su 09:45 "Sunday school"; Su 10:45 "Service"; Su 17:00 "EPIC Youth"
-n357470753|First Church of the Nazarene|36.7036|-97.1068|nazarene||Ponca City|OK
-n357470763|First Lutheran Church|36.7173|-97.0800|lutheran||Ponca City|OK
+n357470741|First Assembly of God|36.7308|-97.0690|pentecostal|1308 E Bradley Ave|Ponca City|OK|74601|(580) 762-2401|http://www.ag.org
+n357470745|First Baptist Church|36.7017|-97.0783|baptist|218 S 6th St|Ponca City|OK|74601|(580) 765-4427|http://www.fbcponca.org/
+n357470749|Connect Church|36.7047|-97.0974|methodist|1101 West Grand Avenue|Ponca City|OK|74601|(580) 762-2367|http://www.connectchurchpc.com/|Su 09:45 "Sunday school"; Su 10:45 "Service"; Su 17:00 "EPIC Youth"
+n357470753|First Church of the Nazarene|36.7036|-97.1068|nazarene|1900 W Grand Ave|Ponca City|OK|74601|(580) 765-6060|http://www.nazarene.org/
+n357470763|First Lutheran Church|36.7173|-97.0800|lutheran|1101 N 4th St|Ponca City|OK|74601|(580) 762-1124|https://www.lcms.org/
 n357470767|First Pentecostal Holiness Church|36.7092|-97.0856|pentecostal||Ponca City|OK
 n357470779|Nazarene Trinity Church|36.7003|-97.1018|nazarene||Ponca City|OK
 n357470782|New Creation Church|36.7053|-97.0823|||Ponca City|OK
-n357470783|New Life Pentecostal Church|36.7044|-97.0881|pentecostal||Ponca City|OK
-n357470786|Northeast Baptist Church|36.7278|-97.0495|baptist||Ponca City|OK
-n357470791|Prince of Peace Church|36.7370|-97.0566|||Ponca City|OK
-n357470794|Second Baptist Church|36.7036|-97.0976|baptist||Ponca City|OK
-n357470804|Saint Lukes Church-Nazarene|36.7389|-97.0601|nazarene||Ponca City|OK
-n357470812|Sunset Baptist Church|36.7155|-97.0950|baptist||Ponca City|OK
-n357470815|Trinity Pentecostal Church|36.7042|-97.0915|pentecostal||Ponca City|OK
-n357470819|Woodlands Christian Church|36.7237|-97.0661|||Ponca City|OK
-n357471649|Calvary Assembly of God|36.1303|-97.0245|pentecostal||Stillwater|OK
+n357470783|New Life Pentecostal Church|36.7044|-97.0881|pentecostal||Ponca City|OK|74601|(580) 762-9911
+n357470786|Northeast Baptist Church|36.7278|-97.0495|baptist|2200 N Pecan Rd|Ponca City|OK|74604|(580) 765-2404|http://www.nebcponca.com/
+n357470791|Prince of Peace Church|36.7370|-97.0566|lutheran|2800 Turner St|Ponca City|OK|74604|(580) 762-7698|http://www.princeofpeacechurch.net
+n357470794|Second Baptist Church|36.7036|-97.0976|baptist|1112 W Grand Ave|Ponca City|OK|74601|(580) 765-3449|http://secondbaptistpc.org/
+n357470804|Saint Lukes Church-Nazarene|36.7389|-97.0601|nazarene|1715 E Prospect Ave|Ponca City|OK|74604|(580) 762-2095|http://www.stlukesnaz.org/
+n357470812|Sunset Baptist Church|36.7155|-97.0950|baptist|915 Greenwood Ave|Ponca City|OK|74601|(580) 765-8170|http://www.sunsetbaptist.org
+n357470815|Trinity Pentecostal Church|36.7042|-97.0915|pentecostal|621 W Grand Ave|Ponca City|OK|74601|(580) 762-9911
+n357470819|Woodlands Christian Church|36.7237|-97.0661||1400 E Hartford Ave|Ponca City|OK|74604|(580) 765-8528
+n357471649|Calvary Assembly of God|36.1303|-97.0245|pentecostal||Stillwater|OK||(405) 743-4936|http://www.stillwatercalvaryag.org/
 n357471736|Gospel Chapel|36.0723|-97.0531|||Stillwater|OK
-n357471749|Hillcrest Baptist Church|36.1320|-97.0703|baptist||Stillwater|OK
+n357471749|Hillcrest Baptist Church|36.1320|-97.0703|baptist|902 N Washington St|Stillwater|OK|74075|(405) 372-7330|http://hillcrestonline.org/
 n357471756|Indonesian Full Gospel Fellowship|36.1203|-97.0336|pentecostal||Stillwater|OK
-n357471921|Catholic Church|36.6817|-97.3075|catholic||Tonkawa|OK
-n357471923|First Baptist Church|36.6806|-97.3098|baptist||Tonkawa|OK
-n357471925|United Methodist Church|36.6789|-97.3073|methodist||Tonkawa|OK
+n357471921|Catholic Church|36.6817|-97.3075|catholic|320 W North Ave|Tonkawa|OK|74653|(580) 628-2416|http://stjosephtonkawa.org/
+n357471923|First Baptist Church|36.6806|-97.3098|baptist|212 N Main St|Tonkawa|OK|74653|(580) 628-2352|http://www.garbc.org
+n357471925|United Methodist Church|36.6789|-97.3073|methodist|410 E Grand Ave|Tonkawa|OK|74653|(580) 991-1040|http://www.umc.org
 n357471928|Tonkawa Bible Church|36.6789|-97.3042|nondenom||Tonkawa|OK
 n357471929|First Christian Church|36.6789|-97.3153|disciples||Tonkawa|OK
-n452019594|New Hope United Methodist Church|36.4025|-97.9450|methodist||Enid|OK
-n4630715870|Grace World Outreach|36.4002|-97.9099|||Enid|OK
-n4630723177|First Church of the Nazarene|36.3997|-97.9085|nazarene||Enid|OK
-n4630814443|Bethel Baptist Church|36.3869|-97.9076|baptist||Enid|OK
-n4630840835|West Side Baptist Church|36.3983|-97.9015|baptist||Enid|OK
+n452019594|New Hope United Methodist Church|36.4025|-97.9450|methodist|614 N Garland Rd|Enid|OK|73703|(580) 237-2551
+n4630715870|Grace World Outreach|36.4002|-97.9099||2502 W Elm Ave|Enid|OK|73703|(580) 234-6442
+n4630723177|First Church of the Nazarene|36.3997|-97.9085|nazarene|324 N Cleveland St|Enid|OK|73703|(580) 234-4781|http://enidfirstnaz.com/
+n4630814443|Bethel Baptist Church|36.3869|-97.9076|baptist|901 S Cleveland St|Enid|OK|73703|(580) 237-6480|http://bethelonline.org/
+n4630840835|West Side Baptist Church|36.3983|-97.9015|baptist|1908 W Randolph Ave|Enid|OK|73703|(580) 234-5188|http://Westsidebaptistchurch.org/
 n4630849334|Marshallese Baptist Church|36.3971|-97.9001|baptist||Enid|OK
-w1049070940|World Harvest Church|36.3811|-97.9427|nondenom|1417 South Garland Road|Enid|OK|73703|||Su 08:30, 10:00, 11:45
+o104983202204017|Starlight Ministries|36.1083|-97.0856|pentecostal|2123 W 12th Ave|Stillwater|OK|74074|(405) 707-7222|https://www.starlightministries-ok.org/home
+o106833521890456|Abbas House Ministries|36.0331|-97.5350||15175 N Western Ave|Mulhall|OK|73063|(405) 420-4708|https://donorbox.org/abbas-house-ministries
+o109038477603450|First Assembly of God|36.8041|-97.7383|pentecostal|318 S 4th St|Medford|OK|73759|(580) 532-6580
+o109332447032047|Westminster Church|36.4191|-97.9312||2217 Constitution Ave|Enid|OK|73703|(580) 297-3778
+o109407750026253|Glad Tidings Assembly of God|36.6809|-97.0363|pentecostal|62 Victory St|Ponca City|OK|74604|(580) 762-7093
+o110090772987308|Otoe Baptist Church|36.5228|-97.1311|baptist||Red Rock|OK
+o110396414917490|Bethesda Assembly of God|36.8049|-97.2840|pentecostal|115 W Oklahoma Ave|Blackwell|OK|74631|(580) 363-3858|http://ag.org/top/church_directory/index.cfm
+o113332184060268|Kildare Baptist Church|36.8094|-97.0492|baptist|1100 Church St|Ponca City|OK|74604|(580) 485-7728|https://en.m.wikipedia.org/wiki/Kildare,_Oklahoma
+o114301743298342|New life enid.com|36.4090|-97.8452||2226 E Birch Ave|Enid|OK|73701|(580) 478-3353
+o11522230231808|West Side Church of God In Christ|36.4055|-97.9019|pentecostal|1902 W Chestnut Ave|Enid|OK|73703|(580) 234-7127|https://westside-church-of-god-in-christ-ok.hub.biz/
+o115398216389014|Powerhouse of Faith WC|36.7045|-97.0880||114 N Oak St|Ponca City|OK|74601|(580) 767-1710|https://www.powerhouseof.net/
+o115735527799059|Free Church|36.1308|-97.0451||1110 E McElroy Rd|Stillwater|OK|74075
+o117282685371897|Vance Air Force Base Chapel|36.3399|-97.9041||195 Fields St|Enid|OK|73705|(580) 213-7211|https://www.vance.af.mil
+o118413718152486|Iglesia Cristiana El Shaddai|36.4123|-97.8809||1524 N Independence St|Enid|OK|73701|(580) 278-8424|http://www.churchfinder.com/churches/ok/enid/iglesia-cristiana-el-shaddai|||es
+o122878531050231|First Church of God In Christ|36.3879|-97.8710|pentecostal|501 E York Ave|Enid|OK|73701|(580) 237-5210
+o127905716339844|Grace Missionary Baptist Church|36.1835|-97.0707|baptist|5704 N Washington St|Stillwater|OK|74075|(405) 533-3575|http://grace-mbc.com/
+o130286068883033|Hallmark Baptist Church|36.3823|-97.8895|baptist|905 W Rush Ave|Enid|OK|73701|(580) 237-1424|https://www.hallmarkbaptist.net/
+o136579208704799|Iglesia Agua Viva|36.4230|-97.8846||2627 N Madison St|Enid|OK|73701|(210) 765-4894||||es
+o137865591788173|Christian Life Church|36.6941|-97.3115||205 Thunderbird Rd|Tonkawa|OK|74653|(580) 628-2213|http://www.tonkawaclc.com/
+o139433406800293|First Baptist Church|36.8051|-97.7359|baptist|124 W Comanche St|Medford|OK|73759|(580) 395-2263|http://www.medfordfbc.org
+o139908860700625|Still Waters Church|36.1129|-97.0582||813 S Main St|Stillwater|OK|74074|(405) 747-0809|http://www.stillwaterschurchgmc.org/
+o146774893227786|Ponca City Church|36.7065|-97.0920||701 W Chestnut Ave|Ponca City|OK|74601|(580) 762-2729|http://www.poncacitychurch.com/
+o14686056174333|House of Grace Church|36.4194|-97.8878||729 W Willow Rd|Enid|OK|73701|(580) 234-2119|http://www.GraceEnid.com/
+o147435065839203|Superkidz for Christ|36.2982|-97.0084||400 3rd St|Morrison|OK|73061|(580) 724-3537
+o148044378544541|Cornerstone Church|36.7306|-97.0832||2225 N Union St|Ponca City|OK|74601|(580) 716-5457
+o148326950920559|Driftwood Fellowship|36.4400|-97.8712||421 California|North Enid|OK|73701|(580) 478-5194
+o149780163214342|Otoe Baptist Church|36.4630|-97.1759|baptist||Red Rock|OK
+o151286420577976|Ponca Indian Nazarene Church|36.7015|-97.0776|nazarene|550 Nazarene Church Rd|Ponca City|OK|74601|(580) 765-5765
+o151672914978230|Grace Tabernacle of Praise|36.7683|-97.0614|pentecostal|1601 E Coleman Rd|Ponca City|OK|74604|(580) 765-5775|https://www.youtube.com/channel/UC6SwQ9Iw1aUmgB73-op_I9A
+o152445833396315|Rise Up Church|36.8809|-97.0570||201 S Walnut Ave|Newkirk|OK|74647|(580) 362-7171|https://riseupchurch.breezechms.com/give/online
+o153743993361847|Antelope Valley Church|36.4048|-97.4443||1950 ranch|Billings|OK|74630|(580) 725-3522|http://avchurch.org
+o154404253884261|Christian Missionary Alliance Church|36.1164|-97.0416||1402 E 6th Ave|Stillwater|OK|74074|(405) 372-8925|https://cmalliance.org
+o154404873508088|ReviveLife.Church|36.3884|-97.9293||4125 W Owen K Garriott Rd|Enid|OK|73703|(580) 366-6217|https://revivelifechurch.online.church/
+o162165196890077|Faith Tabernacle Church|36.6991|-97.0786||501 S 5th St|Ponca City|OK|74601|(580) 762-7466|http://faithtabernaclepc.com/
+o162167820208497|Osu Bcm|36.1306|-97.0723|baptist|1124 W McElroy Rd|Stillwater|OK|74075|(405) 372-3030|http://www.osubcm.org/
+o162550378841574|Calvery Assembly of God Youth Royal Rangers|36.4249|-97.8707|pentecostal|2914 N 5th St|Enid|OK|73701|(580) 234-1701|http://www.ag.org
+o16393178040756|Pentecostals of North Enid|36.4347|-97.8619|pentecostal|8 Breckinridge Rd|North Enid|OK|73701|(405) 354-3388
+o165621833296537|Get Up Levantate Church|36.3784|-97.8896||1713 S Van Buren St|Enid|OK|73703
+o166212510518253|House of Prayer|36.4106|-97.8639||1402 N 10th St|Enid|OK|73701|(580) 234-4124|https://start.cortera.com/.../k3r2nwq3r/house-of-prayer-of-enid
+o167371527142023|First United Methodist Church|36.7278|-97.0530|methodist|1701 Christmas Tree Ln|Ponca City|OK|74604|(580) 765-6136|http://www.umc.org
+o169379597122114|Grace Place|36.3873|-97.9082||802 S Cleveland St|Enid|OK|73703|(580) 234-4167
+o17383371503409|Lamont First Christian Church|36.6910|-97.5583|||Lamont|OK||(580) 388-6615
+o175080636773669|Saint John Baptist Church|36.6931|-97.0710|baptist|1009 S 11th St|Ponca City|OK|74601|(580) 765-5229
+o175283023132611|Victory Bible Church|36.4001|-97.8492|nondenom|402 N 20th St|Enid|OK|73701|(580) 231-6808|http://vbcenid.com/
+o175313381171659|Eastern Heights Christian Church|36.7093|-97.0119||5100 Lake Rd|Ponca City|OK|74604|(580) 765-3956|http://www.easternheightscc.org/
+o175939576679157|First Baptist Church of Wakita|36.8832|-97.9241|baptist|223 Main St|Wakita|OK|73771|(580) 402-0375
+o17976522610788|Waukomis Community Church|36.2818|-97.8987|nondenom|221 N Main St|Waukomis|OK|73773|(405) 795-1600
+o179996220348836|Korean Baptist Church|36.1227|-97.0342|baptist|2015 E Virginia Ave|Stillwater|OK|74075|(626) 379-6051|http://stillwaterkbc.org|||ko
+o180256406091618|Hosanna Assembly of God|36.1307|-97.0541|pentecostal|418 E McElroy Rd|Stillwater|OK|74075|(405) 612-0237|http://www.ag.org/
+o180701758823387|Iglesia Casa de Oración|36.7822|-97.0710||1085 E Tower Rd|Ponca City|OK|74601|(580) 762-7190||||es
+o184721013327706|King's Chapel Enid|36.3987|-97.8640||931 E Maple Ave|Enid|OK|73701|(580) 540-2000
+o18541652660571|Enid Lighthouse Pentecostal Church|36.3970|-97.8508|pentecostal|1810 E Broadway Ave|Enid|OK|73701|(580) 231-5353
+o187004130969706|EFA Student Ministries|36.4061|-97.9249||905 N Oakwood Rd|Enid|OK|73703|(580) 233-1742|http://www.enidfirstassembly.com/
+o188203059143509|First Presbyterian Church|36.8032|-97.2812|presbyterian|204 S A St|Blackwell|OK|74631|(580) 363-1460|http://www.blackwellpresbyterian.org/
+o189297413960538|ANEW Church|36.3981|-97.8876||724 W Randolph Ave|Enid|OK|73701|(580) 237-2727|http://anewchurch.tv
+o193876870997513|Iglesia Adventista del Septimo Dia Hispana de Stillwater|36.1160|-97.0621|adventist|524 S Duncan St|Stillwater|OK|74074|(405) 763-8542||||es
+o195292782875741|Bible Baptist Church|36.3992|-97.8620|baptist|309 N 11th St|Enid|OK|73701|(580) 234-5665|http://www.bbcenid.org/
+o195529643258124|Gospel Lighthouse Assembly|36.1535|-97.6225||315 E Main St|Marshall|OK|73056|(580) 399-8511|http://www.YourChurchWithoutWalls.com/
+o196055310530466|St Paul's United Methodist Church|36.7243|-97.0498|methodist|1904 N Pecan Rd|Ponca City|OK|74604|(580) 765-7512|http://www.stpaulspc.com/
+o199366787792870|Lucien Faith Church|36.2737|-97.4552||317 3rd St|Lucien|OK|73757|(580) 336-9933
+o203569837943973|First Free Will Baptist Church|36.7524|-97.0588|baptist|1900 E Hubbard Rd|Ponca City|OK|74604|(580) 765-5393|http://poncafwbchurch.com/
+o204674664661195|Pond Creek Global Methodist Church|36.6677|-97.8016|methodist|221 S 2nd St|Pond Creek|OK|73766|(580) 532-4494|http://www.pondcreekumc.publishpath.com
+o20748402604754|New Light Baptist Church|36.3988|-97.8937|baptist|1223 W Maple Ave|Enid|OK|73703|(580) 234-4461|http://hallmarkbaptist.net
+o207999328113249|Methodist Church|36.5277|-97.4465|methodist|210 S Pearl St|Billings|OK|74630|(580) 725-3506
+o208716801190169|Jet Community Church|36.8092|-97.7378|nondenom|301 N 3rd St|Medford|OK|73749|(580) 626-4502|http://www.jetumc.org/
+o209552390053455|First Presbyterian Church - Ponca City, OK|36.7042|-97.0658|presbyterian|200 S 6th St|Ponca City|OK|74601|(580) 762-2431|http://www.fpcponca.org/
+o210323843056271|Nardin Church|36.8049|-97.4454||108 W Main St|Nardin|OK|74646|(580) 576-9053
+o211419291865527|PCA Church|36.7399|-97.0525|pentecostal|2313 E Prospect Ave|Ponca City|OK|74604|(580) 762-2401|http://pcachurch.com/
+o212081092434725|Enid Church of Christ|36.3953|-97.8576|churchofchrist|1335 E Maine Ave|Enid|OK|73701
+o21225588586929|Stillwater Seventh-Day Adventist Church|36.1009|-97.1086|adventist|3823 W 19th Ave|Stillwater|OK|74074|(405) 372-8849|http://stillwater24.adventistchurchconnect.org
+o21353536242119|Crosspoint Church|36.4219|-97.8912||2500 N Van Buren St|Enid|OK|73703|(580) 234-1698|http://crosspointenid.com/
+o214562607885202|Vivir Church Enid|36.3910|-97.9025||1924 W Owen K Garriott Rd|Enid|OK|73703|(405) 922-8415
+o214574073415345|Blackwell House Of Prayer Church|36.8056|-97.2797|||Blackwell|OK||(580) 363-0478
+o215508320367734|First Christian Church of Hennessey|36.1060|-97.8937|disciples|500 E 3rd St|Hennessey|OK|73742|(405) 853-4483|http://fcchennessey.org
+o218148139124838|Circle of Pagans Church|36.7039|-97.0945||905 W Grand Ave|Ponca City|OK|74601
+o222479638878522|Blackwell Methodist Church|36.7905|-97.2911|methodist|524 W Coolidge Ave|Blackwell|OK|74631|(580) 670-2480|https://give.tithe.ly/
+o222693290592833|Sovereign Grace Baptist Church|36.4012|-97.9045|baptist|2120 W Pine Ave|Enid|OK|73703|(580) 747-8726
+o22549801147218|Johnson Temple Christ In God|36.6932|-97.0700||1000 S 12th St|Ponca City|OK|74601
+o226063368991313|Cristo Rey Baptist Church|36.1077|-97.8919|baptist|619 E 2nd St|Hennessey|OK|73742|(405) 853-2420|http://www.bibleserralta.com
+o226277345902362|First United Methodist Church|36.8821|-97.0569|methodist|101 S Walnut Ave|Newkirk|OK|74647|(580) 362-2929|http://www.umcnewkirk.org/
+o227059770229490|Southside Baptist Church|36.1081|-97.0507|baptist|1223 S Perkins Rd|Stillwater|OK|74074|(405) 372-2411|https://bfm.sbc.net/bfm2000/
+o227564173912368|First Baptist Newkirk|36.8664|-97.0661|baptist|4748 N Pleasant View Rd|Newkirk|OK|74647|(580) 362-3136
+o232512080087241|Providence Baptist Church|36.7322|-97.0692|baptist|1301 E Bradley Ave|Ponca City|OK|74601|(580) 762-2762|http://provbaptist.org/
+o233864732443572|Covington Community Church|36.3071|-97.5920|nondenom|402 5th St|Covington|OK|73730|(580) 864-7739
+o23533362307560|First Baptist Church Enid|36.3954|-97.8834|baptist|401 W Maine St|Enid|OK|73701|(580) 234-1133|https://www.youtube.com/@firstbaptistenid5697/streams
+o236865861980011|First Christian Church|36.6685|-97.7996|disciples|106 E Aspen|Pond Creek|OK|73766|(580) 532-6212|http://www.fcc-pc.org/
+o238666054441061|Newkirk House of Refuge|36.8896|-97.0533||612 N Main St|Newkirk|OK|74647|(616) 594-9279
+o239683736686546|First Baptist Church|36.1552|-97.6261|baptist|212 N Missouri St|Marshall|OK|73056|(580) 541-6925
+o24278280419929|Zion Lutheran Church|36.3567|-97.7109|lutheran|507 Fairmont Rd|Fairmont|OK|73736|(580) 358-2291|https://zionbethalto.org
+o242965335063786|Kremlin Community United Methodist Church|36.5468|-97.8303|methodist|403 5th St|Kremlin|OK|73753|(580) 874-2298
+o244721612752877|Agape Church of Christ|36.7536|-97.0637|churchofchrist|1701 E Hubbard Rd|Ponca City|OK|74604|(580) 576-3875|http://www.agapechurchofchrist.com/
+o248152148754989|Calvary Chapel Fellowship|36.4051|-97.8624|nondenom|749 N 11th St|Enid|OK|73701|(580) 242-7677|http://www.ccenid.org/
+o250874846545110|The First Baptist Church of Mulhall|36.0663|-97.4020|baptist|412 E Sulivan Ave|Mulhall|OK|73063|(405) 649-2534
+o251134223023420|Abundant Life United Pentecostal Church|36.1174|-97.0461|pentecostal|410 S Berry St|Stillwater|OK|74074|(405) 624-0888|https://www.instagram.com/abundantlifestillwater/
+o251256339925814|Newkirk Church of Christ|36.8863|-97.0531|churchofchrist|328 N Main St|Newkirk|OK|74647|(580) 362-3691|http://www.church-of-christ.org
+o251922752213781|Lamont United Methodist Church|36.6912|-97.5592|methodist|212 W MADISON St|Lamont|OK|74643|(580) 388-4379|http://www.lamontumc.org
+o253092039255815|Prairie View Assembly of God|36.6888|-97.5580|pentecostal|223 Maple St|Lamont|OK|74643|(580) 603-1047|http://www.ag.org/
+o256538152692636|River Of Life New Beginnings|36.3890|-97.8702||520 E Wabash Ave|Enid|OK|73701|(580) 548-6449
+o259574879030023|Central Baptist Church|36.7663|-97.0614|baptist|1732 E Coleman Rd|Ponca City|OK|74604|(580) 765-5840|http://www.cbcponca.org/
+o259813074763215|Billings Christian Church|36.5310|-97.4431||116 E Weaver St|Billings|OK|74630|(580) 725-3238
+o262234673195265|Awakening The Fire Ministries|36.4303|-97.8908||3320 N Van Buren St|Enid|OK|73703|(580) 747-5133|http://www.awakeningthefire.com/
+o262499822068748|First Baptist Church|36.3068|-97.5884|baptist|215 Jefferson St|Covington|OK|73730|(580) 366-1824|http://www.mycovingtonchurch.com/
+o263660083523781|Redemption City|36.1298|-97.0593||712 N Main St|Stillwater|OK|74075|(347) 614-6475|https://www.rcstillwater.org/
+o266058432495282|Church of Christ|36.6813|-97.3006|churchofchrist|300 N Public St|Tonkawa|OK|74653|(580) 765-2544
+o266211263011629|First Baptist Church|36.8035|-97.2845|baptist|123 S 1st St|Blackwell|OK|74631|(580) 363-2495|http://www.fbcblackwell.org/
+o270175270879498|Willow View Church|36.4338|-97.9208||3525 W Purdue Ave|Enid|OK|73703|(580) 234-4899|http://www.willowview.org
+o273280871722001|Grace Mennonite Church|36.4350|-97.9269|mennonite|4006 N Oakwood Rd|Enid|OK|73703|(580) 234-2078|https://www.youtube.com/channel/UCf_yfU93lt1auqS_viHkK1Q
+o273595204140973|Philadelphia Missionary Baptist Church|36.4127|-97.9092|baptist|2420 Rolling Oaks Dr|Enid|OK|73703|(580) 603-9570
+o274077616490035|Sumner Baptist Church|36.3149|-97.1220|baptist|20325 Co Rd 200|Perry|OK|73077|(580) 336-2341
+o2749253302323|First Christian Church|36.8795|-97.0569|disciples|301 W 9th St|Newkirk|OK|74647|(580) 362-3100|http://www.fcctulsa.org
+o277435672283948|St Francis Xavier Catholic Church|36.1297|-97.1223|catholic|711 N Country Club Rd|Stillwater|OK|74075|(405) 372-6886|http://www.sfxstillwater.org/
+o279199387805459|Victory Worship Center|36.7240|-97.0769||618 E Hartford Ave|Ponca City|OK|74601|(580) 765-3872|https://upciok.org/
+o279710718861725|Ponca City Seventh-Day Adventist Church|36.6966|-97.1031|adventist|523 S Waverly St|Ponca City|OK|74601|(580) 268-7088|https://poncacityok.adventistchurch.org/
+o280456426874895|Philadelphia 7th Day Adventist|36.3956|-97.8667|adventist|802 E Maine Ave|Enid|OK|73701|(580) 237-5023|http://www.adventist.org/
+o280660239879761|Covenant Life Worship Center|36.4123|-97.8898||1551 N Van Buren St|Enid|OK|73703|(580) 234-1920|http://www.covenantlife.co/
+o32270747315663|Your Family Church|36.4097|-97.8799||1301 N Independence St|Enid|OK|73701|(580) 237-2390|http://yourfamilychurch.net/
+o33022368741827|First Babtist Church pond creek|36.6680|-97.8005|baptist|111 W Aspen Ave|Pond Creek|OK|73766|(580) 532-6255|http://www.csbaok.com
+o33549993216966|Brookfield Wesleyan Church|36.7189|-97.0808|methodist|303 E Brookfield Ave|Ponca City|OK|74601|(580) 762-2367|http://brookfieldwesleyan.com
+o3395789587816|Children of God 2022|36.5297|-97.4475||311 W Lowe St|Billings|OK|74630|(580) 370-1257
+o34412990052033|Braman Community Church|36.9262|-97.3359|nondenom|120 Eaton Ave|Braman|OK|74632|(580) 385-2146
+o34805867210609|Open Door Church Enid|36.3965|-97.8658||831 E Broadway Ave|Enid|OK|73701|(580) 707-0117|http://opendoorenid.church/
+o3502999077024|First Christian Church|36.7051|-97.0788|disciples|210 N 5th St|Ponca City|OK|74601|(580) 762-1667|http://www.fccponcacity.com/
+o3755642329357|Blackwell Tabernacle|36.8156|-97.2967||1013 N 9th St|Blackwell|OK|74631|(580) 363-2734|http://blackwelltabernacle.com/
+o3769589839094|Morrison Christian Church|36.2973|-97.0074|pentecostal|200 W A Ave|Morrison|OK|73061|(580) 724-3345|http://www.ag.org/
+o37789184446755|St Francis Parish Hall|36.8833|-97.0623||202 N Academy Ave|Newkirk|OK|74647|(580) 362-3838
+o38394665993462|Osage Heights Baptist Church|36.6860|-97.0341|baptist|142 Tapp Rd|Ponca City|OK|74604|(580) 765-6298
+o40453648884005|Church of the First Born|36.0146|-97.0535||404 E 92nd St|Perkins|OK|74074|(405) 743-1760
+o42710915954960|Sonrise Fellowship Church|36.3869|-97.9076||901 S Cleveland St|Enid|OK|73703|(580) 233-9944|https://youtube.com/@sonrisefellowshipchurch-02
+o43418735888831|Solid Rock Church|36.1155|-97.0222||2917 E 6th Ave|Stillwater|OK|74074|(405) 743-4128|http://www.solidrockchurch-stillwater.org/
+o46687599278331|Enid Faith Ways Church|36.3963|-97.8469|||Enid|OK
+o46909363132249|Oklahoma LWML|36.3971|-97.8533||1626 E Broadway Ave|Enid|OK|73701|(580) 234-5411|http://www.oklwml.org/
+o47089909639241|First Missionary Baptist Church|36.3906|-97.8717|baptist|467 E Owen K Garriott Rd|Enid|OK|73701|(580) 233-0192|https://first-missionary-baptist-church-ok-6.hub.biz/
+o47590057823248|St. Stephen|36.3919|-97.8683||701 E Park Ave|Enid|OK|73701|(580) 234-7066
+o49369317779120|Christ Lutheran Church.|36.2984|-97.2885|lutheran|1301 N 7th St|Perry|OK|73077|(580) 336-2347|https://www.christlutheranmidga.org
+o53766108225875|Ministerio Hispano Manantial De Vida|36.3968|-97.8715||502 E Broadway Ave|Enid|OK|73701|(580) 478-3149||||es
+o60430240991868|Victory Life Stillwater|36.1138|-97.0192||723 Eastgate St|Stillwater|OK|74074|(405) 937-7270|http://stillwater.victorylife.media/
+o61344675866556|Stillwater Bible Church|36.1142|-97.0604|nondenom|205 W 7th Ave|Stillwater|OK|74074|(405) 564-5794|http://www.stillwaterbible.org
+o63808641350565|UCatOKSTATE|36.1311|-97.0627||821 N Duck St|Stillwater|OK|74075|(405) 372-5682|http://www.ucatokstate.org/
+o65384551453010|Church of God of Prophecy|36.4019|-97.8418|pentecostal|2516 E Pine Ave|Enid|OK|73701|(580) 233-6574|http://www.cogop.org
+o65625653780685|Iglesia Pentecostal La Pena De Horeb|36.3830|-97.8866|pentecostal|1310 S Monroe St|Enid|OK|73701|(810) 820-0804||||es
+o67381070086093|Bible Methodist Church|36.7267|-97.0698|methodist|410 Fairview Ave|Ponca City|OK|74601|(580) 762-1982|http://biblemethodist.org/
+o69827855103549|LifePoint Church|36.0113|-97.0519||9404 S Perkins Rd|Perkins|OK|74059|(405) 377-8855|http://lifepointperkins.org/
+o75715388414691|Cimarron Presbytery|36.1160|-97.0620||524 S Duncan St|Stillwater|OK|74074|(405) 533-1027|http://www.cimarronpresbytery.org/
+o78482284033604|Enid Korean Church of Grace|36.3702|-97.8906||2504 S Van Buren St|Enid|OK|73703|(580) 234-5070||||ko
+o78819238359999|Zoe Bible Church of Enid|36.3953|-97.8675|nondenom|729 E Maine Ave|Enid|OK|73701|(580) 237-7703|http://zoebiblechurch.org
+o80232743223744|North Jardot Church of Christ|36.1269|-97.0331|churchofchrist|401 N Jardot Rd|Stillwater|OK|74075|(405) 624-1844|http://www.northjardotchurchofchrist.org/
+o82271294307053|Enid Reformed Church|36.4035|-97.9508|reformed|5913 W Chestnut Ave|Enid|OK|73703|(580) 366-4058|http://www.enidreformed.org
+o83589385259455|Iglesia Bautista Emanuel|36.3908|-97.8596|baptist|1214 E Owen K Garriott Rd|Enid|OK|73701|(580) 242-0190|http://www.luzyverdad.org/|||es
+o84667014548076|Trinity Baptist Church|36.4055|-97.8517|baptist|1818 E Chestnut Ave|Enid|OK|73701|(580) 234-8812|https://tbcenid.org/
+o85534685000797|Hennessey Church of Christ|36.1054|-97.8905|churchofchrist|705 E 4th St|Hennessey|OK|73742|(405) 853-4476|http://hennesseychurch.com/
+o87903486215057|First Presbyterian Church|36.8809|-97.0569|presbyterian|201 S Walnut Ave|Newkirk|OK|74647|(580) 362-2496|http://www.fpcnewkirk.org
+o90249604131690|East Sixth Street Church of Christ|36.1155|-97.0276|churchofchrist|2417 E 6th Ave|Stillwater|OK|74074|(405) 743-2603|http://East.sixthstreet.church/
+o91023520454134|The Vine Church|36.4189|-97.8830||400 W Cottonwood Ave|Enid|OK|73701|(405) 293-8339
+o94120143027924|First Assembly Of God|36.8148|-97.3410|pentecostal|4825 White Ave S|Blackwell|OK|74631|(580) 363-1486
+o94487736289811|Lights At Lutheran|36.7163|-97.0789|lutheran|1104 N 4th St|Ponca City|OK|74601||http://www.lightsatlutheran.com
+o97406836159530|United Church Enid|36.3946|-97.8651|ucc|902 E Cherokee Ave|Enid|OK|73701|(405) 815-1778|http://www.sojournenid.org/
+o97938085004642|Stillwater Chinese Baptist Church|36.1311|-97.1156|baptist|4500 W McElroy Rd|Stillwater|OK|74075|(405) 518-5179|http://scbcnet.blogspot.com/|||zh
+o98178148541849|New Hope Christian Fellowship|36.6992|-97.1006||401 S Lincoln St|Ponca City|OK|74601|(580) 763-5939|https://www.youtube.com/channel/UCo7iG4Tn889eAVoMY7q1_4w
+o99792747419746|First Presbyterian Church of Perry|36.3025|-97.3007|presbyterian|1922 N 15th St|Perry|OK|73077|(580) 336-9177|http://fpcperry.com/
+w1049070940|World Harvest Church|36.3811|-97.9427|nondenom|1417 South Garland Road|Enid|OK|73703|(580) 234-4474|http://www.harvestenid.com/|Su 08:30, 10:00, 11:45
 w1087980326|Asbury United Methodist Church|36.7166|-97.0922|methodist||Ponca City|OK
-w1155676655|Saint Rose of Lima Catholic Church|36.2875|-97.2927|catholic||Perry|OK||(580) 336-9300
-w1155678381|Saint Mary Catholic Church|36.6998|-97.0755|catholic||Ponca City|OK||(580) 765-7794|https://www.stmarypc.com/
-w1156182562|Saint Francis of Assisi Catholic Church|36.8799|-97.0617|catholic||Newkirk|OK||(580) 362-3320|https://www.stmarypc.com/
-w1162932423|Pioneer Bible Church|36.7059|-97.0808|nondenom||Ponca City|OK
-w1246971184|Central Christian Church|36.3962|-97.8919|||Enid|OK
-w1292735996|First United Methodist Church|36.3975|-97.8838|methodist||Enid|OK
+w1155676655|Saint Rose of Lima Catholic Church|36.2875|-97.2927|catholic|421 N 9th St|Perry|OK|73077|(580) 336-9300|http://stroseperry.com/
+w1155678381|Saint Mary Catholic Church|36.6998|-97.0755|catholic|408 S 8th St|Ponca City|OK|74601|(580) 765-7794|https://www.stmarypc.com/
+w1156182562|Saint Francis of Assisi Catholic Church|36.8799|-97.0617|catholic|610 W 9th St|Newkirk|OK|74647|(580) 362-3320|https://www.stmarypc.com/
+w1162932423|Pioneer Bible Church|36.7059|-97.0808|nondenom|301 N 3rd St|Ponca City|OK|74601|(580) 762-5669|http://www.pioneerbiblechurch.com/
+w1246971184|Central Christian Church|36.3962|-97.8919||1111 W Broadway Ave|Enid|OK|73703|(580) 233-1214|http://www.centralenid.org/
+w1292735996|First United Methodist Church|36.3975|-97.8838|methodist|401 W Randolph Ave|Enid|OK|73701|(580) 237-2041|http://www.firstchurchenid.com/
 w1300975866|First Lutheran Church|36.6672|-97.8060|lutheran||Pond Creek|OK
 w1314729216|Zion Lutheran Church|36.1164|-97.0658|lutheran||Stillwater|OK|74074
-w1455548577|Ponca Indian United Methodist Church|36.6080|-97.0816|methodist|60 White Eagle Drive|Ponca City|OK|74601
+w1455548577|Ponca Indian United Methodist Church|36.6080|-97.0816|methodist|60 White Eagle Drive|Ponca City|OK|74601|(580) 765-4744
 w1472519618|Douglas Christian Union Church|36.2590|-97.6704||203 Commercial Street|Douglas|OK|73733|(580) 231-0140
-w1473362629|Catholic Church|36.8829|-97.9176|catholic|1662 Birch Street|Wakita|OK|73771
-w1473362663|First Methodist Church|36.8821|-97.9235|methodist|1579 Maple Street|Wakita|OK|73771
-w1490683428|Saint Mathew's Episcopal Church|36.3982|-97.8850|episcopal|518 West Randolph Avenue|Enid|OK|73701
-w1491039203|Grace Episcopal Church|36.7038|-97.0680|episcopal|109 North 13th Street|Ponca City|OK|74601
-w191379292|First Assembly of God Church|36.4062|-97.9250|pentecostal|905 North Oakwood Road|Enid|OK|73703
-w209301247|Church of Christ|36.1314|-97.0622|churchofchrist||Stillwater|OK
+w1473362629|Catholic Church|36.8829|-97.9176|catholic|1662 Birch Street|Wakita|OK|73771|(580) 395-2148
+w1473362663|First Methodist Church|36.8821|-97.9235|methodist|1579 Maple Street|Wakita|OK|73771|(580) 594-6243|http://www.umc.org/
+w1490683428|Saint Mathew's Episcopal Church|36.3982|-97.8850|episcopal|518 West Randolph Avenue|Enid|OK|73701|(580) 237-4737|https://www.stmatthewsenid.com/
+w1491039203|Grace Episcopal Church|36.7038|-97.0680|episcopal|109 North 13th Street|Ponca City|OK|74601|(580) 765-7609|http://www.gracechurchponcacity.org/
+w191379292|First Assembly of God Church|36.4062|-97.9250|pentecostal|905 North Oakwood Road|Enid|OK|73703|(580) 233-1742|http://www.enidfirstassembly.com/
+w209301247|Church of Christ|36.1314|-97.0622|churchofchrist|821 N Duck St|Stillwater|OK|74075|(405) 372-7439|http://www.stillwatercoc.org/
 w209303704|First Christian Church|36.1249|-97.0633|disciples|411 West Mathews Avenue|Stillwater|OK|74075|(405) 372-7722|https://www.fcc-stillwater.org/
-w209472424|Saint Andrew's Episcopal Church|36.1192|-97.0652|episcopal|516 West 3rd Avenue|Stillwater|OK|74074
-w228862221|Church of Christ|36.3900|-97.9241|churchofchrist|3601 West Owen K. Garriott Road|Enid|OK
-w232663503|Sunnybrook Christian Church|36.1733|-97.0546||421 East Richmond Road|Stillwater|OK|74075||https://sunnybrookcc.org/
+w209472424|Saint Andrew's Episcopal Church|36.1192|-97.0652|episcopal|516 West 3rd Avenue|Stillwater|OK|74074|(405) 372-3357|http://www.saintandrewschurch.org/
+w228862221|Church of Christ|36.3900|-97.9241|churchofchrist|3601 West Owen K. Garriott Road|Enid|OK|73703|(580) 234-2876|http://www.enidchurchofchrist.com/
+w232663503|Sunnybrook Christian Church|36.1733|-97.0546||421 East Richmond Road|Stillwater|OK|74075|(405) 377-0923|https://sunnybrookcc.org/
 w232796204|K-Life|36.1151|-97.0590||614 South Main Street|Stillwater|OK|74074||||w
-w232844357|First Baptist Church|36.1139|-97.0616|baptist||Stillwater|OK
+w232844357|First Baptist Church|36.1139|-97.0616|baptist|214 W 8th Ave|Stillwater|OK|74074|(405) 269-4075|http://www.fbcstillwater.org/
 w232846355|St. James|36.1109|-97.0589|orthodox|1008 South Main Street|Stillwater|OK|74074||||w
-w232850468|Stillwater First Assembly of God|36.1104|-97.0576|pentecostal|1024 South Lewis Street|Stillwater|OK|74074
-w232897854|First Presbyterian Church|36.1163|-97.0616|presbyterian|524 South Duncan Street|Stillwater|OK|74074||||w
-w232898328|Salem Lutheran Church|36.1219|-97.0623|lutheran|101 South Duck Street|Stillwater|OK|74074|(405) 372-3074
-w238784457|First Church of the Nazarene|36.1344|-97.0453|nazarene|East Will Rogers Drive|Stillwater|OK|74075|(405) 372-2433
-w241407259|New Covenant Fellowship|36.1311|-97.0450||East McElroy Road|Stillwater|OK|74075
+w232850468|Stillwater First Assembly of God|36.1104|-97.0576|pentecostal|1024 South Lewis Street|Stillwater|OK|74074|(405) 372-7344|http://stillwaterfirst.com/
+w232897854|First Presbyterian Church|36.1163|-97.0616|presbyterian|524 South Duncan Street|Stillwater|OK|74074|(405) 372-5580|http://www.stillwaterfpc.org||w
+w232898328|Salem Lutheran Church|36.1219|-97.0623|lutheran|101 South Duck Street|Stillwater|OK|74074|(405) 372-3074|http://salemosu.org/
+w238784457|First Church of the Nazarene|36.1344|-97.0453|nazarene|East Will Rogers Drive|Stillwater|OK|74075|(405) 372-2433|https://give.tithe.ly/
+w241407259|New Covenant Fellowship|36.1311|-97.0450||East McElroy Road|Stillwater|OK|74075|(405) 624-0723|http://www.ncfok.org/
 w257715931|Fellowship of Christian Students|36.1260|-97.0607||316 North Husband Street|Stillwater|OK|74075|(405) 624-9902|https://www.thetableosu.com/
-w260636849|Vassar Church|36.0574|-97.3431|||Mulhall|OK
-w260640611|Highland Park Methodist Church|36.1277|-97.0411|methodist|North Stallard Street|Stillwater|OK|74075
-w263911906|NewPoint Church|36.7247|-97.0845|baptist|109 West Hartford Avenue|Ponca City|OK|74601
+w260636849|Vassar Church|36.0574|-97.3431||19818 W 56th St|Mulhall|OK|73063|(405) 649-2441|http://www.vassar-church.com/
+w260640611|Highland Park Methodist Church|36.1277|-97.0411|methodist|North Stallard Street|Stillwater|OK|74075|(405) 372-8001|http://Highlandparkumc.org/
+w263911906|NewPoint Church|36.7247|-97.0845|baptist|109 West Hartford Avenue|Ponca City|OK|74601|(580) 768-7296|http://www.newpoint.church/
 w270484730|Alliance Bible Church|36.1177|-97.0462|nondenom|404 South Berry Street|Stillwater|OK|74074
-w311317222|Eagle Heights Baptist Church|36.1478|-97.0316|baptist|2617 North Jardot Road|Stillwater|OK|74075|(405) 624-3422
-w311318024|Crosspointe Church|36.1403|-97.0328||1807 North Jardot Road|Stillwater|OK|74075|(405) 372-6721
-w365565784|Church of the Harvest|36.1455|-97.0794||1718 West Lakeview Road|Stillwater|OK
-w367530010|St. Joseph Catholic Church|36.1107|-97.8973|catholic|211 North Cherokee Street|Hennessey|OK|73742
-w368086581|First United Methodist Church of Stillwater|36.1147|-97.0625|methodist||Stillwater|OK
+w311317222|Eagle Heights Baptist Church|36.1478|-97.0316|baptist|2617 North Jardot Road|Stillwater|OK|74075|(405) 624-3422|http://www.eagleheights.com/
+w311318024|Crosspointe Church|36.1403|-97.0328||1807 North Jardot Road|Stillwater|OK|74075|(405) 372-6721|http://gocrosspointe.org/
+w365565784|Church of the Harvest|36.1455|-97.0794||1718 West Lakeview Road|Stillwater|OK|74075|(405) 937-0363|http://Harveststillwater.com/
+w367530010|St. Joseph Catholic Church|36.1107|-97.8973|catholic|211 North Cherokee Street|Hennessey|OK|73742|(405) 853-2158|http://www.stjosephhennesseyok.com
+w368086581|First United Methodist Church of Stillwater|36.1147|-97.0625|methodist|400 W 7th Ave|Stillwater|OK|74074|(405) 372-5854|http://www.fumcstw.org/
 w368086582|First United Methodist Church|36.1141|-97.0630|methodist||Stillwater|OK
-w368086583|Saint Francis Catholic Church|36.1151|-97.0637|catholic||Stillwater|OK
-w368087541|Mount Zion Baptist Church|36.1120|-97.0658|baptist||Stillwater|OK
+w368086583|Saint Francis Catholic Church|36.1151|-97.0637|catholic|614 S West St|Stillwater|OK|74074|(405) 377-6195|http://saintfrancisxavier-stillwaterok.org
+w368087541|Mount Zion Baptist Church|36.1120|-97.0658|baptist|902 S Knoblock St|Stillwater|OK|74074|(405) 372-5100|http://mtzionwoodlawn.com
 w369710122|Bible Church|36.1236|-97.0318|nondenom|115 North Young Street|Stillwater|OK|74075|(405) 372-7444|https://www.stillwaterbbc.org/
-w369712325|Life.Church Stillwater|36.1414|-97.1215||1917 North Country Club Road|Stillwater|OK|74075||http://www.lifechurch.tv/stillwater/
-w369712627|Church of God in Christ|36.1099|-97.0665|pentecostal||Stillwater|OK
-w370277509|Kaw Street Chapel|36.2955|-97.2830|||Perry|OK
-w370333189|First Baptist Church|36.1087|-97.8980|baptist||Hennessey|OK
+w369712325|Life.Church Stillwater|36.1414|-97.1215||1917 North Country Club Road|Stillwater|OK|74075|(405) 624-5433|http://www.lifechurch.tv/stillwater/
+w369712627|Church of God in Christ|36.1099|-97.0665|pentecostal||Stillwater|OK|74074|(405) 377-5848
+w370277509|Kaw Street Chapel|36.2955|-97.2830||420 Kaw St|Perry|OK|73077|(580) 336-5930|http://kawstreetchapel.org
+w370333189|First Baptist Church|36.1087|-97.8980|baptist|122 S Cherokee St|Hennessey|OK|73742|(405) 853-2410|http://www.fbchennessey.org/
 w370992641|Highland Park Baptist Church|36.1165|-97.0413|baptist|East 6th Avenue|Stillwater|OK|74074
-w371929099|Saint Mark's Episcopal Church|36.2912|-97.2886|episcopal|701 North 7th Street|Perry|OK|73077
-w371929100|First Christian Church|36.2924|-97.2889|disciples||Perry|OK
-w371929101|First Baptist Church|36.2900|-97.2887|baptist|601 North 7th Street|Perry|OK|73077|||Su 09:30 -12:00, Su 18:00-19:00
+w371929099|Saint Mark's Episcopal Church|36.2912|-97.2886|episcopal|701 North 7th Street|Perry|OK|73077|(580) 336-9720|http://www.stmarks-sa.org/
+w371929100|First Christian Church|36.2924|-97.2889|disciples|701 Holly St|Perry|OK|73077|(580) 336-4576|http://fccperryok.com/
+w371929101|First Baptist Church|36.2900|-97.2887|baptist|601 North 7th Street|Perry|OK|73077|(580) 336-2282|http://www.firstbaptistperry.com|Su 09:30 -12:00, Su 18:00-19:00
 w371929109|Grace Baptist Church|36.2912|-97.2917|baptist||Perry|OK
-w372225778|Countryside Baptist Church|36.0992|-97.0877|baptist||Stillwater|OK
+w372225778|Countryside Baptist Church|36.0992|-97.0877|baptist|2124 S Western Rd|Stillwater|OK|74074|(405) 372-2023|http://www.countryside.church/
 w372229069|First Church of the Nazarene|36.1100|-97.0556|nazarene||Stillwater|OK
 w373029858|Stillwater Reformed Presbyterian Church|36.0899|-97.0593|reformed|2915 South Husband Street|Stillwater|OK|74074|(405) 385-9127|https://www.stillwaterrpc.org/|Su 11:00
 w376412201|Ponca City Assembly|36.7397|-97.0525||2313 East Prospect Avenue|Ponca City|OK|74604
-w468503762|Emmanuel Baptist Church|36.3898|-97.9101|baptist|2505 West Owen K Garriott Road|Enid|OK|73703
-w517733254|United Methodist Church|36.1082|-97.8972|methodist|207 South Cherokee Street|Hennessey|OK|73742
-w641219825|Calvary Baptist Church|36.2858|-97.2953|baptist|1102 Cedar Street|Perry|OK|73077|(580) 336-9120
+w468503762|Emmanuel Baptist Church|36.3898|-97.9101|baptist|2505 West Owen K Garriott Road|Enid|OK|73703|(580) 237-0602|http://www.emmanuelenid.org/
+w517733254|United Methodist Church|36.1082|-97.8972|methodist|207 South Cherokee Street|Hennessey|OK|73742|(405) 853-2569|http://www.h1umc.org/
+w641219825|Calvary Baptist Church|36.2858|-97.2953|baptist|1102 Cedar Street|Perry|OK|73077|(580) 336-9120|http://www.calvarybaptist.org/
 w641230513|Calvary Baptist Annex|36.2857|-97.2955|baptist||Perry|OK
 w681759938|Saint James Orthodox Christian Church|36.1130|-97.0467|orthodox|826 South Hall Street|Stillwater|OK|74074|(405) 896-7219|https://stjamesstw.org/|Su 10:00-11:45
 w705446615|Willow Road Christian Church|36.4194|-97.8880|||Enid|OK
-w766345556|Immanuel Lutheran Church|36.4377|-97.7296|lutheran|4324 N. 102nd St|Enid|OK|73701|||Su 10:30
-w820260584|University Heights Baptist Church|36.1181|-97.0665|baptist||Stillwater|OK
-w86222457|North Garland Church of Christ|36.4034|-97.9427|churchofchrist||Enid|OK
-w868811407|Harmony Missionary Baptist Church|36.7319|-97.0859|baptist|2230 North Union Street|Ponca City|OK|74601
-w889406144|First United Methodist Church|36.2887|-97.2891|methodist|727 Elm Street|Perry|OK|73077|||Su 09:45, Su 11:00
-w903631716|Stillwater Bible Church|36.1152|-97.1623|nondenom|7617 W 6th Ave|Stillwater|OK|74074||https://www.stillwaterbible.org
-w944284640|Faith Lutheran Church ELCA|36.3948|-97.9252|lutheran||Enid|OK
+w766345556|Immanuel Lutheran Church|36.4377|-97.7296|lutheran|4324 N. 102nd St|Enid|OK|73701|(580) 446-5521||Su 10:30
+w820260584|University Heights Baptist Church|36.1181|-97.0665|baptist|323 S Knoblock St|Stillwater|OK|74074|(405) 372-2744|http://www.uheights.church/
+w86222457|North Garland Church of Christ|36.4034|-97.9427|churchofchrist|703 N Garland Rd|Enid|OK|73703|(580) 237-4658|http://www.northgarlandchurch.org/
+w868811407|Harmony Missionary Baptist Church|36.7319|-97.0859|baptist|2230 North Union Street|Ponca City|OK|74601|(580) 765-4501
+w889406144|First United Methodist Church|36.2887|-97.2891|methodist|727 Elm Street|Perry|OK|73077|(580) 336-2776|http://www.umc.org|Su 09:45, Su 11:00
+w903631716|Stillwater Bible Church|36.1152|-97.1623|nondenom|7617 W 6th Ave|Stillwater|OK|74074|(405) 564-5794|https://www.stillwaterbible.org
+w944284640|Faith Lutheran Church ELCA|36.3948|-97.9252|lutheran|201 S Oakwood Rd|Enid|OK|73703|(580) 234-6637|http://www.enidfaithelca.com
 w944287206|Assembly of God Church Evangeletical|36.3966|-97.9131|pentecostal||Enid|OK
-w944299491|Grace Bible Church|36.4275|-97.8960|nondenom||Enid|OK
-w944299492|Central Assembly of God Church|36.4280|-97.8934|pentecostal||Enid|OK
-w944693655|Abundant Life Temple Church|36.4055|-97.8543|||Enid|OK
-w944738554|Christian Church of the Covonent|36.3846|-97.9072||1205 South Cleveland Street|Enid|OK||(580) 237-0894|https://www.enidcovenant.org/
+w944299491|Grace Bible Church|36.4275|-97.8960|nondenom|1502 W Oxford Ave|Enid|OK|73703|(580) 237-9008
+w944299492|Central Assembly of God Church|36.4280|-97.8934|pentecostal|1202 W Oxford Ave|Enid|OK|73703|(580) 233-1818|http://www.enidcentral.org/
+w944693655|Abundant Life Temple Church|36.4055|-97.8543||1602 E Chestnut Ave|Enid|OK|73701|(580) 234-1602|https://alife.church/
+w944738554|Christian Church of the Covonent|36.3846|-97.9072||1205 South Cleveland Street|Enid|OK|73703|(580) 237-0894|https://www.enidcovenant.org/
 w944748040|Christ First Covenant|36.4014|-97.8863|||Enid|OK
-w944811039|Oakwood Christian Church|36.4004|-97.9245|||Enid|OK
+w944811039|Oakwood Christian Church|36.4004|-97.9245||401 N Oakwood Rd|Enid|OK|73703|(580) 233-1225|http://oakwood.church/

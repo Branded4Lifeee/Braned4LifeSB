@@ -1,13 +1,13 @@
-n1211580452|Saint John the Evangelist Episcopal Church|39.7598|-121.8308|episcopal|2341 Floral Avenue|Chico|CA||(530) 894-1971|https://www.stjohnschico.org/
-n12232800026|Sierra Presbyterian Church|39.2483|-121.0265|presbyterian||Nevada City|CA
-n12233518209|Foothill Church|39.1578|-121.0620|||Alta Sierra|CA
-n13505846604|Chico Newman Catholic Center|39.7249|-121.8461|catholic|346 Cherry Street|Chico|CA|95828||https://chico.newmancatholiccenter.org/
-n13610755391|Pleasant Valley Baptist Church|39.7922|-121.8926|baptist||Chico|CA
+n1211580452|Saint John the Evangelist Episcopal Church|39.7598|-121.8308|episcopal|2341 Floral Avenue|Chico|CA|95926|(530) 894-1971|https://www.stjohnschico.org/
+n12232800026|Sierra Presbyterian Church|39.2483|-121.0265|presbyterian|175 Ridge Rd|Nevada City|CA|95959|(530) 265-3291|http://www.sierrapres.com/
+n12233518209|Foothill Church|39.1578|-121.0620||15874 Allison Ranch Rd|Alta Sierra|CA|95949|(530) 272-8511|http://www.foothillchurch.org/
+n13505846604|Chico Newman Catholic Center|39.7249|-121.8461|catholic|346 Cherry Street|Chico|CA|95828|(530) 342-5180|https://chico.newmancatholiccenter.org/
+n13610755391|Pleasant Valley Baptist Church|39.7922|-121.8926|baptist|13539 Garner Ln|Chico|CA|95973|(530) 343-0555|http://pvbaptist.org/
 n13701876989|Iglesia Adventista Hispana de Live Oak|39.2779|-121.6605|adventist|10112 Larkin Road|Live Oak|CA|95953|||Su 10:50||es
 n1742250603|Grass Valley Friends Meeting|39.2686|-121.1011|quaker||Grass Valley|CA
-n1938977156|Church of Christ|39.2056|-121.0627|churchofchrist||Grass Valley|CA
-n2391460992|Feather River Baptist Church|39.1114|-121.5589|baptist||Linda|CA
-n2391460996|Lighthouse Christian Center|39.1042|-121.5533|||Olivehurst|CA
+n1938977156|Church of Christ|39.2056|-121.0627|churchofchrist|670 Whiting St|Grass Valley|CA|95945|(530) 273-0401|http://www.grassvalleychurchofchrist.com
+n2391460992|Feather River Baptist Church|39.1114|-121.5589|baptist|5400 Chestnut Rd|Linda|CA|95961|(530) 742-2227|http://www.featherriverbaptistchurch.com/
+n2391460996|Lighthouse Christian Center|39.1042|-121.5533||5174 Chestnut Rd|Olivehurst|CA|95961|(530) 645-7616
 n358763279|Cedar Crest Church|39.1974|-121.0105|||Grass Valley|CA
 n358766128|Franklin Home Site Church|39.1260|-121.6414|||Yuba City|CA
 n358766715|Grace Church|39.0254|-121.6714|||Yuba City|CA
@@ -15,25 +15,25 @@ n358767086|Hallwood Church|39.1920|-121.5105|||Yuba City|CA
 n358771769|Notre Dame Convent|39.1430|-121.5884|catholic||Marysville|CA
 n358815908|Historic Pioneer Church|39.8099|-121.5794|||Magalia|CA
 n358818918|Church of the Nazarene|39.2088|-121.0641|nazarene||Grass Valley|CA
-n358818928|Emmanuel Episcopal Church|39.2166|-121.0649|episcopal||Grass Valley|CA
-n358818933|First Baptist Church|39.2204|-121.0680|baptist||Grass Valley|CA
+n358818928|Emmanuel Episcopal Church|39.2166|-121.0649|episcopal|235 S Church St|Grass Valley|CA|95945|(530) 273-7876|http://www.emmanuelgv.org/
+n358818933|First Baptist Church|39.2204|-121.0680|baptist||Grass Valley|CA||(530) 273-7301|http://www.firstbaptistgv.com/
 n358818935|First Church of Christ Scientist|39.2191|-121.0652|||Grass Valley|CA
 n358818937|First Congregational Church|39.2174|-121.0640|ucc||Grass Valley|CA
 n358818942|Grace Lutheran Church|39.2110|-121.0616|lutheran||Grass Valley|CA
-n358819013|Trinity Episcopal Church|39.2634|-121.0158|episcopal||Nevada City|CA
+n358819013|Trinity Episcopal Church|39.2634|-121.0158|episcopal|201 Nevada St|Nevada City|CA|95959|(530) 265-8836|http://www.trinitywallstreet.org/
 n358822984|Church of Christ|39.1396|-121.6186|churchofchrist||Yuba City|CA
-n358822989|Church of the Nazarene|39.2741|-121.6639|nazarene||Live Oak|CA
-n358822996|Cooper Avenue Baptist Church|39.1370|-121.6239|baptist||Yuba City|CA
-n358823013|First Lutheran Church|39.1382|-121.6239|lutheran||Yuba City|CA
+n358822989|Church of the Nazarene|39.2741|-121.6639|nazarene|2727 Fir St|Live Oak|CA|95953|(530) 695-3996|http://www.hpnlo.org/
+n358822996|Cooper Avenue Baptist Church|39.1370|-121.6239|baptist|804 Cooper Ave|Yuba City|CA|95991|(530) 673-9278|http://cabchome.org/
+n358823013|First Lutheran Church|39.1382|-121.6239|lutheran|850 Cooper Ave|Yuba City|CA|95991|(530) 673-8894|https://flcyc.setmore.com/
 n358823015|First United Methodist Church|39.1329|-121.6169|methodist||Yuba City|CA
 n358823078|Pentecostal Holiness Church|39.1363|-121.6208|pentecostal||Yuba City|CA|||||w
 n358823080|Community of Christ|39.1346|-121.6294|||Yuba City|CA
 n358823100|Sutter Assembly of God Church|39.1707|-121.7541|pentecostal||Sutter|CA
-n358823103|Sutter Baptist Church|39.1604|-121.7455|baptist||Sutter|CA
+n358823103|Sutter Baptist Church|39.1604|-121.7455|baptist|2310 Mulberry St|Sutter|CA|95982|(530) 751-6503|http://www.churchfinder.com/churches/ca/sutter/sutter-baptist-church
 n358823109|Sutter Church of Christ|39.1599|-121.7491|churchofchrist||Sutter|CA
 n358823192|Agape Bible Church|39.1456|-121.5907|nondenom||Marysville|CA
-n358823207|Brownsville Lutheran Church|39.4729|-121.2691|lutheran||Brownsville|CA
-n358823223|Faith Lutheran Church|39.1462|-121.5900|lutheran||Marysville|CA
+n358823207|Brownsville Lutheran Church|39.4729|-121.2691|lutheran|9166 Nero Rd|Brownsville|CA|95919|(530) 434-7327
+n358823223|Faith Lutheran Church|39.1462|-121.5900|lutheran|1000 D St|Marysville|CA|95901|(530) 743-1539|http://faithlutheranmarysville.org/
 n358823225|Family Bible Center|39.1538|-121.5808|||Marysville|CA
 n358823232|First Christian Church|39.1427|-121.5972|disciples||Marysville|CA
 n358823235|First Church of Christ Scientist|39.1421|-121.5911|||Marysville|CA
@@ -41,15 +41,15 @@ n358823243|First Methodist Church|39.1435|-121.5900|methodist||Marysville|CA
 n358823246|First Presbyterian Church|39.1582|-121.5805|presbyterian||Marysville|CA
 n358823248|Hall Street Baptist Church|39.1629|-121.5702|baptist||Marysville|CA
 n358823270|Mount Olivet Baptist Church|39.1416|-121.5900|baptist||Marysville|CA
-n358823289|Saint Johns Episcopal Church|39.1438|-121.5900|episcopal||Marysville|CA
-n358823319|Word of Life Church|39.1502|-121.5780|||Marysville|CA
+n358823289|Saint Johns Episcopal Church|39.1438|-121.5900|episcopal|800 D St|Marysville|CA|95901|(530) 742-8829|http://www.saintjohnsepiscopal.org
+n358823319|Word of Life Church|39.1502|-121.5780||1229 Buchanan St|Marysville|CA|95901|(530) 742-3724|https://www.instagram.com/wolmarysville
 n358823331|Zion Church in Jesus Christ Number 2|39.1424|-121.5877|||Marysville|CA
-n358823391|First Methodist Church|39.2632|-121.0210|methodist||Nevada City|CA
+n358823391|First Methodist Church|39.2632|-121.0210|methodist|433 Broad St|Nevada City|CA|95959|(530) 265-2797|http://www.nevadacitymethodist.com/
 n358824259|Apostolic Gospel Temple|39.7300|-121.8255|pentecostal||Chico|CA
 n358824265|Calvary Southern Baptist Church|39.7216|-121.8313|baptist|1301 Broadway Street|Chico|CA|95928||https://calvarychico.com/
 n358824270|Chico Gospel Hall|39.7471|-121.8549|||Chico|CA
 n358824279|Church of Christ|39.7457|-121.8450|churchofchrist||Chico|CA
-n358824301|First Assembly of God Church|39.7427|-121.8372|pentecostal||Chico|CA
+n358824301|First Assembly of God Church|39.7427|-121.8372|pentecostal|1137 Arbutus Ave|Chico|CA|95926|(530) 345-1377|http://www.chico1st.com/
 n358824306|Four Square Church|39.7443|-121.8497|||Chico|CA
 n358824311|Free Methodist Church|39.7379|-121.8472|methodist||Chico|CA
 n358824317|Grace Brethren Church|39.7461|-121.8400|mennonite||Chico|CA
@@ -57,98 +57,315 @@ n358824340|Pentecostal Church of God|39.7238|-121.8283|pentecostal||Chico|CA
 n358824344|Pentecostal Church of God Faith Tabernacle|39.7285|-121.8186|pentecostal||Chico|CA
 n358824349|Community of Christ|39.7249|-121.8286|||Chico|CA
 n358824370|Southside Foursquare Church|39.7196|-121.8294|pentecostal||Chico|CA
-n358824372|The Esplanade Baptist Church|39.7379|-121.8461|baptist||Chico|CA
-n358824377|Trinity Methodist Church|39.7291|-121.8364|methodist||Chico|CA
-n358824388|Calvary Baptist Church|39.7554|-121.6072|baptist||Paradise|CA
+n358824372|The Esplanade Baptist Church|39.7379|-121.8461|baptist|1119 Esplanade|Chico|CA|95926|(530) 891-4178|http://www.esplanadechurch.org/
+n358824377|Trinity Methodist Church|39.7291|-121.8364|methodist|285 E 5th St|Chico|CA|95928|(530) 343-1497|http://www.chicotrinityumc.org/
+n358824388|Calvary Baptist Church|39.7554|-121.6072|baptist|5850 Clark Rd|Paradise|CA|95969|(530) 877-3381|http://calvarybaptistparadise.org
 n358824390|Christian Center|39.7677|-121.6336|||Paradise|CA
-n358824400|First Baptist Church|39.7732|-121.5942|baptist||Paradise|CA
+n358824400|First Baptist Church|39.7732|-121.5942|baptist|6500 Clark Rd|Paradise|CA|95969|(530) 877-3532|http://www.fbcparadise.com/
 n358824404|Foursquare Gospel Church|39.7707|-121.5861|pentecostal||Paradise|CA
-n358824419|Jubilee on the Ridge Church|39.7671|-121.6003|||Paradise|CA
-n358824436|Our Savior Lutheran Church|39.7693|-121.5775|lutheran||Paradise|CA
+n358824419|Jubilee on the Ridge Church|39.7671|-121.6003||6280 Clark Rd|Paradise|CA|95969|(530) 840-0142|http://www.jubileeparadise.org
+n358824436|Our Savior Lutheran Church|39.7693|-121.5775|lutheran|6404 Pentz Rd|Paradise|CA|95969|(530) 877-7321|http://www.oslcparadise.org/
 n358824441|Paradise Church of Religious Science|39.7707|-121.6205|||Paradise|CA
 n358824444|Paradise Community Church of the Brethren|39.7604|-121.5894|mennonite||Paradise|CA
 n358824450|Paradise Holiness Church|39.7557|-121.5978|pentecostal||Paradise|CA
-n358824455|Paradise Lutheran Church|39.7620|-121.6217|lutheran||Paradise|CA
+n358824455|Paradise Lutheran Church|39.7620|-121.6217|lutheran|780 Luther Dr|Paradise|CA|95969|(530) 877-3549|http://www.paradiselutheran.org/
 n358824461|Paradise Ridge Southern Baptist Church|39.7902|-121.5800|baptist||Magalia|CA
-n358824466|Saint Nicholas Episcopal Church|39.7629|-121.6225|episcopal||Paradise|CA
+n358824466|Saint Nicholas Episcopal Church|39.7629|-121.6225|episcopal|5872 Oliver Rd|Paradise|CA|95969|(530) 877-7006|http://stnicksparadise.org
 n358824471|Apostolic Church|39.4938|-121.5455|pentecostal||Oroville|CA
-n358824476|Biggs Assembly of God Church|39.4163|-121.7111|pentecostal||Biggs|CA
-n358824482|Biggs United Methodist Church|39.4142|-121.7096|methodist|441 C Street|Biggs|CA|95917
+n358824476|Biggs Assembly of God Church|39.4163|-121.7111|pentecostal|3079 5th St|Biggs|CA|95917|(530) 868-5992|http://www.ag.org
+n358824482|Biggs United Methodist Church|39.4142|-121.7096|methodist|441 C Street|Biggs|CA|95917|(530) 868-5864|http://biggsministrycenter.com/
 n358824487|Calvary Baptist Church|39.3632|-121.7053|baptist||Gridley|CA
-n358824489|Calvary Chapel of Gridley|39.3599|-121.6989|nondenom||Gridley|CA
-n358824492|Church of Christ|39.5082|-121.5697|churchofchrist||Oroville|CA
-n358824495|Church of God in Christ|39.4991|-121.5416|pentecostal||Oroville|CA
+n358824489|Calvary Chapel of Gridley|39.3599|-121.6989|nondenom|210 Park St|Gridley|CA|95948|(530) 846-5537|http://www.ccgridley.com/
+n358824492|Church of Christ|39.5082|-121.5697|churchofchrist|625 Bird St|Oroville|CA|95965|(530) 533-0128|http://www.church-of-christ.org
+n358824495|Church of God in Christ|39.4991|-121.5416|pentecostal|3291 Burlington Ave|Oroville|CA|95966|(530) 693-0728|https://no-1-church-of-god-in-christ.hub.biz/
 n358824509|Church of the Nazarene|39.3604|-121.7003|nazarene||Gridley|CA
 n358824512|Church of the Nazarene|39.5138|-121.5475|nazarene||Oroville|CA
 n358824527|Evangelical Free Church|39.4946|-121.7500|||Richvale|CA
-n358824533|First Baptist Church|39.4113|-121.7105|baptist||Biggs|CA
-n358824538|First Christian Church|39.7479|-121.5719|disciples||Paradise|CA
+n358824533|First Baptist Church|39.4113|-121.7105|baptist|2935 6th St|Biggs|CA|95917|(530) 868-5864|http://www.firstb.org
+n358824538|First Christian Church|39.7479|-121.5719|disciples|5738 Pentz Rd|Paradise|CA|95969|(530) 877-9923|http://www.fccparadise.org/
 n358824539|First Christian Church|39.4985|-121.5497|disciples||Oroville|CA
 n358824541|First Church of Christ Scientist|39.3638|-121.6980|||Gridley|CA
 n358824546|First Methodist Church|39.5116|-121.5571|methodist||Oroville|CA
-n358824549|First Presbyterian Church|39.3632|-121.6966|presbyterian||Gridley|CA
-n358824551|Grace Baptist Church|39.4996|-121.5486|baptist||Oroville|CA
-n358824553|Grace Lutheran Church|39.3629|-121.6930|lutheran||Gridley|CA
-n358824556|Gridley Christian Church|39.3649|-121.6939|||Gridley|CA
+n358824549|First Presbyterian Church|39.3632|-121.6966|presbyterian|446 Kentucky St|Gridley|CA|95948|(530) 846-5952|http://www.gridleypres.org/
+n358824551|Grace Baptist Church|39.4996|-121.5486|baptist||Oroville|CA||(530) 533-1456|http://www.graceoroville.org
+n358824553|Grace Lutheran Church|39.3629|-121.6930|lutheran||Gridley|CA||(530) 846-4736|https://gracelutheran.org
+n358824556|Gridley Christian Church|39.3649|-121.6939|methodist|285 Haskell St|Gridley|CA|95948|(530) 846-2520|http://www.gridleyumc.org/
 n358824560|Holy Church of God|39.4988|-121.5433|pentecostal||Oroville|CA
 n358824564|Iglesia Gentil De Cristo|39.3588|-121.6978|||Gridley|CA||||||es
-n358824577|Oro Vista Baptist Church|39.5032|-121.5459|baptist||Oroville|CA
+n358824577|Oro Vista Baptist Church|39.5032|-121.5459|baptist|2725 Florence Ave|Oroville|CA|95966|(530) 353-3219|http://orovista.org/
 n358824592|Pentecostal Assembly of God Tabernacle|39.5077|-121.5575|pentecostal||Oroville|CA
 n358824595|Pentecostal Church of God|39.4941|-121.5433|pentecostal||Oroville|CA
-n358824602|Saint Pauls Episcopal Church|39.5116|-121.5594|episcopal||Oroville|CA
-n358824608|Saint Timothys Episcopal Church|39.3635|-121.6925|episcopal||Gridley|CA
+n358824602|Saint Pauls Episcopal Church|39.5116|-121.5594|episcopal|1430 Pine St|Oroville|CA|95965|(530) 533-5035
+n358824608|Saint Timothys Episcopal Church|39.3635|-121.6925|episcopal|410 Jackson St|Gridley|CA|95948|(530) 846-4147|https://sttimothysgridley.org/
 n358824612|Seventh Day Adventist Church|39.3616|-121.7003|adventist||Gridley|CA
-n358824615|Seventh Day Adventist Church|39.5099|-121.5630|adventist||Oroville|CA
-n358824621|Thermalito Southern Baptist Church|39.5077|-121.5875|baptist||Thermalito|CA
-n485987155|Butte Bible Fellowship|39.7577|-121.8488|nondenom||Chico|CA
+n358824615|Seventh Day Adventist Church|39.5099|-121.5630|adventist|1180 Robinson St|Oroville|CA|95965|(530) 533-4461|https://www.orovillesdachurch.org/
+n358824621|Thermalito Southern Baptist Church|39.5077|-121.5875|baptist|1443 10th St|Thermalito|CA|95965|(530) 534-6795|https://www.sbc.net/
+n485987155|Butte Bible Fellowship|39.7577|-121.8488|nondenom|2255 Pillsbury Rd #1331|Chico|CA|95926|(530) 892-0521|http://bbfchurchchico.org/
 n5538689599|First Baptist Church of Yuba City|39.1423|-121.6180|baptist|916 Plumas Street|Yuba City|CA|95991|(530) 671-1750|https://www.fbcyuba.com/
 n6819313130|Smartsville Community Church|39.2075|-121.2984|nondenom|8426 Smartville Road|Lake Wildwood|CA
-r12243174|LIFE/CHURCH|39.7619|-121.8170|pentecostal|1492 East Avenue|Chico|CA|95926|(530) 893-9300
-r19224114|First Christian Church (Disciples of Christ), Chico|39.7376|-121.8409|disciples||Chico|CA
-w1066018122|Forest Ranch Baptist Church|39.8867|-121.6654|baptist|4967 Schott Road|Chico|CA|95942||https://www.forestranchbaptist.org/
+o101230766213766|Iglesia Dios Monte|39.1245|-121.5555||5892 Grove Ave|Marysville|CA|95901|(530) 443-0250||||es
+o102556080958325|Whispering Pines Chapel|39.6238|-121.4383||60 Whispering Chapel Ln|Berry Creek|CA|95916|(530) 589-2255
+o104786142597107|Korean Bible Baptist Church|39.1295|-121.4907|baptist|6018 Star Ave|Marysville|CA|95901|(530) 741-9195|http://yubacity.com|||ko
+o107542626423587|Landmark Missionary Baptist Church|39.7643|-121.8434|baptist|2626 Cohasset Rd|Chico|CA|95973|(530) 892-8928|http://www.lmbc-chico.org/
+o109328579412316|Meadow Valley Community Church|39.9360|-121.0602|nondenom|48 Bucks Meadow Dr|Meadow Valley|CA|95956|(530) 283-4259
+o109440593565972|Iglesia de Cristo Agua Viva|39.7375|-121.8410||295 E Washington Ave|Chico|CA|95926|(530) 353-0445||||es
+o109714633365342|Richvale Community Church|39.4944|-121.7497|nondenom|5219 Church St|Richvale|CA|95974|(530) 514-3674
+o10984054562050|Radiant Life Christian Fellowship|39.1540|-121.5807||1608 Sampson St|Marysville|CA|95901|(530) 202-2427|http://www.radiantlcf.com/
+o11012465538289|Chico Bible Church|39.7569|-121.7913|nondenom|175 Chico Canyon Rd|Chico|CA|95928|(530) 891-7500|http://www.chicobiblechurch.org/
+o110428745915040|Unity of Oroville|39.5099|-121.5613||1321 Robinson St|Oroville|CA|95965|(530) 533-8696|http://www.UnityofOrovilleChurch.org/
+o113481658962403|Citywalk Church Yuba City ,california|39.1384|-121.6605||Sprint Rd|Yuba City|CA|95993|(530) 718-3345|https://www.citywalkchurch.com/
+o11376326727089|Live Oak Church of the Brethren|39.2717|-121.6489|mennonite|1990 Archer Ave|Live Oak|CA|95953|(530) 695-1709|http://liveoakcob.org/
+o114075242445757|Covenant Reformed Church|39.7818|-121.8721|reformed|3612 Hicks Ln|Chico|CA|95973|(530) 345-2732|http://www.chicorcus.org/
+o114239169464017|River Bottom Church|39.1507|-121.6150||252 Lynn Way|Yuba City|CA|95991
+o114834431178047|Cristo Salva Church|39.7073|-121.7891||2801 Notre Dame Blvd|Chico|CA|95928|(530) 781-2891||||es
+o114960480319411|The Carpenter's Church|39.7221|-121.8202||465 E 20th St #50|Chico|CA|95928|(530) 520-7807
+o115648110627758|Rock Of Life Fellowship|39.7128|-121.7880||2555 Dominic Dr|Chico|CA|95928|(530) 588-4700|http://rockoflifechico.org/
+o117417344462544|GracePoint Church|39.5116|-121.5874||1619 10th St|Oroville|CA|95965|(530) 534-1018
+o118819842406724|Iglesia Monte De Dios|39.1350|-121.6248||804 Spiva Ave|Yuba City|CA|95991|(530) 434-6128|http://facebook.com/|||es
+o120106586169095|LimitLess: Young Adult Ministry|39.7873|-121.5855||6970 Clark Rd|Paradise|CA|95969|(530) 327-8376
+o120514607619340|Landmark Missionary Baptist|39.2017|-121.0867|baptist|11962 McCourtney Rd|Grass Valley|CA|95949|(530) 205-9506|http://landmarkmissionarybaptistarizona.com
+o120777347026370|Calvary Chapel of Oroville|39.5128|-121.5326|nondenom|3723 Ashley Ave|Oroville|CA|95966|(530) 533-1535|http://ccoroville.com/
+o124299486870503|Sierra Pines United Methodist Church|39.0479|-121.0779|methodist|22559 W Hacienda Dr|Grass Valley|CA|95949|(530) 268-6907|http://sierrapinesumc.org/
+o124373485456344|The Bridge Church|39.1467|-121.5994||1104 J St|Marysville|CA|95901|(530) 674-0400|https://www.bridge530.com/
+o124596303053313|New Life Community Church of Chico|39.7249|-121.8396|nondenom|418 W 7th St|Chico|CA|95928|(530) 321-3631|http://www.nlccchico.org/
+o126911247832259|Compass Community Church|39.0440|-121.0812|nondenom|22924 W Hacienda Dr|Grass Valley|CA|95949|(530) 268-0309|http://www.compassgv.com/
+o12759094632807|We Care Ministries|39.7487|-121.8986||3208 CA-32|Chico|CA|95973|(731) 587-6257|http://www.wecareministries.co/
+o130163447787746|New Life Church|39.5137|-121.5865||965 Grand Ave|Oroville|CA|95965|(530) 534-6816|http://newlifeoroville.com/
+o130311768510656|New Life Apostolic Church of Paradise|39.7706|-121.6111|pentecostal|1007 Bille Rd|Paradise|CA|95969|(530) 815-5468
+o132585597097517|Foothills Christian Center|39.3715|-121.2074||10386 Old Dobbins Rd|Dobbins|CA|95935|(530) 692-1493|https://www.youtube.com/@foothills.dobbins5295/featured
+o132592895281922|First United Methodist Church of Yuba City|39.1422|-121.6727|methodist|3101 Colusa Hwy|Yuba City|CA|95993|(530) 673-5858|http://www.fumcyubacity.com/
+o133757790117776|Bayside Community Church|39.0139|-121.4309|nondenom|503 McDevitt Dr|Wheatland|CA|95692|(530) 633-4440|http://www.baysideplumaslake.org
+o135595680624257|Word-A-Live Family Church|39.1965|-121.1777||10528 Spenceville Rd|Penn Valley|CA|95946|(530) 432-9155|http://www.word-a-live.org/
+o136010627370742|Grass Valley Seventh-day Adventist Church|39.2000|-121.0378|adventist|12889 Osborne Hill Rd|Grass Valley|CA|95945|(530) 477-5017|http://www.gvadventist.com/
+o137010243693309|Yuba City Apostolic Church|39.0814|-121.6387|pentecostal|1461 Walnut Ave|Yuba City|CA|95993|(530) 701-1217|http://www.ycapostolic.com/
+o138068593396276|Abundant Life Community Church|39.2301|-121.0716|nondenom|10795 Alta St|Grass Valley|CA|95945|(530) 273-1139|http://alcconline.org/
+o139575153722891|Kingdom Community Church|39.5139|-121.5577|nondenom|1235 Lincoln St|Oroville|CA|95965|(530) 282-4987|https://thekcc.life/
+o140108941579962|Truth Worship Center UPCI|39.2411|-121.0565|pentecostal|1784 Ridge Rd|Grass Valley|CA|95945|(530) 845-8902|http://www.youtube.com/@TruthWorshipCenter
+o144004608505078|Living Hope Fellowship|39.7602|-121.8578||355 Panama Ave|Chico|CA|95973|(530) 342-8642|http://www.livinghopechico.com/
+o144630205780642|Victory Outreach Twin Cities|39.1383|-121.5897||301 E St|Marysville|CA|95901
+o145446223886935|Whispering Pines Church|39.2105|-121.0764||680 Brighton St|Grass Valley|CA|95945|(530) 273-1722|http://www.wpcog.com
+o145735439103708|Christian Faith Center|39.4325|-121.5465||7695 Melvina Ave|Palermo|CA|95968|(530) 532-1215|https://www.cfcpalermo.church/
+o149375134537659|Brownsville Seventh-Day Adventist Church|39.4736|-121.2701|adventist|9148 Nero Rd|Brownsville|CA|95919|(530) 675-2362|http://Brownsvilleca.adventistchurch.org/
+o149450557245453|Evangelical Free Church|39.5054|-121.5152||3785 Olive Hwy|Oroville|CA|95966|(530) 533-6866|http://www.evfreeoroville.com/
+o150163420489410|Feather River Church of Nature|39.4965|-121.5818||703 Oro Dam Blvd W #314|Oroville|CA|95965|(530) 712-3502|https://thor-the-lion-king-odin-sons.link/
+o150226832123777|Oroville Christian Church|39.5200|-121.5914||1154 Plumas Ave|Oroville|CA|95965|(530) 532-9231|http://www.oroville.com
+o150786425877397|Calvery Chapel Oroville|39.5077|-121.5553||2059 W Lincoln St|Oroville|CA|95966|(530) 533-7666
+o151176940142063|The Rivers Church|39.1429|-121.5961||808 8th St|Marysville|CA|95901|(530) 673-9366|http://www.therivers.org/
+o153628167192612|First Assembly of God|39.7599|-121.6131|pentecostal|955 Elliott Rd|Paradise|CA|95969|(530) 877-2556
+o153936487982915|Lifebridge Church|39.1245|-121.5555||5892 Grove Ave|Marysville|CA|95901|(530) 565-0045|https://giv.li/lw1bz7
+o154611980582306|Gray Avenue Christian Church|39.1529|-121.6302||1524 Gray Ave|Yuba City|CA|95991|(530) 674-5084|http://grayavecc.org/
+o154895064931862|United Pentecostal Church|39.1659|-121.6341|pentecostal|2649 E Onstott Rd|Yuba City|CA|95991|(530) 674-0833|https://www.yubacityupc.com/
+o155434935025925|Calvary Chapel Yuba City|39.1008|-121.6190|nondenom|613 Bogue Rd|Yuba City|CA|95991|(530) 674-5296|http://www.ccyubacity.com/
+o15560364309673|Victory Alliance Church|39.1262|-121.5565||1584 Hammonton Smartsville Rd|Marysville|CA|95901
+o156033264902245|Twin Cities church of Christ|39.1420|-121.6773|churchofchrist|1033 Royo Ranchero Dr|Yuba City|CA|95993|(530) 673-5443|http://www.twincitieschurchofchrist.com
+o156399127497034|Church of the Nazarene|39.4750|-121.5431|nazarene|2238 Monte Vista Ave|Oroville|CA|95966|(530) 533-7464|http://www.oronaz.org/
+o158664284052710|Matthew's Cafe Community Church|39.7464|-121.8410|nondenom|1600 Mangrove Ave Ste 175|Chico|CA|95926|(530) 894-9095|https://matthewscafe.blogspot.com
+o160176884337850|St. Mary of Egypt Parish/The Society of Jesus Christ Orthodox Church|39.7563|-121.8207|orthodox|1390 Arlington Dr|Chico|CA|95926||http://societatealuiisuscristos.weebly.com/
+o16260202816471|Good Seed Church COGIC|39.1381|-121.6542|pentecostal|1895 Lassen Blvd|Yuba City|CA|95993|(530) 300-5315
+o165305660085719|Bethel Church|39.1776|-121.0556||13010 State Highway 49|Grass Valley|CA|95949|(530) 273-8475|http://www.bethelchurchnc.org/
+o166163509129948|East Avenue Community Church Of The Nazarene|39.7621|-121.8310|nazarene|1184 East Ave|Chico|CA|95926|(530) 342-1806|https://www.facebook.com/eastavechurch/
+o166360531458378|Bethlehem Lutheran Church Auburn|39.0006|-121.0109|lutheran|1279 High St|Auburn|CA|95603|(530) 885-4515|http://www.bethlehemlutheranauburn.org
+o166756337239108|Chico Community Church|39.7481|-121.8287|nondenom|1190 E 1st Ave|Chico|CA|95926|(530) 433-9006|https://chicocommunity.church/
+o168348540431261|Redeemer Evangelical Lutheran Church|39.7470|-121.8205|lutheran|750 Moss Ave|Chico|CA|95926|(530) 342-6085|https://www.redeemerchico.org/New_Website/
+o171056883146917|Joshua House Men's Center|39.1574|-121.4679||4004 Hammonton Smartville Rd|Marysville|CA|95901|(530) 742-7771|https://www.joshuahousemenscenter.org/donate-now
+o174113741504853|Grace Lutheran Church|39.2385|-121.0582|lutheran|1979 Ridge Rd|Grass Valley|CA|95945|(530) 273-7043|http://www.gracelutherangv.org/
+o177028770029287|Cornerstone Church Of Yuba City|39.1488|-121.6264||700 Washington Ave|Yuba City|CA|95991|(530) 674-3087|https://cornerstoneyc.churchcenter.com
+o177368844274616|Second Baptist Church|39.7327|-121.8165|baptist|1053 Ohio St|Chico|CA|95928|(530) 345-4764|http://www.secondbaptistchico.com
+o177964285352698|Yuba Sutter Hmong Church|39.1329|-121.6176||627 B St|Yuba City|CA|95991|(530) 751-1291|http://cmalliance.org
+o180610495987385|Sutter Community Church|39.1700|-121.7538|nondenom|2900 Acacia Ave|Sutter|CA|95982|(530) 755-0408|http://myscc.net/
+o180718068726745|Branch Ministries|39.1224|-121.5209|pentecostal|5781 Griffith Ave|Marysville|CA|95901|(530) 742-7289|http://www.pcg.org/
+o184215321110387|Grace Baptist Church|39.0986|-121.6428|baptist|1980 S Walton Ave|Yuba City|CA|95993|(530) 673-6847|http://www.discoverlegacy.org/
+o186168704001148|Rhema Word of Faith Empowerment Ministries|39.7263|-121.8262||574 E 12th St|Chico|CA|95928|(800) 779-2245|http://rhemawordoffaith.org/
+o188903398963466|The Millennium Christian Center|39.1440|-121.5902||800 D St|Marysville|CA|95901|(530) 329-5222|http://www.tmccsac.org/contact-us
+o190309706782969|Durham Community-United Methodist Church|39.6462|-121.8021|methodist|2404 Durham-Dayton Hwy|Durham|CA|95938|(530) 342-2287|http://www.methodistchurchdurham.com/
+o19087435433185|Victory Chapel Chico|39.7464|-121.8412|pentecostal|1600 Mangrove Ave Ste 115|Chico|CA|95926||http://www.victorychapelchico.com
+o191913685721851|Marysville Church of the Nazarene|39.1535|-121.5769|nazarene|506 E 16th St|Marysville|CA|95901|(530) 742-4571|http://mcotn.com/
+o192389580841584|Calvary Christian Fellowship|39.4942|-121.5433||3855 Fallbrook Ave|Oroville|CA|95966|(530) 533-3750|http://CalvaryChristianOroville.org/
+o192942038844308|Placer Hills Community Church|39.0044|-121.0175|nondenom|17250 Placer Hills Rd|Meadow Vista|CA|95722|(530) 878-0671
+o195200014515972|Trinity Presbyterian Church|39.5033|-121.5329|presbyterian|2350 Foothill Blvd|Oroville|CA|95966|(530) 534-0354|http://www.trinityoroville.org/
+o19607865073075|First Baptist Church|39.5130|-121.5473|baptist|2661 Yard St|Oroville|CA|95966|(530) 533-6197|http://www.fbcoroville.org/
+o196895061218605|Bible Baptist Church|39.1290|-121.5136|baptist|2787 N Beale Rd|Marysville|CA|95901|(530) 742-2495|https://bbc4me.org/
+o197859949748199|St James of Jerusalem Episcopal Church|39.1323|-121.6720|episcopal|556 N George Washington Blvd|Yuba City|CA|95993|(530) 673-1790|http://www.stjamesyubacity.com/
+o199764460436576|Dobbins Seventh-day Adventist Church|39.3812|-121.2165|adventist|10034 Marysville Rd|Dobbins|CA|95935|(530) 692-1727|http://dobbins22.adventistchurchconnect.org/
+o202466626512953|Faith Baptist Church|39.0107|-121.4228|baptist|414 Front St|Wheatland|CA|95692|(530) 641-9000|https://www.fbcbakersfield.com
+o203172097187696|Ananda Church Of Self-realization|39.3666|-121.0539||14618 Tyler Foote Rd|Nevada City|CA|95959|(530) 478-7560|https://www.ananda.org
+o203635667260249|Gospel Christian Center|39.1287|-121.5245||2479 N Beale Rd|Marysville|CA|95901|(530) 743-2223|http://gospelchristian.wix.com/outreach
+o203720958987891|Iglesia Bethel|39.7399|-121.8640||932 W 8th Ave D|Chico|CA|95926|(707) 319-4038||||es
+o204652797177618|PBFC Ministries|39.4392|-121.5380||2570 N Villa Ave|Palermo|CA|95968|(530) 533-2975|http://PBFC.updates.church/
+o205565149167689|Victory Chapel Live Oak|39.2850|-121.6621||10615 Live Oak Blvd|Live Oak|CA|95953|(530) 695-0610|http://www.sermonsofvictory.com
+o206568327125470|New Covenant Baptist Church|39.2114|-121.0632|baptist|140 Park Ave|Grass Valley|CA|95945|(530) 274-8516|http://newcovenantbaptistchurch.org/
+o207420545114753|Holy Trinity Church|39.7461|-121.8399||1505 Arbutus Ave|Chico|CA|95926||http://holytrinityladera.org
+o20834844881809|One Cross One Motorcycle Ministry|39.5138|-121.5530||2175 Bird St|Oroville|CA|95965
+o20991058093156|St. Therese Chapel|39.7471|-121.8463|catholic|1749 Spruce Ave|Chico|CA|95926|(530) 332-8180
+o213209232471642|Paradise Seventh-day Adventist Church|39.7546|-121.6157|adventist|5720 Academy Dr|Paradise|CA|95969|(530) 877-4454|http://paradiseadventist.org/
+o213594642906454|Faith Lutheran Church|39.7415|-121.8368|lutheran|667 E 1st Ave|Chico|CA|95926|(530) 895-3754|http://www.chicofaithlutheran.org/
+o218950559323010|Gateway Calvary Chapel|39.1429|-121.5959|nondenom|808 8th St|Marysville|CA|95901|(530) 742-2465|http://gatewaycalvary.com/
+o221127369794806|The Salvation Army Church|39.2293|-121.0710|salvation|10725 Alta St|Grass Valley|CA|95945|(530) 274-3500|https://grassvalley.salvationarmy.org/
+o221496199757120|Riverside Redemption Church|39.1231|-121.5866||5828 Riverside Dr|Olivehurst|CA|95961|(530) 742-4673
+o223733078061044|Mountain Chapel Assembly of God|39.6297|-121.3792|pentecostal|66 Rockerfeller Rd|Berry Creek|CA|95916|(530) 589-0121|http://www.ag.org/
+o224556936429171|First Missionary Baptist Church|39.1524|-121.6677|baptist|1724 Hooper Rd|Yuba City|CA|95993|(530) 674-5394|https://fmbc4christ.org
+o224759928733638|Chico First Baptist Church|39.7410|-121.8329|baptist|850 Palmetto Ave|Chico|CA|95926|(530) 343-3446|http://firstbaptistchurchofchico.placeweb.site/
+o226327049500595|Christian Life Church|39.3609|-121.6783||1526 Humble Ave|Gridley|CA|95948|(530) 846-2358
+o226524615076282|Iglesia Adventista|39.1630|-121.5700|adventist|2405 Hall St|Marysville|CA|95901|||||es
+o226803944171306|Palermo Baptist Church|39.4343|-121.5457|baptist|2290 Kenilworth Ave|Palermo|CA|95968|(530) 533-8197|https://www.sbc.net/
+o227124909901737|Calvary Concow|39.7164|-121.5199||101 Gilson Ct|Oroville|CA|95965
+o227492989432593|Craig Memorial Congregational Church|39.7629|-121.6227|ucc|5872 Oliver Rd|Paradise|CA|95969|(530) 519-3113|http://craigchurch.com/
+o228429628708865|Loma Rica Community Church|39.3069|-121.4278|nondenom|11234 Loma Rica Rd|Marysville|CA|95901|(530) 743-5435|http://www.lrcconline.org/
+o228693254976063|Olivehurst Seventh-day Adventist Church|39.0840|-121.5514|adventist|1767 14th St|Olivehurst|CA|95961|(530) 742-7855|https://olivehurstca.adventistchurch.org/
+o229058222934906|New Creation Fellowship on the Ridge|39.7577|-121.6077||5921 Clark Rd|Paradise|CA|95969|(530) 327-4516
+o22905839019349|Mid Valley Baptist Church|39.6519|-121.8093|baptist|2584 Durham Dayton Hwy|Durham|CA|95938|(530) 345-2141|http://www.churchserve.com/host/ca/mid_valley_baptist
+o229150876619152|Cohasset Neighborhood Church|39.9336|-121.7279||10153 Cohasset Rd|Chico|CA|95973|(530) 342-9369|http://www.ncchico.org
+o229407070137387|Firm Family Church|39.7578|-121.8479||2201 Pillsbury Rd Ste 150|Chico|CA|95926||https://firmfamilychurch.org
+o230690337014960|Oroville Hmong Seventh-day Adventist Church|39.4860|-121.5344|adventist|3161 Oroville-Bangor Hwy|Oroville|CA|95966|(530) 552-1131
+o23121831989496|The Father's House Church|39.4956|-121.5415||2833 Fort Wayne St|Oroville|CA|95966|(530) 534-4140|http://www.changeoroville.org
+o231311934615521|First Baptist Church|39.2759|-121.6596|baptist|2480 Pennington Rd|Live Oak|CA|95953|(530) 695-2894|https://www.fbcliveoakca.org/
+o234039669247535|New Hope Missionary Baptist Church|39.4776|-121.5482|baptist|5640 Lincoln Blvd|Oroville|CA|95966|(530) 712-7394|http://www.newhopembc.org
+o236614282145838|The Fathers House|39.2850|-121.6631||10720 Live Oak Blvd|Live Oak|CA|95953|(530) 695-1864|https://linktr.ee/TFHLO
+o237294054679990|Church of God Marysville CA|39.1248|-121.5554|pentecostal|5892 Grove Ave|Marysville|CA|95901
+o237707290864517|Hallwood Community Church of the Nazarene|39.2046|-121.5166|nazarene|2825 CA-20|Marysville|CA|95901|(530) 743-7961|http://www.hallwoodchurch.org/
+o237834724195118|Chico Asian Bible Church|39.7482|-121.8866|nondenom|2775 Nord Ave|Chico|CA|95973|(530) 588-0812|https://cachicoabc.org/
+o23856550367074|Faith Lighthouse Church|39.4666|-121.2802||8855 La Porte Rd|Brownsville|CA|95919|(530) 675-2199
+o239329679090372|Iglesia Templo De Alabanza Yuba City|39.1364|-121.6223||725 Orange St|Yuba City|CA|95991|(530) 301-6705||||es
+o239376771561479|The Table Church|39.5210|-121.5733||2050 4th St|Oroville|CA|95965|(530) 871-9985|http://www.TheTableChurch.net/
+o239642861783448|Beale AFB Chapel|39.1072|-121.3362||15001 Camp Beale Hwy|Beale AFB|CA|95903|(530) 634-4701|https://www.beale.af.mil/Library/Fact-Sheets/Display/Article/279978/chapel-activities
+o239729741471|Praise Chapel Plumas Lake|39.0510|-121.5572||1662 Broadway Rd|Olivehurst|CA|95961|(916) 241-3778|https://www.praisechapelys.com/
+o239905052169546|Chico Korean Church|39.7462|-121.8397||1505 Arbutus Ave|Chico|CA|95926|(510) 557-3622||||ko
+o240872277625930|Truth Tabernacle Church UPCI|39.1047|-121.5514|pentecostal|5206 Tulip Rd|Marysville|CA|95901|(530) 742-7761|http://www.upci.org
+o241199131326365|Calvary Christian Center|39.0965|-121.5451||4902 Powerline Rd|Olivehurst|CA|95961|(530) 763-2756|http://www.calvarychristian.com
+o241340184102109|Adventure Church|39.1375|-121.6383||876 W Onstott Frontage Rd|Yuba City|CA|95993|(530) 822-9216|http://www.acyc.family/
+o24481134639485|Cornerstone Ministries Church of God in Chico|39.7355|-121.8596|pentecostal|1294 N Cedar St|Chico|CA|95926|(530) 391-0898|https://www.churchofgod.org/
+o246332217234867|Three Rivers Church|39.0841|-121.5513||1767 14th St|Olivehurst|CA|95961|(530) 633-4440|http://www.threerivers.cc
+o247197748750672|Truth Church|39.7122|-121.7901||3870 Morrow Ln|Chico|CA|95928|(530) 893-5768|http://www.truth-church.org/
+o248078716382350|Faith Temple Church of God In Christ|39.7294|-121.8223|pentecostal|1335 Davis St|Chico|CA|95928|(530) 809-0780|https://faith-temple-church-of-god-in-christ-ca.hub.biz/
+o248547951744443|Grace Episcopal Church|39.0091|-121.4260|episcopal|610 3rd St|Wheatland|CA|95692|(530) 483-7050|http://gracewheatland.org/
+o250047180204186|Calvary Christian Center|39.1411|-121.6647||2620 Colusa Hwy|Yuba City|CA|95993|(530) 673-6035|http://www.cccyc.net/
+o250411993321961|Valley View Gospel Assembly|39.1584|-121.7469||2106 Pepper St|Sutter|CA|95982|(530) 755-2342
+o251346447905492|Calvary Chapel of the Foothills|39.2901|-121.3871|nondenom|6349 Marysville Rd|Browns Valley|CA|95918|(530) 743-6428|https://www.calvaryfoothills.com/
+o255204231620053|Life of Christ,Olivehurst|39.0940|-121.5536||1699 8th Ave|Olivehurst|CA|95961|(530) 415-6652
+o256648665270215|Gold Country Calvary Chapel|39.1756|-121.0469|nondenom|13026 La Barr Mdws Rd|Grass Valley|CA|95949|(530) 274-2108|http://www.goldcountrycalvary.com/
+o258507099688863|Northstate Community Church|39.7282|-121.8359|nondenom|601 Wall St|Chico|CA|95928||http://Northstate.church/
+o259647672195092|Taylor Memorial CME Church|39.4986|-121.5496||1957 B St|Oroville|CA|95966|(530) 828-9759
+o262771103728832|Jordan Crossing Ministries|39.5115|-121.5553||1567 Huntoon St|Oroville|CA|95965|(530) 712-9315|http://www.jordancrossingministries.us/
+o263145178149438|Iglesia Fuente de Vida Eterna|39.2855|-121.6625||10725 CA-99|Live Oak|CA|95953|(530) 933-5114|https://www.youtube.com/channel/UCMXE1uN7YSd0nITGI-SWYbg|||es
+o263243557881812|Sonrise Christian Center|39.7466|-121.8934||2910 CA-32 #200|Chico|CA|95973|(530) 680-3874|https://sonrisechico.com/
+o263268177356398|Clean Slate Community Church|39.4344|-121.5859|nondenom|1223 Palermo Rd|Oroville|CA|95965|(530) 321-7686|http://www.cleanslateoroville.org/
+o264063272540508|St. Andrew Presbyterian Church|39.1266|-121.6383|presbyterian|1390 Franklin Rd|Yuba City|CA|95993|(530) 673-7353|http://www.standrewpcusa.org/
+o266536407068864|New Beginnings Wesleyan Church|39.1421|-121.5880|methodist|616 C St|Marysville|CA|95901|(530) 923-2261|http://www.ournbwc.com/
+o267206133972289|Church of Christ-Peach Tree Lane|39.1520|-121.6365|churchofchrist|1321 Peach Tree Ln|Yuba City|CA|95993|(530) 674-5870|http://www.peachtreecofc.com
+o267468597201206|Landmark Missionary Baptist Church|39.2822|-121.6598|baptist|10421 Larkin Rd|Live Oak|CA|95953|(530) 695-5622|http://www.lmbcliveoak.com
+o267821057355315|Chico Adventist Church|39.7549|-121.8043|adventist|1877 Hooker Oak Ave|Chico|CA|95926|(530) 342-7777|http://www.chicoadventist.org/
+o270426092495445|Mount Olivet Baptist Church|39.0772|-121.5324|baptist|2284 McGowan Pkwy|Olivehurst|CA|95961|(530) 749-2834|http://www.mountolivetbaptist.com/
+o27237289346678|Open Door Church|39.5143|-121.5483||2555 Baldwin Ave|Oroville|CA|95966|(530) 534-3806|http://opendoorchurchoroville.com/
+o278455859857485|Iglesia Pentecostal Una Luz De Esperanza|39.1186|-121.6243|pentecostal|875 A Richland Rd|Yuba City|CA|95991|(530) 204-3264|https://www.youtube.com/channel/UCPBLluwaS156SsEtDci9vJA|||es
+o27852865130090|Calvary Chapel of Paradise|39.8302|-121.5947|nondenom|14388 Dogtown Rd|Magalia|CA|95954|(530) 873-3114|http://www.calvaryparadise.org
+o279330093231271|Hope Point Nazarene Church|39.1338|-121.6731|nazarene|600 N George Washington Blvd|Yuba City|CA|95993|(530) 671-1130|http://hopepointnaz.org/
+o280781147465166|Promise Church|39.7567|-121.7909||175 Chico Canyon Road|Chico|CA|95928|(530) 433-9530|http://www.promisechurchchico.com/
+o281032476187244|Calvary Chapel Olivehurst|39.0764|-121.5396|nondenom|4240 Dan Ave|Olivehurst|CA|95961|(530) 237-4257|https://www.olivehurst.church/
+o29377173689530|Magalia Upper Ridge Seventh-Day Adventist Church|39.8612|-121.6062|adventist|15204 Skyway|Magalia|CA|95954|(530) 873-0687|http://www.ursdachurch.com/
+o30601128266732|House of Prayer Church|39.1217|-121.6143||467 Garden Hwy|Yuba City|CA|95991|(916) 256-9031
+o30745678305903|Hope Christian Church|39.7456|-121.6376||311 Circlewood Dr|Paradise|CA|95969|(530) 877-7378|http://www.hopechurchparadise.com/
+o31156370083264|Loma Rica Baptist Church|39.2919|-121.4411|baptist|11449 Hill Rd|Marysville|CA|95901|(530) 743-9013|https://www.lrbaptistchurch.com/
+o33296052851998|Calvary Bible Church|39.2060|-121.0407|nondenom|11481 Colfax Hwy|Grass Valley|CA|95945|(530) 273-1343|http://gvcbc.org/
+o33331954954232|Paradise Evangelical Free Church|39.7295|-121.5753||5095 Pentz Rd|Paradise|CA|95969|(530) 877-4241|http://www.paradiseefc.org/
+o39940540950072|Simple Truth Church Grass Valley|39.0506|-121.0663||22600 Kingston Ln|Grass Valley|CA|95949|(530) 277-9873|http://www.simpletruthlive.com/
+o40591219729983|Penn Valley Seventh-Day Adventist Church|39.1977|-121.1813|adventist|17645 Penn Valley Dr|Penn Valley|CA|95946|(530) 432-2479|http://www.adventist.org
+o40931298211176|Victory Outreach Church|39.1403|-121.5979||523 J St|Marysville|CA|95901|(530) 755-4040|https://www.votwincities.org/
+o41919423707260|New Home Missionary Baptist Church|39.4899|-121.5310|baptist|4380 Lower Wyandotte Rd|Oroville|CA|95966|(530) 534-6518|https://www.yellowpages.com/oroville.../new-home-missionary-baptist-church...
+o43869076512928|Iglesia De Cristo Mies|39.3610|-121.7006||1336 Laurel St|Gridley|CA|95948|(530) 846-4208|https://iglesia-de-cristo-mies.hub.biz|||es
+o4419909296708|Penn Valley Community Church|39.2527|-121.1928|nondenom|14685 Pleasant Valley Rd|Penn Valley|CA|95946|(530) 432-1161|https://www.pennvalleychurch.org
+o46583078047724|The Bride Church|39.1519|-121.6367||1321 Peach Tree Ln|Yuba City|CA|95993|(530) 751-0505|http://www.thebridechurch.org/
+o46649893863726|New Life Assembly|39.1203|-121.5754||5736 Arboga Rd|Olivehurst|CA|95961|(530) 743-7865|http://www.nlcyc.com/
+o47755491581074|Grass Valley United Methodist|39.2168|-121.0654|methodist|236 S Church St|Grass Valley|CA|95945|(530) 272-1946|http://www.gv-umc.org/
+o4883021225509|Crossroads Community Church|39.1338|-121.6137|nondenom|445 B St|Yuba City|CA|95991|(530) 751-9168|http://crossroadsyubacity.org/
+o5004210582022|River Valley Church|39.1522|-121.6625||1764 Tierra Buena Rd|Yuba City|CA|95993|(530) 844-1771|http://rivervalleyyc.org/
+o50309996648892|Berry Creek Community Church|39.6327|-121.3848|nondenom|1461 Bald Rock Rd|Berry Creek|CA|95916|(530) 589-1467
+o50325972104714|Family Life Church|39.7928|-121.8914||13495 Garner Ln|Chico|CA|95973|(530) 894-1313|http://flc.faithweb.com
+o50800311081866|Challenge Community Church|39.4857|-121.2259|nondenom|10080 La Porte Rd|Challenge|CA|95925|(530) 675-2982|http://www.challengecommunitychurch.org
+o51331594124373|Emmanuel Faith Tabernacle|39.1067|-121.5802||5286 Feather River Blvd|Olivehurst|CA|95961|(530) 743-8555|http://www.eftonline.com
+o53457573401601|Sutter United Methodist Church|39.1570|-121.7533|methodist|7751 S Butte Rd|Sutter|CA|95982|(530) 755-0150|https://www.cnumc.org/churchdetail/171247
+o5348992469273|Unity In The Gold Country Spiritual Center|39.2226|-121.0333||180 Cambridge Ct|Grass Valley|CA|95945|(530) 274-2463|http://www.unitygold.us
+o55222780125685|Faith Lutheran Church|39.0003|-121.0236|lutheran|1115 Combie Rd|Meadow Vista|CA|95722|(530) 878-1870|http://www.faithmv.net/
+o61338911033887|North San Juan United Methodist Church|39.3716|-121.1055|methodist|10121 Flume St|North San Juan|CA|95960|(916) 500-8361
+o62115093057550|Trinity Anglican Church|39.1465|-121.5987|episcopal|929 11th St|Marysville|CA|95901|(530) 763-2509|http://www.trinitychurch-acna.org/
+o623008381952|Christ International Fellowship|39.7482|-121.8865||2775 Nord Ave|Chico|CA|95973||http://cifchico.org/
+o63397162777351|Iglesia Templo Betania|39.6424|-121.8010|pentecostal|2369 Faber St|Durham|CA|95938|(530) 883-3110||||es
+o64919411312458|Pursuit Christian Church|39.5048|-121.5318||2295 Foothill Blvd|Oroville|CA|95966|(530) 533-4786|https://checkout.square.site/merchant/DSCT0EF7HKJ5F/checkout/RGRGHOXDXQVYUCMIURZGHK55
+o66608582566149|Linda Church of Christ|39.1172|-121.5620|churchofchrist|1470 Sartori Ave|Marysville|CA|95901|(530) 742-7411|http://www.lindachurchofchrist.com/
+o67731586583313|Oroville Hmong Alliance Church|39.4942|-121.4890||395 Oakvale Ave|Oroville|CA|95966|(530) 532-1979|https://oroville-hmong-alliance-church.hub.biz/
+o6881871848017|Simple Truth Church North Point|39.2323|-121.0358||455 Sutton Way|Grass Valley|CA|95945|(530) 802-1665|http://www.simpletruthnorthpoint.com/
+o69957976053427|Calvary Evangelical Lutheran Church|39.4972|-121.5204|lutheran|10 Concordia Ln|Oroville|CA|95966|(530) 533-5017|http://www.calvarylutheranoroville.org/
+o71881412665791|Skyway Assembly of God|39.7861|-121.5948|pentecostal|6500 Clark Rd|Paradise|CA|95969|(530) 877-8420|http://ag.org
+o73370368656152|Foothill Community Free Methodist|39.4993|-121.5300|methodist|2475 Foothill Blvd|Oroville|CA|95966|(530) 533-0912|http://www.foothillchurchoroville.org/
+o73489682545303|Church of Christ Olivehurst|39.1053|-121.5538|churchofchrist|5212 Chestnut Rd|Olivehurst|CA|95961|(530) 632-0349
+o7361971919|Marysville, CA FUMC|39.1434|-121.5897||730 D St|Marysville|CA|95901|(530) 743-3007
+o74247560146225|Mountain Joy Bible Fellowship|39.8751|-121.6811|nondenom|15522 Nopel Ave|Forest Ranch|CA|95942|(530) 566-1099|http://www.mountainjoybible.com
+o77141475176053|Agape Restoration Ministries|39.1632|-121.5700||2405 Hall St|Marysville|CA|95901|(530) 930-4958|https://www.arministries.org/
+o79197399078142|Peace Lutheran Church ELCA|39.2227|-121.0702|lutheran|828 W Main St|Grass Valley|CA|95945|(530) 273-9631|http://www.peacelutherangv.org/
+o81195955008321|Grace Bible Church of Cedar Ridge|39.1993|-121.0214|nondenom|11412 Brunswick Dr|Grass Valley|CA|95945|(530) 273-7857|https://gracebiblecr.org/
+o8148052341242|Victory Missionary Baptist Church|39.1204|-121.6166|baptist|539 Garden Hwy E|Yuba City|CA|95991||https://www.facebook.com/profile.php
+o81867698721285|Calvary Baptist Church, CA|39.5025|-121.5317|baptist|2377 Foothill Blvd|Oroville|CA|95966|(530) 533-7320|http://www.CalvaryBaptistOroville.com/
+o82482132097928|Community Adventist Church|39.1176|-121.6396|adventist|1460 Richland Rd|Yuba City|CA|95993|(530) 673-3754|https://linktr.ee/CommunityAdventistChurch
+o85694843136313|Ridge Presbyterian Church - Office|39.7559|-121.8429|presbyterian|562 Manzanita Ave Ste 3|Chico|CA|95926|(530) 872-8270|https://www.ridgepresbyterian.org
+o85746739348699|Olive Hill Missionary Baptist Church|39.5038|-121.5381|baptist|200 Executive Pkwy|Oroville|CA|95966|(530) 403-0267|http://olivehillmbc.com/
+o8677892287694|Iglesia Nueva Vida de Colusa|39.1276|-121.6450||1641 Franklin Rd|Yuba City|CA|95993|(530) 315-0959||||es
+o90492775141912|Ridge Presbyterian Church|39.7525|-121.6082|presbyterian|615 Pearson Rd|Paradise|CA|95969|(530) 872-8270|http://www.rpcparadise.org
+o91597017136867|Lighthouse Tabernacle Pentecostal|39.3671|-121.6987|pentecostal|920 Ohio St|Gridley|CA|95948|(530) 846-4885|http://www.lighthousetabernacle.com
+o91990906570208|Bible Believers Baptist Church|39.2322|-121.1139|baptist|13005 Rough and Ready Hwy|Rough and Ready|CA|95975|(530) 272-6210
+o92910365119581|Punjabi Christian Center Assemblies of God|39.1459|-121.6676|pentecostal|1302 Hooper Rd|Yuba City|CA|95993|(530) 300-4380
+o93036496585707|Yuba City Christian Punjabi Church|39.0985|-121.6428||1980 S Walton Ave|Yuba City|CA|95993|(530) 713-1152
+o95151771366795|Bethel AME Church|39.7323|-121.8251|methodist|821 Linden St|Chico|CA|95928|(530) 345-3077|http://www.Bethelamechico.org/
+o95791808347046|Elevation Church - Forbestown, CA|39.5165|-121.2745|pentecostal|19082 New York Flat Rd|Forbestown|CA|95941|(530) 675-2824
+o96365046102060|Grace United Methodist Church|39.0741|-121.6434|methodist|3600 S Walton Ave|Yuba City|CA|95993|(530) 673-7832|http://www.mygracefamily.org/
+o97880457215420|First United Methodist Church of Oroville|39.5158|-121.5331|methodist|45 Acacia Ave|Oroville|CA|95966|(530) 534-9455|http://www.1stunitedmethodist.org/
+o97994987845623|Aguilas CFC Yuba City|39.1110|-121.6169||1100 Garden Hwy Ste 400|Yuba City|CA|95991|(530) 300-8062
+o99263904032134|Abide Church Chico|39.7349|-121.8218||1350 E 9th St #190|Chico|CA|95928|(530) 520-6435|http://www.abidechico.org/
+o99442875019403|Faith Tabernacle|39.1349|-121.6244||760 Spiva Ave|Yuba City|CA|95991|(530) 671-1655|http://www.faithtabernacleyc.org/
+r12243174|LIFE/CHURCH|39.7619|-121.8170|pentecostal|1492 East Avenue|Chico|CA|95926|(530) 893-9300|https://linktr.ee/lifechurchchico
+r19224114|First Christian Church (Disciples of Christ), Chico|39.7376|-121.8409|disciples|295 E Washington Ave|Chico|CA|95926|(530) 343-3727|http://www.fccchico.com/
+w1066018122|Forest Ranch Baptist Church|39.8867|-121.6654|baptist|4967 Schott Road|Chico|CA|95942|(530) 891-8079|https://www.forestranchbaptist.org/
 w1120607562|Saint Patrick Catholic Church|39.2135|-121.0683|catholic|235 Chapel Street|Grass Valley|CA|95945|(530) 273-2347|https://www.stpatrickgrassvalley.org/
-w1132267733|Twin Cities Church|39.2304|-121.0895|nondenom|11726 Rough and Ready Highway|Grass Valley|CA|||https://www.twincities.church|Su 09:00-10:30; Su 11:00-12:30
-w1174827525|Our Lady of Guadalupe Catholic Church|39.2713|-121.6612|catholic||Live Oak|CA
-w1198163260|First Baptist Church|39.3590|-121.6970|baptist|100 Vermont Street|Gridley|CA|95948||https://fbcgridley.org
-w132382272|Aldersgate United Methodist Church|39.7681|-121.8444|methodist||Chico|CA|||https://www.chicoaumc.org/
-w1351729802|City Light Church of Chico|39.7707|-121.8449||3015 Cohasset Road|Chico|CA|95973|(530) 343-1491
-w1365830191|Saint Joseph Catholic Church|39.1428|-121.5884|catholic|702 C Street|Marysville|CA|95901
+w1132267733|Twin Cities Church|39.2304|-121.0895|nondenom|11726 Rough and Ready Highway|Grass Valley|CA|95945|(530) 273-6425|https://www.twincities.church|Su 09:00-10:30; Su 11:00-12:30
+w1174827525|Our Lady of Guadalupe Catholic Church|39.2713|-121.6612|catholic|9660 Broadway|Live Oak|CA|95953|(530) 846-2140
+w1198163260|First Baptist Church|39.3590|-121.6970|baptist|100 Vermont Street|Gridley|CA|95948|(530) 846-3122|https://fbcgridley.org
+w132382272|Aldersgate United Methodist Church|39.7681|-121.8444|methodist|2869 Cohasset Rd|Chico|CA|95973|(530) 893-8640|https://www.chicoaumc.org/
+w1351729802|City Light Church of Chico|39.7707|-121.8449||3015 Cohasset Road|Chico|CA|95973|(530) 343-1491|http://www.citylightofchico.org/
+w1365830191|Saint Joseph Catholic Church|39.1428|-121.5884|catholic|702 C Street|Marysville|CA|95901|(530) 742-6461|http://www.stjoseph-marysville.org/
 w1365833182|Saint Isidore Catholic Church|39.1229|-121.6256|catholic|222 Clark Avenue|Yuba City|CA|95991|(530) 673-1573|http://www.stisidore-yubacity.org
-w1366283335|Grimes Community Church|39.0736|-121.8957|nondenom||Yuba City|CA|||http://www.grimeschurch.com/
-w1375991482|Wheatland Baptist Church|39.0103|-121.4293|baptist||Wheatland|CA
-w1376181171|Wheatland Harvest Church|39.0087|-121.4248|||Wheatland|CA
-w1376882042|Wheatland Christian Church|39.0123|-121.4211|||Wheatland|CA|||https://wheatlandcc.com/
-w1376890864|Saint Daniel Catholic Church|39.0120|-121.4205|catholic|214 Main Street|Wheatland|CA|95692|(916) 645-2102
-w1435782050|Faith Holiness Church|39.4299|-121.6045|pentecostal||Palermo|CA
+w1366283335|Grimes Community Church|39.0736|-121.8957|nondenom|350 Main St|Yuba City|CA|95950|(530) 437-2427|http://www.grimeschurch.com/
+w1375991482|Wheatland Baptist Church|39.0103|-121.4293|baptist|712 Olive St|Wheatland|CA|95692|(530) 633-4338|https://www.sbc.net/
+w1376181171|Wheatland Harvest Church|39.0087|-121.4248|pentecostal|602 4th St|Wheatland|CA|95692|(530) 633-2213|http://harvest-church.org/
+w1376882042|Wheatland Christian Church|39.0123|-121.4211||215 Main St|Wheatland|CA|95692|(530) 633-2711|https://wheatlandcc.com/
+w1376890864|Saint Daniel Catholic Church|39.0120|-121.4205|catholic|214 Main Street|Wheatland|CA|95692|(916) 645-2102|http://www.stjosephlincoln.com
+w1435782050|Faith Holiness Church|39.4299|-121.6045|pentecostal|3404 CA-70|Palermo|CA|95965|(530) 534-5559
 w1453013814|St. Silouan Orthodox Church|39.1397|-121.5988|orthodox|506 J Street|Marysville|CA|95901|(530) 763-3497|https://www.orthodoxyc.com/|Su 09:00
 w1476584798|Our Divine Savior Catholic Church|39.7661|-121.8578|catholic|566 East Lassen Avenue|Chico|CA|95973|(530) 343-4248|https://www.ourdivinesavior.org/
-w1496840491|Church of Glad Tidings|39.1907|-121.6328||1179 Eager Road|Live Oak|CA|95953
-w1543115718|Sacred Heart Catholic Church|39.3642|-121.7035|catholic|1560 Hazel Street|Gridley|CA|95948|(530) 846-2140
+w1496840491|Church of Glad Tidings|39.1907|-121.6328||1179 Eager Road|Live Oak|CA|95953|(530) 671-3160|https://qr.churchofgladtidings.com/p/gtlinks
+w1543115718|Sacred Heart Catholic Church|39.3642|-121.7035|catholic|1560 Hazel Street|Gridley|CA|95948|(530) 846-2140|https://www.scd.org/parish/sacred-heart-parish-gridley
 w1543118803|Sacred Heart Catholic Church|39.3716|-121.2109|catholic|10316 Old Dobbins Road|Dobbins|CA|95935|(530) 742-6461
 w1543933573|Saint Canice Catholic Church|39.2644|-121.0174|catholic|317 Washington Street|Nevada City|CA|95959|(530) 265-2049|http://www.stcanice.com/
 w1544672649|Saint John the Baptist Catholic Church|39.7261|-121.8428|catholic|435 Chestnut Street|Chico|CA|95928|(530) 343-8741|https://www.sjbchico.org/
 w1553490405|Evangelical Free Church of Chico|39.7435|-121.8226||1193 Filbert Avenue|Chico|CA|95926|(530) 343-6022|https://www.efcchico.org/|Su 10:00
-w184198433|Baptist Church|39.8162|-121.5908|baptist||Magalia|CA
-w252242463|Bethel African Methodist Episcopal Church|39.1409|-121.5852|methodist||Marysville|CA
+w184198433|Baptist Church|39.8162|-121.5908|baptist|14098 Skyway|Magalia|CA|95954|(530) 873-9448|https://www.youtube.com/channel/UCT3LxE_CkkUYnL1Gj1jyTdQ
+w252242463|Bethel African Methodist Episcopal Church|39.1409|-121.5852|methodist|115 5th St #5710|Marysville|CA|95901|(530) 742-3393|http://www.ame-church.com/
 w302144591|Saint Augustine of Canterbury|39.7284|-121.8419|episcopal|228 Salem Street|Chico|CA|95928|(530) 894-7409|https://www.staugustinechico.com/
-w460976026|Chico Friends Meeting of the Religious Society of Friends (Quakers)|39.7231|-121.8253|quaker||Chico|CA
-w47186674|Praise Chapel Christian Church|39.1381|-121.6128|||Yuba City|CA
+w460976026|Chico Friends Meeting of the Religious Society of Friends (Quakers)|39.7231|-121.8253|quaker|1601 Hemlock St|Chico|CA|95928|(530) 345-3753|http://www.chicofriendsmeetingquakers.com
+w47186674|Praise Chapel Christian Church|39.1381|-121.6128||398 Aylor Ave|Yuba City|CA|95991|(530) 870-0511|http://www.praisechapelyc.com/
 w474290894|Saint Thomas the Apostle Catholic Church|39.5113|-121.5617|catholic|1330 Bird Street|Oroville|CA|95965|(530) 533-0262|https://www.orovillecatholic.org/
-w474425441|First Congregational Church|39.5120|-121.5580|ucc||Oroville|CA|||https://www.fccoroville.org/
-w544413576|Neighborhood Church|39.7074|-121.7903|||Chico|CA
-w546499677|Bidwell Memorial Presbyterian Church|39.7305|-121.8428|presbyterian||Chico|CA|||https://www.bidwellpres.org/
+w474425441|First Congregational Church|39.5120|-121.5580|ucc|1715 Bird St|Oroville|CA|95965|(530) 533-2483|https://www.fccoroville.org/
+w544413576|Neighborhood Church|39.7074|-121.7903||2801 Notre Dame Blvd|Chico|CA|95928|(530) 343-6006|http://www.ncchico.org/
+w546499677|Bidwell Memorial Presbyterian Church|39.7305|-121.8428|presbyterian|208 W 1st St|Chico|CA|95928|(530) 343-1484|https://www.bidwellpres.org/
 w562893510|Saint Thomas More Catholic Church|39.7600|-121.6212|catholic|767 Elliott Road|Paradise|CA|95969|(530) 877-4501|https://stmparadise.org/
 w595179956|SS. Cyril and Methodius Orthodox Church|39.7697|-121.8432|orthodox|2956 Cohasset Road|Chico|CA|95973|(530) 230-8841|https://www.orthodoxchico.com/|Su 09:30; Th 07:00
-w645433343|Paradise Alliance Church|39.7730|-121.5964||6491 Clark Road|Paradise|CA|95969
-w674900673|Magalia Community Church|39.8080|-121.5787|nondenom|13700 Skyway Road|Magalia|CA|95954
-w735113453|Crossroads Church - North Campus|39.0436|-121.0954|nondenom|10050 Wolf Road|Grass Valley|CA|95949|(530) 268-2539||Su 08:30, 10:30; We 18:30
+w645433343|Paradise Alliance Church|39.7730|-121.5964||6491 Clark Road|Paradise|CA|95969|(530) 877-7069|http://www.paradisecma.org/
+w674900673|Magalia Community Church|39.8080|-121.5787|nondenom|13700 Skyway Road|Magalia|CA|95954|(530) 877-7963|https://themagaliachurch.org/
+w735113453|Crossroads Church - North Campus|39.0436|-121.0954|nondenom|10050 Wolf Road|Grass Valley|CA|95949|(530) 268-2539|http://www.crossroadslive.com/|Su 08:30, 10:30; We 18:30
 w775772931|Crossroads Church|39.0444|-121.0952|nondenom|10050 Wolf Road|Grass Valley|CA|95949
 w825731030|Saint Josephs Chapel|39.2147|-121.0678|catholic||Grass Valley|CA
 w826793595|Bethel Assembly of God Church|39.2144|-121.0631|pentecostal||Grass Valley|CA
-w84968563|Chico Church of Christ|39.7706|-121.8487|churchofchrist||Chico|CA|||https://chicocofc.org/
-w85308860|Calvary Church|39.7303|-121.8065|||Chico|CA
-w85631934|Chico Community Church of God|39.7605|-121.8345|pentecostal||Chico|CA
+w84968563|Chico Church of Christ|39.7706|-121.8487|churchofchrist|995 E Lassen Ave|Chico|CA|95973|(530) 893-8565|https://chicocofc.org/
+w85308860|Calvary Church|39.7303|-121.8065|nondenom|1888 Springfield Dr|Chico|CA|95928|(530) 894-1441|https://ccchico.com/
+w85631934|Chico Community Church of God|39.7605|-121.8345|pentecostal|1095 East Ave|Chico|CA|95926|(530) 345-4300|http://communitychurchofgodchico.com/
 w873141712|Grace Community Church|39.7587|-121.8277|nondenom|2346 Floral Avenue|Chico|CA|95926|(530) 343-5528|https://gracechico.org/|Su 08:30, 10:00, 11:30
 w877327639|Saint James Catholic Church|39.6422|-121.8030|catholic|2416 Faber Street|Durham|CA|95939|(530) 343-8741
-w952497113|First Baptist Church|39.2640|-121.0176|baptist||Nevada City|CA
-w965219488|Saint Anthony Catholic Church|39.4850|-121.2208|catholic|10184 La Porte Road|Challenge|CA|95925|(530) 533-0262
+w952497113|First Baptist Church|39.2640|-121.0176|baptist|300 Main St|Nevada City|CA|95959|(530) 265-4711|http://www.thechaplain.net/
+w965219488|Saint Anthony Catholic Church|39.4850|-121.2208|catholic|10184 La Porte Road|Challenge|CA|95925|(530) 533-0262|http://www.orovillecatholic.org

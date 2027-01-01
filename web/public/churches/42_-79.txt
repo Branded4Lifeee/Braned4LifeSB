@@ -1,278 +1,864 @@
-n10541924827|New Generation Church|42.9474|-78.8720|nondenom|975 Hertel Avenue|Buffalo|NY|14216
-n10646931700|Love Alive Fellowship Church|42.8812|-78.8323|||Buffalo|NY
-n1071712068|Faith Bible Baptist Church|42.6494|-78.8988|baptist|8688 South Main Street|Eden|NY|14057|(716) 992-2091||Su 10:00 "Sunday school (classes for all ages)"; Su 11:00 "regular service"; Su 17:30 "Training Hour"; Su 18:30 "regular service"; We 19:00 "Bible study"
-n10737463740|Life Worship Church|42.9657|-78.6907||8180 Main Street|Buffalo|NY|14221
+n10541924827|New Generation Church|42.9474|-78.8720|nondenom|975 Hertel Avenue|Buffalo|NY|14216|(716) 259-8005
+n10646931700|Love Alive Fellowship Church|42.8812|-78.8323||145 Lewis St|Buffalo|NY|14206|(716) 856-1670|http://www.lovealivefgbcbuffalo.org
+n1071712068|Faith Bible Baptist Church|42.6494|-78.8988|baptist|8688 South Main Street|Eden|NY|14057|(716) 992-2091|https://faithbiblebaptist.us|Su 10:00 "Sunday school (classes for all ages)"; Su 11:00 "regular service"; Su 17:30 "Training Hour"; Su 18:30 "regular service"; We 19:00 "Bible study"
+n10737463740|Life Worship Church|42.9657|-78.6907||8180 Main Street|Buffalo|NY|14221|(716) 609-9229|http://www.lifeworshipchurch.org/
 n11119849377|Southtown Christian Center|42.7068|-78.9194|||Wanakah|NY
-n11119849381|Revive Wesleyan|42.6953|-78.9382|methodist||Highland-on-the-Lake|NY
-n12146652320|Hume Baptist Church|42.4717|-78.1365|baptist||Hume|NY
-n12150111203|Cazenovia Park Baptist Church|42.8527|-78.8104|baptist||Lackawanna|NY
-n1273582456|Orchard Park Presbyterian Church|42.7646|-78.7434|presbyterian|4369 South Buffalo Street|Orchard Park|NY|14127
-n13608577138|Sacred Heart of Jesus Grotto|42.9418|-78.6823|catholic||Harris Hill|NY
+n11119849381|Revive Wesleyan|42.6953|-78.9382|methodist|2063 S Creek Rd|Highland-on-the-Lake|NY|14057|(716) 649-6335|http://revivewesleyan.com/south-creek
+n12146652320|Hume Baptist Church|42.4717|-78.1365|baptist|10851 Claybed Rd|Hume|NY|14735|(585) 689-0834
+n12150111203|Cazenovia Park Baptist Church|42.8527|-78.8104|baptist|520 N Legion Dr|Lackawanna|NY|14210|(716) 822-7925|http://www.cazchurch.com
+n1273582456|Orchard Park Presbyterian Church|42.7646|-78.7434|presbyterian|4369 South Buffalo Street|Orchard Park|NY|14127|(716) 662-9348|http://www.oppchurch.org/
+n13608577138|Sacred Heart of Jesus Grotto|42.9418|-78.6823|catholic|5337 Genesee St|Harris Hill|NY|14026|(716) 683-2375|http://www.sacredheartshrine.org
 n14185045199|Amherst Communty Church|42.9612|-78.7889|ucc|77 Washington Highway|Amherst|NY|14226|(716) 834-9700|http://amherstcommunitychurch.org/|Su 10:00
-n14474471766|St Anthonys Church|42.8185|-78.8403|catholic|Ingham Avenue|Lackawanna|NY|14218|(716) 823-0782
-n1461995414|Saint Thomas Aquinas Church|42.8509|-78.8155|||Lackawanna|NY
+n14474471766|St Anthonys Church|42.8185|-78.8403|catholic|Ingham Avenue|Lackawanna|NY|14218|(716) 823-0782|http://www.stanthonyofpadua-buffalo.org/
+n1461995414|Saint Thomas Aquinas Church|42.8509|-78.8155|catholic|450 Abbott Rd|Lackawanna|NY|14220|(716) 822-1250|http://www.stthomasbuffalo.com/
 n1462001090|Salem Evangelical Lutheran Church|42.8439|-78.8140|lutheran|10 McClellan Circle|Buffalo|NY|14220|(716) 824-2787|http://www.salembuffalo.com/
 n1557195478|Presbyterian Church|42.1515|-78.7662|presbyterian||Jimerson Town|NY
 n1557217625|Immanuel Miss Church|42.1591|-78.7617|||Jimerson Town|NY
 n1994407437|Faith United Church of Christ|42.9916|-78.7403|ucc||Williamsville|NY
-n2273297553|St. John Lutheran Church|42.9662|-78.7096|lutheran||Williamsville|NY
+n2273297553|St. John Lutheran Church|42.9662|-78.7096|lutheran|6540 Main St|Williamsville|NY|14221|(716) 632-6557|http://www.sjlcamherst.com/
 n357548025|Bellville Church|42.3345|-78.2503|||Caneadea|NY
-n357548412|Bethany Center Baptist Church|42.9092|-78.1336|baptist||Batavia|NY
-n357549864|Berean Free Presbyterian Church|42.6537|-78.7448|presbyterian|8435 Boston State Road|Boston|NY|14025
+n357548412|Bethany Center Baptist Church|42.9092|-78.1336|baptist|10420 Bethany Center Rd|Batavia|NY|14054|(585) 343-8284|http://www.abc-usa.org
+n357549864|Berean Free Presbyterian Church|42.6537|-78.7448|presbyterian|8435 Boston State Road|Boston|NY|14025|(716) 941-3199|https://www.sermonaudio.com/berean
 n357551987|Calvary Church|42.8403|-78.7678|||West Seneca|NY
-n357552002|Calvary Church|42.9601|-78.7468|||Williamsville|NY
+n357552002|Calvary Church|42.9601|-78.7468|episcopal|20 Milton St|Williamsville|NY|14221|(716) 633-7800|http://calvaryepiscopal.net/
 n357552720|Cattaraugus Long House Church|42.5378|-78.9556|||Collins|NY
 n357553729|Christ Church|42.2526|-78.0628|||Belmont|NY
-n357553859|Church of the Holy Communion|42.7351|-78.9189|||Wanakah|NY
-n357553877|Churchill Memorial Church|42.6667|-78.7517|||North Boston|NY
-n357557462|East Caneadea Church|42.4027|-78.0901|||Caneadea|NY
+n357553859|Church of the Holy Communion|42.7351|-78.9189||5381 Old Lake Shore Rd|Wanakah|NY|14085|(716) 627-5951|http://www.holycommunion-lakeview.org/
+n357553877|Churchill Memorial Church|42.6667|-78.7517|methodist|8019 Boston State Rd|North Boston|NY|14075|(716) 941-5142|http://www.churchillumc.com/
+n357557462|East Caneadea Church|42.4027|-78.0901|nondenom|6260 Shongo Valley Rd|Caneadea|NY|14735|(716) 225-9312
 n357558410|Emmanuel Church|42.7335|-78.7178|||Orchard Park|NY
-n357559124|Faith Church|42.8045|-78.6370|||Billington Heights|NY
-n357560338|Four Corners Church|42.5334|-78.9867|||Gowanda|NY
+n357559124|Faith Church|42.8045|-78.6370|lutheran|1230 Bowen Rd|Billington Heights|NY|14059|(716) 652-2221|http://faithlutheranelma.com/
+n357560338|Four Corners Church|42.5334|-78.9867||12929 NY-438|Gowanda|NY|14081|(716) 930-4661
 n357560743|Full Gospel Mission|42.1381|-78.7795|pentecostal||Jimerson Town|NY
 n357561908|Good Shepherd Church|42.6778|-78.7589|||North Boston|NY
-n357562090|Gospel Hall Church|42.7164|-78.6375|||East Aurora|NY
+n357562090|Gospel Hall Church|42.7164|-78.6375||1210 Emery Rd|East Aurora|NY|14052|(716) 308-8143
 n357562099|Gospel Tabernacle|42.2031|-78.0019|||Belmont|NY
 n357562167|Grace Church|42.9198|-78.8914|||Buffalo|NY
-n357564683|Hillview Church|42.9278|-78.6934|||Depew|NY
-n357565238|Faith Bible Baptist Church Inc|42.5829|-78.9423|baptist|2017 Halley Road|North Collins|NY|14111|||Su 10:00,11:00,18:00; We 18:30
-n357565860|Hunter Creek Church|42.6878|-78.5150|||Holland|NY
-n357566076|Immanuel Church|42.3560|-78.8227|||Cattaraugus|NY
+n357564683|Hillview Church|42.9278|-78.6934|baptist|26 Rehm Rd|Depew|NY|14043|(716) 684-4083|http://hillviewbaptistwny.org/
+n357565238|Faith Bible Baptist Church Inc|42.5829|-78.9423|baptist|2017 Halley Road|North Collins|NY|14111|(716) 992-2091|http://www.fbbc.com/|Su 10:00,11:00,18:00; We 18:30
+n357565860|Hunter Creek Church|42.6878|-78.5150|baptist|7184 Hunters Creek Rd|Holland|NY|14080|(716) 537-9511|http://www.hcbbc.com/
+n357566076|Immanuel Church|42.3560|-78.8227|lutheran|9037 Otto-E Otto Rd|Cattaraugus|NY|14719|(716) 257-9581
 n357566758|Jimmersontown Church|42.1523|-78.7725|||Jimerson Town|NY
 n357567825|Kennedy Church|42.8384|-78.8134|||Lackawanna|NY
 n357571754|Missionary Indian Church|42.1328|-78.7850|||Jimerson Town|NY
-n357572142|Morton Corners Church|42.5153|-78.7656|||Woodside|NY
-n357572639|Mount Zion Refuge Chapel|42.6578|-78.1183|||Castile|NY
-n357572900|Nativity Church|42.7681|-78.5978|||East Aurora|NY
-n357573170|New Hope Church|42.9167|-78.8815|||Buffalo|NY
+n357572142|Morton Corners Church|42.5153|-78.7656|baptist|13342 Mortons Corners Rd|Woodside|NY|14141|(716) 592-2703|http://www.mortonscornersbaptistchurch.com
+n357572639|Mount Zion Refuge Chapel|42.6578|-78.1183||4865 Jordan Rd|Castile|NY|14550|(585) 322-0113|http://MountZionTabernacle.org/
+n357572900|Nativity Church|42.7681|-78.5978|lutheran|970 E Main St|East Aurora|NY|14052|(716) 652-5880|http://www.nativity.org/
+n357573170|New Hope Church|42.9167|-78.8815||457 Richmond Ave|Buffalo|NY|14222|(718) 217-4799|http://www.hoperestoration.org
 n357577198|Pine Woods Church|42.4923|-78.9538|||Gowanda|NY
 n357581418|Quaker Run Chapel|42.0290|-78.8567|quaker||Red House|NY
-n357581606|Randall Memorial Church|42.9653|-78.7186|||Williamsville|NY
+n357581606|Randall Memorial Church|42.9653|-78.7186||6301 Main St|Williamsville|NY|14221|(716) 634-9800|https://www.randallchurch.org/
 n357583385|Sacred Heart Church|42.0070|-78.5020|catholic||Olean|NY
-n357583614|Saint Ambrose Church|42.8387|-78.8203|||Lackawanna|NY
+n357583614|Saint Ambrose Church|42.8387|-78.8203|catholic|65 Ridgewood Rd|Lackawanna|NY|14220|(716) 822-5962|http://ourladyofcharityparish.com
 n357584139|Saint Christophers Church|42.4305|-78.4846|||Lime Lake|NY
-n357584254|Saint Davids Church|42.8295|-78.7564|||West Seneca|NY
-n357584870|Saint John Marons Church|42.9573|-78.7175|||Williamsville|NY
+n357584254|Saint Davids Church|42.8295|-78.7564|episcopal|3951 Seneca St|West Seneca|NY|14224|(716) 674-4670|https://www.stdavidsepiscopalchurch.org/
+n357584870|Saint John Marons Church|42.9573|-78.7175||2040 Wehrle Dr|Williamsville|NY|14221|(716) 634-0669|http://stjohnmaron.org
 n357585046|Saint Johns Church|42.0103|-78.8206|||Red House|NY
 n357585059|Saint Johns Church|42.0829|-78.5950|||Olean|NY
-n357585101|Saint Jude's RC Church|42.5520|-78.5075|||Sardinia|NY
-n357585104|Saint Johns Church|42.6517|-78.8911|||Eden|NY
-n357585107|Saint John's United Church of Christ|42.7367|-78.4442|ucc||Sheldon|NY
-n357585114|Saint Johns Church|42.8334|-78.6211|||Elma Center|NY
-n357585121|Saint John's Grace Episcopal Church|42.9206|-78.8804|episcopal|51 Colonial Circle|Buffalo|NY|14222|||Su 08:30,11:00
-n357585124|Saint Johns Church|42.9348|-78.8998|||Fort Erie|NY
+n357585101|Saint Jude's RC Church|42.5520|-78.5075|catholic|12820 Genesee|Sardinia|NY|14030|(716) 496-7535
+n357585104|Saint Johns Church|42.6517|-78.8911|nondenom|2871 E Church St|Eden|NY|14057|(716) 992-9143
+n357585107|Saint John's United Church of Christ|42.7367|-78.4442|ucc|608 Centerline Rd|Sheldon|NY|14145|(585) 457-3713|http://www.ucc.org/
+n357585114|Saint Johns Church|42.8334|-78.6211|lutheran|2131 Woodard Rd|Elma Center|NY|14059|(800) 728-7825|http://www.stjohnselma.org
+n357585121|Saint John's Grace Episcopal Church|42.9206|-78.8804|episcopal|51 Colonial Circle|Buffalo|NY|14222|(716) 885-1112|http://www.stjohnsgrace.org/|Su 08:30,11:00
+n357585124|Saint Johns Church|42.9348|-78.8998|ucc|85 Amherst St|Fort Erie|NY|14207|(716) 873-1642|http://www.ucc.org
 n357585612|Saint Josephs Wayside Shrine|42.6956|-78.9925|||Highland-on-the-Lake|NY
-n357585840|Saint Marks Church|42.9528|-78.9006|||Kenmore|NY
+n357585840|Saint Marks Church|42.9528|-78.9006|episcopal|311 Ontario St|Kenmore|NY|14207|(716) 875-8374|https://www.stmarksop.org
 n357585888|Saint Martins Church|42.6585|-78.7165|||Colden|NY
 n357586322|Saint Marys Church|42.5884|-78.7923|||Wyandale|NY
 n357586576|Saint Michaels Church|42.8142|-78.8286|||Lackawanna|NY
-n357586682|Saint Nicodemus Church|42.7901|-78.5361|||East Aurora|NY
-n357586688|Saint Pacificus Church|42.2040|-78.5336|||Willoughby|NY
+n357586682|Saint Nicodemus Church|42.7901|-78.5361|lutheran|12029 Liberia Rd|East Aurora|NY|14052|(716) 652-6611|http://www.stnicodemus.org
+n357586688|Saint Pacificus Church|42.2040|-78.5336||4728 Chapel Hill Rd|Willoughby|NY|14741
 n357586970|Saint Pauls Church|42.3855|-78.0157|||Angelica|NY
-n357586973|Saint Pauls Church|42.6784|-78.8575|||Hamburg|NY
-n357587719|Salem Church|42.4865|-78.3586|||Freedom|NY
+n357586973|Saint Pauls Church|42.6784|-78.8575|lutheran|3487 N Boston Rd|Hamburg|NY|14057|(716) 992-9112|http://stpaulseden.com/
+n357587719|Salem Church|42.4865|-78.3586||11147 Galen Hill Rd|Freedom|NY|14065
 n357590289|South Park Church|42.8362|-78.8236|||Lackawanna|NY
 n357591766|Sugartown Church|42.2528|-78.5636|||Sugartown|NY
 n357593311|Wellspring Ministries|42.2970|-78.0735|||Angelica|NY
-n357593398|Trinity Church|42.4540|-78.6764|||Springville|NY
-n357593404|Trinity Church|42.9773|-78.5131|||Akron|NY
+n357593398|Trinity Church|42.4540|-78.6764|lutheran|10377 Dutch Hill Rd|Springville|NY|14171|(716) 570-5953
+n357593404|Trinity Church|42.9773|-78.5131|lutheran|4809 S Newstead Rd|Akron|NY|14001|(716) 542-9828|https://trinitysouthnewstead.org/
 n357593502|Tru-Blue Church|42.5292|-78.5692|||Sardinia|NY
-n357593979|Union Church|42.7059|-78.6825|||East Aurora|NY
+n357593979|Union Church|42.7059|-78.6825||1823 Davis Rd|East Aurora|NY|14170
 n357594088|Union Valley Church|42.1426|-78.4328|||Olean|NY
-n357595551|Wesleyan Church|42.4653|-78.1111|methodist||Fillmore|NY
+n357595551|Wesleyan Church|42.4653|-78.1111|methodist|20 E Main St|Fillmore|NY|14735|(585) 567-8814|http://www.fillmorewesleyan.church/
 n357595555|Wesleyan Church|42.4812|-78.2478|methodist||Freedom|NY
 n357597061|Whig Street Church|42.2334|-78.7300|||Ellicottville|NY
-n357636229|Bethany Lutheran Church|42.0878|-78.4503|lutheran||Olean|NY
+n357636229|Bethany Lutheran Church|42.0878|-78.4503|lutheran|6 Leo Moss Dr|Olean|NY|14760|(716) 372-1914|http://bethanyolean.com
 n357636232|Foursquare Gospel Church|42.0767|-78.4375|pentecostal||Olean|NY
 n357636240|First Church of Christ Scientist|42.0778|-78.4277|||Olean|NY
-n357636245|Saint Stephen's Episcopal Church|42.0769|-78.4275|episcopal||Olean|NY
-n357636252|First Baptist Church|42.0767|-78.4292|baptist||Olean|NY
+n357636245|Saint Stephen's Episcopal Church|42.0769|-78.4275|episcopal|109 S Barry St|Olean|NY|14760|(716) 372-5628|http://www.ststephensolean.net/
+n357636252|First Baptist Church|42.0767|-78.4292|baptist|133 S Union St|Olean|NY|14760|(716) 372-5151|http://www.oleanfirstbaptist.com/
 n357636264|Showers United Methodist Church|42.0769|-78.4508|methodist||Olean|NY
-n357636270|Trinity United Methodist Church|42.0789|-78.4425|methodist||Olean|NY
+n357636270|Trinity United Methodist Church|42.0789|-78.4425|methodist|131 N 9th St|Olean|NY|14760|(716) 372-5067|http://www.oleantrinity.com/index.php
 n357636276|Saint Joseph's Roman Catholic Church|42.0831|-78.4356|catholic||Olean|NY
 n357636279|Free Methodist Church|42.0800|-78.4378|methodist||Olean|NY
-n357636282|Immanuel Evangelical Lutheran Church|42.0792|-78.4350|lutheran||Olean|NY
-n357636285|First Presbyterian Church|42.0797|-78.4322|presbyterian||Olean|NY
-n357636291|Polish Catholic Church of the Transfiguration|42.0936|-78.4339|catholic||Olean|NY
+n357636282|Immanuel Evangelical Lutheran Church|42.0792|-78.4350|lutheran|417 Laurens St|Olean|NY|14760|(716) 372-0650|http://lutheranolean.org/
+n357636285|First Presbyterian Church|42.0797|-78.4322|presbyterian|212 Laurens St|Olean|NY|14760|(716) 372-7844|https://oleanfirstpresbyterian.com/
+n357636291|Polish Catholic Church of the Transfiguration|42.0936|-78.4339|catholic|1102 Walnut St|Olean|NY|14760|(716) 379-8436|https://paypal.me/StJosephOlean
 n357636303|Bethel Assembly of God Church|42.0967|-78.4236|pentecostal||Olean|NY
 n357636309|First Wesleyan Methodist Church|42.0875|-78.4242|methodist||Olean|NY
 n357636312|People's Methodist Church|42.0769|-78.4131|methodist||Olean|NY
 n357636316|Calvary Baptist Church|42.0758|-78.4086|baptist||Olean|NY
 n357636318|Church of the Nazarene|42.0731|-78.4058|nazarene||Olean|NY
-n357636321|South Side Chapel|42.0683|-78.4308|||Olean|NY
-n357638183|Saint Luke's Episcopal Church|42.8626|-78.2745|episcopal|30 Favor Street|Attica|NY|14011
+n357636321|South Side Chapel|42.0683|-78.4308||647 S Union St|Olean|NY|14760|(585) 928-2648|http://www.heritageaflame.org/about-the-ministry/south-side-union-chapel
+n357638183|Saint Luke's Episcopal Church|42.8626|-78.2745|episcopal|30 Favor Street|Attica|NY|14011|(585) 591-0301|http://www.episcopalchurch.org/parish/st-lukes-episcopal-church-attica-ny
 n357638409|Saint Paul's Lutheran Church|42.2775|-78.6714|lutheran||Ellicottville|NY
-n357638415|Saint John's Episcopal Church|42.2747|-78.6728|episcopal||Ellicottville|NY
+n357638415|Saint John's Episcopal Church|42.2747|-78.6728|episcopal|2 W Washington St|Ellicottville|NY|14731|(716) 699-2260
 n357638419|Zion Evangelical Church|42.2731|-78.6736|||Ellicottville|NY
 n357638426|United Church of Ellicottville|42.2769|-78.6733|||Ellicottville|NY
 n357639950|First Church of Christ Scientist|42.1547|-78.7158|||Salamanca|NY
-n357639953|First Baptist Church|42.1540|-78.7159|baptist||Salamanca|NY
+n357639953|First Baptist Church|42.1540|-78.7159|baptist|41 S Main St|Salamanca|NY|14779|(716) 945-3470|http://thefirstbaptistchurchofsalamanca.org/
 n357639969|Christian and Missionary Alliance Church|42.1586|-78.7173|||Salamanca|NY
 n357639972|West End Methodist Church|42.1650|-78.7486|methodist||Jimerson Town|NY
-n357639975|Free Methodist Church|42.1667|-78.7453|methodist||Salamanca|NY
+n357639975|Free Methodist Church|42.1667|-78.7453|methodist|387 Center St|Salamanca|NY|14779|(716) 945-2480|http://salamancafmc.org
 n357639986|First Congregational Church|42.1560|-78.7207|ucc||Salamanca|NY
 n357639991|Peoples Methodist Church|42.1661|-78.6953|methodist||Salamanca|NY
-n357639997|Center Street Baptist Church|42.1683|-78.7458|baptist||Salamanca|NY
+n357639997|Center Street Baptist Church|42.1683|-78.7458|baptist|443 Center St|Salamanca|NY|14779|(716) 945-4739|http://centerstreetbaptist.com/
 n357639999|Seventh Day Adventist Church|42.1578|-78.7233|adventist||Salamanca|NY
-n357640021|First Methodist Church|42.7194|-78.0033|methodist||Perry|NY
+n357640021|First Methodist Church|42.7194|-78.0033|methodist|35 Covington St|Perry|NY|14530|(585) 237-5369|http://www.umc.org
 n357640024|First Free Methodist Church|42.7200|-78.0008|methodist||Perry|NY
-n357640028|Perry Presbyterian Church|42.7203|-78.0003|presbyterian||Perry|NY
-n357640029|Holy Apostles Episcopal Church|42.7163|-78.0044|episcopal||Perry|NY
-n357640032|Saint Joseph's Roman Catholic Church|42.7214|-78.0006|catholic||Perry|NY
+n357640028|Perry Presbyterian Church|42.7203|-78.0003|presbyterian|6 Church St|Perry|NY|14530|(585) 237-2726|http://brickchurch.org
+n357640029|Holy Apostles Episcopal Church|42.7163|-78.0044|episcopal|88 Main St S|Perry|NY|14530|(585) 237-5883|http://www.episcopalchurch.org
+n357640032|Saint Joseph's Roman Catholic Church|42.7214|-78.0006|catholic|8 Park St|Perry|NY|14530|(585) 237-2625
 n357640038|Silver Lake Bible Church|42.7064|-78.0203|nondenom||Perry|NY
-n357640060|Randolph United Presbyterian Church|42.1614|-78.9808|presbyterian||Randolph|NY
+n357640060|Randolph United Presbyterian Church|42.1614|-78.9808|presbyterian|186 W Main St|Randolph|NY|14772|(716) 358-4255|http://www.upcrandolph.org/
 n357640063|First Presbyterian Church|42.1622|-78.9808|presbyterian||Randolph|NY
-n357640071|Grace Episcopal Church|42.1622|-78.9828|episcopal||Randolph|NY
+n357640071|Grace Episcopal Church|42.1622|-78.9828|episcopal|21 Washington St|Randolph|NY|14772|(716) 358-6124|http://gracechurchrandolph.org
 n357640082|Seventh Day Adventist Church|42.1647|-78.9817|adventist||Randolph|NY
-n357640084|East Randolph United Methodist Church|42.1728|-78.9497|methodist||Randolph|NY
-n357640087|Napoli United Methodist Church|42.2000|-78.8908|methodist||Randolph|NY
-n357642207|Saint James Episcopal Church|42.9972|-78.1756|episcopal||Batavia|NY
-n357642212|Saint Mary's Roman Catholic Church|42.9968|-78.1866|catholic|20 Ellicott Street|Batavia|NY|14020
-n357642215|First Presbyterian Church|42.9967|-78.1792|presbyterian||Batavia|NY
-n357642217|First Baptist Church|42.9964|-78.1783|baptist||Batavia|NY
+n357640084|East Randolph United Methodist Church|42.1728|-78.9497|methodist|122 Church St|Randolph|NY|14772|(716) 358-2433|https://www.erm.church/
+n357640087|Napoli United Methodist Church|42.2000|-78.8908|methodist|10087 RT-242|Randolph|NY|14755|(716) 938-9821
+n357642207|Saint James Episcopal Church|42.9972|-78.1756|episcopal|405 E Main St|Batavia|NY|14020|(585) 343-6802|http://sjecbataviany.org/
+n357642212|Saint Mary's Roman Catholic Church|42.9968|-78.1866|catholic|20 Ellicott Street|Batavia|NY|14020||https://www.resurrectionbatavia.com
+n357642215|First Presbyterian Church|42.9967|-78.1792|presbyterian|300 E Main St|Batavia|NY|14020|(585) 343-0505|http://fpcbatavia.org/
+n357642217|First Baptist Church|42.9964|-78.1783|baptist|306 E Main St|Batavia|NY|14020|(585) 343-9002|http://fbctyler.org/
 n357642233|Free Methodist Church|42.9875|-78.1728|methodist||Batavia|NY
-n357642298|First Free Methodist Church|42.3417|-78.1139|methodist||Belfast|NY
+n357642298|First Free Methodist Church|42.3417|-78.1139|methodist|11 Chestnut St|Belfast|NY|14711|(585) 365-2919|http://www.belfastfmc.com/
 n357642301|Grace Episcopal Church|42.3425|-78.1158|episcopal||Belfast|NY
-n357642306|First Baptist Church|42.3436|-78.1108|baptist||Belfast|NY
-n357642309|Belfast United Methodist Church|42.3439|-78.1106|methodist||Belfast|NY
+n357642306|First Baptist Church|42.3436|-78.1108|baptist|8 Hughes St E|Belfast|NY|14711|(585) 365-2726|http://www.fbcbelfast.org
+n357642309|Belfast United Methodist Church|42.3439|-78.1106|methodist|Chapel St #4|Belfast|NY|14711|(585) 365-2529|http://www.umc.org/
 n357644325|First Presbyterian Church|42.0936|-78.4964|presbyterian||Allegany|NY
-n357644327|Allegany Full Gospel Church|42.0939|-78.4964|pentecostal||Allegany|NY
-n357644331|Saint John's Evangelical Lutheran Church|42.0922|-78.4950|lutheran||Allegany|NY
+n357644327|Allegany Full Gospel Church|42.0939|-78.4964|pentecostal|44 N 3rd St|Allegany|NY|14706|(716) 988-0155|http://www.fccattco.org/
+n357644331|Saint John's Evangelical Lutheran Church|42.0922|-78.4950|lutheran|36 N 4th St|Allegany|NY|14706|(716) 373-0025|http://www.stjohnsallegany.org/
 n357644348|First Free Methodist Church|42.1089|-78.5008|methodist||Allegany|NY
-n357644357|University Chapel|42.0786|-78.4817|||Allegany|NY
+n357644357|University Chapel|42.0786|-78.4817||Brian Lahota Dr|Allegany|NY|14760
 n357644363|McGinley-Carney Center for Franciscan Ministry|42.0803|-78.4839|catholic||Allegany|NY
 n357645367|Maplecrest Church|42.7375|-78.1362|||Warsaw|NY
-n357645374|Trinity Episcopal Church|42.7399|-78.1342|episcopal||Warsaw|NY
+n357645374|Trinity Episcopal Church|42.7399|-78.1342|episcopal|62 W Buffalo St|Warsaw|NY|14569|(585) 786-5285
 n357645391|Community Baptist Church|42.7626|-78.3141|baptist||Sheldon|NY
-n357645396|Wyoming United Methodist Church|42.8274|-78.0876|methodist||Wyoming|NY
-n357645400|First Baptist Church|42.8266|-78.0868|baptist||Wyoming|NY
-n357645413|Bethel Baptist Church|42.0758|-78.4125|baptist||Olean|NY
-n357645416|Central Baptist Church|42.0772|-78.4378|baptist||Olean|NY
-n357645422|Grace Alliance Church|42.0997|-78.4228|||Olean|NY
-n357645425|Hillside Wesleyan Church|42.0856|-78.4133|methodist||Olean|NY
-n357645434|United Pentecostal Church|42.1025|-78.4381|pentecostal||Olean|NY
-n357646853|Castile United Church of Christ|42.6338|-78.0489|ucc||Castile|NY
-n357647542|First Baptist Church|42.2166|-78.2750|baptist||Cuba|NY
-n357647545|United Methodist Church of Cuba|42.2182|-78.2734|methodist||Cuba|NY
+n357645396|Wyoming United Methodist Church|42.8274|-78.0876|methodist|12 Main St|Wyoming|NY|14591|(585) 495-6653
+n357645400|First Baptist Church|42.8266|-78.0868|baptist|28 Main St|Wyoming|NY|14591|(585) 495-6503|https://first-baptist-church-of-wyoming-421095.churchcenter.com/giving
+n357645413|Bethel Baptist Church|42.0758|-78.4125|baptist|819 E State St|Olean|NY|14760|(716) 372-8588
+n357645416|Central Baptist Church|42.0772|-78.4378|baptist|701 W State St|Olean|NY|14760|(716) 373-9206|http://centralbaptistolean.com/
+n357645422|Grace Alliance Church|42.0997|-78.4228||1513 Main St|Olean|NY|14760|(585) 593-5882|http://crosstownalliance.com
+n357645425|Hillside Wesleyan Church|42.0856|-78.4133|methodist|753 Prospect Ave|Olean|NY|14760|(716) 372-5677|http://www.hillsidewc.net/
+n357645434|United Pentecostal Church|42.1025|-78.4381|pentecostal||Olean|NY||(716) 373-7456|http://upci.org
+n357646853|Castile United Church of Christ|42.6338|-78.0489|ucc|4 Washington St|Castile|NY|14427|(585) 493-2840|http://www.castileucc.com
+n357647542|First Baptist Church|42.2166|-78.2750|baptist|17 South St|Cuba|NY|14727|(585) 968-1531|http://www.cubafirstbaptist.org/
+n357647545|United Methodist Church of Cuba|42.2182|-78.2734|methodist|49 E Main St|Cuba|NY|14727|(585) 968-1041|http://youtube.com/@cubamethodistchurch3207
 n357647549|First Presbyterian Church|42.2175|-78.2739|presbyterian||Cuba|NY
-n357647557|Christ Episcopal Church|42.2161|-78.2753|episcopal||Cuba|NY
+n357647557|Christ Episcopal Church|42.2161|-78.2753|episcopal|21 South St|Cuba|NY|14727|(585) 593-5592|https://www.christchurchcuba.org/
 n357647564|Delevan Baptist Church|42.4897|-78.4783|baptist||Delevan|NY
 n357647570|Holy Family Church|42.4942|-78.4800|||Delevan|NY
 n357648004|Saint John's United Church of Christ|42.3308|-78.8633|ucc||Cattaraugus|NY
 n357648010|Wesleyan Church of Cattaraugus|42.3277|-78.8671|methodist||Cattaraugus|NY
-n357648015|First Presbyterian Church|42.4648|-78.9329|presbyterian||Gowanda|NY
-n357648025|Trinity United Church of Christ|42.4640|-78.9317|ucc||Gowanda|NY
+n357648015|First Presbyterian Church|42.4648|-78.9329|presbyterian|64 E Main St|Gowanda|NY|14070|(716) 532-4292|https://www.firstpresbyterianchurchgowanda.org/
+n357648025|Trinity United Church of Christ|42.4640|-78.9317|ucc|30 Erie Ave|Gowanda|NY|14070|(800) 728-7825|http://ucc.org
 n357648045|Saint Mary's Episcopal Church|42.4650|-78.9374|episcopal||Gowanda|NY
-n357649615|Wesley Chapel|42.4274|-78.1551|||Houghton|NY
-n357649618|Houghton Wesleyan Church|42.4228|-78.1567|methodist||Houghton|NY
+n357649615|Wesley Chapel|42.4274|-78.1551|||Houghton|NY|14744|(585) 567-9500|http://www.houghton.edu/admission/tour---wesley-chapel
+n357649618|Houghton Wesleyan Church|42.4228|-78.1567|methodist|9712 Route 19|Houghton|NY|14744|(585) 567-2264|https://www.hwchurch.org/college/
 n357652882|Sacred Heart Roman Catholic Church|42.8366|-78.3999|catholic||Bennington|NY
 n357652919|Saint Patrick's Church|42.6497|-78.3844|||Strykersville|NY
-n357652976|Alexander United Methodist Church|42.9025|-78.2564|methodist||Alexander|NY
+n357652976|Alexander United Methodist Church|42.9025|-78.2564|methodist|3389 Church St|Alexander|NY|14005|(585) 591-1765|http://www.thechurchinalexander.com/
 n357652994|Our Lady of Good Counsel Church|42.8975|-78.3883|catholic||Darien|NY
-n357653003|Saint Pauls Episcopal Church|42.9811|-78.0728|episcopal||Stafford|NY
-n357653007|Pavilion United Methodist Church|42.8752|-78.0222|methodist||Pavilion|NY
-n357653364|East Bethany Presbyterian Church|42.9327|-78.1021|presbyterian||Stafford|NY
-n3884310606|St. Paul's Evangelical Lutheran Church|42.9651|-78.7405|lutheran||Williamsville|NY
-n4117780038|Elma United Methodist Church|42.8503|-78.6399|methodist||Elma Center|NY
+n357653003|Saint Pauls Episcopal Church|42.9811|-78.0728|episcopal|6188 Main St|Stafford|NY|14143|(585) 343-4012
+n357653007|Pavilion United Methodist Church|42.8752|-78.0222|methodist|11115 E Park|Pavilion|NY|14525|(585) 584-3806|https://www.unyumc.org
+n357653364|East Bethany Presbyterian Church|42.9327|-78.1021|presbyterian|5735 Ellicott St|Stafford|NY|14054|(585) 344-2931|http://eastbethanypresbyterian.org/
+n3884310606|St. Paul's Evangelical Lutheran Church|42.9651|-78.7405|lutheran|68 Eagle St|Williamsville|NY|14221|(716) 634-2330|http://www.stpaulswilliamsville.org
+n4117780038|Elma United Methodist Church|42.8503|-78.6399|methodist|2991 Bowen Rd|Elma Center|NY|14059|(716) 652-5427|http://www.elmaumc.org/
 n4470669800|St. Stephen's Roman Catholic Church|42.8685|-78.8470|catholic||Buffalo|NY
-n4993616122|the vine Wesleyan church|42.9033|-78.6870|methodist||Depew|NY
-n5065242126|Zion Dominion Church of God|42.9805|-78.7666|pentecostal|895 North Forest Road|Buffalo|NY|14221
+n4993616122|the vine Wesleyan church|42.9033|-78.6870|methodist|425 Penora St|Depew|NY|14043|(716) 683-0570|https://www.vinewc.org/
+n5065242126|Zion Dominion Church of God|42.9805|-78.7666|pentecostal|895 North Forest Road|Buffalo|NY|14221|(716) 250-7040|http://www.ziondominion.org
 n5432871225|Southern Tier Episcopal Ministry|42.2242|-78.0369|episcopal||Belmont|NY
-n5432871226|First Baptist Church of Belmont|42.2241|-78.0356|baptist||Belmont|NY
-n5432871235|Gospel Fellowship Church|42.2190|-78.0215||4996 Hood Road|Belmont|NY|14813
+n5432871226|First Baptist Church of Belmont|42.2241|-78.0356|baptist|9 Willets Ave|Belmont|NY|14813|(585) 268-5520|http://belmontbaptistchurch.weebly.com/
+n5432871235|Gospel Fellowship Church|42.2190|-78.0215||4996 Hood Road|Belmont|NY|14813|(585) 268-5674|http://www.gospelfellowshipbelmont.com
 n5446654424|Highway of Holiness Church|42.9928|-78.1875|pentecostal|31 Maple Street|Batavia|NY|14020
 n566210486|North Park Lutheran|42.9487|-78.8442|lutheran||Kenmore|NY
 n5952029330|Faith Baptist Church|42.5085|-78.6661|baptist|35 East Main Street|Springville|NY|14141||http://faithbaptistspringville.com/
-n6904998159|Antioch Baptist Church|42.9096|-78.8389|baptist|1327 Fillmore Avenue|Buffalo|NY|14211|(716) 895-0198
+n6904998159|Antioch Baptist Church|42.9096|-78.8389|baptist|1327 Fillmore Avenue|Buffalo|NY|14211|(716) 895-0198|http://www.antioch-church.org
 n7661817364|Seed of Promise Ministries|42.9003|-78.8448|||Buffalo|NY
-n7706246029|United Church of Christ|42.5342|-78.4246|ucc|297 Main Street|Arcade|NY|14009
+n7706246029|United Church of Christ|42.5342|-78.4246|ucc|297 Main Street|Arcade|NY|14009|(585) 492-4530|http://www.arcadeucc.com/
 n8294381816|Church of Living God|42.9301|-78.8892|||Buffalo|NY
-n8355897422|Iglesia Hispana Metodista Libre Nueva Vision|42.9186|-78.8908|methodist||Buffalo|NY||||||es
-n8454687883|Faithful Stones Church|42.9109|-78.8548|baptist|299 East Utica Street|Buffalo|NY|14208||https://www.faithfulstoneschurch.org/contact/|Su 10:00
-n8454742446|Refreshing Springs Church|42.9445|-78.7713|presbyterian|735 Cleveland Drive|Buffalo|NY|14225||http://www.refreshingspringsministries.com/
-n8457836302|Ebenezer Baptist Church|42.8270|-78.8442|baptist|195 Ridge Road|City of Lackawanna|NY|14218|(716) 826-8579
+n8355897422|Iglesia Hispana Metodista Libre Nueva Vision|42.9186|-78.8908|methodist|168 Grant St|Buffalo|NY|14213|(716) 290-4768||||es
+n8454687883|Faithful Stones Church|42.9109|-78.8548|baptist|299 East Utica Street|Buffalo|NY|14208|(716) 882-0682|https://www.faithfulstoneschurch.org/contact/|Su 10:00
+n8454742446|Refreshing Springs Church|42.9445|-78.7713|presbyterian|735 Cleveland Drive|Buffalo|NY|14225|(716) 833-0034|http://www.refreshingspringsministries.com/
+n8457836302|Ebenezer Baptist Church|42.8270|-78.8442|baptist|195 Ridge Road|City of Lackawanna|NY|14218|(716) 826-8579|http://ebenezerbaptistchurch.net
 n8457874690|Church|42.9167|-78.6798||86 Burlington Avenue|Depew|NY|14043
-n8457926155|First Baptist Church of Lackawanna|42.8179|-78.8403|baptist|320 Ingham Avenue|Lackawanna|NY|14218|(716) 228-4918
+n8457926155|First Baptist Church of Lackawanna|42.8179|-78.8403|baptist|320 Ingham Avenue|Lackawanna|NY|14218|(716) 228-4918|http://fbc716.org/
 n8457939971|Second Baptist Church|42.8269|-78.8476|baptist|18 Church Street|City of Lackawanna|NY|14218|(716) 826-4940|https://secondbaptistchurchny.org/
 n8457964671|St. Paul missionary Baptist Church|42.8156|-78.8423|baptist|93 Dona Street|Lackawanna|NY|14218|(716) 826-0455
 n8457968446|Mt. Olive Baptist Church|42.8255|-78.8465|baptist|66 Wasson Avenue|City of Lackawanna|NY|14218|(716) 822-6099|http://www.mtolivelackawanna.org/
 n8457970280|Steel City Church|42.8170|-78.8278||144 Kirby Avenue|Buffalo|NY|14218
-n8457972547|Assembly of Christian Church|42.8273|-78.8480||97 Ridge Road|City of Lackawanna|NY|14218|(716) 824-2850
-n8457989958|First Baptist Church Of West Seneca|42.8132|-78.7519|baptist|511 Union Road|Buffalo|NY|14224
-n8458011578|Bethel Presbyterian|42.8260|-78.8263|presbyterian|682 Ridge Road|Buffalo|NY|14218
+n8457972547|Assembly of Christian Church|42.8273|-78.8480||97 Ridge Road|City of Lackawanna|NY|14218|(716) 824-2850|http://www.aiclackawanna.com/
+n8457989958|First Baptist Church Of West Seneca|42.8132|-78.7519|baptist|511 Union Road|Buffalo|NY|14224|(716) 674-1816|https://firstbaptistwestseneca.org/
+n8458011578|Bethel Presbyterian|42.8260|-78.8263|presbyterian|682 Ridge Road|Buffalo|NY|14218|(716) 823-6844
 n8458015428|Potter's House Church of God|42.8192|-78.8409|pentecostal|279 Ingham Avenue|Lackawanna|NY|14218|(716) 824-6691
 n8517922509|Cavalry Lutheran Church|42.9934|-78.7182|lutheran||Williamsville|NY
 n8517942220|Saint Gregory The Great Ministry Center|42.9920|-78.7277|||Williamsville|NY
 n8804383925|fresh fire worship center|42.0771|-78.4657||3036 Route 417|Olean|NY|14760
-n880713208|Next Level Church|42.8674|-78.7263|||West Seneca|NY
-n880713214|Evangelical Baptist Church|42.8872|-78.8090|baptist||Sloan|NY
-n9174421432|The Chapel|42.9029|-78.7767||200 Thruway Plaza Drive|Buffalo|NY|14225
-n9204802941|Bible Presbyterian Church|42.9959|-78.9520|presbyterian|1650 Love Road|Grand Island|NY|14072
+n880713208|Next Level Church|42.8674|-78.7263||751 French Rd|West Seneca|NY|14227|(716) 668-2675|http://nextlevelchurchwny.org
+n880713214|Evangelical Baptist Church|42.8872|-78.8090|baptist|141 Ludington St|Sloan|NY|14206|(716) 895-9652|http://ebcbuffalo.com/
+n9174421432|The Chapel|42.9029|-78.7767||200 Thruway Plaza Drive|Buffalo|NY|14225|(716) 631-2636|http://thechapel.com/cheektowaga
+n9204802941|Bible Presbyterian Church|42.9959|-78.9520|presbyterian|1650 Love Road|Grand Island|NY|14072|(716) 773-7303|http://biblepres.org
 n9291512967|Remnant House Outreach Church|42.9479|-78.8626||1232 Hertel Avenue|Buffalo|NY|14216|(716) 940-5651
 n9447060952|Greater New Life Church|42.9182|-78.8618||1662 Main Street|Buffalo|NY|14209|(716) 886-5677
-n9815772214|Church of St. John Kanty|42.8958|-78.8208|||Buffalo|NY
-n9815816824|Bethlehem Missionary Baptist Church|42.9096|-78.8146|baptist||Sloan|NY
-n9815816825|Centennial A.M.E. Zion Church|42.9096|-78.8161|methodist||Buffalo|NY
-n9844399621|Trinity Episcopal Church|42.8947|-78.8752|episcopal||Buffalo|NY
-n9845618339|Westminster Presbyterian Church|42.9038|-78.8729|presbyterian||Buffalo|NY
+n9815772214|Church of St. John Kanty|42.8958|-78.8208|catholic|101 Swinburne St|Buffalo|NY|14212|(716) 854-5510|http://www.eastbuffalocatholic.org/
+n9815816824|Bethlehem Missionary Baptist Church|42.9096|-78.8146|baptist|197 Sumner Pl|Sloan|NY|14211|(716) 892-1269|http://www.abc-usa.org/
+n9815816825|Centennial A.M.E. Zion Church|42.9096|-78.8161|methodist|127 Doat St|Buffalo|NY|14211|(716) 777-9844|http://www.centennialamezchurch716.org/
+n9844399621|Trinity Episcopal Church|42.8947|-78.8752|episcopal|371 Delaware Ave|Buffalo|NY|14202|(716) 852-8314|http://www.trinitybuffalo.org/
+n9845618339|Westminster Presbyterian Church|42.9038|-78.8729|presbyterian|724 Delaware Ave|Buffalo|NY|14209|(716) 884-9437|http://www.wpcbuffalo.org/
 n9847343830|St. John the Evangelist Catholic Church|42.8502|-78.8041|catholic||Lackawanna|NY
-n9850591783|Symphony Bible Church|42.9046|-78.8816|nondenom||Buffalo|NY
+n9850591783|Symphony Bible Church|42.9046|-78.8816|nondenom|79 Richmond Ave|Buffalo|NY|14201|(716) 883-2023|http://symphonybiblechurch.com
 n9850591784|Iglesia Pentecostes Uncion y Fuego|42.9046|-78.8813|pentecostal||Buffalo|NY||||||es
-n9850609382|Holy Trinity Luthern Church|42.9032|-78.8690|||Buffalo|NY
-n9868437138|Calvary Baptist Church|42.9043|-78.8352|baptist||Buffalo|NY
-n9877074756|True Bethel Baptist Church|42.9143|-78.8301|baptist||Buffalo|NY
-n9877768832|Faith Missionary Baptist Church|42.9181|-78.8430|baptist||Buffalo|NY
-n9877768891|Mt. Olive Baptist Church|42.9217|-78.8309|baptist||Buffalo|NY
-n9877790820|Hopewell Baptist Church|42.9091|-78.8388|baptist||Buffalo|NY
-n9878194433|Ephesus Ministries|42.9241|-78.8288|||Buffalo|NY
-n9878259522|Jordan River Missionary Baptist Church|42.9331|-78.8291|baptist||Buffalo|NY
-n9885199204|Prince of Peace Church|42.9129|-78.8945|||Buffalo|NY
-n9887636400|Annunciation Greek Orthodox Church|42.9110|-78.8709|orthodox|140 West Utica Street|Buffalo|NY||(716) 882-9485|https://www.greekorthodoxchurchbuffalo.org/
-n9887636401|Delaware Ave Baptist Church|42.9102|-78.8703|baptist||Buffalo|NY
-n9973263313|Episcopal Church of the Good Shepherd|42.9356|-78.8475|episcopal||Kenmore|NY
-w100572880|Open Bible Baptist Church|42.9993|-78.8745|baptist|4229 Delaware Avenue|Tonawanda|NY|14150
+n9850609382|Holy Trinity Luthern Church|42.9032|-78.8690|lutheran|1080 Main St|Buffalo|NY|14209|(716) 886-2400|http://www.holytrinitybuffalo.org/
+n9868437138|Calvary Baptist Church|42.9043|-78.8352|baptist|1184 Genesee St|Buffalo|NY|14211|(716) 895-3642|http://www.calvarybaptistbuffalo.org/
+n9877074756|True Bethel Baptist Church|42.9143|-78.8301|baptist|907 E Ferry St|Buffalo|NY|14211|(716) 895-8222|http://www.truebethel.com/
+n9877768832|Faith Missionary Baptist Church|42.9181|-78.8430|baptist|626 Humboldt Pkwy|Buffalo|NY|14211|(716) 896-7612|http://www.faithmissionarybaptist.org
+n9877768891|Mt. Olive Baptist Church|42.9217|-78.8309|baptist|701 E Delavan Ave|Buffalo|NY|14215|(716) 895-7494|http://www.mobcbuffalo.org
+n9877790820|Hopewell Baptist Church|42.9091|-78.8388|baptist|1301 Fillmore Ave|Buffalo|NY|14211|(716) 895-0150|http://www.hopewellbaptistchurchbuffalo.org/contact-us.html
+n9878194433|Ephesus Ministries|42.9241|-78.8288||80 Durham Ave|Buffalo|NY|14215|(716) 464-3640|http://www.ephesusministries.org/
+n9878259522|Jordan River Missionary Baptist Church|42.9331|-78.8291|baptist|440 Leroy Ave|Buffalo|NY|14215|(716) 837-2302|https://youtube.com/@jordanriverbuffalo
+n9885199204|Prince of Peace Church|42.9129|-78.8945||190 Albany St|Buffalo|NY|14213|(716) 844-8717|http://princeofpeace.us/
+n9887636400|Annunciation Greek Orthodox Church|42.9110|-78.8709|orthodox|140 West Utica Street|Buffalo|NY|14222|(716) 882-9485|https://www.greekorthodoxchurchbuffalo.org/
+n9887636401|Delaware Ave Baptist Church|42.9102|-78.8703|baptist|965 Delaware Ave|Buffalo|NY|14209|(716) 884-0070|http://dabc.org/
+n9973263313|Episcopal Church of the Good Shepherd|42.9356|-78.8475|episcopal|96 Jewett Pkwy|Kenmore|NY|14214|(716) 833-1151|http://www.episcopalgoodshepherd.org
+o100105540290694|The Light of Truth Church|42.9309|-78.7281||4243 Genesee St|Cheektowaga|NY|14225
+o100273727991428|Sacred Heart of Mary Church|42.5949|-78.9446|catholic|1993 Brant Rd|North Collins|NY|14111|(716) 337-0474
+o100884482939963|Jefferson Avenue Community Church|42.8873|-78.8538|nondenom|451 Jefferson Ave|Buffalo|NY|14204|(716) 856-0567|http://Www.jeffersonavechurch.com/
+o101075459673767|Worship Center|42.9571|-78.8665||4 Medford Pl|Buffalo|NY|14216|(716) 874-1968|http://go2theworshipcenter.com
+o10109504493231|Hope Chapel|42.7203|-78.0009||5 Church St|Perry|NY|14530|(585) 969-4288|http://www.hopechapelfmc.com/
+o101739803172497|Pillar of Truth Church of God in Christ|42.9303|-78.8397|pentecostal|2072 Fillmore Ave|Buffalo|NY|14214|(716) 834-1925
+o102070870794614|Olean Revival Center|42.0797|-78.4458||146 N 13th St|Olean|NY|14760|(716) 372-8833|https://meaministries.org/olean-revival-center
+o102265263111760|Immaculate Conception Church|42.9268|-78.0937|catholic|5865 Ellicott Street Rd|East Bethany|NY|14054|(585) 343-4537
+o102543891576926|Griffins Mills Presbyterian Church|42.7245|-78.6655|presbyterian|1807 Mill Rd|West Falls|NY|14170|(716) 652-3384|http://www.pcusa.org
+o102639043250922|Friendship Baptist Church|42.8830|-78.8595|baptist|402 Clinton St|Buffalo|NY|14204|(716) 847-1020|http://www.friendshipbaptistbuffalo.org
+o103490994965029|Pentecostal Deliverance Prayer|42.9169|-78.8218|pentecostal|74 Cornwall Ave|Buffalo|NY|14215|(716) 894-5006
+o104207237253995|Miracle Missions Full Gospel Church|42.8926|-78.8556|pentecostal|406 Sycamore St|Buffalo|NY|14204|(716) 842-2809|http://www.missionfullgospelchurch.com/
+o104377380249241|Hope on the Hill Church|42.6053|-78.5339||10039 Savage Rd|Sardinia|NY|14080|(585) 492-4592|http://www.hope-on-the-hill.org/
+o104484465072686|Iglesia de Jesucristo Monte Moriah|42.9219|-78.8924|||Buffalo|NY||||||es
+o104684881415451|Lighthouse Gospel Tabernacle|42.8977|-78.8387||883 Sycamore St|Buffalo|NY|14212|(716) 897-3889
+o10509696186361|Cathedral of Praise World Outreach Center|42.9327|-78.8358||265 Leroy Ave|Buffalo|NY|14214|(716) 238-1838|http://cathedralofpraisewoc.org/
+o105720473383677|East Leon Wesleyan Church|42.3471|-78.9578|methodist|7996 Mosher Hollow Rd|Cattaraugus|NY|14719|(716) 965-2353|http://www.EastLeonWesleyan.com/
+o105919984414990|Metropolitan United Methodist|42.9033|-78.8442|methodist|657 Best St|Buffalo|NY|14211|(716) 891-5652|http://www.umc.org
+o106519952742343|Community Of Christ|42.9826|-78.6479||5030 Thompson Rd|Clarence|NY|14031|(716) 741-3242|http://www.cofchrist.org
+o106632960933175|Bible Fellowship Church|42.7556|-78.8802|nondenom|4861 Rogers Rd #3219|Hamburg|NY|14075|(716) 627-7353|http://www.fbcnewhamburg.com/
+o107261314878939|Calvary Community Chapel|42.4784|-78.4784||11022 RT-16|Delevan|NY|14042|(716) 492-5040
+o107489116606059|First United Methodist Church|42.2077|-78.1348|methodist|21 W Main St|Friendship|NY|14739|(585) 973-3721|http://umc.org
+o107890463124930|Ontario Street United Methodist Church|42.9498|-78.9035|methodist|179 Ontario St|Buffalo|NY|14207|(716) 875-3639|http://ontariostreetumc.org
+o10797308977279|Connect Church|42.7183|-78.8162||150 Newton Rd|Hamburg|NY|14075|(716) 649-0330|http://www.connectchurchwny.org/
+o108190667522024|Crossroads Christian Church|42.8044|-78.6063||1050 Girdle Rd|Elma|NY|14052|(716) 652-7356|https://eacrossroads.com/im-new/
+o108254647210649|House of Mercy Evangelical Ministries|42.8848|-78.8495||585 William St|Buffalo|NY|14206||https://www.houseofmercy.org/about
+o109329388551705|The Tabernacle|42.7981|-78.7493|pentecostal|3210 Southwestern Blvd|Orchard Park|NY|14127|(716) 675-2888|https://www.liinks.co/thetabernacleop
+o109353168109056|Cold Spring Bible Chapel (100 Northland Ave.)|42.9196|-78.8564||100 Northland Ave|Buffalo|NY|14208
+o10962038935131|Temple Baptist Church|42.9448|-78.7871|baptist|333 Cleveland Dr|Buffalo|NY|14215|(716) 834-8110|http://www.templebaptistonline.net
+o109699333851515|Durham Memorial AME Zion Church|42.8832|-78.8678|methodist|174 E Eagle St|Buffalo|NY|14204|(716) 856-4943|http://en.wikipedia.org/wiki/index.html
+o109704190911582|Family Life Church|42.7635|-78.1292||2444 NY-19|Warsaw|NY|14569|(585) 786-2969|http://www.flcwarsaw.com/
+o110006200302813|Our Lady of Perpetual Help Church|42.8285|-78.8085|catholic|1182 Ridge Rd|Lackawanna|NY|14218|(716) 823-6182
+o110499091012480|Sardinia United Methodist Church|42.5417|-78.5080|methodist|12369 Savage Rd|Sardinia|NY|14134|(716) 496-7259|http://www.umc.org/
+o110564049187490|New Beginnings COGIC|42.8994|-78.8465|pentecostal|828 Genesee St|Buffalo|NY|14211|(716) 853-6071|http://www.newbcogic.org/
+o111147855828164|Iglesia Oasis De Bendicion|42.8982|-78.8912||492 Seventh St|Buffalo|NY|14201|(716) 808-4954||||es
+o111606627539443|Church of Christ|42.7617|-78.3131|churchofchrist|2474 US-20A|Sheldon|NY|14167|(585) 535-7994|http://www.church-of-christ.org
+o111628940324910|Good Shepherd Community Of Faith|42.7829|-78.7475||3700 N Buffalo St|Orchard Park|NY|14127|(716) 339-1910|https://gscof.org
+o111965901392537|Church of the Nativity United Church of Christ|42.9827|-78.8594|ucc|1530 Colvin Blvd|Buffalo|NY|14223|(716) 875-3365|http://www.nativityucc.org/
+o112075891558807|Our Lady of the Rosary Roman Catholic Church|42.8383|-78.8148|catholic|231 McKinley Pkwy|Buffalo|NY|14220|(716) 218-9881|http://www.sspx.org
+o112097831354916|Cedar Grove Baptist Church|42.9112|-78.8428|baptist|878 Humboldt Pkwy|Buffalo|NY|14211|(716) 897-0589|https://www.cgbcbelton.org
+o11241265316290|Refuge Temple Of Christ|42.9142|-78.8848||109 Chenango St|Buffalo|NY|14213|(716) 768-3428
+o112599926728553|Training Young Souls|42.8929|-78.8368||1021 Broadway|Buffalo|NY|14212
+o112960599629747|Millgrove Bible Church|42.9434|-78.5581|nondenom|11517 Genesee St|Alden|NY|14004|(716) 937-7926|http://www.millgrovebiblechurch.org/
+o113939272067169|The Sanctuary|42.8538|-78.8075||2162 Seneca St|Buffalo|NY|14210|(716) 880-7574|https://www.thesanctuaryofbuffalo.com/
+o113973403676264|St. Francis de Sales Roman Catholic Church (Buffalo, New York)|42.9190|-78.8445|catholic||Buffalo|NY|||http://en.wikipedia.org/wiki/index.html
+o114772513352857|Iglesia El Calvario|42.9376|-78.9016|pentecostal|221 East St|Buffalo|NY|14207|(716) 440-3410|https://www.youtube.com/c/CalvariobuffaloOrg74|||es
+o114788783833679|Mount Moriah Buffalo|42.9076|-78.8521|baptist|400 Northampton St|Buffalo|NY|14208|(716) 885-8778|http://mtmoriahbaptistchurchla.com/
+o114910199624026|New Hope Sbc|42.8958|-78.7959|baptist|358 Reiman St|Buffalo|NY|14212|(716) 896-4673|https://www.newhopesbc.net
+o1155827200069|Buffalo Hispanic SDA Church|42.9065|-78.8906|adventist|213 Vermont St|Buffalo|NY|14213|(716) 279-6029|http://www.adventistdirectory.org/ViewEntity.aspx
+o116140947413692|First Free Will Baptist Church of Pike|42.5547|-78.1558|baptist||Pike|NY
+o116475517525021|Zion Missionary Baptist Church|42.9151|-78.8572|baptist|179 E Ferry St|Buffalo|NY|14208|(716) 886-1362|http://www.zionmbcbuffalo.org
+o117236675889985|Riverside Chapel|42.1560|-78.7208||134 Broad St|Salamanca|NY|14779|(716) 945-2120|https://give.tithe.ly/
+o118248407109413|Delaine Waring African Methodist Episcopal Church|42.8770|-78.8506|methodist|680 Swan St|Buffalo|NY|14210|(716) 842-6747|http://DelaineWaring.com/
+o119094674291946|Living Water Fellowship|42.7874|-78.6212||680 Maple Rd|East Aurora|NY|14052|(716) 652-0440|http://www.livingfellowship.com
+o120386407785914|St. Paul's Church Choir|42.8805|-78.8522|episcopal|610 E Eagle St|Buffalo|NY|14210|(716) 852-2721|https://www.dandb.com/.../stpaulamezionchurch-buffalo-ny-21707506.html
+o121290616947570|St Paul's West Valley United Methodist Church|42.4067|-78.6122|methodist|9372 Route 240|West Valley|NY|14171|(716) 942-6537
+o121369381829695|St. Matthew's UCC|42.7435|-78.8118|ucc|5289 McKinley Pkwy|Hamburg|NY|14075|(716) 649-1532|https://studio.youtube.com/channel/UChDJ39nPM7ZbLOGjVWCu82Q/videos/live
+o122161680794722|Good Shepherd Temple|42.9077|-78.8214||425 Goodyear Ave|Buffalo|NY|14211|(716) 609-2898
+o12219234831639|St Paul's|42.2842|-78.6625||6360 Route 242 E|Ellicottville|NY|14731|(716) 699-2265|http://www.stpaulsellicottville.com
+o122459846345645|Evening Star Church of God in Christ|42.9159|-78.8393|pentecostal|1552 Fillmore Ave|Buffalo|NY|14211|(716) 893-7064
+o122905397343082|Northern Konxions United Methodist Church|42.4673|-78.1130|methodist|25 Minard St|Hume|NY|14735|(585) 567-2293|http://nkxumc.com/
+o124552342948609|Refreshing Spring Tabernacle|42.9153|-78.8065||2057 Genesee St|Buffalo|NY|14211|(716) 416-4114|http://www.refreshingspringsministries.com/
+o125004806407462|One In Christ Interdenominational Church|42.8930|-78.8399|pentecostal|938 Broadway|Buffalo|NY|14212|(716) 852-6521|https://www.mapquest.com/us/new-york/business-buffalo/one-in...
+o125398283135567|Miracle Prayer Wheel Church|42.9123|-78.8323||251 Kehr St|Buffalo|NY|14211|(716) 578-6079
+o125944032396641|Fieldstone Church - Clarence|42.9809|-78.5893||10690 Main St|Clarence|NY|14031|(716) 320-5047|http://www.fieldstoneclarence.com/
+o126726574838119|Bethany United Methodist Church|42.9882|-78.8472|methodist|177 Cornwall Ave|Tonawanda|NY|14150|(716) 836-8722
+o127138744894911|Ascending Baptist Church|42.9076|-78.8557|baptist|302 Northampton St|Buffalo|NY|14208|(716) 907-7600
+o127920545414014|New Bethel Community Church of WNY|42.9556|-78.8291|nondenom|175 Englewood Ave|Buffalo|NY|14214|(716) 835-8300|https://www.youtube.com/channel/UCCfD3NXwKmgbNnYwGiE6oPw
+o128178593286630|King of Glory Community Church|42.9220|-78.8240|nondenom|877 E Delavan Ave|Buffalo|NY|14215|(716) 335-0770|http://www.kingofglorycommunitychurch.org
+o128457910398867|Elim Christian Fellowship|42.9381|-78.8358||70 Chalmers Ave|Buffalo|NY|14214|(716) 832-7698|http://www.elim-christianfellowship.org
+o128976209530764|Mary Immaculate Parish|42.9260|-78.0928||5865 Ellicott Street Rd|East Bethany|NY|14054|(585) 584-7031|http://maryimmaculateny.org
+o129101481140370|Young Tabernacle Holiness Church Assembly|42.9035|-78.8453|pentecostal|623 Best St|Buffalo|NY|14211|(716) 316-4883
+o129272661680403|Solid Rock Baptist Church|42.9998|-78.4759|baptist|5571 Crittenden Rd|Newstead|NY|14001|(716) 542-5927|http://solidrockakron.org/
+o129530747448057|Holland United Methodist Church|42.6504|-78.5852|methodist|[9900 - 11799] Partridge Rd|Holland|NY|14080|(716) 537-9547|https://www.hollandmethodist.org
+o13069427610680|Cornerstone Church|42.9957|-78.3107||2583 Main St|Pembroke|NY|14056|(585) 762-8721|https://www.gvpennysaver.com/calendar/civic_organizations_and_churches/cornerstone-church-of-east-pembroke/event_188f0c26-ab34-11ea-ad03-f76021790858.html
+o13190232923125|Kenmore United Church of Christ|42.9703|-78.8667|ucc|295 Delaware Rd|Tonawanda|NY|14217|(716) 875-1725|https://kenmoreucc.wixsite.com/kucc
+o132005511264895|Gateway Bible Chapel|42.7411|-78.7968||5020 Armor Duells Rd #5|Orchard Park|NY|14127|(716) 649-2901
+o132334906604302|Home City Church|42.9166|-78.6796||86 Burlington Ave|Depew|NY|14043|(716) 391-2199|http://www.homecitychurch.com/
+o133195110881486|Faith Is the Victory Tabernacle|42.9229|-78.7810||2805 Genesee St|Cheektowaga|NY|14225|(716) 906-7401
+o133363150788420|Belfast Gospel Hall|42.3404|-78.1173||38 South St|Belfast|NY|14711|(716) 801-5329|http://belfastgospelhall.org/
+o134398959096685|South Park United Presbyterian Church|42.8464|-78.8170|presbyterian|519 McKinley Pkwy|Buffalo|NY|14220|(800) 728-7825|http://southparkunitedpresbyterianchurch.placeweb.site
+o134581940504601|Sojourners Mennonite Fellowship|42.3431|-78.1121|mennonite|29 Main St|Belfast|NY|14711|(607) 385-0447|https://sites.google.com/sojournersmennonite.org/www/home
+o13469837312970|Christ Temple Assembly|42.9095|-78.7961||97 Pine Ridge Rd|Buffalo|NY|14211|(716) 832-3871
+o135210990285089|Berea Church of God in Christ|42.8524|-78.8036|pentecostal|51 Indian Church Rd|Buffalo|NY|14210|(716) 821-7704
+o13525279403683|Marilla United Methodist Church|42.8373|-78.5554|methodist|1910 Two Rod Rd|Marilla|NY|14102|(716) 652-7465|http://www.umc.org/
+o135405944232893|Catholic Diocese of Buffalo|42.8955|-78.8705|catholic|795 Main St|Buffalo|NY|14203|(716) 847-8700|https://www.instagram.com/buffalodiocese/
+o136491044618851|Ischua Union Church|42.2471|-78.3991||5623 Main St|Ischua|NY|14743|(716) 557-2939
+o136575726377814|Greater Faith Temple Church Of God In Christ|42.8916|-78.8617|pentecostal|480 Hickory St|Buffalo|NY|14204|(716) 856-7426|https://greaterfaithtemple48.wixsite.com
+o136610701855586|Soul Saving Revival Center|42.8913|-78.8397||664 Fillmore Ave Ste 1|Buffalo|NY|14212|(716) 856-7070|http://www.soulsavingrevivalcenterinc.com/
+o136689017468307|Sacred Temple Cogdc|42.0800|-78.4148||403 Alder St|Olean|NY|14760|(716) 373-4428|https://sacred-temple-cogdc.hub.biz
+o136888463326371|Fire Church|42.9642|-78.8014||4007 Main St|Buffalo|NY|14226|(716) 868-1232
+o137757538840494|Holy Spirit Church|42.5828|-78.9427||2017 Halley Rd|North Collins|NY|14111|(716) 337-3701|https://icchsc.org
+o137920767682204|First Shiloh Baptist Church|42.8805|-78.8643|baptist|15 Pine St|Buffalo|NY|14204|(716) 847-6555|http://www.firstshilohbuffalo.com/
+o138052683846553|Abundant Life Ministries|42.0609|-78.3757||1331 Olean-Portville Rd|Westons Mills|NY|14788|(716) 790-0001
+o138715049936440|Greater Hope Baptist Church|42.9114|-78.8560|baptist|8 Verplanck St|Buffalo|NY|14208|(716) 883-3328|http://greaterhopebuffalo.org/
+o138729385280936|Agape United Methodist Church|42.8421|-78.7873|methodist|2846 Seneca St|West Seneca|NY|14224|(716) 825-8745|http://www.umc.org
+o138933585128954|Lighthouse Church of God|42.0849|-78.4078|pentecostal|919 King St|Olean|NY|14760|(716) 790-8240
+o138961275157403|Holy Temple Church of God in Christ|42.8818|-78.8531|pentecostal|572 Clinton St|Buffalo|NY|14210|(716) 855-2031|https://holy-temple-church-ny.hub.biz/
+o139390417107009|Alden Presbyterian Church|42.9003|-78.4926|presbyterian|13298 Broadway|Alden|NY|14004|(716) 937-6441|https://www.facebook.com/profile.php
+o139440645272217|St Mark's Lutheran Church|42.9776|-78.8679|lutheran|576 Delaware Rd|Kenmore|NY|14223|(716) 875-3707|http://lpot.org
+o139500617597086|Blasdell Gospel Chapel|42.7963|-78.8280|nondenom|88 Arthur Ave|Blasdell|NY|14219|(716) 826-5110|http://www.blasdellgospelchapel.org/
+o139621099556350|Promise Land Missionary Baptist Church|42.9000|-78.8610|baptist|243 Mulberry St|Buffalo|NY|14204|(716) 886-3174
+o139967035539515|True Way Fellowship Ministry|42.9086|-78.8392||1280 Fillmore Ave|Buffalo|NY|14211|(716) 322-6545
+o140354372057149|Temple of Christ|42.9050|-78.8334||1230 Genesee St|Buffalo|NY|14211|(716) 895-1353|http://www.templeofchristchurch.org
+o140449607939410|Salamanca Church of Christ|42.1706|-78.7483|churchofchrist|16 Forest Ave|Salamanca|NY|14779|(716) 378-9696
+o14085930621140|Antioch Fbh Church|42.9135|-78.8621||1461 Michigan Ave|Buffalo|NY|14209|(716) 883-6580|http://antiochholiness.com
+o141355857117366|Harris Hill Baptist Church|42.9852|-78.6764|baptist|5071 Harris Hill Rd|Williamsville|NY|14221|(716) 689-3199
+o141830020600392|University Presbyterian Church (Buffalo, New York)|42.7547|-78.8247|presbyterian||Hamburg|NY
+o141849913098841|Queen of Angels Church|42.8148|-78.8290||144 Warsaw St|Lackawanna|NY|14218|(716) 826-0880|https://catholicmasstime.org/church/queen-of-angels/8474
+o141870371031498|Second Temple Missionary Baptist|42.9224|-78.8269|baptist|812 E Delavan Ave|Buffalo|NY|14215|(716) 897-1271|http://www.abc-usa.org
+o14194687095274|Abundant Harvest Church of God in Christ|42.8882|-78.8618|pentecostal|318 Broadway|Buffalo|NY|14204|(716) 854-3502
+o142186234189868|St. Andrew's Episcopal Church (Buffalo, New York)|42.8353|-78.8675|episcopal||Buffalo|NY
+o142560568687644|Orchard Park Friends Meeting|42.7703|-78.7336|quaker|6924 E Quaker St|Orchard Park|NY|14127|(716) 652-8933|http://www.nyym.org/orchardpark
+o143254171372487|Victory Tabernacle|42.3188|-78.8691||254 S Main St|Cattaraugus|NY|14719|(716) 257-9838|http://www.victory-tab.org/
+o143338721060352|Greater Works Christian Fellowship|42.9068|-78.8573||210 Southampton St|Buffalo|NY|14208|(716) 887-2303
+o143353059990052|New Life Assembly of God|42.9189|-78.6986|pentecostal|410 French Rd|Depew|NY|14043|(716) 288-7888|http://yournewlifeag.com/tp70/default.asp
+o14351519743570|St. Basil's Ukrainian Catholic Church|42.9159|-78.6704|catholic|3657 Walden Ave|Lancaster|NY|14086|(716) 683-0313
+o143926269065726|Promised Land Church WNY|42.7688|-78.5710||11140 Big Tree Rd|East Aurora|NY|14052|(716) 805-7013|https://www.youtube.com/@promisedlandwny
+o145675678162637|Chinese Church at Buffalo|42.9877|-78.6805||8445 Greiner Rd|Clarence|NY|14221|(716) 688-7165|https://easternhillschurch.org/kids|||zh
+o145886166834359|Macedonia Missionary Baptist Church|42.9020|-78.8598|baptist|237 E North St|Buffalo|NY|14204|(716) 886-3489|http://www.macedoniabaptist.info
+o145967254137513|Buffalo Church Of Christ|42.9786|-78.7616|churchofchrist|4660 Sheridan Dr|Williamsville|NY|14221|(716) 639-8881|http://www.buffalochurchofchrist.org
+o147293282103371|Castile Baptist Church|42.6168|-78.0678|baptist|5824 State Route 19A|Castile|NY|14427||http://www.castilebaptistchurch.org
+o147961729087513|United Church of Friendship|42.2086|-78.1319||31 E Main St|Friendship|NY|14739|(585) 449-0149|http://unitedchurchfriendship.org/
+o148073860460359|Grace Worship Arts|42.5341|-78.4242||285 Main St|Arcade|NY|14009|(585) 653-5105|http://www.graceworshiparts.com/
+o148078087786490|Rushford Baptist Church|42.3925|-78.2521|baptist|9016 Main St|Rushford|NY|14777|(585) 437-2902|http://www.rushfordbaptist.org/
+o148469879485043|Kenmore Alliance Church|42.9944|-78.8672||175 Bonnett Ave|Tonawanda|NY|14150|(716) 876-5570|https://linktr.ee/kenmorealliance
+o149185779261603|first baptist church|42.7719|-78.7671|baptist|4933 Big Tree Rd|Hamburg|NY|14075
+o149908683272901|Sisters of St Francis|42.9679|-78.7513||201 Reist St|Amherst|NY|14221|(716) 632-2155
+o149942765725879|Faith Bible Chapel|42.1651|-78.9869||117 Jamestown St|Randolph|NY|14772|(716) 358-3007|http://www.faithbibleny.com/
+o150001063276822|Renovation Church|42.9465|-78.8865||567 Hertel Ave|Buffalo|NY|14207|(716) 808-1728|http://www.therenovationchurch.com/
+o150439846358697|New Mt. Ararat Temple of Prayer|42.9015|-78.8538||971 Jefferson Ave|Buffalo|NY|14204|(716) 885-7755|https://www.dcfoc.org/
+o150494453584481|High Point Church|42.9933|-78.4035||1163 Main Rd|Corfu|NY|14036|(585) 599-4505|https://www.paypal.com/donate/
+o151252063745600|Open Door #1 Church of God in Christ|42.9505|-78.8261|pentecostal|3189 Main St|Buffalo|NY|14214
+o151561504844301|Destiny International Church|42.9091|-78.8877||172 15th St|Buffalo|NY|14213|(716) 939-6777|https://www.yellowpages.com/buffalo-ny/destiny-church
+o15160606095282|New Light Assembly Church|42.8958|-78.7959|pentecostal|358 Reiman St|Buffalo|NY|14212|(716) 574-4496
+o151691526809469|Iglesias de Cristo Misioneras|42.9404|-78.8912||1037 Grant St|Buffalo|NY|14207|(716) 573-1842||||es
+o152274885697379|Johnsonburg United Methodist Church|42.7362|-78.3092|methodist|3025 NY-98|Varysburg|NY|14167|(585) 535-7015
+o153034161427234|Limestone United Methodist Church|42.0224|-78.6285|methodist|511 Main St|Limestone|NY|14753|(716) 925-7410
+o153516981020356|Sardinia Church of Christ|42.5409|-78.5007|churchofchrist|13019 NY-39|Sardinia|NY|14134|(716) 560-6304
+o154085408514794|Mount Zion Community Sanctuary|42.9088|-78.8231||1549 Genesee St|Buffalo|NY|14211
+o154853060643933|Red House Memorial Chapel|42.1542|-78.7570||8077 E Loop Rd|Salamanca|NY|14779|(716) 945-5607
+o155211651020984|Saint's Home Church of God|42.9488|-78.8147|pentecostal|323 Winspear Ave|Buffalo|NY|14215|(716) 862-9332
+o155718465678084|Grace Church of Tonawanda|42.9855|-78.8314||2525 Eggert Rd|Tonawanda|NY|14150|(716) 836-1525|http://www.graceoneggert.com/
+o156105700621284|St Peter's United Church of Christ|42.8110|-78.7637|ucc|1475 Orchard Park Rd|West Seneca|NY|14224|(716) 674-1233|http://www.st-petersucc.org/
+o1561787874283|Bethel Christian Church|42.8980|-78.8938||61 Lakeview Ave|Buffalo|NY|14201||https://www.bethelchristianchurch.com/
+o156207815418413|Greater Love Fellowship Inc|42.9172|-78.8021||2205 Genesee St|Buffalo|NY|14211|(716) 597-0360
+o156424647774178|Fillmore Community Church|42.8957|-78.8391|nondenom|821 Fillmore Ave|Buffalo|NY|14212|(716) 896-6295
+o156730988164192|First Congregational Church|42.2479|-78.7965|ucc|301 Rock City St|Little Valley|NY|14755|(716) 938-6675|http://www.ucc.org/
+o157353023980708|St Paul's Lutheran Church|42.8560|-78.6949|lutheran|360 Main St|Elma|NY|14059|(716) 668-4320|http://www.stpaulsblossom.org/
+o157393147917294|Iglesia Pentecostal Camino de Santidad|42.9406|-78.8913|pentecostal|1041 Grant St|Buffalo|NY|14207|(716) 431-8614|http://www.iglesiapentecostalcaminodesantidad.com|||es
+o157530131267671|Creekside Chapel|42.1089|-78.5006||2523 5 Mile Rd|Allegany|NY|14706|(716) 372-0388|http://www.creeksidechapel.org/
+o157612760103528|Central Baptist Church|42.5218|-78.4740|baptist|12045 Old Olean Rd|Yorkshire|NY|14173|(716) 492-2203|http://cbcyorkshire.com/
+o157732751952873|Jerusalem Missionary Baptist Church|42.9121|-78.8479|baptist|465 Glenwood Ave|Buffalo|NY|14208|(716) 884-7732|http://www.jerusalembaptistchurch.org
+o15846062376416|St Luke Lutheran Church|42.9330|-78.7545|lutheran|900 Maryvale Dr|Cheektowaga|NY|14225|(716) 633-6752|http://www.stluke-buffalo.org/
+o158696804878350|Believers Chapel|42.0831|-78.4547||2000 Constitution Ave|Olean|NY|14760|(716) 372-0215|http://livingouttruth.com/
+o15893641557978|River Spring Ministries River Spring Chapel|42.8381|-78.2873||909 Creek Rd|Attica|NY|14011|(585) 591-2603|https://riverspringministries.org/
+o159514425935162|St. Maximilian Kolbe Roman Catholic Parish|42.9594|-78.4077|catholic|18 W Main St|Corfu|NY|14036|(585) 599-4833|https://stmax.net
+o160205689780150|New Apostolic Church - Gowanda|42.4732|-78.9408|pentecostal|68 Allen St|Gowanda|NY|14070|(716) 532-3789|http://www.nac-usa.org
+o160250976078633|Mt Zion Baptist Church|42.9875|-78.1727|baptist|516 Ellicott St|Batavia|NY|14020|(585) 343-5402
+o160292924466148|Faith Lighthouse Chapel|42.1750|-78.9452||104 Jamestown Rd|Randolph|NY|14772|(716) 739-7244|http://www.faithlighthousefmc.com/
+o160725962746588|Maplehurst Baptist Church|42.1793|-78.3794|baptist|1349 RT-446|Hinsdale|NY|14743|(716) 557-2210|https://www.maplehurstbaptistchurch.com/
+o160847609991462|Portville Baptist Church|42.0388|-78.3381|baptist|24 Temple St|Portville|NY|14770|(716) 933-8164|http://www.portvillebaptist.com/
+o16099774604441|Orchard Park United Methodist Church|42.7829|-78.7474|methodist|3700 N Buffalo St|Orchard Park|NY|14127|(716) 662-7912|http://www.opumc.com/
+o161159045571897|Cowlesville Baptist Church|42.8421|-78.4688|baptist|798 Church Rd|Bennington|NY|14037|(585) 937-7955
+o161368033793610|Mount Calvary Holy Church|42.9384|-78.8151||240 Hutchinson Ave|Buffalo|NY|14215|(716) 837-1440|http://www.mchca.org/
+o161411998101304|Holy Family National Catholic Church|42.6809|-78.3380|catholic|4316 NY-98|North Java|NY|14113|(585) 457-1153|http://www.holyfamilyncchurch.org/
+o162192471265771|Jesus Crusade Temple of Salvation|42.9303|-78.8391||2075 Fillmore Ave|Buffalo|NY|14214|(716) 834-2969|https://jesus-crusade-temple-of-salvation.hub.biz/
+o163868396204976|Amherst Presbyterian Church|42.9621|-78.7251|presbyterian|151 S Youngs Rd|Buffalo|NY|14221|(716) 633-4656|https://www.amherstpreschurch.com/
+o164636872449688|Yorkshire Free Methodist Church|42.5304|-78.4737|methodist|3172 Main St|Yorkshire|NY|14173|(716) 492-1364
+o16514663466619|First Calvary Missionary Baptist Church|42.8851|-78.8535|baptist|467 William St|Buffalo|NY|14206|(716) 852-0229|http://Firstcalvarymbc.org/
+o165672761022821|Hope Christian Center|42.7555|-78.8803||4861 Rogers Rd #3219|Hamburg|NY|14075|(716) 676-6162
+o16584251672992|Crosstown Alliance Church - Arcade|42.5273|-78.4140||7833 NY-98|Arcade|NY|14009|(585) 593-5882|http://www.crosstownalliance.com/
+o167283357940565|Covenant Reformed Church|42.7396|-78.1319|reformed|22 S Main St|Warsaw|NY|14569|(716) 697-3711|https://www.covenantreformedkirk.com/
+o167567542555513|Eastern Hills Wesleyan Church|42.9856|-78.7379|methodist|14221 Greiner Rd|Buffalo|NY|14221|(716) 689-5900|http://www.easternhillschurch.org
+o167576004962115|Pathways Christian Fellowship|42.7466|-78.6031||730 Olean Rd|Aurora|NY|14052|(716) 474-4194|http://Pathwaysfellowship.org/
+o168870880778924|LaGrange Baptist Church|42.8016|-78.0143|baptist|7092 Lagrange Rd|Perry|NY|14525|(585) 237-3680|https://www.lagrangebaptistny.org/
+o169392053891499|Buffalo Suburban Seventh-day Adventist Church|42.9464|-78.6598|adventist|5580 Genesee St|Lancaster|NY|14086|(716) 393-8259|http://www.buffalosuburbansda.org/
+o169493140364990|Cleveland Hill United Methodist Church|42.9430|-78.8037|methodist|546 Eggert Rd|Buffalo|NY|14215|(716) 833-8225|https://www.clevehillumc.org
+o169977600208711|Folsomdale Baptist Church|42.8133|-78.4506|baptist|1366 Folsomdale Rd|Cowlesville|NY|14037|(585) 356-9536|http://www.folsomdalebaptistchurch.com/home.html
+o170856682840425|First Baptist Church of Orchard Park|42.7631|-78.7632|baptist|5933 Big Tree Rd|Orchard Park|NY|14127|(716) 662-7574|http://www.TheFBCOP.org/
+o171759545310969|Valley Christian Assembly|42.1601|-78.6927||132 Prospect Ave|Salamanca|NY|14779|(716) 372-1449
+o171780031257143|Peniel, Franco Haitian SDA Church-323 Winspear Ave, Buffalo,NY|42.9487|-78.8149|adventist|323 Winspear Ave|Buffalo|NY|14215
+o173203228029295|Outpour Church of God|42.5231|-78.4632|pentecostal|7893 Countyline Rd|Arcade|NY|14042|(585) 492-1784|http://www.churchofgod.org
+o173507040847921|Unity of Buffalo|42.9178|-78.8683||1243 Delaware Ave|Buffalo|NY|14209|(716) 882-0391|http://www.unitybuffalo.org/
+o174385638413582|Amanuel Church|42.9748|-78.8225||765 Niagara Falls Blvd|Amherst|NY|14226|(716) 517-8828|http://www.buffaloamanuel.org/
+o174600513750932|Buffalo Temple of God in Christ Church of the Nazarene|42.9443|-78.9019|nazarene|25 Calumet Pl|Buffalo|NY|14207|(716) 292-3791|https://www.upstatedistrict.org
+o17479656307181|Prince of Peace|42.9185|-78.7247||2311 George Urban Blvd|Depew|NY|14043|(716) 685-2216|http://www.popdepew.org/
+o175829324116113|Knights Creek Church|42.1196|-78.0250||2987 County Road 9|Scio|NY|14880|(585) 593-1718
+o177099624421647|Tree of Life Worship Centre|42.8945|-78.6187||6090 Broadway|Lancaster|NY|14086|(716) 685-2898|http://treeoflifeworshipcentre.org/
+o177539712001255|Bolivar United Methodist Church|42.0658|-78.1659|methodist|80 Friendship St|Bolivar|NY|14715|(585) 928-2224|https://www.bumcny.org/
+o177775468034389|Deerhurst Presbyterian Church|42.9688|-78.8577|presbyterian|257 Deerhurst Park Blvd|Buffalo|NY|14223|(716) 875-1962|http://www.deerhurstchurch.org/
+o177780795569132|The Redeemed Christian Church of God - The Chosen Generation Parish|42.9820|-78.8222|pentecostal|1021 Niagara Falls Blvd|Amherst|NY|14226|(716) 609-0665
+o17943552262641|Humphrey Baptist Church|42.2068|-78.5375|baptist|4444 Humphrey Rd|Humphrey|NY|14741|(716) 945-2795|http://Www.facebook.com/HumphreyBaptistChurch
+o179568937531564|Immanuel Lutheran Church|42.4609|-78.9388|lutheran|40 S Chapel St|Gowanda|NY|14070|(716) 532-4342|http://www.immanueleaston.com
+o179883812331622|Lake View Community Church|42.7100|-78.9347|nondenom|2043 Lakeview Rd|Lake View|NY|14085|(716) 627-5978|http://lvccny.org
+o180022257472425|Anchor Church|42.9489|-78.8442||310 Starin Ave|Buffalo|NY|14216|(716) 218-9812
+o181715916500784|FellowshipWorld Church|42.9112|-78.8430||878 Humboldt Pkwy|Buffalo|NY|14211|(716) 299-8476|http://www.myfellowshipworld.com/
+o181995655406770|Buffalo Covenant Church|42.9582|-78.8470||786 Kenmore Ave|Buffalo|NY|14216|(716) 835-1794
+o18209319386818|Springbook Bible Chapel|42.8399|-78.7681||390 Center Rd|West Seneca|NY|14224|(716) 675-6375|http://springbrookbiblechapel.com/contactus.html
+o183370418526640|Emmanuel Temple SDA Church|42.8879|-78.8047|adventist|115 Gold St|Buffalo|NY|14206|(716) 885-7772|https://emmanueltempleny.adventistchurch.org/
+o184145991951533|The Sanctuary Church Buffalo|42.9181|-78.7248||2311 George Urban Blvd|Depew|NY|14043|(716) 507-5093
+o184149924886383|Progressive Church of God in Christ Inc.|42.8244|-78.8440|pentecostal|54 Glenwood Ave|Lackawanna|NY|14218|(716) 235-8999
+o184444397778689|Brick By Brick Fellowship|42.9595|-78.6993||212 Harding Rd|Amherst|NY|14221|(716) 276-8062|http://www.brickbybrickchurch.com/
+o184746376742706|Iglesia Cristiana Pentecostal Jesus Es El Camino|42.7173|-78.0892|pentecostal|5965 Oatka Rd|Warsaw|NY|14569|||||es
+o185628157438778|Little Genesee Seventh Day Baptist Church|42.0262|-78.2064|baptist|8265 Main St|Little Genesee|NY|14754|(585) 928-1857
+o185833957240059|Christian Faith & Cultural Society|42.0870|-78.0613||5850 Bolivar Rd|Wellsville|NY|14895|(585) 593-6246
+o186069916809613|Brooklyn Free Methodist Church|42.4332|-78.7492|methodist|9387 E Otto Springville Rd|East Otto|NY|14729|(716) 541-4750|http://www.eastottofmc.com/
+o186155952007996|Revelation Missionary Baptist Church|42.8960|-78.8391|baptist|833 Fillmore Ave|Buffalo|NY|14212|(716) 892-1055|http://www.ccguitars.com
+o186709458758425|New Testament Revival Cathedral|42.9359|-78.8175||987 Kensington Ave|Buffalo|NY|14215|(800) 728-7825
+o186843231218124|House Of Prayer Interdenominational Church|42.9037|-78.8318||116 Walden Ave|Buffalo|NY|14211|(716) 896-5875
+o187230475563933|Living Faith Church|42.8356|-78.7135||1907 Center Rd|West Seneca|NY|14224|(716) 674-3030|http://www.livingfaithfmc.com/
+o187297146039289|Redeemer Lutheran Church|42.6453|-78.6835|lutheran|8740 Supervisor Ave|Colden|NY|14033|(716) 941-5419|http://www.redeemerlutherancolden.org/
+o187534597925568|Ascension Church|42.9353|-78.8474||96 Jewett Pkwy|Buffalo|NY|14214|(716) 884-6362
+o187615514373057|NorthPoint Free Will Baptist Church West Seneca|42.8288|-78.7693|baptist|3615 Seneca St Ste L|West Seneca|NY|14224|(716) 671-2331|http://npchurchwny.com/
+o187727581748816|First Centennial Missionary Baptist Church|42.9001|-78.8586|baptist|273 High St|Buffalo|NY|14204|(716) 884-7925|http://ucmbuffalo.org
+o18780821539431|Upper Room Church of God in Christ - Food Distribution Center|42.9201|-78.8543|pentecostal|131 Florida St|Buffalo|NY|14208|(716) 893-6987|http://upperroomgospel.org
+o188222021317013|Java Village Baptist Church|42.6700|-78.4354|baptist|4552 Route 78 Main Street|Java|NY|14083|(716) 532-6057|http://www.javabaptist.com/
+o188469681758848|Linwood Church of Christ|42.9370|-78.8409|churchofchrist|2523 Main St|Buffalo|NY|14214|(716) 832-7171|http://h2oandghost.blogspot.com/2009/07/obeying-gospel.html
+o189015389340844|New Macedonia FBH Church of God of the Americas|42.8760|-78.8268|pentecostal|132 Scoville Ave|Buffalo|NY|14206|(716) 825-9230
+o189124852728995|Good Shepherd Lutheran Church|42.9805|-78.8344|lutheran|2669 Sheridan Dr|Tonawanda|NY|14150|(716) 832-5390|http://goodshepherdtona.org/
+o189140157367309|Recovery Church Union Road|42.9381|-78.7551||4600 Union Rd|Cheektowaga|NY|14225|(716) 202-0293|https://www.recovery.church/church-location/recovery-church-union-road
+o189567337279384|Silver Springs United Methodist Church|42.6595|-78.0838|methodist|11 Church St|Silver Springs|NY|14550|(585) 493-5546|http://www.umc.org
+o190005764082639|Crossroads Nazarene Church|42.5317|-78.4589|nazarene|369 W Main St|Arcade|NY|14009|(585) 492-5395|http://www.ArcadeCrossroads.com/
+o190942708095764|Expressway Assembly of God|42.9324|-78.7993|pentecostal|260 Eggert Rd|Buffalo|NY|14215|(716) 893-8112|https://expresswayag.org/
+o191259459617957|God's Temple of Grace Church|42.9146|-78.8120||42 Haven St|Buffalo|NY|14211|(716) 895-2638|https://linktr.ee/42havenst
+o192075005466249|Cheektowaga Community Baptist Church|42.9209|-78.7399|baptist|670 Dick Rd|Cheektowaga|NY|14225|(716) 684-7248|http://www.cheektowagabaptist.org/
+o192353004153510|St. Nicodemus' Lutheran Church|42.7618|-78.5428|lutheran|12029 Liberia Rd|East Aurora|NY|14052|(716) 652-6611
+o192382583367315|Salem United Church|42.8369|-78.3949||1325 Clinton Street Rd|Bennington|NY|14011|(585) 721-6461
+o192537625745235|Emmanuel Temple Church|42.9324|-78.8271||701 Kensington Ave|Buffalo|NY|14215|(716) 834-8577
+o192768506723999|Faith Community Chapel|42.9796|-78.2080||4131 Rose Rd|Batavia|NY|14020|(585) 343-4165
+o193053681198377|First Baptist Church|42.3348|-78.4590|baptist|27 S Main St|Franklinville|NY|14737|(716) 676-5262|http://www.franklinvillefbc.org/
+o194070189569855|St Bartholomew's Anglican Church|42.9819|-78.8284|episcopal|2368 Eggert Rd|Tonawanda|NY|14150|(716) 831-1777|http://www.stbartston.org/
+o194401015572558|Orchard Park Community Church|42.7698|-78.7192|nondenom|7451 Quaker Rd|Orchard Park|NY|14127|(716) 662-0850|http://www.opcommunitychurch.org/
+o194920985799649|Olean Community Church|42.0746|-78.4604|nondenom|145 S 26th St|Olean|NY|14760|(716) 372-3681|http://www.oleancommunitychurch.org/
+o194990281210359|River of Life International|42.8352|-78.7135||1907 Center Rd|West Seneca|NY|14224|(716) 777-2704|https://subsplash.com/u/-K2MZC3/give
+o195203757613603|All Saints Church|42.9576|-78.9030|||Buffalo|NY|14207|(716) 875-8183|https://www.allsaintsrcchurch.com/
+o195258133977650|Walls Memorial AME Zion Church|42.9122|-78.8485|methodist|455 Glenwood Ave|Buffalo|NY|14208|(716) 886-6527|https://wallsmemorialbuffalo.org/
+o195535333763464|Holy Apostles SS. Peter and Paul|42.8795|-78.8443|catholic|660 Smith St|Buffalo|NY|14210|(716) 854-8971
+o195605990721862|Jordan Grove Missionary Baptist|42.9402|-78.8088|baptist|1264 Kensington Ave|Buffalo|NY|14215|(716) 833-6100
+o196058579537041|St. Andrew's Church|42.9804|-78.8777||1525 Sheridan Dr|Buffalo|NY|14217|(716) 873-6716
+o196457380407013|Lord of Life Lutheran Church|42.8831|-78.7084|lutheran|1025 Borden Rd|Cheektowaga|NY|14043|(716) 668-8000|http://lordoflife.us/
+o197428214062858|Pembroke Community Church|42.9973|-78.4347|nondenom||Pembroke|NY|14036|(585) 599-3196
+o197462216741855|Southtowns Christian Center|42.7068|-78.9194||6619 Southwestern Blvd|Lake View|NY|14085|(716) 627-2183|http://www.sccministries.org/
+o197681976307228|St Aidan's Episcopal Church|42.9001|-78.5026|episcopal|13021 W Main St|Alden|NY|14004|(716) 937-6922|https://www.episcopalassetmap.org/dioceses/diocese-western-new-york/list/st-aidan-episcopal-church
+o19805563093738|Buffalo Catholic Diocese|42.9306|-78.8766|catholic|1219 Elmwood Ave|Buffalo|NY|14222|(716) 882-1080|https://www.buffalodiocese.org
+o198239552089160|iglesia fuente de vida|42.9089|-78.8904||279 Rhode Island St|Buffalo|NY|14213|||||es
+o198542200843094|The Well|42.8433|-78.7903||2784 Seneca St|West Seneca|NY|14224|(716) 404-9355
+o198588006498621|Care-A-Van Ministries|42.9986|-78.1883||PO Box 1611|Batavia|NY|14021|(585) 343-0328|http://www.cavministries.org/
+o19903635788024|Curtis Park Presbyterian Church|42.9798|-78.8245|presbyterian|748 Woodland Dr|Buffalo|NY|14223|(716) 834-3534|http://www.pbywny.org/a/
+o199210524173719|New Beginnings Ministries Of Buffalo|42.9144|-78.8252||1047 E Ferry St|Buffalo|NY|14211|(716) 308-8649
+o199893318060556|People Community Church|42.8789|-78.8581|nondenom|472 Swan St|Buffalo|NY|14204|(716) 842-6446|https://www.ucc.org/
+o200087598603145|Friends-Jesus Christ United Church of Christ|42.9326|-78.8467|ucc|2314 Main St|Buffalo|NY|14214|(716) 844-8469
+o200907803998081|First Congregational Church|42.7488|-78.0074|ucc|7205 Perry Center Rd|Perry|NY|14530|(585) 237-3565|http://www.perrycenterchurch.org/
+o201196462571268|Elton Baptist Church|42.4509|-78.4291|baptist|10331 Marble Springs Rd|Delevan|NY|14042|(716) 353-4156|http://www.eltonbaptistchurch.com
+o201490949669700|Christ Crusaders Assembly Church|42.9123|-78.8569||225 Glenwood Ave|Buffalo|NY|14208|(716) 553-7050
+o201687724523934|First Baptist Church Pavilion|42.8833|-78.0209|baptist|10956 Lake St|Pavilion|NY|14525|(585) 584-3179|https://sites.google.com/view/first-baptist-church-pavilion/home
+o202832478706917|Faith Word Fellowship International|42.9235|-78.8024||28 Edison Ave|Buffalo|NY|14215|(716) 458-0312|http://www.faithwordfellowship.org/
+o202967954192417|West Falls Bible Church|42.7061|-78.6819|nondenom|1823 Davis Rd|Aurora|NY|14170|(716) 652-8824|http://westfallsbiblechurch.org/
+o203879963427962|Bible Fellowship Center|42.9927|-78.9650|nondenom|1136 Baseline Rd|Grand Island|NY|14072|(716) 773-3748|http://bfcgi.org/
+o204306828178232|St. Luke's Anglican Church|42.7785|-78.5981|episcopal|591 Porterville Rd|East Aurora|NY|14052|(716) 783-0607|https://www.stlukesacna.org/
+o205440631759395|Pleasant Grove Missionary Baptist Church|42.8851|-78.8615|baptist|226 Cedar St|Buffalo|NY|14204|(716) 856-6321|http://www.pleasantgrovebc.com
+o205518284463380|True Vine Christian Center|42.9184|-78.7981||25 Avery Pl|Cheektowaga|NY|14225|(716) 844-8858|http://truevinechristincenter.com
+o205968474477719|Genesis Community Church|42.9084|-78.8499|nondenom|106 Kingsley St|Buffalo|NY|14208|(716) 882-8284|https://genesis-community-church-ny.hub.biz
+o20611083053676|Believers Chapel West Campus|42.1096|-78.5038||2522 W 5 Mile Rd|Allegany|NY|14706|(716) 397-8016|http://livingouttruth.com
+o206466662924071|Grace Bible Baptist Church|42.2486|-78.7979|baptist|201 Rock City St|Little Valley|NY|14755|(716) 265-0938|http://www.gbbclv.com/
+o207630712458669|Corfu United Presbyterian Church|42.9611|-78.4057|presbyterian|63 Alleghany Rd|Corfu|NY|14036|(585) 599-6414|http://corfuchurch.org/
+o208348040029578|Coldspring Church of God in Christ Jesus|42.9141|-78.8557|pentecostal|107 Verplanck St|Buffalo|NY|14208|(716) 882-2052
+o208803446049657|Warsaw Church of Christ-formerly at Varysburg|42.7401|-78.1341|churchofchrist|46 W Buffalo St|Warsaw|NY|14569|(585) 786-8625
+o208973774728425|God's Way of Life Restoration, Deliverance and Healing Center|42.9145|-78.8459|pentecostal|491 E Ferry St|Buffalo|NY|14208|(716) 881-9981
+o209229724515981|Agape Church|42.9194|-78.8517|episcopal|224 Northland Ave|Buffalo|NY|14208|(716) 768-0943
+o209364002002166|Living Water Fellowship|42.9179|-78.7940||382 Pine Ridge Rd|Cheektowaga|NY|14225|(716) 931-9003|http://www.yellowpages.com/cheektowaga-ny/living-water-fellowship
+o209539588133457|Augustana Lutheran Church|42.9972|-78.8499|lutheran|3143 Eggert Rd|Tonawanda|NY|14150|(716) 832-5720|https://www.augustanaonline.org/
+o210032360583124|Calvary Christian Church|42.9283|-78.8902||25 Hawley St|Buffalo|NY|14213|(716) 883-1413
+o21032596130288|Bread of Life Church|42.8539|-78.8267||1638 South Park Ave|Buffalo|NY|14220|(716) 827-7866
+o210881595034656|North Park Wesleyan Church|42.2170|-78.2725|methodist|32 Spring St|Cuba|NY|14727|(585) 968-2347|http://www.northparkwesleyan.com/
+o214003070138018|Southtown Church of Christ|42.8549|-78.8316|churchofchrist|16 Good Ave|Buffalo|NY|14220|(716) 828-9080
+o21500354187113|Living Hope Fellowship|42.9805|-78.8989||955 Sheridan Dr|Tonawanda|NY|14150|(716) 875-3323|https://www.youtube.com/channel/UClToY71E60JOmE2Rn7D8hng
+o215320097890210|Forest Avenue Christian Church|42.9278|-78.8930||168 Forest Ave|Buffalo|NY|14213|(716) 883-7633
+o216383642870909|Adoptive Work For Christ|42.9072|-78.8265||1441 Genesee St|Buffalo|NY|14211|(716) 563-9420
+o216785809385131|River of Faith Christian Church|42.9224|-78.7984||1565 E Delavan Ave|Cheektowaga|NY|14215|(888) 244-7963
+o216964158647467|Knox Evangelical Presbyterian Church|42.9682|-78.8781|presbyterian|2595 Elmwood Ave|Kenmore|NY|14217|(716) 873-2423|https://linktr.ee/knoxepc
+o218489778050305|Our Lady of the Sacred Heart|42.7990|-78.7968|catholic|3148 Abbott Rd|Orchard Park|NY|14127|(716) 824-2935|http://olshop.org/
+o218536623641740|The Light Church|42.9587|-78.8745||1517 Kenmore Ave|Buffalo|NY|14217|(716) 799-1177|http://www.TheLightChurchBFLO.com/
+o218591587296755|Greater Emmanuel Temple, "The Church of Champions"|42.9587|-78.8186||57 St Johns Parkside St|Buffalo|NY|14210|(716) 322-0528|https://giv.li/8rcxek
+o218910561722128|Batavia Assembly of God|42.9978|-78.1675|pentecostal|24 N Spruce St|Batavia|NY|14020|(585) 343-8521|http://www.bataviaassembly.com/
+o219161434319666|Our Savior Lutheran Church|42.5022|-78.6876|lutheran|431 Waverly St|Springville|NY|14141|(716) 592-4344|http://www.oursaviorspringville.org
+o219212355843814|The Light of the World Church in Buffalo NY|42.9073|-78.7956||1092 Walden Ave|Buffalo|NY|14211|(210) 931-2112
+o219268945755790|Our Savior Lutheran Church|42.9172|-78.8530|lutheran|26 Brunswick Blvd|Buffalo|NY|14208|(716) 885-1108|http://Oursaviorbuffalo.org/
+o219521695592052|St Gerard's Church|42.9327|-78.8338||317 Leroy Ave|Buffalo|NY|14214|(716) 895-5761
+o219614212778458|United in Christ Community Church|42.3646|-78.1342|nondenom|NY-19|Belfast|NY|14711|(585) 365-8810
+o220469042191002|Harvest Field Ministries|42.0775|-78.4343||406 W State St #8|Olean|NY|14760|(716) 372-3711|https://tithe.ly/give_new/www/
+o222456465065704|Forever Kids|42.9446|-78.6730||5423 Genesee St|Lancaster|NY|14086|(716) 451-2067|http://www.lovejoy.org/families
+o222818061363744|Wesleyan Church of Orchard Park|42.7328|-78.7216|methodist|7295 Ellicott Rd|Orchard Park|NY|14127|(716) 662-9842|http://www.opwc.org/
+o223021701417705|St. Patrick's Catholic Church|42.0255|-78.6266|catholic|5823 Church St|Limestone|NY|14753|(716) 925-8596
+o223228573375187|Spirit of Truth Urban Ministry|42.8879|-78.8048||115 Gold St|Buffalo|NY|14206|(716) 536-6769|http://www.jesusonblast.com/
+o223467591214997|First Timothy Missionary Baptist Church|42.9076|-78.8260|baptist|1463 Genesee St|Buffalo|NY|14211|(716) 896-6401
+o223734073318871|Harvest Bible Chapel Buffalo|42.7574|-78.7773||4520 California Rd|Orchard Park|NY|14127|(716) 844-8111|http://harvestbuffalo.org/
+o224375223134473|Prayer Tower Cathedral|42.9374|-78.8149||1075 Kensington Ave|Buffalo|NY|14215|(716) 832-8205|http://www.prayertowercathedral.com
+o224632228645921|Community of Grace Church|42.9916|-78.7402||1300 Maple Rd|Amherst|NY|14221|(716) 575-6866|http://cogamherst.org/
+o225225138044960|Forest Lawn Chapel|42.9279|-78.8638||Forest Lawn Cemetery|Buffalo|NY|14214
+o225318539337896|Mount Carmel Baptist Church|42.9196|-78.8551|baptist|130 Northland Ave|Buffalo|NY|14208|(716) 882-1593|https://www.superpages.com/bp/buffalo-ny/mt-carmel-baptist-church-L...
+o227344236738157|Bingham Hall|42.4070|-78.6111||5381 Depot St|West Valley|NY|14171|(716) 942-3825|http://bingham-hall.com
+o229514744269544|Grace Tabernacle Church of God in Christ|42.8851|-78.8513|pentecostal|539 William St|Buffalo|NY|14206|(716) 856-7620|http://thegracetabeenaclechurch.com/
+o230021116260090|Obi Community Church|42.0835|-78.2607|nondenom|1948 NY-305|Cuba|NY|14727|(585) 933-7205|http://www.obicommunitychurch.org/
+o230046492606684|Roberts Memorial Church|42.3229|-78.8671||111 South St|Cattaraugus|NY|14719|(716) 257-3326|http://www.robertsfmc.org/
+o230966128388805|Nazareth Missionary Baptist Church|42.9410|-78.8106|baptist|475 Berkshire Ave|Buffalo|NY|14215|(716) 831-9038
+o230992218475718|New Hope Church Of God By Faith|42.9137|-78.8584|pentecostal|175 Woodlawn Ave|Buffalo|NY|14208|(716) 881-4350|http://aol.com/
+o231369501969007|Bethesda World Harvest International Church|42.9108|-78.8658||1365 Main St|Buffalo|NY|14209|(716) 884-3607|https://bwhic.com/
+o231531560142109|Revive Wesleyan|42.5087|-78.6677|methodist|11 W Main St|Springville|NY|14141|(716) 649-6335|http://www.revivewesleyan.com/springville
+o23230031853031|Little Valley Wesleyan Church|42.2542|-78.8105|methodist|704 Erie St|Little Valley|NY|14755|(716) 938-6190|http://www.wesleyan.org
+o233218721830457|MacAlpine Community Church|42.9283|-78.8141|nondenom|2700 Bailey Ave|Buffalo|NY|14215|(716) 893-0208|http://www.macalpinechurch.com
+o233596644574415|Center Road Baptist Church|42.8408|-78.7671|baptist|412 Center Rd|West Seneca|NY|14224|(716) 675-6545|http://centerroadbaptist.com/
+o234407801306020|Pentecostal Temple|42.8917|-78.8544|pentecostal|618 Jefferson Ave|Buffalo|NY|14204|(716) 852-5502|http://Ptcogic.com/
+o234586364651399|New Beginning Church of God|42.9422|-78.8212|pentecostal|75 Hewitt Ave|Buffalo|NY|14215|(716) 833-0086
+o236149586940593|St Luke AME Zion Church|42.9151|-78.8524|methodist|314 E Ferry St|Buffalo|NY|14208|(716) 883-0961|http://www.yellowpages.com/buffalo-ny/mip/st-luke-ame-church-5025087
+o236834016543704|King Solomon Holiness Church|42.8829|-78.8522|pentecostal|92 Monroe St|Buffalo|NY|14206|(716) 847-0078
+o236846221643611|Sandusky Baptist Church|42.4970|-78.3854|baptist|11487 NY-98|Freedom|NY|14065|(716) 492-4133
+o236992337611436|Grace Evangelical Lutheran Church (Buffalo, New York)|42.8639|-78.8267|lutheran||Buffalo|NY|||http://www.gracelutheranbuffalo.com/
+o23724689278870|Elohim Pentecostal Church|42.9114|-78.8834|pentecostal|461 W Utica St|Buffalo|NY|14213|(716) 491-7693
+o23870205913556|Vessel Church|42.9629|-78.7251||111 Youngs Rd|Amherst|NY|14221|(716) 388-7141|http://vesselchurch.org/
+o238800678245852|Wayside Presbyterian Church|42.7457|-78.9030|presbyterian|5017 Lake Shore Rd|Hamburg|NY|14075|(716) 627-2150|http://www.waysidepch.org/
+o238936653305615|First Baptist Church of Elma|42.8068|-78.6357|baptist|1301 Bowen Rd|Elma|NY|14059|(716) 217-0603|http://firstbaptistelma.com/
+o239103906618482|Versailles United Methodist Church|42.5191|-78.9918|methodist|11817 Main St|Versailles|NY|14168|(716) 532-2630
+o239612980553023|Woodside Chapel|42.8456|-78.8103||675 Abbott Rd|Buffalo|NY|14220
+o240991011336866|Epworth Hall|42.6982|-78.0212||3943 Perry Ave|Castile|NY|14549
+o241077238620866|Christian Fellowship Baptist Church|42.9748|-78.8230|baptist|765 Niagara Falls Blvd|Amherst|NY|14226|(716) 835-2899|http://www.cfcamherst.org
+o241886781964153|Saving Grace Ministries Inc|42.9097|-78.8135||2025 Bailey Ave|Buffalo|NY|14211|(716) 893-1840|http://www.sgmworld.org/
+o242294803858425|North Darien Bible Church|42.9409|-78.3390|nondenom|9762 Simonds Rd|Corfu|NY|14036|(585) 547-9646|http://www.northdarien.com/
+o242787602565558|Calvary Baptist Church|42.9189|-78.6986|baptist|410 French Rd|Depew|NY|14043|(716) 684-3534|http://calvaryes.org/
+o243409692321673|My Father's House Ministries|42.8251|-78.6805||140 Pound Rd|Elma|NY|14059|(716) 655-1389|https://mfhelma.org/
+o244742002042422|Sts. Cyril & Methody Macedonian Orthodox Church|42.7961|-78.8032|orthodox|4785 Lake Ave|Hamburg|NY|14219|(716) 823-9292|https://www.cyrilmethody.com/
+o244805590950498|Epic Church|42.0753|-78.4349||411 W Henley St|Olean|NY|14760|(716) 372-0207|http://Epicolean.org/
+o247265749855193|Town Line Lutheran Church|42.8922|-78.5776|lutheran|1159 Town Line Rd|Alden|NY|14004|(716) 684-1467|http://Townlinelutheran.org/
+o247499816138995|Darien Disciple Church|42.9022|-78.3512||1951 Broadway Rd|Darien Center|NY|14040|(585) 547-3525
+o248646914884264|Mortons Corners Baptist Church|42.5254|-78.7646|baptist|12994 Mortons Corners Rd|Springville|NY|14141|(716) 592-2703|https://www.mortonscornersbaptistchurch.com/
+o249223751049310|Unity of Williamsville|42.9656|-78.7107||6511 Main St|Amherst|NY|14221|(716) 870-8709
+o249255664873792|Brighton Community Baptist Church|42.9908|-78.8276|baptist|1225 Brighton Rd|Tonawanda|NY|14150|(716) 832-4889|http://laibaptistchurchbuffalo.org/
+o249356243164243|Mt. Hope Community Church|42.8954|-78.8259|nondenom|1326 Broadway|Buffalo|NY|14212|(716) 602-6676
+o249464820585888|Heritage Aflame Ministries|42.0662|-78.1676||348 Main St|Bolivar|NY|14715|(585) 928-2366|http://www.heritageaflame.org
+o249683447005678|Rehoboth House of Prayer|42.9054|-78.8311||1301 Genesee St|Buffalo|NY|14211|(240) 472-6126|http://www.houseofprayer.today/
+o249864469737949|covenant united methodist church|42.8329|-78.7552|methodist|539 Main St|West Seneca|NY|14224|(716) 674-6869
+o250281153172559|Faith United Methodist Church|42.8991|-78.6659|methodist|5505 Broadway|Lancaster|NY|14086|(716) 683-5293|http://www.faithlancaster.org
+o250301155025595|NorthPoint Free Will Baptist Church|42.9196|-78.6867|baptist|321 Columbia Ave|Depew|NY|14043|(716) 683-2921|http://www.npdepew.com/
+o25041724199784|Village Church|42.9114|-78.8730||181 W Utica St|Buffalo|NY|14222|(716) 544-0246|http://villagechurchbflo.com/
+o250914881620900|Agape Bible Fellowship|42.7813|-78.6458|nondenom|598 Buffalo Rd|East Aurora|NY|14052|(716) 655-5008|https://www.agapebible.net/
+o251777582173420|Victory Temple Church of God|42.9113|-78.8323|pentecostal|186 Box Ave|Buffalo|NY|14211|(716) 891-8957
+o252065444543839|Church In The Wind|42.8722|-78.8200||1526 Clinton St|Buffalo|NY|14206|(716) 824-8713|http://www.sonsofgodmc.org
+o252366711668038|First Baptist Church|42.2160|-78.6372|baptist|5049 US-219|Great Valley|NY|14741|(716) 212-9138|http://Www.1stBaptistGreatValley.org/
+o252511337720278|Bethel Lutheran Church|42.0386|-78.3319|lutheran|79 Brooklyn St|Portville|NY|14770|(716) 933-6699|http://bethelportvilleny.org/index.htm
+o253604898167752|St Jude's Episcopal Church|42.8541|-78.8253|episcopal|124 Macamley St|Buffalo|NY|14220|(716) 824-4322
+o25400276629152|Winchester Community Church|42.8679|-78.7862|nondenom|909 Harlem Rd|West Seneca|NY|14224|(716) 824-2900|http://www.wincc.org/
+o254973956532598|St Mary's Church|42.3304|-78.8675|catholic|36 Washington St|Cattaraugus|NY|14719|(716) 257-9351|http://www.route74catholics.org
+o256026270311802|Word of Faith Church of God In Christ|42.9110|-78.8548|pentecostal|299 E Utica St|Buffalo|NY|14208|(716) 882-0682
+o256097513325717|Kenilworth United Church of Christ|42.9689|-78.8253|ucc|45 Dalton Dr|Buffalo|NY|14223|(716) 835-4120|https://kenilworthucc.org/
+o256156888064127|Wales Center Community Baptist Church|42.7686|-78.5336|baptist|12150 Big Tree Rd|Wales|NY|14169|(716) 652-2453|http://wccbc.org/
+o256332417828945|Sardinia Seventh-day Adventist Church|42.5520|-78.5077|adventist|12820 Genesee Rd|Sardinia|NY|14030|(716) 560-5536
+o256483344096650|Buffalo Missionary Pentecostal Church|42.8977|-78.8858|pentecostal|224 Hudson St|Buffalo|NY|14201|(716) 884-6989|https://www.chamberofcommerce.com/buffalo-ny/pentecostal-churches
+o25661348634556|The Garden Church Buffalo|42.9483|-78.8690||2358 Delaware Ave|Buffalo|NY|14216|(716) 877-0023|http://Gardenchurchbuffalo.com/
+o256741653499895|Buffalo Hispanic SDA Church|42.9993|-78.8745|adventist|4229 Delaware Ave|Tonawanda|NY|14150|(716) 260-1828
+o25675875251969|Change Center Church Atlanta|42.8927|-78.8556|||Buffalo|NY|||http://www.thechangecenteratlanta.com/
+o257433099472264|St Peter's Episcopal Church|42.9722|-78.8154|episcopal|205 Longmeadow Rd|Buffalo|NY|14226|(716) 832-9764|http://stpeterseggertsville.org
+o257958971170864|First Baptist Church|42.4661|-78.9387|baptist|149 N Water St|Gowanda|NY|14070|(716) 532-3252|https://www.kjvchurches.com/churches/united-states/new-york/gowanda/first-baptist-church-146
+o258100859508446|Great Valley Community Church|42.2165|-78.6372|nondenom|5063 US-219|Great Valley|NY|14741|(716) 945-4375
+o259266016706076|Hedstrom Memorial Baptist Church|42.8818|-78.7510|baptist|55 Losson Rd|Cheektowaga|NY|14227|(716) 668-1182
+o259857387152390|Little Valley United Methodist Church|42.2505|-78.7982|methodist|109 Court St|Little Valley|NY|14755|(716) 938-6150|http://www.littlevalleyumc.org/
+o260124891538756|Rock Glen Baptist Church|42.6804|-78.1184|baptist|4311 NY-19|Silver Springs|NY|14550|(585) 786-8430|http://rockglenbaptistchurch.com/
+o260411852926060|Ebenezer United Church of Christ|42.8339|-78.7520|ucc|630 Main St|West Seneca|NY|14224|(716) 674-4566|http://Ebenezerucc.church/
+o261114150878543|Providence Baptist Church|42.9237|-78.8168|baptist|2 Kermit Ave|Buffalo|NY|14215|(716) 896-6032|http://www.fbcia.org
+o261114435966429|City of Winners Ministry|42.9328|-78.8459||2335 Main St|Buffalo|NY|14214|(716) 400-2356
+o261127721521930|Trinity United Methodist Church|42.9736|-78.8227|methodist|711 Niagara Falls Blvd|Amherst|NY|14226|(716) 835-7711|http://trinityamherst.org/
+o262246629435479|Memorial Temple Cogic|42.8970|-78.8416|pentecostal|800 Sycamore St|Buffalo|NY|14212|(716) 894-0616|https://memorial-temple-cogic.hub.biz/
+o262487261315592|Fresh Fire Worship Center|42.0609|-78.3757||1331 Portville Olean Rd|Westons Mills|NY|14788|(716) 790-8132|http://www.freshfirewc.org
+o263337915240247|St. James House of Prayer Church of God In Christ|42.9065|-78.8625|pentecostal|1221 Michigan Ave|Buffalo|NY|14209|(716) 881-3097|http://www.stjameshouseofprayer.com/
+o263664816310400|The Bread Of Life Revival Ministries|42.9071|-78.8372||799 Northampton St|Buffalo|NY|14211|(716) 896-3137
+o26399069787708|Ministry Body of Christ|42.9389|-78.8383||20 Pannell St|Buffalo|NY|14214|(716) 616-9907
+o263994835418959|Good Samaritan Church of God in Christ|42.9445|-78.7902|pentecostal|261 Cleveland Dr|Cheektowaga|NY|14215|(716) 833-5388|http://www.goodsamaritancollege.com
+o264345605397661|Evangel Assembly of God|42.9899|-78.6898|pentecostal|8180 Greiner Rd|Buffalo|NY|14221|(716) 688-4941|http://evangelbuffalo.org/
+o264685588714381|Allegany Baptist Church|42.0958|-78.4774|baptist|3236 Maple Ave|Allegany|NY|14706|(716) 372-9029|http://www.alleganybaptist.org/
+o265230043250880|Iglesia Fieles Discipulos de Jesucristo|42.9199|-78.8913||195 Lafayette Ave|Buffalo|NY|14213||https://www.facebook.com/FDJBuffaloNY|||es
+o265675122331063|New Direction Christian Fellowship|42.9133|-78.8389||1449 Fillmore Ave|Buffalo|NY|14211|(716) 895-4916|https://new-direction-christian-fellowship.hub.biz
+o266079458885981|Our Lady of Victory-Father Bakers|42.9568|-78.9028|catholic|127 Chadduck Ave|Buffalo|NY|14207|(716) 447-2502
+o266097910243117|Alden Christian Fellowship|42.8873|-78.5516||923 Two Rod Rd|Alden|NY|14004|(716) 937-6436|http://aldenchristianfellowship.org/
+o266647639805635|Sword of the Spirit Ministries|42.9276|-78.8405||300 Kensington Ave|Buffalo|NY|14214|(716) 832-6791|http://www.sosmchurch.com/
+o266876809995334|Attica Presbyterian Church - New York|42.7997|-78.2055|presbyterian||Attica|NY||(585) 591-2982|http://atticafirstpresbyterian.com/
+o267010604459985|Faith Fellowship Church|42.9904|-78.5571||11478 Main Rd|Clarence|NY|14031|(716) 759-6632|http://faithfellowshipclarence.org/
+o267143826202481|Immanuel Ministries|42.6710|-78.4356||4530 NY-78|Java|NY|14083|(716) 353-2863|http://www.immanuelministries.us/
+o267946416753513|Buffalo Revival Gospel Church|42.9545|-78.8225||Presbyterian Church|Buffalo|NY|14214|(416) 829-0375|http://www.trgchurch.com/
+o267976149449361|St. Johns Community Church|42.3307|-78.8632|nondenom|28 Ellicott St|Cattaraugus|NY|14719
+o268278109616428|Riverside Baptist Church|42.9537|-78.9003|baptist|346 Ontario St|Buffalo|NY|14207|(716) 876-3994|http://WWW.RBCHURCH14207.ORG/
+o268296097671636|Church On Tap|42.9876|-78.6764||5205 Harris Hill Rd|Clarence|NY|14221|(716) 856-2337|http://www.churchontap.com/
+o268316749069721|New Testament Church|42.7097|-78.0133||7080 Standpipe Rd|Perry|NY|14530|(585) 250-0168|http://ntcperry.org/
+o268322563235071|Iglesia de Dios Casa de Restauracion y Misericordia|42.8456|-78.8104||675 Abbott Rd|Buffalo|NY|14220|(716) 482-2162|https://www.youtube.com/@Casaderestauracion-RMH|||es
+o269104452375117|St Mark's Episcopal Church|42.7676|-78.7413|episcopal|6595 E Quaker St|Orchard Park|NY|14127|(716) 662-4418|http://www.stmarksop.org/
+o269134245568175|St. Nicholas Ukrainian Catholic Church|42.8816|-78.8395|catholic|308 Fillmore Ave|Buffalo|NY|14206|(716) 852-7566|http://www.stnbuffalo.com/
+o269186859014158|Saints Peter and Paul Church, Williamsville, NY|42.9601|-78.7607||5127 Main St|Buffalo|NY|14221
+o269972378506979|Nickel City Church|42.9684|-78.8791||2608 Elmwood Ave|Kenmore|NY|14217|(716) 235-1650|https://nickelcitychurch.com/
+o270311543536550|White Rock Missionary Baptist Church|42.9111|-78.8478|baptist|480 E Utica St|Buffalo|NY|14208|(716) 882-1356
+o270325435665786|Calvary Chapel of the Niagara Frontier|42.8284|-78.6369|nondenom|2090 Bowen Rd|Elma|NY|14059|(716) 714-5727|http://www.calvarychapelniagara.org/
+o270386902263420|State Tabernacle Church of God|42.9125|-78.8565|pentecostal|234 Glenwood Ave|Buffalo|NY|14208|(716) 886-3012|http://www.statetabernaclecogic.com/
+o270463794384735|St Paul's Lutheran Church|42.7224|-78.6670|lutheran|53 W Falls Rd|West Falls|NY|14170|(716) 652-9197|http://saintpaulschurch.com/
+o270475763486267|Buffalo Sandstone Church|42.9655|-78.7190|baptist|6301 Main St|Buffalo|NY|14221|(716) 259-1990|http://www.livingstonebuffalo.org/
+o270527477267179|Good Will Community Church|42.9242|-78.7768|nondenom|2926 Genesee St|Cheektowaga|NY|14225|(716) 893-1371|http://www.gwccny.org
+o27054530766062|H P Everlasting Life Church Of God In Christ|42.9085|-78.8392|pentecostal|1280 Fillmore Ave|Buffalo|NY|14211|(716) 541-4895
+o270587481570146|Catholic Charities|42.9143|-78.7538|catholic|3719 Union Rd Ste 214|Buffalo|NY|14225|(716) 681-7394|http://www.catholiccharitiesusa.org
+o271060726486340|Buffalo Friends Meeting Quakers|42.9188|-78.8688|quaker|1272 Delaware Ave|Buffalo|NY|14209|(716) 892-8645|https://www.buffaloquakers.org/
+o271412032987925|Valley View Baptist Church|42.2428|-78.7770|baptist|5416 Route 353|Little Valley|NY|14755|(716) 938-6240|http://www.valleyviewbaptist.com
+o271794976910574|Saint Philomena R.C. Church|42.3435|-78.4513|catholic|26 Plymouth Ave|Franklinville|NY|14737|(716) 945-4966|http://www.tcsfh.org/
+o272112753126939|Alden Community Church|42.8983|-78.4790|nondenom|1400 Sullivan Rd|Alden|NY|14004|(716) 937-7329|http://www.aldencommunitychurch.com/
+o272451995451850|St. John Community Church of Eden|42.6526|-78.8948|nondenom|2871 E Church St|Eden|NY|14057|(800) 728-7825
+o272523243750203|Bright Way Baptist Church|42.3181|-78.8672|baptist|23 Gail Dr|Cattaraugus|NY|14719|(716) 361-8639|http://BrightWayBaptist.com/
+o272596526243459|West Clarksville Baptist Church|42.0891|-78.2518|baptist|9003 Daggett Hollow Rd|Clarksville|NY|14715|(585) 209-8006|http://westclarksvillebaptist.church/
+o273807201373962|Eastern District - Lutheran Church-missouri Synod|42.9597|-78.7619|lutheran|5111 Main St|Williamsville|NY|14221|(716) 634-5111|https://lcmsed.org
+o273845565603306|Gowanda Assembly Of God|42.4732|-78.9428|pentecostal|78 Allen St|Gowanda|NY|14070|(716) 532-5038|http://www.gowandaassembly.com
+o27387306358084|Restoration Temple Evangelistic Ministry|42.9229|-78.7957||1638 E Delavan Ave|Cheektowaga|NY|14215
+o274104280401694|Gethsemane Full Gospel Church|42.9071|-78.7971|pentecostal|1050 Walden Ave|Cheektowaga|NY|14211|(716) 893-0228|https://gethsemane-full-gospel.hub.biz/
+o274469508969172|Old Landmark Church of God In Christ|42.8995|-78.8540|pentecostal|896 Jefferson Ave|Buffalo|NY|14204|(716) 884-9020
+o274866262669185|United Church of Warsaw|42.7397|-78.1322||22 S Main St|Warsaw|NY|14569|(585) 786-3868|http://www.ucwarsaw.org/
+o275049487004943|Hananiah Lutheran Church|42.9004|-78.8441|lutheran|900 Genesee St|Buffalo|NY|14211|(716) 240-9476|http://PHOTO.COM/
+o275861835550838|First Baptist Church|42.1635|-78.9690|baptist|39 Main St|Randolph|NY|14772|(716) 358-6722|http://fbcrandolphny.org/
+o276080959112758|RiverRock Church|42.9179|-78.8947||410 East St|Buffalo|NY|14207||http://riverrock-church.org
+o276481309244334|Seventh Day Church of God Outreach Ministries|42.9146|-78.8482|pentecostal|431 E Ferry St|Buffalo|NY|14208|(716) 510-7044|https://www.youtube.com/channel/UCNqHEpmNaq-CzgNFUDlvHLQ
+o27668214953430|First Church of Christ, Scientist|42.9595|-78.8653||27 Myron Ave|Buffalo|NY|14217|(716) 877-5054
+o276827591156393|Centerville United Methodist Church|42.4984|-78.2208|methodist||Centerville|NY
+o276870490550986|The Greater Royal Worship Center|42.8743|-78.8262||1335 Clinton St|Buffalo|NY|14206|(716) 906-6490|http://grwcchurchapp.churchtrac.com/
+o276915850025244|Mt Aaron Missionary Baptist|42.8954|-78.8560|baptist|538 Genesee St|Buffalo|NY|14204|(716) 856-8035|https://www.mtaaronbaptistchurch.com
+o278024133478004|WNY District of the Wesleyan Church|42.6962|-78.8088|methodist|4669 Pinecrest Ter|Eden|NY|14057|(716) 646-0282|http://wnydistrict.com/
+o278110327651366|Pilgrim Missionary Baptist Church|42.8906|-78.8659|baptist|665 Michigan Ave|Buffalo|NY|14203|(716) 854-4880|http://www.pilgrimbaptistbflo.org/
+o278346088970017|Evangelistic Temple and Community|42.9230|-78.8503||92 Hedley Pl|Buffalo|NY|14208|(716) 882-1432
+o279245986811666|Holy Trinity Ukrainian Orthodox Church|42.8936|-78.7505|orthodox|200 Como Park Blvd|Cheektowaga|NY|14227|(716) 684-0738|http://www.holytrinitybuffalo.com/
+o280177995168302|Resurrection Life|42.8703|-78.7560||2145 Old Union Rd|Cheektowaga|NY|14227|(716) 656-8995|https://reslife.breezechms.com/give/online
+o281000519505991|OP Living Water Church|42.7806|-78.7901||3766 Abbott Rd|Orchard Park|NY|14127|(503) 757-1319|http://www.oplivingwater.org/
+o281009462232088|Richmond Avenue Methodist Episcopal Church|42.9149|-78.8810|methodist|535 W Ferry St|Buffalo|NY|14222|(716) 882-6984|http://en.wikipedia.org/wiki/Richmond_Avenue_Methodist-Episcopal_Church
+o281211548528585|Grace Evangelical Lutheran Church|42.8519|-78.8086|lutheran|174 Cazenovia St|Buffalo|NY|14210|(716) 822-0553|http://www.gracechurchbuffalo.org/
+o281330104698100|Clarence Global Methodist Church|42.9878|-78.6092|methodist|10205 Greiner Rd|Clarence|NY|14031|(716) 759-8921|http://www.clarencechurch.com/
+o28203109357476|First Lutheran Church|42.7964|-78.8270|lutheran|66 Arthur Ave|Blasdell|NY|14219|(716) 825-3192
+o28621158852391|Harvesters Full Gospel|42.8267|-78.6972|pentecostal|2172 Transit Rd|West Seneca|NY|14224|(716) 675-2459
+o2892702585509|Chaffee Community Baptist Church|42.5671|-78.4787|baptist|13510 Grove St|Chaffee|NY|14030|(716) 496-7380|http://www.abc-usa.org
+o29659161048823|Collins Friends Meeting|42.4965|-78.9189|quaker|2345 Main St|Collins|NY|14034|(716) 532-1393
+o30089934777547|God's Tabernacle of Praise|42.9119|-78.8153|pentecostal|1787 Genesee St|Buffalo|NY|14211|(716) 939-2423
+o30158092837933|Christ Episcopal Church (Belvidere, New York)|42.2528|-78.0753|episcopal||Belmont|NY
+o30585126206349|Cool JC Region 2|42.9006|-78.8539||943 Jefferson Ave|Buffalo|NY|14204|(716) 886-2199|http://www.grtchurch.org/
+o30657990065378|Grace United Church of Christ|42.9224|-78.8246|ucc|875 E Delavan Ave|Buffalo|NY|14215|(716) 892-4167|http://www.ucc.org
+o30774908316985|Lancaster Community Baptist Church|42.8937|-78.5947|baptist|520 Ransom Rd|Lancaster|NY|14086|(716) 683-7307
+o31431723095047|Solomon's Porch Ministries|42.3330|-78.7619|||Little Valley|NY|14755|(716) 560-7767
+o32061858227918|Seek God First karen Baptist church|42.9569|-78.9030|baptist|127 Chadduck Ave|Buffalo|NY|14207||https://youtu.be/qEi0qnw5RZE
+o33138483347441|New Life Harvest COGIC|42.9077|-78.8135|pentecostal|1947 Bailey Ave|Buffalo|NY|14211|(716) 897-1096
+o335379979814|St John Neumann Parish|42.6998|-78.4482||3854 Main St|Strykersville|NY|14145|(585) 457-3222|https://sjnchurch.org/
+o34366181736049|Epic Church|42.9545|-78.6940||6707 Transit Rd|Williamsville|NY|14221|(716) 320-0102|http://www.epicchurchbuffalo.com
+o34467872317043|The Portageville Chapel|42.5671|-78.0457|baptist|3043 Pike St|Genesee Falls|NY|14536|(585) 468-1088|http://www.portagevillechapel.org/
+o34601351641988|The Brothers of Mercy Wellness Campus|42.9692|-78.5927||4520 Ransom Rd|Clarence|NY|14031|(716) 759-6985|https://brothersofmercy.org/
+o35533495677304|Wesleyan Church Of Hamburg|42.7509|-78.8116|methodist|4999 McKinley Pkwy|Hamburg|NY|14075|(716) 649-6335|http://wchamburg.org
+o35646695407459|Iglesia de Dios Manantial de Vida Volviendo a la Senda Antigua Inc.|42.9019|-78.8555||343 E North St|Buffalo|NY|14204|(716) 491-2461|http://www.youtube.com/user/3guerrero20|||es
+o36654888306319|First Trinity Lutheran Church|42.9972|-78.8235|lutheran|1570 Niagara Falls Blvd|Tonawanda|NY|14150|(716) 835-2220
+o36878143610853|Machias Fellowship Church|42.4193|-78.5006||3556 Roszyk Hill Rd|Machias|NY|14101|(716) 353-8286|http://www.ccmachias.com
+o36975745830810|House of Prayer SBC Inc|42.1662|-78.6956|baptist|122 Highland Ave|Salamanca|NY|14779|(716) 265-2391
+o37260301331815|Humboldt Parkway Baptist Church|42.9136|-78.8430|baptist|790 Humboldt Pkwy|Buffalo|NY|14211|(716) 896-4363|http://memorialbaptistchurch.net
+o37397937366597|Tried Stone Baptist Church|42.9137|-78.8441|baptist|559 Woodlawn Ave|Buffalo|NY|14208|(716) 886-0329|https://tried-stone-bapt-church.hub.biz
+o38459297643926|St Paul's Lutheran Church|42.9638|-78.8014|lutheran|4007 Main St|Amherst|NY|14226|(716) 835-0407|http://www.stpaulseggertsville.com/
+o38773623675168|The Master's Plan Cafe|42.4187|-78.9752||9586 Railroad St|Dayton|NY|14041|(716) 725-9229|http://www.themastersplancafe.org/
+o38811575197454|Edison Street Community Church|42.9235|-78.8024|nondenom|28 Edison Ave|Buffalo|NY|14215|(716) 895-8337|http://edisonscc.org/
+o39620613974207|Cornerstone of Wisdom Ministries|42.9223|-78.7984||1565 E Delavan Ave|Cheektowaga|NY|14215
+o40313333763332|Cleveland Heights Christian Church|42.9438|-78.7547||4774 Union Rd|Cheektowaga|NY|14225|(716) 632-3332|http://www.chccchurch.com
+o40349196170454|New Cedar Grove Life Changing Church|42.9330|-78.7706|baptist|100 Old Maryvale Dr|Cheektowaga|NY|14225|(716) 893-8467
+o40429634824433|Abundant Life COGIC|42.9216|-78.8338|pentecostal|629 E Delavan Ave|Buffalo|NY|14211|(716) 393-6455
+o4117918421070|Bethel Tabernacle United Holy|42.8812|-78.8497||668 Clinton St|Buffalo|NY|14210|(716) 856-7843
+o41245928217967|PHLOW Church|42.9126|-78.8570||P.O. Box 1485|Buffalo|NY|14215||https://linktr.ee/phlowchurch23
+o41514948897299|Riceville Community Church|42.4491|-78.5997|nondenom|5207 Gooseneck Rd|Ashford|NY|14171|(716) 942-6688
+o41992059086669|New Hope Assembly of God|42.4729|-78.1047|pentecostal||Hume|NY|14735|(585) 567-2077
+o42505015008043|Christ United Methodist Church|42.0923|-78.4273|methodist|633 Linwood Ave|Olean|NY|14760|(716) 372-3495|http://www.christumcolean.org/
+o43210038457685|Dayspring Church of God of Prophecy|42.9263|-78.8141|pentecostal|2628 Bailey Ave|Buffalo|NY|14215|(716) 892-9530|http://www.youtube.com/dayspringcogop
+o43289246884028|St. Mary's Church|42.6594|-78.0845||23 Church St|Silver Springs|NY|14550|(585) 493-5265
+o44654221340776|Calvary Chapel of Perry, NY|42.7121|-78.0095|nondenom|181 Main St S|Perry|NY|14530|(585) 237-2720|https://linktr.ee/CCPerry
+o44684765982841|Evangelical Church Christ For Nations|42.9449|-78.9036||66 Peoria St|Buffalo|NY|14207|(716) 553-2699|https://twitter.com/cnncchurch
+o45008620719856|Oasis World Outreach Center|42.9682|-78.8786||2595 Elmwood Ave|Kenmore|NY|14217|(716) 866-2901|https://oasisworldoutreachcenter.churchtrac.com/
+o45092081856179|Christian Congregation in the United States|42.9595|-78.7717||4855 Main St|Amherst|NY|14226|(716) 839-3473|http://www.myfellowshipworld.com
+o45817775216531|Greater Apostolic House of Prayer|42.9136|-78.8389|pentecostal|1455 Fillmore Ave|Buffalo|NY|14211|(716) 895-9633|http://greaterahop.org/
+o46849461465136|Mt Zion Christian Assembly|42.0818|-78.4212||321 Front St|Olean|NY|14760|(716) 373-7127|http://www.mtzionca.com/
+o47203522289625|Machias United Methodist Church|42.4209|-78.4934|methodist|9735 Main St RR16|Machias|NY|14101|(716) 353-4641|https://www.unyumc.org
+o47292436917138|Kingdom Dimension Ministries|42.9312|-78.8311||582 Kensington Ave|Buffalo|NY|14214|(716) 768-3786
+o47591408987352|Faith Bible Church|42.0331|-78.1989|nondenom|8137 Main|Genesee|NY|14754|(585) 928-1856|http://www.fbcny.com/
+o47811211301033|Maryvale Drive Presbyterian Church|42.9115|-78.8384|presbyterian|40 Box Ave|Buffalo|NY|14211|(716) 892-4426|http://www.pbywny.org/churches/maryvale-drive-presbyterian-church
+o48061367533937|First Congregational Church Of North Collins|42.5988|-78.9400|ucc|10385 Main St|North Collins|NY|14111|(716) 337-9811|http://www.firstchurchnorthcollins.org/
+o4836405006186|ICM Jersey St - Buffalo NY|42.9004|-78.8888||219 Jersey St|Buffalo|NY|14201|(716) 881-2051|https://www.cicm1b.org/
+o50643682866480|Franklinville Free Methodist Church|42.3333|-78.4597|methodist|41 S Main St|Franklinville|NY|14737||http://ffmcontheweb.com
+o50897915382797|Group Ministries|42.9115|-78.8538||1333 Jefferson Ave|Buffalo|NY|14208|(716) 259-8030|https://groupministries.com
+o51072613430699|Five Mile Baptist Church|42.1558|-78.5033|baptist|3624 5 Mile Rd|Allegany|NY|14706|(716) 373-1832|http://fivemilebaptist.org/
+o5161701501299|First Spiritualist Temple of East Aurora NY|42.7670|-78.6092||29 Temple Pl|East Aurora|NY|14052|(716) 652-5018|https://firstspiritualisttemple.com/
+o51782545918259|Delaware Avenue Methodist Episcopal Church|42.8936|-78.8753|methodist|339 Delaware Ave|Buffalo|NY|14202
+o53016742687697|Truth and Love In Christ Church|42.9517|-78.7372||1230 Wehrle Dr|Amherst|NY|14221|(716) 631-3638
+o53172949684374|New Story Church|42.9845|-78.8796||3200 Elmwood Ave|Buffalo|NY|14217|(716) 302-2124|http://newstorybuffalo.com/
+o53359240206996|Bliss Baptist Church|42.5800|-78.2553|baptist|3402 Main St|Bliss|NY|14024|(585) 322-9950|http://blissbaptistchurch.placeweb.site
+o5451285628564|Woodlawn Church of Christ|42.7964|-78.8477|churchofchrist|3691 4th St|Hamburg|NY|14219|(716) 823-2949|http://woodlawnchurchofchrist.com
+o55368705499933|Northgate Church|42.9416|-78.9044||60 Hertel Ave|Buffalo|NY|14207|(716) 276-3870|http://www.northgatebuffalo.com/
+o55615988029075|St John's Evangelical Lutheran Church|42.8557|-78.7536|lutheran|3512 Clinton St|West Seneca|NY|14224|(716) 668-2152|http://saintjohnsws.org/
+o55749321822286|Silver Lake Institute|42.7006|-78.0226||46 Wesley Rd|Castile|NY|14549|(585) 237-6639|http://elitsac.org/Instituteinfo.htm
+o56153900326976|The Church of Pentecost - PIWC Buffalo District|42.9157|-78.7944|pentecostal|314 Pine Ridge Rd|Cheektowaga|NY|14225|(716) 424-0605|http://www.instagram.com/buffalo.piwc
+o56264465687352|Greater Faith Bible Tabernacle|42.9327|-78.8016||391 Edison Ave|Buffalo|NY|14215|(716) 893-7963
+o56456690174144|Everpresent Church|42.9980|-78.1830||4 Batavia City centre|Batavia|NY|14020|(585) 297-3155|http://Everpresentchurch.com/
+o57042311771377|Rehoboth Ministries Worship|42.9400|-78.8914||1020 Grant St|Buffalo|NY|14207|(716) 874-4393|http://rehoboth1020.wixsite.com/rehoboth
+o57089440569695|River's Edge United Methodist Church|42.0394|-78.3408|methodist|10 N Main St|Portville|NY|14770|(716) 933-6397|http://www.riversedgeumc.com/
+o5754742384886|North Collins Wesleyan Church|42.5967|-78.9285|methodist|10470 Bantle Rd|North Collins|NY|14111|(716) 337-3219|http://www.NorthCollinsChurch.com/
+o58485513961167|Trinity Baptist Church|42.9350|-78.8141|baptist|2926-2928 Bailey Ave|Buffalo|NY|14215|(716) 835-5955|http://tbcnj.org
+o58751625673757|Caneadea United Methodist Church|42.3881|-78.1528|methodist|8932 NY-19|Caneadea|NY|14717|(585) 365-8213|https://www.unyumc.org/resources/church/caneadea-umc
+o59213065047807|Church 180|42.8719|-78.8091||1824 Clinton St|Buffalo|NY|14206|(716) 336-4878
+o59570136962403|St. Gerard's Roman Catholic Church|42.9235|-78.8134|catholic|2525 Bailey Ave|Buffalo|NY|14215
+o59690888215008|New Miracle Temple of God|42.9407|-78.8067||1321 Kensington Ave|Buffalo|NY|14215|(716) 259-8219|http://newmiracletempleofgod.placeweb.site
+o59982319474492|Seneca Street United Methodist Church|42.8704|-78.8334|methodist|1218 Seneca St|Buffalo|NY|14210|(716) 368-8914|http://senecastreet.org/
+o60598900729496|St Simon's Episcopal Church|42.8529|-78.8084|episcopal|200 Cazenovia St|Buffalo|NY|14210|(716) 822-1900|https://www.ssbuffalo.org/
+o6101615430042|Buffalo First Church of The Nazarene|42.9586|-78.8650|nazarene|1270 Kenmore Ave|Buffalo|NY|14216|(716) 876-3322
+o61086229313686|St John Ukranian Catholic Church|42.9869|-78.8780|catholic|3275 Elmwood Ave|Buffalo|NY|14217|(716) 873-5011|http://www.ukrainiansofbuffalo.com
+o61891102657131|City of Refuge Church|42.1516|-78.3230||3624 Hedden Hollow Rd|Cuba|NY|14727|(716) 968-9091|http://www.cityofrefugechurch.org/
+o63033912837055|Fellowship Wesleyan Church|42.8104|-78.7031|methodist|1645 Southwestern Blvd|West Seneca|NY|14224|(716) 675-9245|http://www.fellowshipwesleyan.org
+o64689813859031|Peniel Franco-Haitian SDA church|42.9597|-78.7614|adventist|5125 Main St|Buffalo|NY|14221|(716) 536-7542
+o64846481290472|Mount Zion Church of God Holiness|42.9230|-78.8469|pentecostal|32 Oakgrove Ave|Buffalo|NY|14208|(716) 885-3365
+o64998199084509|New Hope Baptist Church|42.9160|-78.8058|baptist|2090 Genesee St|Buffalo|NY|14211|(716) 883-0821|http://Newhopebuffalo.org/
+o66181044757756|Varysburg Valley Gospel Church|42.7626|-78.3139||2442 Main Street (Route 20A)|Sheldon|NY|14167|(585) 535-4017
+o6739165325292|Franklinville C&MA Church|42.3421|-78.4503||7813 Pine St|Franklinville|NY|14737|(716) 676-3314
+o675572241135|First Presbyterian Church|42.0396|-78.3419|presbyterian|19 N Main St|Portville|NY|14770|(716) 933-6426|http://www.portville-presbyterian.org
+o67739006412500|Pentecostal Tabernacle|42.0222|-78.6577|pentecostal|6367 Limestone Run Rd|Carrollton|NY|14753|(716) 925-7146
+o68318146821043|Annunciation Family Life Center & Holy Cross Greek Orthodox Chapel|42.9471|-78.6198|orthodox|5992 Genesee St|Lancaster|NY|14086|(716) 882-9485
+o6837484418549|First United Church of Christ|42.8721|-78.8047|ucc|1940 Clinton St|Buffalo|NY|14206|(716) 822-7263|http://www.firstuccbuffalo.com
+o68820426032015|Try Jesus Ministries|42.8783|-78.8403||938 E Eagle St|Buffalo|NY|14210|(716) 783-7076|https://www.chamberofcommerce.com/.../8613489-try-jesus-ministries
+o69350164655203|Grace In Community Church|42.8891|-78.5669|nondenom|11269 Broadway|Alden|NY|14004|(716) 685-4141|https://www.graceincommunitychurch.com/
+o70080747255557|Primera Iglesia Metodista Unida|42.8919|-78.8882||62 Virginia St|Buffalo|NY|14201|(716) 845-6097|https://primera-iglesia-metodista-unida.hub.biz|||es
+o70157962747874|Lakawanna Aic Church|42.8274|-78.8481|||Buffalo|NY
+o70415171778280|St Stephens Bethlehem United|42.9500|-78.7567||750 Wehrle Dr|Amherst|NY|14225|(716) 632-4226|http://www.ssbucc.com/
+o72032510038184|Bethel Buffalo|42.9149|-78.8622||1525 Michigan Ave|Buffalo|NY|14209|(716) 886-1650|http://www.bethelbuffalo.org/
+o73462881490721|Bible Baptist Church Friendship NY 14739|42.2064|-78.1355|baptist|43 W Main St|Friendship|NY|14739|(585) 973-7158
+o74067374810323|Mother of Divine Grace Church|42.9331|-78.7704||120 Old Maryvale Dr|Cheektowaga|NY|14225|(716) 834-8488
+o74143252700162|St. Michael and All Angels|42.9440|-78.8005||81 Burke Dr|Buffalo|NY|14215|(716) 836-0220|http://www.stmichaelsbuffalo.org/
+o74766653394160|Thewellbuffalo|42.8434|-78.7902||2784 Seneca St|Buffalo|NY|14224|(716) 822-1985|https://www.thewellbuffalo.com
+o74921900655448|Iglesia de Dios Camino al Cielo|42.9279|-78.8929||168 Forest Ave|Buffalo|NY|14213|||||es
+o75538531578316|Emmanuel Temple Youth Ministries|42.8881|-78.8512||300 Adams St|Buffalo|NY|14212|(716) 853-9055|http://groupspaces.com/EmmanuelTempleYouthMinistries/
+o75612532960555|True bethel|42.8791|-78.8599||472 Swan St|Buffalo|NY|14204|(716) 217-0628|http://truebethel.com
+o76155954539319|Greater Joy Baptist Church|42.9274|-78.8285|baptist|18 Sussex St|Buffalo|NY|14215
+o76933914159509|New Zion Baptist Church|42.9001|-78.8573|baptist|318 High St|Buffalo|NY|14204|(716) 883-2250|http://www.zionmissionary.com
+o77128592473258|Deliverance Temple COGIC|42.8882|-78.8467|pentecostal|177 Sherman St|Buffalo|NY|14212|(716) 856-6271|https://www.chamberofcommerce.com/.../7869310-deliverance-temple
+o77589925457368|Calvary Full Gospel Church|42.9716|-78.8737|pentecostal|66 Somerton Ave|Buffalo|NY|14217|(716) 876-1455|https://www.calvaryfgcbuffalony.com/
+o79980272744744|New Apostolic Church|42.1624|-78.9790|pentecostal|11 School St|Randolph|NY|14772||http://www.nac-usa.org/
+o80338825795211|Open Door Church of God in Christ|42.9143|-78.8230|pentecostal|1103 E Ferry St|Buffalo|NY|14211|(716) 896-4691
+o80491553270247|Unity Baptist Church|42.8900|-78.8630|baptist|183 Sycamore St|Buffalo|NY|14204|(716) 845-5039
+o8097485560472|New Jerusalem COGIC|42.9286|-78.8377|pentecostal|38 Verdun Ave|Buffalo|NY|14214|(716) 832-2524
+o81233218516402|Farmersville Center Community Church|42.3893|-78.3731|nondenom|9038 RT-98|Farmersville|NY|14737|(716) 474-7474
+o81531309950338|Lighthouse Baptist Church|42.5298|-78.4706|baptist|3113 NY-39|Yorkshire|NY|14173|(716) 492-5401
+o82703871229709|The Church in Buffalo|42.9376|-78.8414||2540 Main St|Buffalo|NY|14214|(716) 908-3200|https://thechurchinbuffalo.wixsite.com/welcome
+o8283509712955|Wonder Church|42.8711|-78.8737||395 Ganson St|Buffalo|NY|14203|(631) 253-8727|http://wonderchurch.org/
+o82992681509593|Transhumanist Church Of Buffalo|42.9221|-78.8892|||Buffalo|NY|14213|(757) 759-2951
+o83193822538048|Faith United Church of Christ|42.6491|-78.7414|ucc|8651 Boston State Rd|Boston|NY|14025|(716) 941-3529|http://www.faithunitedchurchucc.com/
+o83265728111426|Dai Bao Trang Nghiem|42.8875|-78.8069||194 Ludington St|Buffalo|NY|14206|(716) 931-5887
+o83582514122735|First Christian Church|42.4182|-78.4939|disciples|9656 Main St|Machias|NY|14101|(716) 353-4171|https://fccmforhope.org/about-us/
+o83628943042306|Franciscan Sisters of Allegany and Associates|42.0876|-78.4871||115 E Main St|Allegany|NY|14706|(716) 373-0200|http://www.alleganyfranciscans.org/
+o84131618206386|Bible Tabernacle|42.9077|-78.6753||66 Laverack Ave|Lancaster|NY|14086|(716) 683-0135
+o84199722069243|Open Praise Full Gospel Baptist Church|42.8941|-78.8392|pentecostal|761 Fillmore Ave|Buffalo|NY|14212|(716) 895-8955|http://www.openpraise.org/
+o84802748454839|House Of Mercy Evangelical Ministries|42.9217|-78.8338||254 Chelsea Pl|Buffalo|NY|14215
+o85323522422956|First Baptist Church of East Aurora|42.7785|-78.5982|baptist|591 Porterville Rd|East Aurora|NY|14052|(716) 652-2145|http://www.firstbaptistofea.org/
+o86103623182078|Bible Believers Baptist Church|42.8674|-78.7263|baptist|751 French Rd|Cheektowaga|NY|14227|(716) 208-5149|http://www.biblebbc.com/
+o86132692957046|Calvary Heights Baptist Church|42.7973|-78.6353|baptist|981 Bowen Rd|Elma|NY|14059|(716) 655-1988|http://www.calvaryheightsbc.com/contact.html
+o86529840595133|Grace Mission Church|42.9416|-78.8901||165 Germain St|Buffalo|NY|14207|(716) 939-4545
+o89023004791323|Pike Community Church|42.5562|-78.1533|nondenom|52 E Main St|Pike|NY|14130|(585) 493-2250|https://pbygenval.org
+o89875774493366|St. Philip's Episcopal Church Parish Hall|42.9279|-78.8285|episcopal|15 Fernhill Ave|Buffalo|NY|14215|(716) 834-0334|https://www.youtube.com/@specbuffalo
+o90266591812876|Grace Gospel Church|42.8980|-78.6621||5575 Broadway|Lancaster|NY|14086|(716) 706-0900|http://www.ggcwny.org
+o90493643686535|Kenmore Presbyterian Church|42.9776|-78.8678|presbyterian|576 Delaware Rd|Buffalo|NY|14223|(716) 875-7600|https://www.kenpres.org/
+o90801045631397|Joy Community Church|42.4160|-78.4928|nondenom|9572 Main St|Machias|NY|14101|(716) 353-5443|http://www.joy-community-church.net/
+o91078591802237|First Love Christian Fellowship|42.9150|-78.6975||3144 George Urban Blvd|Depew|NY|14043|(716) 685-0401|http://firstlovechurchwny.org/
+o911615468122|Christ Gospel Church|42.8095|-78.7109|pentecostal|22 Hazel Ct|Orchard Park|NY|14224|(716) 677-9522|http://www.livestream.com/cgcii
+o91345006860746|Freedom Baptist Church|42.4845|-78.3341|baptist|438 Freedom Rd|Freedom|NY|14065|(585) 496-4539|http://Freedombaptistwny.com/
+o91533277774438|Centerpointe Community Church|42.9167|-78.6806|nondenom|56 Burlington Ave|Depew|NY|14043|(716) 391-1023|http://www.centerpointecommunitychurch.com/
+o91724972186424|Tabernacle of Praise|42.9171|-78.8019|pentecostal|2205 Genesee St|Buffalo|NY|14211|(716) 259-9653|http://www.tabernacleofpraisebuffalo.com/
+o92700019898357|Powerhouse Church of God in Christ|42.8962|-78.8187|pentecostal|1515 Broadway|Buffalo|NY|14212|(716) 259-9065
+o92925045584593|First Congregational Church|42.6726|-78.4365|ucc|Holland Rd & Route 78|Java Center|NY|14083|(585) 457-3115
+o94030350479396|Unity Fellowship Church|42.9115|-78.8818||335 Richmond Ave|Buffalo|NY|14222|(347) 238-9299|http://www.unityfellowshipchurch.org/mainsite/
+o94396386769542|Iglesia De Dios Fuente de Vida|42.9323|-78.8000||260 Eggert Rd|Buffalo|NY|14215|||||es
+o95005319584912|Buffalo Chin Emmanuel Church|42.9597|-78.9126||74 Riverdale Ave|Buffalo|NY|14207|(317) 459-7520
+o95097811328594|Greater Praise Tabernacle|42.8854|-78.8453||706 William St|Buffalo|NY|14206|(716) 852-5922
+o95470633083653|St. Matthews Episcopal Church|42.8710|-78.8347|episcopal|1182 Seneca St|Buffalo|NY|14210|(716) 822-4830|http://stmatthewsbuffalo.org
+o96330800812302|Faith United Presbyterian Church|42.9834|-78.8790|presbyterian|3150 Elmwood Ave|Buffalo|NY|14217|(716) 875-9550|http://faithunitedpresbyterian.org
+o96368773333855|R2R Ministry|42.9334|-78.3390||9936 Simonds Rd|Corfu|NY|14036|(585) 993-3144|http://r2rministries.com/
+o96785799086841|The Church Project|42.2175|-78.2740||38 E Main St|Cuba|NY|14727|(951) 526-9272|http://thechurchproject.org/
+o97178302818653|Free Methodist Church Buffalo|42.8919|-78.8884|methodist|62 Virginia St|Buffalo|NY|14201|(973) 517-2576|https://youtu.be/2Neo2Y0Or98
+o97457617214069|Bellville Wesleyan Church|42.3396|-78.2500|methodist|8968 Rush Creek Rd|Caneadea|NY|14717|(585) 968-3040
+o97465438454335|The City Church|42.9968|-78.1809||210 E Main St #2|Batavia|NY|14020|(585) 343-6895|http://www.thecitychurch.com/
+o97741771728|First Baptist Church|42.6520|-78.8949|baptist|2809 E Church St|Eden|NY|14057|(716) 992-4229|https://firstbaptistchurchofedenny.com/
+o9840659489819|First Baptist Church|42.6433|-78.5453|baptist|125 N Main St|Holland|NY|14080|(716) 537-2700
+o98448189365404|Pilgrim - St Luke's United Church of Christ|42.9114|-78.8815|ucc|335 Richmond Ave|Buffalo|NY|14222|(716) 885-9443|https://pilgrimstlukes.org/
+o99859304989763|Gainesville United Methodist Church|42.6402|-78.1339|methodist|7 S Main St|Gainesville|NY|14066|(585) 493-9560|http://www.umc.org/
+o99977503877439|Bright Morning Star Baptist Church|42.9124|-78.8545|baptist|292 Glenwood Ave|Buffalo|NY|14208|(716) 931-9250|http://bmschurchbuffalony.com/
+w100572880|Open Bible Baptist Church|42.9993|-78.8745|baptist|4229 Delaware Avenue|Tonawanda|NY|14150|(716) 695-3584|https://openbiblecares.org
 w1009527065|Holy Spirit Catholic Church|42.9470|-78.8675|catholic|85 Dakota Street|Buffalo|NY|14216|(716) 875-8102|https://catholiccbn.com/
 w1018182702|Grace Point Alliance|42.9583|-78.8192||39 Kenmore Avenue|Amherst|NY|14226|(716) 834-4345|https://gracepointalliance.com/
 w1018192544|Cornerstone Community Church|42.9578|-78.8208|nondenom|49 Capen Boulevard|Buffalo|NY|14214|(716) 834-3069|https://www.cornerstoneoncapen.com/
 w1018702704|Central Park United Methodist Church|42.9431|-78.8377|methodist|216 Beard Avenue|Buffalo|NY|14214|(716) 833-3193|https://www.centralparkcomplex.com/
-w1019951648|Gospel Temple Church of God|42.9411|-78.8385|pentecostal|143 Beard Avenue|Buffalo|NY|14214|(716) 833-3302
-w1024482117|Christ The King Chapel|42.9252|-78.8508|||Buffalo|NY|||https://www.canisius.edu/student-experience/faith-service/campus-ministry/christ-king-chapel
+w1019951648|Gospel Temple Church of God|42.9411|-78.8385|pentecostal|143 Beard Avenue|Buffalo|NY|14214|(716) 833-3302|https://church-near-me.com
+w1024482117|Christ The King Chapel|42.9252|-78.8508|catholic|2001 Main St|Buffalo|NY|14208|(716) 888-2420|https://www.canisius.edu/student-experience/faith-service/campus-ministry/christ-king-chapel
 w1024498306|Lincoln Memorial United Methodist Church|42.9199|-78.8590|methodist|641 Masten Avenue|Buffalo|NY|14208|(716) 884-7664|https://www.lincolnumcbuffalo.com/
-w1024498310|Midtown Bible Church|42.9197|-78.8605|nondenom|1722 Main Street|Buffalo|NY|14209|(716) 884-5203
-w1060174971|Immanuel Evangelical Lutheran Church|42.8900|-78.8082|lutheran|1084 East Lovejoy Street|Buffalo|NY|14206
-w1060663355|St. Mary's Orthodox Church|42.8812|-78.7262|orthodox|940 Losson Road|Depew|NY|14043|||Su 10:00
+w1024498310|Midtown Bible Church|42.9197|-78.8605|nondenom|1722 Main Street|Buffalo|NY|14209|(716) 884-5203|http://www.midtownbiblechurch.com
+w1060174971|Immanuel Evangelical Lutheran Church|42.8900|-78.8082|lutheran|1084 East Lovejoy Street|Buffalo|NY|14206|(716) 896-8035|http://immanuellutheranchurch.com
+w1060663355|St. Mary's Orthodox Church|42.8812|-78.7262|orthodox|940 Losson Road|Depew|NY|14043|(716) 671-5067|https://stmarysonlosson.com/|Su 10:00
 w1060906861|Our Lady Help of Christians Catholic Church|42.9261|-78.7538|catholic|4125 Union Road|Buffalo|NY|14225|(716) 276-9288|https://www.cheektowagacatholicfamily.org/
-w1075140536|Charity Baptist Church|42.9416|-78.8925|baptist||Kenmore|NY
-w1089346818|Revive Wesleyan East Aurora Campus|42.7685|-78.6213|methodist|364 Main Street|East Aurora|NY|14052
-w1089346819|St. Matthias' Episcopal Church|42.7684|-78.6208|episcopal|374 Main Street|East Aurora|NY|14052
-w1089346830|Baker Memorial Methodist Church|42.7677|-78.6219|methodist|345 Main Street|East Aurora|NY|14052||https://www.bakerchurch.org/
-w1089504382|Saints Theodore Orthodox Christian Church|42.9594|-78.7487|orthodox|96 Los Robles Street|Buffalo|NY|14221||https://ststheodore.org/
+w1075140536|Charity Baptist Church|42.9416|-78.8925|baptist|350 Austin St|Kenmore|NY|14207|(716) 341-8879|http://www.cbcbuffalo.com/
+w1089346818|Revive Wesleyan East Aurora Campus|42.7685|-78.6213|methodist|364 Main Street|East Aurora|NY|14052|(716) 649-6335|http://revivewesleyan.com/
+w1089346819|St. Matthias' Episcopal Church|42.7684|-78.6208|episcopal|374 Main Street|East Aurora|NY|14052|(716) 652-0377|http://www.saintmatthiaschurch.org/
+w1089346830|Baker Memorial Methodist Church|42.7677|-78.6219|methodist|345 Main Street|East Aurora|NY|14052|(716) 652-0500|https://www.bakerchurch.org/
+w1089504382|Saints Theodore Orthodox Christian Church|42.9594|-78.7487|orthodox|96 Los Robles Street|Buffalo|NY|14221|(716) 634-6712|https://ststheodore.org/
 w1091285280|Saint Stanislaus Catholic Church|42.8882|-78.8404|catholic|348 Peckham Street|Buffalo|NY|14206|(716) 854-5510|https://eastbuffalocatholic.org/
 w109625433|Saint Mary of the Assumption Catholic Church|42.9039|-78.6759|catholic|1 Saint Marys Hill|Lancaster|NY|14086|(716) 683-6445|https://bdclfamily.com/
 w109625478|Our Lady of Pompeii Catholic Church|42.9083|-78.6803|catholic|167 Laverack Avenue|Lancaster|NY|14043|(716) 683-6445|https://bdclfamily.com/
-w1118968132|Saint Patrick's Episcopal Church|42.9185|-78.7393|catholic|1395 George Urban Boulevard|Buffalo|NY|14225
-w112628194|First Bible Baptist Church|42.9292|-78.6729|baptist|555 Central Avenue|Lancaster|NY|14086
-w112643096|Holy Mother of the Rosary Cathedral|42.8926|-78.5987||6298 Broadway Street|Lancaster|NY|14086
-w119506005|Macedonia Baptist Church|42.8862|-78.8674|baptist||Buffalo|NY
-w119506012|St. Paul's Cathedral|42.8829|-78.8762||128 Pearl Street|Buffalo|NY
+w1118968132|Saint Patrick's Episcopal Church|42.9185|-78.7393|catholic|1395 George Urban Boulevard|Buffalo|NY|14225|(716) 684-4206|http://www.stpatrickswny.org
+w112628194|First Bible Baptist Church|42.9292|-78.6729|baptist|555 Central Avenue|Lancaster|NY|14086|(716) 684-5525|http://www.fbbclancaster.org/
+w112643096|Holy Mother of the Rosary Cathedral|42.8926|-78.5987|catholic|6298 Broadway Street|Lancaster|NY|14086|(716) 685-5766|http://www.holymotheroftherosary.org/
+w119506005|Macedonia Baptist Church|42.8862|-78.8674|baptist|511 Michigan Ave|Buffalo|NY|14203|(716) 854-7976|https://www.michiganstreetbaptistchurch.org/contact
+w119506012|St. Paul's Cathedral|42.8829|-78.8762|episcopal|128 Pearl Street|Buffalo|NY|14202|(716) 855-0900|https://www.spcbuffalo.org/
 w1195262125|Clarence Church of Christ|42.9923|-78.6410|churchofchrist|5375 Old Goodrich Road|Clarence|NY|14031|(716) 741-3030|https://www.clarencecc.org
 w1196829826|Our Lady of Peace Catholic Church|42.1570|-78.7259|catholic|274 Broad Street|Salamanca|NY|14779|(716) 945-4966|https://tcsfh.org/
 w1216428168|Blessed Trinity Catholic Church|42.9324|-78.8338|catholic|317 Leroy Avenue|Buffalo|NY|14214|(716) 833-0301|https://blessedtrinitybuffalo.org/home/
-w1216428174|Prince of Peace Temple Church of God in Christ|42.9319|-78.8279|pentecostal|669 Kensington Avenue|Buffalo|NY|14215||https://f53a1385.churchtrac.com/
+w1216428174|Prince of Peace Temple Church of God in Christ|42.9319|-78.8279|pentecostal|669 Kensington Avenue|Buffalo|NY|14215|(716) 832-7566|https://f53a1385.churchtrac.com/
 w1216448675|Saint Teresa Catholic Church|42.8577|-78.8119|catholic|1974 Seneca Street|Buffalo|NY|14210|(716) 822-0608|https://www.catholicsouthbuffalo.com/
 w1217208817|Holy Cross Catholic Church|42.8948|-78.8874|catholic|140 Maryland Street|Buffalo|NY|14201|(716) 847-6930|https://holycrossbuffalo.weebly.com/
 w1217233101|Our Lady of Perpetual Help Catholic Church|42.8672|-78.8615|catholic|125 O'Connell Avenue|Buffalo|NY|14204|(716) 822-0608|https://www.catholicsouthbuffalo.com/
 w1217673279|Saint Timothy Catholic Church|42.9883|-78.8979|catholic|565 East Park Drive|Tonawanda|NY|14150|(716) 875-9430|https://www.lightofchristrcc.com/
-w1218137652|Victory International Assembly of God|42.9475|-78.9029|pentecostal|688 Tonawanda Street|Buffalo|NY|14207||https://www.victorybuffalo.com/
+w1218137652|Victory International Assembly of God|42.9475|-78.9029|pentecostal|688 Tonawanda Street|Buffalo|NY|14207|(716) 873-2728|https://www.victorybuffalo.com/
 w1235203330|Blessed Sacrament Catholic Church|42.9123|-78.8691|catholic|1025 Delaware Avenue|Buffalo|NY|14209|(716) 884-0053|https://www.blessedsacramentbuffalo.org/
 w1240220299|Church of the Assumption of the Blessed Virgin Mary|42.9384|-78.8878|catholic|435 Amherst Street|Buffalo|NY|14207|(716) 875-7626|https://catholiccbn.com/
 w1241134544|Saint Mark Catholic Church|42.9402|-78.8488|catholic|401 Woodward Avenue|Buffalo|NY|14214|(716) 875-8102|https://catholiccbn.com/
 w1242704352|Nativity of the Blessed Virgin Mary Catholic Church|42.9657|-78.6767|catholic|4375 Harris Hill Road|Williamsville|NY|14221|(716) 632-8838|https://www.nativityharrishill.org/||w
 w1242704354|Following Jesus at Harris Hill Global Methodist Church|42.9647|-78.6777|methodist|8495 Main Street|Williamsville|NY|14221
 w1245311646|Saint Aloysius Gonzaga Catholic Church|42.9444|-78.7938|catholic|157 Cleveland Drive|Buffalo|NY|14215|(716) 835-8905|https://www.breadoflifecatholiccommunity.org/
-w1245827174|Holy Cross Church|42.9754|-78.6603|lutheran|8900 Sheridan Drive|Clarence|NY|14031||https://holycrossclarence.com/
+w1245827174|Holy Cross Church|42.9754|-78.6603|lutheran|8900 Sheridan Drive|Clarence|NY|14031|(716) 634-2332|https://holycrossclarence.com/
 w1245827531|Clarence First Presbyterian Church|42.9726|-78.6292|presbyterian|9675 Main Street|Clarence|NY|14031|(716) 759-8396|https://clarencepresby.org/
-w1245866252|Saint Jude Diocesan Shrine|42.8990|-78.8682|catholic|760 Ellicott Street|Buffalo|NY|14203
+w1245866252|Saint Jude Diocesan Shrine|42.8990|-78.8682|catholic|760 Ellicott Street|Buffalo|NY|14203|(716) 882-2987|http://www.thestjudecenter.org/
 w1245879220|Saint Martin de Porres Catholic Church|42.9070|-78.8467|catholic|555 Northampton Street|Buffalo|NY|14208|(716) 883-7729|https://www.stmartindpbuffalo.org/
 w1245902721|Fourteen Holy Helpers Catholic Church|42.8538|-78.7560|catholic|1350 Indian Church Road|Buffalo|NY|14224|(716) 674-2374|https://14hh.org/
 w1246977364|Saint Gabriel Catholic Church|42.8606|-78.6890|catholic|5271 Clinton Street|Elma|NY|14059|(716) 668-4017|https://www.stgabeschurch.com/
@@ -282,18 +868,18 @@ w1255928004|Saints Columba and Brigid Catholic Church|42.8818|-78.8588|catholic|
 w1255978799|Infant of Prague Catholic Church|42.9446|-78.7645|catholic|921 Cleveland Drive|Buffalo|NY|14225|(716) 835-8905|https://www.breadoflifecatholiccommunity.org/
 w1256392210|Trinity Episcopal Church|42.9004|-78.6686|episcopal|5448 Broadway Street|Lancaster|NY|14086||https://trinity-lancaster.org
 w1264651370|Saint Josaphat Catholic Church|42.8848|-78.7806|catholic|20 Peoria Avenue|Buffalo|NY|14206|(716) 276-9288|https://www.cheektowagacatholicfamily.org/
-w1289167208|Saint Anthony's Roman Catholic Church|42.9919|-78.1811|catholic|118 Liberty Street|Batavia|NY|14020
+w1289167208|Saint Anthony's Roman Catholic Church|42.9919|-78.1811|catholic|118 Liberty Street|Batavia|NY|14020|(585) 343-6895|https://www.stanthonysbatavia.com
 w132277351|Saint Paul Catholic Church|42.9639|-78.8708|catholic|33 Victoria Boulevard|Kenmore|NY|14217|(716) 875-2730|https://www.lightofchristrcc.com/
 w1336364985|Saint John XXIII Catholic Church|42.8577|-78.7882|catholic|1 Arcade Street|Buffalo|NY|14224|(716) 823-1090|https://www.stjohn23.com/
 w1347531746|Saint Gregory the Great Catholic Church|42.9934|-78.7281|catholic|200 Saint Gregory Court|Amherst|NY|14221|(716) 688-5678|https://stgregs.org/
 w1386903767|Saint John Vianney Catholic Church|42.8060|-78.7357|catholic|2950 Southwestern Boulevard|Buffalo|NY|14224|(716) 674-9133|https://www.saintjohnvianney.com/
 w1434525303|Emmanual Church|42.9911|-78.6367||5353 Goodrich Road|Clarence|NY|14031
-w144887465|St. Stephens Anglican Church|42.9784|-78.7629|episcopal||Williamsville|NY
+w144887465|St. Stephens Anglican Church|42.9784|-78.7629|episcopal|10 Indian Trail Rd|Williamsville|NY|14221|(716) 533-3263|https://saintstephensiacwnydotorg.wordpress.com/
 w1449865511|Saints Peter and Paul Orthodox Church|42.8860|-78.8072|orthodox|45 Ideal Street|Buffalo|NY|14206|(716) 681-0302|https://www.peterandpauloca.org/|Su 10:00
-w1459169277|Saint Mary's Episcopal Church|42.1576|-78.7116|episcopal||Salamanca|NY
+w1459169277|Saint Mary's Episcopal Church|42.1576|-78.7116|episcopal|99 Wildwood Ave|Salamanca|NY|14779|(716) 945-1820|https://www.episcopalchurch.org
 w1459169280|Koinonia Christian Church|42.1551|-78.7177||41 Broad Street|Salamanca|NY|14779
 w1459169299|Saint Patrick's Roman Catholic Church|42.1591|-78.7187|catholic|111 River Street|Salamanca|NY|14779
-w1478459078|St Paul's Episcopal Church|42.9633|-78.6767|episcopal|4275 Harris Hill Road|Williamsville|NY|14221
+w1478459078|St Paul's Episcopal Church|42.9633|-78.6767|episcopal|4275 Harris Hill Road|Williamsville|NY|14221|(716) 632-8221|http://stpaulsharrishill.org/
 w1483672494|Annunciation Catholic Church|42.8565|-78.6058|catholic|7580 Clinton Street|Elma|NY|14059|(716) 683-5254|https://annunciation.cc/
 w1483672495|Langley Hall|42.8556|-78.6062|catholic||Elma Center|NY
 w1498066785|Blessed Sacrament Catholic Church|42.9653|-78.8305|catholic|263 Claremont Avenue|Buffalo|NY|14223|(716) 834-4282|https://www.lightofchristrcc.com/
@@ -316,85 +902,85 @@ w1540335116|Saint Martin of Tours Catholic Church|42.8337|-78.8055|catholic|1140
 w1540336523|Holy Family Catholic Church|42.8472|-78.8244|catholic|1885 South Park Avenue|Buffalo|NY|14220|(716) 822-0608|https://www.catholicsouthbuffalo.com/
 w1540338398|Saint Casimir Catholic Church|42.8690|-78.8073|catholic|160 Cable Street|Buffalo|NY|14206|(716) 824-9589|https://stcasimirbuffalo.com/
 w1540341185|Our Lady of Czestochowa|42.8720|-78.7967|catholic|2158 Clinton Street|Buffalo|NY|14206|(716) 824-9589|https://olc-cheektowaga.com/
-w1555162716|Our Mother of Good Counsel|42.7986|-78.8235|catholic|3688 South Park Avenue|Blasdell|NY|14219
-w1578087113|Bowmansville United Methodist Church|42.9432|-78.6809|methodist||Harris Hill|NY
+w1555162716|Our Mother of Good Counsel|42.7986|-78.8235|catholic|3688 South Park Avenue|Blasdell|NY|14219|(716) 822-2630|http://omgcla.org
+w1578087113|Bowmansville United Methodist Church|42.9432|-78.6809|methodist|5344 Genesee St|Harris Hill|NY|14026|(716) 683-5298
 w1593025897|St Stephens Serbian Orthodox|42.8194|-78.8025|orthodox|Abbott Road|City of Lackawanna|NY|14218|(716) 823-2846|https://www.saintstephenlackawanna.com/
-w163607598|Trinity Old Lutheran Church|42.9795|-78.8059|lutheran|3445 Sheridan Drive|Eggertsville|NY|14226|||Su 10:45
+w163607598|Trinity Old Lutheran Church|42.9795|-78.8059|lutheran|3445 Sheridan Drive|Eggertsville|NY|14226|(716) 836-4868|http://www.trinityoldlutheran.com/|Su 10:45
 w171063783|Our Lady Of Victory Basilica|42.8254|-78.8236|catholic|767 Ridge Road|Lackawanna|NY|14218|(716) 828-9444|http://www.ourladyofvictory.org/
-w178322197|University Presbyterian Church|42.9548|-78.8225|presbyterian||Eggertsville|NY
+w178322197|University Presbyterian Church|42.9548|-78.8225|presbyterian|3330 Main St|Eggertsville|NY|14214|(716) 836-7660|http://www.upcbuffalo.org/
 w178325804|North Buffalo Community Church|42.9581|-78.8310|nondenom|350 Kenmore Avenue|Tonawanda|NY|14223|(716) 833-6598|https://nbccwny.org/
-w178581723|St Joseph's Parish|42.9521|-78.8239|catholic||Eggertsville|NY
+w178581723|St Joseph's Parish|42.9521|-78.8239|catholic|3269 Main St|Eggertsville|NY|14214|(716) 833-0298|http://www.stjosephbuffalo.org/
 w193179920|Saint Louis Catholic Church|42.8956|-78.8720|catholic|35 Edward St|Buffalo|NY|14202|(716) 852-6040|https://www.stlouisrcchurch.org/
 w213740155|Saint Andrew Catholic Church|42.8955|-78.7879|catholic|30 Francis Avenue|Buffalo|NY|14212|(716) 824-9589|https://olc-cheektowaga.com/
-w224384072|First Presbyterian Church|42.7675|-78.6144|presbyterian|9 Paine Street|East Aurora|NY|14052||https://www.fpcea.org/
-w224441526|Immanuel Lutheran Church|42.7691|-78.6085|lutheran|43 Pine Street|East Aurora|NY|14052
-w230320036|North Presbyterian Church|42.9687|-78.7608|presbyterian|300 North Forest Road|Buffalo|NY|14221||https://www.northchurchwilliamsville.org/
+w224384072|First Presbyterian Church|42.7675|-78.6144|presbyterian|9 Paine Street|East Aurora|NY|14052|(716) 652-0160|https://www.fpcea.org/
+w224441526|Immanuel Lutheran Church|42.7691|-78.6085|lutheran|43 Pine Street|East Aurora|NY|14052|(716) 652-4240|http://www.lutheransonline.com/servlet/lo_procserv/dbpage=page&gid=01031013600972837212856655&pg=01031013600972837213289287
+w230320036|North Presbyterian Church|42.9687|-78.7608|presbyterian|300 North Forest Road|Buffalo|NY|14221|(716) 632-1330|https://www.northchurchwilliamsville.org/
 w256668356|Holy Name of Mary Catholic Church|42.2744|-78.6718|catholic|22 Jefferson Street|Ellicottville|NY|14731|(716) 699-2592|https://tcsfh.org/
-w266156848|Saint Margaret's Church|42.9473|-78.8562|catholic|1395 Hertel Avenue|Buffalo|NY|14216||https://www.stmargaret-parish.com/
-w274460346|Saint Joseph Cathedral|42.8828|-78.8784|catholic|50 Franklin Street|Buffalo|NY|14202|(716) 854-5855
-w311313168|Holy Angels Church|42.9031|-78.8896|catholic|279 Fargo Avenue|Buffalo|NY|14213
-w331112576|Saint Anthony of Padua Catholic Church|42.8865|-78.8800|catholic|160 Court Street|Buffalo|NY|14202
+w266156848|Saint Margaret's Church|42.9473|-78.8562|catholic|1395 Hertel Avenue|Buffalo|NY|14216|(716) 876-5318|https://www.stmargaret-parish.com/
+w274460346|Saint Joseph Cathedral|42.8828|-78.8784|catholic|50 Franklin Street|Buffalo|NY|14202|(716) 854-5855|http://www.buffalocathedral.org/
+w311313168|Holy Angels Church|42.9031|-78.8896|catholic|279 Fargo Avenue|Buffalo|NY|14213||https://www.holyangelsbuffalo.com
+w331112576|Saint Anthony of Padua Catholic Church|42.8865|-78.8800|catholic|160 Court Street|Buffalo|NY|14202|(716) 854-2563|http://stanthonybuffalo.org/
 w361059515|Parkside Lutheran Church|42.9436|-78.8474|lutheran|2 Wallace Avenue|Buffalo|NY|14214|(716) 836-1361|http://Parksidelutheran.org|Su 10:00|w
-w367324483|Windom Community Church|42.7807|-78.7903|nondenom|3766 Abbott Road|Orchard Park|NY|14127
+w367324483|Windom Community Church|42.7807|-78.7903|nondenom|3766 Abbott Road|Orchard Park|NY|14127|(716) 649-6261
 w387930139|Saint John Gualbert Catholic Church|42.9098|-78.7927|catholic|83 Gualbert Avenue|Buffalo|NY|14211|(716) 854-5510|https://www.stjohngualbertshrine.org/|Mo-Sa 08:00-09:00; Su 09:00-12:00
-w418117402|Kenmore United Methodist Church|42.9663|-78.8688|methodist|140 Delaware Road|Buffalo|NY|14217|||Su 09:15,11:30
-w418117418|Pilgrim Lutheran Church|42.9671|-78.8686|lutheran||Kenmore|NY||||Sa 17:00; Su 10:00
-w418117420|The Church of the Advent|42.9641|-78.8696|episcopal|54 Delaware Road|Buffalo|NY|14217
-w418117429|Kenmore Baptist Church|42.9631|-78.8692|baptist|21 Delaware Road|Buffalo|NY|14217
-w419490383|Williamsville United Methodist|42.9631|-78.7413|methodist|5681 Main Street|Williamsville|NY|14221|||Su 09:00,11:00
+w418117402|Kenmore United Methodist Church|42.9663|-78.8688|methodist|140 Delaware Road|Buffalo|NY|14217|(716) 875-5091|http://kenmoreumc.org/|Su 09:15,11:30
+w418117418|Pilgrim Lutheran Church|42.9671|-78.8686|lutheran|44 Chapel Rd|Kenmore|NY|14217|(716) 875-5485|http://www.pilgrimkenmorelcms.org|Sa 17:00; Su 10:00
+w418117420|The Church of the Advent|42.9641|-78.8696|episcopal|54 Delaware Road|Buffalo|NY|14217|(716) 876-6504|http://www.adventkenmore.com/
+w418117429|Kenmore Baptist Church|42.9631|-78.8692|baptist|21 Delaware Road|Buffalo|NY|14217|(716) 875-6223|http://www.kenmorebaptistchurch.com/
+w419490383|Williamsville United Methodist|42.9631|-78.7413|methodist|5681 Main Street|Williamsville|NY|14221|(716) 634-4800|http://www.williamsvilleumc.org|Su 09:00,11:00
 w420094237|Saints Peter and Paul Catholic Church|42.9626|-78.7493|catholic|5480 Main Street|Buffalo|NY|14221|(716) 835-8905|https://www.breadoflifecatholiccommunity.org/
-w426703370|St. Andrew's Episcopal Church|42.9490|-78.8277|episcopal|3105 Main Street|Buffalo|NY|14214
+w426703370|St. Andrew's Episcopal Church|42.9490|-78.8277|episcopal|3105 Main Street|Buffalo|NY|14214|(716) 834-9337|http://standrewsbflo.org/
 w446466017|Saint Michael Catholic Church|42.8914|-78.8709|catholic|651 Washington Street|Buffalo|NY|14203|(716) 854-6726|https://www.stmichaelbuffalo.org/
-w446466495|St. John Baptist Church|42.8944|-78.8645|baptist||Buffalo|NY
-w462382444|Eastern Hills Wesleyan Church|42.9874|-78.6810|methodist|8445 Greiner Road|Williamsville|NY|14221
-w477953401|First Methodist Church|42.7425|-78.1330|methodist|6 West Court Street|Warsaw|NY|14569
-w477962350|First Baptist Church of Warsaw|42.7390|-78.1329|baptist|65 South Main Street|Warsaw|NY|14569
-w477997305|Valley Chapel|42.7206|-78.1318|methodist|3415 Route 19 South|Warsaw|NY|14569
-w478465556|First Presbyterian Church|42.9014|-78.8819|presbyterian|393 Pennsylvania Street|Buffalo|NY|14201
+w446466495|St. John Baptist Church|42.8944|-78.8645|baptist|184 Goodell St|Buffalo|NY|14204|(716) 852-4504|http://stjohnbaptistbuffalo.org/
+w462382444|Eastern Hills Wesleyan Church|42.9874|-78.6810|methodist|8445 Greiner Road|Williamsville|NY|14221|(716) 688-7165|http://ehwc.org/
+w477953401|First Methodist Church|42.7425|-78.1330|methodist|6 West Court Street|Warsaw|NY|14569|(585) 786-5570|http://www.umc.org
+w477962350|First Baptist Church of Warsaw|42.7390|-78.1329|baptist|65 South Main Street|Warsaw|NY|14569|(585) 786-3680|http://firstdallas.org
+w477997305|Valley Chapel|42.7206|-78.1318|methodist|3415 Route 19 South|Warsaw|NY|14569|(585) 786-5445|http://www.valleychapel.org/
+w478465556|First Presbyterian Church|42.9014|-78.8819|presbyterian|393 Pennsylvania Street|Buffalo|NY|14201|(716) 884-7250|http://www.firstchurchbuffalo.org/
 w478893774|Saint Michael Catholic Church|42.7452|-78.1331|catholic|171 North Main Street|Warsaw|NY|14569
-w487101574|Revive Wesleyan Church|42.7519|-78.8111|methodist||Hamburg|NY|||https://revivewesleyan.com/
-w489971356|Restoration Church|42.9846|-78.7883||504 Frankhauser Road|Buffalo|NY|14221
-w491852562|Hope Lutheran Church|42.5341|-78.4109|lutheran|2 East Main Street|Arcade|NY|14009
+w487101574|Revive Wesleyan Church|42.7519|-78.8111|methodist|4999 McKinley Pkwy|Hamburg|NY|14075|(716) 649-6335|https://revivewesleyan.com/
+w489971356|Restoration Church|42.9846|-78.7883||504 Frankhauser Road|Buffalo|NY|14221|(716) 541-0794|http://www.restorationbuffalo.com/
+w491852562|Hope Lutheran Church|42.5341|-78.4109|lutheran|2 East Main Street|Arcade|NY|14009|(585) 492-2530|http://www.hopearcade.org/
 w491854446|First Baptist Church|42.5348|-78.4221|baptist|229 East Main Street|Arcade|NY|14009
-w491969754|Arcade United Methodist Church|42.5346|-78.4209|methodist||Arcade|NY
+w491969754|Arcade United Methodist Church|42.5346|-78.4209|methodist|212 Main St|Arcade|NY|14009|(585) 492-4356|http://umc.org/
 w492014391|Saint Mary Catholic Church|42.5342|-78.4304|catholic|417 West Main Street|Arcade|NY|14009|(585) 492-5330|https://www.ccccfamily.org/
-w492015740|Pioneer Christian Fellowship|42.5319|-78.4634|||Yorkshire|NY
-w492843077|Angelica United Methodist Church|42.3056|-78.0168|methodist|15 Park Circle|Angelica|NY|14709
-w492843078|Angelica Baptist Church|42.3071|-78.0165|baptist|10 Park Circle|Angelica|NY|14709
-w492843081|Church of Nile|42.1777|-78.1427||4094 State Route 275|Friendship|NY|14739
-w511530292|First Presbyterian Church|42.8292|-78.0875|presbyterian||Wyoming|NY
+w492015740|Pioneer Christian Fellowship|42.5319|-78.4634||303 Route 39 W|Yorkshire|NY|14009|(585) 492-4592|http://www.pcfarcade.org/
+w492843077|Angelica United Methodist Church|42.3056|-78.0168|methodist|15 Park Circle|Angelica|NY|14709|(585) 466-7727|http://angelicaunitedmethodistch1.placeweb.site/
+w492843078|Angelica Baptist Church|42.3071|-78.0165|baptist|10 Park Circle|Angelica|NY|14709|(585) 466-7644|http://angelicabaptist.com/
+w492843081|Church of Nile|42.1777|-78.1427|nondenom|4094 State Route 275|Friendship|NY|14739|(585) 973-3990
+w511530292|First Presbyterian Church|42.8292|-78.0875|presbyterian|5 N Academy St|Wyoming|NY|14591|(585) 495-6550|https://www.firstprescos.org/mobile-home
 w542777646|Resurrection Catholic Church|42.8936|-78.7538|catholic|130 Como Park Boulevard|Buffalo|NY|14227|(716) 276-9288|https://www.cheektowagacatholicfamily.org/
 w546942092|Holy Family Catholic Church|42.2282|-78.0319|catholic|5 Milton Street|Belmont|NY|14813|(585) 593-4834|https://icc-ics.com/
-w556118189|St Paul's|42.3065|-78.0148|episcopal||Angelica|NY|||https://www.stpaulsangelica.org/
+w556118189|St Paul's|42.3065|-78.0148|episcopal|Park Circle|Angelica|NY|14709|(585) 593-5592|https://www.stpaulsangelica.org/
 w558397292|Orlean Church|42.0817|-78.4371|adventist|620 West Sullivan Street|Olean|NY|14760|(716) 372-0693|https://oleanny.adventistchurch.org/
 w558397311|Cornerstone Full Gospel Church|42.0889|-78.4336|pentecostal|118 Brookview Avenue|Olean|NY|14760
 w559319535|North Gate|42.9879|-78.6763||5225 Harris Hill Road|Buffalo|NY|14221|(716) 276-3870|https://www.northgatebuffalo.com/
-w559979669|Hamburg Presbyterian Church|42.7168|-78.8361|presbyterian|177 Main Street|Hamburg|NY|14075
-w559996504|St James United Church of Christ|42.7157|-78.8325|ucc|76 Main Street|Hamburg|NY|14075
-w559996511|First Baptist Church|42.7158|-78.8339|baptist|116 Main Street|Hamburg|NY|14075
-w560007335|Hamburg United Methodist Church|42.7175|-78.8334|methodist||Hamburg|NY
-w560226585|Old Time Baptist Church|42.7347|-78.8370|baptist||Hamburg|NY
-w560245377|St. Francis of Assisi Church|42.7688|-78.8632|||Wanakah|NY
-w560487553|St. Adalbert's Basilica|42.8978|-78.8315|catholic|208 Stanislaus Street|Buffalo|NY|14212
+w559979669|Hamburg Presbyterian Church|42.7168|-78.8361|presbyterian|177 Main Street|Hamburg|NY|14075|(716) 649-1970|http://www.hamburgpresbyterianchurch.org/
+w559996504|St James United Church of Christ|42.7157|-78.8325|ucc|76 Main Street|Hamburg|NY|14075|(716) 649-6171|http://hamburgucc.org/
+w559996511|First Baptist Church|42.7158|-78.8339|baptist|116 Main Street|Hamburg|NY|14075|(716) 649-3823|http://fbchamburg.com/
+w560007335|Hamburg United Methodist Church|42.7175|-78.8334|methodist|116 Union St|Hamburg|NY|14075|(716) 649-8080|https://hamburgumc.org/
+w560226585|Old Time Baptist Church|42.7347|-78.8370|baptist|5599 Camp Rd|Hamburg|NY|14075|(716) 649-4974|http://www.oldtimebaptist.com/
+w560245377|St. Francis of Assisi Church|42.7688|-78.8632|catholic|St Francis Assisi Parish|Wanakah|NY|14075|(716) 627-2710|http://www.kofdiocese.org/
+w560487553|St. Adalbert's Basilica|42.8978|-78.8315|catholic|208 Stanislaus Street|Buffalo|NY|14212|(716) 854-5510|http://saintadalbertbasilica.org/
 w560578941|Saints Peter and Paul Catholic Church|42.7163|-78.8273|catholic|66 East Main Street|Hamburg|NY|14075|(716) 649-2765|https://sspphamburg.org/
 w560890371|Christian Science Church|42.7200|-78.8324||101 Pleasant Avenue|Hamburg|NY|14075
-w560899478|Holy Trinity National Catholic Church|42.7957|-78.8463|catholic|3319 Lake Shore Road|Buffalo|NY|14219
-w561912791|All Saints Lutheran Church|42.7299|-78.8264|lutheran|6065 South Park Avenue|Hamburg|NY|14075||https://www.allsaintshamburg.com/
+w560899478|Holy Trinity National Catholic Church|42.7957|-78.8463|catholic|3319 Lake Shore Road|Buffalo|NY|14219|(716) 931-9693|http://www.holytrinitypncc.weebly.com/
+w561912791|All Saints Lutheran Church|42.7299|-78.8264|lutheran|6065 South Park Avenue|Hamburg|NY|14075|(716) 649-6266|https://www.allsaintshamburg.com/
 w561926298|Nativity of Our Lord Catholic Church|42.7624|-78.7448|catholic|26 Thorn Avenue|Orchard Park|NY|14127|(716) 662-9339|https://www.nativityofourlordop.com/
-w561926312|St. John's Lutheran Church|42.7599|-78.7459|lutheran|4536 South Buffalo Street|Orchard Park|NY|14127
+w561926312|St. John's Lutheran Church|42.7599|-78.7459|lutheran|4536 South Buffalo Street|Orchard Park|NY|14127|(716) 662-4747|http://www.stjohnsop.com/
 w562101536|Resurrection Catholic Church|42.9975|-78.1786|catholic|307 East Main Street|Batavia|NY|14020|(585) 343-5800|https://the12apostles.org|Mo-Fr 08:00-12:00
 w564180737|Protestant Church|42.7099|-78.9349||2043 Lakeview Road|Lake View|NY|14085
 w564180751|Saint John Paull II Catholic Church|42.7106|-78.9333|catholic|2052 Lakeview Road|Lake View|NY|14085|(716) 780-7020|https://lakeshorecatholicfc.org/
 w565952876|Sisters of Mercy Convent|42.8466|-78.8111|catholic|625 Abbott Road|Buffalo|NY|14220|(716) 826-5051
-w569792122|Big Tree Wesleyan Church|42.7823|-78.8252|methodist|4163 Fairview Parkway|Buffalo|NY|14219
+w569792122|Big Tree Wesleyan Church|42.7823|-78.8252|methodist|4163 Fairview Parkway|Buffalo|NY|14219|(716) 822-8424|http://www.bigtreewesleyan.com/
 w579927588|Saint Amelia Catholic Church|42.9948|-78.8460|catholic|210 Saint Amelia Drive|Tonawanda|NY|14150|(716) 692-2660|https://www.rcct.faith/
 w589553911|Saint Patrick Catholic Church|42.3443|-78.1097|catholic|3 Merton Avenue|Belfast|NY|14711|(585) 365-1003|https://stpatricksfamilyofchurches.org/
-w611738560|Bolivar Church|42.0671|-78.1646|catholic|111 Wellsville Street|Bolivar|NY|14715
-w614214792|Armor Bible Church|42.7379|-78.7757|presbyterian|5650 Powers Road|Orchard Park|NY|14127
+w611738560|Bolivar Church|42.0671|-78.1646|catholic|111 Wellsville Street|Bolivar|NY|14715|(585) 928-1024|https://discovermass.com/church/st-mary-bolivar-ny
+w614214792|Armor Bible Church|42.7379|-78.7757|presbyterian|5650 Powers Road|Orchard Park|NY|14127|(716) 648-4559|http://www.armorpca.org
 w617515720|Our Lady of Angels Catholic Church|42.2144|-78.2759|catholic|48 South Street|Cuba|NY|14727|(585) 593-4834|https://icc-ics.com/
 w629694879|Assembly of God Church|42.5133|-78.6876|pentecostal|57 Transit Line Road|Springville|NY|14141|(716) 592-4652|http://www.springvilleag.com/
-w629747642|Trinity Church|42.7147|-78.8197||261 East Main Street|Hamburg|NY|14075
-w629997371|New Life Fellowship Church|42.5102|-78.6714||17 Park Street|Springville|NY|14141|(716) 592-4764
+w629747642|Trinity Church|42.7147|-78.8197|episcopal|261 East Main Street|Hamburg|NY|14075|(716) 649-4320|http://trinityhamburg.org/
+w629997371|New Life Fellowship Church|42.5102|-78.6714||17 Park Street|Springville|NY|14141|(716) 592-4764|http://newlifefellowshipcma.steepleconnect.com
 w629997399|Saint Aloysius Catholic Church|42.5099|-78.6695|catholic|190 Franklin Street|Springville|NY|14141|(716) 592-2701|https://www.ccccfamily.org/
 w629997408|Salem Lutheran Church|42.5092|-78.6707|lutheran|91 West Main Street|Springville|NY|14141|(716) 592-4893|http://www.salemspringville.org/
 w629997435|First Presbyterian Church|42.5097|-78.6676|presbyterian|38 North Buffalo Street|Springville|NY|14141|(716) 592-7962
@@ -405,46 +991,46 @@ w637057751|Christ United Methodist Church|42.9534|-78.7846|methodist|350 Saratog
 w654408246|Our Lady of Peace Catholic Church|42.9829|-78.5787|catholic|10940 Main Street|Clarence|NY|14031|(716) 632-8838|https://www.nativityharrishill.org/o/nobvm/page/olp-home
 w667513487|Red House Chapel|42.1067|-78.7712|||Red House|NY
 w67972626|Saint Michael's Roman Catholic Church|42.9190|-78.9182|catholic|310 Central Avenue|Fort Erie|NY
-w734295334|Epiphany of Our Lord Catholic Church|42.5852|-78.8423|catholic|10893 Sisson Highway|North Collins|NY|14111
+w734295334|Epiphany of Our Lord Catholic Church|42.5852|-78.8423|catholic|10893 Sisson Highway|North Collins|NY|14111|(716) 337-2686|http://cfhrosary.org/
 w734705643|Saint Rose Of Lima Catholic Church|42.9530|-78.8393|catholic|500 Parker Avenue|Buffalo|NY|14216|(716) 875-8102|https://catholiccbn.com/
 w734747659|St. George Orthodox Church|42.9402|-78.8598|orthodox|2 Nottingham Terrace|Buffalo|NY|14216|(716) 875-4222|https://www.stgeorgebuffalo.com/|Su 09:30
-w747177225|United Methodist Church of Gowanda|42.4631|-78.9392|methodist|30 North Chapel Street|Gowanda|NY|14070
+w747177225|United Methodist Church of Gowanda|42.4631|-78.9392|methodist|30 North Chapel Street|Gowanda|NY|14070|(716) 532-5441|https://www.youtube.com/@gowandafreemethodistchurch2559
 w820468523|Rawson Church|42.3318|-78.3095||7627 Rawson Road|Cuba|NY|14727
 w820485588|Saint Patrick Catholic Church|42.1607|-78.9807|catholic|189 Main Street|Randolph|NY|14772|(716) 487-0125|https://cniffamily.org/
-w820494655|Saint John Catholic Church|42.0907|-78.4343|catholic|931 North Union Street|Olean|NY|14760||https://emcatholic.org/
-w820498011|Basilica of Saint Mary of the Angels|42.0752|-78.4310|catholic|113 West Henley Street|Olean|NY|14760||https://smaolean.org/
-w820812569|East Otto Community Church|42.3900|-78.7548|nondenom||Ellicottville|NY||||Su 10:00|w
+w820494655|Saint John Catholic Church|42.0907|-78.4343|catholic|931 North Union Street|Olean|NY|14760|(716) 372-4841|https://emcatholic.org/
+w820498011|Basilica of Saint Mary of the Angels|42.0752|-78.4310|catholic|113 West Henley Street|Olean|NY|14760|(716) 372-4841|https://smaolean.org/
+w820812569|East Otto Community Church|42.3900|-78.7548|nondenom|7896 East Flats Road|Ellicottville|NY|14729|(716) 450-0131||Su 10:00|w
 w821677929|Saint Patrick Catholic Church|42.4665|-78.1185|catholic|109 West Main Street|Fillmore|NY|14735|(585) 365-1003|https://stpatricksfamilyofchurches.org/
 w825300516|Saint Cecilia Catholic Church|42.7378|-78.4178|catholic|991 Centerline Road|Sheldon|NY|14145|(585) 591-1228|https://fieldsofgrace.family/
 w825303898|Saint Mary Catholic Church|42.5727|-78.3428|catholic|6785 East Arcade Road|Arcade|NY|14009|(585) 492-5330|https://www.ccccfamily.org/
 w825307460|Saint Joseph Catholic Church|42.7647|-78.3110|catholic|2313 Route 98|Attica|NY|14011|(585) 591-1228|https://fieldsofgrace.family/
-w825320046|Saint Vincent de Paul Catholic Church|42.8658|-78.2759|catholic|50 East Avenue|Attica|NY|14011||https://fieldsofgrace.family/
-w825322963|West Middlebury Baptist Church|42.8632|-78.1524|baptist|4950 West Middlebury Road|East Bethany|NY|14054||https://westmiddlebury.org/|Su 09:00-10:00
-w825323631|First Presbyterian Church|42.8645|-78.2785|presbyterian|111 Main Street|Attica|NY|14011
-w825323651|First Baptist Church|42.8647|-78.2793|baptist|3 Prospect Street|Attica|NY|14011
+w825320046|Saint Vincent de Paul Catholic Church|42.8658|-78.2759|catholic|50 East Avenue|Attica|NY|14011|(585) 591-1228|https://fieldsofgrace.family/
+w825322963|West Middlebury Baptist Church|42.8632|-78.1524|baptist|4950 West Middlebury Road|East Bethany|NY|14054|(585) 861-8237|https://westmiddlebury.org/|Su 09:00-10:00
+w825323631|First Presbyterian Church|42.8645|-78.2785|presbyterian|111 Main Street|Attica|NY|14011|(585) 591-0536|http://first-pres.org/
+w825323651|First Baptist Church|42.8647|-78.2793|baptist|3 Prospect Street|Attica|NY|14011|(585) 591-1079|http://www.fbcattica.org/
 w825323656|Trinity United Methodist Church|42.8644|-78.2805|methodist|75 Main Street|Attica|NY|14011||https://www.unyumc.org/resources/church/attica-trinity-umc
-w825323682|St. Paul's United Church of Christ|42.8647|-78.2818|ucc|11 Washington Street|Attica|NY|14011||http://www.atticaucc.org/
+w825323682|St. Paul's United Church of Christ|42.8647|-78.2818|ucc|11 Washington Street|Attica|NY|14011|(585) 591-2705|http://www.atticaucc.org/
 w829917126|Holy Name of Mary Catholic Church|42.9944|-78.3131|catholic|8656 Church Street|Corfu|NY|14036|(585) 343-5800|https://www.the12apostles.org/
 w830022364|West Bethany Baptist Church|42.9134|-78.1920|baptist||Alexander|NY
 w830049670|Ascension Catholic Church|42.9889|-78.1777|catholic|17 Sumner Street|Batavia|NY|14020|(585) 343-1796|https://www.the12apostles.org/
-w830065263|St Mary's Church|42.8764|-78.0253|catholic|11097 Saint Marys Street|Pavilion|NY|14525
+w830065263|St Mary's Church|42.8764|-78.0253|catholic|11097 Saint Marys Street|Pavilion|NY|14525|(585) 584-3280
 w832763146|Saint Joseph Catholic Church|42.4646|-78.9323|catholic|67 East Main Street|Gowanda|NY|14070|(716) 992-3933|https://cfhrosary.org/
 w832802270|Saint Joseph Catholic Church|42.6415|-78.5434|catholic|46 North Main Street|Holland|NY|14080|(585) 592-2701|https://www.ccccfamily.org/
-w832805926|St. Martin's Lutheran Church|42.6585|-78.7165|lutheran|8304 Cole Road|Colden|NY|14033
+w832805926|St. Martin's Lutheran Church|42.6585|-78.7165|lutheran|8304 Cole Road|Colden|NY|14033|(716) 941-3335
 w832806240|Colden United Methodist Church|42.6440|-78.6863|methodist|8795 Lower East Hill Road|Colden|NY|14033|||Su 09:00
-w832807848|St. John the Baptist Roman Catholic Church|42.6305|-78.7363|catholic|6895 Boston Cross Road|Boston|NY|14025
-w832816297|Christian Science Church|42.7678|-78.6212||367 Main Street|East Aurora|NY|14052
-w857344376|FBC Marilla|42.8401|-78.5528|baptist|11654 Shannon Drive|Marilla|NY|14102||https://www.fbcmarilla.org/
+w832807848|St. John the Baptist Roman Catholic Church|42.6305|-78.7363|catholic|6895 Boston Cross Road|Boston|NY|14025|(716) 941-3549|http://www.stjohnrcchurch.org/
+w832816297|Christian Science Church|42.7678|-78.6212||367 Main Street|East Aurora|NY|14052|(716) 652-6300
+w857344376|FBC Marilla|42.8401|-78.5528|baptist|11654 Shannon Drive|Marilla|NY|14102|(716) 652-7429|https://www.fbcmarilla.org/
 w857353032|Sacred Heart of Jesus Diocesan Shrine|42.9418|-78.6826|catholic|5321 Genesee Street|Bowmansville|NY|14026|(716) 688-9380|https://www.akronclarencercc.org/
-w857353084|St. Lawrence Catholic Church|42.9231|-78.8004|catholic|1520 East Delavan Avenue|Buffalo|NY|14215
+w857353084|St. Lawrence Catholic Church|42.9231|-78.8004|catholic|1520 East Delavan Avenue|Buffalo|NY|14215|(716) 892-2471|http://www.stlawrencebuffalo.org
 w857361761|Saint John the Baptist Catholic Church|42.9114|-78.5240|catholic|2020 Sandridge Road|Alden|NY|14004|(716) 937-6959|https://bdclfamily.com/
 w876603909|Lafayette Avenue Presbyterian Church|42.9209|-78.8765|presbyterian|585 Lafayette Avenue|Buffalo|NY|14222||||w
-w884755664|First United Methodist Church of Buffalo|42.9244|-78.8852|methodist|312 Baynes Street|Buffalo|NY|14213
-w887875569|Grace Community Church|42.9237|-78.8931|nondenom|175 Potomac Avenue|Buffalo|NY|14213
-w889639991|Coronation of the Blessed Virgin Mary|42.9269|-78.8949|||Fort Erie|NY
+w884755664|First United Methodist Church of Buffalo|42.9244|-78.8852|methodist|312 Baynes Street|Buffalo|NY|14213|(716) 444-9320
+w887875569|Grace Community Church|42.9237|-78.8931|nondenom|175 Potomac Avenue|Buffalo|NY|14213|(716) 881-9888|http://www.gracecommunitychurch.org/
+w889639991|Coronation of the Blessed Virgin Mary|42.9269|-78.8949|catholic|348 Dewitt St|Fort Erie|NY|14213|(716) 882-2650|http://www.buffalodiocese.org/parishes/buffaloparishlist.htm
 w899525721|Our Lady of Hope Catholic Church|42.9206|-78.8895|catholic|240 Lafayette Avenue|Buffalo|NY|14213|(716) 885-2469|https://www.ourladyofhopewny.org/
 w900959866|Buffalo Dream Center|42.9206|-78.8882||286 Lafayette Avenue|Buffalo|NY|14213
-w928863534|Life Church|42.8342|-78.7215||4928 Seneca Street|Buffalo|NY|14224||https://www.lifechurchbuffalo.com/
-w952175854|Saint Bonaventure Catholic Church|42.0876|-78.4900|catholic|95 East Main Street|Allegany|NY|14706||https://emcatholic.org/
-w97024609|St John's Lutheran Church|42.9029|-78.6673|lutheran|Pleasant Ave|Lancaster|NY|14086
-w99072357|Lancaster Presbyterian Church|42.8995|-78.6682|presbyterian||Lancaster|NY
+w928863534|Life Church|42.8342|-78.7215||4928 Seneca Street|Buffalo|NY|14224|(716) 675-5433|https://www.lifechurchbuffalo.com/
+w952175854|Saint Bonaventure Catholic Church|42.0876|-78.4900|catholic|95 East Main Street|Allegany|NY|14706|(716) 373-1330|https://emcatholic.org/
+w97024609|St John's Lutheran Church|42.9029|-78.6673|lutheran|Pleasant Ave|Lancaster|NY|14086|(716) 683-8972|https://www.stjohnslanc.org/
+w99072357|Lancaster Presbyterian Church|42.8995|-78.6682|presbyterian|5461 Broadway St|Lancaster|NY|14086|(716) 684-2277|http://www.L-P-C.org/

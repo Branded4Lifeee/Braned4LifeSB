@@ -1,9 +1,9 @@
-n11357418416|First Baptist Church Epes|32.6881|-88.1318|baptist||Epes|AL
+n11357418416|First Baptist Church Epes|32.6881|-88.1318|baptist|20 Nelson Hwy|Epes|AL|35470|(205) 652-9198
 n14137768278|Abundant Life Church|32.4828|-88.2958|||York|AL
-n14137930194|The Pentecostal Church Of God|32.4824|-88.3157|pentecostal||York|AL
+n14137930194|The Pentecostal Church Of God|32.4824|-88.3157|pentecostal|112 Meadow St|York|AL|36925
 n14138071217|Living World Church|32.5786|-88.1642|||Livingston|AL
 n14258522695|Livingston Church Of Christ|32.5952|-88.1822|churchofchrist||Livingston|AL
-n357923660|Adams Chapel|32.0285|-88.7970|||Quitman|MS
+n357923660|Adams Chapel|32.0285|-88.7970|methodist|3592 County Road 120|Quitman|MS|39355|(601) 766-3696
 n357923969|Antioch Baptist Church|32.0738|-88.4589|baptist||Meridian|MS
 n357923987|Antioch Baptist Church|32.8389|-88.5792|baptist||Scooba|MS
 n357924453|Bay Springs Baptist Church|32.7235|-88.5535|baptist||De Kalb|MS
@@ -12,26 +12,26 @@ n357925096|Bethel Church|32.6126|-88.9795|||Union|MS
 n357925956|Blue Chapel|32.8332|-88.4567|||Scooba|MS
 n357926047|Bluff Springs Church|32.8654|-88.7564|||De Kalb|MS
 n357926080|Bodka Valley Church|32.7801|-88.4167|||Scooba|MS
-n357926167|Bond Church|32.8551|-88.9989|||Philadelphia|MS
+n357926167|Bond Church|32.8551|-88.9989|baptist|14081 Highway 21 N|Philadelphia|MS|39350|(601) 656-7379|http://www.bondbaptist.com/
 n357926394|Brandon Hill Church|32.7862|-88.9209|||Philadelphia|MS
 n357926489|Briggs Chapel|32.6324|-88.3920|||Meridian|MS
-n357926900|Butler Church|32.9735|-88.7601|||Ellison Ridge|MS
+n357926900|Butler Church|32.9735|-88.7601|pentecostal|3167 Butler Rd|Ellison Ridge|MS|39361
 n357927010|Calvary Church|32.9699|-88.6370|||Shuqualak|MS
 n357927573|Center Ridge Church|32.6643|-88.8762|||Meridian|MS
 n357927734|Chapel Hill Church|32.6876|-88.5193|||De Kalb|MS
 n357927895|Choctaw Church|32.8296|-88.9489|||Philadelphia|MS
 n357928080|Church of God|32.8929|-88.8653|pentecostal||Ellison Ridge|MS
-n357928780|Cooks Chapel|32.7712|-88.9512|||Philadelphia|MS
+n357928780|Cooks Chapel|32.7712|-88.9512||10701 MS-491|Philadelphia|MS|39350
 n357928814|Coopers Chapel|32.0409|-88.6735|||Quitman|MS
 n357928844|Corinth Church|32.0115|-88.6292|||Quitman|MS
 n357929014|Coy Church|32.8846|-88.9017|||Philadelphia|MS
 n357929719|Dry Creek Church|32.9209|-88.8503|||Ellison Ridge|MS
 n357930087|Ebenezer Church|32.9562|-88.8220|||Ellison Ridge|MS
-n357930373|Enon Church|32.9946|-88.9881|||Noxapater|MS
+n357930373|Enon Church|32.9946|-88.9881|baptist|834 Enon Rd|Noxapater|MS|39339|(662) 803-5873
 n357931095|Friendship Church|32.9262|-88.7175|||Shuqualak|MS
 n357932161|Green Chapel|32.9332|-88.3664|||Scooba|MS
-n357932936|Harmony Church|32.9887|-88.9139|||Ellison Ridge|MS
-n357933277|Hebron Ridge Baptist Church|32.0354|-88.6339|baptist||Quitman|MS
+n357932936|Harmony Church|32.9887|-88.9139|baptist|320 Harmony Baptist Church Rd|Ellison Ridge|MS|39339|(662) 803-3381
+n357933277|Hebron Ridge Baptist Church|32.0354|-88.6339|baptist||Quitman|MS|39355
 n357933978|Hopewell Church|32.7106|-88.8755|||Philadelphia|MS
 n357934373|Jackson Field Church|32.9477|-88.8461|||Ellison Ridge|MS
 n357934506|Jerusalem Church|32.8207|-88.6673|||De Kalb|MS
@@ -40,21 +40,21 @@ n357934878|Kemper Springs Baptist Church|32.5926|-88.5803|baptist||Meridian|MS
 n357936213|Macedonia Church|32.7440|-88.5988|||De Kalb|MS
 n357936216|Macedonia Church|32.8132|-88.9723|||Philadelphia|MS
 n357936535|Mars Hill Church|32.7154|-88.9397|||Philadelphia|MS
-n357936794|McClain Chapel|32.7279|-88.9295|||Philadelphia|MS
+n357936794|McClain Chapel|32.7279|-88.9295||11201 Co Rd 462|Philadelphia|MS|39350|(601) 663-6158
 n357937206|Middleton Church|32.9477|-88.9392|||Ellison Ridge|MS
 n357937822|Mount Ararat Church|32.8876|-88.4561|||Scooba|MS
 n357938308|Mount Hebron Church|32.9551|-88.8726|||Ellison Ridge|MS
 n357938618|Mount Nelson Church|32.7587|-88.9653|||Philadelphia|MS
 n357938968|Mount Pisgah Church|32.9557|-88.8456|||Ellison Ridge|MS
 n357939064|Mount Pleasant Church|32.8279|-88.7150|||De Kalb|MS
-n357939160|Mount Salem Church|32.8565|-88.8784|||Philadelphia|MS
+n357939160|Mount Salem Church|32.8565|-88.8784|baptist|131 Salem Rd|Philadelphia|MS|39354|(601) 677-4020|http://salembaptist.org
 n357939472|Mount Zion Church|32.0286|-88.7165|||Quitman|MS
 n357940118|New Chapel Church|32.9599|-88.5900|||Shuqualak|MS
 n357940375|New Hope Church|32.6412|-88.6917|||Meridian|MS
 n357940387|New Hope Church|32.7351|-88.7364|||De Kalb|MS
-n357941110|North Bend Church|32.8676|-88.9959|||Philadelphia|MS
-n357943077|Pine Grove Church|32.0061|-88.6124|||Quitman|MS
-n357944240|Poplar Springs Church|32.7546|-88.9698|||Philadelphia|MS
+n357941110|North Bend Church|32.8676|-88.9959|pentecostal|12450 Road 624|Philadelphia|MS|39350|(601) 656-7824
+n357943077|Pine Grove Church|32.0061|-88.6124|baptist|16 Co Rd 630|Quitman|MS|39355
+n357944240|Poplar Springs Church|32.7546|-88.9698|||Philadelphia|MS|39350|(601) 656-5006
 n357944543|Providence Church|32.7876|-88.4586|||Scooba|MS
 n357944546|Providence Church|32.9810|-88.3920|||Shuqualak|MS
 n357946883|Sardis Church|32.8212|-88.9303|||Philadelphia|MS
@@ -63,31 +63,31 @@ n357948232|Spanish Oak Church|32.7312|-88.9028|||Philadelphia|MS
 n357948432|Spring Hill Church|32.8531|-88.6563|||De Kalb|MS
 n357948434|Spring Hill Church|32.8717|-88.4900|||Scooba|MS
 n357948838|Stonewall Church|32.8137|-88.6248|||De Kalb|MS
-n357949050|Sunflower Church|32.8671|-88.4161|||Scooba|MS
+n357949050|Sunflower Church|32.8671|-88.4161|baptist|366 Sunflower Rd|Scooba|MS|39358|(662) 476-5500
 n357949086|Sunny Mount Giles Church|32.8399|-88.3792|||Scooba|MS
 n357950226|Union Church|32.0104|-88.4928|||Meridian|MS
 n357950353|Union Hall Church|32.8087|-88.4173|||Scooba|MS
 n357950364|Union Hill Church|32.9204|-88.6867|||Shuqualak|MS
 n357950601|Vardaman Church|32.7549|-88.8987|||Philadelphia|MS
 n357950623|Vernon Church|32.9271|-88.7756|||Ellison Ridge|MS
-n357950690|Wahalak First Baptist Church|32.9104|-88.5278|baptist||Shuqualak|MS
+n357950690|Wahalak First Baptist Church|32.9104|-88.5278|baptist|6337 Wahalak Rd|Shuqualak|MS|39358
 n357951689|Winston Church|32.9482|-88.9523|||Noxapater|MS
 n357979169|Betheny Church|32.0418|-88.7267|||Quitman|MS
-n357979179|Church of Christ|32.0410|-88.7259|churchofchrist||Quitman|MS
-n357979183|Clarke County Baptist Center|32.0404|-88.7203|baptist||Quitman|MS
-n357979202|First United Methodist Church|32.0365|-88.7239|methodist||Quitman|MS
-n357979255|Pearlie Grove Church|32.0518|-88.7295|||Quitman|MS
+n357979179|Church of Christ|32.0410|-88.7259|churchofchrist|124 Long Blvd|Quitman|MS|39355|(601) 776-2413|http://www.quitmanchurch.yolasite.com/
+n357979183|Clarke County Baptist Center|32.0404|-88.7203|baptist|100 N Jackson Ave|Quitman|MS|39355|(601) 776-6748
+n357979202|First United Methodist Church|32.0365|-88.7239|methodist|203 E Franklin St|Quitman|MS|39355|(601) 776-2637|http://www.umc.org
+n357979255|Pearlie Grove Church|32.0518|-88.7295|baptist|108 Shirley Dr|Quitman|MS|39355|(601) 776-2498|https://www.dandb.com/businessdirectory/grovepearliebaptistchurch...
 n357979265|Sahdy Grove Church|32.0532|-88.7295|||Quitman|MS
 n357979275|Trinity Full Gospel Church|32.0421|-88.7212|pentecostal||Quitman|MS
 n357980942|Elim Church|32.0352|-88.5877|||Quitman|MS
 n357980955|Hopewell Church|32.0874|-88.5656|||Meridian|MS
 n357982449|Liberty Baptist Church|32.7082|-88.8937|baptist||Philadelphia|MS
-n357991411|Daleville Methodist Church|32.5684|-88.6757|methodist||Meridian|MS
+n357991411|Daleville Methodist Church|32.5684|-88.6757|methodist|10998 MS-39|Meridian|MS|39326|(601) 681-9005
 n357993783|Binnsville United Methodist Church|32.9146|-88.3825|methodist||Scooba|MS
-n357993786|Blackwater Baptist Church|32.6167|-88.6834|baptist||Meridian|MS
+n357993786|Blackwater Baptist Church|32.6167|-88.6834|baptist|2784 Highway 39 S|Meridian|MS|39326|(601) 681-8221
 n357993829|Friendship Baptist Church|32.6862|-88.4981|baptist||Scooba|MS
 n357993883|Porterville Methodist Church|32.6890|-88.4711|methodist||Scooba|MS
-n357995830|Cooksville Methodist Church|32.9844|-88.3610|methodist||Shuqualak|MS
+n357995830|Cooksville Methodist Church|32.9844|-88.3610|methodist|1496 Cooksville Rd|Shuqualak|MS|39341
 n357998443|Pleasant Springs Church|32.8836|-88.8236|||Ellison Ridge|MS
 n358906176|Bethel Church|32.7293|-88.2795|||Epes|AL
 n358906599|Black Bluff Church|32.3665|-88.0522|||Bellamy|AL
@@ -96,21 +96,21 @@ n358909207|Concord Baptist Church|32.2374|-88.3964|baptist||Meridian|AL
 n358910716|Ebenzer Baptist Church|32.2201|-88.0604|baptist||Pennington|AL
 n358910862|Elizabeth Church|32.3843|-88.1931|||Bellamy|AL
 n358911029|Eureka Baptist Church|32.2390|-88.2825|baptist||Lisman|AL
-n358911126|Fairview Baptist Church|32.0757|-88.1267|baptist||Butler|AL
+n358911126|Fairview Baptist Church|32.0757|-88.1267|baptist||Butler|AL|||http://fairview-baptist-church-mount-sterling-usa.placestars.com/
 n358911177|Faith Chapel|32.0985|-88.2661|||Butler|AL
 n358912517|Gaston Valley Church|32.3410|-88.2181|||Bellamy|AL
-n358913063|Gooden Hill Church|32.0232|-88.0206|||Sweet Water|AL
+n358913063|Gooden Hill Church|32.0232|-88.0206|baptist|3254 County Rd 4|Sweet Water|AL|36784|(334) 736-4404|http://goodenhillmbc.org
 n358914774|Hawkins Chapel|32.6182|-88.1175|||Livingston|AL
 n358915898|Holiness Church|32.2785|-88.2768|pentecostal||Lisman|AL
 n358915902|Holiness Church|32.3596|-88.2661|pentecostal||Cuba|AL
-n358917108|John the Baptist Church|32.2714|-88.2727|baptist||Lisman|AL
+n358917108|John the Baptist Church|32.2714|-88.2727|baptist|12800 County Road 9|Lisman|AL|36912|(205) 398-3208|https://john-the-baptist.hub.biz/
 n358918372|Liberty Church|32.3379|-88.4156|||Cuba|AL
 n358918694|Little Hope Church|32.2226|-88.3134|||Lisman|AL
-n358920834|Mount Nebo Baptist Church|32.1671|-88.3400|baptist||Lisman|AL
+n358920834|Mount Nebo Baptist Church|32.1671|-88.3400|baptist|3216 Mount Nebo Rd|Lisman|AL|36912|(205) 398-3090
 n358920965|Mount Olive Church|32.5968|-88.3559|||York|AL
 n358923965|Pine Grove Church|32.2582|-88.1195|||Pennington|AL
 n358926473|Rock Springs Church|32.0707|-88.3661|||Lisman|AL
-n358928439|Shady Grove Church|32.0324|-88.3484|||Butler|AL
+n358928439|Shady Grove Church|32.0324|-88.3484|pentecostal|1330 Pinhook Rd|Butler|AL|36904|(205) 673-2661|http://ag.org
 n358929470|Springhill Church|32.8712|-88.2042||||AL
 n358932086|Zion Church|32.2871|-88.0709|||Pennington|AL
 n358942039|Mount Hebron Church|32.8735|-88.0800|||Boligee|AL
@@ -122,7 +122,7 @@ n358945069|Kenyon Church|32.5301|-88.0214|||Demopolis|AL
 n358945092|Morning Star Second Baptist Church|32.5879|-88.1853|baptist||Livingston|AL
 n358945103|Mount Hermel Church|32.8532|-88.3181|||Scooba|AL
 n358955192|Bethel United Methodist Church|32.1779|-88.4217|methodist||Lisman|AL
-n358955211|Butler First United Methodist Church|32.0849|-88.2225|methodist||Butler|AL
+n358955211|Butler First United Methodist Church|32.0849|-88.2225|methodist|511 S Mulberry Ave|Butler|AL|36904|(205) 459-2543|https://www.awfumc.org/churchdetail/568733
 n358955224|Christ Temple Church|32.1413|-88.1759|||Butler|AL
 n358955229|Christopher Chapel United Methodist Church|32.2402|-88.1886|methodist||Lisman|AL
 n358955231|Clear Creek Baptist Church|32.2249|-88.1664|baptist||Pennington|AL
@@ -132,7 +132,7 @@ n358955290|Morning Star Church|32.1535|-88.1770|||Butler|AL
 n358955341|Pelham United Methodist Church|32.2793|-88.1175|methodist||Pennington|AL
 n358955359|Pushmataha United Methodist Church|32.1921|-88.3528|methodist||Lisman|AL
 n358955368|Rehoboth Baptist Church|32.1904|-88.3534|baptist||Lisman|AL
-n358955381|Salem Baptist Church|32.1199|-88.1972|baptist||Butler|AL
+n358955381|Salem Baptist Church|32.1199|-88.1972|baptist|178 Mt Olive Rd|Butler|AL|36904|(205) 459-2946|http://www.fbcmo.org
 n358972014|Fairfield Christian Methodist Episcopal Church|32.2759|-88.2760|methodist||Lisman|AL
 n358972220|Cooper Mission Christian Methodist Episcopal Church|32.2671|-88.1670|methodist||Pennington|AL
 n358972223|Thompkinsville African Methodist Episcopal Zion Church|32.2040|-88.0203|methodist||Pennington|AL
@@ -140,16 +140,16 @@ n358973874|Putnam Baptist Church|32.0232|-88.0303|baptist||Sweet Water|AL
 n358974768|Lily Baptist Church|32.0479|-88.1631|baptist||Butler|AL
 n358974833|Little Walker Christian Methodist Episcopal Church|32.1415|-88.1761|methodist||Butler|AL
 n358974840|Little Zion African Methodist Episcopal Zion Church|32.1490|-88.0806|methodist||Pennington|AL
-n358975261|Morgan Chapel Baptist Church|32.0440|-88.2100|baptist||Butler|AL
-n358975277|Morning Star Baptist Church|32.1640|-88.1484|baptist||Pennington|AL
+n358975261|Morgan Chapel Baptist Church|32.0440|-88.2100|baptist|1629 Ararat Rd|Butler|AL|36921|(205) 459-3114|http://morgan-chapel-baptist-church-morgan-chapel-usa.placestars.com
+n358975277|Morning Star Baptist Church|32.1640|-88.1484|baptist||Pennington|AL||(205) 459-7751|http://morning-star-church-5.placestars.com
 n358975448|Mount Moriah Baptist Church|32.2715|-88.3548|baptist||Lisman|AL
 n358975450|Mount Mariah Missionary Baptist Church|32.3073|-88.1487|baptist||Pennington|AL
-n358975570|Mount Pisgah Baptist Church|32.2585|-88.1672|baptist||Pennington|AL
+n358975570|Mount Pisgah Baptist Church|32.2585|-88.1672|baptist|43323 AL-17|Pennington|AL|36922|(205) 459-4178
 n358975829|New Bethel Church|32.6926|-88.2556|||Epes|AL
 n358975978|New Mount Calvary Church|32.8582|-88.3052|||Scooba|AL
 n358976453|Peaceway Assembly of God Church|32.0288|-88.2053|pentecostal||Butler|AL
 n358976522|Pine Grove African Methodist Episcopal Zion Church|32.2943|-88.2014|methodist||Lisman|AL
-n358976717|Pleasant Hill Baptist Church|32.2424|-88.4009|baptist||Meridian|AL
+n358976717|Pleasant Hill Baptist Church|32.2424|-88.4009|baptist|160 Concord Rd|Meridian|AL|36912|(205) 398-3802|http://pleasant-hill-baptist-church-yantley-usa.placestars.com/
 n358976769|Pleasant Valley Baptist Church|32.1893|-88.2289|baptist||Lisman|AL
 n358976966|Red Springs Baptist Church|32.0151|-88.2678|baptist||Butler|AL
 n358976969|Red Springs Assembly of God Church|32.0260|-88.2770|pentecostal||Butler|AL
@@ -158,8 +158,8 @@ n358977091|Rock Springs Baptist Church|32.0863|-88.3659|baptist||Lisman|AL
 n358977287|Saint Albans Church|32.8157|-88.1595|||Boligee|AL
 n358977325|Saint John Christian Methodist Episcopal Church|32.0904|-88.1500|methodist||Butler|AL
 n358977652|Shady Grove Christian Methodist Episcopal Church|32.2457|-88.2475|methodist||Lisman|AL
-n358977733|Shiloh Christian Methodist Episcopal Church|32.2018|-88.2650|methodist||Lisman|AL
-n358978228|Trinity United Methodist Church|32.1960|-88.0550|methodist||Pennington|AL
+n358977733|Shiloh Christian Methodist Episcopal Church|32.2018|-88.2650|methodist|7656 County Road 9|Lisman|AL|36912|(205) 398-3299|http://shiloh-christian-methodist-episcopal-church.placestars.com
+n358978228|Trinity United Methodist Church|32.1960|-88.0550|methodist|50 Moody St|Pennington|AL|36916|(303) 839-1493
 n358978252|True Light Church|32.2640|-88.3967|||Meridian|AL
 n358978497|Wahalak Baptist Church|32.1021|-88.3234|baptist||Lisman|AL
 n358978536|Ward Chapel African Methodist Episcopal Zion Church|32.2908|-88.1411|methodist||Pennington|AL
@@ -171,12 +171,12 @@ n358981357|Zion Church|32.1365|-88.0031|||Pennington|AL
 n358984255|Geiger United Methodist Church|32.8694|-88.3054|methodist||Scooba|AL
 n358984444|Christian Valley Baptist Church|32.6310|-88.0250|baptist||Epes|AL
 n358984504|Friendship Baptist Church|32.3921|-88.2009|baptist||Bellamy|AL
-n358984509|Friendship Baptist Church|32.4474|-88.1134|baptist||Bellamy|AL
+n358984509|Friendship Baptist Church|32.4474|-88.1134|baptist||Bellamy|AL||(205) 392-4113
 n358984625|Kingdom Baptist Church|32.8351|-88.0320|baptist||Boligee|AL
 n358984646|Little Vine Baptist Church|32.9882|-88.1189|baptist||Aliceville|AL
-n358984668|Morning Star Missionary Baptist Church|32.8349|-88.0675|baptist||Boligee|AL
+n358984668|Morning Star Missionary Baptist Church|32.8349|-88.0675|baptist||Boligee|AL|35443|(205) 372-2008|http://www.mornstarbaptist.weebly.com/
 n358984685|Mount Mariah Methodist Church|32.8901|-88.1136|methodist||Boligee|AL
-n358984693|Mount Olive Baptist Church|32.8346|-88.0442|baptist||Boligee|AL
+n358984693|Mount Olive Baptist Church|32.8346|-88.0442|baptist||Boligee|AL|||http://mount-olive-baptist-church-crawford-fork-usa.placestars.com/
 n358984698|Mount Pilgrim Baptist Church|32.6304|-88.0253|baptist||Epes|AL
 n358984711|Mount Pleasant Baptist Church|32.4515|-88.0517|baptist||Bellamy|AL
 n358984715|Mount Pleasant Baptist Church|32.9807|-88.2017|baptist||Aliceville|AL
@@ -194,206 +194,428 @@ n358985950|Church of Christ|32.3863|-88.2522|churchofchrist||York|AL
 n358987565|Lily Chapel AME Zion Church|32.4051|-88.2209|methodist||Bellamy|AL
 n358988074|Saint Marks Church|32.7524|-88.0292|||Boligee|AL
 n6299588670|Base Chapel|32.5524|-88.6107|||Meridian|MS
-n9780011360|Life Church|32.3523|-88.6949|||Meridian|MS
-n9780219641|Meridian Community Seventh Day Adventist Church|32.4329|-88.6735|adventist||Marion|MS
+n9780011360|Life Church|32.3523|-88.6949||2224 N Frontage Rd|Meridian|MS|39301|(601) 206-0896|http://www.lifechurchmeridian.com
+n9780219641|Meridian Community Seventh Day Adventist Church|32.4329|-88.6735|adventist|6258 MS-39|Marion|MS|39305|(601) 482-3461|https://www.adventistdirectory.org
 n9892623213|Gateway Community Church|32.5162|-88.5144|nondenom|3750 Lauderdale Road|Lauderdale|MS|39335|(601) 350-0235|https://gatewaychurchms.org/|Su 10:00
-r12840379|Mount Olive Baptist Church|32.2986|-88.6880|baptist|109 Crescent Lake Road|Meridian|MS|39301|(601) 693-7316
+o102343763428050|New Beginning Missionary Baptist Church|32.4293|-88.7445|baptist|6375 Pine Springs Rd|Meridian|MS|39305|(601) 527-0527
+o102632863099746|31st Avenue Baptist Church|32.3757|-88.7101|baptist|3411 20th St|Meridian|MS|39301|(601) 483-0490|http://30thavebaptistchurch.com
+o103856696962257|Mt. Nebo Missionary Baptist Church|32.1811|-88.3413|baptist|3715 Mount Nebo Rd|Lisman|AL|36912|(205) 398-3090
+o107401684194883|St Mary Baptist Church|32.3553|-88.7040|baptist|2662 St Charles St|Meridian|MS|39301|(601) 485-3123
+o107799960998092|Center Ridge Baptist Church|32.7654|-88.6526|baptist|70 Church St|De Kalb|MS|39328|(601) 743-5956|https://www.punchbowl.com/.../de-kalb/1991202/dekalb-baptist-church
+o107983208662631|Millwood Primitive Baptist Church|32.2084|-88.0510|baptist||Pennington|AL||(205) 654-2992|http://www.merchantcircle.com/millwood-primitive-baptist-church-pennington-al
+o110262077558295|Needham Assembly of God|32.0338|-88.7276|pentecostal|2645 Needham Rd|Needham|AL|36915|(205) 673-2327
+o111624076070874|Apostolic Outreach Center|32.4849|-88.3052|pentecostal|103 4th Ave|York|AL|36925|(205) 392-7511|http://www.upci.org
+o112843625934025|Christian Life Apostolic Church|32.7344|-88.9067|pentecostal|885 Pilgrim Durant Rd|De Kalb|MS|39328|(601) 677-3003
+o113560734827946|Word of Faith Christian Center|32.4007|-88.7180||4104 40th Ave|Meridian|MS|39305|(601) 485-5373|http://www.wofmeridian.com/
+o114440648582493|Andrew Chapel Church|32.5006|-88.6831||9203 Hillview Dr|Meridian|MS|39305|(601) 681-8583
+o114472554605813|Mt Jordan United Meth Ch|32.0901|-88.9168||5850 Highway 18|Pachuta|MS|39347|(601) 727-7538
+o114595497237671|Coy Community Church|32.9252|-88.8870|nondenom|55 Coy Church Rd|Preston|MS|39354
+o1156844172348|Cornerstone Church|32.4253|-88.6759||6102 Highway 39|Meridian|MS|39305||https://my.simplegive.com/app/giving/cchurch
+o116833622216113|Word & Prayer Worship Center|32.3794|-88.7482||2119 MS-19|Meridian|MS|39307|(601) 265-9673|http://www.wordandprayerworshipcenter.com
+o116928143718806|Calvary Baptist Church|32.3646|-88.7174|baptist|3905 8th St|Meridian|MS|39307|(601) 482-6403|http://www.calvarybaptist.org/
+o11724103935508|Living Word Church|32.5795|-88.1642||1408 AL-28|Livingston|AL|35470|(205) 652-4690|http://www.youtube.com/@livingwordchurchAL
+o117646873384213|Storehouse Worship Center|32.0867|-88.2271||507 Riderwood Dr|Butler|AL|36904|(205) 459-5433
+o118202927444178|New Vision House Of God Faith|32.3831|-88.7473||6630 N Hills St|Meridian|MS|39307|(601) 553-8300
+o118801594611001|Alpha & Omega Holiness Church|32.4563|-88.5268|pentecostal|7973 Lauderdale Toomsuba Rd|Toomsuba|MS|39364|(601) 632-2222|https://alpha-and-omega-holiness-church.hub.biz
+o119478393084063|shuqualak Baptist church|32.9778|-88.5661|baptist|301 Highway 39|Shuqualak|MS|39361|(662) 793-4373
+o120728117831126|Calvary Baptist Church|32.1027|-88.2203|baptist|1208 Desotoville Ave|Butler|AL|36904|(205) 459-5886|http://www.calvarybaptistchurch.com
+o121134077519431|Morning Star Baptist Church|32.5788|-88.1887|baptist|200 Johnson St|Livingston|AL|35470|(205) 652-7600
+o121551383605899|Stonewall Church of God|32.1316|-88.7964|pentecostal|141 Leola St|Stonewall|MS|39363|(601) 659-4837
+o124645144217883|Church of God Pentecost|32.1190|-88.2629|pentecostal|775 Sandy Cut Rd|Butler|AL|36904|(205) 459-5422|http://www.bacogp.webs.com
+o125201122329222|Star Light Baptist Church|32.3739|-88.6853|baptist|1617 6th Ave|Meridian|MS|39301|(601) 934-4180
+o126941167526134|Anchor Church of Meridian|32.3357|-88.7201||2667 Old 31st Ave|Meridian|MS|39307|(601) 455-2675
+o127802665190909|Broadmoor Baptist Church|32.4169|-88.6776|baptist|5426 Highway 39 N|Meridian|MS|39305|(601) 482-2229|http://broadmoorbaptist.org
+o129679880769344|LoveNOW Community Church|32.3627|-88.6995|nondenom|2208 Front St|Meridian|MS|39301|(601) 616-5051|http://www.lovenow.org
+o130855135993444|First Baptist Church of Rose Hill, Ms|32.1436|-88.9982|baptist|4609 MS-18|Rose Hill|MS|39356|(601) 527-8349|http://fbctyler.org
+o131607926976403|Gilfield Missionary Baptist Church|32.1662|-88.2809|baptist|7171 Highway 10|Lisman|AL|36912|(205) 398-3059
+o132296144386141|Union Chapel CME|32.3817|-88.2663||5277 Sumter 9|Cuba|AL|36907|(205) 392-9949
+o134815210744528|Land Methodist Protestant Bible Church|32.0330|-88.3494|methodist|4014 Pinhook Rd|Butler|AL|36904
+o134823230305374|Faith Tabernacle|32.0719|-88.6432||57 County Road 442|Quitman|MS|39355|(601) 776-0190|http://faithtabernacle.org.ng/
+o136132660557940|Union Baptist Church|32.8338|-88.4762|baptist|157 Avery St|Scooba|MS|39358|(662) 476-9716
+o138683353992747|Erin Presbyterian Church|32.4958|-88.6236|presbyterian|712 Rigdon Rd|Union|MS|39365|(601) 635-4245
+o140218805116103|Faith Deliverance Church|32.3599|-88.7155|pentecostal|403 38th Ave|Meridian|MS|39307|(601) 453-5112
+o141600868587100|Trinity Tabernacle of Faith|32.1719|-88.2799||124 2nd St|Lisman|AL|36912|(205) 398-7506
+o147937577730470|Elwood Church of God Quitman, MS|32.0229|-88.7988|pentecostal|3181 County Road 120|Quitman|MS|39355
+o148444353963983|Harrison Grove MB Church|32.9998|-88.5670|baptist|489 College St|Shuqualak|MS|39361|(662) 793-0039
+o149310601315125|Christ Kingdom Church|32.3722|-88.6949|pentecostal|1501 16th Ave|Meridian|MS|39301|(601) 685-8958
+o150651415178147|Water Valley Pentecostal Holiness Church|32.2629|-88.4791|pentecostal|4551 J W Reynolds Rd|Meridian|MS|39301|(601) 644-3640|http://home.bellsouth.net
+o150964256817651|New Era Baptist Church|32.3828|-88.6945|baptist|1525 24th St|Meridian|MS|39301|(601) 483-6130
+o151937673914944|Assembly of God Church|32.1369|-88.7841|pentecostal|721 Walker Ave|Stonewall|MS|39363|(601) 659-7989|http://www.ag.org
+o152763100963216|Greater Outreach Missionary Baptist Church|32.4649|-88.7014|baptist|8235 Cook Rd|Meridian|MS|39305|(601) 681-6221
+o153580025546598|Coker's Chapel Kids Alive & Youth Ministries|32.3320|-88.5666||3042 Jeff Davis School Rd|Meridian|MS|39301
+o154066945561024|McClain Chapel Pentecostal Church|32.7268|-88.9160|pentecostal|11201 Road 468|Philadelphia|MS|39350|(601) 416-4326
+o154548441098684|Meridian Holiness Deliverance|32.3696|-88.6906|pentecostal|612 12th Ave|Meridian|MS|39301|(601) 483-5297|http://www.efvm.org/
+o156604365353123|Mount Olive Missionary Baptist Church|32.3643|-88.7037|baptist|544 James Chaney Dr|Meridian|MS|39301|(601) 938-1107
+o157202539059013|Greater Love Ministries|32.6522|-88.9384||12190 Co Rd 4300|Union|MS|39365|(601) 650-0010|https://www.greaterloveministry.org
+o157336557122428|Crossroads Church|32.4141|-88.6524||675 Lockheed Dr|Marion|MS|39342|(601) 479-6851|http://crossroadsnt.com
+o160345288615339|Ourfam Church|32.3773|-88.7462|pentecostal|1929 Highway 19 N|Meridian|MS|39307|(601) 483-4591|https://ourfam.online/
+o160525863884663|Brewersville United Methodist Church|32.5979|-88.1835|methodist|Highway 28|Livingston|AL|35470
+o160550194069956|Greenhill Missionary Baptist Church|32.3681|-88.4461|baptist|5324 MS-496|Toomsuba|MS|39364|(601) 632-1021
+o160704454016705|Gooden Hill Missonary Baptist Church|32.0236|-88.0129|baptist||Thomasville|AL||(334) 736-4404
+o161206842737377|Pursuit Church|32.4177|-88.7796||5555 Highway 19 N|Meridian|MS|39307||http://www.pursuitchurchmeridian.com/
+o161810116033979|Faith Christian Center Church|32.4786|-88.8458||11746 Jeff Hearn Rd|Collinsville|MS|39325|(601) 626-7007
+o163143996557114|Barnett Independent Church|32.0434|-88.8813||119 E Chestnut St|Pachuta|MS|39347||https://barnett.churchcenter.com/
+o163316081360311|Eastern Star Baptist Church|32.4900|-88.2892|baptist|112 Curl Rd|York|AL|36925|(205) 392-9680|http://www.churchfinder.com/churches/al/york/eastern-star-baptist-church
+o164089717031065|Pachuta Baptist Church|32.0510|-88.9144|baptist||Pachuta|MS
+o165817685438242|The Christian Fellowship, Pachuta MS|32.0372|-88.8775|pentecostal|284 E Main St|Pachuta|MS|39347|(601) 622-3197|http://tcfpachuta.org/
+o167821947813149|Salem Baptist Church|32.0867|-88.2554|baptist||Butler|AL||(205) 459-3454|https://salem-baptist-church-al-4.hub.biz/
+o168278574790119|Bethany Church of Quitman MS|32.0565|-88.6707||295 County Road 675|Quitman|MS|39355|(601) 557-4132|https://iphc.org/
+o170803035854095|Russell Baptist Church Children’s Ministry|32.3471|-88.7362|baptist|1844 Highway 11|Meridian|MS|39307|(601) 482-3577
+o171094649274385|New Vision Baptist Church|32.7807|-88.6745|baptist|547 Birch St|De Kalb|MS|39328
+o171938326314354|Butler Chapel AME Zion Church|32.0920|-88.2210|methodist|713 Desoto Rd|Butler|AL|36904|(205) 459-2082
+o17373207688529|Cotton Heights Freewill Baptist Church|32.4683|-88.6154|baptist|1377 Cotton Gin Rd|Meridian|MS|39305|(601) 679-0062
+o176059723408805|Pine Grove Ame Zion Church|32.2260|-88.1046|methodist|3694 Deas Field Rd|Ward|AL|36922|(205) 654-2178
+o177983559361779|Greater Allen Chapel AME Church|32.3815|-88.6960|methodist|2222 17th Ave|Meridian|MS|39301|(601) 693-3337|http://www.greaterallenchapelame.org
+o178390297234826|Belmount Missionary Baptist Church|32.7738|-88.6365|baptist|906 Depot Hill St|De Kalb|MS|39328|(601) 743-5377
+o179115121146399|TrueVine Fellowship Full-Gospel Church Ministries|32.4872|-88.3018||500 Country Club Rd|York|AL|36925|(205) 392-6050
+o180791090997823|Agape Fellowship|32.3782|-88.7145||3602 20th St|Meridian|MS|39307|(601) 485-5991|http://www.agapemeridian.com
+o180914111813018|Corinth Baptist Church|32.6482|-88.8251|baptist|6544 MS-495|De Kalb|MS|39328|(601) 743-9049
+o182468196917681|Ebenezer Pentecostal Church|32.9595|-88.8739|pentecostal|16219 MS-397|Louisville|MS|39339|(662) 361-0046
+o183736351760993|Northside Church of Christ|32.1001|-88.2131|churchofchrist|1022 N Mulberry Ave|Butler|AL|36904|(205) 459-4288|http://www.church-of-christ.org
+o18501964663761|East Galilee M.B. Church|32.1339|-88.9735||232 County Road 1828|Rosehill|MS|39356|(601) 727-4109
+o185625149071516|FirstStudents Meridian|32.3683|-88.7038|baptist|26th Ave|Meridian|MS|39301|(601) 484-4600|http://www.fbcmeridian.org/ministries/students
+o188392740226720|Mount Pleasant Baptist Church|32.9398|-88.2103|baptist|Warsaw Road|Aliceville|AL|35442|(205) 455-2240
+o191237919613468|Running Water Baptist Church|32.9855|-88.5570|baptist|County Rd 0|Shuqualak|MS|39361|(662) 793-4949
+o191570683404444|Scooba Baptist Church|32.8309|-88.4777|baptist|582 Edward E Nave Dr|Scooba|MS|39358
+o192515057269108|Pentecostal Church of Jesus|32.3571|-88.6150|pentecostal|1404 MS-19|Meridian|MS|39301|(601) 485-8388|http://pcjconline.org
+o193721924692112|Cross Roads Methodist Protestant Church|32.0836|-88.6328|methodist|177 County Rd 144|Quitman|MS|39355|(601) 528-1898
+o195984402382734|Livingston Methodist Church|32.5818|-88.1894|methodist|Madison St|Livingston|AL|35470|(205) 652-2150|https://livingstonmethodistchurch.com/
+o197940192358839|Northpointe Presbyterian Church|32.4362|-88.6812|presbyterian|920 Windmill Dr|Meridian|MS|39305|(601) 482-7744|http://www.northpointepca.org/
+o198728208258955|Free N'Deed Ministries|32.4606|-88.8137||8090 MS-19|Collinsville|MS|39325|(601) 800-2794|https://www.freendeed.church/
+o198856776990692|Chunky United Methodist Church|32.3278|-88.9314|methodist|2344 Church St|Chunky|MS|39323|(601) 655-0001
+o199601225450785|Oak Grove Baptist - Noxapater MS|32.9286|-88.9955|baptist|19 Asa Thomas Rd|Noxapater|MS|39346|(662) 724-4320|http://www.oakgrovebaptist.info/
+o20108380694207|Randall Sims Ministries|32.3925|-88.7482||3412 69th Ave|Meridian|MS|39307|(601) 692-6103
+o203362141344260|Henderson Ridge Baptist Church|32.8828|-88.8294|baptist|225 Highway 21 S|Preston|MS|39354|(601) 677-3113
+o203700327333559|Hope Of Glory Family and Friends Christian Center|32.3649|-88.7164||3812 8th St|Meridian|MS|39307|(601) 685-7959
+o204011559665952|Glad Tidings Church & Parsonage|32.3932|-88.6487||625 Mississippi 18|Meridian|MS|39301|(601) 483-9308|https://www.gladtidingschurch.com
+o207140398975160|Grace Fellowship Baptist Church|32.4401|-88.7074|baptist|7330 MS-493|Meridian|MS|39305|(601) 681-6115|http://www.gracefellowshipmeridian.com/
+o208176619282479|Living Hope Baptist Church|32.3826|-88.7478|baptist|6648 N Hills St|Meridian|MS|39307|(601) 337-1727|http://hopeformeridian.com/
+o20860379288493|Lively Stone Fellowship Church|32.3728|-88.6890||1521 10th Ave|Meridian|MS|39301|(601) 483-9526|http://livelystonefc.weebly.com/
+o209366401486101|Lynville Community Church|32.8556|-88.8138|nondenom|116 Kellis Store Rd|Preston|MS|39354
+o20942079087157|New Freedom Church|32.3675|-88.7217||1008 44th Ave|Meridian|MS|39307|(601) 490-3147
+o21009734446237|Duffee Baptist Church|32.5035|-88.9276|baptist|12350 Chunky-Duffee Rd|Little Rock|MS|39337|(601) 513-2874
+o212951357721291|Thirty-First Missionary Baptist Church|32.3776|-88.7127|baptist|3411 20th St|Meridian|MS|39301
+o21443232320120|Lake Eddins Community Church|32.0395|-88.9612|nondenom||Pachuta|MS|39347
+o216899992594661|Redemption Worship Center|32.7756|-88.6544||15700 Hwy 16 E|De Kalb|MS|39328|(601) 880-1692
+o217990095924433|NorthPark Church|32.4457|-88.6698||7770 Highway 39|Meridian|MS|39305|(601) 482-1322|https://linktr.ee/NorthParkChurch
+o219337732258431|Schamberville Methodist Protestant Church|32.4718|-88.8635|methodist|12102 MS-494|Collinsville|MS|39325|(601) 297-2697
+o220978855923059|Covenant Church|32.4029|-88.7040||4223 Poplar Springs Dr|Meridian|MS|39305|(601) 294-1122|http://www.covenantmeridian.org/
+o220993700779074|Abundant Life Tabernacle|32.3761|-88.7454||1921 MS-19|Meridian|MS|39307|(601) 490-7004|https://www.abundantlifems.org/
+o221596623403380|Prince Of Peace Christian Fellowship Church|32.3642|-88.7092||3004 7th St|Meridian|MS|39301|(601) 282-5389
+o222901190713847|Holy Remnant Church|32.4214|-88.7751||9682 State Blvd Ext|Meridian|MS|39305|(601) 485-2715
+o2238669890076|St Paul P B Church|32.5617|-88.4840|baptist|Old Hwy 45 North Lauderdale MS|Lauderdale|MS|39335|(601) 513-8263
+o224079145177756|New Shiloh Zion Ministries|32.6420|-88.3008||6106 Al-28 W|Livingston|AL|35470
+o226752569613230|Cross Mountain Ministries|32.7217|-88.5466||6215 Townsend Rd|Porterville|MS|39352|(601) 743-5676
+o227656489196207|Bluff Springs Baptist Church|32.7667|-88.8108|baptist|138 Davis Rd|De Kalb|MS|39328|(601) 677-3669
+o228379724206094|Galilee Baptist Church, Panola, Al|32.9506|-88.2689|baptist|96 Ginhouse Rd|Panola|AL|35477|(205) 455-2304|http://youtube.com/bnelsonlittle
+o229002943801303|Old Paths Baptist Church|32.4004|-88.6789|baptist|4109 MS-39|Meridian|MS|39301|(601) 595-1198|http://www.oldpathsbaptistmeridian.org/
+o229133855979631|Fairfield CME Church|32.2741|-88.2741||12976 County Road 9|Lisman|AL|36912|(205) 398-7221
+o229660512754654|Greater Love Ministries|32.4874|-88.3016||404 Marcus St|York|AL|36925|(205) 609-8979
+o230228611504039|Pearly Grove Baptist Church|32.0521|-88.7303|baptist|108 Shirley Dr|Quitman|MS|39355|(601) 776-2498
+o231412385250528|College Park Church of Christ - Meridian, Mississippi|32.3689|-88.7272|churchofchrist|1201 48th Ave|Meridian|MS|39307|(601) 485-2532|http://www.church-of-christ.org
+o232438436382720|Breaking Chain Ministry|32.3656|-88.7255||829 47th Ave|Meridian|MS|39307|(601) 513-2090
+o233308937411817|Crossview Church|32.4967|-88.8433||9101 Church Rd|Collinsville|MS|39325|(601) 626-8211
+o233592764643469|New Hope Church|32.5618|-88.6702||10863 Highway 39 N|Daleville|MS|39326|(601) 681-8413
+o23383390530352|New Beginning Christian Fellowship|32.4354|-88.6819||921 Windmill Dr|Meridian|MS|39305|(601) 479-5032
+o234064570860703|First Apostolic Church|32.3763|-88.7432|pentecostal|2010 Mosby Rd|Meridian|MS|39307|(601) 482-1422|http://www.firstapostolic-mgm.org/
+o234739692486909|Christ Kingdom Church|32.1240|-88.8556||1501 16th Ave|Meridian|MS|39301|(601) 685-8958
+o234806701541095|Lakeview Worship Center Church|32.3270|-88.6258||3476 Lakeview Golf Course Rd|Meridian|MS|39301|(601) 693-5277|http://lwcphc.org/
+o234883431222473|Mars Hill Church of God in Christ|32.7265|-88.9853|pentecostal|10051 Co Rd 737|Philadelphia|MS|39350|(601) 656-9189|https://www.marshillcogic.com/
+o23579415332229|Pleasant Valley Baptist Church|32.1722|-88.2894|baptist|2321 Tinker Rd|Lisman|AL|36912|(205) 398-7280|http://pleasant-valley-baptist-church-1.placestars.com/
+o23581471146795|Simmon's Ridge Baptist Church|32.7736|-88.8174|baptist|Highway 493|De Kalb|MS|39328|(601) 743-2167
+o235895715795706|Fitkin's Memorial Church of The Nazarene|32.2180|-88.6836|nazarene|1110 Johnson Ln|Meridian|MS|39301|(601) 485-9811|http://www.nazarene.org/
+o236111453315241|Faith Miracle Temple Church|32.3754|-88.6917||1316 17th St|Meridian|MS|39301|(601) 483-6768
+o236666594292844|Mount Pilgrim Primitive Baptist Church Tishabee|32.7572|-88.0200|baptist|4876 County Road 72|Boligee|AL|35443
+o23681520516163|Stonewall Methodist Church|32.1372|-88.7876|methodist|323 Camellia St|Stonewall|MS|39363|(601) 659-0320
+o241091691463844|Cattle Call Cowboy Church|32.3445|-88.7900|||Meridian|MS
+o242999981285358|Iglesia Monte De Los Olivos|32.3695|-88.6812||307 A St|Meridian|MS|39301|(601) 685-8469||||es
+o243217815809857|First United Baptist Church|32.1335|-88.7968|baptist|261 Leola St|Stonewall|MS|39330|(601) 659-7913|http://www.fbcenterprise.com/
+o243658735820608|Touching Hands Ministries|32.2649|-88.7707||5900 Highway 11|Enterprise|MS|39330|(601) 482-8960
+o244333313044876|Paradise Church of God In Christ|32.3794|-88.6924|pentecostal|2103 13th Ave|Meridian|MS|39301|(601) 483-8130
+o246006595657523|Anderson Temple COGIC|32.3729|-88.7075|pentecostal|1520 29th Ave|Meridian|MS|39301|(601) 482-5863
+o249848021765113|Cuba Church of God|32.4306|-88.3803|pentecostal|401 4th St|Cuba|AL|36907|(205) 392-7294
+o250961070063692|Hopewell Baptist Church Pastorium|32.1400|-88.0777|baptist|76 Bandit Dr|Butler|AL|36904|(205) 654-2440|http://www.hopewellbaptistchurch.org
+o251259378673325|Mt Pleasant M B Church|32.0866|-88.9315||37 County Road 18402|Pachuta|MS|39347|(601) 727-3947
+o254833848190783|Enterprise Community Church - Kansas|32.1670|-88.8276|nondenom|210 South St|Enterprise|MS|39330|(785) 263-8733
+o257949243026324|Macedonia Primitive Baptist Church|32.3784|-88.6847|baptist|605 21st St|Meridian|MS|39301|(601) 693-2259|https://www.bizapedia.com/ms/macedonia-primitive-baptist-church.html
+o258559784947042|Pentecostals Of House|32.6130|-88.9747|pentecostal|11771 Highway 19 S|Union|MS|39365|(601) 616-1574
+o260431618050841|Oak Grove Baptist Church|32.4999|-88.2739|baptist|401 Sumter 27|Cuba|AL|36907|(205) 392-4333
+o260491822673498|Agape Storehouse Apostolic Church|32.3567|-88.6989|pentecostal|402 26th Ave S|Meridian|MS|39301|(601) 485-2870|https://www.agapestorehouse.org
+o264989774210197|Church of God of Prophecy|32.3360|-88.7234|pentecostal|2667 31st Ave S|Meridian|MS|39307|(662) 398-6419
+o267635466961642|Grace And Covenant Church|32.3915|-88.7184||3306 40th Ave|Meridian|MS|39307|(769) 344-7221
+o267748483788821|First Enterprise Missionary Baptist Church|32.1658|-88.8370|baptist|156 County Road 3332|Enterprise|MS|39330|(601) 659-3441|http://abc-usa.org
+o268869871452502|3S Cowboy Church|32.1672|-88.8534||13926 Hwy 513|Enterprise|MS|39330|(601) 917-6259|http://3scowboychurch.com/
+o270210736587601|The Linked Church|32.9792|-88.5692||47 Mulberry St|Shuqualak|MS|39361|(662) 242-3603|https://www.eventbrite.com/e/ladies-prayer-brunch-tickets-794485376147
+o274639422659902|Grace Missionary Baptist Church|32.3603|-88.7254|baptist|4700 5th St|Meridian|MS|39307|(601) 483-4479|https://www.youtube.com/channel/UC_yny02N4n9ZzUgmK7iYYkw/
+o274933140502747|Shiloh Baptist Church|32.6482|-88.2262|baptist||Livingston|AL|||http://www.shilohbaptist.church/
+o275281828760802|Bethel Pine Baptist Church|32.4521|-88.0530|baptist|796 Sumter 25|Livingston|AL|35470|(205) 652-2929
+o275491880113460|Mt Zion Baptist Church|32.3595|-88.3670|baptist|1 Thompson St|Cuba|AL|36907|(205) 392-9770
+o27751878158347|Fifth Street Baptist Church|32.3857|-88.6763|baptist|2530 Hwy 45 N|Meridian|MS|39301|(601) 483-1827|http://www.5street.org
+o278026441100257|Maranatha Fellowship Church|32.5360|-88.6450||720 John C Stennis Dr|Meridian|MS|39305|(601) 679-7927|http://maranathameridian.org/
+o27900494083894|Anointed Word Church|32.0366|-88.7283||110 S Archusa Ave|Quitman|MS|39355|(601) 776-9340
+o28004457689188|Quitman Church Of The Nazarene|32.0888|-88.7486|nazarene|20 County Road 158|Quitman|MS|39355|(601) 776-6080
+o280233512898775|Enterprise Methodist Church|32.1756|-88.8215|methodist|100 River Rd|Enterprise|MS|39330
+o280513346090238|Ward Chapel AME Zion Church|32.2741|-88.1205|methodist|8541 Pine Grove Rd|Ward|AL|36922
+o28530587330017|Enterprise church of christ|32.2064|-88.7989|churchofchrist|650 County Rd 376|Enterprise|MS|39330|(601) 482-0866
+o30950040369987|New Fellowship Church-Meridian|32.3794|-88.7478||2119 Highway 19 N|Meridian|MS|39307|(601) 286-3575
+o32598324528526|Bethel Southern Methodist Church|32.5847|-88.7562|methodist|4808 Poplar Springs Dr|Meridian|MS|39305
+o32666215709091|True Holiness Church|32.2592|-88.7021|pentecostal|6058 Highway 145|Meridian|MS|39301|(601) 490-3859
+o33790588498360|Center Hill Pentecostal Church|32.5185|-88.7797|pentecostal|9681 Pine Springs Rd|Meridian|MS|39305|(601) 678-7790|http://Centerhillupc.com/
+o35835796535725|Mt Zion United Methodist Church Philadelphia, MS|32.7720|-88.9879|methodist|Road 747|Philadelphia|MS|39350
+o36977820922094|Living Word Church|32.0530|-88.7240||500 N Jackson Ave|Quitman|MS|39355|(601) 776-5458|http://lwfquitman.com
+o37461741966019|Northside Church of the Nazarene|32.4133|-88.7071|nazarene|5121 Great River Dr|Meridian|MS|39305|(601) 482-2344|http://nazarene.org/
+o37909148384463|Lighthouse Apostolic Church|32.7772|-88.6715|pentecostal|14817 Hwy 16 W|De Kalb|MS|39328|(601) 227-1299
+o38474516133061|Snell Church of God|32.1747|-88.5605|pentecostal|County Road 514|Meridian|MS|39301
+o38839254736539|Oak Hill Baptist Church|32.4256|-88.7061|baptist|6201 MS-493|Meridian|MS|39305|(601) 482-5583|http://www.ohbcmeridian.org/
+o38995585165778|Antioch Witness Church|32.8223|-88.1587|baptist||Gainesville|AL||(205) 499-6998
+o39568819174014|Newell Chapel CME Church|32.3786|-88.6842||605 21st St|Meridian|MS|39301
+o39871247517707|New Salem M B Church|32.2967|-88.4685||5065 Alamucha-Whynot Rd|Meridian|MS|39301|(601) 934-9900|http://newsalemchurch.com/
+o3996758178748|Mt. Olive Missionary Baptist Church|32.4258|-88.3787|baptist|519 Third Ave|Cuba|AL|36907|(205) 392-5431|https://mtolivecuba.wixsite.com/website
+o4027466616798|Bonds of Love Ministries|32.3679|-88.7065||2800 11th St|Meridian|MS|39301|(601) 553-8150|http://www.bondsoflove.org
+o42683937484195|New Mt.Calvary Baptist Church in Geiger Alabama|32.8659|-88.3067|baptist|40 JT Watt Rd|Geiger|AL|35459|(205) 455-2003|http://genealogytrails.com/ala/sumter/churches.html
+o43320858555707|Covenant Presbyterian Churcj|32.4909|-88.3012|presbyterian|500 Country Club Road|York|AL|36925|(205) 392-7467|http://covenant-presbyterian.church
+o48205536148133|Gainesville Methodist Church|32.8161|-88.1610|methodist|10 Webster St|Gainesville|AL|35464
+o4943157593281|Goodhope Baptist Church|32.9966|-88.8558|baptist|12956 Highway 490|Louisville|MS|39339|(662) 773-2290|http://www.goodhopechurch.org
+o50892445654451|Okatibbee Missionary Baptist Church|32.2956|-88.7375|baptist|5052 Fish Lodge Rd|Meridian|MS|39307|(601) 482-0120
+o52510603905214|Bibleway Pentecostal Church of Jesus Christ|32.8742|-88.0781|pentecostal|8767 Al Highway 39|Boligee|AL|35443|(205) 344-2422|http://tballministries.org/
+o56137729813343|Calvary M.B. Church - Shuqualak, MS|32.9744|-88.5571||202 Highway 145|Shuqualak|MS|39361|(662) 793-4337|http://www.calvarymbcms.com/
+o57754079148152|Church of Christ-Grandview|32.3881|-88.6915|churchofchrist|2820 Grandview Ave|Meridian|MS|39305|(601) 482-0543|http://www.church-of-christ.org
+o57791808796526|Calvary Baptist Church, Quitman, MS|32.0360|-88.7302|baptist|307 S Railroad Ave|Quitman|MS|39355|(601) 776-7221|http://www.calvarybaptist.org
+o58042254004145|Cathedral Assembly of God|32.3953|-88.6708|pentecostal|3605 Highway 45 N|Meridian|MS|39301|(601) 482-3240|http://www.ag.org
+o58669514563384|St. John Missionary Baptist Church in Marion, MS|32.4711|-88.6117|baptist|8385 Highway 45 N|Meridian|MS|39305|(601) 679-0008|https://give.tithe.ly/
+o58926221563524|Christian Fellowship Baptist Church|32.2319|-88.3614|baptist|12379 Co Rd 32|Lisman|AL|36912|(205) 398-3700
+o59795525272575|Quitman Seventh-Day Adventist Church|32.0423|-88.7212|adventist|200 N Jackson Ave|Quitman|MS|39355|(903) 452-7173|http://www.quitmanms.adventistchurch.org/
+o60974544865749|Fresh Anointing House Of Worship Meridian MS|32.3687|-88.7098||3101 12th St|Meridian|MS|39301|(601) 686-7192
+o6145988625598|North Bend Pentecostal Church|32.8630|-88.9791|pentecostal|14541 Highway 21 N|Philadelphia|MS|39350|(601) 656-7824|http://www.upci.org/
+o62801061115352|Commission Church|32.6234|-88.9492||10273 Road 1703|Union|MS|39365|(662) 251-4691|https://www.commissionchurchofms.org/
+o64645821514067|St. Peter AME Zion Church|32.3699|-88.7132|methodist|3500 13th St|Meridian|MS|39301|(601) 693-4984
+o66080826883055|Free Gospel Temple JCAC|32.3769|-88.6958||1624 1/2 19th St|Meridian|MS|39301|(601) 483-9326|https://linktr.ee/free_gospel
+o6650361057825|Pinegroove Missionary Baptist|32.2336|-88.3244|baptist|3326 Walton Road 6|Lisman|AL|36912|(205) 392-7311
+o67037338219482|Wellsprings Ministries International Church|32.3742|-88.6969||1719 17th St|Meridian|MS|39301|(601) 938-0356
+o67699361482179|First Baptist Church|32.1330|-88.7856|baptist|632 Church St|Stonewall|MS|39363|(601) 659-7607
+o6815484867707|Emmanuel Baptist Church|32.3764|-88.7132|baptist|1827 35th Ave|Meridian|MS|39301
+o72013790962425|Chunky Community Church|32.3278|-88.9317|nondenom|2364 Church St|Chunky|MS|39323
+o72542601102944|Parables Church|32.3667|-88.6846||801 C St|Meridian|MS|39301|(601) 207-2232
+o72692565135693|Mt Pleasant Baptist Church|32.4289|-88.3842|baptist||Cuba|AL
+o73923614317720|Lynville Methodist Church|32.8561|-88.8131|methodist|116 Kellis Store Rd|Preston|MS|39354|(601) 677-3550
+o74670178445774|The Tabernacle of Meridian at Church of the Way|32.4178|-88.7547||7387 State Boulevard Ext|Meridian|MS|39305|(601) 938-0306|http://www.hamishkanofmeridian.org/
+o75192510702808|New Vision Missionary Baptist Church|32.7760|-88.6555|baptist|15793 Highway 16 W|De Kalb|MS|39328|(601) 743-5909
+o76477842820297|Mt Gilead MB Church|32.0178|-88.8006||120 County Road 121|Quitman|MS|39355|(601) 776-5759
+o78304088872094|Greater First Missionary Baptist Church|32.1710|-88.2957|baptist|9935 Crowell Dr|Lisman|AL|36912|(205) 398-2128|http://gfmbchurch.org/index.html
+o79152473499711|St Elizabeth United Methodist Church|32.3542|-88.7068|methodist|2804 St Luke St|Meridian|MS|39301|(601) 483-2846|https://st-elizabeth-united-methodist-church.hub.biz/
+o81518292494321|Iglesia Adventista Maranatha|32.3674|-88.7231|adventist|1001 45th Ave|Meridian|MS|39307|(903) 559-9907|https://www.youtube.com/channel/UChgrrVaIn4JjxAuhEFGzoUw|||es
+o82400102351080|New Harvest Church|32.4966|-88.8421||9088 Church Rd|Collinsville|MS|39325|(601) 938-5957|https://calendar.google.com/calendar/embed
+o83799258949820|Greater Progressive Mt. Pleasant Missionary Baptist Church|32.4005|-88.7178|baptist|4104 40th Ave|Meridian|MS|39305
+o84606792251841|Coye Assembly of God Parsonage|32.8770|-88.9035|pentecostal|51 Edwards Rd|Preston|MS|39354|(601) 677-3893|http://www.ag.org
+o85613911221122|St Mark United Methodist Church|32.5360|-88.6609|methodist|7 Sunshine Rd|Daleville|MS|39326|(601) 681-9060|http://www.umc.org
+o87884564665376|Baptist Childrens Village|32.9496|-88.8972|baptist|1159 Pickett Rd|Louisville|MS|39339|(662) 779-0013|https://www.baptistchildrensvillage.com
+o89097215847703|Greater Fellowship Baptist Church|32.3917|-88.6766|baptist|3312 Meridale Rd|Meridian|MS|39301|(601) 485-8963|http://www.gfmbchurch.org/
+o89872280841215|Eastside Church of Christ|32.3510|-88.6942|churchofchrist|2219 S Frontage Rd|Meridian|MS|39301|(601) 539-3386
+o90121252030664|Gospel Lighthouse Church|32.3807|-88.7019||2201 23rd Ave|Meridian|MS|39301|(601) 604-6722
+o91593631978221|Fairview Baptist Church|32.3570|-88.6014|baptist|1696 Highway 496|Meridian|MS|39301|(601) 693-7521|https://collectcheckout.com/r/l6abj
+o95897330699017|Faith Assembly of God Church|32.1099|-88.7007|pentecostal|5637 MS-145|Quitman|MS|39355|(601) 776-1411|https://faithassembly.churchtrac.com/connect
+o96333361310658|First Assembly of God Church|32.0934|-88.1964|pentecostal|1701 E Pushmataha St|Butler|AL|36904|(205) 459-2824|http://butlerfirstassembly.com/
+o98004191262159|St. Peter's Mission|32.3706|-88.6966||Ochsner Specialty Hospital|Meridian|MS|39301|(601) 616-8596|http://www.stpetersmission.org/
+o98617200573788|St. James AME Church|32.3624|-88.7147|methodist|3704 Davis St|Meridian|MS|39307|(601) 485-8810
+o99289892986447|Old Enterprise Baptist Church|32.1674|-88.8231|baptist|319 South St|Enterprise|MS|39330|(601) 659-4663
+o99824774993462|New Hope Blackwater Baptist Church|32.5735|-88.6782|baptist|Highway 39 N|Daleville|MS|39326|(601) 490-0759
+r12840379|Mount Olive Baptist Church|32.2986|-88.6880|baptist|109 Crescent Lake Road|Meridian|MS|39301|(601) 693-7316|https://mtolivebaptistchurch.wordpress.com/
 r12840581|Evangel Temple|32.3243|-88.6886|nondenom|3611 MS 145|Meridian|MS|39301|(601) 693-1913|https://www.evangeltemplechurch.org/
-r14193075|Highland Baptist Church|32.3865|-88.7128|baptist||Meridian|MS
-r9531405|Saint John the Evangelist Catholic Church|32.0900|-88.2171|catholic|401 East Pushmataha Street|Butler|AL||(205) 459-3129
-w1000913137|The Courts of Praise|32.3587|-88.7009|||Meridian|MS
+r14193075|Highland Baptist Church|32.3865|-88.7128|baptist|3400 27th St|Meridian|MS|39305|(601) 482-0191|http://www.highlandbaptist.net
+r9531405|Saint John the Evangelist Catholic Church|32.0900|-88.2171|catholic|401 East Pushmataha Street|Butler|AL|36904|(205) 459-3129|http://www.mobilearchdiocese.org/templates/viewparish.cfm
+w1000913137|The Courts of Praise|32.3587|-88.7009||100 26th Ave S|Meridian|MS|39301|(601) 485-2558|https://www.chamberofcommerce.com
 w1010340960|Chestnut Grove Methodist Church|32.4116|-88.2277|methodist||Bellamy|AL
 w1019543138|Saint Joseph Catholic Church|32.3774|-88.6969|catholic|1914 18th Avenue|Meridian|MS|39301|(601) 693-1321|https://www.catholicmeridian.org/
 w1019544691|Saint Patrick Catholic Church|32.3634|-88.7048|catholic|2601 Davis Street|Meridian|MS|39301|(601) 693-1321|https://www.catholicmeridian.org/
-w1058381779|First Baptist Church|32.5835|-88.1864|baptist||Livingston|AL
+w1058381779|First Baptist Church|32.5835|-88.1864|baptist|103 Lafayette St|Livingston|AL|35470|(205) 652-2261|http://www.livingstonfbc.com/
 w1064228823|Good Hope Church|32.9996|-88.8518|||Ellison Ridge|MS
-w1064229892|Highland United Methodist Church|32.3778|-88.7128|methodist||Meridian|MS
+w1064229892|Highland United Methodist Church|32.3778|-88.7128|methodist|3507 20th St|Meridian|MS|39301
 w1064229955|Foursquare Church|32.3783|-88.7144|pentecostal||Meridian|MS
 w1064232272|New Jerusalem Baptist Church|32.3733|-88.7085|baptist||Meridian|MS
 w1064232378|Ephesus Church|32.3717|-88.7103|adventist|3115 15th Street|Meridian|MS|39301|(601) 483-8614|https://ephesusmeridianms.adventistchurch.org/
 w1064232465|El Bethel Baptist Church|32.3700|-88.7086|baptist||Meridian|MS
-w1064232556|New Hope Baptist Church|32.3702|-88.7052|baptist||Meridian|MS
-w1064232557|Saint Paul United Methodist Church|32.3701|-88.7056|methodist||Meridian|MS
-w1064232951|First Christian Church|32.3702|-88.7019|disciples||Meridian|MS
-w1064233352|Saint Pauls Episcopal Church|32.3685|-88.7011|episcopal||Meridian|MS
-w1064233658|Central United Methodist Church|32.3672|-88.7009|methodist||Meridian|MS
+w1064232556|New Hope Baptist Church|32.3702|-88.7052|baptist|2614 13th St|Meridian|MS|39301|(601) 483-1776|http://newhopemeridian.com
+w1064232557|Saint Paul United Methodist Church|32.3701|-88.7056|methodist|13th St|Meridian|MS|39301|(601) 482-3753|http://www.stpaulmethodist1866.org/
+w1064232951|First Christian Church|32.3702|-88.7019|disciples|1301 23rd Ave|Meridian|MS|39301|(601) 693-1425|http://www.fccmeridian.com/
+w1064233352|Saint Pauls Episcopal Church|32.3685|-88.7011|episcopal|1116 23rd Ave|Meridian|MS|39301|(601) 693-2502|http://www.stpaulsmeridian.dioms.org/
+w1064233658|Central United Methodist Church|32.3672|-88.7009|methodist|1004 23rd Ave|Meridian|MS|39301|(601) 693-1521|http://www.cumcmdn.org/
 w1064236836|Pentecostal Church of God|32.3816|-88.6943|pentecostal||Meridian|MS
-w1064644515|Mer Parish United Methodist Church|32.3851|-88.7266|methodist||Meridian|MS
-w1064644516|New Canaan Baptist Church|32.3855|-88.7272|baptist||Meridian|MS
-w1064644956|El Bethel Baptist Church|32.3814|-88.7265|baptist||Meridian|MS
-w1064644986|Christian Fellowship Church|32.3836|-88.7271|||Meridian|MS
-w1064645138|Jones Memorial Presbyterian Church|32.3810|-88.7231|presbyterian||Meridian|MS
+w1064644515|Mer Parish United Methodist Church|32.3851|-88.7266|methodist|4802 25th St|Meridian|MS|39307|(601) 485-8771|http://www.umc.org
+w1064644516|New Canaan Baptist Church|32.3855|-88.7272|baptist|4822 26th St|Meridian|MS|39307|(601) 286-3427|http://www.churchfinder.com/churches/ms/meridian/new-canaana-baptist-church
+w1064644956|El Bethel Baptist Church|32.3814|-88.7265|baptist|2300 State Blvd|Meridian|MS|39307|(601) 483-7590|http://elbethelbaptist.com
+w1064644986|Christian Fellowship Church|32.3836|-88.7271||2414 State Blvd|Meridian|MS|39307|(601) 482-8300|http://christianfc.org
+w1064645138|Jones Memorial Presbyterian Church|32.3810|-88.7231|presbyterian|4415 Royal Rd|Meridian|MS|39307|(601) 482-6220|https://jones-memorial-presbyterian-church.hub.biz
 w1064645291|Highland Assembly of God Church|32.3780|-88.7188|pentecostal||Meridian|MS
-w1064645901|Parkview Church of God|32.3750|-88.7227|pentecostal||Meridian|MS
-w1064646145|Fitkins Memorial Church of the Nazarene|32.3680|-88.7154|nazarene||Meridian|MS
-w1064648268|Mount Sinai Baptist Church|32.3719|-88.7175|baptist||Meridian|MS
-w1064649392|Mt Olive Baptist Church|32.3620|-88.7271|baptist||Meridian|MS
-w1064649496|Fifth Street United Methodist Church|32.3609|-88.7184|methodist||Meridian|MS
+w1064645901|Parkview Church of God|32.3750|-88.7227|pentecostal|1739 46th Ave|Meridian|MS|39307
+w1064646145|Fitkins Memorial Church of the Nazarene|32.3680|-88.7154|nazarene|1110 Dr Charles Johnson Ave|Meridian|MS|39307|(601) 485-9811|http://www.nazarene.org
+w1064648268|Mount Sinai Baptist Church|32.3719|-88.7175|baptist|1500 40th Ave|Meridian|MS|39307|(601) 483-1800|http://www.nationalbaptist.com/events-wedge-details/316137/1394155800
+w1064649392|Mt Olive Baptist Church|32.3620|-88.7271|baptist|544 49th Ave|Meridian|MS|39307|(601) 482-7415|https://collectcheckout.com/collect-checkout/fields
+w1064649496|Fifth Street United Methodist Church|32.3609|-88.7184|methodist|4018 5th St|Meridian|MS|39307
 w1064649824|First Union Baptist Church|32.3627|-88.7155|baptist||Meridian|MS
 w1064649953|Liberty Church of Mer|32.3652|-88.7155|||Meridian|MS
 w1064650332|Church of Christ|32.3643|-88.7085|churchofchrist||Meridian|MS
-w1064650751|Jubilee Mennonite Church|32.3657|-88.7060|mennonite||Meridian|MS
-w1064650941|First Baptist Church|32.3645|-88.7050|baptist||Meridian|MS
-w1064654336|Mount Bethel Baptist Church|32.3580|-88.7109|baptist||Meridian|MS
-w1064683993|Church of the Mediator|32.3967|-88.7131|episcopal||Meridian|MS
+w1064650751|Jubilee Mennonite Church|32.3657|-88.7060|mennonite|812 28th Ave|Meridian|MS|39301|(601) 693-8073|http://www.jubileemennonite.org/
+w1064650941|First Baptist Church|32.3645|-88.7050|baptist|701 26th Ave|Meridian|MS|39301|(601) 484-4600|http://www.fbcmeridian.org
+w1064654336|Mount Bethel Baptist Church|32.3580|-88.7109|baptist|3301 3rd St|Meridian|MS|39301|(601) 483-5606
+w1064683993|Church of the Mediator|32.3967|-88.7131|episcopal|3825 35th Ave|Meridian|MS|39305|(601) 483-3959
 w1064684031|First Church of God|32.4005|-88.7178|pentecostal||Meridian|MS
-w1064684759|Northcrest Baptist Church|32.4083|-88.7119|baptist||Houston|MS
-w1064688836|Trinity Assembly of God|32.4167|-88.7470|pentecostal||Meridian|MS
-w1064690725|Trinity Presbyterian Church|32.4029|-88.7040|presbyterian||Houston|MS
-w1064690815|Poplar Springs Drive Baptist Church|32.4002|-88.7039|baptist||Houston|MS
-w1064690896|Poplar Springs Drive United Methodist Church|32.3989|-88.7050|methodist||Meridian|MS
+w1064684759|Northcrest Baptist Church|32.4083|-88.7119|baptist|3412 N Hills St|Houston|MS|39305|(601) 482-3498|http://www.northcrestbaptist.com
+w1064688836|Trinity Assembly of God|32.4167|-88.7470|pentecostal|5459 Chandler Rd|Meridian|MS|39305|(601) 483-8189|http://www.trinityagmeridian.org/
+w1064690725|Trinity Presbyterian Church|32.4029|-88.7040|presbyterian|4223 Poplar Springs Dr|Houston|MS|39305|(601) 485-4105|http://www.trinitymeridian.org/
+w1064690815|Poplar Springs Drive Baptist Church|32.4002|-88.7039|baptist|4032 Poplar Springs Dr|Houston|MS|39305|(601) 485-5106|http://www.psdbc.org/
+w1064690896|Poplar Springs Drive United Methodist Church|32.3989|-88.7050|methodist|3937 Poplar Springs Dr|Meridian|MS|39305|(601) 485-5598|http://www.psdumc.org/
 w1064695146|Central Church of the Nazarene|32.3807|-88.7019|nazarene||Meridian|MS
-w1064696303|Faith Baptist Church|32.4141|-88.7739|baptist||Meridian|MS
+w1064696303|Faith Baptist Church|32.4141|-88.7739|baptist|5050 MS-19|Meridian|MS|39307|(601) 485-5658|http://www.faithbcmeridian.org/
 w1064921820|Mount Olive Baptist Church|32.3656|-88.7255|baptist||Meridian|MS
 w1064923033|Christ Temple Church|32.3642|-88.7244|||Meridian|MS
 w1064929334|Arrowood Baptist Church|32.3689|-88.7273|baptist||Meridian|MS
-w1064934226|Savannah Grove Baptist Church|32.3527|-88.7422|baptist||Meridian|MS
+w1064934226|Savannah Grove Baptist Church|32.3527|-88.7422|baptist|6218 D St|Meridian|MS|39307|(601) 482-8326|https://savannah-grove-baptist-church-ms.hub.biz/
 w1064935955|Bethel Church|32.4031|-88.7763|||Meridian|MS
-w1064942435|College Park United Methodist Church|32.3684|-88.7395|methodist||Meridian|MS
-w1064942928|Westwood Baptist Church|32.3698|-88.7441|baptist||Meridian|MS
-w1064944463|Freedom Rock Christian Fellowship|32.3602|-88.7366|baptist||Meridian|MS
+w1064942435|College Park United Methodist Church|32.3684|-88.7395|methodist|1103 MS-19|Meridian|MS|39307|(601) 485-5262|https://collegeparkmeridian.wixsite.com/collegepark/contact
+w1064942928|Westwood Baptist Church|32.3698|-88.7441|baptist|1224 65th Ave|Meridian|MS|39307|(601) 482-3283|http://www.westwoodmeridian.com/
+w1064944463|Freedom Rock Christian Fellowship|32.3602|-88.7366|baptist|5718 5th St|Meridian|MS|39307|(601) 693-0502|http://www.frcfc.org/
 w1064944963|Westminster Presbyterian Church|32.3601|-88.7341|presbyterian||Meridian|MS
-w1064945294|Bethel Baptist Church|32.3582|-88.7243|baptist||Meridian|MS
-w1064945378|Sunlight Baptist Church|32.3568|-88.7250|baptist||Meridian|MS
-w1064949497|Greater Calvary Baptist Church|32.3565|-88.7099|baptist||Meridian|MS
+w1064945294|Bethel Baptist Church|32.3582|-88.7243|baptist|301 46th Ave|Meridian|MS|39307|(601) 482-5656|http://www.bethelbourbonnais.org
+w1064945378|Sunlight Baptist Church|32.3568|-88.7250|baptist|114 47th Ave|Meridian|MS|39307|(601) 482-2904|http://sunlightbaptistchurch.com
+w1064949497|Greater Calvary Baptist Church|32.3565|-88.7099|baptist|13 Martin Luther King Jr Dr|Meridian|MS|39301|(601) 483-3736
 w1064950018|Hawkins Memorial United Methodist Church|32.3572|-88.7000|methodist||Meridian|MS
-w1064950715|Central Baptist Church|32.3578|-88.6991|baptist||Meridian|MS
-w1064957062|Love Now Community Church|32.4353|-88.6728|nondenom||Marion|MS|||https://lovenow.org/
+w1064950715|Central Baptist Church|32.3578|-88.6991|baptist|2511 C St|Meridian|MS|39301|(601) 693-4288|http://www.cbcmdn.org/
+w1064957062|Love Now Community Church|32.4353|-88.6728|nondenom|6410 MS-39|Marion|MS|39305|(601) 568-3658|https://lovenow.org/
 w1064957214|Mer Church of God|32.4250|-88.6758|pentecostal||Houston|MS
-w1065910139|Hickory Grove Baptist Church|32.5404|-88.6313|baptist||Meridian|MS
+w1065910139|Hickory Grove Baptist Church|32.5404|-88.6313|baptist|1062 Hickory Grove Rd|Meridian|MS|39335|(601) 934-7783
 w1065910140|Antioch Church|32.5535|-88.6413|||Meridian|MS
 w1065910142|Tabernacle Church|32.5436|-88.6743|||Meridian|MS
-w1065910144|Mount Carmel Church|32.5364|-88.7183|||Meridian|MS
-w1065910147|Arkadelphia Church|32.5533|-88.7352|||Meridian|MS
+w1065910144|Mount Carmel Church|32.5364|-88.7183|presbyterian|3931 W Mt Carmel Rd|Meridian|MS|39320|(601) 737-2897
+w1065910147|Arkadelphia Church|32.5533|-88.7352|baptist|5450 Arkadelphia Rd|Meridian|MS|39320|(601) 737-2013|https://www.samaritanspurse.org/
 w1065910149|Bethel Church|32.5853|-88.7409|||Meridian|MS
-w1065910153|Liberty Church|32.6603|-88.7569|||Meridian|MS
+w1065910153|Liberty Church|32.6603|-88.7569|baptist|6344 Mississippi 493|Meridian|MS|39328|(601) 743-2238
 w1065910155|Persimmon Ridge Church|32.6439|-88.7544|||Meridian|MS
 w1066598453|Calvary Temple Assembly of God Church|32.3730|-88.6911|pentecostal||Meridian|MS
-w1066600024|Fifteenth Avenue Baptist Church|32.3705|-88.6931|baptist||Meridian|MS
-w1066600035|Pilgrim Progress Baptist Church|32.3694|-88.6926|baptist||Meridian|MS
-w1066894736|First Baptist Church of Marion|32.4203|-88.6487|baptist||Marion|MS
-w1066894854|Marion United Methodist Church|32.4188|-88.6495|methodist||Marion|MS
-w1066899121|Mountain View Baptist Church|32.3606|-88.6526|baptist||Meridian|MS
+w1066600024|Fifteenth Avenue Baptist Church|32.3705|-88.6931|baptist|1318 15th Ave|Meridian|MS|39301|(601) 485-4113
+w1066600035|Pilgrim Progress Baptist Church|32.3694|-88.6926|baptist|608 14th Ave|Meridian|MS|39301|(601) 483-1243|http://www.pilgrimprogress.org
+w1066894736|First Baptist Church of Marion|32.4203|-88.6487|baptist|5711 Clinton St|Marion|MS|39342|(601) 485-9503
+w1066894854|Marion United Methodist Church|32.4188|-88.6495|methodist||Marion|MS|39342|(601) 483-3507|http://umc.org
+w1066899121|Mountain View Baptist Church|32.3606|-88.6526|baptist|897 Scruggs Rd|Meridian|MS|39301|(601) 693-7302|http://mtviewbaptistchurch.org
 w1066899271|Bonita United Methodist Church|32.3684|-88.6629|methodist||Meridian|MS
-w1066899513|Oak Grove Baptist Church|32.3672|-88.6602|baptist||Meridian|MS
+w1066899513|Oak Grove Baptist Church|32.3672|-88.6602|baptist|801 Oak Grove Dr|Meridian|MS|39301|(601) 483-2508|http://oakgrovebaptist.com
 w1066900755|Calvary Hill Church|32.3695|-88.6456|||Meridian|MS
-w1068080764|Friendship Baptist Church|32.4787|-88.8342|baptist||Meridian|MS
-w1068080956|Collinsville United Methodist Church|32.4977|-88.8436|methodist||Meridian|MS
-w1068082456|Haven Chapel United Methodist Church|32.3783|-88.6921|methodist||Meridian|MS
-w1068082496|New Prospect Baptist Church|32.3787|-88.6881|baptist||Meridian|MS
-w1068082516|Eighth Avenue Church of God|32.3769|-88.6867|pentecostal||Meridian|MS
+w1068080764|Friendship Baptist Church|32.4787|-88.8342|baptist|8611 Friendship MB Church Rd|Meridian|MS|39325|(601) 626-7191
+w1068080956|Collinsville United Methodist Church|32.4977|-88.8436|methodist|9126 Church Rd|Meridian|MS|39325|(601) 626-8382|http://www.collinsvilleunitedmethodist.com
+w1068082456|Haven Chapel United Methodist Church|32.3783|-88.6921|methodist|1302 20th St|Meridian|MS|39301|(601) 485-4092|https://haven-chapel-united-methodist-church-ms.hub.biz
+w1068082496|New Prospect Baptist Church|32.3787|-88.6881|baptist||Meridian|MS|39301|(601) 485-4779|http://www.prospectbaptistchurch.com
+w1068082516|Eighth Avenue Church of God|32.3769|-88.6867|pentecostal|1936 10th Ave|Meridian|MS|39301|(601) 483-3431|https://congregation-church-of-god-ms-1.hub.biz/
 w1068082585|Eastview Baptist Church|32.3760|-88.6856|baptist||Meridian|MS
-w1068082603|Greater Mount Herman Baptist Church|32.3748|-88.6872|baptist||Meridian|MS
-w1068082669|Mount Zion Baptist Church|32.3758|-88.6888|baptist||Meridian|MS
-w1068082778|Wesley United Methodist Church|32.3723|-88.6871|methodist||Meridian|MS
-w1068083138|New Grace Baptist Church|32.3686|-88.6889|baptist||Meridian|MS
-w1068083501|Mount Calvary Baptist Church|32.3694|-88.6895|baptist||Meridian|MS
+w1068082603|Greater Mount Herman Baptist Church|32.3748|-88.6872|baptist|1702 9th Ave|Meridian|MS|39301|(601) 693-8222
+w1068082669|Mount Zion Baptist Church|32.3758|-88.6888|baptist|1803 10th Ave|Meridian|MS|39301|(601) 482-0906|http://www.yellowpages.com/meridian-ms/mount-zion-missionary-baptist-church
+w1068082778|Wesley United Methodist Church|32.3723|-88.6871|methodist|1500 8th Ave|Meridian|MS|39301|(601) 482-0809|http://www.umc.org
+w1068083138|New Grace Baptist Church|32.3686|-88.6889|baptist|501 10th Ave|Meridian|MS|39301|(601) 483-1827
+w1068083501|Mount Calvary Baptist Church|32.3694|-88.6895|baptist|600 11th Ave|Meridian|MS|39301|(601) 485-5025
 w1068083577|Eighth Avenue Baptist Church|32.3666|-88.6846|baptist||Meridian|MS
-w1068083746|Saint John Baptist Church|32.3783|-88.6974|baptist||Meridian|MS
+w1068083746|Saint John Baptist Church|32.3783|-88.6974|baptist|2000 18th Ave|Meridian|MS|39301|(601) 693-5991|http://stjohnbaptistchurch.org
 w1068084255|East End United Methodist Church|32.3723|-88.6948|methodist||Meridian|MS
-w1068084541|First Presbyterian Church|32.3666|-88.7020|presbyterian|903 23rd Avenue|Meridian|MS|39302||https://fpcmeridian.com/|Su 10:30-11:30
+w1068084541|First Presbyterian Church|32.3666|-88.7020|presbyterian|903 23rd Avenue|Meridian|MS|39302|(601) 693-1133|https://fpcmeridian.com/|Su 10:30-11:30
 w1068087140|Greater Meridian Baptist Church|32.3916|-88.7291|baptist||Meridian|MS
-w1068087158|Druid Hills United Methodist Church|32.3928|-88.7335|methodist||Meridian|MS
+w1068087158|Druid Hills United Methodist Church|32.3928|-88.7335|methodist|3565 State Blvd|Meridian|MS|39307|(601) 483-2234|http://www.dhumcmeridian.org/
 w1068087209|Life Baptist Church|32.3892|-88.7285|baptist||Meridian|MS
-w1068087712|Mer Church of Christ|32.3817|-88.7493|churchofchrist||Meridian|MS
+w1068087712|Mer Church of Christ|32.3817|-88.7493|churchofchrist|2229 MS-19|Meridian|MS|39307|(601) 482-5318|http://www.meridianchurchofchrist.org
 w1068089400|First Seventh Day Adventist Church|32.4070|-88.7390|adventist||Meridian|MS
-w1068089449|Galilee Baptist Church|32.4200|-88.7237|baptist||Houston|MS
+w1068089449|Galilee Baptist Church|32.4200|-88.7237|baptist|5619 Galilee Rd|Houston|MS|39305|(601) 482-0863
 w1068089942|Northview Church|32.4068|-88.6795|||Houston|MS
-w1068090079|Christ Lutheran Church|32.4094|-88.6798|lutheran||Houston|MS
-w1068090193|Northside Church|32.4023|-88.6792|||Meridian|MS
+w1068090079|Christ Lutheran Church|32.4094|-88.6798|lutheran|4805 Highway 39 N|Houston|MS|39301|(601) 483-5457|http://www.tlcms.com/
+w1068090193|Northside Church|32.4023|-88.6792|churchofchrist|4217 MS-39|Meridian|MS|39301|(601) 483-2726|http://www.nscocmeridian.com/
 w1068090258|Meridale Baptist Church|32.3926|-88.6765|baptist||Meridian|MS
-w1068092098|Tabernacle Church|32.3675|-88.6259|||Meridian|MS
-w1068093241|Walker Chapel|32.3814|-88.6247|||Meridian|MS
-w1068095003|Good Hope Church|32.4254|-88.5934|||Meridian|MS
+w1068092098|Tabernacle Church|32.3675|-88.6259|methodist|1197 Highway 19 S|Meridian|MS|39301|(601) 483-7772
+w1068093241|Walker Chapel|32.3814|-88.6247|||Meridian|MS|39301|(601) 484-7220
+w1068095003|Good Hope Church|32.4254|-88.5934||6153 Russell Topton Rd|Meridian|MS|39364|(601) 693-1201
 w1068347922|Holiness Church|32.5061|-88.5802|pentecostal||Meridian|MS
 w1068347942|Lockhart Church|32.4913|-88.5803|||Meridian|MS
-w1068349829|Galilee Church|32.4642|-88.5995|||Meridian|MS
-w1068352273|Saint Peters Church|32.4341|-88.6462|methodist||Marion|MS
+w1068349829|Galilee Church|32.4642|-88.5995|baptist|8188 Russell Topton Rd|Meridian|MS|39305|(601) 679-5030|http://www.newgalileemissionarybaptistchurch.com/
+w1068352273|Saint Peters Church|32.4341|-88.6462|methodist|6875 Lizelia Rd|Marion|MS|39342|(601) 485-4681|http://saintpeters.org/events/detail/1847/details
 w1068353439|Saint Joseph Church|32.4087|-88.6759|||Meridian|MS
-w1068353598|Prospect Church|32.4528|-88.6839|||Meridian|MS
-w1068409458|First Baptist Church|32.4877|-88.2975|baptist||York|AL
+w1068353598|Prospect Church|32.4528|-88.6839|presbyterian|7876 Poplar Springs Dr|Meridian|MS|39305|(601) 771-0185|http://www.ProspectPC.org/
+w1068409458|First Baptist Church|32.4877|-88.2975|baptist|314 Broad St|York|AL|36925|(205) 392-4876|http://www.yorkbaptistchurch.org
 w1068411184|First Presbyterian Church|32.4900|-88.2891|presbyterian||York|AL
 w1068416075|Mount Pleasant Church|32.9735|-88.2037|||Aliceville|AL
-w1068442972|Toomsuba Baptist Church|32.4187|-88.5042|baptist||Toomsuba|MS
+w1068442972|Toomsuba Baptist Church|32.4187|-88.5042|baptist|3969 Hwy 11 And|Toomsuba|MS|39364|(601) 632-4692
 w1068442973|Toomsuba Presbyterian Church|32.4186|-88.5037|presbyterian||Toomsuba|MS
-w1068443195|Little Hope Baptist Church|32.4200|-88.4981|baptist||Toomsuba|MS
+w1068443195|Little Hope Baptist Church|32.4200|-88.4981|baptist|4114 Dixie Highway School Rd|Toomsuba|MS|39364|(601) 632-1349|http://www.littlehopetoomsuba.org/
 w1068444144|Pleasant Grove Church|32.4351|-88.5152|||Toomsuba|MS
-w1068446867|East Jerusalem Church|32.4604|-88.5284|||Toomsuba|MS
+w1068446867|East Jerusalem Church|32.4604|-88.5284||8089 Lauderdale Toomsuba Rd|Toomsuba|MS|39364|(601) 604-1340|https://ejbc.wordpress.com/
 w1068446890|Bright Light Church|32.4562|-88.5275|||Toomsuba|MS
 w1068886825|New Testament Church|32.4214|-88.7751|||Meridian|MS
-w1069148788|Pine Springs Methodist Church|32.4669|-88.7710|methodist||Meridian|MS
+w1069148788|Pine Springs Methodist Church|32.4669|-88.7710|methodist|8256 Pine Springs Rd|Meridian|MS|39305|(601) 737-2040
 w1069437763|Suqualena United Methodist Church|32.4437|-88.8273|methodist||Meridian|MS
-w1069437892|Macedonia Baptist Church|32.4433|-88.8251|baptist||Meridian|MS
-w1069439617|West Mount Moriah Baptist Church|32.4176|-88.7963|baptist||Meridian|MS
+w1069437892|Macedonia Baptist Church|32.4433|-88.8251|baptist|11228 MS-494|Meridian|MS|39305|(601) 626-8107
+w1069439617|West Mount Moriah Baptist Church|32.4176|-88.7963|baptist|10530 Woods Rd|Meridian|MS|39307|(601) 553-8134
 w1069439635|West Mount Moriah Baptist Church|32.4120|-88.7941|baptist||Meridian|MS
-w1069440180|Midway Baptist Church|32.4059|-88.7776|baptist||Meridian|MS
-w1072478092|Pleasant Ridge Baptist Church|32.4837|-88.8219|baptist||Meridian|MS
+w1069440180|Midway Baptist Church|32.4059|-88.7776|baptist|4579 Old 8th Street Rd N|Meridian|MS|39307|(601) 483-5497|http://www.midwaybc.com/
+w1072478092|Pleasant Ridge Baptist Church|32.4837|-88.8219|baptist|8715 Okatibbee Dam Rd|Meridian|MS|39325|(601) 626-8936
 w1072478453|Friendship Church|32.6496|-88.9704|||Philadelphia|MS
 w1072478637|Hester Chapel|32.6429|-88.9433|||Philadelphia|MS
 w1072479698|Herbert Church|32.6630|-88.9411|||Philadelphia|MS
 w1072479843|Harmony Church|32.6743|-88.9386|||Philadelphia|MS
 w1072479962|Smith Chapel|32.6361|-88.9347|||Meridian|MS
 w1072479966|Mount Carmel Church|32.6787|-88.9159|||Philadelphia|MS
-w1072480308|Antioch Church|32.6095|-88.9445|||Meridian|MS
+w1072480308|Antioch Church|32.6095|-88.9445|baptist|12150 Co Rd 298|Meridian|MS|39325|(601) 986-8771|https://antioch-church.org
 w1072480638|Pleasant Hill Church|32.6141|-88.9145|||Meridian|MS
 w1072480689|Alawine Springs Church|32.5992|-88.9143|||Meridian|MS
-w1072480705|Zion Church|32.6091|-88.8817|||Meridian|MS
+w1072480705|Zion Church|32.6091|-88.8817|baptist||Meridian|MS|||http://en.wikipedia.org/wiki/Zion_Baptist_Church_
 w1072480905|Little Zion Church|32.6032|-88.8518|||Meridian|MS
-w1072481013|Pine Grove Baptist Church|32.5656|-88.8533|baptist||Meridian|MS
-w1072481082|Pine Forest Baptist Church|32.5300|-88.8216|baptist||Meridian|MS
-w1072481247|First Baptist Church of Collinsville|32.5019|-88.8493|baptist||Meridian|MS
+w1072481013|Pine Grove Baptist Church|32.5656|-88.8533|baptist|11874 Pine Grove Rd|Meridian|MS|39325|(601) 737-5296|http://www.pinegrove.church/
+w1072481082|Pine Forest Baptist Church|32.5300|-88.8216|baptist|10031 W Lauderdale Rd|Meridian|MS|39325|(601) 737-5173|http://www.pineforestbaptistchurch.org/
+w1072481247|First Baptist Church of Collinsville|32.5019|-88.8493|baptist|9241 Highway 19 N|Meridian|MS|39325|(601) 626-8323|http://collinsvillefbc.org/
 w1072481407|Pleasant Ridge Church|32.5178|-88.8807|||Meridian|MS
 w1076326339|Mount Vernon Church|32.3915|-88.9844|||Chunky|MS
 w1076327056|Mount Pleasant Church|32.3612|-88.9668|||Chunky|MS
-w1076327762|Union Church|32.3269|-88.9570|||Chunky|MS
+w1076327762|Union Church|32.3269|-88.9570||128 Mt Pleasant Church Rd|Chunky|MS|39332
 w1076327832|Truelight Church|32.3291|-88.9507|||Chunky|MS
-w1076328295|Chunky Baptist Church|32.3264|-88.9317|baptist||Chunky|MS
+w1076328295|Chunky Baptist Church|32.3264|-88.9317|baptist|23738 US-80|Chunky|MS|39323|(601) 655-8223|https://churches.sbc.net/church/chunky-baptist-church/
 w1076330873|Pine Grove Church|32.2880|-88.9388|||Chunky|MS
 w1076331414|Good Hope Church|32.2741|-88.9841|||Hickory|MS
 w1076379045|Unity Springs Church|32.7312|-88.8548|||Philadelphia|MS
 w1076379139|Tucker Church|32.7518|-88.8631|||Philadelphia|MS
 w1076380456|Bethlehem Church|32.7610|-88.7860|||De Kalb|MS
-w1076380907|Clarks Chapel|32.7652|-88.8227|||De Kalb|MS
+w1076380907|Clarks Chapel|32.7652|-88.8227||551 Clarks Chapel Rd|De Kalb|MS|39328|(601) 743-4550
 w1076382164|Mellen Church|32.7873|-88.7781|||De Kalb|MS
 w1076382773|Smyrna Church|32.8011|-88.7826|||De Kalb|MS
-w1076382870|Sinai Church|32.8098|-88.7656|||De Kalb|MS
+w1076382870|Sinai Church|32.8098|-88.7656|baptist|2264 Sinai Rd|De Kalb|MS|39354|(601) 677-3000|http://www.themount.net
 w1076382899|Bloomfield Church|32.8003|-88.7436|||De Kalb|MS
 w1076382986|Center Ridge Church|32.7845|-88.6828|||De Kalb|MS
-w1076383932|DeKalb Baptist Church|32.7672|-88.6530|baptist||De Kalb|MS
+w1076383932|DeKalb Baptist Church|32.7672|-88.6530|baptist|234 Church Ave|De Kalb|MS|39328
 w1078939287|Lost Gap Church|32.3599|-88.7963|||Meridian|MS
-w1078939350|Sageville Church|32.3084|-88.7749|||Meridian|MS
-w1078939394|Pleasant Grove Church|32.3315|-88.7841|||Meridian|MS
-w1078939473|Mount Vernon Baptist Church|32.3152|-88.7320|baptist||Meridian|MS
+w1078939350|Sageville Church|32.3084|-88.7749|methodist|4712 Arundel Rd|Meridian|MS|39307
+w1078939394|Pleasant Grove Church|32.3315|-88.7841|baptist|3005 Pleasant Grove Rd|Meridian|MS|39307|(601) 485-2122|http://www.pleasantgrovebc.com
+w1078939473|Mount Vernon Baptist Church|32.3152|-88.7320|baptist|4390 Valley Rd|Meridian|MS|39307|(601) 485-8240
 w1078939542|Rest Haven Church|32.2955|-88.7376|||Meridian|MS
-w1078939563|Mount Horeb Church|32.2793|-88.6586|||Meridian|MS
-w1078939566|Pleasant Hill Church|32.2968|-88.6508|||Meridian|MS
-w1078939675|Pleasant Hill Baptist Church|32.3209|-88.6631|baptist||Meridian|MS
-w1078939688|Long Creek Church|32.3125|-88.6194|||Meridian|MS
-w1078939706|Zion Hill Church|32.3504|-88.6261|||Meridian|MS
+w1078939563|Mount Horeb Church|32.2793|-88.6586|baptist|5513 Zero Rd|Meridian|MS|39301|(601) 453-1038|https://www.lbams.org/content.cfm
+w1078939566|Pleasant Hill Church|32.2968|-88.6508|methodist|5019 Zero Rd|Meridian|MS|39301|(601) 917-2971|http://cm-church.org/
+w1078939675|Pleasant Hill Baptist Church|32.3209|-88.6631|baptist|3998 Pleasant Hill Rd|Meridian|MS|39301|(601) 485-7543
+w1078939688|Long Creek Church|32.3125|-88.6194|baptist|4631 Causeyville Rd|Meridian|MS|39301|(601) 693-2966|http://lcbc.ministrydesigns-sitebuilder.com/
+w1078939706|Zion Hill Church|32.3504|-88.6261|methodist|1190 Sandflat Rd|Meridian|MS|39301|(601) 483-2865
 w1078939972|Fair View Church|32.3569|-88.6014|||Meridian|MS
 w1078939973|Mount Carmel Church|32.3448|-88.5945|||Meridian|MS
-w1078939983|Freedom Church|32.3727|-88.5751|||Meridian|MS
-w1078940155|Mount Gilead Church|32.3782|-88.5251|||Toomsuba|MS
+w1078939983|Freedom Church|32.3727|-88.5751|||Meridian|MS|39301||https://www.trulia.com/.../MS/Meridian/39301/Freedom_Baptist_Church_Road
+w1078940155|Mount Gilead Church|32.3782|-88.5251|baptist|3456 KOA Campground Rd|Toomsuba|MS|39301|(601) 632-4752|http://www.yellowpages.com/meridian-ms/mip/mt-gilead-baptist-church-471252
 w1078940203|New Hope Church|32.3708|-88.5243|||Toomsuba|MS
-w1078940336|Bethany Baptist Church|32.2877|-88.4824|baptist||Meridian|MS
+w1078940336|Bethany Baptist Church|32.2877|-88.4824|baptist|4475 Ponds Rd|Meridian|MS|39301|(601) 644-3532|http://www.go2bethany.com
 w1078940356|Watervalley Church|32.2632|-88.4792|||Meridian|MS
-w1078940515|Mount Zion Baptist Church|32.2113|-88.4481|baptist||Meridian|MS
+w1078940515|Mount Zion Baptist Church|32.2113|-88.4481|baptist|377 County Rd 464|Meridian|MS|39301|(601) 644-3784|http://www.mtzionwoodlawn.com/
 w1078941048|Snell Apostolic Church|32.2035|-88.5092|pentecostal||Meridian|MS
 w1078941115|Bucatunna Church|32.1841|-88.5208|||Meridian|MS
-w1078941149|Center Grove Church|32.2313|-88.5090|||Meridian|MS
-w1078941256|Causeyville Baptist Church|32.2560|-88.5609|baptist||Meridian|MS
+w1078941149|Center Grove Church|32.2313|-88.5090|baptist|6930 Causeyville Rd|Meridian|MS|39301|(601) 644-3723|http://www.centergrovebaptist.com
+w1078941256|Causeyville Baptist Church|32.2560|-88.5609|baptist|6192 Causeyville Clarke Rd|Meridian|MS|39301|(601) 644-3247|http://www.causeyvillebaptist.com
 w1078941393|Shiloh Church|32.2820|-88.5945|||Meridian|MS
-w1078941749|Hebron Baptist Church|32.3066|-88.5566|baptist||Meridian|MS
+w1078941749|Hebron Baptist Church|32.3066|-88.5566|baptist|4795 Vimville Causeyville Rd|Meridian|MS|39301|(601) 644-3469|http://Hebronbc.us/
 w1078942375|Oak Grove Church|32.2290|-88.7271|||Meridian|MS
 w1078942449|Zion Spring Church|32.2045|-88.7430|||Meridian|MS
 w1078942514|Mount Zion Church|32.1858|-88.7840|||Enterprise|MS
-w1078942555|Saint Marys Church|32.1770|-88.8108|||Enterprise|MS
+w1078942555|Saint Marys Church|32.1770|-88.8108||204 N Stonewall St|Enterprise|MS|39330|(601) 880-1935
 w1078943551|Little Zion Church|32.1166|-88.7501|||Stonewall|MS
-w1078943837|Rolling Creek Baptist Church|32.1331|-88.7233|baptist||Stonewall|MS
+w1078943837|Rolling Creek Baptist Church|32.1331|-88.7233|baptist|1650 County Road 345|Stonewall|MS|39355|(601) 659-7401|http://www.sbc.net/search/search.asp
 w1078943977|Mount Rose Church|32.1031|-88.6705|||Quitman|MS
 w1078944026|Crossroads Church|32.0835|-88.6329|||Quitman|MS
-w1078944410|East Pleasant Grove Baptist Church|32.0674|-88.6249|baptist||Quitman|MS
-w1078944782|Spring Hill Church|32.2397|-88.6576|||Meridian|MS
+w1078944410|East Pleasant Grove Baptist Church|32.0674|-88.6249|baptist|4126 County Road 672|Quitman|MS|39355|(601) 776-3878
+w1078944782|Spring Hill Church|32.2397|-88.6576|methodist|6614 Zero Rd|Meridian|MS|39301|(601) 479-6723
 w1078944815|Union Hill Church|32.1751|-88.6711|||Meridian|MS
 w1078944860|Shady Grove Church|32.1645|-88.6094|||Meridian|MS
 w1078944916|Elizabeth Church|32.1409|-88.6098|||Meridian|MS
@@ -403,28 +625,28 @@ w1078946011|New Home Church|32.0896|-88.5195|||Meridian|MS
 w1078946268|Mount Gillard Church|32.0599|-88.5183|||Meridian|MS
 w1078946284|James Chapel|32.0595|-88.5296|||Meridian|MS
 w1079032879|Golden Grove Church|32.3080|-88.8511|||Meridian|MS
-w1079036741|Goodwater Baptist Church|32.2980|-88.8548|baptist||Meridian|MS
+w1079036741|Goodwater Baptist Church|32.2980|-88.8548|baptist||Meridian|MS|39330
 w1079077430|Pine Springs Church|32.4284|-88.7449|||Meridian|MS
 w1079077588|Oak Grove Church|32.4321|-88.7450|||Meridian|MS
-w1079077868|Oak Grove Church|32.4468|-88.7512|||Meridian|MS
-w1079077938|Pine Grove Church|32.4726|-88.7361|||Meridian|MS
-w1079078001|Bailey Church|32.4814|-88.7287|||Meridian|MS
-w1079081377|Mount Moriah Church|32.4332|-88.6937|||Houston|MS
-w1079087062|Gum Log Baptist Church|32.4985|-88.7269|baptist||Meridian|MS
-w1079087305|Bailey Church|32.5038|-88.7225|||Meridian|MS
+w1079077868|Oak Grove Church|32.4468|-88.7512|pentecostal|7015 Windsor Rd|Meridian|MS|39305|(601) 737-5210
+w1079077938|Pine Grove Church|32.4726|-88.7361|baptist|MS-495|Meridian|MS|39320|(601) 737-5395
+w1079078001|Bailey Church|32.4814|-88.7287|presbyterian|8665 Highway 493|Meridian|MS|39320|(601) 737-2188|https://www.baileypres.com/
+w1079081377|Mount Moriah Church|32.4332|-88.6937|baptist|6818 Poplar Springs Dr|Houston|MS|39305|(601) 693-2990|http://mmebc.com
+w1079087062|Gum Log Baptist Church|32.4985|-88.7269|baptist||Meridian|MS|39320
+w1079087305|Bailey Church|32.5038|-88.7225||9285 MS-493|Meridian|MS|39320||https://www.baileychurch.com/about-us
 w1079087534|White Oak Church|32.5023|-88.7034|||Meridian|MS
 w1079087760|Andrews Chapel|32.5008|-88.6830|||Meridian|MS
-w1079087871|Briarwood Church|32.4834|-88.6839|||Meridian|MS
+w1079087871|Briarwood Church|32.4834|-88.6839|baptist|8733 Hillview Dr|Meridian|MS|39305|(601) 681-6615|http://briarwoodbaptist.church/
 w1079134428|Concord Church|32.2422|-88.8708|||Meridian|MS
 w1079134653|Green Grove Church|32.2601|-88.8966|||Chunky|MS
 w1079135071|Hopewell Church|32.2219|-88.9827|||Hickory|MS
 w1079135217|New Fellowship Baptist Church|32.2124|-88.9688|baptist||Meridian|MS
 w1079135969|Magnolia Church|32.1633|-88.8753|||Enterprise|MS
-w1079135977|New Fellowship Baptist Church|32.1845|-88.9030|baptist||Enterprise|MS
-w1079136066|Fellowship Baptist Church|32.1950|-88.9409|baptist||Enterprise|MS
+w1079135977|New Fellowship Baptist Church|32.1845|-88.9030|baptist|4964 Co Rd 360|Enterprise|MS|39330|(601) 659-4421
+w1079136066|Fellowship Baptist Church|32.1950|-88.9409|baptist|4068 County Road 24|Enterprise|MS|39330|(601) 727-3035|http://www.fellowshipbaptistchurch.com
 w1079138575|Zion Hill Church|32.2057|-88.7988|||Enterprise|MS
 w1079138577|Friendship Church|32.1241|-88.8549|||Stonewall|MS
-w1079138727|Pine Hill Church|32.1233|-88.8736|||Enterprise|MS
+w1079138727|Pine Hill Church|32.1233|-88.8736||1734 County Road 331|Enterprise|MS|39330|(601) 659-4433|http://pinehillchurch.com
 w1079138911|Mount Jordan Church|32.0963|-88.9130|||Pachuta|MS
 w1079138941|Mount Pleasant Baptist Church|32.0915|-88.9289|baptist||Pachuta|MS
 w1079139011|Homewood Church|32.1145|-88.9471|||Pachuta|MS
@@ -432,21 +654,21 @@ w1079139103|East Galilee Church|32.1394|-88.9757|||Pachuta|MS
 w1079139235|Pleasant Grove Church|32.1659|-88.9658|||Meridian|MS
 w1079139920|Green Valley Church|32.1777|-88.9942|||Meridian|MS
 w1079140981|Sharp Memorial Church|32.4716|-88.8633|||Meridian|MS
-w1079141228|Blue Springs Church|32.3919|-88.9341|||Chunky|MS
+w1079141228|Blue Springs Church|32.3919|-88.9341|baptist|4674 Chunky Duffee Rd|Chunky|MS|39323
 w1079141317|Center Ridge Church|32.4360|-88.9613|||Meridian|MS
 w1079141321|Faith Tabernacle Church|32.4504|-88.9484|||Meridian|MS
 w1079141381|Liberty Church|32.4951|-88.9408|||Meridian|MS
 w1079141407|Church of Christ|32.5037|-88.9372|churchofchrist||Meridian|MS
-w1079141687|Duffee Church|32.4954|-88.9276|||Meridian|MS
-w1079141699|Providence Church|32.4523|-88.9061|||Meridian|MS
+w1079141687|Duffee Church|32.4954|-88.9276||12350 Chunky Duffee Rd|Meridian|MS|39337|(601) 513-2874
+w1079141699|Providence Church|32.4523|-88.9061|baptist|13091 Suqualena Rd|Meridian|MS|39323
 w1079141739|Rock Hill Church|32.3839|-88.8852|||Meridian|MS
 w1079141907|Coker Chapel|32.3323|-88.5669|||Meridian|MS
-w1079142006|Mount Horem Church|32.3130|-88.5272|||Meridian|MS
+w1079142006|Mount Horem Church|32.3130|-88.5272|baptist|4626 Camp Binachi Rd|Meridian|MS|39301|(601) 644-0055
 w1079142055|Green Hill Church|32.3680|-88.4460|||Toomsuba|MS
-w1079142079|Salem Baptist Church|32.3773|-88.4298|baptist||Cuba|MS
+w1079142079|Salem Baptist Church|32.3773|-88.4298|baptist|497 Kewanee Rd S|Cuba|MS|39364|(601) 632-1773
 w1079142320|Elizabeth Church|32.4901|-88.4201|||Cuba|MS
 w1079142423|Center Ridge Church|32.5560|-88.4206|||Meridian|MS
-w1079142521|Church of God|32.5745|-88.4559|pentecostal||Meridian|MS
+w1079142521|Church of God|32.5745|-88.4559|pentecostal|11104 Tamola Rd # A|Meridian|MS|39335|(601) 632-1717|http://www.churchofgod.cc
 w1079143069|Tamola Church|32.5856|-88.4683|||Meridian|MS
 w1079143114|Mount Hebron Church|32.6001|-88.4683|||Meridian|MS
 w1079143157|Mount Cephus Church|32.6073|-88.4928|||Meridian|MS
@@ -459,15 +681,15 @@ w1079143400|Shady Grove Church|32.6499|-88.5686|||Meridian|MS
 w1079143444|Center Ridge Baptist Church|32.6690|-88.5887|baptist||De Kalb|MS
 w1079143466|Union Church|32.6792|-88.5789|||De Kalb|MS
 w1079143503|Pleasant Grove Church|32.6504|-88.6034|||Meridian|MS
-w1079147061|Pine Grove Church|32.5140|-88.5622|||Meridian|MS
+w1079147061|Pine Grove Church|32.5140|-88.5622||2620 Campground Rd|Meridian|MS|39335
 w1079147123|Oak Grove Church|32.5378|-88.5285|||Meridian|MS
-w1079152631|Mount Carmel Church|32.5188|-88.4973|||Meridian|MS
+w1079152631|Mount Carmel Church|32.5188|-88.4973|baptist|4126 York Rd|Meridian|MS|39335|(601) 679-7362
 w1079152782|Bethlehem Church|32.5076|-88.4878|||Toomsuba|MS
 w1079153341|Lauderdale United Methodist Church|32.5206|-88.5101|methodist||Meridian|MS
-w1079153649|Mount Olive Church|32.5143|-88.5262|||Meridian|MS
+w1079153649|Mount Olive Church|32.5143|-88.5262||9556 Mount Olive Church Rd|Meridian|MS|39335|(601) 679-5150|https://www.mountolive.com/church
 w1079154116|First Baptist Church Lauderdale|32.5148|-88.5175|baptist|3659 Lauderdale Road|Lauderdale|MS|39335|(601) 679-5586||Su 10:45
 w1079154775|Fellowship Baptist Church|32.5059|-88.7556|baptist||Meridian|MS
-w1079154806|Mount Pleasant Church|32.5729|-88.7774|||Meridian|MS
+w1079154806|Mount Pleasant Church|32.5729|-88.7774||11142 Gilbert Joyner Rd|Meridian|MS|39305
 w1079155159|Pleasant Grove Church|32.5906|-88.7738|||Meridian|MS
 w1079155201|Frazier Grove Church|32.5835|-88.8079|||Meridian|MS
 w1079155233|Union Baptist Church|32.5934|-88.8108|baptist||Meridian|MS
@@ -475,34 +697,34 @@ w1079155280|Corinth Church|32.6414|-88.8202|||Meridian|MS
 w1079155382|Mount Pleasant Church|32.6586|-88.8068|||Meridian|MS
 w1079155393|Big Oak Church|32.6849|-88.8426|||Meridian|MS
 w1079155503|Mount Zion Church|32.7189|-88.8019|||De Kalb|MS
-w1079155543|West Kemper Baptist Church|32.7076|-88.8028|baptist||De Kalb|MS
-w1079155633|New Hope Church|32.7053|-88.7327|||De Kalb|MS
+w1079155543|West Kemper Baptist Church|32.7076|-88.8028|baptist|7896 Old Jackson Rd|De Kalb|MS|39328|(601) 480-6806
+w1079155633|New Hope Church|32.7053|-88.7327|methodist|4644 New Hope Rd|De Kalb|MS|39328|(601) 743-4507|https://newhopedsm.org
 w1079156575|Beulah Church|32.7350|-88.6908|||De Kalb|MS
 w1079156593|Pleasant Ridge Church|32.7230|-88.6644|||De Kalb|MS
 w1079343159|Mount Pleasant Church|32.5528|-88.9243|||Meridian|MS
-w1079343261|Prospect Church|32.5551|-88.9192|||Meridian|MS
+w1079343261|Prospect Church|32.5551|-88.9192||1982 Battlefield Rd|Meridian|MS|39325
 w1079343605|Mount Nebo Church|32.5570|-88.9201|||Meridian|MS
 w1079492921|White Oak Church|32.0078|-88.7567|||Quitman|MS
 w1080634095|Pine Crest Church|32.0223|-88.4784|||Meridian|MS
 w1085074435|Morning Star Church|32.4522|-88.1420|||Bellamy|AL
 w1086504960|Duffee Church|32.4982|-88.9985|||Decatur|MS
-w1086505546|Pleasant Grove Church|32.5541|-88.9811|||Union|MS
-w1087802065|Vernon Assembly of God Church|32.9841|-88.9339|pentecostal||Ellison Ridge|MS
+w1086505546|Pleasant Grove Church|32.5541|-88.9811|baptist|29 Goforth Rd|Union|MS|39337|(601) 986-5356|http://www.mtpleasantnlr.org
+w1087802065|Vernon Assembly of God Church|32.9841|-88.9339|pentecostal||Ellison Ridge|MS||(662) 773-2311
 w1087802093|Vernon Methodist Church|32.9858|-88.9312|methodist||Ellison Ridge|MS
 w1105884588|Jesrun Church|32.0530|-88.6870|||Quitman|MS
-w1105884590|Northrup Chapel|32.0006|-88.7285|||Quitman|MS
+w1105884590|Northrup Chapel|32.0006|-88.7285|baptist|2602 MS-145|Quitman|MS|39355|(601) 557-2104|http://www.youtube.com/@northrupchapelbaptistchurc1058
 w1105884591|Sanctified Church|32.0230|-88.7988|||Quitman|MS
 w1105884592|Oak Grove Church|32.0178|-88.8029|||Quitman|MS
 w1105884595|Sovenlovie Baptist Church|32.0750|-88.8500|baptist||Pachuta|MS
 w1105884597|Tabernacle Church|32.0223|-88.8697|||Pachuta|MS
-w1105884598|Hebron Church|32.0322|-88.8742|||Pachuta|MS
+w1105884598|Hebron Church|32.0322|-88.8742|baptist||Pachuta|MS|39347|(601) 776-3124
 w1105884600|Chapel Hill Church|32.0348|-88.9333|||Pachuta|MS
 w1105884601|Phalti Church|32.0359|-88.9909|||Pachuta|MS
 w1130555587|Souls Chapel Methodist Church|32.8566|-88.3077|methodist||Scooba|AL
 w120346890|Boligee Presbyterian Church|32.7536|-88.0319|presbyterian||Boligee|AL
-w1235721579|Saint Pauls Baptist Church|32.7843|-88.0291|baptist||Boligee|AL
+w1235721579|Saint Pauls Baptist Church|32.7843|-88.0291|baptist|374 County Road 81|Boligee|AL|35443|(205) 336-9800
 w1236465697|Macedonia Baptist Church|32.8359|-88.0311|baptist||Boligee|AL
-w1250926543|Mount Moriah Baptist Church|32.0989|-88.0033|baptist||Sweet Water|AL
+w1250926543|Mount Moriah Baptist Church|32.0989|-88.0033|baptist|9477 Al Highway 69|Sweet Water|AL|36782|(334) 736-4406|http://mount-moriah-baptist-church-putnam-usa.placestars.com/
 w1307345932|Saint Matthew Baptist Church|32.6226|-88.0320|baptist||Epes|AL
 w1307753658|Oak Grove Baptist Church|32.9319|-88.9887|baptist||Noxapater|MS
 w1344497402|Pine Grove Baptist Church|32.3254|-88.3237|baptist||Cuba|AL
@@ -516,7 +738,7 @@ w1346785164|Beulah Baptist Church|32.3301|-88.3118|baptist||Cuba|AL
 w1352479523|Zion Hill Baptist Church|32.3997|-88.3612|baptist||Cuba|AL
 w1352989736|Mount Gilead Baptist Church|32.4124|-88.3199|baptist||Cuba|AL
 w1352989773|Union Chapel Christian Methodist Episcopal Church|32.3813|-88.2670|methodist||Cuba|AL
-w1353299059|Siloam Baptist Church|32.4209|-88.2804|baptist||York|AL
+w1353299059|Siloam Baptist Church|32.4209|-88.2804|baptist|34 Siloam Church Rd|York|AL|36907|(205) 392-4784|http://siloambaptistchurch.org
 w1360267909|New Hope Church|32.5015|-88.2983|||York|AL
 w1360420253|Mount Powell Baptist Church|32.5225|-88.2612|baptist||York|AL
 w1360705999|Oak Grove Baptist Church|32.5494|-88.3822|baptist||York|AL
@@ -529,19 +751,19 @@ w1362150822|Montevallo Church|32.3100|-88.0169|||Pennington|AL
 w1362357225|Ebenezer Baptist Church|32.3647|-88.0914|baptist||Bellamy|AL
 w1363624249|Fourth Creek Baptist Church|32.4594|-88.1984|baptist||Bellamy|AL
 w1368006688|Whitfield Church|32.3654|-88.0938|||Bellamy|AL
-w1368016798|Lamkin Church|32.4507|-88.1371|||Bellamy|AL
+w1368016798|Lamkin Church|32.4507|-88.1371||172 Poplar Dr|Bellamy|AL|36901
 w1368960880|Pine Grove Baptist Church|32.5439|-88.2074|baptist||Livingston|AL
 w1371232809|Emelle Community Church|32.7287|-88.3166|nondenom||Epes|AL
 w1373237118|Brown Chapel|32.6792|-88.3007|||Livingston|AL
 w1374618478|Johnson Baptist Church|32.5954|-88.2308|baptist||Livingston|AL
 w1374927121|Miller Hill Baptist Church|32.7308|-88.1185|baptist||Epes|AL
 w1377153638|Jones Creek Church|32.6802|-88.1629|||Epes|AL
-w1378709016|First Presbyterian Church|32.5857|-88.1876|presbyterian||Livingston|AL
+w1378709016|First Presbyterian Church|32.5857|-88.1876|presbyterian|105 N Washington St|Livingston|AL|35470|(205) 652-2550
 w1413998471|Hadden Presbyterian Church|32.6147|-88.3480|presbyterian||York|AL
 w1422131931|Pleasant Valley Presbyterian Church|32.9238|-88.1395|presbyterian|||AL
 w1423778964|Shiloh Zion Baptist Church|32.6423|-88.2949|baptist||Livingston|AL
 w1423792074|Mount Pilgrim Primitive Baptist Church|32.6357|-88.2605|baptist||Livingston|AL
-w1424325638|Shiloh Church|32.6204|-88.1886|||Livingston|AL
+w1424325638|Shiloh Church|32.6204|-88.1886|baptist||Livingston|AL|||http://www.shilohbaptist.church/
 w1426692347|Mount Tabor Church|32.9512|-88.3236|||Scooba|AL
 w1428338103|Bethel Church|32.7109|-88.2389|||Epes|AL
 w1428439022|Greater Mount Olive Primitive Baptist Church|32.6172|-88.3116|baptist||Livingston|AL
@@ -564,50 +786,50 @@ w1467743231|Saint Luke Baptist Church|32.7446|-88.0097|baptist||Boligee|AL
 w1467745237|Mount Zion Baptist Church|32.8678|-88.0907|baptist||Boligee|AL
 w1467745964|Bethsalem Presbyterian Church|32.7385|-88.0282|presbyterian||Boligee|AL
 w1468190987|Salem Church|32.1003|-88.2514|||Butler|AL
-w1468208223|Gilfield Missionary Baptist Church|32.1854|-88.3388|baptist||Lisman|AL
-w1468210022|Mount Sterling Baptist Church|32.0935|-88.1605|baptist||Butler|AL
+w1468208223|Gilfield Missionary Baptist Church|32.1854|-88.3388|baptist|7171 AL-10|Lisman|AL|36912|(205) 398-3059|https://gilfieldmissionarybaptistchurch.org/
+w1468210022|Mount Sterling Baptist Church|32.0935|-88.1605|baptist|512 Tuscahoma Rd|Butler|AL|36904|(205) 459-3868
 w1469657846|Shady Grove Church|32.9355|-88.2498||||AL
-w1469657850|Salem Methodist Church|32.9167|-88.2512|methodist|||AL
+w1469657850|Salem Methodist Church|32.9167|-88.2512|methodist|||AL||(205) 455-2574
 w1470456452|Rome Christian Methodist Episcopal Church|32.9409|-88.2494|methodist|||AL
 w1470456456|Zion Valley Baptist Church|32.9427|-88.2455|baptist|||AL
 w1488881980|Boligee Episcopal Church|32.7536|-88.0291|episcopal||Boligee|AL
 w1492939154|Mt Zion Baptist Church|32.9065|-88.0125|baptist|7040 AL-39|Eutaw|AL|35462|(205) 372-2966
-w1493555207|Mount Sterling Methodist Church|32.0912|-88.1637|methodist||Butler|AL
+w1493555207|Mount Sterling Methodist Church|32.0912|-88.1637|methodist|620 Co Rd 43|Butler|AL|36904
 w1509669444|Spring Valley Baptist Church|32.8104|-88.2304|baptist||Epes|AL
 w1530872144|Saint Mary United Methodist Church|32.1163|-88.1183|methodist||Butler|AL
 w1530872150|Hopewell Baptist Church|32.1459|-88.1056|baptist||Pennington|AL
 w1543920830|Sun Light Baptist Church|32.7455|-88.2669|baptist||Epes|AL
 w1545304252|Marys Chapel Baptist Church|32.4851|-88.1190|baptist||Bellamy|AL
 w1545585138|Mount Tabor Baptist Church|32.4734|-88.0943|baptist||Bellamy|AL
-w1545909339|Christian Valley Baptist Church|32.5188|-88.0955|baptist||Bellamy|AL
+w1545909339|Christian Valley Baptist Church|32.5188|-88.0955|baptist||Bellamy|AL|35470|(205) 652-7401|https://cvbc-coatopa.org/
 w1547284561|Brewersville Church|32.5174|-88.0911|||Bellamy|AL
 w1547293471|Shady Grove Baptist Church|32.5596|-88.1319|baptist||Livingston|AL
 w1550149925|Mount Nebo Primitive Baptist Church|32.5922|-88.1106|baptist||Livingston|AL
 w1550269654|Mount Prospect Church|32.6002|-88.1170|||Livingston|AL
 w1550725110|New Hope Baptist Church|32.6735|-88.1090|baptist||Epes|AL
 w1551122621|Christian Valley Baptist Church|32.5337|-88.0831|baptist||Bellamy|AL
-w1551879856|Dugg Hill Primitive Baptist Church|32.5052|-88.0301|baptist||Bellamy|AL
-w315491784|Poplar Springs Baptist Church|32.2644|-88.8109|baptist|10890 Meehan Savoy Road West|Meridian|MS|39330
+w1551879856|Dugg Hill Primitive Baptist Church|32.5052|-88.0301|baptist|3700 Mundy Rd|Bellamy|AL|35470|(205) 652-9599
+w315491784|Poplar Springs Baptist Church|32.2644|-88.8109|baptist|10890 Meehan Savoy Road West|Meridian|MS|39330|(601) 655-8033
 w315519251|Enterprise Baptist Church|32.1729|-88.8214|baptist|400 River Road|Enterprise|MS|39330|(601) 659-9636|http://enterprisebaptistchurchms.com/
-w379329991|Shiloh Baptist Church|32.0261|-88.7010|baptist|County Road 110|Quitman|MS
-w383634105|Russell Baptist Church|32.4031|-88.5943|baptist|1844 US 80|Meridian|MS
-w385292571|New Prospect Baptist Church|32.2761|-88.7700|baptist||Meridian|MS
-w386282789|Mount Zion Church|32.7816|-88.9916|methodist||Philadelphia|MS
+w379329991|Shiloh Baptist Church|32.0261|-88.7010|baptist|County Road 110|Quitman|MS|39355|(601) 776-3997|http://www.shilohbaptistchurch.net
+w383634105|Russell Baptist Church|32.4031|-88.5943|baptist|1844 US 80|Meridian|MS|39301|(601) 482-3577|http://www.russellchurch.com
+w385292571|New Prospect Baptist Church|32.2761|-88.7700|baptist|5594 Highway 11 S|Meridian|MS|39307|(601) 693-5858
+w386282789|Mount Zion Church|32.7816|-88.9916|methodist|11210 Rd 747|Philadelphia|MS|39350||http://mountzionumcphila.org/
 w427918005|Mount Pleasant Baptist Church|32.4600|-88.3387|baptist|1000 Old US Highway 11|Cuba|AL|36907
 w461628130|Smiths Chapel|32.5108|-88.3230|||York|AL
 w461628131|Mount Herman Church|32.5145|-88.3296|||York|AL
-w462163376|Springhill Baptist Church|32.4065|-88.4434|baptist|5395 Wright Spur Road|Toomsuba|MS|39364|(601) 632-1844
+w462163376|Springhill Baptist Church|32.4065|-88.4434|baptist|5395 Wright Spur Road|Toomsuba|MS|39364|(601) 632-1844|https://www.springhillcamps.com
 w462393994|Bethel Missionary Baptist Church|32.0862|-88.8342|baptist||Stonewall|MS
 w509704076|Chapel In the Pines|32.8291|-88.4812|||Scooba|MS
-w638349672|Mount Rose Church|32.1100|-88.7119|||Quitman|MS
-w657112208|Pleasant Hill Baptist Church|32.0339|-88.7905|baptist||Quitman|MS
-w657223631|First Baptist Church|32.0387|-88.7197|baptist||Quitman|MS
+w638349672|Mount Rose Church|32.1100|-88.7119|catholic|1379 County Rd 154|Quitman|MS|39355
+w657112208|Pleasant Hill Baptist Church|32.0339|-88.7905|baptist|38 County Road 132|Quitman|MS|39355|(601) 776-3371
+w657223631|First Baptist Church|32.0387|-88.7197|baptist|411 E Franklin St|Quitman|MS|39355|(601) 776-2184|http://www.fbcquitman.net/
 w864219180|Saint Johns Church|32.8909|-88.0391|||Boligee|AL
 w864476424|Morning Star Baptist Church|32.4908|-88.3957|baptist||Cuba|AL
 w943624292|Saint Francis of Assisi Catholic Church|32.5825|-88.1799|catholic||Livingston|AL
-w952724166|Union Baptist Church|32.1730|-88.6817|baptist|159 MS 514|Quitman|MS|39355|(601) 693-4605||Su 10:00-11:00
+w952724166|Union Baptist Church|32.1730|-88.6817|baptist|159 MS 514|Quitman|MS|39355|(601) 693-4605|http://sbc.net|Su 10:00-11:00
 w952807144|New Hope Baptist Church|32.2407|-88.6956|baptist|6573 MS 145|Meridian|MS|39301|(601) 693-4490|https://www.newhopemeridian.com/
-w953192900|Wesley Chapel United Methodist Church|32.2593|-88.7025|methodist|6058 MS 145|Meridian|MS|39301
+w953192900|Wesley Chapel United Methodist Church|32.2593|-88.7025|methodist|6058 MS 145|Meridian|MS|39301|(601) 485-8819
 w953196661|Jones Chapel Church of God|32.2654|-88.7056|pentecostal|5880 MS 145|Meridian|MS|39301|(601) 693-4796|http://www.jccog.com/|Su 10:00-11:30
 w953577160|Mount Pleasant Missionary Baptist Church|32.3136|-88.6921|baptist|4536 MS 145|Meridian|MS|39301|(601) 693-6900||Su 09:30-13:00; We 18:30-20:30
-w956203730|Saint Paul Missionary Baptist Church|32.3993|-88.5853|baptist|2075 Russell Mount Gilead Road|Meridian|MS|39301
+w956203730|Saint Paul Missionary Baptist Church|32.3993|-88.5853|baptist|2075 Russell Mount Gilead Road|Meridian|MS|39301|(601) 483-3325

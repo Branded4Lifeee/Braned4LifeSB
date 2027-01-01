@@ -1,38 +1,90 @@
-n5993731325|El Sendero De La Cruz|47.1065|-119.3002|||Moses Lake|WA
-w1004131947|Lake Valley Baptist Church|47.1380|-119.2938|baptist||Moses Lake|WA
-w1004131948|Source of Life Church|47.1379|-119.2950|||Moses Lake|WA
-w1004131961|Moses Lake Seventh-day Adventist Church|47.1378|-119.3054|adventist||Moses Lake|WA
-w1004131964|Emmanuel Baptist Church|47.1170|-119.2683|baptist||Moses Lake|WA
-w1012868096|Generations Church|47.1198|-119.2690|||Moses Lake|WA
-w1013217913|Immanuel Lutheran Church|47.1235|-119.2825|lutheran||Moses Lake|WA
-w1017425356|Redeeming Grace Lutheran|47.3760|-119.4911|lutheran||Soap Lake|WA
-w1092723303|Faith Community Church|47.9317|-119.0374|nondenom|16 Grand Avenue East|Electric City|WA||(509) 633-3044|https://www.callwalkobey.com/|Su 10:00
+n5993731325|El Sendero De La Cruz|47.1065|-119.3002||2227 W Peninsula Dr|Moses Lake|WA|98837|(509) 765-0421|http://senderolife.org/mobile/index.cfm
+o114188995336077|Iglesia Apostolica de la Fe en Cristo Jesus|47.2449|-119.8545|pentecostal|715 Central Ave N|Quincy|WA|98848|(360) 798-9489||||es
+o120731277122557|Iglesia de Dios de la Profecia - George, WA|47.0776|-119.8596||408 Deacon Ave|George|WA|98824|(509) 398-2689||||es
+o12078972468794|First Baptist Church|47.3861|-119.4903|baptist|322 Division St S|Soap Lake|WA|98851|(509) 246-1931|https://fbcsoaplake.faithlifesites.com/
+o123318690590083|Lake City Foursquare|47.1325|-119.2879|pentecostal|333 N Central Dr|Moses Lake|WA|98837|(509) 765-1010|http://www.lakecityfoursquare.org
+o124034406274095|Faith Community Church|47.2300|-119.8705|nondenom|1005 10th Ave SW|Quincy|WA|98848|(509) 787-1229|http://www.quincyfcc.com/
+o125454923037264|Moses Lake Bible Church|47.1840|-119.3237|nondenom|7801 Chanute St NE|Moses Lake|WA|98837|(509) 707-1111|https://www.youtube.com/@moseslakebiblechurch
+o12890739029958|GracePoint Church|47.3177|-119.5558||327 C St SW|Ephrata|WA|98823|(509) 754-3351|https://www.gracepointephrata.org/
+o133265230707440|Patriot Church|47.1429|-119.2929||1001 N Grape Dr|Moses Lake|WA|98837|(509) 765-4856|http://www.patriotchurch.us/
+o139977564079459|3rd Ave. Worship|47.1306|-119.2780||106 E 3rd Ave|Moses Lake|WA|98837
+o143360173447605|Community Church of Ephrata|47.3179|-119.5359|nondenom|54 K St SE|Ephrata|WA|98823|(509) 754-6130|http://www.ccephrata.org/
+o15021683724816|Iglesia Bethesda|47.2342|-119.8531||218 1st Ave SW|Quincy|WA|98848|(509) 787-9633||||es
+o157012493600948|Calvary Chapel Moses Lake|47.1463|-119.3039|nondenom|8791 Hillcrest Dr NE|Moses Lake|WA|98837|(509) 431-8075|https://calvarychapelmoseslake.com/ccml-website
+o158311381442291|Casa de Adoracion Aviva el Fuego|47.2364|-119.8493||211 B St SE|Quincy|WA|98848|(509) 398-7719
+o160485942317401|Grace Harvest Church|47.1344|-119.2710||313 N Fig St|Moses Lake|WA|98837|(509) 766-2911|https://podcasts.apple.com/us/podcast/grace-harvest-church/id1370985571
+o167657340928806|Iglesia Ministerio Restauracion|47.1551|-119.2948||4612 Grape Dr NE|Moses Lake|WA|98837|(206) 566-4953|http://www.cogop.org/|||es
+o169002297149799|Church of the Resurrection|47.1051|-119.3092|episcopal|2609 W Broadway Ave|Moses Lake|WA|98837|(509) 750-7354
+o169164630927736|New Bride Missionary Baptist Church|47.1477|-119.3078|baptist|8611 Lybbert Dr NE|Moses Lake|WA|98837|(509) 762-9281
+o172219576278995|Iglesia Metodista Libre El Jardin|47.2318|-119.8568||815 2nd Ave SW|Quincy|WA|98848|(650) 454-5548||||es
+o178528453973797|Quincy Church of Christ|47.2388|-119.8519|churchofchrist|25 A St NE|Quincy|WA|98848|(509) 787-4738|http://www.church-of-christ.org
+o179129426370473|Moses Lake United Methodist Church|47.1267|-119.2639|methodist|746 S Ironwood Dr|Moses Lake|WA|98837|(509) 765-5332|http://moseslakeumc.org/
+o1829290614621|United Methodist Church|47.9372|-119.0045|methodist|405 Center St|Grand Coulee|WA|99133|(509) 633-0980|http://www.umc.org
+o183350373649221|Seventh-Day Adventist Church|47.3201|-119.5444|adventist|45 D St NE|Ephrata|WA|98823|(509) 754-2618|https://www.ephrataadventist.org/
+o186217249364153|Moses Lake Assembly of God|47.1195|-119.2692|pentecostal|431 E Brown Ave|Moses Lake|WA|98837|(509) 765-8697|http://www.theassemblyatmoseslake.com
+o186311946287859|The United Methodist Church of Ephrata|47.3224|-119.5525|methodist|117 C St NW|Ephrata|WA|98823|(509) 754-4664|http://www.umcephrata.org/
+o195187953380934|Galilee Missionary Baptist Church|47.1115|-119.2990|baptist|1905 W Basin St|Moses Lake|WA|98837|(509) 765-9763|http://galileemissionarybaptist.org
+o196101669878371|Restore City Church|47.1064|-119.2999||2227 W Peninsula Dr|Moses Lake|WA|98837|(509) 765-0421|https://restorecity.church/
+o197387426811694|First Baptist Church|47.1253|-119.2856|baptist|724 W 4th Ave|Moses Lake|WA|98837|(509) 765-5202|https://firstbaptistmoseslake.com/
+o197950339605660|Christian Reformed Church|47.2318|-119.8454|reformed|420 H St SE|Quincy|WA|98848|(509) 787-2641|https://christian-reformed-church-wa.hub.biz
+o203878070674379|Mundo de Fe Moses Lake|47.1425|-119.2936||1001 N Grape Dr|Moses Lake|WA|98837|(801) 691-6514|http://mdfmoseslake.org/
+o213205648536233|Quincy Baptist Church|47.2335|-119.8484|baptist|228 F St SE|Quincy|WA|98848|(509) 787-0404
+o21529085861931|Bread of Life Ministry|47.3364|-119.5361||140 14th Ave NW|Ephrata|WA|98823|(509) 754-6359|http://www.breadoflifeephrata.com/
+o21669254566854|Lakeview Missionary Church|47.1234|-119.2600||810 S Evergreen Dr|Moses Lake|WA|98837|(509) 765-5270|http://www.lakeviewmissionarychurch.com/
+o217189138472397|Quincy Church of The Nazarene|47.2434|-119.8541|nazarene|625 Central Ave N|Quincy|WA|98848|(509) 787-2047|http://www.quincynazarene.org/
+o226049561161457|Moses Lake Hispanic Foursquare Church|47.1492|-119.3144|pentecostal|4148 Airway Dr NE|Moses Lake|WA|98837|(509) 762-6880|http://www.windermeremoseslake.com
+o233904680824649|Grand Coulee Community Church|47.9373|-119.0045|nondenom|405 Center St|Grand Coulee|WA|99133
+o247607103414786|St John the Baptist Episcopal Church|47.3228|-119.5590|episcopal|750 1st Ave NW|Ephrata|WA|98823|(509) 754-4949|http://stjohnsephrata.churchcenter.com/
+o261351452869500|Mansfield United Protestant Church|47.8118|-119.6409|nondenom|130 W 2nd Ave|Mansfield|WA|98830|(509) 683-1207|https://www.mansfieldupc.org/
+o265765863868343|Moses Lake Baptist Church|47.1507|-119.3009|baptist|4334 Joann Dr NE|Moses Lake|WA|98837|(509) 765-0872|https://mlbc.church/
+o268205757466067|Iglesia Nueva Vida Bautista|47.2388|-119.8507|baptist|119 A St NE|Quincy|WA|98848|(509) 293-0407||||es
+o268292820442561|Moses Lake Christian & Missionary Alliance Church|47.1433|-119.2949||1100 N Grape Dr|Moses Lake|WA|98837|(509) 765-6656|http://www.livethecall.org/
+o269721189920481|Living Word Lutheran Church|47.1051|-119.3087|lutheran|2609 W Broadway Ave|Moses Lake|WA|98837|(509) 765-0321|http://www.livingwordml.org/
+o274760487132651|St Martin's Episcopal Church|47.1170|-119.2701|episcopal|416 E Nelson Rd|Moses Lake|WA|98837|(509) 765-3369|https://tithe.ly/give_new/www/
+o43521891166623|Moses Lake First Church of the Nazarene|47.1297|-119.2744|nazarene|422 S Balsam St|Moses Lake|WA|98837|(509) 765-4343|http://www.moseslakenazarene.org/
+o43845870148089|Moses Lake Presbyterian Church|47.1212|-119.2896|presbyterian|1142 W Ivy Ave|Moses Lake|WA|98837|(509) 765-8819|https://linktr.ee/moseslakepres
+o52802875894971|Bethel Lutheran Church|47.6110|-119.2905|lutheran|102 N 2nd St|Coulee City|WA|99115|(509) 633-2566
+o59127252839816|New Life Apostolic Church|47.1515|-119.3014|pentecostal|8960 Broad St NE|Moses Lake|WA|98837|(425) 417-4793|http://moseslake.church/
+o72497648715415|Journey Church|47.1163|-119.2717||303 E Nelson Rd|Moses Lake|WA|98837|(509) 431-8764|http://www.journeymoseslake.org/
+o78935559169052|Northshore Church|47.1337|-119.2833||318 W Northshore Dr|Moses Lake|WA|98837|(509) 766-2255|https://northshorebelong.com/
+o8860441454270|The Church In Moses Lake|47.1810|-119.3318||6378 Arnold Dr|Moses Lake|WA|98837|(509) 762-2881|http://www.thechurchinmoseslake.org
+o90124928035973|Saint Henry's Catholic Church|47.9395|-119.0086|catholic|590 W Grand Coulee Ave|Grand Coulee|WA|99133|(509) 633-1180|https://yakimadiocese.org/
+o91508113105812|The Apostolic Lutheran Church|47.0924|-119.0921|pentecostal|422 Rd S NE|Moses Lake|WA|98837||https://alcml.org/
+o93160115380718|St. Rose of Lima Catholic Church|47.3184|-119.5570|catholic|323 D St SW|Ephrata|WA|98823|(509) 754-3640|http://saintrosechurch.net
+w1004131947|Lake Valley Baptist Church|47.1380|-119.2938|baptist|935 W Valley Rd|Moses Lake|WA|98837|(509) 707-5253|http://lakevalleybaptist.org/
+w1004131948|Source of Life Church|47.1379|-119.2950||1001 W Valley Rd|Moses Lake|WA|98837||https://www.bizapedia.com/wa/source-of-life-church.html
+w1004131961|Moses Lake Seventh-day Adventist Church|47.1378|-119.3054|adventist|1601 W Valley Rd|Moses Lake|WA|98837|(509) 765-4273|http://www.moseslakeadventist.org/
+w1004131964|Emmanuel Baptist Church|47.1170|-119.2683|baptist|516 E Nelson Rd|Moses Lake|WA|98837|(509) 765-8201|https://www.sbc.net/
+w1012868096|Generations Church|47.1198|-119.2690||431 E Brown Ave|Moses Lake|WA|98837|(509) 765-8697|http://www.gcmoseslake.org/
+w1013217913|Immanuel Lutheran Church|47.1235|-119.2825|lutheran|1020 S A St|Moses Lake|WA|98837|(509) 765-8621|https://ilcmoseslake.wixsite.com/mysite
+w1017425356|Redeeming Grace Lutheran|47.3760|-119.4911|lutheran|22 State Highway 28 W|Soap Lake|WA|98851|(509) 398-5606|http://redeeming-grace-church.org/
+w1092723303|Faith Community Church|47.9317|-119.0374|nondenom|16 Grand Avenue East|Electric City|WA|99123|(509) 633-3044|https://www.callwalkobey.com/|Su 10:00
 w1092723304|Banks Lake Bible Church|47.9299|-119.0368|nondenom|25 School Avenue|Electric City|WA|||https://www.bankslakebiblechurch.com/|Su 09:30
 w1236015798|Grace Baptist Church|47.4261|-119.1155|baptist||Wilson Creek|WA
 w1239553840|First Presbyterian Church|47.4249|-119.1219|presbyterian||Wilson Creek|WA
 w1357842621|Chauvrat Teleiotes|47.1168|-119.2620|other|140 E Nelson Rd|Moses Lake|WA|98837||https://www.teleiotes.org
 w242674173|United Methodist Church|47.6906|-119.1108|methodist||Hartline|WA
-w242674404|Assembly of God Church|47.6919|-119.1086|pentecostal||Hartline|WA
-w243008164|First Presbyterian Church|47.6126|-119.2927|presbyterian||Coulee City|WA
-w260541319|Bethlehem Chapel Assembly of God|47.3120|-119.5409|pentecostal||Ephrata|WA
-w260541324|Memorial Christian Church|47.3192|-119.5435|||Ephrata|WA
-w260541329|First Presbyterian Church of Ephrata|47.3151|-119.5380|presbyterian||Ephrata|WA
-w260541333|Our Savior's Lutheran Church|47.3112|-119.5427|lutheran||Ephrata|WA
-w260543594|Desert Church|47.3271|-119.5464|pentecostal|716 Basin Street Northwest|Ephrata|WA
-w260543597|Ephrata Church of the Nazarene|47.3197|-119.5445|nazarene||Ephrata|WA
-w260653502|St. Paul Lutheran Church|47.2323|-119.8478|lutheran||Quincy|WA
-w260660737|Quincy Free Methodist Church|47.2315|-119.8593|methodist||Quincy|WA
+w242674404|Assembly of God Church|47.6919|-119.1086|pentecostal|989 Willard St|Hartline|WA|99135|(509) 639-2551|http://www.hartlineassembly.com/
+w243008164|First Presbyterian Church|47.6126|-119.2927|presbyterian|214 N 4th St|Coulee City|WA|99115|(509) 632-5696|https://tithe.ly/give
+w260541319|Bethlehem Chapel Assembly of God|47.3120|-119.5409|pentecostal|612 3rd Ave SE|Ephrata|WA|98823|(509) 754-3581|http://bethlehemchapel.net/
+w260541324|Memorial Christian Church|47.3192|-119.5435||453 Division Ave E|Ephrata|WA|98823|(509) 754-3291|http://pastorpeggy.mysite.com/
+w260541329|First Presbyterian Church of Ephrata|47.3151|-119.5380|presbyterian|172 Ivy St SE|Ephrata|WA|98823|(509) 754-3503|http://www.redeemerephrata.org/
+w260541333|Our Savior's Lutheran Church|47.3112|-119.5427|lutheran|471 Nat Washington Way|Ephrata|WA|98823|(509) 754-3468|http://www.lutheransonline.com/home/
+w260543594|Desert Church|47.3271|-119.5464|pentecostal|716 Basin Street Northwest|Ephrata|WA|98823|(509) 754-5205|https://www.youtube.com/@desertchurch
+w260543597|Ephrata Church of the Nazarene|47.3197|-119.5445|nazarene|33 D St NE|Ephrata|WA|98823|(509) 754-5559|https://calendar.google.com/calendar/embed
+w260653502|St. Paul Lutheran Church|47.2323|-119.8478|lutheran|716 3rd Ave SE|Quincy|WA|98848|(509) 787-2824|http://saintpaulquincy.com/
+w260660737|Quincy Free Methodist Church|47.2315|-119.8593|methodist|301 I St SW|Quincy|WA|98848|(509) 787-4491|http://www.qfmc.org/
 w260660751|Quincy First Assembly of God|47.2318|-119.8433|pentecostal||Quincy|WA
-w260695976|St Pius X Catholic Church|47.2459|-119.8544|catholic||Quincy|WA
+w260695976|St Pius X Catholic Church|47.2459|-119.8544|catholic|805 Central Ave N|Quincy|WA|98848|(509) 787-2622|http://www.stpiusxquincy.com/
 w260830740|Christ the Saviour Lutheran Church|47.0774|-119.8582|lutheran||George|WA
 w260830755|Centro Cristiano Nuevo Pacto|47.0773|-119.8563|||George|WA
 w260830760|Church of God of Prophecy|47.0775|-119.8607|pentecostal||George|WA
-w454363600|First Baptist Church|47.2306|-119.8644|baptist||Quincy|WA
-w454379435|Quincy Presbyterian Church|47.2448|-119.8546|presbyterian||Quincy|WA
-w465001575|Coulee City Assembly of God|47.6099|-119.2909|pentecostal||Coulee City|WA
+w454363600|First Baptist Church|47.2306|-119.8644|baptist|707 J St SW|Quincy|WA|98848|(360) 460-5159|https://www.garbc.org/
+w454379435|Quincy Presbyterian Church|47.2448|-119.8546|presbyterian|715 Central Ave N|Quincy|WA|98848|(509) 787-2718|http://www.fpcw.org
+w465001575|Coulee City Assembly of God|47.6099|-119.2909|pentecostal|205 W Douglas St|Coulee City|WA|99115|(509) 632-8722|http://www.couleechurch.com
 w690344890|Iglesia Roca Fuerte|47.2297|-119.8520||925 K Street Southeast|Quincy|WA|98848|||||es
-w867039114|Moses Lake Church of Christ|47.1132|-119.2659|churchofchrist||Moses Lake|WA
-w874994770|Moses Lake Christian Church|47.1049|-119.2764|||Moses Lake|WA
+w867039114|Moses Lake Church of Christ|47.1132|-119.2659|churchofchrist|812 E Sharon Ave|Moses Lake|WA|98837|(509) 765-5021|http://mlchurchofchrist.com
+w874994770|Moses Lake Christian Church|47.1049|-119.2764||200 Yonezawa Blvd|Moses Lake|WA|98837|(509) 766-1581|https://www.youtube.com/@MosesLakeChristianChurch/streams
 w878477938|Holy Angels Catholic Church|47.6099|-119.2872|catholic||Coulee City|WA|||https://yakimadiocese.org/directory-parishes/listing/coulee-city-holy-angels-parish/|Su 14:00; Su[-1] off
-w983662650|Holy Trinity Lutheran|47.3121|-119.5590|lutheran||Ephrata|WA
-w999243391|Community Evangelical Free Church|47.3898|-119.4886|||Soap Lake|WA
+w983662650|Holy Trinity Lutheran|47.3121|-119.5590|lutheran|1012 C St SW|Ephrata|WA|98823|(509) 754-2421|https://holytrinitylutheranchurchephrata.weebly.com/
+w999243391|Community Evangelical Free Church|47.3898|-119.4886||110 Main Ave E|Soap Lake|WA|98851|(509) 246-1147|http://www.communitychurchsl.org/

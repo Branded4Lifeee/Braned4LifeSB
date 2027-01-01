@@ -1,13 +1,13 @@
 n13331184646|First Presbyterian Church|33.6116|-92.0608|presbyterian|212 East Church Street|Warren|AR||(870) 226-2277|http://www.firstpreswarren.org/
 n13331184667|First United Pentecostal Church|33.6096|-92.0519|pentecostal||Warren|AR
 n13336861444|Iglesia Pentecostal|33.6130|-92.0644|pentecostal||Warren|AR||||||es
-n13337142866|Power House Church of God In Christ|33.6097|-92.0777|pentecostal|815 West Central Street|Warren|AR
-n13337252507|Iglesia Cristiana Pacto de Gracia Campus Arkansas|33.6376|-92.0782|||Warren|AR||||||es
-n13975674991|Eagle Mills First Baptist Church|33.6925|-92.7019|baptist||Bearden|AR||(870) 574-1641
+n13337142866|Power House Church of God In Christ|33.6097|-92.0777|pentecostal|815 West Central Street|Warren|AR|71671|(870) 226-7314
+n13337252507|Iglesia Cristiana Pacto de Gracia Campus Arkansas|33.6376|-92.0782||196 AR-8|Warren|AR|71671|(870) 226-2146|http://www.pactodegracia.org.mx/|||es
+n13975674991|Eagle Mills First Baptist Church|33.6925|-92.7019|baptist|4085 US-79|Bearden|AR|71720|(870) 574-1641
 n14001084210|Amor Y Gozo Iglesia Pentecostes Casa De Dios|33.6112|-92.7641|pentecostal||East Camden|AR||(870) 833-1800||||es
-n14023064512|Calvary Baptist Church|33.6098|-92.7572|baptist||East Camden|AR||(870) 574-0591|https://calvaryofcamden.org/
-n14271930979|First Baptist Church|33.6110|-92.0646|baptist||Warren|AR|||http://firstbaptistchurchwarren.com
-n14271930982|First Methodist Church Warren|33.6124|-92.0663|methodist||Warren|AR|||https://www.facebook.com/663480610185794
+n14023064512|Calvary Baptist Church|33.6098|-92.7572|baptist|319 E 278|East Camden|AR|71701|(870) 574-0591|https://calvaryofcamden.org/
+n14271930979|First Baptist Church|33.6110|-92.0646|baptist|310 S Main St|Warren|AR|71671|(870) 226-5884|http://firstbaptistchurchwarren.com
+n14271930982|First Methodist Church Warren|33.6124|-92.0663|methodist|111 W Church St|Warren|AR|71671|(870) 226-2641|https://www.facebook.com/663480610185794
 n358367706|Holly Grove Church|33.0143|-92.8610|||El Dorado|LA
 n358391360|New Spring Hill Church|33.0062|-92.3640|||Strong|LA
 n358966523|Accession Church|33.7334|-92.5971|||Bearden|AR
@@ -17,13 +17,13 @@ n358966932|Assembly of God Church|33.8807|-92.0163|pentecostal||Star City|AR
 n358967328|Beech Hill Church|33.2585|-92.9121|||El Dorado|AR
 n358967542|Bethel Church|33.7415|-92.2354|||Fordyce|AR
 n358967545|Bethel Church|33.7623|-92.5938|||Bearden|AR
-n358967552|Bethel Church|33.9632|-92.2251|||Rison|AR
+n358967552|Bethel Church|33.9632|-92.2251|baptist|2230 Highway 35 N|Rison|AR|71665|(870) 325-7484|https://bethel1mbcrison.org/
 n358967770|Beulah Church|33.9965|-92.6221|||Carthage|AR
 n358967959|Blue Springs Church|33.6332|-92.3049|||Banks|AR
 n358967966|Bluff Hill Church|33.7404|-92.4085|||Fordyce|AR
-n358968621|Calvary Church|33.4293|-92.8271|||Louann|AR
+n358968621|Calvary Church|33.4293|-92.8271|baptist|4632 Highway 376 S|Louann|AR|71751|(870) 689-3673
 n358968659|Camp Springs Church|33.8768|-92.3385|||Kingsland|AR
-n358968678|Campground Church|33.5590|-92.4432|||Hampton|AR
+n358968678|Campground Church|33.5590|-92.4432|presbyterian|1554 Calhoun 126|Hampton|AR|71744
 n358968752|Capernaum Church|33.7232|-92.9707|||Chidester|AR
 n358968987|Center Church|33.8929|-92.0190|||Star City|AR
 n358969028|Centerpoint Church|33.9690|-92.8796|||Sparkman|AR
@@ -33,39 +33,39 @@ n358969302|China Grove Church|33.4696|-92.5704|||El Dorado|AR
 n358969425|Church of God in Christ|33.5112|-92.2735|pentecostal||Banks|AR
 n358969683|Como Church|33.8982|-92.3638|||Fordyce|AR
 n358969996|Crossroads Church|33.9109|-92.3151|||Kingsland|AR
-n358970060|Cumberland Church|33.5568|-92.8563|||Camden|AR
-n358970143|Damascus Church|33.2518|-92.9985|||El Dorado|AR
+n358970060|Cumberland Church|33.5568|-92.8563|presbyterian|1545 California Ave SW|Camden|AR|71701|(870) 836-8712|http://camdencpchurch.weebly.com/index.html
+n358970143|Damascus Church|33.2518|-92.9985|baptist|2761 Columbia Rd 42|El Dorado|AR|71753|(870) 596-2835|http://dbcmagnolia.com/
 n358970429|Eagle Lake Church|33.2532|-92.1454|||Crossett|AR
 n358970436|Eaglette Church|33.8448|-92.5849|||Fordyce|AR
 n358970500|Ebenezer Church|33.4018|-92.7760|||Louann|AR
 n358970505|Ebenezer Church|33.7684|-92.3843|||Fordyce|AR
-n358970508|Ebenezer Church|33.9051|-92.7804|||Sparkman|AR
+n358970508|Ebenezer Church|33.9051|-92.7804|baptist|185 Dallas 223|Sparkman|AR|71763|(870) 678-2333
 n358970555|El Bethel Church|33.0897|-92.8587|||El Dorado|AR
 n358970592|Ellisville Church|33.6984|-92.3576|||Fordyce|AR
 n358970627|Emmaus Church|33.7204|-92.1143|||Warren|AR
 n358970634|Enon Church|33.7584|-92.4302|||Fordyce|AR
 n358970723|Fair View Church|33.6648|-92.0951|||Warren|AR
-n358970770|Faith Church|33.6826|-92.8046|||Camden|AR
+n358970770|Faith Church|33.6826|-92.8046|baptist|134 Ouachita 34|Camden|AR|71701|(870) 574-0671|http://www.fbclafayette.org
 n358970816|Faustina Church|33.5426|-92.5896|||Hampton|AR
 n358970821|Fellowship Church|33.5226|-92.8782|||Camden|AR
 n358971033|Free Hill Church|33.8212|-92.0488|||Star City|AR
-n358971040|Free Union Church|33.1617|-92.5537|||El Dorado|AR
-n358971060|Frenchport Church|33.4640|-92.7735|||Louann|AR
-n358971090|Friendship Church|33.3207|-92.9952|||Stephens|AR
+n358971040|Free Union Church|33.1617|-92.5537|methodist|3349 Strong Hwy|El Dorado|AR|71730|(870) 862-3504
+n358971060|Frenchport Church|33.4640|-92.7735|nondenom|1926 Ouachita 67 Rd|Louann|AR|71701|(870) 231-5107
+n358971090|Friendship Church|33.3207|-92.9952|baptist|10 Columbia Road 442|Stephens|AR|71764|(870) 554-2294
 n358971493|Good Home Church|33.4312|-92.7877|||Louann|AR
 n358971515|Goodwin Field Church|33.2099|-92.8177|||El Dorado|AR
 n358971782|Greenland Church|33.7493|-92.2351|||Fordyce|AR
-n358972377|Hebron Church|33.8151|-92.2217|||Kingsland|AR
+n358972377|Hebron Church|33.8151|-92.2217|methodist|5250 AR-189|Kingsland|AR|71660
 n358972522|Hibank Church|33.1187|-92.5632|||El Dorado|AR
 n358972867|Holly Grove Church|33.7793|-92.6815|||Bearden|AR
-n358973145|Hopeville Church|33.7879|-92.5510|||Thornton|AR
-n358973657|Jerusalem Church|33.2766|-92.6051|||El Dorado|AR
+n358973145|Hopeville Church|33.7879|-92.5510|pentecostal|5772 State Hwy 205|Thornton|AR|71720|(870) 687-3128
+n358973657|Jerusalem Church|33.2766|-92.6051|baptist|643 Quinn Rd|El Dorado|AR|71730|(870) 862-2028
 n358974186|Landmark Church|33.1465|-92.8613|||El Dorado|AR
 n358974396|Liberty Hill Church|33.8942|-92.1497|||Rison|AR
-n358974448|Little Bethel Church|33.1401|-92.6535|||El Dorado|AR
+n358974448|Little Bethel Church|33.1401|-92.6535|baptist|3761 S Jackson Ave|El Dorado|AR|71730|(870) 863-6941
 n358974516|Locust Bayou Church|33.5382|-92.6607|||East Camden|AR
 n358974580|Longview Church|33.2893|-92.5360|||Calion|AR
-n358974816|Macedonia Church|33.7326|-92.6027|||Bearden|AR
+n358974816|Macedonia Church|33.7326|-92.6027|methodist|121 Ouachita Rd 85|Bearden|AR|71720|(870) 687-2101|https://www.facebook.com/MacedoniaBearden/about_contact_and_basic_info
 n358974829|Macedonia Church|33.8690|-92.1254|||Rison|AR
 n358974836|Macedonia Church|33.9632|-92.7021|||Sparkman|AR
 n358974839|Macedonia Church|33.9748|-92.8560|||Sparkman|AR
@@ -74,38 +74,38 @@ n358975796|Mount Elba Church|33.8170|-92.2043|||Kingsland|AR
 n358975862|Mount Lebanon Church|33.7557|-92.2888|||Fordyce|AR
 n358975888|Mount Moriah Church|33.0329|-92.5990|||El Dorado|AR
 n358975922|Mount Olive Church|33.6615|-92.4152|||Fordyce|AR
-n358975932|Mount Olive Church|33.7387|-92.6044|||Bearden|AR
-n358975934|Mount Olive Church|33.7512|-92.6099|||Bearden|AR
+n358975932|Mount Olive Church|33.7387|-92.6044|baptist|214 Ouachita Rd 85|Bearden|AR|71720|(870) 687-3790|https://www.getfave.com/3060502-new-macedonia-ame-church
+n358975934|Mount Olive Church|33.7512|-92.6099|baptist|151 Ouachita Rd 257|Bearden|AR|71720|(870) 687-3816|https://www.commercialconstructioncompany.net/commercial-contractor
 n358976010|Mount Olivet Church|33.8845|-92.7054|||Sparkman|AR
 n358976014|Mount Paron Church|33.8534|-92.4835|||Fordyce|AR
 n358976018|Mount Pigeon Church|33.0486|-92.7517|||Junction City|AR
 n358976080|Mount Pleasant Church|33.6643|-92.4668|||Fordyce|AR
 n358976135|Mount Sinai Church|33.2165|-92.9224|||El Dorado|AR
 n358976195|Mount Willie Church|33.1493|-92.8352|||El Dorado|AR
-n358976197|Mount Willie Church|33.6287|-92.9399|||Camden|AR
+n358976197|Mount Willie Church|33.6287|-92.9399||3698 AR-24|Camden|AR|71726
 n358976261|Mount Zion Church|33.2424|-92.8404|||El Dorado|AR
 n358976274|Mount Zion Church|33.3171|-92.6696|||Norphlet|AR
 n358976283|Mount Zion Church|33.5611|-92.9587|||Camden|AR
-n358976294|Mount Zion Church|33.9884|-92.6935|||Carthage|AR
+n358976294|Mount Zion Church|33.9884|-92.6935|methodist|4596 W Ar 8 Hwy|Carthage|AR|71725|(870) 730-8377
 n358976406|Mount Zion Church|33.0268|-92.5877|||El Dorado|AR
 n358976557|New Bethel Church|33.8187|-92.5271|||Thornton|AR
 n358976622|New Friendship Church|33.9823|-92.3807|||Fordyce|AR
 n358976723|New Hope Church|33.6126|-92.5529|||Hampton|AR
 n358976731|New Hope Church|33.9318|-92.0952|||Rison|AR
-n358976811|New Jerusalem Church|33.4415|-92.8554|||Louann|AR
-n358976894|New Providence Church|33.3191|-92.6942|||Norphlet|AR
+n358976811|New Jerusalem Church|33.4415|-92.8554|baptist|926 Ouachita 51 Rd|Louann|AR|71751|(870) 689-3393
+n358976894|New Providence Church|33.3191|-92.6942|baptist|2931 Smackover Hwy|Norphlet|AR|71730|(870) 546-2509
 n358977059|Northside Chapel|33.2587|-92.6579|||El Dorado|AR
 n358977274|Oak Grove Church|33.8465|-92.6143|||Fordyce|AR
 n358977495|Oaklawn Church|33.5157|-92.2460|||Banks|AR
 n358978024|Pilgrim Church|33.5379|-92.6585|||East Camden|AR
-n358978058|Pilgrims Rest Church|33.7895|-92.4263|||Fordyce|AR
+n358978058|Pilgrims Rest Church|33.7895|-92.4263||17887 Calhoun 85|Fordyce|AR|71742|(870) 352-0484
 n358978069|Pilgrims Rest Church|33.8851|-92.4252|||Fordyce|AR
 n358978097|Pine Crest Church|33.8562|-92.4365|||Fordyce|AR
 n358978265|Piney Grove Church|33.7910|-92.1794|||Kingsland|AR
 n358978363|Pleasant Grove Church|33.5379|-92.3629|||Harrell|AR
-n358978422|Pleasant Grove Church|33.0949|-92.5524|||El Dorado|AR
+n358978422|Pleasant Grove Church|33.0949|-92.5524|baptist||El Dorado|AR||(870) 312-0955
 n358978452|Pleasant Hill Church|33.5343|-92.2482|||Banks|AR
-n358978510|Pleasant Ridge Church|33.5380|-92.8980|||Camden|AR
+n358978510|Pleasant Ridge Church|33.5380|-92.8980|pentecostal|2880 Fairview Rd SW|Camden|AR|71701|(870) 836-3266|http://www.ag.org/
 n358978547|Pleasant Valley Church|33.5565|-92.1926|||Banks|AR
 n358978825|Providence Church|33.7159|-92.5335|||Bearden|AR
 n358978828|Providence Church|33.8201|-92.9954|||Chidester|AR
@@ -117,7 +117,7 @@ n358979943|Saint Luke Church|33.3446|-92.9138|||El Dorado|AR
 n358980004|Saint Mary Church|33.6968|-92.8113|||Camden|AR
 n358980045|Saint Matthew Church|33.2587|-92.9266|||El Dorado|AR
 n358980109|Saint Paul Church|33.4698|-92.5757|||El Dorado|AR
-n358980113|Saint Paul Church|33.6768|-92.7791|||Camden|AR
+n358980113|Saint Paul Church|33.6768|-92.7791|||Camden|AR||(870) 574-0225
 n358980117|Saint Paul Church|33.6929|-92.0929|||Warren|AR
 n358980407|Sanctified Church|33.7365|-92.2129|||Warren|AR
 n358980798|Shiloh Church|33.1260|-92.9304|||El Dorado|AR
@@ -127,19 +127,19 @@ n358981033|Smith Chapel|33.0401|-92.2121|||Huttig|AR
 n358981040|Smith Church|33.7959|-92.2988|||Kingsland|AR
 n358981263|Springhill Freewill Baptist Church|33.4823|-92.2188|baptist||Hermitage|AR
 n358981364|Stony Point Church|33.8423|-92.4793|||Fordyce|AR
-n358981454|Sulphur Springs Church|33.4129|-92.9129|||Louann|AR
+n358981454|Sulphur Springs Church|33.4129|-92.9129|presbyterian|3086 Ouachita 2 Rd|Louann|AR|71751|(870) 574-1609
 n358981459|Sulphur Springs Church|33.7312|-92.3913|||Fordyce|AR
-n358981539|Sweet Canaan Church|33.3201|-92.8432|||El Dorado|AR
-n358981551|Sweet Home Church|33.3347|-92.7504|||Smackover|AR
+n358981539|Sweet Canaan Church|33.3201|-92.8432|baptist|4877 Mount Holly Hwy|El Dorado|AR|71762|(870) 725-3479|http://www.sweetcanaan.com
+n358981551|Sweet Home Church|33.3347|-92.7504|baptist|1323 Swilley Rd|Smackover|AR|71762|(870) 725-3229|http://www.sweethomebaptistchurch.org
 n358981628|Tates Bluff Church|33.7893|-92.9268|||Chidester|AR
 n358981697|Temperance Hill Church|33.8098|-92.5263|||Thornton|AR
-n358982003|Trinity Chapel|33.0351|-92.9465|||El Dorado|AR
+n358982003|Trinity Chapel|33.0351|-92.9465|pentecostal|11714 Haynesville Hwy|El Dorado|AR|71749|(870) 599-4225
 n358982147|Two Bayou Church|33.5449|-92.9624|||Camden|AR
-n358982153|Two Bayou Church|33.5554|-92.9643|||Camden|AR
+n358982153|Two Bayou Church|33.5554|-92.9643|churchofchrist|3366 Highway 278 W|Camden|AR|71701|(870) 836-2339
 n358982232|Union Church|33.3331|-92.9324|||El Dorado|AR
 n358982242|Union Church|33.5903|-92.3927|||Harrell|AR
 n358982257|Union Church|33.7918|-92.9038|||Chidester|AR
-n358982327|Union Grove Church|33.9034|-92.9693|||Sparkman|AR
+n358982327|Union Grove Church|33.9034|-92.9693||6721 Vaden Rd|Sparkman|AR|71923|(870) 353-6102
 n358982333|Union Grove Church|33.9876|-92.1185|||Rison|AR
 n358982358|Union Grove Church|33.4504|-92.3710|||Harrell|AR
 n358982381|Union Hill Church|33.2357|-92.9568|||El Dorado|AR
@@ -147,10 +147,10 @@ n358982388|Union Hill Church|33.9826|-92.1768|||Rison|AR
 n358982449|United Church|33.6290|-92.0635|||Warren|AR
 n358982594|Vaden Church|33.8715|-92.9285|||Sparkman|AR
 n358983006|Ward Chapel|33.1375|-92.2692|||Strong|AR
-n358983143|Wearied Rest Church|33.3596|-92.1992|||Hermitage|AR
-n358983425|White Oak Church|33.8034|-92.6324|||Bearden|AR
-n358983489|White Spring Church|33.7732|-92.6688|||Bearden|AR
-n358984166|Zion Church|33.8951|-92.4493|||Fordyce|AR
+n358983143|Wearied Rest Church|33.3596|-92.1992|baptist|683 Bradley 80 Rd|Hermitage|AR|71647|(870) 463-8532
+n358983425|White Oak Church|33.8034|-92.6324|pentecostal|662 Ouachita 92 Rd|Bearden|AR|71720|(870) 687-3285|https://ag.org/church
+n358983489|White Spring Church|33.7732|-92.6688|methodist|149 Ouachita Rd 271|Bearden|AR|71720|(870) 687-2274
+n358984166|Zion Church|33.8951|-92.4493|baptist|989 Highway 229|Fordyce|AR|71742|(870) 352-3335
 n358984192|Zion Hill Church|33.9290|-92.2197|||Rison|AR
 n358988288|Apostolic Gospel Church|33.2174|-92.6752|pentecostal||El Dorado|AR
 n358988297|Batts Chapel|33.0715|-92.2637|||Huttig|AR
@@ -159,104 +159,104 @@ n358988324|Beulah Springs Baptist Church|33.2351|-92.5104|baptist||El Dorado|AR
 n358988331|Bolding Methodist Church|33.0865|-92.2315|methodist||Huttig|AR
 n358988345|Calvary Church|33.0918|-92.5988|||El Dorado|AR
 n358988354|Cane Creek Church|33.0790|-92.4431|||Strong|AR
-n358988365|Christian Fellowship Church|33.1985|-92.6640|||El Dorado|AR
+n358988365|Christian Fellowship Church|33.1985|-92.6640||1214 S Washington Ave|El Dorado|AR|71730
 n358988371|Church of Christ|33.2262|-92.6485|churchofchrist||El Dorado|AR
-n358988374|Church of Christ|33.2057|-92.6396|churchofchrist||El Dorado|AR
+n358988374|Church of Christ|33.2057|-92.6396|churchofchrist|525 Plum St|El Dorado|AR|71730|(870) 863-6032
 n358988378|Church of God|33.2098|-92.6695|pentecostal||El Dorado|AR
 n358988380|Church of God in Christ|33.1829|-92.4282|pentecostal||El Dorado|AR
 n358988382|Church of God in Christ|33.1962|-92.6677|pentecostal||El Dorado|AR
-n358988385|Church of God in Christ|33.2085|-92.6499|pentecostal||El Dorado|AR
-n358988392|College Avenue Church of Christ|33.2304|-92.6738|churchofchrist||El Dorado|AR
+n358988385|Church of God in Christ|33.2085|-92.6499|pentecostal|1221 E Wesson St|El Dorado|AR|71730|(870) 863-5966
+n358988392|College Avenue Church of Christ|33.2304|-92.6738|churchofchrist|1817 N College Ave|El Dorado|AR|71730|(870) 862-1552|http://www.cacoc.org/
 n358988397|Douglas Chapel Baptist Church|33.2040|-92.6440|baptist||El Dorado|AR
-n358988403|East Faulkner Church of Christ|33.2149|-92.6538|churchofchrist||El Dorado|AR
-n358988409|East Main Baptist Church|33.2126|-92.6410|baptist||El Dorado|AR
+n358988403|East Faulkner Church of Christ|33.2149|-92.6538|churchofchrist|930 E Faulkner St|El Dorado|AR|71730||http://east-faulkner-church-of-christ.placestars.com
+n358988409|East Main Baptist Church|33.2126|-92.6410|baptist|1903 E Main St|El Dorado|AR|71730|(870) 862-4938|https://linktr.ee/eastmainbaptist
 n358988411|Eastside Baptist Church|33.2010|-92.6485|baptist||El Dorado|AR
-n358988425|El Dorado Missionary Baptist Church|33.2160|-92.6263|baptist||El Dorado|AR
-n358988430|Evergreen Baptist Church|33.1826|-92.6590|baptist||El Dorado|AR
-n358988433|Fairview Church of God in Christ|33.2026|-92.6546|pentecostal||El Dorado|AR
-n358988436|Faith Assembly of God Church|33.2007|-92.6404|pentecostal||El Dorado|AR
+n358988425|El Dorado Missionary Baptist Church|33.2160|-92.6263|baptist|3014 E Main St|El Dorado|AR|71730|(870) 863-4666|http://www.eldombc.org/
+n358988430|Evergreen Baptist Church|33.1826|-92.6590|baptist||El Dorado|AR||(870) 863-3855|http://www.evergreenbc.org
+n358988433|Fairview Church of God in Christ|33.2026|-92.6546|pentecostal|901 E and B St|El Dorado|AR|71730|(870) 866-0823
+n358988436|Faith Assembly of God Church|33.2007|-92.6404|pentecostal|122 E Main St|El Dorado|AR|71730|(870) 748-2578|http://www.ag.org
 n358988439|Faith Fellowship Missionary Baptist Church|33.2065|-92.6499|baptist||El Dorado|AR
-n358988441|Faith Tabernacle Church|33.2035|-92.6757|||El Dorado|AR
-n358988444|Felsenthal Baptist Church|33.0568|-92.1546|baptist||Huttig|AR
-n358988449|First Assembly of God Church|33.1987|-92.6596|pentecostal||El Dorado|AR
-n358988452|First Baptist Church|33.3648|-92.7265|baptist||Smackover|AR
+n358988441|Faith Tabernacle Church|33.2035|-92.6757||806 S Murphy Ave|El Dorado|AR|71730
+n358988444|Felsenthal Baptist Church|33.0568|-92.1546|baptist|2005 N 8th St|Huttig|AR|71747|(870) 943-2386|http://churches.sbc.net
+n358988449|First Assembly of God Church|33.1987|-92.6596|pentecostal|1217 Ross Ave|El Dorado|AR|71730|(870) 863-9498
+n358988452|First Baptist Church|33.3648|-92.7265|baptist|404 Martin Luther King Jr St|Smackover|AR|71762|(870) 725-3413|http://www.lifewaylink.com/templates/lif01aq/default.asp
 n358988454|First Baptist Church|33.3307|-92.5460|baptist||Calion|AR
-n358988456|First Baptist Church|33.1073|-92.3571|baptist||Strong|AR
-n358988459|First Baptist Church|33.0369|-92.1851|baptist||Huttig|AR
-n358988461|First Baptist Church|33.2122|-92.6651|baptist||El Dorado|AR
-n358988463|First Christian Church|33.2165|-92.6593|disciples||El Dorado|AR
-n358988466|First Church of God|33.2035|-92.6524|pentecostal||El Dorado|AR
+n358988456|First Baptist Church|33.1073|-92.3571|baptist|554 S Concord St|Strong|AR|71765|(870) 797-7652|http://www.firstdallas.org
+n358988459|First Baptist Church|33.0369|-92.1851|baptist|302 4th St|Huttig|AR|71747|(870) 943-2216|https://first-baptist-church-ar-195.hub.biz
+n358988461|First Baptist Church|33.2122|-92.6651|baptist|200 W Main St|El Dorado|AR|71730|(870) 863-7177|http://www.fbceldorado.org
+n358988463|First Christian Church|33.2165|-92.6593|disciples|420 N Madison Ave|El Dorado|AR|71730|(870) 863-9165|http://fcclife.me
+n358988466|First Church of God|33.2035|-92.6524|pentecostal||El Dorado|AR||(870) 862-2186|https://fcogeldorado.com/
 n358988473|First Mennonite Church|33.2210|-92.6757|mennonite||El Dorado|AR
 n358988483|First Presbyterian Church|33.2122|-92.6617|presbyterian|300 East Main Street|El Dorado|AR|71730|(870) 863-7144|https://fpceldoradoar.wordpress.com/
-n358988486|First Saint James Baptist Church|33.2062|-92.6524|baptist||El Dorado|AR
-n358988488|First United Methodist Church|33.2107|-92.6615|methodist||El Dorado|AR
-n358988490|First United Pentecostal Church|33.2046|-92.6763|pentecostal||El Dorado|AR
+n358988486|First Saint James Baptist Church|33.2062|-92.6524|baptist|523 Hawthorne Ave|El Dorado|AR|71730|(870) 862-6271|https://www.instagram.com/firstsaintjames_mbc
+n358988488|First United Methodist Church|33.2107|-92.6615|methodist|201 S Hill Ave|El Dorado|AR|71730|(870) 862-2570|http://www.eldoradofirstchurch.com/
+n358988490|First United Pentecostal Church|33.2046|-92.6763|pentecostal|808 S Murphy Ave|El Dorado|AR|71730|(870) 862-5949
 n358988493|Forest Grove Baptist Church|33.1907|-92.6507|baptist||El Dorado|AR
 n358988515|Freehope Church|33.0396|-92.3910|||Strong|AR
-n358988543|Gethsemane Missionary Baptist Church|33.1993|-92.7007|baptist||El Dorado|AR
+n358988543|Gethsemane Missionary Baptist Church|33.1993|-92.7007|baptist|2600 Parnell Rd|El Dorado|AR|71730|(870) 312-2817|https://www.paypal.com/donate/
 n358988547|Good Hope Primitive Baptist Church|33.0124|-92.3445|baptist||Strong|AR
 n358988550|Good Samaritan Church|33.2037|-92.6743|||El Dorado|AR
 n358988554|Grace Bible Church|33.2235|-92.6479|nondenom||El Dorado|AR
 n358988557|Grace Missionary Baptist Church|33.2115|-92.6549|baptist||El Dorado|AR
-n358988566|Greater Paradise Missionary Baptist Church|33.2040|-92.6707|baptist||El Dorado|AR
-n358988573|Green Grove Chapel|33.2233|-92.3935|||El Dorado|AR
+n358988566|Greater Paradise Missionary Baptist Church|33.2040|-92.6707|baptist|729 Marsh Ave|El Dorado|AR|71730|(870) 863-6194|https://greater-paradise-baptist-church.hub.biz/
+n358988573|Green Grove Chapel|33.2233|-92.3935||2088 Philadelphia Rd|El Dorado|AR|71730|(870) 962-3730
 n358988575|Green Grove Church|33.2176|-92.3921|||El Dorado|AR
-n358988577|Harmony Baptist Church|33.1621|-92.6290|baptist||El Dorado|AR
+n358988577|Harmony Baptist Church|33.1621|-92.6290|baptist|4268 Junction City Hwy|El Dorado|AR|71730|(870) 862-7719
 n358988582|Hickory Grove Chapel|33.2437|-92.7015|||El Dorado|AR
-n358988587|Hillsboro Street Church of Christ|33.2079|-92.6799|churchofchrist||El Dorado|AR
-n358988604|Immanuel Baptist Church|33.2049|-92.6652|baptist||El Dorado|AR
-n358988623|Knowles Baptist Church|33.1312|-92.4243|baptist||Strong|AR
+n358988587|Hillsboro Street Church of Christ|33.2079|-92.6799|churchofchrist|1322 W Hillsboro St|El Dorado|AR|71730|(870) 863-4714|http://www.hillsborococ.org
+n358988604|Immanuel Baptist Church|33.2049|-92.6652|baptist|701 S West Ave|El Dorado|AR|71730|(870) 862-4264|http://www.ibceldorado.org
+n358988623|Knowles Baptist Church|33.1312|-92.4243|baptist|1322 Old Strong Hwy|Strong|AR|71765|(870) 797-2575
 n358988625|Lapile Methodist Church|33.0957|-92.2665|methodist||Strong|AR
-n358988629|Lawson Baptist Church|33.1981|-92.4825|baptist||El Dorado|AR
-n358988633|Lee Chapel African Methodist Episcopal Church|33.2032|-92.6515|methodist||El Dorado|AR
+n358988629|Lawson Baptist Church|33.1981|-92.4825|baptist|2231 Lawson Rd|El Dorado|AR|71730|(870) 962-3558|http://www.lawsonbaptistchurch.org/
+n358988633|Lee Chapel African Methodist Episcopal Church|33.2032|-92.6515|methodist|1115 E Cook St|El Dorado|AR|71730|(870) 639-8130
 n358988638|Liberty Baptist Church|33.1671|-92.4876|baptist||El Dorado|AR
 n358988640|Lighthouse Church|33.1762|-92.6918|||El Dorado|AR
-n358988649|Lisbon United Methodist Church|33.2718|-92.8279|methodist||El Dorado|AR
+n358988649|Lisbon United Methodist Church|33.2718|-92.8279|methodist||El Dorado|AR|71730|(870) 864-0938|http://www.umc.org
 n358988653|Marrable Hill Baptist Church|33.1968|-92.6365|baptist||El Dorado|AR
-n358988656|Marrable Hill Chapel|33.2007|-92.6365|||El Dorado|AR
-n358988671|Morning Star Baptist Church|33.2371|-92.6749|baptist||El Dorado|AR
-n358988679|Mount Calvary Baptist Church|33.1935|-92.6679|baptist||El Dorado|AR
-n358988691|Mount Union Church|33.1110|-92.6329|||El Dorado|AR
-n358988702|Mount Zion Church|33.1965|-92.4251|||El Dorado|AR
-n358988708|Murmill Baptist Church|33.1926|-92.6374|baptist||El Dorado|AR
-n358988719|New Bethel Baptist Church|33.2032|-92.6571|baptist||El Dorado|AR
-n358988723|New London Baptist Church|33.1876|-92.3371|baptist||Strong|AR
+n358988656|Marrable Hill Chapel|33.2007|-92.6365||110 Chapel Ave|El Dorado|AR|71730|(870) 863-5189|http://www.marrablehillchapel.com/
+n358988671|Morning Star Baptist Church|33.2371|-92.6749|baptist|2506 N College Ave|El Dorado|AR|71730|(870) 862-6721|http://morningstardifference.yolasite.com
+n358988679|Mount Calvary Baptist Church|33.1935|-92.6679|baptist|1807 S West Ave|El Dorado|AR|71730|(870) 639-1736|http://www.churchangel.com/church/Mount-Calvary-Baptist-Church-11449.htm
+n358988691|Mount Union Church|33.1110|-92.6329|baptist|653 Mt Union Rd|El Dorado|AR|71730|(870) 862-0085|https://www.churchangel.com/directory/listing/mount-union-baptist-church-1
+n358988702|Mount Zion Church|33.1965|-92.4251|baptist|1966 Mt Zion Rd|El Dorado|AR|71730|(870) 962-3557
+n358988708|Murmill Baptist Church|33.1926|-92.6374|baptist|203 Beacon Hill Dr|El Dorado|AR|71730|(870) 863-3282
+n358988719|New Bethel Baptist Church|33.2032|-92.6571|baptist|800 S Smith Ave|El Dorado|AR|71730|(870) 862-4493|https://www.chamberofcommerce.com/.../713380-new-bethel-baptist-church
+n358988723|New London Baptist Church|33.1876|-92.3371|baptist|1436 Winchester Rd|Strong|AR|71765|(870) 797-2258
 n358988752|Old Path Assembly Church|33.2060|-92.6674|||El Dorado|AR
-n358988757|Olive Branch Baptist Church|33.2321|-92.6468|baptist||El Dorado|AR
-n358988762|Parkers Chapel United Methodist Church|33.1729|-92.7215|methodist||El Dorado|AR
-n358988769|Parkview Baptist Church|33.2260|-92.6735|baptist||El Dorado|AR
+n358988757|Olive Branch Baptist Church|33.2321|-92.6468|baptist|1548 N Roselawn Ave|El Dorado|AR|71730|(870) 863-5000|http://www.NOBBC.org/
+n358988762|Parkers Chapel United Methodist Church|33.1729|-92.7215|methodist||El Dorado|AR|71730|(870) 862-7207|http://www.pcfbc.org
+n358988769|Parkview Baptist Church|33.2260|-92.6735|baptist|608 W 8th St|El Dorado|AR|71730|(870) 863-3336|http://www.parkvieweldorado.org
 n358988776|Pentecostal Fellowship Church|33.2299|-92.6496|pentecostal||El Dorado|AR
 n358988789|Philadelphia Baptist Church|33.2318|-92.4379|baptist||El Dorado|AR
 n358988804|Pine Grove Church|33.0829|-92.3929|||Strong|AR
 n358988835|Pleasant Grove Methodist Church|33.1167|-92.4465|methodist||Strong|AR
-n358988843|Pleasant Hill Church|33.0276|-92.4440|||El Dorado|AR
-n358988845|Power House Pentecostal Church|33.2268|-92.6496|pentecostal||El Dorado|AR
+n358988843|Pleasant Hill Church|33.0276|-92.4440||4938 Aurelle Rd|El Dorado|AR|71765|(870) 797-2231|http://pleasant-hill-church-aurelle-usa.placestars.com
+n358988845|Power House Pentecostal Church|33.2268|-92.6496|pentecostal|1400 N Gray Ave|El Dorado|AR|71730
 n358988850|Community of Christ|33.2165|-92.6524|||El Dorado|AR
-n358988852|Rhodes Chapel United Methodist Church|33.2080|-92.4705|methodist||El Dorado|AR
+n358988852|Rhodes Chapel United Methodist Church|33.2080|-92.4705|methodist|627 Rhodes Chapel Rd|El Dorado|AR|71730
 n358988867|Saint Andrews Cumberland Presbyterian Church|33.2291|-92.6739|presbyterian||El Dorado|AR
-n358988874|Saint James Baptist Church|33.2054|-92.6479|baptist||El Dorado|AR
-n358988884|Saint John Missionary Baptist Church|33.2046|-92.6524|baptist||El Dorado|AR
+n358988874|Saint James Baptist Church|33.2054|-92.6479|baptist|608 S M.L.K. Jr Blvd|El Dorado|AR|71730|(870) 862-6271|http://www.churchfinder.com/churches/ar/el-dorado/saint-james-baptist-church
+n358988884|Saint John Missionary Baptist Church|33.2046|-92.6524|baptist|1018 Wilson St|El Dorado|AR|71730|(870) 863-5151
 n358988887|Saint Luke Spiritual Church|33.1968|-92.6518|||El Dorado|AR
 n358988889|Saint Mark Church|33.1001|-92.6638|||El Dorado|AR
-n358988894|Saint Marys Episcopal Church|33.2168|-92.6588|episcopal||El Dorado|AR
-n358988899|Saint Paul United Methodist Church|33.2262|-92.6746|methodist||El Dorado|AR
+n358988894|Saint Marys Episcopal Church|33.2168|-92.6588|episcopal|512 Champagnolle Rd|El Dorado|AR|71730|(870) 863-7064|http://stmaryseldorado.org/
+n358988899|Saint Paul United Methodist Church|33.2262|-92.6746|methodist|700 W 8th St|El Dorado|AR|71730|(870) 862-4242|https://spgmc.org/
 n358988901|Salvation Army Citadel|33.2079|-92.6640|salvation||El Dorado|AR
 n358988904|Second Baptist Church|33.2160|-92.6760|baptist||El Dorado|AR
-n358988906|Shady Grave Church|33.2243|-92.6510|||El Dorado|AR
+n358988906|Shady Grave Church|33.2243|-92.6510|baptist|1207 N Highland Ave|El Dorado|AR|71730|(870) 862-4717|http://www.sgbc.net
 n358988916|Smackover First United Methodist Church|33.3670|-92.7308|methodist||Smackover|AR
-n358988947|Southside Baptist Church|33.2018|-92.6632|baptist||El Dorado|AR
-n358988952|Starlight Baptist Church|33.1965|-92.6518|baptist||El Dorado|AR
-n358988964|Sunlight Church of God in Christ|33.2054|-92.6402|pentecostal||El Dorado|AR
-n358988975|Temple Baptist Church|33.1921|-92.6104|baptist||El Dorado|AR
+n358988947|Southside Baptist Church|33.2018|-92.6632|baptist|901 S Washington Ave|El Dorado|AR|71730|(870) 863-5824|http://southside-baptist-church-el-dorado-usa.placestars.com
+n358988952|Starlight Baptist Church|33.1965|-92.6518|baptist|1406 Detroit St|El Dorado|AR|71730|(870) 862-6563
+n358988964|Sunlight Church of God in Christ|33.2054|-92.6402|pentecostal|525 Plum St|El Dorado|AR|71730|(870) 863-6032
+n358988975|Temple Baptist Church|33.1921|-92.6104|baptist|185 Nick Springs Rd|El Dorado|AR|71730|(870) 918-2385|http://templebaptistchurch.com
 n358988978|The Fellowship of Jesus Christ Church|33.1974|-92.6563|||El Dorado|AR
-n358988979|Trinity Baptist Church|33.2290|-92.6488|baptist||El Dorado|AR
+n358988979|Trinity Baptist Church|33.2290|-92.6488|baptist||El Dorado|AR|71730|(870) 863-4140
 n358988982|Triumph Church|33.2201|-92.6693|||El Dorado|AR
 n358988998|Union Heights Church of Christ|33.2440|-92.6615|churchofchrist||El Dorado|AR
-n358989017|Union Mission Baptist Church|33.2065|-92.6440|baptist||El Dorado|AR
+n358989017|Union Mission Baptist Church|33.2065|-92.6440|baptist|1621 E Hillsboro St|El Dorado|AR|71730|(870) 862-1360
 n358989039|Victory Baptist Church|33.1993|-92.6818|baptist||El Dorado|AR
-n358989057|Wesson Baptist Church|33.1149|-92.7632|baptist||El Dorado|AR
+n358989057|Wesson Baptist Church|33.1149|-92.7632|baptist|118 Pleasant Hill Rd|El Dorado|AR|71749|(870) 863-7465
 n358989066|Westminster Presbyterian Church|33.2092|-92.6739|presbyterian||El Dorado|AR
-n358989068|Westside Assembly of God Church|33.2387|-92.6785|pentecostal||El Dorado|AR
+n358989068|Westside Assembly of God Church|33.2387|-92.6785|pentecostal|1131 W 19th St|El Dorado|AR|71730|(870) 639-3934
 n358990090|Moro Bay First Methodist Episcopal Church|33.3057|-92.3479|methodist||El Dorado|AR
 n358990092|Wagnon Methodist Church|33.6659|-92.2904|methodist||Banks|AR
 n358990097|Good Hope Methodist Church|33.6354|-92.1718|methodist||Warren|AR
@@ -277,136 +277,360 @@ n358990261|Marsden Baptist Church|33.3276|-92.2232|baptist||Hermitage|AR
 n358990264|Marsden Methodist Church|33.3279|-92.2238|methodist||Hermitage|AR
 n358990836|Fredonia Methodist Church|33.1792|-92.9021|methodist||El Dorado|AR
 n358990854|Friendship Primitive Baptist Church|33.1935|-92.6813|baptist||El Dorado|AR
-n358990905|New Hope Church|33.0653|-92.9268|||El Dorado|AR
+n358990905|New Hope Church|33.0653|-92.9268|baptist|825 Salem Rd|El Dorado|AR|71749|(870) 862-4314
 n358991815|Antioch Church|33.4696|-92.4718|||Hampton|AR
 n358991825|Happy Home Church|33.4879|-92.4710|||Hampton|AR
-n358991827|Mount Carmel Church|33.4523|-92.4446|||Harrell|AR
+n358991827|Mount Carmel Church|33.4523|-92.4446||1487 Ar 172 Hwy|Harrell|AR|71744|(870) 798-2784
 n358991837|Trinity Chapel|33.4809|-92.4713|||Hampton|AR
 n358991978|Jersey Methodist Church|33.4271|-92.3118|methodist||Harrell|AR
-n358994490|New Hope Baptist Church|33.8954|-92.7971|baptist||Sparkman|AR
+n358994490|New Hope Baptist Church|33.8954|-92.7971|baptist|1621 Highway 128|Sparkman|AR|71763||https://www.nhbc.life
 n358994492|Princeton Methodist Church|33.9829|-92.6243|methodist||Carthage|AR
 n358997057|Buena Vista United Methodist Church|33.4882|-92.9513|methodist||Camden|AR
 n358997064|Church of God|33.7804|-92.8868|pentecostal||Camden|AR
-n358997073|Cross Roads Baptist Church|33.4190|-92.7157|baptist||Smackover|AR
-n358997075|Cullendale Baptist Church|33.5443|-92.8313|baptist||Camden|AR
-n358997077|Elliott Baptist Church|33.4607|-92.8302|baptist||Louann|AR
-n358997094|Fairview United Methodist Church|33.5373|-92.8374|methodist||Camden|AR
-n358997111|Hillside Baptist Church|33.5812|-92.8546|baptist||Camden|AR
+n358997073|Cross Roads Baptist Church|33.4190|-92.7157|baptist|146 Ouachita Rd 68|Smackover|AR|71751|(870) 718-6541|https://tithe.ly/give
+n358997075|Cullendale Baptist Church|33.5443|-92.8313|baptist|277 North St|Camden|AR|71701|(870) 231-5441|http://www.cullendalefbc.org
+n358997077|Elliott Baptist Church|33.4607|-92.8302|baptist|4189 Highway 376 S|Louann|AR|71701|(870) 231-6411|http://elliottchurch.org
+n358997094|Fairview United Methodist Church|33.5373|-92.8374|methodist|2603 Mt Holly Rd SW|Camden|AR|71701|(870) 231-4383|http://www.umc.org
+n358997111|Hillside Baptist Church|33.5812|-92.8546|baptist|332 Columbia Ave|Camden|AR|71701|(870) 836-6161
 n358997119|Lakeside United Methodist Church|33.5784|-92.7392|methodist||East Camden|AR
-n358997122|Louann Baptist Church|33.3919|-92.7936|baptist||Louann|AR
-n358997137|Second Baptist Church|33.5782|-92.8516|baptist||Camden|AR
+n358997122|Louann Baptist Church|33.3919|-92.7936|baptist|104 Pine St|Louann|AR|71751|(870) 689-3697
+n358997137|Second Baptist Church|33.5782|-92.8516|baptist|537 Cash Rd SW|Camden|AR|71701|(870) 836-7190|http://www.unityofmtpleasant.org
 n358997148|White City Baptist Church|33.5509|-92.8299|baptist||Camden|AR
-n359000732|Bethel African Methodist Episcopal Church|33.5926|-92.8313|methodist||Camden|AR
+n359000732|Bethel African Methodist Episcopal Church|33.5926|-92.8313|methodist||Camden|AR|71701|(870) 836-5042|https://bethel-ame-church-ar-6.hub.biz/
 n359000738|Calvary Assembly of God Church|33.5893|-92.8307|pentecostal||Camden|AR
-n359000742|Church of Christ|33.5968|-92.8568|churchofchrist||Camden|AR
+n359000742|Church of Christ|33.5968|-92.8568|churchofchrist|1425 Maul Rd|Camden|AR|71701|(870) 836-5038|http://www.maulroad.org/
 n359000746|Church of Christ|33.5898|-92.8302|churchofchrist||Camden|AR
-n359000752|Church of Christ|33.5846|-92.8485|churchofchrist||Camden|AR
-n359000756|Church of God in Christ|33.5729|-92.8268|pentecostal||Camden|AR
-n359000760|Church of God in Christ|33.5929|-92.8379|pentecostal||Camden|AR
-n359000769|Cullendale Church of Christ|33.5354|-92.8382|churchofchrist||Camden|AR
-n359000774|First Assembly of God Church|33.5965|-92.8532|pentecostal||Camden|AR
-n359000786|First Presbyterian Church|33.5859|-92.8338|presbyterian||Camden|AR
-n359000791|Greater Saint Paul Baptist Church|33.5698|-92.8279|baptist||Camden|AR
+n359000752|Church of Christ|33.5846|-92.8485|churchofchrist|2850 Highway 7 S|Camden|AR|71701|(870) 836-5369|http://www.camdenarchurch.org
+n359000756|Church of God in Christ|33.5729|-92.8268|pentecostal|885 Lincoln Dr|Camden|AR|71701|(870) 243-4007
+n359000760|Church of God in Christ|33.5929|-92.8379|pentecostal|310 Pearl St NW|Camden|AR|71701|(870) 837-2852|http://www.churchofgod.cc
+n359000769|Cullendale Church of Christ|33.5354|-92.8382|churchofchrist|2707 Mt Holly Rd SW|Camden|AR|71701||http://cullendalecoc.org/
+n359000774|First Assembly of God Church|33.5965|-92.8532|pentecostal|1275 Maul Rd|Camden|AR|71701|(870) 836-2589|http://www.cfapeople.com/
+n359000786|First Presbyterian Church|33.5859|-92.8338|presbyterian|313 Greening NW|Camden|AR|71701|(870) 836-2177
+n359000791|Greater Saint Paul Baptist Church|33.5698|-92.8279|baptist|896 S Adams Ave|Camden|AR|71701|(870) 836-5272|http://www.gspofcamden.com/
 n359000794|Immanuel Baptist Church|33.5390|-92.8366|baptist||Camden|AR
-n359000799|Mount Hebron Missionary Baptist Church|33.5390|-92.8216|baptist||Camden|AR
+n359000799|Mount Hebron Missionary Baptist Church|33.5390|-92.8216|baptist|2417 Smackover Rd SE|Camden|AR|71701|(870) 231-4606|https://mt-hebron-missionary-baptist-church-ar.hub.biz
 n359000805|New Calvary Church of God in Christ|33.5801|-92.8324|pentecostal||Camden|AR
 n359000818|Saint Mark United Methodist Church|33.5932|-92.8554|methodist||Camden|AR
 n359000827|Temple Baptist Church|33.5382|-92.8252|baptist||Camden|AR
-n359000830|Temple Christian Methodist Episcopal Church|33.5907|-92.8321|methodist||Camden|AR
+n359000830|Temple Christian Methodist Episcopal Church|33.5907|-92.8321|methodist|414 N Adams Ave|Camden|AR|71701|(870) 836-4955
 n359011439|Antioch Church|33.2982|-92.0412|||Crossett|AR
 n359011502|Bell Chapel United Methodist Church|33.6323|-92.9721|methodist||Chidester|AR
 n359011523|Bethel Methodist Church|33.2593|-92.9552|methodist||El Dorado|AR
 n359011525|Bethel Primitive Baptist Church|33.2941|-92.6068|baptist||El Dorado|AR
-n359011543|Bethesda Cumberland Church|33.4930|-92.8647|||Camden|AR
+n359011543|Bethesda Cumberland Church|33.4930|-92.8647|presbyterian|395 Ouachita Rd 47|Camden|AR|71701|(870) 231-6226
 n359011656|Calvary Presbyterian Church|33.3701|-92.0168|presbyterian||Fountain Hill|AR
 n359011858|Crossroads Baptist Church|33.3326|-92.1432|baptist||Hermitage|AR
 n359011924|Ebenezer Baptist Church|33.2546|-92.7238|baptist||El Dorado|AR
 n359011925|Ebenezer Methodist Church|33.2735|-92.5345|methodist||El Dorado|AR
-n359011928|Ebenezer Baptist Church|33.5948|-92.1515|baptist||Warren|AR
+n359011928|Ebenezer Baptist Church|33.5948|-92.1515|baptist|113 Bradley 7 Rd S|Warren|AR|71671|(870) 226-3425
 n359011931|Ebenezer Presbyterian Church|33.1616|-92.2796|presbyterian||Strong|AR
 n359011983|Farmville Missionary Baptist Church|33.5187|-92.1893|baptist||Hermitage|AR
-n359011988|Faustina Church|33.4215|-92.3924|||Harrell|AR
+n359011988|Faustina Church|33.4215|-92.3924|baptist|8011 Calhoun 35|Harrell|AR|71744|(870) 798-2030
 n359011996|First Union Baptist Church|33.6176|-92.9216|baptist||Camden|AR
 n359012088|Good Hope Baptist Church|33.4557|-92.9360|baptist||Camden|AR
-n359012099|Grace Baptist Church|33.5579|-92.8541|baptist||Camden|AR
+n359012099|Grace Baptist Church|33.5579|-92.8541|baptist|1505 California Ave SW|Camden|AR|71701|(870) 836-5382|http://www.gracebaptistcamden.org/
 n359012147|Hampton Chapel African Methodist Episcopal Church|33.2951|-92.0621|methodist||Crossett|AR
 n359012169|Harmony Baptist Church|33.7029|-92.1621|baptist||Warren|AR
 n359012173|Harmony Baptist Church|33.7307|-92.5499|baptist||Bearden|AR
 n359012177|Harper Springs Church|33.0398|-92.2199|||Huttig|AR
 n359012214|Hickory Springs Presbyterian Church|33.4937|-92.1175|presbyterian||Hermitage|AR
-n359012239|Hopewell Baptist Church|33.1449|-92.8620|baptist||El Dorado|AR
+n359012239|Hopewell Baptist Church|33.1449|-92.8620|baptist|3027 Hopewell Rd|El Dorado|AR|71730|(870) 881-8525|http://hopewellbaptistchurch.com
 n359012241|Hopewell Baptist Church|33.6904|-92.1751|baptist||Warren|AR
 n359012347|Jolleys Chapel|33.0565|-92.9088|||El Dorado|AR
 n359012450|Macedonia Church|33.0310|-92.8318|||Junction City|AR
 n359012542|Mount Gillard Baptist Church|33.8370|-92.5499|baptist||Thornton|AR
-n359012565|Mount Olive Missionary Baptist Church|33.5409|-92.9082|baptist||Camden|AR
-n359012631|Mount Zion Baptist Church|33.6904|-92.1013|baptist||Warren|AR
+n359012565|Mount Olive Missionary Baptist Church|33.5409|-92.9082|baptist|136 Highway 376 N|Camden|AR|71701|(870) 836-7513|http://www.mtolivemissionarybaptistchurch.org/
+n359012631|Mount Zion Baptist Church|33.6904|-92.1013|baptist|1078 Bradley 18 Rd E|Warren|AR|71671
 n359012702|New Bethel African Methodist Episocpal Church|33.4918|-92.9643|methodist||Camden|AR
 n359012770|Union Chapel|33.1593|-92.3729|||Strong|AR
 n359012862|Olive Branch United Methodist Church|33.0385|-92.5976|methodist||El Dorado|AR
 n359012886|Palestine Methodist Church|33.3476|-92.0174|methodist||Fountain Hill|AR
 n359013009|Pleasant Grove Methodist Church|33.1160|-92.8193|methodist||El Dorado|AR
 n359013013|Pleasant Grove Baptist Church|33.5207|-92.1882|baptist||Hermitage|AR
-n359013015|Pleasant Grove Baptist Church|33.5857|-92.6977|baptist||East Camden|AR
+n359013015|Pleasant Grove Baptist Church|33.5857|-92.6977|baptist||East Camden|AR|71701|(870) 574-1062
 n359013347|Saint James Baptist Church|33.5801|-92.8802|baptist||Camden|AR
 n359013420|Saint Pauls Church|33.2301|-92.5490|||El Dorado|AR
 n359013437|Salem Baptist Church|33.0999|-92.9379|baptist||El Dorado|AR
-n359013453|Saline Baptist Church|33.5040|-92.0499|baptist||Warren|AR
+n359013453|Saline Baptist Church|33.5040|-92.0499|baptist|807 AR-8|Warren|AR|71647|(870) 463-8706|http://hermitagesalinebaptist.com/
 n359013460|Sardis Methodist Church|33.8948|-92.7699|methodist||Sparkman|AR
-n359013468|Scotland Presbyterian Church|33.0521|-92.7493|presbyterian||Junction City|AR
-n359013498|Shady Grove Baptist Church|33.6401|-92.7604|baptist||East Camden|AR
+n359013468|Scotland Presbyterian Church|33.0521|-92.7493|presbyterian|2046 Wesson Rd|Junction City|AR|71749|(870) 924-4040
+n359013498|Shady Grove Baptist Church|33.6401|-92.7604|baptist|3096 US-79|East Camden|AR|71701|(870) 574-0719|http://www.shadygrovebaptistchurch.net
 n359013508|Shady Grove Baptist Church|33.9968|-92.8588|baptist||Sparkman|AR
-n359013596|Silver Hill United Methodist Church|33.3588|-92.8754|methodist||Louann|AR
+n359013596|Silver Hill United Methodist Church|33.3588|-92.8754|methodist|2038 Silver Hill Loop|Louann|AR|71758|(870) 554-2337|http://www.umc.org
 n359013638|Smyrna Primitive Baptist Church|33.1137|-92.6363|baptist||El Dorado|AR
 n359013647|Souls Chapel Church of Christ|33.1446|-92.5882|churchofchrist||El Dorado|AR
 n359013715|Sweet Home Baptist Church|33.5026|-92.9349|baptist||Camden|AR
 n359013726|Sycamore Grove Church of Christ|33.2956|-92.6332|churchofchrist||Norphlet|AR
-n359013729|Sylvan Hills Baptist Church|33.4979|-92.8391|baptist||Camden|AR
-n359013752|Three Creeks Baptist Church|33.0821|-92.8668|baptist||El Dorado|AR
-n359013759|Timothy United Methodist Church|33.5526|-92.8627|methodist||Camden|AR
+n359013729|Sylvan Hills Baptist Church|33.4979|-92.8391|baptist|3584 AR-376|Camden|AR|71701|(870) 231-5013|https://sylvan-hills-baptist-church.hub.biz/
+n359013752|Three Creeks Baptist Church|33.0821|-92.8668|baptist|8772 Haynesville Hwy Unit 71749|El Dorado|AR|71749|(870) 863-9424
+n359013759|Timothy United Methodist Church|33.5526|-92.8627|methodist|1800 California Ave SW|Camden|AR|71701|(870) 836-8301
 n359013791|Trinity Baptist Church|33.5459|-92.8652|baptist||Camden|AR
 n359013856|Union Ark Church|33.0257|-92.9605|||El Dorado|AR
-n359013864|Union Baptist Chucch|33.2369|-92.5307|baptist||El Dorado|AR
+n359013864|Union Baptist Chucch|33.2369|-92.5307|baptist|144 Crain City Rd|El Dorado|AR|71730|(870) 862-2668|http://www.ubceldorado.org/
 n359013877|Union Hill Baptist Church|33.3908|-92.1307|baptist||Hermitage|AR
-n359013926|Velie Church of God in Christ|33.6746|-92.8060|pentecostal||Camden|AR
-n359014038|Westside United Methodist Church|33.5957|-92.8796|methodist||Camden|AR
+n359013926|Velie Church of God in Christ|33.6746|-92.8060|pentecostal|1415 Highway 7 N|Camden|AR|71701|(870) 574-1214|http://www.churchofgod.cc
+n359014038|Westside United Methodist Church|33.5957|-92.8796|methodist|2211 Maul Rd|Camden|AR|71701|(870) 836-3901
 n359014055|Wheeler Springs Methodist Episcopal Church|33.6993|-92.1290|methodist||Warren|AR
 n359014076|Willoughby Baptist Church|33.6262|-92.1104|baptist||Warren|AR
-n359014136|Zion Watch Baptist Church|33.2204|-92.5982|baptist||El Dorado|AR
+n359014136|Zion Watch Baptist Church|33.2204|-92.5982|baptist|103 Shoute Division|El Dorado|AR|71730|(870) 862-0228|https://livestream.com/accounts/6625879
 n359020653|Church Number 10|33.6315|-92.3854|||Banks|AR
-w1004794312|Shady Grove Baptist Church|33.2249|-92.9571|baptist||El Dorado|AR
+o100136246849786|Macedonia Baptist Church|33.7397|-92.0010|baptist|768 US Highway 63 N|Warren|AR|71671
+o100848731983437|Oasis Church Camden|33.5388|-92.8368|baptist|2409 Mt Holly Rd SW|Camden|AR|71701|(870) 231-6494|https://oasischurchcamden.churchcenter.com/giving
+o102396890617397|2nd Ave Missionary Baptist Church|33.1093|-92.3587|baptist|247 W 2nd Ave|Strong|AR|71765
+o103905798488273|Believers Church|33.5551|-92.8525||1600 Cash Rd SW|Camden|AR|71701|(870) 836-5343|http://www.camdenbelieverschurch.com/
+o107129758739912|Freewill Missionary Baptist Church|33.2144|-92.6490|baptist|1320 E Faulkner St|El Dorado|AR|71730|(870) 863-8945|http://ffwb.com
+o109516056925403|First Pentecostal Church|33.8139|-92.4172|pentecostal|414 N Pine St|Fordyce|AR|71742|(870) 352-5313
+o110240881109133|Pentecostals of El Dorado|33.2049|-92.7012|pentecostal|2400 James Blvd|El Dorado|AR|71730|(870) 862-7633|http://pentecostalsofeldorado.com/
+o11047882597679|Thrive Church|33.5726|-92.8361||746 California Ave SW|Camden|AR|71701|(870) 454-4820|http://www.thrivechurch.tv/
+o110586167614537|Mt Tabor Baptist Church|33.8180|-92.4048|baptist|Hayes St|Fordyce|AR|71742|(870) 352-5286
+o110641464267010|Victory Church|33.5742|-92.8528||1283 US-278 Business|Camden|AR|71701|(870) 836-4440|http://www.thevictorychurch.com/
+o114669586381454|Hermitage Baptist Church|33.4498|-92.1706|baptist|405 E Grand Ave|Hermitage|AR|71647|(870) 463-8667|http://hermitagebaptistchurch.wordpress.com
+o116024834733771|Cullendale First Baptist Church|33.5467|-92.8528|baptist|1850 Cash Rd SW|Camden|AR|71701|(870) 231-5441|https://www.tiktok.com/@cullendalefbc
+o117713906460070|Seventh Day Adventist Church|33.1883|-92.6127|adventist|165 Dusty Rd|El Dorado|AR|71730|(870) 862-7631|https://eldoradoar.adventistchurch.org
+o117922458394516|Grace Christian Center Parsonage|33.1542|-92.5477||431 Union Road 157|El Dorado|AR|71730|(870) 862-7024
+o118939428266800|First Baptist Church|33.9218|-92.2181|baptist|1420 Tyson Rd|Rison|AR|71665|(870) 325-6680|http://www.abc-usa.org
+o119533510318962|First Baptist Church|33.5349|-92.4571|baptist|330 S 8th St|Hampton|AR|71744|(870) 798-3124|http://www.fbchampton.com
+o121675768828254|Koinonia of Grace Church|33.5890|-92.8310||329 N Adams Ave|Camden|AR|71701|(870) 390-0402|https://www.yellowpagesgoesgreen.org/Camden-AR/Churches
+o122216265270312|St Luke's Catholic Church|33.6176|-92.0729|catholic|508 W Pine St|Warren|AR|71671|(870) 226-5284
+o122579314103130|Bearden Missionary Baptist Church|33.7282|-92.6098|baptist|190 N Olive|Bearden|AR|71720
+o122593618691539|Ebenezer Baptist Church|33.1483|-92.3529|baptist|600 Ebenezer Rd|Strong|AR|71765|(870) 797-2003|http://ebclancaster.org
+o124077206555708|Harmony Grove United Methodist Church|33.6529|-92.7816|methodist|446 Ouachita 43|Camden|AR|71701|(870) 574-1245|http://umc.org
+o12868620682182|New Haven Missionary Baptist Church|33.5763|-92.8328|baptist|336 Stewart SW|Camden|AR|71701|(870) 836-6158
+o128939153209487|Kingsland United Methodist Church|33.8608|-92.2956|methodist|140 3rd St|Kingsland|AR|71652
+o13016021180935|First Baptist Church- Huttig|33.0453|-92.1867|baptist|200 12th St|Huttig|AR|71747|(870) 943-2431|http://www.abc-usa.org
+o130677787864488|First Apostolic Church of Jesus Christ-Smackover, AR|33.3560|-92.7215|pentecostal|1407 Pershing Hwy|Smackover|AR|71762
+o131345494526080|Macedonia Baptist Church|33.5669|-92.8165|baptist|1030 Gibson Ave|Camden|AR|71701|(870) 836-3674|http://macedoniamissionarybaptistchurch2011.yolasite.com/
+o131595441948962|Moro Bay Baptist Church|33.3058|-92.3479|baptist|133 Baptist Church Rd|Jersey|AR|71651
+o131739288590846|Temple Church of God in Christ|33.5928|-92.8308|pentecostal|310 Pearl St NE|Camden|AR|71701|(870) 837-2852
+o132731491917460|Rison United Methodist Church|33.9516|-92.1895|methodist|800 Main St|Rison|AR|71665|(870) 325-6568
+o134375224580178|Faith Temple Apostolic Church|33.5664|-92.8302|pentecostal|1034 Dunning SW|Camden|AR|71701|(870) 836-7542|https://faith-temple-apostolic-church.hub.biz/
+o135040165235275|Calvary Baptist Church|33.6140|-92.0743|baptist|605 Sturgis St|Warren|AR|71671|(870) 226-5422
+o13511620709784|Bethlehem Baptist Church|33.1308|-92.4982|baptist|331 Hillsboro Rd|Strong|AR|71765|(870) 863-7071|http://www.eldoradonews.com/news/2016/oct/08/churches-10-8-16
+o135151087361445|Starlight Church of God In Christ|33.1132|-92.3654|pentecostal|199 N Hickory St|Strong|AR|71765|(870) 797-7319
+o13735636026164|Bethel No 2 Missionary Baptist|33.8215|-92.0363|baptist|14570 AR-35|Rison|AR|71665|(870) 357-2355
+o138064197908240|Enon Baptist Church|33.8154|-92.4226|baptist|Chambersville Rd|Fordyce|AR|71742|(870) 352-2626|http://www.enonbaptistchurch.org
+o14123043505251|Jerusalem Baptist Church|33.8306|-92.4085|baptist|538 Green St|Fordyce|AR|71742|(870) 352-7272|http://www.jerusalembaptistchurch.org
+o141386436346070|United Covenant Ministries|33.3700|-92.7231||200 Martin Luther King Dr|Smackover|AR|71762|(870) 944-4352
+o143875575174637|FSBC Bearden|33.7295|-92.6190||435 N Cedar|Bearden|AR|71720|(870) 687-2617|http://www.fsbcbearden.com/
+o146489774912376|Victory Bible Church|33.2098|-92.6694|nondenom|501 W Block St|El Dorado|AR|71730|(870) 863-6938
+o146577292443438|First Assembly of God Church|33.8197|-92.4379|pentecostal|801 Upton Dr|Fordyce|AR|71742|(870) 352-3549|https://tithe.ly/give_new/www/
+o147372826675824|Mt. Holly Community Church|33.3034|-92.9589|nondenom|2914 Stephens Hwy|Mt Holly|AR|71758|(870) 554-2534|http://www.pcusa.org
+o150022618807135|Mount Olivet United Methodist Church|33.9375|-92.0306|methodist|8950 US-63|Rison|AR|71665|(870) 357-2883
+o150033099634682|Cornerstone United Pentecostal Church|33.5549|-92.8514|pentecostal|1621 Cash Rd SW|Camden|AR|71701|(870) 314-0775
+o150795875783852|Liberty Church of El Dorado|33.2123|-92.6334||2501 E Main St|El Dorado|AR|71730|(870) 862-0351
+o150900810543140|Rhema Life Church|33.5865|-92.8283||211 E Washington St|Camden|AR|71701|(870) 600-0101
+o153198406503782|New Beginnings Baptist Church|33.0972|-92.6751|baptist|7200 Junction City Hwy|El Dorado|AR|71730|(870) 924-5300
+o15342945386142|Faithway Church of God In Christ|33.7951|-92.7053|pentecostal|1674 AR-9|Bearden|AR|71720|(870) 687-3569
+o153940703165953|First Assembly of God|33.9174|-92.8503|pentecostal|115 N Arkansas Ave|Sparkman|AR|71763|(870) 678-2923|https://ag.org/church
+o155163871382494|Trinity Faith Assembly of God|33.9524|-92.1930|pentecostal|209 Mockingbird Ln|Rison|AR|71665|(870) 325-7505|http://www.ag.org/
+o155472022574041|Faith Southern Methodist Church|33.2085|-92.7446|methodist|4840 Magnolia Hwy|El Dorado|AR|71730||http://thesmc.org/
+o155773824626343|Rison church of Christ|33.9693|-92.2005|churchofchrist|6480 US-79|Rison|AR|71665|(870) 325-7204|http://rison.churchofchrist.info/
+o155798989374788|Bethel AME Church|33.6216|-92.0657|methodist|200 Packard|Warren|AR|71671|(870) 226-6603
+o156363285523763|First Apostolic Church|33.2117|-92.6299|pentecostal|215 American Rd|El Dorado|AR|71730|(870) 862-6233|http://www.firstapostolicchurch.com
+o156999168599642|Hickory Ridge Missionary Baptist Church|33.6039|-92.9026|baptist|3100 AR-24|Camden|AR|71701|(870) 837-1152
+o157219063234357|Divine Faith Fellowship Full Gospel Baptist Church|33.2067|-92.6502|pentecostal||El Dorado|AR
+o157273779929137|St John Ame Church|33.8160|-92.4037|methodist|900 E College St|Fordyce|AR|71742|(870) 352-3554
+o158773597902471|New Providence Missionary Church|33.8252|-92.4188||1302 Mayhew|Fordyce|AR|71742|(870) 352-3590
+o160376001961694|Solid Rock Baptist Church|33.8107|-92.4105|baptist|100 S Main St|Fordyce|AR|71742|(870) 352-0278|http://www.solidrockbaptist.com
+o162771515476608|Camden SDA Church|33.5852|-92.8431|adventist|121 Agee Ave NW|Camden|AR|71701|(870) 837-2059
+o163268875519302|Strong Assembly of God|33.1104|-92.3620|pentecostal|210 Willow St|Strong|AR|71765|(870) 797-2243|http://www.churchangel.com/church/Living-Waters-Assembly-Of-God-115725.htm
+o165774557702601|Brown Temple Church of God In Christ|33.5728|-92.8197|pentecostal|789 Scales Ave|Camden|AR|71701|(870) 836-2776
+o166685354321051|Pilgrim Rest Missionary Baptist Church|33.5745|-92.8208|baptist|675 Viser Ave SE|Camden|AR|71701|(870) 836-6377|http://www.yellowpages.com/camden-ar/pilgrim-rest-baptist-church
+o166936252073032|Healing and Deliverance Worship Center|33.5860|-92.8301|pentecostal|120 W Washington St|Camden|AR|71701|(870) 836-0205|http://www.citylinktv.com/camden-healing-and-deliverance
+o167533952313430|First Assembly of God|33.3584|-92.7222|pentecostal|1200 Pershing Hwy|Smackover|AR|71762|(870) 725-3925|http://www.ag.org/
+o168182703740796|Kingsland Assembly of God Church|33.8619|-92.2974|pentecostal|60 Maple St|Kingsland|AR|71652|(870) 348-5300|http://ag.org
+o168197109836376|Dickinson Baptist Church, Harrell, AR|33.5115|-92.4071|baptist|1372 CR-38|Hampton|AR|71744|(870) 798-2290
+o168299703125552|True Word South Ministries|33.5884|-92.8296||251 Madison Ave NE|Camden|AR|71701
+o169363176112780|Bethlehem Missionary Baptist Church~ Pastor Lamont Harris|33.1945|-92.6231|baptist|331 Hillsboro Rd|El Dorado|AR|71765|(870) 863-7071|http://www.eldoradonews.com/news/2016/oct/08/churches-10-8-16
+o171551938741141|New Life Deliverance and Worship Center|33.1995|-92.6594|pentecostal|8388 Junction City HWY/167 South|El Dorado|AR|71730|(870) 924-4636
+o172030875703928|Walkers Temple Church Of God|33.8090|-92.4192|pentecostal|708 Abernathy St|Fordyce|AR|71742|(870) 352-5723
+o172360655519878|Douglas Chapel MBC|33.2715|-92.6524||969 Smackover Hwy|El Dorado|AR|71730|(870) 862-6318|http://www.douglaschapel.org/
+o172997784020202|Green Grove Chapel Parsonage|33.1279|-92.3549||969 Pigeon Hill Rd|Strong|AR|71765|(870) 797-2783
+o173288922985176|Freedom Church|33.5839|-92.8862||2212 US-278|Camden|AR|71701|(870) 818-3638|https://www.fcpeople.church
+o175115062031763|Ebernezer Baptist Church|33.0509|-92.6513|baptist|269 S Caledonia Rd|Junction City|AR|71749|(870) 924-5263
+o175217775422493|Owens Ministries|33.1950|-92.6512||1611 Detroit St|El Dorado|AR|71730|(870) 315-0755
+o176640044853042|J & G ministries|33.6818|-92.8050||Hwy 79|Camden|AR|71701
+o177883742371524|Willow Grove Baptist Church|33.3334|-92.5392|baptist|471 Mill St|Calion|AR|71724|(870) 748-2295
+o177935465931621|Sweet Canaan Baptist Church|33.3601|-92.7691|baptist|160 Holly Rd|Smackover|AR|71762|(870) 725-3479
+o178082460559913|Greater St Marks AME Church|33.7802|-92.4909|methodist|1116 N Highway 79B|Thornton|AR|71766|(870) 352-3186|https://www.ame-church.com
+o179787732996430|Faith In The Word Christian Center|33.1974|-92.6515||1310 Detroit St|El Dorado|AR|71730|(870) 863-7045|https://start.cortera.com/.../k7r0rvk3k/faith-in-word-christian-center
+o1831126437428|Rison Baptist Church|33.9598|-92.1880|baptist|300 E Magnolia St|Rison|AR|71665|(870) 325-6358|http://www.risonbaptistchurch.net
+o184349744961740|Hosanna Baptist Church|33.2549|-92.9907|baptist|9810 Columbia Rd 36|Magnolia|AR|71753|(870) 596-2563|https://www.churchfinder.com/churches/ar/magnolia/hosanna-baptist-church
+o184445113207099|Northpoint Church|33.2291|-92.6740||1707 N College Ave|El Dorado|AR|71730|(870) 864-9630|http://www.northpointeldo.org
+o185133675125938|BFAChurch.faith|33.7270|-92.6113||400 1st St NE|Bearden|AR|71720||http://www.bfachurch.faith/
+o185916908811024|Christ Church of El Dorado|33.2083|-92.6913||2010 W Hillsboro St|El Dorado|AR|71730|(870) 830-7777|https://www.christchurchgmc.org/
+o189602657852993|First Baptist Church|33.0152|-92.7263|baptist|112 N Myrtle St|Junction City|AR|71749|(870) 924-4991|http://www.fbchurchofjc.com/
+o190547575465266|Maverick cowboy church|33.1572|-92.5429||3761 Strong Hwy|El Dorado|AR|71730
+o191838094843917|The Potter's House Internet Church|33.6105|-92.0590|||Warren|AR|||http://www.tdjakes.org/echurch/
+o193218137253735|Huttig Assembly of God Church|33.0318|-92.1831|pentecostal|207 1st St|Huttig|AR|71747|(870) 943-2457|http://www.ag.org
+o198834544410033|Mount Olive United Methodist Church|33.8066|-92.4065|methodist|618 Brown St|Fordyce|AR|71742|(870) 352-0211
+o199864840129077|Prayer Cathedral, INC. (ZFCI)|33.6128|-92.0634||212 S Myrtle St|Warren|AR|71671|(870) 820-0091
+o20096655455009|2fifty2 Student Ministry|33.2116|-92.6650||220 W Main St|El Dorado|AR|71730|(870) 863-7177|https://firstbaptistchurchofeldo.subspla.sh/hxrs35q
+o20191145512641|Church of Christ Ministers Study|33.8126|-92.4332|churchofchrist|1705 W 4th St|Fordyce|AR|71742|(870) 352-7723
+o203959078561629|Changing Lives Ministries|33.2292|-92.6738||1707 N College Ave|El Dorado|AR|71730
+o204726800259920|Zion Hill Baptist Church|33.5928|-92.8335|baptist|119 Maul Rd NW|Camden|AR|71701|(870) 836-3744|http://zionhillbaptistchurch71701.org/
+o208590431397948|Curry Chapel AME Church|33.1106|-92.3786|methodist|250 F St|Strong|AR|71765|(870) 951-0121|https://www.chamberofcommerce.com/strong-ar/817069-currys-chapel-a-m-e
+o209821969650564|Friendship Missionary Baptist Church|33.9775|-92.0427|baptist|5990 US-63|Rison|AR|71665|(870) 357-8729
+o210084108728867|Norphlet United Methodist Church|33.3129|-92.6616|methodist|505 E Padgett Rd|Norphlet|AR|71759|(870) 546-2577|http://www.umc.org
+o210327954815169|Providence Landmark Missionary Baptist Church|33.8279|-92.4093|baptist|167 Highway 79 N|Fordyce|AR|71742|(573) 578-1984
+o212213235391121|Tates Temple Church of God|33.9472|-92.2059|pentecostal|Honeysuckle Ln|Rison|AR|71665|(870) 325-7806
+o214060944181343|Holly Springs Methodist Church|33.8156|-92.7090|methodist|140 AR-9|Sparkman|AR|71763|(870) 574-2025
+o215305697374184|Living Word Ministry/Strong,AR|33.1109|-92.3669||1009 W 1st Ave Rear STRONGARKANSAS|Strong|AR|71765
+o215889568639417|Ouachita Assembly of God|33.8522|-92.8308|pentecostal|801 State Hwy 207|Sparkman|AR|71763|(870) 678-2655
+o216346629496929|Bible Baptist Church|33.2992|-92.6810|baptist|2165 Smackover Hwy|El Dorado|AR|71730|(870) 546-3577|https://tithely.app.link/bbc-el-dorado
+o216925885201976|Breakthrough Christain Outreach Ministries|33.2399|-92.6757||2726 Watson St|El Dorado|AR|71730|(870) 918-7098
+o219777899607205|Greater New Calvary COGIC|33.5292|-92.8309|pentecostal|3150 AR 7|Camden|AR|71701|(870) 231-5408|https://www.netministries.org/churches/ch20337
+o223713208890324|Temple Baptist Church|33.8114|-92.4139|baptist|200 Graham St|Fordyce|AR|71742|(870) 352-7502|http://www.templefordyce.com/
+o223944239588250|Bethel Church|33.2164|-92.6221||3330 E Main St|El Dorado|AR|71730|(870) 866-5033
+o22429511235047|Grace Cowboy Church|33.6334|-92.0682||316 Smith Rd|Warren|AR|71671|(870) 820-5361
+o226593408111620|Church of Love|33.2116|-92.6549||803 E Main St|El Dorado|AR|71730|(870) 444-5126
+o228423456997509|Westside Baptist Church|33.5973|-92.0826|baptist|1328 S Martin St|Warren|AR|71671|(870) 226-5670|http://www.westsidebaptistchurch.com/
+o229399552686755|Hermitage Methodist Church|33.4498|-92.1737|methodist|103 E Grand Ave|Hermitage|AR|71647|(870) 463-2236
+o229803759115891|Prosperity Baptist Church|33.8749|-92.5530|baptist|3028 Highway 8 W|Fordyce|AR|71742|(870) 352-3639|http://obutigers.edu/
+o231974676620531|New Beginnings Deliverance Church|33.5527|-92.8293|pentecostal|1725 Mt Holly Rd SW|Camden|AR|71701|(870) 568-6232|https://morjer7.wixsite.com/nbdc
+o233630981602813|Norphlet United Pentecostal Church|33.3244|-92.6619|pentecostal|503 N Texas|Norphlet|AR|71759|(870) 546-2576|http://norphletupc.org/
+o233742804489605|Sparkman Methodist Church|33.9146|-92.8495|methodist|228 S Broadway Ave|Sparkman|AR|71763|(870) 678-9343
+o233799952227620|First Baptist Church|33.3149|-92.6641|baptist|201 S Main|El Dorado|AR|71759|(870) 546-2573|http://norphletfbc.org/
+o236177924009198|Southside Baptist Church|33.5991|-92.0700|baptist|104 Shelby St|Warren|AR|71671|(870) 226-2338|https://www.sbc.net/
+o236341302941651|First Baptist Church of Harrell|33.5114|-92.4003|baptist|228 10 Ave|Harrell|AR|71745|(870) 798-3833
+o237766939885714|Fellowship Baptist Church|33.7184|-92.6338|baptist|526 US-79 BUS|Bearden|AR|71720|(870) 687-2223
+o238985000392833|El Dorado Church Of The Nazarene|33.2167|-92.6216|nazarene|3330 E Main St|El Dorado|AR|71730|(870) 863-3574
+o239847050726047|Holy Jerusalem Victory COGIC|33.6027|-92.0654|pentecostal|114 Cook St|Warren|AR|71671|(870) 226-7885|http://www.ar4thcogic.com/
+o240068949532919|Eagle Lake Crossroads Baptist Church|33.3939|-92.1481|baptist|110 Bradley 951 Rd|Hermitage|AR|71647|(870) 463-8799
+o24048082862528|Mt. Zion Missionary Baptist Church|33.7840|-92.4876|baptist|608 Cashman Dr|Thornton|AR|71766|(870) 352-8238
+o242137834598695|Church at the Armory|33.2251|-92.6759||815 W 8th St|El Dorado|AR|71730|(870) 863-7626|https://www.churchatthearmory.com/
+o242218100695134|Macedonia Baptist Church|33.8521|-92.1080|baptist|9380 Highway 35 S|Rison|AR|71665|(870) 325-6483|http://mbcchurch.org
+o242988991307853|New Zion AME Zion Church|33.6258|-92.0681|methodist||Warren|AR
+o243019419052010|Hampton First Baptist Church|33.5386|-92.4683|baptist|205 Dunn Ave|Hampton|AR|71744|(870) 798-2721|http://fbctyler.org/
+o244610218332121|Madison Street Church of Christ|33.5895|-92.8831|churchofchrist|2546 Chidester Rd|Camden|AR|71701|(870) 836-6721
+o244911166053036|First Baptist Church|33.7317|-92.6139|baptist|701 N Oak|Bearden|AR|71720|(870) 687-2900|http://fbctyler.org
+o246819120914079|New Hope Tabernacle of Faith Church Of God In Christ|33.5420|-92.8254|pentecostal|2236 S Adams Ave|Camden|AR|71701|(870) 231-5663
+o247321439758095|Abundant Life Church|33.2101|-92.6694||501 W Block St|El Dorado|AR|71730
+o248133642217316|Kingsland Missionary Baptist|33.8591|-92.2973|baptist|220 1st St|Kingsland|AR|71652|(870) 348-5420
+o248670562533887|Springhill Baptist Church|33.0080|-92.3567|baptist|408 Springhill Church Rd|Marion|LA|71260|(318) 292-2219
+o24881760750205|Harmony Baptist Church|33.9347|-92.7835|baptist|949 Dallas 205|Sparkman|AR|71763|(870) 678-2653|http://www.harmonybaptistchurch.org
+o249182252654800|Phillipian Church of God and Christ|33.0475|-92.1871|pentecostal|202 14th St|Huttig|AR|71747|(870) 943-2697|https://phillipian-church-of-god-and-christ.hub.biz/
+o250167751385348|Corney Creek Baptist Church 2020|33.0559|-92.9050|baptist|10281 Haynesville Hwy|Junction City|AR|71749|(870) 599-9040
+o250369429113522|Bethesda Primitive Baptist Church|33.5398|-92.8389|baptist|565 Tate St|Camden|AR|71701|(870) 231-5216
+o251550154260439|New Life Christian Church|33.2290|-92.6739||1707 N College Ave|El Dorado|AR|71730|(870) 863-9165|http://www.abundantlifefamilywc.com/
+o253570786880709|Mt Zion Baptist Church|33.5996|-92.0604|baptist|410 Beavers St|Warren|AR|71671|(870) 226-3684|http://mtzionnashville.org
+o256168540726543|Cross Life Church|33.2159|-92.6763||1010 Combs St|El Dorado|AR|71730|(870) 863-7626|https://crosslifechurch.org
+o25625147012386|Immanuel Baptist Church|33.6170|-92.0756|baptist|701 W Pine St|Warren|AR|71671|(870) 226-5454|https://linktr.ee/Ibcwarrenar
+o256925888746908|Sweet Union Church of God|33.7274|-92.2107|pentecostal|1360 Broughton Rd|New Edinburg|AR|71660|(870) 352-2624
+o257121928732106|El Dorado Church of God|33.1978|-92.6952|pentecostal|2515 Parnell Rd|El Dorado|AR|71730
+o25782131522772|Mt.zion Baptist Church , Spearsville Louisiana|33.0039|-92.5950|baptist||Spearsville|LA
+o259024420706167|First Baptist Church-Cordell|33.2181|-92.6677|baptist|620 Cordell Ave|El Dorado|AR|71730|(870) 863-8328
+o261956854730463|Union Grove Christian Church|33.8820|-92.9249||6721 Vaden Rd|Arkadelphia|AR|71923|(870) 353-6102|http://union-grove-church-shakertown-usa.placestars.com/
+o263519664080412|Union Arc Missionary Baptist Church-Dodge City, Arkansas|33.0319|-92.9518|baptist|11936 Haynesville Hwy|Junction City|AR|71749|(870) 599-2011
+o26487272312940|St. John AME Church|33.6246|-92.0843|methodist|1119 Boyd St|Warren|AR|71671||https://www.ame-church.com/
+o266411112191311|First Assembly of God Church|33.6333|-92.0647|pentecostal|1219 N Myrtle St|Warren|AR|71671|(870) 226-3492|http://www.warrenfirstassembly.org/
+o268365456372728|Warner Spur Assembly Of God|33.6371|-92.7992|pentecostal|131 Ouachita 43|Camden|AR|71701|(870) 574-2657
+o268870411966905|Mt Union Baptist Church|33.0107|-92.7233|baptist|431 S Pine St|Lillie|LA|71256|(870) 924-5243
+o268993720953985|West Central Church of Christ|33.6095|-92.0828|churchofchrist|1101 W Central St|Warren|AR|71671|(870) 226-6605
+o269484777793706|Louann Community Church|33.3910|-92.7925|nondenom|202 S Main St|Louann|AR|71751|(870) 689-3369|https://www.zeffy.com/donation-form/58626d6a-26d8-40c2-946f-9f31ffbb58bd
+o269694609643146|First Free Will Baptist Church|33.6102|-92.0496|baptist|1007 E Church St|Warren|AR|71671|(870) 226-6380|http://afamilyforyou.org
+o270166288363184|In Time Worship Center|33.5847|-92.8486||1107 W Washington St|Camden|AR|71701|(870) 837-1610
+o27251048523646|Parkers Chapel First Baptist|33.1731|-92.7158|baptist|2975 Haynesville Hwy|El Dorado|AR|71730|(870) 862-4602|http://www.parkerschapelchurch.com/
+o27389331197352|Abundant Life Church of God In Christ|33.3493|-92.7346|pentecostal|229 W 18th St|Smackover|AR|71762|(870) 725-3800|http://www.churchofgod.cc
+o275277862263519|Cullendale Assembly God|33.5279|-92.8529||3250 Cash Rd SW|Camden|AR|71701|(870) 231-5406|http://www.cagcamden.com/
+o275387871349147|Mt Carmel Baptist Church|33.6198|-92.0662|baptist|510 N Walnut St|Warren|AR|71671|(870) 226-6128|http://www.homelessshelterdirectory.org/cgi-bin/id/foodbank.cgi
+o275744432852977|St James Ame Church|33.6056|-92.0792|methodist|915 St James St|Warren|AR|71671|(870) 226-7882|https://www.chamberofcommerce.com/warren-ar/734478-bethel-ame-church
+o277051955621664|3 in One Designs Christian Books and Gifts|33.2221|-92.6739||1003 N College Ave|El Dorado|AR|71730|(870) 866-0258
+o278682314953524|Lighthouse Baptist Church|33.8135|-92.4240|baptist|415 N Edgar St|Fordyce|AR|71742|(870) 250-2610
+o280495695669840|First United Methodist Church|33.7252|-92.6171|methodist|200 N Plum St|Bearden|AR|71720|(870) 687-2244|http://www.umc.org
+o281120600518694|One Community Church of El Dorado|33.2045|-92.6653|nondenom|701 S West Ave|El Dorado|AR|71730|(870) 444-5053|http://occeldorado.com/
+o30418587032181|Ouachita Baptist Church|33.8523|-92.8319|baptist|833 Highway 207|Sparkman|AR|71763|(870) 678-9285
+o31077975377819|First Landmark Missionary Baptist Church|33.5982|-92.8610|baptist|1737 Maul Rd NW|Camden|AR|71701
+o31592174084567|Northwest Baptist Church|33.2765|-92.6660|baptist|5410 N West Ave|El Dorado|AR|71730|(870) 314-4909
+o3332221387458|Hampton Chapel AME Church|33.2951|-92.0724|methodist|1678 Bradley Road 56|Hermitage|AR|71647|(870) 463-2473
+o33333958136055|Hampton Church Of Christ|33.5377|-92.4680|churchofchrist||Hampton|AR||(870) 798-4502
+o3342770218038|Tinsman First Baptist Church|33.6270|-92.3546|baptist|395 W Church St|Tinsman|AR|71744|(870) 798-3863|https://careybaptistassociation.com/church/3202
+o34684246510321|Our Savior Lutheran Church|33.2150|-92.6752|lutheran|900 W Faulkner St|El Dorado|AR|71730|(870) 862-1443|http://www.eldoradolutheransar.com/
+o37436388709568|Victory|33.2262|-92.6661||1432 N West Ave|El Dorado|AR|71730|(870) 862-4357|http://www.thevictorychurch.com/
+o37488118618167|Cedar Grove Baptist Church|33.3887|-92.9878|baptist|1822 Ouachita Rd 2|Stephens|AR|71764|(870) 786-4119
+o38189257217871|Whitest Chapel Baptist Church|33.5832|-92.8286|baptist|244 S Adams Ave|Camden|AR|71701|(870) 836-2870
+o3889819628241|Lighthouse Church|33.6067|-92.0284||167 Highway 278 E|Warren|AR|71671|(870) 226-7771|http://www.thelighthousechurch.com/
+o41886427139564|New Starlight Baptist Church|33.5345|-92.8516|baptist|2780 Cash Rd SW|Camden|AR|71701|(870) 231-9613|https://new-starlight-baptist-church.hub.biz/
+o42629484009636|Central Missionary Baptist Church|33.6183|-92.0674|baptist|406 Seminary St|Warren|AR|71671|(870) 226-5197|http://www.alpacas-california.net
+o44645398964500|Hampton First Assembly|33.5398|-92.4614||248 6th St|Hampton|AR|71744|(870) 798-4577|https://www.hamptonfirstassembly.com/
+o45930856565642|St James Ame Church|33.5800|-92.8304|methodist|241 Center St SW|Camden|AR|71701|(870) 454-7021|http://www.stjamesamechurch.com
+o46789528073597|Immanuel Baptist Church Of El Dorado Arkansas|33.2074|-92.7114|baptist|3209 W Hillsboro St|El Dorado|AR|71730|(870) 862-4264|http://www.ibceldorado.com
+o47929152809846|Banks Missionary Baptist Church|33.5757|-92.2673|baptist|Corner of Grand and Main|Banks|AR|71631|(870) 918-0184
+o48374107207788|Fellowship Cumberland Presbyterian Church|33.5225|-92.8786|presbyterian|2855 Ouachita 3|Camden|AR|71701|(870) 231-9994
+o51875443402844|Union Hill Baptist Church of Ingalls, AR|33.2519|-92.0899|baptist|121 Bradley 60 Rd|Hermitage|AR|71647|(601) 310-0295
+o55020277527777|Union Hill Missionary Baptist Church|33.6094|-92.0793|baptist|919 W Central St|Warren|AR|71671|(870) 820-7154|https://www.mapquest.com/us/arkansas/business-warren/union-hill...
+o55043034386320|El Bethel Three Creeks Bapt Church|33.2248|-92.6485||8400 Haynesville Hwy|Junction City|AR|71749|(870) 863-0024
+o5639057370657|Greater Love Church|33.5794|-92.8405||447 Sycamore Ave SW|Camden|AR|71701|(870) 837-1619
+o58374201015036|First Baptist Church|33.8575|-92.2910|baptist|Avery St|Kingsland|AR|71652|(870) 348-5790|http://www.abc-usa.org
+o59137073816072|Camden Bible Baptist Church|33.5626|-92.8468|baptist|1245 California Ave SW|Camden|AR|71701|(870) 836-4202|http://www.camdenbible.com/
+o59254683112340|Mt. Gillard Baptist Church|33.5104|-92.8302|baptist|112 Ouachita 395|Camden|AR|71701|(870) 231-4184|https://mt-gillard-baptist-church-ar.hub.biz
+o60293202300893|Wings Of Love Family Center|33.1985|-92.6143||445 Industrial Rd|El Dorado|AR|71730
+o6047176570995|Pentecostals of Fordyce|33.8165|-92.4476|pentecostal|2501 Ferris Mountain Rd|Fordyce|AR|71742|(870) 352-3567
+o60752796109262|Ironmountain Baptist Church|33.0816|-92.6061|baptist|2227 Iron Mountain Rd|El Dorado|AR|71730|(870) 862-4673
+o62990316131492|Sandyland Missionary Baptist|33.3545|-92.6554|baptist|161 Gas Plant Rd|Smackover|AR|71762|(870) 725-3218
+o65947093559729|Victory Baptist Church|33.5353|-92.4719|baptist|320 S 2nd St|Hampton|AR|71744|(870) 798-3616
+o67701365502747|New Beginnings Church of God|33.8065|-92.4171|pentecostal|703 W 6th St|Fordyce|AR|71742|(870) 352-7916
+o68002657066651|Zion Baptist Church|33.8624|-92.4353|baptist|989 Highway 229|Fordyce|AR|71742|(870) 352-3335|http://www.zbcfordyce.org
+o68568215930920|Beulah Grove Baptist Church|33.1191|-92.7666|baptist|157 Union Rd 283|Junction City|AR|71749|(870) 862-8522
+o68606806070732|Prosperity United Methodist Church|33.8228|-92.0015|methodist|50 AR-11|Rison|AR|71665|(870) 357-2215
+o76459934759478|Oak Grove Missionary Baptist Church|33.9493|-92.0318|baptist|8120 Highway 63|Rison|AR|71665|(870) 357-8753|https://www.consumerreports.org/cro/index.htm
+o76884259934379|Snow Hill Baptist Church|33.3703|-92.7271|baptist|413 W 2nd St|Smackover|AR|71762|(870) 725-2984|https://www.chamberofcommerce.com/.../882154-snow-hill-baptist-church
+o78574032866256|Harmony Grove Missionary Baptist Church|33.6375|-92.7966|baptist||Camden|AR
+o78697069424134|Victory Bible Church|33.1913|-92.6245|nondenom|903 Strong Hwy|El Dorado|AR|71730|(870) 862-1800
+o79530434391315|Ebenezer Missionary Baptist Church|33.0588|-92.6900|baptist|269 Caledonia Rd|Junction City|AR|71749
+o8072431441385|Center Youth|33.8934|-92.0186|baptist|60 Buster Cole Rd|Rison|AR|71665|(870) 460-5420|http://Centermbc.com/
+o81042814436750|St Vestal CME Church|33.2209|-92.6651||1001 N West Ave|El Dorado|AR|71730|(870) 862-7822|https://st-vestal-cme-church.hub.biz
+o83035900390004|Holly Springs Baptist Church|33.8168|-92.7101|baptist|168 Highway 9|Sparkman|AR|71763|(870) 687-2435
+o84459380975380|Caledonia Baptist Church|33.0564|-92.6543|baptist|2192 Wingfield Lake Rd|El Dorado|AR|71749|(870) 924-5772
+o86249199898660|Southside Baptist Church|33.8236|-92.4344|baptist|1062 Highway 79 167 Byp|Fordyce|AR|71742|(870) 352-7470
+o8653119197380|Hammonds Chapel Baptist Church|33.8509|-92.9770|baptist|36 Doyle Rd|Gurdon|AR|71743|(870) 353-4278
+o87001068725221|Living Hope Church of the Nazarene|33.5783|-92.8517|nazarene|1204 Country Club Rd|Camden|AR|71701|(870) 836-6654|http://www.nazarene.org
+o8886729506388|New Eastside Baptist Church|33.2261|-92.6484|baptist|1316 N Martin Luther King Blvd|El Dorado|AR|71730|(870) 863-5968|https://www.chamberofcommerce.com/.../44805368-eastside-baptist-church
+o89307620259994|Great Commission Church of God in Christ|33.3323|-92.5402|pentecostal|376 Mill St|Calion|AR|71724|(870) 748-2401
+o91641050633135|Trinity United Methodist Church|33.6003|-92.0685|methodist|1107 S Main St|Warren|AR|71671|(870) 820-2905
+o92982296850985|First United Methodist Church Parsonage|33.8172|-92.4305|methodist|702 Green Acres Dr|Fordyce|AR|71742|(870) 352-2563|http://umc.org
+o93271144141760|Maple Avenue Baptist Church|33.3562|-92.7235|baptist|1306 Maple Ave|Smackover|AR|71762|(870) 725-3901|http://www.mapleavenuebc.com/
+o93364045969003|Kingsland Assembly of God|33.9894|-92.2147|pentecostal|200 Poss Ln|Rison|AR|71665
+o93368236575506|Shiloh Church|33.6499|-92.9652||4196 Highway 24|Chidester|AR|71726|(870) 685-2160|http://shilohbaptistpg.org
+o93395100671150|Shiloh Baptist Church|33.1117|-92.3657|baptist|9461 Strong Hwy|Strong|AR|71765|(870) 797-3007|https://www.superpages.com/bp/strong-ar/shiloh-baptist-church-L2291257711.htm
+o96401772113037|Antioch Missionary Baptist Church|33.5380|-92.4708|baptist||Hampton|AR||(870) 798-4223
+o98576432180983|Pentecostals of Hampton - An Apostolic Church|33.5792|-92.5123|pentecostal|3857 Ar 203 Hwy|Hampton|AR|71744|(870) 314-0675|http://pentecostalsofeldorado.com/
+o98899695647239|Holy Deliverance Cogic|33.6009|-92.0628|pentecostal|1109 S Myrtle St|Warren|AR|71671|(870) 226-2544|https://www.chamberofcommerce.com/.../738832-holy-deliverance-cogic
+o9900487166720|Joyce City Baptist Church|33.3741|-92.6753|baptist|390 Ouachita Rd 69|Smackover|AR|71762|(870) 725-3722
+o99125065865563|Pilgrims Rest Baptist Church|33.0090|-92.6658|baptist||Spearsville|LA|||https://pilgrims-rest-baptist-church-family-life.hub.biz/
+w1004794312|Shady Grove Baptist Church|33.2249|-92.9571|baptist|181 Braswell Corner Rd|El Dorado|AR|71753|(870) 554-2559|http://shady-grove-church-marysville-usa.placestars.com/
 w1004794314|Marysville United Methodist Church|33.2247|-92.9520|methodist||El Dorado|AR
 w1004817630|Midway Baptist Church|33.2180|-92.8989|baptist||El Dorado|AR
-w1004817632|Wyatt Baptist Church|33.2075|-92.7337|baptist||El Dorado|AR
-w1004817633|Dumas Memorial United Methodist Church|33.2071|-92.7351|methodist||El Dorado|AR
-w1004817637|El Dorado First Assembly|33.2066|-92.6930|pentecostal||El Dorado|AR
-w1004817647|West Side Baptist Church|33.2103|-92.6938|baptist||El Dorado|AR
-w1004817648|St. Mark United Methodist Church|33.2083|-92.6915|methodist||El Dorado|AR
-w1028505918|Saint Louis Catholic Church|33.5869|-92.8305|catholic|202 North Adams Avenue|Camden|AR|71701|(870) 836-2426
-w1028555060|Holy Redeemer Catholic Church|33.2120|-92.6684|catholic|440 West Main Street|El Dorado|AR|71730|(870) 863-3620
-w1028565433|Good Shepherd Catholic Church|33.8139|-92.4142|catholic|410 North Oak|Fordyce|AR|71742|(870) 352-2328
+w1004817632|Wyatt Baptist Church|33.2075|-92.7337|baptist|4621 W Hillsboro St|El Dorado|AR|71730|(870) 862-2619|http://www.wyattchurch.com/
+w1004817633|Dumas Memorial United Methodist Church|33.2071|-92.7351|methodist|132 S Wyatt Dr|El Dorado|AR|71730|(870) 862-3088|http://www.umc.org
+w1004817637|El Dorado First Assembly|33.2066|-92.6930|pentecostal|2225 W Hillsboro St|El Dorado|AR|71730|(870) 863-6143|http://efalife.church/
+w1004817647|West Side Baptist Church|33.2103|-92.6938|baptist|2400 W Hillsboro St|El Dorado|AR|71730|(870) 863-4113|http://www.wsbchurch.org/
+w1004817648|St. Mark United Methodist Church|33.2083|-92.6915|methodist|2010 W Hillsboro St|El Dorado|AR|71730|(870) 862-3524|http://www.umc.org
+w1028505918|Saint Louis Catholic Church|33.5869|-92.8305|catholic|202 North Adams Avenue|Camden|AR|71701|(870) 836-2426|https://www.stlouiscamden.com/contact
+w1028555060|Holy Redeemer Catholic Church|33.2120|-92.6684|catholic|440 West Main Street|El Dorado|AR|71730|(870) 863-3620|http://www.holyredeemereldorado.org/
+w1028565433|Good Shepherd Catholic Church|33.8139|-92.4142|catholic|410 North Oak|Fordyce|AR|71742|(870) 352-2328|https://www.goodshepherdmontrose.org
 w1135595435|Rehobeth Primitive Baptist Church|33.2850|-92.6809|baptist||El Dorado|AR
-w1158561137|Beech Grove Baptist Church|33.8124|-92.4272|baptist|1301 West 4th Street|Fordyce|AR||(870) 352-3815
-w1158561285|First Presbyterian Church|33.8131|-92.4150|presbyterian|212 West 4th Street|Fordyce|AR
-w1158561362|First Baptist Church|33.8145|-92.4142|baptist|501 North Main Street|Fordyce|AR
-w1158561398|First United Methodist Church|33.8142|-92.4127|methodist||Fordyce|AR
+w1158561137|Beech Grove Baptist Church|33.8124|-92.4272|baptist|1301 West 4th Street|Fordyce|AR|71742|(870) 352-3815
+w1158561285|First Presbyterian Church|33.8131|-92.4150|presbyterian|212 West 4th Street|Fordyce|AR|||http://first-presbyterian-church-fordyce-usa.placestars.com/
+w1158561362|First Baptist Church|33.8145|-92.4142|baptist|501 North Main Street|Fordyce|AR|71742|(870) 352-2938|https://greenville-first-baptist-church.hub.biz
+w1158561398|First United Methodist Church|33.8142|-92.4127|methodist|104 E 4th St|Fordyce|AR|71742|(870) 352-3767|https://www.fumcseffner.org
 w1164561732|Oak Grove Church|33.2742|-92.3565|||El Dorado|AR
-w1203965555|First Baptist Church|33.9181|-92.8486|baptist||Sparkman|AR
+w1203965555|First Baptist Church|33.9181|-92.8486|baptist|213 S Broadway Ave|Sparkman|AR|71763|(870) 678-2219|https://www.firstb.org
 w1209640430|Urbana Baptist Church|33.1610|-92.4442|baptist||El Dorado|AR
 w1243098963|Moseley Chapel|33.7020|-92.1512|||Warren|AR
-w1282126761|Harrell United Methodist Church|33.5120|-92.3998|methodist|126 North Luke Street|Hampton|AR|71744
-w1282126763|Dickinson Church|33.5365|-92.3621|baptist|1372 Calhoun 38|Harrell|AR
+w1282126761|Harrell United Methodist Church|33.5120|-92.3998|methodist|126 North Luke Street|Hampton|AR|71744|(870) 798-2141
+w1282126763|Dickinson Church|33.5365|-92.3621|baptist|1372 Calhoun 38|Harrell|AR|71744|(870) 798-2290
 w1311730161|Blanchard Springs Church|33.0261|-92.6667|||Junction City|AR
 w1326256639|First Christian Church|33.5864|-92.8319|disciples||Camden|AR
-w1326256641|Saint Johns Episcopal Church|33.5862|-92.8314|episcopal||Camden|AR
-w1327532520|Shiloh Baptist Church|33.5792|-92.8236|baptist||Camden|AR
-w1327534492|First Baptist Church|33.5850|-92.8340|baptist||Camden|AR
-w1327560196|First United Methodist Church|33.5851|-92.8308|methodist||Camden|AR
+w1326256641|Saint Johns Episcopal Church|33.5862|-92.8314|episcopal||Camden|AR||(870) 836-2658
+w1327532520|Shiloh Baptist Church|33.5792|-92.8236|baptist|247 Buchanan SE|Camden|AR|71701|(870) 836-5255|http://www.camdencountync.gov/
+w1327534492|First Baptist Church|33.5850|-92.8340|baptist|348 W Washington St|Camden|AR|71701|(870) 836-6456|http://www.fbccamden.org/
+w1327560196|First United Methodist Church|33.5851|-92.8308|methodist|121 Harrison Ave SW|Camden|AR|71701|(870) 836-6871|http://www.camdenfumc.com/
 w1447999833|Chapel Hill Church|33.7516|-92.1452||12520 AR-189|New Edinburg|AR|71660
 w1448004277|Macedonia Freewill Baptist Church|33.7453|-92.1326|baptist|14010 AR-189|New Edinburg|AR|71660
-w1448006892|Macedonia Baptist Church|33.6688|-92.0583|baptist|791 US-63|Warren|AR|71671
-w1488489226|Beulah Grove Church|33.1951|-92.7133|||El Dorado|AR
-w1492977021|Galilee Baptist Church|33.1718|-92.6839|baptist||El Dorado|AR
+w1448006892|Macedonia Baptist Church|33.6688|-92.0583|baptist|791 US-63|Warren|AR|71671|(870) 226-5412
+w1488489226|Beulah Grove Church|33.1951|-92.7133|baptist|3090 Parnell Rd|El Dorado|AR|71730|(870) 862-4844|http://beulahgrove.org
+w1492977021|Galilee Baptist Church|33.1718|-92.6839|baptist|117 Galilee Rd|El Dorado|AR|71730|(870) 862-8842
 w1513548019|New Edinburg Church|33.7574|-92.2377|||Fordyce|AR
 w1513548020|First Baptist Church of New Edinburg|33.7579|-92.2385|baptist|AR 8|New Edinburg|AR|71660
 w1534705944|Baptist Colligent Ministry|33.6281|-92.7183|baptist|6141 Spellman Road|Camden|AR|71701

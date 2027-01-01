@@ -1,27 +1,53 @@
-n10001481319|Quinter Methodist Church|39.0687|-100.2372|methodist||Quinter|KS
-n1781944007|Oakley Christian Church|39.1286|-100.8535|||Oakley|KS
+n10001481319|Quinter Methodist Church|39.0687|-100.2372|methodist|218 W 4th St|Quinter|KS|67752|(785) 754-3999|http://www.umc.org/
+n1781944007|Oakley Christian Church|39.1286|-100.8535||200 E 4th St|Oakley|KS|67748|(785) 672-3188|http://www.oakleychristianchurch.com/
 n1781945095|Church of Christ|39.1289|-100.8535|churchofchrist||Oakley|KS
 n358624745|Trinity Church|39.9214|-100.9629|||Ludell|KS
 n358624765|Prairie Chapel|39.9231|-100.3760|||Oberlin|KS
 n358624767|Sherman Chapel|39.9736|-100.4413|||Danbury|KS
 n358624785|Maple Grove Church|39.8950|-100.0576|||Norton|KS
-n358624826|Herndon Covenant Church|39.7853|-100.8335|||Atwood|KS
+n358624826|Herndon Covenant Church|39.7853|-100.8335||32133 Road P|Atwood|KS|67739|(785) 322-5316|http://www.covchurch.org
 n358624909|Lund Church|39.6697|-100.6096|||Oberlin|KS
 n358624961|McGraw Church|39.5286|-100.3676|||Hoxie|KS
 n358625029|Immanuel Church|39.4372|-100.4796|||Hoxie|KS
-n358625068|Mingo Bible Church|39.2792|-100.9604|nondenom||Colby|KS
-n358625088|Mount Pleasant Church|39.2631|-100.1632|||Morland|KS
+n358625068|Mingo Bible Church|39.2792|-100.9604|nondenom|420 Main--Mingo|Colby|KS|67701|(785) 460-2992
+n358625088|Mount Pleasant Church|39.2631|-100.1632|baptist|14998 E Road 70 S|Morland|KS|67740|(785) 627-4555
 n358625100|Saint John Church|39.1911|-100.6850|||Grinnell|KS
 n358625108|Saint Anthony Church|39.1892|-100.0872|||WaKeeney|KS
 n358625113|Leland Church|39.2261|-100.0154|||Hill City|KS
 n358625124|Country Chapel|39.0467|-100.8593|||Oakley|KS
-n358625146|Saint Michaels Catholic Church|39.0314|-100.1171|catholic||Collyer|KS
+n358625146|Saint Michaels Catholic Church|39.0314|-100.1171|catholic|711 Ainslie Ave|Collyer|KS|67631|(785) 769-5272
 n358639464|Mount Olive Baptist Church|39.1261|-100.8468|baptist||Oakley|KS
 n358639467|Saint Josephs Catholic Church|39.1315|-100.8495|catholic||Oakley|KS
+o108370352512232|Oberlin Covenant Church|39.8150|-100.5378||810 W Cedar St|Oberlin|KS|67749|(785) 475-2769|http://www.oberlincovenant.org
+o108668863144183|Faith Lutheran Church|39.8240|-100.5268|lutheran|404 N York Ave|Oberlin|KS|67749|(785) 475-2053|https://www.praisenetwork.info/kgcr/churches/OberlinFaithLutheran.htm
+o111836260004277|Sunrise Baptist Church|39.1289|-100.8444|baptist|424 Sunrise Ave|Oakley|KS|67748|(785) 672-4818
+o126929809155857|United Parish of Lenora|39.6115|-100.0017||140 E Iowa Ave|Lenora|KS|67645|(785) 567-4420|http://unitedparish.wordpress.com/
+o146808408773311|Assembly Of God|39.8192|-100.5337|pentecostal||Oberlin|KS|67749|(785) 475-3145|http://www.ag.org/
+o154244321743393|Gateway Fellowship|39.1268|-100.8437||806 E 2nd St|Oakley|KS|67748|(785) 671-4020|http://gatewayoakley.com/
+o160666270432751|Seventh Day Adventist Church|39.8204|-100.5252|adventist|120 S East Ave|Oberlin|KS|67749|(785) 475-3341|http://www.adventist.org
+o208623088405191|Grinnell United Methodist Church|39.1220|-100.6295|methodist|402 S Adams St|Grinnell|KS|67738|(785) 754-3999
+o212022301877932|Rexford Community Church|39.4685|-100.7434|nondenom|205 Main St|Rexford|KS|67753|(785) 687-3305
+o217183302101776|Hoxie Baptist Temple|39.3508|-100.4415|baptist|1000 Valley Ave|Hoxie|KS|67740|(785) 675-3433
+o220568642716432|Sacred Heart Catholic Church|39.5405|-100.5650|catholic|202 S Missouri Ave|Selden|KS|67757|(785) 475-3103
+o220790666054240|St John's Lutheran Church|39.8256|-100.5231|lutheran|510 N Wilson Ave|Oberlin|KS|67749|(785) 475-2333|http://stjohnsoberlin.com/
+o231787152130921|Immanuel Lutheran Church|39.1325|-100.8522|lutheran|206 E 7th St|Oakley|KS|67748|(785) 672-3833|http://Lcms.org/
+o234651823787578|United Methodist Church|39.1318|-100.8640|methodist|611 Maple Ave|Oakley|KS|67748|(785) 672-3275|https://ljumc.org
+o238730359230830|Jennings United Methodist Church|39.6796|-100.2943|methodist|202 S Topeka Ave|Jennings|KS|67643|(785) 678-2638|http://www.umc.org
+o241531054799109|United Christian Church|39.1258|-100.8538||117 Center Ave|Oakley|KS|67748|(785) 671-1241
+o27905720415177|St Agnes Educational Center|39.1134|-100.4678|catholic|289 Cedar St|Grainfield|KS|67737|(785) 673-5550|http://www.lovesmalltownamerica.com/
+o29398784417514|Iglesia De Dios La Cosecha|39.1292|-100.8522||200 E 4th St|Oakley|KS|67748|(620) 927-0798||||es
+o5507298058903|Christian Fellowship Church|39.3533|-100.4297||2008 Sheridan Ave|Hoxie|KS|67740|(785) 675-8260|http://www.hoxiechristianfellowship.com
+o56069884995951|Oberlin United Methodist Church|39.8210|-100.5320|methodist|102 N Cass Ave|Oberlin|KS|67749|(785) 475-3067
+o56719117806643|Church of Christ|39.8187|-100.5324|churchofchrist|226 S Beaver Ave|Oberlin|KS|67749|(785) 475-3259|http://www.church-of-christ.org
+o59517452522601|United Methodist Church|39.1136|-100.4638|methodist|211 E 3rd St|Grainfield|KS|67737|(785) 673-4265|http://www.umc.org
+o73019566892956|Catholic Parish Center|39.1233|-100.6322|catholic|302 S Monroe St|Grinnell|KS|67738|(785) 824-3218|https://govecountycatholicparishes.org
+o79117989508582|Selden United Methodist Church|39.5431|-100.5662|methodist|261 Illinois Ave|Selden|KS|67757|(620) 381-4721
+o879067541888|Sacred Heart Catholic Church|39.1142|-100.3580|catholic|202 Cottonwood St|Park|KS|67751|(785) 673-4684|https://govecountycatholicparishes.org/sacred-heart-
+o97254361409609|Church Of The Brethren|39.0653|-100.2379|mennonite|700 Grant St|Quinter|KS|67752|(785) 754-3630|https://brethren.org
 w1032069758|Saint Martins Church|39.3388|-100.5942|||Hoxie|KS
-w181212703|First Presbyterian Church|39.3542|-100.4404|presbyterian||Hoxie|KS
-w181212708|Hoxie United Methodist Church|39.3553|-100.4390|methodist||Hoxie|KS
+w181212703|First Presbyterian Church|39.3542|-100.4404|presbyterian|1101 Sheridan Ave|Hoxie|KS|67740|(785) 675-3436|http://www.first-pres.org
+w181212708|Hoxie United Methodist Church|39.3553|-100.4390|methodist|1325 15th St|Hoxie|KS|67740|(785) 677-3946|http://www.umc.org
 w181212714|Saint Frances Xavier Cabrini Church|39.3556|-100.4330|catholic|924 17th Street|Hoxie|KS|67740|(785) 675-3300|https://hoxieseguinparishes.org/
-w548220330|Church of Christ|39.3580|-100.4349|churchofchrist||Hoxie|KS
+w548220330|Church of Christ|39.3580|-100.4349|churchofchrist||Hoxie|KS||(785) 657-7444|https://youtube.com/@hoxiechurch
 w854391595|Old Order German Baptist Church|39.0305|-100.2052|baptist||Quinter|KS
 w886022081|Quinter Reformed Presbyterian Church|39.0649|-100.2365|reformed|719 Gove Street|Quinter|KS|67752||http://www.quinter.rpc.org|Su 11:00, 17:30

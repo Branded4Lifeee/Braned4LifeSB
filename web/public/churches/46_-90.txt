@@ -1,5 +1,5 @@
-n2494402251|St. Albert Catholic Church|46.1602|-89.2244|catholic||Land O' Lakes|WI
-n2494462419|Our Lady Queen of Peace Catholic Church|46.1239|-89.8687|catholic||Winchester|WI
+n2494402251|St. Albert Catholic Church|46.1602|-89.2244|catholic|4351 Co Hwy B|Land O' Lakes|WI|54540|(715) 547-3558|http://Saintsalbertandmary.org/
+n2494462419|Our Lady Queen of Peace Catholic Church|46.1239|-89.8687|catholic||Winchester|WI||(715) 543-8428|https://catholicdos.org
 n2494578222|St. Rita Catholic Church|46.2466|-89.7262|catholic||Winchester|WI
 n353994549|Agate Church|46.4761|-89.0496|||Ewen|MI
 n353997209|Notre Dame Church|46.2266|-89.5243|||Boulder Junction|MI
@@ -9,42 +9,55 @@ n353998566|Saint John Church|46.1716|-89.1971|||Land O' Lakes|MI
 n353998825|Gospel Mission Church|46.4130|-89.0854|||Watersmeet|MI
 n354011993|Calvary Temple Assembly of God Church|46.4992|-89.0117|pentecostal|||MI
 n354011997|Trinity Lutheran Church|46.5919|-89.5692|lutheran||Bergland|MI
-n354012457|Bethany Lutheran Church|46.5346|-89.1845|lutheran||Ewen|MI
+n354012457|Bethany Lutheran Church|46.5346|-89.1845|lutheran|5344 M-28|Ewen|MI|49912|(906) 827-3529
 n354012460|First Apostolic Lutheran Church|46.5294|-89.1161|lutheran||Ewen|MI
 n354012483|Our Saviour Lutheran Church|46.5289|-89.1161|lutheran||Ewen|MI
-n354012545|Baptist Church|46.8644|-89.3033|baptist||Ontonagon|MI
+n354012545|Baptist Church|46.8644|-89.3033|baptist|615 Greenland Rd|Ontonagon|MI|49953|(906) 884-2453|https://ontonagonbaptistchurch.com
 n354012556|Seventh Day Adventist Church|46.7846|-89.1031|adventist||Greenland|MI
 n354012586|Faith Lutheran Church|46.7512|-89.5864|lutheran||Ontonagon|MI
-n354012593|Saint Pauls Lutheran Church|46.7647|-89.0875|lutheran||Mass City|MI
+n354012593|Saint Pauls Lutheran Church|46.7647|-89.0875|lutheran||Mass City|MI||(906) 883-3602
 n354012628|Saint Mary's Church|46.7352|-89.1774|||Rockland|MI
 n354012652|Trinity Lutheran Church|46.4814|-89.0119|lutheran|||MI
 n354012755|Saint Catherine Catholic Church|46.3828|-89.6956|catholic||Marenisco|MI
 n354012795|Immaculate Conception Church|46.2506|-89.2925|catholic||Watersmeet|MI
 n354012814|Watersmeet Baptist Church|46.2717|-89.2000|baptist||Watersmeet|MI
 n354012843|Sacred Heart Church|46.5364|-89.2814|catholic||Ewen|MI
-n354012859|First Lutheran Church|46.5489|-89.2922|lutheran||Ewen|MI
-n354012866|Greenland United Methodist Church|46.7775|-89.1014|methodist||Greenland|MI
+n354012859|First Lutheran Church|46.5489|-89.2922|lutheran||Ewen|MI||(906) 988-2318|http://www.flcpittsburgh.org
+n354012866|Greenland United Methodist Church|46.7775|-89.1014|methodist||Greenland|MI|||http://www.greenlandhills.org/
 n354013249|Grace Open Church|46.4703|-89.9953|||Wakefield|MI
 n5654469898|Northern Lakes Baptist Church|46.1592|-89.2053|baptist|6464 US 45|Land O' Lakes|WI|54540
 n9454257922|Trinity Lutheran Church (LCMS)|46.1105|-89.6373|lutheran|5434 Church Street|Boulder Junction|WI|54512|(715) 385-2267
-w331958888|Ely Memorial Church|46.1619|-89.2219|||Land O' Lakes|WI
-w356897474|Calvary Baptist Church|46.5917|-89.5678|baptist|201 Pine Street|Bergland|MI|49910
+o107130272291659|Conover Evangelical Free Church|46.0271|-89.2598||3725 US-45|Conover|WI|54519|(715) 479-4327|http://conoverefc.com/contactus
+o171617607840109|United Methodist Church|46.8771|-89.3081|methodist|1101 Pine St|Ontonagon|MI|49953|(906) 884-2789|http://www.umc.org
+o207528428058785|Bruce Crossing Bible Church|46.5366|-89.1803|nondenom|Maplewood Rd|Bruce Crossing|MI|49912|(906) 827-3614|http://www.brucecrossingbiblechurch.com/
+o229037301523018|Immaculate Conception of the Blessed Virgin Mary Catholic Church, Watersmeet|46.2681|-89.1767|catholic|E23933 D Ave|Watersmeet|MI|49969|(906) 265-4557|https://catholicyooperfaithful.org/
+o240227521480381|Land O Lakes Bible Church|46.1316|-89.2127|nondenom|5935 US-45|Land O Lakes|WI|54540|(715) 547-3183|https://linktr.ee/landolakesbible
+o244008377116561|St Paul's United Methodist Church|46.7332|-89.1794|methodist|50 National Ave|Rockland|MI|49960|(906) 886-2851|http://www.umc.org
+o247672526474413|First Lutheran Church|46.5067|-89.2412|lutheran||Ewen|MI|||http://www.flcpittsburgh.org/
+o251870202446795|Living Hope Church|46.2328|-89.8766||1010 CR-O|Presque Isle|WI|54557|(906) 932-0235|http://livinghopesermons.com/
+o272776573041143|Greenland Seventh-day Adventist Church|46.7797|-89.0720|adventist|31369 N. Firesteel Road|Greenland|MI|49929|(440) 225-1645|https://greenlandmi.adventistchurch.org/
+o50821328680107|Ewen United Methodist Church|46.5926|-89.5592|methodist|621 M-28|Ewen|MI|49925||http://archives.umc.org/directory/churchdetails.asp
+o64660084596451|Bethel Lutheran Chapel|46.2476|-89.7306|lutheran|11611-11613|Presque Isle|WI|54557|(715) 385-2267
+o8542066645130|St. John's Lutheran Church|46.0643|-89.0807|lutheran|2216 WI-17|Phelps|WI|54554|(715) 479-8307|http://stjohnphelps.org/
+o89254478581153|Sacred Heart Catholic Church|46.5311|-89.2829|catholic|201 Birch St|Ewen|MI|49925|(906) 988-2310|http://www.dioceseofmarquette.org/parish.asp
+w331958888|Ely Memorial Church|46.1619|-89.2219||4302 County Rd B|Land O' Lakes|WI|54540|(715) 547-3890|http://www.elyucc.org
+w356897474|Calvary Baptist Church|46.5917|-89.5678|baptist|201 Pine Street|Bergland|MI|49910|(906) 575-3491
 w360440999|Grace Baptist Church|46.4728|-89.9409|baptist|512 Sunday Lake Street|Wakefield|MI|49968
-w360441271|Immaculate Conception Church|46.4740|-89.9428|catholic|407 Ascherman Avenue|Wakefield|MI|49968
-w360443070|Calvary Baptist Church|46.4731|-89.9309|baptist|1201 Peters Street|Wakefield|MI|49968||https://baptistwakefield.org/
-w360444122|All Saints Lutheran Church|46.4780|-89.9321|lutheran|1202 Putnam Street|Wakefield|MI|49968
-w360445485|Wakefield United Methodist Church|46.4764|-89.9379|methodist|706 Putnam Street|Wakefield|MI|49968
-w360952900|Ontonagon United Methodist Church|46.8703|-89.3125|methodist|109 Greenland Road|Ontonagon|MI|49953
-w360955285|Redeemer Free Lutheran Church|46.8671|-89.3135|lutheran|315 Steel Street|Ontonagon|MI|49953
+w360441271|Immaculate Conception Church|46.4740|-89.9428|catholic|407 Ascherman Avenue|Wakefield|MI|49968|(906) 667-0952|http://immaculateconceptionchurch.com
+w360443070|Calvary Baptist Church|46.4731|-89.9309|baptist|1201 Peters Street|Wakefield|MI|49968|(906) 229-5207|https://baptistwakefield.org/
+w360444122|All Saints Lutheran Church|46.4780|-89.9321|lutheran|1202 Putnam Street|Wakefield|MI|49968|(906) 224-8421|http://psalmshared.org/
+w360445485|Wakefield United Methodist Church|46.4764|-89.9379|methodist|706 Putnam Street|Wakefield|MI|49968|(906) 224-7031
+w360952900|Ontonagon United Methodist Church|46.8703|-89.3125|methodist|109 Greenland Road|Ontonagon|MI|49953|(906) 884-4556|http://www.umc.org
+w360955285|Redeemer Free Lutheran Church|46.8671|-89.3135|lutheran|315 Steel Street|Ontonagon|MI|49953|(906) 884-4028|https://redeemerfree.com/
 w360955286|Assembly of God Church|46.8699|-89.3141|pentecostal|104 North Steel Street|Ontonagon|MI|49953
 w360995560|Episcopal Church of the Ascension|46.8742|-89.3167|episcopal|501 Houghton Street|Ontonagon|MI|49953
 w360996475|Apostolic Lutheran Church|46.8734|-89.3167|lutheran|503 Michigan Street|Ontonagon|MI|49953
-w360998281|Saint Paul Lutheran Church|46.8712|-89.3129|lutheran|107 East River Street|Ontonagon|MI|49953
-w361015184|Siloa Lutheran Church|46.8707|-89.3109|lutheran|218 East River Street|Ontonagon|MI|49953
-w361016557|Holy Family Catholic Church|46.8735|-89.3077|catholic|515 Pine Street|Ontonagon|MI|49953
+w360998281|Saint Paul Lutheran Church|46.8712|-89.3129|lutheran|107 East River Street|Ontonagon|MI|49953|(906) 884-4788|http://stpaullutheranchurch80.placeweb.site
+w361015184|Siloa Lutheran Church|46.8707|-89.3109|lutheran|218 East River Street|Ontonagon|MI|49953|(906) 884-2655
+w361016557|Holy Family Catholic Church|46.8735|-89.3077|catholic|515 Pine Street|Ontonagon|MI|49953|(906) 884-2569|https://holyfamilycatholicchurchdalecity.org
 w417417073|Saint Judes Catholic Church|46.7525|-89.5811|catholic||Ontonagon|MI
 w417417075|White Pine United Methodist Church|46.7510|-89.5849|methodist|9 Tamarack Street|White Pine|MI|49971|(906) 885-5419|http://whitepinecommunityumc.org/
-w429979420|St. Mary Catholic Church|46.0650|-89.0836|catholic||Phelps|WI
-w854253315|Manitowish Waters Community Church|46.1281|-89.8865|nondenom||Winchester|WI
-w856199170|St. Anne Catholic Church|46.1109|-89.6389|catholic||Boulder Junction|WI
-w859722133|Twin Lakes Bible Church|46.0327|-89.1454|nondenom||Phelps|WI
+w429979420|St. Mary Catholic Church|46.0650|-89.0836|catholic|4494 Town Hall Rd|Phelps|WI|54554|(715) 547-3558|http://www.NorthernLakesCatholics.org/
+w854253315|Manitowish Waters Community Church|46.1281|-89.8865|nondenom||Winchester|WI||(715) 543-2998|http://www.mwcpc.org/
+w856199170|St. Anne Catholic Church|46.1109|-89.6389|catholic|10315 Main St|Boulder Junction|WI|54512|(715) 385-2390|https://ncc.weconnect.com/
+w859722133|Twin Lakes Bible Church|46.0327|-89.1454|nondenom|3245 WI-17|Phelps|WI|54554|(715) 545-2791

@@ -1,12 +1,12 @@
-n12942208299|St. Joseph Catholic Church|45.5381|-100.4364|catholic||Mobridge|SD
+n12942208299|St. Joseph Catholic Church|45.5381|-100.4364|catholic|518 2nd Ave W|Mobridge|SD|57601|(605) 845-2100|https://www.sfcatholic.org/
 n12942208309|New Freedom Baptist Church|45.5368|-100.4256|baptist||Mobridge|SD
 n12942208317|Lakeside Bible Church|45.5356|-100.3857|nondenom||Mobridge|SD
-n12947217586|St. Paul's Lutheran Church|45.7266|-100.0663|lutheran||Mound City|SD
+n12947217586|St. Paul's Lutheran Church|45.7266|-100.0663|lutheran|319 Custer St|Mound City|SD|57646|(605) 649-7792|http://stpaullutheranchurchannapolis.org/
 n12947217589|St. Michael Catholic Church|45.8352|-100.0703|catholic||Herreid|SD
-n12947217590|Herreid Baptist Church|45.8357|-100.0709|baptist||Herreid|SD
+n12947217590|Herreid Baptist Church|45.8357|-100.0709|baptist|208 Elm St|Herreid|SD|57632|(605) 437-2365|http://www.herreidbaptist.com
 n12947217591|Peace Lutheran Church|45.8366|-100.0687|lutheran||Herreid|SD
-n12947217592|Assembly of God Church|45.8381|-100.0710|pentecostal||Herreid|SD
-n12947217594|First Reformed Church|45.8391|-100.0686|reformed||Herreid|SD
+n12947217592|Assembly of God Church|45.8381|-100.0710|pentecostal|512 Elm St NW|Herreid|SD|57632|(605) 437-2656|http://www.ag.org/
+n12947217594|First Reformed Church|45.8391|-100.0686|reformed|601 Main St|Herreid|SD|57632|(605) 437-2209
 n357080813|Ascension Church|45.3586|-100.3949|||Mobridge|SD
 n357082276|Emmanuel Church|45.2669|-100.8557|||Timber Lake|SD
 n357082742|German Congregational Church|45.6372|-100.2140|ucc||Glenham|SD
@@ -24,13 +24,28 @@ n357097789|Saint John the Evangelist Church|45.3305|-100.6123|||Mobridge|SD
 n357097791|Whitehorse Catholic Church|45.2705|-100.8865|catholic||Timber Lake|SD
 n357099310|Saint Basils Church|45.0372|-100.8932|||Eagle Butte|SD
 n357099329|Saint Josephs Church|45.0847|-100.7976||||SD
-n5109732436|United Congregational Church|45.5430|-100.4432|ucc|1001 6th Avenue West|Mobridge|SD
+n5109732436|United Congregational Church|45.5430|-100.4432|ucc|1001 6th Avenue West|Mobridge|SD|57601|(605) 845-2931|http://mobridgeucc.com
 n5109758424|Sacred Word Lutheran Church|45.5418|-100.4494|lutheran||Mobridge|SD
-n9888574456|Cornerstone Community Church|45.5475|-100.4336|nondenom||Mobridge|SD
+n9888574456|Cornerstone Community Church|45.5475|-100.4336|nondenom|1510 N Main St E|Mobridge|SD|57601|(605) 845-7779|http://cornerstonemobridge.org/
+o101752148560434|St James Episcopal Church|45.5407|-100.4337|episcopal|802 N Main St E|Mobridge|SD|57601|(605) 845-3281|http://www.episcopalchurch.org/parish/st-james-episcopal-church-mobridge-sd
+o103960789261662|Pollock Lutheran Church|45.9005|-100.2914|lutheran|318 Oahe St|Pollock|SD|57648|(605) 889-2898
+o133056861664553|Selby Methodist Church|45.5053|-100.0335|methodist|3301 4th Ave|Selby|SD|57472|(605) 649-7889|http://www.umc.org
+o149506331049478|Ducheneaux Chapel|45.0441|-100.3135||hwy 212|Gettysburg|SD|57442|(406) 493-4693
+o154347241763431|Family Worship Center|45.5492|-100.4500||1708 W Grand Crossing|Mobridge|SD|57601|(605) 845-3214|http://www.fwcmobridgesd.com/
+o189798499570063|Norway Lutheran Church|45.6552|-100.1930|lutheran|12052 300TH Ave|Glenham|SD|57631|(605) 762-3230|https://www.elca.org
+o205584101476596|Saint John's Lutheran Church|45.5058|-100.0348|lutheran|3205 5th Ave|Selby|SD|57472|(605) 649-7718
+o215478325629159|St Anthony Catholic Church|45.5022|-100.0298|catholic|7209 5 Ave|Selby|SD|57472|(605) 649-6338
+o240682739864571|First Baptist Church|45.5380|-100.4336|baptist|512 N Main St|Mobridge|SD|57601|(605) 845-2178|https://www.abc-usa.org
+o273406310508871|St. Peter's Episcopal Church|45.8128|-100.8153|episcopal|307 3rd Ave W|McLaughlin|SD|57642|(605) 730-0626
+o274315338579048|Good News Assembly of God|45.8124|-100.8153|pentecostal|410 3rd Ave W|McLaughlin|SD|57642|(605) 823-4462|http://www.ag.org
+o38477592584971|Pollock Memorial Presbyterian Church|45.9008|-100.2902|presbyterian|616 C Ave|Pollock|SD|57648|(605) 889-2830|http://www.pollockpca.com/
+o40143584582078|Mobridge Methodist Church|45.5364|-100.4381|methodist|320 4th Ave W|Mobridge|SD|57601|(605) 649-7888|https://globalmethodist.org/
+o42783829114603|Mossman Cemetary|45.0377|-100.8951|catholic||Ridgeview|SD
+o79530162713662|Selby Bible Church|45.5086|-100.0286|nondenom|308 Dakota St|Selby|SD|57472||http://www.selbybiblechurch.org/
 w1243825927|Saint Elizabeth's Episcopal Church|45.6379|-100.5196|episcopal||Wakpala|SD
 w1268851085|Bethany Church|45.5780|-100.1199|||Selby|SD
 w1353248370|Redeemer Lutheran Church|45.8137|-100.8118|lutheran||McLaughlin|SD
 w1435774500|Saint Benedict Church|45.8513|-100.4601|||Kenel|SD
-w1530389102|Trinity Lutheran Church|45.5421|-100.4321|lutheran||Mobridge|SD
-w1530391789|Zion Lutheran Church|45.5419|-100.4417|lutheran|620 9th Street West|Mobridge|SD
+w1530389102|Trinity Lutheran Church|45.5421|-100.4321|lutheran|918 1st Ave E|Mobridge|SD|57601|(605) 845-7818|http://www.trinitylutheranmobridge.org/
+w1530391789|Zion Lutheran Church|45.5419|-100.4417|lutheran|620 9th Street West|Mobridge|SD|57601|(605) 845-3704|http://www.zionmobridge.org/
 w424753046|Holy Rosary Catholic Church|45.4738|-100.7294|catholic|200 1st Street|Trail City|SD|57657|(605) 865-3653

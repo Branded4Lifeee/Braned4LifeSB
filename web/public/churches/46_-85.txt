@@ -1,5 +1,5 @@
 n10743962854|Sault Ste. Marie Seventh-day Adventist Church|46.4914|-84.3594|adventist|501 West Easterday Avenue|Sault Ste. Marie|MI
-n353916332|Bethel Church|46.0021|-84.3635|lutheran|217 N M-129|Cedarville|MI|49719
+n353916332|Bethel Church|46.0021|-84.3635|lutheran|217 N M-129|Cedarville|MI|49719|(906) 484-2280|http://www.cedarvillebethel.com/
 n353930871|Finnish Church|46.3756|-84.4575|||Dafter|MI
 n353939888|Holy Angel Church|46.5274|-84.1513|||Garden River First Nation|MI
 n353951353|McCarron Church|46.3392|-84.2803|||Sault Ste. Marie|MI
@@ -7,57 +7,71 @@ n353955518|Nativity Church|46.4892|-84.3837|||Sault Ste. Marie|MI
 n353961424|Pine Grove Church|46.4197|-84.4009|||Sault Ste. Marie|MI
 n353964275|Sacred Heart Church|46.4625|-84.2448|catholic||Sault Ste. Marie|MI
 n353969811|Saint Mathias Church|46.1509|-84.2598|||Pickford|MI
-n353970310|Saint Stanislaus Church|46.0583|-84.0953|||De Tour Village|MI
+n353970310|Saint Stanislaus Church|46.0583|-84.0953|catholic|12841 E Traynor Rd|De Tour Village|MI|49736|(906) 297-5211
 n353971438|Saints John and Anne Church|46.3936|-84.2075|||Sault Ste. Marie|MI
 n353992840|Brethren Church|46.1722|-84.9156|mennonite||Trout Lake|MI
 n353994327|Apostolic Church|46.1981|-84.5931|pentecostal||Rudyard|MI
 n353998738|Christian Reform Church|46.2459|-84.5928|||Rudyard|MI
 n353999197|Community Church|46.3550|-84.9690|nondenom||Hulbert|MI
 n354015283|Northern Light Assembly of God Church|46.2625|-84.4672|pentecostal||Kincheloe|MI
-n354017700|Saint George Greek Orthodox Church|46.4966|-84.3467|orthodox|511 Court Street|Sault Ste. Marie|MI||(906) 632-6351|https://www.stgeorgessm.mi.goarch.org/
-n354017702|First Church of Christ|46.4990|-84.3505|churchofchrist||Sault Sainte Marie|MI
-n354017710|Saint Barnabas Lutheran Church|46.4789|-84.3534|lutheran||Sault Sainte Marie|MI
-n354017714|First Congregational Church|46.4044|-84.5722|ucc||Brimley|MI
-n354017719|Brimley Baptist Church|46.4019|-84.5719|baptist||Brimley|MI
+n354017700|Saint George Greek Orthodox Church|46.4966|-84.3467|orthodox|511 Court Street|Sault Ste. Marie|MI|49783|(906) 632-6351|https://www.stgeorgessm.mi.goarch.org/
+n354017702|First Church of Christ|46.4990|-84.3505|churchofchrist|300 W Spruce St|Sault Sainte Marie|MI|49783|(906) 632-6511|https://www.saultchurch.com/
+n354017710|Saint Barnabas Lutheran Church|46.4789|-84.3534|lutheran||Sault Sainte Marie|MI||(906) 632-7796|https://saintbarnabas-saultsaintemarie.org
+n354017714|First Congregational Church|46.4044|-84.5722|ucc|6984 M-221|Brimley|MI|49715|(906) 248-5716|http://www.brimleychurch.org
+n354017719|Brimley Baptist Church|46.4019|-84.5719|baptist||Brimley|MI||(443) 798-8766|http://www.brimleyworship.com/
 n354017730|Open Door Baptist Church|46.4820|-84.3542|baptist||Sault Sainte Marie|MI
-n354017737|Church of Christ|46.4855|-84.3556|churchofchrist||Sault Sainte Marie|MI
+n354017737|Church of Christ|46.4855|-84.3556|churchofchrist|201 W 8th Ave|Sault Sainte Marie|MI|49783|(906) 632-9495|https://sites.google.com/view/west8thavenuechurchofchrist/home
 n354017743|Apostolic Lutheran Church|46.4834|-84.3554|lutheran||Sault Sainte Marie|MI
-n354017746|Faith Lutheran Church|46.4867|-84.3547|lutheran||Sault Sainte Marie|MI
-n354017750|Calvary Baptist Church|46.4791|-84.3484|baptist||Sault Sainte Marie|MI
+n354017746|Faith Lutheran Church|46.4867|-84.3547|lutheran|1600 Park St|Sault Sainte Marie|MI|49783|(906) 632-7246|http://faithlutheransaultstemarie.org/
+n354017750|Calvary Baptist Church|46.4791|-84.3484|baptist|2301 Young St|Sault Sainte Marie|MI|49783|(906) 632-7941|http://calvarysault.org/
 n354017753|Sault Ste Marie Living Word Church|46.4658|-84.3536|||Sault Ste. Marie|MI
-n354017762|First Baptist Church|46.4823|-84.3506|baptist||Sault Sainte Marie|MI
-n354017777|Presbyterian Church|46.4948|-84.3466|presbyterian||Sault Sainte Marie|MI
+n354017762|First Baptist Church|46.4823|-84.3506|baptist|1901 John St|Sault Sainte Marie|MI|49783|(906) 632-6371|http://www.abc-usa.org
+n354017777|Presbyterian Church|46.4948|-84.3466|presbyterian|555 Bingham Ave|Sault Sainte Marie|MI|49783|(906) 632-7771|http://soopresbyterian.org/
 n354017784|Sault Ste Marie Wesleyan Church|46.4917|-84.3447|methodist||Sault Sainte Marie|MI
 n354017788|His House Christian Fellowship|46.4914|-84.3602|||Sault Sainte Marie|MI
-n354017792|Free Methodist Church|46.4878|-84.3600|methodist||Sault Sainte Marie|MI
-n354017795|Saint James Episcopal Church|46.4957|-84.3460|episcopal||Sault Sainte Marie|MI
-n354017799|Community Baptist Church|46.4875|-84.3400|baptist||Sault Sainte Marie|MI
+n354017792|Free Methodist Church|46.4878|-84.3600|methodist|505 W 4th Ave|Sault Sainte Marie|MI|49783|(906) 632-9341|http://freemethodistchurch11.placeweb.site
+n354017795|Saint James Episcopal Church|46.4957|-84.3460|episcopal|533 Bingham Ave|Sault Sainte Marie|MI|49783|(906) 632-2451|http://stjames533.com/
+n354017799|Community Baptist Church|46.4875|-84.3400|baptist|1006 E 4th Ave|Sault Sainte Marie|MI|49783|(906) 632-7214|http://www.soochurch.com/
 n354017801|Church of the Nazarene|46.4833|-84.3381|nazarene||Sault Sainte Marie|MI
-n354017806|Algonquin United Methodist Church|46.4883|-84.3872|methodist||Sault Ste. Marie|MI
-n354017810|Saint Joseph Church|46.4875|-84.3453|||Sault Sainte Marie|MI
+n354017806|Algonquin United Methodist Church|46.4883|-84.3872|methodist|1604 W 4th Ave|Sault Ste. Marie|MI|49783|(906) 632-8672|http://cumcsoo.org/
+n354017810|Saint Joseph Church|46.4875|-84.3453|catholic|606 E 4th Ave|Sault Sainte Marie|MI|49783|(906) 632-9625|http://stjosephssm.org/
 n354017813|Faith Baptist Church|46.4583|-84.3406|baptist||Sault Ste. Marie|MI
-n354017817|Saint Isaac Jogues Catholic Church|46.4811|-84.3250|catholic||Sault Ste. Marie|MI
-n354017965|Donaldson Presbyterian Church|46.3164|-84.3642|presbyterian||Dafter|MI
-n354017984|Holy Family Church|46.2891|-84.2687|||Sault Ste. Marie|MI
+n354017817|Saint Isaac Jogues Catholic Church|46.4811|-84.3250|catholic|1529 Marquette Ave|Sault Ste. Marie|MI|49783|(906) 632-9625|http://dioceseofmarquette.org/stisaacsault
+n354017965|Donaldson Presbyterian Church|46.3164|-84.3642|presbyterian|13036 M-129|Dafter|MI|49783|(906) 632-0569|http://www.pcusa.org
+n354017984|Holy Family Church|46.2891|-84.2687|catholic|4585 E 15 Mile Rd|Sault Ste. Marie|MI|49710|(906) 632-7682
 n354018004|Presbyterian Church|46.2324|-84.5963|presbyterian||Rudyard|MI
-n354018008|Rudyard Bible Church|46.2328|-84.5939|nondenom||Rudyard|MI
-n354018437|Saint James Lutheran Church|46.2289|-84.5947|lutheran||Rudyard|MI
-n354018461|Saint Joseph Roman Catholic Church|46.2306|-84.6094|catholic||Rudyard|MI
+n354018008|Rudyard Bible Church|46.2328|-84.5939|nondenom|11124 West Main Street|Rudyard|MI|49780|(906) 478-4691|http://www.rudyardbiblechurch.org/
+n354018437|Saint James Lutheran Church|46.2289|-84.5947|lutheran|11118 W 3rd St|Rudyard|MI|49780|(906) 478-3045|https://give.tithe.ly/
+n354018461|Saint Joseph Roman Catholic Church|46.2306|-84.6094|catholic|11509 W H 40|Rudyard|MI|49780|(906) 478-4331
 n354018494|New Hope Community Church|46.2676|-84.4543|nondenom||Kincheloe|MI
-n354018541|Pickford Presbyterian Church|46.1586|-84.3608|presbyterian||Pickford|MI
+n354018541|Pickford Presbyterian Church|46.1586|-84.3608|presbyterian|115 E John St|Pickford|MI|49774|(906) 647-2595|http://www.pickfordpresbyterianchurch.com/
 n354018568|United Methodist Church|46.1569|-84.3608|methodist||Pickford|MI
-n354018676|Baptist Pioneer Mission|46.2581|-84.4322|baptist||Kincheloe|MI
+n354018676|Baptist Pioneer Mission|46.2581|-84.4322|baptist|3255 M-80|Kincheloe|MI|49752|(906) 495-5203|http://bpmission.org
 n354018681|Stalwart Presbyterian Church|46.0994|-84.2383|presbyterian||Pickford|MI
-n354018693|Fundamental Baptist Church|46.2585|-84.4315|baptist||Kincheloe|MI
+n354018693|Fundamental Baptist Church|46.2585|-84.4315|baptist|3255 M-80|Kincheloe|MI|49752|(906) 495-5200|http://Fbconline.net/
 n354018705|Open Door Baptist Indian Church|46.2744|-84.5150|baptist||Kincheloe|MI
 n354018722|Rosedale Community Church|46.3762|-84.3224|nondenom|1969 East 9 Mile Road|Sault Ste Marie|MI|49783
-n354018778|Saint Francis Xavier Church|46.4072|-84.5719|catholic||Brimley|MI
-n354028686|Newman Center|46.4913|-84.3610|catholic||Sault Sainte Marie|MI
-n354034006|Our Lady of the Snows Parish|46.0025|-84.4217|catholic||Hessel|MI
-n354034014|Hessel Presbyterian Church|46.0055|-84.4280|presbyterian||Hessel|MI
-n354034017|Lighthouse Baptist Church|46.0072|-84.4256|baptist||Hessel|MI
-n354034270|Les Cheneaux Christian Fellowship|46.0028|-84.3736|||Cedarville|MI
+n354018778|Saint Francis Xavier Church|46.4072|-84.5719|catholic|6769 M-221|Brimley|MI|49715|(906) 248-3443|https://catholicchurch.directory/mass-times/mi_brimley_st-francis-xavier-parish
+n354028686|Newman Center|46.4913|-84.3610|catholic|517 W Easterday Ave|Sault Sainte Marie|MI|49783|(906) 632-9625|http://lssucatholic.org/
+n354034006|Our Lady of the Snows Parish|46.0025|-84.4217|catholic|261 S Islandview Rd|Hessel|MI|49745|(906) 484-3825|http://www.dioceseofmarquette.org/ourladyofthesnowhessel
+n354034014|Hessel Presbyterian Church|46.0055|-84.4280|presbyterian|3122 W Cedar St|Hessel|MI|49745|(906) 484-2124|https://us02web.zoom.us/j/4299212142
+n354034017|Lighthouse Baptist Church|46.0072|-84.4256|baptist|90 N 3 Mile Rd|Hessel|MI|49745|(906) 484-2886|http://www.lbchessel.com/
+n354034270|Les Cheneaux Christian Fellowship|46.0028|-84.3736||202 N Blindline Rd|Cedarville|MI|49719|(906) 484-2966|http://www.lccfonline.com/
 n354034594|North Hills Baptist Church|46.0776|-84.4042|baptist|5665 North Chard Road|Pickford|MI|49774|(906) 379-0790||Su 13:30; Th 19:30
+o104235987489513|Community Bible Church Strongs, Eastern UP of Michigan|46.3468|-84.9798|nondenom|29529 W Hungry Hollow Rd|Eckerman|MI|49728|(906) 274-5550|https://upcommunity.church/
+o105625596311659|All Nations Assembly of God|46.3755|-84.5106|pentecostal|7030 M-28|Superior Twp|MI|49715|(906) 322-6070
+o115152843220600|Church of Our Saviour|46.5274|-84.1514|catholic|10189 E Northshore Dr|Sugar Island Twp|MI|49783
+o119758451184824|St Mary's Church|46.4996|-84.3425||320 E Portage Ave|Sault Ste Marie|MI|49783|(906) 632-3381|http://en.wikipedia.org/wiki/index.html
+o121563932135433|U.P. Revival Center|46.2677|-84.4543||66 Cedar Grove Dr|Kincheloe|MI|49788|(906) 495-4673
+o161599811459292|New Horizons Church of the Nazarene|46.1540|-84.3633|nazarene|401 M-129|Pickford|MI|49774|(906) 232-3898|http://www.pickfordnazarene.org/
+o192696568901048|Sault Wesleyan Church|46.4539|-84.3391|methodist|3556 S Seymour Rd|Sault Ste Marie|MI|49783|(906) 635-5361|https://www.youtube.com/@SaultWesleyanChurch/streams
+o192900067911145|North Raber Baptist Church|46.1395|-84.0922|baptist|25205 S Raber Rd|Raber Twp|MI|49736|(906) 647-6613
+o235124958137993|Soo Christian Fellowship|46.4655|-84.3549||2920 Ashmun St|Sault Ste Marie|MI|49783|(906) 632-6941|https://www.soochristianfellowship.com/
+o24348887561623|Rudyard Christian Reformed Church|46.2456|-84.5928|reformed|17970 S Tilson Rd|Rudyard|MI|49780|(906) 478-3204|http://rudyardcrc.org/
+o251280348962729|Bread of Life Church|46.4911|-84.3245||1001 Cedar St|Sault Ste Marie|MI|49783|(906) 253-9808
+o252687078032619|Immanuel Lutheran Church|46.4895|-84.3626|lutheran|615 Washington Way|Sault Ste Marie|MI|49783|(906) 632-2640|http://www.ImmanuelSSM.org/
+o269233284078417|Pickford Global Methodist Church|46.1572|-84.3632|methodist|115 E Church St|Pickford|MI|49774|(906) 647-6195|http://pickfordgmc.org/
+o275471744992586|E-Free Church Sault Campus|46.4823|-84.3508||1901 John St|Sault Ste Marie|MI|49783|(906) 259-7212|http://miefree.org/
 w1593529529|City Bible Church|46.5242|-84.2599|nondenom||Sault Ste. Marie|MI
 w1595752004|Hillside Free Methodist Church|46.5214|-84.2896|methodist||Sault Ste. Marie|MI
 w1597173389|Cornerstone Seventh-day Adventist Church|46.5216|-84.3069|adventist||Sault Ste. Marie|MI
@@ -69,7 +83,7 @@ w585730054|Community of Christ|46.5216|-84.2986|||Sault Ste. Marie|MI
 w597439545|Precious Blood Cathedral|46.5075|-84.3257|catholic|778 Queen Street East|Sault Ste. Marie|MI||(705) 256-8474|https://www.preciousbloodssm.com/
 w598627301|Emmaus Anglican Church|46.5092|-84.2863|episcopal||Sault Ste. Marie|MI
 w598627302|Emmanuel United Church|46.5105|-84.2714|||Sault Ste. Marie|MI
-w600335515|Saint Kateri Tekakwitha Church|46.4473|-84.5967|catholic||Bay Mills|MI
+w600335515|Saint Kateri Tekakwitha Church|46.4473|-84.5967|catholic|12014 W Lakeshore Dr|Bay Mills|MI|49715|(906) 248-3817|http://dioceseofmarquette.org
 w617650975|St. Thomas Anglican Church|46.5192|-84.3443|episcopal||Sault Ste. Marie|MI
 w618913403|First Baptist Church|46.5118|-84.3312|baptist||Sault Ste. Marie|MI
 w619791213|Westminster Presbyterian Church|46.5097|-84.3286|presbyterian||Sault Ste. Marie|MI
@@ -77,5 +91,5 @@ w620954023|City Bible Church|46.5052|-84.3105|nondenom||Sault Ste. Marie|MI
 w711064566|Our Lady of Good Counsel Church|46.5160|-84.3230|catholic|114 MacDonald Avenue|Sault Ste. Marie|MI
 w815522243|St. Gregory the Great Catholic Church|46.5345|-84.3540|catholic||Sault Ste. Marie|MI
 w815894898|St. Jerome Catholic Church|46.5112|-84.2925|catholic||Sault Ste. Marie|MI
-w95348752|Central United Methodist Church|46.4977|-84.3466|methodist||Sault Sainte Marie|MI
-w95373363|Holy Name of Mary Catholic Church|46.4981|-84.3413|catholic|337 Maple Street|Sault Ste Marie|MI|49783||http://holymarywebsite.org/
+w95348752|Central United Methodist Church|46.4977|-84.3466|methodist|111 E Spruce St|Sault Sainte Marie|MI|49783|(906) 632-8672|https://soomethodists.org/give/
+w95373363|Holy Name of Mary Catholic Church|46.4981|-84.3413|catholic|337 Maple Street|Sault Ste Marie|MI|49783|(906) 632-3381|http://holymarywebsite.org/

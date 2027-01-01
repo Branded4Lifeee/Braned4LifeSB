@@ -1,46 +1,109 @@
-n10164873452|Lakeside Community Presbyterian Church|43.5758|-124.1750|presbyterian||Lakeside|OR
-n13848895673|Pioneer United Methodist Church|43.1757|-124.1866|methodist||Coquille|OR
-n13979740959|Riverview Christian Fellowship|43.3734|-124.0958|nondenom|64253 Solari Road|Coos Bay|OR|97420|||Su 10:00
-n1642074431|Madison Street Community Church|43.3871|-124.2715|nondenom||North Bend|OR
-n1887080574|First Baptist Church|43.9891|-124.0994|baptist||Florence|OR
-n1908438343|Resurrection Lutheran|43.9511|-124.1050|lutheran||Florence|OR
-n2309096133|First Baptist Church|43.1188|-124.4036|baptist||Bandon|OR
-n357357493|Hauser Community Church|43.5117|-124.2119|nondenom|69411 Wildwood Road|North Bend|OR|97459
-n357365247|Coos Bay Foursquare Church|43.3656|-124.2172|pentecostal||Coos Bay|OR
-n357365264|College Park Community Church|43.3919|-124.2472|nondenom||North Bend|OR
-n357365270|Bay Area Church of the Nazarene|43.3939|-124.2372|nazarene||North Bend|OR
-n357365286|Arago Community Church|43.1017|-124.1906|nondenom||Myrtle Point|OR
+n10164873452|Lakeside Community Presbyterian Church|43.5758|-124.1750|presbyterian|100 N 8th St|Lakeside|OR|97449|(541) 759-3222|http://communitypresbyterian.com
+n13848895673|Pioneer United Methodist Church|43.1757|-124.1866|methodist|180 N Baxter St|Coquille|OR|97423|(541) 396-4645|https://www.umoi.org/churchdetail/350481
+n13979740959|Riverview Christian Fellowship|43.3734|-124.0958|nondenom|64253 Solari Road|Coos Bay|OR|97420|(541) 269-0907|https://linktr.ee/riverviewcf|Su 10:00
+n1642074431|Madison Street Community Church|43.3871|-124.2715|nondenom|417 Madison St|North Bend|OR|97420|(541) 888-6233
+n1887080574|First Baptist Church|43.9891|-124.0994|baptist|1935 25th St|Florence|OR|97439|(541) 997-7660|https://www.firstbaptistflorence.org/
+n1908438343|Resurrection Lutheran|43.9511|-124.1050|lutheran|85294 Highway 101|Florence|OR|97439|(541) 997-8038|http://puppro.wixsite.com/rlcflorence
+n2309096133|First Baptist Church|43.1188|-124.4036|baptist|860 2nd St SE|Bandon|OR|97411|(541) 347-2273|http://www.bandonfirstbaptistchurch.com/
+n357357493|Hauser Community Church|43.5117|-124.2119|nondenom|69411 Wildwood Road|North Bend|OR|97459|(541) 756-2591|http://www.hauserchurch.org
+n357365247|Coos Bay Foursquare Church|43.3656|-124.2172|pentecostal|466 Donnelly Ave|Coos Bay|OR|97420|(541) 269-1821|https://www.ba4.org/
+n357365264|College Park Community Church|43.3919|-124.2472|nondenom|2548 Newmark St|North Bend|OR|97459|(541) 756-4214|http://www.collegepark4u.org
+n357365270|Bay Area Church of the Nazarene|43.3939|-124.2372|nazarene|1850 Clark St|North Bend|OR|97459|(541) 756-2004|http://www.bayareanaz.com/
+n357365286|Arago Community Church|43.1017|-124.1906|nondenom|54239 Arago Fishtrap Rd|Myrtle Point|OR|97458|(541) 396-4473|https://www.aragocommunitychurch.com
 n4988650194|Broadbent Community Church|43.0091|-124.1463|nondenom||Myrtle Point|OR
-n4990550440|Bridge Community Church|43.0263|-124.0104|nondenom||Myrtle Point|OR
-n5136791729|Faith Lutheran Church|43.3967|-124.2237|lutheran|2741 Sherman Avenue|North Bend|OR|97459|(541) 756-4035
-n8228239920|Reedsport Church of God|43.6925|-124.1216|pentecostal||Reedsport|OR
+n4990550440|Bridge Community Church|43.0263|-124.0104|nondenom|98171 Bridge Ln|Myrtle Point|OR|97458|(541) 572-2055|http://www.bizyellow.com/businesses/bridge-community-church
+n5136791729|Faith Lutheran Church|43.3967|-124.2237|lutheran|2741 Sherman Avenue|North Bend|OR|97459|(541) 756-4035|http://faithlutheran-nb.org/
+n8228239920|Reedsport Church of God|43.6925|-124.1216|pentecostal|2191 Birch Ave|Reedsport|OR|97467|(541) 271-3928|https://www.youtube.com/@ReedsportChurchofGod
+o105140143938884|Grace Church|43.4019|-124.2238||2389 Sherman Ave|North Bend|OR|97459|(541) 404-3279|http://gchurch.us/
+o105984456176232|First Landmark Missionary Baptist Church|43.3860|-124.2516|baptist|2630 34th St|Coos Bay|OR|97420||http://www.coosbayflmbc.org/
+o111318592303982|Florence Christian Church|43.9697|-124.1112|methodist|990 2nd St|Florence|OR|97439|(541) 997-2961|http://florencechurch.com/
+o114283592776339|First Baptist Church|43.3556|-124.2209|baptist|1140 S 10th St|Coos Bay|OR|97420|(541) 267-2439|http://www.firstbaptistcoosbay.com/
+o117382338754705|First Baptist Church|43.4054|-124.2370|baptist|2080 Marion Ave|North Bend|OR|97459|(541) 756-6544|http://fbcnorthbend.org/
+o123794090848377|Church of God of North Bend|43.3913|-124.2285|pentecostal|1067 Newmark St|North Bend|OR|97459|(541) 756-6289|https://church-of-god-of-north-bend.hub.biz/
+o124648344167832|Church of The Nazarene|43.9771|-124.1047|nazarene|1536 12th St|Florence|OR|97439|(541) 997-9020|http://www.florencenaz.org
+o129867798915227|Coos Bay Christian Fellowship|43.3210|-124.2068||61570 Highway 101|Coos Bay|OR|97420|(541) 269-0911|http://coosbayfellowship.org
+o130085125902324|Florence Church of Christ|43.9828|-124.0978|churchofchrist|1833 Tamarack St|Florence|OR|97439|(541) 997-3133|http://church-of-christ.org
+o159403754811764|Calvary Church On The Bay|43.4072|-124.2255||1954 Union Ave|North Bend|OR|97459|(541) 756-1707|http://www.calvaryonthebay.org
+o162315416631231|Apostolic Lighthouse of Reedsport|43.7025|-124.1056|pentecostal|960 Laurel Ave|Reedsport|OR|97467|(541) 271-1209|http://www.oregonbiblequizzing.org
+o165690332912019|Christian Life Fellowship|43.6757|-124.1752||115 8th St|Reedsport|OR|97467|(702) 738-7579
+o168685936123654|Coos Bay Cornerstone|43.3598|-124.2156||886 S 4th St|Coos Bay|OR|97420|(541) 808-9393|http://www.cornerstonenaz.com
+o183473267124260|Lakeside Community Church|43.5868|-124.1799|nondenom|720 N 8th St|Lakeside|OR|97449|(541) 759-4446|http://www.lakesidecommunitychurch.net/
+o186613054918576|Coos Bay Church of Christ|43.3647|-124.2196|churchofchrist|775 Donnelly Ave|Coos Bay|OR|97420|(541) 267-6021|http://www.coosbaychurchofchrist.org
+o188531816049714|Shoreline Community Church|43.3935|-124.2304|nondenom|1251 Clark St|North Bend|OR|97459|(541) 808-0902|http://www.shorelinecc.us/
+o194944391486020|Restoration Worship Center|43.1210|-124.3981||89 North Ave NE|Bandon|OR|97411|(541) 347-4900|http://www.restorationworshipcenter.com/
+o197116482223239|Reedsport Christian Church|43.6943|-124.1276|pentecostal|2795 Frontage Rd|Reedsport|OR|97467|(541) 271-3756|https://www.reedsportchristianchurch.org/
+o197365238414918|Resurrection Lutheran Church|43.4080|-124.2286|lutheran|1890 Monroe Ave Suite A|North Bend|OR|97459|(541) 290-2167|http://resurrectionlutheran.us/resurrectionlutheran.us/welcome.html
+o201030807686006|Sumner Community Church|43.2829|-124.1455|nondenom|95099 Stevens Ln|Coos Bay|OR|97420|(541) 269-0384
+o201208949419321|The Refuge Church of God|43.3686|-124.2184|pentecostal|625 Commercial Ave|Coos Bay|OR|97420|(541) 269-0872|https://www.facebook.com/refugeyouthcoosbay
+o210012960402734|Life Change Church|43.3926|-124.2651||200 Ackerman Ave|Coos Bay|OR|97420|(541) 217-1421|http://www.lifechangechurch.info/
+o215241021342958|Eastside Coast Life Church|43.3645|-124.1981||190 D St|Coos Bay|OR|97420|(458) 230-4184|http://www.coastlife.church/
+o216594588850502|Freedom Fellowship|43.0640|-124.1321||1545 Maple St|Myrtle Point|OR|97458|(541) 572-2622
+o223737100071956|Cross Road Assembly of God|43.9754|-124.1066|pentecostal|1380 10th St|Florence|OR|97439|(541) 997-3533|http://www.florencecrossroadag.org/
+o228972277307029|Connections Community Church|43.3902|-124.2383|nondenom|3491 Broadway Ave|North Bend|OR|97459|(541) 808-3460|http://www.connectionscommchurch.com/
+o229216954328446|Hauser Missionary Baptist Church|43.5042|-124.2154|baptist|69193 Wildwood Rd|North Bend|OR|97459|(541) 404-3636
+o229903259930794|St. Andrew's Episcopal Church|43.9835|-124.0972|episcopal|2135 19th St|Florence|OR|97439|(541) 997-6600|https://standrewsflorence.com/
+o230426481861660|New Life Lutheran Church|43.9850|-124.0983|lutheran|2100 Spruce St|Florence|OR|97439|(541) 997-8113|https://florencenewlifelutheran.org/
+o235096284285008|Seabird Chapel Church of God|43.0989|-124.4243|pentecostal|880 Seabird Dr|Bandon|OR|97411|(541) 347-3731
+o235205074023832|Faith Baptist Church|43.1080|-124.4154|baptist|2952 Oregon Ave SW|Bandon|OR|97411|(541) 347-3589|http://www.fbclafayette.org
+o240678466350145|Emmanuel Episcopal Church|43.3694|-124.2154|episcopal|400 Highland Ave|Coos Bay|OR|97420|(541) 269-5829|http://www.episcopalcoosbay.org/
+o244788001213881|North Bend Church of Christ|43.4017|-124.2365|churchofchrist|2761 Broadway Ave|North Bend|OR|97459|(541) 756-4844|http://churchofchristnb.com/
+o24498923047606|Hope Christian Church|43.4072|-124.2253||1954 Union Ave|North Bend|OR|97459|(541) 297-0309|http://hope-christianchurch.org/
+o246644738003254|Unity By the Bay|43.4050|-124.2253||2100 Union Ave|North Bend|OR|97459|(541) 751-1633|http://www.unitybythebay.com/
+o246941256076246|Charleston Community Baptist Church|43.3407|-124.3251|baptist|63309 Boat Basin Rd|Coos Bay|OR|97420|(541) 888-3795|http://charlestoncbc.com/
+o255990480610898|Lighthouse Temple PCG|43.3796|-124.2849||91529 Oleson Ln|Coos Bay|OR|97420|(541) 808-4484
+o258578048053908|Bandon Seventh-day Adventist Church|43.1143|-124.4099|adventist|10th St SE|Bandon|OR|97411|(541) 297-6575|http://bandonor.adventistchurch.org/
+o26201423048867|Harvest of Faith Family Church|43.3680|-124.2153||131 N 3rd St|Coos Bay|OR|97420|(541) 266-0613
+o267500532331553|South Coast Assembly|43.1117|-124.4151|pentecostal|US-101 &|Bandon|OR|97411|(541) 347-3216|https://south-coast-assembly-or.hub.biz
+o270092005854666|First Christian Church|43.4005|-124.2244|disciples|2420 Sherman Ave|North Bend|OR|97459|(541) 756-5555|https://disciples.org/congregations/claiming-their-names
+o27215356715419|Bill Church|43.1956|-124.1986||1955 N Fir St|Coquille|OR|97423|(541) 396-4095
+o273828198978271|First Presbyterian Church|43.1176|-124.4205|presbyterian|592 Edison Ave SW|Bandon|OR|97411|(541) 347-3672|http://bandonpres.org/
+o3001608908192|Harmony United Methodist Church|43.3683|-124.2278|methodist|123 Ocean Blvd SE|Coos Bay|OR|97420|(541) 267-4410|http://www.harmonyumcoregon.org/
+o30240517799480|Pacific Community Church|43.0647|-124.4145|nondenom|48967 US-101|Bandon|OR|97411|(541) 347-2256|http://pacificcommunitychurch.org
+o3287628560442|Seventh-Day Adventist Church|43.3936|-124.2304|adventist|1251 Clark St|North Bend|OR|97459|(541) 756-6307|http://www.adventist.org
+o33243366906549|Calvary Missionary Baptist Church|43.6967|-124.1222|baptist|285 N 21st St|Reedsport|OR|97467|(541) 901-1288
+o37071504630371|Family Worship Center|43.4051|-124.2501|pentecostal|2050 Lincoln St|North Bend|OR|97459|(541) 756-4838|http://www.nbfwc.org
+o42085642402680|Harbor Baptist Church|43.6767|-124.1752|baptist|715 Broadway Ave|Reedsport|OR|97467|(541) 271-2023|http://harborbaptist.us/
+o45901363647332|St John's Episcopal Church|43.1164|-124.4209|episcopal|795 Franklin Ave SW|Bandon|OR|97411|(541) 347-2152|http://www.stjohnsbandon.org/
+o55615638370753|Zion Baptist Church|43.3927|-124.2385|baptist|3229 Broadway Ave Ste I|North Bend|OR|97459|(541) 808-3508|http://zionbaptistchurchkjv.com/
+o58874576228895|Bay Area Bible Baptist Church|43.4015|-124.2471|baptist|2590 14th St|North Bend|OR|97459|(541) 756-6707|https://youtube.com/@bayareabiblebaptistchurch1796
+o63808329180042|Greenacres Community Church|43.2537|-124.2050|nondenom|93512 Green Acres Ln|Coos Bay|OR|97420|(541) 267-6054|https://youtube.com/@greenacrescommunitychurch
+o65331620504893|Holy Trinity Catholic Church|43.1182|-124.4150|catholic|355 Oregon Ave SE|Bandon|OR|97411|(541) 329-0697|https://holytrinitybandon.org/
+o67286518262024|Christian Assembly|43.0610|-124.1363||1121 Bothwick St|Myrtle Point|OR|97458|(541) 572-5012|http://www.myrtlepointca.com
+o7288569505199|Skyline Baptist Church|43.3904|-124.2260|baptist|3451 Liberty St|North Bend|OR|97459|(541) 756-3311|http://sbcnb.org/
+o78527062322306|Lighthouse Church of Christ|43.1133|-124.4209|churchofchrist|595 11th St SW|Bandon|OR|97411|(541) 347-2199
+o81531712109247|First Presbyterian Church|43.4031|-124.2313|presbyterian|2238 Pony Creek Rd|North Bend|OR|97459|(541) 756-4155|http://nbpresbyterian.org
+o82942272668273|Lakeside Assembly of God|43.5785|-124.1758|pentecostal|230 N 8th St|Lakeside|OR|97449|(541) 759-3530|http://www.lakesideag.com/
+o8399447888390|Church on the Rock, A Calvary Chapel Fellowship|43.9823|-124.1022|nondenom|1750 18th St|Florence|OR|97439|(541) 997-9117|http://www.cotr-florence.com/
+o95815711004096|Assembly of God Church|43.6992|-124.1198|pentecostal|509 N 19th St|Reedsport|OR|97467|(541) 271-3379|http://reedsportag.org/
+o9811642789368|Landmark Church|43.4116|-124.2247||777 Florida Ave|North Bend|OR|97459|(541) 756-3902
+o98424698883154|United Presbyterian Church|43.6934|-124.1248|presbyterian|2360 Longwood Dr|Reedsport|OR|97467|(541) 271-3214|http://www.reedsportpres.org/
 r19442475|Holy Redeemer Catholic Church|43.4013|-124.2441|catholic|2250 16th Street|North Bend|OR|97459|(541) 756-0633|https://www.holyredeemernb.org/
-w1116375022|Florence Foursquare Church|43.9810|-124.1008|pentecostal||Florence|OR|97439
-w1154891418|Highlands Baptist Church|43.6926|-124.1265|baptist||Reedsport|OR
-w1154892537|Beautiful Savior Lutheran Church|43.6942|-124.1223|lutheran||Reedsport|OR
-w1163095876|Emmanuel Baptist Church of Coquille Oregon|43.1805|-124.1921|baptist|282 West 6th Street|Coquille|OR|97423||http://www.ebccoquille.org/|Su 10:45
-w1517878491|Center of Hope Assembly of God|43.1757|-124.1841|pentecostal|457 East 2nd Street|Coquille|OR|97423||https://www.joinmychurch.org/churches/Center-of-Hope-Assembly-of-God-Coquille-Oregon-United-States/112857
+w1116375022|Florence Foursquare Church|43.9810|-124.1008|pentecostal|1624 US-101|Florence|OR|97439|(541) 997-6337|http://florence4square.com
+w1154891418|Highlands Baptist Church|43.6926|-124.1265|baptist|2500 Longwood Dr|Reedsport|OR|97467|(541) 271-4406|http://www.highlands-baptist.org
+w1154892537|Beautiful Savior Lutheran Church|43.6942|-124.1223|lutheran|2160 Elm Ave|Reedsport|OR|97467|(541) 271-2633|https://www.beautifulsaviorreedsport.org/
+w1163095876|Emmanuel Baptist Church of Coquille Oregon|43.1805|-124.1921|baptist|282 West 6th Street|Coquille|OR|97423|(541) 396-2921|http://www.ebccoquille.org/|Su 10:45
+w1517878491|Center of Hope Assembly of God|43.1757|-124.1841|pentecostal|457 East 2nd Street|Coquille|OR|97423|(541) 396-4205|https://www.joinmychurch.org/churches/Center-of-Hope-Assembly-of-God-Coquille-Oregon-United-States/112857
 w1517908901|Church of Christ|43.1757|-124.1814|churchofchrist|190 North Gould Street|Coquille|OR|97423|(541) 396-2508|https://www.coquillechurchofchrist.com/
-w1518350763|Saint James The Apostle Episcopal Church|43.1772|-124.1866|episcopal|309 North Baxter Street|Coquille|OR|97423
-w1518534372|Pentecostal Victory Tabernacle|43.1771|-124.1851|pentecostal|360 East 3rd Street|Coquille|OR|97423
-w1519190270|Coquille Christian Community Church|43.1833|-124.1830|other|625 East 10th Street|Coquille|OR|97423|(541) 396-3542
+w1518350763|Saint James The Apostle Episcopal Church|43.1772|-124.1866|episcopal|309 North Baxter Street|Coquille|OR|97423|(541) 396-2322|http://www.stjamescoquille.org/
+w1518534372|Pentecostal Victory Tabernacle|43.1771|-124.1851|pentecostal|360 East 3rd Street|Coquille|OR|97423|(541) 396-5393|https://www.victorytab.org/childdevelopmentcenter
+w1519190270|Coquille Christian Community Church|43.1833|-124.1830|other|625 East 10th Street|Coquille|OR|97423|(541) 396-3542|http://www.coquillechristian.com/
 w1519190273|Hope Covenant Reformed Church|43.1829|-124.1837|reformed|580 East 9th Street|Coquille|OR|97423|(541) 396-3513
-w1519190439|New Horizon Church of God|43.1814|-124.1839|pentecostal|457 East 2nd Street|Coquille|OR|97423
+w1519190439|New Horizon Church of God|43.1814|-124.1839|pentecostal|457 East 2nd Street|Coquille|OR|97423|(541) 396-5809|http://newhorizoncog.com/
 w1519190470|Centro De Fe|43.1805|-124.1854|pentecostal|696 North Collier Street|Coquille|OR|97423|(541) 297-3891
-w1519366624|Bible Baptist Church|43.1859|-124.1849|baptist|1226 North Dean Street|Coquille|OR|97423
-w1520476184|Coquille Church of the Nazarene|43.1856|-124.1993|nazarene|997 West Central Boulevard|Coquille|OR|97423
-w1520476231|First Missionary Baptist Church|43.1846|-124.2018|baptist|1170 West 11th Street|Coquille|OR|97423
-w1521304060|Coquille Foursquare Church|43.1883|-124.1975|pentecostal|1546 North Hemlock Street|Coquille|OR|97423
+w1519366624|Bible Baptist Church|43.1859|-124.1849|baptist|1226 North Dean Street|Coquille|OR|97423|(541) 396-5613|http://coquillebbc.com/
+w1520476184|Coquille Church of the Nazarene|43.1856|-124.1993|nazarene|997 West Central Boulevard|Coquille|OR|97423|(541) 396-2521
+w1520476231|First Missionary Baptist Church|43.1846|-124.2018|baptist|1170 West 11th Street|Coquille|OR|97423|(541) 396-2296|http://www.garbc.org
+w1521304060|Coquille Foursquare Church|43.1883|-124.1975|pentecostal|1546 North Hemlock Street|Coquille|OR|97423|(541) 396-5548|http://pcfoursquare.org
 w1522332248|Coquille Seventh-day Adventist Church|43.1837|-124.2160|adventist|1051 North Cedar Point Road|Coquille|OR|97423|(541) 396-3890|https://coquillesda.org
 w160551278|Bandon Christian Fellowship|43.1071|-124.4288|nondenom|1190 Face Rock Drive|Bandon|OR|97411|(541) 347-9327|https://www.bandonfellowship.org/
 w502981380|Gloria Dei Lutheran Church|43.3857|-124.2262|lutheran|1290 Thompson Road|Coos Bay|OR|97420|(541) 267-2347|https://www.gloriadeifamily.org/
-w525770934|St. Mary the Virgin Episcopal Church|43.7320|-124.1093|episcopal|915 2nd Street|Gardiner|OR|97441|(541) 271-2683
-w574818777|Word of Life Foursquare Church|43.0647|-124.1412|pentecostal||Myrtle Point|OR
+w525770934|St. Mary the Virgin Episcopal Church|43.7320|-124.1093|episcopal|915 2nd Street|Gardiner|OR|97441|(541) 271-2683|https://www.episcopalassetmap.org/dioceses/diocese-oregon/list/st-mary-episcopal-church
+w574818777|Word of Life Foursquare Church|43.0647|-124.1412|pentecostal|534 Spruce St|Myrtle Point|OR|97458|(541) 572-3931|http://www.foursquare.org
 w574828619|Saints Ann & Michael Catholic Church|43.0658|-124.1445|catholic|209 2nd Street|Myrtle Point|OR|97458|(541) 396-3849|http://www.cvcatholic.com
-w574828631|First Christian Church|43.0633|-124.1409|disciples||Myrtle Point|OR
-w574828632|First Presbyterian Church|43.0641|-124.1383|presbyterian||Myrtle Point|OR
-w574833284|Myrtle Point Baptist Church|43.0536|-124.1285|baptist||Myrtle Point|OR
+w574828631|First Christian Church|43.0633|-124.1409|disciples|511 6th St|Myrtle Point|OR|97458|(541) 572-2969|https://mpfcc.org/
+w574828632|First Presbyterian Church|43.0641|-124.1383|presbyterian|337 Railroad Ave|Myrtle Point|OR|97458|(541) 572-5958|http://www.firstpresmp.org/
+w574833284|Myrtle Point Baptist Church|43.0536|-124.1285|baptist|1856 Stover Ln|Myrtle Point|OR|97458|(541) 572-5685|http://myrtlepointbaptist.com/
 w681293772|Saint Monica Catholic Church|43.3657|-124.2186|catholic|357 South 6th Street|Coos Bay|OR|97420|(541) 267-7421|https://www.saintmonicacoosbay.org/
-w799253866|Our Lady of the Dunes Catholic Church|43.9447|-124.1054|catholic|85060 Oregon Coast Highway|Florence|OR|97439|(541) 997-2312
+w799253866|Our Lady of the Dunes Catholic Church|43.9447|-124.1054|catholic|85060 Oregon Coast Highway|Florence|OR|97439|(541) 997-2312|http://OurLadyoftheDunes.org/
 w806243164|Holy Name Catholic Church|43.1729|-124.1848|catholic|50 South Dean Street|Coquille|OR|97423|(541) 396-3849|http://www.cvcatholic.com
 w808153432|Saint John the Apostle Catholic Church|43.6902|-124.1346|catholic|12 Saint John's Way|Reedsport|OR|97467|(541) 271-5621|https://stjohntheapostlereedsport.org/

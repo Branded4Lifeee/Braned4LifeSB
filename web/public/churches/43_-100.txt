@@ -1,12 +1,12 @@
-n2587412709|River Hills Fellowship|43.7878|-99.3279|||Chamberlain|SD
-n2587459737|Trinity Lutheran church|43.8034|-99.3359|lutheran||Chamberlain|SD
+n2587412709|River Hills Fellowship|43.7878|-99.3279||1001 Sorensen Dr|Chamberlain|SD|57325|(605) 234-5604|http://riverhillsfellowship.chamberlainradio.com/riverhills
+n2587459737|Trinity Lutheran church|43.8034|-99.3359|lutheran|902 S Main St|Chamberlain|SD|57325|(605) 234-6698
 n357081167|Blessed Trinity Church|43.6019|-99.0726|||Kimball|SD
-n357081441|Calvary Chapel|43.1542|-99.7129|nondenom||Colome|SD
+n357081441|Calvary Chapel|43.1542|-99.7129|nondenom|29301 US Highway 183|Colome|SD|57528|(605) 842-1856|https://www.calvarychapel.com
 n357081864|Crow Creek Church|43.9633|-99.2343|||Chamberlain|SD
 n357082340|Fairmont Church|43.1233|-99.4346|||Burke|SD
 n357082615|Free Methodist Church|43.1036|-99.6723|methodist||Colome|SD
 n357084883|Mini Ska Church|43.4586|-99.5512|||Dixon|SD
-n357085601|Paxton Church|43.0703|-99.5532|||Burke|SD
+n357085601|Paxton Church|43.0703|-99.5532|catholic||Burke|SD|||http://en.wikipedia.org/wiki/index.html
 n357085616|Peace Church|43.0681|-99.3762|||Burke|SD
 n357085920|Ponca Creek Church|43.0381|-99.1532|||Naper|SD
 n357085922|Ponca Creek Church|43.0408|-99.1482|||Naper|SD
@@ -17,19 +17,40 @@ n357087063|Saint Procopius Church|43.6433|-99.1548|||Pukwana|SD
 n357088379|Trinity Church|43.3711|-99.0429|||Platte|SD
 n357099208|Lakeview Church|43.1839|-99.9098|||Winner|SD
 n357099345|Saint Pauls Church|43.0897|-99.7704|||Colome|SD
-w1013497794|Grace Lutheran Church|43.1844|-99.2874|lutheran||Burke|SD
+o153487988576177|Chamberlain United Church of Christ South Dakota|43.8104|-99.3280|ucc|107 N Merrill St|Chamberlain|SD|57325|(605) 234-5202|http://chamberlainucc.com/
+o173529220703223|First Christian Church|43.3748|-99.8552|disciples|326 Madison St|Winner|SD|57580|(605) 842-2480|http://disciples.org/congregation/listing/first-christian-church-807/claim
+o173773388259880|Trinity Episcopal Church|43.3704|-99.8658|episcopal|602 W 9th St|Winner|SD|57580|(605) 842-2211|http://www.episcopalchurch.org/parish/trinity-episcopal-church-winner-sd
+o177602478836514|Water of Life Church Assemblies of God|43.8120|-99.3280|pentecostal|202 E Clemmer Ave|Chamberlain|SD|57325|(605) 234-5683
+o18972632652112|Union Baptist Church|43.1816|-99.2891|baptist|842 Lincoln St|Burke|SD|57523|(605) 775-2592|http://unionbaptistchurch.org
+o196274907563407|Winner Assembly of God|43.3733|-99.8567|pentecostal|502 S Main St|Winner|SD|57580|(605) 842-1935|http://www.ag.org/
+o199086211443129|Calvary Baptist Church|43.7908|-99.3192|baptist|301 Eagle Ave|Chamberlain|SD|57325|(605) 234-1042
+o204150903667252|Gregory Berean Church|43.2413|-99.4276||310 E 14th St|Gregory|SD|57533|(605) 835-8268|http://gregorybereanchurch.org/
+o222355406590008|St. Olaf Lutheran Church - Chamberlain, SD -AFLC|43.6004|-99.2111|lutheran|26098 349th Ave|Chamberlain|SD|57325||https://www.stolafpukwanalutheran.org/
+o230868344861542|Assembly Of God Church|43.2369|-99.4326|pentecostal|1008 Church Ave|Gregory|SD|57533|(605) 835-9373
+o237257705156737|Church of Christ in LaRoche Township|43.4558|-99.0819|churchofchrist||Platte|SD
+o243282503521086|Christ Episcopal Church|43.8088|-99.3315|episcopal|209 S Main St|Chamberlain|SD|57325|(605) 234-6327|https://www.episcopalchurch.org/parish/christ-church-chamberlain-sd
+o246424901533226|Catholic Church Immaculate Conception|43.3746|-99.8601|catholic|302 W 4th St|Winner|SD|57580|(605) 842-3520|http://catholictripp.org
+o247610794265493|Winner Methodist Church|43.3742|-99.8601|methodist|301 W 4th St|Winner|SD|57580|(605) 842-0854|https://www.winnermethodist.org/give
+o2862347507710|Gregory Baptist Church|43.2293|-99.4326|baptist|13475 E 590 Rd|Gregory|SD|57533|(918) 543-8396
+o47170499784922|Union Congregational|43.2320|-99.4289|ucc|519 Rosebud Ave|Gregory|SD|57533|(605) 835-9274|https://www.ucc.org
+o60114309015187|Calvary Chapel Church|43.2462|-99.7121|nondenom|29301 US Highway 183|Colome|SD|57528|(605) 842-1856
+o62410220819786|Pukwana Free Lutheran Church|43.7765|-99.1819|lutheran|609 Stockwell St|Pukwana|SD|57370|(605) 894-4126|https://www.stolafpukwanalutheran.org/
+o67262905631988|St Mary's Hall|43.3754|-99.8607||305 W 3rd St|Winner|SD|57580|(605) 842-2317|http://www.stmaryshall.com
+o84938076156905|First Baptist Church|43.3730|-99.8705|baptist|501 S County Rd|Winner|SD|57580|(605) 842-2020|https://www.winnerfbc.org/
+o96473094393871|Westminster Orthodox Presbyterian Church - Hamill|43.5981|-99.6816|presbyterian|32422 E St|Hamill|SD|57534|(605) 842-2543|https://www.hamillopc.com/
+w1013497794|Grace Lutheran Church|43.1844|-99.2874|lutheran|618 Franklin St|Burke|SD|57523|(605) 775-2462|http://www.facebook.com/graceburkesd
 w1153616797|Prairie Methodist Church|43.9028|-99.8594|methodist||Kennebec|SD
 w1153619215|St Michael's Catholic Church|43.9095|-99.8614|catholic||Kennebec|SD
-w1270726009|Gregory United Methodist Church|43.2313|-99.4328|methodist||Gregory|SD
-w1270729587|St Joseph's Catholic Church|43.2305|-99.4327|catholic||Gregory|SD
-w1331129414|Winner Orthodox Presbyterian Church|43.3731|-99.8500|presbyterian||Winner|SD
-w1331129415|Christ Lutheran Church|43.3737|-99.8479|lutheran||Winner|SD
+w1270726009|Gregory United Methodist Church|43.2313|-99.4328|methodist|506 Church Ave|Gregory|SD|57533|(605) 835-9221|http://gregoryumc.org
+w1270729587|St Joseph's Catholic Church|43.2305|-99.4327|catholic|418 Church Ave|Gregory|SD|57533|(605) 835-9396|http://www.gregorycountycatholic.org
+w1331129414|Winner Orthodox Presbyterian Church|43.3731|-99.8500|presbyterian|505 Lincoln St|Winner|SD|57580|(605) 842-1569|http://winneropc.org/
+w1331129415|Christ Lutheran Church|43.3737|-99.8479|lutheran|798 E 5th St|Winner|SD|57580|(605) 842-0780|http://christchurchplano.org
 w1331129423|Trinity Lutheran Church|43.3725|-99.8395|lutheran||Winner|SD
 w1331455389|Zion Lutheran Church|43.2634|-99.7140|lutheran||Colome|SD
 w1331455393|St. Isidore Catholic Church|43.2602|-99.7186|catholic||Colome|SD
 w252993531|Our Lady of the Sioux Chapel|43.8267|-99.3242|catholic||Chamberlain|SD
-w428675969|Saint James Parish Center|43.8077|-99.3331|catholic|400 South Main Street|Chamberlain|SD|57325
-w428675970|Zion Lutheran Church|43.8083|-99.3325|lutheran|314 South Main Street|Chamberlain|SD|57325|||Su 09:00; Sa 19:00
+w428675969|Saint James Parish Center|43.8077|-99.3331|catholic|400 South Main Street|Chamberlain|SD|57325|(605) 734-6122|http://www.ourladyofgracesd.com/
+w428675970|Zion Lutheran Church|43.8083|-99.3325|lutheran|314 South Main Street|Chamberlain|SD|57325|(605) 234-9466|http://zionchamberlain.com|Su 09:00; Sa 19:00
 w722338662|St. Mary's Catholic Church|43.8796|-99.6001|catholic||Reliance|SD
 w722338663|Reliance United Methodist Church|43.8797|-99.6029|methodist||Reliance|SD
-w722338665|Trinity Lutheran Church|43.8787|-99.5972|lutheran||Reliance|SD
+w722338665|Trinity Lutheran Church|43.8787|-99.5972|lutheran|100 5th St|Reliance|SD|57569|(605) 895-2334|http://zionandtrinity.ctshost.org/

@@ -1,80 +1,191 @@
-n10120345327|Wapato Valley Church|45.4368|-123.1401|||Gaston|OR
+n10120345327|Wapato Valley Church|45.4368|-123.1401||212 Front St|Gaston|OR|97119|(503) 985-3351|http://www.wapatovalley.org/
 n10677301305|Cannon Beach Baptist Church|45.8854|-123.9597|baptist||Cannon Beach|OR
-n12591616575|Seaside Calvary|45.9923|-123.9215|||Seaside|OR
+n12591616575|Seaside Calvary|45.9923|-123.9215||240 S Roosevelt Dr|Seaside|OR|97138|(503) 739-7016|http://www.seasidecalvary.com/
 n12774344892|Christ Reformation Church|45.5100|-123.8647||7450 Alderbrook Road|Tillamook|OR|97141
-n14006746617|Covenant Community Church|45.7185|-123.9203|nondenom||Manzanita|OR
-n2508751268|Trinity Lutheran Church|45.2087|-123.1938|lutheran||McMinnville|OR
-n357308046|Church in the Wildwood|45.1046|-123.7129|||Grand Ronde|OR
-n357323881|Bethel Community Church|45.0412|-123.1840|nondenom||Salem|OR
+n14006746617|Covenant Community Church|45.7185|-123.9203|nondenom|36495 Oregon Coast Hwy|Manzanita|OR|97131|(503) 457-7962|http://www.CCCManzanita.com/
+n2508751268|Trinity Lutheran Church|45.2087|-123.1938|lutheran|307 NE 3rd St|McMinnville|OR|97128|(503) 472-7736|https://www.trinitylutheranchurch.com
+n357308046|Church in the Wildwood|45.1046|-123.7129||58395 SW Hebo Rd|Grand Ronde|OR|97347|(503) 879-5481
+n357323881|Bethel Community Church|45.0412|-123.1840|nondenom|7575 Bethel Rd|Salem|OR|97371
 n357323962|Mountaindale Church|45.7296|-123.0865|||Hillsboro|OR
-n357365970|Tillamook Christian Center|45.4521|-123.8136|||Tillamook|OR
-n357365985|Pacific Coast Bible Church|45.2033|-123.9603|nondenom||Pacific City|OR
-n357365989|Nestucca Valley Presbyterian Church|45.2039|-123.9624|presbyterian||Pacific City|OR
-n357366019|Saint Peter Lutheran Church|45.4892|-123.0511|lutheran||Cornelius|OR
+n357365970|Tillamook Christian Center|45.4521|-123.8136||701 Marolf Loop Rd|Tillamook|OR|97141|(503) 457-7641|http://tillamookchristiancenter.com/
+n357365985|Pacific Coast Bible Church|45.2033|-123.9603|nondenom|35220 Brooten Rd|Pacific City|OR|97112|(503) 965-7222|http://pacificcoastbiblechurch.com/
+n357365989|Nestucca Valley Presbyterian Church|45.2039|-123.9624|presbyterian||Pacific City|OR||(503) 965-6229|http://pacificcity.org/church/presbyterian.html
+n357366019|Saint Peter Lutheran Church|45.4892|-123.0511|lutheran|4265 SW Golf Course Rd|Cornelius|OR|97113|(503) 357-3863|http://stpeterscornelius.org/
 n357366083|First Free Methodist Church of Carlton|45.2942|-123.1753|methodist||Carlton|OR
-n357366088|Pioneer Evangelical Church|45.2214|-123.0783|||Dayton|OR
-n357366093|Valley Baptist Church|45.2276|-123.1877|baptist||McMinnville|OR
-n357366098|Saint John Lutheran Church|45.2242|-123.1867|lutheran||McMinnville|OR
-n357366113|McMinnville United Methodist Church|45.2089|-123.1935|methodist||McMinnville|OR
+n357366088|Pioneer Evangelical Church|45.2214|-123.0783||300 4th St|Dayton|OR|97114|(503) 864-3338|http://www.pioneerevangelical.com/
+n357366093|Valley Baptist Church|45.2276|-123.1877|baptist|2631 NE McDonald Ln|McMinnville|OR|97128|(503) 472-8924|http://macvalleybaptist.com/
+n357366098|Saint John Lutheran Church|45.2242|-123.1867|lutheran|2142 NE McDonald Ln|McMinnville|OR|97128|(503) 472-6677|http://www.stjohnmac.org/
+n357366113|McMinnville United Methodist Church|45.2089|-123.1935|methodist|544 NE 2nd St|McMinnville|OR|97128|(503) 472-5622|http://www.mac-coop.org
 n357366133|First Christian Church|45.1006|-123.3950|disciples||Sheridan|OR
-n357366136|Trinity Lutheran Church of Sheridan|45.0969|-123.3928|lutheran||Sheridan|OR
+n357366136|Trinity Lutheran Church of Sheridan|45.0969|-123.3928|lutheran|311 SE Schley St|Sheridan|OR|97378|(503) 843-4747|http://www.sheridantlc.org/
 n357366142|Church of Christ|45.1086|-123.1992|churchofchrist||Amity|OR
-n357366149|Lafayette Community Church|45.2439|-123.1140|nondenom|365 3rd Street|Lafayette|OR|97127||https://www.lafayettecommunitychurch.org/
+n357366149|Lafayette Community Church|45.2439|-123.1140|nondenom|365 3rd Street|Lafayette|OR|97127|(503) 864-8409|https://www.lafayettecommunitychurch.org/
 n357366152|Bible Baptist Church|45.2453|-123.1122|baptist||Lafayette|OR
-n4958890533|Rockaway Community Church|45.6095|-123.9422|nondenom||Rockaway Beach|OR
-n6265075922|Creekside Community Church|45.2105|-123.1949|nondenom|333 Northeast Evans Street|McMinnville|OR|97128|||Su 09:45
+n4958890533|Rockaway Community Church|45.6095|-123.9422|nondenom|400 S 3rd Ave|Rockaway Beach|OR|97136|(503) 355-2581|http://www.rockawaychurch.com/
+n6265075922|Creekside Community Church|45.2105|-123.1949|nondenom|333 Northeast Evans Street|McMinnville|OR|97128|(503) 472-9197|http://creeksidemac.org/|Su 09:45
 n7556874392|Cornelius United Methodist Church|45.5182|-123.0589|methodist|1095 South Beech Street|Cornelius|OR|97113|(503) 357-6350|https://www.umc.org/
 n7560194515|Solid Life Center|45.5163|-123.1062||1719 Cedar Street|Forest Grove|OR|97116||https://www.solidlifecenter.org/
+o100164070841415|Tillamook United Methodist Church|45.4490|-123.8218|methodist|3808 12th St|Tillamook|OR|97141|(503) 842-2224|http://www.tillamookumc.org/
+o101506072542140|Church on the Hill|45.2128|-123.2286||700 NW Hill Rd|McMinnville|OR|97128|(503) 472-8476|http://www.hillchurch.com/
+o101914128535191|First Mennonite Church|45.2020|-123.2039|mennonite|903 SW Cedarwood Ave|McMinnville|OR|97128|(503) 472-0217|http://www.thenarrowpath.com
+o105495624755448|Manning Bible Church|45.6626|-123.1624|nondenom|47200 NW Sell Rd|Banks|OR|97106
+o10652117159938|Sheridan Baptist Church|45.0988|-123.3882|baptist|643 E Main St|Sheridan|OR|97378|(503) 843-3158|http://www.sheridanbaptistchurch.org/
+o107329857206039|Keizer Church of Christ|45.0025|-123.0028|churchofchrist|5405 Ridge Dr NE|Keizer|OR|97303|(503) 393-5424|https://keizercoc.org/
+o10846569770424|Journey Church|45.0758|-123.4855|pentecostal|330 S Main St|Willamina|OR|97396|(503) 876-4424
+o110429433527654|Nehalem Valley Community Church|45.8836|-123.5497|nondenom|80803 OR-103|Seaside|OR|97138|(503) 755-2376|http://www.nvcc-jewell.com/site/cs/index.asp
+o112117186583826|First Christian Church|45.5185|-123.1071|disciples|2231 19th Ave|Forest Grove|OR|97116|(503) 357-3521|https://www.fgfcc.org/
+o114263211406808|Daily Bible Study|45.7265|-123.2364||54505 NW Scofield Rd|Buxton|OR|97109|(503) 324-8222|http://www.dailybiblestudy.org
+o114607432977061|Pacific Baptist Church|45.1731|-123.2150|baptist|9670 SW Bayou Dr|McMinnville|OR|97128|(971) 241-0917|https://macpacificbaptist.org
+o116532166871968|Gales Creek Church of God|45.5861|-123.2149|pentecostal|9170 NW Sargent Rd|Gales Creek|OR|97117|(503) 357-8873|http://www.galescreekchurch.com/
+o121002118541128|Carlton Community Church|45.2943|-123.1712|nondenom|500 E Main St|Carlton|OR|97111|(503) 852-3083|http://www.carltoncommunity.com
+o121511837602547|Awaken Church|45.2256|-123.1923||655 OR-99W|McMinnville|OR|97128|(503) 474-1740|http://www.awakenmac.com/
+o12669066983057|Bethel Baptist Church|45.4151|-123.8256|baptist|5640 Highway 101 S|Tillamook|OR|97141|(503) 842-5598|http://www.bbctillamook.org/
+o126768659832628|Otis Church of the Nazarene|45.0095|-123.9024|nazarene|655 N Wayside Loop|Otis|OR|97368|(541) 994-2981|http://www.lincolncitynaz.org/
+o129623811235876|Assembly of God Church|45.2916|-123.1739|pentecostal|437 S 3rd St|Carlton|OR|97111|(503) 852-7189|http://www.ag.org
+o135304055443958|Northwest Bible Training Center|45.4194|-123.0431||35045 SW Bald Peak Rd|Hillsboro|OR|97123|(503) 632-1953|http://nwbtc.org/
+o135360527954306|New Horizons Church|45.2055|-123.1640||2705 NE Destiny Dr|McMinnville|OR|97128|(503) 472-4970|http://www.newhorizons.church
+o136846032300798|McCabe Chapel|45.1646|-123.2797||13150 SW McCabe Chapel Rd|McMinnville|OR|97128|(503) 434-8505|http://www.mccabechapelumc.org
+o138493760978973|True Vine Christian|45.2105|-123.1985||118 NE 4th St|McMinnville|OR|97128|(503) 472-2226|http://www.truevinemac.com
+o139023110767208|Tillamook Church of the Nazarene|45.4559|-123.8356|nazarene|2611 3rd St|Tillamook|OR|97141|(503) 842-2549|http://tillamooknazarene.com/
+o142503505318201|Netarts Friends Church|45.4319|-123.9402|quaker|4685 Alder Cove Rd W|Tillamook|OR|97141|(503) 842-8375|http://www.netartsfriends.org/
+o143451638454161|Abundant Life Pentecostal Church|45.2137|-123.2115|pentecostal|1145 NW Wallace Rd|McMinnville|OR|97128|(503) 472-1585|http://alpc.church/
+o149280038787216|Sheridan United Methodist Church|45.1006|-123.3956|methodist|224 N Bridge St|Sheridan|OR|97378|(503) 843-2776|http://www.sheridanoregonumc.org/
+o149917625788136|West Chehalem Friends Church|45.3314|-123.0663|quaker|16700 NE North Valley Rd|Newberg|OR|97132|(503) 538-5903|http://www.westchehalemfriends.org/
+o152403263000369|Healing Waters Bible Church of God|45.1547|-123.9534|pentecostal|41507 Oretown Rd|Cloverdale|OR|97112|(541) 671-5588
+o15605255631759|Nehalem Valley Bible Church|45.8598|-123.1911|nondenom|500 North St|Vernonia|OR|97064|(503) 429-5378|https://www.nvbiblechurch.org
+o157637819015976|Christian Church Of Seaside|45.9791|-123.9264||580 Avenue U|Seaside|OR|97138|(503) 861-1714|http://cconline.cc
+o159051340435439|Iglesia Adventista Online de McMinnville|45.2232|-123.2001|adventist|2020 NW Birch St|McMinnville|OR|97128||http://iglesiaadventistademcminnville.com/|||es
+o159355606601110|Iglesia Del Pueblo|45.5182|-123.0513||200 S 16th Ave|Cornelius|OR|97113|(503) 597-8086|https://idp.churchtrac.com/|||es
+o161386379417911|New Life Community Fellowship|45.5205|-123.1045||2037 Douglas St|Forest Grove|OR|97116|(503) 282-0232|http://YouTube.com/@ncflife7
+o161547158873496|Spring Valley Presbyterian Church|45.0127|-123.1292|presbyterian|4885 Brush College Rd NW|Salem|OR|97304|(610) 929-7969
+o168732285774846|Oregon Gospel Ministries|45.0000|-123.0132||5196 Arcade Ave NE|Keizer|OR|97303|(503) 362-0061
+o170231491037492|New Life Christian Fellowship|45.4368|-123.1413||202 Church St|Gaston|OR|97119|(503) 985-3117|http://newlifechristianfellowship.net/
+o17469381916615|Oceanside Chapel|45.4609|-123.9679||1590 Chinook Ave|Oceanside|OR|97134|(503) 842-8980|http://www.OceansideChapel.com/
+o176049980966897|Iglesia de Restauracion Mision Cristiana Elim|45.5174|-123.1083||1803 Birch St|Forest Grove|OR|97116||https://linktr.ee/juventudelimoreon|||es
+o176377665831776|Dayton First Baptist Church|45.2137|-123.0922|baptist|300 Flower Ln|Dayton|OR|97114|(503) 864-2474|http://www.daytonbaptistchurch.com/
+o177896132753074|Cannon Beach Bible Church|45.8867|-123.9590|nondenom|264 Hills Ln|Cannon Beach|OR|97110|(503) 436-4114|http://www.cbbc.us/
+o183242469310194|The Potter's House Christian Fellowship Church|45.2095|-123.1923||205 NE Galloway St|McMinnville|OR|97128|(503) 435-2151|https://pottershousemac.com
+o183731104988001|McMinnville Apostolic Church|45.2233|-123.2004|pentecostal|2020 NW Birch St|McMinnville|OR|97128|(971) 237-1874|https://www.mcminnvilleapostolicchurch.org/
+o186297795803873|Sheridan Mennonite Church|45.0948|-123.3987|mennonite|240 SW Madison St|Sheridan|OR|97378|(503) 843-3224
+o186327247952967|Willamina Christian Church|45.0764|-123.4847|methodist|200 SE Baker St|Willamina|OR|97396|(503) 876-2097|https://www.willaminachristianchurch.com/
+o186666342553953|Calvary Episcopal Church|45.9977|-123.9217|episcopal|503 N Holladay Dr|Seaside|OR|97138|(503) 738-5773|http://calvarysummit.org/
+o189376223925542|Iglesia El Buen Samaritano|45.5183|-123.0585||1095 S Beech St|Cornelius|OR|97113|(503) 572-9218|https://www.elbuensamaritanoiglesia.org/|||es
+o191334454193139|Crossroads FG|45.5203|-123.1203||1531 Pacific Ave|Forest Grove|OR|97116|(503) 357-6223|http://fgcrossroads.com/
+o194610023607832|Enlace Apostolico El Milagro|45.0306|-123.0077|pentecostal|1970 Carney Way NE|Salem|OR|97303|(503) 982-9145|https://www.youtube.com/channel/UCJf0r0aolI0njTyVDCZQOaQ
+o196461634258490|Latin Assembly of God|45.2219|-123.0803|pentecostal|411 Oak St|Dayton|OR|97114|(503) 864-2597
+o198105496282878|St Catherine's Episcopal Church|45.7165|-123.9118|episcopal|36335 Highway 101 N|Nehalem|OR|97131|(503) 812-2028|http://www.saintcatherineoregoncoast.org/
+o199964677241976|Church of Jesus Christ of the Americas|45.5156|-123.1137||1904 17th Ave|Forest Grove|OR|97116|(503) 357-9084|http://www.evalverde.com
+o201231145565731|Baker Creek Community Church|45.2257|-123.2021|nondenom|325 NW Baker Creek Rd|McMinnville|OR|97128|(503) 434-5541|http://www.bakercreekcommunity.org/
+o201662296420298|Seaside United Methodist Church|45.9957|-123.9224|methodist|241 N Holladay Dr|Seaside|OR|97138|(503) 738-7562|http://www.seasideoregonumc.org
+o201868888804060|St Barnabas Episcopal Church|45.2084|-123.2064|episcopal|822 SW 2nd St|McMinnville|OR|97128|(503) 472-5831|http://stbarnabasmcminnville.com
+o204514267818710|Redeemer Lutheran Church|45.4561|-123.8472|lutheran|302 Grove Ave|Tillamook|OR|97141|(503) 842-4823|https://www.redeemertillamook.com/
+o209798777943650|Real Life Christian Church|45.5236|-123.0603||423 N 10th Ave|Cornelius|OR|97113|(503) 359-4288|http://www.reallifecornelius.com/
+o211184239605226|North Coast Christian Church|45.5613|-123.9111||309 3rd St|Garibaldi|OR|97118|(503) 322-3626|https://northcoastchristian.org/
+o212372707513951|Holy Family Old Catholic Church|45.2137|-123.2001|catholic|805 NW Alder St|McMinnville|OR|97128|(971) 287-6643|https://www.occna.org/
+o215242549166022|Keizer Clear Lake United Methodist Church|45.0344|-123.0215|methodist|7920 Wheatland Rd N|Keizer|OR|97303|(503) 393-2402|http://www.kclumc.org/
+o217020950653995|God's Lighthouse|45.5594|-123.9164|||Garibaldi|OR|97118|(503) 322-3501|http://www.godslighthouseor.org/
+o218573331414740|Tillamook Seventh-day Adventist Church|45.4571|-123.8353|adventist|2610 1st St|Tillamook|OR|97141|(503) 842-7182|https://www.adventistdirectory.org
+o227115875940375|Nehalem Bay United Methodist|45.7181|-123.8975|methodist|36050 10th St|Nehalem|OR|97131|(503) 368-5612|https://www.nehalembayumc.org/
+o23271156988362|By His Grace Fellowship|45.2745|-123.0141||1110 OR-99W|Dundee|OR|97115|(503) 538-6920|http://byhisgracefellowship.org/
+o2329362771843|McMinnville Seventh-day Adventist Church|45.1943|-123.2160|adventist|1500 SW Old Sheridan Rd|McMinnville|OR|97128|(503) 472-7841|http://www.mcminnvilleadventist.org/
+o233317742946546|Vernonia Christian Church|45.8597|-123.1901||410 North St|Vernonia|OR|97064|(503) 429-6522|http://vernoniachristianchurch.org/contact-us/
+o234866877526534|Birkenfeld Community Church|45.9954|-123.3348|nondenom|11249 OR-202|Clatskanie|OR|97016|(503) 755-2370|http://birkenfeldcommunitychurch.org
+o235696501838882|Sunrise Church|45.2141|-123.1937||823 NE Ford St|McMinnville|OR|97128|(503) 472-7272|http://www.sunrisechurch.us/
+o245490983214033|First Christian Church|45.2071|-123.1851|disciples|1300 SE Brooks St|McMinnville|OR|97128|(503) 472-7227|http://roseburgfcc.org/
+o249048045557993|Revive TV Church|45.5203|-123.0568||1216 E Baseline St|Cornelius|OR|97113
+o253260304717911|McMinnville Covenant Church|45.2101|-123.2274||2155 NW 2nd St|McMinnville|OR|97128|(503) 472-9021|http://www.maccov.org/
+o254216505977762|Grace Family Fellowship|45.8601|-123.1887||967 State Ave|Vernonia|OR|97064|(503) 429-6790|http://www.gracefamilyfellowship.org
+o254911702714316|Unionvale Countryside Church|45.1245|-123.0621||18725 SE Wallace Rd|Dayton|OR|97114|(503) 560-4865
+o255198493234831|Seaside Assembly of God|45.9898|-123.9236|pentecostal|540 S Holladay Dr|Seaside|OR|97138|(503) 738-6180|https://seasideassembly.churchcenter.com/home
+o255266579217258|Gaston Seventh-day Adventist Church|45.4154|-123.1331|adventist|27551 OR-47|Gaston|OR|97119|(503) 662-4711|https://gastonor.adventistchurch.org/
+o255648392127671|Cloverdale Baptist Church|45.2061|-123.8895|baptist|34464 Bridge St|Cloverdale|OR|97112|(503) 392-3104|http://www.cloverdalebaptistor.org/
+o256156623143385|Sheridan Church of the Nazarene|45.0913|-123.3950|nazarene|917 S Bridge St|Sheridan|OR|97378|(503) 843-3262|http://SheridanNaz.com/
+o258219541267203|First Baptist Church|45.2941|-123.1812|baptist|500 W Main St|Carlton|OR|97111|(503) 852-7273|http://Www.fbccarlton.com/
+o259967880645253|The Potter's House|45.5195|-123.0009||1000 SW Baseline St|Hillsboro|OR|97123|(503) 688-0266
+o260200410112193|Christian Praise Center|45.5222|-123.0476||254 N 19th Ave|Cornelius|OR|97113|(503) 357-3779|http://www.ChristianPraiseCtr.com/
+o262533688864807|Bible Church of Dilley|45.4898|-123.1266|nondenom|4225 SW Dilley Rd|Forest Grove|OR|97116|(503) 359-1327|http://www.dilleybiblechurch.org/
+o263499388372169|Promise Church|45.2704|-123.0058||23330 SE Fulquartz Landing|Dundee|OR|97115|(503) 554-9070|https://www.promisecenter.org/
+o264108071989990|Christian Gospel Assemblies|45.3231|-123.0949||14000 OR-240|Newberg|OR|97132|(503) 538-9655|https://christian-gospel-assemblies.hub.biz/
+o27074186645228|Life Change Christian Fellowship|45.4545|-123.8267||3500 Alder Ln|Tillamook|OR|97141|(503) 842-9300|http://www.lifechangefellowship.com/
+o27226580505101|Calvary Chapel West Valley|45.1004|-123.3951|nondenom|121 NE Yamhill St|Sheridan|OR|97378|(503) 843-7729|http://www.calvarychapelwv.org/
+o29352548922948|Adventure Christian Church|45.2297|-123.1848||2831 NE Newby St|McMinnville|OR|97128|(503) 472-1843|http://www.adventurecc.net
+o30225730048391|Grace Baptist Church|45.2950|-123.1749|baptist|215 E Monroe St|Carlton|OR|97111|(971) 241-5021|http://gbccarlton.org/
+o34624305492594|Amity Christian Church|45.1085|-123.1993||1305 Goucher St|Amity|OR|97101|(503) 835-2551|http://www.facebook.com/
+o38994883054908|St. Johns United Church of Christ|45.4536|-123.8425|ucc|602 Laurel Ave|Tillamook|OR|97141|(503) 842-2242|https://business.google.com/dashboard/l/05312878408065179913
+o45856635651624|Bay City United Methodist Church|45.5230|-123.8894|methodist|5695 D St|Bay City|OR|97107|(503) 377-2679|http://www.baycityorumc.org/
+o47022928037472|Timber Hill Christian Church|45.2105|-123.1985||118 NE 4th St|McMinnville|OR|97128|(971) 301-2206|https://www.youtube.com/@timberhillministries7311
+o47944360032221|Amity United Methodist Church|45.1145|-123.2047|methodist|203 SE Nursery Ave|Amity|OR|97101|(503) 835-2422
+o50354304419993|Hillside Bible Church|45.5920|-123.1907|nondenom|49820 NW Clapshaw Hill Rd|Forest Grove|OR|97116|(503) 357-9852|https://www.hillsidebiblechurchfg.com
+o50776115831356|LW Kids|45.4636|-123.8453||1000 Main Ave N|Tillamook|OR|97141|(503) 842-6455|http://Livingwatercoast.com/lwkids
+o61553491308050|Seventh-Day Adventist Church at Laurelwood, Oregon|45.4227|-123.0823|adventist|39200 SW Laurelwood Rd|Gaston|OR|97119||http://www.adventist.org/
+o62914663310282|McMinnville Praise Church|45.2099|-123.1890||930 NE 3rd St|McMinnville|OR|97128|(971) 312-8385|https://mcminnville.praise.family/
+o63345282326940|SonRise Church|45.0131|-123.1287||4885 Brush College Rd NW|Salem|OR|97304||https://www.facebook.com/salemsonrisechurch
+o64971822036366|Dayton Christian Church|45.2205|-123.0799|baptist|520 Church St|Dayton|OR|97114|(503) 864-3529|http://www.daytonchristianchurch.com/
+o66776610500415|Cornelius Church of Christ|45.5206|-123.0511|churchofchrist|80 N 17th Ave|Cornelius|OR|97113|(503) 726-1847|http://www.CorneliusChurchofChrist.com/
+o68548731820343|Rivers Edge Adventist Church|45.2178|-123.2045|adventist|1349 NW Elm St|McMinnville|OR|97128|(971) 706-0440|https://www.riversedgechristian.org/
+o69450302095151|Scoggins Valley Church|45.4714|-123.1926||50085 SW Scoggins Valley Rd|Gaston|OR|97119|(208) 606-2252|http://www.gastonfire.org
+o7043464648627|Hopewell Community Church|45.1031|-123.1014|nondenom|21600 SE Church Rd|Dayton|OR|97114|(503) 868-7381|http://www.hopewellcc.com
+o70707549334667|True Hope Christian Fellowship|45.5170|-123.1027||2506 18th Ave|Forest Grove|OR|97116|(503) 740-1155|http://www.truehopechristianfellowship.org/
+o72616974091640|Hopewell Adventist Church|45.0991|-123.0920|adventist|22125 SE Lafayette Hwy|Dayton|OR|97114||http://hopewellor.adventistchurch.org
+o8293467378298|New Hope Church|45.0926|-123.3989|pentecostal|919 SW 2nd St|Sheridan|OR|97378|(503) 843-3277|http://sheridannewhope.org/
+o8461693421940|Forest Grove Spanish Seventh-day Adventist Church|45.5189|-123.0779|adventist|4021 19th Ave|Forest Grove|OR|97116|(503) 992-0778|https://forestgrovespanishor.adventistchurch.org
+o85572160684574|First Christian Church|45.4555|-123.8418|disciples|2203 4th St|Tillamook|OR|97141|(503) 842-6213|http://fcctillamook.org/
+o85968730541938|First Baptist Church|45.2193|-123.0799|baptist|546 Main St|Dayton|OR|97114|(503) 852-7273
+o87232945044640|Vernonia Seventh-day Adventist Church|45.8607|-123.1999|adventist|1294 Nehalem St|Vernonia|OR|97064|(503) 543-2622
+o91158915288578|Grand Ronde Church of the Nazarene|45.0621|-123.6106|nazarene|8775 Grand Ronde Rd|Grand Ronde|OR|97347|(503) 879-5297|http://www.nazarene.org
+o94326201063228|Pointman International Ministries|45.2561|-123.1666||5025 Highway 47|Carlton|OR|97111|(503) 472-5007
+o95319925983550|Ocean Breeze Baptist Church|45.4428|-123.8376|baptist|2500 Nielsen Rd|Tillamook|OR|97141|(503) 842-1446|https://oceanbreezebaptist.com
+o98284760003901|Gaston Community Center|45.4366|-123.1406||202 1st St|Gaston|OR|97119||https://gastonor.adventistchurch.org/
 r3291686|First Baptist Church|45.2083|-123.1973|baptist||McMinnville|OR
 r4484418|Saint Anthony Catholic Church|45.5153|-123.1034|catholic|1660 Elm Street|Forest Grove|OR|97116|(503) 357-2989|https://www.safg.org/
-r4484465|Forest Grove United Methodist Church|45.5166|-123.1073|methodist|1726 Cedar Street|Forest Grove|OR|97116
-w1044313796|CalvaryMac|45.2101|-123.2204||1825 Northwest 2nd Street|McMinnville|OR|97128||https://calvarymac.com/|Su 09:00; Su 11:00
-w1047019692|River of Life Fellowship|45.9899|-123.9203|||Seaside|OR
+r4484465|Forest Grove United Methodist Church|45.5166|-123.1073|methodist|1726 Cedar Street|Forest Grove|OR|97116|(503) 357-2689|http://www.umcforestgrove.org/
+w1044313796|CalvaryMac|45.2101|-123.2204|nondenom|1825 Northwest 2nd Street|McMinnville|OR|97128|(503) 472-4245|https://calvarymac.com/|Su 09:00; Su 11:00
+w1047019692|River of Life Fellowship|45.9899|-123.9203||1000 Avenue F|Seaside|OR|97138|(503) 738-5534|https://www.riveroflifeseaside.com/
 w1047326881|Emmanuel Lutheran Church|45.0761|-123.4864|lutheran|315 Southwest Main Street|Willamina|OR|97396|(503) 876-6844
 w1047327429|First Baptist Church|45.4547|-123.8269|baptist||Tillamook|OR
 w1047327720|Saint Alban's Episcopal Church|45.4544|-123.8428|episcopal|2102 6th Street|Tillamook|OR|97141|(503) 842-6192|https://www.stalbanstillamook.org/
-w1343603076|Faith Bible Church|45.0069|-123.9785|baptist||Lincoln City|OR
+w1343603076|Faith Bible Church|45.0069|-123.9785|baptist|5750 US-101|Lincoln City|OR|97367|(541) 994-9106|http://www.faithlincolncity.org/
 w1385989321|Healing Waters Bible Church|45.1550|-123.9532|nondenom|41507 Oretown Road|Oretown|OR||(541) 264-5804|https://thehealingwaters.org/|Su 11:00
-w1385989322|Nestucca Seventh-Day Adventist|45.1809|-123.9213|adventist|38000 Highway 101|Cloverdale|OR|97112||https://nestuccaor.adventistchurch.org/|Sa 09:30
-w1385989340|Hebo Christian Center|45.2293|-123.8642|||Cloverdale|OR||||Su 10:30
-w1386104196|Countryside Nazarene Church|45.3161|-123.8369|nazarene||Cloverdale|OR|97112
+w1385989322|Nestucca Seventh-Day Adventist|45.1809|-123.9213|adventist|38000 Highway 101|Cloverdale|OR|97112|(503) 392-4111|https://nestuccaor.adventistchurch.org/|Sa 09:30
+w1385989340|Hebo Christian Center|45.2293|-123.8642||31350 U.S. 101 S|Cloverdale|OR|97122|(503) 392-3585||Su 10:30
+w1386104196|Countryside Nazarene Church|45.3161|-123.8369|nazarene|19005 U.S. 101 S|Cloverdale|OR|97112|(503) 398-5454
 w1417761572|Trappist Abbey of Our Lady of Guadalupe|45.2822|-123.0903|catholic|9200 Northeast Abbey Road|Carlton|OR|97127|(503) 852-0107|https://trappistabbey.org/
 w1418848552|Good Shepherd Catholic Church|45.0996|-123.3923|catholic|127 Northeast Hill Street|Sheridan|OR|97378|(503) 843-2206|https://goodshepherd-sheridan.com/
-w243466938|First Presbyterian Church|45.2091|-123.1961|presbyterian||McMinnville|OR
+w243466938|First Presbyterian Church|45.2091|-123.1961|presbyterian|390 NE 2nd St|McMinnville|OR|97128|(503) 472-6256|http://FPC-Mac.org/
 w243476276|McMinnville Cooperative Ministries|45.2091|-123.1937|||McMinnville|OR
-w321748724|Old Town Chruch|45.5129|-123.1074||2224 15th Avenue|Forest Grove|OR|97116
+w321748724|Old Town Chruch|45.5129|-123.1074||2224 15th Avenue|Forest Grove|OR|97116|(503) 536-6755|https://oldtownfg.com/
 w321862398|Emanuel Lutheran Church|45.5187|-123.0576|lutheran|1124 South Beech Street|Cornelius|OR|97113|(503) 357-3377|https://emanuelluth.org/
-w321867612|Saint Bedes Episcopal Church|45.5141|-123.1027|episcopal|1609 Elm Street|Forest Grove|OR|97116||http://www.bedesinthegrove.com/
+w321867612|Saint Bedes Episcopal Church|45.5141|-123.1027|episcopal|1609 Elm Street|Forest Grove|OR|97116|(503) 357-5300|http://www.bedesinthegrove.com/
 w321871664|Forest Grove United Church of Christ|45.5207|-123.1115|ucc|2032 College Way|Forest Grove|OR|97116|(503) 357-9121|https://www.fgucc.org/|Su 10:00
 w369422743|The Table Church|45.9933|-123.9214||850 Broadway Street|Seaside|OR
-w369614618|Cannon Beach Community Church|45.8953|-123.9611|nondenom||Cannon Beach|OR
-w427095217|Our Saviours Lutheran Church|45.9948|-123.9260|lutheran||Seaside|OR
+w369614618|Cannon Beach Community Church|45.8953|-123.9611|nondenom|132 E Washington St|Cannon Beach|OR|97110|(503) 436-1222|http://www.beachcommunity.org
+w427095217|Our Saviours Lutheran Church|45.9948|-123.9260|lutheran|320 1st Ave|Seaside|OR|97138|(503) 738-6791|http://www.oslc-seaside.org/
 w428133022|Saint Alexander Catholic Church|45.5216|-123.0592|catholic|170 North 10th Avenue|Cornelius|OR|97113|(503) 359-0304|https://stalexandercornelius.org/
-w428133144|Iglesia Roca de Luz Eterna|45.5237|-123.0603||423 North 10th Avenue|Cornelius|OR|97113|||||es
-w428133252|Cornelius Community Church|45.5214|-123.0612|nondenom|860 North Adair Street|Cornelius|OR|97113
+w428133144|Iglesia Roca de Luz Eterna|45.5237|-123.0603||423 North 10th Avenue|Cornelius|OR|97113|(503) 356-1140||||es
+w428133252|Cornelius Community Church|45.5214|-123.0612|nondenom|860 North Adair Street|Cornelius|OR|97113|(503) 359-9124|http://corneliuscommunitychurch.org/
 w436655990|Our Lady of Victory Catholic Church|45.9940|-123.9282|catholic|120 Oceanway Street|Seaside|OR|97138|(503) 738-6161|https://ourladyofvictoryseaside.org/
-w481143146|Calvary Bible Church|45.7189|-123.9319|nondenom||Manzanita|OR
+w481143146|Calvary Bible Church|45.7189|-123.9319|nondenom|560 Laneda Ave|Manzanita|OR|97130|(503) 368-5202|http://www.calvarymanzanita.org/
 w524605038|Old Timber Church|45.7184|-123.2986|||Vernonia|OR
 w542483248|Saint James Catholic Church|45.2093|-123.1866|catholic|1145 Northeast 1st Street|McMinnville|OR|97128|(503) 472-5232|https://stjamesmac.com/
 w544018459|Mt. Olive Lutheran Church|45.5160|-123.1051|lutheran|2327 17th Avenue|Forest Grove|OR
-w544205570|Cornelius Baptist Church|45.5184|-123.0517|baptist|200 South 16th Avenue|Cornelius|OR|97113
+w544205570|Cornelius Baptist Church|45.5184|-123.0517|baptist|200 South 16th Avenue|Cornelius|OR|97113|(503) 357-0556|http://www.cornerstonebaptist.lifewaylink.com
 w551471713|Sacred Heart Catholic Church|45.4543|-123.8386|catholic|2411 5th Street|Tillamook|OR|97141|(503) 842-6647|http://www.sacredhearttillamook.org/||w
 w635491208|Yamhill United Methodist Church|45.3409|-123.1861|methodist|195 South Laurel Street|Yamhill|OR|97148|(503) 662-3209|https://yamhillumc.org/
-w635491286|Yamhill Christian Church|45.3413|-123.1903||265 West Main Street|Yamhill|OR|97148
-w657628823|Saint Francis of Assisi Catholic Church|45.5956|-123.0799|catholic|39135 Northwest Harrington Road|Roy|OR|97106|(503) 324-2231
+w635491286|Yamhill Christian Church|45.3413|-123.1903||265 West Main Street|Yamhill|OR|97148|(503) 899-7861|https://yamhillchristianchurch.org/
+w657628823|Saint Francis of Assisi Catholic Church|45.5956|-123.0799|catholic|39135 Northwest Harrington Road|Roy|OR|97106|(503) 324-2231|http://www.sfa-roy.org
 w759024469|Evergreen Chapel|45.2060|-123.1476|||McMinnville|OR
 w799244690|Saint Peter the Fisherman Catholic Church|45.8125|-123.9610|catholic|79441 Oregon Coast Highway|Arch Cape|OR|97102|(503) 436-2876|https://ourladyofvictoryseaside.org/
 w799245276|Saint Mary by the Sea Catholic Church|45.6099|-123.9456|catholic|275 South Pacific Street|Rockaway|OR|97136|(503) 355-2661|https://www.stmarybythesea.com/
-w799247389|Saint Joseph Catholic Church|45.2056|-123.8893|catholic|34560 Parkway Drive|Cloverdale|OR|97112|(503) 392-3685
+w799247389|Saint Joseph Catholic Church|45.2056|-123.8893|catholic|34560 Parkway Drive|Cloverdale|OR|97112|(503) 392-3685|https://st-josephs-catholic-church-or-3.hub.biz
 w799248621|Saint Michael Catholic Church|45.0803|-123.6131|catholic|48520 Hebo Road|Grand Ronde|OR|97347|(503) 843-2206|https://stjamesmac.com/stmichael/
-w80493546|Forest Grove Church of Christ|45.5173|-123.1081|churchofchrist|1803 Birch Street|Forest Grove|OR|97116
+w80493546|Forest Grove Church of Christ|45.5173|-123.1081|churchofchrist|1803 Birch Street|Forest Grove|OR|97116|(503) 357-9370|http://www.forestgrovechurchofchrist.net/
 w806251499|Saint Martin de Porres Catholic Church|45.2203|-123.0772|catholic|407 Ferry Street|Dayton|OR|97114|(503) 662-4291|https://stmartindayton.org/
 w807417716|Saint Edward Catholic Church|45.0009|-123.0281|catholic|5303 River Road North|Keizer|OR|97303|(503) 393-5323|https://www.sainteds.com/||w
 w808154025|Saint John Catholic Church|45.3448|-123.1874|catholic|445 North Maple Street|Yamhill|OR|97148|(503) 662-4291|https://stjohnyamhill.org/
-w809350573|Dayspring Fellowship Church|45.0070|-123.0098|nondenom||Keizer|OR
-w809421422|Countryside Church|45.0054|-123.0066|nondenom||Keizer|OR
-w809867858|Visitation Catholic Church|45.5521|-123.0859|catholic|4285 Northwest Visitation Road|Forest Grove|OR|97116|(503) 357-3860
-w825360395|Northwest Christian Church McMinnville Campus|45.2296|-123.1848|||McMinnville|OR
-w874682018|Dayspring Christian Fellowship|45.6199|-123.1141||13750 Northwest Main Street|Banks|OR|97106
+w809350573|Dayspring Fellowship Church|45.0070|-123.0098|nondenom|1755 Lockhaven Dr NE|Keizer|OR|97303|(503) 390-3900|http://dayspringfellowship.com/
+w809421422|Countryside Church|45.0054|-123.0066|nondenom|5775 McLeod Ln NE|Keizer|OR|97303|(503) 540-1989|http://www.countrysidechristianchurch.org/
+w809867858|Visitation Catholic Church|45.5521|-123.0859|catholic|4285 Northwest Visitation Road|Forest Grove|OR|97116|(503) 357-3860|http://www.verboort.org
+w825360395|Northwest Christian Church McMinnville Campus|45.2296|-123.1848||2831 NE Newby St|McMinnville|OR|97128|(503) 472-1843|http://www.mynw.cc/
+w874682018|Dayspring Christian Fellowship|45.6199|-123.1141||13750 Northwest Main Street|Banks|OR|97106|(503) 324-3800|http://banksdayspring.org/
 w968888607|Saint Mary Catholic Church|45.8590|-123.1788|catholic|960 Missouri Avenue|Vernonia|OR|97064|(503) 429-8841|https://st-marys-catholic-church-vernonia.mailchimpsites.com/
-w978823652|Valley Baptist Church|45.4477|-123.2465|baptist|55330 Southwest Lovegren Drive|Gaston|OR|97119
+w978823652|Valley Baptist Church|45.4477|-123.2465|baptist|55330 Southwest Lovegren Drive|Gaston|OR|97119|(503) 357-5795|http://www.vbcoregon.org

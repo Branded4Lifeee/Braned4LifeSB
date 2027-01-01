@@ -1,76 +1,291 @@
-n11236425311|Community Country Church|45.7380|-94.4644||42457 171st Avenue|Holdingford|MN|56340
+n11236425311|Community Country Church|45.7380|-94.4644||42457 171st Avenue|Holdingford|MN|56340|(320) 746-0005|http://www.communitycountrychurch.org/
 n11483942989|Grasshopper Chapel|45.4561|-94.4139|||Cold Spring|MN
-n12505445662|Church of Saint Stephen|45.7015|-94.2748|||Sartell|MN
+n12505445662|Church of Saint Stephen|45.7015|-94.2748|catholic||Sartell|MN||(320) 252-9380
 n12523113377|Holy Cross Catholic Church|45.8000|-94.3496|catholic|14891 Gable Road|Bolwlus|MN|56314||https://www.crossrockacc.org/
-n12648109146|Our Lady of the Lakes|45.2721|-94.9534|catholic|6680 153rd Avenue Northeast|Spicer|MN|56288||https://www.ourlivingwater.org/
-n12945560169|St. Timothy Catholic Church|45.2304|-94.0014|catholic|8 Oak Avenue North|Maple Lake|MN
-n13322982663|St. John's Catholic Church|45.0948|-94.4047|catholic||Darwin|MN
+n12648109146|Our Lady of the Lakes|45.2721|-94.9534|catholic|6680 153rd Avenue Northeast|Spicer|MN|56288|(320) 796-5664|https://www.ourlivingwater.org/
+n12945560169|St. Timothy Catholic Church|45.2304|-94.0014|catholic|8 Oak Avenue North|Maple Lake|MN|55358|(320) 963-3726
+n13322982663|St. John's Catholic Church|45.0948|-94.4047|catholic|106 N 4th St|Darwin|MN|55324|(320) 275-2915|http://www.stjohnscatholic-darwin.com
 n13406838981|Chapel of Saint Gertude's|45.2059|-94.4715|catholic||Forest City|MN
-n13568550514|Dassel Covenant Church|45.0864|-94.3057|other|251 Lake Street|Dassel|MN|55325
-n13994112014|St Jospeh’s Church|45.5641|-94.3189|||Saint Joseph|MN
-n2959094738|Avon Community Church|45.6127|-94.4486|nondenom||Avon|MN
+n13568550514|Dassel Covenant Church|45.0864|-94.3057|other|251 Lake Street|Dassel|MN|55325|(320) 275-3315|http://www.dasselcovenant.org/
+n13994112014|St Jospeh’s Church|45.5641|-94.3189|catholic|12 W Minnesota St|Saint Joseph|MN|56374|(320) 363-7505|http://www.churchstjoseph.org
+n2959094738|Avon Community Church|45.6127|-94.4486|nondenom|204 Avon Ave N|Avon|MN|56310|(320) 356-9001|http://www.avoncommunitychurch.org/
 n481326382|St. Francis Xavier|45.6207|-94.2086|catholic||Sartell|MN
 n483738812|Stella Maris Chapel|45.5719|-94.3883|||Collegeville|MN
-n567425899|St Louis Catholic Church|45.3771|-94.7239|catholic||Paynesville|MN
-n643380374|Seven Dolars|45.6285|-94.5655|catholic||Albany|MN
-n6736197808|Mount Hermon Lutheran Church|45.1707|-94.0936|lutheran|1284 Keats Avenue Northwest|Annandale|MN|55302|(320) 963-3284
-n6988754772|Living Stones|45.0750|-94.1898|||Cokato|MN
-n7102006607|First United Methodist Church of the St. Cloud Region|45.6040|-94.2327|methodist|1107 Pine Cone Road South|Sartell|MN|56377
-n716350048|Immaculate Conception Church|45.7550|-94.2196|catholic||Rice|MN
+n567425899|St Louis Catholic Church|45.3771|-94.7239|catholic|505 Burr St|Paynesville|MN|56362|(320) 243-4413|http://saintalm.org
+n643380374|Seven Dolars|45.6285|-94.5655|catholic|151 2nd St. So Box 277|Albany|MN|56307|(320) 845-2705|http://www.stclouddiocese.org
+n6736197808|Mount Hermon Lutheran Church|45.1707|-94.0936|lutheran|1284 Keats Avenue Northwest|Annandale|MN|55302|(320) 963-3284|http://www.mthermonannandale.org/
+n6988754772|Living Stones|45.0750|-94.1898|||Cokato|MN||(320) 286-0139|https://www.livingstonesmn.com/
+n7102006607|First United Methodist Church of the St. Cloud Region|45.6040|-94.2327|methodist|1107 Pine Cone Road South|Sartell|MN|56377|(320) 251-0804|http://www.lovefirstumc.org/
+n716350048|Immaculate Conception Church|45.7550|-94.2196|catholic|145 2nd Ave NE|Rice|MN|56367|(320) 393-2725|https://www.crossrockacc.org/
+o10238005622722|Zion Lutheran Church|45.9789|-94.3559|lutheran|411 3rd Ave NE|Little Falls|MN|56345|(320) 632-5792|http://www.zionlf.com/
+o104704478206077|The Redeemed Christian Church of God, Christ's Court Parish|45.5622|-94.1321|pentecostal|509 15th Ave SE|St Cloud|MN|56304|(763) 898-7317
+o109028362357055|St Paul's Lutheran Church|45.3262|-94.5563|lutheran|852 Stearns Ave W|Eden Valley|MN|55329|(320) 453-2472|https://www.stpaulsev.org/
+o113952037695594|First Lutheran Church|45.1187|-94.5274|lutheran|703 S Sibley Ave|Litchfield|MN|55355|(320) 693-2487|http://firstlitchfield.org/
+o118320959504011|First Congregational Church of Clearwater|45.4195|-94.0509|ucc|405 Bluff St|Clearwater|MN|55320
+o11945863006931|Luxemburg Church Rectory|45.4539|-94.2450||22714 State Highway 15|St Augusta|MN|56301|(320) 251-6944|http://www.lpr3in1.org
+o121914480636542|Paynesville Lutheran Church|45.3752|-94.7216|lutheran|657 Maple St|Paynesville|MN|56362|(320) 243-3624|http://www.paynesvillelutheran.org/
+o125522197147837|St Michael's Church|45.8970|-94.0945|catholic|9251 MN-25|Buckman|MN|56364|(320) 468-6033|http://www.stjosephs-stmichaels.org/
+o12608717085184|Hope Presbyterian Church|45.2642|-94.9380|presbyterian|7730 N Shore Dr|Spicer|MN|56288|(320) 796-2650|http://hopechurchspicer.org/
+o126698725994819|Higher Ground Church of God in Christ|45.5557|-94.1587|pentecostal|402 8th Ave S|St Cloud|MN|56301|(320) 407-0038|https://hgcogic.com/
+o130366655144058|St. Joseph's Catholic Church|45.5556|-94.2250|catholic|106 7th Ave N|Waite Park|MN|56387|(320) 251-5231|http://www.stjosephswaitepark.org
+o130756155700958|Ebenezer Lutheran Church|45.1328|-94.9340|lutheran|610 Atlantic Ave|Kandiyohi|MN|56251|(320) 382-6264|http://www.ebenezermn.org/
+o132565668805206|Harvest Church|45.6662|-94.6948||338 Main St W|Freeport|MN|56331|(320) 836-2997|http://www.harvestchurchfreeport.com/
+o134357574813229|Lamson Evangelical Free Church|45.0765|-94.1838||465 3rd St SE|Cokato|MN|55321|(320) 286-2408
+o13542149310032|Resurrection Lutheran Church|45.5713|-94.3176|lutheran|610 Stearns 2 County|St Joseph|MN|56374|(320) 363-4232|http://rlcstjoe.com/
+o136374283860192|Blessings Church|45.1548|-94.5421||28164 MN-22|Litchfield|MN|55355|(320) 593-2202|https://blessings-church-31939.mydraftsite.cloud/give
+o137458842751381|Stockholm Lutheran Church|45.0363|-94.2189|lutheran|16133 County Rd 30 SW|Cokato|MN|55321|(320) 286-2991|http://stockholmlutheran.org/
+o138533590317161|Harvest Fellowship Church|45.5933|-94.1693||400 2nd Ave N|Sauk Rapids|MN|56379|(320) 529-8838|http://www.harvestmn.com/
+o139663849089422|St Peter's Church|45.5681|-94.1949|catholic|930 31st Ave N|St Cloud|MN|56303|(320) 252-2113|http://saintpeterschurch.us
+o141724766603824|Gloria Dei Lutheran Church|45.4498|-94.4293|lutheran|601 Red River Ave S|Cold Spring|MN|56320|(320) 685-3811|http://www.gloriadeicoldspring.org/
+o142102449038970|First Presbyterian Church|45.0577|-94.0701|presbyterian|719 9th St|Howard Lake|MN|55349|(320) 543-2806
+o14257445899544|ACTS Seventh-day Adventist Church|45.0602|-94.0703|adventist|610 8th Ave|Howard Lake|MN|55349|(612) 751-0910
+o14411717471014|St. Cloud church of Christ|45.5218|-94.1944|churchofchrist|2950 Co Rd 136|St Cloud|MN|56301|(320) 251-4094|http://www.stcloudchurchofchrist.org
+o144657050139093|Our Lady Of Mt Carmel Church|45.7464|-94.3682|catholic|42942 125th Ave|Holdingford|MN|56340|(320) 746-2449|https://www.crossrockacc.org
+o146144886459002|Beckville Lutheran Church|45.0446|-94.5639|lutheran|20521 600th Ave|Litchfield|MN|55355|(320) 221-4840|http://www.lutheransonline.com/BECKVILLE
+o147096183390656|Immanuel Lutheran Church|45.5725|-94.5987|lutheran|23845 County Road 40|Albany|MN|56307|(320) 845-2620|https://www.immanuelalbany.org
+o149551556668536|Fireside Fellowship|45.0818|-94.1956|pentecostal|190 Johnson Ave NW|Cokato|MN|55321|(320) 286-2565|http://firesidemn.org/
+o149740694938153|St John's Lutheran Church|45.3188|-94.2936|lutheran|8871 135th St|Kimball|MN|55353|(320) 398-7151|http://stjohnslutherankimball.org/
+o151616515093556|Bridge Community Church|45.6050|-94.1875|nondenom|1702 W Highview Dr|Sauk Rapids|MN|56379|(320) 252-2960|http://www.bridgechurch-saukrapids.org
+o153857055856838|Riverside Bible Church|45.9905|-94.3492|nondenom|609 13th Ave NE|Little Falls|MN|56345|(320) 414-0323|http://www.riversidebiblechurch.com
+o154966909082003|Faith Lutheran Church|45.2389|-94.9424|lutheran|310 Medayto Dr|Spicer|MN|56288|(320) 796-2522|http://www.faithspicer.org/
+o155429550352887|Kimball United Methodist Church|45.3157|-94.3043|methodist|141 Hwy 55|Kimball|MN|55353|(320) 398-2925|https://kimballunitedmethodistchurch.weebly.com/
+o155857519704402|Holy Cross Lutheran Church|45.5301|-94.1615|lutheran|2555 Clearwater Rd|St Cloud|MN|56301|(320) 251-8416|http://www.holy-cross.church/
+o156336026750535|Bethel Lutheran Church|45.9764|-94.3817|lutheran|901 W Broadway Ave|Little Falls|MN|56345|(320) 632-2316|https://bethellutheranlittlefalls.weebly.com/
+o157422041163269|High Praise Central MN|45.5561|-94.1604||327 9th Ave S|St Cloud|MN|56301|(855) 850-0880|http://www.highpraisecentralmn.com/About/
+o158625814322742|Nordland Lutheran Church|45.2977|-94.7917|lutheran|18510 180th Ave NE|Paynesville|MN|56362|(320) 276-8283|http://nordlandlutheranchurch.org/
+o15929481486968|Cross Roads Community United Methodist Church|45.2368|-94.9956|methodist|3400 113th Ave NE|Spicer|MN|56288|(320) 796-2339|http://www.crossroadsspicer.com/
+o159315920260591|Rejoice Lutheran Church|45.4103|-94.0470|lutheran|1155 County Rd 75 NW|Clearwater|MN|55320|(320) 558-6851|http://www.rejoicelutheranchurch.org/
+o161116284843511|Assumption Catholic Church|45.3272|-94.5464|catholic|464 State St N|Eden Valley|MN|55329|(320) 453-2788|https://www.churchoftheassumptionedenvalley.org/
+o162362479505488|Discovery Church|45.6103|-94.1833||700 18th St NW|Sauk Rapids|MN|56379|(320) 251-5767|http://www.discoverychurchmn.com/
+o16276320953514|Our Savior's Lutheran Church|45.6336|-94.5747|lutheran|840 Lake Ave|Albany|MN|56307|(320) 845-2405|http://www.oursaviorslutheranalbany.org
+o164606510608024|Peace Lutheran Church|45.2956|-94.9477|lutheran|100 4th Ave SW|New London|MN|56273|(320) 354-2774|http://www.peacenewlondon.com
+o165178802059733|St John's Lutheran Church|45.2598|-94.1317|lutheran|331 Harrison St W|Annandale|MN|55302|(320) 274-8827|http://www.stjohns-annandale.org/
+o165416323678911|Greystone Ministries|45.9803|-94.3597||414 2nd St NE|Little Falls|MN|56345|(323) 251-1188
+o165469876880292|St Paul's Lutheran Church|45.6801|-94.8107|lutheran|207 E 5th St N|Melrose|MN|56352|(320) 256-3847|http://www.stpaulsmelrose.org/home
+o165560532967388|Christian Life Church|45.9810|-94.3576||514 3rd St NE|Little Falls|MN|56345|(320) 632-1879
+o166130253866922|Heartland Evangelical Free Church|45.2532|-94.1003||10252 State Highway 55 NW|Annandale|MN|55302|(320) 274-8951|http://www.heartlandfree.com/
+o167660855181939|Immanuel Bible Church|45.2147|-94.2106|nondenom||Annandale|MN|55302|(320) 223-8405
+o16786325461078|Riverside Evangelical Church|45.6254|-94.2042||405 Riverside Ave N|Sartell|MN|56377|(320) 251-5801
+o168427343162197|Zion Church|45.3120|-94.8069||17330 195th Ave NE|New London|MN|56273|(320) 276-8831
+o168427835692284|St. Paul's Lutheran Church|45.1240|-94.5294|lutheran|227 S Ramsey Ave|Litchfield|MN|55355|(320) 593-6324|http://www.youtube.com/@StPaulsLitchfield
+o168873580422254|Relevant Life Church|45.5873|-94.2298||1205 County Road 120|St Cloud|MN|56303|(320) 774-2555|https://www.relevantlifemn.org/
+o169905125522161|St. Matthew's United Church of Christ|45.2018|-94.4667|ucc|31415 Csah 2|Litchfield|MN|55355|(320) 894-6727
+o172084874276862|St John's Educational Center|45.0815|-94.2424||17260 US-12|Cokato|MN|55321|(320) 286-2800
+o173937886309759|Mary of Immaculate Conception|45.4717|-94.3400|catholic|113 W Broadway St|Rockville|MN|56369|(320) 251-7801|https://www.christcatholic.com/
+o174263340288485|Harrison Comm Presbyterian|45.2258|-94.8507|presbyterian|14110 105th Ave NE|Spicer|MN|56288|(320) 894-8589
+o174278625259458|Albion Evangelical Free Church|45.1598|-94.1238||11480 5th St NW|Cokato|MN|55321|(320) 286-5442|http://www.albionfreechurch.org/
+o175086013669327|Gethsemane Lutheran Church|45.8037|-94.5734|lutheran|155 Walnut Ave W|Upsala|MN|56384|(320) 573-2001|http://www.gethlutheran.org
+o175536395562029|Refuge|45.5588|-94.1632||912 W St Germain St #213|St Cloud|MN|56301|(320) 259-7720|http://www.refuge.mn/
+o176035222841805|St. Mary's Catholic Church|45.8055|-94.5723|catholic|308 S Main St|Upsala|MN|56384|(320) 573-2132|https://www.238catholic.org
+o180094582499241|St John Vianney Church|45.9031|-94.8811|catholic|18910 Ellipse Loop|Long Prairie|MN|56347|(320) 732-4274|https://www.sspx.org/en/community/schools
+o180754923266156|River of Life Church - Albany|45.6355|-94.5827||500 13th St|Albany|MN|56307|(320) 597-7777|https://linktr.ee/riveroflifealbany
+o181038426541220|Tri County Alliance Church|45.3845|-94.0645||8464 160th St NW|Clearwater|MN|55320|(320) 558-2750|http://www.tcachurch.com/
+o181128882321960|Church of God|45.3278|-94.5444|pentecostal|553 Maple St N|Eden Valley|MN|55329|(320) 453-6375|http://www.thechurchofgod.cc
+o182627299809907|Ness Church|45.0955|-94.6045||24040 580th Ave|Litchfield|MN|55355|(320) 693-8905|http://www.nesschurch.org
+o182795419553648|St Patricks Parish|45.5830|-94.0104|catholic|7286 Duelm Rd NE|Sauk Rapids|MN|56379|(320) 252-2069|http://www.stpatricksparish.com
+o184377745404356|The Lakes Community Church|45.2587|-94.1116|nondenom|700 Norway Dr E|Annandale|MN|55302|(320) 261-5300|https://thelakescommunity.com/
+o184769814929990|Lake Country Bible Church|45.3238|-94.2134|nondenom|4943 139th St|South Haven|MN|55382|(320) 236-2667|http://www.lakecountrybiblechurch.com/
+o184986920019029|Finnish Church|45.1250|-94.2155||2374 Pittman Ave SW|Cokato|MN|55321
+o185000935145538|Fair Haven Christian Church|45.3238|-94.2136||4943 139th St|South Haven|MN|55382|(320) 236-2306
+o187739195694955|Orchard Christian Church|45.0587|-94.0649||800 5th Ave|Howard Lake|MN|55349|(320) 543-3955|http://www.howardlakechristianchurch.com
+o188246779387926|Church of St. Boniface|45.6725|-94.8075|||Melrose|MN
+o189526836679418|Hope Central Christian Church- Kimball Campus|45.3153|-94.3114||241 Hwy 55|Kimball|MN|55353|(320) 398-3660|http://www.hope-central.church/
+o190250285523236|Immanuel Lutheran Church|45.1383|-94.5316|lutheran|175 W 11th St|Litchfield|MN|55355|(320) 693-6155|http://immanuellutheranchurch.com
+o19062911069186|Church of St. Mary, Melrose|45.6727|-94.8086||755 Kraft Dr SE|Melrose|MN|56352|(320) 256-4207|http://oneinfaith.org/
+o191507325014057|Highland Community Church|45.0729|-94.1715|nondenom|13800 US-12|Cokato|MN|55321|(320) 286-2662|http://www.highlandchurchmn.com/
+o194403522738021|Trinity Lutheran Church|45.5973|-94.1345|lutheran|2163 Mayhew Lake Rd NE|Sauk Rapids|MN|56379|(320) 252-3670|http://trinitysr.org/
+o194654374085958|St John the Baptist Catholic Church|45.6293|-94.8690|baptist|20 State Highway 4 S|Melrose|MN|56352|(320) 987-3631|https://www.oneinfaith.org/stjohns
+o196964204189373|All Saints Lutheran Church|45.0954|-94.4102|lutheran|118 N 1st St|Darwin|MN|55324|(320) 693-5778|http://youtube.com/allsaintslutheran
+o197617242111695|Saint Agnes Catholic Church|45.4335|-94.6367|catholic|100 Lillie Ave|Roscoe|MN|56371|(320) 243-4413|http://www.saintalm.org
+o198940741445790|Hawick Community Church|45.3479|-94.8252|nondenom|15988 232nd Ave NE|New London|MN|56273|(320) 894-4863
+o19943884358921|Kandiyohi Church of Christ|45.1336|-94.9283|churchofchrist|161 2nd Street N|Kandiyohi|MN|56251|(320) 382-6208|http://www.kandicofc.org
+o200740672282316|Holy Trinity Church|45.8328|-94.2920||216 N 2nd St|Royalton|MN|56373|(320) 584-5484|https://holytrinitychurchroyalton.yolasite.com/contact-us.php
+o203636943890061|Messiah Lutheran Church|45.6254|-94.2095|lutheran|320 4th Ave N|Sartell|MN|56377|(320) 252-5883|http://www.messiahsartell.com/
+o203759818693310|Immaculate Conception Traditional Catholic Church|45.6350|-94.2134|catholic|931 5th Ave N|Sartell|MN|56377|(320) 251-3461|http://immaculateconceptioncmri.org
+o204374506953628|Good Shepherd Free Lutheran Church|45.0661|-94.1762|lutheran|5939 Oliver Ave SW|Cokato|MN|55321|(320) 286-2861|http://goodshepherdcokato.com/
+o205090595687711|Church of St Ignatius|45.2646|-94.1235|catholic|35 Birch St E|Annandale|MN|55302|(320) 274-8828|http://www.stignatiusmn.com/
+o205840083426820|Peace United Church of Christ|45.5557|-94.1588|ucc|402 8th Ave S|St Cloud|MN|56301|(320) 251-6289|http://www.peaceuccstcloud.info/
+o207425647157087|Living Way Church|45.5917|-94.1541||901 1st St S|Sauk Rapids|MN|56379|(320) 339-5232
+o208319402055073|St John the Baptist Parish|45.5835|-94.4019|baptist|14241 Fruit Farm Rd|St Joseph|MN|56374|(320) 363-2569
+o208433627648347|St. James Lutheran Church|45.0563|-94.0685|lutheran|1000 7th Ave|Howard Lake|MN|55349|(320) 543-2766|http://www.stjameshl.org/
+o20891756349798|Northland Bible Baptist Church|45.5164|-94.1283|baptist|3686 CR-8|St Cloud|MN|56304|(320) 252-5677|http://www.northlandchurch.com
+o209222966867399|St Michael's Resident|45.5770|-94.2348|catholic|1036 Co Rd 4|St Cloud|MN|56303|(320) 230-6095|http://churchofstmichael.net/
+o212040260908610|SHED Church|45.4396|-94.0104||7310 MN-24|Clear Lake|MN|55319|(320) 733-9485|http://shedchurch.org/
+o212137020957255|Zion Lutheran Church|45.2632|-94.1175|lutheran|360 Chestnut St E|Annandale|MN|55302|(320) 274-5226|http://zionannandale.org/
+o213399056863061|Harvest Community Church|45.1232|-94.5126|nondenom|303 S Gorman Ave|Litchfield|MN|55355|(641) 220-4781|http://harvestlitchfield.org/
+o213437344751168|Elim Mission Church|45.0750|-94.1898||405 Broadway Ave S|Cokato|MN|55321|(320) 286-2662|http://www.elimmission.org
+o214176403901299|First Baptist Church of Grove City|45.1524|-94.6870|baptist|321 5th St N|Grove City|MN|56243|(320) 857-2495|https://fbcgrovecity.churchcenter.com/home
+o214950154065625|St Marcus Church|45.4430|-94.0002|catholic|8701 Main Ave|Clear Lake|MN|55319|(320) 743-2481|http://www.churchofstmarcus.org/
+o216950668109349|Green Lake Lutheran Church|45.2010|-94.9309|lutheran|8008 County Road 8 NE|Spicer|MN|56288|(320) 796-5216|http://www.greenlakefreelutheran.org/
+o218674750968023|Redeemer Lutheran Church|45.5590|-94.1912|lutheran|2719 3rd St N|St Cloud|MN|56303|(320) 252-8171|http://www.redeemerstcloud.org/
+o219108181472565|Grey Eagle United Methodist Church|45.8030|-94.7381|methodist|30422 County 2|Grey Eagle|MN|56336|(320) 352-2827|http://www.geumc.com/
+o219501442838641|Zion United Methodist Church|45.2916|-94.2121|methodist|450 Fairhaven Ave N|South Haven|MN|55382|(320) 236-7718|https://youtube.com/@kimball-zionumcs
+o219902747774629|Seventh-Day Adventist Church|45.2995|-94.9408|adventist|104 Birch St SE|New London|MN|56273|(320) 354-4510|https://newlondonmn.adventistchurch.org/
+o220119035613386|Fellowship Bible Church of Pierz|45.9492|-94.1138|nondenom|12876 MN-25|Pierz|MN|56364|(320) 449-9243|http://www.fbcpierz.org/
+o221071293440544|UZone Drop-in and Tutoring Center|45.3753|-94.7262||805 E State Highway 55|Paynesville|MN|56362|(320) 243-9663|http://umc.org
+o223349732315744|River of Life Church - St Joseph|45.5421|-94.3050||1300 Jade Rd|St Joseph|MN|56374|(320) 352-2315|http://www.rlcmn.church/
+o223484155968702|Tierra Prometida Assembly of God Church|45.7385|-94.9549|pentecostal|618 2nd St S|Sauk Centre|MN|56378|(320) 351-4070|https://tierra-prometida-a-d.hub.biz
+o224870402753108|Methodist Church|45.4204|-94.0487|methodist|405 Main St|Clearwater|MN|55320|(320) 558-2581|http://fumc-clw.com
+o225309541952602|Zion Lutheran Church|45.7366|-94.9569|lutheran|316 Maple St S|Sauk Centre|MN|56378|(320) 352-3447|http://www.zionalex.org
+o226817433255702|Rosendale United Methodist Church|45.0288|-94.7571|methodist|19422 Kandi-Meeker Rd|Atwater|MN|56209|(320) 377-9226
+o227596915154402|Annunciation Catholic Church|45.7129|-94.1111|catholic|9965 Mayhew Lake Rd NE|Sauk Rapids|MN|56379|(320) 252-1729
+o227603592895109|Crystal Hills Assembly|45.3307|-94.6692|pentecostal|26754 Hwy 55|Paynesville|MN|56362|(320) 243-3513|http://www.crystalhillsag.org/contact
+o230926459000446|St Mary's Church|45.7315|-94.4719||311 River St W|Holdingford|MN|56340|(320) 746-2101|https://tworiverscatholic.com
+o232577345235223|River of Life Church|45.9795|-94.8484||410 9th St NE|Long Prairie|MN|56347|(320) 732-2730|http://www.rlcmn.church/
+o233595838842783|Litchfield United Methodist Church|45.1155|-94.5287|methodist|1000 S Sibley Ave|Litchfield|MN|55355|(320) 693-3409|https://www.umc.org/find-a-church/church
+o23446583187798|Life Assembly of God|45.5324|-94.1616|pentecostal|2409 Clearwater Rd|St Cloud|MN|56301|(320) 251-2626|http://stcloudlife.org/
+o234677920228460|Victory Christian Fellowship|45.1491|-94.6789||200 2nd St S|Grove City|MN|56243|(320) 857-2680|http://www.victory.org.ph
+o235231717021282|Church of the Good Samaritan|45.7336|-94.9517||529 Main St S|Sauk Centre|MN|56378|(320) 352-6882|http://www.goodsamaritansaukcentre.org/
+o235263091915805|Annandale United Methodist Church|45.2655|-94.1248|methodist|250 Oak Ave N|Annandale|MN|55302|(320) 274-5127|http://www.annandaleumc.org/
+o236841811130738|Paynesville Evangelical Church|45.3562|-94.7621||24075 Roseville Rd NE|Paynesville|MN|56362|(320) 276-8244|http://www.paynesvillefree.com
+o237323474670365|Shepherd of the Pines Lutheran Church|45.7492|-94.2049|lutheran|1950 125th St NW|Rice|MN|56367|(320) 393-4295|http://sotpministries.com/
+o237340021061082|Faith Community Church|45.8665|-94.6851|nondenom|124 Main St E|Burtrum|MN|56318|(320) 285-7885|https://fccburtrum.wordpress.com/
+o238916708075941|St. Francis of Assisi Catholic Church|45.7604|-94.5858|catholic|44055 State Highway 238|Freeport|MN|56331|(320) 573-4202|https://www.238catholic.org
+o239048936755776|St Mary's Church|45.9731|-94.3579|catholic|305 4th St SE|Little Falls|MN|56345|(320) 632-5640|https://www.littlefallscatholic.org
+o239692562374571|Cornerstone Church|45.1245|-94.5015||205 Csah 34|Litchfield|MN|55355|(320) 593-7971|http://www.cornerstonechurchmn.org/
+o240840213978894|세인클라우드 한인 커뮤니티 교회 Korean Community Church of St. Cloud|45.5577|-94.1532|nondenom|336 4th Ave S|St Cloud|MN|56301|(910) 352-6843|https://www.koreanchurchofstcloud.com/|||ko
+o241831390929168|St Rose of Lima Church|45.7303|-94.7155|catholic|28905 Co Rd 17|St Rosa|MN|56331|(320) 836-2143|http://www.sacredheartfreeport.org
+o245493012958154|Saint Mary Help of Christians Parish|45.4796|-94.1539|catholic|24588 County Road 7|St Augusta|MN|56301|(320) 252-1799|http://www.smhoc.org
+o245528183286543|Evangelical Covenant Church|45.3037|-94.9456||208 Main St N|New London|MN|56273|(320) 354-2446|http://www.nlcovchurch.org/
+o249078108163153|River of Life Church|45.4542|-94.4766||22881 178th Ave|Cold Spring|MN|56320|(320) 597-7777|https://linktr.ee/riveroflifemn
+o24944296676486|Lutheran Parsonage|45.8255|-94.7497|lutheran|203 Cedar St N|Grey Eagle|MN|56336|(320) 285-2297|http://nvrec.com
+o251050857497408|Free Grace United Church|45.5619|-94.1379||1030 4th St SE|St Cloud|MN|56304|(763) 633-9706|https://freegrace.tv/
+o252472802721433|St Peter's Lutheran Church|45.9119|-94.6389|lutheran|503 Berkey Ave|Swanville|MN|56382|(320) 547-2928|https://www.swanvillelutheran.org/
+o254395336674007|Kingston Apostolic Lutheran Church|45.1970|-94.3160|pentecostal|72039 Csah 27|Kimball|MN|55353|(320) 398-2130|https://www.kingstonalc.com/contact
+o256711282771692|Centered on Christ Catholic Community|45.4562|-94.4311|catholic|501 Main St|Cold Spring|MN|56320|(320) 204-1111|https://christcatholic.com/
+o257222449444135|Countryside Seventh-day Adventist Church|45.5877|-94.1235|adventist|1970 15th St NE|Sauk Rapids|MN|56379|(320) 774-2232|https://www.countrysidesdastcloud.org/
+o260337466964206|Ostmark Lutheran Church|45.2200|-94.3992|lutheran|32721 680th Ave|Watkins|MN|55389|(320) 693-8450|https://allsaintsostmark.weebly.com/contact.html
+o263002528958625|Bethlehem Lutheran Church|45.1332|-94.7781|lutheran|312 Main St S|Atwater|MN|56209|(320) 974-8519|https://give.tithe.ly/
+o266777776288607|Lamson Evangelical Free Church|45.0723|-94.3163||22246 CSAH 4|Dassel|MN|55325|(320) 275-2678|http://www.lamsonevfree.com/
+o26839513114344|Cokato Evangelical Lutheran Church|45.0758|-94.1873|lutheran|280 3rd St SE|Cokato|MN|55321|(320) 286-5964|http://elccokato.com/
+o269824048443992|Lion of Judah Baptist Church|45.5534|-94.1631|baptist|1101 7th St S|St Cloud|MN|56301|(320) 292-5503|http://www.lionofjudahbaptistchurch.com
+o27057872060241|Good News Assembly Of God|45.5526|-94.1707|pentecostal|712 17th Ave S|Saint Cloud|MN|56301|(320) 255-0620
+o273037945953376|St Joseph's Church|45.9800|-94.1038|catholic|68 Main St N|Pierz|MN|56364|(320) 468-6033|http://stjosephs-stmichaels.org/
+o274294411909951|Faith Lutheran Church|45.5260|-94.1340|lutheran|3000 County Road 8 SE|St Cloud|MN|56304|(320) 252-3315|http://faithstcloud.org/
+o274617255029523|Church of the Holy Spirit|45.5217|-94.1792|catholic|2405 Walden Way|St Cloud|MN|56301|(320) 251-3764|http://www.spiritandsaints.org/
+o275065804086648|St John's Lutheran Church|45.0600|-94.0774|lutheran|625 12th Ave|Howard Lake|MN|55349|(320) 543-2227|http://www.stjohnshl.org/
+o276428832320495|Our Lady of the Lakes Catholic Church|45.2574|-94.9444|catholic|13722 Highway 23 NE|Spicer|MN|56288|(320) 796-5664|http://olol.ourlivingwater.org/
+o276494870346418|Immaculate Conception Catholic Church|45.6320|-94.7533|catholic|650 Main St|New Munich|MN|56356|(320) 837-5217|https://www.sacredheartfreeport.org
+o277572120174210|Trinity Lutheran Church|45.1530|-94.6779|lutheran|54384 US-12|Grove City|MN|56243|(320) 857-2001|http://www.trinitygrovecity.org/
+o277708120212236|Solid Rock Family Church|45.6188|-94.1992||301 1st Ave NE|Sartell|MN|56377|(320) 200-4210|http://www.solidrockmn.com/
+o280432096779722|Jubilee Worship Center|45.5219|-94.2204||3125 Co Rd 74|St Cloud|MN|56301|(320) 202-0540|http://www.jubileewc.org/
+o281110140330734|St Wendel Parish|45.6664|-94.3674||12536 County Road 4|Avon|MN|56310|(320) 363-8221
+o28601133331698|First Lutheran Church ELCA|45.7367|-94.9554|lutheran|304 Elm St S|Sauk Centre|MN|56378|(320) 352-3623|http://www.flcsauk.com/
+o28640892321844|Graham United Methodist Church|45.7661|-94.1164|methodist|2255 135th St NE|Rice|MN|56367|(320) 393-2145|https://grahamumcrice.com/
+o31969593620504|St. Mark's Episcopal Church|45.3106|-94.1066|episcopal|10536 108th St NW|Annandale|MN|55302|(320) 237-6532
+o32381950048173|St Boniface Parish|45.4565|-94.4304||22 5th Ave N|Cold Spring|MN|56320|(320) 685-3949|http://www.stboniface.com
+o35145289226067|Open Door - North 40 Campus|45.2959|-94.9543||516 4th Ave SW|New London|MN|56273|(320) 292-5995|https://theopendoorcc.com/recovery-church/
+o35938931472131|Zion Lutheran Church ELCA|45.1317|-94.5189|lutheran|504 N Gilman Ave|Litchfield|MN|55355|(320) 693-3207|http://www.ZionLitchfield.org/
+o36257486531987|Bridge Church|45.7523|-94.2180||31 1st Ave SE|Rice|MN|56367|(320) 493-5367|http://Bridgechurchmn.org/
+o43943015282060|St Anthony Catholic Church|45.5551|-94.1873|catholic|2405 1st St N|St Cloud|MN|56303|(320) 251-5966|http://www.stanthonys.net/
+o44370580960946|St Stephens Episcopal Church|45.3805|-94.7182|episcopal|320 Wendell St|Paynesville|MN|56362|(320) 243-2012
+o45365155684554|Concordia Lutheran Church|45.3189|-94.2130|lutheran|13455 Bluffton Rd|South Haven|MN|55382|(320) 236-7550|http://www.concordialcms.com/
+o45792464129178|Crossing Church St Cloud|45.5543|-94.2001||3333 W Division St|St Cloud|MN|56301|(320) 297-6200|http://freegrace.tv
+o45882043582034|St John's Lutheran Church|45.6651|-94.0229|lutheran||Sauk Rapids|MN||(320) 387-2433
+o46667208266463|First Baptist Church|45.9756|-94.3573|baptist|400 Broadway Ave E|Little Falls|MN|56345|(320) 632-9523|http://www.fbclittlefallsmn.org/index.html
+o46788328753824|Bethlehem Lutheran Church|45.1516|-94.0488|lutheran|7809 County Road 35 W|Annandale|MN|55302|(320) 963-3592|http://www.bethlehemlutheranchurchmn.org/
+o47592255081193|Peace Lutheran Church|45.4719|-94.4151|lutheran|1000 Red River Ave N|Cold Spring|MN|56320|(320) 685-7656|https://www.peacelutherancoldspring.org/
+o48470635684654|First United Church|45.9654|-94.3653||1000 1st St SE|Little Falls|MN|56345|(320) 632-5468|http://www.firstunitedlf.org/
+o50070978414960|St Anne Church|45.3135|-94.2940||441 Hazel Ave E|Kimball|MN|55353|(320) 398-2211|http://www.churchofsaintannes.com/contact-us
+o5041150832515|LifePoint Church|45.5544|-94.1996||27 33rd Ave N|St Cloud|MN|56301|(320) 774-3383|http://www.visitlifepointchurch.org/
+o5317738990347|Park Fellowship Church|45.6010|-94.2545||32932 County Road 4|Sartell|MN|56377|(320) 281-3201|https://parkfellowshipmn.org
+o53565584834650|Mudcastle|45.5560|-94.1573||340 7th Ave S|St Cloud|MN|56301|(320) 230-5483
+o54281308120064|St. Stanislaus Sobieski|45.9223|-94.4652|catholic|9406 Church Cir|Sobieski|MN|56345|(320) 632-6930|http://www.triparishcatholiccommunity.org
+o54693951815947|St Cloud Diocesan Council of Catholic Women|45.6268|-94.6621|catholic|26483 350th St|Freeport|MN|56331|(320) 282-9941|http://stclouddccw.org
+o57580649243187|Alliance Church|45.9905|-94.3467||903 13th Ave NE|Little Falls|MN|56345|(320) 632-3047|https://www.myalliancechurch.com/
+o57858916366061|Word of Life Church, AFLC|45.8109|-94.5871||3328 W 1st Ave|Upsala|MN|56384|(320) 573-4450|http://www.wordoflife-aflc.com/
+o59340547187474|The Open Door Christian Church|45.2450|-94.9772||12720 51st St NE|Spicer|MN|56288|(320) 292-5995|http://www.theopendoorcc.com/
+o6233140418488|Lake Jennie Evangelical Covenant Church|45.0157|-94.3480||18531 705th Ave|Dassel|MN|55325|(320) 275-3233|http://lakejenniecovenant.podomatic.com
+o6258089662903|Riverside Church|45.6050|-94.1875||1702 W Highview Dr|Sauk Rapids|MN|56379|(763) 263-2410|http://www.myrc.church/
+o62809023641225|SonRise Lutheran Church|45.6150|-94.4498|lutheran|501 Avon Ave N|Avon|MN|56310|(320) 761-0715|http://www.sonriseavon.org/
+o63448076480333|Diocese of Saint Cloud|45.5631|-94.1631|catholic|305 7th Ave N|St Cloud|MN|56303|(320) 258-7600|http://www.stclouddiocese.org/
+o644247614205|Brighter Days Family Church|45.8628|-94.6889||332 Blaine Ave S|Burtrum|MN|56318|(320) 285-7262|http://www.brighterdaysfamilychurch.com
+o64705269485766|St Anthony Church|45.6862|-94.6110|catholic|24326 Trobec St|Albany|MN|56307|(320) 845-2416|https://stanthonymn.org/
+o6476198004457|Community Covenant Church|45.8076|-94.5719||122 S Main St|Upsala|MN|56384|(320) 573-2672|http://www.upsalacov.org/
+o67476783898196|St Paul Catholic Church|45.5694|-94.1749|catholic|1125 11th Ave N|St Cloud|MN|56303|(320) 251-4831
+o67956940117288|First United Church Parsonage|45.7346|-94.9539||620 5th St S|Sauk Centre|MN|56378|(320) 352-2030|http://www.ucc.org
+o68334631642428|Grace United Methodist Church|45.3805|-94.7207|methodist|500 Business 23 W|Paynesville|MN|56362|(320) 243-3601|http://paynesvillegrace.org/
+o68583548225205|Saint Michael's Catholic Church, Spring Hill|45.5244|-94.8279|catholic|102 St Michaels Ave N|Spring Hill|MN|56352|(320) 256-4207|http://www.oneinfaith.org/
+o71682108405221|Tripolis Lutheran Church|45.0930|-94.9409|lutheran|3249 County Rd 8 SE|Kandiyohi|MN|56251|(320) 382-6461|https://youtube.com/@avteamtripolis5775
+o71744614439396|Kootenai Christian Mennonite Church|45.9040|-94.8807|mennonite|23505 CR-48|Long Prairie|MN|56347
+o72014323977684|Salem Lutheran Church|45.5637|-94.1524|lutheran|90 Riverside Dr SE|St Cloud|MN|56304|(320) 252-1625|http://www.salemstcloud.org/
+o74591832589813|Holy Cross Lutheran Church|45.2426|-94.0034|lutheran|5460 63rd St NW|Maple Lake|MN|55358|(763) 463-9447|http://www.holycrossmaplelake.org/
+o7607573913455|Grace United Methodist Church|45.5281|-94.1617|methodist|2615 Clearwater Rd|St Cloud|MN|56301|(320) 252-2153|http://www.graceumcstcloud.net/
+o76398743402974|Trinity Chapel Church of God|45.9773|-94.3742|pentecostal|318 W Broadway|Little Falls|MN|56345|(928) 581-7205|http://www.trinitychapelmn.org/
+o76910136001488|New Destiny Christian Center|45.5542|-94.2000||3333 W Division St|St Cloud|MN|56301|(320) 330-4139
+o77899120407614|Faith Baptist Church|45.7460|-94.9447|baptist|124 4th St N|Sauk Centre|MN|56378|(320) 352-5356|http://www.faithbc.org/
+o78493094892032|Birch Hills Community Church|45.6816|-94.8058|nondenom|546 5th Ave NE|Melrose|MN|56352|(320) 429-2440|http://www.birchhillschurch.org/
+o79601693018398|The Harbor Four Square Church|45.2117|-94.9666||5608 90th Ave NE|Spicer|MN|56288|(320) 796-0427|http://www.theharbormn.com/
+o80400726021327|Our Saviour's Lutheran Church|45.2005|-94.1864|lutheran|14550 County Road 37 NW|Annandale|MN|55302|(320) 274-3265|http://oursaviours.com/
+o80964669687263|St Paul's Lutheran Church|45.8292|-94.2905|lutheran|13 S Driftwood St|Royalton|MN|56373|(320) 584-8367|https://www.lcms.org/
+o81087662641759|Living Word Lutheran Church|45.2342|-94.9532|lutheran|650 Agnes St NE|Spicer|MN|56288|(320) 796-0742|http://www.livingwordlutheran.net
+o82508928904588|Church of Christ|45.0811|-94.3065|churchofchrist|100 Parker Ave E|Dassel|MN|55325|(320) 275-3322|http://www.dasselchurchofchrist.com
+o85172806930563|St Peter's Evan Lutheran|45.0419|-94.4394|lutheran|20314 CSAH 9|Darwin|MN|55324|(320) 275-2965|http://www.herald-journal.com/
+o87944201623217|North Crow River Lutheran Church|45.1521|-94.2283|lutheran|45 Quinnell Ave SW|Cokato|MN|55321|(320) 286-0164|http://www.herald-journal.com/churches/nocrowriver-cokato.html
+o89462977619607|Iglesia Misión Divina|45.5324|-94.1617||2409 Clearwater Rd|St Cloud|MN|56301|(320) 492-3011|https://www.imisiondivina.com/|||es
+o89981883145295|Lake Avenue Family Fellowship|45.3754|-94.7122||620 Lake Ave S|Paynesville|MN|56362|(320) 243-3318
+o90004761147045|First Baptist Church|45.0863|-94.1891|baptist|395 Broadway Ave N|Cokato|MN|55321|(320) 286-2562|http://firstbaptistcokato.com/
+o90317566340795|Church of Our Lady|45.2521|-94.6145|catholic|57482 CSAH 3|Grove City|MN|56243|(320) 453-7526|https://church-of-our-lady-of-manannah.hub.biz/
+o91028631116126|Grace Church|45.1973|-94.2400||17225 30th St NW|South Haven|MN|55382
+o95362603018315|New Fellowship Missionary Baptist Church|45.5727|-94.1456|baptist|413 Franklin Ave NE Suite3|St Cloud|MN|56301|(320) 251-4021|https://newfellowshipmissionary-baptistchurch.ueniweb.com
+o95429833498422|Sacred Heart Church|45.9548|-94.5300|catholic|18 Pine St|Flensburg|MN|56345|(320) 632-5846|http://www.sacredheartconvent.com
+o95497762691942|Communion Life Fellowship|45.5566|-94.1777||203 Cooper Ave N|St Cloud|MN|56303|(320) 428-0859|http://MinnesotaFCA.org/central-lakes
+o96344760151362|Our Lady of Lourdes Catholic Church|45.9774|-94.3726|catholic|208 W Broadway Ave|Little Falls|MN|56345|(320) 632-8243|https://www.havenofmercycatholic.org/
+o96812634752964|City Hope Church|45.5727|-94.1456||413 Franklin Ave NE #0221|St Cloud|MN|56304|(320) 203-7887|http://cityhopechurch58.org/
 r12336545|Calvary Community Church|45.5464|-94.1758|baptist|1200 Roosevelt Road|St. Cloud|MN|56301|(320) 251-4825|https://www.calvarystcloud.org/|Su 10:30
 r14620137|St John Cantius|45.5591|-94.1730|catholic|1515 3rd Street North|St. Cloud|MN|56303||https://www.stjohncantius.org/|Su 07:30, 10:30; Mo-Fr 07:00
-w1024277788|St. Luke’s Catholic Church|45.4069|-94.0572|catholic||Clearwater|MN
-w1025727898|Westwood Church|45.5735|-94.2304|||Waite Park|MN
-w1089908019|St. Wendelin|45.4532|-94.2452|||Saint Augusta|MN
-w1132000305|Church of St. Mary|45.6697|-94.8030|||Melrose|MN
-w1173387490|Swanville Bible Church|45.9144|-94.6389|nondenom||Swanville|MN||||Su 09:00
-w1173387503|Saint John the Baptist|45.9169|-94.6429|catholic||Swanville|MN
+w1024277788|St. Luke’s Catholic Church|45.4069|-94.0572|catholic|17545 Huber Ave NW|Clearwater|MN|55320|(320) 558-2124|http://www.churchofstlukes.com/
+w1025727898|Westwood Church|45.5735|-94.2304||5719 Walnut Dr|Waite Park|MN|56303|(320) 230-6700|http://www.westwoodstcloud.org/
+w1089908019|St. Wendelin|45.4532|-94.2452||22776 State Highway 15|Saint Augusta|MN|56301|(320) 251-6876|http://www.lpr3in1.org
+w1132000305|Church of St. Mary|45.6697|-94.8030||755 E Kraft Dr|Melrose|MN|56352|(320) 256-4207|http://oneinfaith.org/
+w1173387490|Swanville Bible Church|45.9144|-94.6389|nondenom|301 Berkey Ave|Swanville|MN|56382|(719) 599-5999|http://cmalliance.org/|Su 09:00
+w1173387503|Saint John the Baptist|45.9169|-94.6429|catholic|21 1st St|Swanville|MN|56382|(320) 547-2920|http://www.stjohnschurchswanville.org/
 w119117811|Sacred Heart Chapel|45.5632|-94.3190|catholic||Saint Joseph|MN
-w1206728879|Immanuel Lutheran Church|45.1336|-94.7808|lutheran|300 3rd Street South|Atwater|MN|56209|(320) 974-8695||Su 09:00
+w1206728879|Immanuel Lutheran Church|45.1336|-94.7808|lutheran|300 3rd Street South|Atwater|MN|56209|(320) 974-8695|http://www.immanuelatwater.com/|Su 09:00
 w1284760603|Faith Mennonite Church|45.6153|-94.9963|mennonite||Padua|MN||||Su 10:00
 w1290773310|Saint Joseph's Catholic Church|45.8259|-94.7506|catholic|118 Minnesota Street West|Grey Eagle|MN|56336|(320) 285-2545|https://www.stjosephgreyeagle.org/
 w1290773319|Saint John's Lutheran Church|45.8269|-94.7499|lutheran|219 Cedar Street N|Grey Eagle|MN|56336|(320) 285-2902
-w1297182936|First Lutheran Church|45.9980|-94.3526|lutheran|2100 Riverview Drive|Little Falls|MN|56345
+w1297182936|First Lutheran Church|45.9980|-94.3526|lutheran|2100 Riverview Drive|Little Falls|MN|56345|(320) 632-6667|http://www.flclittlefalls.org/
 w1352258038|Faith Lutheran Church|45.9716|-94.3334|lutheran|18th Street|Little Falls|MN|56345|(320) 414-0533|https://www.faithlutheranlittlefalls.org/
-w1426697152|St Paul's Catholic Church|45.7376|-94.9497|catholic||Sauk Centre|MN
-w1462190008|Our Lady Of The Angels Catholic Church|45.7319|-94.9473|catholic||Sauk Centre|MN
-w1531477039|St. John’s Episcopal Church|45.5469|-94.1787|episcopal||Saint Cloud|MN
-w170293701|Saint Stanislaus Kostka|45.8224|-94.4094|catholic|428 Main Street|Bowlus|MN|56314
+w1426697152|St Paul's Catholic Church|45.7376|-94.9497|catholic|304 Sinclair Lewis Ave|Sauk Centre|MN|56378|(320) 352-2196|https://discovermass.com/church/st-paul-sauk-centre-mn
+w1462190008|Our Lady Of The Angels Catholic Church|45.7319|-94.9473|catholic|211 7th St S|Sauk Centre|MN|56378|(320) 352-2196|http://www.churchangel.com/church/Our-Lady-Of-Angels-Church-129947.htm
+w1531477039|St. John’s Episcopal Church|45.5469|-94.1787|episcopal|1111 Cooper Ave S|Saint Cloud|MN|56301|(320) 251-8524|http://stjohns-episcopalchurch.org/
+w170293701|Saint Stanislaus Kostka|45.8224|-94.4094|catholic|428 Main Street|Bowlus|MN|56314|(320) 584-5313
 w222406258|Saint Mary's Cathedral|45.5587|-94.1616|catholic|25 8th Avenue South|St. Cloud|MN|56301|(320) 251-1840|https://www.stmarystcloud.org/|Mo-Fr 07:15, 12:05; Sa 07:15, 17:00; Su 09:45, 18:00|w
-w228468540|River Of Life Church|45.7227|-94.9558|||Sauk Centre|MN
+w228468540|River Of Life Church|45.7227|-94.9558||705 12th St S|Sauk Centre|MN|56378|(320) 352-2315|http://www.rlcmn.church/
 w256629325|Episcopal House of Prayer|45.5852|-94.4008|episcopal||Collegeville|MN
-w273632709|First Baptist Church|45.9690|-94.8597|baptist|401 4th Street South|Long Prairie|MN|56347|(320) 732-2179
+w273632709|First Baptist Church|45.9690|-94.8597|baptist|401 4th Street South|Long Prairie|MN|56347|(320) 732-2179|http://www.fbclongprairie.org/
 w273638726|American Lutheran Church|45.9714|-94.8509|lutheran|215 9th Street SE|Long Prairie|MN|56347|(320) 732-1952
-w292354252|Saint Benedict's|45.6085|-94.4536|catholic||Avon|MN
-w294060861|Love of Christ Lutheran Church LCMS|45.5855|-94.2226|lutheran|1971 Pine Cone Road South|St. Cloud|MN|56303
-w294064170|Grace Baptist Fellowship|45.6371|-94.2229|baptist|1197 Pine Cone Road North|Sartell|MN|56377||https://www.gracesartell.net/
+w292354252|Saint Benedict's|45.6085|-94.4536|catholic|212 1st St SW Door 8|Avon|MN|56310|(320) 250-5618|https://www.transfigurationcatholic.org/saint-benedict
+w294060861|Love of Christ Lutheran Church LCMS|45.5855|-94.2226|lutheran|1971 Pine Cone Road South|St. Cloud|MN|56303|(320) 253-7453|https://loveofchrist.org
+w294064170|Grace Baptist Fellowship|45.6371|-94.2229|baptist|1197 Pine Cone Road North|Sartell|MN|56377|(320) 252-5548|https://www.gracesartell.net/
 w294064172|The Waters Church|45.6382|-94.2242|pentecostal|1227 Pine Cone Road North|Sartell|MN|56377|(320) 291-0202|https://thewaterschurch.net|Sa 17:00; Su 09:00,10:45
-w294064174|Celebration Lutheran Church ELCA|45.6420|-94.2202|lutheran|1500 Pine Cone Road North|Sartell|MN|56377
-w311066263|Saint Mary's Church|45.9737|-94.8582|catholic|415 Central Avenue|Long Prairie|MN|56347|(320) 732-2635
-w337459240|First Presbyterian Church|45.5570|-94.1536|presbyterian|340 5th Avenue South|St. Cloud|MN|56301
+w294064174|Celebration Lutheran Church ELCA|45.6420|-94.2202|lutheran|1500 Pine Cone Road North|Sartell|MN|56377|(320) 255-0488|http://celebrationlutheranchurch.com/
+w311066263|Saint Mary's Church|45.9737|-94.8582|catholic|415 Central Avenue|Long Prairie|MN|56347|(320) 732-2635|http://www.fivestaracc.org/
+w337459240|First Presbyterian Church|45.5570|-94.1536|presbyterian|340 5th Avenue South|St. Cloud|MN|56301|(320) 251-8277|http://www.fpcstcloud.org/
 w340378887|Long Prairie Assembly of God|45.9791|-94.8484|pentecostal||Long Prairie|MN
 w340518848|Emmanuel Lutheran Church|45.9805|-94.8578|lutheran|511 Todd Street North|Long Prairie|MN|56347|(320) 732-4234
-w340639117|St. Augustine Catholic Church|45.5640|-94.1496|catholic||Saint Cloud|MN
-w342210738|Peace United Church - North|45.9744|-94.8561||524 Central Avenue|Long Prairie|MN|56347|(320) 732-2242
+w340639117|St. Augustine Catholic Church|45.5640|-94.1496|catholic|442 2nd St SE|Saint Cloud|MN|56304|(320) 251-8335|http://www.staugs.com/
+w342210738|Peace United Church - North|45.9744|-94.8561||524 Central Avenue|Long Prairie|MN|56347|(320) 732-2242|http://www.umc.org
 w342215232|Peace United Church - South|45.9695|-94.8520||330 8th Street SE|Long Prairie|MN|56347|(320) 732-2242
-w343325502|Trinity Lutheran Church|45.9722|-94.8554|lutheran|610 2nd Avenue SE|Long Prairie|MN|56347|(720) 732-2238
-w515659036|Old Apostolic Lutheran Church|45.1518|-94.3466|pentecostal|70647 280th St|Dassel|MN|55325||https://www.oldapostoliclutheranchurch.org/kingston
-w579389903|Atwater United Methodist Church|45.1341|-94.7794|methodist||Atwater|MN
-w580529901|St. John Lutheran Church (LCMS)|45.1777|-94.7712|lutheran||Atwater|MN
-w583547575|Bethlehem Lutheran Church ELCA|45.5392|-94.2107|lutheran|4010 County Road 137|St. Cloud|MN|56301
+w343325502|Trinity Lutheran Church|45.9722|-94.8554|lutheran|610 2nd Avenue SE|Long Prairie|MN|56347|(720) 732-2238|https://www.trinitylp.com/home
+w515659036|Old Apostolic Lutheran Church|45.1518|-94.3466|pentecostal|70647 280th St|Dassel|MN|55325|(320) 275-3529|https://www.oldapostoliclutheranchurch.org/kingston
+w579389903|Atwater United Methodist Church|45.1341|-94.7794|methodist|212 2nd St S|Atwater|MN|56209|(320) 377-9226|https://tithe.ly/give_new/www/
+w580529901|St. John Lutheran Church (LCMS)|45.1777|-94.7712|lutheran|19903 56th Ave NE|Atwater|MN|56209|(320) 974-8983|http://www.mysj.org
+w583547575|Bethlehem Lutheran Church ELCA|45.5392|-94.2107|lutheran|4010 County Road 137|St. Cloud|MN|56301|(320) 251-8356|http://www.bethlehemlutheran.org/
 w592466941|Holy Myrrhbearers Orthodox Church|45.5536|-94.1577|orthodox|601 7th Avenue South|St. Cloud|MN|56301|(320) 656-1200|https://www.stcloudorthodox.org/|Su 09:30
-w615664410|The Church of St. Philip|45.1326|-94.5111|catholic|821 East 5th Street|Litchfield|MN|55355|||Su 08:00,10:30, Su 12:00 "Spanish"
-w657396452|Litchfield Christian Church|45.1295|-94.5262|||Litchfield|MN
-w668014427|Fellowship Bible Church|45.5467|-94.1885|nondenom|1201 25th Avenue South|St. Cloud|MN|56302|||Su 11:00; We 19:00
+w615664410|The Church of St. Philip|45.1326|-94.5111|catholic|821 East 5th Street|Litchfield|MN|55355|(320) 693-3313|http://www.thechurchofstphilip.org|Su 08:00,10:30, Su 12:00 "Spanish"
+w657396452|Litchfield Christian Church|45.1295|-94.5262|presbyterian|312 N Marshall Ave|Litchfield|MN|55355|(320) 593-3635|http://litchfieldchristian.com/
+w668014427|Fellowship Bible Church|45.5467|-94.1885|nondenom|1201 25th Avenue South|St. Cloud|MN|56302|(320) 259-9129|https://stcloudfbc.org/|Su 11:00; We 19:00
 w683286349|Christ Church Newman Center|45.5561|-94.1488|catholic|396 1st Avenue South|St. Cloud|MN|56301|(320) 251-3260|https://www.scsucatholic.org/|Su 09:00, 11:15, 20:00
-w75265806|St John's Abbey|45.5802|-94.3922|catholic||Collegeville|MN
-w756105921|Gethsemene Lutheran Church|45.0808|-94.3049|lutheran||Dassel|MN
-w760260869|Petra Lutheran Church & School WELS|45.6015|-94.1829|lutheran|1049 1st Avenue North|Sauk Rapids|MN|56379
-w762076111|Hope Covenant Church|45.5578|-94.1530|other|336 4th Avenue South|St. Cloud|MN|56301
-w768592237|Abounding Joy Lutheran Church LCMC/NALC|45.5856|-94.2329|lutheran|6000 County Road 120|St. Cloud|MN|56303
-w768986189|Atonement Lutheran Church ELCA|45.5727|-94.1924|lutheran|1144 29th Avenue North|St. Cloud|MN|56303||https://www.atonementlutheran.org/
-w769704380|Joy Christian Center|45.5782|-94.1200||770 21st Avenue Northeast|St. Cloud|MN|56304
-w771705084|Living Waters Lutheran Church ELCA|45.6113|-94.1777|lutheran|1911 4th Avenue North|Sauk Rapids|MN|56379
-w771705101|Sacred Heart Church|45.6093|-94.1451|catholic|2875 10th Avenue Northeast|Sauk Rapids|MN|56379
+w75265806|St John's Abbey|45.5802|-94.3922|catholic|Saint John's University|Collegeville|MN|56321|(320) 363-2573|http://www.saintjohnsabbey.org/monastic-life/oblates/
+w756105921|Gethsemene Lutheran Church|45.0808|-94.3049|lutheran|221 Atlantic Ave E|Dassel|MN|55325|(320) 275-3852|http://glcdassel.com/
+w760260869|Petra Lutheran Church & School WELS|45.6015|-94.1829|lutheran|1049 1st Avenue North|Sauk Rapids|MN|56379|(320) 252-0120|http://www.petralutheran.com/
+w762076111|Hope Covenant Church|45.5578|-94.1530|other|336 4th Avenue South|St. Cloud|MN|56301|(320) 257-4673|http://www.hopecovenant.org/
+w768592237|Abounding Joy Lutheran Church LCMC/NALC|45.5856|-94.2329|lutheran|6000 County Road 120|St. Cloud|MN|56303|(320) 217-8784|https://www.aboundingjoy.org/
+w768986189|Atonement Lutheran Church ELCA|45.5727|-94.1924|lutheran|1144 29th Avenue North|St. Cloud|MN|56303|(320) 252-6203|https://www.atonementlutheran.org/
+w769704380|Joy Christian Center|45.5782|-94.1200||770 21st Avenue Northeast|St. Cloud|MN|56304|(320) 253-7819|http://www.greatjoy.org/
+w771705084|Living Waters Lutheran Church ELCA|45.6113|-94.1777|lutheran|1911 4th Avenue North|Sauk Rapids|MN|56379|(320) 255-1135|http://www.lwlcmn.org/
+w771705101|Sacred Heart Church|45.6093|-94.1451|catholic|2875 10th Avenue Northeast|Sauk Rapids|MN|56379|(320) 251-8115|http://www.SacredHeartSaukRapids.org/
 w947548910|St. Peter and Paul|45.4554|-94.5180|catholic||Richmond|MN
-w964526257|Trinity Episcopal Church|45.1302|-94.5278|episcopal||Litchfield|MN
+w964526257|Trinity Episcopal Church|45.1302|-94.5278|episcopal|3 E 4th St|Litchfield|MN|55355|(320) 693-6035|https://info965595.wixsite.com/trinitylitchfield

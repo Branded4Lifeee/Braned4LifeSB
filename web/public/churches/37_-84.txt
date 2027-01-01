@@ -1,9 +1,9 @@
 n1057583061|Cathedral of Saint George the Martyr|37.6535|-83.8001|episcopal||Beattyville|KY
-n10611839343|Bowen First|37.8371|-83.7808|||Stanton|KY
+n10611839343|Bowen First|37.8371|-83.7808|pentecostal|5555 Campton Rd|Stanton|KY|40380|(606) 663-0751|https://give.tithe.ly/
 n10612122980|Fagan Pentecostal Church of God|37.9653|-83.7135|pentecostal||Frenchburg|KY
-n13568502590|Oneida Baptist Church|37.2687|-83.6484|baptist||Oneida|KY||(860) 471-0971
-n13568518939|Oneida Community Church|37.2701|-83.6487|nondenom||Oneida|KY||(606) 847-4957|http://www.oneidacommunitychurch.com
-n14135682546|Harvestime|37.8449|-83.8495||470 East College Avenue|Stanton|KY
+n13568502590|Oneida Baptist Church|37.2687|-83.6484|baptist|College St|Oneida|KY|40972|(860) 471-0971
+n13568518939|Oneida Community Church|37.2701|-83.6487|nondenom|14897 KY-66|Oneida|KY|40972|(606) 847-4957|http://www.oneidacommunitychurch.com
+n14135682546|Harvestime|37.8449|-83.8495|pentecostal|470 East College Avenue|Stanton|KY|40380|(859) 338-0167|http://harvestimeassemblyministries.placeweb.site
 n1769669900|Bradshaw Hill Baptist|37.4187|-83.9465|baptist||Gray Hawk|KY
 n358579778|Amyx Church|37.7831|-83.3538|||West Liberty|KY
 n358580402|Bach Memorial Church|37.5818|-83.2668|||Jackson|KY
@@ -29,13 +29,13 @@ n358589337|Freewill Church|37.7565|-83.0552|||Salyersville|KY
 n358590247|Grace Chapel|37.6084|-83.3368|||Jackson|KY
 n358590381|Grassy Lick Church|37.8523|-83.3399|||West Liberty|KY
 n358590942|Gum Springs Bible Church|37.6106|-83.6132|nondenom||Beattyville|KY
-n358590950|Gun Creek Church|37.6770|-83.0129|||Salyersville|KY
+n358590950|Gun Creek Church|37.6770|-83.0129|baptist||Salyersville|KY|||https://www.flickr.com/photos/69572715
 n358591024|Haddix Fork Church|37.5109|-83.4174|||Jackson|KY
-n358592268|High Top Church|37.5234|-83.3871|||Jackson|KY
+n358592268|High Top Church|37.5234|-83.3871||1512 Fire Trail Rd|Jackson|KY|41339|(606) 666-5721|http://hightop.us
 n358592537|Hilton Presbyterian Church|37.2773|-83.1913|presbyterian||Hazard|KY
 n358592705|Hollon Chapel|37.6770|-83.4680|||Campton|KY
 n358593099|Hour of Harvest Church|37.6668|-83.4827|||Campton|KY
-n358593354|Hunter Memorial Church|37.3589|-83.2042|||Hazard|KY
+n358593354|Hunter Memorial Church|37.3589|-83.2042|||Hazard|KY|41701|(606) 439-5325
 n358593504|Indian Bottom Church|37.1307|-83.0004|||Blackey|KY
 n358594428|Jones Creek Enterprise Baptist Church|37.8759|-83.2191|baptist||West Liberty|KY
 n358594627|Kelly Fork Church of God|37.2657|-83.0518|pentecostal||Vicco|KY
@@ -44,17 +44,17 @@ n358595284|Landsaw Church|37.7366|-83.4399|||Campton|KY
 n358595760|Lewis Fork Church|37.4537|-83.1805|||Jackson|KY
 n358595954|Lick Branch Community Church|37.9426|-83.2221|nondenom||West Liberty|KY
 n358596132|Little Caney Church|37.8701|-83.3168|||West Liberty|KY
-n358596175|Little Dove Old Regular Baptist Church|37.2312|-83.0350|baptist||Vicco|KY
+n358596175|Little Dove Old Regular Baptist Church|37.2312|-83.0350|baptist|753 Sassafras Creek Rd|Vicco|KY|41759|(606) 642-3455|https://oldregularbaptist.com/little-dove-church/
 n358596253|Little Jerusalem Church|37.5076|-83.3405|||Jackson|KY
 n358596352|Little Rose Church|37.3120|-83.0039|||Hindman|KY
-n358596739|Lotts Creek Community Church|37.2857|-83.1479|nondenom||Hazard|KY
-n358597104|Macedonia Church|37.9692|-83.9363|||Camargo|KY
+n358596739|Lotts Creek Community Church|37.2857|-83.1479|nondenom|2565 Lotts Creek Rd|Hazard|KY|41701|(606) 435-1425
+n358597104|Macedonia Church|37.9692|-83.9363|baptist|5057 Levee Rd|Camargo|KY|40353|(859) 498-3336
 n358597436|Martha Enterprise Baptist Church|37.9456|-83.1035|baptist||West Liberty|KY
 n358598218|Meatscaffold Church|37.5798|-83.2616|||Jackson|KY
 n358598732|Mize Church|37.8595|-83.3852|||West Liberty|KY
 n358599060|Mount of Rockhouse Church|37.7309|-83.0218|||Salyersville|KY
 n358599659|Mount Sterling Church|37.9923|-83.9430|||Mount Sterling|KY
-n358600191|Neace Memorial Church|37.4040|-83.2691|||Hazard|KY
+n358600191|Neace Memorial Church|37.4040|-83.2691|||Hazard|KY||(606) 666-9118|https://www.dandb.com/businessdirectory/lostcreek-kentucky-ky.html
 n358600349|New Bethlehem Church|37.4812|-83.2893|||Jackson|KY
 n358600596|New Life Church|37.4056|-83.2074|||Hazard|KY
 n358600616|New Mount Zion Church|37.3354|-83.2097|||Hazard|KY
@@ -64,7 +64,7 @@ n358601524|Old Grassy Church|37.8654|-83.3710|||West Liberty|KY
 n358601758|Open Fork Church|37.9693|-83.0307|||West Liberty|KY
 n358601816|Orthodox Church|37.3843|-83.1766|orthodox||Hazard|KY
 n358601994|Paint Creek Church|37.9512|-83.0110|||West Liberty|KY
-n358602052|Palmer Memorial Church|37.5726|-83.3130|||Jackson|KY
+n358602052|Palmer Memorial Church|37.5726|-83.3130||4630 KY-30|Jackson|KY|41339
 n358602711|Philadelphia Church|37.4534|-83.2491|||Jackson|KY
 n358604459|Quicksand Church|37.5690|-83.3302|||Jackson|KY
 n358605098|Riverside Church|37.3975|-83.2075|||Hazard|KY
@@ -74,7 +74,7 @@ n358606895|Sandfield Church|37.8137|-83.4660|||Campton|KY
 n358607538|Shoulderblade Church|37.5054|-83.4541|||Jackson|KY
 n358608245|Spencer Bend Church|37.6134|-83.5266|||Jackson|KY
 n358608255|Spicer Church|37.5498|-83.4035|||Jackson|KY
-n358608526|Sulphur Spring Church|37.9845|-83.0885|||West Liberty|KY
+n358608526|Sulphur Spring Church|37.9845|-83.0885|baptist|14117 KY-172|West Liberty|KY|41472|(606) 359-2340
 n358609090|Union Church|37.9087|-83.1049|||West Liberty|KY
 n358609248|Vancleve Church|37.6306|-83.4113|||Jackson|KY
 n358609405|Walnut Grove Church|37.8409|-83.2532|||West Liberty|KY
@@ -83,23 +83,23 @@ n358609594|Westbend Church|37.9170|-83.9805|||Clay City|KY
 n358609643|Whick Church|37.4201|-83.3724|||Jackson|KY
 n358609839|Williams Creek Church|37.9143|-83.0768|||West Liberty|KY
 n358610139|Zion Church|37.7434|-83.2088|||Salyersville|KY
-n358610312|Willow Fern Church|37.3073|-83.1585|||Hazard|KY
+n358610312|Willow Fern Church|37.3073|-83.1585|baptist||Hazard|KY|41722|(606) 378-7141|https://www.willowfernbaptist.com/
 n358610426|Smithboro Church|37.2215|-83.0460|||Vicco|KY
 n358610429|Indian Bottom Church|37.1318|-83.0166|||Blackey|KY
 n358610461|Scripture Memory Mountain Mission Church|37.3342|-83.0784|||Hindman|KY
 n358610462|Summertown Old Regular Baptist Church|37.2798|-83.0721|baptist||Vicco|KY
 n358610466|Lotts Creek United Baptist Church|37.2695|-83.0691|baptist||Vicco|KY
 n358610467|Maggie Memorial Church of Old Regular Baptist|37.3379|-83.0704|baptist||Hindman|KY
-n358610469|Montgomery Baptist Church|37.3270|-83.0336|baptist||Hindman|KY
+n358610469|Montgomery Baptist Church|37.3270|-83.0336|baptist|290 Kings Harbor Rd|Hindman|KY|41725|(606) 785-3414|https://www.youtube.com/channel/UCXRCZ9rxGgRmJdqJiI1ss5g
 n358610470|New Bethlehem Old Regular Baptist Church|37.3716|-83.1151|baptist||Hazard|KY
 n358610471|Clear Creek Free Church|37.3120|-83.0838|||Hazard|KY
 n358610473|Clear Creek Church Regular Baptist of Jesus Christ|37.3240|-83.1027|baptist||Hazard|KY
 n358610489|Poplar Grove Church|37.1593|-83.1896|||Hazard|KY
-n358610490|Middle Fork Church|37.1632|-83.1531|||Hazard|KY
-n358610492|Lothair Church|37.2389|-83.1802|||Hazard|KY
+n358610490|Middle Fork Church|37.1632|-83.1531|churchofchrist|898 Middle Frk Rd|Hazard|KY|41774|(606) 439-3950
+n358610492|Lothair Church|37.2389|-83.1802|churchofchrist|157 Redbud Ln|Hazard|KY|41701|(606) 439-1791|http://www.churches-of-christ.net
 n358610495|International Bible Church|37.2298|-83.1529|nondenom||Hazard|KY
-n358610497|Calvary Bible Church|37.1837|-83.1452|nondenom||Hazard|KY
-n358610498|Fourseam Church|37.2193|-83.1752|||Hazard|KY
+n358610497|Calvary Bible Church|37.1837|-83.1452|nondenom|225 Slick Ford Rd|Hazard|KY|41774|(606) 435-1282
+n358610498|Fourseam Church|37.2193|-83.1752||406 Fourseam Buffalo Rd|Hazard|KY|41701|(606) 436-6784
 n358610518|Vest United Baptist Church|37.3937|-83.0046|baptist||Hindman|KY
 n358610654|Philadelphia Regular Primitive Baptist Church|37.3434|-83.1107|baptist||Hazard|KY
 n358610847|Litteral Fork United Baptist Church|37.8270|-83.0104|baptist||Salyersville|KY
@@ -113,18 +113,18 @@ n358610878|Cindas Creek Church|37.9626|-83.0199|||West Liberty|KY
 n358610879|Old Paint Primitive Baptist Church|37.9784|-83.0721|baptist||West Liberty|KY
 n358610881|Faith Hills Mennonite Church|37.9826|-83.0866|mennonite||West Liberty|KY
 n358610882|Crockett Community Church|37.9862|-83.0916|nondenom||West Liberty|KY
-n358611137|Anglin Church|37.3540|-83.7194|||Island City|KY
+n358611137|Anglin Church|37.3540|-83.7194||236 Anglin Church Rd|Island City|KY|40983
 n358611197|Barnes Mountain Church|37.6368|-83.9216|||Irvine|KY
 n358611225|Beech Grove Church|37.4631|-83.4713|||Jackson|KY
-n358611239|Berean Church|37.0801|-83.1141|||Cumberland|KY
+n358611239|Berean Church|37.0801|-83.1141|baptist|141 Owens Branch Rd|Cumberland|KY|41763|(606) 675-5161
 n358611242|Bethany Chapel|37.1843|-83.8474|||Manchester|KY
 n358611249|Bethel Church|37.9715|-83.5819|||Frenchburg|KY
 n358611254|Bethlehem Church|37.6429|-83.6355|||Beattyville|KY
 n358611263|Big Andy Church|37.6743|-83.6235|||Beattyville|KY
-n358611269|Big Creek Church|37.1987|-83.2213|||Hazard|KY
-n358611272|Big Creek Church|37.2551|-83.2553|||Hazard|KY
-n358611276|Big Fork Church|37.0459|-83.2618|||Harlan|KY
-n358611279|Big Leatherwood Church|37.1226|-83.0838|||Blackey|KY
+n358611269|Big Creek Church|37.1987|-83.2213|||Hazard|KY|||http://bigcreek.org/
+n358611272|Big Creek Church|37.2551|-83.2553|baptist||Hazard|KY|||http://www.bigcreekbaptistchurch.org/
+n358611276|Big Fork Church|37.0459|-83.2618|pentecostal|688 Big Fork Rd|Harlan|KY|41777|(606) 279-7729
+n358611279|Big Leatherwood Church|37.1226|-83.0838|baptist|pin|Blackey|KY|41731
 n358611324|Blaines Branch Church|37.5731|-83.6810|||Beattyville|KY
 n358611330|Blooming Grove Church|37.3515|-83.9508|||Annville|KY
 n358611349|Bowen Creek Church|37.0506|-83.5088|||Manchester|KY
@@ -151,17 +151,17 @@ n358611922|Fairview Chapel|37.1470|-83.1921|||Hazard|KY
 n358611932|Faith Hill Church|37.3834|-83.5863|||Buckhorn|KY
 n358611948|Fincastle Church|37.6501|-83.6346|||Beattyville|KY
 n358611950|Fish Creek Church|37.5012|-83.6769|||Booneville|KY
-n358611953|Flat Creek Mission Church|37.0768|-83.5541|||Manchester|KY
+n358611953|Flat Creek Mission Church|37.0768|-83.5541|mennonite|76 Brethren Church Rd|Manchester|KY|40914|(606) 598-5765
 n358611957|Flat Lick Church|37.3712|-83.9108|||Tyner|KY
 n358611975|Fountainhead Church|37.3923|-83.6119|||Booneville|KY
-n358611982|Freedom Church|37.0895|-83.8794|||Bush|KY
+n358611982|Freedom Church|37.0895|-83.8794|baptist|10651 E Laurel Rd|Bush|KY|40741|(606) 862-9646|https://freedom-united-baptist-church-ky.hub.biz/
 n358611996|Garrard Church|37.1293|-83.7510|||Manchester|KY
-n358612028|Victory Mountain Grace Brethren Chapel|37.2459|-83.3835|mennonite||Hyden|KY
+n358612028|Victory Mountain Grace Brethren Chapel|37.2459|-83.3835|mennonite|9131 Dryhill Rd|Hyden|KY|41749|(606) 672-2520
 n358612029|Grace Chapel|37.6440|-83.9155|||Irvine|KY
 n358612033|Grapevine Church|37.3495|-83.3113|||Hazard|KY
 n358612062|Greenbriar Church|37.6087|-83.9644|||Irvine|KY
 n358612119|Hardwick Creek Church|37.7979|-83.9066|||Stanton|KY
-n358612132|Hatcher Creek Church|37.8654|-83.8383|||Stanton|KY
+n358612132|Hatcher Creek Church|37.8654|-83.8383||30 Hatchers Creek Rd|Stanton|KY|40380
 n358612137|Hatton Creek Church|37.8176|-83.8646|||Stanton|KY
 n358612182|Hickory Gap Church|37.2887|-83.3380|||Hazard|KY
 n358612205|Hill Top Church of God|37.9856|-83.6185|pentecostal||Frenchburg|KY
@@ -172,18 +172,18 @@ n358612304|Indian Creek Church|37.9201|-83.6782|||Frenchburg|KY
 n358612319|Island City Church|37.3593|-83.7708|||Island City|KY
 n358612329|Jackson Chapel|37.8173|-83.9799|||Clay City|KY
 n358612350|Johnson Church|37.3704|-83.4655|||Buckhorn|KY
-n358612431|Laurel River Missionary Baptist Church|37.0526|-83.9977|baptist||Lily|KY
+n358612431|Laurel River Missionary Baptist Church|37.0526|-83.9977|baptist|1101 Laurel River Church Rd|Lily|KY|40744|(606) 878-0018
 n358612432|Laurel River United Baptist Church|37.0593|-83.9960|baptist||London|KY
-n358612445|Lebanon Church|37.1431|-83.8966|||Bush|KY
-n358612478|Liberty Church|37.1617|-83.7789|||Manchester|KY
-n358612481|Lick Fork Church|37.0926|-83.9880|||London|KY
-n358612499|Little Ella Church|37.9484|-83.8085|||Jeffersonville|KY
+n358612445|Lebanon Church|37.1431|-83.8966|baptist|100 Bratcher Rd|Bush|KY|40962|(606) 599-9692
+n358612478|Liberty Church|37.1617|-83.7789|||Manchester|KY||(606) 598-8644
+n358612481|Lick Fork Church|37.0926|-83.9880|baptist|4237 E Laurel Rd|London|KY|40741|(606) 878-9151|http://www.churchfinder.com/.../ky/london/lick-fork-community-baptist-church
+n358612499|Little Ella Church|37.9484|-83.8085||98 Mcguire Ln|Jeffersonville|KY|40337
 n358612500|Little Goose Baptist Church|37.1593|-83.8621|baptist||Manchester|KY
 n358612509|Little Willard Church|37.2668|-83.2757|||Hazard|KY
 n358612525|Logwood Church|37.1607|-83.1274|||Hazard|KY
 n358612526|Long Branch Church|37.2098|-83.9847|||McWhorter|KY
 n358612534|Lords Valley Methodist Church|37.8651|-83.9146|methodist||Clay City|KY
-n358612545|Lower Beech Fork Church|37.0211|-83.3933|||Harlan|KY
+n358612545|Lower Beech Fork Church|37.0211|-83.3933|methodist|8755 US-421|Harlan|KY|40858|(606) 374-4273
 n358612546|Lower Blackwater Baptist Church|37.3918|-83.8727|baptist||Tyner|KY
 n358612600|Macedonia Church|37.2415|-83.8366|||Burning Springs|KY
 n358612601|Macedonia Church|37.6272|-83.8686|||Irvine|KY
@@ -196,9 +196,9 @@ n358612734|Morris Creek First Church of God|37.8684|-83.8585|pentecostal||Stanto
 n358612743|Mount Bethel Church|37.4954|-83.8935|||Vincent|KY
 n358612745|Mount Canaan Chapel|37.7967|-83.8394|||Stanton|KY
 n358612752|Mount Gilead Church|37.3570|-83.8716|||Tyner|KY
-n358612757|Lone Pine Church|37.1312|-83.1302|||Hazard|KY
+n358612757|Lone Pine Church|37.1312|-83.1302|baptist|4944 Left Fork Maces Creek Rd|Hazard|KY|41774|(606) 476-8073
 n358612759|Mount Olive Christian Church|37.6243|-83.7310|||Beattyville|KY
-n358612761|Mount Olivet Church|37.0059|-83.9288|||Gray|KY
+n358612761|Mount Olivet Church|37.0059|-83.9288|baptist|45 Mount Olivet Church Rd|Gray|KY|40744|(606) 878-0856|https://www.mountolivetbc.org/our-history
 n358612763|Mount Olivet Baptist Church|37.1206|-83.0885|baptist||Blackey|KY
 n358612764|Mount Olivet Church|37.3201|-83.8349|||Tyner|KY
 n358612774|Mount Salem Church|37.1059|-83.9604|||London|KY
@@ -207,11 +207,11 @@ n358612789|Mountain Chapel|37.7390|-83.7619|||Stanton|KY
 n358612792|Mud Lick Church|37.0481|-83.6180|||Manchester|KY
 n358612796|Muddy Gap Church|37.1431|-83.7755|||Manchester|KY
 n358612800|Mullins Point Chapel|37.6943|-83.5599|||Campton|KY
-n358612802|Muncy Creek Church|37.1312|-83.3757|||Hyden|KY
+n358612802|Muncy Creek Church|37.1312|-83.3757|baptist|18935 Highway 421|Hyden|KY|41749|(606) 672-5139|http://www.muncycreekbaptist.church/
 n358612842|New Antioch Church|37.6534|-83.5455|||Campton|KY
 n358612845|New Bethel Church|37.2054|-83.9741|||McWhorter|KY
 n358612846|New Bethel Church|37.6234|-83.9027|||Irvine|KY
-n358612848|New Home Church|37.0656|-83.8005|||Bush|KY
+n358612848|New Home Church|37.0656|-83.8005|baptist|6055 KY-11|Bush|KY|40962
 n358612854|New Hope Church|37.4343|-83.7655|||Vincent|KY
 n358612864|New Salem Church|37.1637|-83.9688|||London|KY
 n358612873|New Zion Church|37.5176|-83.6999|||Beattyville|KY
@@ -220,11 +220,11 @@ n358612914|Old Salem Church|37.9562|-83.7935|||Jeffersonville|KY
 n358612915|Old Time Chapel|37.6723|-83.5327|||Campton|KY
 n358612960|Peniel Church|37.7654|-83.5263|||Campton|KY
 n358612984|Pilgrims Rest Church|37.0612|-83.9199|||Bush|KY
-n358612985|Pilgrims Rest Church|37.4484|-83.9652|||McKee|KY
+n358612985|Pilgrims Rest Church|37.4484|-83.9652|baptist|1048 Bradshaw-Macedonia Rd|McKee|KY|40447|(606) 287-1582
 n358612994|Pine Branch Baptist Church|37.8381|-83.5257|baptist||Campton|KY
 n358613000|Pine Grove Church of Christ|37.2414|-83.8580|churchofchrist|2632 KY 472|Manchester|KY|40962
-n358613008|Pine Hill Baptist Church|37.1243|-83.9424|baptist||Bush|KY
-n358613009|Pine Hill Church|37.9492|-83.8313|||Jeffersonville|KY
+n358613008|Pine Hill Baptist Church|37.1243|-83.9424|baptist|1915 Pine Hill Brock Rd|Bush|KY|40741||http://pinehillchurch.com/
+n358613009|Pine Hill Church|37.9492|-83.8313||994 Pine Hill Rd|Jeffersonville|KY|40337
 n358613033|Pitts Mission Church|37.7212|-83.8894|||Irvine|KY
 n358613043|Pleasant Grove Church|37.2356|-83.9341|||McWhorter|KY
 n358613055|Pleasant Run Church|37.1897|-83.8242|||Manchester|KY
@@ -232,20 +232,20 @@ n358613058|Pleasant Valley Church|37.1218|-83.9719|||London|KY
 n358613065|Pompeii Church Of God|37.8634|-83.9058|pentecostal||Clay City|KY
 n358613080|Potters Chapel|37.1831|-83.8255|||Manchester|KY
 n358613083|Poundmill Church|37.1712|-83.1582|||Hazard|KY
-n358613098|Providence Church|37.0842|-83.9221|||Bush|KY
+n358613098|Providence Church|37.0842|-83.9221|baptist|55 Marydell Rd|Bush|KY|40741|(606) 864-5559|https://www.providencebaptistchurch.ca/
 n358613133|Red Bird River Church|37.0387|-83.5394|||Manchester|KY
 n358613137|Red Hill Church|37.3504|-83.3405|||Hazard|KY
 n358613165|Richland Church|37.0033|-83.8797|||Bush|KY
 n358613178|Road Run Church|37.3156|-83.6866|||Oneida|KY
 n358613198|Rock Springs Church|37.4093|-83.8263|||Island City|KY
-n358613200|Rockhouse Church|37.1490|-83.4066|||Hyden|KY
+n358613200|Rockhouse Church|37.1490|-83.4066|baptist|24454 US-421|Hyden|KY|41749|(606) 672-2972
 n358613203|Rocky Branch Church|37.9631|-83.8016|||Jeffersonville|KY
-n358613222|Rough Creek Church|37.1027|-83.9981|||London|KY
+n358613222|Rough Creek Church|37.1027|-83.9981|baptist||London|KY|40741|(606) 862-7850
 n358613247|Saint Theresa Church|37.5948|-83.7813|||Heidelberg|KY
-n358613250|Salem Church|37.8365|-83.9694|||Clay City|KY
+n358613250|Salem Church|37.8365|-83.9694|baptist|7468|Clay City|KY|40336|(606) 723-6683|https://salembaptistchurch.co
 n358613293|Shady Grove Baptist Church|37.1106|-83.9130|baptist||Bush|KY
 n358613304|Short Creek Chapel|37.1373|-83.3902|||Hyden|KY
-n358613338|Slate Creek Church|37.9504|-83.7638|||Jeffersonville|KY
+n358613338|Slate Creek Church|37.9504|-83.7638|pentecostal|195 Hope Means Rd|Jeffersonville|KY|40346
 n358613384|Southfork Church|37.8836|-83.2622|||West Liberty|KY
 n358613400|Spencer Church|37.4879|-83.6263|||Booneville|KY
 n358613401|Spencer Ridge Church|37.5607|-83.8111|||Heidelberg|KY
@@ -258,9 +258,9 @@ n358613458|Swafford Church|37.0754|-83.7444|||Manchester|KY
 n358613502|Tin Town Church|37.7795|-83.7321|||Stanton|KY
 n358613512|Toms Branch Church|37.9304|-83.3893|||West Liberty|KY
 n358613528|Turkey Foot Church|37.4543|-83.9496|||McKee|KY
-n358613556|Union Church|37.0534|-83.9571|||Bush|KY
+n358613556|Union Church|37.0534|-83.9571|baptist|6195 Cane Creek Rd|Bush|KY|40744|(606) 864-3445
 n358613565|Upper Blackwater Church|37.3956|-83.8921|||Gray Hawk|KY
-n358613615|Vaughns Mill First Church of God|37.8042|-83.9138|pentecostal||Stanton|KY
+n358613615|Vaughns Mill First Church of God|37.8042|-83.9138|pentecostal|3189 Hardwicks Creek Rd|Stanton|KY|40312|(606) 663-0042|http://www.churchofgod.cc
 n358613621|Wagersville Church|37.6240|-83.9391|||Irvine|KY
 n358613628|Walnut Grove Church|37.3915|-83.7496|||Island City|KY
 n358613635|Warren Chapel|37.4651|-83.7741|||Vincent|KY
@@ -269,8 +269,8 @@ n358613746|Wyatts Chapel|37.1787|-83.9685|||McWhorter|KY
 n358613767|Zion Church|37.2651|-83.7977|||Burning Springs|KY
 n358613769|Zion Church|37.3690|-83.7416|||Island City|KY
 n358613783|Grays Fork Church|37.1706|-83.8380|||Manchester|KY
-n358613788|Morgan Branch Church|37.2198|-83.7960|||Burning Springs|KY
-n358613790|Island Creek Church|37.1945|-83.7791|||Manchester|KY
+n358613788|Morgan Branch Church|37.2198|-83.7960|baptist||Burning Springs|KY
+n358613790|Island Creek Church|37.1945|-83.7791||513 Lovers Leap Rd|Manchester|KY|40962|(606) 599-0100
 n358613793|Pleasant Point Baptist Church|37.2859|-83.8624|baptist||Burning Springs|KY
 n358613794|Liberty Church|37.2315|-83.7785|||Burning Springs|KY
 n358613796|Crane Creek Church|37.2743|-83.6819|||Oneida|KY
@@ -286,42 +286,42 @@ n358613886|Kendrick Ridge Church|37.9448|-83.5674|||Frenchburg|KY
 n358613887|Laurel Springs Baptist Church|37.9201|-83.5852|baptist||Frenchburg|KY
 n358613904|Lilly Grove Church|37.1245|-83.7716|||Manchester|KY
 n358613917|New Hector Church|37.1906|-83.6146|||Manchester|KY
-n358613918|Grassy Branch Church|37.0731|-83.4371|||Hyden|KY
-n358613920|Stinnett Gap Church|37.1004|-83.3954|||Hyden|KY
+n358613918|Grassy Branch Church|37.0731|-83.4371||420 Grassy Br Rd|Hyden|KY|40827||https://www.trulia.com/property/3245466668-124-Grassy-Branch-Rd...
+n358613920|Stinnett Gap Church|37.1004|-83.3954|pentecostal|16031 Highway 421|Hyden|KY|40868|(606) 374-3422
 n358613921|Muncy Creek Church|37.1093|-83.4030|||Hyden|KY
-n358613923|Hopewell Church|37.1181|-83.7038|||Manchester|KY
-n358613924|Bowen Creek Church|37.0310|-83.4813|||Harlan|KY
+n358613923|Hopewell Church|37.1181|-83.7038|baptist|40 Ice House Rd|Manchester|KY|40962
+n358613924|Bowen Creek Church|37.0310|-83.4813|baptist|42 Hill Top Rd|Harlan|KY|40827|(606) 374-7773
 n358613935|Happy Hill Church|37.0951|-83.6641|||Manchester|KY
 n358613937|Bush Church|37.0979|-83.9716|||London|KY
 n358613939|Hopewell Church|37.1059|-83.7110|||Manchester|KY
-n358613941|Merrimac Baptist Church|37.0084|-83.9697|baptist||Gray|KY
-n358613942|Little Robinson Creek Church|37.0270|-83.9571|||Corbin|KY
+n358613941|Merrimac Baptist Church|37.0084|-83.9697|baptist|2745 KY-1023|Gray|KY|40740|(606) 877-5937|https://merrimac-missionary-baptist-church.hub.biz/
+n358613942|Little Robinson Creek Church|37.0270|-83.9571|baptist|9440 Barbourville Rd|Corbin|KY|40744|(606) 862-7032|http://www.rcmbc.com
 n358613945|Solid Rock Bible Church|37.1126|-83.2982|nondenom||Hyden|KY
 n358613948|Saw Branch Church|37.1640|-83.2971|||Hyden|KY
 n358613951|Antioch Church|37.0365|-83.8135|||Bush|KY
 n358613952|Whites Branch Church|37.0654|-83.8208|||Bush|KY
 n358613955|Friendship Church|37.0145|-83.8402|||Bush|KY
-n358613958|New Prospect Church|37.2248|-83.7288|||Manchester|KY
-n358613961|Weaver Church|37.1203|-83.9679|||London|KY
+n358613958|New Prospect Church|37.2248|-83.7288|baptist|39 Skull Br Rd|Manchester|KY|40962|(606) 847-9647|http://prospectbaptistchurch.com
+n358613961|Weaver Church|37.1203|-83.9679|baptist|2945 Tom Cat Trl|London|KY|40741|(606) 864-0992
 n358614216|Gilbert Creek Church|37.0965|-83.5566|||Manchester|KY
 n358614796|Pinhook Church|37.2176|-83.7891|||Burning Springs|KY
 n358616168|Flat Creek Church|37.0642|-83.5919|||Manchester|KY
-n358616169|Horse Creek Church|37.1222|-83.7831|||Manchester|KY
+n358616169|Horse Creek Church|37.1222|-83.7831|baptist|1863 KY-80|Manchester|KY|40962|(606) 598-2806
 n358616171|Missionary Church|37.0172|-83.7178|||Manchester|KY
 n358616173|New Hope Church|37.2519|-83.6042|||Oneida|KY
 n358616175|Bee Branch Church|37.3597|-83.6317|||Oneida|KY
 n358616176|Riverside Church|37.3667|-83.6817|||Island City|KY
 n358616304|Welch Church|37.9405|-83.5148|||Frenchburg|KY
 n358616318|Prater United Methodist Church|37.7518|-83.0685|methodist||Salyersville|KY
-n358616321|West Liberty Christian Church|37.9214|-83.2585|||West Liberty|KY
+n358616321|West Liberty Christian Church|37.9214|-83.2585|pentecostal|568 Glenn Ave|West Liberty|KY|41472|(606) 743-4161|http://www.churchofgod.org/
 n358616338|Emmanuel Baptist Church|37.7578|-83.1053|baptist||Salyersville|KY
-n358616339|Salyersville First Baptist Church|37.7489|-83.0703|baptist|134 Dixie Avenue|Salyersville|KY|41465||https://www.salyersvillefbc.com/story.htm
+n358616339|Salyersville First Baptist Church|37.7489|-83.0703|baptist|134 Dixie Avenue|Salyersville|KY|41465|(606) 349-6276|https://www.salyersvillefbc.com/story.htm
 n358616341|White Oak Christian Church|37.8591|-83.2032|||West Liberty|KY
-n358616369|Faith Pentecostal Church|37.6646|-83.3849|pentecostal||Jackson|KY
-n358616372|Index Community Church|37.8974|-83.2860|nondenom||West Liberty|KY
-n358616375|Assembly of Faith Church|37.9917|-83.3543|||West Liberty|KY
+n358616369|Faith Pentecostal Church|37.6646|-83.3849|pentecostal||Jackson|KY||(606) 666-2733|http://fpcspencer.com
+n358616372|Index Community Church|37.8974|-83.2860|nondenom|1749 W Main St|West Liberty|KY|41472|(606) 743-4733
+n358616375|Assembly of Faith Church|37.9917|-83.3543||5578 Highway 519|West Liberty|KY|41472|(606) 743-9234
 n358616553|Clear Creek Evangelical Church|37.3132|-83.0823|||Hazard|KY
-n358616573|New Bethlehem Old Regular Baptist Church|37.3697|-83.1089|baptist||Hazard|KY||(606) 251-3313
+n358616573|New Bethlehem Old Regular Baptist Church|37.3697|-83.1089|baptist|9365 Vest Talcum Rd|Hazard|KY|41722|(606) 251-3313|http://talcum.ky.us.mennonite.net
 n358618488|Bethel Bible Church|37.6895|-83.1269|nondenom||Salyersville|KY
 n358618495|Bradley Freewill Baptist Church|37.7117|-83.0077|baptist||Salyersville|KY
 n358618500|Burning Springs United Baptist Church|37.7538|-83.0680|baptist||Salyersville|KY
@@ -331,7 +331,7 @@ n358618558|Great Creek Church|37.7796|-83.1746|||Salyersville|KY
 n358618581|Holbrook's Church|37.6678|-83.2028|||Jackson|KY
 n358618600|Keith Memorial Tabernacle Church|37.6603|-83.1459|||Salyersville|KY
 n358618604|Kernie Freewill Baptist Church|37.7564|-83.1691|baptist||Salyersville|KY
-n358618610|Lakeville Freewill Baptist Church|37.7282|-83.0639|baptist||Salyersville|KY
+n358618610|Lakeville Freewill Baptist Church|37.7282|-83.0639|baptist|385 State Hwy 1090|Salyersville|KY|41465|(606) 349-6300|http://www.lakevillebaptistchurch.com
 n358618621|Montgomery Memorial Church|37.6850|-83.0553|||Salyersville|KY
 n358618660|Poplar Grove Baptist Church|37.7752|-83.2301|baptist||West Liberty|KY
 n358618686|Stinson Freewill Baptist Church|37.6881|-83.0834|baptist||Salyersville|KY
@@ -352,8 +352,8 @@ n358619721|Stillwater Old Baptist Church|37.7315|-83.4784|baptist||Campton|KY
 n358619726|Torrent Church of God|37.7081|-83.6684|pentecostal||Beattyville|KY
 n358619805|Botts Christian Church|37.9158|-83.5364|||Frenchburg|KY
 n358619814|Cornwell Christian Church|37.9574|-83.7138|||Frenchburg|KY
-n358619820|Dan Ridge Church|37.9522|-83.4612|||West Liberty|KY
-n358619846|Korea Church of God|37.9426|-83.4782|pentecostal||West Liberty|KY
+n358619820|Dan Ridge Church|37.9522|-83.4612|churchofchrist|4345 US Hwy 1693|West Liberty|KY|40387|(606) 743-4034
+n358619846|Korea Church of God|37.9426|-83.4782|pentecostal||West Liberty|KY||(606) 768-2715|https://app.easytithe.com/app/giving/korea
 n358619865|Pomeroyton Union Church|37.8724|-83.5226|||Frenchburg|KY
 n358619895|Royal Oak Church|37.4133|-83.7815|||Island City|KY
 n358620240|Howland Chapel|37.4426|-83.7266|||Vincent|KY
@@ -363,92 +363,374 @@ n358620299|Glencairn Church|37.7617|-83.6755|||Campton|KY
 n358620305|Pine Grove Church|37.9103|-83.9756|||Clay City|KY
 n358620308|Todd Church|37.8237|-83.9549|||Clay City|KY
 n358620310|Wildwood Church|37.7879|-83.8374|||Stanton|KY
-n358620397|Cow Creek Baptist Church|37.7015|-83.9245|baptist||Irvine|KY
+n358620397|Cow Creek Baptist Church|37.7015|-83.9245|baptist|1575 Cow Creek Rd|Irvine|KY|40472|(606) 723-6183
 n358620401|Gum Springs Church|37.7436|-83.8715|||Irvine|KY
 n358620407|Mount Tabor Christian Church|37.6722|-83.8976|||Irvine|KY
 n358622516|Faith Pentecostal Church|37.9437|-83.9290|pentecostal||Camargo|KY
 n358622546|Macedonia Church|37.9380|-83.9264|||Camargo|KY
 n358622548|McKenzies Chapel|37.9598|-83.9661|||Mount Sterling|KY
 n358622553|Mount Gilead Cumberland Presbyterian Church|37.9793|-83.9388|presbyterian||Camargo|KY
-n358622600|Green Hill Church|37.2967|-83.9663|||Annville|KY
+n358622600|Green Hill Church|37.2967|-83.9663||862 Moores Creek Greenhill Rd|Annville|KY|40402|(606) 364-2103|http://www.greenhillchurch.com/events.html
 n358622633|Liberty Church|37.3221|-83.9004|||Tyner|KY
 n358622643|Maulden Church|37.3343|-83.8578|||Tyner|KY
 n358622753|Macedonia Church|37.4609|-83.9692|||McKee|KY
 n358622760|Union Church|37.3638|-83.8196|||Island City|KY
-n358622826|Egypt Baptist Church|37.3164|-83.9015|baptist||Tyner|KY
+n358622826|Egypt Baptist Church|37.3164|-83.9015|baptist|12559 Highway 421 S|Tyner|KY|40486|(606) 364-3035
 n358622830|Fall Rock Church|37.3696|-83.8774|||Tyner|KY
 n358622921|New Providence Baptist Church|37.9488|-83.9855|baptist||Mount Sterling|KY
 n471272143|Muddy Gap Baptist Church|37.1476|-83.7792|baptist||Manchester|KY
 n471274416|Riverview Baptist Church|37.1512|-83.7755|baptist||Manchester|KY
 n471274810|Manchester Seventh-day Adventist Church|37.1631|-83.7594|adventist|619 Memorial Drive|Manchester|KY|40962|(606) 598-3013|https://manchestersdachurch.org/
-n4726561236|West Liberty United Methodist Church|37.9220|-83.2596|methodist||West Liberty|KY
+n4726561236|West Liberty United Methodist Church|37.9220|-83.2596|methodist|237 Prestonsburg St|West Liberty|KY|41472|(606) 743-3519|http://www.umc.org/
 n5633016070|Kiddville Baptist Church|37.9626|-83.9925|baptist|2573 Kiddville Road|Winchester|KY|40336|||Su 10:00 "Sunday School"; Su 11:00 "Morning Service"; Su 18:00 "Evening Service"; We 19:00 "Wednesday Prayer"
 n8244138892|Standing Rock Church of Christ|37.7171|-83.7067|churchofchrist||Beattyville|KY
-n9677318989|BIg Branch Baptist Church|37.3144|-83.0078|baptist|161 Cornett Road|Hindman|KY|41822
-w1062143317|Shiloh United Methodist Church|37.8419|-83.8128|methodist|2652 Campton Road|Stanton|KY|40380||https://www.umc.org/find-a-church/church?id=37906|Su 11:00
-w1062760811|Stanton First Church of God|37.8439|-83.8409|pentecostal|980 East College Avenue|Stanton|KY|40380||https://www.stantonfcog.com/|Su 09:00
-w1062760812|Our Lady of the Mountains Catholic Church|37.8435|-83.8384|catholic|1093 East College Avenue|Stanton|KY|40380|(606) 663-5919||Sa 16:30; Su 08:30, 10:30
-w1083320124|Cat Creek Church|37.8111|-83.8112|churchofchrist||Stanton|KY
+n9677318989|BIg Branch Baptist Church|37.3144|-83.0078|baptist|161 Cornett Road|Hindman|KY|41822|(606) 785-5290|http://www.bigbranchbc.com
+o100218828373549|Stanton Seventh-Day Adventist Church|37.8374|-83.8569|adventist|551 Furnace Rd|Stanton|KY|40380|(718) 669-5497
+o100720531784290|Jeffersonville Assembly of God|37.9787|-83.8569|pentecostal|7220 Main St|Jeffersonville|KY|40337|(859) 497-0271|https://ag.org/church
+o101163443310552|Smithsboro Baptist Church|37.2214|-83.0459|baptist|4700 Smithsboro Rd|Sassafras|KY|41759|(606) 642-3343|https://smithsboro-baptist-church.hub.biz
+o101528110928595|House Of Refuge Pentecostal Church|37.2782|-83.3019|pentecostal|8551 KY-451|Busy|KY|41778|(606) 216-3931
+o102354568813551|Tharp Memorial Pentecostal Church|37.5578|-83.3813|pentecostal|21 Highway 15 S|Jackson|KY|41339|(859) 300-9730
+o103930821773182|Knox Fork Pentecostal Church|37.0042|-83.9273|pentecostal|Knox Fork Rd|Barbourville|KY
+o104525160466852|Summit Community Church|37.2289|-83.1728|nondenom|147 Century Cir|Hazard|KY|41701|(606) 369-2567|https://linktr.ee/summithazard
+o10539957631874|Prince of Peace Catholic Church|37.9880|-83.3005|catholic|163 Pine Acres Ln|West Liberty|KY|41472|(606) 743-3266|http://www.westliberty.cdlex.org
+o107495324517176|Canyon Falls EC Church|37.5414|-83.6020||1558 Highway 708 W|Beattyville|KY|41311
+o107847465498471|Vicco Church of God|37.2148|-83.0634|pentecostal||Vicco|KY||(270) 863-1170
+o109658105703450|West Bend Church of God|37.9138|-83.9781|pentecostal|9866 Winchester Rd|Clay City|KY|40312|(606) 481-1496|https://westbendcog.com/
+o110505871906286|State Road United Baptist Church|37.7485|-83.0726|baptist|KY-40|Salyersville|KY|41465
+o112372914430775|Full Gospel Evangelistic|37.7269|-83.9849|pentecostal|1972 Winchester Rd|Irvine|KY|40336|(606) 723-0343
+o114038340498884|Tar Ridge Church of God|37.7246|-83.6178|pentecostal|2250 Tar Ridge Rd|Rogers|KY|41365
+o115359212033474|Clay City United Methodist Church|37.8589|-83.9202|methodist|409 7th Ave|Clay City|KY|40312|(606) 663-6049|http://www.umc.org
+o116334625111278|Holiness Family Worship Center|37.9446|-83.5671|pentecostal|22 Tom Stamper Rd|Frenchburg|KY|40322|(606) 768-9276
+o117763923424086|Couch's Fork Church of God|37.1648|-83.5209|pentecostal|33246 US-421|Bear Branch|KY|41714|(606) 672-2935
+o118521873610241|Little Zion Old Regular Baptist Church of Jesus Christ|37.2176|-83.1172|baptist|161 Upper Doty Branch Rd|Happy|KY|41746
+o123053427332243|Rosedale Community Church|37.7232|-83.4405|nondenom|2684 KY 1812|Campton|KY|41301|(606) 668-6190
+o124385433826199|Second Creek Church Of God|37.3139|-83.2365|pentecostal|406 Hull School Rd|Hazard|KY|41701||https://danid79.wixsite.com/sccog
+o126695519348566|Manchester Gospel Mission|37.1387|-83.7614||100 Owens Rd|Manchester|KY|40962|(606) 598-0400
+o129015894658281|Pine Grove Community Church|37.8925|-83.4818|nondenom|4000 KY-882|Ezel|KY|41425|(606) 725-4437
+o129234101900277|Christian Church|37.9214|-83.2586||304 Prestonsburg St|West Liberty|KY|41472|(606) 743-4356|https://www.dandb.com/businessdirectory/westlibertychristianchurch...
+o129741181792255|Clay City Church of Christ|37.8657|-83.9407|churchofchrist|5719 Main St|Clay City|KY|40312|(606) 663-0388|http://www.claycitycoc.org/
+o130616370158680|Means Baptist Church|37.9565|-83.7296|baptist|US-460|Means|KY|40346||http://www.gotquestions.org/
+o1315813648298|Anchored Freewill Baptist Church|37.7266|-83.2202|baptist|3737 Left Johnson Fork Rd|Salyersville|KY|41465|(606) 349-5740
+o132392236252975|Smith Creek Valley Church|37.9206|-83.0366||10701 State HWY|West Liberty|KY|41472
+o132566165278017|Emmanuel Missionary Baptist Church|37.1370|-83.9925|baptist|1426 Old Way Rd|London|KY|40741|(606) 864-0005
+o132864869998284|Lakeview Church of Truth|37.7354|-83.6458||2291 KY 715|Rogers|KY|41365|(606) 668-9531
+o133449835629025|County Line Community Church Outreach Center|37.3446|-83.2774|nondenom|338 KY HWY 28|Hazard|KY|41701|(606) 435-0128
+o136444860372325|United Methodist Mount|37.6958|-83.9833|methodist|351 Richmond Rd|Irvine|KY|40336|(606) 723-3071|https://www.methodistmountainmission.org/index.html
+o136956006734342|Faith United Methodist Church|37.5843|-83.7105|methodist||Beattyville|KY
+o138268841735797|Crossroads Baptist|37.8806|-83.9809|baptist|2425 Virden Ridge Rd|Clay City|KY|40312|(606) 481-0486
+o139114451559285|Bethel Baptist Church|37.9611|-83.6146|baptist|926 KY-36|Frenchburg|KY|40322|(606) 768-3768|https://giving.myamplify.io/app/giving/beth9582993
+o141133371489572|Pine Grove CME Methodist Church|37.8658|-83.9417|methodist|Hwy 15 West Bend|Clay City|KY|40312
+o141414244875631|Red River Community Church|37.7741|-83.3520|nondenom|582 Old Hwy 191|Hazel Green|KY|41332|(606) 662-6947
+o141720154581583|Indian Creek Church|37.4610|-83.6282||3297 KY 2024 W|Booneville|KY|41314
+o143397094658162|Spencer Fork Community Church|37.4805|-83.5893|nondenom|1243 KY-1717|Booneville|KY|41314|(606) 593-5678
+o143788918541895|Zag Community Church|37.9892|-83.3669|nondenom|2345 Highway 976|West Liberty|KY|41472|(606) 743-3373
+o144933173903761|Grace Fellowship|37.5490|-83.7219||1925 KY-11|Beattyville|KY|41311|(859) 270-4677|https://linktr.ee/gracebeattyville
+o145441663890148|South Irvine Church Of Christ|37.6779|-83.9833|churchofchrist|1520 S Irvine Rd|Irvine|KY|40336
+o149896496312190|Jackson Community Church|37.5541|-83.3838|nondenom|1150 Main St|Jackson|KY|41339
+o149903109255484|New Hope Baptist Church West Liberty, KY|37.8937|-83.2420|baptist|509 Gordon Ford Rd|West Liberty|KY|41472|(606) 743-4920
+o149945824162134|Covenant of Grace Church|37.9408|-83.4781||2733 Dan Ridge Rd|Wellington|KY|40387|(606) 691-0757
+o149978511493257|Gray Hawk Baptist Church|37.3951|-83.9367|baptist|153 Kelley Rd|McKee|KY|40447|(606) 287-7347
+o150608188328793|Dwarf Church of God|37.3344|-83.1343|pentecostal|8944 Ky Highway 476|Bulan|KY|41722|(606) 785-0823
+o150948936533105|Irvine First Church of the Nazarene|37.6969|-83.9666|nazarene|280 Broadway St|Irvine|KY|40336|(606) 723-2266|http://nazarene.org
+o153449500313878|Smilax Full Gospel Church of Jesus Christ|37.1120|-83.2817|pentecostal|5959 Cutshin Rd|Smilax|KY|41764|(606) 279-4358
+o153772037049867|Tribbey Church of God|37.3067|-83.1447|pentecostal|95 Tribbey Camp Rd|Bulan|KY|41722|(606) 439-0893|http://churchofgod.org
+o154843488041361|Straight Creek Enterprise Baptist Church|37.9834|-83.1792|baptist|572 Big Mandy Rd|Elkfork|KY|41421|(606) 522-3200
+o155446905255877|Countryside Community Church|37.7346|-83.0824|nondenom|Johnson Frk|Salyersville|KY|41465|(606) 349-5673
+o15695155601249|Countryside Community Church|37.7501|-83.1869|nondenom|6738 Johnson Fork|Salyersville|KY|41465|(606) 349-5673
+o158995956486461|Church of Lord Jesus Christ|37.3147|-83.1646||Church St|Bulan|KY|41722|(606) 436-6189|http://www.myhillsong.com
+o159055519215823|Botts Christian Church|37.9509|-83.7415||6956 US Highway 460 E|Denniston|KY|40316|(606) 768-2428|http://www.bottschurch.com
+o159506868174707|West Bend First Church of God|37.9027|-83.9680|pentecostal|8861 Winchester Rd|Clay City|KY|40312|(606) 481-0144|https://give.tithe.ly/
+o160680716407566|New Zion Baptist Church|37.4265|-83.9011|baptist||Tyner|KY
+o161223612334903|Upper Second Creek Full Gospel Church|37.2745|-83.1722|pentecostal|1707 Upper Second Creek Rd|Hazard|KY|41701
+o164983521037650|First Baptist Church|37.9213|-83.2485|baptist|65 Park Hill Blvd|West Liberty|KY|41472|(606) 743-3722|http://fbchammond.com
+o165591459862593|Petrey Memorial Baptist Church|37.2647|-83.1894|baptist|141 Alto St|Hazard|KY|41701|(606) 436-3842|http://www.petreymemorial.com/
+o166060863348610|Campton Church of Christ|37.6863|-83.4990|churchofchrist|905 KY 15 N|Campton|KY|41301|(606) 668-6531|https://m.youtube.com/channel/UCNVFJP4fBlGgjDmc0To671w
+o166383880130283|Mount Carmel Community Church|37.6000|-83.4573|nondenom|75 Mill Creek Lawson Rd|Jackson|KY|41339|(606) 272-6116
+o166811338002654|Avawam Pentecostal Church|37.2229|-83.2770|pentecostal|6995 KY-80|Hazard|KY|41701|(606) 487-8615|https://www.youtube.com/@AvawamChurch
+o166918826841937|Easter Valley Baptist Church|37.6680|-83.9279|baptist|425 Barnes Mountain Rd|Irvine|KY|40336
+o167586224894833|City of Hope Church|37.1370|-83.7666||1342 S US-421|Manchester|KY|40962|(606) 594-0960|http://www.cityofhopechurch.org/
+o167624266736588|Wooton First Baptist Church|37.1819|-83.3022|baptist|6385 Highway 80|Wooton|KY|41776|(606) 279-4789
+o167994767027664|Licking River Baptist Church Koinonia Mission Center|37.6854|-83.0349|baptist|5781 Royalton Rd|Salyersville|KY|41465
+o168678013991908|Victory Assembly of God|37.2764|-83.2241|pentecostal|1 Roy Campbell Dr|Hazard|KY|41701|(606) 436-5410|http://www.ag.org
+o168882327376490|Stanton Assembly of God|37.8499|-83.8605|pentecostal|280 Washington St|Stanton|KY|40380|(859) 771-9777
+o169322680188483|Pentecostal of Manchester|37.1545|-83.7619|pentecostal|111 Anderson St|Manchester|KY|40962|(606) 598-0896|https://thekypentecostals.tripod.com
+o172354696880225|Church of the Nazarene|37.5811|-83.6994|nazarene|806 Grand Ave|Beattyville|KY|41311|(606) 464-8028|http://www.nazarene.org
+o172527003654703|Long Branch Pentecostal Church|37.1954|-83.9522|pentecostal|8692 Johnson Rd|London|KY|40741||http://longbranchpentecostalchurch.webs.com/
+o173180832165398|Landmark Baptist Church|37.3176|-83.9591|baptist|184 Highway 3444|Annville|KY|40402|(606) 364-3162|http://www.landmarkbaptists.org/
+o173765393231010|Beattyville Assembly of God|37.6268|-83.7517|pentecostal|HWY 52 W|Beattyville|KY|41311|(606) 464-2823|http://ag.org/
+o176535557836893|Restoration Community Church|37.7008|-83.9749|nondenom|105 Broadway St|Irvine|KY|40336|(606) 975-4822
+o176875192663906|Bethany Community Church|37.6198|-83.4733|nondenom|46 Bethany School Lane|Campton|KY|41301|(989) 330-2546|http://www.BethanyChurch1261.wordpress.com/
+o177800696527303|Williams Creek Elkfork Community Church|37.9408|-83.2290|nondenom|Highway 172|West Liberty|KY|41472|(606) 522-4111
+o180598477980222|Anglin Branch Baptist Church|37.4725|-83.6633|baptist|1 Anglin Church Rd|Sextons Creek|KY|40983
+o182198222803297|White Hall Baptist Church|37.1075|-83.7088|baptist|White Hall Dr|Manchester|KY|40962|(606) 596-0594
+o183381966452651|Lick Fork Pentecostal Church|37.9817|-83.2803|pentecostal|6060 KY-7|West Liberty|KY|41472|(606) 743-3662|http://www.lickforkchurch.com/
+o186074328636462|Abundant Life Church|37.9256|-83.2580||849 Broadway St|West Liberty|KY|41472|(606) 743-1579|http://www.lifechurchhome.com
+o187192597389297|Centerville Church|37.8708|-83.2958||1 Centerville Rd|West Liberty|KY|41472|(606) 484-4035
+o187281795744905|Christopher Church of God|37.2284|-83.1697|pentecostal|2960 Christopher Rd|Hazard|KY|41701|(606) 436-4355|http://www.churchofgod.org
+o188104925231438|Zion Baptist Church|37.1469|-83.8315|baptist|1601 Hooker Rd|Manchester|KY|40962|(606) 598-6033
+o188120972462464|Chavies First Church of God|37.2808|-83.1975|pentecostal|185 Hunter Dr|Hazard|KY|41701|(606) 439-2530|https://www.chaviesfirstchurch.org
+o188475050602675|Panco Community Fellowship|37.2440|-83.5324||9626 KY-1482|Oneida|KY|40972|(606) 847-4491
+o188728704974044|Frenchburg Baptist Church|37.9541|-83.6223|baptist|298 KY-36|Frenchburg|KY|40322|(606) 768-2416|http://www.yellowpages.com/frenchburg-ky/frenchburg-baptist-church
+o189509964828012|Dayspring Church|37.9549|-83.6504||1517 Main St|Frenchburg|KY|40322|(606) 768-2048|http://www.dayspringachurchalive.org/
+o194584485983853|McKee Reformed Church|37.4291|-83.9979|reformed|108 Highway 290|McKee|KY|40447|(606) 287-7465|http://www.mckeereformedchurch.com
+o194930742086116|Mill Creek United Methodist Church|37.0192|-83.6596|methodist|39 Mill Creek Church Rd|Manchester|KY|40962|(606) 598-0580
+o195516532009238|Salyersville Pentecostal Church of Christ|37.7533|-83.0633|churchofchrist|E Maple St|Salyersville|KY|41465||http://www.church-of-christ.org/
+o196106548160611|Irvine United Methodist Church|37.7027|-83.9757|methodist|243 Main St|Irvine|KY|40336|(606) 723-3667|http://www.umc.org/
+o197993717795532|Campton Methodist Church|37.7352|-83.5499|methodist|126 Plummer St|Campton|KY|41301|(606) 668-3229|http://www.umc.org
+o198537175961381|Grace Fellowship|37.8434|-83.8446||755 E College Ave|Stanton|KY|40380|(859) 749-9843|https://grace-fellowship-1955.churchcenter.com/home
+o199804128842626|First Christian Church|37.7053|-83.9757|disciples|270 Main St|Irvine|KY|40336|(606) 723-2924|https://irvinefirstchristianchurch.com/
+o199813718721918|Community Christian Church Beattyville|37.5482|-83.7261||2174 KY-11 S|Beattyville|KY|41311|(606) 464-1009|https://cccbeattyville.com/
+o200262753131173|Lake Front Church of God|37.7497|-83.0864|pentecostal|30 Kentucky St|Salyersville|KY|41465|(606) 349-6301
+o201065297672743|Laurel River United Baptist Church|37.1039|-83.9892|baptist|510 Cedar View Ln|London|KY|40741|(606) 878-0018
+o201654484374264|Christian Fellowship Church of God|37.8615|-83.9230|pentecostal|4679 Main St|Clay City|KY|40312
+o202277093487402|Rock Bottom Baptist Church|37.3222|-83.5279|baptist|3867 State Hwy 2022|Buckhorn|KY|41721|(606) 398-5210
+o20409069516464|Maple St Church of God|37.2452|-83.1863|pentecostal|317 Maple St|Hazard|KY|41701|(606) 438-1774|https://youtube.com/@mikesmith4633
+o204631212620367|Kodak Church of the True & Living God|37.2000|-83.0297||2548 Montgomery Creek Rd|Vicco|KY|41773
+o204876743721041|Annville Baptist Church|37.3184|-83.9634|baptist|126 Church St|Annville|KY|40402|(606) 364-2832|http://www.annvillebaptist.com/
+o205374441413256|Little Samuel Church|37.2403|-83.1788||492 Pecan St|Hazard|KY|41701
+o206153084837590|Panola Baptist Church|37.7020|-83.9725|baptist|730 Panola Rd|Waco|KY|40385|(606) 723-4073
+o206460192723550|Potters House Holiness Church|37.2385|-83.7619|pentecostal|390 Gabbards Frk Rd|Manchester|KY|40962|(606) 598-7265
+o206762153585852|The Remnant Bread of Life Ministries|37.1362|-83.7626||1 Fayette Properties Rd|Manchester|KY|40962|(606) 596-0389
+o207191064425592|Roark Pentecostal|37.0259|-83.5179|pentecostal||Roark|KY|40827|(606) 374-3690
+o20818704718184|Slade Church Of God|37.7985|-83.7051|pentecostal||Stanton|KY||(606) 362-6117
+o2087192949277|Grace Baptist Tabernacle|37.2614|-83.8131|baptist|1636 Brushy Branch Rd|Manchester|KY|40962|(606) 598-7652|http://gracebaptisttabernacle.org/
+o208839238367383|Mill Knob Baptist Church|37.8333|-83.8218|baptist|21 Rice Rd|Stanton|KY|40380|(606) 481-0444
+o210543859620669|River Drive Christian Church|37.6920|-83.9645||363 River Dr|Irvine|KY|40336|(606) 723-2553|http://riverdrivechristian.org/
+o211799650766579|Campton First Church of God|37.7353|-83.5467|pentecostal|54 Marion St|Campton|KY|41301|(606) 668-3564
+o213037793376701|Jackson Church Of Christ|37.5516|-83.4167|churchofchrist|40 Chick Little Rd|Jackson|KY|41339|(606) 666-5628|http://www.church-of-christ.org
+o215230499424841|Jacks Creek United Methodist Church|37.0243|-83.5177|methodist|60 Jacks Creek Rd|Roark|KY|40979|(606) 374-6341|http://umc.org
+o215816057679323|Altro Church of God|37.3598|-83.4050|pentecostal|14260 Highway 1110|Jackson|KY|41339|(606) 398-2623
+o21589630942215|Clay City First Church of God|37.8581|-83.9164|pentecostal|4200 Main St|Clay City|KY|40312|(606) 663-2810|https://youtube.com/@claycityfirstchurchofgod
+o216777700303755|Regional Prayer Centre|37.1536|-83.7612||112 Main St|Manchester|KY|40962|(606) 391-6112
+o217338156289754|Woodsbend Community Church|37.9116|-83.3357|nondenom|4605 Highway 705|West Liberty|KY|41472|(606) 743-3580|http://www.woodsbendcommunitychurch.org/
+o220139673094173|Annville Reformed Community Church|37.3190|-83.9723|nondenom|241 Campus Dr|Annville|KY|40402|(606) 364-3474|http://annvillereformedchurch.gcmkentucky.com/
+o220671338814915|Hazard Village Church of Christ|37.2772|-83.2352|churchofchrist|882 Dawahare Dr|Hazard|KY|41701|(606) 487-0101|http://www.church-of-christ.org/
+o220762127051724|Camargo Church of Christ|37.9987|-83.8968|churchofchrist|4012 Camargo Rd|Mt Sterling|KY|40353|(859) 585-0874
+o222487323561238|Big Branch Baptist Church|37.3992|-83.0135|baptist|450 Vest Talcum Rd|Vest|KY|41772|(606) 785-5290|http://www.bigbranchbc.com/
+o225656481863829|Hazel Green Church of God|37.7952|-83.4032|pentecostal|350 KY 1010|Hazel Green|KY|41332|(606) 662-4004|http://www.churchofgod.cc
+o226353094853680|Little Leatherwood Church|37.0727|-83.0720||4837 Little Leatherwood Creek Rd|Cornettsville|KY|41731
+o227200198304817|Measure Of Faith Ministries|37.1705|-83.9831||861 Old Crab Orchard Rd|London|KY|40741|(606) 682-2008|http://measureoffaith.t15.org
+o228245303080990|Hindman Church of God|37.3601|-83.0186|pentecostal|179 Sylvester Branch Rd|Emmalena|KY|41740|(606) 785-5115
+o228643060434494|Anna C. Brush Memorial Dryhill Presbyterian Church|37.2193|-83.3763|presbyterian|6749 Dryhill Rd|Hyden|KY|41749|(606) 401-7695
+o229210775325663|Lacy Creek Church of Christ|37.8850|-83.1645|churchofchrist|917 Lacy Creek Rd|West Liberty|KY|41472|(606) 743-2380
+o229785362240842|Upper Second Creek|37.2745|-83.1811|baptist||Hazard|KY|||https://www.realtor.com/...Upper-Second-Creek-Rd_Hazard_KY_41701_M45133-90136
+o231144184928278|King's Way Church|37.1231|-83.7458||2983 US-421|Manchester|KY|40962
+o231221714360630|McIntosh Church of God|37.1789|-83.3023|pentecostal|80 Wooton Rd|Wooton|KY|41776
+o231468104349396|Solid Rock Assembly of God|37.6233|-83.4157|pentecostal|52 Lusk Rd|Vancleve|KY|41385|(606) 693-0238|http://www.ag.org/
+o23171032110461|Word of Life United Pentecostal Church|37.5977|-83.6552|pentecostal|613 Butler Ridge Rd|Beattyville|KY|41311
+o232391401542269|Hampton & Wolverine United Methodist Churches|37.5540|-83.3781|methodist|947 Highland Ave|Jackson|KY|41339|(606) 666-5514|http://www.hwumc.org/
+o232897127049372|Christian Fellowship Tbrncl|37.1607|-83.7833||87 Liberty Rd|Manchester|KY|40962|(606) 598-2210
+o234168312882334|Ezel Presbyterian Church|37.8919|-83.4435|presbyterian||Ezel|KY|41425|(606) 725-5721
+o235450850007385|Ira Combs Baptist Church|37.2077|-83.1329|baptist|174 KY-7|Jeff|KY|41751
+o235641609858675|Full Gospel Word Of God Church|37.9716|-83.8384|pentecostal|30 Kentucky Route 599|Jeffersonville|KY|40337|(859) 497-0474|http://www.yellowpages.com/jeffersonville-ky/full-gospel-word-of-god
+o235696302003514|Jacks Branch Bible Church|37.2110|-83.7639|nondenom||Sextons Creek|KY
+o236823369371857|Essie Christian and Missionary Alliance Church|37.0812|-83.4459||3433 Highway 406|Stinnett|KY|40868|(606) 374-3170|http://www.cmalliance.org/locate/church
+o23723961880527|Cross Mountain Fellowship|37.2436|-83.8055||140 Mountain Top Rd|Manchester|KY|40962|(606) 813-0990|http://www.ioadventures.com/
+o237493700187417|Parkway Holiness Church|37.1762|-83.4461|pentecostal|1433 Upper Bull Creek Rd|Thousandsticks|KY|41766
+o239343813264922|Drip Rock Missionary Baptist Church|37.5747|-83.9737|baptist|Drip Rock Rd.|Drip Rock|KY|40447|(606) 723-8750
+o240128450699817|Deer Stable Church of God|37.4304|-83.9935|pentecostal|5439 Highway 421 N|McKee|KY|40447|(606) 965-3105
+o240328158621010|Korea Church of God|37.9785|-83.4714|pentecostal|11 Hales Ln|Wellington|KY|40387|(606) 768-2715|https://korea-church-of-god.hub.biz/
+o240483666183937|Harvest Time|37.8687|-83.2047|pentecostal|10 Oldfield Ln #26|West Liberty|KY|41472|(859) 404-8257
+o240909569165413|Lee County Church of Christ|37.5459|-83.7278|churchofchrist|2385 KY-11|Beattyville|KY|41311|(606) 464-0040
+o241028222514669|Living Waters Full Gospel Church|37.2782|-83.2350|pentecostal|845 Dawahare Dr|Hazard|KY|41701|(606) 439-1134
+o241174603077353|Gray Hawk Community Church|37.3935|-83.9369|nondenom|6121 HWY 421N|Gray Hawk|KY|40434|(606) 287-7545
+o24193856142511|Zoe First Church of God|37.6810|-83.6840|pentecostal|96 Zoe Church Loop|Zoe|KY|41397|(606) 464-8998
+o242274841737533|Salyersville Trinity Full Gospel|37.7229|-83.0168|pentecostal|1888 Old Burning Fork Rd|Salyersville|KY|41465|(606) 349-7677|http://www.ag.org
+o242393168889774|Jeffersonville Baptist Church|37.9705|-83.8402|baptist|145 State Hwy 599|Jeffersonville|KY|40337|(859) 498-0673
+o243940298191283|Frenchburg First Church of God|37.9516|-83.6268|pentecostal|142 Back St|Frenchburg|KY|40322|(859) 585-2368
+o244734730021589|Living Water Church|37.8823|-83.9554||7283 Winchester Rd|Clay City|KY|40312||http://bellsouthpwp2.net/u/r/urbonangel/lwc.html
+o245554530370261|Big Creek Baptist Church - Clay Co.|37.1604|-83.5665|baptist|17631 S Highway 421|Big Creek|KY|40914|(606) 813-3108
+o245739678180589|Hickory Gap Pentecostal Church|37.3099|-83.3338|pentecostal|Hickory Gap Rd|Krypton|KY|41723
+o246005075536406|St Thomas Episcopal Church|37.5749|-83.7095|episcopal|7 Madison St|Beattyville|KY|41311|(606) 464-8452|http://saintthomaschurch.org
+o246327479713574|Lee Chapel|37.5672|-83.7067|||Beattyville|KY||(859) 559-6488
+o247559981436672|Salyersville Church of Christ|37.7427|-83.0521|churchofchrist||Salyersville|KY||(606) 349-2834
+o248245823997152|Beattyville Baptist Church|37.5606|-83.7069|baptist|935 Highway 11 S|Beattyville|KY|41311|(859) 582-9534
+o248818869566676|United Christian Fellowship Church|37.2650|-83.2737||6312 Ky Highway 451|Hazard|KY|41701|(606) 487-9338|https://united-christian-fellowship-ky.hub.biz/
+o248896212162905|Faith Baptist Church - Beattyville, KY|37.6348|-83.7125|baptist|52 High Point Rd|Beattyville|KY|41311|(859) 267-0998
+o248897359565499|Christian Church Parsonage|37.9198|-83.2447||985 Prestonsburg St|West Liberty|KY|41472|(606) 743-4355
+o248980250964533|First Church of God|37.5502|-83.4154|pentecostal|1772 KY-30 W|Jackson|KY|41339|(606) 693-1918|https://firstbaptistjacksoncalifornia.net
+o249139739415270|Burgett Community Church|37.7527|-83.0691|nondenom|387 Middle Frk # RT|Salyersville|KY|41465|(606) 349-1661
+o249434919750254|Emmanuel Fellowship Church|37.5282|-83.4154||3659 KY-30|Jackson|KY|41339|(606) 295-2261|http://www.efcjackson.org/
+o249504754992690|Confluence Baptist Church|37.2698|-83.3929|baptist|532 Wilder Branch Rd|Hyden|KY|41749
+o250998802633672|Turning Point Apostolic Church (UPCI)|37.8650|-83.9291|pentecostal|50 2nd St|Clay City|KY|40312|(606) 481-6519
+o251442928410489|Lacey Valley Primitive Baptist Church|37.8356|-83.0423|baptist|Lacey Creek Road|Salyersville|KY|41465
+o251729549713547|Coon Creek Primitive Baptist Church|37.8330|-83.0522|baptist|5491 Coon Creek Rd|Salyersville|KY|41465|(606) 349-5901
+o252338507959347|Thousandsticks United Methodist|37.1854|-83.4291|methodist|121 Red Bird Rd|Thousandsticks|KY|41766|(606) 672-2581
+o253105999644804|Second Creek Missionary|37.2680|-83.1503||3179 Upper 2nd Crk Rd|Hazard|KY|41701|(606) 435-8063
+o253886809101258|Sizerock Baptist Church|37.2228|-83.5051|baptist|18 Sizerock Baptist Rd|Sizerock|KY|41762|(606) 672-3070
+o254357237737775|Elkatawa Free Methodist Church|37.5556|-83.4233|methodist|333 Beattyville Rd|Jackson|KY|41339||https://www.nonprofitfacts.com/KY/Elkatawa-Free-Methodist-Church.html
+o255841389667914|Church of Wide Creek - Beattyville, Ky|37.5926|-83.5642||2997 KY-708|Beattyville|KY|41311|(859) 893-0440
+o255957951954928|Spring Branch Baptist Church|37.6653|-83.4653|baptist|100 Spring Branch Rd|Campton|KY|41301|(606) 668-3251|http://springbranchbaptis.wixsite.com/springbranchbaptist
+o25730399665413|Wabaco Pentecostal Church of God|37.2673|-83.1889|pentecostal|332 Orchard St|Hazard|KY|41701|(606) 439-5141|https://www.youtube.com/@wabacochurch606
+o258570593860407|The Lighthouse Of Worship Church|37.8654|-83.9374||5536 Main St|Clay City|KY|40312|(859) 206-3256
+o258604271234876|Camargo Church of God|37.9940|-83.8881|pentecostal|4322 Camargo Rd|Mt Sterling|KY|40353|(859) 498-0702|http://Camargo.church/
+o259770080264471|Clayhole Pentecostal Workers Church|37.4815|-83.2891|pentecostal|1207 Riley Branch Rd|Clayhole|KY|41317
+o259828161502136|Elk Creek Freewill Baptist Church|37.7580|-83.0928|baptist|US460|Salyersville|KY|41465|(606) 349-8637
+o260381325218244|Beattyville First Church of God|37.5580|-83.7103|pentecostal|1063 Highway 11 S|Beattyville|KY|41311|(606) 464-3693|http://www.beattyville.org/category/church
+o26295553077430|First Baptist Church|37.4752|-83.6754|baptist|43 Mulberry St|Booneville|KY|41314|(606) 593-5169|http://www.first-baptist-church.org
+o263268625241202|Airport Gardens Baptist Church|37.2867|-83.2041|baptist|94 Sumac Ave|Hazard|KY|41701|(606) 436-3625|http://airportgardensbaptistchurch.placeweb.site
+o264120773649441|Clear Creek Evangelical Free Church|37.3355|-83.1016||59 John Ritchie Branch|Fisty|KY|41743|(606) 276-1828|https://www.youtube.com/channel/UCOLn4a4CQMDCgEQUZmc1Btw
+o265474075730067|Buckhorn Lake Area Presbyterian|37.3477|-83.4759|presbyterian|300 Buckhorn Ln|Buckhorn|KY|41721|(606) 398-7382|http://www.constancesavery.com/blac/blac.html
+o265525436850172|Cross Mountain Fellowship|37.1604|-83.7661||411 Richmond Rd|Manchester|KY|40962|(606) 813-0990|http://www.ioadventures.com/
+o266274610277035|Bond Baptist Church|37.3257|-83.9492|baptist|5535 Highway 3630|Annville|KY|40402|(606) 364-5985|http://www.bondbaptist.com/
+o266536479223012|Hardburly Baptist Church|37.3017|-83.1303|baptist|Hardburly Rd|Bulan|KY|41722
+o266904471858679|Happy Church|37.5339|-83.3636||1892 Quicksand Rd|Jackson|KY|41339|(606) 693-0384|http://www.thehappychurch.org/
+o26709323211283|New Bethlehem Church|37.4020|-83.0401||USPS|Vest|KY|41772|(606) 497-6202
+o268521101674329|Cornerstone Independent Baptist Church|37.7186|-83.6719|baptist|205 Church Street|Oliver Springs|TN|37840
+o271448503044343|Scoville Church of God|37.4549|-83.7190|pentecostal|148 Scoville Church Rd|Booneville|KY|41314|(606) 593-6353
+o271840629049314|Hyden Baptist Church|37.1620|-83.3751|baptist|22077 Main St|Hyden|KY|41749|(606) 672-2953|http://fbchayden.com
+o272331506882201|Cow Creek Pentecostal Church of God|37.4443|-83.6407|pentecostal|Ky-28|Booneville|KY|41314
+o272638796265831|Calvary Baptist Church - Clay City, KY|37.8806|-83.9312|baptist|205 Stokley Loop Rd|Clay City|KY|40312|(606) 663-1890|http://calvarybaptistcc.org/
+o273016280712089|Green Pastures Worship Center|37.6873|-83.9583||722 Broadway St|Irvine|KY|40336|(606) 975-2085
+o276060509547157|Grace Baptist Church|37.8102|-83.2607|baptist|7757 Highway 191|West Liberty|KY|41472|(606) 743-1139|http://heberspringsgracebaptistchurch.org
+o277900650467983|Big Woods Community Church|37.9809|-83.4707|nondenom|6758 Highway 1693|Wellington|KY|40387|(606) 768-3456|https://big-woods-community-church.hub.biz/
+o280220366582824|Vaughn's Mill First Church of God|37.5319|-83.7365|pentecostal|3189 Hardwicks Creek Rd|Clay City|KY|40312|(606) 663-0042|https://venmo.com/u/VaughnsMill-FirstChurchofGod
+o281113475406993|Mt Zion Baptist Church|37.3967|-83.8818|baptist|601 Bingham Wilson Rd|Tyner|KY|40486|(606) 287-8742
+o281172719210629|Warrens Chapel, Vincent Ky,|37.4651|-83.7742|||Sturgeon|KY
+o28532187273863|Church of God Worship Center|37.2330|-83.7627|pentecostal|1203 N Highway 11|Manchester|KY|40962|(606) 599-9832
+o29616497323483|Presbyterian Church|37.1642|-83.3754|presbyterian|137 Hickory St|Hyden|KY|41749|(606) 672-2350|http://www.pcusa.org
+o29798128293209|New Hope Community Baptist Church|37.5535|-83.4175|baptist|1621 Highway 30 W|Jackson|KY|41339|(606) 666-9505
+o31061545976269|Methodist Mountain Missions|37.5604|-83.3945|methodist|726 Highway 15 N|Jackson|KY|41339|(606) 666-9911|http://www.methodistmountainmission.org
+o32053888437051|Jackson Church of God|37.5286|-83.3585|pentecostal|2330 Quicksand Rd|Jackson|KY|41339|(606) 666-7945|http://www.churchofgod.org
+o32841140346280|Summitview Church|37.6943|-83.9781||38 S Irvine Rd|Irvine|KY|40336|(859) 408-3195|https://www.summitviewecky.com/
+o34436044027709|Stinnett Pentecostal Church|37.0819|-83.4315|pentecostal|2490 Highway 406|Stinnett|KY|40868|(606) 374-4984
+o34581605158940|Lyttleton Baptist Church|37.1650|-83.7519|baptist||Manchester|KY
+o35048126846772|The Potter's House Ministry|37.2659|-83.1836||17 Walker Branch Rd|Hazard|KY|41701|(606) 233-8886|http://pottershousechurch.org/
+o35730608408394|Harvest Baptist Church|37.2864|-83.1411|baptist|39 Feltner Ln|Hazard|KY|41701|(606) 438-9178|https://www.harvestbaptistchurch-lottscreek.org/
+o36338942376968|Methodist Mountain Mission|37.2889|-83.2084|methodist|118 Grand Vue Plz|Hazard|KY|41701|(606) 436-6111|https://www.methodistmountainmission.org
+o37449534398620|Full Gospel Church of God of Jackson|37.5633|-83.3850|pentecostal|527 Panbowl Rd|Jackson|KY|41339
+o37590931072993|West Liberty Mennonite Church|37.9169|-83.2682|mennonite|10 Fyffe Ct|West Liberty|KY|41472|(606) 359-0447
+o38580450150937|Victorious Life Church|37.5170|-83.3492||4575 Highway 15 S|Jackson|KY|41339|(606) 272-6818|http://vlcjackson.org/
+o40173282524483|Idamay Bible Church|37.6279|-83.7567|nondenom|7110 Highway 52 W|Beattyville|KY|41311|(606) 464-3687
+o40637582651502|Fritz Church Of God|37.6857|-83.1525|pentecostal|Fritz Church of God|Salyersville|KY|41465|(606) 349-2002
+o40687376475910|Trinity Lighthouse Church|37.1267|-83.7520|||Manchester|KY||(606) 658-2661|https://www.trinityhouse.co.uk
+o41340060795144|Crown of Christ Ministries|37.8746|-83.4365||13101 Highway 460 W|Ezel|KY|41425|(606) 495-1850
+o41432897048806|Panbowl Church|37.5577|-83.3913|catholic||Jackson|KY||(606) 666-4159
+o42341427400504|Rockhouse Pentecostal Church|37.1404|-83.4368|pentecostal|26803 Highway 421|Hyden|KY|41749|(606) 672-3099
+o43398197710674|Ravenna Christian Church|37.6859|-83.9540|nazarene|106 7th St|Ravenna|KY|40472|(606) 723-3754|http://disciples.org
+o43701564332563|Drushal Memorial Brethren Church|37.4818|-83.3298|mennonite|72 Riverside School Rd|Lost Creek|KY|41348|(618) 200-0856
+o44043437203700|Hurts Creek Church of Christ|37.1451|-83.3405|churchofchrist|33 Flackey Branch Rd|Hyden|KY|41749|(606) 672-2609|http://www.church-of-christ.org
+o44651246439514|11th Hour Worship Center|37.2461|-83.1914||59 E Main St|Hazard|KY|41701|(606) 439-4988|http://eleventhhourworshipcenter.com/
+o46364224237866|Lighthouse Baptist Church|37.9198|-83.2569|baptist|418 Glenn Ave|West Liberty|KY|41472|(606) 743-9412
+o46755024796685|Spruce First Church of God|37.9126|-83.8704|pentecostal|4755 KY-213|Jeffersonville|KY|40337|(859) 498-8789
+o46875780215131|Providence Pentecostal Church|37.5248|-83.3470|pentecostal|3928 Highway 15 S|Jackson|KY|41339|(606) 666-4146|https://fphycinci.com
+o47852817921033|Family First Ministries|37.2464|-83.1904||134 Vermillion St|Hazard|KY|41701|(606) 435-2205
+o48198923963931|New Hope Church Hazard|37.2381|-83.1981||407 Gorman Hollow Rd|Hazard|KY|41701|(606) 439-5116|https://newhopechurchhazard.com/
+o48753070774125|Friendship Baptist Church-Irvine KY|37.6900|-83.9626|baptist|124 S Hudson Ave|Irvine|KY|40336|(606) 723-4816
+o49368995638225|City of Light Worship Center|37.1636|-83.2974||16 Cr-1017|Wooton|KY|41776|(606) 279-6022|http://cityoflightworshipcenterinc.com/
+o49725709377208|Wagersville Community pentecostal Church of God|37.6215|-83.9469|pentecostal|460 Wagersville Rd|Irvine|KY|40336
+o49797359310852|Proctor Hill church of Christ|37.5612|-83.7077|churchofchrist|790 KY-11|Beattyville|KY|41311||http://proctorhillchurchofchrist.org/
+o50047181010568|Couchtown Church of Christ|37.2725|-83.2640|churchofchrist|1607 Couchtown Rd|Busy|KY|41723
+o50236995545379|Stinett Church of Christ|37.0779|-83.3935|churchofchrist|US-421|Hoskinston|KY|40844|(606) 374-3274
+o50269580692724|Covenent Of Grace Seventh Day Baptist Church|37.9420|-83.4783|baptist|2733 Dan Ridge Rd|Wellington|KY|40387||https://www.covenantofgracesdb.com
+o50301274237452|Camargo Unity Free Will Baptist Church|37.9942|-83.8918|baptist|4122 Camargo Rd|Camargo|KY|40353|(606) 782-3220
+o53101910142891|Crossroads Baptist Church|37.7640|-83.3327|baptist|15959 Highway 191|Hazel Green|KY|41332|(606) 662-6280
+o53343013426025|Gospel Light Baptist Church|37.2486|-83.1950|baptist||Hazard|KY
+o5366291777938|Four Corners Christian Church|37.9643|-83.8136||10175 Main St|Jeffersonville|KY|40337|(859) 398-3918
+o55109188369962|Mariba First Church of God|37.9166|-83.5784|pentecostal|4357 US Highway 460 E|Frenchburg|KY|40322|(606) 359-0851
+o55212592493421|Lickliter Church Of God|37.0516|-83.9963|pentecostal|1050 Laurel River Church Rd|London|KY|40744|(606) 682-3810|https://www.youtube.com/@Licklicterchurchinjesusname
+o55322034913211|Ells Branch Baptist Church|37.2912|-83.7818|baptist|1280 Ells Branch Rd|Manchester|KY|40962|(606) 599-1298
+o55338409757463|Pine Grove Church|37.9243|-83.9135||9965 Levee Rd|Jeffersonville|KY|40337|(859) 499-4060
+o6053781828112|Bethany Enterprise Baptist|37.8015|-83.2597|baptist|WAR Crk|West Liberty|KY|41472|(606) 743-2079
+o61864963053547|Oakdale Free Methodist Church|37.5473|-83.4914|methodist|5801 Beattyville Rd|Jackson|KY|41339|(606) 666-5422|http://oakdalefmc.com
+o62400930577015|Prater Memorial United Methodist CH|37.7926|-83.0075|methodist|231 Mine Fork Rd|Salyersville|KY|41465|(606) 349-2230
+o62846874570903|Turners Creek Mennonite Church|37.4185|-83.4408|mennonite|3424 State Hwy 1933|Jackson|KY|41339|(606) 295-2535
+o63432654033875|Chavies First Church of God|37.3474|-83.3541|pentecostal|185 Hunter Dr|Chavies|KY|41701|(606) 439-2530|http://wfcog.com
+o65124301970113|Hope In The Cross Community Church|37.7457|-83.0580|nondenom|70 Allen Dr|Salyersville|KY|41465|(606) 349-4673|https://hope-in-the-cross-community-church.hub.biz/
+o65294255108510|Town Mountain Baptist Church|37.2393|-83.2152|baptist||Hazard|KY|41701|(606) 439-5169|http://hazardfbc.org
+o65747172814060|Gospel Light Baptist Church|37.2844|-83.2269|baptist|100 Independence Dr|Hazard|KY|41701|(606) 233-5660|http://www.gospellightky.org
+o66895204714780|House Of Prayer|37.8130|-83.5036||125 Lawson Ridge Rd|Campton|KY|41301|(606) 725-5600
+o6734800640723|Wildwood chapel church of God|37.7505|-83.7526|pentecostal|1599 Hall Hill Rd|Stanton|KY|40380|(606) 481-8033
+o67545970770090|Living Water Full Gospel Ministries|37.8702|-83.4768|pentecostal|1727 KY-882|Ezel|KY|41425|(606) 725-9386
+o69148854489527|Hampton United Methodist Church|37.6683|-83.3767|methodist|17 Peggs Fork Rd|Campton|KY|41301|(502) 603-1077|http://www.umc.org
+o69585335462311|Annville Inst Jackson County Ministries|37.3198|-83.9741||Campus Dr|Annville|KY|40402|(606) 364-5151
+o696326577893|CommonBond Christian Fellowship Ministries|37.2488|-83.1939||229 Lovern St|Hazard|KY|41701|(606) 233-1828|https://m.facebook.com/commonbondchristianfellowship
+o74070307075604|Bible Baptist Church|37.3030|-83.2487|baptist|37 Speedway Rd|Bonnyman|KY|41719|(606) 304-6780
+o74170260460768|Jacksons Chapel United Methodist Church|37.8173|-83.9799|methodist|3010 Spout Springs Rd|Irvine|KY|40336|(606) 663-5443
+o77438390270166|Clay County First Church Of God|37.1864|-83.8326|pentecostal|5588 KY-638|Manchester|KY|40962|(606) 596-0341
+o7942734267668|Irvine First Church Of God|37.7001|-83.9700|pentecostal|199 Broadway St|Irvine|KY|40336|(606) 723-6911
+o81072710522399|Mozelle Church of God|37.0040|-83.3975|pentecostal|7418 US-421|Mozelle|KY|40858|(606) 374-4540
+o83148972681340|Moores Creek Holiness Church|37.2832|-83.9133|pentecostal|2365 Highway 577 E|Annville|KY|40402
+o83445180895692|Campton Baptist Church|37.7325|-83.5495|baptist|42 South Johnson St|Campton|KY|41301|(606) 668-6207|http://camptonbaptistchurch.com/
+o85203731409593|Manchester church of Christ|37.1571|-83.7661|churchofchrist|250 Richmond Rd|Manchester|KY|40962|(606) 813-0603|https://www.manchesterchurch.org/
+o86250805095361|Horse Creek Holiness Church|37.1228|-83.7738|pentecostal|Ky-80|Manchester|KY|40962|(606) 598-2806|https://www.horsecreekholinesschurch.com
+o8652312675753|Pinecrest First Church of God|37.6282|-83.7569|pentecostal|7110 Highway 52 W|Beattyville|KY|41311|(606) 464-2543
+o87257439941666|Big Leatherwood First Baptist Church|37.0300|-83.1160|baptist|1632 Ky Highway 463|Delphia|KY|41735|(606) 675-6922
+o87823334395092|Broadway First Church of God|37.9228|-83.2584|pentecostal|682 Broadway St|West Liberty|KY|41472|(606) 743-3759
+o88889333428726|Grace Bible Community Church-Jackson, Ky|37.4996|-83.4747|nondenom|440 Highland Rd|Jackson|KY|41339|(606) 272-0847|https://www.youtube.com/channel/UClL5nsVeOMqJSLdq8sozavg
+o89642712638285|Grace Baptist Church|37.5917|-83.6963|baptist|241 Highway 11 N|Beattyville|KY|41311|(606) 481-3437
+o90038694850474|Bethel Bible Baptist Church|37.6887|-83.1338|baptist|5380 Middle Fork|Salyersville|KY|41465|(606) 349-1199
+o91734788204786|Church of God Worship Center|37.1129|-83.7557|pentecostal|1199 KY-11|Manchester|KY|40962
+o93404440094907|Butterfly Church Living God|37.2791|-83.2656||1983 Couchtown Rd|Busy|KY|41723|(606) 436-2357
+o94720377644431|Ophir Enterprise Baptist Church|37.8920|-83.0191|baptist|4653 Highway 1260|West Liberty|KY|41472|(606) 522-3072
+o95289389506429|Beech Creek United Methodist Church|37.1660|-83.7202|methodist|2977 Beech Creek Rd|Manchester|KY|40962|(606) 598-3711
+o97782811979055|Combs United Methodist Church|37.2414|-83.1801|methodist|324 Apple St|Hazard|KY|41701|(606) 487-1038
+o98867805602548|Mt Parkway Church of God|37.8651|-83.9380|pentecostal|30 E Adams Ridge Rd|Clay City|KY|40312|(606) 663-4603|http://sitedesignassociates.com
+o99518456983475|Christian Worship Center|37.7008|-83.9747||105 Broadway St|Irvine|KY|40336|(606) 531-0102|http://www.cwcirvineky.com
+w1062143317|Shiloh United Methodist Church|37.8419|-83.8128|methodist|2652 Campton Road|Stanton|KY|40380|(606) 663-5633|https://www.umc.org/find-a-church/church?id=37906|Su 11:00
+w1062760811|Stanton First Church of God|37.8439|-83.8409|pentecostal|980 East College Avenue|Stanton|KY|40380|(606) 663-9170|https://www.stantonfcog.com/|Su 09:00
+w1062760812|Our Lady of the Mountains Catholic Church|37.8435|-83.8384|catholic|1093 East College Avenue|Stanton|KY|40380|(606) 663-5919|http://www.ourladyofthemountainsnh.org|Sa 16:30; Su 08:30, 10:30
+w1083320124|Cat Creek Church|37.8111|-83.8112|churchofchrist|1640 Cat Creek Rd|Stanton|KY|40380|(303) 739-5080
 w1092491432|New Bethlehem Church|37.4702|-83.2800|||Jackson|KY
 w1092992333|Pilgrim Rest Church|37.4309|-83.3167|||Jackson|KY
-w1103700748|Saint Ann Catholic Church|37.1501|-83.7703|catholic||Manchester|KY||(606) 598-2718|https://saintwilliamcatholicchurch.org/saint-ann
-w1104147920|Prince of Peace Catholic Church|37.9207|-83.2428|catholic|163 Pine Acres Lane|West Liberty|KY|41472|(606) 743-3266
+w1103700748|Saint Ann Catholic Church|37.1501|-83.7703|catholic|222 Town Branch Rd|Manchester|KY|40962|(606) 598-2718|https://saintwilliamcatholicchurch.org/saint-ann
+w1104147920|Prince of Peace Catholic Church|37.9207|-83.2428|catholic|163 Pine Acres Lane|West Liberty|KY|41472|(606) 743-3266|http://www.westliberty.cdlex.org
 w1104150727|Mother of Good Counsel Catholic Church|37.2521|-83.1902|catholic|329 Poplar Street|Hazard|KY|41701|(606) 436-2533|https://mgccc.org/
 w1104204385|Good Shepherd Catholic Church|37.7349|-83.5428|catholic|532 Main Street|Campton|KY|41303|(606) 668-3731|https://www.catholicchurchofthegoodshepherd.org/
 w1104206045|Holy Family Catholic Church|37.4588|-83.6859|catholic|1439 KY 11|Booneville|KY|41314|(606) 593-6948|http://www.holyfamilybooneville.org/
 w1104206815|Saint Elizabeth of Hungary Catholic Church|37.6868|-83.9496|catholic|322 5th Street|Ravenna|KY|40472|(606) 723-8216|https://www.stelizabethravenna.org/
-w1104207657|Saint Luke Catholic Church|37.7420|-83.0519|catholic|1282 Parkway Drive|Salyersville|KY|41465|(606) 349-5320
-w1148594097|Ravenna Church of God|37.6840|-83.9480|pentecostal|210 3rd Street|Ravenna|KY|40472
-w1150389062|Williams Memorial Baptist Church|37.6853|-83.9494|baptist|402 Poplar Street|Ravenna|KY|40472
-w1150389069|New Vision Full Gospel Church|37.6857|-83.9503|pentecostal|300 5th Street|Ravenna|KY|40472
+w1104207657|Saint Luke Catholic Church|37.7420|-83.0519|catholic|1282 Parkway Drive|Salyersville|KY|41465|(606) 349-5320|http://salyersville.cdlex.org
+w1148594097|Ravenna Church of God|37.6840|-83.9480|pentecostal|210 3rd Street|Ravenna|KY|40472|(606) 723-8596|http://www.churchofgod.org
+w1150389062|Williams Memorial Baptist Church|37.6853|-83.9494|baptist|402 Poplar Street|Ravenna|KY|40472|(606) 723-5429|http://www.williamsmemorialcme.org
+w1150389069|New Vision Full Gospel Church|37.6857|-83.9503|pentecostal|300 5th Street|Ravenna|KY|40472|(606) 723-9922
 w1158019865|Drew Memorial Church|37.4968|-83.3944|||Jackson|KY
-w1211515348|Mt. Carmel Christian Church|37.7116|-83.8836||180 Furnace Junction Road|Ravenna|KY|40472
-w1231226984|Booneville United Methodist Church|37.4758|-83.6746|methodist|400 Mulberry Street|Booneville|KY|41314
-w1301858566|Jackson First United Methodist Church|37.5530|-83.3836|methodist|1022 College Avenue|Jackson|KY
-w1314197349|Mount Zion Baptist Church|37.4210|-83.8410|baptist||Vincent|KY
-w1321866933|Tarr Ridge Church|37.8999|-83.6029||2450 Tarr Ridge Road|Frenchburg|KY
+w1211515348|Mt. Carmel Christian Church|37.7116|-83.8836||180 Furnace Junction Road|Ravenna|KY|40472|(606) 726-9342
+w1231226984|Booneville United Methodist Church|37.4758|-83.6746|methodist|400 Mulberry Street|Booneville|KY|41314|(606) 593-6561|http://umc.org
+w1301858566|Jackson First United Methodist Church|37.5530|-83.3836|methodist|1022 College Avenue|Jackson|KY|41339|(606) 666-2473|http://www.umc.org
+w1314197349|Mount Zion Baptist Church|37.4210|-83.8410|baptist|601 Bingham Wilson Rd|Vincent|KY|40486|(606) 287-8742
+w1321866933|Tarr Ridge Church|37.8999|-83.6029||2450 Tarr Ridge Road|Frenchburg|KY|40322
 w1335227199|Cressmont Baptist Church|37.5340|-83.8016|baptist||Heidelberg|KY
-w1341366370|First Presbyterian Church|37.2499|-83.1949|presbyterian|160 Broadway Street|Hazard|KY|41701
-w1341366371|Consolidated Baptist Church|37.2496|-83.1943|baptist|180 Winterberry Street|Hazard|KY|41701
-w1359209169|Burning Fork Community Church|37.7383|-83.0356|baptist|521 Old Burning Fork Road|Salyersville|KY|41465|(606) 349-6400
+w1341366370|First Presbyterian Church|37.2499|-83.1949|presbyterian|160 Broadway Street|Hazard|KY|41701|(606) 436-4122|http://www.hazardpresby.org
+w1341366371|Consolidated Baptist Church|37.2496|-83.1943|baptist|180 Winterberry Street|Hazard|KY|41701|(606) 436-6739
+w1359209169|Burning Fork Community Church|37.7383|-83.0356|baptist|521 Old Burning Fork Road|Salyersville|KY|41465|(606) 349-6400|https://www.facebook.com/burningforkchurch
 w1359209170|Old Path Community Church|37.6889|-83.0819|nondenom|3818 Stinson Road|Salyersville|KY|41465|(606) 349-2036|https://oldpathcommunitychurch.com/
-w1384386596|South Irvine Christian Church|37.6836|-83.9770|||Irvine|KY
-w1384386603|Irvine First Baptist Church|37.6945|-83.9628|baptist||Irvine|KY
-w1447050643|First Baptist Church|37.5530|-83.3855|baptist|1105 Main Street|Jackson|KY|||https://jacksonfirstbaptist.org/
-w1447050655|Presbyterian Church Guerrant|37.5532|-83.3852|presbyterian|1107 Main Street|Jackson|KY
-w1469873698|Greenbriar Presbyterian Church|37.1807|-83.7975|presbyterian|2425 Highway 638|Manchester|KY|40962
-w1469878356|Wooton Presbyterian Church|37.1815|-83.3016|presbyterian|6408 Highway 80|Wooton|KY|41776
+w1384386596|South Irvine Christian Church|37.6836|-83.9770|baptist|1215 S Irvine Rd|Irvine|KY|40336|(606) 723-8298
+w1384386603|Irvine First Baptist Church|37.6945|-83.9628|baptist|351 Broadway St|Irvine|KY|40336|(606) 723-4573
+w1447050643|First Baptist Church|37.5530|-83.3855|baptist|1105 Main Street|Jackson|KY|41339|(606) 666-7745|https://jacksonfirstbaptist.org/
+w1447050655|Presbyterian Church Guerrant|37.5532|-83.3852|presbyterian|1107 Main Street|Jackson|KY|41339|(606) 666-5522|http://pcph.org
+w1469873698|Greenbriar Presbyterian Church|37.1807|-83.7975|presbyterian|2425 Highway 638|Manchester|KY|40962|(606) 598-2998|http://www.greenbriarepc.com/
+w1469878356|Wooton Presbyterian Church|37.1815|-83.3016|presbyterian|6408 Highway 80|Wooton|KY|41776|(606) 279-4370
 w1479171948|Louse Lee Winchip Chapel|37.7621|-83.6123||5295 KY 15 North|Pine Ridge|KY|41360
 w1489520623|South Fork Church of God|37.7975|-83.7415|pentecostal||Stanton|KY
-w1498592677|County Line Community Church|37.3961|-83.2703|nondenom||Hazard|KY
+w1498592677|County Line Community Church|37.3961|-83.2703|nondenom|12639 KY-15|Hazard|KY|41727|(606) 439-0304|http://www.countylinecommunity.com/
 w1561033769|Christ Fellowship Church|37.5481|-83.3523|||Jackson|KY
 w1561834904|Panbowl Full Gospel Church|37.5752|-83.3635|pentecostal||Jackson|KY
-w1568977510|Mount Olivet Baptist Church|37.1358|-83.0717|baptist|12254 State Highway 7|Blackey|KY
-w1595046648|Cane Creek Church|37.5624|-83.4455|||Jackson|KY
+w1568977510|Mount Olivet Baptist Church|37.1358|-83.0717|baptist|12254 State Highway 7|Blackey|KY|41731|(606) 476-2415|http://www.mountolive.org/index.htm
+w1595046648|Cane Creek Church|37.5624|-83.4455|baptist|1789 Beattyville Rd|Jackson|KY|41339|(606) 693-0132|https://www.sbc.net/
 w1595084141|Hilltop Church|37.4838|-83.3679|||Jackson|KY
-w225764370|Calvary Baptist Church|37.7015|-83.9913|baptist|21 Glory Street|Irvine|KY|40336
+w225764370|Calvary Baptist Church|37.7015|-83.9913|baptist|21 Glory Street|Irvine|KY|40336|(606) 723-2416|http://www.calvaryindanville.com
 w287411932|Holy Cross Catholic Church|37.5583|-83.3876|catholic|51 Brewers Drive|Jackson|KY|41339|(606) 666-7871|https://www.holycrossjackson.org/
-w293564444|Hopewell Church|37.6355|-83.7123|||Beattyville|KY
+w293564444|Hopewell Church|37.6355|-83.7123|pentecostal|60 Hopewell|Beattyville|KY|41311|(606) 464-2800|http://www.churchofgod.org/
 w456421585|Grace Baptist Church|37.8728|-83.2584|baptist||West Liberty|KY
-w477553482|Queen of All Saints Catholic Church|37.5741|-83.7132|catholic|90 Railroad Street|Beattyville|KY|41311|(606) 464-8695
-w477553537|Beattyville Christian Church|37.5734|-83.7090|||Beattyville|KY
-w572860126|Journey Christian Church|37.2499|-83.1910|||Hazard|KY
+w477553482|Queen of All Saints Catholic Church|37.5741|-83.7132|catholic|90 Railroad Street|Beattyville|KY|41311|(606) 464-8695|http://cdlex.org/qas
+w477553537|Beattyville Christian Church|37.5734|-83.7090||130 Locust St|Beattyville|KY|41311|(606) 464-2767
+w572860126|Journey Christian Church|37.2499|-83.1910||343 Lyttle Blvd|Hazard|KY|41701|(606) 487-0583|https://disciples.org/congregations/claiming-their-names
 w581696764|Bowman Memorial Methodist Church|37.2503|-83.1950|methodist||Hazard|KY
-w599351551|First Baptist Church|37.2492|-83.1962|baptist|560 Main Street|Hazard|KY|41701
-w619554461|Happy Freewill Baptist Church|37.2037|-83.0941|baptist||Vicco|KY
-w619555036|Happy Bible Church|37.2040|-83.0999|nondenom||Vicco|KY
+w599351551|First Baptist Church|37.2492|-83.1962|baptist|560 Main Street|Hazard|KY|41701|(606) 436-3533|http://www.hazardfbc.org/
+w619554461|Happy Freewill Baptist Church|37.2037|-83.0941|baptist|221 Happy Cir|Vicco|KY|41746|(606) 476-2715
+w619555036|Happy Bible Church|37.2040|-83.0999|nondenom|9528 KY-15|Vicco|KY|41746|(606) 476-2074
 w655842538|Blackwater United Baptist Church|37.0487|-83.9149|baptist||Bush|KY
 w655842539|Fellowship Hall|37.0483|-83.9154|baptist||Bush|KY
 w704999827|puncheoncamp church|37.0902|-83.1099|||Cumberland|KY
-w744469825|Hyden Church of God|37.1571|-83.3705|pentecostal||Hyden|KY
-w815990065|McKee Baptist Church|37.4313|-83.9993|baptist||McKee|KY
-w864162071|Stanton Baptist Church|37.8458|-83.8576|baptist|42 East College Avenue|Stanton|KY|40380
-w864162072|Harbor Light Worship Center|37.8466|-83.8619||130 Washington Street|Stanton|KY|40380|||Su 11:00,18:00; We 19:00
-w864173602|Emmanuel Baptist Church|37.8448|-83.8718|baptist|755 West College Avenue|Stanton|KY|40380|||Su 11:00
-w864173603|Stanton Church of Christ|37.8493|-83.8584|churchofchrist|255 North Main Street|Stanton|KY|40380|||Su 11:00
-w864173604|First Presbyterian Church of Stanton|37.8514|-83.8566|presbyterian|420 North Main Street|Stanton|KY|40380|||Su 10:45,19:00
-w864173605|Stanton Christian Church|37.8549|-83.8572||100 West Church Street|Stanton|KY|40380||https://stantonchristianchurch.com/|Su 10:30
+w744469825|Hyden Church of God|37.1571|-83.3705|pentecostal|21590 Main St|Hyden|KY|41749|(606) 672-6100
+w815990065|McKee Baptist Church|37.4313|-83.9993|baptist|W Water St|McKee|KY|40447|(606) 287-7561
+w864162071|Stanton Baptist Church|37.8458|-83.8576|baptist|42 East College Avenue|Stanton|KY|40380|(606) 663-2170|http://stantonbaptistchurch.com
+w864162072|Harbor Light Worship Center|37.8466|-83.8619||130 Washington Street|Stanton|KY|40380|(606) 947-0566|https://square.link/u/3RL3HrDj|Su 11:00,18:00; We 19:00
+w864173602|Emmanuel Baptist Church|37.8448|-83.8718|baptist|755 West College Avenue|Stanton|KY|40380|(859) 229-8397|http://www.ebcstanton.org/|Su 11:00
+w864173603|Stanton Church of Christ|37.8493|-83.8584|churchofchrist|255 North Main Street|Stanton|KY|40380|(606) 663-5327||Su 11:00
+w864173604|First Presbyterian Church of Stanton|37.8514|-83.8566|presbyterian|420 North Main Street|Stanton|KY|40380|(606) 663-2914|http://www.fpcstanton.com/|Su 10:45,19:00
+w864173605|Stanton Christian Church|37.8549|-83.8572||100 West Church Street|Stanton|KY|40380|(606) 663-2458|https://stantonchristianchurch.com/|Su 10:30
 w864176310|Stanton Bible Methodist Mission|37.8456|-83.8478|methodist|25 Railroad Street|Stanton|KY|40380|||Su 11:00,18:00
-w864176311|Church of God of Prophecy|37.8432|-83.8448|pentecostal|755 East College Avenue|Stanton|KY|40380
-w963287554|Manchester Baptist Church|37.1559|-83.7612|baptist||Manchester|KY
+w864176311|Church of God of Prophecy|37.8432|-83.8448|pentecostal|755 East College Avenue|Stanton|KY|40380|(606) 663-4317|http://www.cogop.org/
+w963287554|Manchester Baptist Church|37.1559|-83.7612|baptist|310 Main St|Manchester|KY|40962|(606) 598-5285|http://www.manchesterbaptist.church/
 w963287558|Manchester United Methodist Church|37.1568|-83.7609|methodist||Manchester|KY

@@ -1,263 +1,575 @@
-n10729779331|St. John The Baptist Ukrainian Church|42.5274|-70.8908|baptist||Salem|MA
-n1117534519|St. Mary's|42.6570|-70.6185|episcopal|24 Broadway|Rockport|MA
-n1117537299|Rockport Methodist Church|42.6566|-70.6198|methodist||Rockport|MA
+n10729779331|St. John The Baptist Ukrainian Church|42.5274|-70.8908|baptist|124 Bridge St|Salem|MA|01970|(978) 745-3151|https://www.saintjohnsukr.com/
+n1117534519|St. Mary's|42.6570|-70.6185|episcopal|24 Broadway|Rockport|MA|01966|(978) 546-3421|http://stmarysrockport.org/
+n1117537299|Rockport Methodist Church|42.6566|-70.6198|methodist|36 Broadway|Rockport|MA|01966|(978) 546-2093|http://rockportumc.org
 n13043440204|Ministerios Casa De Oración|42.5168|-70.8914||21 Salem Street|Salem|MA|||||w
-n13581402243|World International Ministries|42.5161|-70.9059|||Salem|MA
+n13581402243|World International Ministries|42.5161|-70.9059||430 Essex St|Salem|MA|01970|(978) 594-5474|https://www.winma.org
 n13972770582|St. Thomas the Apostle Pariah|42.5329|-70.9130|catholic|1 Margin Street|Peabody|MA|01960|(978) 531-0224|https://www.stthomaspeabody.org/
-n14250445778|Calvary Chapel|42.1199|-70.9127|nondenom||Rockland|MA||(781) 871-1043|https://ccobacademy.com/
-n14272221139|Apostolic Faith Church|42.0527|-70.9528|pentecostal||East Bridgewater|MA
-n14324442796|Saint John Catholic Church|42.0298|-70.9538|catholic|190 Central Street|East Bridgewater|MA|02333||https://www.stjohneb.org
-n14353523477|Maranatha Christian Church|42.1171|-70.9493|||Abington|MA
+n14250445778|Calvary Chapel|42.1199|-70.9127|nondenom|175 Market St #175|Rockland|MA|02370|(781) 871-1043|https://ccobacademy.com/
+n14272221139|Apostolic Faith Church|42.0527|-70.9528|pentecostal|685 N Bedford St|East Bridgewater|MA|02333|(508) 659-2274|http://www.apostolicfaith.org
+n14324442796|Saint John Catholic Church|42.0298|-70.9538|catholic|190 Central Street|East Bridgewater|MA|02333|(508) 378-4207|https://www.stjohneb.org
+n14353523477|Maranatha Christian Church|42.1171|-70.9493||480 Bedford St|Abington|MA|02351||https://www.igrejacristamaranata.org.br/
 n14500539375|Dynamic Baptist Church|42.1024|-70.7637|baptist|201;205 Oak Street|Marshfield|MA||||Th 19:30; Su 18:00
 n14516978341|A New Hope Pentecostal Church|42.1362|-70.9500|pentecostal|1195 Bedford Street|Rockland|MA
-n2030454642|Crossroads Worship Center|42.2044|-70.9533|||Weymouth|MA
+n2030454642|Crossroads Worship Center|42.2044|-70.9533||593 Washington St|Weymouth|MA|02188|(781) 340-0593|http://crossroadsworshipcenter.org
 n257579009|First Baptist Christian|42.1880|-70.9587|baptist|40 West Street|Weymouth|MA|02188|(781) 335-6232|https://www.fbcweymouth.org/
-n357726396|Rand Church|42.8664|-70.8500|||Seabrook|NH
-n357735591|South Hampton Baptist Church|42.8801|-70.9623|baptist||South Hampton|NH
-n358258157|Saint Stephens Methodist Church|42.4943|-70.8703|methodist||Marblehead|MA
+n357726396|Rand Church|42.8664|-70.8500|ucc|134 S Main St|Seabrook|NH|03874|(603) 474-2703|http://randchurch.org/
+n357735591|South Hampton Baptist Church|42.8801|-70.9623|baptist|10 Jewell St|South Hampton|NH|03827|(603) 394-2224|http://southhamptonbaptistchurch.com/
+n358258157|Saint Stephens Methodist Church|42.4943|-70.8703|methodist|67 Cornell Rd|Marblehead|MA|01945|(781) 631-2756|http://marblehead.church/
 n358258931|All Saints Church|42.4834|-70.9412|||Lynn|MA
 n358258957|Wenham Church|42.5998|-70.8578|||South Hamilton|MA
 n358258958|Cutler Church|42.6231|-70.8550|||Hamilton|MA
 n358258963|Rosedale Church|42.5829|-70.7700|||Manchester-by-the-Sea|MA
-n358260539|Star of the Sea Chapel|42.8498|-70.8178|||Salisbury Beach|MA
+n358260539|Star of the Sea Chapel|42.8498|-70.8178|catholic|141 North End Blvd|Salisbury Beach|MA|01952|(978) 388-0330|http://livingwatercatholic.org/
 n358260548|Hope Chapel|42.8404|-70.8176|||Salisbury Beach|MA
 n358260612|Saint Nicholas Church|42.1140|-70.9989|||Brockton|MA
-n358260630|Union Church|42.0348|-70.9760|||East Bridgewater|MA
-n358263416|West Gloucester Church|42.6218|-70.7273|||Gloucester|MA
+n358260630|Union Church|42.0348|-70.9760|ucc|105 Pleasant St|East Bridgewater|MA|02333|(508) 378-2874|http://uccofeb.org/
+n358263416|West Gloucester Church|42.6218|-70.7273||488 Essex Ave|Gloucester|MA|01930|(978) 283-2817|http://www.wgtccucc.org/
 n358264089|Pilgrim Chapel|42.1001|-70.8014|||Hanover|MA
-n358264135|Calvary Church|42.0332|-70.8439|||Pembroke|MA
+n358264135|Calvary Church|42.0332|-70.8439|baptist|429 Monponsett St|Pembroke|MA|02341|(781) 293-6367|http://connecttocalvary.com
 n358264138|First Baptist Church|42.0429|-70.8434|baptist||Pembroke|MA
 n358277500|Christ Episcopal Church|42.2454|-70.9994|episcopal||Quincy|MA
-n358278543|St. John the Evangelist Catholic Church|42.3795|-70.9828|catholic||Winthrop|MA
+n358278543|St. John the Evangelist Catholic Church|42.3795|-70.9828|catholic|234-298 Lincoln St|Winthrop|MA|02152|(617) 846-7400|http://www.stjohnswinthrop.org
 n358278952|Adams Shore Baptist Church|42.2623|-70.9800|baptist||Quincy|MA
-n358278980|Bethel Church of the Nazarene|42.2589|-70.9705|nazarene||Quincy|MA
-n358279032|Church of the Holy Nativity|42.1765|-70.9578|episcopal||South Weymouth|MA
-n358279049|Colonial Hills Baptist Church|42.1784|-70.9306|baptist||South Weymouth|MA
-n358279176|First Presbyterian Church|42.2354|-71.0000|presbyterian||Quincy|MA
-n358279337|Quincy Point Congregation Church|42.2488|-70.9833|ucc|444 Washington Street|Quincy|MA|02169
-n358279374|Saint Francis Xavier Church|42.1787|-70.9478|catholic||South Weymouth|MA
-n358279460|South Weymouth Church of the Nazarene|42.1790|-70.9289|nazarene||South Weymouth|MA|||https://www.swn.org/
-n358279545|Weymouth United Methodist Church|42.2162|-70.9277|methodist||East Weymouth|MA
-n358279716|All Saints Episcopal Church|42.0834|-70.9368|episcopal||Whitman|MA
-n358279742|Bryantsville United Methodist Church|42.0457|-70.8409|methodist||Pembroke|MA
+n358278980|Bethel Church of the Nazarene|42.2589|-70.9705|nazarene|41 Empire St|Quincy|MA|02169|(617) 479-3387|http://www.bethelnaz.org/
+n358279032|Church of the Holy Nativity|42.1765|-70.9578|episcopal|8 Nevin Rd|South Weymouth|MA|02190||http://www.holynativityweymouth.org
+n358279049|Colonial Hills Baptist Church|42.1784|-70.9306|baptist|345 Ralph Talbot St|South Weymouth|MA|02190|(781) 335-8583|http://www.colonialhillsbaptistma.com
+n358279176|First Presbyterian Church|42.2354|-71.0000|presbyterian|270 Franklin St|Quincy|MA|02169|(617) 773-5575|http://www.firstpresbyquincy.org
+n358279337|Quincy Point Congregation Church|42.2488|-70.9833|ucc|444 Washington Street|Quincy|MA|02169|(617) 773-6424|http://www.quincypointcong.org/
+n358279374|Saint Francis Xavier Church|42.1787|-70.9478|catholic|234 Pleasant St|South Weymouth|MA|02190|(781) 337-2171|http://www.stfrancisxavier.org
+n358279460|South Weymouth Church of the Nazarene|42.1790|-70.9289|nazarene|385 Ralph Talbot St|South Weymouth|MA|02190|(781) 337-2192|https://www.swn.org/
+n358279545|Weymouth United Methodist Church|42.2162|-70.9277|methodist|747 Broad St|East Weymouth|MA|02189|(774) 707-9658|https://www.youtube.com/@newfamilyumc
+n358279716|All Saints Episcopal Church|42.0834|-70.9368|episcopal|44 Park Ave|Whitman|MA|02382|(781) 447-6106|http://www.allsaintswhitman.org
+n358279742|Bryantsville United Methodist Church|42.0457|-70.8409|methodist|546 Mattakeesett St|Pembroke|MA|02359|(781) 293-2025|https://sites.google.com/site/bryantvilleumc
 n358279782|Christ Church|42.1802|-70.9138|||South Weymouth|MA
 n358279792|Church of Christ|42.1604|-70.9934|churchofchrist||Holbrook|MA
-n358279811|Community Covenant Church|42.0409|-70.9825|||East Bridgewater|MA
-n358279849|First Baptist Church of Duxbury|42.0040|-70.7309|baptist||Kingston|MA
-n358279850|First Baptist Church of Hanover|42.1462|-70.8684|baptist||Rockland|MA
-n358279852|First Baptist Church of Rockland|42.1262|-70.9153|baptist||Rockland|MA
-n358279855|First Church in Pembroke|42.0718|-70.8103|||Pembroke|MA
+n358279811|Community Covenant Church|42.0409|-70.9825||400 Pleasant St|East Bridgewater|MA|02333|(508) 583-3360|https://communitycovenant.com
+n358279849|First Baptist Church of Duxbury|42.0040|-70.7309|baptist||Kingston|MA||(781) 934-6095|https://firstbaptistduxbury.godaddysites.com/
+n358279850|First Baptist Church of Hanover|42.1462|-70.8684|baptist|580 Webster St|Rockland|MA|02339|(781) 878-0707|https://fbchanover.com
+n358279852|First Baptist Church of Rockland|42.1262|-70.9153|baptist|200 Union St|Rockland|MA|02370|(781) 878-1020|http://www.FBRockland.com/
+n358279855|First Church in Pembroke|42.0718|-70.8103||105 Center St|Pembroke|MA|02359|(781) 293-2584|http://firstchurchinpembroke.org/
 n358279859|First Church of Christ Scientist|42.1120|-70.6739|||Marshfield|MA
 n358279861|First Church of Christ Scientist|42.0122|-70.7173|||Kingston|MA
 n358279863|First Church of Christ Scientist|42.1295|-70.9125|||Rockland|MA
-n358279894|First Congregational Church|42.0590|-70.8753|ucc||Hanson|MA
-n358279943|Grace Bible Church|42.0295|-70.9526|nondenom||East Bridgewater|MA
-n358279974|Hatherly United Methodist Church|42.1437|-70.9209|methodist||Rockland|MA
+n358279894|First Congregational Church|42.0590|-70.8753|ucc|639 High St|Hanson|MA|02341|(781) 293-7997
+n358279943|Grace Bible Church|42.0295|-70.9526|nondenom|234 Central St|East Bridgewater|MA|02333|(508) 378-3786|http://grace-bible-church.org
+n358279974|Hatherly United Methodist Church|42.1437|-70.9209|methodist|801 Union St|Rockland|MA|02370|(781) 878-8021|http://www.neumc.org/CHURCHES/DETAIL/174
 n358279982|Hingham Congregational Church|42.2404|-70.8831|ucc||Hingham|MA
-n358279989|Saint Nicholas United Methodist Church|42.3039|-70.9072|methodist|130 Spring Street|Hull|MA|02045
-n358279990|Immanuel Baptist Church|42.0788|-70.9775|baptist|92 Alger Street|Brockton|MA|02302
+n358279989|Saint Nicholas United Methodist Church|42.3039|-70.9072|methodist|130 Spring Street|Hull|MA|02045|(781) 925-9101|https://stnicholasunitedmethodistchurch.org
+n358279990|Immanuel Baptist Church|42.0788|-70.9775|baptist|92 Alger Street|Brockton|MA|02302|(508) 583-1940|http://www.ibconline.org/
 n358279994|Ingreja Assembleia De Deus|42.1679|-70.9544|pentecostal||South Weymouth|MA
-n358280013|Lady of the Lake Church|42.0119|-70.8436|||Halifax|MA
+n358280013|Lady of the Lake Church|42.0119|-70.8436|catholic|580 Monponsett St|Halifax|MA|02341|(781) 293-7971|http://www.ourladyofthelakehalifax.org
 n358280020|Lighthouse Assembly of God Church|42.2990|-70.8820|pentecostal||Hull|MA
 n358280044|Marshfield United Methodist Church|42.0362|-70.7895|methodist||Pembroke|MA
-n358280087|New North Church|42.2429|-70.8912|||Hingham|MA
-n358280090|North Community Church|42.1426|-70.7406|nondenom||Scituate|MA
+n358280087|New North Church|42.2429|-70.8912||1 Lincoln St|Hingham|MA|02043|(781) 749-2341|http://www.newnorthchurch-hingham.org/
+n358280090|North Community Church|42.1426|-70.7406|nondenom|72 Old Main St|Scituate|MA|02051|(781) 837-3784|https://northcommunitychurch.org/
 n358280129|Pilgrim Church of Duxbury|42.0364|-70.6730||404 Washington Street|Duxbury|MA|02332|(781) 934-6591|http://www.pilgrimchurchofduxbury.org/
 n358280134|Plymouth Bay Church|42.0650|-70.7739|||Pembroke|MA
 n358280151|Rock Church of Rockland|42.0937|-70.9687|||Abington|MA
-n358280161|Saint Andrews Episcopal Church|42.1148|-70.8153|episcopal||Hanover|MA
+n358280161|Saint Andrews Episcopal Church|42.1148|-70.8153|episcopal|17 Church St|Hanover|MA|02339|(781) 826-2062|http://www.standrewshanover.org/
 n358280175|Saint John the Evangelist Church|42.0367|-70.6739|episcopal|410 Washington Street|Duxbury|MA|03223|(781) 934-6523|https://www.stjohnsduxbury.org/
-n358280215|South Shore Pentecostal Church|42.0818|-70.9398|pentecostal||Whitman|MA
+n358280215|South Shore Pentecostal Church|42.0818|-70.9398|pentecostal|58 West St|Whitman|MA|02382|(781) 447-1668|http://www.southshorepentecostal.com/
 n358280239|Tri-Town Baptist Church|42.2920|-70.8798|baptist||Hull|MA
-n358280241|Trinity Episcopal Church|42.1298|-70.9170|episcopal||Rockland|MA
+n358280241|Trinity Episcopal Church|42.1298|-70.9170|episcopal|3 Goddard Ave|Rockland|MA|02370|(781) 871-0096|http://www.trinityepiscopalrockland.org/
 n358281735|Assembly of God Church|42.8263|-70.8948|pentecostal||Newburyport|MA
 n358281738|Austin Square Baptist Church|42.4628|-70.9810|baptist|10 Keslar Avenue|Lynn|MA|01905
 n358281756|Bethany United Church of Christ|42.4801|-70.9342|ucc||Lynn|MA
-n358281758|Bethel African Methodist Episcopal Church|42.4645|-70.9400|methodist||Lynn|MA
+n358281758|Bethel African Methodist Episcopal Church|42.4645|-70.9400|methodist|72 Silsbee St|Lynn|MA|01901|(781) 581-5760|https://bethelamelynn.org/
 n358281759|Bethlehem Temple Pentecostal Church|42.4579|-70.9598|pentecostal||Lynn|MA
-n358281762|Beverly Church of the Nazarene|42.5690|-70.8903|nazarene||Beverly|MA
-n358281775|Broadway United Methodist Church|42.4843|-70.9587|methodist||Lynn|MA
-n358281782|Calvary Baptist Church|42.5243|-70.9309|baptist||Peabody|MA
-n358281783|Calvary Episcopal Church|42.5632|-70.9401|episcopal||Danvers|MA
-n358281786|Cape Ann Bible Church|42.6268|-70.7117|nondenom||Gloucester|MA
+n358281762|Beverly Church of the Nazarene|42.5690|-70.8903|nazarene|556 Cabot St|Beverly|MA|01915|(978) 927-9979|http://www.beverlychurch.org/
+n358281775|Broadway United Methodist Church|42.4843|-70.9587|methodist|374 Broadway #1|Lynn|MA|01904|(781) 599-4050|http://www.graceumclynn.org
+n358281782|Calvary Baptist Church|42.5243|-70.9309|baptist|4 Coolidge Rd|Peabody|MA|01960|(978) 531-0914|http://www.cbcpeabody.org/
+n358281783|Calvary Episcopal Church|42.5632|-70.9401|episcopal|46 Cherry St|Danvers|MA|01923|(978) 774-1150|http://www.calvaryepiscopal-danvers.org
+n358281786|Cape Ann Bible Church|42.6268|-70.7117|nondenom|8 Thompson St|Gloucester|MA|01930|(978) 281-3941|http://www.capeannbiblechurch.org/
 n358281793|Centerville Church|42.5773|-70.8475|||Beverly|MA
 n358281795|Central Congregational Church|42.4640|-70.9395|ucc||Lynn|MA
-n358281823|Christ Church|42.6168|-70.8767|||South Hamilton|MA
+n358281823|Christ Church|42.6168|-70.8767||149 Asbury St|South Hamilton|MA|01982|(978) 468-4461|http://www.christchurchhw.org
 n358281824|Christ United Methodist Church|42.4690|-70.9373|methodist||Lynn|MA
-n358281828|Church in the Cove|42.5534|-70.8598|||Beverly|MA
+n358281828|Church in the Cove|42.5534|-70.8598||167 Hale St|Beverly|MA|01915|(978) 922-5135|http://churchinthecove.net/
 n358281834|Church of the Angels|42.4695|-70.9389|||Lynn|MA
 n358281836|Church of the Holy Name|42.4712|-70.9314|||Lynn|MA
-n358281837|Church of the Nazarene|42.5808|-70.9857|nazarene||Middleton|MA
+n358281837|Church of the Nazarene|42.5808|-70.9857|nazarene|181 Dayton St|Middleton|MA|01923|(978) 777-2060|http://www.danverschurch.org/
 n358281849|Crombie Street United Church|42.5209|-70.8975|||Salem|MA
-n358281871|East Baptist Church|42.4754|-70.9506|baptist||Lynn|MA
-n358281876|East Saugus United Methodist Church|42.4565|-70.9923|methodist||Saugus|MA
+n358281871|East Baptist Church|42.4754|-70.9506|baptist|300 Western Ave|Lynn|MA|01904|(781) 592-1764|http://eastbaptist.org/
+n358281876|East Saugus United Methodist Church|42.4565|-70.9923|methodist|85 Chestnut St|Saugus|MA|01906|(781) 233-9277|http://www.umc.org/
 n358281892|First Assembly of God Church|42.4632|-70.9337|pentecostal||Lynn|MA
-n358281895|First Assembly of God Church|42.5501|-70.8964|pentecostal||Beverly|MA
-n358281924|Cornerstone Church|42.5765|-70.7713|baptist|20 School Street|Manchester-by-the-Sea|MA||(978) 526-4283|https://cornerstonenorthshore.org
-n358281932|First Baptist Church|42.5559|-70.9251|baptist||Danvers|MA
+n358281895|First Assembly of God Church|42.5501|-70.8964|pentecostal|3 Dolloff Ave|Beverly|MA|01915|(781) 775-0183|http://www.assembleiadedeusbeverly.com/
+n358281924|Cornerstone Church|42.5765|-70.7713|baptist|20 School Street|Manchester-by-the-Sea|MA|01944|(978) 526-4283|https://cornerstonenorthshore.org
+n358281932|First Baptist Church|42.5559|-70.9251|baptist|1 Water St|Danvers|MA|01923|(978) 774-8277|http://www.fbcdanvers.org
 n358281946|First Baptist Church|42.7193|-70.9778|baptist||Georgetown|MA
-n358281958|First Baptist Church of Lynn|42.4640|-70.9603|baptist||Lynn|MA
+n358281958|First Baptist Church of Lynn|42.4640|-70.9603|baptist|137 N Common St|Lynn|MA|01905|(781) 592-5506|http://www.garbc.org
 n358281964|First Christian Church|42.4726|-70.9403|disciples||Lynn|MA
-n358281966|First Church in Wenhem|42.6051|-70.8873|||Wenham|MA
+n358281966|First Church in Wenhem|42.6051|-70.8873||1 Arbor St|Wenham|MA|01984|(978) 468-4900|http://www.firstchurchwenham.org
 n358281969|First Church of Christ Scientist|42.6129|-70.6615|||Gloucester|MA
-n358281973|First Church of Christ Scientist|42.4632|-70.9275|||Lynn|MA
-n358281980|First Congregational Church|42.6332|-70.7814|ucc||Essex|MA
-n358281982|First Congregational Church|42.6643|-70.9990|ucc||Boxford|MA
+n358281973|First Church of Christ Scientist|42.4632|-70.9275||153 Lynn Shore Dr|Lynn|MA|01902|(781) 593-5487|http://ChristianScienceinLynn.com/
+n358281980|First Congregational Church|42.6332|-70.7814|ucc|39 Main St|Essex|MA|01929|(978) 768-7855|https://www.youtube.com/@FCCoE
+n358281982|First Congregational Church|42.6643|-70.9990|ucc|4 Georgetown Rd|Boxford|MA|01921|(978) 887-5841|http://www.firstchurchboxford.org/
 n358281983|First Congregational Church|42.7237|-70.9967|ucc||Georgetown|MA
-n358281990|First Lutheran Church|42.4876|-70.9603|lutheran||Lynn|MA
-n358281992|First Parish Church|42.5751|-70.7720|||Manchester-by-the-Sea|MA
-n358281998|First Spanish Free Methodist Church|42.4917|-70.9725|methodist||Lynn|MA
-n358282003|First United Methodist Church|42.5232|-70.9239|methodist||Peabody|MA
-n358282026|Gloucester Community Church|42.6098|-70.6503|nondenom||Gloucester|MA
+n358281990|First Lutheran Church|42.4876|-70.9603|lutheran|280 Broadway|Lynn|MA|01904|(781) 598-0481|http://www.flc-lynn.org/
+n358281992|First Parish Church|42.5751|-70.7720|ucc|10 Central St|Manchester-by-the-Sea|MA|01944|(978) 526-7661|http://www.firstparishchurch.org/
+n358281998|First Spanish Free Methodist Church|42.4917|-70.9725|methodist|11 Great Woods Rd|Lynn|MA|01904|(781) 595-0066
+n358282003|First United Methodist Church|42.5232|-70.9239|methodist|24 Washington St|Peabody|MA|01960|(978) 531-0095|http://www.fumcpittsfield.org
+n358282026|Gloucester Community Church|42.6098|-70.6503|nondenom|7 Chapel St|Gloucester|MA|01930|(978) 283-5527|http://eastgloucester.org/
 n358282039|Grace Fellowship Church|42.5534|-70.9251|||Danvers|MA
-n358282040|Grace Reformed Baptist Church|42.8554|-70.9768|baptist|98 Kimball Road|Amesbury|MA|01913||https://www.grbcam.net/
-n358282068|Holy Trinity United Methodist Church|42.5615|-70.9395|methodist||Danvers|MA
-n358282084|Immanuel Congregation Church|42.5523|-70.9023|||Beverly|MA
+n358282040|Grace Reformed Baptist Church|42.8554|-70.9768|baptist|98 Kimball Road|Amesbury|MA|01913|(978) 382-4617|https://www.grbcam.net/
+n358282068|Holy Trinity United Methodist Church|42.5615|-70.9395|methodist|16 Sylvan St|Danvers|MA|01923|(978) 777-7408|http://www.holytrinitydanvers.org/
+n358282084|Immanuel Congregation Church|42.5523|-70.9023|ucc|140 Bridge St|Beverly|MA|01915|(978) 922-3174|https://www.sneucc.org/churchdetail/2094409
 n358282120|Jubilee Christian Center|42.5307|-70.9364|||Peabody|MA
-n358283126|Saint Johns Episcopal Church|42.6123|-70.6667|episcopal||Gloucester|MA
-n358283128|Clifton Lutheran Church|42.4876|-70.8823|lutheran||Salem|MA
-n358283133|Lanesville Congregational Church|42.6783|-70.6539|ucc||Pigeon Cove|MA
-n358283407|Lynn Cambodian Baptist Church|42.4626|-70.9809|baptist||Lynn|MA
+n358283126|Saint Johns Episcopal Church|42.6123|-70.6667|episcopal|48 Middle St|Gloucester|MA|01930|(978) 283-1708|https://www.stjohnsgloucester.org/
+n358283128|Clifton Lutheran Church|42.4876|-70.8823|lutheran|150 Humphrey St|Salem|MA|01945|(781) 631-4379|http://www.cliftonlutheran.org/
+n358283133|Lanesville Congregational Church|42.6783|-70.6539|ucc|1120 Washington St|Pigeon Cove|MA|01930|(978) 283-2345|https://www.lanesville.church/
+n358283407|Lynn Cambodian Baptist Church|42.4626|-70.9809|baptist|10 Keslar Ave|Lynn|MA|01905|(781) 598-4132|http://www.austinsquarechurch.com/
 n358284346|Immaculate Conception-Salesian Rectory|42.3888|-70.9985|catholic||Revere|MA
-n4119158264|First Baptist Church|42.6575|-70.6164|baptist|4 High Street|Rockport|MA|01966
+n4119158264|First Baptist Church|42.6575|-70.6164|baptist|4 High Street|Rockport|MA|01966|(978) 546-6121|http://firstbaptistrockport.org
 n4741463030|Kaiser Chapel|42.6134|-70.8473|||South Hamilton|MA
 n6428140978|Our Lady of Sorrows Chapel|42.0739|-70.9948|catholic||Brockton|MA
 n6439841591|C3 Church Boston|42.1745|-70.9522|pentecostal|14 Columbian Street|Weymouth|MA|02190|(781) 519-9885|https://c3bos.com/
 n7086338965|The Salvation Army North Shore Community Center & Church|42.5259|-70.9005|salvation|93 North Street|Salem|MA|01970
-n8443503214|Resurrection of Christ Chruch|42.1857|-70.8840|||Weymouth|MA
-n885646964|St. Stephen's Memorial Episcopal Church|42.4630|-70.9562|episcopal||Lynn|MA
-n9918153148|Iglesia Apostoles y Profetas-ef|42.4578|-70.9724|||Lynn|MA||||||es
-r2639875|Nahant Village Church|42.4207|-70.9120|nondenom|27 Cliff Street|Nahant|MA|01908
+n8443503214|Resurrection of Christ Chruch|42.1857|-70.8840|catholic|1057 Main St|Weymouth|MA|02043|(781) 749-3577|http://www.resurrectionhingham.org/
+n885646964|St. Stephen's Memorial Episcopal Church|42.4630|-70.9562|episcopal|74 S Common St|Lynn|MA|01902|(781) 599-4220|http://www.ststephenslynn.org/
+n9918153148|Iglesia Apostoles y Profetas-ef|42.4578|-70.9724||602 Summer St|Lynn|MA|01905|(617) 404-7241|https://youtube.com/@iglesiaapostolesyprofetase4580|||es
+o101609565271805|Heal Our Land Boston USA Sara Nossa Terra Boston USA|42.5243|-70.9306||4 Coolidge Rd|Peabody|MA|01960|(978) 548-0498
+o101953955837449|St. André Bessette Parish Office|42.8545|-70.9346|catholic|11 Sparhawk St|Amesbury|MA|01913|(978) 388-0330|https://www.standreb.org/
+o103013477952924|West Church|42.5459|-70.9954||27 Johnson St|Peabody|MA|01960|(978) 535-4112|http://westchurchpeabody.org/
+o103441185286557|North Shore Bible Church|42.6324|-70.7658|nondenom|65 Eastern Ave Ab4|Essex|MA|01929|(978) 768-3539|http://northshorebiblechurch.com/contact
+o103534145237376|Colonial Hills Baptist Church|42.1137|-70.8192|baptist|183 Columbia Rd|Hanover|MA|02339
+o106257722797339|Iglesia Dias Mejores|42.4630|-70.9340||10 Baltimore St|Lynn|MA|01902|(978) 853-1710|http://www.diasmejores.com|||es
+o109942390900777|Life Point Church|42.4632|-70.9338||10 Baltimore St|Lynn|MA|01902|(781) 599-6045|http://www.gracecityboston.com
+o11083811674665|Saint Theresa's Catholic Chapel|42.1354|-70.6978|catholic|91 Elm St|Marshfield|MA|02050|(781) 837-9640
+o110861019938338|Igreja Universal|42.5238|-70.9214||150 Main St|Peabody|MA|01960|(508) 962-3251|https://universalchurchusa.org/pt
+o111169855061788|First Church of Christ Scientist|42.5483|-70.8761||19 Hale St|Beverly|MA|01915|(978) 922-0262|https://www.christiansciencebeverly.com/
+o111306286257539|First Baptist Church of Exeter|42.9804|-70.9493|baptist|2 Spring St|Exeter|NH|03833|(603) 772-3098|http://www.fbcexeter.org
+o111543942356218|St. Mary's Church|42.7175|-70.8769|catholic|202 Main St|Rowley|MA|01969|(978) 352-2024|http://saintmaryparish.org
+o1122856928157|St Joachim's Catholic Church|42.6556|-70.6194|catholic|9 Broadway Ave|Rockport|MA|01966|(978) 546-6756
+o113014279731889|Main Street Congregational Church|42.8558|-70.9327|ucc|145 Main St|Amesbury|MA|01913|(978) 388-0982|https://www.main-street-church.org/
+o117112196923403|The Breach Salem Church|42.5235|-70.8939||10 Federal St #101|Salem|MA|01970||http://www.thebreachsalem.com/
+o117157329539925|House of Prayer Lutheran Church|42.1958|-70.8815|lutheran|916 Main St|Hingham|MA|02043|(781) 749-5533|http://www.houseofprayerhingham.org/
+o118591415084138|Lighthouse Seventh-day Adventist Church|42.4743|-70.9574|adventist|31 Stetson St|Lynn|MA|01904
+o121800200222600|Salvation Army|42.2493|-70.9965|salvation|6 Baxter St|Quincy|MA|02169|(617) 472-2345|https://www.salvationarmy.org
+o12189223812149|Center Grace Church|42.5588|-70.8870||100 Cummings Center Suite 219-Q|Beverly|MA|01915|(978) 969-1379|http://centergrace.church/
+o126711873064758|St John the Evangelist|42.4676|-70.9159|catholic|174 Humphrey St #3|Swampscott|MA|01907|(781) 593-2544|http://stjohnstthomas.com/
+o127401378014862|Faith Community Church-duxbury|42.0567|-70.7751|nondenom|298 High St|Duxbury|MA|02332|(508) 746-1642|https://faithcommunityma.com
+o128641036925750|Life Quest Community Church|42.0474|-70.9551|nondenom|516 N Bedford St|East Bridgewater|MA|02333||http://www.lifequestcc.com/
+o129799962317263|Disciples, UCC|42.5646|-70.9604|ucc|41 Centre St|Danvers|MA|01923|(978) 560-3463|http://disciplesucc.org
+o130104861660743|Tabernacle Baptist Church|42.5246|-70.9270|baptist|11 Summer St|Peabody|MA|01960|(978) 531-5578|http://www.tbcpeabody.com
+o130142708588562|St. Joseph's Church|42.4675|-70.9410|catholic|115 Union St|Lynn|MA|01902|(781) 599-7040|https://www.saintjosephlynn.org
+o131200509072884|The Episcopal Parish of St. John the Evangelist|42.2400|-70.8830|episcopal|172 Main St|Hingham|MA|02043|(781) 749-1535|http://www.stjohns-hingham.org/
+o132810526526822|Salem Revival Church|42.5088|-70.8959||135 Canal St|Salem|MA|01970|(978) 219-4663|https://www.zeffy.com/en-US/donation-form/35a9cfed-37fe-4dcb-a709-ae7d5c4b175c
+o133900076320374|People's Congregation of Shakers and Movers|42.2192|-70.9677||63 Washington St|Weymouth|MA|02188|(781) 709-6765|http://www.pcsam.org/
+o135270875382849|The Way|42.5682|-70.9866|pentecostal|2 Buxton Rd|Danvers|MA|01923|(978) 750-1417|http://www.thewayboston.church/
+o135637276702605|Daughters of Saint Paul|42.2149|-70.7377||21 3rd Ave|Scituate|MA|02066|(781) 545-1424|http://daughtersofstpaul.com
+o138319707611973|Washington Street Baptist Church|42.4659|-70.9493|baptist|256 Washington St|Lynn|MA|01902|(781) 595-2550|http://www.lynnwsbc.org/
+o138725219025547|Fountain of Life Church|42.5311|-70.9929||84 Newbury St|Peabody|MA|01960
+o138890278458571|St Mary-Annunciation Church|42.5667|-70.9339|catholic|24 Conant St|Danvers|MA|01923|(978) 774-0340|http://www.danverscatholic.org/
+o139244693311586|La Mision Church|42.4641|-70.9443||25 Central Sq|Lynn|MA|01901||http://lamisionchurch.org
+o139414886910048|Igreja Quadrangular de Weymouth|42.2428|-70.9563||230C Bridge St|Weymouth|MA|02191|(781) 706-3789
+o1396088613300|Good Shepherd Chapel @ Endicott College|42.5542|-70.8437||340 Witch Ln|Beverly|MA|01915
+o144036159333748|Casa de Oracion Raices|42.5173|-70.9582||139 Lynnfield St|Peabody|MA|01960|(978) 728-8466
+o144611543007244|Wisdom of the Master Builders|42.5680|-70.9203||10 Liberty St|Danvers|MA|01923||http://emergingdanielcompany.com
+o145364387831296|St Margaret's Church|42.5580|-70.8598||Hale St|Beverly|MA|01915
+o145436186863326|Community Baptist Church of Weymouth|42.1950|-70.9303|baptist|17 Mutton Ln|Weymouth|MA|02189|(781) 335-0522|http://www.cbcweymouth.org
+o145567739105023|Christian Congregation in the United States|42.8736|-70.8739||15 Main St|Salisbury|MA|01952|(978) 465-0707|http://www.ccnamerica.org/fall-river.html
+o145743096997765|Trinity Episcopal Church|42.9391|-70.8277|episcopal|200 High St|Hampton|NH|03842|(603) 926-5688|http://www.trinityhampton.org/
+o146674427491219|Emery House|42.8171|-70.9407||29 Emery Ln|West Newbury|MA|01985|(978) 462-7940|http://www.ssje.org
+o147059268541373|Glad Tidings Community Fellowship Church|42.0516|-70.9930||555 Plain St|Brockton|MA|02302
+o147072204974228|Jesus Palabra de Vida|42.5268|-70.9246||36 Walnut St|Peabody|MA|01960|(978) 839-3429|http://jesuslivingword.org/
+o147427550805138|Garden City Church|42.5523|-70.9029||140 Bridge St|Beverly|MA|01915|(978) 473-7835|https://www.gardencitychurch.net/first-time
+o147914707424366|United Methodist Church|42.9432|-70.8366|methodist|525 Lafayette Rd|Hampton|NH|03842|(603) 926-2702|http://hamptonnhumc.org/
+o148253094120651|North Shore Bridge Church|42.6955|-70.9139||26 Newburyport Tpke|Rowley|MA|01969|(978) 518-0207|https://northshorebridge.org
+o148870619929236|Second Congregational Church|42.5145|-70.9492|ucc|12 Maple St|Peabody|MA|01960|(978) 817-2946|https://sccpeabody.com/
+o149948526131728|Byfield Gospel Hall|42.7593|-70.9478||1 Central St|Byfield|MA|01922|(978) 465-8756
+o151797216255288|First Church of Christ Scientist|42.8171|-70.8880||286 High St|Newburyport|MA|01950|(978) 465-0811|http://www.tfccs.com
+o153452066907017|Promiseland Family Church|42.1364|-70.9500||1195 Bedford St|Abington|MA|02351|(781) 300-1996|http://www.mypromiseland.org
+o153876026272438|New England Shores Baptist Church|42.9410|-70.8356|baptist|69 High St|Hampton|NH|03842|(603) 892-0827|http://hamptonchurch.com/
+o154290081961790|Saint Christine Catholic Church|42.1312|-70.7406|catholic|1295 Main St|Marshfield|MA|02050|(781) 834-6003|http://www.saintchristines.org/
+o154737982009168|Ebenezerbcboston|42.1160|-70.9327|baptist|30 Central St|Abington|MA|02351|(978) 668-4153|http://www.ebenezerbcboston.org/
+o155388398382319|Life Community Church|42.2501|-70.9966|nondenom|158 Washington St|Quincy|MA|02169|(617) 249-4889|http://lifecommunitynow.org/quincy
+o155491178982263|Narrow Way Apostolic Church|42.8472|-70.9220|pentecostal|58 Macy St|Amesbury|MA|01913|(603) 777-6389|https://officialnarrowway.com
+o155876763870057|Living Hope Foursquare Church|42.1460|-70.8681|pentecostal|580 Webster St|Hanover|MA|02339|(781) 878-2777|https://livinghopesouthshore.com/
+o15671837178652|All Saints Community Church|42.2472|-70.9895|nondenom|33 Grafton St|Quincy|MA|02169|(617) 773-3455
+o156843865668235|Iglesia ni Cristo|42.1359|-70.9727||700 Randolph St|Abington|MA|02351|(781) 982-9362|https://directory.iglesianicristo.net/locales/boston-massachusetts|||es
+o157373354525304|Hope Community Church|42.8078|-70.8911|nondenom|11 Hale St|Newburyport|MA|01950|(978) 463-4673|http://www.hopenewburyport.com/
+o157476018373866|Church of Christ - MEVAM|42.5268|-70.9246|churchofchrist|36 Walnut St 3rd Floor|Peabody|MA|01960|(978) 826-5653|http://www.churchofchrist-mevam.com/
+o157692896682452|Holy Family Church|42.0262|-70.6958|catholic|601 Tremont St|Duxbury|MA|02332|(781) 934-5055|http://www.holyfamilyduxbury.org/
+o158070812875034|Crossroads Worship Center of the Assemblies of God|42.2758|-70.9514|pentecostal|109 Sea Ave|Quincy|MA|02169|(617) 770-2114|http://crossroadsworshipcenter.org
+o159758271602364|Cedar Hill Retreat Center|42.0080|-70.6801||346 Standish St|Duxbury|MA|02332|(781) 217-4540|http://www.cedarhillcenter.org/
+o16010858437892|Hanover Restoration Church|42.1475|-70.8461||1800 Washington St|Hanover|MA|02339|(508) 360-7069
+o160296643823485|Quincy Point Congregational Church Homes|42.2427|-70.9834|ucc|1000 Southern Artery Ste 1|Quincy|MA|02169|(617) 471-1000|http://www.quincypointcong.org
+o161159623723260|God City Christian Church|42.4787|-70.9546||19 Allerton St|Lynn|MA|01904
+o161209293729|Trinity Episcopal Church|42.1437|-70.7505|episcopal|229 Highland St|Marshfield|MA|02050|(781) 834-8575|http://trinitychurchmarshfield.org/
+o162344619920019|Fireside Church|42.8546|-70.8659|||Salisbury|MA||(603) 918-0054|https://www.firesidechurch.org/
+o164820972830726|First Parish Old Ship Church|42.2412|-70.8871||107 Main St|Hingham|MA|02043|(781) 749-1679|http://www.oldshipchurch.org
+o165040256175051|Holy Family Church|42.4759|-70.9287||26 Bessom St|Lynn|MA|01902|(781) 599-7200|http://hostcatholiclynn.org/
+o166169654958624|All Saints Episcopal Church|42.8120|-70.9432|episcopal|895 Main St|West Newbury|MA|01985|(978) 462-4244|https://allsaints1912.wixsite.com/asec
+o166758783163618|Lutheran Church of the Cross|42.1142|-70.8263|lutheran|77 Rockland St|Hanover|MA|02339|(781) 826-5121|http://www.crosshanover.org/
+o16930322839853|Pembroke Assembly of God|42.0649|-70.7742|pentecostal|786 Washington St|Pembroke|MA|02359|(781) 826-2247|http://www.pembrokeassemblyofgod.org
+o169325982943556|The Gathering Place North Shore|42.4743|-70.9278||233 Eastern Ave|Lynn|MA|01902||http://TheGPNS.Org/
+o169428765333956|St Therese Carmelite Chapel|42.5388|-70.9480||210 Andover St Ste E012|Peabody|MA|01960|(978) 531-8340|http://www.carmelitechapel.com
+o170070831565528|Ministerio MIES|42.4634|-70.9387||88 Broad St|Lynn|MA|01902|(781) 477-0555|http://mies.churchcenter.com/
+o170345642321643|Greater Bethlehem Temple Pentecostal Church|42.4575|-70.9694|pentecostal|21 Light St|Lynn|MA|01905|(781) 598-3400|https://gbtpcm.org/
+o170673784420176|Grace Presbyterian Church - South Shore|42.1142|-70.8263|presbyterian|77 Rockland St|Hanover|MA|02339|(781) 312-8769|http://www.gracesouthshore.org/
+o170979525309595|St. Andrew's-by-the-Sea|42.9741|-70.7665||30 Church Rd|Rye|NH|03870||http://standrews-by-the-sea.org/
+o17123546719648|Belleville Congregational Church|42.8185|-70.8897|ucc|300 High St|Newburyport|MA|01950|(978) 465-7734|http://www.bellevillechurch.org/
+o172501901289927|Word International Ministries Massachusetts|42.5249|-70.9189||26 Howley St|Peabody|MA|01960|(978) 594-5474|http://www.winma.org/
+o175324831912350|Bedford Street Church of Christ|42.0949|-70.9504|churchofchrist|21 S Bedford St|Abington|MA|02351|(617) 274-2409|https://www.bedfordstcocinabington.org/
+o176721986033140|Union Chapel|42.0926|-70.6462||327 Ocean St|Marshfield|MA|02050|(781) 834-9479
+o177161571966365|CAVA Church|42.4707|-70.9303||100 Brookline St|Lynn|MA|01902|(617) 387-1244|https://en.cavachurch.org/
+o178849393861600|Bible Baptist Church|42.0431|-70.8822|baptist|1131 Main St|Hanson|MA|02341|(339) 933-8114|http://www.kjvbiblebaptist.com
+o179742634249544|Videira Boston|42.5191|-70.9961||100 Corporate Pl #501|Peabody|MA|01960|(351) 201-6045|https://www.instagram.com/videiraboston/
+o180098853867442|Immaculate Conception|42.8088|-70.8741|catholic|42 Green St|Newburyport|MA|01950|(978) 499-9330|http://www.newburyportcatholic.org
+o180463772075020|Trinity Episcopal Church|42.2163|-70.9548|episcopal|241 Broad St|Weymouth|MA|02188|(781) 331-5570|http://www.trinitychurchrandolph.org
+o181083370026843|United Church of First Born|42.0259|-70.8426||715 Monponsett St|Hanson|MA|02341|(781) 293-2690
+o181223640005530|Lively Stones Christian Center|42.1144|-70.9977||127 N Quincy St|Abington|MA|02351|(508) 663-9004
+o182861634690972|Connection Church|42.4971|-70.9585||32 Bay State Rd|Lynn|MA|01904|(781) 413-6382|https://www.neumc.org/churchdetail/2950740
+o183456554830249|Immanuel Church of Weymouth|42.2148|-70.9651||45 Broad St|Weymouth|MA|02188|(781) 789-1970|https://www.immanuelweymouth.com/
+o183517085026341|Our Lady of Fatima Catholic Church|42.5342|-70.9194|catholic|50 Walsh Ave|Peabody|MA|01960|(978) 532-0272|http://ourladyoffatimachurch.weebly.com/
+o183677422455455|Iglesia Cristiana Renacer|42.4997|-70.9775||12 Anchor Rd|Lynn|MA|01904|(781) 599-1165|http://www.iglesiacristianarenacer.org|||es
+o183911971865376|Amesbury SDA Church|42.8536|-70.9328|adventist|171 Main St|Amesbury|MA|01913|(978) 388-3352|http://www.adventist.org
+o185702767291714|St. Ann's Church|42.6160|-70.6630|catholic|74 Pleasant St|Gloucester|MA|01930|(978) 281-4820
+o186677359690529|Iglesia Cristiana Torrente|42.4656|-70.9551||56 Franklin St|Lynn|MA|01902|(781) 593-9931|http://www.cedron.org|||es
+o187574136741950|Union Mission Chapel|42.1840|-70.7781||315 Old Oaken Bucket Rd|Scituate|MA|02066|(781) 659-7667
+o188912847885550|First Church Of Wicca|42.0431|-70.7533||539 Summer St|Duxbury|MA|02332|(781) 585-3131
+o190525951814623|Community Christian Center|42.3769|-70.9864||45 Pauline St|Winthrop|MA|02152|(617) 846-1894|http://www.reunionboston.com
+o191781177307799|House of Promise Church|42.5135|-70.8916||211 Lafayette St|Salem|MA|01970|(978) 206-1670|https://www.zeffy.com/en-US/fundraising/24f66731-0db4-4949-825e-c2bb30bdc105
+o19301294491382|CDR Church / House Of Refuge|42.5507|-70.8955||81 Bridge St|Beverly|MA|01915|(617) 717-4639
+o195799727813033|Newburyport Assembly of God|42.8078|-70.8927|pentecostal|13 Hale St|Newburyport|MA|01950|(978) 462-9833|http://www.NewburyportAssembly.org/
+o197552000539503|Amesbury Friends Meeting House|42.8548|-70.9387|quaker|120 Friend St|Amesbury|MA|01913|(978) 518-0993|http://en.wikipedia.org/wiki/index.html
+o197718617918967|St. James Episcopal Church|42.8556|-70.9316|episcopal|120 Main St|Amesbury|MA|01913|(978) 388-0030|http://www.stjamesamesbury.org/
+o198165770588183|Saint James Church Hall - Mary, Queen of the Apostles Parish|42.5206|-70.9054|catholic|150 Federal St|Salem|MA|01970|(978) 745-9060|http://www.MQOA.org/
+o199323704322405|Nepali Community Church Boston|42.4656|-70.9771|nondenom|561 Main st.|Melrose|MA|02176|(801) 688-1448
+o200768374175667|Faith Community Church|42.9408|-70.8343|nondenom|112 High St|Hampton|NH|03842|(603) 758-6495|http://www.faithcommunitychurch.info
+o201062204608641|Sanctuary Church|42.0975|-70.7264|methodist|185 Plain St|Marshfield|MA|02050|(781) 837-2746|http://www.sanctuarymarshfield.org
+o202254824338261|Linebrook Parish Church|42.6817|-70.9286||391 Linebrook Rd|Ipswich|MA|01938|(978) 356-3104|http://www.linebrook.org
+o202946060157623|Saint Anns Church|42.2917|-70.8774|catholic|208 Samoset Ave|Hull|MA|02045|(781) 925-0680
+o203120341153237|Christian Assembly Church Lynn|42.4597|-70.9661||465 Summer St|Lynn|MA|01905
+o204006270280716|St Johns Episcopal|42.3750|-70.9812|episcopal|225 Bowdoin St|Winthrop|MA|02152|(617) 846-2363|http://stjohnsepiscopalwinthropma.org/
+o204206685421286|Sacred Heart|42.5797|-70.7709|catholic|62 School St|Manchester by the Sea|MA|01944|(978) 526-1263|http://www.mecatholic.org/
+o204449418877301|Assembleia de Deus Belem|42.2171|-70.9650|pentecostal|159 Washington St|Weymouth|MA|02188|(774) 606-5257|http://adbelem.org/
+o205975428228195|First Church of the Nazarene|42.4742|-70.9279|nazarene|233 Eastern Ave|Lynn|MA|01902|(781) 593-5742|https://m.youtube.com/@lynnchurchofthenazarene8402/videos
+o206172921254448|First Congregational Church of Hampton|42.9373|-70.8335|ucc|127 Winnacunnet Rd|Hampton|NH|03842|(603) 926-2837|http://www.fcchampton.org/
+o208678075908442|Garden City Church|42.5774|-70.8475||135 Standley St|Beverly|MA|01915|(978) 921-1613|http://www.gardencitychurch.net
+o209430367744064|Our Savior Lutheran Church|42.6654|-70.9293|lutheran|478 Boston St|Topsfield|MA|01983|(978) 887-5701|http://www.oslcma.com/
+o209989456221880|Laikos International Church - Boston|42.5467|-70.9802||8 Bourbon St|Peabody|MA|01960|(508) 365-7546|https://www.daghewardmills.org/
+o210740986114923|Una Iglesia Para Las Naciones|42.4628|-70.9465||65 Munroe St|Lynn|MA|01901|(781) 346-9931||||es
+o211151760259776|Union Cong Church|42.3706|-70.9694||22 Tewksbury St|Winthrop|MA|02152|(617) 846-4005
+o211431642363229|Union Congregational Church|42.5771|-70.7141|ucc|3 Norman Ave|Gloucester|MA|01930|(978) 525-3346|https://www.uccmagnolia.org/
+o212084344279400|Christian Congregation In The United States|42.4538|-70.9605||12 Day St|Lynn|MA|01905|(781) 592-4646|http://ccnamerica.weebly.com/boston-lynn.html
+o212130190472245|North River Community Church|42.1110|-70.7684|nondenom|334 Old Oak St|Pembroke|MA|02359|(781) 826-0722
+o21427485302301|Adnt Church|42.1140|-70.8285||33 Rockland St|Hanover|MA|02339|(508) 209-8373
+o215868352649425|First Parish Church of Norwell|42.1602|-70.7934||24 River St|Norwell|MA|02061|(781) 659-7122|http://www.firstparishnorwell.org/
+o216364485226528|Church of the Nazarene Missional|42.2869|-70.8755|nazarene|7 Hadassah Wy|Hull|MA|02045|(617) 786-9496|http://www.nednaz.org/
+o217317645210481|St Peter's Episcopal Church|42.5486|-70.8752|episcopal|4 Ocean St|Beverly|MA|01915|(978) 922-3438|http://oratoryblog.com/
+o219711931749304|Elmwood New Church|42.0144|-70.9626||24 West St|East Bridgewater|MA|02333|(508) 378-2981|http://elmwoodnewchurch.com/
+o219719810108219|Iglesia de Dios Puertas de Paz|42.5079|-70.8915||292 Lafayette St|Salem|MA|01970|(978) 942-1020||||es
+o220765518603165|Greater Boston Chinese Seventh-day Adventist Church|42.2510|-70.9831|adventist|762 Southern Artery|Quincy|MA|02169|(617) 615-6750|http://www.gbcsda.org/|||zh
+o2216761774581|Church On The Pond|42.0333|-70.0887||17 Pond Road|North Truro|MA|02652
+o224466298505118|St. Pius V Church|42.4797|-70.9487||215 Maple St|Lynn|MA|01904|(781) 595-7487|http://www.hostcatholiclynn.org/
+o224711292587260|Casa De Oracao Cristo Vive USA|42.5243|-70.9218||11 Caller St|Peabody|MA|01960|(978) 398-1186||||es
+o224826208046253|Immanuel Baptist Church Study|42.6809|-70.8388|baptist|45 Central St|Ipswich|MA|01938|(978) 356-2010|http://ibc-ipswich.org/
+o225423743512129|Congregacion Candelero de Dios|42.4915|-70.9723||216 Lynnfield St|Lynn|MA|01904|(781) 595-0066|https://www.youtube.com/@congregacioncandelerodedio8124|||es
+o226558774167094|Elim|42.4686|-70.9587||527 Western Ave|Lynn|MA|01904|(617) 290-6943
+o227079672095610|Iglesia MiciÓN EvangÉLica Poder Pentecostes|42.4686|-70.9587|pentecostal|527 Western Ave|Lynn|MA|01904|(781) 535-2097||||es
+o227816294884694|St Paul's Church of the Nazarene|42.0321|-70.7371|nazarene|Rear of 136|Duxbury|MA|02332|(781) 585-3419|http://www.stpaulsduxbury.org/
+o228266459981505|Christian Union Church|42.0318|-70.0817||27 Shore Rd|North Truro|MA|02652|(508) 487-6554|http://www.christianunionchurchtruro.org
+o228810042971327|St. John The Evangelist Church|42.5678|-70.8918|catholic|111 New Balch St|Beverly|MA|01915|(978) 922-5542|http://attleborocatholics.org
+o229489521532540|Salem Seventh-day Adventist Church|42.5141|-70.8960|adventist|65 Canal St|Salem|MA|01970|(978) 744-7585|https://www.adventistdirectory.org
+o231138660392361|First United Methodist Church|42.6150|-70.8658|methodist|391 Bay Rd|South Hamilton|MA|01982|(978) 468-1256|http://www.hamiltonumc.org/
+o231176812237620|First Church of Christ|42.5062|-70.9836|churchofchrist|678 Lynnfield St|Lynn|MA|01904|(781) 599-3170|http://www.firstchurchofchristinlynn.com/
+o231434476214770|Saint Mary Church|42.4636|-70.9520|catholic|8 S Common St|Lynn|MA|01902|(781) 598-4907|http://www.stmaryslynn.org
+o231522061527337|Haitian Baptist Church of Lynn|42.4737|-70.9299|baptist|84 Essex St|Lynn|MA|01902|(781) 598-3480|http://www.hbclynn.org/
+o232350490271380|Church of Spiritual Growth|42.5583|-70.8859||100 L Cummings Center|Beverly|MA|01915||http://churchofspiritualgrowthnsac.org/
+o232866972628117|Methodist Church|42.0839|-70.9198|methodist|503 South Ave|Whitman|MA|02382|(781) 447-3378|http://www.umcwhitman.org/
+o234201741928801|Our Lady of Hope Parish|42.6838|-70.8513|catholic|1 Pineswamp Rd|Ipswich|MA|01938|(978) 356-3944|http://ipswichcatholics.org/
+o235331626865846|Discovery Church|42.1917|-70.9397||222 Libbey Industrial Pkwy|Weymouth|MA|02189|(781) 331-3090|http://www.dcboston.com
+o235573608664101|New Hope Chapel|42.0959|-70.7178||52 Main St|Marshfield|MA|02050|(781) 659-2575|http://www.newhopenorwell.org/
+o237284865558750|Iglesia Pentecostal Arca De Refugio|42.4588|-70.9610|pentecostal|53 Neptune St|Lynn|MA|01905|(781) 913-1454||||es
+o238237387964239|Harbor City Church|42.3759|-70.9873||151 Pauline St|Winthrop|MA|02152
+o238322395270839|Christ Lutheran Church of Scituate|42.1894|-70.7620|lutheran|460 Chief Justice Cushing Hwy|Scituate|MA|02066|(781) 545-5271|http://www.clc-scituate.org
+o23920080891212|St John Lutheran Church|42.5282|-70.9383|lutheran|32 Ellsworth Rd|Peabody|MA|01960|(978) 531-1731|http://stjohnpeabody.org/
+o241312612809134|Second Parish in Hingham|42.2105|-70.8840||685 Main St|Hingham|MA|02043|(781) 749-1671|http://www.secondparish.org/
+o241529604033886|St. John The Baptist Church|42.5258|-70.9306|baptist|19 Chestnut St|Peabody|MA|01960|(978) 531-0002|https://www.creighton.edu/ministry/stjohns
+o241937562822630|Trinity Congregational Church|42.6131|-70.6646|ucc|70 Middle St|Gloucester|MA|01930|(978) 283-1442|http://trinitycongregational.org/
+o243419051219249|Christian Renewal Church|42.5695|-70.8909||556 Cabot St|Beverly|MA|01915|(978) 921-4141|http://www.beverlychurch.org/
+o243453135225681|Our Lady of the Angels Parish|42.1157|-70.8386|catholic|392 Hanover St|Hanover|MA|02339|(781) 826-4303|https://ourladyoftheangels.com/
+o243731378037528|Ministerios Cosecha|42.1921|-70.9374||270 Libbey Industrial Pkwy|Weymouth|MA|02189|(781) 335-4696|https://www.harvestne.org/
+o243900508076420|Revival Church for the Nations|42.5463|-70.9848||216 Newbury St|Peabody|MA|01960|(978) 278-5328|http://rcnpeabody.com
+o24482701388569|Mount Olive Church of God-Christ|42.4652|-70.9515|pentecostal|20 Johnson St|Lynn|MA|01902|(781) 599-2277
+o245947970202957|Pigeon Cove Chapel|42.6748|-70.6234||155 Granite St|Rockport|MA|01966|(978) 546-2523|http://www.pigeoncovechapel.org/
+o246617321915333|Still Waters Church|42.4410|-70.9668||197 Lynnway|Revere|MA|02151|(781) 593-5715|http://www.stillwatersfellowship.org
+o246868201447208|Colonial Hills Baptist Church|42.1100|-70.7754|baptist|28 Riverside Dr suite 210|Pembroke|MA|02357|(781) 812-1693
+o246963633246868|Cape-Verdean Seventh Day Adventist Church|42.0542|-70.9903|adventist|677 East St|Brockton|MA|02302|(508) 587-5159|http://www.cornerstoneconnections.net/
+o247745133599521|Igreja Grace River|42.0474|-70.9554||516 N Bedford St 2nd Floor|East Bridgewater|MA|02333|(508) 562-8282|https://www.youtube.com/@graceriverfc
+o24914956458131|Brockton Covenant Church|42.0820|-70.9880||758 Crescent St|Brockton|MA|02302||https://www.brocktoncovenantchurch.com
+o249187147479636|Iglesia tabernaculo De VIDA|42.4632|-70.9488||96 Market St|Lynn|MA|01901|||||es
+o24943671882959|All Saints' Anglican Church|42.8564|-70.9344|episcopal|69 Friend St|Amesbury|MA|01913|(978) 388-0009|http://www.allsaintsamesbury.org/
+o250412806669935|By Faith Fellowship Church|42.7250|-70.9919||1 W Main St|Georgetown|MA|01833
+o250605930471019|Iglesia Centro de Milagros y Liberación Rayos de Luz|42.4630|-70.9460||95 Munroe St|Lynn|MA|01901|(781) 913-7211||||es
+o251124850918438|Centro Cristiano Adonai|42.5176|-70.9576||139 Lynnfield St Unit 205|Peabody|MA|01960|(978) 401-1056|http://www.adonaima.com/
+o251475605497165|First Baptist Church|42.6215|-70.6740|baptist|38 Gloucester Ave|Gloucester|MA|01930|(978) 283-4808|http://www.abc-usa.org/
+o251530573451360|First Parish Church|42.0352|-70.6922||842 Tremont St|Duxbury|MA|02332|(781) 934-6532|http://www.uudux.org/
+o252098679283752|FPC Northshore|42.6604|-70.8425||179 County Rd|Ipswich|MA|01938|(978) 356-7690|http://www.fpcnorthshoreipswich.com/
+o252109855737571|2nd Congregational Church|42.5774|-70.8956|ucc|18 Conant St|Beverly|MA|01915
+o252396271867209|Iglesia Camino a la Salvacion|42.4631|-70.9490||94 Market St|Lynn|MA|01901|(857) 247-4033|http://www.placestogoinbostonma.com/places/6127037-Iglesia-Camino-a-la-Salvaci-n|||es
+o252561972373797|El-Shadday Church|42.0982|-70.9583||237 Ashland St|Abington|MA|02351|(860) 796-9936|http://elshaddaychurch.com
+o252757799323022|Beverly Seventh-day Adventist Church|42.5571|-70.8801|adventist|499 Rantoul St|Beverly|MA|01915|(978) 927-4066|https://beverlyma.adventistchurch.org/
+o253662004571363|Crosspointe North Shore|42.4564|-70.9919||85 Chestnut St|Saugus|MA|01906|(781) 686-4600
+o253751859002811|Next Level Church|42.8417|-70.8993||6 Merrill St|Salisbury|MA|01952|(603) 841-5781|https://nextlevelchurch.net
+o254181060287218|The River Bible Church|42.5475|-70.8797|nondenom|6 Broadway|Beverly|MA|01915|(617) 819-4760
+o254379247912197|Igreja Missão Reviver - Revive Mission Church - Free Methodist Church - 12 Church Street, Rockland, MA 02370 - USA|42.1303|-70.9152|methodist|12 Church St|Rockland|MA|02370|(857) 888-2708
+o254499360132460|Star of the Sea Church - St. André Bessette Parish|42.8403|-70.8573|catholic|18 Beach Rd|Salisbury|MA|01952|(978) 388-0330|http://livingwatercatholic.org/d15
+o256233052020641|Saint Ann by the Sea Catholic Church|42.0988|-70.6545|catholic|591 Ocean St|Marshfield|MA|02050|(781) 834-4953|http://www.olamarshfield.org/
+o257211541308548|Rock Church Amesbury|42.8549|-70.9323||146 Main St|Amesbury|MA|01913|(978) 834-5172|http://achurch4all.org
+o257533514743766|New Hope Chapel|42.1619|-70.7933||673 Main St|Norwell|MA|02061|(781) 659-2575|http://www.newhopenorwell.org/
+o258512035216912|Anglican Diocese In New England|42.8572|-70.9347|episcopal|6 Allens Ct|Amesbury|MA|01913|(978) 388-0650
+o258648705353584|Iglesia Evangelica Getsemani Lynn Ma|42.4665|-70.9418||176 Union St|Lynn|MA|01901|(781) 244-2161||||es
+o259931761867099|Harbor United Methodist Church|42.1919|-70.7308|methodist|55 First Parish Rd|Scituate|MA|02066|(781) 545-0818|http://harborumc.org/
+o260930812063771|Rezarec Church|42.0820|-70.9852||826 Crescent St|Brockton|MA|02302|(508) 942-0661|https://subsplash.com/u/-MHKNMD/give
+o261747941856240|Living Faith United Methodist Church|42.6809|-70.8357|methodist|31 N Main St|Ipswich|MA|01938|(978) 356-5533|http://www.gbgm-umc.org/ipswich/
+o26186626152439|Grace City Church|42.4744|-70.9574||10 Baltimore St|Lynn|MA|01902|(781) 599-6045|http://www.ecic.tv/
+o263071785113823|First Baptist Church|42.2408|-70.8883|baptist|85 Main St|Hingham|MA|02043|(781) 749-2516|http://www.firstbaptistchurchhingham.com/
+o26318742593719|New Jerusalem Tabernacle Pray|42.0521|-70.9547||125 Highland St|East Bridgewater|MA|02333|(508) 456-4296|http://www.newjerusalemtabernacle.org
+o263435805526630|Netcast Church|42.5529|-70.9402||100 Independence Way|Danvers|MA|01923|(978) 304-0256|http://www.netcastchurch.org/
+o263885916579217|Maple Street Congregational Church|42.5676|-70.9379|ucc|90 Maple St|Danvers|MA|01923|(978) 774-4510|http://www.maplestreetchurch.org/
+o263907232303854|Sainte Anne Salem, MA|42.5040|-70.9012||290 Jefferson Ave|Salem|MA|01970|(978) 744-1930|http://www.stannesalem.org/
+o264321055626597|Rock Church North Shore|42.8472|-70.9220||58 Macy St|Amesbury|MA|01913|(603) 887-4922|https://www.rock-church.org
+o265636487802871|The Connection Church|42.1370|-70.9015||440 Webster St|Rockland|MA|02370|(617) 291-6957|http://www.theconnection.church/
+o265906142253547|New Life Community Church|42.7194|-70.9775|nondenom|186 E Main St|Georgetown|MA|01833|(978) 352-6771|https://www.iamnewlife.com/welcome.htm
+o266143586813186|RCCG Liberation Center for All Nations|42.4671|-70.9411||140 Union St|Lynn|MA|01901|(781) 581-3789
+o266197539236208|St. Albert The Great Parish|42.1975|-70.9298|catholic|1140 Washington St|Weymouth|MA|02189|(781) 337-2171|http://www.atgweymouth.org/
+o266356674962621|Calvary Chapel Baptist Church|42.6324|-70.6786|baptist|384 Washington St|Gloucester|MA|01930|(978) 283-8856|http://www.calvarygloucester.org/
+o26640237613804|St Paul's Parish|42.2427|-70.8899|catholic|147 North St|Hingham|MA|02043|(781) 749-0587|http://www.stpaulhingham.net/
+o266743252662836|Emmanuel Community Church|42.6232|-70.8060|nondenom|180 Western Ave #2|Essex|MA|01929|(978) 768-6180|http://www.emmanuelcommunitychurch.org/
+o266826531780405|Deliverance Revival Tabernacle|42.0567|-70.7751|pentecostal|298 High St|Duxbury|MA|02332|(781) 585-0310|http://www.eiosborne.org/
+o267185369685759|Faith Family Church|42.5579|-70.8869||100 Cummings Center Ste 406E|Beverly|MA|01915|(781) 942-2692|http://www.scottrossministries.com/
+o268332711327731|Emmanuel Church|42.5680|-70.7653||24 Masconomo St|Manchester|MA|01944|(978) 526-0085|http://www.emmanuelmanchester.org/
+o269855824737867|The Church of St. Simon by the Sea - TPEC, Marblehead, MA|42.5014|-70.8546||228 Washington St|Marblehead|MA|01945
+o269907955136134|Great Rock Church|42.5636|-70.9821||256 Andover St|Danvers|MA|01923|(978) 774-1174|http://greatrockchurch.org
+o270196907469042|Antioch Community Church Beverly|42.5517|-70.8901|nondenom|40 Woodland Ave|Beverly|MA|01915|(978) 206-1477|https://linktr.ee/antiochbeverly
+o271450098868272|St. Ann Church|42.7965|-70.9960|catholic|300 Main St|West Newbury|MA|01985|(978) 346-8604|http://www.hriccatholic.org
+o272045781745322|First Congregational Church|42.7162|-70.8778|ucc|Rear of Building|Rowley|MA|01969|(978) 948-3993|http://Www.FirstChurchRowley.Org/
+o272645829567411|Lakeshore Park United Methodist Church|42.4970|-70.9585|methodist|32 Bay State Rd|Lynn|MA|01904|(781) 581-1933|http://clicks.superpages.com/ct/clickThrough
+o273272302956608|Life Community Church|42.1842|-70.9977|nondenom|232 Peach St|Braintree|MA|02184|(617) 249-4889|http://lifecommunitynow.org/braintree
+o274084670448920|Merrimacport United Methodist Church|42.8247|-70.9878|methodist|39 High St|Merrimac|MA|01860|(978) 346-8818|http://www.merrimacportumc.org/
+o274301373849010|St. John The Confessor Orthodox Church|42.6956|-70.8661|orthodox|244 High St|Ipswich|MA|01938|(978) 380-8629|http://stjconfessor.org/
+o275145931581435|Faith Lutheran Church|42.9792|-70.9482|lutheran|4 Elm St|Exeter|NH|03833|(603) 772-8803|http://www.discoveryourfaith.org
+o275799990172750|B.A.G Church Assembly Of God|42.2494|-70.9886|pentecostal|350 Washington St|Quincy|MA|02169|(407) 668-8771
+o276840831584590|Congregational Church of Topsfield|42.6423|-70.9496|ucc|9 E Common St|Topsfield|MA|01983|(978) 887-2101|http://topsfieldchurch.org/
+o277185879793743|Visitation Church|42.4637|-70.9392||97 Broad St|Lynn|MA|01902|(781) 913-0092
+o277265438085764|Grace Church|42.0820|-70.9908||758 Crescent St|Brockton|MA|02302|(774) 222-0468
+o279190378239274|East Coast International Church|42.4629|-70.9466||61 Munroe St|Lynn|MA|01901|(781) 592-3242|http://www.ecic.tv/
+o28984280478906|St Patrick's Rectory|42.4589|-70.9670|catholic|12 Orchard St|Lynn|MA|01905|(781) 599-7750
+o30107028455398|Saint Thecla Church|42.1001|-70.8010||145 Washington St|Pembroke|MA|02359|(781) 826-9786|http://www.sttheclapembroke.org
+o32272175737344|St Anthony's Parish/Rectory|42.2373|-70.7993||129 S Main St|Cohasset|MA|02025|(781) 383-0630|http://www.saintanthonycohasset.org
+o3239578586510|Hull Lighthouse Church|42.2976|-70.8850||81 Central Ave|Hull|MA|02045||http://www.HullChurch.org/
+o32667010301250|Zion Baptist Church|42.4741|-70.9403|baptist|4 Adams St Ext|Lynn|MA|01902|(781) 595-0840|http://zionbaptistlynnma.org/
+o34218928089482|The First Congregational Church|42.0791|-70.9361|ucc|519 Washington St|Whitman|MA|02382|(781) 447-5557|https://www.uccwhitman.org/
+o34984195449499|North Point Evangelical Presbyterian Church|42.5647|-70.9604|presbyterian|41 Centre St|Danvers|MA|01923|(978) 595-1133|http://www.northpointepc.org/
+o35884478897012|Tabernaculo Biblico Seguidores|42.4969|-70.9587||32 Bay State Rd|Lynn|MA|01904|(781) 629-1514|http://www.seguidoresma.com/
+o36723622548074|New Life South Coast|42.0830|-70.9915||684 Crescent St|Brockton|MA|02302|(774) 206-1422|https://newlifesouthcoast.com/
+o3685107145539|Remix Church|42.5181|-70.8901||64 Ward St|Salem|MA|01970|(978) 745-1812|http://remixsalem.org
+o36998724853476|St. Thomas More Church|42.2247|-70.9970|||Braintree|MA|02184|(781) 843-1980|http://shstm.org
+o37949952384194|People's United Methodist Church|42.8052|-70.8602|methodist|64 Purchase St|Newburyport|MA|01950|(978) 465-5145|https://peoplesnewburyport.com/church/
+o39541908566550|First Religious Society|42.8106|-70.8715|churchofchrist|26 Pleasant St|Newburyport|MA|01950|(978) 465-0602|https://linktr.ee/FRSUU
+o40757296060506|Salvation Army Drop Box|42.8112|-70.8671|salvation|40 Water St|Newburyport|MA|01950|(800) 728-7825|http://www.salvationarmyusa.org
+o42447883711702|Center Church|42.5228|-70.9241||24 Washington St|Peabody|MA|01960|(978) 717-5751|https://linktr.ee/centerchurchne
+o42778140379232|First Baptist Church|42.9379|-70.8364|baptist|36 Winnacunnet Rd|Hampton|NH|03842|(603) 926-3200|http://hamptonbaptist.com
+o43229430976507|St. Ann's Church|42.5079|-70.9500||140 Lynn St|Peabody|MA|01960|(978) 535-1985|https://www.saintannpeabody.org/
+o4484060673435|Holy Ghost Parish|42.0788|-70.9379|catholic|518 Washington St|Whitman|MA|02382|(781) 447-4421|http://www.holyghostwhitman.org
+o45117480401557|Saint Helen Church|42.1616|-70.8601||383 Washington St|Norwell|MA|02061|(781) 659-2993|http://www.sthelenchurchnorwell.org
+o4664285549145|New Life Temple of Holiness|42.0512|-70.9924|pentecostal|555 Plain St|Brockton|MA|02302|(508) 583-7277
+o47465432802855|Missionary Church Of The Living Word|42.1438|-70.9207||801 Union St|Rockland|MA|02370|(857) 236-5690
+o48097255376476|Ibvn Danvers|42.5649|-70.9358|baptist|10 Elm St|Danvers|MA|01923|(351) 201-5714
+o49764114861210|St Joseph Sisters|42.4267|-70.9160||85 Maolis Rd|Nahant|MA|01908|(781) 598-6332
+o5041838261489|Bethany Congregational Church|42.4790|-70.9336|ucc|410 Eastern Ave|Lynn|MA|01902|(781) 598-0365|https://www.bethanycongregationalchurch.org/
+o51324786597032|Trinity North Shore|42.6061|-70.8415|episcopal||South Hamilton|MA|||https://www.trinitynorthshore.org/
+o53401529689015|South Congregational Church|42.5433|-70.9484|ucc|60 Prospect St|Peabody|MA|01960|(978) 531-1964|http://www.southchurch.net/
+o55100495351484|Freedom Church|42.6190|-70.6637||18 Sargent St Unit b|Gloucester|MA|01930|(978) 395-3119|http://freedomch.com/
+o57092693209572|Holy Trinity Parish|42.2616|-70.9915||227 Sea St|Quincy|MA|02169|(617) 479-9200|http://www.holytrinityquincy.com/
+o57403972080698|St Andrew's Episcopal Church|42.4948|-70.8850|episcopal|135 Lafayette St|Marblehead|MA|01945|(781) 631-4951|http://www.standrewsmhd.org/
+o57741577209523|Christ's Church|42.2453|-70.9997||Christ's Church|Quincy|MA|02169|(617) 773-0310|http://www.christchurchquincy.org/
+o57854071410310|East Parish UMC|42.8427|-70.8604|methodist|8 Lafayette Rd|Salisbury|MA|01952|(978) 465-8940|http://www.eastparishumc.org/
+o59090244910055|St Mary And St George Coptic Orthodox Church Inc|42.1089|-70.7268|orthodox|255 Furnace St|Marshfield|MA|02050||http://directory.nihov.org/church/339
+o59187882966481|Iglesia Evangelica Ministerios Getsemani|42.4075|-70.9972||89 Walnut Ave|Revere|MA|02151|(617) 320-6298|https://ieministeriosgetsemani.weebly.com|||es
+o59380899792367|A. J. Gordon Memorial Chapel|42.5904|-70.8222||255 Grapevine Rd|Wenham|MA|01984|(978) 867-4000|http://www.gordon.edu/chapel
+o61769285775938|Victory Chapel|42.5295|-70.9271||49 Central St #1b|Peabody|MA|01960
+o61770987528684|Iglesia Evangelica Cngrgcnl|42.4647|-70.9349||10 Chestnut St|Lynn|MA|01902|(781) 477-9730|https://iglesia-evangelica-congregacional.hub.biz|||es
+o6199179574941|New Beginnings Baptist Church|42.0128|-70.9998|baptist|194 S Main St|West Bridgewater|MA|02379|(617) 827-2718
+o6231199648878|Assembly God Brazilian Church|42.1045|-70.9482|pentecostal|416 Washington St|Abington|MA|02351|(781) 681-9715|http://assemblygodbrazilianchurch.placeweb.site
+o62318220343827|East Gate Christian Fellowship|42.5278|-70.9027||127 North St|Salem|MA|01970|(978) 741-2728|http://www.theeastgate.org/
+o63435099954473|For Life Gospel Ministry|42.4676|-70.9400||96 Union St|Lynn|MA|01902|(781) 584-8819
+o65852552754863|Church At East Main Street|42.6107|-70.6507||153 E Main St|Gloucester|MA|01930|(978) 283-4816|http://thechurch.org
+o66116683344657|Saint Thomas Aquinas Church|42.4266|-70.9214|catholic|248 Nahant Rd|Nahant|MA|01908|(781) 581-0023|http://www.stthomasaquinasschool.org
+o67113712279220|True Gospel Baptist Church|42.5162|-70.9061|baptist|430 Essex St Ste 4|Salem|MA|01970|(781) 584-4320
+o67807708742999|North Street Community Church of the Nazarene|42.2419|-70.8970|nazarene|235 North St|Hingham|MA|02043|(781) 749-7614|http://www.northst.org/
+o69008958955138|Ignited Church|42.5121|-70.9003||63 Jefferson Ave|Salem|MA|01970|(978) 594-0985|http://www.ignitedchurch.us
+o69318524571368|St Paul Lutheran Church|42.6782|-70.6553|lutheran|1123 Washington St|Gloucester|MA|01930|(978) 283-6550|https://www.stpaulcapeann.org/
+o69400824432738|St. Bridget Catholic Church|42.1161|-70.9370|catholic|455 Plymouth St|Abington|MA|02351|(781) 878-0900|http://www.rc.net/boston/saintbridget
+o70116624871555|Catholic Weymouth Youth Ministry|42.2179|-70.9270|catholic|Immaculate Conception|Weymouth|MA|02189|(603) 686-0360|https://catholicweymouth.org/your-youth-minister
+o71226439061667|The Ark Church MA|42.2278|-70.8765||17 Union St|Hingham|MA|02043|(781) 875-1410|https://docs.google.com/document/d/1d9cxqK4DFo-eMG4iOJeZAlmjPAohcaKuo0-tld5d3Uo/edit
+o72365718420256|Brook of Hope|42.8950|-70.8764||49 New Zealand Rd|Seabrook|NH|03874|(603) 760-2474|https://www.brookofhopeag.org/event-details-registration/crowned-womens-conference-2026
+o72429403198378|Iglesia Biblica Maranatha|42.4643|-70.9459||256 Washington St|Lynn|MA|01902|(781) 710-1447||||es
+o72908437738955|Gloucester United Methodist Church|42.6348|-70.6756|methodist|436 Washington St|Gloucester|MA|01930|(978) 281-1040|https://gloucester-ma.opendi.us
+o73243222027577|Ministerios Vision Cristiana|42.4643|-70.9439||333 Union St|Lynn|MA|01901|(781) 780-3725|http://www.radiotvvision.net/
+o7626262554399|Church Street Chapel|42.0799|-70.9366||29 Church St|Whitman|MA|02382
+o76394724058839|Iglesia de Dios de la Profecia|42.4572|-70.9675||25 Elmwood Ave|Lynn|MA|01905|(781) 355-7644|http://www.iglesiadediosdelynn.org/|||es
+o77971352380627|Union Chapel|42.9614|-70.7735||7 Willow Ave|North Hampton|NH|03862
+o78119101679714|First Spiritualist Church of Salem|42.5176|-70.9041||34 Warren St|Salem|MA|01970|(978) 745-2098|https://www.1stspiritsalem.org/
+o78752707902879|Pilgrim Cumberland Presbyterian Church|42.5523|-70.8790|presbyterian|300 Cabot St|Beverly|MA|01915|(978) 712-0877
+o79048484583158|Living Faith UMC Beverly and Ipswich|42.5520|-70.8784|methodist|2 Dane St|Beverly|MA|01915|(978) 927-1066|http://www.Living-faithumc.org/
+o79217941455115|Living Word Church|42.1593|-70.9089||170 Weymouth St|Rockland|MA|02370|(781) 616-3162|http://living-word.net
+o7935402697360|Igreja Missionaria Betel|42.1438|-70.9208||801 Union St|Rockland|MA|02370|(781) 422-9802
+o80682854531096|ComuCristo|42.5299|-70.9206||67 Tremont St|Peabody|MA|01960|(978) 532-9572|https://comucristo.com/
+o82733298419947|Above The Hills Church|42.4564|-70.9918||85 Chestnut St|Saugus|MA|01906||http://abovethehills.org/
+o85216418345492|Holy Apostles Parish|42.0117|-70.8439|catholic|575 Monponsett St|Halifax|MA|02338|(781) 293-7971|http://www.holyapostlescatholic.org/
+o85813900777702|Still Waters Church|42.9025|-70.8668||920 Lafayette Rd Unit 204A|Seabrook|NH|03874|(781) 953-5922|http://www.stillwatersfellowship.org
+o86679869898292|Lovely Church|42.5178|-70.9734||10 1st Ave|Peabody|MA|01960|(617) 242-1900|http://www.pibboston.com/
+o87056596756396|St. John the Baptist Catholic Church|42.6325|-70.7802|baptist|52 Main St|Essex|MA|01929|(978) 526-1263|http://www.mecatholic.org/
+o87104225195302|Holy Cross Cathedral|42.3598|-70.9716||993 Shirley St|Winthrop|MA|02152|(617) 846-1210|http://www.holycrossboston.com
+o88410707340387|Iglesia de Cristo Palabra de Vida Ebenezer|42.6285|-70.6411||11 Pond Rd|Gloucester|MA|01930|(781) 632-4662|https://www.paypal.com/donate/|||es
+o8882523608399|Iglesia Pentecostal Monte Sinai|42.5114|-70.9471|pentecostal|100 Lynn St|Peabody|MA|01960|(617) 755-6023|http://www.radiouncionpentecostes.com/|||es
+o89387298158803|United Church of Christ|42.1596|-70.8087|ucc|460 Main St|Norwell|MA|02061|(781) 659-2887|http://uccburlington.org
+o92531679478836|iglesia evangelica hispana A/D|42.5248|-70.9190||26 Howley St|Peabody|MA|01960|(787) 673-3286|https://youtube.com/channel/UC3qZTnaFTtyrRzllJGK7tGg|||es
+o93271905363011|Restauração church|42.5187|-70.9961||100 Corporate Pl 5 floor room 504|Peabody|MA|01960|(617) 833-2003|https://www.instagram.com/restauracao_church_
+o93482392841607|St Paul's Catholic Church|42.6133|-70.8782|catholic|50 Union St|South Hamilton|MA|01982|(978) 468-3617|http://www.churchofsaintpaul.net
+o9375608566855|Glad Tidings Church|42.2501|-70.9967||158 Washington St|Quincy|MA|02169|(617) 773-9797|http://www.gtcquincy.org
+o93905530550749|Iglesia de Dios|42.4686|-70.9368||134 Chestnut St|Lynn|MA|01902|(781) 581-3179|https://casadelpadrereportes.com/|||es
+o94005764137240|Highrock North Shore Offices|42.5203|-70.8884||57 Wharf St Ste 3a|Salem|MA|01970|(781) 502-8553|https://highrocknorthshore.org
+o94422846453756|Calvary Chapel Seacoast|42.9884|-70.9678|nondenom|104 Epping Rd Ste 7|Exeter|NH|03833|(603) 778-7896
+o95874532366401|Portiuncula Chapel|42.1168|-70.8210||Cardinal Cushing Centers|Hanover|MA|02339|(781) 826-6371
+o97253162335520|Iglesia Evangelica Luz Y Vida|42.4625|-70.9596||150 S Common St|Lynn|MA|01902|(781) 586-9799|http://www.iglesialuzyvida.org/|||es
+o97330062198701|Saint Joachim Church|42.6554|-70.6221|catholic|56 Broadway|Rockport|MA|01966
+o98349280977101|Iglesia Cristo Centro|42.4842|-70.9586||374 Broadway|Lynn|MA|01904|||||es
+o99629853107324|Old Sloop|42.6578|-70.6187||12 School St|Rockport|MA|01966|(978) 546-6638|https://www.oldsloop.org
+r2639875|Nahant Village Church|42.4207|-70.9120|nondenom|27 Cliff Street|Nahant|MA|01908|(781) 581-1202|https://www.nahantvillagechurch.org/
 r2842977|Discalced Carmelite Nuns|42.5416|-70.9136|catholic|15 Mount Carmel Road|Peabody|MA
-r2845628|First Baptist Church|42.0430|-70.8501|baptist|214 Main Street|Hanson|MA
-r2847136|First Church in Ipswich|42.6815|-70.8358||1 Meetinghouse Green|Ipswich|MA||(978) 356-2211|https://firstchurchipswich.org/
-r2863275|Methodist Church|42.0488|-70.1937|methodist|20 Shank Painter Road|Provincetown|MA
-r2866770|Trinity Church|42.6332|-70.9673||124 River Road|Topsfield|MA
-r951957|Old South Union Congregational Church|42.1754|-70.9514|ucc|25 Columbian Street|South Weymouth|MA
+r2845628|First Baptist Church|42.0430|-70.8501|baptist|214 Main Street|Hanson|MA|02341|(781) 293-3502|http://www.firstbaptisthanson.org/
+r2847136|First Church in Ipswich|42.6815|-70.8358||1 Meetinghouse Green|Ipswich|MA|01938|(978) 356-2211|https://firstchurchipswich.org/
+r2863275|Methodist Church|42.0488|-70.1937|methodist|20 Shank Painter Road|Provincetown|MA|02657|(508) 487-4925|http://www.provincetownumc.org/
+r2866770|Trinity Church|42.6332|-70.9673|episcopal|124 River Road|Topsfield|MA|01983|(978) 887-5570|http://www.trinitytopsfield.org/
+r951957|Old South Union Congregational Church|42.1754|-70.9514|ucc|25 Columbian Street|South Weymouth|MA|02190|(781) 335-2545|http://www.oldsouthunion.org/
 r9523824|Christ Episcopal Church|42.9745|-70.9523|episcopal|43 Pine Street|Exeter|NH|03833|(603) 772-3332|https://christchurchexeter.org/|Su 08:00, 10:00
 w105215860|Immaculate Conception Church|42.2173|-70.9286|catholic||East Weymouth|MA
-w1106658685|Saint Patrick Church|42.9160|-70.8109|catholic||Hampton|NH
-w1155351158|United Church of Christ|42.9784|-70.8455|ucc||North Hampton|NH
-w1226632396|First Baptist Church of Hampton Falls|42.9172|-70.8647|baptist|3 Lincoln Avenue|Hampton Falls|NH||(603) 926-3724|https://www.hffbc.org
-w130608322|Weymouth Congregational Church|42.2162|-70.9251|ucc|1320 Commercial Street|Weymouth|MA
+w1106658685|Saint Patrick Church|42.9160|-70.8109|catholic|5 Williams St|Hampton|NH|03842|(603) 926-2205|http://www.stpatsnh.org/
+w1155351158|United Church of Christ|42.9784|-70.8455|ucc|295 Atlantic Ave|North Hampton|NH|03862|(603) 964-8687|http://uccnorthhampton.org/
+w1226632396|First Baptist Church of Hampton Falls|42.9172|-70.8647|baptist|3 Lincoln Avenue|Hampton Falls|NH|03844|(603) 926-3724|https://www.hffbc.org
+w130608322|Weymouth Congregational Church|42.2162|-70.9251|ucc|1320 Commercial Street|Weymouth|MA|02189|(781) 335-6919|http://www.eweyucc.org/
 w1408290352|Shrine of St. Nicholas the Wonderworker|42.5014|-70.8568|orthodox|120-124 Pleasant Street|Marblehead|MA|01945||https://www.stnicholasfriends.org/
 w1422273943|Saint Theresa Church|42.9771|-70.7723|catholic|820 Central Road|Rye Beach|NH|03871|(603) 964-6440|https://www.sainttheresachurchrye.org/
-w1425949434|Saint Elizabeth Church|42.8830|-70.8185|catholic||Seabrook|NH
-w1582411376|Seabrook Church of Christ|42.9017|-70.8705|churchofchrist||Hampton Falls|NH
-w170523643|Saint Peter the Apostle Church|42.0510|-70.1912||11 Prince Street|Provincetown|MA
-w196033662|Joy in Christ Lutheran Church|42.0941|-70.9500|lutheran|21 South Bedford Street|Abington|MA
+w1425949434|Saint Elizabeth Church|42.8830|-70.8185|catholic|1 Chelmsford St|Seabrook|NH|03874|(603) 474-3839|http://stelizabethchurch.net
+w1582411376|Seabrook Church of Christ|42.9017|-70.8705|churchofchrist|867 Lafayette Rd|Hampton Falls|NH|03874|(603) 474-2660|http://www.seabrookcoc.com/
+w170523643|Saint Peter the Apostle Church|42.0510|-70.1912|catholic|11 Prince Street|Provincetown|MA|02657|(508) 487-0095|https://www.stpeters-ptown.org/contact
+w196033662|Joy in Christ Lutheran Church|42.0941|-70.9500|lutheran|21 South Bedford Street|Abington|MA|02351|(781) 878-3394|http://www.jicchurch.org
 w196040061|United Church of Christ|42.1041|-70.9492|ucc|10 Bedford Street|Abington|MA|||https://uccabington.org/
 w196040463|Igreja Assembleia de Deus Aguas Vivas|42.1047|-70.9484||416 Washington Street|Abington|MA
 w196044372|Ministerio Tabernáculo Santo Church|42.1294|-70.9478||55 Wales Street|Abington|MA|02351|(781) 414-1682|https://tabernaculosanto.com/||w
-w196044415|First Baptist Church|42.1275|-70.9434|baptist||Rockland|MA
-w196421247|Ellingwood Chapel|42.4271|-70.9270||195 Nahant Road|Nahant|MA
-w196724125|St. Paul's Episcopal Church|42.8101|-70.8762|episcopal|166 High Street|Newburyport|MA
-w196724163|Central Congregational Church|42.8113|-70.8742|ucc|14 Titcomb Street|Newburyport|MA||||Su 09:00 "summer only", Su 10:30
+w196044415|First Baptist Church|42.1275|-70.9434|baptist|219 Adams St|Rockland|MA|02351|(781) 878-2447|http://www.abingtonfbc.com/
+w196421247|Ellingwood Chapel|42.4271|-70.9270||195 Nahant Road|Nahant|MA|01908|(781) 581-2727|http://www.nahant.org/services/ellingwoood.shtml
+w196724125|St. Paul's Episcopal Church|42.8101|-70.8762|episcopal|166 High Street|Newburyport|MA|01950|(978) 465-5351|http://stpaulsnewburyport.org/
+w196724163|Central Congregational Church|42.8113|-70.8742|ucc|14 Titcomb Street|Newburyport|MA|01950|(978) 465-0533|http://centralnewburyport.org/|Su 09:00 "summer only", Su 10:30
 w196724701|First Presbyterian Church|42.8083|-70.8659|presbyterian|29 Federal Street|Newburyport|MA|01950|(978) 465-9666|https://www.oldsouthnbpt.org/
-w196725044|Annunciation Greek Orthodox Church|42.8089|-70.8725|orthodox|5;7 Harris Street|Newburyport|MA||(978) 465-5757|https://annunciation.ma.goarch.org/
-w201054646|Swampscott Church of Spiritualism|42.4698|-70.9194|other|59 Burrill Street|Swampscott|MA|01907
-w201286278|First Congregational Church of Swampscott|42.4703|-70.9176|ucc|40 Monument Avenue|Swampscott|MA|01907||||w
-w201663745|Church of the Holy Name|42.4711|-70.9173|episcopal|60 Monument Avenue|Swampscott|MA|01907
-w211811660|Union Congregatinal Church|42.8417|-70.9241|ucc|350 Main Street|Amesbury|MA
-w211812455|Market Street Baptist Church|42.8587|-70.9294|baptist|37 Market Street|Amesbury|MA|01913
-w212033033|St. John's Episcopal Church|42.5614|-70.8151|episcopal|705 Hale Street|Beverly|MA
-w212033484|St. Margaret|42.5613|-70.8191||672 Hale Street|Beverly|MA
-w212048266|Saint Mary Star of the Sea|42.5497|-70.8776|catholic|253 Cabot Street|Beverly|MA|01915||https://www.beverlycatholic.com/
+w196725044|Annunciation Greek Orthodox Church|42.8089|-70.8725|orthodox|5;7 Harris Street|Newburyport|MA|01950|(978) 465-5757|https://annunciation.ma.goarch.org/
+w201054646|Swampscott Church of Spiritualism|42.4698|-70.9194|other|59 Burrill Street|Swampscott|MA|01907|(781) 595-6972|http://theswampscottchurchofspiritualism.org/
+w201286278|First Congregational Church of Swampscott|42.4703|-70.9176|ucc|40 Monument Avenue|Swampscott|MA|01907|(781) 592-6081|http://www.thefirstchurch.org/||w
+w201663745|Church of the Holy Name|42.4711|-70.9173|episcopal|60 Monument Avenue|Swampscott|MA|01907|(781) 595-1674|http://www.ChurchOfTheHolyName.com/
+w211811660|Union Congregatinal Church|42.8417|-70.9241|ucc|350 Main Street|Amesbury|MA|01913|(978) 388-0631|http://www.amesburyunion.org/
+w211812455|Market Street Baptist Church|42.8587|-70.9294|baptist|37 Market Street|Amesbury|MA|01913|(207) 632-5084|https://www.thewaychurchusa.org/
+w212033033|St. John's Episcopal Church|42.5614|-70.8151|episcopal|705 Hale Street|Beverly|MA|01915|(978) 927-0229|http://www.sjcb.org/
+w212033484|St. Margaret|42.5613|-70.8191|catholic|672 Hale Street|Beverly|MA|01915|(978) 922-0069|http://www.beverlycatholic.com
+w212048266|Saint Mary Star of the Sea|42.5497|-70.8776|catholic|253 Cabot Street|Beverly|MA|01915|(978) 927-3259|https://www.beverlycatholic.com/
 w212048448|Anchor Bay Church|42.5519|-70.8777|other|10 Dane Street|Beverly|MA|01915|(978) 922-4325|https://www.anchorbaychurch.org|Su 10:00
 w212048838|First Baptist Church|42.5485|-70.8782|baptist|221 Cabot Street|Beverly|MA|01915|(978) 922-3295|https://www.fbcbeverly.org/
 w212186428|Heritage United Methodist Church|42.1922|-70.9896|methodist|236 Grove Street|Braintree|MA
 w212186844|Saint Clare Catholic Church|42.1845|-70.9944|catholic|1228;1244 Liberty Street|Holbrook|MA
-w212572172|Saint Anthony Parish Church|42.2367|-70.7979|catholic|6 Summer Street|Cohasset|MA
-w212572590|Saint Stephens Parish Church|42.2413|-70.8022|episcopal|16 Highland Avenue|Cohasset|MA
+w212572172|Saint Anthony Parish Church|42.2367|-70.7979|catholic|6 Summer Street|Cohasset|MA|02025|(781) 383-1357|http://www.saintanthonycohasset.org
+w212572590|Saint Stephens Parish Church|42.2413|-70.8022|episcopal|16 Highland Avenue|Cohasset|MA|02025|(781) 383-1083|http://www.ststephenscohasset.org/
 w212572602|Second Congregational Church of Cohasset|42.2433|-70.8024|ucc|43 Highland Avenue|Cohasset|MA|02025|(781) 383-0345|https://2ndcc.org/
 w212572745|First Parish Cohasset|42.2431|-70.8034||23 North Main Street|Cohasset|MA|02025|(781) 383-1100|https://www.firstparishcohasset.org/
-w212577238|Beechwood Congregational Church|42.2074|-70.8188|ucc|51 Church Street|Cohasset|MA
+w212577238|Beechwood Congregational Church|42.2074|-70.8188|ucc|51 Church Street|Cohasset|MA|02025|(781) 383-0808|http://www.beechwoodcc.org
 w212579801|Nativity-Assumption of the Virgin Mary Greek Orthodox Church|42.2599|-70.8437|orthodox|811 Jerusalem Road|Cohasset|MA|02025|(781) 383-6380|https://www.navm.org/
-w212697604|Abundant Faith Family Church|42.0335|-70.9603||23 North Central Street|East Bridgewater|MA
-w212697754|East Bridgewater United Methodist Church|42.0332|-70.9617|methodist|56 North Central Street|East Bridgewater|MA
-w212850955|Christ the Redeemer Anglican Church|42.5590|-70.9097|episcopal|188 Elliott Street|Danvers|MA|01915
-w212871406|First Church of Danvers|42.5646|-70.9604||41 Centre Street|Danvers|MA
-w212871926|St. Richard's Church|42.5701|-70.9614|catholic|90 Forest Street|Danvers|MA|01923
-w213312961|Byfield Parish Church|42.7389|-70.9332||132 Jackman Street|Georgetown|MA||(978) 352-2022|https://www.byfieldparish.org/
-w213318940|First Congregational Church of Georgetown|42.7235|-70.9937|ucc|7 Andover Street|Georgetown|MA
-w213331322|Annisquam Village Church|42.6616|-70.6715||834 Washington Street|Gloucester|MA
-w213332125|Assembly of God Church|42.6201|-70.6736|pentecostal|211 Washington Street|Gloucester|MA|||https://www.gloucesterassembly.org/
+w212697604|Abundant Faith Family Church|42.0335|-70.9603||23 North Central Street|East Bridgewater|MA|02333|(508) 378-7270|https://www.abundantfaithfamilychurch.com/contact.html
+w212697754|East Bridgewater United Methodist Church|42.0332|-70.9617|methodist|56 North Central Street|East Bridgewater|MA|02333|(508) 378-2814|http://www.ebumc.com
+w212850955|Christ the Redeemer Anglican Church|42.5590|-70.9097|episcopal|188 Elliott Street|Danvers|MA|01915|(978) 774-3163|http://www.ctr-anglican.org
+w212871406|First Church of Danvers|42.5646|-70.9604|ucc|41 Centre Street|Danvers|MA|01923|(978) 774-0116
+w212871926|St. Richard's Church|42.5701|-70.9614|catholic|90 Forest Street|Danvers|MA|01923|(978) 774-7575|http://danverscatholic.org/
+w213312961|Byfield Parish Church|42.7389|-70.9332||132 Jackman Street|Georgetown|MA|01833|(978) 352-2022|https://www.byfieldparish.org/
+w213318940|First Congregational Church of Georgetown|42.7235|-70.9937|ucc|7 Andover Street|Georgetown|MA|01833|(978) 352-8443|https://www.youtube.com/@FCCgeorgetownma
+w213331322|Annisquam Village Church|42.6616|-70.6715||834 Washington Street|Gloucester|MA|01930|(978) 281-0376
+w213332125|Assembly of God Church|42.6201|-70.6736|pentecostal|211 Washington Street|Gloucester|MA|01930|(978) 283-1736|https://www.gloucesterassembly.org/
 w213404197|St. Mary of the Sacred Heart|42.1156|-70.8386||392 Hanover Street|Hanover|MA
-w213404821|First Congregational Church|42.1168|-70.8444|ucc|547 Hanover Street|Hanover|MA
-w213415106|St. Joseph the Worker Church|42.0643|-70.8601||1 Maquan Street|Hanson|MA
-w213463774|Hingham Congregational Church|42.2289|-70.8812|ucc|378 Main Street|Hingham Center|MA|||https://hccucc.com/
+w213404821|First Congregational Church|42.1168|-70.8444|ucc|547 Hanover Street|Hanover|MA|02339|(781) 826-4762|http://www.fcchanover.org/
+w213415106|St. Joseph the Worker Church|42.0643|-70.8601|catholic|1 Maquan Street|Hanson|MA|02341|(781) 293-3581
+w213463774|Hingham Congregational Church|42.2289|-70.8812|ucc|378 Main Street|Hingham Center|MA|02043|(781) 749-1276|https://hccucc.com/
 w213465938|Old South Meetinghouse|42.2106|-70.8843||687 Main Street|Hingham|MA
-w213466143|South Shore Baptist Church|42.2176|-70.8846|baptist|578 Main Street|Hingham Center|MA
-w213590169|Hamilton First Congregational Church|42.6227|-70.8546|ucc|630 Bay Road|Hamilton|MA
-w213664076|Ascension Memorial Church|42.6803|-70.8354|episcopal|31 County Street|Ipswich|MA||(978) 356-2560|https://www.amcipswich.org/
-w213664892|Assumption of the Virgin Mary Greek Orthodox Church|42.6777|-70.8419|orthodox|8 Lafayette Road|Ipswich|MA||(978) 356-9730|https://www.greekorthodoxchurchipswich.org/
-w213665122|The Orthodox Church of Saint John the Russian|42.6791|-70.8436|orthodox|16 Mount Pleasant Avenue|Ipswich|MA|||https://stjohntherussian.com/
-w213769692|First Congregational Church|42.0920|-70.7099|ucc|1994 Ocean Street|Marshfield|MA
+w213466143|South Shore Baptist Church|42.2176|-70.8846|baptist|578 Main Street|Hingham Center|MA|02043|(781) 749-2592|http://southshorebaptist.com/
+w213590169|Hamilton First Congregational Church|42.6227|-70.8546|ucc|630 Bay Road|Hamilton|MA|01982|(978) 468-1940|http://fcchamilton.org/
+w213664076|Ascension Memorial Church|42.6803|-70.8354|episcopal|31 County Street|Ipswich|MA|01938|(978) 356-2560|https://www.amcipswich.org/
+w213664892|Assumption of the Virgin Mary Greek Orthodox Church|42.6777|-70.8419|orthodox|8 Lafayette Road|Ipswich|MA|01938|(978) 356-9730|https://www.greekorthodoxchurchipswich.org/
+w213665122|The Orthodox Church of Saint John the Russian|42.6791|-70.8436|orthodox|16 Mount Pleasant Avenue|Ipswich|MA|01938|(978) 808-6024|https://stjohntherussian.com/
+w213769692|First Congregational Church|42.0920|-70.7099|ucc|1994 Ocean Street|Marshfield|MA|02050|(781) 834-7664|https://www.fccmarshfield.org/
 w213946368|Saint Helen's Church|42.1616|-70.8615|catholic|367 Washington Street|Norwell|MA|20783
-w213962732|Saint Mary's Catholic Church|42.1917|-70.7264|catholic|1 First Parish Road|Scituate|MA
-w213968228|St. Mary & St. George Coptic Orthodox Church|42.2194|-70.7537|orthodox|27 Hood Road|Scituate Center|MA
-w213969194|First Trinitarian Congregational Church|42.2007|-70.7600|ucc|381 Country Way|Scituate Center|MA||(781) 545-5300|http://www.ftccscituate.org/
+w213962732|Saint Mary's Catholic Church|42.1917|-70.7264|catholic|1 First Parish Road|Scituate|MA|02066|(781) 545-3335|http://stmaryscituate.org/
+w213968228|St. Mary & St. George Coptic Orthodox Church|42.2194|-70.7537|orthodox|27 Hood Road|Scituate Center|MA|02066|(508) 439-9097
+w213969194|First Trinitarian Congregational Church|42.2007|-70.7600|ucc|381 Country Way|Scituate Center|MA|02066|(781) 545-5300|http://www.ftccscituate.org/
 w213970542|Saint Luke's Episcopal Church|42.1962|-70.7676|episcopal|465 First Parish Road|Scituate|MA|02066|(781) 545-9482|https://www.saintlukesscituate.com/
-w213971681|First Baptist Church|42.2160|-70.7769|baptist|660 Country Way|North Scituate|MA
+w213971681|First Baptist Church|42.2160|-70.7769|baptist|660 Country Way|North Scituate|MA|02066|(781) 545-0058|http://www.firstbaptistscituate.com/
 w214078813|Chapel Records|42.1744|-70.9500||12 Pleasant Street|Weymouth|MA|02190|(781) 331-8848
-w214399588|Crowell Chapel|42.5822|-70.7696||4 Rosedale Avenue|Manchester-by-the-Sea|MA
-w214416465|Old North Church|42.5071|-70.8481||35 Washington Street|Marblehead|MA
-w214416887|Grace Community Church|42.5048|-70.8507|nondenom|9;11 Pleasant Street|Marblehead|MA
-w214416926|St. Michael's Episcopal Church|42.5046|-70.8509|episcopal|26 Pleasant Street|Marblehead|MA|01945
-w214419481|Star of the Sea Catholic Church|42.4973|-70.8585|catholic|85 Atlantic Avenue|Marblehead|MA
-w214717183|First Parish Church of Newbury|42.7994|-70.8628||20 High Road|Newbury|MA
-w214980175|Saint Vasilios Church|42.5268|-70.9210|orthodox|5;7 Paleologos Street|Peabody|MA||(978) 531-0777|https://www.stvasilios.org/
-w215751281|The Church of Saint Mary of the Harbor|42.0577|-70.1760|episcopal|517 Commercial Street|Provincetown|MA
-w215867275|First Congregational Church|42.1303|-70.9151|ucc|12 Church Street|Rockland|MA
-w215867535|Holy Family Church|42.1336|-70.9161|catholic||Rockland|MA|||https://www.holyfamilyrockland.org/
-w215873656|First United Church of Christ Congregational|42.6578|-70.6188|ucc|12 School Street|Rockport|MA
+w214399588|Crowell Chapel|42.5822|-70.7696||4 Rosedale Avenue|Manchester-by-the-Sea|MA|01944|(978) 526-2019|http://www.manchester.ma.us/pages/manchesterma_recreation/Crowell
+w214416465|Old North Church|42.5071|-70.8481||35 Washington Street|Marblehead|MA|01945|(781) 631-1244|http://onchurch.org/
+w214416887|Grace Community Church|42.5048|-70.8507|nondenom|9;11 Pleasant Street|Marblehead|MA|01945|(781) 631-9343|http://www.gracemarblehead.org
+w214416926|St. Michael's Episcopal Church|42.5046|-70.8509|episcopal|26 Pleasant Street|Marblehead|MA|01945|(781) 631-0657|http://stmichaels1714.org/
+w214419481|Star of the Sea Catholic Church|42.4973|-70.8585|catholic|85 Atlantic Avenue|Marblehead|MA|01945|(781) 631-0086|http://www.staroftheseamarblehead.org
+w214717183|First Parish Church of Newbury|42.7994|-70.8628||20 High Road|Newbury|MA|01951|(978) 465-5597|http://firstparishofnewbury.org
+w214980175|Saint Vasilios Church|42.5268|-70.9210|orthodox|5;7 Paleologos Street|Peabody|MA|01960|(978) 531-0777|https://www.stvasilios.org/
+w215751281|The Church of Saint Mary of the Harbor|42.0577|-70.1760|episcopal|517 Commercial Street|Provincetown|MA|02657|(508) 487-2622|http://www.stmaryoftheharbor.org/
+w215867275|First Congregational Church|42.1303|-70.9151|ucc|12 Church Street|Rockland|MA|02370|(857) 888-2708
+w215867535|Holy Family Church|42.1336|-70.9161|catholic|403 Union St|Rockland|MA|02370|(781) 878-0160|https://www.holyfamilyrockland.org/
+w215873656|First United Church of Christ Congregational|42.6578|-70.6188|ucc|12 School Street|Rockport|MA|01966|(978) 546-6638|https://oldsloop.org/
 w215873817|First Universalist Church|42.6578|-70.6200||4 Cleaves Street|Rockport|MA
-w215878659|First Baptist Church of Rowley|42.7152|-70.8794|baptist|147 Main Street|Rowley|MA||(978) 948-2583|http://www.firstbaptistrowley.com/
+w215878659|First Baptist Church of Rowley|42.7152|-70.8794|baptist|147 Main Street|Rowley|MA|01969|(978) 948-2583|http://www.firstbaptistrowley.com/
 w215898379|Saint Nicholas Orthodox Church|42.5258|-70.8846|orthodox|64 Forrester Street|Salem|MA|01970|(978) 744-5869|https://www.orthodoxsalem.com/|Su 10:00
-w215899989|Immaculate Conception Church|42.5214|-70.8895|catholic|15 Hawthorne Boulevard|Salem|MA||(978) 745-9060
-w215901015|First Baptist Church of Salem|42.5078|-70.8916|baptist|292;296 Lafayette Street|Salem|MA
-w215901466|Saint John Paul II Shrine of Divine Mercy|42.5234|-70.8928|||Salem|MA
-w215901609|St. Peter's Episcopal Church|42.5230|-70.8929|episcopal|24 Saint Peter Street|Salem|MA|01970
-w215902833|Tabernacle Congregational Church|42.5228|-70.8964|ucc|50 Washington Street|Salem|MA
-w215903668|Wesley United Methodist Church|42.5222|-70.8983|methodist|8;18 North Street|Salem|MA
+w215899989|Immaculate Conception Church|42.5214|-70.8895|catholic|15 Hawthorne Boulevard|Salem|MA|01970|(978) 745-9060|http://www.MQOA.org/
+w215901015|First Baptist Church of Salem|42.5078|-70.8916|baptist|292;296 Lafayette Street|Salem|MA|01970|(978) 744-3780|http://www.firstbaptistchurchsalem.com/
+w215901466|Saint John Paul II Shrine of Divine Mercy|42.5234|-70.8928|catholic|28 St Peter St|Salem|MA|01970|(978) 744-1278|https://jpiidivinemercyshrine.org/
+w215901609|St. Peter's Episcopal Church|42.5230|-70.8929|episcopal|24 Saint Peter Street|Salem|MA|01970|(978) 745-2291|https://www.stpeters-sanpedro.org/making-of-a-witch
+w215902833|Tabernacle Congregational Church|42.5228|-70.8964|ucc|50 Washington Street|Salem|MA|01970|(978) 744-3164|http://www.tabernaclechurch.org
+w215903668|Wesley United Methodist Church|42.5222|-70.8983|methodist|8;18 North Street|Salem|MA|01970|(978) 744-3113|http://salemwesley.org/
 w215904289|First Church in Salem|42.5217|-70.8993|other|316 Essex Street|Salem|MA|01970|(978) 744-1551|https://www.firstchurchinsalem.org/
-w215906131|Grace Episcopal Church|42.5194|-70.9032|episcopal|385 Essex Street|Salem|MA|01970||https://www.gracechurchsalem.org/
-w215916075|New England Christian Church|42.8735|-70.8705||249 Lafayette Road|Seabrook|NH
-w216367388|St. Rose of Lima Parish|42.6373|-70.9496||12;16 Park Street|Topsfield|MA
-w217094248|Congregational Church|42.7971|-70.9957|ucc|308 Main Street|West Newbury|MA|01985
+w215906131|Grace Episcopal Church|42.5194|-70.9032|episcopal|385 Essex Street|Salem|MA|01970|(978) 744-2796|https://www.gracechurchsalem.org/
+w215916075|New England Christian Church|42.8735|-70.8705||249 Lafayette Road|Seabrook|NH|01952|(603) 682-8994|http://newenglandchristianchurch.org
+w216367388|St. Rose of Lima Parish|42.6373|-70.9496|catholic|12;16 Park Street|Topsfield|MA|01983|(978) 887-5505|https://agnesandrose.org
+w217094248|Congregational Church|42.7971|-70.9957|ucc|308 Main Street|West Newbury|MA|01985|(978) 363-2673|https://www.westnewbury.org/
 w217094296|Church of the Holy Redeemer|42.7966|-70.9959||300 Main Street|West Newbury|MA|01985
-w291867099|Phillips Church|42.9792|-70.9515|||Exeter|NH
-w29578125|Most Blessed Sacrament Church|42.2661|-70.9583||1031 Sea Street|Quincy|MA
-w29602247|Crossroads Worship Center|42.2164|-70.9549||241 Broad Street|Weymouth|MA
-w29666655|Houghs Neck Congregation Church|42.2670|-70.9569||310 Manet Avenue|Quincy|MA
-w29712259|Sacred Heart Church|42.4644|-70.9741|catholic|579 Boston Street|Lynn|MA|01905||https://www.lynncatholic.org|Mo 08:15; We 19:00; Fr 08:15; Sa 16:00; Su 07:00,10:00,16:30
+w291867099|Phillips Church|42.9792|-70.9515||61 Front St|Exeter|NH|03833|(603) 772-4311
+w29578125|Most Blessed Sacrament Church|42.2661|-70.9583|catholic|1031 Sea Street|Quincy|MA|02169|(617) 479-9200|http://holytrinityquincy.com
+w29602247|Crossroads Worship Center|42.2164|-70.9549||241 Broad Street|Weymouth|MA|02188|(781) 340-0593|http://www.crossroadsworshipcenter.org/
+w29666655|Houghs Neck Congregation Church|42.2670|-70.9569|ucc|310 Manet Avenue|Quincy|MA|02169|(617) 479-8778|http://www.hncong.org/
+w29712259|Sacred Heart Church|42.4644|-70.9741|catholic|579 Boston Street|Lynn|MA|01905|(781) 593-8047|https://www.lynncatholic.org|Mo 08:15; We 19:00; Fr 08:15; Sa 16:00; Su 07:00,10:00,16:30
 w29712343|Saint George Greek Orthodox Church|42.4630|-70.9554|orthodox|54,56 South Common Street|Lynn|MA|01902|(781) 593-6162|https://www.stgeorgelynn.org/|Su 08:30-09:30,09:30-10:30
-w29839924|Sacred Heart Parish Church|42.2193|-70.9672|catholic||Weymouth|MA
-w29840726|St Josephs Church|42.2475|-70.9790|||Quincy|MA
+w29839924|Sacred Heart Parish Church|42.2193|-70.9672|catholic|55 Commercial St|Weymouth|MA|02188|(781) 337-6333|http://www.sacredheartweymouth.org
+w29840726|St Josephs Church|42.2475|-70.9790|catholic|550 Washington St|Quincy|MA|02169|(617) 472-6321|http://www.stjosephsquincy.com
 w29892160|First Church of Winthrop, United Methodist|42.3766|-70.9838|methodist|217 Winthrop Street|Winthrop|MA|02152|(617) 846-0708|http://www.firstchurchwinthrop.org/
 w29895479|Iglesia Evangelica Fuente De Vida|42.4558|-70.9746||25 Camden Street|Lynn|MA|01905|||||es
 w29960194|Iglesia Evangelica Apostoles Y Profetas Fortaleza De Zion|42.4633|-70.9765||628 Boston Street|Lynn|MA||||||es
 w29971127|Our Lady of Good Council Church|42.2615|-70.9911|catholic|231 Sea Street|Quincy|MA
-w368493191|Our Lady of the Miraculous Medal Parish|42.9358|-70.8377|catholic|289 Lafayette Road|Hampton|NH|03842||https://www.olmmparish.org/
-w369765788|Riverside Church|42.9684|-70.9128|nondenom|47A Hampton Falls Road|Exeter|NH|03833||https://riversidenh.org/|Su 10:00
-w47004805|Saint Jerome Parish Hall|42.2447|-70.9404|||Weymouth|MA
+w368493191|Our Lady of the Miraculous Medal Parish|42.9358|-70.8377|catholic|289 Lafayette Road|Hampton|NH|03842|(603) 926-2206|https://www.olmmparish.org/
+w369765788|Riverside Church|42.9684|-70.9128|nondenom|47A Hampton Falls Road|Exeter|NH|03833|(603) 988-7339|https://riversidenh.org/|Su 10:00
+w47004805|Saint Jerome Parish Hall|42.2447|-70.9404||632 Bridge St|Weymouth|MA|02191|(781) 340-7165
 w47039852|Pilgrim Congregational Church|42.2428|-70.9454|ucc|24 Athens Street|Weymouth|MA
-w47040351|First Church in Weymouth|42.2296|-70.9448||17 Church Street|Weymouth|MA
+w47040351|First Church in Weymouth|42.2296|-70.9448||17 Church Street|Weymouth|MA|02189|(781) 335-1686|http://FCWeymouth.com/
 w52049535|Harvest Ministries of New England|42.1924|-70.9374||270 Libbey Industrial Parkway|Weymouth|MA
-w55411558|Our Lady of Good Voyages Church|42.6171|-70.6571|catholic|142 Prospect Street|Gloucester|MA
-w563369459|North Shore Community Baptist Church|42.5663|-70.8131|baptist|9 Hart Street|Beverly|MA|01915||https://nscbc.org/|Su 09:15,11:00 open "school schedule", Su 10:00 open "summer schedule"
-w576050047|Union Congregational Church|42.2204|-70.9702|ucc||Weymouth|MA
-w609062524|Trinity United Church|42.8767|-70.8710|||Seabrook|NH
+w55411558|Our Lady of Good Voyages Church|42.6171|-70.6571|catholic|142 Prospect Street|Gloucester|MA|01930|(978) 283-1490|http://parishesonline.com/seasthreebridges
+w563369459|North Shore Community Baptist Church|42.5663|-70.8131|baptist|9 Hart Street|Beverly|MA|01915|(978) 927-2014|https://nscbc.org/|Su 09:15,11:00 open "school schedule", Su 10:00 open "summer schedule"
+w576050047|Union Congregational Church|42.2204|-70.9702|ucc|74 Commercial St|Weymouth|MA|02184|(781) 843-1333|http://www.unionchurchbraintree.church/
+w609062524|Trinity United Church|42.8767|-70.8710||103 Lafayette Rd|Seabrook|NH|03874|(603) 474-7900|http://trinityuchurch.net/
 w61238185|LGBT Ministries|42.1710|-70.9565|other|23 Pond Street|Weymouth|MA|02190
 w61594308|Philadelphia Assembly of God|42.1685|-70.9549|pentecostal|1050 Main Street|Weymouth|MA|02190|(781) 803-6044|https://www.facebook.com/pages/Philadelphia-Assembly-Of-God/1680867585527497
-w61921282|Igreja Evangélica Vale Da Bênção|42.1681|-70.9562||46 Derby Street|South Weymouth|MA
+w61921282|Igreja Evangélica Vale Da Bênção|42.1681|-70.9562||46 Derby Street|South Weymouth|MA|02190|(781) 929-3802|http://Adbelem.org/
 w684990530|The Congregational Church in Exeter|42.9807|-70.9475|ucc|21 Front Street|Exeter|NH|03833|(603) 772-4216|https://www.exeterucc.org/|Jun-Sep Su 09:00; Su 10:00
 w686373694|St Michael|42.9776|-70.9558|catholic|9 Lincoln Street|Exeter|NH|03833|(603) 772-2494|https://www.stmichaelparish.org|Mo-Fr 08:00; Sa 16:00; Su 07:00, 09:00, 11:00|w
-w704699959|Regeneration Church|42.9792|-70.9484|nondenom|4 Elm Street|Exeter|NH|03833||https://www.regenchurchnh.com/|Su 10:00
+w704699959|Regeneration Church|42.9792|-70.9484|nondenom|4 Elm Street|Exeter|NH|03833|(603) 772-8803|https://www.regenchurchnh.com/|Su 10:00
 w707062508|The Father's Family Church|42.9658|-70.9645||94 Linden Street|Exeter|NH|03833|(603) 772-0731|https://tffc-exeter.org|We 19:00; Su 10:30
 w817288775|Exeter Presbyterian Church|42.9805|-70.9619|presbyterian|73 Winter Street|Exeter|NH|03833|(603) 772-7475|http://exeterpca.org/
-w827919424|Four Corners Church|42.8876|-70.8598||1 Farm Lane|Seabrook|NH
+w827919424|Four Corners Church|42.8876|-70.8598||1 Farm Lane|Seabrook|NH|03874|(603) 474-3518
 w865164450|Hampton Beach Community Church|42.9105|-70.8121|nondenom||Hampton|NH
 w940754358|Kensington Congregational Church|42.9318|-70.9447|ucc|108 Amesbury Road|Kensington|NH|03833|(603) 772-6660|https://www.kensingtonnhchurch.com/
-w940754360|Union Meetinghouse-Universalist Church|42.9313|-70.9453|||Kensington|NH
+w940754360|Union Meetinghouse-Universalist Church|42.9313|-70.9453||97 Amesbury Rd|Kensington|NH|03833
 w999571911|Little River Church|42.9644|-70.7995||95 Atlantic Avenue|North Hampton|NH|03862

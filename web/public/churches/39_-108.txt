@@ -1,21 +1,58 @@
 n358909465|Fairview Church|39.4208|-107.6345|||Silt|CO
 n358909582|Saint Benedict Monastery|39.2611|-107.0056|||Aspen|CO
 n358909754|Columbia Chapel|39.0361|-107.9517|||Cedaredge|CO
-n358945877|The Church of Redstone|39.1819|-107.2391|||Marble|CO
-n358945880|Crystal River Baptist Church|39.3839|-107.2037|baptist||Carbondale|CO
-n358945897|Carbondale Community United Methodist Church|39.3975|-107.2095|methodist||Carbondale|CO
-n358945913|First Presbyterian Church|39.5433|-107.3242|presbyterian||Glenwood Springs|CO
+n358945877|The Church of Redstone|39.1819|-107.2391||213 Redstone Blvd|Marble|CO|81623|(970) 963-0326|http://www.churchatredstone.com
+n358945880|Crystal River Baptist Church|39.3839|-107.2037|baptist|2632 Highway 133|Carbondale|CO|81623|(970) 963-3694|http://www.crystalriverbaptist.org
+n358945897|Carbondale Community United Methodist Church|39.3975|-107.2095|methodist|385 S 2nd St|Carbondale|CO|81623|(970) 963-4461|http://www.roaringforkchurch.org/
+n358945913|First Presbyterian Church|39.5433|-107.3242|presbyterian|1016 Cooper Ave|Glenwood Springs|CO|81601|(970) 945-6340|http://www.glenwoodspringsfpc.org/
 n358945927|Church of Christ|39.5453|-107.3257|churchofchrist||Glenwood Springs|CO
 n358945929|Church of Nazarene|39.5439|-107.3237|nazarene||Glenwood Springs|CO
 n358945937|First Assembly of God|39.5421|-107.3273|pentecostal||Glenwood Springs|CO
-n358946057|Christian Science Society|39.5443|-107.3241||931 Cooper Avenue|Glenwood Springs|CO|81601||http://www.christianscienceglenwood.com/
-n9121058986|New Hope Church|39.5687|-107.5128|||New Castle|CO
+n358946057|Christian Science Society|39.5443|-107.3241||931 Cooper Avenue|Glenwood Springs|CO|81601|(970) 945-6261|http://www.christianscienceglenwood.com/
+n9121058986|New Hope Church|39.5687|-107.5128|nondenom|880 Castle Valley Blvd|New Castle|CO|81647|(970) 984-2656|http://newhopeinfo.com/
+o103531839230433|First Baptist Church of New Castle|39.5727|-107.5376|baptist|172 N 7th St|New Castle|CO|81647|(970) 984-8487|http://fbcnewcastle.org/
+o114285455539851|Church of Christ|39.5329|-107.7952|churchofchrist|435 Prefontaine Ave|Rifle|CO|81650|(970) 625-1667|https://riflechurchofchrist.org/
+o135831708214978|St Peter's of the Valley|39.3622|-107.0268||200 Elk Run Dr|Basalt|CO|81621|(970) 927-4235|http://www.stpetersbasalt.org/
+o13677872690935|Mid Valley Church|39.3966|-107.2098||520 S 3rd St|Carbondale|CO|81623||http://midvalley.church/
+o140938492894546|Mountain View Church Glenwood|39.5060|-107.3050||2195 County Road 154|Glenwood Springs|CO|81601|(970) 945-8328|https://www.mvcglenwood.org
+o145390725170633|Emmanuel Lutheran Church|39.5340|-107.7762|lutheran|652 E 5th St|Rifle|CO|81650|(970) 625-2369|http://elcrifle.com/
+o147953659000156|Summit Bound Church|39.5421|-107.3271||1123 Pitkin Ave|Glenwood Springs|CO|81601|(970) 945-9709
+o154176660121673|Plateau Valley Assembly of God|39.2371|-107.9845|pentecostal|57228 CO-330|Collbran|CO|81624|(970) 487-3536|http://www.theplateauvalley.com/things-to-do/PV-Services.html
+o156397672145998|The Orchard|39.3959|-107.2056||110 Snowmass Dr|Carbondale|CO|81623|(970) 963-8773|http://www.theorchardlife.com
+o162012109846706|Grace Church|39.3636|-107.0628||1776 Emma Rd|Basalt|CO|81621|(970) 927-8833|http://www.graceroaringfork.com/
+o18583605000815|Iglesia Misionera Pentecostes casa del pan de vida|39.5342|-107.7830|pentecostal|528 Railroad Ave|Rifle|CO|81650|(970) 948-4095|https://impcasadelpandevid.wixsite.com/website|||es
+o199242340953909|Glenwood Church of Christ|39.5653|-107.3591|churchofchrist|260 Soccer Field Rd|Glenwood Springs|CO|81601|(970) 945-6202|http://www.glenwoodfamily.org/
+o201746910466077|Iglesia Cristo La Roca|39.5685|-107.5128||880 Castle Valley Blvd|New Castle|CO|81647|(970) 984-8742|http://iglesiacristolaroca.org/|||es
+o205045532121994|New Creation Church|39.5724|-107.4612||44761 US-6|Glenwood Springs|CO|81601|(970) 945-5902|https://ncclinks.myflodesk.com/ncclinks
+o216680025612929|Bethel Baptist Church|39.5323|-107.7809|baptist|337 Whiteriver Ave|Rifle|CO|81650|(970) 625-0207|https://bethelbaptistrifle.churchfoyer.com
+o222387483837267|Sonlight Foursquare Church|39.5468|-107.6552|pentecostal|701 Main St|Silt|CO|81652|(970) 945-9657|http://sonlightfoursquare.org/
+o222869594774355|Glenwood Springs Seventh-day Adventist Church|39.5290|-107.3227|adventist|2314 Blake Ave|Glenwood Springs|CO|81601|(970) 945-7630|https://www.adventistdirectory.org
+o237863398752545|Iglesia Cristiana Nueva Visión Rifle, Colorado|39.5307|-107.7881||515 W 2nd St|Rifle|CO|81650|(970) 987-9029|http://www.churchangel.com/church/Iglesia-Cristiana-Nueva-Vision-37316.htm|||es
+o239542270053817|Iglesia De Dios Pentecostal M.I Rifle Co|39.5493|-107.7818|pentecostal|437 W 8 ST TH|Rifle|CO|81650|(970) 665-9056|http://www.churchangel.com/church/Iglesia-Cristiana-Nueva-Vision-37316.htm|||es
+o257668329997878|First Christian Church|39.5317|-107.7806|disciples|306 E 3rd St|Rifle|CO|81650|(970) 625-1419|http://roseburgfcc.org
+o262490050901478|Rifle United Methodist Presbyterian Church|39.5327|-107.7817|methodist|200 E 4th St|Rifle|CO|81650|(970) 625-1603|http://rifleumpc.org
+o263860022639395|Saint Stephens Catholic Church|39.5441|-107.3251|catholic||Glenwood Springs|CO
+o269372940976157|Silt Casa de Alabanza|39.5457|-107.6435||1800 Medicine Bow Ct|Silt|CO|81652|(970) 876-1117|http://apostolicassembly.org/
+o31823226554065|Mid Valley Baptist Church|39.4097|-107.1430|baptist|16472 CO-82|Carbondale|CO|81623|(970) 963-1718|https://www.sbc.net/
+o32501928816878|Mountain Life Church - Roaring Fork Campus|39.5482|-107.3335||701 Midland Ave|Glenwood Springs|CO|81601|(970) 926-3880|https://mountainlife.church/
+o45056048837479|New Life Fellowship|39.5483|-107.7808||2090 Whiteriver Ave|Rifle|CO|81650|(970) 625-2511|http://nlfr.churchcenter.com/
+o56557559690267|Collbran Congregational Church|39.2388|-107.9623|ucc|2003 High St|Collbran|CO|81624|(970) 487-3349|http://www.collbrancongregationalchurch.org/
+o61899852867229|Iglesia Roca de Refugio|39.5264|-107.3209||2600 S Oak Hurst Ct|Glenwood Springs|CO|81601|(970) 947-0026|https://www.dandb.com/businessdirectory/iglesiarocaderefugio...|||es
+o62806457932975|Cornerstone Christian Center - Basalt, Colorado|39.3815|-107.0779||20351 Highway 82|Basalt|CO|81621|(970) 927-3889|http://www.cccbasalt.com/
+o63466252843037|St John's Episcopal Church|39.5718|-107.5315|episcopal|N 1st St|New Castle|CO|81647|(970) 984-2780|http://www.sjnewcastle.org/
+o66896956750146|First Baptist Church|39.5488|-107.6566|baptist|602 Grand Ave|Silt|CO|81652|(970) 876-2930|http://www.firstbaptistchurchofgarfieldcounty.com/
+o79793485321675|Faith Lutheran Church|39.3975|-107.2162|lutheran|1340 CO-133|Carbondale|CO|81623|(970) 510-5046|http://Faithcarbondale.org/
+o84902767133806|Calvary Chapel Glenwood Springs|39.5457|-107.3249|nondenom|825 Grand Ave|Glenwood Springs|CO|81601|(970) 510-0055|http://calvaryglenwood.org
+o86544827158503|Rifle Seventh-day Adventist Church|39.5123|-107.7984|adventist|86 Village Dr|Rifle|CO|81650|(970) 625-1215|https://rifleco.adventistchurch.org/
+o86630444239185|Glenwood Springs Baptist Church|39.5464|-107.3302|baptist|406 W 7th St|Glenwood Springs|CO|81601|(970) 947-0084|http://glenwoodspringsbaptistchurch.org/
+o90248873284246|Centro Cristiano Nueva Creacion|39.5438|-107.3229||1001 Blake Ave|Glenwood Springs|CO|81601|(970) 987-1416|https://giv.li/mkwiu5
+o9216036697407|Rocky Mountain Baptist Church|39.5186|-107.8484|baptist|4199 W Centennial Pkwy|Rifle|CO|81650|(970) 625-0248|http://rockymountainbaptistchurch.com/
 w1001844570|Saint Mary of the Crown Catholic Church|39.3931|-107.2028|catholic|397 White Hill Road|Carbondale|CO|81623|(970) 704-0820|https://stvincentstmary.com/
 w1421470481|Saint Vincent Catholic Church|39.3694|-107.0316|catholic|250 Midland Avenue|Basalt|CO|81621|(970) 704-0820|https://stvincentstmary.com/
-w426064529|Good Shepherd Lutheran Church|39.5359|-107.3247|lutheran||Glenwood Springs|CO
-w618696526|Marble Community Church|39.0712|-107.1893|nondenom|121 West State Street|Marble|CO||||Su 10:00
-w672782600|Sonlight Foursquare Gospel Church|39.5653|-107.3724|pentecostal|355 Mitchell Creek Road|Glenwood Springs|CO|81601
-w674521336|Saint Baranbas Episcopal Church|39.5344|-107.3223|episcopal||Glenwood Springs|CO
+w426064529|Good Shepherd Lutheran Church|39.5359|-107.3247|lutheran|1630 Grand Ave|Glenwood Springs|CO|81601|(970) 945-6848|http://www.goodsheplutheran.org/
+w618696526|Marble Community Church|39.0712|-107.1893|nondenom|121 West State Street|Marble|CO|81623|(970) 963-1464|http://www.marblecommunitychurch.org|Su 10:00
+w672782600|Sonlight Foursquare Gospel Church|39.5653|-107.3724|pentecostal|355 Mitchell Creek Road|Glenwood Springs|CO|81601|(970) 945-9657|http://www.sonlightfoursquare.org
+w674521336|Saint Baranbas Episcopal Church|39.5344|-107.3223|episcopal|546 Hyland Park Dr|Glenwood Springs|CO|81601|(970) 945-6423|http://www.saint-barnabas.info/
 w788571147|Saint Mary Catholic Church|39.5367|-107.7748|catholic|761 Birch Avenue|Rifle|CO|81650|(970) 625-5125|https://www.stmaryrifle.com/
 w789098890|Sacred Heart Catholic Church|39.5484|-107.6567|catholic|230 6th Street|Silt|CO|81652|(970) 625-5125|https://www.stmaryrifle.com/
 w959006738|Saint Stephen Catholic Church|39.5331|-107.3233|catholic|1885 Blake Avenue|Glenwood Springs|CO|81601|(970) 945-6673|https://www.ststephen1885.org/

@@ -1,233 +1,629 @@
-n10746607537|New Life Gospel Church|33.0061|-97.0025||2488 Meadowglen Drive|Lewisville|TX|||||w
-n10964746958|Church of Christ|33.0681|-97.5730|churchofchrist||Boyd|TX
+n10746607537|New Life Gospel Church|33.0061|-97.0025||2488 Meadowglen Drive|Lewisville|TX|75067|(405) 586-8536|http://www.nlgc.org||w
+n10964746958|Church of Christ|33.0681|-97.5730|churchofchrist|379 Cemetery Rd|Boyd|TX|76023|(940) 433-5574|https://boydcoc.org/
 n11263006076|Jesus House Denton|33.0416|-97.0283||1316 West Main Street|Lewisville|TX|75067|(469) 630-0718|https://www.jesushousedenton.org|Su 10:00-11:30|w
-n12051765879|Redeeming the Time Baptist Church|33.0397|-97.0286|baptist||Lewisville|TX||(214) 222-1616|https://www.rttbc.org/|Su 10:00; We 19:00 open "Night Bible study"
-n12246338809|Cooper Creek United Methodist Church|33.2391|-97.0836|methodist||Denton|TX
-n12272035916|Covanent Fellowship Church|33.0159|-97.0453||2250 Morriss Road|Lewisville|TX||(940) 497-2512||Su 10:45|w
-n12769430170|Compass Church|33.0184|-97.2395||1101 West State Highway 114|Roanoke|TX|76262||https://compass.church/locations/roanoke||w
-n12878093655|Hickory Creek Baptist Church|33.1361|-97.1059|baptist||Corinth|TX
-n13160303958|Bethel Baptist Church of Texas|33.0251|-97.0117|baptist||Lewisville|TX|||||w
-n13424370616|Liberty Baptist Church|33.0414|-97.0157|baptist||Lewisville|TX||(972) 436-3493|http://www.libertybaptistlewisville.com||w
+n12051765879|Redeeming the Time Baptist Church|33.0397|-97.0286|baptist|502 S Old Orchard Ln #150|Lewisville|TX|75067|(214) 222-1616|https://www.rttbc.org/|Su 10:00; We 19:00 open "Night Bible study"
+n12246338809|Cooper Creek United Methodist Church|33.2391|-97.0836|methodist|5209 Mingo Rd|Denton|TX|76208|(940) 565-9070|http://www.coopercreekmethodist.org/
+n12272035916|Covanent Fellowship Church|33.0159|-97.0453||2250 Morriss Road|Lewisville|TX|75028|(940) 497-2512|http://www.cf-fm.org/|Su 10:45|w
+n12769430170|Compass Church|33.0184|-97.2395||1101 West State Highway 114|Roanoke|TX|76262|(817) 906-1480|https://compass.church/locations/roanoke||w
+n12878093655|Hickory Creek Baptist Church|33.1361|-97.1059|baptist|5724 Teasley Ln|Corinth|TX|76210|(940) 600-0795|https://fbccorinth.org
+n13160303958|Bethel Baptist Church of Texas|33.0251|-97.0117|baptist|1680 Edmonds Ln|Lewisville|TX|75067|(972) 436-6700|||w
+n13424370616|Liberty Baptist Church|33.0414|-97.0157|baptist|602 Manco Rd|Lewisville|TX|75067|(972) 436-3493|http://www.libertybaptistlewisville.com||w
 n13424427775|The Full Gospel Church on the Rock|33.0430|-97.0150|pentecostal||Lewisville|TX||(945) 400-9667|||w
-n13602964450|Church of Christ|33.0209|-97.0187|churchofchrist||Lewisville|TX
-n13686944478|Grace Baptist Church|33.0292|-97.0566|baptist||Flower Mound|TX|||||w
-n13687117442|Seventh Day Advantist Church|33.0214|-97.0355|adventist||Lewisville|TX
-n13765571442|The Episcopal Church|33.0480|-97.0269|episcopal||Lewisville|TX||||Su 07:15,08:00,11:00 "worship"
-n13807207863|The Servant House|33.0063|-97.0114|||Lewisville|TX
-n13827863046|Lewisville Church of Christ|33.0508|-97.0187|churchofchrist||Lewisville|TX|||https://lewisvillecofc.org/
-n1824204035|The Village Church|33.0704|-97.0603||2101 Justin Road|Flower Mound|TX|75028||||w
-n2988966328|Valley Ridge Church|33.0581|-97.0259|baptist|1251 Valley Ridge Boulevard|Lewisville|TX|75077||||w
+n13602964450|Church of Christ|33.0209|-97.0187|churchofchrist|1099 W Corporate Dr|Lewisville|TX|75067|(469) 403-3506|http://valleyparkway.org/
+n13686944478|Grace Baptist Church|33.0292|-97.0566|baptist|3200 Firewheel Dr|Flower Mound|TX|75028|(972) 355-1193|||w
+n13687117442|Seventh Day Advantist Church|33.0214|-97.0355|adventist|1471 W Corporate Dr|Lewisville|TX|75067|(972) 436-4846
+n13765571442|The Episcopal Church|33.0480|-97.0269|episcopal|602 N Old Orchard Ln|Lewisville|TX|75077|(972) 221-3531|http://www.annunciationlewisville.org/|Su 07:15,08:00,11:00 "worship"
+n13807207863|The Servant House|33.0063|-97.0114||911 W Round Grove Rd|Lewisville|TX|75067|(972) 316-3395
+n13827863046|Lewisville Church of Christ|33.0508|-97.0187|churchofchrist|901 College Pkwy|Lewisville|TX|75077|(972) 353-2518|https://lewisvillecofc.org/
+n1824204035|The Village Church|33.0704|-97.0603|baptist|2101 Justin Road|Flower Mound|TX|75028|(972) 537-1100|http://www.thevillagechurch.net/||w
+n2988966328|Valley Ridge Church|33.0581|-97.0259|baptist|1251 Valley Ridge Boulevard|Lewisville|TX|75077|(972) 436-5502|http://www.valleyridge.church/||w
 n3545850587|Alvord First United Methodist Church|33.3612|-97.6943|methodist|100 West Washington Street|Alvord|TX|76225|(940) 427-5795|https://fumcalvord.org/
 n356698761|Annaville Church|33.1210|-97.5847|||Boyd|TX
 n356700927|Brown Chapel|33.2040|-97.2967|||Ponder|TX
 n356702746|Corinth Church|33.1840|-97.4464|||New Fairview|TX
-n356705517|Fairview Church|33.0990|-97.4450|||New Fairview|TX
-n356706102|Friendship Church|33.0585|-97.6339|||Boyd|TX
+n356705517|Fairview Church|33.0990|-97.4450|baptist|969 Illinois St|New Fairview|TX|76078|(817) 489-3012|http://www.thurmondfairview.org
+n356706102|Friendship Church|33.0585|-97.6339|baptist|1477 Friendship Rd|Boyd|TX|76023|(940) 433-2607
 n356706359|Garvin Church|33.0765|-97.6361|||Boyd|TX
 n356713005|New Providence Church|33.0282|-97.0808|||Flower Mound|TX
-n356713027|New Salem Church|33.1790|-97.6195|||Decatur|TX
+n356713027|New Salem Church|33.1790|-97.6195||4197 Private Rd 3297|Decatur|TX|76234
 n356713827|Old Alton Church|33.1357|-97.1059|||Corinth|TX
 n356718988|Pleasant Grove Church Number 1|33.1610|-97.5850|||Decatur|TX
-n356718989|Pleasant Grove Church Number 2|33.0398|-97.5831|||Boyd|TX
+n356718989|Pleasant Grove Church Number 2|33.0398|-97.5831|baptist|1064 Co Rd 4679|Boyd|TX|76023|(940) 999-8210|http://www.fellowshippg.org/
 n356719209|Prairie Mound Church|33.1089|-97.2253|||Argyle|TX
-n356724003|Shiloh Church|33.0477|-97.1312|||Double Oak|TX
-n356725274|Sweetwater Church|33.2462|-97.4820|||Decatur|TX
+n356724003|Shiloh Church|33.0477|-97.1312||6500 Cross Timbers Rd|Double Oak|TX|75022|(214) 972-8535|http://www.ShilohChurchFM.com/
+n356725274|Sweetwater Church|33.2462|-97.4820||104 Private Rd 2312|Decatur|TX|76234
 n356729715|Bolivar Church|33.3582|-97.2420|||Sanger|TX
-n356730365|Calvary Church|33.6171|-97.1306|||Gainesville|TX
-n356730728|Carter Lake Chapel|33.4843|-97.8595|||Bowie|TX
+n356730365|Calvary Church|33.6171|-97.1306|baptist|900 S Wine St|Gainesville|TX|76240|(940) 665-4082|http://calvarygainesville.com/about-us/services
+n356730728|Carter Lake Chapel|33.4843|-97.8595|baptist|4759 FM1125|Bowie|TX|76230|(940) 872-4440
 n356733108|Dewey Church|33.5215|-97.6167|||Forestburg|TX
 n356733358|Dye Church|33.5609|-97.0361|||Lake Kiowa|TX
 n356733360|Dye Church|33.6234|-97.6161|||Montague|TX
 n356734106|Faith Temple Church|33.6151|-97.1320|||Gainesville|TX
 n356735376|Grand Avenue Church|33.6296|-97.1331|||Gainesville|TX
-n356735682|Gribble Springs Church|33.3131|-97.1269|||Denton|TX
-n356736481|Hibbit Church|33.7640|-97.0214|||Callisburg|TX
+n356735682|Gribble Springs Church|33.3131|-97.1269|baptist|6933 FM 2164|Denton|TX|76266|(940) 458-3274|http://www.gribblesprings.com
+n356736481|Hibbit Church|33.7640|-97.0214|baptist|4897 Co Rd 115|Callisburg|TX|76240|(940) 665-9981
 n356739356|Lone Star Church|33.6069|-97.7822|||Bowie|TX
 n356741006|Mount Hope Church|33.6193|-97.1325|||Gainesville|TX
 n356741010|Mount Lebanon Church|33.6061|-97.0160||245 County Road 211|Gainesville|TX|76240
 n356741098|Mount Pleasant Church|33.4540|-97.0414|||Road Runner|TX
-n356741653|New Hope Church|33.5134|-97.0386|||Road Runner|TX
-n356742192|Oak Grove Church|33.2743|-97.5553|||Decatur|TX
+n356741653|New Hope Church|33.5134|-97.0386|baptist|251 New Hope Ln N South|Road Runner|TX|76272|(940) 665-6973
+n356742192|Oak Grove Church|33.2743|-97.5553|methodist|1295 Old Greenwood Rd|Decatur|TX|76234|(940) 626-4407|http://www.oakgrovemethodist.com/
 n356743395|Pleasant Hill Church|33.4609|-97.6556|||Sunset|TX
 n356743404|Pleasant Ridge Church|33.5079|-97.7567|||Sunset|TX
 n356743506|Prairie Grove Church|33.5208|-97.0783|||Road Runner|TX
 n356744532|Rock Hill Church|33.2773|-97.0131|||Krugerville|TX
-n356745625|Saint Williams Church|33.6629|-97.7181|||Montague|TX
+n356745625|Saint Williams Church|33.6629|-97.7181|catholic|311 Union St|Montague|TX|76251|(940) 538-4214|https://stmarycatholichenrietta.org/
 n356746261|Shady Grove Church|33.6085|-97.0165||63 County Road 211|Gainesville|TX|76240
-n356746262|Shady Grove Church|33.8602|-97.6247|||Nocona|TX
+n356746262|Shady Grove Church|33.8602|-97.6247|nondenom|2269 Shady Grove Rd|Nocona|TX|76255
 n356746365|Shiloh Church|33.7957|-97.3989|||Saint Jo|TX
 n356746741|Spencer Church|33.8084|-97.5045|||Saint Jo|TX
 n356746762|Spring Grove Church|33.6529|-97.0228|||Oak Ridge|TX
-n356747423|Temple Church|33.6243|-97.1239|||Gainesville|TX
+n356747423|Temple Church|33.6243|-97.1239|baptist|1811 E California St|Gainesville|TX|76240|(940) 665-9789|http://www.tbcgainesville.org
 n356747859|Union Hill Church|33.4104|-97.7150|||Alvord|TX
-n356751672|Cuba Church|33.2087|-97.7059|||Bridgeport|TX
+n356751672|Cuba Church|33.2087|-97.7059|||Bridgeport|TX|76426|(940) 399-9348|http://www.cubaroadchurch.com
 n356751689|Pleasant Valley Church|33.1651|-97.8117|||Bridgeport|TX
 n356751698|Wilson Prairie Church|33.1287|-97.7934|||Bridgeport|TX
 n356751732|Audubon Church|33.3896|-97.6142|||Alvord|TX
 n356751923|Dixon Creek Church|33.4512|-97.3942|||Era|TX
 n356752051|Hopewell Church|33.3426|-97.6298|||Alvord|TX
 n356752211|Lone Star Church|33.2829|-97.7109|||Bridgeport|TX
-n356752306|Mount Zion Church|33.2998|-97.6592|||Decatur|TX
-n356752450|Pleasant View Church|33.2537|-97.7314|||Bridgeport|TX
+n356752306|Mount Zion Church|33.2998|-97.6592|baptist|615 CR-1280|Decatur|TX|76225|(940) 627-5103
+n356752450|Pleasant View Church|33.2537|-97.7314|baptist|886 Co Rd 1326|Bridgeport|TX|76426|(940) 644-2367|http://pleasantviewbc.net/
 n356752711|Zion Valley Cumberland Church|33.3068|-97.7328|||Chico|TX
-n356820993|Antioch Baptist Church|33.6230|-97.1382|baptist||Gainesville|TX
+n356820993|Antioch Baptist Church|33.6230|-97.1382|baptist|213 S Schopmeyer St|Gainesville|TX|76240|(940) 665-8139|http://www.abcw.org
 n356820996|Bible Baptist Church|33.6276|-97.1358|baptist||Gainesville|TX
 n356821002|Cornerstone Baptist Church|33.4882|-97.1564|baptist||Valley View|TX
 n356821009|Grand Avenue Baptist Church|33.6296|-97.1333|baptist||Gainesville|TX
 n356821014|Harvey Street Baptist Church|33.6348|-97.1464|baptist||Gainesville|TX
-n356821021|Old Mount Olive Baptist Church|33.6259|-97.1478|baptist||Gainesville|TX
+n356821021|Old Mount Olive Baptist Church|33.6259|-97.1478|baptist|317 W Scott St|Gainesville|TX|76240|(940) 612-1252|http://www.yellowpages.com/gainesville.../old-mount-olive-baptist-church...
 n356821024|Prairie Grove Baptist Church|33.5207|-97.0788|baptist||Road Runner|TX
 n356821031|Temple Baptist Church|33.6243|-97.1242|baptist||Gainesville|TX
 n356821034|Saint Marys Catholic Church|33.6312|-97.1481|catholic||Gainesville|TX
-n356821041|Church of Christ|33.6296|-97.1461|churchofchrist||Gainesville|TX
-n356821043|Muller Street Church of Christ|33.6296|-97.1514|churchofchrist||Gainesville|TX
-n356821046|Harvest Time Church of God|33.6307|-97.1270|pentecostal||Gainesville|TX
-n356821049|Trinity Temple Church of God in Christ|33.6268|-97.1481|pentecostal||Gainesville|TX
-n356821059|Mission United Methodist Church|33.6371|-97.1506|methodist||Gainesville|TX
+n356821041|Church of Christ|33.6296|-97.1461|churchofchrist|602 N Commerce St|Gainesville|TX|76240|(940) 665-3143|http://commercestreetchurchofchrist.com/
+n356821043|Muller Street Church of Christ|33.6296|-97.1514|churchofchrist|808 Martin Luther King Jr Ave|Gainesville|TX|76240|(903) 714-8193|http://www.church-of-christ.org
+n356821046|Harvest Time Church of God|33.6307|-97.1270|pentecostal|705 Fair Ave|Gainesville|TX|76240|(940) 665-2627
+n356821049|Trinity Temple Church of God in Christ|33.6268|-97.1481|pentecostal|402 N Weaver St|Gainesville|TX|76240|(940) 668-1312|http://www.trinitytemplecogic.us
+n356821059|Mission United Methodist Church|33.6371|-97.1506|methodist|1305 N Culberson St|Gainesville|TX|76240|(940) 665-7811
 n356821061|First United Pentecostal Church|33.6371|-97.1506|pentecostal||Gainesville|TX
-n356821200|House of Prayer Assembly of God Church|33.6259|-97.1231|pentecostal||Gainesville|TX
-n356823587|Prince of Peace Evangelical Lutheran Church|33.0349|-97.0366|lutheran||Lewisville|TX|||https://www.PrinceofPeaceNOW.com||w
+n356821200|House of Prayer Assembly of God Church|33.6259|-97.1231|pentecostal|2312 E Broadway St|Gainesville|TX|76240|(940) 668-7125
+n356823587|Prince of Peace Evangelical Lutheran Church|33.0349|-97.0366|lutheran|3601 S Garden Ridge Blvd|Lewisville|TX|75028|(214) 285-1200|https://www.PrinceofPeaceNOW.com||w
 n356823590|Argyle United Methodist Church|33.1226|-97.1828|methodist||Argyle|TX
-n356823596|Justin Methodist Church|33.0873|-97.2992|methodist||Justin|TX
-n356823598|Krum United Methodist Church|33.2623|-97.2392|methodist||Krum|TX
-n356823628|Christ Presbyterian Church|33.0344|-97.0822|presbyterian||Flower Mound|TX
+n356823596|Justin Methodist Church|33.0873|-97.2992|methodist|205 N Jackson Ave|Justin|TX|76247|(940) 648-2594|http://www.justinmethodist.org/
+n356823598|Krum United Methodist Church|33.2623|-97.2392|methodist|301 W McCart St|Krum|TX|76249|(940) 202-0897|https://communityumckrum.org/
+n356823628|Christ Presbyterian Church|33.0344|-97.0822|presbyterian|3410 Peters Colony Rd|Flower Mound|TX|75022|(972) 355-5892|http://www.christpresbyterian.org/
 n356823643|Synod of the Sun Presbyterian Church|33.1926|-97.1211|presbyterian||Denton|TX
 n356823652|Cedar Crest Community Church|33.0724|-97.0175|nondenom||Lewisville|TX
 n356823669|Restoration Fellowship Church|33.0491|-97.0471|||Lewisville|TX|||||w
-n356823729|Iglesia Bautista Independiente Eben-Ezer|33.2492|-97.1228|baptist|1731 Stuart Road|Denton|TX|76209|||||es
-n356823748|Lake Shore Baptist Church|33.1229|-97.0195|baptist||Lake Dallas|TX
+n356823729|Iglesia Bautista Independiente Eben-Ezer|33.2492|-97.1228|baptist|1731 Stuart Road|Denton|TX|76209|(940) 222-0665|https://www.ebdenton.com/|||es
+n356823748|Lake Shore Baptist Church|33.1229|-97.0195|baptist||Lake Dallas|TX||(940) 497-2219|http://www.Lsbc.life/
 n356823762|Memorial Baptist Church|33.2100|-97.0806|baptist||Denton|TX
-n356823775|Northview Baptist Church|33.0732|-97.0106|baptist||Lewisville|TX
+n356823775|Northview Baptist Church|33.0732|-97.0106|baptist|1981 N Mill St|Lewisville|TX|75057|(972) 436-3394|http://northviewbaptist.com/
 n356823780|Old Alton Baptist Church|33.1326|-97.1000|baptist||Corinth|TX
-n356823789|Peaceful Rest Baptist Church|33.2174|-97.1206|baptist||Denton|TX
+n356823789|Peaceful Rest Baptist Church|33.2174|-97.1206|baptist|323 N Crawford St|Denton|TX|76209|(940) 383-3312|https://peaceful-rest-baptist-church-tx-4.hub.biz/
 n356823811|Tabernacle Baptist Church|33.2148|-97.1345|baptist||Denton|TX
-n356823816|Tabernacle Baptist Church|33.0030|-97.2266|baptist||Roanoke|TX
+n356823816|Tabernacle Baptist Church|33.0030|-97.2266|baptist|512 N Oak St|Roanoke|TX|76262|(817) 491-2180|http://www.tbcroanoke.com
 n356823819|Timbercreek Baptist Church|33.0493|-97.0461|baptist||Lewisville|TX|||||w
 n356823908|Episcopal Church of the Annunciation|33.0212|-97.1036|episcopal||Flower Mound|TX
 n356823920|Oak Hills Community Evangelical Free Church|33.0679|-97.2020|||Roanoke|TX
-n356823923|Christ the Servant Lutheran Church|33.2364|-97.1053|lutheran||Denton|TX
+n356823923|Christ the Servant Lutheran Church|33.2364|-97.1053|lutheran|2121 E University Dr|Denton|TX|76209|(940) 387-1984|http://www.ctsdenton.org/
 n356823935|Hope Lutheran Church|33.1260|-97.0236|lutheran||Lake Dallas|TX
 n356823943|First Baptist Church|33.0862|-97.2995|baptist||Justin|TX
 n356824114|Justin Assembly of God Church|33.0862|-97.2997|pentecostal||Justin|TX
-n356824118|Lake Cities Assembly of God Church|33.1201|-97.0253|pentecostal||Lake Dallas|TX
+n356824118|Lake Cities Assembly of God Church|33.1201|-97.0253|pentecostal|301 Market St|Lake Dallas|TX|75065
 n356824121|Lindsey Assembly of God Church|33.1990|-97.1470|pentecostal||Denton|TX
 n356824129|Bible Baptist Church|33.1118|-97.3242|baptist||Justin|TX
 n356836481|Bible Baptist Church|33.5684|-97.8334|baptist||Bowie|TX
 n356836485|Bowie Baptist Mission Church|33.5593|-97.8489|baptist||Bowie|TX
-n356836490|Central Baptist Church|33.5609|-97.8523|baptist||Bowie|TX
-n356836493|East Side Baptist Church|33.5576|-97.8364|baptist||Bowie|TX
-n356836499|First Baptist Church|33.5596|-97.8463|baptist||Bowie|TX
-n356836502|First Baptist Church|33.7907|-97.7270|baptist||Nocona|TX
+n356836490|Central Baptist Church|33.5609|-97.8523|baptist|210 Sanders St|Bowie|TX|76230|(940) 872-2704|http://www.centralbaptistbowie.org
+n356836493|East Side Baptist Church|33.5576|-97.8364|baptist|700 E Nelson St|Bowie|TX|76230|(940) 872-7082|http://www.esbcbowie.com/
+n356836499|First Baptist Church|33.5596|-97.8463|baptist|306 Cooper St|Bowie|TX|76230|(940) 872-1193|https://www.youtube.com/@FBCBowie
+n356836502|First Baptist Church|33.7907|-97.7270|baptist|511 Cooke St|Nocona|TX|76255|(940) 825-3885|http://fbcnocona.org/
 n356836506|Hispanic Baptist Mission Church|33.5629|-97.8503|baptist||Bowie|TX
 n356836512|Union Hill Missionary Baptist Church|33.5651|-97.8392|baptist||Bowie|TX
 n356836520|Victory Baptist Church|33.4440|-97.7848|baptist||Sunset|TX
-n356836532|Church of Christ|33.7893|-97.7261|churchofchrist||Nocona|TX
-n356836536|Church of the Nazarene|33.7901|-97.7259|nazarene||Nocona|TX
+n356836532|Church of Christ|33.7893|-97.7261|churchofchrist|311 Cooke St|Nocona|TX|76255|(940) 825-3791|http://ardmoreccc.com
+n356836536|Church of the Nazarene|33.7901|-97.7259|nazarene|300 E Elm St|Nocona|TX|76255|(940) 825-6031|http://www.nazarene.org/
 n356836539|Truth Tabernacle United Pentecostal Church|33.5624|-97.8500|pentecostal||Bowie|TX
 n356843709|Calvary Apostolic Church|33.2093|-97.7648|pentecostal||Bridgeport|TX
-n356843711|Twinhills Assembly of God Church|33.2093|-97.7661|pentecostal||Bridgeport|TX
-n356843713|Cates Street Baptist Church|33.2093|-97.7703|baptist||Bridgeport|TX
+n356843711|Twinhills Assembly of God Church|33.2093|-97.7661|pentecostal|300 E Cates St|Bridgeport|TX|76426|(940) 683-3110|https://www.twinoaksag.org/
+n356843713|Cates Street Baptist Church|33.2093|-97.7703|baptist|107 W Cates St|Bridgeport|TX|76426||https://sites.google.com/poolville.net/sermon-audio-cates-street
 n356843715|Central Baptist Church|33.3696|-97.9003|baptist||Chico|TX
-n356843717|Eagle Drive Baptist Church|33.2185|-97.6006|baptist||Decatur|TX
-n356843719|First Baptist Church|33.3609|-97.6917|baptist||Alvord|TX
+n356843717|Eagle Drive Baptist Church|33.2185|-97.6006|baptist|1301 W Eagle Dr|Decatur|TX|76234|(940) 627-6698
+n356843719|First Baptist Church|33.3609|-97.6917|baptist|205 E Boling St|Alvord|TX|76225|(940) 427-5740|http://fbcalvord.org
 n356843721|First Baptist Church|33.0773|-97.5661|baptist||Boyd|TX
-n356843723|First Baptist Church|33.2093|-97.7556|baptist||Bridgeport|TX
+n356843723|First Baptist Church|33.2093|-97.7556|baptist|1204 12th St|Bridgeport|TX|76426|(940) 683-4037|https://www.fbcbridgeport.com/ministries/children
 n356843726|First Baptist Church|33.1632|-97.8853|baptist||Runaway Bay|TX
 n356843728|Grove Baptist Church|33.0807|-97.5697|baptist||Boyd|TX
-n356843730|Primera Iglesia Bautista Church|33.2357|-97.5895|baptist||Decatur|TX||||||es
+n356843730|Primera Iglesia Bautista Church|33.2357|-97.5895|baptist|414 W Mill St|Decatur|TX|76234|(940) 627-5514||||es
 n356843739|Church of Christ|33.3587|-97.6961|churchofchrist||Alvord|TX
-n356843742|Church of Christ|33.2093|-97.7534|churchofchrist||Bridgeport|TX
-n356843744|Church of Christ|33.2113|-97.5984|churchofchrist||Decatur|TX
+n356843742|Church of Christ|33.2093|-97.7534|churchofchrist|1406 E Cates St|Bridgeport|TX|76426|(940) 683-4206|http://www.catesstchurch.com
+n356843744|Church of Christ|33.2113|-97.5984|churchofchrist|2601 S FM 51|Decatur|TX|76234|(940) 627-1912|http://decaturchurchofchrist.com/
 n356843746|Cornerstone Church of the Nazarene|33.2351|-97.5950|nazarene||Decatur|TX
-n356843748|Trinity Lutheran Church|33.2104|-97.7581|lutheran||Bridgeport|TX
+n356843748|Trinity Lutheran Church|33.2104|-97.7581|lutheran|1309 10th St|Bridgeport|TX|76426|(940) 683-5604|https://www.trinitylutheranbridgeport.org
 n356843750|First United Pentecostal Church of Decatur|33.2376|-97.5942|pentecostal||Decatur|TX
 n356843752|United Pentecostal Church|33.2062|-97.7684|pentecostal||Bridgeport|TX
-n356843753|First Presbyterian Church|33.2192|-97.7538|presbyterian||Bridgeport|TX
-n356852211|Saint Peters Roman Catholic Church|33.6359|-97.2267|catholic||Lindsay|TX
+n356843753|First Presbyterian Church|33.2192|-97.7538|presbyterian|1307 Newby Ave|Bridgeport|TX|76426|(940) 683-4779|http://fpcbridgeport.blogspot.co.uk/
+n356852211|Saint Peters Roman Catholic Church|33.6359|-97.2267|catholic|424 W Main St|Lindsay|TX|76250|(940) 668-7609|http://www.stpeterlindsay.org/
 n357386830|Bowles Church|33.9398|-97.1858|||Marietta|OK
 n357387216|Brushy Mound Church|33.9843|-97.5092|||Nocona|OK
 n357404636|Shadydale Church|33.8826|-97.1520|||Marietta|OK
-n357466174|Eastside Baptist Church|33.9373|-97.1100|baptist||Marietta|OK
-n357466193|Mount Zion Baptist Church|33.9390|-97.1114|baptist||Marietta|OK
-n4368424986|Valley Creek Church|33.1871|-97.1043||2221 South Loop 288|Denton|TX|76205
-n4775003495|Lakeland Baptist Church|33.0438|-97.0089|baptist||Lewisville|TX|||||w
-n542696967|Grace Missionary Baptist Church|33.0490|-97.0362|baptist||Lewisville|TX
-n6374719785|Crossroads Bible Church|33.0705|-97.0925|nondenom|8101 Justin Road|Double Oak|TX||(972) 355-3343|https://www.crossroadsbible.org/
-n8812952125|Redeemer Church|33.1576|-97.0630|nondenom||Corinth|TX
-n8920492628|Denton County Cowboy Churhc|33.1698|-97.2790||400 Robinson Road|Ponder|TX|76259
-n9150692408|Fellowship of The Parks Justin / Northlake Campus|33.1001|-97.2670|nondenom||Justin|TX
+n357466174|Eastside Baptist Church|33.9373|-97.1100|baptist|107 N Fernwood Ave|Marietta|OK|73448|(580) 276-3169|http://www.ebcmarietta.org/
+n357466193|Mount Zion Baptist Church|33.9390|-97.1114|baptist|305 N Candlewood Ave|Marietta|OK|73448|(580) 276-5177|http://www.newzion-baptistchurch.org
+n4368424986|Valley Creek Church|33.1871|-97.1043||2221 South Loop 288|Denton|TX|76205|(972) 539-2002|https://www.valleycreek.org/denton
+n4775003495|Lakeland Baptist Church|33.0438|-97.0089|baptist|397 S Stemmons Fwy|Lewisville|TX|75067|(972) 436-4561|http://www.lakelandbaptist.org/||w
+n542696967|Grace Missionary Baptist Church|33.0490|-97.0362|baptist|1602 College Pkwy|Lewisville|TX|75077|(972) 746-9559|http://www.visitgmbc.com/
+n6374719785|Crossroads Bible Church|33.0705|-97.0925|nondenom|8101 Justin Road|Double Oak|TX|75077|(972) 355-3343|https://www.crossroadsbible.org/
+n8812952125|Redeemer Church|33.1576|-97.0630|nondenom|3201 Tower Ridge Rd|Corinth|TX|76210||http://Redeemerdenton.com/
+n8920492628|Denton County Cowboy Churhc|33.1698|-97.2790||400 Robinson Road|Ponder|TX|76259|(940) 479-2043|http://www.d3c.church/
+n9150692408|Fellowship of The Parks Justin / Northlake Campus|33.1001|-97.2670|nondenom|3105 FM 407|Justin|TX|76247|(817) 741-3687
 n9734068361|Christ Community Church|33.2088|-97.1331|nondenom|102 Maple Street|Denton|TX|76201|(940) 220-9006|https://c3denton.com/|Su 10:30
-n9816441536|Cross Church|33.1975|-97.1234||1100 Dallas Drive|Denton|TX|76205||https://crosschurchdenton.org/
-r11821037|First Bptist Church|33.9382|-97.1208|baptist|402 West Main Street|Marietta|OK|73448
-r9032678|Central Baptist Church|33.2346|-97.1378|baptist||Denton|TX
+n9816441536|Cross Church|33.1975|-97.1234||1100 Dallas Drive|Denton|TX|76205|(940) 289-6202|https://crosschurchdenton.org/
+o100122838763101|Valley Creek Church|33.0648|-97.0773||5800 Long Prairie Rd|Flower Mound|TX|75028|(972) 539-2002|https://valleycreek.org/campuses/flower-mound/
+o100222441377367|Victory Baptist Church|33.3534|-97.1784|baptist|207 Kathryn Dr|Sanger|TX|76266|(940) 300-1147|http://victorybcsanger.com/
+o101183100431494|Crossway Family Church|33.5653|-97.8411||1082 TX-59|Bowie|TX|76230|(940) 704-1873
+o101347648208576|Purpose Church of Denton|33.2342|-97.0847||3401 E University Dr #101|Denton|TX|76208|(469) 360-0916|http://purposechurchofdenton.com/
+o102762991824570|St Peter Lutheran Church|33.5643|-97.8431|lutheran|100 W Houston St|Bowie|TX|76230|(940) 872-1886|https://stpetertex.com/home
+o103537121036269|Deeper Life Bible Church|33.2638|-97.1810|nondenom|4981 Barthold Rd|Denton|TX|76207|(214) 585-8880|https://www.deeperlifehouston.org
+o10462105170666|Journey Fellowship Church|33.2352|-97.1377||2227 N Carroll Blvd|Denton|TX|76201|(940) 514-7000|http://www.churchonajourney.com/
+o10462307795817|Trinity Baptist Church|33.0777|-97.5718|baptist|455 W Rock Island Ave|Boyd|TX|76023|(940) 433-5281|http://www.tbcboyd.com/
+o104889219411610|Iglesia Biblica Hosanna|33.0055|-97.0022||2488 Meadowglen Dr suite 101|Lewisville|TX|75067|(214) 702-1099|http://iglesiabiblicahosanna.org/|||es
+o105207339734200|The Homestead Church|33.2840|-97.0009||6071 New Hope Rd|Aubrey|TX|76227||http://www.thehomesteadchurch.com/
+o105311197973536|Church of the Resurrection|33.0672|-97.0607|episcopal|6000 Morriss Rd|Flower Mound|TX|75028|(940) 290-1911|http://www.churchoftheres.com/
+o105468278121101|First Baptist Church|33.1499|-97.6877|baptist|401 Main St|Paradise|TX|76073|(940) 969-2805|http://www.firstchurchparadise.com/
+o105680152545352|Harvest Bible Church|33.2349|-97.5822|nondenom|411 E Walnut St|Decatur|TX|76234|(940) 399-7257|http://harvestbiblechurch.churchtrac.com/
+o106184085659869|Morse Street Baptist Church|33.2069|-97.1215|baptist|921 Morse St|Denton|TX|76205|(940) 320-5364|https://msbcdenton.com/
+o106325699885107|Rhome United Methodist Church|33.0534|-97.4736|methodist|W 1st St|Rhome|TX|76078|(817) 636-2222|https://www.rhomeumc.org/
+o106860007026783|CrossRoads Church|33.2244|-97.6050||1400 Deer Park Rd|Decatur|TX|76234|(940) 627-4222|http://www.crossroadspeople.com/
+o10749610748172|Callisburg Church of Christ|33.6987|-97.0148|churchofchrist|308 McDaniel St|Callisburg|TX|76240|(940) 634-2250|https://www.youtube.com/c/CallisburgChurchofChrist
+o107609831815364|Galilee Missionary Baptist Church|33.3591|-97.1666|baptist|300 E Willow St|Sanger|TX|76266|(940) 458-4370|http://www.galileembcsanger.org
+o108388262334111|Christ Gospel Church|33.1826|-97.1392||2218 Fort Worth Dr|Denton|TX|76205|(469) 248-6053
+o109187487490250|Miracles Do Happen Ministries|33.2037|-97.0840||621 S Mayhill Rd Ste 101|Denton|TX|76208|(940) 218-6779|https://www.miraclesdohappenministries.com
+o110286733717296|Purpose Church Of Denton|33.2298|-97.1339||1807 N Elm St|Denton|TX|76201|(940) 387-5601
+o111002399997761|First Baptist Church of Saint Jo|33.6980|-97.5255|baptist|402 N Broad St|St Jo|TX|76265|(940) 995-2468|http://www.fbcsaintjo.org/
+o111446655461768|Baha'i Faith Lewisville Center|33.0414|-97.0320||103 Kathryn Dr|Lewisville|TX|75067|(214) 642-8363|http://www.bahai.org/
+o111755822280365|Waypoint Church|33.0851|-97.3326||11630 FM 407|Justin|TX|76247|(940) 209-0039|http://www.waypointpeople.com/
+o111848533842980|Branded Cross Cowboy Church and Arena|33.0326|-97.6583||3282 FM 2048|Boyd|TX|76023|(817) 755-7021
+o113451248557110|All Nations Fellowship|33.0430|-97.0432||1897 W Main St|Lewisville|TX|75067|(214) 596-1776|https://www.anfdallas.org/
+o114014787137999|Lifeline Church|33.1753|-97.1201||2800 Pennsylvania Dr|Denton|TX|76205|(940) 208-8797|http://Lifelinedenton.com/
+o114951418784977|Rubottom Baptist Church|33.9402|-97.4581|baptist|30647 State Hwy 32|Wilson|OK|73463|(580) 668-1193
+o1166633259205|God's Nation -Denton|33.1551|-97.1597||2231 Berniece Jones Rd|Argyle|TX|76226|(940) 220-9843|http://www.Godsnationcdt.com/
+o116867427792496|Iglesia Pentecostes Restaurada MANA Denton tx|33.1976|-97.1441|pentecostal|1100 Oakwood Dr|Denton|TX|76205|(940) 301-1044|https://www.bizapedia.com/tx/iglesia-sobre-la-roca-of-denton-inc.html|||es
+o117421171049567|Hillcrest Church of Christ|33.6357|-97.1251|churchofchrist|1712 O'Neal St|Gainesville|TX|76240|(940) 668-7246|http://www.hillcrestchurchofchrist.org/
+o118268262081026|Bowie Church of the Nazarene|33.5706|-97.8567|nazarene|1109 Garlington St|Bowie|TX|76230|(940) 531-4151|http://bowie.church/
+o118515065767695|RCCG Voice of Jesus|33.2187|-97.1333|pentecostal|514 N Elm St|Denton|TX|76201|(940) 387-3355|http://www.voiceofjesusonline.org
+o118705946499565|Custer City Baptist Church|33.6846|-97.0484|baptist|31 Custer City Ln|Gainesville|TX|76240|(940) 612-1285|http://www.custercitybc.org
+o119328067427436|Christian Faith Fellowship|33.1845|-97.2883||114 W James St|Ponder|TX|76259|(940) 488-1041|http://cffchurch.com/
+o120520185313233|Living Word Family Church|33.6226|-97.1453||302 S Dixon St|Gainesville|TX|76240|(940) 665-1191
+o121265637555750|Iglesia Fuente De Luz|33.3571|-97.1846||1609 Duck Creek Rd|Sanger|TX|76266|(940) 222-7300|http://fdlsanger.org/|||es
+o121653480907953|Eastman Baptist Church|33.9881|-97.2648|baptist|N3220 Rd|Overbrook|OK|73430|(580) 276-5079
+o1221950858121|Living Savior Church|33.1106|-97.2591||7417 Faith Ln|Argyle|TX|76226|(940) 242-2106|http://tlsm.org
+o123100316179373|First United Methodist Church|33.0725|-97.5655|methodist|540 S Allen St|Boyd|TX|76023|(940) 433-5334|http://www.fumc-boyd.org/
+o123640574077720|Knights Of Columbus|33.2253|-97.6029||1305 Deer Park Rd|Decatur|TX|76234|(940) 627-3307
+o123897315650510|First Baptist Church of Ponder|33.1789|-97.2888|baptist|101 S Hwy 156|Ponder|TX|76259|(940) 479-2455|http://www.fbcponder.org/
+o12407020469956|First Baptist Church|33.6634|-97.7211|baptist|106 Main St|Montague|TX|76251|(940) 894-2711
+o126309706891153|Christian Center Assembly of God|33.2627|-97.2114|pentecostal|5301 Masch Branch Rd|Krum|TX|76249|(940) 482-6585|http://krumcc.church/
+o126374964345371|Aurora Baptist Church|33.0627|-97.5049|baptist|201 Derting Rd|Aurora|TX|76078|(817) 636-2540|http://www.aurorabaptistchurch.com/
+o127126874535939|Calvary Chapel Flower Mound|33.0414|-97.0422|nondenom|1001 Cross Timbers Rd #1050|Flower Mound|TX|75028|(469) 464-3940|http://www.calvarychapelflowermound.org/
+o127367648365430|Open Range Kingdom Church of North Texas|33.2987|-97.2533||7290 Hawkeye Rd|Krum|TX|76249|(940) 482-6722|http://www.orccnt.com/
+o127713197056077|Outreach Of Love Church|33.2093|-97.7658||300 Cates St Ste Et|Bridgeport|TX|76426|(940) 683-3110|https://olcconnect.com
+o128251478398863|Our Lady of Fatima Catholic Church|33.3649|-97.1719|catholic|209 Peach St|Sanger|TX|76266|(940) 597-5494|http://www.sangercatholic.com
+o128367697380911|First Free Will Baptist Church of Bowie|33.5530|-97.8501|baptist|505 Strong St|Bowie|TX|76230|(940) 872-4536|https://ffwbb.org/
+o128600297525724|Granville United Church of Christ|33.7243|-97.0312|ucc|103 S Church St|Granville|IL|61326|(815) 339-2305
+o129074895267054|Nazarene Baptist Church|33.9410|-97.2785|nazarene|19766 State Hwy 32|Marietta|OK|73430|(580) 276-3598|https://mariettanaz.com
+o129218808193482|Church of Christ|33.4567|-97.7661|churchofchrist|424 E Front St|Sunset|TX|76270|(940) 366-2986
+o129758149572895|Father's House Church|33.2297|-97.6702||4337 US Highway 380|Decatur|TX|76234|(940) 627-5365|http://fathershousechurch.live/
+o130325078181542|Free Church|33.1200|-97.0260||301 Market St|Lake Dallas|TX|75065|(940) 497-6394|http://www.iamfree.church/
+o13073268057333|Cross City Church North|33.0196|-97.2030||2775 Bobcat Blvd|Trophy Club|TX|76262|(817) 267-3313|https://crosscity.church/north
+o131105584433457|Providence Chapel|33.2483|-97.2024||2225 Lovers Ln|Krum|TX|76249|(940) 482-2225|https://www.providencedenton.org
+o131549850630253|St. William Catholic Church Montague Texas|33.7839|-97.7286|catholic||Nocona|TX
+o131704513199068|Baptist Student Ministries|33.2107|-97.1463|baptist|1132 Union Cir|Denton|TX|76201|(940) 387-6331|http://untbsm.com
+o132220613795607|Prairie Point Church of the Nazarene|33.4964|-97.4738|nazarene|2198 Co Rd 345|Forestburg|TX|76263|(682) 367-4421|http://www.nazarene.org/
+o133274871790916|First Baptist Church|33.6256|-97.1429|baptist|308 E Broadway St|Gainesville|TX|76240|(940) 665-4347|http://www.belongfbg.com/
+o133275489463476|Valley View Baptist Church|33.9451|-97.6697|baptist|6159 FM103|Nocona|TX|76255|(940) 966-3318|http://www.valleyviewbaptist.com
+o133643579153938|Full Armor Fellowship|33.2394|-97.5476||1982 E Highway 380|Decatur|TX|76234|(940) 627-1544|http://www.fullarmorfellowship.com/
+o137904904099958|Trinity Fellowship Decatur|33.2321|-97.6239||2950 US Highway 380|Decatur|TX|76234|(940) 627-6131|http://tfc.org/decatur
+o13857297139787|Sanger Bible Church / Texas|33.4017|-97.1807|nondenom|13037 I-35 Frontage Rd|Sanger|TX|76266|(940) 205-4594|http://SangerBibleChurch.org/
+o139331159859597|Nueva Vida Tx|33.0346|-97.0109||1002 Fox Ave|Lewisville|TX|75067|(817) 822-5005
+o140023149851509|New Covenant Family Church of Bowie|33.5678|-97.8614||266 FM174|Bowie|TX|76230|(940) 531-4099|http://www.ncfcbowie.org/
+o142243917612144|Lighthouse Assembly of God|33.5775|-97.8178|pentecostal|2998 State Highway 59 N|Bowie|TX|76230|(940) 872-1429|http://lighthouseassembly.tv/
+o142987883616901|Northlake Bible Church|33.0985|-97.1268|nondenom||Argyle|TX|||https://northlakebible.org/
+o143044223486148|Tabernacle Baptist Church|33.6373|-97.0639|baptist|305 Co Rd 194|Gainesville|TX|76240|(940) 665-3069
+o143702208376280|Lake Dallas Church of Christ|33.1150|-97.0231|churchofchrist|502 Carlisle Dr|Lake Dallas|TX|75065|(940) 497-5510|http://lakedallaschurchofchrist.org/
+o144107821850223|Iglesia La Hermosa|33.2030|-97.1136||1112 S Woodrow Ln|Denton|TX|76205|(940) 442-6123|http://fuentedeluzdenton.org|||es
+o144174835791734|Presbyterian Church|33.7864|-97.7146|presbyterian|406 11th St|Nocona|TX|76255|(940) 825-4168|http://www.pcusa.org
+o144269736966734|Radical Remnant Ministries|33.1473|-97.0539||6557 S I-35 E|Corinth|TX|76210|(940) 263-1177|https://linktr.ee/radremministries
+o145198238198757|Corinth Sarang Prayer Center|33.1467|-97.0505||2011 Carpenter St|Corinth|TX|76208|(469) 231-2800
+o145341099864047|Iglesia Monte Sinai|33.3067|-97.6507||3988 N US Highway 287|Alvord|TX|76225|(940) 230-9691|https://youtube.com/@IGLESIAMONTESINAIIGLESIAMONTES|||es
+o145788536602310|Cornerstone Baptist Church|33.4285|-97.1718|baptist|14007 S Interstate 35|Valley View|TX|76272|(940) 726-3876
+o146237291063325|Plainview Baptist Church|33.2918|-97.3195|baptist|12205 FM1173|Krum|TX|76249|(940) 399-8682|http://www.plainviewbaptist.com
+o146954205626344|Life 365 Church|33.1813|-97.1377||201 Mission St|Denton|TX|76205|(940) 243-5433|https://life365church.org
+o147928272234830|Life In The Word Church|33.2167|-97.1364||325 W McKinney St #103|Denton|TX|76201|(214) 937-1925
+o147974340777515|Saddle Creek Cowboy Church|33.4976|-97.4772||278 Co Rd 326|Forestburg|TX|76239|(940) 768-2217|http://www.saddlecreekcowboychurch.org/
+o148596033222428|Rockhaven Church|33.0075|-97.2630|nondenom|2297 Litsey Rd|Roanoke|TX|76262|(817) 430-0125|http://www.rockhavenchurch.org/
+o149413047900362|Sycamore Baptist Church|33.3270|-97.4859|baptist|133 CR-2425|Decatur|TX|76234|(940) 799-9248|https://sycamoredecatur.com/
+o149764425648205|FBC Sanger Women|33.3543|-97.1733|baptist|708 S 5th St|Sanger|TX|76266|(940) 458-7416|http://fbcsanger.com/womens-ministry
+o150424406653654|Iglesia De Dios Fe Y Verdad en Lewisville TX|33.0424|-97.0108||570 Edmonds Ln Ste 111|Lewisville|TX|75067|(214) 228-7129||||es
+o151481793279978|Fairview Church|33.1525|-97.5086||2502 Co Rd 4421|New Fairview|TX|76078|(817) 965-2040|http://wearefairview.com/
+o151495852950731|Friendship Church|33.6923|-97.5260||501 W Boggess St|St Jo|TX|76265|(940) 995-2656|http://www.friendshipchurch.com/
+o152005989454624|The Grove Church|33.1073|-97.2149||825 Sam Davis Rd|Argyle|TX|76226|(940) 274-6566|http://www.GroveChurchNTX.org/
+o152168895867743|St James Ame Church|33.2153|-97.1197|methodist|1107 E Oak St|Denton|TX|76205|(940) 387-1223|http://stjamesamechurch.homestead.com
+o152508143380765|Freedom Life Church|33.5748|-97.8563||204 Theater Rd|Bowie|TX|76230|(940) 253-1312|https://linktr.ee/FLCBowie
+o152747038422600|Real Life Church|33.6436|-97.1205||2205 US-82|Gainesville|TX|76240|(940) 665-6720|http://reallifechurch.faith/
+o153174907504672|New Vision Ministries|33.3122|-97.6549||112 Co Rd 2395|Alvord|TX|76225|(940) 389-9378|https://www.youtube.com/@New_Vision_Ministries
+o15345111866887|Redeemer Denton|33.1342|-97.0548||3201 Tower Ridge Rd|Corinth|TX|76210||http://Redeemerdenton.com/
+o15461971879167|Carter Lake Road Church of Christ|33.5474|-97.8429|churchofchrist|412 Rock Hill Rd|Bowie|TX|76230|(940) 872-3546|http://www.carterlakeroadchurchofchrist.org/
+o154770130436805|Holy Temple Church of God|33.3601|-97.1672|pentecostal|211 Kirkland St|Sanger|TX|76266|(940) 458-2794
+o154848782986677|Grace Pointe Church|33.2050|-97.0847||3923 Morse St|Denton|TX|76208|(940) 323-1036|http://gracepointe.net
+o155512217790989|Iglesia Reino de Dios|33.3582|-97.2418||7050 FM 455|Sanger|TX|76266|(940) 453-2459||||es
+o155536933913018|Iglesia Del Nazareno Jesucristo Es El Camino|33.2326|-97.6031||308 S Workman Rd|Decatur|TX|76234|(940) 627-2768|http://jesucristoeselcaminotx.wordpress.com/|||es
+o156469274252340|Grace Fellowship Church|33.1572|-97.6961||2964 TX-114|Paradise|TX|76073|(940) 969-2427|https://www.youtube.com/@GFChurch
+o157140795897071|Redeemer Church - Wise County|33.2179|-97.8297||1301 Main St|Bridgeport|TX|76426|(940) 394-0245|http://wiseredeemer.org/
+o157141233656717|Reach Church Denton|33.2534|-97.1260|baptist|526 Hercules Ln|Denton|TX|76209|(940) 565-9218|https://www.reachchurchdenton.org/
+o158090075420856|U Turn World Ministries|33.3750|-97.9083||2885 FM 2127|Chico|TX|76431|(940) 644-0051|http://www.utwm.org
+o158239904968775|Christ Freedom Church|33.0073|-97.0260||1250 W Round Grove Rd|Lewisville|TX|75067||http://www.christfreedomchurch.org/
+o158241219035600|North Texas Church of Christ|33.1019|-97.2399|churchofchrist|1290 FM 407|Northlake|TX|76247|(940) 648-2888|http://www.NTXCOC.com/
+o158322407378859|First United Methodist Church|33.3607|-97.1742|methodist|115 N 5th St|Sanger|TX|76266|(940) 458-7423|https://firstumcsanger.com/
+o158562494138592|Bible Baptist Church|33.0889|-97.3060|baptist|415 Leuty Ave|Justin|TX|76247|(940) 648-3916|http://www.youtube.com/@BibleBaptistChurchofJustin
+o159481570294956|Faith Lutheran Church|33.6460|-97.1146|lutheran|1823 Luther Ln|Gainesville|TX|76240|(940) 668-7147|http://faithgainesville.net/
+o161778364066787|Covenant Baptist Church|33.3131|-97.1269|baptist|6933 FM 2164|Sanger|TX|76266|(940) 222-8844|http://www.covenantdenton.org/
+o161970199704407|Central Christian Church|33.7903|-97.7265||300 Cooke St|Nocona|TX|76255|(940) 825-3794|http://www.disciplesnocona.org/
+o163411259577030|Vista Ridge Church of Christ|33.0206|-97.0089|churchofchrist|1727 S Edmonds Ln|Lewisville|TX|75067|(972) 436-6700|http://vrcc.net
+o163643965453794|First Baptist Church|33.7914|-97.1440|baptist|19266 US-77|Thackerville|OK|73459|(580) 276-7416
+o164168643650806|Denton Apostolic fellowship church|33.2422|-97.1614|pentecostal|2801 N Bonnie Brae St|Denton|TX|76207|(940) 465-5782
+o165286659305160|New Life Church|33.3002|-97.1522||1350 Milam Rd E|Sanger|TX|76266|(940) 458-3310|http://www.newlifedenton.org
+o165557776731140|River ALIVE|33.6257|-97.1279||1612 E Broadway St|Gainesville|TX|76240|(940) 668-8627|http://riveralive.org/
+o167014956261597|Marysville Baptist Church|33.7705|-97.3343|baptist|462 Co Rd 462|Muenster|TX|76252|(940) 736-6026
+o167106547650998|Compass Christian Church|33.0137|-97.2067||601 Parkview Dr|Roanoke|TX|76262|(817) 491-5949|http://www.mycompasschurch.com/
+o167425689808942|Northlake Bible Church|33.1131|-97.2405|nondenom|821 Hawks Way|Northlake|TX|76226|(940) 283-0910|http://www.northlakebible.org
+o167584991622686|Westminster Presbyterian Church|33.6285|-97.1433|presbyterian|315 E Scott St|Gainesville|TX|76240|(940) 665-5164|http://www.wpcgtx.org/
+o167945987945696|Lake Cities United Methodist|33.1217|-97.0251|methodist|300 E Hundley Dr|Lake Dallas|TX|75065|(940) 321-6100|http://www.lakecitiesumc.org/
+o171213036614569|Open Arms Christian Church|33.6831|-97.1716||1829 FM-1202|Gainesville|TX|76240||http://www.oacc1.net/
+o172064084273360|St. Peter Church|33.0178|-97.2630||15701 Cleveland Gibbs Rd|Roanoke|TX|76262|(817) 491-2010|http://www.stpeterfw.org/
+o172854491094854|St Nicholas Episcopal Church|33.0222|-97.1045|episcopal|4800 Wichita Trail|Flower Mound|TX|75022|(972) 318-7070|https://www.youtube.com/channel/UC0Y_F5Han-NvmNIEswcSj1Q
+o173020248341526|The Light Church|33.0782|-97.1272||970 Terrace Dr|Lantana|TX|76226|(813) 787-0486
+o173047452273230|Charisma City|33.2389|-97.0502||5101 E University Dr|Denton|TX|76208|(940) 217-6098|https://linktr.ee/CharismaCityDenton
+o173629525007864|Bethel Baptist Church|33.7857|-97.7190|baptist|310 7th St|Nocona|TX|76255|(940) 825-3577|http://www.bethelbaptistnocona.org/
+o174766150033785|First Church of Christ, Scientist|33.2222|-97.1287||402 Texas St|Denton|TX|76201|(940) 387-1827|http://www.christiansciencedenton.com/
+o176218574101855|First Christian Church|33.0342|-97.0079|disciples|880 Fox Ave|Lewisville|TX|75067|(972) 436-2120|http://www.fcclewisville.org
+o17696065965720|Deeper Life Bible Church|33.0409|-97.0296|nondenom|1368 W Main St|Lewisville|TX|75067|(469) 939-6994|https://www.deeperlifelewisville.org/
+o17802637705404|Flower Mound United Methodist Church|33.0389|-97.0941|methodist|3950 Bruton Orand Blvd|Flower Mound|TX|75022|(972) 355-2711|http://www.fmumc.org/
+o179676825638883|Greater Community Church|33.0545|-97.4722|nondenom|190 N Main St|Rhome|TX|76078|(817) 636-2297
+o181170257276336|Son Rise Church and Ministries|33.0084|-97.0004||411 Creekwood Ln|Lewisville|TX|75067|(972) 315-0907|http://www.mysonrisechurch.com/
+o181972253111744|Gainesville Bible Church|33.6305|-97.1076|nondenom|601 N Radio Hl Rd|Gainesville|TX|76240|(940) 668-2781|http://www.gainesvillebiblechurch.com/
+o182386435695759|Lewisville Lighthouse Church|33.0305|-97.0274||1301 S Old Orchard Ln|Lewisville|TX|75067|(972) 436-0625|http://www.lewisvillelighthouse.org/
+o182851215838905|Saint Jo Church of Christ|33.6933|-97.5213|churchofchrist|103 W Williams St|St Jo|TX|76265|(940) 995-2538|http://www.saintjochurchofchrist.weebly.com/
+o182907682904346|Full Gospel Western House of Refuge|33.6619|-97.8994|pentecostal|7454 US-81|Bowie|TX|76230|(940) 841-3715
+o183102996158973|First Baptist Church|33.0101|-97.4870|baptist|1572 FM 3433|Newark|TX|76071|(817) 489-2932|http://fbcnewarktx.org/
+o185184555906080|Shady Shores Baptist Church|33.1273|-97.0309|baptist|401 N Shady Shores Dr Ofc|Lake Dallas|TX|75065|(940) 321-6463|http://www.shadyshoresbaptist.org
+o185456353774732|First Presbyterian Church|33.0345|-97.0109|presbyterian|1002 Fox Ave|Lewisville|TX|75067|(972) 436-6578
+o186078689151996|Iglesia Hispana Adventista del Septimo Dia de Lewisville Tx|33.0227|-97.0125|adventist|1720 Edmonds Ln|Lewisville|TX|75067|(972) 704-9116||||es
+o18624476518952|Cornerstone Bible Church|33.2133|-97.6050|nondenom|2496 S Deer Park Rd|Decatur|TX|76234|(940) 627-3751|http://iamcbc.info/
+o186259225563832|Dwell|33.1340|-97.0554||3201 Tower Ridge Dr|Corinth|TX|76210|(940) 321-0488
+o187731900304484|Fellowship At The Ranch Church|33.1387|-97.2447||9428 Ed Robson Cir|Denton|TX|76207|(940) 240-0011|http://www.FellowshipAtTheRanchChurch.com/
+o187980091171011|Saint Philip The Apostle Catholic|33.0575|-97.0467|catholic|5232 Prairie Creek Dr|Flower Mound|TX|75028|(972) 539-8148|http://www.stcatherine.org
+o188617254997289|Freedom Fellowship|33.0010|-97.2191||100 Dorman Rd|Roanoke|TX|76262|(817) 490-6500|http://fforinfo.com/
+o189292005587970|City Church|33.1992|-97.6036||3483 S FM-51|Decatur|TX|76234|(940) 202-9512|http://wearecitychurch.org/
+o189633436878953|Grace Connections Church|33.1942|-97.1215||723 S I-35E|Denton|TX|76205|(214) 334-2081|http://www.grace-connections.org/
+o189850069645412|New Frontier Cowboy Church|33.0766|-97.6360||354 Co Rd 4690|Boyd|TX|76023|(940) 371-9853
+o190129123190871|Krum church of Christ|33.2653|-97.2400|churchofchrist|319 N 3rd St|Krum|TX|76249|(940) 482-6763|http://www.krumchurchofchrist.com/
+o190541399235167|EnVision Community - FCC Denton|33.2275|-97.1441||1203 Fulton St West Entrance|Denton|TX|76201|(940) 566-4990|http://envisiondenton.org/
+o191363678379874|Vista Ridge Vineyard Church|33.0723|-97.0153|nondenom|359 Lake Park Rd Ste 118|Lewisville|TX|75057|(972) 219-7654|http://www.vrvineyard.org
+o191710145533648|Community Church|33.2339|-97.6257|nondenom|2840 US-380|Decatur|TX|76234|(940) 627-1006|http://www.ccdecatur.org
+o191802727902406|Living Waters Fellowship Church|33.2967|-97.8018||205 N Davis|Chico|TX|76431|(940) 644-2373|http://livingwatersofchico.webs.com
+o192931553539658|Ultimate Life Church|33.2114|-97.1328||420 S Locust St|Denton|TX|76201|(940) 240-6717|http://www.ulifec.org/
+o192974781316054|Northcrest Community Church|33.0143|-97.0359|nondenom|2120 S Garden Ridge Blvd|Flower Mound|TX|75028|(972) 539-2348
+o193917473752440|Cross and Crown Church|33.0097|-97.2503||1100 Litsey Rd|Roanoke|TX|76262|(682) 502-4075|http://www.crossandcrowntx.church/
+o195505971351692|Victory Church|33.5528|-97.8522||518 Hutchinson St|Bowie|TX|76230|(940) 233-2622
+o196876108527013|Hope Church|33.1000|-97.4618||333 Illinois St|Rhome|TX|76078|(940) 371-7368|http://hopemontgomery.com
+o197164897740933|Zion Valley Cumberland Presbyterian Church|33.3141|-97.7333|presbyterian|2684 FM-1655|Chico|TX|76431
+o197556962947933|Mount Olive First Baptist Church|33.6301|-97.1515|baptist|617 Mill St|Gainesville|TX|76240|(940) 665-9520|https://www.mo1bc.org/
+o198807094645686|Iglesia Bautista Nueva Vida|33.7797|-97.7252|baptist|609 Montague St|Nocona|TX|76255|(940) 872-7701||||es
+o198827644270918|Eagle Believers Int. Church|33.0455|-97.0335|||Lewisville|TX|75067|(972) 420-7806
+o199755478550247|Eastside Nazarene Church|33.6136|-97.1054|nazarene|1415 Radio Hl Rd|Gainesville|TX|76240|(940) 665-1351|http://nazarene.org/
+o199885092555926|U-Turn World Ministries|33.2981|-97.7943||306 TX-101 Ste 200|Chico|TX|76431|(940) 644-5555|http://www.utwm.org/
+o200571301850346|Iglesia Camino de Fe|33.2091|-97.7653||300 Cates St|Bridgeport|TX|76426|(682) 307-2062|https://www.twinoaksag.org/iglesiacaminodefe|||es
+o202443282373048|Lake Bridgeport Baptist Church|33.2146|-97.8280|baptist|1301 N Main St|Bridgeport|TX|76426|(940) 683-5787
+o202836835987463|Hilltop Church Of Christ|33.0045|-97.2196|churchofchrist|341 Dorman Rd|Roanoke|TX|76262|(817) 491-4810|http://www.hilltopchurchofchrist.net
+o203462008089842|Southside Baptist Church|33.5572|-97.8531|baptist|311 W Wilbarger St|Bowie|TX|76230|(940) 872-2793|http://southsidebowie.weebly.com/
+o205563201109627|House of Prayer|33.0019|-97.4965||257 Co Rd 4859|Newark|TX|76071|(817) 489-3638|http://houseofprayerchurchnewark.com/
+o206286654175133|Living Word Church|33.3585|-97.6961||105 N ONeil St|Alvord|TX|76225|(940) 427-3471
+o206740432529942|St Paul's Episcopal Church|33.6245|-97.1417|episcopal|415 E California St|Gainesville|TX|76240|(940) 665-4705|http://www.stpaulsgainesville.com/
+o20885857189594|Sivells Bend United Methodist Church|33.8437|-97.2304|methodist|16028 FM1201|Gainesville|TX|76240|(832) 444-2042
+o209895341602851|Arise Baptist Church|33.2597|-97.2292|baptist|805 E McCart St|Krum|TX|76249|(940) 368-8900
+o2116256298608|Cattle Ministry|33.2342|-97.1040||2300 E University Dr|Denton|TX|76209|(940) 297-6861|http://dbcm.org/denton/cattle-ministry
+o211816656528701|The Parish Church|33.1604|-97.1355||201 W Ryan Rd|Denton|TX|76210|(405) 650-7606|http://dentonparish.com/
+o212537371543501|First Baptist Church of Cottondale|33.0697|-97.7053|baptist|145 County Road 3355|Paradise|TX|76073|(940) 433-5539|http://fbccottondale.com/
+o21265864183059|Crafton Baptist Church|33.3694|-97.9043|baptist|2590 FM2127|Chico|TX|76431|(940) 644-5468
+o212853126755620|Iglesia Alfa y Omega|33.2359|-97.5907||414 W Mill St|Decatur|TX|76234|(214) 636-0409||||es
+o213290842089556|Collective Church|33.0032|-97.2271||104 Houston St|Roanoke|TX|76262|(682) 514-9063|https://collectivechurch.net
+o214789145657169|The Journey Church of Gainesville|33.6236|-97.1452||206 S Dixon St|Gainesville|TX|76240|(940) 580-3585|http://www.yourjourneyonline.com
+o215520309021575|Zion Chin Baptist Church|33.0310|-97.0272|baptist|1301 S Old Orchard Ln|Lewisville|TX|75067|(214) 971-3130|https://www.surveymonkey.com/r/ZXWQYM8
+o21565654347012|Fire Nation Dallas|33.0434|-97.0103||534 S Edmonds Ln|Lewisville|TX|75067|(832) 507-2123|http://Ptiministries.org/
+o215892943198017|Faith Filled Church|33.0360|-97.0107||1010 Edmonds Ln Ste 109|Lewisville|TX|75067|(940) 765-6342|http://Faithfilledministry.com/
+o215971632924355|Presbyterian Denton Pbhd|33.2177|-97.1667|presbyterian|3000 N I-35|Denton|TX|76201|(940) 387-2299|http://www.cityofdenton.com/
+o216491603404026|Deliverance Temple of Praise Church - DTOP|33.2104|-97.1312|pentecostal|204 E Prairie St|Denton|TX|76201|(682) 231-0202|http://www.dtopchurch.com/
+o217022497703843|Life Fellowship Church Denton|33.2099|-97.0809||4663 E McKinney St|Denton|TX|76208|(940) 387-2014|http://lifefellowshipdenton.org/
+o217447918126045|Newark Church of Christ|33.0012|-97.4836|churchofchrist|205 Mellown St|Newark|TX|76071|(817) 489-2658
+o218516951888522|James Davis Ministries|33.1950|-97.0908||2501 Spencer Rd|Denton|TX|76205|(214) 724-8733|http://www.jamesdavisministries.org/
+o219055515134568|First Baptist Church Corinth|33.1350|-97.0594|baptist|3033 Meadowview Dr|Corinth|TX|76210|(940) 321-5672|http://fbccorinth.org/
+o220553695025134|Friendship Church Denton|33.2297|-97.1874||3813 W University Dr|Denton|TX|76207|(940) 600-8330|http://www.fcdenton.org/
+o220774514542861|Denton Chinese Church|33.2175|-97.1438||409 Fulton St|Denton|TX|76201|(940) 898-1511|http://www.bibledcc.org/|||zh
+o221459269673906|Mountain Springs Fellowship Bible Church|33.4540|-97.0413|nondenom|14777 S FM 372|Valley View|TX|76272|(940) 637-2371|http://www.msfbc.net/
+o222288292093406|The Cross Timbers Hope Center|33.2173|-97.1356||312 W McKinney St|Denton|TX|76201|(940) 240-5100|https://crosstimberschurch.org
+o222311063848730|Christian Gathering|33.4897|-97.1646||301 Center St|Valley View|TX|76272|(940) 726-6210
+o22262598882573|Grace Bible Church|33.3629|-97.1729|nondenom|311 N 4th St|Sanger|TX|76266|(940) 458-4355|http://gracebiblesanger.com
+o222797054811886|Latter House Glory Tabernacle|33.2030|-97.0836||621 S Mayhill Rd|Denton|TX|76208|(940) 268-4713
+o22307043338492|Nocona Hills Community Church|33.8385|-97.6235|nondenom|104 Nocona Dr|Nocona|TX|76255|(940) 825-5285|http://nhcommunity-church.com/
+o22347802165128|UBOC Unified Body Of Christ|33.1755|-97.5594||309 Co Rd 4228|Decatur|TX|76234|(817) 980-1981|http://www.ubocchurch.com/
+o223516648306339|Argyle Community Church|33.0737|-97.2077|nondenom|6601 Canyon Falls Dr|Flower Mound|TX|76226|(940) 294-7044|http://www.argylecommunitychurch.com/women
+o22388226710404|Central Baptist Church|33.2922|-97.7387|baptist|4793 FM 1810|Chico|TX|76431|(940) 644-5647|https://www.centralbaptistchico.org
+o223995652876872|Iglesia Fuente De Luz|33.2031|-97.1124||1108 S Woodrow Ln|Denton|TX|76205|(940) 222-7300||||es
+o225860258535542|Flatwood Baptist Church|33.1392|-97.6182|baptist|881 Co Rd 4380|Decatur|TX|76234|(940) 210-1473
+o225900222150530|Faith Baptist Church|33.2313|-97.6296|baptist|2882 US-380|Decatur|TX|76234|(940) 399-1699|http://FaithDecatur.com/
+o226012807278289|Chisholm Trail Church|33.0265|-97.4788||300 Chisholm Creek Pkwy|Rhome|TX|76078|(817) 638-5511|http://www.chisholmtrailchurch.org/
+o227290922971865|Bolivar Baptist Church|33.3603|-97.2369|baptist|6690 FM-455 W|Sanger|TX|76266|(940) 458-3082|http://www.bolivarbaptist.church/
+o22771210372115|Ignite Church Denton|33.2319|-97.1339||1919 N Elm St|Denton|TX|76201|(940) 488-9918|http://ignitechurches.org/
+o227880109614016|St. Paul Lutheran Church and University Center|33.2202|-97.1338|lutheran|703 N Elm St|Denton|TX|76201|(940) 387-1575|http://splcdenton.org/
+o228352606215629|First Baptist Church|33.0942|-97.9944|baptist|11461 TX-199|Jacksboro|TX|76426|(940) 389-7665|http://fbcjoplintx.org/
+o229430843082794|Redeeming Life Church|33.1579|-97.0636||1406 N Corinth St Ste 406|Corinth|TX|76208|(972) 795-8447
+o23023031709071|Forestburg Church of Christ|33.5292|-97.5568|churchofchrist|16969 FM 455|Forestburg|TX|76239|(940) 666-3527|http://www.forestburgchurchofchrist.com/
+o231134532356800|Saint Jo First Assembly of God|33.7020|-97.5204|pentecostal|431 FM 677 N|St Jo|TX|76265|(281) 794-2077
+o231189711981962|Mision Templo Bethel AD|33.2494|-97.0916||3350 Deerwood Pkwy|Denton|TX|76208|(940) 208-1628|http://www.misionbethel.com/|||es
+o231428495001537|Christ Is King Church|33.1012|-97.1775||600 FM-407 E|Argyle|TX|76226|(253) 632-2750|http://Christiskingchurch.org/
+o231618773587018|New Life Apostolic Church|33.6437|-97.1173|pentecostal|2527 US-82|Gainesville|TX|76240|(940) 768-9494|http://nla.steeplemate.com/
+o231671805591450|Cross Point Baptist Church|33.6146|-97.1071|baptist|3190 Harris St|Gainesville|TX|76240|(940) 665-7877
+o232342716550910|Old Town Church of Christ|33.2761|-97.2298|churchofchrist|4111 FM-156 N|Krum|TX|76249|(940) 482-6027|http://www.oldtownchurchofchrist.com/
+o233374712650433|Iglesia Bíblica Reformada|33.2320|-97.1064||2000 Nottingham Dr|Denton|TX|76209||https://iglesiabiblicareformada.com/|||es
+o234168016268343|Gateway Justin|33.0188|-97.2882||3300 Championship Pkwy|Fort Worth|TX|76177||https://gatewaypeople.com/campuses/justin
+o235130939280044|Primera Iglesia Bautista Decatur|33.2446|-97.6001|baptist|1214 US-287|Decatur|TX|76234|(940) 627-5514||||es
+o235315523229810|House Of Refuge International Church|33.0409|-97.0105||650 S Edmonds Ln|Lewisville|TX|75067||http://houseofrefufelewisville.webs.com
+o235471864463317|Thackerville Oklahoma United Methodist Church|33.7916|-97.1429|methodist|19245 US Highway 77|Thackerville|OK|73459
+o235562966624046|Woodbine Baptist Church|33.6075|-97.0164|baptist|245 County Road 211|Gainesville|TX|76240|(940) 665-9344|http://www.woodbinebaptist.net
+o236708810339586|The Bay, A Community Church|33.1715|-97.8648|nondenom|20 Runaway Bay Dr|Runaway Bay|TX|76426|(940) 575-2512
+o237057090433328|Eaglepointe Church|33.1990|-97.1469||1310 Lindsey St|Denton|TX|76205|(940) 382-3246|https://eaglepointe.church/
+o238335160508699|Bezner, Flusche-Theisen Holy Sepulchre Chapel|33.6361|-97.2261||424 W Main St|Lindsay|TX|76250
+o238426561218997|General Assembly and Church Of The Firstborn|33.1737|-97.0698||3189 Swisher Rd|Denton|TX|76208||https://sixflagsweekend.com/
+o238702124223345|Valley Creek Church|33.6266|-97.1510||201 N Culberson St|Gainesville|TX|76240|(972) 539-2002|https://valleycreek.org/gainesville
+o239207014374015|Denton North Church|33.2091|-97.1332||102 Maple St|Denton|TX|76201|(214) 212-9789|http://dentonnorthchurch.com/
+o239209266957046|Gibtown Baptist Church|33.0341|-97.9236|baptist|1740 E Gibtown Rd|Poolville|TX|76487|(940) 798-3588
+o239396883674276|Intersection Church|33.2178|-97.0900||400 N Loop 288 Ste 116|Denton|TX|76209|(214) 897-4125|http://www.theintersectionchurch.org/
+o240405281055770|Movement Church|33.0294|-97.4880||1194 Co Rd 4651|Rhome|TX|76078|(817) 636-0606
+o240560094744744|Kenneth Davis|33.2116|-97.0885||3730 E McKinney St|Denton|TX|76208|(940) 323-1930|https://www.empoweredoutreachchurch.org
+o242017051241983|Iglesia Monte Moriah|33.6337|-97.1455||945 N Dixon St|Gainesville|TX|76240|(940) 668-6753|http://ag.org/|||es
+o242428840687249|The Church House at Green Valley|33.2999|-97.0737|baptist|9901 FM-428|Denton|TX|76227|(940) 391-4283|http://www.greenvalleydenton.org/
+o243262840764685|FUMC Cole Chapel|33.2130|-97.1320||201 S Locust St|Denton|TX|76201|(877) 417-4551
+o243412365389236|Iglesia Cristiana Alto Refugio Denton Texas|33.2011|-97.1222||1310 Teasley Ln|Denton|TX|76205|(401) 258-0108|http://www.youtube.com/@IglesiaCristianaAltoRefugioD|||es
+o243742928875530|Cowboy Church Of Cooper Creek|33.2772|-97.0127||3000 Rock Hill Rd|Aubrey|TX|76227|(214) 930-5483|https://cowboychurchofcoopercreek.org
+o24389750932398|Hilltop Assembly of God|33.0785|-97.6240|pentecostal|1670 E Highway 114|Boyd|TX|76023|(940) 433-5595|https://hilltopboyd.com/
+o244072366525189|Christian Faith Fellowship|33.0031|-97.2277||500 N Highway 377 Ste J|Roanoke|TX|76262|(817) 491-0624|http://www.cffchurch.com
+o245430719256652|New Life Cowboy Church|33.2242|-97.6051||1400 Deer Park Rd|Decatur|TX|76234|(469) 996-9500
+o246462692140822|Whaley United Methodist Church|33.6331|-97.1219|methodist|701 Rosedale Dr|Gainesville|TX|76240|(940) 665-5588|http://www.whaleychurch.com/
+o247133894769792|Church of Christ|33.9346|-97.1194|churchofchrist|305 S 3rd Ave|Marietta|OK|73448|(580) 276-2363|https://marietta.churchofchrist.info/
+o248261621204820|Templo de Celebracion|33.2181|-97.5684||118 CR-4010|Decatur|TX|76234|(940) 627-7772|http://templodecelebracion.com/|||es
+o248922551629172|Faith Baptist Church|33.0449|-97.3145|baptist|18030 J Cheshier Rd|Justin|TX|76247|(940) 395-4821|http://thefaithbaptist.com/
+o249722440326734|Church of Christ-Sanger|33.3604|-97.1734|churchofchrist|400 Locust St|Sanger|TX|76266|(940) 458-3145|http://www.sangerchurchofchrist.com/
+o249769121450200|Restoration Bible Church|33.2372|-97.0183|nondenom|10 Oak Bluff Dr|Cross Roads|TX|76227|(469) 628-2995|http://therbc.org
+o250154370022574|little chapel wood|33.2286|-97.1300||412 Chapel Dr|Denton|TX|76209|(940) 898-3644|http://www.twu.edu/
+o251122538849470|River Of Life Cowboy Church|33.1804|-97.8358||2337 W US Highway 380|Bridgeport|TX|76426|(817) 953-0935|http://riveroflifecowboychurch.com
+o25142773942934|Freedom Life Church|33.3571|-97.1846||1609 Duck Creek Rd|Sanger|TX|76266|(940) 300-6169|http://freedomlifechurch.org
+o251601867590770|Balsora Baptist Church|33.1185|-97.8514|baptist|108 County Road 3623|Bridgeport|TX|76426|(940) 748-2527|https://give.tithe.ly/
+o252133690586924|New Beginnings Church FM|33.0452|-97.0335||1569 W Main St|Lewisville|TX|75067|(972) 436-8900|https://linktr.ee/nbcfm_new_beginnings
+o252263463185305|Benchmark Bible Church|33.1605|-97.0738|nondenom|1251 Post Oak Dr|Corinth|TX|76210|(940) 331-6255|http://benchmarkbible.org
+o25247635063744|Flower Mound Community Church|33.0409|-97.0825|nondenom|3415 Cross Timbers Rd|Flower Mound|TX|75028|(972) 539-9341|https://www.fmcchurch.org/
+o253489608103108|EOCC. Evangelistic Outreach Christian Center|33.2479|-97.7234||1407 South 11th St.|Bridgeport|TX|62864|(618) 242-6433|http://www.evangelisticoutreach.org/
+o254392862359503|The Bridge Church Denton|33.2405|-97.0795||4582 Fishtrap Rd|Denton|TX|76208|(940) 314-6169|http://findthebridge.com/give
+o254769410952875|Remnant Church|33.2240|-97.0860||3850 Holland Ln|Denton|TX|76208|(940) 202-9790|https://www.aremnantchurch.com/
+o255222850131077|Sanger Presbyterian Church|33.3632|-97.1758|presbyterian|Seventh and Elm Streets|Sanger|TX
+o255596493338207|The Well Community Church|33.1017|-97.2041|nondenom|600 FM 407|Argyle|TX|76226|(940) 294-7055|http://www.thewellargyle.com/
+o256916453662263|First Baptist Church|33.6491|-97.3728|baptist|121 N Pecan St|Muenster|TX|76252|(940) 759-2772|http://fbcmuenster.org/
+o257676305297680|Vantage Point Church|33.0195|-97.4872||654 FM 3433|Newark|TX|76071|(817) 393-4033|http://www.vantagepointfw.com/
+o257701652109896|Greenwood Baptist Church|33.3780|-97.4761|baptist|2347 FM-1204|Decatur|TX|76234|(940) 466-7338|http://gbc-greenwood.com/
+o259331408531254|The Rock Church of Justin|33.0879|-97.3064||411 Leuty Ave|Justin|TX|76247|(940) 648-5433|http://www.therockchurchjustin.org/
+o260117964527546|First Christian Church|33.6271|-97.1456|disciples|401 N Dixon St|Gainesville|TX|76240|(940) 665-2053|http://www.fccgainesville.com/
+o261182676749454|Forestburg United Methodist Church|33.5311|-97.5570|methodist|16846 FM 455|Forestburg|TX|76239|(940) 964-2370|http://www.forestburgumc.org/
+o261218790353913|Iglesia Impacto De Amor|33.0424|-97.0099||571 S Edmonds Ln|Lewisville|TX|75067|||||es
+o261253113930816|New Life First Baptist Church|33.2711|-97.2373|baptist|12 Gregg Rd|Krum|TX|76249|(940) 482-3417|http://www.newlifefbc.com/
+o261694812908791|Jesus Christ Tabernacle|33.6438|-97.1173||2527 E Highway 82|Gainesville|TX|76240|(940) 668-7509
+o263042859463385|The Fold Church|33.6304|-97.1333||630 N Grand Ave|Gainesville|TX|76240|(940) 336-1208|http://thefoldchurchtx.com/
+o26330477498964|Living Word Teaching Center|33.1046|-97.4711||8151 US-287|New Fairview|TX|76078|(940) 231-5141|http://www.lwtcrhome.com/
+o263739218452442|Nocona First Assembly of God|33.7909|-97.7311|pentecostal|501 Baylor St|Nocona|TX|76255|(940) 825-4742
+o263857038567650|Mi Altar|33.0815|-97.0850||1000 Chinn Chapel Rd|Lewisville|TX|75077|(972) 674-7307|https://www.mialtar.org/
+o264035633663702|Messiah's Hope Church|33.0018|-97.2060||800 Trophy Club Dr|Trophy Club|TX|76262|(817) 405-9991|https://linktr.ee/messiahshopechurch
+o264217314296871|Methodist Church|33.2926|-97.7975|methodist|302 S Weatherford St|Chico|TX|76431|(940) 644-5186
+o2647071882658|Glory Of The Lord Ministries|33.0541|-97.0019||723 N Cowan Ave|Lewisville|TX|75057|(972) 567-8970|https://www.glory-ministries.org
+o265024276908429|First Baptist Church Of Wizard Wells|33.1990|-97.9702|baptist|189 Sanders St|Jacksboro|TX|76458
+o26530391506863|Ghanaian Catholic Community of DFW|33.0397|-97.3179|catholic|1921 Copper Mountain Dr|Fort Worth|TX|76247|(940) 648-0869
+o266990228555055|Montague County Cowboy Church|33.6561|-97.7353||1600 FM 455|Montague|TX|76251|(940) 894-2090|https://montaguecountycowboychurch.org/
+o267653573296845|Countryside Fellowship|33.1844|-97.4456||3803 FM-2264|Decatur|TX|76234|(940) 627-3924|http://Countrysidedecatur.com/
+o267743035880570|First Assembly of God Church|33.3547|-97.1797|pentecostal|103 Freese Dr|Sanger|TX|76266|(940) 458-7376|http://www.ag.org
+o269151371438288|Grace Community Assembly Of God|33.0169|-97.0686|pentecostal|2525 Forest Vista Dr|Flower Mound|TX|75028|(972) 724-7223|http://www.fmgrace.org
+o269929095862698|Iglesia de Cristo|33.0345|-97.0880||3740 Peters Colony Rd|Flower Mound|TX|75022|(214) 710-7282|http://iglesiadecristoflowermound.org/|||es
+o270125295878038|Hope Community Church of the Nazarene|33.2478|-97.0896|nazarene|3600 Kings Row|Denton|TX|76208|(940) 243-7837|https://www.dentonnazarene.org/
+o270646070646047|Grace Community Church - North Dallas|33.0214|-97.0355|nondenom|1471 W Corporate Dr|Lewisville|TX|75067|(469) 630-1040|http://www.gccnd.org
+o270816385076775|Mount Zion Praise Church|33.2454|-97.1153||3105 Heather Ln|Denton|TX|76209|(940) 206-2021
+o271086598312945|Lifestone Church|33.1814|-97.1377||201 Mission St|Denton|TX|76205|(940) 566-0342|http://www.lifestonechurch.com
+o271291726741823|Living Friends Church|33.0057|-97.4913|quaker|835 Central Ave|Newark|TX|76071|(817) 721-4095|http://www.youtube.com/channel/UCL5jBcVl5UTss2bxB-ej8Pw
+o271356499022936|BridgeWay Church|33.0711|-97.0952||8201 Justin Rd|Copper Canyon|TX|75077|(972) 317-9500|http://www.bwchurch.org/
+o271759171558432|Life Church 242|33.5321|-97.5570||16764 FM-455|Forestburg|TX|76239
+o272029883105056|First Baptist Church Argyle|33.1188|-97.1851|baptist|414 US-377 N|Argyle|TX|76226|(940) 464-7224|http://firstargyle.org/
+o272127627214508|First Baptist Church of Justin|33.0923|-97.2987|baptist|402 W 8th St|Justin|TX|76247|(940) 648-2773|http://www.fbcjustin.org
+o272637608982214|Creekwood Christian Church|33.0181|-97.0697||2660 Forest Vista Dr|Flower Mound|TX|75028|(972) 539-2660|http://www.creekwood.org/
+o27278864124477|The Church at Trophy Lakes|33.0018|-97.2058||800 Trophy Club Dr|Trophy Club|TX|76262|(817) 430-8818|http://www.trophylakes.org/
+o273229258855745|Newark Cornerstone Church|33.0026|-97.4884||607 Pettit Dr|Newark|TX|76071|(817) 489-2350
+o273844257838063|Gethesmane Baptist Church (Prayer Page)|33.6192|-97.1327|baptist|622 S Grand Ave|Gainesville|TX|76240|(940) 665-6310|http://www.gethsemanembc.org/
+o274057265445636|Landmark Community Church|33.1936|-97.1213|nondenom|723 S I-35E Ste 236|Denton|TX|76205|(940) 464-7224|https://us.list-manage.com/Ba2IxORJl1J
+o274473756002005|Denton Presbyterian Church|33.2069|-97.1537|presbyterian||Denton|TX
+o274862297923806|Saint Phillip Catholic Church|33.0431|-97.0437|catholic|1897 W Main St|Lewisville|TX|75067|(972) 436-9581|http://www.stphilipcc.org
+o275535545521441|First Christian Church|33.5624|-97.8356|disciples|601 E Greenwood Ave|Bowie|TX|76230|(940) 872-1446|http://www.disciples.org
+o277393887068523|Redemption Life Church of God|33.0496|-97.0012|pentecostal|365 W College St|Lewisville|TX|75057|(214) 435-4604|http://www.fretwellministries.com/
+o27803248269932|Lake Sharon Community Church|33.1403|-97.0889|nondenom|2650 Oakmont Dr|Corinth|TX|76210|(940) 321-4521|http://www.lakesharon.org
+o278901964994769|The Rock Church|33.2342|-97.7736||3078 TX-101|Bridgeport|TX|76426|(940) 394-3059|http://Therockbridgeport.com/
+o280083535243470|Faith Baptist Church|33.5523|-97.8297|baptist|1307 E Nelson St|Bowie|TX|76230|(940) 366-1983|http://www.faithwf.com
+o280117353679181|Lantana Community Church|33.0946|-97.1767|nondenom|2198 W Jeter Rd|Argyle|TX|76226|(817) 224-9200|http://www.lantana.church/
+o280936024130900|St Andrew Church of God In Christ|33.2095|-97.1248|pentecostal|608 Lakey St|Denton|TX|76205|(940) 566-0834|https://www.saint-andrew.com
+o280951359815455|Iglesia Bautista Fundamental|33.0351|-97.0091|baptist|975 Fox Ave|Lewisville|TX|75067|(972) 434-7000|http://www.ibflewisville.com/|||es
+o281024779773947|First Baptist Church Boyd|33.0815|-97.5587|baptist|140 N FM 730|Boyd|TX|76023|(940) 433-2607|http://www.fbcboyd.org/
+o281230719812778|Ridin For The Brand|33.3626|-97.2243||5926 FM 455|Sanger|TX|76266|(940) 458-3076|http://www.ridinforthebrand.org/
+o28804145370165|Iglesia Sobre La Roca|33.2382|-97.3039||15040 US Highway 380 W|Krum|TX|76249|(940) 222-7558|https://www.ministerioislr.com/|||es
+o28999364295602|Forestburg Baptist Church|33.5279|-97.5569|baptist|17065 FM 455|Forestburg|TX|76239|(940) 964-2470|http://www.forestburgbaptist.org/
+o33134250237679|Central Baptist Church|33.6359|-97.1344|baptist|1030 N Morris St|Gainesville|TX|76240|(940) 665-9815|http://www.gainesvillecbc.com/
+o33497810407582|Concord Church of Christ|33.6513|-97.0255|churchofchrist|8518 US-82|Gainesville|TX|76240|(940) 443-7879|http://www.concordchurchofchrist.org/
+o34181804169895|Victory Baptist Church|33.4042|-97.8190|baptist|4346 N State Highway 101|Sunset|TX|76270|(940) 845-5461|http://thevictorybaptistchurch.com/
+o34933364607055|First Baptist Church Lake Dallas|33.1194|-97.0303|baptist|307 S Lake Dallas Dr|Lake Dallas|TX|75065|(940) 497-1795|http://www.fbclakedallas.com/
+o35328582392358|Providence Chapel|33.2071|-97.1537||801 North Texas Blvd|Denton|TX|76201|(940) 312-3606
+o35488928123017|First Baptist Church|33.3578|-97.3949|baptist|119 Co Rd 2822|Decatur|TX|76267|(940) 466-3990|https://firstbaptistslidell.b1.church/
+o37041474085364|Heritage Builders - Legacy Page|33.0098|-97.0687||2501 Northshore Blvd|Flower Mound|TX|75028|(972) 874-8700|http://templebc.org/connect/seniors
+o3723531094410|Mosaic Baptist Church|33.0062|-97.0100|baptist||Lewisville|TX||(972) 691-3035|http://wearemosaic.com/
+o37498542616934|Anchor Christian Center|33.0845|-97.2878||120 Meadow View Dr|Justin|TX|76247
+o37828262952773|Igreja do Nazareno DFW|33.0731|-97.1273||2200 Jeter Rd E|Bartonville|TX|76226|(469) 856-9643|http://www.nazarene.org/
+o38064327518754|Abundant Life International Ministries|33.0060|-97.4910||835 Central Ave|Newark|TX|76071|(817) 710-9321|http://www.alwc.net
+o38411350239074|Iglesia Jesucristo Es La Respuesta Lewisville Tx|33.0450|-97.0336||1569 W Main St|Lewisville|TX|75067|(817) 416-2958||||es
+o38558370780913|Cross Timbers Church|33.4677|-97.0694||6134 E FM 922|Valley View|TX|76272|(469) 317-9399|http://connect2ctc.org/
+o40190747047759|Justin Church Of Christ|33.0814|-97.2980|churchofchrist|424 S Snyder Ave|Justin|TX|76247|(940) 648-2482|http://justinchurchofchrist.com
+o40325836654217|Trinity Cowboy Church of Texoma|33.5482|-97.1335||1902 E Spring Creek Rd|Gainesville|TX|76240|(940) 736-1732|https://of.deluxe.com/gateway/publish/ce4f543d-dee3-a8f0-bad1-d4cd811bd96d
+o40782830493432|Tribes Church|33.1171|-97.2281||1741 Old Justin Rd|Argyle|TX|76226|(940) 489-2558|http://www.tribes.church/
+o41477745998327|Paradise Methodist Church|33.1509|-97.6892|methodist|301 S Oak St|Paradise|TX|76073|(940) 393-2580|http://www.umc.org
+o42009600888572|First Baptist Church Thackerville|33.7319|-97.1548|baptist|19266 US Highway 77|Thackerville|OK|73459|(580) 276-7416
+o43475355324868|First Baptist Church Chico|33.2907|-97.7977|baptist|404 S Weatherford St|Chico|TX|76431|(940) 644-2433|https://www.firstbaptistchurchinamerica.org
+o4374543414214|Restoration Community Church|33.6302|-97.1512|nondenom|621 N Culberson St|Gainesville|TX|76240|(940) 612-5165|http://rcommunity.church/
+o44217826028224|Eastside Church of Christ|33.2339|-97.1108|churchofchrist|2109 Shawnee St|Denton|TX|76209|(940) 382-3351|http://www.eastsidechurchofchristdenton.org
+o44666852234974|Christ Tabernacle Pentecostal Church|33.9805|-97.1279|pentecostal|11101 Pugh Rd|Marietta|OK|73448|(580) 276-3458|https://tinyurl.com/ChristTabernaclePod
+o45136643667303|Calvary Baptist Church|33.5562|-97.8472|baptist|204 Decatur St|Bowie|TX|76230|(940) 872-3214|http://www.cbcbowie.com/
+o4546046551351|United Methodist Church|33.6631|-97.7205|methodist|11200 TX-59|Montague|TX|76251
+o45567030792067|Bonita Baptist Church|33.7584|-97.5966|baptist|3396 FM1815|Nocona|TX|76255|(940) 987-3459
+o46487952710287|Trinity Chapel|33.3470|-97.1779||1199 Cowling Rd|Sanger|TX|76266|(940) 458-2628|http://www.trinitychapelsanger.com
+o47584525519569|Grace Baptist Church|33.0215|-97.6691|baptist|171 Co Rd 4797|Boyd|TX|76023|(940) 433-6605|https://www.gbcstown.org/
+o48661121735644|Calvary Chapel Denton|33.1961|-97.1464|nondenom|1905 McCormick St|Denton|TX|76205|(940) 380-0005|http://www.calvarydenton.com
+o50263855545589|Flower Mound Korean Church|33.0104|-97.0317||200 Flower Mound Rd|Flower Mound|TX|75028|(214) 513-7707|http://fmkchurch.com|||ko
+o51164269254509|Victory Life Tabernacle|33.6372|-97.1054||1100 N Radio Hl Rd|Gainesville|TX|76240|(940) 736-0241|https://www.vltchurch.com/
+o51252875040899|Resurrection Anglician Church|33.0371|-97.0786||3121 Cross Timbers Rd Ste 114|Flower Mound|TX|75028|(972) 355-0111|http://resurrectiontexas.com
+o51634162032305|Pleasant Grove Bible Church|33.0409|-97.5828|nondenom|1064 County Road 4679|Boyd|TX|76023|(817) 323-3453|https://pgbiblechurch.org/
+o51884764921659|Waters Edge Fellowship|33.3761|-97.1795||3003 Belz Rd|Sanger|TX|76266|(940) 458-4769|http://watersedgefellowship.com
+o51895858679014|New Life Baptist Church|33.7901|-97.7186|baptist|700 E Willow St|Nocona|TX|76255|(940) 825-4940
+o52300515066277|New Hope Fellowship Church|33.3264|-97.8089||1527 State Highway 101|Chico|TX|76431|(817) 523-1687|http://NHFChico.com/
+o54035835207025|Cooke County Cowboy Church|33.6524|-97.0305||8207 US-82|Gainesville|TX|76240|(940) 367-0849|http://www.cookecountycowboychurch.com/
+o54621018949774|Ponder Global Methodist Church|33.1789|-97.2810|methodist|104 Remington Park Ln|Ponder|TX|76259|(940) 479-8111|http://www.pondergmc.org/
+o55818421094581|Era Community Church|33.4937|-97.2874|nondenom|201 Bolivar Rd|Era|TX|76238|(432) 215-8012
+o5607128215314|Western Star Cowboy Church|33.0102|-97.6974||790 Co Rd 3696|Springtown|TX|76082|(903) 444-6220|http://wscctx.org/
+o56515719360053|Just Jesus Church|33.1675|-97.8705||513 Port O Call Dr|Runaway Bay|TX|76426|(940) 373-1065|https://www.myjjc.org/
+o56557155942501|Bible Baptist Church|33.2087|-97.7426|baptist|184 Cuba Rd|Bridgeport|TX|76426|(940) 683-2552|http://bbcbridgeport.com/
+o5931488114660|Rock Island Family Church|33.0757|-97.5779||545 W Rock Island Ave|Boyd|TX|76023|(940) 433-8200|http://www.rifc.net/
+o5936375694845|Grace Baptist Church|33.0011|-97.4817|baptist|130 FM718|Newark|TX|76071|(817) 489-2648|http://www.gracebaptist.org
+o59594908504681|International Christian Church|33.0490|-97.0471||1141 College Pkwy|Flower Mound|TX|75028|(214) 704-9496|https://icctexas.org/
+o59876919529967|Garden Ridge Church of Christ|33.0433|-97.0365|churchofchrist|102 N Garden Ridge Blvd|Lewisville|TX|75067|(972) 221-3561|http://www.grymonline.org/
+o60032957434982|El Camino Baptist Church|33.0422|-97.0019|baptist|425 W Purnell St|Lewisville|TX|75057|(972) 436-1414|https://www.ministerioelcamino.com/
+o61163701193630|Ministry Chin Refugee|33.0331|-97.0122||1020 Fox Ave|Lewisville|TX|75067|(972) 221-3249|http://lewisvillechin.org
+o61558436267198|First Christian Church|33.1500|-97.6875|disciples|104 W 4th Ave|Paradise|TX|76073|(940) 799-9477|http://sites.google.com/site/fccwisecounty/
+o64134840572284|Risen Church|33.2402|-97.1309||2810 N Locust St apt c|Denton|TX|76209||http://risendenton.com/
+o65568376359767|New Life Bible Church|33.6235|-97.0969|nondenom|3901 E Broadway St|Gainesville|TX|76240|(940) 665-7227|http://www.newlifebible.com/
+o66697613765345|Sanger Bible Church|33.3178|-97.1807|nondenom|13037 I-35 N|Sanger|TX|76266|(940) 205-4594|https://SangerBibleChurch.org/
+o66728915132263|Unchained Prison Ministries and Biker Church|33.2945|-97.7972||109 S Weatherford St|Chico|TX|76431|(940) 577-6014
+o6941096809588|Stony United Methodist Church|33.2235|-97.3544|methodist|13911 Old Stoney Rd|Ponder|TX|76259|(469) 278-6281|http://StonyUMC.org/
+o70325827579683|Denia Community Church|33.1933|-97.1255|nondenom|610 S Interstate 35 E|Denton|TX|76205|(940) 387-6085|http://deniachurch.com/
+o71748590942245|Bible Church at Bethel Ranch|33.3850|-97.2575|nondenom|12413 FM 2450|Sanger|TX|76266|(954) 815-2937|http://biblechurchatbethelranch.org/
+o72589408476186|RISE Church|33.2193|-97.5861||1901 S Trinity St|Decatur|TX|76234|(940) 627-2200|http://www.risechurchdecatur.com/
+o72859414456674|Southside Baptist Church|33.6111|-97.1320|baptist|1302 S Clements St|Gainesville|TX|76240|(940) 665-5277|https://www.sbc.net/
+o73098121406606|Church In Denton|33.2182|-97.1598|nondenom|411 Thomas St Bldg 2|Denton|TX|76201|(940) 276-2232|https://www.churchindenton.org
+o73687969107095|Templo Vida Nueva|33.1903|-97.1413||2417 Bernard St|Denton|TX|76205|(940) 382-9285|http://vidanuevadenton.com/|||es
+o76585457311495|The Gathering at Sanger PCG|33.3470|-97.1776||1199 Cowling Rd|Sanger|TX|76266
+o76949872688105|The Church At Pecan Creek|33.2023|-97.1133|baptist|1811 Shady Oaks Dr Ste 105|Denton|TX|76205|(469) 630-3304|https://www.thechurchatpecancreek.com/
+o7761134986149|Stoneburg Baptist Church|33.6729|-97.9037|baptist|8266 US-81|Bowie|TX|76230|(940) 781-3676|http://StoneburgBaptist.com/
+o78480753365621|Wise County Cowboy Church|33.2312|-97.5529||2070 Old Denton Hwy|Decatur|TX|76234|(940) 627-1466|https://linktr.ee/8secondstogloryministry
+o7908119812433|Primera Iglesia Bautista de Gainesville Texas|33.6452|-97.1161|baptist|1911 Luther Ln|Gainesville|TX|76240|(940) 634-9684|https://www.primera-iglesiabautistagainesville.org/|||es
+o80776104401087|The Church Of God|33.0761|-97.5752|pentecostal|513 W Rock Island Ave|Boyd|TX|76023|(817) 228-6215
+o80964064546677|Grace Friendship Baptist Church|33.6460|-97.1144|baptist|1816 Luther Ln|Gainesville|TX|76240|(940) 668-6363
+o82785653233289|Thackerville Community Church|33.7928|-97.1435|nondenom|19164 US Highway 77|Thackerville|OK|73459|(580) 276-6311|https://www.tccok.org/
+o83360970644240|First Baptist Church|33.2135|-97.6011|baptist|1200 Preskitt Rd|Decatur|TX|76234|(940) 627-3235|http://www.firstdecatur.us
+o84255437934936|No Boundaries Cowboy Church|33.0551|-97.5089||601 Old Base Rd|Aurora|TX|76078|(940) 300-3384
+o84456225670058|Gospel Light Baptist Church|33.3829|-97.1761|baptist|802 Utility Rd|Sanger|TX|76266|(940) 300-1147
+o85686208841380|Harvest Metropolitan Community Church|33.2382|-97.1975|nondenom|2281 N Masch Branch Rd Ste 100|Denton|TX|76207|(940) 484-6159|https://visitmccchurch.com/our-churches/mcc-churches-in-the-united-states/mcc-churches-in-tx/harvest-mcc
+o86848756821233|Oak Hills Community Church|33.0950|-97.1912|nondenom|101 Frenchtown Rd|Argyle|TX|76226|(940) 464-3270|https://ohcc.churchcenter.com/unproxy/registrations/events/2895654
+o87738122896642|Dominion Word|33.1968|-97.1233|pentecostal|1108 Dallas Dr|Denton|TX|76205|(940) 566-3663|http://www.DominionWord.com/
+o88933724521972|Rushing Wind Denton|33.1531|-97.0629||5920 S I-35E|Corinth|TX|76210
+o88961204438491|Iglesia Profetica Antioquia|33.2335|-97.1173||1201 E University Dr|Denton|TX|76209|(817) 501-2722||||es
+o90237420585788|St James CME Church|33.6279|-97.1488||430 Throckmorton St|Gainesville|TX|76240|(940) 665-4732|http://stjamescmechurch.org/
+o90810957452466|Lifegate Church Denton|33.2493|-97.0915||3350 Deerwood Pkwy|Denton|TX|76208|(940) 382-8500|http://www.mylifegate.org
+o91491527347354|Gospel Life Teens|33.1989|-97.6051|baptist|3483 FM-51|Decatur|TX|76234||https://pushpay.com/p/eagledrivebaptist
+o91910539440770|United Presbyterian Church of Montague County|33.5651|-97.8453|presbyterian|300 W Nelson St|Bowie|TX|76230|(940) 872-2303|http://upcomc.org/
+o92564292283540|First Methodist Church Bridgeport|33.2028|-97.7494|methodist|608 17th St|Bridgeport|TX|76426|(940) 683-2780|https://www.firstmethodistbridgeport.org/
+o94807360517666|Faith Community Church|33.1710|-97.7104|nondenom|2228 W Highway 114|Paradise|TX|76073|(940) 683-0075|http://www.nonprofitfacts.com/TX/Faith-Community-Church-3.html
+o9504979202527|Abundant Life Pentecostal Church|33.7854|-97.7179|pentecostal|710 E Pecan St|Nocona|TX|76255|(940) 867-0084|http://www.alcnocona.com
+o95170407408813|Dawn Baptist Church|33.3589|-97.1793|baptist|1010 Wood St|Sanger|TX|76266|(806) 258-7330
+o97143739234144|Ascension and St. Mark Anglican Church|33.2335|-97.6985|episcopal|5094 US Hwy 380|Decatur|TX|76426|(940) 683-6321|http://www.asmwise.org/
+o98175218954454|First United Methodist Church|33.7897|-97.7247|methodist|200 Grayson St|Nocona|TX|76255|(940) 825-3785|https://www.youtube.com/playlist
+o98290549216469|Gainesville Seventh-Day Adventist Church|33.6647|-97.1476|adventist|3411 N Weaver St|Gainesville|TX|76240|(940) 668-8687|http://www.adventist.org/
+o98858619418494|Paradise Church of Christ|33.1493|-97.6883|churchofchrist|500 Main St|Paradise|TX|76073|(940) 969-2046|http://www.church-of-christ.org
+o99210851588711|Open Worship|33.2126|-97.1320||111 E Sycamore St|Denton|TX|76201|(940) 382-5478|http://openfumc.com/
+r11821037|First Bptist Church|33.9382|-97.1208|baptist|402 West Main Street|Marietta|OK|73448|(580) 276-2125|http://mariettafirst.com/
+r9032678|Central Baptist Church|33.2346|-97.1378|baptist|2221 N Carroll Blvd|Denton|TX|76201|(940) 382-6969|http://www.cbcdenton.com/
 r9038716|First Denton|33.2247|-97.1491|baptist|1100 Malone Street|Denton|TX|76201|(940) 382-2577|https://www.firstdenton.org/
 w1042584873|Saint John Paul II University Parish|33.2061|-97.1471|catholic|909 McCormick Street|Denton|TX|76201|(940) 566-0004|https://jp2denton.org/
-w1078546390|Chinn's Chapel United Methodist Church;Chinn Chapel|33.0816|-97.0846|methodist|1000 Chinn Chapel Road|Lewisville|TX|75077
-w1078874118|Trietsch Memorial United Methodist Church|33.0684|-97.0634|methodist|6101 Morriss Road|Flower Mound|TX|75028
+w1078546390|Chinn's Chapel United Methodist Church;Chinn Chapel|33.0816|-97.0846|methodist|1000 Chinn Chapel Road|Lewisville|TX|75077|(972) 317-4094|http://www.chinnschapel.org
+w1078874118|Trietsch Memorial United Methodist Church|33.0684|-97.0634|methodist|6101 Morriss Road|Flower Mound|TX|75028|(972) 539-8547|https://www.youtube.com/playlist
 w1119485161|Good Shepherd Catholic Church|33.9391|-97.1243|catholic|200 Northwest 8th Avenue|Marietta|OK|73448|(580) 276-9604
-w1151129900|Singing Oaks Church of Christ of Denton|33.2138|-97.0937|churchofchrist|101 Cardinal Drive|Denton|TX|76209
+w1151129900|Singing Oaks Church of Christ of Denton|33.2138|-97.0937|churchofchrist|101 Cardinal Drive|Denton|TX|76209|(940) 387-4355|http://www.singingoaks.org/
 w1179651155|Mission Denton|33.2061|-97.1125||820 South Woodrow Lane|Denton|TX|76205||https://www.missiondenton.org
-w1193054344|First United Methodist Church|33.0448|-97.0153|methodist|907 West Main Street|Lewisville|TX||(972) 436-2533|https://www.firstlewisville.org|PH closed; Su 09:00,10:30 open "For traditional and modern sermons."
+w1193054344|First United Methodist Church|33.0448|-97.0153|methodist|907 West Main Street|Lewisville|TX|75067|(972) 436-2533|https://www.firstlewisville.org|PH closed; Su 09:00,10:30 open "For traditional and modern sermons."
 w1302388763|Saint Mark Catholic Church|33.1325|-97.1974|catholic|6500 Crawford Road|Argyle|TX|76226|(940) 387-6223|http://www.stmarkdenton.org/
-w1340701086|Gateway Church Justin Campus|33.0365|-97.3323|nondenom||Justin|TX
-w1372460754|First United Methodist Church|33.6933|-97.5250|methodist|306 West Boggess Street|Saint Jo|TX|76265
-w1427425428|Denton Church of Christ|33.2280|-97.1049|churchofchrist|1510 Audra Lane|Denton|TX|76209|||Su 10:00-13:00,17:00-18:00; We 18:30-19:30
+w1340701086|Gateway Church Justin Campus|33.0365|-97.3323|nondenom|1225 TX-114|Justin|TX|76247|(817) 552-7300|https://gatewaypeople.com/campuses/justin
+w1372460754|First United Methodist Church|33.6933|-97.5250|methodist|306 West Boggess Street|Saint Jo|TX|76265|(940) 995-2146|http://www.umc.org
+w1427425428|Denton Church of Christ|33.2280|-97.1049|churchofchrist|1510 Audra Lane|Denton|TX|76209|(940) 382-5052|https://dentonchurchofchrist.com/contact-us|Su 10:00-13:00,17:00-18:00; We 18:30-19:30
 w1445222587|Saint Joseph Catholic Church|33.7867|-97.7238|catholic|109 Denison Street|Nocona|TX|76255|(940) 538-4214|https://stmarycatholichenrietta.org/
-w1510431942|Pioneer Baptist Church|33.4733|-97.0801|baptist|100 Cumberland Trail|Valley View|TX|76272
+w1510431942|Pioneer Baptist Church|33.4733|-97.0801|baptist|100 Cumberland Trail|Valley View|TX|76272|(940) 637-2558
 w1530512512|Myra Baptist Church|33.6246|-97.3130|baptist|218 Bradford Street|Myra|TX|76253|||Su 10:00-12:00,19:00-20:00
-w1534042477|Valley View First Baptist Church|33.4921|-97.1651|baptist||Valley View|TX||||Su 10:00-12:00
+w1534042477|Valley View First Baptist Church|33.4921|-97.1651|baptist|503 N Lee St|Valley View|TX|76272|(940) 726-3532|https://www.fbcvalleyview.com/|Su 10:00-12:00
 w1534076373|Valley View Church of Christ|33.4891|-97.1640|churchofchrist||Valley View|TX
-w1534160900|Valley View United Methodist Church|33.4879|-97.1636|methodist||Valley View|TX||||Su 10:00-12:30
-w1534778349|Saint Mary Catholic Church|33.6320|-97.1485|catholic|825 North Weaver Street|Gainesville|TX|76240|(940) 665-5395
-w1534780403|Corinth Baptist Church|33.6342|-97.1528|baptist|1012 North Field Street|Gainesville|TX|76240
+w1534160900|Valley View United Methodist Church|33.4879|-97.1636|methodist|201 Church St|Valley View|TX|76272|(940) 726-3354|http://www.vvumc.org/|Su 10:00-12:30
+w1534778349|Saint Mary Catholic Church|33.6320|-97.1485|catholic|825 North Weaver Street|Gainesville|TX|76240|(940) 665-5395|http://www.stmaryscatholic.com/
+w1534780403|Corinth Baptist Church|33.6342|-97.1528|baptist|1012 North Field Street|Gainesville|TX|76240|(940) 665-5084|http://www.corinthbaptistchurch.com
 w1560045472|Spring Creek Church|33.5507|-97.2016||3749 County Road 307|Gainesville|TX|76240
 w1561805511|Rosston Baptist Church|33.4845|-97.4449|baptist|293 Church Street|Rosston|TX|76263|||Su 11:00-12:00
 w1561805554|The First Rosston Church|33.4826|-97.4450|methodist|264 County Road 362|Rosston|TX|76263|||Su 09:30-10:30
-w1565360901|Crossroads Baptist Church|33.6122|-97.1691|baptist|823 Farm-to-Market Road 51|Gainesville|TX|76240||https://crossroadsgainesville.com/|We 19:00-20:00; Su 11:00-12:00,18:00-19:00
+w1565360901|Crossroads Baptist Church|33.6122|-97.1691|baptist|823 Farm-to-Market Road 51|Gainesville|TX|76240|(940) 665-2197|https://crossroadsgainesville.com/|We 19:00-20:00; Su 11:00-12:00,18:00-19:00
 w1594062898|Sacred Heart Catholic Church|33.6549|-97.3757|catholic|714 North Main Street|Muenster|TX|76252|(940) 759-2500|https://shmuenster.com/
-w181335996|Thousand Hills Church|33.1246|-97.0382||8380 South Stemmons Freeway|Hickory Creek|TX|75065||https://thousandhillspeople.org/
+w181335996|Thousand Hills Church|33.1246|-97.0382||8380 South Stemmons Freeway|Hickory Creek|TX|75065|(940) 321-0488|https://thousandhillspeople.org/
 w196949480|Immaculate Conception Catholic Church|33.2371|-97.1623|catholic|2255 North Bonnie Brae Street|Denton|TX|76207|(940) 565-1770|http://www.iccdenton.org/
-w197104931|Highland Baptist Church|33.2192|-97.1583|baptist||Denton|TX
+w197104931|Highland Baptist Church|33.2192|-97.1583|baptist|600 Thomas St|Denton|TX|76201|(940) 387-1745|http://www.highlanddenton.org/
 w197599452|Cooper Creek Baptist Church|33.2404|-97.0797|baptist|4582 Fishtrap Road|Denton|TX|76208|(940) 383-1015|https://www.coopercreek.org/
-w215078086|Westside Baptist Church|33.0263|-97.0119|baptist|900 Bellaire Boulevard|Lewisville|TX|75067|(972) 221-5668||Su 09:45+; PH closed|w
-w257073825|Cundiff Baptist Church|33.3182|-97.9991|baptist|231 Church Road|Cundiff|TX|76458
-w260485112|First Christian Church|33.2273|-97.1438|disciples|1203 Fulton Street|Denton|TX|76201
+w215078086|Westside Baptist Church|33.0263|-97.0119|baptist|900 Bellaire Boulevard|Lewisville|TX|75067|(972) 221-5668|https://www.wbcchurch.org/|Su 09:45+; PH closed|w
+w257073825|Cundiff Baptist Church|33.3182|-97.9991|baptist|231 Church Road|Cundiff|TX|76458|(940) 567-3406
+w260485112|First Christian Church|33.2273|-97.1438|disciples|1203 Fulton Street|Denton|TX|76201|(940) 566-4990|http://fccdenton.org/
 w260510586|Mount Calvary Baptist Church|33.2084|-97.1190|baptist|1111 Wilson Street|Denton|TX|76205|(940) 808-0729|https://mcbcdenton.faithlifesites.com/|Su 10:15
-w260510597|The Village Church Denton|33.2161|-97.1439|baptist||Denton|TX
-w273827496|First Cumberland Presbyterian Church|33.2464|-97.1220|presbyterian|1424 Stuart Road|Denton|TX|76209
+w260510597|The Village Church Denton|33.2161|-97.1439|baptist|1106 W Oak St|Denton|TX|76201|(940) 382-8888|http://www.thevillagechurch.net/
+w273827496|First Cumberland Presbyterian Church|33.2464|-97.1220|presbyterian|1424 Stuart Road|Denton|TX|76209|(940) 387-6811|http://www.dentoncpc.org/
 w286080094|Trinity Presbyterian Church|33.2354|-97.1267|presbyterian|2200 North Bell Avenue|Denton|TX|76209|(940) 382-8815|http://tpcdenton.org/|Su 11:00
-w293332507|First Presbyterian Church|33.2303|-97.1436|presbyterian|1114 West University Drive|Denton|TX|76201
+w293332507|First Presbyterian Church|33.2303|-97.1436|presbyterian|1114 West University Drive|Denton|TX|76201|(940) 387-3894|http://www.fpcdenton.org
 w293798939|Sherman Drive Church Of Christ|33.2533|-97.1136|churchofchrist|2321 East Sherman Drive|Denton|TX|76209|(940) 387-3531|https://shermandrivechurch.com/|Su 10:00
 w293803915|Methodist Student Center (MSC)|33.2081|-97.1490|methodist|1501 Maple Street|Denton|TX|76201||https://thedentonwesley.org/|Tu 20:00
 w294510128|Gateway United Baptist Church|33.2364|-97.1277|baptist|2401 North Bell Avenue|Denton|TX|76209|(940) 382-9367|http://www.gatewayunitedbaptist.org/|Su 08:30,11:00
 w296066217|Asbury United Methodist Church|33.2550|-97.1303|methodist|117 Hercules Lane|Denton|TX|76209|(940) 387-6487|http://www.asburydenton.org/|Su 10:30
-w305886198|Antioch Christian Fellowship|33.1482|-97.0801||2020 Post Oak Drive|Corinth|TX|76210||https://www.godsgotablessing.com/||w
-w319801808|Pilgrims Way Baptist Church|33.3650|-97.1882|baptist||Sanger|TX
+w305886198|Antioch Christian Fellowship|33.1482|-97.0801||2020 Post Oak Drive|Corinth|TX|76210|(940) 498-3325|https://www.godsgotablessing.com/||w
+w319801808|Pilgrims Way Baptist Church|33.3650|-97.1882|baptist|806 N Keaton Rd|Sanger|TX|76266|(940) 458-4729|http://Pilgrimswaychurch.com/
 w321916467|Denton Bible Church|33.2342|-97.1044|nondenom|2300 East University Drive|Denton|TX|76209|(940) 297-6700|https://dentonbible.org/
 w401689530|Hope Evangelical Lutheran Church|33.1430|-97.0794|lutheran|2550 Post Oak Drive|Corinth|TX|76210|(940) 497-4753|http://hlct.net/||w
-w41169100|First Baptist Church of Flower Mound|33.0446|-97.0603|baptist||Flower Mound|TX
-w42423758|Lamb of God Lutheran Church|33.0387|-97.0491|lutheran|1401 Cross Timbers Road|Flower Mound|TX|75028|(972) 539-5200||Su 08:00; Su 10:30; Su[5] 09:00; Sa[1,3] 17:00|w
-w473648700|Praise Tabernacle Worship Center|33.2084|-97.1333||116 Maple Street|Denton|TX|76201|(940) 535-8107
-w481479469|Saint John Church|33.2402|-97.5772|||Decatur|TX
+w41169100|First Baptist Church of Flower Mound|33.0446|-97.0603|baptist|1901 Timber Creek Rd|Flower Mound|TX|75028|(972) 539-0641|http://www.fmfb.church/
+w42423758|Lamb of God Lutheran Church|33.0387|-97.0491|lutheran|1401 Cross Timbers Road|Flower Mound|TX|75028|(972) 539-5200|http://www.log.org/|Su 08:00; Su 10:30; Su[5] 09:00; Sa[1,3] 17:00|w
+w473648700|Praise Tabernacle Worship Center|33.2084|-97.1333||116 Maple Street|Denton|TX|76201|(940) 535-8107|http://www.ptwc.org/
+w481479469|Saint John Church|33.2402|-97.5772|baptist|904 N FM 51|Decatur|TX|76234|(940) 627-2583
 w481479532|Decatur Bible Church|33.2391|-97.5861|nondenom||Decatur|TX
-w481479704|First United Methodist Church|33.2335|-97.5852|methodist||Decatur|TX
+w481479704|First United Methodist Church|33.2335|-97.5852|methodist|104 S Miller St|Decatur|TX|76234|(940) 627-3362|http://www.decaturmethodist.org
 w481479848|Episcopal Church of the Resurrection|33.2284|-97.5854|episcopal|905 South Church Street|Decatur|TX|76234|(940) 222-8705|https://www.wisecountychurch.org/
-w481479971|Grace Baptist Church|33.2308|-97.5870|baptist|600 South Trinity Street|Decatur|TX|76234
-w481480019|Immanuel Baptist Church|33.2334|-97.5894|baptist||Decatur|TX
-w484496664|Prarie Grove Church|33.5209|-97.0784|||Road Runner|TX
-w494771048|Calvary UPC Of Denton|33.2378|-97.1243|pentecostal|805 East Sherman Drive|Denton|TX|76209|||We 19:30; Su 14:00
-w495334956|Trinity Presbyterian Church|33.0616|-97.0611|presbyterian||Highland Village|TX
-w507896588|Denton Willowood Church-Nazarine|33.1956|-97.1480||1513 Willowwood Street|Denton|TX|76205|(940) 387-6085|https://willowwoodnaz.com/|Su 11:00
-w520371879|Saint Andrew Presbyterian Church|33.2163|-97.1356|presbyterian|300 West Oak Street|Denton|TX|76201||https://www.standrewdenton.com/|Su 10:45
-w520398290|First United Methodist Church|33.2128|-97.1317|methodist||Denton|TX
-w524729849|Faith Tabernacle|33.2246|-97.1079|pentecostal|1101 Audra Lane|Denton|TX|76209
+w481479971|Grace Baptist Church|33.2308|-97.5870|baptist|600 South Trinity Street|Decatur|TX|76234|(940) 627-7558|http://gracebaptistdecatur.com/
+w481480019|Immanuel Baptist Church|33.2334|-97.5894|baptist|106 S Lane St|Decatur|TX|76234|(940) 627-5248|http://ibcdecatur.com/
+w484496664|Prarie Grove Church|33.5209|-97.0784|baptist|1723 Prairie Grove Rd|Road Runner|TX|76272|(940) 665-6834
+w494771048|Calvary UPC Of Denton|33.2378|-97.1243|pentecostal|805 East Sherman Drive|Denton|TX|76209|(940) 291-3735|http://www.calvaryupcdenton.com/|We 19:30; Su 14:00
+w495334956|Trinity Presbyterian Church|33.0616|-97.0611|presbyterian|5500 Morriss Rd|Highland Village|TX|75028|(972) 539-0514|http://www.TPCfm.org/
+w507896588|Denton Willowood Church-Nazarine|33.1956|-97.1480|nazarene|1513 Willowwood Street|Denton|TX|76205|(940) 387-6085|https://willowwoodnaz.com/|Su 11:00
+w520371879|Saint Andrew Presbyterian Church|33.2163|-97.1356|presbyterian|300 West Oak Street|Denton|TX|76201|(940) 387-3897|https://www.standrewdenton.com/|Su 10:45
+w520398290|First United Methodist Church|33.2128|-97.1317|methodist|201 S Locust St|Denton|TX|76201|(940) 382-5478|https://linktr.ee/fumcdenton
+w524729849|Faith Tabernacle|33.2246|-97.1079|pentecostal|1101 Audra Lane|Denton|TX|76209|(940) 565-1055|https://linktr.ee/ftdentontx
 w543025452|Rockpointe Church|33.0421|-97.1018||4503 Cross Timbers Road|Flower Mound|TX|75028|(469) 322-0313|https://rockpointechurch.org/||w
-w559561113|Family Life Church|33.6390|-97.1359||905 Cloud Street|Gainesville|TX|76240
-w562778883|Denton Christian Church|33.2442|-97.1391|||Denton|TX
+w559561113|Family Life Church|33.6390|-97.1359||905 Cloud Street|Gainesville|TX|76240|(940) 665-0473|http://familylifegainesville.com/
+w562778883|Denton Christian Church|33.2442|-97.1391||3130 N Elm St|Denton|TX|76207|(940) 382-4115|http://www.dentonchristianchurch.org/
 w564917859|Bowie Church|33.5635|-97.8562|adventist|617 West Wise Street|Bowie|TX|76230|(940) 872-1523|https://bowietx.adventistchurch.org/
-w567874232|Church of God|33.2135|-97.1612|pentecostal|2525 Stella Street|Denton|TX|76201|(940) 382-2084
-w600441148|HillCity Church|33.1960|-97.1466||1905 McCormick Street|Denton|TX|76205
-w603895906|Gosepl Light Baptist Church|33.0045|-97.2196|baptist|341 North Dorman Street|Roanoke|TX|76262
+w567874232|Church of God|33.2135|-97.1612|pentecostal|2525 Stella Street|Denton|TX|76201|(940) 382-2084|https://www.paypal.me/dentonchurchofgod
+w600441148|HillCity Church|33.1960|-97.1466||1905 McCormick Street|Denton|TX|76205|(940) 380-0005
+w603895906|Gosepl Light Baptist Church|33.0045|-97.2196|baptist|341 North Dorman Street|Roanoke|TX|76262|(817) 767-5006|http://glbcroanokeTx.com/
 w647090233|Inglesia Ministerio De Poder|33.2044|-97.1449|pentecostal|1028 South Welch Street|Denton|TX|76201|(469) 231-5043
 w647090381|John Paul II Catholic Campus Center|33.2065|-97.1465|catholic|1303 Eagle Drive|Denton|TX|76201|(940) 566-0004|https://jp2denton.org/
 w647113591|Amazing Grace Baptist Church|33.2342|-97.1341|baptist|2216 Bolivar Street|Denton|TX|76201
@@ -235,46 +631,46 @@ w647532013|Christian Campus Community|33.2155|-97.1468||1305 Oak Street|Denton|T
 w647532264|St Maximus Orthodox Church|33.2162|-97.1548|orthodox|2026 West Oak Street|Denton|TX|76201|(940) 293-3032|https://www.stmaximus.org/|Su,Th 09:00
 w647844401|St. David of Wales Episcopal Church|33.2199|-97.1557|episcopal|623 Ector Street|Denton|TX|76201|(940) 387-2622|https://www.stdavidsdenton.org/|Su 08:00,10:30,17:00
 w647844488|Anna Street Church of Christ|33.2294|-97.1357|churchofchrist|1720 Anna Street|Denton|TX|76201|(940) 384-9833|https://www.dentonchurchofchrist.org/
-w647856341|West Main Church of Christ|33.0430|-97.0156|churchofchrist|950 Manco Road|Lewisville|TX|||http://www.westmainchurchofchrist.org|Su 09:00-12:00|w
+w647856341|West Main Church of Christ|33.0430|-97.0156|churchofchrist|950 Manco Road|Lewisville|TX|75067|(972) 435-7042|http://www.westmainchurchofchrist.org|Su 09:00-12:00|w
 w647857265|Our Lady of Lebanon Maronite Catholic Church|33.0397|-97.0089|catholic|719 University Place|Lewisville|TX|75067|(972) 436-7617|http://ourladylebanon.com/||w
-w653587551|Towne North Baptist Church|33.2534|-97.1257|baptist|526 Hercules Lane|Denton|TX|76209
-w653590151|Hillcrest Baptist Church|33.2401|-97.1314|baptist|2810 North Locust Street|Denton|TX
-w654757986|Victory Church|33.2426|-97.5934||400 West Highway 380|Decatur|TX|76234
+w653587551|Towne North Baptist Church|33.2534|-97.1257|baptist|526 Hercules Lane|Denton|TX|76209|(940) 565-9218
+w653590151|Hillcrest Baptist Church|33.2401|-97.1314|baptist|2810 North Locust Street|Denton|TX|76209|(682) 557-6149|https://sites.google.com/view/dentonkbc
+w654757986|Victory Church|33.2426|-97.5934||400 West Highway 380|Decatur|TX|76234|(940) 627-5820|http://www.victoryfamilychurch.com/
 w654758327|Assumption Catholic Church|33.2254|-97.6029|catholic|1305 Deer Park Road|Decatur|TX|76234|(940) 683-2743|https://www.jbdcatholics.org/
-w654762204|Gospel Life Church|33.2177|-97.6017||1301 W Eagle Drive|Decatur|TX|76234
-w654791588|Faith Lutheran Church|33.0670|-97.0611|lutheran||Highland Village|TX|||||w
-w659350952|Pleasant Grove Church|33.2141|-97.1181||105 South Wood Street|Denton|TX|76205|(940) 387-4662
+w654762204|Gospel Life Church|33.2177|-97.6017||1301 W Eagle Drive|Decatur|TX|76234|(940) 456-9943|https://glcdecatur.com/
+w654791588|Faith Lutheran Church|33.0670|-97.0611|lutheran|6000 Morriss Rd|Highland Village|TX|75028|(972) 539-1031|http://www.faithchangeseverything.com||w
+w659350952|Pleasant Grove Church|33.2141|-97.1181|baptist|105 South Wood Street|Denton|TX|76205|(940) 387-4662|http://www.pleasantgrovebc.com
 w659359402|Mount Pilgrim C.M.E. Church|33.2089|-97.1289||339 Robertson Street|Denton|TX|76205|(940) 387-5452|https://www.mtpilgrimcme.org/
 w659359496|Saint Emmanuel Missionary Baptist Church|33.2100|-97.1240|baptist|509 Lakey Street|Denton|TX|76205|(940) 383-1823|http://www.stemmanueldenton.org/|Su 10:45
-w659359665|Simmons Street Church of Christ|33.2045|-97.1288|churchofchrist||Denton|TX
-w664729510|Mie Baptist Church|33.0269|-97.0083|baptist|802 Bellaire Boulevard|Lewisville|TX||(469) 716-7046||Su 13:00-16:00,18:00-20:00 open "Main worship and youth worship"; PH closed|w
+w659359665|Simmons Street Church of Christ|33.2045|-97.1288|churchofchrist|411 Simmons St|Denton|TX|76205|(940) 387-5622|https://sschurchofchrist.com/
+w664729510|Mie Baptist Church|33.0269|-97.0083|baptist|802 Bellaire Boulevard|Lewisville|TX|75067|(469) 716-7046|https://www.miebaptistchurch.org/|Su 13:00-16:00,18:00-20:00 open "Main worship and youth worship"; PH closed|w
 w664742615|Betania Iglesia Bautista Church|33.2184|-97.1175|baptist|510 North Ruddell Street|Denton|TX|76209|||||es
-w664742950|Ignited Fellowship Full Gospel Church|33.2155|-97.0971|pentecostal|209 Mockingbird Lane|Denton|TX|76209|||Su 10:00; We 19:00
-w668316988|Lewisville Primitive Baptist Church|33.0458|-97.0348|baptist|1590 Glencairn Lane|Lewisville|TX|||https://www.lewisvillepbc.org|Su 10:30
-w670363329|Saint Mark Catholic Church|33.1752|-97.1203|catholic|2800 Pennsylvania Drive|Denton|TX|76205
-w670363386|Southmont Baptist Church|33.1749|-97.1181|baptist|2815 Pennsylvania Drive|Denton|TX|76205
-w670363532|Trinity United Methodist Church|33.1766|-97.1253|methodist|633 Hobson Lane|Denton|TX|76205
-w671848848|Edmonds Lane Bible Chapel|33.0234|-97.0111||1724 South Edmonds Lane|Lewisville|TX|||||w
-w675048655|GracePointe Church of Denton|33.2129|-97.0991|baptist|3000 East McKinney Street|Denton|TX|76209
-w684690883|Temple Baptist Church|33.0097|-97.0688|baptist||Flower Mound|TX
-w684690938|Flower Mound Presbyterian Church|33.0133|-97.0539|presbyterian|1501 Flower Mound Road|Flower Mound|TX||||Su 10:30|w
+w664742950|Ignited Fellowship Full Gospel Church|33.2155|-97.0971|pentecostal|209 Mockingbird Lane|Denton|TX|76209|(940) 382-1822|http://www.ignitedfellowship.com/|Su 10:00; We 19:00
+w668316988|Lewisville Primitive Baptist Church|33.0458|-97.0348|baptist|1590 Glencairn Lane|Lewisville|TX|75067|(972) 420-0530|https://www.lewisvillepbc.org|Su 10:30
+w670363329|Saint Mark Catholic Church|33.1752|-97.1203|catholic|2800 Pennsylvania Drive|Denton|TX|76205|(940) 387-6223|http://www.stmarkdenton.org
+w670363386|Southmont Baptist Church|33.1749|-97.1181|baptist|2815 Pennsylvania Drive|Denton|TX|76205|(940) 240-3150|http://www.southmont.org/
+w670363532|Trinity United Methodist Church|33.1766|-97.1253|methodist|633 Hobson Lane|Denton|TX|76205|(940) 566-2291|http://www.trinitydenton.org/
+w671848848|Edmonds Lane Bible Chapel|33.0234|-97.0111||1724 South Edmonds Lane|Lewisville|TX|75067|(972) 353-9779|https://elbiblechapel.org/||w
+w675048655|GracePointe Church of Denton|33.2129|-97.0991|baptist|3000 East McKinney Street|Denton|TX|76209|(940) 323-1036|http://www.gracepointedenton.com/
+w684690883|Temple Baptist Church|33.0097|-97.0688|baptist|2501 Northshore Blvd|Flower Mound|TX|75028|(972) 874-8700|http://www.embracegrace.com/
+w684690938|Flower Mound Presbyterian Church|33.0133|-97.0539|presbyterian|1501 Flower Mound Road|Flower Mound|TX|75028|(972) 539-7184|http://www.fmpresbyterian.org/|Su 10:30|w
 w688215255|Saint Barnabas Episcopal Church|33.2247|-97.1327|episcopal|1213 North Locust Street|Denton|TX|76201|(940) 382-2748|https://stbarnabasdenton.org/
-w703215043|Victory Life Church|33.1314|-97.0882||1501 Swisher Road|Corinth|TX|76210
+w703215043|Victory Life Church|33.1314|-97.0882||1501 Swisher Road|Corinth|TX|76210|(940) 270-0113|http://victorylc.com/
 w707424590|First Baptist Church|33.3545|-97.1732|baptist|708 South 5th Street|Sanger|TX|76266
 w707467262|Cross Timbers Church|33.0867|-97.1932||1119 US Highway 377|Argyle|TX|76226
-w707917396|Trinity Primitive Baptist Church|33.2098|-97.0605|baptist|712 South Trinity Road|Denton|TX|76208|||Su 10:30
+w707917396|Trinity Primitive Baptist Church|33.2098|-97.0605|baptist|712 South Trinity Road|Denton|TX|76208|(940) 565-0045|http://www.dentonpbc.org/|Su 10:30
 w709812346|Apostolic House of Prayer|33.2040|-97.1381|pentecostal||Denton|TX||(940) 391-1895||Su 10:00,20:00; Th 19:00
 w709812664|Denton Baptist Temple|33.1978|-97.1402|baptist|610 North Interstate 35E|Denton|TX|76205|(940) 382-3797|https://dentonbaptist.com/
 w710329013|Saint John the Baptizer Catholic Church|33.2161|-97.7481|catholic|1801 Irvin Street|Bridgeport|TX|76426|(940) 683-2743|http://jbdcatholics.org/
-w734504805|First United Methodist Church|33.6232|-97.1419|methodist|214 South Denton Street|Gainesville|TX|76240
-w805128899|Blue Mound United Methodist Church|33.2940|-97.1789|methodist|8421 North Interstate 35|Denton|TX|76207
-w805129442|Victory World Outreach Church|33.2848|-97.1791||7833 North Interstate 35|Denton|TX|76207
-w864278819|Argyle United Methodist Church|33.1400|-97.1731|methodist|9033 Fort Worth Drive|Argyle|TX|76226
-w865217806|First Pentecostal Church|33.6463|-97.0714|pentecostal|5760 East US Highway 82|Gainesville|TX|76240
-w866039778|First United Methodist Church|33.9373|-97.1231|methodist|603 West Main Street|Marietta|OK|73448
-w866060662|First Christian Church|33.9392|-97.1187|disciples|210 Northwest 2nd Avenue|Marietta|OK|73448
-w877651259|Faith United Methodist Church|33.1341|-97.1063|methodist|6060 Teasley Lane|Denton|TX|76210
+w734504805|First United Methodist Church|33.6232|-97.1419|methodist|214 South Denton Street|Gainesville|TX|76240|(940) 665-3926|http://www.fumcgainesville.org/
+w805128899|Blue Mound United Methodist Church|33.2940|-97.1789|methodist|8421 North Interstate 35|Denton|TX|76207|(940) 382-0825
+w805129442|Victory World Outreach Church|33.2848|-97.1791||7833 North Interstate 35|Denton|TX|76207||http://www.vwotexas.org/
+w864278819|Argyle United Methodist Church|33.1400|-97.1731|methodist|9033 Fort Worth Drive|Argyle|TX|76226|(940) 464-1333|http://www.argyleumc.org
+w865217806|First Pentecostal Church|33.6463|-97.0714|pentecostal|5760 East US Highway 82|Gainesville|TX|76240|(940) 641-6400|http://www.gainesvilleupc.com
+w866039778|First United Methodist Church|33.9373|-97.1231|methodist|603 West Main Street|Marietta|OK|73448|(580) 276-3210|http://www.umc.org
+w866060662|First Christian Church|33.9392|-97.1187|disciples|210 Northwest 2nd Avenue|Marietta|OK|73448|(580) 276-3093|http://fcclife.me
+w877651259|Faith United Methodist Church|33.1341|-97.1063|methodist|6060 Teasley Lane|Denton|TX|76210|(940) 535-2267|http://www.tryfaith.org/
 w896770894|Saint Jerome Catholic Church|33.5691|-97.8457|catholic|1200 North Matthews Street|Bowie|TX|76230|(940) 538-4214|https://stmarycatholichenrietta.org/
-w934109112|Era First Baptist Church|33.4948|-97.2865|baptist|100 Bolivar Road|Era|TX|76238||https://erafbc.org/
-w945281520|St. Philip the Apostle Catholic Church|33.0465|-97.1120|catholic|5201 Cross Timbers Road|Flower Mound|TX|75022||https://www.stphilipcc.org
+w934109112|Era First Baptist Church|33.4948|-97.2865|baptist|100 Bolivar Road|Era|TX|76238|(940) 665-9247|https://erafbc.org/
+w945281520|St. Philip the Apostle Catholic Church|33.0465|-97.1120|catholic|5201 Cross Timbers Road|Flower Mound|TX|75022|(972) 436-9581|https://www.stphilipcc.org
 w977108007|Prairie Saint Church of Christ|33.2108|-97.1242|churchofchrist|717 East Prairie Street|Denton|TX|76205|(940) 891-2544

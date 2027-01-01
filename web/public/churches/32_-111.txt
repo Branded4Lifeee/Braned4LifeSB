@@ -1,124 +1,434 @@
-n10012559220|Lifepoint Church|32.3405|-110.9839|||Oro Valley|AZ
+a1|Christian Faith Fellowship (CFF)|32.2454|-110.9262||1900 North Country Club Road|Tucson|AZ|85716|(520) 329-0842|https://www.cfftucson.com/|Su 09:00, 10:45
+n10012559220|Lifepoint Church|32.3405|-110.9839||7355 N Paseo del Norte|Oro Valley|AZ|85704|(520) 395-2940|http://www.azlifepoint.com/
 n13321382901|Vail Valley Baptist Church|32.0546|-110.6782|baptist|14840 East Colossal Cave Road|Vail|AZ|85641|(520) 762-6797|https://www.vailvalleybaptistchurch.org/
-n13704705998|St. Michael and All Angels Episcopal Church|32.2295|-110.8571|episcopal||Tucson|AZ
+n13704705998|St. Michael and All Angels Episcopal Church|32.2295|-110.8571|episcopal|602 N Wilmot Rd|Tucson|AZ|85711|(520) 886-7292|http://www.smallangelstucson.org/
 n14007268852|St Andrew's Presbyterian Church (SW Campus)|32.3441|-110.9834|presbyterian|7575 North Paseo del Norte|Tucson|AZ|85704|||Su 09:00,10:45
 n359255706|Wishing Shrine|32.2112|-110.9737|||Tucson|AZ
 n4317752890|Calvary Oro Valley|32.3326|-110.9958||6901 North La Cañada Drive|Tucson|AZ|85704|(520) 229-1200|https://www.calvaryov.org/
-r138761|First United Methodist Church|32.2307|-110.9573|methodist||Tucson|AZ
-r20438272|Saint Thomas More Catholic Newman Center|32.2341|-110.9475|catholic|1615 East 2nd Street|Tucson|AZ|85719
-r5373854|St. Thomas the Apostle|32.3000|-110.8977|catholic||Tucson|AZ
+o100525187429281|First National Community Church|32.2221|-110.9265|nondenom|100 N Country Club Rd|Tucson|AZ|85716|(520) 283-7645
+o100880264857045|Sunrise Chapel|32.2494|-110.8130||8421 E Wrightstown Rd|Tucson|AZ|85715|(520) 298-1245|http://www.sunrisechapel.org/
+o102288823336357|Tucson House of Worship Inc.|32.2270|-110.8064||8701 E 6th St|Tucson|AZ|85710|(520) 574-0611|http://www.tucsonhouseofworship.com/
+o10428862142924|Hope City Church|32.2071|-110.8697|baptist|5729 E 22nd St|Tucson|AZ|85711|(520) 747-3881|http://hopecitychurchtucson.com/
+o105055915384460|Freedom Fellowship Church|32.2032|-110.7577||1520 S Melpomene Way|Tucson|AZ|85748|(520) 444-5525|http://freedomfellowshipministries.org
+o105530777984947|Ministerios El Rey De Gloria|32.2607|-110.9816||617 W Miracle Mile|Tucson|AZ|85705|(520) 445-1787|https://www.instagram.com/youthofimpactaz/
+o106104618264629|Oasis Church Tucson|32.0881|-110.7648||10701 E Mary Ann Cleveland Way|Tucson|AZ|85747|(520) 207-6635|http://oasisaz.com/
+o106368452238130|Verge Church|32.2225|-110.8614||6121 E Broadway Blvd Ste 152|Tucson|AZ|85711||https://youtu.be/Ik_z_fCiNCs
+o106620677346633|Temple Of The Presence|32.1612|-110.7369||11902 E Irvington Rd|Tucson|AZ|85747|(520) 751-2039|https://templeofthepresence.org
+o106844471186556|Mission San Xavier del Bac|32.2217|-110.9265|catholic||Tucson|AZ||(520) 294-2624
+o107276032619048|Tucson Esperanza Spanish Seventh-day Adventist Church|32.1379|-110.9772|adventist|6255 S 12th Ave|Tucson|AZ|85706|(520) 295-8961|https://www.tucsonesperanzaspanishaz.adventistchurch.org
+o108396024891589|La Iglesia en el Camino Tucson Az|32.1813|-110.9705||125 W Veterans Blvd|Tucson|AZ|85713|(520) 623-3346||||es
+o109695424000499|Shalom Mennonite Fellowship|32.1986|-110.8629|mennonite|6044 E 30th St|Tucson|AZ|85711|(520) 344-0581|http://www.shalommennonite.org/
+o110362445693490|COGOPtucson|32.2576|-110.9275||3002 E Glenn St|Tucson|AZ|85716|(520) 331-1486|http://cogoptucson.org/
+o111173278088607|Ideal Missionary Baptist Church|32.1969|-110.9139|baptist|2130 S Dodge Blvd|Tucson|AZ|85713|(520) 748-0442|http://idealmbc.org/
+o111828475796112|Zion City Church|32.2516|-110.8245||7831 E Wrightstown Rd|Tucson|AZ|85715|(520) 603-8008|http://zion.church/
+o111973046284970|Victory Baptist Church|32.0818|-110.7050|baptist|13540 E Garigans Gulch|Vail|AZ|85641|(520) 762-1894|http://www.vbcvail.org/
+o113661572629186|Highland Church of Christ|32.2018|-110.9513|churchofchrist|1702 S Curtis Ave|Tucson|AZ|85713|(520) 622-1067|http://www.church-of-christ.org
+o114861876955231|Praise Chapel East|32.2075|-110.8655||6005 E 22nd St|Tucson|AZ|85711|(520) 955-0648
+o118656434260222|Revelation Missionary Baptist Church|32.1911|-110.9595|baptist|744 E 37th St|Tucson|AZ|85713
+o119050921117906|Calvary Chapel West Tucson Campus, C/o Calvary Chapel, Inc.|32.1588|-110.9207|nondenom|5170 S Julian Dr|Tucson|AZ|85706|(520) 573-9933|https://calvarytucson.com
+o12000165727532|His Presence Church Arizona|32.2492|-110.9056||4108 E North St|Tucson|AZ|85712|(520) 722-2217|https://hpcaz.org/
+o120945081941118|Dove of Peace Lutheran Church|32.3091|-110.9804|lutheran|665 W Roller Coaster Rd|Tucson|AZ|85704|(520) 887-5127|http://www.doveofpeacetucson.org/
+o121000986432029|CountryClub Road Church of Christ|32.2226|-110.9273|churchofchrist|145 N Country Club Rd|Tucson|AZ|85716|(520) 326-3634|http://churchofchristtucson.org/
+o121489598990983|Nueva Creacion|32.1974|-110.9728||249 W 31st St|Tucson|AZ|85713|(520) 622-8781|https://youtube.com/@newcreationtuc
+o121754822343656|Connections Vineyard Church|32.2645|-110.9254|nondenom|3150 E Fort Lowell Rd|Tucson|AZ|85716|(520) 745-9682|http://www.connectionsvineyard.org/
+o122167486625519|Agape Christian Fellowship|32.1533|-110.9566||5450 S Park Ave|Tucson|AZ|85706|(520) 481-5450|http://agape.com
+o122923966295156|The Church in Tucson|32.2970|-110.8155||8255 E Rockgate Rd|Tucson|AZ|85750|(520) 548-7514|http://www.churchintucson.org
+o12415226115481|Faith Tabernacle Church|32.2627|-110.8858|pentecostal|5011 E Fort Lowell Rd|Tucson|AZ|85712|(520) 795-2640|http://www.ftchurch.org/
+o124381432665714|Centro Cristiano Visión Divina|32.2521|-110.9751||231 W Alturas St|Tucson|AZ|85705|(520) 304-9511
+o125588943279965|The Way Church|32.2001|-110.8878||4933 E 29th St|Tucson|AZ|85711||http://www.thewaychurch9.com/
+o125766987119204|Bendito de Israel|32.1544|-110.9201||3361 E Benson Hwy Unit b|Tucson|AZ|85706|(520) 551-8580
+o127074757698831|Shepherd of the Hills Lutheran|32.3655|-110.9795|lutheran|8799 N Northern Ave|Tucson|AZ|85704|(520) 297-5710|http://LutheranChurchTucson.com/
+o127264549107956|Oracle Seventh-Day Adventist Church|32.6225|-110.7969|adventist|2150 W|Oracle|AZ|85623|(707) 515-5259|http://www.oracle22.adventistchurchconnect.org
+o128050746259589|Apostolic Assembly|32.1734|-110.9778|pentecostal|4216 S 12th Ave|Tucson|AZ|85714|(520) 396-9949|http://houseofworship.fastcast4u.com
+o128985048365713|Healing Grace Christian Church|32.1915|-110.9693||30 W 37th St|Tucson|AZ|85713|(520) 312-9316
+o131337180388072|The Church of Pentecost - Tucson Assembly|32.2636|-110.9717|pentecostal|3100 N Stone Ave|Tucson|AZ|85705|(520) 244-1322|https://www.piwctucson.org/
+o131429701855453|LifePoint Community Church|32.5019|-110.9251|nondenom|3137 E Everett St|Tucson|AZ|85739|(520) 917-0530|http://www.lifepointtucson.com/
+o131828259755132|Elements City Church|32.2449|-110.9099||1825 N Alvernon Way|Tucson|AZ|85712|(520) 340-6868|http://elementscitychurch.org/
+o132104226043100|First Christian Church|32.2359|-110.9600|disciples|740 E Speedway Blvd|Tucson|AZ|85719|(520) 624-8695|http://www.firsttucson.org/
+o132402954792713|First Baptist Church|32.2293|-110.9685|baptist|614 N 6th Ave|Tucson|AZ|85705|(520) 623-7521|http://www.fbctucson.org
+o133334391607976|New Jerusalem Missionary Baptist Church|32.2046|-110.9576|baptist|1341 S Tyndall Ave|Tucson|AZ|85713|(520) 903-1732|http://www.njmbc.org
+o137854449932863|Tanque Verde Lutheran Church|32.2585|-110.8075|lutheran|8625 E Tanque Verde Rd|Tucson|AZ|85749|(520) 749-1606|http://www.tvlc.org/
+o138582806907276|First Baptist Church|32.4757|-110.9182|baptist|3505 E Wilds Rd|Tucson|AZ|85739|(520) 818-2555|http://www.fbc-catalina.com/
+o140190707236748|Sahuaro Baptist Church|32.1965|-110.7716|baptist|10361 E Old Spanish Trail|Tucson|AZ|85748|(520) 886-4796|http://www.sahuarobaptist.org/
+o141148712063720|Cenaculo Misionero Saint Kateri Tekakwitha Paris|32.1974|-110.9703||101 W 31st St|Tucson|AZ|85713|(520) 791-7774
+o142255803109353|Canyon Del Oro Bible Church|32.3746|-110.9648|nondenom|9200 N Oracle Rd|Oro Valley|AZ|85704|(520) 297-3900|http://www.cdobible.org/
+o1445239519573|Kamolol Marshallese Assembly of God|32.2101|-110.9742|pentecostal|939 S 10th Ave|Tucson|AZ|85701|(520) 303-2446|http://www.tkmag.org/
+o144863055649019|El Tiradito|32.2162|-110.9745||400 S Main Ave|Tucson|AZ|85701|(520) 791-4873|http://www.visittucson.org/
+o1454152947151|Resurrection Lutheran Church|32.4166|-110.9620|lutheran|11575 N 1st Ave|Oro Valley|AZ|85737|(520) 575-9901|https://orovalley.org
+o145435493270944|Abundant life center church|32.2468|-110.9752||207 W Flores St|Tucson|AZ|85705
+o145733410640420|Calvary Evangelistic Center|32.1584|-110.9309||5160 S Treat Ave|Tucson|AZ|85706|(520) 889-8700|https://www.bible.com/en/reading-plans/24427
+o146153737137135|Alcance Divino|32.2014|-110.9764||519 W 27th St|Tucson|AZ|85713|(520) 741-1772|http://www.alcancedivino.com
+o146159059802478|First Brethren Church|32.2249|-110.9012|mennonite|201 N Columbus Blvd|Tucson|AZ|85711|(520) 325-6307|https://tucsonfirstbrethrenchurch.snappages.site/
+o146584019984210|Faith Assembly of God|32.1216|-110.9638|pentecostal|335 E Elvado Rd|Tucson|AZ|85756|(520) 258-3964|http://www.ag.org
+o148498430431588|Morning Star Baptist Church|32.2029|-110.9528|baptist|1201 E 26th St|Tucson|AZ|85713|(617) 298-0278|http://www.morningstaraz.org/
+o149058479089089|Iglesia Apostolica en Cristo|32.2344|-110.9894|pentecostal|1125 W Delaware St|Tucson|AZ|85745|(520) 780-2021||||es
+o149631597518984|San Juan Bautista Lutheran Church|32.1412|-110.9544|lutheran|1130 E Bilby Rd|Tucson|AZ|85706|(520) 889-0322|http://Sjblutheran.org/|||es
+o15001005160074|Deus Church|32.2224|-110.8903||4741 E Broadway Blvd|Tucson|AZ|85711|(520) 450-9930|http://www.deuschurch.com/
+o150941714947123|Prince Chapel AME Church|32.2136|-110.9699|methodist|602 S Stone Ave|Tucson|AZ|85701|(520) 624-2871|http://princechapel.org/
+o150998057400839|River of Life Church of God|32.1263|-110.9711|pentecostal|201 W Elvira Rd|Tucson|AZ|85756
+o152102298675238|Kingdom Culture Community Church|32.1947|-110.8416|nondenom|2450 S Kolb Rd|Tucson|AZ|85710|(520) 900-3612
+o152226370070647|Primera Iglesia Bautista|32.2154|-110.9702|baptist|482 S Stone Ave|Tucson|AZ|85701|(520) 628-7370||||es
+o152388786180455|Saguaro Heights Community of Christ|32.2077|-110.7552||1101 S Melpomene Way|Tucson|AZ|85748|(520) 885-0040
+o153495483376548|Zion City - Downtown Campus|32.2217|-110.9711||2 E Congress St|Tucson|AZ|85701|(520) 293-6386|https://zioncity.me/locations/downtown
+o154514237583127|Pantano Baptist Church|32.2183|-110.8231|baptist|225 S Pantano Rd|Tucson|AZ|85710|(520) 296-3740|https://www.sbc.net/
+o157116240005847|Holy Virgin Russian Orthodox Church Of The Kursk Root Icon|32.2499|-110.9100|orthodox|2351 N Alvernon Way Ste 202204|Tucson|AZ|85712|(425) 697-0243|http://www.kurskrootroc.com
+o15803113889430|Impacto divino church|32.2546|-110.9725||2619 N Stone Ave|Tucson|AZ|85705|(520) 244-2396
+o160229696213318|New Spirit Lutheran Church|32.2164|-110.8055|lutheran|8701 E Old Spanish Trail|Tucson|AZ|85710|(520) 296-2461|http://www.newspiritlutherantucson.org
+o160761382526052|Saint John The Beloved Coptic Orthodox Church|32.2716|-110.9508|orthodox|1370 E Prince Rd|Tucson|AZ|85719|(520) 423-7787|https://www.saintjohnaz.org/
+o161056616953610|Centro Cristiano Carismatico|32.1918|-110.9671||2600 S 5th Ave #122|South Tucson|AZ|85713|(520) 884-4312
+o161633807854151|Grace Lutheran Church - Vail|32.0818|-110.7547|lutheran|9400 S Atterbury Wash Way|Tucson|AZ|85747|(262) 339-4995
+o163681936707908|Iglesia de Dios Siloe|32.1954|-110.9697||37 W 33rd St|Tucson|AZ|85713|(520) 302-8982||||es
+o167001438446001|Trinity Hope Church of God|32.2375|-110.9939|pentecostal|1218 N Riverview Blvd|Tucson|AZ|85745|(520) 792-3505|https://trinity-hope-cogic.hub.biz
+o167489097713682|North Swan Baptist Church|32.2575|-110.8929|baptist|2727 N Swan Rd #2|Tucson|AZ|85712|(520) 327-8991|http://www.northswanbaptist.com/
+o167518059214408|Faith Community Church East|32.1925|-110.8129|nondenom|8455 E Golf links Rd|Tucson|AZ|85730|(520) 721-5017|https://www.faithcommunitychurcheast.org
+o168227927061338|Encounter Christ Church|32.1619|-110.9998||1600 W Irvington Rd|Tucson|AZ|85746|(520) 809-8181|https://encounterchristnaz.org/
+o168561243141052|Revolution Church|32.0872|-110.7646||10701 E Mary Ann Cleveland Way|Tucson|AZ|85747|(520) 731-0201|https://www.tucsonrevolution.com
+o168660829951356|Oracle Church of Christ|32.6151|-110.7998|churchofchrist|2425 W El Paseo|Oracle|AZ|85623
+o1693302495318|San Xavier Mission|32.1679|-110.9746|||Tucson|AZ
+o169915707568925|RCCG Glory Tabernacle|32.2085|-110.8433||7025 E 21st St|Tucson|AZ|85710|(520) 790-5043|https://us02web.zoom.us/j/81225350026
+o170465270094879|LUZ Y VIDA para la familia|32.1775|-110.9721||225 W Ajo Wy|Tucson|AZ|85713|(520) 623-1694|http://lyvtucson.church/
+o171558686385910|St. Ambrose Catholic Church|32.2185|-110.9357|catholic|300 S Tucson Blvd|Tucson|AZ|85716|(520) 622-6749|http://www.stambrosetucson.org/
+o172464781090418|Aldea Spiritual Community|32.3670|-110.9954||8800 N La Cañada Dr|Tucson|AZ|85704|(520) 329-0346|http://aldeaspiritualcommunity.org/
+o173280072501217|Christ's Church of Tucson|32.1903|-110.8446||2727 S Langley Ave|Tucson|AZ|85730|(520) 751-4444|http://cctworship.org/
+o173778624609913|Templo Betel Asambleas de Dios|32.2000|-110.8713|pentecostal|5665 E 29th St|Tucson|AZ|85711|(520) 514-5699|http://templobetel.com|||es
+o174501802926941|Tucson Maranatha Seventh Day Adventist Church|32.1396|-110.9985|adventist|6163 S Midvale Park Rd|Tucson|AZ|85746|(520) 661-9787
+o175678904049415|Pilgrim Rest Missionary Baptist Church|32.1938|-110.9447|baptist|2403 S Martin Ave|Tucson|AZ|85713|(520) 622-2214|http://PilgrimRestMBCTucson.org/
+o175842764618292|New Life Community Church of the Nazarene|32.2681|-110.9659|nazarene|3367 N Geronimo Ave|Tucson|AZ|85705|(520) 887-8859|https://www.nlccnaz.org/
+o177356463818225|East View Church of Christ|32.2432|-110.8944|churchofchrist|4606 E Pima St|Tucson|AZ|85712|(520) 327-5454|http://www.eastviewchurchofchrist.com/
+o177443977537202|Covenant Generations Church|32.2132|-110.8403||651 S Kolb Rd|Tucson|AZ|85710|(520) 861-0303|https://generationschurchtucson.com/
+o178817830114680|El Remanente|32.2059|-110.9768||550 W 23rd St|Tucson|AZ|85713|(520) 444-6598|http://www.iglesiacristianaelremanente.com
+o17896465157663|St. Jude's Old English Church|32.2473|-110.8169|episcopal|8245 E Seneca St|Tucson|AZ|85715|(520) 296-5570|http://www.stjudetucson.org/
+o179039008990691|Old Pueblo Baptist Church|32.2008|-110.8260|baptist|1775 S Pantano Rd Ste 100|Tucson|AZ|85710|(520) 232-2314|http://www.oldpueblobaptistchurch.com/
+o180511947531900|St. Bede's Anglican Church|32.3369|-110.9899|episcopal|1135 W Ina Rd|Tucson|AZ|85704|(520) 544-0278|http://stbedesanglicanchurch.placeweb.site/
+o181086901186628|Praise Chapel Tucson|32.2012|-110.9090||1801 S Alvernon Way|Tucson|AZ|85711|(520) 780-3219
+o181340628643808|The Harvest Center Christian Church|32.2047|-110.9859||965 W 24th St|Tucson|AZ|85713|(520) 624-0676
+o182647142000143|Vida Abundante Tucson|32.1416|-110.9619||6066 S Nogales Hwy|Tucson|AZ|85706|(520) 269-7483
+o184394118808959|Iglesia de Cristo Sur de Tucson|32.1567|-110.9580||841 E Bantam Rd|Tucson|AZ|85706|(520) 477-2357|http://iglesiadecristosilverspring.weebly.com/folletos.html|||es
+o186008289966878|Vineyard Christian Community|32.2295|-110.9627|nondenom|625 N 2nd Ave|Tucson|AZ|85705|(520) 791-9971|http://www.vineyardcc.net
+o186047710386692|Desert Skies UMC- Vail Campus|32.1167|-110.7632|methodist|10800 E Valencia Rd|Tucson|AZ|85747|(520) 749-0521|http://www.desertskiesumc.org/
+o186881074764622|Ministerios Zoe|32.1775|-110.9197||3840 S Palo Verde Rd Ste 201|Tucson|AZ|85714|(855) 963-8432|https://subsplash.com/ministerioszoeinc/lb/ev/+jpk37n5
+o187954531493319|Life in Christ Community Church|32.1748|-110.9670|nondenom|102 E Palmdale St|Tucson|AZ|85714|(520) 849-7879|http://lifeinchristaz.org/
+o18892185540299|Conexion 3|32.2862|-110.9939||1301 W Wetmore Rd|Tucson|AZ|85705
+o189794696461777|Iglesia Central Adventista de Tucson|32.2079|-110.9669|adventist|1101 S 5th Ave|Tucson|AZ|85701|(816) 778-5270|https://tucsonspanish.adventistfaith.org/|||es
+o190567731609759|Tucson Christian Fellowship|32.1994|-110.8663||5902 E 29th St|Tucson|AZ|85711|(520) 370-4705
+o192012379640679|New Testament Baptist Church|32.2591|-110.8760|baptist|2855 N Craycroft Rd|Tucson|AZ|85712|(520) 327-5938|http://www.ntbctucson.com/
+o192169679502531|Bethel Baptist Church|32.1767|-110.7571|baptist|11040 E Escalante Rd|Tucson|AZ|85730|(520) 722-0818
+o192217937883746|San Cosme Chapel|32.2153|-110.9769||460 W Simpson St|Tucson|AZ|85701|(520) 623-6351|http://www.loc.gov/pictures/item/AZ0057
+o192853154305971|The River at Flowing Wells|32.2644|-110.9947|pentecostal|3198 N Flowing Wells Rd|Tucson|AZ|85705|(520) 888-2202|https://linktr.ee/Therivertucson
+o192998430990554|Iglesia de El Gran Yo Soy|32.1500|-110.9782||5650 S 12th Ave Ste 172|Tucson|AZ|85706|||||es
+o193482835490117|Living Word Chapel|32.6171|-110.8164||3941 W Hwy 77|Oracle|AZ|85623|(520) 896-2771|https://www.instagram.com/lwc.online
+o19499094001757|Apostolic Morning Light Church|32.1978|-110.9575|pentecostal|2031 S Tyndall Ave|Tucson|AZ|85713|(520) 628-7763
+o195557787615666|Good News Community Church|32.2574|-110.9826|nondenom|701 W Glenn St|Tucson|AZ|85705|(520) 792-0193|http://www.gncctucson.org/
+o195912265380841|Mountain View Nazarene Church|32.2156|-110.8246|nazarene|410 S Pantano Rd|Tucson|AZ|85710|(520) 917-4974|http://mvnaz.org/
+o196547322791916|Freewill Fellowship Church|32.2390|-110.9769||Fortuna Inn & Suites|Tucson|AZ|85705
+o197389685695589|Mission Church|32.2134|-110.9360||2435 E 17th St|Tucson|AZ|85719|(520) 222-9968|http://www.missionchurchtucson.com/
+o198684433189407|Iglesia de Cristo en Tucson, AZ|32.2360|-110.8933||4648 E Speedway Blvd|Tucson|AZ|85712|(559) 359-5107||||es
+o199371855337322|Grace Kingdom Church of God|32.2002|-110.8857|pentecostal|5037 E 29th St|Tucson|AZ|85711|(520) 289-2533
+o200498161167226|Genuine Community Church|32.1469|-110.7327|nondenom|5825 S Old Spanish Trl|Tucson|AZ|85747|(520) 396-4927|http://genuinecommunitychurch.com/
+o200597476599059|Our Lady Queen of All Saints|32.1918|-110.9291|catholic|2915 E 36th St|Tucson|AZ|85713|(520) 622-8602|http://www.olqoasonline.org
+o2014275831158|Trinity Reformed Church|32.3148|-110.9943|reformed|5950 N La Canada Dr|Tucson|AZ|85704|(520) 990-8406|http://www.trinitycrec.com/
+o202433674078008|Northwest Bible Church|32.3442|-110.9850|nondenom|889 W Chapala Dr|Tucson|AZ|85704|(520) 441-9715|http://www.northwestbible.com/
+o203139962256757|Rising Star Baptist Church|32.1915|-110.9316|baptist|2800 E 36th St|Tucson|AZ|85713|(520) 791-3068|http://risingstarbaptist.org/
+o203445612315751|Corpus Christi Catholic Church|32.2250|-110.7546|catholic|300 N Tanque Verde Loop Rd|Tucson|AZ|85748|(520) 751-4235|http://www.cccctucson.org/
+o203700462879132|Vida Nueva Church of God|32.1564|-110.9750|pentecostal|330 W Nebraska St|Tucson|AZ|85706|(520) 889-5422|http://www.vidanueva.cc/
+o204879122423414|Iglesia Universal|32.2729|-110.9955||3635 N Flowing Wells Rd|Tucson|AZ|85705|(602) 278-8850|https://universalchurchusa.org/es|||es
+o205422004423843|Calvary Baptist Church|32.2107|-110.9010|baptist|758 S Columbus Blvd|Tucson|AZ|85711|(520) 326-7073|http://calvarybaptisttucson.org
+o205854736542599|Iglesia Rey de Reyes Tucson|32.1371|-110.9675||6333 S 6th Ave|Tucson|AZ|85706|(623) 414-9118|https://sl.vancopayments.com/t/103282/sc/50a89890-92e9-44f9-a022-984fdc927bf7/NB2HI4DTHIXS643FMN2XEZJONV4XMYLOMNXS4Y3PNUXUYLK2JZJVU===/GY4TCOBTGMYWCNJXMU4DGZDBMEZDKNDDGJTDQMJRGJSWEMDFMQ2TSOBQMVQWMN3G/|||es
+o206046228608918|United City Tucson|32.2004|-110.9091||1835 S Alvernon Way|Tucson|AZ|85711|(520) 245-4858|http://unitedcitytucson.com/
+o206665877675948|Iglesia Centro de Sanidad|32.0672|-110.9394||2233 E Summit St|Tucson|AZ|85756|(520) 869-7193|http://cdstucson.org/|||es
+o207251644655479|St. Andrew's Episcopal Church|32.2149|-110.9669|episcopal|545 S 5th Ave|Tucson|AZ|85701|(520) 261-4896|http://standrewstucson.org/
+o208042233441633|Covenant Generations Church|32.2537|-110.9351||2550 N Tucson Blvd|Tucson|AZ|85716|(520) 392-8424|http://www.covenantgenerations.org
+o20843492657242|Jerusalem Tabernacle|32.1422|-110.9691||6045 S Missiondale Rd|Tucson|AZ|85706|(520) 309-9873
+o209951704908010|Amazing Grace Temple|32.2666|-110.9570||3301 N Park Ave|Tucson|AZ|85719|(520) 398-7019
+o210856373072039|Holy Cross Lutheran Church|32.2241|-110.7901|lutheran|241 N Harrison Rd|Tucson|AZ|85748|(520) 428-4659|http://www.holycrosstucson.org/
+o210906155045797|Trinity Missionary Baptist Church|32.2397|-110.9922|baptist|1402 N El Rio Dr|Tucson|AZ|85745|(520) 623-8582|http://tmb-church.org/
+o211331766398610|Oro Valley United Church of Christ|32.3877|-110.9518|ucc|1401 E El Conquistador Way|Oro Valley|AZ|85704|(520) 742-7333|https://www.orovalleyucc.org/
+o211910468528684|Mountain Ave Church Of Christ|32.2592|-110.9516|churchofchrist|2848 N Mountain Ave|Tucson|AZ|85719
+o211947832817931|Church of God|32.1779|-110.9698|pentecostal|100 W Ajo Wy|Tucson|AZ|85713|(520) 294-5452|http://www.thechurchofgod.cc
+o212652683345655|RCCG Glory Tabernacle|32.2001|-110.9083|pentecostal|3921 E 29th St|Tucson|AZ|85711|(520) 790-5043|http://www.gttucson.org
+o215221283621281|Agape Christian Church International|32.1229|-110.9781||7100 S 12th Ave|Tucson|AZ|85756|(520) 358-0506|http://Agapechurchaz.org/
+o215379350442938|Tucson Tabernacle|32.2536|-110.9721||2555 N Stone Ave|Tucson|AZ|85705|(520) 623-0381|http://tucsontabernacle.org
+o215921863970508|Jericho Of Hope Tucson|32.2066|-110.8710||5658 E 22nd St|Tucson|AZ|85711|(520) 849-6990|http://www.youtube.com/@jerichoofhopetucson
+o216137669794875|First Free Will Baptist Church|32.2126|-110.9339|baptist|2565 E 18th St|Tucson|AZ|85716|(520) 326-3939|http://www.tucsonfwb.com/
+o216898668928557|Iglesia De Dios La Vid Verdadera|32.1780|-110.9698||100 W Ajo Wy|Tucson|AZ|85713|(520) 258-8424|https://m.me/ch/AbYM7p8or2I0cRV8/|||es
+o217358229296053|Word In Season Christian Center (WSCC)|32.2431|-110.8803||5250 E Pima St|Tucson|AZ|85712|(520) 323-5075|http://wordinseasontucson.org/
+o217431395139620|Tucson Primera Iglesia Del Nazareno|32.1851|-110.9728||300 W 44th St|Tucson|AZ|85713|(520) 622-3266||||es
+o217695255071610|Pusch Ridge Christian Church|32.3742|-110.9758||440 W Calle Concordia|Oro Valley|AZ|85704|(520) 797-4517|http://www.prcctucson.org
+o219457800655712|Mammoth Assembly of God Church|32.7195|-110.6418|pentecostal|201 E Kino St|Mammoth|AZ|85618|(520) 487-2219|http://ag.org
+o219647742747331|New Life Pentecostal Church|32.2482|-110.9552|pentecostal|2202 N Fremont Ave|Tucson|AZ|85719|(520) 622-7863|https://www.nlpcoftucson.org/
+o219808438284059|A Mountain Church of God Christ|32.2026|-110.9971|pentecostal|1518 W San Marcos Blvd|Tucson|AZ|85713|(520) 623-8574|http://www.yellowpages.com/tucson-az/a-mountain-church-of-god-in-christ
+o219866770699567|Iglesia Cristiana Libertad|32.2639|-110.9716||3100 N Stone Ave Ste 114|Tucson|AZ|85705|(520) 245-3538|http://iglesiacristianalibertad.com/|||es
+o220074843010361|Desert Dove Chapel|32.1816|-110.8774||5385 E Ironwood St|Tucson|AZ|85707|(520) 228-5411|https://dmchapel.online.church/
+o220908407509222|Living Branch Church|32.0569|-110.7208|||Vail|AZ||(520) 314-0655|http://lbcvail.com/
+o221439676531506|New Life Worship Center|32.1942|-110.9344||2568 E Menor Stravenue|Tucson|AZ|85713|(520) 623-0583
+o222072820034783|Iglesia del Dios Vivo , Tucson.|32.2165|-110.9397||446 S Plumer Ave|Tucson|AZ|85719||http://wwwfacebook.com/IGLESIADELDIOSVIVOTUCSON|||es
+o222505046108819|Iglesia Puente de Vida|32.1313|-110.9761||433 W Lerdo Rd|Tucson|AZ|85756|||||es
+o223101495371325|United Christian Fellowship|32.1914|-110.8319|baptist|7500 E Golf Links Rd|Tucson|AZ|85730|(520) 398-7277|https://unitedchristianfellowship.org/
+o223134337832980|VIA De DIOS|32.2725|-110.9414||3615 N Prince Village Pl|Tucson|AZ|85719|(520) 954-1811|https://www.viadedios.org/|||es
+o223383872331180|Santa Rosa de Lima Mission|32.2463|-110.9845||2015 N Calle Central|Tucson|AZ|85705|(520) 207-3154|http://www.stkateriparish.net/
+o224393760526178|Grace Fellowship Vail, AZ|32.0422|-110.7174||12955 E Colossal Cave Rd|Vail|AZ|85641|(520) 210-4471|http://www.gracefellowshipaz.org/
+o22585748854730|Sabino Road Baptist Church|32.2569|-110.8408|baptist|2710 N Sabino Canyon Rd|Tucson|AZ|85715|(520) 298-9493|http://www.sabinoroad.org/
+o226570299475592|Tucson Desert Valley Seventh-day Adventist Church|32.2385|-110.8857|adventist|1200 N Santa Rosa Ave|Tucson|AZ|85712|(520) 327-5719|http://www.dvadventist.com/
+o227539575825638|Our Lady Of La Vang Church|32.2120|-110.9355|catholic|800 S Tucson Blvd|Tucson|AZ|85716|(520) 882-3891|http://www.lavangtucson.com
+o230408624224762|Tucson Bible Chapel|32.2497|-110.9451||1802 E Grant Rd|Tucson|AZ|85719|(520) 326-4551|http://tucsonbiblechapel.org/
+o232057592442535|Desert Dove Christian Church|32.1396|-110.9985||6163 S Midvale Park Rd|Tucson|AZ|85746|(520) 294-3330|http://www.desertdovechurch.org/
+o232821284637146|Desert Gardens Cumberland Presbyterian Church|32.1923|-110.7610|presbyterian|10851 E Old Spanish Trail|Tucson|AZ|85748|(520) 296-0703
+o234237779506139|St. Margaret Mary Alacoque Roman Catholic Church|32.2334|-110.9902|catholic|801 N Grande Ave|Tucson|AZ|85745|(520) 622-0168|http://stmargaretmarytucson.org
+o234441723973902|Church of Mankind|32.2060|-110.8705||1231 S Van Buren Ave|Tucson|AZ|85711|(520) 790-7374|http://churchofmankind1.placeweb.site
+o234717392858077|Sunshine Church|32.1973|-110.8661||2145 S Sahuara Ave|Tucson|AZ|85711|(520) 750-0787
+o2349110608369|Love Divine Fellowship|32.1879|-110.8227||2901 S Pantano Rd|Tucson|AZ|85730|(520) 584-8918|https://lovedivinefellowship.com
+o23709140609224|Shine Bright Church|32.2038|-110.9688||W 25th St|Tucson|AZ|85713
+o239039883571458|St. Francis in the Foothills United Methodist Church|32.2815|-110.8939|methodist|4625 E River Rd|Tucson|AZ|85718|(520) 299-9063|http://www.stfrancisinthefoothills.org/
+o23924616689587|Coronado Baptist Church|32.2543|-110.9570|baptist|2609 N Park Ave|Tucson|AZ|85719|(520) 882-7000|http://coronadobaptistchurch.org/
+o239399485784337|Santa Catalina Catholic Church|32.4661|-110.9234|catholic|14380 N Oracle Rd|Tucson|AZ|85739|(520) 825-9611|https://santacatalinaparish.org/
+o240276288248469|St John On the Desert|32.2564|-110.7731||2695 N Houghton Rd|Tucson|AZ|85749|(520) 749-3615|http://www.stjohnonthedesert.org/
+o242673143886513|Ahmadiyya Muslim Community|32.2361|-110.9762||250 W Speedway Blvd|Tucson|AZ|85705|(520) 624-4100|https://www.reviewofreligions.org/
+o242946561740288|Templo La Uncion|32.1886|-110.9772||2925 S 12th Ave|South Tucson|AZ|85713|(520) 225-0645|http://www.tlusite.com/|||es
+o243500747452983|Greater Faith Church|32.2272|-110.9397||431 N Plumer Ave|Tucson|AZ|85719|(520) 207-3601|http://www.gfctucson.org/
+o243816456555989|Desert Hope Lutheran Church|32.2340|-110.8330|lutheran|7474 E Speedway Blvd|Tucson|AZ|85710|(520) 722-9134|http://www.deserthope.org/
+o244865712714417|Church on the Rock|32.2863|-110.9938||1301 W Wetmore Rd|Tucson|AZ|85705|(520) 887-2990|http://www.ChurchOnTheRockTucson.com/
+o245851413174092|Old Spanish Trail Church of Christ|32.1847|-110.7404|churchofchrist|11795 E Old Spanish Trail|Tucson|AZ|85730|(520) 546-1377|http://www.ostcc.org
+o245946474597421|St. Monica Roman Catholic Parish|32.1306|-110.9723|catholic|212 W Medina Rd|Tucson|AZ|85756|(520) 294-2694|http://www.stmonicatucson.org/
+o246681883246719|Church on the Street Tucson|32.2042|-110.9575||1402 S Tyndall Ave|Tucson|AZ|85713|(520) 204-7838|http://www.cotstucson.org/
+o247023775497362|Epicenter Church Of Tucson|32.2251|-110.9691||191 E Toole Ave|Tucson|AZ|85701|(520) 338-9374
+o251772726525621|Passion Church|32.2060|-110.9178||1212 S Palo Verde Ave|Tucson|AZ|85713|(520) 325-2045|http://www.passiontucson.org/
+o251894759932594|Casa De Misericordia|32.1926|-110.9568||925 E 36th St|Tucson|AZ|85713
+o253131079141629|Emmanuel Baptist Church|32.2452|-110.9100|baptist|1825 N Alvernon Way|Tucson|AZ|85712|(520) 323-9379|http://www.ebc-tucson.org/
+o254789207219899|Streams in the Desert Lutheran Church|32.2429|-110.8779|lutheran|5360 E Pima St|Tucson|AZ|85712|(520) 795-1932|https://streamstuc.org/
+o255185435494154|Victory Worship South Campus|32.1826|-110.9785||3500 S 12th Ave|Tucson|AZ|85713
+o255398262676773|Mountain Shadows Presbyterian Church|32.4642|-110.9254|presbyterian|3201 E Mountainaire Dr|Tucson|AZ|85739|(520) 825-7858|http://www.mountainshadowschurch.org/
+o255685051695380|Neighborhood Church Tucson|32.2371|-110.8314||7525 E Speedway Blvd|Tucson|AZ|85710|(520) 261-8001|http://www.nctucson.com/
+o256427761599288|Iglesia Apostolica de la Fe en Cristo Jesus|32.1697|-110.9680|pentecostal|4525 S 6th Ave|Tucson|AZ|85714|(520) 269-9948|http://www.iafcjhesed.org/|||es
+o256825394745714|Community Church at SaddleBrooke|32.5430|-110.8765|nondenom|36768 S Aaron Ln|Tucson|AZ|85739|(520) 825-5394|https://www.SaddleBrookeChurch.com/
+o257331997085435|Mount Olive Church of God in Christ|32.2417|-110.9655|pentecostal|403 E Lee St|Tucson|AZ|85705|(520) 884-7929
+o257344721273483|Downtown Tucson, Arizona|32.2085|-110.9801|catholic||Tucson|AZ|||http://www.mpaaz.org/
+o257962263130856|King Jesus International Ministry|32.1794|-110.9582||810 E 47th St|Tucson|AZ|85713|(520) 397-4846
+o258333997392130|Living Waters Ministries|32.2074|-110.9001||4343 E 22nd St|Tucson|AZ|85711|(520) 514-9500
+o258924949802500|The Little Chapel of All Nations|32.2350|-110.9508||Little Chapel of All Nations|Tucson|AZ|85719|(520) 623-1692|http://www.littlechapel54.org
+o259400938891440|The Citadel Church Assemblies of God|32.1814|-110.9780|pentecostal|3602 S 12th Ave|Tucson|AZ|85713|(520) 261-5757|https://link.space/@citadeltucson
+o259440035407835|Unleashed Christian Church|32.1330|-110.9727||265 W Valencia Rd|Tucson|AZ|85706|(520) 294-4840|http://www.unleashedchristian.com/
+o260318116528152|Iglesia de Jesucristo Templo Ebenezer|32.1416|-110.9581||875 E Bilby Rd|Tucson|AZ|85706|(520) 891-2358||||es
+o261205145782719|Open Door Baptist Church|32.4986|-110.9211|baptist|16131 N Vernon Dr|Tucson|AZ|85739|(520) 825-6105
+o261629771524225|Iglesia Del Nazareno Tucson Palmdale|32.1753|-110.9693||38 W Palmdale St|Tucson|AZ|85714|(520) 746-1488|http://iglesiadelnazarenopalmdale.placeweb.site|||es
+o26349435626907|Living Hope Family Church|32.2070|-110.8355||7333 E 22nd St|Tucson|AZ|85710|(520) 296-1362|https://lp.constantcontactpages.com/su/mDFqYWW
+o263775979722797|Vietnamese Baptist Church of Tucson|32.2109|-110.9733|baptist|848 S 9th Ave|Tucson|AZ|85701|(520) 884-7003|https://www.sbc.net/|||vi
+o265513894887862|Catalina Lutheran Church|32.4930|-110.9158|lutheran|15855 N Twin Lakes Dr|Tucson|AZ|85739|(520) 825-9255|http://www.catalinalutheran.org/
+o265927616859011|Covenant Orthodox Presbyterian Church|32.2385|-110.8857|presbyterian|1200 N Santa Rosa Ave|Tucson|AZ|85712|(520) 261-1948|https://covenantopctucson.org/
+o266264081586758|2da Iglesia Gentil de Cristo-Tucson|32.1979|-110.9993||2090 S San Antonio Dr|Tucson|AZ|85713|(520) 784-3613||||es
+o26706186055596|Trinity Life Church|32.1992|-110.8585||1930 S Wilmot Rd|Tucson|AZ|85711|(520) 790-4426|http://www.trinitylifechurch.org
+o268778771280853|Zion Sur Tucson|32.1236|-110.9351||7060 S Tucson Blvd|Tucson|AZ|85756||http://zion.church/sur/
+o268841477225120|Iglesia Universal|32.1669|-110.9778||4696 S 12th Ave|Tucson|AZ|85714|(602) 278-8850|https://universalchurchusa.org/es|||es
+o270192963251896|Cornerstone Bible Church|32.1982|-110.7758|nondenom|10111 E Old Spanish Trl|Tucson|AZ|85748|(520) 907-6375|http://www.cornerstonetucson.com/
+o271095166346298|Mesquite Community Church|32.2205|-110.8159|nondenom|8250 E Broadway Blvd|Tucson|AZ|85710
+o271278880138676|Capilla de Guadalupe|32.1978|-110.9637|catholic|409 E 31st St|South Tucson|AZ|85713
+o271965621725595|Tucson Church of Christ|32.2359|-110.9351|churchofchrist||Tucson|AZ||(520) 273-7040|http://tucsonchurchofchrist.org/
+o27256300181140|Gideon Missionary Baptist Church|32.1873|-110.9431|baptist|3085 S Campbell Ave|Tucson|AZ|85713|(520) 622-8472|http://www.gideonfullgospel.org/
+o272757604476731|Grace Temple Missionary Baptist Church|32.1978|-110.9555|baptist|1019 E 31st St|Tucson|AZ|85713|(520) 622-8126|http://www.gracetemplembc.com/
+o273992778317916|Campus Community Church|32.2332|-110.9581|nondenom|901 N Tyndall Ave|Tucson|AZ|85719|(520) 276-6535
+o274058359813448|1st Tucson H.O.W.|32.1733|-110.9779||4216 S 12th Ave|Tucson|AZ|85714|(520) 294-6927|http://1sttucsonhow.org/
+o27445038390156|Saguaro Canyon Church|32.1980|-110.7760||10111 E Old Spanish Trail|Tucson|AZ|85748|(520) 885-7088|http://saguarocanyon.org
+o274941345626824|The Potter's House|32.1988|-110.8811||1922 S Farwell Ave|Tucson|AZ|85711|(520) 326-6432|http://www.pottershousetucson.com
+o275778337264278|Horeb Community Church|32.2641|-110.9944|nondenom|3198 N Flowing Wells Rd|Tucson|AZ|85705|(520) 789-0809|https://horebcommunitychurch.com/
+o277252393226649|Greater South Park Church|32.1938|-110.9559||2419 S Park Ave|Tucson|AZ|85713|(520) 622-1111
+o277392168430228|Iglesia Adventista Tucson Northwest|32.2444|-110.9971|adventist|1702 N Mohave Ave|Tucson|AZ|85745|(602) 434-7280|https://tucsonnorthwestspanishaz.adventistchurch.org/|||es
+o278756307429896|Iglesia Ebenezer Elohim|32.2715|-110.9931||1305 W Prince Rd|Tucson|AZ|85705|(520) 476-7770||||es
+o279141982076365|Tucson True Light Church|32.2350|-110.8735||5550 E 1st St|Tucson|AZ|85711|(520) 571-8770
+o279762130199147|Immanuel Presbyterian Church|32.2053|-110.7948|presbyterian|9252 E 22nd St|Tucson|AZ|85710|(520) 296-2253|https://www.immanuelpc.org/
+o280002839810768|Mission Oasis Del Desierto|32.1621|-110.9784||617 W Nevada St|Tucson|AZ|85706|(520) 954-5898
+o280656187724681|Capilla del Señor de los Milagros|32.1843|-110.9834||3410 S 16th Ave|Tucson|AZ|85713|(520) 622-5363
+o280706758585738|Adonai Shammah Church|32.2727|-110.9598||3640 N 1st Ave|Tucson|AZ|85719|(520) 906-3173
+o281129078541855|Christian Science Church|32.2229|-110.7878||9590 E Shiloh St|Tucson|AZ|85748|(520) 886-5001
+o28240280768999|Aspire Church|32.3108|-110.8798||5301 E Sunrise Dr|Tucson|AZ|85718|(520) 955-9041|http://www.aspiretucson.com/
+o28317631459598|Sovereign Grace Church|32.3369|-110.9931||1241 W Ina Rd|Tucson|AZ|85704|(520) 742-1615|http://sovgracetucson.org/
+o29689944765970|TRIA Tucson|32.2293|-110.9684||604 N 6th Ave|Tucson|AZ|85705|(520) 333-5334|http://triatucson.org/
+o31689850695157|St Joseph's Catholic Church|32.9914|-110.7765|catholic|300 Mountain View Ave|Hayden|AZ|85135|(520) 356-7223
+o3234535725348|South Tucson Church of the Nazarene|32.2020|-110.9728|nazarene|260 W 27th St|South Tucson|AZ|85713|(520) 954-0668
+o33044908888332|Tucson Church of Christ|32.2202|-110.8492|churchofchrist|6700 E Broadway Blvd|Tucson|AZ|85710|(520) 273-7040|http://tucsonchurchofchrist.org/
+o34947978898113|King's Cross Anglican Church|32.3745|-110.9649|episcopal|9200 N Oracle Rd|Oro Valley|AZ|85704|(520) 255-5389|http://kingscrosstucson.org/
+o35240678501580|Harvest City Church Tucson|32.1270|-110.9738||302 W Elvira Rd|Tucson|AZ|85756|(602) 503-8789
+o35983480465331|St. Mark's United Methodist Church|32.3509|-110.9964|methodist|1431 W Magee Rd|Tucson|AZ|85704|(520) 297-2062|http://www.umcstmarks.org/
+o36041237806310|Oro Valley Baptist Church|32.4164|-110.9606|baptist|700 E Palisades Rd|Oro Valley|AZ|85737|(520) 579-9608|https://youtube.com/@orovalleybaptist
+o36633527241282|Gentile Church of Christ|32.2008|-110.9656|churchofchrist|1748 S 4th Ave|South Tucson|AZ|85713|(520) 668-4779|http://gentilechurchofchr.wixsite.com/website
+o37928649310378|Desert Skies United Methodist Church|32.2664|-110.7729|methodist|3255 N Houghton Rd|Tucson|AZ|85749|(520) 749-0521|http://www.desertskiesumc.org/
+o3928682580807|ICGC Impact Chapel|32.2385|-110.8856||1200 N Santa Rosa Ave|Tucson|AZ|85712|(520) 303-3462|http://www.impactchapel.org/
+o39925080354688|Crossroads Community Baptist Church|32.1768|-110.9533|baptist|3855 S Evans Blvd Ste 405|Tucson|AZ|85714|(520) 889-2809
+o41757281151317|Door Church|32.1626|-110.9275||2950 E Irvington Rd|Tucson|AZ|85714|(520) 889-1757|http://www.thedoorcfc.com
+o41816701937103|Doxa Church|32.2271|-110.9515||1300 E 6th St|Tucson|AZ|85719|(520) 222-6109|http://doxatucson.org/
+o41991430161060|Casas Adobe Baptist Church|32.2217|-110.9264|baptist|10801 N La Cholla Blvd|Tucson|AZ|85742|(520) 297-7238|https://www.casaschurch.org
+o42779067835094|Tucson Church of Faith|32.2061|-110.8526||6528 E 22nd St|Tucson|AZ|85710|(520) 790-1916
+o42841606019229|Rincon Mountain Presbyterian Church|32.2595|-110.8114|presbyterian|8445 E Tanque Verde Rd|Tucson|AZ|85749|(520) 327-2390|http://rinconpres.org/
+o43276128499944|Olive Church|32.1715|-110.9555||1010 E Pennsylvania St|Tucson|AZ|85714|(520) 389-2324|https://linktr.ee/olivechurch
+o43751812309949|New Hope United Methodist Church|32.1296|-110.9824|methodist|6740 S Santa Clara Ave|Tucson|AZ|85756|(520) 294-1824|http://www.umc.org
+o45359283070488|Hope Church Assemblies of God|32.2677|-110.7729|pentecostal|3353 N Houghton Rd|Tucson|AZ|85749|(520) 760-2013|http://www.hopechurchtucson.org
+o45491986649331|Jesus Reigns Christian Fellowship|32.1555|-110.9171||5337 S Palo Verde Rd|Tucson|AZ|85706|(520) 294-8183|http://www.JesusReignsCF.org/
+o46314448934489|New Life Church|32.1913|-110.8021||8900 E Golf Links Rd|Tucson|AZ|85730|(520) 298-1505|http://newlifetucson.org/
+o46591338049205|Iglesia De Cristo - Tucson, Az.|32.2018|-110.9514||1702 S Curtis Ave|Tucson|AZ|85713|||||es
+o46868798788311|Iglesia Ni Cristo Locale of Tucson|32.1676|-110.9558|churchofchrist|4635 S Park Ave|Tucson|AZ|85714|(520) 396-4137|http://incmedia.org|||es
+o49196789728964|Family History Center|32.5958|-110.6390||101 N Giffen Ave|San Manuel|AZ|85631|(520) 385-4855|http://www.bellevuewafhc.com
+o49524704704323|Lutheran Church of the Foothills|32.2990|-110.8749|lutheran|5102 N Craycroft Rd|Tucson|AZ|85718|(520) 299-5631|http://www.foothillslutheran.org
+o49642541470863|Sunnyside Baptist Church|32.1451|-110.9546|baptist|1075 E Alvord Rd|Tucson|AZ|85706|(520) 889-9254|https://www.sbc.net/
+o50016341071969|Saints Peter and Paul Orthodox Mission Church|32.2216|-110.9505|orthodox|1415 E Broadway Blvd|Tucson|AZ|85719|(480) 648-6275|https://saints-pp-tucson.yolasite.com/
+o51678232261760|Christ Lutheran Vail Church|32.0532|-110.6827|lutheran|14600 E Colossal Cave Rd|Vail|AZ|85641|(520) 468-7075
+o52091398979530|Trinity Temple CME Church|32.1987|-110.9553||1025 E 30th St|Tucson|AZ|85713|(520) 792-9819|http://www.trinitytemplecmechurchtucson.org/
+o53083813453970|Holy Family Catholic Church|32.2321|-110.9775|catholic|338 W University Blvd|Tucson|AZ|85705|(520) 623-6773|http://www.holyfamilychurchtucson.org
+o54384544108703|Morningside Baptist Church|32.1994|-110.8663|baptist|5902 E 29th St|Tucson|AZ|85711|(520) 790-7126|https://www.churchwithaheart.org
+o56046073338085|Village Community Ministries|32.2457|-110.8806||1926 N Cloverland Ave|Tucson|AZ|85712|(520) 444-8810|http://www.villagersonline.com
+o57643371985851|New Horizons UPC|32.1562|-110.9830||5284 S 17th Ave|Tucson|AZ|85706|(520) 807-6263|https://lnk.bio/NHT_Tucson
+o5783709845533|Way Family Church|32.1348|-110.8780||5385 E Littletown Rd|Tucson|AZ|85756|(520) 222-8107|http://wayfamily.church/
+o59148866250782|Shine Bright Church|32.1318|-110.9760||433 W Lerdo Rd|Tucson|AZ|85756
+o59182106809146|Iglesia Evangelica Resurreccion Bautista|32.1635|-110.9762|baptist|450 W Irvington Rd|Tucson|AZ|85714|(520) 746-3830||||es
+o63093764898498|Catalina Foothills Church|32.3249|-110.9381||2150 E Orange Grove Rd|Tucson|AZ|85718|(520) 615-8500|https://linktr.ee/catalinafoothillschurch
+o64510035857549|LifeBridge|32.1318|-110.9760||433 W Lerdo Rd|Tucson|AZ|85756|(520) 294-9675
+o66443431399178|St Michael Ukrainian Catholic Church|32.2564|-110.9830|catholic|715 W Vanover Rd|Tucson|AZ|85705|(520) 298-4967|http://www.stmichaeltucson.org/
+o67326819547372|Desert Springs Presbyterian Church|32.3665|-110.9987|presbyterian|1555 W Overton Rd|Tucson|AZ|85704|(520) 742-8990|https://desertspringspca.org/
+o67910318284943|Calvary Chapel Midtown|32.2428|-110.9159|nondenom|3618 E Pima St|Tucson|AZ|85716|(520) 477-8425|https://www.midtowncalvary.church
+o68033623082594|Good 2 Great Christian Ministries, a dba. of United Gospel Fellowship, Inc.|32.1795|-110.9567||3710 S Park Ave #701|Tucson|AZ|85713|(520) 789-6473|http://www.g2gcm.org/
+o68844780141756|Golden Dawn Tabernacle|32.1198|-110.9642|||Tucson|AZ|85756||http://goldendawntabernacle.org/
+o69096000871496|Eastside Covenant Church|32.2283|-110.8083||551 N Camino Seco|Tucson|AZ|85710|(520) 885-3192|http://ecctucson.org/
+o69860513627469|Apostolic Deliverance Ministry|32.1927|-110.9421|pentecostal|1975 E 36th St|Tucson|AZ|85713|(520) 622-0114|http://www.apostolicdeliveranceministry.org/
+o7040317399742|Iglesia de Dios Comunidad de Amor|32.1931|-110.9388||2518 S Plumer Ave|Tucson|AZ|85713|(520) 331-8525||||es
+o71454124739903|Christian Prison Ministries|32.2535|-110.9787||2537 N Oracle Rd|Tucson|AZ|85705|(520) 884-9670
+o71748770581660|Church Of-everlasting Gospel|32.2205|-110.8491||6700 E Broadway Blvd|Tucson|AZ|85710|(520) 825-9260|https://churchoftheeverlastinggospel.com
+o72926207397181|Sharing Ministries Baptist Church|32.2466|-110.9857|baptist|849 W Calle Sur|Tucson|AZ|85705|(520) 250-4172|https://www.sbc.net/
+o7435268317849|Lighthouse Assembly of God|32.9773|-110.7669|pentecostal|1117 S AZ-77|Winkelman|AZ|85192|(520) 356-6718|http://www.yourlighthousefamily.com
+o77814200179417|Discovery Church Tucson|32.4953|-110.9233|pentecostal|3270 E Armstrong Ln|Tucson|AZ|85739|(520) 825-9096|http://www.discoverytucson.com/
+o79891853587071|Saint Rita In The Desert|32.0364|-110.6713||11353 Colossal Cave Rd|Vail|AZ|85641|(520) 762-5363
+o80193357507115|World Mission Society Church of God|32.2534|-110.9352|pentecostal|2550 N Tucson Blvd|Tucson|AZ|85716
+o8287309565651|투산 드림 교회 - Dream Church of Tucson|32.3241|-110.9398||2150 E Orange Grove Rd|Tucson|AZ|85718|||||ko
+o83083910077258|Ministerios Vida Abundante|32.1480|-110.9179||5700 S Palo Verde Rd|Tucson|AZ|85706|(520) 665-9596|http://mvatucson.com/
+o84322540319387|New Apostolic Church|32.2425|-110.8158|pentecostal|8282 E Pima St|Tucson|AZ|85715|(520) 991-3565|http://www.nac-usa.org/
+o84359777172453|Iglesia Luterana Santa Trinidad|32.2293|-110.9083||3925 E 5th St|Tucson|AZ|85711||http://TrinidadTucson.org/|||es
+o8446090102192|Family Christian Center Apostolic Church|32.1334|-110.8740|pentecostal|6516 S Burcham Ave|Tucson|AZ|85756|(520) 352-9417|http://fccarizona.org/
+o84611689485136|First Church of God|32.2680|-110.9679|pentecostal|3355 N Fontana Ave|Tucson|AZ|85705|(520) 887-9047
+o86347570852509|Vail Christian Church|32.1085|-110.8428||10701 E Mary Ann Cleveland Way|Tucson|AZ|85747|(520) 722-1220|http://www.vailchristian.com
+o86694116395710|St John's United Methodist Church|32.1818|-110.9694|methodist|40 W Veterans Blvd|Tucson|AZ|85713|(520) 792-6398|http://umc.org
+o87415326418049|Northwest Community Chirch|32.3658|-110.9773|nondenom|505 W Hardy Rd|Tucson|AZ|85704|(520) 742-5122|http://www.northwest.cc
+o89105378111242|Authentic Life Church|32.1061|-110.7819||9850 E Rankin Loop|Tucson|AZ|85747|(520) 333-5788|http://www.authenticlifeaz.com/
+o89379676466440|Tucson Lighthouse Church|32.2537|-110.9180||2568 N Palo Verde Ave|Tucson|AZ|85716|(520) 327-4174|http://www.lighthousechurchtucson.com/
+o8946749186360|Second Mile Tucson Church|32.2148|-110.8854||5005 E Winsett St|Tucson|AZ|85711|(520) 385-7793|http://www.secondmile520.org/
+o90037752849252|Bethel Community Baptist Church|32.2164|-110.9396|baptist|446 S Plumer Ave|Tucson|AZ|85719|(520) 622-4413
+o93517398622531|Sacred Heart Church Tucson|32.2653|-110.9629|catholic|601 E Fort Lowell Rd|Tucson|AZ|85705|(520) 888-1530|https://sacredhearttucson.com/
+o93659891896320|Apostolic Christian Church|32.2090|-110.8829|pentecostal|954 S Magnolia Ave|Tucson|AZ|85711|(520) 748-0861|http://tucsonacchurch.org/
+o94028030656602|Shining Light Baptist Church|32.2028|-110.8693|baptist|5745 E 26th St|Tucson|AZ|85711|(520) 271-2363|https://shininglight-baptistchurch.org/
+o94033052763581|Oro Valley Church of the Nazarene|32.3740|-110.9778|nazarene|500 W Calle Concordia|Oro Valley|AZ|85704|(520) 297-8297|http://www.ovcn.church/
+o94732749119228|Saint Kateri Tekakwitha Parish|32.1988|-110.9764|catholic|507 W 29th St|Tucson|AZ|85713|(520) 622-5363|http://www.stkateritucson.org/
+o94967986483750|Saint Joseph Catholic Church|32.2648|-110.9098|catholic||Tucson|AZ
+o9550445422887|Davis-Monthan Chapel Catholic Community|32.1814|-110.8766|catholic|5385 E Ironwood St|Tucson|AZ|85707|(520) 228-6581
+o98824884187509|First Assembly of God Tucson|32.2216|-110.9455|pentecostal|1749 E Broadway Blvd|Tucson|AZ|85719|(520) 624-0981|http://www.firstassemblytucson.com/
+r138761|First United Methodist Church|32.2307|-110.9573|methodist|915 E 4th St|Tucson|AZ|85719|(520) 622-6481|http://www.umc.org/
+r20438272|Saint Thomas More Catholic Newman Center|32.2341|-110.9475|catholic|1615 East 2nd Street|Tucson|AZ|85719|(520) 327-4665|http://www.uacatholic.org
+r5373854|St. Thomas the Apostle|32.3000|-110.8977|catholic|5150 N Valley View Rd|Tucson|AZ|85718|(520) 577-8780|http://www.statucson.org/
 w1000959968|Catalina Baptist|32.2180|-110.9886|baptist||Tucson|AZ
-w1001822914|Phillips Chapel Christian Methodist Episcopal Church|32.2305|-110.9736|methodist||Tucson|AZ
-w1025327192|Trinity Presbyterian Church|32.2308|-110.9653|presbyterian||Tucson|AZ
-w1028277723|Northwest Community Friends Church|32.3148|-110.9943|quaker||Tucson|AZ
-w1028524550|Catalina Church North|32.3361|-110.9653||480 East Ina Road|Oro Valley|AZ|||https://catalinanorth.org
-w1033379076|Santa Rita Shrine|32.0463|-110.7115|||Vail|AZ
-w1053081332|Vail Christian Church|32.1202|-110.7900|||Rincon Valley|AZ|85747
-w1496002432|Grace St. Paul's Episcopal Church|32.2412|-110.9370|episcopal||Tucson|AZ
+w1001822914|Phillips Chapel Christian Methodist Episcopal Church|32.2305|-110.9736|methodist|122 W 4th St|Tucson|AZ|85705|(520) 623-6654
+w1025327192|Trinity Presbyterian Church|32.2308|-110.9653|presbyterian|400 E University Blvd|Tucson|AZ|85705|(520) 623-2579|http://trinitytucson.org/
+w1028277723|Northwest Community Friends Church|32.3148|-110.9943|quaker|5950 N La Canada Dr|Tucson|AZ|85704|(520) 887-2060|https://www.tucsonfriends.org/
+w1028524550|Catalina Church North|32.3361|-110.9653||480 East Ina Road|Oro Valley|AZ|85704|(520) 327-6655|https://catalinanorth.org
+w1033379076|Santa Rita Shrine|32.0463|-110.7115|catholic|13260 E Colossal Cave Rd|Vail|AZ|85641|(520) 762-9688|http://stritainthedesert.org/
+w1053081332|Vail Christian Church|32.1202|-110.7900||9455 E Valencia Rd|Rincon Valley|AZ|85747|(520) 722-1220|http://www.vailchristian.com/
+w1496002432|Grace St. Paul's Episcopal Church|32.2412|-110.9370|episcopal|2331 E Adams St|Tucson|AZ|85719|(520) 327-6857|http://www.gsptucson.org/
 w1561250820|Salazar Family Church|32.8914|-110.4102||West Aravaipa Canyon Road|Willcox|AZ|85643
-w1577611179|Saint Demetrios Greek Orthodox Church|32.2784|-110.9106|orthodox|3939 North Alvernon Way|Tucson|AZ|85718
+w1577611179|Saint Demetrios Greek Orthodox Church|32.2784|-110.9106|orthodox|3939 North Alvernon Way|Tucson|AZ|85718|(520) 888-0505|http://www.stdemtucson.org/
 w224036693|Saint Helen Roman Catholic Church|32.6119|-110.7733|catholic|66 East Maplewood Street|Oracle|AZ|85623|(520) 896-2708|http://sthelenparishoracle.org
-w229530945|Saint Cyril of Alexandria Church|32.2440|-110.8922|||Tucson|AZ
-w229549017|Pima Monthly Meeting|32.2337|-110.9676|quaker|931 North 5th Avenue|Tucson|AZ|85705
+w229530945|Saint Cyril of Alexandria Church|32.2440|-110.8922|catholic|4725 E Pima St|Tucson|AZ|85712|(520) 795-1633|http://www.stcyril.com
+w229549017|Pima Monthly Meeting|32.2337|-110.9676|quaker|931 North 5th Avenue|Tucson|AZ|85705|(520) 884-1776|https://quaker.org/legacy/pima
 w229642964|Peniel|32.2717|-110.9425|||Tucson|AZ
-w229642975|Northminster Presbyterian Church|32.2640|-110.9364|presbyterian||Tucson|AZ
-w229757762|Water of Life MCC|32.2663|-110.9529|other|3269 North Mountain Avenue|Tucson|AZ
-w231522334|Christ Community Church|32.2145|-110.8259|nondenom||Tucson|AZ
+w229642975|Northminster Presbyterian Church|32.2640|-110.9364|presbyterian|2450 E Fort Lowell Rd|Tucson|AZ|85719|(520) 327-7121|http://www.npctucson.org/
+w229757762|Water of Life MCC|32.2663|-110.9529|other|3269 North Mountain Avenue|Tucson|AZ|85719|(520) 791-9662|http://www.wolmcc.org
+w231522334|Christ Community Church|32.2145|-110.8259|nondenom|530 S Pantano Rd|Tucson|AZ|85710|(520) 296-8501|http://www.ccctucson.org/
 w231522335|Worship Center|32.2149|-110.8250|||Tucson|AZ
-w236018494|Holy Resurrection Orthodox Church|32.2286|-110.8658|orthodox||Tucson|AZ
+w236018494|Holy Resurrection Orthodox Church|32.2286|-110.8658|orthodox|5910 East 5th Street|Tucson|AZ|85711|(520) 622-2265|http://www.holyresurrectiontucson.org/
 w236018495|Holy Resurrection Antiochian Orthodox Christian Church|32.2285|-110.8658|orthodox|5910 East 5th Street|Tucson|AZ|85711||https://www.holyresurrectiontucson.org/|Su 10:00
-w247568972|Rincon Congregational Church|32.2239|-110.8741|ucc||Tucson|AZ
-w253751160|The Oasis Church|32.2600|-110.8016|||Tucson|AZ|85749
-w281746966|Casas Adobes Congregational Church|32.3302|-110.9779|ucc||Tucson|AZ
+w247568972|Rincon Congregational Church|32.2239|-110.8741|ucc|122 N Craycroft Rd|Tucson|AZ|85711|(520) 745-6237|https://chat.whatsapp.com/GkxdOBPnjPZESZL2tQChin
+w253751160|The Oasis Church|32.2600|-110.8016||8961 E Tanque Verde Rd|Tucson|AZ|85749|(520) 546-0101|http://www.theoasischurch.net
+w281746966|Casas Adobes Congregational Church|32.3302|-110.9779|ucc|6801 N Oracle Rd|Tucson|AZ|85704|(520) 297-1181|https://www.caucc.org/bulletin
 w297048792|First Baptist Church Oracle|32.6114|-110.7692|baptist|502 East American Avenue|Oracle|AZ
 w297048796|Oracle Union Church|32.6098|-110.7665||705 East American Avenue|Oracle|AZ|85623|(520) 896-2544|http://www.oracleunionchurch.org/
-w297207877|Oracle Assembly of God|32.6114|-110.7786|pentecostal|1145 Robles Road|Oracle|AZ
-w317927485|The Loving Church|32.2784|-110.9693|||Tucson|AZ
-w318345886|Church of God of Prophecy|32.2574|-110.9277|pentecostal||Tucson|AZ
+w297207877|Oracle Assembly of God|32.6114|-110.7786|pentecostal|1145 Robles Road|Oracle|AZ|85623|(520) 955-0611
+w317927485|The Loving Church|32.2784|-110.9693||166 E Roger Rd|Tucson|AZ|85705|(520) 788-2229
+w318345886|Church of God of Prophecy|32.2574|-110.9277|pentecostal|3002 E Glenn St|Tucson|AZ|85716|(520) 881-3254|http://www.cogop.org
 w342578213|Church of Christ|32.5929|-110.6417|churchofchrist|101 South Nichols Avenue|San Manuel|AZ|85631
 w342578216|Church of God|32.6063|-110.6276|pentecostal|301 East Webb Drive|San Manuel|AZ|85631
 w342578223|Community Presbyterian Church|32.5969|-110.6324|presbyterian|801 South McNab Parkway|San Manuel|AZ|85631|(520) 385-2341
-w342578269|First Baptist Church in San Manuel|32.5938|-110.6421|baptist|103 North Nichols Avenue|San Manuel|AZ|85631
-w342580762|Saint Bartholomew's Church|32.6006|-110.6345|catholic|609 West Park Place|San Manuel|AZ|85631
-w342580763|San Manuel Assembly of God|32.5997|-110.6271|pentecostal|201 East Main Street|San Manuel|AZ|85631|(520) 385-4353
+w342578269|First Baptist Church in San Manuel|32.5938|-110.6421|baptist|103 North Nichols Avenue|San Manuel|AZ|85631|(520) 385-4655|https://youtube.com/@rootedintruthwithkevin
+w342580762|Saint Bartholomew's Church|32.6006|-110.6345|catholic|609 West Park Place|San Manuel|AZ|85631|(520) 385-4156|http://personal.riverusers.com
+w342580763|San Manuel Assembly of God|32.5997|-110.6271|pentecostal|201 East Main Street|San Manuel|AZ|85631|(520) 385-4353|http://www.ag.org
 w34763862|Saint Augustine Cathedral|32.2194|-110.9715|catholic|192 South Stone Avenue|Tucson|AZ|85701|(520) 623-6351|https://cathedral-staugustine.org/
-w352188915|Journey Evangelical Free Church|32.2923|-110.8895|||Tucson|AZ
-w372931962|Pantano Christian Church|32.1999|-110.7709|||Tucson|AZ
+w352188915|Journey Evangelical Free Church|32.2923|-110.8895||4700 N Swan Rd|Tucson|AZ|85718|(520) 299-1660|https://linktr.ee/JourneyChurchTucson
+w372931962|Pantano Christian Church|32.1999|-110.7709||1755 S Houghton Rd|Tucson|AZ|85748|(520) 298-5395|https://pantano.church/
 w400355189|Ascension Lutheran Church and School|32.3526|-110.9929|lutheran|1220 West Magee Road|Tucson|AZ|85704||https://www.ascensiontucson.org/
-w400691694|Saint Frances Cabrini Catholic Church|32.2635|-110.9255|catholic|3201 East Presidio Road|Tucson|AZ|85716||https://lavangtucson.com/|Sa 17:00 "Vietnamese"; Su 08:30 "English", 10:30 "Vietnamese"; We, Th 08:00||vi
-w405942931|The Central Place|32.2294|-110.8784|baptist|5353 East 5th Street|Tucson|AZ|85711
+w400691694|Saint Frances Cabrini Catholic Church|32.2635|-110.9255|catholic|3201 East Presidio Road|Tucson|AZ|85716|(520) 326-7670|https://lavangtucson.com/|Sa 17:00 "Vietnamese"; Su 08:30 "English", 10:30 "Vietnamese"; We, Th 08:00||vi
+w405942931|The Central Place|32.2294|-110.8784|baptist|5353 East 5th Street|Tucson|AZ|85711|(520) 795-3650
 w430915541|Vistoso Community Church|32.4650|-110.9539|nondenom|1200 East Rancho Vistoso Boulevard|Oro Valley|AZ|85755|(520) 825-0652|https://www.vistoso.org/
-w442372219|First Southern Baptist Church|32.2363|-110.9647|baptist|445 East Speedway Boulevard|Tucson|AZ|85705
+w442372219|First Southern Baptist Church|32.2363|-110.9647|baptist|445 East Speedway Boulevard|Tucson|AZ|85705|(520) 623-5858|http://www.fsbctucson.org/
 w463119416|Benedictine Sisters of Perpetual Adoration|32.2328|-110.9264|catholic|800 North Country Club Road|Tucson|AZ|85716|(520) 325-6401|http://www.tucsonmonastery.com/
 w562069980|Centro Familiar Getsemani|32.2014|-110.9283|||Tucson|AZ
-w589549978|University City Church|32.2293|-110.9682|||Tucson|AZ
+w589549978|University City Church|32.2293|-110.9682||604 N 6th Ave|Tucson|AZ|85705|(520) 499-2508
 w658401798|San Pedro Valley Baptist Church|32.9166|-110.7231|baptist|4670 North Dudleyville Road|Dudleyville|AZ|85192|(520) 357-7353|https://www.spvbaptistchurch.com/
-w672220361|Fountain of Life Lutheran Church|32.2124|-110.8434|lutheran|710 South Kolb Road|Tucson|AZ|85710
+w672220361|Fountain of Life Lutheran Church|32.2124|-110.8434|lutheran|710 South Kolb Road|Tucson|AZ|85710|(520) 747-1213|http://www.follutheran.org/
 w672226713|Filipino American Christian Fellowship of Tucson|32.2085|-110.8434||7025 East 21st Street|Tucson|AZ|85710
-w685159117|Friendship Missionary Baptist Church|32.2327|-110.9761|baptist||Tucson|AZ
-w686214296|Saint Odelia Catholic Community|32.3434|-110.9817|catholic||Oro Valley|AZ
-w686979636|Tucson Chinese Christian Church|32.2376|-110.9668|||Tucson|AZ||||||zh
-w699454661|St. Andrew's Presbyterian Church and Preschool (NE Campus)|32.3455|-110.9821|presbyterian|7650 North Paseo del Norte|Tucson|AZ|85704||https://www.sapctucson.org/|Su 07:30
+w685159117|Friendship Missionary Baptist Church|32.2327|-110.9761|baptist|850 N 11th Ave|Tucson|AZ|85705|(520) 622-2690|http://fmbctucson.org
+w686214296|Saint Odelia Catholic Community|32.3434|-110.9817|catholic|7570 N Paseo del Norte|Oro Valley|AZ|85704|(520) 297-7271|http://www.st-odilia.org
+w686979636|Tucson Chinese Christian Church|32.2376|-110.9668||307 E Helen St|Tucson|AZ|85705|(520) 792-1374|http://www.tcccaz.org|||zh
+w699454661|St. Andrew's Presbyterian Church and Preschool (NE Campus)|32.3455|-110.9821|presbyterian|7650 North Paseo del Norte|Tucson|AZ|85704|(520) 297-7201|https://www.sapctucson.org/|Su 07:30
 w739733349|Northside Church of Christ|32.3007|-110.9980|churchofchrist|1513 W Roller Coaster Road|Tucson|AZ|85704|(520) 887-2242|https://northside-churchofchrist.com/|We 19:00; Su 09:45,10:45,18:00
-w745343187|St. John the Evangelist Catholic Church|32.1784|-110.9780|catholic||Tucson|AZ
-w792387803|Abounding Grace ELCA Lutheran Church|32.1944|-110.8417|lutheran||Tucson|AZ
-w793103768|Saint Joseph Church|32.2194|-110.8746|||Tucson|AZ
+w745343187|St. John the Evangelist Catholic Church|32.1784|-110.9780|catholic|602 W Ajo Way|Tucson|AZ|85713|(520) 624-7409|https://stjohnevangelisttucson.org
+w792387803|Abounding Grace ELCA Lutheran Church|32.1944|-110.8417|lutheran|2450 S Kolb Rd|Tucson|AZ|85710|(520) 747-3745
+w793103768|Saint Joseph Church|32.2194|-110.8746|catholic|211 S Craycroft Rd|Tucson|AZ|85711|(520) 747-3100|https://www.stjosephtucsonaz.org
 w809852248|Tucson Bible Church|32.2229|-110.8168|nondenom|111 North Sarnoff Drive|Tucson|AZ|85710|(520) 721-4641|https://tucsonbiblechurch.org
 w810905016|Cornerstone Pentecostal Apostolic Church|32.2295|-110.8886|pentecostal|4860 East Baker Street|Tucson|AZ|85711
-w816708748|Blessed Sacrament Catholic Church|32.7263|-110.6472|catholic|122 West Church Drive|Mammoth|AZ|85618
+w816708748|Blessed Sacrament Catholic Church|32.7263|-110.6472|catholic|122 West Church Drive|Mammoth|AZ|85618|(520) 487-2451
 w816708749|First Southern Baptist Church|32.7326|-110.6494|baptist|113 West Jones Avenue|Mammoth|AZ|85618
-w827172525|Our Mother Of Sorrows Parish and School|32.2000|-110.8423|catholic||Tucson|AZ
-w827470981|22nd Street Baptist Church|32.2064|-110.8512|baptist|6620 East 22nd Street|Tucson|AZ|85710
+w827172525|Our Mother Of Sorrows Parish and School|32.2000|-110.8423|catholic|1800 S Kolb Rd|Tucson|AZ|85710|(520) 747-1321|https://omosparish.org
+w827470981|22nd Street Baptist Church|32.2064|-110.8512|baptist|6620 East 22nd Street|Tucson|AZ|85710|(520) 747-3500|http://22church.com/
 w827788906|Eastside Assembly of God|32.1994|-110.8587|pentecostal||Tucson|AZ
-w829056875|Tucson Baptist Church|32.2040|-110.8999|baptist|1525 South Columbus Boulevard|Tucson|AZ|85711
-w830191093|Saint Francis de Sales Parish|32.2047|-110.8074|catholic|1375 South Camino Seco|Tucson|AZ|85710
-w831383751|Central Church of the Nazarene|32.2156|-110.9015|nazarene||Tucson|AZ
+w829056875|Tucson Baptist Church|32.2040|-110.8999|baptist|1525 South Columbus Boulevard|Tucson|AZ|85711|(520) 748-1525|https://www.tucsonbaptistacademy.com/
+w830191093|Saint Francis de Sales Parish|32.2047|-110.8074|catholic|1375 South Camino Seco|Tucson|AZ|85710|(520) 885-5908|https://sfdstucson.org/mass-times
+w831383751|Central Church of the Nazarene|32.2156|-110.9015|nazarene|404 S Columbus Blvd|Tucson|AZ|85711|(520) 326-1366|http://tucsoncentral.org/
 w832046612|East Tucson Baptist Church|32.2349|-110.7976|baptist|9100 East Speedway Boulevard|Tucson|AZ|85710|(520) 917-4233|https://etbc.org/
-w832084396|St. Paul's United Methodist Church|32.2223|-110.8205|methodist||Tucson|AZ
+w832084396|St. Paul's United Methodist Church|32.2223|-110.8205|methodist|8051 E Broadway Blvd|Tucson|AZ|85710|(520) 296-6149|https://linktr.ee/stpaulsumctucson
 w832084431|Christ Community Church|32.2285|-110.8086|nondenom|551 North Camino Seco|Tucson|AZ|85710
 w832115808|River of Life Baptist Church|32.1912|-110.8462|baptist||Tucson|AZ
-w832115809|Christ Presbyterian Church of Tucson|32.2221|-110.8527|presbyterian||Tucson|AZ
-w833100626|Faith Lutheran Church and School|32.2294|-110.9086|lutheran||Tucson|AZ
-w833395467|Calvary Chapel|32.2361|-110.8053|nondenom|8711 East Speedway Boulevard|Tucson|AZ|85710||https://calvarytucson.com/|Su 10:00; We,Sa 18:00
-w833712321|St. Pius X Catholic Church|32.2443|-110.8299|catholic||Tucson|AZ
+w832115809|Christ Presbyterian Church of Tucson|32.2221|-110.8527|presbyterian|6565 E Broadway Blvd|Tucson|AZ|85710|(520) 886-5535|http://www.cpctucsonaz.org/
+w833100626|Faith Lutheran Church and School|32.2294|-110.9086|lutheran|3925 East 5th Street|Tucson|AZ|85711|(520) 326-2262
+w833395467|Calvary Chapel|32.2361|-110.8053|nondenom|8711 East Speedway Boulevard|Tucson|AZ|85710|(520) 573-9933|https://calvarytucson.com/|Su 10:00; We,Sa 18:00
+w833712321|St. Pius X Catholic Church|32.2443|-110.8299|catholic|1800 N Camino Pío Décimo|Tucson|AZ|85715|(520) 885-3573|http://www.stpiusxtucson.org/
 w833726822|El Camino Church|32.2376|-110.8270|baptist|7777 East Speedway Boulevard|Tucson|AZ|85710|(520) 886-7770|https://elcaminochurch.org/|Su 09:00,10:45
-w834083401|Grace To the Nations|32.2424|-110.8613|||Tucson|AZ
+w834083401|Grace To the Nations|32.2424|-110.8613||6180 E Pima St|Tucson|AZ|85712|(520) 360-8126|http://gttn.org/
 w834083410|Primitive Baptist Church|32.2423|-110.8661|baptist||Tucson|AZ
 w834083419|Castle Rock Baptist Church|32.2431|-110.8693|baptist||Tucson|AZ
-w834810885|Pima Street Baptist Church|32.2429|-110.8849|baptist||Tucson|AZ
-w836647401|Mt. Olive Lutheran Church|32.1982|-110.7713|lutheran||Tucson|AZ
+w834810885|Pima Street Baptist Church|32.2429|-110.8849|baptist|5056 E Pima St|Tucson|AZ|85712|(520) 795-2085|http://www.pimastreetbaptist.com/
+w836647401|Mt. Olive Lutheran Church|32.1982|-110.7713|lutheran|2005 S Houghton Rd|Tucson|AZ|85748|(520) 298-0996|https://www.mountolivetucson.com
 w838040893|Saguaro Christian Church|32.2202|-110.8143||8302 East Broadway Boulevard|Tucson|AZ|85710|(520) 296-5901|https://saguarocc.org
-w838068836|Palo Verde Church of Christ|32.2137|-110.8404|churchofchrist|651 South Kolb Road|Tucson|AZ|85710
-w838356193|Tucson Fellowship Bible Church|32.2204|-110.8491|nondenom|6701 East 12th Street|Tucson|AZ|85710
-w838893753|Glad Tidings Assembly of God|32.2287|-110.8408|pentecostal||Tucson|AZ
-w839759193|St. Mark's Presbyterian Church|32.2334|-110.9122|presbyterian||Tucson|AZ
-w840352352|St. Melany Byzantine Catholic Church|32.2383|-110.8663|catholic||Tucson|AZ
-w840352361|Valley Christian Church|32.2393|-110.8650|||Tucson|AZ
-w840352372|Tucson Christian Mandarin Church|32.2410|-110.8672|||Tucson|AZ
+w838068836|Palo Verde Church of Christ|32.2137|-110.8404|churchofchrist|651 South Kolb Road|Tucson|AZ|85710|(520) 886-1295|http://www.paloverdechurch.org/
+w838356193|Tucson Fellowship Bible Church|32.2204|-110.8491|nondenom|6701 East 12th Street|Tucson|AZ|85710|(520) 749-2373|http://www.fbctucson.org
+w838893753|Glad Tidings Assembly of God|32.2287|-110.8408|pentecostal|600 N Kolb Rd|Tucson|AZ|85710|(520) 885-2687|http://www.gladtidingstucson.org/
+w839759193|St. Mark's Presbyterian Church|32.2334|-110.9122|presbyterian|3809 E 3rd St|Tucson|AZ|85716|(520) 325-1001|http://www.stmarksaz.org/
+w840352352|St. Melany Byzantine Catholic Church|32.2383|-110.8663|catholic|1212 N Sahuara Ave|Tucson|AZ|85712|(520) 886-4225|https://stmelanybcc.org/
+w840352361|Valley Christian Church|32.2393|-110.8650||5968 E Fairmount St|Tucson|AZ|85712|(520) 298-6717|http://www.vcctucson.com/
+w840352372|Tucson Christian Mandarin Church|32.2410|-110.8672||1501 N Sahuara Ave|Tucson|AZ|85712|(520) 885-7159|http://www.TucsonChineseChurch.org/
 w842462184|Immaculate Heart Novitiate|32.2768|-110.8353|catholic||Tucson|AZ
 w849340547|Catalina American Baptist Church|32.2454|-110.9266|baptist||Tucson|AZ
-w853411764|The Bridge|32.2590|-110.8140|||Tucson|AZ
+w853411764|The Bridge|32.2590|-110.8140||8355 E Tanque Verde Rd|Tucson|AZ|85749|(520) 579-5717|http://thebridgetucson.com/
 w862831066|Tucson Apple Tree Church|32.2304|-110.8857||5002 East 4th Street|Tucson|AZ|85711
-w863181928|American Evangelical Lutheran Church|32.2229|-110.9357|lutheran|185 North Tucson Boulevard|Tucson|AZ|85719||https://www.godsplaceforgrace.org/
-w863232203|Catalina United Methodist Church|32.2356|-110.9318|methodist|2700 East Speedway Boulevard|Tucson|AZ|85716
+w863181928|American Evangelical Lutheran Church|32.2229|-110.9357|lutheran|185 North Tucson Boulevard|Tucson|AZ|85719|(520) 623-3661|https://www.godsplaceforgrace.org/
+w863232203|Catalina United Methodist Church|32.2356|-110.9318|methodist|2700 East Speedway Boulevard|Tucson|AZ|85716|(520) 327-4296|http://www.catalinamethodist.org
 w866398527|Pascua Yaqui Village|32.1843|-110.9834|catholic||Tucson|AZ|85713||https://www.pascuayaqui-nsn.gov/
 w866400339|Iglesia de Cristo|32.1887|-110.9778|||South Tucson|AZ||||||es
-w867601797|St Albans Episcopal Church|32.2756|-110.8381|episcopal||Tucson|AZ
-w871629061|Saints-Peter-and-Paul Church|32.2414|-110.9433|catholic|North Campbell Avenue|Tucson|AZ
-w872061933|Santa Cruz Catholic Church|32.2066|-110.9690|catholic||Tucson|AZ
+w867601797|St Albans Episcopal Church|32.2756|-110.8381|episcopal|3738 N Old Sabino Canyon Rd|Tucson|AZ|85750|(520) 296-0791|http://www.stalbansaz.org/
+w871629061|Saints-Peter-and-Paul Church|32.2414|-110.9433|catholic|North Campbell Avenue|Tucson|AZ|85719|(520) 327-6015|https://sspp-parish.org
+w872061933|Santa Cruz Catholic Church|32.2066|-110.9690|catholic|1220 S 6th Ave|Tucson|AZ|85713|(520) 623-3833|https://santacruzchurchtucson.com/
 w873353340|Southside Presbyterian Church|32.2053|-110.9740|presbyterian|317 West 23rd Street|Tucson|AZ|85713|(520) 623-6857|https://www.southsidepresbyterian.org/
-w873453064|Mt. Calvary Baptist Church|32.2432|-110.9683|baptist||Tucson|AZ
-w875373742|Korean Presbyterian Church|32.2138|-110.9304|presbyterian|2801 East 17th Street|Tucson|AZ|85716|||||ko
-w878782652|Our Savior Church|32.2382|-110.9429|lutheran||Tucson|AZ
-w889973121|St. Philip's in the Hills Episcopal Church|32.2881|-110.9434|episcopal||Tucson|AZ
-w890881027|Siloam Christian Church|32.2403|-110.9617|||Tucson|AZ
-w897721882|Silverbell Baptist Church|32.2679|-110.9433|baptist||Tucson|AZ
-w898218333|Tucson Chinese Baptist Church|32.2654|-110.9361|baptist||Tucson|AZ||||||zh
-w909353116|St. James United Methodist Church|32.2663|-110.9450|methodist|3255 North Campbell Avenue|Tucson|AZ|85719
+w873453064|Mt. Calvary Baptist Church|32.2432|-110.9683|baptist|210 E Lester St|Tucson|AZ|85705|(520) 624-3813|http://www.mtcalvarytucson.org
+w875373742|Korean Presbyterian Church|32.2138|-110.9304|presbyterian|2801 East 17th Street|Tucson|AZ|85716|(520) 323-8665|http://www.church.kcmusa.org/network/main.php|||ko
+w878782652|Our Savior Church|32.2382|-110.9429|lutheran|1200 N Campbell Ave|Tucson|AZ|85719|(520) 327-6521|http://lutherantucson.org/
+w889973121|St. Philip's in the Hills Episcopal Church|32.2881|-110.9434|episcopal|4440 N Campbell Ave|Tucson|AZ|85718|(520) 299-6421|http://www.stphilipstucson.org
+w890881027|Siloam Christian Church|32.2403|-110.9617||628 E Adams St|Tucson|AZ|85705|(520) 670-1707|http://www.siloamcc.org/
+w897721882|Silverbell Baptist Church|32.2679|-110.9433|baptist|3344 N Campbell Ave|Tucson|AZ|85719|(520) 321-1419|https://www.sbc.net/
+w898218333|Tucson Chinese Baptist Church|32.2654|-110.9361|baptist|2411 E Fort Lowell Rd|Tucson|AZ|85719|(520) 564-3839|http://www.tcbcf.org/|||zh
+w909353116|St. James United Methodist Church|32.2663|-110.9450|methodist|3255 North Campbell Avenue|Tucson|AZ|85719|(520) 327-5989|http://www.umc.org
 w909403765|Mountain View Community Worship Center|32.2716|-110.9508||1370 East Prince Road|Tucson|AZ
 w909779535|St. Demetrios Orthodox Church|32.2654|-110.9541|orthodox||Tucson|AZ
 w910653011|Monte Vista Christian Union Church|32.2791|-110.9545|||Tucson|AZ
 w978257497|Amphitheater Bible Church|32.2730|-110.9757|nondenom|226 West Prince Road|Tucson|AZ|85705|(520) 887-3992||Su 11:00
-w985197200|Grace Evangelical Lutheran Church|32.2328|-110.9608|lutheran||Tucson|AZ||(520) 623-6633|https://www.gracelutheransaz.org/|Su 07:45
-w985357413|Sharon Seventh Day Adventist Church|32.2340|-110.9752|adventist||Tucson|AZ
-a1|Christian Faith Fellowship (CFF)|32.2454|-110.9262||1900 North Country Club Road|Tucson|AZ|85716||https://www.cfftucson.com/|Su 09:00, 10:45
+w985197200|Grace Evangelical Lutheran Church|32.2328|-110.9608|lutheran|830 N 1st Ave|Tucson|AZ|85719|(520) 623-6633|https://www.gracelutheransaz.org/|Su 07:45
+w985357413|Sharon Seventh Day Adventist Church|32.2340|-110.9752|adventist|955 N 10th Ave|Tucson|AZ|85705|(520) 261-1881|http://tucsonsharonaz.adventistchurch.org/

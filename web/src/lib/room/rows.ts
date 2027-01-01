@@ -35,7 +35,7 @@ export const ROWS: Record<string, Row> = {
   wear: { title: msg('Wear it'), pages: ['wear/shirt', 'wear/stickers', 'wear/coin', 'wear/crew', 'wear/story', 'wear/ink'] },
   parish: { title: msg('The church kit'), pages: ['parish/weekstudy', 'parish/monday', 'parish/screens', 'parish/visitor', 'parish/serving', 'parish/prayerdesk', 'parish/homebound', 'parish/services', 'parish/mentor', 'parish/beforementor', 'parish/fiveparts', 'parish/baptism', 'parish/breakfast', 'parish/womenstable', 'parish/carry', 'parish/secretgood', 'parish/rally', 'parish/bikeday', 'parish/chords', 'parish/altarcard', 'parish/campnight', 'parish/bigscreen', 'parish/wristcards', 'parish/quizmaker', 'parish/ownrally', 'parish/chaplains', 'parish/goal', 'parish/roar'] },
   tongues: { title: msg('Two languages'), pages: ['tongues/leer', 'tongues/english', 'tongues/bridge', 'tongues/readjohn'] },
-  riders: { title: msg('Road groups'), pages: ['riders/rideday', 'riders/gothome', 'riders/needhand', 'riders/near', 'riders/chain', 'riders/adopt', 'riders/sister', 'riders/remembered', 'riders/marks', 'riders/pack', 'riders/wayweather', 'riders/ridelog', 'riders/riderdown', 'riders/enginepsalm', 'riders/leftcard', 'riders/stones', 'riders/roadbible'] },
+  riders: { title: msg('Road groups'), pages: ['riders/rideday', 'riders/gothome', 'riders/needhand', 'riders/near', 'riders/chain', 'riders/adopt', 'riders/sister', 'riders/remembered', 'riders/marks', 'riders/pack', 'riders/wayweather', 'riders/ridelog', 'riders/riderdown', 'riders/enginepsalm', 'riders/leftcard', 'riders/stones', 'riders/roadbible', 'riders/findchurch'] },
   giveback: { title: msg('Give back'), pages: ['giveback/openbooks', 'giveback/sendbible', 'giveback/lendvoice', 'giveback/inside', 'giveback/seen', 'giveback/nexttongue'] },
   onair: { title: msg('On the radio'), pages: ['onair/missed', 'onair/whatwas', 'onair/dedicate', 'onair/prayerline', 'onair/roadstories', 'onair/sendsong', 'onair/golive'] },
   siege: { title: msg('Ask Siege'), pages: ['siege', 'page/witness', 'page/detective', 'listen/minute', 'daily/teach'] },
@@ -372,6 +372,7 @@ export const PICTURE: Record<string, string> = {
   'daily/onwatch': 'd20',
   'onair/sendsong': 'd22',
   'onair/golive': 'd53',
+  'riders/findchurch': 'd69',
 };
 
 /** Books as posters, by their English names. The books not here are under "All books". */

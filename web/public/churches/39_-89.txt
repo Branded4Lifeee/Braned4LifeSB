@@ -1,4 +1,4 @@
-n12180490954|United Methodist Church|39.7123|-88.8040|methodist|200 East Freeland Street|Dalton City|IL|61925
+n12180490954|United Methodist Church|39.7123|-88.8040|methodist|200 East Freeland Street|Dalton City|IL|61925|(217) 874-2732|http://www.umc.org
 n354050223|Asbury Church|39.8659|-88.6503|||Cerro Gordo|IL
 n354050248|Ash Grove Church|39.4146|-88.5562|||Windsor|IL
 n354096734|Brush Creek Church|39.2511|-88.3889|||Neoga|IL
@@ -6,15 +6,15 @@ n354098641|Cartwright United Methodist Church|39.7925|-88.3664|methodist||Tuscol
 n354100453|Coffeeville Church|39.4149|-88.2064|||Charleston|IL
 n354102648|Ebenezer Church|39.1648|-88.6106|||Shumway|IL
 n354104917|Garven Church|39.9014|-88.8748|||Decatur|IL
-n354105940|Falmouth Chapel|39.0439|-88.1520|||Newton|IL
+n354105940|Falmouth Chapel|39.0439|-88.1520||13341 N 1200th St|Newton|IL|62448
 n354105954|Gaskill Chapel|39.3459|-88.5339|||Strasburg|IL
-n354107751|Greenland Church|39.1797|-88.8421|||Beecher City|IL
-n354111698|Jonathan Creek Christian Church|39.6111|-88.5289|||Sullivan|IL
-n354111940|Kaskaskia Church|39.1300|-88.9090|||Herrick|IL
+n354107751|Greenland Church|39.1797|-88.8421|baptist|2222 E County Rd 3050 N|Beecher City|IL|62414|(618) 487-5702|http://greenlandbaptist.com/
+n354111698|Jonathan Creek Christian Church|39.6111|-88.5289||1425 Jonathan Creek Rd|Sullivan|IL|61951|(217) 728-4369|http://jcreek.org/
+n354111940|Kaskaskia Church|39.1300|-88.9090||1845 E 2700 Ave|Herrick|IL|62414|(618) 487-9790
 n354112911|Island Grove Church|39.1023|-88.3358|||Dieterich|IL
 n354113610|Lincoln Church|39.3877|-88.2364|||Lerna|IL
-n354115325|Immanuel Church|39.9370|-88.0090|||Broadlands|IL
-n354116680|Lake Fork United Church of Christ|39.8431|-88.4651|ucc||Atwood|IL
+n354115325|Immanuel Church|39.9370|-88.0090|lutheran|390 County Road 2400 E|Broadlands|IL|61816|(217) 834-3289|http://immanuelbroadlands.com/
+n354116680|Lake Fork United Church of Christ|39.8431|-88.4651|ucc|345 N 1475 East Rd|Atwood|IL|61913|(217) 578-2706|http://church-of-christ.org
 n354116906|Kerns Chapel|39.1056|-88.2278|||Hidalgo|IL
 n354118694|Little Prairie Church|39.0439|-88.6437|||Watson|IL
 n354118760|Little Flock Church|39.5581|-88.9229|||Moweaqua|IL
@@ -22,295 +22,566 @@ n354119056|Miller Chapel|39.0655|-88.6446|||Effingham|IL
 n354119748|Loy Church|39.0598|-88.5337|||Effingham|IL
 n354120453|Macedonia Baptist Church|39.3323|-88.0281|baptist||Casey|IL
 n354121047|New Liberty Church|39.5211|-88.6517|||Sullivan|IL
-n354121101|West New Hope Church|39.3275|-88.9929|||Pana|IL
+n354121101|West New Hope Church|39.3275|-88.9929|baptist|771 Co Hwy 12|Pana|IL|62571
 n354121305|Mount Zion Church|39.4475|-88.1675|||Charleston|IL
 n354121309|Mount Zion Church|39.3473|-88.1023|||Casey|IL
 n354121487|Mullen Church|39.1937|-88.3445|||Woodbury|IL
-n354121915|Mount Pleasant Church|39.5223|-88.9423|||Assumption|IL
-n354124052|Oak Grove Baptist Church|39.6084|-88.0445|baptist||Oakland|IL
+n354121915|Mount Pleasant Church|39.5223|-88.9423|pentecostal|1070 E 2100 North Rd|Assumption|IL|62510|(217) 226-3394|http://www.mtpcog.net/
+n354124052|Oak Grove Baptist Church|39.6084|-88.0445|baptist|15989 N Co Rd 2300 E|Oakland|IL|61943|(217) 346-2024|https://www.consumerreports.org
 n354124127|Oak Grove Church|39.1878|-88.9303|||Herrick|IL
-n354124708|Oakley Brick Church|39.8948|-88.7815|||Oakley|IL
+n354124708|Oakley Brick Church|39.8948|-88.7815|mennonite|10344 Cerro Gordo Blacktop|Oakley|IL|62501|(217) 763-6500
 n354126045|Mount Carmel Church|39.3481|-88.7773|||Shelbyville|IL
 n354126120|Mount Carmel Church|39.0703|-88.9995|||Brownstown|IL
-n354127103|Mount Tabor Church|39.4228|-88.2059|||Charleston|IL
+n354127103|Mount Tabor Church|39.4228|-88.2059|||Charleston|IL|61920|(217) 345-9363|http://www.genealogytrails.com/ill/coles/mttaborintro.html
 n354130414|Pleasant Hill Church|39.9520|-88.0661|||Longview|IL
-n354135384|Saint Johns Church|39.4284|-88.8762|||Shelbyville|IL
+n354135384|Saint Johns Church|39.4284|-88.8762|lutheran|1427 E 1450 North Rd|Shelbyville|IL|62565|(217) 774-2481
 n354135779|Saint Isadore Church|39.6973|-88.7440|||Dalton City|IL
 n354135910|Saint John Church|39.9231|-88.0064|||Broadlands|IL
 n354136232|Saint Johns Church|39.0620|-88.5612|||Watson|IL
 n354138803|Shiloh Church|39.3134|-88.3331|||Toledo|IL
 n354142545|Union Prairie Church|39.6664|-88.4767|||Arthur|IL
-n354142680|Union Church|39.9203|-88.8484|||Oreana|IL
+n354142680|Union Church|39.9203|-88.8484|||Oreana|IL|62554||http://en.wikipedia.org/wiki/Union_Church_(Oreana,_Illinois)
 n354142913|Sanner Chapel United Methodist Church|39.6525|-88.8862|methodist||Decatur|IL
 n354143316|Salem Church|39.2376|-88.2252|||Jewett|IL
 n354143365|Salem Church|39.0128|-88.6764|||Mason|IL
 n354143746|Salt Creek Church|39.0137|-88.5245|||Watson|IL
-n354145018|Saint Pauls Church|39.1198|-88.7092|||Altamont|IL
+n354145018|Saint Pauls Church|39.1198|-88.7092|lutheran|14026 N 500th St|Altamont|IL|62411|(618) 483-6993|http://www.stpaulbluepoint.org/
 n354145028|Saint Pauls Church|39.1073|-88.3784|lutheran||Dieterich|IL
 n354150095|Van Treese Church|39.1637|-88.6509|||Shumway|IL
 n354152549|Wesley Chapel|39.3617|-88.7323|||Shelbyville|IL
 n354154670|Washington Church|39.2811|-88.6755|||Stewardson|IL
 n354159376|Zion Church|39.3248|-88.9595|||Tower Hill|IL
-n354159381|Zion Church|39.7553|-88.4228|||Arthur|IL
-n354185420|Locust Grove Church|39.5617|-88.9020|||Todds Point|IL
+n354159381|Zion Church|39.7553|-88.4228|ucc|701 N Co Rd 250 E|Arthur|IL|61911|(217) 578-2203|http://zionucc.info
+n354185420|Locust Grove Church|39.5617|-88.9020||2376 E 1300 North Rd|Todds Point|IL|62510|(217) 768-3384|http://www.locustgrovechurch.org/
 n354185620|Robinson Creek Church|39.3931|-88.8990|||Tower Hill|IL
-n354186058|Saint Pauls Church|39.0506|-88.7614|||Altamont|IL
+n354186058|Saint Pauls Church|39.0506|-88.7614|lutheran|2293 US-40|Altamont|IL|62411|(618) 483-5249|http://www.stpaulelcaaltamontil.com/
 n354192401|Immaculate Conception Church|39.9236|-88.1234|catholic||Longview|IL
 n354195800|Pleasant View Church|39.6734|-88.4134|||Arthur|IL
 n354196249|Bache Memorial Church|39.7928|-88.3656|||Tuscola|IL
 n354196330|Hillcrest Southern Baptist Church|39.7859|-88.2773|baptist||Tuscola|IL
-n354197095|Oak Grove Church|39.6178|-88.6953|||Bethany|IL
-n354197205|Smyser Church|39.5025|-88.5231|||Gays|IL
-n354197527|Enon Baptist Church|39.5039|-88.0400|baptist||Ashmore|IL
+n354197095|Oak Grove Church|39.6178|-88.6953|baptist|1466 County Rd 625 E|Bethany|IL|61914|(217) 665-3977
+n354197205|Smyser Church|39.5025|-88.5231||1521 Whitley Point Rd|Gays|IL|61928|(217) 752-6896|https://irp.cdn-website.com/17fc9844/files/uploaded/Statement+of+Faith-d5706889.pdf
+n354197527|Enon Baptist Church|39.5039|-88.0400|baptist|23262 E County Road 880N|Ashmore|IL|61912|(217) 349-8873|http://enonbaptistchurch.org
 n354207907|Saint Bonaventure Church|39.0712|-88.8528|||Saint Elmo|IL
-n354208572|Saint Johns Lutheran Church|39.1220|-88.5531|lutheran||Effingham|IL
-n354208610|Saint Anthonys Roman Catholic Church|39.1253|-88.5412|catholic||Effingham|IL
+n354208572|Saint Johns Lutheran Church|39.1220|-88.5531|lutheran|901 W Jefferson Ave|Effingham|IL|62401|(217) 342-4334|http://www.stjohnslcms.net/
+n354208610|Saint Anthonys Roman Catholic Church|39.1253|-88.5412|catholic|101 E Virginia Ave|Effingham|IL|62401|(217) 347-7129|http://www.stanthony.com/
 n354211971|Arcola Presbyterian Church|39.6856|-88.3045|presbyterian||Arcola|IL
-n354212138|United Church of Atwood|39.8011|-88.4620|||Atwood|IL
-n354212143|Arcola United Methodist Church|39.6834|-88.3064|methodist||Arcola|IL
+n354212138|United Church of Atwood|39.8011|-88.4620||221 Elm Ave|Atwood|IL|61913|(217) 578-2873|http://unitedchurchofatwood.org
+n354212143|Arcola United Methodist Church|39.6834|-88.3064|methodist|121 S Locust St|Arcola|IL|61910|(217) 268-4287|http://www.umc.org
 n354212166|First United Presbyterian Church|39.7978|-88.2878|presbyterian||Tuscola|IL
-n354212171|Forty Martyrs Catholic Church|39.7950|-88.2859|catholic||Tuscola|IL
+n354212171|Forty Martyrs Catholic Church|39.7950|-88.2859|catholic|201 E Van Allen St|Tuscola|IL|61953|(217) 253-4412|http://www.40martyrs.com
 n354212185|Saint Johns Catholic Church|39.6828|-88.3059|catholic||Arcola|IL
-n354212196|First Baptist Church of Arcola|39.6839|-88.3056|baptist||Arcola|IL
-n354212200|First Christian Church|39.6845|-88.3045|disciples||Arcola|IL
+n354212196|First Baptist Church of Arcola|39.6839|-88.3056|baptist|220 E Main St|Arcola|IL|61910|(217) 268-4890|http://www.abc-usa.org
+n354212200|First Christian Church|39.6845|-88.3045|disciples|311 E Main St|Arcola|IL|61910|(217) 268-3738|http://www.1cchurch.org
 n354212209|First Church of God|39.8009|-88.2859|pentecostal||Tuscola|IL
-n354212238|Arthur Mennonite Church|39.7148|-88.4653|mennonite||Arthur|IL
-n354212249|Arthur United Methodist Church|39.7161|-88.4712|methodist||Arthur|IL
-n354212254|Church of the Nazarene|39.7905|-88.2825|nazarene||Tuscola|IL
+n354212238|Arthur Mennonite Church|39.7148|-88.4653|mennonite|710 E Park St|Arthur|IL|61911|(217) 543-2781|http://www.arthurmennonite.org/
+n354212249|Arthur United Methodist Church|39.7161|-88.4712|methodist|128 E Illinois St|Arthur|IL|61911|(217) 543-3159|http://umc.org/
+n354212254|Church of the Nazarene|39.7905|-88.2825|nazarene|1001 Egyptian Trail|Tuscola|IL|61953|(217) 253-3541|http://www.nazarene.org
 n354212258|First Apostolic Church|39.7159|-88.4642|pentecostal||Arthur|IL
-n354212263|First Baptist Church|39.7148|-88.4717|baptist||Arthur|IL
-n354212268|First Baptist Church|39.7973|-88.2842|baptist||Tuscola|IL
+n354212263|First Baptist Church|39.7148|-88.4717|baptist|120 E Park St|Arthur|IL|61911|(217) 543-2592|http://fbctyler.org/
+n354212268|First Baptist Church|39.7973|-88.2842|baptist|300 E Daggy St|Tuscola|IL|61953|(217) 253-4231|http://toulonbaptist.com
 n354212980|Free Methodist Church|39.1212|-88.5495|methodist||Effingham|IL
-n354212987|United Pentecostal Church|39.1229|-88.5422|pentecostal|211 North 4th Street|Effingham|IL|62401
+n354212987|United Pentecostal Church|39.1229|-88.5422|pentecostal|211 North 4th Street|Effingham|IL|62401|(217) 347-7974|http://www.upci.org
 n354213005|Church of the Nazarene|39.1228|-88.5481|nazarene||Effingham|IL
-n354219058|Mount Zion Baptist Church|39.3086|-88.3487|baptist||Neoga|IL
-n354219077|Bradbury Free Methodist Church|39.3236|-88.2437|methodist||Toledo|IL
-n354219701|Jack Oak Church of God|39.3328|-88.1302|pentecostal||Casey|IL
-n354219707|Jewett Community Church|39.2100|-88.2439|nondenom||Jewett|IL
+n354219058|Mount Zion Baptist Church|39.3086|-88.3487|baptist||Neoga|IL|62447|(217) 460-0459
+n354219077|Bradbury Free Methodist Church|39.3236|-88.2437|methodist|1222 County Rd 1050 N|Toledo|IL|62468|(217) 849-2536|http://www.freemethodistchurch.org
+n354219701|Jack Oak Church of God|39.3328|-88.1302|pentecostal|1853 E 1100 North Rd|Casey|IL|62428
+n354219707|Jewett Community Church|39.2100|-88.2439|nondenom|806 Adams St|Jewett|IL|62436|(217) 849-1115
 n354219714|Liberty Hill United Methodist Church|39.2009|-88.1523|methodist||Hidalgo|IL
-n354219857|First Assembly of God Church|39.0239|-88.8509|pentecostal|100 South Olive Street|Saint Elmo|IL|62458||https://ag.org/top/church_directory/index.cfm?Display=Yes&churchdetail=ee0c5347-09a0-4a03-9493-a97ac4f80b84
+n354219857|First Assembly of God Church|39.0239|-88.8509|pentecostal|100 South Olive Street|Saint Elmo|IL|62458|(618) 829-3324|https://ag.org/top/church_directory/index.cfm?Display=Yes&churchdetail=ee0c5347-09a0-4a03-9493-a97ac4f80b84
 n354219897|First Christian Church|39.0264|-88.8537|disciples||Saint Elmo|IL
-n354219901|First Baptist Church|39.0317|-88.8503|baptist|801 North Walnut Street|Saint Elmo|IL|62458||https://www.sbc.net/churchsearch/church.asp?ID=3392-62458
-n354219904|First United Methodist Church|39.0262|-88.8503|methodist|215 North Walnut Street|Saint Elmo|IL|62458
-n354219908|First Church of God|39.0278|-88.8498|pentecostal|412 North Walnut Street|Saint Elmo|IL|62458||http://www.chog.org/AboutUs/FindaChurch/tabid/316/storeid/2447/Default.aspx
-n354223399|West Side Church of Christ|39.2956|-88.0100|churchofchrist||Casey|IL
-n354224836|Immaculate Conception Catholic Church|39.4075|-88.7903|catholic||Shelbyville|IL
-n354224879|Moulton Methodist Church|39.4034|-88.8053|methodist||Shelbyville|IL
-n354225177|First United Methodist Church|39.4070|-88.7953|methodist||Shelbyville|IL
-n354225184|First Baptist Church|39.4123|-88.8051|baptist||Shelbyville|IL
-n354225188|First Presbyterian Church|39.4081|-88.7959|presbyterian||Shelbyville|IL
-n354225203|Fellowship Baptist Church|39.4120|-88.7984|baptist||Shelbyville|IL
-n354225213|Church of Christ|39.4045|-88.8023|churchofchrist||Shelbyville|IL
-n354225472|Shelby Christian Church|39.4080|-88.8124|||Shelbyville|IL
-n354228592|Church of Christ|39.5956|-88.6145|churchofchrist||Sullivan|IL
+n354219901|First Baptist Church|39.0317|-88.8503|baptist|801 North Walnut Street|Saint Elmo|IL|62458|(618) 829-5974|https://www.sbc.net/churchsearch/church.asp?ID=3392-62458
+n354219904|First United Methodist Church|39.0262|-88.8503|methodist|215 North Walnut Street|Saint Elmo|IL|62458|(618) 829-3364|http://fumc.com
+n354219908|First Church of God|39.0278|-88.8498|pentecostal|412 North Walnut Street|Saint Elmo|IL|62458|(618) 829-5640|http://www.chog.org/AboutUs/FindaChurch/tabid/316/storeid/2447/Default.aspx
+n354223399|West Side Church of Christ|39.2956|-88.0100|churchofchrist|102 N Coles St|Casey|IL|62420|(217) 932-5003|http://www.CaseyChristians.org/
+n354224836|Immaculate Conception Catholic Church|39.4075|-88.7903|catholic||Shelbyville|IL||(217) 774-3434|http://www.iccshelbyville.org/
+n354224879|Moulton Methodist Church|39.4034|-88.8053|methodist|1014 W South 4th St|Shelbyville|IL|62565|(217) 774-1335
+n354225177|First United Methodist Church|39.4070|-88.7953|methodist|205 W Main St|Shelbyville|IL|62565|(217) 774-4131|http://www.umc.org
+n354225184|First Baptist Church|39.4123|-88.8051|baptist|1000 W North 6th St|Shelbyville|IL|62565|(217) 774-4582|http://www.fbcshelbyil.org/
+n354225188|First Presbyterian Church|39.4081|-88.7959|presbyterian|201 Chestnut|Shelbyville|IL|62565|(217) 774-3624|http://www.pcusa.org
+n354225203|Fellowship Baptist Church|39.4120|-88.7984|baptist|411 W North 5th St|Shelbyville|IL|62565|(217) 774-3636|https://www.sbc.net/
+n354225213|Church of Christ|39.4045|-88.8023|churchofchrist|800 W South 2nd St|Shelbyville|IL|62565|(217) 774-5063|http://shelbyvillechurch.com/
+n354225472|Shelby Christian Church|39.4080|-88.8124||200 N Hickory St|Shelbyville|IL|62565|(217) 774-2716|http://www.shelbycc.org/
+n354228592|Church of Christ|39.5956|-88.6145|churchofchrist|407 S Grant St|Sullivan|IL|61951|(217) 234-3702
 n354228607|Arthur Church of Christ|39.7200|-88.4762|churchofchrist||Arthur|IL
 n354228638|First Church of God|39.6001|-88.5944|pentecostal||Sullivan|IL
-n354228645|First Baptist Church|39.5992|-88.6051|baptist||Sullivan|IL
+n354228645|First Baptist Church|39.5992|-88.6051|baptist|215 E Harrison St|Sullivan|IL|61951|(217) 728-8252|http://fbc61951.org
 n354228649|First Presbyterian Church|39.6010|-88.6078|presbyterian||Sullivan|IL
-n354228653|Highway Church of Christ|39.6011|-88.6142|churchofchrist||Sullivan|IL
-n354228660|First United Methodist Church|39.5989|-88.6101|methodist||Sullivan|IL
-n354228678|Vine Street Christian Church|39.7148|-88.4726|||Arthur|IL
-n354228684|Saint Columcille Catholic Church|39.6011|-88.6134|catholic||Sullivan|IL
+n354228653|Highway Church of Christ|39.6011|-88.6142|churchofchrist|704 W Jackson St|Sullivan|IL|61951|(217) 728-4146|http://www.hwycoc.com/
+n354228660|First United Methodist Church|39.5989|-88.6101|methodist|216 W Jefferson St|Sullivan|IL|61951|(217) 728-4436|https://umcsullivanil.org/
+n354228678|Vine Street Christian Church|39.7148|-88.4726||249 S Vine St|Arthur|IL|61911|(217) 543-2292|http://www.vinestreetchristianchurch.com/
+n354228684|Saint Columcille Catholic Church|39.6011|-88.6134|catholic|516 W Jackson St|Sullivan|IL|61951|(217) 235-0539|http://stcolumcillesullivan.org/
 n354228711|Sword of the Lord Assembly of God Church|39.5992|-88.6181|pentecostal||Sullivan|IL
-n354228852|First Presbyterian Church|39.9234|-88.5731|presbyterian||Bement|IL
-n354228922|United Methodist Church of Cerro Gordo|39.8936|-88.7328|methodist||Cerro Gordo|IL
-n354229008|First Christian Church|39.6023|-88.5851|disciples||Sullivan|IL
-n354229027|Bement United Methodist Church|39.9241|-88.5714|methodist||Bement|IL
-n354229052|Bement Baptist Church|39.9147|-88.5698|baptist||Bement|IL
-n354229126|First Christian Church|39.9217|-88.5706|disciples||Bement|IL
-n354229138|First Baptist Church|39.8023|-88.4639|baptist||Atwood|IL
-n354237734|Altamont Christian Church|39.0409|-88.7472|||Altamont|IL
-n354239839|Saint Clares Roman Catholic Church|39.0626|-88.7559|catholic||Altamont|IL
-n354239844|Immanuel Lutheran Church|39.0600|-88.7453|lutheran||Altamont|IL
-n354240638|First United Methodist Church|39.0633|-88.7500|methodist||Altamont|IL
+n354228852|First Presbyterian Church|39.9234|-88.5731|presbyterian|249 N Macon St|Bement|IL|61813|(217) 678-4491|http://www.first-pres.org
+n354228922|United Methodist Church of Cerro Gordo|39.8936|-88.7328|methodist|104 E Carter St|Cerro Gordo|IL|61818|(217) 763-8411|http://www.cerrogordocob.com/
+n354229008|First Christian Church|39.6023|-88.5851|disciples|1357 CR|Sullivan|IL|61951|(217) 728-7351|http://sullivan.church/
+n354229027|Bement United Methodist Church|39.9241|-88.5714|methodist|249 N Piatt St|Bement|IL|61813|(217) 678-2461|http://www.bementumc.org/
+n354229052|Bement Baptist Church|39.9147|-88.5698|baptist|748 S Macon St|Bement|IL|61813|(217) 678-8155|http://www.bement.com
+n354229126|First Christian Church|39.9217|-88.5706|disciples|164 E Wing St|Bement|IL|61813|(217) 678-3035|http://disciples.org/congregations/claiming-their-names
+n354229138|First Baptist Church|39.8023|-88.4639|baptist|231 N Illinois St|Atwood|IL|61913|(217) 578-2555|http://www.firstbaptistatwood.org/
+n354237734|Altamont Christian Church|39.0409|-88.7472||1351 S Main St|Altamont|IL|62411|(618) 483-6018|http://www.altamontcc.com/
+n354239839|Saint Clares Roman Catholic Church|39.0626|-88.7559|catholic|216 N 9th St|Altamont|IL|62411|(618) 483-5346|https://www.dio.org
+n354239844|Immanuel Lutheran Church|39.0600|-88.7453|lutheran|203 E Division St|Altamont|IL|62411|(618) 483-6395|http://immanuelaltamont.org
+n354240638|First United Methodist Church|39.0633|-88.7500|methodist|308 N 2nd St|Altamont|IL|62411|(618) 483-6036|https://www.youtube.com/@altamontfirstumc5494/streams
 n354240654|First Pentecostal Church|39.0568|-88.7425|pentecostal||Altamont|IL
-n354240702|First Baptist Church|39.0587|-88.7437|baptist||Altamont|IL
+n354240702|First Baptist Church|39.0587|-88.7437|baptist||Altamont|IL||(618) 483-3250|https://fbcaltamont.org/
 n354252868|Central Church of God|39.8345|-88.9354|pentecostal||Decatur|IL
-n354252874|Central United Methodist Church|39.8453|-88.9587|methodist||Decatur|IL
+n354252874|Central United Methodist Church|39.8453|-88.9587|methodist|US-36 &|Decatur|IL|62522|(217) 422-6375|http://www.centralunitedmethodist.com/
 n354252880|Baptist Bible Church|39.8364|-88.9512|baptist||Decatur|IL
 n354252886|Central Christian Church|39.8436|-88.9642|||Decatur|IL
-n354252897|First Church of Christ Scientist|39.8436|-88.9623|||Decatur|IL
+n354252897|First Church of Christ Scientist|39.8436|-88.9623||510 W William St|Decatur|IL|62522|(217) 422-4603|https://www.christiansciencedecaturillinois.com/
 n354252903|Fellowship Bible Church|39.8364|-88.9459|nondenom||Decatur|IL
 n354252908|First Baptist Church|39.8420|-88.9609|baptist||Decatur|IL
 n354252943|Cleveland Avenue Methodist Church|39.8314|-88.9445|methodist||Decatur|IL
-n354252949|Church of God|39.8328|-88.9513|pentecostal||Decatur|IL
-n354253734|Tower Hill United Methodist Church|39.3887|-88.9606|methodist||Tower Hill|IL
-n354253740|Tower Hill Christian Church|39.3884|-88.9587|||Tower Hill|IL
+n354252949|Church of God|39.8328|-88.9513|pentecostal|759 S Jackson St|Decatur|IL|62521|(732) 434-2208|http://Welcometocommunitytemple.com/
+n354253734|Tower Hill United Methodist Church|39.3887|-88.9606|methodist|207 Erie St|Tower Hill|IL|62571|(217) 823-5959|http://towerhillfmc.org
+n354253740|Tower Hill Christian Church|39.3884|-88.9587||102 Ontario St|Tower Hill|IL|62571|(217) 567-3479|http://www.towerhillcc.com
 n354253751|Saint Pauls United Church of Christ|39.4498|-88.9926|ucc||Pana|IL
 n354253832|Saint Pauls Methodist Episcopal Church|39.8425|-88.9387|methodist||Decatur|IL
 n354253838|Saint Pauls Lutheran Church|39.8406|-88.9601|lutheran||Decatur|IL
 n354253848|Saint Johns Evangelical Lutheran Church|39.8523|-88.9420|lutheran||Decatur|IL
-n354253854|Trinity Lutheran Church|39.8392|-88.9295|lutheran||Decatur|IL
-n354253860|The Missionary Church|39.8536|-88.9392|||Decatur|IL
+n354253854|Trinity Lutheran Church|39.8392|-88.9295|lutheran|1960 E Johns Ave|Decatur|IL|62521|(217) 422-3630|http://www.trinitydecatur.com/
+n354253860|The Missionary Church|39.8536|-88.9392|baptist|1267 N Calhoun St|Decatur|IL|62521|(217) 429-1443|https://www.dandb.com/businessdirectory/newjerusalemmissionary...
 n354253866|Salvation Army Citadel|39.8411|-88.9581|salvation||Decatur|IL
-n354253949|First United Methodist Church|39.8442|-88.9579|methodist||Decatur|IL
+n354253949|First United Methodist Church|39.8442|-88.9579|methodist|201 W North St|Decatur|IL|62522|(217) 423-9711|http://www.decaturfirstumc.org/
 n354253961|Third United Methodist Church|39.8564|-88.9415|methodist||Decatur|IL
-n354254103|Forsyth United Methodist Church|39.9327|-88.9518|methodist||Forsyth|IL
-n354254109|Forsyth Baptist Church|39.9303|-88.9540|baptist||Forsyth|IL
-n354254125|First Presbyterian Church|39.8427|-88.9576|presbyterian||Decatur|IL
-n354254131|Glad Tidings Assembly of God Church|39.8389|-88.9698|pentecostal||Decatur|IL
+n354254103|Forsyth United Methodist Church|39.9327|-88.9518|methodist|210 E Ruehl St|Forsyth|IL|62535|(217) 877-1441
+n354254109|Forsyth Baptist Church|39.9303|-88.9540|baptist|144 E Cox St|Forsyth|IL|62535|(217) 877-0302|http://www.forsythbaptist.org/
+n354254125|First Presbyterian Church|39.8427|-88.9576|presbyterian|204 W Prairie Ave|Decatur|IL|62523|(217) 429-4195|http://www.fpcdecatur.org/
+n354254131|Glad Tidings Assembly of God Church|39.8389|-88.9698|pentecostal|1003 W Macon St|Decatur|IL|62522|(217) 428-2218
 n354254136|Free Methodist Church|39.8434|-88.9604|methodist||Decatur|IL
 n354254142|East Park Baptist Church|39.8434|-88.9329|baptist||Decatur|IL
 n354254148|Eastside Church of God in Christ|39.8506|-88.9392|pentecostal||Decatur|IL
-n354254154|Ebenezer Missionary Baptist Church|39.8559|-88.9351|baptist||Decatur|IL
+n354254154|Ebenezer Missionary Baptist Church|39.8559|-88.9351|baptist||Decatur|IL||(217) 422-7313|https://ebenezer-missionary-baptist-church-il.hub.biz/
 n354254159|Emmanuel Southern Baptist Church|39.8348|-88.9334|baptist||Decatur|IL
-n354254170|Riverside Baptist Church|39.8314|-88.9404|baptist||Decatur|IL
-n354254181|Saint James Roman Catholic Church|39.8395|-88.9476|catholic||Decatur|IL
-n354254198|First Evangelical Lutheran Church|39.8384|-88.9584|lutheran||Decatur|IL
+n354254170|Riverside Baptist Church|39.8314|-88.9404|baptist|945 S Jasper St|Decatur|IL|62521|(217) 429-7777|https://www.cbcdecatur.net
+n354254181|Saint James Roman Catholic Church|39.8395|-88.9476|catholic|742 E Clay St|Decatur|IL|62521|(217) 428-7733|http://www.ssjpparish.com
+n354254198|First Evangelical Lutheran Church|39.8384|-88.9584|lutheran|250 W Decatur St|Decatur|IL|62522|(217) 423-7783|https://www.felcdecatur.org/
 n354254204|First Evangelical Church|39.8289|-88.9404|||Decatur|IL
 n354254239|New Canaan Baptist Church|39.8331|-88.9376|baptist||Decatur|IL
-n354254250|New Salem Baptist Church|39.8506|-88.9434|baptist||Decatur|IL
-n354254257|Prairie Avenue Christian Church|39.8431|-88.9259|||Decatur|IL
-n354255567|Church of Christ|39.7981|-88.5912|churchofchrist||Hammond|IL
-n354255579|Hammond United Methodist Church|39.7981|-88.5901|methodist||Hammond|IL
-n354257313|Mount Hermon Church|39.3514|-88.7759|||Shelbyville|IL
+n354254250|New Salem Baptist Church|39.8506|-88.9434|baptist||Decatur|IL||(217) 429-0542|http://newsalembc.com/
+n354254257|Prairie Avenue Christian Church|39.8431|-88.9259||2201 E Prairie St|Decatur|IL|62521|(217) 428-3327|http://prairieavenuechristianchurch.org/
+n354255567|Church of Christ|39.7981|-88.5912|churchofchrist|108 3rd St|Hammond|IL|61929
+n354255579|Hammond United Methodist Church|39.7981|-88.5901|methodist||Hammond|IL|61929|(217) 262-3386
+n354257313|Mount Hermon Church|39.3514|-88.7759||926 Co Hwy 6|Shelbyville|IL|62565
 n354257426|Gays Christian Church|39.4586|-88.4973|||Gays|IL
-n354257432|Grace Lutheran Church|39.3520|-88.6178|lutheran||Strasburg|IL
+n354257432|Grace Lutheran Church|39.3520|-88.6178|lutheran|N 1st St & Locust St|Strasburg|IL|62465|(217) 644-2452
 n354257437|Saint Michael Catholic Church|39.2272|-88.4915|catholic||Sigel|IL
 n354257454|Sacred Heart Church|39.1901|-88.4538|catholic|127 County Road 100 East|Lillyville|IL|62462|(217) 844-3371|https://dio.org/view/parish-directory/
 n354257465|Trinity Lutheran Church|39.2631|-88.6248|lutheran||Stewardson|IL
-n354257477|Windsor Christian Church|39.4392|-88.5959|||Windsor|IL
-n354257482|Windsor United Methodist Church|39.4400|-88.5976|methodist||Windsor|IL
-n354257493|Seventh Day Adventist Church|39.2642|-88.6298|adventist||Stewardson|IL
-n354257499|Stewardson United Methodist Church|39.2620|-88.6295|methodist||Stewardson|IL
+n354257477|Windsor Christian Church|39.4392|-88.5959|baptist|1101 Broadway Ave|Windsor|IL|61957|(217) 459-2834|http://www.windsorchristianchurch.org/
+n354257482|Windsor United Methodist Church|39.4400|-88.5976|methodist|1200 Ohio Ave|Windsor|IL|61957|(217) 459-2232|http://www.umc.org
+n354257493|Seventh Day Adventist Church|39.2642|-88.6298|adventist|206 W Main St|Stewardson|IL|62463|(217) 682-5451|http://www.adventist.org/
+n354257499|Stewardson United Methodist Church|39.2620|-88.6295|methodist|214 S Cedar St|Stewardson|IL|62463|(217) 682-3328|http://stewardsonil.com
 n354257504|Strasburg United Methodist Church|39.3531|-88.6189|methodist||Strasburg|IL
 n354257803|First Baptist Church|39.4920|-88.1739|baptist||Charleston|IL
 n354257808|First Assembly of God Church|39.4836|-88.3673|pentecostal||Mattoon|IL
 n354257813|First Apostolic Church|39.4798|-88.3823|pentecostal||Mattoon|IL
-n354257818|First Christian Church|39.4809|-88.3742|disciples||Mattoon|IL
+n354257818|First Christian Church|39.4809|-88.3742|disciples|1600 Wabash Ave|Mattoon|IL|61938|(217) 234-2928|http://mattoonfcc.com
 n354257824|First Methodist Church|39.4953|-88.1728|methodist||Charleston|IL
 n354257848|Faith Baptist Church|39.4835|-88.3827|baptist||Mattoon|IL
-n354257859|Free Methodist Church|39.4770|-88.3748|methodist||Mattoon|IL
-n354257870|First Baptist Church|39.4845|-88.3784|baptist||Mattoon|IL
-n354257876|East Side Church of the Nazarene|39.4876|-88.3699|nazarene||Mattoon|IL
+n354257859|Free Methodist Church|39.4770|-88.3748|methodist|606 S 17th St|Mattoon|IL|61938|(217) 235-5763|http://www.mattoonfreemethodist.org/
+n354257870|First Baptist Church|39.4845|-88.3784|baptist||Mattoon|IL||(217) 234-7740|http://www.fbcmattoon.org/
+n354257876|East Side Church of the Nazarene|39.4876|-88.3699|nazarene||Mattoon|IL||(217) 258-6519|http://www.esnmatt.com/
 n354257882|Davis Chapel African Methodist Episcopal Church|39.4878|-88.3792|methodist||Mattoon|IL
 n354257888|Faith United Methodist Church|39.4800|-88.3723|methodist||Mattoon|IL
-n354257904|Wayside Chapel Seventh Day Adventist Church|39.4898|-88.3814|adventist||Mattoon|IL
-n354257909|Trinity Episcopal Church|39.4836|-88.3820|episcopal||Mattoon|IL
-n354257935|Southside Church of Christ|39.4721|-88.3748|churchofchrist||Mattoon|IL
-n354257941|Saint Johns Lutheran Church|39.4823|-88.3556|lutheran||Mattoon|IL
+n354257904|Wayside Chapel Seventh Day Adventist Church|39.4898|-88.3814|adventist|2120 Dewitt Ave|Mattoon|IL|61938|(217) 258-6392|http://www.mattoonsdachurch.org/
+n354257909|Trinity Episcopal Church|39.4836|-88.3820|episcopal|2200 Western Ave|Mattoon|IL|61938|(217) 234-4514|http://www.episcopalspringfield.org/
+n354257935|Southside Church of Christ|39.4721|-88.3748|churchofchrist|1100 S 17th St|Mattoon|IL|61938|(217) 234-3702|http://www.church-of-christ.org
+n354257941|Saint Johns Lutheran Church|39.4823|-88.3556|lutheran|200 Charleston Ave|Mattoon|IL|61938|(217) 234-4923|http://www.stjls-mattoon.com/
 n354257947|First Church of Christ Scientist|39.4945|-88.1731|||Charleston|IL
 n354258029|First United Brethren Church|39.4914|-88.1750|mennonite||Charleston|IL
-n354258474|First Presbyterian Church|39.4828|-88.3820|presbyterian||Mattoon|IL
-n354258480|First United Methodist Church|39.4811|-88.3742|methodist||Mattoon|IL
+n354258474|First Presbyterian Church|39.4828|-88.3820|presbyterian||Mattoon|IL||(217) 234-6722|http://www.fpcmattoon.org/
+n354258480|First United Methodist Church|39.4811|-88.3742|methodist|1601 Charleston Ave|Mattoon|IL|61938|(217) 235-5676|http://www.mattoonumc.com/
 n354258486|First Church of Christ Scientist|39.4798|-88.3709|||Mattoon|IL
 n354258492|First Church of the Nazarene|39.4867|-88.3828|nazarene||Mattoon|IL
 n354259697|Free Methodist Episcopal Church|39.6870|-88.3103|methodist||Arcola|IL
-n354259950|Broadway Christian Church|39.4825|-88.3709|||Mattoon|IL
+n354259950|Broadway Christian Church|39.4825|-88.3709|||Mattoon|IL||(217) 235-4009|http://www.broadwaycc.org/
 n354259967|Church of Christ|39.4894|-88.3749|churchofchrist||Mattoon|IL
 n354259972|Church of God in Christ|39.4945|-88.3667|pentecostal||Mattoon|IL
 n354259983|Christian and Missionary Alliance Church|39.4878|-88.3687|||Mattoon|IL
-n354260124|Saint Michaels Roman Catholic Church|39.9198|-88.5709|catholic||Bement|IL
-n354271911|First Presbyterian Church|39.2467|-88.1620|presbyterian||Greenup|IL
+n354260124|Saint Michaels Roman Catholic Church|39.9198|-88.5709|catholic|332 S Macon St|Bement|IL|61813|(217) 762-2566|http://www.stphilomenaonline.org
+n354271911|First Presbyterian Church|39.2467|-88.1620|presbyterian|215 E Illinois St|Greenup|IL|62428|(217) 923-5648|http://www.pcusa.org
 n354271919|First Baptist Church|39.2709|-88.2448|baptist||Toledo|IL
-n354271927|Calvary Tabernacle|39.2709|-88.2475|||Toledo|IL
+n354271927|Calvary Tabernacle|39.2709|-88.2475||209 W Washington St|Toledo|IL|62468|(217) 849-2856|http://www.caltabtoledo.com/
 n354278702|Mount Calvary Lutheran Church|39.8178|-88.9549|lutheran||Decatur|IL
-n354278720|Morningside Church of Christ|39.8273|-88.9015|churchofchrist|1212 South 34th Street|Decatur|IL|62521||https://www.morningsidechurchofchrist.com/
-n354278749|Ashmore United Presbyterian Church|39.5325|-88.0220|presbyterian||Ashmore|IL
-n354278765|Ashmore Baptist Church|39.5331|-88.0217|baptist||Ashmore|IL
+n354278720|Morningside Church of Christ|39.8273|-88.9015|churchofchrist|1212 South 34th Street|Decatur|IL|62521|(217) 428-1236|https://www.morningsidechurchofchrist.com/
+n354278749|Ashmore United Presbyterian Church|39.5325|-88.0220|presbyterian|201 S Illinois St|Ashmore|IL|61912|(217) 349-8345|http://www.pcusa.org
+n354278765|Ashmore Baptist Church|39.5331|-88.0217|baptist|104 W Walnut St|Ashmore|IL|61912|(217) 603-1087|http://ashmorebaptist.weebly.com/
 n354279393|Free Methodist Church|39.6453|-88.7412|methodist||Bethany|IL
-n354279412|First Christian Church of Bethany|39.6444|-88.7410|disciples||Bethany|IL
-n354279451|Trinity Church of the Nazarene|39.8242|-88.8884|nazarene||Decatur|IL
-n354279490|First Church of God|39.4867|-88.1914|pentecostal||Charleston|IL
-n354279503|Praise Assembly of God Church|39.4881|-88.2420|pentecostal||Charleston|IL
-n354279588|New Hope Worship Center|39.4923|-88.1589|methodist|2175 Harrison Avenue|Charleston|IL|61920||https://www.facebook.com/newhopecharleston|Su 09:30 "Sunday School", 10:30
+n354279412|First Christian Church of Bethany|39.6444|-88.7410|disciples|312 W South Water St|Bethany|IL|61914|(217) 665-3045|https://fccbethany.com/
+n354279451|Trinity Church of the Nazarene|39.8242|-88.8884|nazarene|1645 S 44th St|Decatur|IL|62521|(217) 423-4264|https://decaturtrinitynaz.org/
+n354279490|First Church of God|39.4867|-88.1914|pentecostal|1225 Montgomery Dr|Charleston|IL|61920|(217) 345-6910|http://1churchofgod.org/
+n354279503|Praise Assembly of God Church|39.4881|-88.2420|pentecostal|1300 Osage Rd|Charleston|IL|61920|(217) 345-4673|http://www.charlestonpraise.com/
+n354279588|New Hope Worship Center|39.4923|-88.1589|methodist|2175 Harrison Avenue|Charleston|IL|61920|(217) 345-5843|https://www.facebook.com/newhopecharleston|Su 09:30 "Sunday School", 10:30
 n4386011069|Dexter Methodist Church|39.0821|-88.6839|methodist||Altamont|IL
-n4386481395|Methodist Church|39.3294|-88.4470|methodist||Neoga|IL
-n4632400189|Mound Chapel Church of God|39.8924|-88.9560|pentecostal|109 Manchester Drive|Decatur|IL|62526
-n4790298083|Riverside Baptist Church|39.8916|-88.9763|baptist||Decatur|IL
-n4946316032|Southside Baptist Church|39.0998|-88.5394|baptist|2308 South Veterans Drive|Effingham|IL|62401
-n4946317345|Centenary United Methodist Church|39.1156|-88.5403|methodist|203 East Grove Avenue|Effingham|IL|62401|||Sa 17:45, Su 09:00,10:15
+n4386481395|Methodist Church|39.3294|-88.4470|methodist|1093 Railroad St|Neoga|IL|62447|(217) 419-2260|http://www.freemethodistchurch.org
+n4632400189|Mound Chapel Church of God|39.8924|-88.9560|pentecostal|109 Manchester Drive|Decatur|IL|62526|(217) 877-3130|https://www.moundchapel.cggc.org/
+n4790298083|Riverside Baptist Church|39.8916|-88.9763|baptist|1250 W Mound Rd|Decatur|IL|62526|(217) 875-7272|http://www.rbcdecatur.com/
+n4946316032|Southside Baptist Church|39.0998|-88.5394|baptist|2308 South Veterans Drive|Effingham|IL|62401|(217) 347-5116
+n4946317345|Centenary United Methodist Church|39.1156|-88.5403|methodist|203 East Grove Avenue|Effingham|IL|62401|(217) 342-2030|http://www.effinghamcumc.com/|Sa 17:45, Su 09:00,10:15
 n4946318188|Christ's Church of Effingham|39.0955|-88.5392|nondenom|2511 South Veterans Drive|Effingham|IL|62401|(217) 347-5705|https://christschurch.com/contact|Su 08:00, 09:30, 11:00; Th 18:30
-n4946351759|Watson United Methodist|39.0255|-88.5468|methodist|13900 Illinois Route 37|Watson|IL|62473
-n4946362957|New Beginnings Church|39.1131|-88.5376||1007 South Willow Street|Effingham|IL|62401
+n4946351759|Watson United Methodist|39.0255|-88.5468|methodist|13900 Illinois Route 37|Watson|IL|62473|(217) 536-9300|https://sites.google.com/site/watsonunitedmethodistchurchil/
+n4946362957|New Beginnings Church|39.1131|-88.5376||1007 South Willow Street|Effingham|IL|62401|(217) 342-3305|http://www.nbceffingham.com/
 n5220843910|Cornerstoe Church|39.7195|-88.4707|||Arthur|IL
-n5220843911|Southern Baptist Church|39.7240|-88.4721|baptist||Arthur|IL
-n5220845955|North Vine Mennonite Church|39.7199|-88.4719|mennonite||Arthur|IL
+n5220843911|Southern Baptist Church|39.7240|-88.4721|baptist|530 N Vine St|Arthur|IL|61911|(217) 543-2672|http://www.arthursouthern.org/
+n5220845955|North Vine Mennonite Church|39.7199|-88.4719|mennonite|312 N Vine St|Arthur|IL|61911|(217) 543-2012|https://www.arthur-il.gov/index.asp
 n5220845959|Living Word Fellowship|39.7108|-88.4781|||Arthur|IL
 n6793769008|Charleston Bible Church|39.4694|-88.1855|nondenom|2605 University Drive|Charleston|IL|61920
-n8808687230|New Life Apostolic Church|39.4922|-88.1599|pentecostal|2055 Harrison Avenue|Charleston|IL|61920|||Su 10:00,18:30; We 19:00
+n8808687230|New Life Apostolic Church|39.4922|-88.1599|pentecostal|2055 Harrison Avenue|Charleston|IL|61920|(217) 345-1032||Su 10:00,18:30; We 19:00
 n8899759407|Beyond Us Ministries|39.4195|-88.3507|nondenom||Mattoon|IL
+o104038107374919|New Life Church|39.6021|-88.5282||1502 Cooks Mill Rd|Sullivan|IL|61951|(217) 728-4200|http://www.newlifesullivan.org/
+o104419545800953|Shiloh Christian Church|39.0685|-88.0482||N 1750th St|Yale|IL|62480
+o104521781554074|Shiloh Presbyterian Church|39.3875|-88.2364|presbyterian|Shiloh Cemetery|Lerna|IL|62440|(317) 964-9961
+o10479077792412|United Methodist Church|39.1875|-88.7798|methodist|606 E Poplar St|Beecher City|IL|62414|(618) 487-5737|http://www.evangelbc.com
+o105199921227630|St Elmo Christian Church|39.0295|-88.8490||112 W 6th St|St Elmo|IL|62458|(618) 829-5050|http://www.stelmochristianchuch.usdirectory.com
+o105905191927332|Fellowship Christian Faith|39.8556|-88.9399||1222 E Grand Ave|Decatur|IL|62521|(217) 791-5689
+o105966291441106|Bright Morning Star Missionary Baptist Church|39.8332|-88.9417|baptist|1103 E Cantrell St|Decatur|IL|62521|(217) 542-7104|https://bright-morning-star.hub.biz/
+o106998282634543|Decatur Pilgrim Holiness Church|39.8437|-88.9163|pentecostal|2625 E Prairie St|Decatur|IL|62521|(217) 422-0468|http://www.pilgrimholiness.com
+o108096996860012|Church of the Living God Temple|39.8614|-88.9506||1915 N Martin Luther King Jr Dr|Decatur|IL|62526|(217) 422-7210|https://church-of-the-living-god-temple-1.hub.biz
+o108859725352823|Northside Baptist Church|39.8514|-88.9395|baptist|929 N Lowber St|Decatur|IL|62521|(217) 429-7621|http://www.gnmbc.org/
+o109474772157582|Calvary Temple Church|39.6835|-88.2944||700 E Main St|Arcola|IL|61910|(217) 268-4605
+o110063337925458|New Life Church of God|39.8592|-88.9396|pentecostal|1275 E Division St|Decatur|IL|62526|(217) 362-0090|https://newlifedecatur.com/
+o110604954950913|First Baptist Church|39.7745|-88.8785|baptist|720 W Main St|Mt Zion|IL|62549|(217) 864-2052|http://www.fbcmtzion.org/
+o111144659613939|Kingdom Come Ministries|39.8534|-88.9527||321 E Leafland Ave|Decatur|IL|62521|(217) 423-5464
+o111840844475791|First Church of the Nazarene|39.6862|-88.3023|nazarene|418 E Madison St|Arcola|IL|61910|(217) 460-0064
+o112289073141773|House of Faith Church of God|39.8606|-88.9472|pentecostal|1819 N Clinton St|Decatur|IL|62526|(217) 422-3716
+o112566443163634|St Paul Lutheran Church|39.3444|-88.6203|lutheran|511 S Walnut St|Strasburg|IL|62465|(217) 644-2661|http://www.stpaul-strasburg.com/
+o113084743973071|Argenta Baptist Church|39.9793|-88.8205|baptist|111 IL-48|Argenta|IL|62501|(217) 795-2057|http://www.churchatargenta.org
+o114018369733682|Refuge Youth|39.2708|-88.2474|pentecostal|209 Washington St|Toledo|IL|62468||http://caltabtoledo.com/
+o115789768147898|Crossroads Church Bement|39.9221|-88.5717||111 E Bodman St|Bement|IL|61813|(217) 714-6770|http://ccmonticello.org/
+o117235528974135|Vintage Church|39.8316|-88.9403||945 S Jasper St|Decatur|IL|62521|(217) 871-3195|https://www.vintagedecatur.com/
+o119969015796483|The Church|39.8599|-88.9826||1617 W Olive St|Decatur|IL|62526|(217) 433-3226
+o120625597452442|Connection Church|39.0264|-88.8382||2230 US-40|St Elmo|IL|62458|(618) 829-9757|http://www.connectionse.org/
+o121803632293666|Saint Joseph Church|39.9411|-88.4601||191-199 5th St|Ivesdale|IL|61851|(217) 898-9111
+o122735877753038|First Apostolic Church House of Prayer|39.5909|-88.6091|pentecostal|902 S Hamilton St|Sullivan|IL|61951|(217) 728-0154|http://www.facaurora.org
+o123500760294101|St John Lutheran Church|39.0158|-88.3852|lutheran|22775 E 700th Ave|Dieterich|IL|62424|(217) 739-2252
+o124307965233315|Blue Point Baptist Church|39.1496|-88.6520|baptist|7998 E 1600th Ave|Shumway|IL|62461|(217) 500-7032
+o124500570051520|The Journey Effingham|39.1022|-88.5435||51 Village Square Mall|Effingham|IL|62401|(217) 821-2199|https://www.thejourneychurcheffingham.com/
+o126923441030167|Bible Baptist Church|39.4765|-88.3985|baptist|3401 Marion Ave|Mattoon|IL|61938|(217) 499-0822|http://www.biblebaptistmattoon.org/
+o127610895019327|Life Changers Church|39.8428|-88.9390||1305 E Prairie St|Decatur|IL|62521|(217) 428-9111|http://www.lccdecatur.org/
+o129527408225570|United Pentecostal Tabernacle|39.4911|-88.1533|pentecostal|2442 Harrison Ave|Charleston|IL|61920|(217) 345-7436|http://www.uptrefuge.com
+o130158686718947|Jackson Township Baptist Church|39.0434|-88.6442|baptist|8458 E 875th Ave|Altamont|IL|62411|(217) 536-5715
+o130924821123191|Liberty Christian Church|39.0711|-88.9573||1593 E 2300 Ave|Brownstown|IL|62418|(618) 347-2271|https://www.libertybrownstown.com/
+o131884319985335|Faith Fellowship Church|39.1405|-88.1376||12887 E 2000th Ave|Hidalgo|IL|62432|(618) 793-2652
+o133881325686227|Grace Apostolic|39.8527|-88.9360|pentecostal|1020 N Woodford St|Decatur|IL|62521|(217) 424-0974|https://www.faithstreet.com/church/grace-apostolic-of-decatur-decatur-mi
+o134166423642607|Effingham First Church of God|39.0954|-88.5469|pentecostal|2600 S Banker St|Effingham|IL|62401|(217) 342-3640|http://www.effinghamfirstcog.org/
+o137278035495558|Eagle Mountain Assembly of God|39.7994|-88.2826|pentecostal|401 E Sale St|Tuscola|IL|61953|(217) 253-4444|https://www.youtube.com/@eaglemountaintuscolail9743
+o137322686025230|Mount Zion United Methodist Church|39.7769|-88.8871|methodist|1220 W Main St|Mt Zion|IL|62549|(217) 864-4813|https://www.youtube.com/@mtzumcmt.zionillinois6927
+o138083178914277|Saint Paul Lutheran Church|39.0472|-88.3614|lutheran|13204 N 2300th St|Wheeler|IL|62479|(217) 924-4498
+o139723441018460|Cornerstone Community Fellowship|39.3987|-88.7519||1253 N 2100 East Rd|Shelbyville|IL|62565|(217) 774-4655
+o141192465131768|Westfield Baptist Church|39.4558|-88.0002|baptist||Westfield|IL|62474|(217) 967-5695
+o144498485946494|Villa Grove United Methodist Church|39.8655|-88.1539|methodist|302 2nd St|Villa Grove|IL|61956|(217) 832-3971|http://www.vgumcweb.org/
+o146401926579063|Cornerstone Fellowship|39.7195|-88.4706||212 E 3rd St|Arthur|IL|61911|(217) 543-2052|http://www.arthur-il.gov/index.asp
+o146412899803896|New Beginnings Apostolic Church of Decatur|39.8562|-88.9353|pentecostal|1549 E Locust St|Decatur|IL|62521|(217) 521-1841|http://www.NBAChurch.org/
+o146508312141037|Freedom Life|39.4798|-88.3820||2205 Lafayette Ave|Mattoon|IL|61938|(217) 276-6278|https://give.tithe.ly/
+o150043501230943|Grace Fellowship Church|39.4833|-88.3827||2220 Western Ave|Mattoon|IL|61938|(217) 234-6064|http://Gracefellowshipmattoon.org/
+o150075929522758|First Baptist Church|39.7173|-88.6425|baptist|735 W Springfield Rd|Lovington|IL|61937|(217) 873-5116
+o15044974703696|1st Christian Church, Lovington, IL|39.7136|-88.6344||301 S County St|Lovington|IL|61937|(217) 873-4692
+o153772145368980|Crossroads Free Will Baptist Church|39.1456|-88.5745|baptist|1501 N Keller Dr|Effingham|IL|62401|(217) 342-3602|http://www.crossroadschurchjenks.com
+o153883582499300|Maranatha Baptist Church|39.4899|-88.3991|baptist|3400 Dewitt Ave|Mattoon|IL|61938|(217) 234-4777|https://www.youtube.com/channel/UCVDuYc-I-IlKwKSj0sTDZ0Q
+o1539311608332|Truth & Grace Fellowship|39.4695|-88.3762|||Mattoon|IL||(217) 273-2009|https://truthandgracefellowship.com/
+o155399197373344|The Community Church - Effingham|39.1210|-88.5447|nondenom|115 S Banker St|Effingham|IL|62401|(217) 663-3189
+o158801931682578|Tri County Community Church|39.5320|-88.0219|nondenom|211 S Illinois St|Ashmore|IL|61912|(217) 349-8452
+o159936658344808|Churches of God In Illinois-State Office|39.7861|-88.8418||4225 Camp Warren Ln|Decatur|IL|62521|(217) 864-3263|http://www.ilcog.org
+o160071617785209|Temple Baptist Church|39.8922|-88.9325|baptist|1818 E Mound Rd|Decatur|IL|62526|(217) 877-7030|http://www.tbcdecatur.com/
+o16044481954925|Watson United Methodist Church|39.0826|-88.6232|methodist||Effingham|IL
+o160573507642349|Four Parishes|39.2249|-88.4918||200 S Church St|Sigel|IL|62462|(217) 844-3371|http://www.fourparishes.com
+o160600690974331|St John the Baptist Catholic Church|39.6828|-88.3059|baptist|210 S Pine St|Arcola|IL|61910|(217) 268-3766|http://www.dio.org/parishes/st-john-the-baptist-arcola.html
+o161102722134028|Crusaders Church of Decatur|39.8809|-88.9661||3245 N MacArthur Rd|Decatur|IL|62526|(217) 877-1150|http://fccdecatur.org/
+o162190231466919|Effingham Bible Church|39.1223|-88.5512|nondenom|710 W Jefferson Ave|Effingham|IL|62401|(217) 342-9671|http://www.effinghambiblechurch.org
+o163190745403743|St. Mary's Help of Christians Church|39.2021|-88.5244|catholic|20077 County Rd 1525 E|Effingham|IL|62401|(217) 844-2062|https://catholicmasstime.org/church/st-mary-help-of-christian/6153
+o16328551968980|Perfected Prayze Ministries|39.8090|-88.8776||2606 IL-121|Decatur|IL|62521|(608) 718-2648
+o166540465901216|St Paul Lutheran Church|39.2257|-88.4915|lutheran|1201 1st St|Sigel|IL|62462|(217) 844-2019|https://stpaulcastlerock.org
+o167278965083209|Decatur Lebanon Seventh-day Adventist Church|39.8576|-88.9146|adventist|2898 E Locust St|Decatur|IL|62526|(217) 422-9677|http://www.adventist.org/
+o167355421123479|Catholic Church of Christ the King|39.2448|-88.1632|churchofchrist|110 E Lincoln Dr|Greenup|IL|62428|(217) 923-3523|https://mckchurches.weebly.com/christ-the-king.html
+o167406107880515|Humboldt United Methodist Church|39.6055|-88.3195|methodist|419 Jefferson St|Humboldt|IL|61931|(217) 856-2369
+o167878532883588|BakerWoods Worship Center|39.8311|-88.8791||4994 E Baker Woods Ln|Decatur|IL|62521|(217) 330-8473|http://www.bakerwoodsworshipcenter.org/
+o168600610293496|New Beginnings Apostolic|39.8571|-88.9896|pentecostal|1532 N Home Park Ave|Decatur|IL|62526|(217) 428-8124
+o169680048399940|First Baptist Church|39.7064|-88.9976|baptist|354 S Wall St|Macon|IL|62544|(217) 764-5015|http://firstbaptistmacon.com/
+o170037304543775|Bushton Christian Church|39.5948|-88.1388||15089 Water St|Charleston|IL|61920|(217) 345-2408|http://charleston.areaconnect.com/
+o171183566332379|White Heath United Methodist Church|39.9818|-88.2542|methodist||Tolono|IL
+o173794786338865|St Patrick Catholic Church|39.9882|-88.2572|catholic|212 E Washington St|Tolono|IL|61880|(217) 485-1129|http://stpatricktolono.com/
+o177446493371319|Cornerstone Baptist Church|39.8493|-88.9698|baptist|984 W King St|Decatur|IL|62522|(217) 872-9234
+o17975468434094|Mercy Center Apostolic Church|39.3971|-88.8075|pentecostal|1312 S Cedar St|Shelbyville|IL|62565|(217) 823-5764|http://www.mercycenter.net/
+o180192063221799|Zion Hill Methodist Church|39.4094|-88.4435|methodist|2436 N Co Rd 150 E|Mattoon|IL|61938|(217) 258-8810|http://umc.org
+o181645133201455|New Song Ministries|39.1337|-88.5335|||Effingham|IL||(217) 754-3718
+o181701061179901|Dieterich Christian Church|39.0576|-88.3796||218 S Main St|Dieterich|IL|62424|(217) 663-6704
+o181721474546239|Faith Community Assembly|39.8518|-88.9684||1065 N Van Dyke St|Decatur|IL|62522|(217) 233-7007
+o181742840467324|Cowden Free Methodist Church|39.2500|-88.8596|methodist|216 W Locust St|Cowden|IL|62422|(217) 783-2109|http://www.freemethodistchurch.org
+o185353196483588|Parkway church Of the Nazarene|39.8629|-88.9165|nazarene|2701 E Faries Pkwy|Decatur|IL|62526|(217) 428-2721|https://www.phnaz.com
+o186288198307309|Mound Road Christian Church|39.8918|-88.9475||790 E Mound Rd|Decatur|IL|62526|(217) 875-0721|https://www.moundroad.com
+o188249178377253|First Christian Church|39.5216|-88.7559|disciples|202 W Division St|Findlay|IL|62534|(217) 756-8662|http://www.youtube.com/channel/UC0h9tcZU2VgzNkALTEiRsKg
+o188790799212407|Living Word Evangelistic Ministries|39.8291|-88.9403||1177 E Henderson Ave|Decatur|IL|62521|(217) 422-9897
+o189211676209693|Friendship Baptist Church|39.4916|-88.1266|baptist|18709 E Harrison St Rd|Charleston|IL|61920|(217) 345-7989|https://www.friendshipbaptist.com
+o190667587634435|Catch The Fire Church|39.2405|-88.8708||640 County Highway 22|Cowden|IL|62422|(217) 783-2731|http://www.ctfc-cowden.com/
+o191973364478633|Discover Church|39.8747|-88.9509||2800 N Water St|Decatur|IL|62526|(217) 620-0531|http://www.discover217.com/
+o193279759663408|Zion Lutheran Church|39.0025|-88.7009|lutheran|5534 E 600th Ave|Altamont|IL|62411|(618) 483-5571|http://zionaltamont.org/
+o194927478227760|Hazel Dell Church of God|39.2026|-88.0422|pentecostal|124 W Main St|Greenup|IL|62428|(217) 932-6821
+o195627613989602|New Beginnings Church of God|39.8908|-88.9989|pentecostal|2606 IL-121|Decatur|IL|62526|(217) 875-0696|https://www.instagram.com/newbeginningscog_decatur/
+o195656208409352|Resurrection Life|39.8689|-88.9719||1085 W McKinley Ave|Decatur|IL|62526|(217) 877-0574|http://www.rezlifechurch.org/
+o195948487745900|Our Lady of Lourdes Catholic Church|39.8920|-88.9618|catholic|3850 Lourdes Dr|Decatur|IL|62526|(217) 877-4404|http://www.ololchurch.com/
+o196389403651307|Dominion City Church International|39.8374|-88.9592||317 W Decatur St|Decatur|IL|62522||http://dominioncitychurches.org/
+o198133263922768|Community of Christ Effingham|39.1205|-88.5365||511 E Section Ave|Effingham|IL|62401|(217) 342-3627|http://bit.ly/EffinghamCofChrist
+o198821823301491|Amazing Ministries of God Baptist Church|39.8555|-88.8975|baptist|1006 N Brush College Rd|Decatur|IL|62526|(217) 330-7478
+o20019200728474|Holland Community Church|39.2152|-88.7493|nondenom|3086 E 2090th Ave|Beecher City|IL|62414
+o202847049174777|Janesville Wesleyan Church|39.3751|-88.2418|methodist|205 E Main St|Lerna|IL|62440
+o203443627057746|New Creation Community Church|39.8924|-88.9205|nondenom|2550 E Mound Rd|Decatur|IL|62526|(217) 330-6670
+o203943853263247|Salisbury Church|39.4085|-88.0827||2190 Co Hwy 5|Charleston|IL|61920|(217) 921-7614|http://www.salisburyonline.org
+o204465900832020|Sullivan Church of God|39.6024|-88.6232|pentecostal|321 N West St|Sullivan|IL|61951|(217) 728-7855|http://cfcnewholland.org/
+o205439112508682|The City of Praise Church|39.8563|-88.9609||1415 N Edward St|Decatur|IL|62526|(217) 428-8988
+o20689105708126|House of Deliverance|39.8551|-88.9521|pentecostal|1306 N Warren St|Decatur|IL|62526|(217) 422-8237
+o209182312371931|Off the Fence|39.9222|-88.5715||115 E Bodman St|Bement|IL|61813|(217) 714-3692|http://www.otflife.com
+o210481866531022|Presbyterian Church|39.9890|-88.2599|presbyterian|104 E Vine St|Tolono|IL|61880|(217) 485-3725|https://www.tolonopres.org/
+o210883271463035|Southern Baptist Church|39.6004|-88.6014|baptist|615 E Jackson St|Sullivan|IL|61951|(217) 728-8471|https://www.sbc.net/
+o214381776612475|Fellowship Church|39.7704|-88.8672||410 E IL-121|Mt Zion|IL|62549|(217) 864-4054|http://www.fellowshipmtz.com/
+o215025047351350|Allenville Christian Church|39.5555|-88.5295||201 Allen St|Allenville|IL|61951|(217) 752-6290
+o215615596741580|Argenta Presbyterian Church|39.9846|-88.8228|presbyterian|281 N North St|Argenta|IL|62501|(217) 795-4537|http://argentapresbyterian.com
+o216079583589117|Lifepointe Church|39.4689|-88.3648||1313 S 9th St|Mattoon|IL|61938|(217) 234-4580|http://www.lifepointemattoon.org/
+o220859829528648|New Day Community Church|39.8994|-88.9189|nondenom|4191 N Greenswitch Rd|Decatur|IL|62526|(217) 876-9337|http://www.newday8.org/
+o221012532412425|Holy Cross Lutheran Church|39.4192|-88.7962|lutheran|1201 N Chestnut St|Shelbyville|IL|62565|(217) 774-2952|http://www.holycrosslutherans.com/
+o221293934904995|Arcola Missionary Baptist Church|39.6810|-88.3121|baptist|220 W Springfield Rd|Arcola|IL|61910|(217) 346-2707|http://tmnolen.wixsite.com/ambc
+o221544744496897|Lampstand Presbyterian Church|39.8368|-88.8818|presbyterian|655 S Airport Rd|Decatur|IL|62521|(217) 428-8839|http://www.lampstandpc.org/
+o221643245466822|Saint Aloysius Catholic Church|39.0608|-88.4397|catholic|19812 1000th Ave|Dieterich|IL|62424|(217) 925-5788|http://mmtcnet.com/
+o222092541685930|New Hope Shelbyville|39.4056|-88.8151||1804 W Main St|Shelbyville|IL|62565|(217) 342-3020|http://newhopenow.cc/
+o222147760709220|Trinity CME Church|39.8373|-88.9474||444 S Webster St|Decatur|IL|62521|(217) 422-3424|http://www.trinitycmedecatur.com/
+o224707270727494|Victory Temple Apostolic Church|39.8347|-88.9336|pentecostal|790 S 17th St|Decatur|IL|62521|(217) 429-3167|https://victory-temple-apostolic-church.hub.biz
+o226135359896954|Church of the Brethren|39.8886|-88.7315|mennonite|102 E Durfee St|Cerro Gordo|IL|61818|(217) 763-8641|http://www.cerrogordocob.com/
+o227552620408773|Garver Brick United Methodist|39.9016|-88.8749|methodist|5280 Garver St|Decatur|IL|62526|(217) 855-9320|http://www.umc.org/
+o228373358545870|Lakeside Baptist Church|39.5952|-88.6092|baptist|412 S Hamilton St|Sullivan|IL|61951|(734) 748-4894|http://lbcsullivan.com/
+o228623246542675|Church of Jesus Christ Living God|39.8539|-88.8900||4240 E William Street Rd|Decatur|IL|62521|(217) 424-2601
+o228847960689709|Faith Lutheran Church|39.5767|-88.6084|lutheran|IL Hwy 32|Sullivan|IL|61951|(217) 728-7711|http://faithsullivan.org/
+o229300563230788|Mount Zion Missionary Baptist Church|39.8509|-88.9727|baptist|1099 W Marietta St|Decatur|IL|62522|(217) 429-9729|http://mtzionmissionarybaptistchurchofzioncity.com/
+o229593276696635|Woodlawn Chapel|39.4733|-88.1711||917 Woodlawn Dr|Charleston|IL|61920|(217) 345-0344|http://woodlawnchapel.org/
+o230892455334019|Concordia Lutheran Church|39.8188|-88.9042|lutheran|3303 E Maryland St|Decatur|IL|62521|(217) 428-6421
+o23151240317416|Holy Cross Lutheran Church|39.8908|-88.9542|lutheran|3778 N Water St|Decatur|IL|62526|(217) 877-2258|https://www.youtube.com/@holycrosslutheranchurch9867
+o231862293094716|Wesley United Methodist Church|39.4754|-88.1775|methodist|2206 4th St|Charleston|IL|61920|(217) 345-3917|http://www.charlestonwesley.org/
+o233028484275158|Church of Nazarene Spanish|39.6861|-88.3037|nazarene|217 N Ridge St|Arcola|IL|61910|(217) 268-4653|https://illinoisnaz.org/find-a-church2
+o233058625840410|Central Illinois Christians In Missions|39.8562|-88.9434||1000 E Locust St|Decatur|IL|62521|(217) 422-4246|http://www.cicim.online/
+o233535588088025|The Table|39.0285|-88.8488||501 N Main St|St Elmo|IL|62458||http://www.thetablestelmo.com/
+o234664176636133|Providence Church|39.4756|-88.3642||708 S 9th St|Mattoon|IL|61938|(217) 235-0274|http://www.providencemattoon.com/
+o235979860894294|Grace Lutheran Church|39.0632|-88.3821|lutheran|206 W Fayette St|Dieterich|IL|62424|(217) 925-5349|http://www.gracelutherandieterich.com
+o236473625124474|Gospel Chapel|39.8572|-88.9861||1900 W Cushing St|Decatur|IL|62526|(217) 423-8685
+o237312525620950|Christ United Methodist Church|39.8565|-88.9883|methodist|1503 N Summit Ave|Decatur|IL|62526|(217) 423-4962|http://www.umc.org/
+o240714827818057|Cumberland Presbyterian Church|39.6439|-88.7386|presbyterian|219 S Lincoln St|Bethany|IL|61914|(217) 665-3034|http://www.cumberland.org
+o240893007489408|Fountain of Life Family|39.9855|-88.2609||101 N Vorcey St|Tolono|IL|61880|(217) 485-4165|http://www.flfftolono.org/
+o241266933827863|Hillside Church of Faith|39.0655|-88.6447||8464 E 1025th Ave|Effingham|IL|62401|(217) 536-6565
+o241711875671177|Saints James and Patrick Parish|39.8457|-88.9513|catholic|407 E Eldorado St|Decatur|IL|62523|(217) 429-5363|http://www.ssjpparish.com/
+o244285692715760|Loxa Presbyterian Church|39.4972|-88.2668|presbyterian|210 N Loxa Rd|Mattoon|IL|61938|(217) 234-9350|https://loxachurch.manus.space/
+o244446152006296|Abundant Life Christian Center|39.8600|-88.9672||1705 N Maple Ave|Decatur|IL|62526|(217) 877-5299|http://jessierbatesministries.org
+o245556691638886|St Thomas Church|39.8647|-88.9604|catholic|2160 N Edward St|Decatur|IL|62526|(217) 877-4146|http://www.stthomasdecatur.com/
+o246302056276660|Christ Gospel Church|39.8234|-88.8922||4001 E Fulton Ave|Decatur|IL|62521|(304) 920-3841|http://www.christgospel.org/
+o246901614178359|United Christian Church|39.4802|-88.3474||200 Lafayette Ave E|Mattoon|IL|61938|(217) 235-0535|https://www.unitedchristianchurchmattoon.org/
+o247010148593523|Harvest Christian Center|39.8655|-88.9551||2199 N Water St|Decatur|IL|62526|(217) 330-7237|http://harvestexperience.org/
+o249022769475202|Faith Covenant Church|39.5219|-88.7587||407 W Division St|Findlay|IL|62534|(217) 756-3343
+o24974072003684|United Methodist Church|39.6481|-88.7396|methodist|312 N Washington St|Bethany|IL|61914|(217) 665-3353|http://www.umc.org
+o251592453731789|Oreana Baptist Church|39.9381|-88.8658|baptist|107 W Bower St|Oreana|IL|62554|(217) 468-2064|https://oreana-baptist-church.hub.biz/
+o251631814081759|First Free Will Baptist Church|39.8764|-88.9177|baptist|2709 N 27th St|Decatur|IL|62526|(217) 422-1400|https://www.decaturfreewill.com/
+o251753823270603|The Second Missionary Baptist Church|39.4396|-88.4540|baptist|20 Old State Rd|Mattoon|IL|61938|(217) 235-3087|http://secondmissionarybaptistchurch6.placeweb.site
+o252437624544187|Newness Of Life|39.8490|-88.9773||1287 W King St|Decatur|IL|62522|(217) 428-2676
+o252676295613852|New Mercy Worship Center|39.4883|-88.3690||1208 Moultrie Ave|Mattoon|IL|61938|(217) 235-6550|http://www.newmercyworshipcenter.org/
+o25281823100812|First Christian Church|39.2500|-88.8579|disciples|404 E Locust St|Cowden|IL|62422|(217) 783-2192|http://www.cowdenchurch.org
+o252933562547922|St Thomas Church|39.8145|-88.9219||43 Oak Ridge Dr|Decatur|IL|62521|(217) 422-8948
+o253069384192018|Vineyard Church Sullivan|39.5778|-88.6104|nondenom|1805 S Hamilton St|Sullivan|IL|61951|(217) 728-4574|http://thevineyardchurch.us/
+o254278549305303|Revival Culture Church|39.8462|-88.9680||550 N Van Dyke St|Decatur|IL|62522|(217) 423-7333|http://revivalculture.us/
+o254969037867584|Faith Baptist Church|39.8066|-88.2838|baptist|300 E Northline Rd|Tuscola|IL|61953|(217) 253-2084|http://www.faithtuscola.org
+o25569668217374|Renaissance|39.8456|-88.9543||456 N Water St|Decatur|IL|62523|(217) 413-6562|http://Rendecatur.org/
+o256107416822980|Rock Springs Church Of God|39.8162|-88.9901|pentecostal|2029 W Saint Louis Bridge Rd|Decatur|IL|62521|(217) 423-7989
+o258102992286875|Prairie Mennonite Church|39.7128|-88.4681|mennonite|164 E CR 700 N|Arthur|IL|61911|(217) 578-2945|http://churchofgodinchristmennonite.net
+o258431291920598|Hidalgo Independent Christian Church|39.1566|-88.1519||227 W Harrison St|Hidalgo|IL|62432|(618) 793-2559
+o259010867561969|Our Lady of the Holy Spirit Catholic Church|39.7860|-88.8740|catholic|400 N Whitetail Cir|Mt Zion|IL|62549|(217) 864-3467|http://www.mtzolhs.org/
+o259952089101863|Elwin United Methodist Church|39.7784|-88.9776|methodist|1260 W Elwin Rd|Decatur|IL|62532|(217) 865-2136|https://www.decaturil.gov
+o260523161189588|Toledo Christian Church|39.2676|-88.2407||501 S Maryland St|Toledo|IL|62468|(217) 849-3187|https://drive.google.com/drive/folders/1QFw3mR7lXjiw24Zp_fpp81IadDFGV-db
+o260766746885722|Main Street Church of the Living God|39.8624|-88.9561||2000 N Main St|Decatur|IL|62526|(217) 875-1633
+o260869461537797|Watson Baptist Church|39.0259|-88.5784|baptist|100 N Old Watson Rd|Watson|IL|62473|(217) 536-6226|http://www.watson-baptistchurch.com/
+o261850293210062|Crosspointe Community Church|39.8296|-88.9055|nondenom|34 S Country Club Rd|Decatur|IL|62521|(217) 429-5000|http://www.crosspointedecatur.com/
+o262183873481015|Mount Calvary Missionary Baptist Church|39.8035|-88.9537|baptist|2905 S Franklin Street Rd|Decatur|IL|62521|(217) 422-2113|http://mtcalvaryweb.org
+o263652617054725|New Horizons Church|39.0141|-88.8504||504 W Tower Rd|St Elmo|IL|62458|(618) 829-3712
+o263661487814161|Iglesia del Nazareno Nuevo Amanecer|39.1530|-88.5944||16236 N Nazarene Rd|Effingham|IL|62401|(231) 631-5417||||es
+o265290525109249|Apostolic Center Church|39.4664|-88.3639|pentecostal|1524 S 9th St|Mattoon|IL|61938|(217) 234-6361|http://www.apostoliccenter.org/
+o265945717313347|Lovington United Methodist Church|39.7141|-88.6328|methodist|241 S Broadway St|Lovington|IL|61937|(217) 873-4992|http://okawriverparish.org/sample-page/lovington-umc/
+o266616336113974|Central Baptist Church|39.7883|-88.9752|baptist|1275 Mt Gilead Rd|Decatur|IL|62521|(217) 615-1980|http://www.cbcdecatur.net/
+o267124586456170|Prairie View Baptist Church|39.7562|-88.7187|baptist|2423 500E|Lovington|IL|61937|(217) 873-2464|http://www.prairieviewbaptist.org/
+o267672928540580|Strasburg Christian Life Center|39.3522|-88.6210|baptist|109 N 1st St|Strasburg|IL|62465|(217) 343-6728|http://www.strasburgbaptistchurch.weebly.com
+o267760404616468|Sadorus UMC|39.9643|-88.3489|methodist|w 61872|Sadorus|IL|61872|(217) 898-8161
+o268260117674746|Pilgrim Lutheran Church|39.8644|-88.9735|lutheran|2155 N Oakland Ave|Decatur|IL|62526|(217) 877-2444|http://www.pilgrimlutherandecatur.org/
+o268786836338856|Summit Avenue Baptist Church|39.8594|-88.9876|baptist|1715 N Summit Ave|Decatur|IL|62526|(217) 428-6292
+o268989358410416|Home Church|39.4977|-88.1560||2350 Madison Ave|Charleston|IL|61920|(217) 345-7588|https://homechurchcharleston.com/
+o269656778321376|Crossover|39.4826|-88.3677||1111 Broadway Ave|Mattoon|IL|61938|(217) 258-7874|https://thecrossoverchurch.weebly.com/
+o270139298193396|Solid Rock Full Gospel Center|39.8563|-88.9413|pentecostal|1160 E Locust St|Decatur|IL|62521|(217) 428-3746
+o270285457833448|United Pentecostal Church|39.8618|-88.1640|pentecostal|1 S Pine St|Villa Grove|IL|61956|(217) 832-7071|http://www.upci.org
+o271060198530483|Greenup Pilgrim Holiness Church|39.2498|-88.1559|pentecostal|702 E Cumberland St|Greenup|IL|62428|(618) 506-0040
+o271133788213509|Brook of Life Church, Effingham, IL|39.1043|-88.5430||1901 S 4th St|Effingham|IL|62401|(217) 240-4472
+o2732343361577|Faithworks Church|39.4868|-88.2474|pentecostal|7700 N Co Rd 1200 E|Charleston|IL|61920|(803) 999-6757|http://www.faithworkschurch.org/
+o274068941151751|First General Baptist|39.8067|-88.8929|baptist|2825 S Baltimore Ave|Decatur|IL|62521|(217) 423-8359|http://www.firstgeneralbaptist.org
+o275101016472906|Metropolitan Baptist Church|39.8678|-88.9734|baptist|2339 N Oakland Ave|Decatur|IL|62526|(217) 877-0998|http://mbcokc.org
+o275244746150064|Moundford Free Methodist Church|39.8911|-88.9321|methodist|1803 E Mound Rd|Decatur|IL|62526|(217) 877-1577|https://www.moundfordfmc.org/
+o275883930365683|Shelbyville First Church of the Nazarene|39.4100|-88.8013|nazarene|701 W North 3rd St|Shelbyville|IL|62565|(217) 774-2825|http://www.shelbynaz.com/
+o275936800157857|Saint Isidore Church|39.6964|-88.7446||364 CR|Bethany|IL|61914|(217) 864-3467
+o276458378937351|Lake Land Church of Christ|39.4244|-88.3772|churchofchrist|3480 US-45|Mattoon|IL|61938|(217) 258-6065|http://lakelandchurchofchrist.org/
+o276511610226176|The Gathering Church|39.0612|-88.7476||113 N Main St|Altamont|IL|62411
+o276891316084302|Greater Mt. Olive Missionary Baptist Church|39.8593|-88.9842|baptist|1720 W Hunt St|Decatur|IL|62526|(217) 428-9628
+o27724864837189|St. Paul's Lutheran Church|39.8941|-88.9871|lutheran|1 Bachrach Ct|Decatur|IL|62526|(217) 423-6955|https://spldecatur.org/
+o277656328462679|ACTS Campus Ministry at EIU|39.4805|-88.1790||600 Lincoln Ave|Charleston|IL|61920|(217) 721-9975|http://actscampusministry.wordpress.com
+o28427914670159|The Fields Church|39.4887|-88.1547||2360 Shawnee Dr|Charleston|IL|61920|(217) 234-2795|https://thefields.church/
+o30619051905094|Solid Rock Chapel|39.6003|-88.5945||1213 E Jackson St|Sullivan|IL|61951|(217) 259-6736|http://www.srchapel.org/
+o3297862548260|Mt zion Christian church|39.7817|-88.8863||1125 Florian Ave|Mount Zion|IL|62549|(217) 864-4315|http://www.mtzcc.com
+o34402773020404|Iglesia del Nazareno - Arcola|39.6836|-88.2945||700 E Main St|Arcola|IL|61910|(217) 268-4653||||es
+o3560402291104|Strong Tower International Church|39.1043|-88.5431||1901 S 4th St #221|Effingham|IL|62401|(217) 693-6221|http://www.wearestrongtower.org/donate
+o35929888036054|Crossroads Community Church|39.4946|-88.1771|nondenom|411 Jackson Ave|Charleston|IL|61920|(217) 512-2044|http://www.crossroadscharleston.church/
+o3602323113193|Greenup First Southern Baptist Church|39.2425|-88.1629|baptist|101 US-40|Greenup|IL|62428|(217) 923-5556
+o37085866360065|Beecher City Church of Christ|39.1885|-88.7831|churchofchrist|206 N Wyandotte St|Beecher City|IL|62414|(618) 487-5149|http://bcchurchofchrist.com/
+o37195793493107|St Peters Ame Church|39.8367|-88.9566|methodist|515 S Church St|Decatur|IL|62522|(217) 423-5648|http://www.stpeter4dist.com/
+o37364318578294|Mt Zion Presbyterian Church|39.7716|-88.8747|presbyterian|345 W Main St|Mt Zion|IL|62549|(217) 864-2528|http://www.mtzpresbychurch.net/
+o38933469715255|Calvary Temple|39.8522|-88.9623||1075 N College St|Decatur|IL|62522|(217) 422-7727|http://calvarytemple.com
+o39277908982305|Passion Community Church|39.7882|-88.8713|nondenom|1515 N State Highway 121|Mt Zion|IL|62549|(217) 864-3300|http://www.passioncc.com/contact-us.html
+o39614287646421|Charleston Baptist Church|39.4672|-88.1872|baptist|2800 University Dr|Charleston|IL|61920|(217) 345-5081|http://Charlestonbaptistchurch.org/
+o40101793178668|Argenta Bridge Fellowship Church|39.9824|-88.8281||520 W Elm St|Argenta|IL|62501|(217) 795-4722|https://www.bridgefellowshipargenta.com/
+o40342026297112|First Southern Baptist Church|39.4896|-88.4023|baptist|3521 Dewitt Ave|Mattoon|IL|61938|(217) 234-8314|http://fsbcmattoon.com/
+o41404398189178|University Baptist Church|39.4673|-88.1825|baptist|2831 Whitetail Dr|Charleston|IL|61920|(217) 345-0688|http://www.university-baptist.org
+o41724695984165|Forward in Faith Evangelistic Ministries|39.9027|-88.9563||4415 N Water St|Decatur|IL|62526|(217) 859-2716
+o43366014075667|First Congregational United Church of Christ|39.8849|-88.9652|ucc|3465 N MacArthur Rd|Decatur|IL|62526|(217) 877-2216|http://www.firstchurchdecatur.com
+o43406828301228|Transformation Church - Saint Elmo|39.0242|-88.8509||100 S Olive St|St Elmo|IL|62458|(217) 600-3520|https://www.transformstelmo.org/
+o44071819045370|Illinois Full Gospel Baptist Church Fellowship|39.8579|-88.9471|pentecostal|1567 N Clinton St|Decatur|IL|62526|(217) 475-2364
+o46382562926004|Kemp Church of Christ|39.6962|-88.1878|churchofchrist|128 W Kemp St|Arcola|IL|61910|(217) 268-3720|http://www.church-of-christ.org
+o46524402373442|Northwest Christian Church|39.8543|-88.9952||1306 N Stanley Ave|Decatur|IL|62526|(217) 429-4278|http://www.nwcchurch.org/
+o47239834705006|Grace Baptist Church|39.8898|-88.9549|baptist|3770 N Water St|Decatur|IL|62526|(217) 877-0009|http://www.gbcdecatur.com/
+o48907035267081|First Presbyterian Church|39.1279|-88.5497|presbyterian|600 W Temple Ave|Effingham|IL|62401|(217) 342-6272|http://effinghampresbyterian.org/
+o49663382714001|Destination Church|39.4839|-88.1737||1505 7th St|Charleston|IL|61920|(217) 280-8081|https://destinationchurch217.org/
+o49821852331536|Hidalgo Baptist Church|39.1559|-88.1478|baptist|213 E Harrison St|Hidalgo|IL|62432|(618) 793-2042
+o51211419828668|New Beginnings Apostolic Church|39.5968|-88.6066|pentecostal|311 S Washington St|Sullivan|IL|61951|(217) 728-8134|http://nbacsullivan.org/
+o51545323041878|Shiloh Missionary Baptist Church|39.8584|-88.9718|baptist|1060 W Division St|Decatur|IL|62526|(217) 428-6882|https://www.sbc.net/
+o51845357651471|Life Builders Church|39.8758|-88.9672||833 W Pershing Rd|Decatur|IL|62526|(217) 877-7224|http://www.lifebuilderscog.org/
+o56759358753793|First Assembly of God|39.4060|-88.8100|pentecostal|108 S Oak St|Shelbyville|IL|62565|(217) 774-3277|http://www.firstag62565.org/
+o5788367011619|St. Paul's ELCA Lutheran Church - Shelbyville IL|39.4038|-88.8086|lutheran|1300 W South 3rd St|Shelbyville|IL|62565|(217) 774-2015
+o58844213432470|Faith Life Family Church|39.6976|-88.9900||2199 W Ridlen Rd|Macon|IL|62544|(217) 767-3161
+o59362119311015|Bourbon baptist church|39.7445|-88.3788|baptist|626 N County Rd 475 E|Tuscola|IL|61953
+o60259899629430|North Side Baptist Church|39.5021|-88.1773|baptist|414 N 5th St|Charleston|IL|61920|(217) 345-2687|https://nsbcweatherford.com
+o60487066917504|Old State Road Christian Church|39.4971|-88.2166||13982 Old State Rd|Charleston|IL|61920|(217) 345-3003|http://www.disciplesofchrist.org/
+o62798966773034|Antioch Missionary Baptist Church|39.8917|-88.9637|baptist|530 W Mound Rd|Decatur|IL|62526|(217) 875-1730|http://Antiochdecatur.org/
+o63636536222740|Cornerstone Baptist Church Villa Grove Illinois|39.8641|-88.1618|baptist|10 W Jefferson Ave|Villa Grove|IL|61956|(217) 218-9057|http://cornerstonebaptistchurch.us/
+o64440636371292|St John Baptist Church|39.8346|-88.9354|baptist|1602 E Moore St|Decatur|IL|62521|(217) 423-2520|http://stjohnbaptistchurch.org
+o64497840500801|Deliverance God's Place|39.8660|-88.9433|pentecostal|1110 Curtis Ave|Decatur|IL|62526|(217) 422-3692
+o67766527981012|Westervelt Christian Church|39.4794|-88.8594|||Shelbyville|IL|62565
+o68269636858525|Findlay United Methodist Church|39.5209|-88.7533|methodist|201 E South 1st St|Findlay|IL|62534
+o69671762048007|New Life Tabernacle Church|39.4949|-88.1780||324 Monroe Ave|Charleston|IL|61920|(217) 356-5433
+o70668166683997|Liberty Life Church|39.4836|-88.3672||1101 Prairie Ave|Mattoon|IL|61938|(217) 235-1889|http://www.llcmattoon.org/
+o70995536877484|Oreana Christian Church|39.9367|-88.8746||500 W South St|Oreana|IL|62554|(217) 468-2133|http://www.OreanaChristianChurch.com/
+o72063075452217|Pesotum United Methodist Church|39.9129|-88.2711|methodist|201 E Madison St|Pesotum|IL|61863|(217) 369-8688|https://umcpesotum.weebly.com/
+o72304341400749|Parkville United Methodist Church|39.8914|-88.3609|methodist|539 County Road 100 N|Sadorus|IL|61872|(217) 898-8161|http://parkvilleumc.org
+o72692920907288|Christ First Church|39.4669|-88.1636||1706 Community Dr|Charleston|IL|61920|(217) 345-2823|http://christfirstcharleston.church/
+o73559809512223|Kingdom Driven Church|39.4770|-88.3751||606 S 17th St|Mattoon|IL|61938|(217) 259-4201|http://kingdomdrivenchurch.org/
+o75750000717173|South Shores Christian Church|39.8120|-88.9538||130 Bristol Dr|Decatur|IL|62521|(217) 428-5683|http://www.SouthShores.net/
+o76122327174495|Pathway Chapel of Gays IL|39.4594|-88.4912|||Gays|IL|||http://www.pathwaychapel.net/
+o78753168451752|The Revival Church|39.4875|-88.3867||2520 Shelby Ave|Mattoon|IL|61938|(217) 712-1608|http://revivalmattoon.org/
+o79055477059700|Grace Bible Church|39.7995|-88.7888|nondenom|9892 Bentonville Rd|Argenta|IL|62501||https://www.youtube.com/channel/UCYRoxp1C8qu6w-Nf8wpC--g
+o81109188406080|Oak Grove Church of the Nazarene|39.8612|-88.9866|nazarene|1890 W Garfield Ave|Decatur|IL|62526|(217) 423-2929|http://nazarene.org/
+o8150298012945|Holy Family Parish|39.8125|-88.9520|catholic|2400 S Franklin Street Rd|Decatur|IL|62521|(217) 423-6223|http://decaturholyfamily.com/
+o81801850506518|Heartland Community Church|39.8851|-88.9002|nondenom|3253 N Brush College Rd|Decatur|IL|62521|(217) 877-9529|https://theCross.life/
+o83244784107729|Mattoon Faith Fellowship|39.4879|-88.3687||1205 Moultrie Ave|Mattoon|IL|61938|(217) 235-4555
+o84962792450385|Boiling Springs Church of God|39.8843|-88.9969|pentecostal|2350 Boiling Springs Rd|Decatur|IL|62526|(217) 877-1221|http://www.boilingspringscog.org/
+o86160552686660|Church of Jesus Christ|39.8148|-88.9464||125 S Shores Dr|Decatur|IL|62521|(940) 536-3099
+o87291758656478|Wesley United Methodist Church|39.8537|-88.8973|methodist|3800 E Cerro Gordo St|Decatur|IL|62521|(217) 429-2113|http://www.umc.org/
+o87760870303880|Mattoon Christian Church|39.4845|-88.3781||221 N 19th St|Mattoon|IL|61938|(217) 234-3777|https://www.worthyofpraise.org
+o88083239934839|Island Grove Baptist Church|39.4859|-88.1947|baptist|8596 N 1000th St|Martinsville|IL|62442|(217) 382-4774
+o88596608604326|Family Worship Center|39.4543|-88.3093||5475 Lerna Rd|Mattoon|IL|61938|(217) 234-6022|http://www.myfamilyworshipcenter.com/
+o89487934849903|St John's Episcopal Church|39.8460|-88.9570|episcopal|130 W Eldorado St|Decatur|IL|62522|(217) 428-4461|https://www.stjohnsepiscopaldecatur.com/
+o91211376395801|Galilee Baptist Church|39.8869|-88.8774|baptist|3470 N Christmas Tree Rd|Decatur|IL|62521|(217) 875-7558|http://www.galileedecatur.com
+o91735533872707|Christway Pentecostal Apostolic Church|39.8443|-88.9363|pentecostal||Decatur|IL||(217) 521-4952
+o9217063815364|First Church of God|39.7155|-88.6360|pentecostal|301 W State St|Lovington|IL|61937|(217) 873-4749|http://www.churchfinder.com/churches/il/lovington/first-church-god
+o92253053777659|Decatur House of Prayer|39.8613|-88.9727||1920 N Oakland Ave|Decatur|IL|62526|(217) 330-8123|http://www.Decaturhop.org/
+o92567991244848|Woodbury Country Church|39.3766|-88.3045||147 County Road 950 E|Montrose|IL|62445
+o94355958140297|United Presbyterian Church|39.3202|-88.4503|presbyterian|704 Locust Ave|Neoga|IL|62447|(217) 895-3924|https://sites.google.com/site/unitedpresbyterianchurchneoga/
+o94366703267397|First Baptist Church|39.9061|-88.9797|baptist|1320 Arbor Dr|Decatur|IL|62526|(217) 875-8034|http://decatur-church.com/
+o95010487611233|Embarra River District UMC|39.1042|-88.5430|methodist|1901 S 4th St #236|Effingham|IL|62401|(217) 347-3915
+o9579191367248|New Beginnings Church|39.5400|-88.1373||18108 E County Road 1140N|Charleston|IL|61920|(217) 549-6292
+o9601696239559|Jasper Street Church of Christ|39.8517|-88.9404|churchofchrist|950 N Jasper St|Decatur|IL|62521|(217) 423-2823|http://www.church-of-christ.org
+o96464081507443|Greenup United Methodist Church|39.2482|-88.1652|methodist|201 N Kentucky St|Greenup|IL|62428|(316) 530-3182|http://umc.org
+o97721448928214|Falmouth United Methodist Church|39.0556|-88.1453|methodist|12301 E Falmouth Rd|Newton|IL|62448|(618) 783-3528
+o99629008313832|Bethlehem Lutheran Church|39.0055|-88.7675|lutheran|6351 N 200th St|Altamont|IL|62411|(618) 483-6756|http://www.bethlehemaltamont.org/
+o99752980469408|Miracle Temple COGIC|39.8580|-88.8878|pentecostal|1290 N Hillcrest Dr|Decatur|IL|62526|(217) 428-4999
+o99884635493052|Long Creek United Methodist Church|39.8099|-88.8416|methodist|6890 Firehouse Rd|Decatur|IL|62521|(217) 864-5261|http://Longcreekumc.com/
 w1010063058|Hunt City Congregational Christian Church|39.0499|-88.0241|ucc|18953 East South|Hunt City|IL|62480|(618) 554-2335||Su 10:00-11:00
-w1095253044|First Christian Church|39.8713|-88.1598|disciples||Villa Grove|IL
-w1095338841|Sacred Heart Catholic Church|39.8648|-88.1644|catholic||Villa Grove|IL
+w1095253044|First Christian Church|39.8713|-88.1598|disciples|701 N Sycamore St|Villa Grove|IL|61956|(217) 832-5231|http://www.fccvg.com/
+w1095338841|Sacred Heart Catholic Church|39.8648|-88.1644|catholic|208 N Pine St|Villa Grove|IL|61956|(217) 832-8352|http://sacred-hearts.org
 w1095392014|Victory Church|39.8009|-88.1636||100 East 2nd Street|Camargo|IL|61919|(217) 832-8398|https://victorychurch.life/|Su 10:00
 w1095421167|Camargo United Methodist Church|39.7996|-88.1629|methodist|103 East Main Street|Camargo|IL|61919|(217) 832-9388|https://www.umc.org/en/find-a-church/church?id=001Um00000PFBOCIA5|Su 09:00,10:30
 w1096974670|Mount Gilead United Methodist Church|39.7451|-88.1956|methodist||Tuscola|IL
 w1098102951|Wesley Chapel|39.7724|-88.0167|||Newman|IL
-w1102208464|Hindsboro Christian Church|39.6816|-88.1338|||Hindsboro|IL
-w1104793291|Oakland Christian Church|39.6560|-88.0281|||Oakland|IL
-w121547460|Marshall Avenue Christian Church|39.4772|-88.3864|||Mattoon|IL
+w1102208464|Hindsboro Christian Church|39.6816|-88.1338|methodist|310 Indiana St|Hindsboro|IL|61930|(217) 346-2951|https://www.igrc.org/
+w1104793291|Oakland Christian Church|39.6560|-88.0281||25 W Montgomery St|Oakland|IL|61943|(217) 346-2256|http://www.oaklandchristianchurch.org
+w121547460|Marshall Avenue Christian Church|39.4772|-88.3864||620 S 26th St|Mattoon|IL|61938|(217) 234-2519|https://marshallavecc.weebly.com/
 w121547505|Full Gospel Tabernacle|39.4771|-88.3893|pentecostal||Mattoon|IL
-w1230402880|Grace United Methodist Church|39.8503|-88.9569|methodist|901 North Mai. Street|Decatur|IL|62526
+w1230402880|Grace United Methodist Church|39.8503|-88.9569|methodist|901 North Mai. Street|Decatur|IL|62526|(217) 429-5374|http://www.decaturgrace.org
 w1270208178|Sacred Heart Church|39.1194|-88.5570|catholic|405 South Henrietta Street|Effingham|IL|62401|(217) 347-7177|https://www.sheff.org/|Mo-Th 08:30; Sa 16:00; Su 08:30, 10:30
-w1271509955|First Christian Church|39.4052|-88.7939|disciples||Shelbyville|IL
+w1271509955|First Christian Church|39.4052|-88.7939|disciples|202 S Broadway St|Shelbyville|IL|62565|(217) 774-2667|http://www.firstccshelbyville.org/
 w1272954801|Saint Francis of Assisi Church|39.1322|-88.4711|catholic|203 East Main Street|Teutopolis|IL|62467|(217) 961-6404|https://stfrancischurch.com/|Su 06:30,08:30,10:30; Mo,Th 06:30; Tu-We,Fr 06:30,08:00; Sa 16:30
 w1293409774|New Hope Church|39.1428|-88.5596||2210 North Raney Street|Effingham|IL|62401|(217) 342-3020|https://newhopechurch.cc/effingham|Su 08:45, 10:30
 w1307769383|Unity Chapel|39.4666|-88.2211|||Charleston|IL
 w130788963|Immaculate Conception Church|39.4854|-88.3798|catholic|320 North 21st Street|Mattoon|IL|61938|(217) 235-0539|https://mattoonimmaculateconception.org/
-w1315819207|First Christian Church|39.8067|-88.2839|disciples|300 East Northline Road|Tuscola|IL|61953
+w1315819207|First Christian Church|39.8067|-88.2839|disciples|300 East Northline Road|Tuscola|IL|61953|(217) 253-2394|http://www.fcctuscola.com/
 w1315821947|Immanuel Lutheran Church|39.8066|-88.2799|lutheran|600 East North Line Road|Tuscola|IL|61953|(217) 253-4341|https://immanueltuscola.org/|We 18:00; Su 09:00
 w1315827622|Tuscola United Methodist Church|39.8070|-88.2721|methodist|901 North Prairie Street|Tuscola|IL|61953|(217) 253-4232|https://www.tuscolaumc.org/|Su 10:00
-w1367394155|Annunciation Greek Orthodox Church|39.8466|-88.9588|orthodox|570 North Union Street|Decatur|IL||(217) 803-0149|https://www.annunciationdecatur.org/
+w1367394155|Annunciation Greek Orthodox Church|39.8466|-88.9588|orthodox|570 North Union Street|Decatur|IL|62522|(217) 803-0149|https://www.annunciationdecatur.org/
 w1374236937|First Baptist Church|39.1196|-88.5444|baptist|213 West Fayette Avenue|Effingham|IL|62401|(217) 342-3976|https://fbceffingham.com/|Su 10:00
-w1374272607|First Christian Church of Effingham|39.1289|-88.5578|nondenom|901 North Henrietta Street|Effingham|IL|62401||https://fcceffingham.com/|Su 10:00
+w1374272607|First Christian Church of Effingham|39.1289|-88.5578|nondenom|901 North Henrietta Street|Effingham|IL|62401|(217) 342-6797|https://fcceffingham.com/|Su 10:00
 w1374314011|Cornerstone Christian Church|39.0715|-88.5465|nondenom|3600 South Banker Street|Effingham|IL|62401|(217) 342-6770|https://effinghamcornerstone.net/|Su 09:00
 w1374317613|Crossroots Church|39.0823|-88.5466|pentecostal|3200 South Banker Street|Effingham|IL|62401|(217) 536-6099|https://crossroots.church/|Su 10:00
-w1376171139|Calvary Baptist Church|39.1204|-88.5492|baptist|600 West Fayette Avenue|Effingham|IL|62401
-w1419068020|Knobs Baptist Church|39.4322|-88.9740|baptist||Tower Hill|IL
+w1376171139|Calvary Baptist Church|39.1204|-88.5492|baptist|600 West Fayette Avenue|Effingham|IL|62401|(217) 342-6671|http://www.calvarybaptisteffingham.org/
+w1419068020|Knobs Baptist Church|39.4322|-88.9740|baptist|1486N 900 E|Tower Hill|IL|62571|(217) 567-3290|http://www.knobsbaptistchurch.com/
 w1452207957|Saint Marys Church|39.5509|-88.8091|||Todds Point|IL
 w1466371837|Grace United Methodist Church|39.3217|-88.4535|methodist|752 Walnut Avenue|Neoga|IL|62447|(217) 895-2809|https://neogagrace.com/|Su 10:30
 w1466371839|St. Mary of the Assumption|39.3209|-88.4539|catholic|670 Walnut Avenue|Neoga|IL|62447|(217) 895-2166|https://dio.org/view/parish-directory/entry/342/|Su 18:00
-w1466371840|Christ Fellowship Church|39.3225|-88.4531|pentecostal|808 Walnut Avenue|Neoga|IL|62447|(217) 621-9711
+w1466371840|Christ Fellowship Church|39.3225|-88.4531|pentecostal|808 Walnut Avenue|Neoga|IL|62447|(217) 621-9711|http://www.upci.org
 w1466371841|First Christian Church of Neoga|39.3192|-88.4512|disciples|190 East 6th Street|Neoga|IL|62447|(217) 895-3930|https://www.fccneoga.org/|Su 10:00
-w149488717|The Fields Church|39.4921|-88.3350|||Mattoon|IL
-w1509366574|Harmon Chapel|39.1564|-88.2616|||Woodbury|IL
+w149488717|The Fields Church|39.4921|-88.3350||900 E Dewitt Ave|Mattoon|IL|61938|(217) 234-2795|http://TheFields.Church/kids
+w1509366574|Harmon Chapel|39.1564|-88.2616|methodist|5997 E 2100th Ave|Woodbury|IL|62445
 w1536434667|First Christian Church of Decatur|39.8818|-88.9631|nondenom|3350 North Macarthur Road|Decatur|IL|62526|(217) 875-3350|https://www.firstdecatur.org/
 w1539357109|Union Chapel|39.7690|-88.5109|||Arthur|IL
 w1587192988|Harmony Friends Church|39.2799|-88.1476|quaker||Greenup|IL
-w169261166|Buck Grove Church|39.4096|-88.3518|||Lerna|IL
+w169261166|Buck Grove Church|39.4096|-88.3518|nondenom|2377 N County Rd 650 E|Lerna|IL|61938|(217) 258-6355|http://www.buckgrovechurch.org/
 w169344797|Etna United Methodist Church|39.3890|-88.4198|methodist||Paradise|IL
-w171247698|Good Prospect Cumberland Presbyterian Church|39.3745|-88.3483|presbyterian||Lerna|IL
-w191980173|Immanuel Lutheran Church|39.4780|-88.1717|lutheran||Charleston|IL
-w220399932|Emmanuel Baptist|39.8299|-88.8935|baptist||Decatur|IL
-w260655008|Walnut Grove Church|39.6231|-88.2329|||Humboldt|IL
-w263444997|Saint Pauls Church|39.5507|-88.3041|||Humboldt|IL
-w289107377|Oakland United Methodist Church|39.6567|-88.0267|methodist||Oakland|IL
+w171247698|Good Prospect Cumberland Presbyterian Church|39.3745|-88.3483|presbyterian|301 Trilla Rd|Lerna|IL|62469|(217) 234-8529
+w191980173|Immanuel Lutheran Church|39.4780|-88.1717|lutheran|902 Cleveland Ave|Charleston|IL|61920|(217) 345-3008|http://immanuelcharleston.com/
+w220399932|Emmanuel Baptist|39.8299|-88.8935|baptist|1255 S Lake Ridge Ave|Decatur|IL|62521|(217) 428-3541|https://www.esbcdecatur.com/
+w260655008|Walnut Grove Church|39.6231|-88.2329||12930 E County Rd 1700 N|Humboldt|IL|61910|(217) 856-2155|http://www.walnutgrovecc.org/
+w263444997|Saint Pauls Church|39.5507|-88.3041|lutheran|8975 E Co Rd 1200 N|Humboldt|IL|61938|(217) 234-9880
+w289107377|Oakland United Methodist Church|39.6567|-88.0267|methodist|13 E Washington St|Oakland|IL|61943|(217) 346-2951|http://www.oaklandumc.com/
 w297680921|Quinn Chapel|39.6222|-88.4144|||Arthur|IL
 w303884811|Newman Catholic Center|39.4755|-88.1758|catholic|500 Roosevelt Avenue|Charleston|IL|61920|(217) 348-0188|https://www.eiunewman.org/|Su 20:00; Tu,Th 17:00
 w304935121|North Union Church|39.5400|-88.1372|||Charleston|IL
-w378754390|Pleasant Grove Baptist Church|39.5856|-88.4145|baptist||Mattoon|IL
+w378754390|Pleasant Grove Baptist Church|39.5856|-88.4145|baptist|14447 Cooks Mills Rd|Mattoon|IL|61931|(217) 234-9544|http://www.abc-usa.org/
 w391101847|Antioch Baptist Church|39.6814|-88.0291|baptist||Oakland|IL
 w392875811|Mount Zion Church|39.5676|-88.4609|||Allenville|IL
 w394741466|Zoar Church|39.5717|-88.4432|||Mattoon|IL
-w396044874|First Christian Church|39.4946|-88.1771|disciples||Charleston|IL
+w396044874|First Christian Church|39.4946|-88.1771|disciples|411 Jackson Ave|Charleston|IL|61920|(217) 345-2823|http://1christianchurch.org
 w396044914|Pilgrim Holiness Christian Church|39.4948|-88.1778|pentecostal||Charleston|IL
-w396044917|First Presbyterian Church|39.4965|-88.1746|presbyterian||Charleston|IL
-w439589449|Christ Tabernacle|39.2194|-88.9877|pentecostal|10 South Myers Avenue|Herrick|IL|62431
-w444342389|Herrick Baptist Church|39.2222|-88.9851|baptist|Broadway|Herrick|IL|62431
-w444342563|Herrick Christian Church|39.2163|-88.9822|churchofchrist||Herrick|IL
-w467155804|St. Rose of Lima Catholic Church|39.1674|-88.3787|catholic||Woodbury|IL
-w467158089|United Methodist Church|39.1649|-88.3831|methodist||Woodbury|IL
+w396044917|First Presbyterian Church|39.4965|-88.1746|presbyterian|311 7th St|Charleston|IL|61920|(217) 345-2335|http://www.charlestonpcusa.org/
+w439589449|Christ Tabernacle|39.2194|-88.9877|pentecostal|10 South Myers Avenue|Herrick|IL|62431|(618) 428-5600|http://christtab.com/
+w444342389|Herrick Baptist Church|39.2222|-88.9851|baptist|Broadway|Herrick|IL|62431|(618) 428-5400
+w444342563|Herrick Christian Church|39.2163|-88.9822|churchofchrist|30 South St Box 266|Herrick|IL|62431|(618) 428-5294|https://podpoint.com/first-christian-church-of-herrick-podcast
+w467155804|St. Rose of Lima Catholic Church|39.1674|-88.3787|catholic|301 N Spring Creek Rd|Woodbury|IL|62445|(217) 924-4337
+w467158089|United Methodist Church|39.1649|-88.3831|methodist|311 Oak Ave|Woodbury|IL|62445|(217) 924-4286|http://www.umc.org/
 w473649438|Living Hope Fellowship Church|39.8641|-88.1625|||Villa Grove|IL
-w498920377|Saint Charles Borromeo Church|39.4968|-88.1724|||Charleston|IL
+w498920377|Saint Charles Borromeo Church|39.4968|-88.1724|catholic|921 Madison Ave|Charleston|IL|61920|(217) 345-3332|http://www.saintcharleschurch.org/
 w498972990|First Apostolic Church|39.5017|-88.1817|pentecostal||Charleston|IL
-w499135781|Central Christian Church|39.4849|-88.1983|||Charleston|IL
-w500562718|Church of God|39.4911|-88.1408|pentecostal||Charleston|IL
+w499135781|Central Christian Church|39.4849|-88.1983||915 W Lincoln Ave|Charleston|IL|61920|(217) 273-6807|http://www.centralchristianonline.com/
+w500562718|Church of God|39.4911|-88.1408|pentecostal|17996 Harrison St Rd|Charleston|IL|61920|(217) 345-2794
 w501462064|Life In Christ Fellowship Church|39.4868|-88.2474|nondenom|7700 N County Rd 1200E|Charleston|IL|61920
 w509974914|Lower Ash Grove Church|39.3478|-88.5606|||Strasburg|IL
-w543945359|St. John's Lutheran Church|39.8722|-88.9609|lutheran||Decatur|IL
-w545371773|First Penecostal Church|39.7071|-88.4648|||Arthur|IL
+w543945359|St. John's Lutheran Church|39.8722|-88.9609|lutheran|2727 N Union St|Decatur|IL|62526|(217) 875-3656|https://www.stjohnsdecatur.com/
+w545371773|First Penecostal Church|39.7071|-88.4648|pentecostal|320 Surrey Ln|Arthur|IL|61911|(217) 543-3024|http://www.facarthur.org/
 w545374395|Arthu Mennonite Church|39.7150|-88.4652|mennonite||Arthur|IL
 w546204302|Decatur Christian School|39.9344|-88.9527||137 South Grant Street|Forsyth|IL
-w546233266|First Church of the Nazarene|39.9106|-88.9776|nazarene||Decatur|IL
-w546412602|Our Redeemer Lutheran Church|39.9341|-88.9576|lutheran||Forsyth|IL
+w546233266|First Church of the Nazarene|39.9106|-88.9776|nazarene|1177 W Hickory Point Rd|Decatur|IL|62526|(217) 875-0616|https://www.D1naz.com/
+w546412602|Our Redeemer Lutheran Church|39.9341|-88.9576|lutheran|155 W Forsyth Rd|Forsyth|IL|62535|(217) 877-2967|http://www.ourredeemerlutheranchurchforsyth.org
 w548166830|Piling Chapel|39.8426|-88.9756|||Decatur|IL
-w548260284|Westminster Presbyterian Church|39.8415|-88.9784|presbyterian||Decatur|IL
-w553849439|Open Door Baptist|39.2714|-88.2338|baptist||Toledo|IL
-w568600545|Second Church of God|39.8600|-88.9178|pentecostal||Decatur|IL
-w568602588|Calvary Southern Baptist Church|39.8206|-88.9118|baptist|1833 South Country Club Road|Decatur|IL|62521|(217) 429-1954
+w548260284|Westminster Presbyterian Church|39.8415|-88.9784|presbyterian|1360 W Main St|Decatur|IL|62522|(217) 428-6603|http://www.wpcdecatur.org
+w553849439|Open Door Baptist|39.2714|-88.2338|baptist||Toledo|IL|||http://opendoorbaptist.com/
+w568600545|Second Church of God|39.8600|-88.9178|pentecostal|2670 E Division St|Decatur|IL|62526|(217) 428-6161
+w568602588|Calvary Southern Baptist Church|39.8206|-88.9118|baptist|1833 South Country Club Road|Decatur|IL|62521|(217) 429-1954|http://www.logosdecatur.org/
 w638631688|Shumway United Methodist Church|39.1862|-88.6559|methodist|204 North West Street|Shumway|IL|62461
-w638632191|Trinity Lutheran Church|39.1851|-88.6547|lutheran|206 West Main Street|Shumway|IL|62461|(217) 868-5156
+w638632191|Trinity Lutheran Church|39.1851|-88.6547|lutheran|206 West Main Street|Shumway|IL|62461|(217) 868-5156|http://www.shumwaytlc.com/
 w638660746|Faith Lutheran Church|39.1827|-88.6616|lutheran|7707 IL-33|Shumway|IL|62461|(217) 868-5484|http://faithlutheranchurchshumway.org
 w638759269|St Mary's Roman Catholic Church|39.1803|-88.6540|catholic||Shumway|IL|62461|(217) 868-2752|http://stmarysshumway.org
 w640088385|Harvest Bible Chapel Decatur|39.8205|-88.9148||2710 East Lost Bridge Road|Decatur|IL|62521|(217) 413-0553|https://www.harvestdecatur.org/
@@ -319,13 +590,13 @@ w641113022|Church of God in Christ|39.8371|-88.9540|pentecostal|217 East Decatur
 w662964487|Faith Baptist Church|39.8035|-88.9669|baptist|875 West Grove Road|Decatur|IL|62521|(217) 429-2121|https://www.faithofdecatur.org/
 w666145281|Christ Lutheran Church|39.8296|-88.9053|lutheran||Decatur|IL
 w666162894|Salem Baptist Church|39.8064|-88.9979|baptist|2650 South Taylorville Road|Decatur|IL|62521|(217) 422-4274|https://www.sbcdecatur.com/
-w666185204|Maranatha Assembly of God|39.8137|-88.9629|pentecostal|555 West Imboden Drive|Decatur|IL|62521|(217) 423-2452
+w666185204|Maranatha Assembly of God|39.8137|-88.9629|pentecostal|555 West Imboden Drive|Decatur|IL|62521|(217) 423-2452|http://decaturmaranatha.church/
 w669418384|Fairview Church|39.0387|-88.9190|||Brownstown|IL
 w669449153|United Church|39.0915|-88.9080|||Saint Elmo|IL
-w671587555|Church of the Living God|39.8384|-88.9526||400 South Franklin Street|Decatur|IL|62523|(217) 422-2032|https://ctlgcwff.org/
+w671587555|Church of the Living God|39.8384|-88.9526|pentecostal|400 South Franklin Street|Decatur|IL|62523|(217) 422-2032|https://ctlgcwff.org/
 w676042020|Hillside Bethel Tabernacle|39.8283|-88.8980||3575 East Greenhill Road|Decatur|IL|62521|(217) 429-5590|http://hillsidebethel.blogspot.com/
 w707431069|Antioch Christian Church|39.8182|-88.8722||5409 East U.S. Route 36|Decatur|IL|62521|(217) 864-3444|https://accdecatur.org/
-w776028410|GT Church|39.8391|-88.9128|||Decatur|IL
-w837910050|Saint Paul Lutheran Church|39.9647|-88.3452|lutheran|101 East Church Street|Sadorus|IL|61872|(217) 598-2259||Su 10:45
+w776028410|GT Church|39.8391|-88.9128||500 S 27th St|Decatur|IL|62521|(217) 233-8400|https://www.gtchurch.com/
+w837910050|Saint Paul Lutheran Church|39.9647|-88.3452|lutheran|101 East Church Street|Sadorus|IL|61872|(217) 598-2259|http://stpaulsadorus.com/|Su 10:45
 w859757489|First Baptist Church of Tolono|39.9867|-88.2637|baptist|204 West Holden Street|Tolono|IL|61880|(217) 485-8710|https://www.fbct.net/|Su 10:00
 w863072600|Tolono United Methodist Church|39.9875|-88.2590|methodist|301 North Bourne Street|Tolono|IL|61880|(217) 485-3610|https://www.umc.org/en/find-a-church/church?id=001Um00000PFMnOIAX|Su 10:30

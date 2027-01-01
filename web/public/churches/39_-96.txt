@@ -1,35 +1,35 @@
 n13184613437|Capital City Church Topeka|39.0851|-95.6781|||Topeka|KS|||https://www.capcitytopeka.org/
 n13669496262|Saint Simon Chapel|39.0501|-95.6852|episcopal||Topeka|KS
-n14124524845|Mayetta Christian Church|39.3393|-95.7215||202 East Jones Street|Mayetta|KS
+n14124524845|Mayetta Christian Church|39.3393|-95.7215||202 East Jones Street|Mayetta|KS|66509|(785) 966-2611|https://www.mayettachristianchurch.org
 n14127357764|St. Francis Xavier|39.3368|-95.7210|catholic|301 East James Street|Mayetta|KS|66509|(785) 364-3262
-n358041890|Short Creek Church|39.5108|-95.0039|||Lewis and Clark Village|MO
+n358041890|Short Creek Church|39.5108|-95.0039|baptist|36450 Brown Rd|Lewis and Clark Village|MO|64484|(816) 579-5733|http://www.inallthingspray.org/biblepathway&id=17
 n358043129|Sugar Creek Church|39.5564|-95.0011|||Rushville|MO
-n358046122|Woodville Church|39.9900|-95.0853|||Oregon|MO
+n358046122|Woodville Church|39.9900|-95.0853|||Oregon|MO|||https://www.churchangel.com/church/Woodville-Presbyterian-Church-400088.htm
 n358047128|Lewis and Clark Church|39.5531|-95.0446|||Lewis and Clark Village|MO
 n358626348|Apostolic Church|39.9283|-95.9194|pentecostal||Bern|KS
 n358626376|Pleasant Hill Church|39.9431|-95.6480|||Morrill|KS
 n358626580|American Church|39.8558|-95.6858|||Fairview|KS
-n358626600|Upper Wolf Church|39.7694|-95.3869|||Robinson|KS
+n358626600|Upper Wolf Church|39.7694|-95.3869|lutheran|1803 Sumac Rd|Robinson|KS|66532|(785) 544-6831
 n358626657|Burr Oak Church|39.8670|-95.0077|||Saint Joseph|KS
-n358626882|Zion Church|39.7289|-95.4341|||Everest|KS
+n358626882|Zion Church|39.7289|-95.4341|lutheran|1521 Prairie Rd|Everest|KS|66424|(785) 548-7572|http://zionlutheraneverest.org/about.html
 n358626903|Jordan Creek Church|39.6814|-95.1591|||Doniphan|KS
 n358626914|Saint Johns Church|39.6403|-95.0852|||Doniphan|KS
 n358626935|Christ Church|39.7264|-95.0216|||Troy|KS
 n358627104|Pleasant Grove Church|39.5664|-95.7794|||Netawaka|KS
-n358632299|Saint Johns Church|39.4044|-95.1430|||Easton|KS
-n358632314|Round Prairie Church|39.3981|-95.0675|||Leavenworth|KS
+n358632299|Saint Johns Church|39.4044|-95.1430|lutheran|34771 243rd St|Easton|KS|66020|(913) 773-8591|https://www.lcms.org/
+n358632314|Round Prairie Church|39.3981|-95.0675||21104 Edwards Dr|Leavenworth|KS|66020|(913) 297-9876|http://roundprairiecc.com/
 n358632330|Mount Gillian Church|39.4483|-95.0672|||Leavenworth|KS
-n358632337|Our Lady of the Snows Church|39.3467|-95.8961|catholic||Holton|KS
+n358632337|Our Lady of the Snows Church|39.3467|-95.8961|catholic|5971 166th Rd|Holton|KS|66509|(785) 364-3262
 n358632353|Pottawatomie Mission Church|39.3075|-95.7761|||Mayetta|KS
 n358632382|United Brethren Church|39.2850|-95.5711|mennonite||Rock Creek|KS
 n358632410|Hebron Church|39.2894|-95.2091|||Winchester|KS
-n358632419|High Prairie Church|39.2536|-95.0122|||Leavenworth|KS
-n358632431|Friends Church|39.2531|-95.1236|quaker||Leavenworth|KS
+n358632419|High Prairie Church|39.2536|-95.0122||26480 187th St|Leavenworth|KS|66048|(913) 727-1576|http://www.highprairiechurch.org
+n358632431|Friends Church|39.2531|-95.1236|quaker|26452 235th St|Leavenworth|KS|66054
 n358632445|Bathel Church|39.2847|-95.0772|||Leavenworth|KS
 n358632652|Midway Chapel|39.1581|-95.3664|||Oskaloosa|KS
 n358632658|Bethel Church|39.1919|-95.3669|||Oskaloosa|KS
 n358632663|Central Chapel|39.2383|-95.2543|||Oskaloosa|KS
-n358632666|Stanwood Church|39.1578|-95.1807|||McLouth|KS
+n358632666|Stanwood Church|39.1578|-95.1807|quaker|6197 259th St|McLouth|KS|66054|(620) 388-5119
 n358635479|Brewster Place Church|39.0146|-95.6907|||Topeka|KS
 n358635536|West Side Christian Church|39.0611|-95.0325|||Tonganoxie|KS
 n358635542|Topeka Bible Church|39.0500|-95.0325|nondenom||Linwood|KS
@@ -37,108 +37,302 @@ n358635588|Lane Chapel Christian Methodist Episcopal Church|39.8172|-95.6814|met
 n358635611|Our Lady of Guadalupe Church|39.0567|-95.0733|catholic||Tonganoxie|KS
 n358638445|Saint Benedict Church|39.7189|-95.2314|||Denton|KS
 n358647034|Breakpoint Church|39.0009|-95.7487|||Topeka|KS||(785) 608-4982
-n358647058|Oskaloosa Church of Christ|39.2174|-95.3120|churchofchrist||Oskaloosa|KS
-n358647350|Oskaloosa First United Methodist Church|39.2174|-95.3147|methodist||Oskaloosa|KS
-n358647354|Valley Falls United Methodist Church|39.3452|-95.4632|methodist||Valley Falls|KS
+n358647058|Oskaloosa Church of Christ|39.2174|-95.3120|churchofchrist|402 Cherokee St|Oskaloosa|KS|66066|(785) 863-2901|http://www.church-of-christ.org
+n358647350|Oskaloosa First United Methodist Church|39.2174|-95.3147|methodist|402 Liberty St|Oskaloosa|KS|66066|(785) 863-2592|https://osklaoosaumc.org/
+n358647354|Valley Falls United Methodist Church|39.3452|-95.4632|methodist|410 Frazier St|Valley Falls|KS|66088|(785) 945-3344|http://www.valleyfallsumc.com/
 n358647417|First Christian Church|39.3449|-95.4603|disciples||Valley Falls|KS
-n358647475|Saint Marys Immaculate Conception Church|39.3458|-95.4647|||Valley Falls|KS
-n358647483|Calvary Baptist Church|39.3398|-95.4601|baptist||Valley Falls|KS
-n358647496|Williamstown Assembly of God Church|39.0645|-95.3348|pentecostal||Perry|KS
+n358647475|Saint Marys Immaculate Conception Church|39.3458|-95.4647|catholic|902 Mary St|Valley Falls|KS|66088|(785) 945-3544
+n358647483|Calvary Baptist Church|39.3398|-95.4601|baptist|910 Oak St|Valley Falls|KS|66088|(785) 945-3479|http://calvaryes.org
+n358647496|Williamstown Assembly of God Church|39.0645|-95.3348|pentecostal|1225 Oak St|Perry|KS|66073|(785) 597-5228|http://www.williamstownag.org/
 n358647555|Oskaloosa First Baptist Church|39.2189|-95.3110|baptist||Oskaloosa|KS
 n358647616|Linwood Church of Christ|39.0025|-95.0381|churchofchrist||Linwood|KS
 n358647637|Perry United Methodist Church|39.0646|-95.3348|methodist||Perry|KS
-n358647745|Saint Paul Lutheran Church|39.3428|-95.4624|lutheran||Valley Falls|KS
-n358647905|Oskaloosa First Presbyterian Church|39.2152|-95.3165|presbyterian||Oskaloosa|KS
-n358647949|First Baptist Church of Linwood|39.0011|-95.0407|baptist||Linwood|KS
-n358648130|Living Water Evangelical Free Church|39.2185|-95.3295|||Oskaloosa|KS
+n358647745|Saint Paul Lutheran Church|39.3428|-95.4624|lutheran|701 Frazier St|Valley Falls|KS|66088|(785) 945-6778|https://www.stpaulqc.org
+n358647905|Oskaloosa First Presbyterian Church|39.2152|-95.3165|presbyterian|105 Jefferson St|Oskaloosa|KS|66066|(518) 336-6066|https://sites.google.com/view/oskaloosa-ks/home
+n358647949|First Baptist Church of Linwood|39.0011|-95.0407|baptist|205 3 St|Linwood|KS|66052|(913) 301-5101|http://linwoodsbc.com/
+n358648130|Living Water Evangelical Free Church|39.2185|-95.3295||13960 Highway K92|Oskaloosa|KS|66066|(785) 863-9260|http://livingwaterefc.org/
 n358648956|Linwood United Methodist Church|39.0029|-95.0370|methodist||Linwood|KS
 n7603896774|Mennonite Church|39.8862|-95.5626|mennonite||Hiawatha|KS
-n7618135959|Northridge Church|39.9099|-95.7948|||Sabetha|KS
-n7709030671|St. Leo's|39.6655|-95.5255|catholic||Horton|KS
-n9322628176|St. James Catholic Church|39.6351|-95.8091|catholic|306 5th Street|Wetmore|KS|66550|||Sa 18:30
-n9322628177|Wetmore Methodist Church|39.6338|-95.8085|methodist||Wetmore|KS||||Su 10:30
+n7618135959|Northridge Church|39.9099|-95.7948||316 Lincoln St|Sabetha|KS|66534|(785) 284-3060|http://www.northridgenetwork.org/
+n7709030671|St. Leo's|39.6655|-95.5255|catholic|1320 1st Ave E|Horton|KS|66439|(785) 486-3311
+n9322628176|St. James Catholic Church|39.6351|-95.8091|catholic|306 5th Street|Wetmore|KS|66550|(785) 866-5990||Sa 18:30
+n9322628177|Wetmore Methodist Church|39.6338|-95.8085|methodist|323 Iowa St|Wetmore|KS|66550|(785) 866-2512||Su 10:30
 n9322628178|Wetmore Baptist Church|39.6323|-95.8096|baptist||Wetmore|KS
-r5478738|Saint Benedict's Abbey|39.5750|-95.1107|catholic||Atchison|KS
+o100004494067717|First Christian Church of Topeka|39.0339|-95.7236|disciples|1880 SW Gage Blvd|Topeka|KS|66604|(785) 272-4290|http://www.fcctopeka.org/
+o100817970516176|Centro Cristiano Nueva Generacion|39.0449|-95.6344|pentecostal|3168 SE 6th Ave|Topeka|KS|66607|(785) 581-4819
+o101393400637012|Pastor Gospel Times|39.0987|-95.8589||421 Chestnut St|Silver Lake|KS|66539|(785) 582-4219
+o103000219407639|Topeka Gospel Chapel|39.1536|-95.6690||5919 NW Glenwood Dr|Topeka|KS|66617|(785) 409-1289|https://topekagospelchapel.org/
+o104188641441130|Inside Out Fellowship|39.0623|-95.6406||2409 NE Division St|Topeka|KS|66616|(785) 213-5004
+o107374655956710|New Deliverance Pentecostal Church|39.0228|-95.6608|pentecostal|2425 SE Indiana Ave|Topeka|KS|66605|(785) 224-8251
+o108267048478006|The Wesleyan Parsonage|39.8861|-95.7907|methodist|1780 Rachel Ln|Sabetha|KS|66534|(785) 284-3345
+o110065814780401|Remnant Church|39.0264|-95.7013||2303 SW College Ave|Topeka|KS|66611|(785) 251-0786|http://remnanttopeka.com/
+o110133465082651|Capitol City Baptist Church|39.0568|-95.7445|baptist|5225 SW 7th St|Topeka|KS|66606|(785) 260-6200|http://topekachurch.org/
+o114126205409338|Pleasant Hill United Methodist Church|39.1285|-95.7068|methodist|4525 NW Button Rd|Topeka|KS|66618|(785) 246-1737|http://pleasanthillumc.org
+o117903819264874|The Great I AM Church|39.0216|-95.6612||2523 SE Indiana Ave|Topeka|KS|66605|(785) 861-0422|http://www.greatiamchurch.com
+o118528162351074|United Church of Christ|39.8390|-95.7238|ucc|311 S High St|Fairview|KS|66425|(785) 467-8896|http://fairviewucc.com/
+o120398415042864|Calvary Baptist Church|39.9081|-95.8016|baptist|922 Roosevelt St|Sabetha|KS|66534|(785) 284-3575|http://sabetha.calvary-baptist-online.us
+o121236482279926|Casa De Dios Topeka|39.0456|-95.6277||520 SE Norwood St|Topeka|KS|66607|||||es
+o122024362739514|Highland United Methodist Church|39.8593|-95.2711|methodist|101 South Ave|Highland|KS|66035|(785) 442-3642
+o122314109432702|Temple of Deliverance Church|39.0183|-95.7253|pentecostal|3900 SW Shunga Dr|Topeka|KS|66614|(785) 235-6755
+o123108159132012|Evangel Church|39.4618|-95.7354||227 Pennsylvania Ave|Holton|KS|66436|(785) 364-3834|http://www.evangelumc.org/
+o124303319698053|Ladies of Righteousness|39.0384|-95.6384||920 SE Sherman Ave|Topeka|KS|66607|(785) 232-5754|http://www.esmcctopeka.org/
+o12497231794866|Grace Bible Church|39.9284|-95.6991|nondenom|107 Roxanna St|Morrill|KS|66515|(785) 459-2445|http://www.GraceBibleChurchMorrill.com/
+o127649064749824|Harris Ministries International|39.0146|-95.7213||3601 SW 29th St|Topeka|KS|66614|(785) 383-5014|http://www.harrisministriesint.com/
+o127948055233372|Iglesia Canaan|39.0624|-95.6406||2409 NE Division St|Topeka|KS|66616|(785) 431-5168|http://www.yelp.com/biz/iglesia-canaan-topeka-topeka|||es
+o128426483790885|Indiana Ave Church of Christ|39.0041|-95.6592|churchofchrist|3510 SE Indiana Ave|Topeka|KS|66605|(785) 266-7788|http://www.indianaavechurch.org/
+o129559968481287|Inward Faith Outreach Ministries|39.0530|-95.6825||625 SW Polk St|Topeka|KS|66603|(785) 234-2332
+o132437164345000|Wonderful Works Deliverance Center COGIC|39.0559|-95.6837|pentecostal|815 SW 5th St|Topeka|KS|66603|(785) 783-8245|http://Www.wwdccogic.org/
+o132526727789097|Second Presbyterian Church|39.1029|-95.6617|presbyterian|210 NW Menninger Rd|Topeka|KS|66617|(785) 286-2603
+o132584513868040|Meriden Community Church|39.1896|-95.5689|nondenom|200 Dawson St|Meriden|KS|66512|(785) 484-2155|https://www.youtube.com/@MeridenCC
+o133157178927514|Immanuel Lutheran Church|39.6016|-95.7204|lutheran|302 Kansas St|Netawaka|KS|66516|(785) 817-1874|http://www.ilcnetawaka.org
+o134134266506337|Victory City Church|39.0512|-95.6656||601 SE 5th St|Topeka|KS|66607|(785) 235-1748|https://vcctopeka.org/student-registration/
+o137031684242600|Cummings Christian Church|39.4636|-95.2447||2583 McPherson Rd|Cummings|KS|66016|(913) 886-6613|https://www.cummingschristian.church/
+o138637339822897|Christian Center|39.8586|-95.5268||519 N 1st St|Hiawatha|KS|66434|(859) 207-9744|https://www.youtube.com/playlist
+o138801199848472|First Church of Christ, Scientist|39.0205|-95.7434||2600 SW Fairlawn Rd|Topeka|KS|66614|(785) 430-9654
+o139642178304444|Potter Community Church|39.4257|-95.1409|nondenom|507 Republic St|Atchison|KS|66002|(913) 773-0155
+o139800281289075|Horton First Baptist Church|39.6701|-95.5221|baptist|400 E 16th St|Horton|KS|66439|(785) 486-2286|http://www.hortonfbc.churchtrac.com/
+o140148254978101|East Eighth Baptist Church|39.0406|-95.6402|baptist|801 SE Wear Ave|Topeka|KS|66607|(785) 357-4703|https://giv.li/w08ed2
+o140763408198133|Apostolic Church of Jesus Christ|39.0232|-95.6446|pentecostal|2420 SE Bellview Ave|Topeka|KS|66605|(785) 266-7102|http://apostolicworshipcenter.org
+o14078368554327|Cornerstone Bible Church|39.9302|-95.6964|nondenom|306 Elliott St|Morrill|KS|66515|(785) 459-0113
+o14190454335292|First Baptist Church|39.4573|-95.7399|baptist|404 Juniper Dr|Holton|KS|66436|(785) 364-3423|http://www.fbcholton.com/
+o142195746313976|Metropolitan Community Church|39.0322|-95.7314|nondenom|4425 SW 19th St|Topeka|KS|66604|(785) 272-1442|http://www.mcctopeka.org/
+o142385109386871|United Methodist McLouth|39.1944|-95.2013|methodist|409 S Cedar St|Mc Louth|KS|66054|(913) 796-6172|http://www.mclouthumc.org
+o148703004239735|Kaw Valley Community Church|39.1149|-95.0775|nondenom|1 Shoemaker Way|Tonganoxie|KS|66086|(816) 590-5622
+o149177884086361|Wanamaker Woods Church of the Nazarene|39.0024|-95.7631|nazarene|3501 SW Wanamaker Rd|Topeka|KS|66614|(785) 273-2248|http://www.wwnaz.org/
+o149774772439953|Seaman Community Church|39.0871|-95.6751|nondenom|2036 NW Taylor St|Topeka|KS|66608|(785) 354-8777|http://www.scctopeka.com/
+o149954244555796|Bible Baptist Church|39.2385|-95.9637|baptist|1115 Poplar St|Delia|KS|66418|(785) 771-2382
+o150197320779411|Potawatomi Community Church|39.3075|-95.7759|nondenom|14413 O Rd|Mayetta|KS|66509
+o150412296068018|Denison Bible Church|39.3950|-95.6293|nondenom|300 5th St|Denison|KS|66419|(785) 935-2464
+o150525142750656|River of Life Family Worship|39.0301|-95.7416||5010 SW 20th Terrace|Topeka|KS|66604|(785) 251-0951
+o151135314882149|First Free Methodist Church|39.0047|-95.6604|methodist|3450 SE Indiana Ave|Topeka|KS|66605|(785) 266-6610|http://www.topekafmc.org/
+o153873121368213|Bethel Baptist Church|39.1197|-95.6603|baptist|4011 N Kansas Ave|Topeka|KS|66617|(785) 286-0467|http://betheltopeka.org/
+o153993429182993|Great Plains Conference|39.0584|-95.6700|methodist|100 S Kansas Ave|Topeka|KS|66603|(785) 272-9111|https://www.greatplainsgrowersconference.org
+o154476077080134|Oregon Baptist Church|39.9836|-95.1451|baptist|405 S Washington St|Oregon|MO|64473|(660) 446-3745|http://www.faithfamilyjesus.com
+o154678850209880|Delia Presbyterian Church|39.2413|-95.9658|presbyterian|514 Jackson Ave|Delia|KS|66418|(785) 771-3186
+o154712795921931|Meriden United Methodist Church|39.1905|-95.5688|methodist|100 Dawson St|Meriden|KS|66512|(785) 484-2224|http://www.umcmeriden.org/
+o155523682898764|Lifepoint Church|39.0131|-95.6837||200 SW 30th St|Topeka|KS|66611|(785) 267-0533|http://www.lifepointtopeka.com/
+o155917293273113|Lane Chapel CME Church|39.0458|-95.6954||1200 SW Lane St|Topeka|KS|66604|(785) 232-0015
+o156779070185577|Faith Temple Church|39.0470|-95.6938|pentecostal|1162 SW Lincoln St|Topeka|KS|66604|(785) 235-1834|http://Www.faithtempletopeka.org/
+o15683109785045|Topeka Gospel Church|39.0026|-95.7631||3501 SW Wanamaker Rd|Topeka|KS|66614||http://topekagospelchurch.org/
+o158116682483375|Sophia Spirituality Center|39.5553|-95.1244||751 S 8th St|Atchison|KS|66002|(913) 360-6173|https://www.mountosb.org/sophia-spirituality-center/
+o159171220218551|United Methodist Church|39.3219|-95.2683|methodist|401 4th St|Winchester|KS|66097|(913) 774-4111|http://www.umc.org
+o160612621580732|Jarbalo United Methodist Church|39.2013|-95.0684|methodist|23580 211th St|Leavenworth|KS|66048|(816) 699-2998
+o167226957616213|Salvation Army|39.5616|-95.1265|salvation|926 Commercial St|Atchison|KS|66002|(913) 367-1207|https://www.salvationarmy.org
+o169653200601810|Rochester Community Church|39.1040|-95.6736|nondenom|3201 NW Rochester Rd|Topeka|KS|66617|(785) 286-1035
+o170870538237892|Capital City Church|39.1586|-95.6757||920 NW 62nd St|Topeka|KS|66618|(402) 404-9925|https://capcitytopeka.org/
+o172868081505397|Christian Church|39.9851|-95.1446||204 S Washington St|Oregon|MO|64473|(660) 446-2369
+o17287074219494|First Baptist Church Of McLouth|39.1939|-95.2085|baptist|501 S Union St|McLouth|KS|66054|(913) 796-6263|http://mclouthbaptistchurch.org/
+o173317678536273|Denton United Methodist Church|39.7306|-95.2717|methodist|508 Maple Ave|Denton|KS|66017|(785) 359-6741|http://umc.org
+o174857000135268|Jerusalem|39.0471|-95.6564|pentecostal|1401 SE 6th St|Topeka|KS|66607|(785) 232-2404
+o175117179398434|OakNaz|39.0694|-95.6365||939 NE Oakland Ave|Topeka|KS|66616|(785) 232-0142|http://www.oaknaz.com
+o176385386225350|Topeka Community of Christ|39.0337|-95.7449||5252 SW 19th St|Topeka|KS|66604|(785) 273-9252|http://www.topekacommunityofchrist.com/
+o177518698687991|Destiny Revival Ministries Int'l|39.0720|-95.6645||1208 N Kansas Ave|Topeka|KS|66608|(785) 329-6578|http://www.DestinyRevival.org/
+o178179912499144|17th Street Church of Christ|39.0366|-95.7490|churchofchrist|5600 SW 17th St|Topeka|KS|66604|(785) 235-8687|http://www.17thstreetchurchofchrist.org/
+o179813572716615|Faith Bible Fellowship Church|39.5205|-95.1327|nondenom|18688 262nd Rd|Atchison|KS|66002|(913) 367-4294
+o180136639677405|Iglesia de Dios Pentecostal M.I. Roca Fuerte|39.0421|-95.6563|pentecostal|1101 SE Lafayette St|Topeka|KS|66607|(785) 220-9019||||es
+o180289861878256|Bridgeway Ministries|39.0095|-95.6975||3214 SW Lane St|Topeka|KS|66611
+o180495391556545|Forest City Christian Church-Forest City, MO|39.9824|-95.1893||401 Grand Ave|Forest City|MO|64451|(660) 446-3772|http://www.christchurchforestcity.com/
+o188153183923463|The Apostolic Church|39.0141|-95.6454|pentecostal|2313 SE 29th St|Topeka|KS|66605|(785) 267-7500|http://www.TACTopeka.org/
+o189704617602908|New Mt Zion Missionary|39.0168|-95.6614|baptist|2801 SE Indiana Ave|Topeka|KS|66605|(785) 783-3394|http://www.nmzmbc.com/
+o189766641571023|Auburn Presbyterian Church|39.0423|-95.6660|presbyterian|1101 SE Washington St|Topeka|KS|66607|(785) 256-2927|http://www.auburnpres.org/contact-us
+o189813189286232|Ozawkie United Methodist Church|39.2296|-95.4664|methodist|Kansa Dr|Ozawkie|KS|66070|(785) 876-2425|http://www.umc.org/
+o190499723079839|New Hope Community Baptist Church of Topeka|39.0463|-95.6290|baptist|436 SE Fairfax St|Topeka|KS|66607|(785) 350-2055
+o191512534041465|Crossroads Church|39.0286|-95.6824||2121 SW Harrison St|Topeka|KS|66611
+o192616132837807|St Joseph's Catholic Church|39.4198|-95.3269|catholic|221 N Sycamore St|Nortonville|KS|66060|(913) 886-2030|https://stjosephsnortonville.com/
+o193412217868587|Rushville Christian Church|39.5873|-95.0250||3rd St & Main St|Rushville|MO|64484|(816) 688-7647|http://www.rushvillechristian.org/
+o19370658640439|Buck Creek Country Church|39.0659|-95.2963||15456 13th St|Perry|KS|66073
+o194571939497099|Wesleyan Church|39.9001|-95.7998|methodist|724 Oregon St|Sabetha|KS|66534|(785) 284-2377|http://wesleyan.org
+o194767657577081|Iglesia Adventista Del Septimo Dia de Topeka|39.0587|-95.6488|adventist|1601 NE Seward Ave|Topeka|KS|66616|(913) 378-5837|https://www.youtube.com/channel/UCaXFQgLNGK7OzjmH4qDIRNw|||es
+o195331566401756|New Life Church|39.7825|-95.0097||1860 Highway 36|Wathena|KS|66090|(785) 850-8106|https://www.newlifechurchwathena.com/
+o196137794640583|American Baptist Churches|39.0139|-95.7570|baptist|5889 SW 29th St|Topeka|KS|66614|(785) 272-7622|http://www.abccr.org/
+o197013140070759|Elmont United Methodist Church|39.1662|-95.7012|methodist|6635 NW Church Ln|Topeka|KS|66618|(785) 286-4521
+o19919266992302|Oregon United Methodist Church|39.9859|-95.1430|methodist|101 E Missouri St|Oregon|MO|64473|(660) 446-3794|http://www.oregonumc.com
+o199845874485025|McLouth Church of the Nazarene|39.1938|-95.1976|nazarene|901 E Lake St|McLouth|KS|66054|(913) 796-6290|https://mclouthnazarene.wixsite.com/website
+o200017667801664|True Vine Missionary Baptist|39.0491|-95.6369|baptist|307 SE Tefft St|Topeka|KS|66607|(785) 235-8442
+o200233229308239|Second Baptist of Hiawatha|39.5722|-95.1186|baptist|415 Unity St|Atchison|KS|66002|(913) 367-2822
+o203495084169503|Mission Hill Church|39.0338|-95.7991||7627 SW 17th St|Topeka|KS|66615|(785) 409-1889|http://www.missionhillchurch.net/
+o207285583482029|Unity Church of Christianity|39.0513|-95.8338||9126 SW 10th St|Topeka|KS|66615|(785) 478-1333
+o207532353815374|Forest City United Methodist Church|39.9825|-95.1920|methodist|103 N Walnut St|Forest City|MO|64451|(660) 446-3794|http://www.umc.org/
+o207628374895389|Love Fellowship Church|39.0193|-95.6554||2636 SE Minnesota Ave|Topeka|KS|66605|(785) 286-7201
+o208557899658893|Emmaus Baptist Church|39.0855|-95.6804|baptist|2015 NW Buchanan St|Topeka|KS|66608|(785) 234-4770
+o216821154404650|Muscotah Church of Christ|39.5506|-95.5239|churchofchrist|201 W 1st St|Muscotah|KS|66058|(785) 872-3551
+o220408724832786|Whiting Baptist Church|39.5913|-95.6143|baptist|341 Searle St|Whiting|KS|66552|(785) 873-3236
+o220457914705718|Easton United Methodist Church|39.2008|-95.1331|methodist|108 E Main St|Easton|IL|62633||http://www.umc.org/
+o220889597805358|LivingTruth Christian Church Topeka Kansas|39.0443|-95.6888||920 SW Huntoon St|Topeka|KS|66604|(785) 250-6077
+o222149755500864|First Baptist Church|39.5691|-95.1419|baptist|1640 W Riley St|Atchison|KS|66002|(913) 367-2842|http://www.fbcatchison.org
+o224026895316782|Solid Christian Church|39.4633|-95.7450||416 Colorado Ave|Holton|KS|66436|(785) 305-1043|http://solidinchrist.com/
+o225428743924587|Christ Lutheran Church|39.0039|-95.7056|lutheran|3509 SW Burlingame Rd|Topeka|KS|66611|(785) 266-6263|http://www.christlcms.org/
+o225581053021862|Nortonville Christian Church|39.4068|-95.3306||19861 Osage Rd|Nortonville|KS|66060|(913) 374-3565|http://NPGCC.com/
+o225667170610243|Iglesia Levantando Al Caído|39.0410|-95.6655||1235 SE Washington St|Topeka|KS|66607|(785) 423-0792||||es
+o22596669924147|St. John's Lutheran Church|39.5727|-95.3025|lutheran|101 N Broadway St|Lancaster|KS|66041|(913) 874-2165|https://sjpkansas.wordpress.com/
+o226635408659934|Eternal Hope Worship Center|39.8493|-95.5182||410 E Iowa St|Hiawatha|KS|66434|(785) 740-9001|http://www.EternalHopeWorshipCenter.org/
+o227366618878413|TrueNorth Church|39.0557|-95.7457||5375 SW 7th St #100|Topeka|KS|66606|(785) 380-8694|https://truenorthtopeka.com/
+o229927043264413|Trinity Lutheran Church|39.4640|-95.7578|lutheran|401 Cheyenne Dr|Holton|KS|66436|(785) 364-2206|http://www.trinityholtonlcms.org/
+o233493881726252|Christian New Testament Church|39.3235|-95.2654||100 Winchester St|Winchester|KS|66097
+o235210505791613|Foster Memorial Church|39.9777|-95.2955||113 Main St|White Cloud|KS|66094|(785) 595-3230|http://fostermemorial.org
+o235857379316349|Fidelity Church|39.7906|-95.7884||1948 Acorn Rd|Sabetha|KS|66534|(785) 467-3130|http://nekansascatholics.org
+o235953003377747|Church of the Lord Jesus Christ|39.6645|-95.5275||1201 Central Ave|Horton|KS|66439|(785) 486-3862|http://www.cljchorton.com
+o236183781727157|New Hope Of Tonganoxie|39.1078|-95.0881||519 E 6th St|Tonganoxie|KS|66086|(913) 416-3588|https://faithlife.com/new-hope-of-tonganoxie/bulletins/392663
+o237864083491729|Holy Spirit Chapel at Cor Christi Catholic Center|39.0372|-95.7038|catholic|1633 SW Jewell Ave|Topeka|KS|66604|(785) 233-2204|https://wucatholic.org/
+o238034529891559|St Matthews Lutheran Church|39.4150|-95.3323|lutheran|312 Elm St|Nortonville|KS|66060|(913) 886-6331|https://StMatthewLutheranChurch1.flocknote.com/GodsWonderLa
+o242728241590980|Countryside Baptist Church|39.2333|-95.2536|baptist|10328 Wellman Rd|McLouth|KS|66054|(785) 863-2038|http://www.countrysidebaptistchurch.com/staff.htm
+o243330683296131|Rooted Community Church|39.1197|-95.6604|nondenom|4011 N Kansas Ave|Topeka|KS|66617||http://rootedtopeka.org/
+o243535961822131|West Haven Student Ministries|39.1056|-95.1436||1000 West St|Tonganoxie|KS|66086|(913) 369-9422|http://westhavenbaptist.org/connect/student-ministry
+o245235433346040|Sacred Heart of Jesus Catholic Church|39.8946|-95.8052|catholic|1031 S 12th St|Sabetha|KS|66534|(785) 284-0888|http://nekansascatholics.org/home/sacred-heart-church-sabetha
+o249213883062658|Sabetha Church of Christ|39.8999|-95.7947|churchofchrist|310 Oregon St|Sabetha|KS|66534|(785) 284-2251|http://www.sabethachurchofchrist.org/
+o249470249022516|Trinity Presbyterian Church|39.0300|-95.7376|presbyterian|4746 SW 21st St|Topeka|KS|66604|(785) 272-2620|http://www.TrinityPresbyterian.net/
+o249515768638610|God's Mountain Ministries|39.5976|-95.0215||14771 Old Highway 59|Rushville|MO|64484|(816) 341-6635|http://godsmountainministries.com/
+o251437262911417|Heartland Church of God|39.1039|-95.0965|pentecostal|201 W Washington St|Tonganoxie|KS|66086|(913) 351-3385|http://www.heartlandchurchofgod.org/
+o252605406178736|Community Church|39.0293|-95.7038|nondenom|1819 SW 21st St|Topeka|KS|66604|(785) 233-3537|http://www.communitytopeka.com/
+o253549055473704|City of Light Worship Center|39.0450|-95.6471||2300 SE 6th Ave|Topeka|KS|66607|(785) 235-8797
+o255242146814981|Perry United Methodist Church|39.0758|-95.3930|methodist|220 Oak St|Perry|KS|66073|(785) 597-5375|http://www.perryunitedmethodist.com
+o255451355475412|Bethel Community Church|39.1726|-95.7746|nondenom|6944 NW Landon Rd|Topeka|KS|66618|(785) 582-5380|http://www.bethelchurchks.org/
+o25614006510645|Mission Church Topeka|39.0434|-95.7272||4121 SW Huntoon St|Topeka|KS|66604|(785) 260-0504|http://missionchurchtopeka.org/
+o25643282883322|St Patrick Parish|39.6677|-95.9981||1387 56th Rd|Corning|KS|66417|(785) 868-2790|http://www.stpatrickparish.org
+o257517081101846|Baptist Church|39.9306|-95.6976|baptist|306 Walnut St|Morrill|KS|66515|(785) 459-2804|http://centralbaptist.com
+o257518575450844|First Lutheran Church|39.9012|-95.7928|lutheran|311 Cedar St|Sabetha|KS|66534|(785) 284-3566|https://www.firstlutheransabetha.com/
+o260949498243005|IYFIC Temple of Deliverance|39.0521|-95.6563|pentecostal|235 Lime St|Topeka|KS|66607|(785) 551-8242
+o261216257644974|Big Springs United Methodist Church|39.0128|-95.4833|methodist|96 US-40|Lecompton|KS|66050|(785) 887-6823|https://www.greatplainsumc.org/churchdetail/310221
+o263459769842056|Zion Methodist Church|39.9303|-95.3582|methodist|2906 Timber Rd|Robinson|KS|66532|(918) 759-7545
+o264012884418596|El Shaddai Templo De Alabanza|39.0439|-95.6917|pentecostal|1248 SW Buchanan St|Topeka|KS|66604|(785) 234-0185||||es
+o267000746381946|Circleville United Methodist Church|39.5075|-95.8597|methodist|103 Lincoln St|Circleville|KS|66416|(785) 924-3845|https://www.greatplainsumc.org/
+o267982591604978|St. Paul Lutheran Church|39.8393|-95.7234|lutheran|110 W Maple St|Fairview|KS|66425|(785) 467-8816|http://www.neklutherans.org/
+o269332137578557|Crossroads Cowboy Church|39.0658|-95.3340||1255 Oak St|Perry|KS|66073|(785) 246-7070|http://www.crossroadscowboychurch.net/
+o270777815780318|Muscotah United Church|39.5529|-95.5219||300 Kansas Ave|Muscotah|KS|66058|(785) 872-3103
+o273169878908104|St Dominic Catholic Church|39.4646|-95.7331|catholic|416 Ohio Ave|Holton|KS|66436|(785) 364-3262|https://jacocatholics.com/contact-us
+o275334031070122|Tonganoxie Christian Church|39.1013|-95.0908||204 E Washington St|Tonganoxie|KS|66086|(913) 845-2821|http://www.tongiecc.org/
+o276524408871346|Rossville United Methodist Parsonage|39.1340|-95.9431|methodist|632 Griswold St|Rossville|KS|66533|(785) 584-6394
+o281473173768495|The Storehouse Church|39.0266|-95.7466||5331 SW 22nd Pl Ste 13|Topeka|KS|66614|(785) 608-6743|https://www.gshtopeka.org/storehouse
+o28289940958162|Christian Cavalry Motorcycle Ministries|39.0826|-95.5628||3851 South St|Grantville|KS|66429|(785) 286-2488|http://www.christiancavalryministries.org
+o29801102314390|Countryside United Methodist Church|39.0096|-95.7003|methodist|3221 SW Burlingame Rd|Topeka|KS|66611|(785) 266-7541|http://www.countrysideumc.org/
+o30377973208456|In Gods House Church|39.0590|-95.6490||1616 NE Seward Ave|Topeka|KS|66616|(785) 501-8815
+o31074794700313|Walnut View Christian Church|39.0014|-95.6123||3634 SE 37th St|Topeka|KS|66605|(785) 266-7550|http://11165151.searchiq.co
+o31978917937329|Indian Hills Church|39.0336|-95.7990||7627 SW 17th St|Topeka|KS|66615|(785) 845-1846|http://www.truelife.org/
+o3222493000725|Mount Olive Primitive Baptist Church|39.0711|-95.6744|baptist|701 NW Gordon St|Topeka|KS|66608|(785) 357-1334|http://mountoliveprimitivebaptistchurch.com
+o3446699215676|Hoyt Baptist Church|39.2464|-95.7068|baptist|109 Highland Ave|Hoyt|KS|66440|(785) 986-6446|http://www.abc-usa.org
+o35636693194185|Topeka Storm Ministries|39.0552|-95.6736||335 SW Jackson St|Topeka|KS|66603|(785) 783-8303|http://www.topekastorm.org/
+o38622519595429|Shining Light Baptist Church of Topeka|39.0081|-95.7217|baptist|3601 SW 33rd St|Topeka|KS|66614|(785) 691-9221|http://www.shininglighttopeka.org/
+o39177414902844|First Baptist Church|39.0122|-95.7069|baptist|3033 SW Macvicar Ave|Topeka|KS|66611|(785) 267-0380|http://www.firstbaptisttopeka.org/
+o39555575781700|Word and Spirit Church|39.0031|-95.6420||2426 SE Eveningtide Way|Topeka|KS|66605|(785) 817-6962|https://give.tithe.ly/
+o42102780609460|Troy United Methodist Church|39.7845|-95.0881|methodist|217 E Poplar St|Troy|KS|66087|(785) 985-3738|http://www.umc.org/
+o42728447474339|Church of Waluigi|39.0453|-95.7216||3701 SW 12th St|Topeka|KS|66604|(800) 225-3700|http://waluigi.com/
+o44220054986405|Saints Peter & Paul Orthodox Christian Church|39.1082|-95.7213|orthodox|2516 SW Huntoon St|Topeka|KS|66604|(785) 354-7718|http://peterandpaul.net/
+o45187156150522|Effingham Union Church|39.5228|-95.3964||515 Seabury St|Effingham|KS|66023|(913) 833-4481
+o46201081946921|First Christian Church|39.8509|-95.5358|disciples|210 S 6th St|Hiawatha|KS|66434|(785) 742-2394|https://disciples.org/congregations/claiming-their-names
+o46280589454045|JAG Church|39.2032|-95.5330|pentecostal|8640 Clark Rd|Meriden|KS|66512|(785) 484-1010|http://www.JAGChurch.com/
+o47040841055097|United Methodist Church|39.6622|-95.5261|methodist|130 E 10th St|Horton|KS|66439|(785) 486-2349|https://www.unitedmethodistwomen.org/
+o48504772930605|Apostolic Lighthouse Church|39.5619|-95.1374|pentecostal|1434 Commercial St|Atchison|KS|66002|(913) 426-4296|http://apostoliclighthouse.us/
+o49656054559821|Horton First Christian Church|39.6651|-95.5272||1244 Central Ave|Horton|KS|66439|(785) 486-3516|https://give.tithe.ly/
+o50605138987910|United Methodist Church|39.1950|-95.2104|methodist|209 W Agnes St|McLouth|KS|66054|(913) 796-6589|http://www.umc.org
+o53471967779523|St Luke Missionary Baptist|39.0270|-95.6725|baptist|2222 SE Madison St|Topeka|KS|66605|(785) 357-4923
+o60311358140207|Christian Church in Kansas (DoC)|39.0141|-95.7062||2914 SW MacVicar Ave|Topeka|KS|66611|(785) 266-2914|http://kansasdisciples.org/
+o60822355540731|Tree Of Life Fellowship|39.0552|-95.6738||335 SW Jackson St|Topeka|KS|66603||https://www.treeoflifeks.org
+o63614341064663|New Hope Family Church|39.4651|-95.7397||515 Iowa Ave|Holton|KS|66436|(785) 362-7048
+o66184497387983|Delaware Baptist Church|39.8414|-95.7286|baptist|410 W 1st St|Fairview|KS|66425|(785) 467-8330|https://delawarechurch.godaddysites.com/
+o69364669166387|Fellowship Hi-Crest|39.0088|-95.6730||455 SE Golf Park Blvd|Topeka|KS|66605|(785) 431-0404
+o73704719668223|Crossroads Chapel|39.5531|-95.0448||17630 Old Hwy Rd SW|Rushville|MO|64484|(816) 579-5733|http://crossroadsbaptistchapel.org/
+o74555174420122|Faith Valley Atchison Church|39.5534|-95.1340||1014 Ann St|Atchison|KS|66002|(913) 367-5522|https://churchofgod.org/church_locator/churches.php
+o74936156135983|Church of the Nazarene|39.5661|-95.1232|nazarene|411 N 8th St|Atchison|KS|66002|(913) 367-4875|http://nazarene.org
+o76116768197313|Church Forward|39.0561|-95.7470|baptist|5410 SW 7th St|Topeka|KS|66606|(785) 228-6800|http://www.churchforward.org/
+o76834384470966|Bible Church of God Seventh Day|39.0191|-95.6637|pentecostal|2637 SE Ohio Ave|Topeka|KS|66605|(785) 235-2716
+o76960575703683|Twin Oaks Church Efca|39.9085|-95.7981||623 N 6th St|Sabetha|KS|66534|(785) 284-2021|http://twinoaksefc.org
+o80705147795727|Kansas District LCMS|39.0498|-95.6889||1000 SW 10th Ave|Topeka|KS|66604|(785) 357-4441|https://kslcms.org/
+o84095998574272|Still Waters Church|39.0300|-95.7315||4412 SW 21st St|Topeka|KS|66604|(785) 230-4907|http://www.stillwatersec.com/
+o84349929253759|Living Water House of Refuge Church|39.0000|-95.6855||515 SW 37th St|Topeka|KS|66611|(785) 414-2444
+o85766025455219|Compass Church - Topeka, Kansas|39.0523|-95.6725||534 S Kansas Ave|Topeka|KS|66603|(785) 504-9090|https://www.instagram.com/compasschurchtopeka/
+o86404510498687|Sabetha Methodist Church|39.9035|-95.8003|methodist|806 Main St|Sabetha|KS|66534|(785) 284-3921|http://www.sabethamethodist.com/
+o88020656198272|Great Commission Baptist Church|39.0440|-95.6948|baptist|1319 SW Huntoon St|Topeka|KS|66604|(785) 215-5093|http://www.judahworshipcenterchurch.com
+o89516012218209|First Baptist of Perry|39.0734|-95.3937|baptist|106 N Elm St|Perry|KS|66073|(785) 597-5544
+o89882241795281|Centro Bíblico El Camino|39.0322|-95.7247||1912 SW Gage Blvd|Topeka|KS|66604
+o93143148119612|Christian Neighborhood Center|39.0405|-95.6786||107 SW 14th St|Topeka|KS|66612|(785) 354-8763
+o93665310235110|Heritage Baptist Church|39.0839|-95.6552|baptist|1937 NE Madison St|Topeka|KS|66608|(785) 506-4594
+o94473898717924|Lakeview Faith Chapel Church|39.4118|-95.7489||20171 US-75|Holton|KS|66436|(785) 364-2416
+o94581165066377|St John's Lutheran Church|39.7403|-95.1783|lutheran|102 Commercial St|Bendena|KS|66008|(785) 988-4225
+o95779222631781|Prince Of Peace Lutheran|39.0006|-95.7634|lutheran|3625 SW Wanamaker Rd|Topeka|KS|66614|(785) 271-0808|http://www.princeofpeacetopeka.org/
+o96311239098091|Christian Church|39.7861|-95.0882||120 S Liberty St|Troy|KS|66087|(785) 985-3846|https://www.troychristianchurch.com/
+o96544522098612|Iglesia Nueva Vida|39.0226|-95.6860||500 SW 27th St|Topeka|KS|66611|(785) 845-2330||||es
+o9918499606396|Soldier Christian Church|39.5362|-95.9639||130 Jackson St|Soldier|KS|66540|(785) 834-5750|http://www.soldierchristian.com/contact
+r5478738|Saint Benedict's Abbey|39.5750|-95.1107|catholic|1020 N 2nd St|Atchison|KS|66002|(913) 367-7853|http://www.kansasmonks.org/contact/
 w1080073192|Catholic Chapel|39.2016|-95.4017|catholic||Oskaloosa|KS
 w1086071647|Church of God Fellowship|39.0328|-95.6420|pentecostal|2720 Southeast Doane Street|Topeka|KS|66607
-w1108413643|Campbell Chapel AME Church|39.5654|-95.1224|methodist|715 Atchison Street|Atchison|KS|66002
-w1108413644|Ebenezer Baptist Church|39.5693|-95.1244|baptist|826 Riley Street|Atchison|KS|66002
+w1108413643|Campbell Chapel AME Church|39.5654|-95.1224|methodist|715 Atchison Street|Atchison|KS|66002|(913) 367-1489
+w1108413644|Ebenezer Baptist Church|39.5693|-95.1244|baptist|826 Riley Street|Atchison|KS|66002|(913) 367-5146|http://ebenezerbaptistchurch.net
 w1108413646|St. Patrick's Catholic Church|39.4694|-95.1218|catholic|234th Road|Atchison|KS|66002
-w1108413647|Trinity Episcopal Church|39.5593|-95.1188|episcopal|300 South 5th Street|Atchison|KS|66002
-w1149294061|Lion and Lamb Church|39.0231|-95.7506||2401 Southwest Belle Avenue|Topeka|KS|66614||https://www.lionandlambchurch.com/
-w1149352562|Trinity Reformed Baptist Church|39.0117|-95.7299|baptist|4307 Southwest 30th Terrace|Topeka|KS|66614||https://trinityreformedbaptist.org/
-w1187819453|Saint Benedict Catholic Church|39.5723|-95.1149|catholic|1000 North 2nd Street|Atchison|KS|66002
+w1108413647|Trinity Episcopal Church|39.5593|-95.1188|episcopal|300 South 5th Street|Atchison|KS|66002|(913) 367-3171|https://trinityepiscopal.church/
+w1149294061|Lion and Lamb Church|39.0231|-95.7506||2401 Southwest Belle Avenue|Topeka|KS|66614|(785) 408-5265|https://www.lionandlambchurch.com/
+w1149352562|Trinity Reformed Baptist Church|39.0117|-95.7299|baptist|4307 Southwest 30th Terrace|Topeka|KS|66614|(785) 273-3506|https://trinityreformedbaptist.org/
+w1187819453|Saint Benedict Catholic Church|39.5723|-95.1149|catholic|1000 North 2nd Street|Atchison|KS|66002|(913) 367-0671|http://stbenedictatchison.org/
 w119897209|Susanna Wesley United Methodist Church|39.0132|-95.7946|methodist|7433 Southwest 29th Street|Topeka|KS|66614|(785) 478-3697|https://www.swumc.org/|Su 09:30
-w120079854|Wanamaker Seventh-Day Adventist Church|39.0231|-95.7630|adventist|2435 Southwest Wanamaker Road|Topeka|KS|66614||https://topekawanamakerks.adventistchurch.org/
-w120079880|Christ The King Catholic Church|39.0209|-95.7615|catholic||Topeka|KS||(785) 273-0710|https://ctktopeka.org/|Su 07:30, 09:30, 11:30; Mo-Sa 08:00; Sa 16:30
-w1313155065|Trinity Lutheran Church|39.5675|-95.1234|lutheran|603 North 8th Street|Atchison|KS|66002||https://www.trinityatchison.org/home
-w1313344609|First Christian Church|39.5643|-95.1221|disciples|301 North 7th Street|Atchison|KS|66002||https://fccatchison.net/
-w1313344619|Atchison United Methodist Church|39.5632|-95.1194|methodist|501 Kansas Avenue|Atchison|KS|66002||https://atchisonumc.org/
-w1313344623|First Presbyterian Church|39.5642|-95.1187|presbyterian|302 North 5th Street|Atchison|KS|66002||https://1stpresbyterianchurchatchisonks.weebly.com/
-w1313592220|New Life Assembly of God|39.5510|-95.1189|pentecostal|1004 South 5th Street|Atchison|KS|66002||https://www.facebook.com/people/New-Life-Assembly-Of-God-Atchison-Ks/100064597337361/
-w1313592468|Saint Mark's Lutheran Church|39.5584|-95.1202|lutheran|400 South 6th Street|Atchison|KS|66002||https://stmarksatchison.weebly.com/
-w1313913653|Cornerstone Seventh Day Adventist Church|39.5628|-95.1255|adventist|121 North 9th Street|Atchison|KS|66002||https://cornerstoneks.adventistchurch.org/
-w1314765363|Carol Baptist Church|39.5541|-95.1203|baptist|800 South 6th Street|Atchison|KS|66002||https://carolbaptistchurch.org/who
+w120079854|Wanamaker Seventh-Day Adventist Church|39.0231|-95.7630|adventist|2435 Southwest Wanamaker Road|Topeka|KS|66614|(785) 272-1131|https://topekawanamakerks.adventistchurch.org/
+w120079880|Christ The King Catholic Church|39.0209|-95.7615|catholic|5973 SW 25th St|Topeka|KS|66614|(785) 273-0710|https://ctktopeka.org/|Su 07:30, 09:30, 11:30; Mo-Sa 08:00; Sa 16:30
+w1313155065|Trinity Lutheran Church|39.5675|-95.1234|lutheran|603 North 8th Street|Atchison|KS|66002|(913) 367-2837|https://www.trinityatchison.org/home
+w1313344609|First Christian Church|39.5643|-95.1221|disciples|301 North 7th Street|Atchison|KS|66002|(913) 367-3036|https://fccatchison.net/
+w1313344619|Atchison United Methodist Church|39.5632|-95.1194|methodist|501 Kansas Avenue|Atchison|KS|66002|(913) 367-1844|https://atchisonumc.org/
+w1313344623|First Presbyterian Church|39.5642|-95.1187|presbyterian|302 North 5th Street|Atchison|KS|66002|(913) 367-2072|https://1stpresbyterianchurchatchisonks.weebly.com/
+w1313592220|New Life Assembly of God|39.5510|-95.1189|pentecostal|1004 South 5th Street|Atchison|KS|66002|(913) 804-2638|https://www.facebook.com/people/New-Life-Assembly-Of-God-Atchison-Ks/100064597337361/
+w1313592468|Saint Mark's Lutheran Church|39.5584|-95.1202|lutheran|400 South 6th Street|Atchison|KS|66002|(913) 367-0417|https://stmarksatchison.weebly.com/
+w1313913653|Cornerstone Seventh Day Adventist Church|39.5628|-95.1255|adventist|121 North 9th Street|Atchison|KS|66002|(913) 367-4289|https://cornerstoneks.adventistchurch.org/
+w1314765363|Carol Baptist Church|39.5541|-95.1203|baptist|800 South 6th Street|Atchison|KS|66002|(913) 367-2334|https://carolbaptistchurch.org/who
 w1315260280|Saint Scholastica Chapel|39.5534|-95.1246|catholic||Atchison|KS
-w1315265113|Saint Joseph Church|39.5486|-95.1233|catholic||Atchison|KS
-w1315366444|Shiloh Baptist Church|39.5773|-95.1222|baptist||Atchison|KS
-w1315643424|Second Christian Church Atchison|39.5748|-95.1220||700 M Street|Atchison|KS|66002||https://www.secondchristianatchison.com/
+w1315265113|Saint Joseph Church|39.5486|-95.1233|catholic|S 8th St|Atchison|KS|66002|(913) 367-4535|http://www.stjosephschurch.net/
+w1315366444|Shiloh Baptist Church|39.5773|-95.1222|baptist|1311 N 7th St|Atchison|KS|66002|(913) 367-2603
+w1315643424|Second Christian Church Atchison|39.5748|-95.1220||700 M Street|Atchison|KS|66002|(913) 367-9783|https://www.secondchristianatchison.com/
 w1371270561|Sacred Heart Catholic Church|39.2421|-95.9669|catholic||Delia|KS
-w1459868864|Saint Louis Catholic Church|39.6235|-95.2271|catholic||Atchison|KS
-w1491945888|First Christian Church|39.4653|-95.7380|disciples|310 West 5th Street|Holton|KS|66436
-w1548044572|Hoyt United Methodist Church|39.2493|-95.7069|methodist|405 Highland Avenue|Hoyt|KS|66440
+w1459868864|Saint Louis Catholic Church|39.6235|-95.2271|catholic|11321 Morton Rd|Atchison|KS|66002|(785) 847-6849|http://www.stlouischurch.com
+w1491945888|First Christian Church|39.4653|-95.7380|disciples|310 West 5th Street|Holton|KS|66436|(785) 364-2545|http://www.fccoc.org
+w1548044572|Hoyt United Methodist Church|39.2493|-95.7069|methodist|405 Highland Avenue|Hoyt|KS|66440|(785) 986-6735
 w194780329|Carole Chapel|39.0343|-95.7028||1840 Southwest Jewell Avenue|Topeka|KS|66621
-w195043172|Grace Episcopal Cathedral|39.0509|-95.6838|episcopal|701 Southwest 8th Avenue|Topeka|KS|66603
-w195045605|Grace Bible Church|39.0001|-95.6046|nondenom|4021 Southeast 37th Street|Topeka|KS|66605
-w195212632|New Hope United Methodist Church|39.0546|-95.7125|methodist|2915 Southwest 8th Avenue|Topeka|KS|66606
-w195212677|First Southern Baptist Church|39.0328|-95.7246|baptist|1912 Southwest Gage Boulevard|Topeka|KS|66604||https://www.fsbctopeka.org/
+w195043172|Grace Episcopal Cathedral|39.0509|-95.6838|episcopal|701 Southwest 8th Avenue|Topeka|KS|66603|(785) 235-3457|http://gracecathedraltopeka.org/
+w195045605|Grace Bible Church|39.0001|-95.6046|nondenom|4021 Southeast 37th Street|Topeka|KS|66605|(785) 267-0738|http://gbc-topeka.org/
+w195212632|New Hope United Methodist Church|39.0546|-95.7125|methodist|2915 Southwest 8th Avenue|Topeka|KS|66606|(785) 233-0166|http://newhopeisalive.com
+w195212677|First Southern Baptist Church|39.0328|-95.7246|baptist|1912 Southwest Gage Boulevard|Topeka|KS|66604|(785) 272-0443|https://www.fsbctopeka.org/
 w195212739|Morning Star Bible Church|39.0301|-95.7317|nondenom|4412 Southwest 21st Street|Topeka|KS|66604|(785) 272-7462|http://www.morningstarbiblechurch.com/
-w195216194|Brookwood Covenant Church|39.0082|-95.7217||3601 Southwest 33rd Street|Topeka|KS|66614||https://brookwoodcovenant.com/
+w195216194|Brookwood Covenant Church|39.0082|-95.7217||3601 Southwest 33rd Street|Topeka|KS|66614|(785) 273-3770|https://brookwoodcovenant.com/
 w195216197|Topeka Baptist Church|39.0084|-95.7318|baptist|3301 Southwest Gage Boulevard|Topeka|KS|66614|(785) 862-0988|https://www.topekabaptist.org/|Su 09:00, 10:30
-w195319065|Saint Mark African Methodist Episcopal Church|39.0679|-95.6713|methodist|801 Northwest Harrison Street|Topeka|KS|66608
-w195355368|Second Baptist Church|39.0693|-95.6718|baptist|424 Northwest Laurent Street|Topeka|KS|66608
+w195319065|Saint Mark African Methodist Episcopal Church|39.0679|-95.6713|methodist|801 Northwest Harrison Street|Topeka|KS|66608|(785) 232-0709|https://www.stmarksamec-topeka.com/
+w195355368|Second Baptist Church|39.0693|-95.6718|baptist|424 Northwest Laurent Street|Topeka|KS|66608|(785) 596-3493|https://secondbaptisttopeka.org
 w195469951|Topeka Bible Church|39.0494|-95.6995|nondenom|1101 Southwest Mulvane Street|Topeka|KS|66604|(785) 234-5545|https://www.discovertbc.com/
 w195470009|Gage Park Baptist Church|39.0510|-95.7225|baptist|3601 Southwest 10th Avenue|Topeka|KS|66604|(785) 272-7771|http://www.gpbctopeka.org/
-w195519485|Central Church of Christ|39.0438|-95.6999|churchofchrist|1252 Southwest College Avenue|Topeka|KS|66604||https://www.cofccentral-topeka.org/
-w195519486|Westminster Presbyterian Church|39.0431|-95.7023|presbyterian|1275 Southwest Boswell Avenue|Topeka|KS|66604||http://www.wpctopeka.com/
-w195594288|Fairlawn Church of the Nazarene|39.0551|-95.7423|nazarene|730 Southwest Fairlawn Road|Topeka|KS|66606||https://www.thelawn.org/
+w195519485|Central Church of Christ|39.0438|-95.6999|churchofchrist|1252 Southwest College Avenue|Topeka|KS|66604|(785) 233-6157|https://www.cofccentral-topeka.org/
+w195519486|Westminster Presbyterian Church|39.0431|-95.7023|presbyterian|1275 Southwest Boswell Avenue|Topeka|KS|66604|(785) 357-0339|http://www.wpctopeka.com/
+w195594288|Fairlawn Church of the Nazarene|39.0551|-95.7423|nazarene|730 Southwest Fairlawn Road|Topeka|KS|66606|(785) 272-6322|https://www.thelawn.org/
 w195594302|Beautiful Saviour Evangelical Lutheran Church|39.0505|-95.7587|lutheran|5905 Southwest 10th Avenue|Topeka|KS|66604|(785) 272-2000|http://topekawels.com/
 w195764808|Apostles Way Church|39.0449|-95.6266||3340 Southeast 6th Avenue|Topeka|KS|66607|(785) 354-4243
-w195764965|First Church of God in Christ|39.0451|-95.6503|pentecostal|614 Southeast California Avenue|Topeka|KS|66607
+w195764965|First Church of God in Christ|39.0451|-95.6503|pentecostal|614 Southeast California Avenue|Topeka|KS|66607|(785) 235-6113|https://giv.li/iszdhy
 w195777437|Joyful Harvest Church|39.0591|-95.6490||1616 Northeast Seward Avenue|Topeka|KS|66616|(785) 354-8154
 w195777477|Sacred Heart Catholic Church|39.0581|-95.6474|catholic|312 Northeast Freeman Avenue|Topeka|KS|66616|(785) 234-3338|https://www.sacredheartstjosephcatholic.org/
 w195777540|Our Lady of Guadalupe Catholic Church|39.0570|-95.6565|catholic|1008 Northeast Atchison Avenue|Topeka|KS|66616|(785) 232-5088|https://www.olg-parish.com/
 w195910660|First Presbyterian Church|39.0494|-95.6795|presbyterian|817 Southwest Harrison Street|Topeka|KS|66612|(785) 233-9601|http://www.fpctopeka.org/
-w196155214|Assumption Catholic Church|39.0497|-95.6764|catholic|204 Southwest 8th Avenue|Topeka|KS|66603||https://www.materdeiparish.org/
-w196155221|Central Park Christian Church|39.0389|-95.6922||1535 Southwest Clay Street|Topeka|KS|66604||https://www.centralparkcc.org/
-w196155228|Hope Lutheran Church|39.0194|-95.6552|lutheran|2636 Southeast Minnesota Avenue|Topeka|KS|66605||https://www.hopelcms.org/
+w196155214|Assumption Catholic Church|39.0497|-95.6764|catholic|204 Southwest 8th Avenue|Topeka|KS|66603|(785) 232-7744|https://www.materdeiparish.org/
+w196155221|Central Park Christian Church|39.0389|-95.6922||1535 Southwest Clay Street|Topeka|KS|66604|(785) 234-5963|https://www.centralparkcc.org/
+w196155228|Hope Lutheran Church|39.0194|-95.6552|lutheran|2636 Southeast Minnesota Avenue|Topeka|KS|66605|(785) 266-5206|https://www.hopelcms.org/
 w196155240|Our Savior Lutheran Church|39.0146|-95.7034|lutheran|2021 Southwest 29th Street|Topeka|KS|66611|(785) 266-5313|https://www.oslctopeka.org/
-w196155261|Town and Country Christian Church|39.0143|-95.7395||4925 Southwest 29th Street|Topeka|KS|66614||https://www.tccchurch.org/
+w196155261|Town and Country Christian Church|39.0143|-95.7395||4925 Southwest 29th Street|Topeka|KS|66614|(785) 272-9009|https://www.tccchurch.org/
 w196155297|Central Congregational Church|39.0437|-95.6920|ucc|1248 Southwest Buchanan Street|Topeka|KS|66604|(785) 235-2376|http://www.centralucc.org/
 w196680070|Saint John African Methodist Episcopal Church|39.0517|-95.6800|methodist|701 Southwest Topeka Boulevard|Topeka|KS|66603|(785) 233-3656|https://www.stjohnametopeka.org/
 w196687872|Topeka First United Methodist Church|39.0525|-95.6782|methodist|600 Southwest Topeka Boulevard|Topeka|KS|66603|(785) 233-8100|https://www.forthegoodofthecity.org/
-w196797265|Calvary Baptist Church|39.0549|-95.6772|baptist|433 Southwest Harrison Street|Topeka|KS|66603|(785) 234-8225
-w196886474|Abundance of Life Cathedral of Praise Church of God in Christ|39.0445|-95.6882|pentecostal|1239 Southwest Western Avenue|Topeka|KS|66604
+w196797265|Calvary Baptist Church|39.0549|-95.6772|baptist|433 Southwest Harrison Street|Topeka|KS|66603|(785) 234-8225|http://www.calvarybaptist.org
+w196886474|Abundance of Life Cathedral of Praise Church of God in Christ|39.0445|-95.6882|pentecostal|1239 Southwest Western Avenue|Topeka|KS|66604|(785) 232-2478|http://www.legacy.com/obituaries/cjonline/obituary.aspx
 w197020269|Grace United Methodist Church|39.0228|-95.6883|methodist|2627 Southwest Western Avenue|Topeka|KS|66611|(785) 232-3333|http://topekagraceumc.org/
 w197020307|Topeka First Assembly of God Boulevard Campus|39.0229|-95.6861|pentecostal|500 Southwest 27th Street|Topeka|KS|66611|(785) 234-5555|https://www.topekafirst.com/
-w197020354|Heritage Park Wesleyan Church|39.0285|-95.6823|methodist|2131 Southwest Harrison Street|Topeka|KS|66611
+w197020354|Heritage Park Wesleyan Church|39.0285|-95.6823|methodist|2131 Southwest Harrison Street|Topeka|KS|66611|(785) 836-9268|http://www.new-life-for.us/
 w197151050|North Topeka Wesleyan Church|39.0807|-95.6664|methodist|1730 Northwest Topeka Boulevard|Topeka|KS|66608
-w197151177|Northland Christian Church|39.1031|-95.6638||3102 Northwest Topeka Boulevard|Topeka|KS|66617
+w197151177|Northland Christian Church|39.1031|-95.6638||3102 Northwest Topeka Boulevard|Topeka|KS|66617|(785) 286-1204|https://www.youtube.com/channel/UCgApxmIgApJRiQ9JnLmB28A
 w197151228|Family of God Church|39.0732|-95.6720||1229 Northwest Eugene Street|Topeka|KS|66608|(785) 234-1111|http://www.fogchurch.com/
-w197166511|Calvary Lutheran Church|39.1235|-95.6650|lutheran|4211 Northwest Topeka Boulevard|Topeka|KS|66617||https://calvarytopeka.org/
-w197166512|Faith Assembly of God|39.1141|-95.6637|pentecostal|3710 Northwest Topeka Boulevard|Topeka|KS|66617||https://www.faithfamilylife.com/
-w197166627|Open Way Full Gospel Church|39.0697|-95.6676|pentecostal|200 Northwest Gordon Street|Topeka|KS|66608|(785) 233-8442
-w197166685|West Side Baptist Church|39.0582|-95.6852|baptist|1008 Southwest 4th Street|Topeka|KS|66606||https://wsbctopeka.org/
+w197166511|Calvary Lutheran Church|39.1235|-95.6650|lutheran|4211 Northwest Topeka Boulevard|Topeka|KS|66617|(785) 286-1431|https://calvarytopeka.org/
+w197166512|Faith Assembly of God|39.1141|-95.6637|pentecostal|3710 Northwest Topeka Boulevard|Topeka|KS|66617|(785) 286-0429|https://www.faithfamilylife.com/
+w197166627|Open Way Full Gospel Church|39.0697|-95.6676|pentecostal|200 Northwest Gordon Street|Topeka|KS|66608|(785) 233-8442|http://openway.church/
+w197166685|West Side Baptist Church|39.0582|-95.6852|baptist|1008 Southwest 4th Street|Topeka|KS|66606|(785) 233-4241|https://wsbctopeka.org/
 w197168682|North Topeka Baptist Church|39.0692|-95.6672|baptist|123 Northwest Gordon Street|Topeka|KS|66608|(785) 233-8071
 w197368757|Grace Missionary Baptist Church|39.1523|-95.6645|baptist|5821 Northwest Topeka Boulevard|Topeka|KS|66617|(785) 640-1784
 w197464004|Heartland Worship Center|39.0753|-95.6703||1401 Northwest Harrison Street|Topeka|KS|66608|(785) 232-5503|https://www.churchofgod.org/
-w197475333|Kansas Avenue United Methodist|39.0701|-95.6657|methodist|1029 North Kansas Avenue|Topeka|KS|66608
-w197535680|Topeka Church of the Brethren|39.1040|-95.6737|mennonite|3201 Northwest Rochester Road|Topeka|KS|66617
+w197475333|Kansas Avenue United Methodist|39.0701|-95.6657|methodist|1029 North Kansas Avenue|Topeka|KS|66608|(785) 234-0507|http://www.kaumc-topeka.com/
+w197535680|Topeka Church of the Brethren|39.1040|-95.6737|mennonite|3201 Northwest Rochester Road|Topeka|KS|66617|(785) 286-1035|http://www.brethren.org/
 w197629075|Open Arms Outreach Ministry|39.0352|-95.6801||1812 Southwest Van Buren Street|Topeka|KS|66612|(785) 232-3463
 w197817092|Fairlawn Heights Wesleyan Church|39.0442|-95.7435|methodist|5200 Southwest Huntoon Street|Topeka|KS|66604|(785) 273-4200|https://fhwc.org/
-w197817102|First Lutheran Church|39.0455|-95.7423|lutheran|1234 Southwest Fairlawn Road|Topeka|KS|66604||https://www.1stlutherantopeka.org/
+w197817102|First Lutheran Church|39.0455|-95.7423|lutheran|1234 Southwest Fairlawn Road|Topeka|KS|66604|(785) 272-5302|https://www.1stlutherantopeka.org/
 w197835335|Wanamaker Road Baptist Church|39.0174|-95.7618|baptist|2700 Southwest Wanamaker Road|Topeka|KS|66614|(785) 272-9323|http://www.wrbctopeka.com/|Su 10:30
-w197879561|Central United Presbyterian Church|39.0444|-95.6888|presbyterian|1220 Southwest Fillmore Street|Topeka|KS|66604|(785) 232-7758
+w197879561|Central United Presbyterian Church|39.0444|-95.6888|presbyterian|1220 Southwest Fillmore Street|Topeka|KS|66604|(785) 232-7758|http://centralpres.com
 w198058584|Northside Church of Christ|39.1212|-95.6725|churchofchrist|4112 Northwest Rochester Road|Topeka|KS|66617
 w198124787|Kansas Avenue United Methodist Church|39.0769|-95.6628|methodist|1531 North Kansas Avenue|Topeka|KS|66608
 w198400975|Saints Peter and Paul Antiochian Orthodox Christian Church|39.0443|-95.7093|orthodox|2516 Southwest Huntoon Street|Topeka|KS|66604|(785) 221-1563|https://www.peterandpaul.net/
@@ -146,131 +340,131 @@ w198739350|Southwest Church of Christ|39.0154|-95.7180|churchofchrist|3216 South
 w199676099|Westboro Baptist Church|39.0453|-95.7215|baptist|3701 Southwest 12th Street|Topeka|KS|66604|(785) 273-0325|https://godhatesfags.com/
 w199750811|Lakeview Church of the Nazarene|39.0169|-95.6147|nazarene|2835 Southeast Croco Road|Topeka|KS|66605|(785) 266-3247|https://www.topekalakeview.com/
 w200753194|East Side Baptist Church|39.0142|-95.5946|baptist|4425 Southeast 29th Street|Topeka|KS|66605|(785) 379-9933|https://esbcks.org/esbc2.0/
-w200753200|Highland Heights Christian Church|39.0144|-95.5851||2930 Southeast Tecumseh Road|Tecumseh|KS|66542|(785) 379-5642
+w200753200|Highland Heights Christian Church|39.0144|-95.5851||2930 Southeast Tecumseh Road|Tecumseh|KS|66542|(785) 379-5642|https://youtube.com/@highlandheightscc
 w200753222|The House of The Lord Church|39.0212|-95.6316||2531 Southeast Wittenberg Road|Topeka|KS|66605|(785) 266-5683
-w200764768|Mount Carmel Missionary Baptist Church|39.0470|-95.6577|baptist|610 Southeast Lime Street|Topeka|KS|66607|(785) 234-4422
-w200819688|Tecumseh United Methodist Church|39.0489|-95.5813|methodist|334 Southeast Tecumseh Road|Tecumseh|KS|66542||https://www.tecumsehumc.com/
+w200764768|Mount Carmel Missionary Baptist Church|39.0470|-95.6577|baptist|610 Southeast Lime Street|Topeka|KS|66607|(785) 234-4422|http://mountcarmeltopeka.org/
+w200819688|Tecumseh United Methodist Church|39.0489|-95.5813|methodist|334 Southeast Tecumseh Road|Tecumseh|KS|66542|(785) 379-5005|https://www.tecumsehumc.com/
 w200823784|Shawnee Heights Baptist Church|39.0145|-95.5967|baptist|4335 Southeast 29th Street|Topeka|KS|66605|(785) 266-5600|http://www.shawneeheights.org/
 w200958069|Christ's Church|39.0766|-95.6652||222 Northwest Paramore Street|Topeka|KS|66608|(785) 640-8599
-w200983116|Lowman United Methodist Church|39.0408|-95.7259|methodist|4000 Southwest Drury Lane|Topeka|KS|66604
+w200983116|Lowman United Methodist Church|39.0408|-95.7259|methodist|4000 Southwest Drury Lane|Topeka|KS|66604|(785) 272-8921|http://www.lowmanumc.org/
 w200995828|Saint Davids Episcopal Church|39.0371|-95.7256|episcopal|3916 Southwest 17th Street|Topeka|KS|66604|(785) 272-5144|https://stdavidschurch.com/
-w200995830|Faith Lutheran Church|39.0365|-95.7244|lutheran|1716 Southwest Gage Boulevard|Topeka|KS|66604||https://www.faithlutherantopeka.com/
+w200995830|Faith Lutheran Church|39.0365|-95.7244|lutheran|1716 Southwest Gage Boulevard|Topeka|KS|66604|(785) 272-4214|https://www.faithlutherantopeka.com/
 w203120489|Imago Dei|39.0725|-95.6663|methodist|1201 Northwest Central Avenue|Topeka|KS|66608|(785) 233-8244
-w203881192|Pilgrim Missionary Baptist Church|39.0065|-95.6711|baptist|531 Southeast 34th Street|Topeka|KS|66605|(785) 266-8507
+w203881192|Pilgrim Missionary Baptist Church|39.0065|-95.6711|baptist|531 Southeast 34th Street|Topeka|KS|66605|(785) 266-8507|http://www.pilgrimbaptist.com
 w203920170|Potwin Presbyterian Church|39.0585|-95.6921|presbyterian|400 Southwest Washburn Avenue|Topeka|KS|66606|(785) 235-1311|https://potwinpres.org/
-w203920788|University United Methodist Church|39.0374|-95.7009|methodist|1621 Southwest College Avenue|Topeka|KS|66604||https://www.universityumctopeka.org/
-w204004087|Church of the Living God|39.0164|-95.6711||2816 Southeast Jefferson Street|Topeka|KS|66605
-w204004115|Highland Park Baptist Church|39.0156|-95.6673|baptist|820 Southeast 29th Street|Topeka|KS|66605
-w204036755|Overcoming Fellowship Church of God in Christ|39.0358|-95.6459|pentecostal|2401 Southeast 11th Street|Topeka|KS|66607|(785) 233-0899
-w204036856|El Shaddai Ministries Church of God in Christ|39.0381|-95.6385|pentecostal|920 Southeast Sherman Avenue|Topeka|KS|66607
+w203920788|University United Methodist Church|39.0374|-95.7009|methodist|1621 Southwest College Avenue|Topeka|KS|66604|(785) 235-2331|https://www.universityumctopeka.org/
+w204004087|Church of the Living God|39.0164|-95.6711||2816 Southeast Jefferson Street|Topeka|KS|66605|(785) 224-3229|http://cotlgtopeka.com/
+w204004115|Highland Park Baptist Church|39.0156|-95.6673|baptist|820 Southeast 29th Street|Topeka|KS|66605|(785) 232-5469|https://www.sbc.net/
+w204036755|Overcoming Fellowship Church of God in Christ|39.0358|-95.6459|pentecostal|2401 Southeast 11th Street|Topeka|KS|66607|(785) 233-0899|http://openarmsministriescogic.org/
+w204036856|El Shaddai Ministries Church of God in Christ|39.0381|-95.6385|pentecostal|920 Southeast Sherman Avenue|Topeka|KS|66607|(785) 232-5754|http://www.esmcctopeka.org/
 w204036874|VIDA Ministries|39.0454|-95.6341|presbyterian|3168 Southeast 6th Avenue|Topeka|KS|66607|(785) 234-3369|http://www.vidaeastboro.org/
 w204339905|Zion Tabernacle|39.0486|-95.6600||1020 Southeast 6th Avenue|Topeka|KS|66607|(785) 783-2818
 w204339937|Emmanuel Church|39.0431|-95.6372||638 Southeast Carnahan Avenue|Topeka|KS|66607|(785) 233-1526
-w204874470|New Jerusalem Baptist Church|39.0456|-95.6613|baptist|1018 Southeast 8th Avenue|Topeka|KS|66607
-w204874567|East Topeka United Methodist Church|39.0458|-95.6583|methodist|708 Southeast Lime Street|Topeka|KS|66607
+w204874470|New Jerusalem Baptist Church|39.0456|-95.6613|baptist|1018 Southeast 8th Avenue|Topeka|KS|66607|(785) 233-0981
+w204874567|East Topeka United Methodist Church|39.0458|-95.6583|methodist|708 Southeast Lime Street|Topeka|KS|66607|(785) 354-7262|http://umc.org
 w207813348|Gethsemane Church of God In Christ|39.0745|-95.6632|pentecostal|1404 North Kansas Avenue|Topeka|KS|66608|(785) 354-4678|https://www.gethsemanecogic.com
 w207822975|St. Peter's United Methodist Church - Topeka|39.1081|-95.7213|methodist|3737 Northwest 35th Street|Topeka|KS|66618
 w207823557|Calvary Church of God In Christ|39.0739|-95.6690|pentecostal|1301 Northwest Van Buren Street|Topeka|KS|66608|(785) 232-3035|https://www.cogic.org/
 w208069225|Harvest Family Fellowship|39.0545|-95.6812|pentecostal|522 Southwest Polk Street|Topeka|KS|66603|(785) 232-3939|https://topekaharvest.vpweb.com/
-w208166472|Fellowship Bible Church|39.0516|-95.7814|nondenom|6800 Southwest 10th Street|Topeka|KS|66615||https://www.fbctopeka.com/
-w208420338|South Knollwood Baptist Church|39.0148|-95.7007|baptist|1813 Southwest 29th Street|Topeka|KS|66611
+w208166472|Fellowship Bible Church|39.0516|-95.7814|nondenom|6800 Southwest 10th Street|Topeka|KS|66615|(785) 478-0002|https://www.fbctopeka.com/
+w208420338|South Knollwood Baptist Church|39.0148|-95.7007|baptist|1813 Southwest 29th Street|Topeka|KS|66611|(785) 266-6837|http://skbconline.com/
 w208420341|Southwest Baptist Church|39.0142|-95.7356|baptist|2901 Southwest Eveningside Drive|Topeka|KS|66614|(785) 272-2219|https://southwestbaptistchurch.com/
 w209125794|Saint Stanislaus Church|39.1328|-95.9527|catholic|701 Main Street|Rossville|KS|66533|(785) 584-6612|http://www.ststanchurch.org/
 w210325618|Southern Hills Mennonite Church|39.0002|-95.6734|mennonite|511 Southeast 37th Street|Topeka|KS|66605|(785) 266-9403|http://southernhills.ks.us.mennonite.net/
-w210328102|Capitol City Community Church of God|39.0001|-95.6637|pentecostal|1191 Southeast 37th Street|Topeka|KS|66605|(785) 266-5184
-w210389057|Grace Baptist Church|39.0721|-95.6369|baptist|1110 Northeast Michigan Avenue|Topeka|KS|66616
-w210389059|Oakland Christian Church|39.0701|-95.6375||1001 Northeast Michigan Avenue|Topeka|KS|66616||http://holyground.topeka.net/church/oakland-christian-church
+w210328102|Capitol City Community Church of God|39.0001|-95.6637|pentecostal|1191 Southeast 37th Street|Topeka|KS|66605|(785) 266-5184|http://www.capitolcityccog.org
+w210389057|Grace Baptist Church|39.0721|-95.6369|baptist|1110 Northeast Michigan Avenue|Topeka|KS|66616|(785) 234-6501|http://www.gracesbc-gardner.com
+w210389059|Oakland Christian Church|39.0701|-95.6375||1001 Northeast Michigan Avenue|Topeka|KS|66616|(785) 256-0250|http://holyground.topeka.net/church/oakland-christian-church
 w210389060|Oakland Church of the Nazarene|39.0693|-95.6365|nazarene|939 Northeast Oakland Avenue|Topeka|KS|66616||https://nazarene.org/
-w210953349|First Baptist Church of Silver Lake|39.1048|-95.8558|baptist|301 East Railroad Avenue|Silver Lake|KS||(785) 582-4379
-w211227553|Silver Lake United Methodist Church|39.1034|-95.8591|methodist|200 South Madore Street|Silver Lake|KS
+w210953349|First Baptist Church of Silver Lake|39.1048|-95.8558|baptist|301 East Railroad Avenue|Silver Lake|KS|66539|(785) 582-4379|http://www.fbcsl.churchtrac.com/
+w211227553|Silver Lake United Methodist Church|39.1034|-95.8591|methodist|200 South Madore Street|Silver Lake|KS|66539|(785) 582-4714|http://www.silverlakeumc.org/
 w211445753|Countryside Christian Church|39.1121|-95.5957||3635 Northeast K4 Highway|Topeka|KS|66617|(785) 286-0027|https://www.ccctopeka.com/
 w211909966|Family Life Church of the Nazarene|39.1288|-95.6769|nazarene|1211 Northwest 46th Street|Topeka|KS|66618||https://www.myfamilylifechurch.org/
-w211911066|Northern Hills Baptist Church|39.1587|-95.6756|baptist|920 Northwest 62nd Street|Topeka|KS|66618
-w214754069|Rolling Hills Christian Church|39.1288|-95.7208||4530 Northwest Hiawatha Place|Topeka|KS|66618
+w211911066|Northern Hills Baptist Church|39.1587|-95.6756|baptist|920 Northwest 62nd Street|Topeka|KS|66618|(785) 246-0260
+w214754069|Rolling Hills Christian Church|39.1288|-95.7208||4530 Northwest Hiawatha Place|Topeka|KS|66618|(785) 286-0601|http://www.rhcctopeka.org/
 w215013381|Pleasant Hill United Methodist Church|39.1536|-95.6689|methodist|5919 Northwest Glenwood Drive|Topeka|KS|66617||http://pleasanthillumc.org/
-w215970801|Northside Church of Christ|39.1289|-95.6684|churchofchrist|555 Northwest 46th Street|Topeka|KS|66617|(785) 286-2124
+w215970801|Northside Church of Christ|39.1289|-95.6684|churchofchrist|555 Northwest 46th Street|Topeka|KS|66617|(785) 286-2124|http://nscofc.com/
 w216033448|First Church of the Nazarene|39.0498|-95.6920|nazarene|1213 Southwest 10th Avenue|Topeka|KS|66604|(785) 232-3316|https://nazarene.org/
-w216233751|Antioch Missionary Baptist Church|39.0422|-95.6653|baptist|813 Southeast 11th Street|Topeka|KS|66607
+w216233751|Antioch Missionary Baptist Church|39.0422|-95.6653|baptist|813 Southeast 11th Street|Topeka|KS|66607|(785) 232-4856|https://www.givelify.com/givenow/1.0/MTQ3ODY=/selection
 w216251737|Bethel Apostolic Church|39.0111|-95.6552|pentecostal|3113 Southeast Keystone Avenue|Topeka|KS|66605|(785) 266-4443
-w216253480|Covenant Baptist Church|39.0010|-95.7500|baptist|5440 Southwest 37th Street|Topeka|KS|66614
+w216253480|Covenant Baptist Church|39.0010|-95.7500|baptist|5440 Southwest 37th Street|Topeka|KS|66614|(620) 663-4164|http://cbctopeka.com
 w216253962|Faith Community Church|39.0008|-95.7471|nondenom|5310 Southwest 37th Street|Topeka|KS|66614||http://www.faithtopeka.org/
 w216255134|California Acres Church of Christ|39.0301|-95.6485|churchofchrist|2200 Southeast 21st Street|Topeka|KS|66607|(785) 233-9269|http://californiaacreschurch.com/
 w216255135|True Holiness Church of God in Christ|39.0301|-95.6504|pentecostal|2020 Southeast 21st Street|Topeka|KS|66607|(785) 233-9545
-w216255136|Good Shepherd Family Church|39.0305|-95.6507||2054 Southeast California Avenue|Topeka|KS|66607|(785) 783-7774
+w216255136|Good Shepherd Family Church|39.0305|-95.6507||2054 Southeast California Avenue|Topeka|KS|66607|(785) 783-7774|http://goodshepherd.com
 w216262983|Cornerstone Community Church|39.0298|-95.7987|mennonite|7620 Southwest 21st Street|Topeka|KS|66615|(785) 478-2929|https://cornerstonetopeka.com/
 w216262984|Good Shepherd Church|39.0298|-95.7997||7630 Southwest 21st Street|Topeka|KS|66615|(785) 273-6830|http://gscalive.com/
 w216567936|East Branch Missionary Baptist Church|39.0423|-95.6570|baptist|1100 Southeast Locust Street|Topeka|KS|66607
 w216567937|Emmanuel Temple Church|39.0422|-95.6565||1101 Southeast Lafayette Street|Topeka|KS|66607|(785) 234-8229
 w216699366|Greater Brown Chapel African Methodist Episcopal Church|39.0406|-95.6654|methodist|1235 Southeast Washington Street|Topeka|KS|66607|(785) 233-8807
-w216699682|Highland Park Christian Church|39.0146|-95.6582|methodist|2914 Southeast Michigan Avenue|Topeka|KS|66605
+w216699682|Highland Park Christian Church|39.0146|-95.6582|methodist|2914 Southeast Michigan Avenue|Topeka|KS|66605|(785) 266-6555|https://highlandparkumc.churchtrac.com/
 w216739459|Mother Teresa of Calcutta Catholic Church|39.1306|-95.6908|catholic|2014 Northwest 46th Street|Topeka|KS|66618|(785) 286-2188|http://www.mtcctopeka.org/
 w216749179|First Free Will Baptist Church|39.0184|-95.7253|baptist|3900 Southwest Shunga Drive|Topeka|KS|66614||https://www.ksfwb.org/topeka-first-free-will-baptist-church.php
-w216783116|Saint Augustine Anglican Church|39.0273|-95.8345|episcopal|2140 Southwest Hodges Road|Topeka|KS|66614||http://www.topeka-anglican.org/
+w216783116|Saint Augustine Anglican Church|39.0273|-95.8345|episcopal|2140 Southwest Hodges Road|Topeka|KS|66614|(785) 478-9231|http://www.topeka-anglican.org/
 w216784180|Lighthouse Bible Church|39.1593|-95.7217|nondenom|4110 Northwest 62nd Street|Topeka|KS|66618|(785) 246-0138|https://lighttopeka.com/
 w216902373|Asbury Mount Olive United Methodist Church|39.0461|-95.6921|methodist|1196 Southwest Buchanan Street|Topeka|KS|66604|(785) 232-6801
-w216906505|First Congregational Church|39.0366|-95.7138|ucc|1701 Southwest Collins Avenue|Topeka|KS|66604||https://embracethequestions.com/
+w216906505|First Congregational Church|39.0366|-95.7138|ucc|1701 Southwest Collins Avenue|Topeka|KS|66604|(785) 233-1786|https://embracethequestions.com/
 w216906578|Quivira Heights Church of Christ|39.0353|-95.7407|churchofchrist|1718 Southwest Crest Drive|Topeka|KS|66604|(785) 272-3710|https://qhcofc.com/
-w216909320|Saint Andrews Presbyterian Church|39.0000|-95.7011|presbyterian|1821 Southwest 37th Street|Topeka|KS|66611
-w216909772|True Light Baptist Church|39.0310|-95.6507|baptist|2046 Southeast California Avenue|Topeka|KS|66607|(785) 233-3298
+w216909320|Saint Andrews Presbyterian Church|39.0000|-95.7011|presbyterian|1821 Southwest 37th Street|Topeka|KS|66611|(785) 266-7077|http://www.standrewstopeka.org/
+w216909772|True Light Baptist Church|39.0310|-95.6507|baptist|2046 Southeast California Avenue|Topeka|KS|66607|(785) 233-3298|https://true-light-baptist-church-ks.hub.biz/
 w216910248|West Side Christian Church|39.0590|-95.6999||410 Southwest Lindenwood Avenue|Topeka|KS|66606|(785) 234-0469|https://www.westsidedisciples.org/
 w216951207|Clay Street Baptist Ministries , We Care Baptist Ministries|39.0232|-95.6611|baptist|2425 Southeast Indiana Avenue|Topeka|KS|66605
 w217065916|Saint Matthews Catholic Church|39.0182|-95.6647|catholic|2700 Southeast Virginia Avenue|Topeka|KS|66605|(785) 232-2330|https://saintmatthews.org/
-w217126787|Fellowship Christian Baptist Church|39.0183|-95.6620|baptist|2714 Southeast Kentucky Avenue|Topeka|KS|66605|(785) 266-4025
+w217126787|Fellowship Christian Baptist Church|39.0183|-95.6620|baptist|2714 Southeast Kentucky Avenue|Topeka|KS|66605|(785) 266-4025|http://ebenezerbaptistchurch.net
 w217138345|Harvest Church West Branch|39.0096|-95.6604||3200 Southeast Indiana Avenue|Topeka|KS|66605|(785) 478-4428|http://www.harvestchurchkc.com/
 w217211043|Fairfax Church of God|39.0463|-95.6289|pentecostal|436 Southeast Fairfax Street|Topeka|KS|66607|(785) 357-1341
 w217215811|Lighthouse On The Rock|39.0623|-95.6524|pentecostal|553 Northeast Wilson Avenue|Topeka|KS|66616|(785) 266-2689|http://www.lotrtopeka.com/
 w217293143|Southwest Christian Church|39.0432|-95.7530||5747 Southwest Huntoon Street|Topeka|KS|66604|(785) 272-0564|http://www.swcc-topeka.org/
-w217301625|Oakland United Methodist Church|39.0664|-95.6413|methodist|801 Northeast Chester Avenue|Topeka|KS|66616||http://holyground.topeka.net/church/oakland-united-methodist-church
+w217301625|Oakland United Methodist Church|39.0664|-95.6413|methodist|801 Northeast Chester Avenue|Topeka|KS|66616|(785) 235-1010|http://holyground.topeka.net/church/oakland-united-methodist-church
 w217301629|Saint Johns Lutheran Church|39.0504|-95.6887|lutheran|901 Southwest Fillmore Street|Topeka|KS|66606|(785) 354-7132|https://www.stjohnlcmstopeka.org/
 w217301633|Trinity Evangelical Lutheran Church|39.0532|-95.6904|lutheran|719 Southwest Buchanan Street|Topeka|KS|66606|(785) 233-0767|http://www.topekatlc.org/
 w217303553|West Ridge Church Southern Baptist|39.0337|-95.7991|baptist|7627 Southwest 17th Street|Topeka|KS|66615|(785) 271-1296|http://www.westridgebaptistchurch.com/
 w217310145|Topeka Reformed Presbyterian Church|39.0065|-95.8160|reformed|8345 Southwest 33rd Street|Tokepa|KS|66614|(785) 272-1940|https://www.topekareformedpres.org/|Su 10:45, 18:30
-w217345139|Shiloh Baptist Church|39.0457|-95.6929|baptist|1211 Southwest 12th Street|Topeka|KS|66604|(785) 232-0674
+w217345139|Shiloh Baptist Church|39.0457|-95.6929|baptist|1211 Southwest 12th Street|Topeka|KS|66604|(785) 232-0674|http://shilohbaptistchurchoftopeka.org/
 w217346386|Lakeside Southern Baptist Church|39.1051|-95.8647|baptist|10435 Northwest Parr Road|Silver Lake|KS|66539|(785) 582-4200|http://holyground.topeka.net/church/lakeside-southern-baptist-church
-w217350424|Rossville Christian Church|39.1384|-95.9499||411 Spruce Street|Rossville|KS|66533||https://www.rccinhisgrip.com/
+w217350424|Rossville Christian Church|39.1384|-95.9499|nondenom|411 Spruce Street|Rossville|KS|66533|(785) 584-6351|https://www.rccinhisgrip.com/
 w217350917|Rossville United Methodist Church|39.1384|-95.9512|methodist|417 Pearl Street|Rossville|KS|66533|(785) 584-6358|http://www.gbgm-umc.org/rossville/
-w217373486|Grantville United Methodist Church|39.0836|-95.5638|methodist|3724 South Street|Grantville|KS|66429
-w217378809|Saint Aloysius Catholic Church|39.1868|-95.5587|catholic|615 East Wyandotte Street|Meriden|KS|66512
-w217379354|Saint Theresa Church|39.0763|-95.3937|catholic|203 East 3rd Street|Perry|KS|66073|(785) 597-5656
+w217373486|Grantville United Methodist Church|39.0836|-95.5638|methodist|3724 South Street|Grantville|KS|66429|(785) 246-3621|http://grantvilleksumc.org/
+w217378809|Saint Aloysius Catholic Church|39.1868|-95.5587|catholic|615 East Wyandotte Street|Meriden|KS|66512|(785) 484-3312|http://staloysiusinmeriden.org/
+w217379354|Saint Theresa Church|39.0763|-95.3937|catholic|203 East 3rd Street|Perry|KS|66073|(785) 597-5656|http://www.sttheresainperry.org/
 w217417924|Western Hills Baptist Church|39.0133|-95.8158|baptist|2900 Southwest Auburn Road|Topeka|KS|66614|(785) 478-3083|http://www.whillschurch.org
-w235062249|Saint Mary's Church|39.6819|-95.3305|||Denton|KS
-w235410243|First Bptist Church|39.7882|-95.0895|baptist||Troy|KS
-w292500544|Sacred Heart Catholic Church|39.1012|-95.0948|catholic||Tonganoxie|KS
-w292500573|West Haven Baptist Church|39.1030|-95.0946|baptist||Tonganoxie|KS
+w235062249|Saint Mary's Church|39.6819|-95.3305|catholic|446 KS-137|Denton|KS|66424||http://en.wikipedia.org/wiki/index.html
+w235410243|First Bptist Church|39.7882|-95.0895|baptist|210 N Main St|Troy|KS|66087|(785) 985-3888|http://www.fbctroyks.org/
+w292500544|Sacred Heart Catholic Church|39.1012|-95.0948|catholic|1100 West St|Tonganoxie|KS|66086|(913) 369-2851|http://shcct.com/religious-education/youth-group
+w292500573|West Haven Baptist Church|39.1030|-95.0946|baptist|1000 West St|Tonganoxie|KS|66086|(913) 369-9422|https://www.westhaven.church/
 w316977251|Saint Joseph Catholic Church|39.0570|-95.6746|catholic|227 Southwest Van Buren Street|Topeka|KS|66603|(785) 232-2863|https://www.sacredheartstjosephcatholic.org/
-w323771373|First UMC|39.4628|-95.7540|methodist||Holton|KS
-w368311132|Lecompton United Methodist Church|39.0438|-95.3942|methodist||Lecompton|KS
+w323771373|First UMC|39.4628|-95.7540|methodist|1401 W 4th St|Holton|KS|66436|(785) 364-3275|http://www.1stumcholton.org/
+w368311132|Lecompton United Methodist Church|39.0438|-95.3942|methodist|402 Elmore St|Lecompton|KS|66050|(785) 887-6327|http://www.lecomptonumc.org/
 w369601978|Camp Creek Church|39.5202|-95.2350|||Atchison|KS
-w369614332|Coal Creek Church|39.4066|-95.4598|||Valley Falls|KS
-w469731006|First United Methodist Church Hiawatha|39.8576|-95.5330|methodist|410 Hiawatha Avenue|Hiawatha|KS|66434||https://sites.google.com/view/hiawathafirstumc/home
-w469736247|First Baptist Chuch of Hiawatha|39.8423|-95.5305|baptist||Hiawatha|KS|||https://fbchiawatha.org/
-w545053123|Highland CHristian Church|39.8599|-95.2649||102 East Main Street|Highland|KS|66035
+w369614332|Coal Creek Church|39.4066|-95.4598|methodist|19804 Coal Creek Rd|Valley Falls|KS|66088|(785) 945-3344
+w469731006|First United Methodist Church Hiawatha|39.8576|-95.5330|methodist|410 Hiawatha Avenue|Hiawatha|KS|66434|(785) 742-7434|https://sites.google.com/view/hiawathafirstumc/home
+w469736247|First Baptist Chuch of Hiawatha|39.8423|-95.5305|baptist|210 Lodge Rd|Hiawatha|KS|66434|(785) 742-3423|https://fbchiawatha.org/
+w545053123|Highland CHristian Church|39.8599|-95.2649||102 East Main Street|Highland|KS|66035|(785) 442-3447|http://highlandchristchurch.com/
 w545053124|St. Martha's AME Church|39.8594|-95.2619|methodist||Highland|KS
 w545053125|Highland Presbyterian Church|39.8593|-95.2701|presbyterian||Highland|KS
-w556014818|Riverbend Bible Church|39.5616|-95.1188|nondenom|410 Commercial Street|Atchison|KS|66002||https://www.riverbendbiblechurch.org/
-w556676184|St. Lawrence Catholic Church|39.3447|-95.1163|catholic||Easton|KS
-w556676187|Easton United Methodist Church|39.3452|-95.1195|methodist||Easton|KS
+w556014818|Riverbend Bible Church|39.5616|-95.1188|nondenom|410 Commercial Street|Atchison|KS|66002|(785) 313-1390|https://www.riverbendbiblechurch.org/
+w556676184|St. Lawrence Catholic Church|39.3447|-95.1163|catholic|211 W Riley St|Easton|KS|66020|(913) 773-5712|http://www.sjslparish.org
+w556676187|Easton United Methodist Church|39.3452|-95.1195|methodist|4 St|Easton|KS|66020|(913) 773-8365
 w560121223|Kickapoo Indian Church|39.7074|-95.6680|||Granada|KS
-w584994032|Saint Joseph of the Valley Church|39.3385|-95.0585|||Leavenworth|KS
-w614205447|Rock Creek Bible Church|39.2298|-95.5337|nondenom||Rock Creek|KS
+w584994032|Saint Joseph of the Valley Church|39.3385|-95.0585||31151 207th St|Leavenworth|KS|66048|(913) 758-9225|http://www.sjslparish.org
+w614205447|Rock Creek Bible Church|39.2298|-95.5337|nondenom|5257 Highway K92|Rock Creek|KS|66512|(785) 422-2814|http://www.rockcreekbiblechurch.org
 w614588726|Ross Family Chapel & Amphitheatre|39.2036|-95.4042|||Oskaloosa|KS
-w650797549|Oakland Presbyterian Church|39.0700|-95.6357|presbyterian|2810 Northeast Thomas Avenue|Topeka|KS|66616
-w679866887|Most Pure Heart of Mary Catholic Church|39.0363|-95.7220|catholic||Topeka|KS
-w679891986|Crestview Methodist Church|39.0262|-95.7362|methodist||Topeka|KS
-w681006421|First Congregational Church|39.1096|-95.0899|ucc|303 East 4th Street|Tonganoxie|KS|66086
-w681008150|Victory Baptist Church|39.0991|-95.0943|baptist||Tonganoxie|KS
-w681008284|First Baptist Church|39.1077|-95.0893|baptist||Tonganoxie|KS
-w681008347|Cornerstone Family Worship|39.1071|-95.0919|||Tonganoxie|KS
-w681008411|Methodist Church|39.1090|-95.0893|methodist||Tonganoxie|KS
+w650797549|Oakland Presbyterian Church|39.0700|-95.6357|presbyterian|2810 Northeast Thomas Avenue|Topeka|KS|66616|(785) 232-1029|http://www.pcusa.org
+w679866887|Most Pure Heart of Mary Catholic Church|39.0363|-95.7220|catholic|3601 SW 17th St|Topeka|KS|66604|(785) 272-5590|http://www.mphm.com/
+w679891986|Crestview Methodist Church|39.0262|-95.7362|methodist|2245 SW Eveningside Dr|Topeka|KS|66614|(785) 272-3676|https://crestviewumc.org/
+w681006421|First Congregational Church|39.1096|-95.0899|ucc|303 East 4th Street|Tonganoxie|KS|66086|(913) 845-2293|http://www.firstcongregationalchurch-tks.org/
+w681008150|Victory Baptist Church|39.0991|-95.0943|baptist|1302 West St|Tonganoxie|KS|66086|(913) 845-2562|https://victorybaptistchur03.wixsite.com/victorybaptistchurch
+w681008284|First Baptist Church|39.1077|-95.0893|baptist|321 E 6th St|Tonganoxie|KS|66086|(913) 845-8434|http://www.abc-usa.org
+w681008347|Cornerstone Family Worship|39.1071|-95.0919|||Tonganoxie|KS||(913) 369-2600|https://linktr.ee/cornerstonefamilyworship
+w681008411|Methodist Church|39.1090|-95.0893|methodist|328 E 4th St|Tonganoxie|KS|66086|(913) 845-2814|http://www.tonganoxieumc.org/
 w681259207|Saint Charles Catholic Church|39.7861|-95.0959|catholic||Troy|KS
-w814003416|Zion Lutheran Church|39.8469|-95.5267|lutheran||Hiawatha|KS|||https://neklutherans.org/
-w814007280|Trinity United Methodist Church|39.8527|-95.5301|methodist||Hiawatha|KS
-w814007689|Saint Ann's Catholic Church|39.8578|-95.5393|catholic|508 North 8th Street|Hiawatha|KS|66434
-w814256227|St. Ann Catholic Church|39.5199|-95.4008|catholic||Effingham|KS
-w814258997|Bethany United Church of Christ|39.8553|-95.5354|churchofchrist|303 North 6th Street|Hiawatha|KS|66434||https://www.hiawathaucc.org/
-w814356821|Second Baptist Church of Hiawatha|39.8499|-95.5410|baptist||Hiawatha|KS
+w814003416|Zion Lutheran Church|39.8469|-95.5267|lutheran|613 S 1st St|Hiawatha|KS|66434|(785) 742-3995|https://neklutherans.org/
+w814007280|Trinity United Methodist Church|39.8527|-95.5301|methodist|105 S 3rd St|Hiawatha|KS|66434|(785) 742-2844|http://trinitygnv.org
+w814007689|Saint Ann's Catholic Church|39.8578|-95.5393|catholic|508 North 8th Street|Hiawatha|KS|66434|(785) 742-3010|https://archkck.org/school/hiawatha-st-ann
+w814256227|St. Ann Catholic Church|39.5199|-95.4008|catholic|301 William St|Effingham|KS|66023|(913) 833-5660|http://www.stanneffingham.org/
+w814258997|Bethany United Church of Christ|39.8553|-95.5354|churchofchrist|303 North 6th Street|Hiawatha|KS|66434|(785) 742-2353|https://www.hiawathaucc.org/
+w814356821|Second Baptist Church of Hiawatha|39.8499|-95.5410|baptist|308 S 9th St|Hiawatha|KS|66434|(785) 288-1384
 w815796337|St Augustine|39.7906|-95.7885|catholic||Capioma|KS
-w817095841|Calvary Temple Assembly of God|39.8454|-95.5276|pentecostal||Hiawatha|KS
+w817095841|Calvary Temple Assembly of God|39.8454|-95.5276|pentecostal|800 S 1st St|Hiawatha|KS|66434|(785) 742-3953|http://www.ctaghiawatha.com/
 w817382296|First Presbyterian Church|39.8504|-95.5377|presbyterian|701 Kickapoo Street|Hiawatha|KS|66434||https://www.hiawathapres.com/index.html
 w825637922|St. Leo|39.6655|-95.5254|catholic||Horton|KS
 w856109979|Denison Reformed Presbyterian Church|39.3979|-95.6272|reformed|106 7th Street|Denison|KS|66419|(785) 935-2372|https://www.denisonrp.org

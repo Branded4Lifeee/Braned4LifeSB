@@ -1,255 +1,556 @@
 n10251727034|Fellowship Church Downtown|44.9369|-123.0390||359 Mill Street Southeast|Salem|OR
-n10580399699|Verbatim Church|44.6291|-123.0909||1305 Hill Street Southeast|Albany|OR|97322|(971) 599-3766
+n10580399699|Verbatim Church|44.6291|-123.0909|nondenom|1305 Hill Street Southeast|Albany|OR|97322|(971) 599-3766|http://www.verbatim.church/
 n10580414471|The Venetian|44.6373|-123.1073|||Albany|OR|||https://albanygrove.churchcenter.com/home
 n10814877528|New Hope Life Center|44.3182|-123.2998|||Monroe|OR
-n10846979725|Monroe Church of Christ|44.3152|-123.2988|churchofchrist||Monroe|OR
-n10879725175|Philomath Community Church|44.5410|-123.3660|nondenom||Philomath|OR
-n10879725179|College United Methodist Church|44.5410|-123.3700|methodist|1123 Main Street|Philomath|OR
+n10846979725|Monroe Church of Christ|44.3152|-123.2988|churchofchrist|180 S 6th St|Monroe|OR|97456|(541) 847-5966|http://www.monroecoc.com/
+n10879725175|Philomath Community Church|44.5410|-123.3660|nondenom|145 N 14th St|Philomath|OR|97370|(541) 929-3545|http://www.philomatcommunitychurch.com/
+n10879725179|College United Methodist Church|44.5410|-123.3700|methodist|1123 Main Street|Philomath|OR|97370|(541) 929-2412|http://www.collegeumc.com/
 n10879749275|New Hope Center|44.5478|-123.3232|||Corvallis|OR
 n10923370148|New Hope Missionary Baptist Church|44.0854|-123.1976|baptist||Eugene|OR
 n11002541873|Hub City Church|44.6370|-123.1046||121 Lyon Street South;Albany-Corvallis Highway|Albany|OR|97321|(804) 505-0482|https://www.albanyhubcity.com/
-n11140134785|Bellfountain Community Church|44.3632|-123.3538|nondenom||Monroe|OR||(541) 424-3503|https://www.bellfountaincommunitychurch.com/
+n11140134785|Bellfountain Community Church|44.3632|-123.3538|nondenom|25387 Dawson Rd|Monroe|OR|97456|(541) 424-3503|https://www.bellfountaincommunitychurch.com/
 n11342691028|Sunnyslope Christian Reformed Church|44.8906|-123.0567|reformed|197 Hrubetz Road Southeast|Salem|OR|97302|(503) 363-5159|https://www.sunnyslope.org/|Su 10:30
-n11342716858|The Redeemed Christian Church Of God|44.9204|-123.0107|pentecostal|1655 25th Street Southeast|Salem|OR|97302
-n11347865750|Life Church Salem|44.9332|-123.0795|nondenom|255 College Drive Northwest|Salem|OR|97304||https://lifechurchsalem.com/
-n11475692723|Valley Springs Church|44.5877|-123.2601|||Corvallis|OR|||https://www.valleyspringschurch.com/
-n11541210825|United Pentecostal Church|44.5713|-123.2716|pentecostal|444 Northwest 15th Street|Corvallis|OR|97330
-n11541461891|First Christian Church|44.5640|-123.2651|disciples|602 Southwest Madison Avenue|Corvallis|OR|97333
-n13515938557|Mid-Valley Baptist Church|44.5764|-123.2749|baptist||Corvallis|OR
-n14265308197|St Hilda's Episcopal Church|44.8484|-123.2381|episcopal|245 Main Street West|Monmouth|OR|97361
-n1703843573|Fairview Mennonite Church|44.6008|-123.0085|mennonite||Albany|OR
-n1706489901|South Albany Community Church|44.6174|-123.0833|nondenom|2418 Geary Street Southeast|Albany|OR|97322||https://albanycitychurch.org/
-n1991843723|Salem Heights Church|44.9056|-123.0522|||Salem|OR
-n357303209|Chapel of the Valley|44.5392|-123.6803||934 Marys Peak Road|Blodgett|OR|97326
+n11342716858|The Redeemed Christian Church Of God|44.9204|-123.0107|pentecostal|1655 25th Street Southeast|Salem|OR|97302|(971) 719-2110|https://rccgsalem.com/
+n11347865750|Life Church Salem|44.9332|-123.0795|nondenom|255 College Drive Northwest|Salem|OR|97304|(503) 362-0362|https://lifechurchsalem.com/
+n11475692723|Valley Springs Church|44.5877|-123.2601|||Corvallis|OR||(541) 286-4041|https://www.valleyspringschurch.com/
+n11541210825|United Pentecostal Church|44.5713|-123.2716|pentecostal|444 Northwest 15th Street|Corvallis|OR|97330|(541) 243-8111|https://corvallisupci.churchtrac.com/card/4
+n11541461891|First Christian Church|44.5640|-123.2651|disciples|602 Southwest Madison Avenue|Corvallis|OR|97333|(541) 753-2671|http://www.heartofcorvallis.org/
+n13515938557|Mid-Valley Baptist Church|44.5764|-123.2749|baptist|925 NW Kings Blvd|Corvallis|OR|97330|(541) 757-9796|https://www.midvalleybc.com
+n14265308197|St Hilda's Episcopal Church|44.8484|-123.2381|episcopal|245 Main Street West|Monmouth|OR|97361|(503) 838-6087|http://www.sthildaschurch.org
+n1703843573|Fairview Mennonite Church|44.6008|-123.0085|mennonite|35100 Goltra Rd SE|Albany|OR|97322|(541) 928-1067|http://www.fairviewmennonite.com/
+n1706489901|South Albany Community Church|44.6174|-123.0833|nondenom|2418 Geary Street Southeast|Albany|OR|97322|(541) 926-4762|https://albanycitychurch.org/
+n1991843723|Salem Heights Church|44.9056|-123.0522||375 Madrona Ave S|Salem|OR|97302|(503) 588-0403|http://www.salemheightschurch.org/
+n357303209|Chapel of the Valley|44.5392|-123.6803||934 Marys Peak Road|Blodgett|OR|97326|(541) 438-4611|http://www.chapelofthevalley.com
 n357313038|Old German Brethren Church|44.8979|-123.3820|mennonite||Dallas|OR
 n357365127|Chinese Christian Church of Corvallis|44.5664|-123.2678|||Corvallis|OR||||||zh
 n357365165|Alsea United Methodist Church|44.3828|-123.5969|methodist||Corvallis|OR
-n357365438|Emerald Baptist Church|44.0391|-123.0831|baptist||Eugene|OR
+n357365438|Emerald Baptist Church|44.0391|-123.0831|baptist|661 E 19th Ave|Eugene|OR|97401|(541) 349-5810|http://fbceugene.com/college/
 n357365446|Bethesda Lutheran Church|44.0704|-123.1716|lutheran|4445 Royal Avenue|Eugene|OR|97402|(541) 688-9085|https://bethesdalutheranchurch.com/
 n357365565|Elmira Church of Christ|44.0686|-123.3583|churchofchrist||Elmira|OR
 n357365599|Native American Church of Siletz|44.7489|-123.7936|||Siletz|OR
-n357365634|First Christian Church|44.6340|-123.1088|disciples||Albany|OR
-n357365640|Calvary Baptist Church|44.6100|-123.0925|baptist||Albany|OR
-n357365667|Church of God Seventh Day|44.2769|-123.1617|pentecostal||Harrisburg|OR|||http://harrisburgcog7.org/
-n357365703|Skyline Baptist Church|44.8878|-123.0656|baptist||Salem|OR
+n357365634|First Christian Church|44.6340|-123.1088|disciples|432 SW Ferry St|Albany|OR|97321|(541) 926-8606|http://www.fccalbany.com
+n357365640|Calvary Baptist Church|44.6100|-123.0925|baptist|800 34th Ave SE|Albany|OR|97322|(541) 936-9983|http://connectcbc.org/
+n357365667|Church of God Seventh Day|44.2769|-123.1617|pentecostal|820 Diamond Hill Rd|Harrisburg|OR|97446|(541) 995-8003|http://harrisburgcog7.org/
+n357365703|Skyline Baptist Church|44.8878|-123.0656|baptist|4787 Skyline Rd S|Salem|OR|97306|(503) 362-9552|http://www.skylinebaptistsalem.com/
 n357365707|Salem Chinese Evangelical Church|44.8561|-123.0278||6836 Sunnyside Road Southeast|Salem|OR|97306|||||zh
-n357365727|Jefferson Evangelical Church|44.7222|-123.0106|||Jefferson|OR
-n357365928|West Hills Community Church|44.9712|-123.0685|nondenom||Salem|OR
-n357365932|Kingwood Bible Church|44.9437|-123.0590|nondenom|1125 Elm Street Northwest|Salem|OR|97304
-n357365939|Faith Evangelical Free Church|44.9292|-123.2747|||Dallas|OR
-n357365948|Buena Vista Community Church|44.7689|-123.1528|nondenom||Albany|OR
+n357365727|Jefferson Evangelical Church|44.7222|-123.0106||552 N 2nd St|Jefferson|OR|97352|(541) 327-2531|http://www.jec.church/
+n357365928|West Hills Community Church|44.9712|-123.0685|nondenom|1650 Brush College Rd NW|Salem|OR|97304|(503) 362-7621|http://www.westhillscc.com/
+n357365932|Kingwood Bible Church|44.9437|-123.0590|nondenom|1125 Elm Street Northwest|Salem|OR|97304|(503) 399-9600|http://www.kingwoodbible.net/
+n357365939|Faith Evangelical Free Church|44.9292|-123.2747||2290 E Ellendale Ave|Dallas|OR|97338|(503) 623-8034|http://www.faithchurchdallas.org/
+n357365948|Buena Vista Community Church|44.7689|-123.1528|nondenom|11355 Church St|Albany|OR|97351|(503) 838-2247|http://buenavistacommunity.church/
 n357365956|Monmouth Evangelical Church|44.8494|-123.2369|||Monmouth|OR
 n4744234240|House of Worship|44.0390|-123.3479||87736 Oak Island Drive|Veneta|OR|97487
 n5136788168|Faith Lutheran Church|44.6236|-123.1133|lutheran|930 Queen Avenue Southwest|Albany|OR|97321|(541) 928-7660|https://www.faithalbany.org/
-n5136797781|Faith Lutheran Church|44.9900|-123.0270|lutheran|4505 River Road North|Keizer|OR|97303|(503) 393-4507
+n5136797781|Faith Lutheran Church|44.9900|-123.0270|lutheran|4505 River Road North|Keizer|OR|97303|(503) 393-4507|http://crossroads-fellowship.church/
 n5851547100|First Evangelical United Brethren Church|44.0506|-123.1053|mennonite||Eugene|OR
 n6561692987|Riverside Church|44.2678|-123.1719|||Harrisburg|OR
-n6689822285|Calvary Open Bible|44.0564|-123.0093|other||Springfield|OR
-n6838352091|Ebbert Memorial United Methodist Church|44.0491|-123.0185|methodist|532 C Street|Springfield|OR|97477
-n6838606685|Church of God|44.0495|-123.0057|pentecostal|1369 D Street|Springfield|OR|97477
+n6689822285|Calvary Open Bible|44.0564|-123.0093|other|1116 Centennial Blvd|Springfield|OR|97477|(541) 747-7125|http://www.calvaryopenbible.org
+n6838352091|Ebbert Memorial United Methodist Church|44.0491|-123.0185|methodist|532 C Street|Springfield|OR|97477|(541) 746-3513|http://www.ebbertumc.org/
+n6838606685|Church of God|44.0495|-123.0057|pentecostal|1369 D Street|Springfield|OR|97477|(541) 746-3288|http://www.springfieldcog.org/
 n7010084103|OneLove Church|44.0907|-123.0612|nondenom|2895 Chad Drive|Eugene|OR|97408|(541) 321-0878||Su 10:30
 n7010084113|Misión Bethel|44.0574|-123.0191|||Springfield|OR
-n7131968484|Alvadore Christian Church|44.1272|-123.2689||27373 8th Street|Junction City|OR|97448
+n7131968484|Alvadore Christian Church|44.1272|-123.2689||27373 8th Street|Junction City|OR|97448|(541) 688-8884|http://www.alvadorechristian.com/
 n7418072586|First Baptist Church|44.0521|-123.0100|baptist|G Street|Springfield|OR|97477|(541) 746-6031|http://FBCSpringfieldOR.com
-n7418121685|Centro Cristiano Familiar|44.0521|-123.0092|||Springfield|OR||(541) 337-8450|http://CentroCristianoFamiliar.com
+n7418121685|Centro Cristiano Familiar|44.0521|-123.0092||1175 G St|Springfield|OR|97477|(541) 337-8450|http://CentroCristianoFamiliar.com
 n761861968|Calvin Presbyterian Church|44.5851|-123.2665|presbyterian|1736 Northwest Dixon Street|Corvallis|OR|97330|(541) 757-8021|https://www.calvin-church.org/
 n8086185519|Cross Roads Christians|44.5934|-123.2620|||Corvallis|OR
 n8086419715|Beautiful Savior Evangelical Lutheran Church|44.5944|-123.2667|lutheran|2605 Northwest 13th Street|Corvallis|OR|97330|(541) 757-8953|https://www.corvallislutherans.org/
-n8086776675|Corvallis Seventh-day Adventist Church|44.5564|-123.2868|adventist|3160 Southwest Western Boulevard|Corvallis|OR|97333||https://www.corvallisadventist.com/
+n8086776675|Corvallis Seventh-day Adventist Church|44.5564|-123.2868|adventist|3160 Southwest Western Boulevard|Corvallis|OR|97333|(541) 757-8983|https://www.corvallisadventist.com/
 n8089287521|Shepherd of the Valley Lutheran Church|44.5945|-123.2641|lutheran|2650 Northwest Highland Drive|Corvallis|OR|97330|(541) 753-2816|https://svlc-corvallis.org/
-r11995601|Wesley United Methodist Church|44.0770|-123.0779|methodist||Eugene|OR|||https://www.wesleyeugene.org/
-r14175936|Salem First Church of the Nazarene|44.9484|-123.0164|nazarene||Salem|OR
+o100266548830435|Apostolic Faith Church|44.9204|-123.3187|pentecostal|217 SW Court St|Dallas|OR|97338|(503) 385-6831|http://www.apostolicfaith.org/
+o101432310087388|First Baptist Church of Junction City|44.2300|-123.2110|baptist|28957 W 18th Ave|Junction City|OR|97448|(541) 998-8211|http://www.fbcjc.com
+o102643721764969|Revival Church|44.6239|-123.1163||1099 Queen Ave SW|Albany|OR|97321
+o102928226020768|Iglesia Centro de Fe Eugene|44.0540|-123.1066||540 Adams St|Eugene|OR|97402|(541) 517-3234|http://www.cdfeugene.com/|||es
+o103037657674491|West Salem Baptist Church|44.9453|-123.0650|baptist|1373 8th St NW|Salem|OR|97304|(503) 362-0538|https://www.youtube.com/@WestSalemBaptist/streams
+o10305259150097|Dominion Covenant Fellowship Church of Oregon|44.8826|-123.0301||5040 Commercial St SE|Salem|OR|97306||http://dominionchurchoforegon.com/
+o103527614678969|Tangent Mennonite Church|44.5388|-123.1056|mennonite|32905 Old Church Rd|Tangent|OR|97389|(541) 928-2122
+o103823961128442|Blodgett Community Church|44.5921|-123.5280|nondenom|21160 Old|Blodgett|OR|97326|(541) 453-4591|https://vmchurches.org/c/blodgett-community-church/
+o103852685212507|Central Church|44.9783|-123.0223||3606 Cherry Ave NE Suite A|Keizer|OR|97303|(503) 877-4738
+o103958844713388|Bethany Baptist Church|44.8892|-123.0314|baptist|1150 Hilfiker Ln SE|Salem|OR|97302|(503) 362-2488|http://bethanybaptistchurch.com/
+o1056624172648|Trinity Covenant Church|44.8842|-123.0602||5020 Liberty Rd S|Salem|OR|97306|(503) 581-5675|http://www.trinitycovenant.org
+o105795443288942|Living Water Fellowship|44.9279|-123.3186||245 SW Church St|Dallas|OR|97338|(503) 877-5419
+o106127632570027|Christ Central Anglican Church|44.5945|-123.2642|episcopal|2650 NW Highland Dr|Corvallis|OR|97330|(541) 632-3234|http://christcentralanglican.org/
+o106525618828609|Salem Mennonite Church|44.9783|-123.0217|mennonite|1045 Candlewood Dr NE|Keizer|OR|97303|(503) 390-2715|http://salemmennonitechurch.org
+o106810772482413|Grace Brethren Church|44.6349|-123.0750|mennonite|801 Ermine St SE|Albany|OR|97322|(541) 967-9357|http://www.fgbc.org/mobile/index
+o107503663470809|Heart To Heart Church|44.8494|-123.2371||191 Monmouth Ave N|Monmouth|OR|97361|(503) 838-0537|http://www.h2hchurch.com
+o108949354036430|Bridge Covenant Church|44.9535|-123.0214||2111 Front St NE|Salem|OR|97301|(503) 931-4050|http://www.bridgecovenant.org
+o11058183336519|Restoration House, Union Gospel Mission of Salem|44.9640|-123.0258||650 Locust St NE|Salem|OR|97301
+o110632215681341|Hope Point Church|44.9209|-123.0308||1705 12th St SE|Salem|OR|97302|(503) 383-4266|http://www.hopepointchurch.com/
+o110738854903145|Talbot Community Church|44.7609|-123.0953|nondenom|3195 Talbot Rd S|Jefferson|OR|97352|(541) 327-2020|http://talbotcommunitychurch.com/
+o111119063358143|The Church of God Salem, OR|44.9639|-123.0078|pentecostal|1920 Beach Ave NE|Salem|OR|97301|(360) 503-9465|http://www.tcog.org/
+o112452801115748|John Knox Presbyterian Church|44.9895|-123.0304|presbyterian|452 Cummings Ln N|Keizer|OR|97303|(503) 393-0404|https://www.johnknoxpreskeizer.org/
+o113540345055472|Bethel Community Church|44.0669|-123.1351|nondenom|2600 Wood Ave|Eugene|OR|97402|(541) 689-4440|http://www.clearwire.net
+o116679792952666|Peace Bible Church|44.9508|-123.0249|nondenom|1395 Summer St NE|Salem|OR|97301
+o118270567003627|Living Hope Church|44.0408|-123.1342||2801 W 18th Ave|Eugene|OR|97402|(541) 683-3713|https://onelivinghope.net/
+o118580109476201|Center For Spiritual Living|44.0665|-123.0718||390 Vernal St|Eugene|OR|97401|(541) 485-0035|http://csleugene.org/
+o119009380722301|Nueva Vida SDA Church|44.9243|-123.0442|adventist|1690 Commercial St SE|Salem|OR|97302|(781) 971-6991
+o12086768614929|Oakville Presbyterian Church|44.5117|-123.1864|presbyterian|29970 Church Dr|Shedd|OR|97377|(541) 758-0647|http://www.oakvillechurch.org/
+o123052458033958|Westside Apostolic|44.0470|-123.1200|pentecostal|1161 Grant St|Eugene|OR|97402|(541) 334-4673|http://eugenewestsideapostolicchurch.blogspot.com/
+o125557936746266|Family of Grace Church (FGC)|44.0771|-123.0325|baptist|3050 Game Farm Rd|Springfield|OR|97477|(541) 246-8902|http://www.ibcspringfield.com/
+o12913642014707|Ministerio Hispano de la Primera Iglesia Bautista de Junction City|44.2295|-123.2119|baptist|28957 W 18th Ave|Junction City|OR|97448|(541) 790-9717|http://www.fbcjchm.weebly.com/|||es
+o131895233981492|West Salem Christian Church|44.9510|-123.0611||1155 Glen Creek Rd NW|Salem|OR|97304|(503) 399-0641|http://www.westsalem.church/
+o132241618879759|Memorial Community Church|44.1654|-123.5737|nondenom|19254 Highway 36|Blachly|OR|97412|(541) 927-3272|http://memorialcommunitychurch.com
+o133530711335732|Salem Baptist Church|44.8775|-123.0612|baptist|5412 Liberty Rd S|Salem|OR|97306|(503) 581-0994|http://www.SBCoregon.org/
+o135951848780233|New Life Community Church|44.9329|-123.0258|nondenom|410 14th St SE|Salem|OR|97301|(503) 399-2120
+o137356721772434|Christ's Church Methodist and Presbyterian United|44.8476|-123.2408|methodist|412 Clay St W|Monmouth|OR|97361|(503) 838-1724|http://www.christschurchmonmouth.org/
+o137463980950638|Ekklesia Eugene|44.0901|-123.0602||2897 Chad Dr|Eugene|OR|97408|(541) 912-9411|http://www.ekklesiaeugene.org/
+o138186766041254|Dallas Highway Tabernacle|44.9281|-123.2664|pentecostal|2601 E Ellendale Ave|Dallas|OR|97338|(503) 623-6360|https://www.mapquest.com/.../highway-tabernacle-pentecostal-356735520
+o139812983971806|Calvary Baptist Church|44.9286|-123.0423|baptist|1230 Liberty St SE|Salem|OR|97302|(503) 363-9246|http://www.cbcsalem.life/
+o142346715473077|Garden Way Church|44.0653|-123.0508||231 N Garden Way|Eugene|OR|97401|(541) 683-8213|https://linktr.ee/gardenwaychurch
+o144115111799398|Monroe United Methodist Church|44.3135|-123.2995|methodist|648 Orchard St|Monroe|OR|97456|(541) 847-5525|http://www.umc.org/
+o144571433461911|Westwood Community Church|44.4966|-123.4408|nondenom|23319 Greasy Creek Rd|Philomath|OR|97370|(541) 929-4940|http://www.philomathwestwood.com/
+o145849540419206|Calvary Chapel Albany|44.6335|-123.1096|nondenom|510 SW 5th Ave|Albany|OR|97321|(541) 990-3323|https://calvarychapelalbany.org/
+o146936914653577|Swisshome Evangelical Church|44.0573|-123.8014||13266 Highway 36|Swisshome|OR|97480|(541) 268-4554|http://swisshomeevangelicalchurch.com/
+o147357396297823|First Congregational United Church of Christ|44.5570|-123.3019|ucc|4515 SW West Hills Rd|Corvallis|OR|97333|(541) 757-8122|http://www.corvallisucc.org/
+o148707575297598|Valley Life Assembly of God|44.9174|-123.2862|pentecostal|1795 SE Miller Ave|Dallas|OR|97338|(503) 623-4116|http://ValleyLife.Love/
+o148801307015957|CitySalt Church|44.0392|-123.0828||661 E 19th Ave|Eugene|OR|97401|(541) 632-4182|http://www.citysalt.org/
+o14917890997799|Grace In Halsey|44.3859|-123.1103||411 W 2nd St|Halsey|OR|97348|(541) 220-1902|https://graceinhalsey.org/
+o149179552653120|Woodland Chapel Center for Spiritual Living|44.9348|-123.0390||582 High St SE|Salem|OR|97301|(503) 362-4139|http://WoodlandChapelSalem.com/
+o15216857699543|Monmouth Christian Church|44.8517|-123.2485||959 Church St W|Monmouth|OR|97361|(503) 838-1145|http://www.monmouthchristian.org
+o155337187822883|Westminster Presbyterian Church|44.6218|-123.2601|presbyterian|865 Harman Ln|Corvallis|OR|97330|(541) 753-4504|http://wpcorvallis.org
+o155890510783575|North Corvallis Ministry Center|44.6218|-123.2408||5050 NE Elliott Cir|Corvallis|OR|97330
+o15664977853721|Eugene Church of God|44.0721|-123.1002|pentecostal|1145 Willagillespie Rd|Eugene|OR|97401|(541) 688-6008|http://cog7eugene.org
+o157679263332831|Tabernaculo De Sion|44.6930|-123.0596||5880 Old Salem Rd NE|Millersburg|OR|97321|(541) 285-6861
+o158194150713402|Iglesia Comunión de Gracia|44.0508|-123.1055||834 Monroe St|Eugene|OR|97402|||||es
+o158378713232938|St. Thomas Church|44.9444|-123.0343||546 High St NE|Salem|OR|97301|(503) 662-2948|http://www.stthomassalem.org/
+o159749513168337|South Salem Friends Church|44.8773|-123.0301|quaker|1140 Baxter Rd SE|Salem|OR|97306|(503) 364-7476|https://www.southsalemfriends.church/
+o160222268732811|Christ The King Church|44.1370|-123.0653||32694 E Pearl St|Coburg|OR|97408|(541) 357-9699|http://www.christthekingkirk.org/
+o160961445962662|St. Mary's Catholic Church|44.6314|-123.1057|catholic|815 Broadalbin St SW|Albany|OR|97321|(541) 926-1449
+o162054452015184|Salem International Church of Christ|44.8977|-123.0372|churchofchrist|4090 Commercial St SE|Salem|OR|97302|(541) 210-4667|http://www.salemicoc.com/
+o162350563994366|Morningside United Methodist Church|44.9021|-123.0302|methodist|3674 12th St SE|Salem|OR|97302|(503) 364-5013|https://www.youtube.com/@MorningsideUMCSalemOR/streams
+o163669572571321|Lively Stone Fellowship|44.0783|-123.1575||3791 Pattison St|Eugene|OR|97402|(541) 689-3997|http://businessfinder.oregonlive.com/lively-stone-fellowship-eugene-or.html
+o164519941162738|Spencer Creek Lutheran Church|44.0022|-123.2383|lutheran|86286 Pine Grove Rd|Eugene|OR|97402|(541) 344-4093|http://spencercreeklutheran.com/
+o165846876340950|Apostolic Life Church|44.6382|-123.0890|pentecostal|230 Pine St SE|Albany|OR|97321|(541) 926-0654|http://www.albanyalc.com/
+o167428319030765|Pacific Region Open Bible Churches|44.0330|-123.1522|nondenom|2320 Warren St|Eugene|OR|97405|(541) 343-4021|http://www.pacificopenbible.com/
+o167687964978982|Willakenzie Community Church|44.0811|-123.0620|nondenom|3040 Willakenzie Rd|Eugene|OR|97401|(541) 484-5101|http://www.willakenziecc.org/
+o167856413112941|Centro De Fe Foursquare Eugene|44.0445|-123.1134|pentecostal|1345 W 14th Ave|Eugene|OR|97402|(503) 884-2180
+o168876313067220|Toledo Landmark Missionary Baptist Church|44.6253|-123.9385|baptist|220 SE Butler Bridge Rd|Toledo|OR|97391|(541) 336-0226|http://toledolandmarkmissionarybaptistchurch.com
+o169503850066074|Trinity Lutheran Church|44.9252|-123.2789|lutheran|320 SE Fir Villa Rd|Dallas|OR|97338|(503) 623-2233|http://DallasTLC.org/
+o17031831704903|Coph Nia O.T.O.|44.0492|-123.1536||4065 W 11th Ave|Eugene|OR|97402|(458) 215-0093|https://cophnia.oto-usa.org/
+o170661902374933|King's Grace Fellowship|44.2298|-123.2038||48 E 18th Ave|Junction City|OR|97448|(541) 998-1233|http://kingsgrace.com/
+o17077044281172|First Church of Christ, Scientist|44.5700|-123.2731||310 NW 16th St|Corvallis|OR|97330|(541) 752-0022|http://christiansciencecorvallis.org/
+o171138668112516|Kroc Church Salem|44.9760|-123.0093||1865 Bill Frey Dr NE|Salem|OR|97301||https://salem.kroccenter.org/kroc-salem/
+o173152315919421|Peace Presbyterian Church|44.1087|-123.1349|presbyterian|3060 River Rd|Eugene|OR|97404|(541) 912-6424|http://www.peacechurcheugene.com/
+o173317498457979|Faith Avenue Church|44.0397|-123.1121||1250 W 18th Ave|Eugene|OR|97402|(541) 345-0825|http://faithave.org/
+o173396907738452|Celebration Church Assembly of God|44.5392|-123.2671|pentecostal|2700 SW 3rd St|Corvallis|OR|97333|(541) 760-1729|https://www.youtube.com/@celebrationchurchcorvallis
+o173957168174851|Christ Reformed Church of Albany|44.6359|-123.1073|reformed|250 Broadalbin St SW #109|Albany|OR|97321|(541) 250-0456|http://www.crcalbany.com/contact/
+o174512837284667|All Things New Church of Eugene|44.0689|-123.0564||3484 Harlow Rd|Eugene|OR|97401|(971) 645-0466|http://allthingsneweugene.com/
+o174915948292439|Unity of Salem|44.8752|-123.0219||1777 Fabry Rd SE|Salem|OR|97306|(503) 364-0156|http://unityofsalem.com/
+o175293532129135|Santa Clara Seventh-day Adventist Church|44.1143|-123.1241|adventist|750 Wilkes Dr|Eugene|OR|97404|(541) 688-5081|http://santaclara22.adventistchurchconnect.org/
+o176756882895228|Life Center Foursquare Church|44.8501|-123.1894|pentecostal|437 D St|Independence|OR|97351|(503) 838-6507|https://lifecenter4.com/
+o177041728461956|St John's Episcopal Church|44.6206|-123.9358|episcopal|110 NE Alder St|Toledo|OR|97391|(541) 336-3161|https://www.episcopalchurch.org
+o177068491921169|Jefferson United Methodist Church|44.7199|-123.0104|methodist|310 N 2nd St|Jefferson|OR|97352|(541) 248-7282|https://umcmission.org
+o177337228176421|Willamette Bible Chapel|44.0211|-123.0902||3290 Donald St|Eugene|OR|97405|(541) 345-0686|http://willamettebible.org/
+o178684805494923|Calvary Chapel|44.8504|-123.2075|nondenom|1475 Monmouth St|Independence|OR|97351|(503) 838-0990|http://www.calvarymi.org/
+o178807822132328|King's Chapel Corvallis|44.5731|-123.2804||2601 NW Tyler Ave|Corvallis|OR|97330|(541) 730-1774
+o179608313379344|Newsong Church of God of Prophecy|44.9381|-123.0372|pentecostal|544 Ferry St SE|Salem|OR|97301||http://www.newsongcogop.com/
+o180528049262494|Capilla del Valle|44.6203|-123.2446|catholic|4900 NW Highway 99|Corvallis|OR|97330||http://www.iglesiacorvallis.com/
+o180821149706618|Wade Harris Outreach Ministries|44.9432|-123.0077||865 Medical Center Dr NE|Salem|OR|97301|(503) 339-7951
+o180995320587033|Christian Science Church|44.9318|-123.0412||935 High St SE|Salem|OR|97302|(503) 362-4580|http://christiansciencesalem.com
+o181496757927698|Grace City Church|44.5554|-123.2949||4000 SW Western Blvd|Corvallis|OR|97333|(541) 758-4444|http://www.gracecitychurch.org/
+o182756314329653|Springfield Seventh-day Adventist Church|44.0595|-123.0097|adventist|1630 N 12th St|Springfield|OR|97477|(541) 746-8263|http://springfield26.adventistchurchconnect.org/
+o184873839061224|Crosscreek Community Church - Salem, OR|44.8461|-123.0386|nondenom|922 Hylo Rd SE|Salem|OR|97306|(503) 910-0532|http://www.yourcrosscreek.com/
+o185447238001025|Taize Worship, Corvallis, Oregon|44.5712|-123.2898||333 NW 35th St|Corvallis|OR|97330|(541) 602-6895|http://goodsamcorvallis.org/
+o18643766042021|St Innocent Winery|44.9726|-123.0145||1360 Tandem Ave NE|Salem|OR|97301|(503) 378-1526|http://www.stinnocentwine.com
+o188095619980895|Encounter Church|44.0704|-123.3537||88899 Territorial Hwy|Elmira|OR|97437|(541) 935-1910|http://www.encounterchurch.family
+o188874339668382|Oregon Pacific District Church of the Nazarene|44.9495|-123.0019|nazarene|2780 Market St NE|Salem|OR|97301|(503) 581-3950|http://orpac.org/
+o190948825300329|City First Church|44.0502|-123.1039||727 W Broadway|Eugene|OR|97402|(541) 484-1814|https://wearecityfirst.org/
+o192402005896861|Oak Grove Church|44.9729|-123.1727||2701 Oak Grove Rd|Rickreall|OR|97371
+o193014652445778|New Beginnings Family|44.0599|-123.0192||1585 N 5th St|Springfield|OR|97477|(541) 357-7603|http://www.nbfamily.net/
+o193695332783634|Northside Church|44.6575|-123.1351|||Albany|OR||(541) 497-7885|http://www.northside-albany.com/
+o193892571122149|Ash Creek Bible Church|44.8633|-123.2104|nondenom|1483 N 16th St|Monmouth|OR|97361|(503) 838-0241|http://www.ashcreekbible.wordpress.com
+o194109821489989|Risen Life Church|44.9420|-123.0601||1219 3rd St NW|Salem|OR|97304|(971) 443-5244|https://linktr.ee/risenlifechurch
+o19422313215864|Riverside Baptist Church|44.6523|-123.1026|baptist|1300 NW Springhill Dr|Albany|OR|97321|(541) 928-2133|http://albanyriversidebaptistchurch.org/
+o19459033828543|Harvest Time Pentecostal Church|44.9416|-123.0184|pentecostal|600 16th St NE|Salem|OR|97301|(503) 362-4321|http://www.itsharvesttime.webbs.com/
+o196602335684230|Seed of Faith Ministries International|44.9501|-123.0260||1230 Winter St NE|Salem|OR|97301|(503) 877-9709|https://the-seed.us/
+o198413097255638|Grace Communion River Road|44.1760|-123.1649||92570 River Rd|Junction City|OR|97448||https://www.gcriverroad.com/
+o198837772810853|Peace City Church - Salem,OR|44.9412|-123.0626||1375 3rd St NW|Salem|OR|97304
+o199799744254781|Whitespires Berean Fellowship|44.6335|-123.1096||510 SW 5th Ave|Albany|OR|97321|(541) 926-8455
+o201148559503769|Mountain Gospel Fellowship|44.8659|-123.4328||257 N Main St|Falls City|OR|97344|(503) 787-8037|http://www.crossandcrowncounseling.com
+o201644314980087|United Presbyterian Church of Shedd|44.4606|-123.1090|presbyterian||Shedd|OR
+o20194636714326|The Refuge|44.5414|-123.3573||1947 College St|Philomath|OR|97370|(541) 929-7110|https://open.spotify.com/playlist/6VwNsFolyujn1exnEt60DA
+o202553591270271|Iglesia de Dios de la Profecia - Eugene Or|44.0869|-123.1443||1440 N Park Ave|Eugene|OR|97404|(503) 884-5565|https://youtube.com/@eldsp-cogop|||es
+o203773555322540|Capital City Church of God|44.8828|-123.0348|pentecostal|990 Boone Rd SE|Salem|OR|97306|(503) 370-7095
+o204174426180450|Generations Church Office|44.0297|-123.0902||2660 Oak St|Eugene|OR|97405
+o204336148329171|New Life Fellowship|44.5388|-123.3659||1412 Applegate St|Philomath|OR|97370|(541) 929-3114|http://www.philomathnewlife.org
+o204394492900130|Cornerstone Bible Church|44.6087|-123.0151|nondenom|35355 Eicher Rd SE|Albany|OR|97322|(541) 368-7131|http://www.cbcalbany.com/
+o20491581700750|Mt. Olive Missionary Baptist Church|44.9625|-123.0303|baptist|2325 4th St NE|Salem|OR|97301|(503) 949-6219|http://www.mtolivesalem.com/
+o205397635212186|Harvest of Praise Pentecostal Church of God|44.9907|-123.0349|pentecostal|613 Cummings Ln N|Keizer|OR|97303|(971) 345-7841
+o206791317308402|Korean Presbyterian Church|44.0791|-123.1610|presbyterian|1600 Taney St|Eugene|OR|97402|(541) 550-6434|http://www.eugenechurch.org|||ko
+o206941382783855|Veneta Seventh-day Adventist Church|44.0578|-123.3289|adventist|88401 Huston Rd|Veneta|OR|97487|(541) 935-3017|https://www.adventistdirectory.org
+o207052449379692|His Church|44.0721|-123.1000||1145 Willagillespie Rd|Eugene|OR|97401|(541) 684-8665|http://www.hischurchtx.org
+o207465911280536|Awakening Church Eugene|44.0592|-123.1055||Upstart Crow Studios|Eugene|OR|97402|(541) 912-5778|http://awakeningeugene.org/
+o212055910258513|Fairfield Baptist Church|44.0666|-123.1626|baptist|3991 Elmira Rd|Eugene|OR|97402|(541) 689-0007|https://www.fairfieldbaptistchurch.com/
+o212140894184604|Iglesia Luz Del Valle|44.9932|-123.0256||606 Dearborn Ave NE|Keizer|OR|97303|(503) 689-1652||||es
+o212926934891423|Christ Church Corvallis|44.5624|-123.2696||440 SW 9th St|Corvallis|OR|97333|(541) 758-5433|http://cccorvallis.com/
+o213524117618103|Westminster Presbyterian Church|44.9025|-123.0531|presbyterian|3737 Liberty Rd S|Salem|OR|97302|(503) 364-3327|http://www.salemwestpres.org/
+o213767372247772|Iglesia Llamados a Conquistar|44.0489|-123.0185||532 C St|Springfield|OR|97477|(541) 788-9155||||es
+o213932007121342|A Community of Faith|44.0575|-123.0192||1305 N 5th St|Springfield|OR|97477|(541) 746-1152
+o214058446520531|Immanuel Lutheran Church|44.8905|-123.0446|lutheran|510 Idylwood Dr SE|Salem|OR|97302|(503) 364-8371|http://www.immanuelsalem.com/
+o215388285561962|Peace Lutheran Church|44.9505|-123.0655|lutheran|1525 Glen Creek Rd NW|Salem|OR|97304|(503) 362-8500|https://www.peacelutheransalem.org/
+o216035404662854|Eugene Vineyard Church|44.0718|-123.1002|nondenom|1145 Willagillespie Rd|Eugene|OR|97401|(541) 654-7441
+o216930724774764|First Baptist Church|44.8504|-123.2087|baptist|1505 Monmouth St|Independence|OR|97351|(503) 838-1001|http://www.independencefirstbaptist.com
+o217861363077602|Assembly of God Independence|44.8519|-123.1908|pentecostal|210 S 5th St|Independence|OR|97351|(503) 838-0166|http://www.ag.org
+o219966536309497|Centro de Adoradores|44.9535|-123.0188||1154 Madison St NE|Salem|OR|97301|(503) 559-2431
+o220112618031547|St. John the Wonderworker Orthodox Church|44.0565|-123.1103|orthodox|304 Blair Blvd|Eugene|OR|97402|(541) 484-5810
+o220138656088734|Friends Meeting House|44.5738|-123.2881|quaker|3311 NW Polk Ave|Corvallis|OR|97330|(541) 829-0867|http://www.corvallisfriends.org/
+o220294478859329|North Eugene Faith Center|44.0970|-123.1247||151 River Ave|Eugene|OR|97404|(541) 461-0797
+o220449213383595|Capital Park Wesleyan Church|44.9313|-123.0197|methodist|410 19th St SE|Salem|OR|97301|(503) 362-6626|http://capitalparkchurch.com/
+o220901363722174|Storyline Church (Eugene)|44.0874|-123.1252||1580 River Rd|Eugene|OR|97404|(541) 205-7414|http://storylineeugene.org/
+o220936963139389|PowerHouse Worship Center PHWC|44.0972|-123.1147||687 River Ave|Eugene|OR|97404|(541) 654-5758|http://www.phworshipcenter.com/
+o221856091093357|Liberty Christian Church|44.8886|-123.0623||4764 Skyline Rd S|Salem|OR|97306|(503) 364-7573|http://www.lccsalem.com/
+o222876030971613|First Christian Church|44.2244|-123.2098|disciples|1250 Nyssa St|Junction City|OR|97448|(541) 998-2364|http://www.fcc-jc.com
+o223721427321297|Iglesia Casa De Luz / Lighthouse Church|44.9752|-123.0007||3850 Portland Rd NE|Salem|OR|97301|(971) 301-3318||||es
+o224918765116202|Willamette University Cone Chapel|44.9371|-123.0311||900 State St|Salem|OR|97301|(503) 375-5442|http://www.willamette.edu/dept/scheduling/weddings/index.html
+o225625846355082|Outward Church|44.9487|-123.0390||753 Front St NE|Salem|OR|97301|(971) 599-3775|http://www.outwardchurch.com/
+o226634157785076|Sacred Connections Community Church|44.0564|-123.1052|nondenom|810 W 3rd Ave|Eugene|OR|97402|(510) 701-2028|http://sacredconnections810.com/
+o229978615845765|Gateway Foursquare Church|44.8912|-123.0437|pentecostal|525 Idylwood Dr SE|Salem|OR|97302|(503) 364-3551|http://gateway4.com/
+o230031495234051|Falls City Seventh Day Adventist Church|44.8658|-123.4304|adventist|205 N Main St|Falls City|OR|97344|(503) 787-3907
+o230469549908221|Redemption Church|44.5798|-123.2706||1625 NW Grant Ave|Corvallis|OR|97330|(541) 757-7497|https://linktr.ee/Redemption.Church
+o231439251676503|Upc Monroe United Pentescostal Church|44.3182|-123.2998||660 Pine St|Monroe|OR|97456|(541) 847-5453|http://www.upci.org
+o231552199224004|Albany First Church of God|44.6255|-123.1180|pentecostal|1225 SW 15th Ave|Albany|OR|97321|(541) 926-2095|https://form.jotform.com/240538570650153
+o231817188066848|The Grove Community Church|44.8527|-123.1848|nondenom|116 S Main St|Independence|OR|97351|(503) 751-1478|http://www.grovechurch.tv
+o231972995087181|Sonrise Church|44.9400|-123.0409||195 commercial st|Salem|OR|97301
+o23241202779530|First Church of God Property|44.6441|-123.1141|pentecostal|700 NW Hickory St|Albany|OR|97321||https://www.firstchurchalbany.org
+o232762800475051|Fern Ridge Christian Church|44.0686|-123.3583||24918 Warthen Rd|Elmira|OR|97437|(541) 935-1606|http://www.fernridgechristian.org/
+o233361914491474|Iglesia Del Dios Vivo La Luz del Mundo|44.9600|-123.0266||580 Highland Ave NE|Salem|OR|97301|(503) 371-7642|https://www.youtube.com/channel/UCm0lSpg7WG7maGTPuTEt3kA|||es
+o233603198406630|Immanuel Lutheran Church|44.6379|-123.0951|lutheran|154 SE Madison St|Albany|OR|97321|(541) 926-3495|http://www.immanuelalbany.org/
+o234511037605938|Rosedale Friends Church|44.8467|-123.0519|quaker|452 Hylo Rd SE|Salem|OR|97306|(503) 364-2716|https://www.facebook.com/groups/1188787762110667
+o235849736419122|Chapel Of Praise|44.0737|-123.1640||4020 Marshall Ave|Eugene|OR|97402|(541) 689-6894
+o235963987930895|Salem Vineyard Church|44.9414|-123.0375|nondenom||Salem|OR|||http://www.salemvineyard.com/
+o236443038236172|Court Street Christian Church|44.9368|-123.0200||1699 Court St NE|Salem|OR|97301|(503) 363-6161|http://www.courtstreet.org/
+o236601278029391|Berean Baptist Church|44.8513|-123.1878|baptist|290 S 3rd St|Independence|OR|97351|(503) 507-4238
+o239397169652201|Cornerstone Church of God|44.8700|-123.1874|pentecostal|4395 Independence Hwy|Independence|OR|97351|(503) 838-5119|http://ccogi.org/
+o239664636539937|Open Bible Fellowship|44.0760|-123.1601|nondenom|1295 Taney St|Eugene|OR|97402|(541) 689-9856|http://www.openbiblefellowship.com
+o239874406239201|Eugene Christian Fellowship|44.1014|-123.0577||89780 N Game Farm Rd|Eugene|OR|97408|(541) 344-3380|http://www.ecf.org
+o240083259920380|Hosanna Christian Fellowship|44.0872|-123.1938||2111 Minnesota St|Eugene|OR|97402|(541) 463-7562|http://www.hosannacf.com/
+o240163820891734|Albany Missionary Baptist Church|44.7194|-123.0956|baptist|32579 Dever Conner Rd NE|Albany|OR|97321|(541) 971-1847|http://albanymissionarybaptist.org/
+o241698686688926|Relevant Life Church|44.9131|-123.0327||1090 Fairview Ave SE|Salem|OR|97302|(503) 364-7759|https://relevantlifechurchor.churchcenter.com/pages/qr-code
+o241865321624181|St Rose of Lima Catholic Church|44.3125|-123.2968|catholic|470 S 5th St|Monroe|OR|97456|(541) 998-8053|http://sthelenstrose.org
+o242215016750107|Tangent Community Church|44.5428|-123.1055|nondenom|32114 Tangent Dr|Tangent|OR|97389|(541) 926-3803
+o242614809516434|Saint Mark Lutheran Church|44.9423|-123.0307|lutheran|790 Marion St NE|Salem|OR|97301|(503) 588-0141|http://stmarksalem.org/
+o243253529652537|Mapleton Evangelical Church|44.0328|-123.8597||87978 Riverview Ave|Mapleton|OR|97453|(541) 268-1012
+o243343838293734|Gateway Christian Fellowship|44.5982|-123.2338||1601 NE Conifer Blvd|Corvallis|OR|97330|(541) 248-0406|http://www.youtube.com/@gateway.church
+o243747799016949|Creekside Church Salem|44.8608|-123.0306||1301 Neahkahnie St SE|Salem|OR|97306|(503) 798-2199|http://creeksidechurchsalem.com/
+o243985390180979|Faith Center|44.0448|-123.1139||1410 W 13th Ave|Eugene|OR|97402|(541) 686-9244|https://linktr.ee/faithcentereug
+o244740074197965|Neighborhood Church|44.6147|-123.0842||2815 SE Pine St|Albany|OR|97322|(541) 926-7981|https://open.spotify.com/playlist/7GdnIy9DGOxmFRgnlTkeA6
+o244956088204233|South Salem Church of the Nazarene|44.8835|-123.0237|nazarene|1661 Boone Rd SE|Salem|OR|97306|(503) 364-7088|http://www.ssnaz.org/
+o245410586891488|Our Redeeme Lutheran Church|44.0908|-123.1292|lutheran|255 Maxwell Rd|Eugene|OR|97404|(541) 688-2027|https://ourredeemereugene.org
+o246090028693078|Westside Faith Center|44.0702|-123.1884||5305 Royal Ave|Eugene|OR|97402|(541) 607-6888|http://www.westsidefaithcenter.com/
+o247658336519448|Faith Baptist Church|44.0490|-123.1107|baptist|1185 W 10th Ave|Eugene|OR|97402|(541) 485-4871|http://fbcmattawan.org
+o248865120733145|Korean Center Presbyterian Church|44.0817|-123.0331|presbyterian|3360 Game Farm Rd|Springfield|OR|97477|(541) 741-9649||||ko
+o249455132559153|Apostolic Worship Center|44.9231|-123.0313|pentecostal|1175 Lewis St SE|Salem|OR|97302|(503) 365-9689
+o2497545747265|Resilient Church|44.9243|-123.0442||1690 Commercial St SE|Salem|OR|97302|(503) 339-7085|https://www.youtube.com/@rcxchurch
+o249780328678769|The Father's House|44.0737|-123.1481||1171 Fairfield Ave|Eugene|OR|97402|(541) 689-4105
+o249900075147555|The Box|44.0393|-123.0833||19th patterson|Eugene|OR|97401
+o251535279720643|Grace Baptist Church|44.9271|-123.2837|baptist|1855 E Ellendale Ave|Dallas|OR|97338|(503) 623-4858|http://gracebaptist.org/
+o251834364539845|City Church Eugene|44.0910|-123.1295||255 Maxwell Rd|Eugene|OR|97404|(541) 246-3556|http://www.citychurcheugene.org/
+o253339885535689|Church of Christ-Hill Street|44.6239|-123.0904|churchofchrist|1805 Hill St SE|Albany|OR|97322|(541) 926-0606
+o254143801328719|Centro Cristiano Agape|44.9974|-123.0111||1610 Chemawa Rd NE|Keizer|OR|97303|(503) 884-2047
+o257176083326048|Compassion Church|44.5824|-123.2756||1525 NW Kings Blvd|Corvallis|OR|97330|(541) 757-1755|http://www.evch.org/
+o257944866406418|First Baptist Church|44.5665|-123.2679|baptist|125 NW 10th St|Corvallis|OR|97330|(541) 754-7211|http://fbccorvallis.org/
+o25858973495322|Valley Christian Center|44.6474|-123.0254||577 Scravel Hill Rd NE|Albany|OR|97322|(541) 967-8712|http://www.vccalbany.com/
+o258924937813783|Trinity Evangelical Lutheran Church|44.0764|-123.1685|lutheran|1310 Echo Hollow Rd|Eugene|OR|97402|(541) 344-9719|http://www.trinityeugene.org/
+o25997037134277|Cornerstone Worship Center|44.0557|-123.3395|pentecostal|25391 Jeans Rd|Veneta|OR|97487|(541) 935-2400|http://www.gospeltabernaclechurch.com/
+o260124374192381|Harrisburg Mennonite Church|44.2857|-123.1282|mennonite|23688 Powerline Rd|Harrisburg|OR|97446|(541) 995-3446|http://harrisburgmennonitechurch1.placeweb.site
+o260941778644136|Calvary Chapel Tri-County|44.2723|-123.1715|nondenom|255 Smith St|Harrisburg|OR|97446|(541) 995-8221|http://www.calvarychapel.com
+o262108590586820|Prayerline Ministries|44.8860|-123.0487||4832 Dakota Rd SE|Salem|OR|97302|(503) 364-2069|http://www.prayerlineministries.org
+o262505733840343|Champion Life Center|44.9980|-123.0059||2105 Keizer Rd NE|Keizer|OR|97303|(503) 390-4800|http://www.champion.com/shop/champion/mens-workout/collections/champion-life-collection
+o263427214308794|Fairfield Church Of The Nazarene|44.0720|-123.1491|nazarene|1052 Fairfield Ave|Eugene|OR|97402|(541) 689-0247|https://fairfieldnaz.com
+o263532116625682|First Door Faith Church|44.6213|-123.2393||4965 NE Elliott Cir|Corvallis|OR|97330|(541) 754-8008
+o264768326444179|Alluvium|44.0563|-123.1052||810 W 3rd Ave|Eugene|OR|97402||https://www.alluviumeugene.com
+o26486074036631|Open Table Church|44.0858|-123.0685||2200 Coburg Rd|Eugene|OR|97401||https://otcway.org/
+o264913630052514|Eastside Christian Church|44.6159|-123.0800||1910 Grand Prairie Rd SE|Albany|OR|97322|(541) 928-9349|http://www.eastsidechristianchurch.com/
+o266749433092838|Skyline Road Church of Christ|44.8746|-123.0786|churchofchrist|5584 Skyline Rd S|Salem|OR|97306|(971) 888-2300|https://www.salemorchurchofchrist.com
+o267494846844467|Harvest Baptist Church|44.6156|-123.0990|baptist|2660 Marion St SE|Albany|OR|97322|(541) 967-0577|https://hbcalbany.com/
+o26752641958856|UNITED Church|44.5864|-123.1138||6500 Pacific Blvd SW|Albany|OR|97321|(541) 905-4871|https://www.unitedchurchalbany.com/
+o269116344451793|Evangelical Bible Church|44.9179|-123.3070|nondenom|1175 SE Howe St|Dallas|OR|97338|(503) 623-2331|http://www.ebcdallas.org/
+o270168638024183|Holy Cross Lutheran Church|44.6255|-123.0744|lutheran|2515 Queen Ave SE|Albany|OR|97322|(541) 928-0214|https://www.holycrossalbany.com/
+o272570032134988|University Fellowship Church|44.0788|-123.0848||1855 Cal Young Rd|Eugene|OR|97401|(541) 255-1413|https://www.university-fellowship.com/
+o274239500384773|First Baptist Church of Eugene|44.1042|-123.0632|baptist|3550 Fox Meadow Rd|Eugene|OR|97408|(541) 345-0341|http://www.fbceugene.com/
+o27532575470686|New Life in Jesus Ministries|44.5750|-123.2861||720 NW 31st St|Corvallis|OR|97330|(541) 754-9229|http://www.newlifeinjesusministries.org
+o275860960430907|Salem Friends Meeting|44.9385|-123.0158|quaker|490 19th St NE|Salem|OR|97301|(503) 399-1908|https://www.fcgquaker.org/
+o276040827555656|Praise Church|44.8477|-123.2370||189 S Monmouth Ave|Monmouth|OR|97361|(503) 837-0300|http://www.praiseonline.net
+o276045043452712|Corvallis Mennonite Fellowship|44.5688|-123.2776|mennonite|101 NW 23rd St|Corvallis|OR|97330|(541) 754-5388|http://corvallismennonite.org
+o27668583468313|The Way Church|44.9405|-123.0336||685 Court St NE|Salem|OR|97301|(503) 781-1895|http://www.TheWayChurchSalem.com/
+o27676718003041|Community Of Christ|44.6226|-123.0744|churchofchrist|2526 20th Ave SE|Albany|OR|97322|(816) 833-1000|http://www.cofchrist.org
+o277618255104277|Community Life Church|44.8477|-123.2372||189 S Monmouth Ave|Monmouth|OR|97361|(503) 583-2770|https://youtube.com/@clcmonmouth
+o27795617999710|Jesus Pursuit Church|44.6386|-123.0886||1332 SE 1st Ave|Albany|OR|97321|(541) 924-0883|http://www.JesusPursuit.org/
+o278171070680189|Junction City United Methodist Church|44.2226|-123.2087|methodist|750 W 10th Ave|Junction City|OR|97448|(541) 998-2633|http://www.junctioncityorumc.org/
+o278425002838036|Salem Reformed Baptist|44.9173|-123.0112|baptist|2321 25th St SE|Salem|OR|97302|(503) 647-6047|https://www.salemreformedbaptist.org/
+o278434803587629|Halsey Mennonite Church|44.3823|-123.1076|mennonite|910 E 1st St|Halsey|OR|97348|(541) 220-7083|http://www.halseymennonite.com/
+o278556626390827|Unity of the Valley|44.0134|-123.0816||3912 Dillard Rd|Eugene|OR|97405|(541) 345-9913|https://www.youtube.com/@unityofthevalley2720/streams
+o278634665869705|WestM|44.5688|-123.2775||101 NW 23rd St|Corvallis|OR|97330|(541) 753-2242|http://www.westm.org/
+o278674964545369|Jerusalen Iglesia Biblica|44.8758|-123.0185||1946 Fitzpatrick Ave SE|Salem|OR|97306|(971) 361-1837|https://www.facebook.com/angel.campoz.7|||es
+o27916628343685|First Slavic Baptist Church|44.8721|-123.0691|baptist|1746 Davis Rd S|Salem|OR|97306|(503) 566-7211|http://fsbc.us/
+o279433125045778|Fernridge Faith Center|44.0515|-123.3493||25133 E Broadway Ave|Veneta|OR|97487|(541) 554-7021|https://fernridgefaithcenter.org/
+o279730107034144|ACF Church|44.3833|-123.6351|pentecostal|18080 Alsea Hwy|Alsea|OR|97324|(541) 487-4442
+o2816335187420|Inside Out Ministries Seventh-day Adventist|44.9587|-123.0338|adventist|1910 Front St NE|Salem|OR|97301|(503) 399-8698|http://www.insideoutsalem.com/
+o2853654220579|St. Mark CME Church|44.0474|-123.1589||1167 Sam Reynolds St|Eugene|OR|97402|(541) 345-1226
+o29727896471251|Pedee Memorial Evangelical Church|44.7456|-123.4485||12995 Kings Valley Hwy|Monmouth|OR|97361|(503) 838-4073|http://www.pedeechurch.org
+o30451218009762|Faith Lutheran Church|44.8499|-123.2201|lutheran|200 Monmouth Independence Hwy|Monmouth|OR|97361|(503) 838-3459|http://www.faithlutheranmonmouth.org/
+o31319115894721|St Martin Russian Orthodox Church|44.6045|-123.2581|orthodox|925 NW Camellia Dr|Corvallis|OR|97330|(541) 738-0600|http://stmartinorthodoxchurch.org
+o31638369120314|Iglesia Adventista del Séptimo Día Hispana de Independence|44.8477|-123.2410|adventist|412 Clay St W|Monmouth|OR|97361|||||es
+o3332393036779|The Shift Church|44.5933|-123.0736||5775 Columbus St SE|Albany|OR|97322|(541) 791-9356|http://discovertheshift.com/
+o34627393815810|Living Christ Baptist Church|44.8659|-123.0332|baptist|6196 Sunnyside Rd SE|Salem|OR|97306|(503) 364-7877
+o34744898557842|The Potter's House Christian Center|44.6366|-123.1062||130 SW Ellsworth St|Albany|OR|97321|(208) 201-5144
+o35273810259376|First United Methodist Church|44.6160|-123.1173|methodist|1115 28th Ave SW|Albany|OR|97321|(541) 928-3505
+o35955156324149|TrueLife Church of the Nazarene|44.9947|-123.0217|nazarene|4855 Bailey Rd NE|Keizer|OR|97303|(503) 910-2625|http://www.nazarene.org/
+o37525211045879|Summit Creek Church|44.0547|-123.0970||275 W 5th Ave|Eugene|OR|97401|(458) 210-2952|http://www.summitcreek-church.com/
+o37526825928345|First Congregational Church UCC|44.9429|-123.0312|ucc|700 Marion St NE|Salem|OR|97301|(503) 363-3660|http://www.uccsalem.org/
+o37919915367241|Valley Covenant Church|44.0401|-123.1474||3636 W 18th Ave|Eugene|OR|97402|(541) 345-0055|http://www.valleycovenant.org/
+o3864501672868|Harvest Church International|44.0038|-123.0838||4646 Fox Hollow Rd|Eugene|OR|97405|(541) 505-7696|http://www.harvesteugene.org/
+o402587249640|Chapel on Hill|44.6206|-123.0906||2140 Hill St SE|Albany|OR|97332|(503) 877-9709
+o40315273619947|Cielos Abiertos Upci|44.5982|-123.2338||1601 NE Conifer Blvd|Corvallis|OR|97330|(541) 913-3408|http://www.upcicielosabiertos.org/
+o41063599503688|Keizer Community Church|44.9943|-123.0292|nondenom|380 Churchdale Ave N|Keizer|OR|97303|(503) 393-0222|https://www.keizercommunitychurch.com
+o41094886278326|South Salem Church of Christ|44.9006|-123.0489|churchofchrist|310 Ewald Ave SE|Salem|OR|97302|(503) 362-6917|http://southsalemchurch.com/about-us/
+o42044749195058|Grace Bible Fellowship|44.5687|-123.1152|nondenom|33990 McFarland Rd|Tangent|OR|97389|(541) 924-0270|https://gbfalbany.com/
+o44053956212158|Northwood Christian Church|44.0702|-123.0051||2425 Harvest Ln|Springfield|OR|97477|(541) 746-2790|http://www.northwoodchristian.org/
+o44273274320190|Harriet House|44.8479|-123.2369||169 S Monmouth Ave|Monmouth|OR|97361||https://praise.family/harriet-house
+o46683100303303|Living Faith Community Church|44.5371|-123.3682|nondenom|402 S 13th St|Philomath|OR|97370|(541) 929-4764|http://livingfaithfamily.org/
+o4706213268517|Church of Christ|44.8489|-123.2245|churchofchrist|127 Heffley St N|Monmouth|OR|97361|(503) 838-2360|http://www.churches-of-christ.net/usa/or_churches.html
+o49026581918318|Cultivate Community Church|44.8428|-123.2286|nondenom|655 Pacific Ave S|Monmouth|OR|97361|(503) 838-1369|http://www.cultivatecommunitychurch.com/
+o53546511647016|Willamette Christian Center|44.2229|-123.2079||1080 Laurel St|Junction City|OR|97448|(541) 686-8651|http://www.willamettechristian.org
+o54705876945307|Family Church AG|44.8519|-123.1906||210 S 5th St|Independence|OR|97351|(503) 949-1523
+o55315460191866|Torah To The Tribes|44.9820|-123.0013||2195 Hyacinth St NE|Salem|OR|97301||https://www.torahtothetribes.com
+o55798775902976|Korean Church of Salem|44.9338|-123.0192||219 19th St SE|Salem|OR|97301|(503) 409-3180|https://youtube.com/@KoreanChurchofSalem|||ko
+o559713390034|Cowboy Church of Oregon|44.2202|-123.2063||530 W 7th Ave|Junction City|OR|97448|(541) 954-7470|http://www.cowboychurchoforegon.com/
+o56050837224022|First Baptist Philomath|44.5400|-123.3458|baptist|335 S 26th St|Philomath|OR|97370|(541) 929-5845|http://fbcphilomath.org
+o57729915929211|Lakepoint Community Church|44.9705|-123.0275|nondenom|2856 Broadway St NE|Salem|OR|97303|(503) 428-3141|http://www.lakepoint.net/
+o59336076674450|Church of God the Eternal|44.0497|-123.1483|pentecostal|780 Bailey Hill Rd Ste 6|Eugene|OR|97402|(541) 344-8880|http://www.cogeternal.org
+o59597225417655|Salem Ekklesia - Salem, OR|44.9371|-123.0385||Ritter's Housemade Foods|Salem|OR|97301||http://www.sechurch.net/
+o61094680588516|Willamette Community Church|44.6359|-123.1006|nondenom|420 SE 3rd Ave|Albany|OR|97321|(541) 926-8881|http://www.wccalbany.com/
+o6170117163149|Crosscreek Community Church|44.8911|-123.0440|nondenom|525 Idylwood Dr SE|Salem|OR|97302|(503) 910-0532|http://www.yourcrosscreek.com
+o62018790755222|United Presbyterian Church|44.6338|-123.1073|presbyterian|330 SW 5th Ave|Albany|OR|97321|(541) 926-5551|http://www.upcalbany.org/
+o66244348864953|Gospel Community Church|44.0419|-123.0930|nondenom|1626 Willamette St|Eugene|OR|97401|(541) 632-6862|http://www.gcceugene.org/
+o66494954496748|Messiah Lutheran Church|44.1112|-123.1361|lutheran|3280 River Rd|Eugene|OR|97404|(541) 688-0735|http://www.messiaheugene.org
+o67100909955681|Centro De Milagros Church|44.8517|-123.1908||240 S 5th St|Independence|OR|97351|(503) 606-2980
+o67385051642534|Sangha Jewel Zen Center|44.5866|-123.2841||2935 NW Circle Blvd|Corvallis|OR|97330|(541) 231-9352|http://www.corvalliszencircle.com/
+o70516515202957|Fourthsquare|44.5632|-123.2612||260 SW Madison Ave|Corvallis|OR|97333|(541) 758-8158
+o71732145636509|South Salem Seventh-day Adventist Church|44.8551|-123.0263|adventist|6994 Sunnyside Rd SE|Salem|OR|97306|(503) 399-8698|https://www.insideoutsalem.com
+o72472085599628|Bridge Open Bible Church|44.1322|-123.0636|nondenom|90886 Coburg Rd|Eugene|OR|97408|(541) 726-0143|http://www.thebridgeopenbible.com/
+o73735102321678|Heart of the Valley House of Prayer|44.5934|-123.2620||2555 NW Highland Dr|Corvallis|OR|97330|(563) 271-9957|http://heart-of-the-valley-house-of-prayer.raiselysite.com/
+o75479594890485|The Grove Church|44.6373|-123.1073||241 W 1st Ave|Albany|OR|97321|(541) 223-9573|http://www.albanygrove.com/
+o76002882367790|The Difference Church|44.6284|-123.0609||3410 Spicer Dr SE|Albany|OR|97322|(541) 928-7930|http://www.thedifferencechurch.org
+o76164274389927|Bridgeport Community Chapel|44.9323|-123.3078||P.O. Box 216|Dallas|OR|97338|(503) 623-4082|http://www.bridgeportcommunitychapel.com/
+o76180683148018|Methodist Episcopal Church South (Albany, Oregon)|44.6359|-123.1022|methodist||Albany|OR
+o77077777726225|SAC Youth Center|44.9532|-123.0293||548 Shipping St NE|Salem|OR|97301
+o78040089418526|Central Valley Church|44.3887|-123.1141||657 American Dr|Halsey|OR|97348|(503) 602-6796|http://www.cvchalsey.com
+o79453165135871|Bridgeport Community Chapel|44.8460|-123.3762||16930 Bridgeport Rd|Dallas|OR|97338|(503) 623-4082|http://www.bridgeportcommunitychapel.com/
+o79695269735415|Sojourn Fellowship Church|44.6160|-123.0799||1910 Grand Prairie Rd SE|Albany|OR|97322|(541) 979-2844|http://sojournfellowship.com/
+o81596604702449|Iglesia De Cristo: Manantial De Vida Oregon|44.0402|-123.1475||3636 W 18th Ave|Eugene|OR|97402|||||es
+o81818761802176|Church of God-Prophecy Regional Office|44.8605|-123.0295|pentecostal|1325 Neahkahnie St SE|Salem|OR|97306|(503) 364-7852|http://cogopiou.org/
+o82496343304473|Willamette Christian Center|44.0400|-123.1316||2500 W 18th Ave|Eugene|OR|97402|(541) 686-8651|http://www.myWillamette.com/
+o84605008659804|New Hope West|44.0323|-123.1531||2155 Bailey Hill Rd|Eugene|OR|97405|(541) 632-4644|https://www.newhopewest.com/
+o84782299592729|Jefferson Baptist Church|44.7380|-123.0089|baptist|15002 Jefferson Hwy 99E SE|Jefferson|OR|97352|(541) 327-2939|http://www.jbc.church/
+o8848099313073|Grace Point|44.6463|-123.0509||210 Clover Ridge Rd NE|Albany|OR|97322|(541) 928-8655|http://www.albanygracepoint.com/
+o88717792021114|The Potter's House of Corvallis|44.5457|-123.3280||6735 SW Country Club Dr|Corvallis|OR|97333|(541) 286-5050
+o88826492243665|RCCG Winners Garden|44.9348|-123.0196||1760 State St|Salem|OR|97301|(971) 719-2110|http://www.rccgsalem.org/
+o90980146772655|The Potter's House Christian Fellowship Church|44.9640|-123.0192||2688 Cherry Ave NE|Salem|OR|97301|(503) 560-9683|http://www.thepottershousesalem.com/
+o91342927567115|Iglesia Cristiana La Fuente|44.9981|-123.0059||2105 Keizer Rd NE|Keizer|OR|97303|(971) 701-0354||||es
+o91432867987070|Bethesda|44.6314|-123.1139||710 SW Walnut St|Albany|OR|97321|(888) 524-5775|http://Bethesdaatbethel.org/
+o94939524744652|Grace City Church|44.0789|-123.0458||3188 Gateway Loop|Springfield|OR|97477|(458) 236-3311|http://www.gracecityeugene.com/
+o94971473173832|Corvallis Church @ Oddfellows|44.5636|-123.2597||115 SW 2nd St|Corvallis|OR|97333|(541) 230-1193|http://www.corvallischurch.org
+o95285547543870|Capilla del Valle|44.5623|-123.2696|catholic|4900 NW Highway 99|Corvallis|OR|97330||http://www.iglesiacorvallis.com/
+o95892831822952|Shepherd of the Valley Lutheran|44.2538|-123.1974|lutheran|29357 Lingo Ln|Junction City|OR|97448|(541) 998-6659|https://secretarysotvlc.wixsite.com/shepherdofthevalley
+o95911519121264|Agape Family Fellowship|44.5713|-123.1109||34116 OR-99E|Tangent|OR|97389|(541) 791-5060|http://agapefamilyfellowship.net/
+o98249074839641|Life Bible Church|44.2843|-123.1786|nondenom|23650 Peoria Rd|Harrisburg|OR|97446|(541) 995-8282|http://www.lifebiblechurch.org/
+o99399696050965|Northwest Hills Community Church|44.5927|-123.2870|nondenom|3300 NW Walnut Blvd|Corvallis|OR|97330|(541) 758-7688|http://nwhills.com/
+o99598169465258|Abundant Life Center|44.7259|-123.0100||835 N 2nd St|Jefferson|OR|97352|(541) 327-2112|http://www.abundantlifecenter.com/
+o99735936210989|Eugene Friends Church|44.0411|-123.1443|quaker|3495 W 18th Ave|Eugene|OR|97402|(541) 484-9998|http://www.eugenefriendschurch.org/
+r11995601|Wesley United Methodist Church|44.0770|-123.0779|methodist|1385 Oakway Rd|Eugene|OR|97401|(541) 343-3665|https://www.wesleyeugene.org/
+r14175936|Salem First Church of the Nazarene|44.9484|-123.0164|nazarene|1550 Market St NE|Salem|OR|97301|(503) 581-3680|http://www.salemnaz.org/
 r20713129|Grace Lutheran Church|44.5719|-123.2760|lutheran|435 Northwest 21st Street|Corvallis|OR|97330|(541) 757-1600|https://grace97330.org/|Su 08:30,11:00
-r20733317|St. Mary Catholic Church|44.5734|-123.2780|catholic|501 Northwest 25th Street|Corvallis|OR|||https://www.stmarycorvallis.org/
+r20733317|St. Mary Catholic Church|44.5734|-123.2780|catholic|501 Northwest 25th Street|Corvallis|OR|97330|(541) 757-1988|https://www.stmarycorvallis.org/
 r2875274|Saint Thomas Episcopal Church|44.0778|-123.0683|episcopal|1465 Coburg Road|Eugene|OR|97401|(541) 343-5241|https://st-thomaseugene.net/|Su 10:00
-r3803031|Suburban Christian Church|44.5387|-123.3121|nondenom|2760 Southwest 53rd Street|Corvallis|OR|97333|||Su 09:30,10:00
+r3803031|Suburban Christian Church|44.5387|-123.3121|nondenom|2760 Southwest 53rd Street|Corvallis|OR|97333|(541) 753-2802|http://suburbanchurch.com/middle-school|Su 09:30,10:00
 r5604801|Trinity United Methodist Church|44.0897|-123.1345|methodist||Eugene|OR
 r5719485|Central Lutheran Church|44.0394|-123.0759|lutheran|1857 Potter Street|Eugene|OR|97403|(541) 345-0395|http://www.welcometocentral.org/
-r5724385|Peace Lutheran|44.0406|-123.0815|lutheran||Eugene|OR
-r7772103|Saint Paul's Episcopal Church|44.9269|-123.0421|episcopal|1444 Liberty Street Southeast|Salem|OR|97302
-r9357450|First United Methodist Church|44.0445|-123.0951|methodist||Eugene|OR
+r5724385|Peace Lutheran|44.0406|-123.0815|lutheran|710 E 17th Ave|Eugene|OR|97401|(541) 342-2241|http://www.graceeugene.org/
+r7772103|Saint Paul's Episcopal Church|44.9269|-123.0421|episcopal|1444 Liberty Street Southeast|Salem|OR|97302|(503) 362-3661|http://stpaulsoregon.org/
+r9357450|First United Methodist Church|44.0445|-123.0951|methodist|1376 Olive St|Eugene|OR|97401|(541) 345-8764|http://eugenefumc.org/
 w100974475|University Christian Center|44.5680|-123.2745||1655 Northwest Monroe Avenue|Corvallis|OR|97330
-w103007043|Corvallis Foursquare Church|44.5812|-123.2731|pentecostal|1495 Northwest 20th Street|Corvallis|OR|97330
-w1047339184|Dallas United Methodist Church|44.9248|-123.3004|methodist|565 Southeast Lacreole Drive|Dallas|OR|97338
-w1047339554|Dallas Alliance Church|44.9303|-123.3005|||Dallas|OR
+w103007043|Corvallis Foursquare Church|44.5812|-123.2731|pentecostal|1495 Northwest 20th Street|Corvallis|OR|97330|(541) 753-3507|http://www.corvallis4.org
+w1047339184|Dallas United Methodist Church|44.9248|-123.3004|methodist|565 Southeast Lacreole Drive|Dallas|OR|97338|(503) 623-2481|https://dallasoregonumc.org/
+w1047339554|Dallas Alliance Church|44.9303|-123.3005||775 E Ellendale Ave|Dallas|OR|97338|(503) 623-2265|http://www.dallasalliance.org/
 w1047341356|Dallas Church of Christ|44.9355|-123.3019|churchofchrist|691 North Kings Valley Highway|Dallas|OR|97338
-w1047341589|Grace Church|44.9312|-123.3028|nondenom|598 East Ellendale Avenue|Dallas|OR|97338||https://www.graceindallas.org/
-w1047341672|The Grove Community Church|44.9342|-123.3036|nazarene|341 North Kings Valley Highway|Dallas|OR|97338
-w1047342714|Mosaic Church|44.9187|-123.3157|pentecostal||Dallas|OR
-w1047343374|Dallas Church|44.9197|-123.3120|||Dallas|OR
-w1047343455|Dallas Evangelical Church|44.9218|-123.3189||783 Southwest Church Street|Dallas|OR|97338
-w1047343583|Calvary Chapel Dallas|44.9235|-123.3150|nondenom|628 Southeast Jefferson Street|Dallas|OR|97338
-w1047343731|Saint Thomas Episcopal Church|44.9146|-123.3197|episcopal|1486 Southwest Levens Street|Dallas|OR|97338
+w1047341589|Grace Church|44.9312|-123.3028|nondenom|598 East Ellendale Avenue|Dallas|OR|97338|(503) 623-4961|https://www.graceindallas.org/
+w1047341672|The Grove Community Church|44.9342|-123.3036|nazarene|341 North Kings Valley Highway|Dallas|OR|97338|(503) 751-1478
+w1047342714|Mosaic Church|44.9187|-123.3157|pentecostal|1079 SE Jefferson St|Dallas|OR|97338|(503) 755-1505|https://flc8.cls.co/
+w1047343374|Dallas Church|44.9197|-123.3120||450 SE Washington St|Dallas|OR|97338|(503) 623-2711|http://www.dallaschurch.org/
+w1047343455|Dallas Evangelical Church|44.9218|-123.3189||783 Southwest Church Street|Dallas|OR|97338|(503) 623-3778|http://www.dallasec.org/
+w1047343583|Calvary Chapel Dallas|44.9235|-123.3150|nondenom|628 Southeast Jefferson Street|Dallas|OR|97338|(503) 831-1074|http://www.calvarydallasor.com/
+w1047343731|Saint Thomas Episcopal Church|44.9146|-123.3197|episcopal|1486 Southwest Levens Street|Dallas|OR|97338|(503) 623-8522|https://stthomasdallasor.org/index.html
 w1047343766|Living Word Faith Fellowship|44.9212|-123.3135||830 Southeast Shelton Street|Dallas|OR|97338
-w1047343889|First Presbyterian Church|44.9208|-123.3204|presbyterian|879 Southwest Levens Street|Dallas|OR|97338
-w1047344561|Dallas Foursquare Church|44.9198|-123.3212|pentecostal|976 Southwest Hayter Street|Dallas|OR|97338
-w1047344656|New Beginnings Church of God of Prophecy|44.9172|-123.3239|pentecostal|575 Southwest Ash Street|Dallas|OR|97338
-w1047345360|Dallas Seventh-Day Adventist Church|44.9152|-123.3241|adventist||Dallas|OR
-w1047348403|House of His Presence|44.9223|-123.3183||177 Southwest Oak Street|Dallas|OR|97338
-w1064552539|Family Worship Center|44.6253|-123.0966||515 Queen Avenue Southeast|Albany|OR|97322
+w1047343889|First Presbyterian Church|44.9208|-123.3204|presbyterian|879 Southwest Levens Street|Dallas|OR|97338|(503) 623-3397|http://www.dalpreschurch.org/
+w1047344561|Dallas Foursquare Church|44.9198|-123.3212|pentecostal|976 Southwest Hayter Street|Dallas|OR|97338|(503) 623-8277|http://www.dallasfour.com/
+w1047344656|New Beginnings Church of God of Prophecy|44.9172|-123.3239|pentecostal|575 Southwest Ash Street|Dallas|OR|97338|(541) 517-9234|http://cogop.org/
+w1047345360|Dallas Seventh-Day Adventist Church|44.9152|-123.3241|adventist|589 SW Birch St|Dallas|OR|97338|(503) 623-5872|https://www.dallassdachurch.org/
+w1047348403|House of His Presence|44.9223|-123.3183||177 Southwest Oak Street|Dallas|OR|97338|(503) 420-4612|http://www.houseofhispresence.net/
+w1064552539|Family Worship Center|44.6253|-123.0966||515 Queen Avenue Southeast|Albany|OR|97322|(541) 924-9232
 w1064552541|The Peoples Church|44.6297|-123.0984||1100 Jackson Street Southeast|Albany|OR|97322
 w1078042177|East Side Christian Church|44.6161|-123.0800||1910 Grand Prairie Road Southeast|Albany|OR|97322
-w1089689778|North Albany Community Church|44.6509|-123.1187|nondenom||Albany|OR
-w1090913055|Free Church|44.8551|-123.0262||6994 Sunnyside Road Southeast|Salem|OR|97306
-w1098083740|Peace Lutheran Church|44.5388|-123.3473|lutheran||Philomath|OR
-w1098130917|Evergreen Church|44.9462|-123.0144|||Salem|OR
-w1102207332|Shekina Fellowship|44.9668|-123.0289||2765 Broadway Street Northeast|Salem|OR|97301
+w1089689778|North Albany Community Church|44.6509|-123.1187|nondenom|1273 NW West Thornton Lake Dr|Albany|OR|97321|(541) 926-5291|http://northalbany.org/
+w1090913055|Free Church|44.8551|-123.0262||6994 Sunnyside Road Southeast|Salem|OR|97306|(503) 363-8622|https://linktr.ee/freechurchsalem
+w1098083740|Peace Lutheran Church|44.5388|-123.3473|lutheran|2540 Applegate St|Philomath|OR|97370|(541) 929-5504|http://peaceinphilomath.com/
+w1098130917|Evergreen Church|44.9462|-123.0144||1110 17th St NE|Salem|OR|97301
+w1102207332|Shekina Fellowship|44.9668|-123.0289||2765 Broadway Street Northeast|Salem|OR|97301|(503) 763-3010|https://youtube.com/@shekinainternacional
 w1102741666|Saint Vincent de Paul Catholic Church|44.9594|-123.0210|catholic|1010 Columbia Street Northeast|Salem|OR|97301|(503) 363-4589|https://www.svdpchurchsalem.org/
 w1104537430|Ebbert Memorial Church Building|44.0492|-123.0185|methodist||Springfield|OR
-w1106226249|Parkway Landmark Baptist Church|44.0487|-123.0238|baptist|175 C Street|Springfield|OR|97477
-w1109876702|Church of the Good Samaritan|44.5712|-123.2893|episcopal|333 Northwest 35th Street|Corvallis|OR|97330
-w1110839142|Glenwood Christian Church|44.0411|-123.0383||1735 Henderson Avenue|Eugene|OR|97403
+w1106226249|Parkway Landmark Baptist Church|44.0487|-123.0238|baptist|175 C Street|Springfield|OR|97477|(541) 747-2397|https://parkwaylandmark.weebly.com/
+w1109876702|Church of the Good Samaritan|44.5712|-123.2893|episcopal|333 Northwest 35th Street|Corvallis|OR|97330|(541) 757-6647|https://www.youtube.com/@goodsamaritanchurch3000/videos
+w1110839142|Glenwood Christian Church|44.0411|-123.0383||1735 Henderson Avenue|Eugene|OR|97403|(541) 744-1291|http://glenwoodchristianchurch.org/
 w1112179318|Harmony Seventh-Day Adventist Church|44.2649|-123.2314|adventist||Junction City|OR
 w1115408426|Faith Lutheran Church|44.2193|-123.2102|lutheran|920 West 6th Avenue|Junction City|OR|97448|(541) 998-2601|https://www.faithlutheranjc.org/
-w1115916474|Abundant Life Center|44.6278|-123.9386||1154 Northwest A Street|Toledo|OR|97391|(541) 336-2339|https://alctoledo.com/
-w1115916511|Calvary Chapel Pentecostal Church of God|44.6181|-123.9314|pentecostal|447 Southeast Elder Street|Toledo|OR|97391
+w1115916474|Abundant Life Center|44.6278|-123.9386|pentecostal|1154 Northwest A Street|Toledo|OR|97391|(541) 336-2339|https://alctoledo.com/
+w1115916511|Calvary Chapel Pentecostal Church of God|44.6181|-123.9314|pentecostal|447 Southeast Elder Street|Toledo|OR|97391|(541) 270-0755|http://www.calvarychapel.com
 w1115916576|Trinity United Methodist Church|44.6224|-123.9345|methodist|383 Northeast Beech Street|Toledo|OR|97391|(541) 336-2450|https://www.toledotumc.org/
 w1115916833|First Baptist Church of Toledo|44.6285|-123.9379|baptist|120 Northwest 11th Street|Toledo|OR|97391|(541) 336-2161|https://www.fbctoledo.org/
-w1116169121|Toledo Foursquare Church|44.6331|-123.9461|pentecostal|1803 Northwest Lincoln Way|Toledo|OR|97391||https://toledofoursquare.org
-w1116169181|Toledo Church of Christ|44.6334|-123.9271|churchofchrist|1885 Northeast Highway 20|Toledo|OR|97391
-w1130830941|New Life Foursquare Church|44.9801|-124.0000|pentecostal|Northeast 22nd Street|Lincoln City|OR|97367|||Su 10:00
+w1116169121|Toledo Foursquare Church|44.6331|-123.9461|pentecostal|1803 Northwest Lincoln Way|Toledo|OR|97391|(541) 336-1013|https://toledofoursquare.org
+w1116169181|Toledo Church of Christ|44.6334|-123.9271|churchofchrist|1885 Northeast Highway 20|Toledo|OR|97391|(541) 336-3225|http://www.flandersrdchurchofchrist.com/
+w1130830941|New Life Foursquare Church|44.9801|-124.0000|pentecostal|Northeast 22nd Street|Lincoln City|OR|97367|(541) 994-9319|http://Www.newlife4lc.org/|Su 10:00
 w1132257919|Saint Thomas Catholic Church|44.7236|-123.0082|catholic|647 North 3rd Street|Jefferson|OR|97374|(541) 327-2343
-w1149236270|First Presbyterian Church|44.5654|-123.2670|presbyterian||Corvallis|OR
-w1155599147|Eddyville Community Church|44.6355|-123.7772|nondenom|6890 Crystal Creek Loop|Eddyville|OR|97343|(541) 875-4971
-w122750343|Life Community Church|44.6203|-123.2446|nondenom||Corvallis|OR
-w122928461|Grace Baptist Church|44.1229|-123.1398|baptist||Eugene|OR
+w1149236270|First Presbyterian Church|44.5654|-123.2670|presbyterian|114 SW 8th St|Corvallis|OR|97333|(541) 753-2228|http://www.1stpres.org/
+w1155599147|Eddyville Community Church|44.6355|-123.7772|nondenom|6890 Crystal Creek Loop|Eddyville|OR|97343|(541) 875-4971|http://www.eddyvillecc.com
+w122750343|Life Community Church|44.6203|-123.2446|nondenom|4900 NW Highway 99|Corvallis|OR|97330|(541) 758-1001|http://www.lifecommunity.org/
+w122928461|Grace Baptist Church|44.1229|-123.1398|baptist|4101 River Rd|Eugene|OR|97404|(541) 688-9573|http://twosonsofgod.org
 w123379518|Emmaus Lutheran Church|44.0400|-123.1119|lutheran|1250 West 18th Avenue|Eugene|OR|97402|(541) 344-1150|https://emmauseugene.org/
 w127852795|Saint Anne Orthodox Church|44.6316|-123.2404|orthodox|6000 Northeast Elliott Circle|Corvallis|OR|97330|(541) 745-6982|https://www.staoc.com/|Su 10:00
-w135363882|Albany Seventh-Day Adventist Church|44.6135|-123.0677|adventist|3085 Grand Prairie Road Southeast|Albany|OR|97322
+w135363882|Albany Seventh-Day Adventist Church|44.6135|-123.0677|adventist|3085 Grand Prairie Road Southeast|Albany|OR|97322|(541) 928-9555|http://www.albanyadventist.org/
 w1442216306|Logsden Neighborhood Church|44.7344|-123.8051||6631 Logsden Road|Logsden|OR|97357|(541) 444-2820|https://logsdenchurch.org/
-w1575745740|Salt Creek Baptist Church|44.9847|-123.3382|baptist|15075 Salt Creek Road|Dallas|OR
-w201423385|First Baptist Church of Salem|44.9448|-123.0368|baptist||Salem|OR|||https://www.fbcsalem.org/
+w1575745740|Salt Creek Baptist Church|44.9847|-123.3382|baptist|15075 Salt Creek Road|Dallas|OR|97338|(503) 623-2976|http://saltcreekchurch.org/
+w201423385|First Baptist Church of Salem|44.9448|-123.0368|baptist|395 Marion St NE|Salem|OR|97301|(503) 364-2285|https://www.fbcsalem.org/
 w202876292|United Pentecostal Church of Springfield|44.0476|-123.0050|pentecostal|245 North 14th Street|Springfield|OR|97477|(541) 747-5122|https://upci.org/
 w217178162|Saint Paul Catholic Church|44.0756|-123.0586|catholic|1201 Satre Street|Eugene|OR|97401|(541) 686-2345|https://www.saintpaulparish.com/
 w221126227|Joy Church|44.0789|-123.0459||3188 Gateway Loop|Springfield|OR|97477
-w221363094|Church of Christ|44.0735|-123.0688|churchofchrist|1005 Coburg Road|Eugene|OR|97401
-w221497623|Emerald Bible Fellowship|44.0787|-123.0849|nondenom|1855 Cal Young Road|Eugene|OR|97401
-w229246359|Zion Evangelical Lutheran Church|44.5722|-123.2819|lutheran|2745 Northwest Harrison Boulevard|Corvallis|OR|97330
-w231977783|Trinity Baptist Church|44.0482|-123.0096|baptist||Springfield|OR
-w244873985|Coburg United Methodist Church|44.1406|-123.0678|methodist|91193 North Willamette Street|Coburg|OR|97408
+w221363094|Church of Christ|44.0735|-123.0688|churchofchrist|1005 Coburg Road|Eugene|OR|97401|(541) 344-7752|http://CoburgRoadChurchofChrist.org/
+w221497623|Emerald Bible Fellowship|44.0787|-123.0849|nondenom|1855 Cal Young Road|Eugene|OR|97401|(541) 485-2301
+w229246359|Zion Evangelical Lutheran Church|44.5722|-123.2819|lutheran|2745 Northwest Harrison Boulevard|Corvallis|OR|97330|(541) 757-0946|http://www.zioncorvallis.org/
+w231977783|Trinity Baptist Church|44.0482|-123.0096|baptist|1162 B St|Springfield|OR|97477|(541) 747-9008|http://www.tbc-springfield.org/
+w244873985|Coburg United Methodist Church|44.1406|-123.0678|methodist|91193 North Willamette Street|Coburg|OR|97408|(541) 683-1466|http://www.wesleyeugene.org
 w244901949|Countryside Christian Fellowship|44.1406|-123.0717||32534 West Van Duyn Street|Coburg|OR|97408
-w260552696|Salem Alliance Church|44.9520|-123.0291|other||Salem|OR
+w260552696|Salem Alliance Church|44.9520|-123.0291|other|555 Gaines St NE|Salem|OR|97301|(503) 581-2129|http://salemalliance.org/
 w260653362|First Church of Christ, Scientist|44.9318|-123.0414|other|935 High Street Southeast|Salem|OR
-w262307554|State Street Church of God|44.9348|-123.0196|pentecostal||Salem|OR
-w263659016|St Alban's|44.6245|-123.0910||1730 Hill Street Southeast|Albany|OR|97322
-w277456558|Wesley Foundation Campus Ministry|44.0462|-123.0790|methodist|1236 Kincaid Street|Eugene|OR|97401
-w286809277|Hope Church|44.6321|-123.0712||2817 Santiam Highway Southeast|Albany|OR|97322|(541) 967-4673|https://www.hope.church/albany|Su 09:00,11:00
-w286813892|Albany Mennonite Church|44.6590|-123.0591|mennonite|3405 Kizer Avenue Northeast|Albany|OR|97322
+w262307554|State Street Church of God|44.9348|-123.0196|pentecostal|1700 State St|Salem|OR|97301|(503) 851-0868
+w263659016|St Alban's|44.6245|-123.0910|episcopal|1730 Hill Street Southeast|Albany|OR|97322|(541) 967-7051|https://saintalbanepiscopalchurch.wordpress.com/
+w277456558|Wesley Foundation Campus Ministry|44.0462|-123.0790|methodist|1236 Kincaid Street|Eugene|OR|97401|(541) 346-4694|https://uowesleycenter.wordpress.com/
+w286809277|Hope Church|44.6321|-123.0712|pentecostal|2817 Santiam Highway Southeast|Albany|OR|97322|(541) 967-4673|https://www.hope.church/albany|Su 09:00,11:00
+w286813892|Albany Mennonite Church|44.6590|-123.0591|mennonite|3405 Kizer Avenue Northeast|Albany|OR|97322|(541) 926-1443|https://www.albanymennonitechurch.org/
 w296357085|Corvallis Gospel Hall|44.5450|-123.2632||410 Southeast Alexander Avenue|Corvallis|OR|97333||http://corvallisgospelhall.com
-w296382486|Southside Community Church|44.5458|-123.2635|nondenom|2065 Southeast Debord Street|Corvallis|OR|97333
-w307173408|OSU Newman Center|44.5686|-123.2771|catholic|2127 Northwest Monroe Avenue|Corvallis|OR|97330
-w311041195|Saint Matthews Episcopal Church|44.1228|-123.1414|episcopal||Eugene|OR
+w296382486|Southside Community Church|44.5458|-123.2635|nondenom|2065 Southeast Debord Street|Corvallis|OR|97333|(541) 758-8132|http://southsidecorvallis.org/
+w307173408|OSU Newman Center|44.5686|-123.2771|catholic|2127 Northwest Monroe Avenue|Corvallis|OR|97330|(541) 752-6818|http://www.osunewman.org/
+w311041195|Saint Matthews Episcopal Church|44.1228|-123.1414|episcopal|4110 River Rd|Eugene|OR|97404|(541) 689-4010|http://www.stmatthewseugene.org/
 w315925918|The River Center|44.5555|-123.2948|||Corvallis|OR
 w315933516|Corvallis Korean Church|44.5802|-123.2704||1625 Northwest Grant Avenue|Corvallis|OR|97330|(541) 753-9643|http://www.ckchurch.org/|||ko
-w315933517|Grant Avenue Baptist Church|44.5799|-123.2706|baptist||Corvallis|OR
-w315938882|Luther House|44.5696|-123.2773||211 Northwest 23rd Street|Corvallis|OR|97330
-w316309085|Valley Church|44.9289|-123.0421||1230 Liberty Street Southeast|Salem|OR|97302
-w316468778|First United Methodist Church|44.5670|-123.2697|methodist|1165 Northwest Monroe Avenue|Corvallis|OR|97330
-w331315802|Central Presbyterian Church|44.0436|-123.0845|presbyterian|555 East 15th Avenue|Eugene|OR|97401
+w315933517|Grant Avenue Baptist Church|44.5799|-123.2706|baptist|1625 NW Grant Ave|Corvallis|OR|97330|(541) 757-7497|https://gabcames.org
+w315938882|Luther House|44.5696|-123.2773||211 Northwest 23rd Street|Corvallis|OR|97330|(541) 753-5213|http://www.luther-house.org
+w316309085|Valley Church|44.9289|-123.0421||1230 Liberty Street Southeast|Salem|OR|97302|(503) 363-3510|http://www.valleysalem.com/
+w316468778|First United Methodist Church|44.5670|-123.2697|methodist|1165 Northwest Monroe Avenue|Corvallis|OR|97330|(541) 752-2491|http://www.corvallisfumc.org/
+w331315802|Central Presbyterian Church|44.0436|-123.0845|presbyterian|555 East 15th Avenue|Eugene|OR|97401|(541) 345-8724|http://www.centraleugene.church/
 w331422279|Saint Anselm of Canterbury - Episcopal Campus Ministry|44.5695|-123.2802|episcopal|2615 Northwest Arnold Way|Corvallis|OR|97330
 w332717100|Salem First Presbyterian Church|44.9402|-123.0321|presbyterian|770 Chemeketa Street Northeast|Salem|OR|97301|(503) 363-9234|https://www.salemfpc.org/|Su 10:30
 w338900029|Neighborhood Assembly of God|44.1042|-123.1476|pentecostal|815 Irving Road|Eugene|OR|97404|(541) 688-4121|https://neighborhoodag.org/
-w34090101|Salem First United Methodist Church|44.9387|-123.0353|methodist|600 State Street|Salem|OR|97301
+w34090101|Salem First United Methodist Church|44.9387|-123.0353|methodist|600 State Street|Salem|OR|97301|(503) 364-6709|http://www.salemfirstumc.org/
 w34090102|Saint Joseph Catholic Church|44.9410|-123.0316|catholic|721 Chemeketa Street Northeast|Salem|OR|97301|(503) 581-1623|https://www.stjosephchurch.com/
 w349910575|Saint Helen Catholic Church|44.2197|-123.2148|catholic|1350 West 6th Avenue|Junction City|OR|97448|(541) 998-8053|https://strosesthelen.org/
 w349910581|Tri County Worship Center|44.2233|-123.2078|||Junction City|OR
-w349914626|Eugene Japanese Baptist Church|44.1084|-123.1321|baptist||Eugene|OR
-w363846588|North Park Community Church|44.0690|-123.0565|nondenom|3484 Harlow Road|Eugene|OR|97401||https://www.northpark.cc
+w349914626|Eugene Japanese Baptist Church|44.1084|-123.1321|baptist|3071 River Rd|Eugene|OR|97404|(541) 688-2915|http://www.rivierabaptist.com/
+w363846588|North Park Community Church|44.0690|-123.0565|nondenom|3484 Harlow Road|Eugene|OR|97401|(541) 344-7186|https://www.northpark.cc
 w372659334|Cascade Presbyterian Church|44.0197|-123.0927|presbyterian||Eugene|OR
 w375864555|New Hope Christian Fellowship|44.0405|-123.0963||1790 Charnelton Street|Eugene|OR|97401|(541) 603-9659|https://newhopeeugene.com/
 w376159288|River Road Baptist Church|44.0811|-123.1213|baptist|1105 River Road|Eugene|OR|97404|(541) 688-6071|https://www.rrbceugene.org/|Su 10:00
-w380682646|United Methodist Church|44.2713|-123.1633|methodist||Harrisburg|OR
-w380682648|Harrisburg Christian Church|44.2729|-123.1663|||Harrisburg|OR
-w39421803|Christian World Fellowship|44.8864|-123.0590|||Salem|OR
-w39660316|Saint Patrick Catholic Church|44.8488|-123.2035|catholic|1275 E Street|Independence|OR|97351|(503) 838-1242
+w380682646|United Methodist Church|44.2713|-123.1633|methodist|710 Smith St|Harrisburg|OR|97446|(541) 995-6656|http://www.umc.org
+w380682648|Harrisburg Christian Church|44.2729|-123.1663||601 Smith St|Harrisburg|OR|97446|(541) 995-6723|http://www.harrisburgchristianchurch.org/
+w39421803|Christian World Fellowship|44.8864|-123.0590||4932 Liberty Rd S|Salem|OR|97306|(503) 363-0828
+w39660316|Saint Patrick Catholic Church|44.8488|-123.2035|catholic|1275 E Street|Independence|OR|97351|(503) 838-1242|http://www.stpatrickindependence.org/
 w398263733|Alison Park Christian Church|44.0788|-123.1689||1520 Echo Hollow Road|Eugene|OR|97402
-w407300680|Our Savior's Lutheran Church|44.8770|-123.0230|lutheran|1770 Baxter Road Southeast|Salem|OR|97306||https://oursaviorssalem.org/
+w407300680|Our Savior's Lutheran Church|44.8770|-123.0230|lutheran|1770 Baxter Road Southeast|Salem|OR|97306|(503) 399-8601|https://oursaviorssalem.org/
 w41571028|Our Lady of Guadalupe Catholic Church|44.7221|-123.9158|catholic|231 East Logsden Road|Siletz|OR|97380|(541) 265-5101|https://www.sacredheartnewport.org/
-w41684440|Siletz Gospel Tabernacle|44.7227|-123.9146|pentecostal|164 Northeast Palmer Street|Siletz|OR|97380
-w420053464|Seventh-Day Adventist Church|44.0460|-123.1121|adventist|1275 Polk Street|Eugene|OR|97402
-w420053466|Redeemer Fellowship|44.0461|-123.1187|baptist|1210 Chambers Street|Eugene|OR|97402||https://www.redeemereugene.org/|Su 10:00; Th 18:30
-w421206052|First Christian Church|44.0470|-123.0918|disciples|1166 Oak Street|Eugene|OR|97401
+w41684440|Siletz Gospel Tabernacle|44.7227|-123.9146|pentecostal|164 Northeast Palmer Street|Siletz|OR|97380|(541) 233-3477
+w420053464|Seventh-Day Adventist Church|44.0460|-123.1121|adventist|1275 Polk Street|Eugene|OR|97402|(541) 683-4169|http://www.eugeneadventistchurch.org/
+w420053466|Redeemer Fellowship|44.0461|-123.1187|baptist|1210 Chambers Street|Eugene|OR|97402|(541) 345-0161|https://www.redeemereugene.org/|Su 10:00; Th 18:30
+w421206052|First Christian Church|44.0470|-123.0918|disciples|1166 Oak Street|Eugene|OR|97401|(541) 344-1425|http://www.heartofeugene.org/
 w449155758|Crossfire Family Worship Center|44.0109|-123.0773||4060 West Amazon Drive|Eugene|OR|97405
 w458798073|Trinity Evangelical Lutheran Church|44.0244|-123.0742|lutheran|1207 East 30th Avenue|Eugene|OR|97405
 w461118505|The Church in Eugene|44.0145|-123.0839|nondenom|3800 Ferry Street|Eugene|OR|97405
-w475338483|St. Mary's Episcopal Church|44.0453|-123.0902|episcopal|1300 Pearl Street|Eugene|OR|97401
-w475338484|First Church of Christ, Scientist|44.0447|-123.0903|other|1390 Pearl Street|Eugene|OR|97401
+w475338483|St. Mary's Episcopal Church|44.0453|-123.0902|episcopal|1300 Pearl Street|Eugene|OR|97401|(541) 343-9253|http://www.saint-marys.org
+w475338484|First Church of Christ, Scientist|44.0447|-123.0903|other|1390 Pearl Street|Eugene|OR|97401|(541) 344-3524|http://www.christianscience-eugene.org/
 w478484796|Life Church|44.9333|-123.0796|||Salem|OR
-w478484817|West Salem Foursquare Church|44.9443|-123.0941|pentecostal|3094 Gehlar Road Northwest|Salem|OR|97304
+w478484817|West Salem Foursquare Church|44.9443|-123.0941|pentecostal|3094 Gehlar Road Northwest|Salem|OR|97304|(503) 391-4346|https://linktr.ee/wsfchurch
 w479574215|Santa Clara Church|44.1016|-123.1335|churchofchrist|175 Santa Clara Avenue|Eugene|OR|97404|(541) 689-2127|https://www.santaclarachurch.com/
-w499207023|Church on the Hill|44.8407|-123.0068|||Turner|OR
+w499207023|Church on the Hill|44.8407|-123.0068||2707 Maranatha Ct SE|Turner|OR|97392|(503) 378-0463|http://www.cothcommunity.com/
 w529822901|Good Shepherd Lutheran Church|44.6099|-123.0802|lutheran|1910 34th Avenue Southeast|Albany|OR|97322|(541) 926-4875|http://www.gslcoregon.org/
 w539010124|West Salem United Methodist Church|44.9421|-123.0600|methodist||Salem|OR
-w539950285|Westside Baptist Church|44.1046|-123.1580|baptist|1375 Irving Road|Eugene|OR|97404
+w539950285|Westside Baptist Church|44.1046|-123.1580|baptist|1375 Irving Road|Eugene|OR|97404|(541) 689-6325|http://www.wbceugene.com/
 w543785550|St. John Evangelical Lutheran Church|44.9373|-123.0247|lutheran|1350 Court Street Northeast|Salem|OR|97301|(503) 588-0171|https://www.stjohnsalem.org/|Su 08:00,10:30
-w543862763|Morning Star Community Church|44.8876|-123.0078|nondenom||Salem|OR
-w545049851|Veneta Alliance Church|44.0494|-123.3443||25251 East Hunter Road|Veneta|OR|97487
-w545115674|Salem First Christian Church|44.9437|-123.0320|||Salem|OR
+w543862763|Morning Star Community Church|44.8876|-123.0078|nondenom|4775 27th Ave SE|Salem|OR|97302|(503) 581-2477|http://MStar.Church/
+w545049851|Veneta Alliance Church|44.0494|-123.3443||25251 East Hunter Road|Veneta|OR|97487|(541) 935-1688|http://www.alliancenw.org
+w545115674|Salem First Christian Church|44.9437|-123.0320||685 Marion St NE|Salem|OR|97301|(503) 363-9273|https://salemfcc.org/
 w545384791|Westside Christian Church|44.0395|-123.1185||1866 Chambers Street|Eugene|OR|97405
-w545385263|Bethel Temple Faith Ministries|44.0401|-123.1251||2170 West 18th Avenue|Eugene|OR|97402
-w545432090|Christ Evangelical Lutheran|44.0533|-123.3486|lutheran|25157 Luther Lane|Veneta|OR|97487
+w545385263|Bethel Temple Faith Ministries|44.0401|-123.1251||2170 West 18th Avenue|Eugene|OR|97402|(541) 341-3999|http://BetheltempleFaithministries.comcastbiz.net/
+w545432090|Christ Evangelical Lutheran|44.0533|-123.3486|lutheran|25157 Luther Lane|Veneta|OR|97487|(541) 935-1335|https://christlutheranvene.wixsite.com/christlutheran
 w545432103|United Methodist Church|44.0516|-123.3494|methodist|25133 East Broadway Avenue|Veneta|OR|97487
-w546138346|Mosaic Church|44.9585|-123.0548||1675 Wallace Road Northwest|Salem|OR|97304
-w547572264|Olivet Baptist Church|44.0502|-123.3531|baptist|88150 2nd Street|Veneta|OR|97487
-w547572277|Church of Christ|44.0408|-123.3525|churchofchrist|87808 Territorial Highway|Veneta|OR|97487
-w549829850|Siletz Church of Christ|44.7216|-123.9126|churchofchrist|423 East Logsden Road|Siletz|OR|97380|(541) 444-1340||Su 10:45
+w546138346|Mosaic Church|44.9585|-123.0548|pentecostal|1675 Wallace Road Northwest|Salem|OR|97304|(503) 364-0002|https://www.mosaicchurch.live/
+w547572264|Olivet Baptist Church|44.0502|-123.3531|baptist|88150 2nd Street|Veneta|OR|97487|(541) 935-1988|https://www.youtube.com/playlist
+w547572277|Church of Christ|44.0408|-123.3525|churchofchrist|87808 Territorial Highway|Veneta|OR|97487|(541) 935-0201|https://veneta.churchofchrist.info
+w549829850|Siletz Church of Christ|44.7216|-123.9126|churchofchrist|423 East Logsden Road|Siletz|OR|97380|(541) 444-1340|http://www.church-of-christ.org|Su 10:45
 w549829937|Sacred Ground Baptist Church|44.7198|-123.9221|baptist|377 Southwest Swan Avenue|Siletz|OR|97380|(541) 444-9323|https://churches.sbc.net/church/sacred-ground-baptist-church/
-w567918120|Village Church|44.6719|-123.2167|||Adair Village|OR
-w612150480|Genesis Community Church|44.0554|-123.0399|nondenom|1020 Janus Street|Springfield|OR|97477||https://GCCSpringfield.org
-w612347686|First Christian Church of Springfield|44.0569|-123.0307|disciples|395 West Centennial Boulevard|Springfield|OR|97477
+w567918120|Village Church|44.6719|-123.2167||7234 NE Arnold Ave|Adair Village|OR|97330|(541) 745-5840|http://www.avillage.church/
+w612150480|Genesis Community Church|44.0554|-123.0399|nondenom|1020 Janus Street|Springfield|OR|97477|(541) 933-0220|https://GCCSpringfield.org
+w612347686|First Christian Church of Springfield|44.0569|-123.0307|disciples|395 West Centennial Boulevard|Springfield|OR|97477|(541) 747-4251|http://fcc-springfield.com/
 w612349053|Eugene-Springfield Chinese Christian Church|44.0570|-123.0271||1275 Mill Street|Springfield|OR|97477|(541) 338-0810|https://eugeneccc.org/
 w674997057|Saint Catherine of Siena Catholic Church|44.0521|-123.3472|catholic|25181 East Broadway Avenue|Veneta|OR|97487|(541) 935-3933|https://www.stcveneta.com/
 w675002383|Lilies of the Field|44.0506|-123.3530|baptist|25027 Dunham Avenue|Veneta|OR|97487
-w679600623|Christ's Center|44.2209|-123.2063|||Junction City|OR|||https://www.christscenter.com/
+w679600623|Christ's Center|44.2209|-123.2063||530 W 7th Ave|Junction City|OR|97448|(541) 998-3015|https://www.christscenter.com/
 w679972757|Seventh Day Adventist Church|44.2163|-123.2071|adventist|645 West 3rd Avenue|Junction City|OR|97448
-w688054669|Springfield Faith Center|44.0719|-123.0182||600 Hayden Bridge Way|Springfield|OR|97477
+w688054669|Springfield Faith Center|44.0719|-123.0182||600 Hayden Bridge Way|Springfield|OR|97477|(541) 726-8449|http://springfieldfaithcenter.org/
 w699316527|Queen of Peace Catholic Church|44.8946|-123.0496|catholic|4227 Lone Oak Road Southeast|Salem|OR|97302|(503) 364-7202|https://www.qpsalem.org
 w705016176|St Thomas|44.0420|-123.3444|catholic|25269 East Bolton Road|Veneta|OR|97487
 w749019629|Fe Christian Church|44.9701|-123.0309|||Salem|OR
 w763229594|Eugene Alliance Church|44.0875|-123.1348||490 Howard Avenue|Eugene|OR|97404
 w763241709|Hope Abbey Mausoleum|44.0306|-123.0753||2605 University Street|Eugene|OR|97403
-w763282279|Bethany Church of Franklin|44.1597|-123.3069||92078 Territorial Highway|Junction City|OR|97448
-w763282280|Franklin Christian Church|44.1589|-123.3068||92072 Territorial Highway|Junction City|OR|97448
+w763282279|Bethany Church of Franklin|44.1597|-123.3069||92078 Territorial Highway|Junction City|OR|97448|(541) 998-1707|http://www.bethanychurchoffranklin.org/
+w763282280|Franklin Christian Church|44.1589|-123.3068||92072 Territorial Highway|Junction City|OR|97448|(541) 998-8364|http://www.franklinchristianchurch.com
 w766752798|Saint Peter Catholic Church|44.0896|-123.1484|catholic|1150 Maxwell Road|Eugene|OR|97404|(541) 688-1051|http://www.stpetereugene.org
 w767691534|Saint Mary Catholic Church|44.0483|-123.0967|catholic|1062 Charnelton Street|Eugene|OR|97401|(541) 342-1139|https://www.stmaryeugene.com/
-w768971683|DaySpring Fellowship|44.0874|-123.1252||1580 River Road|Eugene|OR|97404
-w782700891|Salem Central Seventh-Day Adventist|44.9506|-123.0239|adventist|1330 Summer Street Northeast|Salem|OR
-w792352427|The Episcopal Church of St. John the Divine|44.0717|-123.0307|episcopal|2537 Game Farm Road|Springfield|OR|97477
-w794185520|Grace Community Fellowship|44.0677|-123.0988|||Eugene|OR
-w794483775|Saint Mark Catholic Church|44.0806|-123.1697|catholic|1760 Echo Hollow Road|Eugene|OR|97402|(541) 689-0725
-w794561654|Salem Evangelical Church|44.9646|-123.0295||455 Locust Street Northeast|Salem|OR
-w795093150|Valley Christian Fellowship|44.3842|-123.1096|||Halsey|OR
-w797144326|Evergreen Church|44.9477|-123.0294|presbyterian|905 Cottage Street Northeast|Salem|OR|97301
+w768971683|DaySpring Fellowship|44.0874|-123.1252||1580 River Road|Eugene|OR|97404|(541) 688-3859|http://www.church-of-christ.org
+w782700891|Salem Central Seventh-Day Adventist|44.9506|-123.0239|adventist|1330 Summer Street Northeast|Salem|OR|97301|(503) 364-4626|http://www.salemcentralsda.com/
+w792352427|The Episcopal Church of St. John the Divine|44.0717|-123.0307|episcopal|2537 Game Farm Road|Springfield|OR|97477|(541) 746-3322|http://www.stjohnspringfield.com/
+w794185520|Grace Community Fellowship|44.0677|-123.0988||989 Country Club Rd|Eugene|OR|97401|(541) 683-9205|https://linktr.ee/gcfconnect
+w794483775|Saint Mark Catholic Church|44.0806|-123.1697|catholic|1760 Echo Hollow Road|Eugene|OR|97402|(541) 689-0725|http://www.saintmarkeugene.org
+w794561654|Salem Evangelical Church|44.9646|-123.0295||455 Locust Street Northeast|Salem|OR|97301|(503) 581-0102|https://www.salemec.com/
+w795093150|Valley Christian Fellowship|44.3842|-123.1096|methodist|611 W 3rd St|Halsey|OR|97348|(541) 369-2322
+w797144326|Evergreen Church|44.9477|-123.0294|presbyterian|905 Cottage Street Northeast|Salem|OR|97301|(503) 371-1177|http://www.evergreensalem.org
 w798612595|Saint Jude Catholic Church|44.0086|-123.0941|catholic|4330 Willamette Street|Eugene|OR|97405|(541) 344-1191|https://www.stjudeeugene.org/
 w799500092|Nativity of the Mother of God Ukrainian Catholic Church|44.0510|-123.0434|catholic|704 Aspen Street|Springfield|OR|97477|(541) 726-7309|https://nativityukr.org/|Su 10:00
 w808613692|Saint Philip Catholic Church|44.9221|-123.3285|catholic|825 Southwest Mill Street|Dallas|OR|97338|(503) 623-2440|https://stphilorg.org/
-w809350587|Church on the Hill|44.9981|-123.0059|nondenom||Keizer|OR
-w817650687|Calvary Corvallis|44.6073|-123.2779|||Corvallis|OR
+w809350587|Church on the Hill|44.9981|-123.0059|nondenom|2105 Keizer Rd NE|Keizer|OR|97303|(503) 378-0463|http://cothcommunity.com/
+w817650687|Calvary Corvallis|44.6073|-123.2779||2125 NW Lester Ave|Corvallis|OR|97330|(541) 752-2851|http://www.calvarycorvallis.org
 w819690814|Episcopal Campus Ministry|44.0391|-123.0729|episcopal||Eugene|OR
 w819690819|Saint Thomas More Catholic Church|44.0396|-123.0719|catholic|1850 Emerald Street|Eugene|OR|97403|(458) 215-4210|https://www.uonewman.org/|Tu-Fr 17:15; Oct-Jun We 20:00; Sa 17:00; Su 09:00,11:00,19:30
 w823015506|Asbury United Methodist|44.0725|-123.1590|methodist|1090 Berntzen Road|Eugene|OR|97402|(541) 688-9271|https://www.asburyumceugene.org/|Su 10:00
-w835122681|Kings Circle|44.5859|-123.2768||2110 Northwest Circle Boulevard|Corvallis|OR|97330
+w835122681|Kings Circle|44.5859|-123.2768||2110 Northwest Circle Boulevard|Corvallis|OR|97330|(541) 757-9080|http://www.kingscircle.church/
 w835122682|Circle Church of Christ|44.5861|-123.2750|churchofchrist|2020 Northwest Circle Boulevard|Corvallis|OR|97330
-w836653157|Junction City Church-Nazarene|44.2144|-123.2186|nazarene|1737 West 1st Avenue|Junction City|OR|97448
-w840018156|Church of Christ|44.0929|-123.1308|churchofchrist|235 Kourt Drive|Eugene|OR|97404
-w863648851|Northside Free Will Baptist|44.1162|-123.1430|baptist||Eugene|OR
-w866484193|Sonrise Christian Church|44.1152|-123.1632|||Eugene|OR
+w836653157|Junction City Church-Nazarene|44.2144|-123.2186|nazarene|1737 West 1st Avenue|Junction City|OR|97448|(541) 234-4127|http://www.nazarene.org
+w840018156|Church of Christ|44.0929|-123.1308|churchofchrist|235 Kourt Drive|Eugene|OR|97404|(541) 344-3399|http://www.gochristfellowship.com
+w863648851|Northside Free Will Baptist|44.1162|-123.1430|baptist|375 Irvington Dr|Eugene|OR|97404|(831) 262-3419
+w866484193|Sonrise Christian Church|44.1152|-123.1632||1300 Irvington Dr|Eugene|OR|97404|(541) 689-0851|http://www.sonrisechristianchurch.com
 w868190065|Wesley Foundation Center|44.0320|-123.0782|methodist|2520 Harris Street|Eugene|OR|97405
-w871796720|Lane County Youth for Christ|44.0935|-123.0719|lutheran|2533 Crescent Avenue|Eugene|OR|97408
+w871796720|Lane County Youth for Christ|44.0935|-123.0719|lutheran|2533 Crescent Avenue|Eugene|OR|97408|(541) 342-1911|http://god-with-us.org/
 w871796726|Norkenzie Christian Church|44.0922|-123.0724||2530 Crescent Avenue|Eugene|OR|97408
-w872027400|Iglesia Adventista del Séptimo Día|44.1041|-123.0674|adventist|3455 County Farm Road|Eugene|OR|97408|||||es
-w872072001|St. George Greek Orthodox Church|44.0993|-123.0596|orthodox|202 Hillview Lane 1|Eugene|OR|97408
-w873292417|Gilham Community Church|44.1053|-123.0802|nondenom|3633 Gilham Road|Eugene|OR|97408
-w873320211|Church of Christ|44.0901|-123.0892|churchofchrist|2424 Norkenzie Road|Eugene|OR|97408
-w873320225|Harvest Community Church|44.0923|-123.0815|nondenom|2700 Gilham Road|Eugene|OR|97408||https://www.harvestchurcheugene.com/
-w877359985|Our Saviour's Lutheran Church|44.0857|-123.0685|lutheran|2200 Coburg Road|Eugene|OR|97401
-w879481922|Community of Christ|44.0785|-123.0803||1485 Gilham Road|Eugene|OR|97401
+w872027400|Iglesia Adventista del Séptimo Día|44.1041|-123.0674|adventist|3455 County Farm Road|Eugene|OR|97408|(541) 731-9141|https://eugenespanishor.adventistchurch.org|||es
+w872072001|St. George Greek Orthodox Church|44.0993|-123.0596|orthodox|202 Hillview Lane 1|Eugene|OR|97408|(541) 683-3519
+w873292417|Gilham Community Church|44.1053|-123.0802|nondenom|3633 Gilham Road|Eugene|OR|97408|(541) 686-0537|https://www.youtube.com/@GilhamCC
+w873320211|Church of Christ|44.0901|-123.0892|churchofchrist|2424 Norkenzie Road|Eugene|OR|97408|(541) 687-9351|http://www.eugenechurchofchrist.org/
+w873320225|Harvest Community Church|44.0923|-123.0815|nondenom|2700 Gilham Road|Eugene|OR|97408|(541) 343-1840|https://www.harvestchurcheugene.com/
+w877359985|Our Saviour's Lutheran Church|44.0857|-123.0685|lutheran|2200 Coburg Road|Eugene|OR|97401|(541) 343-0415|https://www.oursaviourslutheranchurch.org/
+w879481922|Community of Christ|44.0785|-123.0803||1485 Gilham Road|Eugene|OR|97401|(541) 485-4748|http://www.cofchrist.org
 w881180456|Westminster Presbyterian Church|44.0704|-123.0686|presbyterian|777 Coburg Road|Eugene|OR|97401|(541) 343-3140|https://wpceugene.org|Su 10:00
-w883670043|Valley River Life|44.0758|-123.1047|pentecostal|900 Robin Hood Avenue|Eugene|OR|97401
-w913019519|Friendly Street Church of God|44.0346|-123.1064|pentecostal|2290 Friendly Street|Eugene|OR|97405
-w915682725|Lutheran Church United-ELCA|44.0353|-123.1004|lutheran|2230 Washington Street|Eugene|OR|97405
-w918965080|Episcopal Church Resurrection|44.0128|-123.0805|episcopal||Eugene|OR|97405
-w938891783|First Congregational Church|44.0342|-123.0770|ucc|1050 East 23rd Avenue|Eugene|OR|97405
+w883670043|Valley River Life|44.0758|-123.1047|pentecostal|900 Robin Hood Avenue|Eugene|OR|97401|(541) 484-0632|http://www.valleyriverlife.com/
+w913019519|Friendly Street Church of God|44.0346|-123.1064|pentecostal|2290 Friendly Street|Eugene|OR|97405|(541) 345-6553|http://friendlystreetchurch.org/
+w915682725|Lutheran Church United-ELCA|44.0353|-123.1004|lutheran|2230 Washington Street|Eugene|OR|97405|(541) 342-5808|http://www.unitedlutheran.org/
+w918965080|Episcopal Church Resurrection|44.0128|-123.0805|episcopal|3925 Hilyard St|Eugene|OR|97405|(541) 686-8462|http://resurrectioneugene.org/
+w938891783|First Congregational Church|44.0342|-123.0770|ucc|1050 East 23rd Avenue|Eugene|OR|97405|(541) 345-8741
 w952160102|Saint Alice Catholic Church|44.0514|-123.0032|catholic|1510 E Street|Springfield|OR|97477|(541) 747-7041|https://stalice.org/
-w952160968|Springfield Lutheran Church|44.0545|-123.0028|lutheran||Springfield|OR|97477
-w952167026|Hope Lutheran Church|44.0476|-123.0057|lutheran|B Street|Springfield|OR|97477
+w952160968|Springfield Lutheran Church|44.0545|-123.0028|lutheran|1542 I St|Springfield|OR|97477|(541) 746-2403|http://www.springfieldlutheran.org/
+w952167026|Hope Lutheran Church|44.0476|-123.0057|lutheran|B Street|Springfield|OR|97477|(541) 746-1255|https://www.youtube.com/@JoeBaumgarten/featured

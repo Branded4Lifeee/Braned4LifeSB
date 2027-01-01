@@ -1,19 +1,19 @@
 n12080295965|Chapel|32.6275|-92.3595|||Monroe|LA
-n13094675318|Dodson First Assembly of God|32.0840|-92.6601|pentecostal||Dodson|LA
-n13610461851|Bethany Church|32.5092|-92.2112|||Claiborne|LA
-n13610461852|Oak's Church|32.4929|-92.0461|||Monroe|LA
+n13094675318|Dodson First Assembly of God|32.0840|-92.6601|pentecostal|408 Third St|Dodson|LA|71422|(318) 628-5500|http://www.ag.org
+n13610461851|Bethany Church|32.5092|-92.2112||6247 I-20 Service Rd|Claiborne|LA|71292|(318) 396-4877|https://Bethanywestmonroe.com/
+n13610461852|Oak's Church|32.4929|-92.0461||5800 Frontage Rd|Monroe|LA|71202|(318) 345-4434|http://oakschurch.cc/
 n13954743631|The Encounter Church|32.5322|-92.0308||222 Old Bastrop Road|Monroe|LA|71203
 n13979228802|First Baptist Church|32.9358|-92.6044|baptist||Spearsville|LA
-n14016487486|New Prospect Baptist Church|32.6469|-92.6512|baptist|3438 Highway 167|Dubach|LA|71235
-n358364959|Antioch Church|32.4101|-92.3457|||Eros|LA
-n358364965|Antioch Baptist Church|32.7610|-92.2696|baptist|3501 State Route 828|Farmerville|LA|71241
+n14016487486|New Prospect Baptist Church|32.6469|-92.6512|baptist|3438 Highway 167|Dubach|LA|71235|(318) 777-3617|https://npbcdubach.org/
+n358364959|Antioch Church|32.4101|-92.3457||347 Antioch Church Rd|Eros|LA|71292
+n358364965|Antioch Baptist Church|32.7610|-92.2696|baptist|3501 State Route 828|Farmerville|LA|71241|(318) 368-3591|http://www.sbc.net/search/search.asp
 n358364966|Antioch Church|32.9326|-92.3740|||Farmerville|LA
 n358365024|Argola Church|32.1254|-92.6307|||Dodson|LA
 n358365198|Bear Creek Church|32.4254|-92.9654|||Bienville|LA
 n358365220|Beech Grove Church|32.8965|-92.6007|||Spearsville|LA
 n358365316|Bethel Church|32.6590|-92.4235|||Farmerville|LA
 n358365320|Bethel Church|32.9454|-92.4068|||Farmerville|LA
-n358365360|Beulah Church|32.5035|-92.4051|||Calhoun|LA
+n358365360|Beulah Church|32.5035|-92.4051|nondenom|487 Beulah Church Rd|Calhoun|LA|71225|(318) 644-2235|https://www.joinmychurch.com/churches/Beulah-United-Methodist-Church-Calhoun-Louisiana-United-States/103779
 n358365418|Bird Chapel|32.9518|-92.3975|||Farmerville|LA
 n358365784|Caldwell Church|32.0763|-92.1032|||Banks Springs|LA
 n358365832|Camp Creek Church|32.8793|-92.5585|||Bernice|LA
@@ -21,15 +21,15 @@ n358365873|Canaan Church|32.9939|-92.5658|||Spearsville|LA
 n358365903|Carlton Church|32.5382|-92.3604|||Calhoun|LA
 n358365956|Center Branch Church|32.8890|-92.3671|||Farmerville|LA
 n358365987|Chapel Hill Church|32.5149|-92.2268|||Claiborne|LA
-n358366057|Clark Springs Church|32.4374|-92.3332|||Monroe|LA
+n358366057|Clark Springs Church|32.4374|-92.3332|baptist|139 Clark Springs Rd|Monroe|LA|71238|(318) 249-2149
 n358366126|Concord Church|32.3140|-92.4893|||Chatham|LA
 n358366127|Concord Church|32.8935|-92.2857|||Marion|LA
-n358366195|County Line Church|32.4488|-92.5563|||Ruston|LA
+n358366195|County Line Church|32.4488|-92.5563|baptist||Ruston|LA|71227|(318) 255-3073|http://www.countylinebaptistchurch.com
 n358366283|D'Arbonne Church|32.7021|-92.9668|||Athens|LA
 n358366329|Dean Chapel|32.5354|-92.1787|||Claiborne|LA
 n358366515|Eastern Star Church Number 1|32.6921|-92.0346|||Sterlington|LA
 n358366562|Elijah Church|32.3321|-92.9304|||Bienville|LA
-n358366605|Enterprise Church|32.7537|-92.3243|||Farmerville|LA
+n358366605|Enterprise Church|32.7537|-92.3243|baptist|6355 LA-2|Farmerville|LA|71241|(318) 368-7926
 n358366658|Evergreen Church|32.7500|-92.5464|||Bernice|LA
 n358366730|Fellowship Church|32.1232|-92.4946|||Dodson|LA
 n358366741|Fellowship Church|32.9330|-92.5369|||Spearsville|LA
@@ -41,24 +41,24 @@ n358367195|Good Hope Church|32.9543|-92.3593|||Marion|LA
 n358367427|Halls Church|32.8157|-92.3610|||Farmerville|LA
 n358367473|Harmony Grove Church|32.1115|-92.5579|||Dodson|LA
 n358367489|Hart Church|32.0840|-92.4132|||Olla|LA
-n358367574|Hebron Church|32.5296|-92.9315|||Arcadia|LA
-n358367621|Hickory Springs Church|32.1774|-92.3171|||Chatham|LA
-n358367731|Holmesville Church|32.6938|-92.3969|||Farmerville|LA
+n358367574|Hebron Church|32.5296|-92.9315|baptist|20112 LA-9|Arcadia|LA|71001|(318) 800-6552|https://www.youtube.com/@HebronBaptistChurchofArcadia
+n358367621|Hickory Springs Church|32.1774|-92.3171|methodist||Chatham|LA
+n358367731|Holmesville Church|32.6938|-92.3969|baptist|300 Holmesville Rd|Farmerville|LA|71234
 n358368183|Jerusalem Church|32.8737|-92.3021|||Marion|LA
 n358368482|Lapine Church|32.3857|-92.2510|||Monroe|LA
 n358368587|Liberty Church|32.8249|-92.3274|||Farmerville|LA
 n358368760|Lone Hill Church|32.0596|-92.3632|||Olla|LA
-n358368889|Luna Church|32.3513|-92.1887|||Monroe|LA
+n358368889|Luna Church|32.3513|-92.1887|pentecostal|2843 Red Cut Rd|Monroe|LA|71292|(318) 323-9085|http://www.lunaag.org/
 n358368945|Macedonia Church|32.6235|-92.8932|||Arcadia|LA
-n358369340|Meridian Church|32.8968|-92.3438|||Marion|LA
-n358369577|Mount Ararat Church|32.6549|-92.3419|||Farmerville|LA
+n358369340|Meridian Church|32.8968|-92.3438|baptist|620 Meridian Church Rd|Marion|LA|71260|(318) 292-5669|http://files.usgwarchives.net/la/union/cemeteries/meridian.txt
+n358369577|Mount Ararat Church|32.6549|-92.3419|baptist|792 Highway 552|Farmerville|LA|71234|(318) 982-5288|http://mtararat.org
 n358369645|Mount Horeb Church|32.6240|-92.1351|||Monroe|LA
 n358369647|Mount Horeb Church|32.9549|-92.2926|||Marion|LA
 n358369648|Mount Kingdom Church|32.4138|-92.9821|||Bienville|LA
 n358369660|Mount Moriah Church|32.5849|-92.9668|||Arcadia|LA
 n358369670|Mount Nebo Church|32.6768|-92.3963|||Farmerville|LA
 n358369672|Mount Nebo Church|32.7265|-92.0074|||Bastrop|LA
-n358369703|Mount Olive Church|32.2892|-92.2931|||Monroe|LA
+n358369703|Mount Olive Church|32.2892|-92.2931|baptist|674 Mt Olive Church Rd|Monroe|LA|71238|(318) 323-6105
 n358369746|Mount Pisgah Church|32.9324|-92.6109|||Spearsville|LA
 n358369764|Mount Pleasant Church|32.1368|-92.1801|||Banks Springs|LA
 n358369806|Mount Sharon Church|32.9576|-92.4499|||Farmerville|LA
@@ -67,7 +67,7 @@ n358369822|Mount Union Church|32.9324|-92.2779|||Marion|LA
 n358369829|Mount Villa Church|32.3227|-92.9210|||Bienville|LA
 n358369879|Mount Zion Church|32.2589|-92.2269|||Monroe|LA
 n358369993|New Bethel Church|32.8149|-92.7349|||Bernice|LA
-n358370011|New Fellowship Church|32.4846|-92.9788|||Arcadia|LA
+n358370011|New Fellowship Church|32.4846|-92.9788|baptist|399 Penal Farm Rd|Arcadia|LA|71028|(318) 843-7749
 n358370035|New Hope Church|32.0827|-92.5829|||Dodson|LA
 n358370053|New Land Church|32.8638|-92.6315|||Bernice|LA
 n358370127|New Testament Church|32.1385|-92.2313|||Banks Springs|LA
@@ -75,34 +75,34 @@ n358370382|Old Saint James Church|32.4265|-92.1140|||Monroe|LA
 n358370481|Patrick Church|32.8139|-92.5572|||Bernice|LA
 n358370697|Pine Grove Church|32.3021|-92.3460|||Chatham|LA
 n358370720|Pine Vale Church|32.8779|-92.2857|||Marion|LA
-n358370735|Pisgah Church|32.8588|-92.6349|||Bernice|LA
-n358370759|Pleasant Grove Church|32.4243|-92.6371|||Ruston|LA
+n358370735|Pisgah Church|32.8588|-92.6349|baptist|113 Pisgah Church Rd|Bernice|LA|71222|(318) 285-7247|http://www.pisgahchurch.com/
+n358370759|Pleasant Grove Church|32.4243|-92.6371|baptist|446 Bowden Rd|Ruston|LA|71270|(318) 255-3132
 n358370774|Pleasant Hill Church|32.2060|-92.4318|||Chatham|LA
-n358370775|Pleasant Hill Church|32.4154|-92.2437|||Monroe|LA
+n358370775|Pleasant Hill Church|32.4154|-92.2437||601 Highway 34|Monroe|LA|71292|(318) 267-6809|http://pleasanthillchurch.com
 n358370880|Pratt Hill Church|32.4829|-92.9813|||Arcadia|LA
 n358370902|Prospect Church|32.4146|-92.6460|||Ruston|LA
 n358371368|Saint Clair Church|32.3340|-92.5140|||Chatham|LA
 n358371485|Saint Johns Chapel|32.7859|-92.3110|||Farmerville|LA
 n358371782|Saint Pauls Church|32.2877|-92.2085|||Monroe|LA
-n358371865|Saints Rest Church|32.3665|-92.6313|||Quitman|LA
+n358371865|Saints Rest Church|32.3665|-92.6313|baptist|831 St Rest Rd|Quitman|LA|71268|(318) 259-9593|https://www.chamberofcommerce.com/.../2913782-st-rest-baptist-church
 n358371876|Salem Church|32.8324|-92.3618|||Farmerville|LA
 n358371901|Sanctified Church|32.4988|-92.3468|||Calhoun|LA
 n358371922|Sardis Church|32.0288|-92.2768|||Olla|LA
 n358371926|Sardis Church|32.4246|-92.8718|||Arcadia|LA
-n358371928|Sardis Church|32.7229|-92.4609|||Farmerville|LA
+n358371928|Sardis Church|32.7229|-92.4609|baptist|222 Sardis Church Rd|Farmerville|LA|71241|(318) 368-3451|http://www.sardisbaptist.com
 n358372099|Shady Grove Church|32.0010|-92.3763|||Olla|LA
 n358372108|Shady Grove Church|32.2029|-92.7007|||Jonesboro|LA
 n358372132|Shady Grove Church|32.7382|-92.2946|||Farmerville|LA
 n358372156|Sharon Church|32.1181|-92.4415|||Winnfield|LA
 n358372345|Spring Hill Church|32.0302|-92.2801|||Olla|LA
 n358372484|Sweet Home Church|32.2738|-92.8082|||Jonesboro|LA
-n358372499|Sweetwater Church|32.3443|-92.6829|||Quitman|LA
+n358372499|Sweetwater Church|32.3443|-92.6829|baptist|5638 Beech Springs Rd|Quitman|LA|71268|(318) 259-9143|http://sweetwaterbaptistquitman.com/
 n358372757|Transport Church|32.1462|-92.6081|||Dodson|LA
 n358373007|Union Church|32.8440|-92.2718|||Marion|LA
 n358373062|Waco Church|32.2871|-92.1429|||Monroe|LA
-n358373112|Walnut Grove Church|32.3657|-92.3104|||Monroe|LA
+n358373112|Walnut Grove Church|32.3657|-92.3104|||Monroe|LA||(318) 249-4513|https://www.podbean.com/pi/pbblog-gkegv-10dd6c0
 n358373117|Ward 5 Church|32.2240|-92.1918|||Columbia|LA
-n358373294|Woodlawn Church|32.7004|-92.4915|||Farmerville|LA
+n358373294|Woodlawn Church|32.7004|-92.4915|baptist|1646 Hicks Frazier Rd|Farmerville|LA|71241|(318) 368-9626|http://woodlawnbaptist.com/
 n358373356|Zion Hill Church|32.8243|-92.4349|||Farmerville|LA
 n358373357|Zion Hill Church|32.8521|-92.4876|||Farmerville|LA
 n358373372|Zion Watch Church|32.8687|-92.3454|||Farmerville|LA
@@ -110,185 +110,185 @@ n358373422|Lone Star Church|32.6996|-92.1076|||Sterlington|LA
 n358373484|Saint Pauls Church|32.6509|-92.3786|||Farmerville|LA
 n358373498|Evening Star Number 1 Church|32.6918|-92.0343|||Sterlington|LA
 n358373502|Shiloh Church|32.6799|-92.0251|||Sterlington|LA
-n358373611|Calhoun Church|32.5151|-92.3940|||Calhoun|LA
-n358373616|Lanes Chapel|32.6151|-92.4071|||Farmerville|LA
-n358373628|United Pentecostal Church|32.5235|-92.2668|pentecostal||Claiborne|LA
+n358373611|Calhoun Church|32.5151|-92.3940|pentecostal|4108 US-80|Calhoun|LA|71225|(318) 268-7240|http://www.ag.org
+n358373616|Lanes Chapel|32.6151|-92.4071|baptist|4511 Highway 151|Farmerville|LA|71234||https://lane-chapel-baptist-church-la.hub.biz/
+n358373628|United Pentecostal Church|32.5235|-92.2668|pentecostal|113 Slocum Rd|Claiborne|LA|71225|(318) 397-8122|https://www.soulsharborpc.com/
 n358373638|Camp Road Church|32.5140|-92.2693|||Claiborne|LA
 n358373641|Pleasant Grove Church|32.6157|-92.3232|||Monroe|LA
 n358373895|Luna Church|32.3285|-92.2093|||Monroe|LA
-n358373896|Watson Chapel|32.3604|-92.1712|||Monroe|LA
+n358373896|Watson Chapel|32.3604|-92.1712|baptist|483 Redcut Loop Rd|Monroe|LA|71292|(318) 381-0529
 n358373901|Union Church|32.3138|-92.0860|||Monroe|LA
-n358373903|Bosco Church|32.2843|-92.0960|||Monroe|LA
+n358373903|Bosco Church|32.2843|-92.0960|baptist|334 Blankston Rd|Monroe|LA|71202|(318) 361-9888|http://www.bosco.org.au
 n358373907|Church of God|32.4340|-92.0512|pentecostal||Richwood|LA
-n358373911|Plum Hill Church|32.4357|-92.4118|||Eros|LA
-n358373916|Olive Grove Church|32.4374|-92.4932|||Eros|LA
-n358375590|Ansley Union Church|32.3990|-92.6990|||Quitman|LA
+n358373911|Plum Hill Church|32.4357|-92.4118|baptist|1265 Plum Hill Rd|Eros|LA|71238|(318) 249-4634
+n358373916|Olive Grove Church|32.4374|-92.4932|baptist|3138 Olive Grove Rd|Eros|LA|71227|(318) 768-2931|http://www.churchfinder.com/churches/la/choudrant/olive-grove-baptist-church
+n358375590|Ansley Union Church|32.3990|-92.6990|methodist|328 Ansley Rd|Quitman|LA|71270|(318) 255-3670|https://ansley-union-church.hub.biz
 n358375597|Ashberry Missionary Baptist Church|32.2368|-92.3382|baptist||Chatham|LA
-n358375600|Beech Springs Baptist Church|32.3219|-92.6463|baptist||Jonesboro|LA
-n358375615|Fellowship Baptist Church|32.2972|-92.7037|baptist||North Hodge|LA
+n358375600|Beech Springs Baptist Church|32.3219|-92.6463|baptist|3942 Beech Springs Rd|Jonesboro|LA|71268|(318) 259-4787|http://sweetwaterbaptistquitman.com
+n358375615|Fellowship Baptist Church|32.2972|-92.7037|baptist|158 Fellowship Church Rd|North Hodge|LA|71268|(318) 259-9549|http://fellowshipbaptist.com/
 n358375639|Hodge Methodist Church|32.2684|-92.7264|methodist||Hodge|LA
-n358375641|Hodge United Pentecostal Church|32.2643|-92.7240|pentecostal||Hodge|LA
+n358375641|Hodge United Pentecostal Church|32.2643|-92.7240|pentecostal|4545 Quitman Hwy|Hodge|LA|71247|(318) 259-3870|http://www.hodgepentecostals.com
 n358375663|Mount Mariah Church|32.2913|-92.4110|||Chatham|LA
-n358375672|North Hodge Assembly of God Church|32.2813|-92.7177|pentecostal||North Hodge|LA
+n358375672|North Hodge Assembly of God Church|32.2813|-92.7177|pentecostal|5254 Quitman Hwy|North Hodge|LA|71268|(318) 259-3609
 n358375719|Vernon Baptist Church|32.3857|-92.5685|baptist||Ruston|LA
 n358375739|Zion Rest Primitive Baptist Church|32.2652|-92.6243|baptist||Jonesboro|LA
-n358375764|Columbia Heights Baptist Church|32.0875|-92.0905|baptist||Banks Springs|LA
+n358375764|Columbia Heights Baptist Church|32.0875|-92.0905|baptist|7450 US-165|Banks Springs|LA|71418|(318) 732-3645
 n358375778|First Baptist Church of Columbia|32.1046|-92.0762|baptist||Columbia|LA
-n358375787|Grayson Baptist Church|32.0527|-92.1082|baptist||Grayson|LA
-n358375794|Grayson Methodist Church|32.0488|-92.1079|methodist||Grayson|LA
+n358375787|Grayson Baptist Church|32.0527|-92.1082|baptist|915 LA-850|Grayson|LA|71435|(318) 649-7458|http://fbcgrayson.org
+n358375794|Grayson Methodist Church|32.0488|-92.1079|methodist|5213 LA-126|Grayson|LA|71435|(318) 649-2759|http://www.graysonumc.org
 n358380174|Lingrove Church|32.8229|-92.2268|||Marion|LA
 n358380186|Saint Johns Church|32.7954|-92.2393|||Farmerville|LA
-n358381566|First United Methodist Church|32.1049|-92.0774|methodist||Columbia|LA
+n358381566|First United Methodist Church|32.1049|-92.0774|methodist|501 Church St|Columbia|LA|71418|(318) 649-2173|http://columbiamethodist.org/
 n358381575|Saint Pauls Baptist Church|32.1024|-92.0804|baptist||Columbia|LA
-n358381794|Hico Baptist Church|32.7438|-92.7118|baptist||Bernice|LA
-n358382263|Antioch Church|32.1185|-92.8549|||Saline|LA
+n358381794|Hico Baptist Church|32.7438|-92.7118|baptist|653 LA-152|Bernice|LA|71235|(318) 777-3629
+n358382263|Antioch Church|32.1185|-92.8549|nondenom|198 Sam Taylor Rd|Saline|LA|71031|(318) 727-4485
 n358382277|Beech Grove Church|32.9977|-92.6284|||Spearsville|LA
 n358382287|Bethel Church|32.0107|-92.7860|||Calvin|LA
-n358382290|Bethel Church|32.9600|-92.7123|||Junction City|LA
+n358382290|Bethel Church|32.9600|-92.7123|baptist|1048 Bethel Church Rd|Junction City|LA|71256|(318) 986-4646
 n358382330|Carolina Church|32.1935|-92.9343|||Saline|LA
 n358382340|Center Springs Church|32.8501|-92.9729|||Homer|LA
 n358382368|Cypress Creek Church|32.0754|-92.7568|||Dodson|LA
 n358382393|Evergreen Church|32.1729|-92.7693|||Jonesboro|LA
-n358382414|Friendship Church|32.1318|-92.7632|||Jonesboro|LA
-n358382415|Friendship Church|32.8557|-92.8767|||Homer|LA
+n358382414|Friendship Church|32.1318|-92.7632||403 New Friendship Rd|Jonesboro|LA|71422|(318) 628-7470
+n358382415|Friendship Church|32.8557|-92.8767||1055 Friendship Rd|Homer|LA|71048|(318) 353-6473
 n358382429|Green Grove Church|32.1193|-92.9732|||Saline|LA
 n358382448|Hebron Church|32.8765|-92.7960|||Bernice|LA
 n358382470|Hurricane Creek Church|32.0190|-92.7171|||Calvin|LA
 n358382561|Mill Creek Church|32.1074|-92.8313|||Jonesboro|LA
-n358382564|Mill Creek Church|32.1727|-92.9879|||Saline|LA
+n358382564|Mill Creek Church|32.1727|-92.9879|||Saline|LA||(318) 218-7383
 n358382605|Morning Star Church|32.1665|-92.9624|||Saline|LA
 n358382615|Mount Calm Church|32.9143|-92.7971|||Bernice|LA
 n358382762|Pilgrim Church|32.9913|-92.6516|||Lillie|LA
-n358382771|Pine Grove Church|32.2365|-92.7993|||Jonesboro|LA
+n358382771|Pine Grove Church|32.2365|-92.7993||228 Watkins Rd|Jonesboro|LA|71251|(318) 259-2190|http://pinegrovemissionarybaptistchurch.com
 n358382781|Pine Ridge Church|32.1143|-92.8957|||Saline|LA
 n358382789|Pleasant Chapel|32.0852|-92.8865|||Saline|LA
-n358382903|Rocky Springs Church|32.8029|-92.8779|||Homer|LA
+n358382903|Rocky Springs Church|32.8029|-92.8779|baptist|423 Rocky Springs Rd|Homer|LA|71040|(318) 548-4619|http://rockysprings1845.com/
 n358382978|Saint Paul Church|32.8893|-92.9896|||Homer|LA
 n358383079|Union Grove Church|32.9327|-92.6735|||Lillie|LA
 n358383129|Yankee Springs Church|32.0435|-92.8360|||Calvin|LA
-n358383135|Zion Hill Church|32.0099|-92.6421|||Winnfield|LA
-n358383207|Avenue Baptist Church|32.5021|-92.1026|baptist||Monroe|LA
+n358383135|Zion Hill Church|32.0099|-92.6421|baptist|1272 Tannehill Rd|Winnfield|LA|71483|(318) 648-1150|http://www.churchfinder.com/la/winnfield/zion-high-baptist-church
+n358383207|Avenue Baptist Church|32.5021|-92.1026|baptist|500 S 11th St|Monroe|LA|71201|(318) 325-5494|https://avenue-baptist-church-la-6.hub.biz
 n358383218|Bethlehem Baptist Church|32.4765|-92.1018|baptist||Monroe|LA
 n358383233|Calvary Missionary Baptist Church|32.4932|-92.1287|baptist||Monroe|LA
-n358383241|China Grove Baptist Church|32.4771|-92.0885|baptist||Monroe|LA
-n358383262|Covenant Presbyterian Church|32.5374|-92.1171|presbyterian||Monroe|LA
+n358383241|China Grove Baptist Church|32.4771|-92.0885|baptist|1307 Sycamore St|Monroe|LA|71202|(318) 325-3833|https://newstjohn.net
+n358383262|Covenant Presbyterian Church|32.5374|-92.1171|presbyterian|1901 Milton St|Monroe|LA|71201|(318) 323-8292|http://covenantepc.com/
 n358383274|Fire Baptized Holiness Church|32.5057|-92.1329|pentecostal||Monroe|LA
-n358383276|First Apostolic Church|32.5263|-92.0535|pentecostal||Monroe|LA
+n358383276|First Apostolic Church|32.5263|-92.0535|pentecostal|5919 Desiard Street|Monroe|LA|71203|(318) 503-3182
 n358383277|First Assembly of God Church|32.5060|-92.1307|pentecostal||Monroe|LA
-n358383281|First Baptist Church|32.5006|-92.1164|baptist||Monroe|LA
+n358383281|First Baptist Church|32.5006|-92.1164|baptist|201 St John St|Monroe|LA|71201|(318) 325-3126|http://www.firstmonroe.com
 n358383288|First Church of the Nazarene|32.5043|-92.1324|nazarene||Monroe|LA
 n358383289|First Cumberland Presbyterian Church|32.4899|-92.1104|presbyterian||Monroe|LA
-n358383292|Walk in the Word Kingdom Church|32.5176|-92.1135||1201 Stubbs Avenue|Monroe|LA|71201
+n358383292|Walk in the Word Kingdom Church|32.5176|-92.1135||1201 Stubbs Avenue|Monroe|LA|71201|(318) 410-0546|https://www.carolynhuntministries.org/
 n358383293|First Seventh Day Adventist Church|32.5265|-92.0426|adventist||Monroe|LA
 n358383294|First United Pentecostal Church|32.4880|-92.0894|pentecostal||Monroe|LA
-n358383303|Forsythe Avenue Church of Christ|32.5343|-92.1099|churchofchrist||Monroe|LA
+n358383303|Forsythe Avenue Church of Christ|32.5343|-92.1099|churchofchrist|2101 Forsythe Ave|Monroe|LA|71201|(318) 387-4467|http://facoc.org/
 n358383306|Freewill Baptist Church|32.4740|-92.1129|baptist||Monroe|LA
 n358383307|Friendship Assembly of God Church|32.4835|-92.0812|pentecostal||Monroe|LA
-n358383309|Friendship Baptist Church|32.5132|-92.0710|baptist||Monroe|LA
-n358383310|Eastside Baptist Church|32.5315|-92.0368|baptist||Monroe|LA
-n358383311|Edgewood Baptist Church|32.5104|-92.1368|baptist||Monroe|LA
-n358383314|Emmanuel Baptist Church|32.5065|-92.1168|baptist||Monroe|LA
-n358383316|Evening Star Missionary Baptist Church|32.5160|-92.1076|baptist||Monroe|LA
-n358383323|Deuteronomy Baptist Church|32.5113|-92.1043|baptist||Monroe|LA
+n358383309|Friendship Baptist Church|32.5132|-92.0710|baptist|4009 Wiley St|Monroe|LA|71203|(318) 323-2090|https://local.yahoo.com/info-13200967-friendship-baptist-church-monroe
+n358383310|Eastside Baptist Church|32.5315|-92.0368|baptist|320 80th St|Monroe|LA|71203|(318) 355-5241|http://eastsidebaptistchurch.com
+n358383311|Edgewood Baptist Church|32.5104|-92.1368|baptist|501 Travis St|Monroe|LA|71291|(318) 325-3131|http://www.sermonaudio.com/edgewoodrefbap
+n358383314|Emmanuel Baptist Church|32.5065|-92.1168|baptist|413 Breard St|Monroe|LA|71201|(318) 323-2119
+n358383316|Evening Star Missionary Baptist Church|32.5160|-92.1076|baptist|1525 Olive St|Monroe|LA|71201|(318) 323-0787|https://evening-star-489475.churchcenter.com/giving
+n358383323|Deuteronomy Baptist Church|32.5113|-92.1043|baptist||Monroe|LA||(318) 325-8726|http://www.dmbc.yolasite.com
 n358383340|Good Life Ministries Church|32.5126|-92.1204|||Monroe|LA
-n358383342|Grace Episcopal Church|32.5151|-92.1243|episcopal|405 Glenmar Avenue|monroe|LA|71201
+n358383342|Grace Episcopal Church|32.5151|-92.1243|episcopal|405 Glenmar Avenue|monroe|LA|71201|(318) 387-6646|http://www.gracechurchmonroe.org/
 n358383343|Grace Fellowship Baptist Church|32.5040|-92.1185|baptist||Monroe|LA
 n358383344|Grace Missionary Baptist Church|32.5838|-92.0751|baptist||Monroe|LA
-n358383351|New Iona Presbyterian Church|32.5240|-92.1571|presbyterian||West Monroe|LA
+n358383351|New Iona Presbyterian Church|32.5240|-92.1571|presbyterian|1403 Wellerman Rd|West Monroe|LA|71291|(318) 396-1103|http://highlandpreschurch.org
 n358383352|Holy Ghost Temple Church of God in Christ|32.4824|-92.0929|pentecostal||Monroe|LA
 n358383354|Holy House of Prayer Church|32.4843|-92.0887|||Monroe|LA
-n358383359|Jackson Street Church of Christ|32.4915|-92.1110|churchofchrist||Monroe|LA
-n358383372|Lakeshore Baptist Church|32.5299|-92.0418|baptist||Monroe|LA
+n358383359|Jackson Street Church of Christ|32.4915|-92.1110|churchofchrist|1103 Jackson St|Monroe|LA|71202|(318) 323-2666|http://www.jacksonstr.com/
+n358383372|Lakeshore Baptist Church|32.5299|-92.0418|baptist|308 Lakeshore Dr|Monroe|LA|71203|(318) 343-0181|http://www.mylakeshore.net
 n358383383|Lonewa Missionary Baptist Church|32.5049|-92.0843|baptist||Monroe|LA
-n358383386|Ludden Chapel Baptist Church|32.5176|-92.0960|baptist||Monroe|LA
-n358383388|Macedonia Baptist Church|32.5329|-92.0935|baptist||Monroe|LA
-n358383394|Martin Temple Christian Methodist|32.5132|-92.1007|methodist||Monroe|LA
+n358383386|Ludden Chapel Baptist Church|32.5176|-92.0960|baptist|307 Magnolia St|Monroe|LA|71201|(318) 388-4423|http://www.churchfinder.com/churches/la/monroe/ludden-chapel-baptist-church
+n358383388|Macedonia Baptist Church|32.5329|-92.0935|baptist||Monroe|LA||(318) 322-5200
+n358383394|Martin Temple Christian Methodist|32.5132|-92.1007|methodist||Monroe|LA|71201|(318) 322-0916
 n358383396|Marx Street Church of Christ|32.4815|-92.0971|churchofchrist||Monroe|LA
 n358383398|Mary Gross Baptist Church|32.5176|-92.0732|baptist||Monroe|LA
-n358383414|Monroe Christian Center|32.4935|-92.1118|||Monroe|LA
-n358383417|Mount Calvary Baptist Church|32.4710|-92.0921|baptist||Monroe|LA
+n358383414|Monroe Christian Center|32.4935|-92.1118||1600 Jackson St|Monroe|LA|71202
+n358383417|Mount Calvary Baptist Church|32.4710|-92.0921|baptist|913 Beverly St|Monroe|LA|71202|(318) 322-3270|https://local.yahoo.com/info-18287040-mt-calvary-baptist-church-monroe
 n358383419|Mount Gilead Baptist Church|32.5338|-92.1485|baptist||West Monroe|LA
-n358383423|Mount Olivet Baptist Church|32.5068|-92.0746|baptist||Monroe|LA
+n358383423|Mount Olivet Baptist Church|32.5068|-92.0746|baptist|3816 Carver St|Monroe|LA|71203|(318) 325-3709|https://new-galilee-baptist-church-la-2.hub.biz/
 n358383432|New Light Baptist Church|32.4735|-92.0979|baptist||Monroe|LA
 n358383434|Newman Catholic Center|32.5297|-92.0758|catholic||Monroe|LA
-n358383458|Parkview Baptist Church|32.5254|-92.1237|baptist||Monroe|LA
-n358383462|Pine Grove Baptist Church|32.4593|-92.0557|baptist||Monroe|LA
-n358383478|Riverview Baptist Church|32.4921|-92.1246|baptist||Monroe|LA
+n358383458|Parkview Baptist Church|32.5254|-92.1237|baptist|1001 Forsythe Ave|Monroe|LA|71201|(318) 325-3174|http://parkviewbaptistmonroe.com/
+n358383462|Pine Grove Baptist Church|32.4593|-92.0557|baptist|170 Moore Rd|Monroe|LA|71202|(318) 345-3913
+n358383478|Riverview Baptist Church|32.4921|-92.1246|baptist|607 Austin Ave|Monroe|LA|71292|(318) 323-0994
 n358383484|Saint Albans Episcopal Church|32.4924|-92.0932|episcopal||Monroe|LA
-n358383488|Saint James Baptist Church|32.6879|-92.0799|baptist||Sterlington|LA
+n358383488|Saint James Baptist Church|32.6879|-92.0799|baptist|345 Solvent Rd|Sterlington|LA|71280|(318) 665-2401|https://stjames-sterlingtonla.weebly.com
 n358383489|Saint James United Methodist Church|32.5074|-92.1099|methodist||Monroe|LA
-n358383491|Saint John Baptist Church|32.5204|-92.0943|baptist||Monroe|LA
+n358383491|Saint John Baptist Church|32.5204|-92.0943|baptist|2701 Breard St|Monroe|LA|71201|(318) 325-6571
 n358383498|Saint Matthews Church of Christ Holiness|32.4990|-92.1040|churchofchrist||Monroe|LA
-n358383502|Saint Patricks Episcopal Church|32.5253|-92.1699|episcopal||West Monroe|LA
-n358383506|Saint Thomas Episcopal Church|32.5368|-92.0754|episcopal||Monroe|LA
-n358383509|Saints Constantine and Helen Greek Orthodox Church|32.5338|-92.1104|orthodox|2011 Forsythe Avenue|Monroe|LA||(318) 331-5571|https://www.constantine-helen.org/
-n358383514|Solomon Temple Baptist Church|32.4754|-92.0985|baptist||Monroe|LA
-n358383520|Sterlington Church of Christ|32.6846|-92.0527|churchofchrist||Sterlington|LA
+n358383502|Saint Patricks Episcopal Church|32.5253|-92.1699|episcopal|1712 Wellerman Rd|West Monroe|LA|71291||http://www.stpatsepiscopal.com/
+n358383506|Saint Thomas Episcopal Church|32.5368|-92.0754|episcopal||Monroe|LA||(318) 343-4089|http://stthomasepiscopal.blogspot.com/
+n358383509|Saints Constantine and Helen Greek Orthodox Church|32.5338|-92.1104|orthodox|2011 Forsythe Avenue|Monroe|LA|71201|(318) 331-5571|https://www.constantine-helen.org/
+n358383514|Solomon Temple Baptist Church|32.4754|-92.0985|baptist|700 Atkinson St|Monroe|LA|71202|(318) 322-6993|http://www.templemount.org/solomon.html
+n358383520|Sterlington Church of Christ|32.6846|-92.0527|churchofchrist|1095 Highway 2|Sterlington|LA|71280|(318) 665-2142|http://www.sterlingtoncoc.com
 n358383524|Stone Avenue Methodist Protestant Church|32.4971|-92.1104|methodist||Monroe|LA
 n358383535|Temple Baptist Church|32.4876|-92.1043|baptist||Monroe|LA
 n358383540|The Seed of Christianity Church|32.5046|-92.1371|||Monroe|LA
-n358383545|Trinity Lutheran Church|32.5291|-92.1033|lutheran||Monroe|LA
-n358383547|True Vine Baptist Church|32.4796|-92.0962|baptist||Monroe|LA
-n358383550|Victory Baptist Church|32.4913|-92.0940|baptist||Monroe|LA
+n358383545|Trinity Lutheran Church|32.5291|-92.1033|lutheran|1301 Oliver Rd|Monroe|LA|71201|(318) 322-3507|http://www.tlcinmonroe.org/
+n358383547|True Vine Baptist Church|32.4796|-92.0962|baptist|1400 Dilling St|Monroe|LA|71202|(318) 323-2469|http://inthevine.org
+n358383550|Victory Baptist Church|32.4913|-92.0940|baptist|1317 S 10th St|Monroe|LA|71202|(318) 654-4055|http://Bereanmonroe.org/
 n358383557|Wesley Foundation|32.5271|-92.0712|methodist||Monroe|LA
 n358383566|Westminster Presbyterian Church|32.5221|-92.0599|presbyterian||Monroe|LA
-n358383568|Whites Ferry Road Church of Christ|32.5357|-92.1482|churchofchrist||West Monroe|LA
-n358383602|Culbertson Church|32.6875|-92.5165|||Farmerville|LA
+n358383568|Whites Ferry Road Church of Christ|32.5357|-92.1482|churchofchrist|3201 N 7th St|West Monroe|LA|71291|(318) 396-6000|http://www.wfrchurch.org
+n358383602|Culbertson Church|32.6875|-92.5165|baptist|3286 Highway 151|Farmerville|LA|71241|(318) 368-3411|https://Culbertson.churchtrac.com/
 n358383900|Liberty Hill Missionary Baptist Church|32.3381|-92.8930|baptist||Bienville|LA
 n358383905|Mount Olive Baptist Church|32.3321|-92.8040|baptist||Quitman|LA
 n358384057|Arizona Methodist Church|32.7871|-92.9577|methodist||Homer|LA
 n358384064|Tulip Methodist Church|32.6818|-92.9829|methodist||Athens|LA
 n358389039|Adams Chapel Methodist Church|32.3579|-92.5563|methodist||Chatham|LA
-n358389122|Antioch Presbyterian Church|32.3176|-92.6881|presbyterian||North Hodge|LA
-n358389235|Bellevue Baptist Church|32.1385|-92.0362|baptist||Columbia|LA
-n358389248|Bethany Baptist Church|32.3171|-92.6671|baptist||North Hodge|LA
-n358389254|Bethany Baptist Church|32.2324|-92.0085|baptist||Columbia|LA
-n358389348|Bluff Springs Church|32.5426|-92.3074|||Calhoun|LA
+n358389122|Antioch Presbyterian Church|32.3176|-92.6881|presbyterian|518 E Antioch Rd|North Hodge|LA|71268|(318) 259-7069
+n358389235|Bellevue Baptist Church|32.1385|-92.0362|baptist|5833 Highway 133|Columbia|LA|71418|(318) 649-5512|http://bbcmidland.com
+n358389248|Bethany Baptist Church|32.3171|-92.6671|baptist||North Hodge|LA||(318) 259-1316|http://www.go2bethany.com
+n358389254|Bethany Baptist Church|32.2324|-92.0085|baptist|1740 Highway 133|Columbia|LA|71418|(318) 649-5282|http://www.go2bethany.com
+n358389348|Bluff Springs Church|32.5426|-92.3074||1330 Brownlee Rd|Calhoun|LA|71225
 n358389395|Brooklyn Methodist Church|32.2566|-92.3779|methodist||Chatham|LA
 n358389518|Cartwright Baptist Church|32.4671|-92.4551|baptist||Eros|LA
-n358389550|Centerpoint Baptist Church|32.4635|-92.2785|baptist||Monroe|LA
+n358389550|Centerpoint Baptist Church|32.4635|-92.2785|baptist|608 Winnfield Rd|Monroe|LA|71292|(318) 396-2993
 n358389553|Center Point Methodist Church|32.2538|-92.6585|methodist||Jonesboro|LA
-n358389580|Cheniere Baptist Church|32.5021|-92.2462|baptist||Claiborne|LA
-n358389834|Cross Roads Baptist Church|32.0657|-92.1662|baptist||Clarks|LA
-n358389848|Cuba Missionary Baptist Church|32.2829|-92.0979|baptist||Monroe|LA
-n358389858|Cypress Baptist Church|32.3207|-92.2513|baptist||Monroe|LA
-n358389971|Ebenezer Missionary Baptist Church|32.2671|-92.5607|baptist||Jonesboro|LA
+n358389580|Cheniere Baptist Church|32.5021|-92.2462|baptist|101 Cheniere Baptist Church Rd|Claiborne|LA|71292|(318) 396-2275|http://www.chenierebaptist.com/
+n358389834|Cross Roads Baptist Church|32.0657|-92.1662|baptist|7025 Highway 126 W|Clarks|LA|71435|(318) 649-2227|http://crossrdschurch.com
+n358389848|Cuba Missionary Baptist Church|32.2829|-92.0979|baptist|343 Blankston Rd|Monroe|LA|71202|(318) 323-2664|https://cuba-missionary-baptist-church.hub.biz/
+n358389858|Cypress Baptist Church|32.3207|-92.2513|baptist|161 Cypress Church Rd|Monroe|LA|71292|(318) 323-0819|http://www.cypressbaptist.church/
+n358389971|Ebenezer Missionary Baptist Church|32.2671|-92.5607|baptist|211 Ebenezer Church Rd|Jonesboro|LA|71251|(318) 259-8891|http://www.ebenezerfamily.com/
 n358390072|Fellowship Baptist Church|32.1977|-92.1915|baptist||Columbia|LA
 n358390080|Fellowship Baptist Church|32.4379|-92.1112|baptist||Richwood|LA
 n358390185|Frantom Chapel Methodist Church|32.3682|-92.3663|methodist||Eros|LA
-n358390280|Goodhope Baptist Church|32.5515|-92.1826|baptist||Claiborne|LA
+n358390280|Goodhope Baptist Church|32.5515|-92.1826|baptist|869 Goodhope Rd|Claiborne|LA|71291|(318) 396-1048
 n358390348|Harmony Chapel United Methodist Church|32.7596|-92.7279|methodist||Bernice|LA
 n358390361|Hebron Baptist Church|32.0971|-92.3579|baptist||Olla|LA
 n358390363|Hebron Baptist Church|32.2852|-92.6199|baptist||Jonesboro|LA
 n358390436|Hurricane Grove Church|32.0465|-92.4979|||Winnfield|LA
 n358390457|Indian Village Methodist Church|32.4748|-92.4097|methodist||Calhoun|LA
-n358390461|Youngs Chapel|32.4865|-92.3974|||Calhoun|LA
-n358390488|Jerusalem Baptist Church|32.5054|-92.3132|baptist||Calhoun|LA
-n358390561|Liberty Baptist Church|32.5246|-92.3018|baptist||Calhoun|LA
-n358390640|McDonald Memorial Baptist Church|32.2124|-92.7527|baptist||Jonesboro|LA
-n358390672|Midway Baptist Church|32.1702|-92.5393|baptist||Jonesboro|LA
+n358390461|Youngs Chapel|32.4865|-92.3974||1512 Highway 144|Calhoun|LA|71225|(318) 751-4753|http://youngschapelcme.wix.com/youngschapelcme
+n358390488|Jerusalem Baptist Church|32.5054|-92.3132|baptist|990 Britton Rd|Calhoun|LA|71225|(318) 644-5389|http://jerusalembaptistchurch.org/
+n358390561|Liberty Baptist Church|32.5246|-92.3018|baptist|115 Liberty Church Rd|Calhoun|LA|71225|(318) 644-2800|http://libertybaptistchurch7.placeweb.site
+n358390640|McDonald Memorial Baptist Church|32.2124|-92.7527|baptist|1676 LA-4|Jonesboro|LA|71251|(318) 259-4776
+n358390672|Midway Baptist Church|32.1702|-92.5393|baptist|353 Midway Church Rd|Jonesboro|LA|71251|(318) 259-4278
 n358390765|Mount Pleasant Church|32.0218|-92.1068|||Clarks|LA
 n358390767|Mount Pleasant Methodist Church|32.2299|-92.3992|methodist||Chatham|LA
-n358390768|Mount Pleasant Baptist Church|32.4399|-92.2998|baptist||Monroe|LA
+n358390768|Mount Pleasant Baptist Church|32.4399|-92.2998|baptist|585 Mt Pleasant Rd|Monroe|LA|71292|(318) 396-4544|http://www.mountpleasantchurch.com
 n358390775|Mount Temple Methodist Church|32.3815|-92.8243|methodist||Quitman|LA
-n358390777|Mount Vernon Baptist Church|32.4032|-92.2060|baptist||Monroe|LA
+n358390777|Mount Vernon Baptist Church|32.4032|-92.2060|baptist|215 Mt Vernon Church Rd|Monroe|LA|71292|(318) 323-0055|https://linktr.ee/Mvbcwm
 n358390789|Mount Zion Baptist Church|32.3820|-92.6130|baptist||Quitman|LA
-n358390809|New Chapel Hill Baptist Church|32.5465|-92.2601|baptist||Claiborne|LA
-n358390825|New Light Baptist Church|32.3874|-92.0504|baptist||Monroe|LA
-n358390834|New Salem Baptist Church|32.5043|-92.2046|baptist||Claiborne|LA
-n358390862|Oak Grove Baptist Church|32.3974|-92.3290|baptist||Eros|LA
-n358390872|Old Bethel Baptist Church|32.0148|-92.1820|baptist||Clarks|LA
+n358390809|New Chapel Hill Baptist Church|32.5465|-92.2601|baptist|61 New Chapel Hill Rd|Claiborne|LA|71291|(318) 396-2433|http://www.newchapelhill.org/
+n358390825|New Light Baptist Church|32.3874|-92.0504|baptist||Monroe|LA|71202|(318) 325-5728
+n358390834|New Salem Baptist Church|32.5043|-92.2046|baptist|324 Hickory Bend Rd|Claiborne|LA|71292|(318) 396-2981|http://newsalemmbc.com
+n358390862|Oak Grove Baptist Church|32.3974|-92.3290|baptist|219 Crowell Rd|Eros|LA|71238|(318) 249-4282|https://www.ogbchurch.net
+n358390872|Old Bethel Baptist Church|32.0148|-92.1820|baptist|1469 LA-547|Clarks|LA|71435|(318) 649-0181|https://www.youtube.com/@OBBC-1831
 n358390892|Old Union Baptist Church|32.1234|-92.2598|baptist||Clarks|LA
 n358390907|Palestine Baptist Church|32.2402|-92.2827|baptist||Chatham|LA
-n358390971|Pleasant Valley Assembly of God Church|32.5607|-92.3896|pentecostal||Calhoun|LA
-n358390996|Prosperity Baptist Church|32.4310|-92.7079|baptist||Ruston|LA
-n358391013|Robinson Chapel|32.4376|-92.4382|||Eros|LA
+n358390971|Pleasant Valley Assembly of God Church|32.5607|-92.3896|pentecostal|2804 LA-151|Calhoun|LA|71234|(318) 376-2916|http://www.ag.org/
+n358390996|Prosperity Baptist Church|32.4310|-92.7079|baptist|1378 Par Rd 120|Ruston|LA|71270|(318) 255-9229
+n358391013|Robinson Chapel|32.4376|-92.4382||632 Robinson Chapel Rd|Eros|LA|71238|(318) 768-2400
 n358391183|Saint Rest Baptist Church|32.6724|-92.7927|baptist||Arcadia|LA
 n358391251|Salem Baptist Church|32.3639|-92.4455|baptist||Eros|LA
-n358391268|Salem United Methodist Church|32.6423|-92.7944|methodist||Arcadia|LA
+n358391268|Salem United Methodist Church|32.6423|-92.7944|methodist|11793 Highway 151|Arcadia|LA|71235|(318) 777-8219
 n358391321|Shiloh Methodist Church|32.0015|-92.0593|methodist||Grayson|LA
 n358391329|Siloam Springs Methodist Church|32.1632|-92.6710|methodist||Jonesboro|LA
-n358391357|Spring Hill Baptist Church|32.2027|-92.6377|baptist||Jonesboro|LA
+n358391357|Spring Hill Baptist Church|32.2027|-92.6377|baptist|2961 Walker Rd|Jonesboro|LA|71251|(318) 259-2872|http://springhillbaptistchurch.net
 n358391372|Sweetwater Baptist Church|32.3443|-92.6827|baptist||Quitman|LA
 n358391412|Union Baptist Church|32.3804|-92.8152|baptist||Quitman|LA
 n358391438|Walnut Ridge Baptist Church|32.2893|-92.7546|baptist||Hodge|LA
@@ -296,235 +296,640 @@ n358391493|Zoar Methodist Church|32.1793|-92.3802|methodist||Chatham|LA
 n358391499|Saint Andrews Methodist Church|32.6849|-92.0512|methodist||Sterlington|LA
 n358391500|Grace Church|32.6857|-92.0446|||Sterlington|LA
 n358391501|Fairbanks Baptist Church|32.6487|-92.0343|baptist||Sterlington|LA
-n358391505|Point Assembly of God Church|32.6379|-92.2860|pentecostal||Monroe|LA
+n358391505|Point Assembly of God Church|32.6379|-92.2860|pentecostal|3003 LA-552|Monroe|LA|71234|(318) 982-7440|https://point-assembly-of-god.hub.biz/
 n358391512|Saint Francis Church|32.5240|-92.3018|||Calhoun|LA
 n358397283|Hodge Baptist Church|32.2696|-92.7224|baptist||Hodge|LA
 n4723848598|Forrest Church|32.5609|-92.1769|baptist|107 Forrest Drive|West Monroe|LA|71291
 n5737973093|Harvest Assembly of God|32.5165|-92.2275|pentecostal|100 Ole Hwy 15|West Monroe|LA|71291|(318) 396-6708|https://www.harvestwm.org/|Su 10:30|w
-n6331674226|Auburn Avenue Church|32.5127|-92.1251|nondenom|224 Auburn Avenue|Monroe|LA|71201
-r11802183|Highland Baptist Church|32.5303|-92.1630|baptist||West Monroe|LA
-r20086791|Grace Methodist Church|32.5666|-92.6440|methodist|3401 North Trenton Street|Ruston|LA|71270
+n6331674226|Auburn Avenue Church|32.5127|-92.1251|nondenom|224 Auburn Avenue|Monroe|LA|71201|(318) 237-9640|https://auburnavenue.org
+o100443907500368|Triumph the Church and Kingdom of God in Christ|32.7637|-92.4034||1000 Martin Luther King Jr Dr|Farmerville|LA|71241|(318) 368-9838
+o100885597145690|Yeager Methodist Protestant Church|32.5396|-92.2175|methodist|3271 Arkansas Rd|West Monroe|LA|71291|(318) 396-5081
+o101128442097687|Abundant Life|32.4909|-92.1548||1312 Joe Bill St|West Monroe|LA|71292|(318) 323-6470|https://www.alcc.org
+o101377404458816|Community Family of Faith Church|32.5133|-92.1038||210 N 18th St|Monroe|LA|71201|(318) 737-7107
+o102020198272892|Magnolia Baptist Church|32.1624|-92.9747|baptist|1024 Cooper St|Saline|LA|71070|(318) 576-3214|http://www.magnoliabcsaline.com/
+o103980422454683|Holly Ridge Assembly Of God Parsonage|32.9763|-92.9230|pentecostal|857 Holly Ridge Rd|Haynesville|LA|71038|(318) 624-1854
+o104397102547965|Rocky Branch Baptist Church|32.6759|-92.2213|baptist|127 Roan Rd|Farmerville|LA|71241|(318) 726-3352
+o104476199966613|Goldonna Baptist Church|32.0185|-92.9076|baptist|144 Talley St|Goldonna|LA|71031|(318) 727-8532|http://goldonnabaptistchurch.com/
+o104963978732726|Morning Star Baptist Church-Saline|32.2295|-92.9223|baptist|Highway 155|Saline|LA|71070|(318) 576-8977
+o10532979667267|New Evergreen Baptist Church|32.4602|-92.0586|baptist|2787 Winnsboro Road|Monroe|LA|71202|(318) 388-0904
+o105951461184397|Columbia Heights Baptist Church|32.0442|-92.1142|baptist|7450 Highway 165|Columbia|LA|71418|(318) 649-2805|http://www.inallthingspray.org/biblepathway&id=17
+o106615285433312|Hyde Park Baptist Church|32.5240|-92.1954|baptist|709 Wallace Dean Rd|West Monroe|LA|71291|(318) 396-8691|http://www.hydeparkbaptist.org/
+o107172310522955|Lighthouse Church of God in Christ|32.4874|-92.1043|pentecostal|601 Plum St|Monroe|LA|71202|(318) 325-7419
+o108309219005655|Kingdom Kids|32.7662|-92.4093|pentecostal|920 S Main St|Farmerville|LA|71241
+o108434744246424|Spiritual Harvest Worship Center|32.5233|-92.0731||3918 Harrison Street|Monroe|LA|71203|(318) 345-2300|http://www.spiritualharvestministries.org/
+o108855029221319|Breakthrough Missionary Baptist Church|32.5405|-92.0200|baptist|750 Bayou Shores Dr|Monroe|LA|71203|(318) 343-4944
+o109673273718138|Pilgrims Rest Spearsville|32.9939|-92.6529|baptist||Spearsville|LA||(318) 986-5236
+o109744991171489|Mineral Springs CME Church|32.4585|-92.3588||451 New Mineral Springs Rd|Calhoun|LA|71225|(318) 644-2997
+o110687996960781|Church of God|32.4918|-92.1391|pentecostal|813 Montgomery Ave|West Monroe|LA|71292|(318) 323-1211
+o110746416530967|Living Water Ministries International|32.5326|-92.0185||645 US-80|Monroe|LA|71203|(318) 343-8744|http://www.lw-mi.com/
+o111139656899202|Bright Oak Baptist Church|32.5075|-92.0753|baptist|3628 Cooper St|Monroe|LA|71203|(318) 325-5651|https://www.mapquest.com/.../bright-oak-baptist-church-8632428
+o111970830670175|Against All Odds Gospel Assembly|32.5224|-92.0598||200 Selman Dr|Monroe|LA|71203|(225) 522-2642|http://paypal.me/318AAO
+o112469874689416|Living Water Outreach Church|32.4926|-92.1120||1100 Jackson St|Monroe|LA|71202|(318) 557-3380|http://www.livinggospelmonroe.com
+o112777518535804|Consuming Fire Ministries|32.5187|-92.1092||1707 Hudson Ln|Monroe|LA|71201|(318) 267-7750|http://consumingfireministriesla.com/
+o113207093061774|Pentecostals of Ruston|32.5742|-92.6024|pentecostal|2851 LA-33|Ruston|LA|71270|(318) 255-7732|http://www.upci.org
+o113887377025030|Primera Iglesia Bautista|32.4630|-92.0987|baptist|204 Chappell St|Monroe|LA|71202|(318) 322-1288||||es
+o119694972840105|Iglesia Centro Compasion|32.4821|-92.0807||165 Mary St|Richwood|LA|71202|(469) 628-2328|http://www.radiocompasion.com/|||es
+o11983567794433|Calhoun Presbyterian Church|32.5268|-92.3017|presbyterian|1567 Highway 80 E|Calhoun|LA|71225|(318) 644-0005|http://www.calhounpres.org/
+o119902279032933|Word of Faith Revival Center|32.4815|-92.0976||210 Marx St|Monroe|LA|71202|(318) 323-0851|https://wordoffaithrevivalcenter.churchtrac.com/
+o12005399009545|Anchor Tabernacle|32.5318|-92.5135||3836 Elm St|Choudrant|LA|71227|(318) 768-4520|http://anchortabernacle.org/
+o120390036244222|ChristChurch.LA|32.6126|-92.0597||7616 Highway 165 N|Monroe|LA|71203|(318) 387-7035
+o121974704275060|Conway Baptist Church|32.8302|-92.4029|baptist||Farmerville|LA||(318) 368-9223
+o121983148992105|Trinity Methodist Church|32.5412|-92.6499|methodist|1000 Woodward Ave|Ruston|LA|71270|(318) 251-0750|http://www.trinityruston.org/
+o122102561635129|St Mary Baptist Church - Ruston, La|32.5167|-92.6485|baptist|1114 Larson St|Ruston|LA|71270|(318) 533-2315|https://www.dandb.com/businessdirectory/stmarybaptistchurch-ruston...
+o122866883855374|Impact Worship Center|32.5705|-92.6293||3801 Green Mountain Dr|Ruston|LA|71270|(318) 436-6659
+o12448534396199|Weston Baptist Church|32.2438|-92.6082|baptist|112 Weston Church Rd|Jonesboro|LA|71251|(318) 259-9577
+o125969159687246|Mount Gilead Baptist Church|32.5049|-92.1380|baptist|1102 N 8th St|West Monroe|LA|71291|(318) 325-0029
+o127428492392711|Shiloh Baptist Church|32.6909|-92.0358|baptist|10770 Highway 165 N|Sterlington|LA|71280|(318) 665-0597
+o130271823494982|Bread of Life Christian Ministries|32.4940|-92.0946||1500 Plum St|Monroe|LA|71202|(318) 855-6674
+o130331850073693|Immanuel Worship and Fellowship|32.3472|-92.2176||3542 LA-557|West Monroe|LA|71292|(318) 324-8074
+o130364175800715|Unity In The Community Church|32.4844|-92.1003|nondenom|1601 S 2nd St|Monroe|LA|71202|(318) 235-8565|https://unityinthecommunitychurch.org/
+o131644089473116|St John Baptist church|32.7881|-92.3111|baptist|377 Stewart Rd|Farmerville|LA|71241|(318) 368-7799
+o132276047626170|Choudrant Church of God In Christ|32.5282|-92.4802|pentecostal|1670 Highway 80|Choudrant|LA|71227|(318) 768-2991|http://www.progressivecogic.org
+o132283871723532|Lifeline Fellowship Church|32.4630|-92.0828||3504 US-165|Richwood|LA|71202|(318) 388-3800
+o133608248295825|Sharon Baptist Church|32.7713|-92.7637|baptist|2769 Highway 152|Dubach|LA|71235|(318) 353-6496|http://sharonbaptistfamily.org/
+o13495142195154|New Covenent Christian Center|32.4821|-92.0813||1747 Winnsboro Rd|Monroe|LA|71202|(318) 322-1210
+o134957609056219|Mt Sinai Baptist Church|32.5144|-92.0706|baptist|4010 Owl St|Monroe|LA|71203|(318) 322-4799
+o135028749069769|Siloam Baptist Church|32.1330|-92.7342|baptist|137 Siloam Church Rd|Dodson|LA|71422|(318) 628-2333|https://www.siloambaptistchurch.org
+o136379272463036|Pleasant Grove Baptist Church|32.1870|-92.7664|baptist|908 Evergreen Rd|Jonesboro|LA|71251|(318) 259-2330|http://www.pleasantgrovemissionarybaptist.com
+o136982648747587|Misión Bautista Cristo El Rey|32.5012|-92.1267|baptist|405 Pine St|West Monroe|LA|71291|||||es
+o137084032347338|Greater Apostolic Church|32.3307|-92.4313|pentecostal|7564 Highway 34|Eros|LA|71238|(318) 302-1820
+o137120433836119|Lea Joyner Memorial Methodist Church|32.5770|-92.0672|methodist|4390 Old Sterlington Rd|Monroe|LA|71203|(318) 343-0073|http://www.leajoyner.com
+o141392871574898|The Pentecostals of Jonesboro|32.2362|-92.7199|pentecostal|1011 S Cooper Ave|Jonesboro|LA|71251|(318) 259-2714
+o142017502316811|Christian Evangelistic Outreach|32.5576|-92.0329||1300 Finks Hideaway Rd|Monroe|LA|71203|(318) 343-9789
+o143569462429067|Mount Olive Baptist Church|32.6622|-92.9582|baptist|3493 Highway 519|Athens|LA|71003|(318) 258-4082|http://www.theoliveal.org
+o147478312883558|The Church on Garrett Road|32.4844|-92.0546||1945 Garrett Rd|Monroe|LA|71202|(318) 355-1568
+o147853306663924|Foundry|32.6850|-92.0515||143 Church St|Sterlington|LA|71280|(318) 557-9252|https://linktr.ee/wearefoundry
+o148665017070137|New Beginnings Ministries|32.5495|-92.9211|||Arcadia|LA||(318) 450-1770
+o14908904244070|Claiborne Church of Christ|32.5249|-92.1953|churchofchrist|727 Wallace Dean Rd|West Monroe|LA|71291|(877) 213-3213|http://Claibornechurchofchrist.org/
+o149866518612777|Bible Missionary Church|32.5657|-92.0411||1146 Finks Hideaway Rd|Monroe|LA|71203|(318) 343-4503|https://bible-missionary-church-la-9.hub.biz/
+o150705386771485|Victory Temple Church of God|32.2761|-92.7186|pentecostal|1706 Public Rd|Hodge|LA|71247|(318) 395-9955
+o150723155655798|Power House COGIC Monroe|32.5086|-92.0720|pentecostal|2002 Powell Ave|Monroe|LA|71203|(318) 324-8133|https://www.youtube.com/channel/UC3oKjS4-65DBomLPe_8qiSw
+o150869804817583|Mt. Pleasant Baptist Church Columbia, La|32.1491|-92.1648|baptist|1078 Mt Pleasant Rd|Columbia|LA|71418|(318) 376-2400
+o151344491710454|Miracle Center 3400|32.4670|-92.1121||3400 Lee Ave|Monroe|LA|71202
+o151687796091920|New Creation Worship Center Church|32.5398|-92.0364|pentecostal|6672 Cypress Point Dr|Monroe|LA|71203
+o152898953656185|Faith Harvest Baptist Church|32.4958|-92.0752|baptist|3701 Nutland Rd|Monroe|LA|71202|(318) 324-1277
+o154008063717949|Family Church|32.5195|-92.1821||320 Laird St|West Monroe|LA|71291|(318) 396-7959|http://www.familychurch.org/
+o154437370151833|Freewill Apostolic Outreach Ministry|32.4841|-92.1006|pentecostal|1600 S 2nd St|Monroe|LA|71202|(318) 322-5225|https://forms.gle/LLfCi2GHPvyCJCgm7
+o154480941259454|Christian Fellowship Assembly of God|32.4727|-92.1002|pentecostal|901 Wilson St|Monroe|LA|71202|(318) 323-9170|http://www.christianfellowship-monroe.org/
+o154495843624280|Berea Church|32.5279|-92.6879||343 Rodgers Rd|Ruston|LA|71270|(318) 680-4877
+o154647328932828|West Monroe Primitive Baptist Church|32.5070|-92.2500|baptist|585 LA-546|West Monroe|LA|71292|(318) 396-5370
+o155177715981274|McGuire Methodist Church|32.5345|-92.1777|methodist|2075 Arkansas Rd|West Monroe|LA|71291|(318) 396-6114|http://www.mcguiremc.org/
+o155310607153367|St Joseph's Missionary Baptist Church|32.4923|-92.1609|baptist|206 New Natchitoches Rd|West Monroe|LA|71292|(318) 387-3849|http://stjosephwm.org
+o155621710886041|Bayou Baptist Church|32.5520|-92.0090|baptist|866 Highway 139|Monroe|LA|71203|(318) 343-1830|http://www.bayoubaptistchurch.com/
+o156532194350865|Praise Temple Ruston|32.5112|-92.6369||107 Love Ave|Ruston|LA|71270|(318) 255-8120|http://www.praisetempleruston.com/
+o157297936847037|Hopewell Baptist Church|32.2454|-92.1309|baptist|448 Blankston Rd|Columbia|LA|71418|(318) 649-0080|http://www.hopewellbaptistchurch.org
+o157370565117063|The Pentecostals of Sterlington|32.6848|-92.0537|pentecostal|1057 LA-2|Sterlington|LA|71280||http://www.tposchurch.org/
+o158803837904345|Bernice Church Of God In Christ|32.8284|-92.6646|pentecostal|263 Railroad St|Bernice|LA|71222|(318) 285-0232
+o159431159445473|Raybon Baptist Church|32.1169|-92.7624|baptist|5460 Highway 505|Dodson|LA|71422|(318) 648-2507
+o160782635010983|Cedar Crest Baptist Church|32.5375|-92.2156|baptist|3245 Arkansas Rd|West Monroe|LA|71291|(318) 396-4953|https://hipaa.jotform.com/app/251345032120136
+o160989126828342|Center Point Baptist Church|32.2681|-92.5758|baptist|182 Caney Creek Dr|Jonesboro|LA|71251|(318) 259-9793
+o16113274547599|Grace Pointe|32.5239|-92.1087||1905 Auburn Ave|Monroe|LA|71201|(318) 651-7001|http://mygracepointe.tv
+o161132951602392|Apostolic Church of Monroe|32.5121|-92.0732|pentecostal|3810 Elm St|Monroe|LA|71203|(318) 388-6001
+o161771442073615|Victory Worship & Outreach Center|32.2537|-92.7233||735 Pershing Hwy|Jonesboro|LA|71251|(318) 259-2876
+o162612652594311|Portico Church|32.5020|-92.1167||220 Desiard St|Monroe|LA|71201|(318) 340-0023|http://www.theportico.com/
+o164043924756876|St David Baptist Church|32.5903|-92.6566|baptist|136 St David Church Rd|Vienna|LA|71270|(318) 255-5434|http://www.stdavidmbc.wildapricot.org/page-1549642
+o164263659777273|Greater Works Church International|32.4449|-92.3005||248 ID Jackson Rd|West Monroe|LA|71292|(318) 397-1851
+o164316868415913|The Branch|32.6792|-92.2054|pentecostal|167 Rocky Branch Rd|Farmerville|LA|71241|(318) 726-6677|http://www.thebranchag.com/
+o164793267321605|House of Prayer|32.4740|-92.1133||2900 Gordon Ave|Monroe|LA|71202|(318) 388-8931|https://www.hopi.cc
+o165051818295311|Lisbon United Methodist Church|32.7963|-92.8661|methodist|20048 LA-2|Lisbon|LA|71048|(318) 353-6043|http://www.umc.org
+o165511015018900|Grace Baptist Church|32.0509|-92.1591|baptist|484 Billy Cy Rd|Grayson|LA|71435|(318) 649-5821|http://www.gracebaptistch.org
+o165760302680310|Central Missionary Baptist Church|32.2308|-92.6916|baptist|899 Walker Rd|Jonesboro|LA|71251|(318) 957-2277
+o166040391442598|Parkview Drive Church of Christ|32.4880|-92.0895|churchofchrist|1706 Parkview Dr|Monroe|LA|71202|(318) 325-5357|http://parkviewdrivechurchofchrist.org/
+o166050321568855|Pleasant Hill Baptist Church|32.5409|-92.6320|baptist|1127 Mondy Rd|Ruston|LA|71270|(318) 247-6440
+o166381541113051|The Anchor Baptist Church|32.5272|-92.0417|baptist|101 Sandel Dr|Monroe|LA|71203|(318) 345-5743
+o166403805976395|Evergreen Baptist Church|32.7548|-92.5484|baptist|1380 Evergreen Rd|Bernice|LA|71222|(318) 265-3767
+o166971014765726|Zion Hill Baptist Church|32.5099|-92.1115|baptist|1001 Breard St|Monroe|LA|71201|(318) 322-0470
+o167155833208060|New Chapel Hill Baptist Church|32.4168|-92.2302|baptist|1535 Highway 3033|West Monroe|LA|71292|(318) 396-1004|http://newchapelhillbaptist.com
+o167506026953102|The Parish of the Redeemer|32.5216|-92.3177|baptist|1124 US-80|Calhoun|LA|71225|(318) 599-5003|http://www.potr.cc/
+o168231507106898|The House Church|32.5536|-92.0776||3121 Sterlington Rd|Monroe|LA|71203|(318) 323-5198|http://www.thehousechurch.la/
+o168303737610670|Pleasant Hill Baptist Church|32.8787|-92.5081|baptist|726 Pleasant Hill Rd|Farmerville|LA|71241|(318) 368-7993|http://pleasanthillbc.org
+o168508154511095|First Assembly of God|32.2289|-92.7116|pentecostal|1490 S Hudson Ave|Jonesboro|LA|71251|(318) 259-4095|https://tithe.ly/give
+o171308135546223|St John AME Church|32.4768|-92.0888|methodist|2414 Burg Jones Ln|Monroe|LA|71202|(318) 325-7107|http://www.faithstreet.com/church/st-john-a-dot-m-e-church-monroe-la
+o17146106799510|Shiloh Baptist Church|32.7942|-92.5904|baptist|12841 LA-2|Bernice|LA|71222|(318) 285-9623|http://smbcmesa.org/
+o171569530775452|A True Deliverance Min|32.7742|-92.4101|pentecostal|101 Francis St|Farmerville|LA|71241|(318) 608-0606
+o171853213289245|Farmerville United Methodist|32.7779|-92.4071|methodist|301 Anthony St|Farmerville|LA|71241|(318) 368-3840|http://www.umc.org
+o172870014869856|Mt Lebanon Baptist Church|32.5812|-92.8958|baptist|103 Pinecrest Dr|Arcadia|LA|71001|(318) 263-2303
+o17386846173906|First Baptist Church of Bienville|32.3573|-92.9740|baptist|633 Main St|Bienville|LA|71008|(318) 385-7580|https://www.abc-usa.org
+o174695384465664|Grace Baptist Church|32.3953|-92.0675|baptist|1569 Harmon Johnson Rd|Monroe|LA|71202|(318) 323-5118
+o176472493748350|Calhoun Church of Christ|32.5376|-92.3594|churchofchrist|1288 Highway 151 N|Calhoun|LA|71225|(318) 644-2216|http://www.calhounchurch.org
+o176784520058883|Faith Hope & Love Fellowship|32.4946|-92.0914||1501 Crescent Dr|Monroe|LA|71202|(318) 388-2497|http://www.fhlfc.org/
+o178156137198074|Ward Chapel Church of Christ|32.7735|-92.4058|churchofchrist|Highway 828 # 4999|Farmerville|LA|71241|(318) 368-3595|http://www.church-of-christ.org
+o178849244048119|Blooming Grove Baptist|32.7674|-92.4045|baptist|702 Martin Luther King Jr Dr|Farmerville|LA|71241|(318) 368-9583|http://www.bloominggrove.org/
+o179423457872945|St Luke Baptist Church|32.5120|-92.0777|baptist|3507 Church Street|Monroe|LA|71203|(318) 325-3317|http://www.sbcla.com
+o179766975082653|Piney Grove Baptist Church website|32.4914|-92.1292|baptist|126 S 10th St|West Monroe|LA|71292|(318) 325-2455|http://pineygrovebaptistchurch.org
+o17992015735704|New Generations Church|32.5142|-92.0782||1101 Griffin St|Monroe|LA|71203
+o179954503595415|Fellowship Church|32.5037|-92.8047||1756 LA-507|Simsboro|LA|71275
+o180789137530396|Union Hill Baptist Church|32.4676|-92.0669|baptist|2430 Winnsboro Rd|Monroe|LA|71202|(318) 322-5887
+o180814979943475|Christians Sharing Christ Baptist Church|32.0276|-92.1388|baptist|1533 LA-845|Clarks|LA|71415|(318) 649-3180
+o181242888781902|Mt Pleasant Baptist Church|32.7897|-92.8582|baptist|1028 Pattontown Rd|Homer|LA|71040|(318) 353-6332
+o181381762100605|Dyers Chapel CME Church|32.4944|-92.1303||112 Prune St|West Monroe|LA|71292|(318) 387-3598
+o181636379365986|St. Alban's Episcopal Church|32.5568|-92.1130|episcopal|2816 Deborah Dr|Monroe|LA|71201|(318) 323-3139|http://www.saintalbansepiscopal.org/
+o182145209968766|Welcome Home Baptist Church|32.0409|-92.5860|baptist|3778 LA-34|Dodson|LA|71422|(318) 628-2601
+o182410703018515|New Greater Hope Church|32.4909|-92.0726||3909 Nutland Rd|Monroe|LA|71202|(318) 651-7463
+o182535748126307|West Monroe First Apostolic Church|32.4866|-92.1736|pentecostal||West Monroe|LA|71292
+o182597209328551|Unity of Faith Worship Center|32.4992|-92.0950||709 S 14th St|Monroe|LA|71202|(318) 417-4106
+o183058162648732|The Seed of Christianity|32.5419|-92.0414||6521 Mosswood Dr|Monroe|LA|71203|(318) 965-9681
+o183656956421520|Mary Goss Baptist Church|32.5178|-92.0677|baptist|4216 White St|Monroe|LA|71203|(318) 325-8183
+o186574403253682|The Church Of Restoration|32.5275|-92.7139||285 Main St|Grambling|LA|71245|(318) 245-8839
+o186925003794605|First Baptist Church|32.7768|-92.4046|baptist|400 N Main St|Farmerville|LA|71241|(318) 368-3848|http://www.sbc.net/search/search.asp
+o187023086017629|Brown Grove Baptist Church|32.2488|-92.7088|baptist|309 Northeast St|Jonesboro|LA|71251|(318) 259-3987
+o187218095339641|New Hope Pentecostal Church|32.4695|-92.1068|pentecostal|3119 Pearl St|Monroe|LA|71202|(318) 537-9111|http://www.gfministry.org
+o187678911743555|Choudrant United Methodist Church|32.5290|-92.5163|methodist|125 Pecan St|Choudrant|LA|71227|(318) 768-4388|http://www.umc.org
+o187865035098370|Wesley Chapel At Lake Claiborne|32.7227|-92.9438||3647 LA-146|Homer|LA|71040|(318) 927-9467|http://www.umc.org
+o188072681154809|Greater New Hope Baptist Church|32.4709|-92.1138|baptist|201 Thomas Ave|Monroe|LA|71202|(318) 322-5717|https://greaternewhope201.wixsite.com/monroela
+o188078745740903|DaySpring Baptist Ministry|32.4938|-92.6375|baptist|3191 S Vienna St|Ruston|LA|71270|(318) 255-2119|http://pages.suddenlink.net/dsmr/
+o188714994003378|House Of Prayer International|32.4928|-92.0482||5750 Frontage Rd|Monroe|LA|71202|(318) 343-6142|https://www.hopi.cc
+o189412044042006|Beulah Baptist Church|32.7666|-92.4026|baptist|712 Smith St|Farmerville|LA|71241|(318) 368-9059|http://beulahbaptistbenson.com/
+o190209773884169|Bread of Life Worship Christ Chruch|32.5194|-92.0846||201 S Stanley Ave|Monroe|LA|71201|(318) 512-2323|http://www.bolcministries.org/
+o190889633143347|Old Rocky Valley Baptist Church|32.5408|-92.7701|baptist|133 Braswell Ln|Simsboro|LA|71275|(318) 247-8312
+o191041075573212|Greater St. Luke Missionary Baptist Church|32.6567|-92.8853|baptist|163 Taylor Church Rd|Arcadia|LA|71001|(318) 263-8920
+o191939893530613|Pleasant Green Baptist Church|32.4453|-92.0767|baptist|5133 Brown Rd|Richwood|LA|71202|(318) 325-7777|https://pleasant-green-baptist-church-la-3.hub.biz/
+o192524735996300|Gentle Hands Ministries|32.7622|-92.4071||1286 Wheeler St|Farmerville|LA|71241|(318) 368-1022|http://www.gentlehandsministries.com/
+o192928373559844|Rivers of Joy Ministries|32.2415|-92.6908||1723 E Main St|Jonesboro|LA|71251|(318) 259-2664|http://www.riversofjoyministries.org/
+o19458674268078|D'arbonne Church of Christ|32.7677|-92.3823|churchofchrist|1148 Sterlington Hwy|Farmerville|LA|71241|(318) 368-9646|http://www.darbonnechurchofchrist.org
+o194623386999100|First Baptist Church|32.5120|-92.3568|baptist|2981 Highway 80 W|Calhoun|LA|71225|(318) 644-5101|http://www.firstcal.org/
+o194950792794860|First West - Calhoun Campus|32.5227|-92.3114||1318 US-80|Calhoun|LA|71225|(318) 322-5104|http://www.firstwest.cc/
+o195603927342272|Unity Church of God In Christ|32.4525|-92.0508|pentecostal|3156 Winnsboro Road|Monroe|LA|71202|(318) 387-3003
+o195710932831652|Caldwell Baptist House of Hope|32.0908|-92.0901|baptist|103 Adams St|Columbia|LA|71418|(318) 649-4673
+o196518457257554|Abundant Life Holiness Church|32.8361|-92.6602|pentecostal|533 US-167|Bernice|LA|71222|(903) 280-0456|https://abundantlifeholiness.weebly.com
+o197194291706800|Lapine Assembly of God Church|32.4025|-92.2438|pentecostal|550 Lapine Rd|West Monroe|LA|71292|(318) 387-0745|http://www.lapineassembly.org/
+o197602573976448|Faith Baptist Church|32.6736|-92.0413|baptist|235 Parrot Beak Rd|Sterlington|LA|71280|(863) 308-5546|http://www.faithbaptiststerlington.org/
+o197789647545450|Faith United Baptist Church|32.4854|-92.0995|baptist|1513 S 3rd St|Monroe|LA|71202|(318) 340-9175
+o197968543618888|Church Of The Living God|32.7120|-92.6564||3438 US-167|Dubach|LA|71235|(318) 777-8018
+o198154012042484|THE PENTECOSTALS / Twin Cities|32.5032|-92.1504|pentecostal|1255 Glenwood Dr|West Monroe|LA|71291|(318) 322-1467|http://potc.church/
+o198427381560828|Mt Earie Methodist Church|32.2489|-92.7085|methodist|312 Northeast St|Jonesboro|LA|71251|(318) 259-4157|https://mt-earie-methodist-church.hub.biz/
+o198642167656211|New Beginnings Church Of The Living God|32.4554|-92.0769||4805 Brown St|Richwood|LA|71202
+o198673626857026|Union Baptist Church|32.7263|-92.7123|baptist||Dubach|LA|||http://www.unionbaptistwsnc.org/
+o199137503117614|Macedonia Baptist Church|32.6315|-92.7026|baptist|239 Glen Rd|Dubach|LA|71235|(318) 777-8378|https://macedonia-number-one-baptist-church.hub.biz
+o199808152933268|New Antioch Baptist Church|32.4701|-92.0904|baptist|1905 Short Thomas St|Monroe|LA|71202|(318) 329-1070|http://www.newantiochbaptistchurch.com
+o200072459220746|St James Number Two Baptist Church|32.4380|-92.0864|baptist|2665 Richwood Road 2|Monroe|LA|71202|(318) 327-5941|https://www.mapquest.com/.../st-james-no-two-baptist-church-8631122
+o200291115876522|Gloryway Church|32.1239|-92.7576||1194 LA-505|Dodson|LA|71422|(318) 648-8002|https://gloryway-church.hub.biz/
+o201799753286459|Spearsville Baptist Church|32.9348|-92.6039|baptist|259 Spearsville Rd|Spearsville|LA|71277|(318) 778-3291|https://spearsville-baptist-church.hub.biz/
+o20197978018507|Community Of Christ|32.4130|-92.3902||5791 Highway 34|Eros|LA|71238|(816) 833-1000|http://www.cofchrist.org/
+o202356965624439|CSC LaTech|32.5413|-92.6656||2300 Woodward Ave|Ruston|LA|71270|(318) 255-0417|http://www.csclatech.com
+o202421699131577|Pleasure Point Baptist Church|32.7356|-92.9495|baptist|495 Peterson Rd|Homer|LA|71040|(318) 927-3482
+o204356825236408|St.Paul MBC|32.1016|-92.0792|baptist||Columbia|LA
+o205242805993084|St John's Catholic Church|32.0799|-92.0945|catholic|7900 US-165|Columbia|LA|71418|(318) 649-5331
+o205254325278160|Travelers Rest Baptist Church|32.2467|-92.7071|baptist|409 Congo St|Jonesboro|LA|71251|(318) 259-2957|http://www.travelersrestbaptistchurch.net
+o205375611606792|Prevailing Faith Bible Church|32.5255|-92.0917|nondenom|1111 Plaza Blvd|Monroe|LA|71201|(318) 215-6399|http://www.prevailingfaithchristianacademy.com/
+o206650153690876|Faith United Methodist Church|32.5448|-92.2256|methodist|3510 Arkansas Rd|West Monroe|LA|71291|(318) 396-0326|http://www.faithmethodist.net
+o207316486505656|Louisiana Tech BCM|32.5307|-92.6475||801 W Alabama Ave|Ruston|LA|71270|(318) 255-1982|http://www.latechbcm.org/
+o207599721357254|Crossroads Church of Christ|32.7179|-92.2163|churchofchrist|3575 LA-2|Farmerville|LA|71241
+o207757564425507|Clarks Baptist Church|32.0383|-92.1375|baptist|1427 LA-845|Grayson|LA|71435|(318) 372-3420|http://www.clarksbaptistchurch.com/services-times
+o20812938041010|St Peter Baptist Church|32.4691|-92.0858|baptist|2024 Conover St|Richwood|LA|71202|(318) 387-1491
+o209610846964933|Amazing Grace Worship Center|32.5599|-92.2695||2594 Highway 15|Calhoun|LA|71225|(318) 237-3618|http://www.amazinggraceworshipcenter.com/
+o210399814517873|Greater House of Prayer Church|32.4739|-92.0982||807 Atkinson St|Monroe|LA|71202|(318) 388-0623|http://greaterhouseofprayerchurch.placeweb.site
+o211790566991565|Chatham Community Church|32.3065|-92.4529|nondenom|902 Chatham Ave|Chatham|LA|71226
+o212137800359166|D'Arbonne Hills Cowboy Church|32.6298|-92.7074||329 Pecan Ln|Dubach|LA|71235|(318) 224-0950
+o213786059877646|King Ollie Baptist Church|32.5051|-92.0736|baptist|3903 Harvester Dr|Monroe|LA|71203|(318) 323-0116|http://www.yellowpages.com/monroe-la/mip/king-ollie-baptist-church-14260233
+o214547033116736|New Life Apostolic Church West|32.4113|-92.2133|pentecostal|5900 Jonesboro Rd|West Monroe|LA|71292|(318) 323-0353
+o215115803394804|Upon The Rock Outreach Center|32.5265|-92.6312||513 E Texas Ave|Ruston|LA|71270|(318) 255-9336
+o215142679009489|Glory Church|32.5307|-92.0246||US-80|Monroe|LA|71203
+o21604799102907|Bird's Chapel United Methodist Church|32.9517|-92.3975|methodist|Bird Chapel Rd|Marion|LA|71260|(318) 680-7735
+o216560888375663|Antioch Church of Christ Spearsville, LA|32.9741|-92.5961|churchofchrist|1359 Highway 3121|Spearsville|LA|71277|(318) 778-3896|http://cashapp.com/
+o217034440371759|CrossPoint Ministries|32.4808|-92.1929||805 Edwards Rd|West Monroe|LA|71292|(318) 355-5620|http://www.crosspointinc.org/
+o218849345374074|Life Church West Monroe|32.4948|-92.2094||118 S Martin Ln|West Monroe|LA|71292|(318) 396-1661|http://www.lifechurchwestmonroe.com/
+o21922126754363|First Christian Church Monroe|32.5263|-92.0439|disciples|7805 Desiard Street|Monroe|LA|71203|(318) 387-3150|http://www.fcc-monroe.org
+o219392355217633|Logtown Baptist Church|32.4652|-92.0899|baptist|1910 Addie St|Richwood|LA|71202|(318) 388-4311|http://logtownbaptistchurch.homestead.com
+o220448229707370|Mt. Calvary Baptist Church|32.5601|-92.9322|baptist||Arcadia|LA|71001|(318) 263-8423
+o220978994577267|Morning Star Baptist Church|32.5114|-92.6127|baptist|254 S Chatham Spur|Ruston|LA|71270|(318) 255-6808|https://www.yellowpagesgoesgreen.org/Ruston-LA/Morning
+o221696877212508|Highland Park Baptist Church|32.5390|-92.1076|baptist|2507 Oliver Rd|Monroe|LA|71201|(318) 322-8216|https://www.sbc.net/
+o224260326621058|Ouachita Presbyterian Church|32.5005|-92.1245|presbyterian|111 Cotton St|West Monroe|LA|71291|(256) 487-2730|http://www.ouachitapres.org/
+o224682137815693|The Family Church of Saline|32.1732|-92.9869||31140 Highway 9|Saline|LA|71070
+o225430842187112|Good Hope Baptist Church|32.2096|-92.1144|baptist|2396 US-165|Columbia|LA|71418|(318) 649-7401
+o226259514298176|Lillie Church of Christ|32.9375|-92.6568|churchofchrist|3151 Highway 167|Lillie|LA|71256|(318) 285-9386|http://www.church-of-christ.org
+o226277785490259|Genesis Church|32.5242|-92.1032||1162 Oliver Rd Ste 9|Monroe|LA|71201|(318) 460-0701|https://youtube.com/@genesischurchla
+o226416769156585|First Apostolic Church of Monroe, Pastor S|32.4307|-92.1124|pentecostal|625 Buckhorn Bend Rd|Monroe|LA|71202|(318) 325-4536
+o229139399556418|St Jude Baptist Mission Church|32.5230|-92.0612|baptist|5301 Blanks Street|Monroe|LA|71203|(318) 345-2956
+o229475020726035|Crosspoint Ministries|32.4986|-92.1145||418 Jackson St|Monroe|LA|71201|(318) 355-5620|http://crosspointinc.org
+o230038402391970|Faith Church Assemblies of God|32.1225|-92.0677|pentecostal|6188 US-165|Columbia|LA|71418
+o23125724677218|Journey Place Kids|32.5381|-92.6572|baptist|1515 S Service Rd W|Ruston|LA|71270|(318) 255-3745|https://www.temple.life/kids
+o231333184063826|Dodson First Baptist Church|32.0801|-92.6556|baptist||Dodson|LA
+o233526815414277|Indian Village Community Church|32.4751|-92.4101|nondenom|2120 Highway 144|Calhoun|LA|71225|(318) 953-1922|https://gift.idonate.com/louisianabaptistfoundation/indianvillagecommunitychurch
+o233809955315461|Bernice United Methodist Church|32.8164|-92.6598|methodist|202 8th St|Bernice|LA|71222|(318) 285-0805|https://www.la-umc.org/churchdetail/849478
+o233962918036377|King's Court United Pentecostal Church|32.5394|-92.6685|pentecostal|2401 S Service Rd W|Ruston|LA|71270|(318) 202-5210
+o234365828632844|Eagle Point Pentecostal Church|32.7670|-92.3955|pentecostal|504 Glory Road|Farmerville|LA|71241|(318) 237-9676|http://www.eaglepointupc.org/
+o235813732309196|Redemption Power Church|32.5020|-92.1166||220 Desiard St|Monroe|LA|71201|(318) 322-0471|http://redemptionpowerchurch.org
+o237696276387778|The Good Land Church|32.5824|-92.0734||141 Horseshoe Lake Rd|Monroe|LA|71203|(318) 557-5381
+o238281986122216|New Life Full Gospel Baptist Church|32.4668|-92.1120|pentecostal|3400 Lee Ave|Monroe|LA|71202|(318) 322-0220|https://www.fullgospelbaptist.org
+o239527790326437|Springhill Baptist Church|32.6064|-92.3245|baptist|1908 Williams Colony Rd|Downsville|LA|71234|(318) 982-7527
+o240034922267734|Pleasant Grove Church of God|32.0616|-92.1587|pentecostal|6793 Highway 126 W|Grayson|LA|71435|(318) 649-6802|https://www.churchofgod.org/
+o240371468037356|Antioch Community Church|32.0892|-92.8597|nondenom|198 Sam Taylor Rd|Goldonna|LA|71031|(318) 727-4485
+o240527830515561|Mt Canaan Baptist Church|32.3603|-92.9865|baptist|8639 LA-507|Bienville|LA|71008|(318) 385-7853
+o240859740067318|Redeemed at Calvary Ministries|32.4787|-92.1785||819 W Olive St|West Monroe|LA|71292|(318) 355-3254|https://819-redeemed-at-calvary.churchcenter.com/home
+o241626094520725|Alabama Presbyterian Church|32.5771|-92.4669|presbyterian|2091 LA-145|Choudrant|LA|71227|(318) 768-2250
+o241790849499299|Columbia Church of Christ|32.1122|-92.0610|churchofchrist|4973 LA-4|Columbia|LA|71418|(318) 323-1584
+o241937078248346|Bethel AOG|32.4860|-92.0581||4813 Hadley St|Monroe|LA|71202|(318) 345-1022|http://ag.org
+o242356230822199|Tehillah Christian Church|32.5323|-92.0311||220 Old Bastrop Rd|Monroe|LA|71203|(318) 537-9257
+o242834960557536|Downsville Baptist Church|32.6256|-92.4143|baptist|9527 LA-145|Downsville|LA|71234|(318) 982-5363|https://www.dbc.org
+o243122921510255|Hellfighters West Monroe La 71292|32.4848|-92.1678||601 Smith St|West Monroe|LA|71292|(318) 570-5050|http://www.hellfighterswm.org/
+o24325343106032|Springhill Baptist Church|32.0287|-92.2779|baptist|7989 LA-506|Grayson|LA|71473|(318) 495-3061
+o24567474491902|Church of the Redeemer|32.5060|-92.1307||715 Cypress St|West Monroe|LA|71291|(318) 323-3061|http://www.redeemertwincities.org/
+o245688839020821|Reveille United Methodist Church|32.4908|-92.0727|methodist|3909 Nutland Rd|Monroe|LA|71202|(318) 323-1804|http://reveilleumc.com
+o247044059827351|Turning Point Ministries COGIC|32.4840|-92.0913|pentecostal|1102 Winnsboro Rd|Monroe|LA|71202|(318) 537-9742
+o247277468556356|Hodge United Methodist Church|32.2498|-92.7079|methodist|406 Central St|Jonesboro|LA|71247|(318) 259-2647|http://umc.org/
+o247302553045275|Sterlington Holiness Tabernacle|32.6927|-92.0761|pentecostal|502 LA-2|Sterlington|LA|71280|(318) 789-8288|http://www.sterlingtonholiness.org
+o247858677925674|Meridian Baptist Church|32.8941|-92.3484|baptist|620 Meridian Church Rd|Marion|LA|71260|(318) 292-5669|http://files.usgwarchives.net/la/union/cemeteries/meridian.txt
+o251221174329096|Enterprise Baptist Church|32.7674|-92.3806|baptist|501 Garris Rd|Farmerville|LA|71241|(318) 368-7926
+o251740106473549|Safe Haven Faith Ministries|32.5070|-92.1127||711 Washington St|Monroe|LA|71201|(318) 376-5202
+o252236261220240|Harmony Baptist Church|32.5680|-92.8855|baptist||Arcadia|LA
+o25272892645935|Greater Realness Cathedral|32.5624|-92.0668||3831 Old Sterlington Rd|Monroe|LA|71203|(318) 397-2555|http://www.thecathedralgrc.com/
+o253736611302035|Freedom Church of Monroe|32.4954|-92.1008||711 S 8th St|Monroe|LA|71202
+o254329130606993|Farmerville Church Of Christ|32.7755|-92.4030|churchofchrist|306 E Franklin St|Farmerville|LA|71241|(318) 368-8666|http://www.fvcofc.org/
+o256081253356348|Graceminster Presbyterian Church|32.5958|-92.0667|presbyterian|6980 Highway 165 N|Monroe|LA|71203|(318) 398-0610|http://gpcmonroe.org/
+o256172121192407|The Prayer House Of Jesus|32.4751|-92.1798||304 Wanda Dr|West Monroe|LA|71292|(318) 329-2188|https://www.bizapedia.com/la/prayer-house-of-jesus.html
+o256783970341591|First Methodist Church - Monroe|32.5375|-92.0871|methodist|3900 Loop Rd|Monroe|LA|71201|(318) 325-7335|http://www.firstmethodistmonroe.com/
+o256791830728854|Dellwood Church Of God|32.4596|-92.0808|pentecostal|1106 Dellwood Dr|Monroe|LA|71202|(504) 881-6934|http://www.churchangel.com/church/Dellwood-Church-Of-God-104292.htm
+o257056214988532|Refuge In the Park|32.5213|-92.1301||401 Forsythe Ave|Monroe|LA|71201|(318) 366-9491
+o257147815543099|Gospel|32.5369|-92.6333||814 Sandy Ln|Ruston|LA|71270|(318) 251-1799|http://www.thegospelinc.com
+o257314625086712|Los Pentecostales de West Monroe|32.5025|-92.1497|pentecostal|1255 Glenwood Dr|West Monroe|LA|71291|(318) 557-7610|https://linktr.ee/iglesiapentecostalwestmonroe
+o258372883535247|Living Water Full Gospel Church|32.6906|-92.6575|pentecostal||Dubach|LA||(318) 243-3026
+o2589857079406|Mt Olive Baptist Church of Grambling|32.2552|-92.7035|baptist|696 Beech Springs Rd|Jonesboro|LA|71251|(318) 259-7957
+o259352685474590|St Paul Baptist Church|32.4975|-92.1032|baptist|508 S 8th St|Monroe|LA|71202|(318) 323-0550
+o259473821612694|Banks Springs Baptist Church|32.0771|-92.1061|baptist|6826 LA-4|Columbia|LA|71418|(318) 649-0861|http://www.netministries.org/see/churches.exe/ch07150
+o259485392214924|Thrive College Ministry|32.5253|-92.0764|baptist|109 University Ave|Monroe|LA|71203|(318) 366-5689|http://www.rrbcmonroe.com/
+o260208084821134|In His Steps Fellowship|32.4271|-92.1802||4216 Jonesboro Rd|West Monroe|LA|71292|(318) 537-3645|http://inhisstepsfellowship.com/
+o260250196979172|Lane Chapel Baptist Church|32.5182|-92.6267|baptist|1016 McAllister St|Ruston|LA|71270|(318) 255-0115
+o261902698712853|Bienville, Claiborne, & Jackson Parish CASA|32.5493|-92.9224|catholic|2578 Maple St|Arcadia|LA|71001|(318) 263-2292|https://www.vyjla.org/programs/casa/
+o262167704134817|Life Church LA|32.4959|-92.6375||3000 S Vienna St|Ruston|LA|71270|(318) 251-0611|http://www.lifechurch.la/
+o263400265169513|Bear Creek Congregational Methodist Church|32.3364|-92.7354|ucc|1664 Bear Knoll Dr|Quitman|LA|71268|(318) 259-7047
+o263573081025182|St.Duty C.M.E Church|32.5601|-92.9314||2832 Dr Martin Luther King Dr|Arcadia|LA|71001|(318) 263-8626
+o263664228761467|New Friendship Baptist Church|32.5933|-92.9405|baptist|367 Willett Rd|Arcadia|LA|71001|(318) 263-3495
+o264079260127449|Westlakes Seventh-Day Adventist Church|32.5085|-92.2282|adventist|202 Winterpark Dr|West Monroe|LA|71292|(318) 396-6671|http://monroewestlakes22.adventistchurchconnect.org/contact
+o264286817535370|Cedar Grove Baptist Church|32.0819|-92.1426|baptist|138 Cedar Grove Church Rd|Grayson|LA|71435|(318) 649-2111
+o264900085768169|Jonesboro Christian Fellowship|32.2307|-92.6917||899 Walker Rd|Jonesboro|LA|71251||https://jcflouisiana.wixsite.com/jonesboro-christian
+o265378021894560|Jonesboro United Methodist Church|32.2420|-92.7178|methodist|402 4th St|Jonesboro|LA|71251|(318) 259-2258|http://www.umc.org/
+o265795961761028|Center Point Baptist Church|32.2408|-92.6786|baptist|135 Fain Rd|Jonesboro|LA|71251|(318) 259-2177
+o266525103976423|Lighthouse of Bawcomville Community Church|32.4820|-92.1764|nondenom|348 Washington St|West Monroe|LA|71292|(318) 388-3036
+o266835261617069|New Daughters Of Zion Baptist Church|32.4910|-92.1511|baptist|108 Andy Grant St|West Monroe|LA|71292|(318) 323-8844|http://newpittsburghcourieronline.com
+o268840155808419|Harmony Baptist Church|32.5842|-92.8550|baptist||Arcadia|LA
+o269222878019994|Piney Woods Christian Church|32.6549|-92.3966||550 Hamilton Rd|Downsville|LA|71234|(318) 982-6642
+o269305805327994|First Church of God|32.1026|-92.0806|pentecostal|7110 US-165|Columbia|LA|71418|(318) 649-2150
+o270691581381108|Cheneire Baptist Church|32.5396|-92.2392|baptist|101 cheneire rd|West Monroe|LA|71291
+o27176941653763|Edgewood House Church|32.7870|-92.4250||8876 Highway 2|Farmerville|LA|71241||http://Charlieellison.com/
+o271886048747415|New Pilgrim Rest Baptist Church|32.5448|-92.9191|baptist|2697 S Elm St|Arcadia|LA|71001|(318) 263-8850|http://www.nprbc.org/
+o272422500708468|Grace Apostolic|32.3934|-92.4225|pentecostal||Eros|LA|71238||https://give.tithe.ly/
+o272916748659570|Farmerville Church of God|32.7650|-92.4009|pentecostal|901 Cedar St|Farmerville|LA|71241|(318) 368-2717
+o27315347441138|Ascend Church of Ruston, LA|32.5302|-92.6397||203 W Alabama Ave|Ruston|LA|71270|(318) 497-8336|https://www.ascendchurch.info/
+o274029192812260|Pine Hills Baptist Church|32.4955|-92.2239|baptist||West Monroe|LA||(318) 397-1869
+o274840840866594|Emmanuel Baptist Church|32.6176|-92.9395|baptist|2042 Highway 519|Arcadia|LA|71001|(318) 263-2131|https://www.emmanuel-baptist-church.com
+o27537051294714|Faith Christian Church|32.5461|-92.2535||1411 Highway 15|West Monroe|LA|71291|(318) 396-1300|https://m.youtube.com/@faithccwm339
+o27564829345847|Franklin Street Baptist Church|32.7755|-92.4081|baptist|401 W Franklin St|Farmerville|LA|71241|(318) 368-9041|http://www.churchfinder.com/.../la/farmerville/franklin-street-baptist-church
+o276130303965615|First Church of God In Christ|32.5015|-92.1027|pentecostal|1013 Ouachita Ave|Monroe|LA|71201|(318) 410-8817
+o276292527649768|Salem CME Church|32.7992|-92.8764||493 Rocky Springs Rd|Lisbon|LA|71048|(318) 353-6756
+o277497445546956|New Raspberry Baptist Church|32.3573|-92.9079|baptist|280 Raspberry Rd|Bienville|LA|71008|(318) 385-7724
+o277943548804937|Lake D'arbonne Chapel|32.7239|-92.3436||198 Country Club Dr|Farmerville|LA|71241
+o278136608498522|St Paul Baptist Church|32.3042|-92.8711|baptist|2723 LA-508|Bienville|LA|71008|(318) 385-8585
+o278398900704470|Celebrate Recovery - WFR|32.5357|-92.1482||3201 N 7th St|West Monroe|LA|71291|(318) 450-0791|https://www.wfrchurch.org/celebrate-recovery
+o279601180497210|China Grv Missionary Baptist Church of Grmblng|32.4823|-92.7115|baptist|699 Mondy Rd|Ruston|LA|71270|(318) 247-3910
+o279932020196188|Countyline Baptist Church|32.9823|-92.4538|baptist|425 County Line Rd|Spearsville|LA|71277|(318) 478-0688
+o280475208254259|Gaines Chapel Baptist Church|32.4751|-92.0997|baptist|712 Wilson St|Monroe|LA|71202|(318) 387-3938
+o280797135290536|Mt. Zion Baptist Church|32.2571|-92.2395|baptist|644 Mt Zion Rd|Columbia|LA|71418
+o2808530034653|New Hopewell Baptist Church|32.8276|-92.6589|baptist|113 Plum St|Bernice|LA|71222|(318) 285-7524|http://www.abc-usa.org
+o280864527068561|Asbury Methodist Church|32.4962|-92.2024|methodist|2100 New Natchitoches Rd|West Monroe|LA|71292|(318) 323-7471|https://www.la-umc.org/churchdetail/849551
+o28743193163965|Lakeview Missionary Baptist Church, Farmerville, La|32.7280|-92.4187|baptist|Hwy 15 & Pint Rd|Farmerville|LA|71241|(318) 245-1903
+o30189734847604|Dodson United Methodist Church|32.0797|-92.6599|methodist|106 Stovall|Dodson|LA|71422|(318) 259-2647|http://www.la-umc.org/churches/detail/4795
+o30309301656336|Word of Faith Ministries|32.5225|-92.6308||611 S Farmerville St|Ruston|LA|71270|(318) 513-9882|http://wordoffaithministries.placeweb.site
+o32303910621832|First Assembly-God-Jonesoboro|32.2256|-92.7166||214 Jan Cir|Jonesboro|LA|71251|(318) 259-8689
+o32891090351144|New Hope Baptist Church|32.3579|-92.5563|baptist|3758 LA-146|Chatham|LA|71226|(318) 249-4254
+o34084273693306|Faith Community Church|32.4694|-92.1760|nondenom|908 Washington St|West Monroe|LA|71292|(318) 398-9188|http://www.nazarene.org
+o34120736540666|Brownsville Assembly Of God|32.4866|-92.1431|pentecostal|122 Blanks St|West Monroe|LA|71292
+o34372652631665|Full Gospel Temple|32.2320|-92.6955|pentecostal|773 Walker Rd|Jonesboro|LA|71251|(318) 259-4001|https://www.thetemplejonesboro.com/
+o34427092305657|Victory Life Church|32.5631|-92.6069||2535 LA-33|Ruston|LA|71270|(318) 202-5884|https://www.youtube.com/@VLCRuston
+o34881713679040|Triumph the Church|32.2525|-92.7079||528 Beech Springs Rd|Jonesboro|LA|71251|(318) 259-9258|http://www.triumphchurch.com
+o34884455407798|Campus community worship center|32.5006|-92.6358||2505 S Vienna St|Ruston|LA|71270|(318) 513-9383|https://www.awdio.com/ccwc/XWJAR6Y45H-Live-Session-Jan-19--2016
+o35201031086659|All Saints Anglican Church|32.5438|-92.0790|episcopal|4201 Forsythe Ave|Monroe|LA|71201|(318) 582-0118|https://www.allsaints318.org/
+o36425934265083|Northminster Church|32.5410|-92.0924||2701 Lamy Ln|Monroe|LA|71201|(318) 388-3717|http://www.northmin.org/
+o36470196370265|One Soul At A Time A.K. Rolling Ministry|32.4288|-92.1756||244 Day Rd|West Monroe|LA|71292
+o36832003103973|True Believers Baptist Church|32.4602|-92.7441|baptist||Ruston|LA
+o37539789686938|Triumph Baptist Church|32.4958|-92.1013|baptist|800 Girod St|Monroe|LA|71202|(318) 325-2462|http://www.triumphbc.org
+o37879150064472|New Salem Missionary Baptist Church|32.5121|-92.2052|baptist|324 Hickory Bend Rd|West Monroe|LA|71291|(318) 396-2981|http://gmail.com/
+o38099275853842|Welcome Home Church Of God|32.4643|-92.1620|pentecostal|131 Arrant Rd|West Monroe|LA|71292|(318) 322-8959
+o38205353000863|Mount Zion United Methodist Church|32.5204|-92.3241|methodist|1010 US-80|Calhoun|LA|71225|(318) 644-2604
+o38253387002241|New Saint James Baptist Church|32.4374|-92.0986|baptist|1010 Richwood Road 2|Monroe|LA|71202|(318) 387-8818
+o38287603998679|Pleasant Hill Baptist Church|32.2757|-92.8354|baptist|125 Back Rd|Jonesboro|LA|71251|(318) 259-9440
+o38432296038507|Goldonna Assembly of God|32.0182|-92.9060|pentecostal|108 Tally St|Goldonna|LA|71031|(318) 727-8749|http://www.ag.org
+o3845002645707|Zion Hill Baptist Church|32.5374|-92.6441|baptist|505 Lee Ave|Ruston|LA|71270|(318) 368-7788|http://netministries.org/see/churches/ch13389
+o38727072142748|Church of God In Christ|32.2517|-92.7047|pentecostal|506 Baker St|Jonesboro|LA|71251|(318) 259-7352
+o40003588996900|Jesus Holy Temple|32.4707|-92.1069||715 Thomas Ave|Monroe|LA|71202|(318) 323-3156|http://www.churchangel.com/church/Jesus-Holy-Temple-Church-103786.htm
+o40227242271287|Mt Calm Baptist Church|32.4464|-92.8321|baptist|566 Par Rd 131|Simsboro|LA|71275|(318) 263-9384|https://mt-calm-baptist-church-la-1.hub.biz
+o4098443829624|Union Star Missionary Baptist Church|32.2553|-92.7067|baptist|609 Robinson St|Jonesboro|LA|71251|(318) 259-9217
+o41124180142516|Galilee Baptist Church|32.2741|-92.7193|baptist|320 E 5th St|Hodge|LA|71247|(318) 259-7397|https://www.galileemissionarybaptist.org/
+o41324890611206|Wfr Church|32.5242|-92.0772|||Monroe|LA
+o41345557466434|Siloam Springs Community Church|32.1632|-92.6713|nondenom|809 Siloam Church Rd|Jonesboro|LA|71251|(318) 395-0025|https://siloam-springs-community-church.hub.biz/
+o41785365614731|North 5th Street Church of Christ|32.5128|-92.1419|churchofchrist|1301 N 5th St|West Monroe|LA|71291|(318) 355-4132|https://church-of-christ.org/
+o41859497029348|Woods chapel baptist church|32.6126|-92.5538|baptist|326 Leachman Rd|Ruston|LA|71270|(318) 255-1004|https://www.woodschapel.org
+o41975233615193|Community of Christ|32.5127|-92.2094||6462 Cypress St|West Monroe|LA|71291|(816) 833-1000|http://www.cofchrist.org
+o42571906470005|Sweetwater Baptist Church|32.2481|-92.6946|baptist|5638 Beech Springs Rd|Jonesboro|LA|71251|(318) 259-9143|https://www.sweetwaterbaptistquitman.com/classes-main
+o43899937932920|OutReach Baptist Church Youth|32.1063|-92.0773|baptist|Hwy 4 West|Columbia|LA|71418||http://outreachbaptistchurch.net/index.html
+o44379951210413|Quitman United Methodist Church|32.3497|-92.7230|methodist|146 Brooks Chapel Rd|Quitman|LA|71268|(318) 259-9113
+o44836379404313|Greater Free Gift Baptist Church of Monroe, Inc.|32.2770|-92.0920|baptist|5498 Highway 165 S|Monroe|LA|71202|(318) 322-6092|http://greaterfreegift.org/
+o44932455518106|Forest Grove Baptist Church|32.8189|-92.9692|baptist|Forest Grove Road|Homer|LA|71040|(318) 927-9871|https://www.yellowpagesgoesgreen.org/Homer-LA/Forest
+o45328807070115|Greater Flowery Mount Baptist Church|32.5078|-92.1018|baptist|1600 Wood St|Monroe|LA|71201|(318) 323-8728|http://www.gfmchurch.com
+o46021303917169|new life community church|32.6126|-92.0597|nondenom|7616 Highway 165 N|Monroe|LA|71203|(318) 387-4005|http://newlifesite.com
+o46134806561999|Cowboy Church at the Ok Corral|32.3965|-92.3034||547 Cooney Bonnett Rd|Eros|LA|71238
+o46191074009177|First Assembly of God-North Hodge|32.2708|-92.7242|pentecostal|Hwy 167 N|Hodge|LA|71247|(318) 259-3609
+o46814205656213|South Winnfield Baptist Church|32.0001|-92.7686|baptist|8717 Highway 501|Winnfield|LA|71483|(318) 628-5769
+o46963495506024|Wesley Chapel|32.4952|-92.1926||1813 New Natchitoches Rd|West Monroe|LA|71292|(318) 388-4960|http://www.wesleychapel.com
+o47315492924616|Antioch Baptist Church|32.8659|-92.9209|baptist|6828 LA-9|Homer|LA|71040|(318) 927-9246|https://antiochchurchhomer.com/
+o47814370562511|Evergreen Park Baptist Church|32.4746|-92.1688|baptist|506 Sandal St|West Monroe|LA|71292|(318) 366-1038
+o48173427572168|Downsville United Methodist Church|32.6260|-92.4136|methodist|4805 LA-151|Downsville|LA|71234|(318) 982-5328|http://www.umc.org
+o49019630034190|Alabama Methodist Church|32.7122|-92.2172|methodist||Farmerville|LA
+o49481514710731|Faith Chapel Pentecostal Church|32.4959|-92.1977|pentecostal|1962 New Natchitoches Rd|West Monroe|LA|71292|(318) 355-0498
+o50674504811766|The Well|32.4768|-92.0879||1307 Sycamore St|Monroe|LA|71202|(318) 381-8722|http://www.thewellmonroe.com/
+o51078526975134|St. Paul's United Methodist Church|32.5375|-92.1162|methodist|1901 Lexington Ave|Monroe|LA|71201|(318) 322-4454|http://www.stpaulsmonroe.com/
+o51907714447720|St Marks United Methodist Church|32.5437|-92.0167|methodist|513 Lincoln Rd|Monroe|LA|71203|(318) 343-0925|https://st-marks-united-methodist-church-la-2.hub.biz/
+o52008439729475|Hope Street Ministries|32.5051|-92.1131||601 Desiard St|Monroe|LA|71201|(318) 366-0966|http://www.hopestreetministries.org/
+o52780112181977|Bright Water A.M.E. Church|32.5057|-92.0758|methodist|3717 Harvester Dr|Monroe|LA|71203|(318) 639-4870
+o53912131818126|New Galilee Baptist Church|32.2501|-92.7025|baptist|508 Dewey St|Jonesboro|LA|71251|(318) 259-7239|http://www.findplace.us/Louisiana/Jonesboro/New-Galilee-Baptist-Church
+o56049956713593|Liberty Christian Center|32.4694|-92.0835||3220 US-165|Richwood|LA|71202|(318) 387-7355|http://lccmonroe.org/
+o57233216173568|Grace Baptist Church of North Monroe|32.5837|-92.0739|baptist|217 Laurel Grove Dr|Monroe|LA|71203|(318) 512-5039
+o57961823396508|Iglesia de Dios El Milagro West Monroe|32.4919|-92.1392||813 Montgomery Ave|West Monroe|LA|71292|(318) 791-6524||||es
+o58371746376216|Mt Nebo Baptist Church|32.4724|-92.1085|baptist|2930 Jackson St|Monroe|LA|71202|(318) 322-7511|http://mtnebohiddenite.com
+o58476901116757|Jonesboro Seventh-day Adventist Church|32.2444|-92.7209|adventist|118 Michigan Ave|Jonesboro|LA|71251|(318) 914-2050|https://jonesborochurch.com/
+o60998317207750|Waco Baptist Church|32.2205|-92.1120|baptist|2106 Highway 165|Columbia|LA|71418|(318) 649-5665|http://www.wacobaptistchurch.com
+o61024178545695|Colquitt Baptist Church|32.9893|-92.9774|baptist|627 Paul Odom Rd|Haynesville|LA|71038|(318) 624-1938
+o62517515735055|Trenton Baptist Church|32.5172|-92.1410|baptist|2117 Cypress St|West Monroe|LA|71291|(318) 325-8840|http://www.churchfinder.com/churches/la/west-monroe/trenton-baptist-church
+o62607220823234|New Bethel Baptist Church|32.4980|-92.9420|baptist|3058 Par Rd 163|Arcadia|LA|71001|(318) 263-2067
+o63294620763263|Refuge Temple Ministries|32.4673|-92.0738||2500 Ticheli Rd|Richwood|LA|71202|(318) 855-4838|https://youtube.com/@thertmgroup-monroe
+o63726225861746|Dubach Church of God in Christ|32.6916|-92.6487|pentecostal|256 Voss St|Dubach|LA|71235|(318) 777-8877|https://dubach-church-of-god-in-christ.hub.biz/
+o6466707340654|The Crossing Church|32.5258|-92.1235||1001 Forsythe Ave|Monroe|LA|71201||http://www.WeAreTheCrossing.com/
+o64835547526200|Friendship Baptist Church|32.8190|-92.6652|baptist|143 6th St|Bernice|LA|71222|(318) 285-7609|http://www.churchangel.com/church/Friendship-Baptist-Church-101206.htm
+o6616671555217|Sandhill Baptist Church|32.3503|-92.8226|baptist|730 Sand Hill Rd|Quitman|LA|71268|(318) 259-8203|https://local.yahoo.com/info-18302639-sandhill-baptist-church-quitman
+o66427585920439|New Life Assembly of God|32.4625|-92.1604|pentecostal|2408 Jonesboro Rd|West Monroe|LA|71292|(318) 388-0543|http://www.ag.org/
+o66482882865889|Covenant Worship Center|32.1029|-92.0800||237 Hill St|Columbia|LA|71418|(318) 649-9000
+o66616238377105|Mt Pisgah Baptist Church|32.8980|-92.6024|baptist|138 Walter Rd|Spearsville|LA|71277|(318) 778-4412
+o67920651516614|First Baptist Church|32.2407|-92.7175|baptist|500 S Cooper Ave|Jonesboro|LA|71251|(318) 259-4467|http://www.fbcjonesboro.net/
+o69087217875137|Lone Wa Worship Center|32.5251|-92.0867||3027 Breard St|Monroe|LA|71201|(318) 322-5700|https://www.lonewa.org/
+o70311971142537|Lighthouse Baptist Church|32.4952|-92.0439|baptist|300 Fontana Rd|Monroe|LA|71203|(318) 343-3878
+o70621843160845|True Vine Church of Arcadia|32.5544|-92.9296||2233 Gum St|Arcadia|LA|71001
+o70951916851027|Shiloh Baptist Church|32.8189|-92.6585|baptist||Bernice|LA
+o71322097482494|Hodge Baptist Church|32.3550|-92.7318|baptist|523 Brooks Chapel Rd|Quitman|LA|71268|(318) 259-4150
+o72039047049707|Resurrection Church|32.5023|-92.1309||603 N 4th St|West Monroe|LA|71291|(318) 855-3854
+o72508474094162|First West|32.5009|-92.1283||311 Mill St|West Monroe|LA|71291|(318) 322-5104|https://firstwest.cc/
+o73192787950556|Shady Grove Baptist Church|32.1856|-92.8594|baptist|120 Cabin Creek Rd|Saline|LA|71070|(318) 259-9499|https://www.churchunion.us/company-shady-grove-baptist-church-in-saline-la-122288
+o74169309794568|New Bright Star Baptist Church|32.4716|-92.0993|baptist|909 Wilson St|Monroe|LA|71202|(318) 388-1857
+o74389286176747|Paron Baptist Church|32.6909|-92.0703|baptist|676 Highway 2|Sterlington|LA|71280|(318) 726-5432
+o74587458861095|Church of Christ|32.5537|-92.9267|churchofchrist|2167 Cypress St|Arcadia|LA|71001|(318) 263-8675|http://arcadiacoc.com/
+o75868201103635|Pine Grove Baptist Church|32.5475|-92.5578|baptist|470 Par Rd 442|Ruston|LA|71227|(318) 768-2148
+o76830251356340|Pilgrim Rest Baptist Church - East Hodge|32.2764|-92.7166|baptist|1712 Church St|East Hodge|LA|71247|(318) 259-4758|http://pilgrimrestbaptistchurch13.placeweb.site
+o77106312209541|Sharon Baptist Church|32.8074|-92.6595|baptist|3002 Roberson St|Bernice|LA|71222|(318) 353-6496
+o7804877938536|Fishnet|32.4142|-92.3488||4401 Highway 34|West Monroe|LA|71292|(318) 249-4367|https://www.paypal.com/paypalme/FishNetWorshipCenter
+o78094137799038|Briarwood Baptist Church|32.1166|-92.9867|baptist||Saline|LA||(318) 576-3515|https://podpoint.com/briarwood-baptist-church-podcast
+o78377057436931|Christian Life Church|32.4918|-92.0381|pentecostal|6680 Frontage Rd|Monroe|LA|71202|(318) 343-8946|https://www.clcmonroe.org
+o7849579507278|West Ouachita Church of Christ|32.5170|-92.2304|churchofchrist|7486 Cypress St|West Monroe|LA|71291|(318) 397-1072|http://www.church-of-christ.org/
+o78831076143118|Sweet Home Baptist Church|32.2464|-92.7097|baptist|129 Talbot St|Jonesboro|LA|71251|(318) 259-4847|http://www.churchfinder.com/churches/la/jonesboro/sweet-home-baptist-church
+o79177731179742|New Nature Ministries Church|32.5077|-92.6751|baptist|3018 W California Ave|Ruston|LA|71270
+o80081655006855|St John Baptist Church|32.5345|-92.6767|baptist|953-1063 W Martin Luther King Jr Ave|Ruston|LA|71270|(318) 251-0684
+o80505298303067|Fission Student Ministry|32.5400|-92.0088|baptist|336 Rowland Rd|Monroe|LA|71203|(318) 343-1642|http://www.rrbcmonroe.com
+o82018374537667|New Hope|32.5638|-92.0659||3870 Old Sterlington Rd|Monroe|LA|71203|(318) 343-6242|https://cs5914106.churchspring.org/events/
+o82293086362609|Hurricane Creek Baptist Church|32.1178|-92.7617|baptist|4609 Highway 505|Dodson|LA|71422
+o83609465488101|Evening Star Baptist Church|32.0427|-92.1147|baptist|134 Elma Ln|Grayson|LA|71435|(318) 649-2878|http://www.sbcla.com
+o83662911436998|Bayou Oaks Baptist Church|32.5598|-92.0236|baptist|298 Joe White Rd|Monroe|LA|71203|(318) 343-3218|https://www.bayoaksbc.com/
+o85159247206892|Rocky Branch Baptist Church|32.5250|-92.2294|baptist||West Monroe|LA
+o85441480590390|Emmanuel Baptist Church|32.5528|-92.9229|baptist|2042 N Beech St|Arcadia|LA|71001|(318) 263-2131|http://emmanuel-baptist-church.com/
+o86360830011035|Mt Zillah Baptist Church|32.3566|-92.9298|baptist|215 Mount Zillah Rd|Bienville|LA|71008|(318) 385-9236
+o86593229955034|Triumph The Church And Kingdom Of God In Christ Of Ruston|32.4963|-92.6476||813 Highway 3061|Ruston|LA|71270|(318) 254-1112
+o87278739746756|Presbytery of the Pines|32.5298|-92.6367||212 N Bonner St|Ruston|LA|71270|(318) 255-6177|http://www.pinespby.org/
+o87823178958129|Brownville Baptist Church|32.0767|-92.0780|baptist|156 Brownville Church Rd|Columbia|LA|71418|(318) 649-0299|https://brownville-baptist-church.hub.biz
+o88729092026381|Beth Eden Baptist Church|32.5027|-92.0925|baptist|1800 Millhaven Rd|Monroe|LA|71201|(318) 325-0187|https://boatmanlearning.com
+o89215094454493|Family Center Church|32.5322|-92.0309||222 Old Bastrop Rd|Monroe|LA|71203
+o90327372065912|Greater Faith Church|32.5096|-92.1110||1018 Breard St|Monroe|LA|71201
+o90818094795283|Springhill CME Church|32.5065|-92.6783||146 Christian Methodist Road|Ruston|LA|71068|(318) 894-3220|http://cmespringhill.org/
+o90930428243429|Pine Grove Church|32.5352|-92.0815||4300 Loop Rd|Monroe|LA|71201|(318) 325-7719
+o91470489685345|Life Church of Columbia|32.1131|-92.0639||4960 LA-4|Columbia|LA|71418|(318) 649-6506|http://www.lifechurchofcolumbia.org
+o93435739488170|King Oaks Church of Christ|32.4864|-92.1021|churchofchrist|1309 S 2nd St|Monroe|LA|71202|(318) 322-1946|http://www.church-of-christ.org
+o93655376091954|Calvary Tabernacle Assembly|32.0438|-92.1145|pentecostal|9321 US-165|Grayson|LA|71435|(318) 649-6408|https://calvary-tabernacle-assembly-of-god-la.hub.biz/
+o94316798883450|Old Bethel Baptist Church|32.0346|-92.1415|baptist|1469 Highway 547|Clarks|LA|71415|(318) 649-0181
+o95007215310776|Mt Tabor Baptist Church|32.8283|-92.6735|baptist|216 Watley Rd|Bernice|LA|71222|(318) 285-5500
+o95104517126495|First Monroe|32.5290|-92.0987|baptist|2470 Tower Dr|Monroe|LA|71201|(318) 325-3126|https://linktr.ee/FirstMonroe
+o9619881954962|Beulah Baptist Church|32.9044|-92.5009|baptist|585 Beulah Church Rd|Farmerville|LA|71241|(318) 368-2369|http://BBCFarmerville.com/
+o98127476393022|Highway Chapel Church of God|32.3025|-92.7005|pentecostal|6201 Quitman Hwy|Quitman|LA|71268|(318) 259-7052|https://twitter.com/highwaychapel
+o9823782204567|Grace Covenant Baptist Church|32.5127|-92.1251|baptist|224 Auburn Ave|Monroe|LA|71201|(318) 330-2241|http://www.gracecovenantbaptist.com/
+o98529336323787|Homer Church of Christ|32.7171|-92.5843|churchofchrist||Homer|LA||(318) 927-2200|http://www.homerchurchofchrist.org/
+r11802183|Highland Baptist Church|32.5303|-92.1630|baptist|1509 Arkansas Rd|West Monroe|LA|71291|(318) 396-1271|http://highwest.net/
+r20086791|Grace Methodist Church|32.5666|-92.6440|methodist|3401 North Trenton Street|Ruston|LA|71270|(318) 255-2211|http://www.graceruston.org/
 r21502034|Ouachita Baptist Church|32.4369|-92.2148|baptist|824 Cheniere Dam Road|West Monroe|LA|71292|(318) 387-6372|https://www.ouachitabaptist.org/|Su 09:45 "Sunday school"; Su 10:45,17:30; We 17:15 "evening dinner"; We 18:45
-w1038364451|Fair Park Baptist Church|32.5502|-92.1512|baptist|4412 Whites Ferry Road|West Monroe|LA|71291
+w1038364451|Fair Park Baptist Church|32.5502|-92.1512|baptist|4412 Whites Ferry Road|West Monroe|LA|71291|(318) 396-6306|http://www.fairparkwm.com/
 w1053629161|The Light of the World Church|32.5193|-92.1456||105 Flanagan Street|West Monroe|LA|71291||https://www.tlotw.org/
 w1068680460|Mount Sinai Church|32.9196|-92.8960|||Homer|LA
 w1072470536|Miracle Temple Church of God in Christ|32.5127|-92.6304|pentecostal|1405 South Farmerville Street|Ruston|LA|71270
-w1074353027|Saint Peter Baptist Church|32.5051|-92.5736|baptist||Ruston|LA
-w1074353066|Longstraw Baptist Church|32.4953|-92.5483|baptist||Choudrant|LA
+w1074353027|Saint Peter Baptist Church|32.5051|-92.5736|baptist|404 Longstraw Rd|Ruston|LA|71270|(318) 251-1427|http://www.stpeterbaptistchurch.com
+w1074353066|Longstraw Baptist Church|32.4953|-92.5483|baptist|1799 Styles Ranch Rd|Choudrant|LA|71227|(318) 768-4298|http://longstraw.org/
 w1074970226|Saint Thomas Aquinas Catholic Church|32.5235|-92.6504|catholic|810 Carey Avenue|Ruston|LA|71270|(318) 255-2870|https://stthomasaquinasruston.com/
-w1074973391|Pilgrim Rest Baptist Church|32.5226|-92.6464|baptist||Ruston|LA
-w1074973394|Mays Chapel Christian Methodist Episcopal Church|32.5220|-92.6450|methodist||Ruston|LA
-w1075135332|China Grove Church|32.5247|-92.6343||406 Vernon Street|Ruston|LA|71270|||Su 10:30
-w1075238023|Lifepoint Church|32.5006|-92.6357|pentecostal||Ruston|LA
+w1074973391|Pilgrim Rest Baptist Church|32.5226|-92.6464|baptist|622 W Line Ave|Ruston|LA|71270|(318) 255-2885|http://www.pilgrimrestbaptistchurch.org
+w1074973394|Mays Chapel Christian Methodist Episcopal Church|32.5220|-92.6450|methodist|601 W Line Ave|Ruston|LA|71270|(318) 255-4676
+w1075135332|China Grove Church|32.5247|-92.6343||406 Vernon Street|Ruston|LA|71270|(318) 202-3780||Su 10:30
+w1075238023|Lifepoint Church|32.5006|-92.6357|pentecostal|2505 S Vienna St|Ruston|LA|71270|(318) 255-2993|http://mylp.church/
 w1075238063|Southside Baptist Church|32.5114|-92.6362|baptist||Ruston|LA
 w1079313518|Jesus the Good Shepherd Catholic Church|32.5453|-92.1159|catholic|2510 Emerson Street|Monroe|LA|71201|(318) 325-7549|https://www.jgschurch.org/
 w1079315731|Little Flower of Jesus Catholic Church|32.5019|-92.0955|catholic|600 South 16th Street|Monroe|LA|71201|(318) 322-1224|https://www.littleflowercatholicchurch.org/
 w1079316802|Our Lady of Fatima Catholic Church|32.5237|-92.0834|catholic|3205 Concordia Street|Monroe|LA|71201|(318) 325-7595|https://www.olfmonroe.org/
-w1080978715|Our Lady of Perpetual Help Catholic Church|32.7734|-92.3990|catholic|600 East Water Street|Farmerville|LA|71241|(318) 368-9239
+w1080978715|Our Lady of Perpetual Help Catholic Church|32.7734|-92.3990|catholic|600 East Water Street|Farmerville|LA|71241|(318) 368-9239|http://ourladyofperpetualhelpchurch.com/
 w1080980209|Saint Lucy Catholic Church|32.2703|-92.7258|catholic|1100 South 2nd Street|Hodge|LA|71247|(318) 259-2326|https://www.stlucyhodge.org/
 w1119148441|Oak Grove Cumberland Presbyterian Church|32.4980|-92.8686|presbyterian||Arcadia|LA
-w1119148465|Saline Ridge Baptist Church|32.4837|-92.9140|baptist|Saline Ridge Church Road|Arcadia|LA|71001
-w1120601371|The Gathering|32.5186|-92.1956||207 Defreese Road|West Monroe|LA|71291||https://www.thegatheringwm.com|Su 09:30-12:00, We 17:30-20:00
+w1119148465|Saline Ridge Baptist Church|32.4837|-92.9140|baptist|Saline Ridge Church Road|Arcadia|LA|71001|(318) 263-9863
+w1120601371|The Gathering|32.5186|-92.1956||207 Defreese Road|West Monroe|LA|71291|(318) 325-6083|https://www.thegatheringwm.com|Su 09:30-12:00, We 17:30-20:00
 w1120601373|Community Baptist Church|32.5177|-92.1940|baptist|164 Defreese Road|West Monroe|LA|71291|(318) 396-1389|https://www.cbcwm.net/
 w1150722683|Liberty Grove Church of God|32.4303|-92.2521|pentecostal|504 Marion Sims Road|West Monroe|LA|71292|(318) 325-4464|https://www.libertygrovecog.com/|Su 10:00, 18:00; We 18:00
 w1171051336|Alabama Baptist Church|32.5849|-92.8813|baptist|16061 Highway 151|Arcadia|LA|71001|(318) 263-2438|https://alabamabaptistchurch.org/
-w1204075079|Corinth Baptist Church|32.7294|-92.7871|baptist||Bernice|LA
+w1204075079|Corinth Baptist Church|32.7294|-92.7871|baptist|4327 LA-545|Bernice|LA|71235|(318) 777-3759|https://corinthonline.org
 w1220650572|First Baptist Church|32.5907|-92.6477|baptist||Vienna|LA
-w1221443341|Barnet Springs Baptist Church|32.5125|-92.6770|baptist||Ruston|LA
+w1221443341|Barnet Springs Baptist Church|32.5125|-92.6770|baptist|1601 S Barnett Springs St|Ruston|LA|71270|(318) 255-3745|https://linktr.ee/thesprings.life
 w1221443342|University Baptist Church|32.5101|-92.6722|baptist||Ruston|LA
-w1221445875|Cypress Springs Missionary Baptist Church|32.5196|-92.6662|baptist||Ruston|LA
-w1221629566|Grace Baptist Church|32.5609|-92.6418|baptist||Ruston|LA
+w1221445875|Cypress Springs Missionary Baptist Church|32.5196|-92.6662|baptist|1040 Saratoga St|Ruston|LA|71270
+w1221629566|Grace Baptist Church|32.5609|-92.6418|baptist|2808 N Trenton St|Ruston|LA|71270|(318) 245-9396|http://www.gracebaptistofruston.org/
 w1221919535|Ruston Church of God in Christ|32.5132|-92.6431|pentecostal||Ruston|LA
-w1223090699|Ruston Church of Christ|32.5413|-92.6657|churchofchrist||Ruston|LA
+w1223090699|Ruston Church of Christ|32.5413|-92.6657|churchofchrist|2300 Woodward Ave|Ruston|LA|71270|(318) 255-0417|http://www.rustonchurchofchrist.org/
 w1224662562|Bethel Baptist Church|32.4980|-92.6411|baptist||Ruston|LA
-w1227035362|First Pentecostal Church|32.5545|-92.6263|pentecostal||Ruston|LA
-w1227718028|Northside Church of Christ|32.5488|-92.6398|churchofchrist|1804 North Trenton Street|Ruston|LA|71270
-w1232533986|Calvary Baptist Church|32.5863|-92.6486|baptist||Vienna|LA
-w1252678934|Lewis Temple Christian Methodist Episcopal Church|32.5269|-92.7139|methodist||Grambling|LA
-w1254522208|First Baptist Church|32.5277|-92.5159|baptist|117 Green Street|Choudrant|LA|71227
-w1254522209|Choudrant Community Church|32.5290|-92.5162|nondenom||Choudrant|LA
-w1264386077|Christ Church|32.5444|-92.6170||1701 Celebrity Drive|Ruston|LA|71270
+w1227035362|First Pentecostal Church|32.5545|-92.6263|pentecostal|2020 Goodwin Rd|Ruston|LA|71270|(318) 255-6974|http://www.upci.org
+w1227718028|Northside Church of Christ|32.5488|-92.6398|churchofchrist|1804 North Trenton Street|Ruston|LA|71270|(318) 255-1140|http://www.church-of-christ.org
+w1232533986|Calvary Baptist Church|32.5863|-92.6486|baptist|5200 Highway 167|Vienna|LA|71270|(318) 255-3594|http://www.calvaryruston.org/
+w1252678934|Lewis Temple Christian Methodist Episcopal Church|32.5269|-92.7139|methodist|301 Main St|Grambling|LA|71245|(318) 247-3793|https://giv.li/vcla49
+w1254522208|First Baptist Church|32.5277|-92.5159|baptist|117 Green Street|Choudrant|LA|71227|(318) 768-2165|http://fbcchoudrant.com
+w1254522209|Choudrant Community Church|32.5290|-92.5162|nondenom|117 Oak St|Choudrant|LA|71227|(318) 768-2165|http://www.fbcchoudrant.org/
+w1264386077|Christ Church|32.5444|-92.6170||1701 Celebrity Drive|Ruston|LA|71270|(318) 387-7035
 w1264549953|Faith Church Ruston|32.5460|-92.6291||1507 Goodwin Road|Ruston|LA|71270
-w1272104801|Antioch Baptist Church|32.5117|-92.0945|baptist||Monroe|LA
-w1287822742|Hopewell Baptist Church|32.6959|-92.6491|baptist||Dubach|LA
-w1299066519|New Hope Baptist Church|32.5151|-92.6415|baptist|302 West Vaughn Avenue|Ruston|LA|71270
+w1272104801|Antioch Baptist Church|32.5117|-92.0945|baptist|310 S 24th St|Monroe|LA|71201|(318) 325-8065|http://www.antioch-church.org
+w1287822742|Hopewell Baptist Church|32.6959|-92.6491|baptist|7657 Fellowship Rd|Dubach|LA|71235|(318) 777-8307|http://www.hopewellbaptistchurch.org
+w1299066519|New Hope Baptist Church|32.5151|-92.6415|baptist|302 West Vaughn Avenue|Ruston|LA|71270|(318) 255-5581|https://www.chamberofcommerce.com/.../2516520-new-hope-baptist-church
 w1300625631|Greenwood Church|32.5982|-92.6959|||Vienna|LA
-w1301677542|Farmerville First Assembly|32.7657|-92.4104|pentecostal|920 South Main Street|Farmerville|LA|71241
-w1304808664|Pleasant Hill Baptist Church|32.6801|-92.2018|baptist|10267 Highway 143|Farmerville|LA|71241
+w1301677542|Farmerville First Assembly|32.7657|-92.4104|pentecostal|920 South Main Street|Farmerville|LA|71241|(318) 368-8466|http://www.farmervillefirstassembly.org/_index.php
+w1304808664|Pleasant Hill Baptist Church|32.6801|-92.2018|baptist|10267 Highway 143|Farmerville|LA|71241|(318) 726-6653
 w1311647494|Little Hope Church|32.9945|-92.6019|||Spearsville|LA
 w1311727747|Evergreen Church|32.9937|-92.6963|||Junction City|LA
-w1312729847|Pine Grove Church|32.7943|-92.6310|||Bernice|LA
-w1312732506|Connect Point Church|32.8121|-92.6571||212 Walnut Street|Bernice|LA|71222
+w1312729847|Pine Grove Church|32.7943|-92.6310|baptist|1187 Pine Grove Church Rd|Bernice|LA|71222|(318) 285-4700|https://louisianabaptists.org/church/pine-grove-baptist-church-bernice
+w1312732506|Connect Point Church|32.8121|-92.6571||212 Walnut Street|Bernice|LA|71222|(318) 285-9657|http://myconnectpoint.net
 w1313014230|Millard Hill Church|32.7108|-92.4412|||Farmerville|LA
 w1313044953|Antioch Church of Christ|32.9688|-92.5942|churchofchrist||Spearsville|LA
-w1313045991|Mount Union Church|32.9334|-92.5562|||Spearsville|LA
+w1313045991|Mount Union Church|32.9334|-92.5562|baptist|2736 LA-15|Spearsville|LA|71277|(318) 778-0336
 w1313130640|Liberty Church|32.9315|-92.5301|||Spearsville|LA
 w1313424155|Sweet Lily Primitave Baptist Church|32.8595|-92.3342|baptist||Farmerville|LA
-w1314064641|Mount Ararat Church|32.7131|-92.1187|||Sterlington|LA
-w1314072686|Paron Church|32.7056|-92.1077||676 Highway 2|Sterlington|LA|71280
+w1314064641|Mount Ararat Church|32.7131|-92.1187|baptist|184 Mount Ararat Rd|Sterlington|LA|71280|(318) 450-8602
+w1314072686|Paron Church|32.7056|-92.1077|baptist|676 Highway 2|Sterlington|LA|71280|(318) 726-5432|http://paronbc.org/
 w1314072751|First United Church|32.7023|-92.1050|||Sterlington|LA
 w1314201620|Spencer Baptist Church|32.7429|-92.1324|baptist|5764 Highway 143|Sterlington|LA|71280
-w1314574612|Haile Baptist Church|32.8305|-92.1434|baptist|251 Haile Baptist Church Road|Marion|LA|71260
-w1314574632|Haile Church of Christ|32.8292|-92.1464|churchofchrist|3356 Highway 143|Marion|LA|71260
-w1314597776|Liberty Baptist Church|32.8220|-92.1858|baptist|325 Liberty Baptist Church Road|Marion|LA|71260
+w1314574612|Haile Baptist Church|32.8305|-92.1434|baptist|251 Haile Baptist Church Road|Marion|LA|71260|(318) 608-2122
+w1314574632|Haile Church of Christ|32.8292|-92.1464|churchofchrist|3356 Highway 143|Marion|LA|71260|(318) 292-4567|https://www.lads2leaders.com/
+w1314597776|Liberty Baptist Church|32.8220|-92.1858|baptist|325 Liberty Baptist Church Road|Marion|LA|71260|(318) 292-4177
 w1314825117|Union Primative Baptist Church|32.8522|-92.1815|baptist|233 Union Church Road|Marion|LA|71260
 w1315313085|Spring Hill Church|32.5993|-92.3206|||Monroe|LA
-w1315315096|Aulds Chapel|32.5810|-92.3428|||Calhoun|LA
+w1315315096|Aulds Chapel|32.5810|-92.3428|nondenom|174 Aulds Chapel Rd|Calhoun|LA|71234|(318) 644-5632|http://www.auldschapel.com/
 w1315324369|Pleasant Hill Church|32.8585|-92.5201|||Bernice|LA
-w1315434745|Dean Baptist Church|32.9038|-92.1476|baptist|2309 Dean Church Road|Marion|LA|71260
-w1315459634|Litroe Church of God in Christ|32.9820|-92.1926|pentecostal|357 Riley Trestle Road|Marion|LA|71260
+w1315434745|Dean Baptist Church|32.9038|-92.1476|baptist|2309 Dean Church Road|Marion|LA|71260|(318) 292-4463
+w1315459634|Litroe Church of God in Christ|32.9820|-92.1926|pentecostal|357 Riley Trestle Road|Marion|LA|71260|(318) 292-4590
 w1315474684|Saint Paul No. 1 Missionary Baptist Church|32.9423|-92.2068|baptist|858 Van Hunt Road|Marion|LA|71260
-w1315667975|First Baptist Church|32.9036|-92.2415|baptist|3097 Taylor Street|Marion|LA|71260
-w1315667978|Marion United Methodist Church|32.9027|-92.2414|methodist||Marion|LA
-w1315671238|Marion Baptist Church|32.8974|-92.2348|baptist|671 Main Street|Marion|LA|71260
-w1315829675|Crestview Baptist Church|32.7681|-92.3864|baptist||Farmerville|LA
+w1315667975|First Baptist Church|32.9036|-92.2415|baptist|3097 Taylor Street|Marion|LA|71260|(318) 292-5411|http://www.abc-usa.org
+w1315667978|Marion United Methodist Church|32.9027|-92.2414|methodist|3127 Taylor St|Marion|LA|71260|(318) 292-5362|http://www.umc.org
+w1315671238|Marion Baptist Church|32.8974|-92.2348|baptist|671 Main Street|Marion|LA|71260|(318) 292-4565|http://www.marionbaptistchurch.org/
+w1315829675|Crestview Baptist Church|32.7681|-92.3864|baptist|1108 Sterlington Hwy|Farmerville|LA|71241|(318) 368-3300|http://crestview.net/
 w1315838876|Marion Memorial Methodist Church|32.9017|-92.2408|methodist|447 Main Street|Marion|LA|71260
 w1316149007|Fairview Church|32.8779|-92.2926|||Marion|LA
 w1316809536|Mt Ararat Baptist Church|32.6547|-92.3422|baptist|798 Highway 552|Downsville|LA|71234
 w1316813828|Providence Church|32.6607|-92.2786||2396 Highway 552|Downsville|LA|71234
 w1319463482|Bethel Temple Pentecostal Church|32.9374|-92.2404|pentecostal|2144 Highway 33|Marion|LA|71260
 w1319466427|Deliverance Temple Church|32.9480|-92.2418|pentecostal|178 Less Ferguson Road|Marion|LA|71260
-w1328662349|Riverside Missionary Baptist Church|32.5032|-92.0706|baptist|2601 Powell Avenue|Monroe|LA|71203||https://riversidemissionarybc.org/
-w1328664269|New Tabernacle Baptist Church|32.5085|-92.1127|baptist|810 Breard Street|Monroe|LA|71201||https://newtabernaclebc.com/
-w1328664271|Allen Chapel African Methodist Episcopal Church|32.5116|-92.1119|methodist|510 North 11th Street|Monroe|LA|71201
-w1328664273|Zion Traveler Baptist Church|32.5053|-92.1075|baptist|200 South 11th Street|Monroe|LA|71201
-w1328666213|Mount Zion Baptist Church|32.5130|-92.1029|baptist||Monroe|LA
-w1328666214|Liberty Hill Baptist Church|32.5095|-92.0997|baptist|217 Liberty Hill Street|Monroe|LA|71201
-w1329516838|Wesley Chapel United Methodist Church|32.4681|-92.6886|methodist||Ruston|LA
-w1329644298|Mount Zion Baptist Church|32.5308|-92.7345|baptist||Grambling|LA
+w1328662349|Riverside Missionary Baptist Church|32.5032|-92.0706|baptist|2601 Powell Avenue|Monroe|LA|71203|(318) 322-0684|https://riversidemissionarybc.org/
+w1328664269|New Tabernacle Baptist Church|32.5085|-92.1127|baptist|810 Breard Street|Monroe|LA|71201|(318) 325-2773|https://newtabernaclebc.com/
+w1328664271|Allen Chapel African Methodist Episcopal Church|32.5116|-92.1119|methodist|510 North 11th Street|Monroe|LA|71201|(318) 323-6382|http://www.jacksonstr.com
+w1328664273|Zion Traveler Baptist Church|32.5053|-92.1075|baptist|200 South 11th Street|Monroe|LA|71201|(318) 323-5983
+w1328666213|Mount Zion Baptist Church|32.5130|-92.1029|baptist|211 Mt Zion St|Monroe|LA|71201|(318) 323-1041|https://www.mtzionbaptistchurchmonroe.org/connect-with-us
+w1328666214|Liberty Hill Baptist Church|32.5095|-92.0997|baptist|217 Liberty Hill Street|Monroe|LA|71201|(318) 325-4378
+w1329516838|Wesley Chapel United Methodist Church|32.4681|-92.6886|methodist|4330 Highway 818|Ruston|LA|71270|(318) 513-2233|http://www.umc.org
+w1329644298|Mount Zion Baptist Church|32.5308|-92.7345|baptist|2586 LA-150|Grambling|LA|71245|(318) 247-6484|https://www.eventseeker.com/venue/1141200-mt-zion-baptist-church-grambling
 w1331221282|Ephesus Primitive Baptist Church|32.5307|-92.5717|baptist||Ruston|LA
-w1332131132|First Methodist Church|32.5005|-92.1456|methodist||Monroe|LA
-w1332420640|Olive Branch Baptist Church|32.5152|-92.1459|baptist||West Monroe|LA
-w1332475886|McClendon Baptist Church|32.5013|-92.1617|baptist||West Monroe|LA
-w1332476990|Seigle Community Baptist Church|32.4911|-92.1712|baptist||Monroe|LA
-w1332477490|Bethel Baptist Church of West Monroe|32.4865|-92.1759|baptist||Monroe|LA
-w1332477776|West Monroe Methodist Protestant Church|32.4855|-92.1752|methodist||Monroe|LA
-w1332943090|North Hodge Church of God|32.2912|-92.7062|pentecostal||North Hodge|LA||||Su 10:30, 18:00; We 18:30
-w1333827258|Springhill Baptist Church|32.4755|-92.7763|baptist||Simsboro|LA
+w1332131132|First Methodist Church|32.5005|-92.1456|methodist|1411 Glenwood Dr|Monroe|LA|71291|(318) 387-0511|http://www.fmcwm.org/
+w1332420640|Olive Branch Baptist Church|32.5152|-92.1459|baptist|110 Short Jackson St|West Monroe|LA|71291|(318) 322-7212|https://olive-branch-baptist-church-la.hub.biz/
+w1332475886|McClendon Baptist Church|32.5013|-92.1617|baptist|206 Downing Pines Rd|West Monroe|LA|71292|(318) 322-2782|http://mcclendonbaptist.com/
+w1332476990|Seigle Community Baptist Church|32.4911|-92.1712|baptist|110 Short Pink St|Monroe|LA|71292|(318) 323-5565|http://www.yellowpages.com/west-monroe.../seigle-community-baptist-church...
+w1332477490|Bethel Baptist Church of West Monroe|32.4865|-92.1759|baptist|230 Washington St|Monroe|LA|71292|(318) 325-5981|http://www.bethel-church.net/
+w1332477776|West Monroe Methodist Protestant Church|32.4855|-92.1752|methodist|348 Washington St|Monroe|LA|71292|(318) 388-3036
+w1332943090|North Hodge Church of God|32.2912|-92.7062|pentecostal|5732 Quitman Hwy|North Hodge|LA|71268|(318) 259-7800|http://northhodgechurchofgod.com/|Su 10:30, 18:00; We 18:30
+w1333827258|Springhill Baptist Church|32.4755|-92.7763|baptist|727 Dicks Store Rd|Simsboro|LA|71275|(318) 247-8359|https://giv.li/mmy9y3
 w1333830531|Shady Grove Church|32.4776|-92.8450|||Arcadia|LA
-w1335773702|Rose of Sharon Baptist Church|32.5089|-92.1073|baptist||Monroe|LA
-w1336069715|Church of the Living God|32.4934|-92.0899||1605 Oaklawn Drive|Monroe|LA|71202
-w1336069716|Maranatha Baptist Church|32.4860|-92.0556|baptist|1898 Garrett Road|Monroe|LA|71202
-w1336071512|Peter Rock Baptist Church|32.4611|-92.1097|baptist||Monroe|LA
-w1336259108|Piney Grove Baptist Church|32.4986|-92.0954|baptist||Monroe|LA
-w1350838014|Pleasant Grove Baptist Church|32.5066|-92.4953|baptist||Choudrant|LA
-w1350838071|Mount Sinai Church|32.5713|-92.4703|||Choudrant|LA
-w1350838343|New Hope Baptist Church|32.6113|-92.4890|baptist||Choudrant|LA
-w1350838475|Macedonia Church|32.5544|-92.4318|||Choudrant|LA
+w1335773702|Rose of Sharon Baptist Church|32.5089|-92.1073|baptist|720 Adams St|Monroe|LA|71201|(318) 325-8177|https://rose-of-sharon-baptist-church-la-4.hub.biz/
+w1336069715|Church of the Living God|32.4934|-92.0899||1605 Oaklawn Drive|Monroe|LA|71202|(318) 323-7719
+w1336069716|Maranatha Baptist Church|32.4860|-92.0556|baptist|1898 Garrett Road|Monroe|LA|71202|(318) 345-1032|http://www.thebaptistsofmonroe.com/
+w1336071512|Peter Rock Baptist Church|32.4611|-92.1097|baptist|506 Benton Ave|Monroe|LA|71202|(318) 503-2298|https://peter-rock-baptist-church.hub.biz
+w1336259108|Piney Grove Baptist Church|32.4986|-92.0954|baptist|712 S 14th St|Monroe|LA|71202|(318) 387-1650|http://pineygrovebc.org
+w1350838014|Pleasant Grove Baptist Church|32.5066|-92.4953|baptist||Choudrant|LA|71227|(318) 680-9825
+w1350838071|Mount Sinai Church|32.5713|-92.4703||2269 LA-145|Choudrant|LA|71227|(318) 768-4571|http://sinai.church
+w1350838343|New Hope Baptist Church|32.6113|-92.4890|baptist|339 New Hope Rd|Choudrant|LA|71227|(318) 768-2720
+w1350838475|Macedonia Church|32.5544|-92.4318|baptist|489 E Sibley Rd|Choudrant|LA|71227|(318) 768-2021
 w1355088939|Antioch United Methodist Church|32.5861|-92.7433|methodist||Grambling|LA
 w1356841702|Walnut Creek Church|32.5529|-92.8069|||Simsboro|LA
 w136712351|Sterlington First Baptist Church|32.6842|-92.0548|baptist||Sterlington|LA
-w1372099073|North Crossings Church of God|32.5873|-92.0718|methodist|Venable Lane|Monroe|LA||||Su 10:00-11:00
-w1373496893|Liberty Hill Missionary Baptist Church|32.6295|-92.8032|baptist||Arcadia|LA
-w1379572815|First Methodist Church of Arcadia|32.5508|-92.9213|methodist|2122 Myrtle Street|Arcadia|LA|71001
-w1381715776|Simsboro Baptist Church|32.5342|-92.7876|baptist||Simsboro|LA
-w1381715784|Simsboro Grace Community Church|32.5318|-92.7814|methodist|9325 Highway 80|Simsboro|LA|71275
-w1382203647|First Pentecostal Church of Arcadia|32.5473|-92.9177|pentecostal|1595 1st Street|Arcadia|LA|71001
-w1382409312|Douglas United Methodist Church|32.5823|-92.5297|methodist||Choudrant|LA
+w1372099073|North Crossings Church of God|32.5873|-92.0718|methodist|Venable Lane|Monroe|LA|71203|(318) 388-6009|http://northcrossings.com/|Su 10:00-11:00
+w1373496893|Liberty Hill Missionary Baptist Church|32.6295|-92.8032|baptist|619 Liberty Hill Rd|Arcadia|LA|71275|(318) 777-8655|https://www.mapquest.com/.../liberty-hill-baptist-church-355010429
+w1379572815|First Methodist Church of Arcadia|32.5508|-92.9213|methodist|2122 Myrtle Street|Arcadia|LA|71001|(318) 263-2860|http://www.umc.org
+w1381715776|Simsboro Baptist Church|32.5342|-92.7876|baptist|133 Tiger Dr|Simsboro|LA|71275|(318) 247-6504|http://www.fbcsimsboro.org/
+w1381715784|Simsboro Grace Community Church|32.5318|-92.7814|methodist|9325 Highway 80|Simsboro|LA|71275|(318) 596-9444|http://www.globalmethodist.org/
+w1382203647|First Pentecostal Church of Arcadia|32.5473|-92.9177|pentecostal|1595 1st Street|Arcadia|LA|71001|(318) 263-8364|http://fpca.cc/
+w1382409312|Douglas United Methodist Church|32.5823|-92.5297|methodist|1642 Highway 821|Choudrant|LA|71270|(318) 768-2524|http://www.mydouglaschurch.org/
 w1382409565|Mount Pisgah Baptist Church|32.4960|-92.6049|baptist||Ruston|LA
 w1384351363|Trinity Baptist Church|32.4902|-92.1430|baptist||Monroe|LA
-w1384353607|The Living Gospel Church|32.4926|-92.1377|||Monroe|LA
+w1384353607|The Living Gospel Church|32.4926|-92.1377||700 Montgomery Ave|Monroe|LA|71292|(318) 388-2644|http://www.tlgwestmonroe.com/
 w1384353608|Freedom Bible Church Twin Cities|32.4918|-92.1391|nondenom||Monroe|LA
 w1384354254|The Well of Living Water|32.4881|-92.1608|||Monroe|LA
-w1384355935|Iglesia Evangélica Apóstoles y Profetas|32.4746|-92.1687|||Monroe|LA||||||es
-w1384417013|Saint Luke Missionary Baptist Church|32.4460|-92.2196|baptist||Monroe|LA
-w1384418078|Rescue Community Church|32.4734|-92.1561|baptist||Monroe|LA
-w1384418081|Apostolic Restoration Church|32.4624|-92.1589|pentecostal||Monroe|LA
+w1384355935|Iglesia Evangélica Apóstoles y Profetas|32.4746|-92.1687||506 Sandal St|Monroe|LA|71292|(318) 551-2458|https://www.youtube.com/@fredyalfaro4233|||es
+w1384417013|Saint Luke Missionary Baptist Church|32.4460|-92.2196|baptist|630 Tidwell Rd|Monroe|LA|71292|(318) 789-9655|http://www.stlukembcwm.com/
+w1384418078|Rescue Community Church|32.4734|-92.1561|baptist|1924 Jonesboro Rd|Monroe|LA|71292|(318) 322-2062|http://penielbaptishchurch.doodlekit.com/
+w1384418081|Apostolic Restoration Church|32.4624|-92.1589|pentecostal|108 W T Hemphill Dr|Monroe|LA|71292|(318) 387-3979|https://youtube.com/@apostolicrestorationchurch
 w1384418084|New Hope Worship Center|32.4644|-92.1622||133 Arrant Road|West Monroe|LA|71292
-w1384420679|Claiborne Methodist Church|32.5155|-92.1923|methodist||Claiborne|LA||||Mo-Fr 10:00-19:00
-w1384420681|Apostolic Church of The Lord Jesus Christ|32.5157|-92.2002|pentecostal||Claiborne|LA
+w1384420679|Claiborne Methodist Church|32.5155|-92.1923|methodist|5401 Cypress St|Claiborne|LA|71291|(318) 533-7166|http://umc.org|Mo-Fr 10:00-19:00
+w1384420681|Apostolic Church of The Lord Jesus Christ|32.5157|-92.2002|pentecostal|5898 Cypress St|Claiborne|LA|71291|(318) 397-2087|http://apostolicchurchofthelord.placeweb.site
 w1384420682|The Church Restore Everlasting Abundant Life Ministry|32.5218|-92.2021|||Claiborne|LA
-w1384420684|North Hills Church|32.5248|-92.1798|||Claiborne|LA
-w1384421569|Grambling Church of Christ|32.5237|-92.7063|churchofchrist||Grambling|LA
-w1384421570|Mount Olive Baptist Church of Grambling|32.5505|-92.7078|baptist||Grambling|LA
-w1384421571|Pleasant Hill Baptist Church|32.4823|-92.7295|baptist|1127 Mondy Road|Ruston|LA|71270
+w1384420684|North Hills Church|32.5248|-92.1798||2208 Wellerman Rd|Claiborne|LA|71291|(318) 396-1249|http://www.northhillschurch.cc/
+w1384421569|Grambling Church of Christ|32.5237|-92.7063|churchofchrist|146 King St|Grambling|LA|71245|(318) 247-8070|http://www.church-of-christ.org
+w1384421570|Mount Olive Baptist Church of Grambling|32.5505|-92.7078|baptist|571 Mt Olive Rd|Grambling|LA|71270|(318) 247-8484|http://mountolivebcgrambling.org/
+w1384421571|Pleasant Hill Baptist Church|32.4823|-92.7295|baptist|1127 Mondy Road|Ruston|LA|71270|(318) 247-6440
 w1384421572|Fellowship Baptist Church|32.5035|-92.8047|baptist||Simsboro|LA
-w1384422370|Mineral Springs Baptist Church|32.6399|-92.5781|baptist||Vienna|LA
+w1384422370|Mineral Springs Baptist Church|32.6399|-92.5781|baptist|118 Pea Ridge Rd|Vienna|LA|71235|(318) 225-2418|https://www.mineralspringsbaptistchurchdubach.com/
 w1384422844|Rock Corner Baptist Church|32.6414|-92.5374|baptist||Ruston|LA
 w1384422845|Mount Zion Church|32.6538|-92.4971|||Farmerville|LA
 w1384485071|First Church of the Nazarene|32.4711|-92.1136|nazarene||Monroe|LA
 w1384485072|Saint Paul United Methodist Church|32.4705|-92.1077|methodist||Monroe|LA
 w1384485073|Macedonia Seventh Day Adventist Church|32.4809|-92.1100|adventist||Monroe|LA
-w1384486341|The Lighthouse|32.4805|-92.1214|||Monroe|LA
-w1384486343|New Light Baptist Church|32.4844|-92.0972|baptist||Monroe|LA
+w1384486341|The Lighthouse|32.4805|-92.1214||513 Sunnyside St|Monroe|LA|71202|(318) 387-0686|http://www.lighthousemonroe.com/
+w1384486343|New Light Baptist Church|32.4844|-92.0972|baptist|1623 S 4th St|Monroe|LA|71202|(318) 322-4790|https://new-light-baptist-church-la-2.hub.biz/
 w1384486345|Saint James United Methodist Church|32.4940|-92.1035|methodist||Monroe|LA
 w1384486347|Saint Matthew Church of Christ|32.4969|-92.1046|churchofchrist||Monroe|LA
-w1384486348|Refuge Healing Church|32.4962|-92.1054|||Monroe|LA
-w1393150769|Trinity Baptist Church|32.5572|-92.9159|baptist|1498 Hazel Street|Arcadia|LA|71001
-w1393150774|New Hebron Baptist Church|32.5371|-92.9231|baptist|3599 Hazel Street|Arcadia|LA|71001
-w1393150779|First Baptist Church of Arcadia|32.5491|-92.9197|baptist|2249 Hazel Street|Arcadia|LA|71001
-w1393268170|Greater Free Gift Baptist Church|32.4418|-92.0886|baptist||Richwood|LA
-w1421183113|Zion Spring Baptist Church|32.5159|-92.0785|baptist||Monroe|LA
-w1421183114|Tried Stone Baptist Church|32.5165|-92.0810|baptist||Monroe|LA
-w1421183115|Saint Timothy Baptist Church|32.5094|-92.0833|baptist||Monroe|LA
-w1421183116|First Pilgrim Baptist Church|32.5082|-92.0839|baptist||Monroe|LA
-w1421183117|Saint Philip Missionary Baptist Church|32.5090|-92.0872|baptist||Monroe|LA
-w1421183119|Rose of Sharon Baptist Church|32.5106|-92.0823|baptist||Monroe|LA
-w1421185066|First Baptist Church|32.5132|-92.0872|baptist||Monroe|LA
-w1421185067|Bethel Baptist Church|32.5113|-92.0971|baptist||Monroe|LA
+w1384486348|Refuge Healing Church|32.4962|-92.1054||506 S 6th St|Monroe|LA|71202|(318) 387-6361
+w1393150769|Trinity Baptist Church|32.5572|-92.9159|baptist|1498 Hazel Street|Arcadia|LA|71001|(318) 263-2449
+w1393150774|New Hebron Baptist Church|32.5371|-92.9231|baptist|3599 Hazel Street|Arcadia|LA|71001|(318) 263-8760|http://www.newhebronbaptistchurch.com
+w1393150779|First Baptist Church of Arcadia|32.5491|-92.9197|baptist|2249 Hazel Street|Arcadia|LA|71001|(318) 263-8474|http://www.firstarcadia.org
+w1393268170|Greater Free Gift Baptist Church|32.4418|-92.0886|baptist|5510 US-165|Richwood|LA|71202|(318) 322-6092|http://www.greaterfreegift.org
+w1421183113|Zion Spring Baptist Church|32.5159|-92.0785|baptist|913 Powell Ave|Monroe|LA|71203|(318) 323-6163|http://www.zionsbconline.com
+w1421183114|Tried Stone Baptist Church|32.5165|-92.0810|baptist|3022 Bronson St|Monroe|LA|71201|(318) 387-0447|http://www.yellowpages.com/monroe-la/mip/tried-stone-baptist-church-14356855
+w1421183115|Saint Timothy Baptist Church|32.5094|-92.0833|baptist|1710 Canary St|Monroe|LA|71201|(318) 323-9837|http://timothybaptist.org
+w1421183116|First Pilgrim Baptist Church|32.5082|-92.0839|baptist|1901 Rogers St|Monroe|LA|71201|(318) 322-3441|https://first-pilgrim-baptist-church-la-1.hub.biz/
+w1421183117|Saint Philip Missionary Baptist Church|32.5090|-92.0872|baptist|1802 Swayze St|Monroe|LA|71201|(318) 323-3776|http://churchangel.com/
+w1421183119|Rose of Sharon Baptist Church|32.5106|-92.0823|baptist|716 Martin Luther King Junior Drive|Monroe|LA|71203|(318) 855-8391|http://roseofsharonbchurch.com
+w1421185066|First Baptist Church|32.5132|-92.0872|baptist|507 Swayze St|Monroe|LA|71201|(318) 322-8610|http://www.fmbcmonroe.org/
+w1421185067|Bethel Baptist Church|32.5113|-92.0971|baptist|200 S 22nd St|Monroe|LA|71201|(318) 322-0718|https://louisianabaptists.org/church/bethel-baptist-church-west-monroe
 w1450374169|Driskill Church|32.4151|-92.8945|||Arcadia|LA
-w1452415733|GracePoint Baptist Church|32.5369|-92.5755|baptist||Ruston|LA|||https://gracepointruston.com/
-w1458919170|Mount Tabor Church|32.7858|-92.4930|||Farmerville|LA
-w1459166011|Mount Harmony Baptist Church|32.5869|-92.5956|baptist|210 Mount Harmony Church Road|Ruston|LA|71270
-w1459373930|Bissic-Whittaker Christian Center|32.5296|-92.7140||230 Main Street|Grambling|LA|71245
-w1459375914|Saints Rest Church|32.5258|-92.4965|||Choudrant|LA
-w1459435001|Pleasant Grove Church|32.6704|-92.6227|||Dubach|LA
-w1459436054|First Baptist Church|32.6995|-92.6583|baptist||Dubach|LA
+w1452415733|GracePoint Baptist Church|32.5369|-92.5755|baptist|216 Rough Edge Rd|Ruston|LA|71270|(318) 251-3425|https://gracepointruston.com/
+w1458919170|Mount Tabor Church|32.7858|-92.4930|baptist|Mt. Tabor Baptist Church|Farmerville|LA|71222|(318) 368-9039
+w1459166011|Mount Harmony Baptist Church|32.5869|-92.5956|baptist|210 Mount Harmony Church Road|Ruston|LA|71270|(318) 251-2067
+w1459373930|Bissic-Whittaker Christian Center|32.5296|-92.7140||230 Main Street|Grambling|LA|71245|(318) 247-3888|https://grambling-christian-center.hub.biz/
+w1459375914|Saints Rest Church|32.5258|-92.4965|baptist|209 Walker Rd|Choudrant|LA|71227|(318) 768-2099|https://strestbcc.org/
+w1459435001|Pleasant Grove Church|32.6704|-92.6227|baptist|1270 Golf Course Rd|Dubach|LA|71235|(318) 548-0335|http://www.greaterpgbc.org/
+w1459436054|First Baptist Church|32.6995|-92.6583|baptist|7876 Hico St|Dubach|LA|71235|(318) 777-8193|https://www.fbcdubach.com/
 w1459436287|Union Baptist Church|32.6499|-92.6510|baptist|3324 Highway 167|Dubach|LA|71235
-w1465725023|Grace Community Church|32.2549|-92.7223|nondenom||Jonesboro|LA
+w1465725023|Grace Community Church|32.2549|-92.7223|nondenom|814 Pershing Hwy|Jonesboro|LA|71251|(318) 259-3648|http://gracejonesboro.com/
 w1465730941|Higher Praise Church of God in Christ|32.3083|-92.4450|pentecostal||Chatham|LA
-w1465730951|Chatham Baptist Church|32.3073|-92.4522|baptist||Chatham|LA
-w1474496015|Friendship Baptist Church|32.2393|-92.8886|baptist||Jonesboro|LA
+w1465730951|Chatham Baptist Church|32.3073|-92.4522|baptist|12118 LA-4|Chatham|LA|71226|(318) 249-2142|https://www.chathambaptist.org
+w1474496015|Friendship Baptist Church|32.2393|-92.8886|baptist|8000028000 LA-4|Jonesboro|LA|71008|(318) 259-9927|https://friendship-baptist-church-la-17.hub.biz/
 w1485159472|Baptist Collegiate Ministries|32.5305|-92.0756|baptist||Monroe|LA
-w1485160687|Greater New Antioch Baptist Church|32.5242|-92.0699|baptist||Monroe|LA
-w1485160691|Refuge Church|32.5233|-92.0697|methodist||Monroe|LA
-w1486967441|White's Ferry Road Church at University|32.5244|-92.0770|||Monroe|LA
-w1491680500|Fellowship Baptist Church|32.7300|-92.6233|baptist||Dubach|LA
-w1494427831|Cathedral of Praise Worship Center|32.5755|-92.6021|pentecostal|2877 Farmerville Highway|Ruston|LA|71270||https://cathedralofpraiseruston.com/|Su 10:30; We 18:00
-w1494491954|Quitman First Baptist Church|32.3497|-92.7229|baptist||Quitman|LA
-w1495774103|Dubach United Methodist Church|32.6998|-92.6559|methodist||Dubach|LA
+w1485160687|Greater New Antioch Baptist Church|32.5242|-92.0699|baptist|301 Sherrouse Ave|Monroe|LA|71203|(318) 855-6036
+w1485160691|Refuge Church|32.5233|-92.0697|methodist|401 Sherrouse Ave|Monroe|LA|71203|(318) 737-7939
+w1486967441|White's Ferry Road Church at University|32.5244|-92.0770|churchofchrist|3605 Desiard St|Monroe|LA|71203|(318) 343-3319|http://www.universitycc.net
+w1491680500|Fellowship Baptist Church|32.7300|-92.6233|baptist|6476 Highway 151|Dubach|LA|71235|(318) 777-3917|http://www.fellowshipbaptistchurchdubach.org/
+w1494427831|Cathedral of Praise Worship Center|32.5755|-92.6021|pentecostal|2877 Farmerville Highway|Ruston|LA|71270|(318) 251-8200|https://cathedralofpraiseruston.com/|Su 10:30; We 18:00
+w1494491954|Quitman First Baptist Church|32.3497|-92.7229|baptist|175 Brooks Chapel Rd|Quitman|LA|71268|(318) 259-6365|http://www.quitmanfirstbaptistchurch.com
+w1495774103|Dubach United Methodist Church|32.6998|-92.6559|methodist|144 Main St|Dubach|LA|71235|(318) 777-3966|https://www.la-umc.org
 w1531048993|Saint John Baptist Church|32.9400|-92.7080|baptist||Lillie|LA
 w1531085961|Sweet Union Church|32.9543|-92.5481|||Spearsville|LA
 w1531132914|Weldon Baptist Church|32.8608|-92.7263|baptist||Bernice|LA
 w1531132917|Wards Chapel Church of Christ|32.7933|-92.3240|churchofchrist||Farmerville|LA
-w1531306976|Saint Luke's Chapel|32.5189|-92.7140|episcopal|538 Main Street|Grambling|LA|71245||https://www.saintlukeschapel.org
-w1532884029|Christ Temple Baptist Church|32.5070|-92.7067|baptist|7349 Highway 80|Ruston|LA|71270
-w1553278741|Holy Trinity Greek Orthodox Church|32.5570|-92.6574|orthodox|2508 Kavanaugh Road|Ruston|LA|71270
-w1565871449|West Heights Missionary Baptist Church|32.4890|-92.1747|baptist||Claiborne|LA
-w276002989|Mt. Zion No. 2 Missionary Baptist Church|32.6659|-92.7420|baptist|113 California Plant Road|Dubach|LA|71235
+w1531306976|Saint Luke's Chapel|32.5189|-92.7140|episcopal|538 Main Street|Grambling|LA|71245|(318) 247-6669|https://www.saintlukeschapel.org
+w1532884029|Christ Temple Baptist Church|32.5070|-92.7067|baptist|7349 Highway 80|Ruston|LA|71270|(318) 274-0030|http://temple.life
+w1553278741|Holy Trinity Greek Orthodox Church|32.5570|-92.6574|orthodox|2508 Kavanaugh Road|Ruston|LA|71270|(318) 251-2549|https://holytrinityruston.org/
+w1565871449|West Heights Missionary Baptist Church|32.4890|-92.1747|baptist||Claiborne|LA|71292|(318) 323-4145|http://westheightsbaptistchurch.org
+w276002989|Mt. Zion No. 2 Missionary Baptist Church|32.6659|-92.7420|baptist|113 California Plant Road|Dubach|LA|71235|(318) 777-3300|http://mtzionnashville.org
 w322552936|Saint Paschal Catholic Church|32.5018|-92.1351|catholic|711 North 7th Street|West Monroe|LA|71291|(318) 323-1631|https://www.stpaschalchurch.org/
 w322552937|Memorial Presbyterian Church|32.5021|-92.1308|presbyterian||Monroe|LA
 w322552938|First Baptist Church|32.5016|-92.1290|baptist||Monroe|LA
-w484146741|New Rocky Valley Baptist Church|32.5292|-92.7168|baptist|2155 Martin Luther King Jr Avenue|Grambling|LA|71245
+w484146741|New Rocky Valley Baptist Church|32.5292|-92.7168|baptist|2155 Martin Luther King Jr Avenue|Grambling|LA|71245|(318) 247-6476|http://newrockyvalleybaptist.com
 w531370294|Awakening Collegiate Fellowship|32.5285|-92.6448||201 College Street|Ruston|LA|||https://latechawakening.org
 w531579765|New Living Word Ministry|32.5262|-92.6614||1900 West Barnett Springs Avenue|Ruston|LA|71270
-w532041385|Episcopal Church of the Redeemer|32.5246|-92.6524|episcopal|504 Tech Drive|Ruston|LA|71270||https://www.rustonredeemer.com|Su 08:15,10:30
+w532041385|Episcopal Church of the Redeemer|32.5246|-92.6524|episcopal|504 Tech Drive|Ruston|LA|71270|(318) 255-3925|https://www.rustonredeemer.com|Su 08:15,10:30
 w632581266|Saint Matthew Catholic Church|32.5013|-92.1153|catholic|121 Jackson Street|Monroe|LA|71201|(318) 323-8878|https://www.stmatthewmonroe.org/
-w675774517|Crossroads Baptist Church|32.7205|-92.2206|baptist|9027 Highway 143|Farmerville|LA|71241
-w675934113|Caney Lake Baptist Chuch|32.2919|-92.5119|baptist||Chatham|LA
+w675774517|Crossroads Baptist Church|32.7205|-92.2206|baptist|9027 Highway 143|Farmerville|LA|71241|(318) 726-5925|https://www.crbcfarmerville.church/
+w675934113|Caney Lake Baptist Chuch|32.2919|-92.5119|baptist|10030 Highway 4|Chatham|LA|71226|(318) 249-4373
 w676437277|Messiah Lutheran Church|32.5421|-92.0821|lutheran||Monroe|LA
 w676437278|The Eagles Nest Church|32.5418|-92.0960|||Monroe|LA
-w676437279|North Monroe Baptist Church|32.5678|-92.0709|baptist||Monroe|LA
+w676437279|North Monroe Baptist Church|32.5678|-92.0709|baptist|210 Finks Hideaway Rd|Monroe|LA|71203|(318) 343-4730|http://www.northmonroe.com/
 w676437283|Mount Pleasant Baptist Church|32.4987|-92.0961|baptist||Monroe|LA
-w735312682|Victory Baptist Church|32.5681|-92.0590|baptist|740 Finks Hideaway Road|Monroe|LA|71203
-w735312685|New Destiny Assembly of God|32.5566|-92.0295|pentecostal|1380 Finks Hideaway Road|Monroe|LA|71203||https://newdestinymonroe.com/
-w743158481|The Bridge Community Church|32.5321|-92.6442|nondenom||Ruston|LA
-w743164942|First Presbyterian Church|32.5301|-92.6363|presbyterian|212 North Bonner Street|Ruston|LA|71270
-w743532253|Emanuel Baptist Church|32.5348|-92.6213|baptist||Ruston|LA
-w743532255|Church of the Nazarene|32.5395|-92.6290|nazarene|701 Blondin Drive|Ruston|LA|71270
-w743532259|Temple Baptist Church|32.5387|-92.6579|baptist||Ruston|LA
-w743532260|First Assembly of God Church|32.5411|-92.6569|pentecostal||Ruston|LA
-w743532261|Cook Baptist Church|32.5504|-92.6566|baptist|2000 Cooktown Road|Ruston|LA|71270
-w743532263|Covenant Reformed Presbyterian Church|32.5518|-92.6565|presbyterian|2106 Cooktown Road|Ruston|LA|71270||https://covenantruston.com/
-w743532264|First Baptist Church Ruston|32.5272|-92.6403|baptist||Ruston|LA
-w743532265|The Bridge Community Church|32.5547|-92.6425|nondenom||Ruston|LA
+w735312682|Victory Baptist Church|32.5681|-92.0590|baptist|740 Finks Hideaway Road|Monroe|LA|71203|(318) 345-0943|http://www.vbcmonroe.com/
+w735312685|New Destiny Assembly of God|32.5566|-92.0295|pentecostal|1380 Finks Hideaway Road|Monroe|LA|71203|(318) 343-5185|https://newdestinymonroe.com/
+w743158481|The Bridge Community Church|32.5321|-92.6442|nondenom|500 W Georgia Ave|Ruston|LA|71270|(318) 254-7990|http://www.thebridge.cc
+w743164942|First Presbyterian Church|32.5301|-92.6363|presbyterian|212 North Bonner Street|Ruston|LA|71270|(318) 255-2542|http://rustonpres.org/
+w743532253|Emanuel Baptist Church|32.5348|-92.6213|baptist|1200 Farmerville Hwy|Ruston|LA|71270|(318) 255-0446|http://www.ebcruston.org/
+w743532255|Church of the Nazarene|32.5395|-92.6290|nazarene|701 Blondin Drive|Ruston|LA|71270|(318) 255-3901|http://www.nazarene.org
+w743532259|Temple Baptist Church|32.5387|-92.6579|baptist|1515 S Service Rd W|Ruston|LA|71270|(318) 255-3745|http://www.temple.life/
+w743532260|First Assembly of God Church|32.5411|-92.6569|pentecostal|1400 Woodward Ave|Ruston|LA|71270|(318) 255-8932|http://www.ag.org
+w743532261|Cook Baptist Church|32.5504|-92.6566|baptist|2000 Cooktown Road|Ruston|LA|71270|(318) 255-1318|http://www.cookbc.org/
+w743532263|Covenant Reformed Presbyterian Church|32.5518|-92.6565|presbyterian|2106 Cooktown Road|Ruston|LA|71270|(318) 255-6887|https://covenantruston.com/
+w743532264|First Baptist Church Ruston|32.5272|-92.6403|baptist|200 S Trenton St|Ruston|LA|71270|(318) 255-4628|http://Fbcruston.org/
+w743532265|The Bridge Community Church|32.5547|-92.6425|nondenom|2301 N Trenton St|Ruston|LA|71270|(318) 251-1951|http://www.thebridge.cc/
 w743532274|South Parkway Worship Center|32.4960|-92.6379|||Ruston|LA
-w743532278|Zion Traveler Baptist Church|32.5203|-92.6222|baptist||Ruston|LA
-w817892391|Saint Benedict the Black Catholic Church|32.5214|-92.7134|catholic|471 Main Street|Grambling|LA|71245|(318) 247-6734
+w743532278|Zion Traveler Baptist Church|32.5203|-92.6222|baptist|1201 Martin L King Dr|Ruston|LA|71270|(318) 255-0552|https://www.ziontravelerbaptistruston.com/
+w817892391|Saint Benedict the Black Catholic Church|32.5214|-92.7134|catholic|471 Main Street|Grambling|LA|71245|(318) 247-6734|http://www.dioshpt.org
 w817962284|James Ard Adventist Student Center|32.5264|-92.7180|adventist||Grambling|LA
 w966773235|Whites Ferry Road Church|32.5357|-92.1485|churchofchrist||West Monroe|LA
 w966774953|Christ Church|32.5200|-92.1461|pentecostal|208 Lincoln Street|West Monroe|LA|71291|(318) 387-7035|https://christchurch.la/im-new/west-monroe/
-w981858365|Ridge Avenue Baptist Church|32.5204|-92.1516|baptist|1009 Ridge Avenue|West Monroe|LA|71291|(318) 396-1116
+w981858365|Ridge Avenue Baptist Church|32.5204|-92.1516|baptist|1009 Ridge Avenue|West Monroe|LA|71291|(318) 396-1116|http://www.ridgeavenuebaptistchurch.org/
 w982920725|Beacon Church of Christ|32.4648|-92.1591|churchofchrist|2326 Jonesboro Road|West Monroe|LA|71292|(318) 323-2945
 w984010608|The Assembly|32.5121|-92.1603|pentecostal|102 Blanchard Drive|West Monroe|LA|71291|(318) 387-1500|https://theassembly.cc/|Su 09:00,11:00; We 18:30
 w984475957|Cypress Street Church|32.5114|-92.1351|pentecostal|1401 Cypress Street|West Monroe|LA|71291|(318) 323-2982|https://cypressstreet.church|Su 09:00-12:00, We 18:30-19:30

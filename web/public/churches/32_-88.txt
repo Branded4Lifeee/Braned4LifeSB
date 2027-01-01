@@ -1,16 +1,16 @@
-n13348593617|River Of Life|32.9733|-87.1746|||Brent|AL
-n13350365365|First Baptist Church of Akron|32.8779|-87.7445|baptist|7160 1st Avenue North|Akron|AL|35441|(205) 372-0833
-n13350368425|Greater Saint Paul Christian Methodist Episcopal Church|32.8753|-87.7420|methodist||Akron|AL||(205) 372-3633
-n13350368451|Akron Baptist Church|32.8755|-87.7388|baptist||Akron|AL
+n13348593617|River Of Life|32.9733|-87.1746||10325 US-82|Brent|AL|35042|(205) 926-7600
+n13350365365|First Baptist Church of Akron|32.8779|-87.7445|baptist|7160 1st Avenue North|Akron|AL|35441|(205) 372-0833|http://firstbaptistakron.org
+n13350368425|Greater Saint Paul Christian Methodist Episcopal Church|32.8753|-87.7420|methodist|3779 4th Ave S|Akron|AL|35441|(205) 372-3633
+n13350368451|Akron Baptist Church|32.8755|-87.7388|baptist|3590 4th Ave S|Akron|AL|35441
 n13350368453|Shekinah Glory Holiness Church|32.8756|-87.7377|pentecostal||Akron|AL
-n13353510828|New Life Baptist Church|32.9625|-87.1575|baptist||Centreville|AL
+n13353510828|New Life Baptist Church|32.9625|-87.1575|baptist||Centreville|AL||(205) 926-5803
 n13543506497|Consuming Fire Church|32.9691|-87.1826|||Brent|AL
-n13578110455|Moundville Church Of The Nazarene|32.9867|-87.6253|nazarene||Moundville|AL
+n13578110455|Moundville Church Of The Nazarene|32.9867|-87.6253|nazarene|39479 AL-69|Moundville|AL|35474|(501) 538-1841|https://linktr.ee/moundvillenaz
 n13759079070|Bethel Baptist Church|32.5906|-87.3406|baptist||Marion|AL
 n13759585003|Eoline Christian Church Of God Of Prophecy|32.9836|-87.1996|pentecostal||Brent|AL
 n13777569534|The Miracle House Of Prayer Church Inc.|32.9413|-87.6283|||Moundville|AL
 n13795490524|Friendship Missionary Baptist Church|32.8275|-87.7510|baptist||Akron|AL
-n13795754301|Bass Tabernacle|32.8336|-87.7406|methodist||Akron|AL
+n13795754301|Bass Tabernacle|32.8336|-87.7406|methodist|22890 County Road 32|Akron|AL|35441|(205) 372-0769|http://www.basstabernaclecme.org
 n13796573307|Praise And Worship Monistry|32.7173|-87.5774|||Greensboro|AL
 n14332435701|Christ's Temple Apostolic Chuch|32.8356|-87.8745|pentecostal||Eutaw|AL
 n14384502419|Freedom Rock Church|32.8969|-87.8637|||Eutaw|AL
@@ -18,7 +18,7 @@ n358905230|Aimwell Church|32.2299|-87.3483|||Boykin|AL
 n358905232|Aimwell Church|32.3551|-87.2039|||Selma|AL
 n358905334|Anne Manie Church|32.0535|-87.5392|||Pine Hill|AL
 n358905408|Antioch Church|32.0082|-87.0630|||Pine Apple|AL
-n358905413|Antioch Church|32.2379|-87.2358|||Boykin|AL
+n358905413|Antioch Church|32.2379|-87.2358|baptist|714 County Road 31|Boykin|AL|36767|(334) 996-9761|https://www.antioch-church.org
 n358905422|Antioch Methodist Church|32.5407|-87.4794|methodist||Uniontown|AL
 n358905573|Athens Baptist Church|32.2176|-87.2780|baptist||Boykin|AL
 n358905744|Baptist Retreat Church|32.7907|-87.7020|baptist||Akron|AL
@@ -34,12 +34,12 @@ n358907723|Canaan Cumberland Presbyterian Church|32.0572|-87.5449|presbyterian||
 n358908039|Cedar Grove Church|32.4101|-87.6125|||Uniontown|AL
 n358908044|Cedar Grove Church|32.4440|-87.0355|||Selma|AL
 n358908254|Central Baptist Church|32.4762|-87.2961|baptist||Marion|AL
-n358908310|Chalk Level African Methodist Episcopal Zion Church|32.2760|-87.8442|methodist||Linden|AL
+n358908310|Chalk Level African Methodist Episcopal Zion Church|32.2760|-87.8442|methodist|27360 Al Highway 69|Linden|AL|36782|(334) 295-5267
 n358908427|Cheerful Church Number 2|32.1943|-87.1486|||Selma|AL
 n358908550|Christian Light Church|32.2560|-87.4019||||AL
 n358908553|Christian Light Church|32.2796|-87.4122||||AL
 n358908588|Church of Christ|32.5829|-87.4864|churchofchrist||Uniontown|AL
-n358908618|Dixon Mills Church of God Pentecostal|32.0618|-87.8211|pentecostal||Sweet Water|AL
+n358908618|Dixon Mills Church of God Pentecostal|32.0618|-87.8211|pentecostal|27624 Al Highway 10|Sweet Water|AL|36736|(334) 992-2349
 n358908627|Church of God|32.8246|-87.7150|pentecostal||Akron|AL
 n358909025|Coles Chapel|32.5737|-87.3433|||Marion|AL
 n358909209|Concord Church|32.2940|-87.4025||||AL
@@ -58,48 +58,48 @@ n358912993|Good Hope Church|32.0699|-87.5892|||Pine Hill|AL
 n358913006|Good Hope Church|32.4676|-87.3339|||Uniontown|AL
 n358913121|Goodwill Church|32.2563|-87.6917|||Thomaston|AL
 n358913515|Green Grove Church|32.3074|-87.3097|||Selma|AL
-n358913575|Greenleaf Church|32.6735|-87.6023|||Greensboro|AL
+n358913575|Greenleaf Church|32.6735|-87.6023|baptist|13584 AL-25|Greensboro|AL|36744|(334) 624-3645|https://greenleaf-missionary-baptist-church.hub.biz/
 n358913746|Grove Hill Church|32.3574|-87.6856|||Thomaston|AL
 n358915714|Hill Zion Church|32.8012|-87.6264|||Greensboro|AL
 n358915890|Holiness Church|32.0793|-87.7533|pentecostal||Sweet Water|AL
 n358915893|Holiness Church|32.0851|-87.9406|pentecostal||Sweet Water|AL
 n358916064|Holy Church|32.1026|-87.6981|||Thomasville|AL
-n358916069|Holy Cross Church|32.0068|-87.3353|||Camden|AL
+n358916069|Holy Cross Church|32.0068|-87.3353|lutheran|1883 T L Threadgill Rd|Camden|AL|36726|(334) 682-9552|https://www.lcms.org
 n358916762|Israelite Church|32.3132|-87.3558||||AL
 n358916826|Jackson Chapel|32.7876|-87.7778|||Akron|AL
 n358916904|James Chapel|32.2046|-87.9267|||Pennington|AL
 n358917040|Jerusalem Church|32.0909|-87.4793|||Yellow Bluff|AL
 n358917054|Jerusalem Church|32.2590|-87.9017|||Linden|AL
 n358918535|Lily Church|32.0388|-87.5161|||Yellow Bluff|AL
-n358918782|Little Rock Church|32.4438|-87.0143|||Selma|AL
+n358918782|Little Rock Church|32.4438|-87.0143|baptist|2980 Earl Goodwin Pkwy|Selma|AL|36703|(334) 874-9711|http://littlerockselma.webs.com
 n358918814|Little Union Church|32.4062|-87.4222|||Uniontown|AL
 n358918829|Little Zion Church|32.1771|-87.1650|||Boykin|AL
 n358919140|Macedonia Church|32.2188|-87.4303|||Thomaston|AL
 n358919169|Macedonia Church|32.4179|-87.2728|||Selma|AL
 n358919386|Mars Hill Church|32.6087|-87.5497|||Greensboro|AL
-n358919390|Mars Hill Church|32.6129|-87.6956|||Demopolis|AL
+n358919390|Mars Hill Church|32.6129|-87.6956|baptist|9974 Co Rd 16|Demopolis|AL|36744|(334) 624-4710
 n358920790|Mount Moriah Church|32.3535|-87.2553|||Selma|AL
 n358920881|Mount Olive Church|32.1489|-87.4313|||Boykin|AL
 n358920930|Mount Olive Church|32.1138|-87.5522|||Pine Hill|AL
 n358921050|Mount Pilgrim Church|32.1799|-87.7061|||Thomaston|AL
 n358921111|Mount Pleasant Church|32.1360|-87.1542|||Boykin|AL
 n358921121|Mount Pleasant Church|32.5099|-87.7453|||Demopolis|AL
-n358921402|Mount Zion Church|32.4335|-87.2681|||Selma|AL
+n358921402|Mount Zion Church|32.4335|-87.2681|baptist|445 Co Rd 349|Selma|AL|36759|(334) 874-0080
 n358921407|Mount Zion Church|32.4787|-87.8775|||Demopolis|AL
 n358921422|Mount Zion Church|32.6929|-87.6686|||Greensboro|AL
 n358921668|Nazarea Galilee Church|32.4368|-87.7014|||Demopolis|AL
-n358921675|Nazareth of Galilee Baptist Church|32.4960|-87.8739|baptist||Demopolis|AL
+n358921675|Nazareth of Galilee Baptist Church|32.4960|-87.8739|baptist|2107 Powe Rd|Demopolis|AL|36732|(334) 289-0390|http://nazareth-of-galilee-baptist-church-demopolis-usa.placestars.com
 n358921830|New Bride Church|32.2615|-87.0478|||Selma|AL
-n358921853|New Center Church|32.4685|-87.1233|||Selma|AL
+n358921853|New Center Church|32.4685|-87.1233|baptist|3125 County Road 209|Selma|AL|36701|(334) 875-1137
 n358921904|New Hebron Church|32.2674|-87.3356||||AL
 n358922031|New Hope Church|32.1160|-87.3572|||Boykin|AL
 n358922046|New Hope Church|32.6112|-87.1886|||Marion|AL
 n358922259|New Queen Church|32.1193|-87.5600|||Pine Hill|AL
 n358922294|New Trinity Church|32.0074|-87.3311|||Camden|AL
 n358922504|Oak Grove Church|32.0065|-87.6133|||Pine Hill|AL
-n358922512|Oak Grove Church|32.1665|-87.3511|||Boykin|AL
+n358922512|Oak Grove Church|32.1665|-87.3511|baptist|4664 Co Rd 29|Boykin|AL|36720|(334) 573-2786
 n358922777|Old Mount Canaan Church|32.3929|-87.7842|||Linden|AL
-n358923056|Palestine Church|32.6757|-87.7314|||Greensboro|AL
+n358923056|Palestine Church|32.6757|-87.7314|baptist|7530 Millwood Road|Greensboro|AL|36776|(334) 624-1436
 n358923530|Pernell Church|32.4765|-87.1769|||Selma|AL
 n358923960|Pine Grove Church|32.0487|-87.4627|||Yellow Bluff|AL
 n358923974|Pine Grove Church|32.2860|-87.4464|||Thomaston|AL
@@ -109,8 +109,8 @@ n358924354|Pleasant Church|32.1143|-87.0753|||Boykin|AL
 n358924363|Pleasant Green Church|32.0243|-87.5292|||Pine Hill|AL
 n358924996|Poplar Grove Church|32.6992|-87.0808||||AL
 n358925187|Prairie Mission Church|32.1418|-87.4278|||Boykin|AL
-n358926169|Rising Star Church|32.2765|-87.2733|||Selma|AL
-n358927530|Saint Francis Church|32.0175|-87.3386|||Camden|AL
+n358926169|Rising Star Church|32.2765|-87.2733|baptist|3665 County Road 115|Selma|AL|36767|(334) 996-9668
+n358927530|Saint Francis Church|32.0175|-87.3386|baptist|3115 Highway 221|Camden|AL|36726|(334) 682-5180
 n358927572|Saint James Church|32.3004|-87.6294|||Thomaston|AL
 n358927578|Saint James Church|32.3462|-87.4147|||Uniontown|AL
 n358927584|Saint James Church|32.4107|-87.6653|||Demopolis|AL
@@ -127,7 +127,7 @@ n358928114|Sanctified Church|32.5832|-87.5364|||Greensboro|AL
 n358928235|Sardis Church|32.1935|-87.6417|||Thomaston|AL
 n358928442|Shady Grove Church|32.0924|-87.3675|||Boykin|AL
 n358928466|Shady Grove Church|32.5676|-87.9647|||Demopolis|AL
-n358928712|Shiloh Church|32.1020|-87.7657|||Sweet Water|AL
+n358928712|Shiloh Church|32.1020|-87.7657|baptist|1840 Marengo County 82|Sweet Water|AL|36736|(334) 992-2443|https://shilohchurch.com/
 n358928719|Shiloh Church|32.2679|-87.1442|||Selma|AL
 n358928726|Shiloh Church|32.3604|-87.3039|||Selma|AL
 n358929381|Spring Hill Church|32.2418|-87.3769||||AL
@@ -140,12 +140,12 @@ n358930693|Union Church|32.0413|-87.2133|||Boykin|AL
 n358930737|Union Grove Church|32.0138|-87.3314|||Camden|AL
 n358932088|Zion Church|32.2899|-87.5411|||Thomaston|AL
 n358932118|Zion Hill Church|32.4340|-87.6114|||Uniontown|AL
-n358941861|Birdine Church|32.6071|-87.8303|||Demopolis|AL
+n358941861|Birdine Church|32.6071|-87.8303|||Demopolis|AL|36740|(334) 289-9905
 n358941891|Cooks Chapel Number 2 Church|32.8271|-87.9689|||Eutaw|AL
-n358941907|Eutaw Church|32.8415|-87.8897|||Eutaw|AL
+n358941907|Eutaw Church|32.8415|-87.8897||221 Prairie Ave|Eutaw|AL|35462|(205) 372-1826|http://nugenerationchurch.org/
 n358941958|Hopewell Church|32.9879|-87.9042|||Tuscaloosa|AL
 n358942013|Lloyds Chapel Church|32.6662|-87.8245|||Forkland|AL
-n358950972|First Methodist Church|32.2676|-87.6253|methodist||Thomaston|AL
+n358950972|First Methodist Church|32.2676|-87.6253|methodist|21280 Range St|Thomaston|AL|36783|(334) 627-3444|https://thomaston-united-methodist-church.hub.biz/
 n358950976|Half Acre Church|32.1940|-87.9128|||Sweet Water|AL
 n358950988|Laurel Church|32.1263|-87.7306|||Sweet Water|AL
 n358951016|Mount Pilgrim Church|32.3446|-87.8381|||Linden|AL
@@ -161,7 +161,7 @@ n358953331|Bethel Church|32.7443|-87.5953|||Greensboro|AL
 n358953348|Christian Valley Church|32.6362|-87.7714|||Demopolis|AL
 n358953366|Flatwood Church|32.8221|-87.7506|||Akron|AL
 n358953407|Miles Chapel Church|32.9101|-87.7089|||Akron|AL
-n358953410|Moundville Baptist Church|32.9996|-87.6275|baptist||Moundville|AL
+n358953410|Moundville Baptist Church|32.9996|-87.6275|baptist|150 5th Ave|Moundville|AL|35474|(205) 371-6370|http://www.moundvillebaptistchurch.org/
 n358953434|Saint James Church|32.9468|-87.6717|||Moundville|AL
 n358953439|Saint Pauls Church|32.7071|-87.6670|||Greensboro|AL
 n358953453|Taylor Chapel|32.9653|-87.6552|||Moundville|AL
@@ -170,35 +170,35 @@ n358963655|Alabama Avenue Presbyterian Church|32.4110|-87.0128|presbyterian||Sel
 n358963673|Bells Church|32.3840|-87.3608|||Uniontown|AL
 n358963717|Calvary Assembly of God Church|32.4329|-87.0264|pentecostal||Selma|AL
 n358963727|Campbell Chapel|32.1307|-87.0386||||AL
-n358963753|Church of Christ|32.4190|-87.0205|churchofchrist||Selma|AL
+n358963753|Church of Christ|32.4190|-87.0205|churchofchrist|1603 Lawrence St|Selma|AL|36703|(334) 874-8842
 n358963758|Church of God|32.4168|-87.0125|pentecostal||Selma|AL
 n358963762|Church of God in Christ|32.4215|-87.0172|pentecostal||Selma|AL
 n358963767|Church of the Immaculate Conception|32.3102|-87.2309|||Selma|AL
-n358963774|Church Street United Methodist Church|32.4093|-87.0214|methodist||Selma|AL
+n358963774|Church Street United Methodist Church|32.4093|-87.0214|methodist|214 N Church St|Selma|AL|36701|(334) 872-1401|http://www.churchstreetumcselma.org/
 n358963779|Crossroad Church|32.6401|-87.0183|||Valley Grande|AL
-n358963830|Fairview Baptist Church|32.3993|-87.0637|baptist||Selma|AL
+n358963830|Fairview Baptist Church|32.3993|-87.0637|baptist|1800 W Dallas Ave|Selma|AL|36701|(334) 874-9446|http://fairviewbaptist.com
 n358963833|First Baptist Church|32.4096|-87.0217|baptist||Selma|AL
-n358963849|First Church|32.2960|-87.2417|||Selma|AL
-n358963884|Green Street Baptist Church|32.4168|-87.0194|baptist||Selma|AL
+n358963849|First Church|32.2960|-87.2417||3500 Co Rd 33|Selma|AL|36767
+n358963884|Green Street Baptist Church|32.4168|-87.0194|baptist|1220 Green St|Selma|AL|36703|(334) 874-8311|http://greenstreetchurch.net/
 n358963890|Hopewell Baptist Church|32.4207|-87.0297|baptist||Selma|AL
 n358963895|Hopewell Church|32.3493|-87.1444|||Selma|AL
-n358963899|Hopewell Church|32.1135|-87.0108||||AL
+n358963899|Hopewell Church|32.1135|-87.0108|baptist|1181 Co Rd 416||AL|36761|(334) 418-8822
 n358963919|John the Baptist Church|32.2529|-87.2072|baptist||Selma|AL
-n358963939|Little Caanan Primitive Baptist Church|32.4204|-87.0189|baptist||Selma|AL
-n358963950|Little Mount Zion Primitive Baptist Church|32.4182|-87.0297|baptist||Selma|AL
+n358963939|Little Caanan Primitive Baptist Church|32.4204|-87.0189|baptist|1325 Eugene Ave|Selma|AL|36703|(334) 875-5558
+n358963950|Little Mount Zion Primitive Baptist Church|32.4182|-87.0297|baptist|1306 Union St|Selma|AL|36701|(334) 872-0015
 n358963960|Little Zion Church|32.2024|-87.1603|||Selma|AL
-n358963985|Morning Star Baptist Church|32.4154|-87.0328|baptist||Selma|AL
-n358963990|Mount Arrat Baptist Church|32.4101|-87.0014|baptist||Selma|AL
+n358963985|Morning Star Baptist Church|32.4154|-87.0328|baptist|408 Buckeye Ave|Selma|AL|36701|(617) 298-0278|http://www.churchfinder.com/churches/al/selma/morning-star-baptist-church
+n358963990|Mount Arrat Baptist Church|32.4101|-87.0014|baptist|120 S Division St|Selma|AL|36703|(334) 874-7533|http://www.mtararat.org/
 n358963995|Mount Calvary Church|32.3546|-87.1564|||Selma|AL
 n358963998|Mount Nebo Church|32.2868|-87.0533|||Selma|AL
 n358964002|Mount Nebo Church|32.0710|-87.0064||||AL
-n358964007|Mount Olive Church|32.4037|-87.2464|||Selma|AL
+n358964007|Mount Olive Church|32.4037|-87.2464|baptist|8441 Co Rd 29|Selma|AL|36759|(334) 872-7484
 n358964012|Mount Zion Baptist Church|32.4212|-87.0892|baptist||Selma|AL
 n358964021|New Bethel Church|32.2118|-87.0130|||Selma|AL
 n358964030|New Hope Church|32.3454|-87.0950|||Selma|AL
-n358964033|New Morning Star Church|32.4499|-87.1603|||Selma|AL
+n358964033|New Morning Star Church|32.4499|-87.1603|baptist|500 Co Rd 29|Selma|AL|36759|(334) 875-3634
 n358964036|New Sandy Ridge Church|32.3482|-87.0222|||Selma|AL
-n358964038|New Shiloh Church|32.2915|-87.0183|||Selma|AL
+n358964038|New Shiloh Church|32.2915|-87.0183|baptist|5990 County Road 30|Selma|AL|36775|(334) 875-5555
 n358964057|Pine Grove Church|32.3974|-87.2236|||Selma|AL
 n358964072|Providence Presbyterian Church|32.2376|-87.2533|presbyterian||Boykin|AL
 n358964077|Saint Elizabeth Catholic Church|32.4183|-87.0247|catholic||Selma|AL
@@ -207,40 +207,40 @@ n358964085|Saint James Church|32.3987|-87.1842|||Selma|AL
 n358964110|Saint Stephens Church|32.1885|-87.0608|||Selma|AL
 n358964117|Saint Timothy Lutheran Church|32.4090|-87.0025|lutheran||Selma|AL
 n358964125|Salem Primitive Baptist Church|32.3515|-87.2642|baptist||Selma|AL
-n358964142|Second Baptist Church of Selma|32.4084|-87.0023|baptist||Selma|AL
+n358964142|Second Baptist Church of Selma|32.4084|-87.0023|baptist|2809 Hardie Ave|Selma|AL|36703|(334) 874-3064|http://www.secondb.org
 n358964149|Selma Church|32.4518|-87.0122|||Selma|AL
 n358964177|Shiloh Baptist Church|32.4101|-87.0058|baptist||Selma|AL
-n358964185|Siloam Church|32.2915|-87.2386|||Selma|AL
+n358964185|Siloam Church|32.2915|-87.2386|baptist|1070 Co Rd 115|Selma|AL|36767|(334) 996-3700|https://siloan-baptist-church.hub.biz/
 n358964198|Sisters of Mercy Convent|32.4110|-87.0217|||Selma|AL
 n358964223|Sylvan Street Presbyterian Church|32.4207|-87.0169|presbyterian||Selma|AL
 n358965224|The Lords Tabernacle|32.4199|-87.0275|||Selma|AL
 n358965228|The True Way Church|32.3257|-87.2447|||Selma|AL
 n358965240|Union Grove Church|32.4249|-87.2417|||Selma|AL
-n358965252|Westwood Baptist Church|32.4356|-87.0887|baptist||Selma|AL
-n358965297|First Presbyterian Church|32.4518|-87.5142|presbyterian||Uniontown|AL
+n358965252|Westwood Baptist Church|32.4356|-87.0887|baptist|4085 US-80|Selma|AL|36701|(334) 872-5772|http://westwoodselma.com/
+n358965297|First Presbyterian Church|32.4518|-87.5142|presbyterian|408 Water Ave|Uniontown|AL|36786
 n358969910|Community Church|32.9110|-87.6706|nondenom||Akron|AL
 n358969916|Greers Church|32.4885|-87.5758|||Uniontown|AL
 n358969925|Melton Church|32.7401|-87.6761|||Greensboro|AL
 n358970522|Newbern Methodist Church|32.5946|-87.5333|methodist||Greensboro|AL
 n358970524|Newbern Baptist Church|32.5957|-87.5336|baptist||Greensboro|AL
-n358972021|Grant Chapel African Methodist Episcopal Church|32.4760|-87.0525|methodist||Selma|AL
-n358972352|Clinton African Methodist Episcopal Zion Chapel|32.4132|-87.0200|methodist||Selma|AL
-n358972360|Saint Pauls Christian Methodist Episcopal Church|32.4193|-87.0278|methodist||Selma|AL
+n358972021|Grant Chapel African Methodist Episcopal Church|32.4760|-87.0525|methodist|5770 Co Rd 37|Selma|AL|36701||https://www.grantameselma.com/
+n358972352|Clinton African Methodist Episcopal Zion Chapel|32.4132|-87.0200|methodist|615 Green St|Selma|AL|36703|(334) 872-2971|http://www.mtsuhistpres.org/wp-content/uploads/2015/09/3507SelmaCivilRightsBrochurePages.pdf
+n358972360|Saint Pauls Christian Methodist Episcopal Church|32.4193|-87.0278|methodist|1424 Tremont St|Selma|AL|36701
 n358973556|Dayton United Methodist Church|32.3457|-87.6395|methodist||Thomaston|AL
 n358973571|First Christian Church|32.5207|-87.8385|disciples||Demopolis|AL
-n358973578|Linden Baptist Church|32.3060|-87.8000|baptist||Linden|AL
+n358973578|Linden Baptist Church|32.3060|-87.8000|baptist|100 Abbott St|Linden|AL|36748|(334) 295-4278|http://www.lindenbaptist.org/
 n358973856|Epiphany Lutheran Church|32.0804|-87.5756|lutheran||Pine Hill|AL
-n358973869|First Assembly of God Church|32.5210|-87.8381|pentecostal||Demopolis|AL
-n358974220|Fairhaven Baptist Church|32.4979|-87.8453|baptist||Demopolis|AL
-n358974243|Friendship Baptist Church|32.4646|-87.9100|baptist||Demopolis|AL
-n358974300|Hopewell Baptist Church|32.3499|-87.7817|baptist||Linden|AL
+n358973869|First Assembly of God Church|32.5210|-87.8381|pentecostal|507 N Walnut Ave|Demopolis|AL|36732|(205) 953-9586
+n358974220|Fairhaven Baptist Church|32.4979|-87.8453|baptist|1504 Cardinal St|Demopolis|AL|36732|(334) 289-0712|http://www.fairhavenchurch.net/
+n358974243|Friendship Baptist Church|32.4646|-87.9100|baptist|24270 US-80|Demopolis|AL|36732|(334) 289-0804|http://www.friendbc.org
+n358974300|Hopewell Baptist Church|32.3499|-87.7817|baptist|15230 Co Rd 44|Linden|AL|36748|(334) 295-8315
 n358975318|Mount Ararat Church|32.5815|-87.3097|||Marion|AL
 n358975421|Mount Horeb Church|32.4374|-87.6431|||Uniontown|AL
 n358975822|New Bethel Church|32.1985|-87.2086|||Boykin|AL
 n358975884|New Home Church|32.3460|-87.1778|||Selma|AL
 n358975905|New Hope Church|32.9646|-87.7992|||Akron|AL
 n358976128|Oak Grove Church|32.0193|-87.1300|||Camden|AL
-n358976551|Pine Level Church|32.0646|-87.5889|||Pine Hill|AL
+n358976551|Pine Level Church|32.0646|-87.5889||598 County Road 11 N|Pine Hill|AL|36722|(334) 385-3059
 n358976675|Pleasant Grove Church|32.0804|-87.2872|||Boykin|AL
 n358976994|Rehoboth Church Number 2|32.9301|-87.9978|||Eutaw|AL
 n358977334|Saint Johns Church|32.3668|-87.3597|||Uniontown|AL
@@ -248,7 +248,7 @@ n358977377|Saint Marks Church|32.3904|-87.3661|||Uniontown|AL
 n358977403|Saint Marys African Methodist Episcopal Church|32.6662|-87.5578|methodist||Greensboro|AL
 n358977427|Saint Michaels Church|32.0916|-87.4319|||Yellow Bluff|AL
 n358977436|Saint Paul Church|32.1060|-87.1489|||Boykin|AL
-n358977439|Saint Paul Baptist Church|32.4962|-87.8025|baptist||Demopolis|AL
+n358977439|Saint Paul Baptist Church|32.4962|-87.8025|baptist|1809 Old Springhill Rd|Demopolis|AL|36732|(334) 289-1459|https://stpaulbaptistdemopolis.com/
 n358977473|Saint Peter Church|32.0721|-87.0842|||Boykin|AL
 n358977564|Santa Felix Church|32.5446|-87.1825|||Selma|AL
 n358977714|Shiloh Chapel|32.2904|-87.1547|||Selma|AL
@@ -256,25 +256,25 @@ n358978254|True Vine Church|32.3690|-87.3283|||Selma|AL
 n358979025|Nicholsville Baptist Church|32.0077|-87.9022|baptist||Sweet Water|AL
 n358980427|Orrville Amish Mennonite Church|32.3015|-87.3047|mennonite||Selma|AL
 n358980437|Safford Church|32.2846|-87.3681||||AL
-n358980484|Calvary Church|32.4515|-87.0105|||Selma|AL
-n358980487|New Mission Church|32.3918|-87.0203|||Selma|AL
-n358980491|Joy Baptist Church|32.4356|-87.0742|baptist||Selma|AL
+n358980484|Calvary Church|32.4515|-87.0105|baptist|3240 Al Highway 22|Selma|AL|36701|(334) 875-8307|http://calvarymbcselma.org/
+n358980487|New Mission Church|32.3918|-87.0203||706 Idaho St|Selma|AL|36701
+n358980491|Joy Baptist Church|32.4356|-87.0742|baptist|3246 US-80|Selma|AL|36701|(334) 872-3418|http://joybaptist.com
 n358980495|Potter Station Church|32.4174|-87.1183|||Selma|AL
 n358980499|Saint Chapter Primitive Baptist Church|32.3812|-87.3542|baptist||Uniontown|AL
-n358980515|New Macedonia Church|32.5196|-87.0450|||Valley Grande|AL
+n358980515|New Macedonia Church|32.5196|-87.0450||205 Co Rd 840|Valley Grande|AL|36701
 n358980519|Selmont Community Church|32.3717|-87.0159|nondenom||Selma|AL
 n358980527|Hope Church|32.2543|-87.0642|||Selma|AL
-n358980537|Lilly Grove Church|32.3676|-87.0855|||Selma|AL
+n358980537|Lilly Grove Church|32.3676|-87.0855|baptist|927 County Road 17|Selma|AL|36701|(334) 877-0797
 n358980544|Marion Junction Church|32.4360|-87.2355|||Selma|AL
 n358980547|Marion Junction Church|32.4443|-87.2339|||Selma|AL
 n358980553|Saint James Church|32.4461|-87.1541|||Selma|AL
-n358980556|New Shiloh Church|32.4137|-87.1264|||Selma|AL
+n358980556|New Shiloh Church|32.4137|-87.1264|baptist|3600 Moores Ferry Rd|Selma|AL|36759|(334) 875-5574
 n358980558|Providence Church|32.2368|-87.2486|||Boykin|AL
-n358980568|New Bethany Church|32.2093|-87.0075|||Selma|AL
+n358980568|New Bethany Church|32.2093|-87.0075||120 County Road 434|Selma|AL|36775|(334) 418-0706|http://www.newbethany.org
 n358980571|Salem Church|32.1540|-87.0636|||Selma|AL
 n358980587|Vineland Macedonia Church|32.0743|-87.6675|||Thomasville|AL
 n358980595|Little Zion Church|32.0918|-87.7828|||Sweet Water|AL
-n358980597|Hope Church|32.1829|-87.9600|||Pennington|AL
+n358980597|Hope Church|32.1829|-87.9600|baptist|16984 Al Highway 69|Pennington|AL|36782
 n358980605|New Hope Church|32.4410|-87.9311|||Demopolis|AL
 n358980609|Small Memorial African Methodist Episcopal Zion Church|32.3907|-87.9008|methodist||Demopolis|AL
 n358980955|Campground Church|32.1863|-87.7781|||Sweet Water|AL
@@ -298,7 +298,7 @@ n358981817|New Gaines Church|32.2896|-87.0533|||Selma|AL
 n358981824|Siloma Church|32.2526|-87.1878|||Selma|AL
 n358982013|Jefferson Chapel Christian Methodist Episcopal Church|32.9979|-87.6325|methodist||Moundville|AL
 n358984500|Freehope Baptist Church|32.6790|-87.9295|baptist||Forkland|AL
-n358984516|Gilfield Baptist Church|32.4426|-87.7742|baptist||Demopolis|AL
+n358984516|Gilfield Baptist Church|32.4426|-87.7742|baptist|1900 CR-1|Demopolis|AL|36742|(334) 289-4877
 n358984621|Johnson Hill Methodist Church|32.9797|-87.9096|methodist||Eutaw|AL
 n358984672|Mount Carmel Baptist Church|32.9921|-87.9811|baptist||Tuscaloosa|AL
 n358984793|Palestine Baptist Church|32.5301|-87.9308|baptist||Demopolis|AL
@@ -321,18 +321,18 @@ n358987350|Birdon Hill Church|32.9946|-87.9197|||Tuscaloosa|AL
 n358987655|New Hope Church|32.0124|-87.4203|||Yellow Bluff|AL
 n358987714|Pine Grove Church|32.1865|-87.3497|||Boykin|AL
 n358987885|Welcome Church|32.0049|-87.5986|||Pine Hill|AL
-n358988255|Bay Spring Church|32.7985|-87.5108|||Greensboro|AL
+n358988255|Bay Spring Church|32.7985|-87.5108|||Greensboro|AL||(334) 624-6005|http://bay-spring-church-dominick-usa.placestars.com/
 n358988574|College Hill Church|32.5679|-87.0375|||Valley Grande|AL
 n358988576|Concord Baptist Church|32.6257|-87.1606|baptist||Marion|AL
 n358988855|Goodhope Baptist Church|32.9071|-87.1156|baptist||Centreville|AL
 n358989281|Marietta Church|32.7151|-87.2778|||Marion|AL
 n358989561|Mulberry Missionary Baptist Church|32.9121|-87.3736|baptist||Tuscaloosa|AL
 n358989613|New Hope Methodist Church|32.7324|-87.1725|methodist||Marion|AL
-n358989830|Pine Grove Church|32.9121|-87.1547|||Brent|AL
+n358989830|Pine Grove Church|32.9121|-87.1547|||Brent|AL||(334) 412-4907|http://pine-grove-church-fairdale-usa.placestars.com
 n358990002|Rising Star Baptist Church|32.9773|-87.1150|baptist||Centreville|AL
 n358990068|Saint James Church|32.6685|-87.2547|||Marion|AL
 n358990350|Union Grove Baptist Church|32.9601|-87.2739|baptist||Brent|AL
-n358992486|Centreville First Presbyterian Church|32.9454|-87.1361|presbyterian||Centreville|AL
+n358992486|Centreville First Presbyterian Church|32.9454|-87.1361|presbyterian|50 Court Square W|Centreville|AL|35042|(205) 926-4261|http://centrevillefirstpresbyterian.org
 n358992489|Centreville United Methodist Church|32.9455|-87.1347|methodist||Centreville|AL
 n358992492|Mount Gilead Baptist Church|32.8457|-87.1722|baptist||Brent|AL
 n358992495|Eoline Church|32.9901|-87.2089|||Brent|AL
@@ -340,51 +340,228 @@ n358992536|Pleasant Valley Baptist Church|32.9091|-87.1383|baptist||Centreville|
 n358992556|Church of Christ|32.9990|-87.6236|churchofchrist||Moundville|AL
 n358992566|Friendship Church|32.8065|-87.5989|||Greensboro|AL
 n358992582|Lewis Church|32.9954|-87.5592|||Moundville|AL
-n358992592|Moundville United Methodist Church|32.9971|-87.6247|methodist||Moundville|AL
-n358993295|Brent Church of God|32.9613|-87.1692|pentecostal||Brent|AL
-n358993300|Pineview Baptist Church|32.9574|-87.1724|baptist||Brent|AL
+n358992592|Moundville United Methodist Church|32.9971|-87.6247|methodist|61 Market St|Moundville|AL|35474|(205) 371-2539
+n358993295|Brent Church of God|32.9613|-87.1692|pentecostal|10600 AL-5|Brent|AL|35042|(205) 926-7600
+n358993300|Pineview Baptist Church|32.9574|-87.1724|baptist||Brent|AL||(659) 254-1013|http://www.pineviewbaptist.org/
 n358993302|Brent Presbyterian Church|32.9512|-87.1700|presbyterian||Brent|AL
-n358993305|Four Points Baptist Church|32.9435|-87.1422|baptist||Centreville|AL
-n358993307|Shiloh Baptist Church|32.9401|-87.1322|baptist||Centreville|AL
+n358993305|Four Points Baptist Church|32.9435|-87.1422|baptist|75 Maple St|Centreville|AL|35042|(205) 926-7775|http://fourpointsbaptist.com
+n358993307|Shiloh Baptist Church|32.9401|-87.1322|baptist|110 3rd Ave S|Centreville|AL|35042|(205) 926-7041|http://shiloh-baptist-church-centreville-usa.placestars.com/
 n358993696|Cleveland Mills Church|32.7060|-87.1983|||Marion|AL
 n358993765|Pleasant Grove Church|32.7507|-87.2256|||Marion|AL
 n358993769|Provewell Church|32.6804|-87.2172|||Marion|AL
 n358993771|Providence Methodist Church|32.7654|-87.4325|methodist||Greensboro|AL
 n358993795|Turner African Methodist Episcopal Chapel|32.6329|-87.3203|methodist||Marion|AL
-n358994580|Macedonia Church|32.5212|-87.0425|||Valley Grande|AL
+n358994580|Macedonia Church|32.5212|-87.0425|baptist|8963 County Road 37|Valley Grande|AL|36701|(334) 874-1101
 n359000988|Mount Pisgah Church|32.7149|-87.1256||||AL
-n359003882|Orrville Baptist Church|32.3071|-87.2436|baptist||Selma|AL
+n359003882|Orrville Baptist Church|32.3071|-87.2436|baptist|14450 Main St|Selma|AL|36767|(334) 996-8715|https://youtube.com/@orrvilebaptistchurch
 n4569697168|Highland Church of Christ|32.4310|-87.0240|churchofchrist|1106 Highland Avenue|Selma|AL|36701
-n4702856424|No Limit Church|32.4816|-87.0055||92 Deepwoods Drive|Valley Grande|AL|36701
+n4702856424|No Limit Church|32.4816|-87.0055|pentecostal|92 Deepwoods Drive|Valley Grande|AL|36701|(334) 603-2301|http://www.nolimitchurch.com/
+o100561701619943|New Peace Missionary Baptist Church|32.3749|-87.0090|baptist|2310 US Highway 80 E|Selma|AL|36701|(334) 875-5121
+o102428640940767|Forest Hill Baptist Church|32.2880|-87.7959|baptist|1901 S Main St|Linden|AL|36748|(334) 295-8641|https://studio.youtube.com/video/tcMdCX151So/livestreaming
+o102614660654615|Willow Spring Missionary Baptist Church|32.7790|-87.5817|baptist||Moundville|AL||(205) 534-5191
+o103699589498729|Mt Tabor AME Zion|32.6323|-87.3193|methodist|8747 Coretta Scott King Hwy|Marion|AL|36756|(334) 683-2992
+o111575362417958|New Antioch Baptist Church|32.8683|-87.2336|baptist|341 Old Pike Rd|Brent|AL|35034|(205) 340-0013
+o112163523480978|Plant Street Baptist Church|32.4209|-87.0033|baptist|1530 Plant St|Selma|AL|36703|(334) 875-8440|https://plant-street-baptist-church.hub.biz
+o112689310510329|New Life Christian Church|32.4246|-87.0332||401 3rd Ave|Selma|AL|36701|(334) 875-5512
+o11516296142512|Brent Bible Methodist Church|32.9423|-87.1636|methodist|210 4th St|Brent|AL|35034|(812) 675-1543|http://mcdanielmemorialunitedmethodistchurch1.placeweb.site/
+o116755626663710|First Baptist Church|32.2980|-87.2476|baptist|211 Co Rd 121|Orrville|AL|36767|(334) 996-0842|https://www.fbcselma.org
+o117859441164370|McDaniel Memorial United Methodist Church|32.9413|-87.1630|methodist|196 Tabernacle Rd|Brent|AL|35034|(205) 926-7456|http://mcdanielmemorialunitedmethodistchurch1.placeweb.site/
+o127416864399751|Love City Selma|32.4406|-87.0120||1500 Woodrow Ave East|Selma|AL|36701|(334) 875-9978|http://www.bondsoflove.org/
+o127958489524148|Mars Hill Missionary Baptist Church|32.6111|-87.7075|baptist|9974 County Road 16|Greensboro|AL|36744|(334) 624-4710
+o12877834986053|Iglesia Pentecostal Ungidos Para Servir|32.0180|-87.5396|pentecostal|2599 Sanford Ave|Sanford|FL|32773|(787) 587-4223||||es
+o129433279438263|Saint Peter Primitive Baptist Church|32.4470|-87.5167|baptist|South St|Uniontown|AL|36786|(334) 628-5900
+o129479137921548|Church of the Living God|32.4098|-87.0139||1614 Alabama Ave|Selma|AL|36703|(215) 535-1740|http://thechurchofthelivinggod.com
+o133716196331902|New Pernell Baptist Church|32.4834|-87.1785|baptist|2262 County Road 191|Marion Junction|AL|36759|(334) 876-9933|https://www.yellowpages.com/marion-junction.../new-pernell-baptist-church...
+o133730749327598|Tabernacle of Praise|32.4424|-87.0281|pentecostal|850 Woodrow Ave|Selma|AL|36701|(334) 875-8630|http://www.topchurch.org
+o134020080144280|Magnolia Baptist Church|32.0063|-87.3292|baptist|1130 T L Threadgill Rd|Camden|AL|36726|(334) 682-4689
+o135317797544445|Barrett Road United Methodist Church|32.4115|-87.0609|methodist|615 Barrett Rd|Selma|AL|36701|(334) 872-1521|http://umc.org
+o136666893780937|Little Rock Baptist Church|32.0158|-87.3123|baptist|531 AL-28|Camden|AL|36726|(334) 682-5094
+o136723367073876|Enon Missionary Baptist Church|32.9973|-87.0363|baptist|207 Deer Creek Rd|Centreville|AL|35042|(205) 926-4517|http://enonbaptistchurch.org
+o136774287350928|New Covenant Presbyterian Church|32.4123|-87.0534|presbyterian|100 Crescent Hill Dr|Selma|AL|36701|(334) 872-1218|https://newcovenantselma.wordpress.com
+o137261134594597|Five Mile Primitive Baptist Church|32.8464|-87.7060|baptist|1295 Co Rd 34|Akron|AL|35441||http://fivemilepbc.com/
+o138964009682910|God's House Of Manifestation|32.9375|-87.1652||2291 Main St|Brent|AL|35034|(205) 955-5272
+o142219744370320|Lloyds Chapel Baptist Church|32.6481|-87.8831|baptist|3860 County Road 41|Forkland|AL|36740|(334) 289-9444|http://www.lloydchapelbaptistchurch.org
+o142842467047149|Greater Hope Baptist Church|32.4148|-87.0310|baptist|537 J L Chestnut Jr Blvd|Selma|AL|36701|(334) 875-9093
+o143774649343142|Greater Faith Church|32.4093|-87.0142||16 Martin Luther King St|Selma|AL|36703|(334) 292-5641
+o145208237607242|Zion Brush Creek Missionary Baptist Church|32.8536|-87.9473|baptist|3460 County Road 131|Eutaw|AL|35462
+o147837986629884|Christian Hope Missionary Baptist Church. Rev SJ Jenkins, Pastor|32.1247|-87.7278|baptist|10147 County Road 30|Magnolia|AL|36754|(334) 385-3047
+o151665951916005|Lillie Star District|32.9612|-87.1691|baptist|10600 Highway 5|Brent|AL|35034|(205) 926-6872
+o15258681730381|Second Missionary Baptist Church Selma Alabsma|32.4174|-87.0236|baptist|1076 Griffin Ave|Selma|AL|36701
+o154807599798475|Star Bethel Baptist Church|32.3922|-87.4431|baptist|276 Star Bethel Rd|Uniontown|AL|36786|(334) 628-5001
+o155781128920994|Freewill Christian Church|32.4330|-87.0264||2401 Lauderdale St|Selma|AL|36701|(334) 874-6119
+o156032002527746|Woodland Heights Presbyterian Church|32.4305|-87.0328|presbyterian|420 Highland Ave|Selma|AL|36701|(334) 872-2656
+o15608882732679|Alabama Avenue Church of God Kindergarten|32.4135|-87.0064|pentecostal|2259 Alabama Ave|Selma|AL|36703|(334) 874-7109
+o159870979653763|New Hope Apostolic Church|32.4141|-87.0210|pentecostal|718 Franklin St|Selma|AL|36703|(334) 874-9775|http://newhopeapostolicchurch.vpweb.com/
+o16178297083969|Elkdale Baptist Church|32.4300|-87.0281|baptist|2221 Elkdale St|Selma|AL|36701|(334) 872-3456|http://www.elkdale.org/
+o1618198864978|Christ Blessed Church|32.5203|-87.8332||406 E Monroe St|Demopolis|AL|36732|(334) 654-1606
+o163282714608144|Houston Park Church of Christ|32.4079|-87.0519|churchofchrist|2 Crescent Hill Dr|Selma|AL|36701|(334) 874-7941|http://www.houstonpark.org
+o164683459523048|House of Prayer|32.3914|-87.0069||215 Selmont Ave|Selma|AL|36703|(334) 526-2427
+o16601313824456|West Highland United Methodist Church|32.4164|-87.0420|methodist|121 Jackson St|Selma|AL|36701
+o167139936362154|Ward Chapel AME Church|32.4211|-87.0280|methodist|811 Philpot Ave|Selma|AL|36701|(334) 526-4002|http://www.wardchapelamechurch.com
+o167375270280188|Faunsdale Presbyterian Church|32.4558|-87.5942|presbyterian|35305 AL-25|Faunsdale|AL|36738|(334) 628-4219|http://faunsdalepresbyterianchurch.placeweb.site
+o167668131615987|Gospel of Grace Community Church|32.9166|-87.1766|nondenom|699 Darden Rd|Brent|AL|35034
+o167888473368721|Rockababylon Baptist|32.0545|-87.7879|baptist|4551 US Highway 43|Dixons Mills|AL|36736|(334) 992-2724
+o168559630936349|House of Praise Worship Center|32.6995|-87.5487||3240 Co Rd 7|Greensboro|AL|36744|(334) 624-0849
+o168677489990309|Trinity Baptist Church|32.6185|-87.3072|baptist|501 Carol St|Marion|AL|36756|(334) 683-4624|http://trinitymadison.com
+o169361823061046|First Baptist Church|32.5966|-87.5366|baptist|296 Beech St|Newbern|AL|36765|(334) 624-3700|http://www.fbchurch.com/
+o170412910433170|Gospel Tabernacle COGIC-Selma|32.4324|-87.0326|pentecostal|2310 Summerfield Rd|Selma|AL|36701|(334) 872-0888|https://gtcogicselma.org/
+o170696389699966|Selma-Maplesville Seventh-Day Adventist Church|32.4335|-87.0273|adventist|2406 Church St|Selma|AL|36701|(334) 872-2773|http://www.adventist.org
+o170949555179949|Full Gospel Light House|32.0045|-87.5989|pentecostal|13990 AL-10|Pine Hill|AL|36769|(334) 385-2245
+o171706864569180|Real Truth Holiness Church|32.9401|-87.1704|pentecostal|646 S Scottsville Rd|Brent|AL|35034|(205) 926-5009
+o174240593166509|New Vernon Cumberland Presbyterian Church|32.3724|-87.3027|presbyterian|7175 Co Rd 3|Marion Junction|AL|36759|(334) 996-8676
+o174891331407527|First Baptist Church, Eutaw, AL|32.8313|-87.8621|baptist||Eutaw|AL|||http://www.youtube.com/@FirstBaptistChurchEutaw
+o17604897692535|Overlook Hill Church of God|32.4506|-87.0139|pentecostal|1401 Merrifield Dr|Valley Grande|AL|36703|(334) 875-7539|http://businessfinder.al.com/overlook-hills-church-of-god-selma-al.html
+o17734556674022|Mt Gilead-Coy|32.1626|-87.3593|baptist|653 Mt. Gilard Rd|Coy|AL|36481
+o178701227286124|Pleasant Sabine Baptist Church|32.9877|-87.1978|baptist|397 Pleasant Hill Church Rd S|Centreville|AL|35042|(205) 926-3867
+o179872336241786|Ebenezer Baptist Church|32.4211|-87.0118|baptist|1548 Legrand St|Selma|AL|36703|(334) 875-1382|https://www.embcselma.org/
+o18061304353880|Saint Wisdom Church|32.0521|-87.3470|catholic||Camden|AL
+o181676680233390|Selmont Community Baptist Church|32.3717|-87.0160|baptist|2432 Tipton St|Selma|AL|36701|(334) 875-3271
+o182004673389567|Demopolis Global Methodist Church|32.5196|-87.8379|methodist|401 N Walnut Ave|Demopolis|AL|36732|(334) 728-0525
+o183537153003371|Gateway Ministries|32.4288|-87.0834|baptist|3157 Landline Rd|Selma|AL|36701|(334) 872-8793|http://gatewaybc.com/
+o185945942742214|West End Baptist Church|32.4145|-87.0466|baptist|504 Cahaba Rd|Selma|AL|36701|(334) 872-0762|http://www.selmabaptist.com
+o186581989957149|Petty's Memorial AME|32.5175|-87.8315|methodist|202 N Ash Ave|Demopolis|AL|36732|(334) 289-9798
+o186836665689611|New Cedar Grove Baptist Church|32.4203|-87.0100|baptist|2040 Eugene Ave Apt A|Selma|AL|36703|(334) 874-9018|http://www.churchfinder.com/churches/al/selma/new-cedar-grove-baptist-church
+o187308452497262|First Missionary Baptist Church of Moundville|32.9988|-87.6341|baptist|136 Griffin St|Moundville|AL|35474|(205) 371-9097|https://www.yellowpages.com/moundville-al/mip/first-baptist-church-7154306
+o18998396362808|Hope Community Church|32.4403|-87.0145|nondenom|2851 Earl Goodwin Pkwy|Selma|AL|36703
+o190446151788095|Mt Pilgrim Baptist Church|32.9379|-87.1730|baptist|51 Kings Pl|Brent|AL|35034|(205) 926-9009|https://www.newmountpilgrim.org/
+o191521058109603|True Holiness Church, Newbern, Alabama|32.6086|-87.5500|pentecostal||Newbern|AL
+o191937087437281|First United Baptist Church|32.6548|-87.8944|baptist||Forkland|AL|||https://www.nonprofitfacts.com/AL/First-United-Baptist-Church.html
+o191964937085796|Greater Faith In Christ Church|32.6931|-87.5880||202 1st St|Greensboro|AL|36744|(334) 624-5322
+o192042484158285|Fresh Anointing House of Worship Selma|32.4412|-87.0204||2907 Citizens Pkwy|Selma|AL|36701|(334) 876-9884|http://www.fahowselma.com/
+o19552808349095|Firebrands For Christ|32.3009|-87.7990||603 Abbott St|Linden|AL|36748|(334) 295-1700|http://www.firebrandsministries.org/
+o197605072817638|Selma Baptist Tower|32.4302|-87.0562|baptist||Selma|AL
+o19818497978700|Crosspoint Christian Church|32.4001|-87.0626||1710 W Dallas Ave|Selma|AL|36701|(334) 872-0086|http://www.crosspointselma.org/
+o198218148727290|Covenant Christian Church|32.4168|-87.0678||241 Old Marion Junction Rd|Selma|AL|36701|(334) 872-7405|http://www.covenantchristianchurch.weebly.com/
+o200611524011964|Word of Faith Worship Center|32.9513|-87.1273||663 Aldine St|Centreville|AL|35042|(205) 926-4555|http://wordoffaithworshipcenter.net/
+o200934982863448|Demopolis District United Methodist Church|32.5012|-87.8351|methodist|1208 S Cedar St|Demopolis|AL|36732|(334) 289-0519|http://www.umc.org
+o202626695559951|New Shalom Holiness Church|32.1130|-87.9893|pentecostal|50 County Road 9|Sweet Water|AL|36782|(334) 994-5005
+o203259637324982|Hunter Chapel Baptist Church|32.4080|-87.6050|baptist|5337 County Road 12|Faunsdale|AL|36738|(334) 289-8898|http://faunsdale-al.alabama-list.com/cedar-grove-baptist-church-81.html
+o205459332077054|Alive Again Apostolic Church|32.4377|-87.0147|pentecostal|2851 Earl Goodwin Pkwy|Selma|AL|36703|(334) 267-2203
+o205794573257960|Mt. Ebell Baptist Church Brent Al|32.9375|-87.1713|baptist||Brent|AL|||https://businessfinder.al.com/mt-ebell-baptist-church-brent-al.html
+o207044961718444|Hunter's Ministry|32.4518|-87.5134||100 W Franklin St|Uniontown|AL|36786|(334) 628-3911
+o207275360801702|Williams Chapel|32.7573|-87.6097||3520 County Road 19|Greensboro|AL|36744|(334) 624-1665
+o207308505775948|Canal Heights Church of Christ|32.5040|-87.8385|churchofchrist|1118 S Walnut Ave|Demopolis|AL|36732|(334) 289-3484|https://canalheights.churchofchrist.info/
+o209159822535362|Northern Heights Presbyterian Church|32.4202|-87.0119|presbyterian|1575 Marie Foster St|Selma|AL|36703|(334) 875-7787|https://www.pcusa.org/congregations/20802
+o210138721338117|Grace Fellowship|32.4147|-87.0333||402 J.L. Chestnut Jr Blvd|Selma|AL|36701|(334) 875-8033|http://gracefellowshipselma.org/
+o210213478965153|Campbell Chapel African American Episcopal Church|32.1442|-87.0736|episcopal|95 AL-89|Minter|AL|36761|(334) 872-4335
+o211095582331177|New Mount Lebanon Baptist Church|32.2829|-87.0439|baptist|3994 County Road 30|Sardis|AL|36775|(334) 877-0126
+o212347711471239|Blue Jean Selma Church|32.4098|-87.0190||1209 Selma Ave|Selma|AL|36703|(334) 219-0249|http://bluejeanselma.org
+o213702764823958|Providence Baptist Church|32.6340|-87.3158|baptist|206 AL-14|Marion|AL|36756|(334) 683-8001|http://www.churchfinder.com/churches/al/marion/providence-baptist-church
+o218033873371775|Shiloh Primitive Baptist Church|32.0571|-87.7873|baptist|4931 US Highway 43|Dixons Mills|AL|36736|(334) 992-4290
+o218603280594996|New Selmont Baptist Church|32.3914|-87.0069|baptist|215 Selmont Ave|Selma|AL|36703|(334) 872-4532|https://new-selmont-baptist-church.hub.biz/
+o222316234395743|Greater New Destiny Baptist Church Greensboro|32.6922|-87.6121|baptist|301 Millwood Rd|Greensboro|AL|36744
+o222402885423652|Third Street Church of God|32.7044|-87.5836|pentecostal|1102 3rd St|Greensboro|AL|36744|(334) 624-4700
+o225227726028608|St Emmanuel Baptist Church|32.0017|-87.3910|baptist|646 County Road 20|Camden|AL|36726|(334) 682-5268|http://destinychurchdotha5.wixsite.com/destiny-church
+o229003144782130|First Methodist Church of Greensboro|32.8588|-87.5803|methodist|1404 Main St|Greensboro|AL|36744|(334) 624-8311
+o229242769651045|Star Bethel P.B. Church|32.0561|-87.8667||8514 CR-6|Sweet Water|AL|36782|(334) 994-4917|https://star-bethel-pb-chu.hub.biz/
+o230089422419764|Christian Grace Apostolic Church|32.4451|-87.0179|pentecostal|2929 Citizens Pkwy|Selma|AL|36701|(334) 526-2389|http://www.christiangrace.net/
+o231972535267447|Lloyd Chapel Baptist Church|32.6655|-87.8149|baptist|3860 County Road 41|Forkland|AL|36740
+o235746823758510|St. Matthew Baptist Church|32.8913|-87.9790|baptist|2701 County Road 174|Eutaw|AL|35462||https://giv.li/q0st56
+o239680561464315|Freedom Baptist Church of Selma|32.4250|-87.0313|baptist|1910 Summerfield Rd|Selma|AL|36701|(334) 875-9222|https://freedom-baptist-church-of-selma.hub.biz/
+o240149799114318|Westside Baptist Church|32.5085|-87.8556|baptist|801 Maria Ave|Demopolis|AL|36732|(334) 289-3180|http://www.westsidebaptistchurch.com/
+o240663623998072|Greater Kingdom Citadel|32.4408|-87.0243||2902 N Broad St|Selma|AL|36701|(334) 875-7452
+o242436705596260|St Paul Baptist Church|32.4042|-87.7079|baptist|40905 AL-69|Gallion|AL|36742|(334) 289-8193
+o243233403966341|Westwood Church of God|32.4248|-87.0847|pentecostal|2905 Landline Rd|Selma|AL|36701|(334) 874-6070|http://www.westwoodministries.yolasite.com/
+o243693636073988|Assembly of God Worship Center|32.9397|-87.1333|pentecostal|522 Montgomery Hwy|Centreville|AL|35042|(205) 926-6363|http://www.ag.org
+o244454853703036|Orrville United Methodist Church|32.3049|-87.2460|methodist|126 Mill St S|Orrville|AL|36767|(334) 996-8878|http://www.awfumc.org/churchdetail/568638
+o244665458886267|Pruitt Springs Baptist Church|32.8639|-87.6076|baptist|2902 Co Rd 31|Moundville|AL|35474|(205) 371-2576
+o245603020560676|River Of Life Church|32.5213|-87.8379||507 N Walnut Ave|Demopolis|AL|36732|(256) 654-4727
+o245700466878512|First United Baptist Church|32.4518|-87.5244|baptist||Uniontown|AL
+o246036424046088|Providence Baptist Church|32.4202|-87.0279|baptist|1510 Tremont St|Selma|AL|36701|(334) 526-4144|https://providence-baptist-church-al-9.hub.biz/
+o246285092226376|Mt. Zion Missionary Baptist Church|32.8441|-87.9066|baptist|7040 Al Highway 39|Boligee|AL|35443|(205) 372-2966|https://www.givelify.com/donate/NTA1Mjc=/selection
+o246425774105437|New Pentecostal Church|32.7016|-87.6070|pentecostal|708 Hobson St|Greensboro|AL|36744|(334) 624-8015|https://new-pentecostal-holiness-church.hub.biz/
+o246500093201718|First United Methodist Church|32.7045|-87.5960|methodist|1404 Main St|Greensboro|AL|36744|(334) 624-8311|http://www.greensborofumc.com
+o247940388030405|Pleasant Grove Missionary Baptist Church|32.7013|-87.5919|baptist||Greensboro|AL||(334) 624-8446
+o25038138601682|Dominion Church|32.9856|-87.6317||31 Shadowwood St|Moundville|AL|35474|(205) 535-9506|http://www.wearedominion.church/
+o253209232654107|New Birth Outreach Ministry|32.5087|-87.8315||803 S Ash Ave|Demopolis|AL|36732|(334) 654-5114
+o253763356619402|North Perry Church Our Lord|32.7978|-87.4028||100 Hopkins Loop|Marion|AL|36756|(205) 926-4706
+o255118207835045|Unbranded Community Church|32.3077|-87.7969|nondenom|318 S Main St|Linden|AL|36748|(601) 938-3901
+o256606748342969|John the Baptist|32.3020|-87.2067|baptist|1501 Co Rd 122|Orrville|AL|36767|(334) 996-3201
+o257343327157419|Wayman Chapel AME Church|32.5222|-87.0424|methodist|9089 County Road 37|Selma|AL|36701|(334) 418-4732
+o260812958502931|Blessed Be the Name of Jesus|32.4098|-87.0147||1600 Alabama Ave|Selma|AL|36703|(334) 526-2414
+o264066198067352|Selma Avenue Church of Christ|32.4103|-87.0179|churchofchrist|1315 Selma Ave|Selma|AL|36703|(334) 875-4000|http://www.church-of-christ.org
+o264066487832049|Selmont Community Baptist Church|32.4128|-87.0228|baptist||Selma|AL||(334) 874-3271
+o267143532225166|Elbethel Baptist Church|32.4727|-87.0549|baptist|219 Persimmon Tree Rd|Valley Grande|AL|36701|(334) 684-9544
+o269356525613437|Small Memorial AME Zion Church|32.3915|-87.8985|methodist|19 Co Hwy 21|Demopolis|AL|36732|(334) 289-5565
+o272184667131731|St James Baptist Church|32.9472|-87.6641|baptist|17774 County Road 21|Moundville|AL|35474|(205) 371-4481|http://www.stjamesmbchurch.org/
+o272564980028497|Greater Saint Paul Missionary Baptist Church|32.4224|-87.0205|baptist|1207 1st Ave|Selma|AL|36703|(334) 875-3494|https://greater-st-paul-s-missionary-baptist-church.hub.biz/
+o278974213966715|Apostolic Temple|32.3041|-87.7867|pentecostal|215 Shields St|Linden|AL|36748|(334) 295-4977|http://www.apostolictemple.org
+o28800995306455|Cowboy Church of the Prairie|32.4505|-87.5052||77 Noel Cir|Uniontown|AL|36786|(334) 217-1138
+o31249313868287|Summerfield Baptist Church|32.5163|-87.0419|baptist|72 Main St|Valley Grande|AL|36701|(334) 872-5793|https://summerfieldbaptist.com/
+o31953567662049|West Trinity Baptist Church|32.4185|-87.0327|baptist|310 L L Anderson Ave|Selma|AL|36701|(334) 874-9751
+o32870455332587|St.Thomas African Methodist Episcopal Church|32.7432|-87.5583|methodist|1365 County Road 51|Greensboro|AL|36744
+o34113609293769|Bible Way True Holiness Church|32.7512|-87.6384|pentecostal|2478 County Road 21|Greensboro|AL|36744|(334) 624-3203
+o3434571289993|Forkland United Methodist Church|32.6471|-87.8818|methodist|3856 Forkland Park Rd|Forkland|AL|36740
+o34890712742589|Community Baptist Church|32.9086|-87.6403|baptist|160 Chancey Ln|Moundville|AL|35474|(205) 371-2246
+o35548001120852|Temple Gate SDA Church|32.4214|-87.0202|adventist|1601 Franklin St|Selma|AL|36703|(334) 875-9753|http://www.templegate22.adventistchurchconnect.org/
+o38374372099012|First Missionary Baptist Church|32.3064|-87.7861|baptist|71 Johnsonville Rd|Linden|AL|36748|(334) 295-1954|http://fbctyler.org/
+o41731768392873|Shepherd's Love Ministry|32.6139|-87.3210||1604 Highway 5 S|Marion|AL|36756|(334) 683-9153
+o42881034605071|Rhodes Chapel Church|32.4205|-87.0198||1307 Eugene Ave|Selma|AL|36703|(334) 877-3341
+o43291389277484|Trinity - Selma|32.3942|-87.0721||2410 W Dallas Ave|Selma|AL|36701
+o43654172651938|Crossroads Community Church|32.0558|-87.7874|nondenom||Dixons Mills|AL|36736|(334) 992-2645
+o45147975050458|Rangeline Baptist Church|32.4239|-87.8284|baptist|5805 County Road 19|Linden|AL|36748|(334) 289-6480|http://www.churchfinder.com/churches/al/linden/rangeline-baptist-church
+o45721271182647|Bible Baptist Fellowship|32.0045|-87.2920|baptist|85 Camden Bypass|Camden|AL|36726|(334) 682-9471
+o49704109377285|Selma Church Of God On Highland Ave|32.4325|-87.0526|pentecostal|2004 W Highland Ave|Selma|AL|36701|(334) 872-8657|http://selmacom.net
+o51309375600754|Church Aflame|32.4995|-87.8406||431 Oasis Lane|Demopolis|AL|36732|(334) 289-5809
+o52186033964726|Hickory Grove Baptist Church|32.6328|-87.3173|baptist|950 Hickory Grove Church Rd|Marion|AL|36756|(334) 683-9877
+o58128166086284|Unity Baptist Church|32.2451|-87.7953|baptist|18407 US-43|Linden|AL|36748|(334) 295-1560
+o60270367358341|Cornerstone Church|32.3039|-87.7903||702 7th Ave|Linden|AL|36748|(334) 295-0044|https://cornerstonechurchlinden.com/
+o62783674967272|First United Seventh-day Adventist Church|32.8327|-87.8849|adventist|402 Vera Vista Ave|Eutaw|AL|35462|(205) 372-0555|http://adventist.org/
+o65669020684589|Mount Olive Missionary Baptist Church-The Olive|32.5064|-87.7716|baptist|12024 US Highway 80|Gallion|AL|36742|(334) 289-0305|https://theoliveal.org
+o71339655473469|Ellwood Community Church|32.4117|-87.0149|nondenom|1705 Selma Ave|Selma|AL|36703|(334) 872-6000|http://ministry.com
+o7172039287024|New Kingdom Ministry|32.9428|-87.6446||54 New Life Ln|Moundville|AL|35474|(205) 331-6549
+o71878077780077|God’s House of Worship|32.6218|-87.3177||17100 Coretta Scott King Hwy|Marion|AL|36756|(334) 683-6868
+o72331487124637|Gilfield Baptist Church|32.4979|-87.8036|baptist|1610 Old Springhill Rd|Demopolis|AL|36732|(334) 289-4877
+o72865255670825|El Bethel Missonary Baptist Church|32.4653|-87.0913|baptist|2752 Persimmon Tree Rd|Selma|AL|36701
+o72994635423374|Iglesia Cristo para las naciones Demopolis|32.5024|-87.8099||1916 US-80|Demopolis|AL|36732|(205) 617-1199||||es
+o73722835382854|Eastern Star Baptist Church|32.5100|-87.8243|baptist|Arcola St & 3rd Avenue|Demopolis|AL|36732|(334) 289-0807|http://www.easternstarbaptistal.org/index.php
+o76856512985682|Selma West Village Church of the Nazarene|32.4171|-87.0437|nazarene|203 Hopson St|Selma|AL|36701|(334) 874-7200|http://www.nazarene.org/
+o77375202770119|First Congregational Church of Marion|32.6275|-87.3285|ucc|601 Clay St|Marion|AL|36756|(334) 683-9622
+o794605868054|Lewis Chapel AME Zion Church|32.3045|-87.7905|methodist|701 E 7th Ave|Linden|AL|36748|(334) 422-3042|https://www.paypal.com/cgi-bin/webscr
+o79827114667138|Macedonia Apostolic Church|32.4170|-87.0117|pentecostal|2013 Clinton Ave|Selma|AL|36703|(334) 875-5338|https://macedonia-apostolic-church.hub.biz/
+o83145050616589|Christ King Episcopal Church|32.4310|-87.0218|episcopal|1204 Highland Ave|Selma|AL|36701|(334) 872-9997|http://www.CTKSelma.net/
+o8321213843687|Jesus Chirst Church Of God|32.4216|-87.0241|pentecostal||Selma|AL|36701
+o8358584260006|New Jerusalem Missionary Baptist Church of Greensboro, Alabama|32.7344|-87.6263|baptist|1248 County Road 21|Greensboro|AL|36744|(334) 624-8000
+o87815956695939|Greensboro Bible Methodist Church|32.7031|-87.6035|methodist|2004 South St|Greensboro|AL|36744|(334) 624-4298
+o88744747716725|Greater Linden AOH Church of God|32.3031|-87.8032|pentecostal||Linden|AL
+o8886763970028|St Matthew Ame Church|32.7044|-87.5976|methodist|1006 Morse St|Greensboro|AL|36744|(334) 624-7130
+o89531682450142|Greater Linden AOH Church of God|32.3003|-87.7167|pentecostal||Linden|AL
+o90087325356639|Church of the Vine|32.9764|-87.7643||70 Owens St|Moundville|AL|35474|(205) 371-6593|https://vbspro.events/p/illuminationstationvbsatthevinechurch
+o90861632763994|Mt. Hebron Primitive Baptist Church|32.2740|-87.6181|baptist|976 7th Ave|Thomaston|AL|36783|(334) 627-3832
+o94301330125903|Faith Missionary Baptist Church|32.6064|-87.3185|baptist|36 Henry St|Marion|AL|36756|(334) 292-1538|http://www.faithbcmarion.org/
+o94528961951368|Zion Friendship Baptist Church|32.8372|-87.8814|baptist|4644 US-43|Eutaw|AL|35462|(205) 372-2416
+o95771437112588|Saint Paul's Methodist Church|32.3934|-87.0166|methodist|826 Choctaw Ave|Selma|AL|36701|(334) 872-6314|http://stpaulsselma.dioala.org
+o97337001126399|Kingdom Purpose International Ministries|32.9975|-87.6298||Market St|Moundville|AL|35474
+o98807894931808|Ebeneezer Baptist Church|32.6702|-87.8564|baptist|2035 County Road 41|Forkland|AL|36740|(334) 289-8995
 r14084388|Pine Grove Baptist Church|32.8139|-87.2678|baptist||Brent|AL
-r14484055|Ocmulgee Baptist Church|32.5312|-87.1036|baptist||Selma|AL
+r14484055|Ocmulgee Baptist Church|32.5312|-87.1036|baptist|122 Ocmulgee Church Rd|Selma|AL|36701|(334) 872-5494|http://ocmulgeebc.org/
 r16713510|Evening Star Baptist Church|32.5392|-87.7452|baptist||Demopolis|AL
 r18464149|Saint Stephens Church|32.8423|-87.8924|episcopal|403 Eutaw Ave|Eutaw|AL|35462|(205) 496-0711|https://ststephen.dioala.org|Su 11:00
 w1000033417|Beloved Apostolic Church|32.3721|-87.0086|pentecostal|700 Roosevelt Street|Selma|AL|36702|(334) 874-4104|https://www.belovedapostolicchurch.com/|Su 11:05, 18:00
 w1000034859|Zion Church|32.3757|-87.0033|||Selma|AL
-w1004106989|Providence Missionary Baptist Church|32.3857|-87.0383|baptist|1694 Kings Bend Road|Selma|AL
-w1008096180|Calvary Baptist Church|32.2252|-87.7933|baptist||Linden|AL
+w1004106989|Providence Missionary Baptist Church|32.3857|-87.0383|baptist|1694 Kings Bend Road|Selma|AL|36701|(334) 877-1755|https://providence-missionary-baptist-church.hub.biz/
+w1008096180|Calvary Baptist Church|32.2252|-87.7933|baptist|17095 US-43|Linden|AL|36748|(334) 295-8334|http://www.calvarybaptist.org
 w1008096271|Saint Martin Church|32.2451|-87.7955|||Linden|AL
 w1009931412|Bethlehem Baptist Church|32.1659|-87.7899|baptist||Sweet Water|AL
 w1010217987|Wayne Baptist Church|32.1165|-87.7783|baptist||Sweet Water|AL
-w1011519640|Gallion Baptist Church|32.5094|-87.7009|baptist||Demopolis|AL
+w1011519640|Gallion Baptist Church|32.5094|-87.7009|baptist|400 Gallion Rd|Demopolis|AL|36742|(334) 289-3483|http://gallionbaptistchurch.placeweb.site
 w1011723203|Jones Chapel|32.0916|-87.7776|||Sweet Water|AL
 w1011723222|House of Prayer Church|32.0889|-87.7809|||Sweet Water|AL
-w1011723299|Central Baptist Church|32.0585|-87.7857|baptist||Sweet Water|AL
+w1011723299|Central Baptist Church|32.0585|-87.7857|baptist|3620 County Road 6|Sweet Water|AL|36736|(334) 992-2351|http://centralcares.church/
 w1011723317|Dixons Mills United Methodist Church|32.0579|-87.7866|methodist||Sweet Water|AL
 w1011723341|Freedomland Church|32.0560|-87.7866|||Sweet Water|AL
-w1011922991|Rock Babylon Missionary Baptist Church|32.0512|-87.7876|baptist||Sweet Water|AL
+w1011922991|Rock Babylon Missionary Baptist Church|32.0512|-87.7876|baptist||Sweet Water|AL||(334) 992-4760|https://rbc652.wixsite.com/mysite
 w1011923016|Dixons Mill Church|32.0586|-87.7880|||Sweet Water|AL
-w1013743041|Tabernacle Church|32.3671|-87.7409|||Linden|AL
+w1013743041|Tabernacle Church|32.3671|-87.7409|||Linden|AL|36742|(334) 295-5678
 w1013743075|Lovely Baptist Church|32.3626|-87.7475|baptist||Linden|AL
-w1013743091|Providence Baptist Church|32.3599|-87.7563|baptist||Linden|AL
-w1015166321|Saint Andrews Church|32.5101|-87.7010|||Demopolis|AL
-w1015369612|Oak Grove Baptist Church|32.5465|-87.6801|baptist||Demopolis|AL
+w1013743091|Providence Baptist Church|32.3599|-87.7563|baptist|36560 Al Highway 69|Linden|AL|36742|(334) 295-5095|https://providence-baptist-church-al-11.hub.biz/
+w1015166321|Saint Andrews Church|32.5101|-87.7010|episcopal|Co Rd 12|Demopolis|AL|36742|(334) 289-3363
+w1015369612|Oak Grove Baptist Church|32.5465|-87.6801|baptist|142 Oak Grove Rd|Demopolis|AL|36744|(334) 289-1951|http://www.oakgrovembaptist.org/
 w1016283770|Zion Church|32.5824|-87.6865|||Demopolis|AL
-w1017180429|Rhodes Chapel Baptist Church|32.7995|-87.5968|baptist||Greensboro|AL
+w1017180429|Rhodes Chapel Baptist Church|32.7995|-87.5968|baptist|1580 Rhodes St|Greensboro|AL|36744|(334) 624-2080
 w1017280294|Puritt Spring Church|32.8647|-87.6071|||Akron|AL
 w1017280435|New Haven Church|32.8214|-87.5997|||Greensboro|AL
-w1017831293|Havana Church|32.8965|-87.6247|||Akron|AL
+w1017831293|Havana Church|32.8965|-87.6247|methodist|715 Co Rd 37|Akron|AL|35474
 w1019195265|Patten Chapel|32.9609|-87.6244|||Moundville|AL
 w1029349809|Starlight Baptist Church|32.9067|-87.8364|baptist||Eutaw|AL
 w1054027749|Mount Ivah Church|32.8420|-87.3693|||Tuscaloosa|AL
@@ -392,31 +569,31 @@ w1055256828|Salem Church|32.8336|-87.3828|||Tuscaloosa|AL
 w1055257087|Sardis Baptist Church|32.8012|-87.3439|baptist||Marion|AL
 w1055577352|Little Rock Church|32.7926|-87.2758|||Marion|AL
 w1055577622|Bethlehem Baptist Church|32.8036|-87.3108|baptist||Marion|AL
-w1055577680|Heiberger Methodist Church|32.7749|-87.2767|methodist||Marion|AL
+w1055577680|Heiberger Methodist Church|32.7749|-87.2767|methodist||Marion|AL|36756|(334) 683-8967
 w1055867150|Mount Zion Church|32.7361|-87.3591|||Marion|AL
 w1055867152|Calvary Church|32.7341|-87.3566|||Marion|AL
 w1056147288|Mount Nebo Church|32.7937|-87.3684|||Marion|AL
 w1056265633|Oak Grove Church|32.8119|-87.4250|||Tuscaloosa|AL
 w1056328758|North Perry Church|32.8283|-87.4309|||Tuscaloosa|AL
 w1056328827|Spring Hill Church|32.8622|-87.4298|||Tuscaloosa|AL
-w1056348064|Antioch Baptist Church|32.8226|-87.4590|baptist||Tuscaloosa|AL
-w1056348295|Lake Payne Church|32.8288|-87.4471|||Tuscaloosa|AL
+w1056348064|Antioch Baptist Church|32.8226|-87.4590|baptist||Tuscaloosa|AL|36756||http://antiochbaptistchurch29.placeweb.site/
+w1056348295|Lake Payne Church|32.8288|-87.4471|pentecostal|236 Co Rd 29|Tuscaloosa|AL|36756|(334) 683-8308
 w1056456520|Waycross Bible Methodist Church|32.8305|-87.4382|methodist||Tuscaloosa|AL
 w1056544911|Bethany Church|32.7648|-87.4434|||Greensboro|AL
 w1056545035|Faith Chapel Baptist Church|32.7859|-87.4124|baptist||Marion|AL
-w1056683293|First Presbyterian Church|32.6313|-87.3187|presbyterian||Marion|AL
+w1056683293|First Presbyterian Church|32.6313|-87.3187|presbyterian|502 Washington St|Marion|AL|36756|(205) 632-8104|http://www.sermoncloud.com/marion-presbyterian-church
 w1056784470|Springhill Church|32.7076|-87.3731|||Marion|AL
 w1056784727|Mount Tabor Church|32.7449|-87.3655|||Marion|AL
 w1057053563|Mount Nebo Methodist Church|32.6779|-87.3094|methodist||Marion|AL
 w1057053804|Union Church|32.7206|-87.3325|||Marion|AL
-w1057056817|Friendship Church|32.6442|-87.2881|||Marion|AL
-w1057691885|Siloam Baptist Church|32.6309|-87.3194|baptist||Marion|AL
+w1057056817|Friendship Church|32.6442|-87.2881|baptist|20987 AL-183|Marion|AL|36756|(334) 683-4748
+w1057691885|Siloam Baptist Church|32.6309|-87.3194|baptist|505 Washington St|Marion|AL|36756|(334) 683-6313|http://thesiloambaptist.com/
 w1057787962|Church of Christ|32.6342|-87.3156|churchofchrist||Marion|AL
-w1057788079|First Methodist Church|32.6346|-87.3185|methodist||Marion|AL
+w1057788079|First Methodist Church|32.6346|-87.3185|methodist|110 Washington St|Marion|AL|36756|(334) 683-6543
 w1057788094|Marion Methodist Church|32.6353|-87.3204|methodist||Marion|AL
-w1057788095|Saint Wilfrids Episcopal Church|32.6358|-87.3186|episcopal||Marion|AL
+w1057788095|Saint Wilfrids Episcopal Church|32.6358|-87.3186|episcopal|104 Clements St|Marion|AL|36756|(334) 683-6562|http://www.stwilfrids.dioala.org/
 w1058041862|Church of God|32.6218|-87.3174|pentecostal||Marion|AL
-w1058041906|First Baptist Church|32.6287|-87.3186|baptist||Marion|AL
+w1058041906|First Baptist Church|32.6287|-87.3186|baptist|804 Washington St|Marion|AL|36756|(334) 683-8940
 w1058338482|Mount Olive Primitive Baptist Church|32.7901|-87.0551|baptist||Maplesville|AL
 w1058430828|Pineview Assembly Of God|32.6952|-87.4222|pentecostal||Marion|AL
 w1058430830|Fellowship Baptist Church|32.6918|-87.4487|baptist||Marion|AL
@@ -424,14 +601,14 @@ w1058741783|Mount Herman Church|32.7727|-87.4993|||Greensboro|AL
 w1058742009|Saint Thomas Church|32.7434|-87.5569|||Greensboro|AL
 w1058742059|Hickory Stand Church|32.7295|-87.5115|||Greensboro|AL
 w1058742192|Wallis Chapel|32.7703|-87.5063|||Greensboro|AL
-w1059120513|Union Grove Church|32.7138|-87.5567|||Greensboro|AL
-w1059434665|Greensboro Baptist Church|32.7045|-87.5918|baptist||Greensboro|AL
-w1068598034|True Light Tabernacle Church|32.2117|-87.7884|||Linden|AL
+w1059120513|Union Grove Church|32.7138|-87.5567|baptist|888 Union Grove Rd|Greensboro|AL|36744|(334) 507-2110|http://www.uniongrovemissionarybaptistchurch.org/pastor.html
+w1059434665|Greensboro Baptist Church|32.7045|-87.5918|baptist|908 Main St|Greensboro|AL|36744|(334) 624-4343|https://greensborobaptistchurch.com/
+w1068598034|True Light Tabernacle Church|32.2117|-87.7884|pentecostal|16025 US-43|Linden|AL|36748|(334) 295-0705
 w1068681934|Saint Pauls Church|32.4050|-87.7069|||Demopolis|AL
 w1068688659|Saint Pauls Church|32.6416|-87.6464|||Greensboro|AL
-w1076138127|Hopewell Church|32.6436|-87.4044|||Marion|AL
+w1076138127|Hopewell Church|32.6436|-87.4044|baptist|1570 Hopewell Church Rd|Marion|AL|36756|(334) 683-6965
 w1078687489|Morning Star Baptist Church|32.6710|-87.3967|baptist||Marion|AL
-w1078870627|Ephesus Baptist Church|32.7309|-87.1980|baptist||Marion|AL
+w1078870627|Ephesus Baptist Church|32.7309|-87.1980|baptist||Marion|AL|36756|(334) 683-8195|http://www.ephesusbaptist.church/
 w1079346366|Oak Grove Church|32.6421|-87.4719|||Greensboro|AL
 w1080159468|Healing Springs Church|32.5297|-87.3631|||Marion|AL
 w1080420482|Greenleaf Missionary Baptist Church|32.5904|-87.4405|baptist||Marion|AL
@@ -441,16 +618,16 @@ w1081037186|Newbern Presbyterian Church|32.5934|-87.5318|presbyterian||Greensbor
 w1081652948|Woodlawn Church|32.5012|-87.4072|||Uniontown|AL
 w1081979534|Mount Mariah Baptist Church|32.5559|-87.4604|baptist||Uniontown|AL
 w1082216178|Oak Grove Church|32.4961|-87.4978|||Uniontown|AL
-w1082216254|Oak Grove Primitive Baptist Church|32.4895|-87.5002|baptist||Uniontown|AL
+w1082216254|Oak Grove Primitive Baptist Church|32.4895|-87.5002|baptist||Uniontown|AL|||https://faywestchurches.wordpress.com/churches/community/oak-grove
 w1082771567|Lily Hill Church|32.5142|-87.5285|||Uniontown|AL
 w1083079389|Star Bethel Church|32.4508|-87.4367|||Uniontown|AL
-w1083568885|First Baptist Church|32.4481|-87.5113|baptist||Uniontown|AL
+w1083568885|First Baptist Church|32.4481|-87.5113|baptist|Cahaba Rd|Uniontown|AL|36786|(334) 628-6281|http://first-baptist-church-uniontown-usa.placestars.com
 w1083568899|Uniontown Baptist Church|32.4490|-87.5134|baptist||Uniontown|AL
 w1083667879|Second Baptist Church|32.4386|-87.4979|baptist||Uniontown|AL
 w1083667958|Uniontown Church of God|32.4432|-87.4946|pentecostal||Uniontown|AL
 w1083913059|Shady Grove Church|32.3583|-87.4316|||Uniontown|AL
 w1083913290|Living Hope Baptist Church|32.3844|-87.4441|baptist||Uniontown|AL
-w1084071425|Quinn African Methodist Episcopal Chapel|32.4492|-87.5172|methodist||Uniontown|AL
+w1084071425|Quinn African Methodist Episcopal Chapel|32.4492|-87.5172|methodist|394 Washington St|Uniontown|AL|36786|(334) 628-3722|http://quinn-african-methodist-episcopal-chapel.placestars.com
 w1084166921|Mount Valley Church|32.5826|-87.5276|||Uniontown|AL
 w1084481936|Mount Calvary Church|32.3905|-87.5098|||Uniontown|AL
 w1084535316|Aimwell Baptist Church|32.3154|-87.4574|baptist||Uniontown|AL
@@ -458,7 +635,7 @@ w1085230647|Friendship Baptist Church|32.3789|-87.4702|baptist||Uniontown|AL
 w1085481185|Canaan Baptist Church|32.3212|-87.4985|baptist||Thomaston|AL
 w1085481210|Hebron Baptist Church|32.3371|-87.5086|baptist||Uniontown|AL
 w1085655504|First United Methodist Church of Uniontown|32.4528|-87.5148|methodist||Uniontown|AL
-w1085655509|Holy Cross Episcopal Church|32.4516|-87.5171|episcopal||Uniontown|AL
+w1085655509|Holy Cross Episcopal Church|32.4516|-87.5171|episcopal|5097 US-80|Uniontown|AL|36786|(205) 792-5036
 w1085731644|Sanctified Church|32.4552|-87.5208|||Uniontown|AL
 w1085947856|Saint Marys Baptist Church|32.4685|-87.4258|baptist||Uniontown|AL
 w1086323187|Mount Gilead Church|32.7557|-87.1261||||AL
@@ -486,22 +663,22 @@ w1089931717|Faith Chapel|32.5685|-87.2908|||Marion|AL
 w1089957016|Green Liberty Church|32.5132|-87.2865|||Marion|AL
 w1090638242|Saint John Church|32.7800|-87.5699|||Greensboro|AL
 w1090638572|Rameys Chapel|32.8167|-87.5555|||Greensboro|AL
-w1091140697|Willow Springs Baptist Church|32.8180|-87.5477|baptist||Greensboro|AL
+w1091140697|Willow Springs Baptist Church|32.8180|-87.5477|baptist||Greensboro|AL||(205) 534-5191
 w1091140900|Liberty Church|32.8768|-87.5238|||Tuscaloosa|AL
 w1091141020|Macedonia Church|32.8488|-87.6011|||Akron|AL
 w1091141093|Morning Star Church|32.8300|-87.5740|||Greensboro|AL
 w1091749775|Pine Flat Church|32.9049|-87.4533|||Tuscaloosa|AL
 w1091749860|Pleasant Valley Church|32.8501|-87.4763|||Tuscaloosa|AL
 w1091973551|China Grove Church|32.9241|-87.5077|||Tuscaloosa|AL
-w1091992076|Pleasant Hill Baptist Church|32.9674|-87.5384|baptist||Moundville|AL
+w1091992076|Pleasant Hill Baptist Church|32.9674|-87.5384|baptist|Pleasant Hill Cemetery|Moundville|AL|35474|(205) 371-2543
 w1092454853|Alex Chapel|32.5579|-87.5972|baptist||Uniontown|AL
 w1092762112|Salem Church|32.9979|-87.5697|||Moundville|AL
 w1092762323|Fairview Church|32.9817|-87.5672|||Moundville|AL
 w1093017296|Whitsitt Church|32.5900|-87.5941|||Greensboro|AL
-w1093279048|Rising Star Baptist Church|32.7187|-87.5960|baptist||Greensboro|AL
+w1093279048|Rising Star Baptist Church|32.7187|-87.5960|baptist|360 County Road 19|Greensboro|AL|36744|(334) 624-7004|http://risingstarbaptist.org
 w1097581957|Pine Grove Church|32.6750|-87.5661|||Greensboro|AL
-w1143874081|John the Baptist Church|32.4951|-87.7464|baptist||Demopolis|AL
-w1167872054|Saint Luke Baptist Church|32.4098|-87.7506|baptist||Demopolis|AL
+w1143874081|John the Baptist Church|32.4951|-87.7464|baptist|1195 Sparks Rd|Demopolis|AL|36742|(334) 289-6974
+w1167872054|Saint Luke Baptist Church|32.4098|-87.7506|baptist|2605 County Road 5|Demopolis|AL|36742|(334) 289-9970
 w1188192056|Rock Spring Church|32.1417|-87.7250|||Sweet Water|AL
 w1221036992|Mount Horeb Church|32.5579|-87.5489|||Uniontown|AL
 w1221345069|Mount Sinai Church|32.5334|-87.5982|||Uniontown|AL
@@ -510,7 +687,7 @@ w1222548659|Saint Michaels Church|32.5104|-87.6270|||Uniontown|AL
 w1222672246|Church Of God In Christ|32.5169|-87.5977|pentecostal||Uniontown|AL
 w1222672301|Hunter Chapel|32.5159|-87.6023|||Uniontown|AL
 w1223374635|Mount Olive Missionary Baptist Church|32.5105|-87.7150|baptist||Demopolis|AL
-w1224677106|Jerusalem Church|32.5540|-87.7672|||Demopolis|AL
+w1224677106|Jerusalem Church|32.5540|-87.7672||100 Baker Rd|Demopolis|AL|36742|(334) 289-9467|http://jerusalembaptistchurch.org
 w1225350983|Mars Hill Church|32.5982|-87.7163|||Demopolis|AL
 w1225504595|New Hope Church|32.6998|-87.7437|||Greensboro|AL
 w1225574261|Mount Mariah Church|32.6928|-87.6608|||Greensboro|AL
@@ -522,16 +699,16 @@ w1228173749|Saint Marks Church|32.7573|-87.6097|||Greensboro|AL
 w1228173803|Mount Olive Church|32.7464|-87.6344|||Greensboro|AL
 w1228173885|Jerusalem Church|32.7397|-87.6261|||Greensboro|AL
 w1228340414|Hill Zion Church|32.8309|-87.6693|||Akron|AL
-w1228467949|Concord Church|32.8983|-87.6550|baptist||Akron|AL
+w1228467949|Concord Church|32.8983|-87.6550|baptist|9850 AL-60|Akron|AL|35474|(205) 371-6564|http://www.concordbaptistchurch.org
 w1228468004|Martin Mission Church|32.8924|-87.6734|||Akron|AL
-w1228468006|Jerusalem Church|32.8914|-87.6752|||Akron|AL
-w1228978631|Mount Hebron Church|32.8451|-87.6868|||Akron|AL
+w1228468006|Jerusalem Church|32.8914|-87.6752|baptist|8615 AL-60|Akron|AL|35474|(205) 372-4612
+w1228978631|Mount Hebron Church|32.8451|-87.6868|baptist|186 Co Rd 34|Akron|AL|35441
 w1228978839|Spring Hill Church|32.8874|-87.6907|||Akron|AL
 w1229208988|Fivemile Church|32.8466|-87.7060|||Akron|AL
 w1230145978|Saint Stephens Church|32.7807|-87.7061|||Akron|AL
 w1230228404|Wesley Church|32.8378|-87.7378|||Akron|AL
 w1230228427|Friendship Church|32.8231|-87.7522|||Akron|AL
-w1230741647|Stewart Church|32.9086|-87.7038|||Akron|AL
+w1230741647|Stewart Church|32.9086|-87.7038|methodist|1920 County Road 45|Akron|AL|35441
 w1235205285|New Hope Primitive Baptist Church|32.8501|-87.9311|baptist||Eutaw|AL
 w1235205386|Jerusalem Baptist Church|32.8271|-87.9686|baptist||Eutaw|AL
 w1235320457|Zion Brush Creek Church|32.8553|-87.9608|||Eutaw|AL
@@ -539,50 +716,50 @@ w1236751696|Piney Grove Baptist Church|32.8785|-87.9030|baptist||Eutaw|AL
 w1237949523|Bethlehem Primitive Baptist Church|32.8711|-87.9271|baptist||Eutaw|AL
 w1238465463|Salem Methodist Church|32.9522|-87.8550|methodist||Eutaw|AL
 w1238982339|Cedar Grove Baptist Church|32.9856|-87.7963|baptist||Tuscaloosa|AL
-w1258824996|New Hope Church|32.1282|-87.6719|||Thomaston|AL
-w1259144801|Saint Wisdom Church|32.0269|-87.3708|||Camden|AL
+w1258824996|New Hope Church|32.1282|-87.6719|baptist|6151 County Road 30|Thomaston|AL|36754|(334) 357-1862
+w1259144801|Saint Wisdom Church|32.0269|-87.3708|catholic||Camden|AL
 w1304006492|New Bethany Baptist Church|32.9357|-87.8074|baptist||Akron|AL
 w1304111142|Union Christian Church|32.9526|-87.8858|||Eutaw|AL
 w1304195981|Mount Pleasant Church|32.9763|-87.7757|||Akron|AL
-w1335807964|First Presbyterian Church|32.5185|-87.8360|presbyterian||Demopolis|AL
-w1340861125|Linden Methodist Church|32.3105|-87.7977|methodist||Linden|AL
+w1335807964|First Presbyterian Church|32.5185|-87.8360|presbyterian|300 N Strawberry Ave|Demopolis|AL|36732|(334) 289-3895|http://www.demopolispresbyterian.com
+w1340861125|Linden Methodist Church|32.3105|-87.7977|methodist|401 N Main St|Linden|AL|36748|(334) 295-5061|https://linden-united-methodist-church.myfreesites.net/location
 w1340861128|Linden Presbyterian Church|32.3091|-87.7985|presbyterian||Linden|AL
-w1340861129|Linden Church of Christ|32.3096|-87.7986|churchofchrist||Linden|AL
-w1340861413|New Morning Star Baptist Church|32.5155|-87.8313|baptist||Demopolis|AL
-w1340861414|Trinity Episcopal Church|32.5196|-87.8392|episcopal||Demopolis|AL
-w1340861415|Christian Baptist Chapel|32.5201|-87.8333|baptist||Demopolis|AL
+w1340861129|Linden Church of Christ|32.3096|-87.7986|churchofchrist|318 N Main St|Linden|AL|36748|(334) 295-8365|http://www.church-of-christ.org
+w1340861413|New Morning Star Baptist Church|32.5155|-87.8313|baptist|119 S Ash Ave|Demopolis|AL|36732|(334) 289-2637|http://www.thestarindemopolis.org/
+w1340861414|Trinity Episcopal Church|32.5196|-87.8392|episcopal|401 N Main Ave|Demopolis|AL|36732|(334) 289-3363|http://www.trinitydemopolis.org/
+w1340861415|Christian Baptist Chapel|32.5201|-87.8333|baptist|510 N Chestnut Ave|Demopolis|AL|36732|(334) 289-0332|http://christianchapelbaptist.com
 w1342322276|Bethel Church|32.3797|-87.5873|||Uniontown|AL
 w1346100871|Springfield Church|32.8910|-87.8685|||Eutaw|AL
 w1346100973|First Christian Church|32.8412|-87.8887|disciples|214 Tuscaloosa St|Eutaw|AL|35462
-w1346101109|Second Baptist Church|32.8412|-87.8847|baptist||Eutaw|AL
-w1346114689|St Paul United Methodist Church|32.8358|-87.8788|methodist|621 Greensboro St|Eutaw|AL|35462|(205) 372-3986
+w1346101109|Second Baptist Church|32.8412|-87.8847|baptist|217 Tuscaloosa St|Eutaw|AL|35462|(205) 372-2624|https://www.second.org
+w1346114689|St Paul United Methodist Church|32.8358|-87.8788|methodist|621 Greensboro St|Eutaw|AL|35462|(205) 372-3986|http://www.umc.org
 w1346244980|First Presbyterian Church|32.8415|-87.8906|presbyterian|300 Main St|Eutaw|AL|35462|(205) 372-3367|https://wkpd.one
 w1346244986|Eutaw Methodist Church|32.8411|-87.8946|methodist|410 Boligee St|Eutaw|AL|35462|(205) 372-3991
 w1346423898|Grimm Chapel Baptist Church|32.8102|-87.8609|baptist||Eutaw|AL
-w1346498371|First Baptist Church|32.8359|-87.8804|baptist|407 Greensboro St|Eutaw|AL|35462|(205) 372-0615||Su 11:00
+w1346498371|First Baptist Church|32.8359|-87.8804|baptist|407 Greensboro St|Eutaw|AL|35462|(205) 372-0615|http://firstb.org|Su 11:00
 w1346498524|New Christian Baptist Church|32.8266|-87.8824|baptist||Eutaw|AL
-w1354505689|Assumption Roman Catholic Church|32.4107|-87.0207|catholic||Selma|AL
+w1354505689|Assumption Roman Catholic Church|32.4107|-87.0207|catholic|309 Washington St|Selma|AL|36703|(334) 874-8931|https://qpselma.com/
 w1417136846|Glovers Primitive Baptist Church|32.2647|-87.5692|baptist||Thomaston|AL
-w1420964748|First Baptist Church Union|32.9947|-87.9180|baptist||Tuscaloosa|AL
+w1420964748|First Baptist Church Union|32.9947|-87.9180|baptist|7478 County Road 208|Tuscaloosa|AL|35462
 w1430798951|Mount Zion Church|32.4522|-87.8389|||Demopolis|AL
-w1466102055|Hopewell Church|32.4263|-87.8283|||Demopolis|AL
+w1466102055|Hopewell Church|32.4263|-87.8283|baptist|Hopewell Cemetery|Demopolis|AL|36732|(334) 289-7019|http://www.hopewellbaptistchurch.org
 w1466102202|Mount Olive Church|32.4236|-87.5322|||Uniontown|AL
 w1466102331|Saint Matthews Church|32.3529|-87.6696|||Thomaston|AL
 w1466102434|Pine Grove Church|32.3901|-87.8317|||Demopolis|AL
-w1466103078|Old Spring Hill Memorial Church|32.4372|-87.7751|||Demopolis|AL
+w1466103078|Old Spring Hill Memorial Church|32.4372|-87.7751|methodist||Demopolis|AL
 w1466103318|Campground Church|32.1923|-87.9561|||Pennington|AL
 w1466103510|Hickory Grove Chapel|32.0685|-87.9970|||Sweet Water|AL
-w1466104191|Antioch Church|32.0146|-87.8941|||Sweet Water|AL
-w1466104604|Aimwell Baptist Church|32.1238|-87.9034|baptist||Sweet Water|AL
-w1466105465|Nanafalia Baptist Church|32.1133|-87.9873|baptist||Sweet Water|AL
+w1466104191|Antioch Church|32.0146|-87.8941|baptist|5757 Nicholsville Rd|Sweet Water|AL|36782|(334) 994-4122
+w1466104604|Aimwell Baptist Church|32.1238|-87.9034|baptist||Sweet Water|AL|36782|(334) 994-4414
+w1466105465|Nanafalia Baptist Church|32.1133|-87.9873|baptist|97 Pecan St|Sweet Water|AL|36782
 w1466105642|Geneva Presbyterian Church|32.1580|-87.9633|presbyterian||Pennington|AL
 w1466105832|Zion Campground Church|32.3152|-87.5787|||Thomaston|AL
 w1466105890|Bethel Hill Church|32.2972|-87.5346|||Thomaston|AL
-w1466223827|Saint Peters Church|32.2997|-87.7315|||Linden|AL
+w1466223827|Saint Peters Church|32.2997|-87.7315|baptist|1280 Co Rd 39|Linden|AL|36748|(334) 295-1100|https://st-peter-baptist-church-al-2.hub.biz/
 w1466223998|Christian Hope Church|32.1151|-87.6729|||Thomasville|AL
-w1466224521|Hoboken Baptist Church|32.0295|-87.8765|baptist||Sweet Water|AL
+w1466224521|Hoboken Baptist Church|32.0295|-87.8765|baptist||Sweet Water|AL|36782|(334) 994-4711|https://hobokenbaptistchur.wixsite.com/website
 w1466225233|Union Grove Baptist Church|32.1165|-87.8041|baptist||Sweet Water|AL
-w1466225475|Bethlehem Church|32.2045|-87.7511|||Linden|AL
+w1466225475|Bethlehem Church|32.2045|-87.7511|baptist|3101 Co Hwy 33|Linden|AL|36748|(334) 295-8084
 w1466225795|Payne Chapel|32.0560|-87.8254|||Sweet Water|AL
 w1466227111|Old Union Baptist Church|32.0618|-87.8875|baptist||Sweet Water|AL
 w1466227569|Zion Church|32.2141|-87.8743|||Linden|AL
@@ -593,39 +770,39 @@ w1466230043|Paradise Church|32.1998|-87.7159|||Thomaston|AL
 w1466230223|Wesley Chapel United Methodist Church|32.0735|-87.7270|methodist||Thomasville|AL
 w1466230693|Union Baptist Church|32.0463|-87.6519|baptist||Pine Hill|AL
 w1466231287|New Bethel Spring Church|32.2861|-87.4892|||Thomaston|AL
-w1467739681|Antioch Church|32.7867|-87.5491|||Greensboro|AL
+w1467739681|Antioch Church|32.7867|-87.5491||1150 Co Rd 3|Greensboro|AL|36744|(334) 507-3115
 w1467741755|Pleasant Hill Presbyterian Church|32.9782|-87.9767|presbyterian||Eutaw|AL
 w1467742091|Saint Matthews Church|32.8930|-87.9799|||Eutaw|AL
 w1467744231|Mount Zoar Baptist Church|32.7599|-87.9811|baptist||Boligee|AL
-w1467744591|Saint Matthew Baptist Church|32.7024|-87.8998|baptist||Forkland|AL
+w1467744591|Saint Matthew Baptist Church|32.7024|-87.8998|baptist|321 Saint Mathew Rd|Forkland|AL|35443|(205) 372-9891
 w1467745108|Zion Friendship Baptist Church|32.7744|-87.9110|baptist||Eutaw|AL
 w1467745110|Beulah Church|32.8041|-87.8923|||Eutaw|AL
 w1467745955|Pine Grove Baptist Church|32.7449|-87.8927|baptist||Eutaw|AL
 w1467749477|New Green Oak Baptist Church|32.5601|-87.8138|baptist||Demopolis|AL
 w1467764125|Spring Hill Baptist Church|32.6369|-87.9771|baptist||Forkland|AL
-w1467765271|Little Zion Church|32.6834|-87.9903|||Boligee|AL
+w1467765271|Little Zion Church|32.6834|-87.9903|baptist|3026 County Road 49|Boligee|AL|35443|(205) 336-8100
 w1467766038|Friendship Church|32.6546|-87.8944|||Forkland|AL
 w1467976379|New Vernon Church|32.3934|-87.3050|||Selma|AL
-w1482045483|First Baptist Church|32.2685|-87.6247|baptist||Thomaston|AL
+w1482045483|First Baptist Church|32.2685|-87.6247|baptist|197 Main St|Thomaston|AL|36783|(334) 627-3288
 w1486275165|Arlington Methodist Church|32.0562|-87.5852|methodist||Pine Hill|AL
-w1486276290|County Line Baptist Church|32.0706|-87.6173|baptist||Pine Hill|AL
+w1486276290|County Line Baptist Church|32.0706|-87.6173|baptist||Pine Hill|AL||(334) 385-2558
 w1486281763|Ackerville Baptist Church of Christ|32.0317|-87.0684|churchofchrist||Pine Apple|AL
-w1486282287|Canton Bend United Methodist Church|32.0565|-87.3505|methodist||Boykin|AL
+w1486282287|Canton Bend United Methodist Church|32.0565|-87.3505|methodist|3460 AL-28|Boykin|AL|36726|(334) 682-4478
 w1486513587|Dayton United Methodist Church|32.3495|-87.6417|methodist||Thomaston|AL
-w1486516561|First Baptist Church|32.5159|-87.8361|baptist||Demopolis|AL
-w1486546571|First United Methodist Church|32.5140|-87.8361|methodist||Demopolis|AL
+w1486516561|First Baptist Church|32.5159|-87.8361|baptist|109 S Strawberry Ave|Demopolis|AL|36732|(334) 289-0473|http://fbcdemopolis.com/
+w1486546571|First United Methodist Church|32.5140|-87.8361|methodist|200 E Decatur St|Demopolis|AL|36732|(334) 289-1933|http://www.umc.org/
 w1486910410|Jefferson Baptist Church|32.3864|-87.8963|baptist||Demopolis|AL
-w1487272570|Jefferson Methodist Church|32.3863|-87.8945|methodist||Demopolis|AL
-w1487274513|Sweet Water Baptist Church|32.0952|-87.8710|baptist||Sweet Water|AL
+w1487272570|Jefferson Methodist Church|32.3863|-87.8945|methodist|26225 AL-28|Demopolis|AL|36732||http://www.jeffersonbaptistchurch.org/
+w1487274513|Sweet Water Baptist Church|32.0952|-87.8710|baptist|66 Main St|Sweet Water|AL|36782|(334) 994-4995|http://www.swbchurch.org/
 w1487276113|Bethel Baptist Church|32.3006|-87.5414|baptist||Thomaston|AL
 w1487277077|Vineland Church|32.0349|-87.6651|||Pine Hill|AL
-w1491391244|First Baptist Church of Selma|32.4144|-87.0180|baptist||Selma|AL
-w1491391691|Selma Reformed Presbyterian Church|32.4150|-87.0294|presbyterian||Selma|AL
+w1491391244|First Baptist Church of Selma|32.4144|-87.0180|baptist|709 Martin Luther King St|Selma|AL|36703|(334) 874-7331|https://fbcselma.org
+w1491391691|Selma Reformed Presbyterian Church|32.4150|-87.0294|presbyterian|627 J.L. Chestnut Jr Blvd|Selma|AL|36701|(334) 875-7692|http://reformedpresbyterian.org/index.php
 w1491392328|Carlowville Baptist Church|32.0911|-87.0328|baptist|||AL
 w1491392433|Adams Grove Presbyterian Church|32.2726|-87.0310|presbyterian||Selma|AL
 w1491393462|Saint Pauls Church|32.0840|-87.0303||||AL
 w1491393669|Summerfield Methodist Church|32.5160|-87.0411|methodist||Valley Grande|AL
-w1493559122|Moscow Providence Church|32.4416|-87.9836|||Demopolis|AL
+w1493559122|Moscow Providence Church|32.4416|-87.9836|baptist|33770 Al Highway 28|Demopolis|AL|36732|(334) 289-3415
 w1530662075|Union Grove Church|32.0546|-87.7079|||Thomasville|AL
 w1530662077|Independent Baptist Church|32.0733|-87.9086|baptist||Sweet Water|AL
 w1553321447|Bethel Church|32.4793|-87.9531|||Demopolis|AL
@@ -635,45 +812,45 @@ w1558727721|Oak Grove Missionary Baptist Church|32.5272|-87.9856|baptist||Demopo
 w1565685906|Pinetop Baptist Church|32.6069|-87.9391|baptist||Forkland|AL
 w1566351313|Mount Carmel Baptist Church|32.5587|-87.9345|baptist||Demopolis|AL
 w1569594186|Evening Star Church|32.6028|-87.8182|||Demopolis|AL
-w1570556304|Green Oak Church|32.6125|-87.8098|||Demopolis|AL
-w387947138|Calvary Baptist Church|32.9417|-87.1291|baptist||Centreville|AL
+w1570556304|Green Oak Church|32.6125|-87.8098||Co Rd 18|Demopolis|AL|36740
+w387947138|Calvary Baptist Church|32.9417|-87.1291|baptist|133 Oakley Ave|Centreville|AL|35042|(205) 926-4079|http://www.calvarybaptist.org
 w387950786|Southern Methodist Church|32.9414|-87.1232|methodist||Centreville|AL
 w388360772|Saint Luke's Episcopal Church|32.3195|-87.1054|episcopal||Cahawba|AL
-w501213301|Star of Bethlehem Christian Methodist Episcopal Church|32.8994|-87.6256|methodist||Moundville|AL
+w501213301|Star of Bethlehem Christian Methodist Episcopal Church|32.8994|-87.6256|methodist|32888 Al Highway 69|Moundville|AL|35474|(205) 371-6653|http://www.starofbethlehemchurch.org
 w522228472|New Generation Church|32.8346|-87.8853|nondenom|119 Louis Barnett Jr St|Eutaw|AL|35462|(205) 708-2192||Su-Fr 09:00-17:00
-w543422558|Eutaw Baptist Church|32.8409|-87.8898|baptist|213 Main St|Eutaw|AL|35462|(205) 372-3590
-w576375204|Oak Grove Church|32.6918|-87.1385|||Marion|AL
+w543422558|Eutaw Baptist Church|32.8409|-87.8898|baptist|213 Main St|Eutaw|AL|35462|(205) 372-3590|http://eutawbaptistchurch.placeweb.site
+w576375204|Oak Grove Church|32.6918|-87.1385|baptist|150 County Road 127|Marion|AL|36756|(334) 683-9116
 w610078294|Hope Hill Church|32.3461|-87.6451|||Thomaston|AL
 w692866896|Fathers of Saint Edmund Southern Mission|32.4190|-87.0246|catholic|1423 Broad Street|Selma|AL|36701|(334) 872-2359|https://www.edmunditemissions.org/
 w701453769|Carthage Church|32.9984|-87.6217|||Moundville|AL
-w746155668|Shiloh Missionary Baptist Church|32.4101|-87.0167|baptist||Selma|AL
-w746164381|Brown Chapel AME Church;Brown Chapel African Methodist Episcopal Church|32.4127|-87.0162|methodist||Selma|AL
+w746155668|Shiloh Missionary Baptist Church|32.4101|-87.0167|baptist|1416 Selma Ave|Selma|AL|36703|(334) 875-7194|http://shilohbaptistchurchselma.org
+w746164381|Brown Chapel AME Church;Brown Chapel African Methodist Episcopal Church|32.4127|-87.0162|methodist|410 Martin Luther King St|Selma|AL|36703|(334) 874-7897|https://brownchapelamechurch.org/
 w746214617|First Christian Church|32.4100|-87.0191|disciples||Selma|AL
 w817916259|Eoline Baptist Church|32.9931|-87.2305|baptist||Brent|AL
-w830468243|First Baptist Church of Selma|32.4096|-87.0218|baptist||Selma|AL
-w830468245|Saint Pauls Episcopal Church|32.4091|-87.0217|episcopal||Selma|AL
-w846254877|Centreville Baptist Church|32.9468|-87.1352|baptist||Centreville|AL
+w830468243|First Baptist Church of Selma|32.4096|-87.0218|baptist|218 Lauderdale St|Selma|AL|36701|(334) 877-4400|https://fbcselma.org/
+w830468245|Saint Pauls Episcopal Church|32.4091|-87.0217|episcopal|210 Lauderdale St|Selma|AL|36701|(334) 874-8421|http://stpaulsselma.dioala.org/
+w846254877|Centreville Baptist Church|32.9468|-87.1352|baptist|74 Ct Square E|Centreville|AL|35042|(205) 926-7069|http://www.centrevillebaptist.church/
 w863189688|Faith Center|32.9986|-87.6340||Griffin Street|Moundville|AL
 w869141812|Holiness Church|32.1864|-87.9004|pentecostal||Sweet Water|AL
-w874827814|First Presbyterian Church|32.4102|-87.0222|presbyterian||Selma|AL
-w915622037|Salem Baptist Church|32.7075|-87.5892|baptist||Greensboro|AL
-w915660397|Saint Paul's Episcopal Church|32.7035|-87.5969|episcopal|Church Street|Greensboro|AL|36744
-w915660442|Greensboro Presbyterian Church|32.7039|-87.5981|presbyterian||Greensboro|AL
-w930761987|Greensboro Church of Christ|32.6981|-87.5902|churchofchrist||Greensboro|AL
-w930762002|Pleasant Grove Church|32.6947|-87.5380|||Greensboro|AL
-w933362400|Saint Matthew African Methodist Episcopal Church|32.7049|-87.5976|episcopal||Greensboro|AL
-w943407582|Saint Mary Catholic Church|32.8397|-87.8905|catholic|347 Wilson Avenue|Eutaw|AL|35462|(334) 289-2767|||w
-w943414383|Saint Leo Catholic Church|32.5135|-87.8385|catholic|309 South Main Street|Demopolis|AL|36732
+w874827814|First Presbyterian Church|32.4102|-87.0222|presbyterian|301 Broad St|Selma|AL|36701|(334) 872-3449|http://www.cspresselma.com/
+w915622037|Salem Baptist Church|32.7075|-87.5892|baptist|1136 Baptist Hill Rd|Greensboro|AL|36744|(334) 624-3118|http://salembaptist.com/wp
+w915660397|Saint Paul's Episcopal Church|32.7035|-87.5969|episcopal|Church Street|Greensboro|AL|36744|(334) 624-8866|http://stpaulsgreensboro.dioala.org/
+w915660442|Greensboro Presbyterian Church|32.7039|-87.5981|presbyterian|905 Demopolis St|Greensboro|AL|36744|(334) 624-3963|http://greensboro-presbyterian-church.placestars.com/
+w930761987|Greensboro Church of Christ|32.6981|-87.5902|churchofchrist|701 State St|Greensboro|AL|36744
+w930762002|Pleasant Grove Church|32.6947|-87.5380|baptist||Greensboro|AL||(334) 624-8446
+w933362400|Saint Matthew African Methodist Episcopal Church|32.7049|-87.5976|episcopal|1006 Morse St|Greensboro|AL|36744|(334) 624-7130
+w943407582|Saint Mary Catholic Church|32.8397|-87.8905|catholic|347 Wilson Avenue|Eutaw|AL|35462|(334) 289-2767|https://www.bhmdiocese.org/directory.asp||w
+w943414383|Saint Leo Catholic Church|32.5135|-87.8385|catholic|309 South Main Street|Demopolis|AL|36732|(334) 289-2767|https://www.stleo.info/
 w944734461|Mount Carmel Church|32.6897|-87.4573|||Greensboro|AL
-w957698435|Sandy Chapel United Methodist Church|32.9416|-87.0802|methodist||Centreville|AL
+w957698435|Sandy Chapel United Methodist Church|32.9416|-87.0802|methodist|3701 Montgomery Hwy|Centreville|AL|35042|(205) 366-1956|http://sandy-chapel-united-methodist-church.placestars.com/
 w958717019|Enon Missionary Baptist Church|32.9889|-87.0783|baptist||Centreville|AL
 w962250731|Tabernacle United Methodist Church|32.8575|-87.0022|methodist||Maplesville|AL
-w962774205|Zion United Methodist Church|32.6326|-87.3177|methodist||Marion|AL
-w962775967|Nebo Methodist Church|32.6409|-87.3227|methodist||Marion|AL
+w962774205|Zion United Methodist Church|32.6326|-87.3177|methodist|301 Pickens St|Marion|AL|36756|(334) 683-4959|http://zionsarver.com
+w962775967|Nebo Methodist Church|32.6409|-87.3227|methodist|332 Centreville St|Marion|AL|36756
 w977035489|Liberty Free Will Baptist Church|32.8511|-87.0328|baptist||Centreville|AL
 w978275381|Mount Zion Missionary Baptist Church|32.9043|-87.1186|baptist||Centreville|AL
-w979733719|Bethel Baptist Church|32.8927|-87.2134|baptist||Brent|AL
-w981591621|Brent Baptist Church|32.9391|-87.1620|baptist||Brent|AL
+w979733719|Bethel Baptist Church|32.8927|-87.2134|baptist|AL-25|Brent|AL|35034||https://bethelbaptistchurch-al.weebly.com/
+w981591621|Brent Baptist Church|32.9391|-87.1620|baptist|2446 Main St|Brent|AL|35034|(205) 926-7687
 w982144585|Antioch African Methodist Episcopal Church|32.8684|-87.2336|methodist||Brent|AL
 w982144586|Lilly Hill Church|32.8681|-87.2354|||Brent|AL
 w982297466|Friendship Church|32.9413|-87.2982|||Brent|AL
@@ -681,14 +858,14 @@ w982297539|Union Missionary Baptist Church|32.9634|-87.3760|baptist||Tuscaloosa|
 w982783968|Ridgeville Church|32.9044|-87.2704|||Brent|AL
 w982784023|Pondville Baptist Church|32.9045|-87.3121|baptist||Brent|AL
 w982894693|Pondville United Methodist Church|32.9090|-87.3119|methodist||Brent|AL
-w984268836|Mount Tabor Baptist Church|32.9080|-87.2024|baptist||Brent|AL
+w984268836|Mount Tabor Baptist Church|32.9080|-87.2024|baptist|138 Mt Tabor Rd|Brent|AL|35034|(205) 926-7156|http://mount-tabor-baptist-church-goodson-usa.placestars.com
 w985513672|Spencer Nazarene Church|32.9446|-87.2463|nazarene||Brent|AL
 w986232633|Hopewell African Methodist Episcopal Church|32.9334|-87.2159|methodist||Brent|AL
 w986232634|Saints Assembly Church|32.9335|-87.2145|||Brent|AL
 w986825968|Haysop Church|32.9584|-87.2288|||Brent|AL
 w989170475|Pleasant Hill Presbyterian Church|32.9905|-87.1997|presbyterian||Brent|AL
-w990602840|Tabernacle Baptist Church|32.4196|-87.0246|baptist||Selma|AL
-w999182758|Methodist Memorial Church|32.4246|-87.0240|methodist||Selma|AL
+w990602840|Tabernacle Baptist Church|32.4196|-87.0246|baptist|1431 Broad St|Selma|AL|36701|(334) 874-9443|http://www.tbcselma.org/
+w999182758|Methodist Memorial Church|32.4246|-87.0240|methodist|2150 Broad St|Selma|AL|36703|(334) 874-7741|http://www.umc.org
 w999182767|Trinity Lutheran Church|32.4268|-87.0137|lutheran|1900 Marie Foster Street|Selma|AL|36701|(334) 526-4455|https://www.tlc1900.org|Su 11:00
-w999274096|Idaho Street Church of Christ|32.3926|-87.0198|churchofchrist|705 Idaho Street|Selma|AL|36701||https://idahostreetcoc.wixsite.com/selma|Su 11:00
-w999299205|Valley Creek Presbyterian Church|32.4707|-87.0247|presbyterian||Selma|AL
+w999274096|Idaho Street Church of Christ|32.3926|-87.0198|churchofchrist|705 Idaho Street|Selma|AL|36701|(334) 875-6867|https://idahostreetcoc.wixsite.com/selma|Su 11:00
+w999299205|Valley Creek Presbyterian Church|32.4707|-87.0247|presbyterian||Selma|AL|36701

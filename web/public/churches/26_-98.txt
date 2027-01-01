@@ -1,85 +1,400 @@
 n356719250|Primera Church|26.2301|-97.7586|||Primera|TX
 n356818435|San Benito Seventh Day Adventist Church|26.1370|-97.6272|adventist||San Benito|TX
 n356818447|Little Childrens Fellowship Church|26.1751|-97.6744|||Harlingen|TX
-n356818520|Avondale Baptist Church|26.2229|-97.7153|baptist||Harlingen|TX
-n356818538|First Baptist Church|26.0715|-97.4730|baptist||Los Fresnos|TX
-n356818549|La Palma Baptist Church|26.1396|-97.6438|baptist||San Benito|TX
-n356818566|Victory Baptist Church|26.1895|-97.6867|baptist||Harlingen|TX
-n356818571|Church of Christ|26.0709|-97.4764|churchofchrist||Los Fresnos|TX
-n356818581|First Church of the Nazarene|26.1334|-97.6275|nazarene||San Benito|TX
+n356818520|Avondale Baptist Church|26.2229|-97.7153|baptist|1926 La Paloma Ave|Harlingen|TX|78550|(956) 428-6957
+n356818538|First Baptist Church|26.0715|-97.4730|baptist|300 E Ocean Blvd|Los Fresnos|TX|78566|(956) 233-5713|https://www.sbc.net/
+n356818549|La Palma Baptist Church|26.1396|-97.6438|baptist|184 Maria St|San Benito|TX|78586|(956) 622-4409
+n356818566|Victory Baptist Church|26.1895|-97.6867|baptist|921 E Tyler Ave|Harlingen|TX|78550|(956) 423-3260|http://www.victorybaptistchurchharlingen.com/
+n356818571|Church of Christ|26.0709|-97.4764|churchofchrist|111 W 5th St|Los Fresnos|TX|78566|(956) 233-5503|http://www.lfcoc.com/
+n356818581|First Church of the Nazarene|26.1334|-97.6275|nazarene|470 N Crockett St|San Benito|TX|78586|(956) 399-5094|http://www.nazarene.org
 n356818588|Parkwood Evangelical Free Church|26.1862|-97.6692|||Harlingen|TX
-n356818622|Pentecostal Holiness Church|26.1326|-97.6208|pentecostal||San Benito|TX
+n356818622|Pentecostal Holiness Church|26.1326|-97.6208|pentecostal|691 E US-77-Br|San Benito|TX|78586
 n356818627|The Pentecostal Church|26.1326|-97.6314|pentecostal||San Benito|TX
-n356825401|Fisher of Men Lutheran Church|26.0742|-97.2039|lutheran||Port Isabel|TX
-n356825478|Island Baptist Church|26.1111|-97.1699|baptist||South Padre Island|TX
+n356825401|Fisher of Men Lutheran Church|26.0742|-97.2039|lutheran|603 S Tarnava St|Port Isabel|TX|78578|(956) 943-2005|http://www.fishersofmenlutheran.com/
+n356825478|Island Baptist Church|26.1111|-97.1699|baptist|107 W Mesquite St|South Padre Island|TX|78597|(956) 761-5029|http://www.IslandBaptist.org/
 n356832511|First Presbyterian Church|26.1531|-97.9872|presbyterian||Weslaco|TX
 n356832515|Mercedes Seventh Day Adventist Spanish Church|26.1490|-97.9222|adventist||Mercedes|TX
-n356832523|Spanish Seventh Day Adventist Church|26.1501|-97.9825|adventist||Weslaco|TX
+n356832523|Spanish Seventh Day Adventist Church|26.1501|-97.9825|adventist|1015 S Bridge Ave|Weslaco|TX|78596|(956) 969-3131|http://adventist.org/
 n356832536|Sunglo Fellowship Church|26.1530|-97.9134|||Mercedes|TX
 n356832585|First Mexican Baptist Church|26.1548|-97.9136|baptist||Mercedes|TX
 n356832593|Mount Sinai Baptist Church|26.1654|-97.9917|baptist||Weslaco|TX
 n356832612|Church of the Nazarene|26.1554|-97.9883|nazarene||Weslaco|TX
-n356832618|Grace Episcopal Church|26.1540|-97.9914|episcopal||Weslaco|TX
-n356832629|La Santisima Trinidad Methodist Church|26.1615|-97.9875|methodist||Weslaco|TX
+n356832618|Grace Episcopal Church|26.1540|-97.9914|episcopal|701 S Missouri Ave|Weslaco|TX|78596|(956) 968-7014|https://gracechurchweslaco.wixsite.com/website
+n356832629|La Santisima Trinidad Methodist Church|26.1615|-97.9875|methodist|409 E 2nd St|Weslaco|TX|78596|(956) 968-2404|http://www.riograndeconference.org/church.php
 n356832679|First Spanish Assembly of God Church|26.1851|-97.9897|pentecostal||Weslaco|TX
 n356832683|Weslaco Assembly of God Church|26.1531|-97.9947|pentecostal||Weslaco|TX
 n356832697|First Baptist Church|26.1476|-97.9147|baptist||Mercedes|TX
 n356844139|Calvario Assembly of God Church|26.4909|-97.7914|pentecostal||Raymondville|TX
-n356844145|Jesus Name Pentecostal Church|26.4895|-97.7817|pentecostal||Raymondville|TX
+n356844145|Jesus Name Pentecostal Church|26.4895|-97.7817|pentecostal|904 N 7th St|Raymondville|TX|78580|(956) 689-2635|http://www.yellowpages.com/raymondville-tx/jesus-name-pentecostal
 n4591748055|Baptist Church|26.3000|-97.9282|baptist||La Villa|TX
-n4591748056|Catholic Church|26.3006|-97.9280|catholic||La Villa|TX
+n4591748056|Catholic Church|26.3006|-97.9280|catholic|200 N Laurel Ave|La Villa|TX|78562|(956) 262-1347|https://discovermass.com/church/our-lady-of-guadalupe-la-villa-tx
 n5800010057|Logos Community Church|26.1675|-97.6677|nondenom|2730 Business 77|Harlingen|TX|78550|(956) 332-2999|https://www.logoscommunity.com/|Su 09:00,11:00
-n8866477511|St. Andrew's by the Sea Episcopal Church|26.0783|-97.2173|episcopal||Port Isabel|TX
-n9600898613|Lighthouse Assembly of God|26.0709|-97.2202|pentecostal||Port Isabel|TX
+n8866477511|St. Andrew's by the Sea Episcopal Church|26.0783|-97.2173|episcopal|1022 N Yturria St|Port Isabel|TX|78578|(956) 943-1962|http://www.standrewsportisabel.org/
+n9600898613|Lighthouse Assembly of God|26.0709|-97.2202|pentecostal|110 Port Rd|Port Isabel|TX|78578|(956) 943-5372
 n9927153598|Iglesia de Santidad Agape Cong|26.2921|-97.9610|||Edcouch|TX|78538|(956) 262-3516||||es
+o100165989418351|New Life Baptist Church Weslaco|26.1552|-97.9920|baptist|205 W 6th St|Weslaco|TX|78596|(956) 733-7834|https://www.eventbrite.com/e/night-of-comedy-and-music-with-comedian-shama-mrema-feat-mathew-maciel-tickets-1992740440300
+o103764565985115|First Baptist Church La Feria|26.1562|-97.8244|baptist|103 W Magnolia Ave|La Feria|TX|78559|(956) 797-1214|http://www.fbclaferia.com/
+o104811382061620|First United Methodist Church|26.0721|-97.2084|methodist|101 W Adams St|Port Isabel|TX|78578|(956) 943-2485|http://www.fumcportisabel.com/
+o107001908043239|Hosanna Church|26.1252|-97.6410||301 Ballenger St|San Benito|TX|78586|(956) 456-4345
+o108052045522721|Life Church Harlingen|26.1893|-97.7034||721 W Tyler Ave C|Harlingen|TX|78550|(469) 733-3035
+o108110895759473|Iglesia Gloria En Gloria Pentecostes|26.1842|-97.7088|pentecostal|1233 W Buchanan St|Harlingen|TX|78550|(956) 428-8411|http://www.iadsnetwork.com/church/Default.aspx|||es
+o109657548100380|Limitless Church|26.1950|-97.6850||1021 E Madison Ave|Harlingen|TX|78550|(956) 202-2662|http://www.limitlesschurch.us/
+o110548435142920|Trinity Fellowship Church|26.4803|-97.7828||260 S 7th St|Raymondville|TX|78580
+o110660546326589|Resaca City Church|26.1335|-97.6285||458 N Reagan St|San Benito|TX|78586|(956) 241-8452|http://www.resacacitychurch.com/
+o111209962356047|Iglesia Casa de Luz Mision Divina|26.0602|-97.4992|pentecostal|32552 Oro St|Los Fresnos|TX|78566|(956) 434-9120||||es
+o111522657772574|Faith Lutheran Church|26.1586|-97.9992|lutheran|300 S Border Ave|Weslaco|TX|78596|(956) 968-2342|http://faithlutheranweslaco.weebly.com/
+o111552090704221|First United Methodist Church|26.1550|-97.8234|methodist|318 S East St|La Feria|TX|78559|(956) 797-1393|https://laferiafirstumc.org/
+o113135079819609|Church of Christ|26.1814|-97.7068|churchofchrist|1101 W Grant Ave|Harlingen|TX|78550|(903) 353-1606|http://www.grantavechurchofchrist.org/
+o114021464756777|Canaan Baptist Church of Weslaco|26.1680|-97.9942|baptist|400 W Esplanada St|Weslaco|TX|78596|(956) 351-5827|https://www.sbc.net/
+o114358018512190|Templo Sinaí Pentecostal|26.0906|-97.6653|pentecostal|22384 Ricardo Ave|San Benito|TX|78586|(956) 970-5298||||es
+o115063394524934|New Life Christian Center|26.1437|-97.6648||925 Zillock Rd|San Benito|TX|78586|(956) 831-8281
+o116021997691760|Abundant Life Church of Los Fresnos|26.0716|-97.4796||299 W Ocean Blvd|Los Fresnos|TX|78566|(956) 233-8283|http://alclf.org/
+o116918146639806|Higher Frequency Community Church|26.1587|-97.9888|nondenom|205 Business Hwy 83 E|Weslaco|TX|78596|(956) 461-1161|http://HFCC4ME.ORG/
+o117301957028045|New Wine Church|26.1757|-97.8015||W|La Feria|TX|78559|(956) 970-2185
+o118161284803715|VIDA Church|26.1142|-97.9523||709 Catarina St|Weslaco|TX|78596|(956) 996-6677|http://vida-church.square.site/
+o118919452789043|Beraca Worship Center|26.1619|-97.7520||16937 Mayfield Rd|Harlingen|TX|78552
+o119102645863734|Mount Calvary Christian Church|26.1610|-97.8490||2805 Memorial Rd # B|La Feria|TX|78559|(956) 509-3160|http://www.mtcalvarycc.org/
+o119712505386671|Iglesia Pentecostes|26.4746|-97.7758|pentecostal|617 E Wood Ave|Raymondville|TX|78580|||||es
+o119963708057528|St. Margaret Ann|26.0792|-97.8503||10739 Hwy 281|Santa Maria|TX|78559
+o120178815431137|Templo Jerusalem|26.1958|-97.6984||317 W Jefferson Ave|Harlingen|TX|78550|(956) 423-0005||||es
+o121976456858890|Templo Siloe|26.2982|-97.9914||603 Travis St|Elsa|TX|78543|(956) 561-0582||||es
+o122098453519359|The Redeemed Christian Church of God- Lily of The Valley|26.1478|-97.6903|pentecostal|1903 S Closner Blvd|Edinburg|TX|78539|(817) 566-4516|http://rccg.org/
+o122687840459032|La Sangre Del Cordero|26.1862|-97.6999||421 W Filmore Ave|Harlingen|TX|78550|(956) 622-0783
+o124478394663583|Centro De Alabanza Y Poder|26.1255|-97.6271||297 S Mccullough St|San Benito|TX|78586|(956) 361-0100|http://www.rotana.com/centrohotels
+o125138709340153|St Anne's Catholic Church|26.5040|-97.6469|catholic||San Perlita|TX
+o127332628232550|Logos Community Church|26.1918|-97.7013|nondenom|602 W Van Buren Ave|Harlingen|TX|78550|(956) 368-5036
+o127457791898667|Iglesia Bethel|26.1647|-97.9847||627 E Plaza St|Weslaco|TX|78596|(956) 532-9771||||es
+o128339670581353|Templo Bethesda|26.1241|-97.6338||480 E Expressway 83|San Benito|TX|78586|||||es
+o128769482668726|Living Stone Family Church|26.1409|-97.6567||1501 W Expy 83|San Benito|TX|78586|(956) 244-3318|http://www.livingstonergv.com/
+o128795117198419|Prince of Peace Catholic Church|26.4154|-97.7914|catholic|8413 Park Ave|Lyford|TX|78569|(956) 347-3580|http://www.lyfordcatholics.org/
+o129812899939874|Iglesia La Roca|26.1553|-97.9715||1716 E 6th St|Weslaco|TX|78596|(956) 756-0060||||es
+o130331406184096|Iglesia Evangelica Templo Camino De Salvacion|26.1649|-97.9830||305 N Bridge Ave|Weslaco|TX|78596|(956) 973-8277||||es
+o130871112856738|Templo El Buen Pastor|26.2479|-97.8082||13438 TX-107|Santa Rosa|TX|78593|(956) 873-9641||||es
+o132248318615669|First United Methodist Church|26.2932|-97.9734|methodist|1201 W Santa Rosa Ave|Edcouch|TX|78538|(956) 534-3051
+o132423783023934|Iglesia La Luz del Mundo Harlingen TX|26.1924|-97.6918||402 E Jackson St|Harlingen|TX|78550|(956) 365-4477||||es
+o132485501068935|Lighthouse Church|26.1496|-97.9580||1105 S International Blvd|Weslaco|TX|78596|(956) 565-0601|https://www.facebook.com/WeslacoLightHouseChurch
+o134218876781193|Chapel By The Sea|26.0761|-97.1617||33425 State Park Rd 100|South Padre Island|TX|78597|(956) 761-5636|http://www.chapelbytheseaspi.com/
+o134251255619963|Iglesia Menonita Fuente De Agua Viva|26.1158|-97.4725||30546 FM-1847|Los Fresnos|TX|78566|(956) 621-8220||||es
+o136806677577508|Ministerio Amor de Cristo Kayros|26.1818|-97.7086||1228 W Grant Ave|Harlingen|TX|78550|(956) 280-3723|https://www.bizapedia.com/tx/ministerio-amor-de-cristo-kairos-inc.html|||es
+o137868049535537|Iglesia Bautista Bethel|26.1380|-97.6375|baptist|451 Commerce St|San Benito|TX|78586|(956) 466-6244|http://www.primeraiglesiabautistadeconcord.org|||es
+o138769269134155|Templo Lirio De Los Valles|26.1401|-97.6362||305 Winchell St|San Benito|TX|78586|(956) 245-7805||||es
+o139030326336308|Apostolic Faith Tabernacle, Inc. - La Feria, Tx|26.1525|-97.8237|pentecostal|621 S Main St|La Feria|TX|78559
+o139751002940292|First Baptist Church|26.1549|-97.9897|baptist|600 S Kansas Ave|Weslaco|TX|78596|(956) 968-9585|http://www.fbcweslaco.org/
+o140250071272487|Iglesia Unidos Para Cristo|26.3021|-97.9928||915 N Extrumberto Solis St|Elsa|TX|78543|(956) 330-6898||||es
+o140509208367474|Templo Puerta del Cielo|26.1227|-97.4966|pentecostal|200 Roberta Cir|Los Fresnos|TX|78566|(956) 456-2162|http://www.heavensdoortemple.wix.com/aahdt|||es
+o141848256064626|Iglesia Bautista Capernaum|26.0187|-97.5797|baptist|6480 FM1732|Brownsville|TX|78520|(956) 442-1762||||es
+o143068091513691|Southside Baptist Church|26.1396|-97.9178|baptist|1208 S Washington Ave|Mercedes|TX|78570|(956) 565-2101|https://www.sbc.net/
+o145190232492085|CFC Nueva Vida Los Fresnos|26.1311|-97.4981||32644|Los Fresnos|TX|78566|(956) 233-1777
+o145659069374403|Wings of Faith Church|26.2521|-97.8244||271 E Jesus T Avila Ave|Santa Rosa|TX|78593|(956) 970-4066
+o145811479579266|Iglesia Bautista Emanuel|26.0523|-97.7442|baptist|101 Hwy 281|Los Indios|TX|78567|(956) 399-6940||||es
+o146218963790704|Centro Misionero Emanuel|26.2700|-97.9939||15901 N FM 88|Weslaco|TX|78599|(956) 262-5183|http://www.centromisioneroemanuel.com
+o147239489547798|Iglesia Bautista Emmanuel|26.2132|-97.7030|baptist|2102 N G St|Harlingen|TX|78550|(956) 423-2920|http://mauricioemmanuel.blogspot.com|||es
+o147720213922579|Samaria Church|26.2598|-97.8334|||Santa Rosa|TX|||http://instagram.com/samaria.church
+o14834028044770|Fellowship Christian Center|26.1643|-97.9916||154 N Missouri Ave|Weslaco|TX|78596
+o149319251736906|Centro De Liberacion|26.1302|-97.6280||450 E Stenger St|San Benito|TX|78586|(956) 335-9107
+o150563239103864|Trinity Gospel|26.1933|-97.7093|pentecostal|109 N L St|Harlingen|TX|78550
+o151436752160984|OneTwo Church|26.1307|-97.1710||South Padre Island Edc|South Padre Island|TX|78597|(956) 238-3854|http://www.onetwochurch.com/
+o151589774790130|First United Methodist Church Of San Benito|26.1341|-97.6293|methodist|400 N Sam Houston Blvd|San Benito|TX|78586|(956) 399-2187|https://www.fumcsanbenito.com
+o151750768527487|El Salvador Church of God|26.1332|-97.6438|pentecostal|638 Julian St|San Benito|TX|78586|(956) 428-2621|https://www.churchofgod.org/
+o152046707308540|Faith Pleases God Church|26.1878|-97.7455||4501 W Expy 83|Harlingen|TX|78552|(956) 412-5600|http://fpgchurch.com/
+o152927689053242|Faith Church of the CMA|26.1534|-97.9923||207 W 7th St|Weslaco|TX|78596|(956) 354-8310
+o155645441781379|Refuge Rock Church|26.2936|-97.9712||931 W Santa Rosa Ave|Edcouch|TX|78538|(956) 567-2333
+o155680016363799|Templo Betsan Edcouch|26.2945|-97.9582||402 Avenida Del S|Edcouch|TX|78538|(956) 493-7906||||es
+o15602093450509|Lyford Seventh-day Adventist Church|26.4135|-97.7889|adventist|8331 Palm Ave|Lyford|TX|78569||http://www.lyfordsda.org/
+o157233136809320|North Way Bible Church|26.2186|-97.7115|nondenom|2707 N Shirley St|Harlingen|TX|78550|(956) 425-9107|http://www.kctaradio.com
+o157833893834385|First Baptist Church of Raymondville|26.4841|-97.7856|baptist|301 N 5th St|Raymondville|TX|78580|(956) 689-2911|http://www.fbcgraham.com/
+o158156691662129|new hope presbyterian church|26.1549|-97.8255|presbyterian|208 W Central Ave|La Feria|TX|78559|(956) 277-0208|http://www.newhope-pc.org
+o158621717864184|Edification Calvary Chapel|26.1673|-97.6783|nondenom|825 N Ed Carey Dr|Harlingen|TX|78550|(956) 423-1544|http://www.calvarychapel.com
+o159375753485868|Grace Point Fellowship|26.1769|-97.7223||2601 Bothwell Rd|Harlingen|TX|78552|(956) 425-6794|http://www.gpf-tx.org/
+o159999608292209|Templo La Hermosa Apostolic Assembly|26.1664|-97.9878|pentecostal|319 E Los Torritos St|Weslaco|TX|78596|(956) 532-5737||||es
+o161518839752993|The Church Of God Of The Firstborn|26.2243|-97.7573|pentecostal|23149 Stuart Place Rd|Primera|TX|78552
+o161891343553683|Valley Baptist Hospital|26.1653|-97.6792|baptist|603 N Ed Carey Dr|Harlingen|TX|78550|(956) 364-7300
+o162435016619148|IDDV Weslaco|26.2145|-97.9864||631 Mile 11 Rd N|Weslaco|TX|78599|(956) 975-6728|https://www.aplos.com/aws/give/IglesiaDelDiosVivoCristoViene/tithes&offerings
+o162559319459890|Lifeline Church|26.1493|-97.9134||240 S Texas Ave|Mercedes|TX|78570|(956) 565-5350|http://www.lifelinechurch.com/
+o16276126743284|ROCK Church RGV|26.2109|-97.7018|pentecostal|1825 N 77 Sunshine Strip|Harlingen|TX|78550|(956) 454-3402|http://www.rockchurchrgv.com/
+o165358920256155|Rio Life Christian Center|26.0703|-97.4824||412 W 6th St|Los Fresnos|TX|78566|(956) 233-2192|http://www.riolife.org
+o166361809368973|Church of the Redeemed|26.1620|-97.8507||2809 W Expy 83|La Feria|TX|78559|(956) 792-1660
+o166453209153466|Iglesia de Cristo|26.1432|-97.9183||833 S Washington Ave|Mercedes|TX|78570|(956) 638-4782||||es
+o168639300369519|Vision Church|26.1176|-97.6339||1435 S Mccullough St|San Benito|TX|78586|(956) 399-7286
+o17009333229709|Iglesia Bautista La Gloria|26.2361|-97.9353|baptist|5704 Mile 12 1/2 N Rd|Mercedes|TX|78570|(956) 363-8730||||es
+o170099518842081|Elsa Methodist Church|26.2992|-97.9892|methodist|700 N Fannin St|Elsa|TX|78543|(956) 262-4480
+o171278117569580|Eternal Rock|26.0631|-97.4772||904 S Arroyo Blvd|Los Fresnos|TX|78566|(956) 434-9342
+o17195324688662|Rios de Agua Viva Raymondville|26.4820|-97.7792|pentecostal|379 W Hidalgo Ave|Raymondville|TX|78580|(956) 746-7112
+o171973178405088|Iglesia de Restauracion Poder y Gloria|26.1189|-97.5000||Calle Alegre|Los Fresnos|TX|78566|(956) 371-8236||||es
+o173446905349076|The Gathering at OCC|26.0220|-97.5348||Corner of Beddoes & Palmito St|Olmito|TX|78575|(956) 576-9514|http://olmitocc.org/
+o177250971873785|Word In Season International|26.2080|-97.6739||1509 Morgan Blvd|Harlingen|TX|78550|(956) 341-7446|http://www.wisichurch.org/
+o180065734936369|Iglesia Casa Del Alfarero|26.0857|-97.6251||24829 Yellowwood St|San Benito|TX|78586|(956) 734-6261||||es
+o182559399472112|Weslaco LST|26.1602|-97.9873||409 E 2nd St|Weslaco|TX|78596||http://santisimatrinidadchurch.com/
+o183118650251043|La Trinidad Assembly of God Church|26.2396|-97.5798|pentecostal|500 Harrolds St|Rio Hondo|TX|78583|(956) 748-4271|http://www.ag.org
+o183256612476957|Iglesia Bautista Calvario de Weslaco|26.1767|-97.9881|baptist|210 Martha St|Weslaco|TX|78599|(956) 497-5514|http://ibcweslaco.blogspot.com|||es
+o184798371512915|Templo Bethel CLADIC|26.2484|-97.8196||12709 TX-107|Santa Rosa|TX|78593|(956) 636-1597||||es
+o185652723408875|Christian Missionary & Allianc|26.2095|-97.7034||726 Orange Heights Dr|Harlingen|TX|78550|(956) 428-3559
+o185744702363654|Templo Sinai|26.4654|-97.9060|pentecostal|E 5th St|Raymondville|TX|78561|||||es
+o186974147542339|ABBA Youth|26.2069|-97.6660||2810 Century Ct|Harlingen|TX|78550
+o187262590803310|Primera Iglesia Rosa de Saron RGV|26.1516|-97.9170||101 N Georgia Ave|Mercedes|TX|78570|(956) 345-8191||||es
+o187988270978821|Spirit Of Praise Church|26.1876|-97.7400||25674 Lewis Ln Ste B|Harlingen|TX|78552|(956) 536-4729|https://spiritofpraiseharlingen.webstarts.com
+o18812838142255|Harlingen Trinity Worship Center|26.1981|-97.7105||601 W Teege Ave|Harlingen|TX|78552|(956) 970-5358|http://www.nonprofitfacts.com/TX/Harlingen-Trinity-Worship-Center.html
+o188336378294870|Valley Praise|26.1957|-97.7169||1927 W Jefferson Ave|Harlingen|TX|78550|(956) 230-1521
+o188714931148257|St. Martin of Tours Catholic Church|26.3452|-97.7958|catholic|13260 Martin Cavazos Dr|Lyford|TX|78594|(310) 476-7403|http://www.saintmartinoftours.com/
+o189759133587454|Our Lady of the Visitation Catholic Church|26.0748|-97.8382|catholic|12072 Iglesia Dr|La Feria|TX|78559
+o189899491079676|Iglesia Palabra de Fe a las Naciones|26.4909|-97.7905||746 Sonora Ave|Raymondville|TX|78580|(956) 454-5349||||es
+o190335127778941|Templo La Roca|26.2222|-97.9433||Mile 2 W & Mile 11 1/2 North|Mercedes|TX|78570|||||es
+o191020664316754|Ministerio Fe en Accion|26.1588|-97.9893||203 Business Hwy 83 E|Weslaco|TX|78596|(956) 453-8555|http://www.ministeriofeenaccion.com/
+o191119920151034|Iglesia De Cristo|26.1282|-97.6305||299 S Dowling St|San Benito|TX|78586|(956) 399-7752||||es
+o191644294819517|New Life Community Church|26.3022|-97.9933|nondenom|912 N Broadway St|Elsa|TX|78543|(956) 605-0144
+o191922368123964|Arca De Noe|26.2090|-97.9438||12613 Mile 2 W|Mercedes|TX|78570|(956) 246-8665
+o193255310238543|The Powerhouse Church|26.1935|-97.6957||119 N 1st St|Harlingen|TX|78550|(956) 312-1214
+o194850677865975|International Christian Center|26.0224|-97.5289||200 Thompson Dr|Brownsville|TX|78575|(956) 541-3500|http://iccenter.org/
+o195762186631103|El Divino Redentor|26.1870|-97.7037||735 Curtis St|Harlingen|TX|78550|(956) 440-0774
+o197845657044123|Primera Iglesia Bautista Combes|26.2486|-97.7056|baptist|19809 FM 508|Harlingen|TX|78550|(956) 428-4267||||es
+o19850019638861|Primera Iglesia Hispana del Nazareno Harlingen, Tx.|26.1886|-97.7065||1025 W Hanson St|Harlingen|TX|78550|(956) 535-4661||||es
+o201104397615176|Baptist Temple|26.1400|-97.6230|baptist|1201 N Reagan St|San Benito|TX|78586|(956) 399-2274|http://www.sbbtemple.org/
+o201434953713722|Iglesia Del Dios Vivo|26.1928|-97.6920||405 E Jackson Ave|Harlingen|TX|78550|(956) 440-7720||||es
+o201565038984547|Livingway - Harlingen|26.2238|-97.6729||1234 E New Hampshire St|Harlingen|TX|78550|(956) 641-4383|http://www.livingway.church/
+o202512212841443|Templo Mana SPI|26.1038|-97.1674||2600 Padre Blvd Ste M|South Padre Island|TX|78597|(956) 312-8090||||es
+o204343231713003|Trinity on the Border|26.1918|-97.6994||412 W Van Buren Ave|Harlingen|TX|78550|(956) 887-0182
+o204718502431875|Iglesia Cristiana Emmanuel|26.1341|-97.6396||335 Corral St|San Benito|TX|78586|(956) 399-5695||||es
+o206110347117602|San Juan Basilica de Valle|26.1820|-97.7439|catholic|W Business 83|Harlingen|TX|78552
+o20626743294995|Templo Tierra Santa|26.1160|-97.4907||33160 Ebony Rd|Los Fresnos|TX|78566|(956) 407-5428||||es
+o206645928627209|Genesis Presbyterian Church - EPC|26.1490|-97.9179|presbyterian|We are trying to meet at our Land located at corner of Alamo and Chapman. We hav|Mercedes|TX|78570
+o206671143324590|Iglesia Rios de Agua Viva|26.2650|-97.8161||20256 Hooks and Hodges Rd|Santa Rosa|TX|78593|(956) 535-3530||||es
+o208659078786363|San Ignacio De Loyola Iglesia Catolica|26.0498|-97.7255||18592 S US Highway 281|San Benito|TX|78586|||||es
+o210657913642004|Catedral Church|26.0840|-97.9742||824 Calle Santiago Galvan|Weslaco|TX|78596|(956) 463-1474|https://pushpay.com/pay/catedralchurch
+o211595455988788|First United Methodist Church|26.4084|-97.7945|methodist|13258 W Glen Lofton St|Lyford|TX|78569|(956) 347-3023|http://www.umc.org
+o212507253354771|Mercedes Church of the Nazarene|26.1451|-97.9191|nazarene|648 S Indiana Ave|Mercedes|TX|78570|(956) 642-6404|https://mernaz.org/
+o213112392976189|New Life In Christ Church|26.1965|-97.6741||401 N 21st St|Harlingen|TX|78550|(956) 241-7402|https://linktr.ee/newlifeinchristchurch
+o213315397307260|Iglesia Torre Fuerte|26.2354|-97.9934||200 W Mile 12 1/2 N|Weslaco|TX|78599|(956) 246-9500||||es
+o213575956267455|Kingdom United Church|26.1212|-97.6190||152 Lantana Cir|San Benito|TX|78586|(956) 742-4886
+o21592466543136|Island Baptist Church. South Padre Island|26.0782|-97.2076|baptist||Port Isabel|TX
+o217524572659221|Templo Emmanuel|26.2398|-97.7292||23031 Rio Rancho Rd|Combes|TX|78552|(956) 346-6836|http://www.nonprofitfacts.com/TX/Templo-Emmanuel-Ag.html|||es
+o217821322386196|Power House Church Harlingen Campus|26.1808|-97.7018||1217 S F St|Harlingen|TX|78550
+o218533858577163|Triumphant in Christ Church|26.1972|-97.6947||121 E Adams Ave|Harlingen|TX|78550|(956) 970-0913|https://triumphantinchristchurch.org/
+o218565749155603|Alfa y omega|26.1977|-97.6981||301 W Washington Ave #4|Harlingen|TX|78550|(956) 536-8128
+o221121125372990|Texas Mcallen Mission|26.1490|-97.9151||529 W 3rd St|Mercedes|TX|78570|(956) 825-9551
+o223004988554808|Iglesia Bautista Fundamental de Harlingen|26.1874|-97.7035|baptist|730 Curtis St|Harlingen|TX|78550|(956) 647-9250||||es
+o224872438772847|La Nueva Jerusalem|26.1276|-97.6318|baptist|351 E Powers St|San Benito|TX|78586|(956) 361-0551|https://la-nueva-jerusalem-tx.hub.biz
+o224995247767515|Elsa Spanish Seventh-Day Adventist Church|26.3017|-97.9932|adventist|910 N Broadway St|Elsa|TX|78543|(956) 667-6315|https://elsaspanishtx.adventistchurch.org
+o225683764021794|Cross Church|26.1087|-97.2986||1441 Santa Isabel Blvd|Laguna Vista|TX|78578|(956) 399-5590|https://pushpay.com/g/crosschurchbayarea
+o226716700054487|El Shaddai, International Christian Church|26.1526|-97.9740||723 S Airport Dr|Weslaco|TX|78596
+o226988219459913|Iglesia Encender Indian Hills|26.2102|-97.9079||12606 Shawnee Ave|Mercedes|TX|78570|(956) 292-5129||||es
+o227141970488582|LifeLine Heart Of Worship|26.2055|-97.6662||2909 E Grimes St|Harlingen|TX|78550|(956) 536-9084|http://lifelinehow.com/
+o228376408557350|All Saints Episcopal Church|26.1342|-97.6284|episcopal|499 N Reagan St|San Benito|TX|78586|(956) 399-1795|http://www.allsaintssb.org/
+o228585224764690|Grace Life Church|26.1586|-97.9893||203 E Business 83|Weslaco|TX|78596|(956) 520-8240|https://linktr.ee/gracelifergv
+o230541808641877|Mid Valley Church of the Nazarene|26.1555|-97.9934|nazarene|316 W 6th St|Weslaco|TX|78596||https://www.midvalleynaz.org/
+o230605250848773|San Benito Nazarene Church|26.1280|-97.6340|nazarene|490 S Reagan St|San Benito|TX|78586|(956) 399-2195|https://nazarene.org
+o231250016625846|Un Nuevo Comienso Church|26.1568|-97.9903||507 S Texas Blvd|Weslaco|TX|78596|(956) 647-2318
+o232041881760930|Principe de Paz|26.1837|-97.6925||321 E Lincoln Ave|Harlingen|TX|78550|(956) 425-2046|http://www.yellowpages.com/harlingen-tx/mip/iglesia-evangelica-del-274236
+o232660344438673|Mission Luterana Emanuel|26.1491|-97.9184||257 S Washington Ave|Mercedes|TX|78570|(956) 565-4678|http://www.yellowpages.com/mercedes-tx/mip/mision-luterana-emanuel-29831804
+o233270911295187|Mercedes Seventh-day Adventist Church|26.1478|-97.9155|adventist|598 W 4th St #552|Mercedes|TX|78570|(956) 565-6231|http://mercedes22.adventistchurchconnect.org
+o233440928333041|Iglesia Catolica Nuestra Señora Estrella Del Mar|26.0718|-97.2056|||Port Isabel|TX||||||es
+o234260372856089|Iglesia de Dios 7 Dia Fuente de Vida|26.2974|-97.9918||5th Ave|Elsa|TX|78543|(956) 784-4903|https://cog7.org/|||es
+o234328408586345|FREE In Christ Church/ Iglesia Libres En CRISTO|26.1015|-97.6098||31323 PFC Juan Garza Rd|San Benito|TX|78586|(956) 454-1046|http://www.churchfinder.com/churches/tx/san-benito/church-christ|||es
+o235231854986805|Iglesia Alpha Y Omega|26.1284|-97.6316||302 E Landrum St|San Benito|TX|78586|||||es
+o235946912741177|Edification Calvary Chapel|26.1815|-97.7288|nondenom|2909 W Lincoln Ave|Harlingen|TX|78552|(956) 230-5377|http://edificationcalvarychapel.org/
+o236831944224629|Living Water Church of the Nazarene|26.0882|-97.9591|nazarene|708 S Business Farm To Market 1015|Progreso|TX|78596|(956) 756-4664|http://lwnaz.com/
+o237492199461514|Church of Christ|26.0754|-97.2063|churchofchrist|310 S Tarnava St|Port Isabel|TX|78578|(956) 943-1844|http://www.church-of-christ.org
+o238360441529519|City Church RGV|26.1748|-97.9649||2717 Mid Valley Dr|Weslaco|TX|78596|(956) 332-1230|http://Citychurchrgv.com/
+o239701784921892|Iglesia Bautista Pan de Vida|26.1322|-97.6351|baptist|345 W Robertson St|San Benito|TX|78586|(956) 855-1345|https://mexicoo.mx/iglesia-biblica-jesus-pan-de-vida-3109054|||es
+o239750852136743|Cowboy Church of the Valley|26.2138|-97.8428||11235 Swift Ln|Santa Rosa|TX|78593|(956) 975-6144|http://www.westernoutreach.org/
+o240134924412214|Centro Cristiano Rey De Reyes|26.0067|-97.6051||9400 Hwy 281|Brownsville|TX|78520|(956) 908-3964
+o24030842220877|Galvan Revival Church|26.4685|-97.9084||12326 Houston St|Raymondville|TX|78580
+o240860439569727|Templo Jesucristo es Rey|26.1502|-97.7201||19050 Thieme Rd|Harlingen|TX|78552|(956) 281-8787||||es
+o240903144788457|New Beginnings Family Church|26.2523|-97.7359||Sid Jones Rd|Combes|TX|78535|(956) 244-1430
+o241112695428151|Virgen De San Juan Del Valle San Juan, Texas|26.1684|-97.9956|||Weslaco|TX||(956) 787-0033|https://www.olsjbasilica.org
+o243517944112281|Valley International Christian Center|26.1222|-97.6274||2007 E Expressway 83|San Benito|TX|78586|(956) 399-5590|http://www.viccchurch.com
+o244340847841380|Templo El Salvador|26.1178|-97.6437||1605 S Sam Houston Blvd St|San Benito|TX|78586|(956) 399-8550||||es
+o244713530708395|First Presbyterian Church|26.1458|-97.9136|presbyterian|601 S Texas Ave|Mercedes|TX|78570|(956) 565-4615|https://mercedeschamber.com/our-community/churches
+o245220873492526|The Collective Church of RGV|26.1322|-97.6310||174 N Sam Houston Blvd|San Benito|TX|78586|(956) 626-1023|http://www.collectivergv.com/
+o245388099149466|Iglesia Bautista Lasara|26.4646|-97.9090|baptist|6216 6th St|Raymondville|TX|78580|(956) 376-2579||||es
+o245430997257631|Primera Iglesia Bautista|26.1623|-97.8235|baptist|519 N Main St|La Feria|TX|78559|(956) 797-1740||||es
+o245704705847493|Templo Emanuel Apostolic Assembly|26.4100|-97.7930|pentecostal|8165 Huisache Ave|Lyford|TX|78569|(956) 890-1038||||es
+o245743734720586|Iglesia Bautista Las Palmas|26.1995|-97.9961|baptist|518 Mile 10 N|Weslaco|TX|78596|(956) 221-0080|https://iglesialaspalmastx.wixsite.com/texas|||es
+o245823334366605|La Hermosa Church|26.3008|-97.9968||337 Ciro Caceres|Elsa|TX|78543|(956) 207-7705
+o246123302526597|Faithway Church Monte Alto|26.3677|-97.9705||24809 FM 88|Edcouch|TX|78538|(956) 532-4975|http://faithway-church.org/
+o246474585291553|St. Anthony Catholic Church|26.4791|-97.7922|catholic|464 S 1st St|Raymondville|TX|78580|(956) 689-3380
+o246780783572346|Worship Him Church|26.2480|-97.6612||22531 FM508|Harlingen|TX|78550|(956) 202-1805|https://ypjoshua7.github.io/Church-Sample-Website/index.html
+o247381483370451|Iglesia Cristo Rey|26.1375|-97.6476||1650 Combes St|San Benito|TX|78586|(956) 264-4474|https://www.emporis.com/buildings/1176199|||es
+o247840204747140|Harlingen Bible Church|26.1864|-97.6696|nondenom|901 S 25th St|Harlingen|TX|78550|(956) 428-3145|http://harlingenbible.com
+o247973736667130|Ministerio Libertado Por Cristo Church|26.1630|-97.5134||27299 FM 803|San Benito|TX|78586|||||es
+o248266148519135|New Beginnings Christian Church|26.1560|-97.8956||311 Progress St|Mercedes|TX|78570|(956) 351-7121|http://www.nbccinc.com/
+o248853152938532|The Center (Valley Baptist Missions Education Center)|26.1916|-97.6571|baptist|3700 E Harrison Ave|Harlingen|TX|78550|(956) 367-2632|http://www.vbmec.org/
+o249612096761708|Rangerville Baptist Church|26.0943|-97.7460|baptist|32004 Rangerville Rd|San Benito|TX|78586|(956) 421-5797|https://rangervillebc.com/
+o249877412787586|Templo La Roca es Jesucristo|26.0801|-97.2506||210 State Highway 100|Port Isabel|TX|78578|(956) 579-7275||||es
+o250032860092484|Revolution City Church|26.1650|-97.6911||205 Southgate Dr Ste 1|Harlingen|TX|78552|(956) 496-2049|http://revchurchrgv.com/
+o250085252475724|Rangerville Church Of Christ|26.0984|-97.7432|churchofchrist|17559 Landrum Park Rd|San Benito|TX|78586|(956) 423-9439
+o250211965920919|Templo Bethel Asambleas de Dios|26.1541|-97.9151|pentecostal|284 N Missouri Ave|Mercedes|TX|78570|(956) 536-1710||||es
+o2503983734080|Ministerio Casa de Adoracion|26.0691|-97.4774||110 W 7th St|Los Fresnos|TX|78566|(956) 456-1900
+o252353611894646|Life Tabernacle|26.3417|-97.7890|pentecostal|226 S Palmetto Rd|Lyford|TX|78569|(956) 789-2903|https://lifetab.square.site/
+o253556759048300|Holy Spirit Catholic Church|26.0914|-97.9601|catholic|210 E Watts Ave|Progreso|TX|78596|(956) 565-6856|http://www.holyspiritrochester.org
+o253908114147840|Cross Church|26.1308|-97.6459||899 W Expressway 83|San Benito|TX|78586|(956) 399-5590|https://linktr.ee/crosschurch_
+o256096977625920|Christ In Our Midst Church|26.1838|-97.8238||25783 FM-506|La Feria|TX|78559|(956) 361-5400
+o257462119688949|Temple Of The Lord Ministries|26.2229|-97.7173||3202 N 77 Sunshine Strip|Harlingen|TX|78550|(956) 536-0824
+o25820568752968|St Patrick's Catholic Church|26.4614|-97.9126|catholic|11833 FM 1015|Raymondville|TX|78561|(956) 689-2408
+o259158125589144|Templo Smirna del Cladic|26.3000|-97.9973||351 W Oscar Gonzalez St|Elsa|TX|78543|(956) 262-9612||||es
+o259342635153308|RGV Christian Church|26.1574|-97.9806||723 E Business 83|Weslaco|TX|78596|(956) 410-1736|https://rgv.church/
+o259952197086421|Casa de Restauracion Profetica & Milagros|26.1610|-97.9938||502 W Railroad St|Weslaco|TX|78596||http://www.casaderestauracionpm.com/
+o260125525398652|Senda De Vida Church|26.2078|-97.9435||12509 Mile 2 W|Mercedes|TX|78570
+o26027843002782|Living Stone|26.1457|-97.9132||612 S Texas Ave|Mercedes|TX|78570|(956) 565-1509|https://www.livingstonevalley.com/
+o260933240945734|Faith Church|26.1320|-97.6419||641 Corral St|San Benito|TX|78586|(956) 399-5924|http://www.faithchurchstlouis.com
+o26112521856907|Iglesia Oración En Su Presencia|26.1613|-97.8261||300 4th St|La Feria|TX|78559|(956) 232-1864||||es
+o261612776021831|Iglesia Universal|26.1673|-97.6781||825 N Ed Carey Dr|Harlingen|TX|78550|(713) 665-6115|https://universalchurchusa.org/es|||es
+o262074072382535|The Door Church San Benito, TX|26.1308|-97.6333||820 E Business 77 Ste D|San Benito|TX|78586|(956) 503-3983
+o262344396834562|St Albans Episcopal Church|26.2027|-97.6792|episcopal|1417 E Austin Ave|Harlingen|TX|78550|(956) 428-2305|http://www.staec.org/
+o263234224947922|Treasure Hills Presbyterian Church|26.1784|-97.6689|presbyterian|2120 N Ed Carey Dr|Harlingen|TX|78550|(956) 428-1906
+o265167239455282|Mid River Christian Church|26.1838|-97.9957||501 W Sugar Cane Dr|Weslaco|TX|78599|(956) 499-1106|http://www.finduslocal.com/.../texas/weslaco/midriver-christian-centre
+o266110367793126|Iglesia La Puerta es Jesucristo|26.2113|-97.9328||12909 Mesa Cir E|Mercedes|TX|78570|(956) 405-5153||||es
+o266294650516203|Family Cathedral-Catedral De La Familia|26.1874|-97.7034||730 W Curtis St|Harlingen|TX|78550|(956) 230-0036
+o267523764715848|Power Church|26.2994|-97.9930||636 N Broadway St|Elsa|TX|78543|(956) 255-4300|http://www.powerchurchelsa.com
+o268400420883052|8th & Harrison Church of Christ|26.1908|-97.6877|churchofchrist|801 E Harrison Ave|Harlingen|TX|78550|(956) 423-3353|http://www.harlingenchurchofchrist.org/
+o269649823512305|Iglesia La Feria SDA Hispana|26.1556|-97.8283|adventist|304 W Cypress Ave|La Feria|TX|78559|(956) 730-3055||||es
+o269669248763745|Iglesia La Fuente Del Cielo|26.2486|-97.6665||2609 FM508|Harlingen|TX|78550|(956) 793-8847||||es
+o270439162884619|Love of God Church|26.2224|-97.7167||3120 N 77 Sunshine Strip|Harlingen|TX|78550|(956) 368-5250
+o271375816542096|Iglesia Lirio De Los Valles|26.1874|-97.7034||730 W Curtis St|Harlingen|TX|78550|(956) 423-6946|http://www.iglesialiriodelosvalles.com/cgi-sys/defaultwebpage.cgi|||es
+o273630366979396|Grace North|26.3725|-97.9683||25164 FM 88|Edcouch|TX|78538|(956) 457-2547
+o274230282036771|CCC Weslaco|26.1525|-97.9553||e 78596|Weslaco|TX|78596|(956) 375-2450|http://www.cccweslaco.com
+o275142185051505|Los Vecinos Baptist Church|26.1866|-97.7095|baptist|1314 W Filmore Ave|Harlingen|TX|78550|(956) 345-7619|http://losvecinosbaptistchurch.placeweb.site/
+o275781438373946|The Pursuit Church|26.1992|-97.7252||701 Harlingen Heights Dr|Harlingen|TX|78552|(956) 431-0099|http://thepursuithrl.com/
+o276348332670351|New Anointing Ministries|26.1462|-97.9120||544 S Ohio Ave|Mercedes|TX|78570||https://cash.app/$CHURCHatNAM
+o276545739321939|"" Christ is the Rock""|26.1479|-97.6488||101 Williams Rd|San Benito|TX|78586|(956) 361-0409|https://www.youtube.com/@Christistherocksb/community
+o277024893907129|Bethel United Methodist Church|26.4812|-97.7951|methodist|1103 W Hidalgo Ave|Raymondville|TX|78580|(956) 689-3376|http://www.umc.org/find-a-church/church/66284
+o2774726133785|Mision El Buen Pastor|26.1068|-97.4922||31099 FM-1575|Los Fresnos|TX|78566|(956) 589-3072
+o277665449725206|Iglesia Adventista de Los Fresnos|26.0634|-97.4957|adventist|129 B Melon Dr|Los Fresnos|TX|78566|(956) 607-0688||||es
+o277754828250789|Revive Church|26.1650|-97.6910||205 Southgate Dr Ste 1|Harlingen|TX|78552|(956) 453-3007|https://www.revivechurchrgv.com/
+o279788218430232|Hands of God House of Prayer|26.1876|-97.7399||25674 Lewis Ln|Harlingen|TX|78552|(956) 536-4726
+o280786065462822|The Door Christian Fellowship Church|26.1415|-97.9638||2625 E 18th St|Weslaco|TX|78596|(956) 532-0345|https://thedoorcfmweslaco.com/
+o281376733382210|Faith Christian Church|26.1893|-97.6821||421 S 13th St|Harlingen|TX|78550|(956) 423-1051|https://www.myfccrgv.com/
+o28161665416284|Mid Valley Assembly|26.1621|-97.9659||131 S Pleasantview Dr|Weslaco|TX|78596|(956) 973-9673|https://forms.gle/JSAox7Cshzspdhxx5
+o29603606641300|Olmito Baptist Church|26.0226|-97.5328|baptist|7616 State Highway 12|Brownsville|TX|78575|(956) 350-8008
+o33095515978487|La Feria Church of Christ|26.1645|-97.8197|churchofchrist|912 N Parker Rd|La Feria|TX|78559|(956) 277-0434|http://www.laferiachurchofchrist.com
+o34726730376527|Mt Calvary Lutheran Church|26.4745|-97.7824|lutheran|181 E Wood Ave|Raymondville|TX|78580|(956) 689-2224|https://mountcalvary.org
+o34912071237130|Church of Christ|26.1342|-97.6301|churchofchrist|399 N Sam Houston Blvd|San Benito|TX|78586|(956) 456-9186|http://sanbenitochurchofchrist.com/
+o36958878088915|La Iglesia Alianza|26.2094|-97.7034||726 Orange Heights Dr|Harlingen|TX|78550|(956) 425-6069|https://www.bizapedia.com/tx/alianza-de-iglesias-pentecoslas.html|||es
+o37762040310223|Igelsia Nueva Generacion|26.2088|-97.6732||1625 Morgan Blvd|Harlingen|TX|78550|(956) 746-7640|https://start.cortera.com/.../l3q5lzq0q/iglesia-nueva-generacion
+o39087498285001|Cross Church|26.4830|-97.7814||153 E Main Ave|Raymondville|TX|78580|(956) 399-5590|http://CrossChurchOnline.com/locations
+o39519231663452|Rio Life Community Church|26.1413|-97.9009|nondenom|1112 Rio Rico Rd|Mercedes|TX|78570|(956) 903-4096|http://www.riolifechurch.org/
+o39848852011939|United Baptist Church|26.2016|-97.6953|baptist|920 N 1st St|Harlingen|TX|78550|(956) 706-8550
+o39880312311092|Elim Assembly Of God|26.1615|-97.9837|pentecostal|721 E 2nd St|Weslaco|TX|78596|(956) 969-3181|https://elim-asambleas-de-dios.hub.biz/
+o40652738605703|Faith Assembly of God|26.2332|-97.7228|pentecostal|22510 N Expressway 77|Harlingen|TX|78550|(956) 425-4040|http://www.ag.org
+o41664305420634|Iglesia La Luz del Mundo|26.4821|-97.7967||1204 W Hidalgo Ave|Raymondville|TX|78580|||||es
+o42761530958791|Breathe Life Christian Church|26.1958|-97.7117||1501 W Jefferson Ave|Harlingen|TX|78550|(956) 365-3222|http://breathelifechurch.org/
+o43787131283804|The Pentecostals of Weslaco|26.1847|-97.9986|pentecostal|502 W Sugarcane Dr|Weslaco|TX|78599|(956) 968-3254|https://linktr.ee/powchurch
+o44873217738323|Iglesia Bautista Berea|26.1964|-97.6856|baptist|1004 E Adams Ave|Harlingen|TX|78550|||||es
+o44878811769109|Templo Betania|26.1723|-97.9966||604 San Carlos St|Weslaco|TX|78596|(956) 532-4204||||es
+o46751603264799|Christian Fellowship Church|26.1381|-97.9205||1329 S Vermont Ave|Mercedes|TX|78570|(956) 245-8956|https://www.instagram.com/mercedes_cfc
+o47075521002198|Templo Bethania del CLADIC|26.2959|-97.9592||313 Homero De Leon St|Edcouch|TX|78538|(956) 472-8447||||es
+o47570549352338|Primera Iglesia Bautista|26.2939|-97.9684|baptist||Edcouch|TX|78538|(956) 262-4166||||es
+o47945882972692|First United Methodist Church|26.1558|-97.9888|methodist|520 S Illinois Ave|Weslaco|TX|78596|(956) 968-7561|http://www.weslacofumc.com/
+o48032192310974|First Baptist Church|26.0733|-97.2094|baptist|118 E Washington St|Port Isabel|TX|78578|(956) 943-5017
+o48291616358751|First Free Will Baptist Church|26.1686|-97.9734|baptist|1910 E Expressway 83|Weslaco|TX|78596|(956) 969-4042|https://first-free-will-baptist-church-tx-3.hub.biz/
+o49979794034312|Iglesia Universal|26.1610|-97.9923||212 S Pino St|Weslaco|TX|78596|(713) 665-6115|https://universalchurchusa.org/es|||es
+o50486962683917|The Pentecostal Church of San Benito|26.1443|-97.6639|pentecostal|875 Zillock Rd|San Benito|TX|78586|(956) 361-3555|http://www.tpcsanbenito.com/
+o5071589602186|Templo Ebenezer AD|26.1282|-97.6510||996 Turner St|San Benito|TX|78586|(956) 399-4159||||es
+o51025036093603|Primera Iglesia Asamblea de Dios|26.1835|-97.6936|pentecostal|221 E Lincoln Ave|Harlingen|TX|78550|(956) 423-7777||||es
+o5463791318317|Poder y Uncion Torre de Fuego|26.2081|-97.7173||1518 N T St|Harlingen|TX|78550|(956) 245-8683|https://www.youtube.com/c/PoderyUncionTorredeFuego
+o54988698204877|Honorable Bennie Ochoa III|26.0726|-97.2155||505 TX-100|Port Isabel|TX|78578|(956) 943-2520
+o5574280515097|Jubilee Christian Fellowship|26.2339|-97.6967||22385 N Breedlove Rd|Harlingen|TX|78550|(956) 365-4759|http://www.buzzfile.com/business/Jubilee-Christian-Fellowship-956-428-2525
+o60082033004314|Harvest Time Valley Church|26.2934|-97.9557||612 E Santa Rosa Ave|Edcouch|TX|78538|(956) 262-7982
+o60312107526995|Abundant Life Church|26.1932|-97.7142||101 N O St|Harlingen|TX|78550|(956) 425-1696|http://abundantlifergv.org/
+o60452475289440|Unified for Christ Church|26.4811|-97.7850||382 W Kimball Ave|Raymondville|TX|78580|(956) 966-0465
+o60872095212825|Templo Del Rey United Family Church|26.1384|-97.9166||1340 S Georgia Ave|Mercedes|TX|78570|(956) 638-7345|https://youtube.com/@tdrufc|||es
+o60975226371208|Mahanaim Church|26.1610|-97.9906||205 S Texas Blvd|Weslaco|TX|78596|(956) 756-4239
+o61199836679914|Centro Internacional de Alabanza|26.1632|-97.8255||116 W Seventh St|La Feria|TX|78559|(956) 797-1204|http://www.rotana.com/centrohotels
+o61349933091138|Redemption Church RGV|26.1259|-97.9670|||Weslaco|TX||(956) 376-6560|https://maps.app.goo.gl/yLq7rXRNZPrb6rY6A
+o61651965653159|Pave The Way Family Church|26.1583|-97.8993||301 Vogel Dr|Mercedes|TX|78570|(956) 733-7080|http://pavethewaychurch.org/
+o62314798298865|Ebenezer Worship Center|26.1864|-97.9886||209 W Sugarcane Dr|Weslaco|TX|78599
+o62583988664677|Asamblea Apostolica Centro De Fe|26.1345|-97.6423|pentecostal|443 Julian St|San Benito|TX|78586|(956) 257-0424||||es
+o63289866557082|First United Methodist Church|26.4811|-97.7886|methodist|192 S 3rd St|Raymondville|TX|78580|(956) 689-3632|http://www.umc.org
+o63330668466523|Templo Emmanuel|26.0937|-97.9705||1112 Malone Dr|Weslaco|TX|78596|||||es
+o6384471051376|The BRIDGE Church - Rio Hondo|26.2362|-97.5822|nondenom|400 Bristol Ave|Rio Hondo|TX|78583|(956) 748-2251|http://thebridgeriohondo.org/
+o64457533256905|The Potter's Hands Church|26.1575|-97.9859||414 S Oregon Ave|Weslaco|TX|78596|(956) 405-3357
+o64758903967150|Templo Casa del Dios Viviente|26.2297|-97.7589||22772 Stuart Place Rd|Primera|TX|78552|(956) 226-2612||||es
+o66693641693453|Maranatha Worship Center|26.0732|-97.2042||401 E Madison St|Port Isabel|TX|78578|(956) 943-4878
+o67559485715979|Apostolic Temple of Faith|26.4593|-97.7760|pentecostal|14439 Emma Ross Rd|Raymondville|TX|78580|(956) 341-5371|http://www.placestogoinbrownsville.com/.../5926664-Apostolic-Temple-of-Faith
+o68409153370518|Bridge Church|26.4814|-97.7953||1103 W Hidalgo Ave|Raymondville|TX|78580|(956) 966-1562|http://mybridge.live/
+o68783744970306|First Baptist Church|26.2540|-97.8261|baptist|Jesus R Cruz|Santa Rosa|TX|78593|(956) 636-1603
+o68808670490946|The Father's House|26.2019|-97.6774||915 Morgan Blvd|Harlingen|TX|78550|(956) 200-1857
+o69052646798796|Iglesia Cristiana Ebenezer|26.0743|-97.4781||205 W 1st St|Los Fresnos|TX|78566|(956) 233-4975|http://www.disciples.org/congregation/listing/iglesia-cristiana-ebenezer-1/claim|||es
+o74117538956009|Vino nuevo para las naciones inc|26.1166|-97.6077||2701 US-77 BUS|San Benito|TX|78586|(956) 241-3143|http://www.bizapedia.com/tx/VINO-NUEVO-PARA-LAS-NACIONES-INC.html
+o74769769257061|Connect Point United Pentecostal Church|26.1955|-97.6899|pentecostal|622 E Jefferson Ave|Harlingen|TX|78550|(956) 364-1790|https://youtube.com/@connectpointharlingen
+o7566355227597|First Baptist Church|26.4066|-97.7871|baptist|7873 Gulf Ave|Lyford|TX|78569|(956) 347-3091
+o76209056343516|La Feria Apostolic Church .|26.1641|-97.8262|pentecostal|309 9th St|La Feria|TX|78559
+o76986666582328|Los Fresnos United Methodist Church|26.0685|-97.4769|methodist|402 S Arroyo Blvd|Los Fresnos|TX|78566|(956) 233-5760
+o76993603702988|Iglesia Viviendo En Su Presencia|26.1595|-97.8212||316 Short St|La Feria|TX|78559|(956) 454-2006||||es
+o77620347116768|Our Heavenly Father Catholic Church|26.0227|-97.5342|catholic|9178 Tomas Cortez Jr St|Olmito|TX|78575|(956) 350-5190|https://ourheavenlyfatherparish.org/
+o80245703715648|Iglesia Nuevos Comienzos|26.2297|-97.9453||7318 Canuck St|Mercedes|TX|78570|(956) 854-3049||||es
+o81215079842575|Iglesia Rosa De Saron|26.2992|-97.9226|pentecostal|1005 E 5th St|La Villa|TX|78562|(956) 457-2687||||es
+o81721027998903|First Assembly of God Church|26.4801|-97.7819|pentecostal|195 E Rodriguez Ave|Raymondville|TX|78580|(956) 689-2530|https://give.tithe.ly/
+o82339598162682|Calvary Baptist Church|26.2108|-97.6899|baptist|1815 N 7th St|Harlingen|TX|78550|(956) 425-1800|https://calvaryharlingen.churchcenter.com/
+o8289420144098|Gateway Raymondville|26.4822|-97.7661|pentecostal|1255 E Hidalgo Ave|Raymondville|TX|78580|(956) 689-2576|http://www.gatewayraymondville.com/
+o82923035165844|First Christian Church|26.1336|-97.6289|disciples|400 N Reagan St|San Benito|TX|78586|(956) 357-1237|https://business.facebook.com/FirstChristianChurchSanBenito/
+o83093651370039|Hands of God House of Prayer|26.1258|-97.9596||25674 Lewis Ln|Harlingen|TX|78552|(956) 536-4726
+o85781992556319|Amistad Baptist Church|26.1654|-97.8182|baptist|500 E Highway 83|La Feria|TX|78559||https://amistadbaptist.org/
+o85860182651844|Monte Alto Baptist Church|26.3742|-97.9770|baptist|25203 1st St|Edcouch|TX|78538|(956) 262-3145
+o85929580607970|New Hope of Weslaco|26.1557|-97.9596||3019 Mile 7 N|Weslaco|TX|78596|(956) 975-8242|http://www.newhopeweslaco.com/
+o87657396790727|St John Lutheran Church|26.1380|-97.6228|lutheran|1000 N Crockett St|San Benito|TX|78586|(956) 399-3422|https://sites.google.com/site/sjlcsb/home
+o87712875399617|Glory of God Church|26.1547|-97.7112||27829 Rangerville Rd|Harlingen|TX|78552|(956) 412-2599|https://glory-of-god-church.hub.biz
+o87847257652317|Templo Bethania Asambleas de Dios|26.0245|-97.6262|pentecostal|24735 Hwy 281|San Benito|TX|78586|(956) 466-7362|http://www.nonprofitfacts.com/TX/Templo-Bethania-Asambleas-De-Dios.html|||es
+o88926921946769|Livingway Family Church|26.1894|-97.7330||102 S Palm Ct Dr|Harlingen|TX|78552|(956) 548-2223|http://www.livingway.church/
+o89476407637231|Iglesla Del Nazareno|26.1457|-97.9169||604 S Georgia Ave|Mercedes|TX|78570|(956) 565-2537
+o91498868210848|The Door Christian Church|26.1884|-97.6899||602 E Polk St|Harlingen|TX|78550|(956) 230-8585|http://www.thedoorharlingen.com/
+o91615753298790|Revamp Church|26.1431|-97.9156||844 S Virginia Ave|Mercedes|TX|78570|(956) 472-3560|http://revamprestorationcenterrgv.com/
+o916770460184|Bridge Avenue Church of Christ|26.1463|-97.9829|churchofchrist|1220 S Bridge Ave|Weslaco|TX|78596|(956) 968-7457|http://www.bacofc.org/
+o93284733884067|The Table Church, San Benito|26.1380|-97.6231||1000 N Crockett St|San Benito|TX|78586|(956) 254-0294|https://www.thetablechurchsb.org/
+o93681306795150|Iglesia Bautista Eliacim|26.0409|-97.5852|baptist|35747 Farm to Market 1421 &|Brownsville|TX|78520|(956) 574-4780||||es
+o94162713339313|Primera Iglesia Bautista|26.1333|-97.6367|baptist|501 W Robertson St|San Benito|TX|78586|(956) 399-1298|https://sites.google.com/view/pib-san-benito|||es
+o9513467584633|First United Methodist Church In Harlingen|26.2361|-97.7229|methodist||Harlingen|TX
+o95391020366833|Iglesia Puerta Del Cielo|26.0583|-97.6725||34505 J Leal Rd|San Benito|TX|78586|(956) 234-0882||||es
+o9635418967621|Templo Fe De Salvacion|26.2265|-97.9710|||Weslaco|TX|78599|||||es
+o968031238422|Cornerstone Church-HD of Weslaco|26.1553|-97.9715|pentecostal|319 E Los Torritos St|Weslaco|TX|78596|(956) 532-5737
+o98463107147796|Arroyo Baptist Chapel|26.3438|-97.4167|baptist|37656 Marshall Hutts Rd|Rio Hondo|TX|78583|(956) 748-3535
 r7483525|First Christian Church|26.1890|-97.6822|nondenom|421 South 13th Street|Harlingen|TX|78550
 r7783027|First Baptist Church|26.1925|-97.6907|baptist|501 East Van Buren Avenue|Harlingen|TX|78550|(956) 423-0470|https://www.fbcharlingen.org/
 r7844329|First Church of the Nazarene|26.2136|-97.6898|nazarene|2001 North 7th Street|Harlingen|TX|78550|(956) 423-0422|http://hfcnazarene.com/|Su 10:30
 r9395755|Grace Lutheran Church|26.1930|-97.6853|lutheran|1001 East Jackson Avenue|Harlingen|TX|78550|(956) 423-0314|https://www.gelelca.org/welcome.htm|Su 09:00
-w1299332211|Corinth Missionary Baptist Church|26.1863|-97.7069|baptist||Harlingen|TX
+w1299332211|Corinth Missionary Baptist Church|26.1863|-97.7069|baptist|704 S J St|Harlingen|TX|78550|(956) 423-0620|http://www.corinthbaptistchurch.com
 w1299332212|Lutheran Church Our Redeemer|26.1818|-97.7080|lutheran||Harlingen|TX
-w1299332221|El Buen Samaritano Methodist Church|26.1818|-97.7042|methodist||Harlingen|TX
-w1299332222|House of Hope|26.1830|-97.7100|pentecostal||Harlingen|TX
-w1299332224|Our Lady of the Assumption Catholic Church|26.1842|-97.7097|catholic|1313 West Buchanan Street|Harlingen|TX|78550|(956) 423-4670
-w1299332226|Grace Baptist Church|26.2089|-97.7171|baptist||Harlingen|TX
-w1299332227|Harlingen Seventh-day Adventist Church|26.2268|-97.6888|adventist||Harlingen|TX
-w1413809414|Our Lady of Guadalupe Catholic Church|26.4875|-97.7890|catholic|693 North 3rd Street|Raymondville|TX|78580|(956) 689-2463
-w1413911036|Iglesia Bautista Mexicana|26.4832|-97.7890|baptist||Raymondville|TX||||||es
+w1299332221|El Buen Samaritano Methodist Church|26.1818|-97.7042|methodist|822 W Grant Ave|Harlingen|TX|78550|(956) 423-9108|https://el-buen-samaritan-methodist-church.hub.biz/
+w1299332222|House of Hope|26.1830|-97.7100|pentecostal|1005 S M St|Harlingen|TX|78550|(956) 291-7151|https://www.hilton.com/en/book/reservation/rooms/
+w1299332224|Our Lady of the Assumption Catholic Church|26.1842|-97.7097|catholic|1313 West Buchanan Street|Harlingen|TX|78550|(956) 423-4670|https://www.ladyofassumption.org
+w1299332226|Grace Baptist Church|26.2089|-97.7171|baptist|1722 N T St|Harlingen|TX|78550|(956) 367-2490|http://www.gbcharlingen.com/
+w1299332227|Harlingen Seventh-day Adventist Church|26.2268|-97.6888|adventist|20811 Montezuma Rd|Harlingen|TX|78550|(956) 793-9746|https://www.adventistdirectory.org
+w1413809414|Our Lady of Guadalupe Catholic Church|26.4875|-97.7890|catholic|693 North 3rd Street|Raymondville|TX|78580|(956) 689-2463|https://www.cdob.org
+w1413911036|Iglesia Bautista Mexicana|26.4832|-97.7890|baptist|688 W Main Ave|Raymondville|TX|78580|(956) 689-2633||||es
 w1498675415|Saint Theresa of the Infant Jesus Catholic CHurch|26.2947|-97.9566|catholic|200 Salazar Street|Edcouch|TX|78538|(956) 262-1347|https://www.stij-olg.com/|||es
-w1498677843|Saint Ignatius of Loyola Catholic Church|26.0259|-97.6324|catholic|24380 US 281|San Benito|TX|78586|(956) 399-2022
-w1498678833|Sacred Heart of Jesus Catholic Church|26.0532|-97.7585|catholic|1419 US 281|Los Indios|TX|78567
-w1498774621|Christ the King Catholic Church|26.3707|-97.9703|catholic|123 West Valdez Road|Monte Alto|TX|78538
+w1498677843|Saint Ignatius of Loyola Catholic Church|26.0259|-97.6324|catholic|24380 US 281|San Benito|TX|78586|(956) 399-2022|http://www.sanignaciopr.org/en
+w1498678833|Sacred Heart of Jesus Catholic Church|26.0532|-97.7585|catholic|1419 US 281|Los Indios|TX|78567|(956) 399-2022
+w1498774621|Christ the King Catholic Church|26.3707|-97.9703|catholic|123 West Valdez Road|Monte Alto|TX|78538|(234) 567-8998|https://www.ctkmpls.org
 w1498930672|Immaculate Heart of Mary Catholic Church|26.1893|-97.6993|catholic|412 South C Street|Harlingen|TX|78550|(956) 423-0855|https://www.ihmc-hgn.org
 w1499185274|Saint Francis Xavier Catholic Church|26.1537|-97.8287|catholic|500 South Canal Street|La Feria|TX|78559|(956) 797-2666|https://www.stfrancisxavierlaferia.org
-w1499496238|Saint Cecilia Catholic Church|26.0727|-97.4839|catholic|606 West Ocean Boulevard|Los Fresnos|TX|78566|(956) 233-5619
+w1499496238|Saint Cecilia Catholic Church|26.0727|-97.4839|catholic|606 West Ocean Boulevard|Los Fresnos|TX|78566|(956) 233-5619|https://www.stceciliachurch.org
 w1500952356|Sacred Heart Catholic Church|26.1566|-97.9192|catholic|920 Anaquitas Street|Mercedes|TX|78570|(956) 565-0271|https://www.sacredheartmercedes.org
-w1502735971|Saint Benedict Catholic Church|26.1305|-97.6356|catholic|351 South Bowie Street|San Benito|TX|78586|(956) 626-1260
-w1503249458|Saint Joan of Arc Catholic Church|26.1617|-97.9885|catholic|109 South Illinois Avenue|Weslaco|TX|78596|(956) 968-3670
-w1503249666|Saint Mary Catholic Church|26.2564|-97.8267|catholic|101 San Antonio Avenue|Santa Rosa|TX|78593|(956) 636-1211
-w1503250973|Saint Theresa Catholic Church|26.1371|-97.6447|catholic|1300 Combes Street|San Benito|TX|78586|(956) 399-3247
-w1503251382|Our Lady Queen of the Universe Catholic Church|26.1421|-97.6233|catholic|1425 North Sam Houston Boulevard|San Benito|TX|78586|(956) 399-2865
+w1502735971|Saint Benedict Catholic Church|26.1305|-97.6356|catholic|351 South Bowie Street|San Benito|TX|78586|(956) 626-1260|http://www.stbenedicttx.com/
+w1503249458|Saint Joan of Arc Catholic Church|26.1617|-97.9885|catholic|109 South Illinois Avenue|Weslaco|TX|78596|(956) 968-3670|http://www.stjoanofarcweslaco.com/
+w1503249666|Saint Mary Catholic Church|26.2564|-97.8267|catholic|101 San Antonio Avenue|Santa Rosa|TX|78593|(956) 636-1211|https://stmarysantarosa.org/
+w1503250973|Saint Theresa Catholic Church|26.1371|-97.6447|catholic|1300 Combes Street|San Benito|TX|78586|(956) 399-3247|http://www.sttheresasanbenito.org/
+w1503251382|Our Lady Queen of the Universe Catholic Church|26.1421|-97.6233|catholic|1425 North Sam Houston Boulevard|San Benito|TX|78586|(956) 399-2865|http://www.cdob.org/parishes/our-lady-queen-of-the-universe-san-benito
 w1503251595|Saint Helen Catholic Church|26.2375|-97.5799|catholic|228 Huisache Street|Rio Hondo|TX|78583|(956) 748-2327
-w497905427|Covenant Church|26.2187|-97.6904|presbyterian|2701 North 7th Street|Harlingen|TX|78550||https://covenantpca-rgv.org|Su 10:45
-w498340826|Saint Paul Lutheran Church|26.1985|-97.6786|lutheran|602 Morgan Boulevard|Harlingen|TX|78550
-w517796433|Christian Fellowship Church|26.2215|-97.6854|nondenom||Harlingen|TX
+w497905427|Covenant Church|26.2187|-97.6904|presbyterian|2701 North 7th Street|Harlingen|TX|78550|(956) 425-3136|https://covenantpca-rgv.org|Su 10:45
+w498340826|Saint Paul Lutheran Church|26.1985|-97.6786|lutheran|602 Morgan Boulevard|Harlingen|TX|78550|(956) 423-3924|http://stpaultexas.com/
+w517796433|Christian Fellowship Church|26.2215|-97.6854|nondenom|901 TX-499 Loop|Harlingen|TX|78550|(956) 428-2088|http://www.cfcharlingen.com
 w528566190|Wesley United Methodist Church|26.2018|-97.6812|methodist|1406 East Austin Avenue|Harlingen|TX|78550|(956) 423-6156|https://www.wesleyharlingen.org/
-w539851854|First Presbyterian Church|26.1348|-97.6275|presbyterian||San Benito|TX
-w539999319|Getsemani Presbyterian Church|26.1351|-97.6366|presbyterian||San Benito|TX
-w549412548|North 7th Street Church of Christ|26.2142|-97.6895|churchofchrist|2206 North 7th Street|Harlingen|TX|78550
-w551505067|Primera Iglesia Bautista|26.1869|-97.6994|baptist|402 West Filmore Avenue|Harlingen|TX|78550|||||es
-w551505079|Central Baptist Church|26.1869|-97.6964|baptist|122 West Filmore Avenue|Harlingen|TX|78550|(956) 423-8075
-w551505080|The Tabernacle of God's Faithful Grace|26.1868|-97.6970|||Harlingen|TX
-w551505081|Second Presbyterian Church|26.1831|-97.7046|presbyterian||Harlingen|TX
+w539851854|First Presbyterian Church|26.1348|-97.6275|presbyterian|566 N Reagan St|San Benito|TX|78586|(956) 399-2235|http://www.fpcjackson.org
+w539999319|Getsemani Presbyterian Church|26.1351|-97.6366|presbyterian|140 Diaz St|San Benito|TX|78586|(956) 399-3595
+w549412548|North 7th Street Church of Christ|26.2142|-97.6895|churchofchrist|2206 North 7th Street|Harlingen|TX|78550|(956) 428-4362|http://www.cityseekr.com/harlingen/practical-information/poi-church-of-christ-910669.html
+w551505067|Primera Iglesia Bautista|26.1869|-97.6994|baptist|402 West Filmore Avenue|Harlingen|TX|78550|(956) 423-1138|http://primeraiglesia.com|||es
+w551505079|Central Baptist Church|26.1869|-97.6964|baptist|122 West Filmore Avenue|Harlingen|TX|78550|(956) 423-8075|https://www.centralbaptistharlingentexas.com
+w551505080|The Tabernacle of God's Faithful Grace|26.1868|-97.6970||206 E Filmore Ave|Harlingen|TX|78550
+w551505081|Second Presbyterian Church|26.1831|-97.7046|presbyterian|901 W Lincoln Ave|Harlingen|TX|78550|(956) 423-0098
 w562611837|First United Methodist Church of Harlingen|26.1910|-97.6928|methodist|321 East Harrison Avenue|Harlingen|TX|78550|(956) 423-0540|http://www.fumcharlingen.org|Su 09:00,11:00
-w564137271|First Baptist Church of Combes|26.2481|-97.7307|baptist||Combes|TX
-w746511652|Saint Joseph Catholic Church|26.1438|-97.6345|catholic|1001 West Highway 77|San Benito|TX|78586
-w747851572|Saint Pius X Catholic Church|26.1546|-97.9953|catholic|600 South Oklahoma Avenue|Weslaco|TX|78596|(956) 968-7471
+w564137271|First Baptist Church of Combes|26.2481|-97.7307|baptist|402 Templeton St|Combes|TX|78535|(956) 425-5856|http://fbccombes.org/
+w746511652|Saint Joseph Catholic Church|26.1438|-97.6345|catholic|1001 West Highway 77|San Benito|TX|78586|(956) 399-2615|https://saintjosephcc.org
+w747851572|Saint Pius X Catholic Church|26.1546|-97.9953|catholic|600 South Oklahoma Avenue|Weslaco|TX|78596|(956) 968-7471|https://www.shelbygiving.com/app/giving/st600152
 w747851875|San Martin de Porres Catholic Church|26.1703|-97.9918|catholic|621 West Alabama Avenue|Weslaco|TX|78596|(956) 968-2691
 w749065852|Our Lady of Mercy Catholic Church|26.1486|-97.9202|catholic|322 South Vermont Avenue|Mercedes|TX|78570|(956) 565-1141|https://www.olmmercedes.org
-w749078830|Sacred Heart Catholic Church|26.3032|-97.9940|catholic|1100 North Broadway Street|Elsa|TX|78543|(956) 262-1406
+w749078830|Sacred Heart Catholic Church|26.3032|-97.9940|catholic|1100 North Broadway Street|Elsa|TX|78543|(956) 262-1406|http://www.sacredheartelsatx.com
 w749082646|Queen of Peace Catholic Church|26.2080|-97.6995|catholic|1509 New Combes Highway|Harlingen|TX|78550|(956) 423-6341|https://www.qphrl.org
-w749082714|First Church of God|26.2100|-97.6721|pentecostal||Harlingen|TX
+w749082714|First Church of God|26.2100|-97.6721|pentecostal|1721 Morgan Blvd|Harlingen|TX|78550|(956) 423-3856|http://www.churchofgod.org
 w749082974|Saint Anthony Catholic Church|26.1924|-97.6849|catholic|1015 East Van Buren Avenue|Harlingen|TX|78550|(956) 428-6111
-w832319549|Templo Fe Esperanza y Amor Assembly of God Church|26.2005|-97.7161|pentecostal|801 North R Street|Harlingen|TX|78550|(956) 536-2248||||es
-w951847964|Harlingen Seventh Day Adventist Church|26.2257|-97.7246|adventist||Harlingen|TX
+w832319549|Templo Fe Esperanza y Amor Assembly of God Church|26.2005|-97.7161|pentecostal|801 North R Street|Harlingen|TX|78550|(956) 536-2248|http://www.churchfinder.com/churches/tx/harlingen|||es
+w951847964|Harlingen Seventh Day Adventist Church|26.2257|-97.7246|adventist|18498 Primera Rd|Harlingen|TX|78552|(832) 868-6943
 w970754679|Our Lady Star of the Sea Catholic Church|26.0719|-97.2057|catholic|705 South Longoria Street|Port Isabel|TX|78578|(956) 943-1297|https://www.OLSSTX.org

@@ -1,11 +1,11 @@
 n10560646284|The Rock Lutheran Church|40.9062|-97.0959|lutheran|237 South 3rd Street|Seward|NE|68434|(402) 643-6624|https://www.therockseward.org/|Su 10:00
-n11226003916|Bethany Lutheran|40.1459|-97.8674|lutheran||Ruskin|NE
+n11226003916|Bethany Lutheran|40.1459|-97.8674|lutheran|210 B St|Ruskin|NE|68974|(402) 226-2831|https://bethanylutheranruskin.weebly.com/
 n11226081530|Saint Pauls Lutheran Church|40.0104|-97.9267|lutheran||Hardy|NE
 n11226081531|Union Church of Hardy|40.0103|-97.9268|||Hardy|NE
 n357752269|Bethany Church|40.1064|-97.8589|||Ruskin|NE
-n357752346|Bethel Church|40.3503|-97.7075|||Carleton|NE
+n357752346|Bethel Church|40.3503|-97.7075|mennonite|2494 Rd 5500|Carleton|NE|68326|(402) 356-2771
 n357753876|Council Church|40.8433|-97.7123|||Bradshaw|NE
-n357754823|East Fairview Church|40.7575|-97.1009|||Milford|NE
+n357754823|East Fairview Church|40.7575|-97.1009|mennonite|508 280th|Milford|NE|68405|(402) 761-2836
 n357754957|Ebenezer Church|40.8583|-97.4259|||Waco|NE
 n357755156|Emmanuel Church|40.5097|-97.9648|||Clay Center|NE
 n357755163|Emmanuel Church|40.9792|-97.4034|||Gresham|NE
@@ -14,100 +14,100 @@ n357757362|Immanuel Church|40.3211|-97.1989|||Western|NE
 n357758973|Mennonite Church|40.1906|-97.0825|mennonite||Jansen|NE
 n357760303|Peace Lutheran Church|40.2843|-97.0863|lutheran||Plymouth|NE
 n357761988|Saint James Church|40.0458|-97.7462|||Byron|NE
-n357762097|Saint Johns Church|40.9995|-97.9395|||Marquette|NE
+n357762097|Saint Johns Church|40.9995|-97.9395||2172 N T Rd|Marquette|NE|68854|(402) 854-3380
 n357762305|Saint Marys Catholic Church|40.4822|-97.7289|catholic||Shickley|NE
 n357762420|Saint Paul Church|40.8575|-97.0059|||Seward|NE
 n357762495|Saint Pauls Church|40.0306|-97.8012|||Byron|NE
 n357762498|Saint Pauls Church|40.1097|-97.4453|||Gilead|NE
-n357762650|Salem Mennonite Church|40.3947|-97.6728|mennonite||Shickley|NE
+n357762650|Salem Mennonite Church|40.3947|-97.6728|mennonite|820 Rd V|Shickley|NE|68436|(402) 627-3215|http://salemmc.org/
 n357762655|Salem Church|40.6700|-97.8242|||Sutton|NE
 n357762658|Salem Church|40.7997|-97.1581|||Milford|NE
 n357763804|Trinity Church|40.1619|-97.3503|||Gilead|NE
-n357764392|West Blue Church|40.6986|-97.0256|||Milford|NE
+n357764392|West Blue Church|40.6986|-97.0256||99 224th|Milford|NE|68405
 n357764408|West Fairview Church|40.7706|-97.1973|||Beaver Crossing|NE
-n357764762|Zion Church|40.1619|-97.2931|||Fairbury|NE
+n357764762|Zion Church|40.1619|-97.2931||56205 713th Rd|Fairbury|NE|68352|(402) 729-3563|http://www.zioncountrysidechurch.com/about.html
 n357764781|Zion Church|40.9711|-97.5014|||Waco|NE
 n357768048|Saint Pauls Church|40.9597|-97.5587|||Benedict|NE
-n357785952|Saint Peter Lutheran Church|40.8850|-97.8866|lutheran||Hampton|NE
-n357785954|Zion Lutheran Church|40.9153|-97.8473|lutheran||Hampton|NE
-n357785957|United Lutheran Church|40.8850|-97.8842|lutheran||Hampton|NE
+n357785952|Saint Peter Lutheran Church|40.8850|-97.8866|lutheran|381 H St|Hampton|NE|68843|(402) 725-3234
+n357785954|Zion Lutheran Church|40.9153|-97.8473|lutheran|1511 N Y Rd|Hampton|NE|68843|(402) 725-3443|http://www.ZionHampton.com/
+n357785957|United Lutheran Church|40.8850|-97.8842|lutheran||Hampton|NE|68843|(402) 725-3291
 n357785961|Countryside Bible Church|40.8789|-97.8858|nondenom||Hampton|NE
-n357785977|Stockham Community Church|40.7163|-97.9399|nondenom||Stockham|NE
+n357785977|Stockham Community Church|40.7163|-97.9399|nondenom|401 Scott St|Stockham|NE|68818|(402) 737-3333|http://StockhamChurch.com/
 n357786028|First Evangelical Lutheran Church|40.8708|-97.9976|lutheran||Aurora|NE
-n357786106|Faith Lutheran Church|40.9184|-97.0949|lutheran||Seward|NE
+n357786106|Faith Lutheran Church|40.9184|-97.0949|lutheran|1245 N 2nd St|Seward|NE|68434|(402) 643-6116
 n357786108|Friedens United Church of Christ|40.9103|-97.0970|ucc||Seward|NE
-n357786110|Grace Evangelical Lutheran Church|40.9239|-97.1009|lutheran||Seward|NE
-n357786112|Faith in Christ Fellowship|40.9076|-97.0958|||Seward|NE
-n357786114|Lighthouse United Pentecostal Church|40.9067|-97.1050|pentecostal||Seward|NE
+n357786110|Grace Evangelical Lutheran Church|40.9239|-97.1009|lutheran|746 Pinewood Ave|Seward|NE|68434|(402) 643-4131|http://www.graceseward.org/
+n357786112|Faith in Christ Fellowship|40.9076|-97.0958|||Seward|NE|68434|(402) 643-6011
+n357786114|Lighthouse United Pentecostal Church|40.9067|-97.1050|pentecostal|201 S 11th St|Seward|NE|68434|(402) 624-0933|https://www.lighthousepentecostalne.org/
 n357786117|Saint Andrews Episcopal Church|40.9163|-97.0988|episcopal||Seward|NE
-n357786119|Calvary Baptist Church|40.9199|-97.0904|baptist||Seward|NE
-n357786121|Church of Christ|40.9208|-97.0909|churchofchrist||Seward|NE
-n357786124|St. John Lutheran Church|40.9155|-97.0924|lutheran||Seward|NE
-n357786133|United Methodist Church|40.9203|-97.0975|methodist||Seward|NE
-n357786169|United Methodist Church|40.8961|-97.3420|methodist||Utica|NE
+n357786119|Calvary Baptist Church|40.9199|-97.0904|baptist|208 E Bek Ave|Seward|NE|68434|(402) 643-3575|http://cbcseward.com/
+n357786121|Church of Christ|40.9208|-97.0909|churchofchrist|Church of Christ|Seward|NE|68434|(402) 643-5802
+n357786124|St. John Lutheran Church|40.9155|-97.0924|lutheran|919 N Columbia Ave|Seward|NE|68434|(402) 643-2983|http://stjohnseward.org/
+n357786133|United Methodist Church|40.9203|-97.0975|methodist|1400 N 5th St|Seward|NE|68434|(402) 643-4156|http://www.sewardumc.org/
+n357786169|United Methodist Church|40.8961|-97.3420|methodist|700 2nd St|Utica|NE|68456|(402) 534-2741|https://www.uticaumc.org
 n357786172|Saint Patrick Catholic Church|40.8970|-97.3492|catholic||Utica|NE
-n357786174|Saint Paul Lutheran Church|40.8933|-97.3450|lutheran||Utica|NE
+n357786174|Saint Paul Lutheran Church|40.8933|-97.3450|lutheran|1100 D St|Utica|NE|68456|(402) 534-2200|http://www.stpaulutica.com/
 n357786194|Our Redeemer Lutheran Church|40.9750|-97.1725|lutheran||Staplehurst|NE
 n357786218|Missionary Church|40.7714|-97.0523|||Milford|NE
-n357786220|Bellwood Mennonite Church|40.7695|-97.0678|mennonite||Milford|NE
-n357786223|United Methodist Church|40.7733|-97.0520|methodist||Milford|NE
-n357786225|Good Shepherd Lutheran Church|40.7733|-97.0528|lutheran||Milford|NE
-n357786227|Assembly of God Church|40.7717|-97.0506|pentecostal||Milford|NE
+n357786220|Bellwood Mennonite Church|40.7695|-97.0678|mennonite||Milford|NE||(402) 761-2709|http://www.bellwoodchurch.org/
+n357786223|United Methodist Church|40.7733|-97.0520|methodist|610 2nd St|Milford|NE|68405|(402) 761-2375|http://www.umcmilfordne.org/
+n357786225|Good Shepherd Lutheran Church|40.7733|-97.0528|lutheran||Milford|NE||(402) 761-3146|http://www.goodshepherd-milford.org/
+n357786227|Assembly of God Church|40.7717|-97.0506|pentecostal|303 S A St|Milford|NE|68405|(402) 761-2664|http://Familylifemilford.com/
 n357786229|Beth-El Mennonite Church|40.7750|-97.0586|mennonite||Milford|NE
-n357786248|Saint Johns Lutheran Church|40.7172|-97.3531|lutheran||Cordova|NE
+n357786248|Saint Johns Lutheran Church|40.7172|-97.3531|lutheran|200 Paris St|Cordova|NE|68330|(402) 576-3211|http://www.connectseward.org/businessorganization-directory/st-johns-lutheran-church
 n357786267|Sacred Heart Catholic Church|40.7786|-97.2823|catholic||Beaver Crossing|NE
 n357786391|Holy Trinity Episcopal Church|40.8678|-97.5892|episcopal||York|NE
 n357786397|Seventh Day Adventist Church|40.8783|-97.5942|adventist||York|NE
-n357786401|Church of the Nazarene|40.8717|-97.5951|nazarene||York|NE
-n357786404|Emmanuel Lutheran Church|40.8692|-97.5951|lutheran||York|NE
+n357786401|Church of the Nazarene|40.8717|-97.5951|nazarene|1028 N Beaver Ave|York|NE|68467|(402) 730-2594
+n357786404|Emmanuel Lutheran Church|40.8692|-97.5951|lutheran|201-299 W 9th St|York|NE|68467|(402) 362-6575|http://emmanuelyork.publishpath.com/Errors/DisabledOrExpired.aspx
 n357786408|Arbor Drive Baptist Church|40.8758|-97.5831|baptist||York|NE
-n357786411|First Presbyterian Church|40.8656|-97.5773|presbyterian||York|NE
-n357786414|East Hill Church of Christ|40.8720|-97.5772|churchofchrist||York|NE
-n357786418|First Christian Church|40.8814|-97.5786|disciples||York|NE
-n357786420|Saint Josephs Catholic Church|40.8657|-97.5866|catholic||York|NE
+n357786411|First Presbyterian Church|40.8656|-97.5773|presbyterian|414 N Delaware Ave|York|NE|68467|(402) 362-5176|https://firstpresbyterianyork.com/
+n357786414|East Hill Church of Christ|40.8720|-97.5772|churchofchrist|1122 N Delaware Ave|York|NE|68467|(402) 362-4990|https://www.youtube.com/@EHCOFC
+n357786418|First Christian Church|40.8814|-97.5786|disciples|2121 N Delaware Ave|York|NE|68467|(402) 362-4790|https://www.disciples.org/congregations/claiming-their-names
+n357786420|Saint Josephs Catholic Church|40.8657|-97.5866|catholic|428 N E Ave|York|NE|68467|(402) 362-4595|http://stjosephyork.com/
 n357786424|East Avenue United Methodist Church|40.8689|-97.5870|methodist||York|NE
-n357786427|New Heights Assembly of God Church|40.8475|-97.5914|pentecostal||York|NE
+n357786427|New Heights Assembly of God Church|40.8475|-97.5914|pentecostal|1522 S Grant Ave|York|NE|68467|(402) 362-6357|http://www.nhachurch.com/
 n357786430|Apostolic Church of God|40.8614|-97.5903|pentecostal||York|NE
-n357786434|Faith Lutheran Church|40.8730|-97.5749|lutheran||York|NE
+n357786434|Faith Lutheran Church|40.8730|-97.5749|lutheran|1214 N Ohio Ave|York|NE|68467|(402) 362-3000|http://www.faithlutheranyork.com/
 n357786437|Foursquare Church|40.8672|-97.5945|pentecostal||York|NE
-n357786441|First United Methodist Church|40.8681|-97.5898|methodist||York|NE
+n357786441|First United Methodist Church|40.8681|-97.5898|methodist|Lower Level|York|NE|68467|(402) 362-4571|http://www.yorkumc.com/
 n357786444|Cornerstone Baptist Church|40.8692|-97.5945|baptist||York|NE
-n357786448|First Evangelical Lutheran Church|40.8747|-97.5787|lutheran||York|NE
+n357786448|First Evangelical Lutheran Church|40.8747|-97.5787|lutheran|1211 E 14th St|York|NE|68467|(402) 362-3063|http://www.firstlutheranyork.org/
 n357786451|York Southern Baptist Conference Church|40.8683|-97.5921|baptist||York|NE
 n357786455|Bethel Lutheran Church|40.8970|-97.4634|lutheran||Waco|NE
-n357786460|Waco Peace Lutheran Church|40.8970|-97.4634|lutheran||Waco|NE
-n357786473|Saint Johns Lutheran Church|40.8372|-97.4256|lutheran||Waco|NE
-n357786480|First Evangelical Lutheran Church|40.7439|-97.5952|lutheran||McCool Junction|NE
+n357786460|Waco Peace Lutheran Church|40.8970|-97.4634|lutheran|107 Blaine St|Waco|NE|68460||http://peacewaverly.org
+n357786473|Saint Johns Lutheran Church|40.8372|-97.4256|lutheran|1011 Rd U|Waco|NE|68460|(402) 728-5446|http://www.stjohnswaco.com/
+n357786480|First Evangelical Lutheran Church|40.7439|-97.5952|lutheran|105 S 3rd St|McCool Junction|NE|68401|(402) 724-2441
 n357786484|United Methodist Church|40.7433|-97.5950|methodist||McCool Junction|NE
-n357786486|Saint Patrick Catholic Church|40.7442|-97.5975|catholic||McCool Junction|NE
-n357786558|Faith Evangelical Bible Church|40.7770|-97.8114|nondenom||Henderson|NE
+n357786486|Saint Patrick Catholic Church|40.7442|-97.5975|catholic|305 E M St|McCool Junction|NE|68401|(402) 362-3605
+n357786558|Faith Evangelical Bible Church|40.7770|-97.8114|nondenom|740 S Main St|Henderson|NE|68371|(402) 723-5888|http://faithebc.net/
 n357786563|Mennonite Brethren Church|40.7831|-97.8153|mennonite||Henderson|NE
-n357786566|Bethesda Mennonite Church|40.7792|-97.8078|mennonite||Henderson|NE
+n357786566|Bethesda Mennonite Church|40.7792|-97.8078|mennonite|930 16th St|Henderson|NE|68371|(402) 723-4562|http://www.bethesdamc.org/
 n357786590|Bradshaw United Methodist Church|40.8833|-97.7484|methodist||Bradshaw|NE
 n357786643|Light of Christ Monastery|40.5270|-97.5959|||Geneva|NE
-n357786645|Saint Joseph Catholic Church|40.5228|-97.6028|catholic||Geneva|NE
-n357786648|United Church of Christ Congregational|40.5272|-97.6025|ucc||Geneva|NE
-n357786650|United Methodist Church|40.5272|-97.6012|methodist||Geneva|NE
-n357786655|Prince of Peace Lutheran Church|40.5192|-97.5998|lutheran||Geneva|NE
+n357786645|Saint Joseph Catholic Church|40.5228|-97.6028|catholic|831 E St|Geneva|NE|68361|(402) 759-3225|https://www.lincolndiocese.org/directory/parishes/709-st-joseph-geneva
+n357786648|United Church of Christ Congregational|40.5272|-97.6025|ucc|906 H St|Geneva|NE|68361|(402) 759-3239|http://uccgenevane.org/
+n357786650|United Methodist Church|40.5272|-97.6012|methodist|942 H St|Geneva|NE|68361|(402) 759-3731|http://www.umcgeneva.org/
+n357786655|Prince of Peace Lutheran Church|40.5192|-97.5998|lutheran||Geneva|NE||(402) 759-3822
 n357786657|Assembly of God Church|40.5300|-97.5923|pentecostal||Geneva|NE
-n357786659|Grace Lutheran Church|40.5286|-97.5903|lutheran||Geneva|NE
-n357786662|Geneva Evangelical Free Church|40.5273|-97.5895|||Geneva|NE
-n357786693|Saint Stephen Catholic Church|40.6476|-97.4520|catholic|207 North Union Avenue|Exeter|NE|68351||https://www.lincolndiocese.org/directory/parishes/703-st-stephen-exeter|Mo-Tu 07:30; Th-Fr 07:30; Sa 16:00-17:00,17:00; Su 08:00,12:00
+n357786659|Grace Lutheran Church|40.5286|-97.5903|lutheran|434 N 16th St|Geneva|NE|68361|(402) 410-0240
+n357786662|Geneva Evangelical Free Church|40.5273|-97.5895||230 N 17th St|Geneva|NE|68361|(402) 759-4067|https://youtube.com/playlist
+n357786693|Saint Stephen Catholic Church|40.6476|-97.4520|catholic|207 North Union Avenue|Exeter|NE|68351|(402) 266-5581|https://www.lincolndiocese.org/directory/parishes/703-st-stephen-exeter|Mo-Tu 07:30; Th-Fr 07:30; Sa 16:00-17:00,17:00; Su 08:00,12:00
 n357786698|Methodist Church|40.6445|-97.4470|methodist||Exeter|NE
 n357786738|Fairmont Community Church|40.6355|-97.5828|methodist|750 F Street|Fairmont|NE|68354|(402) 268-2091|https://fairmontumc.weebly.com/
 n357786758|United Methodist Church|40.4166|-97.7225|methodist||Shickley|NE
 n357786768|Saint Johns Lutheran Church|40.4143|-97.4528|lutheran||Ohiowa|NE
-n357786790|Saint Wenceslaus Catholic Church|40.5017|-97.3893|catholic||Milligan;Milligan Post Office|NE
-n357786857|Emmanuel Reformed Church|40.6064|-97.8567|reformed||Sutton|NE
+n357786790|Saint Wenceslaus Catholic Church|40.5017|-97.3893|catholic|703 Main Street|Milligan;Milligan Post Office|NE|68406|(402) 629-4237|http://www.lincolndiocese.org/directory/parishes/750-st-wenceslaus-milligan
+n357786857|Emmanuel Reformed Church|40.6064|-97.8567|reformed|110 S Way Ave|Sutton|NE|68979|(847) 989-4676|https://www.emmanuelreformedrcus.org/
 n357786859|Saint Mary Catholic Church|40.6037|-97.8591|catholic|312 South Saunders Avenue|Sutton|NE|68979|(402) 773-5346|https://www.stmaryssutton.org/|Sa 17:30; Su 09:00
 n357786862|Federated Church|40.6031|-97.8589|||Sutton|NE
-n357786864|Hope Reformed Church|40.6042|-97.8562|reformed||Sutton|NE
+n357786864|Hope Reformed Church|40.6042|-97.8562|reformed|311 E Hickory St|Sutton|NE|68979|(402) 773-4330|http://www.hopereformedrcus.com/
 n357786988|Edgar Lutheran Church|40.3722|-97.9715|lutheran||Edgar|NE
-n357786990|Edgar Christian Church|40.3736|-97.9692|||Edgar|NE
-n357786993|Church of the Plains|40.3720|-97.9709|||Edgar|NE
+n357786990|Edgar Christian Church|40.3736|-97.9692||400 6th St|Edgar|NE|68935|(402) 224-4012|https://edgarchristianchur5.wixsite.com/edgarcc
+n357786993|Church of the Plains|40.3720|-97.9709|presbyterian|407 N C St|Edgar|NE|68935|(402) 224-5905
 n357787086|Friend Berean Church|40.6531|-97.2881|||Friend|NE
-n357787091|Saint Josephs Catholic Church|40.6514|-97.2884|catholic||Friend|NE
-n357787093|United Methodist Church|40.6495|-97.2862|methodist||Friend|NE
+n357787091|Saint Josephs Catholic Church|40.6514|-97.2884|catholic|403 4th St|Friend|NE|68359|(402) 947-3651
+n357787093|United Methodist Church|40.6495|-97.2862|methodist|601 6th St|Friend|NE|68359|(402) 947-3481|http://www.umc.org
 n357787096|United Church of Christ|40.6533|-97.2850|ucc||Friend|NE
 n357787100|Friend Christian Assembly|40.6545|-97.2776||105 Vine Street|Friend|NE|68359|(402) 947-4947|https://www.friendchristianassembly.com/
 n357787112|United Methodist Church|40.6469|-97.1117|methodist||Dorchester|NE
@@ -119,52 +119,93 @@ n357787174|First Baptist Church|40.3922|-97.1973|baptist||Western|NE
 n357787176|United Methodist Church|40.3922|-97.1967|methodist||Western|NE
 n357787282|Saint Marks Lutheran Church|40.1438|-97.8691|lutheran||Ruskin|NE
 n357787353|Nora United Methodist Church|40.1622|-97.9708|methodist||Nelson|NE
-n357787356|First Community Church|40.2381|-97.9034|nondenom||Nelson|NE
-n357787436|Saint Michael Catholic Church|40.1395|-97.1789|catholic||Fairbury|NE
+n357787356|First Community Church|40.2381|-97.9034|nondenom|412 Ash St|Nelson|NE|68964|(402) 225-2284|https://villagemissions.org/
+n357787436|Saint Michael Catholic Church|40.1395|-97.1789|catholic|807 F St|Fairbury|NE|68352|(402) 729-2058|http://www.stmichaelsfairbury.org
 n357787442|Saint Charles Episcopal Church|40.1369|-97.1767|episcopal||Fairbury|NE
 n357787444|Fairbury Seventh-day Adventist Church|40.1427|-97.1723|adventist|1023 J Street|Fairbury|NE|68352|(402) 729-2134|https://fairbury.com/businesses/seventh-day-adventist-church/
-n357787450|Faith Lutheran Church|40.1494|-97.1745|lutheran||Fairbury|NE
+n357787450|Faith Lutheran Church|40.1494|-97.1745|lutheran|1630 I St|Fairbury|NE|68352|(402) 729-3296
 n357787455|Harvest Outreach Church|40.1369|-97.1795|||Fairbury|NE
-n357787458|First Church of God|40.1350|-97.1745|pentecostal||Fairbury|NE
+n357787458|First Church of God|40.1350|-97.1745|pentecostal||Fairbury|NE||(402) 729-3218
 n357787461|Fairbury Presbyterian Church|40.1375|-97.1759|presbyterian||Fairbury|NE
 n357787463|Presbyterian Church|40.0379|-97.0245|presbyterian||Endicott|NE
 n357787508|United Methodist Church|40.0834|-97.0982|methodist||Endicott|NE
-n357787523|Saint Johns Lutheran Church|40.3222|-97.2987|lutheran||Daykin|NE
+n357787523|Saint Johns Lutheran Church|40.3222|-97.2987|lutheran|501 Francis St|Daykin|NE|68338|(402) 446-7272|http://stjohnslutheran.church
 n357787822|Presbyterian Church|40.1675|-97.5887|presbyterian||Hebron|NE
-n357787824|Grace Lutheran Church|40.1689|-97.5900|lutheran||Hebron|NE
-n357787829|United Methodist Church|40.1664|-97.5856|methodist||Hebron|NE
-n357787836|Faith Lutheran Church|40.1756|-97.5903|lutheran||Hebron|NE
+n357787824|Grace Lutheran Church|40.1689|-97.5900|lutheran|224 N 4th St|Hebron|NE|68370|(402) 768-6044|http://www.gracelutheranhebron.org/
+n357787829|United Methodist Church|40.1664|-97.5856|methodist|701 Lincoln Ave|Hebron|NE|68370|(402) 768-6372|http://www.umc.org
+n357787836|Faith Lutheran Church|40.1756|-97.5903|lutheran|420 Charles Rd|Hebron|NE|68370|(402) 768-6837
 n357787840|Christian Church|40.1681|-97.5884|||Hebron|NE
-n357787844|Sacred Heart Catholic Church|40.1706|-97.5912|catholic||Hebron|NE
-n357787849|Trinity Lutheran Church|40.1856|-97.6892|lutheran||Deshler|NE
-n357787870|Saint Peter Lutheran Church|40.1431|-97.7220|lutheran||Deshler|NE
-n357787873|Peace Lutheran Church|40.1422|-97.7246|lutheran||Deshler|NE
-n357787882|Saint Peters Lutheran Church|40.3128|-97.8120|lutheran||Davenport|NE
-n357787889|United Methodist Church|40.3128|-97.8120|methodist||Davenport|NE
-n357787894|Christs Lutheran Church|40.3128|-97.8120|lutheran||Davenport|NE
-n357787901|Saint John Lutheran Church|40.0125|-97.6206|lutheran||Chester|NE
+n357787844|Sacred Heart Catholic Church|40.1706|-97.5912|catholic|436 N 3rd St|Hebron|NE|68370|(402) 768-6293|http://www.dioceseoflincoln.org/diocese_parishes/parishes_hebron.htm
+n357787849|Trinity Lutheran Church|40.1856|-97.6892|lutheran|1364 Road 5600|Deshler|NE|68370|(402) 365-4317|http://trinityfriedensauchurch.weebly.com/
+n357787870|Saint Peter Lutheran Church|40.1431|-97.7220|lutheran|400 E Hebron Ave|Deshler|NE|68340|(402) 365-4341|http://stpeterdeshler.org/
+n357787873|Peace Lutheran Church|40.1422|-97.7246|lutheran|535 3rd St|Deshler|NE|68340|(402) 365-7746|http://peacedeshler.info/
+n357787882|Saint Peters Lutheran Church|40.3128|-97.8120|lutheran|208 W 10th St|Davenport|NE|68335|(402) 364-2182|http://www.stpetersdavenport.org/
+n357787889|United Methodist Church|40.3128|-97.8120|methodist|307 North Maple Avenue|Davenport|NE|68335|(402) 364-2168|http://www.umc.org/
+n357787894|Christs Lutheran Church|40.3128|-97.8120|lutheran|201 N Maple Ave|Davenport|NE|68335|(402) 364-2553|http://www.faithfertilizer.weebly.com
+n357787901|Saint John Lutheran Church|40.0125|-97.6206|lutheran|805 Church St|Chester|NE|68327|(402) 324-8075|http://www.stjohnlutheranchurch.com/
 n357787905|Community Bible Church|40.0125|-97.6170|nondenom||Chester|NE
-n357787909|United Methodist Church|40.0120|-97.6192|methodist||Chester|NE
-n357787935|Zion Lutheran Church|40.3006|-97.6787|lutheran||Carleton|NE
-n357787939|Saint Peters Lutheran Church|40.0039|-97.7689|lutheran||Byron|NE
+n357787909|United Methodist Church|40.0120|-97.6192|methodist|1017 Thayer Ave|Chester|NE|68327|(402) 324-8444|http://www.umc.org
+n357787935|Zion Lutheran Church|40.3006|-97.6787|lutheran||Carleton|NE||(402) 703-0844|http://zionhampton.com
+n357787939|Saint Peters Lutheran Church|40.0039|-97.7689|lutheran|311 Carpenter St|Byron|NE|68325|(402) 236-8825|http://tri-saints.weebly.com/
 n357787949|United Methodist Church|40.3361|-97.5658|methodist||Bruning|NE
-n357787967|Saint Mary Catholic Church|40.2453|-97.3892|catholic||Alexandria|NE
-n357787971|Alexandria United Presbyterian Church|40.2453|-97.3892|presbyterian||Alexandria|NE
+n357787967|Saint Mary Catholic Church|40.2453|-97.3892|catholic|511 Amanda St|Alexandria|NE|68303|(402) 729-2058
+n357787971|Alexandria United Presbyterian Church|40.2453|-97.3892|presbyterian|311 W 4th St|Alexandria|NE|68303|(402) 749-3090
 n7282678999|Living Word Lutheran Church|40.9155|-97.1068|lutheran|1300 Hillcrest Drive|Seward|NE|68434
-w1082767926|Believe Assembly of God|40.1869|-97.0831|pentecostal||Jansen|NE
+o103744285147731|Living Hope Church|40.7830|-97.8153||1201 11th St|Henderson|NE|68371|(402) 723-5845|https://www.youtube.com/@LivingHopeHenderson
+o110165051999198|Connect Church|40.5312|-97.5937|pentecostal|510 N 15th St|Geneva|NE|68361|(402) 759-5078|http://GenevaConnectChurch.com/
+o115988694014239|Cross of Christ Lutheran Church|40.8561|-97.9969|lutheran|209 S 16th St|Aurora|NE|68818|(402) 694-4209|http://crossofchristaurora.org/
+o116246847800620|York Evangelical Free Church|40.8814|-97.5783||2121 N Delaware Ave|York|NE|68467|(402) 362-7740|http://www.yorkefree.com/
+o118857688108387|First Lutheran Church|40.8763|-97.9976|lutheran|1304 NE-14|Aurora|NE|68818|(402) 694-5494
+o119711605793611|First Community Church|40.1679|-97.5884|nondenom|516 Olive Ave|Hebron|NE|68370|(402) 768-6586|http://fcchebron.com/
+o121375568384922|Zion Lutheran Church|40.3868|-97.3125|lutheran|2247 County Road 400|Tobias|NE|68453|(402) 243-2353|https://www.zionimmanuellutheran.org/
+o125372005412185|Bethel Lutheran Church|40.8690|-97.5870|lutheran|800 N E Ave|York|NE|68467|(402) 363-0022|http://www.bethelyork.com/
+o144659139128555|Lifewalk Church|40.8671|-97.5946||214 W 6th St|York|NE|68467
+o155713822666589|St. James Lutheran Church|40.3706|-97.9677|lutheran|302 3rd St|Edgar|NE|68935|(402) 364-2553
+o158894733680774|Sutton Community Church|40.6105|-97.8509|nondenom|409 N Phillips Ave|Sutton|NE|68979|(402) 759-1352|https://www.youtube.com/@SuttonCommunityChurch
+o160864820564648|Hebron Bible Church|40.1657|-97.5904|nondenom|145 S 4th St|Hebron|NE|68370|(402) 768-4223|http://Hebronbiblechurch.org/
+o163711996351576|United Church of Christ|40.8296|-97.2184|ucc|1011 Bessie St|Goehner|NE|68364|(402) 523-5295|http://www.ucc.org
+o166874773326464|Arbor Drive Community Church|40.8759|-97.5830|nondenom|1527 N Blackburn Ave|York|NE|68467|(402) 362-3491|http://www.arbordrive.org/
+o172373958286969|Jansen Bible Church|40.1906|-97.0829|nondenom|57309 715th Rd|Jansen|NE|68377|(402) 424-2645
+o175735948416125|Grace Missionary Church|40.7700|-97.0585||501 Fairway Dr|Milford|NE|68405|(402) 761-2084|https://www.gracemissionary.org/
+o178372621312545|First Christian Church|40.1608|-97.1777|disciples|2625 H St|Fairbury|NE|68352|(402) 729-2640|http://roseburgfcc.org/
+o178409230284009|St Paul Church Cub Creek|40.2474|-97.0812||57350 719th Rd|Jansen|NE|68377
+o188868650749676|Fairbury Assembly Of God|40.1432|-97.1812|pentecostal|11TH St|Fairbury|NE|68352|(402) 729-3207|http://www.ag.org
+o190059046008684|Beth-El Community Church|40.7751|-97.0584|nondenom|115 N F St|Milford|NE|68405|(402) 761-3610|http://www.bethelmilford.com/
+o193497863470129|American Lutheran Church|40.1445|-97.1705|lutheran|1111 12th St|Fairbury|NE|68352|(402) 729-2516|http://alcfairbury.org/
+o194412815117775|Fairbury Cornerstone Community Church|40.1360|-97.1789|nondenom|524 5th St|Fairbury|NE|68352
+o19761655224259|Milford Mennonite Church|40.7724|-97.0579|mennonite|920 3rd St|Milford|NE|68405|(402) 761-2244|http://milford-ne.com
+o199111638222058|Community Bible Church|40.7223|-97.7254|nondenom|205 Gilbert Ave|Lushton|NE|68371|(402) 724-2369|https://www.communitybible.com
+o206642816530532|Milligan United Methodist Church|40.5002|-97.3878|methodist|507 N St|Milligan|NE|68406|(402) 710-3383|http://Milliganumc.org/
+o207701616692165|St. Mark Lutheran Church - Ruskin|40.1442|-97.8613|lutheran|290 Main St|Ruskin|NE|68974|(402) 226-2391|http://ourchurch.com/member/s/saintmarkruskin
+o208882264716105|Saint Pauls Church|40.0056|-97.7669||Byron North East|Byron|NE|68325
+o209859681329659|Crossroads Bible Church|40.8296|-97.8077|nondenom|1002 Rd B|Henderson|NE|68371|(402) 723-4958|http://crossroadsbiblehenderson.org/
+o225656518677293|New Life Community Church|40.6530|-97.2879|nondenom|217 S Main St|Friend|NE|68359|(402) 947-5331|https://www.eventseeker.com/venue/838701-new-life-community-church-friend
+o244111987587729|Zion Lutheran Church|40.6079|-97.8549|lutheran|204 N Main Ave|Sutton|NE|68979|(402) 773-4548|http://bethel-lutheran-church.com
+o250368740672902|First Congregational United Church of Christ of Exeter|40.6431|-97.4499|ucc|106 W Tecumseh Ave|Exeter|NE|68351|(402) 363-9181|https://www.ucc.org/
+o250587506449327|McCool Junction Community Church|40.7434|-97.5951|nondenom|109 S 3rd St|McCool Junction|NE|68401|(402) 724-2297|http://Www.mccooljctcommunitychurch.org/
+o251632784460317|Mighty Fortress Lutheran Church|40.9096|-97.0989|lutheran|252 N 6th St|Seward|NE|68434|(402) 643-6669|http://mightyfortressaalc.org/
+o30829341453444|Southern Cross Church|40.1692|-97.5780||1202 Union Ave|Hebron|NE|68370|(307) 250-5842
+o41478568113143|Countryside Bible Church|40.8248|-97.8826|nondenom|904 S W Rd|Hampton|NE|68843|(402) 725-3888|http://countrysidebc.org
+o5794767681024|Mercy City Seward|40.9072|-97.0992||139 S 6th St|Seward|NE|68434|(402) 646-1830|http://mercycity.church/seward/
+o59702325902838|Great Plains Community Church|40.8320|-97.2210|nondenom|1155 May St|Goehner|NE|68364|(402) 730-2594|http://www.greatplainschurch.org/
+o7359088714215|Our Reedemer Lutheran|40.9664|-97.2298|lutheran|3743 Marysville Rd|Staplehurst|NE|68439|(402) 535-2625|http://www.ourredeemerstaplehurst.org/
+o78695929512686|Foursquare Gospel Church|40.1374|-97.1761|pentecostal|719 6th St|Fairbury|NE|68352|(402) 729-3610|http://foursquare.org
+o8343998167916|York University Prayer Chapel|40.8703|-97.5783||900 Mayhew Ave|York|NE|68467|(402) 363-5600|https://www.york.edu
+o84405170101811|Presbyterian Church|40.1580|-97.1752|presbyterian|2310 H St|Fairbury|NE|68352|(402) 729-6129|http://www.fairburypresbyterian.com/
+w1082767926|Believe Assembly of God|40.1869|-97.0831|pentecostal|500 Broad St|Jansen|NE|68377|(402) 418-1923
 w1088927263|Holy Cross Lutheran Church|40.8306|-97.2205|lutheran|1042 May Street|Goehner|NE|68364|(402) 523-4705
 w1137012463|St. Vincent de Paul Catholic Church|40.9239|-97.0944|catholic|152 Pinewood Avenue|Seward|NE|68434||https://stvincentseward.org/
-w1155797481|HillCrest Evangelical Free Church|40.8874|-97.1039|other||Seward|NE
-w1250560375|Trinity Lutheran Church|40.3366|-97.5641|lutheran||Bruning|NE
+w1155797481|HillCrest Evangelical Free Church|40.8874|-97.1039|other|2433 Progressive Rd|Seward|NE|68434|(402) 643-2316|http://www.hillcrestefc.org/
+w1250560375|Trinity Lutheran Church|40.3366|-97.5641|lutheran|300 E Main St|Bruning|NE|68322|(402) 353-2685|https://tlcbruning.wixsite.com/tlcbruning
 w1312291419|Baptist Congregational Church|40.8681|-97.5945|baptist||York|NE
 w1333261966|Saint Helena Catholic Church|40.6268|-97.7162|catholic|172 Jackson Avenue|Grafton|NE|68365|(402) 773-5346|https://www.stmaryssutton.org/|Su 11:00
 w220043913|Trucker's Chapel|40.8183|-97.5993|||York|NE
-w379490297|Abiding Word Lutheran Church|40.1328|-97.7265|lutheran||Deshler|NE
+w379490297|Abiding Word Lutheran Church|40.1328|-97.7265|lutheran|1502 1st St|Deshler|NE|68340|(402) 365-7784|http://www.deshlerabidingword.com/
 w420894487|Outdoor Chapel|40.9114|-97.0849|||Seward|NE
 w468935421|St. Michael's Catholic Church|40.1395|-97.1790|catholic||Fairbury|NE
-w468935430|Grace Lutheran Church|40.1435|-97.1768|lutheran||Fairbury|NE
-w474029932|Fairbury United Methodist Church|40.1375|-97.1801|methodist||Fairbury|NE
-w474029933|First Baptist Church|40.1408|-97.1790|baptist||Fairbury|NE
+w468935430|Grace Lutheran Church|40.1435|-97.1768|lutheran|1100 G St|Fairbury|NE|68352|(402) 729-5163|http://www.gracelutheranfairbury.com/
+w474029932|Fairbury United Methodist Church|40.1375|-97.1801|methodist|605 E St|Fairbury|NE|68352|(402) 729-2247|http://www.fairburymethodist.com/
+w474029933|First Baptist Church|40.1408|-97.1790|baptist|901 F St|Fairbury|NE|68352|(402) 729-6668|http://firstbaptistfairbury.org/
 w499397320|Immaculate Conception Chapel|40.8743|-97.1037|catholic|800 Fletcher Road|Seward|NE|68434
 w588330155|Stockholm Church|40.4092|-97.7779|||Shickley|NE
 w788325672|Fairbury Christian Church|40.1605|-97.1768|disciples||Fairbury|NE

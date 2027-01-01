@@ -1,22 +1,22 @@
 n11022888625|Potomac Conference of Seventh-day Adventists|38.1374|-79.0713|adventist||Staunton|VA
-n11026079330|Fount of Life Church of God of Prophecy|38.1320|-79.0608|pentecostal||Staunton|VA
+n11026079330|Fount of Life Church of God of Prophecy|38.1320|-79.0608|pentecostal|319 Campbell St|Staunton|VA|24401|(540) 292-2849
 n11026892393|Staunton Pentecostal Church|38.1315|-79.0642|pentecostal||Staunton|VA
-n11026933702|Third Presbyterian Church|38.1273|-79.0606|presbyterian||Staunton|VA|||https://stauntonthirdpres.weebly.com/
+n11026933702|Third Presbyterian Church|38.1273|-79.0606|presbyterian|1313 Barterbrook Rd|Staunton|VA|24401|(540) 886-6567|https://stauntonthirdpres.weebly.com/
 n11964575529|Hiner Church of the Brethren|38.3620|-79.4767|mennonite|85 Hiner Church Road|McDowell|VA|24458
-n12396996855|Covenant Presbyterian Church|38.1701|-79.0467|presbyterian||Staunton|VA|||https://www.covenantpresstaunton.org/
-n13265543875|Community Fellowship Church|38.1491|-79.0697||19 South Market Street|Staunton|VA|24401
+n12396996855|Covenant Presbyterian Church|38.1701|-79.0467|presbyterian|2001 N Coalter St|Staunton|VA|24401|(540) 885-2138|https://www.covenantpresstaunton.org/
+n13265543875|Community Fellowship Church|38.1491|-79.0697||19 South Market Street|Staunton|VA|24401|(540) 886-0581|http://cfcstaunton.com/contact-us
 n13334950680|Sheer Worship Ministries|38.1525|-79.0744||240 North Central Avenue|Staunton|VA|24401|(540) 416-1115|https://www.sheerworship.org
-n2639357939|St. Brendan's Catholic Church|38.9012|-79.8432|catholic||Glenmore|WV
-n356515180|Baker's Chapel United Methodist Church|38.9890|-79.0320|methodist||Petersburg|WV
+n2639357939|St. Brendan's Catholic Church|38.9012|-79.8432|catholic|US-250|Glenmore|WV|26241|(304) 636-0546|http://www.stbrendanwv.weebly.com/
+n356515180|Baker's Chapel United Methodist Church|38.9890|-79.0320|methodist|US-220|Petersburg|WV|26836||http://bakerschapelchurch.org/
 n356515612|Boot Hill Church|38.9748|-79.0850|||Petersburg|WV
-n356521154|Saint Johns Church|38.5276|-79.3817|||Franklin|WV
+n356521154|Saint Johns Church|38.5276|-79.3817|lutheran|26 Black Thorn Rd|Franklin|WV|26815|(304) 358-2458
 n356521197|Saint Matthews|38.9235|-79.0889|||Petersburg|WV
 n356521297|Sandy Ridge Church|38.5585|-79.3961|||Franklin|WV
 n356521568|Sites Chapel|38.9318|-79.0842|||Petersburg|WV
-n356521688|Smith Creek Church|38.6157|-79.3975|||Franklin|WV
+n356521688|Smith Creek Church|38.6157|-79.3975|mennonite|3574 Smith Creek Rd|Franklin|WV|26807|(304) 358-3066|http://www.smithcreek.org/
 n356522193|Trinity Church|38.9907|-79.9706|||Junior|WV
 n356523216|Bethel Church|38.8737|-79.5592|||Harman|WV
-n356523231|Bethel Church|38.9834|-79.4537|||Harman|WV
+n356523231|Bethel Church|38.9834|-79.4537||2186 Laneville Rd|Harman|WV|26263|(304) 866-3354|https://www.brethren.org
 n356523248|Big Run Chapel|38.6292|-79.5471|||Franklin|WV
 n356523329|Browns Creek Church|38.2160|-79.9912|||Marlinton|WV
 n356523335|Brushy Fork Church|38.4546|-79.3192|||Franklin|WV
@@ -30,7 +30,7 @@ n356523534|Dry Run Church|38.5839|-79.5187|||Franklin|WV
 n356523544|East Dry Run Church|38.5424|-79.5131|||Franklin|WV
 n356523561|Edwards Chapel|38.6693|-79.9437|||Huttonsville|WV
 n356523564|Elk Mountain Chapel|38.6107|-79.6220|||Elkins|WV
-n356523632|Friends Run Church|38.6600|-79.3968|||Franklin|WV
+n356523632|Friends Run Church|38.6600|-79.3968|mennonite|3907 Mountaineer Dr|Franklin|WV|26807|(304) 358-3066|http://www.friendsruncob.org/
 n356523668|Gordon Chapel|38.8927|-79.2005|||Petersburg|WV
 n356523775|Hevener Church|38.4923|-79.8742|||Durbin|WV
 n356523795|High Rock Church|38.8075|-79.3813|||Seneca Rocks|WV
@@ -49,8 +49,8 @@ n356524227|New Hope Church|38.3337|-79.8570|||Green Bank|WV
 n356524236|North Fork Church|38.6238|-79.5374|||Franklin|WV
 n356524238|North Fork Church|38.7119|-79.4675|||Franklin|WV
 n356524241|North Fork Church|38.9254|-79.3112|||Seneca Rocks|WV
-n356524244|North Mill Creek Church|38.9541|-79.1351|||Petersburg|WV
-n356524278|Orlena Church|38.9682|-79.8417|||Elkins|WV
+n356524244|North Mill Creek Church|38.9541|-79.1351|baptist|1327 N Mill Creek Rd|Petersburg|WV|26847|(304) 257-5229|http://Northmillcreekbaptistchurch.webstarts.com/
+n356524278|Orlena Church|38.9682|-79.8417|methodist|Parsons Rd|Elkins|WV|26283|(304) 613-5950
 n356524292|Pine Grove Church|38.4462|-79.7995|||Green Bank|WV
 n356524302|Pleasant Grove Church|38.7285|-79.1410|||Franklin|WV
 n356524309|Pleasant Valley Church|38.8902|-79.3320|||Seneca Rocks|WV
@@ -72,152 +72,280 @@ n356524566|Wilfong Church|38.4747|-79.3316|||Franklin|WV
 n356524577|Wilson Church|38.8362|-79.2520|||Seneca Rocks|WV
 n356524584|Wolford Church|38.9873|-79.4748|||Harman|WV
 n356524593|Zion Church|38.8244|-79.0890|||Petersburg|WV
-n356524602|Harrison Church|38.8473|-79.9865|||Coalton|WV
+n356524602|Harrison Church|38.8473|-79.9865|nondenom|1868 Cassity Rd|Coalton|WV|26278|(304) 636-0499
 n356532913|Coffman Methodist Episcopal Church|38.9698|-79.9304|methodist||Junior|WV
 n356532922|Dartmoor Full Gospel Church|38.9976|-79.9354|pentecostal||Junior|WV
 n356532950|Junior Church of the Brethren|38.9757|-79.9526|mennonite||Junior|WV
-n356535164|First Baptist Church|38.9266|-79.8467|baptist||Elkins|WV
+n356535164|First Baptist Church|38.9266|-79.8467|baptist|412 Randolph Ave|Elkins|WV|26241|(304) 636-3448|http://fbc-elkins.com/
 n356535165|First Church of Christ|38.9271|-79.8560|churchofchrist||Elkins|WV
-n356535167|First United Methodist Church|38.9256|-79.8484|methodist||Elkins|WV
-n356535171|Grace Episcopal Church|38.9248|-79.8455|episcopal|212 John Street|Elkins|WV|26241
-n356535175|Holy Trinity Lutheran Church|38.9227|-79.8467|lutheran||Elkins|WV
+n356535167|First United Methodist Church|38.9256|-79.8484|methodist|315 Kerens Ave|Elkins|WV|26241|(304) 636-0660|http://fumcelkinswv.org/
+n356535171|Grace Episcopal Church|38.9248|-79.8455|episcopal|212 John Street|Elkins|WV|26241|(304) 642-2474
+n356535175|Holy Trinity Lutheran Church|38.9227|-79.8467|lutheran|302 1st St|Elkins|WV|26241|(304) 636-3019|http://www.holytrinitylutheranchurch.com
 n356535176|John Street Baptist Church|38.9232|-79.8458|baptist||Elkins|WV
 n356535186|Saint Brendan Catholic Church|38.9265|-79.8465|catholic||Elkins|WV
-n356535189|United Church of the Brethren|38.9282|-79.8628|mennonite||Elkins|WV
-n356535190|Valley Bend Church of Christ|38.7710|-79.9247|churchofchrist||Valley Bend|WV
-n356535194|Woodford Memorial United Methodist Church|38.9234|-79.8488|methodist||Elkins|WV
+n356535189|United Church of the Brethren|38.9282|-79.8628|mennonite||Elkins|WV|26241|(304) 636-0453|http://www.brethren.org/church/46083-elkins.html
+n356535190|Valley Bend Church of Christ|38.7710|-79.9247|churchofchrist|59 Co Rte 37/6|Valley Bend|WV|26293|(304) 642-7339
+n356535194|Woodford Memorial United Methodist Church|38.9234|-79.8488|methodist|113 1st St|Elkins|WV|26241|(304) 636-3665|http://www.faithstreet.com/church/woodford-memorial-united-methodist-church-elkins-wv
 n356535737|Frank African Methodist Episcopal Church|38.5482|-79.8098|methodist||Durbin|WV
 n356535757|Thornwood Community Church|38.5565|-79.7403|nondenom||Durbin|WV
 n356535763|Arbovale United Methodist Church|38.4357|-79.8170|methodist||Green Bank|WV
 n356535815|Frost United Methodist Church|38.2704|-79.8798|methodist||Marlinton|WV
 n356535827|Kerr Memorial Church|38.4904|-79.7981|||Durbin|WV
 n356535896|Wanless United Methodist Church|38.4381|-79.9068|methodist||Green Bank|WV
-n356559871|Arbor Hill Church|38.1064|-79.1449||1477 Middlebrook Road|Staunton|VA|24401
+n356559871|Arbor Hill Church|38.1064|-79.1449||1477 Middlebrook Road|Staunton|VA|24401|(540) 466-0817
 n356560077|Belmont Church|38.1607|-79.0003|||Staunton|VA
-n356560196|Bethel Church|38.0421|-79.1728||563 Bethel Green Road|Staunton|VA|24401
+n356560196|Bethel Church|38.0421|-79.1728|presbyterian|563 Bethel Green Road|Staunton|VA|24401|(540) 886-6041|http://www.bethelpresbyterianstaunton.org/
 n356562413|Holy Trinity Church|38.0525|-79.2112||3644 Middlebrook Village Road|Middlebrook|VA|24459
 n356563464|Mount Airey Church|38.0512|-79.2213||3896 Middlebrook Road|Middlebrook|VA|24459
-n356563738|Mount Tabor Church|38.0785|-79.1903|||Staunton|VA
-n356565438|Saint Johns Church|38.0513|-79.1777||1515 Arborhill Road|Staunton|VA|24401
-n356565858|Zetta Chapel|38.2389|-79.1063||229 Moffett Branch Road|Churchville|VA|24421
+n356563738|Mount Tabor Church|38.0785|-79.1903|lutheran|334 Mt Tabor Rd|Staunton|VA|24401|(540) 885-4738|http://www.mttaborchurch.org/
+n356565438|Saint Johns Church|38.0513|-79.1777|reformed|1515 Arborhill Road|Staunton|VA|24401|(540) 885-2107|https://sjrucc.weebly.com
+n356565858|Zetta Chapel|38.2389|-79.1063|presbyterian|229 Moffett Branch Road|Churchville|VA|24421|(540) 886-6130|http://www.pcusa.org
 n356566323|Stonewall Church|38.1521|-79.1145|||Staunton|VA
-n356570369|Beaver Creek Church|38.4090|-79.0159|||Bridgewater|VA
+n356570369|Beaver Creek Church|38.4090|-79.0159||5651 Beaver Creek Rd|Bridgewater|VA|22812|(540) 828-2767|http://beavercreekchurchva.org/
 n356570472|Bethlehem Church|38.1261|-79.2147||748 Trimbles Mill Road|Swoope|VA|24479
-n356570491|Beverly Manor Church|38.1206|-79.0222||436 Jefferson Highway|Staunton|VA|24401
-n356570843|Calvary Church|38.0301|-79.0558||2179 Stuarts Draft Highway|Stuarts Draft|VA|24477
+n356570491|Beverly Manor Church|38.1206|-79.0222|baptist|436 Jefferson Highway|Staunton|VA|24401|(540) 885-2248
+n356570843|Calvary Church|38.0301|-79.0558|methodist|2179 Stuarts Draft Highway|Stuarts Draft|VA|24477|(540) 337-2980|http://www.calvarydraft.com/
 n356571121|Cochran Church|38.0862|-79.0898|||Staunton|VA
 n356571272|Criders Church|38.7615|-79.0017|||Broadway|VA
-n356571905|Good Shepherd Church|38.1023|-79.0761||14 Folly Road|Staunton|VA|24401
+n356571905|Good Shepherd Church|38.1023|-79.0761||14 Folly Road|Staunton|VA|24401|(540) 649-1874
 n356571948|Grace Church|38.0460|-79.0832||94 Guthrie Road|Stuarts Draft|VA|24477
-n356572047|Greenmonte Church|38.0022|-79.0913||1661 Cold Springs Road|Stuarts Draft|VA|24477
+n356572047|Greenmonte Church|38.0022|-79.0913||1661 Cold Springs Road|Stuarts Draft|VA|24477|(540) 337-3599|http://www.greenmonte.com/
 n356572135|Hammond Church|38.1054|-79.0496||2171 Barterbrook Road|Staunton|VA|24401
 n356572182|Hattons Church|38.0135|-79.0692||998 Cold Springs Road|Stuarts Draft|VA|24477
 n356573576|Mount Zion Baptist Church|38.0013|-79.5902|baptist||Goshen|VA
-n356574272|Bible Truth Church|38.0344|-79.0346|pentecostal|16 Draft Avenue|Stuarts Draft|VA|24477
+n356574272|Bible Truth Church|38.0344|-79.0346|pentecostal|16 Draft Avenue|Stuarts Draft|VA|24477|(540) 946-8155|http://Thebibletruthchurch.com/
 n356574738|Shemariah Church|38.0560|-79.2687||1105 Summerdean Road|Middlebrook|VA|24459
 n356574757|Shiloh United Methodist Church|38.0873|-79.6500|methodist||Warm Springs|VA
-n356574846|Smoky Row Church|38.1290|-79.1631||831 Smoky Row Road|Staunton|VA|24401
+n356574846|Smoky Row Church|38.1290|-79.1631|baptist|831 Smoky Row Road|Staunton|VA|24401|(540) 886-6631
 n356574907|Spring Creek Church|38.4185|-79.0775|||Bridgewater|VA
 n356574915|Spring Valley Church|38.0027|-79.1073||2082 Cold Springs Road|Greenville|VA|24440
-n356575350|Union Church|38.2643|-79.1272||1471 Union Church Road|Churchville|VA|24421
-n356596017|First Presbyterian Church|38.1505|-79.0712|presbyterian|100 East Frederick Street|Staunton|VA|24401
-n356596027|Mount Zion Baptist Church|38.1549|-79.0725|baptist||Staunton|VA
-n356596040|Staunton Grace Covenant Church|38.1490|-79.0767|mennonite||Staunton|VA
-n356596097|Greenville Baptist Church|38.0057|-79.1584|baptist|57 Church Street|Greenville|VA|24440
-n356596101|Hebron Church|38.1424|-79.1549||423 Hebron Road|Swoope|VA|24479
-n356596117|Mint Spring United Methodist Church|38.0728|-79.1040|methodist|53 Mint Springs Circle|Staunton|VA|24401
+n356575350|Union Church|38.2643|-79.1272|presbyterian|1471 Union Church Road|Churchville|VA|24421|(540) 886-2297|http://www.unionpresbyterian.com/
+n356596017|First Presbyterian Church|38.1505|-79.0712|presbyterian|100 East Frederick Street|Staunton|VA|24401|(540) 886-0704|http://www.1stpres-staunton.org/
+n356596027|Mount Zion Baptist Church|38.1549|-79.0725|baptist|603 N Augusta St|Staunton|VA|24401|(540) 886-3524|http://www.mtzionpaducah.org
+n356596040|Staunton Grace Covenant Church|38.1490|-79.0767|mennonite|410 W Beverley St|Staunton|VA|24401|(540) 886-8076|http://www.stauntongrace.org/
+n356596097|Greenville Baptist Church|38.0057|-79.1584|baptist|57 Church Street|Greenville|VA|24440|(540) 337-2278
+n356596101|Hebron Church|38.1424|-79.1549|presbyterian|423 Hebron Road|Swoope|VA|24479|(540) 885-1648|http://www.hebronpres-stauntonva.org/
+n356596117|Mint Spring United Methodist Church|38.0728|-79.1040|methodist|53 Mint Springs Circle|Staunton|VA|24401|(540) 337-3507|http://www.mintspringumc.net
 n356596153|Stuarts Draft Christian Fellowship|38.0088|-79.0255||216 Howardsville Turnpike|Stuarts Draft|VA|24477
-n356596168|Greenville United Methodist Church|38.0020|-79.1571|methodist|126 Main Street|Greenville|VA|24440
+n356596168|Greenville United Methodist Church|38.0020|-79.1571|methodist|126 Main Street|Greenville|VA|24440|(540) 337-0118|http://www.greenvillechurch.net/
 n4482554799|Christ Christian Church|38.6272|-79.2441|||Brandywine|WV
-n4487524168|Circleville Presbytarian Church|38.6715|-79.4919|presbyterian||Franklin|WV
-n4607326063|Briery Branch Church of the Brethren|38.4352|-79.0787|mennonite|6628 Briery Branch Road|Dayton|VA|22821
-n4607519676|Middlebrook Church of God|38.0607|-79.1905|pentecostal|3121 Middlebrook Road|Staunton|VA|24401
-n4823998328|Pilgrim Christian Fellowship|38.0453|-79.0515|||Stuarts Draft|VA
+n4487524168|Circleville Presbytarian Church|38.6715|-79.4919|presbyterian|60 Upper Timber Ridge Rd|Franklin|WV|26804|(304) 567-2059
+n4607326063|Briery Branch Church of the Brethren|38.4352|-79.0787|mennonite|6628 Briery Branch Road|Dayton|VA|22821|(540) 828-7139|http://www.brethren.org/church/38060-Briery-Bra.html
+n4607519676|Middlebrook Church of God|38.0607|-79.1905|pentecostal|3121 Middlebrook Road|Staunton|VA|24401|(540) 886-1581
+n4823998328|Pilgrim Christian Fellowship|38.0453|-79.0515||240 Twin Hill Rd|Stuarts Draft|VA|24477|(540) 337-4984|http://pilgrimfellowship.org
 n9896648374|Ottobine Mennonite Church|38.4263|-79.0449|mennonite||Bridgewater|VA
+o100015945571865|Christ The King Anglican Church|38.1383|-79.0690|episcopal|623 Greenville Ave|Staunton|VA|24401|(540) 245-9050|https://ctkanglican.org
+o1003460750442|Staunton Christian Tabernacle|38.1284|-79.0619||1305 Barterbrook Rd|Staunton|VA|24401|(540) 886-2020|https://www.youtube.com/channel/UCbiw-8axLjwYWvs3dyRTiig
+o100799183931079|Buffalo Gap Presbyterian Church|38.1875|-79.2442|presbyterian|12 Old Parkersburg Tpke|Swoope|VA|24479
+o102102616795549|Upper Tract United Methodist Church|38.8234|-79.2569|methodist|45 Ridge Rd|Upper Tract|WV|26866|(304) 358-2269
+o103225129220763|Community United Methodist Church|38.1488|-79.1269|methodist|249 Cedar Green Rd|Staunton|VA|24401|(540) 885-7887
+o10518861449494|Destiny Family Center|38.0350|-79.0288||36 Rose Ave|Stuarts Draft|VA|24477|(540) 337-2216|https://destinyfamilycenter.com/contact/
+o106533096730279|Green Hill Church|38.3215|-79.7028||6745 Mill Gap Rd|Monterey|VA|24465
+o107720500727381|Mt.Ennon Baptist Church|38.1518|-79.1043|baptist||Staunton|VA
+o110280424112415|Grubert Avenue Church of God|38.1623|-79.0943|pentecostal|505 Grubert Ave|Staunton|VA|24401|(540) 885-5695|http://grubertavenuechurchofgod.placeweb.site
+o112167860177576|Church in the Meadow|38.4114|-79.5815||93 Water St|Monterey|VA|24465|(540) 468-2592|http://www.chiphillministries.com
+o11422482272311|Jubilee Outreach Ministries|38.7367|-79.9677||9510 Seneca Trail|Mill Creek|WV|26280|(304) 339-4621
+o119285578515956|Estaline Valley Church|38.0616|-79.3549||2117 Troxel Gap Rd|Craigsville|VA|24430|(540) 997-5526|http://www.nazarene.org
+o119629766291785|Spring Hill Presbyterian Church|38.2566|-79.0525|presbyterian|4141 Spring Hill Rd|Staunton|VA|24401|(540) 886-6902|http://www.springhillpresbyterian.com/
+o120919651056225|Centerbranch Church Elkins|38.9258|-79.8518||245 Martin St|Elkins|WV|26241||http://centerbranch.org/
+o12361200042107|Valley Baptist Church|38.0333|-79.0438|baptist|26 Sunny Slope Ln|Stuarts Draft|VA|24477|(540) 337-4181
+o123865987618544|Promiseland Christian Fellowship Church|38.1433|-79.0817||850 Maple St|Staunton|VA|24401|(540) 448-6822|https://tithe.ly/give
+o125729983793954|The Arbor Church|38.8261|-79.8743||73 Mount Vernon Road|Beverly|WV|26253
+o126290335926600|Redeeming Life Ministries|38.0984|-79.0686||144 Christians Creek Rd|Staunton|VA|24401|(540) 213-8013|https://redeeminglifeministries.churchcenter.com/home
+o126325342799921|St Paul's Church|38.1867|-79.0852||2000 Shutterlee Mill Rd|Staunton|VA|24401|(540) 886-2317|https://www.stpaulschurchstaunton.org/
+o127532637836334|House of Prayer|38.1559|-79.0708||115 Sunnyside St|Staunton|VA|24401|(540) 886-6311|https://www.churchunion.us/company-house-prayer-in-staunton-va-87885
+o130637993546992|Life Harvest Church|38.2023|-79.0061||42 Laurel Hill Rd|Verona|VA|24482|(540) 248-0053
+o137399905033805|New Vision Church|38.1004|-79.0363||2506 Barterbrook Rd|Staunton|VA|24401|(540) 476-5404|http://cash.app/$n3wvision
+o139863171317887|Anglican Church of the Valley|38.1502|-79.0704|episcopal|15 N Market St|Staunton|VA|24401|(540) 466-8484|http://www.anglicanchurchofthevalley.org
+o145801237994204|Christ Our Redeemer AME Church|38.1517|-79.0741|methodist|208 N Central Ave|Staunton|VA|24401|(540) 887-8055
+o146276953606553|Friendship Church|38.1529|-79.0899||1601 W Beverley St|Staunton|VA|24401|(540) 885-2156|http://friendship-church.org
+o147784987260936|Beulah and Monterey Presbyterian Churches|38.4125|-79.5830|presbyterian|50 Spruce St|Monterey|VA|24465|(540) 468-2473|http://www.BeulahMontereyPres.org/
+o147899990617671|The Refinery Church|38.9247|-79.8491||108 3rd St|Elkins|WV|26241|(304) 439-5985|https://www.therefinerywv.org/
+o152294453294107|Annex Fellowship Church|38.1608|-79.0003||1570 New Hope Rd|Staunton|VA|24401|(540) 248-2024|http://annexumc.org/index.php/event/115/
+o152807247013841|Burnsville United Methodist Church|38.1951|-79.5855|methodist||Williamsville|VA|||http://www.williamsvilleumc.org/
+o155950242962258|Elkhorn Chapel|38.9317|-79.0839||2424 Elkhorn Rd|Petersburg|WV|26847
+o156406244616177|Franklin Seventh Day Adventist Church|38.6304|-79.3440|adventist|1245 Halls Hill Rd|Franklin|WV|26807|(304) 358-2077|https://www.youtube.com/@Franklinsdachurch/playlists
+o158410501556681|Elkins Church of the Nazarene|38.9763|-79.8410|nazarene|Old US-219N|Elkins|WV|26241|(304) 636-4235|http://www.elkinsnaz.com/
+o159072463822156|Coalton St Patrick's Church|38.8957|-79.9674|catholic||Coalton|WV|||https://discovermass.com/church/st-patrick-coalton-wv/
+o159362446506277|West Virginia Convention|38.9956|-79.1180||103 Grant St|Petersburg|WV|26847|(304) 257-9385
+o159637643593454|Spring Creek Church of the Nazarene|38.4106|-79.0662|nazarene|8863 Nazarene Church Rd|Bridgewater|VA|22812|(540) 828-3128|http://www.springcreeknaz.org/
+o160228215372460|Zion Chapel|38.0648|-79.0489||1012 Guthrie Rd|Staunton|VA|24401|(540) 292-9183|https://zionchapel.life/
+o161434169249292|Hilltop Bible Church|38.7614|-79.0031|nondenom|21094 Dovesville Rd|Bergton|VA|22811|(540) 852-9383|http://www.hilltopbiblech.org
+o162436189882621|Craigsville Church of God of Prophecy|38.0827|-79.3787|pentecostal|44 Central Ave|Craigsville|VA|24430|(540) 997-5613
+o163418313431480|Church of God|38.1521|-79.1155|pentecostal|145 Parkersburg Turnpike|Staunton|VA|24401|(540) 885-1681
+o165793483569418|White Hill Church of the Brethren|38.0388|-79.0609|mennonite|749 Old White Hill Rd|Stuarts Draft|VA|24477|(540) 337-2444|http://www.whitehillchurch.org/
+o171029169165408|Sangerville Church of the Brethren|38.3917|-79.0796|mennonite|26 Vance Rd|Bridgewater|VA|22812|(540) 828-6008|http://www.brethren.org/church/38674-Sangervill.html
+o172948321204097|Staunton Aglow|38.0987|-79.0701||144 Christians Creek Rd|Staunton|VA|24401
+o172997852618321|Glossbrenner United Methodist Church|38.2255|-79.1634|methodist|Mailing address|Churchville|VA|24421|(540) 337-6023
+o173019929198069|Tiny Church|38.9409|-79.8809||Whitman Ave|Elkins|WV|26241||http://elkinsrandolphwv.com/place/tiny-church
+o175198454569733|Lebanon Springs House Ministries|38.2763|-79.3172||434 Shenandoah Mountain Dr|West Augusta|VA|24485|(540) 466-3638|https://www.youtube.com/channel/UCc2TAOSWlu3q94o-hfq7zhg
+o186450450307552|Bethesda House of Prayer|38.0250|-79.0327||22 Wayne Ave|Stuarts Draft|VA|24477|(540) 849-8525
+o189814580587901|Connections Baptist Church|38.0437|-79.0084|baptist||Waynesboro|VA|||https://sites.google.com/view/cbcstuartsdraftva/home
+o190436827585257|New Life In Christ Fellowship|38.5454|-79.8254|pentecostal|4621 Staunton Parkersburg Tpk|Durbin|WV|26264|(304) 456-4830|https://newlifedurbin.com
+o190463430379571|Stuarts Draft Baptist Church|38.0316|-79.0407|baptist|2517 Stuarts Draft Hwy|Stuarts Draft|VA|24477|(540) 337-1421|http://stuartsdraftbaptist.com/
+o191625872814846|Presbyterian Church Petersburg|38.9940|-79.1242|presbyterian|20 N Main St|Petersburg|WV|26847|(304) 257-4255
+o192155810907354|Highland Baptist Church|38.4081|-79.5821|baptist|302 Jackson River Rd|Monterey|VA|24465|(540) 468-2121|http://highlandjcks.org
+o192898527024151|Peake Pentecostal Church|38.5007|-79.0020|pentecostal|8703 War Branch Rd|Harrisonburg|VA|22802
+o193239059599999|Love Christian Assembly|38.9974|-79.0586||110 Loves Way|Moorefield|WV|26836|(304) 538-7997|http://www.lovechristianassemblyonline.com/
+o196481215959662|'The Rock' Petersburg Church of God|38.9942|-79.1214|pentecostal|13 Myrtle Ave|Petersburg|WV|26847|(304) 257-4722|http://www.churchofgod.cc
+o19741222518474|Staunton Apostolic United Pentecostal Church|38.1569|-79.0815|pentecostal|810 Norfolk Ave|Staunton|VA|24401|(540) 886-8558|http://stauntonapostolic.com
+o19773603885362|Crystal Springs Community Church Elkins. WV|38.9388|-79.8734|nondenom|602 Harris St|Elkins|WV|26241|(304) 516-9450
+o199134287869477|Dorcas Baptist Church|38.9415|-79.1065|baptist|3927 S Mill Creek Rd|Petersburg|WV|26847|(304) 257-4847
+o199408842251216|Lebanon Church of the Brethren|38.2482|-79.0184|mennonite|955 Lebanon Church Rd|Mt Sidney|VA|24467|(540) 248-3307|http://service.convio.net/notfound.html
+o200668525378062|Christian Fellowship Church|38.2102|-79.2063||1215 Buffalo Gap Hwy|Swoope|VA|24479|(540) 337-8493
+o20280069652107|Gospel Light Tabernacle|38.9494|-79.8562||79 Tabernacle Lane|Elkins|WV|26241|(304) 637-7301|https://gospellightwv.org
+o203740985364259|North Fork Baptist Church|38.7451|-79.4356|baptist|20403 Mountaineer Dr|Riverton|WV|26814|(304) 567-2098|http://www.northforkbaptist.com
+o207241094527229|Moscow Covenant Brethren Church|38.3130|-79.0845|mennonite|866 Nash Rd|Mt Solon|VA|22843|(540) 350-2210|http://www.moscowcob.com
+o213231130012945|New Covenant Church|38.9782|-79.9501||265 Beech Ave|Junior|WV|26275|(304) 823-2911
+o214862564520047|Hightown United Methodist Church|38.4240|-79.6216|methodist|130 Dug Bank Rd|Monterey|VA|24465
+o215025769338901|Cabins Assembly of God Church|38.9664|-79.2870|pentecostal|10079 N Fork Hwy|Cabins|WV|26855|(304) 257-5394|https://www.ag.org/
+o216814347400235|Parnassus Church|38.2969|-79.1173||31 Clark Ln|Churchville|VA|24421|(540) 350-2641|http://www.parnassuschurch.org/
+o219750564794581|Shiloh Baptist Church|38.9240|-79.8446|baptist||Elkins|WV||(304) 516-7558
+o223618321111834|Clover Hill Church|38.4505|-79.0351||3457 Fulton School Rd|Dayton|VA|22821|(540) 879-9364|https://www.cloverhillgmc.org/
+o224025340571441|Good News Ministries|38.0377|-79.1319||18 Kerry Ln|Staunton|VA|24401|(540) 324-1141|http://www.gnmphc.com/
+o224721960138824|Hope City Church|38.1688|-79.0763|pentecostal|1516 Spring Hill Rd|Staunton|VA|24401|(540) 886-3059|http://www.hopeforstaunton.org/
+o22790108125665|Job Valley Church|38.8663|-79.5587||3650 Whitmer Rd|Harman|WV|26270
+o235291398483472|Potters House|38.0248|-79.0327||23 Wayne Ave|Stuarts Draft|VA|24477|(540) 337-2022|http://www.brafb.org/GetHelp/PantryList/PottersHousePraiseandWord.aspx
+o236046865402271|Grace Lutheran Church|38.9938|-79.1205|lutheran|5 Pine St|Petersburg|WV|26847|(304) 257-1265|http://www.glsfl.org
+o237775659450161|Dailey Revival Center Church|38.7979|-79.8980|||Dailey|WV
+o241772000904279|Laurel Hill Full Gospel Fellowship Hall|38.1929|-79.0031|pentecostal|53 Adams Dr|Verona|VA|24482|(540) 248-3610|http://www.laurelhillbaptist.org
+o243518890282326|Shenandoah Pentecostals - UPCI Church|38.1884|-79.0606|pentecostal|1976 Spring Hill Rd|Staunton|VA|24401|(540) 292-1862|http://shenandoahpentecostals.com/
+o244464516283952|Hot Springs Baptist Church|38.0051|-79.8418|baptist|737 Virginia Ave|Hot Springs|VA|24445|(540) 839-5050
+o246996920117754|Holy Cross Presbyterian Church|38.1263|-79.0524|presbyterian|216 Frontier Dr|Staunton|VA|24401|(540) 885-5551
+o249862612025870|horizons church|38.9758|-79.9524||234 Beech St|Junior|WV|26275|(304) 823-2804|http://www.horizonschurch.net
+o257832077104609|Calvary Baptist Church|38.9414|-79.8571|baptist|110 Ervin Ln|Elkins|WV|26241|(304) 637-8608
+o257899670559876|Life Line Ministries|38.0137|-79.8136||136 Fairview Ln|Hot Springs|VA|24445|(540) 839-5035|http://www.lifelinemin.com/
+o261133032027827|Trinity Episcopal Church|38.1489|-79.0752|episcopal|214 W Beverley St|Staunton|VA|24401|(540) 886-9132|https://www.trinitystaunton.org/creating-connecting/
+o262531824585719|Redeeming Grace Outreach Worship Center|38.6448|-79.3328||81 Evick Dr|Franklin|WV|26807|(540) 560-0680|http://rgowc.com/
+o265799500260820|Ridgeview Baptist Church|38.0085|-79.0323|baptist||Stuarts Draft|VA||(540) 337-1025|http://ridgeviewministries.com/
+o268034316025586|New Community Elkins|38.9259|-79.8649||142 Robert E Lee Ave Ext|Elkins|WV|26241|(304) 844-2488|https://www.newcommunitywv.com
+o268499036607104|Prophecies of Hope|38.1542|-79.0935||1743 W Beverley St|Staunton|VA|24401|(540) 296-4673|http://www.prophecyhope.com/
+o26923053167661|First Baptist Church|38.9931|-79.1214|baptist|112 Virginia Ave|Petersburg|WV|26847|(304) 257-4587|https://fbcpetersburg.churchtrac.com/
+o270284664621625|Millboro Presbyterian Church|38.0763|-79.5558|presbyterian||Millboro|VA
+o272406314186109|McKinley United Methodist|38.0448|-79.2992|methodist|1035 McKinley Rd|Middlebrook|VA|24459|(540) 886-0054|https://roanokestaunton.org/church.php
+o27443906588938|Living Water Community Church|38.0337|-79.0365|nondenom|30 Ebco Cir|Waynesboro|VA|22980
+o277483193056567|Windy Cove Presbyterian Church|38.1392|-79.0686|presbyterian||Staunton|VA||(540) 997-5395|http://www.windycovechurch.org/
+o27786014547456|Main Street United Methodist Church|38.9961|-79.1239|methodist|102 N Main St|Petersburg|WV|26847|(304) 257-1606|http://mainstreet.mychurch.com
+o278689663559050|Landmark Baptist Church|38.9347|-79.8684|baptist|7 Forest Brook Dr|Elkins|WV|26241|(304) 636-6229|http://landmarkbaptistchurch.net
+o280300136151203|Bells Valley Worship Center|38.0295|-79.4514||3123 Virginia Ave|Goshen|VA|24439
+o281396679228584|St Elizabeth Ann Seton Church|38.6389|-79.3376|catholic|167 Walnut St|Franklin|WV|26807|(304) 358-7012|http://potomachighlandwvcatholic.org/
+o281438747609760|Shenandoah Baptist Church|38.1953|-79.0170|baptist|170 Lee Hwy|Verona|VA|24482|(954) 895-5397|http://sbcverona.com/
+o3026603626807|Sangerville United Methodist Church|38.3909|-79.0805|methodist|2488 N River Rd|Bridgewater|VA|22812
+o302906425362|Staunton Seventh-day Adventist Church|38.1633|-79.0593|adventist|1000 N Coalter St|Staunton|VA|24401|(540) 886-8081|http://stauntonsdachurch.com/
+o33907419533706|Elkins Family Worship Center|38.9169|-79.8533||1402 Taylor Ave|Elkins|WV|26241|(304) 636-6200
+o35675701925410|New Hope Brethren Church|38.3066|-79.8660|mennonite|12768 Frost Rd|Dunmore|WV|24934||https://newhopebrethren.org/
+o36293011852592|Christian Heritage Center|38.1571|-79.1028||10 Croyden Ln|Staunton|VA|24401|(540) 885-7333|http://godshistory.com
+o37515471784124|Parkview Christian Church|38.1592|-79.0769||333 Churchville Ave|Staunton|VA|24401|(540) 324-4822|http://parkviewcc.org/
+o38779589161072|Parkway Wesleyan Church|38.1883|-79.0573|methodist|1987 Spring Hill Rd|Staunton|VA|24401|(540) 885-1804|http://www.parkwaywesleyanstaunton.org/
+o39317807990984|heavens golden gates|38.1410|-79.0507||823 Richmond Ave|Staunton|VA|24401|(540) 294-0505
+o40213224992784|New Life Covenant Brethren Church|38.3436|-79.0854|mennonite|923 Natural Chimneys Rd|Mt Solon|VA|22843|(540) 810-0693
+o40932371803968|Staunton Orthodox Presbyterian Church|38.1633|-79.0922|presbyterian|2408 Hickory St|Staunton|VA|24401|(540) 885-0004|https://www.stauntonopc.org
+o42065612891106|St Brendan Catholic Church|38.9771|-79.9511|catholic|250 Beverly Pike # 5|Elkins|WV|26241|(304) 636-0546|http://stbrendanwv.org
+o4347603847983|Good Shepherd Assembly Of God Elkins|38.8963|-79.8395|pentecostal|5 Whippoorwill Dr|Elkins|WV|26241|(304) 636-9290|http://104946.agchurches.org
+o49737162151245|New Life Foursquare Gospel Church|38.1519|-79.1351|pentecostal|97 William Cousins Rd|Staunton|VA|24401|(540) 886-0667|http://www.newlifestaunton.org/
+o52255284584990|Victory Worship Center and World Outreach|38.1033|-79.0610||200 Hammond Ln|Staunton|VA|24401|(540) 886-6249|https://vwcstaunton.churchcenter.com/unproxy/giving
+o54473752384807|Cornerstone Church of Augusta|38.0727|-79.0065||1156 Tinkling Spring Rd|Staunton|VA|24401|(540) 324-0705|http://www.cornerstoneaugusta.org/
+o56793024489309|Ambassador Baptist Church|38.9429|-79.8542|baptist|400 Pike St|Elkins|WV|26241|(304) 704-7498
+o57988254740220|DryFork Assembly|38.9662|-79.5031||48 Harvest View Ln|Dryfork|WV|26263|(304) 227-4484
+o62313087589249|Stuarts Draft Full Gospel Church|38.0002|-79.0118|pentecostal|605 Howardsville Turnpike|Stuarts Draft|VA|24477
+o62696702051625|St. Paul's United Methodist Church|38.0796|-79.3812|methodist|31 Craig St|Craigsville|VA|24430
+o70980179731601|Central United Methodist Church|38.1495|-79.0749|methodist|14 N Lewis St|Staunton|VA|24401|(540) 886-3441|https://www.centralfeedingministry.com/
+o73946999749544|Emerge Ministries|38.0475|-79.0479||822 Churchmans Mill Rd|Stuarts Draft|VA|24477|(540) 292-3095|http://www.emerge-ministries.org/
+o76156519146579|Emmanuel Baptist Church|38.1991|-79.0150|baptist|60 Middle River Dr|Verona|VA|24482|(540) 466-1006|https://www.ebcverona.org/
+o7648948627873|Southside Church of God|38.1176|-79.0701|pentecostal|35 1st St|Staunton|VA|24401|(540) 885-6686|http://southsidechurchofgod.com/
+o7921973456314|Staunton Mennonite Church|38.1583|-79.0964|mennonite|2405 3rd St|Staunton|VA|24401|(540) 886-5869|http://www.mennochurch.com/
+o80184446439170|Victory Baptist Church|38.0929|-79.0882|baptist|1176 Lee Jackson Hwy|Staunton|VA|24401|(540) 337-2042|https://www.vbcstaunton.com/
+o81454443159665|Beit Zayit Messianic Congregation|38.2026|-79.0071||465 Lee Hwy|Verona|VA|24482|(540) 688-1466|http://beitzayit.org/
+o81463229495068|Aisle 7 Fellowship|38.2025|-79.0070||465 Lee Hwy|Verona|VA|24482|(540) 430-5462|http://aisle7church.org/
+o82889573878929|Redeemer Lutheran Church|38.0421|-79.2983|lutheran|951 McKinley Rd|Middlebrook|VA|24459|(540) 885-8286
+o85848590622741|Restoration Anglican Staunton|38.1497|-79.0743|episcopal|17 N Lewis St|Staunton|VA|24401|(540) 416-2967|http://www.restorationstaunton.org/
+o86145500679252|Rivers Living Water Ministries|38.9284|-79.8603||2 Lincoln Ave|Elkins|WV|26241|(304) 636-1155|https://riverschurchelkins.com/
+o87792766290140|Village Church|38.2278|-79.1655||3891 Churchville Ave|Churchville|VA|24421|(540) 292-7005|http://www.villagechurchva.com/
+o9279239126228|Bethesda Presbyterian Church|38.1209|-79.0758|presbyterian|90 Bethesda Rd|Staunton|VA|24473|(540) 348-5314
 r19894926|St Peters Evangelical Lutheran Church|38.2258|-79.1619|lutheran|3795 Churchville Avenue|Churchville|VA|24421|(540) 337-6900|https://www.stpeterschurchville.org/
-w1004600172|Rawley Springs Mennonite Church|38.4962|-79.0406|mennonite|10632 Rawley Pike|Hinton|VA|22831
+w1004600172|Rawley Springs Mennonite Church|38.4962|-79.0406|mennonite|10632 Rawley Pike|Hinton|VA|22831|(540) 867-0990|https://www.southeasternmc.org/rawley
 w1053111392|Monterey Church of God of Prophecy|38.4504|-79.5327|pentecostal|40 Four Seasons Road|Monterey|VA|24465
-w1059402827|Faith Lutheran Church|38.1502|-79.0744|lutheran||Staunton|VA
-w1059402828|Second Presbyterian Church|38.1507|-79.0752|presbyterian||Staunton|VA
+w1059402827|Faith Lutheran Church|38.1502|-79.0744|lutheran|17 N Lewis St|Staunton|VA|24401|(540) 885-1444|http://faithlutheranstaunton.com/
+w1059402828|Second Presbyterian Church|38.1507|-79.0752|presbyterian|201 W Frederick St|Staunton|VA|24401|(540) 885-8159|http://secondstaunton.com/
 w1059416004|Saint Francis Roman Catholic Church|38.1515|-79.0725|catholic|118 North New Street|Staunton|VA|24401|+1-540-886-2262 x102|https://stfrancisparish.org/
 w1059418074|First Baptist Church|38.1499|-79.0773|baptist|406 West Frederick Street|Staunton|VA|24401|(540) 886-8333|https://www.fbclife.com
 w1059418075|Emanuel Episcopal Church|38.1499|-79.0768|episcopal|300 West Frederick Street|Staunton|VA|24401|(540) 886-8172|https://www.emmanuelstaunton.org
-w1059418076|Church of the Nazarene|38.1522|-79.0873|nazarene||Staunton|VA
-w1059990817|Augusta Street United Methodist Church|38.1534|-79.0729|methodist|325 North Augusta Street|Staunton|VA|24401|(540) 649-6026
+w1059418076|Church of the Nazarene|38.1522|-79.0873|nazarene|1307 W Beverley St|Staunton|VA|24401|(540) 578-2820
+w1059990817|Augusta Street United Methodist Church|38.1534|-79.0729|methodist|325 North Augusta Street|Staunton|VA|24401|(540) 649-6026|http://www.umc.org
 w1059991142|Church of Christ|38.1592|-79.0768|churchofchrist||Staunton|VA
 w1061944710|Williamsville Presbyterian Church|38.1959|-79.5712|presbyterian|||VA
-w1063770441|Little River Church of the Brethren|38.0539|-79.3928|mennonite|711 Little River Road|Goshen|VA|24439
+w1063770441|Little River Church of the Brethren|38.0539|-79.3928|mennonite|711 Little River Road|Goshen|VA|24439|(540) 997-0568|http://www.brethren.org
 w1063771597|People’s Independent Baptist Church|38.0907|-79.3450|baptist|3678 Little Calf Pasture Highway|Craigsville|VA|24430
 w1063780302|Miller Memorial Church|38.0961|-79.3280||353 Augusta Springs Road|Craigsville|VA|24430
 w1085241350|Peak Church|38.4994|-79.0011|||Harrisonburg|VA
 w1085241640|House of Prayer|38.4912|-79.0145|baptist||Harrisonburg|VA
-w1085241641|Mt Olive Presbyterian Church|38.4939|-79.0140|presbyterian||Harrisonburg|VA
-w1100972890|Lock Willow Presbyterian Church|38.2250|-79.1642|presbyterian|37 Buffalo Gap Highway|Churchville|VA|24421
+w1085241641|Mt Olive Presbyterian Church|38.4939|-79.0140|presbyterian|9148 Rawley Pike|Harrisonburg|VA|22831|(540) 867-0502
+w1100972890|Lock Willow Presbyterian Church|38.2250|-79.1642|presbyterian|37 Buffalo Gap Highway|Churchville|VA|24421|(540) 337-8543|http://lochwillowpresb.org
 w1100973150|St. James United Methodist Church|38.2253|-79.1608|methodist|3777 Churchville Avenue|Churchville|VA|24421|(540) 337-7353
-w1101630962|Lebanon Church|38.0433|-79.4314||29 Lebanon Circle|Goshen|VA|24439
-w1128105386|Jerusalem Church|38.2286|-79.2084||935 Jerusalem Chapel Road|Churchville|VA|24421
+w1101630962|Lebanon Church|38.0433|-79.4314|presbyterian|29 Lebanon Circle|Goshen|VA|24439|(540) 997-0040
+w1128105386|Jerusalem Church|38.2286|-79.2084||935 Jerusalem Chapel Road|Churchville|VA|24421|(540) 337-6411|http://www.jerusalemchapel.com/
 w1128547489|Mount Zion United Methodist Church|38.3371|-79.1256|methodist|1386 Bunker Hill Road|Mount Solon|VA|22843
 w1130614272|Paynes Chapel|38.2913|-79.1550||1599 Stover Shop Road|Churchville|VA|24421
 w1132793381|Mount Solon Pentecostal Church|38.3503|-79.1085|pentecostal|977 North River Road|Mount Solon|VA|22843
-w1136009386|Emmanuel Church|38.3708|-79.0984||411 Emmanuel Church Road|Mount Solon|VA|22843
+w1136009386|Emmanuel Church|38.3708|-79.0984|mennonite|411 Emmanuel Church Road|Mount Solon|VA|22843|(540) 350-2270|http://brethren.org
 w1137819546|Lebanon Church|38.2542|-79.0127||1168 Lebanon Church Road|Mount Sidney|VA|24467
-w1138357839|Mount Olivet United Brethren Church|38.3367|-79.1217|mennonite|862 Freemason Run Road|Mount Solon|VA|22843||https://mountolivetubchurch.org
+w1138357839|Mount Olivet United Brethren Church|38.3367|-79.1217|mennonite|862 Freemason Run Road|Mount Solon|VA|22843|(540) 350-4250|https://mountolivetubchurch.org
 w1149785007|Mount View Church|38.2003|-79.1899||16 Union Hall School Lane|Swoope|VA|24479
-w1152296912|Mossy Creek Church|38.3531|-79.0498||372 Kyles Mill Road|Mount Solon|VA|22843
-w1153348728|Elk Run Church|38.2801|-79.1366||1599 Scenic Highway|Churchville|VA|24421
+w1152296912|Mossy Creek Church|38.3531|-79.0498|presbyterian|372 Kyles Mill Road|Mount Solon|VA|22843|(540) 350-2372
+w1153348728|Elk Run Church|38.2801|-79.1366|mennonite|1599 Scenic Highway|Churchville|VA|24421|(540) 350-2166|http://www.elkrunchurch.org/resources/geneaology/
 w1158435587|Olivet Presbyterian Church|38.1379|-79.0459|presbyterian|1019 Richmond Avenue|Staunton|VA|24401|(540) 886-9353|https://olivetpres.org
-w1169209984|McDowell Presbyterian Church|38.3320|-79.4887|presbyterian|9090 Highland Turnpike|McDowell|VA|24458
+w1169209984|McDowell Presbyterian Church|38.3320|-79.4887|presbyterian|9090 Highland Turnpike|McDowell|VA|24458|(540) 396-3450|https://secure.myvanco.com/L-ZHKE
 w1169209993|McDowell United Methodist Church|38.3333|-79.4888|methodist|8995 Highland Turnpike|McDowell|VA|24458
 w1169700459|Rocky Spring Church|38.1795|-79.4046||567 Marble Valley Road|Deerfield|VA|24432
 w1184366860|Mountain View Church of Christ|38.1983|-79.1070|churchofchrist|538 Galena Road|Staunton|VA|24401
 w1190645657|Headwaters Presbyterian Chapel|38.3251|-79.4131|presbyterian|14960 Highland Turnpike|Head Waters|VA|24442
-w1194463804|Rejoicing Life Church|38.0308|-79.0338||116 Draft Avenue|Stuarts Draft|VA|24477||https://www.rejoicinglifechurch.com/
+w1194463804|Rejoicing Life Church|38.0308|-79.0338||116 Draft Avenue|Stuarts Draft|VA|24477|(540) 337-2447|https://www.rejoicinglifechurch.com/
 w1213498677|Bethel United Methodist Church|38.9766|-79.9486|methodist||Junior|WV
-w1294784009|Edgewood Seventh Day Adventist Church|38.1591|-79.0678|adventist|1203 Windsor Lane|Staunton|VA
-w1322161481|Monterey United Methodist Episcopal Church|38.4118|-79.5793|methodist|10 East Main Street|Monterey|VA|24465|(540) 468-2590
+w1294784009|Edgewood Seventh Day Adventist Church|38.1591|-79.0678|adventist|1203 Windsor Lane|Staunton|VA|24401|(540) 886-8640|http://bethelva.adventistchurch.org/
+w1322161481|Monterey United Methodist Episcopal Church|38.4118|-79.5793|methodist|10 East Main Street|Monterey|VA|24465|(540) 468-2590|https://montereyumc.com
 w1339124573|Ebenezer Baptist Church|38.1542|-79.0729|baptist|415 North Augusta Street|Staunton|VA|24401|(540) 886-4411|http://www.ebenezerbaptistchurchstaunton.com/
-w1339160629|West Augusta Church|38.2451|-79.3361||40 Methodist Church Lane|West Augusta|VA|24485
+w1339160629|West Augusta Church|38.2451|-79.3361|methodist|40 Methodist Church Lane|West Augusta|VA|24485
 w1339160848|Ray Memorial Church|38.2210|-79.3639||1906 Deerfield Valley Road|Staunton|VA
 w1339161593|Beulah Presbyterian Church|38.3054|-79.7287|presbyterian|8740 Mill Gap Road|Monterey|VA|24465|(540) 468-2473
 w1339162028|Pisgah Presbyterian Church|38.3830|-79.6642|presbyterian|3898 Meadowdale Road|Monterey|VA|24465
 w1339162085|Asbury United Methodist Church|38.4355|-79.5537|methodist|145 Asbury Church Lane|Monterey|VA|24465
 w1455068619|Highland Seventh Day Adventist Church|38.3887|-79.4619|adventist|4176 Doe Hill Road|McDowell|VA|24458
 w1455299594|McDowell Mennonite Church|38.3366|-79.4961|mennonite|8532 Highland Turnpike|McDowell|VA|24458|(540) 396-4433|https://southeasternmc.org/mcdowell/
-w1467079653|Mount Bethel Church|38.4715|-79.0212|mennonite|8550 Robinson Road|Dayton|VA|22821
+w1467079653|Mount Bethel Church|38.4715|-79.0212|mennonite|8550 Robinson Road|Dayton|VA|22821|(540) 867-5326
 w1475212656|Bethel United Methodist Church|38.5139|-79.8627|methodist||Durbin|WV
 w1483136158|Windy Cove Presbyterian Church|38.0022|-79.6330|presbyterian|102 Windy Cove Road|Millboro|VA|24460||https://www.windycovechurch.org/
 w1484415009|Emanuel Pilgrim Holiness Church|38.1883|-79.0574|pentecostal|1985 Spring Hill Road|Staunton|VA|24401
-w1484416127|Pleasant View Church|38.2118|-79.0581||2733 Spring Hill Road|Staunton|VA|24401
-w1490284506|Bethel Pentecostal Church|38.9635|-79.1554|pentecostal||Petersburg|WV
-w1490286545|Bethel Church|38.9054|-79.1928||7231 Bethel Church|Peterburg|WV|26847
+w1484416127|Pleasant View Church|38.2118|-79.0581|lutheran|2733 Spring Hill Road|Staunton|VA|24401|(540) 885-2954|http://pvelc.org
+w1490284506|Bethel Pentecostal Church|38.9635|-79.1554|pentecostal|2480 Kellers Ridge Rd|Petersburg|WV|26847
+w1490286545|Bethel Church|38.9054|-79.1928||7231 Bethel Church|Peterburg|WV|26847|(304) 257-4257|http://www.bethelpetersburg.org/
 w1526400309|True Way Apostolic Church|38.9386|-79.8587|pentecostal||Elkins|WV
 w1584679878|Oak Grove Church|38.1209|-79.1168||684 Middlebrook Road|Staunton|VA|24401
 w289967604|Saint Mark the Evangelist Catholic Church|38.5430|-79.7841|catholic||Durbin|WV
-w310597882|Davis Memorial Presbyterian Church|38.9275|-79.8478|presbyterian||Elkins|WV
+w310597882|Davis Memorial Presbyterian Church|38.9275|-79.8478|presbyterian|450 Randolph Ave|Elkins|WV|26241|(304) 636-2788|http://www.dmpc.org/
 w321600403|Saint Bernard Chapel|38.4086|-79.9956|catholic|10 Snowshoe Drive|Snowshoe|WV|26209|(304) 799-6778|https://pocahontascatholic.org/st-bernard-chapel/|May-Oct Sa 18:30; Nov-Apr Sa 17:30; Dec 24 21:00
 w372883771|Onego Church of the Brethren|38.8499|-79.4241|mennonite||Seneca Rocks|WV
 w413666305|The TLLC Church|38.8166|-79.3909|||Seneca Rocks|WV
 w414002562|Seneca United Methodist Church|38.8413|-79.4159|methodist||Seneca Rocks|WV
 w480393316|Valley Bend Presbyterian Church|38.7675|-79.9293|presbyterian||Valley Bend|WV
-w494711866|Growing Together|38.1532|-79.0738||261 North Central Avenue|Staunton|VA|24401
+w494711866|Growing Together|38.1532|-79.0738||261 North Central Avenue|Staunton|VA|24401|(540) 294-1830|http://www.growingtogetherfellowship.com/
 w502746148|Mill Creek Presbyterian Church|38.7309|-79.9700|presbyterian||Mill Creek|WV
 w502746149|Mill Creek Methodist Church|38.7310|-79.9700|methodist||Mill Creek|WV
-w515617439|Flora McElwee Miller Chapel|38.1518|-79.0711|||Staunton|VA
+w515617439|Flora McElwee Miller Chapel|38.1518|-79.0711||110 N Market St Apt 2|Staunton|VA|24401|(540) 887-7040|http://www.marybaldwin.edu/chaplain/
 w523491527|Glady Church of the Brethren|38.7986|-79.7187|mennonite||Elkins|WV
 w556210014|Wesley Chapel|38.3710|-79.8178|||Green Bank|WV
-w556212842|Dunmore United Methodist Church|38.3609|-79.8799|methodist||Green Bank|WV
-w556212846|Baxter Presbyterian Church|38.3575|-79.8823|presbyterian||Green Bank|WV
+w556212842|Dunmore United Methodist Church|38.3609|-79.8799|methodist|101 Dunmore Rd|Green Bank|WV|24934|(304) 456-4994|http://dunmoremethodist.org
+w556212846|Baxter Presbyterian Church|38.3575|-79.8823|presbyterian|15256 Browns Creek Rd|Green Bank|WV|24934
 w556245599|Fairview Bethel Church|38.6969|-79.1919|||Franklin|WV
 w556245602|Mount Horeb Church|38.7954|-79.2164|||Franklin|WV
 w565009348|Glady Presbyterian Church and Manse|38.7956|-79.7194|presbyterian||Elkins|WV
 w565016508|Tygart Valley Church|38.7177|-79.9774|presbyterian||Huttonsville|WV
-w574347673|Otterbein United Methodist Church|38.9195|-79.8511|methodist||Elkins|WV
+w574347673|Otterbein United Methodist Church|38.9195|-79.8511|methodist|1100 S Davis Ave|Elkins|WV|26241|(304) 636-0569|http://www.otterbeinelkins.org/
 w576602337|First Church of the Nazarene|38.9285|-79.8604|nazarene||Elkins|WV
-w576996488|First Assembly of God Church|38.9256|-79.8574|pentecostal||Elkins|WV
-w576996506|Church of Christ|38.9339|-79.8649|churchofchrist||Elkins|WV
-w577228969|Vision Worship Center|38.9155|-79.8565|pentecostal|1612 Lavalette Avenue|Elkins|WV|26241
-w592156018|Franklin Ruddle Presbytarian Church|38.6418|-79.3323|presbyterian||Franklin|WV
-w592156136|Mountain Lutheran Parish|38.6475|-79.3279|lutheran||Franklin|WV
+w576996488|First Assembly of God Church|38.9256|-79.8574|pentecostal|312 Wilson St|Elkins|WV|26241|(304) 636-9290|https://gsagelkins.com/
+w576996506|Church of Christ|38.9339|-79.8649|churchofchrist|10 Goff St|Elkins|WV|26241|(681) 298-4175|https://www.goffstreetchurchofchristwv.com/
+w577228969|Vision Worship Center|38.9155|-79.8565|pentecostal|1612 Lavalette Avenue|Elkins|WV|26241|(304) 642-2400
+w592156018|Franklin Ruddle Presbytarian Church|38.6418|-79.3323|presbyterian|100 Walnut St|Franklin|WV|26807|(304) 358-3052|http://www.pcusa.org
+w592156136|Mountain Lutheran Parish|38.6475|-79.3279|lutheran|45 Lutheran Dr|Franklin|WV|26807|(540) 830-9457
 w599641472|Ruddle Church|38.7155|-79.3187|||Franklin|WV
 w602982810|Martin Luther Church|38.6097|-79.2465|||Brandywine|WV
 w606968911|St Pauls Church|38.4665|-79.4048|||Franklin|WV
@@ -225,63 +353,63 @@ w612992572|Mount Hope Church|38.7712|-79.2597|||Franklin|WV
 w613095086|Smoke Hole Church|38.8574|-79.2830|||Seneca Rocks|WV
 w614783417|New Bethlehem Church|38.7152|-79.1681|||Franklin|WV
 w617260080|Bethlehem Church|38.7021|-79.1587|||Franklin|WV
-w631763772|Brake Church|38.9589|-79.1176|||Petersburg|WV
+w631763772|Brake Church|38.9589|-79.1176|mennonite|176 N Mill Creek Rd|Petersburg|WV|26847|(304) 257-2344|https://www.brakecob.com
 w631779276|Hedrick Chapel|38.9120|-79.1129|||Petersburg|WV
 w631779284|Rough Run Church|38.9006|-79.1173|||Petersburg|WV
 w634678252|Harman Church of the Brethren|38.9144|-79.5095|mennonite||Harman|WV
 w635306573|Alexander Memorial Presbyterian Church|38.3635|-79.9705|presbyterian||Snowshoe|WV
 w646325497|Lambert Church|38.8598|-79.6123|||Whitmer|WV
-w646369097|Hart Chapel|38.8798|-79.8067|||Elkins|WV
+w646369097|Hart Chapel|38.8798|-79.8067|nondenom|2668 Chenoweth Creek Rd|Elkins|WV|26241|(304) 636-5811|http://hartchapel.com/
 w646380224|Lick Church|38.8848|-79.8481|||Glenmore|WV
 w650297258|Elkins Seventh-day Adventist Church|38.9499|-79.8456|adventist|1 Old Leadsville Road|Elkins|WV|26241|(304) 646-4274|http://elkins22.adventistchurchconnect.org/
 w654558124|Blue Grass United Methodist Church|38.4984|-79.5572|methodist||Monterey|VA
-w654565399|Good Shepherd Episcopal Church|38.4921|-79.5647|episcopal|3678 Blue Grass Valley Road|Blue Grass|VA|24413
+w654565399|Good Shepherd Episcopal Church|38.4921|-79.5647|episcopal|3678 Blue Grass Valley Road|Blue Grass|VA|24413|(540) 474-2175|https://www.goodshepherdbluegrass.dioswva.org
 w655151371|Victory Chapel Advent Christian Church|38.3234|-79.6409|||Monterey|VA
 w656883144|Valley Bethel Church of the Brethren|38.2448|-79.6513|mennonite|6938 Big Valley Road|Warm Springs|VA|24484
 w656884587|Hamilton Chapel Advent Christian Church|38.2947|-79.6186|adventist|2815 Big Valley Road|Monterey|VA|24465
 w733785644|Starr Bolar Chapel United Methodist Church|38.1714|-79.7399|methodist||Warm Springs|VA
-w734998876|Burnsville United Methodist Church|38.1772|-79.6465|methodist||Warm Springs|VA
+w734998876|Burnsville United Methodist Church|38.1772|-79.6465|methodist||Warm Springs|VA|||http://www.williamsvilleumc.org/
 w736395487|Cloverdale Presbyterian Church|38.1171|-79.5174|presbyterian||Craigsville|VA
-w740853087|Mount Pisgah Baptist Church|38.0602|-79.8107|baptist||Warm Springs|VA
-w742054148|Faith Covenant Family Church|38.0323|-79.7972|||Warm Springs|VA|||http://fcfchotsprings.com/
-w742054159|Warm Springs Presbyterian Church|38.0533|-79.7829|presbyterian||Warm Springs|VA|||http://www.warmspringspc.org/
+w740853087|Mount Pisgah Baptist Church|38.0602|-79.8107|baptist|89 Mount Pisgah Rd|Warm Springs|VA|24484
+w742054148|Faith Covenant Family Church|38.0323|-79.7972||241 Redemption Rd|Warm Springs|VA|24445|(540) 839-3012|http://fcfchotsprings.com/
+w742054159|Warm Springs Presbyterian Church|38.0533|-79.7829|presbyterian|73 Church Dr|Warm Springs|VA|24484|(540) 839-2423|http://www.warmspringspc.org/
 w743074086|Woodland Union Church|38.0516|-79.6953|presbyterian|347 McClung Drive|Millboro|VA|24460|(540) 996-4249
 w743149952|Rehobeth United Methodist Church|38.0340|-79.5898|methodist||Goshen|VA
 w743170082|Eden United Methodist Church|38.0067|-79.8797|methodist||Hot Springs|VA
 w744789345|Pleasant Grove Baptist Church|38.0135|-79.8428|baptist||Hot Springs|VA
-w744789370|Piney Grove Baptist Church|38.0096|-79.8436|baptist||Hot Springs|VA
-w744789385|Virginia Chapel Methodist Church|38.0115|-79.8111|methodist||Hot Springs|VA|||https://www.umc.org/find-a-church/church/46554
-w752126137|Valley View Church|38.7572|-79.0195|||Broadway|VA
-w752127418|Damascus Church|38.7527|-79.0065|||Broadway|VA
+w744789370|Piney Grove Baptist Church|38.0096|-79.8436|baptist|1862 Main St|Hot Springs|VA|24445|(540) 839-2397|https://hotspringsbaptist.org
+w744789385|Virginia Chapel Methodist Church|38.0115|-79.8111|methodist|81 Wilkinson Ave|Hot Springs|VA|24445|(540) 839-5462|https://www.umc.org/find-a-church/church/46554
+w752126137|Valley View Church|38.7572|-79.0195|mennonite|21806 Criders Rd|Broadway|VA|22820|(540) 852-9338|http://www.mennonitechurch.ca
+w752127418|Damascus Church|38.7527|-79.0065|mennonite|20906 Criders Rd|Broadway|VA|22820
 w764769209|Beverly Presbyterian Church|38.8431|-79.8742|presbyterian|560 Main Street|Beverly|WV|26253|(304) 636-8766
-w764769236|Tygarts Valley Baptist Church|38.8393|-79.8709|baptist|39 Lewis Street|Beverly|WV|26253
-w765250547|Beverly United Methodist Church|38.8431|-79.8733|methodist|531 Main Street|Beverly|WV|26253
-w765250561|Beverly Community Church|38.8438|-79.8734|nondenom|496 Main Street|Beverly|WV|26253
+w764769236|Tygarts Valley Baptist Church|38.8393|-79.8709|baptist|39 Lewis Street|Beverly|WV|26253|(304) 642-5457
+w765250547|Beverly United Methodist Church|38.8431|-79.8733|methodist|531 Main Street|Beverly|WV|26253|(304) 630-1120|http://www.beverlywvmethodistchurch.com/
+w765250561|Beverly Community Church|38.8438|-79.8734|nondenom|496 Main Street|Beverly|WV|26253|(304) 636-9780
 w766791510|New Life Church|38.8260|-79.8743||73 Mount Vernon Road|Beverly|WV|26253
-w769912043|Saint Mary Catholic Church|38.9940|-79.1184|catholic|4 Grant Street|Petersburg|WV|26847|(304) 257-1057
+w769912043|Saint Mary Catholic Church|38.9940|-79.1184|catholic|4 Grant Street|Petersburg|WV|26847|(304) 257-1057|http://potomachighlandwvcatholic.org/
 w787639988|Mill Creek Memorial Union Mission Church|38.7347|-79.9696|||Mill Creek|WV
-w817937878|Memorial Baptist Church|38.1636|-79.0551|baptist||Staunton|VA
-w836329500|Verona United Methodist Church|38.2017|-79.0096|methodist|406 Lee Highway|Verona|VA|24482
-w837700782|Staunton Alliance Church|38.1513|-79.0439||560 New Hope Road|Staunton|VA|24401||https://www.stauntonalliancechurch.org/
-w839087400|Linden Heights Baptist Church|38.1304|-79.0666|baptist||Staunton|VA|||https://www.lindenheightsbaptistchurch.org/
-w839490456|First Church of God in Christ|38.1410|-79.0808|pentecostal||Staunton|VA|||http://www.firstcogic7.org/
+w817937878|Memorial Baptist Church|38.1636|-79.0551|baptist|224 Taylor St|Staunton|VA|24401|(540) 885-8033|http://www.memorial-baptist.org/
+w836329500|Verona United Methodist Church|38.2017|-79.0096|methodist|406 Lee Highway|Verona|VA|24482|(540) 248-7777|http://www.veronaumc.com/
+w837700782|Staunton Alliance Church|38.1513|-79.0439||560 New Hope Road|Staunton|VA|24401|(540) 885-6868|https://www.stauntonalliancechurch.org/
+w839087400|Linden Heights Baptist Church|38.1304|-79.0666|baptist|371 Linden Dr|Staunton|VA|24401|(540) 886-1138|https://www.lindenheightsbaptistchurch.org/
+w839490456|First Church of God in Christ|38.1410|-79.0808|pentecostal|864 Middlebrook Ave|Staunton|VA|24402|(540) 885-4984|http://www.firstcogic7.org/
 w839698579|Saint Stephen Methodist Church|38.1432|-79.0816|methodist||Staunton|VA
 w839997480|The Salvation Army|38.1536|-79.0927|salvation||Staunton|VA|||https://virginiasalvationarmy.org/stauntonva/
-w839997491|Marquis Memorial United Methodist Church|38.1524|-79.0903|methodist||Staunton|VA|||https://www.marquismemorial.org/
-w840244244|Faith Baptist Church|38.1666|-79.1044|baptist||Staunton|VA
-w840706494|Fifth Street United Brethren Church|38.1620|-79.0972|mennonite||Staunton|VA|||http://www.ubdirectory.org/browserecord.php?-action=browse&-recid=202
-w840706495|Bethany Presbyterian Church|38.1625|-79.0974|presbyterian||Staunton|VA|||http://www.ubdirectory.org/browserecord.php?-action=browse&-recid=202
-w840706497|Calvary Baptist Church|38.1655|-79.0995|baptist||Staunton|VA|||https://www.cbcstaunton.org/
+w839997491|Marquis Memorial United Methodist Church|38.1524|-79.0903|methodist|1614 W Beverley St|Staunton|VA|24401|(540) 886-1176|https://www.marquismemorial.org/
+w840244244|Faith Baptist Church|38.1666|-79.1044|baptist|620 Essex Dr|Staunton|VA|24401|(540) 886-4519|http://fbcmattawan.org
+w840706494|Fifth Street United Brethren Church|38.1620|-79.0972|mennonite|409 G St|Staunton|VA|24401|(540) 290-6268|http://www.ubdirectory.org/browserecord.php?-action=browse&-recid=202
+w840706495|Bethany Presbyterian Church|38.1625|-79.0974|presbyterian|2501 5th St|Staunton|VA|24401|(540) 886-2448|http://www.ubdirectory.org/browserecord.php?-action=browse&-recid=202
+w840706497|Calvary Baptist Church|38.1655|-79.0995|baptist|105 Garland Dr|Staunton|VA|24401|(540) 885-5512|https://www.cbcstaunton.org/
 w840767923|Christ United Methodist Church of Staunton|38.1698|-79.0901|methodist|1512 Churchville Avenue|Staunton|VA|24401|(540) 886-7600|http://www.christumcs.org/index.html
-w840961524|Saint Paul United Methodist Church|38.1870|-79.0861|methodist||Staunton|VA|||https://stpaulsumcstaunton.org/
-w840961531|Staunton First Church of God|38.1798|-79.0882|pentecostal||Staunton|VA|||https://www.stauntonfirstchurchofgod.org/
+w840961524|Saint Paul United Methodist Church|38.1870|-79.0861|methodist|2000 Shutterlee Mill Rd|Staunton|VA|24401|(540) 886-2317|https://stpaulsumcstaunton.org/
+w840961531|Staunton First Church of God|38.1798|-79.0882|pentecostal|1850 Shutterlee Mill Rd|Staunton|VA|24401|(540) 886-5432|https://www.stauntonfirstchurchofgod.org/
 w842192291|Calvary Assembly of God Church|38.1689|-79.0765|pentecostal||Staunton|VA|||https://www.stauntonag.org/
-w842192295|Cherryvale United Methodist Church|38.1693|-79.0779|methodist||Staunton|VA|||https://www.cherryvaleumc.com/
-w848528953|Saint John United Methodist Church|38.1674|-79.0627|methodist||Staunton|VA|||https://www.stjohnsstaunton.com/
-w849368611|Staunton Church of the Brethren|38.1682|-79.0502|mennonite||Staunton|VA|||https://www.stauntonbrethren.org/
-w850508832|Mount Salem Baptist Church|38.1447|-79.0842|baptist||Staunton|VA
-w850623101|Allen Chapel Staunton African Methodist Episcopal Church|38.1488|-79.0859|methodist||Staunton|VA|||https://allenchapelstaunton.org/
-w906738428|Finley Memorial Presbyterian Church|38.0287|-79.0352|presbyterian|24 Finley Drive|Stuarts Draft|VA|24477
+w842192295|Cherryvale United Methodist Church|38.1693|-79.0779|methodist|709 Cherry Hill Dr|Staunton|VA|24401|(540) 885-0098|https://www.cherryvaleumc.com/
+w848528953|Saint John United Methodist Church|38.1674|-79.0627|methodist|1716 N Augusta St|Staunton|VA|24401|(540) 886-1500|https://www.stjohnsstaunton.com/
+w849368611|Staunton Church of the Brethren|38.1682|-79.0502|mennonite|1615 N Coalter St|Staunton|VA|24401|(540) 886-8655|https://www.stauntonbrethren.org/
+w850508832|Mount Salem Baptist Church|38.1447|-79.0842|baptist|1015 Stuart St|Staunton|VA|24401|(540) 886-3761
+w850623101|Allen Chapel Staunton African Methodist Episcopal Church|38.1488|-79.0859|methodist|936 Sudbury St|Staunton|VA|24401|(540) 886-2210|https://allenchapelstaunton.org/
+w906738428|Finley Memorial Presbyterian Church|38.0287|-79.0352|presbyterian|24 Finley Drive|Stuarts Draft|VA|24477|(540) 337-3561|http://www.finleypres.com/
 w917203662|United Brethren Church|38.4820|-79.5137|mennonite|241 Ginseng Mountain Lane|Blue Grass|VA|24413
-w967418443|Christ Lutheran Church|38.1694|-79.0504|lutheran|2807 North Augusta Street|Staunton|VA|24401|||Su 10:30
+w967418443|Christ Lutheran Church|38.1694|-79.0504|lutheran|2807 North Augusta Street|Staunton|VA|24401|(540) 885-4843|https://www.instagram.com/clcstaunton|Su 10:30
 w971857038|Faith Christian Church|38.1652|-79.0885|||Staunton|VA

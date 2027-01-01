@@ -1,178 +1,294 @@
-n12245148782|Church of the Nazarene|44.6970|-73.4753|nazarene||Plattsburgh|NY
-n12256928941|St. John‘s Episcopal Church|44.3081|-73.3524|episcopal||Willsboro|NY
+n12245148782|Church of the Nazarene|44.6970|-73.4753|nazarene|187 Broad St|Plattsburgh|NY|12901|(518) 561-1960|http://www.plattsburghnazarene.org/
+n12256928941|St. John‘s Episcopal Church|44.3081|-73.3524|episcopal|4 Church St|Willsboro|NY|12936|(518) 963-7775|http://www.stjohnsessexny.com
 n13247171342|Williston Congregational Church|44.4388|-73.0728|ucc|100 Library Lane|Williston|VT
-n13970470075|New Hope Church|44.2765|-73.9878||207 Station St.|Lake Placid|NY|||http://newhopelakeplacid.com
-n1532073527|Blessed John XXIII Newman Center (SUNY Plattsburgh)|44.6952|-73.4647|catholic||Plattsburgh|NY
-n2919306923|Lake Champlain Bible|44.0475|-73.4615|||Port Henry|NY
+n13970470075|New Hope Church|44.2765|-73.9878||207 Station St.|Lake Placid|NY|12946|(518) 523-3652|http://newhopelakeplacid.com
+n1532073527|Blessed John XXIII Newman Center (SUNY Plattsburgh)|44.6952|-73.4647|catholic|90 Broad St|Plattsburgh|NY|12901|(518) 561-7545|http://www.newmanconnection.com/locations/detail/suny-plattsburgh/blessed-john-xxiii-newman-center
+n2919306923|Lake Champlain Bible|44.0475|-73.4615|nondenom|6 Church St|Port Henry|NY|12974|(518) 546-1176
 n2919481474|Moriah Baptist|44.0558|-73.5086|baptist||Moriah|NY
 n2919517700|All Saints Catholic|44.0948|-73.5184|catholic||Mineville|NY
-n356553581|Holy Cross Church|44.5450|-73.2504|||Malletts Bay|VT
-n356554292|Saint Annes Shrine|44.9002|-73.3477|||Isle la Motte|VT
-n356554311|Saint Lukes Church|44.9818|-73.2980||353 North Main Street|Alburgh|VT
-n356554649|The Lady Chapel|44.7159|-73.3421|||Plattsburgh|VT
+n356553581|Holy Cross Church|44.5450|-73.2504|catholic|416 Church Rd|Malletts Bay|VT|05446|(802) 863-3002|https://holycross-olog.vermontcatholic.org/
+n356554292|Saint Annes Shrine|44.9002|-73.3477|catholic|92 St Annes Rd|Isle la Motte|VT|05463|(802) 928-3362|http://www.saintannesshrine.org/
+n356554311|Saint Lukes Church|44.9818|-73.2980||353 North Main Street|Alburgh|VT|05440
+n356554649|The Lady Chapel|44.7159|-73.3421||187 W Shore Rd|Plattsburgh|VT|05458
 n356555144|Monkton Church|44.2046|-73.1097|||Starksboro|VT
 n356555484|Assembly of God Christian Center|44.1857|-73.2479|pentecostal||Vergennes|VT
 n356555834|Assembly of God Christian Center|44.1648|-73.2493|pentecostal||Vergennes|VT
 n356555928|Panton Community Baptist Church|44.1489|-73.3426|baptist||Addison|VT|||||w
 n356556105|Alburgh Congregational Church|44.9759|-73.3010|ucc||Alburgh|VT
 n356556107|Amadeus Church|44.9784|-73.2999|||Alburgh|VT
-n356556123|All Saints Episcopal Church|44.4432|-73.1882|episcopal||Burlington|VT
+n356556123|All Saints Episcopal Church|44.4432|-73.1882|episcopal|1250 Spear St|Burlington|VT|05403|(802) 862-9750|http://www.allsaints16sbvt.org
 n356556129|Burlington Friends Meeting House|44.4858|-73.2019|quaker||Burlington|VT|||||w
-n356556142|Champlain Valley Baptist Church|44.5135|-73.2465|baptist||Burlington|VT||(802) 497-6573|https://champlainvalley.church|Su 10:15-12:00
-n356556151|Christ the King Church|44.4635|-73.2093|||Burlington|VT
-n356556153|Church of the Nazarene|44.4740|-73.1128|nazarene||Essex Junction|VT
+n356556142|Champlain Valley Baptist Church|44.5135|-73.2465|baptist|130 Gosse Ct|Burlington|VT|05408|(802) 497-6573|https://champlainvalley.church|Su 10:15-12:00
+n356556151|Christ the King Church|44.4635|-73.2093|catholic|136 Locust St|Burlington|VT|05401|(802) 864-0478|https://christandanthony.com
+n356556153|Church of the Nazarene|44.4740|-73.1128|nazarene|30 Morgan Pkwy|Essex Junction|VT|05495|(802) 878-8591|http://www.nazarene.org
 n356556161|Community Lutheran Church|44.4984|-73.1618|lutheran||Winooski|VT
 n356556162|Cornerstone Assembly of God Church|44.6201|-73.1241|pentecostal||Milton|VT
 n356556163|Covenant Community Church|44.5025|-73.0278|nondenom|1 Whitcomb Meadows Lane|Essex Junction|VT|05452|(802) 879-4313|https://www.jerichocovenantchurch.org/
-n356556174|Essex Alliance Church|44.5150|-73.0815|||Essex Center|VT
-n356556185|Faith United Methodist Church|44.4477|-73.1784|methodist||South Burlington|VT
+n356556174|Essex Alliance Church|44.5150|-73.0815||37 Old Stage Rd|Essex Center|VT|05452|(802) 878-8213|http://www.essexalliance.org/
+n356556185|Faith United Methodist Church|44.4477|-73.1784|methodist|899 Dorset St|South Burlington|VT|05403|(802) 863-6764|http://faithsbvt.org/
 n356556187|Federated Church|44.5112|-73.0610|||Essex Center|VT
 n356556190|First Baptist Church of Shelburne|44.3876|-73.2229|baptist||Shelburne|VT
 n356556198|Franciscan Sisters of Atonement Church|44.5092|-73.2493|||Burlington|VT
-n356556201|St. Joseph's Cathedral|44.4831|-73.2143|||Burlington|VT
+n356556201|St. Joseph's Cathedral|44.4831|-73.2143||85 Elmwood Ave|Burlington|VT|05401|(802) 863-2388|http://www.stjosephvermont.com
 n356556202|French Baptist Church|44.4954|-73.1704|baptist||Winooski|VT
 n356556207|Hearts of Fire Ministries|44.4964|-73.1904|||Winooski|VT
-n356556236|Malletts Bay Congregational Church|44.5523|-73.2457|ucc||Malletts Bay|VT
-n356556250|Mount Carmel Catholic Church|44.3170|-73.1887|catholic||Shelburne|VT
-n356556258|North Avenue Alliance Church|44.5010|-73.2380|||Burlington|VT
+n356556236|Malletts Bay Congregational Church|44.5523|-73.2457|ucc|1672 W Lakeshore Dr|Malletts Bay|VT|05446|(802) 658-9155|http://mallettsbayucc.org/
+n356556250|Mount Carmel Catholic Church|44.3170|-73.1887|catholic|2914 Spear St|Shelburne|VT|05445|(802) 425-2637|http://www.olmccharlotte.org
+n356556258|North Avenue Alliance Church|44.5010|-73.2380||901 North Ave|Burlington|VT|05408|(802) 864-0501|http://www.northave.org/
 n356556291|Saint Jean Baptist Church|44.4606|-73.2207|baptist||Burlington|VT
-n356556295|Saint Mark Church|44.5095|-73.2488|||Burlington|VT
+n356556295|Saint Mark Church|44.5095|-73.2488|catholic|1251 North Ave|Burlington|VT|05408|(802) 864-7686|http://www.stmarksvt.com
 n356556298|Saint Pius X Church|44.5100|-73.0561|catholic|20 Jericho Road|Essex|VT|05452|(802) 878-5997|https://www.saintpiusx.net/
-n356556347|United Church of Westford|44.6113|-73.0133|||Westford|VT
+n356556347|United Church of Westford|44.6113|-73.0133||21 Brookside Rd|Westford|VT|05494|(802) 559-0639
 n356556348|Unity Church of Vermont|44.4634|-73.1187|||Taft Corners|VT
 n356556373|Maranatha Christian Church|44.4476|-73.1273|||Taft Corners|VT
-n356557149|Church of the Nativity|44.9217|-73.1190|||Swanton|VT
-n356557191|First Baptist Church|44.8137|-73.0818|baptist||Saint Albans|VT
-n356557193|First Congregational Church|44.8112|-73.0810|ucc||Saint Albans|VT
+n356557149|Church of the Nativity|44.9217|-73.1190|catholic|65 Canada St|Swanton|VT|05488|(802) 868-4262|http://nativitystlouis.com/
+n356557191|First Baptist Church|44.8137|-73.0818|baptist|29 Congress St|Saint Albans|VT|05478|(802) 524-3529|http://www.fbcstalbansvt.com/
+n356557193|First Congregational Church|44.8112|-73.0810|ucc|27 Church St|Saint Albans|VT|05478|(802) 524-4555|http://www.firstcongregationalstalbans.org/
 n356557195|First Congregational Church|44.9170|-73.1229|ucc||Swanton|VT
-n356557225|Holy Angels Church|44.8114|-73.0929|||Saint Albans|VT
+n356557225|Holy Angels Church|44.8114|-73.0929|catholic|247 Lake St|Saint Albans|VT|05478|(802) 524-4038|https://vermontcatholic.org
 n356557244|Milton Baptist Fellowship Church|44.7953|-73.0804|baptist||Saint Albans|VT
-n356557250|Nazarene Church|44.8025|-73.0704|nazarene||Saint Albans|VT
+n356557250|Nazarene Church|44.8025|-73.0704|nazarene|127 Upper Welden St|Saint Albans|VT|05478|(802) 524-5386|http://www.cvcotn.org
 n356557287|Saint Johns Episcopal Church|44.9299|-73.0483|episcopal||Highgate Center|VT
-n356557288|Saint Louis Church|44.9385|-73.0466|||Highgate Center|VT
-n356557290|Saint Lukes Episcopal Church|44.8104|-73.0819|episcopal||Saint Albans|VT
+n356557288|Saint Louis Church|44.9385|-73.0466|catholic|222 Lamkin St|Highgate Center|VT|05459|(802) 868-7034|https://nativitystlouis.com
+n356557290|Saint Lukes Episcopal Church|44.8104|-73.0819|episcopal|8 Bishop St #1639|Saint Albans|VT|05478|(802) 524-6212|http://www.stlukesepiscopalvt.com/
 n356557293|Saint Marys Parish Church|44.8100|-73.0804|||Saint Albans|VT
-n356557296|Saint Pauls United Methodist Church|44.8111|-73.0818|methodist||Saint Albans|VT
+n356557296|Saint Pauls United Methodist Church|44.8111|-73.0818|methodist|11 Church St|Saint Albans|VT|05478|(802) 524-5632|https://saintpaulsvt.churchtrac.com/
 n357550770|Brookfield Church|44.2945|-73.4487|||Willsboro|NY
 n357559698|First Church|44.9575|-73.6388|||Mooers|NY
-n357564959|Holy Angels Church|44.8900|-73.6549|||Altona|NY
+n357564959|Holy Angels Church|44.8900|-73.6549|catholic|524 Devils Den Rd|Altona|NY|12910|(518) 236-5848
 n357583586|Saint Alexis Church|44.7939|-73.6601|||Plattsburgh|NY|||||w
-n357583729|Saint Anns Church|44.9586|-73.6382|||Mooers|NY
-n357583971|Saint Bernards Church|44.7339|-73.9090|||Ellenburg Center|NY
-n357584753|Saint James Minor Church|44.6987|-73.6354|||Plattsburgh|NY
+n357583729|Saint Anns Church|44.9586|-73.6382|catholic|3066 US-11|Mooers|NY|12959|(518) 236-5632
+n357583971|Saint Bernards Church|44.7339|-73.9090||12 Church Pond Rd|Ellenburg Center|NY|12952|(518) 735-4357|http://stbernardschurch3.placeweb.site
+n357584753|Saint James Minor Church|44.6987|-73.6354|catholic|26 Church Rd|Plattsburgh|NY|12918|(518) 293-7026|http://stjamesoneonta.org
 n357585422|Saint Josephs Church|44.3193|-73.3495|||Willsboro|NY
-n357585428|Saint Josephs Church|44.9480|-73.4109|||Rouses Point|NY
+n357585428|Saint Josephs Church|44.9480|-73.4109||74 Mason Rd|Rouses Point|NY|12919|(518) 298-8619|https://stpatricksrpny.org
 n357585432|Saint Josephs Church|44.9661|-73.5843|||Mooers|NY
 n357585707|Saint Louis de France Church|44.8939|-73.5474|||Mooers|NY
 n357586827|Saint Patricks Church|44.5657|-73.6234|||Peru|NY
 n357594231|Valcour Chapel|44.6023|-73.4732|||Plattsburgh|NY
-n357595561|Turnpike Wesleyan Church|44.7333|-73.5432|methodist||Plattsburgh|NY
-n357598166|Zion Church|44.6073|-73.6606|||Plattsburgh|NY
-n357630221|Trinity Episcopal Church|44.6989|-73.4526|episcopal||Plattsburgh|NY
+n357595561|Turnpike Wesleyan Church|44.7333|-73.5432|methodist|2224 Military Turnpike|Plattsburgh|NY|12901|(518) 566-8764|http://www.turnpikewesleyan.com/
+n357598166|Zion Church|44.6073|-73.6606||954 Peasleeville Rd|Plattsburgh|NY|12985|(518) 293-7123
+n357630221|Trinity Episcopal Church|44.6989|-73.4526|episcopal|18 Trinity Pl|Plattsburgh|NY|12901|(518) 561-2244|https://www.trinitychurchplattsburgh.org/
 n357630224|Saint John's Roman Catholic Church|44.6955|-73.4546|catholic||Plattsburgh|NY
 n357630227|Salvation Army|44.6766|-73.4597|salvation|4804 South Catherine Street|Plattsburgh|NY|12901|(518) 561-2951|||w
-n357630231|First Presbyterian Church|44.6972|-73.4544|presbyterian||Plattsburgh|NY
-n357630234|First Baptist Church|44.6981|-73.4552|baptist||Plattsburgh|NY
-n357630253|Saint Poerre French Roman Catholic Church|44.6994|-73.4586|catholic||Plattsburgh|NY
+n357630231|First Presbyterian Church|44.6972|-73.4544|presbyterian|34 Brinkerhoff St|Plattsburgh|NY|12901|(518) 561-3140|http://www.firstchurchplattsburgh.org/
+n357630234|First Baptist Church|44.6981|-73.4552|baptist|38 Oak St|Plattsburgh|NY|12901|(518) 563-2793|http://fbcplattsburgh.net/
+n357630253|Saint Poerre French Roman Catholic Church|44.6994|-73.4586|catholic|114 Cornelia St|Plattsburgh|NY|12901|(518) 563-1692|http://www.saintpeterschurch.org
 n357630263|Our Lady of Victory Roman Catholic Church|44.6840|-73.4603|catholic|4919 South Catherine Street|Plattsburgh|NY|12901|(518) 561-1842|https://www.olvc.org/
-n357642328|Saint James Episcopal Church|44.4397|-73.6767|episcopal||Au Sable Forks|NY
-n357642331|First Methodist Church|44.4400|-73.6772|methodist||Au Sable Forks|NY
-n357642334|Church of the Holy Name|44.4394|-73.6781|||Au Sable Forks|NY
+n357642328|Saint James Episcopal Church|44.4397|-73.6767|episcopal|14216 Nys Rte|Au Sable Forks|NY|12912|(518) 534-2540|http://stjamesausableforks.weebly.com
+n357642331|First Methodist Church|44.4400|-73.6772|methodist|2546 State Hwy 9N|Au Sable Forks|NY|12912|(518) 647-8445|http://umc.org/
+n357642334|Church of the Holy Name|44.4394|-73.6781|catholic|10 Church Ln|Au Sable Forks|NY|12912|(518) 647-8225|http://www.churchoftheholyname.com
 n363908210|Rock Point Outdoor Chapel|44.4925|-73.2482|||Burlington|VT
-n3828945762|Vermont Korean American United Methodist Church|44.4859|-73.0975|methodist|130 Maple Street|Essex Junction|VT|05452|||||ko
-n4964659706|Cavalry Baptist Church|44.4929|-73.1065|baptist|61 Main Street|Essex Junction|VT
+n3828945762|Vermont Korean American United Methodist Church|44.4859|-73.0975|methodist|130 Maple Street|Essex Junction|VT|05452|(802) 310-8161|http://www.vtkaumc.org/|||ko
+n4964659706|Cavalry Baptist Church|44.4929|-73.1065|baptist|61 Main Street|Essex Junction|VT|05452|(802) 878-8341|http://www.calvarybaptistvt.org/
 n4964659709|CityReach Church|44.4984|-73.1276||159 Pearl Street|Essex Junction|VT|05452
 n5521471932|Keeseville United Methodist Church|44.5035|-73.4809|methodist|1699 Front Street|Keeseville|NY|12944|(518) 834-7577|http://www.keesevilleharknessumc.com/
 n5521472763|Independent Baptist Church|44.5192|-73.4999|baptist|2030 Route 22|Keeseville|NY|12944|(518) 834-9620|https://www.ibck.org/
-n564519672|Trinity Episcopal Church|44.3823|-73.2261|episcopal||Shelburne|VT
-n564520008|Charlotte Congregational Church|44.3149|-73.2403|ucc||Charlotte|VT
+n564519672|Trinity Episcopal Church|44.3823|-73.2261|episcopal|5171 Shelburne Rd|Shelburne|VT|05482|(802) 985-2269|http://www.trinityshelburne.org/
+n564520008|Charlotte Congregational Church|44.3149|-73.2403|ucc|403 Church Hill Rd|Charlotte|VT|05445|(802) 425-3176|http://www.charlotteucc.org/
 n6138358249|First Congregational and Presbyterian Society Church of Westport|44.2307|-73.4590|ucc||Westport|NY
-n7096399080|St. Jude's Catholic Church|44.3277|-73.1092|catholic||Hinesburg|VT
+n7096399080|St. Jude's Catholic Church|44.3277|-73.1092|catholic|10759 Rte 116|Hinesburg|VT|05461|(802) 482-2290|https://st-jude-parish-rectory.hub.biz/
 n7383429899|St Mary's of the Lake Church|44.7215|-73.3909|catholic|1202 Cumberland Head Road|Plattsburgh|NY|12901
-r21450314|Federated Church|44.4376|-73.0674||44 North Williston Road|Williston|VT
-w101692585|Methodist Episcopal Church of Winooski|44.4912|-73.1874|methodist|24 West Allen Street|Winooski|VT
-w106101215|College Street Congregational Church|44.4769|-73.2093|ucc|265 College Street|Burlington|VT
+o101352972588711|Community Alliance Church|44.3463|-73.1041||190 Pond Rd|Hinesburg|VT|05461|(802) 482-2132|http://www.hinesburgcma.org/
+o103625157143035|Congregational Church of South Hero|44.6425|-73.3031|ucc|24 South St|South Hero|VT|05486|(802) 372-4962|https://sherochurch.org/
+o106714829163344|First Assembly of God Church|44.7047|-73.4740|pentecostal|164 Prospect Ave|Plattsburgh|NY|12901|(518) 563-5799|http://www.plattsburghag.org/
+o107024362166206|Wesleyan Church|44.9050|-73.7925|methodist|2180 Plank Rd|Altona|NY|12935|(518) 594-3902|https://www.wesleyan.org/find-a-church
+o117956175206621|Mooers Wesleyan Church|44.9689|-73.5870|methodist|149 Maple St|Mooers|NY|12958|(518) 236-5330|http://www.mooerswesleyan.com/
+o119525361252162|West Addison United Methodist Church|44.0661|-73.3821|methodist|10 Church St|Addison|VT|05491|(802) 877-3376
+o123922864045585|Cornerstone Community Church|44.6202|-73.1241|nondenom|26 Bombardier Rd|Milton|VT|05468|(802) 893-1481|http://www.cornerstonevt.org/
+o125701175461041|Dannemora Community United Methodist Church|44.7218|-73.7177|methodist|86 Clark St|Dannemora|NY|12929|(518) 492-7062|https://youtube.com/@dannemoraunitedmethodistchurch
+o127076001566274|Prospect Baptist Church of Crescent, Georgia|44.6656|-73.1289|baptist|1033 Smith Road Southeast|Milton|VT|31304|(912) 832-6372
+o127527654550870|St Mary's Church|44.9853|-73.4486|catholic|86 Church St|Champlain|NY|12919|(518) 298-8244|http://parishesonline.com/Scripts/HostedSites/Org.asp
+o127856287227201|Christ St John's Episcopal Church|44.9887|-73.4424|episcopal|18 Butternut St|Champlain|NY|12919|(518) 298-8543|http://www.episcopalchurch.org/parish/christ-st-johns-episcopal-church-champlain-ny
+o129941721301824|Church Street, Burlington VT|44.5037|-73.1793|||Colchester|VT
+o134418108699025|New Testament Church - Plattsburgh|44.6699|-73.4468||4709 US-9|Plattsburgh|NY|12901|(518) 310-1510|http://ntcplattsburgh.com/connect/
+o141193755386292|Plattsburgh House Of Prayer|44.6944|-73.4615||63 Broad St|Plattsburgh|NY|12901|(518) 314-1333|http://www.plattsburghhop.com/
+o149466911786189|St Joseph Church|44.5282|-73.1855||85 Elmwood Ave|Burlington|VT|05401|(802) 863-2388|http://www.stjosephvermont.com
+o15035099259635|Union Bible Church|44.9755|-73.3009|nondenom|102 S Main St|Alburgh|VT|05440|(802) 796-3055|http://www.unionbiblechurch.org/UBC/Union_Bible_Institute_of_Theology.html
+o150387430726929|Brooksville Advent Church|44.0646|-73.1725|||New Haven|VT|||http://en.wikipedia.org/wiki/index.html
+o153258550557477|Plattsburgh Seventh Day Adventist Church|44.6401|-73.4879|adventist|4003 State Route 22|Plattsburgh|NY|12901|(518) 561-3491|https://plattsburghny.adventistchurch.org/
+o153390077438063|Foothills Baptist Church|44.3018|-73.4019|baptist|2172 NY-22|Essex|NY|12936|(518) 963-7160
+o158241852775767|St John's Catholic Church|44.5067|-73.4863|catholic|1803 Main St|Au Sable|NY|12944|(518) 834-7100
+o162541937950071|Burlington Church of Christ|44.4780|-73.2184|churchofchrist|60 Battery St|Burlington|VT|05401|(802) 448-0806|https://www.burlingtonchurchofchrist.com/
+o165944547171123|All Souls Memorial Chapel|44.1595|-73.7952||22 St. Huberts Road|Saint Huberts|NY|12943|(518) 569-5709|https://www.allsoulssthuberts.net/
+o168948081318469|Sacred Heart Catholic Church|44.8887|-73.4333|catholic|27 Church St|Chazy|NY|12921|(518) 846-7650|https://www.sacredheartboise.org
+o170957401072881|Unity Christian Church|44.7014|-73.4564|baptist|83 Oak St|Plattsburgh|NY|12901|(518) 563-2807|https://www.youtube.com/channel/UCZTRkX-5sIaKi8UpRCcX0Eg
+o170966199185768|Vibrant Church Assemblies of God|44.4592|-73.1471|pentecostal|2025 Williston Rd|South Burlington|VT|05403|(802) 863-1396|http://www.vibrant.ch/
+o175408799677730|Roman Catholic Diocese of Burlington|44.4512|-73.1992|catholic|55 Joy Dr|South Burlington|VT|05403|(802) 658-6110|http://vermontcatholic.org/
+o177110178339842|Saint Bernard's Lyon Mountain & Saint Edmund's Ellenburg|44.8932|-73.8375||5526 State Route 11|Ellenburg Center|NY|12934|(518) 594-3907|http://www.cathcommsbse.org/
+o179408170258045|Mother Cabrini's Shrine|44.5657|-73.6233||51 Patent Rd|Peru|NY|12972|(518) 643-2435|http://www.mothercabrinishrine.org/
+o180045821012424|St Joseph Catholic Church|44.8202|-73.5143|catholic|60 W Church St|Chazy|NY|12992|(518) 493-4521|http://www.stjosephschurch.net
+o180281165150288|Rice Hill United Methodist Church|44.9186|-73.1245|methodist|23 Grand Ave|Swanton|VT|05488|(802) 868-2650|http://troyconference.org/swanton
+o186076736965676|The Peru Community Church|44.5784|-73.5282|nondenom|12 Elm St|Peru|NY|12972|(518) 643-8641|http://www.perucommunitychurch.com/
+o188253376135363|Calvary Baptist Church|44.8112|-73.1221|baptist|235 Calvary Church Rd|Leslie|GA|31764|(229) 874-5275
+o190238146894183|One Church Street Partnership|44.4803|-73.2130||1 Church St|Burlington|VT|05401|(802) 863-8510|https://www.churchadvise.com/churches/8aa6b6ae-8d7e-446b-bda9-57861c673e1c
+o190732239035959|Panton Community Church|44.1490|-73.3421|nondenom|49 Adams Ferry Rd|Panton|VT|05491|(802) 734-8573|http://www.pantonchurchvt.org/
+o190853855909941|Bible Baptist Church|44.6649|-73.4450|baptist|4635 US-9|Plattsburgh|NY|12901|(518) 563-4098|http://www.bbcplattsburgh.com/
+o197422848465596|Trinity Presbyterian Church|44.7924|-73.0966|presbyterian|350 S Main St|St Albans|VT|05478|(802) 527-7221|http://www.tpcvt.org/
+o197501935792075|Keeseville Good Shepherd Church of the Nazarene|44.5058|-73.4987|nazarene|124 Hill St|Keeseville|NY|12944|(518) 834-9408|https://keesevillechurch.org/
+o197719373499053|Georgia Plain Baptist Church|44.7208|-73.1656|baptist|1493 Stone Bridge Rd|Georgia|VT|05468|(802) 524-5348|http://www.gpbcvt.org/
+o198400512119519|Bread of Life Baptist Church|44.6463|-73.5122|baptist|792 Military Tpke|Plattsburgh|NY|12901|(518) 561-3457|http://www.breadoflifebc.org/
+o199344750905681|Redeemer Church|44.8229|-73.0814||260 N Main St|St Albans|VT|05478|(802) 527-2005|http://Redeemerchurchvt.com/
+o202057853039938|Grace United Church|44.5011|-73.2382||901 North Ave|Burlington|VT|05408||http://www.gucvt.com/
+o202552359527248|Saint Martin of Tours Inclusive Catholic Community|44.8090|-73.1387|catholic|571 Lake Rd #101|St Albans|VT|05481|(802) 332-3890|http://saintmartinoftoursvermont.org/
+o203425909898348|Northside Baptist Church|44.7863|-73.0739|baptist|1321 Fairfax Rd|St Albans|VT|05478|(802) 524-3636|https://www.youtube.com/channel/UCOpPbDhsHHJPv43Vbzv9PhQ
+o203916980677443|Old Brick Church|44.4386|-73.0729||100 Library Ln|Williston|VT|05495||http://www.town.williston.vt.us/index.asp
+o204527426111619|New Alpha Missionary Baptist Church|44.4794|-73.2106|baptist|38 S Winooski Ave|Burlington|VT|05401|(802) 355-6149
+o209390759501485|St. Philip of Jesus Church|44.3619|-73.3908|catholic|3746 Main St|Willsboro|NY|12996|(518) 963-4524|http://wewe.grainofwheat.net
+o212005673233313|Willsboro United Methodist Church|44.3609|-73.3917|methodist|3734 Main St|Willsboro|NY|12996|(518) 963-7931
+o216219597228807|Chazy Presbyterian Church|44.8877|-73.4351|presbyterian|620 Old Rte 191|Chazy|NY|12921|(518) 846-7349|http://chazypresbyterian.weebly.com/
+o219211773463149|St John The Baptist Rectory|44.5067|-73.4865|baptist|1804 Route 22|Keeseville|NY|12944|(518) 834-7100
+o219220201661394|New Life Christian Church|44.6198|-73.1217||34 Centre Dr|Milton|VT|05468|(203) 814-5048|https://www.newlifechurchvt.org/
+o21943084765589|Mooers United Methodist Church|44.9603|-73.5805|methodist|12 East St|Mooers|NY|12958|(518) 236-7129|http://www.umc.org/
+o220563637671546|The Light of the World Church|44.4689|-73.1721||65 Patchen Rd|South Burlington|VT|05403|(956) 438-8899
+o221926807925802|Essex Community Church|44.3095|-73.3514|nondenom|2306 Lake Shore Rd|Essex|NY|12936|(518) 963-7766|http://www.essexcommunitychurchny.org/
+o222963483377348|Daybreak Community Church|44.5510|-73.1660|nondenom|67 Creek Farm Plz|Colchester|VT|05446|(802) 860-7824|http://www.daybreakvermont.org/
+o224782320796753|Athiest Church|44.4385|-73.0677||67 N Williston Rd|Williston|VT|05495|(802) 363-3541|http://octopus.com/
+o227428248527912|Gillespie Stephen W Rev|44.4528|-73.4078||1017 Highland Rd|Keeseville|NY|12944|(518) 834-5432
+o228083919043678|Saranac United Methodist|44.6525|-73.7419|methodist|8 Umc Rd|Saranac|NY|12981|(518) 293-7123|http://www.unyumc.org/churches/detail/954
+o230937943679484|Burlington United Pentecostal Church|44.4879|-73.2073|pentecostal|294 N Winooski Ave Suite 126|Burlington|VT|05401|(774) 269-6553|https://www.youtube.com/@EncounterChurchVT
+o234070585519052|Peru Church of God|44.5671|-73.4541|pentecostal|130 Jabez Allen Rd|Peru|NY|12972|(518) 643-2053|http://peruchurchofgod.org/
+o236072711327069|Westport bible church|44.2100|-73.5035|nondenom|24 Youngs Rd|Westport|NY|12993|(518) 962-8247|http://www.westportbiblechurch.org
+o236835844291807|Our Lady Of The Adirondacks|44.8812|-73.8979|catholic|7270 Star Rd|Ellenburg|NY|12934|(518) 594-3253|http://www.ourladyoftheadirondacks.com/
+o237395359416610|God's Little Brown Church|44.8874|-73.2790||17 VT-129|Alburgh|VT|05440|(802) 782-9384|https://glbcvt.weebly.com/
+o23932972543680|Faith Baptist Church of Whallonsburg|44.2633|-73.4042|baptist|1575 NY-22|Essex|NY|12936|(518) 569-7753|http://fbcwhallonsburg.org/
+o241274128710822|Calvary Baptist Church|44.3919|-73.7872|baptist|6065 NY-86 Scenic|Wilmington|NY|12997|(518) 946-2482|http://www.wilmingtoncbc.com/
+o244388398375323|Plattsburg Church of Christ|44.6887|-73.4763|churchofchrist|77 Cogan Ave|Plattsburgh|NY|12901|(518) 563-2970|https://plattsburghchurch.com/
+o245547932871402|St. Augustine Church|44.5823|-73.5249||3035 N Main St|Peru|NY|12972|(518) 643-2435|http://www.peruparish.org/
+o249773170879944|Moriah United Methodist Church|44.0465|-73.5030|methodist|639 Tarbell Hill Rd|Moriah|NY|12960|(518) 546-3375|https://m.youtube.com/channel/UC2A6pQggz7_yaDzewN89ihA
+o252038732212408|Immaculate Heart of Mary Roman Catholic Church|44.4409|-73.0832|catholic|7415 Williston Rd|Williston|VT|05495|(802) 878-4513|http://ihm-williston.org
+o25290169232180|Seventh-Day Adventist Church|44.1293|-73.0511|adventist|839 Rockydale Rd|Bristol|VT|05443|(802) 453-4712
+o25528443269441|Ellenburg United Methodist Church|44.8644|-73.8936|methodist|5 Church St|Ellenburg Center|NY|12934||http://www.umcellenburg.org/
+o258070255870877|Crosspoint Church|44.4502|-73.1214||237 Commerce St|Williston|VT|05495|(802) 343-9571|http://crosspointvt.org/
+o262805297241298|Wilmington Church of the Nazarene|44.3885|-73.8139|nazarene|5784 NY-86 Scenic|Wilmington|NY|12997|(518) 946-7708|http://www.nazarene.org
+o263861595853003|Episcopal Diocese of Vermont|44.4965|-73.2402|episcopal|5 Rock Point Rd|Burlington|VT|05408|(802) 863-3431|https://linktr.ee/diovtComms
+o264158488909602|St. Timothy Anglican Church|44.4743|-73.1128|episcopal|30 Morgan Pkwy|Williston|VT|05495|(802) 373-8125|http://sttimothyburlington.org/
+o265707116620700|Willsboro UCC/Congregational Church|44.3614|-73.3911|ucc|3199 Main Street|Willsboro|NY|12996|(518) 963-4048
+o270409165598287|St Albans VT Champlain Valley|44.8027|-73.0707||127 Upper Welden St|St Albans|VT|05478|(802) 524-5386|http://www.cvcotn.org/wp_cvcotn
+o27199638125120|Agape Community Church|44.4690|-73.1728|nondenom|1 Executive Dr|South Burlington|VT|05403|(802) 448-0655|http://www.burlingtonagape.org
+o272515064266752|Church at the Well|44.4774|-73.2198||60 Lake St|Burlington|VT|05401|(802) 238-0399|http://www.wellchurchvt.com/
+o274609748460461|Saint Alexander's Church|44.6928|-73.5622|catholic|1 Church St|Morrisonville|NY|12962|(518) 561-5039|http://www.stalexanders.org
+o274826813094862|Living Water Baptist Church|44.9906|-73.4544|baptist|9 Locust St|Champlain|NY|12919|(518) 298-4358
+o276141084037805|The Rock Of Greater Burlington|44.4407|-73.1505||73 Thompson St|South Burlington|VT|05403|(802) 864-6516|http://www.therockofgreaterburlington.com
+o276924353470308|High Banks Seventh Day Adventist Church|44.6234|-73.9106|adventist|918 Standish Rd|Saranac|NY|12981|(518) 293-6440|http://www.adventist.org/
+o278680279340846|Front Street Fellowship|44.5044|-73.4803||1724 Front St|Chesterfield|NY|12944|(518) 834-0131|http://www.frontstreetfellowship.org/
+o279725573272359|St Joseph Church|44.6806|-73.5063|catholic|1349 Military Turnpike|Plattsburgh|NY|12901|(518) 563-6301|http://www.sjoutreach.org/
+o280216053172224|St. Andrew's Episcopal Church|44.5389|-73.2452|episcopal|1063 Prim Rd|Colchester|VT|05446|(802) 658-0533|http://standrewsvt.org/
+o281205041105944|Cross Life Church|44.1857|-73.2478||1759 US-7|Ferrisburgh|VT|05456|(802) 877-3903|http://crosslifechurchvt.org/
+o281372214444333|RCCG Vermont|44.5077|-73.1480||120 Hegeman Ave|Colchester|VT|05446|(888) 400-0166
+o29546487540932|Mosaic Church|44.6983|-73.6307|methodist|2083 State Rte 3|Cadyville|NY|12918|(518) 293-7149|http://www.mosaicny.church/
+o31929238656845|Swanton Christian Church|44.9173|-73.1242||7 Academy St|Swanton|VT|05488|(802) 868-5826|https://swantonchristianchurch.myportfolio.com/
+o32831766698632|Unity Church Of Vermont|44.4929|-73.1079||56 Main St|Essex Junction|VT|05452|(802) 288-9265
+o40097586244878|Essex Center United Methodist Church|44.5113|-73.0611|methodist|119 Center Rd|Essex|VT|05452|(802) 878-8304|http://www.essexumc.com/
+o4013697228659|United Church of Christ|44.2151|-73.5920|ucc|7580 Court St|Elizabethtown|NY|12932|(518) 873-6822|http://www.ucc.org
+o40448298225440|Rock Church|44.7899|-73.0740||1091 Fairfax Rd|St Albans|VT|05478|(802) 524-9644|https://www.therockvt.com/
+o41615422738645|Lutheran Church of The Redeemer|44.6864|-73.4726|lutheran|10 Adirondack Ln|Plattsburgh|NY|12901|(518) 561-5255|http://Plattsburghredeemer.com/
+o50568214398029|Church of the Good Shepherd|44.2134|-73.5937||16 Williams St|Elizabethtown|NY|12932|(518) 873-2509|http://churchofthegoodshepherd66.placeweb.site/
+o54479232724742|Kingdom Life Vermont|44.4741|-73.1127||30 Morgan Pkwy|Williston|VT|05495|(802) 448-8042|http://kingdomlifevermont.com/
+o54976421061265|Whiteface Community United Methodist Church|44.3887|-73.8154|methodist|1169 Haselton Rd|Wilmington|NY|12997|(518) 946-7757|https://www.facebook.com/WhitefaceUMC
+o57506409786284|Dwell Missional Church|44.4786|-73.2106||21 Buell St|Burlington|VT|05401|(802) 503-5943
+o5865520828043|North Country Alliance Church|44.6684|-73.4562||7 Northern Ave|Plattsburgh|NY|12903|(518) 324-5430|http://northcountryalliance.com/
+o596128985839|Cathedral of the Immaculate Conception|44.4799|-73.2153||20 Pine St|Burlington|VT|05401|(802) 658-4333|http://vermontcatholic.org
+o60620088152778|Alto Refugio-IDDPMI|44.5376|-73.2502||127 Porters Point Rd|Colchester|VT|05446
+o64581214351284|Mountain Meadows Christian Center|44.0765|-73.5069||59 Harmony Rd|Mineville|NY|12956|(518) 942-8031
+o66681629713079|Immaculate Conception Church|44.5008|-73.4814|catholic|1660 Spring St|Chesterfield|NY|12944|(518) 834-2070
+o69662214211818|St. Albans VT SDA Church|44.8119|-73.0817|adventist|55 Hampton Ln|St Albans|VT|05478|(802) 585-5357|http://saintalbanssda.org/
+o70671828786372|New Life Baptist CV|44.4522|-73.1647|baptist||South Burlington|VT||(717) 870-4130|http://newlifecv.org/
+o71329883957321|Ascension Lutheran Church (ELCA)|44.4210|-73.2063|lutheran|95 Allen Rd|South Burlington|VT|05403|(802) 862-8866|http://www.youtube.com/@alcvt
+o7693099259705|Trinity Baptist Church|44.4669|-73.1095|baptist|300 Trinity Dr|Williston|VT|05495|(802) 878-8118|http://tbcvt.org/
+o78393061875849|Champlain Valley Baptist Church|44.4718|-73.1867|baptist|870 Williston Rd|South Burlington|VT|05403
+o79453211631679|St Amadeus Parish Ctr|44.9858|-73.2991||30 N Main St|Town of Alburgh|VT|05440|(802) 796-6000
+o80954372738298|Lighthouse Baptist Church|44.3324|-73.1090|baptist|90 Mechanicsville Rd|Hinesburg|VT|05461|(802) 482-2588|http://lbcvt.homestead.com/
+o81383047879288|St Joseph's Church|44.7195|-73.7233|catholic|179 Smith St|Dannemora|NY|12929|(518) 492-7118|http://www.northcountrycatholic.org
+o82476829183465|Church of the Assumption Redford, NY & St. Joseph’s Church Dannemora, NY|44.6093|-73.8017||78 Clinton St|Saranac|NY|12978|(518) 293-5168
+o86253203519270|Faith First Church|44.6976|-73.4489||83 Bridge St|Plattsburgh|NY|12903
+o9192988781436|Connect Church|44.3892|-73.2219||127 Webster Rd|Shelburne|VT|05482|(802) 444-8898|https://linktr.ee/connectvermont
+o96078965000195|Ignite Church|44.4491|-73.1244||1037 S Brownell Rd|Williston|VT|05495|(802) 862-2108|http://www.ignitechurchvt.com/
+o99130670111909|First Presbyterian Church|44.9931|-73.3695|presbyterian|52 Washington Ave|Rouses Point|NY|12979|(518) 297-6529|http://www.rousespointchurch.org/
+r21450314|Federated Church|44.4376|-73.0674||44 North Williston Road|Williston|VT|05495|(802) 878-5792|http://www.steeple.org/
+w101692585|Methodist Episcopal Church of Winooski|44.4912|-73.1874|methodist|24 West Allen Street|Winooski|VT|05404|(802) 655-7371|https://www.winooskiunitedmethodistchurch.org/home.html
+w106101215|College Street Congregational Church|44.4769|-73.2093|ucc|265 College Street|Burlington|VT|05401|(802) 864-7704|http://www.collegestreetchurch.org/
 w1100968563|South Starksboro Friends Meeting House|44.1676|-73.0144|quaker|430 Dan Sargent Road|Bristol|VT|05443
-w1100969373|Union Church|44.0926|-73.1089|||Bristol|VT
-w1101348923|Holy Trinity Episcopal Church|44.9173|-73.1238|episcopal|38 Grand Avenue|Swanton|VT|05488||https://holytrinityswanton.org/
-w1158055195|Saint Ann Church|44.6389|-73.1087|catholic|41 Main Street|Milton|VT|05468
-w1158955658|United Church of Milton|44.6387|-73.1079||51 Main Street|Milton|VT|05468
+w1100969373|Union Church|44.0926|-73.1089||River Rd @ St E|Bristol|VT|05472||http://en.wikipedia.org/wiki/index.html
+w1101348923|Holy Trinity Episcopal Church|44.9173|-73.1238|episcopal|38 Grand Avenue|Swanton|VT|05488|(802) 868-7185|https://holytrinityswanton.org/
+w1158055195|Saint Ann Church|44.6389|-73.1087|catholic|41 Main Street|Milton|VT|05468|(802) 893-2487|http://www.stannmilton.com/
+w1158955658|United Church of Milton|44.6387|-73.1079||51 Main Street|Milton|VT|05468|(802) 893-4388|http://www.unitedchurchofmilton.org/
 w1175484607|Immaculate Conception (St Mary's)|44.8100|-73.0809|catholic|45 Fairfield Street|Saint Albans|VT
 w117616004|Faith Baptist Church|44.4935|-73.1855|baptist|28 Platt Street|Winooski|VT
 w1182604191|Saint Josephs Church|44.7188|-73.2958||185 U.S. Route 2|Grand Isle|VT
-w1272614517|Redeming Grace Church|44.6919|-73.1125||164 Ballard Road|Milton|VT|05468||https://www.rgcvt.org/|Su 10:30
+w1272614517|Redeming Grace Church|44.6919|-73.1125||164 Ballard Road|Milton|VT|05468|(802) 891-4213|https://www.rgcvt.org/|Su 10:30
 w1272711066|Ascension Church|44.7182|-73.1136|catholic|3157 Ethan Allen Highway|Saint Albans|VT|05478|(802) 849-6205|https://www.stlukevt.org/|Su 08:30
 w1272723317|Saint Luke's Church|44.6718|-73.0146|catholic|9 Huntville Road|Fairfax|VT|05454|(802) 849-6205|https://www.stlukevt.org|Su 10:30
-w133278620|Saint Eustace Episcopal Church|44.2899|-73.9857|episcopal|2450 Main Street|Lake Placid|NY|12946
-w1355079995|Chapel of Saint Augustine|44.4718|-73.1973|catholic|390 South Prospect Street|Burlington|VT|05405
+w133278620|Saint Eustace Episcopal Church|44.2899|-73.9857|episcopal|2450 Main Street|Lake Placid|NY|12946|(518) 523-2564|http://www.sainteustace.church/
+w1355079995|Chapel of Saint Augustine|44.4718|-73.1973|catholic|390 South Prospect Street|Burlington|VT|05405|(802) 862-8403|https://linktr.ee/UVMCatholicCenter
 w1355385933|Interfaith Chapel|44.4712|-73.1975|||Burlington|VT
 w140871553|United Methodist Church of Isle La Motte|44.8769|-73.3376|methodist|67 Church Street|Isle La Motte|VT|05463||https://champlainislandsumcworship.org/
-w1481120680|Saint Lawrence Catholic Church|44.4967|-73.1313|catholic|150 West Street|Essex Junction|VT
-w152967486|Community Bible Church|44.4591|-73.1472|nondenom|2025 Williston Road|South Burlington|VT
-w166149260|Saint Pauls Cathedral Episcopal Church|44.4799|-73.2185|episcopal|2 Cherry Street|Burlington|VT|05401||https://www.stpaulscathedralvt.org/
+w1481120680|Saint Lawrence Catholic Church|44.4967|-73.1313|catholic|150 West Street|Essex Junction|VT|05452|(802) 878-5331|https://www.hfslvt.org/contact-us-1
+w152967486|Community Bible Church|44.4591|-73.1472|nondenom|2025 Williston Road|South Burlington|VT|05403|(802) 863-1396|http://www.communitybiblechurch.ws
+w166149260|Saint Pauls Cathedral Episcopal Church|44.4799|-73.2185|episcopal|2 Cherry Street|Burlington|VT|05401|(802) 864-0471|https://www.stpaulscathedralvt.org/
 w201646655|Howard Mortuary Chapel|44.4924|-73.2292||435 North Avenue|Burlington|VT
 w201647290|Mount Saint Marys Convent|44.4833|-73.1980|catholic|100 Mansfield Avenue|Burlington|VT
-w201650903|First United Methodist Church|44.4788|-73.2105|methodist|21 Buell Street|Burlington|VT|05401
-w201651939|Co-Cathedral of Saint Joseph|44.4832|-73.2146|catholic|29 Allen Street|Burlington|VT|05401
-w201652462|Saint Anthony Church|44.4552|-73.2144|catholic|305 Flynn Avenue|Burlington|VT|||https://christandanthony.com/||w
-w201653432|First Congregational Church|44.4795|-73.2105|ucc|38 South Winooski Avenue|Burlington|VT
-w201654174|First Church of Christ Scientist|44.4685|-73.2079||420 South Union Street|Burlington|VT
-w201655889|Dormition of the Mother of God|44.4638|-73.2068|orthodox|600 South Willard Street|Burlington|VT||(802) 862-2155|https://www.gocvt.org/
-w222239816|St. John Vianney Catholic Church|44.4625|-73.1701|catholic|160 Hinesburg Road|South Burlington|VT|||https://www.stjohnvianneyvt.org/
+w201650903|First United Methodist Church|44.4788|-73.2105|methodist|21 Buell Street|Burlington|VT|05401|(802) 862-1151|http://umcburlington.com/
+w201651939|Co-Cathedral of Saint Joseph|44.4832|-73.2146|catholic|29 Allen Street|Burlington|VT|05401|(802) 658-4333|https://stjosephcathedralvt.org
+w201652462|Saint Anthony Church|44.4552|-73.2144|catholic|305 Flynn Avenue|Burlington|VT|05401|(802) 862-5784|https://christandanthony.com/||w
+w201653432|First Congregational Church|44.4795|-73.2105|ucc|38 South Winooski Avenue|Burlington|VT|05401|(802) 862-5010|http://www.firstchurchburlington.org/
+w201654174|First Church of Christ Scientist|44.4685|-73.2079||420 South Union Street|Burlington|VT|05401|(802) 864-4709|https://christianscienceburlington.org
+w201655889|Dormition of the Mother of God|44.4638|-73.2068|orthodox|600 South Willard Street|Burlington|VT|05401|(802) 862-2155|https://www.gocvt.org/
+w222239816|St. John Vianney Catholic Church|44.4625|-73.1701|catholic|160 Hinesburg Road|South Burlington|VT|05403|(802) 864-4166|https://www.stjohnvianneyvt.org/
 w235381046|Ira Allen Chapel|44.4798|-73.1990|nondenom|26 University Place|Burlington|VT|||https://www.uvm.edu/campus/iraallen/iraallenhistory.html
 w242779267|Monkton Friends Methodist Church|44.2568|-73.1246|methodist|78 Monkton Ridge|North Ferrisburg|VT|05473
-w297413731|Saint Francis Xavier Church|44.4967|-73.1870|catholic|3 Saint Peter Street|Winooski|VT|05404||https://sfxchurch.org/
-w324876434|Saint Agnes Catholic Church|44.2919|-73.9878|catholic|2338 Saranac Avenue|Lake Placid|NY|12946
-w325092186|Lake Placid Baptist Church|44.2938|-73.9912|baptist|2253 Saranac Avenue|Lake Placid|NY|12946||https://lakeplacidchurch.com
-w325113759|Mountain View Bible Church|44.2759|-73.9815|nondenom|6067 Sentinel Road|Lake Placid|NY|12946
+w297413731|Saint Francis Xavier Church|44.4967|-73.1870|catholic|3 Saint Peter Street|Winooski|VT|05404|(802) 655-2290|https://sfxchurch.org/
+w324876434|Saint Agnes Catholic Church|44.2919|-73.9878|catholic|2338 Saranac Avenue|Lake Placid|NY|12946|(518) 523-2200|http://www.stagneslakeplacid.com/
+w325092186|Lake Placid Baptist Church|44.2938|-73.9912|baptist|2253 Saranac Avenue|Lake Placid|NY|12946|(518) 523-2008|https://lakeplacidchurch.com
+w325113759|Mountain View Bible Church|44.2759|-73.9815|nondenom|6067 Sentinel Road|Lake Placid|NY|12946|(518) 523-2484|http://mtviewbible.org/
 w341797592|Saint Stephen Church|44.4934|-73.1834|||Winooski|VT|||||w
-w372177604|Saint Catherine of Siena Church|44.3776|-73.2268|catholic|92 Church Street|Shelburne|VT
-w372177605|Shelburne Methodist Church|44.3777|-73.2279|methodist|30 Church Street|Shelburne|VT|05482
-w372279550|Congregational Church of Middlebury|44.0152|-73.1673|ucc|2 Main Street|Middlebury|VT|05753
-w372279551|Saint Mary's Church|44.0110|-73.1752|catholic|292 College Street|Middlebury|VT|05753
-w378065602|United Methodist Church|44.0167|-73.1668|methodist|43 North Pleasant Street|Middlebury|VT|05753
-w423821816|Vergennes Congregational Church|44.1659|-73.2534|ucc|30 South Water Street|Vergennes|VT
+w372177604|Saint Catherine of Siena Church|44.3776|-73.2268|catholic|92 Church Street|Shelburne|VT|05482|(802) 985-2373|http://www.shelburnecatholic.org
+w372177605|Shelburne Methodist Church|44.3777|-73.2279|methodist|30 Church Street|Shelburne|VT|05482|(802) 985-3981
+w372279550|Congregational Church of Middlebury|44.0152|-73.1673|ucc|2 Main Street|Middlebury|VT|05753|(802) 388-7634|http://www.midducc.org/
+w372279551|Saint Mary's Church|44.0110|-73.1752|catholic|292 College Street|Middlebury|VT|05753|(802) 388-4444|http://vermontcatholic.org
+w378065602|United Methodist Church|44.0167|-73.1668|methodist|43 North Pleasant Street|Middlebury|VT|05753|(802) 388-2510|http://www.middleburyumc.org
+w423821816|Vergennes Congregational Church|44.1659|-73.2534|ucc|30 South Water Street|Vergennes|VT|05491|(802) 877-2435|http://www.vergennesucc.org/
 w477546089|United Methodist Church|44.7226|-73.2956|methodist|12 Hyde Road|Grand Isle|VT|05458
-w477546114|Saint Rose of Lima Church|44.6620|-73.3229||503 U.S. Route 2|South Hero|VT
-w488518743|Saint John the Baptist|44.6956|-73.4546|catholic|18 Broad Street|Plattsburgh|NY|12901
+w477546114|Saint Rose of Lima Church|44.6620|-73.3229||503 U.S. Route 2|South Hero|VT|05486|(802) 372-4092|http://www.vermontparishes.org/parishes/
+w488518743|Saint John the Baptist|44.6956|-73.4546|catholic|18 Broad Street|Plattsburgh|NY|12901|(518) 563-0730|http://www.holycrosspbg.org/
 w514523021|Saint Joseph Church|44.8789|-73.3372|catholic|23 Saint Joseph's Lane|Isle La Motte|VT|05463|(802) 796-3481|https://ourladyofthelake.vermontcatholic.org/
 w545371938|Community Lutheran Church|44.4654|-73.1621|lutheran|1560 Williston Road|South Burlington|VT|05403|(802) 864-5537|https://communitylutheranvt.wpcomstaging.com|Su 09:30
-w548774900|Saint James Episcopal Church|44.4974|-73.1154|episcopal|4 Saint James Place|Essex Junction|VT|05452
-w550175815|Saint Peter's Catholic Church|44.1649|-73.2503|catholic|83 South Maple Street|Vergennes|VT|05491||https://www.stpetersvt.com/
-w550177781|Champlain Valley Christian Reformed Church|44.1632|-73.2373|reformed|73 Church Street|Vergennes|VT|05491|||Su 10:00-11:00,19:00-20:00
-w551051287|Vergennes United Methodist Church|44.1682|-73.2507|methodist|129 Main Street|Vergennes|VT|05491|(802) 877-3376
+w548774900|Saint James Episcopal Church|44.4974|-73.1154|episcopal|4 Saint James Place|Essex Junction|VT|05452|(802) 878-4014|http://www.stjamesvt.org/
+w550175815|Saint Peter's Catholic Church|44.1649|-73.2503|catholic|83 South Maple Street|Vergennes|VT|05491|(802) 877-2367|https://www.stpetersvt.com/
+w550177781|Champlain Valley Christian Reformed Church|44.1632|-73.2373|reformed|73 Church Street|Vergennes|VT|05491|(802) 877-2500|http://www.cvcrc.net/|Su 10:00-11:00,19:00-20:00
+w551051287|Vergennes United Methodist Church|44.1682|-73.2507|methodist|129 Main Street|Vergennes|VT|05491|(802) 877-3376|http://www.vergennesumc.org
 w552470870|New Haven United Reformed Church|44.0721|-73.1727|reformed|1660 Ethan Allen Highway|New Haven|VT|05472|(802) 388-1345|http://nhurc.org/
-w608724304|First Baptist Church|44.1344|-73.0797|baptist|8 Park Place|Bristol|VT|05443|||Su 10:15-11:15
+w608724304|First Baptist Church|44.1344|-73.0797|baptist|8 Park Place|Bristol|VT|05443|(802) 453-2551|http://www.firstbaptistbristolvt.com/|Su 10:15-11:15
 w608724309|Saint Ambrose Church|44.1339|-73.0806|catholic|20 West Street|Bristol|VT|05443|(802) 453-2488|http://www.saintambrosevt.org/
-w630259758|Addison Baptist Church|44.0887|-73.3029|baptist|4970 Vermont Route 22A|Vergennes|VT|05491
-w667266635|South Burlington Church of Christ|44.4619|-73.1799|churchofchrist|330 Dorset Street|South Burlington|VT
-w667345489|New King Church|44.4653|-73.1668||20 Anderson Parkway|South Burlington|VT|05403||https://www.newkingchurch.com/
+w630259758|Addison Baptist Church|44.0887|-73.3029|baptist|4970 Vermont Route 22A|Vergennes|VT|05491|(802) 759-2326
+w667266635|South Burlington Church of Christ|44.4619|-73.1799|churchofchrist|330 Dorset Street|South Burlington|VT|05403|(802) 864-7939
+w667345489|New King Church|44.4653|-73.1668||20 Anderson Parkway|South Burlington|VT|05403|(802) 391-0898|https://www.newkingchurch.com/
 w677717060|Starksboro Baptist Church|44.2249|-73.0565|baptist|2806 Vermont Route 116|Starksboro|VT|05487
-w681439613|Bristol Federated Church|44.1356|-73.0791|methodist|37 North Street|Bristol|VT|05443
-w705879812|New Haven Congregational Church|44.1229|-73.1539|ucc|91 Town Hill Road|New Haven|VT|05472|||Su 09:00-12:00
+w681439613|Bristol Federated Church|44.1356|-73.0791|methodist|37 North Street|Bristol|VT|05443|(802) 453-2321|http://bristolfederatedchurch.org
+w705879812|New Haven Congregational Church|44.1229|-73.1539|ucc|91 Town Hill Road|New Haven|VT|05472|(802) 453-3777|http://newhavencongregationalchurch.wordpress.com|Su 09:00-12:00
 w732385337|Saint Stephen's Episcopal Church|44.0141|-73.1677|episcopal|3 Main Street|Middlebury|VT|05753|(802) 388-7200|https://www.ststephensmidd.org/
 w759714043|Ferrisburgh Center United Methodist Church|44.2085|-73.2456|methodist|3323 U.S. Route 7|Ferrisburgh|VT|05456
-w759714492|North Ferrisburgh United Methodist Church|44.2591|-73.2236|methodist|227 Old Hollow Road|North Ferrisburg|VT|05473|||Su 10:00
+w759714492|North Ferrisburgh United Methodist Church|44.2591|-73.2236|methodist|227 Old Hollow Road|North Ferrisburg|VT|05473|(802) 425-2770|http://www.nfumchurch.org|Su 10:00
 w773880659|Milton Church of Christ|44.6194|-73.1203|nondenom|59 Middle Road|Milton|VT|05468|(802) 893-4825|https://miltonchurchofchrist.org/|Su 09:30; Su 11:00 "Bible study", We 19:00 "Bible study"
-w777195754|East Monkton Church|44.2046|-73.1097||405 Church Road|Bristol|VT|05443
-w794173933|Weybridge Congregational Church|44.0387|-73.2122|ucc|2790 Weybridge Road|Middlebury|VT|05753
-w808888766|First Methodist Church|44.7046|-73.4681|methodist|127 Beekman Street|Plattsburgh|NY|12901
+w777195754|East Monkton Church|44.2046|-73.1097||405 Church Road|Bristol|VT|05443|(802) 453-7575
+w794173933|Weybridge Congregational Church|44.0387|-73.2122|ucc|2790 Weybridge Road|Middlebury|VT|05753|(802) 545-2579|http://weybridgechurch.org/
+w808888766|First Methodist Church|44.7046|-73.4681|methodist|127 Beekman Street|Plattsburgh|NY|12901|(518) 563-2992|http://www.plattsburghumc.org/
 w814411242|Keene Valley Congregational Church|44.1901|-73.7870|ucc|1791 NYS Route 73|Keene Valley|NY|12943|(518) 576-4711|https://www.kvccny.com
 w814655631|Mount Moriah Presbyterian Church|44.0479|-73.4600|presbyterian|19 Church Street|Port Henry|NY|12974
 w814656790|Saint Patrick Catholic Church|44.0480|-73.4580|catholic|14 Saint Patricks Place|Port Henry|NY|12974|(718) 979-4227|https://stpatrickssi.org/
-w837409349|Grace Baptist Church|44.0134|-73.1672|baptist|62 Merchant's Row|Middlebury|VT|05753||https://www.gracebaptistmiddlebury.com/
-w837411411|Memorial Baptist Church - (American Baptist)|44.0129|-73.1661|baptist|97 South Pleasant Street|Middlebury|VT|05753|||Su 10:00-11:15
+w837409349|Grace Baptist Church|44.0134|-73.1672|baptist|62 Merchant's Row|Middlebury|VT|05753|(802) 453-3003|https://www.gracebaptistmiddlebury.com/
+w837411411|Memorial Baptist Church - (American Baptist)|44.0129|-73.1661|baptist|97 South Pleasant Street|Middlebury|VT|05753|(802) 388-7472|http://www.memorialbaptistvt.org|Su 10:00-11:15
 w838620786|St Paul's Episcopal Church|44.1685|-73.2512|episcopal|136 Main Street|Vergennes|VT|05491|(802) 877-3322|https://www.saintpaulsvergennes.org/
 w838630387|Dharma Beads|44.1710|-73.2492|catholic|72 Main Street|Vergennes|VT|05491|(802) 349-0867
 w839090988|Westport Federated Church|44.1831|-73.4332|other|7 Baybreeze Lane|Westport|NY|12993|(518) 962-8293|https://www.westportfederatedchurch.org/
 w839678043|St. Elizabeth Church|44.2115|-73.6002|catholic|8434 US Route 9|Elizabethtown|NY|12932|(518) 873-6760|https://www.wewe4.org/index.php/contact-us
-w885295020|United Church of Colchester|44.5438|-73.1489|baptist|900 Main Street|Colchester|VT|05446
-w885295029|Our Lady of Grace Church|44.5448|-73.1514|catholic|784 Main Street|Colchester|VT
-w929189806|Holy Family Catholic Church|44.4936|-73.1119|catholic|30 Lincoln Street|Essex Junction|VT|05452
+w885295020|United Church of Colchester|44.5438|-73.1489|baptist|900 Main Street|Colchester|VT|05446|(802) 879-5442|https://www.churchofcolchester.org/
+w885295029|Our Lady of Grace Church|44.5448|-73.1514|catholic|784 Main Street|Colchester|VT|05446|(802) 878-5987|http://www.cityseekr.com/colchester/practical-information/poi-our-lady-of-grace-944805.html
+w929189806|Holy Family Catholic Church|44.4936|-73.1119|catholic|30 Lincoln Street|Essex Junction|VT|05452|(802) 878-5331|http://hfslvt.org
 w938237030|Ferrisburg Community Church|44.2061|-73.2451|nondenom|41 Middlebrook Road|Ferrisburgh|VT|05456
-w949062544|First Congregational Church|44.4918|-73.1081|ucc|1 Church Street|Essex Junction|VT|||https://www.fccej.org/v5/
-w952508493|All Nations For Jesus Christ Church|44.4971|-73.1124||71 Lincoln Street|Essex Junction|VT|05452
-w970448054|Adirondack Community Church|44.2857|-73.9834|nondenom|2583 Main Street|Lake Placid|NY|12946
-w992728322|Christ Memorial Church|44.4671|-73.1122||1033 Essex Road|Williston|VT
+w949062544|First Congregational Church|44.4918|-73.1081|ucc|1 Church Street|Essex Junction|VT|05452|(802) 878-5745|https://www.fccej.org/v5/
+w952508493|All Nations For Jesus Christ Church|44.4971|-73.1124||71 Lincoln Street|Essex Junction|VT|05452|(802) 316-3318|https://www.youtube.com/channel/UCITAFApUS4xPjmOSCshWxZw
+w970448054|Adirondack Community Church|44.2857|-73.9834|nondenom|2583 Main Street|Lake Placid|NY|12946|(518) 523-3753|http://www.adkcomchurch.org/
+w992728322|Christ Memorial Church|44.4671|-73.1122||1033 Essex Road|Williston|VT|05495|(802) 878-7107|http://cmcvermont.org/contact
 w993170628|Church of God in Christ|44.4884|-73.2082|pentecostal|26 Bright Street|Burlington|VT
-w99979586|First Baptist Church|44.4778|-73.2146|baptist|81 Saint Paul Street|Burlington|VT|05401
+w99979586|First Baptist Church|44.4778|-73.2146|baptist|81 Saint Paul Street|Burlington|VT|05401|(802) 864-6515|http://www.fbcburlingtonvt.com/

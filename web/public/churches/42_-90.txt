@@ -1,382 +1,689 @@
-n10582794631|Forest City Church|42.2547|-89.0272||1280 South Alpine Road|Rockford|IL|61108
-n13249569751|Emmanuel Lutheral Mission House|42.2642|-89.0835|||Rockford|IL
-n271226168|Clarno Zion United Methodist Church|42.5185|-89.6208|methodist||Oneco|WI
+n10582794631|Forest City Church|42.2547|-89.0272||1280 South Alpine Road|Rockford|IL|61108|(815) 395-8000|https://forestcitychurch.com/
+n13249569751|Emmanuel Lutheral Mission House|42.2642|-89.0835|lutheran|920 3rd Ave|Rockford|IL|61104|(815) 963-4815|http://www.elcrockford.org/
+n271226168|Clarno Zion United Methodist Church|42.5185|-89.6208|methodist||Oneco|WI||(608) 325-2503|http://umc.org
 n3307064061|First Christian Church|42.0078|-89.3402|disciples||Oregon|IL
-n3307064062|Oregon Church of God|42.0204|-89.3520|pentecostal||Oregon|IL
+n3307064062|Oregon Church of God|42.0204|-89.3520|pentecostal|860 W Oregon Trail Rd|Oregon|IL|61061|(815) 732-6847|http://www.oregoncog.church/
 n3307064065|New Life Church of Oregon|42.0108|-89.3378|||Oregon|IL
-n3307125512|East Oregon Church of God|42.0154|-89.3171|pentecostal||Oregon|IL
-n349386282|Harvesters Church of Rock County|42.6217|-89.0815|nondenom|4138 West Cemetery Road|Janesville|WI|53548
-n354051970|Bethlehem Lutheran Church|42.2145|-89.0565|lutheran||Rockford|IL
+n3307125512|East Oregon Church of God|42.0154|-89.3171|pentecostal|107 N Daysville Rd|Oregon|IL|61061|(815) 732-2960|http://abc-coggc.org
+n349386282|Harvesters Church of Rock County|42.6217|-89.0815|nondenom|4138 West Cemetery Road|Janesville|WI|53548|(608) 755-5707|https://harvesterschurch.org
+n354051970|Bethlehem Lutheran Church|42.2145|-89.0565|lutheran|4620 20th St|Rockford|IL|61109|(815) 874-2570
 n354052003|Bethel Church|42.4290|-89.5752|||Dakota|IL
 n354052297|Black Oak Church|42.0120|-89.9371|||Chadwick|IL
 n354099631|Chapel of the Chimes|42.2789|-89.1734|||Rockford|IL
-n354102688|Ebenezer Reformed Church|42.0579|-89.2760|reformed||Oregon|IL
-n354105735|First Church of the Brethren|42.2936|-89.1723|mennonite|6909 Auburn Street|Rockford|IL|61101||https://rockfordcommunitychurch.org
+n354102688|Ebenezer Reformed Church|42.0579|-89.2760|reformed|2997 N German Church Rd|Oregon|IL|61061|(815) 732-6313|http://www.ebenezerreformed.com/
+n354105735|First Church of the Brethren|42.2936|-89.1723|mennonite|6909 Auburn Street|Rockford|IL|61101|(240) 670-4181|https://rockfordcommunitychurch.org
 n354106787|Pine Grove Church|42.3192|-89.0023|other|East Riverside Boulevard|Loves Park|IL|61114
-n354119209|Middle Creek Presbyterian Church|42.2034|-89.2791|presbyterian||Rockford|IL
-n354120948|Samuelson Road Church of the Nazarene|42.2085|-89.0540|nazarene|3183 Samuelson Road|New Milford|IL|61109|||Su 09:30-12:30
+n354119209|Middle Creek Presbyterian Church|42.2034|-89.2791|presbyterian|12473 Montague Rd|Rockford|IL|61088|(815) 335-2609|http://www.middlecreekchurch.com/
+n354120948|Samuelson Road Church of the Nazarene|42.2085|-89.0540|nazarene|3183 Samuelson Road|New Milford|IL|61109|(815) 874-2756|http://www.nazarene.org/|Su 09:30-12:30
 n354131358|Pleasant View Church|42.3170|-89.5715|||Freeport|IL
-n354135015|Prairie Dell Church|42.1706|-89.6490|||Florence|IL
+n354135015|Prairie Dell Church|42.1706|-89.6490||16032 W Coffman Rd|Florence|IL|61078|(815) 864-2448|http://www.pcusa.org
 n354136647|Sabin Church|42.2275|-89.8070|||Pearl City|IL
 n354141830|Richland Salem Church|42.4250|-89.7068|||Orangeville|IL
-n354142049|Ridott Christian Reformed Church|42.2305|-89.4533|reformed||German Valley|IL
-n354143384|Salem United Church of Christ|42.3445|-89.7790|ucc||Lena|IL
+n354142049|Ridott Christian Reformed Church|42.2305|-89.4533|reformed|8210 E Edwardsville Rd|German Valley|IL|61039|(815) 362-6601|http://www.aplaceforgrace.com/
+n354143384|Salem United Church of Christ|42.3445|-89.7790|ucc|8491 W Salem Rd|Lena|IL|61048|(815) 369-4511|http://www.ucc.org
 n354143910|Saint Thomas Church|42.2088|-89.3567|||Seward|IL
 n354144963|Saint Pauls Church|42.3175|-89.9029|||Kent|IL
 n354148121|State Line Church|42.5004|-89.4063|||Avon|WI
-n354151079|Trinity Lutheran Church|42.0503|-89.9582|lutheran||Mount Carroll|IL
+n354151079|Trinity Lutheran Church|42.0503|-89.9582|lutheran|17894 Timber Lk Rd|Mount Carroll|IL|61053|(815) 244-9339|http://www.trinitylutheranchurch.com
 n354154737|West Grove Church|42.0992|-89.5312|||Maryland|IL
-n354156023|Shepherd of the Valley Lutheran Church|42.2374|-89.0001|lutheran||Cherry Valley|IL
+n354156023|Shepherd of the Valley Lutheran Church|42.2374|-89.0001|lutheran|2715 S Mulford Rd|Cherry Valley|IL|61109|(815) 399-5503|http://www.shep61.org/
 n354157504|Yellow Creek Church|42.3059|-89.8573|||Kent|IL
 n354158962|Woodland Church|42.1272|-89.9876|||Mount Carroll|IL
-n354162901|Korean Presbyterian Church|42.2017|-89.0323|presbyterian||New Milford|IL||||||ko
+n354162901|Korean Presbyterian Church|42.2017|-89.0323|presbyterian|5512 35th St|New Milford|IL|61109|(815) 874-7778|http://rockfordlink.com/|||ko
 n354162910|Cathedral Baptist Church|42.1978|-89.0279|baptist||New Milford|IL
 n354162913|Morningside Church|42.1954|-89.0324|||New Milford|IL
 n354187010|Faith Church|42.1090|-89.2531|||Byron|IL
-n354187311|North Grove Church|42.1720|-89.5412|||Baileyville|IL
-n354187329|Forreston Grove Church|42.1164|-89.6279|||Forreston|IL
+n354187311|North Grove Church|42.1720|-89.5412||10384 W Coffman Rd|Baileyville|IL|61030|(815) 938-0050|https://tithe.ly/give
+n354187329|Forreston Grove Church|42.1164|-89.6279||7246 N Freeport Rd|Forreston|IL|61030|(815) 938-3605|http://www.forrestongrovechurch.com/
 n354210106|Grace Church|42.3670|-89.0657|||Machesney Park|IL
-n354210661|Heritage Church|42.4473|-89.0007|||Beloit|IL
-n354211248|Saint Mary Catholic Church|42.0175|-89.3321|catholic||Oregon|IL
-n354211279|Saint Paul Lutheran Church|42.0135|-89.3343|lutheran||Oregon|IL
-n354211409|Disciples United Methodist Church|42.0498|-89.4451|methodist||Mount Morris|IL
-n354211427|Evangelical Free Church|42.0475|-89.4357|||Mount Morris|IL
-n354211472|Oregon United Methodist Church|42.0131|-89.3331|methodist||Oregon|IL
+n354210661|Heritage Church|42.4473|-89.0007|baptist|12848 Willowbrook Rd|Beloit|IL|61073|(815) 389-2290|http://heritageroscoe.org/
+n354211248|Saint Mary Catholic Church|42.0175|-89.3321|catholic|301 N 4th St|Oregon|IL|61061|(815) 732-7383|http://stmaryoregon.org
+n354211279|Saint Paul Lutheran Church|42.0135|-89.3343|lutheran|114 S 5th St|Oregon|IL|61061|(815) 732-2367|http://www.stpauldixon.com
+n354211409|Disciples United Methodist Church|42.0498|-89.4451|methodist|102 Maple Ave|Mount Morris|IL|61054|(815) 734-4853|http://www.disciplesumc.org/
+n354211427|Evangelical Free Church|42.0475|-89.4357||102 S Seminary Ave|Mount Morris|IL|61054|(815) 734-4942|http://www.efcmm.org/
+n354211472|Oregon United Methodist Church|42.0131|-89.3331|methodist|200 S 4th St|Oregon|IL|61061|(815) 732-2994|http://www.oregonumc.org/
 n354211529|Crosswalk Ministries|42.0145|-89.3387|||Oregon|IL
-n354211582|First Baptist Church|42.0045|-89.3351|baptist||Oregon|IL
+n354211582|First Baptist Church|42.0045|-89.3351|baptist|505 Hill St|Oregon|IL|61061|(815) 732-2642|http://www.fbcoregon.org
 n354211617|First Presbyterian Church|42.0132|-89.3344|presbyterian||Oregon|IL
-n354218343|Church of Christ|42.4931|-89.0512|churchofchrist||Beloit|IL
-n354218347|First Pentecostal Church|42.4956|-89.0457|pentecostal||Beloit|WI
-n354223465|Bethel United Methodist Church|42.1520|-89.7390|methodist||Shannon|IL
+n354218343|Church of Christ|42.4931|-89.0512|churchofchrist|241 S Hackett St|Beloit|IL|61080|(815) 389-3374|http://www.thelordsway.com/SouthBeloitChurchofChrist
+n354218347|First Pentecostal Church|42.4956|-89.0457|pentecostal|529 Illinois St|Beloit|WI|61080|(815) 389-3192
+n354223465|Bethel United Methodist Church|42.1520|-89.7390|methodist|217 S Hickory St|Shannon|IL|61078|(815) 864-2581|http://www.bethelumcshannon.org/
 n354225139|Van Brocklin Church|42.2492|-89.7185|||Florence|IL
 n354231213|Willow United Methodist Church|42.2795|-89.9501|methodist||Kent|IL
-n354231793|Saint Stanislaus Roman Catholic Church|42.2525|-89.0962|catholic||Rockford|IL
-n354231828|Third Presbyterian Church|42.2950|-89.0796|presbyterian||Rockford|IL
-n354235509|Zion Lutheran Church|42.2613|-89.0828|lutheran||Rockford|IL
+n354231793|Saint Stanislaus Roman Catholic Church|42.2525|-89.0962|catholic|201 Buckbee St|Rockford|IL|61104|(815) 965-3913|http://www.st-stanislaus.org/
+n354231828|Third Presbyterian Church|42.2950|-89.0796|presbyterian|1221 Custer Ave|Rockford|IL|61103|(815) 962-7889|http://www.thirdpreschurch.com/
+n354235509|Zion Lutheran Church|42.2613|-89.0828|lutheran|925 5th Ave|Rockford|IL|61104|(815) 964-4609|http://www.zionrockford.com/
 n354236899|Laotian Christian Church|42.2624|-89.0781|||Rockford|IL
-n354236904|Liberty Baptist Church|42.2703|-89.1390|baptist||Rockford|IL
+n354236904|Liberty Baptist Church|42.2703|-89.1390|baptist|3500 Preston St|Rockford|IL|61102|(815) 965-5122|http://libertybaptistchurchrockford.org/
 n354236908|Kishwaukee Community Presbyterian Church|42.1642|-89.1487|presbyterian||Rockford|IL
-n354236921|Living Faith Tabernacle|42.2606|-89.0793|||Rockford|IL
+n354236921|Living Faith Tabernacle|42.2606|-89.0793||530 8th St|Rockford|IL|61104|(815) 964-8747|http://www.livingfaithtabernacle.com/
 n354236924|Lighthouse Temple Pentecostal Church|42.2365|-89.0768|pentecostal|2638 9th Street|Rockford|IL|61109|(779) 774-9128|https://www.lighthousetpc.org/|Su 10:00-12:30
 n354236929|Lincoln Wood Baptist Church|42.2853|-89.1443|baptist||Rockford|IL
 n354236937|Greater New Jerusalem Church of God in Christ|42.2667|-89.1387|pentecostal||Rockford|IL
-n354236942|Greater New Hope Baptist Church|42.2884|-89.1304|baptist||Rockford|IL
+n354236942|Greater New Hope Baptist Church|42.2884|-89.1304|baptist|4615 Auburn St|Rockford|IL|61101|(815) 963-7208|https://greater-new-hope-baptist-church-the.hub.biz
 n354236947|Greater Galilee Baptist Church|42.2659|-89.1121|baptist||Rockford|IL
-n354237168|Salem Lutheran Church|42.2503|-89.0829|lutheran||Rockford|IL
+n354237168|Salem Lutheran Church|42.2503|-89.0829|lutheran|1629 S 6th St|Rockford|IL|61104|(815) 965-5131|http://www.salemrockford.org/
 n354237181|Saint Paul Lutheran Church|42.2784|-89.0984|lutheran||Rockford|IL
 n354237189|Rock Valley Friends Meeting House|42.2789|-89.1062|quaker||Rockford|IL
-n354237197|Saints Peter and Paul Apostles Roman Catholic Church|42.2561|-89.1051|catholic||Rockford|IL
-n354237202|Pilgrim Baptist Church|42.2547|-89.1167|baptist||Rockford|IL
-n354237211|Pentecostal Church of Jesus Christ|42.3261|-89.0040|pentecostal||Machesney Park|IL
+n354237197|Saints Peter and Paul Apostles Roman Catholic Church|42.2561|-89.1051|catholic|617 Lincoln Ave|Rockford|IL|61102|(815) 962-7171|https://sspeterandpaul-rockford.org/
+n354237202|Pilgrim Baptist Church|42.2547|-89.1167|baptist|1703 S Central Ave|Rockford|IL|61102|(815) 968-4449|https://www.pilgrimbaptist.org/
+n354237211|Pentecostal Church of Jesus Christ|42.3261|-89.0040|pentecostal|5550 Windsor Rd|Machesney Park|IL|61111|(815) 282-0110|https://www.pcg.org
 n354237270|Mount Olive Baptist Church|42.2231|-89.0766|baptist||Rockford|IL
 n354237276|Miracle Temple Church of God in Christ|42.2745|-89.0958|pentecostal||Rockford|IL
 n354237282|Mount Sinai Church|42.2781|-89.1459|||Rockford|IL
-n354237310|Saint Bridget Roman Catholic Church|42.3183|-89.0534|catholic||Loves Park|IL
-n354237314|Saint Luke Missionary Baptist Church|42.2320|-89.0598|baptist||Rockford|IL
+n354237310|Saint Bridget Roman Catholic Church|42.3183|-89.0534|catholic|600 Clifford Ave|Loves Park|IL|61111|(815) 633-6311|https://www.stbridgetlovespark.org/
+n354237314|Saint Luke Missionary Baptist Church|42.2320|-89.0598|baptist|2919 19th St|Rockford|IL|61109|(815) 398-2314|https://stlukechurchonthehill.com/about-us
 n354237341|Mount Zion Assembly Church|42.2667|-89.1593|||Rockford|IL
-n354237355|North Park Covenant Church|42.3384|-89.0548|||Machesney Park|IL
-n354237361|North Second Street Freewill Baptist Church|42.3450|-89.0515|baptist||Machesney Park|IL
-n354237367|New Zion Baptist Church|42.2572|-89.1043|baptist||Rockford|IL
+n354237355|North Park Covenant Church|42.3384|-89.0548||545 Superior Ave|Machesney Park|IL|61115|(815) 633-3882|http://www.northparkcov.org
+n354237361|North Second Street Freewill Baptist Church|42.3450|-89.0515|baptist|8508 N 2nd St|Machesney Park|IL|61115|(815) 654-9651|http://www.clutchsystems.com/
+n354237367|New Zion Baptist Church|42.2572|-89.1043|baptist|604 Salter Ave|Rockford|IL|61102|(815) 964-3114|http://www.newzionrockford.com
 n354237380|New Life Fellowship Church|42.2297|-89.0859|||Rockford|IL
 n354237387|New Milford Church|42.1867|-89.0684|||New Milford|IL
 n354237400|Messiah Lutheran Church|42.2781|-89.1479|lutheran||Rockford|IL
 n354237407|Loves Park Church of God|42.3372|-89.0239|pentecostal||Machesney Park|IL
-n354237446|Jerusalem Missionary Baptist Church|42.2746|-89.1335|baptist||Rockford|IL
+n354237446|Jerusalem Missionary Baptist Church|42.2746|-89.1335|baptist|301 Klines Ave|Rockford|IL|61102|(815) 964-3572
 n354237453|Hispanicamerican Baptist Church|42.2792|-89.1215|baptist||Rockford|IL
 n354237505|New Hope Baptist Church|42.3695|-89.0379|baptist||Machesney Park|IL
 n354237531|Israel of God Church|42.2572|-89.1109|||Rockford|IL
 n354238403|Faith Lutheran Church|42.3128|-89.0973|lutheran||Rockford|IL
 n354238414|City First Church|42.2984|-89.0007|other|5950 Spring Creek Road|Rockford|IL|61104|(815) 877-8000|https://www.cityfirst.church/
 n354238421|Family Christian Fellowship Church|42.3292|-89.0976|||Loves Park|IL
-n354238428|Ephesians Missionary Baptist Church|42.2861|-89.1076|baptist||Rockford|IL
-n354238433|Faith Temple Church|42.2809|-89.1121|||Rockford|IL
+n354238428|Ephesians Missionary Baptist Church|42.2861|-89.1076|baptist|1112 Taylor St|Rockford|IL|61101|(815) 962-1203|https://ephesians-missionary-baptist-church.hub.biz/
+n354238433|Faith Temple Church|42.2809|-89.1121||1406 School St|Rockford|IL|61101|(815) 964-0330|http://faithtemplechurch.com
 n354238448|Faith Tabernacle Church|42.2183|-89.0553|||Rockford|IL
-n354238461|Faith Center|42.2134|-89.1095||4721 South Main Street|Rockford|IL|61102||https://www.rockfordfaithcenter.com/|Su 10:00-12:00
+n354238461|Faith Center|42.2134|-89.1095||4721 South Main Street|Rockford|IL|61102|(815) 964-8000|https://www.rockfordfaithcenter.com/|Su 10:00-12:00
 n354238804|Calvary Lutheran Church|42.2492|-89.0773|lutheran||Rockford|IL
 n354238817|Brooke Road United Methodist Church|42.2306|-89.0745|methodist||Rockford|IL
 n354238825|Bethel Outreach Ministries|42.2595|-89.0810|||Rockford|IL
-n354238832|Blessed Hope Bible Church|42.2292|-89.0620|nondenom||Rockford|IL
+n354238832|Blessed Hope Bible Church|42.2292|-89.0620|nondenom|3046 16th St|Rockford|IL|61109|(815) 399-1541|http://www.blessedhope.homestead.com
 n354238839|Bethany United Methodist Church|42.2617|-89.0787|methodist||Rockford|IL
-n354238877|Greater Calvary Baptist Church|42.2767|-89.1351|baptist||Rockford|IL
+n354238877|Greater Calvary Baptist Church|42.2767|-89.1351|baptist|3215 W State St|Rockford|IL|61102|(815) 962-9221|http://www.calvarybaptist.org
 n354238883|Grace Fellowship Church|42.3139|-89.0368|||Loves Park|IL
 n354238888|Gethsemane Missionary Baptist Church|42.2770|-89.1207|baptist||Rockford|IL
 n354238899|Gentle Shepherd Fellowship Church|42.2321|-89.0762|||Rockford|IL
 n354238905|Gloria Dei Lutheran Church|42.2865|-89.0249|lutheran||Rockford|IL
 n354238913|Forest Hills Evangelical Free Church|42.3071|-89.0437|||Loves Park|IL
-n354238925|Friendship General Baptist Church|42.2344|-89.0768|baptist||Rockford|IL
+n354238925|Friendship General Baptist Church|42.2344|-89.0768|baptist|2742 9th St|Rockford|IL|61109|(815) 399-2922|http://kbcrockford.org
 n354238930|Forest City Vineyard Christian Fellowship Church|42.2709|-89.0629|nondenom||Rockford|IL
-n354238936|First General Baptist Church|42.2281|-89.0654|baptist||Rockford|IL
+n354238936|First General Baptist Church|42.2281|-89.0654|baptist|3126 Marshall St|Rockford|IL|61109|(815) 398-2724|https://rockfordunitedchurch.com/index.php
 n354239006|Gethsemane Christian Church|42.2956|-89.0282||4555 Spring Creek Road|Loves Park|IL|61114|(815) 964-0252|http://www.GethsemaneChristian.org
-n354239035|First Church of God|42.3075|-89.1037|pentecostal||Rockford|IL
-n354239071|First Church of the Nazarene|42.2484|-89.0248|nazarene||Rockford|IL
+n354239035|First Church of God|42.3075|-89.1037|pentecostal|3129 Searles Ave|Rockford|IL|61101|(815) 968-7120
+n354239071|First Church of the Nazarene|42.2484|-89.0248|nazarene|4503 Charles St|Rockford|IL|61108|(815) 399-1355|http://rockfordnazarene.com
 n354239544|House of God Church|42.2706|-89.1351|||Rockford|IL
 n354239557|State Street Baptist Church|42.2666|-89.0779|baptist||Rockford|IL
-n354239732|Tabernacle Church of God in Christ|42.2622|-89.1062|pentecostal||Rockford|IL
+n354239732|Tabernacle Church of God in Christ|42.2622|-89.1062|pentecostal|1102 West St|Rockford|IL|61102|(815) 964-2732
 n354239756|Salvation Army Temple|42.2622|-89.0568|salvation||Rockford|IL
 n354239794|Sovereign Grace Baptist Church|42.2589|-89.0170|baptist||Rockford|IL
-n354239833|Centennial United Methodist Church|42.2522|-89.0733|methodist||Rockford|IL
-n354240087|Progressive Missionary Baptist Church|42.2770|-89.1482|baptist||Rockford|IL
+n354239833|Centennial United Methodist Church|42.2522|-89.0733|methodist|1503 Broadway|Rockford|IL|61104|(815) 397-2771|http://www.centennialumcrockford.com/
+n354240087|Progressive Missionary Baptist Church|42.2770|-89.1482|baptist|109 Lincoln Park Blvd|Rockford|IL|61102|(815) 965-7853
 n354240094|Twelve Gates Church of God in Christ|42.2667|-89.1407|pentecostal||Rockford|IL
-n354240106|United Faith Baptist Church|42.2859|-89.1537|baptist||Rockford|IL
-n354240117|Temple of Blessing Church of God in Christ|42.2622|-89.1168|pentecostal||Rockford|IL
+n354240106|United Faith Baptist Church|42.2859|-89.1537|baptist||Rockford|IL||(815) 964-2580
+n354240117|Temple of Blessing Church of God in Christ|42.2622|-89.1168|pentecostal|1303 Loomis St|Rockford|IL|61102|(815) 964-6530
 n354240122|Peace Evangelical Lutheran Church|42.3248|-89.0091|lutheran||Machesney Park|IL
 n354240128|Parkside Church of the Nazarene|42.3589|-89.0571|nazarene||Machesney Park|IL
 n354240385|Souls Harbor Church|42.2339|-89.0720|||Rockford|IL
 n354240411|Woodside Congregational Church|42.2411|-89.0287|ucc||Rockford|IL
-n354240416|Windsor Baptist Church|42.3250|-89.0457|baptist||Loves Park|IL
-n354240426|Woodside General Baptist Church|42.2297|-89.0595|baptist||Rockford|IL
+n354240416|Windsor Baptist Church|42.3250|-89.0457|baptist|1115 Windsor Rd|Loves Park|IL|61111|(815) 633-7688|http://www.windsorbaptistchurchil.org/
+n354240426|Woodside General Baptist Church|42.2297|-89.0595|baptist|3022 18th St|Rockford|IL|61109|(815) 229-9890|https://woodside-general-baptist-church.hub.biz/
 n354240431|Eagles Christian Fellowship Church|42.2317|-89.0862|||Rockford|IL
-n354240436|Concordia Lutheran Church|42.3331|-89.0562|lutheran||Machesney Park|IL
-n354240440|Emanuel Church of God in Christ|42.2792|-89.1254|pentecostal||Rockford|IL
+n354240436|Concordia Lutheran Church|42.3331|-89.0562|lutheran|7424 N 2nd St|Machesney Park|IL|61115|(815) 633-6450|http://concordiamp.com/
+n354240440|Emanuel Church of God in Christ|42.2792|-89.1254|pentecostal|2425 W Jefferson St|Rockford|IL|61101|(815) 963-6161
 n354240458|Emmanuel Lutheran Church|42.2639|-89.0826|lutheran||Rockford|IL
-n354240463|Memorial Baptist Church|42.2847|-89.1746|baptist||Rockford|IL
-n354240531|Calvary Memorial Church|42.3017|-89.0287|||Loves Park|IL
+n354240463|Memorial Baptist Church|42.2847|-89.1746|baptist|7007 Flora Rd|Rockford|IL|61101|(815) 968-3232|http://mbcrockford.org/
+n354240531|Calvary Memorial Church|42.3017|-89.0287||2715 N Alpine Rd|Loves Park|IL|61114|(815) 985-9729
 n354240537|Charles Street Presbyterian Church|42.2539|-89.0326|presbyterian||Rockford|IL
 n354240544|Chapelwood Evangelical Free Church|42.3099|-89.1109|||Rockford|IL
 n354240558|Christ Tabernacle Baptist Church|42.2617|-89.0929|baptist||Rockford|IL
 n354240562|Christ the Carpenter United Methodist Church|42.2620|-89.1046|methodist||Rockford|IL
-n354240568|Christ the Savior Orthodox Church|42.2292|-89.0673|orthodox||Rockford|IL
-n354240589|Church of Christ|42.2503|-89.0751|churchofchrist||Rockford|IL
-n354240594|Church of Christ|42.2261|-89.0876|churchofchrist||Rockford|IL
-n354240600|Church of God|42.2372|-89.0585|pentecostal||Rockford|IL
-n354240604|Church of the Living God|42.2675|-89.0715|||Rockford|IL
+n354240568|Christ the Savior Orthodox Church|42.2292|-89.0673|orthodox|1802 Pershing Ave|Rockford|IL|61109|(815) 398-2134|http://www.CTSRockford.org/
+n354240589|Church of Christ|42.2503|-89.0751|churchofchrist|1618 10th St|Rockford|IL|61104|(815) 397-1855|http://churchofchristinrockford.com
+n354240594|Church of Christ|42.2261|-89.0876|churchofchrist|3227 Kishwaukee St|Rockford|IL|61109|(815) 398-5386|http://church-of-christ.org
+n354240600|Church of God|42.2372|-89.0585|pentecostal||Rockford|IL||(815) 227-9133
+n354240604|Church of the Living God|42.2675|-89.0715||115 Regan St|Rockford|IL|61107|(815) 965-4114
 n354240622|Abundant Life Assembly of God Church|42.2839|-89.0829|pentecostal||Rockford|IL
 n354240626|Apostolic Mission Church|42.2314|-89.0843|pentecostal||Rockford|IL
-n354240683|Church of Christ|42.2761|-89.1265|churchofchrist||Rockford|IL
-n354240909|Berean Baptist Church|42.3025|-89.1473|baptist||Rockford|IL
-n354254319|Trinity Lutheran Church|42.1001|-89.8283|lutheran||Lanark|IL
-n354254326|Lanark United Methodist Church|42.1022|-89.8287|methodist||Lanark|IL
-n354254339|First Baptist Church|42.0970|-89.9793|baptist||Mount Carroll|IL
-n354254347|Cherry Grove Church of the Brethren|42.1450|-89.8282|mennonite||Lanark|IL
+n354240683|Church of Christ|42.2761|-89.1265|churchofchrist|112 S Henrietta Ave|Rockford|IL|61102|(815) 964-7193|http://church-of-christ.org/
+n354240909|Berean Baptist Church|42.3025|-89.1473|baptist|5626 Safford Rd|Rockford|IL|61101|(815) 962-4661
+n354254319|Trinity Lutheran Church|42.1001|-89.8283|lutheran|312 S High St|Lanark|IL|61046|(815) 493-6286|http://www.trinitylutheranchurch.com
+n354254326|Lanark United Methodist Church|42.1022|-89.8287|methodist|405 E Locust St|Lanark|IL|61046|(815) 493-6300|https://www.youtube.com/@LanarkUMC
+n354254339|First Baptist Church|42.0970|-89.9793|baptist|201 S Main St|Mount Carroll|IL|61053|(815) 244-2671
+n354254347|Cherry Grove Church of the Brethren|42.1450|-89.8282|mennonite|14395 Brethren Rd|Lanark|IL|61046|(815) 493-2642|http://www.brethren.org/church/6030-Cherry-Gro.html
 n354254359|Faith Reformed Church|42.1020|-89.8301|reformed||Lanark|IL
-n354254367|Church of the Brethren|42.0997|-89.8285|mennonite||Lanark|IL
-n354254408|Mount Carroll United Methodist Church|42.0962|-89.9785|methodist||Mount Carroll|IL
-n354254569|Winnebago United Methodist Church|42.2639|-89.2418|methodist||Winnebago|IL
-n354254575|First Presbyterian Church|42.2631|-89.2440|presbyterian||Winnebago|IL
-n354256524|Dakota Community Presbyterian Church|42.3900|-89.5282|presbyterian||Dakota|IL
+n354254367|Church of the Brethren|42.0997|-89.8285|mennonite|326 S High St|Lanark|IL|61046|(815) 493-6219|http://www.lanarkchurch.org/
+n354254408|Mount Carroll United Methodist Church|42.0962|-89.9785|methodist|216 S Main St|Mount Carroll|IL|61053|(815) 244-4342|http://westcarrollumc.org/
+n354254569|Winnebago United Methodist Church|42.2639|-89.2418|methodist|213 S Elida St|Winnebago|IL|61088|(779) 274-9921|http://www.umc.org
+n354254575|First Presbyterian Church|42.2631|-89.2440|presbyterian|208 E Winnebago St|Winnebago|IL|61088|(815) 335-2051|http://www.thewfpc.org
+n354256524|Dakota Community Presbyterian Church|42.3900|-89.5282|presbyterian|210 N Church St|Dakota|IL|61018|(815) 449-2216|http://www.pcusa.org
 n354256528|Davis United Methodist Church|42.4214|-89.4129|methodist||Davis|IL
 n354256645|Faith Assembly of God Church|42.4931|-89.9862|pentecostal||Warren|IL
 n354256662|First Baptist Church of Warren|42.4933|-89.9896|baptist||Warren|IL
-n354256673|Warren United Methodist Church|42.4933|-89.9890|methodist||Warren|IL
-n354256697|Shannon Baptist Church|42.1559|-89.7440|baptist||Shannon|IL
-n354256748|German Valley United Methodist Church|42.2150|-89.4765|methodist||German Valley|IL
-n354256759|Baileyville Baptist Church|42.1992|-89.5959|baptist||Baileyville|IL
-n354256765|Baileyville Reformed Church|42.1972|-89.5965|reformed||Baileyville|IL
-n354267274|Saint Joseph Catholic Church|42.3822|-89.8273|catholic||Lena|IL
+n354256673|Warren United Methodist Church|42.4933|-89.9890|methodist|1-199 E Jefferson St|Warren|IL|61087|(815) 745-3647|http://warrenunitedmethodistchurch1.placeweb.site
+n354256697|Shannon Baptist Church|42.1559|-89.7440|baptist|101 N Broad St|Shannon|IL|61078|(815) 864-2779|http://www.shannonbaptist.org/
+n354256748|German Valley United Methodist Church|42.2150|-89.4765|methodist|7 Main St|German Valley|IL|61039|(815) 362-2124|http://germanvalleyumc.org/
+n354256759|Baileyville Baptist Church|42.1992|-89.5959|baptist|303 Franklin|Baileyville|IL|61007|(815) 232-6222
+n354256765|Baileyville Reformed Church|42.1972|-89.5965|reformed|400 W Center St|Baileyville|IL|61007|(815) 235-1201
+n354267274|Saint Joseph Catholic Church|42.3822|-89.8273|catholic|410 W Lena St|Lena|IL|61048|(815) 369-2810|http://www.stagecoachtrailcatholicparishes.com/
 n354267308|Lena Church of the Brethren|42.3786|-89.8273|mennonite||Lena|IL
-n354267426|Good Shepherd Lutheran Church|42.3766|-89.8233|lutheran||Lena|IL
+n354267426|Good Shepherd Lutheran Church|42.3766|-89.8233|lutheran|118 E Mason St|Lena|IL|61048|(815) 369-5552|http://www.goodshepherdlena.org/
 n4552557721|Zion United Methodist Church|42.5887|-89.5077|methodist||Monroe|WI
 n4632496882|Old Preachers House and Church|42.9239|-89.3832|orthodox|175 Washington Street|Oregon|WI|53575
-n5622460136|Evangelical Free Church of Lena|42.3941|-89.8296|||Lena|IL
+n5622460136|Evangelical Free Church of Lena|42.3941|-89.8296||720 N Freedom St|Lena|IL|61048|(815) 369-5591|http://www.lenafreechurch.org/
 n6635808399|Saint Vladimir’s Orthodox Church|42.3732|-89.4856|orthodox|4908 St Seraphim St|Rock City|IL|61070|(815) 633-8242|http://stvladimirchurch.weebly.com/
-r11280968|First Presbyterian Church|42.2745|-89.0926|presbyterian|406 North Main Street|Rockford|IL|61103
+o100984650027378|Templo Pentecostal El Calvario|42.2304|-89.0800|pentecostal|1022 Brooke Rd|Rockford|IL|61109|(815) 399-6901||||es
+o101490499848674|St Thomas Hispanic Ministry|42.5060|-89.0578||822 Grant St|Beloit|WI|53511|(608) 856-0566
+o102863080491139|Presbytery of Blackhawk|42.0443|-89.3457||1922 N IL-2|Oregon|IL|61061|(779) 771-2088|http://www.blackhawkpresbytery.org/
+o104448797271180|Riverside Church Of God In Christ|42.5129|-89.0217|pentecostal|1304 Keeler Ave|Beloit|WI|53511|(608) 362-6244
+o106227362309151|Iglesia Pentecostal Unida Hispana|42.2902|-89.1039|pentecostal|1622 Kilburn Ave|Rockford|IL|61101|(815) 621-9103||||es
+o106295093771989|Janesville Church of Christ|42.6608|-89.0414|churchofchrist|1344 S Oakhill Ave|Janesville|WI|53546|(608) 754-4947|http://www.thelordsway.com/cocjanesvillewi/
+o106369839129498|Gap Church|42.6789|-89.4814||W2401 State Road 59|Albany|WI|53502
+o106553459745950|Family Worship Center|42.5325|-89.0249||1021 Cranston Rd|Beloit|WI|53511|(608) 362-2059|http://www.fwcbeloit.com/
+o107545888338811|State Street Church of Christ|42.2781|-89.1482|churchofchrist|4141 W State St|Rockford|IL|61102|(815) 964-7193|http://statestreetchurchofchrist.net
+o108104883104965|Empowering Word Christian Center|42.2661|-89.0354||4010 E State St|Rockford|IL|61108|(815) 243-0724|http://www.empoweringword.net/
+o108509752410312|United Methodist Church of Brodhead|42.6252|-89.3774|methodist|501 1st Center Ave|Brodhead|WI|53520|(608) 897-2515|http://brodheadumc.org/
+o108615463993950|Pederson K Mark Rev|42.6179|-89.3775||908 12th St|Brodhead|WI|53520|(608) 897-2347
+o108663994963086|Lindenwood Union Church|42.0566|-89.0309||101 Galena St|Lindenwood|IL|61049|(815) 393-4658
+o109269370911862|Janesville Apostolic Ministries|42.6454|-89.0199|pentecostal|2300 S Jackson St|Janesville|WI|53546|(608) 314-1177|http://www.janesvilleapostolicministries.org
+o109659966060631|Court Street Methodist Church|42.6820|-89.0217|methodist|36 S Main St|Janesville|WI|53545
+o110076751266963|Rockford Church of Christ|42.2455|-89.0792|churchofchrist|1141 20th Ave|Rockford|IL|61104|(815) 914-1124
+o111437205364795|Providence Missionary Baptist Church|42.5129|-89.0240|baptist|1261 Wisconsin Ave|Beloit|WI|53511|(608) 365-6050|http://www.churchfinder.com/.../beloit/providence-missionary-baptist-church
+o112550791357168|North Grove Christian Church|42.1816|-89.4347||11702 N Mt Morris Rd|Leaf River|IL|61047
+o113294367662924|Saint Matthews Evangelical Lutheran Church|42.6924|-89.0146|lutheran|709 Milton Ave|Janesville|WI|53545|(608) 752-1304|http://www.stmatthewsjanesville.org/
+o114232136527859|Connecting Point Church|42.2999|-89.6173||216 E Stephenson St|Freeport|IL|61032|(815) 235-9537|http://www.connectingpointfreeport.com
+o116517957802962|Apple Grove Lutheran Church|42.7046|-89.9365|lutheran||Argyle|WI
+o118116738669225|RiverStone Christian Church|42.0077|-89.3405||609 S 10th St|Oregon|IL|61061|(812) 236-1213|https://www.youtube.com/channel/UC-1Fp3xJvgRjo6_qw7Oa3pw
+o119412679120564|Albion Seventh Day Baptist Church|42.8815|-89.0695|baptist|616 Albion Rd|Edgerton|WI|53534|(608) 201-0148|http://www.albionchurch.weebly.com/
+o122384410196747|Tychicus Ministries|42.6285|-89.0390||1601 W Knilans Rd|Rock|WI|53546|(608) 921-9879|http://www.tychicusministries.org
+o122399337100431|Community Of Life Church|42.9384|-89.3845|lutheran|787 N Main St Ste 1|Oregon|WI|53575|(608) 291-0100
+o122874202277773|Faith Temple COGIC|42.2958|-89.6089|pentecostal|579 E Madison St|Freeport|IL|61032|(815) 235-9876|http://www.ourchurch.com/member/h/hawkins/index.php
+o122927849197960|St Rose Church of Lima|42.6205|-89.3783||1005 W 2nd Ave|Brodhead|WI|53520|(608) 897-2666
+o123145735735721|Yellowstone Lutheran Church|42.6999|-89.8643|lutheran|508 Monroe St|Argyle|WI|53504|(608) 543-3088|http://www.yellowstoneapplegrove.com
+o123588749516808|New Covenant Deliverance Life Church|42.5006|-89.0414|pentecostal|515 Bluff St|Beloit|WI|53511|(608) 302-2229|https://digitalbylexi.wixsite.com/nclbeloit
+o123896640974454|Orfordville Lutheran Church|42.6303|-89.2533|lutheran|210 N Main St|Orfordville|WI|53576|(608) 879-2575|http://www.orfordvillelutheran.org/
+o125076204581698|First United Methodist Church|42.1237|-89.5793|methodist|402 1st Ave|Forreston|IL|61030|(815) 938-2380|http://fumcshelbyville.wordpress.com
+o125430380110726|Grassroots Church|42.3193|-89.0028||5850 E Riverside Blvd|Loves Park|IL|61111|(815) 201-2247|https://www.grassrootsrockford.com/
+o125435189398153|Daystar Christian Fellowship|42.4798|-89.0441||1401 Blackhawk Blvd|South Beloit|IL|61080|(815) 389-1175|http://www.daystarfellowship.org
+o126104778223541|Emmanuel Baptist Church|42.4990|-89.0219|baptist|1151 E Grand Ave|Beloit|WI|53511|(608) 362-0562|https://www.ebcbeloit.org/
+o126164737046875|Living Hope Church|42.0283|-89.3951||3022 W Camp Rd|Oregon|IL|61061|(815) 440-9283|http://hope4everybody.com/
+o127432084082391|Christian Growth Center|42.2772|-89.0391||3730 Guilford Rd|Rockford|IL|61107|(815) 977-3321|http://christiangrowthcenterrockford.org/
+o127741348154209|Faith Christian Church Evansville|42.7788|-89.2662|nondenom|845 Brown School Rd|Evansville|WI|53536|(608) 436-9778|http://faithevansville.com/
+o129745077538783|New Life Tabernacle|42.4255|-89.0114|pentecostal|5414 Reimer Dr|Roscoe|IL|61073|(815) 623-5387|http://newlifetabernacleupc.net/
+o130370933505437|Good News Christian Center|42.5350|-89.0115||2293 Prairie Ave|Beloit|WI|53511|(608) 365-9339|http://www.gnccbeloit.com/
+o130663415264259|Park Hills Church - Winnebago Campus|42.2631|-89.2478||500 W Winnebago St|Winnebago|IL|61088|(815) 232-6159|http://www.parkhillschurch.com/
+o133433117514285|Faith Community Church|42.4243|-89.4207|nondenom|212 W Mc Kimmy St|Davis|IL|61019|(815) 865-5638|http://www.fccdavis.org/
+o133727547186638|Christ The Rock Church|42.6466|-89.0228||2232 Hermitage Ln|Janesville|WI|53546|(608) 756-2232|http://www.christtherock.net/
+o133826485614759|Central Lutheran Church|42.8359|-89.0687|lutheran|100 W Rollin St|Edgerton|WI|53534|(608) 884-9418|http://clcedgerton.org/
+o134027831651953|Apostolic Miracle Center|42.2917|-89.6098|pentecostal|604 E Shawnee St|Freeport|IL|61032|(815) 232-0004|http://apostolicmiraclecenterinternational.com/
+o136126283119298|Davis Junction United Methodist Church|42.1017|-89.0942|methodist|201 E Chicago Ave|Davis Junction|IL|61020|(815) 645-8859
+o136782182622215|Pentecostal Tabernacle Church of God|42.5251|-89.0122|pentecostal|1849 Bayliss Ave|Beloit|WI|53511|(608) 365-1150
+o138043153939656|Ogle County Cowboy Church|42.0481|-89.4344||16 S Wesley Ave|Mt Morris|IL|61054|(815) 440-9283|http://mycowboychurch.com/
+o138115064951869|Faith Lutheran Church|42.4801|-89.0044|lutheran|Blackhawk|South Beloit|IL|61080
+o13831799184259|St John's Lutheran Church|42.2646|-89.8274|lutheran|229 1st St|Pearl City|IL|61062|(815) 443-2215|http://www.stjohnspearlcity.org/
+o138406320710399|Iglesia Biblica Dios con Nosotros|42.5877|-89.6508||2613 8th Ave|Monroe|WI|53566|||||es
+o138581437919098|Faith United Methodist Church|42.2845|-89.6219|methodist|1440 S Walnut Ave|Freeport|IL|61032|(815) 232-6533|https://faithumc.churchtrac.com/
+o139223344008296|Gridley Congregational Church|42.5019|-89.0405|ucc|1101 Partridge Ave|Beloit|WI|53511|(608) 466-7723|http://gridleycongregationalchurch.org/
+o139543885242014|Grace Bible Church|42.5526|-89.0102|nondenom|1928 Colony Ct|Beloit|WI|53511|(608) 362-3744|https://www.gracebiblechurchbeloit.com/
+o140438430763492|Harvest Field Church|42.2876|-89.1494||5620 Auburn St|Rockford|IL|61101||http://www.harvestfieldchurch.net/
+o141919129491150|Heartland Community Church|42.2549|-89.0272|nondenom|1280 S Alpine Rd|Rockford|IL|61108|(815) 395-8000|http://www.heartland.cc/
+o141954266222139|Living Word Full Gospel|42.2858|-89.1537|pentecostal|4426 Virginia Ave|Rockford|IL|61101|(815) 963-4688|https://living-word-full-gospel-missionary-church.hub.biz/
+o142303612294757|Our Savior Lutheran Church|42.6495|-89.0446|lutheran|2015 Kellogg Ave|Janesville|WI|53546|(608) 563-2912|http://oursaviorjanesville.org/join-us/first-time-visitor.html
+o1440541276318|Congregational UCC|42.6086|-89.3655|ucc|E201 23rd St|Brodhead|WI|53520|(608) 897-2917|http://brodheadcucc.com
+o14544717003430|Iglesia Dios De Amor|42.2704|-89.1353||602 S Pierpont Ave|Rockford|IL|61102|(815) 540-5879||||es
+o145849080723505|St Paul Lutheran Church|42.5039|-89.0464|lutheran|617 St Lawrence Ave|Beloit|WI|53511|(608) 365-7064|http://www.stpaulbeloit.org/
+o146105547725115|Grace Family Church|42.3069|-89.0437||3202 Pleasant Valley Blvd|Rockford|IL|61114|(815) 877-5300|http://WWW.GRACEFAMILYCHURCH.COM/
+o146899386900060|Henderson Avenue United Methodist Church|42.5294|-89.0299|methodist|727 Henderson Ave|Beloit|WI|53511|(608) 362-6031|http://www.umc.org
+o149125835435808|Journey's in Faith|42.6823|-89.0221||20 S Main St Unit 7|Janesville|WI|53545|(608) 754-8411
+o149902199495313|Stoughton Baptist Church|42.9401|-89.2218|baptist|125 Co Rd B|Stoughton|WI|53589|(608) 873-6517|http://www.stoughtonbaptistchurch.com/
+o150011190925581|Stonebridge Church Rockford|42.2746|-89.0925||406 N Main St|Rockford|IL|61103|(815) 262-6444|http://www.stonebridgerockford.org
+o15209932056121|East Gate Christian Center|42.2822|-89.6026||1650 S Armstrong Ave|Freeport|IL|61032|(815) 232-5898|http://Eastgatecc.com/
+o153260685204163|Bible Truth Church|42.8025|-89.3521||17730 W Emery Rd|Evansville|WI|53536|(608) 295-8695
+o153944729386404|The WORD Worship Center Church|42.2761|-89.1114||1401 W State St|Rockford|IL|61102|(815) 708-8439
+o154851675875191|St John's Lutheran Church|42.3025|-89.3549|lutheran|1301 Jackson St|Pecatonica|IL|61063|(815) 239-2400|http://www.aeroinc.net
+o155003374728374|Greater Harvest Church Inc.|42.2372|-89.0585||2622 19th St|Rockford|IL|61109|(779) 348-1662|https://www.youtube.com/@GreaterHarvestChurchInc
+o155171856377625|Brooklyn Community United Methodist Church|42.8525|-89.3688|methodist|201 Church St|Brooklyn|WI|53521|(608) 455-3344|http://www.brooklynumc.org/
+o155261956701974|New Horizon United Methodist Church|42.6305|-89.2524|methodist|1726 S Murphy Road|Footville|WI|53576|(608) 876-6256|http://www.newhorizonumc.net/
+o155571777566176|New Emmanuel Baptist Church|42.2487|-89.1189|baptist|1418 Ogilby Rd|Rockford|IL|61102|(815) 969-7905
+o156178631501663|People's Church|42.5014|-89.0431||340 W Grand Ave|Beloit|WI|53511|(608) 362-7556|https://www.pcbeloit.org/
+o157352758089534|Mount Goshen Full Gospel Baptist Church|42.2661|-89.1117|pentecostal|1102 Cunningham St|Rockford|IL|61102|(815) 968-1610|https://mount-goshen-full-gospel-baptist-church.hub.biz/
+o15763863371327|Kishwaukee Youth Ministries|42.1622|-89.1719||8195 Kishwaukee Rd|Stillman Valley|IL|61084|(815) 965-1940|http://www.kishchurch.org/
+o159111316691157|Grace Independent Baptist Church|42.7788|-89.3005|baptist|23 W Church St|Evansville|WI|53536|(608) 882-5576|http://www.gbcevansville.org/
+o1611896051603|Holy Mother of Consolation Catholic Church|42.9358|-89.3839|catholic|651 N Main St|Oregon|WI|53575|(608) 835-5763|http://holymotherchurch.weconnect.com/
+o161439532341651|Elim Reformed Church|42.0205|-89.1146|reformed|140 S Church Rd|Rochelle|IL|61068|(815) 562-6811|http://www.goelimchurch.org/
+o161671705934067|Seward Congregational Church|42.2381|-89.3582|ucc|3029 S Pecatonica Rd|Seward|IL|61077|(815) 247-8612|https://www.youtube.com/channel/UCMwZdPXhYGMlMnWPzo49hmA
+o161809588552102|Chapelwood Community Church|42.3109|-89.1187|nondenom|3625 Halsted Rd|Rockford|IL|61101|(815) 962-8369|http://chapelwood.cc/
+o162116312652651|Iglesia Hispana Pentecostes|42.6172|-89.0308|pentecostal|4315 S US Highway 51|Janesville|WI|53546|(608) 718-4413|http://www.ihpentecostes.com/|||es
+o162682755457605|First Christian Church|42.6898|-89.0441|disciples|1909 Highland Ave|Janesville|WI|53548|(608) 752-3847|http://www.fccjanesville.org
+o164079778920737|Church of the Nazarene|42.6171|-89.3787|nazarene|1004 13th St|Brodhead|WI|53520|(608) 897-9277|http://www.nazarene.org
+o164238331739093|Iglesia Nuevo Comienzo en Cristo|42.0330|-90.0000||1333 E College Ave|South Milwaukee|WI|53172|||||es
+o164576094750162|Laurel Street Community Church|42.3007|-89.6572|nondenom|1833 W Laurel St|Freeport|IL|61032|(815) 235-4054|http://laurelstreetcommunitychurch.org/
+o165169289132533|Berean Beloit|42.5258|-89.0093|baptist|1992 Shopiere Rd|Beloit|WI|53511|(608) 365-5878|http://bereanbaptistbeloit.org/
+o165297411365063|Beloit Pentecostal Assembly|42.5428|-89.0095|pentecostal|2639 Sunshine Ln|Beloit|WI|53511|(608) 312-2111|http://www.bpachurch.org/
+o165671874077115|Soar|42.2574|-89.1057||604 Salter Ave|Rockford|IL|61102|(815) 977-4551
+o166255265573866|Northridge Community Church|42.2636|-89.0209|nondenom|4915 E State St|Rockford|IL|61108|(815) 222-1467
+o166436650051659|Lao Evangelical Free Church|42.1975|-89.0341||5881 35th St|Rockford|IL|61109|(779) 221-2383
+o167054656616597|Healing The Brokenhearted Outreach Ministry|42.2673|-89.0744||1330 E State St Ste 3|Rockford|IL|61104|(779) 210-7275
+o169489227174156|New Fellowship Baptist Church of Rockford|42.2831|-89.0907|baptist||Rockford|IL||(779) 210-7335
+o169832202306761|Greater New Hope Baptist Church|42.5166|-89.0397|baptist|207 Olympian Blvd|Beloit|WI|53511|(608) 365-4113|http://www.abc-usa.org
+o170186011578627|Westside Church of Christ|42.0961|-89.0220|churchofchrist||Rockford|IL||(815) 964-7508
+o170621255697763|West Rockford Community Church|42.2782|-89.1575|nondenom|4518 W State St|Rockford|IL|61102|(779) 210-4265
+o170749534245168|Faith Lutheran Church|42.9239|-89.3838|lutheran|143 Washington St|Oregon|WI|53575|(608) 835-3554|http://faithlutheranoregon.com/
+o172652014006242|Iglesia de Dios Septimo Dia|42.2513|-89.0724||1535 11th St|Rockford|IL|61104|(815) 395-9590||||es
+o173781091173351|Orchardview alliance church|42.6825|-89.0537||2707 Bond Pl|Janesville|WI|53548|(608) 752-7798|http://www.orchardviewalliance.org
+o174358984039628|Staver Saint Peters|42.5190|-89.6506||W5899 County Road P|Monroe|WI|53566|(608) 325-9485|https://www.wisconsinumc.org/our-churches/2936591
+o17543857527424|The Ark Church|42.3402|-89.0265||2000 Harlem Rd|Loves Park|IL|61111|(815) 636-9777|http://royaltyministries.net/
+o175943177571832|Washington Park Christian Church|42.2681|-89.1386||801 Concord Ave|Rockford|IL|61102|(815) 965-8979|http://www.disciples.org/congregation/listing/washington-park-christian-church/claim
+o178160891007261|Arthenia Newburn Ministries|42.2386|-89.0853||724 Harrison Ave|Rockford|IL|61104|(815) 397-5486|https://www.arthenianewburn.org/
+o178382091184103|Atonement Lutheran Church|42.5066|-89.0250|lutheran|901 Harrison Ave|Beloit|WI|53511|(608) 362-8216|http://www.atonementbeloit.org
+o17850911679926|Sugar River United Methodist Church|42.9936|-89.5330|methodist|130 N Franklin St|Verona|WI|53593|(608) 845-5855|http://www.sugarriverumc.org
+o178612644317824|Firstborn Ministerios Español|42.2950|-89.1062|pentecostal|2204 Kilburn Ave|Rockford|IL|61101|(815) 980-8207|https://xn--firstbornministeriosespaol-4rc.com/|||es
+o179275510657993|Crossroads Community Church - Winnebago Campus|42.2735|-89.2352|nondenom|600 Highland Dr|Winnebago|IL|61088|(815) 238-3211|http://crossroadscn.com/winnebago
+o180192054289011|St Wendelin's Catholic Church|42.1538|-89.7387|catholic|18 S Linn St|Shannon|IL|61078|(815) 864-2548|http://www.saintwen.org/
+o18139666136857|Grace Evangelical Free Church|42.5871|-89.0700||6403 S County Road D|Beloit|WI|53511|(608) 368-7191|http://www.graceevangelicalfree.org/
+o181968522731842|Gateway Community Church of the Nazarene|42.3470|-89.0283|nazarene|8545 N Alpine Rd|Machesney Park|IL|61115|(815) 633-7310|http://gccnaz.vpweb.com
+o18215386423210|First Presbyterian Church|42.9350|-89.4064|presbyterian|408 N Bergamont Blvd|Oregon|WI|53575|(608) 835-3082|http://www.fpcoregonwi.org/
+o182729886340040|Rock Ministries United Pentecostal Church|42.6777|-89.0278|pentecostal|169 S Academy St|Janesville|WI|53548|(608) 856-4396|https://rockministries.church/
+o185745211890971|Victory Outreach|42.2832|-89.1088||1202 Fairview Ave|Rockford|IL|61101|(815) 964-2429|http://www.victoryoutreachrockford.org
+o188582095863427|St Joseph Catholic Church|42.8454|-89.0642|catholic|590 S St Joseph's Cir|Edgerton|WI|53534|(608) 884-3038|http://www.stcletuspastorate.org/
+o189715372634513|Afton Community Church|42.6053|-89.0716|nondenom|5126 S County Rd D|Rock|WI|53501|(608) 756-4921|http://www.aftoncc.com/
+o190432579728949|Overflowing Cup Total Life Center|42.5124|-89.0575||1175 S Madison Rd|Beloit|WI|53512|(608) 365-0365|http://www.overflowingcup.org
+o191658835067714|The River of Life United Methodist Church|42.5366|-89.0109|methodist|2345 Prairie Ave|Beloit|WI|53511|(608) 362-8866|http://rolumcwi.com/
+o192115790167258|Bible Community Church|42.2840|-89.6637|nondenom|2810 W Pearl City Rd|Freeport|IL|61032|(815) 235-9840|https://bccfreeport.org/contact-us
+o194076473218996|Peace Valley Lutheran Church|42.6047|-89.6600|lutheran|113 W 8th St|Monroe|WI|53566|(608) 325-1086|http://peacevalleylcms.360unite.com/
+o194428649109216|Mt Olive Baptist Church|42.3073|-89.1163|baptist|3108 N Central Ave|Rockford|IL|61101|(815) 969-8003|http://mobc.homestead.com
+o194452693053727|Redeemer Evangelical Covenant|42.5402|-89.0129||2500 Prairie Ave|Beloit|WI|53511|(608) 362-9161|http://www.redeemercovenantchurch.org
+o195853306397725|Beacon of Light Seventh-day Adventist Church|42.2888|-89.0894|adventist|1507 Bruner St|Rockford|IL|61103|(815) 965-2026|http://beaconoflightil.adventistchurch.org/
+o196008184825884|Prayer Letter Service|42.2618|-89.0805||524 7th St|Rockford|IL|61104|(815) 962-7010|https://myletterservice.org
+o196421956060771|West Luther Valley Church|42.6073|-89.3266||16529 W Church Rd|Spring Valley|WI|53520
+o196640380532029|International Rock Church|42.2125|-89.0584||4761 20th St|Rockford|IL|61109|(779) 368-0413
+o196750828650754|Mt Carmel Missionary Baptist Church|42.2932|-89.6168|baptist|602 S Chicago Ave|Freeport|IL|61032|(815) 233-5748
+o197089407263670|Allen Chapel AME Church|42.2749|-89.0474|methodist|3000 Rural St|Rockford|IL|61107|(815) 227-4444|http://www.allenchapel.com
+o197978065655993|Mision Vida Ministries|42.5389|-89.0058||2170 Murphy Woods Rd|Beloit|WI|53511|(608) 346-6888|http://www.MisionVidaChurch.com/
+o198668977405963|Water of Life Ministries|42.1865|-89.0686||2420 New Milford Church Rd|Rockford|IL|61109|(815) 873-9656|http://wateroflifeministries.com
+o198956693463687|First Church of God|42.2944|-89.6101|pentecostal|484 S Ottawa Ave|Freeport|IL|61032|(815) 232-6897|https://first-church-of-god-il-18.hub.biz/
+o203589509966663|Carlson Chapel|42.2654|-89.0750||1401 E. State St.|Rockford|IL|61104
+o203785815984569|Faith Walkers Assembly|42.2762|-89.1267||112 S Henrietta Ave|Rockford|IL|61102|(815) 977-4471|http://www.faithwalkersrockford.org
+o20439436155197|Song of Joy Church|42.6055|-89.0293||5117 S US Highway 51|Janesville|WI|53546|(608) 758-9534
+o204403465917512|Iglesia Pentecostal Unida Renacer|42.2940|-89.1721|pentecostal|6909 Auburn St|Rockford|IL|61101|(815) 395-9590||||es
+o204869880412005|Wesley Christian Methodist Episcopal Church|42.5230|-89.0407|methodist|1760 Shore Dr|Beloit|WI|53511|(608) 364-4291|https://wesleycme.org/
+o205140471334314|First Baptist Church|42.2869|-89.6235|baptist|413 W Empire St|Freeport|IL|61032|(815) 275-2188|http://www.fbcfreeport.com
+o205757527717391|Iglesia Cristo Rey|42.7072|-89.0016||1710 Randolph Rd|Janesville|WI|53545|(608) 554-7531|http://www.iglesiasdelnazareno.com/|||es
+o205963151349211|St John's Lutheran Church|42.8299|-89.0688|lutheran|207 E High St|Edgerton|WI|53534|(608) 884-3515|http://stjohnevc.org/
+o207820239139959|Harmony United Methodist Church|42.2852|-89.6629|methodist|2600 W Pearl City Rd|Freeport|IL|61032|(815) 233-0057|http://www.harmonyumcfreeport.org
+o207896392892363|Good Shepherd Lutheran Church|42.5391|-89.0254|lutheran|2447 Park Ave|Beloit|WI|53511|(608) 362-8720|http://gslcbeloit.org/
+o208964941619691|Victory Baptist Church|42.5250|-89.0615|baptist|1850 Townline Ave|Beloit|WI|53511|(608) 295-2023|http://thevictorybaptistchurch.com
+o209650150987573|Church of the Holy Spirit|42.4173|-89.0069||5637 Broad St|Roscoe|IL|61073|(815) 623-6930|http://www.rockforddiocese.org/
+o210310563616471|Redeemed Christian Church of God - Amazing Grace Parish|42.2573|-89.0295|pentecostal|929 S Alpine Rd|Rockford|IL|61108|(847) 505-2523|http://rccgamazinggracerockfordil.org/
+o21103886741560|Free Methodist Church|42.5258|-89.0730|methodist|1919 Cleora Dr|Beloit|WI|53511|(630) 864-8104|http://www.beloitfmc.com/
+o213671683444862|Greater New Unity COGIC|42.2648|-89.0875|pentecostal|615 Oak St|Rockford|IL|61104|(815) 821-5378
+o214361269815187|Christ Lutheran Church|42.9410|-89.2300|lutheran|700 Co Rd B|Stoughton|WI|53589|(608) 873-9353|http://www.clcstoughton.org/
+o215152096921350|Beloit Life Center|42.5388|-89.0056||2170 Murphy Woods Rd|Beloit|WI|53511|(608) 365-9131|https://linktr.ee/beloitlifecenter
+o215788470327845|Iglesia Vida Eterna|42.2521|-89.0379||3525 Broadway|Rockford|IL|61108|(815) 621-5248||||es
+o216858326800169|Old Paths Baptist Church|42.2626|-89.0018|baptist|5906 Elaine Dr|Rockford|IL|61108|(779) 200-7079
+o217398074078243|Holy Temple Church|42.3024|-89.6268||520 W Ringold St|Freeport|IL|61032|(815) 233-0691
+o21748692562887|Bible Baptist Church of Utica|42.9625|-89.1233|baptist|2095 County Rd W|Stoughton|WI|53589|(608) 873-7077|https://www.biblebaptistutica.org/
+o218958252181247|St. Ann's Church|42.4944|-89.9818|catholic|608 E Railroad St|Warren|IL|61087|(815) 745-2312
+o219502416477802|VO Rockford|42.2651|-89.1100||832 Sanford St|Rockford|IL|61102|(815) 961-8583|http://www.victoryoutreachrockford.org/
+o219527039446334|Peoples United Methodist Church|42.9291|-89.3841|methodist|249 N Main St|Oregon|WI|53575|(608) 835-1945|http://www.peoplesumc.org
+o219672225635772|Trinity Evangelical Lutheran Church|42.8289|-89.0782|lutheran|726 S Main St|Edgerton|WI|53534|(608) 884-8614
+o220058006302926|Freedom "A Church Without Walls" Rockford IL|42.2809|-89.1121|||Rockford|IL||(779) 777-0350
+o220140787652672|Asbury United Methodist Church|42.6501|-89.0420|methodist|1810 Kellogg Ave|Janesville|WI|53546|(608) 752-7961|http://www.asburyumcjvl.org/
+o220465868936130|Compass Church|42.6898|-89.0441||1909 Highland Ave|Janesville|WI|53548|(608) 755-1450|http://www.compassjvl.com/
+o222589496763617|Redeemer Church Rockford|42.3248|-89.0088||5501 Windsor Rd|Loves Park|IL|61111|(815) 986-2603|http://www.redeemerrockford.church/
+o222591095340894|St. Jude and St. Thomas Parishes -Beloit, WI|42.5042|-89.0513||737 Hackett St|Beloit|WI|53511|(608) 364-2820|http://www.stthomasbeloit.org/
+o222864549816116|Abundant Life Christian Center|42.2989|-89.6540||250 N Westwood Ave|Freeport|IL|61032|(815) 233-5433|http://www.alcf.net
+o224309346134502|First Presbyterian Church|42.6819|-89.0277|presbyterian|17 N Jackson St|Janesville|WI|53548|(608) 752-1433|http://www.1stpresbyterian.info/index.php
+o224573308666203|Zion Lutheran Church|42.7081|-89.1808|lutheran|2129 N Church Rd|Evansville|WI|53536|(608) 876-6667
+o225057457668118|Simply Free Church|42.1028|-89.8144||25460 Locust Rd|Lanark|IL|61046|(815) 222-4504|http://www.simplyfreechurch.com/
+o225322869475632|Our Savior's Lutheran Church|42.5050|-89.0414|lutheran|749 Bluff St|Beloit|WI|53511|(608) 362-0716|http://www.oursaviorsbeloitwi.org/
+o225325174375838|River's Edge Bible Church|42.3123|-89.3595|nondenom|517 Main St|Pecatonica|IL|61063|(815) 713-8567|http://www.bytheriversedge.org/
+o226334691565326|Edgerton United Methodist Church|42.8371|-89.0721|methodist|112 Albion St|Edgerton|WI|53534|(608) 884-6931|https://www.youtube.com/channel/UCqV185AP7ymGUiE_bLyBZ1w/
+o227075331874060|Forreston Reformed Church|42.1223|-89.5814|reformed|501 S 3rd Ave|Forreston|IL|61030|(815) 938-2424|http://www.forrestonreformedchurch.org/
+o230281500395666|Crosspoint Church|42.2661|-89.0462||3215 E State St|Rockford|IL|61108|(815) 399-2665|http://www.tbcrockford.com
+o233266501804234|Salvation Army Corps Church|42.6897|-89.0229|salvation|514 Sutherland Ave|Janesville|WI|53545|(608) 757-8300|https://sarockcounty.org/
+o233312882301777|New Milford United Methodist Church|42.1792|-89.0745|methodist|7102 Cindy Dr|Rockford|IL|61109|(815) 874-2889|http://www.newmilfordumc.org
+o233527484855976|Winneshiek Evangelical Free Church|42.3458|-89.5340||3842 E Winneshiek Rd|Freeport|IL|61032|(815) 449-2202
+o233599557226626|Our Redeemer Lutheran Church|42.2867|-89.6248|lutheran|1320 S Blackhawk Ave|Freeport|IL|61032|(815) 232-6934|http://www.ourredeemerfreeport.org
+o234441371688759|New Zion Missionary Baptist Church|42.3160|-89.1308|baptist|4726 Jasper St|Rockford|IL|61101|(815) 964-3114|http://www.newzionrockford.com/
+o235534842222273|Oakhill Christian Church|42.6554|-89.0414||1650 S Oakhill Ave|Janesville|WI|53546|(608) 314-2759|https://www.oakhillchristian.church/
+o235866577931703|St. William Catholic Church|42.6853|-89.0441|catholic|456 N Arch St|Janesville|WI|53548|(608) 755-5180|https://www.saintjane.org/
+o237684454504735|Greater Great New Fellowship COGIC|42.2370|-89.0846|pentecostal|2610 S 5th St|Rockford|IL|61109
+o237871801749823|Immanuel Lutheran Church|42.6375|-89.1628|lutheran|8212 W High St|Orfordville|WI|53576|(608) 879-2059|http://immanuelmh.org
+o239412546281805|Apostolic Pentecostals of Rockford Inc.|42.2295|-89.0858|pentecostal|3015 S 4th St|Rockford|IL|61109|(779) 423-2736|http://www.apostolicpentecostalsofrockford.com/
+o243348754207027|The Light of The World Church|42.5066|-89.0252||901 Harrison Ave|Beloit|WI|53511|(832) 938-5076
+o244448375600902|Faithful in Christ Ministries|42.2961|-89.0066||5610 Lambeth Ln|Rockford|IL|61107|(815) 985-8039|http://www.faithfulinchrist.org/
+o245314880535642|Christ Our Savior Lutheran Church|42.4268|-89.0094|lutheran|5506 Reimer Dr|Roscoe|IL|61073|(815) 270-0630|http://cosroscoe.com/
+o246961385477041|Prairie Road Baptist Church|42.2235|-89.1266|baptist|3990 Prairie Rd|Rockford|IL|61102|(815) 962-6260
+o247062538301704|The City of Hope|42.6576|-89.0340||1214 Joliet St|Janesville|WI|53546|(608) 755-0434|http://www.thecityofhope-jvl.com/
+o247132909610744|Rock Valley Bible Church|42.3367|-89.0282|nondenom|7721 N Alpine Rd|Loves Park|IL|61111|(815) 904-6113|https://www.rvbc.cc/im-new
+o248195609851056|Iglesia Pentecostal Jesucristo Amor y Esperanza AIC|42.0444|-89.4405|pentecostal|409 W Brayton Rd|Mt Morris|IL|61054|(815) 440-3346||||es
+o249041905798046|Iglesia Casa de Oración, Janesville|42.6825|-89.0541||2707 Bond Pl|Janesville|WI|53548|(920) 220-0319||||es
+o250905372429840|Trinity Lutheran Church|42.5315|-89.0134|lutheran|1850 Cranston Rd|Beloit|WI|53511|(608) 362-3607|https://trinitybeloit.org
+o251294473045203|Iglesia Ni Cristo - Locale of Rockford|42.2761|-89.1269||112 S Henrietta Ave|Rockford|IL|61102|(779) 210-8952||||es
+o251739580786248|Monroe Center Community Church|42.0997|-89.0085|nondenom|17435 E IL-72|Monroe Center|IL|61052|(815) 393-4840|http://www.mccommunitychurch.org/
+o252787216113161|Greater New Jerusalem|42.2939|-89.1156||3533 Montrose Ave|Rockford|IL|61101|(815) 963-4116
+o252828036582663|IP Arca de Salvación AIC|42.3037|-89.0908|pentecostal|3015 Ridge Ave|Rockford|IL|61103|(630) 550-2571
+o253214753871782|Bolton Community Church|42.2491|-89.7186|nondenom|3582 S Bolton Rd|Freeport|IL|61032
+o253766615170497|Faith Baptist Church|42.6023|-89.6349|baptist|2003 10th St|Monroe|WI|53566|(815) 541-6773
+o254040184961843|Iglesia Divino Redentor|42.2503|-89.0751||1402 16th Ave|Rockford|IL|61104|(815) 319-8711||||es
+o25490966727784|Freedom Through the Word Church|42.2456|-89.0298||2115 S Alpine Rd|Rockford|IL|61108|(815) 494-0794|https://fttwchurch.org/
+o255414746744482|The Refuge Church|42.3253|-89.0503||830 Windsor Rd|Loves Park|IL|61111||http://www.rmci.faith/
+o256183339369229|Avivamiento de Amor|42.2180|-89.0552||4312 20th St|Rockford|IL|61109|(815) 566-6738
+o257453595872203|St Ann Catholic Church|42.9215|-89.2302|catholic|324 N Harrison St|Stoughton|WI|53589|(608) 873-7633|http://www.stannparish.4lpi.com
+o258173329560301|Iglesia De Dios Rockford|42.2872|-89.0797||1417 Myott Ave|Rockford|IL|61103|(815) 964-1000|https://instabio.cc/Rcog1417|||es
+o259095686946177|Bethany Lutheran Church|42.6073|-89.3266|lutheran|16529 W Church Rd|Brodhead|WI|53520|(608) 897-4158|http://Blcbrodhead.com/
+o259126991756994|Luther Valley Lutheran Church ELCA|42.5778|-89.2074|lutheran|7107 S Luther Valley Rd|Beloit|WI|53511|(608) 879-2934|http://www.luthervalley.com/
+o260284140339729|New Hope Evangelical Free Church|42.9995|-89.7298||639 S 8th St|Mt Horeb|WI|53572|(608) 437-3273|http://www.newhopeefc.org
+o260967320999983|Iglesia Avivamiento de Amor Maranatha -Rockford IL|42.3150|-89.0338||4312 20th St|Loves Park|IL|61109|(815) 566-6738||||es
+o261421485302107|Leaf River Baptist Church|42.1140|-89.4321|baptist|6941 N Mt Morris Rd|Mt Morris|IL|61047|(815) 738-2205|https://leafriver.church/
+o262776339493338|Firstborn Reach of Byron|42.1072|-89.2397||6332 N Marrill Rd|Byron|IL|61010|(815) 997-6764
+o263112321317187|No Cross No Crown Fellowship|42.2495|-89.0772||1715 9th St|Rockford|IL|61104|(815) 639-1275
+o263776919958136|First Love International Ministries|42.2863|-89.0543||2515 Highcrest Rd|Rockford|IL|61107|(815) 229-3065|http://www.firstloveinternational.com
+o263880333995800|Rock River House of Prayer|42.2539|-89.0623||1300 17th St|Rockford|IL|61104||https://www.paypal.com/donate/
+o264598165746134|Life Church|42.4292|-89.0016|pentecostal|5910 Elevator Rd|Roscoe|IL|61073|(815) 623-7625|http://www.lifechurchag.com
+o266016384326600|Faith Temple Church of Rockford IL|42.2494|-89.0275||1730 S Alpine Rd|Rockford|IL|61108|(815) 289-9495
+o266038431021170|Union Presbyterian Church|42.6081|-89.6274|presbyterian|2707 5th St|Monroe|WI|53566|(608) 325-2519|http://unionpresbyterianchurch.org/
+o266098816117977|Baha'i Center|42.2860|-89.0300||1650 N Alpine Rd|Rockford|IL|61107|(815) 596-9011|http://rockfordbahai.org/
+o266113671730081|Alive Rockford|42.1814|-89.0730||6935 11th St #2|Rockford|IL|61109|(815) 980-1046|https://youtube.com/@thealivemedianet
+o266179401316664|Pearl City United Methodist|42.2594|-89.8257|methodist|411 S Main St|Pearl City|IL|61062|(815) 443-2177
+o267117669395868|SecondFirst Church|42.2744|-89.0945||318 N Church St|Rockford|IL|61101|(815) 963-8431|http://www.secondfirst.org
+o26734279578407|Westside Baptist Church|42.7003|-89.0652|baptist|3227 County Rd A|Janesville|WI|53548|(608) 756-0101|http://janesvillewestside.com/
+o267357164438121|Hope Evangelical Free Church|42.4284|-89.0065||5656 Elevator Rd|Roscoe|IL|61073|(815) 623-6545|http://hopechurchroscoe.com/
+o267417121092194|Good Shepherd By The Lake|42.9482|-89.2651||1860 US-51|Stoughton|WI|53589|(608) 873-5924|https://goodshepherdbythelake.org/
+o268158795274018|Living Word Ministries|42.3373|-89.0241||7801 Eastmont Ave|Loves Park|IL|61111|(815) 877-1845
+o270263748446769|Lena Baptist Church|42.3844|-89.8154|baptist|845 Birch Dr|Lena|IL|61048|(815) 369-4612|http://lenabaptistchurch.churchspring.net
+o271586616586206|SS John and Catherine Catholic Church|42.0953|-89.9787|catholic|314 S Main St|Mt Carroll|IL|61053|(815) 244-1835|https://www.rockforddiocese.org
+o272683645674271|Bethel AME Church|42.4994|-89.0211|methodist|1314 Athletic Ave|Beloit|WI|53511|(608) 365-7947|https://bethelbeloit.weebly.com/
+o27315001871873|St John's Lutheran Church|42.5095|-89.0421|lutheran|1000 Bluff St|Beloit|WI|53511|(608) 362-8595|http://stjohnsbeloit.com/
+o274397078211307|Middlebury Chapel|42.9397|-89.9028||2474 County Rd Hk|Barneveld|WI|53507|(608) 516-1586
+o275371755911253|UPC of Stoughton|42.9184|-89.2032||1501 E Main St|Stoughton|WI|53589|(608) 205-2231|http://www.upcstoughton.com/
+o276171570979701|Leaf River United Methodist Church|42.1256|-89.4030|methodist|104 E 3rd St|Leaf River|IL|61047|(815) 345-3038
+o278695655847716|Faith Evangelical Lutheran Church|42.1237|-89.5806|lutheran|402 S 2nd Ave|Forreston|IL|61030|(815) 938-3203|http://faithinforreston.org/
+o279293855405788|Rockdale Lutheran Church|42.9718|-89.0319|lutheran|107 Water St|Rockdale|WI|53523|(608) 423-3949
+o29286096589872|Five Gates Church|42.2625|-89.0844||821 4th Ave|Rockford|IL|61104|(815) 289-3938|http://fivegateschurch.org/
+o29642718452641|St Mary Catholic Church of Byron|42.1409|-89.2598|catholic|3954 E Mockingbird Ln|Byron|IL|61010|(815) 234-2895
+o29868204862440|St Patrick's Church|42.2711|-89.0861||409 N 1st St|Rockford|IL|61107|(815) 964-0232
+o31026538925448|Apple Grove Lutheran Church|42.7055|-89.8553|lutheran||Argyle|WI
+o31305643935413|Miracle Revival Outreach|42.2344|-89.0880||621 South Ave|Rockford|IL|61109|(815) 708-7162
+o3238737318390|Adeline Zion Evangelical Church|42.1439|-89.4929||9106 N Cedar St|Adeline|IL|61047|(815) 938-2650
+o33032623177661|Janesville Wesleyan Church|42.6972|-89.0123|methodist|967 Benton Ave|Janesville|WI|53545|(608) 752-7723|http://www.janesvillechurch.org/
+o33373893067922|Hometown Community Church|42.9857|-89.5354|nondenom|108 Paoli St|Verona|WI|53593|(608) 843-6805|http://www.hometownverona.com/
+o33777468764232|Edgerton Congregational UCC|42.8352|-89.0698|ucc|114 N Henry St|Edgerton|WI|53534|(608) 884-6514|http://edgertonucc.org/
+o34246051305437|Stoughton United Methodist Church|42.9228|-89.2326|methodist|525 Lincoln Ave|Stoughton|WI|53589|(608) 873-3273|http://www.stoughtonumc.org/
+o34603507769986|20th St Missionary Baptist Church|42.1976|-89.0568|baptist|5820 20th St|Rockford|IL|61109|(779) 269-7120|https://20thstreetmbc.wordpress.com
+o36831201203571|Immanuel Lutheran Church|42.0587|-89.0354|lutheran|16060 E Lindenwood Rd|Lindenwood|IL|61049|(815) 393-4500|http://www.immanuel-lindenwood.org/
+o37024693832171|Park City Church|42.3735|-89.0304||10714 N 2nd St|Machesney Park|IL|61115|(815) 205-4252
+o38103478173424|Fountain of Life Tabernacle Holiness Church|42.5493|-89.0165|pentecostal|1600 E Huebbe Pkwy|Beloit|WI|53511|(608) 365-1220
+o39279298245600|First Love Fellowship|42.2665|-89.1591||629 Vincent Ave|Rockford|IL|61102|(815) 596-0353|http://flf-rockford.com/
+o39817641658962|Breakthrough Church|42.2982|-89.6196||1 E Stephenson St|Freeport|IL|61032|(815) 232-4489|http://breakthroughchurch.cc/
+o40513522179251|North Grove Christian Church|42.1272|-89.4019||11702 N. Mt. Morris Road|Leaf River|IL|61047
+o41197311643859|Hope For All International Fellowship|42.5217|-89.0539||1230 House St|Beloit|WI|53511|(608) 299-8954|http://www.oari.net/
+o41430096121965|Gospel Outreach Of Freeport|42.2956|-89.6214||211 W Spring St|Freeport|IL|61032|(815) 232-6752
+o42797587426216|Shepherd Evangelical Free Church|42.1290|-89.2641||420 N Colfax St|Byron|IL|61010|(815) 963-5216|http://www.shepherdefc.org
+o42864138970810|Juda Zion Community Church|42.5886|-89.5078|nondenom|N2350 Church St|Juda|WI|53550|(608) 934-5398|http://www.judazion.org/
+o43130990224827|Chapel of the Shepherd|42.3074|-89.0342||4124 Pepper Dr|Rockford|IL|61114|(779) 348-9121
+o4495338650561|St Bridgets Parish Center|42.3185|-89.0520||704 Clifford Ave|Loves Park|IL|61111|(815) 633-6311|http://stbridgets.org
+o45107951804324|St James Lutheran Church|42.0996|-89.5299|lutheran|6024 N Columbine Rd|Forreston|IL|61030|(815) 661-6315
+o47768991397092|Christian Faith Community Church|42.2386|-89.0448|nondenom|3312 Harrison Ave|Rockford|IL|61108|(815) 398-1841|https://christian-faith-community-church.hub.biz/
+o49342033692013|Browns Temple Church of God in Christ|42.2767|-89.1304|pentecostal|2806 W State St|Rockford|IL|61102|(815) 217-5860|https://browns-temple.hub.biz
+o51294178563921|Highway To Heaven Full Gospel|42.2267|-89.0673|pentecostal|3202 Potter St|Rockford|IL|61109|(815) 399-7611
+o51646103808795|True Vine Baptist Church|42.2530|-89.1065|baptist|1904 West St|Rockford|IL|61102|(815) 964-3657
+o5230246746548|Covenant Community Church|42.2617|-89.0925|nondenom|300 College Ave|Rockford|IL|61104|(815) 965-5431
+o53045134038926|New Apostolic Church|42.5015|-89.0450|pentecostal|516 W Grand Ave|Beloit|WI|53511|(608) 365-8253|http://www.nac-usa.org
+o53269646751391|Amazing Grace Lutheran Church|42.4745|-89.0015|lutheran|14714 Willowbrook Rd|South Beloit|IL|61080|(815) 624-8840|http://www.amazinggracelc.com
+o54772202358993|Victory Baptist Church|42.1792|-89.0692|baptist|7028 Rydberg Rd|Rockford|IL|61109|(815) 874-6846|http://www.vbcrockford.com/
+o56712380492888|The House of God Church|42.6588|-89.0459||1509 S Grant Ave|Janesville|WI|53546|(608) 201-6710
+o59587191817979|Plymouth United Methodist Church|42.5990|-89.1691|methodist|5614 Co Hwy H|Plymouth|WI|53511|(815) 623-2646
+o61523963786454|Beloved Church|42.3786|-89.8272||216 W Mason St|Lena|IL|61048|(815) 990-0367|http://www.BelovedChurchIllinois.com/
+o6172475056226|Freeport Seventh-day Adventist Church|42.3202|-89.6817|adventist|3511 US-20 BUS|Freeport|IL|61032|(815) 235-9620|http://www.adventist.org/
+o64898186395968|Emmaus Community Church|42.8338|-89.0695|nondenom|6 W Fulton St|Edgerton|WI|53534|(608) 884-0484
+o65231904200039|Zion Community Church|42.2276|-89.8081|nondenom|Sabin Cemetery|Pearl City|IL|61062|(815) 266-6260|http://www.zioncommunitychurchpc.com/
+o65424614397319|Spirit of Truth Church|42.2661|-89.0839||828 1st Ave|Rockford|IL|61104|(815) 964-6980|http://www.sotmbchurch.org
+o67230574862743|East Koshkonong Lutheran Church - ELCA|42.9533|-89.0486|lutheran|454 E Church Rd|Cambridge|WI|53523|(608) 423-3017
+o68807671873663|Community Bible Church|42.1953|-89.0324|nondenom|5950 35th St|Rockford|IL|61109|(779) 368-0008|https://www.mycbc.info/
+o6881778520219|New Life Youth Center|42.5162|-89.0203||1400 Harvey St|Beloit|WI|53511|(608) 436-7846|https://www.nlmofwisconsin.org/
+o68864751396522|Iglesia Evangélica Cristiana Espiritual|42.2428|-89.0282||2324 S Alpine Rd|Rockford|IL|61108||http://www.rockfordsalemhispanic22.adventistchurchconnect.org/|||es
+o70472730736087|Saint Mary of Lourdes Church|42.8572|-89.5369||221 Frederick St|Belleville|WI|53508|(608) 424-3681
+o71206858988517|Iglesia Betel|42.3097|-89.1107||3326 Halsted Rd|Rockford|IL|61101|(815) 847-8706||||es
+o73127946422403|St Mary's Catholic Church|42.4367|-89.3405|catholic|606 W Main St|Durand|IL|61024|(815) 248-2490|https://stmarystpatrick.org/
+o7350822074981|New Community Baptist Church|42.4944|-89.0590|baptist|1634 Center St|South Beloit|IL|61080|(815) 389-1855
+o74731192279766|Malone Louis Rev|42.2314|-89.1662||6626 Montague Rd|Rockford|IL|61102|(815) 961-2666
+o7532236282249|Centro De Vida|42.5044|-89.0441||725 Oak St|Beloit|WI|53511|(262) 945-9059|https://www.gofundme.com/f/nfnff-centro-de-vida
+o7555409143983|First Baptist Church|42.2466|-89.0101|baptist|5304 Charles St|Rockford|IL|61108|(815) 395-0550|http://www.fbcrockford.org/
+o7604617767815|shirland united methodist church|42.4444|-89.1954|methodist|8030 North St|Shirland|IL|61079|(815) 629-2049|http://gbgm-umc.org
+o78786315754822|River Hills Community Church|42.6784|-89.0572|nondenom|2843 W Court St|Janesville|WI|53548|(608) 758-0943|http://www.riverhillsonline.org
+o78940597241556|Life Ministry|42.2878|-89.1062||1111 N Avon St|Rockford|IL|61101|(608) 449-8998
+o79420945325263|Turning Point Church|42.2885|-89.0752||1625 Myott Ave|Rockford|IL|61103|(815) 378-9040
+o80323233378501|Faith Baptist Church|42.5229|-89.0252|baptist|1013 Henry Ave|Beloit|WI|53511|(608) 365-3456|http://www.faithbaptistchurchbeloit.org
+o81303673324137|Cornerstone Family Church|42.1271|-89.2507|baptist|205 N Peru St|Byron|IL|61010|(815) 234-8737|https://cornerstonefamily.church/
+o81429403534776|First Baptist Church Of Beloit|42.5009|-89.0300|baptist|617 Public Ave|Beloit|WI|53511|(608) 365-8455|http://www.firstbaptistbeloit.com/
+o84457738616188|Cornerstone Church of God|42.5157|-89.0430|pentecostal|322 Olympian Blvd|Beloit|WI|53511|(608) 362-7547|http://www.cornerstonebeloit.org/
+o85071553978398|St Peter's Lutheran Church|42.6598|-89.0321|lutheran|1422 Center Ave|Janesville|WI|53546|(608) 754-2891|http://www.stpetersjvl.org/
+o86664541819374|Beacon Hill Church - Assembly of God|42.1090|-89.2531|pentecostal|6467 N German Church Rd|Byron|IL|61010|(815) 246-2685|http://www.beaconhillbyron.org/
+o86988587303101|The Father's House Ministry|42.2972|-89.6235||302 W Stephenson St|Freeport|IL|61032|(815) 297-2290|https://x.com/tfhfreeport
+o87027568893922|Seventh Day Baptist|42.7198|-89.0049|baptist|3120 Kennedy Rd|Janesville|WI|53545|(608) 752-5055|http://www.easytithe.com/sdb
+o87392666819783|Broadway Church of Christ|42.2524|-89.0563|churchofchrist|2501 Broadway|Rockford|IL|61108|(815) 874-9995|https://broadway.churchofchrist.info/
+o87776825373454|Hope Fellowship Church|42.2668|-89.0779||1135 E State St|Rockford|IL|61104|(779) 363-4485|http://hoperockford.com/
+o87873117906961|Calvary Tabernacle|42.5260|-89.0562||1907 McKinley Ave|Beloit|WI|53511|(608) 362-5715|https://youtube.com/@calvarybeloit
+o88656165858121|Messiah Evangelical Lutheran Church|42.5191|-89.0607|lutheran|1531 Townline Ave|Beloit|WI|53511|(608) 365-3794|http://www.mlcbeloit.com/
+o89065617071817|Redemption Church|42.5993|-89.6400||1510 13th St|Monroe|WI|53566|(608) 851-0019|http://redemptionmonroe.com/
+o8909549679089|Living Stones|42.3099|-89.1107||3326 Halsted Rd|Rockford|IL|61101|(815) 489-3930|http://www.livingstones.church/
+o90923109091246|United Church of Beloit|42.5034|-89.0412||657 Bluff St|Beloit|WI|53511|(608) 362-6857|http://www.unitedchurchbeloit.org/
+o91592153599377|Resonate Church|42.6824|-89.0536||2707 Bond Pl|Janesville|WI|53548|(608) 743-9555|http://www.resonatejanesville.org/
+o91849979657013|Emmanuel Evangelical Lutheran Church|42.0257|-89.2070|lutheran|764 N Stillman Rd|Oregon|IL|61061|(815) 732-2424|http://emmanueloregon.com
+o92298763000647|Oakley Union United Methodist Church|42.5238|-89.4901|methodist|W2388 Gerber Rd|Juda|WI|53550|(608) 293-4232|https://www.oakleyunion.org/
+o93837639549355|Gomez Chapel AME Church|42.2522|-89.1221|methodist|1509 Michigan Ave|Rockford|IL|61102|(815) 962-3608|https://gomez-chapel-ame-rockford.heatedlynx1.chatgpt.site/
+o93921024187720|New Millennium Faith Church|42.3754|-89.0241||9934 N Alpine Rd #104|Machesney Park|IL|61115|(779) 207-2087|http://newmillenniumfaithchurch.org/
+o9709272922480|Trinity Lutheran Church|42.4378|-89.3438|lutheran|15585 Durand Rd|Durand|IL|61024|(815) 248-2311|http://www.trinitydurand.com/
+o97344521793993|LakeView Church|42.9384|-89.2367||2200 Lincoln Ave|Stoughton|WI|53589|(608) 873-9838|https://www.lakeviewfree.org/
+o98412133686663|GPS Faith Community|42.3820|-89.0154||11189 Forest Hills Rd|Machesney Park|IL|61115|(779) 221-8491|https://linktr.ee/gpsfaithcommunity
+o98896613902759|Realife Rockford|42.2180|-89.0552||4312 20th St|Rockford|IL|61109|(815) 623-7625|http://www.realifelive.com/
+r11280968|First Presbyterian Church|42.2745|-89.0926|presbyterian|406 North Main Street|Rockford|IL|61103|(815) 968-0478|http://firstpresrockford.com
 r11294321|Corpus Christi Monastery of the Poor Clares|42.2507|-89.1060|catholic|2111 South Main Street|Rockford|IL|61102
 w100009253|Winslow Grace Bible Church|42.4916|-89.7918|nondenom||Winslow|IL
-w1033067182|Brookville Grace United Methodist Church|42.0483|-89.6812|methodist||Brookville|IL
+w1033067182|Brookville Grace United Methodist Church|42.0483|-89.6812|methodist|17725 W Chambers St|Brookville|IL|61064|(815) 878-0198
 w1035208635|United Brethren Church|42.1432|-89.4943|mennonite||Adeline|IL
-w1035208662|West Branch Church of the Brethren|42.0702|-89.5396|mennonite||Maryland|IL
+w1035208662|West Branch Church of the Brethren|42.0702|-89.5396|mennonite|4014 NW Branch Rd|Maryland|IL|61064
 w104070649|Oak Grove Church|42.7789|-89.3016|baptist|101 West Church Street|Evansville|WI|53536|(608) 882-4488|https://oakgrovechurch.com/
-w105533728|Cooksville Lutheran Church|42.8331|-89.2372|lutheran|11927 West Church Street|Evansville|WI|53536
-w1057050166|North Park Church of Christ|42.3353|-89.0467|churchofchrist|Elm Avenue|Loves Park|IL|61111
-w1059056470|Broadway Covenant Church|42.2520|-89.0377||3525 Broadway|Rockford|IL|61108
+w105533728|Cooksville Lutheran Church|42.8331|-89.2372|lutheran|11927 West Church Street|Evansville|WI|53536|(608) 882-4408|http://www.cooksvillelutheranchurch.org/
+w1057050166|North Park Church of Christ|42.3353|-89.0467|churchofchrist|Elm Avenue|Loves Park|IL|61111|(815) 633-4253|https://northparkchurch.churchspring.org/
+w1059056470|Broadway Covenant Church|42.2520|-89.0377||3525 Broadway|Rockford|IL|61108|(815) 399-9296|http://www.broadwaycovenant.com/
 w1063458758|Grace Free Methodist Church|42.4351|-89.7294|methodist|205 Main Street|McConnell|IL|61050|(815) 868-9213|https://www.gracefmc.org/
 w1063458764|Mc Connell United Methodist|42.4355|-89.7314|methodist|211 North Hulbert Road|McConnell|IL|61050|(815) 868-2324|https://mcconnellumc.org/
-w1067946855|Trinity Lutheran Church|42.0455|-89.4283|lutheran||Mount Morris|IL
+w1067946855|Trinity Lutheran Church|42.0455|-89.4283|lutheran|308 E Brayton Rd|Mount Morris|IL|61054|(815) 734-6354|http://trinitymmil.net/
 w107086477|Norwegian Settlement Church|42.7416|-89.4570||W1898 County Highway EE|Albany|WI|53502
 w107603337|St Mary's Catholic Church|42.6856|-89.0210|catholic|313 East Wall Street|Janesville|WI|53545|(608) 752-7861|https://www.nativitymary.org/
 w107935945|Brodhead Baptist Church|42.6248|-89.3673|baptist|507 East 9th Avenue|Brodhead|WI|53520
 w107935954|Bethlehem Lutheran Church|42.6257|-89.3677|lutheran|405 East 9th Avenue|Brodhead|WI|53520|(608) 897-2341|https://www.bethlehembrodhead.org/
 w107935968|Living Word|42.6250|-89.3652||3825 County Highway T|Brodhead|WI|53520|(608) 897-8246|https://livingwordwi.org/
 w108050088|The Potter's House Church|42.6027|-89.6840||W6540 Smock Valley Road|Monroe|WI|53566|(608) 325-5033|https://tphmonroe.wordpress.com/
-w1105633980|Mount Calvary Lutheran Church|42.6871|-89.0596|lutheran||Janesville|WI
-w1126456429|First Lutheran Church|42.0149|-89.8919|lutheran|19 West 3rd Street|Chadwick|IL|61014
-w1126456430|Chadwick Evangelical Free Church|42.0132|-89.8912||134 Main Street|Chadwick|IL|61014||https://chadwickefc.com
-w1126675509|Hope United Methodist Church|42.0118|-89.8879|methodist|19 Snow Street|Chadwick|IL|61014
-w113664213|Holy Redeemer Catholic Church|42.9263|-89.7667|catholic|10070 Spring Valley Road|Mt Horeb|WI|53572
+w1105633980|Mount Calvary Lutheran Church|42.6871|-89.0596|lutheran|2940 Mineral Point Ave|Janesville|WI|53548|(608) 754-4145|http://www.mountcalvaryjanesville.org/
+w1126456429|First Lutheran Church|42.0149|-89.8919|lutheran|19 West 3rd Street|Chadwick|IL|61014|(815) 684-5110|http://www.1stlutheranchadwick.com/
+w1126456430|Chadwick Evangelical Free Church|42.0132|-89.8912||134 Main Street|Chadwick|IL|61014|(815) 684-5019|https://chadwickefc.com
+w1126675509|Hope United Methodist Church|42.0118|-89.8879|methodist|19 Snow Street|Chadwick|IL|61014|(815) 684-5180|http://www.hopeumc.org
+w113664213|Holy Redeemer Catholic Church|42.9263|-89.7667|catholic|10070 Spring Valley Road|Mt Horeb|WI|53572|(608) 437-5884|http://holyredeemervanc.org
 w1144223697|Living Christ Lutheran Church|42.3366|-89.0282|lutheran|North Alpine Road|Loves Park|IL
-w1222354690|Saint Edwards Roman Catholic Church|42.2305|-89.0713|catholic|Kinsey Street|Rockford|IL
+w1222354690|Saint Edwards Roman Catholic Church|42.2305|-89.0713|catholic|Kinsey Street|Rockford|IL|61109|(815) 229-0282|http://stedwardsrockford.com/
 w123232847|Seventh Day Adventist Church|42.2684|-89.0285|adventist|325 North Alpine Road|Rockford|IL|61107
-w1233864742|Cedarville United Methodist Church|42.3748|-89.6419|methodist|600 West Washington Street|Cedarville|IL|61013
-w125132642|Journey Church Ministries|42.3333|-89.0194|||Machesney Park|IL
+w1233864742|Cedarville United Methodist Church|42.3748|-89.6419|methodist|600 West Washington Street|Cedarville|IL|61013|(815) 563-4880|http://cedarvilleumc.org/
+w125132642|Journey Church Ministries|42.3333|-89.0194||7825 Forest Hills Rd|Machesney Park|IL|61111|(815) 633-6143|http://Jcm.church/
 w1287275053|St. John United Church of Christ|42.2892|-89.6521|ucc|1010 South Park Boulevard|Freeport|IL|61032|(815) 235-2824|https://stjohnuccfreeport.org/
-w1291977263|Washington Reformation Church|42.7240|-89.6810|||New Glarus|WI
+w1291977263|Washington Reformation Church|42.7240|-89.6810|ucc|N 6026 Church Rd|New Glarus|WI|53570|(608) 938-4550|https://sites.google.com/view/washington-ref-ucc
 w1296670732|Resurrection Life Foursquare Church|42.2429|-89.0284|pentecostal||Rockford|IL
 w1296678007|Our Saviors Lutheran Church|42.2749|-89.0442|lutheran|3300 Rural Street|Rockford|IL|61107|(815) 399-0531|https://www.oslcrockford.com/
-w1297143445|Christ United Methodist Church|42.2851|-89.0282|methodist||Rockford|IL
-w1297409406|First Congregational Church|42.4172|-89.0053|ucc|10780 3rd Street|Roscoe|IL|61073|||Su 08:00; Su 10:00; PH open
+w1297143445|Christ United Methodist Church|42.2851|-89.0282|methodist|4509 Highcrest Rd|Rockford|IL|61107|(815) 399-5910|http://www.christumc.cc/
+w1297409406|First Congregational Church|42.4172|-89.0053|ucc|10780 3rd Street|Roscoe|IL|61073|(815) 623-2348|http://www.firstconroscoe.com/|Su 08:00; Su 10:00; PH open
 w1298205101|South Park Covenant Church|42.2455|-89.0792|||Rockford|IL
-w1298239811|Maywood Church|42.2086|-89.0449|||New Milford|IL|||https://www.mefc.us/|Su 08:30-12:30
-w1298802071|First Baptist Church of Machesney Park|42.3402|-89.0491|baptist||Machesney Park|IL
-w1298858748|Harlem Road Church of Christ|42.3394|-89.0411|churchofchrist||Machesney Park|IL
-w1300346524|The Red Brick Church|42.1073|-89.1811||207 West Roosevelt Street|Stillman Valley|IL|61084
-w1300354964|Saint Marys Catholic Church|42.1264|-89.2533|catholic|220 East 2nd Street|Byron|IL|61010||||w
-w1300558532|All Saints Lutheran Church|42.1297|-89.2471|lutheran|624 Luther Drive|Byron|IL|61010||https://allsaintsbyron.org/|Su 09:00; PH open|w
+w1298239811|Maywood Church|42.2086|-89.0449||3621 Samuelson Rd|New Milford|IL|61109|(815) 874-6806|https://www.mefc.us/|Su 08:30-12:30
+w1298802071|First Baptist Church of Machesney Park|42.3402|-89.0491|baptist|718 Harlem Rd|Machesney Park|IL|61115|(815) 633-2740|http://www.fbcmp.net/
+w1298858748|Harlem Road Church of Christ|42.3394|-89.0411|churchofchrist|1123 Harlem Rd|Machesney Park|IL|61115|(815) 397-1855|http://www.churchatharlemroad.org/
+w1300346524|The Red Brick Church|42.1073|-89.1811||207 West Roosevelt Street|Stillman Valley|IL|61084|(815) 645-2526|http://theredbrickchurch.org/
+w1300354964|Saint Marys Catholic Church|42.1264|-89.2533|catholic|220 East 2nd Street|Byron|IL|61010|(815) 234-7431|||w
+w1300558532|All Saints Lutheran Church|42.1297|-89.2471|lutheran|624 Luther Drive|Byron|IL|61010|(815) 234-5277|https://allsaintsbyron.org/|Su 09:00; PH open|w
 w1308740436|Oak Grove Church|42.7751|-89.2590||7150 North Weary Road|Evansville|WI|53536|(608) 882-4488|https://oakgrovechurch.com/|Su 09:30
-w1338534299|Cornerstone Baptist Church|42.1996|-89.0316|baptist||New Milford|IL|||http://cornerstonecommunity.ch/
+w1338534299|Cornerstone Baptist Church|42.1996|-89.0316|baptist|5622 35th St|New Milford|IL|61109|(815) 874-4016|http://cornerstonecommunity.ch/
 w1370146789|Berreman Church of God|42.2191|-89.9546|pentecostal|10350 South Skunk Hollow Road|Mount Carroll|IL|61053
-w213275073|Macedonia Baptist Church|42.2632|-89.1192|baptist||Rockford|IL
-w213275076|West Side Church of Christ|42.2637|-89.1187|churchofchrist||Rockford|IL
-w217249823|St Andrew Lutheran Church|42.4568|-89.0499|lutheran||Rockton|IL|||||w
-w218548390|Faith Lutheran Church|42.4804|-89.0426|lutheran|1305 Blackhawk Boulevard|South Beloit|IL||(815) 389-1824
+w213275073|Macedonia Baptist Church|42.2632|-89.1192|baptist|1720 Morgan St|Rockford|IL|61102|(815) 962-0559|http://www.macedoniabaptistky.org
+w213275076|West Side Church of Christ|42.2637|-89.1187|churchofchrist|1523 Morgan St|Rockford|IL|61102|(815) 964-7508
+w217249823|St Andrew Lutheran Church|42.4568|-89.0499|lutheran|511 W Rockton Rd|Rockton|IL|61072|(815) 624-6051|https://www.instagram.com/standrewrockton||w
+w218548390|Faith Lutheran Church|42.4804|-89.0426|lutheran|1305 Blackhawk Boulevard|South Beloit|IL|61080|(815) 389-1824|https://www.faithstateline.org/
 w224200437|Grace Church|42.8158|-89.6349||416 2nd Street|New Glarus|WI|53574|(608) 527-5664|https://gracechurchlife.squarespace.com/
-w230926713|New Life Assembly of God Church|42.3477|-89.0143|pentecostal||Machesney Park|IL
+w230926713|New Life Assembly of God Church|42.3477|-89.0143|pentecostal|8501 Forest Hills Rd|Machesney Park|IL|61111|(815) 654-3882|http://www.ag.org
 w244962720|Bethany Presbyterian Church|42.3090|-89.0574|presbyterian||Loves Park|IL
-w244968209|Riverside Community Church|42.3277|-89.0589|nondenom||Machesney Park|IL||(815) 877-4444|https://www.rcclivelovelead.com/|Su 08:00,09:30,11:00|w
-w245844575|House of Joy|42.3067|-89.0333||4241 Pepper Drive|Loves Park|IL
-w245874877|North Love Church|42.3177|-89.0136||5301 East Riverside Boulevard|Loves Park|IL|61111|(815) 877-6021
-w245874895|Northeast Christian Church|42.3177|-89.0062||5651 East Riverside Boulevard|Rockford|IL|61114|||Su 09:00-10:00, 11:00-12:00|w
-w246058761|Mount Olive Lutheran Church|42.2879|-89.0284|lutheran||Rockford|IL
-w247267400|Jubilee Chapel|42.3404|-89.0265|||Machesney Park|IL|61111
+w244968209|Riverside Community Church|42.3277|-89.0589|nondenom|6816 N 2nd St|Machesney Park|IL|61115|(815) 877-4444|https://www.rcclivelovelead.com/|Su 08:00,09:30,11:00|w
+w245844575|House of Joy|42.3067|-89.0333||4241 Pepper Drive|Loves Park|IL|61114|(815) 977-3040|https://houseofjoy.church/
+w245874877|North Love Church|42.3177|-89.0136|baptist|5301 East Riverside Boulevard|Loves Park|IL|61111|(815) 877-6021|http://www.northlove.org
+w245874895|Northeast Christian Church|42.3177|-89.0062||5651 East Riverside Boulevard|Rockford|IL|61114|(815) 633-3536|http://www.northeastcc.com|Su 09:00-10:00, 11:00-12:00|w
+w246058761|Mount Olive Lutheran Church|42.2879|-89.0284|lutheran|2001 N Alpine Rd|Rockford|IL|61107|(815) 399-3171|http://www.mtolivelutheran.com/
+w247267400|Jubilee Chapel|42.3404|-89.0265|||Machesney Park|IL|61111|(815) 877-9699
 w247533185|Pentecostal Church of the First Born|42.3433|-89.0274|pentecostal||Machesney Park|IL
 w255042907|Evans United Methodist Church|42.3352|-89.0537|methodist||Machesney Park|IL
-w257938647|Bethesda Covenant Church|42.2664|-89.0612|||Rockford|IL
-w257944555|Temple Baptist Church|42.2661|-89.0462|baptist||Rockford|IL
+w257938647|Bethesda Covenant Church|42.2664|-89.0612||2101 E State St|Rockford|IL|61104|(815) 397-4212|https://www.churchstaffing.com/job/266360/childrens-ministry-director/bethesda-church/
+w257944555|Temple Baptist Church|42.2661|-89.0462|baptist|3215 E State St|Rockford|IL|61108|(815) 399-2665|http://www.tbcrockford.com
 w26726094|Evansville United Methodist Church|42.7796|-89.2996|methodist|21 South Madison Street|Evansville|WI|53536|(608) 882-4622|http://evansvilleumc.com/
 w26827830|New Glarus Baptist Bible Church|42.8175|-89.6407|baptist|207 6th Street|New Glarus|WI|53574|(608) 527-2625|https://www.ngbible.org/
-w292167670|First Lutheran|42.9179|-89.2175|lutheran|310 East Washington Street|Stoughton|WI|53589
+w292167670|First Lutheran|42.9179|-89.2175|lutheran|310 East Washington Street|Stoughton|WI|53589|(608) 873-7761|http://www.flcstoughton.com/
 w292448963|Grace Lutheran Church|42.6014|-89.6413|lutheran|1025 15th Avenue|Monroe|WI|53566|(608) 325-9172|https://www.gracelcmonroe.org/
-w292506508|Monroe Church of Christ|42.6124|-89.6359|churchofchrist|103 N 20th Avenue|Monroe|WI|53566|(608) 325-3114
+w292506508|Monroe Church of Christ|42.6124|-89.6359|churchofchrist|103 N 20th Avenue|Monroe|WI|53566|(608) 325-3114|https://churchofchrist.info/wp-signup.php
 w292701228|Saint William Church|42.9293|-89.5276|catholic|1371 County Highway PB|Belleville|WI|53508|(608) 845-6613|http://www.stchristopherverona.com/
-w292735163|St. Victors Catholic church|42.5982|-89.6353|catholic|1760 14th Street|Monroe|WI|53566
-w292735990|St. John's United Church of Christ|42.5982|-89.6369|ucc|1724 14th Street|Monroe|WI|53566
+w292735163|St. Victors Catholic church|42.5982|-89.6353|catholic|1760 14th Street|Monroe|WI|53566|(608) 325-9506|http://www.ctk-p.org/
+w292735990|St. John's United Church of Christ|42.5982|-89.6369|ucc|1724 14th Street|Monroe|WI|53566|(608) 325-2165
 w292815165|United Methodist Church|42.6101|-89.6311|methodist|2227 4th Street|Monroe|WI|53566|(608) 325-6700|http://www.monroeumc.com/index.html
 w292833058|St. Andrew's Episcopal Church|42.6062|-89.6249|catholic|2810 6th Street|Monroe|WI|53566|(608) 328-8265|https://standrewsmonroe.org/
-w292833533|First Baptist Church|42.6032|-89.6219|baptist|853 31st Avenue|Monroe|WI|53566|(608) 325-2250
+w292833533|First Baptist Church|42.6032|-89.6219|baptist|853 31st Avenue|Monroe|WI|53566|(608) 325-2250|http://firstbaptistmonroe.net/
 w300585474|PleasantView Menonite Church|42.6475|-89.3875|mennonite|N3881 County Hwy E|Brodhead|WI|53520
-w300941729|St. Francis of Assisi|42.8553|-89.5369|catholic|338 South Harrison Street|Belleville|WI|53508
+w300941729|St. Francis of Assisi|42.8553|-89.5369|catholic|338 South Harrison Street|Belleville|WI|53508|(608) 424-3831|http://www.stfrancisa2.com
 w301017633|Footville Church of Christ|42.6715|-89.2060|churchofchrist|117 Church Street|Footville|WI|53537|(608) 876-6736|https://www.footvillechurchofchrist.org/
 w301017636|St. Augustine Church|42.6753|-89.2053||280 Haberdale Drive|Footville|WI|53537
 w301227721|Congregational Church of Christ|42.7793|-89.3017|churchofchrist|112 West Church Street|Evansville|WI|53536|(608) 882-5475|https://www.evansvilleucc.org/||w
-w301241601|St. Paul Catholic Church|42.7820|-89.3010|catholic|39 Garfield Avenue|Evansville|WI|53536|(608) 882-4138
+w301241601|St. Paul Catholic Church|42.7820|-89.3010|catholic|39 Garfield Avenue|Evansville|WI|53536|(608) 882-4138|http://rockcountycatholic.org
 w301309614|Free Methodist Church|42.7789|-89.3005|methodist||Evansville|WI
 w301421816|St. Johns Lutheran Church|42.7760|-89.3058|lutheran|312 South 3rd Street|Evansville|WI|53536|(608) 882-4044|https://stjohns-lc.org/
 w301606384|Evansville Seventh-day Adventist Church|42.7801|-89.3110|adventist|453 West Main Street|Evansville|WI|53536
 w306203000|Believers Fellowship|42.6038|-89.6372||1802 8th Street|Monroe|WI|53566
 w306222335|Mt. Olive Lutheran Church|42.5964|-89.6396|lutheran|1603 16th Avenue|Monroe|WI|53566|(608) 328-8130|https://monroewels.org/
-w308901588|Liberty Baptist Church|42.6032|-89.6437|baptist|821 13th Avenue|Monroe|WI|53566
+w308901588|Liberty Baptist Church|42.6032|-89.6437|baptist|821 13th Avenue|Monroe|WI|53566|(608) 328-2309|http://libertybaptistmonroewi.wordpress.com/
 w309334181|Hope Evangelical Free Church|42.5988|-89.6241||2902 13th Street|Monroe|WI|53566|(608) 328-4673|https://www.hopeefree.com/
-w310742848|Saint Patrick Parish|42.8758|-89.9374|catholic|601 Grover Street|Hollandale|WI|53544
+w310742848|Saint Patrick Parish|42.8758|-89.9374|catholic|601 Grover Street|Hollandale|WI|53544|(608) 967-2344|https://www.stpatrickparish.org
 w313034119|Crossroads Community Church|42.6131|-89.6486|nondenom|222 Old Argyle Road|Monroe|WI|53566|(608) 328-3160|https://www.crossroadscn.com/monroe/
-w317027851|Perry Lutheran Church|42.9135|-89.8171|lutheran|1057 State Highway 78|Daleyville|WI
-w325382822|Monroe Bible Church|42.5877|-89.6510|nondenom|2613 8th Avenue|Monroe|WI|53566||https://www.monroebiblechurch.org/
-w328907554|Pelley Road Christian Fellowship Church|42.2129|-89.1118||3800 Pelley Road|Rockford|IL|61102||https://pelleyroadchristianfellowship.com/
-w339188349|Mount Vernon United Church of Christ|42.9472|-89.6569|ucc||Town of Primrose|WI||(608) 832-6677|https://www.mtvernonucc.org/
-w353082352|Church of God Prophecy|42.5110|-89.0575|pentecostal|1519 East Liberty Avenue|Beloit|WI|53511
-w353148189|Beloit New Life Church|42.5121|-89.0584||1146 Grant Street|Beloit|WI|53511
+w317027851|Perry Lutheran Church|42.9135|-89.8171|lutheran|1057 State Highway 78|Daleyville|WI|53572|(608) 437-5294|https://perrylutheranchurch.org/
+w325382822|Monroe Bible Church|42.5877|-89.6510|nondenom|2613 8th Avenue|Monroe|WI|53566|(608) 325-3966|https://www.monroebiblechurch.org/
+w328907554|Pelley Road Christian Fellowship Church|42.2129|-89.1118||3800 Pelley Road|Rockford|IL|61102|(815) 962-1477|https://pelleyroadchristianfellowship.com/
+w339188349|Mount Vernon United Church of Christ|42.9472|-89.6569|ucc|1693 Washington St|Town of Primrose|WI|53593|(608) 832-6677|https://www.mtvernonucc.org/
+w353082352|Church of God Prophecy|42.5110|-89.0575|pentecostal|1519 East Liberty Avenue|Beloit|WI|53511|(608) 312-2384
+w353148189|Beloit New Life Church|42.5121|-89.0584||1146 Grant Street|Beloit|WI|53511|(608) 365-2652
 w353272154|Knights of Columbus - 605|42.5111|-89.0502||939 East Liberty Avenue|Beloit|WI|53511
 w359042165|Blan­chardville United Methodist Church|42.8119|-89.8617|methodist|101 North Main Street|Blanchardville|WI|53516
-w359127011|Peca­ton­ica Lutheran Parish|42.8131|-89.8593|lutheran|305 Madison St|Blanchardville|WI|53516
-w359200878|Monroe Church of the Nazarene|42.5824|-89.6549|nazarene|N5951 Patina Lane|Monroe|WI|53566
-w359242513|Peace United Church of Christ|42.5770|-89.7915|reformed|312 East South Street|Browntown|WI|53522||https://www.peacechurchinchrist.com/
-w359257805|Trinity Lutheran Church|42.8072|-89.8613|lutheran|304 East School Street|Blanchardville|WI|53516
-w359258478|Immaculate Conception Catholic Church|42.8076|-89.8606|catholic|604 East Street|Blanchardville|WI|53516
+w359127011|Peca­ton­ica Lutheran Parish|42.8131|-89.8593|lutheran|305 Madison St|Blanchardville|WI|53516|(608) 523-4239|http://newhopelutheran.info/
+w359200878|Monroe Church of the Nazarene|42.5824|-89.6549|nazarene|N5951 Patina Lane|Monroe|WI|53566|(608) 325-9570|http://www.nazarene.org
+w359242513|Peace United Church of Christ|42.5770|-89.7915|reformed|312 East South Street|Browntown|WI|53522|(608) 966-1049|https://www.peacechurchinchrist.com/
+w359257805|Trinity Lutheran Church|42.8072|-89.8613|lutheran|304 East School Street|Blanchardville|WI|53516|(608) 523-4296|http://www.trinitylutheranchurch.com
+w359258478|Immaculate Conception Catholic Church|42.8076|-89.8606|catholic|604 East Street|Blanchardville|WI|53516|(608) 967-2344
 w359374074|Martintown Community Church|42.5085|-89.8017|nondenom|W8996 Lena Street|Martintown|WI|53522||https://martintowncommunitychurch.org/
-w359451439|Saint Brides Church|42.0273|-89.3537||1000 Route 64|Oregon|IL|61061||https://www.saintbrides.org/
-w360610463|St Johns|42.9366|-89.3726|lutheran||Oregon|WI
+w359451439|Saint Brides Church|42.0273|-89.3537|episcopal|1000 Route 64|Oregon|IL|61061|(815) 732-7211|https://www.saintbrides.org/
+w360610463|St Johns|42.9366|-89.3726|lutheran|625 E Netherwood St|Oregon|WI|53575|(608) 291-4311|https://stjohnsoregonwi.org/
 w361992611|Fulton Church|42.8060|-89.1290||9209 North Fulton Street|Edgerton|WI|53534|(608) 884-8512|https://www.fultonchurch.org/
 w362486292|Jordan Lutheran Church|42.6110|-89.8036|lutheran|W9006 Smock Valley Road|Monroe|WI|53566
-w362486539|Adams Lutheran Church|42.7648|-89.7733|lutheran|N7148 County Highway A|Argyle|WI|53504|(608) 543-3242
-w366066869|St. John Lutheran Church|42.6861|-89.0239|lutheran|302 North Parker Drive|Janesville|WI|53545||https://www.facebook.com/pages/Saint-John-Lutheran-Church/110227889071920
-w366067002|First Lutheran Church|42.6921|-89.0025|lutheran|612 North Randall Avenue|Janesville|WI|53545||https://flcj.org/
+w362486539|Adams Lutheran Church|42.7648|-89.7733|lutheran|N7148 County Highway A|Argyle|WI|53504|(608) 543-3242|http://www.adamslutheranchurch.com/
+w366066869|St. John Lutheran Church|42.6861|-89.0239|lutheran|302 North Parker Drive|Janesville|WI|53545|(608) 752-3159|https://www.facebook.com/pages/Saint-John-Lutheran-Church/110227889071920
+w366067002|First Lutheran Church|42.6921|-89.0025|lutheran|612 North Randall Avenue|Janesville|WI|53545|(608) 752-7434|https://flcj.org/
 w366900269|Albany Lutheran Church|42.7141|-89.4373|lutheran|601 North Mechanic Street|Albany|WI|53502|(608) 862-3080
 w367153773|Gospel Hall|42.6210|-89.3765||908 1st Center Avenue|Brodhead|WI|53520
-w369188633|Brooklyn Lutheran Church|42.8542|-89.3747|lutheran|101 2nd street|Brooklyn|WI|53521|(608) 455-3852
-w369219141|Albany United Methodist Church|42.7023|-89.4397|methodist|500 Park Street|Albany|WI|53502|(608) 862-3206
+w369188633|Brooklyn Lutheran Church|42.8542|-89.3747|lutheran|101 2nd street|Brooklyn|WI|53521|(608) 455-3852|http://brooklynlutheranchurch.org
+w369219141|Albany United Methodist Church|42.7023|-89.4397|methodist|500 Park Street|Albany|WI|53502|(608) 862-3206|http://www.albanyumchurch.com/
 w369612017|Zwingli United Church of Christ|42.7460|-89.5902|ucc|416 East Lake Avenue|Monticello|WI|53570|(608) 938-4369|https://zwingliucc.com/
 w371439791|United Methodist church of Christ|42.6252|-89.3771|churchofchrist||Brodhead|WI
 w380506786|Grace United Methodist Church|42.8585|-89.5381|methodist|246 West Pearl Street|Belleville|WI|53508|(608) 424-3859|http://www.graceumcbelleville.org/
-w380873128|Faith Lutheran Church|42.6873|-89.0465|lutheran|2116 Mineral Point Avenue|Janesville|WI|53548
+w380873128|Faith Lutheran Church|42.6873|-89.0465|lutheran|2116 Mineral Point Avenue|Janesville|WI|53548|(608) 754-0261|http://faithlutheranjanesville.org/
 w39017161|Swiss United Church of Christ|42.8160|-89.6338|ucc|18 5th Avenue|New Glarus|WI|53574|(608) 527-2119|https://swisschurch.org/
 w398211712|Grace Independant Baptist Church|42.5878|-89.3930|baptist|W624 Clarence Lane|Brodhead|WI|53520|(608) 897-8454|https://www.gibcbrodhead.org/
 w40115857|Magnolia Advent Christian Church|42.7162|-89.2919||14726 County Road A|Evansville|WI|53536|(608) 876-6763
-w401707890|Saint Pauls Lutheran Church|42.4973|-89.9981|lutheran||Warren|IL
-w412994347|Memorial Baptist Church|42.9891|-89.5331|baptist|201 South Main Street|Verona|WI||(608) 845-7125|https://mbcverona.org/
-w419563423|St Peters Evangelical Lutheran Church|42.6133|-89.3822|lutheran|West 6th Avenue|Brodhead|WI|53520|(608) 897-2092
+w401707890|Saint Pauls Lutheran Church|42.4973|-89.9981|lutheran|209 Clinton St|Warren|IL|61087|(815) 745-3444|http://www.stpaulswarren.org/
+w412994347|Memorial Baptist Church|42.9891|-89.5331|baptist|201 South Main Street|Verona|WI|53593|(608) 845-7125|https://mbcverona.org/
+w419563423|St Peters Evangelical Lutheran Church|42.6133|-89.3822|lutheran|West 6th Avenue|Brodhead|WI|53520|(608) 897-2092|https://www.stpeterlutheranbrodhead.com/
 w429415485|West Koshkonong Lutheran Church|42.9895|-89.1557|lutheran|1911 Koshkonong Road|Stoughton|WI|53589|(608) 873-9456|http://westkoshkonongchurch.weebly.com/|Su 09:30
 w429415492|Western Koshkonong Lutheran Church|42.9914|-89.1560|lutheran|2633 Church Street|Cottage Grove|WI|53527|(608) 873-6744|https://westernkoshkonong.org/
 w429541979|Saint Andrew Church|42.9947|-89.5329|catholic|301 North Main Street|Verona|WI|53593|(608) 845-6613|https://pastorate20.org/
 w431113598|First United Church of Christ|42.8577|-89.5317|ucc|130 East Church Street|Belleville|WI|53508|(608) 424-3572|http://www.bellevillefirstucc.org/
-w432712768|Church of the Brethren|42.0445|-89.4404|mennonite|411 Church Street|Mount Morris|IL|61054
+w432712768|Church of the Brethren|42.0445|-89.4404|mennonite|411 Church Street|Mount Morris|IL|61054|(815) 734-4573|http://www.brethren.org/
 w439002491|Trinity Episcopal Church|42.6839|-89.0185|episcopal|409 East Court Street|Janesville|WI|53545|(608) 754-3402|http://www.trinityjanesville.org/
-w441628686|Argyle Lutheran Church|42.7015|-89.8632|lutheran|100 East Street|Argyle|WI|53504|(608) 543-3242
+w441628686|Argyle Lutheran Church|42.7015|-89.8632|lutheran|100 East Street|Argyle|WI|53504|(608) 543-3242|http://www.argylewi.org/community.html
 w441628688|St. Joseph Catholic Church|42.7039|-89.8637|catholic|311 North Lafayette Street|Argyle|WI|53504|(608) 543-3631|https://sites.google.com/site/elafpar/
-w448140352|Midwest Christian Center|42.6850|-89.0301||336 North Jackson Street|Janesville|WI|53548
+w448140352|Midwest Christian Center|42.6850|-89.0301||336 North Jackson Street|Janesville|WI|53548|(608) 755-1750|https://midwest-christian-center-wi.hub.biz/
 w448326808|First Congregational United Church of Christ|42.6802|-89.0266|ucc|54 South Jackson Street|Janesville|WI|53548|(608) 752-8716|https://janesvilleucc.org/
 w448330233|All Saints Anglican Catholic Church|42.6778|-89.0280|catholic|169 South Academy Street|Janesville|WI||(608) 572-7469|https://lchr.org/a/14/od/
-w448848716|St Patrick's Catholic Church|42.6764|-89.0265|catholic|315 Cherry Street|Janesville|WI|53548
-w458012203|Christ the King Community Church|42.9166|-89.2250|nondenom||Stoughton|WI
-w458328713|Covenant Lutheran Church|42.9320|-89.2303|lutheran||Stoughton|WI
-w464959745|East Wiota Lutheran Church|42.6458|-89.9089|lutheran|10311 State Highway 78|South Wayne|WI|53587
+w448848716|St Patrick's Catholic Church|42.6764|-89.0265|catholic|315 Cherry Street|Janesville|WI|53548|(608) 752-8708|http://www.stpats.org
+w458012203|Christ the King Community Church|42.9166|-89.2250|nondenom|401 W Main St|Stoughton|WI|53589|(608) 877-0303|http://www.christthekingcc.org
+w458328713|Covenant Lutheran Church|42.9320|-89.2303|lutheran|1525 N Van Buren St|Stoughton|WI|53589|(608) 873-7494|http://www.covluth.org/
+w464959745|East Wiota Lutheran Church|42.6458|-89.9089|lutheran|10311 State Highway 78|South Wayne|WI|53587|(608) 465-3379
 w464962043|Wiota Lutheran Church|42.6362|-89.9493|lutheran|6682 State Highway 78|South Wayne|WI|53587|(608) 968-3432|https://www.wiotalutheranchurch.org/
-w465499407|Cornerstone Lutheran Church|42.6943|-89.8484|lutheran|1540 Old Highway 81|Argyle|WI|53504
+w465499407|Cornerstone Lutheran Church|42.6943|-89.8484|lutheran|1540 Old Highway 81|Argyle|WI|53504|(608) 543-3630|http://cornerstoneargyle.com/
 w470074456|Our Saviors Lutheran Church|42.5688|-89.8741|lutheran|407 East Center Street|South Wayne|WI|53587
 w470074463|St. John's Catholic church|42.5678|-89.8759|catholic||South Wayne|WI
-w471993194|Grace Lutheran Church|42.3121|-89.0607|lutheran||Loves Park|IL
+w471993194|Grace Lutheran Church|42.3121|-89.0607|lutheran|343 Grand Ave|Loves Park|IL|61111|(815) 633-8075|https://www.gracelovespark.org/
 w473096520|Rockford First Chapel|42.2976|-89.0039|||Rockford|IL
 w473165430|Liberty In The Spirit Church|42.3162|-89.0878|baptist|1815 West Riverside Boulevard|Rockford|IL|61103|(815) 633-5211
 w473174787|Glad Tidings Church|42.3471|-89.0280|||Machesney Park|IL
-w473174788|Harlem United Methodist Church|42.3449|-89.0281|methodist||Machesney Park|IL
-w473207566|Old Stone Church|42.4559|-89.0722||101 East Union Street|Rockton|IL|61072|(815) 624-6212|https://www.oldstonechurch.net/
+w473174788|Harlem United Methodist Church|42.3449|-89.0281|methodist|8401 N Alpine Rd|Machesney Park|IL|61115|(815) 633-1450|http://www.harlemumc.org/
+w473207566|Old Stone Church|42.4559|-89.0722|ucc|101 East Union Street|Rockton|IL|61072|(815) 624-6212|https://www.oldstonechurch.net/
 w473207569|Rockton United Methodist Church|42.4543|-89.0728|methodist|102 West Chapel Street|Rockton|IL|61072|(815) 624-7591|https://rocktonumc.org/
-w473335840|St. Thomas|42.4995|-89.0279|catholic||Beloit|WI
-w473336951|First Congressional Church|42.5017|-89.0277|||Beloit|WI
-w473410780|New Zion Baptist Church|42.5256|-89.0286|baptist|1905 Mound Avenue|Beloit|WI|53511
+w473335840|St. Thomas|42.4995|-89.0279|catholic|840 E Grand Ave|Beloit|WI|53511|(608) 362-3821|https://www.stthomasbeloit.org
+w473336951|First Congressional Church|42.5017|-89.0277|ucc|801 Bushnell St|Beloit|WI|53511|(608) 362-4821|http://www.firstcon.org/
+w473410780|New Zion Baptist Church|42.5256|-89.0286|baptist|1905 Mound Avenue|Beloit|WI|53511|(608) 362-2010|http://newzionbeloit.com/
 w473417241|First Pentecostal Church of South Beloit|42.4956|-89.0457|pentecostal|Illinois Street|South Beloit|WI
-w483325554|New Horizon Methodist Church|42.6532|-89.2201|methodist|1726 South Murphy Road|Janesville|WI|53548
-w51480710|Primrose Lutheran Church|42.8828|-89.6654|lutheran|8770 Ridge Drive|Belleville|WI|53508
-w517476859|St. Bernadette Parish Community|42.9978|-89.9960|catholic|803 Main Street|Ridgeway|WI|53582
+w483325554|New Horizon Methodist Church|42.6532|-89.2201|methodist|1726 South Murphy Road|Janesville|WI|53548|(608) 876-6256|http://www.newhorizonumc.net/
+w51480710|Primrose Lutheran Church|42.8828|-89.6654|lutheran|8770 Ridge Drive|Belleville|WI|53508|(608) 832-4435|http://primrosechurch.org/
+w517476859|St. Bernadette Parish Community|42.9978|-89.9960|catholic|803 Main Street|Ridgeway|WI|53582|(608) 924-2441|http://www.saintbridgetchurch.org
 w541799770|Grace Episcopal Church|42.2964|-89.6244|episcopal|10 South Cherry Avenue|Freeport|IL|61032|(815) 232-4422|https://gracechurchfreeport.org/
-w541799773|First Presbyterian Church|42.2972|-89.6236|presbyterian|302 West Stephenson Street|Freeport|IL|61032|(815) 235-3159
-w574634720|Mount Carroll Church of God|42.0873|-89.9758|pentecostal|816 South Clay Street|Mount Carroll|IL|61053
-w576373997|Resurrection Lutheran Church|42.9608|-89.5120|lutheran|6705 Wesner Lane|Verona|WI|53593||https://www.rlcverona.org/
-w607246544|Hillcrest Bible Church|42.9354|-89.3689|nondenom||Oregon|WI
-w634907189|Salem United Church of Christ|42.9904|-89.5423|ucc|502 Mark Drive|Verona|WI|53593
-w65999766|Hauge Log Church|42.9301|-89.8203|lutheran|1359 County Road Z|Mt Horeb|WI|53572||http://www.haugelogchurch.org/
+w541799773|First Presbyterian Church|42.2972|-89.6236|presbyterian|302 West Stephenson Street|Freeport|IL|61032|(815) 235-3159|http://www.upcfreeport.org/
+w574634720|Mount Carroll Church of God|42.0873|-89.9758|pentecostal|816 South Clay Street|Mount Carroll|IL|61053|(815) 244-4453|http://www.mcchurchofgod.org/
+w576373997|Resurrection Lutheran Church|42.9608|-89.5120|lutheran|6705 Wesner Lane|Verona|WI|53593|(608) 218-4438|https://www.rlcverona.org/
+w607246544|Hillcrest Bible Church|42.9354|-89.3689|nondenom|752 E Netherwood St|Oregon|WI|53575|(608) 835-7972|http://www.hillcrestbiblechurch.com/
+w634907189|Salem United Church of Christ|42.9904|-89.5423|ucc|502 Mark Drive|Verona|WI|53593|(608) 845-7315|http://www.salemchurchverona.org/
+w65999766|Hauge Log Church|42.9301|-89.8203|lutheran|1359 County Road Z|Mt Horeb|WI|53572|(608) 437-4419|http://www.haugelogchurch.org/
 w67121348|York Memorial Lutheran Church|42.8468|-89.8085|lutheran|W9407 State Highway 78|Blanchardville|WI|53516|(608) 523-4336|https://yorkmemoriallutheranchurch.weebly.com/
-w675809573|Saint James Lutheran Church|42.9839|-89.5329|lutheran|427 South Main Street|Verona|WI|53593||https://stjamesverona.org/|Su 09:00; Sa 17:00|w
-w677188151|Saints Constantine & Helen Orthodox Church|42.2673|-89.0831|orthodox|108 North 5th Street|Rockford|IL||(815) 963-8625|https://www.constantineandhelen.org/
-w681741194|Calvary Church of Christ|42.2442|-89.0103|churchofchrist||Rockford|IL
+w675809573|Saint James Lutheran Church|42.9839|-89.5329|lutheran|427 South Main Street|Verona|WI|53593|(608) 845-6922|https://stjamesverona.org/|Su 09:00; Sa 17:00|w
+w677188151|Saints Constantine & Helen Orthodox Church|42.2673|-89.0831|orthodox|108 North 5th Street|Rockford|IL|61107|(815) 963-8625|https://www.constantineandhelen.org/
+w681741194|Calvary Church of Christ|42.2442|-89.0103|churchofchrist|5455 Charles St|Rockford|IL|61108|(815) 398-4940|http://calvaryrockford.com/
 w688280458|Mount Sinai Baptist Church|42.2766|-89.1188|baptist|1901 West State Street|Rockford|IL|61102|(815) 964-5852
 w688280487|Grace United Methodist Church|42.2761|-89.1113|methodist||Rockford|IL
 w690536555|First Baptist Church|42.1272|-89.2508|baptist||Byron|IL
-w691687590|Lena United Methodist Church|42.3776|-89.8260|methodist||Lena|IL
+w691687590|Lena United Methodist Church|42.3776|-89.8260|methodist|118 W Mason St|Lena|IL|61048|(815) 369-5291
 w700234117|Roscoe United Methodist Church|42.4180|-89.0102|methodist|10816 Broad Street|Roscoe|IL|61073|(815) 623-2292|http://www.roscoumc.org|Su 08:30; Su 10:00; Su 11:11|w
-w70418510|Trinity Lutheran Church|42.2698|-89.0879|lutheran|200 North 1st Street|Rockford|IL
-w70427315|Saint James Roman Catholic Church|42.2712|-89.0850|catholic|428 North 2nd Street|Rockford|IL
-w70431348|Breakthrough Church|42.2753|-89.0928||415 North Church Street|Rockford|IL|61101||https://mybreakthrough.online/
+w70418510|Trinity Lutheran Church|42.2698|-89.0879|lutheran|200 North 1st Street|Rockford|IL|61107|(815) 963-4446|http://www.trinityrockford.org/
+w70427315|Saint James Roman Catholic Church|42.2712|-89.0850|catholic|428 North 2nd Street|Rockford|IL|61107|(815) 962-1214|http://www.stjamesrockford.com/
+w70431348|Breakthrough Church|42.2753|-89.0928||415 North Church Street|Rockford|IL|61101|(815) 519-8144|https://mybreakthrough.online/
 w70450753|Saint Peter Cathedral|42.2850|-89.0830|catholic|1243 North Church Street|Rockford|IL|61103|(815) 965-2765|https://www.cathedralofstpeter.org/
 w70462093|Christ Unity Church|42.2753|-89.0911||515 North Main Street|Rockford|IL|61103
-w71035279|Saint Matthew Lutheran Church|42.3141|-89.1328|lutheran|4881 Kilburn Avenue|Rockford|IL|61101|(815) 963-5435
-w714975798|Redemption City Church|42.2534|-89.0054|baptist|5500 Newburg Road|Rockford|IL|61108
+w71035279|Saint Matthew Lutheran Church|42.3141|-89.1328|lutheran|4881 Kilburn Avenue|Rockford|IL|61101|(815) 963-5435|http://www.stpaulrockford.org/
+w714975798|Redemption City Church|42.2534|-89.0054|baptist|5500 Newburg Road|Rockford|IL|61108|(815) 399-1388|http://www.elimbaptist.org
 w731805292|Dwelling Place|42.2521|-89.0007||1559 Newburg Road|Rockford|IL|61108|(815) 226-1018
-w743140561|Saint Anskars Episcopal Church|42.2958|-89.0234|episcopal||Loves Park|IL
+w743140561|Saint Anskars Episcopal Church|42.2958|-89.0234|episcopal|4801 Spring Creek Rd|Loves Park|IL|61114|(815) 877-1226|http://www.stanskars.org/
 w75242009|Shepherd of the Hills Lutheran Church|42.8096|-89.6399|lutheran|506 12th Avenue|New Glarus|WI|53574|(608) 527-2322|http://shepherdofthehills.blogspot.com/
-w759259089|First Free Methodist Church|42.3327|-89.6334|methodist|2157 IL-26|Freeport|IL|61032|(815) 232-7655
+w759259089|First Free Methodist Church|42.3327|-89.6334|methodist|2157 IL-26|Freeport|IL|61032|(815) 232-7655|http://freeportffmc.org/
 w759272694|Crossroads Community Church|42.3259|-89.6342|nondenom|1668 Crossroads Lane|Freeport|IL|61032|(815) 233-9004|https://crossroadscn.com/
-w760852603|Richland Church|42.4096|-89.6894|||Cedarville|IL
+w760852603|Richland Church|42.4096|-89.6894|methodist|3872 W Richland Rd|Cedarville|IL|61032|(815) 235-9446
 w760899240|Durand United Methodist Church|42.4375|-89.3317|methodist|102 East Main Street|Durand|IL|61024|(815) 248-2461
-w761356120|Fisher Memorial Chapel|42.2700|-89.0204|nondenom||Rockford|IL
-w762799032|Saint Pauls United Church of Christ|42.4296|-89.4431|ucc|8800 East Eppleyanna Road|Davis|IL|61019|(815) 865-5314
+w761356120|Fisher Memorial Chapel|42.2700|-89.0204|nondenom|Burpee Student Center|Rockford|IL|61108|(815) 226-4039|https://www.rockford.edu/media/rockfordedu/pages/campusand...
+w762799032|Saint Pauls United Church of Christ|42.4296|-89.4431|ucc|8800 East Eppleyanna Road|Davis|IL|61019|(815) 865-5314|http://stpaulchurchofepleyanna.com/
 w762964950|Tabor Lutheran Church|42.2543|-89.0602|lutheran|2233 12th Avenue|Rockford|IL|61104|(815) 397-2605|http://taborlutheranchurch.org/
 w762964964|Redeemer Lutheran Church|42.2589|-89.0646|lutheran|827 16th Street|Rockford|IL|61104|(815) 397-2227|http://redeemerrockford.org/
 w764174883|Nora Community Church|42.4569|-89.9473|nondenom|133 Chestnut Street|Nora|IL|61048
-w765133827|serbian orthodox church|42.3159|-89.1215|orthodox|4301 West Riverside Boulevard|Rockford|IL|61101
+w765133827|serbian orthodox church|42.3159|-89.1215|orthodox|4301 West Riverside Boulevard|Rockford|IL|61101|(224) 716-1930|https://crkvarockford.wordpress.com
 w765133839|Riverside Assembly of God Church|42.3145|-89.1196|pentecostal|4242 West Riverside Boulevard|Rockford|IL|61101|(815) 962-5913|https://riversiderockford.com/
 w765855126|Burritt Community Church|42.3420|-89.2021|methodist|8378 Trask Bridge Road|Rockford|IL|61101|(815) 964-6466
 w766182431|Irish Grove Church|42.3800|-89.4078|||Davis|IL
-w766359822|Saint Marys Catholic Church|42.3115|-89.3604|catholic|West 5th Street|Pecatonica|IL|61063
-w766359847|First Congregational Church|42.3109|-89.3613|ucc|633 Reed Street|Pecatonica|IL|61063|(815) 239-1195
+w766359822|Saint Marys Catholic Church|42.3115|-89.3604|catholic|West 5th Street|Pecatonica|IL|61063|(815) 239-1271|http://stmarysparish.org
+w766359847|First Congregational Church|42.3109|-89.3613|ucc|633 Reed Street|Pecatonica|IL|61063|(815) 239-1195|https://www.first-church.org
 w766359850|Connecting Point Church|42.3108|-89.3591||630 Main Street|Pecatonica|IL|61063|(815) 235-9537|https://cpcpec.com/
 w766359873|Pecatonica United Methodist Church|42.3121|-89.3578|methodist|528 Washington Street|Pecatonica|IL|61063|(815) 239-1110|https://www.pecumc.org/
-w766359893|First Lutheran Church|42.3109|-89.3568|lutheran|Taylor Street|Pecatonica|IL|61063
+w766359893|First Lutheran Church|42.3109|-89.3568|lutheran|Taylor Street|Pecatonica|IL|61063|(815) 239-2390|http://Firstluthpec.com/
 w766363326|First Baptist Church|42.3093|-89.3581|baptist|819 Washington Street|Pecatonica|IL|61063|(815) 239-1533|https://www.firstbaptistpec.com/
 w766380256|United Lutheran Church|42.3149|-89.0981|lutheran|3630 West Riverside Boulevard|Rockford|IL|61103|(815) 654-3880|http://www.unitedlutheranrockford.com/
-w766449426|Aldersgate United Methodist Church|42.3183|-89.0961|methodist||Loves Park|IL
-w766455818|Indian Grove Country Church|42.4107|-89.4808||6970 IL-75|Rock City|IL|61070|(815) 865-5000
+w766449426|Aldersgate United Methodist Church|42.3183|-89.0961|methodist|4055 N Rockton Ave|Loves Park|IL|61103|(815) 654-3800|http://www.aldersgaterkfd.com/
+w766455818|Indian Grove Country Church|42.4107|-89.4808||6970 IL-75|Rock City|IL|61070|(815) 865-5000|http://www.indiangrovechurch.com/
 w766512107|Dakota United Methodist Church|42.3881|-89.5280|methodist|120 South Church Street|Dakota|IL|61018|(815) 449-2613|http://www.dakotaumc.org/
 w766554959|New Life Bible Church|42.2862|-89.3029|nondenom|2285 North Hoisington Road|Pecatonica|IL|61063|(815) 335-1405|http://www.winnlbc.com/
 w766657073|Mennonite Church|42.3604|-89.5461|mennonite|3416 East Brick School Road|Freeport|IL|61032|(815) 449-2498|https://www.freeportmennonite.com/
-w766710950|Cornerstone Foursquare Church|42.4276|-89.3310|pentecostal|12111 Center Road|Durand|IL|61024|(815) 248-8053
+w766710950|Cornerstone Foursquare Church|42.4276|-89.3310|pentecostal|12111 Center Road|Durand|IL|61024|(815) 248-8053|http://www.cornerstonespiritfilledchurch.org
 w767722311|Cedarville Emanuel Church|42.3771|-89.6355||175 North Cedar Street|Cedarville|IL|61013|(815) 563-4315|https://www.cedarec.weebly.com/
 w768298873|First Evangelical Lutheran Church|42.0959|-89.9779|lutheran|301 South Clay Street|Mount Carroll|IL|61053|(815) 244-8044|https://www.firstlutheranmc.com/home
 w768331732|Cedarville Baptist Church|42.3746|-89.6235|baptist|444 West Cedarville Road|Cedarville|IL|61013|(815) 563-4023|https://cbcofcedarville.org/
@@ -386,85 +693,85 @@ w772857886|Silver Creek Reformed Church|42.2107|-89.4940|reformed|326 South Bunk
 w772869181|Inspired Word Church|42.2912|-89.6290||700 West Chestnut Street|Freeport|IL|61032|(815) 599-8616|https://inspiredwordchurch.org/
 w772869182|First Church of the Open Bible|42.2943|-89.6858||West Stephenson Street|Freeport|IL|61032|(815) 235-7216|https://www.freeportopenbible.com/
 w772869188|Freeport Church of Christ|42.2809|-89.6136|churchofchrist|1635 South Carrol Avenue|Freeport|IL|61032|(815) 235-1008|https://freeportchurch.net/
-w772873318|Prince of Peace Lutheran Church|42.2944|-89.6644|lutheran||Freeport|IL||(815) 232-4911|http://www.princeofpeacefreeport.com/
+w772873318|Prince of Peace Lutheran Church|42.2944|-89.6644|lutheran|2700 W Stephenson St|Freeport|IL|61032|(815) 232-4911|http://www.princeofpeacefreeport.com/
 w772873324|Park Hills Evangelical Free church|42.2928|-89.6615||2525 West Stephenson Street|Freeport|IL|61032|(815) 232-6159|https://www.parkhillschurch.com/
 w772879781|St Thomas Aquinas Catholic Church|42.2831|-89.6695|catholic|1400 Kiwanis Drive|Freeport|IL|61032|(815) 232-3225|https://www.stthomasfreeport.org/
-w772897067|Friendship Missionary Baptist Church|42.2904|-89.6146|baptist|920 South Carrol Avenue|Freeport|IL|61032|(815) 235-1534
+w772897067|Friendship Missionary Baptist Church|42.2904|-89.6146|baptist|920 South Carrol Avenue|Freeport|IL|61032|(815) 235-1534|https://friendship-missionary-baptist-church-il-1.hub.biz/
 w772897904|Bethany United Church of Christ|42.2931|-89.6576|ucc|2341 West Stephenson Street|Freeport|IL|61032|(815) 232-5722|https://bethanyuccfp.org/
 w772899059|First Church of the Nazarene|42.2865|-89.6143|nazarene|125 East Empire Street|Freeport|IL|61032|(815) 232-2532|http://freeportilnazarene.org/
 w772902249|Freeport Church of the Brethren|42.2937|-89.6316|mennonite|777 West Pleasant Street|Freeport|IL|61032|(815) 232-1938|https://www.brethren.org/
 w772904486|St Paul Missionary Baptist Church|42.3010|-89.6094|baptist|607 East Sthephenson Street|Freeport|IL|61032|(815) 232-6043|https://www.stpaulfreeport.org/
 w772937264|Mt. Calvary Church of God in Christ|42.2823|-89.6107|pentecostal|420 Challenge Street|Freeport|IL|61032|(815) 232-4021|https://mtcalvaryfreeport.com/
-w772941413|Evangelistic Church God in Christ|42.2962|-89.6129||440 South Benton Avenue|Freeport|IL|61032|(815) 235-0885|https://www.ecogicfreeport.org/
-w772941422|Saint James Christian Methodist Episcopal Church|42.2866|-89.6023|methodist|1001 East Empire Street|Freeport|IL|61032|(815) 233-0932
+w772941413|Evangelistic Church God in Christ|42.2962|-89.6129|pentecostal|440 South Benton Avenue|Freeport|IL|61032|(815) 235-0885|https://www.ecogicfreeport.org/
+w772941422|Saint James Christian Methodist Episcopal Church|42.2866|-89.6023|methodist|1001 East Empire Street|Freeport|IL|61032|(815) 233-0932|http://stjamesamechurch.homestead.com/
 w772943571|Second Baptist Church|42.3036|-89.6100|baptist|209 North Wilber Avenue|Freeport|IL|61032|(815) 232-7713
 w772947514|First Church of Christ Scientist|42.2961|-89.6252||429 West Stephenson Street|Freeport|IL|61032
-w772947529|True Vine Worship Center|42.2953|-89.6259||530 West Main Street|Freeport|IL|61032|(815) 232-3936
+w772947529|True Vine Worship Center|42.2953|-89.6259||530 West Main Street|Freeport|IL|61032|(815) 232-3936|https://linktr.ee/truevinefreeport
 w773036561|Faith Center|42.2933|-89.6195||203 West Pleasant Street|Freeport|IL|61032|(815) 616-8040|https://faithcenterfreeport.org/
 w773036562|Holy Cross Greek Orthodox Church|42.2932|-89.6184|orthodox|607 South Galena Avenue|Freeport|IL|61032|(815) 865-5227
-w773036580|Embury United Methodist Church|42.2937|-89.6188|methodist|515 South Galena Avenue|Freeport|IL|61032|(815) 232-3109
+w773036580|Embury United Methodist Church|42.2937|-89.6188|methodist|515 South Galena Avenue|Freeport|IL|61032|(815) 232-3109|http://umc.org
 w773040331|Saint Josephs Roman Catholic Church|42.2939|-89.6202|catholic|West Iroquois Street|Freeport|IL|61032|(815) 232-8271|https://www.rockforddiocese.org/parishes/parish-information/?parish=40
-w773040333|First Lutheran Church|42.2952|-89.6199|lutheran|303 South Galena Avenue|Freeport|IL|61032|(815) 235-9790
+w773040333|First Lutheran Church|42.2952|-89.6199|lutheran|303 South Galena Avenue|Freeport|IL|61032|(815) 235-9790|http://firstlutheranfreeport.org/
 w773054099|St. Mary's Catholic Church|42.2924|-89.6159|catholic|704 South State Avenue|Freeport|IL|61032|(815) 232-8271|https://www.rockforddiocese.org/parishes/parish-information/?parish=41
-w773054102|Philippians MB Church|42.2929|-89.6161||615 South Chicago Avenue|Freeport|IL|61032
-w773054104|New Jerusalem Church of God|42.2943|-89.6161|pentecostal|4 East Iroquois Street|Freeport|IL|61032|(815) 235-8034
+w773054102|Philippians MB Church|42.2929|-89.6161|baptist|615 South Chicago Avenue|Freeport|IL|61032|(815) 232-2124|http://www.nbc.com
+w773054104|New Jerusalem Church of God|42.2943|-89.6161|pentecostal|4 East Iroquois Street|Freeport|IL|61032|(815) 235-8034|http://newjerusalemcogictemple.yolasite.com/
 w773056273|Immanuel Evangelical Lutheran|42.2877|-89.6597|lutheran|1993 Church Street|Freeport|IL|61032|(815) 235-1993
-w773056276|Zion Church|42.2977|-89.6958||4292 West Stephenson St Road|Freeport|IL|61032|(815) 233-1940
-w773148083|First United Methodist Church|42.3101|-89.6698|methodist|503 West Lily Creek Road|Freeport|IL|61032|(815) 232-6210
-w778657624|Orangeville United Methodist Church|42.4675|-89.6450|methodist|111 South East Street|Orangeville|IL|61060|(815) 789-3170
-w780383906|Holy Family Roman Catholic Church|42.2844|-89.0297|catholic||Rockford|IL
-w792742994|Church of the Nazarene|42.7070|-89.0017|nazarene||Janesville|WI
+w773056276|Zion Church|42.2977|-89.6958||4292 West Stephenson St Road|Freeport|IL|61032|(815) 233-1940|http://www.zionchurchoffreeport.org
+w773148083|First United Methodist Church|42.3101|-89.6698|methodist|503 West Lily Creek Road|Freeport|IL|61032|(815) 232-6210|http://www.umc.org
+w778657624|Orangeville United Methodist Church|42.4675|-89.6450|methodist|111 South East Street|Orangeville|IL|61060|(815) 789-3170|http://orangevilleumc.org/
+w780383906|Holy Family Roman Catholic Church|42.2844|-89.0297|catholic|4401 Highcrest Rd|Rockford|IL|61107|(815) 398-4280|http://www.holyfamilyrockford.org/
+w792742994|Church of the Nazarene|42.7070|-89.0017|nazarene|1710 Randolph Rd|Janesville|WI|53545|(608) 554-7531|http://www.nazarene.org
 w795029182|Jefferson Heights Baptist Church|42.2386|-89.0447|baptist|3312 Harrison Avenue|Rockford|IL|61108
-w798037533|Peace Evangelical Lutheran Church|42.6575|-89.0489|lutheran|1550 South Osborne Street|Janesville|WI
-w807942398|United Methodist Church of Byron|42.1272|-89.2649|methodist||Byron|IL
-w810379060|New Life Center|42.2950|-89.1061||2212 Kilburn Avenue|Rockford|IL|61101|(815) 964-7026
-w810381568|Christian Union Church|42.2912|-89.1038||1705 Kilburn Avenue|Rockford|IL|61101|(815) 963-3808
-w810648211|My Father's House|42.2888|-89.0954||2405 Auburn Street|Rockford|IL|61103|(815) 969-7909|https://my-father-s-house-worship-center.hub.biz/
-w812321935|Spring Creek Congregational Church|42.2970|-89.0274|ucc||Loves Park|IL
+w798037533|Peace Evangelical Lutheran Church|42.6575|-89.0489|lutheran|1550 South Osborne Street|Janesville|WI|53546|(608) 752-0258|http://www.peacejanesville.com/
+w807942398|United Methodist Church of Byron|42.1272|-89.2649|methodist|701 W 2nd St #1453|Byron|IL|61010|(815) 234-8777|http://www.unitedchurchofbyron.org/
+w810379060|New Life Center|42.2950|-89.1061|pentecostal|2212 Kilburn Avenue|Rockford|IL|61101|(815) 964-7026
+w810381568|Christian Union Church|42.2912|-89.1038|pentecostal|1705 Kilburn Avenue|Rockford|IL|61101|(815) 963-3808|http://www.ustream.tv/channel/christian-union-church
+w810648211|My Father's House|42.2888|-89.0954|baptist|2405 Auburn Street|Rockford|IL|61103|(815) 969-7909|https://my-father-s-house-worship-center.hub.biz/
+w812321935|Spring Creek Congregational Church|42.2970|-89.0274|ucc|4500 Spring Creek Rd|Loves Park|IL|61114|(815) 877-2576|http://www.springcreekucc.org/
 w821665090|United Brethren in Christ Church|42.2931|-89.1054|mennonite|2002 Kilburn Avenue|Rockford|IL|61101
 w822177029|Beverly Park General Baptist Church|42.2940|-89.1155|baptist|2105 Montrose Avenue|Rockford|IL|61101|(815) 961-0811
-w822205220|Halsted Road Baptist|42.3097|-89.1108|baptist||Rockford|IL
-w822991981|Second Christian Church|42.2833|-89.0970||950 North Rockton Avenue|Rockford|IL|61103|(815) 962-1237
+w822205220|Halsted Road Baptist|42.3097|-89.1108|baptist|3326 Halsted Rd|Rockford|IL|61101|(815) 964-6216|http://www.halstedroadbaptist.org/
+w822991981|Second Christian Church|42.2833|-89.0970||950 North Rockton Avenue|Rockford|IL|61103|(815) 962-1237|https://www.disciples.org/congregations/claiming-their-names
 w823000731|Deliverance Crusaders|42.2888|-89.0913|pentecostal|2101 Auburn Street|Rockford|IL|61103|(779) 774-9584
-w823046743|Bible Baptist Church of Harrison|42.4263|-89.1939|baptist|11878 Genese Street|Rockton|IL|61072|(815) 629-2425
-w823901931|Court Street United Methodist Church|42.2735|-89.0957|methodist||Rockford|IL
-w823901936|Second Congregational Church|42.2744|-89.0946|ucc||Rockford|IL
-w823916005|Emmanuel Episcopal Church|42.2751|-89.0940|episcopal||Rockford|IL
-w823982027|Saint Mary's Oratory|42.2721|-89.0984|catholic|517 Elm Street|Rockford|IL|61102||https://institute-christ-king.org/rockford-home/
+w823046743|Bible Baptist Church of Harrison|42.4263|-89.1939|baptist|11878 Genese Street|Rockton|IL|61072|(815) 629-2425|https://www.kjvchurches.com/churches/united-states/illinois/rockton/bible-baptist-church-of-harrison
+w823901931|Court Street United Methodist Church|42.2735|-89.0957|methodist|215 N Court St|Rockford|IL|61103|(815) 962-6061|http://www.courtstreetumc.org/
+w823901936|Second Congregational Church|42.2744|-89.0946|ucc|318 N Church St|Rockford|IL|61101|(815) 963-8431|http://www.secondfirst.org/
+w823916005|Emmanuel Episcopal Church|42.2751|-89.0940|episcopal|412 N Church St|Rockford|IL|61103|(815) 964-5514|https://www.youtube.com/@EmmanueRockford
+w823982027|Saint Mary's Oratory|42.2721|-89.0984|catholic|517 Elm Street|Rockford|IL|61102|(815) 965-5971|https://institute-christ-king.org/rockford-home/
 w824260668|First Baptist Church|42.2766|-89.0945|baptist|5304 Charles Street|Rockford|IL|61108|(815) 395-0550|https://www.fbcrockford.org
-w824663583|Centennial United Methodist Church|42.2664|-89.0892|methodist|219 South 2nd Street|Rockford|IL|61104
-w824663590|First Lutheran Church|42.2656|-89.0881|lutheran||Rockford|IL
-w824701948|West Side Church of God in Christ|42.2741|-89.1108|pentecostal|228 South Hinkley Avenue|Rockford|IL|61102
-w825002335|Saint Patrick's Roman Catholic Church|42.2817|-89.1265|catholic||Rockford|IL
-w825010287|Lutheran Church of the Good Shepherd|42.2922|-89.0962|lutheran|1829 North Rockton Avenue|Rockford|IL|61103|(815) 964-8637
-w825090634|Mount Zion Baptist Church|42.2794|-89.1070|baptist||Rockford|IL
-w825099965|Beth-Eden United Methodist Church|42.3071|-89.0864|methodist||Loves Park|IL
+w824663583|Centennial United Methodist Church|42.2664|-89.0892|methodist|219 South 2nd Street|Rockford|IL|61104|(815) 965-8611|http://www.umc.org
+w824663590|First Lutheran Church|42.2656|-89.0881|lutheran|225 S 3rd St|Rockford|IL|61104|(815) 962-6691|http://firstlutheranrockford.com/
+w824701948|West Side Church of God in Christ|42.2741|-89.1108|pentecostal|228 South Hinkley Avenue|Rockford|IL|61102|(815) 964-3256|http://westsidecogic.com/
+w825002335|Saint Patrick's Roman Catholic Church|42.2817|-89.1265|catholic|2505 School St|Rockford|IL|61101|(815) 965-9539|https://stpatrickrockford.org/
+w825010287|Lutheran Church of the Good Shepherd|42.2922|-89.0962|lutheran|1829 North Rockton Avenue|Rockford|IL|61103|(815) 964-8637|http://www.goodshepherdrockford.org/
+w825090634|Mount Zion Baptist Church|42.2794|-89.1070|baptist|404 N Avon St|Rockford|IL|61101|(815) 962-7813|http://mtzionnashville.org
+w825099965|Beth-Eden United Methodist Church|42.3071|-89.0864|methodist|3201 Huffman Blvd|Loves Park|IL|61103|(815) 877-9237|https://bethedenumcrockford.org/
 w825279929|Saint Bernadette's Roman Catholic Church|42.2979|-89.0946|catholic|2400 Bell Avenue|Rockford|IL|61103|(815) 968-0904|https://stbernadetterockford.com/
-w825313960|Saint Anthony of Padua Roman Catholic Church|42.2634|-89.1080|catholic||Rockford|IL|||https://www.stanthonyrockford.org/
-w825313971|Saint Paul Church of God in Christ|42.2541|-89.1123|pentecostal||Rockford|IL
-w825313974|Miles Memorial Christian Methodist Episcopal Church|42.2523|-89.1131|methodist||Rockford|IL
-w825313977|Mount Carmel Missionary Baptist Church|42.2573|-89.1133|baptist||Rockford|IL
-w825346021|Providence Baptist Church|42.2518|-89.1107|baptist||Rockford|IL
+w825313960|Saint Anthony of Padua Roman Catholic Church|42.2634|-89.1080|catholic|1010 Ferguson St|Rockford|IL|61102|(815) 965-2761|https://www.stanthonyrockford.org/
+w825313971|Saint Paul Church of God in Christ|42.2541|-89.1123|pentecostal|1001 Bishop Washington Ave|Rockford|IL|61102|(815) 965-2987|https://stpaulcogicrockford.com/
+w825313974|Miles Memorial Christian Methodist Episcopal Church|42.2523|-89.1131|methodist|1035 Michigan Ave|Rockford|IL|61102|(815) 963-6237
+w825313977|Mount Carmel Missionary Baptist Church|42.2573|-89.1133|baptist|1502 Rose Ave|Rockford|IL|61102|(815) 964-7929
+w825346021|Providence Baptist Church|42.2518|-89.1107|baptist|2209 Clifton Ave|Rockford|IL|61102|(815) 962-3415
 w826027045|Westminster Presbyterian Church|42.2748|-89.0476|presbyterian||Rockford|IL
-w826107017|Holiness Church of God|42.2572|-89.1017|pentecostal|1441 South Main Street|Rockford|IL|61102
-w826107087|Southside Church of God|42.2547|-89.1042|pentecostal|510 Island Avenue|Rockford|IL|61102|(815) 962-5282
-w826330996|Alpine Lutheran Church|42.2496|-89.0170|lutheran||Rockford|IL
-w826826823|Charity Missionary Baptist Church|42.2936|-89.1096|baptist|2020 Vermont Street|Rockford|IL|61101|(815) 968-7543
-w835677283|Gateway Open Bible Church|42.5261|-89.0766|nondenom|2405 West Spring Creek Road|Beloit|WI|53511|(608) 721-5555
+w826107017|Holiness Church of God|42.2572|-89.1017|pentecostal|1441 South Main Street|Rockford|IL|61102|(815) 968-3406
+w826107087|Southside Church of God|42.2547|-89.1042|pentecostal|510 Island Avenue|Rockford|IL|61102|(815) 962-5282|https://www.sschurchofgod.org
+w826330996|Alpine Lutheran Church|42.2496|-89.0170|lutheran|5001 Forest View Ave|Rockford|IL|61108|(815) 399-5013|http://www.alpinelutheran.com/
+w826826823|Charity Missionary Baptist Church|42.2936|-89.1096|baptist|2020 Vermont Street|Rockford|IL|61101|(815) 968-7543|https://pibhispano.wixsite.com/pibhispano
+w835677283|Gateway Open Bible Church|42.5261|-89.0766|nondenom|2405 West Spring Creek Road|Beloit|WI|53511|(608) 721-5555|http://www.gatewaybeloit.org/
 w835890541|Sun Valley Presbyterian Church|42.5215|-89.0658|presbyterian|1650 Sun Valley Drive|Beloit|WI|53511|(608) 365-7547|https://www.sunvalleypres.com/
 w835900924|Fellowship Baptist Church|42.4835|-89.0388|baptist|863 Roscoe Avenue|South Beloit|IL|61080|(815) 389-1378|https://fbcsouthbeloit.com/
 w836299634|St Paul's Episcopal Church|42.5014|-89.0394|episcopal|212 West Grand Avenue|Beloit|WI|53511|(608) 362-4312|https://www.stpaulsbeloit.org/
 w839193854|Tabernacle New Life|42.5113|-89.0536||1227 East Liberty Avenue|Beloit|WI|53511|(608) 207-3561
-w853357866|Prince of Peace Lutheran Church|42.4434|-89.0861|lutheran|2336 Freeport Road|Rockton|IL|61072|(815) 624-2115
+w853357866|Prince of Peace Lutheran Church|42.4434|-89.0861|lutheran|2336 Freeport Road|Rockton|IL|61072|(815) 624-2115|http://www.poprockton.com/
 w858298941|Saint Peters Roman Catholic Church|42.4886|-89.0394|catholic|620 Blackhawk Boulevard|South Beloit|IL|61080|(815) 525-3400|https://st-peter-church.com/
 w861228372|Church By the Side of the Road|42.4452|-89.0770||500 South Blackhawk Boulevard|Rockton|IL|61072|(815) 623-2232|https://churchbythesideoftheroad.com/
-w877368514|Bethel Baptist Church|42.2381|-89.0858|baptist|724 Harrison Avenue|Rockford|IL|61104||http://www.baptistgeneralstateconvention.org/about-us/our-churches/bethel-baptist-church.html
-w877393926|Evergreen Covenant Church|42.2234|-89.1264|||Rockford|IL
-w883030201|First Evangelical Covenant Church|42.2696|-89.0350||316 Wood Road|Rockford|IL
-w957648217|Saint John's|42.3898|-89.8375|lutheran|625 Country Lane Drive|Lena|IL|61048|||Sa 17:30; Su 08:00,10:30
+w877368514|Bethel Baptist Church|42.2381|-89.0858|baptist|724 Harrison Avenue|Rockford|IL|61104|(815) 397-4867|http://www.baptistgeneralstateconvention.org/about-us/our-churches/bethel-baptist-church.html
+w877393926|Evergreen Covenant Church|42.2234|-89.1264||3990 Prairie Rd|Rockford|IL|61102|(815) 962-6260|http://evergreencov.org
+w883030201|First Evangelical Covenant Church|42.2696|-89.0350||316 Wood Road|Rockford|IL|61107|(815) 398-4247|http://www.firstcovrockford.org/
+w957648217|Saint John's|42.3898|-89.8375|lutheran|625 Country Lane Drive|Lena|IL|61048|(815) 369-4035|http://www.stjohnslena.org|Sa 17:30; Su 08:00,10:30
 w96324698|Zwingli United Church of Christ|42.9272|-89.5270|ucc|1338 County Highway PB|Belleville|WI|53508|(608) 219-6447|https://www.paoliucc.com/
 w96779048|Hilltop Community Church|42.7065|-89.4409|nondenom|101 South Jackson Street|Albany|WI|53502|(608) 862-3790
 w96779059|St. Patrick's Cathollc Church|42.7045|-89.4327|catholic|410 East State Street|Albany|WI|53502|(608) 862-3400
 w969661434|Calvary Church|42.2125|-89.0582||20th Street|Rockford|IL
-w986700260|Our Lady of the Assumption|42.5297|-89.0037|catholic||Beloit|WI
+w986700260|Our Lady of the Assumption|42.5297|-89.0037|catholic|2222 Shopiere Rd|Beloit|WI|53511|(608) 362-9066|http://www.olabeloit.com
 w98819625|Peace EUB Church|42.7846|-89.3905||W537 County Highway C|Brooklyn|WI|53521

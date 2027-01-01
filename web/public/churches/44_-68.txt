@@ -1,19 +1,55 @@
 n358213405|Church in the Wildwood|44.5978|-67.8622|||Milbridge|ME
 n358222048|Mill River Church|44.5979|-67.8447|||Harrington|ME
 n358225337|Union Church|44.6023|-67.7756|||Addison|ME
-n358229991|Indian River Baptist Church|44.5729|-67.6425|baptist||Jonesport|ME
+n358229991|Indian River Baptist Church|44.5729|-67.6425|baptist|1423 Indian River Rd|Jonesport|ME|04606
 n358229995|Kennebec Baptist Church|44.6676|-67.4622|baptist||Machias|ME
 n358229996|Little River Church|44.6956|-67.7714|||Columbia Falls|ME
 n358230055|Saint Aidans Episcopal Church|44.7079|-67.4603|episcopal||Machias|ME
-n358230090|Whitneyville Congregational Church|44.7220|-67.5236|ucc||Whitneyville|ME
-w1315486679|Head of the River Church|44.6597|-67.2321||2411 Cutler Road|Cutler|ME|04626
-w1317270224|First Congregational Church of Cherryfield|44.5985|-67.9264|ucc|6 River Road|Cherryfield|ME|04622
+n358230090|Whitneyville Congregational Church|44.7220|-67.5236|ucc||Whitneyville|ME|||http://en.wikipedia.org/wiki/index.html
+o101836046155070|Dennysville-Edmunds Congregational Church|44.9046|-67.2287|ucc|15 King St|Dennysville|ME|04628|(207) 726-3905
+o114817822302224|All Souls By The Sea|44.4301|-67.9099||103 Over's Point Rd|Steuben|ME|04680
+o120954134402086|Machias Christian Fellowship|44.6649|-67.4596||3 Davis Rd|Machias|ME|04654|(207) 271-7407|http://www.ccmachias.com/
+o122687587229857|West Lubec Methodist Church|44.8288|-67.0402|methodist|county road|Lubec|ME|04652
+o129627898433430|Hope Bible Baptist Church|44.7698|-67.1984|baptist|523 US-1|Whiting|ME|04691|(207) 733-2955|http://Hbbcwhiting.com/
+o141663557491184|Lifespring Chapel Church of God|44.7496|-67.3583|pentecostal|91 Main St|East Machias|ME|04630|(207) 259-0943|http://www.churchofgod.org
+o143323642291918|Union Evangelical Church|44.6197|-67.7642|||Addison|ME|||http://en.wikipedia.org/wiki/index.html
+o149422582844257|Jonesboro UNION Church|44.6596|-67.5736||24 Looks Point Rd|Jonesboro|ME|04648|(207) 902-3314|http://jonesborouc.blogspot.com/
+o165027242628382|Cornerstone Church|44.9121|-67.0017|baptist|112 County Rd|Eastport|ME|04631|(207) 853-4208|http://www.cornerstoneeastport.org
+o171989277857985|Beals Advent Christian Church|44.5200|-67.6134||1 Big Pond Rd|Beals|ME|04611|(402) 830-1999
+o176640893121868|Bucks Harbor Baptist Church|44.6414|-67.3910|baptist|33 Ridge Rd|Machiasport|ME|04655|(716) 255-6708|http://www.bucksharborbaptist.com
+o185620635095315|Downeast Baptist Church|44.6927|-67.4800|baptist|393 Dublin St|Machias|ME|04654|(207) 461-9396|http://www.downeastbaptistchurch.com/
+o194947836895186|Columbia Falls United Methodist Church|44.6552|-67.7276|methodist|16 Church Hill Cir|Columbia Falls|ME|04623|(207) 483-2787
+o199255865086633|Faith Bible Fellowship|44.5493|-67.8786|nondenom|77 Back Bay Rd|Milbridge|ME|04658|(207) 546-3477
+o234286994171141|Ridge Baptist Church|44.8403|-67.0159|baptist|272 County Rd|Lubec|ME|04652|(207) 733-2002|http://ridgebaptistchurchlubec.com/
+o238126747508600|Faith United Methodist Church|44.6462|-67.7556|methodist|444 US-1|Columbia|ME|04623|(207) 483-4094|http://www.umc.org
+o239290852862789|Three Angels Seventh-Day Adventist Comm Church|44.7567|-67.2299|adventist|960 US Rte 1|Whiting|ME|04691|(207) 259-4400
+o243871942977215|The Reach Wesleyan Church|44.5310|-67.6065|methodist|143 Main St|Jonesport|ME|04649|(207) 497-2225|http://wesleyan.org/
+o257574483985924|Perry Bible Fellowship|44.9926|-67.0845|nondenom|1292 US Route 1|Perry|ME|04667|(207) 853-4498|http://perrybiblefellowship.org
+o260811935983408|Sawyer Memorial Congregational Church|44.5329|-67.5957|ucc|28 Sawyer Square|Jonesport|ME|04649|(207) 497-5985|http://www.sawyermemorialcongregationalchurch.com
+o265890038256701|United Pentacostal Church|44.5440|-67.6222||10 Lamson Rd|Jonesport|ME|04649|(207) 497-3100
+o269699920058235|Grace Christian Church|44.9475|-67.1766||10 Leighton Point Rd|Pembroke|ME|04666
+o272696232419304|Milbridge Congregational Church|44.5390|-67.8827|ucc|10 Bridge St|Milbridge|ME|04658|(207) 546-7391|http://www.uccwebsites.net/milbridgecongmilbridgeme.html
+o276397395683227|Harbor Christian Fellowship|44.6695|-67.2566||2066 Cutler Rd|Cutler|ME|04626|(207) 263-7411|http://www.hcfcutler.com/
+o31312600607557|Holy Name Parish Hall|44.7174|-67.4634|catholic|45 Broadway|Machias|ME|04654
+o42708322769786|Corea Baptist Church|44.4018|-67.9764|baptist|628 Corea Rd|Gouldsboro|ME|04624|(207) 570-4223
+o43087484125250|DownEast Christian Church|44.6163|-67.7851||147 Marshville Rd|Harrington|ME|04643|(207) 483-8163
+o43280220216387|Church of the Open Bible|44.5657|-67.9139||559 Milbridge Rd|Cherryfield|ME|04622|(207) 546-7001
+o44578501714776|First Baptist Church|44.6163|-67.8510|baptist|1727 Main St|Harrington|ME|04643|(207) 483-4046|https://www.harringtonchurch.com/
+o52290329810723|Unionville Church of God|44.5839|-67.9791|pentecostal|1021 Unionville Rd|Steuben|ME|04680|(207) 546-2668|https://unionville-chrch-of-god.hub.biz/
+o55469097081040|Cutler United Methodist Church|44.6577|-67.2040|methodist|2718 Cutler Rd|Cutler|ME|04626|(207) 259-2097|http://www.neumc.org
+o77718536310110|Larrabee Baptist Church|44.6708|-67.3935|baptist|876 Port Rd|Machiasport|ME|04655|(207) 255-6363
+o92139178260767|Cherryfield Pentecostal Church|44.5998|-67.9323|pentecostal|100 Blackswoods Rd|Cherryfield|ME|04622|(207) 214-8859
+o95639290001042|Community of Christ|44.5316|-67.6058||156 Main St|Jonesport|ME|04649|(816) 833-1000|http://cogwriter.com
+o96087029242951|Pentecostal Lighthouse of Machias|44.7003|-67.4678|pentecostal|4 Pentecostal Dr|Machias|ME|04654|(207) 271-6151
+o99736032357332|Harrington Baptist Church, "The Little Brown Church" - Independent|44.6202|-67.8071|baptist|1 Forest Hill St|Harrington|ME|04643|(207) 497-5958
+w1315486679|Head of the River Church|44.6597|-67.2321|baptist|2411 Cutler Road|Cutler|ME|04626|(207) 259-0958|http://headoftheriverbaptistchurch.org
+w1317270224|First Congregational Church of Cherryfield|44.5985|-67.9264|ucc|6 River Road|Cherryfield|ME|04622|(207) 460-7559
 w1317843159|Holmes Bay Church|44.7047|-67.3278||968 Cutler Road|East Machias|ME|04630
-w1323958072|Centre Street Congregational Church|44.7159|-67.4578|ucc|9 Center Street|Machias|ME|04654
-w1330382208|Machias Valley Baptist Church|44.7143|-67.4616|baptist|8 Broadway|Machias|ME|04654
+w1323958072|Centre Street Congregational Church|44.7159|-67.4578|ucc|9 Center Street|Machias|ME|04654|(207) 255-6665|http://www.centrestreetchurch.org/
+w1330382208|Machias Valley Baptist Church|44.7143|-67.4616|baptist|8 Broadway|Machias|ME|04654|(207) 255-4476|http://www.machiasvalley.org/
 w1337378551|Roque Bluffs Community Chapel|44.6131|-67.4803|||Roque Bluffs|ME
-w1350371190|Holy Name of Jesus Catholic Church|44.7150|-67.4598|catholic|8 Free Street|Machias|ME|04654|(207) 255-3731
-w1350438115|Saint Aidens Church|44.7087|-67.4587||72 Dublin Street|Machias|ME|04654
+w1350371190|Holy Name of Jesus Catholic Church|44.7150|-67.4598|catholic|8 Free Street|Machias|ME|04654|(207) 255-3731|http://www.portlanddiocese.org/
+w1350438115|Saint Aidens Church|44.7087|-67.4587|episcopal|72 Dublin Street|Machias|ME|04654|(207) 295-4995|https://staidansmachias.org
 w1442433745|Saint John the Evangelist Catholic Church|44.9509|-67.1630|catholic|39 Hersey Road|Pembroke|ME|04666|(207) 454-0680
 w776608960|Saint Michael the Archangel Catholic Church|44.6030|-67.9314|catholic|51 Elm Street|Cherryfield|ME|04622|(207) 255-3731
-w776608961|First Baptist Church of Cherryfield|44.6007|-67.9244|baptist||Cherryfield|ME
+w776608961|First Baptist Church of Cherryfield|44.6007|-67.9244|baptist|39 Main St|Cherryfield|ME|04622|(207) 546-7237|http://fbccherryfield.org/

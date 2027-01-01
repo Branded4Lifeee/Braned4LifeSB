@@ -1,4 +1,4 @@
-n1255807742|Grace Bible Church|32.3007|-106.7383|nondenom|2801 East Missouri Avenue|Las Cruces|NM||(575) 532-1234|https://www.gracelascruces.org/
+n1255807742|Grace Bible Church|32.3007|-106.7383|nondenom|2801 East Missouri Avenue|Las Cruces|NM|88011|(575) 532-1234|https://www.gracelascruces.org/
 n12921089455|Mission Betel|32.0685|-106.6155||1155 Berino Road|Mesquite|NM|88048
 n12921089465|Isglesia de Jesucristo Apostolica|32.0710|-106.6238|pentecostal||Berino|NM
 n14262372570|San Pedro Mision|32.1370|-106.6491|catholic||Vado|NM||(575) 233-3191
@@ -8,132 +8,213 @@ n1865389611|Agape Christian Church|32.3105|-106.8104||2407 West Picacho Avenue|L
 n1866917592|Saint Anthony of the Desert|32.3131|-106.7823|orthodox|518 North Alameda Boulevard|Las Cruces|NM||(575) 524-1071|https://stanthonylc.org/
 n1866917646|Unity Church of Mesilla Valley|32.2999|-106.7771|||Las Cruces|NM||(575) 523-5592|https://www.unityoflascruces.org/
 n1866917707|Cornerstone Baptist Church|32.3883|-106.7122|baptist|5301 Cortez Drive|Las Cruces|NM||(575) 532-0902
-n357576006|La Purisema Church|32.0697|-106.6219|catholic||Berino|NM
+n357576006|La Purisema Church|32.0697|-106.6219|catholic|205 San Benito St|Berino|NM|88048|(575) 338-1008
 n357577673|New Hope Church|32.1148|-106.6642|||Vado|NM
-n357579610|Saint Michael Church|32.1559|-106.7358|catholic||San Miguel|NM||(575) 233-3191
-n357581566|Valley Grove Church|32.1170|-106.6631|||Vado|NM
+n357579610|Saint Michael Church|32.1559|-106.7358|catholic|19217 NM-28|San Miguel|NM|88044|(575) 233-3191
+n357581566|Valley Grove Church|32.1170|-106.6631|baptist||Vado|NM|88072|(575) 636-8356|http://www.valleygrove.com
 n357607444|First United Methodist Church|32.0040|-106.6058|methodist||Anthony|NM
-n357607450|La Mesa United Methodist Church|32.1220|-106.7078|methodist||La Mesa|NM
+n357607450|La Mesa United Methodist Church|32.1220|-106.7078|methodist||La Mesa|NM||(575) 233-4112|http://globalmethodist.org/
 n357607894|Orogrande Baptist Mission|32.3705|-106.0846|baptist|||NM
 n357608129|First Baptist Church|32.1644|-106.6966|baptist||Mesquite|NM
 n357608150|Valley Grove Baptist Church|32.1118|-106.6625|baptist||Vado|NM
-n357608160|First Baptist Church|32.0040|-106.6059|baptist||Anthony|NM
+n357608160|First Baptist Church|32.0040|-106.6059|baptist|201 Lincoln St|Anthony|NM|88021|(575) 882-2810|http://fbctyler.org/
 n357608498|La Mesa Baptist Church|32.1220|-106.7078|baptist||La Mesa|NM
 n357608501|Mesquite Baptist Church|32.1645|-106.6967|baptist||Mesquite|NM
-n357608765|Upper Valley Baptist Church|32.0039|-106.6059|baptist||Anthony|NM
-w1003619756|Bethel Bible Fellowship|32.2730|-106.7554|nondenom|3890 Stern Drive|Las Cruces|NM||(575) 523-9227|http://www.bethelbf.com/
-w1006328946|Church of Christ|32.2901|-106.7548|churchofchrist|1325 Panlener Avenue|Las Cruces|NM|88001||http://www.pancoc.com/
-w1006839290|El Calvario United Methodist Church|32.3119|-106.7769|methodist|300 North Campo Street|Las Cruces|NM|88001|(575) 524-1230
+n357608765|Upper Valley Baptist Church|32.0039|-106.6059|baptist|303 Lincoln St|Anthony|NM|88021|(704) 754-6326
+o10033656665706|Centro Nueva Vida Iglesia Apostolica-Las Cruces|32.3197|-106.7769|pentecostal|1195 N Mesquite St|Las Cruces|NM|88001|(575) 805-0533||||es
+o102963061493975|Truth and Fire Church|32.2778|-106.7690||102 W Conway Ave|Las Cruces|NM|88005|(505) 895-7010|https://www.truthandfireministries.com/about-1
+o103379739282566|Iglesia de Dios El Shaddai|32.0224|-106.3382||401 Angelina Blvd|Chaparral|NM|88081|(915) 241-7665||||es
+o104546308275716|Movement Church|32.2948|-106.7575|pentecostal|1490 Missouri Ave|Las Cruces|NM|88001|(575) 343-0496|http://www.mvmnt.church/
+o104893460125072|God's House Church of Restoration|32.2998|-106.7401||2645 Missouri Ave|Las Cruces|NM|88011||http://godshouselc.org/
+o106670236037827|Beyond Expectations Ministries|32.2973|-106.7840||1100 Circle Dr|Las Cruces|NM|88005||http://Beyondexpectationsministries.webnode.com/
+o112441298570815|Iglesia Rumbo Divino|32.3029|-106.7648||916 Chaparro St|Las Cruces|NM|88001|(575) 680-6861||||es
+o118397154243408|The Journey|32.3141|-106.7662||1205 Ridgetop Ave|Las Cruces|NM|88001|(575) 640-3933
+o123116477614793|Radium Springs AG Family Worship Center|32.4980|-106.9320||12555 Desert Edge Rd|Las Cruces|NM|88007|(575) 647-8023|http://radiumspringschurch.wordpress.com/
+o125054267357850|Momentum Church Las Cruces|32.2922|-106.7917||1630 Hickory Loop Suite E & F|Las Cruces|NM|88005|(575) 805-9515|https://linktr.ee/momentumlascruces
+o127573387619461|Anthony Apostolic Church|32.0074|-106.5839|pentecostal|520 San Andres Dr|Anthony|NM|88021|(575) 882-5031
+o128058338348322|New Seasons Community Church|32.2972|-106.7693|nondenom|522 E Idaho Ave|Las Cruces|NM|88001|(575) 201-8636|http://www.newseasonslc.org
+o129404390501548|First Baptist Church Of Chaparral|32.0234|-106.4022|baptist|401 Paseo Real Dr|Chaparral|NM|88081|(575) 824-4500|http://chapfbc.org
+o132572394941855|Lighthouse Christian Fellowship|32.3557|-106.7848|baptist|4175 Lavender Dr|Las Cruces|NM|88005|(575) 526-2578|https://lclcf.org/
+o134242584071324|The Pentecostals of Las Cruces|32.3075|-106.7720|pentecostal|605 E Lohman Ave|Las Cruces|NM|88001|(575) 621-2928
+o136546673688535|Iglesia Cristiana Senda Antigua Chaparral|32.0057|-106.3768||700 Amador Dr|Chaparral|NM|88081|(575) 442-1137|http://Www.sendaantiguachaparral.org/|||es
+o138986552601473|LCF Youth Building|32.3918|-106.7062||5605 Bataan Memorial W|Las Cruces|NM|88012|(575) 524-0654|https://lascrucesfirst.com/lcf-espanol
+o148658669864808|Iglesia Casa De Restauracion|32.0283|-106.3520|pentecostal|953 Garrell Ln|Chaparral|NM|88081|(575) 520-9356||||es
+o15835143501445|Iglesia Evangelica Cristiana|32.0245|-106.3954||461 Paseo Real Dr|Chaparral|NM|88081|(915) 422-0012||||es
+o162105806255790|Grace Community Church|32.3397|-106.7782|nondenom|2825 N Main St|Las Cruces|NM|88001|(575) 635-9877|https://www.sermonaudio.com/go/gcclascruces
+o163103112945033|Betesda Comunidad Cristiana|32.0029|-106.6046||224 Church St|Anthony|NM|88021|(915) 382-2286
+o163132001533001|RCCG River of Living Water Parish Las Cruces|32.3145|-106.7804||705 N Main St|Las Cruces|NM|88001|(575) 524-0304|http://www.rccgrlw.org/
+o164383761850198|Desert Oasis Church|32.2928|-106.7929||1640 Hickory Loop|Las Cruces|NM|88005|(575) 644-0477|https://bit.ly/3w0oGOR
+o172897328341118|Mahanaim Central Iglesia de Cristo Ministerios Ebenezer|32.0380|-106.4112||599 Chaparral Dr|Chaparral|NM|88081|(915) 626-4079|http://www.ebenezerchaparral.com/|||es
+o174130321417701|Cross Of God Church For All Nations|32.3176|-106.7969||1400 6th St|Las Cruces|NM|88005|(575) 810-8404|http://cgcfan.com
+o174185152466763|The Life Center Ministries|32.1147|-106.6642||8424 Highway 478|Vado|NM|88072|(575) 323-0901|http://www.thelifecenterministrieslc.org/
+o175944326893380|Senda de Alabanza|32.0020|-106.3563||101 Irma Rd|Chaparral|NM|88081|(575) 824-5066|https://sendadealabanza.org/
+o176216638119047|Templo Manantial De Vida|32.3645|-106.7891||1092 Kennedy Rd|Las Cruces|NM|88007|(575) 343-0486||||es
+o177108919178454|San Miguel Catholic Church|32.1562|-106.7117|catholic|19217 NM 28|San Miguel|NM|88058
+o178548782223772|Iglesia De Dios Pentecostal Las Cruces #1|32.2433|-106.7455|pentecostal|5615 S Main St|Mesilla Park|NM|88047|(575) 649-1516||||es
+o179261132489290|Iglesia Emanuel ICIAR|32.0190|-106.3523||321 Jeff Pl|Chaparral|NM|88081||http://www.iglesiaemanueliciar.org/|||es
+o191335490460519|St. Anthony of the Desert Orthodox Mission|32.1961|-106.7159|orthodox|8923 S Main St|Mesilla Park|NM|88047|(815) 715-2602|http://stanthonylc.org/
+o195422411728854|San Isidro Mission|32.3519|-106.8109|catholic|3910 San Ysidro Rd|Las Cruces|NM|88007
+o196304614200319|Iglesia Cristiana Trinitaria Jesus Fuente De Vida|32.3299|-106.7732||1186 E Madrid Ave|Las Cruces|NM|88001|||||es
+o197595739197820|Mision Apostolica Chaparral|32.0250|-106.3658|pentecostal|814 Indian Ruins Rd|Chaparral|NM|88081|(915) 694-9065
+o201893369254692|Dona Ana County Cowboy Church|32.3076|-106.8383||3920 W Picacho Ave|Las Cruces|NM|88007|(575) 545-3894
+o202181418629786|Antioch Missionary Baptist Church|32.8682|-106.2296|baptist|2458 Kay Broadwater Rd|Utica|MS|39175|(601) 218-5175|http://antioch-church.org
+o207877065992323|Reino Del Espiritu Santo|32.3246|-106.7788||1620 N Mesquite St|Las Cruces|NM|88001|(575) 642-7453|https://rdesnm.com/
+o212877828200748|Missio Dei Christian Church|32.3210|-106.7730||760 E Chestnut Ave|Las Cruces|NM|88001|(575) 921-3107
+o216392596724220|Roman Catholic Diocese of Las Cruces|32.2968|-106.7773|catholic|1280 Med Park Dr|Las Cruces|NM|88005|(575) 523-7577|http://www.rcdlc.org/
+o216925564107298|Connection Church|32.3035|-106.7643||905 Chaparro St|Las Cruces|NM|88001|(575) 463-3401
+o218439463929358|New Seasons Community Church|32.3593|-106.7838|nondenom|4211 Elks Dr|Las Cruces|NM|88007|(575) 201-8636|https://subsplash.com/u/-XTJ6HM/give
+o23141297730582|Pray About It Church|32.2997|-106.7416||1675 Don Roser Dr|Las Cruces|NM|88011|(575) 222-0430
+o233463214936904|Crossroads Community Church|32.2887|-106.7927|nondenom|2600 Lakeside Dr|Las Cruces|NM|88005|(575) 888-3248|http://www.crossroadslc.net/
+o235562594696808|Iglesia Apostolica Vida Abundante|32.0377|-106.3777|pentecostal|664 E Lisa Dr|Chaparral|NM|88081|(915) 630-2357||||es
+o235854535885940|The Salvation Army Christian Fellowship|32.3009|-106.7598|salvation|1590 California Ave|Las Cruces|NM|88001|(575) 524-4713|https://satruck.org/
+o236154106593648|Iglesia De Cristo|32.3121|-106.7907||905 Brownlee Ave|Las Cruces|NM|88005|(575) 805-8557||||es
+o249004520624843|Holy Cross Retreat Center|32.2538|-106.7431||600 Holy Cross Rd|Mesilla Park|NM|88047|(575) 524-3688|http://www.holycrossretreat.org
+o249936225082575|LightHouse Community Church|32.3122|-106.7646|nondenom|151 S Solano Dr|Las Cruces|NM|88001|(575) 523-2910
+o257827561219149|American Missionary Church - Las Cruces|32.3238|-106.7756||1615 N Solano Dr Ste A|Las Cruces|NM|88001|(575) 339-9315|http://www.daghewardmills.org/
+o261064603728133|Cristo La Unica Respuesta Christian Church|32.1213|-106.7046||303 Principal St|La Mesa|NM|88044|(575) 405-6992||||es
+o267572678892312|Real Life Church|32.2982|-106.7749||1040 El Paseo Rd|Las Cruces|NM|88001|(575) 524-7658|https://getreallife.org/
+o270736471948210|Desert Rain Community Church|32.0698|-106.4722|nondenom|2650 Quitman Rd|Chaparral|NM|88081|(505) 824-0400|http://www.theruined.com
+o273039821635821|Iglesia Universal|32.3010|-106.7776||901 S Main St Unit 3|Las Cruces|NM|88005|(505) 268-1669|http://universalchurchusa.org/es|||es
+o276051073384365|HFTW East Mesa Campus|32.3312|-106.7350||3940 Sonoma Springs Ave|Las Cruces|NM|88011|(575) 650-0993|https://www.hftw.church/sonoma
+o276932716909243|Power Of Praise Fellowship|32.3091|-106.7786||134 S Main St|Las Cruces|NM|88001|(575) 639-3161|http://powerofpraisefellowship.org/
+o278547683539204|Blended Nation Fellowship|32.0305|-106.4097||498 McCombs Rd|Chaparral|NM|88081|(915) 328-6516|http://www.blendednationfellowship.org/
+o27932866650050|St. John's Catholic Church of Antioch|32.2907|-106.7638|catholic|1809 El Paseo Rd|Las Cruces|NM|88001|(575) 621-4885|http://www.stjccoa.org/
+o280837220915093|Iglesia Bautista De Chaparral|32.0104|-106.3383|baptist||Chaparral|NM|88081|(915) 831-0607||||es
+o28950432432440|Living Water Baptist Church|32.0522|-106.4391|baptist|727 Sagewood Rd|Chaparral|NM|88081|(915) 240-1466
+o30170583440922|Church Of The Crosses|32.3008|-106.7628||1132 S Solano Dr|Las Cruces|NM|88001|(575) 312-0807|http://churchofthecrosses.org/
+o39789999338326|DWELL New Life City|32.2869|-106.7939||1300 Avenida de Mesilla #200|Las Cruces|NM|88005|(575) 800-8277|http://dwellnlc.org/
+o41367230376600|Living Word Family Church|32.2983|-106.7685||715 E Idaho Ave|Las Cruces|NM|88001|(575) 644-6695|http://www.livingwordlascruces.com/about-us/how-to-contact-us.html
+o42464015124428|Iglesia Buena Vida inc.|32.3030|-106.8035||301 G N Seventeenth St|Las Cruces|NM|88005|(575) 888-6674||||es
+o45830968160816|Thrive City Church Las Cruces|32.3523|-106.7473||2961 Roadrunner Parkway|Las Cruces|NM|88011|(575) 642-2788|https://www.thrivechurchlc.com/
+o50109164077428|Iglesia De Dios|32.3127|-106.7752||325 N Mesquite St|Las Cruces|NM|88001|(575) 545-3950||||es
+o50211379796043|Las Cruces Church of God|32.3007|-106.7346|pentecostal|2925 Missouri Ave|Las Cruces|NM|88011|(575) 800-5932
+o58379728985781|Trinity on the Rio Grande Anglican Church|32.2877|-106.7503|episcopal|2425 Jordan Rd|Las Cruces|NM|88001|(505) 463-9318|https://www.trinityanglicanlc.com/
+o59220595964161|New Beginnings Apostolic Church|32.4089|-106.6451|pentecostal|121 Wyatt Dr|Las Cruces|NM|88005|(575) 635-1109
+o65775914144739|Victory Outreach Las Cruces|32.3181|-106.7805||1040 N Main St|Las Cruces|NM|88001|(575) 993-3807|http://volascruces.org
+o71672094574761|First Baptist Church Las Cruces|32.3081|-106.7844|baptist|106 S Miranda St|Las Cruces|NM|88005|(575) 524-3691|http://fbclascruces.com
+o73251559345743|Mission Emmanuel AD|32.0036|-106.5883|pentecostal|412 Davis St|Anthony|NM|88021|(915) 877-2389
+o73992568846622|Desert Rivers Community Church|32.3430|-106.7748|nondenom|3111 N Main St|Las Cruces|NM|88001|(575) 644-1417|https://desertriverscommunitychurch.onegod.info
+o76927547032508|Cross of Christ Lutheran Church|32.2844|-106.7623|lutheran|2540 El Paseo Rd|Las Cruces|NM|88001|(575) 680-6980|http://www.crossofchristlc.net/
+o81368008266566|Iglesia Bautista Buenas Nuevas|32.4091|-106.6469|baptist|9275 Bataan Memorial W|Las Cruces|NM|88012|(575) 691-5034||||es
+o85745900386660|Mosaic Church|32.3206|-106.7725||855 Spruce Ave|Las Cruces|NM|88001||http://mosaicchurchlc.com/
+o92291086498660|Iglesia Roca de Salvación|32.0036|-106.6041||420 N 2nd St|Anthony|NM|88021|(915) 877-4325||||es
+o93409709573887|The Potter's House Borderland|32.0372|-106.6038|pentecostal|2095 Anthony Dr|Anthony|NM|88021|(575) 921-7315
+o98104374945599|Mountain View Baptist Church|32.3145|-106.7803|baptist|705 N Main St|Las Cruces|NM|88001|(575) 680-6274|http://www.mvbc-lc.org
+o98835579728654|Mustard Seeds & Rainbows Ministri|32.0249|-106.3906||528 Paseo Real Dr|Chaparral|NM|88081|(915) 504-0591|https://mustardseedz.org
+o99425199006236|Called To Impact International Church|32.3887|-106.7116||5325 Cortez Ave|Las Cruces|NM|88012|(575) 805-7312
+w1003619756|Bethel Bible Fellowship|32.2730|-106.7554|nondenom|3890 Stern Drive|Las Cruces|NM|88001|(575) 523-9227|http://www.bethelbf.com/
+w1006328946|Church of Christ|32.2901|-106.7548|churchofchrist|1325 Panlener Avenue|Las Cruces|NM|88001|(575) 522-8660|http://www.pancoc.com/
+w1006839290|El Calvario United Methodist Church|32.3119|-106.7769|methodist|300 North Campo Street|Las Cruces|NM|88001|(575) 524-1230|https://www.youtube.com/@elcalvariounitedmethodistc4726/streams
 w1023717468|Central Assembly of God|32.2933|-106.7701|pentecostal|370 East Boutz Road|Las Cruces|NM||(575) 649-0052|https://www.lccentralassembly.net
 w1033110587|Saint Anthony Catholic Church|32.0019|-106.6038|catholic|224 Lincoln Street|Anthony|NM|88021|(575) 882-2239|https://www.stanthonysnm.org
-w1033110969|Saint Thomas More Catholic Church|32.0387|-106.3868|catholic|568 East Lisa Drive|Chaparral|NM|88081|(575) 824-4433
-w1033111203|San Jose Catholic Church|32.1232|-106.7050|catholic|353 Josephine Street|La Mesa|NM|88044|(575) 233-3191
-w1065042682|Bethel Second Baptist Church|32.3137|-106.7761|baptist|405 East Hadley Avenue|Las Cruces|NM||(575) 523-7850|https://www.bsbchurch.org/
-w106595796|Sierra Chapel|32.3806|-106.4824||1 Crozier Street|White Sands|NM|88002
+w1033110969|Saint Thomas More Catholic Church|32.0387|-106.3868|catholic|568 East Lisa Drive|Chaparral|NM|88081|(575) 824-4433|https://twitter.com/
+w1033111203|San Jose Catholic Church|32.1232|-106.7050|catholic|353 Josephine Street|La Mesa|NM|88044|(575) 233-3191|http://en.wikipedia.org/wiki/San_Jose_Church_
+w1065042682|Bethel Second Baptist Church|32.3137|-106.7761|baptist|405 East Hadley Avenue|Las Cruces|NM|88001|(575) 523-7850|https://www.bsbchurch.org/
+w106595796|Sierra Chapel|32.3806|-106.4824|catholic|1 Crozier Street|White Sands|NM|88002
 w107775711|Basilica de San Albino Catholic Church|32.2749|-106.7960|catholic|2370 Calle de Santiago|Mesilla|NM|88046|(575) 526-9349|https://www.sanalbino.org/|Mo-Fr 09:00-16:00
-w109785699|Saint Genevieve Catholic Church|32.3112|-106.7697|catholic||Las Cruces|NM||(575) 524-9649|https://www.stgen.info/httpdocs/|Mo-Fr 09:00-17:00
+w109785699|Saint Genevieve Catholic Church|32.3112|-106.7697|catholic|100 S Espina St|Las Cruces|NM|88001|(575) 524-9649|https://www.stgen.info/httpdocs/|Mo-Fr 09:00-17:00
 w109978706|Immaculate Heart of Mary Cathedral|32.2994|-106.7665|catholic|1240 South Espina Street|Las Cruces|NM|88001|(575) 524-8563|https://ihmcathedral.com/
-w110175912|Peace Lutheran Church|32.2965|-106.7553|lutheran|1701 East Missouri Avenue|Las Cruces|NM||(575) 522-7119|https://peacelutheranlc.com/|Mo-Fr 08:00-12:00
-w14471008|San Luis Rey Church|32.0369|-106.6853|||Chamberino|NM
+w110175912|Peace Lutheran Church|32.2965|-106.7553|lutheran|1701 East Missouri Avenue|Las Cruces|NM|88001|(575) 522-7119|https://peacelutheranlc.com/|Mo-Fr 08:00-12:00
+w14471008|San Luis Rey Church|32.0369|-106.6853|catholic|206 San Luis Ave|Chamberino|NM|88021|(575) 233-3191
 w166548657|Calvary Baptist Church|32.2949|-106.7545|baptist|1800 Locust Street|Las Cruces|NM|88001|(575) 522-7900|https://cbclascruces.org/
 w166548659|First Church of the Nazarene|32.2925|-106.7521|nazarene|1900 Locust Street|Las Cruces|NM|88011|(575) 522-7120|https://nazarene.org/
 w166548664|University United Methodist Church|32.2917|-106.7515|methodist|2000 Locust Street|Las Cruces|NM|88001|(575) 522-8220|http://uumclascruces.org/
-w172245436|Spanish Seventh-Day Adventist Church|32.3493|-106.7789|adventist|3520 Elks Drive|Las Cruces|NM||(575) 523-9693|https://www.adventist.org/
+w172245436|Spanish Seventh-Day Adventist Church|32.3493|-106.7789|adventist|3520 Elks Drive|Las Cruces|NM|88005|(575) 523-9693|https://www.adventist.org/
 w172245437|Church of Christ|32.3149|-106.7866|churchofchrist|800 North Miranda Street|Las Cruces|NM|88005|(575) 526-6442|https://www.churchofchristmiranda.com/
-w172245455|Calvary Christian Center|32.3593|-106.7838||4211 Elks Drive|Las Cruces|NM||(575) 541-9007
-w172245456|Apostolic Tabernacle de Las Cruces|32.3018|-106.7340|pentecostal|3001 Missouri Avenue|Las Cruces|NM|88011|(575) 522-6952
+w172245455|Calvary Christian Center|32.3593|-106.7838||4211 Elks Drive|Las Cruces|NM|88007|(575) 541-9007
+w172245456|Apostolic Tabernacle de Las Cruces|32.3018|-106.7340|pentecostal|3001 Missouri Avenue|Las Cruces|NM|88011|(575) 522-6952|http://apostolicassembly.org/
 w172245461|University Church of Christ|32.2859|-106.7496|churchofchrist|1555 East University Avenue|Las Cruces|NM|88001|(575) 522-6707|https://www.church4thecity.com/
-w172369584|Church Triumphant|32.3276|-106.8037|pentecostal|2020 North Valley Drive|Las Cruces|NM||(575) 528-5683|http://churchtriumphantlc.com/
+w172369584|Church Triumphant|32.3276|-106.8037|pentecostal|2020 North Valley Drive|Las Cruces|NM|88007|(575) 528-5683|http://churchtriumphantlc.com/
 w172369594|Emmanuel Lutheran Church|32.3817|-106.7270|lutheran|4675 Bataan Memorial West|Las Cruces|NM|88012|(575) 382-0220|https://www.godwithuslc.org/
-w172369605|Trinity Lutheran Church|32.3439|-106.7761|lutheran|2900 Elks Drive|Las Cruces|NM||(575) 523-4232|https://www.trinitylutheranlc.org/
+w172369605|Trinity Lutheran Church|32.3439|-106.7761|lutheran|2900 Elks Drive|Las Cruces|NM|88005|(575) 523-4232|https://www.trinitylutheranlc.org/
 w172369607|Fairacres Baptist Church|32.3021|-106.8520|baptist|5100 West Picacho Avenue|Las Cruces|NM|88007|(575) 526-3680|https://www.fairacresbaptist.org/
-w172369627|Las Cruces Church of Christ|32.3274|-106.8057|churchofchrist|2025 North Valley Drive|Las Cruces|NM||(575) 541-0270|http://www.lascruceschurchofchrist.org/
-w173878755|Saint Paul's United Methodist Church|32.3086|-106.7805|methodist|225 West Griggs Avenue|Las Cruces|NM||(575) 526-6689|http://www.lascrucesmethodistchurch.com/
+w172369627|Las Cruces Church of Christ|32.3274|-106.8057|churchofchrist|2025 North Valley Drive|Las Cruces|NM|88007|(575) 541-0270|http://www.lascruceschurchofchrist.org/
+w173878755|Saint Paul's United Methodist Church|32.3086|-106.7805|methodist|225 West Griggs Avenue|Las Cruces|NM|88005|(575) 526-6689|http://www.lascrucesmethodistchurch.com/
 w173878892|Calvary Chapel of Las Cruces|32.3090|-106.7780|nondenom|139 South Main Street|Las Cruces|NM|88001|(575) 524-0985|https://www.calvarylascruces.com/
 w173878936|Morning Star - A United Methodist Comunity|32.3508|-106.7497|methodist|2941 Morningstar Drive|Las Cruces|NM|88011|(575) 521-3770|https://www.mstarlc.church/
-w173878969|Sierra Vista Community Church|32.3224|-106.7499|nondenom|514 North Telshor Boulevard|Las Cruces|NM||(575) 526-9535|http://www.sierravistacommunitychurch.org
+w173878969|Sierra Vista Community Church|32.3224|-106.7499|nondenom|514 North Telshor Boulevard|Las Cruces|NM|88011|(575) 526-9535|http://www.sierravistacommunitychurch.org
 w173909139|Abundant Life Assembly of God|32.3269|-106.7563|pentecostal|1980 Spruce Avenue|Las Cruces|NM|88013|(575) 523-0539|http://www.abundantlifelc.org
-w174035272|First Evangelical Free Church|32.2979|-106.7593||1435 Pecos Street|Las Cruces|NM||(575) 522-7029|http://www.efclascruces.com/
-w174267286|First Christian Church|32.2905|-106.7638|ucc|1809 El Paseo Road|Las Cruces|NM||(575) 524-3245|http://www.firstchristianlc.org/
+w174035272|First Evangelical Free Church|32.2979|-106.7593||1435 Pecos Street|Las Cruces|NM|88001|(575) 522-7029|http://www.efclascruces.com/
+w174267286|First Christian Church|32.2905|-106.7638|ucc|1809 El Paseo Road|Las Cruces|NM|88001|(575) 524-3245|http://www.firstchristianlc.org/
 w174267299|Saint Albert the Great Newman Center|32.2857|-106.7526|catholic|2615 South Solano Drive|Las Cruces|NM|88001|(575) 522-6202|https://www.stalbertnewmancenter.org/
 w174267318|Our Lady of Health Catholic Church|32.3197|-106.7760|catholic|1178 North Mesquite Street|Las Cruces|NM|88001|(505) 526-9545|https://www.ourladyofhealthchurch.org
-w174267322|North Mesquite Church of Christ|32.3237|-106.7786|churchofchrist|1520 North Mesquite Street|Las Cruces|NM|88001|(575) 524-6988
+w174267322|North Mesquite Church of Christ|32.3237|-106.7786|churchofchrist|1520 North Mesquite Street|Las Cruces|NM|88001|(575) 524-6988|http://www.church-of-christ.org
 w174267374|First Presbyterian Church|32.2926|-106.7728|presbyterian|200 East Boutz Road|Las Cruces|NM|88005|(575) 526-5559|https://www.fpc.lc/|Su 10:30
-w174267405|Heart for the World Vineyard Church|32.2911|-106.7834|nondenom|1605 South Valley Drive|Las Cruces|NM||(575) 523-1113|http://www.hftwchurch.org/
+w174267405|Heart for the World Vineyard Church|32.2911|-106.7834|nondenom|1605 South Valley Drive|Las Cruces|NM|88005|(575) 523-1113|http://www.hftwchurch.org/
 w174267428|Philathea Seventh-day Adventist Church|32.3214|-106.7766|adventist|1351 North Tornillo Street|Las Cruces|NM|88001|(505) 527-2425|https://philathea22.adventistchurchconnect.org/
-w174267438|Temple Baptist Church|32.2977|-106.7445|baptist|2300 East Missouri Avenue|Las Cruces|NM||(575) 522-4411|http://www.templelcnm.com
-w174267503|Church on the Rock|32.2978|-106.7605||1405 South Solano Drive|Las Cruces|NM||(575) 527-2687|http://www.cotrlc.com/
-w174267515|Templo La Hermosa|32.3078|-106.7854|pentecostal|100 South Melendres Street|Las Cruces|NM||(575) 524-9373||||es
+w174267438|Temple Baptist Church|32.2977|-106.7445|baptist|2300 East Missouri Avenue|Las Cruces|NM|88001|(575) 522-4411|http://www.templelcnm.com
+w174267503|Church on the Rock|32.2978|-106.7605||1405 South Solano Drive|Las Cruces|NM|88001|(575) 527-2687|http://www.cotrlc.com/
+w174267515|Templo La Hermosa|32.3078|-106.7854|pentecostal|100 South Melendres Street|Las Cruces|NM|88001|(575) 524-9373||||es
 w174267523|Community of Christ|32.2964|-106.7613|other|1210 Montana Avenue|Las Cruces|NM||(575) 522-8246|https://www.cofchrist.org/
-w174267541|University Presbyterian Church|32.2884|-106.7446|presbyterian|2010 Wisconsin Avenue|Las Cruces|NM||(575) 522-0828|http://www.upres.com/
+w174267541|University Presbyterian Church|32.2884|-106.7446|presbyterian|2010 Wisconsin Avenue|Las Cruces|NM|88001|(575) 522-0828|http://www.upres.com/
 w174267646|Christian Challenge - NMSU|32.2851|-106.7525|baptist|1313 East University Avenue|Las Cruces|NM|88001|(575) 522-7370|https://www.nmsuchristianchallenge.org|Th 21:00|w
 w174414086|Primera Iglesia Bautista Hispana|32.3035|-106.7645|baptist|905 South Chaparro Street|Las Cruces|NM||(575) 526-5414||||es
 w174576420|River of Life United Pentecostal Church|32.3108|-106.8017|pentecostal|1755 Buildtek Court|Las Cruces|NM||(575) 405-4269|https://www.riveroflifeupc.org/
 w174576496|First Church of Christ Scientist|32.3132|-106.7834|other|325 West Mountain Avenue|Las Cruces|NM||(575) 523-5063
-w174576504|Saint Andrew's Episcopal Church|32.3133|-106.7821|episcopal|518 North Alameda Boulevard|Las Cruces|NM||(575) 526-6333
-w175008320|Living Waters Assembly of God|32.3103|-106.7693|pentecostal|200 South Espina Street|Las Cruces|NM||(575) 526-9031
-w175008579|Faith Chapel Assembly of God|32.3017|-106.8501|pentecostal|4895 West Picacho Avenue|Las Cruces|NM||(575) 547-4222
-w175839461|Mountain View Christian Church|32.3302|-106.7878||241 Three Crosses Avenue|Las Cruces|NM||(505) 522-3894
+w174576504|Saint Andrew's Episcopal Church|32.3133|-106.7821|episcopal|518 North Alameda Boulevard|Las Cruces|NM|88005|(575) 526-6333|http://saintandrewslc.org/
+w175008320|Living Waters Assembly of God|32.3103|-106.7693|pentecostal|200 South Espina Street|Las Cruces|NM|88001|(575) 526-9031|https://livingwatersassemblyofgod.company.site/
+w175008579|Faith Chapel Assembly of God|32.3017|-106.8501|pentecostal|4895 West Picacho Avenue|Las Cruces|NM|88007|(575) 547-4222|http://www.lascrucesfaith.org/home
+w175839461|Mountain View Christian Church|32.3302|-106.7878||241 Three Crosses Avenue|Las Cruces|NM|88005|(505) 522-3894
 w175839462|Saint Mary's Anglican Church|32.4247|-106.8516|episcopal|7985 Dona Ana Road|Doña Ana|NM||(575) 647-4994
-w175839464|Iglesia Bautista El Buen Pastor|32.2719|-106.7527|baptist|3950 Stern Drive|Las Cruces|NM||(575) 526-5980||||es
-w175839465|Calvary Chapel Three Crosses|32.3784|-106.7338|nondenom|4301 Bataan Memorial West|Las Cruces|NM||(575) 642-8077
-w175839475|Hill Baptist Church|32.4243|-106.8508|baptist|7974 Dona Ana Road|Doña Ana|NM||(575) 524-2105|http://www.hillbaptistchurch.com
+w175839464|Iglesia Bautista El Buen Pastor|32.2719|-106.7527|baptist|3950 Stern Drive|Las Cruces|NM|88001|(575) 526-5980||||es
+w175839465|Calvary Chapel Three Crosses|32.3784|-106.7338|nondenom|4301 Bataan Memorial West|Las Cruces|NM|88012|(575) 642-8077|http://www.cc3c.church/
+w175839475|Hill Baptist Church|32.4243|-106.8508|baptist|7974 Dona Ana Road|Doña Ana|NM|88007|(575) 524-2105|http://www.hillbaptistchurch.com
 w175839476|Our Lady of Purification Catholic Church|32.3874|-106.8175|catholic|5525 Christo Rey Street|Doña Ana|NM|88032|(575) 526-2114|https://www.ourladyofpurification.org/
 w175839478|Church of God of Prophecy|32.3056|-106.7613|pentecostal|808 Mimbres Street|Las Cruces|NM||(505) 522-4655
 w175839480|Casa de Alabanza|32.3094|-106.7782||100 South Church Street|Las Cruces|NM||(575) 524-5909
-w175839482|Wellspring Church|32.3727|-106.8085||140 Taylor Road|Doña Ana|NM||(575) 524-2375|https://wellspringnow.com/
+w175839482|Wellspring Church|32.3727|-106.8085||140 Taylor Road|Doña Ana|NM|88007|(575) 524-2375|https://wellspringnow.com/
 w175839483|Our Lady of Purification Catholic Church Historic Site|32.3871|-106.8170|catholic|5525 Christo Rey Street|Doña Ana|NM
-w175839484|Spanish Church of the Nazarene|32.3158|-106.7689|nazarene|1141 East Hadley Avenue|Las Cruces|NM||(575) 647-0371
+w175839484|Spanish Church of the Nazarene|32.3158|-106.7689|nazarene|1141 East Hadley Avenue|Las Cruces|NM|88001|(575) 647-0371|http://www.nazarene.org
 w175839487|Center for Spiritual Living in the Heart of Las Cruces|32.3137|-106.7799||575 North Main Street|Las Cruces|NM||(575) 523-4847
 w175839489|Iglesia Evangelica Betel|32.3126|-106.7754||325 North Mesquite Street|Las Cruces|NM||(575) 642-1180||||es
-w175839492|Greater Saint John Church of God in Christ|32.3243|-106.7794|pentecostal|1615 North Mesquite Street|Las Cruces|NM||(575) 523-9970
-w175839493|Latter Rain Harvest Fellowship|32.3122|-106.7798||401 North Main Street|Las Cruces|NM||(575) 523-2561
-w175839494|Religious Society of Friends - Quaker|32.3149|-106.7754|quaker|622 North Mesquite Street|Las Cruces|NM||(575) 647-1929
-w175839499|New Life United Pentecostal Church|32.3270|-106.8063|pentecostal|1500 Isaacks Lane|Las Cruces|NM||(575) 526-6848|http://www.gotnewlife.com/
+w175839492|Greater Saint John Church of God in Christ|32.3243|-106.7794|pentecostal|1615 North Mesquite Street|Las Cruces|NM|88001|(575) 523-9970|https://www.gsj.church/
+w175839493|Latter Rain Harvest Fellowship|32.3122|-106.7798||401 North Main Street|Las Cruces|NM|88001|(575) 523-2561|http://www.dexknows.com/rd
+w175839494|Religious Society of Friends - Quaker|32.3149|-106.7754|quaker|622 North Mesquite Street|Las Cruces|NM|88001|(575) 647-1929
+w175839499|New Life United Pentecostal Church|32.3270|-106.8063|pentecostal|1500 Isaacks Lane|Las Cruces|NM|88007|(575) 526-6848|http://www.gotnewlife.com/
 w175839500|Valley View Baptist Church|32.3555|-106.7849|baptist|4175 Lavender Drive|Las Cruces|NM
-w175839501|Scripture Baptist Church|32.3705|-106.7901|baptist|4440 Elks Drive|Las Cruces|NM||(575) 642-3607|http://scripturebaptist.com/
-w175839502|Seventh Day Adventist Church|32.3307|-106.7885|adventist|240 Three Crosses Avenue|Las Cruces|NM||(575) 526-5623|https://www.adventist.org/
+w175839501|Scripture Baptist Church|32.3705|-106.7901|baptist|4440 Elks Drive|Las Cruces|NM|88007|(575) 642-3607|http://scripturebaptist.com/
+w175839502|Seventh Day Adventist Church|32.3307|-106.7885|adventist|240 Three Crosses Avenue|Las Cruces|NM|88005|(575) 526-5623|https://www.adventist.org/
 w175973833|El Templo de Dios|32.3078|-106.7710||727 East Lohman Avenue|Las Cruces|NM||(575) 640-8317||||es
 w175973835|Apostolic Church of God and Christ|32.3034|-106.7661|pentecostal|902 South Alamo Street|Las Cruces|NM||(575) 524-0108
-w175973837|Apostolic God's Lighthouse Worship Center|32.2538|-106.7538|pentecostal|201 Boggy Lane|Las Cruces|NM||(575) 647-3242|https://www.lighthouseapostolic.org/
+w175973837|Apostolic God's Lighthouse Worship Center|32.2538|-106.7538|pentecostal|201 Boggy Lane|Las Cruces|NM|88005|(575) 647-3242|https://www.lighthouseapostolic.org/
 w175973840|Our Lady of Guadalupe Prayer Center|32.2527|-106.7307|catholic|5480 Lassiter Road|Las Cruces|NM||(575) 647-1117
 w175973842|Las Cruces Bible Church|32.3203|-106.7720|nondenom|1135 North Solano Drive|Las Cruces|NM||(505) 526-2769
-w175973846|Saint James Episcopal Church|32.2797|-106.7688|episcopal|102 Saint James Street|Las Cruces|NM||(575) 526-2389|http://www.saintjameslc.com/
+w175973846|Saint James Episcopal Church|32.2797|-106.7688|episcopal|102 Saint James Street|Las Cruces|NM|88005|(575) 526-2389|http://www.saintjameslc.com/
 w175973851|Camino Nuevo|32.3120|-106.8210|pentecostal|3300 West Picacho Avenue|Las Cruces|NM||(575) 621-5736
-w175973857|Fountain of Life Apostolic Church|32.3046|-106.7609|pentecostal|1530 Arizona Avenue|Las Cruces|NM||(575) 524-8868
+w175973857|Fountain of Life Apostolic Church|32.3046|-106.7609|pentecostal|1530 Arizona Avenue|Las Cruces|NM|88001|(575) 524-8868
 w175973865|Las Cruces Tabernacle|32.2515|-106.7279||5550 Stern Drive|Las Cruces|NM||(575) 541-9115
 w175973867|Our Lady of Guadalupe Shrine and Parish|32.2688|-106.7553|catholic|3600 Paroquia Street|Las Cruces|NM|88001|(575) 526-8171|http://www.olgtortugas.com/
-w175973869|New Covenant Fellowship|32.2544|-106.7529||20 Holy Cross Road|Las Cruces|NM||(575) 524-0645|http://www.newcovenantfellowshipchurch.org
-w175973872|Judeo-Christian Israel Alliance|32.3159|-106.7965|other|1122 6th Street|Las Cruces|NM||(575) 532-1269
+w175973869|New Covenant Fellowship|32.2544|-106.7529||20 Holy Cross Road|Las Cruces|NM|88047|(575) 524-0645|http://www.newcovenantfellowshipchurch.org
+w175973872|Judeo-Christian Israel Alliance|32.3159|-106.7965|other|1122 6th Street|Las Cruces|NM|88005|(575) 532-1269
 w176131484|East Mesa Baptist Church|32.4094|-106.6480|baptist|6160 Moongate Road|Las Cruces|NM|88012|(575) 382-0386|http://eastmesabaptist.org/
 w176131485|Mount Zion|32.3007|-106.7360||2925 East Missouri Avenue|Las Cruces|NM||(575) 522-2041
-w176131486|Emmanuel Spanish Baptist Church|32.3293|-106.7687|baptist|1515 East Mulberrry Avenue|Las Cruces|NM
-w176131490|Phillips Chapel Christian Methodist Episcopal Church|32.3155|-106.7745|methodist|638 North Tornillo Street|Las Cruces|NM
-w176131491|Mesilla Valley Spanish Baptist Church|32.2679|-106.7972|baptist|Calle del Sur|Mesilla|NM||(575) 524-2995
-w176131492|New Life Missionary Baptist Church|32.3950|-106.6937|baptist|6375 Payan Road|Butterfield Park|NM||(575) 541-9343
+w176131486|Emmanuel Spanish Baptist Church|32.3293|-106.7687|baptist|1515 East Mulberrry Avenue|Las Cruces|NM|88001|(575) 523-9491|http://emmanuel-spanish-baptist-church.placestars.com/
+w176131490|Phillips Chapel Christian Methodist Episcopal Church|32.3155|-106.7745|methodist|638 North Tornillo Street|Las Cruces|NM|88001||http://www.blackpast.org/aaw/phillips-chapel-cme-church-las-cruces-new...
+w176131491|Mesilla Valley Spanish Baptist Church|32.2679|-106.7972|baptist|Calle del Sur|Mesilla|NM|88005|(575) 524-2995|http://www.youtube.com/channel/UCzpdxF8itunuf8NKsC2UGoQ
+w176131492|New Life Missionary Baptist Church|32.3950|-106.6937|baptist|6375 Payan Road|Butterfield Park|NM|88012|(575) 541-9343|https://newlifechurchnm.org/
 w176131493|Reynolds Drive Church of Christ|32.3933|-106.6888|churchofchrist|6775 Reynolds Street|Butterfield Park|NM
-w176131494|Las Cruces Potter's House Christian Center|32.3202|-106.7737||701 Spruce Avenue|Las Cruces|NM||(575) 525-9444|http://lascrucespottershouse.com/
+w176131494|Las Cruces Potter's House Christian Center|32.3202|-106.7737||701 Spruce Avenue|Las Cruces|NM|88001|(575) 525-9444|http://lascrucespottershouse.com/
 w176131496|Ministry of the Angelic Light|32.2950|-106.7785||1605 South Main Street|Las Cruces|NM||(575) 652-4837
 w176131499|Iglesia Bautista Unidos en Cristo|32.3305|-106.7717|baptist|1306 East Madrid Avenue|Las Cruces|NM||(575) 523-4387||||es
-w176131503|Hacienda Baptist Church|32.3938|-106.6872|baptist|5208 Hacienda Avenue|Butterfield Park|NM||(575) 373-8331
+w176131503|Hacienda Baptist Church|32.3938|-106.6872|baptist|5208 Hacienda Avenue|Butterfield Park|NM|88011|(575) 373-8331|https://haciendaavenuebaptist.com/
 w176131504|Mount Carmel Baptist Church|32.3071|-106.7511|baptist|955 South Walnut Street|Las Cruces|NM
 w176131507|Etz Chayim - Tree of Life Messianic Congregation|32.3089|-106.7787|other|134 South Main Street|Las Cruces|NM|||https://www.etz-chayim.org/
-w176131508|Holy Family Ecumenical Catholic Church|32.3173|-106.7898|catholic|702 Parker Road|Las Cruces|NM||(575) 644-5025|http://www.holyfamilyecc.org
+w176131508|Holy Family Ecumenical Catholic Church|32.3173|-106.7898|catholic|702 Parker Road|Las Cruces|NM|88005|(575) 644-5025|http://www.holyfamilyecc.org
 w176131510|Character Kids Dream Center|32.3177|-106.7969||1400 North 6th Street|Las Cruces|NM||(575) 523-1272|http://www.catchthewaveministries.com/
 w176131511|Wesly Student Center|32.2877|-106.7502|methodist|2425 Jordan Road|Las Cruces|NM||(575) 522-6940|https://www.nmsu.edu/~ifc/Wesley.html
 w176131512|Santa Rosa de Lima Catholic Church|32.4008|-106.6615|catholic|5035 Holsome Road|Las Cruces|NM|88011|(575) 382-8123|https://santarosadelimalc.org/
 w176131513|Templo Aposento Alto Asambleas|32.3887|-106.7116|||Las Cruces|NM||||||es
-w176131514|Healing Word Sanctuary|32.3196|-106.7822|pentecostal|115 West Chestnut Avenue|Las Cruces|NM||(575) 526-8454
+w176131514|Healing Word Sanctuary|32.3196|-106.7822|pentecostal|115 West Chestnut Avenue|Las Cruces|NM|88005|(575) 526-8454|https://pain-and-stress-relief.com
 w176131515|Holy Cross Catholic Church|32.3199|-106.7900|catholic|1327 North Miranda Street|Las Cruces|NM|88005|(575) 523-0167|https://holycrosslascruces.org/
 w404711143|Chaplains-Holloman Air Force Base Church|32.8390|-106.0801||661 West New Mexico Avenue|Holloman|NM
 w41398861|Our Sisters of Mary|32.0369|-106.6882|catholic||Chamberino|NM
 w41399463|San Luis Rey|32.0368|-106.6856|catholic||Chamberino|NM||(575) 233-3191
-w579991793|San Jose Catholic Church|32.3253|-106.8509|catholic||Las Cruces|NM||(575) 312-4215
-w58677105|Sonoma Springs Presbyterian Church|32.3305|-106.7355|presbyterian|3940 Sonoma Springs Avenue|Las Cruces|NM||(575) 526-4907|https://www.sonomasprings.org/
+w579991793|San Jose Catholic Church|32.3253|-106.8509|catholic|3135 Old Picacho Rd|Las Cruces|NM|88007|(575) 312-4215
+w58677105|Sonoma Springs Presbyterian Church|32.3305|-106.7355|presbyterian|3940 Sonoma Springs Avenue|Las Cruces|NM|88011|(575) 526-4907|https://www.sonomasprings.org/
 w58680377|Mission Lutheran Church|32.3381|-106.7507|lutheran|2752 Roadrunner Parkway|Las Cruces|NM|88011|(575) 522-0465|https://www.missionlutheran.net/
 w58945714|Mesilla Park Community Church|32.2982|-106.7750|nondenom||Las Cruces|NM
 w771986324|First Baptist Church|32.3659|-106.7398|baptist|4201 Sonoma Ranch Boulevard|Las Cruces|NM|88011|(575) 524-3691|https://fbclascruces.com|Su 08:30,09:45,11:00|w
-w778700722|First Assembly of God|32.3911|-106.7069|pentecostal|5605 Bataan Memorial West|Las Cruces|NM|88012
-w866857180|Our Lady of Perpetual Help Mission|32.1637|-106.6977|catholic||Mesquite|NM|88048|(575) 233-3191
-w90776672|Grace Covenant Church|32.3429|-106.7746|presbyterian|3111 North Main Street|Las Cruces|NM||(575) 526-5577|https://www.gccnm.com/
-w929426680|Coram Deo Church|32.2776|-106.7669|baptist|1300 Oak Street|Las Cruces|NM|88005|||Su 10:00
+w778700722|First Assembly of God|32.3911|-106.7069|pentecostal|5605 Bataan Memorial West|Las Cruces|NM|88012|(575) 524-0654|http://www.lascrucesfirst.org
+w866857180|Our Lady of Perpetual Help Mission|32.1637|-106.6977|catholic|125 Mesquite Dr|Mesquite|NM|88048|(575) 233-3191|https://www.yellowpages.com/mesquite-nm/mip/our-lady-of-perpetual-help...
+w90776672|Grace Covenant Church|32.3429|-106.7746|presbyterian|3111 North Main Street|Las Cruces|NM|88001|(575) 526-5577|https://www.gccnm.com/
+w929426680|Coram Deo Church|32.2776|-106.7669|baptist|1300 Oak Street|Las Cruces|NM|88005|(575) 201-3719||Su 10:00

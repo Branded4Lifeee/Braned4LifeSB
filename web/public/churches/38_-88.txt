@@ -1,26 +1,26 @@
 n1187640779|Newberry Church of the Nazarene|38.9235|-87.0197|nazarene||Newberry|IN|47449|(812) 829-3169
-n13243067102|Washington Free Methodist Church|38.6402|-87.1671|methodist|1155 Troy Road|Washington|IN|47501||https://www.winfmc.org/
-n13353820991|Tenneyson General Baptist Church|38.0845|-87.1224|baptist||Tennyson|IN
+n13243067102|Washington Free Methodist Church|38.6402|-87.1671|methodist|1155 Troy Road|Washington|IN|47501|(812) 254-5440|https://www.winfmc.org/
+n13353820991|Tenneyson General Baptist Church|38.0845|-87.1224|baptist|313 Central Ave|Tennyson|IN|47637|(814) 567-4694
 n13501000793|The Roads Church - Mt Carmel|38.4045|-87.7697|nondenom|715 West 3rd Street|Mount Carmel|IL|62863|(618) 262-9777|https://theroads.church|Su 10:30
-n2623038510|Holy Cross Catholic Church|38.2463|-87.5764|catholic||Fort Branch|IN
-n2634843836|First Baptist Church|38.1288|-87.9290|baptist|Tavern Street|New Harmony|IN|47631|(812) 682-3225
-n2640714050|Saint Stephen's Episcopal Church|38.1307|-87.9348|episcopal|318 Main Street|New Harmony|IN|47631||http://www.ststephens.indydio.org/
-n2640714054|Harmony Chapel Church of The Nazarene|38.1280|-87.9337|nazarene|531 Steam Mill Street|New Harmony|IN|47631||http://www.harmonychapel-nh.org/
-n2640714057|New Harmony Christian Church|38.1311|-87.9336||307 Brewery Street|New Harmony|IN|47631||https://nharmony.org/
-n2640714058|Holy Angel Rectory|38.1273|-87.9353|catholic|423 South Street|New Harmony|IN|47631
-n2641695323|Seventh Day Adventist Church|38.1281|-87.9328|adventist|611 Steam Mill Street|New Harmony|IN|47631
-n2694701832|Antioch Church|38.6542|-87.1088|||Washington|IN
+n2623038510|Holy Cross Catholic Church|38.2463|-87.5764|catholic|305 E Walnut St|Fort Branch|IN|47648|(812) 753-3548|http://holycrossparish.info
+n2634843836|First Baptist Church|38.1288|-87.9290|baptist|Tavern Street|New Harmony|IN|47631|(812) 682-3225|http://www.e4church.org/
+n2640714050|Saint Stephen's Episcopal Church|38.1307|-87.9348|episcopal|318 Main Street|New Harmony|IN|47631|(812) 682-4604|http://www.ststephens.indydio.org/
+n2640714054|Harmony Chapel Church of The Nazarene|38.1280|-87.9337|nazarene|531 Steam Mill Street|New Harmony|IN|47631|(812) 682-3288|http://www.harmonychapel-nh.org/
+n2640714057|New Harmony Christian Church|38.1311|-87.9336||307 Brewery Street|New Harmony|IN|47631|(812) 682-3626|https://nharmony.org/
+n2640714058|Holy Angel Rectory|38.1273|-87.9353|catholic|423 South Street|New Harmony|IN|47631|(812) 682-4224
+n2641695323|Seventh Day Adventist Church|38.1281|-87.9328|adventist|611 Steam Mill Street|New Harmony|IN|47631|(812) 682-3347|http://newharmony22.adventistchurchconnect.org
+n2694701832|Antioch Church|38.6542|-87.1088|nondenom|3007 US Highway 50 E|Washington|IN|47501|(812) 254-2651|https://www.youtube.com/@antiochbiblechurchwash2651
 n354049788|Amity Chapel|38.7770|-87.9364|||Claremont|IL
 n354049978|Antioch Church|38.7170|-87.9267|||Claremont|IL
 n354050030|Antioch Church|38.3178|-87.9098|||Keensburg|IL
 n354050194|Asbury Chapel|38.4389|-87.7909|||Mount Carmel|IL
 n354050208|Asbury Church|38.8203|-87.9453|||Olney|IL
-n354050783|Barneys Prairie Church|38.5023|-87.7970|||Mount Carmel|IL
+n354050783|Barneys Prairie Church|38.5023|-87.7970||9975 County Rd 1950 N|Mount Carmel|IL|62863
 n354051259|Bee Branch Church|38.7920|-87.6284|||Lawrenceville|IL
 n354052009|Bethany Church|38.8223|-87.7970|||Lawrenceville|IL
 n354052213|Bethel Church|38.7928|-87.6566|||Lawrenceville|IL
 n354052361|Bethel Church|38.5789|-87.7984|||Allendale|IL
-n354095194|Bible Chapel|38.9906|-87.8100|||Stoy|IL
+n354095194|Bible Chapel|38.9906|-87.8100||7244 E 950th Ave|Stoy|IL|62454|(618) 554-3527|http://www.biblechapel.org
 n354095261|Beulah Church|38.6875|-87.8900|||Sumner|IL
 n354096636|Buchanan Church|38.6317|-87.7120|||Lawrenceville|IL
 n354098343|Canaan Primitive Baptist Church|38.8637|-87.5761|baptist||Russellville|IL
@@ -29,13 +29,13 @@ n354099904|Church of the Brethren|38.7878|-87.5989|mennonite||Lawrenceville|IL
 n354103091|East Pinkstaff Church|38.8142|-87.6131|||Russellville|IL
 n354103589|Fortney United Methodist Church|38.3129|-87.9821|methodist||Grayville|IL
 n354103885|Eureka Church|38.9825|-87.8428|||Stoy|IL
-n354103891|Eureka Church|38.6793|-87.9648|||Claremont|IL
+n354103891|Eureka Church|38.6793|-87.9648|churchofchrist|2992 N Wood River Rd|Claremont|IL|62450|(618) 869-2203|http://www.church-of-christ.org
 n354103926|Fairview Church|38.7458|-87.7604|||Bridgeport|IL
 n354104840|Friedens Church|38.3467|-87.9409|||Bellmont|IL
 n354106806|Green Hill Church|38.9187|-87.5478|||Oaktown|IL
 n354107006|Grace Church|38.9473|-87.6039|||Palestine|IL
 n354112894|Island Church|38.8044|-87.7968|||Lawrenceville|IL
-n354113509|Lick Prairie Christian Church|38.4742|-87.9114|||Bone Gap|IL
+n354113509|Lick Prairie Christian Church|38.4742|-87.9114||17485 E 400 Rd|Bone Gap|IL|62863|(618) 298-2646|https://www.lickprairiechristianchurch.com
 n354114581|Leeper Church|38.9492|-87.8378|||Stoy|IL
 n354117633|Liberty Church|38.5900|-87.7303|||Allendale|IL
 n354121272|Mount Zion Church|38.8350|-87.7353|||Lawrenceville|IL
@@ -60,7 +60,7 @@ n354135112|Prairie Hall Church|38.8356|-87.9273|||Olney|IL
 n354135207|Saint Johns Church|38.3384|-87.9403|||Browns|IL
 n354137354|Simpson Church|38.5639|-87.7411|||Allendale|IL
 n354137453|South Bend Church|38.8637|-87.9642|||Sainte Marie|IL
-n354138836|Shiloh Baptist Church|38.6864|-87.7764|baptist||Bridgeport|IL
+n354138836|Shiloh Baptist Church|38.6864|-87.7764|baptist|7194 Shiloh Ln|Bridgeport|IL|62417|(203) 579-1504
 n354139692|Seed Chapel|38.9462|-87.9169|||Oblong|IL
 n354141104|Rising Sun Church|38.7745|-87.5389|||Russellville|IL
 n354142187|Union Chapel United Methodist Church|38.7312|-87.8167|methodist||Sumner|IL
@@ -68,55 +68,55 @@ n354142723|Union Church|38.9112|-87.7131|||Flat Rock|IL
 n354150507|Walnut Grove Church|38.5995|-87.9995|||Parkersburg|IL
 n354156702|Swaringen Church|38.9567|-87.6703|||Robinson|IL
 n354159351|Zion United Methodist Church|38.6648|-87.7217|methodist||Lawrenceville|IL
-n354159357|Zion Church|38.9309|-87.8039|||Robinson|IL
-n354212030|New Hebron Baptist Church|38.9495|-87.7447|baptist||Robinson|IL
+n354159357|Zion Church|38.9309|-87.8039|nondenom|5495 N 750th St|Robinson|IL|62454|(618) 592-3267
+n354212030|New Hebron Baptist Church|38.9495|-87.7447|baptist|6732 N 1075th St|Robinson|IL|62454|(618) 544-7131|http://newhebronbaptist.org/
 n354220901|Faith Church of the Nazarene|38.7270|-87.6936|nazarene||Lawrenceville|IL
-n354220910|First Christian Church|38.7298|-87.6861|disciples||Lawrenceville|IL
-n354220914|First Baptist Church|38.7275|-87.6792|baptist||Lawrenceville|IL
+n354220910|First Christian Church|38.7298|-87.6861|disciples|1407 State St|Lawrenceville|IL|62439|(618) 943-2533|https://sites.google.com/view/lvfcc/home
+n354220914|First Baptist Church|38.7275|-87.6792|baptist|810 Dubois St|Lawrenceville|IL|62439|(618) 943-4936|https://www.abc-usa.org
 n354220917|Bridgeport Church of God|38.7095|-87.7648|pentecostal||Bridgeport|IL
 n354220920|Billett United Methodist Church|38.6637|-87.6525|methodist||Lawrenceville|IL
-n354220952|Otterbein United Methodist Church|38.7248|-87.6817|methodist||Lawrenceville|IL
-n354220955|Our Savior Lutheran Church|38.7231|-87.6878|lutheran||Lawrenceville|IL
+n354220952|Otterbein United Methodist Church|38.7248|-87.6817|methodist|1210 11th St|Lawrenceville|IL|62439|(618) 943-3042|http://umc.org
+n354220955|Our Savior Lutheran Church|38.7231|-87.6878|lutheran|LUTHERAN FELLOWSHIP BLDG|Lawrenceville|IL|62439
 n354221096|Immaculate Conception Roman Catholic Church|38.7092|-87.7567|catholic||Bridgeport|IL
-n354221100|Free Methodist Church|38.7259|-87.6814|methodist||Lawrenceville|IL
-n354221108|First United Methodist Church|38.7077|-87.7608|methodist||Bridgeport|IL
-n354221122|First United Methodist Church|38.7262|-87.6836|methodist||Lawrenceville|IL
-n354221133|First Presbyterian Church|38.7098|-87.7609|presbyterian||Bridgeport|IL
-n354221137|First Presbyterian Church|38.7284|-87.6836|presbyterian||Lawrenceville|IL
+n354221100|Free Methodist Church|38.7259|-87.6814|methodist|1107 10th St|Lawrenceville|IL|62439|(618) 943-2857|http://venicechurch.org/
+n354221108|First United Methodist Church|38.7077|-87.7608|methodist|400 N Main St|Bridgeport|IL|62417|(618) 945-4421|http://www.umc.org
+n354221122|First United Methodist Church|38.7262|-87.6836|methodist|1015 12th St|Lawrenceville|IL|62439|(618) 943-5711|http://fumcshelbyville.wordpress.com/
+n354221133|First Presbyterian Church|38.7098|-87.7609|presbyterian|643 N Main St|Bridgeport|IL|62417|(618) 945-3581|http://www.pcusa.org
+n354221137|First Presbyterian Church|38.7284|-87.6836|presbyterian|809 12th St|Lawrenceville|IL|62439|(618) 943-3638|http://www.first-pres.org/
 n354221141|First Church of God|38.7175|-87.6878|pentecostal||Lawrenceville|IL
-n354221144|First Christian Church|38.7070|-87.7600|disciples||Bridgeport|IL
+n354221144|First Christian Church|38.7070|-87.7600|disciples|317 N Main St|Bridgeport|IL|62417|(618) 945-5501|http://christchurchnj.org
 n354222164|Bone Gap United Methodist Church|38.4494|-87.9911|methodist||Bone Gap|IL
-n354222179|Bone Gap Christian Church|38.4437|-87.9983|||Bone Gap|IL
-n354226397|Zion Evangelical Lutheran Church|38.4137|-87.7631|lutheran||Mount Carmel|IL
-n354226416|Pentecostal Assembly of God Church|38.4053|-87.7614|pentecostal||Mount Carmel|IL
-n354226422|Trinity United Methodist Church|38.4117|-87.7606|methodist||Mount Carmel|IL
-n354226457|Gospel Kingdom Church|38.4123|-87.7589|||Mount Carmel|IL
+n354222179|Bone Gap Christian Church|38.4437|-87.9983||325 S State St|Bone Gap|IL|62815|(618) 446-3318
+n354226397|Zion Evangelical Lutheran Church|38.4137|-87.7631|lutheran|703 N Market St|Mount Carmel|IL|62863|(618) 262-5583|https://zionlutheranmc.wixsite.com/website
+n354226416|Pentecostal Assembly of God Church|38.4053|-87.7614|pentecostal||Mount Carmel|IL|62863
+n354226422|Trinity United Methodist Church|38.4117|-87.7606|methodist|512 N Mulberry St|Mount Carmel|IL|62863|(618) 263-3455|http://trinityumc.org
+n354226457|Gospel Kingdom Church|38.4123|-87.7589|||Mount Carmel|IL||(618) 262-8278|https://gospel-kingdom.hub.biz
 n354226471|First Presbyterian Church|38.4123|-87.7611|presbyterian||Mount Carmel|IL
-n354226475|Free Methodist Church|38.4078|-87.7681|methodist||Mount Carmel|IL
-n354226479|First Baptist Church|38.4117|-87.7639|baptist||Mount Carmel|IL
-n354226483|First Christian Church|38.4150|-87.7639|disciples||Mount Carmel|IL
+n354226475|Free Methodist Church|38.4078|-87.7681|methodist|412 Poplar St|Mount Carmel|IL|62863|(618) 262-7877|http://www.freemethodistchurch.org
+n354226479|First Baptist Church|38.4117|-87.7639|baptist|130 W 6th St|Mount Carmel|IL|62863|(618) 263-6563|https://fbcmtc.org
+n354226483|First Christian Church|38.4150|-87.7639|disciples|803 N Market St|Mount Carmel|IL|62863|(618) 262-7331|https://www.mountcarmeldisciples.com/
 n354226488|Emmanuel Baptist Church|38.4178|-87.7661|baptist||Mount Carmel|IL
 n354226496|Church of the Nazarene|38.4128|-87.7656|nazarene||Mount Carmel|IL
-n354226584|Saint John the Baptist Episcopal Church|38.4131|-87.7606|episcopal||Mount Carmel|IL
-n354226710|First Christian Church|38.2584|-87.9965|disciples||Grayville|IL
+n354226584|Saint John the Baptist Episcopal Church|38.4131|-87.7606|episcopal|601 N Mulberry St|Mount Carmel|IL|62863|(618) 262-7382|http://www.sjtbmtcarmel.org/
+n354226710|First Christian Church|38.2584|-87.9965|disciples|118 N Court St|Grayville|IL|62844|(618) 375-5391|http://fcclife.me
 n354226718|First United Methodist Church|38.2575|-87.9973|methodist||Grayville|IL
-n354226759|First Baptist Church|38.2566|-87.9929|baptist||Grayville|IL
+n354226759|First Baptist Church|38.2566|-87.9929|baptist|315 E South St|Grayville|IL|62844|(618) 375-6361|http://www.yellowpages.com/grayville-il/first-baptist-church
 n354226832|First Presbyterian Church|38.2564|-87.9964|presbyterian||Grayville|IL
 n354229835|Adams Corner United Methodist Church|38.5114|-87.7417|methodist||Allendale|IL
 n354229845|Abundant Life New Life Fellowship Church|38.4081|-87.7564|||Mount Carmel|IL
 n354249232|Free Methodist Church|38.5903|-87.6461|methodist||Allendale|IL
 n354249238|Saint Francis Xavier Catholic Church|38.5912|-87.6470|catholic||Allendale|IL
-n354253397|Allendale United Methodist Church|38.5270|-87.7070|methodist||Allendale|IL
-n354253402|First Christian Church|38.5270|-87.7084|disciples||Allendale|IL
+n354253397|Allendale United Methodist Church|38.5270|-87.7070|methodist|106 N 1st St|Allendale|IL|62410|(618) 299-6131|https://www.allendaleumc.org
+n354253402|First Christian Church|38.5270|-87.7084|disciples|108 N 2nd St #4520|Allendale|IL|62410|(618) 299-5511|http://roseburgfcc.org
 n358647940|Aikman Church|38.5539|-87.1289|||Washington|IN
-n358648154|Anderson-Chappell Church|38.5240|-87.2349|||Petersburg|IN
+n358648154|Anderson-Chappell Church|38.5240|-87.2349||7014 N Co Rd 225 E|Petersburg|IN|47567
 n358648195|Antioch Church|38.2323|-87.7253|||Cynthiana|IN
 n358648199|Antioch Church|38.7053|-87.0875|||Montgomery|IN
 n358648312|Arnold Church|38.5209|-87.1989|||Petersburg|IN
 n358648367|Ashby Church|38.3414|-87.2197|||Winslow|IN
 n358648401|Atkinson Chapel|38.4145|-87.3931|||Oakland City|IN
 n358648471|Baile Church|38.8370|-87.0358|||Odon|IN
-n358648507|Baker Chapel|38.0533|-87.1771|||Boonville|IN
+n358648507|Baker Chapel|38.0533|-87.1771||3495 IN-62|Boonville|IN|47601|(812) 897-3677|http://bakerchapelumc.com/
 n358648649|Barnetts Chapel|38.1645|-87.3669||6577 Stanley Road|Elberfeld|IN|47613|||Su 09:00-12:00, Su 19:00-20:30, Th 18:00-20:30
 n358648661|Barrenfork Church|38.1625|-87.1922|||Boonville|IN
 n358649003|Berea Church|38.7353|-87.0181|||Cannelburg|IN
@@ -124,29 +124,29 @@ n358649016|Bethabara Church|38.1206|-87.1492|||Tennyson|IN
 n358649030|Bethany Church|38.6549|-87.0865|||Montgomery|IN
 n358649038|Bethany Church|38.9839|-87.3131|||Carlisle|IN
 n358649184|Bethel Church|38.0975|-87.5406|||Darmstadt|IN
-n358649186|Bethel Church|38.2895|-87.1833|||Spurgeon|IN
-n358649190|Bethel Church|38.6026|-87.1815|||Washington|IN
+n358649186|Bethel Church|38.2895|-87.1833|baptist|4933 E County Road 900 S|Spurgeon|IN|47585
+n358649190|Bethel Church|38.6026|-87.1815|methodist|3709 S 50 W|Washington|IN|47501|(812) 254-1854
 n358649192|Bethel Church|38.7642|-87.0880|||Plainville|IN
-n358649195|Bethel Church|38.8621|-87.2876|||Edwardsport|IN
+n358649195|Bethel Church|38.8621|-87.2876||13673 E State Rd 58|Edwardsport|IN|47528|(812) 328-2358|https://www.bethelchurchfreelandville.org/
 n358649197|Bethel Church|38.9195|-87.2161|||Sandborn|IN
-n358649284|Bethesda Church|38.0164|-87.9786|||Maunie|IN
+n358649284|Bethesda Church|38.0164|-87.9786||1600 Savah Rd|Maunie|IN|47620|(812) 783-2474
 n358649303|Bethlehem Church|38.1573|-87.8192|||Poseyville|IN
 n358649307|Bethlehem Church|38.9216|-87.3587|||Carlisle|IN
-n358649373|Bethsaida Church|38.1856|-87.8645|||Griffin|IN
+n358649373|Bethsaida Church|38.1856|-87.8645||10002 Bethsaida Church Rd|Griffin|IN|47631
 n358649474|Black River Church|38.2053|-87.8045|||Poseyville|IN
 n358649478|Blackfoot Church|38.2892|-87.2742|||Spurgeon|IN
-n358649540|Blue Grass Church|38.1073|-87.4987|||Evansville|IN
+n358649540|Blue Grass Church|38.1073|-87.4987||14200 Petersburg Rd|Evansville|IN|47725|(812) 867-3997|http://www.bluegrass.church
 n358649600|Blythe Chapel|38.2364|-87.6525|||Owensville|IN
 n358649791|Brenton Chapel|38.4584|-87.2206|||Petersburg|IN
 n358650270|Burris Chapel|38.9873|-87.2300|||Linton|IN
 n358650470|Calverts Chapel|38.1561|-87.6807|||Cynthiana|IN
-n358651100|Centenary Church|38.1084|-87.5492|||Darmstadt|IN
-n358651861|Columbia Church|38.3428|-87.6106|||Princeton|IN
+n358651100|Centenary Church|38.1084|-87.5492|methodist|14340 Old State Rd|Darmstadt|IN|47725|(812) 867-3920|http://centenaryevansville.com
+n358651861|Columbia Church|38.3428|-87.6106||991 S 250 W|Princeton|IN|47670
 n358652478|Cup Creek Church|38.3112|-87.1328|||Huntingburg|IN
 n358652611|Decker Chapel|38.4167|-87.5356|||Patoka|IN
 n358653170|Ebenezer Church|38.0401|-87.2101|||Boonville|IN
-n358653172|Ebenezer Church|38.1925|-87.1822|||Spurgeon|IN
-n358653501|Enon Church|38.3045|-87.5678|||Princeton|IN
+n358653172|Ebenezer Church|38.1925|-87.1822||11055 Scales Rd|Spurgeon|IN|47637
+n358653501|Enon Church|38.3045|-87.5678|baptist|3467 S US Highway 41|Princeton|IN|47670|(812) 385-2122|http://www.enonchurch.org/
 n358653516|Epworth Church|38.8000|-87.0639|||Plainville|IN
 n358653737|Fairview Church|38.3706|-87.4828|||Princeton|IN
 n358653745|Fairview Church|38.8962|-87.4120|||Oaktown|IN
@@ -162,35 +162,35 @@ n358655813|Harvey Creek Church|38.4503|-87.3475|||Petersburg|IN
 n358656063|Hephzibah Church|38.4017|-87.2917|||Winslow|IN
 n358656083|Hermon Church|38.6106|-87.4245|||Monroe City|IN
 n358656264|Hight Chapel|38.3334|-87.5150|||Princeton|IN
-n358657036|Immanuel Church|38.1439|-87.5242|||Darmstadt|IN
-n358657109|Indian Prairie Church|38.9473|-87.3081|||Carlisle|IN
-n358657126|Indiana Church|38.6420|-87.4459|||Vincennes|IN
+n358657036|Immanuel Church|38.1439|-87.5242|lutheran|1925 Volkman Rd|Darmstadt|IN|47725|(812) 867-5088|https://www.immanuellutheranevansville.com/
+n358657109|Indian Prairie Church|38.9473|-87.3081|baptist|5473 E County Road 900 S|Carlisle|IN|47838|(812) 659-2895|http://indianprairiebaptist.webs.com
+n358657126|Indiana Church|38.6420|-87.4459|presbyterian|2431 S Lower Indiana Rd|Vincennes|IN|47591|(812) 886-1710|https://www.zeffy.com/en-US/donation-form/0b2794e3-1d72-41c9-95f7-b3cf8dd089ba
 n358657241|Iva Union Church|38.4951|-87.1197|||Washington|IN
 n358657510|Johnson Chapel|38.2176|-87.1442|||Holland|IN
-n358658347|Lemmon Church|38.4912|-87.0414|||Jasper|IN
+n358658347|Lemmon Church|38.4912|-87.0414||7399 W Portersville Rd W|Jasper|IN|47564
 n358658398|Liberty Chapel|38.1525|-87.2903|||Lynnville|IN
-n358658769|Little Zion Church|38.1142|-87.1261|||Tennyson|IN
+n358658769|Little Zion Church|38.1142|-87.1261||6205 Lincoln Trail Rd|Tennyson|IN|47637
 n358658842|Log Creek Church|38.2315|-87.1964|||Spurgeon|IN
 n358659311|Maria Creek Church|38.8295|-87.3759|||Busseron|IN
 n358659486|Maumee Church|38.2786|-87.7526|||Johnson|IN
 n358659629|McCullough Grove Church|38.3045|-87.3414|||Oakland City|IN
-n358659851|Memorial Church|38.0151|-87.6676|||Evansville|IN
+n358659851|Memorial Church|38.0151|-87.6676|baptist|7810 Marx Rd|Evansville|IN|47720|(812) 963-5077|http://memorialsbc.org/
 n358660193|Mission of Faith Church|38.4023|-87.3075|||Oakland City|IN
 n358660385|Morris Chapel United Methodist Church|38.8809|-87.3778|methodist|8452 East Freelandville Road|Oaktown|IN|47561|||Su 09:30 "Sunday School"; Su 10:30
-n358660637|Mount Gilead Church|38.0114|-87.2719|||Boonville|IN
+n358660637|Mount Gilead Church|38.0114|-87.2719|baptist|1344 W Mt Gilead Rd|Boonville|IN|47601|(812) 897-3482|https://www.mtgileadboonville.com/
 n358660639|Mount Gilead Church|38.5553|-87.1489|||Washington|IN
 n358660656|Mount Heaborn Church|38.3767|-87.2458|||Winslow|IN
 n358660748|Mount Moriah Church|38.9985|-87.2598|||Linton|IN
-n358660776|Mount Olive Church|38.4367|-87.1611|||Winslow|IN
-n358660779|Mount Olive Church|38.0742|-87.0447|||Gentryville|IN
-n358660783|Mount Olive Church|38.4469|-87.4717|||Hazleton|IN
+n358660776|Mount Olive Church|38.4367|-87.1611|baptist|6187 E State Road 56|Winslow|IN|47598|(812) 354-6397|http://paypal.me/mtolivegb
+n358660779|Mount Olive Church|38.0742|-87.0447||12870 IN-62|Gentryville|IN|47537
+n358660783|Mount Olive Church|38.4469|-87.4717|methodist||Hazleton|IN
 n358660786|Mount Olive Church|38.5934|-87.2033|||Washington|IN
 n358660787|Mount Olive Church|38.6500|-87.0170|||Cannelburg|IN
 n358660931|Mount Pleasant Church|38.1506|-87.7439|||Poseyville|IN
 n358660935|Mount Pleasant Church|38.4328|-87.3975|||Oakland City|IN
 n358661035|Mount Tabor Church|38.4356|-87.4450|||Princeton|IN
 n358661128|Mount Zion Church|38.5245|-87.0039|||Alfordsville|IN
-n358661144|Mount Zion Church|38.0595|-87.8367|||New Harmony|IN
+n358661144|Mount Zion Church|38.0595|-87.8367|baptist|1425 Oliver Rd|New Harmony|IN|47638|(812) 783-2337|http://mzgb.org/
 n358661150|Mount Zion Church|38.3074|-87.1252|||Huntingburg|IN
 n358661173|Mount Zion Church|38.9767|-87.3153|||Carlisle|IN
 n358661309|Mud Pike Church|38.8887|-87.0353|||Newberry|IN
@@ -199,40 +199,40 @@ n358661568|New Butler Chapel|38.4881|-87.4131|||Decker|IN
 n358661650|New Lebanon Church|38.4217|-87.0922|||Jasper|IN
 n358661654|New Liberty Church|38.1975|-87.6514|||Cynthiana|IN
 n358661655|New Liberty Church|38.3031|-87.2450|||Spurgeon|IN
-n358661663|New Liberty Union Church|38.3978|-87.1100|||Winslow|IN
+n358661663|New Liberty Union Church|38.3978|-87.1100||1683 S Co Rd 900 E|Winslow|IN|47590
 n358661910|Nobles Chapel|38.1729|-87.4676|||Elberfeld|IN
-n358661971|North Friendship Church|38.2009|-87.2831|||Lynnville|IN
+n358661971|North Friendship Church|38.2009|-87.2831|baptist|2244 IN-68|Lynnville|IN|47619|(812) 922-3645|http://www.northfriendship.church/
 n358662263|Oak Grove Church|38.5545|-87.0056|||Alfordsville|IN
 n358662283|Oak Grove Church|38.3192|-87.3900|||Oakland City|IN
 n358662417|Oakland Church|38.9700|-87.4625|||Carlisle|IN
-n358662572|Old Friendship Church|38.2062|-87.2246|||Spurgeon|IN
-n358662725|Old Union Church|38.2087|-87.7856|||Poseyville|IN
+n358662572|Old Friendship Church|38.2062|-87.2246|baptist|12255 Friendship Rd|Spurgeon|IN|47619||http://oldfriendshipmbc.com/
+n358662725|Old Union Church|38.2087|-87.7856||10017 IN-165|Poseyville|IN|47633|(812) 874-3186
 n358662770|Olive Branch Church|38.4289|-87.3703|||Oakland City|IN
 n358662794|Olive Chapel|38.0023|-87.8947|||Mount Vernon|IN
-n358662899|Otter Creek Church|38.0950|-87.2044|||Boonville|IN
+n358662899|Otter Creek Church|38.0950|-87.2044|baptist|4245 Smith Rd|Boonville|IN|47601|(812) 897-1725|http://www.ottercreekgbc.com/
 n358663626|Pleasant Grove Church|38.9823|-87.1389|||Linton|IN
 n358663692|Pleasant Hill Church|38.1835|-87.0565|||Dale|IN
-n358663695|Pleasant Hill Church|38.5903|-87.1500|||Washington|IN
+n358663695|Pleasant Hill Church|38.5903|-87.1500|methodist|4587 S 100 E|Washington|IN|47501|(812) 257-1017|http://www.umc.org
 n358663740|Pleasant Ridge Church|38.4325|-87.2456|||Winslow|IN
 n358663985|Potaka Grove Church|38.3539|-87.2997|||Oakland City|IN
 n358664165|Providence Church|38.2739|-87.4411|||Mackey|IN
 n358664585|Richland Church|38.3395|-87.6509|||Princeton|IN
-n358665242|Royal Oak Church|38.7164|-87.3772|||Bruceville|IN
-n358665487|Saint Bernard Church|38.2528|-87.4686|||Mackey|IN
+n358665242|Royal Oak Church|38.7164|-87.3772|presbyterian|8786 E Royal Oak Church Rd|Bruceville|IN|47591
+n358665487|Saint Bernard Church|38.2528|-87.4686|catholic|5324 E State Road 168|Mackey|IN|47648|(812) 753-4568|http://www.thecatholicdirectory.com/directory.cfm
 n358665728|Saint Johns Church|38.0823|-87.4503|||Evansville|IN
 n358665735|Saint Johns Church|38.4648|-87.0261|||Jasper|IN
 n358665949|Saint Lucas Church|38.2556|-87.5035|||Fort Branch|IN
-n358666130|Saint Matthews Church|38.2320|-87.2995|||Lynnville|IN
+n358666130|Saint Matthews Church|38.2320|-87.2995||3044 Somerville Rd|Lynnville|IN|47619|(812) 922-1155|https://www.stmatthewlynnville.com/
 n358666161|Saint Michaels Church|38.7420|-87.0464|||Montgomery|IN
-n358666196|Saint Patricks Church|38.5831|-87.0167|||Alfordsville|IN
+n358666196|Saint Patricks Church|38.5831|-87.0167|catholic|4962 800 E|Alfordsville|IN|47558|(317) 250-8766
 n358666247|Saint Pauls Church|38.0588|-87.6388|||Evansville|IN
 n358666251|Saint Pauls Church|38.2528|-87.4890|||Fort Branch|IN
-n358666369|Saint Peters Church|38.2673|-87.1419|||Holland|IN
-n358666375|Saint Peters Church|38.6645|-87.0470|catholic||Montgomery|IN
-n358666634|Salem Church|38.1068|-87.5772|||Darmstadt|IN
+n358666369|Saint Peters Church|38.2673|-87.1419|lutheran|10529 Church St|Holland|IN|47585|(812) 536-4598|http://stpeteluchu.churchtrac.com/
+n358666375|Saint Peters Church|38.6645|-87.0470|catholic|305 2nd St|Montgomery|IN|47558|(812) 486-3149|https://stpetermontgomery.org/
+n358666634|Salem Church|38.1068|-87.5772||14134 Darmstadt Rd|Darmstadt|IN|47725|(812) 867-3142
 n358666637|Salem Church|38.4920|-87.4642|||Decker|IN
-n358666640|Salem Church|38.8664|-87.2258|||Sandborn|IN
-n358667207|Shaker Prairie Church|38.9259|-87.4697|||Oaktown|IN
+n358666640|Salem Church|38.8664|-87.2258|ucc||Sandborn|IN|47596|(812) 694-7438|https://www.salemwestphalia.org/
+n358667207|Shaker Prairie Church|38.9259|-87.4697|||Oaktown|IN||(812) 398-5822
 n358667404|Shiloh Church|38.1628|-87.1731|||Tennyson|IN
 n358667413|Shiloh Church|38.4678|-87.5017|||Hazleton|IN
 n358667668|Slate Hill Church|38.0589|-87.6845|||Evansville|IN
@@ -241,10 +241,10 @@ n358668267|Steelman Chapel|38.4459|-87.5531|||Hazleton|IN
 n358668573|Sugar Ridge Church|38.4073|-87.2642|||Winslow|IN
 n358668576|Sugarland Church|38.7142|-87.1670|||Washington|IN
 n358668783|Tabor Church|38.1953|-87.4989|||Elberfeld|IN
-n358669208|Traylor Union Church|38.4859|-87.0908|||Jasper|IN
+n358669208|Traylor Union Church|38.4859|-87.0908||4243 N Co Rd 1000 E|Jasper|IN|47564
 n358669253|Trinity Church|38.6200|-87.4759|||Vincennes|IN
 n358669517|Union Bethel Church|38.4287|-87.4986|||Princeton|IN
-n358669789|Veale Creek Church|38.6342|-87.1331|||Washington|IN
+n358669789|Veale Creek Church|38.6342|-87.1331|baptist|1702 E 150 S #257|Washington|IN|47501|(812) 259-0114|http://www.linkedin.com/in/kevin-huebner-586a4011
 n358669836|Vincent Church|38.4365|-87.1244|||Winslow|IN
 n358669927|Walnut Grove Church|38.5778|-87.2899|||Monroe City|IN
 n358670155|Welton Chapel|38.6548|-87.3884|||Monroe City|IN
@@ -253,53 +253,404 @@ n358670643|Wilson Creek Church|38.5825|-87.3339|||Monroe City|IN
 n358670685|Winfield Church|38.1398|-87.8470|||New Harmony|IN
 n358670955|Zion Church|38.1739|-87.2618|||Lynnville|IN
 n358670960|Zion Church|38.7553|-87.2089|||Edwardsport|IN
-n358671034|Zoar Church|38.0220|-87.6631|||Evansville|IN
-n358671037|Zoar Church|38.0856|-87.4411|||Evansville|IN
-n358684910|Faith Free Will Baptist Church|38.0448|-87.3607|baptist||Chandler|IN
-n4808464608|First United Methodist|38.9013|-87.6721|methodist||Flat Rock|IL
+n358671034|Zoar Church|38.0220|-87.6631|ucc|4600 Church Rd|Evansville|IN|47720|(812) 963-3749|http://www.ucc.org
+n358671037|Zoar Church|38.0856|-87.4411|ucc|3533 Zoar Church Rd|Evansville|IN|47720|(812) 455-6752
+n358684910|Faith Free Will Baptist Church|38.0448|-87.3607|baptist|303 N 5th St|Chandler|IN|47610|(812) 925-6954|http://www.faithinchandler.com
+n4808464608|First United Methodist|38.9013|-87.6721|methodist|103 Pine St|Flat Rock|IL|62427||http://www.flatrockumc.org/
 n4808464609|Free Methodist|38.9017|-87.6726|methodist||Flat Rock|IL
-n4808464610|First Baptist|38.9017|-87.6730|baptist||Flat Rock|IL
-n4894616147|Thursday Church|38.6788|-87.5311|pentecostal|218 Main Street|Vincennes|IN|47591|||Th 18:45; Su 10:45|w
+n4808464610|First Baptist|38.9017|-87.6730|baptist|208 1st St|Flat Rock|IL|62427|(618) 584-3215
+n4894616147|Thursday Church|38.6788|-87.5311|pentecostal|218 Main Street|Vincennes|IN|47591|(812) 882-2737|http://www.thursdaychurch.org/|Th 18:45; Su 10:45|w
 n6443504164|Reels Chapel|38.5492|-87.2835|||Petersburg|IN
-n6789284078|First Church of the Nazarene|38.6648|-87.5164|nazarene||Vincennes|IN
+n6789284078|First Church of the Nazarene|38.6648|-87.5164|nazarene|1902 Main St|Vincennes|IN|47591|(812) 414-6292|https://www.cornerstonenaz.com/
 n702322392|Roofless Church|38.1318|-87.9357|||New Harmony|IN
 n9849126858|Camp Illiana|38.5891|-87.1539|||Washington|IN
+o100356445853535|General Baptist Church|38.2723|-87.6967|baptist|510 W Brummitt St|Owensville|IN|47665|(812) 724-2655
+o101591309298275|Otwell United Methodist Church|38.4545|-87.0908|methodist|10055 Washington St|Otwell|IN|47564|(812) 354-2426|http://www.umc.org/
+o101805785467013|Grace Fellowship Church|38.3468|-87.5618||527 E Illinois St|Princeton|IN|47670|(812) 386-7987|http://www.gracefellowshipwc.com
+o102896849434388|The Hills Church|38.0036|-87.4891||5025 Constellation Ave|Evansville|IN|47715|(812) 432-1981
+o103008558902272|Vincennes Avenue Wesleyan Church|38.6603|-87.1976|methodist|1801 Vincennes Ave|Washington|IN|47501|(812) 254-0078
+o103758011084703|United Methodist Parsonage|38.2485|-87.5780|methodist|100 E Vine St|Fort Branch|IN|47648|(812) 753-3751|http://www.umc.org
+o103961687566922|Fair Haven Christ Fellowship|38.1869|-87.7156||10500 Highway 68|Cynthiana|IN|47612|(812) 568-8409|http://www.fairhavenchristfellowship.com
+o104164460167469|Vertical Church|38.2379|-87.5756||415 W 800 S|Fort Branch|IN|47648|(812) 753-4382|http://myvertical.church/
+o104210811760498|Francisco General Baptist Church|38.3325|-87.4452|baptist|102 N Main St|Francisco|IN|47649|(812) 782-3634|https://francisco-general-baptist-church-in-1.hub.biz
+o105427947187030|Arthur General Baptist Church|38.3389|-87.2464|baptist|5670 IN-61|Winslow|IN|47598|(812) 789-2740
+o107329391908159|Chandler General Baptist Church|38.0440|-87.3719|baptist|213 N Iowa St|Chandler|IN|47610|(812) 925-6389|http://chandlerbc.org
+o108174552757656|New Liberty General Baptist Church|38.5383|-87.1904|baptist|E. County Road 800 S.|Oakland City|IN|47660|(812) 664-4716
+o111070637785666|First General Baptist Church|38.3530|-87.5421|baptist|2101 E Broadway St|Princeton|IN|47670|(812) 385-5410|http://www.princetonfgbc.com
+o111485509420195|Washington Christian Center|38.6834|-87.5038||2134 Washington Ave|Vincennes|IN|47591|(812) 882-0933
+o111696416634402|Sumner Free Methodist Church|38.7106|-87.8626|methodist|608 Dubois Ave|Sumner|IL|62466|(618) 936-2785
+o112711272163018|Mosaic Church|38.4856|-87.2791||420 E Illinois St|Petersburg|IN|47567|(812) 610-8844|http://www.Mosaic-Church.net/
+o11349356554411|Bethel Pentecostal Church|38.0127|-87.6122|pentecostal|3511 Mesker Park Dr|Evansville|IN|47720|(812) 422-6083|http://www.bethelpentecostal.com
+o113831141612035|The Northwest Church of Christ|38.0121|-87.6211|churchofchrist|3800 W Diamond Ave|Evansville|IN|47720|(812) 422-6071|http://www.churchofchristevv.com/
+o114717590257745|Living Gateway Church|38.7407|-87.4799||4370 US-41|Vincennes|IN|47591|(812) 882-6885|http://www.cornerstonevin.org
+o115364298758853|Formation Church|38.0443|-87.3609||303 N 5th St|Chandler|IN|47610|(812) 993-3815|https://formationchurch.life/
+o116439363096150|Chaplin Church of Christ|38.9941|-87.7421|churchofchrist|304 W Chaplin St|Robinson|IL|62454|(618) 544-7920|https://www.hccrobinson.com
+o118154174423799|Cornerstone Assembly of God|38.0155|-87.5847|pentecostal|3900 Kratzville Rd|Evansville|IN|47710|(812) 422-4965|http://Cornerstoneevv.com/
+o118251887617331|Free Methodist Church|38.5906|-87.6910|methodist|12303 Sand Barrens Ln|St Francisville|IL|62460|(618) 948-2337|http://stffmc.org
+o119955689979924|Calvary Temple Assembly of God|38.0260|-87.5747|pentecostal|5050 N First Ave|Evansville|IN|47710|(812) 423-3163|http://www.evansvillecalvarytemple.org/
+o120245963435064|St John's United Church of Christ|38.6811|-87.5245|ucc|606 N 5th St|Vincennes|IN|47591|(812) 882-2720|http://myucc.org/
+o120770969809382|St Clement Catholic Church|38.0510|-87.2698|catholic|422 E Sycamore St|Boonville|IN|47601|(812) 897-4653|http://www.stclementparish.org/
+o120872074864827|St James Episcopal Church|38.6788|-87.5256|episcopal|610 Perry St|Vincennes|IN|47591|(812) 882-9640|http://www.stjamesvincennes.com/
+o121382597525880|Main Street General Baptist Church|38.0492|-87.2677|baptist|623 E Main St|Boonville|IN|47601|(812) 897-5123|http://msgbc.com/
+o122055405423119|Spurgeon General Baptist Church|38.2532|-87.2584|baptist|1165 5th St|Spurgeon|IN|47584|(812) 721-2612|http://www.spurgeongbc.com
+o122885940633141|Marco United Methodist Church|38.9340|-87.1395|methodist|6213 S Marco St|Lyons|IN|47443
+o124775334535957|Glezen Revival Center|38.4181|-87.3009||245 S Glezen Center St|Petersburg|IN|47567|(812) 354-9909|http://www.glezenrevivalcenter.com/
+o12496997197746|United General Baptist|38.0119|-87.6129|baptist|3500 Mesker Park Dr|Evansville|IN|47720|(812) 422-9163
+o125618320911194|Zion Country Church|38.7269|-87.7217||1012 Country Club Rd|Lawrenceville|IL|62439|(618) 943-2181|http://umc.org
+o127171216310129|Heartland Worship Center|38.4065|-87.7620||212 W 2nd St|Mt Carmel|IL|62863|(618) 262-4268
+o12749523994931|Dayspring Community Church|38.2733|-87.6917|nondenom|120 N Main St|Owensville|IN|47665|(812) 724-4114|http://www.owensvilledayspring.com/
+o128102318759775|United Methodist Church|38.8977|-87.1894|methodist|207 Vine St|Sandborn|IN|47578|(812) 694-8828|http://www.umc.org
+o128765063962545|Our Saviour Lutheran Church|38.3548|-87.5945|lutheran|100 S Richland Creek Dr|Princeton|IN|47670|(812) 386-6209|http://oursaviour-princeton.weebly.com/
+o129050031175008|Baptist Church|38.8962|-87.1846|baptist|201 E College St|Sandborn|IN|47578|(812) 694-7634|http://www.abc-usa.org
+o129141671871201|WGBC|38.1036|-87.7847|baptist|4262 Princeton St|Wadesville|IN|47638|(812) 470-0343
+o129731793271601|Bethany Christian Church|38.6554|-87.5314||2011 Willow St|Vincennes|IN|47591|(812) 610-1700|http://bethanycc.net/
+o129810139031583|Zion UCC Elberfeld|38.1614|-87.4469|ucc|175 Elm St|Elberfeld|IN|47613|(812) 983-2592|https://www.ucc.org/find/
+o131999437663109|Lighthouse Christian fellowship|38.2749|-87.3829||9980 E 550 S|Oakland City|IN|47660|(812) 795-4120
+o13248831462775|Twin Oaks Church|38.5173|-87.2418||1911 E County Road 650 N|Petersburg|IN|47567|(812) 354-6389
+o132682885617577|First United Methodist Church|38.6807|-87.5268|methodist|411 N 4th St|Vincennes|IN|47591|(812) 882-0742|http://umc.org/
+o13284481830477|First Christian Church|38.6585|-87.1724|disciples|117 NE 3rd St|Washington|IN|47501|(812) 254-2413|http://fcclife.me
+o133089541696954|First Christian Church of Owensville|38.2642|-87.6541|disciples|4680 W SR 168|Owensville|IN|47665|(812) 724-4181|http://www.fccowensville.com/
+o133380607468102|Assembly of God Church|38.7076|-87.7626|pentecostal|411 Jefferson St|Bridgeport|IL|62417|(618) 945-3221|http://www.bridgeportagchurch.com
+o135301770863459|Church of the Nazarene|38.0473|-87.2733|nazarene|323 S 4th St|Boonville|IN|47601|(812) 897-0591|http://www.nazarene.org/
+o135822429183230|Church of the Cross|38.0461|-87.4890||7525 N Green River Rd|Evansville|IN|47725|(812) 477-7744
+o136080374790366|The River Church|38.4089|-87.7605||315 N Market St|Mt Carmel|IL|62863|(618) 302-3730|http://theriverchurchmtc.com/
+o13632372794632|Church of the Nazarene|38.7635|-87.3043|nazarene|1125 Durbin St|Bicknell|IN|47512|(812) 757-4223|http://bicknellxtremenaz.org/
+o136577125386106|Zoar United Methodist Church|38.2692|-87.0722|methodist|8818 Old State Rd 64|Holland|IN|47541|(812) 536-4272|http://www.umc.org
+o136762303802023|Heritage Southern Baptist Church|38.6495|-87.4922|baptist|1860 S Hart Street Rd|Vincennes|IN|47591|(812) 886-4673|http://www.heritagesouthernbaptistchurch.com/
+o137031314535861|Olive Branch Missionary Baptist Church|38.3552|-87.5598|baptist|712 E Broadway St|Princeton|IN|47670|(812) 385-8665|https://www.obmission.org
+o138007005298852|Alford United Methodist Church|38.4914|-87.2426|methodist|1709 IN-356 #356|Petersburg|IN|47567|(812) 354-9156
+o138537266978779|Bible Center The Cathedral|38.0247|-87.5747||5000 N First Ave|Evansville|IN|47710|(812) 423-8000|http://www.the-cathedral.org
+o140615713620919|St. Joseph Catholic Church|38.3514|-87.5625|catholic|410 S Race St|Princeton|IN|47670|(812) 385-2617|http://www.stjosephprinceton.org/
+o140996772320627|Assembly of God Church|38.9879|-87.0891|pentecostal|610 Prairie St|Lyons|IN|47443|(812) 659-2250|https://ag.org/church
+o141340459709198|Washington Christ United Methodist Church|38.6582|-87.1750|methodist|104 N Meridian St|Washington|IN|47501|(812) 254-3864|http://www.christum.org
+o141794967904668|Living Hope Community Church|38.0912|-87.2805|nondenom|1877 W Shelton Rd|Boonville|IN|47601|(812) 568-7131|http://livinghopeboonville.com/
+o141991665917126|Wayside Chapel Church|38.0406|-87.3756||501 W Lincoln Ave|Chandler|IN|47610|(812) 925-7938|https://broaddaydisciple138gmail.weebly.com/never-ashamed.html
+o144028504533888|Northside Community Church|38.0643|-87.5230|nondenom|9501 Erskine Ln|Evansville|IN|47725|(812) 549-1424|http://northsidecommunity.church/
+o144994720913168|Patoka Presbyterian Church|38.4063|-87.5874|presbyterian|207 Grave St|Patoka|IN|47666|(812) 779-5403|http://caseystatebank.com
+o145682378782636|Lighthouse Baptist Church|38.7177|-87.6879|baptist|1903 15th St|Lawrenceville|IL|62439|(618) 912-2265
+o145934499348660|Otwell Wesleyan Church|38.4547|-87.0922|methodist|2277 Washington St|Otwell|IN|47564|(812) 620-7185
+o146285164763038|First Presbyterian Church|38.2475|-87.5809|presbyterian|212 W Locust St|Fort Branch|IN|47648|(812) 753-4623|http://www.fortbranch.org/8.html
+o146386120560109|Chandler Cumberland Presbyterian Church|38.0396|-87.3676|presbyterian|338 S State St|Chandler|IN|47610|(812) 925-6175|http://www.cumberland.org
+o146394915601042|River of Life|38.4654|-87.2704||342 E County Road 300 N|Petersburg|IN|47567|(812) 582-1657|http://www.riveroflifepetersburg.com/
+o147229969699444|Wheatland Wesleyan Church|38.6663|-87.3075|methodist|240 N Green St|Wheatland|IN|47597|(812) 321-2094|http://www.wheatlandwesleyanchurch.webs.com
+o148009891682358|Edwardsport United Methodist Church|38.8107|-87.2487|methodist||Edwardsport|IN|47528
+o148102463873008|Central Church of Christ|38.6718|-87.5022|churchofchrist|1600 Forbes Rd|Vincennes|IN|47591|(812) 882-7963|http://www.churchofchristvincennes.com/
+o148464278759274|First Baptist Church|38.6587|-87.1740|baptist|100 E Walnut St|Washington|IN|47501|(812) 254-2556|http://firstb.org
+o149349585657985|Apostolic Light House|38.6099|-87.3481|pentecostal|5004 Monroe School Rd|Monroe City|IN|47557|(812) 743-2451|http://www.upci.org
+o149822985624683|Hope Community Church|38.3204|-87.5686|nondenom|2431 S Crabtree Dr|Princeton|IN|47670|(812) 430-1141|http://myhopecommunity.church/
+o150833864414146|Barnett Chapel|38.1645|-87.3669||6577 Stanley Rd|Elberfeld|IN|47613|(812) 746-3233
+o151613859121370|Family Bible Church|38.1199|-87.5483|nondenom|15515 Husky Way|Evansville|IN|47725|(812) 214-4511|https://familybiblechurch.us/
+o151877670787307|Parkview Christian Church|38.4459|-87.7702||11467 N 1550 Blvd|Mt Carmel|IL|62863|(618) 262-4325|http://www.myparkviewchurch.com/
+o152785410931860|McCullough Grove Baptist Church|38.3196|-87.3354|baptist|2476 S 1250 E|Oakland City|IN|47660|(812) 749-8076|http://mgbcocin.wixsite.com/mgbc
+o152793610659810|Muren Church of God|38.3406|-87.2603|pentecostal|901 E State Road 64|Winslow|IN|47598|(812) 789-5263|https://app.easytithe.com/app/giving/murenchog
+o152918714810778|Hebron Road Church Of Christ|38.9534|-87.7427|churchofchrist|10763 E 700th Ave|Robinson|IL|62454|(618) 544-3090
+o153234212517740|Church On the Way|38.6578|-87.1842||700 W Van Trees St|Washington|IN|47501|(812) 254-2747
+o15339512014455|Island Free Methodist Church|38.7907|-87.8502|methodist|3046 Petty School Ln|Sumner|IL|62466|(618) 707-6106
+o155917552401877|The Tabernacle|38.3248|-87.5658||2088 S Old US Highway 41|Princeton|IN|47670|(812) 386-8901|http://www.tabernacleofprinceton.com/
+o157389508354075|St John's Episcopal Church|38.6586|-87.1693|episcopal|509 E Walnut St|Washington|IN|47501|(812) 254-6180|http://www.stjwashington.com/
+o15798987944649|St James Catholic Church|38.1776|-87.5776|catholic|12300 S 50 W|Haubstadt|IN|47639|(812) 867-5175|http://stjameshaubstadt.com/
+o158766389530309|Odon Christian Church|38.8443|-87.0023||658 W Elnora St|Odon|IN|47562|(812) 636-7330|http://occonline.org/
+o160469261712511|New Life Christian Church|38.7232|-87.6769||1406 6th St|Lawrenceville|IL|62439
+o160646709276356|Gentle Shepherd Church of God|38.4071|-87.4101|pentecostal|8350 County Rd 350 N|Francisco|IN|47649|(812) 550-6132|http://www.nonprofitfacts.com/IN/Gentle-Sheperd-Church-Of-God.html
+o163548629308140|Iglesia el Buen Pastor, Vincennes, IN|38.6669|-87.5276||517 S 14th St|Vincennes|IN|47591|(812) 259-1352||||es
+o163890172281336|Trinity Gospel Tabernacle|38.6558|-87.1553||1600 State St|Washington|IN|47501|(812) 254-0473
+o164054489409752|Crossroads Baptist Church|38.3152|-87.3718|baptist|2789 IN-57|Oakland City|IN|47660|(812) 749-3377|http://crossroadsoc.org/
+o164580849970355|Harvest Bible Chapel Vincennes|38.6757|-87.5034||1820 McKinley Ave|Vincennes|IN|47591|(847) 830-0200|http://www.harvestvincennes.org/
+o165814861558396|Hi-Way Church of God|38.7327|-87.7134|pentecostal|US-50|Lawrenceville|IL|62439|(618) 943-0434
+o165963532267303|New Hope Baptist Church|38.9882|-87.7381|baptist|9391 N 1100th St|Robinson|IL|62454|(618) 544-2535|https://www.newhoperobinson.org
+o166668970279022|Cowling Free Methodist Church|38.3138|-87.9409|methodist|6379 County Rd 270 E|Mt Carmel|IL|62863
+o16714758381807|Christ Apostolic Church|38.0416|-87.3602|pentecostal|636 W Washington St|Chandler|IN|47610|(812) 202-2424
+o167926047087903|Westminster Presbyterian Church|38.6584|-87.1732|presbyterian|110 NE 2nd St|Washington|IN|47501|(812) 254-4443|http://www.pcusa.org
+o168772138101272|First General Baptist Church|38.3407|-87.3465|baptist|224 W Harrison St|Oakland City|IN|47660|(812) 749-3724|http://ocfgbchurch.com/
+o168876122011485|New Heart Church|38.6730|-87.5224||1204 Broadway St|Vincennes|IN|47591|(812) 886-4032|https://anotherchancechristministries.wordpress.com/contact-us
+o169515833402192|First Mennonite Church|38.7353|-87.0177|mennonite|8002 County Rd 550 N|Montgomery|IN|47558|(812) 486-3878|http://firstmennonite.com
+o170409676077089|Zion-Lippe|38.0156|-87.7538||9000 Copperline Rd|Evansville|IN|47620|(812) 985-2437|http://www.zionlippe.org/
+o171291262590595|Brenton Chapel|38.4793|-87.2543||1194 E Co Rd 400 N|Petersburg|IN|47567|(812) 582-2319
+o171464120064224|Immanuel Southern Baptist Church|38.4843|-87.2902|baptist|295 W Main St|Petersburg|IN|47567|(812) 354-9659|https://www.sbc.net/
+o172233868443075|Oak Hill Church of Christ|38.0172|-87.5096|churchofchrist|4311 Oak Hill Rd|Evansville|IN|47711|(812) 477-5516|http://oakhillcoc.org/
+o173488776379616|Bible Baptist Otwell|38.4951|-87.1194|baptist|4995 N County Rd 850 E|Otwell|IN|47564||http://www.biblebaptistotwell.org/
+o174185293771314|Grace and Truth Church|38.4160|-87.0002||5173 W Walnut St|Jasper|IN|47546|(812) 789-6186|http://www.GTChurchIN.org/
+o174371789361562|Korean Church Of Evansville|38.0188|-87.3749||1066 Windsor Pl|Chandler|IN|47610|(812) 925-3909|https://koreanchurchyp.com|||ko
+o175086242044918|Patoka Church of God in Christ|38.4024|-87.5895|pentecostal|309 Wood St|Patoka|IN|47666|(812) 304-9000
+o175277047565428|Parkview Christian Church|38.7992|-87.1516||12 NW 2nd St|Plainville|IN|47568|(812) 687-7485|http://www.parkviewcc.com
+o175915420325723|Bethel United Church of Christ|38.0053|-87.4914|ucc|3029 N Green River Rd|Evansville|IN|47715|(812) 473-0135|http://www.bethelucc.org/
+o176396786963260|Saint Peter Lutheran Church|38.5755|-87.5002|lutheran|7000 S Decker Rd|Vincennes|IN|47591|(812) 882-8229|http://stpeterlcmsvincennes.weebly.com
+o177482784247217|Christian Church|38.8773|-87.0851||201 S Meridian St|Elnora|IN|47529|(812) 692-5485
+o178155213869519|Birds Free Methodist Church|38.8378|-87.6662|methodist|103 E Blackbird Dr|Birds|IL|62427|(618) 928-2213
+o178509794094887|Bethlehem General Baptist Church|38.6929|-87.5116|baptist|9 W Jefferson Ave|Vincennes|IN|47591|(812) 316-0777|http://www.vincennescvb.org/.../baptist/117/bethlehem-general-baptist-church
+o17873541318068|Harvest Community Fellowship|38.6574|-87.1779|baptist|200 E Main St|Washington|IN|47501|(812) 257-8821|http://harvestonline.org/
+o178866323910279|First Baptist Church|38.0482|-87.2724|baptist|214 E Walnut St|Boonville|IN|47601|(812) 897-3221|http://fbcboonvillein.com/
+o17898717079653|Franklin Heights Christian Church|38.6697|-87.5015||1509 Franklin Dr|Vincennes|IN|47591|(812) 882-4067|http://www.fhcc14.com/
+o179533631327882|CrossPointe Trinity Church|38.0010|-87.4717||6515 Old Boonville Hwy|Evansville|IN|47715|(812) 424-0900
+o179961899697968|Wayman AME Church|38.3704|-87.6594|methodist|989 County Rd 500 W|Princeton|IN|47670|(812) 385-8557
+o181205455912344|Centerpoint Community Church|38.0302|-87.5104|nondenom|5720 Oak Hill Rd|Evansville|IN|47711|(812) 250-9709
+o18219644373802|First Baptist Church|38.4922|-87.2806|baptist|200 N 8th St|Petersburg|IN|47567|(812) 354-6582|http://fbcpetersburg.org/
+o182491751321770|Calvary Baptist Church|38.0407|-87.2636|baptist|1114 Maxville Rd|Boonville|IN|47601|(812) 897-2664|http://www.cbcconnersville.org
+o183994420473996|Mt. Pisgah General Baptist Church|38.3313|-87.1898|baptist|6100 S Augusta Broadway St|Winslow|IN|47598||https://www.churchangel.com/church/Mount-Pisgah-Baptist-Church-243964.htm
+o185592873570492|St John Lutheran Church|38.6791|-87.5214|lutheran|707 N 8th St|Vincennes|IN|47591|(812) 882-1861|http://lcms.org
+o185841708140821|Maria Creek Chapel|38.6856|-87.5245||36 W Harrison St|Vincennes|IN|47591||https://www.cardcow.com/101691/maria-creek-campus-chapel-vincennes...
+o187811828426359|Wheatland Christian Church|38.6617|-87.3085||330 IN-550|Wheatland|IN|47597|(812) 321-4551|http://www.wheatlandchristian.com
+o188283815495392|St Peter's United Church of Christ|38.0432|-87.5745|ucc|7014 Darmstadt Rd|Evansville|IN|47710|(812) 909-4391|http://www.ucc.org
+o188734731292194|The Refuge Christian Church|38.0066|-87.4065||8566 Telephone Rd|Chandler|IN|47610|(812) 577-7777|http://www.therefugecc.org/
+o188889329432370|Albright United Methodist Church|38.0042|-87.5545|methodist|606 Van Dusen Ave|Evansville|IN|47711|(812) 422-8106
+o190303704475533|Faithway Baptist Church|38.6400|-87.1767|baptist|1082 IN-57|Washington|IN|47501|(812) 254-9373
+o190565985061351|The Assembly Evv|38.0170|-87.4749||4330 N Burkhardt Rd|Evansville|IN|47715|(812) 473-4673|http://www.TheAssemblyEvv.com/
+o191047472076702|Jesus First Fellowship Church|38.4931|-87.2777||601 S 9th St|Petersburg|IN|47567||http://www.livingfc.org/
+o191837240611476|Church of the Nazarene|38.6525|-87.1756|nazarene|1 E National Hwy|Washington|IN|47501|(812) 642-5106|https://bettertogetherswid.wixsite.com/washingtonnazarene
+o191838199644421|Mackey Salem Church|38.2521|-87.3880||9705 E Main St|Oakland City|IN|47654|(812) 795-2215|http://mackeysalemumchurch.blogspot.com
+o192286506890253|Lynnville Methodist Church|38.2005|-87.2975|methodist|210 E 3rd St|Lynnville|IN|47619|(812) 922-8215|http://unitedmethodistchurch263.placeweb.site
+o192911422082197|Mackey Church of the Nazarene|38.2538|-87.3889|nazarene|9612 E Main St|Mackey|IN|47660|(812) 795-2708|http://www.mackeynaz.org
+o193128883846127|First Pentecostal Church|38.3361|-87.3393|pentecostal|11304 IN-64|Oakland City|IN|47660|(812) 749-6461|http://firstchurchwestlake.com
+o193416930520|St John's Church|38.2288|-87.4143||8260 E 900 S|Buckskin|IN|47613|(812) 795-2229
+o193575128328868|First Christian Church Parsonage|38.2751|-87.6912|disciples|306 N Main St|Owensville|IN|47665|(812) 724-2670|http://www.fccowensville.com
+o194559782708147|Trinity Lutheran Church - Darmstadt|38.1001|-87.5807|lutheran|1401 W Boonville - New Harmony Rd|Darmstadt|IN|47725|(812) 867-5279|http://trinitydarmstadt.org/
+o195563352720876|Bethlehem United Church of Christ|38.0362|-87.5102|ucc|6400 Oak Hill Rd|Evansville|IN|47725|(812) 867-2497|http://www.bethlehemucc.org/
+o196537133960898|Hope Fellowship Church|38.4171|-87.7747||1210 Landes St|Mt Carmel|IL|62863
+o196684198964520|St John the Evangelist|38.0899|-87.4852|catholic|5301 Daylight Dr|Evansville|IN|47725|(812) 867-3718|https://www.catholicdaylight.org/
+o197699541240613|First United Methodist Church|38.4911|-87.2784|methodist|801 E Walnut St|Petersburg|IN|47567|(812) 354-6658|http://umc.org
+o198519929475452|Wabash Community Church|38.6795|-87.5164|nondenom|1033 N 10th St|Vincennes|IN|47591|(812) 890-9100|http://www.cccvincennes.com
+o198881930354133|United Methodist Church|38.8777|-87.0851|methodist|105 S Meridian St|Elnora|IN|47529|(812) 692-5624|http://www.umc.org
+o19950901274545|Church Without Walls Washington|38.6524|-87.1664||730 E National Hwy|Washington|IN|47501|(812) 259-9635
+o200016963323342|Iglesia Cristo es la Pena|38.6570|-87.1803||408 W Main St|Washington|IN|47501|(812) 840-1006||||es
+o202891203621651|Sumner Community Church|38.7135|-87.8613|nondenom|400 S Christy Ave|Sumner|IL|62466|(618) 936-2220|http://www.SumnerChurch.com/
+o203245890547634|Bethany G.B. Church|38.0535|-87.1932||2599 E Degonia Rd|Boonville|IN|47601|(812) 897-5077
+o203743457214807|St. Paul's Methodist Church|38.1687|-87.7831|methodist|46 S Cale St|Poseyville|IN|47633|(812) 874-2251|https://poseyvillegmc.org/
+o20402073104882|Pentecostal Mission of Prayer|38.0485|-87.2638|pentecostal|105 Flint St|Boonville|IN|47601|(812) 897-8060
+o204372355642253|First Apostolic Church|38.4172|-87.7710|pentecostal|1121 N Cedar St|Mt Carmel|IL|62863|(618) 262-2487
+o204468551318977|North Park Baptist Church|38.0245|-87.5734|baptist|5015 N 1st Ave|Evansville|IN|47710|(812) 424-0717|http://Northparkchurch.net/
+o205206931912852|Union Mission Church|38.3941|-87.7444||2609 N 950 W|Owensville|IN|47665
+o206847467334290|Union Community Church|38.4665|-87.4342|nondenom|3082 N County Road 850 W|Hazleton|IN|47640
+o208789149288559|St. John Vianney Perpetual Adoration Chapel|38.0205|-87.5761|catholic|918 W Mill Rd|Evansville|IN|47710
+o209308645437422|Resurrection Catholic Church|38.0176|-87.6389|catholic|5301 New Harmony Rd|Evansville|IN|47720|(812) 963-3121|http://resurrectionevv.com/
+o210008681581604|United Pentecostal Tabernacle|38.6743|-87.5211|pentecostal|1138 Perry St|Vincennes|IN|47591|(812) 882-5498|https://www.eservicepayments.com/cgi-bin/Vanco_ver3.vps
+o212676427309550|Main St Presbyterian Church|38.4928|-87.2784|presbyterian|910 Main St|Petersburg|IN|47567|(812) 354-6844|http://www.mspc.life/
+o213294410333623|The Oasis|38.3446|-87.5600||1104 S Stout St|Princeton|IN|47670|(812) 385-8888|http://theoasisprinceton.com/
+o213963386322064|Patoka Methodist Church and Family Life Center|38.4071|-87.5836|methodist|203 Spring St|Patoka|IN|47666|(812) 779-3693|https://patokamethodistchurch.weebly.com/
+o214162334023176|New Life Holy Cathedral|38.6781|-87.5288|pentecostal|101 N 5th St|Vincennes|IN|47591|(812) 790-7100
+o214821446271527|St Paul Baptist Church|38.3572|-87.5599|baptist|622 E Emerson St|Princeton|IN|47670|(812) 385-4207
+o214831915667912|Fountain - FFWC|38.7156|-87.7539||701 E State St|Bridgeport|IL|62417||http://www.fountainfamilyworshipcenter.com/
+o21567296747955|Bunker Hill General Baptist Church|38.6575|-87.5395|baptist|16 S 16th St|Vincennes|IN|47591|(812) 882-2569
+o216294329316003|Fountain of Life Church UPC|38.6336|-87.1500||1600 S 75 E|Washington|IN|47501|(812) 254-1311
+o216719155618999|Boonville First Assembly Of God|38.0417|-87.2755|pentecostal|900 S 2nd St|Boonville|IN|47601|(812) 897-0321|http://www.ag.org
+o217818320368051|Calvary Baptist Church|38.6537|-87.1556|baptist|1604 National Hwy E|Washington|IN|47501|(812) 254-0161|http://www.cbcwashington.com/
+o218014801960827|Heilman Mount Olive General Baptist Church|38.1590|-87.0902|baptist|8844 IN-161|Dale|IN|47523|(812) 567-4220
+o218061242622142|Sumner Congregational Christian Church|38.7128|-87.8613|ucc|414 S Christy Ave|Sumner|IL|62466|(618) 936-2752|http://www.naccc.org
+o218986231964004|St Matthews Community Church|38.0063|-87.5741|nondenom|3007 N First Ave|Evansville|IN|47710|(812) 422-8023|http://www.ucc.org
+o219066183564454|First City Church of Christ|38.6948|-87.4988|churchofchrist|2802 N 2nd St|Vincennes|IN|47591|(317) 308-8288|http://firstcitychurchofchrist.com/
+o219700321446885|Iglesia Nueva Vida Washington|38.6568|-87.1798||407 W Main St|Washington|IN|47501|(812) 309-1336||||es
+o219908415142895|Concordia Lutheran Church|38.0006|-87.5532|lutheran|2451 Stringtown Rd|Evansville|IN|47711|(812) 422-0384|http://www.concordiaevansville.org/
+o220190072075890|Iglesia Emanuel EVV|38.0150|-87.5471|pentecostal|3708 N Kentucky Ave|Evansville|IN|47711|(818) 310-3285|https://www.ag.org/|||es
+o222375734445753|Cathedral of Praise|38.0069|-87.6110||3006 Mesker Park Dr|Evansville|IN|47720|(812) 480-6562|http://evansvillecathedralofpraise.com/
+o222495324304388|Providence Presbyterian Church|38.0242|-87.5423|presbyterian|5122 N Fares Ave|Evansville|IN|47711|(812) 297-6130|https://www.providencechurchevv.com/
+o223363696579019|Princeton Christian Church|38.3567|-87.5651|baptist|219 N Gibson St|Princeton|IN|47670|(812) 385-2136|http://www.princeton-christian-church.com/
+o223825542617654|Washington Assembly of God|38.6537|-87.1751|pentecostal|320 S Meridian St|Washington|IN|47501|(812) 254-2061|http://www.ag.org
+o225791078922560|Tower Heights Church of God|38.3586|-87.5928|pentecostal|2005 Keystone Dr|Princeton|IN|47670|(812) 385-4994|https://towerheightscog.weebly.com/
+o226036469532051|Canaan Fellowship Church|38.7815|-87.0649|||Plainville|IN|47568
+o226116476262380|Chandler United Methodist Church|38.0421|-87.3683|methodist|127 S State St|Chandler|IN|47610|(812) 925-3325|https://www.chandlerinumc.com/
+o226736901796753|United Presbyterian Church|38.3563|-87.5665|presbyterian|130 E State St|Princeton|IN|47670|(812) 385-3194|http://unitedpresbyterianchurch.org/
+o226888360657877|Poseyville Christian Church|38.1697|-87.7831||6 E Main St|Poseyville|IN|47633|(812) 874-3411|http://www.disciples.org/congregation/listing/poseyville-christian-church/claim
+o227314241068783|Boonville Wesleyan Church|38.0479|-87.2695|methodist|509 E Walnut St|Boonville|IN|47601|(812) 897-4484|http://www.wesleyan.org
+o227494078267167|Wabash Valley Church of Christ|38.4058|-87.7667|churchofchrist|230 Poplar St|Mt Carmel|IL|62863|(618) 263-2977
+o228818107130985|Washington Church of Christ|38.6534|-87.1600|churchofchrist|311 Hillside Dr|Washington|IN|47501|(812) 254-0508|http://www.cocwashingtonin.com/
+o229256363774628|First Christian Church|38.0537|-87.2729|disciples|505 N 4th St|Boonville|IN|47601|(812) 897-3300|http://www.fccob.com
+o229292116463787|McCutchanville Community Church|38.0643|-87.5246|nondenom|9505 Petersburg Rd|Evansville|IN|47725|(812) 867-5735|http://www.mccutchanvillecc.org/
+o230813944475791|St Francisville Christian Church|38.5915|-87.6479||720 Main St|St Francisville|IL|62460|(618) 948-2315
+o231769896178753|Agape Life Church|38.0020|-87.5536||2525 Stringtown Rd|Evansville|IN|47711|(812) 909-1290
+o231871302606380|Grace Assembly|38.0419|-87.6891|pentecostal|9737 New Harmony Rd|Evansville|IN|47720|(812) 963-8444|http://www.ag.org
+o232271979196128|Voice of Believers Ministries|38.5062|-87.2860||1415 N Vincennes Ave|Petersburg|IN|47567|(812) 354-3733
+o232423270016832|Bethany General Baptist Church|38.0473|-87.2509|baptist|2599 E Degonia Rd|Boonville|IN|47601|(812) 897-5077|http://bethanygbchurch.com
+o233352918537574|Vincennes Free Methodist Church|38.6852|-87.5166|methodist|1423 N 4th St|Vincennes|IN|47591|(812) 882-5002|http://vincennesfmc.org/
+o233640549039972|FCC Evansville|38.0593|-87.5143||2845 Beaumont Dr|Evansville|IN|47725|(812) 626-0500|http://www.fccevv.com/
+o234224514068933|Bethany Presbyterian Church|38.6792|-87.5220|presbyterian|702 N 8th St|Vincennes|IN|47591|(812) 882-5398|http://bethanytacoma.org
+o234801887748074|Jacob's Well|38.4024|-87.7586||5 Southgate Dr|Mt Carmel|IL|62863|(618) 262-2505
+o235857644729982|Christian Church Office|38.4940|-87.2751|disciples|1400 E Main St|Petersburg|IN|47567|(812) 354-6775|http://www.thepfcc.org
+o236056671690892|Faith General Baptist Church|38.0549|-87.2700|baptist|418 E Poplar St|Boonville|IN|47601|(812) 897-4655
+o237769370400849|New Life Church of the Nazarene|38.3619|-87.5770|nazarene|712 N Embree St|Princeton|IN|47670|(812) 385-4593|http://newlifeprinceton.com/
+o237857654672103|Gospel Center|38.4857|-87.2791||420 E Illinois St|Petersburg|IN|47567||http://www.gospelcenterchurch.org
+o239012396675086|Francisco Church of the Nazarene|38.3291|-87.4429|nazarene|304 S Cross St|Francisco|IN|47649|(812) 215-2029|https://give.tithe.ly/
+o239795696064007|Sacred Heart of Jesus Catholic Church|38.6892|-87.5116|catholic|2004 N 2nd St|Vincennes|IN|47591|(812) 882-8382|https://catholicchurch.directory/mass-times/in_vincennes_sacred-heart-parish
+o240296336891191|Mariah Creek Christian Church|38.8277|-87.3675||9366 E Oaktown Rd|Oaktown|IN|47561|(812) 328-2254
+o240815119754091|Winslow General Baptist Church|38.3803|-87.2117|baptist|600 E Union St|Winslow|IN|47598|(812) 789-2469|http://winslowgb.us/
+o240819714654964|Living Hope Baptist Church|38.0230|-87.5281|baptist|4925 Hitch Peters Rd|Evansville|IN|47711||http://www.lhbcevv.org
+o240828713147675|Apostolic Tabernacle UPC|38.4873|-87.2799|pentecostal|409 S 4th St|Petersburg|IN|47567|(812) 582-1382
+o241341138754191|Salvation Army|38.3538|-87.5649|salvation|202 S Gibson St|Princeton|IN|47670|(812) 386-6577|http://www.saprinceton.org/
+o241487402165780|Saint John the Baptist's Catholic Church|38.6749|-87.5278|baptist|803 Main St|Vincennes|IN|47591|(812) 882-1762|http://stfrancisxaviervincennes.com/
+o244040989436470|Salem United Methodist Church|38.0358|-87.5795|methodist|6311 Kratzville Rd|Evansville|IN|47710|(812) 423-7639|http://salemumcevv.org/
+o244482512656653|The Vision|38.3995|-87.2849||553 W Co Rd 150 S|Petersburg|IN|47567|(812) 789-5333|http://www.the-vision.org/
+o244590406727466|Christian Church|38.7753|-87.3058||303 E 3rd St|Bicknell|IN|47512|(812) 735-3645
+o24568464226263|St Paul United Church of Christ|38.2635|-87.0455|ucc|7916 S 750 W|Holland|IN|47541|(812) 536-3588|http://www.ucc.org
+o246207098235742|Cornerstone United Methodist Church|38.0022|-87.0295|methodist|1407 E County Road 800 N|Chrisney|IN|47611|(812) 362-7872|https://cornerstone.online/
+o247467164885350|North Park Wesleyan Church|38.0096|-87.5750|methodist|3360 N First Ave|Evansville|IN|47710|(812) 422-3656|http://www.npw.church/
+o247548355167352|White River Baptist Church|38.3753|-87.5883|baptist|1294 N Old US Hwy 41|Princeton|IN|47670|(812) 208-9934|http://Whiteriverbaptist.com/
+o248880974858759|Boonville Worship Center|38.0495|-87.3191||3900 W State Route 62|Boonville|IN|47601|(812) 897-5111|http://www.boonvilleworshipcenter.org/
+o249001751988999|Connect Church on Main|38.7745|-87.3084||321 N Main St|Bicknell|IN|47512||https://sites.google.com/view/connectchurchonmain
+o249068804348221|Christian Campus Fellowship|38.6893|-87.5149||102 E Lyndale Ave|Vincennes|IN|47591|(812) 882-1261|http://vuccf.org/
+o24913727670286|Providence Mennonite Church|38.6559|-87.0788|mennonite|4738 US-50|Montgomery|IN|47558|(812) 486-3679|http://www.inhisprovidence.com/
+o250420063144381|Sandborn First Christian Church|38.8979|-87.1865||118 Anderson St|Sandborn|IN|47578|(812) 694-8872|http://www.sandbornfcc.org/
+o250899175310893|Petersburg Free Methodist Church|38.4883|-87.2832|methodist|202 E Walnut St|Petersburg|IN|47567|(812) 354-6646|http://www.petersburgfmc.org/
+o250918585458763|Turning Point Apostolic Church|38.1896|-87.7010|pentecostal|11250 Church St|Cynthiana|IN|47612|(812) 664-8050|http://www.yourchosen.com
+o25102240147605|Freedom Life Center|38.0213|-87.6007||4600 N St Joseph Ave|Evansville|IN|47720|(812) 436-3733|https://www.tiktok.com/@freedomlifecentertiktok
+o25220566453361|Faith Bible Church|38.0289|-87.5094|nondenom|5601 Oak Hill Rd|Evansville|IN|47711|(812) 437-2424|http://www.fbcevansville.com
+o252443423741285|Lyons Community Church|38.9898|-87.0871|nondenom|165 N Kirk St|Lyons|IN|47443|(812) 384-5673|http://lyonscommunity.com/
+o254909183925178|The Remedy|38.0991|-87.5801||13210 Darmstadt Rd|Evansville|IN|47725|(812) 626-7777|http://www.theremedychurch.com/
+o25532795172566|Shiloh Baptist Church Parsonage|38.7141|-87.7656|baptist|508 W Franklin St|Bridgeport|IL|62417|(618) 945-7464|http://www.shilohbport.org
+o255953876906299|Chrisney Baptist Church|38.0107|-87.0362|baptist|308 S Main St|Chrisney|IN|47611|(812) 362-8390|https://www.churchangel.com/church/chrisney-baptist-church-84804.htm
+o256234837967869|Pleasant View Mennonite Church|38.6830|-87.0497|mennonite|6289 E 200 N|Montgomery|IN|47558|(812) 486-3855|https://pleasantview-conservative-church.hub.biz/
+o256456164676457|Iglesia El Taller del Alfarero|38.0096|-87.5750||3360 N First Ave|Evansville|IN|47710|(812) 305-1240|http://www.youtube.com/channel/UCfHvEa7dNBXlmOId4kBfBSQ|||es
+o256723460633595|Anointed House of Prayer Ministry|38.6544|-87.5395||30 Montgomery Ave|Vincennes|IN|47591|(812) 887-4793
+o256834836940046|Wesleyan Christian Church|38.7282|-87.6745|methodist|804 4th St|Lawrenceville|IL|62439|(618) 943-3543
+o257481663311974|Oak Grove Church|38.3344|-87.3561||805 W Morton St|Oakland City|IN|47660|(812) 749-3770
+o258431936473837|Living Hope Church|38.0211|-87.5670||200 W Mill Rd|Evansville|IN|47710|(812) 319-3628|http://www.lhcevv.org/
+o259279920248377|First Church of God|38.4964|-87.2619|pentecostal|2135 E Main St|Petersburg|IN|47567|(812) 354-6489|http://www.petersburgchog.org
+o259943443541132|Apostolic Word of Truth|38.0027|-87.5468|pentecostal|2573 N Kentucky Ave|Evansville|IN|47711|(812) 589-3749
+o260924393542331|St Martin Catholic Church|38.0130|-87.0331|catholic|52 S Church St|Chrisney|IN|47611|(812) 362-7313|http://stbernardrockport.org
+o261565194776570|Faith Church of the Nazarene|38.0043|-87.5567|nazarene|519 E Olmstead Ave|Evansville|IN|47711|(812) 424-6153|https://tithe.ly/give
+o262638064752812|Second Baptist Church|38.6743|-87.5202|baptist|1208 Seminary St|Vincennes|IN|47591|(812) 882-4834|http://the2nd.com
+o263211360134395|First General Baptist Church|38.4192|-87.7679|baptist|120 W 12th St|Mt Carmel|IL|62863|(618) 263-3477
+o263699776095454|Oak Hill Christian Center|38.0229|-87.5091||4901 Oak Hill Rd|Evansville|IN|47711|(812) 477-0693|http://www.oakhillchristiancenter.com
+o263777001559381|Lyons United Methodist Church|38.9890|-87.0845|methodist|110 N Walnut St|Lyons|IN|47443|(912) 526-6078
+o263948301267710|West End Chapel|38.6576|-87.1861||807 W Van Trees St|Washington|IN|47501|(812) 658-1670
+o26403007334340|Grace Fellowship Church|38.3499|-87.9476||County Road 900 North|Browns|IL|62818||https://youtube.com/@gracefellowshipchurch1689
+o265196406052306|Edwardsport First Baptist|38.8091|-87.2534|baptist|308 S 5th St|Edwardsport|IN|47528|(812) 735-5679|http://www.vincennescvb.org
+o266535580358321|Main Street United Methodist Church|38.0501|-87.2722|methodist|222 E Main St|Boonville|IN|47601|(812) 897-3422|http://www.boonvillemsumc.info
+o267077032087850|Eum Church Mt. Carmel|38.4303|-87.7688||2010 N Cherry St|Mt Carmel|IL|62863|(618) 263-6561|http://www.mtceum.com
+o267360510826057|Sumner United Methodist Church Youth Group|38.7132|-87.8617|methodist|405 S Christy Ave|Sumner|IL|62466|(618) 936-2044
+o267730452384894|First Baptist Church|38.3508|-87.5801|baptist|800 W Faith Blvd|Princeton|IN|47670|(812) 635-9200|http://fbcprinceton.net/
+o267910025489354|New Life House of Prayer|38.2031|-87.5773||210 S West St|Haubstadt|IN|47639|(812) 215-9003
+o268780728815803|Living Faith Church International|38.4886|-87.2752|pentecostal|601 S 9th St|Petersburg|IN|47567|(812) 809-4544
+o270560772738611|St James Lutheran Church|38.2470|-87.0376|lutheran|105 N 2nd Ave|Holland|IN|47541|(812) 536-5798|http://stjameskc.org
+o274809062114204|St Paul's Lutheran Church|38.6749|-87.5248|lutheran|925 Broadway St|Vincennes|IN|47591|(812) 882-6028|http://www.stpaulsvincennes.org/
+o274860796636495|Bethany Christian Church|38.6398|-87.1773||1139 IN-57|Washington|IN|47501|(812) 610-1700|https://www.facebook.com/BKidsECH
+o277393293975127|First Church of God|38.6103|-87.3469|pentecostal|4930 S De Bord St|Wheatland|IN|47557|(812) 743-2510|http://www.walkhumbly.church/
+o278085158117826|Mill Road Baptist Church|38.0209|-87.5656|baptist|80 W Mill Rd|Evansville|IN|47710|(812) 424-1916|http://www.millroad.tv/
+o278515465254396|The Dwelling Place Evansville|38.0495|-87.5093||7825 Oak Hill Rd|Evansville|IN|47725|(812) 867-1770|http://www.tdpevansville.com/
+o278875101420712|Hillside United Methodist Church|38.3709|-87.5826|methodist|828 W Archer Rd|Princeton|IN|47670|(812) 385-2910|http://hillsideprinceton.org/
+o2795845220544|Christ Lutheran church|38.0209|-87.5670|lutheran|200 W Mill Rd|Evansville|IN|47710|(812) 422-6336|http://www.clcevansville.com
+o280557617135980|Saints Peter and Paul Catholic Church|38.2068|-87.5771|catholic|211 N Vine St|Haubstadt|IN|47639|(812) 768-6457|http://www.stsppchurch.com/
+o280623018521827|Bethlehem Church|38.2791|-87.6277||3254 W 525 S|Fort Branch|IN|47648|(812) 729-7168|https://faithlife.com/mybgbc1/activity
+o28625953810731|Wesleyan Church|38.6297|-87.1654|methodist|1782 Troy Rd|Washington|IN|47501|(812) 254-1291|http://southwindwesleyan.weebly.com/
+o28724928254558|Freelandville Christian Church|38.8626|-87.3026||313 E State Road 58|Edwardsport|IN|47528|(812) 328-6039
+o29089579896328|Petersburg Holiness Church|38.4999|-87.2799|pentecostal|5317 N Knox Rd|Petersburg|IN|47567|(812) 354-9446
+o29601536293800|Oakland City Church of the Nazarene|38.3350|-87.3444|nazarene|310 S Jackson St|Oakland City|IN|47660|(812) 749-4206|http://www.ocnazarene.org/
+o29748899831259|Word of Life Church|38.7792|-87.2952||7144 Russell Dr|Bicknell|IN|47512|(812) 735-2553|http://www.wordolc.com/
+o30795503476582|NorthWoods Church|38.0685|-87.4930||9920 N Green River Rd|Evansville|IN|47725|(812) 402-4954|http://www.northwoodschurch.org
+o31116627001496|Bruceville Christian Church|38.7597|-87.4165|nondenom|519 Main St|Bruceville|IN|47516|(812) 324-2594
+o31123471245571|St Phillip Neri Church|38.7737|-87.3128|catholic|605 W 4th St|Bicknell|IN|47512|(812) 735-4069|http://www.stphilipneribicknell.org/
+o33646304600841|Newberry Methodist Parsonage|38.9232|-87.0185|methodist|82 5th St|Newberry|IN|47449|(812) 659-2829
+o34961216071663|Lyons First Christian Church|38.9892|-87.0796||245 E Broad St|Lyons|IN|47443|(812) 659-4765
+o35232700180858|Somerville Wesleyan Church|38.3365|-87.3412|methodist|101 S Lincoln Ave|Oakland City|IN|47660|(812) 795-2255
+o36070428563204|Hemenway Memorial Presbyterian Church|38.0510|-87.2732|presbyterian|124 E Sycamore St|Boonville|IN|47601|(812) 897-3522
+o39092305051887|First Baptist Church|38.1559|-87.4465|baptist|8344 N St Johns Rd|Elberfeld|IN|47613|(812) 589-3321|http://fbctyler.org/
+o39497709399482|Keensburg Christian Church|38.3492|-87.8685||6216 4th St|Keensburg|IL|62852|(618) 298-2249|http://www.keensburgchristianchurch.com/
+o39509792235078|Church of Christ|38.4362|-87.7692|churchofchrist|2400 N Cherry St|Mt Carmel|IL|62863|(618) 262-7668|http://www.mccoc.org
+o41273169742849|Bloomfield Wesley Chapel|38.0245|-87.0967||2370 W County Rd 950 N|Chrisney|IN|47611|(812) 686-9305
+o41447822115077|Lighthouse Assembly of God|38.1289|-87.9270|pentecostal|1005 Tavern St|New Harmony|IN|47631|(812) 781-0830|https://www.ag.org/
+o43104198525713|Temple Hill Retreat Center|38.2709|-87.1952||10423 S County Road 425 E|Stendal|IN|47585|(812) 536-2500|https://www.methodisttemple.church
+o43374646374899|Embassy Of Christ Church|38.0485|-87.2747||217 S 3rd St|Boonville|IN|47601
+o43507078893556|Abundant Faith UPC|38.0094|-87.4715|pentecostal|6534 Toney Ln|Evansville|IN|47715|(812) 477-4982|http://www.abundantfaithupc.net/
+o44170563623276|good shepherd methodist church|38.3403|-87.3461|methodist|210 W Harrison St|Oakland City|IN|47660|(812) 749-3525|http://www.umc.org/
+o45762980958288|Central Christian Church|38.7337|-87.7006||303 Buchanan Dr|Lawrenceville|IL|62439|(618) 943-4217|http://www.central-christian.org/
+o48272793082112|Holland United Methodist Church|38.2474|-87.0338|methodist|205 N 2nd Ave|Holland|IN|47541|(812) 536-4862|https://secure.myvanco.com/L-YRG7/home
+o48302783652716|Apostolic Revival Church Owensville, IN|38.2651|-87.7663|pentecostal|6144 S 1075 W|Owensville|IN|47665|(812) 589-4487
+o49047820143154|Apostolic Bible Church|38.1830|-87.8375|pentecostal|9808 New Harmony Rd|Poseyville|IN|47633|(812) 851-5456|http://www.apostolicbiblechurchin.org/
+o51714200531319|Oak Ridge United Methodist Church|38.8649|-87.7783|methodist|1079 N 900 St|Flat Rock|IL|62427|(618) 544-8134
+o55016870976489|Southside Presbyterian Church|38.6668|-87.5275|presbyterian|517 S 14th St|Vincennes|IN|47591|(812) 882-8882|https://southside-presbyterian-church-in.hub.biz
+o5529882959434|Grace Baptist Church|38.6489|-87.1696|baptist|418 E Highland Ave|Washington|IN|47501|(812) 254-3459|http://www.gbcwashingtonin.com
+o56154862888859|Hope Lutheran Church|38.4244|-87.7657|lutheran|1512 N Cherry St|Mt Carmel|IL|62863|(618) 262-7373|http://hopelutheranchurch.info/contact.htm
+o57123282093742|Carlisle Christian Church|38.9636|-87.3993||102 E Hackett St|Carlisle|IN|47838|(812) 398-6224|http://www.carlislechristianchurch.org/
+o57237105835087|St John's United Church of Christ|38.0507|-87.2704|ucc|123 N 6th St|Boonville|IN|47601|(812) 897-1441|http://www.ucc.org
+o57579129036081|Chandler Church of the Nazarene|38.0447|-87.3633|nazarene|204 N 4th St|Chandler|IN|47610|(812) 925-3052|http://www.nazarene.org/
+o57658071326731|The Well at Melody Hill|38.0285|-87.5198||5600 Ward Rd|Evansville|IN|47711|(812) 479-1792|http://www.experiencethewell.org/
+o5869490474865|Wesley United Methodist Church|38.6591|-87.1893|methodist|1115 MC Cormick Ave|Washington|IN|47501|(812) 254-2065|https://wesley-united-methodist-church-in-7.hub.biz/
+o58728507047616|Covenant of Grace Church of God|38.7291|-87.6820|pentecostal|712 11th St|Lawrenceville|IL|62439|(616) 755-2518
+o59735501296958|Broadway Christian Church|38.3550|-87.5660||201 E Broadway St|Princeton|IN|47670|(812) 385-4511|http://www.gracefellowshipwc.com/
+o60271018471926|Ayrshire Valley General Baptist Church|38.3732|-87.2417|baptist|1947 E County Road 375 S|Winslow|IN|47598|(812) 789-3968
+o61150846854455|Maumee GB Church|38.2791|-87.7434||9482 IN-165|Owensville|IN|47665|(812) 729-7230
+o62559009183750|Our Lady of Hope|38.6602|-87.1725|catholic|315 NE 3rd St|Washington|IN|47501|(812) 254-2883|http://www.ccwash.org
+o62999316777972|Pearl Chapel Church|38.9231|-87.7567|||Robinson|IL|62454
+o65503983689120|Fort Branch Wesleyan Church|38.2485|-87.5768|methodist|202 E Vine St|Fort Branch|IN|47648|(812) 753-3332|http://www.fortbranchwesleyan.com/
+o66082101818627|First Christian Church|38.6796|-87.5296|disciples|319 Broadway St|Vincennes|IN|47591|(812) 882-2977|http://www.fccvin.com
+o67857171568787|Ss. Peter and Paul Catholic Church|38.4903|-87.2784|catholic|711 E Walnut St|Petersburg|IN|47567|(812) 354-6942|http://stpeterpaulcatholic1.placeweb.site
+o68453982162490|Harvest Church of the Nazarene- Winslow Campus|38.3824|-87.2168|nazarene|106 W Washington St|Winslow|IN|47598|(812) 347-5580
+o68785992217060|Pleasant Grove Church of Christ|38.9888|-87.0826|churchofchrist|10514 W 300 S|Lyons|IN|47443|(812) 659-3497|http://www.church-of-christ.org
+o69435506007667|Indian Prairie Baptist Church|38.9174|-87.4287|baptist|10927 S Old U.S. 41 South|Carlisle|IN|47838|(812) 564-1561
+o71758511126779|Harwood Baptist Church|38.0086|-87.5901|baptist|1803 Allens Ln|Evansville|IN|47720|(812) 423-5332|https://www.sbc.net/
+o7195524832704|Johnson United Methodist Church|38.1304|-87.9305|methodist|403 Raintree St|New Harmony|IN|47631|(812) 682-4648|http://umc.org/
+o72666862030005|United Methodist Church|38.8046|-87.1506|methodist|334 Williams St|Plainville|IN|47568|(812) 687-7386|http://www.umc.org
+o72829437195464|Owensville United Methodist Church|38.2722|-87.6897|methodist|103 S 3rd St|Owensville|IN|47665|(812) 724-4041
+o73165608437097|Community Church|38.4228|-87.7713|nondenom|1532 College Dr|Mount Carmel|IL|62863
+o73973240504478|Our Redeemer Lutheran Church|38.9983|-87.7472|lutheran|801 W Emmons St|Robinson|IL|62454|(618) 546-5210|https://www.lcms.org/
+o74264258881442|Elnora Church of Christ|38.8754|-87.0843|churchofchrist|309 IN-57|Elnora|IN|47529|(812) 687-7181
+o75884491783331|Bethel Church of Washington North Campus|38.6688|-87.1671||919 IN-57|Washington|IN|47501|(812) 254-4819|http://umc.org
+o76014541437584|Turning Point Foursquare Church|38.7069|-87.4915|pentecostal|2116 Old State Hwy 67|Vincennes|IN|47591|(812) 882-2700|https://www.foursquare.org
+o76434125561069|Saint Vincent de Paul Catholic Church|38.6458|-87.4940|catholic|1837 S Hart Street Rd|Vincennes|IN|47591|(812) 882-8968|https://www.stvincentschurch.org/
+o76603978390929|Community Church of God|38.4230|-87.7714|pentecostal|1532 College Dr|Mt Carmel|IL|62863|(618) 263-3561|http://mtccommunity.church/
+o77091648745161|Christian Science Church|38.6822|-87.5257||302 Hart St|Vincennes|IN|47591||http://www.christiansciencevin.com
+o78103136694879|Amazing grace|38.7175|-87.6879||Olive St|Lawrenceville|IL|62439|(618) 707-9932
+o78480726828399|Bline A Rev|38.7689|-87.3080||301 Noble St|Bicknell|IN|47512|(812) 735-2735
+o7914892003722|Bridgeport Wesleyan Church|38.7124|-87.7563|methodist|524 E Gillespie St|Bridgeport|IL|62417|(618) 945-5941|http://www.bridgeportwesleyanchurch.com
+o79656970221662|Church of Christ, Vincennes, Indiana|38.6865|-87.5167|churchofchrist|3 W St Clair St|Vincennes|IN|47591
+o80367980444773|New Life Church|38.1631|-87.7899||8551 IN-165|Poseyville|IN|47633|(812) 874-2028
+o80577248141846|Wheatland Calvary Baptist Church|38.6680|-87.3041|baptist|110 Hall Rd|Wheatland|IN|47597|(812) 890-8673
+o80629516178026|BGstudents|38.1072|-87.4989||14240 Petersburg Rd|Evansville|IN|47725|(812) 867-3997|http://www.bluegrass.church/
+o80856651892721|Bridgeport Free Methodist Church|38.7073|-87.7562|methodist|473 E Chestnut St|Bridgeport|IL|62417|(217) 520-1969
+o81847319453411|Bethany Christian Church|38.0203|-87.5544||601 E Mill Rd|Evansville|IN|47711|(812) 402-3775|http://www.bethanychristianevansville.com/
+o83137830021904|Assembly of God Parsonage|38.7125|-87.7636|pentecostal|886 Jefferson St|Bridgeport|IL|62417|(618) 945-7416|http://www.ag.org
+o83392493447167|New Hope Christian Church|38.7188|-87.7591||10186 Bridgeport Rd|Bridgeport|IL|62417|(618) 945-9363|http://www.newhopegps.org/
+o8378272110348|FBC Bicknell|38.7749|-87.3076|baptist|317 Washington St|Bicknell|IN|47512|(812) 735-4474|http://www.fbcbicknell.org/
+o84911144896844|Plainville Christian Church|38.8051|-87.1514||283 Williams St|Plainville|IN|47568|(812) 687-7441
+o85117684777084|Hillside Haven|38.0384|-87.2776||1203 S Washington St|Boonville|IN|47601|(812) 455-5615
+o85573575373771|Church of the Living Word|38.0387|-87.2646||1120 S 8th St|Boonville|IN|47601|(812) 897-3740|https://youtube.com/@cotlwboonville
+o86478681031555|Oakhill Baptist Church|38.0292|-87.5113|baptist|5600 Oak Hill Rd|Evansville|IN|47711|(812) 476-3450|http://www.oakhillbc.org/
+o87795583970891|Evansville First Seventh-day Adventist Church|38.0356|-87.5641|adventist|41 W Camp Ground Rd|Evansville|IN|47710|(812) 901-9426|http://www.evansvillesda.org/
+o88189684320877|Trinity United Methodist Church|38.3357|-87.3483|methodist|410 S Madison St|Oakland City|IN|47660|(303) 839-1493|http://www.trinityumc.org
+o9017053774024|Abundant New Life Church|38.6904|-87.5454||19853 Lake Lawrence Blvd|Lawrenceville|IL|62439|(618) 707-4181
+o90183578866255|Southside Baptist Church|38.0365|-87.2809|baptist|244 N Yankeetown Rd|Boonville|IN|47601|(812) 897-0389|https://www.sbc.net/
+o92798614321703|Victory Community Church|38.6595|-87.1990|nondenom|2112 Oakgrove Rd|Washington|IN|47501|(812) 254-2411|https://www.victorycommunity.church/
+o93372338268211|Shepherd of the Hills Lutheran|38.0107|-87.5134|lutheran|3600 Oak Hill Rd|Evansville|IN|47711|(812) 476-8040|http://www.sothevansville.wordpress.com/
+o94430988892530|St. James AME Church|38.7202|-87.6819|methodist|1622 11th St|Lawrenceville|IL|62439|(618) 943-3322
+o94810342147478|Followers of Christ Baptist|38.9219|-87.3585|baptist|2766 E State Rd 58|Carlisle|IN|47838|(812) 398-2808
+o9516043904840|SonRise Community Church|38.7093|-87.7567|nondenom|567 Church St|Bridgeport|IL|62417
+o96917989832628|Cornettsville United Methodist Church|38.7573|-87.1097|methodist|3074 E Poplar St|Plainville|IN|47568|(812) 687-7187|https://cornettsville-united-methodist-church-in.hub.biz/
+o97221590989420|Central Christian Church|38.6578|-87.1761||10 W Van Trees St|Washington|IN|47501|(812) 254-2423|http://www.centralchristiandoc.org/
+o97345881333620|Bethany Christian Church|38.3564|-87.5677||104 W State St|Princeton|IN|47670|(812) 610-1700|http://bethanycc.net/
+o9759413887211|Oaktown First Christian Church|38.8733|-87.4413||310 School St|Oaktown|IN|47561|(812) 745-3811
+o99737985463953|Fellowship Baptist Church of Vincennes, Indiana|38.6104|-87.4504|baptist|3904 Hart St Rd|Vincennes|IN|47591|(812) 582-6000|https://www.onlinefbc.org/
 r18013451|Holy Redeemer Catholic Church|38.0209|-87.5774|catholic|918 West Mill Road|Evansville|IN|47710|(812) 424-8344|https://www.holyredeemerchurch.org/|Tu, Th 08:00; We 18:30; Fr 07:45; Sa 17:00; Su 09:00
-r544183|Saint John's Lutheran Church|38.4645|-87.0263|lutheran||Jasper|IN
-w1066520566|Wadesville Christian Church|38.1024|-87.7878|||Poseyville|IN
-w1072849049|St. Mary's Catholic Church|38.4178|-87.0000|catholic||Jasper|IN
+r544183|Saint John's Lutheran Church|38.4645|-87.0263|lutheran|6483 W 580N|Jasper|IN|47564|(812) 482-7623|http://www.stjlc.org/
+w1066520566|Wadesville Christian Church|38.1024|-87.7878||7226 Highway 66|Poseyville|IN|47638|(812) 673-4278|http://www.wadesvillechristian.com/
 w1091637907|Saint Valentine Church|38.9216|-87.9787|||Sainte Marie|IL
-w1091639041|Berlin Congregational Church|38.9091|-87.9310|ucc||Sainte Marie|IL
-w1091639264|Prior Grove Baptist Church|38.9311|-87.8700|baptist||Stoy|IL
-w1092486897|Saint Stephen Church|38.1786|-87.5315|||Haubstadt|IN
-w1175223555|Folsomville United Methodist Church|38.1308|-87.1637|methodist||Tennyson|IN
+w1091639041|Berlin Congregational Church|38.9091|-87.9310|ucc|760 E 400th Ave|Sainte Marie|IL|62449|(618) 553-1455
+w1091639264|Prior Grove Baptist Church|38.9311|-87.8700|baptist|5505 N 400th St|Stoy|IL|62449|(618) 557-3567|https://www.sbc.net/
+w1092486897|Saint Stephen Church|38.1786|-87.5315|ucc|12152 County Rd 200 E|Haubstadt|IN|47639|(812) 768-6479|http://www.saintstephenchurch.org/
+w1175223555|Folsomville United Methodist Church|38.1308|-87.1637|methodist|6799 N Douglas St|Tennyson|IN|47637|(812) 567-1777
 w1204914596|Pigeon Creek Church|38.1050|-87.0008|||Gentryville|IN
 w1257323304|Gilead Church|38.6437|-87.9091|||Sumner|IL
 w1282725037|New Hope Christian Church|38.6400|-87.1551||559 East 100 South|Washington|IN|47501|(812) 254-3699|https://newhopewashington.com/
-w1329714133|Mt. Pleasant Church of God|38.0588|-87.5423|pentecostal||Highland|IN|||https://mpcevv.com/
+w1329714133|Mt. Pleasant Church of God|38.0588|-87.5423|pentecostal|8900 Baumgart Rd|Highland|IN|47725|(812) 867-8900|https://mpcevv.com/
 w1337283993|New Jerusalem United Methodist Church|38.1585|-87.4482|methodist|150 1st Street|Elberfeld|IN|47613|(812) 455-8463|https://njcommunitychurch.com/|Su 08:30
-w1340312046|Asbury Chapel|38.7468|-87.3256|||Bicknell|IN
-w1350025766|St Joseph Catholic Church|38.0657|-87.6480|catholic||Armstrong|IN
-w1361610512|Wabash Presbyterian Church|38.5546|-87.7758|presbyterian|11188 North 2300 Boulevard|Allendale|IL|62410||http://wabashpc.com/
-w1461343165|Saint Lawrence Catholic Church|38.7222|-87.6818|catholic|1006 Collins Street|Lawrenceville|IL|62439|(618) 943-5255
+w1340312046|Asbury Chapel|38.7468|-87.3256||11744 Ragsdale Rd|Bicknell|IN|47512|(812) 735-2101
+w1350025766|St Joseph Catholic Church|38.0657|-87.6480|catholic|6202 W St Joseph Rd|Armstrong|IN|47720|(812) 963-3273|http://stjoeco.org
+w1361610512|Wabash Presbyterian Church|38.5546|-87.7758|presbyterian|11188 North 2300 Boulevard|Allendale|IL|62410|(618) 299-3341|http://wabashpc.com/
+w1461343165|Saint Lawrence Catholic Church|38.7222|-87.6818|catholic|1006 Collins Street|Lawrenceville|IL|62439|(618) 943-5255|https://catholiccommunityofstlawrence.com/contact-us
 w1462399518|Saint Mary Catholic Church|38.4101|-87.7627|catholic|125 West 5th Street|Mount Carmel|IL|62863|(618) 262-5337|https://stmarysparish.net/
-w1485887991|Church of the Nazarene|38.4883|-87.2891|nazarene|118 West Pike Avenue|Petersburg|IN|47567||https://www.petersburgnaz.com/
-w1495976832|Saint Sebastian Catholic Church|38.4230|-87.8940|catholic|4921 North 1400 Boulevard|Mount Carmel|IL|62863
-w1558628517|Freedom Church|38.0946|-87.2459|||Boonville|IN
-w1595302095|Upper Indiana Church|38.7105|-87.4592|||Vincennes|IN
+w1485887991|Church of the Nazarene|38.4883|-87.2891|nazarene|118 West Pike Avenue|Petersburg|IN|47567|(812) 354-8851|https://www.petersburgnaz.com/
+w1495976832|Saint Sebastian Catholic Church|38.4230|-87.8940|catholic|4921 North 1400 Boulevard|Mount Carmel|IL|62863|(618) 298-2589
+w1558628517|Freedom Church|38.0946|-87.2459|baptist|4233 Crowville Rd|Boonville|IN|47601|(812) 582-2555
+w1595302095|Upper Indiana Church|38.7105|-87.4592|presbyterian|2370 Bruceville Rd|Vincennes|IN|47591
 w209689160|Saint Joseph Catholic Church|38.8033|-87.9835|catholic|6342 North Stringtown Road|Olney|IL|62450|(618) 752-5671|https://www.stjosephstringtown.com/
-w251025475|Cypress Baptist Church|38.0499|-87.3421|baptist|5166 State Road 62|Boonville|IN|||http://www.cypressbaptistchurch.net/
-w350968947|St Wendell Church|38.1072|-87.6976|catholic||Armstrong|IN
-w352626738|St. Francis-Xavier|38.1698|-87.7805|catholic||Poseyville|IN
-w352665607|St. Peter's Church|38.0554|-87.7258|ucc||Evansville|IN
-w623534775|Christian Fellowship Church|38.0508|-87.4991|||Melody Hill|IN
-w660241536|Fletcher Chapel|38.1505|-87.2915|||Lynnville|IN
+w251025475|Cypress Baptist Church|38.0499|-87.3421|baptist|5166 State Road 62|Boonville|IN|47601|(812) 925-3255|http://www.cypressbaptistchurch.net/
+w350968947|St Wendell Church|38.1072|-87.6976|catholic|10542 W Boonville New Harmony Rd|Armstrong|IN|47720|(812) 963-3733|http://www.saintwendelschool.org/
+w352626738|St. Francis-Xavier|38.1698|-87.7805|catholic|10 St Francis Ave|Poseyville|IN|47633|(812) 874-2220|http://www.evansville-diocese.org/parishes/parishes-west.htm
+w352665607|St. Peter's Church|38.0554|-87.7258|ucc|10430 Highway 66|Evansville|IN|47638|(812) 985-3416|https://www.ucc.org/church/saint-peters-ucc-6
+w623534775|Christian Fellowship Church|38.0508|-87.4991||4100 Millersburg Rd|Melody Hill|IN|47725|(812) 867-6464|http://onlinecfc.com/
+w660241536|Fletcher Chapel|38.1505|-87.2915||2622 Holder Hill Rd|Lynnville|IN|47619
 w730914324|Community United Methodist Church|38.6555|-87.4987|methodist|1548 South Hart Street Road|Vincennes|IN|47591|(812) 882-2220|http://cumcvincennes.org
 w732161065|First Baptist Church|38.6681|-87.4986|baptist|2625 Wabash Avenue|Vincennes|IN|47591|(812) 882-3209|https://fbcvin.com/
-w737021053|First Church of God|38.6778|-87.5082|pentecostal|1408 East Saint Clair Street|Vincennes|IN|47591
+w737021053|First Church of God|38.6778|-87.5082|pentecostal|1408 East Saint Clair Street|Vincennes|IN|47591|(812) 882-7550|http://www.vfcog.com/
 w764492638|Boonville Faith United Methodist|38.0441|-87.2746|methodist||Boonville|IN
 w845805604|Prairie Chapel|38.9776|-87.0161|||Newberry|IN
 w847301975|Nye Chapel United Methodist Church|38.4854|-87.8559|methodist||Mount Carmel|IL
 w914045117|Stafford Church|38.9484|-87.1869|||Sandborn|IN
 w946112674|Griffin Christian Church|38.2075|-87.9143|||Griffin|IN
-w967046418|Basilica of Saint Francis Xavier|38.6789|-87.5343|catholic|205 Church Street|Vincennes|IN|47591|(812) 882-5638
+w967046418|Basilica of Saint Francis Xavier|38.6789|-87.5343|catholic|205 Church Street|Vincennes|IN|47591|(812) 882-5638|http://www.stfrancisxaviervincennes.com/

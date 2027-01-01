@@ -1,5 +1,5 @@
-n14156238766|Minot AFB North Plains Chapel|48.4276|-101.3201|||Minot|ND
-n14156273716|Minot AFB Northern Lights Chapel|48.4199|-101.3254|||Minot|ND
+n14156238766|Minot AFB North Plains Chapel|48.4276|-101.3201||290 Peacekeeper Pl|Minot|ND|58704|(701) 723-2456|http://www.minot.af.mil/Base-Units/Chapel-Ministries
+n14156273716|Minot AFB Northern Lights Chapel|48.4199|-101.3254||230 Missile Ave|Minot|ND|58704
 n357752606|Betania Church|48.7481|-101.0265|||Westhope|ND
 n357754553|Evangelical Church|48.3564|-101.3824|||Minot|ND
 n357755344|Haas Church|48.9228|-101.3988|||Mohall|ND
@@ -9,16 +9,89 @@ n357757045|Mennonite Church|48.0231|-101.0796|mennonite||Sawyer|ND
 n357757287|Nazareth Church|48.4742|-101.6474|||Carpio|ND
 n357757531|North Prairie Church|48.3411|-101.2533|||Minot|ND
 n357758998|Saint Henrys Church|48.4872|-101.5107|||Minot|ND
-n357759076|Saint John Church|48.2375|-101.3318|||Minot|ND
+n357759076|Saint John Church|48.2375|-101.3318|catholic|2600 W Central Ave|Minot|ND|58701|(701) 839-7076|http://www.stjohnminot.com/
 n357759172|Saint Johns Church|48.7931|-101.7149|||Mohall|ND
 n357759490|Saint Paul Church|48.7625|-101.0382|||Westhope|ND
 n357763226|Zion Church|48.8506|-101.2115|||Westhope|ND
-n4655102103|Heritage Baptist Church|48.2415|-101.3250|baptist||Minot|ND
-n5092479422|All Saints Episcopal Church|48.2332|-101.2926|episcopal|301 South Main Street|Minot|ND
+n4655102103|Heritage Baptist Church|48.2415|-101.3250|baptist|435 21st St NW|Minot|ND|58703|(701) 390-9995|http://hbcminot.com/
+n5092479422|All Saints Episcopal Church|48.2332|-101.2926|episcopal|301 South Main Street|Minot|ND|58701|(701) 205-1541|https://allsaintsminot.weebly.com/
 n5548747322|Our Redeemer's Church|48.2175|-101.2842|lutheran|700 16th Avenue SE|Minot|ND|58701|(701) 838-0750|https://www.ourredeemers.org/||w
-n8410400565|Saint Paul’s Lutheran Church|48.2324|-101.2896|lutheran||Minot|ND
-n8410407215|First Baptist Church|48.2345|-101.2979|baptist||Minot|ND
-n8410503429|Christ Lutheran Church|48.2422|-101.3187|lutheran||Minot|ND
+n8410400565|Saint Paul’s Lutheran Church|48.2324|-101.2896|lutheran|200 E Burdick Expy|Minot|ND|58701|(701) 852-2821|https://www.anchoredminot.com/
+n8410407215|First Baptist Church|48.2345|-101.2979|baptist|200 3rd St SW|Minot|ND|58701|(701) 852-4533|http://fbcminot.org/
+n8410503429|Christ Lutheran Church|48.2422|-101.3187|lutheran|502 17th St NW|Minot|ND|58703|(701) 838-0746|http://christlutheranminot.org/
+o101297675018076|St Mary's Church|48.3711|-101.5679||17901 128th Ave NW|Foxholm|ND|58718|(701) 468-5648|https://www.stleosminot.org/st-maryaposs-st-philomena
+o102746746839148|Calvary Chapel Minot|48.2849|-101.2936|nondenom|4600 N Broadway|Minot|ND|58703|(701) 509-4635|http://www.calvarychapelminot.org/
+o104409064520516|Surrender Church|48.2403|-101.3202||1720 4th Ave NW|Minot|ND|58703|(701) 389-6671|http://www.surrenderchurch.net/
+o109637691252988|West Minot Church Of God|48.2474|-101.3178|pentecostal|1105 16th St NW|Minot|ND|58703|(701) 839-1407|http://westminot.com/
+o110749368959734|Deering Lutheran Church|48.3952|-101.0518|lutheran|205 2nd Ave|Deering|ND|58731|(701) 838-5196|https://secure.myvanco.com/L-ZNNE
+o111607530252442|Eagles Wings Community Fellowship|48.2356|-101.3168||101 16th St SW|Minot|ND|58701|(701) 839-9979|http://www.eagleswingscf.com
+o114419117398108|Carpio Lutheran Church|48.4417|-101.7162|lutheran|200 2nd St W|Carpio|ND|58725|(701) 468-5941|http://www.carpiolutheran.com
+o11751642942840|Vincent United Methodist Church|48.2259|-101.2914|methodist|1024 2nd St SE|Minot|ND|58701|(701) 838-4425|http://www.vincentumc.com/
+o117698660899757|Church of the Little Flower|48.2452|-101.3052|catholic|919 8th St NW|Minot|ND|58703|(701) 838-1520|http://www.littleflowerminot.com/
+o125004237455017|Nazarene Church|48.0875|-101.0520|nazarene|202 2nd Ave E|Sawyer|ND|58781|(701) 624-2029|http://www.nazarene.org
+o125424568801460|Grace Fellowship Church|48.2662|-101.4228||8300 29th Ave NW|Burlington|ND|58722|(701) 839-6319|http://www.gfburlington.org/
+o129090400017895|Dakota Baptist Church|48.2314|-101.2788|baptist|916 5th Ave SE|Minot|ND|58701|(701) 852-5399|http://dakotabaptistchurch.org/
+o133366332658737|Our Savior Lutheran Church|48.1959|-101.3082|lutheran|3705 11th St SW|Minot|ND|58701|(701) 852-6404|http://www.OSLCminot.com/
+o135355360014661|River of Life Assembly of God, Minot|48.2604|-101.3006|pentecostal|400 22nd Ave NW|Minot|ND|58703|(701) 858-7777|http://www.theriverlife.com/
+o139398241783482|Saron Lutheran Church|48.0944|-101.3180|lutheran|13500 16th St SW|Minot|ND|58701|(701) 722-3541
+o152114228802202|Gospel Tabernacle Church|48.3411|-101.2532||9999 27th St NE|Minot|ND|58703|(701) 838-4492|https://www.gtchurch.com
+o155444136189050|Immanuel Baptist Church|48.2174|-101.2898|baptist|1615 2nd St SE|Minot|ND|58701|(701) 839-3694|http://www.ibcminot.org/
+o157232758070838|Cornerstone Church|48.2460|-101.2875||1000 3rd St NE|Minot|ND|58703|(701) 852-0315|http://www.cornerstoneminot.com/
+o159544588539137|Lighthouse Church|48.2217|-101.3003||1400 5th St SW|Minot|ND|58701|(701) 838-3844
+o164163941180841|Granville-Norwich Lutheran Parish|48.2421|-101.2998|lutheran|101 3rd St. SE|Minot|ND|58741||https://tithe.ly/give
+o177721687100328|Sacred Heart Catholic Church|48.0250|-101.9623|catholic|Reserve St &|Plaza|ND|58771|(701) 862-3484
+o179079586368965|Trinity Lutheran Church|48.5142|-101.2197|lutheran|310 Healy St|Glenburn|ND|58740|(701) 362-7922|http://trinitylutheranchurch.com
+o191881410687598|Peace Lutheran Church|48.2813|-101.4295|lutheran|521 N Davis St|Burlington|ND|58722|(701) 852-3880|https://www.facebook.com/burlingtonfoodpantry
+o194741413375567|Calvary Alliance Church|48.2563|-101.3062||715 20th Ave NW|Minot|ND|58703|(701) 852-0670|http://www.calvaryofminot.org/
+o19578173691256|Hope Lutheran Church|48.5130|-101.2176|lutheran|599 Main St #501|Glenburn|ND|58740|(701) 362-7388
+o200443986222629|Presbyterian Church|48.9142|-101.0155|presbyterian|550 E 3rd St|Westhope|ND|58793|(701) 245-6104
+o205560097826146|Blessed Hope Baptist Church|48.2358|-101.2840|baptist|601 1st Ave SE|Minot|ND|58701|(701) 833-9811
+o218423515490251|Living Word Lutheran Church|48.2829|-101.2837|lutheran|710 46th Ave NE|Minot|ND|58703|(701) 858-0677|https://youtube.com/@livingwordminot
+o218747872727271|Christ Reformed Church|48.2214|-101.2886|reformed|234 14th Ave SE|Minot|ND|58701|(816) 442-1068|https://www.christreformedchurchminot.com/
+o218980063763006|Bread of Life Lutheran Church|48.2165|-101.3165|lutheran|1415 17th Ave SW|Minot|ND|58701|(701) 838-3360|http://www.breadoflifeminot.com/
+o224506369161954|Bethel Free Lutheran Church|48.2606|-101.3027|lutheran|530 22nd Ave NW|Minot|ND|58703|(701) 852-6492|https://www.bflcminot.com/
+o224589226450810|Salvation Army Church|48.2338|-101.2981|salvation|315 Western Ave SW|Minot|ND|58701|(701) 838-8925|https://www.salvationarmyusa.org/nd/minot/western-ave-corps/
+o226400853759223|New Horizons Church of the Nazarene|48.7669|-101.5053|nazarene|505 3rd St NE|Mohall|ND|58761|(701) 756-7114|http://www.newhorizonsmohall.org/
+o227344758257873|Zion Lutheran Church|48.2141|-101.2810|lutheran|1800 Hiawatha St SE|Minot|ND|58701|(701) 852-1872|http://www.zionlutheranminot.org/
+o227747126476779|Base Chapel|48.4198|-101.3254||230 Missile Ave|Minot Air Force Base|ND|58705|(701) 723-2456|http://www.minot.af.mil/units/chapelministries/index.asp
+o228643225861703|Apostolic Faith Church|48.2541|-101.3372|pentecostal|2929 19th Ave NW|Minot|ND|58703|(701) 838-0609|http://minotafc.com/
+o232583190742432|Home Church Minot|48.2366|-101.3307||2500 W Central Ave|Minot|ND|58701|(701) 838-8704|http://www.homechurchminot.com/
+o241945309030311|Church of the Living God|48.2600|-101.3077||2145 8th St NW|Minot|ND|58703|(701) 838-0939|https://clgonline.net
+o244134997066342|Faith Lutheran Church|48.2210|-101.2885|lutheran|234 14th Ave SE|Minot|ND|58702|(701) 852-8165
+o244387504276682|Saint Philomena Catholic Church|48.5159|-101.2205|catholic|302 Raymond St|Glenburn|ND|58740|(701) 362-7968|http://www.bismarckdiocese.com
+o244662139034597|Berthold Baptist Church|48.3162|-101.7342|baptist|321 Tyler St NE|Berthold|ND|58718|(701) 453-3655|http://abc-dakotas.org/
+o245060457474163|OSLC Children's Ministry|48.2257|-101.2383||3705 11th Ave SE|Minot|ND|58701|(701) 852-6404|https://www.oslcminot.com/about-us/ministries
+o257839158109171|Northland Harvest Church|48.2279|-101.2589||140 Souris Dr|Minot|ND|58701|(701) 838-3048|https://www.northlandharvest.com/
+o261817370758492|Church of Christ|48.2502|-101.2908|churchofchrist|1315 1st St NE|Minot|ND|58703|(701) 720-2435|https://www.minotchurchofchrist.com/
+o26255964059786|Cross Roads Baptist Church|48.2075|-101.2869|baptist|415 28th Ave SE|Minot|ND|58701|(701) 838-1873|http://www.minotkbc.com/
+o263797775295903|Open Gate Church|48.1786|-101.2053||Former Bell School|Minot|ND|58701|(701) 818-4454|http://www.opengate.church/
+o267177732262547|Zion Lutheran Church|48.3170|-101.7389|lutheran|413 Dewey St NW|Berthold|ND|58718|(701) 453-3650|http://www.zionberthold.com/
+o269510125241124|Full Life Assembly of God|48.2692|-101.2980|pentecostal|3001 N Broadway|Minot|ND|58703|(701) 339-9091|http://fulllifeassembly.org/
+o272698981343618|Lutheran Church|48.0235|-101.9593|lutheran|506 Main St|Plaza|ND|58771|(701) 497-3380
+o275020823718769|Minot Baptist Church|48.2822|-101.2863|baptist|500 46th Ave NE|Minot|ND|58701|(701) 839-1351|http://www.minotbaptistchurch.com/
+o31552809929255|St Mark's Lutheran Church|48.2396|-101.3268|lutheran|2209 4th Ave NW|Minot|ND|58703|(701) 839-4663|http://www.minotstmarks.com/
+o34899774777232|Congregational United Church|48.2411|-101.2958|ucc|430 N Broadway|Minot|ND|58703|(701) 839-1064|http://www.uccminot.org/
+o36600257301405|Hope Lutheran Church|48.2324|-101.1383|lutheran|200 5th St SW|Surrey|ND|58785|(701) 839-8757
+o44577690732676|Zion Lutheran Church|48.7653|-101.5102|lutheran|203 1st Ave NE|Mohall|ND|58761|(701) 756-6439|http://zionlutheranchurch148.placeweb.site
+o4695120630820|The Pursuit Church|48.2118|-101.2859||515 20th Ave SE Ste 1|Minot|ND|58701|(701) 389-2769|http://www.thepursuit.church/
+o47759384461955|Rose Valley Lutheran Church|48.0907|-101.5994|lutheran|13850 198th St SW|Des Lacs|ND|58733|(701) 725-4941
+o54324860012232|Trinity Evangelical Free Church|48.1988|-101.2999||3500 4th St SW|Minot|ND|58701|(701) 839-5127|http://www.trinitychurchminot.org/
+o67221869393528|Trinity Evangelical Lutheran Church of Westhope|48.9086|-101.0175|lutheran|225 E Railway Ave|Westhope|ND|58793
+o68210249598747|Our Lady of Grace Catholic Church|48.2177|-101.3039|catholic|707 16th Ave SW|Minot|ND|58701|(701) 839-6834|https://www.youtube.com/ourladyofgraceminot
+o68876117074132|Bible Fellowship Church|48.2402|-101.3202|nondenom|1720 4th Ave NW|Minot|ND|58703|(701) 838-0916|http://www.minotbiblefellowship.org/
+o70195234671346|Bethany Lutheran Church|48.2337|-101.2888|lutheran|215 3rd Ave SE|Minot|ND|58701|(701) 838-5196|https://bethanylutheranchurch58701.com/
+o71002636630040|Minot Seventh-day Adventist Church|48.2167|-101.2942|adventist|10 17th Ave SW|Minot|ND|58701|(701) 839-6478|https://www.adventistdirectory.org
+o72760814430273|St Jerome Catholic Church|48.7638|-101.5077|catholic|303 Main St W|Mohall|ND|58761|(701) 756-6601|https://mlscatholic.com/contact-us
+o79629515401001|First Lutheran Church|48.2413|-101.2959|lutheran|120 5th Ave NW|Minot|ND|58703|(701) 852-4853|http://www.flcminot.com/
+o82303195558529|Waypoint Baptist Church|48.2420|-101.2986|baptist|318 5th Ave NW|Minot|ND|58703||https://waypointminot.org/
+o90271215873322|Break Forth Bible Church|48.2229|-101.3210|nondenom|1821 W Burdick Expy|Minot|ND|58701|(701) 838-2665|http://www.breakforthbiblechurch.com/
+o90997883755973|Living Waters Family Worship|48.2217|-101.2985||1401 4th St SW|Minot|ND|58701|(701) 852-0175
+o91562036729404|Glory to Glory Ministries|48.2296|-101.2436||3331 E Burdick Expy|Minot|ND|58701|(701) 838-1448|http://GloryToGlory.Church/
+o93836085885841|Faith United Methodist Church|48.2904|-101.2954|methodist|5900 N Broadway|Minot|ND|58703|(701) 838-1540|http://faithumcminot.com/
+o94644931796011|First Baptist Church|48.5111|-101.2187|baptist|402 South St|Glenburn|ND|58740|(701) 362-7971
+o94665377693111|Sherwood United Methodist Church|48.9621|-101.6316|methodist|40 4th Ave N|Sherwood|ND|58782|(701) 756-7272
+o96512382367795|Southside Church of the Nazarene|48.2082|-101.2591|nazarene|2220 24th Ave SE|Minot|ND|58701|(701) 852-0684|http://www.southsidenazareneminot.com/
+o97182961660578|St. Leo the Great Catholic Church|48.2336|-101.2918|catholic|218 1st St SE|Minot|ND|58701|(701) 838-1026|https://www.stleosminot.org/
 w502156137|Evanger Church|48.8364|-101.9017|||Bowbells|ND
 w502440706|Bethel Church|48.8730|-101.3012|||Mohall|ND
 w513307488|Grace Lutheran Church|48.2588|-101.3028|lutheran|524 21st Ave NW|Minot|ND|58703|(701) 500-2165|http://www.graceminot.com

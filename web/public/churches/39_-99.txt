@@ -2,7 +2,7 @@ n358625499|Pleasant Hill Church|39.9806|-98.7859|||Riverton|KS
 n358625511|Mount Hope Church|39.9728|-98.5803|||Red Cloud|KS
 n358625530|Union Chapel|39.9578|-98.4273|||Burr Oak|KS
 n358625538|Olive Hill Church|39.9583|-98.1559|||Superior|KS
-n358625694|Saint John Church|39.7267|-98.8979|||Smith Center|KS
+n358625694|Saint John Church|39.7267|-98.8979|lutheran|20012 J Rd|Smith Center|KS|66932|(785) 695-2323|http://stjohnlutheranathol.com/
 n358625705|Crystal Plains Church|39.6911|-98.6726|||Smith Center|KS
 n358625782|Mayflower Church|39.5106|-98.8056|||Osborne|KS
 n358625786|Lawrence Creek Church|39.5539|-98.8142|||Gaylord|KS
@@ -16,22 +16,79 @@ n358626093|Green Mound Church|39.3208|-98.0034|||Asherville|KS
 n358626096|Saltville Church|39.2703|-98.1083|||Barnard|KS
 n358626134|Vincent Church|39.1911|-98.7229|||Luray|KS
 n358626139|Cheyenne Church|39.1911|-98.6326|||Luray|KS
-n7430522603|Lebanon United Methodist Church|39.8101|-98.5550|methodist||Smith Center|KS
-n7439902764|New Covenant Church|39.7776|-98.7869|||Smith Center|KS
-n812722383|Evangelical Free Church of Smith Center|39.7897|-98.7863|||Smith Center|KS
-n986955817|United Christian Church|39.4404|-98.6960||209 North 2nd Street|Osborne|KS|67473
+n7430522603|Lebanon United Methodist Church|39.8101|-98.5550|methodist|411 Walnut St|Smith Center|KS|66952|(785) 389-1691
+n7439902764|New Covenant Church|39.7776|-98.7869||117 W Kansas St|Smith Center|KS|66967|(785) 686-4212|https://nccrealchurch.churchcenter.com/home
+n812722383|Evangelical Free Church of Smith Center|39.7897|-98.7863||1107 N Main St|Smith Center|KS|66967|(785) 282-3924|http://www.scefree.org/
+n986955817|United Christian Church|39.4404|-98.6960|methodist|209 North 2nd Street|Osborne|KS|67473|(785) 346-2333|http://www.umc.org
+o100592460730654|St. John the Baptist Catholic Church|39.4585|-98.1025|baptist|701 E Court St|Beloit|KS|67420|(785) 738-2851|http://www.stjohnsbeloit.org/
+o114460896631304|First Presbyterian Church|39.7777|-98.7890|presbyterian|101 S Lincoln St|Smith Center|KS|66967|(785) 282-6155|http://www.firstprescos.org
+o118091070117702|First Baptist Church|39.4599|-98.1075|baptist|120 N Campbell Ave|Beloit|KS|67420|(785) 738-2502|http://www.abc-usa.org
+o125268589267323|Glen Elder Methodist Church|39.4999|-98.3049|methodist|116 N Nash St|Glen Elder|KS|67446|(785) 781-4924
+o128598045831017|Bible Baptist Church|39.4371|-98.6967|baptist|119 S 2nd St|Osborne|KS|67473|(785) 345-4011
+o1318695843806|St Mary's Catholic Church|39.7844|-98.7912|catholic|403 US-36|Smith Center|KS|66967|(785) 282-6888|http://salinadiocese.org/diocesan-directory/parishes-list/parish-listing/515-st-mary-parish-smith-center
+o138689546529120|First Baptist Church|39.7842|-98.2026|baptist|625 E South St|Mankato|KS|66956|(785) 378-3655
+o140481907654061|Fusion at BFCC|39.4618|-98.1109||321 N Mill St|Beloit|KS|67420|(785) 738-3071|http://beloitfcc.org/
+o144570333488589|Nazarene Church|39.7754|-98.7847|nazarene|117 E New York St|Smith Center|KS|66967|(785) 282-3883|http://www.smithcenternaz.org/
+o157428091606810|St. Aloysius Gonzaga Catholic Church|39.4408|-98.6935|catholic|219 N Elm St|Osborne|KS|67473|(785) 346-5582|http://staloysiusparish.com
+o162991694249319|United Methodist Church|39.7778|-98.7822|methodist|301 E Kansas Ave|Smith Center|KS|66967|(785) 282-3728|http://www.umc.org
+o163099816469408|Jewell County United Methodist Office|39.7871|-98.2099|methodist|206 N Commercial St|Mankato|KS|66956|(785) 378-3830|http://www.mankatocentenary.org
+o168806995256591|Paradise Valley Grace Church|39.1170|-98.9163||B Ave|Paradise|KS|67658|(785) 998-4384|https://rumble.com/user/ParadiseValleyGraceChurch
+o170901498136624|American Lutheran Church|39.7754|-98.7913|lutheran|415 W New York St|Smith Center|KS|66967|(785) 282-6373|https://www.disciplesoftheplains.com/
+o183861401778523|Christian Church|39.5001|-98.3065||201 N Hobart St|Glen Elder|KS|67446|(785) 545-3625
+o186411445443152|Osborne FMC|39.4387|-98.7075|methodist|724 W Main St|Osborne|KS|67473|(620) 804-2912|http://www.fmcosborne.com/
+o189781615314010|United Methodist Church|39.1131|-98.6932|methodist|113 Fairview Ave|Luray|KS|67649|(785) 698-2331|http://www.umc.org/
+o191354866123549|Randall Community Church|39.6416|-98.0452|nondenom|201 Walnut St # 3rd|Randall|KS|66963|(785) 739-2410|http://www.randallchurch.org
+o197848980512576|SONshine Christian Church|39.7831|-98.7814||517 N Jefferson St|Smith Center|KS|66967|(785) 282-4712
+o204295023636475|St Boniface Catholic Church|39.3383|-98.4694|catholic|308 Gambrinus|Tipton|KS|67485|(785) 373-4455|https://www.tiptonkansas.com/directory/listing.cfm
+o206486898078189|St. Theresa Catholic Church|39.7887|-98.2098|catholic|422 N Commercial St|Mankato|KS|66956|(785) 378-3939
+o20884767949216|Cawker City Methodist Church|39.5113|-98.4330|methodist|608 Lake Dr|Cawker City|KS|67430|(785) 721-4924
+o218150943924859|Central Christian Church - Lincoln, KS|39.0352|-98.1409||5th & School St.|Lincoln|KS|67455|(785) 346-4984
+o225467722935016|First Christian Church|39.7859|-98.7909|disciples|400 W Highway 36|Smith Center|KS|66967|(785) 282-3783|https://geo.io/en/First_Christian_Church_(Columbia,_Missouri)
+o229273808996689|Trinity Lutheran Church|39.2336|-98.3926|lutheran|101 Wagner St|Hunter|KS|67452|(785) 529-2715|http://www.lcms.org/
+o244262588563221|Gloria Dei Lutheran Church|39.0594|-98.5317|lutheran|517 1st St|Lucas|KS|67648|(785) 525-6195|https://sites.google.com/view/gloriadeiks/home
+o250871871087744|Lincoln Community Church|39.0375|-98.1476|nondenom|319 S 4th St|Lincoln|KS|67455|(585) 519-9565|http://www.lincolncommunitychurch.org/
+o255932466508661|Christian Church Mission House|39.4616|-98.1114||318 N Bell St|Beloit|KS|67420|(785) 738-2242
+o256035818432857|Presbyterian Church|39.4592|-98.1066|presbyterian|321 E Main St|Beloit|KS|67420|(785) 738-3091
+o26466826446858|Faith Lutheran Church|39.4484|-98.6968|lutheran|629 N 2nd St|Osborne|KS|67473|(785) 346-5467|http://www.css-elca.org
+o266841766527443|Church Thornburg|39.9544|-98.5428||4031 US Highway 281|Lebanon|KS|66952|(785) 389-8641
+o268109636800177|Zion Lutheran Church|39.5049|-98.5493|lutheran|1019 Blunt St|Downs|KS|67437|(785) 454-3733|https://www.lcms.org/
+o268941490191190|Boost Ministries|39.4600|-98.1074||120 N Campbell Ave|Beloit|KS|67420|(785) 251-3135|https://boostministries.com
+o271299625055834|Solomon Valley Celebration Center|39.4591|-98.1120||200 W Main St|Beloit|KS|67420|(785) 738-2683
+o275164053279815|Burr Oak Methodist Church|39.8691|-98.3036|methodist|974 Pennsylvania St|Burr Oak|KS|66936
+o277588615294538|Bethlehem Lutheran Church|39.0142|-98.3879|lutheran|308 N Indiana Ave|Sylvan Grove|KS|67481|(785) 526-7152|http://www.bethlehemsylvangrove.org/
+o278706659621592|Lucas United Methodist Church|39.0630|-98.5372|methodist|322 N Main St|Lucas|KS|67648|(785) 525-7796|http://umc.org/
+o279716424057743|Jewell Christian Church|39.6705|-98.1561|methodist|113 Main St|Jewell|KS|66949|(785) 428-3657|http://christchurchnj.org
+o33028217365425|Beloit Methodist Church|39.4669|-98.1122|methodist|801 N Bell St|Beloit|KS|67420|(785) 738-2539|http://www.umc.org
+o34737411812864|Saints Peter and Paul Catholic Church|39.5051|-98.4307|catholic|612 12th St|Cawker City|KS|67430|(785) 545-8613|http://www.salinadiocese.org/parishes/parishdetails.asp
+o40747602696590|Grace Brethren Church|39.5618|-98.6917|mennonite|108 E 5th St|Portis|KS|67474|(785) 346-2085|http://www.gbcportis.blogspot.com
+o44076972573769|Gaylord Community Church|39.6460|-98.8459|nondenom|504 5th St|Gaylord|KS|67638|(785) 697-2265|https://www.ucc.org/church/community-congregational-church-ucc
+o46703592356476|Webber United Methodist Church|39.9346|-98.0370|methodist|200 Western Ave|Webber|KS|66970|(785) 361-2664
+o48131106672406|Beloit Church of Christ|39.4700|-98.1066|churchofchrist|400 E 12th St|Beloit|KS|67420|(785) 738-2420|http://www.beloitcofc.org/
+o55089205649158|Glen Elder Friends Church|39.5012|-98.3066|quaker|104 2nd St|Glen Elder|KS|67446|(785) 545-3359|http://www.glenelderfriendschurch.com/
+o55860460776564|Zion Lutheran Church|39.4650|-98.1105|lutheran|621 N Mill St|Beloit|KS|67420|(785) 738-2701|https://www.zion-stewartville.org
+o58290909312446|Assembly of God Church|39.4379|-98.6918|pentecostal|115 S Oak St|Osborne|KS|67473|(785) 346-2808|http://www.osborneassemblyofgod.com/
+o58434060029219|Mt. Ayr Friends Church|39.4545|-98.9478|quaker|1265 County 657 Ave|Alton|KS|67623|(785) 345-3042
+o64183583457068|Central Community Church|39.7765|-98.7878|nondenom|201 S Washington St|Smith Center|KS|66967|(785) 686-4026
+o70711189849304|Mankato United Methodist Church|39.7856|-98.2115|methodist|109 S High St|Mankato|KS|66956|(785) 378-3269|http://www.umc.org
+o72251747393570|Northbranch Friends Church|39.9716|-98.3724|quaker|203 2nd St|Burr Oak|KS|66936|(785) 647-8841|http://www.efcmaym.org
+o74999821392581|First Baptist Church|39.5117|-98.4327|baptist|522 Lake Dr|Cawker City|KS|67430|(785) 781-4916
+o79194410841247|First Christian Church Parsonage|39.7786|-98.7824|disciples|116 N Grant St|Smith Center|KS|66967|(785) 282-3834|http://www.fcc-online.org
+o79516611787297|Waldo United Methodist Church|39.1206|-98.7973|methodist|305 Ola Ave|Waldo|KS|67673|(785) 998-4384
+o87516635064731|Thornburg United Methodist Church|39.9443|-98.7857|methodist|15092 50 Rd|Smith Center|KS|66967|(785) 389-8641
+o89395958733495|Mission of the Cross Lutheran Church, Crosslake|39.7602|-98.5007|lutheran|13716 Co Rd 103|Crosslake|MN|56442|(218) 692-4228
+o96601562925846|Great News Church|39.8281|-98.5795||US Highway 191 & AA Road|Lebanon|KS|66952|(760) 408-7377
 w1056295516|Oak Creek Church|39.6986|-98.5605|||Smith Center|KS
-w1067907482|St. Patrick’s Catholic Church|39.0415|-98.1499|catholic|206 North 5th Street|Lincoln|KS|67455
+w1067907482|St. Patrick’s Catholic Church|39.0415|-98.1499|catholic|206 North 5th Street|Lincoln|KS|67455|(785) 524-4823|http://www.catholiccharitiesks.org
 w1067910876|Central Christian Church|39.0419|-98.1492||251-299 North 5th Street|Lincoln|KS|67455
-w1067912578|Lincoln United Methodist Church|39.0418|-98.1482|methodist||Lincoln|KS
-w1069105473|Rose Valley Church|39.5527|-98.5813|||Downs|KS
+w1067912578|Lincoln United Methodist Church|39.0418|-98.1482|methodist|216 N 4th St|Lincoln|KS|67455|(785) 524-4000|http://www.umc.org
+w1069105473|Rose Valley Church|39.5527|-98.5813||107 County 685 Ave|Downs|KS|67437|(785) 454-3418|http://rosevalleychurch.org/
 w1069152775|Wesleyan Church|39.0400|-98.1441|methodist||Lincoln|KS
 w1167777915|Round Springs Church|39.2482|-98.2559|||Lincoln|KS
 w1181059193|Amherst Church|39.0579|-98.7609|||Luray|KS
 w1184742589|United Brethren Church|39.4020|-98.8211|mennonite||Osborne|KS
-w199953885|First Christian Church|39.5055|-98.5440|disciples|1017 Morgan Avenue|Downs|KS|67437
-w199953914|United Methodist Church|39.5050|-98.5448|methodist|1000 Morgan Avenue|Downs|KS|67437
-w338085331|Bethany Church|39.1763|-98.2662|||Lincoln|KS
-w541146443|Faith Baptist Church|39.0408|-98.1499|baptist||Lincoln|KS
+w199953885|First Christian Church|39.5055|-98.5440|disciples|1017 Morgan Avenue|Downs|KS|67437|(785) 454-3438|http://firstchristianchurch242.placeweb.site
+w199953914|United Methodist Church|39.5050|-98.5448|methodist|1000 Morgan Avenue|Downs|KS|67437|(785) 454-3327|https://downsumc.churchtrac.com/
+w338085331|Bethany Church|39.1763|-98.2662||2202 130th Rd|Lincoln|KS|67452|(785) 529-3811
+w541146443|Faith Baptist Church|39.0408|-98.1499|baptist|112 N 5th St|Lincoln|KS|67455|(785) 531-9285
 w642302777|Odessa Church|39.7127|-98.4952|||Mankato|KS
-w793545119|U.S. Center Chapel|39.8281|-98.5795|||Smith Center|KS
+w793545119|U.S. Center Chapel|39.8281|-98.5795||130 Rd|Smith Center|KS|66952

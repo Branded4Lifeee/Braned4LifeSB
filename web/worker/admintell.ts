@@ -14,6 +14,7 @@ const KINDS: { what: string; count: string; one: string; many: string; tab: stri
   { what: 'messages', count: "SELECT count(*) AS n FROM reports WHERE done IS NULL AND substr(convo, 1, 5) != 'open:'", one: 'Something was reported in messages or on a shared page', many: '{n} reports from messages and shared pages are waiting', tab: 'reports' },
   { what: 'problems', count: 'SELECT count(*) AS n FROM problems WHERE done IS NULL', one: 'Someone sent a problem report', many: '{n} problem reports are waiting', tab: 'reports' },
   { what: 'listings', count: 'SELECT count(*) AS n FROM sheets WHERE listed = 1', one: 'A group, church or listing waits for your yes', many: '{n} groups, churches and listings wait for your yes', tab: 'reports' },
+  { what: 'churches', count: 'SELECT count(*) AS n FROM churches_sent WHERE state = 0', one: 'Someone sent in a church that was missing', many: '{n} churches sent in wait for your yes', tab: 'reports' },
   { what: 'sent', count: 'SELECT count(*) AS n FROM sent_in WHERE state = 1', one: 'Someone sent in a photo or a recording for your yes', many: '{n} photos and recordings wait for your yes', tab: 'give' },
 ];
 

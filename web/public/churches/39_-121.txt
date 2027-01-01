@@ -1,30 +1,62 @@
-n1818064716|Sierraville Community Church|39.5813|-120.3691|nondenom||Sierraville|CA
+n1818064716|Sierraville Community Church|39.5813|-120.3691|nondenom|424 S Lincoln St|Sierraville|CA|96126|(530) 994-3708
 n2020521799|Iowa Hill Community Church|39.1087|-120.8588|nondenom||Colfax|CA
 n358820339|Assembly of God Church|39.8138|-120.4697|pentecostal||Portola|CA
 n358820425|Portola Church of the Nazarene|39.8107|-120.4713|nazarene||Portola|CA
-n358820439|Portola Station Baptist Church|39.8070|-120.4667|baptist||Portola|CA
+n358820439|Portola Station Baptist Church|39.8070|-120.4667|baptist|171 S Gulling St|Portola|CA|96122|(530) 832-4334|http://www.portolastation.org/
 n3628054694|Sierra City Church|39.5661|-120.6356|||Sierra City|CA
-w1337767703|Calvary Chapel|39.9347|-120.9029|nondenom||East Quincy|CA
-w1339542496|Christ the King Episcopal Church|39.9379|-120.9486|episcopal||Quincy|CA
-w1339542497|Our Savior's Lutheran Church|39.9351|-120.9445|lutheran||Quincy|CA
+o122186360478057|First Baptist Church of Tahoe City|39.1706|-120.1476|baptist|390 Fairway Dr|Tahoe City|CA|96145|(530) 583-1534|http://www.fbctahoe.com/
+o122579060607554|Sierra First Baptist Church|39.2071|-120.8102|baptist|33990 Alta Bonnynook Rd|Alta|CA|95701|(530) 389-2168|http://www.sfbcalta.org
+o129738693339640|Graeagle Community Church|39.7729|-120.6228|nondenom|150 Graeagle Johnsville Rd|Blairsden-Graeagle|CA|96103|(530) 836-2405|http://graeaglechurch.com/
+o13649966630989|Ascend Mountain Church - Colfax, Ca|39.0988|-120.9447||234 Sierra Canyon Ln|Colfax|CA|95713|(916) 599-9570|http://Ascendlife.org/
+o145822812326426|Colfax Baptist Church|39.1062|-120.9612|baptist|24850 Ben Taylor Rd|Colfax|CA|95713|(530) 346-8110|http://www.colfaxbaptist.com/
+o151333625905376|Iglesia La Voz De Dios|39.3202|-120.1610||11460 Brockway Rd|Truckee|CA|96161|(775) 354-9851||||es
+o153708800927476|Church on the Lake|39.2407|-120.0478||7000 Latone Ave|Tahoe Vista|CA|96148||http://tahoechurchonthelake.org
+o165466362829006|Weimar Campus Seventh-day Adventist Church|39.0352|-120.9770|adventist|20601 W Paoli Ln|Colfax|CA|95736|(937) 684-5926|http://weimarchurch.org/
+o170114559663037|Sierra Bible Church|39.3200|-120.1611|nondenom|11460 Brockway Rd|Truckee|CA|96161|(530) 587-6025|http://www.sbctruckee.com
+o171567028402073|Canyon View Assembly of God|39.0143|-120.8384|pentecostal|23221 Foresthill Rd|Foresthill|CA|95631|(530) 367-2272|https://www.foresthillcva.com/
+o179821178743520|New Hope Lutheran Church|39.0040|-120.8572|lutheran|22200 Foresthill Rd|Foresthill|CA|95631|(530) 367-3650|http://www.foresthilllutheran.org/
+o180137062432806|Portola United Methodist Church|39.8045|-120.4701|methodist|396 2nd Ave|Portola|CA|96122|(530) 832-4979|http://portolaumc.org/
+o180315070482457|Colfax Seventh-day Adventist Church|39.0996|-120.9604|adventist|454 Scholtz Ave|Colfax|CA|95713|(530) 346-8844|https://www.colfaxsdachurch.org
+o180809120256513|Catholic Diocese Sacramento|39.1526|-120.9149|catholic|28000 Rollins Lake Rd|Colfax|CA|95713|(530) 389-2780|https://www.scd.org/event/jesus-te-llama-retiro-juvenil-2022
+o184460050850781|Calvary Truckee|39.3216|-120.2131||11605 Deerfield Dr|Truckee|CA|96161|(530) 582-4045|https://www.instagram.com/calvarytruckee/
+o190095210833545|New Life Christian Center of Portola & Graeagle|39.7994|-120.5189||72690 State Route 70|Portola|CA|96122|(530) 832-4710|http://www.nlccportola.com/
+o190436198224956|Downieville Assembly of God|39.5590|-120.8272|pentecostal|343 Commercial St|Downieville|CA|95936|(530) 289-3417
+o191477173980033|The Alley Church Quincy|39.9352|-120.9080|||Quincy|CA||(530) 249-6165|https://alleychurch.com/
+o195610999168976|Church of the Mountains|39.3291|-120.1830||10079 Church St|Truckee|CA|96161|(530) 587-4407|http://www.churchofthemountains.com
+o223012097115656|Truckee Lutheran Presbyterian|39.3290|-120.1830|lutheran|10079 Church St|Truckee|CA|96161|(530) 582-4243|http://tlpc.org/
+o245462201882497|Colfax United Methodist Church|39.0999|-120.9555|methodist|59 W Church St|Colfax|CA|95713|(530) 346-2267|https://colfaxumc.org/
+o260268372213951|Mountain Metro Church|39.1536|-120.1464||855 W Lake Blvd|Tahoe City|CA|96145||http://www.mountainmetrochurch.com/
+o265980365650689|Town Church Truckee|39.3351|-120.1807||10775 Pioneer Trl|Truckee|CA|96161|(530) 448-3416
+o272138064838031|Tahoe Church|39.3763|-120.0764||10315 Hirschdale Rd|Truckee|CA|96161|(530) 587-7725|http://www.tahoe.church/
+o30706548528149|Sanctuary of Omni Love|39.0003|-120.9907||18014 Applegate Rd|Applegate|CA|95703|(530) 285-5007
+o32213497306149|Holy Wisdom Orthodox Church|39.3063|-120.9755|orthodox|14460 N Bloomfield-Graniteville Rd|Nevada City|CA|95959|(530) 265-4714|http://holywisdomnevadacity.org/
+o36615687577885|Faith Family Church Ministry|39.8035|-120.4648||580 Gulling St|Portola|CA|96122|(530) 832-8499|http://FaithFamilyChurchMinistry.com/
+o36925157156364|Christ the King Lutheran Church|39.1908|-120.1072|lutheran|3125 N Lake Blvd|Tahoe City|CA|96145|(530) 583-1222|https://ctktahoe.net/
+o6342440869930|Olympic Valley Chapel-United Church of Christ|39.1976|-120.2389|ucc|444 Shirley Cyn Rd|Olympic Valley|CA|96146|(530) 581-4011|http://olympicvalleychapel.org/
+o81618449201970|Calvary Chapel Foresthill|39.0189|-120.8263|nondenom|23990 Foresthill Rd|Foresthill|CA|95631|(916) 303-0343|http://www.calvaryforesthill.com/
+o93694751799432|Truckee Seventh-day Adventist Church|39.3186|-120.1580|adventist|11662 Hope Ct|Truckee|CA|96161|(530) 587-5067|http://www.adventist.org
+o99950035215589|Crosswinds Truckee Assembly of God Church|39.3189|-120.1593|pentecostal|11556 Brockway Rd|Truckee|CA|96161|(775) 433-2551
+w1337767703|Calvary Chapel|39.9347|-120.9029|nondenom|1953 E Main St|East Quincy|CA|95971|(530) 283-4463|http://www.calvarychapel.com
+w1339542496|Christ the King Episcopal Church|39.9379|-120.9486|episcopal|545 Lawrence St|Quincy|CA|95971|(530) 283-0254|http://www.christthekingquincy.org/
+w1339542497|Our Savior's Lutheran Church|39.9351|-120.9445|lutheran|298 E High St|Quincy|CA|95971|(530) 616-8255|http://quincylutheran.org/
 w1339542498|Church of Christ|39.9356|-120.9411|churchofchrist||Quincy|CA
-w1339542499|Quincy Seventh-Day Adventist|39.9329|-120.8938|adventist||East Quincy|CA
-w1339542500|Quincy Community Church|39.9329|-120.8944|nondenom||East Quincy|CA
-w1339542501|Christian Life Fellowship|39.9281|-120.8993|||East Quincy|CA
-w1339542504|Springs of Hope Christian|39.9452|-120.9143|||East Quincy|CA
+w1339542499|Quincy Seventh-Day Adventist|39.9329|-120.8938|adventist|2333 Pine St|East Quincy|CA|95971|(530) 283-3092|http://endtimes.adventistfaith.org/
+w1339542500|Quincy Community Church|39.9329|-120.8944|nondenom|74 Reese St|East Quincy|CA|95971|(530) 616-8487|http://www.quincycommunitychurch.org/
+w1339542501|Christian Life Fellowship|39.9281|-120.8993||317 1st St|East Quincy|CA|95971|(530) 283-0345|http://clfquincy.org/
+w1339542504|Springs of Hope Christian|39.9452|-120.9143||59 Bell Ln|East Quincy|CA|95971|(530) 927-7626|https://www.springsofhopequincy.org/
 w1540389395|Corpus Christi Catholic Church|39.1523|-120.1464|catholic|905 West Lake Boulevard|Tahoe City|CA|96145|(530) 583-4409|https://www.corpuschristi-tahoe.org/
 w1540887450|Holy Family Catholic Church|39.8080|-120.4661|catholic|108 Taylor Avenue|Portola|CA|96122|(530) 832-5006|https://holyfamilyportola.org
-w1542520311|Our Lady of the Lake Catholic Church|39.2403|-120.0273|catholic|8263 Steelhead Avenue|Kings Beach|CA|96143|(530) 587-3595
-w1544590017|Saint Dominic Catholic Church|39.0977|-120.9512|catholic|58 Oak Street|Colfax|CA|95713|(530) 346-2286
-w1544672195|Saint John Catholic Church|39.9373|-120.9419|catholic|170 Lawrence Street|Quincy|CA|95971|(530) 283-0890
-w173537097|Pioneer Union Church|39.1761|-120.8583||30930 Gold Run Road|Colfax|CA
+w1542520311|Our Lady of the Lake Catholic Church|39.2403|-120.0273|catholic|8263 Steelhead Avenue|Kings Beach|CA|96143|(530) 587-3595|http://www.assumptiontruckee.com
+w1544590017|Saint Dominic Catholic Church|39.0977|-120.9512|catholic|58 Oak Street|Colfax|CA|95713|(530) 346-2286|https://www.scd.org/parish/st-dominic-parish-colfax
+w1544672195|Saint John Catholic Church|39.9373|-120.9419|catholic|170 Lawrence Street|Quincy|CA|95971|(530) 283-0890|http://www.stjohnsstanthonys.com/
+w173537097|Pioneer Union Church|39.1761|-120.8583||30930 Gold Run Road|Colfax|CA|95717|(530) 388-5575|http://pioneerunionchurch.org
 w182765937|Immaculate Conception Catholic Church|39.5613|-120.8285|catholic|207 Sunnyside Drive|Downieville|CA|95624|(530) 289-3102
 w182766062|Downieville United Methodist|39.5590|-120.8273|methodist||Downieville|CA
 w187059221|Community Church|39.1977|-120.2385|nondenom||Olympic Valley|CA
 w265487993|Holy Rosary Catholic Church|39.6786|-120.2454|catholic|614 4th Street|Loyalton|CA|96118
-w265640731|Assembly of God|39.6759|-120.2399|pentecostal||Loyalton|CA|96118
-w275992527|Community Church of Loyalton|39.6752|-120.2426|nondenom||Loyalton|CA|96118
+w265640731|Assembly of God|39.6759|-120.2399|pentecostal|803 E Main St|Loyalton|CA|96118|(530) 993-0709|https://pogoplug.com/s/p2buKKnFRhQ/
+w275992527|Community Church of Loyalton|39.6752|-120.2426|nondenom|601 Lewis Ave|Loyalton|CA|96118|(530) 993-4411|http://communitychurchofloyalton.org/
 w460241686|Assumption of the Blessed Virgin Mary Catholic Church|39.3468|-120.1760|catholic|10930 Alder Drive|Truckee|CA|96161|(530) 587-3595|https://assumptiontruckee.com/
 w646779006|Foresthill Memorial Chapel|39.0214|-120.8183|||Foresthill|CA
-w945237080|Community United Methodist Church|39.9354|-120.9442|methodist||Quincy|CA
+w945237080|Community United Methodist Church|39.9354|-120.9442|methodist|282 Jackson St|Quincy|CA|95971|(530) 283-1740|http://www.quincymethodist.org/
 w997294705|Dutch Flat United Methodist Church|39.2051|-120.8370|methodist|Stockton Street|Grass Valley|CA

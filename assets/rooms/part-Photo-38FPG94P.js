@@ -1,0 +1,2 @@
+b4lGive("part-Photo-38FPG94P.js",function(require,module,exports){const e=require("./part-host-BM0S4IxO.js");var t=e.lt(`<img/>`);function n(n,r){e.Lt(r,!0);let i=e.jt(``);e.xt(()=>{e.a.kept(r.id).then(t=>{t&&e.At(i,URL.createObjectURL(t),!0)}).catch(()=>{})}),e.N(()=>URL.revokeObjectURL(e.gt(i)));var a=e.ct(),o=e.wt(a),s=n=>{var a=t();e.bt(()=>{e.H(a,`src`,e.gt(i)),e.H(a,`alt`,r.alt)}),e.st(n,a)};e.rt(o,t=>{e.gt(i)&&t(s)}),e.st(n,a),e.It()}Object.defineProperty(exports,"t",{enumerable:!0,get:function(){return n}});
+});

@@ -1,14 +1,14 @@
 n10014282493|Montesoma Baptist Church|35.6157|-96.2645|baptist||Bristow|OK
-n10154900134|Paden Free Will Baptist Church|35.5058|-96.5994|baptist||Paden|OK
+n10154900134|Paden Free Will Baptist Church|35.5058|-96.5994|baptist|360030 US-62|Paden|OK|74860|(405) 932-5105
 n10154900135|Paden Holiness Tabernacle|35.5057|-96.5978|pentecostal||Paden|OK
 n10154900136|Calvary Menonite Church|35.5027|-96.6009|||Paden|OK
-n10154901208|Paden Holiness Church|35.5086|-96.5681|pentecostal||Paden|OK
+n10154901208|Paden Holiness Church|35.5086|-96.5681|pentecostal|601 S Main St|Paden|OK|74860|(405) 567-7596
 n10154901209|Midway Church of Christ|35.5080|-96.5662|churchofchrist||Paden|OK
-n10154901211|People of Truth Church|35.5075|-96.5650|||Paden|OK
+n10154901211|People of Truth Church|35.5075|-96.5650||705 S Cedar St|Paden|OK|74860|(405) 932-4583|http://www.tpot.org/
 n10154905522|Paden Church of Christ|35.5049|-96.5674|churchofchrist||Paden|OK
-n10154905557|Paden First Baptist Church|35.5066|-96.5700|baptist||Paden|OK
-n12431522959|Praise Fellowship Church|35.9963|-96.1126|||Sapulpa|OK
-n13915245879|House of Refuge|35.9799|-96.1139|||Sapulpa|OK
+n10154905557|Paden First Baptist Church|35.5066|-96.5700|baptist|800 S Elm St|Paden|OK|74860|(405) 932-4272|http://www.fbcpaden.org
+n12431522959|Praise Fellowship Church|35.9963|-96.1126||201 S Water St|Sapulpa|OK|74066|(918) 224-3988|http://praisefellowshipsapulpa.net/
+n13915245879|House of Refuge|35.9799|-96.1139||1606 S Main St|Sapulpa|OK|74066|(918) 973-4035
 n13915304940|Fallen Less Church|35.9444|-96.0332|||Glenpool|OK
 n3307312194|Cedar Ridge Christian Church|35.9732|-96.1197||2102 South Hickory Street|Sapulpa|OK|74066|(918) 254-0621|https://cedarridgecc.com/
 n357385126|AME Church|35.5812|-96.4406|methodist||Boley|OK
@@ -22,7 +22,7 @@ n357385587|Aztec Church|35.4637|-96.0747|||Henryetta|OK
 n357385802|Beacon Light Church|35.7259|-96.3486|||Bristow|OK
 n357386245|Bethel Church|35.7320|-96.3875|||Bristow|OK
 n357386393|Big Springs Church|35.1743|-96.2472|||Wetumka|OK
-n357387539|Burnett Mission Church|35.5809|-96.5653|||Paden|OK
+n357387539|Burnett Mission Church|35.5809|-96.5653|pentecostal|98195 N 3620 Rd|Paden|OK|74860|(405) 932-4511
 n357387647|Butner Church|35.2573|-96.4595|||Wewoka|OK
 n357388431|Cedar River Church|35.0445|-96.4081|||Holdenville|OK
 n357389165|Claytons Chapel|35.5515|-96.4467|||Boley|OK
@@ -32,42 +32,43 @@ n357390947|Durant Church|35.5515|-96.1594|||Okmulgee|OK
 n357392030|Eufaula Cedar Creek Church|35.0356|-96.7459|||Konawa|OK
 n357392312|Fairview Church|35.1673|-96.8789|||Shawnee|OK
 n357392315|Fairview Church|35.1709|-96.3008|||Holdenville|OK
-n357392335|Fairview Church|35.3337|-96.7984|||Shawnee|OK
+n357392335|Fairview Church|35.3337|-96.7984|baptist|48502 OK-3E|Shawnee|OK|74840|(405) 273-8790|https://fairview-baptist.com/
 n357392486|Ferguson Church|35.2709|-96.5997|||Seminole|OK
 n357392708|Forest Church|35.5945|-96.8920|||Chandler|OK
 n357392919|Free Methodist Church|35.9278|-96.9623|methodist||Tryon|OK
 n357393379|Good Will Church|35.5137|-96.3700|||Boley|OK
 n357393561|Grant Chapel|35.6176|-96.4783|||Boley|OK
-n357393632|Greater Mount Hermon Church|35.7076|-96.3858|||Bristow|OK
+n357393632|Greater Mount Hermon Church|35.7076|-96.3858|baptist|31387 S Highway 48|Bristow|OK|74010|(918) 367-2884
 n357393636|Greater Mount Zion Church|35.7118|-96.1394|||Beggs|OK
 n357393670|Green Leaf Church|35.4178|-96.3535|||Okemah|OK
-n357393859|Gypsy Church|35.7262|-96.4595|||Bristow|OK
+n357393859|Gypsy Church|35.7262|-96.4595|pentecostal|29898 S 417th West Ave|Bristow|OK|74028|(918) 324-5667
 n357393970|Haney Church|35.3337|-96.6181|||Seminole|OK
-n357394222|Harvey Road Church|35.2379|-96.6522|||Seminole|OK
+n357394222|Harvey Road Church|35.2379|-96.6522|baptist|1620 N Harvey Rd|Seminole|OK|74868|(405) 382-1625|http://www.harveyroadbc.org/
 n357394570|Hickory Grove Church|35.0581|-96.2831|||Holdenville|OK
 n357394659|High Spring Church|35.3640|-96.3003|||Okemah|OK
 n357394759|Highway Mission Church|35.6095|-96.3872|||Boley|OK
 n357394822|Hilltop Church|35.3181|-96.8003|||Shawnee|OK
-n357394825|Hilltop Baptist Church|35.3617|-96.8664|baptist||Shawnee|OK
+n357394825|Hilltop Baptist Church|35.3617|-96.8664|baptist|44500 E MacArthur St|Shawnee|OK|74804|(405) 585-6628|https://hilltopshawnee.com/
 n357394838|Hitchita Church|35.3548|-96.5825|||Seminole|OK
 n357394934|Honey Creek Church|35.5495|-96.0525|||Okmulgee|OK
 n357395044|Hortons Chapel|35.5653|-96.9725|||Meeker|OK
 n357395125|Hulsey Church|35.0573|-96.3264|||Holdenville|OK
-n357395210|Immanuel Church|35.8839|-96.7341|||Cushing|OK
-n357395581|Jarvis Church|35.2904|-96.7367|||Seminole|OK
+n357395210|Immanuel Church|35.8839|-96.7341|lutheran|352025 E 780 Rd|Cushing|OK|74023|(918) 225-3468
+n357395581|Jarvis Church|35.2904|-96.7367||11892 OK-3E|Seminole|OK|74840||https://churches-and-cemeteries.com/pages/1094180.html
 n357395802|June Rose Church|35.9159|-96.1192|||Kiefer|OK
-n357395830|Kaney Chapel|35.1473|-96.6089|||Bowlegs|OK
+n357395830|Kaney Chapel|35.1473|-96.6089|methodist|35947 Highway 59 E|Bowlegs|OK|74884|(405) 618-0599
 n357396432|Land Mark Church|35.7748|-96.2983|||Bristow|OK
 n357396760|Lima Highway Church|35.1870|-96.5945|||Seminole|OK
 n357396957|Little Church|35.3487|-96.6553|||Seminole|OK
 n357396968|Little Creek Church|35.6828|-96.5122|||Stroud|OK
 n357397073|Little Zion Church|35.6520|-96.7700|||Davenport|OK
 n357397216|Lone Star Church|35.2390|-96.1506|||Wetumka|OK
-n357397661|Many Springs Church|35.0270|-96.3581|||Holdenville|OK
+n357397623|Mammoth Church|35.5362|-97.0000|||Shawnee|OK
+n357397661|Many Springs Church|35.0270|-96.3581|baptist|7375 E 137 Rd|Holdenville|OK|74848
 n357397992|McConnell Memorial Church|35.4776|-96.8059|||Shawnee|OK
-n357398223|Mekusukey Church|35.1873|-96.6700|||Seminole|OK
+n357398223|Mekusukey Church|35.1873|-96.6700||12612 Old State Hwy 99|Seminole|OK|74868
 n357398402|Middle Creek Church|35.0876|-96.4578|||Holdenville|OK
-n357398458|Midway Church|35.0873|-96.4939|||Wewoka|OK
+n357398458|Midway Church|35.0873|-96.4939|baptist|13296 OK-56|Wewoka|OK|74884
 n357398474|Midway Church|35.2864|-96.9288|||Shawnee|OK
 n357398512|Mill Creek Church|35.0145|-96.5306|||Holdenville|OK
 n357398602|Mission Home Church|35.2023|-96.4761|||Wewoka|OK
@@ -77,9 +78,9 @@ n357399536|New Hope Church|35.2454|-96.3167|||Wetumka|OK
 n357399553|New Hope Church|35.5804|-96.4583|||Boley|OK
 n357399702|Newhope Church|35.2759|-96.9929|||Shawnee|OK
 n357399802|North Fork Church|35.3551|-96.2106|||Weleetka|OK
-n357399888|Northwest Church|35.6687|-96.0075|||Okmulgee|OK
+n357399888|Northwest Church|35.6687|-96.0075||10460 Smith Rd|Okmulgee|OK|74447|(918) 756-0832|http://www.northwestbaptist.com/
 n357399930|Nuyaka Mission Church|35.5370|-96.1864|||Henryetta|OK
-n357400015|Oak Grove Church|35.9845|-96.6435|||Drumright|OK
+n357400015|Oak Grove Church|35.9845|-96.6435|baptist|420 N Oak Grove Rd|Drumright|OK|74023|(918) 352-3174|http://www.og.church/
 n357400021|Oak Grove Church|35.6673|-96.2283|||Bristow|OK
 n357400160|Oakgrove Church|35.0579|-96.8999|||Asher|OK
 n357400408|Olintine Church|35.9584|-96.1322|||Sapulpa|OK
@@ -93,21 +94,21 @@ n357401849|Pilgrims Rest Church|35.2176|-96.4672|||Wewoka|OK
 n357402060|Pleasant Grove Church|35.2323|-96.4908|||Wewoka|OK
 n357402122|Pleasant Hill Church|35.4629|-96.5114|||Boley|OK
 n357402129|Pleasant Hill Church|35.6218|-96.1753|||Okmulgee|OK
-n357402142|Pleasant Home Church|35.4342|-96.7356|||Prague|OK
+n357402142|Pleasant Home Church|35.4342|-96.7356|baptist|51960 Moccasin Trail Rd|Prague|OK|74864|(405) 432-9228
 n357402172|Pleasant Ridge Church|35.1598|-96.2042|||Wetumka|OK
 n357402182|Pleasant Ridge Church|35.3470|-96.5295|||Cromwell|OK
 n357402590|Prairie Spring Church|35.4498|-96.3711|||Okemah|OK
 n357402757|Quarsarty Church|35.3126|-96.4420|||Cromwell|OK
 n357403041|Reformed Church|35.2234|-96.5333|reformed||Wewoka|OK
-n357403346|Rock Creek Church|35.3045|-96.8614|||Shawnee|OK
+n357403346|Rock Creek Church|35.3045|-96.8614|baptist|44900 Hardesty Rd|Shawnee|OK|74801|(405) 273-7508|http://www.rockcreekbaptistchurch.com/
 n357403937|Saint Emmanuel Church|35.4795|-96.4420|||Boley|OK
-n357403985|Saint Johns Church|35.9305|-96.1185|||Kiefer|OK
+n357403985|Saint Johns Church|35.9305|-96.1185|baptist|11259 W 161st St S|Kiefer|OK|74066|(918) 313-0354
 n357404102|Saint Paul Church|35.5645|-96.9095|||Meeker|OK
 n357404192|Salt Creek Church|35.2023|-96.3706|||Wewoka|OK
 n357404195|Salt Creek Church|35.3776|-96.1778|||Weleetka|OK
 n357404198|Salt Creek Church|35.2865|-96.2464|||Wetumka|OK
 n357404242|Sand Creek Church|35.1152|-96.5171|||Wewoka|OK
-n357404245|Sand Creek Church|35.2540|-96.1506|||Wetumka|OK
+n357404245|Sand Creek Church|35.2540|-96.1506|baptist|2151 N 3855 Rd|Wetumka|OK|74883
 n357404366|Schoolton Chapel|35.4073|-96.4658|||Cromwell|OK
 n357404384|Scipio Church|35.1776|-96.5822|||Wewoka|OK
 n357404721|Shiloh Church|35.0729|-96.2736|||Holdenville|OK
@@ -123,78 +124,78 @@ n357406362|Thewarley Church|35.1301|-96.2200|||Lamar|OK
 n357406369|Thewarle Church|35.2904|-96.0014|baptist||Dustin|OK
 n357406374|Thlopthlocco Church|35.3187|-96.2825|||Wetumka|OK
 n357406401|Thomas Town Church|35.0148|-96.5539|||Holdenville|OK
-n357406678|Trinity Church|35.1942|-96.6700|||Seminole|OK
+n357406678|Trinity Church|35.1942|-96.6700|baptist|12554 Old State Hwy 99|Seminole|OK|74868|(405) 382-2765|http://trinityseminole.com/
 n357406713|Tuckabatchee Church|35.1690|-96.3714|||Holdenville|OK
 n357406739|Tulmochusse Church|35.0540|-96.1217|||Lamar|OK
-n357406878|Twin Oak Church|35.3023|-96.6361|||Seminole|OK
+n357406878|Twin Oak Church|35.3023|-96.6361|baptist|11817 NS 3580 Rd|Seminole|OK|74868|(405) 382-1412
 n357406980|Union Church|35.7965|-96.8847|||Chandler|OK
 n357407121|Unity Church|35.1595|-96.2833|||Holdenville|OK
 n357407212|Vanzant Church|35.4281|-96.6000|||Paden|OK
 n357407241|Varnum Church|35.2904|-96.6895|||Seminole|OK
 n357408177|Wetumka Church|35.2179|-96.2339|||Wetumka|OK
-n357408187|Wewoka Church|35.1743|-96.3528|||Holdenville|OK
-n357460269|Cooper Chapel AME Church|35.8381|-96.3875|methodist||Bristow|OK
+n357408187|Wewoka Church|35.1743|-96.3528|methodist|7402 E 127 Rd|Holdenville|OK|74848
+n357460269|Cooper Chapel AME Church|35.8381|-96.3875|methodist|600 N Chestnut St|Bristow|OK|74010|(918) 367-6467
 n357460272|Advent Christian Church|35.8285|-96.3876|||Bristow|OK
 n357460276|First Free Will Baptist Church|35.8312|-96.3875|baptist||Bristow|OK
-n357460280|First United Methodist Church|35.8337|-96.3878|methodist||Bristow|OK
-n357460283|Bristow Christian Center|35.8256|-96.3911|||Bristow|OK
-n357460286|Bristow Presbyterian Church|35.8329|-96.3936|presbyterian||Bristow|OK
-n357460295|First Baptist Church|35.8329|-96.3878|baptist||Bristow|OK
-n357460298|First Christian Church|35.8334|-96.3936|disciples||Bristow|OK
-n357460301|First Church of God|35.8304|-96.3892|pentecostal||Bristow|OK
-n357460304|Pilgrim Baptist Church|35.8298|-96.3853|baptist||Bristow|OK
-n357460309|Saint Joseph Catholic Church|35.8351|-96.3936|catholic||Bristow|OK
-n357460580|First Baptist Church|35.7103|-96.8922|baptist||Chandler|OK
+n357460280|First United Methodist Church|35.8337|-96.3878|methodist|7th &|Bristow|OK|74010|(918) 367-3227|http://www.okumc.org/churches/detail/2601
+n357460283|Bristow Christian Center|35.8256|-96.3911|pentecostal|909 S Main St|Bristow|OK|74010|(918) 367-9226|https://www.bristownews.com
+n357460286|Bristow Presbyterian Church|35.8329|-96.3936|presbyterian|200 W 6th Ave|Bristow|OK|74010|(918) 367-3294
+n357460295|First Baptist Church|35.8329|-96.3878|baptist|226 E 6th Ave|Bristow|OK|74010|(918) 367-3351|http://www.fbcbristow.com/
+n357460298|First Christian Church|35.8334|-96.3936|disciples|201 W 6th Ave|Bristow|OK|74010|(918) 367-2642|https://thefirstchristianchurch.com
+n357460301|First Church of God|35.8304|-96.3892|pentecostal|320 S Walnut St|Bristow|OK|74010|(918) 367-2664|http://www.easytithe.com/dl/
+n357460304|Pilgrim Baptist Church|35.8298|-96.3853|baptist|416 S Hickory St|Bristow|OK|74010|(918) 367-6471
+n357460309|Saint Joseph Catholic Church|35.8351|-96.3936|catholic|302 N Elm St|Bristow|OK|74010|(918) 446-8124
+n357460580|First Baptist Church|35.7103|-96.8922|baptist|912 W 1st St|Chandler|OK|74834|(405) 258-0175|http://firstbaptistchandler.org/
 n357460584|First Church-Christ Scientist|35.7101|-96.8759|||Chandler|OK
-n357460590|United Methodist Church|35.7007|-96.8816|methodist||Chandler|OK
+n357460590|United Methodist Church|35.7007|-96.8816|methodist|122 W 10th St|Chandler|OK|74834|(405) 258-1440|http://ourfumc.org/
 n357461195|Cimarron Baptist Association|35.9853|-96.7539|baptist||Cushing|OK
-n357461199|Cushing Christian Church|35.9781|-96.7497|||Cushing|OK
-n357461201|First Assembly of God|35.9840|-96.7681|pentecostal||Cushing|OK
+n357461199|Cushing Christian Church|35.9781|-96.7497||302 S Linwood Ave|Cushing|OK|74023|(918) 225-5638|http://www.cushingchristianchurch.com
+n357461201|First Assembly of God|35.9840|-96.7681|pentecostal|504 E Walnut St|Cushing|OK|74023|(918) 225-1223
 n357461203|First Baptist Church-Southern|35.9812|-96.7689|baptist||Cushing|OK
-n357461205|First Christian Church|35.9812|-96.7703|disciples||Cushing|OK
-n357461210|Presbyterian Church|35.9809|-96.7703|presbyterian||Cushing|OK
-n357461213|First Church of God|35.9842|-96.7709|pentecostal||Cushing|OK
+n357461205|First Christian Church|35.9812|-96.7703|disciples|300 E Moses St|Cushing|OK|74023|(918) 225-4484|http://roseburgfcc.org/
+n357461210|Presbyterian Church|35.9809|-96.7703|presbyterian|301 E Moses St|Cushing|OK|74023|(918) 225-0626|http://www.peoriapresbyterianchurch.org
+n357461213|First Church of God|35.9842|-96.7709|pentecostal||Cushing|OK|74023|(918) 225-3324
 n357461217|First Free Will Baptist Church|35.9853|-96.7547|baptist||Cushing|OK
-n357461221|First United Methodist Church|35.9720|-96.7678|methodist||Cushing|OK
-n357461225|Full Gospel Assembly of God|35.9992|-96.7675|pentecostal||Cushing|OK
-n357461233|Lutheran Church-Our Redeemer|35.9795|-96.7634|lutheran||Cushing|OK
+n357461221|First United Methodist Church|35.9720|-96.7678|methodist|930 S Little Ave|Cushing|OK|74023|(918) 225-5683|https://app.easytithe.com/App/Form/54a9b2b7-5aa2-4bb2-aa3c-abf502f89a0c
+n357461225|Full Gospel Assembly of God|35.9992|-96.7675|pentecostal|2010 N Little Ave|Cushing|OK|74023|(405) 588-8778|http://www.lifelineassembly.org/
+n357461233|Lutheran Church-Our Redeemer|35.9795|-96.7634|lutheran|730 E Cherry St|Cushing|OK|74023|(918) 225-4646|http://www.ourredeemersandiego.com
 n357461236|New Life Christian Center|35.9792|-96.7692|||Cushing|OK
-n357461240|Oak Street Baptist Church|35.9823|-96.7489|baptist||Cushing|OK
-n357461246|Saints Peter and Paul Catholic Church|35.9809|-96.7692|catholic||Cushing|OK
-n357461252|United Pentecostal Church|35.9826|-96.7484|pentecostal||Cushing|OK
+n357461240|Oak Street Baptist Church|35.9823|-96.7489|baptist|1442 E Oak St|Cushing|OK|74023|(918) 225-4311|http://www.oakstreetchurch.com
+n357461246|Saints Peter and Paul Catholic Church|35.9809|-96.7692|catholic||Cushing|OK|74023|(918) 225-0644|http://dioceseoftulsa.org
+n357461252|United Pentecostal Church|35.9826|-96.7484|pentecostal|1428 E Oak St|Cushing|OK|74023|(918) 225-0680|http://www.cushingupc.com/
 n357461498|East Side Presbyterian Church|35.9923|-96.3697|presbyterian||Bristow|OK
 n357463556|First Christian Church|35.3379|-96.1386|disciples||Weleetka|OK
 n357463571|Christian Church|35.2373|-96.2411|||Wetumka|OK
 n357463575|Church of Christ|35.2340|-96.2420|churchofchrist||Wetumka|OK
-n357463579|Saint Joseph Baptist Church|35.1565|-96.5000|baptist||Wewoka|OK
-n357463583|First Assembly of God Church|35.1456|-96.4936|pentecostal||Wewoka|OK
-n357463587|First Baptist Church|35.1565|-96.4936|baptist||Wewoka|OK
+n357463579|Saint Joseph Baptist Church|35.1565|-96.5000|baptist|501 W 1st St|Wewoka|OK|74884|(405) 257-3608|http://stjosephbaptistchurch.org
+n357463583|First Assembly of God Church|35.1456|-96.4936|pentecostal|1301 S Mekusukey Ave|Wewoka|OK|74884|(405) 257-5112|http://www.ag.org
+n357463587|First Baptist Church|35.1565|-96.4936|baptist|301 S Mekusukey Ave|Wewoka|OK|74884|(405) 257-5438|http://www.fbcwewoka.org/
 n357463591|First Christian Church|35.1548|-96.4956|disciples||Wewoka|OK
-n357463596|New Life Church|35.1473|-96.4928|||Wewoka|OK
+n357463596|New Life Church|35.1473|-96.4928||121 W 12th St|Wewoka|OK|74884|(405) 257-3537
 n357463613|First United Methodist Church|35.1578|-96.4859|methodist||Wewoka|OK
-n357465389|First Baptist Church|35.0840|-96.3997|baptist||Holdenville|OK
+n357465389|First Baptist Church|35.0840|-96.3997|baptist|324 N Broadway St|Holdenville|OK|74848|(405) 379-6606|http://www.fbcholdenville.com/
 n357465392|First Christian Church|35.0843|-96.3983|disciples||Holdenville|OK
-n357465394|First Church of God|35.0782|-96.3969|pentecostal||Holdenville|OK
-n357465399|United Pentecostal Church|35.0804|-96.3995|pentecostal||Holdenville|OK
+n357465394|First Church of God|35.0782|-96.3969|pentecostal|624 E Main St|Holdenville|OK|74848|(405) 379-3773|http://www.fhchurchofgod.org
+n357465399|United Pentecostal Church|35.0804|-96.3995|pentecostal|114 W Main St|Holdenville|OK|74848|(405) 712-3199|http://www.upci.org
 n357465556|First Baptist Church|35.9429|-96.2119|baptist||Kellyville|OK
 n357465560|New Life Fellowship Church|35.9423|-96.2133|||Kellyville|OK
-n357471035|Baptist Church of Forest Hills|35.9912|-96.0969|baptist||Sapulpa|OK
-n357471038|Bible Baptist Church|35.9965|-96.1072|baptist||Sapulpa|OK
+n357471035|Baptist Church of Forest Hills|35.9912|-96.0969|baptist|702 S Adams St|Sapulpa|OK|74066|(918) 224-2216|https://www.foresthbc.org/
+n357471038|Bible Baptist Church|35.9965|-96.1072|baptist||Sapulpa|OK||(918) 224-0715|http://www.bbcok.org/
 n357471045|Christian Renewal Church|35.9926|-96.1114|||Sapulpa|OK
-n357471047|Church of Christ|35.9976|-96.1075|churchofchrist||Sapulpa|OK
+n357471047|Church of Christ|35.9976|-96.1075|churchofchrist|101 S Walnut St|Sapulpa|OK|74066|(918) 224-2024|http://sapulpachurchofchrist.org/
 n357471056|Emmanuel Baptist Church|35.9951|-96.0956|baptist||Sapulpa|OK
-n357471063|First Baptist Church of Sapulpa|35.9968|-96.1106|baptist||Sapulpa|OK
-n357471065|First Presbyterian Church|35.9973|-96.1086|presbyterian||Sapulpa|OK
-n357471068|First United Methodist Church|35.9890|-96.0916|methodist||Sapulpa|OK
+n357471063|First Baptist Church of Sapulpa|35.9968|-96.1106|baptist|200 S Elm St|Sapulpa|OK|74066|(918) 224-4100|https://first-baptist-church-sapulpa.churchcenter.com/registrations/events/3987309
+n357471065|First Presbyterian Church|35.9973|-96.1086|presbyterian|111 S Oak St|Sapulpa|OK|74066|(918) 224-1022|http://www.fpcsapulpa.org
+n357471068|First United Methodist Church|35.9890|-96.0916|methodist|1401 E Taft Ave|Sapulpa|OK|74066|(918) 224-3006|http://www.sapulpafumc.org/
 n357471072|Full Gospel Baptist Church|35.9968|-96.1086|baptist||Sapulpa|OK
 n357471084|Harvest Chapel|35.9923|-96.1125|||Sapulpa|OK
 n357471088|Lighthouse Fellowship Church|35.9818|-96.1128|||Sapulpa|OK
-n357471090|Linden Street Christian Church|35.9976|-96.1022|||Sapulpa|OK
-n357471123|Sacred Heart Church|35.9906|-96.0886|catholic||Sapulpa|OK
+n357471090|Linden Street Christian Church|35.9976|-96.1022||919 E Lee Ave|Sapulpa|OK|74066|(918) 284-4820
+n357471123|Sacred Heart Church|35.9906|-96.0886|catholic|1777 E Grayson Ave|Sapulpa|OK|74066|(918) 224-0944|http://www.sacredheartsapulpa.com/
 n357471133|South Heights Baptist Church|35.9785|-96.1127|baptist|23 East Wells Boulevard|Sapulpa|OK|74066|(918) 224-1924|https://www.southheightsbaptist.com/
 n357471143|Vanguard Ministries Center|35.9976|-96.1086|||Sapulpa|OK
 n357471146|Westside Baptist Church|35.9881|-96.1242|baptist||Sapulpa|OK
-n357471148|Westside Freewill Baptist Church|35.9904|-96.1206|baptist||Sapulpa|OK
+n357471148|Westside Freewill Baptist Church|35.9904|-96.1206|baptist||Sapulpa|OK||(918) 224-7229|http://www.westsidefwb.org/
 n357471190|Church of the Nazarene|35.2323|-96.6817|nazarene||Seminole|OK
 n357471193|First Assembly of God Church|35.2267|-96.6753|pentecostal||Seminole|OK
 n357471197|First Christian Church|35.2295|-96.6784|disciples||Seminole|OK
@@ -202,83 +203,408 @@ n357471200|First Pentecostal Holiness Church|35.2302|-96.6713|pentecostal||Semin
 n357471202|Free Will Baptist Church|35.2315|-96.6906|baptist||Seminole|OK
 n357471267|Calvary Baptist Church|35.3220|-96.9267|baptist||Shawnee|OK
 n357471272|Central Presbyterian Church|35.3340|-96.9250|presbyterian||Shawnee|OK
-n357471276|Church of Christ Lakeview|35.3304|-96.9218|churchofchrist||Shawnee|OK
-n357471282|Church of Christ Northridge|35.3615|-96.8925|churchofchrist||Shawnee|OK
-n357471285|Downtown Pentecostal Church|35.3265|-96.9186|pentecostal||Shawnee|OK
+n357471276|Church of Christ Lakeview|35.3304|-96.9218|churchofchrist|301 N Bell Ave|Shawnee|OK|74801|(405) 273-3065|http://shawneecentralcoc.org/
+n357471282|Church of Christ Northridge|35.3615|-96.8925|churchofchrist||Shawnee|OK||(405) 275-4180|https://northridge.family/
+n357471285|Downtown Pentecostal Church|35.3265|-96.9186|pentecostal|518 E 7th St|Shawnee|OK|74801|(405) 275-1146|https://www.shawneedc.com/
 n357471296|Emmanuel Pentecostal Church|35.3340|-96.9128|pentecostal||Shawnee|OK
-n357471299|First Assembly of God|35.3312|-96.9125|pentecostal||Shawnee|OK
+n357471299|First Assembly of God|35.3312|-96.9125|pentecostal|332 N Harrison Ave|Shawnee|OK|74801
 n357471304|Faith Assembly of God|35.3617|-96.8781|pentecostal||Shawnee|OK
-n357471308|First Christian Church|35.3498|-96.9236|disciples||Shawnee|OK
+n357471308|First Christian Church|35.3498|-96.9236|disciples|1625 N Broadway Ave|Shawnee|OK|74804|(405) 275-1519|http://www.fccshawnee.com/
 n357471318|First Church of the Nazarene|35.3320|-96.9267|nazarene||Shawnee|OK
 n357471322|First Presbyterian School and Church|35.3306|-96.9245|presbyterian||Shawnee|OK
 n357471326|Glad Tidings Assembly of God|35.3331|-96.9320|pentecostal||Shawnee|OK
 n357471329|Immanuel Baptist Church|35.3278|-96.9111|baptist||Shawnee|OK
-n357471333|Liberty Baptist Church|35.3534|-96.9151|baptist||Shawnee|OK
-n357471336|Open Door Church of God|35.3403|-96.9149|pentecostal||Shawnee|OK
-n357471339|Pioneer Baptist Church|35.3217|-96.9311|baptist||Shawnee|OK
-n357471344|Shawnee Seventh Day Adventist|35.3685|-96.9273|adventist||Shawnee|OK
+n357471333|Liberty Baptist Church|35.3534|-96.9151|baptist|711 E Federal St|Shawnee|OK|74804|(405) 273-3022|https://www.libertyshawnee.com/
+n357471336|Open Door Church of God|35.3403|-96.9149|pentecostal|1200 N Tucker Ave|Shawnee|OK|74801|(405) 878-0919|http://www.open-door.tv/
+n357471339|Pioneer Baptist Church|35.3217|-96.9311|baptist|519 W Farrall St|Shawnee|OK|74801|(405) 275-8051|https://pioneer-baptist-church-of-shawnee.hub.biz/
+n357471344|Shawnee Seventh Day Adventist|35.3685|-96.9273|adventist|3800 N Market Ave|Shawnee|OK|74804|(540) 263-2404|https://shawneeok.adventistchurch.org/
 n357471350|Redeemer Lutheran Church|35.3623|-96.8856|lutheran||Shawnee|OK
 n357471359|Spirit Rain Christian Church|35.3278|-96.9195|||Shawnee|OK
 n357471364|Saint John Lutheran Church|35.3387|-96.9272|lutheran||Shawnee|OK
-n357471370|Saint Pauls United Methodist Church|35.3303|-96.9253|methodist||Shawnee|OK
-n357471375|Temple Baptist Church|35.3331|-96.8970|baptist||Shawnee|OK
-n357471379|Trinity Baptist Church|35.3418|-96.9133|baptist||Shawnee|OK
+n357471370|Saint Pauls United Methodist Church|35.3303|-96.9253|methodist|301 N Beard Ave|Shawnee|OK|74801|(405) 273-0982|http://www.ShawneeStPauls.com/
+n357471375|Temple Baptist Church|35.3331|-96.8970|baptist||Shawnee|OK||(405) 275-0937|http://tbcshawnee.com/
+n357471379|Trinity Baptist Church|35.3418|-96.9133|baptist|1315 N McKinley Ave|Shawnee|OK|74801|(405) 273-4319|http://trinityshawnee.org/
 n357471385|Trinity United Methodist Church|35.3234|-96.9261|methodist||Shawnee|OK
-n357471390|Union Missionary Baptist Church|35.3217|-96.9222|baptist||Shawnee|OK
+n357471390|Union Missionary Baptist Church|35.3217|-96.9222|baptist|123 E Farrall St|Shawnee|OK|74801|(405) 273-0931|http://unionmissionarybaptist.org/
 n357471397|United Pentecostal Church|35.3476|-96.9042|pentecostal||Shawnee|OK
 n357471402|Wallace Avenue Baptist Church|35.3387|-96.9331|baptist||Shawnee|OK
-n357471408|Wesley United Methodist Church|35.3476|-96.9181|methodist||Shawnee|OK
+n357471408|Wesley United Methodist Church|35.3476|-96.9181|methodist|302 E Independence St|Shawnee|OK|74804|(405) 275-1556|http://www.wesleyumcshawnee.org/
 n357471809|Chapel of Faith Church|35.7515|-96.6606|||Stroud|OK
-n357471815|First Baptist Church|35.7503|-96.6572|baptist||Stroud|OK
-n357471817|First Christian Church|35.7498|-96.6567|disciples||Stroud|OK
-n357471820|Methodist Church|35.7499|-96.6554|methodist||Stroud|OK
+n357471815|First Baptist Church|35.7503|-96.6572|baptist|302 W 4th St|Stroud|OK|74079|(918) 968-2516|http://www.fbcstroud.com/
+n357471817|First Christian Church|35.7498|-96.6567|disciples|323 W 4th St|Stroud|OK|74079|(918) 968-2744|https://fccstroud.org/
+n357471820|Methodist Church|35.7499|-96.6554|methodist|324 N 2nd Ave|Stroud|OK|74079|(918) 968-2732|http://www.stroudfumc.org/
+o10147490518071|First Christian Church|35.9974|-96.1105|disciples|220 E Lee Ave|Sapulpa|OK|74066|(918) 224-1203|http://www.fccsapulpa.com/
+o102866278534496|Calvary Tabernacle|35.8715|-96.0625||114 8th St|Mounds|OK|74047|(918) 497-9354|http://calvarytabmounds.org/
+o103083644233732|First Baptist Church|35.4922|-96.7005|baptist|1500 Bluebell Rd|Prague|OK|74864|(405) 567-9946|http://www.fbcprague.org/
+o104538441177841|Redemption Church Shawnee|35.3263|-96.9188||130 S Oklahoma Ave|Shawnee|OK|74801|(405) 365-4673|http://www.RedemptionChurch.Family/
+o105663377464914|Cornerstone Church - Bristow, Oklahoma|35.8337|-96.3915||114 W 7th St|Bristow|OK|74010|(918) 367-2070|https://www.cag.org/bristow
+o105734091782530|Kellyville FBC Kids|35.9424|-96.2132|baptist|306 E Camden St|Kellyville|OK|74039|(918) 247-6705|http://www.kellyvillefirst.com/
+o105994875066718|Oak Grove Full Gospel Church|35.2593|-96.9307|pentecostal|216 N Rangeline St|Tecumseh|OK|74873|(405) 598-6825|https://tecumsehholiness.square.site/
+o107610189731547|Lighthouse Tabernacle Church|35.2458|-96.6930|pentecostal|1717 W Wrangler Blvd|Seminole|OK|74868|(405) 640-0031|http://www.churchfinder.com/churches/ok/seminole/lighthouse-tabernacle
+o108138114807525|Cornerstone Missionary Baptist Church|35.1520|-96.4918|baptist|701 S Wewoka Ave|Wewoka|OK|74884|(405) 257-6960|http://www.churchomania.com/church/210633779038220/Cornerstone
+o108216294380411|Faith Baptist Church|35.7873|-96.2639|baptist||Bristow|OK|74010|(918) 227-0711|http://www.claremorefaith.com
+o110686620443535|Shamrock Baptist Church|35.9121|-96.5825|baptist|416 N Cork Ave|Shamrock|OK|74068|(918) 352-9825|https://www.paypal.com/cgi-bin/webscr
+o111722895415632|King of Kings Lutheran Church|35.9425|-96.0079|lutheran|15251 S Broadway St|Glenpool|OK|74033|(918) 291-2005|http://www.kingofkingsok.org/
+o112885512154732|Depew Church of God|35.8013|-96.5082|pentecostal|6th and Pate|Depew|OK|74028|(918) 202-9035
+o115408670396307|Tri-County Church of Christ|35.9861|-96.7414|churchofchrist|1802 E Main St|Cushing|OK|74023|(918) 285-1975|https://tricountychurchorg.wordpress.com
+o115669154959976|Kendrick Community Church|35.7863|-96.7780|nondenom|840702 N 1st St|Stroud|OK|74079|(918) 368-2321
+o116463663025788|Tookparfka Baptist Church|35.0000|-96.1919|baptist|8308 E 139 Rd|Calvin|OK|74531
+o11694453274740|The Church Of God Of The Firstborn Shawnee, Ok|35.3333|-96.9158|pentecostal|531 N Pennsylvania Ave|Shawnee|OK|74801|(806) 363-4337|http://thechurchofgodofthefirstborn.net/
+o118325175325152|First Christian Church|35.7042|-96.8806|disciples|614 Manvel Ave|Chandler|OK|74834|(405) 258-0483|https://fccchandlerok.com
+o119111984909662|Living Love Christian Center|35.3395|-96.9393||1000 N Kennedy Ave|Shawnee|OK|74801|(405) 273-1130|http://www.livinglovechurch.com
+o119743171948772|Tryon Christian Union Church|35.8709|-96.9624||1 E Cherry Ave|Tryon|OK|74875|(918) 374-2743
+o120766727670265|Healing Branches Church|35.2257|-96.6700||309 N 2nd St|Seminole|OK|74868|(405) 584-1085
+o120912937992473|New Life International Worship Center|35.8369|-96.3863||325 E 10th Ave|Bristow|OK|74010|(918) 367-5683|http://www.nliwc.com
+o120931632315563|Happy Acres Cowboy Church|35.9288|-96.0707||5270 W. 171st St. S|Kiefer|OK|74041|(918) 237-0871|http://www.happyacrescowboychurch.org/
+o12124051527736|Methodist Parsonage|35.9728|-96.7561|methodist|1108 E 8th St|Cushing|OK|74023|(918) 225-3313
+o121458132388250|Free Will Baptist Church|35.9907|-96.5997|baptist|309 N Ohio Ave|Drumright|OK|74030|(918) 352-2666|http://www.okfwb.org/
+o121576866647962|Extreme Worship and Outreach Center|35.9530|-96.0074||14699 S Birch St|Glenpool|OK|74033|(918) 322-5255
+o12418822467053|United Pentecostal Church of Chandler, OK|35.7212|-96.8675|pentecostal|1203 N Turner Rd|Chandler|OK|74834|(405) 258-6602|http://www.upichandlerok.webs.com/
+o124233417319110|Living Waters Tabernacle|35.5057|-96.9260||341197 US-62|Meeker|OK|74855|(405) 279-2653
+o124346014105771|Skyview Baptist Church|35.4332|-96.2912|baptist|714 E Atlanta St|Okemah|OK|74859|(918) 623-2316|http://www.skyviewbaptist.com
+o124346936344377|Crossway Church|35.9858|-96.7532||1214 E North St|Cushing|OK|74023|(918) 223-5749
+o126254893303939|Johnson Church of God|35.4054|-96.8365|pentecostal|46209 Garretts Lake Rd|Shawnee|OK|74804|(405) 275-9118|http://www.johnsonchurchofgod.com
+o126381503872695|Grace Christian Church of Bristow|35.7503|-96.3521||28450 S 321st West Ave|Bristow|OK|74010|(918) 367-3934
+o126658454180221|Apehkv Fellowship Church|35.4315|-96.3067||36864 EW 110 Rd|Okemah|OK|74859|(405) 765-8196
+o127002342004074|Living Word Church|35.3686|-96.9289||3831 N Kickapoo Ave|Shawnee|OK|74804|(405) 275-7240|http://www.livingwordshawnee.org/
+o127008746397789|Mission Home Missionary Baptist Church|35.1987|-96.4814|baptist|12531 OK-56|Wewoka|OK|74884|(405) 257-2081|https://www.abaptist.org/
+o127395526690323|Life.Church Shawnee|35.3883|-96.9089||5113 N Harrison St|Shawnee|OK|74804|(405) 695-6600|http://www.life.church/shawnee
+o129224061547239|First United Methodist Church of Seminole|35.2472|-96.6810|methodist|910 W Wrangler Blvd|Seminole|OK|74868|(405) 382-2016|http://seminolefumc.com/
+o1293740289282|Shalom Baptist Church|35.9161|-96.1183|baptist|17061 S Hickory St|Sapulpa|OK|74066|(918) 855-4755
+o13038171403393|Assembly of God|35.4897|-96.6883|pentecostal|13th St &|Prague|OK|74864|(405) 567-4079|http://www.ag.org/
+o130814277134841|Gleaners Holiness Church|35.1447|-96.5023|pentecostal|14th & Bluffview |Wewoka|OK|74884|(405) 257-6703
+o132992515653921|Texas Banner Church of God|35.1187|-96.2479|pentecostal|3075 US-75|Wetumka|OK|74883|(405) 379-7387|http://www.churchofgod.cc
+o133191465356238|Okemah Free Will Baptist Church|35.4204|-96.3156|baptist|1209 W Frontage Rd|Okemah|OK|74859|(918) 623-8650|http://www.okemahfwb.com/
+o134969334217011|Bethel United Pentecostal Church|35.9906|-96.1206|pentecostal|704 S Independence St|Sapulpa|OK|74066|(918) 260-5209
+o135501022313199|The Grafted Church|35.8690|-96.9191||341605 E Highway 105|Tryon|OK|74875|(405) 293-2860|http://www.grafted.faith/
+o138264472614646|Grace community church|35.2530|-96.9266|nondenom|808 E Highland St|Tecumseh|OK|74873|(405) 598-5413
+o138732594538813|Harvest Church|35.8749|-96.0606||1107 Commercial Ave|Mounds|OK|74047|(918) 245-0193|https://harvestchurchok.org/
+o140195756545332|Life In Christ Ministry|35.1619|-96.5225||210 Oklahoma|Wewoka|OK|74884
+o142894785272100|Church of the Nazarene|35.7047|-96.7654|nazarene|116 W 2nd St|Davenport|OK|74026|(918) 377-4185|http://www.nazarene.org
+o143679739010298|Glad Tidings Assembly-God Church|35.2467|-96.6518|pentecostal|1609 E Wrangler Blvd|Seminole|OK|74868|(405) 382-6200
+o143763604075880|Twin Oaks Baptist Church|35.3037|-96.6419|baptist|11725 Ns3580 Rd|Seminole|OK|74868|(405) 382-1412|http://www.twinoaksbaptist.com
+o14409540746123|Open Door Fellowship|35.9886|-96.1080||405 E Taft Ave|Sapulpa|OK|74066|(918) 248-5673|http://www.opendoorfellowship.com
+o144648678367700|Farrall Street Church of Christ|35.3216|-96.9224|churchofchrist|25 E Farrall St|Shawnee|OK|74801|(405) 273-2098|http://www.church-of-christ.org/
+o144685105454896|Community Indian Baptist Church|35.9808|-96.2638|baptist|12664 S 241st W Ave|Sapulpa|OK|74066|(918) 370-7570
+o145814968831327|Bristow Seventh-day Adventist Church|35.8332|-96.3858|adventist|401 E 6th Ave|Bristow|OK|74010|(918) 367-3015|https://bristowok.adventistchurch.org/
+o145852621092450|Assurance Church|35.9073|-96.0650||6570 W 176th St S|Mounds|OK|74047|(918) 827-6229|http://www.assurancechurchok.com/
+o147408905518835|Seminole church of the nazarene|35.2458|-96.6843|nazarene|1227 W Wrangler Blvd|Seminole|OK|74868|(405) 382-1154|http://www.nazarene.org
+o148295993822424|Crossroads Baptist Church|35.7692|-96.0692|baptist|6962 Happy Camp Rd|Beggs|OK|74421|(918) 267-4720|http://www.crossroadsbaptistbeggs.org/
+o14838027645134|Banner Baptist Church|35.0867|-96.2500|baptist||Horntown|OK||(405) 379-2878
+o149530087228650|Broadway Church of Christ|35.9885|-96.6118|churchofchrist|900 W Broadway St|Drumright|OK|74030|(918) 352-2208|https://drumrightchurchofc.wixsite.com/website
+o149801057643951|Big Creek Church of the Brethren|35.9814|-96.8377|mennonite|101 N Brethren Rd|Cushing|OK|74023|(918) 873-2841|http://www.bigcreekchurchofthebrethren.org
+o150104006320497|Open arms of faith|35.3256|-96.9136||201 S McKinley Ave|Shawnee|OK|74801|(405) 275-3943
+o152679118954301|First Christian Church|35.4884|-96.6854|disciples|1120 N Jim Thorpe Blvd|Prague|OK|74864|(405) 567-3953|http://fcclife.me/
+o152949383079445|The Gate|35.9704|-96.7674||1010 S Little Ave|Cushing|OK|74023|(918) 306-2103
+o15583638927429|Davenport First Baptist|35.7042|-96.7693|baptist|625 Sante Fe Road|Davenport|OK|74026|(918) 290-0022|http://www.davenportfbc.net/
+o157509661990877|Crossview Church|35.9833|-96.0182||12205 S Yukon Ave|Glenpool|OK|74033|(918) 321-5818|http://www.crossviewlife.com
+o158078094160713|Freedom House Teen Challenge of Oklahoma|35.9791|-96.1130||1701 S Main St|Sapulpa|OK|74066|(918) 224-3618|http://www.okteenchallenge.com/green-country
+o158265674494970|Faith Baptist Church|35.9862|-96.7449|baptist|1600 E North St|Cushing|OK|74023|(918) 225-1155|http://www.faithbaptistcushing.org/
+o158493651848281|Abiding Grace Tabernacle|35.3231|-96.9258||116 W Forrest St|Shawnee|OK|74801
+o158556426913977|First Assembly of God Church|35.7504|-96.6557|pentecostal|410 N 2nd Ave|Stroud|OK|74079|(918) 968-3053|http://www.ag.org
+o159391147532701|Faithco Church|35.3730|-96.9888||13116 US-177|Shawnee|OK|74804|(405) 275-2988|https://faithco.org/
+o160296497102514|Cedar Street Church of Christ|35.1599|-96.4997|churchofchrist|and|Wewoka|OK|74884|(405) 273-0481
+o160468002873506|Lifegate House|35.9948|-96.1668||11680 S 153rd W Ave|Sapulpa|OK|74066|(918) 512-6273|http://www.LifeGateFreedom.com/
+o160556542104680|Bowlegs First Baptist Church|35.1477|-96.6688|baptist|104 Washington St|Bowlegs|OK|74830|(405) 398-4505|http://Bowlegsfirstbaptist.com/
+o16338287460786|First Baptist Church Pickett|35.9009|-96.1219|baptist|11330 W 181st St S|Sapulpa|OK|74066|(918) 321-9626
+o164281200986401|Emmanual Temple of Praise & Deliverence|35.3913|-96.9929||37406 Westech Rd|Shawnee|OK|74804|(405) 878-0410
+o167940431813938|ASquared Community Outreach Ministries|35.3328|-96.9159||602 E Highland St|Shawnee|OK|74801|(405) 695-8714
+o168487999667330|First Baptist Church South|35.7402|-96.0481|baptist|8150 Highway 16|Beggs|OK|74421|(918) 267-4586|https://giv.li/d5gqm6
+o168571496378173|Kirk Crossing|35.9977|-96.0174||11420 S James Ave|Jenks|OK|74037|(918) 296-7659|http://www.kirkcrossing.com/crossing-kids
+o168950576777211|Last Chance Baptist Church|35.4325|-96.3051|baptist|180 N 1st St|Okemah|OK|74859|(918) 623-1246
+o169293731504111|Davenport Church of Christ|35.7099|-96.7647|churchofchrist|2 6th St|Davenport|OK|74026|(918) 377-2736|http://www.church-of-christ.org
+o169953851101372|New Hope Baptist Church|35.2755|-96.9924|baptist|37496 New Hope Rd|Bethel Acres|OK|74873|(405) 598-6430|http://www.newhopebethel.com/
+o170463826400186|Cornerstone Assembly|35.3314|-96.9107||1000 E 11th St|Shawnee|OK|74801|(405) 997-8576
+o170622989154734|Penn West Baptist Church|35.0893|-96.3851|baptist||Holdenville|OK|74848|(405) 379-5852
+o172028827456980|Indian Nations Baptist Church|35.2264|-96.6702|baptist|125 E Evans Ave|Seminole|OK|74868|(405) 382-4040|https://www.indiannationsbc.org/
+o172919480329847|Calvary Baptist Church|35.4354|-96.3153|baptist|1200 W Columbia St|Okemah|OK|74859|(918) 623-0936|http://www.cbcrew.com
+o173898840662919|Chandler Friends Church|35.7118|-96.8836|quaker|215 N Blaine Ave|Chandler|OK|74834|(405) 258-0722|http://www.chandlerfriendschurch.com/
+o174337457660977|Fireside Church|35.9443|-96.0524||714 Indiana Ave|Kiefer|OK|74041|(918) 321-3833|http://www.firesidekiefer.church/
+o174582645588115|Evangelistic Center Church|35.4368|-96.0027||1612 W Ragan St|Henryetta|OK|74437|(918) 652-3517
+o17505175058175|Downtown Pentecostal Holiness|35.3444|-96.9122|pentecostal|1420 N Harrison Ave|Shawnee|OK|74801|(405) 275-1009|http://www.shawneedphc.org/site
+o176072387589845|Nelson Chapel CME Church|35.3199|-96.9218||717 S Bell Ave|Shawnee|OK|74801|(405) 273-8610
+o178464636679843|Blessed Rock Free Will Baptist Church|35.1470|-96.4938|baptist|1131 S Mekusukey Ave|Wewoka|OK|74884
+o179446450700205|Akasvmkv Baptist Church|35.1554|-96.4912|baptist|400 S Wewoka Ave|Wewoka|OK|74884|(405) 257-6033
+o18078713473802|Carson Baptist Church|35.1670|-96.0888|baptist||Dustin|OK
+o18095242892910|Shrine Of The Infant Jesus Of Prague|35.3845|-96.6712|catholic||Seminole|OK|||https://www.infantprague.org/visit-the-shrine
+o181728568046007|Bethel AME Church|35.6972|-96.8793|methodist|1304 Allison Ave|Chandler|OK|74834|(405) 240-5777
+o182859993518295|The Refuge Kids|35.4321|-96.2981||104 E Broadway St|Okemah|OK|74859|(918) 623-0386|http://www.therefugeokemah.com/
+o183938734223034|Castle Baptist Church|35.4747|-96.3843|baptist|20-26 Broadway St|Castle|OK|74833|(918) 623-7081
+o184535390969292|First Baptist Church of Tryon|35.8717|-96.9625|baptist|112 1st St|Tryon|OK|74875|(918) 374-2496
+o184620180736197|Vic Cowboy Church|35.1305|-96.7766||35329 Ew 1310|Maud|OK|74854|(405) 208-9096
+o185630424083527|Harvest Time Church|35.0865|-96.3916||928 N Gulf St|Holdenville|OK|74848
+o185834564437547|St. Louis First Baptist Church|35.0736|-96.8570|baptist|45274 Highway 59|Asher|OK|74826|(314) 533-8003|https://sites.google.com/view/stlouisfbcok/full-page-embed
+o186148003827036|Faith Lutheran Church|35.3617|-96.9514|lutheran|2015 W MacArthur St|Shawnee|OK|74801|(405) 382-2686
+o186739571904336|First Baptist Church|35.2553|-96.9363|baptist|301 S Broadway St|Tecumseh|OK|74873|(405) 598-3778|https://linktr.ee/fbctecumseh
+o186859133234244|Revive Free Will Baptist Church|35.2587|-96.9302|baptist|121 N Rangeline St|Tecumseh|OK|74873|(405) 598-2233|https://revivefwbc.com/
+o187367116007803|Fellowship Church of The Nazarene|35.8312|-96.3871|nazarene|301 E 4th Ave|Bristow|OK|74010
+o187451549509116|Love Chapel Church|35.2291|-96.6543||216 S Hudson Ave|Wewoka|OK|74884|(405) 257-5822|http://netministries.org/see/churches.exe/ch33900
+o187898560555704|Kellyville Holiness Church|35.9372|-96.2177|pentecostal|728 S Main|Kellyville|OK|74039|(918) 247-4074|http://www.kellyvilleholinesschurch.org/
+o188062608313388|Victory Family Church|35.3324|-96.8938||2301 E Highland St|Shawnee|OK|74801|(405) 679-5588|http://zaap.bio/victoryfamilychurch
+o188074072308033|First Indian Baptist Church of Cushing|35.9844|-96.7571|baptist|1034 E Walnut St|Cushing|OK|74023||http://offthepews.com/
+o188146811052174|Community of Christ|35.2480|-96.7018||2704 Highway 3 N|Seminole|OK|74868|(816) 833-1000|http://www.seminolecommunityofchrist.com/
+o188408040768825|Welcome Tabernacle Free Holiness Church|35.7484|-96.6578|pentecostal|208 N 4th Ave|Stroud|OK|74079|(918) 285-2668
+o18845526526950|Vic church of the cross|35.1159|-96.7188||35329 Ew1310 Rd|Maud|OK|74854|(405) 905-0359
+o189071881852180|Rogers Chapel Baptist Church|35.7768|-96.2661|baptist|23720 W Highway 16|Slick|OK|74071|(918) 613-5439
+o189511964180024|Royalty ministries|35.3225|-96.9250||506 S Beard St|Shawnee|OK|74801|(405) 585-3292
+o189565916821873|Apostolic Mission Of Shawnee|35.3327|-96.9333|pentecostal|740 W Highland St|Shawnee|OK|74801|(405) 275-2777
+o190000818969229|Macedonia Baptist Church|35.1596|-96.4971|baptist|118 N Seminole Ave|Wewoka|OK|74884|(405) 257-6756|http://www.macedoniabaptistchurch.org
+o190156034352479|First Baptist Church|35.1374|-96.7829|baptist|801 N Green St|Maud|OK|74854|(405) 374-2707|http://fbcmaud.com
+o190703655848891|The Hangar-ABC|35.4447|-96.9116|baptist|10201 N Harrison Ave|Shawnee|OK|74804|(405) 273-5509|http://www.ABCShawnee.com/
+o190912918908883|Honey Creek United Methodist Church|35.5565|-96.0510|methodist|21305 S 180 Rd|Okmulgee|OK|74447
+o191421467743841|Church of the Nazarene|35.0800|-96.4048|nazarene|323 S Oak St|Holdenville|OK|74848|(405) 379-2628|http://www.nazarene.org/
+o19147038031903|Central Church of Christ|35.7100|-96.8737|churchofchrist|624 E 1st St|Chandler|OK|74834|(405) 875-3628|http://www.church-of-christ.org
+o192095808484167|Capitol Heights Baptist Church|35.0901|-96.4046|baptist|300 N Plum St|Holdenville|OK|74848|(405) 379-3647
+o192294962674206|First Free Will Baptist Church|35.7456|-96.6561|baptist|205 S 3rd Ave|Stroud|OK|74079|(918) 968-2782
+o192324477804697|Good Hope Road Church of Christ|35.2609|-96.6718|churchofchrist|3511 OK-99|Seminole|OK|74868|(405) 382-8200|http://www.willofthelord.com/
+o195237152144021|Middle Creek Number 1 Indian Baptist Church|35.1561|-96.0908|baptist|2817 N 389 Rd|Lamar|OK|74850
+o195338806040170|Mounds Family Worship Center|35.8714|-96.0570||216 E 8th St|Mounds|OK|74047|(918) 827-5473|https://ag.org/church
+o196548714788238|Faith Bible Church|35.4899|-96.6575|nondenom|1409 E Main St|Prague|OK|74864|(405) 567-4751
+o196631046152390|Romulus Baptist Church|35.1170|-96.9239|baptist|30955 OK-18|Macomb|OK|74852|(405) 333-2253|http://www.romulusbc.com/
+o198357020475647|Ware Chapel CME Church|35.2676|-96.8070||20605 S Jefferson Ave|Earlsboro|OK|74840|(405) 997-3911
+o200093541980943|Legacy IPHC|35.0853|-96.4010||224 W 8th St|Holdenville|OK|74848
+o201515454979239|Immanuel Baptist Church|35.3754|-96.9021|baptist|1451 E 45th St|Shawnee|OK|74804|(405) 273-2105|http://www.ibcshawnee.org/
+o202873631046614|Higher Praise Outreach Church|35.7544|-96.6609||621 W 8th St|Stroud|OK|74079|(918) 290-0830
+o203220959109953|First Baptist Church|35.9446|-96.0656|baptist|6 S Main|Kiefer|OK|74041|(918) 321-5647|http://firstbaptistkiefer.com/
+o203311504215755|Evangelistic Center|35.2950|-96.9445||18502 Highway 177|Shawnee|OK|74801|(405) 275-3038|http://www.eccshawnee.com/
+o203612097092263|Peace Tabernacle|35.2254|-96.6686|pentecostal|229 N Main St|Seminole|OK|74868|(405) 382-2463|https://launcher.nucleus.church/launcher/4d8db8c6f34d8b6e411b
+o203813964982266|Maranatha Christian Center|35.7621|-96.6599||600 Tanger Dr|Stroud|OK|74079|(918) 987-0555
+o204164191802863|Wewoka Woods Adventist Center|35.1451|-96.5567|adventist|36242 OK-59|Wewoka|OK|74884|(405) 257-5404|https://www.okadventist.org/wewokawoods
+o205002656311165|Apostolic Pentecostals of Sapulpa|35.9932|-96.0972|pentecostal|1132 E Bryan Ave|Sapulpa|OK|74066|(918) 224-1621|http://www.apcsapulpa.com/
+o205214774224136|St Paul Community Church|35.7033|-96.8659|nondenom|1216 E 8th St|Chandler|OK|74834|(405) 258-4163
+o205614208944942|Nuyaka Baptist Church|35.6538|-96.1407|baptist|2940 E0940 Rd|Okmulgee|OK|74447|(918) 756-0655|https://giving.myamplify.io/App/Form/9a8d3849-1482-4bf9-b34a-53ca2add20a8
+o206090233847784|Catholic Church|35.0866|-96.3811|catholic|515 E Hwy|Holdenville|OK|74848|(918) 652-3445|http://www.dioceseoftulsa.org
+o209371243771309|United Methodist Church|35.4880|-96.6848|methodist|1103 Klabzuba Ave|Prague|OK|74864|(405) 567-3126|http://www.okumc.org/churchdetail/178616
+o209799912662468|Christ's Community Church|35.3363|-96.1381|nondenom|810 Creek Ave|Weleetka|OK|74880|(405) 786-2454|http://www.oklahomachurches.com
+o210019390615560|C3 Cross Connection Church|35.3312|-96.9032||329 N Pesotum Ave|Shawnee|OK|74801|(405) 275-4330|http://www.c3shawnee.org/
+o210653740738032|Country Crossroads Church|35.4167|-96.3003||OK-27 &|Okemah|OK|74859|(918) 650-2361|https://www.cognitoforms.com/CCC104/Welcome
+o21105053373258|Sapulpa Seventh-day Adventist Church|35.9966|-96.1017|adventist|201 S Linden St|Sapulpa|OK|74066|(918) 224-6809|https://www.adventistdirectory.org
+o211446419022639|First Baptist Church of Milfay|35.7528|-96.5643|baptist|51170 W 282nd Pl S|Stroud|OK|74079|(918) 968-2238
+o212326080640041|First Indian Baptist Church|35.3366|-96.9172|baptist|705 N Minnesota Ave|Shawnee|OK|74801|(405) 273-6546
+o212336027553528|Seeds of Legacy Church|35.9888|-96.1008||1011 E Taft Ave Ste B|Sapulpa|OK|74066|(918) 808-2656
+o212572750850727|Living Water PHC Wetumka|35.2326|-96.2266||8108 Highway 9|Wetumka|OK|74883|(405) 452-3226|http://www.lwcwetumka.church/
+o213073944750071|Chandler Southern Baptist Church|35.6960|-96.8695|baptist|1002 E 15th St|Chandler|OK|74834|(405) 258-2697|http://chandlersouthern.org/
+o213726290286971|Sonrise Community Church|35.8138|-96.0063|nondenom|2980 N 205 Rd|Beggs|OK|74421|(918) 638-9692|https://sonrisecommunity.church/
+o213978936471980|East Main Church of Christ|35.0790|-96.3983|churchofchrist|501 E Main St|Holdenville|OK|74848|(405) 379-2212|https://www.youtube.com/channel/UCroshnk1jhdzyCh41FPj6xA
+o215436772309751|Cushing Church of Christ|35.9706|-96.7490|churchofchrist|1401 E 9th St|Cushing|OK|74023|(918) 225-0672|http://www.LinwoodCofC.com/
+o216453136582124|Cowboys United Cowboy Church|35.7395|-96.8449|||Chandler|OK|74834|(405) 328-1083|http://www.cowboysunited.org/
+o217072012994606|Prague Freewill Baptist Church|35.4908|-96.6880|baptist|14th Street &|Prague|OK|74864|(405) 567-4271
+o218186749764771|Guts Church Sapulpa|35.9997|-96.1017||911 E Dewey Ave|Sapulpa|OK|74066|(918) 622-4422|http://gutschurch.com/sapulpa
+o218285863749808|Community Freewill Baptist Church|35.9439|-96.0595|baptist|22 Selsor St|Kiefer|OK|74041|(918) 321-2502
+o219119628072653|First Baptist Church|35.2697|-96.8024|baptist|306 N Layton Ave|Earlsboro|OK|74840|(405) 997-5673|http://www.firstshawnee.com
+o219323196461679|The Sanctuary UPC of Shawnee|35.3548|-96.8959|nondenom|2100 N Bryan Ave|Shawnee|OK|74804|(405) 273-4732|http://TheSanctuaryShawnee.org/
+o219993191415830|Lamar Baptist Church|35.0963|-96.1323|baptist|8655 Powell St|Lamar|OK|74850|(405) 786-3239
+o220748450458291|Pharoah Baptist Church|35.4202|-96.1193|baptist|387043 E1100 Rd|Weleetka|OK|74880|(918) 652-1021
+o221233758427427|Mounds United Methodist Church|35.8785|-96.0592|methodist|1423 Dorman Ave|Mounds|OK|74047|(918) 827-6705|https://www.bethelofmound.org
+o221654811964207|Hart Street Full Gospel Church|35.3212|-96.9378|pentecostal|618 S Hart Ave|Shawnee|OK|74801|(405) 275-5649|https://hart-street-full-gospel.hub.biz
+o222055325135378|Coalition Church|35.9891|-96.2660||24543 OK-33|Sapulpa|OK|74066|(918) 247-6065|http://www.coalition.church/
+o22208468945481|New Beginnings|35.7061|-96.7637||102 W Main St|Davenport|OK|74026|(405) 323-9069|https://www.disciples.org/congregations/claiming-their-names
+o22214000447387|Weleetka Church of Christ|35.3959|-96.1834|churchofchrist|616 E 6TH St|Weleetka|OK|74880|(405) 786-2116|http://www.church-of-christ.org
+o222320552881014|Meeker First United Methodist Church|35.5029|-96.8866|methodist|343443 US-62|Meeker|OK|74855|(405) 279-3819|http://www.umc.org/
+o22422302283513|Shawnee Baptist Church|35.3750|-96.9890|baptist|37651 W 45th St|Shawnee|OK|74804|(405) 719-1766|http://Shawneebaptistchurch.org/
+o22434356789357|The Praise Center Assembly of God|35.3491|-96.6558|pentecostal|35693 Highway 99A|Seminole|OK|74868|(405) 382-4201
+o226186596718613|HOPE Church|35.3756|-96.9864||37801 W 45th St|Shawnee|OK|74804|(405) 667-0011
+o226216666947238|Encounter PCG Shawnee Church|35.3394|-96.9080|pentecostal|1102 N Center Ave|Shawnee|OK|74801|(503) 510-9376|http://www.encountershawnee.com/
+o227184210010152|The Way Church|35.9997|-96.1014||911 E Dewey Ave|Sapulpa|OK|74066|(918) 224-5064|http://thewaychurch.church/
+o228304400351440|Prague Church of Christ|35.4887|-96.6848|churchofchrist|Klabzuba Ave & 12th St|Prague|OK|74864|(405) 567-3200|http://www.church-of-christ.org
+o228309621737690|Christ Reformed Church|35.4433|-96.9111|reformed|10165 N Harrison St|Shawnee|OK|74804||http://www.christreformedchurch.net/
+o228872649629442|First Church of God|35.9869|-96.1004|pentecostal|1011 E Hastain Ave|Sapulpa|OK|74066|(918) 224-0380|http://www.sfcog.com/
+o230491702064432|Drumright First Assembly of God|35.9868|-96.5944|pentecostal|432 E Federal St|Drumright|OK|74030|(918) 352-3682|http://www.ag.org/
+o235165701240813|University Baptist Church|35.3597|-96.9295|baptist|2515 N Kickapoo Ave|Shawnee|OK|74804|(405) 275-1990|http://www.ubcshawnee.org
+o235796485024944|Catholic Church|35.4800|-96.6855|catholic|322 Klabzuba Ave|Prague|OK|74864|(405) 567-3404|http://stwenceslauscatholicchurch3.placeweb.site
+o238085182033650|Immanuel Fellowship Church (IFC)|35.2529|-96.7075||3103 OK-3E|Seminole|OK|74868|(405) 382-8977
+o239036013117394|Generations Church|35.3276|-96.9130|||Shawnee|OK||(405) 596-6515
+o239718389419984|St. Louis Catholic Church|35.7510|-96.6627|catholic|417 N 8th Ave|Stroud|OK|74079|(405) 258-0010
+o239729624754863|Faith Connection Church|35.3209|-96.9275||622 S Park Ave|Shawnee|OK|74801|(405) 777-6723
+o239893943317271|Holdenville First Assembly of God Church|35.0816|-96.4062|pentecostal|315 S Creek St|Holdenville|OK|74848|(405) 379-5736|http://www.ag.org
+o240864210203490|Walnut Street Church of Christ|35.2301|-96.6792|churchofchrist|619 Walnut Ave|Seminole|OK|74868|(405) 275-9612
+o240869171661016|Drumright First Baptist Church|35.9871|-96.5996|baptist|229 S Ohio Ave|Drumright|OK|74030|(918) 352-6731|https://www.drumrightfbc.org/
+o24107386631804|River Of Life Christian Center|35.9886|-96.5941||521 E Broadway St|Drumright|OK|74030|(918) 352-2735|http://www.rolcc.church/
+o241190907960191|Mt Olive Baptist Church|35.9895|-96.7730|baptist|1001 N Cleveland Ave|Cushing|OK|74023|(918) 225-3996|http://www.mountolivebaptist.org
+o241297369339416|Faith Community Church of God|35.3613|-96.8925|pentecostal|43005 E MacArthur St|Shawnee|OK|74804|(405) 273-3167|http://www.fcshawnee.org/
+o241602805925760|Solid Rock Apostolic Church|35.9585|-96.0145|pentecostal|596 W 141st St|Glenpool|OK|74033|(918) 268-8588|http://www.solidrocktulsa.org/
+o24276116855342|Hilltop Indian Presbyterian Church, Wewoka|35.1407|-96.5016|presbyterian||Wewoka|OK
+o24323386582898|First Baptist Church|35.8777|-96.0592|baptist|101 E 14th St|Mounds|OK|74047|(918) 827-1497|http://fbcmounds.org/
+o245660014689189|Lighthouse Tabernacle|35.7415|-96.0728||303 W 3rd St|Beggs|OK|74421|(918) 267-3673
+o245905948422683|Beggs First United Methodist Church|35.7453|-96.0699|methodist|498 N Broadway|Beggs|OK|74421|(918) 508-0766|http://beggsfumc.org/
+o246422782606440|First Baptist Church|35.3373|-96.1379|baptist|702 Creek Ave|Weleetka|OK|74880|(405) 786-2485|http://www.weleetkafirst.com
+o247845162863236|Lord's Community Church|35.2278|-96.6662|nondenom|501 N 5th St|Seminole|OK|74868|(405) 303-2454|http://photobucket.com/godispurelove4ever
+o248530607740206|Full Gospel Non-Denominational Church|35.4921|-96.4894|pentecostal|515 1st Ave|Boley|OK|74829|(918) 667-3732
+o249750275782284|First Baptist Church|35.5020|-96.9022|baptist|625 Loy St|Meeker|OK|74855|(405) 279-2254|http://www.meekerfbc.org/
+o250634752669139|New Beginnings Church|35.3717|-96.9075||1203 E 42nd St|Shawnee|OK|74804|(405) 275-2044|http://www.nbcshawnee.com/
+o253417824664779|First Christian Church|35.5023|-96.9004|disciples|508 Loy St|Meeker|OK|74855|(405) 279-2271|http://www.fcc-online.org
+o253452178017713|Ebenezer Baptist Church|35.2204|-96.6736|baptist|301 W Gale Ave|Seminole|OK|74868|(405) 382-0401|https://www.ebenezerseminole.com/
+o254327944973638|Last Chance Baptist Church|35.5370|-96.2644|baptist|379010 E 1020 Rd|Okemah|OK|74859|(918) 623-1246
+o255683594876326|Church of God Welty OK|35.6203|-96.4056|pentecostal|96054 N3710 Rd|Castle|OK|74833|(918) 623-0812
+o255695740201686|Community Church of the Nazarene - Drumright|35.9860|-96.6023|nazarene|320 S Pennsylvania Ave|Drumright|OK|74030|(918) 978-3090|http://www.drumrightnazchurch.org/contact
+o257913125950693|Relentless Church|35.9444|-96.0332||3460 W 151st St S|Kiefer|OK|74041|(918) 500-3244
+o258309884765952|Good Shepherd Chapel|35.3260|-96.9083|||Shawnee|OK|74801|(405) 275-5433
+o258698591209803|Liberty Baptist Church|35.7133|-96.8418|baptist|403 N Industrial Rd|Chandler|OK|74834|(405) 546-3699|https://www.youtube.com/@lbcchandlerok
+o258720905479253|Experience Church Tecumseh|35.2583|-96.9365||117 N Broadway St|Tecumseh|OK|74873|(405) 412-8411
+o258759416378988|Grace Baptist Church|35.2374|-96.2406|baptist|123 E Broadway Ave|Wetumka|OK|74883|(918) 268-4783
+o259027654964551|Faith Free Will Baptist Church|35.0824|-96.3998|baptist|123 N Oak St|Holdenville|OK|74848|(405) 450-2873|https://www.faithfreewillbaptistchurch.com
+o260025043439769|Beams of Light|35.9766|-96.1119||101 E Murphy Ave|Sapulpa|OK|74066|(918) 512-6563|http://www.beamsoflightatsapulpa.com/
+o261152310950231|St. Teresa Catholic Church|35.4317|-96.3097|catholic|716 W Broadway St|Okemah|OK|74859|(918) 652-3445
+o262541203371265|Big Creek Church Of B|35.9737|-96.7532||708 S Howerton Ave|Cushing|OK|74023|(918) 225-1857|http://www.briskethouse.com
+o262548098497886|The Bridge Holiness|35.3484|-96.3797|pentecostal|372098 State Hwy 48|Okemah|OK|74859|(918) 302-2451
+o263327685774526|Landing Community Church|35.9585|-96.0144|nondenom|596 W 141st St|Glenpool|OK|74033|(918) 321-2300
+o263903446499507|Park Place Baptist Church|35.9828|-96.7834|baptist|321 N Hartman Ave|Cushing|OK|74023|(918) 225-3941|https://www.ppbc.net
+o263979463158907|Meeker Assembly of God|35.5031|-96.8925|pentecostal|209 E Carl Hubbell Blvd|Meeker|OK|74855|(405) 279-3544|http://meekerassembly.org
+o265712720516061|Saint Michaels Catholic Church|35.5014|-96.9004|catholic|220 Koonce St|Meeker|OK|74855|(405) 279-2611
+o26785647618279|St Mary's Catholic Church|35.9862|-96.6044|catholic|321 S Cimarron Ave|Drumright|OK|74030|(918) 352-9327
+o268815997573151|United Pentecostal Church|35.4322|-96.2983|pentecostal|104 E Broadway St|Okemah|OK|74859|(918) 623-9354|http://www.upci.org
+o26893835639035|Highland Church of Christ|35.2620|-96.9257|churchofchrist|905 E Walnut St|Tecumseh|OK|74873|(405) 598-3514|http://www.hcoct.com/
+o270390814828141|Calvary Pentecostal Church|35.3224|-96.9333|pentecostal|515 S Pottenger Ave|Shawnee|OK|74801|(405) 273-3359
+o271524028326151|Love Chapel C.O.G.I.C|35.1560|-96.5241|||Wewoka|OK|74884|(405) 257-5822|http://netministries.org/see/churches.exe/ch33900
+o272298773050918|South Heights Assembly of God|35.9835|-96.1379|pentecostal|1100 S Wickham Rd|Sapulpa|OK|74066|(918) 224-0471|https://southheightsassemblyofgod.blogspot.com/
+o27253154472516|Calvary Hill Assembly of God|35.9864|-96.0472|pentecostal|12229 S 49th W Ave|Sapulpa|OK|74066|(918) 224-1520|http://www.ag.org
+o27339497962580|Mt Pleasant Baptist Church|35.4062|-96.8417|baptist|7101 Kings Rd|Shawnee|OK|74804|(405) 275-5809|https://mtpleasantbaptistchurchshawneeok.org/
+o273703660305942|Eternal Life Church|35.3624|-96.9183||304 E MacArthur St|Shawnee|OK|74804|(405) 420-8614|http://www.eternallifechurch.com/
+o274223673147565|Lexington Road Family Church|35.9898|-96.0704||811 Lexington Rd|Sapulpa|OK|74066|(918) 224-1992|https://linktr.ee/LRFCCOGOP
+o274620447919180|Earlsboro Indian Baptist Church|35.2676|-96.8070|baptist||Earlsboro|OK|74840|(951) 533-1407
+o274785377990643|Weleetka Fellowship United Methodist Church|35.3375|-96.1311|methodist|543 7th St|Weleetka|OK|74880|(405) 786-2134|http://www.umc.org
+o275544719589143|PLBA|35.3589|-96.9315|baptist|601 W University St|Shawnee|OK|74804|(405) 273-4558|http://plba.org/
+o278110467734144|First Baptist Church North|35.9894|-96.7741|baptist|1001 N Central Ave|Cushing|OK|74023|(918) 225-3609
+o279261556906788|Barnard Memorial United Methodist Church|35.0823|-96.3977|methodist|300 E 8th St|Holdenville|OK|74848|(405) 379-2439|https://www.youtube.com/channel/UCvKPwVJEMQ0K_CSvDAFrqug
+o279972302851908|Pleasant Hill Baptist Church|35.4895|-96.5116|baptist|365002 US-62|Boley|OK|74829|(918) 667-3618
+o280998471484635|Highway Baptist Church|35.3718|-96.6725|baptist|11341 OK-99|Seminole|OK|74868|(405) 382-0022|http://www.highwaybaptistchurch.org
+o281386621228542|Amos Temple CME Church|35.5011|-96.4775||504 Minnie Ave|Boley|OK|74829|(918) 667-3419
+o28282454068203|New Beginnings Church|35.4485|-96.0364||8880 Hedge Rd|Henryetta|OK|74437|(918) 759-7415
+o28337393612835|Lighthouse of Hope Evangelistic Center|35.4399|-96.0265||104 S Hickory St|Henryetta|OK|74431|(918) 652-1513|https://youtube.com/@lighthouseofhopeworldoutreach
+o29131161582347|GAP Church|35.9930|-96.1109||501 S Park St|Sapulpa|OK|74066
+o29872081054538|First Baptist Church Lima|35.1622|-96.5225|baptist|106 N. Payne St.|Wewoka|OK|74884
+o30799914802270|Heritage Church|35.3298|-96.9204|baptist|227 N Union Ave|Shawnee|OK|74801|(405) 275-6111|https://www.heritageshawnee.org/
+o31436676291415|Bethel AME Church|35.3221|-96.9207|methodist|519 S Union Ave|Shawnee|OK|74801|(405) 878-9306
+o35127384584281|Christ The Hope Christian Center|35.9833|-96.0182||12205 S Yukon Ave|Glenpool|OK|74033|(918) 895-4136|https://christopherlynnministries.org
+o35403142348729|First Presbyterian Church|35.1520|-96.4931|presbyterian|700 S Mekusukey St|Wewoka|OK|74884|(405) 257-3272|http://www.fpcwewoka.com/
+o35622174591770|Freedom Assembly of God Church|35.3329|-96.8515|pentecostal|45407 Highway 3|Shawnee|OK|74804|(405) 213-5198|http://www.freedomagchurch.org/
+o37219760023247|Free Indeed Revival Ministries|35.3393|-96.9089||1114 E Chandler St|Shawnee|OK|74801|(405) 275-7046|http://www.youtube.com/FIRMministries
+o38368458902622|Calvary Baptist Church|35.0762|-96.4054|baptist|622 S Hinckley St|Holdenville|OK|74848|(405) 379-2508|http://www.calvarybaptist.org
+o38515897751703|Lifeline.Church|35.3343|-96.9246||545 N Beard Ave|Shawnee|OK|74801|(405) 275-0020|https://www.Lifeline.church/
+o39944744229370|Galilee Baptist Church|35.3289|-96.9097|baptist|1025 E 9th St|Shawnee|OK|74801|(405) 273-7890|http://www.galileeshawnee.org/
+o40266468695259|1st Baptist Church of Preston|35.7133|-96.0133|baptist|10074 Old US-75|Okmulgee|OK|74447|(918) 756-5979|http://www.prestonbaptistchurch.com
+o4036750226035|Victory Chapel Church of God|35.3678|-96.9804|pentecostal|13513 US-177|Shawnee|OK|74804|(918) 304-7698
+o41778945888889|St Mark's United Methodist Church|35.3292|-96.9076|methodist|1202 E 9th St|Shawnee|OK|74801|(405) 273-5675|http://www.stmarksumc.info/
+o4183352106144|Garden Grove Missionary Baptist Church|35.4194|-96.7717|baptist|49983 Wolverine Rd|Prague|OK|74864|(405) 567-3598|http://www.gardengrovembc.org/
+o44221542292340|First United Methodist Church|35.9893|-96.6019|methodist|115 N Pennsylvania Ave|Drumright|OK|74030|(918) 352-2150|http://gbhem.org
+o47162298292757|Church-The Living God CWFF|35.7017|-96.7687||112 S McCracken Ave|Davenport|OK|74026|(918) 377-2797|https://www.opendi.us/davenport-ok/3664694.html
+o47781186576397|Trinity Baptist Church|35.1301|-96.7774|baptist|204 S Oxford St|Maud|OK|74854|(405) 374-2428
+o48883198598489|Praise Center Ministries|35.9902|-96.0574||5672 OK-117|Sapulpa|OK|74066|(918) 248-5776|https://youtube.com/@thewellspringpodcast
+o50024421759267|Charis Community Church|35.7036|-96.8685|nondenom|1012 E 8th St|Chandler|OK|74834|(405) 258-0505|http://www.charischandler.com
+o50807571924976|Central Baptist Church|35.6965|-96.8825|baptist|210 W 14th St|Chandler|OK|74834|(405) 258-2212|https://twitter.com/cbcyouthgroup14
+o51174149741552|New Covenent Church Parsonage|35.7504|-96.6541||122 W 5th St|Stroud|OK|74079|(918) 968-3067
+o51565686058927|Church on the Move Glenpool|35.9833|-96.0182||12205 S Yukon Ave|Glenpool|OK|74033||http://churchonthemove.com/south
+o51710068473919|Okemah First Assembly of God|35.4321|-96.3212|pentecostal|1700 W Broadway St|Okemah|OK|74859|(918) 623-0472|http://www.okemahfirst.org
+o51906253282745|Church of Christ. Meeker, Oklahoma|35.5031|-96.8939|churchofchrist|127 E Carl Hubbell Blvd|Meeker|OK|74855|(706) 718-8749
+o52425246167590|Sharon Baptist Church|35.3003|-96.9008|baptist|2414 State Highway 92|Chickasha|OK|73018|(405) 224-3888|http://www.SharonBC.com/
+o52535816936362|Calvary Missionary Baptist Church|35.2674|-96.9276|baptist|1005 Kimberly Rd|Tecumseh|OK|74873|(405) 598-3362|http://www.abaptist.org/
+o52995979671185|Wallace Baptist Church|35.3459|-96.9373|baptist|805 W Ayre St|Shawnee|OK|74801|(405) 252-1033|http://www.wbcshawnee.com/
+o53127705782085|Midway Assembly of God|35.5986|-96.9995|pentecostal|970669 S Hwy 177|Wellston|OK|74881
+o53642888813909|Fellowship Freewill Baptist Church|35.9964|-96.1063|baptist|202 S Maple St|Sapulpa|OK|74066|(918) 512-8550|http://fellowshipchurchfwb.org
+o54543831833182|Mounds Community Church|35.8762|-96.0593|nondenom|1216 Dorman Ave|Mounds|OK|74047
+o55260301351217|St. Stephen Missionary Baptist Church|35.1673|-96.5297|baptist|36461 Old Highway 270|Wewoka|OK|74884
+o5614777874942|Frontline Church Shawnee|35.3311|-96.9249||330 N Beard Ave|Shawnee|OK|74801|(405) 252-0734|https://www.frontlinechurch.tv
+o56217042469367|Saint John Baptist Church|35.1985|-96.9688|baptist|25344 Miller Ave|Tecumseh|OK|74873|(405) 598-5021|http://StJohnBrooks.online.church/
+o56406461717659|Freedom Crossroads Biker Church|35.0866|-96.3761||1721 E Hwy|Holdenville|OK|74848|(405) 220-5215|http://www.fcbikerchurch.com/
+o57000188714555|Myanmar Worship Center|35.9731|-96.1198||2102 S Hickory St|Sapulpa|OK|74066|(918) 527-9744|https://mwctulsa.church/
+o57367724294543|Trinity Bristow|35.8301|-96.3997||520 W 4th Ave|Bristow|OK|74010|(918) 367-3590|http://trinitybristow.net/
+o58135532709194|Community Church|35.4754|-96.6863|nondenom|907 1st St|Prague|OK|74864||http://communitychurchok.com/
+o587548364416|First Missionary Baptist Church|35.2264|-96.6762|baptist|515 W Evans Ave|Seminole|OK|74868|(405) 200-5881|http://www.fmbcseminole.com/
+o60154499476278|Heritage Rock Church Office|35.0799|-96.3990||409 E Main St|Holdenville|OK|74848|(405) 379-3900
+o60420845605484|Praise Assembly Of God|35.3321|-96.8938|pentecostal|2301 E Highland St|Shawnee|OK|74801|(405) 273-6122|http://praiseassembly.tv/
+o66177913755860|South Rock Creek Independent Church of God|35.3406|-96.8553|pentecostal|27 Bristow Ln|Shawnee|OK|74801
+o6657579331550|First Assembly of God|35.7425|-96.0656|pentecostal|401 E Main St|Beggs|OK|74421|(918) 267-4407|http://beggsfirst.com
+o66798033391095|Shawnee Church of Christ|35.3611|-96.9016|churchofchrist|1415 E MacArthur St|Shawnee|OK|74804|(405) 481-4103|https://www.shawneecofc.net/
+o66984795103486|Hilltop Free Will Baptist Church|35.1458|-96.5468|baptist|12897 Ns3630 Rd|Wewoka|OK|74884|(405) 257-3805|https://tithe.ly/give_new/www/
+o69045039973745|First Indian Baptist Church|35.0784|-96.4102|baptist|800 S Creek St|Holdenville|OK|74848|(405) 379-2230
+o70753777789577|Shawnee Pres|35.3384|-96.9326||601 W Wallace St|Shawnee|OK|74801|(405) 432-4316|http://www.shawneepresok.com/
+o70828364506541|Cromwell First Baptist Church|35.3447|-96.4595|baptist||Cromwell|OK|74859|(405) 944-5556
+o72943313175155|Wewoka Baptist Church|35.1413|-96.4870|baptist|E 14th St and Indian Rd|Wewoka|OK|74884|(405) 380-6353
+o73928465031125|Church of Christ|35.1552|-96.4939|churchofchrist|401 S Mekusukey Ave|Wewoka|OK|74884|(405) 257-2255|http://www.churches-of-christ.net
+o74145956898853|Taproot Church|35.3577|-96.9106||22 E Dunloup|Shawnee|OK|74804|(405) 395-2980|http://taprootchurchok.org/
+o76975785584959|Stroud Church of Christ|35.7499|-96.6535|churchofchrist|104 E 4th St|Stroud|OK|74079|(918) 968-2059|http://church-of-christ.org
+o77122651104836|Lighthouse Holiness Church|35.4864|-96.7252|pentecostal|352609 US-62|Prague|OK|74864|(405) 567-4055
+o77397481830518|St. Stephen's Episcopal Church (Chandler, Oklahoma)|35.7022|-96.8825|episcopal||Chandler|OK|||http://en.wikipedia.org/wiki/index.html
+o77433413309274|Prague Free Will Baptist Church|35.4867|-96.6851|baptist|6109 NBU|Prague|OK|74864|(415) 949-6022
+o78386721469404|Fresh Fire Outreach Center|35.3272|-96.9092||1101 E Main St|Shawnee|OK|74801|(405) 273-5192
+o78556621642284|Choska United Methodist Church|35.7809|-96.3718|methodist|26350 S 339th West Ave|Bristow|OK|74010|(918) 508-6789
+o78789582757766|Higher Ground Church|35.3219|-96.9265||214 W Farrall St|Shawnee|OK|74801|(405) 275-3450|http://HigherGroundOK.org/
+o79024860678997|First Christian Church|35.9896|-96.6019|disciples|201 N Pennsylvania Ave|Drumright|OK|74030|(918) 352-2309
+o79569304811492|Hope.Church|35.9838|-96.7457||427 N Jones Ave|Cushing|OK|74023|(918) 223-1355
+o80088871464866|First Baptist Church Cushing|35.9858|-96.7365|baptist|2238 E Main St|Cushing|OK|74023|(918) 225-4790|http://www.fbccushing.org/
+o80809217963194|Ideal Street Baptist Church|35.2402|-96.6889|baptist|1727 Ideal St|Seminole|OK|74868|(405) 382-2536
+o81131685619909|Grace Christian Church|35.8154|-96.3874||1700 S Chestnut St|Bristow|OK|74010|(918) 367-3247|http://www.bristowacc.net/index.html
+o82350167131691|The Connection Assembly of God|35.7049|-96.7662|pentecostal|24 W 2nd St|Davenport|OK|74026|(918) 377-2733
+o8239281421254|First Assembly of God Church|35.2575|-96.9357|pentecostal|104 S 4th St|Tecumseh|OK|74873|(405) 598-5000|http://www.ag.org
+o82407645431418|Calvary Way Church|35.4855|-96.7075||2525 W Main St|Prague|OK|74864|(405) 567-0303|http://www.calvarywaychurch.org/
+o83570517164128|Redeemer Lutheran Church|35.3611|-96.9586|lutheran|39307 W MacArthur St|Shawnee|OK|74804|(405) 273-6286|https://www.redeemershawnee.org/home
+o84316725266709|Starting Point PCG|35.2334|-96.6746||1100 N University St|Seminole|OK|74868|(405) 382-0503|https://shootingmyshotphotography.pic-time.com/-templeofpraise1
+o85138880454780|Threefold Ministries|35.3276|-96.9111||928 E Main St|Shawnee|OK|74801|(405) 642-9074
+o86390840502047|First Baptist Church|35.8018|-96.5073|baptist|505 Malley Ave|Depew|OK|74028|(918) 324-5381|http://www.depewfbc.com/
+o87466023576241|New Pathways Baptist Church|35.9718|-96.6590|baptist|7224 E 9th St|Cushing|OK|74023|(918) 285-1603|https://www.instagram.com/newpathwaysbaptist/
+o87770365753930|Saint John Lutheran Church|35.3670|-96.9217|lutheran|3610 N Union Ave|Shawnee|OK|74804|(405) 273-1539|http://www.stjohnshawnee.org
+o88930261164745|Church Of God Seventh Day|35.2864|-96.9287|pentecostal|19210 Gordon Cooper Dr|Shawnee|OK|74801|(405) 287-9260|http://www.shawneecog7.org
+o89848482883615|Seminole First Free Will Baptist Church|35.2604|-96.7135|baptist|3701 N Hwy 3|Seminole|OK|74868|(405) 382-2825
+o9047705826617|Sunrise Baptist Church|35.9306|-96.2795|baptist|16075 S 257th West Ave|Kellyville|OK|74039|(918) 247-6450|https://sunrise-baptist-church-ok-2.hub.biz/
+o91678430646015|First United Methodist Church|35.2374|-96.2400|methodist|205 E Broadway Ave|Wetumka|OK|74883|(405) 452-3377|http://www.okumc.org
+o91678647927022|Northeast Freewill Baptist Church|35.3517|-96.9096|baptist|1101 Cammack Cir|Shawnee|OK|74804|(405) 273-6359
+o92097104076407|Jesus First Baptist Church|35.7358|-96.6569|baptist|1024 S 3rd Ave|Stroud|OK|74079|(918) 968-2014
+o93725698117811|Faith Baptist Church|35.9876|-96.0724|baptist|7100 OK-117|Sapulpa|OK|74066|(918) 227-0711|http://www.faithsapulpa.com/
+o94191904395427|United Pentecostal Church|35.7491|-96.6594|pentecostal|501 W Main St|Stroud|OK|74079|(918) 968-0608|http://www.stroudupc.com/
+o94347502070095|Raley Chapel|35.3604|-96.9341|||Shawnee|OK|74804|(405) 275-2850|https://www.okbu.edu/about/contact.html
+o94559343284897|First Church of the Nazarene|35.7123|-96.8615|nazarene|1724 E 1st St|Chandler|OK|74834|(405) 258-1404|http://www.nazarene.org/
+o96352823387210|Harmony Worship Center Church|35.9492|-96.0713||501 W Adams Ave|Kiefer|OK|74041|(918) 321-3098|http://harmonyworshipcc.org/site/cs/Index.asp
+o97254615858752|New Life Church|35.3300|-96.9060||1231 E 10th St #7307|Shawnee|OK|74801|(405) 273-9405
+o97709428396454|Faith In Grace Church|35.9975|-96.0880||27 S Mayfield St|Sapulpa|OK|74066|(918) 248-5589
+o98002477593616|Chandlercompass.church|35.7241|-96.8852||1351 N Price Ave|Chandler|OK|74834||https://www.kindridgiving.com/app/giving/kindrid-sz7w45b
+o9876145744364|Sallateeska Baptist Church|35.4054|-96.8468|baptist|45703 Garretts Lake Rd|Shawnee|OK|74804|(405) 275-1001|https://sallateeska-canva.my.canva.site/sallateeskabc
 r17871552|First Baptist Church of Seminole|35.2401|-96.6763|baptist|420 Reid Street|Seminole|OK|74868|(405) 382-0734|https://seminolefbc.org
 w1027523558|Living Word Church|35.9839|-96.7458|||Cushing|OK
-w1051175392|Church of the Nazarene of Sapulpa|35.9951|-96.1104|nazarene||Sapulpa|OK
+w1051175392|Church of the Nazarene of Sapulpa|35.9951|-96.1104|nazarene|302 S Elm St|Sapulpa|OK|74066|(918) 224-0300|http://sapulpachurch.com/
 w1091652436|Bethel Church|35.1156|-96.5634|||Wewoka|OK
 w1093416717|Buckeye Church|35.4793|-96.3431|||Okemah|OK
-w1093417609|First Christian Church|35.4330|-96.3044|disciples||Okemah|OK
+w1093417609|First Christian Church|35.4330|-96.3044|disciples|202 N 4th St|Okemah|OK|74859|(918) 623-0394|http://fcclife.me
 w1093464851|Tuskegee Church|35.7125|-96.2109|||Beggs|OK
 w1098123888|Spring Creek Church|35.0002|-96.1921|||Calvin|OK
 w1148097612|Davenport Chapel|35.7087|-96.7861|||Davenport|OK
 w1148099516|Stroud Christian Church|35.7557|-96.6622|||Stroud|OK
 w1148099552|First Church of the Nazarene|35.7546|-96.6610|nazarene||Stroud|OK
-w1148115039|Kellyville United Methodist Church|35.9440|-96.2137|methodist||Kellyville|OK|74039|(918) 247-6994|https://kvokumc.tripod.com/
-w1153694630|Church of Christ|35.4312|-96.3090|churchofchrist||Okemah|OK
-w1153694634|First Baptist Church|35.4305|-96.3069|baptist||Okemah|OK
+w1148115039|Kellyville United Methodist Church|35.9440|-96.2137|methodist|12 N Elm St|Kellyville|OK|74039|(918) 247-6994|https://kvokumc.tripod.com/
+w1153694630|Church of Christ|35.4312|-96.3090|churchofchrist|701 W Broadway St|Okemah|OK|74859|(918) 623-1232|http://www.church-of-christ.org
+w1153694634|First Baptist Church|35.4305|-96.3069|baptist|120 S 6th St|Okemah|OK|74859|(918) 623-0826|http://www.fbcokemah.com/://
 w1153854159|Saint Joseph Chapel|35.1519|-96.4970|catholic||Wewoka|OK||(405) 382-3602
-w1153893497|Immaculate Conception Catholic Church|35.2460|-96.6793|catholic||Seminole|OK||(405) 382-3602
-w1153896472|Saint Benedict Catholic Church|35.3358|-96.9311|catholic||Shawnee|OK||(405) 275-0001|http://www.stbenedictchurch.net/
+w1153893497|Immaculate Conception Catholic Church|35.2460|-96.6793|catholic||Seminole|OK|74868|(405) 382-3602|https://www.facebook.com/share/g/1DnZXpUeSw/
+w1153896472|Saint Benedict Catholic Church|35.3358|-96.9311|catholic|632 N Kickapoo Ave|Shawnee|OK|74801|(405) 275-0001|http://www.stbenedictchurch.net/
 w1156186939|Our Lady of Sorrows Catholic Church|35.7064|-96.8850|catholic|409 South Price Avenue|Chandler|OK|74834|(405) 258-1239|http://www.ourladyofsorrowschandler.org/
-w1245914568|Deer Creek Church|35.6234|-96.6630|||Stroud|OK
+w1245914568|Deer Creek Church|35.6234|-96.6630|baptist|355960 E 960 Rd|Stroud|OK|74079|(918) 968-3050|http://dcbc.net/
 w1246228914|Only Way Church|35.9126|-96.6591|||Cushing|OK
 w1248737940|First Baptist Church|35.6101|-96.8180|baptist||Chandler|OK
 w1254673408|Pickett Chapel UMC|35.9083|-96.1199|methodist|17610 South Hickory Street|Sapulpa|OK|74066|(918) 321-3109
 w1254673409|Picket Chapel|35.9081|-96.1197|||Mounds|OK
 w1313804537|Liberty Church|35.9850|-96.9989|||Perkins|OK
 w1315802673|King of Kings|35.9606|-96.0111||14023 South Casper Street West|Glenpool|OK|74033
-w1354307085|Triumph|35.9025|-96.0171||2125 West 181st Street South|Mounds|OK|74047
-w1354570818|Faith Church|35.9189|-96.0135||1901 West 171st Street South|Glenpool|OK|74033||https://faithchurchnow.com/|Mo 09:00-16:30, Tu 09:00-16:30, We 09:00-19:30, Th 09:00-16:30, Fr 09:00-12:00, Su 09:00-11:30
-w1369742440|Ignite Church|35.9530|-96.0071|||Glenpool|OK
-w1373758552|First Baptist Church|35.9543|-96.0085|baptist|75 East Main Street South|Glenpool|OK
-w1490979060|Saint Paul's Episcopal Church|35.0836|-96.3987|episcopal|120 East 8th Street|Holdenville|OK|74848
-w1491044970|Good Shepherd Episcopal Church|35.9991|-96.0910|episcopal|1420 East Dewey Avenue|Sapulpa|OK|74066
-w1491046343|Saint Mark's Episcopal Church|35.2297|-96.6736|episcopal||Seminole|OK|74818
-w1491047379|Emmanuel Episcopal Church|35.3331|-96.9233|episcopal|501 North Broadway Avenue|Shawnee|OK|74802
-w1525886893|St Paul's United Methodist Church|35.4330|-96.3031|methodist||Okemah|OK
-w1525886901|Pentecostal Holiness Church|35.4318|-96.3089|pentecostal||Okemah|OK
-w1525886903|Victory Christian Center|35.4298|-96.3115|||Okemah|OK
-w1561245662|First Baptist Church Wetumka|35.2314|-96.2356|baptist||Wetumka|OK
-w1567663310|Wilson Community Baptist Christ Church|35.5080|-96.0367|baptist||Henryetta|OK
-w208008397|Southern Hills Missionary Baptist Church|35.9700|-96.1185|baptist|2501 South Hickory Street|Sapulpa|OK|74066
+w1354307085|Triumph|35.9025|-96.0171||2125 West 181st Street South|Mounds|OK|74047|(918) 827-6511|http://www.triumphtulsa.com/
+w1354570818|Faith Church|35.9189|-96.0135||1901 West 171st Street South|Glenpool|OK|74033|(918) 321-2720|https://faithchurchnow.com/|Mo 09:00-16:30, Tu 09:00-16:30, We 09:00-19:30, Th 09:00-16:30, Fr 09:00-12:00, Su 09:00-11:30
+w1369742440|Ignite Church|35.9530|-96.0071||14699 S Birch St|Glenpool|OK|74033|(918) 322-8007|https://ignitetulsa.church/
+w1373758552|First Baptist Church|35.9543|-96.0085|baptist|75 East Main Street South|Glenpool|OK|74033|(918) 322-5229|http://fbcglenpool.com
+w1490979060|Saint Paul's Episcopal Church|35.0836|-96.3987|episcopal|120 East 8th Street|Holdenville|OK|74848|(405) 379-5879|http://saintpaul.episcopaloklahoma.org/
+w1491044970|Good Shepherd Episcopal Church|35.9991|-96.0910|episcopal|1420 East Dewey Avenue|Sapulpa|OK|74066|(918) 224-5144|https://goodshepherdsapulpa.org
+w1491046343|Saint Mark's Episcopal Church|35.2297|-96.6736|episcopal|N Highland St|Seminole|OK|74818|(405) 382-2192
+w1491047379|Emmanuel Episcopal Church|35.3331|-96.9233|episcopal|501 North Broadway Avenue|Shawnee|OK|74802|(405) 273-1374|http://www.emmanuelshawnee.com/
+w1525886893|St Paul's United Methodist Church|35.4330|-96.3031|methodist|202 N 3rd St|Okemah|OK|74859|(918) 623-0265
+w1525886901|Pentecostal Holiness Church|35.4318|-96.3089|pentecostal|706 W Broadway St|Okemah|OK|74859|(918) 623-0318|https://tithe.ly/give
+w1525886903|Victory Christian Center|35.4298|-96.3115|||Okemah|OK||(918) 650-2884|http://victory.com
+w1561245662|First Baptist Church Wetumka|35.2314|-96.2356|baptist|500 E OK-9|Wetumka|OK|74883|(405) 452-4000|http://fbctyler.org/
+w1567663310|Wilson Community Baptist Christ Church|35.5080|-96.0367|baptist|8849 Chestnut Rd|Henryetta|OK|74437|(918) 557-2214|https://www.wilsonbaptistchurch.com/
+w208008397|Southern Hills Missionary Baptist Church|35.9700|-96.1185|baptist|2501 South Hickory Street|Sapulpa|OK|74066|(918) 224-7358|http://shbctulsa.org
 w288637010|Pleasant Hill Church|35.5264|-96.3879|||Boley|OK
-w375309084|Baptist Church|35.7437|-96.0709|baptist||Beggs|OK
-w569137499|Sapulpa Bible Church|35.9863|-96.0827|baptist||Sapulpa|OK||||Su 10:00-12:00
-w676555900|Tecumseh Pentecostal Church of God|35.2575|-96.9392|pentecostal|210 West Washington Street|Tecumseh|OK|74873
-w676917232|Broadway United Methodist Church|35.2553|-96.9371|methodist|302 South Broadway Street|Tecumseh|OK|74873|||Su 11:00
-w68147484|Blue Bell Free Will Baptist Church|35.9890|-96.2258|baptist||Kellyville|OK
+w375309084|Baptist Church|35.7437|-96.0709|baptist|209 E 1st St|Beggs|OK|74421
+w569137499|Sapulpa Bible Church|35.9863|-96.0827|baptist|1119 Brenner Rd|Sapulpa|OK|74066|(918) 224-0855|http://www.SapulpaBibleChurch.com/|Su 10:00-12:00
+w676555900|Tecumseh Pentecostal Church of God|35.2575|-96.9392|pentecostal|210 West Washington Street|Tecumseh|OK|74873|(405) 598-2287|https://onechurchtecumseh.org/
+w676917232|Broadway United Methodist Church|35.2553|-96.9371|methodist|302 South Broadway Street|Tecumseh|OK|74873|(405) 598-2211|http://www.umc.org/|Su 11:00
+w68147484|Blue Bell Free Will Baptist Church|35.9890|-96.2258|baptist|20821 OK-33|Kellyville|OK|74066|(918) 247-6776
 w825281189|Cheyarha Church|35.2473|-96.6266|||Seminole|OK
 w825283827|Saint Matthews Church|35.2390|-96.6183|||Seminole|OK
-w878049145|Kiefer First Christian Church|35.9450|-96.0548|||Kiefer|OK
-w916269533|First Baptist Church of Agra|35.8946|-96.8718|baptist||Tryon|OK
+w878049145|Kiefer First Christian Church|35.9450|-96.0548|disciples|649 Indiana Ave|Kiefer|OK|74041|(918) 321-8030|http://fcclife.me
+w916269533|First Baptist Church of Agra|35.8946|-96.8718|baptist|416 Roosevelt St|Tryon|OK|74824|(918) 375-2550|http://www.abc-usa.org
 w916269534|Church of the Firstborn Agra|35.8938|-96.8744|other||Tryon|OK

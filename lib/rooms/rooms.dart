@@ -341,6 +341,7 @@ final roomWings = <String, List<(String?, List<RoomCard>)>>{
     ]),
     (msg('Find each other'), [
       _room('near', msg('Groups and churches near you'), msg('Find one, or put yours on the map'), Icons.location_on_outlined),
+      _room('findchurch', msg('Church directory and map'), msg('Every church, by name, by place or A to Z, and the way there'), Icons.church_outlined),
     ]),
     (msg('Do it together'), [
       _room('chain', msg('The chain'), msg('A chapter, one verse each, joined into one recording'), Icons.link_outlined),

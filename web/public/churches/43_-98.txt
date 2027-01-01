@@ -1,38 +1,38 @@
-n12641801409|Calvary Lutheran Church|43.0825|-97.1542|lutheran||Irene|SD
-n12745417411|St Mary's Catholic Church|43.7268|-97.3901|catholic||Salem|SD
-n13143292570|Saints Peter & Paul Catholic Church|43.4786|-97.9944|catholic||Dimock|SD
-n13162075267|Ethan United Methodist Church|43.5466|-97.9848|methodist|206 East Ash Street|Ethan|SD|57334||https://www.ethanumc.org/
+n12641801409|Calvary Lutheran Church|43.0825|-97.1542|lutheran|225 E Main St|Irene|SD|57037|(605) 263-3527|https://www.calvarylutheranchurchirene.com/
+n12745417411|St Mary's Catholic Church|43.7268|-97.3901|catholic|300 W Vermont Ave|Salem|SD|57058|(605) 425-2607|http://www.salemcatholic.org/
+n13143292570|Saints Peter & Paul Catholic Church|43.4786|-97.9944|catholic|146 W 1st St|Dimock|SD|57331|(605) 928-3883|https://www.parishesonline.com/find/ss-peter-and-paul-church-57331
+n13162075267|Ethan United Methodist Church|43.5466|-97.9848|methodist|206 East Ash Street|Ethan|SD|57334|(605) 299-6450|https://www.ethanumc.org/
 n14058686642|Bethany Mennonite Church|43.3500|-97.4396|mennonite|509 South Juniper Street|Freeman|SD|57029|(605) 925-7311|http://bethanymennonite.com/
 n2104831566|St. Paul Lutheran Church|43.3481|-97.4297|lutheran|615 East 7th Street|Freeman|SD|57029|(605) 925-7219|https://stpaulfreemanlcms.blogspot.com/
 n357081085|Bethel Church|43.4953|-97.3392|||Monroe|SD
-n357081099|Bethesda Church|43.4305|-97.3292|||Marion|SD
+n357081099|Bethesda Church|43.4305|-97.3292||44354 273rd St|Marion|SD|57043|(605) 648-3853|https://bethesdamarion.church/
 n357081106|Bethlehem Church|43.1261|-97.4387|||Mayfield|SD
 n357082182|Ebenezer Church|43.2122|-97.5137|||Menno|SD
 n357082312|Evangelical Church|43.4450|-97.3592|||Marion|SD
 n357082855|Grace Church|43.1486|-97.0020|||Centerville|SD
-n357083718|Hutterthal Church|43.4047|-97.4612|||Freeman|SD
+n357083718|Hutterthal Church|43.4047|-97.4612|mennonite|27473 437th Ave|Freeman|SD|57029|(605) 925-7286|http://www.hmcfreeman.org/
 n357083733|Idylwilde Church|43.2272|-97.3192|||Spring Valley|SD
-n357083754|Immanuel Church|43.8336|-97.5087|||Canova|SD
-n357084649|Martinus Church|43.0394|-97.4381|||Yankton|SD
+n357083754|Immanuel Church|43.8336|-97.5087|lutheran|24500 435th Ave|Canova|SD|57321|(605) 523-2352|http://immanuellutheranchurch.com
+n357084649|Martinus Church|43.0394|-97.4381|lutheran|43804 300th St|Yankton|SD|57067|(605) 589-3195|http://www.martinuslutheran.org/
 n357085114|Nazarene Church|43.1117|-97.2645|nazarene||Mayfield|SD
 n357085178|New Hutterthal Church|43.4503|-97.5601|||Clayton|SD
 n357085538|Our Saviours Church|43.1519|-97.5792|||Menno|SD
-n357086084|Ramsey Church|43.8330|-97.2278|||Orland|SD
+n357086084|Ramsey Church|43.8330|-97.2278|baptist|44870 245th St|Orland|SD|57048|(605) 363-5247|http://www.ramseybaptist.com/
 n357086274|Riverside Church|43.5294|-97.3278|||Canistota|SD
 n357086549|Saints Cyril and Mehodius Church|43.1333|-97.8801|||Kaylor|SD
 n357086679|Saint Columba Church|43.0966|-97.3187|||Mayfield|SD
 n357086712|Saint Jacobs Church|43.8055|-97.0495|||Franklin|SD
-n357087152|Salem Church|43.2436|-97.3995|||Spring Valley|SD
-n357087155|Salem Mennonite Church|43.3133|-97.3409|mennonite||Freeman|SD
-n357087159|Salem Church|43.4433|-97.5653|||Clayton|SD
+n357087152|Salem Church|43.2436|-97.3995|lutheran|28587 440th Ave|Spring Valley|SD|57029|(605) 327-3566
+n357087155|Salem Mennonite Church|43.3133|-97.3409|mennonite|28103 443rd Ave|Freeman|SD|57029|(605) 925-4553|http://southchurchsd.org/
+n357087159|Salem Church|43.4433|-97.5653||43173 272nd St|Clayton|SD|57319|(360) 228-5120|http://www.salemmbchurch.com/
 n357087202|Saron Church|43.1542|-97.4698|||Yankton|SD
 n357087680|Sigel Church|43.0392|-97.4220|||Yankton|SD
 n357087683|Silver Lake Church|43.4480|-97.4217|||Freeman|SD
-n357087929|Spring Valley Church|43.1986|-97.2589|||Spring Valley|SD
+n357087929|Spring Valley Church|43.1986|-97.2589|lutheran|44707 289th St|Spring Valley|SD|57070|(605) 327-3327|http://svlcvib.org/
 n357087931|Spring Valley Church|43.5328|-97.2289|||Monroe|SD
-n357088088|Sun Prairie Church|43.8472|-97.4078|||Canova|SD
+n357088088|Sun Prairie Church|43.8472|-97.4078|baptist|24408 440th Ave|Canova|SD|57058|(605) 247-3327|http://www.sunprairiebaptist.com/
 n357088376|Trinity Church|43.3139|-97.5028|||Freeman|SD
-n357088401|Trondhjem Church|43.0328|-97.2345|||Irene|SD
+n357088401|Trondhjem Church|43.0328|-97.2345|lutheran|30060 448th Ave|Irene|SD|57072|(605) 263-3841
 n357088429|Turkey Valley Church|43.1261|-97.1806|||Irene|SD
 n357088497|Union Church|43.9225|-97.4101|||Canova|SD
 n357088528|United Church|43.4459|-97.0623|||Parker|SD
@@ -40,7 +40,7 @@ n357088545|Unity Church|43.4147|-97.6195|||Clayton|SD
 n357089114|Wittenberg Church|43.3289|-97.6890|||Olivet|SD
 n357089236|Zion Church|43.1842|-97.4228|||Spring Valley|SD
 n357097973|Lutheran Church|43.0966|-97.7533|lutheran||Scotland|SD
-n357098051|Danzig Church|43.0539|-97.9859|||Tyndall|SD
+n357098051|Danzig Church|43.0539|-97.9859|baptist|41018 299th St|Tyndall|SD|57315|(605) 286-3695|http://www.danzigbaptistchurch.com/
 n357098098|Evangelical Church|43.8186|-97.3873|||Salem|SD
 n357098125|Farwell Church|43.8655|-97.9048|||Plano|SD
 n357098197|Immanuel Church|43.1255|-97.9401|||Tyndall|SD
@@ -48,23 +48,77 @@ n357098273|Plum Creek Church|43.4905|-97.6787|||Clayton|SD
 n357098318|Saint Joseph Church|43.5580|-97.1173|||Humboldt|SD
 n357098345|Saint Peters Church|43.8608|-97.1687|||Orland|SD
 n357098910|Spring Valley Church|43.2275|-97.2698|||Spring Valley|SD
-w1084354676|St Paul's Lutheran Church|43.1457|-97.7206|lutheran||Scotland|SD
-w1084354677|St George's Catholic Church|43.1459|-97.7181|catholic||Scotland|SD
-w1084354678|Scotland Community Church|43.1452|-97.7173|nondenom||Scotland|SD
+o104682415811181|Our Savior's Lutheran Church|43.1522|-97.5794|lutheran|29219 431st Ave|Menno|SD|57045|(605) 387-5241|http://en.wikipedia.org/wiki/index.html
+o107166779533153|Kingston, Iowa United Methodist Church|43.0689|-97.0312|methodist|5513 205th St|Mediapolis|IA|52637|(319) 937-6680|http://www.kingstonumc.org/
+o118796111187071|Immanuel Lutheran Church|43.2363|-97.5798|lutheran|255 W Juniper St|Menno|SD|57045|(605) 387-5188|http://immanuellutheranchurch.com/
+o119741732524562|St Ann's Catholic Church|43.6441|-97.0784|catholic|204 S Jefferson St|Humboldt|SD|57035|(605) 363-3330|http://www.stpatricksandanns.org
+o124590918195510|Parker First Baptist Church|43.4016|-97.1194|baptist|45415-45419 275th St|Parker|SD|57053|(605) 297-3259|http://firstbaptistchurchofparker.com/
+o129110858870093|Grace Lutheran Church|43.3963|-97.1315|lutheran|490 E 1st St|Parker|SD|57053|(605) 297-4417|http://www.gracelutheranparker.com/
+o130863650812046|Faith Lutheran Church of Humboldt|43.6409|-97.0736|lutheran|511 S Main St|Humboldt|SD|57035|(605) 363-3700
+o131118581879535|St Boniface Idylwilde Catholic Church|43.2335|-97.3584|catholic|28656 442nd Ave|Freeman|SD|57029|(605) 327-3438
+o153034508585871|Unite Church|43.7284|-97.3871||432 N Main St|Salem|SD|57058|(605) 425-2245|http://www.unitechurchsd.com/
+o160812150057958|Zion Lutheran Church|43.5559|-97.5025|lutheran|811 N Main Ave|Bridgewater|SD|57319|(605) 729-2773|https://www.paypal.com/paypalme/zionlutheranbh20
+o163303303377553|Zion Lutheran Church|43.2790|-97.0936|lutheran|700 Oregon Ave|Hurley|SD|57036|(605) 563-2904|https://locator.lcms.org/church/c/438081
+o169821020010292|Zion Bible Church|43.5575|-97.5014|nondenom|950 N Main Ave|Bridgewater|SD|57319|(605) 729-2301|http://thezionchurch.com/
+o170206106541243|Humboldt St Paul Lutheran Church|43.6458|-97.0773|lutheran|409 W 2nd Ave|Humboldt|SD|57035|(605) 363-3138
+o175955406853599|United Church Of Christ|43.1448|-97.7169|ucc|350 Williams St|Scotland|SD|57059|(605) 583-4187|https://www.globalministries.org
+o179387256333168|St Peter Lutheran Church|43.8606|-97.1699|lutheran|24311 452nd Ave|Madison|SD|57042|(605) 256-3844
+o185128130802661|Harmony Presbyterian Church|43.2839|-97.0910|presbyterian|301 Monroe St|Hurley|SD|57036|(605) 238-5790
+o185316007348816|United Methodist Church|43.6555|-97.7827|methodist|600 Main St|Alexandria|SD|57311|(605) 239-4343|http://www.umc.org/
+o189450810254912|First Presbyterian Church of Parker|43.3978|-97.1348|presbyterian||Parker|SD|57053|(605) 297-3435|http://www.pcusa.org
+o193036769230337|Bethany Lutheran Church|43.1734|-97.0829|lutheran|106 W Lincoln Ave|Viborg|SD|57070|(605) 326-5619
+o195219639299184|St Martin's Lutheran Church|43.6545|-97.7810|lutheran|500 5th St|Alexandria|SD|57311|(605) 239-4421|http://stmartinslutheranchurch.com
+o200339586839545|St Patrick's Catholic Church|43.0095|-97.1039|catholic|209 Iowa St|Wakonda|SD|57073|(605) 267-2676|http://stpatrickscatholicchurch18.placeweb.site
+o202944279756393|Calvary Reformed Church|43.4882|-97.2152|reformed|210 North St E|Monroe|SD|57047|(605) 297-4283|http://www.calvaryreformed.com/
+o204365890410966|St Mary of Mercy|43.6546|-97.7846|catholic|220 5th St|Alexandria|SD|57311|(605) 239-4578|http://www.parishesonline.com/find/st-mary-of-mercy
+o206099440434858|Irene United Methodist Church|43.0811|-97.1589|methodist|228 S Dakota Ave|Irene|SD|57037|(605) 263-3367|https://www.irenesd.com/index.asp
+o21219750678900|United Church of Canistota|43.5953|-97.2895||115 N Railway Ave|Canistota|SD|57012|(605) 296-3339|http://uccanistota.org
+o21839473264703|First Baptist Church Viborg South Dakota|43.1708|-97.0814|baptist||Viborg|SD
+o229112461429970|St. Christina Catholic Church|43.3966|-97.1405|catholic|380 W 1st St|Parker|SD|57053|(605) 937-8359|https://linktr.ee/stfrancispastorate
+o230861530738487|Hutterthal Mennonite Church|43.3470|-97.4321|mennonite|809 S Walnut St|Freeman|SD|57029|(605) 925-7186|http://hmcfreeman.org
+o231192231242333|First Baptist Church|43.6024|-97.6193|baptist|630 1st Ave|Emery|SD|57332|(605) 449-4264|http://www.fbcemery.org
+o232165719786094|First Lutheran Church|43.0061|-97.1039|lutheran|411 Ohio St|Wakonda|SD|57073|(605) 267-2625|http://firstlutheransd.org
+o236605799456827|Emmaus Lutheran Church|43.2233|-97.9626|lutheran|400 S Dobson St|Tripp|SD|57376|(605) 935-6725
+o242177146203648|Viborg United Methodist Church|43.1683|-97.0813|methodist|101 E Lewis Ave|Viborg|SD|57070|(605) 326-5068|http://www.umc.org
+o247135517347136|Montrose United Methodist Church|43.7002|-97.1853|methodist|109 2nd Ave|Montrose|SD|57048|(605) 363-5004|http://montrosesdumc.org/
+o248606964080762|Hurley Seventh-Day Adventist Church|43.2770|-97.0920|adventist|900 Park Blvd|Hurley|SD|57036|(605) 653-9647|http://www.hurleyadventistchurch.org/
+o251976133300220|Zion Lutheran Church|43.5992|-97.2936|lutheran|350 W Elm St|Canistota|SD|57012|(605) 296-3166|http://www.zionandstjohn.com/
+o262837808327952|Wakonda United Methodist Church|43.0077|-97.1075|methodist|201 Kansas St|Wakonda|SD|57073|(605) 267-2584|http://www.umc.org
+o263414603953695|Abundant Life Church|43.9936|-97.1258||812 10th St SW|Madison|SD|57042|(605) 427-5433|http://www.alcmadison.org/
+o281411365115189|First American Lutheran Church|43.2243|-97.9640|lutheran|300 S Carpenter St|Tripp|SD|57376|(605) 935-6941|http://www.FAHope.org/
+o30077439815003|First Church of Monroe|43.4879|-97.2203||101 West St|Monroe|SD|57047
+o32070346204439|St Boniface Idywilde Catholic|43.2271|-97.3190|catholic|28703 444th Ave|Freeman|SD|57029|(605) 583-4318|http://www.stbonifaceparish.com
+o34634671181923|Hurley United Methodist Church|43.2820|-97.0931|methodist|501 Park Blvd|Hurley|SD|57036|(605) 238-5702|http://www.umc.org
+o3830232617947|Our Redeemer Lutheran Church|43.1213|-97.3975|lutheran|29432 US-81|Irene|SD|57037|(605) 263-3724|http://ourredeemerlutheran.com/
+o47832009179122|Bethel Baptist Church|43.0074|-97.1053|baptist|303 Ohio St|Wakonda|SD|57073|(605) 267-1100|http://sasb.org/wakonda/index.html
+o52926889620957|Fulton Christian Fellowship|43.7151|-97.8267||25310 419th Ave|Fulton|SD|57340|(605) 251-0258|http://fcfsd.org
+o62581500863737|Church of the Nazarene|43.1737|-97.0813|nazarene|226 N Main St|Viborg|SD|57070|(605) 326-5479|http://nazarene.org/
+o63860227117135|St Peter's Lutheran Church|43.4438|-97.6681|lutheran|42652 272nd St|Emery|SD|57332|(605) 825-4222|https://www.saintpeters.org
+o65049367726774|Immanuel Free Lutheran Church|43.0854|-97.0415|lutheran|29686 458th Ave|Centerville|SD|57014|(605) 563-2017
+o78027911636726|St Stephen Catholic Church|43.5514|-97.5035|catholic|350 N Juniper Ave|Bridgewater|SD|57319|(605) 239-4578
+o88890700541811|United Brethren Church in Christ|43.4270|-97.8034|mennonite|27308 Benson Rd|Parkston|SD|57366
+o90758754991098|St John's Lutheran Church|43.7024|-97.1855|lutheran|201W Clark St|Montrose|SD|57048|(605) 363-5023|https://www.zionandstjohn.com/
+o94174819744605|St Martin of Tours Catholic Church|43.6044|-97.6231|catholic|342 3rd Ave|Emery|SD|57332|(605) 239-4578|http://www.parishesonline.com/find/st-martin-church-57332
+o9556214209080|Our Savior Lutheran Church|43.1668|-97.0803|lutheran|214 S Harvey St|Viborg|SD|57070|(605) 326-5577|http://oslcvib.org/
+o98800754995608|Emmanuel Presbyterian Church|43.4225|-97.2603|presbyterian|102 E 1st St|Marion|SD|57043|(605) 648-3876|http://marionpresbyterian.com/
+o99442695692869|St Patricks Parish Hall|43.7023|-97.1869||211 N Church Ave|Montrose|SD|57048|(605) 363-5068
+w1084354676|St Paul's Lutheran Church|43.1457|-97.7206|lutheran|940 First St|Scotland|SD|57059|(605) 583-2506
+w1084354677|St George's Catholic Church|43.1459|-97.7181|catholic|930 3rd St|Scotland|SD|57059|(605) 583-4318|https://stmartintours.org/
+w1084354678|Scotland Community Church|43.1452|-97.7173|nondenom|350 Williams St|Scotland|SD|57059|(605) 583-4187|http://www.scotlandcommunitychurch.com/
 w1084354686|Fellowship Baptist Church|43.1477|-97.7186|baptist||Scotland|SD
 w1084355023|First Presbyterian Church|43.1508|-97.7173|presbyterian||Scotland|SD
-w1084355306|Zion Lutheran Church|43.1524|-97.7252|lutheran||Scotland|SD
-w1339126604|Center Free Lutheran Church|43.8336|-97.3471|lutheran|44312 245th Street|Salem|SD
-w1357891022|Faith Lutheran Church|43.3888|-97.9879|lutheran||Parkston|SD
-w1357891023|Parkston Congregational Church|43.3911|-97.9883|ucc||Parkston|SD
-w1357891027|Salem Lutheran Church|43.3924|-97.9864|lutheran||Parkston|SD
-w1357891035|Sacred Heart Catholic Church|43.3951|-97.9906|catholic||Parkston|SD
-w1359146024|Salem Reformed Church|43.2332|-97.5789|reformed||Menno|SD
-w1359146026|Grace Lutheran Church|43.2360|-97.5727|lutheran||Menno|SD
-w1359146028|Zion Reformed Church|43.2389|-97.5715|reformed||Menno|SD
-w1359146101|Fellowship Harvest Community Church|43.3486|-97.4194|nondenom||Freeman|SD
+w1084355306|Zion Lutheran Church|43.1524|-97.7252|lutheran|321 Stafford Street|Scotland|SD|57059|(605) 583-2931|http://scotland.lutheranweb.net
+w1339126604|Center Free Lutheran Church|43.8336|-97.3471|lutheran|44312 245th Street|Salem|SD|57058|(605) 247-3264|http://lutheransonline.com
+w1357891022|Faith Lutheran Church|43.3888|-97.9879|lutheran|201 W Cherry St|Parkston|SD|57366|(605) 928-3876|https://flcparkston.org/
+w1357891023|Parkston Congregational Church|43.3911|-97.9883|ucc|209 W Teek St|Parkston|SD|57366|(605) 928-3866
+w1357891027|Salem Lutheran Church|43.3924|-97.9864|lutheran|301 S 1st St|Parkston|SD|57366|(605) 928-3752|http://www.salemlutherannet.com/
+w1357891035|Sacred Heart Catholic Church|43.3951|-97.9906|catholic|411 W Main St|Parkston|SD|57366|(605) 928-3676|http://www.sfcatholic.org
+w1359146024|Salem Reformed Church|43.2332|-97.5789|reformed|707 S 5th St|Menno|SD|57045|(605) 387-5334|http://salemreformedchurch.com/
+w1359146026|Grace Lutheran Church|43.2360|-97.5727|lutheran|511 S Pine St|Menno|SD|57045|(605) 387-5241|https://gracelutheranmenno.weebly.com/
+w1359146028|Zion Reformed Church|43.2389|-97.5715|reformed|220 S Pine St|Menno|SD|57045|(605) 387-5536
+w1359146101|Fellowship Harvest Community Church|43.3486|-97.4194|nondenom|702 US-81|Freeman|SD|57029|(605) 661-0938|http://www.fellowshipharvest.org/
 w1468588850|Church of the Epiphany|43.8490|-97.6612|catholic|106 Jackson Street|Epiphany|SD|57321
-w200509383|Salem-Zion Mennonite Church|43.3513|-97.3381|mennonite||Freeman|SD
-w200682220|Missionary Church|43.3495|-97.4272|||Freeman|SD
-w210152352|Bethlehem Reformed Church OPC|43.3524|-97.4288|reformed||Freeman|SD
-w750087360|Memorial Baptist Church|43.3993|-97.9945|baptist||Parkston|SD
+w200509383|Salem-Zion Mennonite Church|43.3513|-97.3381|mennonite|27844 443rd Ave|Freeman|SD|57029|(605) 925-7771|http://mennoniteusa.org/
+w200682220|Missionary Church|43.3495|-97.4272||610 S Albert St|Freeman|SD|57029|(605) 925-7846|http://www.freemanmissionarychurch.org/
+w210152352|Bethlehem Reformed Church OPC|43.3524|-97.4288|reformed|300 S Relanto St|Freeman|SD|57029|(605) 925-7642
+w750087360|Memorial Baptist Church|43.3993|-97.9945|baptist|701 W Glynn Dr|Parkston|SD|57366|(605) 928-7391|http://www.parkstonbaptist.com/

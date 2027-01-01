@@ -1,150 +1,344 @@
 n11359271508|The Potter's House|31.8895|-102.3465|nondenom|3952 East 42nd Street|Odessa|TX
-n12588883037|Life Challenge|31.8988|-102.3539|other|4500 North Grandview Avenue|Odessa|TX|79762
-n12950015132|Saint Anthony Catholic Church|31.8266|-102.3769|catholic||Odessa|TX
-n14366064804|Iglesia del Dios Vivo|31.8262|-102.4509|||West Odessa|TX||||||es
-n1884659074|Christ Lutheran|31.8612|-102.3812|lutheran||Odessa|TX||(432) 337-4100
-n356699953|Belmont Church|31.8454|-102.3838|||Odessa|TX
-n356700023|Bethany Church|31.8910|-102.3718|||Odessa|TX
-n356701963|Chapel Hill Church|31.8982|-102.3622|||Odessa|TX
+n12588883037|Life Challenge|31.8988|-102.3539|other|4500 North Grandview Avenue|Odessa|TX|79762|(432) 363-5433|http://www.lcodessa.org/
+n12950015132|Saint Anthony Catholic Church|31.8266|-102.3769|catholic|1321 W Monahans St|Odessa|TX|79763|(432) 337-2213|https://www.stjosephanthonychurches.org
+n14366064804|Iglesia del Dios Vivo|31.8262|-102.4509||6841 W Dunn St|West Odessa|TX|79763|(432) 661-4733||||es
+n1884659074|Christ Lutheran|31.8612|-102.3812|lutheran|2002 N Lincoln Ave|Odessa|TX|79761|(432) 337-4100|http://www.christchurchplano.org
+n356699953|Belmont Church|31.8454|-102.3838|baptist|1200 W 8th St|Odessa|TX|79763|(432) 332-0248|http://www.belmontbaptist.org/
+n356700023|Bethany Church|31.8910|-102.3718||4522 N Everglade Ave|Odessa|TX|79762|(432) 366-5971|http://www.bccodessa.org/
+n356701963|Chapel Hill Church|31.8982|-102.3622|baptist|1820 E 52nd St|Odessa|TX|79762|(432) 550-6080|http://www.chbcodessa.org/
 n356702849|Cotton Flat Church|31.9154|-102.0551|||Cotton Flat|TX
 n356707088|Greenfield Acres Church|31.9062|-102.4143|||Black Gold District|TX
 n356707657|Harrisdale Church|31.8629|-102.4126|||Odessa|TX
 n356707878|Henderson Heights Church|31.8412|-102.4160|||Odessa|TX
-n356713421|Northside Church|31.8911|-102.3889|||Odessa|TX
+n356713421|Northside Church|31.8911|-102.3889|baptist|100 W 50th St|Odessa|TX|79764|(432) 366-3679|http://nsbc-tx.org/
 n356714112|Pacifie Road Church|31.8446|-102.4096|||Westside|TX
 n356718682|Penwell Church|31.7237|-102.5996|||Penwell|TX
-n356720721|St. Johns Episcopal Church|31.8376|-102.3886|episcopal||Odessa|TX
+n356720721|St. Johns Episcopal Church|31.8376|-102.3886|episcopal|401 N County Rd W|Odessa|TX|79763|(432) 333-6022|http://www.stjohnsodessa.org/
 n356721043|Saint Paul United Methodist Church|31.9804|-102.1337|methodist|4501 Thomason Drive|Midland|TX|79703|(432) 694-2544|http://stpaulumcmidland.com/
 n356725910|Tower Church|31.9540|-102.1051|||Midland|TX
 n356727291|West Park Church|31.8487|-102.3990|||Westside|TX
 n356727356|Templo Aposento Alto|31.8463|-102.4801|pentecostal||West Odessa|TX||||||es
-n356820951|First Baptist Church|31.3828|-102.3475|baptist||Crane|TX
-n356820954|Tabernacle Baptist Church|31.3982|-102.3521|baptist||Crane|TX
-n356820957|Good Shepherd Catholic Church|31.3937|-102.3555|catholic||Crane|TX
+n356820951|First Baptist Church|31.3828|-102.3475|baptist|101 E 20th St|Crane|TX|79731|(432) 558-3523|http://www.fbccrane.com/
+n356820954|Tabernacle Baptist Church|31.3982|-102.3521|baptist|207 W 5th St|Crane|TX|79731|(432) 558-3336|http://tbckingsport.weebly.com/
+n356820957|Good Shepherd Catholic Church|31.3937|-102.3555|catholic|810 S Virginia St|Crane|TX|79731|(432) 530-7026|http://www.goodshepherdcrane.com/
 n356820960|United Pentecostal Church|31.3965|-102.3501|pentecostal||Crane|TX
 n356823319|New Jerusalem Pentecostal Church|31.8501|-102.3490|pentecostal||Odessa|TX
 n356823328|Abundant Grace Fellowship Church|31.8987|-102.3510|||Odessa|TX
-n356823336|Carter Chapel Church|31.8435|-102.3565|||Odessa|TX
-n356823339|Full Gospel Covenant Church|31.8310|-102.4576|pentecostal||West Odessa|TX
+n356823336|Carter Chapel Church|31.8435|-102.3565||821 Humble Ave|Odessa|TX|79761|(432) 333-4010
+n356823339|Full Gospel Covenant Church|31.8310|-102.4576|pentecostal|7500 W 10th St|West Odessa|TX|79763|(432) 381-0355|http://fgccodessa.com/
 n356823344|Walkers Chapel Church|31.8510|-102.3451|||Odessa|TX
 n356823390|Bible Free Will Baptist Church|31.8848|-102.4115|baptist||Odessa|TX
-n356823394|Central Baptist Church|31.8571|-102.3743|baptist||Odessa|TX
+n356823394|Central Baptist Church|31.8571|-102.3743|baptist|1416 N Texas Ave|Odessa|TX|79761|(432) 337-6417|https://www.sbc.net/
 n356823398|Dunn Street Baptist Church|31.8223|-102.4674|baptist||West Odessa|TX
 n356823402|First Baptist Church Mission Odessa|31.8490|-102.3615|baptist||Odessa|TX
-n356823406|Greater Saint John Baptist Church|31.8465|-102.3613|baptist|212 South Muskingum Avenue|Odessa|TX|79761|(432) 332-4085
+n356823406|Greater Saint John Baptist Church|31.8465|-102.3613|baptist|212 South Muskingum Avenue|Odessa|TX|79761|(432) 332-4085|https://greater-st-john-baptist-church-tx.hub.biz/
 n356823411|Greater Saint Luke Baptist Church|31.8468|-102.4093|baptist||Westside|TX
-n356823414|Greenfield Acres Baptist Church|31.9062|-102.4149|baptist||Black Gold District|TX
-n356823418|Immanuel Baptist Church|31.8779|-102.3363|baptist||Odessa|TX
-n356823422|King Soloman Baptist Church|31.8529|-102.3460|baptist||Odessa|TX
-n356823426|Kingston Auenue Baptist Church|31.8952|-102.3797|baptist||Odessa|TX
+n356823414|Greenfield Acres Baptist Church|31.9062|-102.4149|baptist|2114 W Yukon Rd|Black Gold District|TX|79764|(432) 366-6963
+n356823418|Immanuel Baptist Church|31.8779|-102.3363|baptist|4020 E University Blvd|Odessa|TX|79762|(432) 366-4439|http://immanuelodessa.com/
+n356823422|King Soloman Baptist Church|31.8529|-102.3460|baptist|230 Bunche Ave|Odessa|TX|79761|(432) 580-5024|http://crescentpark.org
+n356823426|Kingston Auenue Baptist Church|31.8952|-102.3797|baptist|5200 Kingston Ave|Odessa|TX|79762|(432) 362-3577|http://www.kingstonabc.org
 n356823430|Midland Odessa Pecos Valley Baptist Church|31.8621|-102.3421|baptist||Odessa|TX
 n356823436|Mission Dorado Baptist Church|31.8860|-102.3543|baptist||Odessa|TX
-n356823443|Mount Zion Baptist Church|31.8443|-102.3488|baptist||Odessa|TX
+n356823443|Mount Zion Baptist Church|31.8443|-102.3488|baptist|701 Wabash Ave|Odessa|TX|79761|(432) 332-8235
 n356823448|Odessa Primitive Baptist Church|31.9118|-102.3788|baptist||Odessa|TX
-n356823452|Pilgrim Restaurant Baptist Church|31.8351|-102.3518|baptist||Odessa|TX
-n356823455|Rose of Sharon Baptist Church|31.8462|-102.3449|baptist||Odessa|TX
-n356823460|Saint James Baptist Church|31.8448|-102.3626|baptist||Odessa|TX
-n356823464|Tabernacle Baptist Church|31.8551|-102.4683|baptist||West Odessa|TX
+n356823452|Pilgrim Restaurant Baptist Church|31.8351|-102.3518|baptist|1401 S Dixie Blvd|Odessa|TX|79761|(432) 552-8431|https://pilgrim-rest-baptist-church-tx.hub.biz/
+n356823455|Rose of Sharon Baptist Church|31.8462|-102.3449|baptist|1615 E Murphy St|Odessa|TX|79761|(432) 580-3905|https://giv.li/t30rup
+n356823460|Saint James Baptist Church|31.8448|-102.3626|baptist|300 S Hancock Ave|Odessa|TX|79761|(432) 580-3306
+n356823464|Tabernacle Baptist Church|31.8551|-102.4683|baptist|3608 N Uranus Ave|West Odessa|TX|79764|(432) 381-3431
 n356823471|University Park Baptist Church|31.9307|-102.4090|baptist||Black Gold District|TX
-n356823480|Westover Baptist Church|31.8485|-102.4549|baptist||West Odessa|TX
-n356823486|Carver Heights Church of Christ|31.8326|-102.3537|churchofchrist||Odessa|TX
-n356823490|Church of Christ Terrace|31.8746|-102.3913|churchofchrist||Odessa|TX
+n356823480|Westover Baptist Church|31.8485|-102.4549|baptist|2540 N Torrance Ave|West Odessa|TX|79763|(432) 381-2877|http://www.westoverbaptistchurch.com
+n356823486|Carver Heights Church of Christ|31.8326|-102.3537|churchofchrist|403 Snyder St|Odessa|TX|79761|(432) 580-5313|http://www.church-of-christ.org
+n356823490|Church of Christ Terrace|31.8746|-102.3913|churchofchrist|3601 N Golder Ave|Odessa|TX|79764|(432) 366-6912
 n356823492|West University Church of Christ|31.8422|-102.4939|churchofchrist||West Odessa|TX
 n356823494|Highland and Bunche Street Church of Christ|31.8476|-102.3440|churchofchrist||Odessa|TX
-n356823496|Tanglewood Church of Christ|31.8701|-102.3279|churchofchrist||Odessa|TX
+n356823496|Tanglewood Church of Christ|31.8701|-102.3279|churchofchrist|1329 Tanglewood Ln|Odessa|TX|79761|(432) 366-3619|http://www.tanglewoodcofc.org/wordpress/
 n356823500|Washington Avenue Church of Christ|31.8507|-102.3771|churchofchrist||Odessa|TX
 n356823502|First Church of God|31.8640|-102.3488|pentecostal||Odessa|TX
-n356823504|Grandview Church of God|31.8698|-102.3461|pentecostal||Odessa|TX
-n356823510|Prayer House Church of God in Christ|31.8360|-102.3751|pentecostal||Odessa|TX
+n356823504|Grandview Church of God|31.8698|-102.3461|pentecostal|2109 N Grandview Ave|Odessa|TX|79761|(432) 366-2300|http://odessagrandview.org/cgi-sys/defaultwebpage.cgi
+n356823510|Prayer House Church of God in Christ|31.8360|-102.3751|pentecostal|404 Foster Ave|Odessa|TX|79763|(432) 333-4250|http://www.churchofgod.cc
 n356823535|Iglesia Episcopal San Miguel Church|31.8554|-102.3660|episcopal||Odessa|TX||||||es
-n356823541|Saint Barnabas Episcopal Church|31.8904|-102.3415|episcopal||Odessa|TX
-n356823546|Wesley Evangelical Methodist Church|31.9001|-102.3785|methodist||Odessa|TX
-n356823555|First Church of Nazarene|31.8959|-102.3542|nazarene|2223 Lyndale Drive|Odessa|TX|79762
-n356823572|Westside Apostolic Church|31.8434|-102.4792|pentecostal||West Odessa|TX
-n356823575|Bethel Assembly of God Church|31.8829|-102.3821|pentecostal||Odessa|TX
+n356823541|Saint Barnabas Episcopal Church|31.8904|-102.3415|episcopal|4141 Tanglewood Ln|Odessa|TX|79762|(432) 362-3881|http://www.forministry.com/USTXECUSASBE1/
+n356823546|Wesley Evangelical Methodist Church|31.9001|-102.3785|methodist|1211 E 57th St|Odessa|TX|79762|(432) 257-9241
+n356823555|First Church of Nazarene|31.8959|-102.3542|nazarene|2223 Lyndale Drive|Odessa|TX|79762|(432) 272-0221|http://www.ofn.church/
+n356823572|Westside Apostolic Church|31.8434|-102.4792|pentecostal|2500 N Tripp Ave|West Odessa|TX|79763|(432) 381-5513
+n356823575|Bethel Assembly of God Church|31.8829|-102.3821|pentecostal|319 E 42nd St|Odessa|TX|79762|(432) 366-6124|http://www.bethelodessa.org/
 n356823577|Buenas Nuevas Assembly of God Church|31.8376|-102.3926|pentecostal||Odessa|TX
 n356823580|First Assembly of God Church|31.8604|-102.3613|pentecostal||Odessa|TX
-n356823582|Beacon Baptist Church|31.8707|-102.3460|baptist||Odessa|TX
+n356823582|Beacon Baptist Church|31.8707|-102.3460|baptist|2119 N Grandview Ave|Odessa|TX|79761|(432) 362-8456|http://www.beaconbaptistodessa.com/about.html
 n356823585|Bethel Baptist Church|31.8426|-102.3574|baptist||Odessa|TX
 n356836649|Seventh Day Adventist Church|31.9910|-102.0740|adventist||Midland|TX
 n356836701|The Good Shepard Baptist Mission Church|31.9868|-102.1393|baptist||Midland|TX
 n356836705|Goodwill Baptist Church|31.9835|-102.0726|baptist||Midland|TX
-n356836710|Greater Mount Zion Baptist Church|31.9907|-102.0549|baptist||Midland|TX
-n356836716|Greater New Hope Baptist Church|31.9962|-102.0479|baptist||Midland|TX
+n356836710|Greater Mount Zion Baptist Church|31.9907|-102.0549|baptist||Midland|TX|79701|(432) 685-1301
+n356836716|Greater New Hope Baptist Church|31.9962|-102.0479|baptist|2400 E New York Ave|Midland|TX|79701|(432) 684-6893|https://greater-new-hope-baptist-church-tx-2.hub.biz
 n356836721|Greater Saint John Baptist Church|31.9940|-102.0521|baptist||Midland|TX
 n356836750|Second Baptist Church|31.9854|-102.1099|baptist||Midland|TX
 n356836753|South Memorial Baptist Church|31.9827|-102.0894|baptist||Midland|TX
 n356836757|Tall City Baptist Church|31.9796|-102.1157|baptist||Midland|TX
 n356836760|Temple Baptist Church|31.9804|-102.1274|baptist||Midland|TX
-n356836764|Travis Baptist Church|31.9818|-102.0618|baptist||Midland|TX
-n356836767|West Kentucky Baptist Church|31.9910|-102.0882|baptist||Midland|TX
-n356836782|Our Lady de San Juan Catholic Church|31.9862|-102.0810|catholic||Midland|TX
-n356836785|Saint Ann's Catholic Church|31.9960|-102.0957|catholic||Midland|TX
+n356836764|Travis Baptist Church|31.9818|-102.0618|baptist|1000 E Gist Ave|Midland|TX|79701|(432) 682-7812|https://www.sbc.net/
+n356836767|West Kentucky Baptist Church|31.9910|-102.0882|baptist|1507 W Kentucky Ave|Midland|TX|79701|(432) 684-6237|http://wkentuckyavebaptist.com/
+n356836782|Our Lady de San Juan Catholic Church|31.9862|-102.0810|catholic|1100 Camp St|Midland|TX|79701|(432) 570-0952|http://www.sanmiguelchurch.com/
+n356836785|Saint Ann's Catholic Church|31.9960|-102.0957|catholic|1906 W Texas Ave|Midland|TX|79701|(432) 682-6303|http://www.stannsparish.us/
 n356836794|Cuthbert and Austin Church of Christ|31.9982|-102.1190|churchofchrist||Midland|TX
 n356836798|East Side Church of Christ|31.9957|-102.0490|churchofchrist||Midland|TX
 n356836821|Cornerstone Church of God in Christ|31.9948|-102.0862|pentecostal||Midland|TX
 n356836847|Asbury United Methodist Church|31.9879|-102.0743|methodist||Midland|TX
-n356836858|Latin Free Methodist Church|31.9943|-102.0682|methodist||Midland|TX
-n356836967|Bethel Missionary Baptist Church|31.9968|-102.0529|baptist||Midland|TX
-n356836974|Cuthbert Avenue Baptist Church|31.9982|-102.1182|baptist||Midland|TX
-n356841653|Apostolic Church|31.5901|-102.8902|pentecostal||Monahans|TX
-n356841655|Rose of Sharon Assembly of God Church|31.5854|-102.8899|pentecostal||Monahans|TX
-n356841657|First Baptist Church|31.5904|-102.8927|baptist||Monahans|TX
-n356841661|Church of Christ|31.5940|-102.8879|churchofchrist||Monahans|TX
-n356841663|Saint Paul Lutheran Church|31.5807|-102.8879|lutheran||Monahans|TX
+n356836858|Latin Free Methodist Church|31.9943|-102.0682|methodist|411 S Terrell St|Midland|TX|79701|(432) 684-7938|http://www.freemethodistchurch.org
+n356836967|Bethel Missionary Baptist Church|31.9968|-102.0529|baptist|410 S Calhoun St|Midland|TX|79701|(432) 683-9465
+n356836974|Cuthbert Avenue Baptist Church|31.9982|-102.1182|baptist|3308 W Cuthbert Ave|Midland|TX|79703|(432) 694-6175
+n356841653|Apostolic Church|31.5901|-102.8902|pentecostal|610 S Allen Ave|Monahans|TX|79756|(432) 943-6118|http://www.apostolicchurch.org
+n356841655|Rose of Sharon Assembly of God Church|31.5854|-102.8899|pentecostal|101 W 12th St|Monahans|TX|79756|(432) 582-5107|http://www.ag.org
+n356841657|First Baptist Church|31.5904|-102.8927|baptist|504 S Alice Ave|Monahans|TX|79756|(432) 943-4301|http://www.fbcmonahans.com/
+n356841661|Church of Christ|31.5940|-102.8879|churchofchrist||Monahans|TX|79756|(432) 943-4594|http://3rddwightchurchofchrist.com/
+n356841663|Saint Paul Lutheran Church|31.5807|-102.8879|lutheran|1500 S Main Ave|Monahans|TX|79756|(432) 943-5888|http://www.lcms.org
 n356841667|First Presbyterian Church|31.5810|-102.8832|presbyterian||Monahans|TX
 n356853134|Crestview Baptist Church|31.9890|-102.1160|baptist||Midland|TX
-n4053316294|Iglesia Adventista Del Septimo Dia|31.8116|-102.3608|adventist||Odessa|TX||||||es
+n4053316294|Iglesia Adventista Del Septimo Dia|31.8116|-102.3608|adventist|2680 US-385|Odessa|TX|79766|(575) 441-6796||||es
 n4175221589|Johnson Chapel A.M.E. Church|31.8331|-102.3562|methodist||Odessa|TX
-n4175254065|Zion Fellowship of God|31.8435|-102.4820|nondenom||West Odessa|TX
+n4175254065|Zion Fellowship of God|31.8435|-102.4820|nondenom|9300 W 26th St|West Odessa|TX|79763|(432) 258-8456|https://azionfellowship.org/
 n4200692204|Odessa Gospel Lighthouse Church|31.9034|-102.3188|||Odessa|TX
-n4200698599|Life Unlimited Church|31.8988|-102.3173|pentecostal||Odessa|TX
-n5377984651|Connection Christian Church|31.8934|-102.3429|||Odessa|TX
+n4200698599|Life Unlimited Church|31.8988|-102.3173|pentecostal|4224 NE Loop 338|Odessa|TX|79762|(432) 362-1911|http://lifeunlimitedchurch.com/
+n5377984651|Connection Christian Church|31.8934|-102.3429||4241 Tanglewood Ln|Odessa|TX|79762|(432) 332-2954|http://odessaconnection.church/
 n5377984656|The Rock Odessa|31.8935|-102.3438||Penbrook Street|Odessa|TX|79762
 n5378003203|The Bridge|31.9197|-102.3568|||Odessa|TX
 n5536301230|New Dawn Fellowship|31.9005|-102.3380||4803 Plaza Boulevard|Odessa|TX|79762
-n6883713817|Worship Center Assembly of God Church|31.9176|-102.3677|pentecostal||Odessa|TX
+n6883713817|Worship Center Assembly of God Church|31.9176|-102.3677|pentecostal|1821 E Yukon Rd|Odessa|TX|79762|(432) 552-0241|http://www.ag.org
 n7557286857|Northwest Congregation|31.9390|-102.3780|||Odessa|TX|79764
-r19086690|Wilshire Park Baptist Church|31.9744|-102.1391|baptist||Midland|TX
-r6999551|Midland Chin Baptist Church|31.9980|-102.1079|baptist|2800 West Louisiana Avenue|Midland|TX|79701
-w1383909540|Faith Tabernacle Apostolic Church|31.9985|-102.0473|pentecostal||Midland|TX
-w1427612654|Sovereign Grace Church|31.9984|-102.1095|nondenom|2091 West Kansas Avenue|Midland|TX|79701
-w1503798582|Saint John the Apostle and Evangelist Catholic Church|31.5933|-102.8819|catholic|500 South Ike Avenue|Monahans|TX|79756|(432) 943-3453
+o100100527098210|Home Line Baptist Church|31.9793|-102.1165|baptist|3500 Anetta Dr|Midland|TX|79703|(432) 695-6365|http://Homelinebaptistchurch.com/
+o101843688509426|Shiloh Baptist Church|31.8418|-102.3433|baptist|1001 Barrett Ave|Odessa|TX|79761|(432) 333-8081|http://shilohbaptistchurch.net/
+o104446467787609|Redeemer Lutheran Church|31.8646|-102.3689|lutheran|824 E 18th St|Odessa|TX|79761|(806) 416-0951|http://redeemerlcmsodessa.com/
+o104610055366407|Faith Community Baptist Church|31.8435|-102.4902|baptist|9902 W University Blvd|Odessa|TX|79764|(432) 308-6344|http://faithcommunitybaptistchurch.net
+o105772148589623|Community Bible Church|31.9118|-102.3200|nondenom|6130 E 56th St|Odessa|TX|79762|(432) 363-4232|https://www.cbcodessa.org/
+o105854814559|Shiloh Baptist Church|31.5982|-102.8970|baptist|300 W E St|Monahans|TX|79756|(432) 943-4753|http://www.shilohbaptistchurch.net
+o105944589529696|Sacred Heart Church|31.1305|-102.2225|catholic|722 S Burleson Ave|McCamey|TX|79752|(432) 652-8216|https://www.sacredheartboise.org
+o108299254578836|First Odessa Español Iglesia Bautista|31.8484|-102.3723|baptist|601 N Lee Ave|Odessa|TX|79761|(432) 339-0740|https://www.tiktok.com/@firstodessaespanol|||es
+o112662313163865|RCCG Odessa|31.8396|-102.3938||611 Vine Ave|Odessa|TX|79763|(432) 381-9254|http://www.rccg-lhp.org/
+o112991401514291|Real Church Midland|31.9928|-102.0784||Sunday Services|Midland|TX|79701|(432) 853-6903|http://realchurchmidland.com/
+o11658989405983|Caprock Baptist Church|31.6851|-102.3243|baptist||Odessa|TX
+o117828845592919|Westview Church Of God|31.8332|-102.4947|pentecostal|2051 N Moss Ave|Odessa|TX|79763|(432) 288-5231
+o119026958307862|Tree Of Life|31.8540|-102.3557||1325 E 4th St|Odessa|TX|79761||https://treeoflifeaustin.org
+o120554646458777|Iglesia Apostolica 2400 W 16th St|31.8496|-102.3987|pentecostal|2400 16th St|Odessa|TX|79763|||||es
+o121353330367813|Iglesia Casa De Su Presencia|31.9149|-102.1232||5718 S CR-1226|Midland|TX|79706|(432) 214-3731|http://www.iglesiacasadesupresencia.com/|||es
+o121504049277173|New Destiny Christian Fellowship International|31.8627|-102.3820||2112 Kermit Hwy|Odessa|TX|79761|(432) 308-0151
+o124589061926367|Kingdom Church|31.8730|-102.3546||3002 E University Blvd|Odessa|TX|79762|(432) 272-1080|http://kingdomodessa.com/
+o125349534117950|West Odessa First Baptist Church|31.8322|-102.3747|baptist||Odessa|TX||(432) 202-1393|http://www.gmfodessa.com/
+o127073474659709|Full Gospel River Life Church|31.8438|-102.3316|pentecostal|1121 S Meadow Ave|Odessa|TX|79761|(432) 580-0899
+o127701462548733|Centro Cristiano Vida Abundante TX|31.8727|-102.3466||2119 N Grandview Ave|Odessa|TX|79761|(432) 634-3710
+o128640880782098|Holy Ghost Fire|31.8465|-102.3850|pentecostal|1215 W 10th St|Odessa|TX|79763|(432) 352-4804|https://holyghostfire7.wixsite.com/holy-ghost-fire-chur
+o133906729204176|New Hope Church|31.8579|-102.3482||1801 E 6th St|Odessa|TX|79761|(432) 272-0291|https://new-hope-church-438712.churchcenter.com/
+o134588158458245|Crossroads Downtown Campus|31.8538|-102.3714||1000 N Texas Ave|Odessa|TX|79761|(432) 368-2500|https://www.crchurch.cc
+o135137960779879|Ekklesia Crane|31.3907|-102.3477||1301 Andrews Hwy|Crane|TX|79731|(432) 558-2162|http://www.ekklesiaofcrane.org/
+o135681224761048|First United Pentecostal Church|31.9840|-102.1451|pentecostal|5110 W Illinois Ave|Midland|TX|79703|(432) 697-4007|http://www.upci.org
+o137867447904748|For The King Global|31.8718|-102.3639||1414 E University Blvd|Odessa|TX|79762|(432) 214-2258|https://pci.jotform.com/form/260347455192055
+o139607551576368|Getsemani Church|31.7588|-102.3625||8431 US-385|Odessa|TX|79766
+o139870495026666|Life Church|31.8673|-102.3943|pentecostal|2900 Kermit Hwy|Odessa|TX|79764|(432) 337-8161|http://www.foursquare.org
+o140629146747135|Highland United Methodist Church|31.8672|-102.3666|methodist|1808 N Dixie Blvd|Odessa|TX|79761|(432) 332-0261|http://www.highlandodessa.com/
+o141420591423368|Odessa English Seventh-day Adventist Church|31.9419|-102.4012|adventist|201 E 91st St|Odessa|TX|79765|(432) 212-1507|https://odessaenglishtx.adventistchurch.org/about
+o143583295702672|Grace & Mercy Fellowship|31.9321|-102.4088|baptist|8650 N Golder Ave|Odessa|TX|79764|(432) 202-1393|http://www.GMFodessa.com/
+o143899407536961|White's Chapel Cogic|31.9827|-102.1289|pentecostal||Midland|TX
+o144023150654377|Iglesia Bautista El Mesias|31.8584|-102.3497|baptist|610 Royalty Ave|Odessa|TX|79761|(432) 352-8379|https://www.elmesias.org|||es
+o146529871537812|Bethel Baptist Church|31.1126|-102.2197|baptist|300 Sawyer Rd|McCamey|TX|79752|(432) 652-3184
+o146887075045987|The Seed Church|31.9883|-102.1290||4201 W Illinois Ave|Midland|TX|79703|(432) 269-6988|http://theseedchurch.org
+o148730033638016|1ra Iglesia Apostólica De La fe En Cristo Jesús Midland (IAFCJ)|31.9802|-102.1287||4301 Thomason Dr|Midland|TX|79703|(432) 924-4184||||es
+o149905609689651|Advance Church|31.9972|-102.0765||223 W Wall St Ste 250|Midland|TX|79701
+o15051442074463|Iglesia Familias unidas|31.9321|-102.4088||8650 N Golder Ave|Odessa|TX|79764|(432) 894-4823||||es
+o153998661245769|Hollowell Community United Methodist Church|31.9943|-102.0659|methodist|400 S Marshall St|Midland|TX|79701|(432) 682-1574|http://www.umc.org
+o156225082315578|First Baptist Church|31.8495|-102.3733|baptist|709 N Lee Ave|Odessa|TX|79761|(432) 337-1524|http://www.abc-usa.org
+o156643711822683|Hope Alive Church|31.8623|-102.3760||305 E 19th St|Odessa|TX|79761|(432) 332-4673|http://myhopealive.church/
+o156991424730978|Salvation Army the Church|31.9838|-102.1165|salvation|Garrett Brown Park|Midland|TX|79703|(432) 683-3614|http://www.salvationarmyusa.org/
+o158871774503883|Disciplles of Grace Church|31.8634|-102.3848||2323 Kermit Hwy|Odessa|TX|79761||http://disciplesofgraceodessa.org/
+o159137514186434|Iglesia Bautista Jerusalem|31.8281|-102.3612|baptist|1449 S Sam Houston Ave|Odessa|TX|79761|(432) 337-2991|http://www.churchfinder.com/churches/tx/odessa/iglesia-bautista-jerusalem|||es
+o15982634038614|Heart of Christ Outreach Ministries of Odessa|31.9052|-102.3007||7001 Tres Hermanas Blvd|Odessa|TX|79765|(432) 338-5708|https://heartofchristodessa.org/
+o159995882705833|Odessa First Assembly|31.8535|-102.3749||1101 N Lee Ave|Odessa|TX|79761|(432) 332-2559|http://www.odessafirst.com/
+o161791836537614|Basin Church|31.8673|-102.3940||2900 Kermit Hwy|Odessa|TX|79764|(432) 302-4765|http://www.basinchurch.org/
+o16359260739782|Exodus Church of God People|31.9855|-102.1406|pentecostal|4712 Shadylane Dr|Midland|TX|79703|(432) 254-4053|http://ecgpexoduschurch.org/
+o163936807875357|Victors church International|31.8471|-102.3709||415 N Lee Ave|Odessa|TX|79761|(325) 794-7787
+o164411269965856|CrossRoads Fellowship|31.8962|-102.2988||16 Old Lampasas Trl|Odessa|TX|79765|(432) 614-2776|http://www.crossroadsodessa.com
+o167680389105503|Iglesia de Cristo|31.9053|-102.3746||6101 Ector Ave|Odessa|TX|79762|(432) 362-5064||||es
+o16869540099275|First United Pentecostal Church|31.8605|-102.3761|pentecostal|1700 N Texas Ave|Odessa|TX|79761|(432) 332-5147|http://www.firstupc.com/
+o169131045829052|Vida Church Odessa|31.8632|-102.4054||2000 W University Blvd|Odessa|TX|79764|(432) 272-0423
+o170027085953421|Community Worship Center|31.9957|-102.0473||2400 E New York Ave|Midland|TX|79701|(432) 247-1038|http://www.communityworshipcenter.net/
+o17298182759038|Jesus Name United Pentecostal Church|31.9554|-102.1025|pentecostal|3110 W CR-116|Midland|TX|79706|(432) 528-5937|http://jesusnameupcmidland.com/
+o173846054210881|Emmanuel Lutheran Church|31.8979|-102.3095|lutheran|6450 TX-191 Frontage|Odessa|TX|79762|(432) 366-9311
+o174813637974470|St James Missionary Baptist|31.8635|-102.3497|baptist|2212 11th St|Odessa|TX|79761|(432) 580-3306|http://www.stjamesodessa.org/
+o176065399947543|Victory Life of Odessa|31.8373|-102.3883||325 N County Rd W|Odessa|TX|79763|(432) 335-8925
+o176221082027611|Inner City Tabernacle of Life Ministries|31.8791|-102.3723||3607 N Dixie Blvd|Odessa|TX|79762|(432) 272-0693|http://www.ICTabernacleofLifeMinistries.com/
+o17736331303733|Sherwood Church of Christ|31.8925|-102.3780|churchofchrist|4900 N Dixie Blvd|Odessa|TX|79762|(432) 366-3641|http://www.sherwoodcofc.org/
+o177510526115832|Eisenhower Church of Christ|31.8656|-102.3699|churchofchrist|807 E 21st St|Odessa|TX|79761|(432) 337-5313|http://eisenhowerchurch.org/
+o178284114757346|Holy Light Church of God in Christ|31.5979|-102.8883|pentecostal|601 E B St|Monahans|TX|79756|(432) 943-9119|http://holylightcogic.com
+o181277898619200|West Side Christian Church|31.8448|-102.4098||3501 W 15th St|Odessa|TX|79763|(432) 381-0259|http://wschurch.org
+o182239001597272|First Presbyterian Church|31.8551|-102.3792|presbyterian|1401 N Sam Houston Ave|Odessa|TX|79761|(432) 337-3526|http://www.fpcodessa.org/
+o183224417210395|Parkview Church of Christ|31.8463|-102.3915|churchofchrist|1700 Park Blvd|Odessa|TX|79763|(432) 337-0111
+o184532429686776|Full Gospel ministries|31.8111|-102.3835|pentecostal|2660 S Sargent Ave|Odessa|TX|79766|(512) 626-5758|https://fullgospelministri.wixsite.com/church
+o18565708439174|Lee Street Church of Christ|31.9981|-102.0634|churchofchrist|101 N Lee St|Midland|TX|79701|(432) 683-6421|http://church-of-christ.org
+o187641106335847|West Odessa First Baptist Church|31.8397|-102.5068|baptist|11300 W University Blvd|Odessa|TX|79764
+o188163744660202|Midland Reformed Church|31.9403|-102.1720|reformed|7408 W County Rd 116|Midland|TX|79706||https://midlandreformed.com/
+o188172226633491|Calvary Baptist Church|31.9337|-102.4000|baptist|8644 Andrews Hwy|Odessa|TX|79765|(432) 362-4181|http://www.odessacalvarybaptist.org/
+o190004880069570|Immanuel Baptist Church|31.5861|-102.9189|baptist|200 S Ursila St|Monahans|TX|79756|(432) 943-2495|http://www.ibcmarshall.com
+o191420496025899|Sunset Heights Baptist Church|31.8490|-102.3995|baptist|2401 W 16th St|Odessa|TX|79763|(432) 332-7727|https://www.sbc.net/
+o195637215807304|Iglesia de Dios de la profecia. Midland TX|31.9812|-102.1451||5301 Thomason Dr|Midland|TX|79703|(432) 222-0046||||es
+o196009075654444|Grace Fellowship Church|31.5746|-102.9181||1200 Wilma St|Thorntonville|TX|79756|(432) 943-4447|http://www.gfinc.org
+o196452469665258|Bethlehem Baptist Church|31.8320|-102.3733|baptist|1000 W Clements St|Odessa|TX|79763|(432) 337-8166|https://loudvisual.com
+o19773153369192|Amistad Cristiana|31.9943|-102.0736||401 S Main St|Midland|TX|79701|(432) 686-0427
+o199434248090276|Impact City Church|31.8533|-102.3713||914 N Texas Ave|Odessa|TX|79761|(432) 337-1000|http://impactcity.cc/kids
+o203272962783865|VChurch|31.9032|-102.3373||5221 JBS Parkway|Odessa|TX|79762|(432) 438-0699|http://www.vchurch.us/
+o203388033762831|Faith Church Midland|31.9819|-102.0859||1321 S Goode St|Midland|TX|79701|(432) 689-4444|https://campsite.to/faithchurch
+o203434223128565|Templo Pacto de Alabanza y Amistad|31.9769|-102.0725||209 W Wolcott Ave|Midland|TX|79701|(432) 352-0540||||es
+o204472280857965|Common Unity Church|31.9919|-102.0559||700 S Jackson St|Midland|TX|79701|(432) 230-7180|https://commonunitychurch.org
+o204698606552755|Living Water Ministries|31.8529|-102.5275||12660 W Doris Dr|Odessa|TX|79764|(432) 381-5544
+o204897470224665|New Home Iglesia de Cristo|31.8707|-102.3711||2700 Roger Ave|Odessa|TX|79762|(405) 985-6375|http://www.iglesiadecristoodessatx.weebly.com/|||es
+o205072752546622|Macedonia Baptist Church|31.9976|-102.0591|baptist|201 S Carver St|Midland|TX|79701|(432) 682-7120|http://www.mbcmidland.org/
+o206247842258758|Templo Berea|31.8727|-102.3894||607 W 34th St|Odessa|TX|79764|(432) 940-8398|http://www.temploberea.org/|||es
+o207896221123204|Iglesias Bautista Monte Sinai|31.9778|-102.0697|baptist|2105 S Baird St|Midland|TX|79701|(432) 741-0133|http://www.faithstreet.com/church/iglesia-bautista-monte-sinai-midland-tx|||es
+o209585871085394|Union Church|31.3397|-102.8518||103 N Ave D|Grandfalls|TX|79742|(432) 547-2983|http://disciples.org/congregation/listing/union-church/claim
+o216150605211639|One Hope Church of Christ|31.9959|-102.1031|churchofchrist|2503 W Ohio Ave|Midland|TX|79701|(432) 684-9800|http://onehopecoc.com/
+o218339068128412|Freedom Missionary Baptist Church|31.8538|-102.3621|baptist|612 Jefferson Ave|Odessa|TX|79761|(432) 580-3597|https://freedom-missionary-baptist-church-tx.hub.biz
+o219678610149431|Iglesia de Amor|31.8343|-102.3680||601 Clifford St|Odessa|TX|79761|(432) 999-3196||||es
+o219765085916708|RCCG Winners Arena|31.8803|-102.3310||4555 E University Blvd|Odessa|TX|79762|(651) 354-6288
+o220632044837496|Primera Iglesia Bautista|31.8624|-102.3979|baptist|1333 San Andres Dr|Odessa|TX|79763|(432) 332-2265||||es
+o220823637118833|Faith Temple Fellowship|31.8563|-102.3559||1335 E 6th St|Odessa|TX|79761|(432) 337-7195
+o221291373196694|Lifehouse Fellowship Church|31.9726|-102.2549||1607 FM1788|Midland|TX|79707|(432) 262-5433|http://www.lifehousefellowship.net/
+o221344605335868|Casa de Oración|31.8254|-102.3490||2090 S Dixie Blvd|Odessa|TX|79766
+o222699796939476|Southside Baptist Church|31.5817|-102.8884|baptist|1402 S Main Ave|Monahans|TX|79756|(432) 943-2591|http://www.ssbcmonahans.com
+o22387158701227|Level Path Ministries|31.9692|-102.0005||3801 FM-1213|Midland|TX|79706|(432) 559-4742|https://levelpathministries.org/
+o224297092617522|Iglesia Puerta del Cielo|31.8412|-102.3653||120 W Olive St|Odessa|TX|79761|(432) 924-9434||||es
+o224651246660777|Hope Community Church|31.9850|-102.1100|nondenom|3125 Travis Ave|Midland|TX|79701|(432) 694-9856|http://hccmidland.com
+o225716377662041|Mid-Cities Community Church|31.8961|-102.3422|nondenom||Odessa|TX|||https://midcities-community-church.hub.biz/
+o228123910999075|First Methodist Church of Crane, Texas|31.3932|-102.3490|methodist|1010 S Gaston St|Crane|TX|79731|(432) 558-2224|http://cranemethodist.org/
+o229348183733945|Faith Tabernacle Assembly of God|31.8860|-102.3672|pentecostal|1420 E 42nd St|Odessa|TX|79762|(432) 366-0264|http://ag.org/top
+o231147229345128|Unity of West Texas|31.8553|-102.3726||210 E 12th St|Odessa|TX|79761|(432) 337-7851|http://www.unityofwesttexas.com
+o231158279520498|Templo Betania|31.8329|-102.3555|pentecostal|1315 S Jackson Ave|Odessa|TX|79761|(432) 580-5711||||es
+o231486440843761|Crescent Park Church of Christ|31.8671|-102.3533|churchofchrist|1415 Royalty Ave|Odessa|TX|79761|(432) 366-5071
+o231628243076488|River of Hope|31.8789|-102.3723||3601 N Dixie Blvd|Odessa|TX|79762|(432) 272-2288|https://www.usa-co.com/company/river_of_hope_odessa_n_dixie_blvd3625
+o232989683424763|Calvary Assembly of God|31.9867|-102.0861|pentecostal|908 Johnston St|Midland|TX|79701|(432) 682-8473|http://calvarymidland.org/
+o235735683207547|Latter Rain Ministries|31.8622|-102.3761||305 E 19th St|Odessa|TX|79761|(432) 335-9238|http://latterrainodessa.com/
+o235897053561111|Greater St Luke AME Church|31.9957|-102.0572|methodist|401 S Adams St|Midland|TX|79701|(432) 684-6785|https://greater-st-a-m-e-church.hub.biz
+o23609855314808|Greater St Luke Missionary|31.8446|-102.4169|baptist|3757 W 16th St|Odessa|TX|79763|(432) 385-7553
+o236298329201081|Bethel Christian Church of Midland|31.9857|-102.0960||2309 W Washington Ave|Midland|TX|79701|(317) 748-2708
+o23719931943198|First United Methodist Church|31.5895|-102.8928|methodist|600 S Alice Ave|Monahans|TX|79756|(432) 943-2516
+o23875385952724|Voices of Goodwill|31.9876|-102.0739|baptist|1001 S Main St|Midland|TX|79701|(432) 684-4831|https://goodwillbaptist.wixsite.com/kennethjohnson
+o240482795772726|Iglesia para las naciones|31.8535|-102.3719||1003 N Texas Ave|Odessa|TX|79761|(432) 528-9710||||es
+o240547229384320|Emet Ha Torah|31.8720|-102.3907||3319 N Golder Ave #3319|Odessa|TX|79764|(432) 202-1517|http://www.emethatorahodessa.com/
+o242295068416965|Iglesia de Poder y Restauracion|31.8399|-102.5072||11300 W University Blvd|Odessa|TX|79764|(432) 208-4602||||es
+o242679543629621|St Matthew's Baptist Church|31.8437|-102.3444|baptist|809 Barrett Ave|Odessa|TX|79761|(432) 653-1765
+o243897696601207|Limitless Grace Worship Center|31.9287|-102.4067|pentecostal|410 W Hillmont Rd|Odessa|TX|79764|(432) 556-7688|https://limitlessgracewc.com/
+o244211603160302|Mackey Chapel United Methodist Church|31.8344|-102.3634|methodist|306 W Clements St|Odessa|TX|79761|(432) 332-7707|http://www.umc.org
+o245374427115948|Redeemer Odessa|31.8606|-102.3515||1619 E 8th St|Odessa|TX|79761|(575) 390-2979|http://redeemerchurchodessa.org/
+o248081129674478|The Cross|31.9529|-102.2648|||Midland|TX|79707
+o248432430273210|Spirit and Truth Odessa|31.8749|-102.3496||3102 E University Blvd|Odessa|TX|79762|(432) 553-3522|http://www.stodessa.org/
+o249068622850593|Iglesia Apostolica De Guerra|31.9986|-102.0635|pentecostal||Midland|TX|79701|(432) 553-6189|https://iglesiapentecostesdeguerraespi.godaddysites.com/|||es
+o250219744461896|Templo Bautista La Hermosa|31.9533|-102.0774|baptist|1514 W CR-121|Midland|TX|79706|(432) 684-5194||||es
+o252814490902527|Midland Senthang Christian Church|31.9883|-102.1291||4201 W Illinois Ave|Midland|TX|79703|(432) 212-6701
+o253247573434397|Worship Ministries|31.8796|-102.3725||3629 N Dixie Blvd|Odessa|TX|79762|(432) 634-7535|https://whatsapp.com/dl/
+o254053639441239|Living Vision Ministries COGIC|31.8477|-102.3408|pentecostal|525 S Grandview Ave|Odessa|TX|79761|(432) 333-1630
+o254459407673538|Texas and Clements Church of Christ|31.8356|-102.3587|churchofchrist|1201 S Texas Ave|Odessa|TX|79761|(432) 580-0049
+o255032039869646|Our Lady of San Juan Mission Church|31.9310|-102.3898|catholic|905 Edgeport Dr|Odessa|TX|79765|(432) 362-2017|http://holyredeemerodessa.com/
+o256943687542524|Hope Alive Church|31.8785|-102.2178||11000 W County Road 149|Midland|TX|79706|(432) 332-4673|http://myhopealive.church/
+o260565818919658|Monahans First Assembly|31.5861|-102.8921|disciples|208 W 9th St|Monahans|TX|79756|(432) 943-2335|http://monahansfirstassembly.com/
+o261210227637668|Aviamento Peniel|31.9916|-102.0679||611 S Terrell St|Midland|TX|79701|(432) 247-1566|https://youtube.com/@avivamientopeniel
+o262597807102456|Bethel Baptist Church|31.5918|-102.8968|baptist|211 S Doris Ave|Monahans|TX|79756|(432) 943-4712
+o266172201383403|Church of New Beginnings|31.9924|-102.0733||111 E New York Ave|Midland|TX|79701|(432) 260-9832
+o267775826503629|The Church at Twin Towers|31.9015|-102.3404||5119 Twin Towers Blvd|Odessa|TX|79762|(432) 363-4262|http://www.twintowerschurch.com/
+o269241203503869|Agape Ministries Dream Center|31.8459|-102.3445||1618 E Murphy St|Odessa|TX|79761|(432) 337-1745|http://www.agapedreamcenter.com
+o269340506681785|Templo La Luz De Jesucristo|31.9915|-102.0744||608 S Main St|Midland|TX|79701|(432) 661-7774||||es
+o269797041600007|1RA. IAFCJ Odessa|31.8265|-102.4959||11111 W 16th St|Odessa|TX|79763|(432) 269-9676
+o270846473419583|Crossroads Odessa Texas|31.9100|-102.3037||6901 E Highway 191|Odessa|TX|79762|(432) 368-2500|http://www.crchurch.cc/
+o272409712020698|Prevailing Word Of God Ministries|31.8629|-102.3763||1920 N Jackson Ave|Odessa|TX|79761|(432) 272-0376|https://prevailingwordofgod.org
+o272983865828736|Iglesia de Cristo Mable y Myers|31.8393|-102.3691||430 W Mable St|Odessa|TX|79761|(432) 332-1680|http://mableiglesia.com/|||es
+o274765269545633|Mision Bautista Nueva Vision|31.5983|-102.8922|baptist|301 E C St|Monahans|TX|79756|(432) 943-6391|https://www.sbc.net/|||es
+o279844107928491|Refuge Ministries|31.9005|-102.3778||1211 E 57th St|Odessa|TX|79762|(432) 257-9241|http://refuge-ministries.com/about/locations/odessa-campus/
+o281215868675871|Jesus Connection Church Odessa|31.8856|-102.3855||4410 Andrews Hwy|Odessa|TX|79762||http://www.JesusConnectionChurch.com/
+o281466863439252|Iglesia Universal|31.8739|-102.3467||2510 N Grandview Ave|Odessa|TX|79761|(713) 665-6115|http://universalchurchusa.org/es|||es
+o31054372393202|St. Joseph's Catholic Church|31.8398|-102.3529|catholic|907 S Dixie Blvd|Odessa|TX|79761|(432) 337-2213|https://www.stjosephanthonychurches.org
+o34734999361472|E220 Church Midland|31.9829|-102.0895||1700 Carter Ave|Midland|TX|79701|(432) 242-1517|http://www.e220.church/
+o34815649710075|Lutheran Church of the Risen Lord|31.8698|-102.3460|lutheran|1603 N Grandview Ave|Odessa|TX|79761|(432) 362-2549|http://lcrl.org/
+o35054821203803|First United Methodist Church|31.1213|-102.2166|methodist|1601 S Burleson Ave|McCamey|TX|79752|(432) 652-8824|http://www.umc.org
+o35618730051886|Iglesia Nuevo Pacto|31.8228|-102.4372||301 N FM 1936|Odessa|TX|79763|||||es
+o3648818082433|Alexander Temple|31.9995|-102.0622||200 N Tyler St|Midland|TX|79701|(432) 684-5466
+o36908054745809|Winners Chapel Intl Odessa Texas|31.8626|-102.3831||2123 Kermit Hwy|Odessa|TX|79761|(432) 258-8353|http://www.winnerschapelodessa.org/
+o40527314733730|Spanish Seventh Day Adventist Church|31.8394|-102.3939|adventist|2203 W 7th St|Odessa|TX|79763|(432) 335-8388|http://www.adventist.org
+o40542746054449|Palmer Activity Christian Center|31.9978|-102.0892||1305 W Illinois Ave|Midland|TX|79701|(432) 686-7337|http://www.mtrosefgbc.org/pacc
+o40659114745410|Hope Community|31.8281|-102.4403||509 N FM-1936|Odessa|TX|79763|(432) 381-2874|http://www.hopeodessa.com/
+o42011253466877|Iglesia Remanente Apostolico-Midland TX|31.9885|-102.0678|pentecostal|907 S Terrell St|Midland|TX|79701|(432) 664-3709||||es
+o42035580811461|The church in Odessa|31.8181|-102.3874||2224 I-20|Odessa|TX|79763|(432) 203-6311
+o5123000939149|The Gathering Church|31.9902|-102.1171||3303 W Illinois Ave|Midland|TX|79703|(432) 262-1109|http://mygathering.church/
+o51820251479862|Christian Fellowship|31.5903|-102.9011||308 S Helen Ave|Monahans|TX|79756|(432) 943-6793|http://www.cfcnewholland.org
+o52469524888537|Iglesia para las Naciones|31.9926|-102.0738||511 S Main St|Midland|TX|79701|(432) 528-9710||||es
+o53816177702098|Carpenters Tabernacle Ministries|31.9174|-102.4014||314 Alabama St|Odessa|TX|79764|(432) 413-1759
+o54374352676881|Iglesia De Poder Y Restauracion|31.8751|-102.3572||11300 W University Blvd|Odessa|TX|79764|(432) 556-7632||||es
+o55153714054947|Abundant Life ministries|31.9962|-102.0478|||Midland|TX|79701|(432) 235-3289
+o55214048581369|Torre de Refugio y Fortaleza|31.8281|-102.4401||509 N FM 1936|Odessa|TX|79763||http://www.aaronchavez.net
+o55280044989707|First Christian Church|31.8488|-102.3718|disciples|601 N Lee Ave|Odessa|TX|79761|(432) 332-2954|http://odessaconnection.church
+o57302263420291|Heart Of Worship Ministries|31.9850|-102.0590||1306 E Taylor Ave|Midland|TX|79701|(432) 994-5488|https://5f610df9810ea.site123.me/
+o57696184724788|Victory Church|31.9204|-102.4225||2400 W 81st St|Odessa|TX|79764|(432) 614-9798|https://www.vchurch.us/
+o59168756349619|Odessa Tabernacle|31.8668|-102.3446||2406 Oakwood Dr|Odessa|TX|79761|(432) 368-0240
+o61132663866615|Presbytery of Tres Rios|31.9961|-102.0869||1201 W Wall St|Midland|TX|79701|(432) 570-8649|http://www.tresrios.org/
+o6347416108664|Ranchland Heights Baptist Church|31.9539|-102.1054|baptist|3203 S County Rd 1211|Midland|TX|79706|(432) 697-4471|https://www.sbc.net/
+o64094977453514|Bible Centered Fellowship|31.8398|-102.3874||500 Elliott Ave|Odessa|TX|79763|(432) 894-3943|https://biblecenteredfellowship.org
+o64524471245178|Epicentro De Fé|31.8677|-102.3454||1506 N Grandview Ave|Odessa|TX|79761|(432) 227-1336
+o6955166616244|Reach Apostolic Community|31.9767|-102.0672|pentecostal|2309 S Fort Worth St|Midland|TX|79701|(432) 425-6588|https://linktr.ee/Racmidland
+o69660905640001|The Gathering Church - Odessa Campus|31.8733|-102.3911||3501 N Golder Ave|Odessa|TX|79764|(432) 262-1109|https://linktr.ee/mygathering
+o69893628546519|Renew Life Church Midland|31.9936|-102.0807||409 S Pecos St|Midland|TX|79701|(432) 242-0414|http://renewlifechurch.com/
+o71039230901512|Crossroads Christian Fellowship|31.9935|-102.0807||410 S Pecos St|Midland|TX|79701|(432) 682-2190|http://inthecrossroads.com
+o72916325382860|Templo Casa del Alfarero|31.8859|-102.3671||1420 E 42nd St|Odessa|TX|79762|(432) 880-4794||||es
+o72958832829701|Cornerstone Pentecostal Church|31.5702|-102.8919|pentecostal|2408 S Stockton Ave|Monahans|TX|79756|(432) 943-6202|http://Cornerstonemonahans.com/
+o74173474482023|Highway Temple Assembly|31.8703|-102.4092||3414 Santa Rosa Ave|Odessa|TX|79764|(432) 332-8641
+o76205263422622|Word of God Ministries|31.8248|-102.3821||905 S County Rd W|Odessa|TX|79763|(432) 312-0702
+o77093843098305|Solid Rock Fellowship Out West|31.9565|-102.1262||4601 I-20|Midland|TX|79706|(432) 664-4279|https://giv.li/ylpi6t
+o8387796856775|Iglesia Adventista de Midland|31.9913|-102.0752|adventist|110 W Pennsylvania Ave|Midland|TX|79701|(432) 894-5842||||es
+o84044615344192|McCamey First Assembly|31.1324|-102.2187||406 E 7th St|McCamey|TX|79752
+o88130625580259|Parker Heights Christian Church|31.8719|-102.3638||1414 E University Blvd|Odessa|TX|79762|(432) 366-0901|http://Parkerheights.org/
+o89496480204334|First Baptist Church|31.1298|-102.2220|baptist|820 S Burleson Ave|McCamey|TX|79752|(432) 652-8674|http://www.abc-usa.org
+o89646775630700|Circle J Cowboy Church|31.8720|-102.3849||300 W 31st St|Odessa|TX|79764|(432) 559-6439|https://www.circlej.net/
+o93544966896284|Pathway Baptist Church|31.8634|-102.4017|baptist|1601 W University Blvd|Odessa|TX|79764|(432) 337-3948
+o94454552002357|Iglesia Cristiana Nuevo Amanecer|31.8331|-102.3554||1315 S Jackson Ave|Odessa|TX|79761|(432) 308-8198||||es
+o94499618360789|Bible Baptist Church|31.8631|-102.4125|baptist|2801 Iola Dr|Odessa|TX|79764|(432) 332-8827|https://www.bbcotx.org
+o94576204722124|Eddie Humphries Ministry|31.9037|-102.3187|||Odessa|TX
+o97326033890243|Monahans Christian Assembly|31.5902|-102.9011||303 S Helen Ave|Monahans|TX|79756|(432) 943-3337
+o98092327539851|Genesis Christian Church|31.8228|-102.4675||8546 W Dunn St|Odessa|TX|79763|(432) 381-2272|http://www.newswest9.com/story/.../area-church-cancellationsdelays-for-sunday
+o98553684035973|La Libertad De Cristo|31.8564|-102.3635||815 Jefferson Ave|Odessa|TX|79761|(432) 580-3733||||es
+o9897603110562|Iglesia Evangelica Cristiana|31.8406|-102.4381||5506 W 16th St|Odessa|TX|79763|(432) 923-9536||||es
+r19086690|Wilshire Park Baptist Church|31.9744|-102.1391|baptist|801 S Bentwood Dr|Midland|TX|79703|(432) 694-7787|https://www.sbc.net/
+r6999551|Midland Chin Baptist Church|31.9980|-102.1079|baptist|2800 West Louisiana Avenue|Midland|TX|79701|(469) 620-9450
+w1383909540|Faith Tabernacle Apostolic Church|31.9985|-102.0473|pentecostal|310 S Fairgrounds Rd|Midland|TX|79701|(432) 413-5478
+w1427612654|Sovereign Grace Church|31.9984|-102.1095|nondenom|2091 West Kansas Avenue|Midland|TX|79701|(432) 683-4506|http://sgcmidland.org/
+w1503798582|Saint John the Apostle and Evangelist Catholic Church|31.5933|-102.8819|catholic|500 South Ike Avenue|Monahans|TX|79756|(432) 943-3453|http://www.stjohnmonahans.com/
 w1544612574|Living World Church|31.8707|-102.4091|||Odessa|TX
 w175468073|St. Elizabeth Ann Seton Catholic Church|31.9249|-102.3637|catholic||Ratliff Ranch North|TX
 w183688017|Aldersgate United Metodist Church Of West Odessa|31.8619|-102.4067|methodist||Westside|TX
-w183688021|Vine Baptist Church|31.8525|-102.4086|baptist||Westside|TX
-w184685970|Grace Christian Fellowship|31.8957|-102.2975|||Odessa|TX
-w184686089|Church of Christ Northeast|31.8954|-102.2990|churchofchrist||Odessa|TX
-w184688198|Mission Dorado Baptist Church|31.9189|-102.2898|baptist|4142 Faudree Road|Odessa|TX|79765
-w212714286|Sherwood Baptist Church|31.8850|-102.3772|baptist||Odessa|TX
-w212722577|Westminster Presbyterian Church|31.8880|-102.3332|presbyterian||Odessa|TX
+w183688021|Vine Baptist Church|31.8525|-102.4086|baptist|2200 W 22nd St|Westside|TX|79763|(432) 337-7497|https://vine-baptist-church.hub.biz/
+w184685970|Grace Christian Fellowship|31.8957|-102.2975||3450 Billy Hext Rd|Odessa|TX|79765|(432) 335-0117|http://www.graceodessa.com
+w184686089|Church of Christ Northeast|31.8954|-102.2990|churchofchrist|3451 Billy Hext Rd|Odessa|TX|79765|(432) 366-0040|http://cocbhr.com/
+w184688198|Mission Dorado Baptist Church|31.9189|-102.2898|baptist|4142 Faudree Road|Odessa|TX|79765|(432) 561-8553|http://www.mdbc.church/
+w212714286|Sherwood Baptist Church|31.8850|-102.3772|baptist|505 E 42nd St|Odessa|TX|79762|(432) 362-0331|http://sbcodessa.org/
+w212722577|Westminster Presbyterian Church|31.8880|-102.3332|presbyterian|4901 Maple Ave|Odessa|TX|79762|(432) 366-1321|http://www.wpcodessa.com/
 w230389141|Iglesia Bautista Betel|31.9926|-102.1157|baptist|3225 West Ohio Avenue|Midland|TX|79701|(432) 697-9848|https://www.facebook.com/pages/Iglesia-Bautista-Betel/154234571279001|||es
 w341673726|Southwest Baptist Church|31.9848|-102.2153|baptist|8006 Highway 191|Midland|TX|79707|(432) 561-8885|http://southwestbaptistchurch.info/
 w346409059|Westside Baptist Church|31.9883|-102.1290|baptist||Midland|TX
-w402389720|Holy Redeemer Catholic Church|31.8611|-102.4080|catholic||Westside|TX
-w407719216|Asbury United Methodist Church|31.8783|-102.3381|methodist||Odessa|TX
-w407720210|Open Door Church|31.8747|-102.3492|pentecostal||Odessa|TX
-w407726827|Crescent Park Baptist Church|31.8736|-102.3550|baptist||Odessa|TX
-w408099960|Odessa Christian Faith Center|31.9379|-102.4013|||Black Gold District|TX
-w411211136|Tanglewood Baptist Church|31.8851|-102.3404|baptist|3737 Tanglewood Lane|Odessa|TX|79762|||Su 10:55
-w411211138|Antioch Christian Church|31.8855|-102.3403|||Odessa|TX
+w402389720|Holy Redeemer Catholic Church|31.8611|-102.4080|catholic|2633 Conover Ave|Westside|TX|79763|(432) 580-4295|https://holyredeemertx.org/
+w407719216|Asbury United Methodist Church|31.8783|-102.3381|methodist|4001 E University Blvd|Odessa|TX|79762|(432) 366-4455|http://asburyodessa.org/
+w407720210|Open Door Church|31.8747|-102.3492|pentecostal|3102 E University Blvd|Odessa|TX|79762|(432) 367-4880
+w407726827|Crescent Park Baptist Church|31.8736|-102.3550|baptist|3002 E University Blvd|Odessa|TX|79762|(432) 366-4476|http://www.crescentpark.org/
+w408099960|Odessa Christian Faith Center|31.9379|-102.4013||9000 Andrews Hwy|Black Gold District|TX|79765|(432) 368-7714|http://www.ocfc.org/
+w411211136|Tanglewood Baptist Church|31.8851|-102.3404|baptist|3737 Tanglewood Lane|Odessa|TX|79762|(432) 550-9614|http://www.tanglewoodbaptist.com/|Su 10:55
+w411211138|Antioch Christian Church|31.8855|-102.3403||4040 Maple Ave|Odessa|TX|79762|(432) 366-5617|http://antiochchristian.org/
 w411212710|No One Left Behind Church|31.9726|-102.2549||1607 North FM 1788|Midland|TX|79707
 w412140297|Terrace Hills Baptist Church|31.8715|-102.3904|baptist||Odessa|TX
-w412141743|Faith Church of the Nazarene|31.8734|-102.3914|nazarene||Odessa|TX
+w412141743|Faith Church of the Nazarene|31.8734|-102.3914|nazarene|3501 Golder Ave|Odessa|TX|79764||http://www.nazarene.org
 w412226565|New Dawn Fellowship|31.8619|-102.3493||2110 East 10th Street|Odessa|TX|79761|(432) 653-5259|https://www.newdawnfellowship.com/
-w412241778|Second Baptist Church|31.8629|-102.3705|baptist||Odessa|TX
-w412243206|St. Mary's Catholic Church|31.8630|-102.3720|catholic||Odessa|TX
-w412245345|First United Methodist Church - Odessa|31.8470|-102.3711|methodist||Odessa|TX
+w412241778|Second Baptist Church|31.8629|-102.3705|baptist|711 E 17th St|Odessa|TX|79761|(432) 337-8381|http://www.2bcodessa.com/
+w412243206|St. Mary's Catholic Church|31.8630|-102.3720|catholic|612 E 18th St|Odessa|TX|79761|(432) 332-5334|http://stmarysrc.com
+w412245345|First United Methodist Church - Odessa|31.8470|-102.3711|methodist|415 N Lee Ave|Odessa|TX|79761|(432) 337-1527|http://www.fmcodessa.org/
 w414040287|Odessa Bible Church|31.8937|-102.3487|nondenom|3901 Penbrook Street|Odessa|TX|79762|(432) 337-3944|https://odessabible.org/|Su 09:15,10:45
 w414746116|Iglesia Cristiana Monte Horeb|31.8618|-102.3483|||Odessa|TX||||||es
 w416569070|Christian Science Church|31.8749|-102.3526|other||Odessa|TX
 w416572256|Life Change Baptist Church|31.8539|-102.3724|baptist||Odessa|TX
-w416572257|New Life Chapel|31.8534|-102.3709|nondenom||Odessa|TX
-w416593514|New Life Church|31.8865|-102.2906|nondenom||Odessa|TX
-w416851298|Apostolic Assembly of the Faith in Christ|31.8180|-102.4314|pentecostal||Odessa|TX
-w417116213|6th and Jackson Church of Christ|31.8511|-102.3679|churchofchrist||Odessa|TX
-w471806697|Crestview Baptist Church|31.9833|-102.1514|baptist|301 North Loop 250 West|Midland|TX|79703
+w416572257|New Life Chapel|31.8534|-102.3709|nondenom|914 N Texas Ave|Odessa|TX|79761|(432) 337-1000|http://newlifeodessa.com
+w416593514|New Life Church|31.8865|-102.2906|nondenom|7184 Club Dr|Odessa|TX|79762|(432) 272-5556|http://newlifeodessa.org/
+w416851298|Apostolic Assembly of the Faith in Christ|31.8180|-102.4314|pentecostal|5533 W Mapp St|Odessa|TX|79763|(432) 381-6854
+w417116213|6th and Jackson Church of Christ|31.8511|-102.3679|churchofchrist|301 E 6th St|Odessa|TX|79761|(432) 332-0926|http://www.6andjchurch.org
+w471806697|Crestview Baptist Church|31.9833|-102.1514|baptist|301 North Loop 250 West|Midland|TX|79703|(432) 681-8200|http://crestview.church/
 w472402792|St. Paul United Methodist Church|31.9803|-102.1338|methodist||Midland|TX
 w472460021|Alamo Heights Baptist Church|31.9972|-102.1359|baptist|1305 North Midland Drive|Midland|TX|79703|(432) 697-3101|https://ahbcmidland.com/
 w472460063|Cornerstone Christian Fellowship|31.9926|-102.1347||901 North Midland Drive|Midland|TX|79703|(432) 689-8898|http://www.cornerstonemidland.com/
@@ -152,24 +346,24 @@ w472460330|Westside Church of Christ|31.9884|-102.1352|churchofchrist|4410 West 
 w472461137|Holy Trinity Episcopal Church|31.9979|-102.0906|episcopal|1412 West Illinois Avenue|Midland|TX|79701|(432) 683-4207|https://www.holytrinity.org/
 w472465832|First Presbyterian Church|31.9986|-102.0837|presbyterian|800 West Texas Avenue|Midland|TX|79701|(432) 684-7821|https://fpcmid.org/
 w472468652|Saint Luke's United Methodist Church|31.9978|-102.1115|methodist|3011 West Kansas Avenue|Midland|TX|79701|(432) 694-2571|https://www.stlukesumcmidland.org/
-w472618581|Abundant Life Worship Center|31.9955|-102.1484|||Midland|TX
+w472618581|Abundant Life Worship Center|31.9955|-102.1484||4801 Princeton Ave|Midland|TX|79703|(432) 520-7122|http://www.ahealingchurch.com/
 w472619798|The church of Christ|31.9965|-102.1446|churchofchrist||Midland|TX
 w473035641|Faith Apostolic Church|31.9888|-102.1264|pentecostal||Midland|TX
-w473035786|Potter's House Christian Church|31.9871|-102.1342|||Midland|TX
-w473036210|7 Cities Church|31.9840|-102.1451|||Midland|TX
-w473036310|Hillcrest Baptist Church|31.9835|-102.1461|baptist||Midland|TX
-w473036395|Midland Church of God|31.9820|-102.1450|pentecostal|5300 Thomason Drive|Midland|TX|79703
-w473038895|Midland Seventh Day Adventist Church|31.9857|-102.1099|adventist||Midland|TX
-w473044500|Harvest Time Church|31.9834|-102.2194|pentecostal|8300 State Highway 191|Midland|TX|79707
-w473045379|Mid-Cities Community Church|31.9823|-102.2263|nondenom|8700 State Highway 191|Midland|TX|79707
-w473436922|Greater Ideal Baptist Church|31.9945|-102.0604|baptist||Midland|TX
-w473436923|St Paul CME Church|31.9941|-102.0617|||Midland|TX
+w473035786|Potter's House Christian Church|31.9871|-102.1342||4411 W Illinois Ave|Midland|TX|79703|(432) 279-0198|http://tphmidland.com/
+w473036210|7 Cities Church|31.9840|-102.1451||5110 W Illinois Ave|Midland|TX|79703|(432) 697-4007|http://www.7citieschurch.net/
+w473036310|Hillcrest Baptist Church|31.9835|-102.1461|baptist|5200 W Illinois Ave|Midland|TX|79703|(432) 520-7733|http://www.hillcrest-baptist.com/
+w473036395|Midland Church of God|31.9820|-102.1450|pentecostal|5300 Thomason Drive|Midland|TX|79703|(432) 694-7586|http://midlandcog.com/
+w473038895|Midland Seventh Day Adventist Church|31.9857|-102.1099|adventist|3114 Travis Ave|Midland|TX|79701|(432) 694-2746|https://midlandtx.adventistchurch.org/
+w473044500|Harvest Time Church|31.9834|-102.2194|pentecostal|8300 State Highway 191|Midland|TX|79707|(432) 563-5683|http://bio.site/htcworship
+w473045379|Mid-Cities Community Church|31.9823|-102.2263|nondenom|8700 State Highway 191|Midland|TX|79707|(432) 563-9444|https://midcities.org/
+w473436922|Greater Ideal Baptist Church|31.9945|-102.0604|baptist|411 S Tyler St|Midland|TX|79701|(432) 682-8169|http://www.greaterideal.org/
+w473436923|St Paul CME Church|31.9941|-102.0617||409 S Lee St|Midland|TX|79701|(432) 682-0010
 w473437817|Voice of Victory Church|31.9876|-102.0738|||Midland|TX
 w473438950|St Anne's Catholic Church|31.9961|-102.0960|catholic||Midland|TX
 w473440181|First Baptist Church Mission House|31.9989|-102.1008|baptist||Midland|TX
-w473440905|Elevate Church|31.9906|-102.0994|||Midland|TX
-w546117678|All Saints Anglican Church|31.9983|-102.1206|episcopal||Midland|TX
+w473440905|Elevate Church|31.9906|-102.0994||200 Baldwin St|Midland|TX|79701|(432) 685-1981|https://linktr.ee/elevatechurch
+w546117678|All Saints Anglican Church|31.9983|-102.1206|episcopal|1000 Upland St|Midland|TX|79703|(432) 853-2751|http://www.anglicanmidland.org
 w546117679|Church In The Wind|31.9985|-102.1200|||Midland|TX
-w552507708|Life House Fellowship|31.9889|-102.1156|||Midland|TX
+w552507708|Life House Fellowship|31.9889|-102.1156||3300 Thomas Ave|Midland|TX|79703|(432) 262-5433|http://www.lifehousefellowship.net
 w577530853|Living Word Baptist Church|31.9016|-102.3407|baptist||Odessa|TX
-w629622823|Midland Lutheran Church|31.9963|-102.1061|lutheran|2705 West Michigan Avenue|Midland|TX|79701
+w629622823|Midland Lutheran Church|31.9963|-102.1061|lutheran|2705 West Michigan Avenue|Midland|TX|79701|(432) 694-1373|http://Midlandlutheranchurch.org/

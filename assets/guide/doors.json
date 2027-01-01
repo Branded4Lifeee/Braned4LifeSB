@@ -387,9 +387,9 @@
    "art": "092",
    "lit": 1.2,
    "first": [
+    "riders/findchurch",
     "riders/rideday",
-    "parish/weekstudy",
-    "giveout/prints"
+    "parish/weekstudy"
    ],
    "sections": [
     {
@@ -426,6 +426,7 @@
      "key": "church",
      "title": "Church",
      "pages": [
+      "riders/findchurch",
       "parish/weekstudy",
       "parish/monday",
       "parish/screens",

@@ -1,55 +1,65 @@
-n3121412135|Alliance United Methodist Church|42.1014|-102.8713|methodist||Alliance|NE
-n3121513913|Church of Christ|42.0992|-102.8634|churchofchrist||Alliance|NE
-n3121526165|Saint John's Lutheran Church|42.1177|-102.8795|lutheran||Alliance|NE
-n357755334|Extension Chapel|42.9736|-102.5674|||Pine Ridge|NE
+n3121412135|Alliance United Methodist Church|42.1014|-102.8713|methodist|704 Box Butte Ave|Alliance|NE|69301|(308) 762-3434|https://www.allianceumc.org/
+n3121513913|Church of Christ|42.0992|-102.8634|churchofchrist|423 Mississippi Ave|Alliance|NE|69301|(308) 762-6305|http://www.church-of-christ.org
+n3121526165|Saint John's Lutheran Church|42.1177|-102.8795|lutheran|2090 Emerson Ave|Alliance|NE|69301|(308) 762-1883|http://alliancestjohns.org/
+n357755334|Extension Chapel|42.9736|-102.5674||8557 450th Ln|Pine Ridge|NE|69360|(308) 862-4233
 n357755830|Friends Church|42.8844|-102.7485|quaker||Pine Ridge|NE
 n357757399|Immanuel Church|42.6244|-102.5182|||Rushville|NE
 n357759648|New Hope Church|42.5997|-102.7038|||Hay Springs|NE
 n357761864|Sacred Heart Church|42.5214|-102.5769|catholic||Hay Springs|NE
 n357762319|Saint Marys Church|42.8564|-102.5343|||Rushville|NE
-n357762574|Saint Peters Church|42.5050|-102.6933|||Hay Springs|NE
-n357777103|First Christian Church|42.1033|-102.8705|disciples||Alliance|NE
-n357777107|Immanuel Lutheran Church|42.1052|-102.8713|lutheran||Alliance|NE
+n357762574|Saint Peters Church|42.5050|-102.6933|lutheran|4448 NE-87|Hay Springs|NE|69347|(308) 232-4440
+n357777103|First Christian Church|42.1033|-102.8705|disciples|901 Box Butte Ave|Alliance|NE|69301|(308) 762-3423|http://fcclife.me
+n357777107|Immanuel Lutheran Church|42.1052|-102.8713|lutheran|1024 Box Butte Ave|Alliance|NE|69301|(308) 762-4663|http://www.ielschool.org/
 n357777110|United Methodist Church|42.1009|-102.8712|methodist||Alliance|NE
-n357777112|Church of God|42.0930|-102.8608|pentecostal||Alliance|NE
-n357777114|Saint Matthews Episcopal Church|42.1108|-102.8748|episcopal||Alliance|NE
-n357777117|Holy Rosary Catholic Church|42.1058|-102.8743|catholic||Alliance|NE
-n357777119|First Baptist Church|42.1043|-102.8662|baptist||Alliance|NE
-n357777122|Calvary Assembly of God Church|42.0972|-102.8538|pentecostal||Alliance|NE
+n357777112|Church of God|42.0930|-102.8608|pentecostal|119 S Potash Ave|Alliance|NE|69301|(308) 762-1217|http://www.churchofgod.org/
+n357777114|Saint Matthews Episcopal Church|42.1108|-102.8748|episcopal|312 W 16th St|Alliance|NE|69301|(308) 762-1965
+n357777117|Holy Rosary Catholic Church|42.1058|-102.8743|catholic|904 Cheyenne Ave|Alliance|NE|69301|(308) 762-2009|http://www.bbccatholic.com/
+n357777119|First Baptist Church|42.1043|-102.8662|baptist|930 Yellowstone Ave|Alliance|NE|69301|(308) 762-3947|https://sites.google.com/view/alliancefirstbaptist
+n357777122|Calvary Assembly of God Church|42.0972|-102.8538|pentecostal|1345 E 3rd St|Alliance|NE|69301|(308) 762-1497|https://calvagall.org/
 n357777124|Panhandle Church of Christ|42.0975|-102.8728|churchofchrist||Alliance|NE
 n357777127|Alliance Baptist Church|42.0989|-102.8677|baptist||Alliance|NE
-n357777129|Alliance Christian Church|42.1031|-102.8642|||Alliance|NE
+n357777129|Alliance Christian Church|42.1031|-102.8642||824 Missouri Ave|Alliance|NE|69301|(308) 760-7799|http://www.alliancechristian.church/
 n357777131|Evangelical Free Church of Alliance|42.1010|-102.8893||611 Cody Avenue|Alliance|NE|69301|(308) 762-6851|http://www.efcalliance.org/
 n357777136|Spanish Assembly of God Church|42.1008|-102.8812|pentecostal||Alliance|NE
 n357777139|First Presbyterian Church|42.0996|-102.8775|presbyterian||Alliance|NE
-n357777141|Alliance Berean Church|42.1117|-102.8781|||Alliance|NE
+n357777141|Alliance Berean Church|42.1117|-102.8781||1639 Emerson Ave|Alliance|NE|69301|(308) 762-2250|http://www.allianceberean.com/
 n357777143|Saint Johns Lutheran Church|42.1144|-102.8791|lutheran||Alliance|NE
 n357777146|Lakefield Wesleyan Chapel|42.1228|-102.8792|methodist||Alliance|NE
 n357777148|Alliance Seventh-day Adventist Church|42.1046|-102.8847|adventist|1104 West 10th Street|Alliance|NE|69301|(308) 762-6756|http://alliance22.adventistchurchconnect.org/
 n357777759|Berean Fundamental Church|42.8273|-102.9973|||Chadron|NE
-n357777764|Saint Patricks Church|42.8278|-102.9916|||Chadron|NE
+n357777764|Saint Patricks Church|42.8278|-102.9916|catholic|340 Cedar St|Chadron|NE|69337|(308) 432-2626|http://hpcatholic.org/
 n357777786|Chadron Seventh-day Adventist Church|42.8251|-102.9997|adventist|602 Bordeaux Street|Chadron|NE|69337|(308) 432-3147|https://chadron22.adventistchurchconnect.org/
-n357777788|Immanuel Lutheran Church|42.8232|-102.9965|lutheran||Chadron|NE
-n357777791|Grace Episcopal Church|42.8266|-102.9996|episcopal||Chadron|NE
+n357777788|Immanuel Lutheran Church|42.8232|-102.9965|lutheran|747 Ann St|Chadron|NE|69337|(308) 432-5408|http://www.chadimmanuel.org/
+n357777791|Grace Episcopal Church|42.8266|-102.9996|episcopal|450 Bordeaux St|Chadron|NE|69337|(308) 432-2229|https://www.episcopalchurch.org/
 n357778510|Wesleyan Gospel Chapel|42.8064|-102.2021|methodist||Gordon|NE
-n357778513|Grace Lutheran Church|42.8122|-102.2013|lutheran|801 North Elm Street|Gordon|NE|||https://gordongrace.org/|Su 10:00,16:00
+n357778513|Grace Lutheran Church|42.8122|-102.2013|lutheran|801 North Elm Street|Gordon|NE|69343|(308) 282-0584|https://gordongrace.org/|Su 10:00,16:00
 n357778519|Gordon Seventh-day Adventist Church|42.8091|-102.2043|adventist|501 North Oak Street|Gordon|NE|69343|(308) 282-2953|https://gordon22.adventistchurchconnect.org/
-n357778521|Presbyterian Church|42.8044|-102.2049|presbyterian||Gordon|NE
-n357778524|Saint Leo Catholic Church|42.8067|-102.2093|catholic||Gordon|NE
+n357778521|Presbyterian Church|42.8044|-102.2049|presbyterian|136 N Oak St|Gordon|NE|69343|(308) 282-0661|http://www.firstpresbyterianofgordon.wordpress.com
+n357778524|Saint Leo Catholic Church|42.8067|-102.2093|catholic|300 N Maverick St|Gordon|NE|69343|(308) 282-0427|http://www.sheridancountycatholics.com/
 n357778527|Saint Marks Episcopal Church|42.8139|-102.2021|episcopal||Gordon|NE
-n357778530|Gordon Bible Church|42.8135|-102.2077|nondenom|401 West 9Th Street|Gordon|NE
-n357778536|United Methodist Church|42.8050|-102.2057|methodist||Gordon|NE
-n357778538|Church of God|42.8045|-102.2071|pentecostal||Gordon|NE
-n357778586|United Methodist Church|42.7184|-102.4613|methodist||Rushville|NE
-n357778590|Immaculate Conception Church|42.7189|-102.4552|catholic||Rushville|NE
-n357778619|Saint Columbkille Catholic Church|42.6871|-102.6896|catholic||Hay Springs|NE
+n357778530|Gordon Bible Church|42.8135|-102.2077|nondenom|401 West 9Th Street|Gordon|NE|69343|(308) 282-1705|http://www.gordonberean.org
+n357778536|United Methodist Church|42.8050|-102.2057|methodist|211 2nd St|Gordon|NE|69343|(308) 282-0526
+n357778538|Church of God|42.8045|-102.2071|pentecostal|318 W 2nd St|Gordon|NE|69343|(308) 282-1455|http://www.gordonchurchofgod.org/
+n357778586|United Methodist Church|42.7184|-102.4613|methodist|119 Sprague St|Rushville|NE|69360|(308) 327-2386|http://umc.org
+n357778590|Immaculate Conception Church|42.7189|-102.4552|catholic|606 Church St|Rushville|NE|69360|(308) 327-2430|http://www.sheridancountycatholics.com
+n357778619|Saint Columbkille Catholic Church|42.6871|-102.6896|catholic|345 N Main St|Hay Springs|NE|69347|(308) 282-0427|http://www.sheridancountycatholics.com/
 n357778628|New Life Fellowship Church|42.7601|-102.3495|||Clinton|NE
 n357778635|Bingham Congregational Church|42.0214|-102.0871|ucc|||NE
 n357778650|Pleasant Point Community Church|42.0594|-102.2806|nondenom|||NE
-w1275434359|United Methodist Church|42.8225|-102.9980|methodist||Chadron|NE
-w1275434370|Chadron Christian Church|42.8246|-102.9891|||Chadron|NE
-w1449491890|Zion Lutheran Church|42.6784|-102.6897|lutheran||Hay Springs|NE
-w1449504400|United Methodist Church|42.6861|-102.6875|methodist||Hay Springs|NE
+o125513645062092|Hay Springs Community Church|42.6858|-102.6898|nondenom|Senior Center|Hay Springs|NE|69347|(308) 207-5448
+o145903073350907|Iglesia Bethel|42.1018|-102.8803||723 Black Hills Ave|Alliance|NE|69301|(308) 762-7951|http://iglesiabethelextne.com/|||es
+o149186265164274|Templo Nuevo Amanecer Asambleas de Dios|42.1054|-102.8593|pentecostal|1015 Hudson Ave|Alliance|NE|69301|(308) 760-7482||||es
+o193172720215339|Wellspring Chapel|42.8087|-102.2030||101 E 5th St|Gordon|NE|69343|(308) 282-0668
+o198176397568878|Lakota HOPE Ministry|42.9951|-102.5552||131 Miller Steet|Whiteclay|NE|69365|(308) 862-4555|http://www.lakotahope.org
+o217318851507183|Bible Baptist church|42.8122|-102.2007|baptist|800 N Ash St|Gordon|NE|69343|(308) 282-2140
+o260336544548166|Bethany Chapel|42.8046|-102.2108||178 N Cornell St|Gordon|NE|69343|(308) 282-1250
+o265880964133759|Faith Lutheran Church|42.8141|-102.2035|lutheran|33393 Fawn Lake Rd|Gordon|NE|69343|(308) 458-2565
+o51073314280816|Victory Hill Assembly|42.7515|-102.3428||6129 270th Ln|Gordon|NE|69343|(308) 282-2658|http://victoryhillag.org
+o68350829912409|Chadron Bible Church|42.8272|-102.9971|nondenom|407 Shelton St|Chadron|NE|69337|(308) 432-4272|http://chadronberean.org/
+w1275434359|United Methodist Church|42.8225|-102.9980|methodist|847 Shelton St|Chadron|NE|69337|(308) 432-2866|http://www.chadronumc.org/
+w1275434370|Chadron Christian Church|42.8246|-102.9891|nondenom|998 E 6th St|Chadron|NE|69337|(308) 432-4462|http://www.c3chadron.com
+w1449491890|Zion Lutheran Church|42.6784|-102.6897|lutheran|111 S 3rd St|Hay Springs|NE|69347|(308) 638-7575
+w1449504400|United Methodist Church|42.6861|-102.6875|methodist|340 N Miller St|Hay Springs|NE|69347|(308) 638-7515|http://gbgm-umc.org/HAYSPRINGS
 w1451423514|Saint Pauls Lutheran Church|42.7137|-102.4642|lutheran||Rushville|NE
-w1452100763|Ridgeview Bible Church|42.8205|-102.9892|nondenom||Chadron|NE
+w1452100763|Ridgeview Bible Church|42.8205|-102.9892|nondenom|919 E 10th St|Chadron|NE|69337|(308) 432-5131|http://www.ridgeviewbiblechurch.com/
 w750087320|Our Savior's Lutheran Church|42.8222|-102.9928|lutheran|702 East 9th Street|Chadron|NE|69337|||Su 11:00

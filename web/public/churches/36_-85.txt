@@ -1,23 +1,23 @@
-n10068040412|High Places Community Church|36.0145|-84.2667|nondenom|123 Randolph Road|Oak Ridge|TN
-n10069312720|Oak Ridge Alliance Church|36.0132|-84.2661||109 Raleigh Road|Oak Ridge|TN|37830
+n10068040412|High Places Community Church|36.0145|-84.2667|nondenom|123 Randolph Road|Oak Ridge|TN|37830|(865) 425-0501|http://highplaceschurch.org/
+n10069312720|Oak Ridge Alliance Church|36.0132|-84.2661||109 Raleigh Road|Oak Ridge|TN|37830|(865) 483-0606|http://www.oakridgealliance.com
 n10129366723|Oak Ridge Church of Christ|36.0108|-84.2502|churchofchrist|225 North Purdue Avenue|Oak Ridge|TN|37830||https://oakridgechurch.com/
-n10131735814|The House of Worship|36.0098|-84.2446||190 Manhattan Avenue|Oak Ridge|TN|37830||https://thehouseofworship.com
+n10131735814|The House of Worship|36.0098|-84.2446||190 Manhattan Avenue|Oak Ridge|TN|37830|(865) 272-3703|https://thehouseofworship.com
 n10177498005|LifeHouse Church|36.0331|-84.2252||535 Oak Ridge Turnpike|Oak Ridge|TN|37830|(865) 483-7877|https://www.lifehouse.info/
-n11024061727|Faith Baptist Church|36.0434|-84.2181|baptist|99 Arkansas Avenue|Oak Ridge|TN|37831
-n11034943989|Heritage Fellowship Church|36.0111|-84.2724||121 North Illinois Avenue|Oak Ridge|TN|37830||https://hfchurch.org/
+n11024061727|Faith Baptist Church|36.0434|-84.2181|baptist|99 Arkansas Avenue|Oak Ridge|TN|37831|(865) 483-3853
+n11034943989|Heritage Fellowship Church|36.0111|-84.2724||121 North Illinois Avenue|Oak Ridge|TN|37830|(865) 482-5566|https://hfchurch.org/
 n11191929605|Christ Community Church|36.0425|-84.2366|nondenom|100 Ogden Lane|Oak Ridge|TN|37830|(865) 483-0320|https://www.c3oakridge.org/
-n11295400808|Faith Missionary Independent Baptist Church|36.0776|-84.1302|baptist||Clinton|TN
+n11295400808|Faith Missionary Independent Baptist Church|36.0776|-84.1302|baptist|241 Beechwood Ln|Clinton|TN|37716|(865) 803-7961|http://www.faithbaptistclinton.com/
 n11310239836|Charity Missionary Baptist Church|36.0709|-84.1482|baptist|838 Ridgeview Drive|Clinton|TN|37716
-n11342426933|Ridge Church|36.0105|-84.2922||157 Lasalle Road|Oak Ridge|TN|37830||https://ridgechurchonline.com/
-n11361231193|Freedom Hope Church|36.0042|-84.2885||1946 Oak Ridge Turnpike|Oak Ridge|TN|37830||https://freedom-hope.com/
-n11396859943|Mountain Ash Baptist Church|36.6576|-84.1277|baptist||Pleasant View|KY|||http://www.mabcky.com/
+n11342426933|Ridge Church|36.0105|-84.2922||157 Lasalle Road|Oak Ridge|TN|37830|(865) 484-3321|https://ridgechurchonline.com/
+n11361231193|Freedom Hope Church|36.0042|-84.2885||1946 Oak Ridge Turnpike|Oak Ridge|TN|37830|(865) 298-5060|https://freedom-hope.com/
+n11396859943|Mountain Ash Baptist Church|36.6576|-84.1277|baptist|390 Buck Creek Rd|Pleasant View|KY|40769|(606) 786-4878|http://www.mabcky.com/
 n12037523089|FOCUS Ministries|36.0071|-84.0134||6515 Clinton Highway|Knoxville|TN|37912|(865) 694-3837|https://focustn.org/
 n12342814661|City Hills Church|36.0207|-84.0507||3503 West Emory Road|Powell|TN|37849
-n13873903480|Trinity Methodist Church|36.9387|-84.0949|methodist||Corbin|KY
-n13873916002|Church of the Nazarene|36.9506|-84.0944|nazarene||Corbin|KY
+n13873903480|Trinity Methodist Church|36.9387|-84.0949|methodist|1008 S Kentucky Ave|Corbin|KY|40701|(606) 528-2691|http://umc.org/
+n13873916002|Church of the Nazarene|36.9506|-84.0944|nazarene|409 Master St|Corbin|KY|40701|(606) 528-5935|http://corbinnaz.com/
 n13894679249|Winds of Pentecost Ministries|36.9643|-84.0911|pentecostal||Corbin|KY
-n1921056746|First Baptist Church|36.7396|-84.1605|baptist||Williamsburg|KY|||http://www.fbc-williamsburgky.com/
-n2691124314|Monticello Church of Christ|36.8678|-84.8279|churchofchrist||Monticello|KY
+n1921056746|First Baptist Church|36.7396|-84.1605|baptist|230 S 5th St|Williamsburg|KY|40769|(606) 549-0280|http://www.fbc-williamsburgky.com/
+n2691124314|Monticello Church of Christ|36.8678|-84.8279|churchofchrist|2680 KY-90|Monticello|KY|42633|(606) 348-6289
 n3164473978|Grace on the hill|36.9239|-84.1151|methodist|1632 Cumberland Falls Highway|Corbin|KY|40701|(606) 528-6840|http://www.graceonthehill.org/
 n3557320907|Norris First Baptist Church|36.1920|-84.0786|baptist|149 West Norris Road|Norris|TN|37828|(865) 494-9692|https://www.norrisfbc.org/
 n356775528|Shiloh Church|36.1598|-84.3674|||Oak Ridge|TN
@@ -27,284 +27,284 @@ n356777945|Sugar Grove Church|36.4151|-84.3919|||Huntsville|TN
 n356777954|Sugar Hollow Church|36.3382|-84.0737|||LaFollette|TN
 n356778155|Sunnyview Church|36.0809|-84.0213|||Powell|TN
 n356778942|Tinchtown Church|36.3445|-84.9163|||Allardt|TN
-n356778952|Tennessee Hollow Church|36.1725|-84.1985|||Rocky Top|TN
-n356779715|Trinity Church|36.0090|-84.0869|||Powell|TN
-n356780511|Valley View Church|36.1274|-84.2017|||Clinton|TN
-n356781018|Walden View Missionary Baptist Church|36.1560|-84.1974|baptist||Clinton|TN
+n356778952|Tennessee Hollow Church|36.1725|-84.1985||530 Tennessee Hollow Ln|Rocky Top|TN|37710
+n356779715|Trinity Church|36.0090|-84.0869|baptist|7604 Blacks Ferry Rd|Powell|TN|37931|(865) 859-0523|https://www.trinitychurchkarns.org/
+n356780511|Valley View Church|36.1274|-84.2017|baptist|1004 Old Dutch Valley Rd|Clinton|TN|37716
+n356781018|Walden View Missionary Baptist Church|36.1560|-84.1974|baptist|2803 Briceville Hwy|Clinton|TN|37710
 n356781472|Walnut Grove Church|36.5051|-84.1038|||LaFollette|TN
 n356782239|Wesleyan Church|36.5794|-84.1187|methodist||Jellico|TN
 n356782600|Whiteoak Chapel|36.2427|-84.6587|||Sunbright|TN
-n356782663|Whitman Hollow Church|36.3382|-84.0900|||LaFollette|TN
+n356782663|Whitman Hollow Church|36.3382|-84.0900||356 Whitman Hollow Rd|LaFollette|TN|37766
 n356783538|Wolf Creek Church|36.3142|-84.5847|||Sunbright|TN
 n356784105|Woodson Gap Baptist Church|36.4779|-84.0132|baptist||LaFollette|TN
-n356784517|York Chapel|36.5506|-84.9699|||Jamestown|TN
+n356784517|York Chapel|36.5506|-84.9699||3021 N York Hwy|Jamestown|TN|38577|(931) 879-5797|https://www.chamberofcommerce.com/pall-mall-tn/28659117-york-chapel
 n356785009|Akers Chapel|36.5148|-84.8289|||Jamestown|TN
 n356785523|Antioch Church|36.1342|-84.1455|||Clinton|TN
 n356786419|Barger Church|36.3218|-84.8815|baptist||Allardt|TN
 n356786878|Bearwallow Church|36.2920|-84.2205|||Caryville|TN
 n356787082|Beech Grove Church|36.0570|-84.4410|||Oak Ridge|TN
 n356787097|Beech Grove Church|36.1273|-84.4126|||Oak Ridge|TN
-n356787728|Bethel Church|36.0013|-84.0865|methodist||Powell|TN
-n356787752|Bethel Church|36.3179|-84.1896|||Jacksboro|TN
+n356787728|Bethel Church|36.0013|-84.0865|methodist|5955 W Emory Rd|Powell|TN|37931|(530) 229-7909|http://www.ibethel.org
+n356787752|Bethel Church|36.3179|-84.1896|baptist|368 Asbury Rd|Jacksboro|TN|37757|(423) 455-0067
 n356788234|Big Mountain Church|36.0446|-84.3655|||Oliver Springs|TN
 n356790520|Broyles Chapel|36.4734|-84.2047|||LaFollette|TN
 n356790636|Brushy Valley Church|36.0479|-84.0662|||Powell|TN
 n356791852|Byrd Church|36.2499|-84.7163|||Sunbright|TN
 n356791859|Byrge Chapel|36.1759|-84.1652|||Rocky Top|TN
-n356791969|Callahan Road Church|36.0167|-84.0094|||Powell|TN
+n356791969|Callahan Road Church|36.0167|-84.0094|baptist|1317 Callahan Dr|Powell|TN|37912|(865) 938-3410|http://www.crbchurch.com/
 n356792214|Cane Branch Church|36.1564|-84.6210|||Wartburg|TN
-n356792558|Carroll Hollow Baptist Church|36.1203|-84.1507|baptist||Clinton|TN
+n356792558|Carroll Hollow Baptist Church|36.1203|-84.1507|baptist|240 Carroll Hollow Rd|Clinton|TN|37716|(865) 457-8161
 n356793516|Cedar Hill Church|36.0429|-84.2694|||Oak Ridge|TN
-n356794072|Cherry Bottom Church|36.2511|-84.1698||228 Cherry Bottom Road|Caryville|TN|37714
+n356794072|Cherry Bottom Church|36.2511|-84.1698|baptist|228 Cherry Bottom Road|Caryville|TN|37714|(865) 426-9096
 n356794770|Claxton Church|36.0595|-84.0805|||Powell|TN
 n356795561|College Hill Church|36.3640|-84.1330|||LaFollette|TN
-n356795857|Concord Church|36.3440|-84.6052|||Helenwood|TN
-n356796249|Copper Ridge Church|36.0284|-84.0727|||Powell|TN
-n356797094|Crossroads Chapel|36.4459|-84.9547|||Jamestown|TN
-n356797267|Cumberland Church|36.0343|-84.4170|||Oak Ridge|TN
+n356795857|Concord Church|36.3440|-84.6052||304 Concord Rd|Helenwood|TN|37852
+n356796249|Copper Ridge Church|36.0284|-84.0727||3371 Clinton Hwy|Powell|TN|37849
+n356797094|Crossroads Chapel|36.4459|-84.9547|baptist|1400 W Cove Rd|Jamestown|TN|38556|(931) 239-4415
+n356797267|Cumberland Church|36.0343|-84.4170|presbyterian|5515 Knoxville Hwy|Oak Ridge|TN|37840|(865) 435-9247|http://www.mtcarmelcpc.com
 n356797907|Davis Creek Church|36.4719|-84.0509|||LaFollette|TN
-n356799309|Dutch Valley Church|36.0929|-84.2319|||Oak Ridge|TN
+n356799309|Dutch Valley Church|36.0929|-84.2319|baptist|2562 Dutch Valley Rd|Oak Ridge|TN|37716
 n356799313|Dutch Valley Church|36.1009|-84.2235|||Oak Ridge|TN
-n356799921|Edgemoor Baptist Church|36.0306|-84.1521|baptist||Oak Ridge|TN
+n356799921|Edgemoor Baptist Church|36.0306|-84.1521|baptist|330 Old Emory Rd|Oak Ridge|TN|37716|(865) 945-2249|http://edgemoorbaptistchurch.com/
 n356800216|Elk Fork Baptist Church|36.4828|-84.2602|baptist||LaFollette|TN
 n356800356|Elm Grove Church|36.4273|-84.0010|||LaFollette|TN
-n356800542|Emmanuel Church|36.0279|-84.0991|||Powell|TN
+n356800542|Emmanuel Church|36.0279|-84.0991||248 Mehaffey Rd|Powell|TN|37849
 n356800549|Emmanuel Baptist Church|36.4158|-84.3035|baptist||LaFollette|TN
-n356801304|Fairview Church|36.0061|-84.3502|||Oak Ridge|TN
-n356801323|Fairview Church|36.1437|-84.7449|||Sunbright|TN
-n356801354|Fairview Church|36.3796|-84.3995|||Huntsville|TN
+n356801304|Fairview Church|36.0061|-84.3502|baptist|138 Fairview Cir|Oak Ridge|TN|37840|(865) 566-4078|https://www.youtube.com/@NewFairviewBaptist
+n356801323|Fairview Church|36.1437|-84.7449|baptist|108 Davidson Rd|Sunbright|TN|37770|(423) 965-2142|https://www.youtube.com/@FMBC_Lancing_TN
+n356801354|Fairview Church|36.3796|-84.3995|baptist|8195 Baker Hwy|Huntsville|TN|37847|(423) 663-9696
 n356801841|Fellowship Church|36.2373|-84.3308|||Oak Ridge|TN
 n356801847|Fellowship Church|36.3727|-84.7615|||Allardt|TN
 n356802385|Five Black Gum Church|36.4204|-84.3777|||Huntsville|TN
 n356802572|Flat Rock Church|36.1520|-84.8622|||Fairfield Glade|TN
-n356803245|Forks Grove Church|36.4158|-84.0153|||LaFollette|TN
+n356803245|Forks Grove Church|36.4158|-84.0153|baptist|421 Bethlehem Rd|LaFollette|TN|37766|(423) 562-5113
 n356804032|Friendly Valley Church|36.4951|-84.1810|||LaFollette|TN
-n356805273|Glade Springs Baptist Church|36.4073|-84.0466|baptist||LaFollette|TN
-n356805545|Good Hope United Baptist Church|36.5726|-84.1544|baptist||Jellico|TN
+n356805273|Glade Springs Baptist Church|36.4073|-84.0466|baptist|360 Glade Springs Rd|LaFollette|TN|37766|(423) 562-3060|http://www.gladespringschurch.com/
+n356805545|Good Hope United Baptist Church|36.5726|-84.1544|baptist|111 Goodhope Ln|Jellico|TN|37762|(423) 201-9752
 n356806078|Grave Hill Baptist Church|36.2074|-84.3160|baptist||Oak Ridge|TN
 n356806463|Green Way Church|36.0795|-84.0985|||Clinton|TN
-n356807212|Guiding Star Church|36.1873|-84.1283|||Rocky Top|TN
+n356807212|Guiding Star Church|36.1873|-84.1283|baptist|203 Ross Cemetery Rd|Rocky Top|TN|37769|(865) 426-8757|http://www.guidingstarmbc.org
 n356807286|Gum Fork Church|36.5731|-84.3488|||Winfield|TN
-n356809782|Hazel Valley Church|36.4867|-84.5374|||Oneida|TN
+n356809782|Hazel Valley Church|36.4867|-84.5374|baptist|1820 Marcum Rd|Oneida|TN|37841|(423) 569-8876
 n356810065|Heiskell Church|36.1030|-84.0271|||Powell|TN
-n356811003|Highway Church|36.5412|-84.4633|||Winfield|TN
-n356811221|Hinds Creek Baptist Church|36.1334|-84.0946|baptist||Clinton|TN
+n356811003|Highway Church|36.5412|-84.4633|baptist|100 Poplar Ln|Winfield|TN|37841|(423) 319-8564
+n356811221|Hinds Creek Baptist Church|36.1334|-84.0946|baptist|191 Mountain Rd|Clinton|TN|37716|(865) 457-3240|https://hindscreekbaptistchurch.godaddysites.com/
 n356811590|Honey Creek Church|36.4115|-84.6649|||Helenwood|TN
 n356812543|Indian Bluff Baptist Church|36.1553|-84.2370|baptist||Oak Ridge|TN
 n356812572|Indian Creek Baptist Church|36.2829|-84.1363|baptist||Jacksboro|TN
-n356812587|Indian Gap Church|36.1842|-84.0313|||Norris|TN
-n356812717|Island Home Baptist Church|36.2012|-84.0858|baptist||Norris|TN
+n356812587|Indian Gap Church|36.1842|-84.0313|baptist|290 Indian Gap Rd|Norris|TN|37705
+n356812717|Island Home Baptist Church|36.2012|-84.0858|baptist|2521 Norris Fwy|Norris|TN|37828
 n356812780|Ivy Grove Baptist Church|36.2934|-84.2322|baptist||Caryville|TN
 n356812800|Ivygrove Church|36.2145|-84.2744|||Oak Ridge|TN
-n356812955|Jakes Branch Church|36.3992|-84.3275|||LaFollette|TN
-n356813020|Jarnigan Chapel Missionary Baptist Church|36.1092|-84.1532|baptist|265 Jarnigan Chapel Road|Clinton|TN|37716
-n356815063|Lake View Baptist Church|36.3231|-84.2162|baptist||Caryville|TN
+n356812955|Jakes Branch Church|36.3992|-84.3275|baptist|530 Jakes Branch Rd|LaFollette|TN|37847
+n356813020|Jarnigan Chapel Missionary Baptist Church|36.1092|-84.1532|baptist|265 Jarnigan Chapel Road|Clinton|TN|37716|(865) 457-8264|http://faithfamilyjesus.com/churchprofile.php
+n356815063|Lake View Baptist Church|36.3231|-84.2162|baptist|1046 Bruce Gap Rd|Caryville|TN|37714|(423) 563-0379
 n356815111|Lakeview Baptist Church|36.0400|-84.1602|baptist||Oak Ridge|TN
-n356816571|Liberty Baptist Church|36.0918|-84.5458|baptist||Wartburg|TN
+n356816571|Liberty Baptist Church|36.0918|-84.5458|baptist|110 Liberty Rd|Wartburg|TN|37887|(423) 346-3158
 n356816573|Liberty Church|36.1613|-84.0482|||Norris|TN
 n356816845|Little Cove Creek Baptist Church|36.2887|-84.2053|baptist||Caryville|TN
-n356817455|Lone Mountain Church|36.1954|-84.0152|||Norris|TN
-n356817614|Longfield Baptist Church|36.2319|-84.1519|baptist||Rocky Top|TN
+n356817455|Lone Mountain Church|36.1954|-84.0152||341 Lone Mountain Rd|Norris|TN|37705
+n356817614|Longfield Baptist Church|36.2319|-84.1519|baptist|249 Longfield Rd|Rocky Top|TN|37769|(865) 426-7715|https://www.chamberofcommerce.com/.../5368680-longfield-baptist-church
 n356817715|Love Chapel|36.3455|-84.5937|||Helenwood|TN
-n356817769|Low Gap Church|36.3902|-84.5310|||Huntsville|TN
-n356818104|Macedonia Church|36.0579|-84.0330|||Powell|TN
+n356817769|Low Gap Church|36.3902|-84.5310|baptist|502 Low Gap Rd|Huntsville|TN|37755||http://www.lowgapbaptistchurch.com/
+n356818104|Macedonia Church|36.0579|-84.0330|baptist|8605 Heiskell Rd|Powell|TN|37849
 n356818115|Macedonia Church|36.1698|-84.5210|||Wartburg|TN
-n356820053|Middle Creek Church|36.0394|-84.3837|||Oliver Springs|TN
-n356820102|Midway Church|36.0693|-84.1830|||Clinton|TN
+n356820053|Middle Creek Church|36.0394|-84.3837|baptist|6455 Knoxville Hwy|Oliver Springs|TN|37840|(865) 435-7786|http://www.middlecreekbc.org/
+n356820102|Midway Church|36.0693|-84.1830|baptist|1674 Oak Ridge Hwy|Clinton|TN|37716|(865) 206-7408|http://www.midwaybaptistclinton.com/
 n356820105|Midway Church|36.2790|-84.6569|||Sunbright|TN
 n356820108|Midway Baptist Church|36.3577|-84.1480|baptist||LaFollette|TN
-n356820171|Mill Branch Church|36.3547|-84.4068|||Huntsville|TN
+n356820171|Mill Branch Church|36.3547|-84.4068|baptist|950 Mill Branch Rd|Huntsville|TN|37756|(423) 663-9799|https://www.churchunion.us
 n356820178|Mill Creek Church|36.2670|-84.5949|||Sunbright|TN
 n356820845|Moores Gap Methodist Church|36.1356|-84.0410|methodist||Clinton|TN
-n356820893|Moran Baptist Church|36.0685|-84.2187|baptist||Oak Ridge|TN
-n356820962|Morley Baptist Church|36.5517|-84.0482|baptist||Jellico|TN
-n356821555|Mount Harmony Church|36.0971|-84.0367|||Powell|TN
+n356820893|Moran Baptist Church|36.0685|-84.2187|baptist|116 Marlow Cir|Oak Ridge|TN|37716|(865) 250-6388
+n356820962|Morley Baptist Church|36.5517|-84.0482|baptist|260 Shonda Ln|Jellico|TN|37729|(615) 373-2255
+n356821555|Mount Harmony Church|36.0971|-84.0367|baptist|819 E Raccoon Valley Dr|Powell|TN|37754
 n356821580|Mount Helen Church|36.3965|-84.7102|||Helenwood|TN
-n356821990|Mount Paran Baptist Church|36.3099|-84.1706|baptist||Jacksboro|TN
-n356822156|Mount Pleasant Baptist Church|36.1677|-84.0087|baptist||Norris|TN
+n356821990|Mount Paran Baptist Church|36.3099|-84.1706|baptist|821 Mt Paran Rd|Jacksboro|TN|37757|(423) 562-1633|https://www.mpbcjacksboro.org/
+n356822156|Mount Pleasant Baptist Church|36.1677|-84.0087|baptist|120 Mount Pleasant Rd|Norris|TN|37705|(865) 494-0587
 n356822662|Mount Zion Church|36.2623|-84.5869|||Sunbright|TN
-n356822664|Mount Zion United Methodist Church|36.3240|-84.1418|methodist||Jacksboro|TN
-n356822685|Mount Zion Baptist Church|36.4609|-84.4122|baptist||Huntsville|TN
+n356822664|Mount Zion United Methodist Church|36.3240|-84.1418|methodist|131 Mt Zion Ln|Jacksboro|TN|37757
+n356822685|Mount Zion Baptist Church|36.4609|-84.4122|baptist|7174 Buffalo Rd|Huntsville|TN|37841|(423) 286-6000
 n356822712|Mountain Home Church|36.2406|-84.2874|||Caryville|TN
-n356822738|New Mountain View Baptist Church|36.0117|-84.3180|baptist||Oak Ridge|TN
+n356822738|New Mountain View Baptist Church|36.0117|-84.3180|baptist|381 Mahoney Rd|Oak Ridge|TN|37840|(865) 435-5242|https://new-mountain-view-baptist-church.hub.biz/
 n356822889|Murrayville Baptist Church|36.2715|-84.0599|baptist||Norris|TN
 n356823039|Neal Chapel|36.0973|-84.9852|||Crossville|TN
 n356823343|New Canaan United Baptist Church|36.4393|-84.3112|baptist||LaFollette|TN
-n356823481|New Home Church|36.0222|-84.7913|||Fairfield Glade|TN
+n356823481|New Home Church|36.0222|-84.7913|churchofchrist|New Home Cemetery|Fairfield Glade|TN|37723
 n356823653|New Hope Church|36.4834|-84.1130|||LaFollette|TN
 n356823691|New Liberty Baptist Church|36.4431|-84.2308|baptist||LaFollette|TN
 n356823838|New Salem Church|36.4570|-84.3855|||Huntsville|TN
 n356823991|Newtown Church|36.4112|-84.4596|||Huntsville|TN
-n356825569|Oswego Missionary Baptist Church|36.5684|-84.1574|baptist||Jellico|TN
-n356825774|Paint Rock Church|36.4476|-84.4705|||Huntsville|TN
+n356825569|Oswego Missionary Baptist Church|36.5684|-84.1574|baptist||Jellico|TN|37762
+n356825774|Paint Rock Church|36.4476|-84.4705|baptist|4970 Paint Rock Rd|Huntsville|TN|37841|(423) 569-8120|https://prbconeida.org/
 n356826342|Peak Chapel|36.0370|-84.3399|||Oliver Springs|TN
 n356827022|Pine Grove Church|36.1979|-84.8316|||Sunbright|TN
-n356827050|Pine Hill Baptist Church|36.2215|-84.1724|baptist||Rocky Top|TN
+n356827050|Pine Hill Baptist Church|36.2215|-84.1724|baptist|705 Beech Grove Ln|Rocky Top|TN|37769|(865) 426-6844|https://pinehillch.com
 n356827086|Pine Ridge Chapel|36.1493|-84.1536|baptist|1996 Old Lake City Highway|Clinton|TN|37716
-n356827165|Piney Grove Church|36.5373|-84.4441|||Winfield|TN
+n356827165|Piney Grove Church|36.5373|-84.4441|baptist|1426 Pine Grove Rd|Winfield|TN|37892|(423) 569-9424
 n356827388|Pleasant Green Church|36.1676|-84.8241|||Sunbright|TN
 n356827469|Pleasant Grove Baptist Church|36.3829|-84.0652|baptist||LaFollette|TN
 n356827473|Pleasant Grove Church|36.5781|-84.4142|||Winfield|TN
 n356827561|Pleasant Hill Baptist Church|36.1481|-84.1833|baptist||Clinton|TN
 n356827711|Pleasant Ridge Church|36.2845|-84.6930|||Sunbright|TN
-n356827774|Pleasant View Church|36.3595|-84.8363|||Allardt|TN
-n356827941|Poplar Creek Baptist Church|36.0642|-84.2419|baptist||Oak Ridge|TN
+n356827774|Pleasant View Church|36.3595|-84.8363||3196 Rugby Pike|Allardt|TN|38556|(931) 879-5327|http://pleasantviewchurch.org
+n356827941|Poplar Creek Baptist Church|36.0642|-84.2419|baptist|490 Marlow Cir|Oak Ridge|TN|37716|(865) 435-0518|http://www.poplarspringbaptistchurch.com
 n356828619|Primroy Church|36.5751|-84.0241|||Jellico|TN
-n356829289|Red Hill Baptist Church|36.2207|-84.0344|baptist||Norris|TN
+n356829289|Red Hill Baptist Church|36.2207|-84.0344|baptist|509 Red Hill Rd|Norris|TN|37705
 n356830476|Rock Hill Church|36.1970|-84.2997|||Oak Ridge|TN
 n356830787|Rodeheaver Church|36.5512|-84.1688|||Jellico|TN
 n356830926|Rose Chapel|36.3067|-84.7069|||Sunbright|TN
 n356832516|Shadeland Church|36.2551|-84.7974|||Sunbright|TN
-n356839706|Smoky Creek Baptist Church|36.2544|-84.3950|baptist||Oak Ridge|TN
-n356839804|Spring Hill Baptist Church|36.0132|-84.1225|baptist||Oak Ridge|TN
+n356839706|Smoky Creek Baptist Church|36.2544|-84.3950|baptist|3335 Smokey Creek Rd|Oak Ridge|TN|37756|(423) 663-4231
+n356839804|Spring Hill Baptist Church|36.0132|-84.1225|baptist|845 Mehaffey Rd|Oak Ridge|TN|37849|(865) 945-1464
 n356840012|Cumberland Mountain Baptist Church|36.2031|-84.2093|baptist||Rocky Top|TN
 n356840522|Union Grove Church|36.2523|-84.7747|||Sunbright|TN
 n356840771|Union Valley Baptist Church|36.0847|-84.3289|baptist||Oak Ridge|TN
 n356841654|White Pine Church|36.4676|-84.6905|||Helenwood|TN
-n356841865|Willowbrook Baptist Church|36.2362|-84.1602|baptist|820 North Main Street|Rocky Top|TN
-n356841971|Wolf Valley Baptist Church|36.1083|-84.0553|baptist||Clinton|TN
+n356841865|Willowbrook Baptist Church|36.2362|-84.1602|baptist|820 North Main Street|Rocky Top|TN|37769|(865) 426-2873
+n356841971|Wolf Valley Baptist Church|36.1083|-84.0553|baptist|1031 E Wolf Valley Rd|Clinton|TN|37754|(865) 440-4959
 n356842503|Anadell Church|36.4323|-84.4397|||Huntsville|TN
-n356842593|Antioch Baptist Church|36.3270|-84.3686|baptist||Caryville|TN
-n356842906|Beaver Creek Church|36.0126|-84.0438|||Powell|TN
+n356842593|Antioch Baptist Church|36.3270|-84.3686|baptist|5126 Norma Rd|Caryville|TN|37756|(423) 663-4098|http://antioch-church.org
+n356842906|Beaver Creek Church|36.0126|-84.0438|presbyterian|7225 Old Clinton Pike|Powell|TN|37921|(865) 938-7245|http://BCCPC.info/
 n356842925|Beech Fork Baptist Church|36.2373|-84.3094|baptist||Oak Ridge|TN
-n356843364|Black Oak Baptist Church|36.0988|-84.1827|baptist||Clinton|TN
+n356843364|Black Oak Baptist Church|36.0988|-84.1827|baptist|236 Black Oak Rd|Clinton|TN|37716|(865) 457-9064|http://www.blackoakbc.org/
 n356843677|Buffalo Bridge Church|36.3881|-84.4208|||Huntsville|TN
-n356843802|Calvary Church|36.0623|-84.0807|||Powell|TN
+n356843802|Calvary Church|36.0623|-84.0807|baptist|1902 W Raccoon Valley Dr|Powell|TN|37754|(865) 947-4639
 n356844013|Cedar Creek Baptist Church|36.3704|-84.0242|baptist||LaFollette|TN
-n356844073|Cedar Hill Baptist Church|36.3556|-84.1349|baptist||LaFollette|TN
-n356844107|Center Belle Church|36.3732|-84.7831|||Allardt|TN
+n356844073|Cedar Hill Baptist Church|36.3556|-84.1349|baptist|636 Demory Rd|LaFollette|TN|37766|(423) 562-9318|http://www.chbctn.org/
+n356844107|Center Belle Church|36.3732|-84.7831|baptist|4000 Rugby Pike|Allardt|TN|38504|(931) 879-4470
 n356844309|Clear Creek Church|36.1168|-84.7224|||Wartburg|TN
 n356844599|Crossroads Church|36.3795|-84.6227|||Helenwood|TN
-n356844701|Deep Spring Church|36.1180|-84.0804|||Clinton|TN
+n356844701|Deep Spring Church|36.1180|-84.0804|baptist|745 Brushy Valley Rd|Clinton|TN|37754|(865) 457-3383
 n356844709|Demory Baptist Church|36.3309|-84.0650|baptist||LaFollette|TN
-n356844843|Fairview Baptist Church|36.1450|-84.0166|baptist||Halls|TN
+n356844843|Fairview Baptist Church|36.1450|-84.0166|baptist|135 Fairview Church Rd|Halls|TN|37754|(865) 494-8242|https://www.fairview2worship.com/
 n356844988|Graves Gap Baptist Church|36.1467|-84.2455|baptist||Oak Ridge|TN
-n356845157|Indian Creek Primitive Baptist Church|36.0709|-84.3537|baptist||Oliver Springs|TN
-n356845477|Mount Pisgah Church|36.0069|-84.3955|||Oak Ridge|TN
+n356845157|Indian Creek Primitive Baptist Church|36.0709|-84.3537|baptist|1312 Cove Ln|Oliver Springs|TN|37840
+n356845477|Mount Pisgah Church|36.0069|-84.3955|baptist|115 Old Hen Valley Rd|Oak Ridge|TN|37840|(865) 435-7781|http://www.mountpisgahbaptist.com/
 n356845551|New Home Missionary Baptist Church|36.2376|-84.0032|baptist||Norris|TN
 n356845565|New Pilot Baptist Church|36.1790|-84.2891|baptist||Oak Ridge|TN
-n356846833|Batley Baptist Church|36.0312|-84.2830|baptist||Oak Ridge|TN
+n356846833|Batley Baptist Church|36.0312|-84.2830|baptist|670 Batley Rd|Oak Ridge|TN|37716|(865) 435-2400|http://batleychurch.org/
 n356850387|Potter Chapel|36.1037|-84.7569|||Wartburg|TN
-n356850394|Shady Grove Church|36.1045|-84.6713|||Wartburg|TN
-n356851967|Bishopville Church|36.0801|-84.0574|||Powell|TN
-n356852050|Faith Bible Fellowship|36.0126|-84.2802|nondenom|145 Iroquois Road|Oak Ridge|TN|37830||https://www.faithbiblefellowship.org/
+n356850394|Shady Grove Church|36.1045|-84.6713|baptist|112 Clifton Hines Rd|Wartburg|TN|37770|(423) 346-5300
+n356851967|Bishopville Church|36.0801|-84.0574|baptist|9507 Depot Rd|Powell|TN|37754|(865) 850-8742|https://bishopvilleheiskel.wixsite.com/bishopvillebaptistch
+n356852050|Faith Bible Fellowship|36.0126|-84.2802|nondenom|145 Iroquois Road|Oak Ridge|TN|37830|(865) 482-5119|https://www.faithbiblefellowship.org/
 n356852056|Calvary Baptist Church Student Center|36.0026|-84.2909|baptist||Oak Ridge|TN
-n356852058|First Christian Church|36.0267|-84.2452|disciples||Oak Ridge|TN
-n356852061|Calvary Lighthouse Church|36.0440|-84.2169||110 Atlanta Road|Oak Ridge|TN|37831||https://calvary-lighthouse.com/
+n356852058|First Christian Church|36.0267|-84.2452|disciples||Oak Ridge|TN||(865) 482-1481|http://www.fccor.org/
+n356852061|Calvary Lighthouse Church|36.0440|-84.2169|pentecostal|110 Atlanta Road|Oak Ridge|TN|37831|(865) 318-1912|https://calvary-lighthouse.com/
 n356852066|First Wesleyan Church|36.0101|-84.2794|methodist||Oak Ridge|TN
-n356852068|New York Avenue Church of Christ|36.0245|-84.2510|churchofchrist||Oak Ridge|TN
-n356852071|Robertsville Baptist Church|36.0117|-84.2763|baptist||Oak Ridge|TN
-n356852073|Royce Baptist Church|36.0099|-84.2899|baptist||Oak Ridge|TN
-n356852078|Luapa Apostilic Church|36.0101|-84.2827|pentecostal|320 Robertsville Road|Oak Ridge|TN|37830||https://www.luapachurch.org/
-n356852082|West Village Christian Church|36.0039|-84.2977||637 Robertsville Road|Oak Ridge|TN|37830
+n356852068|New York Avenue Church of Christ|36.0245|-84.2510|churchofchrist|219 New York Ave|Oak Ridge|TN|37830|(865) 483-7418|http://www.nyacoc.com/
+n356852071|Robertsville Baptist Church|36.0117|-84.2763|baptist|251 Robertsville Rd|Oak Ridge|TN|37830|(865) 483-1316|http://www.rbcor.org/
+n356852073|Royce Baptist Church|36.0099|-84.2899|baptist|131 Lasalle Rd|Oak Ridge|TN|37830|(865) 483-8926|http://www.RoyceBaptist.org/
+n356852078|Luapa Apostilic Church|36.0101|-84.2827|pentecostal|320 Robertsville Road|Oak Ridge|TN|37830|(865) 247-2268|https://www.luapachurch.org/
+n356852082|West Village Christian Church|36.0039|-84.2977||637 Robertsville Road|Oak Ridge|TN|37830|(865) 483-7035|http://www.churchwvcc.com/
 n356857700|Beech Grove Missionary Baptist Church|36.2342|-84.1917|baptist||Rocky Top|TN
-n356857707|Bethel Baptist Church|36.1697|-84.0755|baptist|610 Bethel Road|Clinton|TN|37716||http://www.bethelbaptistclinton.org/
-n356857738|Frost Bottom Baptist Church|36.0885|-84.2784|baptist||Oak Ridge|TN
-n356857742|Glenwood Baptist Church|36.0436|-84.2204|baptist|200 North Alabama Road|Oak Ridge|TN|37830||https://gbcor.org/
-n356857758|Riverview Baptist Church|36.0134|-84.1469|baptist||Oak Ridge|TN
-n356857776|South Clinton Baptist Church|36.0739|-84.1334|baptist||Clinton|TN
-n356857780|Tuppertown Baptist Church|36.0518|-84.3428|baptist||Oliver Springs|TN
+n356857707|Bethel Baptist Church|36.1697|-84.0755|baptist|610 Bethel Road|Clinton|TN|37716|(865) 494-7642|http://www.bethelbaptistclinton.org/
+n356857738|Frost Bottom Baptist Church|36.0885|-84.2784|baptist|120 Frost Bottom Church Ln|Oak Ridge|TN|37840|(865) 426-6809
+n356857742|Glenwood Baptist Church|36.0436|-84.2204|baptist|200 North Alabama Road|Oak Ridge|TN|37830|(865) 483-7436|https://gbcor.org/
+n356857758|Riverview Baptist Church|36.0134|-84.1469|baptist|410 Old Blacksferry Ln|Oak Ridge|TN|37716|(865) 945-3195|http://www.RVBCclaxton.com/
+n356857776|South Clinton Baptist Church|36.0739|-84.1334|baptist|1000 Clinch Ave|Clinton|TN|37716|(865) 457-0863|http://www.southclintonbaptist.org/
+n356857780|Tuppertown Baptist Church|36.0518|-84.3428|baptist|205 Church St|Oliver Springs|TN|37840
 n356859381|Slate Springs Baptist Church|36.0309|-84.9705|baptist||Crossville|TN
 n356861033|Bull Creek Baptist Church|36.3187|-84.4452|baptist||Huntsville|TN
 n356861035|Byrges Branch Baptist Church|36.3292|-84.4516|baptist||Huntsville|TN
 n356861042|Glenmary Baptist Church|36.3112|-84.6255|baptist||Sunbright|TN
-n356861049|Helenwood Baptist Church|36.4291|-84.5403|baptist||Helenwood|TN
-n356861055|High Point Baptist Church|36.4748|-84.5385|baptist||Oneida|TN
-n356861063|Mountain View Baptist Church|36.3817|-84.5861|baptist||Helenwood|TN
-n356861065|New Haven Baptist Church|36.4988|-84.5694|baptist||Oneida|TN
+n356861049|Helenwood Baptist Church|36.4291|-84.5403|baptist|235 Main St|Helenwood|TN|37755|(423) 569-4515|https://helenwoodbc.com/contact
+n356861055|High Point Baptist Church|36.4748|-84.5385|baptist|155 Point Ave|Oneida|TN|37841
+n356861063|Mountain View Baptist Church|36.3817|-84.5861|baptist|1475 Old US-27|Helenwood|TN|37852|(423) 627-2930|http://mtviewbaptistchurch.com
+n356861065|New Haven Baptist Church|36.4988|-84.5694|baptist|3301 Coopertown Rd|Oneida|TN|37841|(423) 569-8081|http://www.nhbconeida.org
 n356861068|New Light Church|36.5612|-84.4791|||Winfield|TN
-n356861072|New River Baptist Church|36.3842|-84.5446|baptist||Helenwood|TN
-n356861077|Norma Baptist Church|36.3398|-84.3881|baptist||Huntsville|TN
+n356861072|New River Baptist Church|36.3842|-84.5446|baptist|9443 Scott Hwy|Helenwood|TN|37755|(423) 627-2302|http://www.newriverbaptist.com/
+n356861077|Norma Baptist Church|36.3398|-84.3881|baptist|127 Norma Church Rd|Huntsville|TN|37756|(423) 663-9344
 n356861081|Opossum Rock Baptist Church|36.4731|-84.6330|baptist||Helenwood|TN
 n356861091|Slick Rock Baptist Church|36.3037|-84.5047|baptist||Huntsville|TN
 n356861096|Upper Jellico Church|36.5348|-84.3624|||Winfield|TN
 n356861098|West Robbins Baptist Church|36.3592|-84.6116|baptist||Helenwood|TN
-n356861108|Alder Springs Baptist Church|36.3626|-84.0058|baptist||LaFollette|TN
+n356861108|Alder Springs Baptist Church|36.3626|-84.0058|baptist|604 Alder Springs Rd|LaFollette|TN|37766|(423) 494-2569
 n356861115|Bairds Chapel|36.5092|-84.1447|||Jellico|TN
-n356861126|Brickplant Hollow Church|36.5595|-84.1560|||Jellico|TN
-n356861143|Davis Chapel Baptist Church|36.3842|-84.0663|baptist||LaFollette|TN
-n356861161|East Jacksboro Baptist Church|36.3273|-84.1758|baptist||Jacksboro|TN
-n356861165|Elk Valley First Baptist Church|36.4844|-84.2484|baptist||LaFollette|TN
-n356861176|Grantsboro Baptist Church|36.3146|-84.0666|baptist||LaFollette|TN
+n356861126|Brickplant Hollow Church|36.5595|-84.1560|pentecostal|128 Brickplant Ln|Jellico|TN|37762|(423) 871-8829
+n356861143|Davis Chapel Baptist Church|36.3842|-84.0663|baptist|782 Carr Wynn Rd|LaFollette|TN|37766|(423) 566-4647
+n356861161|East Jacksboro Baptist Church|36.3273|-84.1758|baptist|110 Island Rd|Jacksboro|TN|37757|(423) 566-2047
+n356861165|Elk Valley First Baptist Church|36.4844|-84.2484|baptist|6646 TN-297|LaFollette|TN|37847
+n356861176|Grantsboro Baptist Church|36.3146|-84.0666|baptist|563 Grantsboro Rd|LaFollette|TN|37766
 n356861250|Little Elk United Baptist Church|36.5106|-84.2316|baptist||LaFollette|TN
-n356861289|Newcomb Baptist Church|36.5548|-84.1694|baptist||Jellico|TN
-n356861297|Nicks Creek Baptist Church|36.2719|-84.3443|baptist||Caryville|TN
+n356861289|Newcomb Baptist Church|36.5548|-84.1694|baptist|151 Wooldridge Pike|Jellico|TN|37819|(423) 784-4329|https://newcomb-baptist-church-tn.hub.biz/
+n356861297|Nicks Creek Baptist Church|36.2719|-84.3443|baptist|202 Nicks Creek Rd|Caryville|TN|37756|(423) 663-2328
 n356861330|Pioneer First Baptist Church|36.4174|-84.3141|baptist||LaFollette|TN
 n356861356|Round Rock Baptist Church|36.2656|-84.2683|baptist||Caryville|TN
-n356861390|Vasper Baptist Church|36.2736|-84.1999|baptist||Caryville|TN
-n356861397|Victory Baptist Church|36.3910|-84.0091|baptist||LaFollette|TN
-n356868576|Banner Springs Freewill Baptist Church|36.2590|-84.9372|baptist||Allardt|TN
+n356861390|Vasper Baptist Church|36.2736|-84.1999|baptist|Vasper Cemetery|Caryville|TN|37714|(865) 426-8553
+n356861397|Victory Baptist Church|36.3910|-84.0091|baptist|5983 Victory Cross Rd|LaFollette|TN|37766|(423) 562-9826
+n356868576|Banner Springs Freewill Baptist Church|36.2590|-84.9372|baptist||Allardt|TN||(931) 863-3830
 n356868592|D O Beaty Church|36.2337|-84.9005|||Allardt|TN
 n356868635|Pine Haven Church of the Nazarene|36.4537|-84.9380|nazarene||Jamestown|TN
-n356868647|Shirley United Baptist Church|36.3476|-84.7791|baptist||Allardt|TN
-n356870131|First Baptist Church of Powell|36.0340|-84.0274|baptist||Powell|TN
-n356870228|Glenwood Baptist Church|36.0373|-84.0005|baptist||Powell|TN
-n356882487|Hillvale Baptist Church|36.1756|-84.0982|baptist||Norris|TN
+n356868647|Shirley United Baptist Church|36.3476|-84.7791|baptist|1833 Shirley Rd|Allardt|TN|38504|(931) 879-1933|http://www.shirleybaptist.org
+n356870131|First Baptist Church of Powell|36.0340|-84.0274|baptist|7706 Ewing Rd|Powell|TN|37849|(865) 947-9074|http://www.fbcpowell.org/
+n356870228|Glenwood Baptist Church|36.0373|-84.0005|baptist|7212 Central Ave Pike|Powell|TN|37849|(865) 938-2611|http://GlenwoodPowell.com/
+n356882487|Hillvale Baptist Church|36.1756|-84.0982|baptist|109 Peach Orchard Rd|Norris|TN|37716|(865) 591-7672
 n356884492|Crossroads Church|36.5859|-84.5583|||Winfield|TN
 n356884905|Grave Hill Church|36.5315|-84.5433|||Oneida|TN
-n356885722|Pine Creek Church|36.5162|-84.5444|||Oneida|TN
-n356887459|Bethlehem Baptist Church|36.5102|-84.5114|baptist||Oneida|TN
+n356885722|Pine Creek Church|36.5162|-84.5444|baptist|664 Pine Creek Rd|Oneida|TN|37841
+n356887459|Bethlehem Baptist Church|36.5102|-84.5114|baptist|19360 Alberta St|Oneida|TN|37841|(423) 569-4518
 n356888180|Travisville Church|36.5801|-84.9988|||Albany|TN
 n356888182|Greer Chapel|36.5562|-84.9997|||Byrdstown|TN
 n356888185|Frogge Chapel|36.5465|-84.9766|||Jamestown|TN
-n356888466|Second Bethlehem Church|36.5501|-84.4488|||Winfield|TN
+n356888466|Second Bethlehem Church|36.5501|-84.4488|baptist|435 Pine Grove Rd|Winfield|TN|37892|(423) 286-7934
 n356888476|Brown Chapel|36.5620|-84.9444|||Albany|TN
 n356888490|Wolf River Church|36.5467|-84.9547|||Jamestown|TN
-n356889684|Round Mountain Baptist Church|36.4223|-84.8866|baptist||Jamestown|TN
-n356889687|Allardt First Baptist Church|36.3820|-84.8844|baptist||Allardt|TN
-n356889689|Pine Haven Baptist Church|36.4522|-84.9387|baptist||Jamestown|TN
-n356890119|Deer Lodge First Baptist Church|36.2015|-84.7633|baptist||Sunbright|TN
-n356890121|Petros First Baptist Church|36.0962|-84.4439|baptist||Oak Ridge|TN
-n356890125|Sunbright First Baptist Church|36.2415|-84.6716|baptist||Sunbright|TN
+n356889684|Round Mountain Baptist Church|36.4223|-84.8866|baptist|4501 Round Mountain Rd|Jamestown|TN|38556|(931) 879-5673
+n356889687|Allardt First Baptist Church|36.3820|-84.8844|baptist||Allardt|TN||(931) 879-5433|https://allardt-first-baptist-church.hub.biz/
+n356889689|Pine Haven Baptist Church|36.4522|-84.9387|baptist|829 N York Hwy|Jamestown|TN|38556|(931) 310-9862|http://pinehavenbc.com/
+n356890119|Deer Lodge First Baptist Church|36.2015|-84.7633|baptist|201 Nashville Ave|Sunbright|TN|37726|(423) 965-3029|http://www.inallthingspray.org/biblepathway&id=17
+n356890121|Petros First Baptist Church|36.0962|-84.4439|baptist|321 Main St|Oak Ridge|TN|37845|(423) 324-2722|http://petrosbaptist.wordpress.com/
+n356890125|Sunbright First Baptist Church|36.2415|-84.6716|baptist|7895 Morgan County Hwy|Sunbright|TN|37872|(423) 628-2404|http://www.sunbrightfirstbaptist.church/
 n356890554|Beech Park Baptist Church|36.0431|-84.3513|baptist||Oliver Springs|TN
-n356890575|Kellytown Baptist Church|36.0357|-84.3618|baptist||Oliver Springs|TN
-n356894560|Annadell Baptist Church|36.1755|-84.6569|baptist||Sunbright|TN
+n356890575|Kellytown Baptist Church|36.0357|-84.3618|baptist|939 W Tri County Blvd|Oliver Springs|TN|37840|(865) 435-7236
+n356894560|Annadell Baptist Church|36.1755|-84.6569|baptist|134 Annadell Cemetery Rd|Sunbright|TN|37770|(423) 628-2914
 n356894563|Beech Fork Baptist Church|36.0748|-84.4935|baptist||Oak Ridge|TN
-n356894592|Friends Chapel|36.1682|-84.8892|||Crossville|TN
-n356894609|Pilot Mountain Baptist Church|36.1995|-84.6616|baptist||Sunbright|TN
+n356894592|Friends Chapel|36.1682|-84.8892|baptist|5977 Nashville Hwy|Crossville|TN|37726|(423) 965-3083
+n356894609|Pilot Mountain Baptist Church|36.1995|-84.6616|baptist|108 Pilot Mountain Rd|Sunbright|TN|37770|(423) 628-2230|https://pilot-mt-missionary-baptist-church.hub.biz/
 n356894640|Mount Vernon Methodist Church|36.2940|-84.7522|methodist||Sunbright|TN
 n356895029|Adams Hill Church|36.1700|-84.8478|||Sunbright|TN
-n356895030|Elizabeth Church|36.1545|-84.5799|||Wartburg|TN
+n356895030|Elizabeth Church|36.1545|-84.5799|baptist|211 Elizabeth Church Rd|Wartburg|TN|37770|(423) 346-8366|https://elizabeth-baptist-church-tn-1.hub.biz/
 n356895031|Greenwood Chapel|36.2487|-84.7947|||Sunbright|TN
-n356895035|Piney Church|36.0159|-84.5580|||Oakdale|TN
-n356897318|Calvary Baptist Church|36.0055|-84.2875|baptist|163 North Jefferson Circle|Oak Ridge|TN|37830||https://calvaryor.org/
-n356897322|Central Baptist Church|36.0178|-84.2628|baptist|130 Providence Road|Oak Ridge|TN|37830
-n356897327|Oak Ridge Seventh-day Adventist Church|36.0239|-84.2587|adventist|638 Pennsylvania Avenue|Oak Ridge|TN|37830||https://oakridgetn.adventistchurch.org/
-n356897329|First Free Will Baptist Church|36.0046|-84.2873|baptist|162 South Jefferson Circle|Oak Ridge|TN|37830
+n356895035|Piney Church|36.0159|-84.5580|baptist|345 Piney Church Rd|Oakdale|TN|37829|(423) 369-3612|http://pineybaptistchurch.org
+n356897318|Calvary Baptist Church|36.0055|-84.2875|baptist|163 North Jefferson Circle|Oak Ridge|TN|37830|(865) 483-7460|https://calvaryor.org/
+n356897322|Central Baptist Church|36.0178|-84.2628|baptist|130 Providence Road|Oak Ridge|TN|37830|(865) 483-7495|http://www.gracebc.org/
+n356897327|Oak Ridge Seventh-day Adventist Church|36.0239|-84.2587|adventist|638 Pennsylvania Avenue|Oak Ridge|TN|37830|(201) 780-8059|https://oakridgetn.adventistchurch.org/
+n356897329|First Free Will Baptist Church|36.0046|-84.2873|baptist|162 South Jefferson Circle|Oak Ridge|TN|37830|(865) 483-4321|http://www.fbcoakridge.org
 n356897339|Highland View Church of Christ|36.0173|-84.2641|churchofchrist|138 Providence Road|Oak Ridge|TN|37830|(865) 483-7471|https://www.highlandview.church/
 n356898039|Central Baptist Church|36.2984|-84.2230|baptist||Caryville|TN
 n356898041|Charity Worship Center|36.3865|-84.1177|||LaFollette|TN
-n356898042|Crouches Creek Baptist Church|36.5796|-84.1133|baptist||Jellico|TN
+n356898042|Crouches Creek Baptist Church|36.5796|-84.1133|baptist|127 E High School Ln|Jellico|TN|37762|(419) 905-6615|http://www.crouchescreekchurch.com/
 n356898043|Duff Baptist Church|36.4467|-84.0678|baptist||LaFollette|TN
-n356898045|East La Follette Baptist Church|36.3881|-84.1172|baptist||LaFollette|TN
-n356898046|First Baptist Church|36.3784|-84.1252|baptist||LaFollette|TN
+n356898045|East La Follette Baptist Church|36.3881|-84.1172|baptist|703 E Prospect St|LaFollette|TN|37766|(423) 562-7322
+n356898046|First Baptist Church|36.3784|-84.1252|baptist|255 W Central Ave|LaFollette|TN|37766|(423) 562-7649|http://www.fbclafollette.com/
 n356898047|First Baptist Church|36.2981|-84.2193|baptist||Caryville|TN
-n356898049|First Baptist Church|36.3306|-84.1804|baptist||Jacksboro|TN
-n356898052|First Independent Missionary Baptist Church|36.3808|-84.1194|baptist||LaFollette|TN
+n356898049|First Baptist Church|36.3306|-84.1804|baptist|409 Main St|Jacksboro|TN|37757|(423) 562-5168|https://linktr.ee/fbcjacksboro
+n356898052|First Independent Missionary Baptist Church|36.3808|-84.1194|baptist|225 E Beech St|LaFollette|TN|37766|(423) 562-5448
 n356898055|High Cliff Missionary Baptist Church|36.5849|-84.0762|baptist||Jellico|TN
-n356898056|Indiana Avenue Baptist Church|36.3788|-84.1155|baptist||LaFollette|TN
-n356898057|Jellico Church of God|36.5823|-84.1333|pentecostal||Jellico|TN
+n356898056|Indiana Avenue Baptist Church|36.3788|-84.1155|baptist|604 S Indiana Ave|LaFollette|TN|37766|(423) 562-3420
+n356898057|Jellico Church of God|36.5823|-84.1333|pentecostal||Jellico|TN||(423) 912-1825|http://mycgma.com/about-us/contact-us
 n356898062|Little White Oak Independent Missionary Baptist Church|36.5240|-84.0558|baptist||Jellico|TN
 n356898065|Stanfield United Baptist Church|36.4589|-84.2889|baptist||LaFollette|TN
-n356898066|Tannery Hollow Missionary Baptist Church|36.5772|-84.1277|baptist||Jellico|TN
-n356898068|West Walden Church of God|36.3706|-84.1370|pentecostal||LaFollette|TN
+n356898066|Tannery Hollow Missionary Baptist Church|36.5772|-84.1277|baptist|651 Maple St|Jellico|TN|37762|(423) 784-2650
+n356898068|West Walden Church of God|36.3706|-84.1370|pentecostal|1111 W Walden St|LaFollette|TN|37766|(423) 562-4481
 n356898070|White Oak Church of Christ|36.5209|-84.0258|churchofchrist||LaFollette|TN
 n356898071|White Oak Missionary Baptist Church|36.5317|-84.0327|baptist||Jellico|TN
 n358581952|Big Spring Baptist Church|36.7406|-84.7811|baptist||Monticello|KY
 n358583093|Brummett Church|36.8603|-84.1178|||Rockholds|KY
-n358584604|Central Union Church|36.7728|-84.9616|||Monticello|KY
+n358584604|Central Union Church|36.7728|-84.9616||230 Old Glory Rd|Monticello|KY|42633
 n358584846|Chestnut Grove United Baptist Church|36.6419|-84.9787|baptist||Albany|KY
 n358586264|Crig Chapel|36.8018|-84.0410|||Rockholds|KY
-n358587200|Dowis Chapel|36.8737|-84.0488|||Woodbine|KY
+n358587200|Dowis Chapel|36.8737|-84.0488|||Woodbine|KY|||https://www.redfin.com/KY/Corbin/416-Dowis-Chapel-Rd-40701/home/...
 n358587734|Edwards Chapel|36.6956|-84.9655|||Albany|KY
 n358587818|Elk Ridge Church|36.8156|-84.7733|||Monticello|KY
-n358587828|Elk Spring Valley Church|36.7940|-84.8124|||Monticello|KY
-n358588491|Fall Creek Church|36.8953|-84.8371|||Monticello|KY
+n358587828|Elk Spring Valley Church|36.7940|-84.8124|baptist|3600 KY-92|Monticello|KY|42633|(606) 348-7523
+n358588491|Fall Creek Church|36.8953|-84.8371|baptist|818 Old Fall Creek Rd|Monticello|KY|42633|(606) 340-0897
 n358588800|Flat Creek Church|36.8218|-84.0002|||Barbourville|KY
 n358589237|Frazer Church|36.9597|-84.7071|||Somerset|KY
-n358592369|Highway Church|36.7745|-84.9727|||Monticello|KY
+n358592369|Highway Church|36.7745|-84.9727|pentecostal||Monticello|KY
 n358593543|Indian Gap Church|36.8587|-84.0124|||Barbourville|KY
-n358593990|Jesus Name Church|36.8109|-84.8711|||Monticello|KY
+n358593990|Jesus Name Church|36.8109|-84.8711|pentecostal|173 Twin Oaks Subdivision Rd|Monticello|KY|42633|(606) 307-4433
 n358594555|Keens Chapel|36.7342|-84.9497|||Monticello|KY
 n358595197|Lake Valley Church|36.9701|-84.9841|||Jamestown|KY
 n358595436|Lawson Chapel|36.7579|-84.0480|||Williamsburg|KY
@@ -320,24 +320,24 @@ n358599552|Mount Pleasant Church|36.9253|-84.9272|||Monticello|KY
 n358600319|New Bethel Church|36.8651|-84.9521|||Monticello|KY
 n358600374|New Charity Baptist Church|36.8051|-84.9161|baptist||Monticello|KY
 n358600642|New Salem Baptist Church|36.9528|-84.7116|baptist||Somerset|KY
-n358601137|Oak Grove Church|36.9956|-84.7424|||Somerset|KY
+n358601137|Oak Grove Church|36.9956|-84.7424||2371 Pole Bridge Rd|Somerset|KY|42544
 n358601436|Old Bethel Bible Church|36.7712|-84.9852|nondenom||Monticello|KY
 n358601491|Old Charity Church|36.8117|-84.9299|||Monticello|KY
 n358602152|Parmleys Grove Church|36.8895|-84.8883|||Monticello|KY
-n358602154|Parnell Church|36.8667|-84.9347|||Monticello|KY
+n358602154|Parnell Church|36.8667|-84.9347||129 Baptist Church Loop Rd|Monticello|KY|42633
 n358603358|Pleasant Hill Church|36.6709|-84.9741|||Albany|KY
 n358603661|Pleasant View Church|36.8803|-84.8363|||Monticello|KY
 n358604085|Pottershop Church|36.9981|-84.8483|||Somerset|KY
 n358604675|Rectors Flat Church|36.8151|-84.9591|||Monticello|KY
-n358605383|Roger Grove Church|36.8870|-84.8597|||Monticello|KY
+n358605383|Roger Grove Church|36.8870|-84.8597|baptist|728 Highway 3283|Monticello|KY|42633|(606) 348-0416
 n358606917|Sandusky Chapel|36.7606|-84.8458|||Monticello|KY
 n358607332|Shearer Valley Church of Christ|36.7687|-84.9222|churchofchrist||Monticello|KY
-n358608299|Square Oak Church|36.9875|-84.9626|||Jamestown|KY
-n358608690|Taylor Grove Church|36.7387|-84.9538|||Monticello|KY
-n358609034|Tuttle Chapel United Methodist Church|36.9454|-84.7190|methodist||Somerset|KY
-n358610125|Zion Church|36.8548|-84.8780|||Monticello|KY
+n358608299|Square Oak Church|36.9875|-84.9626|baptist|3979 State Hwy 1611|Jamestown|KY|42642|(270) 866-5252
+n358608690|Taylor Grove Church|36.7387|-84.9538|||Monticello|KY|42633
+n358609034|Tuttle Chapel United Methodist Church|36.9454|-84.7190|methodist||Somerset|KY|42633|(606) 348-4440
+n358610125|Zion Church|36.8548|-84.8780||2428 KY-92|Monticello|KY|42633|(606) 348-6266|http://www.mtzionchurch.com/
 n358611128|Alsile Church|36.7198|-84.2413|||Williamsburg|KY
-n358611144|Antioch Church|36.9812|-84.1424|||Keavy|KY
+n358611144|Antioch Church|36.9812|-84.1424|||Keavy|KY|40701
 n358611145|Antioch Church|36.9829|-84.5749|||Burnside|KY
 n358611203|Barton Chapel Church of God|36.9463|-84.1400|pentecostal||Corbin|KY
 n358611224|Beech Grove Church|36.6592|-84.5624|||Stearns|KY
@@ -345,48 +345,48 @@ n358611245|Bethel Church|36.6870|-84.3538|||Stearns|KY
 n358611246|Bethel Church|36.9329|-84.4785|||Somerset|KY
 n358611253|Bethlehem Church|36.8789|-84.1853|||Corbin|KY
 n358611294|Big Sinking Church|36.8131|-84.7069|||Monticello|KY
-n358611343|Boston Church|36.5994|-84.0907|||Jellico|KY
+n358611343|Boston Church|36.5994|-84.0907||85 Boston Church Loop|Jellico|KY|40769
 n358611367|Bridge Church|36.6710|-84.2630|||Williamsburg|KY
 n358611458|Canada Town Holiness Church|36.8041|-84.2279|other||Williamsburg|KY
 n358611460|Canada Creek Baptist Church|36.7584|-84.7352|baptist||Monticello|KY
-n358611463|Candle Ridge Church|36.9234|-84.0152|||Gray|KY
+n358611463|Candle Ridge Church|36.9234|-84.0152|baptist|705 Candle Ridge Church Rd|Gray|KY|40734|(606) 526-7700|https://www.realtor.com/...Candle-Ridge-Church-Rd_Gray_KY_40734_M43554-71655
 n358611472|Cane Creek Church|36.6226|-84.0469|||Jellico|KY
 n358611579|Cat Hill Church|36.6517|-84.4088|||Stearns|KY
 n358611587|Cave Creek Church|36.9567|-84.4774|||Somerset|KY
-n358611620|Chapel Grove Baptist Church|36.8866|-84.0471|baptist||Woodbine|KY
+n358611620|Chapel Grove Baptist Church|36.8866|-84.0471|baptist|13146 KY-6|Woodbine|KY|40701
 n358611659|Clay Hill Church|36.8215|-84.6786|||Monticello|KY
 n358611664|Clear Fork Church|36.6215|-84.0910|||Jellico|KY
 n358611691|Concord Baptist Church|36.7595|-84.6783|baptist||Monticello|KY
 n358611692|Concord Church|36.7623|-84.2835|||Williamsburg|KY
 n358611702|Cooper Creek Church|36.8651|-84.5169|||Somerset|KY
-n358611713|Corn Creek Baptist Church|36.8837|-84.0852|baptist||Woodbine|KY
-n358611761|Cumberland Church|36.9776|-84.5127|||Somerset|KY
-n358611841|Dorthae Church|36.9865|-84.1016|||Hopewell|KY
+n358611713|Corn Creek Baptist Church|36.8837|-84.0852|baptist|225 Corn Creek Rd|Woodbine|KY|40771
+n358611761|Cumberland Church|36.9776|-84.5127|baptist|2010 Omega Park Rd|Somerset|KY|42501|(606) 875-7241
+n358611841|Dorthae Church|36.9865|-84.1016|pentecostal|2381 N Highway 1223|Hopewell|KY|40701|(606) 656-3721|https://www.dorthae.org/
 n358611853|Drippling Spring Church|36.9587|-84.5097|||Somerset|KY
 n358611875|Eagle Creek Church|36.8684|-84.3691|||Somerset|KY
 n358611879|East Apple Tree Church|36.6909|-84.4558|||Stearns|KY
-n358611881|East Pine Knot Church|36.6695|-84.3991|||Stearns|KY
-n358611943|Felts Chapel Methodist Church|36.9752|-84.0908|methodist||Hopewell|KY
+n358611881|East Pine Knot Church|36.6695|-84.3991|pentecostal|1 Fed|Stearns|KY|42635|(606) 354-3400
+n358611943|Felts Chapel Methodist Church|36.9752|-84.0908|methodist|32 Valley Brook Pl|Hopewell|KY|40701|(606) 528-0611
 n358611961|Flat Woods Church|36.9781|-84.1803|||Keavy|KY
 n358611979|Freedom Chapel|36.8045|-84.5949|||Somerset|KY
 n358611980|Freedom Church|36.8001|-84.5977|||Somerset|KY
 n358611985|Freewill Church|36.7579|-84.1908|||Williamsburg|KY
-n358611986|Freewill Church|36.6662|-84.4466|||Stearns|KY
-n358612041|Grace Hill Church|36.9581|-84.5828|baptist||Burnside|KY
+n358611986|Freewill Church|36.6662|-84.4466|baptist||Stearns|KY|42635
+n358612041|Grace Hill Church|36.9581|-84.5828|baptist|10475 US-27|Burnside|KY|42519|(606) 416-7933|https://www.youtube.com/channel/UC8lLsKTMmcwvKpWpH0wTKSg
 n358612055|Green Ford Church|36.6806|-84.7274|||Monticello|KY
 n358612057|Green Grove Church|36.8442|-84.5627|||Somerset|KY
-n358612067|Greenland Baptist Church|36.8815|-84.1986|baptist||Corbin|KY
+n358612067|Greenland Baptist Church|36.8815|-84.1986|baptist|7067 Cumberland Falls Hwy|Corbin|KY|40701|(606) 528-7558
 n358612101|Hall Chapel|36.9912|-84.5080|||Somerset|KY
 n358612114|Hanging Rock Church|36.7459|-84.1285|||Williamsburg|KY
 n358612187|Hickory Knob Church|36.6787|-84.6147|||Stearns|KY
 n358612194|Hightop Church|36.9437|-84.2019|||Corbin|KY
-n358612246|Horse Creek Church|36.9901|-84.0638|||Hopewell|KY
+n358612246|Horse Creek Church|36.9901|-84.0638|baptist|622 Horse Creek Rd|Hopewell|KY|40701||https://m.youtube.com/@horsecreekroadbaptistchurc1082/streams
 n358612302|Indian Creek Church|36.7994|-84.3945|||Whitley City|KY
-n358612335|Jellico Creek Church|36.6850|-84.2700|||Williamsburg|KY
+n358612335|Jellico Creek Church|36.6850|-84.2700|baptist|9004 W Highway 92|Williamsburg|KY|40769|(606) 549-3070|http://wm.edu
 n358612367|Jones Church|36.7673|-84.6149|||Whitley City|KY
 n358612395|Kensee Church|36.6142|-84.1260|||Jellico|KY
-n358612456|Level Green Missionary Baptist Church|36.9895|-84.1763|baptist||Keavy|KY
-n358612475|Liberty Church|36.9095|-84.0527|||Woodbine|KY
+n358612456|Level Green Missionary Baptist Church|36.9895|-84.1763|baptist|83 Holly Grove Rd|Keavy|KY|40701|(606) 523-5240
+n358612475|Liberty Church|36.9095|-84.0527|baptist|3574 Ky 3436|Woodbine|KY|40701|(606) 344-1081|http://lmbcky.teamapp.com/
 n358612522|Log Cabin Church|36.8334|-84.2416|||Williamsburg|KY
 n358612568|Lower Marsh Creek Church|36.6476|-84.3805|||Stearns|KY
 n358612593|Lynn Camp Church|36.9498|-84.0541|||Corbin|KY
@@ -396,31 +396,31 @@ n358612669|Meadow Grove Church|36.6790|-84.4152|||Stearns|KY
 n358612753|Mount Hermon Church|36.8529|-84.7227|||Monticello|KY
 n358612768|Mount Pisgah Church|36.7376|-84.0977|||Williamsburg|KY
 n358612772|Mount Pleasant Church|36.6292|-84.4713|||Stearns|KY
-n358612782|Mount Zion Church|36.9784|-84.1438|||Keavy|KY
+n358612782|Mount Zion Church|36.9784|-84.1438|||Keavy|KY|40701|(606) 280-7890
 n358612799|Mulberry Church|36.7212|-84.0466|||Williamsburg|KY
-n358612835|Neelys Creek Church|36.9306|-84.5174|||Somerset|KY
-n358612849|New Hope Baptist Church|36.7312|-84.8458|baptist||Monticello|KY
+n358612835|Neelys Creek Church|36.9306|-84.5174|baptist|355 Neeleys Creek Church Rd|Somerset|KY|42519|(606) 271-0669
+n358612849|New Hope Baptist Church|36.7312|-84.8458|baptist|New Hope Church Road|Monticello|KY|42633
 n358612859|New Liberty Church|36.7417|-84.3533|||Whitley City|KY
 n358612862|New Mount Zion Church|36.7535|-84.1709|||Williamsburg|KY
 n358612869|New Zion Baptist Church|36.6326|-84.1791|baptist||Pleasant View|KY
 n358612871|New Zion Church|36.8131|-84.1519|||Rockholds|KY
 n358612891|Solid Rock Baptist Church|36.9863|-84.0813|baptist||Hopewell|KY
-n358612893|Oak Grove Church|36.9422|-84.1403|||Corbin|KY
+n358612893|Oak Grove Church|36.9422|-84.1403|baptist|748 Oak Grove Church Rd|Corbin|KY|40701|(606) 523-5355|http://www.twitter.com/oakgrovecorbin
 n358612898|Oak Ridge Church|36.7629|-84.2735|||Williamsburg|KY
 n358612900|Oak Ridge Church|36.9756|-84.0602|||Corbin|KY
 n358612929|Otter Creek Church|36.6359|-84.5082|||Stearns|KY
 n358612998|Piney Grove Baptist Church|36.7870|-84.2505|baptist||Williamsburg|KY
 n358613020|Piney Grove Church|36.7879|-84.1727|||Williamsburg|KY
-n358613022|Piney Grove Church|36.9208|-84.6178|||Somerset|KY
-n358613023|Piney Grove Church|36.9501|-84.0780|||Corbin|KY
+n358613022|Piney Grove Church|36.9208|-84.6178|baptist|110 Echo Point Rd|Somerset|KY|42518
+n358613023|Piney Grove Church|36.9501|-84.0780|baptist|996 N Standard Ave|Corbin|KY|40701|(606) 528-6473|http://graceatthegrove.org/
 n358613045|Pleasant Hill Church|36.7298|-84.2891|||Williamsburg|KY
 n358613046|Pleasant Hill Church|36.8052|-84.2790|||Williamsburg|KY
 n358613048|Pleasant Knob Church|36.8598|-84.4244|||Somerset|KY
 n358613049|Pleasant Ridge Church|36.6964|-84.6600|||Monticello|KY
 n358613050|Pleasant Rock Church|36.7042|-84.5030|||Stearns|KY
 n358613053|Pleasant Run Methodist Church|36.6622|-84.3224|methodist||Williamsburg|KY
-n358613073|Poplar Grove Church|36.9756|-84.0213|||Gray|KY
-n358613110|Quinton Church|36.9629|-84.6169|||Burnside|KY
+n358613073|Poplar Grove Church|36.9756|-84.0213|baptist|2322 N KY-830|Gray|KY|40701|(606) 528-5350|http://www.poplargrove.net/
+n358613110|Quinton Church|36.9629|-84.6169|baptist|2575 Highway 790|Burnside|KY|42518|(606) 561-8857|http://www.quintonbaptist.com
 n358613187|Roberts Chapel|36.8048|-84.4697|||Whitley City|KY
 n358613219|Ross Grove Church|36.6545|-84.4972|||Stearns|KY
 n358613235|Ryans Creek Church|36.6398|-84.2663|||Williamsburg|KY
@@ -438,174 +438,522 @@ n358613496|Tidal Wave Church|36.8484|-84.1405|||Rockholds|KY
 n358613589|Upper Marsh Creek Church|36.6223|-84.3947|||Winfield|KY
 n358613675|White Oak Church|36.8464|-84.2292|||Williamsburg|KY
 n358613717|Wilson Ridge Church|36.7065|-84.5421|||Stearns|KY
-n358613727|Wolf Creek Church|36.6615|-84.1608|||Pleasant View|KY
+n358613727|Wolf Creek Church|36.6615|-84.1608|baptist|2151 Wolf Creek Rd|Pleasant View|KY|40769|(606) 304-2520|http://wolfcreekbaptistchurch.com
 n358613734|Wolf Ridge Church|36.7403|-84.5639|||Whitley City|KY
 n358613754|Youngs Chapel Baptist Church|36.9134|-84.2552|baptist||Corbin|KY
-n358613763|Youngs Creek Church|36.8154|-84.2122|||Williamsburg|KY
+n358613763|Youngs Creek Church|36.8154|-84.2122|baptist|400 Angel Rd|Williamsburg|KY|40769
 n358613764|Zion Church|36.8712|-84.6163|||Somerset|KY
 n358613777|Roundtop Church|36.6498|-84.4708|||Stearns|KY
 n358613819|Day Ridge Church|36.8376|-84.5108|||Somerset|KY
 n358613825|Sawyer Church|36.9145|-84.3352|||Somerset|KY
 n358613826|Mill Creek Church|36.8856|-84.3730|||Somerset|KY
 n358613830|Baldrock Church|36.9862|-84.2952|||Somerset|KY
-n358613847|Black Oak Church|36.5992|-84.1335|||Jellico|KY
+n358613847|Black Oak Church|36.5992|-84.1335|baptist|915 Black Oak Rd|Jellico|KY|40769|(606) 344-5533|http://blackoakbaptistchurch.com/
 n358613957|Rock Branch Church|36.8654|-84.3472|||Somerset|KY
 n358614006|Poynters Church|36.9886|-84.2897|||Keavy|KY
 n358616186|Bobtown Church|36.9053|-84.1719|||Corbin|KY
-n358616188|Corinth Baptist Church|36.9064|-84.1514|baptist||Corbin|KY
-n358616190|Frankford Baptist Church|36.8944|-84.2294|baptist||Corbin|KY
-n4333608784|Faith Promise Church|36.3449|-84.1618|||Jacksboro|TN
+n358616188|Corinth Baptist Church|36.9064|-84.1514|baptist|254 Corinth Rd|Corbin|KY|40701|(606) 528-3009|http://www.corinthbc.net
+n358616190|Frankford Baptist Church|36.8944|-84.2294|baptist|1905 Bee Creek Rd|Corbin|KY|40701|(606) 523-6200|https://www.frankfortbaptistchurch.org
+n4333608784|Faith Promise Church|36.3449|-84.1618||2301 Jacksboro Pike Ste 3|Jacksboro|TN|37766|(865) 251-2590
 n4438092868|Children's Church|36.1036|-84.0272|||Powell|TN
 n4675778365|Black Creek United Baptist Church|36.3814|-84.6062|baptist||Robbins|TN
-n4984923677|Faith Promise Church|36.1173|-84.1166||1115 North Charles G Seivers Boulevard|Clinton|TN|37716||https://faithpromise.org/locations/anderson/
+n4984923677|Faith Promise Church|36.1173|-84.1166||1115 North Charles G Seivers Boulevard|Clinton|TN|37716|(865) 251-2590|https://faithpromise.org/locations/anderson/
 n5123743422|Deacon Brad Keyser's House|36.8574|-84.8321|catholic|508 Old Hwy 90|Monticello|KY|42633
-n5294585929|Church of God|36.5825|-84.1356|pentecostal||Jellico|TN
+n5294585929|Church of God|36.5825|-84.1356|pentecostal|224 N Florence Ave|Jellico|TN|37762|(423) 784-9291|http://www.atthetab.com/
 n5294675282|New Freedom Ministries|36.5890|-84.1261|||Jellico|TN
 n5455321697|Mountain View Baptist Camp|36.7078|-84.9212|baptist||Monticello|KY
 n5650755925|Faith Baptist Church|36.3000|-84.2233|baptist||Caryville|TN
-n5764186853|Flat Rock Missionary Baptist Church|36.7958|-84.4842|baptist||Whitley City|KY
-r5996954|Clinch River Baptist Church|36.1760|-84.1466|baptist|407 Cane Creek Road|Rocky Top|TN|37769
-w1047517766|First Baptist Church|36.9851|-84.5990|baptist|65 Kinsey Avenue|Burnside|KY|42519
+n5764186853|Flat Rock Missionary Baptist Church|36.7958|-84.4842|baptist|55 Flat Rock Ridge-Christian Cemeteryrd|Whitley City|KY|42653|(606) 376-8670
+o100206727229927|Canaan Independent Baptist Church|36.4021|-84.9070|baptist|1730 Frank Campbell Rd|Jamestown|TN|38556|(931) 239-2892|http://canaanindependentbaptist.blogspot.com/2010/08/welcome.html
+o100347244940388|Cumberland River Church of God|36.7405|-84.1334|pentecostal|25 Jackson Subdivision Rd|Williamsburg|KY|40769|(606) 549-9211|http://www.churchofgod.cc
+o100549357285587|Mt. Pisgah Baptist Church|36.6985|-84.0577|baptist|Hwy 904|Williamsburg|KY|40769|(606) 549-9514
+o10109648923204|Faith Way Assembly of God|36.3880|-84.1029|pentecostal|106 Faith Way|La Follette|TN|37766|(423) 566-5161|http://www.faithwayag.com/
+o102571662706026|Grimsley Church of God of Prophecy|36.2561|-84.9876|pentecostal|5315 S York Hwy|Grimsley|TN|38565
+o102572507962592|The Lord's Church Pillar and Ground of the Truth|36.1224|-84.6501||102 Paxton Rd|Lancing|TN|37770
+o103453537490329|Blessed Hope|36.0081|-84.1220|baptist|109 Blacksferry Rd|Knoxville|TN|37931|(865) 457-1884|http://www.blessedhopemb.org/
+o103660536108412|Highland Park Missionary Baptist Church|36.7415|-84.1536|baptist|840 Old Corbin Pike Rd|Williamsburg|KY|40769||http://Highlandparkmbc.com/
+o104584665654873|Stockton Chapel Freewill Baptist|36.4100|-84.8331|baptist|107 Stockton Chapel Rd|Jamestown|TN|38556|(931) 310-7386
+o105654676106885|Newcomb Church of God Mountain Assembly|36.5547|-84.1748|pentecostal|158 Sky Ln|Newcomb|TN|37819|(423) 784-4912|http://www.churchofgod.org
+o107672883565395|Community Baptist Church|36.0312|-84.3257|baptist|659 E Tri County Blvd|Oliver Springs|TN|37840|(865) 435-6817|http://cbcos.org/
+o108176724231179|Journey Community Monticello|36.8481|-84.8350||1520 N Main St|Monticello|KY|42633||https://journeymonticello.com/
+o109357985403848|Fincastle Church of God|36.4073|-84.0599|pentecostal|221 Old Middlesboro Hwy|La Follette|TN|37766|(423) 437-8125
+o109803605401415|Faith Baptist Church|36.9924|-84.0825|baptist|135 KY-1223|Corbin|KY|40701|(606) 528-4565|http://www.faithofcorbin.com
+o109966838217991|Ministerio Internacional Vision Y Poder #2|36.0132|-84.0536||3941 W Beaver Creek Dr|Powell|TN|37849|(865) 207-5340
+o110438406148162|Antioch Baptist Church|36.2882|-84.3650|baptist||Huntsville|TN||(423) 663-4098
+o112041910233601|New Zion Ministries|36.9394|-84.0941|||Corbin|KY|40701
+o113288314745565|Freedom Point Church|36.9336|-84.0961||404 17th St|Corbin|KY|40701|(606) 261-7202|http://freedompointcog.com/
+o113570803981206|LMC Men's Fellowship of Christian Service|36.3872|-84.1135||808 E Central Ave|La Follette|TN|37766|(423) 562-7348|https://www.lafollettemc.com/
+o113775544144122|First Baptist Church Bronston|36.9856|-84.6230|baptist|401 Highway 790|Bronston|KY|42518|(606) 561-6591|https://www.fbc-bronston.com/
+o115191231523305|Yaden Worship Center|36.7380|-84.1005||325 KY-904|Williamsburg|KY|40769
+o115488941318740|Clay Hill Baptist Church|36.5595|-84.4317|baptist|446 Alderville Rd|Winfield|TN|37892
+o115839108382386|Heavens View Church|36.2687|-84.1868||177 Heavens View Ln|Caryville|TN|37714
+o116212910639891|Good Shepherd Church Outreach|36.4391|-84.9117||110 Clark Pl|Jamestown|TN|38556
+o116846131779853|Monticello Baptist Tabernacle Church|36.8301|-84.8554|baptist||Monticello|KY||(606) 575-5934
+o117268624397587|Unity Missionary Baptist Church|36.1313|-84.0080|baptist|10020 Sugar Pine Ct|Powell|TN|37849|(865) 922-0803
+o117545678570005|The Harbor|36.3496|-84.1607||2146 Jacksboro Pike|La Follette|TN|37766|(423) 250-2750|http://theharbortn.org/
+o118698507485146|Lower Hickory Grove Baptist Church|36.6761|-84.4865|baptist|55 Lower Hickory Grove Church Rd|Stearns|KY|42647|(606) 376-5442|http://lowerhickorygrove.org/
+o118824635480981|Word of Life Baptist Church|36.0072|-84.2779|baptist|1668 Oak Ridge Turnpike|Oak Ridge|TN|37830|(865) 294-5092
+o118941847900451|Pleasant View Church of God|36.6754|-84.1279|pentecostal|US-25W|Williamsburg|KY|40769
+o119448096098545|Hope City Church|36.7483|-84.4737|pentecostal|1784 US-27|Whitley City|KY|42653|(606) 376-8518|http://hopecitychurch.life/
+o119740548767304|Calvary Fellowship Church.|36.7999|-84.9255||3 South 90 Loop|Monticello|KY|42633|(606) 271-8453
+o120009317321790|Cumberland View Baptist Church|36.3133|-84.1460|baptist|808 Pinecrest Rd|Jacksboro|TN|37757|(423) 562-0735|https://cumberland-view-baptist-church.hub.biz/
+o120916293922042|Word of God Ministries|36.5203|-84.5110||317 Troxel Dr|Oneida|TN|37841|(423) 215-1028
+o121479138085607|Beech Fork Baptist Church|36.3337|-84.1808|baptist||Jacksboro|TN
+o122378278293689|New Beginning Baptist Church|36.2187|-84.1516|baptist|506 4th St|Rocky Top|TN|37769
+o123335022670951|Lighthouse Church of God|36.3814|-84.7852|pentecostal|3298 Mt Helen Rd|Jamestown|TN|38556|(423) 319-6032
+o123699897460318|Little Charity Ministries|36.4991|-84.5146||220 Oak St|Oneida|TN|37841|(423) 569-9428|http://littlecharityministries.org/
+o123833054881030|Lakewood Presbyterian Church|36.0148|-84.0323|presbyterian|2701 Lakewood Ln|Knoxville|TN|37921|(865) 209-5654|http://LakewoodPresbyterian.com/
+o124300334233958|Immanuel Baptist Church Corbin Campus|36.9528|-84.1289|baptist|720 Browning Acres Rd|Corbin|KY|40701|(606) 528-4975|http://weareibc.com/
+o124925113771217|Grace Creation Church|36.5314|-84.4890||21312 N Alberta St|Oneida|TN|37841||http://gracecreationchurch.com/
+o125358699845088|Corbin Community Church|36.9292|-84.1063|nondenom|1100 Cumberland Falls Hwy|Corbin|KY|40701
+o125735390831075|First Apostolic Church|36.3835|-84.1125|pentecostal|408 S Cumberland Ave|La Follette|TN|37766|(423) 566-0049|http://facknoxville.org
+o12666755032713|The Church of God of the Union Assembly|36.0290|-84.0960|pentecostal|226 Mehaffey Rd|Powell|TN|37849|(865) 938-1333|http://Claxtonchurch.org/
+o126937291741526|Immanuel Baptist Church Williamsburg Campus|36.7267|-84.1657|baptist|650 S 10th St|Williamsburg|KY|40769|(606) 528-4975|https://weareibc.com/williamsburg-campus/
+o126977182452943|Buffalo Missionary Baptist Church|36.9490|-84.1091|baptist|222 Walden Post Office Road|Corbin|KY|40701|(606) 344-2443|http://www.23726.lifewaylink.com
+o127122065527708|Litle Prayer Church, Monticello, Ky|36.8670|-84.9387||92 Old Bethel Rd|Monticello|KY|42633
+o127142235968851|Deer Lodge Congregational Church, UCC|36.2018|-84.7632|ucc|110 Old Deer Lodge Pike|Deer Lodge|TN|37726
+o12729044810413|Faith Baptist Tabernacle|36.4157|-84.9359|baptist|627 S Main St|Jamestown|TN|38556|(931) 879-9137|https://www.facebook.com/FaithJamestown
+o127406156730301|Hands Of God Ministries of Corbin|36.9819|-84.0791||9252 S US Highway 25|Corbin|KY|40701|(606) 344-1990|https://www.youtube.com/channel/UCm918EzaKdUDocUzD771YZQ
+o127726441760911|Fundamental Missionary Baptist Church|36.4019|-84.0936|baptist|076P A 030.00|La Follette|TN|37766|(423) 566-2150|https://fundamental-missionary-baptist-church.hub.biz
+o128592981489786|Calvary Missionary Baptist Church|36.7201|-84.1577|baptist|103 Savoy-Clear Creek Rd|Williamsburg|KY|40769|(606) 515-6298|https://www.calvarywburg.com/
+o129399482116438|Westminster Presbyterian Church|36.0078|-84.8855|presbyterian|114 Stonehenge Dr|Crossville|TN|38558|(931) 456-9181|http://westminster-ffg.org
+o129673598892700|Hopewell Baptist Church|36.9937|-84.0963|baptist|1045 KY-1223|Corbin|KY|40701|(606) 523-9424|http://www.jesusishope.net
+o130430010041937|House Of Prayer And Praise Ministries|36.2213|-84.1568|pentecostal|506 4th St|Rocky Top|TN|37769|(865) 454-7775
+o132593904705037|Steubenville Baptist Church|36.8754|-84.8160|baptist|222 The Kings Hwy|Monticello|KY|42633|(606) 348-5011|http://connect2sbc.com/
+o133216897076463|Highlands Church of the Cumberlands|36.4360|-84.9442||507 Industrial Dr|Jamestown|TN|38556|(931) 879-6177|https://linktr.ee/hcotc
+o134570534356312|Amazing Grace Church|36.4603|-84.5171||2131 Cherry Fork Rd|Helenwood|TN|37755|(423) 319-6948
+o135331995961483|Sunbright Church Of God Of Prophecy|36.2128|-84.6653|pentecostal|7211 Morgan County Hwy|Sunbright|TN|37872|(423) 628-2511
+o136040923843690|Woodbine Christian Church|36.9045|-84.0888|baptist|1997 Highway 26|Woodbine|KY|40771|(606) 528-0021
+o137405257653248|UC Baptist Campus Ministries|36.7365|-84.1627|baptist|7521 College Station Dr|Williamsburg|KY|40769|(606) 539-4343|http://www.ucumberlands.edu/bcm
+o13880586951537|Briceville Friendship Center|36.1900|-84.1789|methodist|165 Phillips Ln|Briceville|TN|37710|(865) 426-6518
+o139205059335773|Black Oak Church of God|36.6025|-84.1266|pentecostal|1064 Black Oak Rd|Williamsburg|KY|40769||http://blackoakchurchofgod.blogspot.com/
+o140858129212473|Living Faith Pentecostal Church|36.8470|-84.8622|pentecostal|329 KY-90|Monticello|KY|42633|(606) 348-7014
+o141270081419348|Bible Holiness Mission|36.4049|-84.9054|pentecostal|1117 Allardt Hwy|Jamestown|TN|38556|(931) 879-8250
+o141272517093730|New Hope Community Church of Corbin Kentucky|36.9683|-84.0876|nondenom|175 Terrell Rd|Corbin|KY|40701||http://www.newhopecommunitychurchofcorbin.com
+o142648938410953|Faith Tabernacle COGIC|36.8225|-84.8543|pentecostal|179 Clay St|Monticello|KY|42633|(606) 416-4781
+o143050292001807|Bethel Missionary Baptist Church|36.6750|-84.3288|baptist|3734 Bethel Rd|Pine Knot|KY|42635|(606) 354-2088
+o143632555926397|Stearns First Baptist|36.7000|-84.4813|baptist||Stearns|KY|42647|(606) 376-5711
+o14693377446437|St. Mark's United Methodist Church|36.1026|-84.1332|methodist|252 N Main St|Clinton|TN|37716|(865) 457-1520|http://www.tnumc.org
+o147299283786523|Wartburg Church of the Nazarene|36.1026|-84.5964|nazarene|620 Green St|Wartburg|TN|37887|(423) 346-2849
+o149194036033704|Covenant Life Church|36.0630|-84.1279||99 Sycamore Ct|Clinton|TN|37716|(865) 494-5144|http://cl.life/
+o149312722669903|Wooldridge Community Church|36.5762|-84.1841|nondenom|659 Wooldridge Ln|Jellico|TN|37762
+o149993716888345|OneLove Church|36.3448|-84.1617||2301 Jacksboro Pike|La Follette|TN|37766|(423) 494-2732|http://www.olctn.org/
+o150324892675607|Hope Church|36.0273|-84.0317||2136 W Emory Rd|Powell|TN|37849|(865) 674-4673|http://hopechurchknox.com/
+o150533527261121|Walkers Chapel Missionary Church|36.8421|-84.4811||84 P P Walker Ln|Parkers Lake|KY|42634|(606) 376-3124
+o15187487347638|Iglesia Shalom Pentecostes|36.8652|-84.8446|pentecostal|24 Bell Ln|Monticello|KY|42633|||||es
+o152397054035883|Jellico United Methodist Church|36.5877|-84.1257|methodist|215 5th St|Jellico|TN|37762|(423) 784-8553
+o152717715405631|Trinity Baptist Church|36.3913|-84.5395|baptist|1611 Glass House Rd|Helenwood|TN|37755|(423) 627-1611|http://www.lookandlive.org/
+o153786305653394|Stephens Missionary Baptist Church|36.0568|-84.4409|baptist|4801 Knoxville Hwy|Oliver Springs|TN|37840
+o154261203743547|Norris Religious Fellowship|36.1953|-84.0687||23 Dogwood Rd|Norris|TN|37828|(865) 494-7131|http://norrisrf.org/
+o154591694360035|Iglesia Bautista Principe de Paz - Monticello, KY|36.8174|-84.8794|baptist|2098 W Highway 90 Byp|Monticello|KY|42633|(606) 348-8225|http://www.mfbc.church/|||es
+o155279441448433|Mt. Pleasant Fellowship|36.8197|-84.8732||181 Branch Rd|Monticello|KY|42633|(606) 278-4117
+o155435628628483|Guilding Star Baptist|36.1801|-84.1241|baptist|203 Ross Cemetery Rd|Rocky Top|TN|37769|(865) 426-8757|http://www.guidingstarmbc.org
+o155653161930396|Whitley City First Baptist Church|36.7235|-84.4679|baptist||Whitley City|KY||(606) 376-2418|http://whitleycityfbc.org/
+o155943357023198|Christ the King Anglican Church|36.7402|-84.4855|episcopal|353 Lick Creek Rd|Whitley City|KY|42653|(606) 516-6222
+o155995743547022|Flatwoods Church of Christ|36.9780|-84.1803|churchofchrist|55 Flatwoods Road|Corbin|KY|40701|(606) 528-2232|http://www.church-of-christ.org/
+o158350046826304|Life Church|36.9536|-84.0889||210 N Beatty Ave|Corbin|KY|40701|(606) 215-3408|http://lifechurchcorbin.com/about-us/life-kids/
+o160070963707487|Grimsley United Methodist Church|36.2662|-84.9828|methodist|5020 Banner-Roslin Rd|Jamestown|TN|38565|(931) 863-3087
+o160731621615913|Temple Of Christ|36.2094|-84.1488||1129 S Main St|Rocky Top|TN|37769
+o161632579786553|Liberty Pentecostal Church|36.7634|-84.2049|pentecostal|184 Liberty School Rd|Williamsburg|KY|40769
+o1625336722904|Faber Baptist Church|36.8809|-84.1317|baptist|4915 KY-26|Corbin|KY|40701|(606) 528-7106
+o163103947519449|Jamestown Seventh Day Adventist Church|36.4535|-84.9381|adventist|865 N York Hwy|Jamestown|TN|38556|(931) 879-1747|https://www.adventistdirectory.org
+o163105750109032|West Oneida United Baptist Church|36.5024|-84.5245|baptist|100 Anderson St|Oneida|TN|37841
+o164322860722266|Freedom Point Church of God|36.9940|-84.0885|pentecostal|472 N Highway 1223|Corbin|KY|40701|(606) 261-7202|http://freedompointcog.com
+o165083167006401|Church of Christ|36.0293|-84.3227|churchofchrist|671 E Tri County Blvd|Oliver Springs|TN|37840|(865) 435-2859|http://oliversprings.org/
+o166748133621005|Wofford Baptist Church|36.7828|-84.1346|baptist|26 Wofford Church Rd|Williamsburg|KY|40769|(606) 549-9738
+o166758004143137|Corbin Presbyterian Church|36.9519|-84.0897|presbyterian|601 Master St|Corbin|KY|40701|(606) 528-1444|http://www.corbinpres.org/
+o167060337820683|Living Waters Baptist Church|36.1218|-84.6417|baptist|201 Montgomery Rd|Lancing|TN|37770
+o167412252417364|Old Pathway Gospel Church|36.3869|-84.1128||202 S 14th St|La Follette|TN|37766|(423) 563-7222
+o168745779895353|Bald Rock Baptist Church|36.9864|-84.2954|baptist|1270 London Dock Rd|London|KY|40744
+o169005348317986|United Wesleyan Church|36.3902|-84.9354|methodist|203 Spring St|Jamestown|TN|38556||http://unitedwesleyantn.org/
+o169062328591161|Star of Hope Chapel|36.1238|-84.5207||745 Flat Fork Rd|Wartburg|TN|37887|(423) 346-7453
+o169703404961370|Cove Road Primitive Baptist Church|36.0678|-84.3529|baptist|1298 Cove Ln|Oliver Springs|TN|37840
+o171118934878325|Temple Baptist Church|36.0250|-84.0214|baptist|1700 W Beaver Creek Dr|Powell|TN|37849|(865) 938-8182|http://templebaptistchurch.com/
+o171417744772173|White Oak Missionary Baptist Church|36.8585|-84.2326|baptist|10540 Cumberland Falls Hwy|Corbin|KY|40701|(606) 528-3136
+o17259692017427|New Springs COGOP|36.0387|-84.3606|pentecostal|828 W Tri County Blvd|Oliver Springs|TN|37840|(865) 435-5800|http://www.cogop.org
+o173924502513370|Soul Harbor Church Of God|36.8329|-84.8465|pentecostal|Hwy 1009|Monticello|KY|42633|(606) 348-8728
+o174865317457200|West Lafollette Baptist Church|36.3727|-84.1351|baptist|205 West Ave|La Follette|TN|37766|(423) 562-9871|http://www.westlafollettebc.org/
+o175036922556486|Mt. Calvary Baptist Church|36.2318|-84.9338|baptist|2111 Roslin Rd|Jamestown|TN|38556
+o175482945550676|Turning Point Church Monticello|36.8598|-84.8444||335 Cumberland Xing|Monticello|KY|42633|(606) 340-3198|http://www.tpckentucky.com
+o175993890289756|Davis Hill Church of God|36.6658|-84.3808|pentecostal|30 Mark Lay Rd|Pine Knot|KY|42635|(606) 516-8855|https://give.tithe.ly/
+o176123792299626|Victory Baptist Church|36.0579|-84.4473|baptist|219 Little Brushy Rd|Oliver Springs|TN|37840|(423) 324-3031
+o176248843262188|Providence Church|36.0515|-84.1177||1894 Clinton Hwy #1874|Clinton|TN|37716|(865) 705-7471|http://www.providenceundergrace.com/
+o176308893563412|Grace Baptist Church|36.9354|-84.0559|baptist|132 Old Barbourville Rd W|Corbin|KY|40701||https://www.spreaker.com/show/grace-baptist-church-corbin-ky
+o176712269714856|Fellowship Baptist Church|36.0571|-84.5327|baptist|Fairview Rd|Wartburg|TN|37887|(423) 346-6774|http://fbcweb.church/
+o178807682584925|Integrated Community Ministries|36.7153|-84.6222||40 Fordie Coffey Rd|Stearns|KY|42647|(606) 376-8180|http://www.ky-icm.org
+o180893451931874|Revelo Church of GOD|36.6879|-84.4572|pentecostal|434 Pig Skin Rd|Stearns|KY|42647|(606) 376-8299
+o183261410313378|Power pack|36.6667|-84.1403||273 Wolf Creek Rd|Williamsburg|KY|40769|(606) 521-6914
+o183842955315348|Harvest Home Church|36.9555|-84.0745||162 S Commonwealth Ave|Corbin|KY|40701|(606) 526-9000|http://www.ag.org
+o184092600441678|Riverside Church of God, Mt. Assembly|36.7249|-84.1777|pentecostal|997 W Highway 92|Williamsburg|KY|40769|(606) 280-4131|http://www.theriversidechurchny.org
+o184424942882759|Grace Age Fellowship Church|36.4597|-84.0513||1309 Duff Rd|Duff|TN|37729|(423) 562-3005
+o184487061276956|Bible Believers Baptist Church|36.4996|-84.5546|baptist|120 Cooper Lake Rd|Oneida|TN|37841
+o185558147764078|Mt. Gilead Church|36.2592|-84.9369||8 Mt Gilead Rd|Jamestown|TN|38556
+o186104405683835|Church of Christ at Stop, KY|36.8121|-84.9824|churchofchrist|4068 Highway 1546|Monticello|KY|42633|(606) 307-3194
+o18641589718358|New vision pentecostal church|36.9435|-84.0126|pentecostal|100 Ascot Dr|Gray|KY|40734
+o188134108130090|New Freedom Community Baptist Church|36.4489|-84.0634|baptist|778 Duff Rd|Duff|TN|37729|(423) 563-5762
+o188337749809171|Wynn Community Church|36.4718|-84.0508|nondenom|634 Cotula Rd|Duff|TN|37729|(423) 563-5455
+o188457657906969|Armes Chapel|36.0780|-84.5788||114 French Hamby Rd|Wartburg|TN|37887|(423) 346-2775
+o189581550559547|Macedonia Christian Center|36.5330|-84.4871||21470 Alberta St|Oneida|TN|37841|(423) 569-1850
+o18975056740613|Grace Empowerment Ministries|36.3394|-84.1697||2531 Jacksboro Pike b|La Follette|TN|37757|(865) 443-1316|https://venmo.com/code
+o18995516968671|Unity Missionary Baptist Church|36.3762|-84.8532|baptist|980 Unity Church Rd|Jamestown|TN|38504|(931) 879-4904|http://www.unitybaptistchurch.net/
+o191661703308814|Watson's Chapel Missionary Baptist Church|36.7673|-84.1584|baptist|401-1069 Watts Creek Rd|Williamsburg|KY|40769
+o193215859530922|New Beginning Fellowship Pentecostal Holiness Church|36.0413|-84.0188|pentecostal|511 Granville Conner Rd|Powell|TN|37849|(865) 742-6147|http://newbeginningfellowship.wordpress.com
+o193858265511844|The House of Prayer and Praise|36.3711|-84.1052||691 Pleasant Ridge Rd|La Follette|TN|37766
+o194758012179108|St John's Episcopal Church|36.9541|-84.0905|episcopal|701 E Engineer St|Corbin|KY|40701|(606) 528-1659|http://stjohnscorbin.org/
+o195980351086142|Jellico Highway Church of God|36.4275|-84.0841|pentecostal|2544 US-25W S|La Follette|TN|37766|(423) 566-4292|https://youtube.com/@jellicohighwaychurchofgod1976
+o196244683434729|Jamestown Church of Christ|36.4103|-84.9381|churchofchrist|844 Old Hwy 127 S|Jamestown|TN|38556|(931) 879-7815|http://www.church-of-christ.org
+o198463306468060|The Creek Church|36.7319|-84.1579||965 US-25W Ste 13|Williamsburg|KY|40769|(606) 877-9682|https://TheCreekChurch.com
+o198906386213829|Milestone Church Morgan County|36.0696|-84.4683||230 Portwood Store Rd|Oliver Springs|TN|37840|(865) 457-4822|http://www.milestonemorgancounty.com/
+o199227261042709|Calvary Tabernacle Church|36.9585|-84.0801||759 Hancock Ave|Corbin|KY|40701|(606) 528-6709|https://kyupci.org/
+o199703973593035|Whitley United Methodist Church|36.7294|-84.4729|methodist|65 State Hwy 1651|Whitley City|KY|42653|(606) 376-2231|https://www.kyumc.org/churchdetail/769131
+o200419330246883|Oneida Church of God|36.4857|-84.5078|pentecostal|1100 Paint Rock Rd|Oneida|TN|37841|(423) 569-9374|http://www.churchofgod.org/
+o200898043531337|Allardt Freewill Baptist Church|36.3929|-84.8881|baptist|Stinson Rd|Jamestown|TN|38556
+o201578585666078|Iglesia Monte Los Olivos|36.8598|-84.8443||335 Cumberland Crossing|Monticello|KY|42633|||||es
+o20178606590288|Church of God Of The Union Assembly|36.9319|-84.0915|pentecostal|1905 S Main St|Corbin|KY|40701|(606) 310-7992|https://www.thechurchofgodua.net/
+o203229658398305|Union Baptist Church|36.0722|-84.4915|baptist|3615 Knoxville Hwy|Wartburg|TN|37887|(423) 324-2450|http://www.unionbaptistwsnc.org/
+o203408689243695|New Life Assembly of God|36.1031|-84.0272|pentecostal|1228 E Raccoon Valley Dr|Heiskell|TN|37754|(865) 947-3130|https://app.securegive.com/newlifeassemblyofgod
+o203517131943429|Faith Baptist Church|36.2779|-84.9787|baptist|1055 Old Sunbright Rd|Jamestown|TN|38565|(931) 863-5861|https://www.kjvchurches.com/churches/united-states/tennessee/grimsley/faith-baptist-church-154
+o204436545736322|Valley Fellowship Church Of God|36.4047|-84.0662|pentecostal|2768 General Carl W Stiner Hwy|La Follette|TN|37766|(423) 562-6377|http://www.churchofgod.cc
+o20493139355485|Rocky River Church|36.5891|-84.1264||259 Broad St|Jellico|TN|37762|(423) 871-8424
+o204946210399184|New Horizon Baptist Church|36.4093|-84.0609|baptist|2977 General Carl W Stiner Hwy|La Follette|TN|37766|(423) 563-0030|http://www.newhorizontn.com/
+o206160482735915|Barton Chapel Congregational|36.3518|-84.5885|ucc|5760 Scott Hwy|Robbins|TN|37852|(423) 627-2225|http://firstchurchburlington.org
+o206203428820347|Faith Promise Church - Anderson Campus|36.0742|-84.1634||96 Mariner Point Dr|Clinton|TN|37716|(865) 251-2590|http://faithpromise.org
+o207476907995052|Memorial United Methodist Church|36.1036|-84.1324|methodist|323 N Main St|Clinton|TN|37716|(865) 457-2287|https://www.youtube.com/@323NorthMain/streams
+o209693268320979|Forward Church|36.9833|-84.0783||9186 S US Highway 25|Corbin|KY|40701|(606) 620-3889|https://www.forwardchurch.live/
+o209800318702627|Coolidge First Baptist Church|36.3588|-84.0696|baptist|2486 Long Hollow Rd|La Follette|TN|37766|(423) 562-6360
+o211158718183521|Corinth Missionary Baptist Church|36.9599|-84.1290|baptist|254 Partin Rd|Corbin|KY|40701|(606) 528-3009
+o211565597600325|Sandstone Baptist Church|36.9278|-84.1449|baptist|2478 Black Diamond Rd|Corbin|KY|40701|(606) 521-1193|http://www.sandstonebaptistchurch.com
+o211941436353503|Hope and Stand Church|36.3534|-84.1563|nondenom|2004 Jacksboro Pike|La Follette|TN|37766|(423) 566-8660|http://www.hopeandstand.com/
+o212291654084276|Soul Harbor Church of God|36.7530|-84.9956|pentecostal|14 Orchid Ln|Monticello|KY|42633
+o212797503169658|Claxton Church of Christ|36.0329|-84.1339|churchofchrist|535 Old Edgemoor Ln|Powell|TN|37849|(865) 945-2070|http://www.church-of-christ.org
+o213736488804641|North Corbin Missionary Baptist Church|36.9810|-84.0904|baptist|Queen Hl|Corbin|KY|40701|(606) 862-8324|https://north-corbin-missionary-baptist-church.hub.biz/
+o214570793517525|White Oak Church of God|36.5351|-84.0323|pentecostal|1464 TN-90|Duff|TN|37729|(423) 455-3856
+o214626074682789|White Oak Missionary Baptist Church|36.2427|-84.6589|baptist|107 White Oak Cir|Sunbright|TN|37872||http://Whiteoakbaptchurch.com/
+o215055246924805|The Little Country Church|36.8214|-84.9729||1212 Murl Rd|Monticello|KY|42633|(606) 348-3774
+o215192035673056|First Pentecostal Church|36.9504|-84.0913|pentecostal|500 Roy Kidd Ave|Corbin|KY|40701|(606) 523-1885|http://www.upci.org
+o215866887184286|Fellowship Baptist Church|36.0067|-84.9059|baptist|12 Westminster Ct|Crossville|TN|38558|(931) 456-2525|http://www.fellowshipbaptistfairfield.com/
+o216294292667567|Steeles Chapel Christian Church|36.9362|-84.1274||2376 5th Street Rd|Corbin|KY|40701|(606) 523-8181|http://www.steeleschapel.org
+o216407143817475|Faith Fellowship|36.4547|-84.9304||1139 Pickett Park Hwy|Jamestown|TN|38556|(931) 752-8229
+o216488325969426|Shield of Faith Community Church|36.3264|-84.1725|nondenom|1800 Jacksboro Station Rd|Jacksboro|TN|37757|(423) 562-6603
+o217384118282109|Big Ridge Road Missionary Baptist Church|36.5529|-84.5433|baptist|2370 Big Ridge Rd|Oneida|TN|37841|(423) 569-6477|http://www.inallthingspray.org/biblepathway&id=17
+o217584611069710|Sojourn Baptist Church|36.9349|-84.0745|baptist|738 Moore Hill Ave|Corbin|KY|40701|(606) 528-1011
+o217773760761843|Faith of God Church|36.4656|-84.5038||1435 Tunnel Hill Rd|Helenwood|TN|37755
+o217918165410722|Tri-County Trinity Church|36.8758|-84.1981||301 Mauney Chapel Rd|Corbin|KY|40701|(606) 595-7000|https://tricountytrinitychurch.com/
+o218516561438760|Immanuel Baptist Church|36.8309|-84.8480|baptist|130 N Main St|Monticello|KY|42633|(606) 348-8220|http://www.ibc-ky.com
+o219330370301906|Apostolic Lighthouse Church|36.7537|-84.1492|pentecostal|101 Burnett St|Williamsburg|KY|40769|(606) 234-5672
+o219717639443892|20th Street Baptist Church|36.9294|-84.0919|baptist|104 21st St|Corbin|KY|40701
+o219816858391132|Rockholds First Baptist Church|36.8274|-84.1192|baptist|18 Church Hl Rd|Rockholds|KY|40759
+o220128695514397|Mt Carmel Baptist Church|36.2898|-84.9750|baptist|4505 S York Hwy|Jamestown|TN|38556|(931) 863-3626
+o222544126397977|Deep Springs Baptist Church|36.1281|-84.0984|baptist|745 Dutch Valley Rd|Clinton|TN|37716|(865) 806-4807
+o222653100008163|East Side Tabernacle Church of God|36.9707|-84.0789|pentecostal|10078 S US Highway 25|Corbin|KY|40701|(606) 528-4158|http://www.eschog.org
+o225652004639952|Fairview Missionary Baptist Church|36.1400|-84.7411|baptist||Lancing|TN||(423) 965-2142
+o226851852644076|Good Shepherd Catholic Chapel|36.7277|-84.4703|catholic|130 Main St|Whitley City|KY|42653|(606) 376-1840|http://cdl.org
+o22792755650073|Dixie Freedom Baptist Church|36.7229|-84.4703|baptist|507 south hwy 1651|Whitley City|KY|42653|(606) 310-3205
+o228581123549573|Three Strands Church|36.7514|-84.4754||Community Park Rd.|Whitley City|KY|42653||http://www.3Strands.Church/
+o229213665102746|Refuge Baptist Church|36.9861|-84.1103|baptist|629 Adams Rd|Corbin|KY|40701|(606) 280-4388
+o231710497011691|North Clinton Missionary Baptist Church|36.1152|-84.1281|baptist|411 Park Ave|Clinton|TN|37716|(865) 457-2003
+o231990623750052|First Baptist Church|36.1070|-84.5981|baptist|308 N Maiden Ln|Wartburg|TN|37887|(423) 346-3550|http://fbcwartburg.org/
+o234086775941336|Grimsley Church of Christ|36.2584|-84.9865|churchofchrist|5265 S York Hwy|Grimsley|TN|38565|(931) 863-3705|http://grimsleychurchofchrist.org/Contact.aspx
+o234499264124676|Grace Fellowship Church|36.3877|-84.9348||1035 Taylor Place Rd|Jamestown|TN|38556|(931) 879-9998
+o235465393654271|Stockton Freewill Baptist|36.4309|-84.9160|baptist|179 County Rd|Jamestown|TN|38556|(931) 879-3690
+o235897072449510|Grace Baptist Church|36.8186|-84.8722|baptist|1847 KY-90|Monticello|KY|42633|(606) 561-0015|http://gbc-monticello.com/
+o237353357134159|Providence Church Assemblies of God|36.4254|-84.9146|pentecostal|832 Allardt Hwy # 52|Jamestown|TN|38556|(931) 879-2399
+o239422551583340|Gray Holiness Church|36.9446|-84.0027|pentecostal|4456 State Hwy 1232|Gray|KY|40734
+o241718581853403|The Way|36.0578|-84.0074||8015 Facade Ln|Powell|TN|37849|(865) 938-3367|https://www.thewaypowell.com/
+o242308066966753|Anointed Church of Living God|36.4676|-84.5388||231 Letner Rd|Helenwood|TN|37755|(423) 569-3201|https://anointedchurchofthelivinggod.org/
+o242401912549462|Emlyn Baptist Church|36.7040|-84.1459|baptist|3254 US-25W|Williamsburg|KY|40730
+o243158088514290|Victory Baptist Church|36.1964|-84.0418|baptist|3602 Andersonville Hwy|Andersonville|TN|37705|(865) 310-5210
+o244618311910554|Faith Church-God/Price Ministers|36.0429|-84.4415||238 Stephens Rd|Oliver Springs|TN|37840|(865) 435-0087
+o245738673157327|Monticello First Church of God|36.8557|-84.8339|pentecostal|359 State Hwy 3106|Monticello|KY|42633|(606) 348-7294|https://www.firstchristianmonticello.com
+o245766117647162|Apostolic Life Church|36.3368|-84.1750|pentecostal|112 Jane Way Ln|La Follette|TN|37757
+o245889429347671|New Life Church of the Nazarene|36.0074|-84.2403|nazarene|200 Lafayette Dr|Oak Ridge|TN|37830|(865) 483-1137|http://www.abrandnewlife.com/
+o246697434282969|Robbins First Baptist Church|36.3546|-84.5906|baptist|251 Sims Rd|Robbins|TN|37852|(423) 627-2923|http://www.youtube.com/@robbinsfirstbaptist
+o247817637504608|Bells Campground Baptist Church|36.0307|-84.0596|baptist|7816 Bell Campground Rd|Powell|TN|37849|(865) 947-6254|http://www.bcbcpowell.org/
+o248591000361215|Onelife Church - Ball Road Campus|36.0203|-84.0507||3503 W Emory Rd|Powell|TN|37849|(865) 238-4242|https://onelifeknox.com
+o249593390900179|New Life Church|36.7364|-84.1585||501 S 5th St|Williamsburg|KY|40769||https://give.tithe.ly/
+o250272795834400|East Robbins Church|36.3536|-84.5724||1258 E Robbins Rd|Robbins|TN|37852
+o250346954059331|Evangelistic Center|36.1358|-84.1075||1702 N Charles G Seivers Blvd|Clinton|TN|37716
+o250752421034663|Advent Church|36.9307|-84.1016||Palmer Ave|Corbin|KY|40701
+o250828982050413|Grace and Truth Tabernacle Church of God|36.6641|-84.4185|pentecostal|1161 KY-92|Pine Knot|KY|42635
+o251003207925825|HillTop Missionary Baptist Church|36.6971|-84.4779|baptist|3404 W Highway 92|Stearns|KY|42647
+o25200363481887|Pleasant Ridge Baptist Church|36.3710|-84.0957|baptist|983 Pleasant Ridge Rd|La Follette|TN|37766|(423) 562-8340|https://start.cortera.com/.../k3s4mzj1s/pleasant-ridge-baptist-church
+o253859418140837|The Gathering Fairfield Glade|36.0086|-84.8856||126 Stonehenge Dr Unit 101|Crossville|TN|38558|(931) 200-4766|http://www.thegatheringfg.com/
+o254038297014617|Mt. Pisgah Baptist Church|36.6600|-84.8161|baptist|14745 Highway 167|Monticello|KY|42633
+o254643084720661|Indian Bluff Baptist Church|36.1287|-84.2219|baptist||Briceville|TN
+o255932792410584|United Church of Compassion|36.0241|-84.3706||5520 Harriman Hwy|Oliver Springs|TN|37840
+o256039382442013|Cooper Baptist Church|36.7722|-84.8626|baptist|4570 Highway 167|Monticello|KY|42633
+o256266344429147|Fordtown Baptist Church|36.3641|-84.1234|baptist|1616 Loop Rd|La Follette|TN|37766|(423) 562-5159
+o256941149107863|Monticello United Methodist Church|36.8296|-84.8463|methodist|125 Michigan Ave|Monticello|KY|42633|(606) 348-8571|http://umc.org/
+o258778324005600|Abundant Life United Pentecostal Church|36.5890|-84.4387|pentecostal|26790 Scott Hwy|Winfield|TN|37892|(423) 539-5609
+o260050833254785|McCreary Christian Center|36.7346|-84.4729||55 Medical Ln|Whitley City|KY|42653|(606) 376-8742|http://www.mccrearycounty.com/
+o260227037217025|Winfield Baptist Church|36.5575|-84.4521|baptist|180 New Light Rd|Winfield|TN|37892|(423) 569-5519|https://winfieldbaptistchurch.godaddysites.com/
+o262862450933006|Simpson Memorial United Methodist Church|36.9815|-84.6519|methodist||Bronston|KY|42518|(615) 477-0176
+o263048785568632|Freeway Church of God|36.1444|-84.0149|pentecostal|3282 Hinds Creek Rd|Heiskell|TN|37754|(865) 494-5264
+o263986708459235|Greenway Baptist Church|36.0795|-84.0986|baptist|2024 E Wolf Valley Rd|Heiskell|TN|37716||https://www.youtube.com/watch
+o264014795338632|Monticello First Church of the Nazarene|36.8680|-84.8311|nazarene|2575 E Highway 90 Byp|Monticello|KY|42633|(606) 348-6294|https://kynaz.com/
+o264026292979955|Flat Creek Baptist Church|36.8283|-84.1177|baptist||Rockholds|KY
+o264045276294952|Bruce Gap Community Baptist Church|36.3294|-84.2083|baptist|728 Butter and Egg Rd|Jacksboro|TN|37757
+o264220201730087|Eagle Bend Apostolic Church|36.1374|-84.1053|pentecostal|1740 N Charles G Seivers Blvd|Clinton|TN|37716|(865) 457-4357|http://eaglebend.org/
+o265385787458864|Sawyer Missionary Baptist Church|36.9158|-84.3131|baptist|100 Sawyer Church Rd|Parkers Lake|KY|42634|(606) 376-2620
+o266937693358572|Allardt Presbyterian Church|36.3819|-84.8842|presbyterian|1715 Pennsylvania Ave|Allardt|TN|38556|(931) 879-9274|https://allardtpresbyterianchurch.com/
+o267058304423258|Alive in the Spirit|36.4004|-84.9399||126 Mercy Ln|Jamestown|TN|38556|(931) 879-4971|http://aliveinthespiritchurch.org/
+o267427919528965|First Baptist Church|36.9501|-84.0945|baptist|401 N Laurel Ave|Corbin|KY|40701|(606) 528-4738|http://www.corbinfbc.org/
+o268272953070190|Tateville Baptist Church|36.9371|-84.5404|baptist|127 S US-27-LOOP 3|Burnside|KY|42519|(606) 340-6005|http://tateville.bapt-church.us
+o268725282237721|Solid Rock Baptist Church|36.0140|-84.0333|baptist|7008 Clinton Hwy|Knoxville|TN|37921|(865) 938-3493
+o26882172890561|Thrive Church|36.4727|-84.5454||130 Choat Ln|Oneida|TN|37841|(423) 215-4440|https://www.paypal.com/ncp/payment/BHDPNW4JBWM5L
+o269019658845778|Indian Mound Baptist Church|36.3349|-84.1835|baptist|907 Indian Mound Cir|Jacksboro|TN|37757|(423) 562-7410
+o269584641930774|Royal Blue Church|36.3840|-84.2562||280 Titus Hollow Rd|Caryville|TN|37847
+o269760367408298|Gateway Community Church|36.0226|-84.0667|nondenom|7909 Stanley Rd|Powell|TN|37849|(865) 310-3671|http://www.gatewaycommunity.net
+o270275939929482|Grace Connection Fellowship International|36.1735|-84.0737||2683 Andersonville Hwy Ste 7|Clinton|TN|37716|(844) 472-2326
+o270639217227349|Stearns Seventh-Day Adventist Church|36.7229|-84.4703|adventist|925 S Highway 1651|Whitley City|KY|42653|(606) 376-3582|http://www.stearnsadventist.org
+o270757866891754|Calvary Baptist Church|36.9424|-84.0393|baptist|96 Calvary Church Rd|Corbin|KY|40701|(606) 523-0696|https://linktr.ee/calvarybaptistcorbin
+o271358012055546|Church of Christ In the Glade|36.0082|-84.8896|churchofchrist|128 Wilshire Heights Dr|Crossville|TN|38558|(931) 484-4188|https://churchofchristintheglade.com/
+o271846657053804|Whetstone Christian Church|36.7617|-84.0326||1851 Whetstone Rd|Rockholds|KY|40759|(606) 521-3242|https://www.christianchurchtoday.com/
+o271850721738592|New Life Ministries|36.3340|-84.1836||181 Indian Mound Cir|Jacksboro|TN|37757|(423) 562-0011|http://www.yellowpages.com/jacksboro-tn/mip/new-life-ministry-center-2043498
+o272390742170271|New Life Tabernacle|36.4089|-84.4552||5045 Baker Hwy|Huntsville|TN|37756|(423) 569-5901
+o274719580165644|New Covenant Fellowship|36.8315|-84.8501||71 Huffaker St|Monticello|KY|42633|(606) 307-6246
+o274773626253633|West Corbin Christian Church|36.9571|-84.1172||1125 Gordon Hill Pike|Corbin|KY|40701|(606) 528-2875|http://sermon.net/wccc-corbin
+o275426231820791|New Hope Ministries Church of God|36.9492|-84.0675|pentecostal|8254 KY-1232|Corbin|KY|40701|(606) 528-5575|http://newhopecorbin.com/
+o276242800123070|Manna House Ministries|36.4311|-84.9285||326 Whiteoak St|Jamestown|TN|38556|(931) 752-7075|http://mannahouseministries.org/
+o276262297450518|Bible Way Church|36.0148|-84.2659||174 Randolph Rd|Oak Ridge|TN|37830||https://www.revelationuptotheminute.org/
+o277604546913466|Grace Point Worship Center|36.6760|-84.4096||2055 State Hwy 2792|Pine Knot|KY|42635|(606) 354-9434
+o278793250930993|New Life Baptist Church|36.0560|-84.0345|baptist|8625 Everly Way|Powell|TN|37849|(865) 803-2987
+o278965124843323|Pine Knot Southern Baptist Church|36.6610|-84.4441|baptist|6150 State Hwy 1651|Pine Knot|KY|42635|(606) 354-2720|https://www.paypal.com/cgi-bin/webscr
+o279182609862281|River View Missionary Baptist Church|36.2869|-84.3636|baptist|143 Smoky Junction Rd|Huntsville|TN|37756|(423) 663-2586
+o280498233065263|Pleasant View Methodist Church|36.6755|-84.1294|methodist|146 Ben Jones Loop|Williamsburg|KY|40769|(606) 549-2564
+o281163751704817|Green Hill Baptist Church Monticello KY|36.8714|-84.9208|baptist|West Hwy 92|Monticello|KY|42633
+o3016625869504|Spann Hill Baptist Church|36.8518|-84.7661|baptist|403 Spann Hill Rd|Monticello|KY|42633
+o30880291043028|Corbin Parkway Ministries|36.9624|-84.0792||510 E Cumberland Gap Pkwy|Corbin|KY|40701|(606) 528-8100|http://parkwayministries.com/
+o31393517879524|Redemption Baptist Church|36.1618|-84.6522|baptist|5914 Morgan County Hwy|Lancing|TN|37770|(423) 346-3733
+o31751774855976|Antioch Church of God|36.9905|-84.5638|pentecostal|1937 Antioch Church Rd|Burnside|KY|42519
+o3222865059507|The Lighthouse Church|36.7229|-84.4634|baptist|360 E Williamsburg St|Whitley City|KY|42653|(423) 577-6575|https://tinyurl.com/4zz7e92f
+o3396304659829|Pine Grove Baptist Church|36.5354|-84.4447|baptist||Winfield|TN||(423) 569-9424|https://pine-grove-baptist-church-tn-1.hub.biz/
+o34650962385446|Emory Gap Independent Church of God|36.0468|-84.0088|pentecostal||Powell|TN
+o37121181930164|New Life Missionary Baptist Church|36.1254|-84.1447|baptist|1125 Lake City Hwy|Clinton|TN|37716
+o37380713739706|Community Missionary Baptist Church|36.0479|-84.0662|baptist|1904 W Brushy Valley Dr|Powell|TN|37849
+o37636444223165|Bethesda Church of God|36.6975|-84.1421|pentecostal|Hwy 25w South|Williamsburg|KY|40769
+o37644487502399|South Main Street Baptist Church|36.4228|-84.9327|baptist|326 S Main St|Jamestown|TN|38556|(931) 879-7182|https://www.southmainstreetbc.org/what-we-believe
+o40090756248070|New Life Apostolic Church|36.0535|-84.5321|pentecostal|1720 Morgan County Hwy|Wartburg|TN|37887|(423) 346-3727|https://www.facebook.com/share/1CZZq8nBwX/
+o42571368364207|South Pine Knot Church of God|36.6578|-84.4335|pentecostal|277 Cal Hill Spur|Pine Knot|KY|42635|(606) 201-1002|http://churchofgod.cc
+o44988796384727|Bethel Baptist Church|36.6771|-84.4058|baptist|3734 Bethel Rd|Pine Knot|KY|42635|(606) 354-2088
+o46100818654865|House of the Lord|36.4721|-84.5484||2025 Niggs Creek Rd|Oneida|TN|37841|(423) 286-2455
+o47099301855981|Crossroad Community Baptist|36.6968|-84.4576|baptist|200 Parkland Cir|Stearns|KY|42647|(606) 310-2299|http://CrossroadsCommunityBC.org/
+o47434325801377|Beechfork Holiness Church|36.0752|-84.4936|pentecostal|218 Beech Fork Rd|Wartburg|TN|37887|(423) 324-7729
+o47884866610628|Crossroads Church LaFollette TN|36.3863|-84.1152||117 S Cumberland Ave|La Follette|TN|37766
+o47938137308932|Church of the Harvest|36.2628|-84.9874||5512 S York Hwy|Grimsley|TN|38565|(931) 863-4663|http://www.cohonline.org/
+o48081181849076|First Baptist Church|36.5862|-84.1303|baptist|545 S Main St|Jellico|TN|37762|(423) 784-8215|http://firstbaptistchurchinamerica.org
+o48954354926307|New Salem Baptist Church|36.0737|-84.1678|baptist|1030 Oak Ridge Hwy|Clinton|TN|37716|(865) 457-9258|http://www.newsalembc.com
+o49680934591128|First Assembly of God|36.9396|-84.0940|pentecostal|1015 S Main St|Corbin|KY|40701|(606) 528-7619|http://www.ag.org/
+o5045394408585|Bethlehem Baptist Church|36.8656|-84.1634|baptist||Corbin|KY
+o50477474065178|Low Gap Missionary Baptist Church|36.3894|-84.5411|baptist|502 Low Gap Rd|Helenwood|TN|37755||http://www.lowgapbaptistchurch.com/
+o51777745910170|Christ the King Church|36.0397|-84.1599||3330 W Wolf Valley Rd|Clinton|TN|37716|(865) 660-7770|https://christtheking.church/
+o53549732708770|Jonesville Community Baptist Church|36.1865|-84.9370|baptist|4863 Jonesville Rd #4801|Clarkrange|TN|38553|(931) 863-5925
+o5420721063295|First Baptist Church|36.0041|-84.9223|baptist|130 Town Centre Way|Crossville|TN|38571|(931) 484-6927|http://onhisrock.org/
+o54755152837191|Oak Ridge Family Bible Church|36.0037|-84.2889|nondenom|1978 Oak Ridge Turnpike|Oak Ridge|TN|37830|(865) 483-7171|http://www.orfbc.org/
+o5522363889893|Higherground Church|36.1863|-84.0591||3326 Andersonville Hwy|Andersonville|TN|37705|(865) 498-0654
+o55389831809907|Big Sinking Baptist Church|36.8202|-84.7045|baptist|Hwy 790 WEST|Monticello|KY|42633
+o5793955537103|Solid Rock Ministries with Recovery|36.8627|-84.2362||365 Devils Creek Road|Corbin|KY|40701|(606) 515-1978|https://www.solidrockministriesllc.com
+o58764143683105|Pine Knot United Baptist Church|36.6557|-84.4387|baptist|Baptist Rd|Pine Knot|KY|42635
+o59803654180115|Raccoon Valley Church of God|36.0693|-84.0733|pentecostal|1403 W Raccoon Valley Dr|Heiskell|TN|37754|(865) 512-9271|http://rvcog.com/
+o59940162881846|House of Prayer|36.4507|-84.9220|pentecostal|1331 Pickett Park Hwy|Jamestown|TN|38556|(931) 879-8418
+o60307810651515|Redemption Way Church|36.6986|-84.4917||350 Tunnel Ridge Rd|Stearns|KY|42647|(606) 376-4170|https://www.rwchurch.org/
+o60463254266977|Liberty Baptist Church|36.4013|-84.4376|baptist|466 Annadell Rd|Huntsville|TN|37756|(423) 663-8873
+o60851926127996|Mill Springs Methodist Church|36.9303|-84.7668|methodist|HWY 1275|Monticello|KY|42633
+o61334477237050|Worldwide Ministries Church of God, Inc.|36.8296|-84.8464|pentecostal|335 Michigan Ave|Monticello|KY|42633|(606) 307-1352|http://www.wwmchurch.org
+o61945690811672|Redemption Life Church|36.0414|-84.0338||8109 Sharp Rd|Powell|TN|37849|(865) 938-2522|https://redemptionlife.net/events
+o6248323178803|Brays Chapel Church|36.8316|-84.2431||1242 Log Cabin Rd|Corbin|KY|40769|(606) 528-1722|https://church-near-me.com/biz/cedaridge-ministries-williamsburg-ky-4254925
+o62758936042565|Black Oak Baptist Church|36.4980|-84.5964|baptist|4911 Coopertown Rd|Oneida|TN|37841|(423) 223-6699|http://www.blackoakbc.com/
+o63521889594654|Black Creek Cross Roads Church|36.5062|-84.5019|||Oneida|TN
+o64517247886076|Cumberland Heights Church of God Mt. Assembly|36.7557|-84.1601|pentecostal|375 Rains St|Williamsburg|KY|40769|(606) 310-1206
+o64973132093750|Meadow Creek United Methodist Church|36.9029|-84.7312|methodist||Monticello|KY
+o65617152725681|Jellico Seventh-day Adventist Church|36.5656|-84.1408|adventist|324 Adventist Ln|Jellico|TN|37762|(423) 372-2060|https://jellicotn.adventistchurch.org/
+o65693421318918|Pleasant Ridge Amish Mennonite|36.7692|-84.9507|mennonite|654 Highway 834 E|Monticello|KY|42633|(606) 348-5102|http://beachyam.org
+o67093800766983|Oasis of Love Ministries Inc. - The Oasis|36.0799|-84.1339||220 Hiway Dr|Clinton|TN|37716|(865) 457-2659|http://www.ministryinternational.tv/
+o67510355157835|Stanfield Church of God|36.5067|-84.1430|pentecostal|153 Old Stinking Creek Rd|La Follette|TN|37766|(423) 784-7011|http://www.stanfieldchurchofgod.com
+o72627602829360|Trinity Baptist Temple|36.9608|-84.0948|baptist|1185 N|Corbin|KY|40701|(606) 523-0417
+o7351286284454|Fairfield Glade Community Church|36.0006|-84.8782|nondenom|521 Snead Dr|Crossville|TN|38558|(931) 484-7412|https://fairfield-glade-community-church.hub.biz/
+o73542437576791|Central Baptist Church|36.9447|-84.0971|baptist|201 W 4th St|Corbin|KY|40701|(606) 528-6650|http://www.gocentral.org/
+o73808057904815|First Baptist Church of Andersonville|36.2006|-84.0335|baptist|3949 Andersonville Hwy|Andersonville|TN|37705|(865) 494-7675|http://www.fbcandersonville.org/
+o75398795504796|Cornerstone Christian Fellowship|36.9133|-84.1532||4480 5th St Rd|Corbin|KY|40701|(606) 215-3456|http://cornerstoneofcorbin.com/
+o75729008791205|His Hands Reaching Worship Center|36.1345|-84.1458||134 Offutt Rd|Clinton|TN|37716|(865) 269-4328|http://hishandsreaching.com
+o75968990587537|Meadow View Baptist Church|36.0855|-84.5241|baptist|105 Meadowview Church Rd|Wartburg|TN|37887|(423) 346-5719
+o7636656547790|First Christian Church|36.8294|-84.8474|disciples|100 Michigan Ave|Monticello|KY|42633|(606) 348-5131|http://fccmonticello.com/
+o77056310543435|Blessed Hope Baptist Church|36.8564|-84.1197|baptist|6939 KY-26|Rockholds|KY|40759|(606) 523-2662
+o78680109500959|Saxton Independent Baptist Church|36.6361|-84.1162|baptist|45 State Hwy 1804|Williamsburg|KY|40769|(606) 304-7003|http://www.saxtonbaptist.com
+o81456517095888|West Bronston Baptist Church|36.9848|-84.6437|baptist||Bronston|KY
+o81698953335461|Park Road Baptist Church Parsonage|36.5061|-84.8305|baptist|3550 Pickett Park Hwy|Jamestown|TN|38556|(931) 879-8426
+o81867234517980|Elgin Church of Christ|36.3327|-84.6052|churchofchrist|130 Rugby Hwy|Robbins|TN|37852|(423) 627-4423|https://church-of-christ.org
+o82677565444843|Liberty Baptist Church|36.9861|-84.6219|baptist|461 Highway 790|Bronston|KY|42518|(606) 561-8390|http://bronston.liberty-baptist-church.us
+o83264601593126|True Light Church|36.4325|-84.9331||340 N Main St|Jamestown|TN|38556||http://truelightjamestown.com/
+o83918426361|Chapel on the Hill|36.0297|-84.2432||85 Kentucky Ave|Oak Ridge|TN|37830|(865) 482-1016|http://www.thechapelonthehill.org/
+o84062721612162|New River Baptist Associates|36.5612|-84.4493|baptist|24728 Scott Hwy|Winfield|TN|37892|(423) 569-4461
+o84533232554186|Pleasant Green Nazarene Church|36.1585|-84.7795|nazarene|3914 Nashville Hwy|Deer Lodge|TN|37726|(423) 965-3636|http://www.etnazdistrict.org
+o84547880060223|One Voice Church|36.0080|-84.2829|||Oak Ridge|TN||(865) 851-5151|http://www.1voiceministries.org/
+o84606702093345|Coalfield Seventh-Day Adventist Church|36.0343|-84.4244|adventist|125 Guy Jones Rd|Oliver Springs|TN|37840|(865) 435-6576
+o84732655034887|19th Street Church of Christ|36.9323|-84.0955|churchofchrist|405 W 19th St|Corbin|KY|40701|(606) 528-4090|http://www.corbinchurchofchrist.com/
+o851142782094|Long Hollow Baptist Church|36.3760|-84.0908|baptist|Long Hollow Rd|La Follette|TN|37766
+o85926632821465|Wartburg Church of Christ|36.1027|-84.5930|churchofchrist|210 Old Ml Rd|Wartburg|TN|37887|(423) 346-3837
+o86232890583120|Faith United Baptist Church|36.8278|-84.8613|baptist|224 Ramsey St|Monticello|KY|42633
+o8686774854558|Sloan's Valley Baptist Church|36.9381|-84.5362|baptist|72 Sloans Valley Rd|Burnside|KY|42519
+o86970440694316|Calvary Pentecostal Church|36.9832|-84.6457|pentecostal|2495 KY-90|Bronston|KY|42518
+o87234159575580|Pentecost United Baptist Church|36.4927|-84.5057|pentecostal|241 Pentecost St|Oneida|TN|37841|(423) 569-4505
+o89332807843966|Cumberland Freewill Baptist Church|36.7338|-84.1733|baptist|2352 Redbird Rd|Williamsburg|KY|40769
+o89421032155167|East Corbin Christian Church|36.9520|-84.0736||8654 Barbourville Rd|Corbin|KY|40701|(606) 309-8821|https://www.youtube.com/channel/UCorAlQNPNdOrHw02bQZi8ug
+o91521948361400|Central Focus|36.0177|-84.2616||130 Providence Rd|Oak Ridge|TN|37830|(865) 483-7495|http://orcbc.org/
+o91581404064486|Mountain View Independent Baptist Church|36.3962|-84.0970|baptist|199 Myers Ln|La Follette|TN|37766|(423) 562-4648
+o92790073149330|Maynor St. Pentecostal Church|36.9459|-84.1041|pentecostal|707 Maynor St|Corbin|KY|40701|(606) 528-8259
+o93004585832168|Marshes Siding Church of God|36.7456|-84.4914|pentecostal|2 W Ridge Rd|Whitley City|KY|42653
+o93123684969771|Mtn Ash Church of God Mountain|36.6574|-84.1279|pentecostal|3460 Buck Creek Rd|Williamsburg|KY|40769|(606) 786-7839
+o93824265367925|Whippoorwill Pentecostal Church|36.9136|-84.2549|pentecostal|1516 Mill Creek Rd|Corbin|KY|40701|(606) 528-9362
+o9432195667087|Demory Baptist Church|36.4173|-84.0306|baptist||La Follette|TN
+o94877114113908|Brickyard Road Baptist Church|36.0426|-84.0421|baptist|8248 Brickyard Rd|Powell|TN|37849|(865) 830-2869
+o95053765092141|Corbin Hill Missionary Baptist Church|36.0425|-84.4347|baptist|5038 Knoxville Hwy|Oliver Springs|TN|37840|(865) 590-9292
+o96069038488983|Saint Boniface Catholic Church|36.5917|-84.1238|catholic|98 Catholic Ave|Williamsburg|KY|40769
+o96859563396862|Buffalo Missionary Baptist Church|36.8450|-84.1689|baptist||Corbin|KY|40701|(606) 344-2443
+o97497709491717|Calvary Missionary Baptist Church|36.0919|-84.5660|baptist|205 Mill Rd|Wartburg|TN|37887|(423) 346-6107|https://linktr.ee/calvarybaptistwartburg
+o99980113686708|Sunrise Baptist Church|36.9380|-84.0421|baptist|Siler Hill Rd|Gray|KY|40734
+r5996954|Clinch River Baptist Church|36.1760|-84.1466|baptist|407 Cane Creek Road|Rocky Top|TN|37769|(865) 426-2480|http://www.crbcrockytop.com/
+w1047517766|First Baptist Church|36.9851|-84.5990|baptist|65 Kinsey Avenue|Burnside|KY|42519|(606) 561-6728|https://www.burnsidefirstbaptistchurch.com/
 w1047524146|Burnside United Methodist Church|36.9869|-84.6011|methodist|60 S Grandview Avenue|Burnside|KY|42519
 w1047636051|First Apostolic Church|36.9907|-84.5990|pentecostal|112 East French Avenue|Burnside|KY|42519
 w1047638606|Jordan Baptist Church of Burnside|36.9946|-84.6036|baptist|145 East Lakeshore Drive|Burnside|KY|42519
-w1050385729|Main Street Baptist Church|36.9876|-84.5990|baptist|8135 S Hwy 27|Burnside|KY|42519
+w1050385729|Main Street Baptist Church|36.9876|-84.5990|baptist|8135 S Hwy 27|Burnside|KY|42519|(606) 561-5684
 w1053683875|Saint Francis of Assisi Catholic Church|36.0061|-84.8802|catholic|7503 Peavine Road|Fairfield Glade|TN|38558|(931) 484-3628|https://www.saintfrancisfairfield.org/
 w1099774258|Faith Lutheran Church|36.0154|-84.2559|lutheran|1300 Oak Ridge Turnpike|Oak RIdge|TN|37830|(865) 483-5431|https://faithlutheranoakridge.org/
-w1099935564|Saint Mary Catholic Church|36.0165|-84.2527|catholic|327 Vermont Avenue|Oak Ridge|TN|37830
-w1099950662|Oak Ridge First Baptist Church|36.0198|-84.2462|baptist|1101 Oak Ridge Turnpike|Oak Ridge|TN|37830
+w1099935564|Saint Mary Catholic Church|36.0165|-84.2527|catholic|327 Vermont Avenue|Oak Ridge|TN|37830|(865) 482-2875|https://stmarysoakridge.org/
+w1099950662|Oak Ridge First Baptist Church|36.0198|-84.2462|baptist|1101 Oak Ridge Turnpike|Oak Ridge|TN|37830|(865) 483-4615|https://www.fbcoakridge.org/
 w1100964533|Saint Stephen's Episcopal Church|36.0162|-84.2570|episcopal|212 North Tulane Avenue|Oak Ridge|TN|37830|(865) 483-8497|https://www.ststephensor.org/
 w1100964540|First United Methodist Church|36.0152|-84.2570|methodist|1350 Oak Ridge Turnpike|Oak Ridge|TN|37830|(865) 483-4357|https://fumcor.org/
-w1103700367|Sacred Heart Catholic Church|36.9526|-84.0861|catholic||Corbin|KY||(606) 528-5222
+w1103700367|Sacred Heart Catholic Church|36.9526|-84.0861|catholic|703 Master St|Corbin|KY|40701|(606) 528-5222|http://corbin.cdlex.org
 w1104205152|Our Lady of Perpetual Help Catholic Church|36.7404|-84.1643|catholic|76 West Sycamore Street|Williamsburg|KY|40769|(606) 549-2156
-w1104208956|Saint Peter Catholic Church|36.8655|-84.8269|catholic|1139 KY 3106|Monticello|KY|42633|(606) 348-9416
+w1104208956|Saint Peter Catholic Church|36.8655|-84.8269|catholic|1139 KY 3106|Monticello|KY|42633|(606) 348-9416|http://cdlex.org
 w1106986553|Grace Lutheran Church|36.0135|-84.2452|lutheran|131 West Gettysburg Avenue|Oak Ridge|TN|37830|(865) 483-3787|https://www.graceoakridge.org/
 w1107113799|Emmanuel Temple Holiness Church|36.8957|-84.7877|pentecostal|157 Winchester Road|Monticello|KY|42633
-w1110284519|Saint Ann Catholic Church|36.1289|-84.6955|catholic|198 Ridge Road|Lancing|TN|37770||https://blessedsacramentchurchandmissions.com/saint-ann
+w1110284519|Saint Ann Catholic Church|36.1289|-84.6955|catholic|198 Ridge Road|Lancing|TN|37770|(423) 346-6260|https://blessedsacramentchurchandmissions.com/saint-ann
 w1115604759|Kern Memorial United Methodist Church|36.0369|-84.2257|methodist|451 East Tennessee Avenue|Oak Ridge|TN|37830|(865) 483-5273|https://www.kernchurch.org/
-w1127358019|First United Methodist Church - Heiskell|36.0810|-84.0526|methodist|9420 Heiskell Road|Heiskell|TN
+w1127358019|First United Methodist Church - Heiskell|36.0810|-84.0526|methodist|9420 Heiskell Road|Heiskell|TN|37754|(865) 938-5550|https://heiskell-united-methodist-church.hub.biz/
 w1205054571|First Christian Church|36.9467|-84.0975|disciples|100 South Kentucky Avenue|Corbin|KY|40701|(606) 528-1655|https://www.firstchristiancorbin.com/|Su 10:30
-w1246747352|Lighthouse Baptist Church|36.1046|-84.5774|baptist|329 Longview Drive|Wartburg|TN|37887|||Su 11:00,18:00; We 19:00; Su 10:00 "Sunday School"
+w1246747352|Lighthouse Baptist Church|36.1046|-84.5774|baptist|329 Longview Drive|Wartburg|TN|37887|(423) 346-1611|http://thelighthousebaptistchurch.com|Su 11:00,18:00; We 19:00; Su 10:00 "Sunday School"
 w1247486579|Wartburg Presbyterian Church|36.1036|-84.5973|presbyterian|205 Kingston Street|Wartburg|TN|37887|(423) 346-3137
-w1263579772|Roanoke Church|36.3314|-84.9565|||Allardt|TN
-w1269637008|Mount Hermon United Methodist Church|36.0607|-84.0200|methodist|235 East Copeland Drive|Powell|TN|37849
-w1272072449|Saint Jude Catholic Church|36.4339|-84.5393|catholic||Helenwood|TN
-w1272075238|Saint Joseph Catholic Church|36.1934|-84.0564|catholic|3425 Andersonville Highway|Norris|TN|37828||https://www.sjnorris.org/|Su 11:00
-w1272095471|Our Lady of Perpetual Help Catholic Church|36.3868|-84.1041|catholic|1142 East Elm Street|La Follette|TN|37766
+w1263579772|Roanoke Church|36.3314|-84.9565||1058 Roanoke Rd|Allardt|TN|38556|(931) 879-1058
+w1269637008|Mount Hermon United Methodist Church|36.0607|-84.0200|methodist|235 East Copeland Drive|Powell|TN|37849|(865) 938-7910
+w1272072449|Saint Jude Catholic Church|36.4339|-84.5393|catholic|13067 Scott Hwy|Helenwood|TN|37755|(423) 569-9584|http://dioknox.org/st-jude-church-helenwood
+w1272075238|Saint Joseph Catholic Church|36.1934|-84.0564|catholic|3425 Andersonville Highway|Norris|TN|37828|(865) 494-7746|https://www.sjnorris.org/|Su 11:00
+w1272095471|Our Lady of Perpetual Help Catholic Church|36.3868|-84.1041|catholic|1142 East Elm Street|La Follette|TN|37766|(423) 562-0312|https://dioknox.org/our-lady-of-perpetual-help-church-lafollette/
 w1272434364|Christ Episcopal Church|36.3602|-84.6996|episcopal|1332 Rugby Parkway|Rugby|TN|37733|(423) 628-5627|https://www.christchurchrugby.com/
 w1272628979|Saint Francis Episcopal Church|36.1933|-84.0792|episcopal|158 West Norris Road|Norris|TN|37828|(865) 494-7167|https://www.stfrancisnorris.org/
 w1272629588|Saint Clare's Episcopal Church|36.3844|-84.1173|episcopal|103 South 6th Street|La Follette|TN|37766|(865) 809-3487
-w1273575523|Saint Paul Lutheran Church|36.1042|-84.6001|lutheran|222 South Church Street|Wartburg|TN|37887
+w1273575523|Saint Paul Lutheran Church|36.1042|-84.6001|lutheran|222 South Church Street|Wartburg|TN|37887|(423) 346-3554|http://www.splcwartburg.org/
 w1274289474|Dutch Valley United Methodist Church|36.1110|-84.2061|methodist|2055 Sulphur Spring Road|Clinton|TN|37716
-w1274290086|Sinking Springs United Methodist Church|36.1404|-84.1034|methodist|108 Bland Road|Clinton|TN|37716
+w1274290086|Sinking Springs United Methodist Church|36.1404|-84.1034|methodist|108 Bland Road|Clinton|TN|37716|(865) 494-9407|http://sinkingspringsumc.org
 w1274731746|Valley View United Methodist Church|36.0285|-84.1403|methodist|815 Old Edgemoor Lane|Clinton|TN|37716|(865) 945-5133|https://www.holston.org/hosted-church/2692883
-w1274733470|Rugby Road United Methodist Church|36.3304|-84.6065|methodist|237 Young Road|Elgin|TN|37732
+w1274733470|Rugby Road United Methodist Church|36.3304|-84.6065|methodist|237 Young Road|Elgin|TN|37732|(865) 805-8350
 w1275052142|Norris United Methodist Church|36.1902|-84.0800|methodist|62 Ridgeway Road|Norris|TN|37828|(865) 494-9407|http://www.norrisunitedmethodist.com/
-w1275062205|First United Methodist Church|36.5040|-84.5131|methodist|234 North Main Street|Oneida|TN|37841
-w1275064590|Andersonville United Methodist Church|36.1997|-84.0337|methodist|3940 Andersonville Highway|Andersonville|TN|37705
-w1275072986|Mount Pleasant United Methodist Church|36.2619|-84.0159|methodist|640 Ridge Circle Road|Andersonville|TN|37705
-w1275074974|Haven Chapel United Methodist Church|36.0483|-84.1048|methodist|220 Raccoon Valley Road|Powell|TN|37849
+w1275062205|First United Methodist Church|36.5040|-84.5131|methodist|234 North Main Street|Oneida|TN|37841|(423) 569-8828|http://firstumconeida.org/
+w1275064590|Andersonville United Methodist Church|36.1997|-84.0337|methodist|3940 Andersonville Highway|Andersonville|TN|37705|(865) 494-9684|http://www.spiraldigital.com
+w1275072986|Mount Pleasant United Methodist Church|36.2619|-84.0159|methodist|640 Ridge Circle Road|Andersonville|TN|37705|(540) 604-7862|http://mtpmc.org/
+w1275074974|Haven Chapel United Methodist Church|36.0483|-84.1048|methodist|220 Raccoon Valley Road|Powell|TN|37849|(865) 945-5670|http://www.umc.org/
 w1275076438|Bell's Campground United Methodist Church|36.0323|-84.0573|methodist|7915 Bell Campground Road|Powell|TN|37849
-w1275077447|Powell United Methodist Church|36.0387|-84.0144|methodist|323 West Emory Road|Powell|TN|37849
+w1275077447|Powell United Methodist Church|36.0387|-84.0144|methodist|323 West Emory Road|Powell|TN|37849|(865) 938-2741|http://www.powellchurch.com/
 w1276189004|Spring Chapel Methodist Church|36.2379|-84.9389|methodist|1950 Roslin Road|Jamestown|TN|38556
-w1276230058|Fincastle Church|36.4111|-84.0462|methodist|629 Old Middlesboro Highway|LaFollette|TN|37766
-w1278633323|First Presbyterian Church|36.3796|-84.1228|presbyterian|110 West Ash Street|Lafollette|TN|37766
-w1278827986|Powell Presbyterian Church|36.0221|-84.0401|presbyterian|2910 West Emory Road|Powell|TN|37849||https://www.powellpcusa.org/
-w1285044092|Church of God of Prophecy|36.1132|-84.1251|pentecostal|903 Medaris Street|Clinton|TN|37716
+w1276230058|Fincastle Church|36.4111|-84.0462|methodist|629 Old Middlesboro Highway|LaFollette|TN|37766|(423) 562-6262|https://a.co/0e2cbt0N
+w1278633323|First Presbyterian Church|36.3796|-84.1228|presbyterian|110 West Ash Street|Lafollette|TN|37766|(423) 562-5366
+w1278827986|Powell Presbyterian Church|36.0221|-84.0401|presbyterian|2910 West Emory Road|Powell|TN|37849|(865) 938-8311|https://www.powellpcusa.org/
+w1285044092|Church of God of Prophecy|36.1132|-84.1251|pentecostal|903 Medaris Street|Clinton|TN|37716|(865) 804-5056|http://www.clinton-cogop.org
 w1293307095|Grace Point Baptist Church|36.1201|-84.1272|baptist||Clinton|TN
 w1305344463|Gospel Baptist Church|36.0697|-84.1359|baptist|329 Blockhouse Valley Road|Clinton|TN|37716
 w1309161512|Farmers Grove Baptist Church|36.0497|-84.1667|baptist||Oak Ridge|TN
 w1311033753|Sugar Hollow Church|36.3603|-84.0690|||LaFollette|TN
 w1333371963|Zion Baptist Church|36.0442|-84.1148|baptist|2170 Clinton Highway|Powell|TN|37849|(865) 945-2305|https://www.zbchurchpowell.com/
-w1351768989|Piney Grove Church|36.0938|-84.0744|||Clinton|TN
-w1414689112|Seventeenth Street Christian Church|36.9340|-84.0938|||Corbin|KY
+w1351768989|Piney Grove Church|36.0938|-84.0744|baptist|1412 E Wolf Valley Rd|Clinton|TN|37754|(865) 463-6422|http://www.pineygrovebaptist.tk
+w1414689112|Seventeenth Street Christian Church|36.9340|-84.0938||200 17th St|Corbin|KY|40701|(606) 528-4795|https://www.17scc.com/
 w1417421038|Grace on the Hill Community Church|36.9239|-84.1150|nondenom||Corbin|KY
 w1458417691|Ormes Chapel|36.0780|-84.5788|||Wartburg|TN
 w1540922058|Bible Way Full Gospel Church|36.0974|-84.1418|pentecostal|630 Sunset Road|Clinton|TN|37716
-w232145224|Main Street Baptist Church|36.7361|-84.1673|baptist||Williamsburg|KY
-w390288409|La Follette Church of Christ|36.3857|-84.1141|churchofchrist||LaFollette|TN
-w390288413|La Follette Methodist Church|36.3872|-84.1134|methodist|808 East Central Avenue|LaFollette|TN|37766
-w399008137|Little Leaf Baptist Church|36.0389|-84.3339|baptist|228 East Tri County Boulevard|Oliver Springs|TN|37840
-w399008152|Oliver Springs First Baptist Church|36.0449|-84.3428|baptist|206 Roane Street|Oliver Springs|TN|37840
+w232145224|Main Street Baptist Church|36.7361|-84.1673|baptist|Elm Street|Williamsburg|KY|40769|(606) 549-2006|http://www.elmstreetbaptist.com/
+w390288409|La Follette Church of Christ|36.3857|-84.1141|churchofchrist|205 S Cumberland Ave|LaFollette|TN|37766|(423) 562-4447|http://lafollettechurchofchrist.com/
+w390288413|La Follette Methodist Church|36.3872|-84.1134|methodist|808 East Central Avenue|LaFollette|TN|37766|(423) 562-7348|http://www.lafollettemc.com/
+w399008137|Little Leaf Baptist Church|36.0389|-84.3339|baptist|228 East Tri County Boulevard|Oliver Springs|TN|37840|(505) 240-4503
+w399008152|Oliver Springs First Baptist Church|36.0449|-84.3428|baptist|206 Roane Street|Oliver Springs|TN|37840|(865) 435-2946|https://www.firstbaptistchurchinamerica.org
 w399020850|Oliver Springs United Methodist|36.0352|-84.3307|methodist|513 East Tri County Boulevard|Oliver Springs|TN|37840
 w399142089|Briceville Community Church|36.1785|-84.1831|methodist||Rocky Top|TN
-w399142114|Laurel Branch Baptist Church|36.1715|-84.1880|baptist|255 Circle Cemetery Road|Briceville|TN
-w399142696|Briceville Church of God|36.1803|-84.1853|pentecostal||Rocky Top|TN
-w399143650|Briceville First Baptist Church|36.1791|-84.1805|baptist||Rocky Top|TN
+w399142114|Laurel Branch Baptist Church|36.1715|-84.1880|baptist|255 Circle Cemetery Road|Briceville|TN|37710|(865) 426-2313|https://laurel-branch-baptist-church.hub.biz
+w399142696|Briceville Church of God|36.1803|-84.1853|pentecostal|226 Church House Hill Ln|Rocky Top|TN|37710|(865) 426-5125|http://bricevillechurchofgod.webs.com/
+w399143650|Briceville First Baptist Church|36.1791|-84.1805|baptist|509 Lower Briceville Rd|Rocky Top|TN|37710|(865) 426-4877
 w399166938|Mountain View Baptist Church|36.2107|-84.1849|baptist|Vowell Mtn Lane|Rocky Top|TN|37769
-w399344347|Clear Branch Baptist Church|36.2073|-84.1407|baptist|1030 New Clear Branch Road|Rocky Top|TN|37769
-w399561434|Covenant Life International Church|36.2202|-84.1553||227 Church Avenue|Rocky Top|TN|37769
-w399561449|Main Street Baptist Church|36.2186|-84.1541|baptist|215 4th Street|Rocky Top|TN|37769
-w399561460|Rocky Top United Methodist Church|36.2180|-84.1536|methodist|220 4th Street|Rocky Top|TN|37769
-w425694734|LaFollette Church of God|36.3543|-84.1525|pentecostal|1906 Jacksboro Pike|La Follette|TN|37766
+w399344347|Clear Branch Baptist Church|36.2073|-84.1407|baptist|1030 New Clear Branch Road|Rocky Top|TN|37769|(865) 426-2261|https://clearbranchbaptisttn.org/
+w399561434|Covenant Life International Church|36.2202|-84.1553||227 Church Avenue|Rocky Top|TN|37769|(865) 426-4448|http://www.covenantlife.biz
+w399561449|Main Street Baptist Church|36.2186|-84.1541|baptist|215 4th Street|Rocky Top|TN|37769|(865) 426-2184|http://msbcrt.org
+w399561460|Rocky Top United Methodist Church|36.2180|-84.1536|methodist|220 4th Street|Rocky Top|TN|37769|(865) 426-6189
+w425694734|LaFollette Church of God|36.3543|-84.1525|pentecostal|1906 Jacksboro Pike|La Follette|TN|37766|(423) 562-3500|http://www.lafchurchofgod.org/
 w425895553|Anchor of Hope Baptist Church|36.2219|-84.1580|baptist||Rocky Top|TN
 w425895562|Lake City Church of God|36.2220|-84.1585|pentecostal|106 Adkins Street|Rocky Top|TN
-w426803475|The Upper Room|36.2187|-84.1517||506 4th Street|Rocky Top|TN|37769
-w426825372|First Baptist Church|36.2243|-84.1587|baptist|210 Pearl Street|Rocky Top|TN
+w426803475|The Upper Room|36.2187|-84.1517||506 4th Street|Rocky Top|TN|37769|(865) 742-8723|http://www.theupperroom865.com/
+w426825372|First Baptist Church|36.2243|-84.1587|baptist|210 Pearl Street|Rocky Top|TN|37769|(865) 426-6103|http://lakecityfbc.org
 w430232089|Fraterville Baptist Church|36.1952|-84.1736|baptist||Rocky Top|TN
 w430242840|Westside Baptist Church|36.2202|-84.1600|baptist||Rocky Top|TN
 w430418829|Rocky Top Church of Christ|36.2392|-84.1619|churchofchrist|2827 Highway 116|Caryville|TN|37714
 w430418830|Rocky Top Worship Center|36.2346|-84.1585||160 Straight Way|Rocky Top|TN|||https://rtwc.org/
 w430669661|Shultz Hollow Baptist Church|36.1761|-84.1652|baptist|125 Shultz Hollow Lane|Clinton|TN|37716
 w431114023|New Hope Baptist Church|36.2199|-84.1461|baptist|940 Lovely Bluff Road|Rocky Top|TN
-w431114048|Island Ford Baptist Church|36.2201|-84.1174|baptist|515 Island Ford Road|Rocky Top|TN|37769
+w431114048|Island Ford Baptist Church|36.2201|-84.1174|baptist|515 Island Ford Road|Rocky Top|TN|37769|(865) 426-9997
 w431927177|New Beginning Baptist Church|36.2485|-84.1676|baptist|2455 Highway 116|Caryville|TN|37714
-w433828268|Red Ash Missionary Baptist Church|36.3107|-84.2347|baptist|5321 Old Hwy 63|Caryville|TN
-w433828271|World Harvester Church|36.2987|-84.2221||250 East Maple Street|Caryville|TN
+w433828268|Red Ash Missionary Baptist Church|36.3107|-84.2347|baptist|5321 Old Hwy 63|Caryville|TN|37714|(423) 562-0708|https://tennessee.all-usa.org/cawood-united-methodist-church-2
+w433828271|World Harvester Church|36.2987|-84.2221||250 East Maple Street|Caryville|TN|37714|(423) 562-9586
 w433828273|First Baptist of Caryville|36.2981|-84.2193|baptist||Caryville|TN
-w433828336|Caryville United Methodist Church|36.2990|-84.2209|methodist|180 Church Street|Caryville|TN|37714
-w434849292|Woodlake Baptist Church|36.3261|-84.1960|baptist|Myers Street|Jacksboro|TN
-w435124780|Jacksboro United Methodist Church|36.3315|-84.1822|methodist|108 Liberty Street|Jacksboro|TN
+w433828336|Caryville United Methodist Church|36.2990|-84.2209|methodist|180 Church Street|Caryville|TN|37714|(423) 562-3896|http://www.umc.org/
+w434849292|Woodlake Baptist Church|36.3261|-84.1960|baptist|Myers Street|Jacksboro|TN|37757|(423) 562-8245
+w435124780|Jacksboro United Methodist Church|36.3315|-84.1822|methodist|108 Liberty Street|Jacksboro|TN|37757|(423) 562-3896|https://www.holston.org/hosted-church/2692834/about
 w435311098|Jacksboro Church of Christ|36.3261|-84.1929|churchofchrist|1050 Main Street|Jacksboro|TN
-w436110779|Heritage Baptist Church|36.3484|-84.1545|baptist||LaFollette|TN
-w436110780|Hillcrest Baptist Church|36.3524|-84.1474|baptist|140 Claiborne Lane|LaFollette|TN
+w436110779|Heritage Baptist Church|36.3484|-84.1545|baptist|144 E Memorial Dr|LaFollette|TN|37757|(423) 562-8118|http://HBCJacksboro.com/
+w436110780|Hillcrest Baptist Church|36.3524|-84.1474|baptist|140 Claiborne Lane|LaFollette|TN|37766|(423) 562-6545|https://www.hillcrestbaptistchurch.net
 w437245001|Ridgeview Baptist Church|36.2610|-84.1607|baptist||Rocky Top|TN
-w437361656|Oak Grove Missionary Baptist Church|36.2520|-84.1440|baptist|2432 Oak Grove Road|Rocky Top|TN
+w437361656|Oak Grove Missionary Baptist Church|36.2520|-84.1440|baptist|2432 Oak Grove Road|Rocky Top|TN|37769|(865) 426-7715
 w438195189|Friendly Welcome Baptist Church|36.0890|-84.2808|baptist|220 Half Moon Road|Oak Ridge|TN
-w438195199|Mineral Spring Baptist Church|36.0458|-84.3223|baptist|648 Walden Avenue|Oliver Springs|TN
+w438195199|Mineral Spring Baptist Church|36.0458|-84.3223|baptist|648 Walden Avenue|Oliver Springs|TN|37840
 w438195208|Laurel Grove Missionary Baptist Church|36.1168|-84.2361|baptist||Oak Ridge|TN
-w442580806|Emmanuel Community Baptist Church|36.1874|-84.1472|baptist|Leinart Lane|Rocky Top|TN
+w442580806|Emmanuel Community Baptist Church|36.1874|-84.1472|baptist|Leinart Lane|Rocky Top|TN|37769|(865) 227-7808
 w442580811|Lighthouse Church of God|36.1847|-84.1347|pentecostal|344 New Clear Branch Road|Rocky Top|TN
 w446231853|Community Baptist Church|36.1549|-84.1317|baptist||Clinton|TN
-w446231855|Blowing Springs Baptist Church|36.1358|-84.1476|baptist||Clinton|TN
-w501981181|Clinton First Baptist Church|36.1017|-84.1321|baptist|225 North Main Street|Clinton|TN|37716
-w503008808|Clinton Church of Christ|36.1078|-84.1319|churchofchrist|500 North Main Street|Clinton|TN|37716
-w503699570|The Wesleyan Church|36.1121|-84.1249|methodist|821 Fowler Street|Clinton|TN|37716||https://www.clintonfirstwesleyan.com/||w
-w503699571|Milestone Church|36.1126|-84.1241|baptist|901 Fowler Street|Clinton|TN|37716||https://www.antiochclinton.org/
-w503755627|Second Baptist Church|36.1258|-84.1220|baptist|777 Public Safety Lane|Clinton|TN|37716||https://www.secondbaptistchurch.org/||w
+w446231855|Blowing Springs Baptist Church|36.1358|-84.1476|baptist|119 Blowing Springs Ln|Clinton|TN|37716|(865) 457-5052
+w501981181|Clinton First Baptist Church|36.1017|-84.1321|baptist|225 North Main Street|Clinton|TN|37716|(865) 457-9353|http://www.fbclinton.org
+w503008808|Clinton Church of Christ|36.1078|-84.1319|churchofchrist|500 North Main Street|Clinton|TN|37716|(865) 457-0803|http://www.clintonchurch.com/
+w503699570|The Wesleyan Church|36.1121|-84.1249|methodist|821 Fowler Street|Clinton|TN|37716|(865) 457-9558|https://www.clintonfirstwesleyan.com/||w
+w503699571|Milestone Church|36.1126|-84.1241|baptist|901 Fowler Street|Clinton|TN|37716|(865) 457-4822|https://www.antiochclinton.org/
+w503755627|Second Baptist Church|36.1258|-84.1220|baptist|777 Public Safety Lane|Clinton|TN|37716|(865) 457-2046|https://www.secondbaptistchurch.org/||w
 w505220064|New Hope|36.5911|-84.1266||575 N Main St|Jellico|KY|37762
-w509432812|St Therese Catholic Church|36.0896|-84.1480|catholic|701 South Charles G Seivers Boulevard|Clinton|TN|37716||https://www.saintthereseclinton.org/
-w509432870|Clinton Church of God|36.0882|-84.1524|pentecostal|635 Hillcrest Street|Clinton|TN|37716
-w509888729|Mt. Sinai Baptist Church|36.1014|-84.1420|baptist|420 Jarnigan Street|Clinton|TN|37716
-w509888746|Asbury United Methodist Church|36.1024|-84.1392|methodist|405 West Broad Street|Clinton|TN|37716
-w510301083|Mount Olive Baptist Church|36.0824|-84.1328|baptist|202 Hiway Drive|Clinton|TN|37716
+w509432812|St Therese Catholic Church|36.0896|-84.1480|catholic|701 South Charles G Seivers Boulevard|Clinton|TN|37716|(865) 457-4073|https://www.saintthereseclinton.org/
+w509432870|Clinton Church of God|36.0882|-84.1524|pentecostal|635 Hillcrest Street|Clinton|TN|37716|(865) 457-2220|http://www.clintoncog.com/
+w509888729|Mt. Sinai Baptist Church|36.1014|-84.1420|baptist|420 Jarnigan Street|Clinton|TN|37716|(865) 457-3018|http://www.mtsinai.homestead.com
+w509888746|Asbury United Methodist Church|36.1024|-84.1392|methodist|405 West Broad Street|Clinton|TN|37716|(865) 463-2251|http://www.umc.org
+w510301083|Mount Olive Baptist Church|36.0824|-84.1328|baptist|202 Hiway Drive|Clinton|TN|37716|(865) 264-2018
 w510327293|Gateway Community Church|36.0780|-84.1325|nondenom|726 Clinch Avenue|Clinton|TN|37716
-w510333896|Sword Deaf Baptist Church|36.0764|-84.1351|baptist|250 Hiway Drive|Clinton|TN|37716
-w515114466|Beech Park Baptist Church|36.0215|-84.3148|baptist|1085 East Tri County Boulevard|Oliver Springs|TN|37840
-w555603384|Pleasant View Baptist Church|36.1058|-84.1773|baptist||Clinton|TN
-w556810555|First Cumberland Presbyterian Church|36.0196|-84.2429|presbyterian|127 Lafayette Drive|Oak Ridge|TN|37830
-w556840402|First Presbyterian Church|36.0209|-84.2454|presbyterian|1051 Oak Ridge Turnpike|Oak Ridge|TN|37831||https://www.fpcor.org/
-w596575514|Woodland Park Baptist Church|36.0080|-84.2479|baptist||Oak Ridge|TN
-w628901850|Shiner Church of Christ|36.8347|-84.2098|churchofchrist||Williamsburg|KY
-w629137477|First United Methodist Church|36.7387|-84.1595|methodist||Williamsburg|KY
-w629147226|New Zion Baptist Church|36.7556|-84.1568|baptist||Williamsburg|KY
-w629148193|Cornerstone Community Church|36.7406|-84.1600|nondenom||Williamsburg|KY
-w662800032|St. Anne Orthodox Church|36.0331|-84.2271|orthodox|560 Oak Ridge Turnpike|Oak Ridge|TN|37830||https://www.stanneorthodoxchurch.com/|Su 09:30
-w664928923|First Church of the Nazerene|36.4374|-84.9283|nazarene||Jamestown|TN
-w664928944|Jamestown First Baptist Church|36.4279|-84.9294|baptist|306 East Central Avenue|Jamestown|TN|38556|||Su 11:00,18:00; We 18:00
-w664937839|Jamestown First United Methodist Church|36.4302|-84.9312|methodist||Jamestown|TN
-w698533243|Wayne County First Baptist Church|36.8619|-84.8346|baptist|2124 E highway 90|Monticello|KY|42633
-w806959685|Sunbright United Methodist Church|36.2426|-84.6708|methodist|7911 Morgan County Highway|Sunbright|TN|37872
-w844008058|Huntsville First Baptist Church|36.4113|-84.4875|baptist||Huntsville|TN
-w844008060|First Presbyterian Church|36.4091|-84.4924|presbyterian|185 Woodland Place|Huntsville|TN|37756||https://www.firstpreshuntsville.org/
-w844008069|White Rock Church|36.4131|-84.4942|||Huntsville|TN
-w844012211|Church of Christ|36.5016|-84.5142|churchofchrist||Oneida|TN
+w510333896|Sword Deaf Baptist Church|36.0764|-84.1351|baptist|250 Hiway Drive|Clinton|TN|37716|(865) 264-5073|https://give.tithe.ly/
+w515114466|Beech Park Baptist Church|36.0215|-84.3148|baptist|1085 East Tri County Boulevard|Oliver Springs|TN|37840|(865) 435-0045|http://www.beechparkchurch.com/
+w555603384|Pleasant View Baptist Church|36.1058|-84.1773|baptist|292 Pleasant View Loop|Clinton|TN|37716|(865) 457-3680
+w556810555|First Cumberland Presbyterian Church|36.0196|-84.2429|presbyterian|127 Lafayette Drive|Oak Ridge|TN|37830|(865) 483-8433|http://1stcpc.org/
+w556840402|First Presbyterian Church|36.0209|-84.2454|presbyterian|1051 Oak Ridge Turnpike|Oak Ridge|TN|37831|(865) 483-1318|https://www.fpcor.org/
+w596575514|Woodland Park Baptist Church|36.0080|-84.2479|baptist|228 Manhattan Ave|Oak Ridge|TN|37830|(865) 483-9469|https://www.clintonbaptists.org/associated-churches.html
+w628901850|Shiner Church of Christ|36.8347|-84.2098|churchofchrist|462 Shiner Church Rd|Williamsburg|KY|40769|(606) 528-8142|http://www.shinerchurch.com/
+w629137477|First United Methodist Church|36.7387|-84.1595|methodist|345 S 5th St|Williamsburg|KY|40769|(606) 549-2564|http://www.williamsburgumc.org
+w629147226|New Zion Baptist Church|36.7556|-84.1568|baptist|880 S US-25W|Williamsburg|KY|40769|(606) 549-5060|http://www.nzbcky.org/
+w629148193|Cornerstone Community Church|36.7406|-84.1600|nondenom|219 S 5th St|Williamsburg|KY|40769|(606) 549-3312|http://ccchurchky.com/
+w662800032|St. Anne Orthodox Church|36.0331|-84.2271|orthodox|560 Oak Ridge Turnpike|Oak Ridge|TN|37830|(865) 482-0088|https://www.stanneorthodoxchurch.com/|Su 09:30
+w664928923|First Church of the Nazerene|36.4374|-84.9283|nazarene|100 Holt Spur Dr|Jamestown|TN|38556|(931) 879-1801|http://www.nazarene.org/
+w664928944|Jamestown First Baptist Church|36.4279|-84.9294|baptist|306 East Central Avenue|Jamestown|TN|38556|(931) 879-8412|https://fbcjamestown.org/|Su 11:00,18:00; We 18:00
+w664937839|Jamestown First United Methodist Church|36.4302|-84.9312|methodist|102 E Church St|Jamestown|TN|38556|(931) 879-7816
+w698533243|Wayne County First Baptist Church|36.8619|-84.8346|baptist|2124 E highway 90|Monticello|KY|42633|(606) 348-8225|https://www.mfbc.church
+w806959685|Sunbright United Methodist Church|36.2426|-84.6708|methodist|7911 Morgan County Highway|Sunbright|TN|37872|(423) 628-5120|https://www.holston.org/clergy-detail/2693509
+w844008058|Huntsville First Baptist Church|36.4113|-84.4875|baptist|3281 Baker Hwy|Huntsville|TN|37756|(423) 663-2320|http://fbchuntsvilletn.com/
+w844008060|First Presbyterian Church|36.4091|-84.4924|presbyterian|185 Woodland Place|Huntsville|TN|37756|(423) 663-3456|https://www.firstpreshuntsville.org/
+w844008069|White Rock Church|36.4131|-84.4942|baptist|2703 Baker Hwy|Huntsville|TN|37756|(423) 663-2829|http://whiterockonline.org
+w844012211|Church of Christ|36.5016|-84.5142|churchofchrist|100 S Cross St|Oneida|TN|37841|(423) 569-4456|http://www.church-of-christ.org
 w844012212|Outreach Church|36.5007|-84.5152|||Oneida|TN
-w844012215|Oneida First Baptist Church|36.5004|-84.5124|baptist||Oneida|TN
-w862076605|Faith Missionary Baptist Church|36.1214|-84.6551|baptist|109 Pemberton Street|Lancing|TN|37770|(423) 346-1866
-w862076606|Lancing Presbyterian Church|36.1206|-84.6560|presbyterian|204 Shady Grove Road|Lancing|TN|37770||https://lancingpresbyterian.wordpress.com/|Su 09:45
+w844012215|Oneida First Baptist Church|36.5004|-84.5124|baptist|201 N Main St|Oneida|TN|37841|(423) 569-8978|http://www.fbconeida.com
+w862076605|Faith Missionary Baptist Church|36.1214|-84.6551|baptist|109 Pemberton Street|Lancing|TN|37770|(423) 346-1866|http://www.faithmissionarybaptist.com/
+w862076606|Lancing Presbyterian Church|36.1206|-84.6560|presbyterian|204 Shady Grove Road|Lancing|TN|37770|(423) 346-3058|https://lancingpresbyterian.wordpress.com/|Su 09:45
 w888660628|Saint Christopher Catholic Church|36.4421|-84.9284|catholic|160 Holt Spur Drive|Jamestown|TN|38556|(931) 879-4146|http://www.saintchristopherjamestown.com/
-w957014020|Mossy Grove Baptist Church|36.0406|-84.5206|baptist|347 Mossy Grove Road|Harriman|TN|37748||https://mossygrovebc.com/
-w957018430|Pleasant Grove Baptist Church|36.0256|-84.4286|baptist||Oak Ridge|TN
-w962771825|Oak Grove Church|36.1326|-84.6907||1922 Nashville Highway|Lancing|TN|37770
-w963226344|Oak Grove Church|36.9401|-84.8190|baptist||Monticello|KY
+w957014020|Mossy Grove Baptist Church|36.0406|-84.5206|baptist|347 Mossy Grove Road|Harriman|TN|37748|(423) 346-6311|https://mossygrovebc.com/
+w957018430|Pleasant Grove Baptist Church|36.0256|-84.4286|baptist|735 Coal Hill Rd|Oak Ridge|TN|37748|(865) 435-6167|http://www.pleasantgrovebaptist.net
+w962771825|Oak Grove Church|36.1326|-84.6907||1922 Nashville Highway|Lancing|TN|37770|(423) 346-7283|https://www.ogclancing.com/
+w963226344|Oak Grove Church|36.9401|-84.8190|baptist|6520 KY-1275|Monticello|KY|42633|(606) 348-0799|https://www.consumerreports.org/cro/index.htm

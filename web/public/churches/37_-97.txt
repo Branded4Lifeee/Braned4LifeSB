@@ -1,64 +1,142 @@
 n10170204287|St John's Catholic Church|37.9782|-96.1593|catholic||Eureka|KS
-n10170204288|Hamilton Community Fellowship|37.9790|-96.1607|baptist||Eureka|KS
-n14007038043|Grandview United Methodist Church|37.3603|-96.9515|methodist||Winfield|KS
-n14041984620|Hamilton United Methodist|37.9803|-96.1613|methodist||Eureka|KS
+n10170204288|Hamilton Community Fellowship|37.9790|-96.1607|baptist|212 Main St|Eureka|KS|66853|(620) 678-3829
+n14007038043|Grandview United Methodist Church|37.3603|-96.9515|methodist|9044 111th Rd|Winfield|KS|67156|(620) 221-1157|http://www.umcgrandview.com/
+n14041984620|Hamilton United Methodist|37.9803|-96.1613|methodist|201 2nd St|Eureka|KS|66853|(620) 678-3672
 n14246212763|On This Rock Church|37.8258|-96.2944|nondenom||Eureka|KS
-n14331246366|Seventh day Adventist Church|37.8183|-96.2738|adventist||Eureka|KS
-n14471820858|Hope Covenant Church|37.8486|-96.8475|||El Dorado|KS
-n2102207969|First Christian Church|37.6919|-96.9784|disciples||Augusta|KS|||https://www.augustafcc.org/
-n358623052|Grandview Church|37.0131|-96.9861|||Arkansas City|KS
+n14331246366|Seventh day Adventist Church|37.8183|-96.2738|adventist|1710 E River St|Eureka|KS|67045|(620) 583-7523|https://eurekaks.adventistchurch.org
+n14471820858|Hope Covenant Church|37.8486|-96.8475||2585 N Debra Dr|El Dorado|KS|67042|(316) 322-7352|http://www.hopecovenant.church/
+n2102207969|First Christian Church|37.6919|-96.9784|disciples|1600 State St|Augusta|KS|67010|(316) 775-6317|https://www.augustafcc.org/
+n358623052|Grandview Church|37.0131|-96.9861|methodist|9938 322nd Rd|Arkansas City|KS|67005
 n358623105|Pleasant Valley Church|37.0778|-96.9323|||Parkerfield|KS
-n358623116|Hicks Chapel|37.0684|-96.6809|||Dexter|KS
+n358623116|Hicks Chapel|37.0684|-96.6809||26802 282nd Rd|Dexter|KS|67038|(620) 876-7323
 n358624065|Belknap Church|37.2556|-96.3444|||Moline|KS
 n358624156|Prairie View Church|37.4475|-96.8609|||Atlanta|KS
 n358624161|Timber Creek Church|37.4528|-96.6792|||Atlanta|KS
 n358628253|Chelsea Church|37.9189|-96.7770|||Chelsea|KS
 n358628262|Upper Fall River Church|37.8980|-96.3980|lutheran||Eureka|KS
-n358628413|Fairview Church|37.8547|-96.9868|||Towanda|KS
-n358628481|Hope Church|37.8315|-96.2947|pentecostal||Eureka|KS
-n358628906|Cumberland Church|37.5964|-96.9445|||Augusta|KS
-n358628909|Webster Church|37.6211|-96.8809|||Augusta|KS
+n358628413|Fairview Church|37.8547|-96.9868|baptist|7982 NW 20th St|Towanda|KS|67144|(620) 752-3723|https://www.ourchurch.com/create-free-church-website
+n358628481|Hope Church|37.8315|-96.2947|pentecostal|1201 N Main St|Eureka|KS|67045|(316) 684-4006|http://hopekansas.church/
+n358628906|Cumberland Church|37.5964|-96.9445|nondenom|5476 SW 157th Terrace|Augusta|KS|67039|(316) 775-6803|http://www.cumberlandbiblechurch.org/
+n358628909|Webster Church|37.6211|-96.8809||2011 SW 140th St|Augusta|KS|67010
 n358628910|Bloomington Church|37.5784|-96.8525|||Leon|KS
 n358639387|Antioch Baptist Church|37.8272|-96.8417|baptist||El Dorado|KS
 n358639389|Calvary Tabernacle First United Pentecostal Church|37.8078|-96.8664|pentecostal||El Dorado|KS
 n358639393|Church of Christ|37.8122|-96.8627|churchofchrist||El Dorado|KS
 n358639396|Church of God in Prophecy|37.8036|-96.8670|pentecostal||El Dorado|KS
-n358639398|Church of the Nazarene|37.8192|-96.8550|nazarene||El Dorado|KS
-n358639406|First Methodist Church|37.8172|-96.8550|methodist||El Dorado|KS
-n358639409|First Southern Baptist Church|37.8186|-96.8756|baptist||El Dorado|KS
+n358639398|Church of the Nazarene|37.8192|-96.8550|nazarene|202 N Taylor St|El Dorado|KS|67042|(316) 321-1313|http://www.nazarene.org
+n358639406|First Methodist Church|37.8172|-96.8550|methodist|421 W Central Ave|El Dorado|KS|67042|(316) 321-6220|http://www.FirstUMCElDorado.org/
+n358639409|First Southern Baptist Church|37.8186|-96.8756|baptist|200 Oil Hill Rd|El Dorado|KS|67042|(316) 321-3465|http://www.fsbceldorado.com/
 n358639413|Four Square Gospel Church|37.8161|-96.8486|||El Dorado|KS
 n358639422|Living Water Chapel|37.8153|-96.8634|||El Dorado|KS
-n358639427|Park Avenue Baptist Church|37.8078|-96.8706|baptist||El Dorado|KS
-n358639430|Pentecostal Lighthouse Church|37.8264|-96.8417|pentecostal||El Dorado|KS
-n358639433|Riverside Church of God in Christ|37.8281|-96.8415|pentecostal||El Dorado|KS
-n358639438|Saint Johns Catholic Church|37.8203|-96.8570|catholic||El Dorado|KS
+n358639427|Park Avenue Baptist Church|37.8078|-96.8706|baptist|PO Box 164|El Dorado|KS|67042|(316) 321-5858|http://www.PABaptistchurch.org/
+n358639430|Pentecostal Lighthouse Church|37.8264|-96.8417|pentecostal||El Dorado|KS||(316) 321-6709|http://www.pentecostallighthouse.net
+n358639433|Riverside Church of God in Christ|37.8281|-96.8415|pentecostal|937 Oak St|El Dorado|KS|67042|(316) 691-1965|https://cash.app/$RiversideCOGICKansas
+n358639438|Saint Johns Catholic Church|37.8203|-96.8570|catholic|302 N Denver St|El Dorado|KS|67042|(316) 321-4796|https://stjohneldorado.com/
 n358639440|Second Baptist Church|37.8231|-96.8523|baptist||El Dorado|KS
 n358639448|Summit Wesleyan Church|37.8109|-96.8634|methodist||El Dorado|KS
-n358639450|Temple Baptist Church|37.8097|-96.8670|baptist||El Dorado|KS
-n358639456|Trinity United Methodist Church|37.8217|-96.8731|methodist||El Dorado|KS
+n358639450|Temple Baptist Church|37.8097|-96.8670|baptist|925 Douglas Rd|El Dorado|KS|67042|(316) 321-3803|http://www.templebaptisteldorado.org
+n358639456|Trinity United Methodist Church|37.8217|-96.8731|methodist|430 N Eunice St|El Dorado|KS|67042|(316) 321-4235|http://eldoradotrinityumc.com/
 n358642044|Bethel Chapel|37.2806|-96.3997|||Grenola|KS
-n358642944|Bible Baptist Church|37.8300|-96.2932|baptist||Eureka|KS
-n358642947|Christ Lutheran Church|37.8220|-96.2931|lutheran||Eureka|KS
+n358642944|Bible Baptist Church|37.8300|-96.2932|baptist|120 E 11th St|Eureka|KS|67045|(316) 518-0218
+n358642947|Christ Lutheran Church|37.8220|-96.2931|lutheran|315 N Elm St|Eureka|KS|67045|(620) 583-5726|http://christlutheraneureka.org/
 n358642949|Eureka Church of Christ|37.8173|-96.2944|churchofchrist||Eureka|KS
-n358642952|First Baptist Church|37.8235|-96.2930|baptist||Eureka|KS
-n358642957|Jefferson Street Baptist Church|37.8167|-96.2794|baptist||Eureka|KS
-n358642964|First United Methodist Church|37.8239|-96.2944|methodist||Eureka|KS
-n358642966|Sacred Heart Church|37.8240|-96.2924|catholic||Eureka|KS
+n358642952|First Baptist Church|37.8235|-96.2930|baptist|116 E 5th St|Eureka|KS|67045|(620) 583-5263|http://www.firstbaptisteureka.org
+n358642957|Jefferson Street Baptist Church|37.8167|-96.2794|baptist|300 S Jefferson St|Eureka|KS|67045|(620) 583-6062|https://www.youtube.com/@JSBCEureka/streams
+n358642964|First United Methodist Church|37.8239|-96.2944|methodist|521 N Main St|Eureka|KS|67045|(620) 583-5663|http://www.1stumceureka.com/
+n358642966|Sacred Heart Church|37.8240|-96.2924|catholic|514 N Elm St|Eureka|KS|67045|(620) 583-7100|https://greenwoodcountycatholicchurches.org/
+o101438570836386|New Hope Church|37.1012|-96.5033||101 Donelson Ave|Cedar Vale|KS|67024|(620) 206-0137|http://newhopechurchcv.com/
+o10490325517679|Second Baptist Church|37.2437|-96.9875|baptist|818 E 6th Ave|Winfield|KS|67156|(620) 221-7137
+o110337281776299|Flint Hills Assembly of God|37.4635|-96.2538|pentecostal|1217 KS-99|Howard|KS|67349|(620) 374-2823|https://www.flinthillsaog.com/
+o111062521886996|Church of Nazarene|37.6774|-96.9799|nazarene|117 W 6th Ave|Augusta|KS|67010|(316) 775-7655|http://www.augustanaz.com/
+o112058322608613|River of Life Ministries|37.8976|-96.9334||5066 NW 50th St|El Dorado|KS|67042|(316) 323-2572
+o115185408533753|Freedom Church|37.7383|-96.9725||7070 SW 60th St|Augusta|KS|67010|(316) 775-6100|http://www.freedomchurchks.com/
+o120688173901638|Moline United Methodist Church|37.3634|-96.3013|methodist|300 Plum St|Moline|KS|67353|(620) 960-6668|http://www.umc.org/
+o121037415504072|Augusta Church of Christ|37.7192|-96.9706|churchofchrist|3500 Ohio St|Augusta|KS|67010|(316) 775-6046|http://www.churchofchristaugustaks.org/
+o122309949377408|Greater Works Full Gospel Church|37.6883|-96.7816|pentecostal|101 N Main St|Leon|KS|67074
+o131210481740375|Cornerstone Bible Fellowship|37.2431|-96.9514|nondenom|3725 E 9th Ave|Winfield|KS|67156|(620) 221-2722|http://www.winfieldcbf.org/
+o133051101203730|Iglesia Bautista Luz de Esperanza|37.2414|-96.9716|baptist|1922 Central Ave|Winfield|KS|67156|(316) 665-0991||||es
+o133176282911491|El Dorado Equipping Ministry|37.8098|-96.7902||1035 SE Bluestem Rd|El Dorado|KS|67042
+o136492282205301|Severy Baptist Church|37.6198|-96.2283|baptist|201 S Greenwood Ave|Severy|KS|67137|(620) 736-2901|http://calvarybaptistchurch.com/about-calvary
+o137030926968588|St Mary's Catholic Church|37.3641|-96.3027|catholic|320 N Main St|Moline|KS|67353|(620) 647-3577
+o14074856912954|First Baptist Church|37.8028|-96.9931|baptist|529 N 11th St|Towanda|KS|67144|(316) 541-2382|http://www.fbctowanda.com/
+o142045921192867|Church of American Christianity International|37.1288|-96.1861||113 E Elm St|Sedan|KS|67361|(620) 216-0742|http://www.cacichurch.org
+o142130990808805|Christian Church of Beaumont|37.6586|-96.5331||11451 SE Main St|Beaumont|KS|67012|(316) 633-6563
+o147836717489731|First Baptist Church of Howard|37.4699|-96.2609|baptist|145 N Cedar St|Howard|KS|67349|(316) 243-3155|http://fbchoward.org/
+o148072162271121|Fall River Kansas United Methodist Church|37.6106|-96.0294|methodist|225 Traders Ave|Fall River|KS|67047||https://www.greatplainsumc.org/
+o148221680358028|Neal Evangelical Free Church|37.8368|-96.0793||1595 AA40 Rd|Neal|KS|66863|(620) 637-2323
+o149460126900146|First Baptist Church|37.2385|-96.9954|baptist|200 E 11th Ave|Winfield|KS|67156|(620) 221-4680|http://www.winfieldfbc.com
+o150520055100722|Grenola United Methodist Church|37.3499|-96.4517|methodist|112 N Elm St|Grenola|KS|67346|(620) 358-3401|https://grenolaumc.podbean.com/
+o150850604222341|United Methodist Church|37.3180|-96.7526|methodist|118 E 6th St|Burden|KS|67019|(620) 438-2357|http://evansvilleumc.org/
+o151196253185117|Feast of Life Church of God|37.8189|-96.8512|pentecostal|201 N Gordy St|El Dorado|KS|67042|(316) 321-9500
+o1533255672894|St James Catholic Church|37.7021|-96.9655|catholic|1012 E Belmont Ave|Augusta|KS|67010|(316) 775-2155|http://stjamescatholicchurch.org/
+o161412898380714|HighPointe Church|37.8153|-96.8620||921 W Ash Ave|El Dorado|KS|67042|(316) 322-5398|https://www.youtube.com/@highpointechurchks
+o163757840482023|GracePointe Assembly of God|37.2428|-96.9870|pentecostal|902 E 7th Ave|Winfield|KS|67156|(620) 221-1064|http://www.GracePointeRangers.org/
+o166109673736647|First Assembly Of God Church|37.7225|-96.9701|pentecostal|3626 Ohio St|Augusta|KS|67010|(316) 775-2470|http://www.mlfirstassembly.com
+o167114457921881|DeGraff Community Church|37.9808|-96.8621|nondenom|1145 NW 108th St|Burns|KS|66840|(316) 323-4134
+o16795225302906|First Christian Church|37.2441|-96.7247|disciples|9th|Winfield|KS|67156
+o171410402447795|Graber Ministries|37.8180|-96.8627||115 N High St|El Dorado|KS|67042
+o175123487372025|Severy Church of the Nazarene|37.6238|-96.2282|nazarene|224 N Greenwood Ave|Severy|KS|67137|(620) 736-2342|http://www.nazarene.org/
+o17690451683448|Caney River Cowboy Church|37.1067|-96.4999||802 Cedar St|Cedar Vale|KS|67024
+o177203135567892|Haverhill Christian Church|37.6751|-96.8831||10275 SW Haverhill Rd|Augusta|KS|67010|(316) 775-7024|https://www.youtube.com/@HaverhillChurch
+o180068554951387|GRACE on the ROCK|37.1234|-96.1871||401 S Chautauqua St|Sedan|KS|67361|(620) 803-9000|https://linktr.ee/graceontherockchurch
+o181593176381658|Family Worship Center|37.8115|-96.8588||701 S Atchison St|El Dorado|KS|67042|(316) 321-3127|http://fwceldorado.com/
+o187093431839097|Howard United Methodist Church|37.4689|-96.2542|methodist|815 E Randolph St|Howard|KS|67349|(620) 374-2261|http://www.umc.org
+o188700616211434|Connect Church|37.8148|-96.8502||323 S Main St|El Dorado|KS|67042
+o189958157995121|Holy Name Catholic Church|37.2416|-96.9924|catholic|412 E 8th Ave|Winfield|KS|67156|(620) 221-3610|http://www.holynamewinfield.org/
+o190373300453628|FBCAY|37.6906|-96.9794|baptist|1501 N State St|Augusta|KS|67010|(316) 775-5466|http://www.fbcaugustaks.org/
+o191691080092148|Severy United Methodist Church|37.6218|-96.2279|methodist|104 N Rd|Severy|KS|67137
+o193883166328453|Winfield First Presbyterian Church|37.2380|-96.9961|presbyterian|1101 Millington St|Winfield|KS|67156|(620) 221-4500|http://firstpreswinfield.com/
+o194015682526472|Three Wooden Crosses Cowboy Church|37.6807|-96.9367||5118 SW 100th St|Augusta|KS|67010|(316) 258-3734|http://www.3wc-ks.com
+o195062904544015|Sedan United Methodist Church|37.1291|-96.1865|methodist|302 N Chautauqua St|Sedan|KS|67361|(620) 725-5182|http://www.umc.org/
+o201083597878972|McIntosh Christian Church|37.7186|-96.6687||Corner of Avenue E and 7th Street|McIntosh|FL|32664
+o202561737603878|Baptist Church|37.3180|-96.6644|baptist|616 Pearl St|Cambridge|KS|67023|(620) 467-2942
+o205266679334423|Sedan Assembly of God|37.1302|-96.1791|pentecostal|621 E Walnut St|Sedan|KS|67361|(620) 725-3265
+o214504151291943|Christ Lutheran Church|37.6904|-96.9758|lutheran|1500 Cron St|Augusta|KS|67010|(316) 775-7301|http://christlutheranaugusta.org
+o214959403830421|Faith Ignited Church|37.2403|-96.9744||904 Alexander St|Winfield|KS|67156|(620) 301-1089|https://www.faithignitedchurch.org/
+o21898470135806|Community Crossroads Church|37.6801|-96.9787||720 State St|Augusta|KS|67010|(316) 775-6458|http://www.communitycrossroads.church
+o218986370125969|First Baptist Church|37.3161|-96.7561|baptist|423 Elm St|Burden|KS|67019|(620) 438-2563|http://www.fbcburden.com/
+o221238863577198|First Baptist Church|37.3790|-96.0811|baptist|405 Kansas|Longton|KS|67352|(620) 642-6811|http://www.abc-usa.org
+o223614056488756|New Life Tabernacle|37.6868|-96.9798||1200 Henry St|Augusta|KS|67010|(316) 775-1354|http://www.nltaugusta.org
+o232549942004466|Dexter Christian Church|37.1774|-96.7166||202 S Maple St|Dexter|KS|67038|(620) 876-5683|http://www.dexterdoc.org
+o239681363163235|First United Methodist Church|37.7025|-96.9703|methodist|2420 Ohio St|Augusta|KS|67010|(316) 775-1116|http://www.augustaumc.com/
+o240212918393487|Ancient Path Ministries|37.8170|-96.8830||2401 W Central Ave|El Dorado|KS|67042
+o250575791213547|Chautauqua Southern Baptist Church|37.0240|-96.1761|baptist|104 S Main St|Chautauqua|KS|67334|(620) 725-3930|http://www.chautauquasbc.com/
+o254224112751641|Abundant Life Ministries|37.2386|-96.9981||1020 Manning St|Winfield|KS|67156|(620) 402-4335|https://www.youtube.com/@ALMKS.social
+o254653451018448|Church of Christ|37.1256|-96.1892|churchofchrist|208 S Spruce St|Sedan|KS|67361|(620) 725-3421|http://www.churches-of-christ.net
+o259936318143877|Assembly of God|37.1011|-96.5029|pentecostal|101 Donelson Ave|Cedar Vale|KS|67024|(620) 758-2801|http://www.ag.org
+o268927210189706|Harvest Christian Church|37.2397|-96.9968||912 Main St|Winfield|KS|67156|(806) 336-1791|http://harvestwinfield.com/
+o270996447292631|First Southern Baptist Church|37.6988|-96.9710|baptist|2206 Ohio St|Augusta|KS|67010|(316) 775-2231|http://www.augustafsbc.com/
+o271800488680435|Christian & Congregational Church|37.8210|-96.2931|ucc|117 E 3rd St|Eureka|KS|67045|(620) 583-6276|http://christian-congregationalchurch.com/
+o278891761970154|Christian Church|37.1281|-96.1866||204 N Chautauqua St|Sedan|KS|67361|(620) 725-3606|http://www.disciples.org/congregation/listing/first-christian-church-363/claim
+o279311735283559|Christian Community Church|37.3835|-96.0804|nondenom|203 Wyandotte|Longton|KS|67352|(620) 642-2095
+o33696342942130|Calvary Chapel of Elk Falls|37.3747|-96.1911|nondenom|804 Greenwood St|Elk Falls|KS|67345|(620) 642-2766
+o49526647154472|Community Worship Center|37.8144|-96.6276||11876 SE|Rosalia|KS|67042|(316) 323-5900
+o55912349366741|First Christian Church|37.2403|-96.9738|disciples|904 Alexander St|Winfield|KS|67156|(620) 221-1590|http://fccwinfield.org/
+o60608456569862|First Baptist Church of Cedar Vale Kansas|37.1055|-96.4975|baptist|418 Monroe St|Cedar Vale|KS|67024|(620) 758-2725|http://www.cvbaptist.com
+o70327054071722|Severy United Methodist Church|37.6223|-96.3079|methodist|104 N Rd|Severy|KS|67137
+o71951465780857|Real Life Church|37.6925|-96.8797||9110 SW Haverhill Rd|Augusta|KS|67010|(316) 321-1470|https://reallife.faith/
+o75769365818226|Cedar Vale Church of Christ|37.1067|-96.4981|churchofchrist|310 Mill St|Cedar Vale|KS|67024|(620) 758-2901|http://www.church-of-christ.org
+o80692324914014|Leon Christian Church|37.6897|-96.7798|methodist|300 N East St|Leon|KS|67074|(316) 745-3225|http://www.leonchristianchurch.org/
+o82931998262256|El Dorado Christian Fellowship|37.8134|-96.8600||501 S Topeka St|El Dorado|KS|67042|(316) 202-1280
+o86467679650385|Crossroads Community Church|37.1865|-96.9968|nondenom|9444 202nd Rd|Winfield|KS|67156|(620) 229-8464|http://www.crossroadscowley.com
+o88109504396220|Tisdale Methodist Church|37.2437|-96.8520|methodist|17507 US-160|Winfield|KS|67156|(620) 221-2607|http://www.tisdalechurch.org/
+o94659162117636|First United Methodist Church|37.2391|-96.9951|methodist|1000 Millington St|Winfield|KS|67156|(620) 221-2700|http://winfieldfumc.org
+o96418153442169|First Baptist Church|37.1288|-96.1867|baptist|220 N Chautauqua St|Sedan|KS|67361|(620) 725-5399|http://www.fbcsedan.com/
 w1090378515|Union Chapel|37.2282|-96.2087|||Sedan|KS
 w1132558460|Round Mound Church|37.1641|-96.3997|||Cedar Vale|KS
-w1158078663|Epiphany Episcopal Church|37.1288|-96.1899|episcopal|309 West Elm Street|Sedan|KS|67361
+w1158078663|Epiphany Episcopal Church|37.1288|-96.1899|episcopal|309 West Elm Street|Sedan|KS|67361|(620) 725-3701|http://epiphanysedan.org/
 w1202235118|Latham United Methodist Church|37.5375|-96.6423|methodist|236 North Cherry Street|Latham|KS|67072|(620) 965-3591|https://www.greatplainsumc.org/churchdetail/310476
 w1202235125|Latham Community Church|37.5364|-96.6413|nondenom|206 West Young Street|Latham|KS|67072
 w1219470420|Trinity Lutheran|37.2401|-96.9773|lutheran||Winfield|KS
-w1444034802|Trinity Episcopal Church|37.8159|-96.8541|episcopal|400 West Ash Avenue|El Dorado|KS|67042
-w1492233725|Grace Episcopal Church|37.2418|-96.9962|episcopal|715 Millington Street|Winfield|KS|67156
-w203048010|Grace Lutheran Church|37.8178|-96.8648|lutheran||El Dorado|KS
-w204883641|Grace United Methodist Church|37.2471|-96.9780|methodist|320 College Street|Winfield|KS|67156||https://gracewinfield.com/
+w1444034802|Trinity Episcopal Church|37.8159|-96.8541|episcopal|400 West Ash Avenue|El Dorado|KS|67042|(316) 321-6606|http://www.trinityeldorado.org/
+w1492233725|Grace Episcopal Church|37.2418|-96.9962|episcopal|715 Millington Street|Winfield|KS|67156|(620) 221-4252|http://winfieldepiscopal.org/%20%20%20Currently%20under%20construction%20(Summer%202023)
+w203048010|Grace Lutheran Church|37.8178|-96.8648|lutheran|1124 W Central Ave|El Dorado|KS|67042|(316) 321-2423|https://www.lcms.org/
+w204883641|Grace United Methodist Church|37.2471|-96.9780|methodist|320 College Street|Winfield|KS|67156|(620) 221-0618|https://gracewinfield.com/
 w205416114|Winfield Evangelical Free Church|37.2445|-96.9519|other|3725 East 9th Avenue|Winfield|KS|67156
-w205585352|Central Baptist Church|37.2407|-96.9707|baptist|904 Wheat Road|Winfield|KS|67156
-w205704832|Church of the Nazarene|37.2296|-96.9954|nazarene|1920 Pike Road|Winfield|KS|67156
+w205585352|Central Baptist Church|37.2407|-96.9707|baptist|904 Wheat Road|Winfield|KS|67156|(620) 221-2980|https://www.cbcwinfield.org/
+w205704832|Church of the Nazarene|37.2296|-96.9954|nazarene|1920 Pike Road|Winfield|KS|67156|(620) 221-2357|http://winfieldnaz.org/
 w205713426|Sure Foundation Fellowship|37.2365|-96.9955||1222 Millington Street|Winfield|KS|67156
-w205713431|Millington Street Baptist Church|37.2361|-96.9954|baptist|1304 Millington Street|Winfield|KS|67156
-w315705116|First Baptist Church|37.8170|-96.8534|baptist||El Dorado|KS
-w480051592|First United Presbyterian Church|37.8177|-96.8544|presbyterian||El Dorado|KS
-w480051593|First Christian Church|37.8179|-96.8530|disciples||El Dorado|KS
+w205713431|Millington Street Baptist Church|37.2361|-96.9954|baptist|1304 Millington Street|Winfield|KS|67156|(620) 221-4700|http://www.millingtonstreetbaptist.org/
+w315705116|First Baptist Church|37.8170|-96.8534|baptist|315 W Central Ave|El Dorado|KS|67042|(316) 321-3266|http://www.edfbc.com/
+w480051592|First United Presbyterian Church|37.8177|-96.8544|presbyterian|400 W Central Ave|El Dorado|KS|67042|(316) 321-3790
+w480051593|First Christian Church|37.8179|-96.8530|disciples|300 W Central Ave|El Dorado|KS|67042|(316) 321-4220|https://www.facebook.com/profile.php

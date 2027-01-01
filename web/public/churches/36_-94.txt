@@ -1,24 +1,24 @@
 n1179179758|First United Methodist Church|36.2363|-93.1205|methodist|1100 West Bower Avenue|Harrison|AR|72601|(870) 741-2351|https://www.fumcharrison.org/
-n12023298428|Grace Reformed Christian Church|36.2075|-93.0072|reformed|6911 US 62|Harrison|AR|72601||https://www.thereformedchurch.net/|Su 10:00,14:00
+n12023298428|Grace Reformed Christian Church|36.2075|-93.0072|reformed|6911 US 62|Harrison|AR|72601|(870) 280-9218|https://www.thereformedchurch.net/|Su 10:00,14:00
 n14015151784|Marshallesse Church|36.0876|-93.7358|||Huntsville|AR
 n14504845801|Bible Baptist Church|36.6668|-93.8759|baptist|10870 Farm Road 2182|Cassville|MO|65625|(417) 847-4871|https://cassvillebbc.org
-n1508337956|Calvary Full Gospel Church|36.7234|-93.1427|nondenom||Merriam Woods|MO|||https://calvaryforsyth.org/
-n2621707824|Branson Bible Church|36.6528|-93.2207|other|Branson Landing Boulevard|Branson|MO|65616
+n1508337956|Calvary Full Gospel Church|36.7234|-93.1427|nondenom|1281 Sundown Ln|Merriam Woods|MO|65653|(417) 243-0220|https://calvaryforsyth.org/
+n2621707824|Branson Bible Church|36.6528|-93.2207|other|Branson Landing Boulevard|Branson|MO|65616|(417) 334-3678|http://www.bransonbible.com/
 n2670907526|Calvary Baptist Church|36.6470|-93.2526|baptist|625 Truman Drive|Branson|MO|65616|(417) 336-3475|https://www.calvarybaptistofbranson.com/
 n2672357826|Shepherd of the Hills Episcopal Church|36.6452|-93.2322|episcopal|107 Walnut Lane|Branson|MO|65616|(417) 334-3968|http://www.shepherdofthehillsepiscopal.org/
-n2693916726|Friendly Baptist Church|36.6407|-93.3015|baptist|Kirkland Drive|Branson|MO|65616
+n2693916726|Friendly Baptist Church|36.6407|-93.3015|baptist|Kirkland Drive|Branson|MO|65616|(417) 338-5321|http://www.friendlybaptistbranson.com
 n2694299860|Faith Life Church (Moore Life Ministries)|36.6476|-93.2864||3701 West 76 Country Blvd|Branson|MO|65616|(417) 334-9233|http://www.flcbranson.org/flcindex.php
 n2697082098|Cross Roads Baptist Church|36.6703|-93.2355|baptist||Branson|MO
-n2697122101|Tri-Lakes Christian Church|36.6677|-93.2165|||Branson|MO
+n2697122101|Tri-Lakes Christian Church|36.6677|-93.2165||116 Pathway Rd|Branson|MO|65616|(417) 337-7770|http://thegrovebranson.com
 n3557295817|Harrison Seventh-day Adventist Church|36.2351|-93.1867|adventist|4877 Highway 392 West|Harrison|AR|72601|(870) 741-6799|https://harrison25.adventistchurchconnect.org/
 n358022977|Antioch Church|36.6995|-93.9133|||Cassville|MO
-n358023131|Arnhart Baptist Church|36.8051|-93.8785|baptist|8722 Farm Road 1100|Purdy|MO|65734
+n358023131|Arnhart Baptist Church|36.8051|-93.8785|baptist|8722 Farm Road 1100|Purdy|MO|65734|(417) 442-7115|http://www.arnhart.org/
 n358023420|Bald Knob Church|36.6031|-93.0188|||Branson|MO
-n358024194|Bethel Church|36.8653|-93.8699|||Monett|MO
-n358024998|Bowling Chapel|36.8556|-93.5946|||Crane|MO
-n358025433|Buck Prairie Church|36.9678|-93.6460|||Marionville|MO
-n358025880|Calvary Church|36.6981|-93.9585|||Exeter|MO
-n358025882|Calvary Church|36.9401|-93.9174|||Monett|MO
+n358024194|Bethel Church|36.8653|-93.8699|baptist|4274 Farm Rd 1107|Monett|MO|65708|(417) 235-5084
+n358024998|Bowling Chapel|36.8556|-93.5946|||Crane|MO|65656|(417) 723-9102
+n358025433|Buck Prairie Church|36.9678|-93.6460|baptist|20888 Lawrence 1230|Marionville|MO|65705|(417) 466-8651
+n358025880|Calvary Church|36.6981|-93.9585|baptist|6980 Farm Road 2165|Exeter|MO|65647|(417) 665-1295|http://calvarymo.com
+n358025882|Calvary Church|36.9401|-93.9174|nondenom||Monett|MO||(417) 669-7457|https://www.calvarychapel.com
 n358026366|Cave Springs Church|36.8484|-93.5030|||Galena|MO
 n358026979|Christian Union Church|36.8298|-93.4271|||Galena|MO
 n358027214|Clay Hill Church|36.8848|-93.7330|||Aurora|MO
@@ -29,9 +29,9 @@ n358029207|Ebenezer Church|36.9570|-93.8988|||Monett|MO
 n358029265|Eisenhour Church|36.8245|-93.3377|||Reeds Spring|MO
 n358031373|Gunter Church|36.7665|-93.8760|||Butterfield|MO
 n358032639|High Ridge Church|36.9231|-93.4005|||Hurley|MO
-n358033824|Keystone Church|36.7623|-93.3391|||Reeds Spring|MO
-n358034258|Liberty Church|36.9714|-93.8988|||Monett|MO
-n358034303|Liberty Union Church|36.8228|-93.7344|||Aurora|MO
+n358033824|Keystone Church|36.7623|-93.3391||2731 E State Highway 248|Reeds Spring|MO|65737|(417) 272-3466
+n358034258|Liberty Church|36.9714|-93.8988|methodist|Co Rd 1090|Monett|MO|65708|(417) 466-1215
+n358034303|Liberty Union Church|36.8228|-93.7344||7016 FR 1182|Aurora|MO|65605
 n358034603|Little White Church|36.9562|-93.3999|||Nixa|MO
 n358034666|Log Church|36.7584|-93.8627|||Butterfield|MO
 n358034816|Long View Church|36.7795|-93.9158|||Butterfield|MO
@@ -40,25 +40,25 @@ n358035226|Mars Hill Church|36.8748|-93.6291|||Crane|MO
 n358035385|McCarty Church|36.5384|-93.0274|||Branson|MO
 n358036410|Mount Joy Church|36.8028|-93.9680|||Purdy|MO
 n358036628|Mount Pisgah Church|36.8742|-93.9083|||Monett|MO
-n358036678|Mount Pleasant Church|36.7581|-93.9333|||Butterfield|MO
+n358036678|Mount Pleasant Church|36.7581|-93.9333||Farm Rd 2120|Butterfield|MO|65625
 n358037286|Mountain Home Church|36.8259|-93.5757|||McCord Bend|MO
-n358037946|New Liberty Church|36.9059|-93.8458|||Monett|MO
+n358037946|New Liberty Church|36.9059|-93.8458|methodist|11708 State Hwy Z|Monett|MO|65708|(417) 236-0978
 n358037990|New Salem Church|36.8456|-93.9244|||Purdy|MO
-n358038006|New Site Church|36.9015|-93.9560|||Monett|MO
+n358038006|New Site Church|36.9015|-93.9560|baptist|1925 Farm Rd 1060|Monett|MO|65708|(417) 235-6135|https://youtube.com/@newsitechurch
 n358038696|Ridgedale Church|36.5128|-93.2296|||Branson|MO
-n358038749|Osa Church|36.9092|-93.6296|||Crane|MO
+n358038749|Osa Church|36.9092|-93.6296||1110 State Hwy JJ|Crane|MO|65633
 n358038786|Oto Church|36.8737|-93.4446|||Galena|MO
 n358039300|Pierson Church|36.9662|-93.5741|||Marionville|MO
-n358039692|Pleasant View Church|36.9270|-93.3574|||Highlandville|MO
-n358040295|Riverdale Church|36.9870|-93.3024|||Nixa|MO
-n358040834|Saint Johns Church|36.8456|-93.9613|||Purdy|MO
+n358039692|Pleasant View Church|36.9270|-93.3574|baptist|242 Pleasant View Rd|Highlandville|MO|65669|(417) 844-0456
+n358040295|Riverdale Church|36.9870|-93.3024|baptist|549 W Riverdale Dr|Nixa|MO|65714|(417) 725-2458|http://www.sbc.net/search/search.asp
+n358040834|Saint Johns Church|36.8456|-93.9613|lutheran|5732 Farm Rd 1057|Purdy|MO|65734|(417) 442-3836|https://www.stjohnspurdy.com/location
 n358041802|Shiloah Church|36.7610|-93.7189|||Cassville|MO
-n358041825|Shiloh Church|36.9651|-93.5563|||Marionville|MO
-n358044269|Union Grove Church|36.9528|-93.6610|||Aurora|MO
-n358044323|Union Ridge Church|36.9787|-93.4113|||Clever|MO
+n358041825|Shiloh Church|36.9651|-93.5563|baptist|1094 Shiloh Church Rd|Marionville|MO|65705|(417) 522-5508|https://www.zeffy.com/en-US/donation-form/16ede3af-6308-4cff-b87e-3e28e3db0ca0
+n358044269|Union Grove Church|36.9528|-93.6610||21951 Lawrence 1222|Aurora|MO|65605
+n358044323|Union Ridge Church|36.9787|-93.4113|baptist|6049 State Highway M|Clever|MO|65631|(417) 743-2297
 n358044592|Victory Church|36.7831|-93.7727|||Cassville|MO
 n358044663|Vine Hill Church|36.8039|-93.6063|||McCord Bend|MO
-n358044864|Waldensian Church|36.8962|-93.9188|||Monett|MO
+n358044864|Waldensian Church|36.8962|-93.9188|presbyterian|2250 Farm Road 1080|Monett|MO|65708|(417) 235-3337|http://wpcmonett.com/
 n358045714|White Oak Church|36.9042|-93.6794|||Aurora|MO
 n358046174|Wright Chapel|36.9353|-93.4291|||Hurley|MO
 n358047102|Talmage Community Church|36.9606|-93.6824|nondenom||Aurora|MO
@@ -68,27 +68,27 @@ n358052510|Skyline Church|36.6087|-93.2972|||Branson|MO
 n358052512|Ozark Mountain Church|36.7289|-93.1771|||Merriam Woods|MO
 n358052525|Mount Branson Christian Church|36.6459|-93.1963|||Branson|MO
 n358052527|Evangelical Free Church|36.6409|-93.1855|||Branson|MO
-n358052528|Friendship Church|36.6323|-93.1749|||Kirbyville|MO
+n358052528|Friendship Church|36.6323|-93.1749|baptist|3196 State Hwy 76|Kirbyville|MO|65616|(417) 334-2303
 n358052680|Branson Hills Church|36.6869|-93.2185|||Branson|MO
 n358052705|Hill Crest Baptist Church|36.6228|-93.1913|baptist||Branson|MO
-n358052708|Cedar Valley Church|36.5770|-93.2413|||Branson|MO
+n358052708|Cedar Valley Church|36.5770|-93.2413|nondenom|599 Cedar Valley Rd|Branson|MO|65672|(660) 342-5208
 n358052711|Mincy Full Gospel Church|36.5845|-93.1502|pentecostal||Branson|MO
-n358062960|Allen Church|36.7473|-93.4305|||Reeds Spring|MO
+n358062960|Allen Church|36.7473|-93.4305|pentecostal||Reeds Spring|MO|65656
 n358063207|Bowman Church|36.5439|-93.3412|||Branson|MO
-n358063399|Cape Fair Church|36.7381|-93.5102|||McCord Bend|MO
+n358063399|Cape Fair Church|36.7381|-93.5102||7163 MO-173|McCord Bend|MO|65624
 n358063434|Carr Lane Church|36.5167|-93.5655|||Berryville|MO
-n358063533|Central Church|36.8928|-93.2499|||Highlandville|MO
+n358063533|Central Church|36.8928|-93.2499|baptist|794 Hopkins Rd|Highlandville|MO|65669|(417) 443-2615|http://www.garbc.org
 n358063607|Coral Fountain Chapel|36.5115|-93.7063|||Chain-O-Lakes|MO
-n358063609|Corinth Church|36.6240|-93.8885|||Cassville|MO
-n358063794|Fairview Church|36.9734|-93.0799|||Sparta|MO
-n358063984|Highview Church|36.5448|-93.4285|||Blue Eye|MO
+n358063609|Corinth Church|36.6240|-93.8885|baptist|11453 State Hwy AA|Cassville|MO|65625|(417) 847-4165|https://www.youtube.com/channel/UCJNvODggaNM5A30gLcK9xHg
+n358063794|Fairview Church|36.9734|-93.0799|baptist|2072 State Highway PP|Sparta|MO|65753|(417) 634-3892
+n358063984|Highview Church|36.5448|-93.4285|pentecostal|4984 State Highway 13|Blue Eye|MO|65681|(417) 779-4444
 n358064132|Kissee Mills Church|36.6752|-93.0494|||Branson|MO
 n358064212|Lone Star Church|36.7781|-93.0943|||Taneyville|MO
 n358064301|McCullough Church|36.5467|-93.5207|||Coney Island|MO
 n358064315|Merles Chapel|36.7351|-93.8405|||Cassville|MO
 n358064327|Middleton Church|36.7995|-93.0166|||Taneyville|MO
 n358064345|Mineral Spring Church|36.6817|-93.7794|||Cassville|MO
-n358064394|Mount Olive Church|36.6701|-93.8194|||Cassville|MO
+n358064394|Mount Olive Church|36.6701|-93.8194|baptist|14074 Farm Road 2180|Cassville|MO|65625|(417) 847-6628|http://www.mtolivebaptistcassville.com/
 n358064457|Mount View Church|36.6709|-93.7088|||Shell Knob|MO
 n358064501|New Haven Church|36.8351|-93.1952|||Branson|MO
 n358064553|Notch Community Church|36.6737|-93.3374|nondenom||Branson West|MO
@@ -97,25 +97,25 @@ n358064595|Oak Wood Church|36.8678|-93.1046|||Branson|MO
 n358064682|Pine Ridge Church|36.8273|-93.1121|||Branson|MO
 n358064709|Pleasant Hill Church|36.6584|-93.1016|||Forsyth|MO
 n358064722|Pleasant Shade Church|36.7684|-93.1985|||Branson|MO
-n358064755|Prospect Church|36.9776|-93.1807|||Ozark|MO
-n358064878|River View Bible Baptists Church|36.7173|-93.1249|baptist||Merriam Woods|MO
-n358064891|Rock Church|36.7492|-93.4049|||Reeds Spring|MO
+n358064755|Prospect Church|36.9776|-93.1807|baptist|2932 Old Prospect Rd|Ozark|MO|65721|(417) 213-2248|http://www.pbc-ozark.com/
+n358064878|River View Bible Baptists Church|36.7173|-93.1249|baptist|13901 US Highway 160|Merriam Woods|MO|65653|(417) 546-3016
+n358064891|Rock Church|36.7492|-93.4049||1619 Rock Church Rd|Reeds Spring|MO|65656
 n358064892|Rock Creek Church|36.5842|-93.6996|||Emerald Beach|MO
-n358064894|Rock Springs Church|36.5576|-93.9810|||Washburn|MO
-n358064941|Salem Church|36.5490|-93.9266|||Seligman|MO
-n358064973|Shady Grove Church|36.9734|-93.1352|||Ozark|MO
+n358064894|Rock Springs Church|36.5576|-93.9810||26243 Farm Rd 1050|Washburn|MO|65745
+n358064941|Salem Church|36.5490|-93.9266|baptist|27845 Farm Rd 1085|Seligman|MO|65745
+n358064973|Shady Grove Church|36.9734|-93.1352||2630 State Hwy OO|Ozark|MO|65753
 n358065191|Union Chapel|36.7262|-93.7741|||Cassville|MO
-n358065253|Victory Church|36.9370|-93.1674|||Ozark|MO
-n358065394|Forsyth United Methodist Church|36.7109|-93.1243|methodist||Forsyth|MO
-n358065395|Faith Assembly of God Church|36.7159|-93.1249|pentecostal||Merriam Woods|MO
+n358065253|Victory Church|36.9370|-93.1674|baptist|5058 State Rte W|Ozark|MO|65721|(417) 581-2257
+n358065394|Forsyth United Methodist Church|36.7109|-93.1243|methodist|14399 US-160|Forsyth|MO|65653|(417) 546-5985|http://www.umc.org
+n358065395|Faith Assembly of God Church|36.7159|-93.1249|pentecostal|14003 US-160|Merriam Woods|MO|65653|(417) 546-5954|http://www.ag.org
 n358065398|Taneyville Union Chapel|36.7392|-93.0368|||Taneyville|MO
-n358065404|New Vision Church|36.7064|-93.0513|||Taneyville|MO
+n358065404|New Vision Church|36.7064|-93.0513|baptist|179 Church Camp Rd|Taneyville|MO|65759|(417) 251-0128|http://www.nvgb.org/
 n358065407|Forsyth Church of God|36.6648|-93.0974|pentecostal||Forsyth|MO
-n358065413|Pines Community Church|36.5406|-93.3613|nondenom||Blue Eye|MO
-n358065414|Blue Eye Church|36.5383|-93.3371|||Branson|MO
+n358065413|Pines Community Church|36.5406|-93.3613|nondenom|7968 E MO-86|Blue Eye|MO|65611|(417) 598-8565|https://pineschristianchurch.com/
+n358065414|Blue Eye Church|36.5383|-93.3371|methodist|6238 State Hwy 86|Branson|MO|65611|(417) 779-5677|http://blueeyeumc.org/
 n358065419|Indian Hills Community Church|36.6056|-93.4596|nondenom||Kimberling City|MO
-n358065425|Gospel Lighthouse Church|36.5195|-93.4891|||Oak Grove|MO
-n358065427|This Gospel Tabernacle|36.7431|-93.2743|||Branson|MO
+n358065425|Gospel Lighthouse Church|36.5195|-93.4891|baptist|3949 W State Highway 86|Oak Grove|MO|65681
+n358065427|This Gospel Tabernacle|36.7431|-93.2743||8465 State Hwy 248|Branson|MO|65616
 n358065439|Yocum Pond Church|36.7342|-93.4002|||Reeds Spring|MO
 n358065442|Maranatha Church|36.6875|-93.3803|||Branson West|MO
 n358065577|Twin Springs Church|36.6192|-93.9833|||Washburn|MO
@@ -133,8 +133,8 @@ n358968131|Boyd Church|36.4717|-93.4624|||Oak Grove|AR
 n358968535|Busch Church|36.4551|-93.8344|||Holiday Island|AR
 n358969124|Chaney Church|36.4790|-93.0255|||Diamond City|AR
 n358969573|Cobb Creek Church|36.0340|-93.8052|||Huntsville|AR
-n358969606|Colbaugh Church|36.1797|-93.8599|||Springdale|AR
-n358969906|Cove Church|36.3220|-93.5882|||Berryville|AR
+n358969606|Colbaugh Church|36.1797|-93.8599||6920 AR-45|Springdale|AR|72738
+n358969906|Cove Church|36.3220|-93.5882||38 Co Rd 5012|Berryville|AR|72616
 n358970377|Drakes Creek Church|36.0012|-93.8405|||Huntsville|AR
 n358970576|Elizabeth Church|36.1356|-93.7960|||Huntsville|AR
 n358970581|Elkhorn Church|36.0165|-93.4399|||Huntsville|AR
@@ -151,11 +151,11 @@ n358974109|Krooked Kreek Church|36.1426|-93.1241|||Harrison|AR
 n358974207|Langley Church|36.0892|-93.9427|||Goshen|AR
 n358974387|Liberty Church|36.1221|-93.4752|||Huntsville|AR
 n358974554|Lone Star Church|36.2140|-93.8594|||Springdale|AR
-n358974648|Lower Campground Church|36.1253|-93.5540|||Huntsville|AR
+n358974648|Lower Campground Church|36.1253|-93.5540|||Huntsville|AR||(877) 444-6777|http://www.nps.gov/yose/planyourvisit/lowerpines.htm
 n358974666|Lower Wharton Church|36.0312|-93.6557|||Huntsville|AR
 n358975584|Moore Church|36.2870|-93.5352|||Berryville|AR
 n358976421|Mountain Springs Church|36.0695|-93.9096|||Goshen|AR
-n358976423|Mountain Springs Church|36.0734|-93.3668|||Jasper|AR
+n358976423|Mountain Springs Church|36.0734|-93.3668|||Jasper|AR|72638|(870) 420-0000
 n358976454|Mountain View Church|36.2745|-93.8435|||Rogers|AR
 n358976469|Mulberry Church|36.3709|-93.5399|||Berryville|AR
 n358976788|New Hope Church|36.2167|-93.9266|||Springdale|AR
@@ -172,53 +172,53 @@ n358981088|Snow Church|36.3290|-93.5227|||Berryville|AR
 n358981910|Tompkins Church|36.1365|-93.0607|||Valley Springs|AR
 n358982289|Union Church|36.3081|-93.4371|||Green Forest|AR
 n358982512|Upland Church|36.2781|-93.1291|||Harrison|AR
-n358982562|Upper Wharton Church|36.0290|-93.6035|||Huntsville|AR
+n358982562|Upper Wharton Church|36.0290|-93.6035||25506 Highway 74|Huntsville|AR|72740
 n358983010|Ward Church|36.2590|-93.4036|||Green Forest|AR
 n358983394|White Church|36.1531|-93.1538|||Harrison|AR
 n358983448|White Oak Church|36.2081|-93.6141|||Huntsville|AR
 n358983808|Winona Springs Church|36.3326|-93.6821|||Eureka Springs|AR
 n358984216|Zion Hill Church|36.3146|-93.3950|||Green Forest|AR
-n358999134|Spring Valley Baptist Church|36.1773|-93.9330|baptist||Springdale|AR
+n358999134|Spring Valley Baptist Church|36.1773|-93.9330|baptist|20958 Spring Valley Rd|Springdale|AR|72764|(479) 789-2323
 n359001251|Assembly of God Church|36.2006|-93.7194|pentecostal||Huntsville|AR
 n359005084|Assembly of God Church|36.1867|-93.3982|pentecostal||Green Forest|AR
 n359005122|Church of Christ|36.4531|-93.4749|churchofchrist||Oak Grove|AR
-n359005133|Church of Christ|36.3903|-93.7202|churchofchrist||Eureka Springs|AR
-n359005177|First Baptist Church|36.3631|-93.5652|baptist||Berryville|AR
-n359005179|First Christian Church|36.3659|-93.5638|disciples||Berryville|AR
+n359005133|Church of Christ|36.3903|-93.7202|churchofchrist|105 Thunder Rd|Eureka Springs|AR|72632|(479) 253-3263|https://christianchronicle.org/classified/visiting-or-permanent-gospel-preacher-search-eastside-church-of-christ
+n359005177|First Baptist Church|36.3631|-93.5652|baptist|510 E Madison Ave|Berryville|AR|72616|(870) 423-2028|http://www.fbcbentonville.org
+n359005179|First Christian Church|36.3659|-93.5638|disciples|306 E Church Ave|Berryville|AR|72616|(870) 423-2588
 n359005182|First Freewill Baptist Church|36.3601|-93.5724|baptist||Berryville|AR
 n359005184|First Presbyterian Church|36.3642|-93.5694|presbyterian||Berryville|AR
 n359005186|First Presbyterian Church|36.4074|-93.7354|presbyterian||Eureka Springs|AR
-n359005189|Freeman Heights Baptist Church|36.3709|-93.5774|baptist||Berryville|AR
+n359005189|Freeman Heights Baptist Church|36.3709|-93.5774|baptist|522 W Freeman Ave|Berryville|AR|72616|(870) 423-2509|http://www.freemanheights.com/
 n359005244|Westside Christian Church|36.3612|-93.5713|||Berryville|AR
 n359005250|Agape Family Church|36.2345|-93.1068|||Harrison|AR
-n359005259|Bear Creek Springs Baptist Church|36.2967|-93.1843|baptist||Harrison|AR
+n359005259|Bear Creek Springs Baptist Church|36.2967|-93.1843|baptist|179 Devitos Loop|Harrison|AR|72601|(870) 741-7937|https://www.bearcreekspringsbaptist.org/
 n359005262|Bergman Assembly of God Church|36.3131|-93.0074|pentecostal||Bergman|AR
 n359005273|Bible Baptist Church|36.2409|-93.1107|baptist||Harrison|AR
 n359005278|Bible Missionary Church|36.2331|-93.0971|||Harrison|AR
-n359005282|Burlington Baptist Church|36.3795|-93.2310|baptist||Omaha|AR
-n359005287|Calvary Baptist Church|36.2370|-93.1155|baptist||Harrison|AR
-n359005290|Holy Trinity Evangelical-Lutheran Church|36.2359|-93.1886|lutheran|4998 Old Capps Road South|Harrison|AR|72601||http://holytrinitylc.com/
-n359005308|Church of God|36.2090|-93.0732|pentecostal||Bellefonte|AR
+n359005282|Burlington Baptist Church|36.3795|-93.2310|baptist|12431 Denver Rd|Omaha|AR|72662|(479) 244-5439|https://bbcomahaar.net/
+n359005287|Calvary Baptist Church|36.2370|-93.1155|baptist|701 N Spruce St|Harrison|AR|72601|(870) 414-1474|https://youtube.com/@calvarybaptist-z7p
+n359005290|Holy Trinity Evangelical-Lutheran Church|36.2359|-93.1886|lutheran|4998 Old Capps Road South|Harrison|AR|72601|(870) 577-0742|http://holytrinitylc.com/
+n359005308|Church of God|36.2090|-93.0732|pentecostal|3192 Salmon Ln|Bellefonte|AR|72601|(479) 312-0022
 n359005311|Church of the Living God|36.2290|-93.1121|||Harrison|AR
 n359005315|Crossroads Landmark Missionary Baptist Mission|36.2417|-93.0991|baptist||Harrison|AR
-n359005324|Elmwood Baptist Church|36.1454|-93.1049|baptist||Harrison|AR
-n359005333|Evangel Bible Church|36.2678|-93.1438|nondenom||Harrison|AR
+n359005324|Elmwood Baptist Church|36.1454|-93.1049|baptist|6591 Prairie View Rd|Harrison|AR|72601|(870) 743-7192|http://elmwood-baptist-church-harrison-usa.placestars.com/
+n359005333|Evangel Bible Church|36.2678|-93.1438|nondenom|408 Ozark St|Harrison|AR|72601|(870) 741-3912|http://Fellowshipharrison.org/
 n359005345|First Church of God|36.2336|-93.0995|pentecostal||Harrison|AR
-n359005349|First Church of the Nazarene|36.2265|-93.1046|nazarene||Harrison|AR
-n359005355|First Lutheran Church|36.2290|-93.1155|lutheran||Harrison|AR
-n359005358|First Presbyterian Church|36.2294|-93.1096|presbyterian||Harrison|AR
-n359005362|Gaither Baptist Church|36.1445|-93.1724|baptist||Harrison|AR
-n359005366|Grubb Springs Baptist Church|36.2140|-93.1566|baptist||Harrison|AR
-n359005370|Harrison Alliance Church|36.2387|-93.1021|||Harrison|AR
+n359005349|First Church of the Nazarene|36.2265|-93.1046|nazarene|217 E South Ave|Harrison|AR|72601|(870) 743-1178|http://www.nazarene.org/
+n359005355|First Lutheran Church|36.2290|-93.1155|lutheran||Harrison|AR||(870) 741-9777|http://www.flchar.com/
+n359005358|First Presbyterian Church|36.2294|-93.1096|presbyterian||Harrison|AR||(870) 741-5757|http://www.fpcharrison.org/
+n359005362|Gaither Baptist Church|36.1445|-93.1724|baptist|9780 State Hwy 206|Harrison|AR|72601|(870) 743-4487
+n359005366|Grubb Springs Baptist Church|36.2140|-93.1566|baptist|4884 Grubb Springs Rd|Harrison|AR|72601|(870) 741-4230|http://www.grubbspringsbaptistchurch.com/
+n359005370|Harrison Alliance Church|36.2387|-93.1021|pentecostal|806 N Chestnut St|Harrison|AR|72601|(870) 741-7465
 n359005394|Lifegate Freewill Baptist Church|36.2376|-93.0946|baptist||Harrison|AR
-n359005403|New Hope Baptist Church|36.4598|-93.1335|baptist||Omaha|AR
+n359005403|New Hope Baptist Church|36.4598|-93.1335|baptist|7441 W Highway 14|Omaha|AR|72662|(870) 426-3698|http://www.nhbc-omaha.org
 n359005418|North Pine Street Church of Christ|36.2395|-93.1105|churchofchrist||Harrison|AR
-n359005425|Northside Church of Christ|36.2353|-93.1055|churchofchrist||Harrison|AR
-n359005429|Omaha Church of Christ|36.4528|-93.1868|churchofchrist||Omaha|AR
-n359005444|Open Door Baptist Church|36.2570|-93.1177|baptist||Harrison|AR
-n359005455|Pine Street Baptist Church|36.2395|-93.1110|baptist||Harrison|AR
-n359005466|Saint Johns Episcopal Church|36.2298|-93.1155|episcopal||Harrison|AR
-n359005471|Saint Pauls United Methodist Church|36.2209|-93.1193|methodist||Harrison|AR
+n359005425|Northside Church of Christ|36.2353|-93.1055|churchofchrist|523 N Walnut St|Harrison|AR|72601|(870) 741-3092|http://thenorthsidechurchofchrist.org/message.php
+n359005429|Omaha Church of Christ|36.4528|-93.1868|churchofchrist|110 n Maple St N|Omaha|AR|72662
+n359005444|Open Door Baptist Church|36.2570|-93.1177|baptist|606 Cottonwood Rd|Harrison|AR|72601|(870) 741-8755|http://www.opendoorbc.com/
+n359005455|Pine Street Baptist Church|36.2395|-93.1110|baptist|1012 N Pine St|Harrison|AR|72601|(870) 741-3013
+n359005466|Saint Johns Episcopal Church|36.2298|-93.1155|episcopal|707 W Central Ave|Harrison|AR|72601|(870) 741-5638|https://www.youtube.com/@StJohnsEpiscopalHarrison
+n359005471|Saint Pauls United Methodist Church|36.2209|-93.1193|methodist|824 S Oak St|Harrison|AR|72601|(870) 741-3898
 n359005486|Wesleyan Church|36.2803|-93.0655|methodist||Harrison|AR
 n359005496|Woodland Heights Baptist Church|36.2245|-93.1030|baptist||Harrison|AR
 n359005949|Erbie Community Church|36.0833|-93.2330|nondenom||Jasper|AR
@@ -226,76 +226,484 @@ n359006768|Basin Church|36.0987|-93.1577|||Harrison|AR
 n359009335|P D Flat Church|36.1129|-93.1046|||Harrison|AR
 n359010946|Garfield Church of Christ|36.4301|-93.9702|churchofchrist||Garfield|AR
 n359011452|Antioch Church of God of the Apostolic Faith|36.4834|-93.5602|pentecostal||Berryville|AR
-n359011592|Bland Chapel United Methodist Church|36.3337|-93.9235|methodist||Rogers|AR
+n359011592|Bland Chapel United Methodist Church|36.3337|-93.9235|methodist|8531 Twin Coves Rd|Rogers|AR|72756|(479) 925-1847|https://blandchapel.churchtrac.com/
 n359012224|Hill Top Church of Christ|36.1456|-93.2541|churchofchrist||Harrison|AR
-n359012257|Hopewell Baptist Church|36.3278|-93.0911|baptist||Bergman|AR
+n359012257|Hopewell Baptist Church|36.3278|-93.0911|baptist|6615 Hopewell Rd|Bergman|AR|72601|(870) 741-3514
 n359012408|Liberty Assembly of God Church|36.3462|-93.2096|pentecostal||Alpena|AR
-n359012748|New Prospect Baptist Church|36.4836|-93.9546|baptist||Gateway|AR
-n359012865|Oregon Flat Baptist Church|36.3270|-93.0221|baptist||Bergman|AR
+n359012748|New Prospect Baptist Church|36.4836|-93.9546|baptist|19200 Gann Ridge Rd|Gateway|AR|72732|(479) 381-9481|http://www.churchangel.com/church/New-Prospect-Baptist-Church-348472.htm
+n359012865|Oregon Flat Baptist Church|36.3270|-93.0221|baptist|514 Mill Hollow Rd W|Bergman|AR|72615|(870) 754-9583|http://www.youtube.com/@OregonFlatBaptist
 n359013073|Pleasant Ridge Church of Christ|36.4384|-93.0324|churchofchrist||Diamond City|AR
 n359013156|Providence Primitive Baptist Church|36.4290|-93.9871|baptist||Garfield|AR
 n359013215|Red Oak Baptist Church|36.1706|-93.0424|baptist||Bellefonte|AR
 n359013289|Rock Springs Baptist Church|36.4262|-93.6571|baptist||Eureka Springs|AR
 n359013518|Shady Grove Baptist Church|36.3703|-93.6477|baptist||Berryville|AR
-n359013863|Union Baptist Church|36.1542|-93.0788|baptist||Bellefonte|AR
+n359013863|Union Baptist Church|36.1542|-93.0788|baptist|3021 State Hwy 206|Bellefonte|AR|72601|(870) 688-1996
 n359013918|Valley View United Methodist Church|36.1915|-93.1652|methodist||Harrison|AR
 n359013962|Walnut Hill Chapel Baptist Church|36.4081|-93.9916|baptist||Garfield|AR
 n359013967|War Eagle Baptist Church|36.2684|-93.9485|baptist||Rogers|AR
 n359020536|Richland View Church|36.0626|-93.9716|||Goshen|AR
-n359023295|Berryville United Methodist Church|36.3673|-93.5730|methodist||Berryville|AR
-n359023312|First Baptist Church|36.3359|-93.4382|baptist||Green Forest|AR
+n359023295|Berryville United Methodist Church|36.3673|-93.5730|methodist|301 W Church Ave|Berryville|AR|72616|(870) 480-2519|https://berryvilleumc.wordpress.com/
+n359023312|First Baptist Church|36.3359|-93.4382|baptist|220 W Main St|Green Forest|AR|72638|(870) 438-5987|https://www.youtube.com/@greenforestfbc5762
 n359023343|Trinity Free Will Baptist Church|36.3315|-93.4382|baptist||Green Forest|AR
-n3654950530|St. James Episcopal Church|36.4071|-93.7396|episcopal||Eureka Springs|AR
-n6444827020|Huntsville First Baptist|36.0860|-93.7236|baptist||Huntsville|AR
-n7068126073|Harmony Regular Baptist|36.1080|-93.7122|baptist||Huntsville|AR
-n7068126312|Huntsville Missionary Baptist Church|36.1112|-93.7108|baptist||Huntsville|AR
+n3654950530|St. James Episcopal Church|36.4071|-93.7396|episcopal|28 Prospect Ave|Eureka Springs|AR|72632|(479) 253-8610|https://www.stjameseurekasprings.com/
+n6444827020|Huntsville First Baptist|36.0860|-93.7236|baptist|803 Governor Rd|Huntsville|AR|72740|(877) 834-2585
+n7068126073|Harmony Regular Baptist|36.1080|-93.7122|baptist|106 Madison 1650|Huntsville|AR|72740
+n7068126312|Huntsville Missionary Baptist Church|36.1112|-93.7108|baptist|5602 US 412 Business Hwy|Huntsville|AR|72740|(479) 738-6913|http://www.fmbc.org/
 n7068139352|Harmony Baptist Fellowship Hall|36.1076|-93.7126|baptist||Huntsville|AR
-n7068147849|Cowboy Church|36.0797|-93.7228|||Huntsville|AR
-n7068156323|Hilltop Church|36.1221|-93.8117|||Huntsville|AR
+n7068147849|Cowboy Church|36.0797|-93.7228|baptist|902 Crossbow Rd|Huntsville|AR|72740|(479) 601-6717
+n7068156323|Hilltop Church|36.1221|-93.8117||7896 US-412|Huntsville|AR|72740
 n7068161315|Light House Church|36.1130|-93.7868|||Huntsville|AR
-n7068164308|Hindsville Baptist Church|36.1437|-93.8602|baptist||Huntsville|AR
-w1028499548|Saint Anne Catholic Church|36.3582|-93.5598|catholic|614 South Main Street|Berryville|AR|72616|(870) 423-3927
-w1028766674|Saint John the Evangelist Catholic Church|36.0793|-93.7292|catholic|411 Crossbow Road|Huntsville|AR|72740|(479) 738-2282
+n7068164308|Hindsville Baptist Church|36.1437|-93.8602|baptist|4373 S Main St|Huntsville|AR|72738|(479) 789-2666|http://www.garbc.org
+o100075534407791|Capps Full Gospel Church|36.1535|-93.0197|pentecostal|4064 Bellefonte Rd|Boone County|AR|72601|(870) 429-5728
+o100651538311240|Holiday Island Baptist Church|36.4831|-93.7560|baptist|14 Stateline Dr #4626|Holiday Island|AR|72631|(479) 253-7624|http://holidayislandbaptistchurch.com/
+o100876924246584|Light of Christ|36.1346|-93.0699||3065 Hidden Loop|Harrison|AR|72601|(870) 743-2446
+o101581746930966|Grace Community Fellowship|36.6252|-93.6274||20819 Farm Road 1250|Shell Knob|MO|65747|(417) 858-1700|http://gracecommunityfellowshipsk.com/
+o101657317573479|Missouri Chin Evangelical Baptist Church|36.9885|-93.6428|baptist|584 W Jonathan Dr|Marionville|MO|65705||https://linktr.ee/mcebckhrihfabu
+o104335095599291|Christ Tabernacle|36.4970|-93.3981|pentecostal|101 College St|Blue Eye|AR|72660|(417) 655-4512|https://blueeyechurch.org/
+o104441261555279|St Mark's Episcopal Church|36.6562|-93.4183|episcopal|3 Northwoods Dr|Kimberling City|MO|65686|(417) 739-2460|http://www.stmarkkimberling.diowestmo.org/
+o104774009416573|Whitney Mountain Chapel|36.4105|-93.9223||20650 Oak Ridge Dr|Garfield|AR|72732|(479) 359-2469|https://www.lostbridgecommunitychurch.com
+o104874872846368|St. John's Lutheran Church|36.9408|-93.9190|lutheran|23237 State Rd H|Monett|MO|65708|(417) 235-3416|http://www.stjohnsmonett.com/
+o105055039434582|Resurrection Church|36.6517|-93.8541||19320 State Highway 112|Cassville|MO|65625|(417) 200-2346
+o105206013693448|River of Life Church|36.1730|-93.0161||5731 Highway 65 S|Harrison|AR|72601|(870) 429-8899|http://rolc.church/
+o105454266289052|Faith Baptist Church|36.8590|-93.3039|baptist|1681 Spokane Rd|Spokane|MO|65754|(417) 443-3015|http://www.faithbaptistspokane.org/
+o106653295417923|First Baptist Church|36.6786|-93.8692|baptist|602 West St|Cassville|MO|65625|(417) 847-2965|http://www.fbccassville.org/
+o108087397207719|Branson Healing Rooms|36.7136|-93.1952||Life Christian Center|Branson|MO|65616|(417) 230-1548|http://healingrooms.com/
+o108559749569415|Church of Christ|36.9312|-93.9178|churchofchrist|1107 9th St|Monett|MO|65708|(417) 235-3785|https://www.monettchurch.com/visit_us
+o109158035786966|Holy Trinity Catholic Church|36.9492|-93.7379|catholic|22383 Lawrence 1180|Verona|MO|65769|(417) 678-2403|https://dioscg.org/about/find-a-church/holy-trinity-parish-aurora-mo/
+o109426566221095|Wilson Avenue Baptist Church|36.9844|-93.7208|baptist|827 Wilson Ave|Aurora|MO|65605|(417) 678-0052|http://wabcaurora.com/
+o111521974689928|Assembly of God|36.2945|-93.2953|pentecostal|303 Highway 62 W|Alpena|AR|72611|(870) 437-2948|http://www.araog.org
+o111682951336610|Galena Assembly of God|36.8052|-93.4797|pentecostal|1026 W State Highway 248|Galena|MO|65656|(417) 357-8616|http://www.ag.org
+o112425056967405|Skyline Southern Baptist|36.6206|-93.2846|baptist|949 State Highway 165|Branson|MO|65616|(417) 334-6729
+o112690388934996|Green Forest United Methodist Church|36.3351|-93.4362|methodist|100 S Springfield Ave|Green Forest|AR|72638|(870) 438-6122|http://www.greenforestunitedmethodistchurch.org/
+o112873397756678|Saint Thomas á Becket Episcopal Church|36.6269|-93.8534|episcopal|13595 State Highway AA|Cassville|MO|65625|(417) 846-2155|https://stthomasabecket.diowestmo.org/
+o113092427829849|Beaver Lake Baptist Church|36.4032|-93.8227|baptist|12747 Highway 187|Eureka Springs|AR|72631|(479) 981-0394
+o113179347340565|Brand New Church|36.2996|-93.0250||7751 Highway 7 N|Harrison|AR|72601|(870) 391-2262|https://www.brandnewchurch.com/locations
+o11608229323653|Spokane First Baptist Church|36.8675|-93.2974|baptist|773 Spokane Rd|Spokane|MO|65754|(417) 587-3384|http://www.spokanefbc.org/index.html
+o11626282250320|First Baptist Church|36.0120|-93.1835|baptist|401 AR 7|Jasper|AR|72641|(870) 446-5442|http://www.fbc-jasper.com/
+o116961166481839|Cornerstone Church of God|36.9959|-93.6460|pentecostal|609 W South St|Marionville|MO|65705|(417) 463-7677
+o117209241799190|Marble United Baptist Church|36.1387|-93.5861|baptist|399 Madison 2000|Huntsville|AR|72740|(479) 363-4288
+o117213009762207|The Apostolic Church of Bellefonte|36.1892|-93.0286|pentecostal|4487 US-65|Harrison|AR|72601|(870) 743-2856|https://www.acbellefonte.com/
+o117671446526795|Sacred Heart Catholic Church|36.9656|-93.7946|catholic|246 N 2nd St|Verona|MO|65769|(417) 498-6754|https://dioscg.org/about/diocesan-history/sacred-heart-parish-verona-mo/
+o117715025479482|Highlandville church of Christ|36.9350|-93.2806|churchofchrist|388 Highlandville Rd|Highlandville|MO|65669|(417) 569-2359|http://www.highlandvillechurchofchrist.com
+o118230251702470|First Assembly of God|36.9188|-93.2860|pentecostal|706 Glossip Ave|Highlandville|MO|65669|(417) 443-6217|http://www.hlvfirst.com/
+o118573164263952|Lone Star Bible Church|36.3345|-93.7595|nondenom|3807 AR-23|Eureka Springs|AR|72632|(479) 304-4784|http://lonestarbiblechurch.org/
+o119673919582116|Iglesia Pentecostal|36.8262|-93.9257|pentecostal|7773 FR 2070|Purdy|MO|65734|(417) 442-9167||||es
+o12160808698956|Dominion Life Church|36.2357|-93.1090||2325 New Testament Church Dr|Harrison|AR|72601|(601) 466-3453
+o12183631865146|Templo Emanuel|36.3181|-93.3743||10812 US 62 Hwy E|Green Forest|AR|72638|(870) 438-6017||||es
+o122223843286628|Union Road Assembly of God Church|36.2201|-93.0954|pentecostal|433 Union Rd S|Harrison|AR|72601|(870) 743-1904
+o123862603779598|Living Faith Church Of God|36.4264|-93.5571|pentecostal|2612 Highway 221 N|Berryville|AR|72616|(870) 423-6234|http://www.churchofgod.cc
+o124109729249505|House of God - Alabam|36.1568|-93.6843||1858 AR-127|Huntsville|AR|72740|(479) 981-2874
+o124348866966946|Seventh-day Adventist Church|36.0850|-93.7481|adventist|1357 W Main St|Huntsville|AR|72740|(479) 738-5178|http://huntsvillear.adventistchurch.org/
+o124944407470410|First Garfield Baptist Church|36.4447|-93.9855|baptist|17784 Marshall St|Garfield|AR|72732|(479) 359-3496|http://firstgarfield.com/
+o12557912450457|First Baptist Church|36.5272|-93.9388|baptist|28079 Walnut St|Seligman|MO|65745|(417) 662-3555|http://www.abc-usa.org
+o126090519217400|Galena Community Church|36.8068|-93.4659|nondenom|209 N Maple St|Galena|MO|65656|(417) 357-0048|http://netministries.org/see/churches/ch28853
+o126116797754076|Viola Victory Church|36.5733|-93.5826||29604 MO-39|Shell Knob|MO|65747|(417) 229-3173|http://www.violavictorychurch.com/
+o126395700557923|Macedonia Free Will Baptist Church|36.7979|-93.8719|baptist|11057 Farm Road 2090|Purdy|MO|65734
+o126546890787877|Cornerstone House Of Worship|36.5101|-93.6542||27758 State Highway 39\n|Golden|MO|65747|(870) 350-7528
+o126886319627761|Oak Grove Free Will Baptist Church|36.4529|-93.4364|baptist|9546 AR-103|Oak Grove|AR|72638|(870) 749-2220|http://www.ogfwbc.org
+o127061218770794|Crossroad's Apostolic Church|36.1009|-93.7223|pentecostal||Huntsville|AR||(479) 738-6204|https://www.churchangel.com/church/Crossroads-Apostolic-Church-Upci-12329.htm
+o127195955035999|The First Free Will Baptist Church of Purdy|36.8028|-93.9642|baptist|308 Third Street|Purdy|MO|65734|(417) 840-0508|http://www.purdyfirstfreewillbaptist.com/
+o127299019756095|Capps Full Gospel Church Study|36.2359|-93.1924|pentecostal|5204 Highway 392 W|Harrison|AR|72601|(870) 741-4829
+o127639612746478|Verona Christian Church|36.9651|-93.7940|baptist|113 W Adams St|Verona|MO|65769|(417) 850-8941|https://veronachristianchurch.godaddysites.com/
+o128746701547173|Bloom Church Forsyth|36.6985|-93.1150||501 Panther St|Forsyth|MO|65653|(417) 544-9053
+o129953305994157|The Gathering Church|36.8942|-93.5663|presbyterian|39322 MO-413|Crane|MO|65633|(417) 723-5596|http://www.thegatheringchurchcrane.org/home
+o130076960322857|Cassville First Assembly of God|36.7004|-93.8789|pentecostal|4009 Main St|Cassville|MO|65625|(417) 671-0228|http://cassvillefirst.com/
+o130508799726717|First Assembly of God Church|36.0865|-93.7503|pentecostal|102 Grace Way|Huntsville|AR|72740|(479) 738-2068|http://www.h1agchurch.net/
+o130520311339314|Bridgeway Assembly of God|36.5775|-93.5753|pentecostal|25304 State Highway 39|Shell Knob|MO|65747|(417) 858-3770|http://bridgewayassembly.org
+o130560178903918|Hurley Church of God|36.9309|-93.5119|pentecostal|6198 State Highway A|Hurley|MO|65675||http://hurleycog.com/
+o132028275144415|Lohmer Full Gospel|36.6746|-93.6908|pentecostal|19671 State Hwy 76|Cassville|MO|65747|(417) 858-1232
+o132967889838988|Aurora Baptist Temple|36.9645|-93.7183|baptist|1111 S Elliott Ave|Aurora|MO|65605|(417) 678-5144|http://www.aurorabt.com/
+o134294761188303|Hutchcraft Ron Ministries|36.2411|-93.1913||5116 Shepherds Way|Harrison|AR|72601|(870) 741-2930|https://www.hutchcraft.com
+o134490243798682|FHOP|36.3326|-93.3966||9067 US-62|Green Forest|AR|72638|(870) 438-6178|http://www.fhop.church/
+o135189095352638|Bloom Church|36.6705|-93.2520||2353 State Hwy 248|Branson|MO|65616|(417) 544-9053|http://bloomhere.org/
+o135522890170552|Lifepoint Church|36.9982|-93.2313||51 Riverdale Rd|Ozark|MO|65721|(417) 581-6572|http://www.lifepointozark.com/
+o135626713950577|Kings Hill Pioneer Church|36.3980|-93.6429||63 Kings Hill Estates|Berryville|AR|72616|(870) 423-9399
+o136402355968717|First Oldfield Full Gospel Church|36.9805|-93.0418|pentecostal|2656 State Highway 125 S|Oldfield|MO|65720|(417) 838-3573
+o136853883733929|Branson First Assembly of God|36.6419|-93.1826|pentecostal|399 MO-T|Branson|MO|65616|(417) 334-3803|http://www.bransonfirstag.com/
+o137895431086120|The Rock of the Ozarks Church|36.7467|-93.2244||4910 US-65 Bldg B|Walnut Shade|MO|65771
+o138287874441880|Our Lady of the Ozarks Catholic Church|36.6955|-93.1126|catholic|951 Swan Valley Dr|Forsyth|MO|65653|(417) 546-5208|http://Ourladyoftheozarks.com/
+o138581665678661|Woodland Heights Baptist Church|36.2601|-93.1456|baptist|1001 Gipson Rd|Harrison|AR|72601|(870) 743-2129|https://woodlandpeople.church/
+o13957653293444|New Life Temple|36.6173|-93.2297||3077 US-65 BUS|Hollister|MO|65672|(417) 334-7231|http://nltemple.com/
+o140005104256496|FBC Branson|36.6416|-93.2295||400 S Sunshine St|Branson|MO|65616|(417) 334-7437|https://fbcbranson.churchcenter.com/registrations/events/3143190
+o141607700670216|New Testament Christian Church|36.7328|-93.3822||21016 Main St|Reeds Spring|MO|65737|(417) 272-0445|http://www.ntccrs.com/
+o142011879699122|The Church at Silver Valley|36.2393|-93.0598||2262 Milam Cemetery Rd N|Harrison|AR|72601|(870) 741-0927
+o142218854429305|St. Mary's Catholic Church|36.9432|-94.0000|catholic|200 Front St|Pierce City|MO|65723|(417) 476-2827|http://www.stmaryspcmo.com/
+o14263154418037|Church of the Harvest|36.6425|-93.2220||501 W College St|Branson|MO|65616|(417) 334-2434
+o142764709721155|Faith Apostolic Church of Berryville|36.3601|-93.5724|pentecostal|500 Morris St|Berryville|AR|72616|(870) 350-2899
+o142810687195416|First Christian Church|36.2199|-93.1132|disciples|915 Maple St S|Harrison|AR|72601|(870) 741-5757|http://fccdocharrison.com/
+o143701947462316|Resurrection Power Ministries|36.1420|-93.1225||8480 Hwy 7 Hwy S|Harrison|AR|72601|(870) 688-9243|http://jeaniewaters.org/
+o14453739961527|Our Lady of the Cove Catholic Church|36.6341|-93.4199|catholic|20 Kimberling Blvd|Kimberling City|MO|65686|(417) 739-4700|http://www.ourladyofthecove.org/
+o144973688190643|Redemption Fellowship Church|36.0162|-93.0488||128 Newton 3850 Rd|Hasty|AR|72640
+o145901614973511|First Baptist Church Kimberling City|36.6466|-93.4127|baptist|161 Heavens Wy|Kimberling City|MO|65686|(417) 739-4736|http://www.fbckc.com/
+o145991441236999|Garfield Church of Christ|36.4475|-93.9995|churchofchrist|17320 Marshall St|Garfield|AR|72732|(479) 359-3714|http://www.garfieldchurchofchrist.org/Home_Page.php
+o146117950224629|Bible Baptist Church|36.3861|-93.2250|baptist|12228 Doolittle Dr|Omaha|AR|72662|(870) 426-4581|http://gospel2socal.com
+o146129353119214|faith and hope free will|36.9823|-93.7177||619 N Elliott Ave|Aurora|MO|65605|(417) 229-4660
+o146167079241284|Chadwick Union Church|36.9342|-93.0558|||Chadwick|MO|65629|(417) 543-2445
+o146531145206073|Brothers and Sisters of Charity at Little Portion|36.4512|-93.6622||350 CR-248|Berryville|AR|72616|(479) 253-7710|http://www.littleportion.org/
+o146716540873573|Iron Stob Chapel|36.3133|-93.1164||4536 Hopewell Rd|Harrison|AR|72601
+o14687827912774|Fairview Pentecostal Church|36.6903|-93.8735|pentecostal||Cassville|MO
+o148132100742329|WellSpring Community|36.2303|-93.1047||113 N Sycamore St|Harrison|AR|72601|(870) 715-8576|http://wellspring.community/
+o148804227148063|Christian Life Center|36.2312|-93.1227||1225 W Stephenson Ave|Harrison|AR|72601|(870) 741-0252|http://clcharrison.org/
+o149487688887892|Shepherd of the Hills Lutheran Church - Missouri Synod|36.6427|-93.4185|lutheran|71 Kimberling Blvd|Kimberling City|MO|65686|(417) 739-2512|http://www.kimberlinglutheran.com/
+o151150697629162|The Rock Church of Harrison|36.3387|-93.2035||2933 Center Loop|Harrison|AR|72601|(870) 743-1006|https://trcharrison.org/
+o152811441254634|Living Water Full Gospel Church|36.1656|-93.0397|pentecostal|2425 Bellefonte Rd|Harrison|AR|72601|(870) 391-1966
+o155254214206163|Richland Baptist Church|36.0038|-93.9518|baptist|21716 Mount Olive Rd|Elkins|AR|72727
+o156774690446317|Faith In God Family Church|36.9050|-93.5726||211 E Main St|Crane|MO|65633|(417) 723-8845
+o157001409047847|Fellowship Baptist Church|36.9847|-93.7393|baptist|17818 Lawrence 2200|Aurora|MO|65605|(417) 678-2794|http://www.fbcauroramo.com/
+o158355152628276|Kings River Church|36.4025|-93.5637||769 Ar 221 Hwy N|Berryville|AR|72616|(870) 654-7864
+o161709405670108|Grace Family Church|36.6416|-93.1895||2066 E State Highway 76|Branson|MO|65616|(417) 294-1024|http://www.gracefam.org/
+o16244835217699|Grace Baptist Church|36.8071|-93.4426|baptist|1097 State Highway 176|Galena|MO|65656|(417) 420-9101|http://gracebaptistgalena.com/
+o163371825539198|Beth'el Baptist Church|36.3346|-93.4141|baptist|1305 E Main St|Green Forest|AR|72638|(870) 438-6050|http://bethelbc.org/
+o163771594943526|Ozark Full Gospel Church|36.9895|-93.2205|pentecostal|3081 Selmore Rd|Ozark|MO|65721|(417) 581-4039|http://Ozarkgospel.church/
+o163799809272498|First Baptist Church Forsyth|36.6571|-93.1013|baptist|10000 State Hwy 76|Forsyth|MO|65653|(417) 546-5555|http://www.fbcforsyth.org/
+o164345320793119|Holiday Island Presbyterian Church|36.4906|-93.7408|presbyterian|111 Valley Dr|Holiday Island|AR|72631|(479) 253-1290|http://www.hipcark.com/
+o16528539139737|Roaring River Baptist Church|36.5539|-93.7585|baptist|FR 2260|Eagle Rock|MO|65641|(417) 271-3142|http://www.rootsweb.ancestry.com/~mobarry/EagleRock/RRBaptchurch.htm
+o165639869067067|Gaither Baptist Church|36.1802|-93.0592|baptist|5937 Highway 206 E|Harrison|AR|72601|(870) 743-3652|http://myunionbaptist.com
+o166614048433648|First United Methodist Church|36.3825|-93.7402|methodist|195 Huntsville Rd|Eureka Springs|AR|72632|(479) 253-8987|http://www.lovespokenhere.org/
+o16699215863514|Devine Tree Of Life Missionary Baptist Church|36.3149|-93.1373|baptist|3837 W Harrison|Manistique|AR|49854
+o167782183297004|East Side Church of Christ|36.9410|-93.9085|churchofchrist|1613 N 17th St|Monett|MO|65708|(417) 236-0787|http://www.monettchurchofchrist.com
+o168094097646605|Gospel Sing|36.9232|-93.9328||418 W Dunn St|Monett|MO|65708|(417) 235-2500
+o168211051122203|Seventh Day Adventist Reform|36.2619|-93.9099|adventist|22309 E Highway 12|Hindsville|AR|72738|(479) 789-5698|http://www.adventist.org
+o168931402486398|Unity of the Hills|36.7033|-93.2558||4868 State Hwy 248|Branson|MO|65616|(417) 334-6224|http://www.unityofthehills.org/
+o169514717359300|Temple Baptist Church|36.9308|-93.9148|baptist|1105 E Sycamore St|Monett|MO|65708|(417) 235-3529
+o169853313751886|Closer Walk Christian Center|36.9233|-93.9122||1404 E Broadway St|Monett|MO|65708|(417) 235-2599|http://closerwalkchristiancenter.org
+o169949500276977|United Methodist Parsonage|36.1344|-93.7797|methodist|143 Madison 8593|Huntsville|AR|72740|(479) 738-1711
+o170017805860860|Monett House of Prayer|36.9189|-93.9326||501 W Myrtle|Monett|MO|65708|(417) 229-2852
+o171060655249645|The Way Baptist Church|36.6105|-93.2367|baptist|11000 Historic Hwy 165|Hollister|MO|65672|(417) 334-6729|https://www.thewaybaptistchurch.org/
+o174305430914439|Rochester Fellowship Chapel|36.6406|-93.2187||246 Adams St|Branson|MO|65616||https://www.rochesterfellowshipchapel.org/
+o174496620191024|Harvest Evangelical Free Church|36.6870|-93.2185||256 Church Rd|Branson|MO|65616|(417) 339-4038|http://www.harvestefc.org/
+o174930308017465|First Southern Baptist Church|36.0467|-93.5184|baptist|32755 Highway 74|Kingston|AR|72742|(479) 665-4170
+o175490442583367|Vine Life Church|36.1679|-93.0791||440 Garrett Road|Harrison|AR|72601
+o175560343838810|First Baptist Church|36.4958|-93.3988|baptist|14600 AR-21|Blue Eye|AR|72660|(870) 749-2424|http://www.garbc.org
+o176434602899371|First Pentecostal Church of Chadwick MO|36.9156|-93.0647|pentecostal|125 MO-H|Chadwick|MO|65629
+o177210183153823|Wrights Chapel Full Gospel Church|36.9088|-93.5737|pentecostal|8929 State Highway A|Crane|MO|65633
+o17772649343837|Jasper First Assembly of God|36.0070|-93.1856|pentecostal|105 S Spring St|Jasper|AR|72641
+o177899155805269|Family Worship Center|36.8959|-93.9197||7967 FR 2020|Monett|MO|65708|(417) 235-9092|https://www.chamberofcommerce.com/.../11966789-family-worship-center
+o178211911579529|Full Faith Ministries|36.4680|-93.6984||7090 AR-23|Eureka Springs|AR|72631|(479) 253-4205|http://Fullfaithintheozarks.com/
+o178590474006294|Forum Church of Christ|36.1816|-93.7150|churchofchrist|36529 AR-23 Spur|Huntsville|AR|72740|(479) 559-2953|http://www.church-of-christ.org
+o179164114225599|Chapel Of The Ozarks|36.5430|-93.2519|||Ridgedale|MO
+o179674385126616|Southside Baptist Church|36.9616|-93.7286|baptist|412 W Hadley St|Aurora|MO|65605|(417) 678-5720|http://www.sbcsouthside.org
+o181396642184490|Astounding Grace Church|36.1523|-93.8627|||Hindsville|AR|72738|(914) 954-9399
+o181730012209094|Assembly of God Church|36.9617|-93.9989|pentecostal|21869 Highway 97|Pierce City|MO|65723|(417) 476-5197|http://www.ag.org
+o181804293890351|Faith Worship Center|36.9453|-93.7206||3045 S Elliott Ave|Aurora|MO|65605|(417) 678-2942|https://m.facebook.com/Faith-Worship-Center-244889418915717
+o182328646738758|Grandview Baptist Church|36.4051|-93.6224|baptist|1001 Highway 143|Berryville|AR|72616|(870) 423-2196|http://www.grandviewbaptistchurch.org/
+o182917450023310|King'S Community Church|36.5178|-93.9338|nondenom|7952 E Roller Ridge|Seligman|MO|65745|(417) 658-9913
+o183060237289334|The Chapel at Big Cedar|36.5359|-93.2740|||Ridgedale|MO
+o183862509284524|First Assembly of God|36.9608|-93.7170|pentecostal|211 E Walnut St|Aurora|MO|65605|(417) 678-3811|http://ag.org
+o184189814297100|Grace Lutheran Church|36.4735|-93.7398|lutheran|179 Holiday Island Dr|Holiday Island|AR|72631|(479) 253-9040|http://gracelutheranhi.com
+o185153483512354|Iglesia Monte Sinai|36.3627|-93.5730||210 Phillips St|Berryville|AR|72616|(870) 350-2656||||es
+o185590333925784|El Mesias|36.9172|-93.9158||608 Pearl St|Monett|MO|65708|(417) 308-6481|http://fumcmonett.org/
+o186832119611827|Mayfield Church|36.1342|-93.9487||18570 Highway 303 S|Fayetteville|AR|72703
+o186976245099601|Hilltop Full Gospel|36.8172|-93.3416|pentecostal|19727 S Old Highway 160|Spokane|MO|65754|(417) 272-1314
+o187196388921950|First Baptist Church of Reeds Spring|36.7463|-93.3808|baptist|21969 Main St|Reeds Spring|MO|65737|(417) 272-8213
+o187211118064748|Engage Church|36.9752|-93.7216||16 W Olive St|Aurora|MO|65605|(417) 308-3513|http://www.engagechurchaurora.com/
+o187869900293242|Orange Cumberland Presbyterian|36.9098|-93.5704|presbyterian|109 Agnes St|Crane|MO|65633|(417) 678-5220
+o189112927375512|Community Faith Chapel|36.6803|-93.8363||13372 State Hwy 248|Cassville|MO|65625|(417) 847-4643|https://www.cfc-mo.org/
+o190348031897161|Light City Church|36.6866|-93.2168||1621 Bee Creek Rd|Branson|MO|65616|(417) 266-4554|http://www.lightcity.church/
+o190387750456966|First Baptist Church|36.9645|-93.9995|baptist|21819 Highway 97|Pierce City|MO|65723|(417) 476-5146|https://fbcpc.churchtrac.com/
+o190404314111384|Standing By The Door|36.6912|-93.2140||564 Rinehart Rd|Branson|MO|65616|(417) 425-3414|http://www.standingbythedoor.wix.com/standingbythedoor
+o191158212065860|Word of Life|36.9946|-93.6309||646 S Highway 60|Marionville|MO|65705|(417) 463-4203|https://www.wordoflifemarionville.tv/find-us-here
+o191406569377100|First Baptist Church|36.1992|-93.0488|baptist|10 Garrett St|Bellefonte|AR|72601|(870) 743-1471
+o191695133522981|Church of Christ|36.6358|-93.6375|churchofchrist|21829 FR 1240|Shell Knob|MO|65747|(417) 693-7527|https://shellknobchurchofc.wixsite.com/salvation
+o192224510061041|Valley Lighthouse Church|36.1438|-93.8602||243 E Valley Rd|Hindsville|AR|72738
+o19269689179888|Taney Love Church - TLC|36.6266|-93.2187||1691 S State Highway 65|Hollister|MO|65672|(417) 730-9199|http://www.tlcmin.com/
+o192714372224183|Air Way Church|36.4077|-93.5862||817 County Road 434|Berryville|AR|72616|(870) 423-3117|https://www.cogaf.org/Churches/Air-WayChapel.htm
+o193188165100093|Healing River Worship Center|36.8023|-93.2272||265 Oak Ridge Rd|Walnut Shade|MO|65771|(417) 587-3504|http://healingriverworship.org/
+o193864912781333|Exeter Assembly of God|36.6704|-93.9412|pentecostal|202 Front St #298|Exeter|MO|65647|(417) 671-1558
+o193874045234846|Cornerstone House Of Worship|36.5921|-93.6026||27758 State Hwy 39|Shell Knob|MO|65747|(870) 350-7528
+o194005869482035|Gavioli Chapel|36.4037|-93.7424||80 Mountain St|Eureka Springs|AR|72632|(800) 903-4940
+o19498338304224|The River|36.6632|-93.0991||10374 State Highway 76|Forsyth|MO|65653|(417) 546-7487|http://www.therivr.com/
+o197188608343180|St Lawrence Catholic Church|36.9241|-93.9204|catholic|405 7th St|Monett|MO|65708|(417) 235-3286|https://stlawrencemonett.com/
+o197536006579380|LifeSong UMC|36.7321|-93.3778|methodist|353 MO-76|Reeds Spring|MO|65737|(417) 272-0440|http://www.lifesongumc.org/
+o197638721211691|Golden Church of God|36.5091|-93.6523|pentecostal|35764 State Highway 86|Golden|MO|65658|(417) 271-3134
+o198025192081374|FAITH Full Gospel Church|36.9544|-93.7400|pentecostal|PHYSICAL: 17815 Lawrence 2220 Verona|Verona|MO|65605|(417) 678-3944
+o198197148856594|Bridge of Faith Community Church|36.7018|-93.1616|nondenom|296 Lake St|Rockaway Beach|MO|65740|(417) 561-0777|http://www.bridgeoffaithcc.com/
+o199824830471333|Highway Church of Christ|36.2088|-93.0679|churchofchrist|1844 US-65|Harrison|AR|72601|(417) 499-6956|http://www.churchofchristharrison.com/
+o200003274656783|Life Christian Center|36.7135|-93.1952||2193 State Hwy F|Branson|MO|65616|(417) 320-6187|http://www.lifeinbranson.com/
+o200087012582620|Living Water Baptist Church|36.1494|-93.7802|baptist|2668 Madison 8735|Huntsville|AR|72740|(479) 738-1352
+o200207276473402|St Mary Catholic Church Lampasas Tx|36.0895|-93.5521|catholic|701 N Key Avenue|Lampasas|TX|76550|(512) 556-5544|http://stmarycatholic.faith/
+o200797580409551|Church 3:16|36.6955|-93.0558|||Forsyth|MO||(417) 251-9063|https://www.church316.online/
+o201811087350800|Centro Cristiano Hispano|36.3538|-93.5481|pentecostal|101 Hailey Rd|Berryville|AR|72616|(870) 350-5959|https://www.ag.org/church|||es
+o206588626069474|Glory Barn Branson|36.6716|-93.2374||1279 Bird Rd|Branson|MO|65616|(417) 693-2941|http://GloryBarnBranson.com/
+o207279345809452|Towering Oaks Church|36.3854|-93.6092||1159 US-62|Berryville|AR|72616|(870) 423-3325|http://www.tocchurch.com
+o208373351887155|Southern Heights Baptist Church|36.3532|-93.5705|baptist|279 Arkansas State Hwy 221|Berryville|AR|72616|(870) 423-7042|http://myshbc.net/
+o208627386430354|Living Faith Church|36.3497|-93.6078||2612 Ar 221 Hwy S|Berryville|AR|72616|(870) 423-6234
+o208904234379168|Church of Christ|36.6047|-93.2364|churchofchrist|10697 Historic Hwy 165|Hollister|MO|65672|(417) 334-0673|http://www.hollistermocofc.org
+o208943937065561|Shrine Of The Holy Spirit|36.6661|-93.2551||179 Expressway Ln|Branson|MO|65616|(417) 337-7888|http://www.shrineoftheholyspirit.com/
+o209710550243611|Osage Baptist Church|36.1831|-93.4028|baptist|16475 AR-103|Green Forest|AR|72611|(870) 553-2434|http://www.osagebaptistchurch.org/
+o20976310187032|Jasper Seventh-day Adventist Church|36.0078|-93.1874|adventist|201 S Stone St|Jasper|AR|72641|(870) 446-2892|https://jasperar.adventistchurch.org/
+o210243995548719|New Life Freewill Baptist Church|36.9333|-93.9235|baptist|503 Plum St|Monett|MO|65708
+o210966428503032|First Baptist Church of Chadwick|36.9338|-93.0547|baptist|123 N Rose Ave|Chadwick|MO|65629
+o211174292601118|First Baptist Church|36.9737|-93.7196|baptist|201 S Jefferson Ave|Aurora|MO|65605|(417) 678-3774|http://www.fbcaurora.com/
+o212503207061690|Peace Lutheran Church|36.5990|-93.2419|lutheran|350 State Dr|Hollister|MO|65672|(417) 334-1499|http://www.peacelutheranchurchhollister.com/
+o212507452841123|Bible Freedom Fellowship|36.6104|-93.9391||23833 State Hwy 37|Washburn|MO|65772|(479) 426-8644
+o212576912426184|Green Forest United Baptist Church|36.3362|-93.4368|baptist|106 W Olive St|Green Forest|AR|72638|(870) 438-4960
+o21262905927125|Morning Star Baptist|36.9519|-93.5736|baptist|69 Butterfield Trail Rd|Crane|MO|65633|(417) 723-0315
+o213112644016590|Lakeland Baptist Church|36.4758|-93.1991|baptist|12802 Highway 14 W|Omaha|AR|72662|(870) 426-5100|http://www.lbcchurch.com
+o214044311972721|Faith And Wisdom Church|36.6505|-93.2923||3950 Green Mountain Dr|Branson|MO|65616|(417) 335-9991
+o214134585330564|Reformed Bible Church|36.7321|-93.3777|nondenom|360 Emerson Rd|Reeds Spring|MO|65737|(417) 973-1225|http://reformedbible.org/
+o214203842081270|New Dawn United Pentecostal Church|36.9832|-93.7037|pentecostal|1105 E High St|Aurora|MO|65605|(417) 678-2518|http://www.upci.org
+o215128688683710|Church of Christ|36.6918|-93.1188|churchofchrist|137 Spring St|Forsyth|MO|65653|(417) 546-5135
+o217335655359776|First Baptist Church of Lead Hill|36.4392|-93.0357|baptist|146 Highway 14|Lead Hill|AR|72644|(870) 436-5268|http://www.fbcleadhill.com/
+o217513471278943|Forsyth Trinity Church of the Nazarene|36.6907|-93.0518|nazarene|884 Crawley Way|Forsyth|MO|65653|(417) 546-3650|http://nazarene.org/
+o21806833947858|Green Forest Church of Christ|36.3461|-93.4380|churchofchrist||Green Forest|AR
+o218357535728115|Grace City Church|36.2586|-93.1182||700 Cottonwood Rd|Harrison|AR|72601|(870) 741-9099|http://youtube.com/@graceforthiscity
+o219036880395922|Believers Full Gospel Flshp|36.5884|-93.9653|pentecostal|W 1st St|Washburn|MO|65772|(417) 826-5875
+o220537759620491|First Baptist Church|36.8167|-93.9202|baptist|3RD St|Purdy|MO|65734|(417) 442-7435|http://www.firstb.org
+o220712655496932|Aurora United Methodist Church|36.9628|-93.7378|methodist|1211 S Carnation Dr|Aurora|MO|65605|(417) 678-3359|http://www.aumchurch.com/
+o222292517545565|Harrison United Baptist Church|36.1673|-93.0700|baptist|3100 Crossroad Cemetery Rd E|Harrison|AR|72601
+o222779859704431|The Grove Christian Church|36.6676|-93.2164||116 Pathway|Branson|MO|65616|(417) 337-7770|https://www.thegrovebranson.com/
+o223563982024218|Alpena First Baptist Church|36.2944|-93.2889|baptist|12111 Highway 412|Alpena|AR|72611|(870) 437-2238|https://give.tithe.ly/
+o224142308157423|Seventh Day Adventist Church|36.3662|-93.5672|adventist|112 E Fancher Ave|Berryville|AR|72616|(870) 423-6185|https://berryvillespanishar.adventistchurch.org
+o225642867890852|Monett Church of the Nazarene|36.8992|-93.9235|nazarene|2142 State Hwy 37|Monett|MO|65708|(417) 235-7625|https://www.monazchurch.com/
+o226112165373709|Red Oak Baptist Church|36.2757|-93.1535|baptist|1615 US-62|Harrison|AR|72601|(870) 741-4674|http://www.redoakbaptist.com
+o22628626895455|Freedom Fellowship Church|36.6372|-93.2737||2920 W 76 Country Blvd|Branson|MO|65616
+o226468814895146|Fellowship At Cross Creek|36.6460|-93.1729||505 Cedar Park Rd|Branson|MO|65616|(417) 335-8008|http://www.fellowshipatcrosscreek.com/
+o227111697030373|Integrity Hills|36.5161|-93.2888||385 Honesty Trl|Ridgedale|MO|65739|(417) 334-5248|http://www.integrityhills.com
+o227194458720317|Pilgrim’s Rest Free Will Baptist Church|36.1810|-93.9765|baptist|20467 E Hwy 412|Springdale|AR|72764
+o227554248414679|Waymark Church|36.8911|-93.9219|baptist|2581 State Highway 37|Monett|MO|65708|(417) 235-7466|http://www.waymarkchurch.com/
+o227568277519875|Blessing Heights Worship Center|36.6636|-93.8788||Farm Road 1107|Cassville|MO|65625|(417) 847-4061|https://www.yellowpagesgoesgreen.org/Cassville-MO/Blessing
+o229669926903135|Grace Apostolic Church|36.6675|-93.0983|pentecostal|10726 State Hwy 76|Forsyth|MO|65731|(417) 546-7771
+o231164589099145|Mid-America Mission|36.3102|-93.3649||54 Country Road 8052|Green Forest|AR|72638|(870) 437-2852|http://www.mam-wabc.org/
+o231448836132696|Jasper United Methodist Church|36.0066|-93.1888|methodist|400 Clark St|Jasper|AR|72641|(870) 446-2089
+o232054310771345|Rock Branch Baptist Church|36.3267|-93.9407|baptist|19956 Rocky Branch Rd|Little Flock|AR|72756|(479) 925-7283|http://rockybranchresorts.com
+o232179741417285|Praise and Worship Lutheran Church|36.6855|-93.3399|lutheran|9138 E State Highway 76|Branson West|MO|65737|(417) 386-1150|http://www.branson.church/
+o232506768774545|Bellefonte United Methodist Church Pastor|36.2004|-93.0457|methodist|122 Jones Dr|Harrison|AR|72601|(870) 743-1388
+o234762063761852|Harrison First Assembly|36.2306|-93.1239||1329 W Stephenson Ave|Harrison|AR|72601|(870) 741-5538|http://www.harrisonfirst.com/
+o234876049228317|Liberty Baptist Church - Monett|36.9014|-93.9370|baptist|610 S Eisenhower St|Monett|MO|65708|(417) 235-6718|http://www.libertybaptistmonett.com/
+o235021543626313|Mt Branson Church of God|36.6436|-93.2064|pentecostal|199 Carter Rd|Branson|MO|65616|(417) 239-3330|http://www.mtbransonchurchofgod.org/5715.html
+o235154729984546|House of Worship Church|36.1999|-93.9142||22174 Highway 303|Hindsville|AR|72738|(479) 789-2895|https://www.dandb.com/businessdirectory/houseofworshipofhindsville...
+o235596513211313|Real Life Church - Hollister, MO|36.6224|-93.2020||136 Hill Billy Ln|Hollister|MO|65672|(417) 334-6970|https://www.reallifehollister.com/
+o235826099488968|First Free Will Baptist Church|36.3774|-93.5824|baptist|908 US-62 Spur|Berryville|AR|72616|(870) 423-3810
+o23584357601749|First Southern Baptist Church|36.1083|-93.9769|baptist|716 E Bowen Blvd|Fayetteville|AR|72703|(479) 442-0204|https://www.instagram.com/fsbcgoshen/
+o235847834583337|Evergreen Church of Christ|36.1814|-93.9777|churchofchrist|20415 E Highway 412|Springdale|AR|72764
+o236136964674910|The Church of Monett|36.9438|-93.9361||22937 Lawrence 1070|Pierce City|MO|65723|(417) 693-1358|https://youtube.com/@earlychurchtruth
+o236839215042064|Reeds Spring Community Church of Nazarene|36.7332|-93.3881|nazarene|37 Leighs Way|Reeds Spring|MO|65737|(417) 272-8922
+o237334666653433|Wrights Chapel Church|36.9114|-93.4311||8929 State Highway AA|Crane|MO|65633|(417) 369-0125
+o238201923869486|Marble Falls Baptist Church|36.1132|-93.1231|baptist|Erbie Rd|Marble Falls|AR|72648|(870) 365-0734
+o23843999416264|Grace Baptist Church of Cassville MO|36.7129|-93.8043|baptist|14970 Farm Road 2150|Cassville|MO|65625||https://www.gracebaptistchurchcassvillemissouri.com/
+o238532806202631|Crossroads Community Church|36.0908|-93.9087|nondenom|32529 AR-295|Hindsville|AR|72738|(479) 200-0457
+o23879459631632|Forsyth Christian Church|36.7239|-93.1263||13464 US-160|Forsyth|MO|65653|(417) 546-8342
+o238838909337432|Presley Chapel United Methodist|36.1515|-93.6825|methodist|3091 Madison 1335|Huntsville|AR|72740|(479) 738-6890|https://www.huntsvillepresleychapelumc.org
+o239936516643589|Faith Tabernacle|36.8046|-93.4712||302 Hill Dr|Galena|MO|65656|(417) 357-6343|http://faithtabernacle.org.ng
+o239994293223909|Grace Independent Methodist Church|36.9295|-93.9140|methodist|810 13th St|Monett|MO|65708|(417) 235-5351
+o240360440972215|Pleasant Grove Baptist Church|36.9261|-93.3267|baptist|121 Troy Creek Rd|Highlandville|MO|65669|(417) 641-0225|https://www.pleasantgrovesbc.org/
+o242223704255408|Hindsville First Baptist Church|36.1304|-93.8162|baptist||Hindsville|AR
+o242930300039156|Holiday Island Community Church|36.4924|-93.7388|nondenom|188 Stateline Dr|Holiday Island|AR|72631|(479) 253-8200|http://www.hicchurch.com/
+o243016893353187|Life360 Spokane Church|36.8636|-93.3006||189 Calabash Dr|Spokane|MO|65669|(417) 447-9000|https://life360.org/spokane
+o243731940718046|Berryville Church of Christ|36.3760|-93.5824|churchofchrist|909 W Trimble Ave|Berryville|AR|72616|(870) 423-3068
+o244587094470459|Ponce Pentecostal Church|36.7029|-93.4588|pentecostal|3667 State Highway Y|Galena|MO|65656|(417) 839-5390
+o244792065996483|King's Chapel Branson|36.6428|-93.2525||1839 W 76 Country Blvd|Branson|MO|65616|(417) 231-0133|https://www.kingsbranson.com/
+o244910554941237|Gunter Church|36.6895|-93.9013||10758 Farm Road 2165|Cassville|MO|65625
+o246292621732827|Church of Truth|36.1008|-93.9897||122 Tuttle Rd|Goshen|AR|72703
+o246840907193204|Iglesia Palabras de Vida Eterna en Monett, MO.|36.9198|-93.9292||201 Euclid Ave|Monett|MO|65708|(417) 489-6558||||es
+o247215830575224|First Assembly of God Church|36.3784|-93.7429|pentecostal|350 Frontage Rd|Eureka Springs|AR|72632|(479) 253-8909|https://www.eurekasprings1st-ag.org/
+o247288244527047|First Christian Church of Purdy|36.8176|-93.9235|disciples|200 W Barry Ave|Purdy|MO|65734|(417) 489-4370|http://fccofpurdy.com/
+o247653231069544|Trinity Baptist Church|36.3822|-93.5691|baptist|204 Trinnen Ln|Berryville|AR|72616|(870) 423-2340|https://tbcberryville.org/
+o248453459976362|Harvest Assembly|36.4595|-93.4486||9866 AR-21|Berryville|AR|72616|(870) 749-2750|http://www.harvestassemblyar.org/
+o249080996580164|First Baptist Church of Omaha|36.4480|-93.1905|baptist|199 Church St|Omaha|AR|72662|(870) 426-5800|https://give.idonate.com/omaha-first-baptist-church/give
+o249526993642194|Aurora church of CHRIST|36.9557|-93.7199|churchofchrist|1700 S Jefferson Ave|Aurora|MO|65605|(417) 840-0693|http://www.auroracoc.com/
+o249709259131153|Washburn 1st Baptist Church|36.5910|-93.9656|baptist|618 2nd St|Washburn|MO|65772|(417) 826-5000|http://fbcwashburn.com/
+o250012264584532|Hilltop Church of God|36.6262|-93.1445|pentecostal|197 Rustic Acres Rd|Kirbyville|MO|65679|(417) 335-5266|https://www.continuetogive.com/4883841/donation_prompt
+o250136783175343|West 76 church of Christ|36.6365|-93.2789|churchofchrist|206 Ellen St|Branson|MO|65616|(417) 332-2154|https://w76churchofchrist.com/
+o250219360957026|St Edwards Catholic Church|36.6882|-93.8652|catholic|107 W 17th St|Cassville|MO|65625|(417) 847-4948
+o250448876199048|First Baptist Church|36.6206|-93.6097|baptist|25896 MO-YY|Shell Knob|MO|65747|(417) 858-3496|http://firstbaptistshellknob.com/
+o250785907050308|United Methodist Church|36.6789|-93.8700|methodist|601 Gravel St|Cassville|MO|65625|(417) 847-2328|http://umccassville.org/
+o251482115731775|First Baptist Church|36.9280|-93.2839|baptist|3744 State Hwy EE|Highlandville|MO|65669|(417) 443-3334|https://www.abc-usa.org
+o251881162843266|Jasper Church of Christ|36.0055|-93.1862|churchofchrist|214 S Stone St|Jasper|AR|72641|(870) 688-5650
+o252813995255208|Trinity Baptist Church|36.2357|-93.1989|baptist|5580 Highway 392 W|Harrison|AR|72601|(870) 743-3131|https://www.trinitychurchkelowna.ca
+o252984730806370|Ozark Mountain Community Church|36.5420|-93.3627|nondenom|8043 State Hwy 86|Blue Eye|MO|65611|(417) 779-7777|http://www.ozarkmountaincc.org/
+o253337987739983|King's Chapel Berryville|36.3755|-93.5844||910 W Trimble Ave|Berryville|AR|72616
+o253762873422427|Monett Community Church|36.9279|-93.9037|nondenom|2101 E Cleveland St|Monett|MO|65708|(417) 235-6200|http://www.monettcommunity.church/
+o254044698923786|Purdy Pentecostal church|36.0921|-93.5743|pentecostal|9752 Madison 2340|Huntsville|AR|72740
+o254244922206823|Restoration Life|36.2521|-93.2204|||Harrison|AR|72601|(870) 741-1204
+o254619389833983|Northvale Baptist Church|36.2541|-93.1189|baptist|310 N Adams St|Harrison|AR|72601|(870) 741-3630|http://www.northvalebaptist.com/
+o255056101415535|Aurora Living Water Church of the Nazarene|36.9614|-93.7165|nazarene|300 E Hadley St|Aurora|MO|65605|(479) 644-6043|http://pastorjeanna.wixsite.com/auroracotn
+o255698979569593|Chapel of Grace|36.9118|-93.9564||1153 Farm Road 1060|Monett|MO|65708|(417) 839-4942|https://chapelofgracemo.wixsite.com/my-site
+o258094034129781|Faith Chapel|36.9022|-93.5583||201 East Ave|Crane|MO|65633|(417) 723-8877|https://faith-chapel-mo.hub.biz/
+o258658995045662|Walnut Shade Baptist Church|36.7299|-93.1932|baptist|8309 US-160|Walnut Shade|MO|65771|(417) 251-2397
+o259872081372484|Iglesia Tabernaculó de Cristo|36.3707|-93.5741||404 W Freeman Ave|Berryville|AR|72616|||||es
+o259980449802740|Harrison Faith Church|36.1987|-93.1255|pentecostal|112 Valley View Church Rd|Harrison|AR|72601|(870) 741-2635|http://www.harrisonfaith.org/
+o260986482478936|Life360 Hollister|36.6222|-93.2170||155 2nd St|Hollister|MO|65672|(417) 294-4173|http://www.life360.org/
+o261842453353469|Carr Lane Baptist Church|36.5070|-93.5729|baptist|Address: 9276 W|Shell Knob|MO|65747|(417) 858-2509
+o264660181281902|Washburn United Methodist Church|36.5894|-93.9654|methodist|405 W 1st St|Washburn|MO|65772|(417) 826-5885
+o264660761868160|Branson Calvary Apostolic United Pentecostal Church|36.6148|-93.2270|pentecostal|221 Clift Ct|Hollister|MO|65672|(417) 335-2399|http://www.bransoncac.org/
+o264962525564848|Ozark Mountain Assembly of God|36.6537|-93.4158|pentecostal|50 Trail Ridge Dr|Kimberling City|MO|65686|(417) 739-2606|http://ozarkmountainassembly.com
+o267460216710988|First Baptist Church|36.6712|-93.9402|baptist|102 Cass Ave|Exeter|MO|65647|(417) 835-5433|http://www.fbcfultonmo.org
+o267545709327445|Miracle Lighthouse Church|36.3128|-93.2004||1114 Ridgway Loop|Harrison|AR|72601|(870) 743-5954
+o268304995405937|First Baptist Church|36.9232|-93.9253|baptist|411 3rd St|Monett|MO|65708|(417) 235-6150|http://www.fbcmonett.com
+o268475459659709|Pentecostal Life Center of Monett|36.9155|-93.9174|pentecostal|509 Dairy St|Monett|MO|65708|(417) 529-1570
+o269125900838266|Trinity Presbyterian Church|36.6290|-93.6256|presbyterian|24596 MO-39|Shell Knob|MO|65747|(417) 858-3902|http://trinityshellknob.net/
+o269364314465204|Proclaiming Jesus|36.2298|-93.1057||215 E Stephenson Ave|Harrison|AR|72601|(870) 420-3838|http://www.proclaimingjesus.com/
+o270219969317270|Cornerstone Family Church|36.2469|-93.1346||912 Goblin Dr|Harrison|AR|72601||https://www.youtube.com/channel/UC30JEXxSkH9FGh75jVBtUOg
+o270791771815248|Real Ministries|36.2294|-93.1098|||Harrison|AR|72601|(870) 204-6998|http://www.realministries.church/
+o270891272765364|Countryside Christian Church|36.9342|-93.9373||1200 N Eisenhower St|Monett|MO|65708|(417) 235-5539|http://cccmonett.org/
+o271114800258880|Aurora Bible Church|36.9819|-93.7358|nondenom|550 State Hwy 39|Aurora|MO|65605|(417) 678-5508
+o271491142080201|Christian Ministries Church|36.9474|-93.4762||802 Riley Dr|Billings|MO|65610|(417) 369-0445|http://www.CMChurch.net/
+o27204616623364|Selmore Baptist Church|36.9669|-93.2301|baptist|4768 Selmore Rd|Ozark|MO|65721|(417) 582-6483|http://www.selmorebaptist.com/
+o272876980305630|Sanctuary Pentecostal Church|36.4514|-93.1891|pentecostal|23714 Old U.S. Hwy 65|Omaha|AR|72662|(870) 302-8115
+o273361124295029|The Sanctuary of Hope|36.6883|-93.2157|pentecostal|1790 Bee Creek Rd|Branson|MO|65616|(417) 336-4673|http://www.thesanctuaryofhope.org/
+o273450237810991|Sanctuary of Hope Church Berryville AR|36.3824|-93.5784||704 Trinnen Ln|Berryville|AR|72616|(870) 416-5250
+o27351269734197|Immanuel Baptist Church|36.9829|-93.2925|baptist|135 Jones Rd|Ozark|MO|65721|(417) 724-0966|http://www.ibcnixa.org/
+o275110518465265|Valley View Baptist Church|36.3949|-93.6911|baptist|6413 Hwy 62 W|Eureka Springs|AR|72632|(479) 253-5714|http://valleyviewbaptist.freesite.website
+o275719744213351|Northside MB Memories|36.3808|-93.5669|baptist|No Adress|Berryville|AR|72616
+o277935793449694|Church of Christ|36.6567|-93.4188|churchofchrist|7 Northwoods Dr|Kimberling City|MO|65686|(417) 739-2743
+o278281573833706|First Assembly of God|36.3566|-93.5541|pentecostal|907 S Main St|Berryville|AR|72616|(870) 423-2228|http://www.onthehill.church/
+o279687249598083|Light House Full Gospel|36.5114|-93.7068|pentecostal|32683 State Hwy 86|Eagle Rock|MO|65641|(870) 480-3965|https://www.lighthousefullgospeleaglerock.com/
+o280065662367908|Mill Street Church of Christ|36.6822|-93.8654|churchofchrist|1104 Mill St|Cassville|MO|65625|(417) 847-2374|http://millstreetcoc.com
+o2893146704107|Huntsville United Methodist Church|36.0873|-93.7393|methodist|500 W Main St|Huntsville|AR|72740|(479) 738-6890|http://www.huntsvillepresleychapelumc.org/
+o29066639114666|Calvary Baptist Church|36.0824|-93.7449|baptist|263 Airport Rd|Huntsville|AR|72740|(479) 738-1030|http://www.cbchuntsville.net/
+o29527461921547|Finley River Cowboy Church|36.9306|-93.2812||217 Birdie Cir #8329|Highlandville|MO|65669|(417) 840-4773
+o29960723337285|Bergman church of Christ|36.3096|-93.0176|churchofchrist|8647 AR 7|Bergman|AR|72601
+o30018199915627|Grace Lutheran Church|36.9632|-93.7165|lutheran|1120 S Park Ave|Aurora|MO|65605|(417) 678-3603|http://www.gracelutheranaurora.com/
+o30527648352496|Oasis Church|36.2801|-93.0655||55 Sansing Hollow Rd|Harrison|AR|72601|(870) 688-0033|http://oasischurchar.com/
+o31500299425350|Holy Family Catholic Church|36.5841|-93.5964|catholic|28560 State Highway 39|Shell Knob|MO|65747|(417) 858-2518|http://www.holyfamilyskmo.org
+o31523502802274|First Christian Church|36.4001|-93.7135|disciples|763 Passion Play Rd|Eureka Springs|AR|72632|(479) 253-8015|http://www.firstchristian-es.com/
+o31630575867763|Freedom 4one|36.9755|-93.7227||35 W Olive St|Aurora|MO|65605|(417) 678-6909
+o31823615883349|Healing River Ministry Center|36.5596|-93.4362||184 Whitney Ln|Lampe|MO|65681|(417) 559-3979
+o32752030926046|Sardis General Baptist|36.6587|-93.1015|baptist|10034 State Highway 76|Forsyth|MO|65653|(417) 546-3052
+o32760719239143|Kimberling City United Methodist Church|36.6308|-93.4237|methodist|57 Kimberling City Ctr Ln|Kimberling City|MO|65686|(417) 739-4395|https://kimberlingcitymethodist.com/
+o33190305266019|Shepherd's Heart Branson|36.6491|-93.2652||2849 Gretna Rd|Branson|MO|65616|(417) 664-7643|http://shepherdsheart.church/
+o33299384733169|Faith Baptist Church|36.2113|-93.0757|baptist|7 Kingdom Way|Harrison|AR|72601|(870) 743-5275
+o35335126936061|Hope Church|36.1355|-93.9252||297 Madison 7150|Hindsville|AR|72738|(479) 789-2854|http://basser2.wix.com/hope-church
+o35435099749578|St. Andrew Presbyterian Church @ Hideaway|36.6642|-93.4963|presbyterian|1850 Hideaway Rd|Galena|MO|65656|(417) 496-6723
+o37048483943276|Citizens Church - Branson|36.6930|-93.2156||112 Business Park Dr|Branson|MO|65616|(951) 897-4776|https://forms.gle/wzGpaMM5ruQr9o3LA
+o38165113365818|Green Forest Cowboy Church|36.3528|-93.4349||687 Highway 103 N|Green Forest|AR|72638|(479) 619-6576
+o38246617243988|Church 2414|36.5294|-93.3692||1435 Peace in Valley Rd|Blue Eye|MO|65611
+o38381463831755|Community Lutheran Church|36.5451|-93.7538|lutheran|28990 State Hwy 86|Eagle Rock|MO|65641|(417) 271-4383|http://www.lutherancommunity.com/
+o38387206000651|Bellefonte Church of Christ|36.1879|-93.0297|churchofchrist|4464 Highway 65 S|Harrison|AR|72601|(870) 743-1212|http://www.bellefontecofc.org/
+o41774794779232|Christian Church Community Center|36.8994|-93.5724||106 E Edgewood Ave|Crane|MO|65633||https://youtube.com/@cranechristianchurch
+o43145779035003|Ozark Baptist Church|36.2973|-93.0244|baptist|7754 Highway 7 N|Harrison|AR|72601|(870) 741-4957|http://www.ozarkbaptistchurchbergman.com/
+o43757179873556|Cedar Ridge Baptist Church|36.6735|-93.5254|baptist|742 Buttermilk Spring Rd|Galena|MO|65656|(417) 538-2607|http://www.cedarridgebaptist.com/
+o45449376241452|Shell Knob First Christian Church|36.5050|-93.5649|presbyterian|23222 State Highway 39|Shell Knob|MO|65747|(417) 858-8200|https://fcc4him.com/
+o45905911895391|Green Forest First Assembly|36.3514|-93.4363|pentecostal|673 Ar 103 Hwy N|Green Forest|AR|72638|(870) 438-5800|http://www.greenforestfirstag.org/
+o46421907210093|Talking Rocks Road Baptist Church|36.6762|-93.3708|baptist|1106 Talking Rocks Rd|Reeds Spring|MO|65737|(417) 272-1462|http://talkingrockroadbaptistchurch.com/
+o46604287084730|Community Presbyterian Church|36.6856|-93.1172|presbyterian|271 Main St|Forsyth|MO|65653|(417) 546-2584|http://www.compresby.org/
+o47244212767752|Calvary Temple Full Gospel Church|36.5401|-93.3392|pentecostal|6350 State Hwy 86|Blue Eye|MO|65611|(417) 779-3269
+o4880198001455|St. Ambrose Orthodox Mission|36.6879|-93.3414|orthodox|9310 State Hwy 76 Unit 3|Reeds Spring|MO|65737||http://stambrosebranson.com/
+o48993708399402|Omaha United Methodist Church|36.4479|-93.1910|methodist|205 Church St|Omaha|AR|72662|(870) 688-1467
+o49025619877478|Aurora Fundamental Methodist Church|36.9574|-93.7199|methodist|1518 S Jefferson Ave|Aurora|MO|65605|(417) 678-5608|https://aurorafmy.wordpress.com/
+o49416676499397|Lakeside Christian Church|36.6057|-93.6124||22321 Oak Ridge Dr|Shell Knob|MO|65747|(817) 975-0013|http://lakeside-christianchurch.com/
+o51495493095227|Central Community UMC- Shell Knob|36.6214|-93.6141|methodist|25682 MO-YY|Shell Knob|MO|65747|(417) 858-6707|http://www.ccumcshellknob.org/
+o51646518275175|Oneness Church|36.7210|-93.3564||280 Roark Ln|Branson West|MO|65737|(417) 230-0102|http://www.onenesschurch.org/
+o51813631012886|Living Word Church|36.6924|-93.3734||50 Hope Way|Reeds Spring|MO|65737|(417) 272-1959|http://www.lwcbranson.org/
+o52572357206304|Branson Baptist Church|36.6452|-93.2203|baptist|311 W Atlantic St|Branson|MO|65616|(417) 331-0607
+o5341603833607|Kimberling City Seventh Day Adventist Church|36.6577|-93.4170|adventist|3 James River Rd|Kimberling City|MO|65686|(417) 739-4018|https://kimberlingcitymo.adventistchurch.org/
+o53600426165460|Promesa Church- Assemblies of God|36.9135|-93.9325|pentecostal|7916 FM RD 2057|Purdy|MO|65734
+o54395190383352|Crane Bible Baptist Church|36.8983|-93.5764|baptist|209 South St|Crane|MO|65633|(417) 723-5464|http://www.cranechurch.com
+o56646179261274|Huntsville Freewill Baptist Church|36.0934|-93.7361|baptist|702 N College St|Huntsville|AR|72740|(479) 738-1789
+o57209242391791|Crooked Creek Cowboy Church|36.1841|-93.0564|||Harrison|AR|||http://crookedcreekcowboychurch.org/
+o57968996487068|Hilltop Church|36.8905|-93.5740|methodist|810 State Highway D|Crane|MO|65633|(417) 723-5821|http://www.cranefmchurch.webs.com
+o58360869760802|Golden Baptist Church|36.5242|-93.6553|baptist|28563 State Highway J|Golden|MO|65658|(417) 271-3605|http://goldenbaptist.com/
+o59838682007632|Hartwell Church of Christ|36.1160|-93.7926|churchofchrist|9074 US-412|Huntsville|AR|72740||https://jobeth12.wixsite.com/churchofchrist
+o6003886366230|All Faith United Methodist Church|36.5391|-93.7486|methodist|29497 MO-86|Eagle Rock|MO|65641|(417) 271-3737|http://www.umc.org
+o60389808435458|St Joseph Anglican Church|36.6426|-93.1877|episcopal|398 Sunrise Cv|Branson|MO|65616|(417) 544-0923|https://bransonanglican.com/
+o60451860336637|Marionville Assembly of God Church|36.9978|-93.6279|pentecostal|701 E Collier St|Marionville|MO|65705|(417) 258-2120|http://www.marionvilleassemblyofgod.com/
+o61008957329391|Life Fellowship|36.9608|-93.7178||211 E Walnut St|Aurora|MO|65605
+o62006171559590|Connection Point Church Monett|36.9314|-93.9210||700 E Sycamore St|Monett|MO|65708|(417) 235-3129
+o62144625378276|Shiloh Baptist Church|36.2186|-93.0827|baptist|1802 Campus Ave|Harrison|AR|72601|(870) 743-5977|http://www.shilohchurch.net/
+o62959773319473|Seventh-day Adventist Church|36.9235|-93.9245|adventist|412 4th St|Monett|MO|65708|(417) 635-1119|https://www.adventistdirectory.org
+o63648176676126|Victor Baptist Church|36.7158|-93.2297|baptist|1115 Victor Church Rd|Branson|MO|65616|(417) 336-4210|http://www.victorbaptist.net/
+o63670318711641|Marionville Church of the Nazarene|36.9975|-93.6349|nazarene|503 S Necessity St|Marionville|MO|65705|(417) 463-7711
+o63718861486628|Shepherd of the Lakes Lutheran Church|36.7174|-93.1264|lutheran|13904 US-160|Forsyth|MO|65653|(417) 546-2246|http://www.sheplakeslcms.com/
+o64618856468795|Faith Christian Family Church|36.3835|-93.7366||157 Huntsville Rd|Eureka Springs|AR|72632|(479) 253-7414|http://www.faithchristianfamilychurch.com
+o65743305083272|First Free Will Baptist Church|36.9311|-93.9276|baptist|107 W Sycamore St|Monett|MO|65708|(417) 235-5668|http://www.biblegateway.com/votd/get/
+o65971883079214|Real life assembly|36.9346|-93.8992||23544 Lawrence 1090|Monett|MO|65708|(417) 235-3474
+o66009979944230|Aurora Church of Christ|36.0701|-93.7314|churchofchrist|6054 AR-74|Huntsville|AR|72740|(479) 530-3296
+o67594078566593|Branson East Seventh-day Adventist Church|36.6290|-93.1334|adventist|6200 MO-76|Kirbyville|MO|65679|(417) 598-7644|http://www.adventist.org/
+o67702059827307|Iglesia Misionera Pentecostes|36.3354|-93.4335|pentecostal|224 E Main St|Green Forest|AR|72638|(870) 438-4544||||es
+o69118709713593|Branson First Church of the Nazarene|36.6376|-93.2199|nazarene|300 W Hensley St|Branson|MO|65616|(417) 334-4308|http://www.BransonFirstChurch.com/
+o69223032897537|Nueva Vision Ministry|36.9307|-93.9164||1005 E Sycamore St|Monett|MO|65708|(870) 480-3163
+o69828625428418|Lost Bridge Community Church|36.4103|-93.9220|nondenom|12772 Lodge Dr|Garfield|AR|72732|(479) 640-0064
+o71223277636505|First Southern Baptist Church|36.4815|-93.7424|baptist|6 Dove Cir|Holiday Island|AR|72631|(479) 253-6711
+o718579029843|Clifty Chapel Free Will Baptist|36.2527|-93.8904|baptist|11855 Cottage Hill Rd|Rogers|AR|72756|(479) 789-5841
+o72491566607635|River of Life Pentecostal Church|36.9254|-93.9111|pentecostal|1504 Glen St|Monett|MO|65708|(417) 235-1909
+o72700465113218|Eagle Heights Baptist Church|36.2359|-93.0990|baptist|703 E Walters Ave|Harrison|AR|72601|(870) 741-5148|http://www.ehbcharrison.org/
+o72713414027|Soul Purpose Ministries|36.3296|-93.4357||801 S Springfield St|Green Forest|AR|72638|(870) 438-5776|http://www.soulpurposeministries.org
+o72814423936584|Craig Hollow Church|36.9443|-93.3028||339 Aspen Rd|Highlandville|MO|65669
+o73414862529040|First Presbyterian Church|36.9718|-93.7209|presbyterian|4 E College St|Aurora|MO|65605|(417) 678-2422|http://www.firstpresaurora.com/
+o73569770516194|Upper Room Church Branson|36.7006|-93.2205||8057 SE Outer Rd|Branson|MO|65616||http://www.upperroomchurch.co/
+o75179001793437|New Hope Fundamental Methodist Church|36.9397|-93.9172|methodist|1701 N 9th St|Monett|MO|65708|(417) 229-1019
+o75637242275973|Reavisville First Baptist Church|36.8827|-93.6636|baptist|Physical Address is 23029 State Hwy TT|Crane|MO|65633|(417) 723-5616
+o75654022506417|Land of Goshen Freewill Baptist Church|36.0970|-93.9846|baptist|365 Tuttle Rd|Goshen|AR|72727|(479) 601-4326
+o76013628996392|New Life Restoration Center|36.5729|-93.2505||229 Carpenter Dr|Hollister|MO|65672|(417) 334-8870|http://www.nlrestorationcenter.org/
+o77954767343686|Ridgedale Assembly of God|36.5086|-93.2268|pentecostal|3220 Ridgedale Rd|Ridgedale|MO|65739|(417) 335-1701|http://ridgedaleag.com/
+o78158321428170|New Life Fellowship|36.8930|-93.5783|pentecostal|209 Leah Ave|Crane|MO|65633|(417) 723-8028|https://www.youtube.com/@PastorCodyNLF
+o7857443410804|Gateway Branson Church|36.6438|-93.2880||3522 Keeter St|Branson|MO|65616|(417) 337-2402|http://www.gatewaybranson.net/
+o79014385081789|Pleasant Ridge Baptist Church|36.9599|-93.7961|baptist||Verona|MO||(417) 498-6733
+o7921563319714|The New Freedom Worship Center|36.8078|-93.9241||7924 Private Rd 2086|Purdy|MO|65734|(417) 442-3145|https://www.facebook.com/share/1VNDLF7Jnw/
+o79438550296130|Emmanuel Baptist Church|36.4486|-93.1935|baptist|301 College Rd|Omaha|AR|72662|(870) 426-4656|https://www.ebcomaha.com/
+o79850711727707|Hurley Baptist Church|36.9309|-93.5120|baptist|5995 State Highway A|Hurley|MO|65675|(417) 369-9933|http://www.HurleyBaptistChurch.com/
+o8007523967382|Wilderness Church|36.6680|-93.3404||399 Silver Dollar City Pkwy|Branson|MO|65616|(417) 336-7100|https://www.pinterest.com/sdcattractions/wilderness-church-weddings
+o80389914255487|Brookside Church|36.7290|-93.1781||10123 US-160|Merriam Woods|MO|65740|(417) 302-2195|http://www.brooksidechurch.cc/
+o80394350947675|Awaken Church|36.9686|-93.7165||700 S Park Ave|Aurora|MO|65605|(217) 530-7068|http://awakenaurora.com/
+o80660461183900|calvary baptist church|36.6055|-93.4599|baptist|5610 13-300|Kimberling City|MO|65686|(417) 739-1156
+o81310631197089|Edgewater Community Church|36.7341|-93.4874|nondenom|202 Edgewater Village Dr|Cape Fair|MO|65624|(417) 538-0160|http://edgewatercommunitychurch.org/
+o81564523355223|Youngberg Chapel|36.9454|-93.7922|||Verona|MO|65769|(417) 498-6511
+o81617032766233|Batavia Assembly of God|36.2507|-93.2167|pentecostal|7883 Highway 392 W|Harrison|AR|72601|(870) 741-3660|http://www.bataviaag.com/
+o82223233519158|New Hope Assembly of God|36.9044|-93.5735|pentecostal|112 Main St|Crane|MO|65633|(417) 723-0250|https://newhopecraneag.org/
+o8555410916256|The Stone|36.4646|-93.1912|||Omaha|AR|72662|(870) 210-1284
+o85699849931584|Jamesville Baptist Church|36.9595|-93.3704|baptist|213 Riverview Rd|Clever|MO|65631
+o86025662909587|Church of Christ|36.6682|-93.2473|churchofchrist|432 Eagle Rock Rd|Branson|MO|65616|(417) 239-1036|http://eaglerockroadchurchofchrist.com/
+o87076001077246|Reavisville First Baptist Church|36.8948|-93.6159|baptist|Physical Address is 23029 State Hwy TT|Crane|MO|65633
+o88595915332040|Keystone Baptist Church|36.7632|-93.3470|baptist|150 Keystone Rd|Reeds Spring|MO|65737|(417) 272-8353
+o89316326451459|First Baptist Church, Crane|36.8901|-93.5628|baptist|30 N Hallelujah Dr|Crane|MO|65633|(417) 723-5273
+o8940768037601|St Andrew Presbyterian Church|36.6540|-93.4202|presbyterian|30 James River Rd|Kimberling City|MO|65686|(417) 739-4357|http://www.sapckc.org/
+o89413178067450|Vine Life Church|36.2018|-93.0477|pentecostal||Bellefonte|AR
+o90289504439587|Iglesia Hispana Evangelica Dios Es Amor|36.6400|-93.2401||1208 W 76 Country Blvd|Branson|MO|65616|(417) 230-0216||||es
+o91048487719639|Ozark Mountain United Pentecostal Church|36.9690|-93.2306|pentecostal|4619 Selmore Blvd|Ozark|MO|65721|(417) 581-4729|https://linktr.ee/myomp
+o91651528929384|New Life Church|36.3935|-93.5646|||Berryville|AR|72616
+o91670203341989|Cassville Church of the Nazarene|36.7011|-93.8845|nazarene|16341 Business Highway 37 North|Cassville|MO|65625|(316) 737-7394
+o92052732309546|Ridgeway Church of Christ|36.3170|-93.2040|churchofchrist|1442 Ridgeway Loop N|Harrison|AR|72601|(870) 741-0214|http://ridgewaychurchofchrist.org
+o92583144931661|Piney Point Baptist Church|36.2766|-93.9818|baptist|10591 Piney Rd|Rogers|AR|72756|(479) 925-2099
+o93202451884557|Life Abundant Church|36.3135|-93.0081||397 Sorrell St|Harrison|AR|72601|(870) 704-4040|http://www.lifeabundant.church/
+o93833521587785|First United Methodist Church|36.9399|-93.9275|methodist||Monett|MO|65708|(417) 235-7444
+o96847505333072|Ignite Church at Lakewood|36.7157|-93.3743||19585 MO-413|Branson West|MO|65737|(417) 272-9813|http://www.lakewoodchurchbranson.com/
+o98052025798519|CrossRoads Community Church|36.2579|-93.0939|nondenom|2658 Old Bergman Rd|Harrison|AR|72601|(870) 741-1482|http://www.crossroadsharrison.org/
+o9832085055447|St Stephen's Episcopal Church|36.9263|-93.9221|episcopal|601 E Benton St|Monett|MO|65708|(417) 235-3330
+o99390359826317|Pentecostal Tabernacle|36.2381|-93.0948|pentecostal|909 E Washington Ave|Harrison|AR|72601|(870) 743-2846
+w1028499548|Saint Anne Catholic Church|36.3582|-93.5598|catholic|614 South Main Street|Berryville|AR|72616|(870) 423-3927|http://www.stannesberryville.com/
+w1028766674|Saint John the Evangelist Catholic Church|36.0793|-93.7292|catholic|411 Crossbow Road|Huntsville|AR|72740|(479) 738-2282|https://www.dolr.org/parishes/st-john-evangelist-church-huntsville
 w1060129679|new hope|36.5244|-93.9394||Main Street|Seligman|MO
 w1060183594|Capps Road Church of Christ|36.2352|-93.1304|churchofchrist|407 Bella Vista Street|Harrison|AR|72601|(870) 741-5151|https://cappsroad.org/
 w1060184228|First Presbyterian Church|36.2326|-93.1353|presbyterian|220 North Arbor Drive|Harrison|AR|72601|(870) 741-2464|https://www.fpcharrison.org/
-w1060184888|Emmanuel Baptist Church|36.2221|-93.1165|baptist|729 West Gordon Avenue|Harrison|AR|72601
+w1060184888|Emmanuel Baptist Church|36.2221|-93.1165|baptist|729 West Gordon Avenue|Harrison|AR|72601|(870) 741-2649|https://www.ebcportales.com
 w1060188772|First Lutheran Church|36.2602|-93.1456|lutheran|1001 Gipson Road|Harrison|AR|72601|(870) 741-9777|https://www.flchar.com/
-w1095750415|Emmanuel Baptist Church|36.6764|-93.8826|baptist|821 Old Exeter Road|Cassville|MO|65625
-w1095750416|First Christian Church|36.6761|-93.8839|baptist|925 Old Exeter Road|Cassville|MO|65625
+w1095750415|Emmanuel Baptist Church|36.6764|-93.8826|baptist|821 Old Exeter Road|Cassville|MO|65625|(417) 847-3239|http://ebccassville.com/
+w1095750416|First Christian Church|36.6761|-93.8839|baptist|925 Old Exeter Road|Cassville|MO|65625|(417) 847-2460|https://www.fcccassville.com/
 w1277957744|Morgan Chapel|36.6690|-93.3096|||Branson|MO
-w1278691036|Gateway Assembly of God Church|36.4938|-93.9263|pentecostal||Gateway|AR
+w1278691036|Gateway Assembly of God Church|36.4938|-93.9263|pentecostal|20392 Cemetery Rd|Gateway|AR|72732|(479) 656-1245|http://Www.gatewaychapel.wix.com/gatewaychapelar
 w1302910489|Upper Smyrna Church|36.1243|-93.7659|||Huntsville|AR
 w1302910490|Lower Smyrna Church|36.1233|-93.7505|||Huntsville|AR
-w1328585748|Grace Worship Center|36.2945|-93.2953||303 Main Street West|Alpena|AR|72611
+w1328585748|Grace Worship Center|36.2945|-93.2953||303 Main Street West|Alpena|AR|72611|(870) 437-2948
 w1334390926|Branson United Methodist Church|36.6396|-93.2399|methodist|1208 W 76 Country Boulevard|Branson|MO|65616|(417) 334-3423|https://bransonumc.org/
-w1355506678|Williams Memorial Chapel|36.6180|-93.2407|||Branson|MO
+w1355506678|Williams Memorial Chapel|36.6180|-93.2407||237 Christian St|Branson|MO|65726|(800) 222-0525
 w1383059755|Salvation Army|36.6410|-93.2365|salvation|1114 Stanley Avenue|Branson|MO|65616|(417) 339-4434|https://salvationarmy.org/
 w1497256051|Shady Grove Church|36.3552|-93.2146|||Alpena|AR
 w1525676668|Blackjack Church|36.4178|-93.5563|||Berryville|AR
-w1559932136|Our Lady of the Lake Catholic Church|36.6422|-93.2322|catholic|203 Vaughn Road|Branson|MO|65616
+w1559932136|Our Lady of the Lake Catholic Church|36.6422|-93.2322|catholic|203 Vaughn Road|Branson|MO|65616|(417) 334-2928|http://ollbranson.com/
 w1560603025|First Presbyterian Church|36.6439|-93.2214|presbyterian|420 West Main Street|Branson|MO|65616|(417) 334-3468|https://fpcbranson.org/
-w160117268|First Baptist Penn Memorial Church|36.4037|-93.7383|baptist|100 Spring Street|Eureka Springs|AR|72632|(479) 253-9770
+w160117268|First Baptist Penn Memorial Church|36.4037|-93.7383|baptist|100 Spring Street|Eureka Springs|AR|72632|(479) 253-9770|http://firstbaptist-eurekasprings.org/
 w183531289|Garfield Baptist Church|36.4500|-93.9738|baptist|14974 North Oak Street|Garfield|AR|72732
-w184094241|Reddick Assembly of God Church|36.4291|-93.9530|pentecostal||Garfield|AR
+w184094241|Reddick Assembly of God Church|36.4291|-93.9530|pentecostal|19255 N AR-127|Garfield|AR|72732|(479) 359-3724|http://www.ag.org
 w263406628|Neighborhood Chapel|36.6565|-93.2076||1793 Timberlake Rd|Branson|MO|65616||http://neighborhoodchapel.com/
 w268536608|Covenant Life Church|36.6449|-93.2193||120 North 3rd Street|Branson|MO|65616|(417) 339-1517|http://clcbranson.com/index.php/en/
 w324615455|First Baptist Church|36.2196|-93.1131|baptist|1400 South Pine Street|Harrison|AR|72601|(870) 741-3415|https://www.fbcharrison.org/
-w384667147|United Presbyterian Church|36.0864|-93.7379|presbyterian||Huntsville|AR
+w384667147|United Presbyterian Church|36.0864|-93.7379|presbyterian|401 Church St|Huntsville|AR|72740|(479) 738-2749
 w401579625|Faith Lutheran Church|36.6528|-93.2179|lutheran||Branson|MO
-w407845634|Church of Christ|36.0934|-93.7422|churchofchrist||Huntsville|AR
-w522588055|Branson Christian Church|36.6424|-93.2174|disciples||Branson|MO
-w523823448|Grace Community Assembly|36.6543|-93.2606||3101 Gretna Road|Branson|MO|65616
-w558958441|New Beginnings Fellowship|36.6201|-93.2227||151 West Elm Street|Hollister|MO|65672|(417) 334-6392||Su 09:30, 11:30; We 17:45, 18:30
-w653335161|Mt. Olivet Free Will Baptist Church|36.4992|-93.3991|baptist|249 State Line Road|Blue Eye|MO|65611
-w680475753|Mary Mother of God Catholic Church|36.2541|-93.1054|catholic|1614 Maplewood Road|Harrison|AR|72601|(870) 741-5234
+w407845634|Church of Christ|36.0934|-93.7422|churchofchrist|812 N Gaskill St|Huntsville|AR|72740|(479) 738-2334|http://church-of-christ.org
+w522588055|Branson Christian Church|36.6424|-93.2174|disciples|213 S Commercial St|Branson|MO|65616|(417) 334-3453|http://www.bransonchristianchurch.com/
+w523823448|Grace Community Assembly|36.6543|-93.2606||3101 Gretna Road|Branson|MO|65616|(417) 336-2422|http://gcabranson.com/
+w558958441|New Beginnings Fellowship|36.6201|-93.2227||151 West Elm Street|Hollister|MO|65672|(417) 334-6392|http://www.mynewbeginningschurch.com/|Su 09:30, 11:30; We 17:45, 18:30
+w653335161|Mt. Olivet Free Will Baptist Church|36.4992|-93.3991|baptist|249 State Line Road|Blue Eye|MO|65611|(417) 779-5488
+w680475753|Mary Mother of God Catholic Church|36.2541|-93.1054|catholic|1614 Maplewood Road|Harrison|AR|72601|(870) 741-5234|http://harrisoncatholic.org/
 w687875841|Cobb Creek Holiness|36.0441|-93.8261|pentecostal||Huntsville|AR
 w687875906|Drakes Creek Church of Christ|36.0182|-93.8588|churchofchrist||Huntsville|AR
 w711036077|Church in the Grove|36.4097|-93.7233|||Eureka Springs|AR
 w711689670|Flint Street Fellowship|36.4023|-93.7357||28 Flint Street|Eureka Springs|AR|72632
-w777207485|First Baptist Church|36.6417|-93.2295|baptist|400 South Sunshine Street|Branson|MO|65616
-w777208106|Church of Christ|36.6422|-93.2249|churchofchrist|307 South 7th Street|Branson|MO|65616
-w782294670|Woodland Hills Family Church|36.6487|-93.2942|||Branson|MO
+w777207485|First Baptist Church|36.6417|-93.2295|baptist|400 South Sunshine Street|Branson|MO|65616|(417) 546-4452|http://fbcbranson.com/
+w777208106|Church of Christ|36.6422|-93.2249|churchofchrist|307 South 7th Street|Branson|MO|65616|(816) 833-1000|http://www.cofchrist.org
+w782294670|Woodland Hills Family Church|36.6487|-93.2942||3953 Green Mountain Dr|Branson|MO|65616|(417) 336-5452|http://www.woodhills.org/
 w826048097|Morningside Church|36.5181|-93.3843||180 Grace Chapel Road|Blue Eye|MO|65611
-w875497975|Thorncrown Chapel|36.4174|-93.7715|||Eureka Springs|AR
-w970980197|Saint Elizabeth of Hungary Catholic Church|36.4076|-93.7371|catholic|30 Crescent Drive|Eureka Springs|AR|72632|(479) 253-2222
+w875497975|Thorncrown Chapel|36.4174|-93.7715||12968 US-62|Eureka Springs|AR|72632|(479) 346-0245|http://www.thorncrown.com/
+w970980197|Saint Elizabeth of Hungary Catholic Church|36.4076|-93.7371|catholic|30 Crescent Drive|Eureka Springs|AR|72632|(479) 253-2222|http://stelizabethar.org

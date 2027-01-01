@@ -1,14 +1,30 @@
-n12353188813|First Baptist|45.3594|-120.7852|baptist||Grass Valley|OR
-n12732197591|Maryhill Community Church|45.6871|-120.8143|nondenom||Maryhill|WA
-n5610650899|Condon Baptist Church|45.2359|-120.1872|baptist||Condon|OR
+n12353188813|First Baptist|45.3594|-120.7852|baptist|122 Mill St|Grass Valley|OR|97029|(541) 333-2533|http://www.fbcgv.org/
+n12732197591|Maryhill Community Church|45.6871|-120.8143|nondenom|Columbus Rd|Maryhill|WA|98620
+n5610650899|Condon Baptist Church|45.2359|-120.1872|baptist|207 S Church St|Condon|OR|97823|(541) 384-5888|http://www.condonbaptistchurch.org/
+o108107475964606|United Methodist Church|45.8231|-120.8225|methodist|109 E Broadway St|Goldendale|WA|98620|(509) 773-4461|http://www.goldendaleumc.org/
+o130282026352204|Arlington Church of the Nazarene|45.7167|-120.2027|nazarene|600 Main St|Arlington|OR|97812|(541) 705-2106|https://www.arnazarene.org/
+o173017364083753|Goldendale Naz|45.8210|-120.8228||124 W Allyn St|Goldendale|WA|98620|(509) 773-4216|https://goldendalechurchofthenazarene.com/
+o178954217991960|Maryhill Community Church (1888)|45.6821|-120.8300|nondenom|103 Maryhill Rd|Maryhill|WA|98620|(509) 773-0826
+o195187811186691|River of Life|45.8460|-120.8128||2023 Pipeline Dr|Goldendale|WA|98620|(509) 250-0222
+o227171610445085|Goldendale Seventh-day Adventist Church|45.8252|-120.7958|adventist|59 Bickleton Hwy|Goldendale|WA|98620|(509) 773-4381|https://www.adventistdirectory.org
+o234063571179204|Wasco Community Church|45.5919|-120.7010|nondenom|916 Wilson St|Wasco|OR|97065|(541) 442-5250|http://umc.org
+o244019237252687|Moro Community Presbyterian Church|45.4859|-120.7306|presbyterian|204 4th St|Moro|OR|97039|(541) 565-3630|http://www.pcusa.org
+o244734385906624|Centerville Community Church|45.7509|-120.9052|nondenom|508 Dalles Mountain Rd|Centerville|WA|98613|(509) 637-3068|https://www.centervillecommunitychurch.org/
+o260256217012104|Columbus Avenue Baptist Church|45.8289|-120.8232|baptist|815 N Columbus Ave|Goldendale|WA|98620|(509) 773-4471|http://www.columbusabc.org/
+o276546980818133|Wasco church of Christ|45.5936|-120.6980|churchofchrist|723 Columbia St|Wasco|OR|97065|(541) 442-5889
+o29881975346181|First Day Advent Christian Church|45.6873|-120.8130||109 Maryhill Hwy|Goldendale|WA|98620
+o33781922085830|Christ the King Lutheran Church|45.8126|-120.8220|lutheran|104 Simcoe Dr|Goldendale|WA|98620|(509) 773-5750|http://goldendalelutheran.org/
+o51960977272771|Arlington Methodist Church|45.7135|-120.2027|methodist|150 W Hemlock St|Arlington|OR|97812
+o59530134280159|Holy Trinity Catholic Church|45.8210|-120.8174|catholic|210 S Schuster Ave|Goldendale|WA|98620|(509) 773-4516|http://goldendalechurch.wix.com/holy
+o8703546676316|Ss. Joachim and Anna Mission Fellowship Hall|45.8223|-120.8256||219 W Main St|Goldendale|WA|98620|(907) 317-3828|http://orthodoxgoldendale.com/
 w1276595572|Goldendale Church of the Nazarene|45.8204|-120.8244|nazarene|131 West Burgen Street|Goldendale|WA|98620|(509) 773-4487|https://www.fvrl.org/loc/gd|Mo,Tu,Th,Fr,Sa 10:00-18:00; We 10:00-20:00
-w1276595594|Father's House Fellowship|45.8212|-120.8290|||Goldendale|WA
-w1276595995|Bible Baptist Church|45.8148|-120.8236|baptist||Goldendale|WA
+w1276595594|Father's House Fellowship|45.8212|-120.8290||207 S Klickitat Ave|Goldendale|WA|98620|(509) 773-4719|http://www.fathershousefellowship.com
+w1276595995|Bible Baptist Church|45.8148|-120.8236|baptist|1015 S Columbus Ave|Goldendale|WA|98620|(509) 773-4929|http://discoverbiblebaptist.org/
 w1276668844|New Life Assembly of God Church|45.8092|-120.8211|pentecostal||Goldendale|WA
-w1301234419|Wishram Community Church|45.6590|-120.9652|nondenom||Wishram|WA
+w1301234419|Wishram Community Church|45.6590|-120.9652|nondenom|340 Main St|Wishram|WA|98673|(509) 748-2321|https://www.youtube.com/@wishramchurch
 w1324256365|Saint Francis Catholic Church|45.7117|-120.2009|catholic|Main Street|Arlington|OR|97812|(541) 384-5271
 w1328487012|Saint John the Baptist Catholic Church|45.3639|-120.7831|catholic|US 97|Grass Valley|OR|97065|(541) 442-8560
-w423688498|United Church of Christ|45.2368|-120.1865|ucc||Condon|OR
+w423688498|United Church of Christ|45.2368|-120.1865|ucc|114 S East St|Condon|OR|97823|(541) 384-3681|http://www.ucc.org
 w759955198|Saint John Catholic Church|45.2370|-120.1883|catholic|412 West Walnut Street|Condon|OR|97823|(541) 384-5271|http://stjohncondon.org
 w805112998|Saint Mary Catholic Church|45.5929|-120.6969|catholic|807 Barnett Street|Wasco|OR|97065|(541) 442-8560
-w998037379|Community Grace Brethren Church|45.8141|-120.8114|mennonite||Goldendale|WA
+w998037379|Community Grace Brethren Church|45.8141|-120.8114|mennonite|1180 S Roosevelt Ave|Goldendale|WA|98620|(509) 773-3388|http://www.goldendalegrace.com/

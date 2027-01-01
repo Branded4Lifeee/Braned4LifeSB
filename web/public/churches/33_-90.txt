@@ -1,11 +1,11 @@
-n10859979991|Poplar Springs United Methodist Church|33.2276|-89.9716|methodist||Lexington|MS
+n10859979991|Poplar Springs United Methodist Church|33.2276|-89.9716|methodist|4127 Wash Bailey Rd|Lexington|MS|39063|(662) 834-3281|http://umc.org
 n13313829167|Louisville Presbyterian Church|33.1254|-89.0556|presbyterian||Louisville|MS
 n13731085354|Stewart Baptist Church|33.4548|-89.4414|baptist|146 Big Black Road|Stewart|MS|39767|(662) 322-0483
-n3254705856|Agape Worship Center|33.0615|-89.5901||409 North Jackson Street|Kosciusko|MS|39090|(662) 289-9530
-n357923641|Abraham Baptist Church|33.1760|-89.4137|baptist||McCool|MS
+n3254705856|Agape Worship Center|33.0615|-89.5901||409 North Jackson Street|Kosciusko|MS|39090|(662) 289-9530|http://charlessmithministries.org/
+n357923641|Abraham Baptist Church|33.1760|-89.4137|baptist|29293 Highway 12|McCool|MS|39108|(662) 674-2190
 n357923797|Allen Chapel|33.5507|-89.3587|||Eupora|MS
-n357924015|Antioch Church|33.4277|-89.1834|||Ackerman|MS
-n357924027|Antioch Church|33.6437|-89.0517|||Mantee|MS
+n357924015|Antioch Church|33.4277|-89.1834|nondenom|3641 Reform-Sturgis Rd|Ackerman|MS|39735
+n357924027|Antioch Church|33.6437|-89.0517||574 Antioch Rd|Mantee|MS|39750
 n357924508|Bear Creek Missionary Baptist Church|33.2421|-89.3553|baptist||McCool|MS
 n357924699|Belmont Church|33.1207|-89.8459|||Durant|MS
 n357924717|Benela Church|33.8306|-89.2774|||Derma|MS
@@ -18,7 +18,7 @@ n357925130|Bethel Church|33.3585|-89.5042|||Kilmichael|MS
 n357925147|Bethel Church|33.6523|-89.6167|||Duck Hill|MS
 n357925155|Mount Zion Church|33.7451|-89.4431|||Calhoun City|MS
 n357925158|Bethel Church|33.7598|-89.4179|||Calhoun City|MS
-n357925165|Bethel Baptist Church|33.8315|-89.0028|baptist||Woodland|MS
+n357925165|Bethel Baptist Church|33.8315|-89.0028|baptist|183 County Road 416|Woodland|MS|39776|(662) 456-3687|http://bethelbourbonnais.org
 n357925168|Bethel Church|33.8598|-89.9187|||Grenada|MS
 n357925244|Bethesda Chapel|33.1368|-89.9470|||Lexington|MS
 n357925273|Bethesda Church|33.5601|-89.6615|||Winona|MS
@@ -31,7 +31,7 @@ n357925443|Bethlehem Church|33.4854|-89.6568|||Winona|MS
 n357925447|Bethlehem Church|33.6079|-89.8793|||North Carrollton|MS
 n357925452|Bethlehem Church|33.7541|-89.2581|||Derma|MS
 n357925514|Bethsaida Church|33.3062|-89.5025|||French Camp|MS
-n357925520|Bethsalem Baptist Church|33.4315|-89.1405|baptist||Mathiston|MS
+n357925520|Bethsalem Baptist Church|33.4315|-89.1405|baptist|6219 Reform-Sturgis Rd|Mathiston|MS|39735|(662) 387-4492|https://www.chamberofcommerce.com/.../4299824-bethsalem-baptist-church
 n357925575|Beulah Baptist Church|33.2416|-89.2897|baptist||Weir|MS
 n357925658|Big Creek Methodist Church|33.4108|-89.0564|methodist||Sturgis|MS
 n357925715|Big Spring Church|33.7090|-89.9612|||Grenada|MS
@@ -39,7 +39,7 @@ n357925872|Blackman Church|33.3387|-89.8943|||Greenwood|MS
 n357926008|Bluff Chapel|33.3357|-89.4226|||French Camp|MS
 n357926026|Bluff Spring Church|33.4904|-89.2876|||Eupora|MS
 n357926051|Bluff Springs Church|33.6225|-89.3467|||Walthall|MS
-n357926070|Blytha Creek Church|33.4572|-89.1445|||Mathiston|MS
+n357926070|Blytha Creek Church|33.4572|-89.1445|baptist|259 Blythe Creek Rd|Mathiston|MS|39752|(662) 263-4886
 n357926278|Bowlin Baptist Church|33.0845|-89.7783|baptist||Sallis|MS
 n357926350|Bradsford Chapel|33.7222|-89.4859||||MS
 n357926634|Browns Church|33.6132|-89.9009|||North Carrollton|MS
@@ -51,12 +51,12 @@ n357926936|Bywy Church|33.4304|-89.2392|||Eupora|MS
 n357926952|Calahan Church|33.7615|-89.1165|||Woodland|MS
 n357927022|Calvary Church|33.5543|-89.2356|||Eupora|MS
 n357927038|Calvary Church|33.6509|-89.8180|||Grenada|MS
-n357927118|Campbell Hill Church|33.4910|-89.7162|||Winona|MS
+n357927118|Campbell Hill Church|33.4910|-89.7162|baptist|2251 Dr Martin Luther King Jr Blvd|Winona|MS|38967|(662) 283-3310
 n357927131|Campground Church|33.0411|-89.1276|||Louisville|MS
 n357927232|Carson Ridge Baptist Church|33.1048|-89.4160|baptist||Ethel|MS
-n357927525|Center Hill Church|33.6415|-89.5795|||Duck Hill|MS
-n357927531|Center Grove Baptist Church|33.5108|-89.0199|baptist||Maben|MS
-n357927587|Center Ridge Church|33.0891|-89.2201|||Louisville|MS
+n357927525|Center Hill Church|33.6415|-89.5795||1170 Lake Rd|Duck Hill|MS|38925
+n357927531|Center Grove Baptist Church|33.5108|-89.0199|baptist|146 Center Grove Rd|Maben|MS|39750|(662) 320-4772|http://www.centergrovebc.com
+n357927587|Center Ridge Church|33.0891|-89.2201||4694 Shiloh Rd|Louisville|MS|39339
 n357927617|Centerville Church|33.9418|-89.3479|||Pittsboro|MS
 n357927736|Chapel Hill Methodist Church|33.2628|-89.4677|methodist||French Camp|MS
 n357927742|Church Hill Church|33.7057|-89.5225|||Grenada|MS
@@ -71,7 +71,7 @@ n357928371|Clear Springs Church|33.4018|-89.2860|||Ackerman|MS
 n357928373|Clear Springs Primitive Baptist Church|33.5026|-89.0643|baptist||Maben|MS
 n357928542|Collage Hill Church|33.7837|-89.1909|||Vardaman|MS
 n357928602|Columbiana Church|33.4051|-89.6995|||Winona|MS
-n357928608|Columbiana Church|33.4332|-89.6909|||Winona|MS
+n357928608|Columbiana Church|33.4332|-89.6909|methodist|842 Highway 407|Winona|MS|38967|(662) 283-5690|http://umc.org
 n357928976|Covenant Church|33.3085|-89.4573|||French Camp|MS
 n357929021|Crape Creek Church|33.3882|-89.4206|||French Camp|MS
 n357929051|Cross Road Church|33.8021|-89.3556|||Calhoun City|MS
@@ -80,15 +80,15 @@ n357929143|Cumberland Church|33.6132|-89.0445|||Maben|MS
 n357929227|Damascus Church|33.0482|-89.8929|||Durant|MS
 n357929496|Dividing Ridge Church|33.8937|-89.5270|||Coffeeville|MS
 n357929582|Doty Springs Baptist Church|33.0505|-89.3579|baptist||Ethel|MS
-n357929596|Double Springs Baptist Church|33.4876|-89.0634|baptist||Maben|MS
+n357929596|Double Springs Baptist Church|33.4876|-89.0634|baptist|10284 Sturgis Maben Rd|Maben|MS|39750|(662) 323-0362|https://doublesprings.net/find-us
 n357929600|Double Springs Methodist Church|33.5033|-89.0628|methodist||Maben|MS
 n357929604|Double Springs Church|33.6826|-89.1712|||Mantee|MS
-n357929612|Double Springs Church|33.7134|-89.3698|||Walthall|MS
+n357929612|Double Springs Church|33.7134|-89.3698||574 Double Springs Rd|Walthall|MS|38916
 n357929782|Dumas Church|33.6662|-89.3192|||Walthall|MS
-n357929812|Duncan Hill Church|33.8747|-89.2605|||Derma|MS
+n357929812|Duncan Hill Church|33.8747|-89.2605|baptist|114 CR-420|Derma|MS|38916|(662) 628-5701|https://www.youtube.com/channel/UCQiKhCruhqc6cDXtyGrM0qw
 n357929896|East County Line Church|33.0221|-89.3178|||Kosciusko|MS
-n357929946|East Louisville Church|33.1240|-89.0245|||Louisville|MS
-n357930089|Ebenezer Baptist Church|33.0033|-89.4095|baptist||Kosciusko|MS
+n357929946|East Louisville Church|33.1240|-89.0245|baptist|18270 E Main St|Louisville|MS|39339|(662) 773-3683|https://www.eastlouisvillechurch.com/
+n357930089|Ebenezer Baptist Church|33.0033|-89.4095|baptist||Kosciusko|MS||(662) 674-5902|http://ebenezerbaptistchurch.net
 n357930092|Ebenezer Church|33.4162|-89.4031|||French Camp|MS
 n357930098|Ebenezer Church|33.6626|-89.9248|||Greenwood|MS
 n357930126|Eden Methodist Church|33.5462|-89.8666|methodist||North Carrollton|MS
@@ -101,15 +101,15 @@ n357930311|Embry Church|33.6661|-89.3771|||Walthall|MS
 n357930346|Emory Church|33.2557|-89.9112|||West|MS
 n357930376|Enon Church|33.3939|-89.8869|||Winona|MS
 n357930398|Epworth Church|33.3073|-89.3873|||French Camp|MS
-n357930623|Fame Church|33.6635|-89.2026|||Walthall|MS
+n357930623|Fame Church|33.6635|-89.2026|pentecostal|1912 Buster Vaughn Rd|Walthall|MS|39744|(662) 258-3328
 n357930625|Fancher Hill Baptist Church|33.2554|-89.3562|baptist||French Camp|MS
 n357930665|Fellowship Church|33.5047|-89.1660|||Mathiston|MS
 n357930747|First Pilgrim Rest Church|33.2212|-89.9198|||West|MS
-n357930802|Flower Ridge Church|33.0644|-89.0655|||Louisville|MS
+n357930802|Flower Ridge Church|33.0644|-89.0655||9959 MS-15|Louisville|MS|39339|(662) 773-8955
 n357931024|Freewill Church|33.4057|-89.4456|||Kilmichael|MS
 n357931102|Friendship Church|33.2351|-89.8362|||West|MS
 n357931105|Friendship Church|33.2860|-89.5448|||French Camp|MS
-n357931113|Friendship Church|33.8013|-89.3533|||Calhoun City|MS
+n357931113|Friendship Church|33.8013|-89.3533||39 Co Rd 361|Calhoun City|MS|38916|(662) 637-2751
 n357931122|Friendship Missionary Baptist Church|33.9201|-89.1287|baptist||Vardaman|MS
 n357931175|Friendship Church|33.4931|-89.7525|||Winona|MS
 n357931263|Gaines Chapel|33.8384|-89.4840|||Calhoun City|MS
@@ -128,7 +128,7 @@ n357933146|Hays Creek Church|33.5229|-89.6645|||Winona|MS
 n357933152|Hazel Green Church|33.4379|-89.7684|||Winona|MS
 n357933226|Hebron Church|33.3029|-89.6079|||Vaiden|MS
 n357933234|Hebron Church|33.6293|-89.2237|||Walthall|MS
-n357933237|Hebron Baptist Church|33.7765|-89.7655|baptist||Grenada|MS
+n357933237|Hebron Baptist Church|33.7765|-89.7655|baptist|315 Hebron Church Rd|Grenada|MS|38901|(662) 226-6773|http://www.interment.net/data/us/ms/grenada/hebron_baptist.htm
 n357933409|Hickory Grove Baptist Church|33.5825|-89.8644|baptist||North Carrollton|MS
 n357933577|Hillside Church|33.7040|-89.9593|||Grenada|MS
 n357933611|Hinze Church|33.0287|-89.2645|||Louisville|MS
@@ -138,7 +138,7 @@ n357933987|Hopewell Church|33.1222|-89.2847|||McCool|MS
 n357933989|Hopewell Church|33.1828|-89.2781|||McCool|MS
 n357933995|Hopewell Church|33.1907|-89.9729|||Lexington|MS
 n357934122|Hudson Church|33.2407|-89.7692|||West|MS
-n357934370|Jackson Chapel|33.8062|-89.9604|||Grenada|MS
+n357934370|Jackson Chapel|33.8062|-89.9604||4471 Long Creek Rd|Grenada|MS|38901
 n357934436|Jeff Chapel|33.3007|-89.9209|||Greenwood|MS
 n357934483|Jericho Church|33.0429|-89.7734|||Sallis|MS
 n357934745|Jones Chapel|33.8526|-89.5461|||Grenada|MS
@@ -150,11 +150,11 @@ n357935551|Liberty Hill Church|33.1468|-89.8262|||West|MS
 n357935638|Little Calvary Church|33.0472|-89.2367|||Louisville|MS
 n357935738|Little Rock Church|33.7725|-89.5091|||Grenada|MS
 n357935840|Lively Stone Church|33.3079|-89.8162|||Vaiden|MS
-n357935912|Lollars Grove Church|33.5726|-89.1720|||Mathiston|MS
-n357935955|Long Branch Church|33.1768|-89.8565|||West|MS
+n357935912|Lollars Grove Church|33.5726|-89.1720|baptist|3757 Lollars Grove Rd|Mathiston|MS|39744|(662) 258-6714
+n357935955|Long Branch Church|33.1768|-89.8565|baptist|1848 Long Branch Rd|West|MS|39192|(662) 967-2519|https://long-branch-missionary-baptist-church.hub.biz/
 n357935990|Longview Church|33.5799|-89.9741|||Greenwood|MS
 n357936052|Lower Shady Grove Church|33.1435|-89.9965|||Lexington|MS
-n357936230|Macedonia Church|33.0626|-89.0076|||Louisville|MS
+n357936230|Macedonia Church|33.0626|-89.0076|baptist|13711 Highway 397|Louisville|MS|39339|(662) 773-3051|http://www.macedoniabaptistchurch.org
 n357936242|Macedonia Primitive Baptist Church|33.3987|-89.1681|baptist|11 Staten Road|Ackerman|MS|39735||||w
 n357936254|Macedonia Church|33.5887|-89.3784|||Walthall|MS
 n357936285|Macedonia Missionary Baptist Church|33.8890|-89.3119|baptist||Calhoun City|MS
@@ -162,17 +162,17 @@ n357936339|Macedonia Church|33.0958|-89.7764|||Durant|MS
 n357936563|Marshill Church|33.6290|-89.5973|||Duck Hill|MS
 n357936610|Martin Grove Church|33.2594|-89.8756|||West|MS
 n357936645|Marvin Hill Church|33.6207|-89.0748|||Maben|MS
-n357936839|McCurtain Creek Church|33.4157|-89.3501|||French Camp|MS
+n357936839|McCurtain Creek Church|33.4157|-89.3501||1000 Jones Rd|French Camp|MS|39744
 n357937064|McSwine Church|33.8254|-89.9038|||Grenada|MS
 n357937230|Midway Church|33.3035|-89.8391|||Vaiden|MS
 n357937234|Midway Church|33.3046|-89.8584|||Vaiden|MS
-n357937240|Midway Baptist Church|33.8254|-89.1390|baptist||Vardaman|MS
+n357937240|Midway Baptist Church|33.8254|-89.1390|baptist||Vardaman|MS||(662) 682-9735
 n357937244|Midway Church|33.8268|-89.1600|||Vardaman|MS
 n357937297|Milligan Springs Church|33.4617|-89.4948|||Kilmichael|MS
 n357937308|Millsprings Church|33.3060|-89.3356|||Weir|MS
 n357937474|Morehead Church|33.5960|-89.9093|||North Carrollton|MS
 n357937687|Moss Springs Church|33.5473|-89.9868|||North Carrollton|MS
-n357937948|Mount Calvary Church|33.0055|-89.2315|||Louisville|MS
+n357937948|Mount Calvary Church|33.0055|-89.2315|||Louisville|MS||(410) 728-6140|http://www.mountcalvary.com/index.php
 n357937951|Mount Calvary Church|33.0854|-89.9095|||Durant|MS
 n357938042|Mount Carmel Church|33.6897|-89.8745|||Grenada|MS
 n357938122|Mount Elam Church|33.6051|-89.8753|||North Carrollton|MS
@@ -180,33 +180,33 @@ n357938320|Mount Herman Church|33.8904|-89.2270|||Vardaman|MS
 n357938345|Mount Hope Church|33.6708|-89.0697|||Mantee|MS
 n357938428|Mount Lebanon Church|33.1279|-89.4704|||Ethel|MS
 n357938501|Mount Moriah Church|33.0040|-89.4509|||Kosciusko|MS
-n357938514|Mount Moriah Church|33.3007|-89.3463|||French Camp|MS
+n357938514|Mount Moriah Church|33.3007|-89.3463|baptist|9280 MS-413|French Camp|MS|39772|(662) 547-6308
 n357938522|Mount Moriah Church|33.5653|-89.1886|||Mathiston|MS
-n357938600|Mount Nebo Church|33.3918|-89.2193|||Ackerman|MS
+n357938600|Mount Nebo Church|33.3918|-89.2193||5694 MS-9|Ackerman|MS|39735
 n357938609|Mount Nebo Church|33.8535|-89.5297|||Grenada|MS
 n357938790|Mount Olive Church|33.3979|-89.3123|||French Camp|MS
 n357938799|Mount Olive Church|33.5029|-89.7962|||Winona|MS
 n357938972|Mount Pisgah Baptist Church|33.4764|-89.2378|baptist||Eupora|MS
-n357938977|Mount Pisgah Church|33.6221|-89.9929|||Greenwood|MS
-n357938980|Mount Pisgah Church|33.6287|-89.6415|||Duck Hill|MS
+n357938977|Mount Pisgah Church|33.6221|-89.9929|baptist|348 County Road 41|Greenwood|MS|38917|(662) 453-6448
+n357938980|Mount Pisgah Church|33.6287|-89.6415|baptist|Mt Pisgah Cemetery|Duck Hill|MS|38925|(601) 529-8726
 n357939081|Mount Pleasant Church|33.2356|-89.8799|||West|MS
 n357939102|Mount Pleasant Church|33.6270|-89.6472|||Duck Hill|MS
 n357939140|Mount Pleasant African Methodist Episcopal Church|33.0079|-89.8437|methodist||Durant|MS
 n357939336|Mount Vernon Church|33.1690|-89.8290|||West|MS
-n357939338|Mount Vernon Church|33.4523|-89.7037|||Winona|MS
+n357939338|Mount Vernon Church|33.4523|-89.7037|||Winona|MS|38967|(662) 283-4638
 n357939346|Mount Vernon Church|33.5554|-89.3937|||Eupora|MS
 n357939584|Mount Zion Church|33.0943|-89.6547|||Kosciusko|MS
 n357939590|Mount Zion Church|33.1334|-89.4724|||Ethel|MS
-n357939596|Mount Zion Church|33.1599|-89.2614|||McCool|MS
+n357939596|Mount Zion Church|33.1599|-89.2614|presbyterian|176 Mt Zion Rd|McCool|MS|39108
 n357939616|Mount Zion Church|33.3576|-89.8434|||Vaiden|MS
 n357939834|Nations Poplar Creek Church|33.3873|-89.5206|||Kilmichael|MS
 n357939886|Nebo Church|33.3590|-89.9645|||Greenwood|MS
 n357940029|New Bethel Church|33.0406|-89.7483|||Sallis|MS
-n357940034|New Bethel Church|33.5837|-89.9359|||North Carrollton|MS
+n357940034|New Bethel Church|33.5837|-89.9359|baptist|9634 County Road 130|North Carrollton|MS|38917|(662) 237-9653
 n357940141|New Ebenezer Church|33.5187|-89.3323|||Eupora|MS
-n357940199|New Gauley Church|33.8566|-89.3557|||Calhoun City|MS
-n357940219|New Haven Church|33.3757|-89.3670|||French Camp|MS
-n357940395|New Hope Baptist Church|33.0547|-89.4746|baptist||Kosciusko|MS
+n357940199|New Gauley Church|33.8566|-89.3557|baptist|CR 309|Calhoun City|MS|38916|(662) 628-1243|http://ngfwbc2013.com/
+n357940219|New Haven Church|33.3757|-89.3670|baptist|6690 Stewart Weir Rd|French Camp|MS|39772|(662) 858-0287
+n357940395|New Hope Baptist Church|33.0547|-89.4746|baptist|6917 Attala Rd 5216|Kosciusko|MS|39090|(662) 674-5999
 n357940405|New Hope Church|33.1482|-89.7556|||West|MS
 n357940416|New Hope Church|33.5363|-89.7401|||Winona|MS
 n357940419|New Hope Church|33.6054|-89.1447|||Mathiston|MS
@@ -218,25 +218,25 @@ n357940469|New Hope Church|33.9396|-89.1076|||Vardaman|MS
 n357940472|New Hope Missionary Baptist Church|33.9457|-89.5515|baptist||Coffeeville|MS
 n357940593|New Jerusalem Church|33.5721|-89.9915|||Greenwood|MS
 n357940618|New Liberty Church|33.5980|-89.5075|||Winona|MS
-n357940621|New Liberty Baptist Church|33.8909|-89.2353|baptist||Vardaman|MS
+n357940621|New Liberty Baptist Church|33.8909|-89.2353|baptist|248 Co Rd 427|Vardaman|MS|38878|(662) 682-7275
 n357940649|New Long Branch Church|33.5618|-89.2187|||Eupora|MS
 n357940775|New Prospect Church|33.4704|-89.4326|||Kilmichael|MS
 n357940779|New Prospect Church|33.8096|-89.0681|||Woodland|MS
-n357940836|New Providence Church|33.8190|-89.2420|||Derma|MS
-n357940867|New Salem Baptist Church|33.2323|-89.6127|baptist||Kosciusko|MS
+n357940836|New Providence Church|33.8190|-89.2420||145 Co Rd 460|Derma|MS|38878
+n357940867|New Salem Baptist Church|33.2323|-89.6127|baptist|8703 Attala Rd 3217|Kosciusko|MS|39192|(662) 289-9904
 n357940895|New Salem Church|33.3910|-89.8212|||Winona|MS
 n357941008|New Zion Church|33.3110|-89.2659|||Weir|MS
 n357941156|North Union Baptist Church|33.2028|-89.6971|baptist||West|MS
 n357941389|Oak Grove Baptist Church|33.9596|-89.3326|baptist||Pittsboro|MS
 n357941528|Oak Ridge Primitive Baptist Church|33.2440|-89.5101|baptist||French Camp|MS
 n357941553|Oak Springs Church|33.8832|-89.2925|||Derma|MS
-n357941725|Old Carlson Church|33.6490|-89.0956|||Mantee|MS
+n357941725|Old Carlson Church|33.6490|-89.0956||2340 Old Cumberland Rd|Mantee|MS|39750
 n357941737|Old County Line Church|33.2261|-89.8315|||West|MS
 n357941823|Old Mount Pisgah Church|33.4567|-89.2189|||Eupora|MS
 n357941856|Old Plank Church|33.3084|-89.6633|||Vaiden|MS
 n357941896|Self Creek Bible Baptist Church|33.4876|-89.0281|baptist||Maben|MS
 n357941929|Old Union Church|33.6101|-89.9590|||Greenwood|MS
-n357942532|Pearson Chapel|33.9732|-89.0431|||New Houlka|MS
+n357942532|Pearson Chapel|33.9732|-89.0431|nazarene|512 County Road 24|New Houlka|MS|38851|(662) 542-2063
 n357942556|Penderville Church|33.2562|-89.2631|||Weir|MS
 n357942733|Philadelphia Church|33.6998|-89.4580|||Walthall|MS
 n357942789|Pierce Chapel Methodist Church|33.1619|-89.5599|methodist||Kosciusko|MS
@@ -244,10 +244,10 @@ n357942861|Pilgrims Rest Baptist Church|33.1858|-89.5096|baptist||Ethel|MS
 n357942879|Pilgrim Rest Church|33.6631|-89.3732|||Walthall|MS
 n357942969|Pine Bluff Church|33.3401|-89.6304|||Vaiden|MS
 n357942975|Pine Bluff Baptist Church|33.6902|-89.0105|baptist||Mantee|MS
-n357942999|Pine Forest Church|33.5191|-89.4802|||Kilmichael|MS
+n357942999|Pine Forest Church|33.5191|-89.4802|baptist|5394 May Rd|Kilmichael|MS|39767|(662) 262-4933
 n357943121|Pine Grove Church|33.8198|-89.2523|||Derma|MS
 n357943124|Pine Grove Church|33.8424|-89.9920|||Grenada|MS
-n357943127|Pine Grove Church|33.8718|-89.5737|||Coffeeville|MS
+n357943127|Pine Grove Church|33.8718|-89.5737|baptist|4665 CR-186|Coffeeville|MS|38922
 n357943185|Pine Ridge Church|33.8629|-89.0676|||Houston|MS
 n357943188|Pine Ridge Church|33.8771|-89.4648|||Pittsboro|MS
 n357943259|Piney Grove Church|33.4893|-89.4515|||Kilmichael|MS
@@ -256,18 +256,18 @@ n357943363|Pisgah Church|33.3511|-89.3191|||Weir|MS
 n357943372|Pisgah Springs Church|33.5685|-89.3501|||Walthall|MS
 n357943389|Plantation Church|33.0982|-89.5081|||Ethel|MS
 n357943579|Pleasant Grove Church|33.4929|-89.5745|||Kilmichael|MS
-n357943599|Pleasant Grove Church|33.7576|-89.5521|||Grenada|MS
+n357943599|Pleasant Grove Church|33.7576|-89.5521|baptist|35935 MS-8|Grenada|MS|38929|(662) 226-7435
 n357943601|Pleasant Grove Baptist Church|33.7745|-89.1368|baptist||Woodland|MS
 n357943634|Pleasant Grove Church|33.9673|-89.4012|||Bruce|MS
-n357943766|Pleasant Hill Church|33.1062|-89.2045|||Louisville|MS
+n357943766|Pleasant Hill Church|33.1062|-89.2045|methodist|445 Giffin Rd|Louisville|MS|39339
 n357943778|Pleasant Hill Church|33.7873|-89.5408|||Grenada|MS
-n357943781|Pleasant Hill Church|33.7972|-89.3682|||Calhoun City|MS
+n357943781|Pleasant Hill Church|33.7972|-89.3682|baptist|82 County Road 341|Calhoun City|MS|38916|(662) 637-2614
 n357943803|Pleasant Hill Church Number 1|33.7779|-89.8837|||Grenada|MS
 n357943806|Pleasant Hill Church Number 2|33.7801|-89.9001|||Grenada|MS
 n357943875|Pleasant Ridge Primitive Baptist Church|33.0309|-89.3368|baptist||Ethel|MS
 n357943890|Pleasant Ridge Church|33.1402|-89.9422|||Lexington|MS
 n357943913|Pleasant Ridge Church|33.7657|-89.2851|||Derma|MS
-n357943918|Pleasant Ridge Baptist Church|33.8237|-89.0592|baptist||Woodland|MS
+n357943918|Pleasant Ridge Baptist Church|33.8237|-89.0592|baptist|906 County Road 416|Woodland|MS|39776|(662) 456-4714
 n357943962|Pleasant Spring Church|33.4451|-89.4625||4115 US-82|Stewart|MS|39767
 n357944245|Poplar Springs Church|33.9932|-89.1953|||Vardaman|MS
 n357944251|Poplar Springs Union Church|33.3723|-89.5720|||Kilmichael|MS
@@ -282,7 +282,7 @@ n357944565|Providence Church|33.5913|-89.0710|||Maben|MS
 n357944865|Red Hill Church|33.6700|-89.5888|||Duck Hill|MS
 n357944898|Reeds Chapel|33.4782|-89.4223|||Kilmichael|MS
 n357944900|Reedy Chapel|33.8059|-89.2515|||Derma|MS
-n357944912|Reform Chapel|33.4307|-89.1457|||Mathiston|MS
+n357944912|Reform Chapel|33.4307|-89.1457|baptist|5916 Reform-Sturgis Rd|Mathiston|MS|39735|(662) 387-4604
 n357944969|Rhodes Chapel|33.8426|-89.0737|||Woodland|MS
 n357945154|Robinson Chapel|33.4590|-89.2253|||Eupora|MS
 n357945222|Rock Hill Church|33.1726|-89.7456|||West|MS
@@ -292,50 +292,50 @@ n357945843|Saint James Church|33.0210|-89.1806|||Louisville|MS
 n357945867|Saint James Church|33.8226|-89.3429|||Calhoun City|MS
 n357945974|Saint Johns Chapel|33.3885|-89.8292|||Winona|MS
 n357946011|Saint Johns Church|33.5735|-89.7404|||Winona|MS
-n357946050|Saint Joseph Church|33.2035|-89.7954|||West|MS
+n357946050|Saint Joseph Church|33.2035|-89.7954|pentecostal|17093 Emory Rd|West|MS|39192|(662) 967-2378
 n357946187|Church of the Living God|33.5060|-89.5248|||Kilmichael|MS
 n357946189|Saint Mary Church|33.5543|-89.3545|||Eupora|MS
 n357946453|Saint Pauls Church|33.0415|-89.3070|||Louisville|MS
 n357946705|Salem Church|33.0799|-89.9120|||Durant|MS
-n357946708|Salem Church|33.3723|-89.2623|||Ackerman|MS
+n357946708|Salem Church|33.3723|-89.2623|methodist|7525 Weir Salem Rd|Ackerman|MS|39735
 n357946712|Salem Church|33.5248|-89.5584|||Kilmichael|MS
 n357946718|Salem Church|33.7734|-89.8723|||Grenada|MS
 n357946842|Sand Hill Baptist Church|33.1975|-89.6424|baptist||Kosciusko|MS
-n357946977|Scotland Church|33.4287|-89.7181|||Winona|MS
+n357946977|Scotland Church|33.4287|-89.7181|baptist|474 Scotland Rd|Winona|MS|38967|(662) 283-2550
 n357947014|Second Pilgrim Rest Church|33.1183|-89.8638|||Durant|MS
 n357947037|Self Creek Southern Baptist Church|33.4648|-89.0117|baptist||Starkville|MS
 n357947058|Serepta Church|33.4723|-89.4504|||Kilmichael|MS
 n357947206|Shady Grove Methodist Church|33.2110|-89.5351|methodist||Kosciusko|MS
-n357947208|Shady Grove Church|33.2880|-89.4094|||French Camp|MS
+n357947208|Shady Grove Church|33.2880|-89.4094||120 Shady Grove Rd|French Camp|MS|39745|(662) 547-5023
 n357947215|Shady Grove Church|33.5168|-89.5584|||Kilmichael|MS
-n357947218|Shady Grove Church|33.5193|-89.3460|||Eupora|MS
+n357947218|Shady Grove Church|33.5193|-89.3460|baptist|2251 Grady Rd|Eupora|MS|39744
 n357947233|Shady Grove Church|33.8184|-89.2134|||Vardaman|MS
 n357947490|Shiloh Baptist Church|33.0787|-89.2026|baptist||Louisville|MS
 n357947499|Shiloh Church|33.2582|-89.8087|||West|MS
 n357947507|Shiloh Baptist Church|33.5900|-89.5875|baptist||Winona|MS
-n357947518|Shiloh Church|33.8475|-89.5041|||Calhoun City|MS
+n357947518|Shiloh Church|33.8475|-89.5041|baptist|77 County Road 327|Calhoun City|MS|38914|(662) 628-5949
 n357948147|South Louisville Baptist Church|33.0971|-89.0603|baptist|933 South Church Avenue|Louisville|MS|39339|(662) 773-3032|http://southlouisvillebc.org/
 n357948193|South Union Church|33.5815|-89.3584|||Walthall|MS
 n357948240|Sparta Church|33.6945|-89.9928|||Greenwood|MS
-n357948444|Spring Hill Church|33.5762|-89.5577|||Winona|MS
+n357948444|Spring Hill Church|33.5762|-89.5577||12 Lake Rd|Winona|MS|38925|(662) 283-3538
 n357948447|Spring Hill Church|33.6861|-89.4196|||Walthall|MS
 n357948450|Spring Hill Church|33.7286|-89.8814|||Grenada|MS
 n357948452|Spring Hill Church|33.7462|-89.2984|||Calhoun City|MS
 n357948488|Spring Hill Number 2 Church|33.3196|-89.5426|||French Camp|MS
-n357948560|Springdale Baptist Church|33.1068|-89.6895|baptist||Kosciusko|MS
+n357948560|Springdale Baptist Church|33.1068|-89.6895|baptist|28314 MS-19|Kosciusko|MS|39192|(662) 289-6592|http://springdalebaptistchurch.org
 n357948563|Springdale Church|33.7573|-89.8604|||Grenada|MS
 n357948631|Springhill Church|33.4022|-89.1185|||Sturgis|MS
 n357948659|Springhill Church|33.4112|-89.8842|||Winona|MS
-n357949028|Summerfield Church|33.4021|-89.8315|||Winona|MS
-n357949254|Sweet Home Church|33.5912|-89.6376|||Duck Hill|MS
+n357949028|Summerfield Church|33.4021|-89.8315|baptist|27735 MS-35|Winona|MS|38967|(662) 464-5069
+n357949254|Sweet Home Church|33.5912|-89.6376||8 Sweet Home Rd|Duck Hill|MS|38925|(662) 565-1888
 n357949260|Sweet Home Church|33.7290|-89.8956|||Grenada|MS
 n357949463|Taylor Church|33.9207|-89.2409|||Vardaman|MS
-n357949652|Thorn Church|33.9362|-89.0912|||Houston|MS
+n357949652|Thorn Church|33.9362|-89.0912|pentecostal|1513 County Road 405|Houston|MS|38851|(662) 456-1399
 n357949703|Tilman Chapel|33.5446|-89.9545|||North Carrollton|MS
 n357949993|Tuckersville Church|33.2912|-89.7454|||Vaiden|MS
 n357950254|Union Baptist Church|33.4935|-89.4304|baptist||Kilmichael|MS
 n357950324|Union Grove Missionary Baptist Church|33.5540|-89.5017|baptist||Kilmichael|MS
-n357950499|Unity Baptist Church|33.1685|-89.7309|baptist||West|MS
+n357950499|Unity Baptist Church|33.1685|-89.7309|baptist|3884 MS-440|West|MS|39192
 n357950508|Unity Church|33.6501|-89.1867|||Walthall|MS
 n357950510|Unity Church|33.6693|-89.5854|||Duck Hill|MS
 n357950530|Upper Shady Grove Church|33.1540|-89.9809|||Lexington|MS
@@ -343,90 +343,90 @@ n357950554|Vaiden Hill Church|33.3512|-89.7037|||Vaiden|MS
 n357950697|Wake Forest Church|33.6708|-89.0618|||Mantee|MS
 n357951024|Welcome Chapel|33.1168|-89.1626|||Louisville|MS
 n357951085|Wesley Chapel|33.2965|-89.6501|||Vaiden|MS
-n357951166|West Hill Church|33.0962|-89.9112|||Durant|MS
+n357951166|West Hill Church|33.0962|-89.9112||1203 West Hill Road|Durant|MS|39063|(662) 653-0030
 n357951327|White Hill Church|33.6465|-89.2273|||Walthall|MS
 n357951360|White Plains Baptist Church|33.2450|-89.4214|baptist||French Camp|MS
 n357951504|Wilkins Chapel|33.6443|-89.7564|||Duck Hill|MS
 n357951578|Williamsville Church|33.6896|-89.8709|||Grenada|MS
 n357951609|Wilmount Church|33.4773|-89.6106|||Kilmichael|MS
 n357951746|Wood Chapel|33.5487|-89.4020|||Eupora|MS
-n357951756|Wood Springs Church|33.4385|-89.3585|||Eupora|MS
+n357951756|Wood Springs Church|33.4385|-89.3585||3459 Jones Rd|Eupora|MS|39744|(662) 258-7402
 n357951863|Worford Church|33.7998|-89.3153|||Calhoun City|MS
 n357951949|York Church|33.8672|-89.6577|||Grenada|MS
 n357951957|Youngs Chapel|33.5537|-89.6067|||Winona|MS
 n357951970|Youngs Chapel|33.9196|-89.1751|||Vardaman|MS
 n357951989|Zion Church|33.5187|-89.8331|||Winona|MS
 n357952172|Zion Springs Church|33.9515|-89.4992|||Bruce|MS
-n357962000|Bethel Baptist Church|33.6212|-89.0792|baptist||Maben|MS
-n357962002|Church of Christ|33.5412|-89.2792|churchofchrist||Eupora|MS
+n357962000|Bethel Baptist Church|33.6212|-89.0792|baptist|622 MS-50|Maben|MS|39750
+n357962002|Church of Christ|33.5412|-89.2792|churchofchrist|2194 W Roane Ave|Eupora|MS|39744
 n357962005|Church of God|33.5623|-89.2959|pentecostal||Eupora|MS
 n357962009|Church of God|33.5776|-89.2798|pentecostal||Walthall|MS
-n357962011|Church of God of Prophecy|33.5510|-89.0903|pentecostal||Maben|MS
-n357962013|Clarkson Baptist Church|33.6354|-89.1501|baptist||Maben|MS
+n357962011|Church of God of Prophecy|33.5510|-89.0903|pentecostal|1390 MS Highway 15|Maben|MS|39750||http://www.cogop.org
+n357962013|Clarkson Baptist Church|33.6354|-89.1501|baptist|5432 MS-50|Maben|MS|39752|(662) 258-7909
 n357962016|Clarkson Methodist Church|33.6368|-89.1499|methodist||Maben|MS
 n357962022|Dorroh Lake Chapel|33.7024|-89.3375|||Walthall|MS
 n357962025|Fellowship Church|33.6485|-89.3115|||Walthall|MS
-n357962027|First Baptist Church|33.5418|-89.2695|baptist||Eupora|MS
+n357962027|First Baptist Church|33.5418|-89.2695|baptist|520 W Fox Ave|Eupora|MS|39744|(662) 258-3491
 n357962029|First Free Will Baptist Church|33.6601|-89.1634|baptist||Walthall|MS
-n357962032|First United Methodist Church|33.5418|-89.2709|methodist||Eupora|MS
+n357962032|First United Methodist Church|33.5418|-89.2709|methodist|434 W Fox Ave|Eupora|MS|39744|(662) 258-2611|http://www.euporamethodist.org/
 n357962034|Harmony Freewill Baptist Church|33.5673|-89.2773|baptist||Eupora|MS
 n357962041|Liberty Methodist Church|33.5435|-89.2787|methodist||Eupora|MS
-n357962049|Midway Church of Christ|33.5451|-89.0970|churchofchrist||Maben|MS
+n357962049|Midway Church of Christ|33.5451|-89.0970|churchofchrist|754 MS-15|Maben|MS|39750|(662) 263-4490|http://midwaychurchofchrist.org
 n357962051|Monte Vista Baptist Church|33.7054|-89.2367|baptist||Walthall|MS
 n357962057|North Union Church|33.6628|-89.3108|||Walthall|MS
-n357962095|Sapa Baptist Church|33.5485|-89.2012|baptist||Eupora|MS
+n357962095|Sapa Baptist Church|33.5485|-89.2012|baptist||Eupora|MS|39744
 n357962107|Souls Haven Church|33.5187|-89.3703|||Eupora|MS
-n357962113|Tomnolen Baptist Church|33.4848|-89.3620|baptist||Eupora|MS
-n357962119|Walthall Baptist Church|33.6079|-89.2801|baptist||Walthall|MS
+n357962113|Tomnolen Baptist Church|33.4848|-89.3620|baptist|147 Greensboro Rd|Eupora|MS|39744|(662) 258-7264|https://www.jocelyngreen.com/index.php
+n357962119|Walthall Baptist Church|33.6079|-89.2801|baptist|6578 MS Highway 9|Walthall|MS|39771|(662) 258-3259|https://walthall-baptist-church-ms-1.hub.biz
 n357962126|Walthall United Methodist Church|33.6098|-89.2795|methodist||Walthall|MS
 n357962302|Faith Pentecostal Church of God|33.4879|-89.0616|pentecostal||Maben|MS
-n357962332|Grove Baptist Church|33.5612|-89.0842|baptist||Maben|MS
+n357962332|Grove Baptist Church|33.5612|-89.0842|baptist|281 5th Ave|Maben|MS|39750|(662) 263-5425
 n357962354|Maben Church of Christ|33.5565|-89.0848|churchofchrist||Maben|MS
-n357962356|Maben First Baptist Church|33.5554|-89.0876|baptist||Maben|MS
-n357962364|Maben United Methodist Church|33.5573|-89.0873|methodist||Maben|MS
-n357962479|Elliott Church Of Christ|33.6918|-89.7547|baptist||Grenada|MS
-n357962486|Elliott Baptist Church|33.6918|-89.7470|baptist||Duck Hill|MS
-n357962509|Gore Springs Baptist Church|33.7565|-89.6131|baptist||Grenada|MS
+n357962356|Maben First Baptist Church|33.5554|-89.0876|baptist|615 Second Ave|Maben|MS|39750|(662) 263-8377|http://www.fbcamory.org
+n357962364|Maben United Methodist Church|33.5573|-89.0873|methodist|Webster St|Maben|MS|39750|(662) 263-8168|http://www.umc.org
+n357962479|Elliott Church Of Christ|33.6918|-89.7547|baptist|128 Nat G Troutt Rd|Grenada|MS|38901|(662) 226-3712|http://www.church-of-christ.org
+n357962486|Elliott Baptist Church|33.6918|-89.7470|baptist|566 E Nat G Troutt Rd|Duck Hill|MS|38901|(662) 226-4425
+n357962509|Gore Springs Baptist Church|33.7565|-89.6131|baptist|32501 Highway 8|Grenada|MS|38929|(662) 226-5007|http://www.gorespringsbaptist.com/
 n357962512|Gores Spring Church|33.7533|-89.6151|||Grenada|MS
-n357962544|Pleasant Grove Church|33.7549|-89.5412|||Grenada|MS
+n357962544|Pleasant Grove Church|33.7549|-89.5412|baptist|741 Dr King Dr|Grenada|MS|38929|(662) 226-9169|https://pleasant-grove-first-baptist-church-ms.hub.biz/
 n357962547|Primitive Church|33.7429|-89.8579|||Grenada|MS
 n357962556|Sanctified Church|33.7412|-89.9006|||Grenada|MS
-n357962990|Duck Hill Baptist Church|33.6343|-89.7148|baptist||Duck Hill|MS
-n357963002|First Baptist Church|33.4822|-89.7301|baptist||Winona|MS
-n357963006|First Presbyterian Church|33.4989|-89.7293|presbyterian||Winona|MS
+n357962990|Duck Hill Baptist Church|33.6343|-89.7148|baptist|301 Main St|Duck Hill|MS|38925|(662) 565-2502|http://duckhillbc.org/
+n357963002|First Baptist Church|33.4822|-89.7301|baptist|309 Summit St|Winona|MS|38967|(662) 283-4682|http://www.fbcwinona.com
+n357963006|First Presbyterian Church|33.4989|-89.7293|presbyterian||Winona|MS||(662) 283-2487
 n357963013|Hopewell Church|33.6346|-89.5070|||Winona|MS
-n357963016|Huntsville Church of Christ|33.3485|-89.4606|churchofchrist||French Camp|MS
+n357963016|Huntsville Church of Christ|33.3485|-89.4606|churchofchrist|1836 MS-413|French Camp|MS|39747|(662) 262-4992|http://www.church-of-christ.org
 n357963021|Kilmichael Baptist Church|33.4422|-89.5699|baptist||Kilmichael|MS
-n357963036|Moore Memorial United Methodist Church|33.4696|-89.7409|methodist||Winona|MS
-n357963041|North Winona Baptist Church|33.4924|-89.7375|baptist||Winona|MS
+n357963036|Moore Memorial United Methodist Church|33.4696|-89.7409|methodist||Winona|MS||(662) 283-3804|http://www.moorememorialmethodistchurch.com/
+n357963041|North Winona Baptist Church|33.4924|-89.7375|baptist|602 Alberta Dr|Winona|MS|38967|(662) 283-1687|https://www.northwinona.org/
 n357963043|Northside Church|33.5232|-89.7370|||Winona|MS
 n357963057|Saint Mark Church|33.6668|-89.5495|||Duck Hill|MS
 n357963072|Winona Baptist Temple|33.5226|-89.7359|baptist||Winona|MS
 n357963080|Airmount Church|33.9626|-89.5181|||Coffeeville|MS
 n357963166|Believers Fellowship Church|33.9919|-89.3476|||Bruce|MS
 n357963176|Bruce Church of Christ|33.9946|-89.3476|churchofchrist||Bruce|MS
-n357963181|Bruce United Methodist Church|33.9918|-89.3440|methodist||Bruce|MS
-n357963189|Church of the Lord Jesus Christ|33.8765|-89.1728|||Vardaman|MS
-n357963192|First Baptist Church|33.8784|-89.1773|baptist||Vardaman|MS
-n357963196|First Baptist Church|33.9926|-89.3440|baptist||Bruce|MS
+n357963181|Bruce United Methodist Church|33.9918|-89.3440|methodist|131 E Calhoun St|Bruce|MS|38915|(601) 467-5032|https://give.tithe.ly/
+n357963189|Church of the Lord Jesus Christ|33.8765|-89.1728||403 E Sweet Potato St|Vardaman|MS|38878||http://www.tcljc.com/NewSite
+n357963192|First Baptist Church|33.8784|-89.1773|baptist|302 N Main St|Vardaman|MS|38878|(662) 682-7458
+n357963196|First Baptist Church|33.9926|-89.3440|baptist|223 E Johnson St|Bruce|MS|38915|(662) 983-2218|http://www.fbcbruce.com/
 n357963212|Pittsboro United Methodist Church|33.9390|-89.3379|methodist||Pittsboro|MS
-n357963225|Vardaman United Methodist Church|33.8793|-89.1778|methodist||Vardaman|MS
-n357966610|Liberty Baptist Church|33.6356|-89.8921|baptist||Greenwood|MS
+n357963225|Vardaman United Methodist Church|33.8793|-89.1778|methodist|403 N Main St|Vardaman|MS|38878|(662) 682-7433
+n357966610|Liberty Baptist Church|33.6356|-89.8921|baptist|3772 County Road 100|Greenwood|MS|38917|(662) 237-6813
 n357966656|Pleasant Grove Church|33.5960|-89.9079|||North Carrollton|MS
-n357973434|Williamsville Baptist Church|33.0267|-89.5642|baptist||Kosciusko|MS
-n357974815|Parkway Baptist Church|33.9121|-89.0062|baptist||Houston|MS
-n357978892|Bellefontaine Methodist Church|33.6471|-89.3078|methodist||Walthall|MS
-n357978895|Ethel Baptist Church|33.1237|-89.4662|baptist||Ethel|MS
-n357978900|First Baptist Church|33.0594|-89.5874|baptist|210 North Huntington Street|Kosciusko|MS|39090
+n357973434|Williamsville Baptist Church|33.0267|-89.5642|baptist|16995 Williamsville Rd|Kosciusko|MS|39090|(662) 289-4294|https://www.yellowpages.com/kosciusko-ms/mip/williamsville-baptist-church...
+n357974815|Parkway Baptist Church|33.9121|-89.0062|baptist|200 5th Ave|Houston|MS|38851|(662) 456-2745|http://parkwaybc.com
+n357978892|Bellefontaine Methodist Church|33.6471|-89.3078|methodist|9975 MS Highway 9|Walthall|MS|39737||http://bellefontaineumc.weebly.com
+n357978895|Ethel Baptist Church|33.1237|-89.4662|baptist|3329 Pope St|Ethel|MS|39067|(662) 674-5204|https://louisianabaptists.org/church/ethel-baptist-church-ethel
+n357978900|First Baptist Church|33.0594|-89.5874|baptist|210 North Huntington Street|Kosciusko|MS|39090|(662) 289-5575|http://www.fbckosciusko.com
 n357978902|Hesterville Church of Christ|33.1593|-89.6551|churchofchrist||Kosciusko|MS
-n357978929|Second Baptist Church|33.0554|-89.6040|baptist||Kosciusko|MS
-n357979371|First Apostolic Church|33.1168|-89.0553|pentecostal||Louisville|MS
-n357979378|First Presbyterian Church|33.1226|-89.0528|presbyterian||Louisville|MS
-n357979381|First United Methodist Church|33.1237|-89.0556|methodist||Louisville|MS
+n357978929|Second Baptist Church|33.0554|-89.6040|baptist|203 Lee St|Kosciusko|MS|39090|(662) 289-4317|http://www.secondb.org
+n357979371|First Apostolic Church|33.1168|-89.0553|pentecostal|115 E John C Stennis Dr|Louisville|MS|39339|(662) 773-2112|http://facoflouisville.com
+n357979378|First Presbyterian Church|33.1226|-89.0528|presbyterian|874 S Columbus Ave|Louisville|MS|39339|(662) 773-3146|http://fpclouisville.org/
+n357979381|First United Methodist Church|33.1237|-89.0556|methodist|16449 W Main Street|Louisville|MS|39339|(662) 773-8064|http://fmclms.org/
 n357979384|Friendship Baptist Church|33.1179|-89.0490|baptist||Louisville|MS
 n357979387|Louisville Church of Christ|33.1168|-89.0551|churchofchrist||Louisville|MS
 n357979393|West End Baptist Church|33.1235|-89.0715|baptist||Louisville|MS
-n357979398|Wesley United Methodist Church|33.1179|-89.0484|methodist||Louisville|MS
+n357979398|Wesley United Methodist Church|33.1179|-89.0484|methodist|507 S Jones Ave|Louisville|MS|39339|(662) 773-2166|http://www.umc.org
 n357981224|Oak Grove Church|33.2301|-89.5845|||Kosciusko|MS
 n357981235|Shiloh Methodist Church|33.2566|-89.6859|methodist||Vaiden|MS
 n357981240|Stonewall Church|33.1412|-89.4730|||Ethel|MS
@@ -434,7 +434,7 @@ n357981243|Stump Ridge Church|33.0040|-89.8342|||Sallis|MS
 n357981253|East Macedonia Methodist Church|33.0160|-89.3403|methodist||Kosciusko|MS
 n357982924|Bethany Church|33.1457|-89.1790|||Louisville|MS
 n357983005|Bethel Church|33.2889|-89.0704|||Sturgis|MS
-n357983061|Bethlehem Church|33.3437|-89.1396|||Ackerman|MS
+n357983061|Bethlehem Church|33.3437|-89.1396|baptist|150 Bethlehem Rd|Ackerman|MS|39735|(662) 285-2097
 n357983149|Bethsalem Church|33.1989|-89.1773|||Louisville|MS
 n357983224|Big Jerusalem Missionary Baptist Church|33.2346|-89.1856|baptist||Ackerman|MS
 n357983342|Liberty Hill United Methodist Church|33.3093|-89.0323|methodist||Sturgis|MS
@@ -443,10 +443,10 @@ n357983773|Chestnut Grove Church|33.9565|-89.9818|||Charleston|MS
 n357983804|Church of God|33.3240|-89.1653|pentecostal||Ackerman|MS
 n357983811|Church of God|33.3410|-89.0009|pentecostal||Sturgis|MS
 n357983842|Clear Springs Church|33.8882|-89.6255|||Coffeeville|MS
-n357983919|Concord Church|33.2365|-89.1695|||Ackerman|MS
+n357983919|Concord Church|33.2365|-89.1695|baptist|2887 Concord Bethsalem Rd|Ackerman|MS|39735|(662) 285-3061
 n357983987|Cottage Hill Church|33.9373|-89.9343|||Oakland|MS
-n357984324|Ebenezer Church|33.1337|-89.1442|||Louisville|MS
-n357984363|Elam Church|33.9533|-89.6324|||Coffeeville|MS
+n357984324|Ebenezer Church|33.1337|-89.1442|pentecostal|688 Bethany Ebenezer Rd|Louisville|MS|39339
+n357984363|Elam Church|33.9533|-89.6324|baptist|County Rd. 82|Coffeeville|MS|38922|(662) 675-2215|http://www.faithstreet.com/church/elam-baptist-church-coffeeville-ms
 n357984806|Greenboro Church|33.1485|-89.0856|||Louisville|MS
 n357984858|Gum Springs Church|33.2496|-89.0520|||Louisville|MS
 n357985053|Hickory Ridge Church|33.9196|-89.9548|||Charleston|MS
@@ -455,18 +455,18 @@ n357985378|Keeling Chapel|33.8868|-89.9093|||Grenada|MS
 n357986001|Mount Airy Baptist Church|33.3436|-89.0171|baptist||Sturgis|MS
 n357986010|Mount Airy Church|33.3504|-89.1273|||Ackerman|MS
 n357986110|Mount Nebo Church|33.1798|-89.2398|||McCool|MS
-n357986128|Mount Olive Church|33.9798|-89.9501|||Oakland|MS
+n357986128|Mount Olive Church|33.9798|-89.9501||386 Mt Olive Rd|Oakland|MS|38961|(662) 834-2323
 n357986167|Mount Salem Baptist Church|33.3368|-89.1592|baptist||Ackerman|MS
 n357986201|Mount Zion Missionary Baptist Church|33.3587|-89.0571|baptist||Sturgis|MS
 n357986259|New Garner Church|33.9334|-89.8598|||Grenada|MS
 n357986278|New Hope Church|33.9330|-89.9907|||Charleston|MS
-n357986326|New Zion Missionary Baptist Church|33.1581|-89.1439|baptist||Louisville|MS
+n357986326|New Zion Missionary Baptist Church|33.1581|-89.1439|baptist|48 New Zion Rd|Louisville|MS|39339|(662) 773-9433|http://www.newzion-baptistchurch.org
 n357986385|Oak Hill Church|33.9268|-89.7854|||Grenada|MS
-n357986433|Old Lebanon Church|33.3293|-89.2242|||Ackerman|MS
+n357986433|Old Lebanon Church|33.3293|-89.2242||2442 Lebannon Rd|Ackerman|MS|39735|(662) 304-7132|http://www.oldlebanon.org/
 n357986688|Pine Grove Church|33.9974|-89.9232|||Oakland|MS
 n357986768|Pleasant Grove Church|33.9262|-89.7073|||Coffeeville|MS
 n357986784|Pleasant Hill Church|33.2712|-89.0098|||Sturgis|MS
-n357986828|Poplar Flat Church|33.1693|-89.0592|||Louisville|MS
+n357986828|Poplar Flat Church|33.1693|-89.0592|baptist|2188 Poplar Flat Rd|Louisville|MS|39339|(662) 773-2190
 n357986844|Preston Church|33.9346|-89.9101|||Grenada|MS
 n357986936|Rockport Church|33.2023|-89.1684|||Louisville|MS
 n357986939|Rocky Branch Church|33.9996|-89.9926|||Charleston|MS
@@ -478,56 +478,292 @@ n357987208|South Union Church|33.3265|-89.2295|||Ackerman|MS
 n357987218|Spring Hill Church|33.2854|-89.0673|||Sturgis|MS
 n357987231|Springhill Church|33.9415|-89.7554|||Coffeeville|MS
 n357987275|Taylor Church|33.1382|-89.0623|||Louisville|MS
-n357987311|Union Chapel Baptist Church|33.1567|-89.0958|baptist||Louisville|MS
+n357987311|Union Chapel Baptist Church|33.1567|-89.0958|baptist|142 Union Chapel Rd|Louisville|MS|39339|(662) 773-3852|https://unionchapelbaptist.org/choir/
 n357987360|Wake Forest Baptist Church|33.3644|-89.0579|baptist||Sturgis|MS
 n357987375|Wayside Church|33.9226|-89.8890|||Grenada|MS
-n357987411|Wess Chapel|33.1526|-89.0039|||Louisville|MS
+n357987411|Wess Chapel|33.1526|-89.0039|baptist|97 McLeod Rd|Louisville|MS|39339|(662) 773-2939|http://westhamptonbaptist.org/
 n357987413|West Union Church|33.1829|-89.1198|||Louisville|MS
-n357987502|Zion Grove Church|33.8901|-89.9038|||Grenada|MS
+n357987502|Zion Grove Church|33.8901|-89.9038||2538 Strider Rd|Grenada|MS|38953|(662) 719-0333|http://ziongrovechurch.com/
 n357988456|Chestnut Grove Baptist Church|33.2910|-89.0728|baptist||Sturgis|MS
 n357988465|Sturgis United Methodist Church|33.3434|-89.0451|methodist||Sturgis|MS
-n357988466|Hardy Baptist Church|33.8826|-89.8306|baptist||Grenada|MS
-n357989479|Ackerman Baptist Church|33.3118|-89.1695|baptist||Ackerman|MS
-n357989482|Ackerman Church of Christ|33.3146|-89.1776|churchofchrist||Ackerman|MS
+n357988466|Hardy Baptist Church|33.8826|-89.8306|baptist|750 Hardy Rd|Grenada|MS|38901|(662) 226-2398
+n357989479|Ackerman Baptist Church|33.3118|-89.1695|baptist|185 E Cherry St|Ackerman|MS|39735|(662) 285-3211|http://giving.ackermanbaptist.church/
+n357989482|Ackerman Church of Christ|33.3146|-89.1776|churchofchrist|460 Seward St|Ackerman|MS|39735|(662) 321-7982|http://www.ackermancoc.com/
 n357989484|Ackerman United Methodist Church|33.3107|-89.1712|methodist||Ackerman|MS
-n357989489|Chester Baptist Church|33.3605|-89.2393|baptist||Ackerman|MS
-n357989499|Enon Presbyterian Church|33.3210|-89.1753|presbyterian||Ackerman|MS
-n357989501|Gospel Temple Church of God in Christ|33.3060|-89.1781|pentecostal||Ackerman|MS
+n357989489|Chester Baptist Church|33.3605|-89.2393|baptist|177 West Rd|Ackerman|MS|39735|(662) 387-4490|https://chester-baptist-church-ms.hub.biz/
+n357989499|Enon Presbyterian Church|33.3210|-89.1753|presbyterian|9000 MS-12|Ackerman|MS|39735|(662) 285-3303|https://www.yellowpages.com/ackerman-ms/mip/enon-cumberland-presbyterian...
+n357989501|Gospel Temple Church of God in Christ|33.3060|-89.1781|pentecostal|45 S Pickle Ave|Ackerman|MS|39735
 n357990027|Evergreen Baptist Church|33.1840|-89.0078|baptist||Louisville|MS
 n357990029|First United Pentecostal Church|33.1329|-89.0620|pentecostal||Louisville|MS
-n357990171|Mantee Baptist Church|33.7323|-89.0581|baptist||Mantee|MS
-n357990591|Coffeeville First Baptist Church|33.9762|-89.6737|baptist||Coffeeville|MS
+n357990171|Mantee Baptist Church|33.7323|-89.0581|baptist|1151 Main St|Mantee|MS|39751|(662) 456-2105
+n357990591|Coffeeville First Baptist Church|33.9762|-89.6737|baptist|Depot Street|Coffeeville|MS|38922|(662) 675-2906|https://app.sharefaith.com/app/giving/coffeevillefbc
 n357995290|Rural Hill Methodist Church|33.0737|-89.2942|methodist||McCool|MS
 n357995326|Hohenlinden Baptist Church|33.7312|-89.1626|baptist||Mantee|MS
 n357995527|Church of Christ|33.9426|-89.1062|churchofchrist||Vardaman|MS
-n357995530|Church of the Living God|33.9084|-89.0078|||Houston|MS
-n357995541|Faith Bible Church|33.9065|-89.0006|nondenom||Houston|MS
+n357995530|Church of the Living God|33.9084|-89.0078||335 3rd St|Houston|MS|38851|(769) 899-1203
+n357995541|Faith Bible Church|33.9065|-89.0006|nondenom|110 Malcomb St|Houston|MS|38851|(662) 456-4577|http://faithbible.com
 n357995542|Farrs Chapel Methodist Church|33.8959|-89.0081|methodist||Houston|MS
-n357995545|First Baptist Church|33.8965|-89.0014|baptist||Houston|MS
-n357995556|First United Pentecostal Church|33.9018|-89.0167|pentecostal||Houston|MS
-n357995577|Houston Church of God|33.9079|-89.0048|pentecostal||Houston|MS
-n357995579|Houston Church of the Nazarene|33.9084|-89.0031|nazarene||Houston|MS
-n357995599|Houston Presbyterian Church|33.8979|-89.0020|presbyterian||Houston|MS
-n357995602|Houston Second Missionary Baptist Church|33.8937|-89.0037|baptist||Houston|MS
-n357995630|North Jackson Street Church of Christ|33.9079|-89.0037|churchofchrist||Houston|MS
-n357995674|South Jackson Street Church of Christ|33.8957|-89.0003|churchofchrist||Houston|MS
+n357995545|First Baptist Church|33.8965|-89.0014|baptist|201 W Madison St|Houston|MS|38851|(662) 456-5311|http://www.fbchouston.com/
+n357995556|First United Pentecostal Church|33.9018|-89.0167|pentecostal|521 Pittsboro St|Houston|MS|38851|(662) 567-8162|https://www.tpchouston.org/
+n357995577|Houston Church of God|33.9079|-89.0048|pentecostal|115 3rd Ave|Houston|MS|38851|(662) 456-2785|https://tithe.ly/give_new/www/
+n357995579|Houston Church of the Nazarene|33.9084|-89.0031|nazarene|908 N Jackson St|Houston|MS|38851|(662) 448-3308|http://www.nazarene.org
+n357995599|Houston Presbyterian Church|33.8979|-89.0020|presbyterian|224 W Washington St|Houston|MS|38851|(662) 456-6392
+n357995602|Houston Second Missionary Baptist Church|33.8937|-89.0037|baptist|281 Dr Ml King Jr Dr|Houston|MS|38851|(662) 456-4024|http://www.2ndbaptistchurch.com
+n357995630|North Jackson Street Church of Christ|33.9079|-89.0037|churchofchrist|101 2nd Ave|Houston|MS|38851|(662) 456-5807
+n357995674|South Jackson Street Church of Christ|33.8957|-89.0003|churchofchrist|206 S Jackson St|Houston|MS|38851|(662) 631-9794
 n357995682|Thorn Church of God|33.9421|-89.1034|pentecostal||Vardaman|MS
-n357996672|McAdams Baptist Church|33.0224|-89.6890|baptist||Kosciusko|MS
+n357996672|McAdams Baptist Church|33.0224|-89.6890|baptist||Kosciusko|MS|39160|(662) 289-1195
 n357996678|McAdams Methodist Church|33.0235|-89.6884|methodist||Kosciusko|MS
 n357996935|Tabernacle Methodist Church|33.0779|-89.4286|methodist||Ethel|MS
 n357997013|New Zion Baptist Church|33.7818|-89.0592|baptist||Woodland|MS
-n357997023|Woodland Baptist Church|33.7776|-89.0542|baptist||Woodland|MS
+n357997023|Woodland Baptist Church|33.7776|-89.0542|baptist|118 Main St|Woodland|MS|39776
 n357997031|First Baptist Church|33.1218|-89.0550|baptist|205 South Church Avenue|Louisville|MS|39339|(662) 773-6246|https://fbclouisville.org/
 n357997499|Brattons Chapel|33.9559|-89.8379|||Grenada|MS
 n357998470|Ambrose Church|33.5735|-89.8179|||Winona|MS
 n3748282552|French Camp Baptist Church|33.2938|-89.4011|baptist||French Camp|MS
 n3748283554|French Camp Presbyterian Church|33.2918|-89.4002|presbyterian||French Camp|MS
-r21456287|Providence Baptist Church|33.7141|-89.6186|baptist|85 Misterton Road|Grenada|MS|38901
-w1017732125|Saint Peter Catholic Church|33.7785|-89.8022|catholic|320 College Boulevard|Grenada|MS|38901|(662) 226-2490
+o100122424777157|Reedy's Chapel Baptist Church|33.8059|-89.2512|baptist||Calhoun City|MS
+o100235455202201|Red Hill Church of Christ|33.7008|-89.5842|churchofchrist|297 Red Hill Rd|Duck Hill|MS|38925|(662) 310-3300
+o101693922703546|Webster County Baptist Assoc|33.5259|-89.2587|baptist|705 Highway|Eupora|MS|39744|(662) 258-5611
+o103639450364744|Bear Marsh Missionary Baptist Church|33.5048|-89.9150|baptist|304 Jackson St|Carrollton|MS|38917|(901) 570-3784
+o104586678155913|Maben Community Church|33.5575|-89.0872|nondenom|7660 Webster St|Maben|MS|39750
+o104859937900545|Bailey Memorial United Methodist Church|33.9577|-89.2192|methodist|862 County Road 102|Vardaman|MS|38878|(662) 983-7750
+o105681661526620|Callaham Missionary Baptist Church|33.7625|-89.1157|baptist|1086 Highway 340|Woodland|MS|39776|(662) 448-1020
+o106812565590582|Fellowship Baptist Church|33.6487|-89.3115|baptist|13654 MS-404|Bellefontaine|MS|39737|(662) 258-3117
+o107038739979005|V,s Peace,Love and Happy Faces|33.5336|-89.2650||1241 Veterans Memorial Blvd S|Eupora|MS|39737|(662) 258-7008
+o107961215826956|Blythe Creek Baptist Church|33.4559|-89.1451|baptist|259 Blythe Creek Rd|Mathiston|MS|39752|(662) 263-4886|https://www.blythecreekbaptistchurch.org
+o110577939319900|Winona Church of God|33.4966|-89.7430|pentecostal|520 US-82|Winona|MS|38967|(662) 508-0270
+o112493382819684|Warren Chapel COGIC|33.1134|-89.0612|pentecostal|315 Pond Ave|Louisville|MS|39339|(662) 779-0038
+o11250023943925|Mt ZION AME ZION Church|33.9794|-89.6777|methodist|10372 Kennedy St|Coffeeville|MS|38922|(662) 675-2419
+o11269582496881|New Life Church|33.8553|-89.3115||309 E Veterans Ave|Calhoun City|MS|38916|(662) 628-1723
+o113592251724975|Bethany Baptist Church|33.7393|-89.3741|baptist|126 Church St|Slate Springs|MS|38916|(662) 637-2206|http://www.go2bethany.com
+o113994266934141|Kingdom Movement Community Church|33.9769|-89.6693|nondenom||Coffeeville|MS|38922|(662) 675-8877
+o114605635972436|Millspring Missionary Baptist Church|33.3059|-89.3362|baptist|620 Stewart Weir Rd|Weir|MS|39772|(601) 906-3813
+o114936019689405|Harvest Point Baptist Church|33.0657|-89.5915|baptist|115 MS-12 W|Kosciusko|MS|39090|(662) 582-3507|http://harvestpointbaptistko.jimdo.com/
+o115918692150897|Shady Grove Church|33.4925|-89.5732||590 Minerva Rd|Kilmichael|MS|39747|(662) 262-4994
+o121241218079548|Grace Presbyterian Church Grenada|33.7579|-89.7948|presbyterian|2150 Country Club Rd|Grenada|MS|38901|(662) 222-1845|https://gpcgrenada.org/
+o123103250204574|Travelers Rest Baptist Church|33.0708|-89.5935|baptist|807 Dr Martin Luther King Jr Dr|Kosciusko|MS|39090|(662) 289-4133
+o123283525955731|St. Stephens United Methodist|33.5588|-89.0811|methodist||Maben|MS
+o123980097030273|Pleasant Grove Missionary Baptist Church|33.9372|-89.7194|baptist|21967 Highway 7|Coffeeville|MS|38922|(662) 675-2311|https://youtube.com/@pgmbc_bryant
+o124674661901554|Unity baptist (red hill)|33.6666|-89.5775|baptist|26 Harmony Rd|Duck Hill|MS|38925|(662) 229-6090
+o125825035241231|Covenant House Word Of Faith Ministries|33.7823|-89.8139||910 Telegraph St|Grenada|MS|38901|(662) 307-2785|https://youtube.com/@covenanthouse-grenada
+o127338745590416|Coila Baptist Church|33.3952|-89.9712|baptist|1168 County Road 217|Coila|MS|38923|(662) 392-1775|http://www.sbc.net/search/search.asp
+o128968161818141|Greensbrough Missionary Baptist Church|33.1641|-89.9155|baptist|8824 Bowling Green Rd|Durant|MS|39063
+o129197759418600|Truevine M.B. Church of Kosciusko MS|33.0706|-89.5822||1015 F St|Kosciusko|MS|39090
+o130006085552999|Derma Baptist Church|33.8570|-89.2847|baptist|213 N Main St|Derma|MS|38916|(662) 628-5595|http://www.dermabaptistchurch.com/
+o130270255528508|M4 Camps|33.7529|-89.7936||2445 Fairway St|Grenada|MS|38901|(662) 809-7502|http://www.m4camps.com/
+o132012683449941|Calvary Apostolic Faith Church|33.1091|-89.0470|pentecostal|54 Beal St|Louisville|MS|39339|(601) 656-3891
+o133161503479500|Liberty Hill AME Zion Church|33.0713|-89.8525|methodist|724 E Cedar St|Durant|MS|39063|(662) 653-0220|https://liberty-hill-ame-zion-church.hub.biz
+o133262520772834|Tiptom Street Church of Christ|33.0456|-89.5887|churchofchrist|639 Tipton St|Kosciusko|MS|39090
+o133823577741530|World Evangelism|33.4962|-89.7373||600 Devine St|Winona|MS|38967|(662) 739-3035|https://www.worldevangelism.org/
+o134153009510089|Lighthouse Church|33.8677|-89.8346||1004 MS-7|Grenada|MS|38901|(662) 294-0608|https://www.grenadachurch.com/
+o134668204903927|Ackerman Church of God|33.3143|-89.1880|pentecostal|8162 MS-12|Ackerman|MS|39735|(318) 237-4801
+o13554688254075|Fountain of Life Ministries|33.7765|-89.7836||22087 MS-8|Grenada|MS|38901|(662) 374-3856
+o136182537891846|World Outreach Christian Fellowship|33.1198|-89.0487||250 S Jones Ave|Louisville|MS|39339|(662) 705-5175
+o13962042336339|Greater New Hopewell Baptist Church|33.0783|-89.5944|baptist|2366 Attala Road 3034|Kosciusko|MS|39090
+o140515787136167|Calvary Baptist Church|33.9657|-89.6635|baptist|13460 MS-330|Coffeeville|MS|38922
+o142247057453150|Mt Pilgrim Baptist Church|33.1990|-89.3438|baptist|2230 Conley St|McCool|MS|39108|(662) 547-9576|http://www.mountpilgrim.com
+o142767698379071|Love Christian Center|33.8863|-89.1074||130 Co Rd 212|Houston|MS|38851|(662) 456-3021
+o143505675995304|Shiloh Baptist Church|33.8558|-89.5341|baptist|77 County Road 327|Big Creek|MS|38914|(662) 628-5949
+o145256258174331|Bethlehem AME Church|33.4756|-89.7396|methodist|703 Dennis St|Winona|MS|38967|(504) 481-6375|https://www.ame-church.com/
+o145273058996360|North Church of God|33.8982|-89.9749|pentecostal|4207 Paul-Shady Grove Rd|Cascilla|MS|38920|(904) 705-7811|https://nsgchurchofgod.churchtrac.com/give
+o146298672640180|New Hope Church of Christ|33.9922|-89.3489|churchofchrist|201 N McSweyn Pl|Bruce|MS|38915|(662) 983-4345
+o1469756683811|Mt Grove Baptist Church|33.9541|-89.7009|baptist|20467 Highway 7|Coffeeville|MS|38922|(662) 675-8611
+o147315795054662|Chapel Hill Mbc|33.1273|-89.4619||2536 Drake St|Ethel|MS|39067|(662) 674-5989
+o147427646450684|Love & Peace Ministries Door|33.1230|-89.0521||200 N Hudson Ave Ste 107|Louisville|MS|39339|(662) 779-2722
+o151004819701260|New Wine Fellowship|33.9058|-89.0083||129 New Wine St|Houston|MS|38851|(662) 448-4700|http://www.newwine.cc/
+o151676005945251|Gospel Temple Cogic|33.3084|-89.1759|pentecostal|8420 MS-15|Ackerman|MS|39735|(662) 285-6005
+o152062458357520|Shiloh Baptist Church|33.0565|-89.6120|baptist|806 MS-43|Kosciusko|MS|39090|(662) 289-7521
+o154026837066759|Gore Springs United Methodist Church|33.7532|-89.6153|methodist|366 Old Academy Rd|Gore Springs|MS|38929|(662) 226-1799
+o154133975091763|Faith Fellowship Church|33.8901|-89.8591||16570 Highway 51 N|Grenada|MS|38901|(662) 226-8848|https://faithfellowshipchurch-grenada-ms.org/
+o154842952538564|Trinity and Truth House of Praise|33.7719|-89.8190||1071 Pine Hill St|Grenada|MS|38901|(662) 809-2796
+o154923961020117|Bradford Chapel Baptist Church|33.7223|-89.4857|baptist|330 Co Rd 355|Gore Springs|MS|38929|(662) 637-2731
+o155321223366327|Still Valley Missionary Baptist Church|33.1098|-89.0461|baptist|Armstrong St|Louisville|MS|39339||https://www.youtube.com/watch
+o158476210829072|Piney Grove & Maple Spring United Methodist Church|33.0325|-89.0999|methodist|54 Sims Rd|Louisville|MS|39339||https://pineygrovemaplespring.org/
+o159138984594838|New Beginning Community Church - Coffeeville|33.9961|-89.6759|nondenom|15536 County Road 436|Coffeeville|MS|38922
+o162175563710663|Fellowship Baptist Church|33.0757|-89.8498|baptist|Highway 12 E|Durant|MS|39063|(662) 653-3625|http://www.fellowshipbaptistchurch.com
+o163897091556753|Faith Tabernacle Church|33.1275|-89.0459||401 Pontotoc St|Louisville|MS|39339|(662) 773-8796
+o16484562194974|The Foundry Church|33.4578|-89.7396||619 Highway 51|Winona|MS|38967
+o166715749872971|Milligan Springs Baptist CH|33.4380|-89.5285|baptist|3355 Highway 82|Kilmichael|MS|39747|(662) 237-9263
+o167097766666975|Brushy Fork Church|33.8450|-89.8502||61 Carpenter Rd|Grenada|MS|38901|(662) 294-9000
+o167720189389549|Big Creek Baptist Church|33.8530|-89.4138|baptist|206 W Main St|Big Creek|MS|38914|(662) 628-5849|http://bigcreekbaptistchurch.org
+o168000266199592|Hudson M B Church|33.1996|-89.8214|||West|MS
+o168188045118490|New Hope MB Church Woodland, MS|33.7537|-89.0523|baptist|2558 Highway 15 S|Woodland|MS|39776|(662) 456-4120
+o16938506456802|Iglesia Bautista Nueva Vida|33.0582|-89.5862|baptist|306 E Jefferson St|Kosciusko|MS|39090|(662) 739-9957|http://www.kosciuskonuevavida.com/|||es
+o170393184343272|Binford Chapel United Methodist|33.6314|-89.7170|methodist|411 Martin Luther King Dr Jr Dr|Duck Hill|MS|38925|(662) 565-9999|http://binfordchapelmumc.blogspot.com
+o171503329833903|Grace Covenant Church|33.5576|-89.0833||51 Turner St|Maben|MS|39750|(662) 263-3242|https://www.gracecovenantmaben.com/
+o171943573576404|Hurley Chapter Baptist Church|33.7784|-89.7965|baptist|790 Bryant St|Grenada|MS|38901|(662) 226-4837
+o173612368033273|Cross Roads Baptist Church|33.6974|-89.1316|baptist|26 Hohenlinden Rd|Mantee|MS|39751|(662) 258-6614
+o175732802366937|Ackerman Apostolic church|33.3121|-89.1793|pentecostal|12933 W Main St|Ackerman|MS|39735
+o176270688687026|City FBC|33.8565|-89.3132||Corner of Monroe & Taylor|Calhoun City|MS|38916|(662) 628-6633|http://cityfbc.com/
+o178238477986075|The Pentecostals of Grenada|33.7766|-89.7443|pentecostal|34 Bruce Rd|Grenada|MS|38901|(662) 227-9141|http://www.thepog.cc/
+o178308307692369|Hopewell M.B. Church|33.9964|-89.7052||985 County Road 169|Coffeeville|MS|38922|(662) 675-8425
+o178795658953857|Rayburn Chapel Sabbath Ministries|33.7724|-89.7228||100 Holmes Dr|Grenada|MS|38901|(662) 614-6076
+o179309888309709|Mount Moriah Baptist Church|33.1199|-89.0626|baptist|308 S Martin Luther King Dr|Louisville|MS|39339|(662) 773-6373|http://www.yellowpages.com/louisville-ms/mt-moriah-baptist-church
+o179884895062413|Airport Baptist Church|33.8248|-89.7908|baptist|2264 MS-332|Grenada|MS|38901
+o180614976893851|Concord Baptist Church|33.8598|-89.3233|baptist|2 County Road 238|Calhoun City|MS|38915||https://sites.google.com/view/concordbaptistbruce/welcome
+o181326192296059|New Bethel Baptist Church - Carrollton, MS.|33.5688|-89.9362|baptist|9634 County Road 130|Carrollton|MS|38917|(662) 237-9653
+o181347125641973|Moorse Chapel A.M.E. Zion|33.9849|-89.7819|methodist|18736 Highway 330|Coffeeville|MS|38922|(662) 675-8290
+o185028235357774|Kimredell Dotson One Fellowship Worship Center|33.2786|-89.2861||1919 MS-12|Weir|MS|39772|(662) 633-1021
+o185785181736151|Gum Branch Baptist Church|33.1479|-89.0761|baptist|103 W Poplar Dr|Louisville|MS|39339|(662) 773-2838
+o186482370242964|Daniels Temple Church of God|33.8578|-89.2957|pentecostal|135 Hamilton St|Derma|MS|38916|(662) 628-6413
+o186575960611248|Kilmichael United Methodist Church|33.4401|-89.5723|methodist|204 Ridge Rd|Kilmichael|MS|39747|(662) 614-2926
+o186932621051568|Gibson Street Church|33.5455|-89.2803||175 Noel St|Eupora|MS|39744|(662) 258-3814|http://www.gibsonst.com/
+o18700940322919|Berea Baptist Church|33.1447|-89.2846|baptist|22828 Attala Road 3122|Mc Cool|MS|39108|(662) 547-6507
+o187194291785179|Parkway Bapt Chr Fmly Life Center|33.9128|-89.0065||107 Oak Lane Cir|Houston|MS|38851|(662) 448-4715
+o18935801514675|Scotland Baptist Church|33.4255|-89.7237|baptist|474 Scotland Rd|Winona|MS|38967|(662) 417-7176
+o193134254605623|Attala Baptist Center|33.0692|-89.5644|baptist|209 Woodland Dr|Kosciusko|MS|39090|(662) 289-1766|http://www.attalabaptistassociation.com/
+o194750202038660|Holcomb Baptist Church|33.7629|-89.9750|baptist|22 Tuscohoma St|Holcomb|MS|38940|(662) 226-0169|http://www.holcomb.org/worship/
+o195614104945982|Shongalo Presbyterian Church|33.3202|-89.7341|presbyterian|201 Court St|Vaiden|MS|39176|(662) 464-9311
+o19576542891115|Ackerman Congregational Methodist Church|33.3110|-89.1712|ucc|63 N Commerce St|Ackerman|MS|39735|(662) 285-6254
+o196633059814910|Tillatoba Baptist Church|33.9840|-89.8963|baptist|27085 MS-330|Tillatoba|MS|38961|(662) 623-8610
+o197363168750527|Holy Ghost Temple|33.1119|-89.0697||128 Hill St|Louisville|MS|39339|(662) 773-9474
+o197615675999759|Saxon Memorial Church of the Nazarene|33.9104|-89.0035|nazarene|908 N Jackson St|Houston|MS|38851|(662) 456-2398|http://www.nazarene.org
+o198819185180322|Fargo Assembly|33.0882|-89.5674||2382 Co Rd 2202|Kosciusko|MS|39090|(662) 289-8890|http://www.interstatellc.com/
+o200138504721714|Apostolic Delivering and Healing Ministry Inc.|33.0457|-89.5893|pentecostal|639 Tipton St|Kosciusko|MS|39090|(601) 504-9963
+o201388749043698|Old Path Country Church|33.1421|-89.2227||2360 Spay Rd|McCool|MS|39108|(662) 803-1395
+o201710214869071|New Jerusalem Church of God|33.9780|-89.6807|pentecostal|15194 Depot St|Coffeeville|MS|38922|(662) 675-8065
+o202587064581700|Center Ridge Church Louisville, MS|33.0606|-89.1756||4694 Shiloh Road|Louisville|MS|39339
+o203143766770169|Agape Baptist Church|33.1319|-89.0537|baptist|302 Ball Dr|Louisville|MS|39339|(662) 773-8999
+o20622033693005|West Missionary Baptist Church|33.1972|-89.7865|baptist|17896 Emory Rd|West|MS|39192|(662) 967-2910|http://godhatesfags.com
+o207732441732315|St Paul Church of God In Christ Kilmichael 2|33.4499|-89.5734|pentecostal|1108 St Paul Dr|Kilmichael|MS|39747|(662) 262-4230
+o210749775178470|Unity Outreach Fellowship Church|33.1014|-89.0710|baptist|205 Day St|Louisville|MS|39339|(662) 773-4440|http://www.yellowpages.com/louisville-ky/unity-baptist-church
+o211012431002339|Mt Union Baptist Church|33.5435|-89.2777|baptist|215 W Clark St|Eupora|MS|39744|(662) 258-2610|http://www.churchangel.com/church/Mount-Union-Baptist-Church-139882.htm
+o212336527216658|Sweet Home MB Church|33.6330|-89.7113|||Duck Hill|MS||(662) 565-1888|https://sweet-home-mb-church-ms.hub.biz/
+o213254786606441|North Carrollton Baptist Church|33.5158|-89.9195|baptist|113 Washington St|North Carrollton|MS|38947|(662) 989-9040|http://www.northcarrolltonbaptist.org/
+o214242683923453|Jones Chapel M.B Church Grenada,Ms|33.8238|-89.8749||1397 Pearidge Rd|Grenada|MS|38901|(662) 226-7524
+o216392958950359|New Birth Church of God in Christ|33.4960|-89.7139|pentecostal|874 US-82|Winona|MS|38967|(662) 283-4080
+o216426473736938|Concord Baptist Church|33.9887|-89.4299|baptist|13 County Road 235|Bruce|MS|38915|(662) 983-3216
+o217966157733320|The Way Community Church of Louisville, MS|33.0051|-89.0635|nondenom|8768 Highway 15 S|Louisville|MS|39339|(662) 773-2203|http://www.thewaycc.net/
+o221183997584007|New Life Church|33.9785|-89.6760||10276 Kennedy St|Coffeeville|MS|38922||https://www.newlifechurch.tv
+o222055761203465|St Peter COGIC|33.5242|-89.8338|pentecostal|McCarley Road|McCarley|MS|38943|(601) 906-5821
+o224671768693092|The Outpouring Apostolic Church|33.0882|-89.0227|pentecostal|15778 Highway 397|Louisville|MS|39339|(662) 446-9418
+o224986447353192|Macedonia Church|33.0633|-89.7296||16095 Attala Road 4101|Sallis|MS|39160
+o228824530047442|Jackson Chapel Church|33.9817|-89.3425||103 Evers Dr|Bruce|MS|38915|(662) 983-7549|http://www.legacy.com/obituaries/djournal/obituary.aspx
+o231366977686079|Center Hill Church of God in Christ|33.0787|-89.0642|pentecostal|3540 MS-15|Louisville|MS|39339|(662) 773-8099|http://www.centerhillcogic.com/
+o23340153722906|St Matthew's Episcopal Church|33.0634|-89.5830|episcopal|317 Saint Matthews St|Kosciusko|MS|39090|(662) 289-5326|http://episcopalchurch.org/
+o233941157084521|Greater Hope Pentecostal Church|33.2557|-89.2859|pentecostal|Penderville Rd|Weir|MS|39772|(662) 547-9310|http://greaterhope101.wix.com/ghpc
+o234180656213711|Crossway Church of God of Prophecy|33.5281|-89.2608|pentecostal|811 Veterans Memorial Blvd|Eupora|MS|39744|(662) 312-8581|http://crosswaycogop.com/
+o235182746395625|Downtown Baptist Church|33.0586|-89.5899|baptist|124 N Jackson St|Kosciusko|MS|39090|(601) 826-6877
+o235583461906149|St Lukes Baptist church|33.3184|-89.1734|baptist|191 Bruce Dr|Ackerman|MS|39735|(662) 285-2819
+o237513110652097|United Vision Church of Faith|33.8564|-89.3112|||Calhoun City|MS
+o239957731564506|New Hope Baptist Church|33.9516|-89.6425|baptist|1890 County Road 80|Coffeeville|MS|38922|(662) 675-8676
+o23997252693114|Immanuel Episcopal Church|33.4828|-89.7338|episcopal||Winona|MS|||https://www.immanuelchurchnj.com/
+o240439492515531|Old First Presbyterian Church (Kosciusko, Mississippi)|33.0586|-89.5874|presbyterian||Kosciusko|MS|||http://en.wikipedia.org/wiki/index.html
+o240935054310174|New Birth MB Church Gore Springs|33.7493|-89.5460||96 Columbus Hankins Cir|Gore Springs|MS|38929|(662) 229-9988
+o241195279164165|Iglesia Bautista Casa de Oración|33.8765|-89.1776|baptist|111 S Main St|Vardaman|MS|38878|(662) 637-7129||||es
+o241520617062846|Coffeeville United Methodist Church|33.9773|-89.6739|methodist|14500 Main St|Coffeeville|MS|38922|(662) 675-2690|http://www.umc.org
+o242805539938263|Church Of Christ|33.8429|-89.0192|churchofchrist|1368 Highway 15 S|Houston|MS|39776|(662) 456-2607|https://findthechurch.net/mississippi
+o242854353717342|Rosebloom Church of the Nazarene|33.8760|-89.9524|nazarene||Cascilla|MS|38901|(662) 647-2572
+o243724236281898|First United Methodist Church|33.0770|-89.8561|methodist|213 W Madison St|Durant|MS|39063|(662) 653-3410|http://www.umc.org/
+o244892787008466|Sabougla Baptist Church|33.7759|-89.4635|baptist|44 Co Rd 349|Calhoun City|MS|38916|(662) 637-2283
+o245121163441706|Taylor Chapel CME Church|33.7850|-89.8435||1254 Leverette Ln|Cascilla|MS|38920|(662) 647-0068
+o247085083466607|Mt. Moriah Missionary Baptist Church|33.4964|-89.7260|baptist|727 N Central Ave|Winona|MS|38967|(662) 508-5009|http://www.mountmoriahms.org/
+o248452514598764|Kosciusko Church of Christ|33.0469|-89.5836|churchofchrist|820 S Huntington St|Kosciusko|MS|39090|(662) 289-3791|http://www.church-of-christ.org/
+o249299607464736|Palestine M.B. Church|33.7775|-89.0543||126 Davidson St|Woodland|MS|39776
+o250038220297691|McCool Baptist Church|33.2023|-89.3451|baptist|3248 MS-407|McCool|MS|39108||http://www.mccoolchurch.com/
+o250344427562303|Tri-County Baptist Church|33.2879|-89.4213|baptist||Stewart|MS
+o250878720850378|Strait Gate Holiness Church|33.8866|-89.1080|pentecostal|152 County Road 212|Houston|MS|38851|(662) 308-8600
+o253804014314624|Hazel Green Baptist Church|33.4385|-89.7774|baptist|90 Gum Branch Rd|Winona|MS|38967|(662) 283-5926
+o254457738079849|Grace Calhoun City|33.8552|-89.3043||520 E Veterans Ave|Calhoun City|MS|38916|(662) 586-1599|http://gracecalhouncity.church/
+o254605525689148|Taylor Church of God Parsonage|33.8581|-89.3098|pentecostal|204 E Stovall|Calhoun City|MS|38916|(662) 628-1068|http://www.churchofgod.cc
+o258089336960270|Temple Baptist Church|33.0980|-89.5116|baptist|21584 Highway 12|Ethel|MS|39067|(662) 674-5014|http://templebaptistkpt.com
+o258568157734857|Whitehall Church|33.1053|-89.2308||10595 Highway 14 W|Louisville|MS|39339|(662) 803-7952
+o258642160131319|Way of Life Ministries|33.7727|-89.7278||25555 Highway 8 E|Grenada|MS|38901|(662) 226-4005|http://wayoflife.churchcenter.com/
+o260153484343884|Mt. Zion AME Dentontown|33.7387|-89.4310|methodist|446 County Road 380|Calhoun City|MS|38916|(662) 637-2088|https://mt-zion-ame-church-ms.hub.biz/
+o263276260512045|First Apostolic Church in Houston, Ms.|33.9146|-89.0056|pentecostal|105 Franklin Dr|Houston|MS|38851
+o263344715850481|Mt Olive Missionary Baptist|33.4488|-89.5706|baptist|1406 B B King Dr|Kilmichael|MS|39747|(662) 262-4381
+o263580742033582|Bride of Christ Apostolic Church|33.6333|-89.7104|pentecostal|101 W Church St|Duck Hill|MS|38925|(601) 249-7417|http://brideofchristholiness.org/
+o266336219631543|Mt Zion AME Church|33.5718|-89.2824|methodist|446 County Road 380|Eupora|MS|38916|(662) 637-2088|https://mt-zion-ame-church-ms.hub.biz/
+o268247442786053|First Baptist Church of Durant|33.0755|-89.8554|baptist|132 W Mulberry St|Durant|MS|39063|(662) 653-3105|http://www.lifewaylink.com/fbcdurant
+o269371766686391|First United Methodist Church|33.8983|-89.0001|methodist|230 N Jackson St|Houston|MS|38851|(662) 456-2203|https://youtu.be/E1CCuli4hNU
+o269869189469635|Poplar Springs Baptist Church Reid, MS|33.9216|-89.1744|baptist|271 Highway 341 S|Vardaman|MS|38878||http://poplarspringsbaptist.org
+o270679475431770|Holcomb First Church|33.7629|-89.9770||105 Paschal St|Holcomb|MS|38940||https://www.mississippi-umc.org/churchdetail/493173
+o270746172262968|Abundant Life Church Of God|33.0280|-89.5657|pentecostal|17064 Williamsville Rd|Kosciusko|MS|39090|(662) 769-0242|https://abundantlifecog7.wixsite.com/mysite
+o271402937707044|Crestview Church of Kosciusko|33.0517|-89.6117||162 Aponaug Rd|Kosciusko|MS|39090|(662) 289-6873|http://crestviewcmc.com
+o272472908428271|New Hope Church of God|33.9241|-89.0938|pentecostal|37 Co Rd 42|Houston|MS|38851|(662) 542-9503
+o272667047107244|Coffeeville Church of Christ|33.9802|-89.6722|churchofchrist|109 Bailey St|Coffeeville|MS|38922|(662) 675-8878|http://www.church-of-christ.org
+o275395151565613|St Peter Mb Church|33.8040|-89.8024||500 MS-332|Grenada|MS|38901|(662) 226-0435
+o279911379691860|Kyle Baptist Church|33.8735|-89.1801|baptist|120 Scott Armstrong St|Vardaman|MS|38878|(662) 682-7740
+o280135428272920|Hope Alive Church|33.0246|-89.5525||2084 Attala Road 1211|Kosciusko|MS|39090|(662) 516-5298|https://hopeattala.com/
+o281161708233213|Williamsville Methodist Church|33.0244|-89.5689|methodist|17352 Highway 19 S|Kosciusko|MS|39090|(662) 289-6910|http://www.williamsvillechurch.com
+o29312716500434|Westside Baptist Church|33.9900|-89.3496|baptist|329 N Tyson Rd|Bruce|MS|38915|(662) 983-2713|http://westsidebaptistchurch.org
+o29322570025406|Mount Olive Pentecostal Holiness Church|33.7799|-89.8178|pentecostal|184 Springhill Rd|Grenada|MS|38901|(662) 230-0310
+o3018360944520|Friendship MB Church|33.3064|-89.1784||111 McGee - Thompson Rd|Ackerman|MS|39735|(662) 285-6823
+o3116851237865|Grenada Church of God|33.7549|-89.8084|pentecostal|2384 Carrollton Rd|Grenada|MS|38901|(662) 226-5850|http://grenadacog.org/
+o31596698219796|Truth Church|33.1234|-89.0572||W Main St|Louisville|MS|39339|(662) 773-8272
+o31648332558402|Pentecostal Apostolic Church|33.0648|-89.6018|pentecostal|12311 Highway 15 N|Philadelphia|MS|39350
+o31749936707164|Porter Chapel AME Church|33.8601|-89.3064|methodist|412 Seamans Ave|Calhoun City|MS|38916|(662) 628-6442|https://www.mapquest.com/.../porter-chapel-ame-church-357272303
+o35752895759838|First Baptist Church|33.8587|-89.3143|baptist|401 N Jackson St|Calhoun City|MS|38916|(662) 628-5675|http://www.fbccalhouncity.org
+o35790771149389|First Apostolic Church of Grenada|33.7812|-89.7799|pentecostal|561 Futheyville Rd|Grenada|MS|38901|(662) 227-5557|http://www.facgrenada.com/
+o4053789258413|Abundant Life Temple of Faith|33.4841|-89.7238||206 Greensboro St|Winona|MS|38967|(662) 283-8686
+o42168868927536|Central Hills Baptist Retreat|33.1204|-89.5274|baptist|6377 Attala Road 2247|Kosciusko|MS|39090|(662) 289-9730
+o43941365897391|Greater Faith Missionary Baptist|33.7872|-89.8661|baptist|2855 Sunset Dr|Grenada|MS|38901|(662) 226-7411|http://www.greaterexperience.org/
+o44157032340554|Little Rock Baptist Church|33.7604|-89.5972|baptist|33348 MS-8 E|Gore Springs|MS|38929|(662) 226-9006
+o44962024116975|United Pentecostal Church Of Kosciusko|33.0534|-89.6023|pentecostal|601 W Jefferson St|Kosciusko|MS|39090|(662) 582-0127|http://www.upci.org
+o45314806524215|Mount Herman AME Church|33.7738|-89.7985|methodist|601 Brooks St|Grenada|MS|38901|(662) 226-9651
+o45721502821668|Bethlehem MB Church, Coffeeville, MS|33.9743|-89.6910||MS-7|Coffeeville|MS|38922|(662) 675-2352
+o46146831067153|Potter's House of Prayer|33.2560|-89.2635||1569 Penderville Rd|Weir|MS|39772
+o47110332016754|OAK GROVE Derma MS|33.8605|-89.2933||424 W Enochs Ave|Derma|MS|38916|(662) 628-5230
+o47519177733768|Praise Apostolic Tabernacle|33.5069|-89.7361|pentecostal|1311 US-51|Winona|MS|38967|(662) 417-7268
+o48660446434216|Carson Ridge Baptist Church|33.1582|-89.3216|baptist|Attala Road 5210|Ethel|MS|39067|(662) 674-5454
+o49019387836483|Durant Missionary Baptist Church|33.0890|-89.8486|baptist|16455 N Jackson|Durant|MS|39063|(662) 653-3261|http://www.durantmissionary.org
+o49499049709897|Grace Fellowship Church|33.0733|-89.5916||1016 Highway 35 N|Kosciusko|MS|39090|(662) 289-6931
+o50982523510510|Crestview Congregational Methodist Church|33.0608|-89.6061|ucc|550 MS-12|Kosciusko|MS|39090||https://www.crestviewchurchkosy.com/
+o51834321584593|Mt. Zion M B Church-Kosciusko|33.0977|-89.6593||25982 Highway 19 N|Kosciusko|MS|39090
+o54420013311203|Immanuel Church of God|33.0753|-89.8547|pentecostal|297 W Mulberry St|Durant|MS|39063|(662) 639-0953|https://www.churchofgod.org/
+o55344654209985|Church of God Our Father and the Lord Jesus Christ|33.8642|-89.3143|pentecostal|902 N MAIN ST|Calhoun City|MS|38916|(662) 809-3991
+o5639726007314|Christian Liberty Baptist Church|33.0488|-89.5907|baptist|207 E South St|Kosciusko|MS|39090|(662) 289-3524|https://www.superpages.com/bp/kosciusko-ms/christian-liberty-baptist-church...
+o57107123813830|Second Chance Ministry|33.5489|-89.1989||14025 U S Highway 82|Eupora|MS|39744|(662) 258-3737
+o58088037541944|Church of God of Prophecy|33.0482|-89.6143|pentecostal|915 W Jefferson St|Kosciusko|MS|39090|(662) 289-6815|http://cogop.org
+o59265343388824|Sallis Baptist Church|33.0211|-89.7646|baptist|100 Allen St|Sallis|MS|39160|(662) 289-9100
+o6060996664692|Bethel United Methodist Church|33.6499|-89.8195|methodist|1315 CR-94|Grenada|MS|38901||https://www.mississippi-umc.org/churchdetail/493434
+o63605722938409|Center Ridge MB Church|33.1200|-89.0853|baptist|10516 Highway 25 S|Louisville|MS|39339
+o65591989865361|River of Life Church|33.7799|-89.7966||783 3rd St|Grenada|MS|38901|(662) 520-8662|http://rolcg.com/
+o65780746981118|Maben Church of God|33.5510|-89.0839|pentecostal|3965 Crowley Dr|Maben|MS|39750|(662) 769-0242|https://www.churchofgod.org/
+o65859729805765|Macedonia MB Church|33.6471|-89.3075||9855 MS-9|Bellefontaine|MS|39737|(662) 258-4233
+o67076604907239|Church of Christ|33.1249|-89.0221|churchofchrist|Bond Rd & Highway 14 E|Louisville|MS|39339|(662) 773-8178
+o6845039417914|Clear Springs Primitive Baptist Church|33.3989|-89.1670|baptist|55 Tahoe Road|Ackerman|MS|39750||https://clearspringspbc.com/
+o70247498132134|Independent Full Gospel Church|33.8864|-89.1778|pentecostal|737 N Main St|Vardaman|MS|38878|(662) 682-9828
+o71357297605168|Greater St Anderson COGIC|33.0668|-89.8618|pentecostal|14573 S Jackson St|Durant|MS|39063|(662) 653-3305|http://www.upspring.com/greater-saint-anderson-cogic-durant-ms.html
+o71551230556555|Faith Beyond Walls Christian Center|33.0737|-89.0675||95 Odie Shields Rd|Louisville|MS|39339|(662) 736-6497
+o72902139213591|Louisville First Methodist Church|33.1239|-89.0704|methodist|16449 W Main Street|Louisville|MS|39339|(662) 773-8064|http://fmclms.org/
+o73021730467793|LifePoint Church- Main Campus|33.5373|-89.1252||203 Scott Ave|Mathiston|MS|39752||http://www.mathistoncog.com/
+o73329821557991|Amazing Grace Ministries|33.5422|-89.2683||585 W Fox Ave|Eupora|MS|39744
+o73335354119558|ST. JAMES Church|33.0727|-89.8618||48 Church St|Durant|MS|39063|(662) 653-3868|http://youtube.com/@SJCMD
+o74798440731660|Victory Apostolic Church of Duck Hill|33.6319|-89.7113|pentecostal|398 Main St|Duck Hill|MS|38925|(601) 966-2911
+o75905795337011|Crestview Baptist Church|33.5755|-89.8650|baptist|2011 MS Highway 17|McCarley|MS|38943
+o76154661158749|Center Ridge Baptist Church|33.0723|-89.0648|baptist|4019 MS-15|Louisville|MS|39339|(662) 773-6411
+o76360218017024|Greater Freedom Community Baptist Church|33.0593|-89.5930|baptist|136 N Wells St|Kosciusko|MS|39090|(601) 259-5767
+o76495815502615|Bryant Chapel|33.9377|-89.4100||435 Co Rd 200|Big Creek|MS|38914|(662) 412-2023
+o79835138813685|William Springs Church of God|33.4060|-89.4458|pentecostal||Stewart|MS||(662) 552-0849|https://www.churchofgod.org/
+o79931644662909|House of Mercy Worship Center|33.9061|-89.0012||125 Malcomb St|Houston|MS|38851|(662) 456-4509
+o82320453302692|Living faith Miracle Temple COGIC|33.7816|-89.8149|pentecostal||Grenada|MS
+o82620043565714|John Wesley United Methodist|33.0755|-89.8596|methodist|49 S Lexington St|Durant|MS|39063|(662) 653-4143|http://www.umc.org
+o83695157379376|Fellowship Baptist Church|33.5046|-89.1660|baptist||Mathiston|MS||(662) 263-4035|http://www.sbc.net/church/4035-39752/fellowship-baptist-church
+o86014445150378|Chrisian Center Word of Righteousness|33.0713|-89.8580||222 S Washington St|Durant|MS|39063|(662) 653-4149|http://wordofrighteousnessfamilylifecenter.vpweb.com
+o86971303693705|Lewis Memorial United Methodist Church|33.8562|-89.3124|methodist|111 Taylor Ave|Calhoun City|MS|38916|(662) 628-5467
+o90150695931840|Ebenezer COGIC|33.1371|-89.1521|pentecostal|668 Bethany-Ebenezer Rd|Louisville|MS|39339
+o90905167953546|Alpha & Omega Transformational Ministries|33.9095|-89.0045||901 N Jackson St|Houston|MS|38851
+o91711752317101|Trinity Church of God In Christ|33.1203|-89.0637|pentecostal|706 Winston St|Louisville|MS|39339|(662) 773-4475|https://www.trinitychurchlouisville.org/
+o93143934730334|Light House Church of Christ|33.9815|-89.3455|churchofchrist|107 Liles Ave|Bruce|MS|38915|(662) 983-7416|http://www.church-of-christ.org
+o93183288430719|Lakewood Church Grenada,MS|33.7645|-89.8131||809 W Monroe St|Grenada|MS|38901|(662) 458-0748
+o93332335635785|Jones Chapel Church|33.7614|-89.8037||1397 Pearidge Rd|Grenada|MS|38901|(662) 226-7524
+o93657486233044|Victory Baptist Church|33.5305|-89.1316|baptist|24223 MS-15|Mathiston|MS|39752|(662) 263-5628|http://www.victory-baptist.org
+o94873320692999|Mt. Cannie Missionary Baptist Church|33.0318|-89.0238|baptist|3187 Enon Rd|Louisville|MS|39339|(662) 779-0253
+o95061607135215|Victory Apostolic Faith Church|33.4850|-89.7280|pentecostal|230 N Vine St|Winona|MS|38967|(662) 283-9934
+o95439150407070|Friendship Baptist Church|33.8233|-89.8480|baptist|475 Pearidge Rd|Grenada|MS|38901|(662) 226-4658|http://www.friendshipbaptist.org/
+o96731314877927|Victory Full Gospel Baptist Church|33.5404|-89.2595|pentecostal|3240 E Roane Ave|Eupora|MS|39744|(662) 251-9392
+o97040834103133|Weir Baptist Church|33.2613|-89.2884|baptist|460 Main St|Weir|MS|39772|(662) 547-6147|https://weir-chapel-missionary-baptist-church.hub.biz/
+o98365659995689|Durant Holiness Church Of Christ|33.0735|-89.8479|churchofchrist||Durant|MS|||http://www.church-of-christ.org/
+o98834456967322|Bruce Chapel CME|33.9869|-89.3422|||Bruce|MS
+o99870996351117|Household of Faith|33.5476|-89.2862||6659 Mount Vernon Rd|Eupora|MS|39744|(662) 258-2735|http://householdoffaithchurchms.com
+r21456287|Providence Baptist Church|33.7141|-89.6186|baptist|85 Misterton Road|Grenada|MS|38901|(662) 226-0164|https://give.tithe.ly/
+w1017732125|Saint Peter Catholic Church|33.7785|-89.8022|catholic|320 College Boulevard|Grenada|MS|38901|(662) 226-2490|http://www.jacksondiocese.org
 w1018169284|Immaculate Heart of Mary Catholic Church|33.9088|-89.0027|catholic|818 North Jackson Street|Houston|MS|38851|(662) 456-5450
-w1018170809|Sacred Heart Catholic Church|33.1287|-89.0573|catholic|630 North Spring Avenue|Louisville|MS|39339|(662) 773-6062
-w1034066267|Haven United Methodist Church|33.4801|-89.7349|methodist||Winona|MS
-w1034066268|Winona Baptist Church|33.4806|-89.7353|baptist||Winona|MS
+w1018170809|Sacred Heart Catholic Church|33.1287|-89.0573|catholic|630 North Spring Avenue|Louisville|MS|39339|(662) 773-6062|http://www.jacksondiocese.org
+w1034066267|Haven United Methodist Church|33.4801|-89.7349|methodist|509 Campbell St|Winona|MS|38967|(662) 508-5034
+w1034066268|Winona Baptist Church|33.4806|-89.7353|baptist|514 Campbell St|Winona|MS|38967|(662) 283-4595|https://www.winonafbc.org/about/our-pastor.html
 w1064130409|Shady Grove Church|33.0153|-89.9110|||Goodman|MS
 w1064130411|Georgeville Church|33.0208|-89.9539|||Goodman|MS
 w1064130412|Mount Sinai Church|33.0073|-89.9934|||Goodman|MS
@@ -539,50 +775,50 @@ w1072481886|Mount Zion Church|33.8762|-89.8242|||Grenada|MS
 w1077010486|Pink Flower Church|33.5391|-89.8163|||Winona|MS
 w1079839527|Buffalo African Methodist Episcopal Church|33.0831|-89.5372|methodist||Kosciusko|MS
 w1079839562|Marvins Chapel Methodist Church|33.1092|-89.5441|methodist||Kosciusko|MS
-w1079839588|Marvel Rock Baptist Church|33.0943|-89.5756|baptist||Kosciusko|MS
+w1079839588|Marvel Rock Baptist Church|33.0943|-89.5756|baptist|2186 Co Rd 3243|Kosciusko|MS|39090|(662) 289-7571
 w1079851267|First Baptist Church North Jackson|33.0641|-89.5904|baptist|711 North Jackson Street|Kosciusko|MS|39090|(662) 289-5270
-w1080783010|Enon Baptist Church|33.7580|-89.8093|baptist||Grenada|MS
-w1080783270|Grace United Methodist Church|33.7527|-89.8101|methodist||Grenada|MS
+w1080783010|Enon Baptist Church|33.7580|-89.8093|baptist||Grenada|MS||(662) 226-0778
+w1080783270|Grace United Methodist Church|33.7527|-89.8101|methodist||Grenada|MS||(662) 226-1799|http://www.mississippi-umc.org
 w1080785288|New Hope Second Baptist Church|33.7307|-89.7973|baptist||Grenada|MS
-w1080785289|Temple Baptist Church|33.7325|-89.7952|baptist||Grenada|MS
-w1080785292|Wesley Chapel|33.7313|-89.7979|methodist||Grenada|MS
-w1080786854|First Baptist Church|33.7183|-89.7895|baptist||Grenada|MS
-w1080786855|Faith and Grace Church|33.7369|-89.8122|baptist||Grenada|MS
+w1080785289|Temple Baptist Church|33.7325|-89.7952|baptist|4589 Commerce St|Grenada|MS|38901|(662) 227-8400|http://fbcj.org
+w1080785292|Wesley Chapel|33.7313|-89.7979|methodist|151 Mondy Rd|Grenada|MS|38901
+w1080786854|First Baptist Church|33.7183|-89.7895|baptist|450 Faith Dr|Grenada|MS|38901|(662) 226-3661|http://www.fbcgrenada.org/
+w1080786855|Faith and Grace Church|33.7369|-89.8122|baptist|3688 Carrollton Rd|Grenada|MS|38901
 w1080786856|Celebration Baptist Church|33.7328|-89.7906|baptist||Grenada|MS
-w1080787077|Church of Christ|33.7657|-89.8066|churchofchrist||Grenada|MS
-w1080787217|Southside Church of Christ|33.7504|-89.8057|churchofchrist||Grenada|MS
-w1080789155|Calvary Baptist Church|33.7669|-89.7959|baptist||Grenada|MS
-w1080789887|First Church of the Nazarene|33.7701|-89.8075|nazarene||Grenada|MS
-w1080790926|New Life Christian Fellowship|33.7772|-89.8048|baptist||Grenada|MS
-w1080790996|Saint James Church|33.7786|-89.8069|||Grenada|MS
-w1080791482|Vincent United Methodist Church|33.7792|-89.8088|methodist||Grenada|MS
-w1080791483|First New Hope Missionary Baptist Church|33.7787|-89.8081|baptist||Grenada|MS
-w1080794821|Greater Powell Chapel|33.7787|-89.8170|methodist||Grenada|MS
-w1080794822|Pine Hill Missionary Baptist|33.7727|-89.8190|baptist||Grenada|MS
-w1080795131|All Saints Episcopal Church|33.7799|-89.8044|episcopal||Grenada|MS
-w1080796015|Central Baptist Church|33.7826|-89.8015|baptist||Grenada|MS
-w1080796184|First Presbyterian Church|33.7837|-89.8038|presbyterian||Grenada|MS
-w1080796191|First United Methodist Church|33.7843|-89.8051|methodist||Grenada|MS
+w1080787077|Church of Christ|33.7657|-89.8066|churchofchrist||Grenada|MS||(662) 307-2503|http://www.christcommunityms.com/
+w1080787217|Southside Church of Christ|33.7504|-89.8057|churchofchrist|3499 Commerce St|Grenada|MS|38901|(662) 226-5030|http://sschurchofchrist.net
+w1080789155|Calvary Baptist Church|33.7669|-89.7959|baptist|1615 Vance Rd|Grenada|MS|38901|(662) 226-6861|https://www.cbcgrenada.org/
+w1080789887|First Church of the Nazarene|33.7701|-89.8075|nazarene|1343 Poplar St|Grenada|MS|38901|(931) 220-0462|https://www.grenadanazarene.com/
+w1080790926|New Life Christian Fellowship|33.7772|-89.8048|baptist|741 S Line St|Grenada|MS|38901|(662) 227-0930|http://www.nlcf.net
+w1080790996|Saint James Church|33.7786|-89.8069||150 Harvey St|Grenada|MS|38901|(662) 688-1368|http://www.stjamesmission.com
+w1080791482|Vincent United Methodist Church|33.7792|-89.8088|methodist|610 Plum St|Grenada|MS|38901|(662) 226-8768
+w1080791483|First New Hope Missionary Baptist Church|33.7787|-89.8081|baptist||Grenada|MS|38901|(662) 226-1356
+w1080794821|Greater Powell Chapel|33.7787|-89.8170|methodist|865 Springhill Rd|Grenada|MS|38901|(662) 226-3368
+w1080794822|Pine Hill Missionary Baptist|33.7727|-89.8190|baptist|1112 Pine Hill St|Grenada|MS|38901|(662) 226-1020|http://phillmbc.org
+w1080795131|All Saints Episcopal Church|33.7799|-89.8044|episcopal|469 S Main St|Grenada|MS|38901|(662) 226-8234|http://www.allsaintsgrenada.org/
+w1080796015|Central Baptist Church|33.7826|-89.8015|baptist|327 2nd St|Grenada|MS|38901|(662) 226-2715|http://gpp-5grace.com/
+w1080796184|First Presbyterian Church|33.7837|-89.8038|presbyterian||Grenada|MS|38901|(662) 226-4429|http://www.standrewpresbytery.org/
+w1080796191|First United Methodist Church|33.7843|-89.8051|methodist|161 S Line St|Grenada|MS|38901|(662) 226-3148
 w1080796333|Bell Flowers Baptist Church|33.7862|-89.8093|baptist||Grenada|MS
-w1080796591|Battle Temple Church of God|33.7860|-89.8114|pentecostal||Grenada|MS
-w1080796681|Burning Bush Baptist Church|33.7852|-89.7987|baptist||Grenada|MS
+w1080796591|Battle Temple Church of God|33.7860|-89.8114|pentecostal|745 W Pearl St|Grenada|MS|38901|(662) 226-1925
+w1080796681|Burning Bush Baptist Church|33.7852|-89.7987|baptist|1420 N Levee St|Grenada|MS|38901|(662) 226-4618
 w1080798404|Lakewood Methodist Church|33.7644|-89.8144|methodist||Grenada|MS
 w1080801073|Hardiman Chapel|33.6978|-89.8255|||Grenada|MS
-w1080811587|Grace Baptist Church|33.7244|-89.7893|baptist||Grenada|MS
+w1080811587|Grace Baptist Church|33.7244|-89.7893|baptist|167 Perry Rd|Grenada|MS|38901|(662) 307-2616
 w1080993909|Bluff Springs Methodist Church|33.4443|-89.8172|methodist||Winona|MS
 w1080994262|Nebo Church|33.4587|-89.8039|||Winona|MS
 w1080994376|Ebenezer Church|33.4737|-89.8670|||Carrollton|MS
 w1080994764|Poplar Springs Church|33.4507|-89.9155|||Carrollton|MS
 w1080995697|Jones Church|33.5036|-89.9778|||Carrollton|MS
-w1080995825|Providence Church|33.5025|-89.9481|||Carrollton|MS
-w1080996416|Carrollton Baptist Church|33.5077|-89.9212|baptist||Carrollton|MS
-w1080996452|Carrollton Presbyterian Church|33.5082|-89.9184|presbyterian||Carrollton|MS
+w1080995825|Providence Church|33.5025|-89.9481|baptist|1474 Co Rd 316|Carrollton|MS|38917||http://pbccarrollton.org/
+w1080996416|Carrollton Baptist Church|33.5077|-89.9212|baptist|113 W Washington St|Carrollton|MS|38917|(662) 237-9351|http://www.carrolltonbaptist.net/contact-us
+w1080996452|Carrollton Presbyterian Church|33.5082|-89.9184|presbyterian||Carrollton|MS|38917|(662) 237-6101
 w1080996502|Greater Helm Church|33.5043|-89.9147|||Carrollton|MS
 w1080998682|Pleasant Green Baptist Church|33.5008|-89.8349|baptist||Winona|MS
 w1081000712|Bennet Church|33.3206|-89.9563|||Greenwood|MS
 w1081000784|New Zion Church|33.2860|-89.9449|||Greenwood|MS
 w1081000936|Shiloh Church|33.2560|-89.9669|||Greenwood|MS
-w1081815315|New Garden African Methodist Episcopal Church|33.0335|-89.5077|methodist||Kosciusko|MS
+w1081815315|New Garden African Methodist Episcopal Church|33.0335|-89.5077|methodist|13204 MS-19|Kosciusko|MS|39090
 w1081817038|Mount Vernon African Methodist Episcopal Church|33.0339|-89.5131|methodist||Kosciusko|MS
 w1081894221|Pleasant Ridge Baptist Church|33.3866|-89.0026|baptist||Sturgis|MS
 w1081973982|Calvary Church|33.0886|-89.1238|||Louisville|MS
@@ -594,45 +830,45 @@ w1085793724|Crossroads Church|33.6974|-89.1317|||Mantee|MS
 w1085852193|Hurricane Baptist Church|33.0248|-89.6455|baptist||Kosciusko|MS
 w1085852688|Silas Grove Church|33.0379|-89.6380|||Kosciusko|MS
 w1085853135|Silas Grove Church|33.0241|-89.6057|||Kosciusko|MS
-w1085853346|Parkway Baptist Church|33.0420|-89.5803|baptist|1020 South Huntington Street|Kosciusko|MS|39090
-w1085856849|Kosciusko First United Methodist Church|33.0589|-89.5892|methodist|110 East Washington Street|Kosciusko|MS|39090|(662) 289-1412|||w
-w1086497827|Wesley United Methodist Church|33.0557|-89.5897|methodist||Kosciusko|MS
-w1086498506|First Presbyterian Church|33.0507|-89.5780|presbyterian||Kosciusko|MS
-w1087802274|Mathison United Methodist Church|33.5386|-89.1239|methodist||Mathiston|MS
-w1087802275|Mathison Baptist Church|33.5382|-89.1247|baptist||Mathiston|MS
-w1087802327|Travelers Rest Church|33.5441|-89.1316|||Mathiston|MS
+w1085853346|Parkway Baptist Church|33.0420|-89.5803|baptist|1020 South Huntington Street|Kosciusko|MS|39090|(662) 289-1222|http://www.parkwaykosy.com/
+w1085856849|Kosciusko First United Methodist Church|33.0589|-89.5892|methodist|110 East Washington Street|Kosciusko|MS|39090|(662) 289-1412|http://www.redbudspringscornerstonechurch.com/||w
+w1086497827|Wesley United Methodist Church|33.0557|-89.5897|methodist|207 S Natchez St|Kosciusko|MS|39090|(662) 289-5027|http://www.wesleyumc-kosciusko.com/
+w1086498506|First Presbyterian Church|33.0507|-89.5780|presbyterian|603 Smythe St|Kosciusko|MS|39090|(662) 289-2435|https://www.eservicepayments.com/cgi-bin/Vanco_ver3.vps
+w1087802274|Mathison United Methodist Church|33.5386|-89.1239|methodist|24879 MS-15|Mathiston|MS|39752
+w1087802275|Mathison Baptist Church|33.5382|-89.1247|baptist|24901 MS Highway 15|Mathiston|MS|39752|(662) 263-5323|https://mathistonfbc.org/
+w1087802327|Travelers Rest Church|33.5441|-89.1316|baptist|461 N Natchez Trce Rd|Mathiston|MS|39752|(662) 263-4542|http://www.travelersrestbaptistchurch.net
 w1087802401|Cathedral of the Pines|33.5458|-89.1253|||Mathiston|MS
 w1093971321|Pittsboro First Baptist Church|33.9405|-89.3390|baptist|117 North Murphree Street|Pittsboro|MS|38951|(662) 983-2518
-w1093971323|Bridges Chapel|33.9416|-89.3495||CR 200|Pittsboro|MS|38951
+w1093971323|Bridges Chapel|33.9416|-89.3495|baptist|CR 200|Pittsboro|MS|38951|(662) 412-2319|https://bridges-chapel-baptist-church.hub.biz/
 w1113194545|Carrollton Methodist Church|33.5070|-89.9190|methodist||Carrollton|MS
 w1148389019|Union Grove Church|33.7675|-89.2829|||Derma|MS
 w1171009669|Bethel Church|33.6437|-89.8257|||Grenada|MS
-w1185854867|Pilgrims Rest Church|33.4374|-89.2399|||Eupora|MS
-w1221418445|Sturgis Baptist Church|33.3425|-89.0529|baptist||Sturgis|MS|||https://www.sturgisbc.com/
+w1185854867|Pilgrims Rest Church|33.4374|-89.2399||300 Bywy Church Rd|Eupora|MS|39735
+w1221418445|Sturgis Baptist Church|33.3425|-89.0529|baptist|2514 MS Highway 12 W|Sturgis|MS|39769|(662) 465-7420|https://www.sturgisbc.com/
 w1221420761|Sturgis Presbyterian Church|33.3447|-89.0500|presbyterian||Sturgis|MS
 w1247052743|Emory Church|33.2541|-89.9172|||West|MS
 w1249863991|Chapel Hill Church|33.4163|-89.3012|||Eupora|MS
 w1340858596|Immanuel Church of Christ|33.0753|-89.8546|churchofchrist||Durant|MS
 w1411049814|Pleasant Ridge Baptist Church|33.0621|-89.7121|baptist||Sallis|MS
 w1419755644|Shady Grove Church|33.6544|-89.2374|||Walthall|MS
-w1422415766|Mission Church|33.5341|-89.7830|||Winona|MS
+w1422415766|Mission Church|33.5341|-89.7830|||Winona|MS|38967|(662) 283-4390
 w1423467184|Lindsey Spring Church|33.4599|-89.5375|baptist||Kilmichael|MS
 w1427198241|Vaiden Baptist Church|33.3303|-89.7448|baptist|501 Mulberry Street|Vaiden|MS|39176|(662) 464-5275
 w1427198258|Vaiden Freindship M.B. Church|33.3298|-89.7503||701 Mulberry Street|Vaiden|MS|39176
-w1427198259|St. James Church of God in Christ|33.3293|-89.7495|pentecostal|406 Elm Street|Vaiden|MS|39176|(662) 464-0105
+w1427198259|St. James Church of God in Christ|33.3293|-89.7495|pentecostal|406 Elm Street|Vaiden|MS|39176|(662) 464-0105|http://www.churchofgod.cc
 w1427200180|Vaiden Methodist Church|33.3315|-89.7389|methodist|204 East Street|Vaiden|MS|39176|(601) 497-7384
 w1427201825|Lively Stone Pentecostal|33.3258|-89.7492|pentecostal|35219 MS 35|Vaiden|MS|39176|(662) 464-9319
 w1427405004|Acorner Church|33.3871|-89.7641|||Vaiden|MS
 w1496800551|Clear Springs Church|33.9367|-89.4329|||Pittsboro|MS
-w1496821661|Mount Tabor Church|33.9253|-89.4111|||Pittsboro|MS
-w1528688367|Pleasant Hill Church|33.5193|-89.5271|||Kilmichael|MS
-w263509739|Emmanuel Baptist Church|33.7384|-89.7999|baptist||Grenada|MS
-w364428124|Church of Christ|33.4869|-89.7461|churchofchrist||Winona|MS
+w1496821661|Mount Tabor Church|33.9253|-89.4111|baptist|524 County Road 300|Pittsboro|MS|38914|(662) 983-4530
+w1528688367|Pleasant Hill Church|33.5193|-89.5271||1255 Alvastage Rd|Kilmichael|MS|39747|(662) 283-2339
+w263509739|Emmanuel Baptist Church|33.7384|-89.7999|baptist|245 Meadowbrook Rd|Grenada|MS|38901|(662) 226-5316|http://www.emmanuelbapt.org/
+w364428124|Church of Christ|33.4869|-89.7461|churchofchrist|701 Middleton Rd|Winona|MS|38967|(662) 283-3793|http://www.winonachurchofchrist.org
 w376163878|Church of God|33.4839|-89.7239|pentecostal||Winona|MS
-w674075327|Abundant Life Assembly|33.7842|-89.8169|||Grenada|MS
+w674075327|Abundant Life Assembly|33.7842|-89.8169||1188 Cathey Dr|Grenada|MS|38901|(662) 227-1719
 w772064388|Apostolic Lighthouse of Truth|33.5594|-89.2735|pentecostal|3175 Veterans Memorial Boulevard North|Eupora|MS|39744
 w772064450|Mount Zion Church|33.5669|-89.3195|||Eupora|MS
 w842280579|Good Hope Baptist Church|33.5604|-89.0021|baptist||Maben|MS||(662) 263-5000
 w859364203|Bowie Chapel Methodist Church|33.1743|-89.3429|methodist||McCool|MS
-w992347597|Saint Therese Catholic Church|33.0592|-89.5811|catholic||Kosciusko|MS||(662) 289-1193
-w992952452|Sacred Heart Catholic Church|33.4849|-89.7300|catholic||Winona|MS
+w992347597|Saint Therese Catholic Church|33.0592|-89.5811|catholic|108 Bell St|Kosciusko|MS|39090|(662) 289-1193|https://st-therese-s-catholic-church.hub.biz
+w992952452|Sacred Heart Catholic Church|33.4849|-89.7300|catholic|304 Jones St|Winona|MS|38967|(601) 594-8254

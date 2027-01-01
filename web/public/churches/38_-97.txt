@@ -1,18 +1,18 @@
 n13618929117|Cassoday Community Church|38.0415|-96.6396|nondenom|223 South Washington|Cassoday|KS|66842|(620) 735-4242|http://cassodaycommunitychurch.org/
-n2130337277|Flint Hills Community Church|38.3616|-96.5397|nondenom||Cottonwood Falls|KS
-n2588722991|Flint Hills Christian Church|38.4082|-96.1505|||Emporia|KS
+n2130337277|Flint Hills Community Church|38.3616|-96.5397|nondenom|1998 KS-177|Cottonwood Falls|KS|66845|(620) 273-6777|http://flinthillschurch.net/
+n2588722991|Flint Hills Christian Church|38.4082|-96.1505|nondenom|1836 US-50|Emporia|KS|66801|(620) 342-0081|https://www.flinthillsbc.org/
 n358630500|Mount Zion Church|38.8767|-96.9261|||Woodbine|KS
-n358630513|Saint Pauls Church|38.9967|-96.7506|||Grandview Plaza|KS
+n358630513|Saint Pauls Church|38.9967|-96.7506|lutheran|9719 Clarks Creek Rd|Grandview Plaza|KS|66441|(785) 238-7619
 n358630554|Wesleyan Church|38.9647|-96.0067|methodist||Dover|KS
-n358630736|Marion Hill Church|38.8553|-96.6697|||Dwight|KS
+n358630736|Marion Hill Church|38.8553|-96.6697|lutheran|1809 B Ave|Dwight|KS|66872|(785) 482-3830|https://marion-hill-lutheran-church.hub.biz
 n358630739|Pleasant Ridge Church|38.7828|-96.5017|||Council Grove|KS
 n358630754|Immanuel Church|38.8114|-96.3711|||Alta Vista|KS
-n358630860|Immanuel Church|38.7397|-96.9831|||Woodbine|KS
-n358631044|Hebron Church|38.5736|-96.8745|||Lincolnville|KS
+n358630860|Immanuel Church|38.7397|-96.9831|lutheran|2199 1000 Ave|Woodbine|KS|67451|(785) 258-3003|http://immanuellutheranchurch.com
+n358631044|Hebron Church|38.5736|-96.8745|lutheran|2147 S 2900 Rd|Lincolnville|KS|66838|(785) 983-4380
 n358631170|Youngtown Church|38.3778|-96.9111|||Marion|KS
 n358631188|Cottonwood Church|38.4120|-96.2722|||Emporia|KS
-n358631191|Saffordville Church|38.4278|-96.3736|||Toledo|KS
-n358631312|Ebenezer Church|38.2603|-96.2544|||Emporia|KS
+n358631191|Saffordville Church|38.4278|-96.3736|methodist|2450 Y Y Rd|Toledo|KS|66801|(620) 279-4549
+n358631312|Ebenezer Church|38.2603|-96.2544|methodist|648 Rd 70|Emporia|KS|66865|(620) 437-2261|https://ebenezeratolpe.org/
 n358631320|Sardis Church|38.3611|-96.2083|||Emporia|KS
 n358631330|Twin Mounds Church|38.2889|-96.0980|||Emporia|KS
 n358631756|Summit Church|38.1289|-96.9686|||Burns|KS
@@ -21,48 +21,108 @@ n358632068|Ebenezer Church|38.0359|-96.9145|||Burns|KS
 n358632070|Eden Church|38.0414|-96.8964|||Burns|KS
 n358632073|First Mennonite Church|38.1009|-96.9139|mennonite||Burns|KS
 n358632094|Apostolic Church|38.0845|-96.0142|pentecostal||Gridley|KS
-n358639296|Saint Catherines Mexican Catholic Church|38.3956|-96.1939|catholic||Emporia|KS
+n358639296|Saint Catherines Mexican Catholic Church|38.3956|-96.1939|catholic|205 S Lawrence St|Emporia|KS|66801|(620) 342-1368|http://www.stcatherineschurch.webstarts.com
 n358639302|Full Gospel Tabernacle|38.4045|-96.1947|pentecostal||Emporia|KS
 n358639305|Emanuel Full Gospel Tabernacle|38.4040|-96.1933|pentecostal||Emporia|KS
-n358639307|West Side Baptist Church|38.4241|-96.2065|baptist||Emporia|KS
+n358639307|West Side Baptist Church|38.4241|-96.2065|baptist|2200 Prairie St|Emporia|KS|66801|(620) 342-4142
 n358639323|Second Presbyterian Church|38.4022|-96.1772|presbyterian||Emporia|KS
 n358639339|Christian Assembly Church|38.4003|-96.1825|||Emporia|KS
 n358639341|First Assembly of God Church|38.4003|-96.1819|pentecostal||Emporia|KS
-n358639343|Mount Olive African Methodist Episcopal Church|38.4052|-96.1843|methodist||Emporia|KS
+n358639343|Mount Olive African Methodist Episcopal Church|38.4052|-96.1843|methodist|601 Congress St|Emporia|KS|66801|(620) 342-6861|https://mtoliveameemporiaks.my.canva.site/
 n358639356|Calvary Evangelical United Brethren Church|38.4089|-96.1825|mennonite||Emporia|KS
-n358642922|Central Christian Church|38.1364|-96.1356|||Madison|KS
-n358642923|First Baptist Church|38.1264|-96.1383|baptist||Madison|KS
-n358642925|First Christian Church|38.1377|-96.1369|disciples||Madison|KS
+n358642922|Central Christian Church|38.1364|-96.1356||206 S 3rd St|Madison|KS|66860|(620) 437-2673|http://centralchristian.com
+n358642923|First Baptist Church|38.1264|-96.1383|baptist|1100 Southwest Blvd|Madison|KS|66860|(620) 437-2266|http://first-pres.org
+n358642925|First Christian Church|38.1377|-96.1369|disciples|316 W Main Ave|Madison|KS|66860|(620) 437-6699
 n358642928|First Presbyterian Church|38.1364|-96.1344|presbyterian||Madison|KS
-n358642930|Madison United Methodist Church|38.1370|-96.1367|methodist||Madison|KS
-n358642933|Saint Teresa Catholic Church|38.1281|-96.1364|catholic||Madison|KS
-r20364385|First Congregational Church|38.4127|-96.1849|ucc|326 West 12th Avenue|Emporia|KS|66801||https://www.firstchurchemporia.org/
-w115686743|Council Grove Christian Church|38.6620|-96.4851|||Council Grove|KS
-w1241919593|Wilsey Christian Church|38.6374|-96.6744|||Wilsey|KS
+n358642930|Madison United Methodist Church|38.1370|-96.1367|methodist|316 Sherman|Madison|KS|66860|(620) 437-2261|http://www.umc.org
+n358642933|Saint Teresa Catholic Church|38.1281|-96.1364|catholic|1002 4th St|Madison|KS|66860|(620) 583-7100
+o1035567998504|Faith Methodist|38.3689|-96.5424|methodist|17 Oak St|Cottonwood Falls|KS|66845|(620) 667-5000|https://globalmethodist.org/
+o104304190661261|Faith Covenant Fellowship|38.6710|-96.9434||8 Broadway|Herington|KS|67449|(785) 258-3725
+o107271141314993|Christian Church|38.6702|-96.9450||15 S 1st St|Herington|KS|67449|(785) 258-2442|http://www.disciples.org/congregation/listing/first-christian-church-332/claim
+o110262488452885|The Salvation Army Emporia|38.4023|-96.1829|salvation|327 Constitution St|Emporia|KS|66801|(620) 342-3093|https://centralusa.salvationarmy.org/emporia/
+o113690451574538|Emporia Presbyterian Church West Campus|38.4164|-96.2015|presbyterian|1702 W 15th Ave|Emporia|KS|66801|(620) 342-0375|http://www.emporiapresby.blogspot.com
+o115651299914038|Community Christian Church|38.6570|-96.5037||18 McCardell St|Council Grove|KS|66846|(620) 767-8180
+o116853785638994|The Prairie Church|38.6703|-96.9422||2 S A St|Herington|KS|67449|(937) 515-5528|https://give.tithe.ly/
+o11860602901543|United Methodist Campus Ministries|38.4135|-96.1821|methodist|1305 Merchant St|Emporia|KS|66801|(620) 342-5854|http://www.umcmesu.com/
+o124816919422473|United Church of Eskridge|38.8581|-96.1081||301 S Pine St|Eskridge|KS|66423|(785) 371-2325
+o129552992583330|Faith Lutheran Church|38.4157|-96.2128|lutheran|1348 Trailridge Rd|Emporia|KS|66801|(620) 342-3590|http://www.faithemporia.org/
+o130858576944550|United Methodist Church|38.8453|-96.5979|methodist|501 7th St|Dwight|KS|66849|(785) 482-3566|http://www.umc.org
+o130995427831540|Lyona United Methodist Church|38.8630|-96.9263|methodist|1850 Wolf Rd|Junction City|KS|66441|(785) 257-3474|http://www.umc.org
+o132601013956237|Concilio Comunidad Cristiana Filadelfia en USA|38.4034|-96.2157||413 Melody Ln|Emporia|KS|66801|(316) 925-2578
+o133705997864076|Free Will Baptist Church|38.4064|-96.1531|baptist|1720 E 6th Ave|Emporia|KS|66801|(620) 342-3382|http://www.sunrisefwb.org/
+o135039617016148|Cottonwood Falls First Presbyterian Church|38.3676|-96.5431|presbyterian|200 Maple St|Cottonwood Falls|KS|66845|(620) 273-6650|http://cottonwoodfallspresbyterian.org
+o135524933284494|Lighthouse Baptist Church|38.4196|-96.2407|baptist|4602 W 18th Ave|Emporia|KS|66801|(620) 208-6696|http://www.lbcemporia.com/
+o141175967668003|St Rose Church|38.6646|-96.4791|catholic|300 Spencer St|Council Grove|KS|66846|(620) 767-6412|http://www.catholicdioceseofwichita.org
+o142890290890405|Bethel Baptist Church|38.4128|-96.1965|baptist|1300 W 12th Ave|Emporia|KS|66801|(620) 342-7036|https://www.bethelemporia.com/
+o14415935721354|Apostolic Tabernacle|38.4231|-96.2450|pentecostal|1827 Road G|Emporia|KS|66801|(620) 342-2333|http://aptabupc.com
+o147091833242577|Lamont Wesleyan Church|38.1122|-96.0260|methodist|Lamont Wesleyan Church|Madison|KS|66860|(620) 427-4010|http://www.lamontchurch.com/
+o153840231546831|First Baptist Church|38.6587|-96.5077|baptist|501 Country Ln|Council Grove|KS|66846|(620) 767-5782|http://fbctyler.org/
+o15498279561750|Saint Anthony of Padua Parish|38.3854|-96.5388||602 S Cottonwood Ave|Strong City|KS|66869|(620) 767-6412
+o156024069269331|New Life Christian Church|38.4117|-96.0964||1505 Rd 175|Emporia|KS|66801|(620) 342-1144|http://www.nlccoe.com/
+o156514229255087|High View Church|38.8626|-96.4895||402 Main St|Alta Vista|KS|66834|(785) 499-6315|http://highview.church/
+o161547044048335|Parkerville Baptist Church|38.7638|-96.6615|baptist|209 Olive-Parkerville St|White City|KS|66872|(785) 349-5512|https://www.parkervillechurch.org/
+o162182254076912|New Covenant Church|38.4050|-96.1444||2300 E 6th Ave|Emporia|KS|66801|(620) 343-0032|https://sites.google.com/view/newcovenantchurch/home
+o163652056604913|First Baptist Church|38.6640|-96.9409|baptist|201 E Hawley St|Herington|KS|67449|(785) 258-3207|https://fbcherington.org/giving
+o164340549703931|His Church Fellowship|38.6362|-96.6770||101 N 5th St|Wilsey|KS|66873|(785) 497-2004|http://www.hischurchwilsey.com
+o164524746091711|Marion Hill Lutheran Church|38.7830|-96.6840|lutheran|1809 B Ave|White City|KS|66872|(785) 482-3830|https://marion-hill-lutheran-church.hub.biz/
+o179856345188898|Grace Lutheran Church|38.3974|-96.5343|lutheran|Chase|Strong City|KS|66869|(620) 273-8685|http://www.glcpa.org
+o190881327418868|Burns Countryside Church|38.1007|-96.9141||204 Yarrow Rd|Burns|KS|66840|(620) 726-5637|http://burnscountrysidechurch.org/
+o191355834635376|Rock Island Church|38.6713|-96.9422||101 E Main St|Herington|KS|67449|(785) 258-3115|http://www.rockislandchurch.com
+o192519999244994|St Paul's Lutheran Church|38.8616|-96.4900|lutheran|303 Main St|Alta Vista|KS|66834|(785) 499-6623
+o19309644045419|Church of Christ in Emporia|38.4127|-96.1867|churchofchrist|502 W 12th Ave|Emporia|KS|66801|(620) 342-3999|http://www.church-of-christ.org
+o196484458318297|White City United Methodist|38.7959|-96.7377|methodist|204 W MacKenzie St|White City|KS|66872|(785) 349-2986|https://docs.google.com/document/d/15_2L8JxLtFWs1Q5OQytZ6l_DQXu_el0UuW52y5LbXJI/pub
+o200113060477271|Calvary Lutheran Church|38.6616|-96.4778|lutheran|715 E Main St|Council Grove|KS|66846|(620) 767-6772|http://calvarylutheransiouxcityia.org
+o206361820384472|Centro Cristiano De Emporia|38.4089|-96.1824||902 Constitution St|Emporia|KS|66801|(620) 342-6177|https://www.youtube.com/@Centrocristianodeemporia
+o221636883560769|Burns Cornerstone Bible Church|38.0871|-96.8867|nondenom|143 S Washington Ave|Burns|KS|66840|(620) 726-5258
+o232267310315559|Elmdale United Methodist Church|38.3727|-96.6465|methodist|301 Spruce St|Elmdale|KS|66850|(785) 564-7103
+o23275182761990|Herington United Methodist Church|38.6703|-96.9416|methodist|3 S B St|Herington|KS|67449||http://www.umc.org
+o233134465319707|Cultivate Community Church|38.8610|-96.1063|nondenom|107 E 2nd Ave|Eskridge|KS|66423|(816) 813-9459|http://www.cultivatecommunitychurch.com/
+o234415107538651|Victory Fellowship|38.4337|-96.2451||693 Rd 190|Emporia|KS|66801|(620) 342-3676|http://www.victoryemporia.com/
+o239846109073272|Berean Baptist Church|38.6656|-96.4953|baptist|330 Huffaker St|Council Grove|KS|66846|(620) 767-6451|http://www.bbccg.net/
+o243875252754755|St Patrick Catholic Church|38.2459|-96.9284|catholic|201 W 8th St|Florence|KS|66851
+o251579045115663|Americus United Methodist Church|38.5049|-96.2601|methodist|413 Walnut St|Americus|KS|66835|(620) 443-5371|http://www.umc.org
+o252371270377880|Church of God of Prophecy/Iglesia de Dios de la Profecía|38.4070|-96.1589|pentecostal|721 Corinth St|Emporia|KS|66801|(913) 687-8624||||es
+o25573223711229|Matfield Community Church|38.1592|-96.5619|nondenom|205 Bocook St|Matfield Green|KS|66862
+o255841429389153|St. John the Evangelist Catholic Parish Hall|38.6773|-96.9430|catholic|712 N Broadway St|Herington|KS|67449|(785) 258-2270|https://highway4catholics.org
+o265971942751760|Woodbine United Methodist Church|38.7970|-96.9616|methodist|308 7th St|Woodbine|KS|67492|(785) 257-3232|https://tithe.ly/give
+o266065550839299|Grace Chapel Study|38.4003|-96.1822||114 1/2 W 2nd Ave|Emporia|KS|66801|(620) 343-1942|http://www.bestwesternkansas.com
+o273350167123711|Cedar Cross Missionary Baptist Church|38.4019|-96.1569|baptist|310 Whildin St|Emporia|KS|66801|(620) 443-5022
+o279422089380287|St Paul's Lutheran Church|38.6721|-96.9524|lutheran|114 N 8th St|Herington|KS|67449|(785) 258-3430
+o33590491739440|Flint Hills Apostolic Church|38.6603|-96.4749|pentecostal|102 S 9th St|Council Grove|KS|66846|(620) 767-2517
+o40537614094348|First Christian Church|38.6700|-96.9456|disciples|15 S 1st St|Herington|KS|67449|(785) 258-2422
+o44614062905199|Florence United Methodist Church|38.2425|-96.9285|methodist|201 W 5th St|Florence|KS|66851|(620) 878-4341|http://www.florenceks.com/text/community/community_churches.htm
+o4906669815839|Rock of Life Church|38.4137|-96.1964||1300 C of E Dr|Emporia|KS|66801|(620) 443-5513
+o7116091748841|Cornerstone Baptist Church|38.3934|-96.1810|baptist|315 S Commercial St|Emporia|KS|66801|(620) 343-6061
+o72411639691915|Alta Vista United Methodist Church|38.8637|-96.4882|methodist|508 Logan St|Alta Vista|KS|66834|(785) 499-6387
+o73951726886822|Spirit of Compassion Ministries|38.9708|-96.5618||600 Trenton St|Harriman|TN|37748|(865) 224-4475
+o84717208009439|United Methodist Church-Dunlap|38.5741|-96.3645|methodist|112 6th St|Council Grove|KS|66846|(620) 787-2306
+r20364385|First Congregational Church|38.4127|-96.1849|ucc|326 West 12th Avenue|Emporia|KS|66801|(620) 342-6854|https://www.firstchurchemporia.org/
+w115686743|Council Grove Christian Church|38.6620|-96.4851||106 E Main St|Council Grove|KS|66846|(620) 767-5416|http://www.cgcconline.com/
+w1241919593|Wilsey Christian Church|38.6374|-96.6744||215 N 3rd St|Wilsey|KS|66873|(785) 497-2295|http://wilseykansas.com
 w1299155535|Kelso Church|38.7329|-96.5710|||Council Grove|KS
-w1305667592|Council Grove United Methodist Church|38.6612|-96.4928|methodist|21 North Mission Street|Council Grove|KS|66846
-w1331509944|First Church of the Nazarene|38.4263|-96.2194|nazarene|2931 West 24th Avenue|Emporia|KS|66801||https://www.emporiafirstnaz.com/
-w1331510491|First Christian Church|38.4164|-96.2015|disciples||Emporia|KS
+w1305667592|Council Grove United Methodist Church|38.6612|-96.4928|methodist|21 North Mission Street|Council Grove|KS|66846|(620) 767-5019|http://www.councilgrovemethodistchurch.org/
+w1331509944|First Church of the Nazarene|38.4263|-96.2194|nazarene|2931 West 24th Avenue|Emporia|KS|66801|(620) 342-2858|https://www.emporiafirstnaz.com/
+w1331510491|First Christian Church|38.4164|-96.2015|disciples|1702 W 15th Ave|Emporia|KS|66801|(620) 342-1582|http://fcclife.me/
 w1333600070|Calvary Baptist Church|38.4071|-96.1972|baptist|702 Arundel Street|Emporia|KS|66801||https://calvarybaptistemporia.com/
-w1333601175|First Baptist Church of Emporia|38.4079|-96.1830|baptist|807 Constitution Street|Emporia|KS|66801||https://www.emporiafbc.com/
-w142746333|New Life Church|38.6667|-96.9324|||Herington|KS
-w1462488110|Our Redeemer Lutheran Church and Preschool|38.6679|-96.9333|lutheran|802 East Trapp Street|Herington|KS|67449
-w1491640746|Messiah Evangelical Lutheran Church|38.4114|-96.1869|lutheran||Emporia|KS
-w1491673331|Life Church|38.4210|-96.2268||1801 Graphic Arts Road|Emporia|KS|66801||https://lifechurchemporia.com/
-w1491729048|Embrace Church|38.4035|-96.1759|methodist|428 Union Street|Emporia|KS|66801||https://www.embraceks.church/
-w1491732610|First Friends Church|38.4047|-96.1722|quaker|615 East 6th Avenue|Emporia|KS|66801||https://www.facebook.com/EmporiaFriendsChurch/
-w1492036455|Saint James Missionary Baptist Church|38.4072|-96.1720|baptist|730 Sylvan Street|Emporia|KS|66801
-w1492085330|Iglesia Adventista del Septimo Dia de Emporia|38.3999|-96.1824|adventist|128 Constitution Street|Emporia|KS|66801|||||es
-w1492085994|Grace Methodist Church|38.3980|-96.1863|methodist|2 Neosho Street|Emporia|KS|66801
-w1492104197|Sacred Heart of Jesus Catholic Church|38.3992|-96.1747|catholic|102 Exchange Street|Emporia|KS|66801||https://shemporia.org/
-w1493542337|Saint Mark's Lutheran Church|38.4128|-96.1990|lutheran|1508 West 12th Avenue|Emporia|KS|66801||https://www.stmarksemporia.org/
-w1506983058|Saint Joseph Catholic Church|38.2633|-96.1657|catholic||Olpe|KS|||https://sjolpe.org/
-w1507274745|Olpe United Methodist Church|38.2638|-96.1687|methodist|120 West Listerscheid Street|Olpe|KS|66865||https://www.facebook.com/people/Olpe-United-Methodist-Church/100079931575091/
+w1333601175|First Baptist Church of Emporia|38.4079|-96.1830|baptist|807 Constitution Street|Emporia|KS|66801|(620) 343-3112|https://www.emporiafbc.com/
+w142746333|New Life Church|38.6667|-96.9324|pentecostal|493 US-77|Herington|KS|67449|(785) 258-3768
+w1462488110|Our Redeemer Lutheran Church and Preschool|38.6679|-96.9333|lutheran|802 East Trapp Street|Herington|KS|67449|(785) 258-3122|http://www.ourredeemerherington.org
+w1491640746|Messiah Evangelical Lutheran Church|38.4114|-96.1869|lutheran|1101 Neosho St|Emporia|KS|66801|(620) 342-8181|http://www.messiahlutheran.org/
+w1491673331|Life Church|38.4210|-96.2268||1801 Graphic Arts Road|Emporia|KS|66801|(620) 342-8620|https://lifechurchemporia.com/
+w1491729048|Embrace Church|38.4035|-96.1759|methodist|428 Union Street|Emporia|KS|66801|(620) 342-5331|https://www.embraceks.church/
+w1491732610|First Friends Church|38.4047|-96.1722|quaker|615 East 6th Avenue|Emporia|KS|66801|(620) 342-6734|https://www.facebook.com/EmporiaFriendsChurch/
+w1492036455|Saint James Missionary Baptist Church|38.4072|-96.1720|baptist|730 Sylvan Street|Emporia|KS|66801|(620) 342-8218
+w1492085330|Iglesia Adventista del Septimo Dia de Emporia|38.3999|-96.1824|adventist|128 Constitution Street|Emporia|KS|66801|(620) 833-4360|http://www.hopechapelks.org/|||es
+w1492085994|Grace Methodist Church|38.3980|-96.1863|methodist|2 Neosho Street|Emporia|KS|66801|(620) 342-2240|https://gumcemporia.com/
+w1492104197|Sacred Heart of Jesus Catholic Church|38.3992|-96.1747|catholic|102 Exchange Street|Emporia|KS|66801|(620) 343-7394|https://shemporia.org/
+w1493542337|Saint Mark's Lutheran Church|38.4128|-96.1990|lutheran|1508 West 12th Avenue|Emporia|KS|66801|(620) 342-5850|https://www.stmarksemporia.org/
+w1506983058|Saint Joseph Catholic Church|38.2633|-96.1657|catholic|306 Iowa St|Olpe|KS|66865|(620) 475-3326|https://sjolpe.org/
+w1507274745|Olpe United Methodist Church|38.2638|-96.1687|methodist|120 West Listerscheid Street|Olpe|KS|66865|(620) 475-3256|https://www.facebook.com/people/Olpe-United-Methodist-Church/100079931575091/
 w254576763|Life Church|38.6627|-96.4873|pentecostal|24 North Union Street|Council Grove|KS|66846|(620) 767-5077|https://www.lifechurchcouncilgrove.com/
-w254576775|United Church of Christ|38.6605|-96.4938|ucc||Council Grove|KS
-w264590344|First Presbyterian Church|38.4076|-96.1798|presbyterian||Emporia|KS
-w264590351|Saint Andrew's Episcopal Church|38.4083|-96.1797|episcopal|828 ommercial Street|Emporia|KS||(620) 342-1537
-w313731250|Twelfth Avenue Baptist Church|38.4112|-96.2064|baptist|2023 West 12th Avenue|Emporia|KS|66801
-w331957421|Saint John's Lutheran Church|38.4958|-96.9604|lutheran|220 West 6th Street|Lincolnville|KS
-w947448324|First United Methodist Church|38.4081|-96.1819|methodist|823 Merchant Street|Emporia|KS|66801||https://fumchurch.org/
+w254576775|United Church of Christ|38.6605|-96.4938|ucc|400 W Main St|Council Grove|KS|66846|(620) 767-5255
+w264590344|First Presbyterian Church|38.4076|-96.1798|presbyterian|802 Commercial St|Emporia|KS|66801|(620) 342-0375|http://www.emporiapresbyterianchurch.org/
+w264590351|Saint Andrew's Episcopal Church|38.4083|-96.1797|episcopal|828 ommercial Street|Emporia|KS|66801|(620) 342-1537|http://standrewsemporia.org/
+w313731250|Twelfth Avenue Baptist Church|38.4112|-96.2064|baptist|2023 West 12th Avenue|Emporia|KS|66801|(620) 342-8830|https://www.12thave.org/
+w331957421|Saint John's Lutheran Church|38.4958|-96.9604|lutheran|220 West 6th Street|Lincolnville|KS|66858|(620) 924-5236|http://locator.lcms.org/nchurches_frm/c_detail.asp
+w947448324|First United Methodist Church|38.4081|-96.1819|methodist|823 Merchant Street|Emporia|KS|66801|(620) 342-6186|https://fumchurch.org/
 w998840991|Didde Catholic Campus Center|38.4154|-96.1823|catholic||Emporia|KS

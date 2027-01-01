@@ -3,18 +3,18 @@ n14023412580|RBS Mission|36.5344|-85.8501|baptist||Red Boiling Springs|TN
 n1988229571|Lake Avenue Church of Christ|36.5521|-85.5120|churchofchrist||Celina|TN
 n1988257145|Potter's House Church|36.5508|-85.5044|||Celina|TN
 n1988257158|Christ Bible Baptist Church|36.5501|-85.5063|baptist||Celina|TN
-n1988257167|First Baptist Church|36.5500|-85.5028|baptist||Celina|TN
-n1988257172|Celina Church of Christ|36.5493|-85.5024|churchofchrist||Celina|TN
+n1988257167|First Baptist Church|36.5500|-85.5028|baptist|146 E Lake Ave|Celina|TN|38551|(931) 243-2882|http://celinafirstbaptist.com/
+n1988257172|Celina Church of Christ|36.5493|-85.5024|churchofchrist|300 Church St|Celina|TN|38551|(931) 243-3214|http://www.celinachurchofchrist.org
 n1988345738|Riverside Church of Christ|36.5477|-85.4921|churchofchrist||Celina|TN
-n1988345752|Divine Savior Catholic Church|36.5451|-85.4959|catholic||Celina|TN
-n1988805375|Celina Methodist Church|36.5442|-85.5054|methodist||Celina|TN
+n1988345752|Divine Savior Catholic Church|36.5451|-85.4959|catholic|150 Divine Savior Rd|Celina|TN|38551|(931) 326-9297|https://glenmary.org/
+n1988805375|Celina Methodist Church|36.5442|-85.5054|methodist|1418 Mitchell St|Celina|TN|38551|(931) 243-3739|http://www.celinaumc.org/
 n2004583224|Chestnut Grove Methodist Church|36.6677|-85.3005|methodist||Albany|KY
 n3236422671|First Christian Church|36.3875|-85.3216|disciples|320 Oakley Street|Livingston|TN|38570|(931) 823-2413|http://livingstonfcc.com/
 n3236422672|Livingston First Freewill Baptist Church|36.3877|-85.3353|baptist|2326 Bradford Hicks Drive|Livingston|TN|38570|(931) 823-1490|http://www.lffbchurch.com/
 n3236422673|West End Church of Christ|36.3820|-85.3358|churchofchrist|1350 Bradford Hicks Drive|Livingston|TN|38570|(931) 823-8640|http://www.westendcofc.org/
 n356774227|Beech Grove Church|36.4603|-85.7794|||Red Boiling Springs|TN
 n356774624|Indian Creek Church|36.3764|-85.7553|||Gainesboro|TN
-n356774863|Oak Grove Church|36.4828|-85.8394|||Red Boiling Springs|TN
+n356774863|Oak Grove Church|36.4828|-85.8394||3799 Oak Grove Rd|Red Boiling Springs|TN|37150
 n356774922|Pleasant Grove Church|36.4217|-85.7622|||Gainesboro|TN
 n356774930|Pleasant Valley Church|36.4620|-85.7794|||Red Boiling Springs|TN
 n356777006|South Fork Church|36.4545|-85.7041|||Gainesboro|TN
@@ -26,7 +26,7 @@ n356780262|Union Grove Church|36.1740|-85.2347|||Monterey|TN
 n356780292|Union Hill Church|36.2965|-85.3252|||Livingston|TN
 n356780308|Union Point Church|36.2165|-85.2389|||Monterey|TN
 n356780366|United Church|36.6115|-85.1052|||Byrdstown|TN
-n356780430|Upper Cumberland Church|36.3806|-85.9464|||Carthage|TN
+n356780430|Upper Cumberland Church|36.3806|-85.9464|presbyterian|21 Sloan Branch Rd|Carthage|TN|37145|(615) 677-6207
 n356781466|Walnut Grove Church|36.0345|-85.4916|||Cookeville|TN
 n356781469|Walnut Grove Church of Christ|36.3987|-85.3553|churchofchrist|1732 Upper Hilham Road|Livingston|TN|38570|(931) 823-1911|http://walnutgrovechurchofchrist.com/
 n356781475|Walnut Grove Church|36.5664|-85.8311|||Red Boiling Springs|TN
@@ -35,14 +35,14 @@ n356782073|Webbs Chapel|36.3090|-85.3961|||Livingston|TN
 n356782229|Wesleyan Church|36.5278|-85.6858|methodist||Tompkinsville|TN
 n356782609|Whites Bend Church|36.3412|-85.7636|||Gainesboro|TN
 n356783134|Willow Grove Church|36.4698|-85.6750|||Gainesboro|TN
-n356784687|Zion Hill Church|36.2792|-85.3871|||Cookeville|TN
+n356784687|Zion Hill Church|36.2792|-85.3871||2508 Windle Community Rd|Cookeville|TN|38506||https://give.tithe.ly/
 n356784715|Aarons Chapel|36.3726|-85.4541|||Livingston|TN
 n356785168|Allens Chapel|36.2051|-85.6955|||Cookeville|TN
 n356785555|Antioch Church|36.5098|-85.2739|||Livingston|TN
 n356785732|Arnolds Chapel|36.1253|-85.6127|||Baxter|TN
-n356785848|Athens Church|36.0226|-85.5794|||Cookeville|TN
+n356785848|Athens Church|36.0226|-85.5794|churchofchrist|5815 Burgess Falls Rd|Cookeville|TN|38583
 n356787090|Beech Grove Church|36.0615|-85.3919|||Cookeville|TN
-n356787733|Bethel Church|36.0145|-85.6066|||Cookeville|TN
+n356787733|Bethel Church|36.0145|-85.6066|baptist|1320 Browntown Rd|Cookeville|TN|38583||http://www.youtube.com/@BethelFWB
 n356787761|Bethel Church (Razed)|36.4803|-85.3896|||Livingston|TN
 n356788074|Big Bottom Church|36.4439|-85.6036|||Gainesboro|TN
 n356788080|Big Branch Church|36.3123|-85.7414|||Gainesboro|TN
@@ -50,10 +50,10 @@ n356788974|Boatland Church|36.4020|-85.0372|||Jamestown|TN
 n356789057|Bolestown Church|36.4453|-85.1308|||Livingston|TN
 n356792035|Camp Ground Church|36.3753|-85.4352|||Livingston|TN
 n356793582|Cedar Springs Church|36.1854|-85.2954|||Monterey|TN
-n356794112|Cherry Creek Church|36.0063|-85.4305|||Sparta|TN
+n356794112|Cherry Creek Church|36.0063|-85.4305|churchofchrist|195 Demps Rd|Sparta|TN|38583|(931) 738-5175
 n356794117|Cherry Creek Church|36.0203|-85.4455|||Cookeville|TN
-n356794732|Clarkrange Church|36.2203|-85.0133|||Cookeville|TN
-n356794816|Clear Creek Baptist Church|36.1078|-85.0885|baptist|2044 Clear Creek Road|Crossville|TN
+n356794732|Clarkrange Church|36.2203|-85.0133|baptist|6250 S York Hwy|Cookeville|TN|38553|(931) 863-8139|http://www.clarkrangebc.org/
+n356794816|Clear Creek Baptist Church|36.1078|-85.0885|baptist|2044 Clear Creek Road|Crossville|TN|38571|(931) 261-5192
 n356796139|Cooper Chapel|36.4184|-85.0875|||Jamestown|TN
 n356796336|Corinth Church|36.6181|-85.8808|||Gamaliel|TN
 n356798143|Denny Seminary Church|36.1401|-85.7647|||Baxter|TN
@@ -64,35 +64,35 @@ n356800353|Elm Grove Church|36.3813|-85.3413|||Livingston|TN
 n356800755|Ensor Church|36.3200|-85.8252|||Carthage|TN
 n356801357|Fairview Church|36.3878|-85.5833|||Gainesboro|TN
 n356801362|Fairview Church|36.5528|-85.3111|||Livingston|TN
-n356801534|Falling Springs Church|36.3423|-85.1808|||Livingston|TN
+n356801534|Falling Springs Church|36.3423|-85.1808|baptist|1173 Wilder Hwy|Livingston|TN|38543|(931) 445-7299
 n356801855|Fellowship Church|36.5173|-85.3222|||Livingston|TN
 n356802489|Flat Creek Church|36.3845|-85.3816|||Livingston|TN
 n356803239|Forks Creek Church|36.3048|-85.7094|||Gainesboro|TN
-n356803869|Fredonia Church|36.0192|-85.0543|||Crossville|TN
+n356803869|Fredonia Church|36.0192|-85.0543|baptist|623 Fredonia Rd|Crossville|TN|38571|(931) 707-8835|http://www.fredoniabaptist.org
 n356803874|Fredonia Church|36.3685|-85.2791|||Livingston|TN
 n356803878|Fredonia Church|36.3706|-85.4544|||Livingston|TN
-n356803889|Free Communion Church|36.4781|-85.2711|||Livingston|TN
-n356804194|Friendship Church|36.3329|-85.9161|||Carthage|TN
+n356803889|Free Communion Church|36.4781|-85.2711|churchofchrist|1219 Willow Grove Hwy|Livingston|TN|38573|(931) 823-8228|http://www.freecommunioncc.com/
+n356804194|Friendship Church|36.3329|-85.9161|baptist|5 Friendship Hill Ln|Carthage|TN|37145|(615) 489-5326|http://www.friendshippb.com/
 n356804219|Friendship Church|36.5445|-85.9733|||Lafayette|TN
 n356804990|Gibson Avenue Church|36.3481|-85.6625|||Gainesboro|TN
 n356805782|Grace Chapel|36.5828|-85.2213|||Byrdstown|TN
 n356806458|Green Valley Church|36.2609|-85.9172|||Carthage|TN
-n356807992|Hamptons Crossroads Church|36.0545|-85.5091|||Cookeville|TN
-n356809201|Harris Chapel|36.2584|-85.3069|||Cookeville|TN
+n356807992|Hamptons Crossroads Church|36.0545|-85.5091|baptist|109 Stallion Rd|Cookeville|TN|38506|(931) 738-5937|http://www.hamptonscrossroads.org/
+n356809201|Harris Chapel|36.2584|-85.3069|baptist|2467 Monterey Hwy|Cookeville|TN|38580|(931) 498-4130
 n356809523|Hatcher Hall Church|36.5049|-85.2245|||Livingston|TN
 n356810160|Henard Church|36.3431|-85.3214|||Livingston|TN
 n356810475|Hensley Creek Church|36.4209|-85.7064|||Gainesboro|TN
 n356810725|Hickory Grove Church|36.3457|-85.8634|||Carthage|TN
 n356811219|Hinds Chapel|36.4956|-85.0419|||Byrdstown|TN
-n356811346|Hogan Creek Church|36.2412|-85.9733|||Carthage|TN
+n356811346|Hogan Creek Church|36.2412|-85.9733|baptist|130 Hogan's Creek Rd|Carthage|TN|37030||http://www.HogansCreekMBC.com/
 n356812812|Jack Apple Church|36.2306|-85.7936|||Carthage|TN
-n356813795|Jones Chapel|36.6020|-85.1822|||Byrdstown|TN
+n356813795|Jones Chapel|36.6020|-85.1822||1397 Jones Chapel Rd|Byrdstown|TN|38549
 n356813966|Judd Church (historic)|36.1509|-85.5384|||Cookeville|TN
 n356816340|Leonard Church|36.5362|-85.7844|||Red Boiling Springs|TN
 n356816584|Liberty Church|36.3209|-85.2802|||Livingston|TN
-n356816593|Liberty Baptist Church|36.5448|-85.9430|baptist||Lafayette|TN
+n356816593|Liberty Baptist Church|36.5448|-85.9430|baptist|1190 Liberty Rd|Lafayette|TN|37083
 n356817573|Long Fork Church|36.5003|-85.9597|||Lafayette|TN
-n356818040|Macedonia Church|36.5089|-85.8614|||Red Boiling Springs|TN
+n356818040|Macedonia Church|36.5089|-85.8614|baptist|680 Carthage Rd|Red Boiling Springs|TN|37150
 n356818111|Macedonia Church|36.1598|-85.3777|||Cookeville|TN
 n356818141|Macedonia Church|36.5651|-85.6123|||Celina|TN
 n356818168|Maces Hill Church|36.3742|-85.9994|||Carthage|TN
@@ -106,35 +106,35 @@ n356821510|Mount Gilead Church|36.3723|-85.4020|||Livingston|TN
 n356822063|Mount Pisgah Church|36.5626|-85.2969|||Livingston|TN
 n356822159|Mount Pleasant Church|36.2637|-85.7141|||Cookeville|TN
 n356822333|Mount Tabor Church|36.3581|-85.9561|||Carthage|TN
-n356822378|Mount Union Church|36.1894|-85.0554|||Cookeville|TN
+n356822378|Mount Union Church|36.1894|-85.0554|baptist|1350 Campground Rd|Cookeville|TN|38553
 n356822449|Mount Vernon Church|36.5455|-85.7383|||Red Boiling Springs|TN
-n356822660|Mount Zion Church|36.2516|-85.8752|||Carthage|TN
+n356822660|Mount Zion Church|36.2516|-85.8752||11 Mount Zion Ln|Carthage|TN|38560
 n356823648|New Hope United Baptist Church|36.4351|-85.0200|baptist||Jamestown|TN
-n356823659|New Hope Church|36.6026|-85.5733|||Celina|TN
+n356823659|New Hope Church|36.6026|-85.5733|churchofchrist|3959 New Hope Rd|Celina|TN|38551|(931) 258-3684|http://www.newhopechurchofchristtn.com/
 n356823720|New Macedonia Church|36.1887|-85.8461|||Gordonsville|TN
-n356823820|New Salem Church|36.2157|-85.8726|||Carthage|TN
+n356823820|New Salem Church|36.2157|-85.8726|baptist|592 Cookeville Hwy|Carthage|TN|38560
 n356824447|O'Connor Church|36.0147|-85.5110|||Cookeville|TN
-n356824676|Oak Grove Church|36.4970|-85.1558|||Byrdstown|TN
+n356824676|Oak Grove Church|36.4970|-85.1558|baptist|7403 Oak Grove Rd|Byrdstown|TN|38573
 n356825163|Old Flat Creek Church|36.3945|-85.3892|||Livingston|TN
 n356825352|Old Union Church|36.3853|-85.4255|||Livingston|TN
 n356826138|Parthenia Chapel|36.2845|-85.9017|||Carthage|TN
-n356826618|Peyton Creek Church|36.3034|-85.9755|||Carthage|TN
+n356826618|Peyton Creek Church|36.3034|-85.9755|baptist|146 Pleasant Shade Hwy|Carthage|TN|37145|(615) 709-1016|https://youtube.com/@joshgibbsmakingdisciples
 n356826642|Phifer Mountain Church|36.0863|-85.4266|||Cookeville|TN
 n356826994|Pine Branch Church|36.5898|-85.4991|||Celina|TN
-n356827020|Pine Grove Church|36.0253|-85.0322|||Crossville|TN
-n356827301|Pistole Church|36.0409|-85.5728|||Cookeville|TN
+n356827020|Pine Grove Church|36.0253|-85.0322|pentecostal|1171 Lawson Rd|Crossville|TN|38571|(931) 707-7521|http://www.pinegrovecogop.org/
+n356827301|Pistole Church|36.0409|-85.5728|baptist|1501 Pistole Rd|Cookeville|TN|38583|(931) 761-3257|http://www.pistolebaptistchurch.org/
 n356827597|Pleasant Hill Church|36.4134|-85.5672|||Gainesboro|TN
 n356827608|Pleasant Hill Church|36.5303|-85.3441|||Livingston|TN
 n356827763|Pleasant View Church|36.0409|-85.6512|||Cookeville|TN
 n356827781|Pleasant View Church|36.4950|-85.0707|||Byrdstown|TN
 n356827937|Poplar Cove Creek Church|36.4392|-85.0038|||Jamestown|TN
 n356828110|Poston Chapel|36.3889|-85.5400|||Cookeville|TN
-n356829291|Red Hill Church|36.6112|-85.0977|||Byrdstown|TN
+n356829291|Red Hill Church|36.6112|-85.0977|churchofchrist|1160 Red Hill Church Rd|Byrdstown|TN|38549|(931) 864-8065
 n356829781|Richmond Chapel|36.3570|-85.7305|||Gainesboro|TN
-n356830430|Robinson Chapel|36.0565|-85.4653|||Cookeville|TN
-n356830530|Rock Springs Church|36.6097|-85.4161|||Celina|TN
+n356830430|Robinson Chapel|36.0565|-85.4653|presbyterian|1295 Heady Rd|Cookeville|TN|38583
+n356830530|Rock Springs Church|36.6097|-85.4161|churchofchrist|50 Rock Springs Rd|Celina|TN|38551|(931) 526-5945
 n356831304|Ruth Chapel|36.3727|-85.3576|||Livingston|TN
-n356831376|Sadlers Chapel|36.6142|-85.8528|||Gamaliel|TN
+n356831376|Sadlers Chapel|36.6142|-85.8528||72 Wedgewood Ln|Gamaliel|TN|37083
 n356832049|Sanderson Church|36.3859|-85.9405|||Carthage|TN
 n356839501|Rose Hill Church|36.4917|-85.8172|||Red Boiling Springs|TN
 n356839676|Smith Chapel|36.4623|-85.2405|||Livingston|TN
@@ -144,12 +144,12 @@ n356839871|Stanton Chapel|36.2103|-85.7236|||Cookeville|TN
 n356840048|Sycamore Valley Church|36.4264|-85.9397|||Lafayette|TN
 n356840211|Three Forks Church|36.2598|-85.2114|||Cookeville|TN
 n356841002|Vaden Chapel|36.2103|-85.7580|||Carthage|TN
-n356842288|Zion Church|36.2823|-85.5411|||Cookeville|TN
+n356842288|Zion Church|36.2823|-85.5411|churchofchrist|565 Zion Rd|Cookeville|TN|38501|(931) 268-2210|https://zionchurchofchrist.net/
 n356842459|Allens Chapel|36.3713|-85.4786|||Cookeville|TN
-n356842612|Antioch Baptist Church|36.5803|-85.9622|baptist||Lafayette|TN
+n356842612|Antioch Baptist Church|36.5803|-85.9622|baptist|6659 Galen Rd|Lafayette|TN|37083|(615) 633-6530
 n356842621|Arbor Church|36.3470|-85.5236|||Cookeville|TN
-n356842711|Bagdad Church|36.3673|-85.8253|||Carthage|TN
-n356842920|Beech Bethany Church|36.5639|-85.5186|||Celina|TN
+n356842711|Bagdad Church|36.3673|-85.8253|churchofchrist|1015 Salt Lick Creek Rd|Carthage|TN|37145|(931) 678-4222|http://www.church-of-christ.org
+n356842920|Beech Bethany Church|36.5639|-85.5186|churchofchrist|Proctor Creek Rd|Celina|TN|38551|(931) 243-2469
 n356843083|Bethany Church|36.5681|-85.8550|||Red Boiling Springs|TN
 n356843236|Bethlehem Church|36.0667|-85.0619|||Crossville|TN
 n356843272|Bethsadie Church|36.4677|-85.1633|||Livingston|TN
@@ -158,56 +158,56 @@ n356843799|Calvary Church|36.0540|-85.0704|||Crossville|TN
 n356843858|Caney Fork Church|36.2017|-85.9033|||Gordonsville|TN
 n356843981|Cave Springs Church|36.5522|-85.4727|||Celina|TN
 n356844062|Cedar Grove Church|36.4540|-85.0552|||Jamestown|TN
-n356844081|Cedar Point Church|36.2164|-85.9561|||Carthage|TN
+n356844081|Cedar Point Church|36.2164|-85.9561||26 Cedar Point Cir|Carthage|TN|38547|(615) 735-0343
 n356844397|Columbia Hill Church|36.1928|-85.2080|||Monterey|TN
-n356844518|Cornwell Chapel|36.3259|-85.9069|||Carthage|TN
+n356844518|Cornwell Chapel|36.3259|-85.9069||406 Defeated Creek Hwy|Carthage|TN|37030
 n356844633|Curry Chapel|36.2526|-85.7055|||Cookeville|TN
-n356844734|Dodson Branch Church|36.3028|-85.5233|||Cookeville|TN
+n356844734|Dodson Branch Church|36.3028|-85.5233|baptist|285 Old Dodson Branch Rd|Cookeville|TN|38501|(931) 979-3866|https://www.youtube.com/channel/UCZpZGBBlXpztOz9AvsGhp9w
 n356846524|Sykes Church of Christ|36.1239|-85.9780|churchofchrist||Gordonsville|TN
-n356846533|Ballard Chapel|36.1828|-85.9003|||Gordonsville|TN
-n356846541|Cumberland Church|36.1334|-85.9747|||Gordonsville|TN
+n356846533|Ballard Chapel|36.1828|-85.9003||50 Ben Gentry Ln|Gordonsville|TN|38560
+n356846541|Cumberland Church|36.1334|-85.9747|presbyterian|235 Sykes Rd|Gordonsville|TN|38547|(615) 683-8327
 n356846544|Ducktown Church|36.1809|-85.9755|||Gordonsville|TN
 n356846553|Macedonia Church|36.1592|-85.8583|||Gordonsville|TN
 n356850403|Asbury Chapel|36.5823|-85.0666|||Byrdstown|TN
-n356850444|Smyrna Church|36.5616|-85.1677|||Byrdstown|TN
+n356850444|Smyrna Church|36.5616|-85.1677|presbyterian|5012 Cove Creek Rd|Byrdstown|TN|38549|(931) 864-6116
 n356851783|Buckner Chapel|36.0020|-85.7539|||Smithville|TN
-n356851802|Cooper Chapel Baptist Church|36.0348|-85.9728|baptist||Liberty|TN
+n356851802|Cooper Chapel Baptist Church|36.0348|-85.9728|baptist|2683 Henley Hollow Rd|Liberty|TN|37095|(615) 536-5012
 n356851815|Dale Ridge Missionary Baptist Church|36.0428|-85.8817|baptist||Dowelltown|TN
 n356851829|Fuller Chapel|36.0342|-85.9544|||Dowelltown|TN
 n356851843|Helton Creek Baptist Church|36.0636|-85.9608|baptist||Dowelltown|TN
 n356851866|Long Branch Church|36.0945|-85.8497|||Gordonsville|TN
 n356851929|Pisgah Church|36.0446|-85.9101|||Dowelltown|TN
-n356851937|Salem Baptist Church|36.0037|-85.9742|baptist||Liberty|TN
+n356851937|Salem Baptist Church|36.0037|-85.9742|baptist|483 W Main St|Liberty|TN|37095|(615) 536-5340|http://www.sbcliberty.com/
 n356853009|Underwood Church|36.6109|-85.9866|||Lafayette|TN
 n356853014|Whiteoak Church|36.6009|-85.9922|||Lafayette|TN
-n356859306|Rinnie Freewill Baptist Church|36.1519|-85.0334|baptist||Crossville|TN
-n356859315|Mayland Baptist Church|36.0500|-85.1978|baptist||Pleasant Hill|TN
+n356859306|Rinnie Freewill Baptist Church|36.1519|-85.0334|baptist||Crossville|TN|38571
+n356859315|Mayland Baptist Church|36.0500|-85.1978|baptist|135 Mayland Ballfield Dr|Pleasant Hill|TN|38571|(615) 484-9225|http://www.maylandbaptist.org
 n356859331|Plateau Missionary Baptist Church|36.0834|-85.1116|baptist||Crossville|TN
 n356859335|Isoline Baptist Church|36.0839|-85.0637|baptist||Crossville|TN
 n356859370|Creston Baptist Church|36.0103|-85.0752|baptist||Crossville|TN
 n356866638|Russell Hill Presbyterian Church|36.4309|-85.8986|presbyterian||Lafayette|TN
 n356868394|Freewill Church|36.2973|-85.5864|||Cookeville|TN
-n356868404|Gainesboro First Baptist Church|36.3537|-85.6572|baptist||Gainesboro|TN
+n356868404|Gainesboro First Baptist Church|36.3537|-85.6572|baptist|302 W Hull Ave|Gainesboro|TN|38562|(931) 268-9964|http://www.abc-usa.org
 n356868435|Hurricane Church|36.4137|-85.6380|||Gainesboro|TN
 n356868458|Marsh Chapel|36.3114|-85.6680|||Gainesboro|TN
-n356868474|New Hope Church|36.3809|-85.5105|||Cookeville|TN
+n356868474|New Hope Church|36.3809|-85.5105|nondenom|502 New Hope Rd|Cookeville|TN|38568|(931) 268-4522
 n356868531|Salt Lick Baptist Church|36.3467|-85.8086|baptist||Carthage|TN
 n356868556|Union Church|36.2342|-85.6375|||Cookeville|TN
 n356868559|Wartrace United Methodist Church|36.3756|-85.7866|methodist||Gainesboro|TN
-n356868588|Clarkrange United Methodist Church|36.1835|-85.0170|methodist||Crossville|TN
+n356868588|Clarkrange United Methodist Church|36.1835|-85.0170|methodist|1020 W Rock Quarry Rd|Crossville|TN|38553|(931) 863-3136|http://umc.org/
 n356868638|Red Hill Methodist Church|36.5456|-85.0347|methodist||Byrdstown|TN
 n356869105|Bowlings Branch Church of God of Prophecy|36.1406|-85.9003|pentecostal||Gordonsville|TN
-n356869108|Braden United Methodist Church|36.2523|-85.9534|methodist||Carthage|TN
-n356869116|Carthage Church of Christ|36.2568|-85.9516|churchofchrist||Carthage|TN
-n356869121|Carthage First Baptist Church|36.2538|-85.9521|baptist||Carthage|TN
+n356869108|Braden United Methodist Church|36.2523|-85.9534|methodist|206 3rd Ave W|Carthage|TN|37030|(615) 735-2005|http://www.umc.org
+n356869116|Carthage Church of Christ|36.2568|-85.9516|churchofchrist|711 Main St N|Carthage|TN|37030|(615) 735-0114|http://www.carthagechurchofchrist.net/
+n356869121|Carthage First Baptist Church|36.2538|-85.9521|baptist|409 Main St N|Carthage|TN|37030|(615) 735-1929|https://first-baptist14.cls.co/
 n356869153|Elmwood United Methodist Church|36.2270|-85.8855|methodist||Carthage|TN
-n356869162|Gordonsville First Baptist Church|36.1714|-85.9282|baptist||Gordonsville|TN
-n356869183|Hickman Baptist Church|36.1428|-85.9428|baptist||Gordonsville|TN
-n356869199|Lancaster Baptist Church|36.1284|-85.8550|baptist||Gordonsville|TN
-n356869202|Lancaster Hill Church|36.1245|-85.8789|||Gordonsville|TN
+n356869162|Gordonsville First Baptist Church|36.1714|-85.9282|baptist|120 Main St E|Gordonsville|TN|38563||https://www.youtube.com/channel/UCJVmZizplZNjBQnVoamTcJA
+n356869183|Hickman Baptist Church|36.1428|-85.9428|baptist|15 Sykes Rd|Gordonsville|TN|38567|(615) 683-8330|https://hickman-baptist-church.hub.biz/
+n356869199|Lancaster Baptist Church|36.1284|-85.8550|baptist|9 Church St S|Gordonsville|TN|38569|(615) 684-2355|http://www.lancasterbaptisttn.org
+n356869202|Lancaster Hill Church|36.1245|-85.8789||594 Lancaster Hwy|Gordonsville|TN|38567|(615) 683-6268|http://www.lancastergoats.com
 n356869214|Maggart United Methodist Church|36.2453|-85.8430|methodist||Carthage|TN
-n356869293|North Carthage Baptist Church|36.2589|-85.9469|baptist||Carthage|TN
-n356869295|Almyra Methodist Church|36.0156|-85.5583|methodist||Cookeville|TN
+n356869293|North Carthage Baptist Church|36.2589|-85.9469|baptist|111 Carmack Ave|Carthage|TN|37030|(615) 735-1343
+n356869295|Almyra Methodist Church|36.0156|-85.5583|methodist|4444 Burgess Falls Rd|Cookeville|TN|38583|(931) 738-3534
 n356869368|Macedonia Baptist Church|36.0409|-85.5344|baptist||Cookeville|TN
 n356869439|Spring Hill Presbyterian Church|36.0048|-85.3894|presbyterian||Sparta|TN
 n356870767|Arcot Church of Christ|36.5198|-85.5550|churchofchrist||Celina|TN
@@ -216,44 +216,44 @@ n356870787|Baptist Ridge Baptist Church|36.4842|-85.5241|baptist||Celina|TN
 n356870803|Butlers Landing Church of Christ|36.4936|-85.5600|churchofchrist||Celina|TN
 n356870810|Campground Church|36.6073|-85.7089|||Tompkinsville|TN
 n356870825|Clementsville Church of Christ|36.6113|-85.7261|churchofchrist||Gamaliel|TN
-n356870837|Free Hills Church of Christ|36.5637|-85.4892|churchofchrist||Celina|TN
-n356870840|Hermitage Springs Church of Christ|36.5795|-85.7816|churchofchrist||Gamaliel|TN
+n356870837|Free Hills Church of Christ|36.5637|-85.4892|churchofchrist|2070 Free Hill Rd|Celina|TN|38551|(931) 243-6140|http://www.church-of-christ.org/
+n356870840|Hermitage Springs Church of Christ|36.5795|-85.7816|churchofchrist|295 Hermitage Church Rd|Gamaliel|TN|37150|(615) 699-3895|https://www.hermitagesprings.com/contact
 n356870859|Midway Church of Christ|36.5537|-85.6078|churchofchrist||Celina|TN
 n356870864|Milestown Church of Christ|36.5403|-85.7386|churchofchrist||Red Boiling Springs|TN
-n356870869|Moss Church of Christ|36.5913|-85.6206|churchofchrist||Tompkinsville|TN
+n356870869|Moss Church of Christ|36.5913|-85.6206|churchofchrist|7798 Clay County Hwy|Tompkinsville|TN|38575|(931) 258-3563|https://www.21stcc.com/ccusa/ccusa_lookup.cfm
 n356870884|Neely Crossroads Church of Christ|36.5056|-85.4469|churchofchrist||Celina|TN
 n356870894|Oak Grove Church of Christ|36.4814|-85.5227|churchofchrist||Celina|TN
-n356870896|Oak Grove Church of Christ|36.5973|-85.7036|churchofchrist||Tompkinsville|TN
-n356870904|Pine Hill Church of Christ|36.5686|-85.6451|churchofchrist||Tompkinsville|TN
-n356870933|Shanky Branch Church of God|36.5271|-85.4976|pentecostal||Celina|TN
+n356870896|Oak Grove Church of Christ|36.5973|-85.7036|churchofchrist|12700 Clay County Hwy|Tompkinsville|TN|38575|(931) 258-4464
+n356870904|Pine Hill Church of Christ|36.5686|-85.6451|churchofchrist|Brimstone Creek Rd|Tompkinsville|TN|38575
+n356870933|Shanky Branch Church of God|36.5271|-85.4976|pentecostal|733 Livingston Hwy|Celina|TN|38551|(931) 243-2736|http://www.shankeybranch.com
 n356870938|Tinsleys Bottom Church of Christ|36.4753|-85.5883|churchofchrist||Celina|TN
-n356872617|Dowelltown Baptist Church|36.0167|-85.9483|baptist||Dowelltown|TN
+n356872617|Dowelltown Baptist Church|36.0167|-85.9483|baptist|1811 W Main St|Dowelltown|TN|37059|(615) 669-3622
 n356872619|Dowelltown United Methodist Church|36.0151|-85.9519|methodist||Dowelltown|TN
-n356872624|Faith Congregational Methodist Church|36.0212|-85.9442|methodist||Dowelltown|TN
+n356872624|Faith Congregational Methodist Church|36.0212|-85.9442|methodist|592 Smith Fork Rd|Dowelltown|TN|37059||http://www.cm-church.org
 n356872909|Taylors Crossroads Methodist Church|36.5103|-85.2525|methodist||Livingston|TN
-n356889678|Etter Baptist Church|36.5615|-85.1008|baptist||Byrdstown|TN
-n356889680|Moodyville Baptist Church|36.5381|-85.0752|baptist||Byrdstown|TN
+n356889678|Etter Baptist Church|36.5615|-85.1008|baptist|1878 Moodyville Rd|Byrdstown|TN|38549|(931) 864-6455|http://www.etterbaptistchurch.com/
+n356889680|Moodyville Baptist Church|36.5381|-85.0752|baptist|2999 Moodyville Rd|Byrdstown|TN|38549|(931) 864-6486|http://moodyvillebaptist.org/
 n356889691|Clarkrange Baptist Church|36.1837|-85.0177|baptist||Cookeville|TN
-n356890147|Allons Baptist Church|36.4464|-85.3468|baptist||Livingston|TN
-n356890150|Hanging Limb Baptist Church|36.2362|-85.1622|baptist||Cookeville|TN
-n356890154|Livingston First Baptist Church|36.3847|-85.3227|baptist||Livingston|TN
+n356890147|Allons Baptist Church|36.4464|-85.3468|baptist||Livingston|TN||(931) 823-8613|http://www.allonsbaptistchurch.com/
+n356890150|Hanging Limb Baptist Church|36.2362|-85.1622|baptist|1721 Hanging Limb Hwy|Cookeville|TN|38554||https://www.youtube.com/@HangingLimbIMBC
+n356890154|Livingston First Baptist Church|36.3847|-85.3227|baptist||Livingston|TN||(931) 823-2096|http://www.fbclivingston.com
 n356890156|Memorial Baptist Church|36.3917|-85.3261|baptist||Livingston|TN
-n356890159|Mineral Springs First Baptist Church|36.1559|-85.2027|baptist||Monterey|TN
-n356890161|Oak Grove Baptist Church|36.3756|-85.2583|baptist||Livingston|TN
-n356890164|Vine Ridge Baptist Church|36.2562|-85.1211|baptist||Cookeville|TN
-n356890520|Bellwood Baptist Church|36.4409|-85.8580|baptist||Red Boiling Springs|TN
+n356890159|Mineral Springs First Baptist Church|36.1559|-85.2027|baptist||Monterey|TN|38574|(931) 644-1288
+n356890161|Oak Grove Baptist Church|36.3756|-85.2583|baptist|1249 Jamestown Hwy|Livingston|TN|38570|(931) 319-8626
+n356890164|Vine Ridge Baptist Church|36.2562|-85.1211|baptist|602 Vine Ridge Rd|Cookeville|TN|38554|(931) 445-3414
+n356890520|Bellwood Baptist Church|36.4409|-85.8580|baptist|1400 Willette Rd|Red Boiling Springs|TN|37150
 n356890522|Days Crossroads Baptist Church|36.5106|-85.9875|baptist||Lafayette|TN
 n356890546|Russell Hill Baptist Church|36.4314|-85.8975|baptist||Lafayette|TN
-n356891793|Hilham Church of Christ|36.4133|-85.4346|churchofchrist||Livingston|TN
-n356891795|Hilham United Methodist Church|36.4137|-85.4402|methodist||Livingston|TN
-n356891820|Okalona United Methodist Church|36.3213|-85.3393|methodist||Livingston|TN
-n356895286|Red Boiling Springs Church of Christ|36.5310|-85.8471|churchofchrist||Red Boiling Springs|TN||||Su 09:00-11:00, 16:00-17:00
+n356891793|Hilham Church of Christ|36.4133|-85.4346|churchofchrist|2362 Hilham Hwy|Livingston|TN|38570|(931) 823-9350|http://www.church-of-christ.org
+n356891795|Hilham United Methodist Church|36.4137|-85.4402|methodist|2477 Hilham Hwy|Livingston|TN|38568|(931) 823-9747|http://umdata.org
+n356891820|Okalona United Methodist Church|36.3213|-85.3393|methodist|Okolona Rd|Livingston|TN|38570|(931) 537-3262
+n356895286|Red Boiling Springs Church of Christ|36.5310|-85.8471|churchofchrist|320 Church St|Red Boiling Springs|TN|37150||http://www.church-of-christ.org|Su 09:00-11:00, 16:00-17:00
 n358579273|Aaron Chapel|36.7904|-85.1529|||Albany|KY
 n358579907|Antioch Church|36.8434|-85.7789|||Tompkinsville|KY
 n358580270|Athens Church|36.6812|-85.7500|||Tompkinsville|KY
 n358580470|Baise Chapel|36.8201|-85.3925|||Burkesville|KY
-n358580867|Beach Bottom Church|36.6573|-85.0463|||Albany|KY
-n358581052|Beech Grove Church|36.6306|-85.6819|||Tompkinsville|KY
+n358580867|Beach Bottom Church|36.6573|-85.0463|baptist|1677 Beech Bottom Rd|Albany|KY|42602
+n358581052|Beech Grove Church|36.6306|-85.6819||3385 Beech Grove Boles Rd|Tompkinsville|KY|42167
 n358581065|Beech Grove Church|36.9114|-85.7841|||Glasgow|KY
 n358581068|Beech Grove Church|36.9926|-85.6066|||Edmonton|KY
 n358581261|Bellview Church|36.9895|-85.6566|||Edmonton|KY
@@ -265,18 +265,18 @@ n358582745|Branham Grove Church|36.7307|-85.2971|||Burkesville|KY
 n358583546|Cabell Grove United Methodist Church|36.8342|-85.0222|methodist||Monticello|KY
 n358583813|Caney Branch Church|36.6876|-85.2027|||Albany|KY
 n358584107|Casey Fork Church|36.8698|-85.5091|||Burkesville|KY
-n358584226|Cave Spring Church|36.7862|-85.1768|||Albany|KY
+n358584226|Cave Spring Church|36.7862|-85.1768|baptist|Cave Springs Church Spur Rd|Albany|KY|42602|(606) 387-5532
 n358584349|Cedar Grove Church|36.7134|-85.5296|||Tompkinsville|KY
-n358584354|Cedar Grove Church|36.9320|-85.9397|||Glasgow|KY
+n358584354|Cedar Grove Church|36.9320|-85.9397|baptist|300 Cedar Grove Church Rd|Glasgow|KY|42141|(270) 678-4695
 n358584358|Cedar Grove Church|36.9548|-85.2113|||Columbia|KY
-n358584565|Central Grove Church|36.6878|-85.0733|||Albany|KY
+n358584565|Central Grove Church|36.6878|-85.0733|baptist|1881 Central Union Rd|Albany|KY|42602|(606) 387-3256|http://www.centralgrove.com/
 n358584849|Chestnut Grove Church|36.9728|-85.4536|||Columbia|KY
 n358584959|Christian Chapel|36.6901|-85.3575|||Burkesville|KY
 n358585146|Clear Fork Church|36.6751|-85.1255|||Albany|KY
 n358585239|Clover Hill Church|36.7564|-85.5836|||Tompkinsville|KY
 n358585570|Concord Church|36.6698|-85.0905|||Albany|KY
 n358585578|Concord Church|36.8084|-85.9950|||Fountain Run|KY
-n358585589|Concord Church|36.9867|-85.0216|||Jamestown|KY
+n358585589|Concord Church|36.9867|-85.0216||6005 Hwy 1680|Jamestown|KY|42629|(270) 343-4069
 n358585593|Concord Church|36.9991|-85.3096|||Columbia|KY
 n358585860|Corinth Church|36.6484|-85.7080|||Tompkinsville|KY
 n358585869|Corinth Church|36.8309|-85.7203|||Tompkinsville|KY
@@ -288,18 +288,18 @@ n358587488|Dutch Creek Church|36.8362|-85.4527|||Burkesville|KY
 n358587503|Duvall Valley Church|36.7012|-85.0400|||Albany|KY
 n358588274|Fair View Church|36.9481|-85.1622|||Jamestown|KY
 n358588365|Fairview Church|36.7676|-85.1305|||Albany|KY
-n358588369|Fairview Church|36.7840|-85.0013|||Monticello|KY
-n358588772|Five Springs Church|36.7170|-85.1852|||Albany|KY
+n358588369|Fairview Church|36.7840|-85.0013||1747 State Hwy 1009|Monticello|KY|42633
+n358588772|Five Springs Church|36.7170|-85.1852|||Albany|KY|42602|(270) 459-0687
 n358589262|Free Will Church|36.7164|-85.8111|||Tompkinsville|KY
-n358589276|Freedom Church|36.6287|-85.6283|||Tompkinsville|KY
+n358589276|Freedom Church|36.6287|-85.6283|baptist|7501 Celina Rd|Tompkinsville|KY|42167
 n358590270|Grace Union Church|36.9520|-85.5691|||Edmonton|KY
-n358590526|Green Grove Church|36.7367|-85.2302|||Albany|KY
+n358590526|Green Grove Church|36.7367|-85.2302|baptist|2584 State Hwy 1351|Albany|KY|42602|(606) 278-5386
 n358590768|Grider Chapel|36.9292|-85.1927|||Jamestown|KY
 n358590918|Gully Creek Church|36.6651|-85.7364|||Tompkinsville|KY
 n358591395|Harmony Church|36.7153|-85.8100|||Tompkinsville|KY
 n358591549|Harrods Fork Church|36.9902|-85.4133|||Columbia|KY
 n358591705|Hayes Chapel|36.9887|-85.1658|||Jamestown|KY
-n358592137|Hickory College Church|36.9370|-85.7225|||Edmonton|KY
+n358592137|Hickory College Church|36.9370|-85.7225|churchofchrist|4680 Randolph Summer Shade Rd|Edmonton|KY|42166|(270) 428-2791
 n358592145|Hickory Grove Church|36.7058|-85.4488|||Burkesville|KY
 n358592630|Hogard Church|36.9345|-85.3577|||Burkesville|KY
 n358592945|Hopewell Church|36.9634|-85.2766|||Columbia|KY
@@ -308,56 +308,56 @@ n358595212|Lakeview Church|36.8298|-85.0505|||Albany|KY
 n358595280|Lands Chapel|36.7954|-85.1806|||Albany|KY
 n358595529|Lebanon Church|36.7198|-85.9364|||Fountain Run|KY
 n358595599|Lee Chapel|36.6462|-85.1855|||Albany|KY
-n358595849|Liberty Church|36.7634|-85.3473|||Burkesville|KY
+n358595849|Liberty Church|36.7634|-85.3473||15 Liberty Church Rd|Burkesville|KY|42717
 n358595951|Lick Branch Church|36.9516|-85.7711|||Glasgow|KY
-n358596477|Locust Grove Church|36.6317|-85.1400|||Albany|KY
+n358596477|Locust Grove Church|36.6317|-85.1400|baptist||Albany|KY|42602|(931) 397-4236
 n358596525|Locust Hill Church|36.6412|-85.5783|||Tompkinsville|KY
 n358596578|Lone Star Church|36.8898|-85.6211|||Edmonton|KY
-n358597017|Lyons Chapel|36.7198|-85.6552|||Tompkinsville|KY
+n358597017|Lyons Chapel|36.7198|-85.6552|churchofchrist|1831 Center Point Rd|Tompkinsville|KY|42167|(270) 487-8448|http://www.church-of-christ.org/
 n358597277|Maple Grove Church|36.7176|-85.9305|||Fountain Run|KY
 n358597389|Marrowbone Church|36.8423|-85.5550|||Burkesville|KY
 n358597642|Maupin Church|36.6340|-85.0813|||Albany|KY
 n358598383|Midway Church|36.6920|-85.3016|||Burkesville|KY
-n358598695|Missionary Mound Church|36.9364|-85.6316|||Edmonton|KY
-n358598757|Monroe Church|36.7453|-85.6400|||Tompkinsville|KY
+n358598695|Missionary Mound Church|36.9364|-85.6316||3545 Tompkinsville Rd|Edmonton|KY|42129
+n358598757|Monroe Church|36.7453|-85.6400|baptist|330 Meshack Creek Rd|Tompkinsville|KY|42167|(270) 487-0500
 n358599279|Mount Hope Church|36.7673|-85.4825|||Burkesville|KY
 n358599349|Mount Moriah Church|36.9112|-85.6811|||Edmonton|KY
 n358599393|Mount Olive Church|36.6626|-85.7991|||Gamaliel|KY
 n358599479|Mount Pisgah Church|36.7092|-85.3111|||Burkesville|KY
 n358599545|Mount Pleasant Church|36.9052|-85.9177|||Glasgow|KY
 n358599635|Mount Poland Church|36.6609|-85.6458|||Tompkinsville|KY
-n358599684|Mount Union Church|36.7759|-85.1313|||Albany|KY
+n358599684|Mount Union Church|36.7759|-85.1313|||Albany|KY|||http://www.churchfinder.com/churches/ky/albany/mt-union-christian-church
 n358599715|Mount Vernon Church|36.7045|-85.2186|||Albany|KY
-n358599726|Mount Vernon Church|36.9631|-85.1447|||Jamestown|KY
+n358599726|Mount Vernon Church|36.9631|-85.1447|baptist|4597 S Highway 619|Jamestown|KY|42629|(270) 343-5086|https://mtvernonmissionarybaptist.com/
 n358600006|Mud Camp Church|36.7817|-85.5114|||Burkesville|KY
 n358600130|Claywill Church|36.8095|-85.2413|||Burkesville|KY
 n358600336|New Bethel Church|36.6726|-85.2236|||Albany|KY
 n358600404|New Design Church|36.7367|-85.9141|||Fountain Run|KY
 n358600501|New Hope Church|36.7448|-85.1991|||Albany|KY
-n358600575|New Liberty Church|36.6387|-85.8847|||Gamaliel|KY
+n358600575|New Liberty Church|36.6387|-85.8847|baptist|7251 Bugtussle Rd|Gamaliel|KY|42140|(270) 457-4944|http://mtuniongb.com/index.php
 n358600636|New Salem Church|36.7460|-85.8131|||Tompkinsville|KY
 n358600646|Covenant Community Church|36.9914|-85.8616|nondenom|2649 New Salem Road|Glasgow|KY|42141||https://www.covenant-community.com/|Su 10:00-11:30
 n358600695|New Sulphur Church|36.7145|-85.3508|||Burkesville|KY
 n358601109|Oak Grove Church|36.6915|-85.0461|||Albany|KY
 n358601123|Oak Grove Church|36.8312|-85.7600|||Tompkinsville|KY
-n358601133|Oak Grove Church|36.9482|-85.9679|||Glasgow|KY
+n358601133|Oak Grove Church|36.9482|-85.9679|baptist|107 Manor House Rd|Glasgow|KY|42141|(270) 678-1182|http://oakgrovebc.org
 n358601432|Old Berea Church|36.6492|-85.6994|||Tompkinsville|KY
 n358601624|Old Rocky Hill Church|36.6526|-85.8922|||Gamaliel|KY
 n358602027|Palestine Church|36.7390|-85.2447|||Albany|KY
 n358602161|Parrish Chapel|36.8470|-85.3102|||Burkesville|KY
-n358602522|Peolia Church|36.6773|-85.1358|||Albany|KY
+n358602522|Peolia Church|36.6773|-85.1358|||Albany|KY|42602
 n358602723|Philippi Church|36.7831|-85.7428|||Tompkinsville|KY
 n358602848|Pikeville Church|36.6915|-85.1080|||Albany|KY
 n358603263|Pleasant Grove Church|36.9473|-85.6491|||Edmonton|KY
-n358603365|Pleasant Hill Church|36.7882|-85.6429|||Tompkinsville|KY
+n358603365|Pleasant Hill Church|36.7882|-85.6429||6477 Radio Station Rd|Tompkinsville|KY|42167
 n358603372|Pleasant Hill Church|36.8664|-85.9730|||Glasgow|KY
-n358603386|Pleasant Hill Common Church|36.9576|-85.0127|||Jamestown|KY
-n358603390|Pleasant Hill Church|36.9728|-85.7097|||Edmonton|KY
+n358603386|Pleasant Hill Common Church|36.9576|-85.0127|||Jamestown|KY|42629
+n358603390|Pleasant Hill Church|36.9728|-85.7097||1591 Wisdom Rd|Edmonton|KY|42129|(270) 432-4309
 n358603485|Pleasant Point Church|36.8320|-85.9455|||Glasgow|KY
 n358603884|Poplar Grove Church|36.8703|-85.9261|||Glasgow|KY
-n358603911|Poplar Log Church|36.7070|-85.7259|||Tompkinsville|KY
-n358603916|Poplar Log Church|36.8412|-85.8341|||Glasgow|KY
-n358603926|Poplar Spring Church|36.9116|-85.8256|||Glasgow|KY
+n358603911|Poplar Log Church|36.7070|-85.7259|baptist|3000 Poplar Log Church Rd|Tompkinsville|KY|42167
+n358603916|Poplar Log Church|36.8412|-85.8341|churchofchrist|12220 Tompkinsville Rd|Glasgow|KY|42141|(270) 427-4263|http://www.poplarlogchurchofchrist.com
+n358603926|Poplar Spring Church|36.9116|-85.8256||2640 Poplar Spring Rd|Glasgow|KY|42141
 n358604564|Randolph Church|36.9584|-85.7291|||Edmonton|KY
 n358604712|Red Hill Church|36.8337|-85.6591|||Tompkinsville|KY
 n358605315|Rockhouse Church|36.8667|-85.2366|||Burkesville|KY
@@ -369,244 +369,544 @@ n358607176|Sexton Fork Church|36.7142|-85.2794|||Burkesville|KY
 n358607627|Siloan Church|36.9601|-85.8822|||Glasgow|KY
 n358607774|Skaggs Creek Church|36.7928|-85.6844|||Tompkinsville|KY
 n358608012|Smith Chapel|36.7023|-85.0983|||Albany|KY
-n358608162|South Fork Church|36.9698|-85.9716|||Glasgow|KY
+n358608162|South Fork Church|36.9698|-85.9716|baptist|1932 Southfork Rd|Glasgow|KY|42141|(270) 646-0331
 n358608221|Spark Chapel|36.8884|-85.3669|||Burkesville|KY
 n358608237|Spears Chapel|36.6512|-85.3730|||Burkesville|KY
 n358608719|Temple Hill Church|36.7651|-85.5991|||Tompkinsville|KY
 n358608720|Temple Hill Church|36.8978|-85.1491|||Jamestown|KY
 n358608737|Terry Chapel|36.8373|-85.2652|||Burkesville|KY
-n358608913|Tracy Church|36.8001|-85.9728|||Fountain Run|KY
-n358609073|Union Church|36.7533|-85.9531|||Fountain Run|KY
+n358608913|Tracy Church|36.8001|-85.9728|methodist|6897 Austin Tracy Rd|Fountain Run|KY|42123|(270) 773-5460|https://www.joinmychurch.com
+n358609073|Union Church|36.7533|-85.9531|baptist|10681 Austin Tracy Rd|Fountain Run|KY|42133
 n358609074|Union Church|36.9953|-85.2738|||Columbia|KY
 n358609140|United Brethren Church|36.9837|-85.4802|mennonite||Edmonton|KY
-n358609394|Walnut Grove Church|36.7870|-85.0413|||Albany|KY
+n358609394|Walnut Grove Church|36.7870|-85.0413|||Albany|KY|42603|(606) 387-4006
 n358609397|Walnut Grove Church|36.8845|-85.5683|||Edmonton|KY
 n358609681|White Church|36.8084|-85.7391|||Tompkinsville|KY
 n358609700|White Hill Church|36.9339|-85.4461|||Burkesville|KY
 n358609717|White Oak Ridge Church|36.6851|-85.9133|||Fountain Run|KY
-n358609738|Whites Chapel|36.9292|-85.8447|||Glasgow|KY
-n358609903|Winfrey Chapel|36.9373|-85.5750|||Edmonton|KY
+n358609738|Whites Chapel|36.9292|-85.8447|nondenom|1342 Whites Chapel Rd|Glasgow|KY|42141|(270) 678-3237
+n358609903|Winfrey Chapel|36.9373|-85.5750||4253 Cedar Flat Curtis Rd|Edmonton|KY|42129|(270) 432-7124
 n358609950|Wood Church|36.7367|-85.9780|||Fountain Run|KY
 n358609997|Words Chapel|36.8439|-85.7878|||Tompkinsville|KY
 n358614132|Mount Union Number 5 Church|36.9703|-85.8283|||Glasgow|KY
-n358614164|Union Number 2 Church|36.8753|-85.7825|||Glasgow|KY
+n358614164|Union Number 2 Church|36.8753|-85.7825|baptist||Glasgow|KY
 n4709519372|Lovejoy Baptist Church|36.1932|-85.1706|baptist||Monterey|TN
-n5083584282|The Bend Church|36.1503|-85.5023|||Cookeville|TN
-n6193960552|South Carthage Missionary Bapatist Church|36.2413|-85.9538||125 South Davis Street|Carthage|TN|37030
-n6194039857|Carthage Church of God|36.2266|-85.9540|pentecostal|382 Old State Hwy 53|South Carthage|TN|37030
-n6194070677|Carthage Full Gospel Church|36.2499|-85.9531|pentecostal||Carthage|TN
+n5083584282|The Bend Church|36.1503|-85.5023||575B S Jefferson Ave|Cookeville|TN|38501|(931) 559-2363|https://thebend.church/
+n6193960552|South Carthage Missionary Bapatist Church|36.2413|-85.9538|baptist|125 South Davis Street|Carthage|TN|37030|(615) 735-3059
+n6194039857|Carthage Church of God|36.2266|-85.9540|pentecostal|382 Old State Hwy 53|South Carthage|TN|37030|(615) 588-4003|http://www.carthagechurchofgod.com/
+n6194070677|Carthage Full Gospel Church|36.2499|-85.9531|pentecostal|109 1st Ave W|Carthage|TN|37030|(615) 735-3284|http://www.carthagefullgospel.org/
 n832307607|First Church|36.3847|-85.3188|methodist|104 Roberts Street|Livingston|TN|38570|(931) 823-6445|https://www.livingstonfirstchurch.com/
-r7575820|Jamestown Nazarene Church|36.9830|-85.0611|nazarene|South Main Street|Jamestown|KY|42629
-r7811756|Cookeville First Cumberland Presbyterian Church|36.1747|-85.4922|presbyterian|565 East 10th Street|Cookeville|TN|38501
-r8051558|Caney Fork Church|36.1178|-85.4500|||Cookeville|TN
-w1016423294|Church of Christ|36.9809|-85.6122|churchofchrist||Edmonton|KY
-w1016686229|Christ the Healer Catholic Church|36.9890|-85.6488|catholic|1610 West Stockton Street|Edmonton|KY|42129|(270) 432-0686
-w1017442725|Holy Cross Catholic Church|36.7960|-85.3712|catholic|254 Glasgow Road|Burkesville|KY|42717|(606) 387-7251
+o100857358659054|Landmark United Pentecostal|36.9954|-85.9292|pentecostal|513 Grandview Ave|Glasgow|KY|42141|(270) 651-8718
+o102580072355162|Trinity Full Gospel Pentecostal Church South Carthage, Tennessee|36.2565|-85.9620|pentecostal|70 Lebanon Hwy|Carthage|TN|37030
+o105531767155621|Standing Stone Praise and Worship Center|36.4029|-85.4327||115 J Hawk Lane|Livingston|TN|38570
+o106007415267352|Good News Mission|36.3931|-85.3185||829 Hi Tech Dr|Livingston|TN|38570|(931) 823-9320|http://familiesagain.blogspot.com
+o107307891173001|Where God Leads Church|36.2272|-85.4141||4501 Forrest Hill Rd|Cookeville|TN|38506|(931) 537-2020
+o10761361763149|Buckner's Chapel|36.0019|-85.7538||4552 Cookeville Hwy|Smithville|TN|37166
+o109160658209304|Burkesville Church of Christ|36.7871|-85.3732|churchofchrist|417 S Main St|Burkesville|KY|42717|(270) 864-1433|http://burkesvillebaptist.org
+o109719017118953|Ministerio Cristiano Casa De Dios|36.9881|-85.9326||105 Springdale Dr|Glasgow|KY|42141|||||es
+o110509535091169|New Life Community Church|36.5107|-85.9176|nondenom|6851 Highway 52 E|Lafayette|TN|37083|(615) 688-4176|http://www.aboutnewlife.com
+o110510035399685|Cumberland City Church|36.6933|-85.1353||Hwy 558|Albany|KY|42602
+o110672529837351|Mill Creek Baptist Church|36.6766|-85.6879|baptist|1605 Mill Creek Rd|Tompkinsville|KY|42167
+o111390891110044|The Bridge Community Church|36.3556|-85.6597|nondenom|110 W Hull Ave|Gainesboro|TN|38562|(931) 704-2471|https://www.thegainesborobridge.com/
+o111530567560719|Manntown United Methodist Church|36.8777|-85.1601|methodist|223 Swan Pond Rd|Jamestown|KY|42629|(270) 343-4939|http://www.umc.org
+o114000835543257|His Vine Ministries|36.5327|-85.8497||120 Main St|Red Boiling Springs|TN|37150|(772) 209-0200|http://hisvinefreesdachurch.org/
+o115082917050038|Trinity Baptist Church|36.1689|-85.5205|baptist|613 W Broad St|Cookeville|TN|38501|(931) 520-0439|https://www.firstdallas.org/
+o115640167033882|Dripping Springs Independent Missionary Baptist Church|36.0792|-85.2195|baptist|2658 Jr Camp Rd|Monterey|TN|38574
+o117038541301913|North Gordonsville Baptist Church|36.1838|-85.9499|baptist|110 Valley View Ave|Gordonsville|TN|38563|(615) 683-6140
+o117589693465259|Love & Grace Full Gospel Apostolic Church|36.5582|-85.0839|pentecostal|3002 Moodyville Rd|Byrdstown|TN|38549|(931) 864-2010
+o120223487240496|Hilham Baptist Church|36.4016|-85.4167|baptist|2053 Hilham Hwy|Livingston|TN|38570|(931) 403-5929
+o120768786857876|Upper room harvest Church|36.9900|-85.9298||900 Cleveland Ave|Glasgow|KY|42141|(270) 321-3253
+o1208305760704|Poplar Springs Baptist Church, Cookeville, Tn|36.1321|-85.5047|baptist||Cookeville|TN||(931) 854-0006
+o121011780906355|Emory Chapel United Methodist Church|36.9750|-85.3269|methodist|1830 Highway 1952 Rd|Columbia|KY|42728|(270) 378-3183|https://emory-chapel-united-methodist-church-ky.hub.biz/
+o121043158393739|Lee’s Chapel|36.6462|-85.1860||2141 Wolf River Dock Rd|Albany|KY|42602|(606) 387-6030
+o122110108248425|SonLight Church|36.2474|-85.6157||4156 Flynns Creek Rd|Gainesboro|TN|38562|(931) 268-4336|https://www.sonlighttn.church/
+o12264594548060|Albany First Baptist Church|36.6910|-85.1365|baptist|110 W Cumberland St|Albany|KY|42602|(606) 387-5909|http://www.albanyfirst.net/
+o12268164206027|He's Alive Community Church Full Gospel|36.9801|-85.8921|pentecostal|1499 Burkesville Rd|Glasgow|KY|42141|(270) 404-3280
+o12305288356425|Mt. Moriah Church|36.9310|-85.7088||Mt Moriah Rd|Summer Shade|KY|42166
+o123623792806346|Dowelltown Fellowship Church|36.0132|-85.9424||170 Church St|Dowelltown|TN|37059|(615) 536-5758|https://www.umc.org/find-a-church/church/42214
+o123832361195320|The Refuge Community Church|36.1885|-85.0199|nondenom|6853 S York Hwy|Clarkrange|TN|38553|(931) 219-2344|https://youtube.com/@therefugecommunitychurch
+o124288191709979|Bloomington Christian Church|36.5807|-85.1936||1500 Cordell Hull Memorial Dr|Byrdstown|TN|38549|(931) 864-3209|http://www.bloomingtonchristianchurch.org
+o125472566465275|Providence Point Church|36.9776|-85.6116||303 S Main St|Edmonton|KY|42129|(270) 250-2036
+o125594850251847|Mudlick Church of Christ-West|36.7241|-85.8654|churchofchrist|7239 Mud Lick Flippin Rd|Tompkinsville|KY|42167|(270) 670-7685
+o126359881195159|Liberty Worship Center|36.2698|-85.3780||147 Rickman Community Center Rd # R|Rickman|TN|38580|(931) 498-5575|http://libertyworship.center
+o126620641660179|Cookeville Aglow Lighthouse|36.1630|-85.5006||18 N Madison Ave|Cookeville|TN|38501|(931) 261-9752|https://www.aglow.org/about-us
+o127276424568520|Rock Castle Emmanuel Church|36.0364|-85.6754||9557 Goff Ridge Rd|Baxter|TN|38544|(931) 858-5841|http://linktr.ee/rockcastlechurch
+o128227941225708|Maxwell Chapel Church of God|36.4031|-85.4725|pentecostal|3228 Hilham Hwy|Hilham|TN|38568|(931) 823-4562|https://tnchog.com
+o1303286002902|Byrdstown First United Methodist Church|36.5600|-85.1664|methodist|1249 Livingston Hwy|Byrdstown|TN|38549|(931) 864-7372|http://www.umc.org
+o130512037766628|Melson Ridge United Baptist Church|36.9450|-85.2451|baptist|3082 Melson Ridge Rd|Columbia|KY|42728
+o131316647454259|Gordonsville United Methodist Church|36.1723|-85.9283|methodist|118 Main St E|Gordonsville|TN|38563|(615) 683-6987
+o131495750294282|Lakeview Baptist Church - Monterey, TN|36.1654|-85.1915|baptist|300 Panther Rock Ln|Monterey|TN|38574|(931) 267-0413
+o133184471151749|Willette Christian Church|36.4413|-85.8468||2034 Willette Rd|Red Boiling Springs|TN|37150|(615) 699-5522
+o133861935662654|First Baptist Church|36.9882|-85.9138|baptist|611 S Lewis St|Glasgow|KY|42141|(270) 297-0946|http://fbctyler.org
+o134265633634770|Hilham Church of God|36.3868|-85.4405|pentecostal|694 Old Union Rd|Hilham|TN|38568|(931) 823-3830
+o135504481297764|Faith Presbyterian Church Opc|36.1176|-85.5598|presbyterian|2730 New London Dr|Cookeville|TN|38506|(931) 432-5863|http://www.faith-opc.org
+o136341676123579|Grace Church|36.1459|-85.5229|baptist|833 S Willow Ave|Cookeville|TN|38501|(931) 526-8418|http://www.gracechurchcookeville.com/
+o136889684583518|Martin's Chapel|36.5120|-85.3176||2630 Willow Grove Hwy|Allons|TN|38541|(931) 823-4628
+o136982991936401|First Free Will Baptist Church|36.9664|-85.9370|baptist|656 Pritchardsville Rd|Glasgow|KY|42141|(270) 651-8085|http://firstfreewillbaptist.org/
+o13705940061696|Whitleyville Church of Christ|36.4449|-85.6720|churchofchrist|3195 Jennings Creek Hwy|Whitleyville|TN|38588
+o137358756935605|Living Water Ministries Church of God|36.1727|-85.9489|pentecostal|15 New Middleton Hwy|Gordonsville|TN|38563|(615) 683-8387|https://lwmgordonsville.com/
+o139154352882711|Chestnut Mound Emmanuel Apostolic Church|36.1887|-85.8109|pentecostal|1063 Cookeville Hwy|Buffalo Valley|TN|38548|(615) 489-6503
+o139372667242361|Christian Chapel Church of Christ|36.6905|-85.3581|churchofchrist|2082 Sulphur Creek Rd|Burkesville|KY|42717|(270) 589-4820
+o139426924670286|Gordonsville Church of Christ|36.1712|-85.9239|churchofchrist|106 Lisa Dr|Gordonsville|TN|38563|(615) 683-6212|https://www.church-of-christ.org
+o139978373984360|Edmonton United Methodist Church|36.9778|-85.6119|methodist|302 S Main St|Edmonton|KY|42129|(270) 432-4142|http://www.umc.org
+o143299963768031|Burkesville Methodist Church|36.7891|-85.3717|methodist|126 S Main St|Burkesville|KY|42717|(270) 864-3118
+o144057634584731|Fairview Separate Baptist Church|36.9533|-85.1613|baptist||Jamestown|KY|42629|(270) 343-2775
+o144875986633436|The Vine Community Church|36.1472|-85.2677|nondenom|115 E Commercial Ave|Monterey|TN|38574|(931) 808-5645
+o145776150178749|Shiloh Church of Christ|36.2471|-85.5940|churchofchrist|837 P Brewington Rd|Cookeville|TN|38501|(931) 526-8593|https://shilohchurchofchrist.podbean.com/
+o147820787272332|Indian Creek Baptist Church, Flippin, Ky.|36.6400|-85.7934|baptist|1341J Loyd Rd|Gamaliel|KY|42140|(270) 434-4838
+o147928670069572|Calvary Chapel Cookeville|36.1548|-85.6399|nondenom|339 Broad St Ste A|Baxter|TN|38544|(931) 201-9887|http://www.calvarycookeville.org/
+o148631944158685|Legacy Family Church|36.2696|-85.3781||147 Rickman Community Center Rd|Rickman|TN|38580|(931) 498-9898
+o152497823542839|Liberty Church of Christ|36.2753|-85.7574|churchofchrist|5363 Granville Hwy|Granville|TN|38564|(931) 653-4324
+o152827256616668|Union Hill Cumberland Presbyterian Church|36.1334|-85.9967|presbyterian|235 Sykes Rd|Sykes|TN|38547|(615) 683-8327
+o154224926818152|Pilgrim Christian Fellowship|36.1819|-85.1452||3068 Muddy Pond Rd|Monterey|TN|38574|(931) 544-3743|https://pilgrim-christian-fellowhip.hub.biz/
+o155905786158732|Church of God Prophecy|36.1442|-85.2681|pentecostal|310 S Elm St|Monterey|TN|38574
+o157038328735842|Cedar Hill Church|36.6656|-85.2161||212 Cedar Hill Rd|Albany|KY|42602|(606) 688-1687
+o157167816459606|Tompkinsville First United Methodist Church|36.7010|-85.6915|methodist|116 E 3rd St|Tompkinsville|KY|42167|(270) 487-6216
+o157231333433776|Albany United Methodist Church|36.6909|-85.1329|methodist|304 E Cumberland St|Albany|KY|42602|(606) 387-6285|http://albanyumc.com
+o157789894785822|Breakthrough Ministries Edmonton, KY|36.9446|-85.6506||1270 Pleasant Grove Church Rd|Edmonton|KY|42129|(270) 634-4720|https://give.tithe.ly/
+o158138418324685|Bethlehem Church|36.7616|-85.8079||2848 Bethlehem Church Rd|Mt Hermon|KY|42157|(270) 385-0001|http://bethlehemchurchky.com/
+o159617938533397|Wright's Chapel Cookeville|36.1669|-85.5196|||Cookeville|TN
+o160358932126111|Upper Room Harvest Church|36.9405|-85.8153||589 Vernon School Rd|Glasgow|KY|42141|(270) 678-4471
+o160576543386375|Hardy's Chapel Free Will Baptist Church|36.3161|-85.4422|baptist|2416 Standing Stone Hwy|Cookeville|TN|38506
+o160725226301441|The Refuge Church|36.3365|-85.3263||414 Bilbrey Rd|Rickman|TN|38580
+o161127395507583|Mineral Springs Freewill Baptist Church|36.1584|-85.1958|baptist|3932 Berryfield Rd|Monterey|TN|38574
+o16168378359404|The Bridge Community Church|36.3833|-85.3237|nondenom|118 W Court Sq|Livingston|TN|38570||http://www.thebridgelivingston.org
+o163263254470034|127 North Baptist Church|36.0628|-85.0620|baptist|74 Legion Rd|Crossville|TN|38571|(931) 337-7228
+o168807641881161|Lilys Chapel|36.1215|-85.6268||2305 Baxter Rd|Baxter|TN|38544|(931) 260-6231
+o168907889960345|Hope Church|36.1915|-85.4519||205 W Wall St|Algood|TN|38506|(931) 537-9830|https://hopechurchalgood.com/
+o169319718059522|Monterey Mission Center|36.1512|-85.2586||315 Peter Ave|Monterey|TN|38574|(931) 265-0327|http://www.hopeinchristfellowship.com/mmc/
+o169368448056724|Providence United Methodist Church|36.8484|-85.3346|methodist|1100 Bakerton Ferry Rd|Burkesville|KY|42717|(270) 433-5833
+o169407116789067|Gladdice Missionary Baptist Church|36.3481|-85.8061|baptist|120 Salt Lick Creek Rd|Pleasant Shade|TN|37145
+o169556028575793|Caney Branch United Baptist Church|36.7426|-85.1723|baptist|696 KY Highway 639 S|Albany|KY|42602
+o174017610593263|Burkesville United Pentecostal Church|36.7960|-85.2799|pentecostal|9769 Smith Grove Rd|Burkesville|KY|42717|(270) 433-6195
+o175817134855822|Richmond Chapel Church of Christ|36.3566|-85.7818|churchofchrist|2343 Gladdice Hwy|Gainesboro|TN|38562
+o177052215362272|Life Church Livingston|36.3645|-85.3421||1634 Cookeville Hwy|Livingston|TN|38570|(931) 823-4772|https://livelifechurch.churchcenter.com/registrations/events/campus/21244
+o177266002781781|Southside Baptist Church|36.9698|-85.9444|baptist|2727 Scottsville Rd|Glasgow|KY|42141|(270) 678-6342|http://www.southsideglasgow.org/
+o178018774016924|Edmonton Worship Center|36.9825|-85.6230|baptist|107 Baker St|Edmonton|KY|42129|(270) 432-7283|http://edmontonworshipcenter.com/
+o178040795967191|Breeding Church|36.9589|-85.4343||608 Breeding Loop|Breeding|KY|42715||http://www.breedingunitedmethodistchurch.com/
+o178117034048299|Lighthouse Temple Church|36.7575|-85.0010||perdue rd|Monticello|KY|42603
+o178980313322409|Flippin Church of Christ|36.7171|-85.8717|churchofchrist|300 Flippin Lamb Rd|Tompkinsville|KY|42167|(270) 434-4949|http://www.church-of-christ.org/
+o17952550284931|Foothills Community Church|36.7098|-85.1733|nondenom|2084 Burkesville Rd|Albany|KY|42602|(606) 387-0019|http://www.foothillscommunitychurchky.com
+o180015585387952|Bible Baptist Church|36.2675|-85.3724|baptist|3515 Rickman Rd|Rickman|TN|38580|(931) 498-2898|http://www.bbcrickman.com/
+o181622466459759|Buckner Freewill Baptist|36.1524|-85.7129|baptist|12905 Indian Creek Rd|Baxter|TN|38544|(931) 858-0233
+o183197167403397|Dodson Branch Southern Baptist Church|36.3105|-85.5326|baptist|16095 Dodson Branch Hwy|Cookeville|TN|38501|(931) 268-0334|https://www.sbc.net/
+o18454174080540|New Hope Baptist Church|36.3573|-85.6574|baptist|311 N Murray St|Gainesboro|TN|38562|(931) 268-3554|https://www.newhopegainesboro.org/
+o184591940008311|Unity Church of the Cumberlands|36.1740|-85.5000||271 E 9th St|Cookeville|TN|38501|(931) 520-1017|http://www.unitycookeville.org/
+o188651181963302|Pilgrim Baptist Church|36.1955|-85.4529|baptist|170 4th Ave|Cookeville|TN|38506|(931) 219-2224|https://www.facebook.com/DiscipledVeteranPBC/
+o189356546630217|Fellowship Baptist Church|36.5177|-85.3221|baptist|2810 Willow Grove Hwy|Allons|TN|38541|(931) 823-4552|https://www.youtube.com/@AllonsFellowshipBaptistChurch/streams
+o190315622359823|Refuge Church of Christ|36.9185|-85.7873|churchofchrist|9051 Burkesville Rd|Eighty Eight|KY|42130|(270) 678-4366|http://www.church-of-christ.org/
+o190784728666687|Mt. Olive Missionary Baptist Church Carthage|36.2509|-85.9500|baptist|210 Second Ave E|Carthage|TN|37030|(615) 735-3435
+o191574969017345|Restoration House|36.1496|-85.4678||1590 E Spring St Ste C|Cookeville|TN|38506|(931) 754-1198|https://rhopc.org/giving/
+o191699790447480|Albany Independent Baptist Church|36.6995|-85.1594|baptist|80 Copeland Ave|Albany|KY|42602|(606) 387-8796
+o192329575300896|Old Antioch Community Church|36.4172|-85.5416|nondenom|1850 Old Antioch Rd|Gainesboro|TN|38562|(931) 268-2545|https://old-antioch-community-church.hub.biz/
+o192417593307494|Carthage Church of the Nazarene|36.2588|-85.9470|nazarene|501 Carmack Ave|Carthage|TN|37030|(336) 437-7419|http://nazarene.org
+o193439503348945|Allons Church of Christ|36.4585|-85.3579|churchofchrist|3154 Celina Hwy|Allons|TN|38541|(931) 267-0060|https://allonschurchofchrist.com/
+o194312998373075|Gordonsville Church Of The Nazarene|36.1718|-85.9195|nazarene|168 E Main St|Gordonsville|TN|38563|(615) 683-8427|http://www.gordonsvillenazarene.com/
+o194823375356075|Vinebranch Community Church|36.1905|-85.4813|nondenom|2299 Summerfield Rd|Cookeville|TN|38506||http://www.vinebranchcommunity.com
+o195682388106776|Shiloh Church|36.3308|-85.3849||1075 Hardys Chapel Rd|Livingston|TN|38570
+o196147392071761|West End Church of Christ Silver Point|36.0572|-85.7406|churchofchrist||Smithville|TN
+o196343430023522|Milltown Baptist Church Ministries|36.7004|-85.6978|baptist|251 Madison St|Tompkinsville|KY|42167|(270) 487-9393
+o196371874443547|Double Springs Presbyterian Church|36.1699|-85.5975|presbyterian|4405 College St|Cookeville|TN|38501
+o197958038381488|Mt Pisgah United Baptist Church|36.7440|-85.3183|baptist|Modoc Rd|Kettle|KY|42717
+o198380708040713|Oak Grove Baptist Church|36.8309|-85.7541|baptist|9699 Sulphur Lick Rd|Summer Shade|KY|42166
+o198644886794481|Cumberland Cove Baptist Church|36.0863|-85.2254|baptist|16966 US-70N|Monterey|TN|38574|(931) 210-0360|http://davenportteachingministries.com/
+o199233401646755|Kidside|36.1748|-85.5004||252 E 9th St|Cookeville|TN|38501|(931) 526-2661|http://www.collegeside.org/kidside
+o199485702167079|Seminary United Methodist Church|36.7805|-85.2374|methodist|64 Seminary Church Rd|Burkesville|KY|42717
+o19961224863632|Indian Creek Baptist Church|36.7114|-85.8688|baptist|1341J Loyd Rd|Gamaliel|KY|42140|(270) 434-4838
+o200006282613553|Edmonton Baptist Church|36.9772|-85.6154|baptist|208 Dunham St|Edmonton|KY|42129|(270) 432-5872|http://www.edmontonbaptistchurch.com/
+o200157828902736|Valley View Baptist Church|36.0089|-85.3790|baptist|224 Board Valley Rd|Sparta|TN|38583|(931) 739-2240
+o202908873218288|Davidson Chapel Church of Christ|36.2453|-85.7038|churchofchrist|160 Davidson Chapel Ln|Bloomington Springs|TN|38545|(931) 653-4481
+o203742053589009|Pleasant Ridge Church|36.2341|-85.3742||155 Thorne Ln|Cookeville|TN|38506
+o203981688728209|First Church of the Nazarene|36.9930|-85.9051|nazarene|600 E Main St|Glasgow|KY|42141|(270) 651-3471|http://gfnaz.com/
+o205127980235062|Fountain Run First Baptist Church|36.7212|-85.9679|baptist|185 Main St|Fountain Run|KY|42133|(270) 434-4206|https://www.fountainrunfirstbaptist.com/
+o207826617010471|Grider Memorial Baptist Church|36.9955|-85.9271|baptist|409 Grandview Ave|Glasgow|KY|42141|(270) 678-2558
+o211230682964992|Faith Hope Love Worship Center|36.9983|-85.9398||858 Grandview Ave|Glasgow|KY|42141|(270) 595-3869
+o211527611613403|Wind of Pentecost Apostolic Church|36.2293|-85.9652|pentecostal|31 Landfill Ln|Brush Creek|TN|38547|(615) 603-6997|http://www.windofpentecost.com
+o211734211284430|Temple Hill Baptist Church|36.8893|-85.8519|baptist|8427 Tompkinsville Rd|Glasgow|KY|42141|(270) 427-3126|http://www.templehillbc.com/
+o212934796480220|Gethsemane Baptist Church|36.9377|-85.8789|baptist|4505 Tompkinsville Rd|Glasgow|KY|42141|(270) 678-5460|http://gethsemanebaptistchurch.net/
+o213386331499061|CBB.Church|36.5502|-85.5062||205 W Lake Ave|Celina|TN|38551|(931) 243-5059|http://cbb.church/
+o214273539143355|CampGround Church Red Boiling Springs|36.6110|-85.7212||Clementsville Road|Red Boiling Springs|TN|37150|(931) 397-5250
+o214746075926579|Calvary Christian Church|36.1444|-85.4227||4801 Poplar Grove Rd|Cookeville|TN|38506|(931) 528-0047|http://calvarychristianchurch.com/
+o215586129973088|South Edmonton church of Christ|36.9710|-85.6091|churchofchrist|614 S Main St|Edmonton|KY|42129|(270) 432-5923|http://southedmontoncoc.blogspot.com/
+o215678930297411|Northeast Church of Christ|36.1567|-85.4687|churchofchrist|450 Grandview Dr|Cookeville|TN|38506|(931) 526-2535|http://www.necoc.net/
+o216624611604519|Bethlehem Baptist Church|36.0695|-85.0539|baptist|626 Potato Farm Rd|Crossville|TN|38571|(931) 456-0239|https://www.youtube.com/@BethlehemCrossville
+o217086829568567|Christian Community Church|36.3616|-85.3355|nondenom|366 Rickman Rd|Livingston|TN|38570
+o217975290159133|Edmonton New Beginnings Church of God|36.9807|-85.6127|pentecostal|207 N Main St|Edmonton|KY|42129|(270) 590-3762
+o219086452360387|Agape Worship Center|36.3531|-85.3270||882 County House Rd|Livingston|TN|38570|(931) 823-7170|https://www.agapelivingston.org/
+o219482195043110|Twinlakes Grace Fellowship Church|36.6808|-85.1160||812 George Sloan Rd|Albany|KY|42602|(606) 387-0251|https://www.youtube.com/@TLGFCAlbanyKy
+o21976045817783|Creston Pentecostal Church|36.0088|-85.0751|pentecostal|1090 Creston Rd|Crossville|TN|38571|(931) 456-4930|http://www.crestonpentecostal.com/
+o220006181842826|Cross Creek Church|36.9702|-85.0459||500 Lily Creek Resort Rd|Jamestown|KY|42629|(270) 343-3272
+o221832727968124|Golden Mountain Ministries|36.0003|-85.4603||1950 Stewart Rd|Sparta|TN|38583|(931) 738-3291|http://www.goldenmountainpark.com
+o223079055505183|Stony Point Baptist Church|36.7514|-85.0814|baptist|State Hwy 350 Spur|Albany|KY|42602|(606) 387-6289
+o223472587704060|Willette Church of Christ|36.4406|-85.8552|churchofchrist|1586 Willette Rd|Red Boiling Springs|TN|37150|(615) 699-2251|http://www.willettecoc.com/
+o225269262377103|House of Faith Church|36.3866|-85.3302||412 Elm St|Livingston|TN|38570|(931) 823-1690
+o225296690827|PG Fellowship|36.1803|-85.7478||14150 Nashville Hwy|Buffalo Valley|TN|38548|(931) 476-1167|http://www.PGFellowship.com/
+o226201391861660|Poplar Springs Church|36.3357|-85.4850|baptist|111 Mack Ray Ln|Cookeville|TN|38506|(931) 854-0006
+o227864697457457|Faith Fellowship|36.1622|-85.5199||551 Maxwell St|Cookeville|TN|38501|(931) 267-7458|http://www.faithcookeville.org/
+o22865839007713|Poplar Grove Baptist Church|36.1360|-85.4271|baptist|4365 Rocky Point Rd|Cookeville|TN|38506|(931) 526-9355|http://www.poplargrove.church/
+o229780420420340|Lakeview Church of Christ|36.3675|-85.6540|churchofchrist|700 N Murray St|Gainesboro|TN|38562
+o230687157254663|Livingston church of Christ|36.3832|-85.3206|churchofchrist|215 E Main St|Livingston|TN|38570|(931) 823-1441|https://www.youtube.com/@livingstonchurchofchrist3080/playlists
+o232151547469185|Sulphur Ridge Church Of Christ|36.7120|-85.5872|churchofchrist|5800 Center Point Rd|Tompkinsville|KY|42167|(270) 487-5604
+o232435174269812|Drapers Cross Roads church of Christ|36.5123|-85.9061|churchofchrist|8612 Red Boiling Springs Rd|Lafayette|TN|37083
+o233376462807761|Jamestown KY Seventh-day Adventist Church|36.9245|-85.1052|adventist|100 Freedom Church Rd|Jamestown|KY|42629|(270) 343-2220|https://www.adventist.org/
+o233567695682958|Faith Family Church|36.0180|-85.5062||0verpass Rd|Sparta|TN|38583|(931) 235-8077
+o233802941114437|SonLight Church|36.3597|-85.6547||4156 Flynns Creek Road|Gainesboro|TN|38562|(931) 268-4336|https://www.sonlighttn.church/
+o234076576716772|Highland Hills Community Church|36.9934|-85.9120|nondenom|302 S Broadway St|Glasgow|KY|42141|(270) 361-5117|http://www.highlandhillschurch.com/
+o234780637937010|Clearfork Baptist Church|36.6751|-85.1255|baptist|427 Clear Fork Rd|Albany|KY|42602|(606) 387-5679
+o234982182692459|Plateau Baptist Church|36.0542|-85.1410|baptist|6061 Plateau Rd|Crossville|TN|38571|(931) 309-5451
+o235566827921758|Breakthrough Church|36.1539|-85.4765||480 S Old Kentucky Rd|Cookeville|TN|38501|(931) 559-3173|http://www.findbreakthrough.com/
+o236341628179500|Cornerstone Baptist Church|36.2767|-85.9786|baptist|7 Cornerstone Ln|Carthage|TN|37030|(615) 735-2850|http://www.sowingtheseedministries.com
+o237028402374305|Community Full Gospel Church|36.8298|-85.0607|pentecostal|HWY 558|Cumberland City|KY|42602
+o237996642105055|I AM Worship Church|36.2458|-85.3933||4483 Cookeville Hwy|Cookeville|TN|38506|(931) 498-1426|http://iamworship.church/
+o24017523279860|Rock Valley Church of Christ|36.6818|-85.6579|churchofchrist|2549 Capp Harlan Rd|Tompkinsville|KY|42167
+o240649317342495|Sulphur Ridge Church of Christ, Tompkinsville, KY|36.6811|-85.7061|churchofchrist|5800 Center Point Rd|Tompkinsville|KY|42167|(270) 407-9339
+o240827431546285|First Baptist Church Tompkinsville, Ky|36.7010|-85.6910|baptist|302 N Magnolia St|Tompkinsville|KY|42167|(270) 487-6538|https://fbctompkinsville.com/
+o240993177568810|First United Pentecostal Church|36.3639|-85.3357|pentecostal|335 Rickman Rd|Livingston|TN|38570|(931) 823-2917|http://www.upci.org
+o241297308024432|Grace Baptist Church Alpine|36.3968|-85.2082|baptist|1660 Dogwalk Rd|Alpine|TN|38543|(931) 823-4573|http://www.gracebaptistalpine.com
+o241366153751043|McCoinsville church of Christ|36.3139|-85.6349|churchofchrist|2590 McCoinsville Rd|Gainesboro|TN|38562|(931) 268-7160|http://mccoinsvillechurchofchrist.com
+o244110969041801|First Christian Church|36.7908|-85.3702|disciples|101 N Main St|Burkesville|KY|42717|(270) 864-4335|http://disciples.org
+o244315832214935|Night Light House of Prayer|36.1484|-85.2689|||Monterey|TN||(931) 839-2720|http://ronniepierce.org/
+o244822707234741|Family Worship Center|36.1647|-85.9033|pentecostal|207 Lancaster Hwy|Hickman|TN|38567|(615) 683-8886
+o245083182362035|Revival Fire Ministry|36.1896|-85.4747||1225 Shag Rag Rd|Cookeville|TN|38506|(931) 372-0810|http://www.revivalfirewm.com
+o246055109421817|Yeshua's Sabbath Church|36.0184|-85.5059||4199 Roberts Matthews Hwy|Sparta|TN|38583|(931) 314-7214|http://yeshuassabbathchurch.com/
+o246089366391619|Smith Chapel Church Red Boiling Springs|36.3905|-85.6596||Bennett Hill Rd at Whitley Hollow Rd|Red Boiling Springs|TN|37150|(615) 666-8977
+o247015227719364|Siloam Baptist Church|36.9600|-85.8822|baptist|517 Siloam Rd|Glasgow|KY|42141|(270) 678-2817|http://www.siloambaptist.com
+o247316585681211|Lawrence Chapel Church of God of Prophecy|36.0790|-85.0932|pentecostal|2022 Plateau Rd|Crossville|TN|38571|(931) 484-6060|http://lawrencechapel.org
+o247516083393591|Kainos Church|36.1686|-85.5058||402 N Walnut Ave|Cookeville|TN|38501|(931) 264-4588|https://linktr.ee/kainos.church
+o248497516264878|Monterey Apostolic Church|36.1574|-85.2547|pentecostal|1109 Buckner Rd|Monterey|TN|38574|(931) 839-8416|http://montereyapostolics.com/
+o250921893268721|Iglesia Evangelica Cristo La Vida Eterna|36.1480|-85.4584||Google live street view|Cookeville|TN|38506|(931) 252-7887||||es
+o251613362434852|Cookeville church of Christ|36.1844|-85.5070|churchofchrist|1810 N Dixie Ave|Cookeville|TN|38501||https://www.youtube.com/@cookevillecoc
+o252028951392482|Morrison Creek Church of Christ|36.3179|-85.6031|churchofchrist|Morrison Creek Rd|Dodson Branch|TN|38562
+o2538985728951|Columbia Hill Baptist Church|36.1442|-85.2622|baptist|1226 Columbia Hill Rd|Monterey|TN|38574|(931) 445-3066|https://columbia-hill-baptist-church.hub.biz/
+o254723545268352|First United Methodist Church|36.9924|-85.9138|methodist|500 S Green St|Glasgow|KY|42141|(270) 651-3445|https://www.glasgowfirstumc.com/
+o254984061113813|New Beginning Assembly of God|36.1775|-85.5664|pentecostal|2193 W Broad St|Cookeville|TN|38501|(931) 528-1371|http://www.newbeginningassembly.com/
+o255828509779942|First Assembly of God|36.3871|-85.3272|pentecostal|311 W 2nd St|Livingston|TN|38570|(931) 823-1483|https://indianolafirst.com
+o255953388670757|Iglesia Rios De Agua Viva|36.1821|-85.5039||1530 Woodland Ave|Cookeville|TN|38501|||||es
+o256475627220414|Kingdom Builders Ministries|36.2608|-85.3763||1184 Burgess Falls Rd|Sparta|TN|38583|(423) 305-2672|https://donate.stripe.com/fZe3dQ258agPciQ144
+o257673312145842|Gainesboro Church of Christ|36.3543|-85.6572|churchofchrist|313 S Murray St|Gainesboro|TN|38562|(931) 268-9828|https://www.youtube.com/@gainesborochurchofchrist7010/streams
+o258175315384965|New Life Community Church|36.3866|-85.4417|nondenom|616 Standing Stone Hwy|Hilham|TN|38568
+o259886655956527|Byrdstown Community Church|36.5689|-85.1292|nondenom|105 S Main St|Byrdstown|TN|38549
+o25995451723088|Providence Baptist Church|36.1325|-85.5360|baptist|502 Gould Dr Suite B|Cookeville|TN|38506|(931) 525-6469
+o260415232847533|Germany Church of Christ|36.6544|-85.6293|churchofchrist|5217 Celina Rd|Tompkinsville|KY|42151|(270) 487-0767|http://www.church-of-christ.org/
+o262042002787014|Centerpoint Church of the Nazarene|36.7847|-85.3736|nazarene|140 Short St|Burkesville|KY|42717|(270) 634-3202|http://kynaz.com/project_category/wolf-creek
+o262509429627475|Kingdom Hill Church Of Christ|36.6971|-85.7014|churchofchrist|522 Cemetery Rd|Tompkinsville|KY|42167
+o263448365845914|Pleasant Ridge United Methodist Church|36.3427|-85.3152|methodist|106 Cullom Lands Ln|Livingston|TN|38570|(931) 498-3611|http://www.umc.org
+o263547518857104|The River Ministries|36.9900|-85.9299||900 Cleveland Ave|Glasgow|KY|42141|(270) 590-4273|http://www.theriverky.com
+o266423041882550|The church of Christ at Center Grove|36.2613|-85.6121|churchofchrist|3857 S Grundy Quarles Hwy|Gainesboro|TN|38562|(931) 858-7460|https://www.centergrovecoc.com/
+o267535645194531|Calvary Bible Church|36.5661|-85.1110|nondenom|1701 Moodyville Rd|Byrdstown|TN|38549|(931) 864-3369|http://cbcneenah.org/
+o268846006556667|Faith Revivial Center|36.1165|-85.5064|||Cookeville|TN
+o269192907833592|Cummins Mill Baptist Church|36.2573|-85.5402|baptist|2153 Cummins Mill Rd|Cookeville|TN|38501|(931) 858-7179|http://churchsearch.tnbaptist.org/church/190054648/cummins-mill-baptist-church
+o269597478420326|First Baptist Church|36.5125|-85.8606|baptist|445 Carthage Rd|Red Boiling Springs|TN|37150|(615) 699-2210
+o270499796271168|Beaty Swamp Community Church|36.4518|-85.2122|nondenom|158 Beaty Swamp Rd|Monroe|TN|38573|(931) 823-2831|http://www.churchangel.com/church/Beaty-Swamp-Community-Church-275042.htm
+o272935790034911|New Zion Baptist Church|36.1945|-85.6187|baptist|5645 Martin Creek Rd|Bloomington Springs|TN|38545
+o272980268138635|Gamaliel United Methodist Church|36.6403|-85.7894|methodist|405 E Main St|Gamaliel|KY|42140|(270) 427-6366|https://give.tithe.ly/
+o273604693564363|Paran Church|36.2459|-85.4115||3812 W Paron Rd|Cookeville|TN|38506|(931) 498-3379
+o274156080968486|Calvary Baptist Church|36.0215|-85.5065|baptist|4417 Roberts Matthews Hwy|Sparta|TN|38583|(931) 738-5260|http://www.calvarybaptist.org
+o274345088840725|Central City Church|36.1373|-85.4989||400 Dubois Rd Ste A19|Cookeville|TN|38501|(931) 201-9318|http://cookevillecentral.com/
+o277845744638749|Vincent Ministry|36.0032|-85.8000||1857 Coconut Ridge Rd|Smithville|TN|37166|(931) 259-7726|http://Www.vincentministry.weebly.com/
+o278066257251541|Livingston Church|36.4045|-85.3177||505 Airport Rd|Livingston|TN|38570|(931) 303-3856
+o279774442492452|Crossroads Community Church|36.1682|-85.6340|nondenom|6950 Nashville Hwy|Baxter|TN|38544|(931) 858-5433|http://www.baxtercrossroads.com/
+o280737637395042|Baxter Crossroads Church of God|36.1692|-85.6295|pentecostal|1330 Dunavin Dr|Baxter|TN|38544|(931) 858-4480
+o281438770738458|Monroe Christian Church|36.4370|-85.2418||608 Big Springs Rd|Monroe|TN|38573|(931) 823-4279|http://www.monroechristianchurch.com
+o29643018687511|First Christian Church|36.5740|-85.1293|disciples|310 N Main St|Byrdstown|TN|38549|(931) 864-3557|https://firstchristianbyrdstown.org/
+o30946579664351|Abundant Harvest Worship Center|36.2583|-85.9806||178 Lebanon Hwy|South Carthage|TN|37030|(615) 588-1058
+o31241463846423|Twinton Community Church|36.2855|-85.1290|nondenom|3380 Wilder Hwy|Crawford|TN|38554
+o32179279837640|Williams Chapel Church|36.5822|-85.0666||3930 Osco Williams Rd|Pall Mall|TN|38577|(931) 864-7941|http://williamschapelchurch.org/
+o36570317831723|Broad Street Church of Christ|36.1633|-85.5158|churchofchrist||Cookeville|TN
+o37754118715524|Cumberland Baptist Church|36.9889|-85.0527|baptist|627 E Cumberland Ave|Jamestown|KY|42629|(270) 343-3738|https://www.cumberlandbaptist.church/
+o38217932650902|Oak Hill Church|36.2719|-85.3376||1073 Oak Hill Rd|Rickman|TN|38580|(931) 498-3301
+o39503871130326|Church of Pentecost|36.2665|-85.3923|pentecostal|4012 Cookeville Hwy|Cookeville|TN|38580|(931) 252-6781
+o41516832914374|Creelsboro Christian Church|36.8823|-85.1894||4305 KY-379|Jamestown|KY|42629|(270) 343-4890
+o4246618334491|First Baptist Church|36.1474|-85.2662|baptist|106 N Chestnut St|Monterey|TN|38574|(931) 839-2971|http://www.montereyfbc.net/
+o43438866062851|Dudney's Hill Church of Christ|36.3320|-85.6280|churchofchrist|247 Dudney Hill Ln|Gainesboro|TN|38562
+o44803256257978|Temperance Hall Pentecostal Church|36.0829|-85.8997|pentecostal|216 Hayes Ridge Rd|Liberty|TN|37095|(615) 735-7168
+o45373997227588|Bradley Drive Church of Christ|36.1825|-85.4926|churchofchrist|650 Bradley Dr|Cookeville|TN|38501
+o46004974564816|Iglesia Vida Nueva|36.6999|-85.6913||201 Crawford St|Tompkinsville|KY|42167|||||es
+o47484716171356|Hurricane Church of Christ|36.4226|-85.6389|churchofchrist|North Grundy Quarles Highway|Gainesboro|TN|38562|(931) 268-3547
+o48135322087051|Carthage Connection Church|36.2518|-85.9527||215 Main St N|Carthage|TN|37030
+o48684232724486|Redeeming Love Church Inc|36.6394|-85.7967||341 W Main St|Gamaliel|KY|42140|(270) 457-4850|http://www.redeeminglovechurch.com
+o48874602360447|Parker Community Church|36.5892|-85.1004|nondenom|1447 Parker Rd|Pall Mall|TN|38577|(606) 688-7199
+o48881732103215|Cristo Rey, Iglesia Católica|36.6921|-85.6809||1000 Celina Rd|Tompkinsville|KY|42167|(270) 407-9765||||es
+o49716138585859|Living Hope Church|36.4438|-85.3455||435 Celina Hwy|Allons|TN|38541
+o50412874874133|BattleFront Ministries,USA|36.1494|-85.5770||2121 Event Ctr Dr|Cookeville|TN|38501|(931) 607-0463|https://linktr.ee/BattleFrontRadio
+o50647396745366|Kempville Chapel Old Time Methodist Church|36.3460|-85.8607|methodist|196 Kempville Hwy|Pleasant Shade|TN|37030|(615) 774-4041
+o51034188584239|Community Full Gospel Church|36.7914|-85.0885|pentecostal|HWY 558|Cumberland City|KY|42602
+o51365011694928|Trinityalgood|36.1919|-85.4515||205 W Wall St|Cookeville|TN|38506|(931) 372-7800|https://trinityalgood.com
+o52100663544953|Highland Freewill Baptist Church|36.2908|-85.2636|baptist|1105 Highland Mountain Rd|Livingston|TN|38570
+o53119552965431|Rickman First Free Will Baptist Church|36.2697|-85.3712|baptist|3404 Rickman Rd|Rickman|TN|38580|(931) 498-3286
+o53928033763815|Burristown Assembly of God|36.3917|-85.5330|pentecostal|136 Hammock Rd|Gainesboro|TN|38562|(931) 268-4556|http://www.burristownassembly.com/
+o54067752684824|Fuel Student Ministries|36.1927|-85.4524||205 West Wall|Algood|TN|38506
+o55426536227895|Chestnut Mound church of Christ|36.1982|-85.8292|churchofchrist|545 Pea Ridge Rd|Chestnut Mound|TN|38552|(931) 644-1854
+o56225565045246|Aletheia Baptist Fellowship|36.1221|-85.5318|baptist|909 Grider Rd|Cookeville|TN|38506
+o56519966358438|Woody Church Of Christ|36.1271|-85.0426|churchofchrist|Highway 127 N|Crossville|TN|38571|(931) 456-9819|https://www.churchunion.us/company-woody-church-christ-in-crossville-tn-43938
+o56981190903461|Restoration Church|36.9981|-85.9022||118 Eastview Dr|Glasgow|KY|42141|(270) 651-8121
+o57039900844884|Mt Gilead Church of Christ|36.7465|-85.6987|churchofchrist|1189 Mt Gilead Rd|Tompkinsville|KY|42167|(270) 487-5342|http://www.mtgileadchurch.net
+o57931350530429|Hopewell Baptist Church|36.9900|-85.9109|baptist|104 Mill St|Glasgow|KY|42141|(270) 651-6624|http://hbclongmont.com
+o58125938840155|Mayland Church Of The Nazarene|36.0484|-85.1993|nazarene|254 Mayland Loop|Crossville|TN|38571|(931) 210-8408
+o58997663008359|East Main United Methodist Church|36.9890|-85.8998|methodist|719 E Main St|Glasgow|KY|42141
+o59018174974008|Highway Church of the Nazarene|36.7382|-85.2098|nazarene|959 KY Highway 1351|Albany|KY|42602|(606) 387-6328|http://www.highwaynaz.com/
+o59761073298859|First Freewill Baptist Church|36.2506|-85.2940|baptist|1026 Bradford Hicks Dr|Livingston|TN|38570|(931) 823-1490|http://www.lffbchurch.com/
+o603624961279|Victory in Christ Independent Baptist Church|36.2376|-85.3967|baptist|5011 Rickman Rd|Cookeville|TN|38506|(931) 498-3770
+o60761821535580|Hatcher Hall Christian Church|36.2909|-85.3890|||Cookeville|TN
+o61554003952702|Montrose Church of Christ|36.3275|-85.8998|churchofchrist|49 Lakeside Dr|Carthage|TN|37030|(615) 774-3111|https://themontrosemessenger.wordpress.com/
+o61586816280304|House of Prayer Apostolic Church|36.9729|-85.6371|pentecostal||Edmonton|KY||(270) 432-7003
+o62591704422557|Abundant Life Church of God In Christ|36.9895|-85.9108|pentecostal|607 S Franklin St|Glasgow|KY|42141
+o63986796158912|Dudney Church|36.3320|-85.6280||267 Dudney Hill Ln|Gainesboro|TN|38562
+o64132067903283|Green Pond Church|36.2101|-85.1760||115 Murphy Ln|Crawford|TN|38554|(931) 239-0166
+o64393046613844|Iglesia De Dios Pentecostal M.I. Monte De Los Olivos Glasgow KY|36.9914|-85.9115|pentecostal|208 E Brown St|Glasgow|KY|42141|(270) 996-2543||||es
+o64427538963252|Mt Pilgrim Baptist Church|36.2106|-85.8545|baptist|702 Cookeville Hwy|Elmwood|TN|38560|(615) 897-2983
+o65588068413583|Albany United Church of the Nazarene|36.7022|-85.1332|nazarene|590 Nazarene St|Albany|KY|42602|(606) 387-6765|http://www.sermoncloud.com/aucn
+o65757139968547|Fountain Run Mennonite Church|36.7251|-85.9670|mennonite|491 Main St|Fountain Run|KY|42133|(270) 434-4406
+o65806625553025|Glasgow First Assembly of God|36.9855|-85.9258|pentecostal|1217 S Green St|Glasgow|KY|42141|(270) 651-6343|http://www.glasgowfirstassembly.com
+o67663724775438|Mt. Gilead Community Church|36.3841|-85.3229|nondenom|280 Masters Rd|Livingston|TN|38570|(931) 397-9233
+o6821049691145|Pine Eden Baptist Church, Crossville, TN|36.0011|-85.0341|baptist||Crossville|TN
+o68313597430356|West Fentress Baptist Church|36.4018|-85.0372|baptist|1195 Boatland Rd|Jamestown|TN|38556|(931) 879-4251|http://www.riversideba.org/west-fentress.htmll
+o6981153639269|Living Word Ministries|36.7706|-85.3580|pentecostal|173 Living Word Dr|Burkesville|KY|42717|(270) 433-7776|https://www.lwmag.org/
+o70859881171740|Revenna Seperate Baptist Church|36.9515|-85.5321|baptist|1400 Reese Hurt Rd|Edmonton|KY|42129||https://retellity.com/Biz/Revenna-Seperate-Baptist-Church-Edmonton-KY
+o71152040055303|Calvary Baptist Church|36.5112|-85.9169|baptist|6851 Highway 52 E|Lafayette|TN|37083|(615) 688-9522|https://www.eservicepayments.com/cgi-bin/Vanco_ver3.vps
+o72628845458847|Livingston Seventh-day Adventist Fellowship|36.3949|-85.3296|adventist|4130 Bradford Hicks Dr|Livingston|TN|38570|(931) 444-7327|http://www.LivingstonSDAFellowship.org/
+o73424244005299|United Methodist Parsonage|36.5682|-85.0214|methodist|4086 N York Hwy|Pall Mall|TN|38577|(931) 879-5410|http://gbhem.org
+o74402956739379|Harvest Fellowship C of G|36.5451|-85.8352||618 Bennett Hill Rd|Red Boiling Springs|TN|37150|(931) 510-1280
+o75857072222578|Silver Point Church of Christ|36.0877|-85.7250|churchofchrist|6701 Smithville Hwy|Silver Point|TN|38582|(931) 858-2390|http://www.silverpointchurchofchrist.com/
+o7616784193135|Faith Bible Church|36.7907|-85.3718|nondenom|102 S High St|Burkesville|KY|42717|(270) 864-3115
+o76828785477957|Called Out Ministries Worship Center|36.5335|-85.8495||230 Main St|Red Boiling Springs|TN|37150|(615) 699-4514|http://calledoutministries.homestead.com/
+o77330587766901|Life Church - Baxter|36.1683|-85.6321||6700 Nashville Hwy|Baxter|TN|38544||http://www.livelife.church/baxter
+o77997501495357|Cullom Church Of Christ|36.3491|-85.3234|churchofchrist|555 Monterey Hwy|Livingston|TN|38570|(931) 704-5352
+o81020048339907|Faith Chapel Church|36.1599|-85.7824||1744 Medley Amonette Rd|Buffalo Valley|TN|38548|(931) 858-1210
+o813064778070|Cherry grove Baptist Church|36.8342|-85.0222|baptist||Monticello|KY|42633
+o81757872743645|Union Grove Freewill Baptist Church|36.1559|-85.2405|baptist|552 Anderson Rd|Monterey|TN|38574
+o81979050463524|Carthage Baptist Church|36.2868|-85.9925|baptist|329 Dixon Springs Hwy|Carthage|TN|37030|(615) 735-3255|http://www.fbccarthage.com
+o82081815856850|Highland Freewill Baptist Church|36.2636|-85.3860|baptist|1105 Highland Mountain Rd|Livingston|TN|38570
+o84692144020385|Red Hill Holiness Church|36.6374|-85.6988|pentecostal|1306 Harlans Crossroads|Tompkinsville|KY|42167|(270) 457-3384
+o84995572438307|Poplar Spring Baptist Church|36.9302|-85.8279|baptist|760 Glover Rd|Glasgow|KY|42141|(270) 678-2253|http://www.churchfinder.com/churches/ky/glasgow/poplar-spring-baptist-church
+o87290351516289|Willow Shade Southern Baptist CH|36.8465|-85.6132|baptist|9358 Summer Shade Rd|Summer Shade|KY|42166|(270) 428-4933
+o87858215196044|Hilltop Missionary Baptist Church|36.5146|-85.9267|baptist|7360 Red Boiling Springs Rd|Lafayette|TN|37083||http://hilltopmbc.org/
+o88291365078090|Bethesda Church of God|36.9751|-85.9089|pentecostal|980 Roseville Rd|Glasgow|KY|42141|(502) 523-4372
+o89687943664618|Goodson's Chapel United Methodist Church|36.8548|-85.6854|methodist|50 Old Goodson Church Rd|Summer Shade|KY|42166
+o90054745925241|Holly Springs Church of Christ|36.4191|-85.3960|churchofchrist|2464 Upper Hilham Rd|Livingston|TN|38570|(931) 823-7150
+o90767323489001|New Life Apostolic Church|36.2635|-85.9522|pentecostal|1314 Main St N|Carthage|TN|37030|(615) 489-0411
+o9143392728356|Gamaliel Baptist Church|36.6374|-85.7764|baptist|846 E Main St|Gamaliel|KY|42140|(270) 457-3194
+o92252326591213|Freedom Christian Church|36.9245|-85.1058||125 Freedom Church Rd|Jamestown|KY|42629|(270) 343-4126|http://www.freedomchristianchurch.org/
+o92324013640427|Riverside Baptist Associates|36.3926|-85.3031|baptist|1125 Byrdstown Hwy|Livingston|TN|38570|(931) 823-2612|http://www.riversideba.org
+o9335549995950|Upward Church|36.6163|-85.0766||5645 N York Hwy|Byrdstown|TN|38549
+o93436492229663|Highland Chapel Methodist Church|36.8010|-85.3632|methodist|954 N Main St|Burkesville|KY|42717|(270) 864-2698
+o9343878262138|Calvary Chapel|36.9958|-85.9615|nondenom|699 Donnelley Dr|Glasgow|KY|42141|(270) 670-3910|http://www.biblefellowshipglasgow.com
+o94204393695957|Iglesia Evangélica La Nueva Jerusalén|36.1749|-85.5578||185 Miller Rd|Cookeville|TN|38501|(931) 261-2827||||es
+o94526860331666|The Movement Church|36.3813|-85.3218||301 S Church St|Livingston|TN|38570|(931) 261-9302|http://www.themvmnt.church/
+o94790823712142|Tompkinsville Church of Christ|36.7028|-85.6906|churchofchrist|500 N Main St|Tompkinsville|KY|42167|(270) 487-8366|http://www.tompkinsvillecoc.com/
+o96789505275058|Willow Ave Church Of Christ|36.1674|-85.5120|churchofchrist|225 N Willow Ave|Cookeville|TN|38501|(931) 526-4344|https://www.willowcofc.net
+o97280551284585|Covenant Church|36.1550|-85.5002||354 S Jefferson Ave|Cookeville|TN|38501|(931) 854-1169
+r7575820|Jamestown Nazarene Church|36.9830|-85.0611|nazarene|South Main Street|Jamestown|KY|42629|(270) 343-3832|https://docs.google.com/forms/d/1wSIVPtnPhvdUjx_zJfzLSZ4bafSBtvrZyRrBVLssn94/edit
+r7811756|Cookeville First Cumberland Presbyterian Church|36.1747|-85.4922|presbyterian|565 East 10th Street|Cookeville|TN|38501|(931) 526-6585|http://www.cookevillecpchurch.org/
+r8051558|Caney Fork Church|36.1178|-85.4500|baptist|2404 East|Cookeville|TN|38506|(931) 520-1910
+w1016423294|Church of Christ|36.9809|-85.6122|churchofchrist|208 N Main St|Edmonton|KY|42129|(270) 404-0288|https://northmain.churchofchrist.info/
+w1016686229|Christ the Healer Catholic Church|36.9890|-85.6488|catholic|1610 West Stockton Street|Edmonton|KY|42129|(270) 432-0686|http://christ-king.org
+w1017442725|Holy Cross Catholic Church|36.7960|-85.3712|catholic|254 Glasgow Road|Burkesville|KY|42717|(606) 387-7251|http://www.archlou.org/parishes/holy-cross-burkesville
 w1053928130|Bowman Methodist Church|36.0606|-85.0268|methodist|Ryan Road|Crossville|TN
 w1065771108|Saint Marys Church|36.1549|-85.8279|||Gordonsville|TN
 w1095671738|Emmanuel Catholic Church|36.7211|-85.1347|catholic|2546 North Highway 127|Albany|KY|42602|(606) 387-7251
-w1097602960|Christ the King Catholic Church|36.6919|-85.6803|catholic||Tompkinsville|KY||(270) 432-0686|https://christ-the-king-tompkinsville.org/
-w1105885422|Union Missionary Baptist Church|36.4721|-85.9356|baptist||Lafayette|TN
+w1097602960|Christ the King Catholic Church|36.6919|-85.6803|catholic|1019 Celina Rd|Tompkinsville|KY|42167|(270) 432-0686|https://christ-the-king-tompkinsville.org/
+w1105885422|Union Missionary Baptist Church|36.4721|-85.9356|baptist|1263-1299 Woodard Rd|Lafayette|TN|37083
 w1106688798|Antioch Missionary Baptist Chruch|36.5804|-85.9621|baptist||Lafayette|TN
-w1106688799|Friendship Missionary Baptist Church|36.5446|-85.9734|baptist||Lafayette|TN
+w1106688799|Friendship Missionary Baptist Church|36.5446|-85.9734|baptist|3611 Galen Rd|Lafayette|TN|37083
 w1106688800|Defeated Missionary Baptist Church|36.3680|-85.8899|baptist||Carthage|TN
 w1149202376|Enon Church|36.5954|-85.9057|||Red Boiling Springs|TN
-w1156202223|Byrdstown First Baptist Church|36.5703|-85.1320|baptist||Byrdstown|TN
+w1156202223|Byrdstown First Baptist Church|36.5703|-85.1320|baptist|101 Maple St|Byrdstown|TN|38549|(561) 257-7372|https://www.fbcbyrdstown.org/
 w1156487781|Sand Branch Church|36.5839|-85.2179|||Byrdstown|TN
-w1195958780|Carthage United Methodist Church|36.2552|-85.9511|methodist||Carthage|TN
-w1205563464|Tolletts Chapel Methodist Church|36.0237|-85.0421|methodist|95 Tabor Loop|Crossville|TN|38571
-w1329963213|Bethlehem Church|36.3336|-85.3091|||Livingston|TN
-w1341435988|Board Valley Church|36.0515|-85.3790|||Cookeville|TN
+w1195958780|Carthage United Methodist Church|36.2552|-85.9511|methodist|608 Main St N #1212|Carthage|TN|37030|(615) 735-0343|http://www.carthagetnumc.org/
+w1205563464|Tolletts Chapel Methodist Church|36.0237|-85.0421|methodist|95 Tabor Loop|Crossville|TN|38571|(931) 484-5220|https://tollettschapel.com/
+w1329963213|Bethlehem Church|36.3336|-85.3091|methodist|104 Bethlehem Rd|Livingston|TN|38570
+w1341435988|Board Valley Church|36.0515|-85.3790|||Cookeville|TN|||http://osafreewillbaptist.org/blog1/board-valley/
 w1540167207|Iglesia de Dios Pentecostes Amistad Cristianao|36.5322|-85.8504|pentecostal||Red Boiling Springs|TN||||||es
-w154888888|First Presbyterian Church|36.1634|-85.5020|presbyterian||Cookeville|TN
+w154888888|First Presbyterian Church|36.1634|-85.5020|presbyterian|20 N Dixie Ave|Cookeville|TN|38501|(931) 526-4424|http://www.firstprescookeville.org/
 w1552567512|Union Hill Church of Christ|36.5542|-85.6966|churchofchrist|46 Old Hinson Road|Moss|TN|38575||https://www.facebook.com/UnionHillCoC|Su 09:30-11:30, 17:00-18:00; We 18:00-19:00|w
 w421063262|Christ's Community Church|36.1821|-85.5040|nondenom|1530 Woodland Avenue|Cookeville|TN|38501|(931) 528-5904|http://www.christscommunity.com
-w476748102|Gainesboro United Methodist Church|36.3543|-85.6581|methodist||Gainesboro|TN
+w476748102|Gainesboro United Methodist Church|36.3543|-85.6581|methodist|302 S Main St|Gainesboro|TN|38562|(931) 268-4771|http://www.gainesboroumc.org/
 w478186076|Church Of Christ|36.3832|-85.3206|orthodox||Livingston|TN
-w520144392|First Church of the Nazarene|36.1598|-85.4743|nazarene||Cookeville|TN
-w520153159|Salem Church|36.1413|-85.4809|||Cookeville|TN
-w520411946|Eastwood Baptist Church|36.1577|-85.4770|baptist||Cookeville|TN
-w520411948|Midway Baptist Church|36.1682|-85.4724|baptist||Cookeville|TN
-w520411955|Calvary Baptist Church|36.1765|-85.4691|baptist||Cookeville|TN
-w520420262|Living Hope Church|36.1609|-85.4853|||Cookeville|TN
-w520521657|Collegeside Church of Christ|36.1750|-85.5008|churchofchrist||Cookeville|TN
-w520930526|First United Pentecostal Church|36.1457|-85.5121|pentecostal||Cookeville|TN
-w521426240|Jamestown First Baptist|36.9835|-85.0661|baptist|West Cumberland Avenue|Jamestown|KY|42629|||Su 09:30-12:00
-w521787655|Jefferson Avenue Church of Christ|36.1522|-85.5021|churchofchrist||Cookeville|TN
-w524791462|Jamestown Christian Church|36.9833|-85.0624||South Main Street|Jamestown|KY|42629
-w524791484|Jamestown Methodist Church|36.9863|-85.0649|methodist|North Main Street|Jamestown|KY|42629
-w524791489|Holy Spirit Catholic Church|36.9896|-85.0669|catholic|406 North Main Street|Jamestown|KY|42629|(270) 343-3346
-w524796965|Jamestown Church of Christ|36.9954|-85.0725|churchofchrist||Jamestown|KY
-w528255674|First United Methodist Church|36.1627|-85.5014|methodist||Cookeville|TN
-w528262497|First Baptist Church|36.1625|-85.5059|baptist||Cookeville|TN
-w530288661|Saint Thomas Aquinas Catholic Church|36.1677|-85.4980|catholic||Cookeville|TN
+w520144392|First Church of the Nazarene|36.1598|-85.4743|nazarene|360 S Old Kentucky Rd|Cookeville|TN|38501|(931) 526-4371|http://cookevillenazarene.org/
+w520153159|Salem Church|36.1413|-85.4809||1021 Salem Church Rd|Cookeville|TN|38501|(931) 372-8733
+w520411946|Eastwood Baptist Church|36.1577|-85.4770|baptist|389 S Old Kentucky Rd|Cookeville|TN|38501|(931) 854-1834|http://ebccookeville.worthyofpraise.org
+w520411948|Midway Baptist Church|36.1682|-85.4724|baptist|200 N Old Kentucky Rd|Cookeville|TN|38501|(931) 526-9014|http://www.midwaylife.com/
+w520411955|Calvary Baptist Church|36.1765|-85.4691|baptist|950 N Old Kentucky Rd|Cookeville|TN|38501|(931) 528-7444|http://www.cookeville.calvary-baptist-online.us
+w520420262|Living Hope Church|36.1609|-85.4853||1020 E Spring St|Cookeville|TN|38501|(931) 520-8812
+w520521657|Collegeside Church of Christ|36.1750|-85.5008|churchofchrist|252 E 9th St|Cookeville|TN|38501|(931) 526-2661|http://collegeside.org
+w520930526|First United Pentecostal Church|36.1457|-85.5121|pentecostal|875 S Walnut Ave|Cookeville|TN|38501|(931) 526-1575|http://www.upc1.org/
+w521426240|Jamestown First Baptist|36.9835|-85.0661|baptist|West Cumberland Avenue|Jamestown|KY|42629|(270) 343-4266|http://www.jfirst.church/|Su 09:30-12:00
+w521787655|Jefferson Avenue Church of Christ|36.1522|-85.5021|churchofchrist|521 S Jefferson Ave|Cookeville|TN|38501|(931) 526-4605|http://www.jacoc.org/
+w524791462|Jamestown Christian Church|36.9833|-85.0624||South Main Street|Jamestown|KY|42629|(270) 343-4570|http://www.jamestownchristian.org/
+w524791484|Jamestown Methodist Church|36.9863|-85.0649|methodist|North Main Street|Jamestown|KY|42629|(270) 343-4187|http://www.umc.org
+w524791489|Holy Spirit Catholic Church|36.9896|-85.0669|catholic|406 North Main Street|Jamestown|KY|42629|(270) 343-3346|http://www.annunciationevv.org
+w524796965|Jamestown Church of Christ|36.9954|-85.0725|churchofchrist|899 N Main St|Jamestown|KY|42629|(270) 343-4128|http://www.jamestownchurchofchrist.com
+w528255674|First United Methodist Church|36.1627|-85.5014|methodist|165 E Broad St|Cookeville|TN|38501|(931) 526-2177|http://www.cookevillefumc.org/
+w528262497|First Baptist Church|36.1625|-85.5059|baptist|18 S Walnut Ave|Cookeville|TN|38501|(931) 526-7108|https://cookevillefirst.com/
+w530288661|Saint Thomas Aquinas Catholic Church|36.1677|-85.4980|catholic|421 N Washington Ave|Cookeville|TN|38501|(931) 526-2575|http://www.cookevillestthomas.org
 w533898333|Chi Alpha Christian Fellowship|36.1797|-85.5082|||Cookeville|TN
-w534323761|Life Church|36.1913|-85.4918|||Cookeville|TN
+w534323761|Life Church|36.1913|-85.4918||2223 N Washington Ave|Cookeville|TN|38501|(931) 526-6900|http://www.livelife.church/
 w534323762|Hilham Road Free Will Baptist|36.1936|-85.4921|baptist||Cookeville|TN
-w534327555|Summerfield Church|36.1863|-85.4922|||Cookeville|TN
-w534327557|Cookeville Baptist Temple|36.1818|-85.4920|baptist||Cookeville|TN
+w534327555|Summerfield Church|36.1863|-85.4922||625 E 20th St|Cookeville|TN|38501|(931) 526-2724
+w534327557|Cookeville Baptist Temple|36.1818|-85.4920|baptist|678 E 15th St|Cookeville|TN|38501|(931) 528-1979
 w534327559|Iglesia Adventista Del 7mo Dia Maranatha|36.1767|-85.4883|adventist||Cookeville|TN||||||es
 w534327561|Servants of Christ Campus Ministry|36.1792|-85.5055|||Cookeville|TN
 w535030787|Heavenly Host Lutheran Church|36.1473|-85.5215|lutheran||Cookeville|TN
-w543879851|Church on the Hill|36.2052|-85.4563|||Algood|TN
-w545344578|Post Oak Church|36.2176|-85.4777|||Cookeville|TN
+w543879851|Church on the Hill|36.2052|-85.4563||3001 Phillips Cemetery Rd|Algood|TN|38506|(931) 537-9504|http://churchonthehill.tv/
+w545344578|Post Oak Church|36.2176|-85.4777|presbyterian|1174 Post Oak Rd|Cookeville|TN|38506|(931) 528-7758|http://www.postoakpres.org
 w545359936|Roca de Salvacion Church of God|36.2054|-85.4604|pentecostal||Algood|TN
-w545584392|Tabernaculo La Roca|36.1880|-85.4796|||Cookeville|TN
-w545752245|Washington Avenue Baptist Church|36.1831|-85.4963|baptist||Cookeville|TN
-w546210483|Cookeville First Church of God|36.1811|-85.4800|pentecostal||Cookeville|TN
-w546821887|Unity Church of the Cumberland|36.1753|-85.4869||823 East 10th Street|Cookeville|TN|38501
+w545584392|Tabernaculo La Roca|36.1880|-85.4796||2001 Fisk Rd|Cookeville|TN|38506|(931) 261-7731|http://www.tabernaculolaroca.org/
+w545752245|Washington Avenue Baptist Church|36.1831|-85.4963|baptist|1621 N Washington Ave|Cookeville|TN|38501|(931) 526-1917|http://www.wabconline.com/
+w546210483|Cookeville First Church of God|36.1811|-85.4800|pentecostal|1223 Fisk Rd|Cookeville|TN|38501|(931) 526-5108
+w546821887|Unity Church of the Cumberland|36.1753|-85.4869||823 East 10th Street|Cookeville|TN|38501||http://unitycookeville.org
 w547326598|First Community Chapel Church|36.1499|-85.4785|||Cookeville|TN
-w548642605|The Bridge Church|36.9876|-85.0660||259 North Main Street|Jamestown|KY|42629||https://www.facebook.com/profile.php?id=61561104326363
+w548642605|The Bridge Church|36.9876|-85.0660||259 North Main Street|Jamestown|KY|42629|(270) 585-4956|https://www.facebook.com/profile.php?id=61561104326363
 w548758056|Cornerstone Full Gospel Church|36.9897|-85.0719|pentecostal||Jamestown|KY
-w549451239|Bible Baptist Church|36.1867|-85.5093|baptist||Cookeville|TN
+w549451239|Bible Baptist Church|36.1867|-85.5093|baptist|229 W Jere Whitson Rd|Cookeville|TN|38501|(931) 219-2224|https://pilgrimbaptist.church
 w549578334|United Free Will Baptist Church|36.1889|-85.5090|baptist||Cookeville|TN
-w549837159|The Church of Christ|36.1851|-85.4988|churchofchrist||Cookeville|TN
-w549998364|St. Michael's Episcopal Church|36.1713|-85.4982|episcopal||Cookeville|TN
+w549837159|The Church of Christ|36.1851|-85.4988|churchofchrist|329 E Jere Whitson Rd|Cookeville|TN|38501|(931) 526-6303|http://jerewhitsonrdcoc.org/
+w549998364|St. Michael's Episcopal Church|36.1713|-85.4982|episcopal|640 N Washington Ave|Cookeville|TN|38501|(931) 526-4654|http://www.stmichaelscookeville.org/
 w550142081|First United Methodist Church Wasley Chapel|36.1626|-85.5022|methodist||Cookeville|TN
-w550769668|Scott Avenue Baptist Church|36.1593|-85.5110|baptist||Cookeville|TN
-w551315541|First Christian Church|36.1438|-85.5165|disciples||Cookeville|TN
-w551772920|Bear Creek Church|36.2410|-85.4320|||Cookeville|TN
+w550769668|Scott Avenue Baptist Church|36.1593|-85.5110|baptist|253 Scott Ave|Cookeville|TN|38501|(931) 528-9066|https://www.sbc.net/
+w551315541|First Christian Church|36.1438|-85.5165|disciples|780 Fairground St|Cookeville|TN|38501|(931) 526-4241|https://linktr.ee/fcccookeville
+w551772920|Bear Creek Church|36.2410|-85.4320|baptist|3248 Poston Whiteaker Rd|Cookeville|TN|38506|(931) 537-3144
 w551917930|Officer Chapel Church|36.2228|-85.4160|||Cookeville|TN
 w552024743|One-Eleven Fellowship|36.2261|-85.4120|||Cookeville|TN
-w552024774|The Way Church|36.2200|-85.4159|||Cookeville|TN
-w552415118|Cookeville Seventh-Day Adventist Church|36.2082|-85.4495|adventist||Algood|TN
+w552024774|The Way Church|36.2200|-85.4159||5740 Highway 111 N|Cookeville|TN|38506|(931) 520-2625|http://www.andrewgreenministries.com
+w552415118|Cookeville Seventh-Day Adventist Church|36.2082|-85.4495|adventist|2700 Highway 111 N|Algood|TN|38506|(931) 537-3100|http://www.cookevillesda.com/
 w552495656|Algood Cumberland Presbyterian Church|36.1963|-85.4458|presbyterian||Algood|TN
-w552641539|Algood First Freewill Baptist Church|36.1957|-85.4469|baptist||Algood|TN
-w552664613|Iglesia de Jesucristo|36.1959|-85.4491|||Algood|TN||||||es
-w552689345|Algood Circle Drive Freewill Baptist Church|36.1972|-85.4534|baptist||Algood|TN
-w552699351|Fourth Avenune Church of Christ|36.1955|-85.4529|churchofchrist||Algood|TN
+w552641539|Algood First Freewill Baptist Church|36.1957|-85.4469|baptist|120 E Church St|Algood|TN|38506|(931) 537-6020
+w552664613|Iglesia de Jesucristo|36.1959|-85.4491||108 W Washington St|Algood|TN|38506|(931) 261-6851||||es
+w552689345|Algood Circle Drive Freewill Baptist Church|36.1972|-85.4534|baptist|160 Circle Dr|Algood|TN|38506
+w552699351|Fourth Avenune Church of Christ|36.1955|-85.4529|churchofchrist|113 Circle Dr|Algood|TN|38506
 w552699356|Penecostal Temple Church of God|36.1963|-85.4556|pentecostal||Algood|TN
 w552722768|Sovereign Grace Baptist Church|36.1939|-85.4463|baptist||Algood|TN
-w552845216|Algood United Methodist Church|36.1936|-85.4490|methodist||Algood|TN
+w552845216|Algood United Methodist Church|36.1936|-85.4490|methodist|135 W Main St|Algood|TN|38506|(931) 537-6111|http://algoodumc.org/
 w552885997|Trinity Algood|36.1917|-85.4517|||Algood|TN
-w552888718|Algood Church of Christ|36.1895|-85.4534|churchofchrist||Algood|TN
-w552923626|Burton's Chapel United|36.1909|-85.4552|||Algood|TN
-w552940628|Algood Church of God|36.1867|-85.4570|pentecostal||Algood|TN
-w553091426|Grace Presbyterian Church|36.1794|-85.4568|presbyterian||Cookeville|TN
-w553607479|Brotherton Missionary Baptist Church|36.1697|-85.4287|baptist||Cookeville|TN
+w552888718|Algood Church of Christ|36.1895|-85.4534|churchofchrist|395 W Main St|Algood|TN|38506|(931) 537-6221|https://algoodcoc.com/
+w552923626|Burton's Chapel United|36.1909|-85.4552|methodist|133 Mill St|Algood|TN|38506|(931) 537-9404
+w552940628|Algood Church of God|36.1867|-85.4570|pentecostal|106 Thompson Ln|Algood|TN|38506|(931) 537-9927
+w553091426|Grace Presbyterian Church|36.1794|-85.4568|presbyterian|2226 Burton Branch Rd|Cookeville|TN|38506|(931) 537-6400|http://www.gracecookeville.org
+w553607479|Brotherton Missionary Baptist Church|36.1697|-85.4287|baptist|4000 Buck Mountain Rd|Cookeville|TN|38506|(931) 783-1262|http://brotherton.org/
 w553774820|Poplar Grove Church|36.1442|-85.4226|||Cookeville|TN
-w554345399|Cummins Mill Baptist Church|36.2486|-85.5857|baptist||Cookeville|TN
-w554503836|Liberty Church|36.2370|-85.5692|||Cookeville|TN
+w554345399|Cummins Mill Baptist Church|36.2486|-85.5857|baptist|722 Cummins Mill Rd|Cookeville|TN|38501|(931) 239-2286|http://cumminsmillchurch.org/
+w554503836|Liberty Church|36.2370|-85.5692|churchofchrist|6280 Liberty Church Rd|Cookeville|TN|38501|(931) 268-1873
 w554658944|Knight Chapel|36.2245|-85.5444|||Cookeville|TN
-w554876129|Smyrna Church|36.2146|-85.5129|||Cookeville|TN
+w554876129|Smyrna Church|36.2146|-85.5129|churchofchrist|3698 Dodson Branch Rd|Cookeville|TN|38501|(931) 526-5403|http://www.cocsmyrna.org/
 w555281795|Shipley Church|36.2087|-85.5236|||Cookeville|TN
 w555332776|Cookeville Primitive Baptist Church|36.1901|-85.5117|baptist||Cookeville|TN
 w555600847|University Heights Baptist Church|36.1854|-85.5294|baptist||Cookeville|TN
-w555972835|West View Baptist Church|36.1694|-85.5131|baptist||Cookeville|TN
-w556626683|Sycamore Church of Christ|36.1774|-85.5312|churchofchrist||Cookeville|TN
+w555972835|West View Baptist Church|36.1694|-85.5131|baptist|427 Laurel Ave|Cookeville|TN|38501|(931) 526-7220|http://www.westviewcookeville.org/
+w556626683|Sycamore Church of Christ|36.1774|-85.5312|churchofchrist|1144 Crescent Dr|Cookeville|TN|38501|(931) 526-5427|https://sycamorecoc.com/
 w557525193|Westhaven Baptist Church|36.1761|-85.5474|baptist||Cookeville|TN
-w557829586|Post Oak Shade Church|36.1881|-85.5652|||Cookeville|TN
-w557956658|Pippin Church|36.1925|-85.5684|||Cookeville|TN
-w558486162|McBroom Chapel Church of Christ|36.1760|-85.5811|churchofchrist||Cookeville|TN
-w558654303|Stevens Street Baptist Church|36.1589|-85.5151|baptist||Cookeville|TN
-w558949489|McClellan Avenue Church of Christ|36.1668|-85.5220|churchofchrist||Cookeville|TN
-w559748462|Locust Grove Churh|36.1584|-85.5675|||Cookeville|TN
-w560429097|Friendship Church of God|36.1442|-85.5651|pentecostal||Cookeville|TN
-w560731296|Holladay Church|36.1437|-85.5446|||Cookeville|TN
+w557829586|Post Oak Shade Church|36.1881|-85.5652|baptist|1400 Pippin Rd|Cookeville|TN|38501
+w557956658|Pippin Church|36.1925|-85.5684|churchofchrist|1701 Pippin Rd|Cookeville|TN|38501|(931) 372-9113|http://www.pippincoc.com/
+w558486162|McBroom Chapel Church of Christ|36.1760|-85.5811|churchofchrist||Cookeville|TN|38501||http://www.realtor.com/.../3810-McBroom-Chapel-Rd_Cookeville_TN_38501...65370
+w558654303|Stevens Street Baptist Church|36.1589|-85.5151|baptist|327 W Stevens St|Cookeville|TN|38501|(931) 526-6398|http://www.stevensstreet.org/students
+w558949489|McClellan Avenue Church of Christ|36.1668|-85.5220|churchofchrist|141 McClellan Ct|Cookeville|TN|38501|(931) 372-8577|http://www.church-of-christ.org
+w559748462|Locust Grove Churh|36.1584|-85.5675|churchofchrist|2894 Buffalo Valley Rd|Cookeville|TN|38501|(931) 526-6019|http://lgchurchofchrist.org/
+w560429097|Friendship Church of God|36.1442|-85.5651|pentecostal|2990 Mine Lick Crk Rd|Cookeville|TN|38501|(931) 432-0011|http://www.friendshipcookeville.com/
+w560731296|Holladay Church|36.1437|-85.5446|churchofchrist|1765 Mine Lick Crk Rd|Cookeville|TN|38501|(931) 432-4751|http://www.holladaychurchofchrist.com/
 w561364464|Cookeville Free Will Baptist Church|36.1461|-85.5227|baptist||Cookeville|TN
-w562557571|Church of God of Prophecy|36.1202|-85.5069|pentecostal||Cookeville|TN
-w565191270|Friendship United Methodist|36.0862|-85.5045|methodist||Cookeville|TN
-w567193285|Antioch Church|36.0979|-85.5011|||Cookeville|TN
-w568710914|Wilhite Baptist Church|36.1264|-85.5105|baptist||Cookeville|TN
+w562557571|Church of God of Prophecy|36.1202|-85.5069|pentecostal|1580 S Jefferson Ave|Cookeville|TN|38506|(931) 526-9953|http://cogop.org
+w565191270|Friendship United Methodist|36.0862|-85.5045|methodist|5454 S Jefferson Ave|Cookeville|TN|38506|(931) 525-3555
+w567193285|Antioch Church|36.0979|-85.5011||4717 Old Sparta Rd|Cookeville|TN|38506
+w568710914|Wilhite Baptist Church|36.1264|-85.5105|baptist|20 W Davis Rd|Cookeville|TN|38506|(931) 526-5161|http://www.wilhitebc.com/
 w568730882|Wilhite Church|36.1261|-85.5069|||Cookeville|TN
-w569159375|New Beginning Fellowship Church|36.1116|-85.5288|||Cookeville|TN
+w569159375|New Beginning Fellowship Church|36.1116|-85.5288||775 W Cemetery Rd|Cookeville|TN|38506|(931) 651-2461|http://newbeginning.church/
 w569634996|Burgess Falls Road Baptist Church|36.1224|-85.5434|baptist||Cookeville|TN
-w569770904|Willow Avenue Church of Christ|36.1322|-85.5299|churchofchrist||Cookeville|TN
-w569773095|The River Community Church|36.1351|-85.5205|nondenom||Cookeville|TN
-w570566075|Colonial View Baptist Church|36.1129|-85.5449|baptist||Cookeville|TN
-w570566081|Church of Christ at Colonial Heights|36.1143|-85.5450|churchofchrist||Cookeville|TN
-w570735106|United Church of Cookeville|36.1326|-85.5360|||Cookeville|TN
+w569770904|Willow Avenue Church of Christ|36.1322|-85.5299|churchofchrist|1150 S Willow Ave|Cookeville|TN|38506|(931) 432-2333|http://www.willowcofc.net/
+w569773095|The River Community Church|36.1351|-85.5205|nondenom|1200 Miracle Rd|Cookeville|TN|38506|(931) 528-3660|http://linktr.ee/therivercc1200
+w570566075|Colonial View Baptist Church|36.1129|-85.5449|baptist|1426 W Cemetery Rd|Cookeville|TN|38506|(931) 432-6363|http://www.colonialviewbc.com/
+w570566081|Church of Christ at Colonial Heights|36.1143|-85.5450|churchofchrist|1464 W Cemetery Rd|Cookeville|TN|38506|(931) 520-6206|http://www.cookevillechurch.com/
+w570735106|United Church of Cookeville|36.1326|-85.5360||502 Gould Dr|Cookeville|TN|38506|(931) 313-9864
 w570743396|My Father's House|36.1283|-85.5404|||Cookeville|TN
-w570813646|Cane Creek Baptist Church|36.1255|-85.5662|baptist||Cookeville|TN
-w571131934|Praise Cathedral Church of God|36.1258|-85.5426|pentecostal||Cookeville|TN
-w571659089|Gentry Chapel|36.1107|-85.5620|||Cookeville|TN
+w570813646|Cane Creek Baptist Church|36.1255|-85.5662|baptist|2020 Cane Creek Rd|Cookeville|TN|38506|(931) 432-2028
+w571131934|Praise Cathedral Church of God|36.1258|-85.5426|pentecostal|1691 Burgess Falls Rd|Cookeville|TN|38506|(931) 528-8701|http://www.cookeville-pcc.com
+w571659089|Gentry Chapel|36.1107|-85.5620||2912 Burgess Falls Rd|Cookeville|TN|38506||https://osafreewillbaptist.org/churchgentrys.html
 w573784538|Double Springs Community Church|36.1689|-85.5971|nondenom||Cookeville|TN
-w574653666|Double Springs Baptist Church|36.1697|-85.6059|baptist||Baxter|TN
-w575921813|Baxter First Baptist Church|36.1520|-85.6379|baptist||Baxter|TN
-w576287985|Baxter Church of Christ|36.1524|-85.6404|churchofchrist||Baxter|TN
-w576521771|Baxter First Church of God|36.1580|-85.6379|pentecostal||Baxter|TN
-w576929848|Baxter United Methodist Church|36.1543|-85.6435|methodist||Baxter|TN
-w577908451|New Home Church|36.1279|-85.6791|||Baxter|TN
-w578469693|Boma First Church of God|36.1256|-85.6853|pentecostal||Baxter|TN
+w574653666|Double Springs Baptist Church|36.1697|-85.6059|baptist|5166 Nashville Hwy|Baxter|TN|38544|(931) 858-2695
+w575921813|Baxter First Baptist Church|36.1520|-85.6379|baptist|301 4th Ave S|Baxter|TN|38544|(931) 858-4114
+w576287985|Baxter Church of Christ|36.1524|-85.6404|churchofchrist|224 Buffalo Valley Rd|Baxter|TN|38544|(931) 858-3515|https://baxterchurchofchrist.com/
+w576521771|Baxter First Church of God|36.1580|-85.6379|pentecostal|446 Elm St|Baxter|TN|38544|(931) 858-4137|http://www.baxterfcog.org/
+w576929848|Baxter United Methodist Church|36.1543|-85.6435|methodist|102 Main St|Baxter|TN|38544|(931) 858-4334|https://bumc38544.simdif.com/
+w577908451|New Home Church|36.1279|-85.6791|baptist|10350 Old Baxter Rd|Baxter|TN|38544|(931) 858-5063|https://www.newhomembc.org
+w578469693|Boma First Church of God|36.1256|-85.6853|pentecostal|10630 Old Baxter Rd|Baxter|TN|38544|(931) 858-5119
 w579725017|Tucker Ridge Church|36.1148|-85.7538|||Baxter|TN
-w579751414|Cedar Hill Baptist Church|36.1746|-85.6719|baptist|9050 Nashville Highway|Baxter|TN|38544|||Su 09:00
+w579751414|Cedar Hill Baptist Church|36.1746|-85.6719|baptist|9050 Nashville Highway|Baxter|TN|38544|(931) 858-2875|http://www.cedarhillbaxter.com/|Su 09:00
 w580285314|Pleasant Grove Church|36.1802|-85.7475|||Cookeville|TN
 w580829327|Rock Springs Church|36.1599|-85.7822|||Carthage|TN
 w581022294|Buffalo Valley Presbyterian Church|36.1354|-85.7896|presbyterian||Carthage|TN
 w581041798|Harris Chapel|36.1295|-85.8079|||Gordonsville|TN
-w581428643|Silver Point Baptist Church|36.0937|-85.7388|baptist||Cookeville|TN
-w582348152|Wolf Creek Baptist Church|36.0900|-85.7874|baptist||Smithville|TN
+w581428643|Silver Point Baptist Church|36.0937|-85.7388|baptist|14021 Buffalo Valley Rd|Cookeville|TN|38582|(931) 858-5719|http://www.silverpointbc.com/
+w582348152|Wolf Creek Baptist Church|36.0900|-85.7874|baptist|3378 Wolf Creek Rd|Smithville|TN|38582|(931) 858-3372|http://www.wolfcreekbaptist.com
 w582657837|Silver Point Baptist Church|36.0877|-85.7252|baptist||Cookeville|TN
 w584308449|Hickey Church|36.0980|-85.7058|||Cookeville|TN
 w584384959|Carrs Chapel United Methodist Church|36.0960|-85.7034|methodist||Cookeville|TN
-w584788349|Herrens Chapel Church of Christ|36.1096|-85.6867|churchofchrist||Baxter|TN
-w584806718|Faith Presbyterian Church|36.1097|-85.6760|presbyterian||Baxter|TN
+w584788349|Herrens Chapel Church of Christ|36.1096|-85.6867|churchofchrist|11930 Old Baxter Rd|Baxter|TN|38582|(931) 858-2978
+w584806718|Faith Presbyterian Church|36.1097|-85.6760|presbyterian|9177 Roberts Rd|Baxter|TN|38582|(931) 239-6561|http://www.faith-opc.org/
 w585273257|Lilly's Chapel|36.1217|-85.6270|||Baxter|TN
-w585994837|Bethlehem Church|36.0847|-85.6510|||Cookeville|TN
-w586622944|Ozion Church|36.0472|-85.6741|||Cookeville|TN
-w587697395|Nash Grove Baptist Church|36.0570|-85.6566|baptist||Cookeville|TN
-w604699687|Union Grove Church|36.1371|-85.5874|||Cookeville|TN
-w613159609|Boiling Springs Church|36.0720|-85.5911|||Cookeville|TN
-w617270870|Samaria Church|36.1091|-85.5634|||Cookeville|TN
+w585994837|Bethlehem Church|36.0847|-85.6510|churchofchrist|7845 Water Plant Rd|Cookeville|TN|38544|(931) 858-6688
+w586622944|Ozion Church|36.0472|-85.6741|baptist|9267 Austin Bottom Rd|Cookeville|TN|38544|(931) 235-1311
+w587697395|Nash Grove Baptist Church|36.0570|-85.6566|baptist|9390 Cookeville Boat Dock Rd|Cookeville|TN|38544|(931) 858-4859|https://nash-grove-baptist-church.hub.biz
+w604699687|Union Grove Church|36.1371|-85.5874|baptist|4315 Academy Rd|Cookeville|TN|38506
+w613159609|Boiling Springs Church|36.0720|-85.5911|baptist|6298 Burgess Falls Rd|Cookeville|TN|38544|(931) 432-6632|http://www.boilingspringsbaptistchurch.com
+w617270870|Samaria Church|36.1091|-85.5634|churchofchrist|2950 Burgess Falls Rd|Cookeville|TN|38506|(931) 432-4465|http://samariachurchofchrist.com/
 w634770353|Brindley Chapel|36.0947|-85.5322|||Cookeville|TN
 w634783075|Taylors Seminary|36.0828|-85.5360|||Cookeville|TN
-w652533421|Granville Methodist Church|36.2720|-85.7961|methodist||Carthage|TN
+w652533421|Granville Methodist Church|36.2720|-85.7961|methodist|187 Clover St|Carthage|TN|38564|(931) 653-4247|https://sites.google.com/view/fullprice800full
 w653954997|Jared Missionary Baptist Church|36.2050|-85.7969|baptist||Carthage|TN
-w653955030|Chestnut Mound Church|36.2034|-85.8171|||Carthage|TN
-w674165269|Avenue Church|36.9992|-85.9052|||Glasgow|KY
-w674165270|Calvary Baptist Church|36.9990|-85.9060|baptist||Glasgow|KY
+w653955030|Chestnut Mound Church|36.2034|-85.8171||916 Cookeville Hwy|Carthage|TN|38552|(615) 897-2957|http://www.youtube.com/@ChestnutMoundCFC
+w674165269|Avenue Church|36.9992|-85.9052||315 Columbia Ave|Glasgow|KY|42141|(270) 651-8501|http://www.avechurch.org/
+w674165270|Calvary Baptist Church|36.9990|-85.9060|baptist|307 Columbia Ave|Glasgow|KY|42141|(270) 651-8572|http://www.cbcglasgow.com/
 w676308251|Westwood Church of Christ|36.9907|-85.9333|churchofchrist||Glasgow|KY
-w676620642|First Presbyterian Church|36.9942|-85.9113|presbyterian||Glasgow|KY
-w676620645|South Gren St. Church of Christ|36.9936|-85.9126|churchofchrist||Glasgow|KY
-w676620653|Glasgow Baptists Church|36.9933|-85.9140|baptist||Glasgow|KY
+w676620642|First Presbyterian Church|36.9942|-85.9113|presbyterian|200 E Washington St|Glasgow|KY|42141|(270) 651-2818|http://www.first-pres.org/
+w676620645|South Gren St. Church of Christ|36.9936|-85.9126|churchofchrist|306 S Green St|Glasgow|KY|42141|(270) 651-5409|http://www.sgcofc.com/
+w676620653|Glasgow Baptists Church|36.9933|-85.9140|baptist|401 S Green St|Glasgow|KY|42141|(270) 651-2186|http://gbclife.org/
 w676620654|Saint Helen Catholic Church|36.9927|-85.9142|catholic|103 West Brown Street|Glasgow|KY|42141|(270) 651-5263|http://www.sthelenolc.org/
 w677554993|Philadelphia Church|36.2353|-85.6690|||Cookeville|TN
 w683347543|Antioch Church|36.1914|-85.6732|||Baxter|TN
-w684771913|Bethany Church|36.1804|-85.6993|||Baxter|TN
-w689064797|Mount Zion Baptist Church|36.0695|-85.9271|baptist||Dowelltown|TN
-w689646746|Double Springs Church of Christ|36.1733|-85.5988|churchofchrist||Cookeville|TN
+w684771913|Bethany Church|36.1804|-85.6993|methodist|10699 Nashville Hwy|Baxter|TN|38544|(931) 268-3021
+w689064797|Mount Zion Baptist Church|36.0695|-85.9271|baptist|6369 Lower Helton Rd|Dowelltown|TN|37012|(615) 714-9725|http://mtzionnashville.org
+w689646746|Double Springs Church of Christ|36.1733|-85.5988|churchofchrist|4665 Norton Dr|Cookeville|TN|38501|(931) 528-0214|http://dscoc.com/
 w693124889|Spring Creek Church|36.2669|-85.5233|||Cookeville|TN
-w696046929|Mount Union Church|36.2716|-85.5252|||Cookeville|TN
+w696046929|Mount Union Church|36.2716|-85.5252|methodist|17615 Dodson Branch Hwy|Cookeville|TN|38501
 w696047604|Smith Chapel|36.2684|-85.5041|||Cookeville|TN
-w696269652|Fairview Church|36.2826|-85.4846|||Cookeville|TN
+w696269652|Fairview Church|36.2826|-85.4846|churchofchrist|8298 Fairview Rd|Cookeville|TN|38501|(931) 528-1986|http://fairviewchurchofchrist.webstarts.com/index.html
 w707124828|Duncans Chapel|36.2693|-85.4505|||Cookeville|TN
-w707491432|Bangham Heights Baptist Church|36.2483|-85.4700|baptist||Cookeville|TN
+w707491432|Bangham Heights Baptist Church|36.2483|-85.4700|baptist|5961 Hilham Rd|Cookeville|TN|38506|(931) 528-8885|http://www.banghamheightsbaptistchurch.com/
 w710495533|Paron Church|36.2458|-85.4115|||Cookeville|TN
-w712499135|Netherland Church of Christ|36.2525|-85.3951|churchofchrist||Cookeville|TN
-w712900217|Rickman First Baptist Church|36.2609|-85.3764|baptist||Cookeville|TN
-w712902464|House of Prayer Revival Center|36.2651|-85.3821|||Cookeville|TN
+w712499135|Netherland Church of Christ|36.2525|-85.3951|churchofchrist|126 W Netherland Rd|Cookeville|TN|38580|(931) 498-3312|http://www.netherlandcoc.org/
+w712900217|Rickman First Baptist Church|36.2609|-85.3764|baptist|385 Rickman Monterey Hwy|Cookeville|TN|38580|(931) 498-2206|http://www.rickmanfbc.org/
+w712902464|House of Prayer Revival Center|36.2651|-85.3821||266 E Wilmouth Rd|Cookeville|TN|38580|(931) 498-9702
 w714731866|God's Heritage Church|36.2621|-85.3731|||Cookeville|TN
 w718882582|Brotherton Freewill Baptist Church|36.1902|-85.3755|baptist||Cookeville|TN
 w719038733|Christ Church Fellowship|36.2520|-85.9537|nondenom|209 3rd Avenue West|Carthage|TN|37030
 w719081375|The Refuge Assembly of God|36.2482|-85.9524|pentecostal|208 Upper Ferry Road|Carthage|TN|37030|||Su 11:00
-w719488097|East Carthage Bapatist Church|36.2491|-85.9449|||Carthage|TN
-w719714517|Douglas Chapel|36.2210|-85.3688|||Cookeville|TN
+w719488097|East Carthage Bapatist Church|36.2491|-85.9449|baptist|228 McGinness Ave|Carthage|TN|37030|(615) 735-9762
+w719714517|Douglas Chapel|36.2210|-85.3688|baptist|7150 Douglas Chapel Rd|Cookeville|TN|38506||http://douglaschapelfwb.wix.com/mainpage
 w723127082|Henry's Chapel|36.2342|-85.3961|||Cookeville|TN
-w724724456|Brotherton Baptist Church|36.1893|-85.3845|baptist||Cookeville|TN
+w724724456|Brotherton Baptist Church|36.1893|-85.3845|baptist|7206 Brotherton Mountain Rd|Cookeville|TN|38506
 w727091541|Pleasant Ridge Church|36.2358|-85.3071|||Cookeville|TN
 w727339745|Shady Grove Church|36.1890|-85.3223|||Cookeville|TN
-w729756724|Woodcliff Church|36.1579|-85.3042|||Monterey|TN
-w730185334|Brotherton United Methodist Church|36.1889|-85.3876|methodist||Cookeville|TN
-w734652208|Monterey Church of the Nazarene|36.1491|-85.2680|nazarene||Monterey|TN
-w734832452|Monterey United Methodist Church|36.1482|-85.2671|methodist||Monterey|TN
-w734865278|Monterey Church of Christ|36.1512|-85.2696|churchofchrist||Monterey|TN
-w735176625|Victory Christian Center|36.1520|-85.2697|||Monterey|TN
-w736927465|Buckner Chapel|36.1568|-85.2406|||Monterey|TN
-w738851445|Hope in Christ Fellowship Church|36.1514|-85.2577|||Monterey|TN
+w729756724|Woodcliff Church|36.1579|-85.3042|baptist|13100 Woodcliff Rd|Monterey|TN|38574|(931) 839-8465
+w730185334|Brotherton United Methodist Church|36.1889|-85.3876|methodist|6550 Buck Mountain Rd|Cookeville|TN|38506|(615) 308-3562|https://www.umc.org/find-a-church/church
+w734652208|Monterey Church of the Nazarene|36.1491|-85.2680|nazarene|110 N Poplar St|Monterey|TN|38574|(931) 839-2609
+w734832452|Monterey United Methodist Church|36.1482|-85.2671|methodist|120 E Commercial Ave|Monterey|TN|38574|(931) 839-2720|http://ronniepierce.org
+w734865278|Monterey Church of Christ|36.1512|-85.2696|churchofchrist|308 W Crawford Ave|Monterey|TN|38574|(931) 839-2660|http://monterey.churchofchrist.info/
+w735176625|Victory Christian Center|36.1520|-85.2697||125 S Oak St|Monterey|TN|38574|(931) 839-6068|https://victory-christian-center-tn-2.hub.biz/
+w736927465|Buckner Chapel|36.1568|-85.2406||1711 Anderson Rd|Monterey|TN|38574
+w738851445|Hope in Christ Fellowship Church|36.1514|-85.2577||315 Peter Ave|Monterey|TN|38574|(833) 315-4673|http://www.hopeinchristfellowship.com/
 w738851457|Standing Stone Baptist Church|36.1524|-85.2589|baptist||Monterey|TN
-w739085072|Standing Stone Church of Christ|36.1462|-85.2608|churchofchrist||Monterey|TN
-w744322968|Second Freewill Baptist Church|36.1399|-85.2595|baptist||Monterey|TN
-w746263040|Monterey Community Church|36.1456|-85.2660|nondenom||Monterey|TN
-w814571181|Primera Iglesia Evangel Jesus|36.1460|-85.2677|||Monterey|TN||||||es
-w814571192|Monterey Freewill Baptist Church|36.1448|-85.2681|baptist||Monterey|TN
-w825214690|Wesleyan Church|36.1426|-85.2674|methodist||Monterey|TN
-w841308907|Sand Springs Baptist Church|36.1300|-85.3444|baptist||Cookeville|TN
+w739085072|Standing Stone Church of Christ|36.1462|-85.2608|churchofchrist|385 Elmore St|Monterey|TN|38574|(931) 265-9120
+w744322968|Second Freewill Baptist Church|36.1399|-85.2595|baptist|855 E Commercial Ave|Monterey|TN|38574|(931) 839-3752
+w746263040|Monterey Community Church|36.1456|-85.2660|nondenom|301 E Commercial Ave|Monterey|TN|38574|(931) 839-2119
+w814571181|Primera Iglesia Evangel Jesus|36.1460|-85.2677||200 S Chestnut St|Monterey|TN|38574|(931) 839-3399||||es
+w814571192|Monterey Freewill Baptist Church|36.1448|-85.2681|baptist|311 S Elm St|Monterey|TN|38574|(931) 839-3433|http://www.montereytn.com/Churches.html
+w825214690|Wesleyan Church|36.1426|-85.2674|methodist|330 E New Ave|Monterey|TN|38574|(931) 584-0133
+w841308907|Sand Springs Baptist Church|36.1300|-85.3444|baptist|9388 Sand Springs Church Rd|Cookeville|TN|38574|(931) 839-3131|https://www.facebook.com/profile.php
 w841404484|Full Gospel Assembly|36.1306|-85.3410|pentecostal||Cookeville|TN
-w842256468|Rocky Point Baptist Church|36.1393|-85.3761|baptist||Cookeville|TN
+w842256468|Rocky Point Baptist Church|36.1393|-85.3761|baptist||Cookeville|TN||(931) 526-2035
 w844281559|Johnson Church|36.0626|-85.3255|||Cookeville|TN
-w844532382|Mill Creek Church|36.1129|-85.3640|||Cookeville|TN
-w844892038|Dry Valley Church|36.1061|-85.4174|||Cookeville|TN
-w844894951|Pleasant Ridge Church|36.0831|-85.3802|||Cookeville|TN
+w844532382|Mill Creek Church|36.1129|-85.3640|baptist|5221 Mill Creek School Rd|Cookeville|TN|38506|(828) 380-9206
+w844892038|Dry Valley Church|36.1061|-85.4174|presbyterian|4415 Highway 70 E|Cookeville|TN|38506
+w844894951|Pleasant Ridge Church|36.0831|-85.3802||7198 Pleasant Ridge Rd|Cookeville|TN|38583
 w848690254|Stone Seminary|36.0890|-85.4829|||Cookeville|TN
 w849629667|Mount Hernon Church|36.0839|-85.4752|||Cookeville|TN
 w854938477|Verble Church|36.1070|-85.3092|||Monterey|TN

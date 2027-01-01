@@ -1,4 +1,4 @@
-n1251713781|Fellowship Baptist Church|37.0310|-100.9322|baptist||Liberal|KS
+n1251713781|Fellowship Baptist Church|37.0310|-100.9322|baptist|310 W Pancake Blvd|Liberal|KS|67901|(620) 624-7601|http://www.fellowshipfamily.org/
 n2338822245|First Christian Church|37.7553|-100.0228|disciples|711 5th Avenue|Dodge City|KS|67801|(620) 227-8686|https://www.fccdc.com/
 n358624589|Emmanuel Church|37.2161|-100.2746|||Meade|KS
 n358624631|Friends Chapels|37.1195|-100.5793|||Liberal|KS
@@ -7,60 +7,175 @@ n358625351|Church of God in Christ|37.7806|-100.3415|pentecostal||Cimarron|KS
 n358625401|Salem Church|37.6478|-100.6893|||Copeland|KS
 n358625430|Hope Church|37.6492|-100.0060|||Dodge City|KS
 n358625434|Church of God in Christ|37.6209|-100.4799|pentecostal||Montezuma|KS
-n358625436|Gospel Fellowship Church|37.5764|-100.4335|||Montezuma|KS
+n358625436|Gospel Fellowship Church|37.5764|-100.4335|||Montezuma|KS||(620) 846-2663
 n358625438|Cave Church|37.5478|-100.2707|||Ensign|KS
-n358638443|First United Church|37.0564|-100.9399|||Liberal|KS
+n358638443|First United Church|37.0564|-100.9399|presbyterian|1551 N Western Ave|Liberal|KS|67901|(620) 624-5487|http://www.fpcliberal.org
 n358642092|All Nation Pentecostal Church|37.0495|-100.9210|pentecostal||Liberal|KS
 n358642095|Apostolic Faith Church|37.0295|-100.9263|pentecostal||Liberal|KS
-n358642098|Bible Way Church of God in Christ|37.0395|-100.9285|pentecostal||Liberal|KS
+n358642098|Bible Way Church of God in Christ|37.0395|-100.9285|pentecostal||Liberal|KS||(620) 624-4181
 n358642101|Calvary Mennonite Church|37.0256|-100.9182|mennonite||Liberal|KS
-n358642104|Church of Christ|37.0420|-100.9246|churchofchrist||Liberal|KS
-n358642106|Church of the Nazarene|37.0643|-100.9245|nazarene||Liberal|KS
-n358642109|Community Baptist Church|37.0428|-100.9152|baptist||Liberal|KS
+n358642104|Church of Christ|37.0420|-100.9246|churchofchrist||Liberal|KS||(620) 624-8655|http://church-of-christ.org
+n358642106|Church of the Nazarene|37.0643|-100.9245|nazarene|2211 Zinnia Ln|Liberal|KS|67901|(405) 406-4398|http://www.nazarene.org/
+n358642109|Community Baptist Church|37.0428|-100.9152|baptist|521 N Nebraska Ave|Liberal|KS|67901|(620) 624-2770
 n358642119|First Assembly of God Church|37.0581|-100.9410|pentecostal||Liberal|KS
-n358642121|First Baptist Church|37.0406|-100.9285|baptist||Liberal|KS
+n358642121|First Baptist Church|37.0406|-100.9285|baptist|204 N Sherman Ave|Liberal|KS|67901|(620) 624-1641|http://www.fbcliberal.org/
 n358642123|First Christian Church|37.0486|-100.9307|disciples||Liberal|KS
 n358642125|First Church of Christ Science|37.0472|-100.9313|||Liberal|KS
 n358642128|First Church of God|37.0472|-100.9277|pentecostal||Liberal|KS
-n358642129|First Southern Baptist Church|37.0447|-100.9399|baptist||Liberal|KS
-n358642132|First United Methodist Church|37.0406|-100.9246|methodist||Liberal|KS
+n358642129|First Southern Baptist Church|37.0447|-100.9399|baptist|621 N Western Ave|Liberal|KS|67901|(620) 624-0186|http://www.fsbcliberal.com
+n358642132|First United Methodist Church|37.0406|-100.9246|methodist|116 W 3rd St|Liberal|KS|67901|(620) 624-8401|http://liberalfirstumc.org/
 n358642134|Good Shepherd Lutheran Church|37.0392|-100.9371|lutheran||Liberal|KS
 n358642135|Grace Baptist Temple|37.0378|-100.9277|baptist||Liberal|KS
-n358642138|Grace Lutheran Church|37.0503|-100.9393|lutheran||Liberal|KS
+n358642138|Grace Lutheran Church|37.0503|-100.9393|lutheran|1200 W 11th St|Liberal|KS|67901|(620) 624-5900|http://www.gracelutheran-ks.org/
 n358642142|Holy Sanctuary Church of God in Christ|37.0364|-100.9341|pentecostal||Liberal|KS
-n358642150|Liberal Friends Church|37.0559|-100.9410|quaker|1650 North Western Avenue|Liberal|KS|67901
+n358642150|Liberal Friends Church|37.0559|-100.9410|quaker|1650 North Western Avenue|Liberal|KS|67901|(620) 624-2763|https://fwccamericas.org/visitation/find-friends.aspx
 n358642151|Life Tabernacle|37.0445|-100.9338|||Liberal|KS
 n358642156|Manning Memorial Pentecostal Holiness Church|37.0281|-100.9271|pentecostal||Liberal|KS
 n358642161|New Life Spanish Mission|37.0400|-100.9266|||Liberal|KS
 n358642163|Pershing Avenue Christian Church|37.0486|-100.9271|||Liberal|KS
 n358642171|Saint Anthony Catholic Church|37.0384|-100.9282|catholic||Liberal|KS
-n358642175|South Church of God|37.0289|-100.9207|pentecostal|635 South Washington Avenue|Liberal|KS
-n358642181|Western Avenue Church of Christ|37.0353|-100.9402|churchofchrist||Liberal|KS
+n358642175|South Church of God|37.0289|-100.9207|pentecostal|635 South Washington Avenue|Liberal|KS|67901|(620) 624-6760|http://livingwaterforthesoul.com/
+n358642181|Western Avenue Church of Christ|37.0353|-100.9402|churchofchrist|215 S Western Ave|Liberal|KS|67901|(620) 624-1936|http://www.westernavecofc.org/
+o100701773445135|St Alphonsus Catholic Church|37.4374|-100.9933|catholic|603 S Tecumseh Ave|Satanta|KS|67870|(620) 649-2692|http://www.dcdiocese.org/parishes/parish-listing/75-parishes/100-st-alphonsus-church-satanta
+o101015532689034|United Methodist Church|37.4812|-100.8414|methodist|206 Carson Ave|Sublette|KS|67877|(620) 675-2203|http://subletteumc.com
+o101380409874351|United Methodist Church of Plains|37.2624|-100.5904|methodist|601 Grand Ave|Plains|KS|67869|(620) 563-7263|http://www.rollingplainsumc.com
+o102239848749637|Living Gospel Church|37.4775|-100.8591||903 W Jennie Ave|Sublette|KS|67877|(620) 675-2332|https://linktr.ee/livinggospelchurch
+o10229941392654|Trinity Lutheran Church|37.9736|-100.8538|lutheran|1010 Fleming St|Garden City|KS|67846|(620) 276-3110|https://www.trinitylutheran-gardencity.org/pre-school
+o10236578544653|First United Methodist Church|37.7737|-100.0191|methodist|210 Soule St|Dodge City|KS|67801|(620) 227-8181|http://www.FirstChurchDC.com/
+o108383013685065|First Assembly of God|37.9692|-100.8467|pentecostal|702 N Campus Dr|Garden City|KS|67846|(620) 276-3371|http://firstassemblygc.com/
+o109046365931409|Nueva Esperanza Iglesia Del Nazareno|37.7561|-100.0154||811 Avenue A|Dodge City|KS|67801|(620) 225-2256||||es
+o110052239637775|Church of the Remnant|37.9667|-100.8736||105 E Chestnut St|Garden City|KS|67846|(316) 512-1858|http://www.theremnantgc.com/
+o113568005383919|Satanta First Baptist Church|37.4377|-100.9845|baptist|109 Sioux St|Satanta|KS|67870|(620) 649-2907
+o11626070475266|Centro Cristiano LECM|37.0280|-100.9271||701 S Pershing Ave|Liberal|KS|67901|(620) 626-8282|http://www.libertadencristoinc.com/
+o118544526410738|Iglesia De Dios Casa De Adoración|37.0471|-100.9310||619 W 8th St|Liberal|KS|67901|(620) 309-8667||||es
+o119388332815751|Church of the Nazarene|37.8109|-100.3463|nazarene|406 N 1st St|Cimarron|KS|67835|(620) 855-3619|http://www.cimnaz.org/
+o120584635891530|United Methodist Church|37.4408|-100.0145|methodist|231 S Main St|Minneola|KS|67865|(620) 885-4364|http://minneolaumc.org
+o125245125070069|Oasis Church Dodge City Ks|37.7366|-100.0338||W Beeson Rd & S 14th Ave|Dodge City|KS|67801|(620) 886-5138
+o127048029207076|High Plains House of Prayer|37.9789|-100.8604||1608 N Belmont Pl|Garden City|KS|67846|(620) 214-3253|https://www.hphopgc.com/
+o127924677662954|Iglesia Bautista Emanuel|37.7612|-100.0050|baptist|1400 Avenue H|Dodge City|KS|67801|(620) 225-3212||||es
+o136125322666765|First Baptist Church|37.2834|-100.3341|baptist|510 E Rainbelt St|Meade|KS|67864|(620) 873-2082|http://www.meadecountyecodevo.com/fbc.htm
+o137068694812727|St. Anthonys Catholic Church Liberal ks|37.0389|-100.9348|catholic|15 S Calhoun Ave|Liberal|KS|67901
+o138130967154569|Abundant Life Family Church|37.7920|-100.0166||3301 Avenue A|Dodge City|KS|67801|(620) 227-3303|http://alfcdc.com/
+o139631493402267|First Christian Church, Liberal, KS- Disciples of Christ|37.0490|-100.9221|disciples|10 S Clay Ave|Liberal|KS|67901|(620) 624-2469|http://www.fccliberal.org/
+o140498665747080|Kismet United Methodist Church|37.2076|-100.6997|methodist|806 Main St|Kismet|KS|67859|(620) 563-7319
+o141778143502826|Gathering Dodge City|37.7538|-100.0196||308 Gunsmoke St|Dodge City|KS|67801|(620) 271-4818|https://pushpay.com/pay/thegatheringdodgecity
+o142931451404360|Garden Valley Church|37.9800|-100.8659||1701 N 3rd St|Garden City|KS|67846|(620) 276-7410|http://www.gardenvalleychurch.com/
+o143499248708278|Saint John Lutheran Church|37.2877|-100.3378|lutheran|208 E Grant St|Meade|KS|67864|(620) 873-2966|https://www.stjohnmeade.com/
+o148287310453239|Emmanuel Mennonite Church|37.2811|-100.3351|mennonite|417 Green St|Meade|KS|67864|(620) 873-2742|http://www.emmanuelmc.org
+o150022003345563|First Church of God|37.7644|-100.0166|pentecostal|1701 Central Ave|Dodge City|KS|67801|(620) 225-5230|https://www.dodgecityfirstcog.com/
+o151901770063517|Iglesia Pentecostal Unida Hispana|37.0423|-100.9250|pentecostal|416 N Grant Ave|Liberal|KS|67901|(620) 482-0083|http://www.ipuh.us/|||es
+o153177821989994|Iglesia Templo Bautista Fundamental Independiente|37.7376|-100.0325|baptist|804 S 14th Ave|Dodge City|KS|67801|(620) 255-3470||||es
+o155116536013203|CrossWalk Christian Church|37.4412|-100.0136||232 S Main St|Minneola|KS|67865|(620) 885-5052|http://crosswalkchristian.com/
+o160055359169493|First Baptist Church|37.8069|-100.3324|baptist|1001 E Ave A|Cimarron|KS|67835|(620) 855-7727|http://www.firstbaptistcimarron.com/
+o163375603167283|First Southern Baptist Church|37.7900|-100.0324|baptist|3106 N 14th Ave|Dodge City|KS|67801|(620) 227-6722|http://www.fsbcdodgecity.com/
+o166250994294066|First Baptist Church|37.2591|-100.5934|baptist|310 Indiana St|Plains|KS|67869|(620) 563-7888|https://www.firstdallas.org
+o167988225725362|Pierceville Federated Church|37.8805|-100.6750||203 E Ave A|Pierceville|KS|67868|(620) 335-5147|https://www.piercevillechurch.com
+o173018526740950|Iglesia Cristiana Apostoles Y Profetas|37.9798|-100.8972||2202 Buffalo Jones Ave|Garden City|KS|67846|||||es
+o174365282828325|United Methodist Church - Ministerio Casa De Oración|37.7728|-100.0191|methodist|210 Soule St|Dodge City|KS|67801|(308) 672-8328
+o179222032080487|Minneola Community Church|37.4422|-100.0121|nondenom|204 E Elm St|Minneola|KS|67865|(620) 885-4457|https://minneolacommunity.com/
+o179381187630512|Templo Emmanuel Asambleas de Dios GCKS|37.9765|-100.8862|pentecostal|1401 Buffalo Jones Ave|Garden City|KS|67846|(620) 275-7667|https://ag.org/church|||es
+o186247329863139|Emmanuel Southern Baptist Church|37.0560|-100.9412|baptist|1550 N Western Ave|Liberal|KS|67901|(620) 624-5952|https://www.sbc.net
+o187785984638304|Christ Church of Haskell County|37.4809|-100.8435||204 S Inman St|Sublette|KS|67877|(620) 675-5720
+o188695729629990|United Methodist Church|37.2868|-100.3429|methodist|203 N Park St|Meade|KS|67864|(620) 873-2402|http://www.umc.org/find-a-church/church/68428
+o192152344958951|Copeland Christian Church|37.5396|-100.6287||307 Thatcher St|Copeland|KS|67837|(620) 668-5432|http://www.facebook.com/copelandchristianchurch
+o196850804836140|Iglesia De Dios Pentecostal MI|37.0380|-100.9285|pentecostal|419 W 1st St|Liberal|KS|67901|(580) 461-9606|https://www.mapquest.com/.../iglesia-de-dios-pentecostal-357705381|||es
+o197898719156143|Iglesia Adventista Distrito Garden City|37.9752|-100.8904|adventist|1801 W Kansas Ave|Garden City|KS|67846|(316) 670-0384||||es
+o200059884365739|Valleyview Bible Church|37.8177|-100.3471|nondenom|908 N Main St|Cimarron|KS|67835|(620) 855-3571|http://valleyviewcimarron.com/
+o200806666935570|Grace Bible Church|37.9887|-100.8295|nondenom|2595 N Jennie Barker Rd|Garden City|KS|67846|(620) 275-6701|http://www.gracebiblegc.org/index.html
+o201013321131814|Plymell Union Church|37.8100|-100.8712||25 W Plymell Rd|Garden City|KS|67846|(620) 276-6160|https://www.plymellunionchurch.com/
+o202766575899418|Iglesia De Jesucristo Palabra Miel Maranatha|37.0289|-100.9296||216 Wilson St|Liberal|KS|67901|(620) 626-1519||||es
+o207962589159354|Ensign United Methodist Church|37.6509|-100.2349|methodist|105 Dodge St|Ensign|KS|67841|(620) 846-2393|http://www.montezumaksumc.org
+o211762633072644|Montezuma United Methodist Church|37.5963|-100.4457|methodist|100 S Escalanta St|Montezuma|KS|67867|(620) 846-2393|http://www.montezumaksumc.org/
+o212634593595920|St Anthony of Padua Catholic Church|37.0548|-100.9373|catholic|1510 N Calhoun Ave|Liberal|KS|67901|(620) 624-4135|https://stanthonyliberalks.com/
+o213430282411218|Dodge City First Baptist Church|37.7610|-100.0184|baptist|1310 N 2nd Ave|Dodge City|KS|67801|(620) 225-5541|https://www.youtube.com/channel/UCBwwPtvDakEb1DfddlKaJSg
+o218679800245345|Mennonite Evangelical Church|37.5400|-100.6249|mennonite|116 Somer Dr|Copeland|KS|67837|(620) 668-5335
+o221648542058327|St Dominic Catholic Church|37.9695|-100.8531|catholic|615 J C St|Garden City|KS|67846|(620) 276-2024|https://www.signupgenius.com/index.cfm
+o226542048462503|Old Colony Mennonite Church|37.5773|-100.5184|mennonite|8406 D D Rd|Montezuma|KS|67867
+o226722169606954|Iglesia Luterana Resurreccion|37.9706|-100.8788||518 N 11th St|Garden City|KS|67846|(620) 275-6466||||es
+o22693451422719|The Community - La Comunidad|37.9718|-100.8816||614 N 13th St|Garden City|KS|67846|(620) 287-8056|http://www.thecommunitygc.com/
+o230743576289145|Meade Emb Church|37.1688|-100.2713||22012 Road 22|Meade|KS|67864|(620) 873-2232|http://www.countrysidebiblechurch.net/
+o230862021281898|Sublette Southern Baptist Church|37.4782|-100.8584|baptist|901 W Lark Ave|Sublette|KS|67877|(620) 675-2283|http://www.sublettesbc.com/
+o236006938173613|St John Catholic Church|37.2856|-100.3459|catholic|500 W Carthage St|Meade|KS|67864|(620) 873-2102|https://meadecocatholic.org
+o241547267391777|First Presbyterian Church|37.7556|-100.0169|presbyterian|803 Central Ave|Dodge City|KS|67801|(620) 227-7101|http://www.pcusa.org
+o244584845175567|Templo Puerta del Cielo|37.0431|-100.9210||623 North grand Ave|Liberal|KS|67901|(620) 626-7797||||es
+o245156365949756|All Nations Church|37.0534|-100.9156|pentecostal|604 E 15th St|Liberal|KS|67901|(620) 391-2341|https://www.allnationschurch.com/
+o247670034348742|Cimarron United Methodist Church|37.8073|-100.3454|methodist|108 N 2nd St|Cimarron|KS|67835|(620) 855-3363|http://www.gbgm-umc.org/cimkalumc/
+o254701943568123|Iglesia De Cristo Maranatha Elim|37.0486|-100.9271||919 N Pershing Ave|Liberal|KS|67901|(620) 626-7144||||es
+o255570936696850|Risen Glory Church|37.0354|-100.9157||310 S Virginia Ave|Liberal|KS|67901|(620) 624-5677|https://www.youtube.com/channel/UCubZ58_YIDcyQ6wnLaAW8MQ
+o256309730004565|Satanta Methodist Church|37.4369|-100.9877|methodist|500 Arapahoe Ave|Satanta|KS|67870|(620) 649-2926|http://umc.org
+o257782372225112|Cross Connection Church|37.7953|-100.0328|pentecostal|3500 N 14th Ave|Dodge City|KS|67801|(620) 471-4777|http://CrossConnectionDC.com/
+o258925766805486|First Baptist Church|37.9740|-100.8796|baptist|1005 N 11th St|Garden City|KS|67846|(620) 275-5266|http://www.abc-usa.org/
+o261399533480464|New Generation Christian Church|37.0486|-100.9271||919 N Pershing Ave|Liberal|KS|67901|(214) 971-3709
+o263885203552851|Church of the Nazarene|37.2807|-100.3398|nazarene|510 S Fowler St|Meade|KS|67864|(620) 873-2951|http://www.meadenaz.org/
+o267364531374094|Redeemer Bible Church|37.0561|-100.9412|nondenom|1550 N Western Ave|Liberal|KS|67901|(620) 655-1310|http://www.rbcliberal.com/
+o267629308713500|Sublette Church of the Nazarene|37.4798|-100.8421|nazarene|302 Wooten St|Sublette|KS|67877|(620) 640-2832|http://sublettekansas.com/churches
+o267679949117713|First Christian Church|37.9667|-100.8724|disciples|306 N 7th St|Garden City|KS|67846|(620) 275-5411
+o268882997031275|Dodge City Seventh-day Adventist Church|37.7692|-100.0333|adventist|2003 N 14th Ave|Dodge City|KS|67801|(620) 227-7816|http://www.dodgecity22.adventistchurchconnect.org/
+o271191795006646|St. Patrick Catholic Church|37.2629|-100.5952|catholic|613 Superior St|Plains|KS|67869|(620) 563-7663|https://meadecocatholic.org/
+o272557978193017|Templo La Hermosa|37.7412|-100.0142||305 Wilroads Garden Rd|Dodge City|KS|67801|(620) 225-0610||||es
+o27601298417915|New Life Community Church|37.9972|-100.8483|nondenom|3101 Campus Dr|Garden City|KS|67846|(620) 805-6035|https://www.newlifechurchgc.org/
+o277531370682939|First Christian Church|37.8091|-100.3478|disciples|302 N Main St|Cimarron|KS|67835|(620) 855-3311|http://cimarronfcc.com/
+o277603976580874|Holy Cross Lutheran Church|37.7732|-100.0206|lutheran|2200 3rd Ave|Dodge City|KS|67801|(620) 227-6204|http://www.hclcdodgecity.org/
+o279653850554747|Trinity Faith Church Liberal Kansas|37.0132|-100.9120||2264 Kansas Ave|Liberal|KS|67901|(620) 624-5729|http://www.trinityliberal.com/
+o280476543636448|First Southern Baptist Church|37.9915|-100.8649|baptist|2708 N 3rd St|Garden City|KS|67846|(620) 276-7859|http://www.fsbcgc.com
+o28865695161636|Heaven Bound Cowboy Church|37.7322|-100.0185||1202 S 2nd Ave|Dodge City|KS|67801|(620) 789-0832|http://www.americanfcc.org/
+o29850741655390|Iglesia Adventista de Liberal Kansas|37.0481|-100.9221|adventist||Liberal|KS||||||es
+o36813241466656|Cornerstone Church Dodge City|37.7715|-100.0354||2101 N 14th Ave|Dodge City|KS|67801|(620) 275-5965|https://linktr.ee/cornerstonechurchswks
+o37689626039480|Iglesia De Dios Manantial De|37.0472|-100.9276||800 N Pershing Ave|Liberal|KS|67901|(620) 624-6121|http://radiomanantialvida.com/|||es
+o38874213282912|Morningside Community Church|37.5960|-100.4346|nondenom|100 S Apache Dr|Montezuma|KS|67867|(620) 846-2342|http://www.morningsidecommunitychurch.com/our-pastor.html
+o44181650456822|La Primera Bautista Hispana|37.0296|-100.9263|baptist|122 Wilson St|Liberal|KS|67901|(620) 626-5335||||es
+o45940703991541|Christ the King Lutheran Church|37.7367|-100.0278|lutheran|1008 W Beeson Rd|Dodge City|KS|67801|(620) 225-4812|http://dodgecitylutheran.com/
+o50977175258498|Garden City Church of Christ|37.9964|-100.8501|churchofchrist|1715 Pioneer Rd|Garden City|KS|67846|(620) 276-2500|http://gcchurchofchrist.com/
+o52079992791830|First Assembly Of God|37.7749|-100.0343|pentecostal|2301 N 14th Ave|Dodge City|KS|67801|(620) 227-3880|https://www.dumas1ag.org
+o52911290331333|Faith Tabernacle Church|37.0433|-100.9224||514 N Kansas Ave|Liberal|KS|67901|(620) 624-7565|http://www.faithtabliberal.org/
+o53843714782835|Celebration Church of Dodge City KS|37.7342|-100.0221||300 W McArtor Rd|Dodge City|KS|67801|(620) 227-6495|https://victorylife.ca
+o54180844996946|Dodge City Church Of The Nazarene|37.7884|-100.0354|nazarene|1700 W Ross Blvd|Dodge City|KS|67801|(620) 225-5835|http://dcnaz.org/
+o55951654140843|Iglesia Cristiana Hispana|37.9731|-100.8788||428 Buffalo Jones Ave|Garden City|KS|67846|||||es
+o60748499033327|Centro Familiar Ad|37.0454|-100.9241|pentecostal|127 W 7th St|Liberal|KS|67901|(620) 417-3855
+o66948089206232|HWY 50 Chapel|37.8313|-100.4490||509 N Rush St|Ingalls|KS|67853|(620) 272-1124
+o69349411132615|Central Christian Church|37.0430|-100.9237||500 N Lincoln Ave|Liberal|KS|67901|(620) 624-5280|http://www.liberalcentral.church/
+o70564819735746|Lighthouse Pentecostal Church|37.0393|-100.9400|pentecostal|11 S Western Ave|Liberal|KS|67901|(620) 655-3195
+o70936015323200|Dodge City Church of Christ|37.7750|-100.0156|churchofchrist|2300 Central Ave|Dodge City|KS|67801|(620) 227-2812|http://www.dckschurchofchrist.org
+o75914946836488|Catholic Diocese of Dodge City|37.7572|-100.0165|catholic|910 Central Ave|Dodge City|KS|67801|(620) 227-1500|http://www.dcdiocese.org/
+o76548420006165|IDDPMI Nuevo Amanecer|37.9648|-100.8548||1517 E Fulton St|Garden City|KS|67846|(620) 214-4227
+o76609897553898|Seeds of Hope Church|37.4813|-100.8431||118 S Inman St|Sublette|KS|67877|(620) 675-8395|https://m.me/seedschurch
+o80188621632538|Christian Church|37.4388|-100.0187||412 S Pine St|Minneola|KS|67865|(620) 885-4396
+o80548738416520|Iglesia Cristiana Liberado En|37.7350|-100.0156||1001 Minneola Rd|Dodge City|KS|67801|(620) 225-8877||||es
+o80976051389055|New Beginnings Church|37.0608|-100.9400||2021 N Western Ave|Liberal|KS|67901|(620) 624-4479|https://www.nbcliberal.org/
+o8127270716679|Hannon FWB Church|37.0497|-100.9146||1051 N Mo-K|Liberal|MO|64762|(417) 843-6616|http://www.hannonfwbc.com/
+o82711409555583|Vida Abundante|37.9621|-100.8711||208 S 5th St|Garden City|KS|67846|(620) 937-0541|http://asambleaapostolica.org/
+o86697834252361|St Mary Catholic Church|37.9696|-100.8800|catholic|509 St John St|Garden City|KS|67846|(620) 275-4204|https://stmarygc.com/
+o875817572359|Healing Hearts Ministries Worldwide|37.0324|-100.9109||554 E Pancake Blvd|Liberal|KS|67901
+o91617645009572|Believer's Ministry Church|37.0232|-100.9312||1071 S Clay Ave|Liberal|KS|67901|(620) 655-1644
+o92213145907301|Turning Point Church of the Nazarene|37.9924|-100.8464|nazarene|2720 N Campus Dr|Garden City|KS|67846|(620) 275-4278|http://www.tpcnaz.com/
+o97803772096122|Iglesia Adventista del Septimo Dia Hispana de Dodge City|37.7405|-100.0329|adventist|700 S 14th Ave|Dodge City|KS|67801|(620) 255-4109||||es
+o98650097631637|Fowler Christian Church - Fowler, KS|37.3829|-100.1993||600 Elm St|Fowler|KS|67844|(620) 646-6157
+o99402549109358|Bible Baptist Church|37.7620|-100.0168|baptist|1411 Central Ave|Dodge City|KS|67801|(620) 225-5703|https://www.bbccoffeyville.com
 w1063120993|Cathedral of Our Lady of Guadalupe|37.7934|-100.0351|catholic|3231 North 14th Street|Dodge City|KS|67801|(620) 225-4802|https://dodgecitycathedral.com/
 w1120006588|Saint Paul United Methodist Church|37.0222|-100.9305|methodist||Liberal|KS
-w1138279029|Fellowship Baptist Church|37.9675|-100.8644|baptist||Garden City|KS
-w1138279046|Second Baptist Church|37.9755|-100.8717|baptist|1107 North Main Street|Garden City|KS|67846
-w1138279047|First United Methodist Church|37.9756|-100.8706|methodist|1106 North Main Street|Garden City|KS|67846||https://www.fumcgc.com/
-w1138279055|Community Congregational Church|37.9698|-100.8657|ucc||Garden City|KS
-w1138331464|First Baptist Church|37.9908|-100.9918|baptist|403 Emmanuel Drive|Holcomb|KS|67851
-w1138342365|Church of Brethren|37.9696|-100.8755|mennonite||Garden City|KS
-w1373473449|Saint Cornelius Episcopal Church|37.7546|-100.0181|episcopal|200 West Spruce Street|Dodge City|KS|67801
-w1434228342|The Apostolic Church|37.9744|-100.8350|pentecostal||Garden City|KS
-w1434228343|Garden City Primera Iglesia del Nazareno|37.9743|-100.8341|nazarene||Garden City|KS||||||es
-w1492687982|Saint Thomas Episcopal Church|37.9715|-100.8722|episcopal|712 North Main Street|Garden City|KS|67846
-w1492719519|Saint Andrew's Episcopal Church|37.0438|-100.9259|episcopal|521 North Sherman Avenue|Liberal|KS
-w317130817|Cornerstone Church|37.9950|-100.8763|||Garden City|KS
+w1138279029|Fellowship Baptist Church|37.9675|-100.8644|baptist|506 N 1st St|Garden City|KS|67846|(620) 275-5304|http://www.fellowshipgc.com/
+w1138279046|Second Baptist Church|37.9755|-100.8717|baptist|1107 North Main Street|Garden City|KS|67846|(620) 276-2805|http://second.org/en/summeratsecond.aspx
+w1138279047|First United Methodist Church|37.9756|-100.8706|methodist|1106 North Main Street|Garden City|KS|67846|(620) 275-9171|https://www.fumcgc.com/
+w1138279055|Community Congregational Church|37.9698|-100.8657|ucc|710 N 3rd St|Garden City|KS|67846|(620) 275-5623|http://c3gck.com/
+w1138331464|First Baptist Church|37.9908|-100.9918|baptist|403 Emmanuel Drive|Holcomb|KS|67851|(620) 277-0858|http://www.fbcholcomb.com/
+w1138342365|Church of Brethren|37.9696|-100.8755|mennonite|505 N 8th St|Garden City|KS|67846|(620) 276-7391|http://www.gardencitycob.org/
+w1373473449|Saint Cornelius Episcopal Church|37.7546|-100.0181|episcopal|200 West Spruce Street|Dodge City|KS|67801|(620) 227-6975|http://www.stcorneliuschurch.org/
+w1434228342|The Apostolic Church|37.9744|-100.8350|pentecostal|3102 E Schulman Ave|Garden City|KS|67846|(620) 272-4780|https://www.tacofgc.org/
+w1434228343|Garden City Primera Iglesia del Nazareno|37.9743|-100.8341|nazarene|3150 E Schulman Ave|Garden City|KS|67846|(620) 640-9491||||es
+w1492687982|Saint Thomas Episcopal Church|37.9715|-100.8722|episcopal|712 North Main Street|Garden City|KS|67846|(620) 276-3173|http://www.episcopalchurch.org/parish/st-thomas-episcopal-church-garden-city-ks
+w1492719519|Saint Andrew's Episcopal Church|37.0438|-100.9259|episcopal|521 North Sherman Avenue|Liberal|KS|67901|(620) 624-3944|http://diowks.org/
+w317130817|Cornerstone Church|37.9950|-100.8763||2901 N 8th St|Garden City|KS|67846|(620) 275-5965|http://cornerstone.one
 w449572164|Bible Christian Church & Academy|37.9903|-100.8554||1501 East Mary Street|Garden City|KS|67846|(620) 276-8356|https://biblechristiangc.com/
-w449584806|Word of Life Church|37.9976|-100.8649||3004 North 3rd Street|Garden City|KS|67846
+w449584806|Word of Life Church|37.9976|-100.8649||3004 North 3rd Street|Garden City|KS|67846|(620) 276-3825|http://www.thewolc.org/
 w449588476|Church of the Nazzarine|37.9925|-100.8463|||Garden City|KS
-w449591170|Garden City Adventist Church|37.9928|-100.8536|adventist|2710 Fleming Street|Garden City|KS|67846||https://www.gardencitysdachurch.com/
-w449591172|The Presbyterian Church at Garden City|37.9934|-100.8509|presbyterian|1719 Texas Street|Garden City|KS|67846||https://pcgardencity.org
-w449595424|St. James Lutheran Church|37.9789|-100.8606|lutheran|1608 Belmont Place|Garden City|KS|67846|(620) 275-5108
-w582699904|Grace Community Church|37.7883|-100.0235|nondenom|500 West Ross Boulevard|Dodge City|KS|67801
+w449591170|Garden City Adventist Church|37.9928|-100.8536|adventist|2710 Fleming Street|Garden City|KS|67846|(620) 275-9356|https://www.gardencitysdachurch.com/
+w449591172|The Presbyterian Church at Garden City|37.9934|-100.8509|presbyterian|1719 Texas Street|Garden City|KS|67846|(620) 275-9141|https://pcgardencity.org
+w449595424|St. James Lutheran Church|37.9789|-100.8606|lutheran|1608 Belmont Place|Garden City|KS|67846|(620) 275-5108|http://stjameslutheranchurchgardencityks.com/
+w582699904|Grace Community Church|37.7883|-100.0235|nondenom|500 West Ross Boulevard|Dodge City|KS|67801|(620) 225-5033|http://www.graceccdodge.org/
 w681525388|Three Hierarchs Orthodox Christian Church|37.9839|-100.8696|orthodox|2009 North Main Street|Garden City|KS|67846|(620) 271-0811|http://orthodoxkansas.org/ThreeHierarchs.html|Sa 17:30-18:15; Su 10:00-11:45
 w847288208|Morning Side Church|37.5960|-100.4346|||Montezuma|KS
-w847811025|Fowler Friends Church|37.3810|-100.1964|quaker||Fowler|KS
-w847811066|Fowler Catholic Church|37.3803|-100.2010|catholic||Fowler|KS
+w847811025|Fowler Friends Church|37.3810|-100.1964|quaker|400 Pine St|Fowler|KS|67844|(620) 646-5671|http://friends.church
+w847811066|Fowler Catholic Church|37.3803|-100.2010|catholic|411 W 4th Ave|Fowler|KS|67844|(620) 646-5297|http://www.dcdiocese.org/parishes/parish-listing/75-parishes/69-st-anthony-parish-fowler
 w886023397|Minneola Reformed Presbyterian Church|37.4391|-100.0167|reformed|401 Maple Street|Minneola|KS|67865|(620) 885-4346
-w98084196|Ingalls Community Bible Church|37.8294|-100.4529|nondenom||Ingalls|KS
-w98084208|Saint Stanislaus Catholic Church|37.8297|-100.4506|catholic||Ingalls|KS
+w98084196|Ingalls Community Bible Church|37.8294|-100.4529|nondenom|212 N Main St|Ingalls|KS|67853|(620) 335-5305|http://www.ingallscommunitybiblechurch.weebly.com/
+w98084208|Saint Stanislaus Catholic Church|37.8297|-100.4506|catholic|200 Rush St|Ingalls|KS|67853|(620) 335-5202|http://StStanislausIngalls.com/

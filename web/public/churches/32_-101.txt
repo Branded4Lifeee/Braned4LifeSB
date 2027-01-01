@@ -8,80 +8,153 @@ n356709914|Liberty Church|32.6359|-100.4243|||Sweetwater|TX
 n356713141|Newman Church|32.6163|-100.2138|||Sweetwater|TX
 n356713326|North Roby Church|32.8062|-100.3993|||Roby|TX
 n356714301|Payne Church|32.2932|-100.8143|||Colorado City|TX
-n356718919|Pioneer Church|32.3487|-100.1029|||Merkel|TX
+n356718919|Pioneer Church|32.3487|-100.1029|methodist|7425 FM126|Merkel|TX|79536|(325) 846-4417
 n356718953|Plainview Church|32.3529|-100.9001|||Colorado City|TX
 n356720496|Sacred Heart Church|32.8865|-100.2645|catholic||Hamlin|TX
 n356724000|Shiloh Church|32.5862|-100.1007|||Merkel|TX
-n356834349|East Side Church of Christ|32.8923|-100.1176|churchofchrist||Hamlin|TX
-n356834365|Church of the Nazarene|32.8826|-100.1295|nazarene||Hamlin|TX
+n356834349|East Side Church of Christ|32.8923|-100.1176|churchofchrist|500 NE Ave I|Hamlin|TX|79520|(325) 576-2831
+n356834365|Church of the Nazarene|32.8826|-100.1295|nazarene|113 SW Ave C|Hamlin|TX|79520|(325) 576-2469|http://www.nazarene.org/
 n356834373|United Pentecostal Church|32.8871|-100.1245|pentecostal||Hamlin|TX
-n356836034|Bautista Primera Iglesia Church|32.4578|-100.4044|baptist||Sweetwater|TX||||||es
-n356836041|First Baptist Church|32.4423|-100.5364|baptist||Roscoe|TX
-n356836046|Greater Zion Baptist Church|32.4743|-100.3934|baptist||Sweetwater|TX
+n356836034|Bautista Primera Iglesia Church|32.4578|-100.4044|baptist|1104 Bell St|Sweetwater|TX|79556|(325) 236-6199||||es
+n356836041|First Baptist Church|32.4423|-100.5364|baptist|401 Main St|Roscoe|TX|79545|(325) 766-3818|http://fbcroscoe.weebly.com/
+n356836046|Greater Zion Baptist Church|32.4743|-100.3934|baptist|1112 E Avenue B|Sweetwater|TX|79556|(325) 235-4658
 n356836063|Church of God of Prophecy|32.4557|-100.4012|pentecostal||Sweetwater|TX
-n356836066|Saint Stephens Episcopal Church|32.4737|-100.4091|episcopal||Sweetwater|TX
+n356836066|Saint Stephens Episcopal Church|32.4737|-100.4091|episcopal|502 Locust St|Sweetwater|TX|79556|(325) 235-8408|https://ascsss.dionwt.org/
 n356838458|Apostolic Faith Church|32.7173|-100.9262|pentecostal||Snyder|TX
 n356838461|Bautista Primera Iglesia Church|32.7223|-100.9171|baptist||Snyder|TX||||||es
-n356838467|Faith Baptist Church|32.7041|-100.8974|baptist||Snyder|TX
-n356838471|First Baptist Church|32.7151|-100.9162|baptist||Snyder|TX
+n356838467|Faith Baptist Church|32.7041|-100.8974|baptist|208 37th St #5121|Snyder|TX|79549|(325) 573-9908|http://Www.faithbaptistsnyder.com/
+n356838471|First Baptist Church|32.7151|-100.9162|baptist|1701 27th St|Snyder|TX|79549|(325) 573-2631|http://fbcsnyder.org/
 n356838474|Morningside Baptist Church|32.7062|-100.8937|baptist||Snyder|TX
 n356838477|Mount Olive Baptist Church|32.7084|-100.9115|baptist||Snyder|TX
 n356838480|New Hope Baptist Church|32.7098|-100.9057|baptist||Snyder|TX
-n356838486|Primitive Baptist Church|32.7221|-100.9112|baptist||Snyder|TX
+n356838486|Primitive Baptist Church|32.7221|-100.9112|baptist|2001 Avenue M|Snyder|TX|79549|(325) 280-8105|https://www.buzzsprout.com/2466255
 n356838498|Church of God|32.7212|-100.9123|pentecostal||Snyder|TX
-r12996818|Lighthouse Assembly of God|32.4694|-100.3951|pentecostal|412 Newman Street|Sweetwater|TX|79556
-r13699734|Colonial Hill Baptist Church|32.7060|-100.9323|baptist|3506 El Paso Avenue|Snyder|TX|79549
+o103760059529601|Word Is Life Deliverance Church|32.7147|-100.8985|pentecostal|312 Coliseum Dr|Snyder|TX|79549|(325) 573-0612
+o104139745676985|First Methodist Church|32.8840|-100.1278|methodist|48 SW Avenue A|Hamlin|TX|79520|(325) 576-3851|https://www.gbhem.org
+o108878705895105|Mt Rose Baptist Church|32.4651|-100.4158|baptist|108 Hubbard St|Sweetwater|TX|79556|(325) 236-6534
+o11016837592370|Calvary Baptist Church|32.7070|-100.9245|baptist|2405 35th St|Snyder|TX|79549|(325) 573-2191|http://www.cbcsnyder.com/
+o118274880752889|Wingate Baptist Church|32.0423|-100.1064|baptist|309 County Road 395|Wingate|TX|79566|(325) 743-2120|https://www.wingate.edu
+o119478330262118|New Beginnings Abilene-Sweetwater Campus|32.4508|-100.3926||300 SE Georgia Ave|Sweetwater|TX|79556|(325) 695-5295|http://nbabilene.com/
+o127213841195269|Grace Lutheran Church|32.6852|-100.9187|lutheran|5500 College Ave|Snyder|TX|79549|(325) 436-0414|https://www.lcms.org
+o132795138712805|St Joseph Catholic Church|32.4056|-100.7191|catholic|407 S Hinson St|Loraine|TX|79532|(325) 737-1022|https://st-joseph-catholic-church-tx-9.hub.biz/
+o133816575006488|Snyder Primitive Baptist Church|32.7156|-100.9145|baptist|2001 Avenue M|Snyder|TX|79549||https://www.buzzsprout.com/2466255
+o143071539504448|StoneWater Church Snyder|32.7429|-100.9182||208 N College Ave|Snyder|TX|79549|(817) 579-9175|https://stonewaterchurch.com/
+o144664738535559|First United Methodist Church|32.3912|-100.8641|methodist|333 Chestnut St|Colorado City|TX|79512|(325) 728-5296|https://fmccity.com/
+o145237060623571|Methodist Church Parsonage|32.7471|-100.3814|methodist|305 N Church St|Roby|TX|79543|(325) 776-2308
+o145895480238814|Sylvester Baptist Church|32.7195|-100.2512|baptist|722 Co Rd 813|Sylvester|TX|79560|(325) 993-4479
+o146720258712732|Elim Assembly of God-Snyder Church|32.6989|-100.8787|pentecostal|2462 S|Snyder|TX|79549|(940) 886-7437|http://elimsnyder.net/
+o150749861751015|Maryneal Baptist Church|32.2575|-100.3955|baptist|102 County Road 608|Maryneal|TX|79535|(325) 513-7101
+o156379478288489|Roscoe First United Methodist|32.4433|-100.5380|methodist|301 Cypress St|Roscoe|TX|79545|(325) 766-3365|http://roscoemethodist.org
+o163108083705306|Fountaingate Merkel Church|32.4669|-100.0186|pentecostal|410 Trundy St|Merkel|TX|79536|(325) 665-9634
+o163559305519882|Pentecostal Church of Jesus Christ|32.4618|-100.3973|pentecostal|411 E Alabama Ave|Sweetwater|TX|79556|(325) 235-5330
+o164209462924374|New Apostolic Church of Sweetwater, Texas|32.4572|-100.4139|pentecostal|1203 W Louisiana Ave|Sweetwater|TX|79556|(325) 660-4714|http://www.newapostolicchurch.org/
+o1681016328240|East Side Church of Christ|32.7114|-100.8965|churchofchrist|201 31st St|Snyder|TX|79549|(325) 573-3583|http://www.eastsidefamily.church/
+o170279597161705|Grace Fellowship Church|32.7147|-100.9183||2700 College Ave|Snyder|TX|79549|(325) 573-5416|http://gracefellowshipsnyder.com/
+o170292643780908|First Baptist Church|32.0874|-100.3174|baptist||Blackwell|TX|79506|(325) 282-2281
+o172153942366389|First Assembly of God|32.7234|-100.9185|pentecostal|1809 College Ave|Snyder|TX|79549|(325) 573-3316|http://snyderfirstassembly.org/
+o177884060397301|Rhema Valley Family Church|32.4839|-100.3682||3304 E Broadway Ave|Sweetwater|TX|79556|(325) 235-4750|http://rhemavalleyfamilychurch.org/
+o183573474326174|Jesus Name United Pentecostal Church|32.3771|-100.8674|pentecostal|529 Concho St|Colorado City|TX|79512|(505) 635-3151|http://www.jesusnameupc.org/
+o184272572617402|Avenue D Baptist Church|32.7121|-100.8992|baptist|324 30th St|Snyder|TX|79549|(325) 573-6878|http://avenuedchurch.com/
+o195631890508395|Primera Iglesia Bautista Calvario|32.4024|-100.8658|baptist|1635 Walnut St|Colorado City|TX|79512|(325) 728-2855||||es
+o209312587874703|Sweetwater Word Of God Church|32.4707|-100.4118||311 Ash St|Sweetwater|TX|79556|(325) 236-9031
+o219299616254550|Cross Roads Baptist Church of Rotan, Texas|32.7470|-100.3804|baptist|602 FM-1657|Roby|TX|79546|(512) 971-3991|http://crossroadsrotan.weebly.com/
+o223625388563582|First Presbyterian Church|32.3913|-100.8641|presbyterian|444 Chestnut St|Colorado City|TX|79512|(325) 728-5235|https://www.fpcshared.com
+o224201434918098|Walking by Faith Ministries|32.7119|-100.9035||602 30th St|Snyder|TX|79549|(325) 436-3340
+o232585575456004|First Presbyterian Church|32.7143|-100.9170|presbyterian|2712 Avenue R|Snyder|TX|79549|(325) 573-6915
+o236055163097669|Church of Christ|32.6375|-100.7626|churchofchrist|620 Reed St|Hermleigh|TX|79526|(325) 863-5062
+o236427361903070|Holy Family Catholic Church|32.4753|-100.4049|catholic|507 Crane St|Sweetwater|TX|79556|(325) 235-2694|http://www.holyfamilyclemmons.com
+o236751379887649|New Mt Zion Baptist Church|32.3878|-100.8475|baptist|1404 College Ave|Colorado City|TX|79512|(325) 728-3006|http://www.mountzion.net/
+o238573527631266|Family Faith Center Snyder|32.7067|-100.8949||119 36th St|Snyder|TX|79549|(432) 466-4669|https://linktr.ee/ffcsnyder
+o243043416082907|Nolan United Methodist Church|32.2717|-100.2447|methodist|1624 FM 126|Nolan|TX|79537|(325) 695-8812|https://www.abilenedistrict.com/churches/nolan-umc
+o244981879726042|First Baptist Church|32.4058|-100.7127|baptist|503 S Lightfoot St|Loraine|TX|79532|(325) 737-2206|http://fbcgraham.com
+o245647780314522|Maryneal Church of Christ|32.2345|-100.4481|churchofchrist||Maryneal|TX|79535|(325) 513-7101
+o247048661489470|Trent United Methodist Church|32.4901|-100.1225|methodist|226 N Mesquite St|Trent|TX|79561|(325) 862-6146|http://www.umc.org/
+o24990723091712|Our Mother of Mercy Catholic Church|32.4582|-100.0157|catholic|1300 Locust St|Merkel|TX|79536|(325) 928-5239|http://ourmotherofmercycatholic.placeweb.site
+o25116154880621|Sweetwater Cornerstone Fellowship|32.4591|-100.4095||807 W Alabama Ave|Sweetwater|TX|79556|(325) 235-1369
+o253466292787331|First Assembly of God|32.4698|-100.4021|pentecostal|312 E Avenue B|Sweetwater|TX|79556|(325) 236-6461|http://www.1stAG-Sweetwater-TX.com/
+o254497917073718|First Assembly of God|32.4049|-100.8565|pentecostal|830 E 17th St|Colorado City|TX|79512|(325) 242-3320|https://giv.li/4itgyp
+o264566550982955|Sweetwater First Church of God|32.4758|-100.4106|pentecostal|909 Locust St|Sweetwater|TX|79556|(325) 235-5669
+o264755119392701|Central Avenue Baptist Church|32.8908|-100.1282|baptist|613 N Central Ave|Hamlin|TX|79520|(325) 576-2226
+o266240319676775|First Assembly of God Church|32.8766|-100.1239|pentecostal|847 S Central Ave|Hamlin|TX|79520|(325) 576-3433|http://ag.org
+o266623204483660|First United Methodist Church|32.4682|-100.0142|methodist|1202 S 3rd St|Merkel|TX|79536|(325) 928-5333|http://www.umc.org/
+o266895642032460|Highland Heights United Methodist Parsonage|32.4585|-100.3913|methodist|806 E New Mexico Ave|Sweetwater|TX|79556|(325) 235-5789
+o269596522213410|Emmanuel Methodist Church|32.7219|-100.9194|methodist|1911 21st St|Snyder|TX|79549
+o272992689968091|Hamlin Church of Christ|32.8840|-100.1275|churchofchrist|15 SW Ave A|Hamlin|TX|79520|(325) 576-2257|http://church-of-christ.org/
+o2769799727704|Holy Trinity Catholic Church|32.8328|-100.0021|catholic|Highway 83|Hamlin|TX|79520|(325) 823-2777
+o277871981311938|House of Hope Community Church|32.4029|-100.8669|nondenom|200 W 17th St|Colorado City|TX|79512|(325) 728-5900
+o33136074198450|Champion Baptist Church|32.3563|-100.6226|baptist|3217 FM 2319|Roscoe|TX|79545|(325) 266-1298
+o33968989094066|United Pentecostal Church|32.7110|-100.8990|pentecostal|318 31st St|Snyder|TX|79549|(325) 573-0001|http://www.upci.org
+o40223973026127|FMC Sweetwater TX|32.4726|-100.4060||309 Cedar St|Sweetwater|TX|79556|(325) 236-6617|http://www.fmcsweetwater.com/
+o45024103992304|Identity Church|32.4706|-100.4118||311 Ash St|Sweetwater|TX|79556|(325) 725-4543
+o47296433068279|Cross Roads Baptist Church|32.7992|-100.5091|baptist|602 FM-1657|Rotan|TX|79546|(325) 735-2178|http://crossroadsrotan.weebly.com/
+o48329673790090|Oak Street Baptist Church|32.3953|-100.8678|baptist|805 Oak St|Colorado City|TX|79512|(325) 728-2062
+o5079724048126|Christian Fellowship Church|32.3641|-100.9561||1357 FM2836|Colorado City|TX|79512|(325) 242-0397|https://tithe.ly/give
+o54680573260005|Deep creek Country Church|32.5681|-100.8863|||Hermleigh|TX
+o5525375298530|Calvary Baptist Church|32.8615|-100.4607|baptist|706 E 7th St|Rotan|TX|79546|(325) 735-2525|http://www.calvarybaptist.org
+o59233113008766|Union United Methodist Church|32.7285|-100.9972|methodist|5968 W US-180|Snyder|TX|79549|(325) 573-6706
+o64930130840915|Avenue B church of Christ|32.4713|-100.3992|churchofchrist|610 E Ave B|Sweetwater|TX|79556|(325) 246-9121|https://avebchurchofchrist.com/
+o71292452559948|Faith Harvest Pentecostal Church|32.4635|-100.4074|pentecostal|408 Alamo St|Sweetwater|TX|79556|(325) 235-4603
+o76035092449820|All Saints Episcopal Church|32.3898|-100.8631|episcopal|304 Locust St|Colorado City|TX|79512|(325) 728-2243|https://stephenandallsaints.org/
+o80478193287083|Heaven Bound Cowboy Church|32.7292|-100.9057||811 13th St|Snyder|TX|79549|(325) 574-1407|https://www.corporationwiki.com
+o83995768703751|Union Baptist Church|32.7289|-100.9983|baptist|6026 W US-180|Snyder|TX|79549|(325) 573-6814|https://www.youtube.com/channel/UC35ySnCdjlW6Dnyr_kJ5BLw
+o84276402164697|First Assembly of God Parsonage|32.3891|-100.7775|pentecostal|517 County Road 408|Colorado City|TX|79512|(325) 728-5029
+o85751122334823|Oak Grove Baptist Church|32.8916|-100.1184|baptist|501 NE Ave H|Hamlin|TX|79520|(325) 576-2119|http://oakgrovebaptist.com
+o87388394390393|First Baptist Church|32.4673|-100.0137|baptist|301 Locust St|Merkel|TX|79536|(325) 928-5351|http://www.fbcmerkel.com
+o87926709568064|Hamlin Foursquare Church|32.8827|-100.1308|pentecostal|113 SW Ave D|Hamlin|TX|79520|(325) 576-3276|https://www.desertchapel.org
+o95133219828074|Blackwell First Methodist Church|32.0883|-100.3156|methodist|312 Main St|Blackwell|TX|79506
+r12996818|Lighthouse Assembly of God|32.4694|-100.3951|pentecostal|412 Newman Street|Sweetwater|TX|79556|(325) 235-8702|http://www.ag.org
+r13699734|Colonial Hill Baptist Church|32.7060|-100.9323|baptist|3506 El Paso Avenue|Snyder|TX|79549|(325) 573-8596|http://www.colonialhill.org/
 r15908136|Colorado City Church of Christ|32.4103|-100.8618|churchofchrist|2239 North Austin Street|Colorado City|TX|79512
-w1019866696|First Baptist Church of Roby|32.7455|-100.3798|baptist|107 North College Street|Roby|TX|79543
-w1019866699|Roby Church of Christ|32.7450|-100.3801|churchofchrist|109 West South 1st Street|Roby|TX|79543
-w1020179535|First Baptist Church of Rotan|32.8537|-100.4656|baptist|201 North McKinley Avenue|Rotan|TX|79546
-w1020179536|First United Methodist Church of Rotan|32.8541|-100.4657|methodist|209 North McKinley Avenue|Rotan|TX|79546
-w1020179537|Rotan Church of Christ|32.8546|-100.4659|churchofchrist|301 North McKinley Avenue|Rotan|TX|79546
+w1019866696|First Baptist Church of Roby|32.7455|-100.3798|baptist|107 North College Street|Roby|TX|79543|(325) 776-2159|http://www.inallthingspray.org/biblepathway&id=17
+w1019866699|Roby Church of Christ|32.7450|-100.3801|churchofchrist|109 West South 1st Street|Roby|TX|79543|(325) 776-2496|http://www.church-of-christ.org
+w1020179535|First Baptist Church of Rotan|32.8537|-100.4656|baptist|201 North McKinley Avenue|Rotan|TX|79546|(325) 515-4321|http://www.fbcrotan.com/
+w1020179536|First United Methodist Church of Rotan|32.8541|-100.4657|methodist|209 North McKinley Avenue|Rotan|TX|79546|(325) 735-2334|http://www.umc.org
+w1020179537|Rotan Church of Christ|32.8546|-100.4659|churchofchrist|301 North McKinley Avenue|Rotan|TX|79546|(325) 735-2344
 w1020185723|Saint Joseph Catholic Church|32.8590|-100.4652|catholic|303 East Lee Street|Rotan|TX|79546|(325) 267-6413
-w1023122999|37th Street Church of Christ|32.7052|-100.9272|churchofchrist|2500 37th Street|Snyder|TX|79549
-w1176841969|Calvary Baptist Church|32.4030|-100.8523|baptist|1025 15th Street|Colorado City|TX|79512
-w1176846916|St. Ann Catholic Church|32.4067|-100.8672|catholic|2005 Walnut Street|Colorado City|TX|79512
+w1023122999|37th Street Church of Christ|32.7052|-100.9272|churchofchrist|2500 37th Street|Snyder|TX|79549|(325) 573-0154|http://37thcoc.org/
+w1176841969|Calvary Baptist Church|32.4030|-100.8523|baptist|1025 15th Street|Colorado City|TX|79512|(325) 728-2262|http://calvaryes.org/
+w1176846916|St. Ann Catholic Church|32.4067|-100.8672|catholic|2005 Walnut Street|Colorado City|TX|79512|(325) 728-3252|https://stanncoloradocity.ucraft.site/
 w1176968629|St. James Baptist Church|32.3912|-100.8563|baptist|804 East 5th Street|Colorado City|TX|79512
-w1176968632|New Life Bible Ministries|32.4037|-100.8603||1644 Hickory Street|Colorado City|TX|79512
-w1177344597|Christian Temple|32.4064|-100.8610||1927 Hickory Street|Colorado City|TX|79512
+w1176968632|New Life Bible Ministries|32.4037|-100.8603||1644 Hickory Street|Colorado City|TX|79512|(325) 728-2119
+w1177344597|Christian Temple|32.4064|-100.8610||1927 Hickory Street|Colorado City|TX|79512|(325) 728-5944|http://christiantemplechurch.net/
 w1177353251|First United Methodist Church Loraine|32.4078|-100.7116|methodist|400 South Main Street|Loraine|TX|79532
-w1285211312|4th and Elm Church of Christ|32.4740|-100.4075|churchofchrist|400 Elm Street|Sweetwater|TX|79556
+w1285211312|4th and Elm Church of Christ|32.4740|-100.4075|churchofchrist|400 Elm Street|Sweetwater|TX|79556|(325) 235-8696|http://4thandelm.com
 w1287424502|Trinity Baptist Church|32.4841|-100.4015|baptist|1503 Crescent Drive|Sweetwater|TX|79556|(325) 235-2991|https://www.trinitysweetwater.com/
-w1287435956|Sweetwater Church of God|32.4739|-100.4049|pentecostal|506 East 4th Street|Sweetwater|TX|79556
-w1287435957|First Presbyterian Church|32.4813|-100.4042|presbyterian|1311 McCauley Street|Sweetwater|TX|79556
-w1510754385|Our Lady of Guadalupe Catholic Church|32.7288|-100.9083|catholic|1313 Avenue K|Snyder|TX|79549|(325) 573-6772
-w564732582|Highland Heights United Methodist Church|32.4514|-100.3983|methodist|1801 Lamar Street|Sweetwater|TX|79556
+w1287435956|Sweetwater Church of God|32.4739|-100.4049|pentecostal|506 East 4th Street|Sweetwater|TX|79556|(325) 235-2186|http://www.sweetwatercog.com
+w1287435957|First Presbyterian Church|32.4813|-100.4042|presbyterian|1311 McCauley Street|Sweetwater|TX|79556|(325) 235-5491|http://www.fpcsweetwater.org/
+w1510754385|Our Lady of Guadalupe Catholic Church|32.7288|-100.9083|catholic|1313 Avenue K|Snyder|TX|79549|(325) 573-6772|http://www.ologsnyder.weconnect.com
+w564732582|Highland Heights United Methodist Church|32.4514|-100.3983|methodist|1801 Lamar Street|Sweetwater|TX|79556|(325) 235-2454|http://www.umc.org
 w728923988|Snyder First Church of the Nazarene|32.6989|-100.8786|nazarene|2462 Colorado City Highway|Snyder|TX|79549
-w729193734|Lighthouse Assembly of God|32.6886|-100.9196|pentecostal|5311 College Avenue|Snyder|TX|79549
-w729195146|Trinity United Methodist Church|32.6896|-100.9184|methodist|5201 Trinity Boulevard|Snyder|TX|79549
-w729219331|Spanish Church of Christ|32.7367|-100.9186|churchofchrist|501 College Avenue|Snyder|TX|79549
-w729223508|Victory Baptist Church|32.7088|-100.8910|baptist|3303 Apple Street|Snyder|TX|79549
+w729193734|Lighthouse Assembly of God|32.6886|-100.9196|pentecostal|5311 College Avenue|Snyder|TX|79549|(325) 575-0581|http://Refreshing4yourday.blogspot.com/
+w729195146|Trinity United Methodist Church|32.6896|-100.9184|methodist|5201 Trinity Boulevard|Snyder|TX|79549|(325) 573-3988|http://www.umc.org
+w729219331|Spanish Church of Christ|32.7367|-100.9186|churchofchrist|501 College Avenue|Snyder|TX|79549||https://snyderscoc.wordpress.com/
+w729223508|Victory Baptist Church|32.7088|-100.8910|baptist|3303 Apple Street|Snyder|TX|79549|(325) 573-8846|http://www.victory-baptist.org
 w729393292|The Revolution Church|32.7429|-100.9184||208 North College Avenue|Snyder|TX|79549
 w729438642|New Hope Baptist Church|32.7084|-100.9105|baptist|3305 Avenue L|Snyder|TX|79549
-w729440206|Central Baptist Church|32.6369|-100.7613|baptist|576 Wheat Street|Hermleigh|TX|79526
-w729441161|First Baptist Church|32.6380|-100.7619|baptist|483 Harlan Avenue|Hermleigh|TX|79526
+w729440206|Central Baptist Church|32.6369|-100.7613|baptist|576 Wheat Street|Hermleigh|TX|79526|(325) 863-2305|https://www.facebook.com/profile.php
+w729441161|First Baptist Church|32.6380|-100.7619|baptist|483 Harlan Avenue|Hermleigh|TX|79526|(325) 863-2455|http://www.abc-usa.org
 w729441175|Saint John Catholic Church|32.6293|-100.7537|catholic|1510 Harlan Avenue|Hermleigh|TX|79526|(325) 573-8824
-w729447853|First Salem Lutheran Church|32.4371|-100.5352|lutheran|923 Main Street|Roscoe|TX|79545
-w729727173|Lamar Street Baptist Church|32.4651|-100.4023|baptist|513 Lamar Street|Sweetwater|TX|79556
+w729447853|First Salem Lutheran Church|32.4371|-100.5352|lutheran|923 Main Street|Roscoe|TX|79545|(325) 766-2379|http://www.salemlutheran.org
+w729727173|Lamar Street Baptist Church|32.4651|-100.4023|baptist|513 Lamar Street|Sweetwater|TX|79556|(325) 235-1779|http://lamarstreetbaptist.com/
 w729727174|Evangelical Methodist Church|32.4630|-100.4024|methodist|700 Lamar Street|Sweetwater|TX|79556
-w729727177|Normandy Avenue Chruch of Christ|32.4529|-100.4001||105 Normandy Avenue|Sweetwater|TX|79556
-w730041621|First Baptist Church|32.4900|-100.1208|baptist|201 North Main Street|Trent|TX|79561
-w730041623|Church of Christ|32.4892|-100.1199|churchofchrist|201 North Birch Street|Trent|TX|79561
-w734273382|First Baptist Church Colorado City|32.3898|-100.8649|baptist|301 Chestnut Street|Colorado City|TX|79512
-w734274952|First Baptist Church|32.4722|-100.4075|baptist|213 East 3rd Street|Sweetwater|TX|79556
+w729727177|Normandy Avenue Chruch of Christ|32.4529|-100.4001|churchofchrist|105 Normandy Avenue|Sweetwater|TX|79556|(325) 235-8011|http://www.4thandelm.com
+w730041621|First Baptist Church|32.4900|-100.1208|baptist|201 North Main Street|Trent|TX|79561|(325) 862-6177|http://fbcmerkel.com
+w730041623|Church of Christ|32.4892|-100.1199|churchofchrist|201 North Birch Street|Trent|TX|79561|(325) 862-6341|http://churchofchrist303.placeweb.site
+w734273382|First Baptist Church Colorado City|32.3898|-100.8649|baptist|301 Chestnut Street|Colorado City|TX|79512|(325) 728-3442|https://give.tithe.ly/
+w734274952|First Baptist Church|32.4722|-100.4075|baptist|213 East 3rd Street|Sweetwater|TX|79556|(325) 933-3121|http://www.fbcsweetwater.org/
 w734274956|First United Methodist Church|32.4726|-100.4064|methodist|309 Cedar Street|Sweetwater|TX|79556
 w734275022|Avondale Baptist Church|32.4855|-100.3913|baptist|1405 Hoyt Street|Sweetwater|TX|79556|(325) 235-5835|https://abcsweetwater.com/
-w734275051|Broadway Baptist Church|32.4741|-100.4017|baptist|710 East 3rd Street|Sweetwater|TX|79556
-w738879415|Saint Elizabeth Catholic Church|32.7114|-100.8936|catholic|3005 Avenue A|Snyder|TX|79549|(325) 573-8824
-w738886752|Northside Baptist Church|32.7264|-100.9194|baptist|1909 16th Street|Snyder|TX|79549
-w868105897|Rotan Foursquare Church|32.8586|-100.4670|pentecostal|701 North McKinley Avenue|Rotan|TX|79546
+w734275051|Broadway Baptist Church|32.4741|-100.4017|baptist|710 East 3rd Street|Sweetwater|TX|79556|(325) 235-2730|http://bbcsweetwater.org/
+w738879415|Saint Elizabeth Catholic Church|32.7114|-100.8936|catholic|3005 Avenue A|Snyder|TX|79549|(325) 573-8824|http://www.catholicfoundationlubbock.org
+w738886752|Northside Baptist Church|32.7264|-100.9194|baptist|1909 16th Street|Snyder|TX|79549|(325) 573-7105|http://www.northsidembc.org
+w868105897|Rotan Foursquare Church|32.8586|-100.4670|pentecostal|701 North McKinley Avenue|Rotan|TX|79546|(325) 735-3147|http://foursquare.org
 w898174221|First Christian Church of Snyder|32.7051|-100.9290|disciples|2701 37th Street|Snyder|TX|79549
-w914588635|Calvary Baptist Church|32.4754|-100.0129|baptist|506 Runnels Street|Merkel|TX|79536
-w919692462|Highland Baptist Church|32.4623|-100.3959|baptist|503 East Alabama Avenue|Sweetwater|TX|79556
-w963743108|Church of Christ|32.4637|-100.0178|churchofchrist|700 Ash Street|Merkel|TX|79536
+w914588635|Calvary Baptist Church|32.4754|-100.0129|baptist|506 Runnels Street|Merkel|TX|79536|(325) 928-5120|https://calvary-baptist-church-merkel-tx.preview-our-site.com/
+w919692462|Highland Baptist Church|32.4623|-100.3959|baptist|503 East Alabama Avenue|Sweetwater|TX|79556|(325) 235-2453
+w963743108|Church of Christ|32.4637|-100.0178|churchofchrist|700 Ash Street|Merkel|TX|79536|(325) 928-5024|http://sjcoc.com/
 w965778200|Emmanuel Fellowship Church|32.4844|-100.3997||1418 Hailey Street|Sweetwater|TX|79556|(325) 236-9200|https://www.efcsweetwater.com/
 w965783106|Bethel Assembly|32.4869|-100.3972||1611 Hailey Street|Sweetwater|TX|79556|(325) 235-3118|https://bethelsweetwater.org/
-w966004792|First Apostolic Tabernacle|32.4696|-100.4141|pentecostal|307 Walnut Street|Sweetwater|TX|79556
-w966012058|Immaculate Heart of Mary Church|32.4595|-100.4065|catholic|511 West Alabama Avenue|Sweetwater|TX|79556
+w966004792|First Apostolic Tabernacle|32.4696|-100.4141|pentecostal|307 Walnut Street|Sweetwater|TX|79556|(325) 235-3328|https://give.tithe.ly/
+w966012058|Immaculate Heart of Mary Church|32.4595|-100.4065|catholic|511 West Alabama Avenue|Sweetwater|TX|79556|(325) 235-3318|http://www.ihmchurch.org
 w966012085|Heritage of Faith Christian Church|32.4616|-100.4021||800 Lamar Street|Sweetwater|TX|79556
-w966866732|Nolan Baptist Church|32.2727|-100.2448|baptist|1702 FM 126|Nolan|TX|79537
+w966866732|Nolan Baptist Church|32.2727|-100.2448|baptist|1702 FM 126|Nolan|TX|79537|(325) 798-3525

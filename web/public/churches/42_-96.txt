@@ -1,4 +1,4 @@
-n159451514|Saint Anns Catholic Church|42.0636|-95.1985|catholic||Vail|IA
+n159451514|Saint Anns Catholic Church|42.0636|-95.1985|catholic|102 Morris St|Vail|IA|51465|(712) 677-5556
 n354295972|Bethel Church|42.3339|-95.9767|||Oto|IA
 n354300878|Elk Church|42.7672|-95.3094|||Alta|IA
 n354305822|Hillside Church|42.4919|-95.7995|||Correctionville|IA
@@ -6,190 +6,226 @@ n354306470|Immanuel Church|42.1372|-95.6131|||Ricketts|IA
 n354306499|Immanuel Reformed Church|42.5405|-95.2294|reformed||Schaller|IA
 n354306504|Immanuel Church|42.8166|-95.3883|||Cherokee|IA
 n354306512|Immanuel Church|42.3997|-95.2058|||Early|IA
-n354310200|Meadow Star Church|42.5744|-95.8206|||Pierson|IA
+n354310200|Meadow Star Church|42.5744|-95.8206|methodist|6506 C Ave|Pierson|IA|51061|(712) 375-5047
 n354311304|Mount Oliver Church|42.6372|-95.5061|||Cherokee|IA
 n354311378|Mount Pleasant Church|42.6636|-95.7600|||Quimby|IA
 n354312634|Oakdale Church|42.8814|-95.6431|||Larrabee|IA
-n354313653|Our Savior Church|42.0219|-95.3375|||Denison|IA
+n354313653|Our Savior Church|42.0219|-95.3375|lutheran|500 N 24th St|Denison|IA|51442|(712) 263-3282|http://www.oursaviordenison.com
 n354318571|Saint Paul Church|42.1219|-95.5269|||Ricketts|IA
-n354318706|Saint Pauls Church|42.3662|-95.7280|||Anthon|IA
+n354318706|Saint Pauls Church|42.3662|-95.7280|lutheran|2326 Story Ave|Anthon|IA|51006|(712) 365-4328|http://www.idwlcms.org
 n354319175|Salem Church|42.5046|-95.9186|||Pierson|IA
-n354319747|Silver Creek Church|42.4283|-95.3808|||Ida Grove|IA
-n354321917|Trinity Church|42.7514|-95.8200|||Marcus|IA
+n354319747|Silver Creek Church|42.4283|-95.3808|methodist|1904 Orchard Ave|Ida Grove|IA|51020|(712) 282-4703|http://www.umc.org
+n354321917|Trinity Church|42.7514|-95.8200|lutheran|5289 C Ave|Marcus|IA|51035|(712) 376-2666|http://trinitylutheranchurch.com
 n354333742|Arthur Church|42.2708|-95.3419|||Arthur|IA
-n354336956|Saint Joseph Church|42.9828|-95.8733|||Granville|IA
-n354337539|United Methodist Church|42.5903|-95.9683|methodist||Kingsley|IA
-n354337649|First Lutheran Church|42.5922|-95.9675|lutheran||Kingsley|IA
-n354337655|Saint Michaels Church|42.5886|-95.9725|||Kingsley|IA
+n354336956|Saint Joseph Church|42.9828|-95.8733||528 Elm St|Granville|IA|51022|(712) 727-3551|http://pilgrimcluster.org
+n354337539|United Methodist Church|42.5903|-95.9683|methodist|305 Barre St|Kingsley|IA|51028|(712) 378-2743|http://umc.org
+n354337649|First Lutheran Church|42.5922|-95.9675|lutheran|406 Main St|Kingsley|IA|51028|(712) 378-2129|https://first-lutheran-church-kingsley8.webnode.com/contact
+n354337655|Saint Michaels Church|42.5886|-95.9725|catholic|210 Brandon St|Kingsley|IA|51028|(712) 378-2722|http://westforkcatholiccommunity.org
 n354337663|Church of the Brethren|42.5903|-95.9675|mennonite||Kingsley|IA
 n354337721|Kingsley Baptist Church|42.5897|-95.9595|baptist||Kingsley|IA
-n354337739|Christ Lutheran Church|42.8117|-95.9731|lutheran||Remsen|IA
-n354338119|Saint Pauls Lutheran Church|42.8114|-95.9731|lutheran||Remsen|IA
-n354338124|Saint Marys Roman Catholic Church|42.8133|-95.9711|catholic||Remsen|IA
-n354338155|Saint Johns Lutheran Church|42.9533|-95.7814|lutheran||Paullina|IA
+n354337739|Christ Lutheran Church|42.8117|-95.9731|lutheran|423 S Washington St|Remsen|IA|51050|(712) 786-2866|https://www.stpaulcastlerock.org
+n354338119|Saint Pauls Lutheran Church|42.8114|-95.9731|lutheran|503 S Washington St|Remsen|IA|51050|(712) 786-2225|http://www.remseniowa.org/churches
+n354338124|Saint Marys Roman Catholic Church|42.8133|-95.9711|catholic|121 E 4th St|Remsen|IA|51050|(712) 786-1437|http://mostholynameofmary.org/
+n354338155|Saint Johns Lutheran Church|42.9533|-95.7814|lutheran|5092 480th St|Paullina|IA|51046|(712) 448-2637|http://Www.stjohngermantown.org/
 n354338310|Siloam Lutheran Church|42.9778|-95.6850|lutheran||Paullina|IA
-n354338320|Church of Christ|42.9733|-95.5011|churchofchrist||Sutherland|IA
-n354338324|Sutherland Methodist Church|42.9741|-95.5006|methodist||Sutherland|IA
-n354338349|Bethel Lutheran Church|42.9694|-95.4991|lutheran||Sutherland|IA
+n354338320|Church of Christ|42.9733|-95.5011|churchofchrist|203 S Oak St|Sutherland|IA|51058|(712) 446-3667|http://sutherlandchurch.org/
+n354338324|Sutherland Methodist Church|42.9741|-95.5006|methodist|214 W 2nd St|Sutherland|IA|51058|(712) 446-3656|http://www.umc.org
+n354338349|Bethel Lutheran Church|42.9694|-95.4991|lutheran|502 Ash St|Sutherland|IA|51058|(712) 446-3630|http://blcsuth.360unite.com/home
 n354338354|Sacred Heart Catholic Church|42.9700|-95.4995|catholic||Sutherland|IA
-n354338487|Immaculate Conception Church|42.7514|-95.5589|catholic||Cherokee|IA
-n354338495|Presbyterian Church|42.7503|-95.5500|presbyterian||Cherokee|IA
-n354338498|Saint Pauls United Methodist Church|42.7494|-95.5561|methodist||Cherokee|IA
-n354338503|Bethlehem Lutheran Church|42.7628|-95.5472|lutheran||Cherokee|IA
-n354338512|First Church of Christ|42.7586|-95.5500|churchofchrist||Cherokee|IA
+n354338487|Immaculate Conception Church|42.7514|-95.5589|catholic|709 W Cedar St|Cherokee|IA|51012|(712) 225-4606|https://cherokeecountycatholics.org/
+n354338495|Presbyterian Church|42.7503|-95.5500|presbyterian|127 E Willow St|Cherokee|IA|51012|(712) 225-2637|http://www.cmpres.com
+n354338498|Saint Pauls United Methodist Church|42.7494|-95.5561|methodist|531 W Main St|Cherokee|IA|51012|(712) 225-3955|https://www.cherokeemethodist.com/
+n354338503|Bethlehem Lutheran Church|42.7628|-95.5472|lutheran|300 E Bow Dr|Cherokee|IA|51012|(712) 225-4969|https://www.bethlehemcherokee.com/
+n354338512|First Church of Christ|42.7586|-95.5500|churchofchrist|772 N 2nd St|Cherokee|IA|51012|(712) 225-2667|http://www.cherokeefcc.com/
 n354338516|Grace Baptist Church|42.7578|-95.5508|baptist||Cherokee|IA
-n354338524|Trinity Lutheran Church|42.7516|-95.5442|lutheran||Cherokee|IA
-n354338838|Zion United Church of Christ|42.9464|-95.5500|ucc||Calumet|IA
-n354338850|Zion Lutheran Church|42.9739|-95.6874|lutheran||Paullina|IA
-n354338972|First Baptist Church|42.7507|-95.5503|baptist||Cherokee|IA
-n354338998|Presbyterian Church|42.8140|-95.7132|presbyterian||Cleghorn|IA
+n354338524|Trinity Lutheran Church|42.7516|-95.5442|lutheran|230 N Roosevelt Ave|Cherokee|IA|51012|(712) 225-4332|https://m.youtube.com/@TrinityLutheranCherokee
+n354338838|Zion United Church of Christ|42.9464|-95.5500|ucc|110 W 3rd St|Calumet|IA|51009|(712) 446-2308|http://www.ucc.org/
+n354338850|Zion Lutheran Church|42.9739|-95.6874|lutheran|101 E Bertha St|Paullina|IA|51046|(712) 949-3910|https://zlcpaullina.360unite.com/
+n354338972|First Baptist Church|42.7507|-95.5503|baptist|118 E Willow St|Cherokee|IA|51012|(712) 225-2637|http://www.cmpres.com
+n354338998|Presbyterian Church|42.8140|-95.7132|presbyterian|102 Adaline St|Cleghorn|IA|51014|(712) 436-2574|http://www.prospecthillpresby.org/
 n354339009|Baptist Church|42.6500|-95.5044|baptist||Cherokee|IA
 n354339023|United Methodist Church|42.8610|-95.5454|methodist||Larrabee|IA
 n354339054|Saint Johns Catholic Church|42.6311|-95.6395|catholic|Plain Street|Quimby|IA
-n354339269|Meriden Evangelical Free Church|42.7946|-95.6345|||Meriden|IA
-n354339278|Quimby Baptist Church|42.6291|-95.6432|baptist|West 1st Avenue|Quimby|IA
+n354339269|Meriden Evangelical Free Church|42.7946|-95.6345|||Meriden|IA||(712) 443-8283|http://www.meridenefree.com/
+n354339278|Quimby Baptist Church|42.6291|-95.6432|baptist|West 1st Avenue|Quimby|IA|51049|(712) 445-2288
 n354339281|Pilgrim Lutheran Church|42.6317|-95.6422|lutheran|204 West 3rd Avenue|Quimby|IA|51049|(712) 445-2549
-n354339292|Washta Methodist Church|42.5757|-95.7175|methodist||Washta|IA
+n354339292|Washta Methodist Church|42.5757|-95.7175|methodist|103 N 4th Ave|Washta|IA|51061|(712) 447-6291
 n354339297|Methodist Church|42.6318|-95.6403|methodist|Sellers Street|Quimby|IA|||||w
-n354339301|First United Methodist Church|42.7101|-95.4283|methodist||Aurelia|IA
-n354339306|Faith Lutheran Church|42.8255|-95.8100|lutheran||Marcus|IA
-n354339309|Congregational United Church|42.7158|-95.4364|ucc||Aurelia|IA
-n354339330|Saint Paul Lutheran Church|42.7160|-95.4426|lutheran||Aurelia|IA
-n354339342|Holy Name Catholic Church|42.8228|-95.8045|catholic||Marcus|IA
+n354339301|First United Methodist Church|42.7101|-95.4283|methodist|31 Valor Rd|Aurelia|IA|51005|(712) 434-5994|http://www.aureliafumc.org/
+n354339306|Faith Lutheran Church|42.8255|-95.8100|lutheran|209 W Cedar St|Marcus|IA|51035|(712) 376-4329
+n354339309|Congregational United Church|42.7158|-95.4364|ucc|500 Main St|Aurelia|IA|51005|(712) 434-5694|http://aureliaia.com/directory/listing/1st-congregational-church
+n354339330|Saint Paul Lutheran Church|42.7160|-95.4426|lutheran|501 Locust St|Aurelia|IA|51005|(712) 434-2331|https://www.stpaulcaledonia.org
+n354339342|Holy Name Catholic Church|42.8228|-95.8045|catholic|102 N Elm St|Marcus|IA|51035|(712) 376-2628|https://mostholynameofmary.org/
 n354339353|Peace Lutheran Church|42.8237|-95.8048|lutheran||Marcus|IA
-n354339361|Grace United Methodist Church|42.8189|-95.8050|methodist||Marcus|IA
-n354339373|Faith in Christ Fellowship Church|42.7791|-95.5631|||Cherokee|IA
+n354339361|Grace United Methodist Church|42.8189|-95.8050|methodist|303 E Fenton St|Marcus|IA|51035|(712) 376-2639|https://www.marcusgrace.com/
+n354339373|Faith in Christ Fellowship Church|42.7791|-95.5631||5096 Highway 3|Cherokee|IA|51012|(712) 225-6216|http://www.faithinchristfellowship.com
 n354339381|Maryhill Visitation Church|42.7358|-95.6889|||Cherokee|IA
-n354340634|Trinity Lutheran Church|42.8914|-95.2468|lutheran||Linn Grove|IA
-n354340638|Schaller Memorial Chapel|42.6419|-95.2086|||Storm Lake|IA
-n354340671|Trinity Lutheran Church|42.6739|-95.3075|lutheran||Alta|IA
-n354340720|Presbyterian Church|42.6716|-95.3039|presbyterian||Alta|IA
-n354340724|Saint Paul Lutheran Church|42.6711|-95.3064|lutheran||Alta|IA
-n354340729|United Methodist Church|42.6728|-95.3033|methodist||Alta|IA
+n354340634|Trinity Lutheran Church|42.8914|-95.2468|lutheran||Linn Grove|IA||(712) 296-4438|http://trinitylutheranchurch.com
+n354340638|Schaller Memorial Chapel|42.6419|-95.2086||400-498 College Ave|Storm Lake|IA|50588|(712) 749-2400|http://www.bvu.edu/bv/event-technical-services/schaller/index.dot
+n354340671|Trinity Lutheran Church|42.6739|-95.3075|lutheran|401 W 2nd St|Alta|IA|51002|(712) 200-1224|http://www.trinitylutheranchurch.com
+n354340720|Presbyterian Church|42.6716|-95.3039|presbyterian|317 S Main St|Alta|IA|51002|(712) 200-1305|http://fpcjackson.org
+n354340724|Saint Paul Lutheran Church|42.6711|-95.3064|lutheran|405 Division St|Alta|IA|51002|(712) 200-1133|http://stpaullutheranchurchannapolis.org
+n354340729|United Methodist Church|42.6728|-95.3033|methodist|218 Prospect St|Alta|IA|51002|(712) 200-2304|http://www.altaumc.weebly.com/
 n354340735|Presbyterian Church|42.8916|-95.2467|presbyterian||Linn Grove|IA
 n354340754|Evangelical Free Church|42.6730|-95.3039|||Alta|IA
-n354341050|Lakeside Presbyterian Church|42.6405|-95.2006|presbyterian||Storm Lake|IA
+n354341050|Lakeside Presbyterian Church|42.6405|-95.2006|presbyterian|110 E 3rd St|Storm Lake|IA|50588|(712) 732-2076|https://www.stormlakepresby.org/
 n354341054|Presbyterian Church|42.6405|-95.1997|presbyterian||Storm Lake|IA
-n354341060|First Baptist Church|42.6414|-95.2003|baptist||Storm Lake|IA
+n354341060|First Baptist Church|42.6414|-95.2003|baptist|105 E 3rd St|Storm Lake|IA|50588|(712) 732-2822|http://fbcstormlake.org
 n354341218|First United Church|42.8925|-95.1475|||Sioux Rapids|IA
-n354341228|United Methodist Church|42.6414|-95.1992|methodist||Storm Lake|IA
-n354341232|Saint Mark Lutheran Church|42.6441|-95.2242|lutheran||Storm Lake|IA
+n354341228|United Methodist Church|42.6414|-95.1992|methodist|211 E 3rd St|Storm Lake|IA|50588|(712) 732-5458|http://www.slumc.weebly.com/index.html
+n354341232|Saint Mark Lutheran Church|42.6441|-95.2242|lutheran|1614 W 5th St|Storm Lake|IA|50588|(712) 732-5255|https://www.stmarkstormlake.com/
 n354341236|Grace Lutheran Church|42.6447|-95.2200|lutheran||Storm Lake|IA
-n354341239|Saint John Lutheran Church|42.6414|-95.2014|lutheran||Storm Lake|IA
+n354341239|Saint John Lutheran Church|42.6414|-95.2014|lutheran|402 Lake Ave N|Storm Lake|IA|50588|(712) 732-2400|http://www.stjohnstormlake.org/
 n354341273|All Saints Episcopal Church|42.6411|-95.2003|episcopal||Storm Lake|IA
 n354341278|Evangelical Free Church|42.6555|-95.2397|||Storm Lake|IA
 n354341746|United Methodist Church|42.8256|-95.1664|methodist||Rembrandt|IA
 n354341789|Faith Lutheran Church|42.8925|-95.1464|lutheran||Sioux Rapids|IA
-n354341794|Bethel Baptist Church|42.6008|-95.0047|baptist||Newell|IA
-n354341803|Nain Lutheran Church|42.6111|-95.0065|lutheran||Newell|IA
-n354341812|Sioux Rapids Baptist Church|42.8919|-95.1480|baptist||Sioux Rapids|IA
-n354341817|First Lutheran Church|42.8878|-95.1517|lutheran||Sioux Rapids|IA
+n354341794|Bethel Baptist Church|42.6008|-95.0047|baptist|313 IA-7|Newell|IA|50568|(712) 272-3735|http://Bethelnewell.org/
+n354341803|Nain Lutheran Church|42.6111|-95.0065|lutheran|441 W Jensen St|Newell|IA|50568|(712) 272-3319|http://sites.google.com/site/nainlutheranchurch/
+n354341812|Sioux Rapids Baptist Church|42.8919|-95.1480|baptist|300 4th St|Sioux Rapids|IA|50585|(712) 283-2771|http://www.siouxrapids.com/schools-and-churches
+n354341817|First Lutheran Church|42.8878|-95.1517|lutheran|716 1st St|Sioux Rapids|IA|50585|(712) 283-2105
 n354341822|Saint Joseph's Catholic Church|42.8925|-95.1436|catholic||Sioux Rapids|IA
-n354341831|Faith United Assembly of God Church|42.6494|-95.2208|pentecostal||Storm Lake|IA
-n354341837|Saint Marys Church|42.6405|-95.1975|||Storm Lake|IA
+n354341831|Faith United Assembly of God Church|42.6494|-95.2208|pentecostal|1501 W Milwaukee Ave|Storm Lake|IA|50588|(712) 732-2226|https://faith-united-assembly-of-god-church.hub.biz/
+n354341837|Saint Marys Church|42.6405|-95.1975|catholic|300 E 3rd St|Storm Lake|IA|50588|(712) 732-3110|http://www.stormlakecatholic.com
 n354341842|Church of Christ|42.6458|-95.1986|churchofchrist||Storm Lake|IA
 n354341861|Our Saviour's Lutheran Church|42.8256|-95.1663|lutheran||Rembrandt|IA
 n354351347|First Baptist Church|42.9486|-95.0119|baptist||Webb|IA
 n354368182|Saint John's United Methodist Church|42.1647|-95.7883|methodist||Mapleton|IA
-n354368201|Castana Community Church|42.0741|-95.9071|nondenom||Castana|IA
-n354368313|Saint Paul's Lutheran Church|42.0494|-95.7031|lutheran||Ute|IA
-n354368401|Saint Matthew Lutheran Church|42.1608|-95.7917|lutheran||Mapleton|IA
-n354368408|Faith Bible Church|42.1658|-95.7886|nondenom||Mapleton|IA
-n354368411|Saint Mary's Catholic Church|42.1675|-95.7872|catholic||Mapleton|IA
+n354368201|Castana Community Church|42.0741|-95.9071|nondenom|101 4th St|Castana|IA|51010|(712) 353-6681|http://www.ucc.org
+n354368313|Saint Paul's Lutheran Church|42.0494|-95.7031|lutheran|303 E 4th St|Ute|IA|51060|(712) 885-2221|http://stpaulsute.org/
+n354368401|Saint Matthew Lutheran Church|42.1608|-95.7917|lutheran|504 Walnut St|Mapleton|IA|51034|(712) 881-2243|http://www.stmatthewmapleton.org/
+n354368408|Faith Bible Church|42.1658|-95.7886|nondenom||Mapleton|IA||(712) 882-1390|http://www.fbcmapleton.com/
+n354368411|Saint Mary's Catholic Church|42.1675|-95.7872|catholic|703 Heisler St|Mapleton|IA|51034|(712) 882-1780|http://www.mapleton.com/churches.asp
 n354368416|Saint Peter's United Church|42.1633|-95.7914|||Mapleton|IA
 n354368631|United Methodist Church|42.0213|-95.9679|methodist||Onawa|IA
 n354368642|United Church of Christ|42.2056|-95.9527|ucc||Smithland|IA
 n354371764|Methodist Church|42.3367|-95.3472|methodist||Arthur|IA
 n354371769|Winebrenner Church of God|42.3361|-95.3444|pentecostal||Arthur|IA
-n354371956|United Church of Christ|42.3056|-95.0526|ucc||Lake View|IA
-n354371962|Lutheran Church|42.3047|-95.0543|lutheran||Lake View|IA
-n354371976|Peace Lutheran Church|42.2739|-95.0947|lutheran||Wall Lake|IA
-n354371981|Trinity Presbyterian Church|42.2762|-95.0973|presbyterian||Wall Lake|IA
+n354371956|United Church of Christ|42.3056|-95.0526|ucc|217 High St|Lake View|IA|51450|(712) 657-2465|http://www.ucc.org
+n354371962|Lutheran Church|42.3047|-95.0543|lutheran|115 2nd St|Lake View|IA|51450|(712) 657-3324|http://www.lakeviewemmanuel.com/
+n354371976|Peace Lutheran Church|42.2739|-95.0947|lutheran|406 Stuart St|Wall Lake|IA|51466|(712) 664-2961|http://plcmccook.org/
+n354371981|Trinity Presbyterian Church|42.2762|-95.0973|presbyterian|402 W 7th St|Wall Lake|IA|51466|(712) 664-2842|http://www.trinitychurchbixby.org
 n354371986|Wall Lake Baptist Church|42.2717|-95.0903|baptist||Wall Lake|IA
-n354372012|United Methodist Church|42.3067|-95.0532|methodist||Lake View|IA
+n354372012|United Methodist Church|42.3067|-95.0532|methodist|501 2nd St|Lake View|IA|51450|(712) 665-2972|http://umc.org/
 n354372023|Victory Baptist Church|42.3067|-95.0533|baptist||Lake View|IA
-n354372059|Trinity Lutheran Church|42.3075|-95.2614|lutheran||Odebolt|IA
+n354372059|Trinity Lutheran Church|42.3075|-95.2614|lutheran|612 S Dewey St|Odebolt|IA|51458|(712) 668-4201|http://www.idwlcms.org/congregation.php
 n354372185|Church of Christ|42.4214|-95.0019|churchofchrist||Sac City|IA
-n354372196|Presbyterian Church|42.3114|-95.2522|presbyterian||Odebolt|IA
-n354372200|Methodist Church|42.3108|-95.2531|methodist||Odebolt|IA
-n354372205|Faith Lutheran Church|42.3053|-95.2483|lutheran||Odebolt|IA
+n354372196|Presbyterian Church|42.3114|-95.2522|presbyterian|201 W 3rd St|Odebolt|IA|51458|(712) 668-4429|http://www.firstpresbyterianchurchofodebolt.org/
+n354372200|Methodist Church|42.3108|-95.2531|methodist|301 S Walnut St|Odebolt|IA|51458|(712) 668-4449|http://www.umc.org
+n354372205|Faith Lutheran Church|42.3053|-95.2483|lutheran|708 Locust St|Odebolt|IA|51458|(712) 668-4515|http://www.faithlutheranodebolt.org/
 n354372227|Saint Martins Catholic Church|42.3094|-95.2553|catholic||Odebolt|IA
-n354372232|Saint Josephs Catholic Church|42.4958|-95.2939|catholic||Schaller|IA
-n354372247|Saint Joseph Catholic Church|42.2747|-95.0911|catholic||Wall Lake|IA
-n354372257|Saint Paul Lutheran Church|42.4984|-95.2884|lutheran||Schaller|IA
-n354372263|Methodist Church|42.4980|-95.2961|methodist||Schaller|IA
+n354372232|Saint Josephs Catholic Church|42.4958|-95.2939|catholic|408 S Main St|Schaller|IA|51053|(712) 275-4238|http://sjccdalton.com
+n354372247|Saint Joseph Catholic Church|42.2747|-95.0911|catholic|102 5th St|Wall Lake|IA|51466|(712) 662-7240|https://st-joseph-catholic-church-ia-6.hub.biz/
+n354372257|Saint Paul Lutheran Church|42.4984|-95.2884|lutheran|402 E 3rd St|Schaller|IA|51053|(712) 275-4299|http://www.lutheranfilm.org/
+n354372263|Methodist Church|42.4980|-95.2961|methodist|209 W 3rd St|Schaller|IA|51053|(712) 275-4247|http://www.umc.org/
 n354372267|Presbyterian Church|42.4983|-95.2939|presbyterian||Schaller|IA
 n354372272|Ida Grove Baptist Church|42.3423|-95.4822|baptist||Ida Grove|IA
-n354372286|Saint Paul Lutheran Church|42.3389|-95.4658|lutheran||Ida Grove|IA
-n354372292|Saint Johns Lutheran Church|42.3189|-95.6013|lutheran||Battle Creek|IA
+n354372286|Saint Paul Lutheran Church|42.3389|-95.4658|lutheran|100 E 7th St|Ida Grove|IA|51445|(712) 364-2918|http://www.stpaulig.org/
+n354372292|Saint Johns Lutheran Church|42.3189|-95.6013|lutheran|608 5th St|Battle Creek|IA|51006|(712) 365-4477|https://www.idwlcms.org/congregation.php
 n354372296|Galva United Methodist Church|42.5053|-95.4161|methodist||Galva|IA
 n354372301|Ida Grove Church of God|42.3425|-95.4711|pentecostal||Ida Grove|IA
-n354372345|Sacred Heart Catholic Church|42.3519|-95.4600|catholic||Ida Grove|IA
+n354372345|Sacred Heart Catholic Church|42.3519|-95.4600|catholic|800 N Main St|Ida Grove|IA|51445|(712) 364-2718|http://www.sacredheartofjesusbook.com/church-i.html
 n354372354|Winebrenner Church of God|42.3428|-95.4717|pentecostal||Ida Grove|IA
-n354372359|United Methodist Church|42.3433|-95.4717|methodist||Ida Grove|IA
-n354372369|Westminster Presbyterian Church|42.3436|-95.4711|presbyterian||Ida Grove|IA
-n354372378|Lutheran Church of Galva|42.5041|-95.4192|lutheran||Galva|IA
-n354372415|Presbyterian Church|42.3167|-95.6028|presbyterian||Battle Creek|IA
-n354372487|United Methodist Church|42.4641|-95.1572|methodist||Early|IA
-n354372494|Faith Lutheran Church|42.4669|-95.1500|lutheran||Early|IA
+n354372359|United Methodist Church|42.3433|-95.4717|methodist|312 Main St|Ida Grove|IA|51445|(712) 364-2412|http://www.umc.org
+n354372369|Westminster Presbyterian Church|42.3436|-95.4711|presbyterian|325 Main St|Ida Grove|IA|51445|(712) 364-3829|http://westminstersiouxcity.org
+n354372378|Lutheran Church of Galva|42.5041|-95.4192|lutheran|406 Monona St|Galva|IA|51020|(712) 282-4700|http://lutheranchurchofmadison.com/
+n354372415|Presbyterian Church|42.3167|-95.6028|presbyterian|600 3rd St|Battle Creek|IA|51006|(712) 365-4938|http://battlecreekpresbyterian.org/
+n354372487|United Methodist Church|42.4641|-95.1572|methodist|402 Hickory St|Early|IA|50535|(712) 273-5241|http://www.earlyumc.com/contacts
+n354372494|Faith Lutheran Church|42.4669|-95.1500|lutheran|202 E 6th St|Early|IA|50535|(712) 273-5296|http://www.faithlutheranpalmer.org
 n354372501|Presbyterian Church|42.4625|-95.1519|presbyterian||Early|IA
-n354372555|Nemaha United Methodist Church|42.5164|-95.0899|methodist||Early|IA
-n354372631|Saint Pauls Lutheran Church|42.4895|-95.5414|lutheran||Holstein|IA
-n354372648|United Methodist Church|42.4872|-95.5428|methodist||Holstein|IA
+n354372555|Nemaha United Methodist Church|42.5164|-95.0899|methodist|120 4th Ave N|Early|IA|50567|(712) 636-4517|https://www.iaumc.org/churchdetail/544567
+n354372631|Saint Pauls Lutheran Church|42.4895|-95.5414|lutheran|310 E 2nd St|Holstein|IA|51025|(712) 368-2228|http://www.holsteinstpaullutheran.com/index.php
+n354372648|United Methodist Church|42.4872|-95.5428|methodist|208 S Kiel St|Holstein|IA|51025|(712) 368-2678|http://www.holsteinmethodist.com/
 n354372657|Our Lady of Good Counsel Church|42.4828|-95.5361|catholic||Holstein|IA
 n354372666|Emmanuel Presbyterian Church|42.2537|-95.0217|presbyterian||Wall Lake|IA
-n354372728|United Methodist Church|42.0678|-95.5928|methodist||Charter Oak|IA
-n354373287|Immanuel Lutheran Church|42.1611|-95.4319|lutheran||Schleswig|IA
-n354373305|United Church|42.0741|-95.0986|||Westside|IA
-n354373310|United Church of Christ|42.1629|-95.4376|ucc||Schleswig|IA
-n354373833|Saint John's Catholic Church|42.0839|-95.0467|catholic||Arcadia|IA
-n354373858|Zion Lutheran Church|42.0891|-95.0445|lutheran||Arcadia|IA
+n354372728|United Methodist Church|42.0678|-95.5928|methodist|124 Cedar Ave|Charter Oak|IA|51439|(712) 678-3615|http://www.umc.org/
+n354373287|Immanuel Lutheran Church|42.1611|-95.4319|lutheran|501 Glad St|Schleswig|IA|51461|(712) 676-2235|http://www.immanuelschleswig.com/
+n354373305|United Church|42.0741|-95.0986|ucc|200 Main St|Westside|IA|51467|(712) 663-4332|https://www.ucc.org/
+n354373310|United Church of Christ|42.1629|-95.4376|ucc||Schleswig|IA|51461|(712) 676-3917|http://www.ucc.org
+n354373833|Saint John's Catholic Church|42.0839|-95.0467|catholic|610 S Gault St|Arcadia|IA|51430|(712) 689-2595|http://gscpcarrollco.org/
+n354373858|Zion Lutheran Church|42.0891|-95.0445|lutheran|118 W Tracy St|Arcadia|IA|51430|(712) 689-2441|http://www.zionarcadia.org
 n354373868|First Presbyterian Church|42.0875|-95.0457|presbyterian||Arcadia|IA
 n354374780|Methodist Episcopal Church|42.4667|-95.6614|methodist||Cushing|IA
-n354374813|Evangelical Free Church|42.3337|-95.3430|||Arthur|IA
+n354374813|Evangelical Free Church|42.3337|-95.3430||320 4th Ave|Arthur|IA|51431|(712) 367-2472|http://arthurefc.org/
 n354378443|Trinity Lutheran Church|42.3844|-95.8675|lutheran||Anthon|IA
-n354378448|Saint Joseph's Church|42.3880|-95.8636|||Anthon|IA
-n354378735|Saint Mary's Catholic Church|42.2805|-95.8936|catholic||Oto|IA
+n354378448|Saint Joseph's Church|42.3880|-95.8636|catholic|400 E Randolph St|Anthon|IA|51004|(712) 373-5696|http://www.stjosephschurch.net
+n354378735|Saint Mary's Catholic Church|42.2805|-95.8936|catholic|606 State St|Oto|IA|51044|(712) 827-4467|http://jcpop.org
 n354378745|United Methodist Church|42.2292|-95.9308|methodist||Smithland|IA
-n354378781|United Church of Christ|42.2861|-95.8947|ucc||Oto|IA
-n354378811|Saint John's Lutheran Church|42.4650|-95.6783|lutheran||Cushing|IA
-n354378815|Cushing Methodist Church|42.4655|-95.6770|methodist||Cushing|IA
-n354378856|Saint Mary's Catholic Church|42.2372|-95.7172|catholic||Danbury|IA
-n354378861|Danbury Methodist Church|42.2346|-95.7203|methodist||Danbury|IA
-n354378954|Church of Christ|42.4767|-95.7839|churchofchrist||Correctionville|IA
-n354378967|Grace United Methodist Church|42.4753|-95.7845|methodist||Correctionville|IA
+n354378781|United Church of Christ|42.2861|-95.8947|ucc|201 State St|Oto|IA|51044|(712) 827-4415|http://www.ucc.org
+n354378811|Saint John's Lutheran Church|42.4650|-95.6783|lutheran|206 School St|Cushing|IA|51018|(712) 384-2545
+n354378815|Cushing Methodist Church|42.4655|-95.6770|methodist|200 Hill St|Cushing|IA|51018|(712) 384-2452
+n354378856|Saint Mary's Catholic Church|42.2372|-95.7172|catholic|604 Peach St|Danbury|IA|51019|(712) 883-2406|http://www.danburycatholic.org/
+n354378861|Danbury Methodist Church|42.2346|-95.7203|methodist|200 Liston St|Danbury|IA|51019|(712) 883-2489|http://www.danburymethodist.org/
+n354378954|Church of Christ|42.4767|-95.7839|churchofchrist|530 Driftwood St|Correctionville|IA|51016|(712) 221-0606
+n354378967|Grace United Methodist Church|42.4753|-95.7845|methodist|429 5th St|Correctionville|IA|51016|(712) 372-4430|http://www.umc.org/
 n354378976|Grace Lutheran Church|42.4794|-95.7850|lutheran||Correctionville|IA
-n354379020|United Methodist Church|42.3894|-95.8636|methodist||Anthon|IA
+n354379020|United Methodist Church|42.3894|-95.8636|methodist|401 E Bridge St|Anthon|IA|51004|(712) 373-5288|http://www.arbumc.com/
 n354379064|Assembly of God Church|42.4744|-95.7850|pentecostal||Correctionville|IA
 n354379287|Pierson United Methodist Church|42.5467|-95.8672|methodist||Pierson|IA
 n354379314|Christian Church|42.5453|-95.8658|||Pierson|IA
-n354383635|Saint Rose of Lima Catholic Church|42.0150|-95.3586|catholic||Denison|IA
-n354383642|Church of Christ|42.0133|-95.3489|churchofchrist||Denison|IA
-n354383645|Zion Lutheran Church|42.0160|-95.3591|lutheran||Denison|IA
+n354383635|Saint Rose of Lima Catholic Church|42.0150|-95.3586|catholic|916 2nd Ave S|Denison|IA|51442|(712) 263-2152|http://www.denisoncatholic.com/
+n354383642|Church of Christ|42.0133|-95.3489|churchofchrist|1623 1st Ave N|Denison|IA|51442|(712) 263-4428|https://www.cofchrist.org/
+n354383645|Zion Lutheran Church|42.0160|-95.3591|lutheran|1004 1st Ave S|Denison|IA|51442|(712) 263-2235|http://www.ziondenison.org
 n354383650|Pioneer Southern Baptist Church|42.0155|-95.3522|baptist||Denison|IA
-n354383655|United Presbyterian Church|42.0194|-95.3400|presbyterian||Denison|IA
+n354383655|United Presbyterian Church|42.0194|-95.3400|presbyterian|205 N 24th St|Denison|IA|51442|(712) 263-4130|https://www.upcdenison.com/
 n354383658|Abundant Life Assembly of God Church|42.0167|-95.3392|pentecostal||Denison|IA
 n354383661|Redeemer Lutheran Church|42.0167|-95.3492|lutheran||Denison|IA
 n354383669|Denison Baptist Church|42.0161|-95.3539|baptist||Denison|IA
-n354383673|First United Methodist Church|42.0150|-95.3539|methodist||Denison|IA
+n354383673|First United Methodist Church|42.0150|-95.3539|methodist|113 S 14th St|Denison|IA|51442|(712) 263-2934|https://www.bettertogetherchurches.org/
 n354383700|Saint Lukes Lutheran Church|42.1269|-95.5751|lutheran||Ricketts|IA
 n354383744|Denison Wesleyan Church|42.0300|-95.3392|methodist||Denison|IA
 n354383792|Immanuel Evangelical Lutheran Church|42.1386|-95.6128|lutheran||Ricketts|IA
 n354383812|Faith Lutheran Church|42.0978|-95.3226|lutheran||Deloit|IA
 n3570198000|Cross Roads Christian Church|42.7496|-95.5552|||Cherokee|IA
-n5602965078|Vail Presbyterian Church|42.0601|-95.2051|presbyterian||Vail|IA
+n5602965078|Vail Presbyterian Church|42.0601|-95.2051|presbyterian|200 Camden St|Vail|IA|51465|(712) 677-2440
 n7578769147|Alta Church of Christ|42.6770|-95.3096|churchofchrist||Alta|IA
-n7578870155|Summit Church|42.6652|-95.3054|||Alta|IA
-w114732068|United Methodist Church|42.9193|-95.3419|methodist||Peterson|IA
-w1427573726|Kiron Baptist Church|42.1955|-95.3274|baptist|107 Clover Street|Kiron|IA|51448||https://kironbaptist.com/|Su 09:00-10:00,10:00-11:00
+n7578870155|Summit Church|42.6652|-95.3054||1000 S Main St|Alta|IA|51002|(712) 200-2200|http://www.summitefc.com/
+o100900190686235|Oakdale Evangelical Free Church|42.8677|-95.6404||1207 450th St|Cherokee|IA|51037|(712) 443-8385|http://oakdalechurch.com/
+o102303805184350|Northwest Christian Church|42.6768|-95.3094||505 W Hwy|Alta|IA|51002|(712) 200-2321|https://nwccalta.com/
+o103681058121898|First Presbyterian Church|42.9777|-95.6881|presbyterian|103 W Groesbeck St|Paullina|IA|51046|(712) 949-3487|http://www.paullinafirstpres.net/
+o109554701102149|Wall Lake Grace Church|42.2784|-95.0909|baptist|3527 Needham Ave|Wall Lake|IA|51466|(712) 664-2087|http://www.walllakebaptistchurch.org
+o110733325396670|Iglesia Fuente De Vida|42.0122|-95.3540||1323 4th Ave S|Denison|IA|51442|(712) 263-2040|http://www.iglesiafuentedevida.com/|||es
+o11511144484466|Washta United Methodist Church|42.5511|-95.6823|methodist|1083 Union Ave|Washta|IA|51061|(712) 447-6291
+o117663656753146|Western Iowa Synod Office|42.6442|-95.1971||318 E 5th St|Storm Lake|IA|50588|(712) 732-4968|http://www.wisynod.org
+o117728365846508|Iglesia de Dios Betel|42.0166|-95.3493|pentecostal|14 S 16th St|Denison|IA|51442|(712) 263-9649|https://www.churchofgod.org/|||es
+o120988508250011|Crossridge Church|42.4767|-95.5418||301 Lohff Schuman|Holstein|IA|51025|(712) 364-1128|http://crossridgeefc.com
+o123860142057475|Journey Church|42.0161|-95.3539||31 S 14th St|Denison|IA|51442|(712) 263-4461|http://www.journeyia.org/
+o140612715480832|Iglesia Pentecostal Unida Roca De Salvacion|42.0191|-95.3361|pentecostal|210 N 25th St|Denison|IA|51442|(712) 267-2990||||es
+o144711427612894|Faith Bible Christian Outreach Center|42.6498|-95.2225||1601 W Milwaukee Ave|Storm Lake|IA|50588|(712) 732-7760|https://faithbiblestormlake.com/
+o149540351943415|New Life Baptist Church|42.5777|-95.9774|baptist|321 Quest Ave|Kingsley|IA|51028|(712) 378-2278|https://www.owensboronewlife.com
+o149679190085497|Trinity Episcopal Church|42.0125|-95.3464|episcopal|1802 4th Ave S|Denison|IA|51442|(712) 265-1719|https://www.denisonepiscopalchurch.com/
+o163563101081127|Our Saviors Lutheran Church|42.8265|-95.1656|lutheran|107 N Broadway Ave|Rembrandt|IA|50576|(712) 286-6222|https://oursaviorslutherannewulm.weebly.com
+o183038503662539|CrossRidge Church|42.3499|-95.4652||411 Washington St|Ida Grove|IA|51445|(712) 364-1128|http://www.crossridgeefc.com/
+o201767526370066|Trinity Memorial Episcopal Church|42.1632|-95.7884|episcopal||Mapleton|IA|||http://en.wikipedia.org/wiki/Trinity_Memorial_Episcopal_Church_(Mapleton,_Iowa)
+o204242728391989|Cornerstone Family Church|42.0026|-95.3695||311 Chamberlin Dr|Denison|IA|51442|(712) 263-2003|http://www.cornerstonedenison.com/
+o206365044601134|Storm Lake Independent Baptist Church|42.6442|-95.2019|baptist|519 Michigan St|Storm Lake|IA|50588|(712) 363-5859
+o212308466298293|Iglesia Cuadrangular Centro De Vida|42.6396|-95.1989|pentecostal|300 Cayuga St|Storm Lake|IA|50588|(712) 299-8274||||es
+o223685036157361|Iglesia Summit|42.6411|-95.2003||105 E 3rd St|Storm Lake|IA|50588|(712) 213-2222|http://www.summitefc.com/content.cfm|||es
+o224396259858825|Iglesia Lluvias de Gracia Denison Iowa|42.0132|-95.3491||1609 3rd Ave S|Denison|IA|51442|(712) 269-7943||||es
+o254830133412332|Bread of Life Faith Center|42.3499|-95.4652||411 Washington St|Ida Grove|IA|51445|(712) 364-2405|http://stjohnsdowntown.org
+o255435374908747|Iglesia Evangelica Jesus Es El Camino|42.1652|-95.4362||205 Cedar St|Schleswig|IA|51461|(712) 267-4878||||es
+o264091337361654|Faith Lutheran Church|42.4898|-95.5449|lutheran|113 N Main St|Holstein|IA|51025|(712) 368-2850|http://faith4life.org/
+o269042817858693|Calvary Chapel|42.8587|-95.5430|nondenom|213 S Jordan St|Larrabee|IA|51029|(712) 437-2411|https://www.calvarychapelofcherokee.com/
+o271108525315132|Quimby Methodish Church|42.6323|-95.6395||300 Sellars St|Quimby|IA|51049
+o274161768581421|All Saints Episcopal Church|42.6247|-95.2387|episcopal|121 W Marina Rd|Storm Lake|IA|50588|(712) 732-1314|http://www.episcopalchurch.org/parish/all-saints-episcopal-church-storm-lake-ia
+o35008881683337|Hope Evangelical Free Church|42.6523|-95.2296||2015 W Milwaukee Ave|Storm Lake|IA|50588|(712) 732-2887|http://hopeinthelivinggod.org/
+o39319282973722|Bethel Lutheran Church|42.1955|-95.3259|lutheran|103 Clover St|Kiron|IA|51448|(712) 675-4222|http://www.bethelkironorg.wordpress.com/
+o83355632458611|Iglesia Cristiana Sendero de Salvacion|42.6522|-95.2296||2015 W Milwaukee Ave|Storm Lake|IA|50588|(712) 299-1597|https://www.bizapedia.com/ia/iglesia-bautista-cristiana-sendero-de...|||es
+o83610310918527|Crossroads Christian Church|42.7496|-95.5553||515 W Main St|Cherokee|IA|51012|(712) 229-9239
+o84367911979245|Monte Sión|42.6426|-95.1902||805 E 4th St|Storm Lake|IA|50588|(712) 299-6849|https://www.instagram.com/montesion2
+o84479858589336|Christ Lutheran Church Denison|42.0259|-95.3666|lutheran|801 Highway 39|Denison|IA|51442|(712) 265-9085
+o89786145978438|Church of New Beginnings|42.6492|-95.2209||1501 W Milwaukee Ave|Storm Lake|IA|50588|(515) 298-1502
+o92622841918789|United Methodist Church|42.8929|-95.1498|methodist|201 Main St|Sioux Rapids|IA|50585|(712) 286-5121|http://www.umc.org
+w114732068|United Methodist Church|42.9193|-95.3419|methodist|108 E 3rd St|Peterson|IA|51047|(712) 295-6592|http://www.umc.org/
+w1427573726|Kiron Baptist Church|42.1955|-95.3274|baptist|107 Clover Street|Kiron|IA|51448|(712) 675-4327|https://kironbaptist.com/|Su 09:00-10:00,10:00-11:00
 w1427626300|Saint Johns Lutheran Church|42.1943|-95.3280|lutheran|17 South Orchard Street|Kiron|IA|51448|(712) 675-4881
-w165556481|Zion Lutheran Church|42.7129|-95.0666|lutheran||Storm Lake|IA
+w165556481|Zion Lutheran Church|42.7129|-95.0666|lutheran|1725 555th St|Storm Lake|IA|50588|(712) 732-5223|http://www.idwlcms.org
 w165613299|Saint John Church|42.8664|-95.3672|||Peterson|IA
-w165657199|Wheatland Church|42.1822|-95.0594|||Breda|IA
-w165744363|Rock Branch Church|42.4701|-95.9211|||Pierson|IA
-w165744392|Saint John's Lutheran Church|42.6054|-95.3746|lutheran||Alta|IA
+w165657199|Wheatland Church|42.1822|-95.0594|presbyterian|11719 120th St|Breda|IA|51436|(712) 673-2376|http://first-pres.org
+w165744363|Rock Branch Church|42.4701|-95.9211||1610 Lee Ave|Pierson|IA|51016|(712) 375-5177
+w165744392|Saint John's Lutheran Church|42.6054|-95.3746|lutheran|169 630th St|Alta|IA|51002|(712) 334-0587|https://stjohnhanover.org/
 w165770836|Saint Johns Church of Christ Church|42.7116|-95.0439|churchofchrist||Storm Lake|IA
 w165784249|Battle Center Church|42.4291|-95.6144|||Cushing|IA
 w165784261|Immanuel Church|42.8086|-95.3284|||Alta|IA
-w165784300|Sacred Heart Catholic Church|42.4640|-95.1454|catholic||Early|IA
-w481568263|Saint Johns Lutheran Church|42.0681|-95.5944|lutheran||Charter Oak|IA
+w165784300|Sacred Heart Catholic Church|42.4640|-95.1454|catholic|501 Church St|Early|IA|50535|(712) 273-5577|http://nemahaweb.com/
+w481568263|Saint Johns Lutheran Church|42.0681|-95.5944|lutheran|104 Birch Ave|Charter Oak|IA|51439|(712) 678-3630|https://www.stjohncharteroak.org/

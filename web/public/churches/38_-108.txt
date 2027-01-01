@@ -1,47 +1,96 @@
-n14465720013|Community Presbyterian Church|38.0309|-107.3153|presbyterian|429 North Gunnison Avenue|Lake City|CO|81235||https://lakecitypresbyterian.org
-n2630631413|Rosemont Baptist|38.4668|-107.8643|baptist||Montrose|CO
-n358945623|Ridgway Community Church|38.1517|-107.7592|nondenom||Ridgway|CO
+n14465720013|Community Presbyterian Church|38.0309|-107.3153|presbyterian|429 North Gunnison Avenue|Lake City|CO|81235|(970) 944-2514|https://lakecitypresbyterian.org
+n2630631413|Rosemont Baptist|38.4668|-107.8643|baptist|1598 E Niagara Rd|Montrose|CO|81401|(970) 249-4887|http://www.rosemontbaptist.org/
+n358945623|Ridgway Community Church|38.1517|-107.7592|nondenom|685 Sherman St|Ridgway|CO|81432|(970) 626-5692|http://ridgwaychurch.com/
 n358945630|First Baptist Church|38.4765|-107.8756|baptist||Montrose|CO
 n358945641|Church of Christ|38.4648|-107.8656|churchofchrist||Montrose|CO
-n358945719|First Presbyterian Church|38.4668|-107.8607|presbyterian|East Niagara Road|Montrose|CO
-n358945737|Hope Lutheran Church|38.4832|-107.8769|lutheran||Montrose|CO
-n358945758|Olathe United Methodist Church|38.6044|-107.9845|methodist||Olathe|CO
+n358945719|First Presbyterian Church|38.4668|-107.8607|presbyterian|East Niagara Road|Montrose|CO|81401|(970) 249-4732|http://www.fpcmontrose.com/
+n358945737|Hope Lutheran Church|38.4832|-107.8769|lutheran|600 N 2nd St|Montrose|CO|81401|(970) 249-8811|http://hopelutheranmontrose.com
+n358945758|Olathe United Methodist Church|38.6044|-107.9845|methodist|512 S Hersum Ave|Olathe|CO|81425|(970) 323-6465|http://www.olatheumc.org/
 n358945766|Church of Christ|38.6078|-107.9862|churchofchrist||Olathe|CO
-n358945771|Olathe Assembly of God|38.6125|-107.9826|pentecostal||Olathe|CO
+n358945771|Olathe Assembly of God|38.6125|-107.9826|pentecostal|Loop|Olathe|CO|81425|(970) 323-5647|http://www.olatheassembly.com/
 n358945773|Mountain Valley Baptist Church|38.6094|-107.9803|baptist||Olathe|CO
-n358945793|Mountain View Bible Church|38.7811|-107.7823|nondenom||Hotchkiss|CO
-n358945805|Bible Baptist Church|38.7978|-107.7193|baptist||Hotchkiss|CO
+n358945793|Mountain View Bible Church|38.7811|-107.7823|nondenom|8733 3100 Rd|Hotchkiss|CO|81419|(970) 872-2139|https://www.mntviewbible.com/
+n358945805|Bible Baptist Church|38.7978|-107.7193|baptist|W Hotchkiss Ave|Hotchkiss|CO|81419|(970) 872-4253
 n358945812|Church of God|38.7994|-107.7220|pentecostal||Hotchkiss|CO
-n358945814|First Baptist Church of Hotchkiss|38.7997|-107.7234|baptist||Hotchkiss|CO
-n358945817|Hotchkiss Community United Methodist Church|38.8003|-107.7195|methodist||Hotchkiss|CO
-n358945819|North Fork Baptist Church|38.8711|-107.6098|baptist||Paonia|CO
-n358945821|United Methodist Church|38.8686|-107.5964|methodist||Paonia|CO
-n358945824|Friends Church|38.8683|-107.5956|quaker||Paonia|CO
+n358945814|First Baptist Church of Hotchkiss|38.7997|-107.7234|baptist|203 W Main St|Hotchkiss|CO|81419|(970) 201-1391|http://www.hotchkissfirstbaptist.com/
+n358945817|Hotchkiss Community United Methodist Church|38.8003|-107.7195|methodist|285 N 2nd St|Hotchkiss|CO|81419|(970) 872-3540|http://umc.org/
+n358945819|North Fork Baptist Church|38.8711|-107.6098|baptist|639 Samuel Wade Rd|Paonia|CO|81428|(970) 527-4644|http://www.nfbcpaonia.org
+n358945821|United Methodist Church|38.8686|-107.5964|methodist||Paonia|CO|81428|(970) 527-3348|http://www.umc.org/
+n358945824|Friends Church|38.8683|-107.5956|quaker|409 3rd St|Paonia|CO|81428|(970) 527-6151|http://www.paoniafriends.org/
 n358945828|First Christian Church|38.8683|-107.5951|disciples||Paonia|CO
-n358945837|Church of the Nazarene|38.8686|-107.5939|nazarene||Paonia|CO
+n358945837|Church of the Nazarene|38.8686|-107.5939|nazarene|307 N Fork Ave|Paonia|CO|81428|(970) 527-3002|https://findachurch.nazarene.org
 n358945839|Bible Center Church|38.8686|-107.5873|||Paonia|CO
-n358945841|Church of Christ|38.8672|-107.5839|churchofchrist||Paonia|CO
+n358945841|Church of Christ|38.8672|-107.5839|churchofchrist|201 Dorris Ave|Paonia|CO|81428|(970) 527-3896|http://www.church-of-christ.org
 n358945844|Paonia Assembly of God|38.8736|-107.5903|pentecostal||Paonia|CO
 n358945854|Saint Michaels Episcopal Church|38.8714|-107.5984|episcopal||Paonia|CO
 n358945858|Seventh Day Adventist Church|38.8588|-107.5918|adventist||Paonia|CO
-n358946018|United Church of Christ - Hillcrest Congregational Worship|38.4814|-107.8571|ucc||Montrose|CO|||https://www.hillcrestucc.org/worship
+n358946018|United Church of Christ - Hillcrest Congregational Worship|38.4814|-107.8571|ucc|611 S Hillcrest Dr|Montrose|CO|81401|(970) 249-9047|https://www.hillcrestucc.org/worship
 n358946030|Lighthouse Mission|38.4842|-107.8870|||Montrose|CO
 n358946039|First Baptist Church|38.6064|-107.9873|baptist||Olathe|CO
 n366395721|Lighthouse Christian Center|38.8000|-107.7214|||Hotchkiss|CO
 n4568118656|Covenant Christian Fellowship|38.5259|-107.9181||62701 Jig Road|Montrose|CO|81401
 n7164864207|Calvary Assembly of God|38.0236|-107.6731|pentecostal|680 2nd Street|Ouray|CO
-n7164865797|First Southern Baptist Church|38.0208|-107.6739|baptist|100 4th Avenue|Ouray|CO
-w1540905244|Grace Community Church|38.4427|-107.8606|nondenom||Montrose|CO
-w1546182186|St Stephen's Anglican Church|38.4743|-107.8473|episcopal||Montrose|CO
-w1547565698|Zion Lutheran Church|38.4777|-107.8648|lutheran||Montrose|CO
+n7164865797|First Southern Baptist Church|38.0208|-107.6739|baptist|100 4th Avenue|Ouray|CO|81427|(970) 325-4448|https://www.sbc.net/
+o107109349697116|Harvest Community Church|38.6100|-107.9803|nondenom|113 US-50 BUS|Olathe|CO|81425|(970) 823-2880|http://www.harvestolathe.com/
+o108764584286628|St Philip's Catholic Church|38.9047|-107.9263|catholic|290 NW Cedar Ave|Cedaredge|CO|81413|(970) 856-6495
+o108857128312294|Celebration Church|38.4742|-107.8383||2900 Sunnyside Rd|Montrose|CO|81401|(970) 497-4925|http://Celebrationmontrose.org/
+o124769592357578|Church180 - Montrose, CO|38.4610|-107.8644||16367 S. Townsend Ave.|Montrose|CO|81401|(970) 249-0000|http://www.church180.net/
+o126485086186713|Waves Of Mercy Church|38.4694|-107.8737|pentecostal|30 Colorado Ave|Montrose|CO|81401|(970) 249-4262
+o128553994266708|All Saints Lutheran Church|38.8046|-107.9880|lutheran|20101 Deer Creek Rd|Austin|CO|81410|(970) 835-3667|http://www.AllSaintsLutheranCO.org/
+o128842144073819|Calvary Chapel of Montrose|38.4626|-107.8644|nondenom|2201 S Townsend Ave D|Montrose|CO|81401|(970) 240-9099|http://www.calvarymontrose.com/
+o130142211018042|Cedaredge Community United Methodist Church|38.9022|-107.9266|methodist|210 NW 3rd St|Cedaredge|CO|81413|(970) 856-3696|https://www.cedaredgecumc.com
+o142908039498670|Paonia Christian Fellowship|38.8683|-107.5941||235 Box Elder Ave|Paonia|CO|81428|(970) 527-3161|http://www.paoniafellowship.com/
+o147126903317690|Circle 3 Cowboy Church|38.5055|-107.9146||62885 Lasalle Rd|Montrose|CO|81401|(970) 497-2346
+o157086515617556|Praise Him Ministries|38.1525|-107.7462||120 Redcliff Dr|Ridgway|CO|81432|(970) 626-5243|https://praisehim-ministries.org
+o157462272022865|Colona Community Church|38.3251|-107.7800|nondenom|56 Thatcher Ave|Montrose|CO|81401|(970) 240-3720|http://colonachurch.com/
+o160288666016638|True Life Church of Cedaredge|38.8844|-107.9331||1507 SW 9th St|Cedaredge|CO|81413|(970) 856-3586|http://tlcedaredge.org/
+o169231742788283|Church of the Nazarene|38.8901|-107.9345|nazarene|966 SW 11th Ave|Cedaredge|CO|81413|(970) 856-6137|http://www.nazarene.org
+o175136613623626|Saddle Mountain Fellowship|38.7110|-107.6460|quaker|3842 Stearman Ln|Crawford|CO|81415|(970) 921-5673|http://SaddleMountainFellowship.com/
+o177773064144283|Eckert Presbyterian Church|38.8431|-107.9626|presbyterian|13025 Highway 65|Eckert|CO|81418|(970) 835-3441|http://www.Eckertpresbyterianchurch.com/
+o184083876620800|Ridgway Church of Christ|38.1512|-107.7599|churchofchrist|116 Marys St|Ridgway|CO|81432|(970) 626-5526|http://www.ridgwaychurch.com
+o191922331670605|West Elk Family Church|38.8712|-107.6098||639 Samuel Wade Rd|Paonia|CO|81428|(713) 471-3289|http://westelkfamilychurch.com/
+o193951415173803|Community Spirit Church|38.4349|-107.8678||Currently meeting here twice a month and the rest of the time on Zoom|Montrose|CO|81403|(970) 765-7070|https://communityspiritucc.org/
+o196735613248881|St Joseph Catholic Church|38.6341|-107.9797|catholic|59350 Carnation Rd|Olathe|CO|81425|(970) 323-5057
+o235934760641904|Cedaredge Seventh-day Adventist Church|38.8996|-107.9265|adventist|290 SW 2nd Ave|Cedaredge|CO|81413|(970) 856-6863|https://cedaredgeco.adventistchurch.org/
+o243216600885667|First Baptist Church|38.0307|-107.3178|baptist|401 N Bluff St|Lake City|CO|81235|(970) 944-1002|http://fblakecity.org
+o245186796846606|Western Colorado Holiness Chapel|38.7662|-107.9754|pentecostal|20798 CO-92|Delta|CO|81416
+o245363546035037|Iglesia Verdad Y Vida|38.5330|-107.9404||10977 6075 Rd|Montrose|CO|81403|(970) 457-7015|https://www.iglesiaverdadyvida.com/|||es
+o245775879624829|First Church of the Nazarene|38.4729|-107.8630|nazarene|705 S 12th St|Montrose|CO|81401|(970) 249-9213|http://www.montrosenazarenechurch.org/
+o247724316533471|Montrose Church of Christ|38.4735|-107.8370|churchofchrist|1215 Calm Water Dr|Montrose|CO|81401|(970) 249-4720|https://montrosechurchofchrist.com/
+o263039853713246|Victory Baptist Church|38.5084|-107.9069|baptist|2890 N Townsend Ave|Montrose|CO|81401|(970) 249-6874|http://vbcmontrose.org/
+o263495722265361|Christ's Church of the Valley|38.4887|-107.8582||10 Hillcrest Plaza Way|Montrose|CO|81401|(970) 249-0530|http://www.ccvmontrose.org/
+o266352105031787|Crossroads Church|38.4824|-107.8579||515 S Hillcrest Dr|Montrose|CO|81401|(970) 249-4319|https://linktr.ee/crossroadsmontrose
+o266510229003565|United Church of the San Juans|38.1533|-107.7564||295 N Lena St|Ridgway|CO|81432|(970) 626-5803|http://www.ucsjridgway.org/
+o273239818500023|Ouray Christian Fellowship|38.0207|-107.6704||336 4th Ave|Ouray|CO|81427|(970) 325-4253|https://ouraychristianfellowship.org/
+o275054598379270|Montrose Christian Church|38.4752|-107.8499||2351 Sunnyside Rd|Montrose|CO|81401|(970) 249-5432|http://www.montrose-christian.org/
+o278348415682140|Cedar Creek Church|38.4767|-107.8756||222 S Townsend Ave|Montrose|CO|81401|(970) 252-1163|https://cccmontrose.org/
+o29936284664470|Bible Baptist Church|38.6060|-107.9865|baptist|112 Main St|Olathe|CO|81425|(970) 808-1021|http://www.biblebaptistchurcholathe.com/
+o35767684804076|Cornerstone Apostolic Church|38.4859|-107.8803|pentecostal|631 N Pk Ave|Montrose|CO|81401|(970) 615-5858|http://Cornerstoneofmontrose.org/
+o47132236862642|St John's Episcopal Church|38.0215|-107.6705|episcopal|329 5th Ave|Ouray|CO|81427|(970) 325-4655|http://www.stjohnsouray.org/
+o47727547802852|Church On The Hill|38.4745|-107.9127||62985 Highway 90|Montrose|CO|81403|(970) 249-6898|http://hillchurch.online/
+o53055499676129|Austin Baptist Church|38.7809|-107.9517|baptist|22046 Canal St|Austin|CO|81410|(970) 835-3626|http://www.abc-usa.org
+o57142262997055|Abundant Life Church of God|38.4650|-107.8468|pentecostal|2430 East Niagara Road|Montrose|CO|81401|(970) 249-7843|http://www.abundantlifecog.com/
+o57786936698265|Trinity Reformed Presbyterian Church|38.4747|-107.8444|presbyterian|2705 Sunnyside Rd|Montrose|CO|81401|(970) 249-1053|http://www.trinitymontrose.org/
+o61983811316966|Grace Community Church of Crawford|38.7039|-107.6100|nondenom|425 CO-92|Crawford|CO|81415|(970) 424-6419|http://graceincrawford.com/
+o62018375005002|First Baptist Church|38.8672|-107.5988|baptist|203 Main St|Paonia|CO|81428|(970) 872-3313|http://www.cedaredgefbc.org
+o66521146934126|Grand Mesa Baptist Church|38.8834|-107.9315|baptist|110 SE Jay Ave|Cedaredge|CO|81413|(970) 856-4672|http://grandmesasbc.org
+o66575618190362|New Hope Evangelical Free Church|38.9076|-107.9085||17464 Surface Creek Rd|Cedaredge|CO|81413|(970) 856-4458|https://newhopeefree.org/
+o68606313771231|Crawford United Methodist Church|38.7035|-107.6075|methodist|297 Dogwood Ave|Crawford|CO|81415|(970) 921-3300|http://www.umc.org
+o77970293018988|Christ Lutheran Church|38.4973|-107.8976|lutheran|1980 N Townsend Ave|Montrose|CO|81401|(970) 633-0226|https://www.montroselutheranchurch.org/
+o93491588916049|First Baptist Church|38.9008|-107.9270|baptist|370 W Main St|Cedaredge|CO|81413|(970) 856-3830|http://cedaredgefbc.org/
+o98636540244239|Iglesia Rey De Reyes|38.6059|-107.9800||500 Main St|Olathe|CO|81425|(970) 216-8757||||es
+o999139847354|Roca De Refugio Asamblea De Dios|38.4816|-107.8848|pentecostal|543 N Ute Ave|Montrose|CO|81401|(970) 240-6142|https://www.chamberofcommerce.com/montrose-co/11548725-roca-de-refugio|||es
+w1540905244|Grace Community Church|38.4427|-107.8606|nondenom|16731 Woodgate Rd|Montrose|CO|81401|(970) 249-5306|http://gracemontrose.org/
+w1546182186|St Stephen's Anglican Church|38.4743|-107.8473|episcopal|2504 Sunnyside Rd|Montrose|CO|81401|(970) 249-4868|http://www.ststephensmontrose.com/
+w1547565698|Zion Lutheran Church|38.4777|-107.8648|lutheran|701 S Junction Ave|Montrose|CO|81401|(970) 249-9828
 w1571748746|Church of God of Prophecy|38.4885|-107.8788|pentecostal||Montrose|CO
 w444759960|First Assembly of God|38.4825|-107.8579|pentecostal||Montrose|CO
-w444761221|Seventh Day Adventist|38.4679|-107.8650|adventist||Montrose|CO
-w483600282|All Saints Anglican Church|38.4643|-107.8657|episcopal|2057 South Townsend Avenue|Montrose|CO|81401
-w550486722|Grace Baptist Church|38.4801|-107.8654|baptist|South 5th Street|Montrose|CO
-w550486789|Faith Baptist Church|38.4870|-107.8671|baptist|35 North Cedar Avenue|Montrose|CO|81401
+w444761221|Seventh Day Adventist|38.4679|-107.8650|adventist|1551 Valley Rd|Montrose|CO|81401|(970) 249-4942|http://www.montrosesda.com/
+w483600282|All Saints Anglican Church|38.4643|-107.8657|episcopal|2057 South Townsend Avenue|Montrose|CO|81401|(970) 249-2451|https://www.youtube.com/@allsaintsmontrose/streams
+w550486722|Grace Baptist Church|38.4801|-107.8654|baptist|South 5th Street|Montrose|CO|81401|(970) 615-7110|http://www.gracebaptist.org
+w550486789|Faith Baptist Church|38.4870|-107.8671|baptist|35 North Cedar Avenue|Montrose|CO|81401|(970) 249-0705|http://canyonviewbaptistchurch.com/
 w550489237|Saint Mary Catholic Church|38.4656|-107.8624|catholic|1855 Saint Mary Drive|Montrose|CO|81401|(970) 249-3319|https://www.stmarymontrose.org/
-w550499856|United Methodist Church|38.4807|-107.8736|methodist||Montrose|CO
+w550499856|United Methodist Church|38.4807|-107.8736|methodist|19 S Park Ave|Montrose|CO|81401|(970) 249-3716|http://www.montroseumc.org/
 w550499865|Christian Science Society|38.4798|-107.8729|other||Montrose|CO
 w685022188|Saint Daniel the Prophet Catholic Church|38.0230|-107.6690|catholic|614 5th Street|Ouray|CO|81427|(970) 325-4373
 w685131323|Our Lady of Fatima Catholic Church|38.6064|-107.9851|catholic|207 Main Street|Olathe|CO|81425|(970) 249-3319|https://www.stmarymontrose.org/our-lady-of-fatima-mission.html

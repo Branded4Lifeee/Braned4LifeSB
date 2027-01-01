@@ -1,35 +1,35 @@
 n13036794509|New Hope Community Church|42.1597|-75.1237|nondenom|45 Stockton Avenue|Walton|NY||(607) 865-5436|https://www.waltonnewhope.com/
 n13300061489|Saint Innocent of Alaska Orthodox Mission|42.4559|-75.0597|orthodox|305 Main Street|Oneonta|NY|13820|(206) 335-2981|https://www.stinnocentmission.org/|Su 09:00
-n1572291186|St Peter's Episcopal Church|42.9289|-75.8531|episcopal||Cazenovia|NY
-n1930994293|Calavry's Love Assembly of God|42.1506|-75.9658|pentecostal||Johnson City|NY
-n3080677979|Lebanon Federated Church|42.7809|-75.6474|baptist||Eaton|NY
-n3081913377|Randallsville New Life Church|42.7956|-75.5734|||Hamilton|NY
+n1572291186|St Peter's Episcopal Church|42.9289|-75.8531|episcopal|12 Mill St|Cazenovia|NY|13035|(315) 655-9063|http://www.stpeterscaz.org/
+n1930994293|Calavry's Love Assembly of God|42.1506|-75.9658|pentecostal|1315 Reynolds Rd|Johnson City|NY|13790|(607) 797-3757|http://www.calvaryslove.org
+n3080677979|Lebanon Federated Church|42.7809|-75.6474|baptist|1494 Billings Hill Rd|Eaton|NY|13332|(315) 837-4156|http://www.abc-usa.org
+n3081913377|Randallsville New Life Church|42.7956|-75.5734||1528 River Rd|Hamilton|NY|13346|(315) 824-5727|http://www.rnlcny.org
 n357544566|All Saints Chapel|42.5092|-75.2879|||Oneonta|NY
 n357548578|Bevier Church|42.1165|-75.8791|||Binghamton|NY
 n357550161|Brakel Church|42.5556|-75.8394|||Pitcher|NY
 n357551500|Bunn Hill Church|42.0681|-75.9880|||Binghamton|NY
-n357554802|Columbia Church|42.9228|-75.0154|||Ilion|NY
+n357554802|Columbia Church|42.9228|-75.0154|nondenom||Ilion|NY
 n357554930|Community Full Gospel Church|42.0134|-75.1743|pentecostal||Hancock|NY
 n357557056|Dryden Community Church|42.1637|-75.2146|nondenom||Trout Creek|NY
 n357560723|Front Park Church|42.1204|-75.9938|||Endwell|NY
 n357563026|Gulf Summit Church|42.0217|-75.5313|||Deposit|NY
 n357565509|Horton Brook Church|42.0054|-75.0004|||Downsville|NY
 n357569446|Little White Church|42.2801|-75.7144|||Greene|NY
-n357570868|McClure United Methodist Church|42.0526|-75.4974|methodist||Deposit|NY
+n357570868|McClure United Methodist Church|42.0526|-75.4974|methodist|45 NY-41|Deposit|NY|13865|(607) 432-0397
 n357573018|Negro Hollow Church|42.6545|-75.4474|||Sherburne|NY
-n357575614|Otego Church|42.4525|-75.2051|||Oneonta|NY
+n357575614|Otego Church|42.4525|-75.2051|disciples|698 County Rd 6|Oneonta|NY|13825|(607) 988-7144|https://firstchristianchurchofotego.weebly.com/
 n357575645|Ouleout Church|42.3915|-75.0263|||Oneonta|NY
-n357577222|Pines Brook Church|42.1745|-75.1668|||Walton|NY
-n357583722|Saint Anns Episcopal Church|42.2266|-75.5279|episcopal||Afton|NY
+n357577222|Pines Brook Church|42.1745|-75.1668|baptist|1444 Pines Brook Rd|Walton|NY|13856|(607) 865-5148|http://www.pinesbrookbaptistchurch.com/
+n357583722|Saint Anns Episcopal Church|42.2266|-75.5279|episcopal|125 E Main St|Afton|NY|13730|(607) 639-2330|http://stannsaftonny.org
 n357584136|Saint Christophers Church|42.1656|-75.8974|||Chenango Bridge|NY
-n357586301|Saint Marys Church|42.0865|-75.8182|||Binghamton|NY
+n357586301|Saint Marys Church|42.0865|-75.8182|catholic|975 US-11|Binghamton|NY|13795|(607) 775-0086|https://www.broomecatholics.org/
 n357587255|Saint Ritas Church|42.2337|-75.8483|||Binghamton|NY
-n357590226|Korean Baptist Church|42.0796|-75.9569|baptist||Binghamton|NY||||||ko
-n357595534|Welsh Church|42.9017|-75.7546|||Nelson|NY
+n357590226|Korean Baptist Church|42.0796|-75.9569|baptist|901 Murray Hill Rd|Binghamton|NY|13850||http://www.binghamtonchurch.org|||ko
+n357595534|Welsh Church|42.9017|-75.7546|ucc|3717 Welsh Church Rd|Nelson|NY|13061|(315) 655-2667|https://www.nelsonunioncemeterywelshchurch.org/
 n357604954|United Methodist Church|42.7440|-75.1846|methodist||Burlington|NY
-n357604960|First Baptist Church|42.7440|-75.1791|baptist||Burlington|NY
+n357604960|First Baptist Church|42.7440|-75.1791|baptist|Burlington Flats Cemetery|Burlington|NY|13315|(607) 965-8914|http://www.bflatsbaptist.com/
 n357604967|First Baptist Church of Burlington|42.7231|-75.1257|baptist||Burlington|NY
-n357604972|Baptist Church|42.6984|-75.2443|baptist||Edmeston|NY
+n357604972|Baptist Church|42.6984|-75.2443|baptist|7 North St|Edmeston|NY|13335|(607) 965-8540|http://www.edmestonsecondbaptist.com/
 n357604975|Saint Johns Lutheran Church|42.7162|-75.1757|lutheran||Burlington|NY
 n357604978|Church of Christ|42.7067|-75.1879|churchofchrist||Edmeston|NY
 n357604984|Church of the Nativity|42.7017|-75.2449|||Edmeston|NY
@@ -37,202 +37,409 @@ n357604997|Pathfinder Village Community Chapel|42.7021|-75.2072|other||Edmeston|
 n357605002|The United Methodist Church|42.6462|-75.1735|methodist||Edmeston|NY
 n357622010|Brisben Baptist Church|42.3660|-75.6794|baptist||Coventry|NY
 n357626934|Union Church|42.5183|-75.4794|||Norwich|NY
-n357632152|Sarah Jane Johnson Memorial United Methodist Church|42.1156|-75.9578|methodist||Johnson City|NY
-n357632162|All Saints Episcopal Church|42.1158|-75.9661|episcopal||Johnson City|NY
+n357632152|Sarah Jane Johnson Memorial United Methodist Church|42.1156|-75.9578|methodist|308 Main St #204|Johnson City|NY|13790|(607) 797-3938|https://sarahjanechurch.org/
+n357632162|All Saints Episcopal Church|42.1158|-75.9661|episcopal|475 Main St|Johnson City|NY|13790|(607) 797-3354|http://www.allsaintsjcny.org/
 n357632165|Saint Pauls Lutheran Church|42.1153|-75.9658|lutheran||Johnson City|NY
-n357632168|Church of Christ in Christian Union|42.1147|-75.9658|churchofchrist||Johnson City|NY
-n357632172|First Baptist Church|42.1518|-75.9681|baptist||Johnson City|NY
+n357632168|Church of Christ in Christian Union|42.1147|-75.9658|churchofchrist|32 Baker St|Johnson City|NY|13790|(607) 777-9403|http://wwwjccccu.org
+n357632172|First Baptist Church|42.1518|-75.9681|baptist|1321 Reynolds Rd|Johnson City|NY|13790|(607) 238-7795|http://www.fbjc.org/
 n357632176|Christian And Missionary Alliance Church|42.1105|-75.9585|||Johnson City|NY
-n357632191|Primitive Methodist Church|42.1069|-75.9606|methodist||Johnson City|NY
-n357632197|Community of Christ|42.1000|-75.9514|||Johnson City|NY
+n357632191|Primitive Methodist Church|42.1069|-75.9606|methodist|4 Ackley Ave|Johnson City|NY|13790|(607) 770-0189|http://www.jcpmchurch.com/
+n357632197|Community of Christ|42.1000|-75.9514||325 Burbank Ave|Johnson City|NY|13790|(607) 729-4138|http://www.cofchristjcny.org/
 n357632216|Church of the Blessed Sacrament|42.1058|-75.9667|||Johnson City|NY
-n357632229|Westover Methodist Church|42.1150|-75.9778|methodist||Johnson City|NY
-n357634830|First Congregational Church|42.4410|-75.5950|ucc||Oxford|NY
-n357634834|Saint Joseph's Roman Catholic Church|42.4433|-75.6003|catholic||Oxford|NY
-n357634843|Saint Pauls Episcopal Church|42.4397|-75.5937|episcopal||Oxford|NY
-n357634845|First Baptist Church|42.5319|-75.5244|baptist||Norwich|NY
-n357634854|First Congregational Church|42.5308|-75.5247|ucc||Norwich|NY
+n357632229|Westover Methodist Church|42.1150|-75.9778|methodist|27 Dayton St|Johnson City|NY|13790|(607) 729-3893|http://www.westoverschool.org
+n357634830|First Congregational Church|42.4410|-75.5950|ucc|25 Main St|Oxford|NY|13830|(607) 843-5195|http://oxfordfirstucc.org
+n357634834|Saint Joseph's Roman Catholic Church|42.4433|-75.6003|catholic|3 Scott St|Oxford|NY|13830|(607) 843-7021|http://stjosephsoxfordny.com/
+n357634843|Saint Pauls Episcopal Church|42.4397|-75.5937|episcopal|34 Main St|Oxford|NY|13830|(607) 843-7011|http://www.stpaulsmeridian.dioms.org/
+n357634845|First Baptist Church|42.5319|-75.5244|baptist|10 W Park Pl|Norwich|NY|13815|(607) 336-2509|https://www.abc-usa.org/
+n357634854|First Congregational Church|42.5308|-75.5247|ucc|11 W Main St|Norwich|NY|13815|(607) 334-3434|http://www.uccnorwichny.org
 n357634860|Saint Bartholomew's Roman Catholic Church|42.5319|-75.5183|catholic||Norwich|NY
-n357634863|Calvary Baptist Church|42.5300|-75.5183|baptist||Norwich|NY
-n357634875|Saint Paul's Roman Catholic Church|42.5367|-75.5267|catholic||Norwich|NY
-n357636156|First United Methodist Church|42.4542|-75.0650|methodist||Oneonta|NY
-n357636174|First Presbyterian Church|42.4553|-75.0594|presbyterian||Oneonta|NY
-n357636182|Community Gospel Church|42.4528|-75.0644|nondenom|12 Grove Street|Oneonta|NY|13820
-n357636189|Main Street Baptist Church|42.4569|-75.0589|baptist||Oneonta|NY
-n357636195|Chabad of Oneonta|42.4536|-75.0653|baptist|Chestnut Street|Oneonta|NY
+n357634863|Calvary Baptist Church|42.5300|-75.5183|baptist|23 Birdsall St|Norwich|NY|13815|(607) 334-6698|http://www.cbcnorwich.com/
+n357634875|Saint Paul's Roman Catholic Church|42.5367|-75.5267|catholic|30 Pleasant St|Norwich|NY|13815|(607) 337-2216|https://stpaulsnorwich.com/
+n357636156|First United Methodist Church|42.4542|-75.0650|methodist|64 RT-23|Oneonta|NY|13820|(607) 441-5102|http://www.unyumc.org/district/oneonta
+n357636174|First Presbyterian Church|42.4553|-75.0594|presbyterian|296 Main St|Oneonta|NY|13820|(607) 432-4286|http://susvalpresby.org/
+n357636182|Community Gospel Church|42.4528|-75.0644|nondenom|12 Grove Street|Oneonta|NY|13820|(607) 432-2031|http://www.cgconeonta.com/
+n357636189|Main Street Baptist Church|42.4569|-75.0589|baptist|333 Main St|Oneonta|NY|13820|(607) 432-5712|http://msbchurch.org/
+n357636195|Chabad of Oneonta|42.4536|-75.0653|baptist|Chestnut Street|Oneonta|NY|13820|(607) 432-2432
 n357636204|Pilgrim Holiness Church|42.4561|-75.0447|pentecostal||Oneonta|NY
-n357636215|River Street Baptist Church|42.4453|-75.0761|baptist||Oneonta|NY
-n357636221|West Oneonta Baptist Church|42.4717|-75.1189|baptist||Oneonta|NY
-n357636517|First Presbyterian Church|42.1001|-75.9099|presbyterian||Binghamton|NY
+n357636215|River Street Baptist Church|42.4453|-75.0761|baptist|133 River St|Oneonta|NY|13820|(607) 432-8285|https://riverstreetbaptistchurch.weebly.com/
+n357636221|West Oneonta Baptist Church|42.4717|-75.1189|baptist|2845 County Rd 8|Oneonta|NY|13861|(607) 432-2290|http://www.westoneontabaptist.com/
+n357636517|First Presbyterian Church|42.1001|-75.9099|presbyterian|42 Chenango St|Binghamton|NY|13901|(607) 722-4219|https://upcbgm.org/
 n357636519|First Baptist Church|42.1022|-75.9097|baptist||Binghamton|NY
 n357636523|Centenary Methodist Church|42.0990|-75.9089|methodist||Binghamton|NY
-n357636529|Saint Mary's Catholic Church|42.1001|-75.9049|catholic||Binghamton|NY
-n357636545|Saint Paul's Roman Catholic Church|42.1067|-75.9044|catholic||Binghamton|NY
+n357636529|Saint Mary's Catholic Church|42.1001|-75.9049|catholic|192 Court St|Binghamton|NY|13901|(607) 723-5383|http://www.stmarys-stpauls.com
+n357636545|Saint Paul's Roman Catholic Church|42.1067|-75.9044|catholic|282 Chenango St|Binghamton|NY|13901|(607) 723-0965|http://www.stpauls-binghamton.4lpi.com
 n357636547|North Presbyterian Church|42.1081|-75.9033|presbyterian||Binghamton|NY
 n357636550|Beautiful Plain Baptist Church|42.1019|-75.9042|baptist||Binghamton|NY
-n357636553|Holy Trinity Greek Orthodox Church|42.1008|-75.9028|orthodox||Binghamton|NY
+n357636553|Holy Trinity Greek Orthodox Church|42.1008|-75.9028|orthodox|214 Court St|Binghamton|NY|13901|(607) 723-9662|http://annunciationvestal.ny.goarch.org
 n357636556|Berean Bible Fellowship Church|42.0986|-75.9017|nondenom||Binghamton|NY
 n357636561|Christian and Missionary Alliance Church|42.0961|-75.9144|||Binghamton|NY
 n357636564|Sons of Israel Congregation|42.0950|-75.9083|||Binghamton|NY
-n357636567|Calvary Baptist Church|42.1139|-75.9019|baptist||Binghamton|NY
+n357636567|Calvary Baptist Church|42.1139|-75.9019|baptist|466 Chenango St|Binghamton|NY|13901|(607) 722-1867|http://calvarybinghamton.com/
 n357636570|Chenango Street Methodist Church|42.1122|-75.9022|methodist||Binghamton|NY
-n357636588|Community Bible Church|42.1243|-75.8980|nondenom|602 Chenango Street|Binghamton|NY|13901
+n357636588|Community Bible Church|42.1243|-75.8980|nondenom|602 Chenango Street|Binghamton|NY|13901|(607) 724-4583|https://www.biblemethodist.org/church-directory/
 n357636590|Immanuel Presbyterian Church|42.1200|-75.9008|presbyterian||Binghamton|NY
-n357636594|Broad Avenue Presbyterian Church|42.1074|-75.8884|presbyterian||Binghamton|NY
-n357636597|Fairview Methodist Church|42.1079|-75.8813|methodist||Binghamton|NY
-n357636600|Grace Baptist Church|42.1064|-75.8842|baptist||Binghamton|NY
-n357636605|East Side Congregational Church|42.1079|-75.8785|ucc||Binghamton|NY
-n357636611|Free Methodist Church|42.1080|-75.8796|methodist||Binghamton|NY
+n357636594|Broad Avenue Presbyterian Church|42.1074|-75.8884|presbyterian|38 Broad Ave|Binghamton|NY|13904|(607) 723-8434|https://www.susvalpresby.org/conklin-broad-ave-north-chapel
+n357636597|Fairview Methodist Church|42.1079|-75.8813|methodist|254 Robinson St|Binghamton|NY|13904|(607) 724-6886|http://www.fairviewumcbinghamton.wordpress.com/
+n357636600|Grace Baptist Church|42.1064|-75.8842|baptist|33 Howard Ave|Binghamton|NY|13904|(607) 722-4422|http://gracebaptistbinghamton.com/
+n357636605|East Side Congregational Church|42.1079|-75.8785|ucc|284 Robinson St|Binghamton|NY|13904|(607) 722-1017
+n357636611|Free Methodist Church|42.1080|-75.8796|methodist|270 Robinson St|Binghamton|NY|13904|(607) 237-0697|http://hohfmc.org
 n357636630|Ross Memorial Presbyterian Church|42.0833|-75.9142|presbyterian||Binghamton|NY
-n357636647|Saint Gregory's Church|42.0792|-75.9139|||Binghamton|NY
+n357636647|Saint Gregory's Church|42.0792|-75.9139||12 Corbett Ave|Binghamton|NY|13903|(607) 444-8425|http://www.stgregoryarmenianchurch.org/
 n357636650|High Street United Methodist Church|42.0906|-75.9050|methodist||Binghamton|NY
-n357636653|Conklin Baptist Church|42.0961|-75.8917|baptist||Binghamton|NY
-n357636656|Church of the Good Shepherd Anglican Church|42.0986|-75.8822|episcopal||Binghamton|NY
-n357636658|John Hus United Presbyterian Church|42.1111|-75.9392|presbyterian||Binghamton|NY
+n357636653|Conklin Baptist Church|42.0961|-75.8917|baptist|91 Baldwin St|Binghamton|NY|13903|(607) 724-1252
+n357636656|Church of the Good Shepherd Anglican Church|42.0986|-75.8822|episcopal|360 Conklin Ave|Binghamton|NY|13903|(607) 723-8032|https://www.goodshepherdbinghamton.org/
+n357636658|John Hus United Presbyterian Church|42.1111|-75.9392|presbyterian|47 Glenwood Ave|Binghamton|NY|13905|(607) 797-3048|http://www.susvalpresby.org/churches/locate/binghamton-john-hus-presbyterian-church
 n357636664|First Church of Nazarene|42.1067|-75.9361|nazarene||Binghamton|NY
-n357636667|Main Street Baptist Church|42.1012|-75.9273|baptist||Binghamton|NY
+n357636667|Main Street Baptist Church|42.1012|-75.9273|baptist|117 Main St|Binghamton|NY|13905|(607) 723-0031|http://www.mainstreetbaptist.net/
 n357636672|West Presbyterian Church|42.1003|-75.9236|presbyterian||Binghamton|NY
-n357636675|Tabernacle Methodist Church|42.0997|-75.9244|methodist||Binghamton|NY
-n357636677|English Lutheran Church of the Redeemer|42.1000|-75.9225|lutheran||Binghamton|NY
-n357636679|First Congregational Church|42.0992|-75.9178|ucc||Binghamton|NY
-n357636682|Trinity Memorial Episcopal Church|42.0994|-75.9194|episcopal||Binghamton|NY
-n357636686|Grand Boulevard Methodist Church|42.1094|-75.9461|methodist||Johnson City|NY
+n357636675|Tabernacle Methodist Church|42.0997|-75.9244|methodist|83 Main St|Binghamton|NY|13905|(607) 723-8983|http://www.tabernacleway.com/
+n357636677|English Lutheran Church of the Redeemer|42.1000|-75.9225|lutheran|72 Main St|Binghamton|NY|13905|(607) 722-1029|http://www.redeemerbgm.org/
+n357636679|First Congregational Church|42.0992|-75.9178|ucc|30 Main St|Binghamton|NY|13905|(607) 723-8981|http://uccbinghamton.org/
+n357636682|Trinity Memorial Episcopal Church|42.0994|-75.9194|episcopal|44 Main St|Binghamton|NY|13905|(607) 723-3593|https://www.youtube.com/@TrinityMemorial
+n357636686|Grand Boulevard Methodist Church|42.1094|-75.9461|methodist|113 Grand Blvd|Johnson City|NY|13905|(607) 797-3938|https://sarahjanechurch.org/
 n357636689|First Christian Church|42.1039|-75.9358|disciples||Binghamton|NY
-n357636691|Saint Thomas Aquinas Roman Catholic Church|42.1006|-75.9386|catholic||Binghamton|NY
+n357636691|Saint Thomas Aquinas Roman Catholic Church|42.1006|-75.9386|catholic|1 Aquinas St|Binghamton|NY|13905|(607) 797-4015|http://www.sta-sp.org/
 n357636699|Faith Baptist Church|42.0917|-75.9294|baptist||Binghamton|NY
 n357636715|First Church of Christ Scientist|42.0932|-75.9199|||Binghamton|NY
 n357636724|Saint Joseph Lithuanian Church|42.1147|-75.9400|||Johnson City|NY
-n357636735|Holy Spirit Roman Catholic Church|42.1111|-75.9378|catholic||Binghamton|NY
+n357636735|Holy Spirit Roman Catholic Church|42.1111|-75.9378|catholic|360 Clinton St|Binghamton|NY|13905|(607) 203-1151|https://southerntiernybyzcatholic.com/weekly-bulletin
 n357636739|Ascension Lutheran Church|42.1100|-75.9358|lutheran||Binghamton|NY
 n357636742|Saint Michael's Greek Catholic Church|42.1089|-75.9336|catholic||Binghamton|NY
-n357636744|Sacred Heart Ukrainian Catholic Church|42.1083|-75.9328|catholic||Binghamton|NY
-n357636748|Saint Cyril and Methodius Roman Catholic Church|42.1061|-75.9250|catholic||Binghamton|NY
-n357636754|Trinity African Methodist Episcopal Zion Church|42.1072|-75.9175|methodist||Binghamton|NY
+n357636744|Sacred Heart Ukrainian Catholic Church|42.1083|-75.9328|catholic||Binghamton|NY||(607) 797-6293|http://www.sacredheartucc.org/
+n357636748|Saint Cyril and Methodius Roman Catholic Church|42.1061|-75.9250|catholic|148 Clinton St|Binghamton|NY|13905|(607) 724-1372|http://www.sscyrilandmethod.org
+n357636754|Trinity African Methodist Episcopal Zion Church|42.1072|-75.9175|methodist|203 Oak St|Binghamton|NY|13905|(607) 724-4772|https://www.facebook.com/GOD4YOUandME/
 n357636757|Italian Christian Apostolic Church|42.1058|-75.9158|pentecostal||Binghamton|NY
 n357636760|Oak Street Methodist Church|42.1083|-75.9172|methodist||Binghamton|NY
 n357636762|Saint Stanislaus Roman Catholic Church|42.1178|-75.9439|catholic||Johnson City|NY
 n357636768|Saint Ann's Roman Catholic Church|42.1150|-75.9389|catholic||Johnson City|NY
-n357636774|Community Baptist Church|42.1344|-75.8964|baptist||Port Dickinson|NY
-n357636780|Ogden-Hillcrest Methodist Church|42.1464|-75.8897|methodist||Port Dickinson|NY
+n357636774|Community Baptist Church|42.1344|-75.8964|baptist|743 Chenango St|Port Dickinson|NY|13901|(607) 723-1332|http://www.cbcbing.com/
+n357636780|Ogden-Hillcrest Methodist Church|42.1464|-75.8897|methodist|1061 Chenango St|Port Dickinson|NY|13901|(607) 723-2637|http://ogdenhillcrestumc.org/
 n357636783|Saint Catherine's Roman Catholic Church|42.1458|-75.8903|catholic||Port Dickinson|NY
 n357641511|First Presbyterian Church|42.9314|-75.3789|presbyterian||Waterville|NY
 n357641515|First Baptist Church|42.9308|-75.3772|baptist||Waterville|NY
 n357641520|Grace Episcopal Church|42.9314|-75.3772|episcopal||Waterville|NY
 n357643603|Sherburne Baptist Church|42.6798|-75.4973|baptist||Sherburne|NY
 n357643607|Christ Episcopal Church|42.6795|-75.4963|episcopal||Sherburne|NY
-n357643610|Saint Malachy's Roman Catholic Church|42.6785|-75.4964|catholic||Sherburne|NY
-n357643611|First Congregational Church|42.6777|-75.4982|ucc||Sherburne|NY
-n357643618|Sherburne United Methodist Church|42.6763|-75.4963|methodist||Sherburne|NY
-n357644912|Waterville Baptist Church|42.9317|-75.3775|baptist||Waterville|NY
-n357646309|First Baptist Church|42.6479|-75.7838|baptist||Otselic|NY
-n357647502|Saint Joseph's Roman Catholic Church|42.0617|-75.4253|catholic||Deposit|NY
-n357647504|First United Methodist Church|42.0622|-75.4247|methodist||Deposit|NY
-n357647513|First Presbyterian Church|42.0631|-75.4225|presbyterian||Deposit|NY
-n357647521|First Baptist Church|42.0633|-75.4219|baptist||Deposit|NY
-n357647526|Christ Episcopal Church|42.0631|-75.4214|episcopal||Deposit|NY
-n357647530|Maple Lane Assembly of God Church|42.0597|-75.4150|pentecostal||Deposit|NY
+n357643610|Saint Malachy's Roman Catholic Church|42.6785|-75.4964|catholic|31 E State St|Sherburne|NY|13460|(607) 674-9625|http://www.stmalachysherburne.com/
+n357643611|First Congregational Church|42.6777|-75.4982|ucc|1 S Main St|Sherburne|NY|13460|(607) 674-9300|http://www.sherburneucc.org/
+n357643618|Sherburne United Methodist Church|42.6763|-75.4963|methodist|11 Chapel St|Sherburne|NY|13460|(607) 674-4119|http://www.jcehrlich.com
+n357644912|Waterville Baptist Church|42.9317|-75.3775|baptist|201 E Main St|Waterville|NY|13480|(315) 557-8916|http://www.watervillebaptist.org/
+n357646309|First Baptist Church|42.6479|-75.7838|baptist|130 County Rd 13|Otselic|NY|13155|(315) 653-7875|http://fbcsouthotselic.org/
+n357647502|Saint Joseph's Roman Catholic Church|42.0617|-75.4253|catholic|98 2nd St|Deposit|NY|13754|(607) 467-2291|http://www.broomecatholics.org
+n357647504|First United Methodist Church|42.0622|-75.4247|methodist|109 2nd St|Deposit|NY|13754|(607) 467-2290|http://www.fumcdeposit.org/
+n357647513|First Presbyterian Church|42.0631|-75.4225|presbyterian|129 2nd St|Deposit|NY|13754|(607) 467-2559|http://www.pcusa.org
+n357647521|First Baptist Church|42.0633|-75.4219|baptist|139 2nd St|Deposit|NY|13754|(607) 467-3381|http://www.abc-usa.org
+n357647526|Christ Episcopal Church|42.0631|-75.4214|episcopal|16 Dean St|Deposit|NY|13754|(607) 467-2554|http://www.episcopalchurch.org/parish/christ-episcopal-church-deposit-ny
+n357647530|Maple Lane Assembly of God Church|42.0597|-75.4150|pentecostal|1 Maple Ln|Deposit|NY|13754|(607) 467-3791|https://www.maplelaneag.com/home
 n357647644|Church of the Nazarene|42.6247|-75.3322|nazarene||New Berlin|NY
-n357647658|Berean Baptist Church|42.6242|-75.3308|baptist||New Berlin|NY
-n357647661|First Baptist Church|42.6233|-75.3325|baptist||New Berlin|NY
-n357647666|Saint Andrew's Episcopal Church|42.6218|-75.3324|episcopal||New Berlin|NY
-n357647671|First United Methodist Church|42.6203|-75.3314|methodist||New Berlin|NY
-n357647674|Saint Theresa's Roman Catholic Church|42.6256|-75.3322|catholic||New Berlin|NY
-n357648774|Lester Baptist Church|42.0619|-75.7250|baptist||Kirkwood|NY
-n357648777|Occanum Community Church|42.0983|-75.7058|nondenom||Windsor|NY
-n357648780|Sunshine Valley Wesleyan Church|42.0250|-75.7347|methodist||Kirkwood|NY
-n357648783|West Windsor Baptist Church|42.1064|-75.7561|baptist||Binghamton|NY
+n357647658|Berean Baptist Church|42.6242|-75.3308|baptist|18 Genesee St|New Berlin|NY|13411|(607) 847-6288
+n357647661|First Baptist Church|42.6233|-75.3325|baptist|30 S Main St|New Berlin|NY|13411|(607) 847-6145|http://baptist-ministries.org/link.php
+n357647666|Saint Andrew's Episcopal Church|42.6218|-75.3324|episcopal|40 S Main St|New Berlin|NY|13411|(607) 847-6361|https://www.nyconnects.ny.gov/services/food-pantry-23
+n357647671|First United Methodist Church|42.6203|-75.3314|methodist|51 S Main St|New Berlin|NY|13411|(607) 847-6350|http://www.umc.org
+n357647674|Saint Theresa's Roman Catholic Church|42.6256|-75.3322|catholic|24 N Main St|New Berlin|NY|13411|(607) 847-6851|http://sttheresanewberlinny.org/
+n357648774|Lester Baptist Church|42.0619|-75.7250|baptist|18 Hoadley Hill Rd|Kirkwood|NY|13865|(607) 775-1236|http://www.wix.com/vmtodd/lesterbaptist
+n357648777|Occanum Community Church|42.0983|-75.7058|nondenom|685 Dunbar Rd|Windsor|NY|13865|(607) 238-3454|http://www.occanumcommunitychurch.com/
+n357648780|Sunshine Valley Wesleyan Church|42.0250|-75.7347|methodist|407 Blatchley Rd|Kirkwood|NY|13865|(607) 775-3101|http://www.sites.google.com/site/sunshinevalleywesleyanchurch
+n357648783|West Windsor Baptist Church|42.1064|-75.7561|baptist|166 N Rd|Binghamton|NY|13865|(607) 775-0015|http://westwindsorbaptist.com/
 n357648784|Windsor Pilgrim Holiness Church|42.0831|-75.6278|pentecostal||Windsor|NY
 n357648787|Free Methodist Church|42.0767|-75.6411|methodist||Windsor|NY
-n357648789|Windsor Presbyterian Church|42.0764|-75.6411|presbyterian||Windsor|NY
-n357648798|Our Lady of Lourdes Roman Catholic Church|42.0701|-75.6428|catholic|594 Kent Street|Windsor|NY|13865|||Su 09:30
-n357649627|Saint Agnes Catholic Church|42.2289|-75.5269|catholic||Afton|NY
-n357649629|First Baptist Church|42.2306|-75.5256|baptist||Afton|NY
-n357649633|Afton United Methodist Church|42.2289|-75.5286|methodist||Afton|NY
-n357649636|Afton Presbyterian Church|42.2294|-75.5275|presbyterian||Afton|NY
-n357649641|North Afton Methodist Church|42.2692|-75.5433|methodist||Afton|NY
+n357648789|Windsor Presbyterian Church|42.0764|-75.6411|presbyterian|99 Main St|Windsor|NY|13865|(607) 655-2180|http://www.dutchneckpresbyterian.com
+n357648798|Our Lady of Lourdes Roman Catholic Church|42.0701|-75.6428|catholic|594 Kent Street|Windsor|NY|13865|(607) 655-8118|http://broomecatholics.org|Su 09:30
+n357649627|Saint Agnes Catholic Church|42.2289|-75.5269|catholic|Spring St|Afton|NY|13730|(607) 967-4481
+n357649629|First Baptist Church|42.2306|-75.5256|baptist|30 Caswell St|Afton|NY|13730|(607) 639-1030|http://www.fbcafton.org/
+n357649633|Afton United Methodist Church|42.2289|-75.5286|methodist|36 Spring St|Afton|NY|13730|(607) 639-2082
+n357649636|Afton Presbyterian Church|42.2294|-75.5275|presbyterian|11 Academy St|Afton|NY|13730|(607) 639-2121|https://www.pcusa.org/congregations/5205
+n357649641|North Afton Methodist Church|42.2692|-75.5433|methodist|121 County Rd 17|Afton|NY|13730|(607) 639-2400|http://northaftonmethodistchurch.placeweb.site
 n357649688|First Congregational Church|42.3144|-75.5981|ucc||Coventry|NY
-n357649690|Saint John's Catholic Church|42.2919|-75.4817|catholic||Bainbridge|NY
-n357649694|Saint Peters Episcopal Church|42.2925|-75.4789|episcopal||Bainbridge|NY
+n357649690|Saint John's Catholic Church|42.2919|-75.4817|catholic|34 S Main St|Bainbridge|NY|13733|(607) 967-4481|http://www.syracusediocese.org/parishes/chenango/show/46
+n357649694|Saint Peters Episcopal Church|42.2925|-75.4789|episcopal|1 Church St|Bainbridge|NY|13733|(607) 967-3441|http://www.episcopalchurch.org/parish/st-peters-episcopal-church-bainbridge-ny
 n357649697|West Bainbridge Baptist Church|42.3133|-75.5386|baptist||Bainbridge|NY
 n357649820|Saint Ambrose Roman Catholic Church|42.3244|-75.3211|catholic||Unadilla|NY
-n357649822|First Presbyterian Church|42.3242|-75.3189|presbyterian||Unadilla|NY
-n357649828|Saint Matthew's Episcopal Church|42.3253|-75.3111|episcopal||Unadilla|NY
-n357649831|Unadilla Baptist Church|42.3233|-75.3144|baptist||Unadilla|NY
+n357649822|First Presbyterian Church|42.3242|-75.3189|presbyterian|156 Main St|Unadilla|NY|13849|(607) 369-4630|http://unadillapresbyterian.org
+n357649828|Saint Matthew's Episcopal Church|42.3253|-75.3111|episcopal|240 Main St|Unadilla|NY|13849|(607) 369-3081
+n357649831|Unadilla Baptist Church|42.3233|-75.3144|baptist|16 Watson St|Unadilla|NY|13849|(607) 369-7425|http://www.sidneyonline.com/churches.html
 n357649834|Sidney Center Baptist Church|42.2911|-75.2562|baptist|10440 Main Street|Sidney Center|NY|13839|(607) 369-9571|http://www.sidneycenterbaptist.com/
-n357650991|First Baptist Church|42.1719|-75.1286|baptist||Walton|NY
-n357651006|United Presbyterian Church|42.1742|-75.1261|presbyterian||Walton|NY
-n357651011|First Congregational Church|42.1707|-75.1275|ucc||Walton|NY
-n357651016|Christ Episcopal Church|42.1699|-75.1286|episcopal||Walton|NY
+n357650991|First Baptist Church|42.1719|-75.1286|baptist|55 Townsend St|Walton|NY|13856|(607) 865-5724
+n357651006|United Presbyterian Church|42.1742|-75.1261|presbyterian|58 East St Ste 1|Walton|NY|13856|(607) 865-4390|http://www.WaltonUP.org/
+n357651011|First Congregational Church|42.1707|-75.1275|ucc|4 Mead St|Walton|NY|13856|(607) 865-4066|http://www.uccwalton.com/
+n357651016|Christ Episcopal Church|42.1699|-75.1286|episcopal|41 Gardiner Pl|Walton|NY|13856|(607) 865-4698|http://christchurchwalton.org/
 n357651417|West Delhi Presbyterian Church|42.3000|-75.0075|presbyterian||Oneonta|NY
 n368056779|Saints John and Andrew Parish Hall|42.0908|-75.9072|||Binghamton|NY
-n5235096694|St Luke's|42.3001|-75.3879|lutheran||Sidney|NY
-n5237882080|Circle Drive Alliance Church|42.3081|-75.3786|||Sidney|NY
-n5519551529|First Presbyterian Church of Gilbertsvlle|42.4722|-75.3272|presbyterian||Oneonta|NY|||https://fpgilbertsvilleny.weebly.com/
+n5235096694|St Luke's|42.3001|-75.3879|lutheran|139 W Main St|Sidney|NY|13838|(607) 563-1806|https://www.stlukeslutheransidney.org/
+n5237882080|Circle Drive Alliance Church|42.3081|-75.3786||6 Circle Dr|Sidney|NY|13838|(607) 563-1120|http://www.cmasidney.com
+n5519551529|First Presbyterian Church of Gilbertsvlle|42.4722|-75.3272|presbyterian|113 Marion Ave|Oneonta|NY|13776|(607) 783-2867|https://fpgilbertsvilleny.weebly.com/
 n5519551537|Christ Church Gilbertsville|42.4745|-75.3233|episcopal|166 Marion Avenue|Gilbertsville|NY|13776|(607) 783-2267|http://www.christchurchgville.org/
-n6716423191|Brookvale United Methodist Church|42.1239|-75.7914|methodist||Binghamton|NY|||||w
+n6716423191|Brookvale United Methodist Church|42.1239|-75.7914|methodist|2 Canfield Rd|Binghamton|NY|13904|(607) 775-3031|||w
 n7978868793|Vestal Hills Seventh-day Adventist Church|42.0777|-75.9828|adventist|834 Bunn Hill Road|Vestal|NY|13850
-n8774894413|Our Lady of Perpetual Help|42.5383|-75.8962|catholic|2708 Lower Cincinnatus Road|Cincinnatus|NY|13040||https://www.ccsssp.com/sites/olph|Su 12:00
+n8774894413|Our Lady of Perpetual Help|42.5383|-75.8962|catholic|2708 Lower Cincinnatus Road|Cincinnatus|NY|13040|(607) 863-4750|https://www.ccsssp.com/sites/olph|Su 12:00
 n8784119012|Smyrna United Methodist Church|42.6875|-75.5706|methodist|3 East Main Street|Smyrna|NY|13464
-n8787504246|Delphi Falls United Church|42.8774|-75.9130||2190 Oran Delphi Road|Manlius|NY|13104
+n8787504246|Delphi Falls United Church|42.8774|-75.9130||2190 Oran Delphi Road|Manlius|NY|13104|(315) 662-2082|http://www.delphiunitedchurch.org/
 n8805027162|Peterboro United Methodist Church|42.9650|-75.6874|methodist|5240 Pleasant Valley Road|Cazenovia|NY|13035
-n8805032682|St. Lawrence Church|42.7567|-75.8849|catholic|1672 Cortland Street|DeRuyter|NY|13052
+n8805032682|St. Lawrence Church|42.7567|-75.8849|catholic|1672 Cortland Street|DeRuyter|NY|13052|(315) 852-6446|http://stlawrencechurch35.placeweb.site/
 n8805044118|Cavalry Baptist Church|42.7563|-75.8905|baptist|1593 Cortland Street|DeRuyter|NY|13052
+o100445570446923|Christian Church of Fellowship|42.0671|-75.7920||5 Zimmer Rd|Kirkwood|NY|13795|(607) 206-3118
+o10097331019799|Salvation Temple Church|42.1004|-75.9235||80 Main St|Binghamton|NY|13905|(607) 771-0556|http://www.yellowpages.com/binghamton-ny/mip/salvation-temple-church-8117062
+o104085378971471|Newell-Fay Manlius Chapel|42.9957|-75.9613||8171 Cazenovia Rd|Manlius|NY|13104|(315) 637-3214|http://www.scheppfamily.com
+o104240851576142|Living Water Faith Fellowship|42.4550|-75.0534||7 Lewis St|Oneonta|NY|13820|(607) 433-2234|http://livingwaterfaithfellowship.com/
+o104600131478916|Union Valley Congregational Church|42.6336|-75.8833|ucc||Taylor|NY
+o105259649619959|Sovereign Grace Community Church|42.5232|-75.5172|nondenom|58 Hale St|Norwich|NY|13815|(607) 334-7422|http://www.sgccnorwich.com/
+o106500569612219|Two Rivers Church|42.1059|-75.9666||1 Chrisfield Ave|Johnson City|NY|13790|(607) 341-7264|http://www.tworivers.church
+o106865855514826|Calvary Community Wesleyan Church|42.1214|-75.9802|methodist|780 Harry L Dr|Johnson City|NY|13790|(607) 729-7777|https://www.calvarycommunity.us/
+o107767475707386|West Branch Bible Baptist Church|42.0606|-75.4269|baptist|117 Front St|Deposit|NY|13754|(607) 651-6002
+o11194915176293|Sherman Bible Chapel|42.0636|-75.4231||10 Center St|Deposit|NY|13754|(607) 467-2777|http://shermanbiblechapel.org
+o112362427106907|North Fenton United Methodist Church|42.2431|-75.7962|methodist|5984 RT-79|Chenango Forks|NY|13746|(607) 648-8778|http://www.northfentonumc.com/
+o112772012049729|Deansboro Congregational United Church of Christ|42.9971|-75.4277|ucc|2779 State Route 12b|Marshall|NY|13328|(315) 841-8113|http://www.deansboroucc.org/
+o113722690637935|House of Prayer Church - True Vine Ministry|42.0979|-75.9026||3 Stuyvesant St|Binghamton|NY|13901|(607) 724-7969
+o11431113186666|Faith Chapel|42.8792|-75.2498||9635 US-20|Bridgewater|NY|13313|(315) 822-6733
+o115382537429289|Zion Episcopal Church|42.0762|-75.6439|episcopal|50 Chapel St|Windsor|NY|13865|(607) 693-1805|http://www.zionchurchwindsor.org/
+o116428204821324|Crossroads of Life Church|42.0952|-75.9085||20 Exchange St|Binghamton|NY|13901|(607) 724-6383
+o116584729903644|East Pharsalia Baptist Church|42.5583|-75.7170|baptist|869 County Road 10|East Pharsalia|NY|13758|(607) 373-3345
+o118189500649105|St Joseph's Catholic Church|42.9388|-75.4646|catholic|229 Main St|Oriskany Falls|NY|13425|(315) 841-4481|http://www.stjosephsoriskanyfalls.com
+o118194685035730|First Baptist Church|42.8148|-75.3172|baptist|2416 Beaver Creek Rd|Brookfield|NY|13314|(315) 899-6249|http://www.fbcbrookfield.com/
+o120172539667557|St. Michael's Orthodox Church of Binghamton|42.1089|-75.9337|orthodox|296 Clinton St|Binghamton|NY|13905|(607) 729-3112|https://www.saintmichaels.info/
+o121507923245540|Choconut Center United Methodist|42.1421|-75.9427|methodist|5 Lewis Rd|Union|NY|13905|(607) 729-0220|http://www.umc.org
+o121527060564203|Two Rivers Assembly|42.0960|-75.8915||70 Hayes St|Binghamton|NY|13903|(607) 341-7264|http://www.tworiversassembly.com
+o122388785519194|Landmark Church Binghamton|42.0991|-75.9090||126 Court St|Binghamton|NY|13901|(607) 723-1127|http://www.thelandmarkchurch.com/
+o125351841856616|First Baptist Church|42.8252|-75.5425|baptist|27 Broad St|Hamilton|NY|13346|(315) 824-2780|http://firstbaptistchurchhamilton.com/
+o126578738407661|Tabernacle of Praise|42.4527|-75.0645|pentecostal|12 Grove St|Oneonta|NY|13820|(607) 432-2031|http://www.tabernacledance.com/
+o127100382247560|Chenango Christian Church|42.5569|-75.5167||211 NY-320|Norwich|NY|13815|(607) 713-4156|http://www.solidfaith.org
+o128278968354541|St Pauls Episcopal|42.3385|-75.1666|episcopal|307 Main St|Franklin|NY|13775|(607) 829-6404|http://stpaulsepiscopal1.placeweb.site
+o128960953978467|St Mark's Episcopal Church|42.1672|-75.8662|episcopal|728 River Rd|Binghamton|NY|13901|(607) 648-4400|http://www.stmarks-cb.org/
+o130194779681708|Zion Episcopal Church|42.5489|-75.2428|episcopal|158 E Main St|Morris|NY|13808|(607) 263-5927
+o130573746061535|Hamilton Bible Fellowship|42.7353|-75.5237|nondenom|7433 Hamilton Rd|Earlville|NY|13346|(315) 825-9207|http://hamiltonbiblefellowship.org/
+o132327395228559|Mt Upton United Methodist|42.4293|-75.3847|methodist|1739 NY-8|Guilford|NY|13809|(607) 764-8536
+o136214745370412|Crossroads Community Church - Sherburne, NY|42.6995|-75.5210|nondenom|351 State Highway 12B|Sherburne|NY|13460|(607) 674-5291|http://CCCSherburne.net/
+o136259062560813|Mercy Fellowship|42.2459|-75.5326||967 NY-41|Afton|NY|13730|(607) 639-1964|http://mercyfellowship.org
+o136699946799225|Earlville-Poolville United Methodist Churches|42.7409|-75.5450|methodist|20 N Main St|Earlville|NY|13332|(315) 691-2114|http://www.epfumc.org/
+o138736426905764|Conklin Presbyterian Church|42.0619|-75.8088|presbyterian|1175 Conklin Rd|Conklin|NY|13748|(607) 775-0365
+o13893694098395|Holy Trinity Lutheran Church|42.1808|-75.8715|lutheran|216 Kattelville Rd|Chenango|NY|13901|(607) 204-0704|http://www.holytrinitylutheranchurch.com
+o139449710741241|United With Christ Church|42.1402|-75.9882||1025 Robinson Hill Rd|Johnson City|NY|13790|(607) 798-7662|http://www.unitedwithchrist.org/
+o139489395623267|Living Word Church|42.2584|-75.8061||147 Pruitt Ln|Greene|NY|13778|(607) 656-7878|http://www.livingwordgreene.com
+o139688165193849|Columbus Community Church|42.6834|-75.3726|nondenom|4311 State Highway 80|Sherburne|NY|13460|(607) 386-9036
+o141718435848069|Epicenter Ministries|42.6987|-75.5153||110 Sanitarium Rd|Sherburne|NY|13460||http://epicenterministries.net/
+o142658461285816|First United Methodist Church|42.1660|-75.8648|methodist|740 River Rd|Binghamton|NY|13901|(607) 648-4339|http://www.chenangobridgeumc.org/
+o14304426385837|North Brookfield Baptist Church|42.8505|-75.3893|baptist|9198 Main St|North Brookfield|NY|13418|(315) 899-3394|http://northbrookfieldbaptistchurch.weebly.com/
+o14322191342583|Cornerstone|42.8352|-75.5481|baptist|2369 Lake Moraine Rd|Hamilton|NY|13346|(315) 750-0912
+o145246824841182|St Mary's Catholic Church|42.8304|-75.5476|catholic|16 Wylie St|Hamilton|NY|13346|(315) 824-2164|https://route20catholic.org/
+o150187458817271|The Redemption Movement|42.4452|-75.0777||148 River St|Oneonta|NY|13820|(607) 434-2564|http://missiononeonta.blogspot.com/
+o150784641549450|First Baptist Church Mt Upton|42.4283|-75.3850|baptist|1749 State Route 8|Mount Upton|NY|13809|(607) 764-8361|http://firstbaptistchurch829.placeweb.site
+o152909257020468|Eaton Community Bible Church|42.8517|-75.6115|nondenom|5845 Brooklyn St|Eaton|NY|13334|(315) 684-3312|http://netministries.org/see/churches.exe/ch26874
+o155734610571983|Faith Bible Church|42.4498|-75.6057|nondenom|45 Butler St|Oxford|NY|13830|(607) 843-5068|http://www.faithbibleox.com/
+o156654163527899|Point Bible Church|42.3360|-75.9734|nondenom|2938 US-11|Whitney Point|NY|13862|(607) 692-4964|http://www.pointbiblechurch.org/
+o156722826638128|Wemple Delbert Rev|42.5442|-75.8952||2828 Cincinnatus Rd|Cincinnatus|NY|13040|(315) 863-4252
+o161499805216592|Central Baptist Church|42.3276|-75.7716|baptist|37 S Chenango St|Greene|NY|13778|(607) 656-4512|https://www.cbcgreeneny.org/
+o162257600544934|United Methodist Church|42.4392|-75.6022|methodist|38 S Washington Ave|Oxford|NY|13830|(607) 843-2002|http://www.umc.org
+o165794327060312|Laurens Presbyterian Church|42.5307|-75.0938|presbyterian|3 Main St|Laurens|NY|13796|(607) 432-3738|http://www.pcusa.org
+o167477391273189|Unadellia Forks Baptist Church|42.8416|-75.2406|baptist|6879 County Highway 18|West Winfield|NY|13491|(315) 855-7563|http://www.unadillaforksbaptist.org
+o167574774909904|Connect Church|42.7333|-75.0188||4354 State Highway 80|Hartwick|NY|13348|(607) 547-2833|http://www.ourconnectchurch.org/
+o16771947681403|Bridgewater Church, Conklin NY|42.0802|-75.8241||1017 Conklin Rd|Conklin|NY|13748|(570) 278-2352|http://www.bwater.org/
+o171212806176466|colgate university Chapel|42.8295|-75.5470||13 Oak Drive|Hamilton|NY||(315) 228-6087|https://calendar.colgate.edu/colgate_memorial_chapel
+o173479721334937|Greater Faith and Deliverance Ministry|42.1084|-75.9169|pentecostal|219 Oak St|Binghamton|NY|13905|(607) 821-1828
+o175257405705025|First Presbyterian Church|42.2927|-75.4789|presbyterian|3 Church St|Bainbridge|NY|13733|(607) 967-8021|http://bainbridgepresbyterianchurch.weebly.com/
+o177713974811885|House Of Worship, Dry Bones Come Alive|42.1172|-75.9430||362 Prospect St|Dickinson|NY|13905|(607) 312-0071
+o177740626690173|Nineveh Presbyterian Church|42.1925|-75.6046|presbyterian|2997 NY-7|Nineveh|NY|13813|(607) 693-1919|http://ninevehpresbyterianchurch.org
+o180667239335676|Zion Episcopal Church|42.3301|-75.7691|episcopal|10 N Chenango St|Greene|NY|13778|(607) 656-9502|http://www.ziongreene.org
+o181688883114219|Tabernacle of the Congregation|42.3914|-75.0262||5673 NY-28 S|Oneonta|NY|13775|(607) 432-2188
+o182030494924746|Otego United Methodist Church|42.3941|-75.1752|methodist|10 Church St|Otego|NY|13825|(607) 988-2866|http://umc.org
+o182873804358053|Deansboro United Methodist Church|42.9938|-75.4290|methodist|2695 NY-12B|Marshall|NY|13328|(315) 821-7885
+o183905354864871|Whitney Point United Methodist Church|42.3278|-75.9661|methodist|7311 Collins St|Whitney Point|NY|13862|(607) 692-3638|http://whitneypointumc.steepleconnect.com
+o185461772692134|East Hamilton United Methodist Church|42.8596|-75.4034|methodist|1760 State Route 12|Waterville|NY|13355
+o187047140097114|Harpursville Baptist Church|42.1836|-75.6267|baptist|41 Cumber Rd|Harpursville|NY|13787|(607) 693-2422
+o189860299175945|Cedar Lake Community Church|42.9583|-75.1798|nondenom|548 Goodier Rd|Clayville|NY|13322|(315) 259-4033
+o190417743956107|Ouaquaga United Methodist Church|42.1267|-75.6463|methodist|NY-79|Harpursville|NY|13865|(607) 655-1721|http://www.umc.org
+o191320343832313|First Congregational Free Church|42.9397|-75.4607|ucc||Oriskany Falls|NY
+o193965739425823|Elm Park Methodist Church|42.4540|-75.1050|methodist|900 Chestnut Street|Oneonta|NY|13820
+o195782190174294|Reformed Presbyterian Church|42.1739|-75.1248|presbyterian|34 East St|Walton|NY|13856|(607) 865-6481|https://sermonaudio.com/solo/waltonrpc/
+o196287426262232|light house community church|42.7360|-75.5428|nondenom|51 South Main Street|Earlville|NY|13332|(315) 691-9840|http://www.lighthouse-earlville.com
+o197735171220302|Unatego Community Church|42.3937|-75.1768|nondenom|290 Main St|Otego|NY|13825|(607) 369-7425|http://www.unategochurch.com/
+o197737388482012|Community Bible Church|42.3404|-75.1671|nondenom|89 Center St|Franklin|NY|13775|(607) 829-5471|https://cbchurchfranklin.wordpress.com/ministries
+o197761224430153|First Congregational Church Of Munnsville|42.9767|-75.5910|ucc|6137 Williams Rd|Munnsville|NY|13409|(315) 495-6603|https://www.eventseeker.com/venue/880693-first-congregational-church-of-munnsville-stockbridge
+o198728599962556|South Edmeston Community Church|42.6843|-75.3180|nondenom|4259 County Hwy 18|Edmeston|NY|13411|(607) 244-2289|http://south-edmeston-community-church.ueniweb.com/
+o198775969927016|Old Mill Christian Life Fellowship|42.5827|-75.5684||3806 State Highway 23|South Plymouth|NY|13844|(607) 336-5433
+o198841057801926|United Methodist Church|42.8114|-75.2530|methodist|2051 RT-8|Leonardsville|NY|13364|(315) 855-4123|http://www.umc.org
+o199487947524119|Oriskany Falls United Methodist Church|42.9399|-75.4615|methodist|201 Main St|Oriskany Falls|NY|13425|(315) 765-1198|http://ofallsumc.com/
+o203914182862685|Iglesia de Dios Monte Sinai|42.0988|-75.9016||5 Rutherford St|Binghamton|NY|13901|(845) 391-1483|https://start.cortera.com/.../k6q6pxq5o/iglesia-de-dios-monte-sina|||es
+o204667805957154|Albee Keith Rev|42.0027|-75.3918||63 Sherman Creek Rd|Deposit|NY|13754|(607) 467-3251
+o205105383842861|First Presbyterian Church of Augusta|42.9761|-75.5012|presbyterian|2345 Augusta Solsville Rd|Oriskany Falls|NY|13425|(315) 843-4053|http://www.augustapresbyterianchurch.com/
+o205958886592030|Second House of Prayer and Ambassadors for Christ Outreach Ministry|42.1071|-75.9220||23 Mygatt St|Binghamton|NY|13905|(607) 621-3771
+o206246491737911|Three Steeples United|42.9991|-75.3144||2817 Old Route 12 Mailing Address|Paris|NY|13456|(315) 368-3416|http://www.threesteeples.org/
+o206708355496476|Living Hope Alliance Church|42.2073|-75.7860||848 Ballyhack Rd|Port Crane|NY|13833|(607) 648-6978
+o20721934720411|CrossPoint Community Church|42.1040|-75.9356|nondenom|1 Grand Blvd|Binghamton|NY|13905|(607) 729-2052|https://crosspointcommunitychurchbinghamton.org/
+o208006372926259|Nimmonsburg United Methodist Church|42.1385|-75.9044|methodist|918 Upper Front St|Binghamton|NY|13905|(607) 724-5421|http://Nimmonsburgumc.weebly.com/
+o208101277885243|Greene C.M. Alliance Church|42.3264|-75.7548||126 Meadow Dr|Greene|NY|13778|(607) 656-8777
+o210295239017849|The Redeemed Christian Church of God|42.1161|-75.9561|pentecostal|12 N Broad St|Johnson City|NY|13790|(607) 297-0356|https://rccgna.org/
+o212560189822292|New Life Oneonta|42.4521|-75.0620||24 Market St|Oneonta|NY|13820|(607) 216-8822|http://www.newlifeoneonta.com/
+o212584067524254|Bethel Chapel|42.1772|-75.6236||3486 NY-79|Colesville|NY|13787|(607) 693-2176|http://www.bethelchapelny.org/
+o213302925709975|First United Methodist Church of Kirkwood|42.0363|-75.7962|methodist|255 Main St|Kirkwood|NY|13795|(607) 775-3785|http://www.kirkwoodumc.org
+o21421589651990|West Smyrna Baptist Church|42.7219|-75.6732|baptist|803 State Highway 80|Smyrna|NY|13464|(607) 627-6588|http://www.westsmyrnabaptist.org/
+o214748719354235|Hamilton Bible Fellowship|42.8070|-75.5136|nondenom|7433 Hamilton Rd|Hamilton|NY|13346|(315) 824-3628|http://hamiltonbiblefellowship.org/
+o216414398707946|Fenner Baptist Church|42.9691|-75.7878|baptist||Cazenovia|NY
+o216632834337403|Spirit and Truth Christian|42.4703|-75.1173||2886 County Rd 8|Oneonta|NY|13820|(607) 433-0129|http://www.spiritandtruthonline.com/
+o21774872248217|Saint Joseph's Sanitaria Springs Catholic Church|42.1601|-75.7807|catholic|659 RT-7B|Port Crane|NY|13833|(607) 648-5209|http://www.broomecatholics.org/stjosephs-sanitariasprings
+o219230267177814|First United Methodist Church Walton|42.1736|-75.1266|methodist|101 North St|Walton|NY|13856|(607) 865-5765|http://www.umc.org/
+o219560374657173|Riverside Alliance Church|42.1660|-75.1277||110 Stockton Ave|Walton|NY|13856|(607) 865-4737|http://www.riversidealliancechurch.org/
+o219832768757538|Lighthouse Baptist Church|42.0683|-75.9877|baptist|926 Jensen Rd|Vestal|NY|13850|(607) 232-0814|http://lbcvestal.com/
+o222329923168022|St Francis of Assisi Parish|42.1449|-75.8907|catholic|1031 Chenango St|Binghamton|NY|13901|(607) 722-4388|http://stfrancisbing.org/
+o22256053171852|Canasawacta Valley Free Methodist Church|42.5538|-75.5433|methodist|4299 NY-23|Norwich|NY|13815|(607) 334-3073
+o224924416545376|St Patrick's Church|42.3411|-75.9761||59 Keibel Rd|Whitney Point|NY|13862||https://www.ccsssp.com/sites/st-patricks
+o22505656792382|Berean Bible Church|42.5410|-75.9065|nondenom|5610 Piety Hill Rd|Cincinnatus|NY|13040|(607) 656-8413|http://www.bbctransform.org/cincy
+o225133017017857|Conklin Ave Baptist Church|42.0963|-75.9477|baptist|Conklin Ave|Binghamton|NY|13903
+o225594096579566|River Of Life Ministries|42.1121|-75.9023||438 Chenango St|Binghamton|NY|13901|(607) 723-6141
+o227875992720665|Conklin Forks United Methodist Church|42.0199|-75.8546|methodist|4420 Brady Hill Rd|Conklin|NY|13903|(607) 773-0360
+o229594997906505|Celebration Church|42.6755|-75.8767||1518 County Rte 12|Lincklaen|NY|13052|(607) 206-2122|https://give.tithe.ly/
+o232483993237347|Central Baptist Church|42.1845|-75.8826|baptist|1606 NY-12|Binghamton|NY|13901|(607) 648-5662|http://www.cbcbinghamton.church/
+o23461817262277|First Baptist Church|42.7614|-75.2758|baptist|134 W Edmeston Rd|Edmeston|NY|13485|(607) 437-3832|http://www.fbcwested.com/
+o236085681723493|Windsor Bible Baptist Church|42.0732|-75.6346|baptist|155 Chapel St|Windsor|NY|13865|(607) 655-1612|http://windsorbc.org/
+o238042833345901|Twin Tiers Bible Fellowship|42.0779|-75.9826|nondenom|834 Bunn Hill Rd|Vestal|NY|13850||http://ttbf.info/
+o238695833223114|Full LIFE Church|42.3117|-75.3732|pentecostal|123 Plankenhorn Rd|Sidney|NY|13838|(607) 437-2835|https://www.fulllifechurchag.com/
+o238881521046477|Bethel Baptist Church|42.1016|-75.9955|baptist|300 N Jensen Rd|Vestal|NY|13850|(607) 798-9158|http://bethelvestal.org/
+o241894474707192|Binghamton Hanmaum Korean Presbyterian Church|42.0973|-75.9877|presbyterian|3505 Vestal Pkwy E|Vestal|NY|13850|(607) 797-0902|http://www.binghamtonhanmaum.org|||ko
+o24208135568608|Colgate University Center for Women's Studies|42.8168|-75.5455||Curtis Hall|Hamilton|NY|13346|(315) 228-7889|http://www.colgate.edu/wmst
+o244324004134589|New Venture Christian Church NY|42.1985|-75.8602||1980 RT-12|Binghamton|NY|13901|(607) 648-4709|http://www.newventureny.com
+o245220968128936|Unadilla Center United Methodist|42.4026|-75.3091|methodist|1203 Butternut Rd|Unadilla|NY|13849|(607) 369-4360|http://73854353.view-events.com
+o247693574448307|Rockdale Community Church|42.3777|-75.4077|nondenom|923 NY-8|Mt Upton|NY|13809
+o247711897227876|Oneonta Seventh Day Adventist Church|42.4701|-75.1019|adventist||Oneonta|NY|||http://oneonta22.adventistchurchconnect.org/
+o248227975803740|Faith Baptist Tabernacle|42.6905|-75.5021|baptist|10 Utica Rd|Sherburne|NY|13460|(607) 674-4382|http://www.faithbaptistsherburne.com/
+o249063759814123|Stockbridge United Methodist Church|42.9912|-75.6006|methodist|School Access Rd|Munnsville|NY|13409
+o249157140398055|House of worship cogic|42.0919|-75.9295|pentecostal|93 Riverside Dr|Binghamton|NY|13905|(607) 348-4534
+o249628727177591|First Baptist Church|42.7396|-75.5466|baptist|9 W Main St|Earlville|NY|13332|(315) 691-7003|http://www.fbcearlville.org/
+o250859128053459|Pentecostal Church First Ukranian Church|42.0507|-75.8766|pentecostal|534 Pierce Creek Rd|Binghamton|NY|13903|(607) 724-4149
+o251363922200955|JC3CU|42.1147|-75.9657||32 Baker St|Johnson City|NY|13790|(607) 341-1128
+o252287685945200|Joseph Knight Home|42.1872|-75.6056||1963 E Windsor Rd|Colesville|NY|13813||http://www.colesville-restoration.com/
+o25451479194541|Madison Baptist Church|42.9013|-75.5132|baptist|3685 North St|Madison|NY|13402|(315) 893-7822|http://www.madisonbaptist.com
+o255286827167589|City Church Norwich|42.5391|-75.5199||97 Silver St|Norwich|NY|13815|(607) 336-6811|https://citychurchag.org/
+o255577392040838|First Baptist Church|42.5336|-75.8961|baptist|2608 Baptist Ave|Cincinnatus|NY|13040|(607) 863-4280|http://www.fbccincinnatus.org/
+o256383036259870|HillCity Church|42.4398|-75.0854||1796 Co Rd 48|Oneonta|NY|13820|(607) 432-8523|https://www.youtube.com/@timwormuth3000
+o258368175333983|Park Terrace Baptist Church|42.0711|-75.9133|baptist|248 Park Ave|Binghamton|NY|13903|(607) 723-3998
+o258569766808083|Hartwick United Methodist Church|42.6595|-75.0512|methodist|3080 Co Rd 11|Hartwick|NY|13348|(607) 432-0397|https://sites.google.com/site/hartwicknyumc/home
+o258601219561952|Glen Castle United Methodist Church|42.1797|-75.9075|methodist|371 Castle Creek Rd|Binghamton|NY|13901|(607) 648-9113
+o259630614446759|Oneonta Assembly of God|42.4402|-75.0967|pentecostal|1667 Co Rd 48|Oneonta|NY|13820|(607) 432-4863|http://oneontaag.com/
+o259729659640290|First Presbyterian Church|42.1113|-75.9455|presbyterian|2 Main St|Johnson City|NY|13790|(607) 797-0836|http://www.firstpresjc.com/
+o260871793703656|Mt Vision United Methodist Church|42.5771|-75.0584|methodist|2343 NY-205|Mt Vision|NY|13810|(607) 432-0397|http://www.umc.org
+o264325651974513|Amazing Grace Baptist Church|42.9236|-75.4759|baptist|4773 RT-12B|Oriskany Falls|NY|13425|(315) 893-7627|http://www.amazinggracebaptist.church
+o269692079515559|Fellowship Baptist Lighthouse Church|42.3434|-75.2764|baptist|1060 Covered Bridge Rd|Unadilla|NY|13849|(607) 369-2754|http://www.fblcunadilla.com/
+o270481169669117|First Congregational Church|42.3318|-75.7675|ucc|28 N Chenango St|Greene|NY|13778|(607) 656-4923
+o270589231221145|Resurrection Life Fellowship|42.8948|-75.5290||7065 US-20|Madison|NY|13402|(315) 893-7877|http://www.rlfchurch.com/
+o271188245806915|First United Methodist Church|42.0762|-75.6435|methodist|56 Chapel St|Windsor|NY|13865|(607) 655-1791|https://www.youtube.com/@WUMC1
+o274499832094315|Church of Christ|42.3150|-75.3880|churchofchrist|22 Cartwright Ave|Sidney|NY|13838|(607) 563-9771
+o274691585959433|The Orthodox Chapel of the Seven Holy Youths of Ephesus|42.5493|-75.2421|orthodox|166 E Main St|Morris|NY|13808|(607) 288-3485|https://oneontaorthodox.org/
+o275972748210993|United Presbyterian Church|42.5448|-75.8992|presbyterian|5695 Deerpath Ln|Cincinnatus|NY|13040|(607) 863-4404|https://www.pcusa.org
+o276975034872646|Open Door Baptist Church|42.8680|-75.8758|baptist|3019 State Route 13|New Woodstock|NY|13122|(315) 662-3215|http://odbaptist.org/
+o278034497940807|Castle Creek United Methodist Church|42.2269|-75.9182|methodist|1087 Castle Creek Rd|Chenango|NY|13744|(607) 204-0306
+o279189509203517|South Otselic United Methodist Church|42.6470|-75.7803|methodist|102 Clarence Church Rd|South Otselic|NY|13155|(315) 653-7728|https://www.sotselicumc.org/
+o279594393165451|Church of the Holy Trinity|42.1166|-75.9416|catholic|346 Prospect St|Dickinson|NY|13905|(607) 797-1856|http://www.ht-sscmbinghamton.org/
+o2844811035826|Millers Mills Community Baptist Church|42.9167|-75.0823|baptist|647 Millers Mills Rd|West Winfield|NY|13491|(315) 822-5776|http://Cbchurchmm.com/
+o29598464047488|Wells Bridge Baptist Church|42.3685|-75.2465|baptist|7 Church St|Wells Bridge|NY|13859|(607) 988-7090|https://wellsbridgebaptistny.org
+o29997017711262|Park United Methodist Church|42.8261|-75.5427|methodist|17 Broad St|Hamilton|NY|13346|(315) 824-1894|http://www.nyac.com
+o30079018905754|Knoxboro Community Church|42.9863|-75.5188|nondenom|5563 Knoxboro Rd|Augusta|NY|13409
+o30435308726202|Summit Church|42.9309|-75.8536||21 Lincklaen St|Cazenovia|NY|13035|(315) 692-2555|http://www.summitchurchny.com
+o3172438467107|Cassville Baptist Church|42.9460|-75.2551|baptist|9559 Summit Rd|Paris|NY|13318|(315) 839-5151
+o32774669114547|Otego Presbyterian Church|42.3966|-75.1726|presbyterian|16 River St|Otego|NY|13825|(607) 988-2861|http://otegopresbyterianchurch.placeweb.site
+o36008526930921|Denison Corner Community Church|42.9598|-75.0058|nondenom|219 Robinson Rd|German Flatts|NY|13407|(315) 866-5215
+o39243172797083|Countryside Christian Chapel|42.3032|-75.9104||32 Bull Creek Rd|Barker|NY|13862|(607) 692-7952|http://www.countrysidechristianchapel.org/index.html
+o39267354213753|Three Pines Community Church|42.1513|-75.5843|nondenom|1374 E Windsor Rd|Nineveh|NY|13813|(607) 693-1897|http://www.3pcc.org/
+o39296785421014|United Presbyterian Church of E. Guilford|42.3418|-75.3996|presbyterian|2745 CR-35|Bainbridge|NY|13733
+o40924730457350|Berean Bible Church|42.3030|-75.8032|nondenom|109 County Rd 2|Greene|NY|13778|(607) 656-8413|http://www.bbctransform.org/
+o41154327817842|Masonville Federated Church|42.2150|-75.3747|baptist|Corner of NY 8 And NY 206|Masonville|NY|13804|(724) 816-8696|https://sites.google.com/susvalpresby.org/masonville-federated/home
+o41474877182264|Faith Evangelistic Church|42.1104|-75.9585||227 Grand Ave|Johnson City|NY|13790|(607) 729-6303
+o43398444153838|Methodist Church|42.6982|-75.2443|methodist|3 North St|Edmeston|NY|13335|(607) 965-8046|http://wyomingconference.org
+o44108336148473|City Church|42.1082|-75.9411||285 Main St|Binghamton|NY|13905|(607) 723-7417|http://www.citychurchag.com/
+o48695079852460|Christian Bible Church|42.9928|-75.0184|nondenom|167 Ward Rd|Mohawk|NY|13407|(315) 867-4865|http://www.ChristianBibleChurch.us/
+o49560313349651|First United Methodist Church of Greene|42.3276|-75.7721|methodist|32 S Chenango St|Greene|NY|13778|(607) 656-8363|http://fumcgreene.com/
+o51727100072656|First United Methodist Church|42.2941|-75.4784|methodist|27 N Main St|Bainbridge|NY|13733|(607) 967-2782|http://www.archives.umc.org/directory/churchdetails.asp
+o54722617273126|Binghamton House Church|42.1718|-75.8805||36 Woodland Rd|Binghamton|NY|13901|(215) 495-4899
+o57852272789138|Otsdawa Baptist Church|42.4862|-75.1733|baptist|2079 County Rd 8|Otego|NY|13825
+o58565883370688|Christian Community Church of Conklin|42.0763|-75.8208|nondenom|1049 Conklin Rd|Conklin|NY|13748|(607) 238-7144|https://c4conklin.com
+o60397738466368|Bethesda Bible Church|42.1457|-75.9412|nondenom|1115 Middle Stella Ireland Rd|Binghamton|NY|13905|(607) 743-1424|http://www.com/
+o60523767469731|Northfield Community Church|42.2453|-75.1868|nondenom|5116 County Hwy 23|Walton|NY|13856|(607) 353-2443
+o62402290616737|Calvary Episcopal Church (McDonough, New York)|42.4994|-75.7681|episcopal||McDonough|NY
+o63214199961442|New Heights Ministries Church|42.0932|-75.9198||17 Front St|Binghamton|NY|13905|(607) 723-0005|http://www.nhmchurch.org/
+o63492433448133|First Baptist Church of Morris, NY|42.5489|-75.2452|baptist|50 Broad St|Morris|NY|13808|(607) 263-2575|http://www.frontiernet.net/~morrisbaptist
+o63587159262701|Grace Christian Fellowship|42.3026|-75.4519||107 Dingman Hill Rd|Bainbridge|NY|13733|(607) 967-9996|http://gcfbainbridge.org/
+o66432361646612|Valley Christian Reformed Church|42.1976|-75.8549|reformed|1452 River Rd|Chenango|NY|13901|(607) 648-8224|http://valleychurchny.org/
+o68599315556397|Faith Baptist Church|42.0637|-75.9363|baptist|1807 Hawleyton Rd|Binghamton|NY|13903|(607) 723-3045|http://fbcbinghamton.com
+o69567612362832|St. Joan of Arc Church|42.8959|-75.6467||6 Brookside Dr|Morrisville|NY|13408|(315) 684-9551|https://stmarysandstjoans.org
+o70133896089829|United Methodist Church|42.5492|-75.2481|methodist|17 Church St|Morris|NY|13808|(607) 263-5162
+o70979940677058|Summit Church|42.9790|-75.9353||8560 Cazenovia Rd|Manlius|NY|13104|(315) 692-2555|https://summitchurchny.churchcenter.com/home
+o74300339629861|Sauquoit Valley Friends|42.9761|-75.2481||2348 Main St|Clayville|NY|13322|(315) 839-5303
+o74984318644001|Lifequest Community Church|42.0506|-75.8753|nondenom|534 Pierce Creek Rd|Binghamton|NY|13903|(607) 238-3328|http://www.lifequestcc.org
+o7777342295427|Johnson City Alliance Church|42.1111|-75.9575||143 Baldwin St|Johnson City|NY|13790|(607) 797-1533
+o78172429960458|St. Bartholomew Apostle Italian Catholic Church|42.5304|-75.5302|catholic|73 W Main St|Norwich|NY|13815|(607) 337-2215|http://stbartsnorwichny.com/
+o78419967822175|New Beginning Apostolic Church|42.0904|-75.9052|pentecostal|1288 Vestal Ave|Binghamton|NY|13903|(607) 644-0193
+o785406125728|Madison United Methodist Church|42.8992|-75.5114|methodist|7342 US-20|Madison|NY|13402|(315) 893-7576|http://www.madisonunitedmethodistchurch.org/
+o79998901779204|All Saints National Catholic Church|42.1203|-75.9483|catholic|42 Harry L Dr|Johnson City|NY|13790|(607) 797-3354|http://allsaintsncc.org
+o80012737929830|Grace Tabernacle|42.1147|-75.9401||98 Glenwood Ave|Binghamton|NY|13905|(607) 729-3626
+o80681062228563|St Theresa's Catholic Church|42.9739|-75.5881|catholic|RTE 46 S|Munnsville|NY|13409|(315) 363-1572
+o81630755275132|Trinity AME Zion Church, Binghamton, NY|42.0725|-75.9316|methodist|203 Oak Tree Dr|Binghamton|NY|13903|(607) 724-4772
+o82331478840572|Immaculate Conception Church|42.3252|-75.7613|catholic|1180 State Highway 206|Greene|NY|13778|(607) 656-9546|http://iccgreene.com/
+o83153300002429|McClure United Methodist Church|42.0707|-75.3873|methodist|41 Old Route 10|Deposit|NY|13754
+o83239908305858|Temple Baptist Church|42.4826|-75.5438|baptist|121 Grotsinger Rd|Norwich|NY|13815|(607) 334-2466|https://www.kjvchurches.com/churches/united-states/new-york/norwich-1/temple-baptist-church-73
+o83979038212552|Taylor Wesleyan Church|42.5651|-75.8933|methodist|3279 State Rte 26|Taylor|NY|13040|(607) 863-4360|http://www.pennyorkdistrict.org/
+o84311414156717|First United Methodist Church of Unadilla|42.3246|-75.3177|methodist|170 Main St|Unadilla|NY|13849|(607) 369-2052|http://unadillaumc.com/
+o84610443698578|Harpursville Methodist Church|42.1781|-75.6242|methodist|3496 NY-79|Colesville|NY|13787|(607) 693-3844
+o84909795562816|Light House Community Church|42.0766|-75.6412|nondenom|103 Main St|Windsor|NY|13865|(607) 231-0712|http://www.lhccw.org/
+o88573178902002|Church in the Wild|42.0783|-75.5505||501 William Law Rd|Windsor|NY|13865||http://churchinthewild.org/
+o89092876548146|Our Free Will Baptist Church|42.0975|-75.9178|baptist|80 Front St|Binghamton|NY|13905|(607) 772-8684|http://www.gbcf.org
+o95308457116098|The Salvation Army of Oneonta, NY|42.4481|-75.0656|salvation|25 River St|Oneonta|NY|13820|(607) 432-5960|http://www.salvationarmyusa.org/
+o96932376606613|Holmesville Baptist Church|42.5146|-75.4005|baptist|3024 State Highway 8|South New Berlin|NY|13843|(607) 859-2200
+o98530647979350|Gilbertsville Baptist Church|42.4710|-75.3259|baptist|14 Commercial St|Gilbertsville|NY|13776|(607) 783-2993
+o98628448344852|Springvale Open Door Church|42.5182|-75.4796||361 County Road 34|Norwich|NY|13815|(607) 334-8483|http://springvaleopendoorchurch.weebly.com/
 w1037018793|Saint Mary's Roman Catholic Church|42.4579|-75.0599|catholic|37 Walnut Street|Oneonta|NY|13820|(607) 432-3920|https://www.smcconeonta.org/
-w1155452979|Mt Sinai Church of God|42.0831|-75.9129|pentecostal|126 South Washington Street|Binghamton|NY|13903
-w1212811848|Cuyler United Methodist Church|42.7391|-75.9470|methodist|6873 East Keeney Road Extension|Truxton|NY|13158||https://www.unyumc.org/resources/church/cuyler-umc|Su 10:30
+w1155452979|Mt Sinai Church of God|42.0831|-75.9129|pentecostal|126 South Washington Street|Binghamton|NY|13903|(607) 723-2361|http://mtsinaicogic.org/
+w1212811848|Cuyler United Methodist Church|42.7391|-75.9470|methodist|6873 East Keeney Road Extension|Truxton|NY|13158|(607) 753-1456|https://www.unyumc.org/resources/church/cuyler-umc|Su 10:30
 w1257661430|Walton Reformed Presbyterian Church|42.1740|-75.1249|reformed|62 East Street|Walton|NY|13856
 w1271303472|McDonough United Methodist Church|42.4988|-75.7712|methodist||Cincinnatus|NY
-w1271775780|St. Thomas|42.8284|-75.5441|episcopal|12 1/2 Madison Street|Hamilton|NY|13346
-w1280001941|Plymouth Church|42.2607|-75.1445|||Oneonta|NY
-w1328728693|First United Presbyterian Church|42.4582|-75.0548|presbyterian|381 Main Street|Oneonta|NY|13820
-w1350277837|Saint James Episcopal Church|42.4560|-75.0597|episcopal|305 Main Street|Oneonta|NY|13820
-w1351629874|Higher Ground Christian Church|42.2242|-75.5191|||Afton|NY
-w1382677906|Hawleyton Methodist Church|42.0182|-75.9172|methodist|901 Hawleyton Road|Binghamton|NY|13903
-w1385385010|Saint John the Baptist Catholic Church|42.1693|-75.1259|catholic|25 Benton Avenue|Walton|NY|13856|(607) 865-7394
-w1386019218|Shrine of Rosa Mystica|42.7300|-75.2116|catholic|484 Angel Hill Road|Edmeston|NY|13335
-w1387038724|First Baptist Church|42.2932|-75.4804|baptist|12 South Main Street|Bainbridge|NY|13733
+w1271775780|St. Thomas|42.8284|-75.5441|episcopal|12 1/2 Madison Street|Hamilton|NY|13346|(315) 824-1745|https://brookscato.substack.com/
+w1280001941|Plymouth Church|42.2607|-75.1445||6033 County Highway 21|Oneonta|NY|13856|(607) 865-7709
+w1328728693|First United Presbyterian Church|42.4582|-75.0548|presbyterian|381 Main Street|Oneonta|NY|13820|(607) 432-7520|http://www.reddoorchurch.info/
+w1350277837|Saint James Episcopal Church|42.4560|-75.0597|episcopal|305 Main Street|Oneonta|NY|13820|(607) 432-1458|http://stjamesoneonta.org/
+w1351629874|Higher Ground Christian Church|42.2242|-75.5191||96 E Main St|Afton|NY|13730|(607) 639-3746|https://www.higherground-sa.org
+w1382677906|Hawleyton Methodist Church|42.0182|-75.9172|methodist|901 Hawleyton Road|Binghamton|NY|13903|(607) 669-4520|http://www.gbgm-umc.org/hawleyton
+w1385385010|Saint John the Baptist Catholic Church|42.1693|-75.1259|catholic|25 Benton Avenue|Walton|NY|13856|(607) 865-7394|http://www.catholicwalton.com
+w1386019218|Shrine of Rosa Mystica|42.7300|-75.2116|catholic|484 Angel Hill Road|Edmeston|NY|13335|(607) 644-7386|https://youtu.be/J7dBzM-W480
+w1387038724|First Baptist Church|42.2932|-75.4804|baptist|12 South Main Street|Bainbridge|NY|13733|(607) 967-8034|https://www.garbc.org
 w1394894818|Holy Cross Catholic Church|42.5474|-75.2477|catholic|98 Main Street|Morris|NY|13808|(607) 263-5143
 w1449732387|Dormition of the Virgin Mary Orthodox Church|42.1129|-75.9348|orthodox|54 Baxter Street|Binghamton|NY|13905|(607) 232-9026|https://binghamtonorthodox.org/|Su 09:00
-w1472416310|Saint Patrick's Roman Catholic Church|42.0948|-75.9204|catholic|11 Leroy Street|Binghamton|NY|13905
+w1472416310|Saint Patrick's Roman Catholic Church|42.0948|-75.9204|catholic|11 Leroy Street|Binghamton|NY|13905|(607) 722-1060|http://www.sta-sp.org/
 w157876671|Cazenovia Village Baptist Church|42.9313|-75.8543|baptist|7 Seminary Street|Cazenovia|NY|13035|(315) 655-9276|http://www.cazvbc.org/|Su 10:30
-w158616333|United Methodist Church|42.9308|-75.8535|methodist|21 Lincklaen Street|Cazenovia|NY|13035||https://www.facebook.com/cazenoviaumc/
+w158616333|United Methodist Church|42.9308|-75.8535|methodist|21 Lincklaen Street|Cazenovia|NY|13035|(315) 655-3519|https://www.facebook.com/cazenoviaumc/
 w158973636|St James Roman Catholic Church|42.9322|-75.8568|catholic|26 Hurd Street|Cazenovia|NY|13035||http://stjamescaz.com
-w159931583|First Presbyterian Church|42.9305|-75.8558|presbyterian||Cazenovia|NY
-w164554518|Faith Baptist Church|42.9010|-75.6527|baptist|15 Cambridge Avenue|Morrisville|NY|13408
-w184871532|Colgate Memorial Chapel|42.8173|-75.5363|nondenom|25 Alumni Drive|Hamilton|NY|13346
-w217914498|Fabius Christian Church|42.8355|-75.9864||7803 Main Street|Fabius|NY|13063||https://fabiuschurch.org/|Su 09:30
+w159931583|First Presbyterian Church|42.9305|-75.8558|presbyterian|27 Albany St|Cazenovia|NY|13035|(315) 655-3191|http://www.cazpres.org/
+w164554518|Faith Baptist Church|42.9010|-75.6527|baptist|15 Cambridge Avenue|Morrisville|NY|13408|(315) 684-9010|http://www.fbclafayette.org
+w184871532|Colgate Memorial Chapel|42.8173|-75.5363|nondenom|25 Alumni Drive|Hamilton|NY|13346|(315) 228-7682|http://www.colgate.edu
+w217914498|Fabius Christian Church|42.8355|-75.9864||7803 Main Street|Fabius|NY|13063|(315) 683-4259|https://fabiuschurch.org/|Su 09:30
 w243320043|Shineman Chapel House|42.4598|-75.0717||24 Hartwick Drive|Oneonta|NY|13820
 w246504667|Grace Point Church|42.1012|-75.9847|baptist|3701 Old Vestal Road|Vestal|NY|13850|(607) 770-6055|https://gracepointvestal.com/||w
-w256508094|Elm Park United Methodist Church|42.4543|-75.0928|methodist|401 Chestnut Street|Oneonta|NY|13820
+w256508094|Elm Park United Methodist Church|42.4543|-75.0928|methodist|401 Chestnut Street|Oneonta|NY|13820|(607) 432-6552|https://www.youtube.com/@elmparkumconeonta4364
 w256760429|Eastern Hills Bible Church|42.9913|-75.9539|nondenom|8277 Cazenovia Road|Manlius|NY|13104|(315) 682-5008|https://www.easternhills.org/
-w294325032|Oran Community Church|42.9790|-75.9353|nondenom|8560 Cazenovia Road|Manlius|NY|13104
+w294325032|Oran Community Church|42.9790|-75.9353|nondenom|8560 Cazenovia Road|Manlius|NY|13104|(315) 289-7206|http://en.wikipedia.org/wiki/Oran_Community_Church
 w378243613|Nelson United Methodist Church|42.9173|-75.7749|methodist|3333 Route 20|Cazenovia|NY|13035
-w418979404|New Woodstock Community Church|42.8485|-75.8585|nondenom|2065 Main Street|New Woodstock|NY|13122||https://www.nwcommunitychurch.org
-w422069618|Christ Lutheran Church|42.5352|-75.5236|lutheran||Norwich|NY
-w435717522|Greene Assemblies of God|42.2955|-75.7136|pentecostal|1035 County Road 9|Greene|NY|13778
-w439811974|Broad Street Methodist Church|42.5335|-75.5235|methodist|74 North Broad Street|Norwich|NY|13815
-w443784808|United Church of DeRuyter|42.7568|-75.8852||1670 Cortland Street|DeRuyter|NY|13052
-w450684775|The Parish of Saints John and Andrew Catholic Church|42.0909|-75.9079|catholic||Binghamton|NY
-w451657680|Park Avenue Baptist Church|42.0875|-75.9187|baptist|1135 Vestal Avenue|Binghamton|NY|13903
-w495687766|Christ Episcopal Church|42.1005|-75.9134|episcopal|10 Henry Street|Binghamton|NY|13901
-w495687775|First Assembly of God Church|42.1023|-75.9129|pentecostal|255 Washington Street|Binghamton|NY|13901
-w502143912|Saint Bernard's Roman Catholic Church|42.9337|-75.3742|catholic||Waterville|NY
-w542090248|First Congregational Church|42.3164|-75.3930|ucc|1 Bridge Street|Sidney|NY|13838
-w542090266|Sacred Heart Catholic Church|42.3163|-75.3912|catholic|15 Liberty Street|Sidney|NY|13838|(607) 563-1591
-w542480106|Sidney United Methodist Church|42.3157|-75.3906|methodist||Sidney|NY
-w543156354|First Baptist Church|42.3153|-75.3948|baptist||Sidney|NY
-w547768718|St Paul's Episcopal Church|42.3145|-75.3947|episcopal|25 River Street|Sidney|NY|13838
-w550949004|Sidney Bible Baptist Church|42.3101|-75.3898|baptist||Sidney|NY
-w557410252|First Baptist Church of Port Crane, New York|42.1662|-75.8328|baptist|38 Canal Street|Port Crane|NY|13833||https://firstbaptist-portcrane.org/|Su 08:00-12:00; We 18:00-19:15
-w589859826|Emmanuel Episcopal Church|42.5304|-75.5272|episcopal|37 West Main Street|Norwich|NY|13815||https://emmanuelnorwich.com/
+w418979404|New Woodstock Community Church|42.8485|-75.8585|nondenom|2065 Main Street|New Woodstock|NY|13122|(315) 662-7219|https://www.nwcommunitychurch.org
+w422069618|Christ Lutheran Church|42.5352|-75.5236|lutheran|94 N Broad St|Norwich|NY|13815|(607) 334-3431|http://www.clcnorwich.org
+w435717522|Greene Assemblies of God|42.2955|-75.7136|pentecostal|1035 County Road 9|Greene|NY|13778|(607) 656-8015|https://ag.org/church
+w439811974|Broad Street Methodist Church|42.5335|-75.5235|methodist|74 North Broad Street|Norwich|NY|13815|(607) 334-2895|http://www.umc.org/
+w443784808|United Church of DeRuyter|42.7568|-75.8852||1670 Cortland Street|DeRuyter|NY|13052|(315) 256-5633|https://unitedchurchofderuyter.weebly.com/
+w450684775|The Parish of Saints John and Andrew Catholic Church|42.0909|-75.9079|catholic|1263 Vestal Ave|Binghamton|NY|13903|(607) 722-0493
+w451657680|Park Avenue Baptist Church|42.0875|-75.9187|baptist|1135 Vestal Avenue|Binghamton|NY|13903|(607) 723-8096|https://parkavebaptist.church/
+w495687766|Christ Episcopal Church|42.1005|-75.9134|episcopal|10 Henry Street|Binghamton|NY|13901|(607) 722-2308|http://christchurchbinghamton.org/
+w495687775|First Assembly of God Church|42.1023|-75.9129|pentecostal|255 Washington Street|Binghamton|NY|13901|(607) 723-7417|http://www.binghamtonfirst.org
+w502143912|Saint Bernard's Roman Catholic Church|42.9337|-75.3742|catholic|190 Stafford Ave S|Waterville|NY|13480|(315) 841-4481|http://www.parishesonline.com/find/st-bernard-church-13480
+w542090248|First Congregational Church|42.3164|-75.3930|ucc|1 Bridge Street|Sidney|NY|13838|(607) 563-1329|http://ucc.org
+w542090266|Sacred Heart Catholic Church|42.3163|-75.3912|catholic|15 Liberty Street|Sidney|NY|13838|(607) 563-1591|http://parishes.rcda.org/SacredHeartSidney
+w542480106|Sidney United Methodist Church|42.3157|-75.3906|methodist|12 Liberty St|Sidney|NY|13838|(607) 563-1921|https://sidneyumc.org/
+w543156354|First Baptist Church|42.3153|-75.3948|baptist|28 River St|Sidney|NY|13838|(607) 422-9119|http://www.firstbaptistsidney.com/
+w547768718|St Paul's Episcopal Church|42.3145|-75.3947|episcopal|25 River Street|Sidney|NY|13838|(607) 651-0258
+w550949004|Sidney Bible Baptist Church|42.3101|-75.3898|baptist|32 W Main St|Sidney|NY|13838|(607) 435-7050|http://www.sidneycenterbaptist.com
+w557410252|First Baptist Church of Port Crane, New York|42.1662|-75.8328|baptist|38 Canal Street|Port Crane|NY|13833|(607) 648-4337|https://firstbaptist-portcrane.org/|Su 08:00-12:00; We 18:00-19:15
+w589859826|Emmanuel Episcopal Church|42.5304|-75.5272|episcopal|37 West Main Street|Norwich|NY|13815|(607) 334-8801|https://emmanuelnorwich.com/
 w618395426|Foundation Church|42.0971|-75.9878||3505 Vestal Parkway East|Vestal|NY|13850
 w705223320|Greek Orthodox Church of the Annunciation|42.0985|-75.9740|orthodox|4121 Ohara Drive|Vestal|NY|13850|(607) 797-0824|https://www.annunciationvestal.ny.goarch.org/|Su 10:00
-w706479852|Christ the King Lutheran Church|42.0885|-75.9547|lutheran|499 Plaza Drive|Vestal|NY|13850
-w706479854|St Vincent De Paul Blessed Sacrament|42.0878|-75.9493|catholic|465 Clubhouse Road|Vestal|NY|13850
-w716750294|Atonement Lutheran Church|42.4597|-75.0676|lutheran|1 Center Street|Oneonta|NY|13820|||Su 10:30
+w706479852|Christ the King Lutheran Church|42.0885|-75.9547|lutheran|499 Plaza Drive|Vestal|NY|13850|(607) 729-2688|https://ctkvestal.org
+w706479854|St Vincent De Paul Blessed Sacrament|42.0878|-75.9493|catholic|465 Clubhouse Road|Vestal|NY|13850|(607) 722-3988|http://www.stvbs.org/
+w716750294|Atonement Lutheran Church|42.4597|-75.0676|lutheran|1 Center Street|Oneonta|NY|13820|(607) 432-6852|https://www.otsegocountylutheranparish.com|Su 10:30
 w734123837|The Wesleyan Church|42.4463|-75.0184|methodist||Oneonta|NY
 w816039413|Saint Joseph the Worker Catholic Church|42.8851|-75.1988|catholic|303 West Main Street|West Winfield|NY|13491|(315) 822-3191|https://www.stjoseph.work/
-w816041060|Federated Church of West Winfield|42.8849|-75.1893||452 East Main Street|West Winfield|NY|13491||https://www.westwinfieldfederatedchurch.org/|Su 09:30,12:00
-w856013282|St John Ukrainian Orthodox Church|42.1232|-75.9486|orthodox|1 Saint John Parkway|Johnson City|NY|13790
-w865193099|Saint James Roman Catholic Church|42.1137|-75.9505|catholic|131 Main Street|Johnson City|NY|13790
+w816041060|Federated Church of West Winfield|42.8849|-75.1893||452 East Main Street|West Winfield|NY|13491|(315) 822-6321|https://www.westwinfieldfederatedchurch.org/|Su 09:30,12:00
+w856013282|St John Ukrainian Orthodox Church|42.1232|-75.9486|orthodox|1 Saint John Parkway|Johnson City|NY|13790|(607) 797-1584|http://www.uocofusa.org/
+w865193099|Saint James Roman Catholic Church|42.1137|-75.9505|catholic|131 Main Street|Johnson City|NY|13790|(607) 729-6147|http://stjamesjc.org/
 w868500314|Cristian and Missionary Alliance Church|42.1105|-75.9584||227 Grand Avenue|Johnson City|NY|13790

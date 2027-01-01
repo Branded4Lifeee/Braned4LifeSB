@@ -1,24 +1,24 @@
 n12284498448|Snyder Memorial Chapel|37.6711|-95.4643||800 West 14th Street|Chanute|KS|66720
-n1683865966|Saint Patrick's Catholic Church|37.3450|-95.2641|catholic||Parsons|KS
-n1776367225|First Baptist Church|37.3409|-95.2604|baptist||Parsons|KS
-n1798905588|First Presbyterian Church|37.3393|-95.2611|presbyterian||Parsons|KS
+n1683865966|Saint Patrick's Catholic Church|37.3450|-95.2641|catholic|1807 Stevens Ave|Parsons|KS|67357|(620) 421-6762|http://stpatricksparsons.org/
+n1776367225|First Baptist Church|37.3409|-95.2604|baptist|1621 Main St|Parsons|KS|67357|(620) 421-6100|https://www.parsonsfbc.com
+n1798905588|First Presbyterian Church|37.3393|-95.2611|presbyterian|1700 Broadway Ave|Parsons|KS|67357|(620) 421-6300|http://firstpresbyterianparsons.org/
 n1799561302|Fouraquare Church|37.3394|-95.2292|||Parsons|KS
-n1799569848|Wesely United Methodist Church|37.3459|-95.2418|methodist||Parsons|KS
+n1799569848|Wesely United Methodist Church|37.3459|-95.2418|methodist|500 Leawood Dr|Parsons|KS|67357|(620) 421-6130|http://www.gbgm-umc.org/wesleyparsons
 n358623236|Wesley Chapel|37.1090|-95.6564|||Coffeyville|KS
 n358623238|Spring Hill Church|37.1240|-95.6591|||Coffeyville|KS
-n358623296|Elm Church|37.0570|-95.3191|||Edna|KS
+n358623296|Elm Church|37.0570|-95.3191||4055 Lyon Rd|Edna|KS|67342|(620) 922-3515
 n358623459|Spring Valley Church|37.2226|-95.2489|||Altamont|KS
 n358623460|Zion Hill Church|37.1928|-95.2125|||Oswego|KS
-n358623569|Lone Cherry Church|37.1787|-95.9817|||Sedan|KS
+n358623569|Lone Cherry Church|37.1787|-95.9817|baptist|1366 Rd 31|Sedan|KS|67347|(620) 673-9391
 n358623706|Maple Grove Church|37.4431|-95.6522|||Neodesha|KS
 n358623723|Harrison Church|37.4942|-95.5611|||Thayer|KS
 n358623729|Otterbein Church|37.3987|-95.3791|||Parsons|KS
 n358623738|Excelsior Church|37.4856|-95.2694|||Erie|KS
 n358623772|Green Elm Church|37.4420|-95.0339|||McCune|KS
-n358623886|Center Bethel Church|37.2517|-95.2480|||Parsons|KS
+n358623886|Center Bethel Church|37.2517|-95.2480|||Parsons|KS||(620) 421-2333|https://i.mtrbio.com/center-bethel
 n358623897|Center Chapel|37.3401|-95.1577|||Parsons|KS
 n358623952|Hopewell Church|37.2551|-95.3583|||Mound Valley|KS
-n358623969|Pleasant Hill Church|37.3106|-95.3769|||Parsons|KS
+n358623969|Pleasant Hill Church|37.3106|-95.3769||22003 Irving Rd|Parsons|KS|67357|(620) 423-7644
 n358623980|Hazel Dell Church|37.3695|-95.5311|||Cherryvale|KS
 n358623983|Pleasant Dale Church|37.3134|-95.5850|||Cherryvale|KS
 n358624006|Choteau Chapel|37.3198|-95.6750|||Sycamore|KS
@@ -27,46 +27,46 @@ n358624131|Emmanuel Church|37.4442|-95.8433|||Fredonia|KS
 n358628294|Turkey Creek Church|37.9600|-95.8208|||Yates Center|KS
 n358628305|Church of God|37.9814|-95.7480|pentecostal||Yates Center|KS
 n358628318|Salem Church|37.8928|-95.4630|||Iola|KS
-n358628322|Iola Church|37.8986|-95.4089|||Iola|KS
+n358628322|Iola Church|37.8986|-95.4089|churchofchrist|2205 S State St|Iola|KS|66749|(620) 365-6427|https://iola.churchofchrist.info/
 n358628353|Golden Valley Church|37.8784|-95.2261|||Moran|KS
 n358628530|New York Valley Church|37.8350|-95.6333|||Yates Center|KS
 n358628538|Maple Grove Church|37.7909|-95.5803|||Chanute|KS
 n358628572|Jeddo Church|37.8206|-95.3183|||Iola|KS
-n358628773|High Prairie Church|37.6312|-95.6519|||Guilford|KS
+n358628773|High Prairie Church|37.6312|-95.6519|methodist|17979 1800 Rd|Guilford|KS|66710|(620) 698-3916|http://highprairieunitedmethodistchurch.placeweb.site
 n358628784|Zion Church|37.6887|-95.5261|||Chanute|KS
-n358628789|Colfax Church|37.7181|-95.5258|||Chanute|KS
+n358628789|Colfax Church|37.7181|-95.5258||23998 Anderson Rd|Chanute|KS|66720|(620) 431-6579
 n358628791|Center Ridge Church|37.7325|-95.5969|||Buffalo|KS
 n358628840|Big Creek Chapel|37.7031|-95.3255|||Chanute|KS
 n358628842|Bethel Church|37.6269|-95.1787|||Erie|KS
 n358628970|Pleasant Valley Church|37.5876|-95.5611|||Chanute|KS
 n358628985|South Valley Chapel|37.6001|-95.3972|||Chanute|KS
-n358638459|Westview Church|37.6662|-95.4716|||Chanute|KS
-n358638464|Evangelical Church|37.7475|-95.1936|||Stark|KS
-n358639477|Bethel Baptist Church|37.6795|-95.4730|baptist||Chanute|KS
+n358638459|Westview Church|37.6662|-95.4716|baptist|1415 S Plummer Ave|Chanute|KS|66720|(620) 431-4854|http://chanutewsbc.com/
+n358638464|Evangelical Church|37.7475|-95.1936||3840 Arizona Rd|Stark|KS|66772|(620) 754-3337|http://savonburg.org
+n358639477|Bethel Baptist Church|37.6795|-95.4730|baptist|120 S Denman Ave|Chanute|KS|66720|(620) 432-8151|https://give.tithe.ly/
 n358639480|Calvary Temple|37.6834|-95.4497|||Chanute|KS
-n358639482|Church of Christ|37.6834|-95.4678|churchofchrist|111 North Rutter Avenue|Chanute|KS|66720
-n358639484|Church of Christ|37.6878|-95.4591|churchofchrist||Chanute|KS
+n358639482|Church of Christ|37.6834|-95.4678|churchofchrist|111 North Rutter Avenue|Chanute|KS|66720|(620) 431-2741|http://www.chanute.org/170/Churches
+n358639484|Church of Christ|37.6878|-95.4591|churchofchrist||Chanute|KS||(620) 431-6894|http://www.cofchrist.org
 n358639486|Church of Christ|37.6712|-95.4489|churchofchrist||Chanute|KS
 n358639488|Church of God|37.6773|-95.4622|pentecostal||Chanute|KS
-n358639492|Church of God in Christ|37.6931|-95.4591|pentecostal||Chanute|KS
-n358639493|Church of the Nazarene|37.6667|-95.4708|nazarene||Chanute|KS
-n358639496|Faith Bible Church|37.6803|-95.4605|nondenom||Chanute|KS
-n358639498|First Baptist Church|37.6834|-95.4553|baptist||Chanute|KS
-n358639500|First Christian Church|37.6828|-95.4536|disciples||Chanute|KS
+n358639492|Church of God in Christ|37.6931|-95.4591|pentecostal|1212 N Washington Ave|Chanute|KS|66720|(620) 431-6150|https://chanute-church-of-god-in-christ.hub.biz/
+n358639493|Church of the Nazarene|37.6667|-95.4708|nazarene|1313 W 14th St|Chanute|KS|66720|(620) 431-2040|https://www.youtube.com/@ChanuteChurchoftheNazarene/streams
+n358639496|Faith Bible Church|37.6803|-95.4605|nondenom|102 S Lafayette Ave|Chanute|KS|66720|(620) 330-3810|http://www.faithbiblechurchchanute.com/
+n358639498|First Baptist Church|37.6834|-95.4553|baptist|119 N Grant Ave|Chanute|KS|66720|(815) 786-4044|http://www.fbcchanute.com/
+n358639500|First Christian Church|37.6828|-95.4536|disciples|102 N Grant Ave|Chanute|KS|66720|(620) 431-3758|http://roseburgfcc.org/
 n358639503|First Church of God|37.6717|-95.4547|pentecostal||Chanute|KS
-n358639505|First Presbyterian Church|37.6820|-95.4572|presbyterian||Chanute|KS
-n358639508|First United Methodist Church|37.6798|-95.4514|methodist||Chanute|KS
+n358639505|First Presbyterian Church|37.6820|-95.4572|presbyterian|15 N Steuben Ave|Chanute|KS|66720|(620) 431-2257|http://chanutepres.org
+n358639508|First United Methodist Church|37.6798|-95.4514|methodist|202 S Lincoln Ave|Chanute|KS|66720|(620) 431-4240|http://www.fumcchanute.com/
 n358639510|Fellowship Tabernacle|37.6870|-95.4605|||Chanute|KS
-n358639515|Grant Avenue Baptist Church|37.6870|-95.4544|baptist||Chanute|KS
+n358639515|Grant Avenue Baptist Church|37.6870|-95.4544|baptist|519 N Grant Ave|Chanute|KS|66720|(620) 305-8191|http://www.abc-usa.org
 n358639517|Grant Chapel African Methodist Episcopal Church|37.6803|-95.4489|methodist||Chanute|KS
-n358639519|Living Word Assembly of God Church|37.6675|-95.4669|pentecostal||Chanute|KS
-n358639522|New Hope Baptist Church|37.6853|-95.4478|baptist||Chanute|KS
-n358639523|Otterbein United Methodist Church|37.6742|-95.4625|methodist||Chanute|KS
-n358639527|Parkview Holiness Church|37.6720|-95.4580|pentecostal||Chanute|KS
-n358639529|Saint Patrick Catholic Church|37.6775|-95.4475|catholic||Chanute|KS
+n358639519|Living Word Assembly of God Church|37.6675|-95.4669|pentecostal|1000 W 14th Street|Chanute|KS|66720|(620) 431-7780|http://www.LWAfamily.com/
+n358639522|New Hope Baptist Church|37.6853|-95.4478|baptist|320 N Central Ave|Chanute|KS|66720|(620) 431-1503|https://baptist-new-hope.hub.biz
+n358639523|Otterbein United Methodist Church|37.6742|-95.4625|methodist||Chanute|KS|66720|(620) 431-0610|https://www.otterbeinchanute.com
+n358639527|Parkview Holiness Church|37.6720|-95.4580|pentecostal|1023 S Steuben Ave|Chanute|KS|66720|(620) 212-1359
+n358639529|Saint Patrick Catholic Church|37.6775|-95.4475|catholic|424 S Central Ave|Chanute|KS|66720|(620) 431-3165|https://stpatrickchanute.org/
 n358639531|The Wesleyan Church|37.6692|-95.4494|methodist||Chanute|KS
-n358639535|United Brethren in Christ Church|37.6662|-95.4511|mennonite||Chanute|KS
-n358639537|Zion Lutheran Church|37.6823|-95.4689|lutheran||Chanute|KS
+n358639535|United Brethren in Christ Church|37.6662|-95.4511|mennonite|1502 S Highland Ave|Chanute|KS|66720|(620) 431-1847
+n358639537|Zion Lutheran Church|37.6823|-95.4689|lutheran|1202 W Main St|Chanute|KS|66720|(620) 431-1341|https://www.kansaslwml.org/
 n358642845|Assembly of God Church|37.9242|-95.3980|pentecostal||Iola|KS
 n358642846|Bible Baptist Church|37.9178|-95.3958|baptist||Iola|KS
 n358642849|Church of God|37.9189|-95.3953|pentecostal||Iola|KS
@@ -74,38 +74,233 @@ n358642853|First Church of Christ Scientist|37.9220|-95.4022|||Iola|KS
 n358642864|Second Baptist Church|37.9261|-95.4078|baptist||Iola|KS
 n358642882|Community Baptist Church|37.9239|-95.3922|baptist||Iola|KS
 n358642886|First Christian Church|37.9220|-95.4008|disciples||Iola|KS
-n358642889|Iola Baptist Temple|37.9273|-95.3945|baptist||Iola|KS
-n8786437700|Carlyle Presbyterian Church|37.9935|-95.3915|presbyterian|15 Covert Road|Carlyle|KS|66749||https://www.jcpresbytery.com/carlyle-kansas.html|Su 09:30
+n358642889|Iola Baptist Temple|37.9273|-95.3945|baptist|426 N 2nd St|Iola|KS|66749|(620) 365-2833|http://www.iolabaptisttemple.com/
+n8786437700|Carlyle Presbyterian Church|37.9935|-95.3915|presbyterian|15 Covert Road|Carlyle|KS|66749|(620) 365-6513|https://www.jcpresbytery.com/carlyle-kansas.html|Su 09:30
 n9996521882|Erie Baptist Church|37.5661|-95.2423|baptist||Erie|KS
+o100883152820782|First Baptist Church|37.5686|-95.2446|baptist|120 W 1st St|Erie|KS|66733|(620) 244-5667|http://firstbaptisterie.worthyofpraise.org
+o102176400750859|Sacred Heart Church|37.5335|-95.8192|catholic|1223 Madison St|Fredonia|KS|66736|(620) 378-3658|http://www.parishesonline.com/find/sacred-heart-66736
+o102868696068123|NewLife United Pentecostal Church|37.0368|-95.6666|pentecostal|3408 W 8th St|Coffeyville|KS|67337|(620) 688-8823|http://www.upci.org
+o104837071284268|First Southern Baptist Church|37.4033|-95.7053|baptist|2273 Ottawa Rd|Neodesha|KS|66757|(620) 325-4094
+o10665404450825|Fellowship Regional Church|37.9216|-95.4075||214 W Madison Ave|Iola|KS|66749|(620) 365-8001|http://www.frciola.com/
+o107793438943691|First Christian Church|37.5327|-95.8267|disciples|303 N 7th St|Fredonia|KS|66736|(620) 378-4118|http://roseburgfcc.org/
+o108321573198481|Erie Federated Church|37.5670|-95.2431||202 S Main St|Erie|KS|66733|(620) 244-5372|https://sites.google.com/view/eriefederatedchurch
+o110343121484607|Faulkner Christian Church|37.1013|-95.0115||9839 SW Flamingo Ln|Chetopa|KS|67336|(620) 597-2830
+o111987926098773|Waypoint Church|37.9187|-95.3948||329 S 1st St|Iola|KS|66749|(620) 663-4164|https://waypointchurch.com/
+o114311535211994|Hope Chapel Assembly of God|37.9088|-95.1170|pentecostal|1216 4600th St|Moran|KS|66755|(620) 939-4828
+o117274684220326|First Church of the Nazarene|37.1872|-95.7114|nazarene|3835 CR 3900|Independence|KS|67301|(620) 331-5404|http://www.indynazarene.org/
+o117913300544625|Baptist Area Office|37.1926|-95.2887|baptist|1000 E 4th St|Altamont|KS|67330|(620) 784-2429|https://baptistareaoffice.org
+o118649721334864|First Southern Baptist Church|37.1711|-95.1148|baptist|1228 North St|Oswego|KS|67356|(620) 795-2685|https://www.sbc.net/
+o119413008225158|The Hub|37.2260|-95.7469|||Independence|KS|67301|(620) 926-0708|https://thehubchurch.snappages.site/
+o119545468980426|Haunted 1904 Church|37.9138|-95.3006||810 S Washington Ave|La Harpe|KS|66751|(737) 990-1904
+o120916049465305|Central Church of the Nazarene|37.0349|-95.6401|nazarene|1501 W 9th St|Coffeyville|KS|67337|(620) 251-1484|https://www.coffeyvillenazarene.com
+o12242750672012|Faith United Methodist Church|37.3427|-95.2830|methodist|3035 Crawford Ave|Parsons|KS|67357|(620) 421-1790|http://www.umc.org
+o124091632473518|New Vision World Ministries|37.0349|-95.6192||906 S Elm St|Coffeyville|KS|67337|(940) 577-7773|http://newvisionworldministries.com/
+o124216267831729|First United Methodist Church|37.2218|-95.7065|methodist|200 S Pennsylvania Ave|Independence|KS|67301|(620) 331-3840|http://www.fumcindy.com/
+o124259301930905|Hope Church Caney|37.0139|-95.9286||301 N McGee St|Caney|KS|67333|(918) 914-9486
+o124629013982507|Trinity Lutheran Church|37.3426|-95.2807|lutheran|2921 Crawford Ave|Parsons|KS|67357|(620) 421-6479|http://trinitylutheranchurch.com
+o126741424794133|Sacred Heart Catholic Church|37.0144|-95.9311|catholic|301 N Hooker St|Caney|KS|67333|(620) 879-2360
+o12805341433716|Trinity United Methodist Church|37.9201|-95.3911|methodist|228 S Kentucky St|Iola|KS|66749|(303) 839-1493|https://www.trinityumc.org
+o129276421298363|St Andrew Catholic Church|37.2245|-95.7022|catholic|210 N 4th St|Independence|KS|67301|(620) 331-1789|http://www.standrewindependence.com/
+o130899462451738|First Assembly of God Church|37.9297|-95.3926|pentecostal|1020 E Carpenter St|Iola|KS|66749|(620) 365-2492|http://www.iolafirstag.org/
+o134400983605810|United Methodist Church|37.2696|-95.5391|methodist|1008 E 3rd St|Cherryvale|KS|67335|(620) 336-2375|http://www.umc.org
+o135184260197480|Christ's Church of Labette County|37.1932|-95.2868||1019 E 4th St|Altamont|KS|67330|(620) 784-2112|http://cclcfamily.org/
+o136775867559278|Covenant of Faith Christian Center|37.9260|-95.4077||407 N Chestnut St|Iola|KS|66749|(620) 365-7405
+o138360944305032|First Baptist Church|37.0590|-95.3611|baptist|200 W Miami St|Edna|KS|67342|(620) 922-3592|http://www.abc-usa.org
+o14160713177161|Bible Holiness Church|37.1963|-95.6985|pentecostal|600 E College Ave|Independence|KS|67301||https://give.tithe.ly/
+o142295602233924|First Christian Church|37.2254|-95.7104|disciples|319 W Laurel St|Independence|KS|67301|(620) 331-3880|http://www.independence1stchristian.org/
+o144569940754911|Christian Church|37.1557|-95.1095||11048 US-59|Oswego|KS|67356|(620) 795-2637|http://oswegochristian.com/
+o145093040303024|Emmanuel Southern Baptist Church|37.0428|-95.6220|baptist|416 W 2nd St|Coffeyville|KS|67337|(620) 238-0671|https://www.sbc.net/
+o145380768920589|Lifepoint Church|37.0383|-95.6089||502 E 6th St|Coffeyville|KS|67337|(620) 688-6501|http://www.lifepointcville.com/
+o149768964592704|Kingdom Gates|37.3570|-95.2582||1611 N 16th St|Parsons|KS|67357|(620) 421-2540|http://www.kingdomgatesinternational.org/
+o15122486157247|St John's Baptist Church|37.2257|-95.7285|baptist|301 N 24th St|Independence|KS|67301|(620) 331-3160
+o151927620433329|Grace Community Church|37.6779|-95.4483|nondenom|E 4th St &|Chanute|KS|66720||http://www.gracechanute.org/
+o152142411937999|The Remnant Church|37.3387|-95.2377|nazarene|310 Main St|Parsons|KS|67357|(620) 421-3800|http://www.parsonsnaz.com/
+o158549241881361|Thayer Seventh-Day Adventist|37.4857|-95.4752|adventist|220 Osage St|Thayer|KS|66776|(918) 333-8167|http://thayer22.adventistchurchconnect.org/
+o159225432586312|New Life United Brethren Church|37.6866|-95.4547|mennonite|500 N Forest Ave|Chanute|KS|66720||http://ub.org
+o160440165596575|Grace Baptist Church of Neodesha KS|37.4313|-95.6827|baptist|1317 N 7th St|Neodesha|KS|66757|(620) 325-3636|http://neodesha.grace-baptist.us/
+o160896738387470|Hazeldell Southern Baptist Church|37.3696|-95.5309|baptist|5747 County Road 6400|Cherryvale|KS|67335|(620) 336-2425
+o160992131952083|Western Way Cowboy Church|37.1906|-95.2672||13083 Ottawa Rd|Altamont|KS|67330|(620) 423-4945
+o161310325104433|Stark United Methodist Church|37.6896|-95.1420|methodist|117 E Main St|Stark|KS|66775|(620) 754-3375|http://www.umcstark.com
+o162562527007309|Good Shepherd Lutheran Church|37.5747|-95.2497|lutheran|603 N Mildfelt St|Erie|KS|66733|(620) 244-5555|http://good-sheperd-church.com
+o162918433268345|Truth Tabernacle|37.2429|-95.7114||1825 N 10th St|Independence|KS|67301|(620) 779-2001
+o164139764615138|Caney United Methodist Church|37.0128|-95.9327|methodist|114 N High St|Caney|KS|67333|(620) 879-2648
+o164407991140351|Bible Baptist Church|37.0402|-95.6262|baptist|701 W 4th St|Coffeyville|KS|67337|(620) 251-7724|http://www.bbccoffeyville.com/
+o166662478027164|Old Fashion Baptist Church|37.2981|-95.7027|baptist|3909 County Road 5400|Independence|KS|67301|(620) 779-0069
+o167601208355619|St Francis Catholic Church|37.5157|-95.1632|catholic|208 Washington St|St Paul|KS|66771|(620) 449-2224|http://www.stfrancis-stambrose.org/
+o168090763243516|Grace Memorial Methodist Church|37.2230|-95.7151|methodist|109 S 13th St|Independence|KS|67301|(620) 331-2272|http://umc.org
+o170816004744252|Zion Lutheran Church|37.2215|-95.7110|lutheran|219 S 10th St|Independence|KS|67301|(620) 332-3300|https://church.zionindy.com/
+o175472305738761|Impact Christian Church|37.1887|-95.7110||3843 County Rd 3900|Independence|KS|67301|(620) 577-2168
+o181422734328361|First Baptist Church|37.4176|-95.6838|baptist|802 Main St|Neodesha|KS|66757|(620) 568-3665|http://www.firstfederal.com
+o183585262428686|First United Methodist Church|37.5340|-95.8247|methodist|402 N 8th St|Fredonia|KS|66736|(620) 378-2764|http://www.fredoniaumc.org/
+o185196831137029|Sherman City Baptist Church|37.2559|-95.0568|baptist|5276 NW 124th St|Oswego|KS|67356|(620) 762-0279
+o186960975097615|United Methodist Church|37.1690|-95.1100|methodist|204 Illinois St|Oswego|KS|67356|(620) 795-2312|http://www.umc.org
+o190526057400118|Grace First Assembly of God|37.5297|-95.8202|pentecostal|1102 Washington St|Fredonia|KS|66736|(620) 378-2801|https://www.gracefirst.net/
+o190678471993095|Lighthouse Church of God|37.0345|-95.6446|pentecostal|920 Lewark St|Coffeyville|KS|67337|(620) 515-5109|http://heartlandcog.com/
+o192836058124757|Eastgate Chapel|37.4214|-95.6852||421 N 9th St|Neodesha|KS|66757|(620) 325-2348
+o193176536930443|Mound Valley United Methodist Church|37.2055|-95.4066|methodist|415 Walnut St|Mound Valley|KS|67354|(620) 328-4251
+o193345516501914|First Christian Church of Elk City|37.2900|-95.9114|disciples|219 S Montgomery Ave|Elk City|KS|67344|(620) 627-2424|http://fcc-online.org/home
+o193863594753589|Saint Johns Church|37.0459|-95.6238||602 W Martin St|Coffeyville|KS|67337|(620) 251-4624
+o195079735056502|Presbyterian Church|37.8845|-95.7322|presbyterian|101 E Madison St|Yates Center|KS|66783|(620) 625-2378|http://www.pcusa.org
+o195780577673108|Central Baptist Church|37.0798|-95.6477|baptist|4546 C.R. - 2400|Coffeyville|KS|67337|(620) 251-9637
+o197453413298995|Cowboy Church and the Arena of Life|37.8339|-95.9484||781 Highway 105|Toronto|KS|66777|(620) 637-2298|http://www.torontocowboy.com/
+o201174267852741|Neodesha United Methodist Church|37.4187|-95.6842|methodist|802 Indiana St|Neodesha|KS|66757|(620) 325-2787|http://neodeshaumc.org
+o202015223946322|First Southern Baptist Church|37.0359|-95.6566|baptist|2701 W 8th St|Coffeyville|KS|67337|(620) 251-6980|http://firstsouthern.net/
+o203342973236359|New Hope Baptist Church|37.3368|-95.2677|baptist|2103 Grand Ave|Parsons|KS|67357|(620) 421-0774
+o203635436800462|First Assembly of God|37.2499|-95.7084|pentecostal|2414 N 8th St|Independence|KS|67301|(620) 331-0766|http://www.indyassembly.com/
+o20437458430069|Covenant Promise Church of Fredonia|37.5237|-95.9076||3966 1050 Rd|Fredonia|KS|66736|(620) 378-2226
+o204930963459031|Tyro Christian Church|37.0337|-95.8218||301 S Market St|Tyro|KS|67364|(620) 289-4433|https://tyrochristian.org/
+o205089574633040|Blessed Hope Bible Baptist Church|37.6758|-95.4447|baptist|600 S Ashby Ave|Chanute|KS|66720|(620) 432-3378|http://www.blessedhopeks.com/
+o206505627109546|First Baptist Church|37.0373|-95.0936|baptist|721 Maple St|Chetopa|KS|67336|(620) 236-7170|http://www.fbclafayette.org
+o207425475072413|Holy Name Catholic Church|37.0395|-95.6209|catholic|408 Old Willow St|Coffeyville|KS|67337|(620) 251-0475|http://www.holynamecoffeyville.org/
+o207770456797870|Poplar Grove Church|37.8083|-95.4430||305 Mulberry St|Humboldt|KS|66748|(620) 473-2472
+o208176624812608|Neodisha crossroads church|37.4178|-95.6820||614 Main St|Neodesha|KS|66757
+o209095964992973|Cross Point Baptist Church|37.0086|-95.9275|baptist|502 E 6th Ave|Caney|KS|67333|(620) 870-8475|http://www.crosspointcaney.com/
+o20914054159046|True Vine Missionary Baptist Church|37.2221|-95.7201|baptist|201 S 17th St|Independence|KS|67301|(620) 331-0830
+o209862934501812|First Christian Church|37.4166|-95.6828|disciples|702 Wisconsin St|Neodesha|KS|66757|(620) 325-2186
+o210421837924774|Restoration Fellowship Church|37.8110|-95.4377||709 Bridge St|Humboldt|KS|66748|(620) 473-2570
+o212024857883323|Elsmore United Methodist Church|37.7939|-95.1506|methodist|106 W 4th St|Elsmore|KS|66732|(620) 754-3754|http://www.umc.org
+o213747571186299|First Presbyterian Church of Parsons, KS|37.3251|-95.2799|presbyterian|1500 S 29th St|Parsons|KS|67357|(620) 421-4790|http://firstpresbyterianparsons.org/
+o216231736773767|Neodesha Church of the Nazarene|37.4303|-95.6794|nazarene||Neodesha|KS
+o216666947952894|Labette Baptist Church|37.1674|-95.1155|baptist|565 Walnut St|Oswego|KS|67356|(620) 795-4659
+o218250482928907|Independence Church of God|37.2220|-95.7105|pentecostal|202 S 10th St|Independence|KS|67301|(620) 331-5175|http://www.indycog.org/
+o219841849465390|Grace Southern Baptist Church|37.9218|-95.4074|baptist|214 W Madison Ave|Iola|KS|66749|(620) 365-5774
+o220696640051812|Riverside Southern Baptist Church|37.1950|-95.7120|baptist|3889 3900 Rd|Independence|KS|67301|(620) 331-7046|https://www.sbc.net/
+o221659396992489|Wesleyan Church|37.2379|-95.7082|methodist|1400 N 8th St|Independence|KS|67301|(620) 331-3738|https://www.wesleyan.org
+o222323489229941|Berean Baptist Church|37.3300|-95.2837|baptist|3100 Wilson Ave|Parsons|KS|67357|(620) 421-2008|http://bereanbaptistparsons.com/
+o225601603580817|Dearing Christian Church|37.0565|-95.7107||302 Independence Ave|Dearing|KS|67340|(620) 948-3954|http://www.dearingchristian.org/
+o226178514167637|Bethel AME Church|37.0322|-95.6175|methodist||Coffeyville|KS|67337|(620) 251-4105|http://en.wikipedia.org/wiki/index.html
+o227193272680094|Jesus Name House of Prayer|37.0339|-95.0930||705 Mulberry St|Chetopa|KS|67336|(918) 541-6789
+o227771865237104|New Life Praise and Worship|37.2714|-95.5564||308 N Liberty St|Cherryvale|KS|67335|(620) 336-8027
+o229091382847379|First Baptist Church|37.2687|-95.5479|baptist|100 N Montgomery St|Cherryvale|KS|67335|(620) 336-2777|https://www.firstb.org
+o229618161478303|First Presbyterian Church|37.2219|-95.7043|presbyterian|201 S 5th St|Independence|KS|67301|(620) 331-0241|http://fpc-indy-ks.org/
+o230693218371702|Trinity Lutheran Church|37.0117|-95.9271|lutheran|108 N Bradley St|Caney|KS|67333|(620) 879-5604|http://trinitylutheranchurch.com
+o230991935586419|Church of God in Christ|37.0436|-95.6138|pentecostal|102 E 1st St|Coffeyville|KS|67337|(620) 251-3808
+o232334067522686|Iglesia Adventista del 7mo. Dia|37.0359|-95.6538|adventist|2503 W 8th St|Coffeyville|KS|67337|(903) 490-5195|https://www.recursos-biblicos.com/2014/03/leccion-de-escuela-sabatica.html|||es
+o233893375092478|Caney Church of the Nazarene|37.0159|-95.9364|nazarene|407 N Spring St|Caney|KS|67333|(219) 616-0891|https://tithe.ly/give
+o234851145105566|Ambassador Christian Church|37.6411|-95.4633||4001 S Johnson Rd|Chanute|KS|66720|(620) 431-7751|http://www.ambassadorcc.net/
+o236617265633894|Bible Baptist Church|37.4288|-95.6790|baptist|1100 N 4th|Neodesha|KS|66757|(620) 325-2104
+o237227669802396|St. Paul's Lutheran Church|37.0352|-95.6228|lutheran|506 W 9th St|Coffeyville|KS|67337|(620) 251-2927
+o238200930411426|First Church Of God In Christ|37.0441|-95.6581|pentecostal|2802 W 1st St|Coffeyville|KS|67337|(620) 688-6046
+o238282313274274|Iglesia De Dios Monte Sinai|37.0401|-95.6113||309 E 4th St|Coffeyville|KS|67337|(620) 870-8218||||es
+o239347705270216|Bible Holiness Church|37.2665|-95.5597|pentecostal|628 Park St|Cherryvale|KS|67335|(570) 898-6089|https://bibleholinesschurch.net/about-us
+o240788285036628|Crosstimbers Community Church|37.0577|-95.3578|nondenom|115 N Labette St|Edna|KS|67342|(620) 922-3581|http://www.ednacrosstimbers.com/
+o243538135368020|Seventh Day Adventist Church|37.2188|-95.7213|adventist|513 S 18th St|Independence|KS|67301|(620) 331-0100
+o243598743199803|St Peter's Lutheran Church|37.8178|-95.4350|lutheran|910 Amos St|Humboldt|KS|66748|(620) 473-2343|http://www.stpetershumboldt.org/
+o244098934315824|Agape Sozo Christian Church|37.5273|-95.6621||1030 Main St|Altoona|KS|66710|(620) 473-9637|http://www.agapesozo.com/
+o245538564755859|New Family Church In Christ|37.2231|-95.7017||419 US-160|Independence|KS|67301|(620) 332-9524
+o246095344779442|Buffalo United Methodist|37.7084|-95.6974|methodist|105 Main St|Buffalo|KS|66717|(620) 537-2012|http://www.buffaloumc.org
+o249384391410756|Erie Church of the Nazarene|37.5666|-95.2445|nazarene|114 W 3rd St|Erie|KS|66733|(620) 431-8135
+o249680090595509|Thayer United Methodist Church|37.4891|-95.4738|methodist|203 Okmulgee St|Thayer|KS|66776|(620) 839-5363|http://umhef.org
+o249755471661789|Christian Liberty Fellowship Church|37.8733|-95.7355||847 S Prairie St|Yates Center|KS|66783|(620) 203-9560
+o249819974314584|Chanute Seventh-Day Adventist Church|37.6673|-95.4654|adventist|809 W 14th Street|Chanute|KS|66720|(620) 431-7848|http://chanute22.adventistchurchconnect.org
+o252793574125990|Verdigris Valley Christian Fellowship|37.5301|-95.6606||215 13th St|Altoona|KS|66710|(620) 568-2241
+o253454839159102|First Baptist Church|37.0042|-95.9295|baptist|900 S Ridgeway St|Caney|KS|67333|(620) 879-5220|http://www.abc-usa.org
+o256385594637710|Parsons Church of Christ|37.3292|-95.2808|churchofchrist|2900 Briggs Ave|Parsons|KS|67357|(620) 421-1497|http://www.parsonscofc.com/
+o256571076434671|PCOG Parsons Church of God|37.3427|-95.2725|pentecostal|2401 Crawford Ave|Parsons|KS|67357|(620) 688-0631
+o25814378883296|First Baptist Church Altamont Kansas|37.1926|-95.2943|baptist|400 Wabash Ave|Altamont|KS|67330|(620) 784-5852|http://Altamontfbc.com/
+o258584850316598|First Christian Church|37.0368|-95.0963|disciples|912 Maple St|Chetopa|KS|67336|(620) 236-7744|http://disciples.org
+o259523193198451|Foursquare Church|37.3395|-95.2289|pentecostal|98 Main St|Parsons|KS|67357|(620) 423-0423|http://www.parsonsfoursquarechurch.com/
+o260571067018664|Berean Christian Mission Center|37.2200|-95.7224||405 S 19th St|Independence|KS|67301|(620) 331-0280|https://giv.li/bt7ycy
+o260841691340002|Truth Church|37.9176|-95.4043||501 South St|Iola|KS|66749|(620) 365-7777|http://wwwntruthtabindy.org
+o261967581140079|Quinn Chapel A.M.E. Church|37.2233|-95.7019|methodist|416 E Main St|Independence|KS|67301|(620) 714-5045
+o264334745432872|The Pentecostals of Southeast Kansas|37.3395|-95.2693|pentecostal|2200 Broadway Ave|Parsons|KS|67357|(620) 305-1084|http://pentecostalssek.com/
+o265721738506680|Victory faith Church Chetopa Kansas|37.0376|-95.0988|||Chetopa|KS
+o266909847962391|Humboldt Methodist Church|37.8180|-95.4360|methodist|806 N 9th St|Humboldt|KS|66748|(620) 473-3242|http://www.umc.org
+o26785367282374|Harvest Baptist Church|37.9402|-95.4082|baptist|2001 N State St|Iola|KS|66749|(620) 365-3688|http://www.hbciola.com/
+o2710620921060|Pleas Chapel Church of God|37.3348|-95.2694|pentecostal|2215 Appleton St|Parsons|KS|67357|(620) 421-3709
+o272395215783135|Christian Church|37.0113|-95.9347||100 E 4th Ave|Caney|KS|67333|(620) 879-2811|http://www.first-christian.org
+o273128543168947|First Southern Baptist Church|37.2268|-95.7184|baptist|918 W Chestnut St|Independence|KS|67301|(620) 331-3810|http://www.fsbcindy.com/
+o273764947459511|St Francis Xavier Parish Hall|37.2677|-95.5560|catholic|202 S Liberty St|Cherryvale|KS|67335|(620) 336-2599|https://catholicdioceseofwichita.org/parishes-directory/parish-listing-ah/23464-cherryvale-st-francis-xavier
+o274144351412293|First Assembly of God Church|37.3455|-95.2590|pentecostal|521 N 16th St|Parsons|KS|67357|(620) 421-6430|http://www.ag.org
+o275608310327969|Faith Assembly of God|37.8198|-95.4356|pentecostal|1019 N 9th St|Humboldt|KS|66748|(620) 333-9991|http://faithhumboldt.com/
+o275749589582419|The Gathering|37.2230|-95.7048||209 E Main St|Independence|KS|67301|(620) 550-1051|http://wegatherforjesus.com
+o277261703276066|Sardis Fmbc Coffeyville|37.0321|-95.6063|baptist|708 E 12th St|Coffeyville|KS|67337|(620) 251-3370|http://www.sardisbaptist.com
+o278319345463085|First Southern Baptist Church|37.0113|-95.9327|baptist|200 E 4th Ave|Caney|KS|67333|(620) 879-2839
+o278580115604019|First Southern Baptist Church|37.2652|-95.5420|baptist|717 E 6th St|Cherryvale|KS|67335|(620) 336-3504|http://fsbccherryvale.net/
+o278810328652389|St Ignatius Catholic Church|37.4249|-95.6838|catholic|801 N 8th St|Neodesha|KS|66757|(620) 325-5215|http://sacredheartks.org
+o279365203810203|Living Hope Southern Baptist Church|37.3433|-95.2859|baptist|400 N 32nd St|Parsons|KS|67357|(620) 778-1813|https://livinghopeparsons.com/
+o27949471125458|First Presbyterian Church|37.0362|-95.6211|presbyterian|402 W 8th St|Coffeyville|KS|67337|(620) 251-1170|http://first-pres.org
+o279706137662323|Mid-America Revival Center|37.0393|-95.6721||505 Hollywood St|Coffeyville|KS|67337|(918) 467-0121
+o280675428374409|United Methodist Church|37.8946|-95.0732|methodist|502 Charles St|Bronson|KS|66716|(620) 939-4778|http://www.umc.org/
+o28938460706979|Trinity United Methodist Church|37.0360|-95.6308|methodist|1001 W 8th St|Coffeyville|KS|67337|(620) 251-3735|http://umc.org/
+o29192656834612|St James United Methodist Church|37.0389|-95.6092|methodist|502 S Cedar St|Coffeyville|KS|67337|(620) 251-3090|http://www.umc.org
+o30627671303640|Coffeyville First Assembly of God|37.0364|-95.6403|pentecostal|1504 W 8th St|Coffeyville|KS|67337|(620) 251-0230|http://cvilleag.com
+o33455464264205|St. Ambrose Catholic Church|37.5733|-95.2441|catholic|519 N Main St|Erie|KS|66733|(620) 449-2224
+o33521229901653|United Pentecostal Church|37.2428|-95.7114|pentecostal|1825 N 10th St|Independence|KS|67301|(620) 331-7553|http://www.upci.org
+o35560653053455|Cornerstone Christian Church|37.5175|-95.8226||1005 Golf Course Rd|Fredonia|KS|66736|(620) 205-9782|http://cornerstonechristianchurch13.placeweb.site
+o4210171968136|Covenant Promise Church of Fredonia|37.5360|-95.8207||533 N 11th St|Fredonia|KS|66736|(620) 378-2226
+o44443600981228|Coffeyville Church of Christ|37.0342|-95.6533|churchofchrist|1005 Siggins St|Coffeyville|KS|67337|(620) 251-0559|http://coffeyville-church-of-christ.weebly.com/
+o46938293005910|The Church|37.1663|-95.1118||425 Michigan St|Oswego|KS|67356|(620) 333-8777|http://foreverafter.love/
+o47462889422045|Mt. Zion Community Church|37.2881|-95.4821|nondenom|20052 Chase Rd|Cherryvale|KS|67335|(620) 820-9327
+o47538660009673|Bolton Friends Church|37.1553|-95.8101|quaker|2751 Barnes St|Independence|KS|67301|(620) 289-4260|http://boltoncfc.blogspot.com
+o4833473681791|Crystalbrook Church|37.2265|-95.7166||801 W Chestnut St|Independence|KS|67301|(620) 331-2444
+o48380232888727|Grace Fellowship|37.0493|-95.6547||2455 Woodland Ave|Coffeyville|KS|67337|(620) 251-1190|http://www.gracefellow.net/
+o52908227448373|Church of Christ|37.5318|-95.8222|churchofchrist|233 N 10th St|Fredonia|KS|66736|(620) 378-2707|http://www.church-of-christ.org
+o53556685430316|Savonburg Bible Church|37.7470|-95.1431|nondenom|209 S Walnut St|Savonburg|KS|66772|(620) 754-3494|https://savonburgbiblechurch.wordpress.com/
+o53676751250644|Midpoint Baptist Church|37.9213|-95.1733|baptist|3965 US-54|Moran|KS|66755|(703) 986-4619|http://www.midpointbaptistchurch.com/
+o54005015283577|First Baptist Church|37.1680|-95.1072|baptist|302 Merchant St|Oswego|KS|67356|(620) 795-4814|http://www.firstbaptistoswego.com/
+o55529063700714|Bible Holiness Church|37.2296|-95.7145|pentecostal|616 N 13th St|Independence|KS|67301|(620) 330-2398|https://bible-holiness-church-parsonage.hub.biz
+o58124939466355|Westside Christian Church|37.3393|-95.3167||5100 Main St|Parsons|KS|67357|(620) 778-8875|https://westsideatparsons.churchtrac.com/
+o58550981198034|New Albany United Methodist Church|37.5676|-95.9435|methodist|4103 4th St|New Albany|KS|66736
+o59457139290926|Cross Point Baptist Church|37.0933|-95.9391|baptist|502 E 6th Ave|Caney|KS|67333|(620) 870-8475|http://www.crosspointcaney.com
+o59633907602610|Bartlett Community Church|37.0514|-95.2111|nondenom|712 Main St|Bartlett|KS|67332|(620) 226-3453
+o61046143435923|Nazarene Church|37.2892|-95.9114|nazarene|407 S Lincoln St|Elk City|KS|67344|(620) 627-2404|http://churchnazarene.placeweb.site
+o62700566156887|Amazing Grace Community Church|37.0140|-95.9260|nondenom|206 N Vine St|Caney|KS|67333|(918) 214-2998|http://www.agcchurch.org/
+o63968342292465|Yates Center United Methodist Church|37.8787|-95.7301|methodist|307 S Grove St|Yates Center|KS|66783|(620) 625-2266
+o64830401650610|Altamont Holiness Church|37.1900|-95.2922|pentecostal|708 7th St|Altamont|KS|67330|(620) 784-5664|https://bibleholinesschurch.net/church/altamont-bible-holiness-church
+o65364413092435|Church Mother of God|37.1674|-95.1131|catholic|1105 4th St|Oswego|KS|67356|(620) 795-2262|http://www.motherofgoddenver.com
+o67214056235310|Cherryvale Christian Church|37.2683|-95.5484|nazarene|319 E Main St|Cherryvale|KS|67335|(620) 336-2533|https://cccb.edu
+o68041990729496|United Methodist Church|37.9135|-95.1699|methodist|129 Cedar St|Moran|KS|66755|(620) 322-9889|https://moranumc.com/
+o75302332737919|Assembly of God Church|37.0143|-95.9293|pentecostal|301 N McGee St|Caney|KS|67333|(620) 879-5255|http://www.ag.org
+o76368845975243|Buffalo Church of the Nazarene|37.7097|-95.6974|nazarene|205 Main St|Buffalo|KS|66717|(785) 304-1819
+o76523057254865|Coffeyville First Nazarene Church|37.0443|-95.6517|nazarene|2300 W 1st St|Coffeyville|KS|67337|(620) 251-3380|https://www.coffeyvillefirstnaz.com/
+o77485384642835|McCune Church of Christ|37.3531|-95.0153|churchofchrist|205 6th St|McCune|KS|66753|(620) 632-5253
+o78477145444341|First Church of God|37.0400|-95.6480|pentecostal|2010 W 5th St|Coffeyville|KS|67337|(620) 251-0690
+o79020487362418|Church of Christ|37.4306|-95.6835|churchofchrist|1226 N 8th St #14|Neodesha|KS|66757|(620) 325-2387|http://www.church-of-christ.org
+o80354865590712|Calvary Wesleyan Church|37.5289|-95.8099|methodist|1900 E Washington St|Fredonia|KS|66736|(620) 378-3434|http://www.calwes.tv
+o83089059887465|Labette Baptist Church|37.2298|-95.1858|baptist|565 Walnut St|Labette|KS|67356
+o83316392108141|Christian Church|37.9176|-95.1715||438 Pine St|Moran|KS|66755|(620) 237-4452|https://www.christianchurchtoday.com/
+o83682891464457|Caney church of Christ|37.0151|-95.9333|churchofchrist|115 E 1st Ave|Caney|KS|67333|(620) 879-5167|https://www.church-of-christ.org
+o85785058542357|New York Valley Church|37.8792|-95.7020||1432 US-54|Yates Center|KS|66783|(620) 625-3060|http://nyvchurch.org/
+o88929929125953|St Paul's Lutheran Church|37.1659|-95.1058|lutheran|522 5th St|Oswego|KS|67356|(620) 795-4887
+o89417174577064|United Methodist Church of Altamont|37.1918|-95.2943|methodist|500 Wabash Ave|Altamont|KS|67330
+o90901155982731|Hamilton Chapel United Methodist|37.3337|-95.2584|methodist|1527 Morton Ave|Parsons|KS|67357|(620) 421-0727|http://www.umc.org
+o91466705842259|Healing Center- Church Of God|37.6467|-95.4700|pentecostal|1390 W 35th St|Chanute|KS|66720|(620) 431-4476
+o91471538713513|Westside Christian Church|37.0475|-95.6502||402 N Ohio St|Coffeyville|KS|67337|(620) 251-6770|http://www.cwcchurch.org/
+o93599850963786|First Baptist Church|37.2213|-95.7063|baptist|220 S Pennsylvania Ave|Independence|KS|67301|(620) 331-6290|http://www.fbionline.org/
+o94171350080453|New Life Baptist Church|37.1950|-95.7109|baptist|2515 S 10th St|Independence|KS|67301|(620) 332-6802
+o97598607594547|Community Christian Church|37.1889|-95.7115||3035 S 10th St|Independence|KS|67301|(620) 331-2309|http://www.cccindependence.org
+o99019878866370|Community Bible Church|37.0329|-95.0856|nondenom|225 Cherry St|Chetopa|KS|67336|(620) 236-7056|http://chetopa.org/businesses-community/worship
+o99889467970468|Calvary Missionary Baptist Church ABA|37.3971|-95.8457|baptist|3117 Ann St|Fredonia|KS|66736||http://calvarymbc-sek.org/
 w1000937740|Oswego Christian Church|37.1557|-95.1097|||Oswego|KS
 w1055153551|Friendship Church|37.2230|-95.0264|||Oswego|KS
-w1147472713|Thayer Christian Church|37.4923|-95.4805||8495 Dorn Road|Thayer|KS|66776
+w1147472713|Thayer Christian Church|37.4923|-95.4805||8495 Dorn Road|Thayer|KS|66776|(620) 839-5650|http://www.thayercc.weebly.com/
 w1174306954|Savonburg Baptist Church|37.7470|-95.1432|baptist||Stark|KS
-w1193112462|Toronto United Methodist Church|37.7972|-95.9504|methodist||Toronto|KS
+w1193112462|Toronto United Methodist Church|37.7972|-95.9504|methodist|201 S Broad St|Toronto|KS|66777|(620) 637-2796|http://www.umc.org
 w1193118058|First Free Christian Church|37.7974|-95.9491|||Toronto|KS
-w1336671534|First United Methodist Church|37.0343|-95.6193|methodist||Coffeyville|KS
-w1373122340|Cornerstone Church|37.0047|-95.9305|||Caney|KS
-w1413070364|First Baptist Church|37.0354|-95.6196|baptist||Coffeyville|KS
-w1491867418|Grace Episcopal Church|37.6793|-95.4521|episcopal|209 South Lincoln Avenue|Chanute|KS|66720
-w1491874873|Saint Paul's Episcopal Church|37.0375|-95.6186|episcopal|613 South Elm Street|Coffeyville|KS|67337
-w1491948450|Epiphany Episcopal Church|37.2225|-95.7022|episcopal|400 East Maple Street|Independence|KS|67301
-w1491974260|Church of the Ascension|37.4208|-95.6825|episcopal|702 Osage Street|Neodesha|KS|66757
-w1492234801|Calvary Episcopal Church|37.8806|-95.7297|episcopal|110 South Grove Street|Yates Center|KS|66783
-w152583085|Saint John's Episcopal Church|37.3379|-95.2628|episcopal|1801 Corning Avenue|Parsons|KS|67357
-w1577545522|First Baptist Church|37.8119|-95.4387|baptist||Humboldt|KS
-w1580978254|St. Joseph's Catholic Church|37.8139|-95.4402|catholic||Humboldt|KS
+w1336671534|First United Methodist Church|37.0343|-95.6193|methodist|304 W 10th St|Coffeyville|KS|67337|(620) 251-3240|http://www.coffeyvillefirstumc.org/
+w1373122340|Cornerstone Church|37.0047|-95.9305||900 S Ridgeway St|Caney|KS|67333|(620) 879-5220|http://caneyks.com/
+w1413070364|First Baptist Church|37.0354|-95.6196|baptist|300 W 9th St|Coffeyville|KS|67337|(620) 251-3980|http://www.firstbaptistcoffeyville.com/
+w1491867418|Grace Episcopal Church|37.6793|-95.4521|episcopal|209 South Lincoln Avenue|Chanute|KS|66720|(620) 431-1210|http://www.gracechurchchanute.org
+w1491874873|Saint Paul's Episcopal Church|37.0375|-95.6186|episcopal|613 South Elm Street|Coffeyville|KS|67337|(620) 251-4890
+w1491948450|Epiphany Episcopal Church|37.2225|-95.7022|episcopal|400 East Maple Street|Independence|KS|67301|(620) 331-4794
+w1491974260|Church of the Ascension|37.4208|-95.6825|episcopal|702 Osage Street|Neodesha|KS|66757||http://www.episcopalneodesha.org/
+w1492234801|Calvary Episcopal Church|37.8806|-95.7297|episcopal|110 South Grove Street|Yates Center|KS|66783|(620) 625-2358|http://www.episcopalchurch.org/parish/calvary-episcopal-church-yates-center-ks
+w152583085|Saint John's Episcopal Church|37.3379|-95.2628|episcopal|1801 Corning Avenue|Parsons|KS|67357|(620) 421-4540|http://www.stjohnsparsons.org/
+w1577545522|First Baptist Church|37.8119|-95.4387|baptist|118 N 7th St|Humboldt|KS|66748|(620) 473-2481|http://www.abc-usa.org
+w1580978254|St. Joseph's Catholic Church|37.8139|-95.4402|catholic|514 Central St|Humboldt|KS|66748|(620) 473-2129|https://stjosephhumboldt.org
 w168734726|Parsons Nazarene Church|37.3383|-95.2382|nazarene|310 Main Street|Parsons|KS|67357
-w599100653|Grace Lutheran Church|37.9432|-95.4029|lutheran||Iola|KS
-w599100654|First Christian Church|37.9520|-95.3896|disciples||Iola|KS
-w599100657|First Baptist Church|37.9300|-95.3990|baptist||Iola|KS
-w599100669|Saint Timothy's Episcopal Church|37.9208|-95.4072|episcopal|202 South Walnut Street|Iola|KS|66749
-w599100670|St John's Catholic Church|37.9197|-95.4037|catholic||Iola|KS
-w599100671|Wesley United Methodist Church|37.9210|-95.4007|methodist||Iola|KS
-w599100672|First Presbyterian Church|37.9216|-95.4006|presbyterian||Iola|KS
-w599100674|Calvary United Methodist Church|37.9234|-95.4065|methodist||Iola|KS
-w601152537|First Church of the Nazarene|37.9346|-95.4062|nazarene||Iola|KS
-w601162635|Ward Chapel African Methodist Episcopal Church|37.9275|-95.4007|methodist||Iola|KS
+w599100653|Grace Lutheran Church|37.9432|-95.4029|lutheran|117 E Miller Rd|Iola|KS|66749|(620) 365-6468|http://gracelcmsiolaks.org/
+w599100654|First Christian Church|37.9520|-95.3896|disciples|1608 Oregon Rd|Iola|KS|66749|(620) 365-3436|http://iolafcc.org/
+w599100657|First Baptist Church|37.9300|-95.3990|baptist|801 N Cottonwood St|Iola|KS|66749|(620) 365-2779|http://www.fbciola.org
+w599100669|Saint Timothy's Episcopal Church|37.9208|-95.4072|episcopal|202 South Walnut Street|Iola|KS|66749|(620) 365-7306|http://www.stimothy.org
+w599100670|St John's Catholic Church|37.9197|-95.4037|catholic|310 S Jefferson Ave|Iola|KS|66749|(620) 365-2277|http://www.catholic.org
+w599100671|Wesley United Methodist Church|37.9210|-95.4007|methodist|301 E Madison Ave|Iola|KS|66749|(620) 365-2285|http://iolawesleyumc.org/
+w599100672|First Presbyterian Church|37.9216|-95.4006|presbyterian|302 E Madison Ave|Iola|KS|66749|(620) 365-3481|http://iolapresbyterian.org
+w599100674|Calvary United Methodist Church|37.9234|-95.4065|methodist|118 W Jackson Ave|Iola|KS|66749|(620) 365-3883
+w601152537|First Church of the Nazarene|37.9346|-95.4062|nazarene|1235 N Walnut St|Iola|KS|66749|(620) 365-3983|https://iola-community-church-of-the-nazarene-524135.churchcenter.com/giving
+w601162635|Ward Chapel African Methodist Episcopal Church|37.9275|-95.4007|methodist||Iola|KS|66749|(620) 365-6986
 w628563569|Iola Seventh-day Adventist Church|37.8971|-95.4089|adventist|2401 South State Street|Iola|KS|66749|(620) 365-7381|https://iola22.adventistchurchconnect.org/
-w680593129|Friends Home Church|37.7467|-95.1979|lutheran||Stark|KS
-w786372995|Galesburg United Methodist Church|37.4718|-95.3539|methodist|220 Main Street|Galesburg|KS
-w945907141|Calvary Baptist Church|37.3417|-95.2558|baptist||Parsons|KS
+w680593129|Friends Home Church|37.7467|-95.1979|lutheran|3797 Arizona Rd|Stark|KS|66772|(620) 754-3314
+w786372995|Galesburg United Methodist Church|37.4718|-95.3539|methodist|220 Main Street|Galesburg|KS|66740|(620) 763-2005|http://www.firstumcgalesburg.org
+w945907141|Calvary Baptist Church|37.3417|-95.2558|baptist|1331 Washington Ave|Parsons|KS|67357|(620) 421-1111|http://calvaryes.org

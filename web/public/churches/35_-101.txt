@@ -3,67 +3,96 @@ n14221915141|One Way Church McLean|35.2323|-100.5984||206 East 1st Street|McLean
 n356734806|Gageby Church|35.6392|-100.3090|||Briscoe|TX
 n356736288|Heald Church|35.2700|-100.5026|||McLean|TX
 n356739338|Lone Mound Church|35.1389|-100.3443|||Shamrock|TX
-n356832716|Central Baptist Church|35.9128|-100.3812|baptist||Canadian|TX
-n356832718|First Baptist Church|35.9112|-100.3804|baptist||Canadian|TX
-n356832724|Methodist Church|35.9122|-100.3820|methodist||Canadian|TX
-n356832726|First Presbyterian Church|35.9114|-100.3815|presbyterian||Canadian|TX
-n356832728|Believers Covenant Fellowship Church|35.9074|-100.3901|||Canadian|TX
+n356832716|Central Baptist Church|35.9128|-100.3812|baptist||Canadian|TX||(806) 323-8912|http://www.fbccanadian.org
+n356832718|First Baptist Church|35.9112|-100.3804|baptist|706 E Main St|Canadian|TX|79014|(806) 323-8388|http://www.fbccanadian.org/
+n356832724|Methodist Church|35.9122|-100.3820|methodist|520 E Main St|Canadian|TX|79014|(806) 323-6758|https://www.fumcseffner.org
+n356832726|First Presbyterian Church|35.9114|-100.3815|presbyterian|605 S Purcell Ave|Canadian|TX|79014|(806) 323-6517|https://paloduropresbytery.org/churches
+n356832728|Believers Covenant Fellowship Church|35.9074|-100.3901|||Canadian|TX|79014
 n356841561|Church of God|35.2087|-100.2465|pentecostal||Shamrock|TX
 n356841563|Saint Michaels All Angels Episcopal Church|35.2109|-100.2479|episcopal||Shamrock|TX
-r10743689|Zion Lutheran Church|35.5465|-100.9627|lutheran|1200 North Duncan Street|Pampa|TX|79065
-r10749562|St Paul United Methodist Church|35.5363|-100.9726|methodist|511 North Hobart Street|Pampa|TX|79065
-r11890086|Southside Church of Christ|35.5191|-100.9686|churchofchrist|11923 West McCullough Street|Pampa|TX|79065
-w1021006986|Iglesia Bautista Emanuel|35.5234|-100.9537|baptist||Pampa|TX||||||es
+o106186312413932|First Christian Church|35.9124|-100.3837|disciples|402 E Purcell Ave|Canadian|TX|79014|(806) 323-6604|http://www.fcccanadian.com/
+o107093475703597|Shamrock Methodist Church|35.2188|-100.2489|methodist|500 N Main St|Shamrock|TX|79079|(806) 256-2505|http://shamrockmethodist.com/
+o114072882464521|Wheeler United Methodist Church|35.4412|-100.2737|methodist|704 S Main St|Wheeler|TX|79096|(806) 826-3114
+o118029101137874|First Baptist Church|35.2322|-100.5983|baptist|206 E 1st St|McLean|TX|79057|(806) 779-2175|http://www.abc-usa.org
+o124047332531086|Macedonia Baptist Church|35.5248|-100.9606|baptist|441 Elm Ave|Pampa|TX|79065|(806) 665-4926|http://www.macedoniabaptistky.org
+o138078831590321|Calvary Christian Fellowship|35.2011|-100.2495||913 S Main St|Shamrock|TX|79079|(806) 256-3090|https://calvary-christian-fellowship-tx.hub.biz/
+o154664165829007|First Baptist Church|35.4427|-100.2733|baptist|601 S Main St|Wheeler|TX|79096|(806) 826-5223
+o180285526562714|Cornerstone Church|35.4426|-100.2733||601 S Main St|Wheeler|TX|79096|(806) 826-5985|http://cornerstonewheeler.com/
+o197829409446531|First Presbyterian Church|35.5387|-100.9688|presbyterian|525 N Gray St|Pampa|TX|79065|(806) 665-1031|http://pampapresbyterian.com/
+o200203923850153|Harvest Bible Church|35.5377|-100.9652|nondenom|300 W Browning Ave|Pampa|TX|79065|(806) 669-2923|http://www.harvestpampa.com/
+o208534687536904|Church of Christ|35.2112|-100.2501|churchofchrist|107 W Laville St|Shamrock|TX|79079|(806) 256-2377|http://sjcoc.com/
+o211044767367567|Country Chapel|35.4297|-100.2716||7796 US Highway 83|Wheeler|TX|79096|(806) 826-3511|http://www.junctioncountrystore.com
+o214000593550954|11th Street Baptist Church|35.2247|-100.2430|baptist|1010 N Missouri St|Shamrock|TX|79079|(806) 277-9686
+o214808847948532|Filipino American Alliance Church|35.7472|-100.4566||1618|Arlington|TX|79014
+o21636443555013|Iglesia Cristiana Canaan|35.5365|-100.9481|pentecostal|905 E Beryl St|Pampa|TX|79065|(806) 440-3433|http://www.churchfinder.com/churches/tx/pampa/iglesia-cristiana-canaan|||es
+o229910410555386|Mobeetie Methodist Church|35.5337|-100.4382|methodist||Mobeetie|TX|79061|(806) 662-7681
+o235644108971481|Samnorwood Baptist Church|35.0521|-100.2765|baptist|15790 FM1036|Shamrock|TX|79077|(806) 256-2080|http://www.samnorwoodbaptist.com
+o264787024079810|New Hope Baptist Church|35.5235|-100.9588|baptist|912 S Gray St|Pampa|TX|79065|(806) 665-4044|https://newhopegr.org
+o274494328929796|Wheeler Church of Christ|35.4386|-100.2718|churchofchrist|1001 S Alan L Bean Blvd|Wheeler|TX|79096|(806) 826-5542
+o40857473306843|Iglesia Pentecostal Unida de Pampa|35.5473|-100.9574|pentecostal|731 N Sloan St|Pampa|TX|79065|(806) 270-0722||||es
+o49054179622138|Mclean Church of Christ|35.2359|-100.6015|churchofchrist|315 Fourth St|McLean|TX|79057
+o50054025580439|Canadian Church of Christ|35.9034|-100.3871|churchofchrist|1013 S 4th St|Canadian|TX|79014|(806) 323-6371|https://canadianchurchofchrist.org/
+o51951591962783|The Church of Christ Wheeler Area|35.4306|-100.2724|churchofchrist|1500 S Alan L Bean Blvd|Wheeler|TX|79096|(806) 664-3714
+o52930271970263|The Carpenter's Church|35.5299|-100.9538||639 S Barnes St|Pampa|TX|79065||https://give.tithe.ly/
+o57065090749087|First Baptist Church|35.5351|-100.4401|baptist|206 2nd St|Mobeetie|TX|79061|(806) 845-2511|https://www.mychurchwebsite.net/
+o59721538894817|River Ministries|35.9145|-100.3840||221 E Main St|Canadian|TX|79014|(806) 323-6596|http://www.riverministries1.org
+o59744621985992|Christian Community Church of Pampa|35.5548|-100.9769|nondenom|1633 N Nelson St|Pampa|TX|79065|(806) 457-4900
+o70087675133778|Lighthouse Baptist church|35.5341|-100.9873|baptist|326 Rider St|Pampa|TX|79065|(806) 665-0262|http://www.lighthousebaptistchurch7.com
+o87906258120807|St Mark CME Church|35.5250|-100.9597||406 W Elm Ave|Pampa|TX|79065|(806) 669-6743
+r10743689|Zion Lutheran Church|35.5465|-100.9627|lutheran|1200 North Duncan Street|Pampa|TX|79065|(806) 669-2774|https://zion-lutheran-church-lcms-tx-1.hub.biz/
+r10749562|St Paul United Methodist Church|35.5363|-100.9726|methodist|511 North Hobart Street|Pampa|TX|79065|(806) 665-8951|http://www.stpaulpampa.org/
+r11890086|Southside Church of Christ|35.5191|-100.9686|churchofchrist|11923 West McCullough Street|Pampa|TX|79065|(806) 669-3912|http://southside-churchofchrist.com
+w1021006986|Iglesia Bautista Emanuel|35.5234|-100.9537|baptist|1021 S Barnes St|Pampa|TX|79065|(806) 665-4330||||es
 w1414550993|Sacred Heart Catholic Church|35.9114|-100.3786|catholic|804 East Kingman Avenue|Canadian|TX|79014|(806) 323-6608|https://shcanadiantx.org/
 w1415521069|Saint Patrick Catholic Church|35.2083|-100.2488|catholic|500 South Main Street|Shamrock|TX|79079|(806) 216-2834|https://stpatrickshamrocktx.com/
 w1415724816|Saint Mary Catholic Church|35.4417|-100.2745|catholic|801 South Canadian Street|Wheeler|TX|79096|(806) 826-3283|https://stmaryswheelertx.org/
-w1571420128|Allison United Pentecostal Church|35.6073|-100.1017|pentecostal|106 West 1st Street|Allison|TX|79003
+w1571420128|Allison United Pentecostal Church|35.6073|-100.1017|pentecostal|106 West 1st Street|Allison|TX|79003|(806) 375-2211
 w1571420130|Allison United Methodist Church|35.6074|-100.1029|methodist|206 West 1st Street|Allison|TX|79003
-w1571420131|First Baptist Church Allison|35.6086|-100.0982|baptist|203 North Keys Avenue|Allison|TX|79003
+w1571420131|First Baptist Church Allison|35.6086|-100.0982|baptist|203 North Keys Avenue|Allison|TX|79003|(806) 375-2337
 w302548403|Abundant Life Assembly of God Church|35.9049|-100.3881|pentecostal|310 East Birch Street|Canadian|TX|79014|(806) 323-5184|https://www.abundantlifecanadian.org/
-w543210745|First Baptist Church|35.2179|-100.2496|baptist|401 North Main Street|Shamrock|TX|79079
-w658317643|Trinity Church|35.2312|-100.6042||401 West Railroad Street|McLean|TX|79057
+w543210745|First Baptist Church|35.2179|-100.2496|baptist|401 North Main Street|Shamrock|TX|79079|(806) 256-3207|http://www.shamrockfirst.com/
+w658317643|Trinity Church|35.2312|-100.6042||401 West Railroad Street|McLean|TX|79057|(806) 779-3207|http://trinitymclean.church/
 w693117373|Hillside Christian Church|35.5546|-100.9769||1633 North Nelson Street|Pampa|TX|79065
-w768679719|Trinity Fellowship Church|35.5617|-100.9735||2225 North Hobart Street|Pampa|TX|79065
+w768679719|Trinity Fellowship Church|35.5617|-100.9735||2225 North Hobart Street|Pampa|TX|79065|(806) 665-3255|http://TFC.org/events
 w768688525|Saint Vincent de Paul Catholic Church|35.5632|-100.9705|catholic|810 West 23rd Avenue|Pampa|TX|79065|(806) 665-8933|https://stvincentpampa.com/
-w768689828|Highland Baptist Church|35.5482|-100.9737|baptist|1301 North Banks Street|Pampa|TX|79065
-w768690763|Hobart Baptist Church|35.5221|-100.9734|baptist|1100 West Crawford Street|Pampa|TX|79065
-w768700827|Calvary Baptist Church|35.5620|-100.9556|baptist|900 East 23rd Avenue|Pampa|TX|79065
-w768897910|Bible Baptist Church|35.5388|-100.9570|baptist|500 East Kingsmill Avenue|Pampa|TX|79065
-w768897911|Fellowship Baptist Church|35.5405|-100.9559|baptist|622 East Francis Avenue|Pampa|TX|79065
-w768897913|Central Baptist Church|35.5406|-100.9581|baptist|513 East Francis Avenue|Pampa|TX|79065
+w768689828|Highland Baptist Church|35.5482|-100.9737|baptist|1301 North Banks Street|Pampa|TX|79065|(806) 665-3300
+w768690763|Hobart Baptist Church|35.5221|-100.9734|baptist|1100 West Crawford Street|Pampa|TX|79065|(806) 669-3212|https://hobartbaptist.org.au
+w768700827|Calvary Baptist Church|35.5620|-100.9556|baptist|900 East 23rd Avenue|Pampa|TX|79065|(806) 665-0842|http://www.calvarypampa.com/
+w768897910|Bible Baptist Church|35.5388|-100.9570|baptist|500 East Kingsmill Avenue|Pampa|TX|79065|(806) 669-7830|http://bbcpampa.org/
+w768897911|Fellowship Baptist Church|35.5405|-100.9559|baptist|622 East Francis Avenue|Pampa|TX|79065|(806) 669-1652|http://www.fbcpampa.com/
+w768897913|Central Baptist Church|35.5406|-100.9581|baptist|513 East Francis Avenue|Pampa|TX|79065|(806) 665-1631|http://www.centralpampa.com/
 w768910004|First Freewill Baptist Church|35.5473|-100.9573|baptist|731 North Sloan Street|Pampa|TX|79065
-w768959275|First Baptist Church Pampa|35.5348|-100.9677|baptist|203 North West Street|Pampa|TX|79065|(806) 669-1155||Su 11:00; We 16:45
-w768960366|First Assembly of God|35.5317|-100.9591|pentecostal|500 South Cuyler Street|Pampa|TX|79065
-w768972819|First Baptist Church|35.6910|-100.6365|baptist|114 East Wichita Street|Miami|TX|79059
-w768972820|First United Methodist Church|35.6907|-100.6370|methodist|201 South Main Street|Miami|TX|79059
-w768972821|First Christian Church|35.6910|-100.6355|disciples|201 East Tascosa Street|Miami|TX|79059
-w775669580|First United Methodist Church|35.5369|-100.9602|methodist|201 East Foster Avenue|Pampa|TX|79065
-w775669591|Faith Bible Church|35.5368|-100.9627|nondenom|205 North Cuyler Street|Pampa|TX|79065
-w775669592|Redeemer Pampa|35.5374|-100.9630||225 North Cuyler Street|Pampa|TX|79065
-w775669594|First Church of the Nazarene|35.5377|-100.9689|nazarene|500 North West Street|Pampa|TX|79065
-w775717713|Primera Iglesia Bautista|35.5530|-100.9702|baptist|1541 North Hamilton Street|Pampa|TX|79065|||||es
-w776088033|Full Armor Fellowship|35.5548|-100.9735||1733 North Banks Street|Pampa|TX|79065
-w776088034|Hi-Land Christian Church|35.5540|-100.9735||1615 North Banks Street|Pampa|TX|79065
-w776088041|New Life Assembly of God|35.5510|-100.9758|pentecostal|1435 North Sumner Street|Pampa|TX|79065
+w768959275|First Baptist Church Pampa|35.5348|-100.9677|baptist|203 North West Street|Pampa|TX|79065|(806) 669-1155|http://firstpampa.org/|Su 11:00; We 16:45
+w768960366|First Assembly of God|35.5317|-100.9591|pentecostal|500 South Cuyler Street|Pampa|TX|79065|(806) 665-5941|http://www.pampafirstag.com
+w768972819|First Baptist Church|35.6910|-100.6365|baptist|114 East Wichita Street|Miami|TX|79059|(806) 868-5321|http://firstdallas.org
+w768972820|First United Methodist Church|35.6907|-100.6370|methodist|201 South Main Street|Miami|TX|79059|(806) 868-2051|https://globalmethodist.org/
+w768972821|First Christian Church|35.6910|-100.6355|disciples|201 East Tascosa Street|Miami|TX|79059|(806) 868-5221|http://disciples.org/congregation/listing/first-christian-church-924/claim
+w775669580|First United Methodist Church|35.5369|-100.9602|methodist|201 East Foster Avenue|Pampa|TX|79065|(806) 669-7411|http://www.fmcpampa.org/
+w775669591|Faith Bible Church|35.5368|-100.9627|nondenom|205 North Cuyler Street|Pampa|TX|79065|(806) 486-1438|http://www.faithbiblepampa.com/
+w775669592|Redeemer Pampa|35.5374|-100.9630||225 North Cuyler Street|Pampa|TX|79065|(806) 486-2561|http://www.redeemerpampa.com/
+w775669594|First Church of the Nazarene|35.5377|-100.9689|nazarene|500 North West Street|Pampa|TX|79065|(806) 669-3144|http://www.nazarene.org/
+w775717713|Primera Iglesia Bautista|35.5530|-100.9702|baptist|1541 North Hamilton Street|Pampa|TX|79065|(806) 665-8347||||es
+w776088033|Full Armor Fellowship|35.5548|-100.9735||1733 North Banks Street|Pampa|TX|79065|(512) 364-3239|http://www.fafpampa.com/
+w776088034|Hi-Land Christian Church|35.5540|-100.9735||1615 North Banks Street|Pampa|TX|79065|(806) 669-0823|https://www.bizapedia.com/tx/hiland-christian-church-of-pampa.html
+w776088041|New Life Assembly of God|35.5510|-100.9758|pentecostal|1435 North Sumner Street|Pampa|TX|79065|(806) 665-0804|http://newlifeassemblyofgod24.placeweb.site
 w776091229|Kentucky Avenue Church of Christ|35.5483|-100.9803|churchofchrist|1612 West Kentucky Avenue|Pampa|TX|79065
-w776125145|Iglesia Nueva Vida Church|35.5201|-100.9758||1200 South Sumner Street|Pampa|TX|79065|||||es
-w776125150|Calvary Assembly of God Church|35.5228|-100.9702|pentecostal|1030 South Love Street|Pampa|TX|79065
-w776127486|Grace Baptist Church|35.5276|-100.9545|baptist|824 South Barnes Street|Pampa|TX|79065
-w795485273|St Matthews Episcopal Church|35.5355|-100.9697|episcopal|727 West Browning Avenue|Pampa|TX|79065
-w795496299|Briarwood Full Gospel Church|35.5507|-100.9822|pentecostal|1800 West Harvester Avenue|Pampa|TX|79065
+w776125145|Iglesia Nueva Vida Church|35.5201|-100.9758||1200 South Sumner Street|Pampa|TX|79065|(806) 669-3735||||es
+w776125150|Calvary Assembly of God Church|35.5228|-100.9702|pentecostal|1030 South Love Street|Pampa|TX|79065|(806) 669-7207|http://www.ag.org
+w776127486|Grace Baptist Church|35.5276|-100.9545|baptist|824 South Barnes Street|Pampa|TX|79065|(806) 669-7967|http://gbcpampa.com/
+w795485273|St Matthews Episcopal Church|35.5355|-100.9697|episcopal|727 West Browning Avenue|Pampa|TX|79065|(806) 665-0701|http://www.stmatthewspampa.org/
+w795496299|Briarwood Full Gospel Church|35.5507|-100.9822|pentecostal|1800 West Harvester Avenue|Pampa|TX|79065|(806) 665-7201|http://briarwoodchurch.org/
 w795818614|Arena of Life Cowboy Church|35.2294|-100.6085||13905 I-40 Frontage Road|McLean|TX|79057
-w795818622|United Methodist Church|35.2337|-100.6022|methodist|219 North Gray Street|McLean|TX|79057
-w795883233|New Horizon Community Fellowship|35.5503|-100.9586||711 East Harvester Avenue|Pampa|TX|79065
-w809858043|United Pentacostal Church|35.5379|-100.9827|pentecostal|610 North Naida Street|Pampa|TX|79065
-w810323724|Pampa Church of God|35.5402|-100.9749|pentecostal|1123 West Gwendolen Avenue|Pampa|TX|79065
+w795818622|United Methodist Church|35.2337|-100.6022|methodist|219 North Gray Street|McLean|TX|79057|(806) 779-2337|http://www.umc.org/
+w795883233|New Horizon Community Fellowship|35.5503|-100.9586||711 East Harvester Avenue|Pampa|TX|79065|(806) 440-4240
+w809858043|United Pentacostal Church|35.5379|-100.9827|pentecostal|610 North Naida Street|Pampa|TX|79065|(806) 665-3676|https://paa.ge/faithtabernacle
+w810323724|Pampa Church of God|35.5402|-100.9749|pentecostal|1123 West Gwendolen Avenue|Pampa|TX|79065|(361) 648-3029
 w810373825|Pentecosatl Holiness Church|35.5333|-100.9811|pentecostal|1700 Alcock Street|Pampa|TX|79065
-w813714710|Somerville Street Church of Christ|35.5388|-100.9666|churchofchrist|500 North Somerville Street|Pampa|TX|79065
-w813714714|Seventh Day Adventist Church|35.5365|-100.9704|adventist|421 North Ward Street|Pampa|TX|79065
-w815571022|First Baptist Church|35.4386|-100.8035|baptist|315 East 4th Street|Lefors|TX|79054
+w813714710|Somerville Street Church of Christ|35.5388|-100.9666|churchofchrist|500 North Somerville Street|Pampa|TX|79065|(806) 663-0213
+w813714714|Seventh Day Adventist Church|35.5365|-100.9704|adventist|421 North Ward Street|Pampa|TX|79065|(806) 665-4492|http://pampa22.adventistchurchconnect.org/
+w815571022|First Baptist Church|35.4386|-100.8035|baptist|315 East 4th Street|Lefors|TX|79054|(806) 835-2222
 w815593364|Church of Christ|35.4377|-100.8046|churchofchrist|215 East 3rd Street|Lefors|TX|79054
-w815604032|Mary Ellen and Harvester Church of Christ|35.5494|-100.9650|churchofchrist|1342 North Mary-Ellen Street|Pampa|TX|79065
+w815604032|Mary Ellen and Harvester Church of Christ|35.5494|-100.9650|churchofchrist|1342 North Mary-Ellen Street|Pampa|TX|79065|(806) 665-0031|http://www.mehcofc.org/
 w815947857|First Baptist Church of Howardwick|35.0330|-100.9100|baptist|235 Rick Husband Boulevard|Howardwick|TX|79225
-w816718830|Cornerstone Baptist Church|35.5629|-100.9884|baptist|2410 West 23rd Avenue|Pampa|TX|79065
+w816718830|Cornerstone Baptist Church|35.5629|-100.9884|baptist|2410 West 23rd Avenue|Pampa|TX|79065|(806) 669-6509|http://cbcpampa.com/
 w816728085|Top O' Texas Baptist Area|35.5343|-100.9681|baptist|208 North Ward Street|Pampa|TX|79065
 w828615596|Harvest Fellowship Church|35.5474|-100.9855|baptist||Pampa|TX

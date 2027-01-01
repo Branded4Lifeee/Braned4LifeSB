@@ -1,243 +1,484 @@
 n10270533988|Midcurrent Church|44.9723|-92.7576||200 First Street|Hudson|WI|54016|(715) 600-6337|https://midcurrentchurch.org/
 n1050466063|C3 Church|44.9758|-92.7577||529 Second Street|Hudson|WI
-n11982177204|Saint Paul's Lutheran Church|44.5631|-92.5359|lutheran||Red Wing|MN
+n11982177204|Saint Paul's Lutheran Church|44.5631|-92.5359|lutheran|421 East Ave|Red Wing|MN|55066|(651) 388-2149|http://www.sjrw.org/
 n12066540560|Bible Says Ministries|44.8328|-92.9613|||Cottage Grove|MN
-n12200304206|First Presbyterian Church|44.5613|-92.5331|presbyterian|503 West 6th Street|Red Wing|MN
+n12200304206|First Presbyterian Church|44.5613|-92.5331|presbyterian|503 West 6th Street|Red Wing|MN|55066|(651) 388-9584
 n12748164305|Oak Tree Church of Christ|44.0392|-92.4610|churchofchrist|25 16th Street Northeast|Rochester|MN|55906||https://www.joinmychurch.org/churches/Oak-Tree-church-of-Christ-Rochester-Minnesota-United-States/222390
-n13895999171|Plum City Evangelical Free Church|44.6314|-92.1909|||Plum City|WI
-n13895999174|Immanuel Lutheran Church|44.6309|-92.1918|lutheran||Plum City|WI||||Su 10:30
+n13895999171|Plum City Evangelical Free Church|44.6314|-92.1909||501 1st St|Plum City|WI|54761|(715) 647-4301
+n13895999174|Immanuel Lutheran Church|44.6309|-92.1918|lutheran|420 1st St|Plum City|WI|54761|(715) 647-2555|http://www.immanuellutheranchurch.com|Su 10:30
 n14240493416|Crossroads Church|44.7136|-92.8454||225 33rd Street West|Hastings|MN|55033|(651) 294-7700|https://crossroads.co/hastings/|Su 09:15, Su 11:00
-n1485075176|Roberts Congregational United Church of Christ|44.9934|-92.5479|ucc|1001 Birch Drive|Roberts|WI|54023||https://www.robertsucc.org/
-n1622878890|Life Church|44.4920|-92.9145|pentecostal|31722 60th Avenue Way|Cannon Falls|MN|55009|(507) 263-5142
+n1485075176|Roberts Congregational United Church of Christ|44.9934|-92.5479|ucc|1001 Birch Drive|Roberts|WI|54023|(715) 749-3225|https://www.robertsucc.org/
+n1622878890|Life Church|44.4920|-92.9145|pentecostal|31722 60th Avenue Way|Cannon Falls|MN|55009|(507) 263-5142|http://www.lifechurchcf.com
 n1622933209|River Valley District United Methodist|44.5169|-92.9072|methodist||Cannon Falls|MN
-n2431186334|Jesus of Christ Lutheran Church|44.6002|-92.7298|lutheran||Welch|MN
-n2431420941|Our Lady of the Lake Catholic Church|44.4464|-92.2692|catholic||Lake City|MN
-n2491833298|Immaculate Conception Catholic Church|44.9737|-92.4387|catholic||Hammond|WI
-n2496886678|St. Joseph Catholic Church|44.6541|-92.0443|catholic||Eau Galle|WI
-n2496897275|Nativity of the Blessed Virgin Mary Catholic Church|44.7463|-92.6411|catholic||Oak Grove|WI
-n2498982957|St. Francis of Assisi Catholic Church|44.7281|-92.4809|catholic||Ellsworth|WI
-n2498983859|Sacred Heart Catholic Church|44.7789|-92.1468|catholic||Elmwood|WI
-n2502356739|St. John the Baptist Catholic Church|44.6278|-92.1928|baptist||Plum City|WI
-n2502357897|St. Joseph Catholic Church|44.7470|-92.7982|catholic||Prescott|MN
+n2431186334|Jesus of Christ Lutheran Church|44.6002|-92.7298|lutheran|24036 County 7 Blvd|Welch|MN|55089|(651) 388-3464|http://www.ccchurch.us/
+n2431420941|Our Lady of the Lake Catholic Church|44.4464|-92.2692|catholic|419 W Lyon Ave|Lake City|MN|55041|(651) 345-4134|http://www.stmarysandstpatricksmn.org/
+n2491833298|Immaculate Conception Catholic Church|44.9737|-92.4387|catholic|1265 Ridgeway St|Hammond|WI|54015|(715) 796-2244|http://www.stmaryshammond.org/
+n2496886678|St. Joseph Catholic Church|44.6541|-92.0443|catholic|W7805 County Road Z|Eau Galle|WI|54721|(715) 285-5313
+n2496897275|Nativity of the Blessed Virgin Mary Catholic Church|44.7463|-92.6411|catholic|W10137 570th Ave|Oak Grove|WI|54022|(715) 425-5806|https://stmarysbigriver.com/contact-us
+n2498982957|St. Francis of Assisi Catholic Church|44.7281|-92.4809|catholic|244 W Woodsworth St|Ellsworth|WI|54011|(715) 273-4774|http://www.stfrancisellsworth.com/
+n2498983859|Sacred Heart Catholic Church|44.7789|-92.1468|catholic|106 Wilson Ave|Elmwood|WI|54740|(715) 639-2741|https://svecatholic.org
+n2502356739|St. John the Baptist Catholic Church|44.6278|-92.1928|baptist|212 Church Rd|Plum City|WI|54761|(715) 647-2901|https://www.parishesonline.com/find/st-john-the-baptist-church-54761
+n2502357897|St. Joseph Catholic Church|44.7470|-92.7982|catholic|269 Dakota St S|Prescott|MN|54021|(715) 262-5310|http://www.stjosephprescott.com
 n2503181983|Sacred Heart Catholic Church|44.8468|-92.2370|catholic||Spring Valley|WI
-n2542602673|Guardian Angels Catholic Church|44.9498|-92.9390|catholic||Woodbury|MN
+n2542602673|Guardian Angels Catholic Church|44.9498|-92.9390|catholic|8260 4th St N|Woodbury|MN|55128|(651) 738-2223|http://www.guardian-angels.org/
 n3023597743|First Presbyterian Church|44.0448|-92.9956|presbyterian||Claremont|MN||(507) 528-2320
-n3028942539|Grace Lutheran Church|44.0320|-92.8543|lutheran|404 Central Avenue North|Dodge Center|MN|55927|(507) 633-2253
+n3028942539|Grace Lutheran Church|44.0320|-92.8543|lutheran|404 Central Avenue North|Dodge Center|MN|55927|(507) 633-2253|https://www.gracedc.church/
 n3028942582|Dodge Center Seventh Day Adventist Church|44.0247|-92.8585|adventist|410 3rd Avenue SW|Dodge Center|MN|55927|(507) 374-6895|https://www.dcsda.org/
 n3031507354|Seventh Day Baptist Church|44.0279|-92.8513|baptist|203 East Main Street|Dodge Center|MN|55927|(507) 374-6755|https://www.seventhdaybaptist.org/
-n3036478114|Dodge Center United Methodist Church|44.0294|-92.8546|methodist|20 1st Street NE|Dodge Center|MN|55927|(507) 374-6885
+n3036478114|Dodge Center United Methodist Church|44.0294|-92.8546|methodist|20 1st Street NE|Dodge Center|MN|55927|(507) 374-6885|https://youtube.com/@dodgecenterumc
 n3042567754|Praise Fellowship Church|44.0224|-92.8543||602 Central Avenue South|Dodge Center|MN|55927|(507) 374-6400|https://www.pfc-of-dc.org/
 n3042618664|Faith Lutheran Church|44.0302|-92.8601|lutheran|308 2nd Street NW|Dodge Center|MN|55927|(507) 374-2174|https://www.faithdc.org/
 n3042618686|First Congregational Church|44.0301|-92.8551|ucc|12 2nd Street NW|Dodge Center|MN|55927|(507) 633-6873|http://www.congregationalchurchdc.com/
 n3042622430|Bible Lutheran Church|44.0277|-92.8514|lutheran|203 East Main Street|Dodge Center|MN|55927|(952) 445-8474
 n3042623237|Saint John Baptist de la Salle Catholic Church|44.0302|-92.8536|catholic|20 2nd Street NE|Dodge Center|MN|55927|(507) 374-6830|http://home.catholicweb.com/stjohnbaptistdelasalle/
-n3046779756|Cannon Community Church|44.5074|-92.9168|nondenom|1124 West Main Street|Cannon Falls|MN|55009|(507) 263-5410
-n3066233992|Crosswinds Church|44.1160|-92.5065|||Rochester|MN
-n4636466367|St. Joachims|44.1654|-92.1791|catholic||Plainview|MN
-n4693089934|Immanuel Lutheran Church|44.1647|-92.1668|lutheran||Plainview|MN
-n5291408313|Christ Episcopal Church|44.5635|-92.5354|episcopal||Red Wing|MN
-n6063867925|Abundant Life Church|44.8854|-92.6203|||River Falls|WI
-n6346252133|Brother Michael Catholic Center|44.8465|-92.2371|catholic||Spring Valley|WI
-n6632645426|First Karen Baptist Church|44.9913|-92.9660|baptist|3000 Hadley Avenue North|Oakdale|MN|55128|(651) 779-2922
+n3046779756|Cannon Community Church|44.5074|-92.9168|nondenom|1124 West Main Street|Cannon Falls|MN|55009|(507) 263-5410|http://cannoncommunitychurch.org/
+n3066233992|Crosswinds Church|44.1160|-92.5065||8106 31st Ave NW|Rochester|MN|55960|(507) 289-7937|http://www.crosswindschurch.com/
+n4636466367|St. Joachims|44.1654|-92.1791|catholic|900 W Broadway|Plainview|MN|55964|(507) 534-3321|https://www.instagram.com/stjoachimplainview/
+n4693089934|Immanuel Lutheran Church|44.1647|-92.1668|lutheran|45 W Broadway|Plainview|MN|55964|(507) 534-3700|https://www.immanuelplainview.org/
+n5291408313|Christ Episcopal Church|44.5635|-92.5354|episcopal|321 West Ave|Red Wing|MN|55066|(651) 388-0411|http://www.christchurchrw.org/
+n6063867925|Abundant Life Church|44.8854|-92.6203||896 WI-65|River Falls|WI|54022|(715) 425-9564|http://www.abundantlifeonline.org/
+n6346252133|Brother Michael Catholic Center|44.8465|-92.2371|catholic|S105 Sabin Ave|Spring Valley|WI|54767|(715) 778-5519|https://svecatholic.org/contact-us
+n6632645426|First Karen Baptist Church|44.9913|-92.9660|baptist|3000 Hadley Avenue North|Oakdale|MN|55128|(651) 779-2922|http://www.fkbcmn.com
 n802205970|Faith Evangelical Lutheran Church|44.8640|-92.6401|lutheran||River Falls|WI
 n844138706|Peace Lutheran Church|44.9212|-92.3775|lutheran|2084 County Road N|Baldwin|WI|54002|(715) 684-2770|https://www.welcometopeace.org/
 n844139270|Rush River Lutheran Church|44.8532|-92.4113|lutheran|N8623 County Road Y|River Falls|WI|54022|(715) 684-3701|https://rushriverlutheran.org/
-n911262471|Holy Spirit Catholic Church|44.0771|-92.5400|catholic||Rochester|MN
+n911262471|Holy Spirit Catholic Church|44.0771|-92.5400|catholic|5455 50th Ave NW|Rochester|MN|55901|(507) 280-0638|http://www.holyspiritrochester.org/
 n918339318|Vasa Lutheran Church|44.5039|-92.7248|lutheran|15235 Norelius Road|Welch|MN|55089|(651) 258-4327|https://www.vasalutheran.org/
-n944157386|Life Lutheran Church|44.0693|-92.5570|lutheran|4500 60th Avenue NW|Rochester|MN|55901
-r12741964|King of Kings Lutheran Church|44.9259|-92.9331|lutheran|1538 Radio Drive|Woodbury|MN|55125
+n944157386|Life Lutheran Church|44.0693|-92.5570|lutheran|4500 60th Avenue NW|Rochester|MN|55901|(507) 254-9205|http://www.RLRochester.org/
+o100620745257422|Redemption City Church|44.0430|-92.4933||1835 19th Ave NW|Rochester|MN|55901||https://www.redemptionrochester.com/
+o101134836555203|Homestead Church|44.0548|-92.4938||3004 US-52|Rochester|MN|55901|(507) 288-8911|http://homesteadumc.org/
+o102150376562217|Saint Columkills Church|44.4204|-92.7020||36483 County 47 Blvd|Goodhue|MN|55027|(651) 258-4307
+o103315268238128|Shepherd Of The Valley Redo Fitness Lcms|44.7428|-92.8828|lutheran|1450 4th St W|Hastings|MN|55033|(651) 437-7010|https://www.redofitness.org
+o107130156036722|First Congregational UCC|44.2929|-92.6676|ucc|455 East Ave|Zumbrota|MN|55992|(507) 732-7015|http://www.ucc.org
+o107462784192937|Cowboy Church|44.0378|-92.7405||901 8th Ave NE|Kasson|MN|55944|(507) 421-4761
+o107815929388712|Lift Church|44.0575|-92.5210||3240 40th Ave NW|Rochester|MN|55901|(507) 226-8500|http://liftchurch.co
+o109000096567144|HOPE Lutheran ELCA|44.8971|-92.6309|lutheran|3337 Kingsbarn Ave|River Falls|WI|54022|(715) 425-9750|http://hopelutheranrf.com/
+o110242335926945|Faith Baptist Church|44.9782|-92.3816|baptist|2064 US-12|Hammond|WI|54002|(715) 684-2727|https://faithbaptistbaldwin.org/
+o11053174750840|St. Philip's Lutheran Church|44.7306|-92.8827|lutheran|1401 15th St W|Hastings|MN|55033|(651) 437-6541|http://www.splchastings.org
+o113314936380136|Iglesia de Dios Pentecostal el Oasis en el Desierto|44.8709|-92.9977|pentecostal|900 15th St|Newport|MN|55055|(651) 283-6072|https://iglesiaeoed.wixstudio.io/mysite|||es
+o114499636320904|Journey House Campus Ministry|44.8544|-92.6256||143 E Cascade Ave|River Falls|WI|54022|(612) 254-9184|http://linktr.ee/journeyhousecm
+o114768013373672|Lyster Lutheran Church|44.4361|-92.0014|lutheran||Nelson|WI
+o115978969374835|Anchor Point Church|44.3800|-92.0285||611 Broadway Ave Ste 77|Wabasha|MN|55981|(651) 560-4880|http://apcwabasha.com
+o116190875390264|Community United Church of Christ|44.8729|-92.9933|ucc|1596 11th Ave|Newport|MN|55055|(651) 459-2543|http://www.stpaulparkucc.org/
+o116475745379024|River of Glory Church|44.0505|-92.4813||1225 Elton Hills Dr NW|Rochester|MN|55901|(507) 288-2591|https://riverofglorymn.org/
+o11926722788653|St Johns Lutheran Church|44.8425|-92.2314|lutheran|S520 Church Ave|Spring Valley|WI|54767|(715) 778-5935|http://www.svstjohns.org/
+o121720162533713|Stordahl Lutheran Church|44.2612|-92.7297|lutheran|15049 County 12 Blvd|Zumbrota|MN|55992|(507) 732-5711|http://www.stordahllutheranchurch.org/
+o122115397149497|Engage Church|44.7560|-92.7978||716 St Croix St|Prescott|WI|54021|(715) 716-1788|http://engageprescott.com/
+o124069274168260|Hauge Lutheran Church|44.2709|-92.9913|lutheran|317 3rd St|Kenyon|MN|55946|(507) 789-6343
+o127293856419487|Church of St. Joseph|44.5617|-92.5304||435 W 7th St|Red Wing|MN|55066|(651) 388-1133|http://www.stjosephredwing.org/
+o12837877337088|NewDay Covenant Church|44.0336|-92.4542||937 7th Ave NE|Rochester|MN|55906|(507) 289-1334|http://www.newdaycov.org/
+o132233955088841|The Redeemed Christian Church of God Chosen Generation Parish|44.0359|-92.4499|pentecostal|1310 10th Ave NE|Rochester|MN|55906|(507) 202-4726|http://www.rccgchosengenerationmn.org/
+o134466049210255|Light the Way Church|44.8476|-92.9232||7000 Jamaica Ave S|Cottage Grove|MN|55016|(651) 459-4145|http://www.lightthewaychurch.com/
+o134925391183272|Christ United Methodist Church|44.9477|-92.9956|methodist|E|Maplewood|MN|55119|(651) 739-8875|http://www.christmaplewood.org/
+o137515201324027|Holy Seed Assembly|44.0246|-92.4891||1723 1st St NW|Rochester|MN|55901|(507) 226-8910|https://linktr.ee/HolyseedassemblyMn
+o137721859405706|Salem Road Covenant Church|44.0055|-92.5150||3401 Salem Rd SW|Rochester|MN|55902|(507) 288-9601|http://www.salemroadcov.com/
+o138158765859893|Rochester Pentecostal Church|44.0165|-92.4076|pentecostal|3657 Sheffield Ln SE|Rochester|MN|55904|(507) 288-4342|http://www.pentecostals.org
+o140600868577523|Kasson Church of Christ|44.0375|-92.7588|churchofchrist|901 8th Ave NW|Kasson|MN|55944|(507) 254-7258|https://kassonchurchofchrist.org/
+o140734372601101|First Baptist Church|44.9773|-92.7552|baptist|309 Vine St|Hudson|WI|54016|(715) 386-9589|http://www.fbhudson.org
+o142429699926154|Branchline Church|44.7437|-92.8464||518 2nd St E|Hastings|MN|55033|(651) 437-2340|http://www.branchlinechurch.com/
+o143024443058182|St. Rose of Lima Church|44.2183|-92.8565||8781 County 11 Blvd|Kenyon|MN|55946||http://www.friendsofstrose.org/public/
+o143984656267411|Hudson Seventh-day Adventist church|44.9384|-92.6895|adventist|521 Old Highway 35|Hudson|WI|54016|(715) 377-7911|http://hudson23.adventistchurchconnect.org/
+o144014530753205|Baldwin Christian Reformed Church|44.9918|-92.3747|reformed|897 US-63|Baldwin|WI|54002|(715) 684-2928|http://baldwincrc.org/
+o144929301966793|St. Mary's Episcopal Church|44.8270|-92.7992|episcopal|8435 St Croix Trl S|Hastings|MN|55033|(651) 318-9505|http://stmarysafton.org/
+o146903616031136|Christ's Church of the Jesus Hour|44.0475|-92.4909||2311 Hwy 52 N|Rochester|MN|55901|(507) 529-1220|http://www.ccjhmn.org/
+o147601381458292|St Matthew's Catholic Church|44.9612|-92.9607|catholic|510 Hale Ave N|Saint Paul|MN|55128|(651) 224-9793|https://www.st-matts.org/
+o149350117087340|Spring Lake Lutheran Church|44.8147|-92.1970|lutheran|N4190 Pierce County Rd B|Spring Valley|WI|54767|(715) 772-3125|http://springlakelutheran.com/
+o149792127482155|Grace Memorial Episcopal Church|44.3813|-92.0314|episcopal|205 3rd St E|Wabasha|MN|55981|(651) 565-4827|http://www.episcopalchurch.org/parish/grace-memorial-episcopal-church-wabasha-mn
+o153851262193274|Community Of Christ|44.5658|-92.5811||127 Danforth Ave S|Red Wing|MN|55066||https://cofchrist.org/
+o154068622971552|Community Bible Church|44.8475|-92.2410|nondenom|W303 N Second St|Spring Valley|WI|54767|(715) 778-5656|http://www.cbcsv.com/
+o154900253953242|Fellowship Church|44.9408|-92.9143||707 Commerce Dr #220|Woodbury|MN|55125|(651) 307-4440|http://thefellowshipmn.org/
+o156036444906186|Christ Church Old Frontenac|44.5254|-92.3363||29036 Westervelt Ave Way W|Frontenac|MN|55026|(651) 216-4719|http://www.christchurcholdfrontenac.org/
+o158991502066766|Good Shepherd Lutheran Church|44.1466|-92.2183|lutheran|52668 275th Ave|Elgin|MN|55964|(507) 534-3675|https://www.instagram.com/gslcplainviewmn/
+o160038993225794|Church of God Woodville, WI|44.9517|-92.2874|pentecostal|300 E Maple St|Woodville|WI|54028|(715) 698-2635|https://www.youtube.com/@ChurchofGodWoodville
+o160165539609909|Community Presbyterian Church|44.1648|-92.1730|presbyterian|505 W Broadway|Plainview|MN|55964|(507) 534-2298|http://www.cpcplainview.com/
+o161569404388240|St. Andrew's Evangelical Lutheran Church|44.8398|-92.9895|lutheran|1000 Portland Ave|St Paul Park|MN|55071|(651) 459-2569|http://standrews-lutheran.org/
+o162709538065722|St Johns Lutheran Church|44.2215|-92.3766|lutheran|80 Third Ave S|Hammond|MN|55991|(507) 753-2388|http://www.stjohnslakecity.com
+o167183759741807|Life Church Twin Cities|44.9496|-92.9658||6944 Hudson Blvd N|Oakdale|MN|55128|(651) 386-1130|http://lifechurchtc.com/
+o167930682526004|Woodbury Church of Christ|44.8772|-92.9045|churchofchrist|4920 Woodbury Dr|Woodbury|MN|55129|(651) 459-1869|http://www.woodburychurch.org
+o167972601558943|St Felix Catholic Church|44.3816|-92.0339|catholic|117 3rd St W|Wabasha|MN|55981|(651) 565-3931|https://www.wabashakelloggparishes.org
+o168124177296826|Echo Church|44.0039|-92.4462||1420 11th Ave SE|Rochester|MN|55904|(507) 208-1980|https://www.wearetheecho.church
+o168316802402019|Oakdale First Baptist Church|44.9700|-92.9627|baptist|7075 15th St N #5434|Oakdale|MN|55128|(651) 739-9362|http://www.oakdalebaptistmn.com/
+o169497232179674|Wilson Lutheran Church|44.9160|-92.1764|lutheran|401 310th St|Wilson|WI|54027|(715) 772-3150|https://wilsonlutheran.org/
+o170441742922503|Rochester branch of Japanese Fellowship Church|44.0131|-92.4546||869 7th Ave SE|Rochester|MN|55904||https://minnesotajfc.org/rochester/
+o170542284813445|Rose of Sharon Lutheran Church|44.8489|-92.9203|lutheran|6875 Jamaica Ave S|Cottage Grove|MN|55016|(651) 459-3551|http://www.roseofsharonlutheran.org/
+o171245760827252|Holy Cross Lutheran Church|44.9629|-92.9773|lutheran|6355 10th St N|Oakdale|MN|55128|(651) 739-0643|http://www.holycrosslc.org/
+o172491845221758|Gospel Mission Baptist|44.9534|-92.0835|baptist|312 Main St|Knapp|WI|54749|(715) 665-2363|http://www.gmbcknapp.org
+o173044122377905|Shepherd of the Valley Church|44.9461|-92.8139||14107 Hudson Rd S|Afton|MN|55001|(651) 436-8248|http://sov.church/
+o173744025033219|First United Presbyterian Church|44.9595|-92.3719|presbyterian|1650 8th Ave|Baldwin|WI|54002|(715) 684-2924|http://www.firstunitedpresbyterianchurch.org
+o174222538350585|Hillcity Church|44.9826|-92.7537||403 St Croix St|Hudson|WI|54016|(715) 972-3387|http://www.hillcityhudson.org/
+o175824436700147|Cottage Grove United Church of Christ|44.8477|-92.8814|ucc|7008 Lamar Ave S|Cottage Grove|MN|55016|(651) 459-1501|http://www.cgucc.org/
+o176011986674241|United Redeemer Lutheran|44.2942|-92.6756|lutheran|560 W 3rd St|Zumbrota|MN|55992|(507) 732-7303|http://urlchurch.org/
+o176550933682106|St Paul's United Church of Christ|44.7329|-92.4168|ucc|W5706 WI-72|Ellsworth|WI|54011|(715) 273-3118|http://spuccellsworth.org/
+o17696841557711|Svea Lutheran Church|44.6342|-92.5172|lutheran|N2610 770th St|Hager City|WI|54014|(715) 792-2633|https://www.youtube.com/@SveaLutheranChurch/streams
+o177388823106836|St Peter's Episcopal Church|44.0306|-92.7473|episcopal|101 1st St NE|Kasson|MN|55944|(507) 634-6081|http://www.stpeterskasson.org/
+o177858196203427|Minnesota District of the United Pentecostal Church International|44.7774|-92.9622|pentecostal|11975 Grey Cloud Trail S|Cottage Grove|MN|55016||http://mnupci.org/
+o178393699356648|Concordia Lutheran Church|44.5566|-92.5165|lutheran|1805 Bush St|Red Wing|MN|55066|(651) 388-5447|http://concordiarw.com
+o179267387546375|Transport For Christ|44.9888|-92.6575||713 Highway 12|Hudson|WI|54016||http://www.transportforchrist.org
+o17934427523827|Deaf Life Church: Rochester|44.0680|-92.4877||4240 18th Ave NW|Rochester|MN|55901|(612) 424-4197|http://www.DeafLifeChurch.org/
+o179882567252906|River Valley Church - Woodbury Campus|44.9462|-92.9462||7805 Hudson Rd|Woodbury|MN|55125|(952) 255-8994|http://rivervalley.org/
+o182591332700197|Grace Methodist Church|44.0373|-92.7561|methodist|801 5th Ave NW|Kasson|MN|55944|(507) 634-7823|http://pcgmkasson.org/
+o182691829169096|Berea Moravian Church|44.0496|-92.0248||12730 Berea Dr|St Charles|MN|55972|(507) 858-7316|http://www.bereamoravianchurch.org/
+o183780156260518|Immanuel|44.4408|-92.1493||205 Pine St|Pepin|WI|54759|(715) 442-3213|http://www.immanuelpepin.org/
+o184056109029231|United Methodist Church|44.9781|-92.4337|methodist|825 Broadway St|Hammond|WI|54015|(715) 796-5558|http://www.umc.org/
+o186866976387111|The Light of the World Church|44.0191|-92.4464||400 13th Ave SE|Rochester|MN|55904|(507) 358-5463
+o18715181151545|First Baptist Church of Kasson|44.0330|-92.7526|baptist|304 4th St NW|Kasson|MN|55944|(507) 634-7888|http://www.kassonbaptist.org/
+o187434193049519|First Congregational Church|44.4482|-92.2685|ucc|220 W Lyon Ave|Lake City|MN|55041|(651) 345-3865|http://www.ucc.org
+o187521116283396|St Johns Lutheran Church|44.4468|-92.2722|lutheran|520 W Chestnut St|Lake City|MN|55041|(651) 345-3523|http://www.stjohnslakecity.com/
+o188117478023999|Immanuel Lutheran Church|44.4917|-92.5364|lutheran|24686 315th St|Red Wing|MN|55066|(651) 388-4577|http://www.immanuel-lcms.org/
+o190154038762796|St Paul Development|44.9381|-92.9536||755 Bielenberg Dr|Saint Paul|MN|55125|(651) 501-4894
+o190800639762770|Our Redeemer's Lutheran Church|44.5514|-92.5378|lutheran|1534 West Ave|Red Wing|MN|55066|(651) 388-4403|http://redwing.clclutheran.org
+o192411519846733|Vision Church|44.0430|-92.5120||3270 19th St NW Ste 208|Rochester|MN|55901|(507) 269-0525
+o192832429626666|Crossroad Community Church|44.7327|-92.5098|nondenom|W7562 US Highway 10|Ellsworth|WI|54011|(715) 273-3678|http://www.c3church.us/
+o193611031221719|Plainview Church of Christ|44.1672|-92.1640|churchofchrist|205 1st St NE|Plainview|MN|55964|(507) 534-2704|http://www.plainviewchurchofchrist.org/
+o194279240160559|RCCG Jesus Embassy Parish|44.0610|-92.4594||297 37th St NE|Rochester|MN|55906|(507) 319-5818|https://www.rccgjesusembassymn.org/
+o194360855696891|Grace of God Lutheran Church|44.9540|-92.9572|lutheran|420 Hayward Ave N|Oakdale|MN|55128|(651) 730-4900|http://graceofgodlutheran.com/
+o196029951268589|Living Waters Christian Fellowship|44.7326|-92.4829||253 S Piety St|Ellsworth|WI|54011|(651) 485-5942|https://secure28.securewebsession.com/lwcfellsworth.org
+o196036503592237|Diocese of Winona-Rochester|44.0442|-92.5050|catholic|2907 Jeremiah Ln NW|Rochester|MN|55901|(507) 516-6945|http://www.dowr.org/
+o196135742323432|St Lucas Community Church|44.9669|-92.8581|nondenom|1195 Manning Ave N|Lake Elmo|MN|55042|(651) 436-6021
+o196670948704544|Zion Lutheran Church|44.8271|-92.9332|lutheran|8500 Hillside Trl S|Cottage Grove|MN|55016|(651) 459-3010|http://www.zioncg.org
+o19683165429528|Willow Church|44.9787|-92.7148||810 Northview Dr|Hudson|WI|54016|(715) 204-9398|https://youtu.be/benLtbC_Xx0
+o197135391022766|Redeemer Baptist Church|44.9846|-92.9844|baptist|2479 Geneva Ave N|Oakdale|MN|55128|(651) 777-2552|http://www.redeemerbaptist.org/
+o19808006831174|Good News Evangelical Free Church|44.2103|-92.6469||11 County Rd 11 NW|Pine Island|MN|55963|(507) 356-4834|http://www.goodnewsefc.org/
+o199840739423086|St Peters Lutheran Church|44.4014|-92.6314|lutheran|702 3rd Ave|Goodhue|MN|55027|(651) 923-4415|http://stpetersgoodhuewel.wix.com/stpeterswels
+o200857298919134|The Journey Church|44.7421|-92.8503||216 4th St E|Hastings|MN|55033|(651) 432-3960|http://thejourneyhastings.church/
+o201921678937699|St. Paul's Lutheran Church|44.7604|-92.7914|lutheran|1061 Orrin Rd|Prescott|WI|54021|(715) 262-5645|https://www.spprescott.org/
+o201980271232873|Grace Church|44.3722|-92.5859||39774 County 4 Blvd|Goodhue|MN|55027|(651) 923-4624|http://gracestpeters.org/
+o202493574654291|Guest House|44.0691|-92.3825||4800 48th St NE|Rochester|MN|55906|(507) 288-4693|https://guest-house-inc.hub.biz/
+o20249522066117|New Life Evangelical Free Church|44.7860|-92.8806||11245 Point Douglas Dr S|Hastings|MN|55033|(651) 437-1545|http://nlefc.org/
+o203702276872018|First Evangelical Lutheran Church|44.2707|-92.9871|lutheran|309 Forest St|Kenyon|MN|55946|(507) 789-5261|https://www.flckenyon.org/
+o204730388676188|Church In Rochester|44.0520|-92.4897||2705 18th Ave NW|Rochester|MN|55901|(507) 289-9021|http://churchinrochester.org/contact
+o205280286992209|Kinnickinnic Church|44.9135|-92.5434||1276 Co Rd J|Kinnickinnic|WI|54022
+o206523165444573|South Troy Wesleyan Church|44.2057|-92.4331|methodist|56817 US-63|Zumbro Falls|MN|55991|(507) 259-1442|http://southtroywesleyan.org/
+o209356971734095|Prescott United Church of Christ|44.7505|-92.8003|ucc|206 Locust St N|Prescott|WI|54021|(715) 262-5668|http://uccprescott.com/
+o211386927158678|Christ the King Lutheran Church|44.9008|-92.1977|lutheran|2997 30th Ave|Wilson|WI|54027|(715) 772-4464|https://sites.google.com/view/christthekingwilson/home
+o21147911486217|Gethsemane Lutheran Church|44.9693|-92.9986|lutheran|2410 Stillwater Rd E|Maplewood|MN|55119|(651) 739-7540|http://www.geth.org/
+o2123129637722|Bethany Lutheran Church|44.4426|-92.2663|lutheran|525 S 6th St|Lake City|MN|55041|(651) 345-2424|http://bethanylutheranlakecity.com/
+o213299194329160|Community Celebration Church|44.0289|-92.6914||27337 County Highway 34|Kasson|MN|55944|(507) 634-1463|https://www.youtube.com/@CommunityCelebrationChurch
+o213713277989395|Victory Baptist Church|44.3046|-92.7867|baptist|325 2nd St Ste X|Monument|CO|80132|(719) 429-1578|https://www.vbcmonument.com
+o214043248658559|First Lutheran Church|44.4335|-92.2841|lutheran|100 Peace Rdg|Lake City|MN|55041|(651) 345-5003|http://www.firstlc.org/
+o214211058582655|Glory Church|44.9485|-92.7720||44 St Croix Trl S|Lakeland|MN|55043|(651) 327-0171|http://glorychurchmn.org/
+o215383825231901|StoneBridge Community Church|44.0673|-92.7599|nondenom|515 Walnut St|Mantorville|MN|55955|(507) 721-2500
+o216754634441715|St John's Lutheran Church|44.0325|-92.7596|lutheran|301 8th Ave NW|Kasson|MN|55944|(507) 634-7110
+o217583577664982|Gethsemane Lutheran Church|44.9643|-92.3791|lutheran|1350 Florence St|Baldwin|WI|54002|(715) 684-2984|http://www.gethsemanebaldwin.org/
+o222176417589013|Our Savior's Lutheran Church|44.2836|-92.6670|lutheran|1549 East Ave|Zumbrota|MN|55992|(507) 732-5449|https://www.oslczumbrota.org/
+o22236919468307|Holden Lutheran Church Parsonage|44.3203|-92.9022|lutheran||Kenyon|MN
+o223498417804958|Thealley Church|44.8346|-92.9255||7955 Ivystone Ave S|Cottage Grove|MN|55016|(651) 459-2063|http://www.thealley.org
+o224001312307418|Living Water Assembly|44.0278|-92.8513||203 E Main St|Dodge Center|MN|55927|(507) 374-6561|http://www.livingwaterassemblychurch.org/
+o224181633614195|St. Pauls United Church of Christ - North Church|44.0210|-92.2202|ucc|12941 County 9 Rd|Eyota|MN|55934|(507) 545-2495|http://www.stpaulseyota.org
+o224702511785983|Faith Lutheran Church|44.3752|-92.0225|lutheran|905 Hiawatha Dr E|Wabasha|MN|55981|(651) 565-2479|https://www.faithlutheranwabasha.org/
+o224830070154080|Believers Church River Falls|44.8594|-92.6263||176 N Riverwalk Aly|River Falls|WI|54022||http://believersrf.com/
+o225405939138711|Holy Trinity Catholic Church|44.4011|-92.6267|catholic|404 2nd Ave|Goodhue|MN|55027|(651) 923-4472|https://www.holytrinitygoodhue.org
+o228581965376199|Family of Christ Lutheran Church|44.0818|-92.5496|lutheran|5525 56th St NW|Rochester|MN|55901|(507) 424-2902
+o229267935919637|Our Redeemer Lutheran Church|44.3737|-92.0274|lutheran|605 12th St E|Wabasha|MN|55981|(651) 565-4742|http://www.ourredeemermoorhead.org
+o229563662360161|Wind & Fire International Christian Center|44.0588|-92.4583||3310 E River Rd NE|Rochester|MN|55906|(507) 252-8167|https://windandfire.net
+o229657829970687|Deliverance Temple Church of God in Christ|44.9195|-92.9553|pentecostal|7465 Steepleview Rd|Woodbury|MN|55125|(651) 347-8168
+o231069614356269|St Luke's Lutheran Church|44.4017|-92.6414|lutheran|37750 County 6 Blvd|Goodhue|MN|55027|(651) 998-7106|https://www.stlukegoodhue.org/
+o23189711126312|United Lutheran Church|44.5621|-92.5359|lutheran|628 W 5th St|Red Wing|MN|55066|(651) 388-3583|http://www.unitedlutheranchurch.com/
+o233361119954396|Our Savior Evangelical Lutheran Church|44.0349|-92.7573|lutheran|600 8th Ave NW|Kasson|MN|55944|(507) 634-3183|https://www.oursaviorkasson.com/
+o233590580838816|First Reformed Church|44.9655|-92.3764|reformed|1120 11th Ave|Baldwin|WI|54002|(715) 684-2901|https://youtube.com/@firstreformedchurchbaldwin9655
+o234024334595496|Radiant Love Church|44.0575|-92.5211||3240 40th Ave NW|Rochester|MN|55901|(507) 316-1820|https://radiantlove.church/
+o235243055051220|Trinity Evangelical Free Church|44.1591|-92.1673||900 S Wabasha St|Plainview|MN|55964|(507) 534-4147|http://trinityefree.com/
+o235661584888091|Lighthouse Community Church|44.2939|-92.6713|nondenom|179 W 3rd St|Zumbrota|MN|55992|(507) 732-7452|http://www.wesleyan.org
+o235876551339577|True North Church|44.5156|-92.9059||410 Dakota St W|Cannon Falls|MN|55009|(507) 298-2323|http://truenorthcf.org/
+o236143294582759|Livelystone Church|44.9665|-92.3752||1020 10th Ave|Baldwin|WI|54002|(715) 928-2252|http://www.livelystonechurch.com/
+o236204869727514|Grace United Church|44.2448|-92.2970||300 Division St|Millville|MN|55957|(507) 798-2352|http://church-of-christ.org
+o240146702936347|Overflow Community|44.7309|-92.8599||615 W 15th St|Hastings|MN|55033|(651) 437-4398|http://www.hastingsumc.org/event/overflow-worship-service/
+o240723678690100|St Mary's Catholic Church|44.7459|-92.6420|catholic|W10137 570th Ave|Oak Grove|WI|54022|(715) 629-0154
+o241369164071129|Grace City Church|44.0084|-92.4521||1122 8th Ave SE|Rochester|MN|55904||http://www.gracerochester.com/
+o242256831958982|Victory Baptist Church|44.0152|-92.4085|baptist|606 36th Ave SE|Rochester|MN|55904|(507) 289-2966|http://www.vbcmn.com/
+o242486910966013|Viola Bible Church|44.0632|-92.2671|nondenom|10606 Main St NE|Eyota|MN|55934|(507) 876-2092|http://www.violabiblechurch.com
+o245051913497827|St. Paul's Catholic Church Zumbrota|44.2903|-92.6688|catholic|749 S Main St|Zumbrota|MN|55992|(507) 732-5324|http://www.mmotc.org
+o245059420229407|United Methodist Church|44.0329|-92.7512|methodist|307 2nd Ave NW|Kasson|MN|55944|(507) 634-6941|http://www.umc.org
+o246039506517966|Hiawatha Bible Chapel|44.3747|-92.0219||907 Hiawatha Dr E|Wabasha|MN|55981|(651) 565-2977|http://www.hiawathabible.org
+o246206693059546|Dale Lutheran Church|44.2682|-92.8471|lutheran|9210 County 12 Blvd|Kenyon|MN|55946|(507) 789-6767|https://www.dalelutheranchurch.org/
+o246826873556766|Bethlehem Lutheran Church|44.6735|-92.4976|lutheran|N3699 730th St|Trenton|WI|54011|(715) 594-3871|http://www.bethlehemlutheranchurch.org
+o249683078479744|Celebrate Recovery, River Falls, WI|44.8352|-92.5993||Abundant Life Church|River Falls|WI|54022|(715) 220-1593|http://www.abundantlifeonline.org/cr/celebrate-recovery
+o252710641738996|Woodbury Community Church|44.9064|-92.9276|nondenom|2975 Pioneer Dr|Woodbury|MN|55125|(651) 739-1427|http://www.woodburycommunitychurch.com/
+o254750785889716|Bible Center Church|44.6570|-92.3221||W3755 330th Ave|Salem|WI|54750|(715) 647-2050|http://www.biblectr.org
+o254803502238363|Berean Bible Baptist Church|44.6813|-92.8031|baptist|18355 Red Wing Blvd|Hastings|MN|55033|(651) 437-8189|http://www.bereanbbch.com/
+o254839931407403|Our Savior's Lutheran Church|44.7737|-92.3953|lutheran|N6450 530th St|Beldenville|WI|54003|(715) 273-4570|http://www.oursaviorschurch.info/
+o255849580379672|Saint Peter and Paul Catholic Church|44.2695|-92.5461|catholic|222 1st Ave S|Mazeppa|MN|55956|(507) 843-3885|http://www.parishesonline.com
+o25686023026396|Northbridge Church|44.0569|-92.5326||3157 Kenosha Dr NW|Rochester|MN|55901|(507) 289-4179|https://www.nbchurch.org/
+o257017465424041|Wanamingo Lutheran Church|44.3031|-92.7933|lutheran|130 3rd St W|Wanamingo|MN|55983|(507) 824-2457|http://wanamingolutheranchurch.org/
+o25823132441766|United Methodist Church|44.4403|-92.1484|methodist|504 2nd St|Pepin|WI|54759|(715) 442-3191|http://www.umc.org
+o258459150448574|Gilman Luthern Church|44.8310|-92.2990||N8107 330th St|Spring Valley|WI|54767|(715) 778-4479
+o258474976504090|Trinity Lutheran Church|44.9775|-92.4401|lutheran|1250 Broadway St|Hammond|WI|54015|(715) 796-2788|http://www.trinityhammond.org/
+o259011487523506|River Valley Church-Woodbury Campus|44.8857|-92.9333||4200 Pioneer Dr|Woodbury|MN|55129|(952) 255-8994|http://rivervalley.org
+o259805184647414|Trinity Evangelical Lutheran Church of Elgin|44.1323|-92.2583|lutheran|305 1st St NW|Elgin|MN|55932|(507) 876-2671|http://www.trinitylutheranelgin.org
+o259839352739483|TAC Center|44.0275|-92.7486|nazarene|12 2nd St SW|Kasson|MN|55944|(507) 721-2500
+o262283033571504|Eagle Brook Church in Rochester MN|44.0226|-92.4594||30 Civic Center Dr SE|Rochester|MN|55904|(651) 429-9227|https://eaglebrookchurch.com/rochester
+o262613437569642|SDA Dodge Center Hispanic|44.0355|-92.8695|adventist|700 10th Ave NW|Dodge Center|MN|55927||https://sites.google.com/view/sdadodgecenter/inicio
+o262769785165564|St. John's Lutheran Church|44.7383|-92.8542|lutheran|202 8th St W|Hastings|MN|55033|(651) 438-3730|http://www.stjohnslutheran.com/
+o262903913324469|St Johns the Evangelist Church|44.0221|-92.4702|||Rochester|MN|55902
+o26389425658439|New Life United Pentecostal Church|44.5656|-92.5320|pentecostal|325 Plum St|Red Wing|MN|55066|(651) 385-8083|http://www.upci.org
+o264947537093412|Nexgenkidz Church|44.5682|-92.6146||240 Spates Ave|Red Wing|MN|55066|(651) 388-3303|http://www.newriverag.org/ministries/nexgenkidz
+o265662323545622|Holden Lutheran Church|44.5208|-92.8973|lutheran||Cannon Falls|MN
+o270861950882117|Cannon River Lutheran Church|44.5431|-92.8111|lutheran|10960 280th St E|Cannon Falls|MN|55009|(651) 388-3464|http://www.cannonriverluth.org/
+o271142405425652|St. Peter Lutheran Church|44.9355|-92.8449|lutheran|880 Neal Ave S|Afton|MN|55001|(651) 436-3357|https://www.stpeterafton.org/home
+o272462391492255|Emmanuel Baptist Church|44.0549|-92.4895|baptist|2911 18th Ave NW|Rochester|MN|55901|(507) 289-7244|http://www.emmanuelofrochester.org/
+o272925425587178|Swedish Evangelical Lutheran Church|44.2436|-92.2965|lutheran|400 Bridge St|Millville|MN|55957
+o273803021578257|Spirit Of Life Bible Church|44.9435|-92.9145|nondenom|690 Commerce Dr|Woodbury|MN|55125|(651) 300-9531|https://spiritoflifebiblechurch.org
+o274608219992980|Transfiguration Church|44.9694|-92.9827|catholic|6133 15th St N|Oakdale|MN|55128|(651) 738-2646|http://www.transfigurationmn.org
+o27569708254101|New Life Church|44.3000|-92.7825||525 Beverly St|Wanamingo|MN|55983|(507) 824-3019|http://www.nlcwanamingo.org/
+o275773213905431|Shekinah Church|44.9628|-92.9753||6477 10th St N|Oakdale|MN|55128|(651) 261-3275
+o27620208518812|Calvary Covenant Church|44.4838|-92.2609||105 E 2nd St|Stockholm|WI|54769|(715) 442-2177|http://www.stockholmcalvarycov.org/
+o279069375562075|St. Patrick's Catholic Church|44.3008|-92.2866|catholic|30932 MN-60|Millville|MN|55957|(651) 345-4134|http://stpatrickswestalbany.org/
+o27979755756222|Church of the Messiah|44.6231|-92.6486|episcopal|1760 Chakya St|Welch|MN|55089|(651) 388-7531|https://church-of-the-messiah-episcopal-mn.hub.biz
+o280547002411693|Liberty Church|44.9166|-92.9324||8595 Central Park Pl|Woodbury|MN|55125|(651) 964-0858|http://www.libertychurchmn.com/
+o281417799303219|New Hope Church|44.4480|-92.2724|baptist|302 N Prairie St|Lake City|MN|55041|(651) 345-2763|http://www.newhopelakecity.org/
+o28788669437640|New Life Worship Center|44.8993|-92.6425||1091 Sutherland Ave M3|River Falls|WI|54022|(715) 425-7651|https://www.nlworshipcenter.org/
+o29594334335828|Trinity Lutheran Church|44.3030|-92.7892|lutheran|301 2nd Ave|Wanamingo|MN|55983|(507) 824-2155|http://www.trinitywanamingo.org/
+o32922982592145|Christ Lutheran Church|44.2920|-92.6676|lutheran|555 East Ave|Zumbrota|MN|55992|(507) 732-5421|http://www.christlutheranzumbrota.com/
+o35353894292702|First Congregational Church|44.5070|-92.9039|ucc|220 Main St W|Cannon Falls|MN|55009|(507) 263-2901|https://cannonfallsucc.org/
+o35969956233218|St John's Bear Valley Lutheran Church|44.2756|-92.4960|lutheran|61658 410th Ave|Zumbro Falls|MN|55991|(507) 843-2555
+o3615619884022|First Presbyterian Church|44.0308|-92.7560|presbyterian|101 6th Ave NW|Kasson|MN|55944|(507) 634-7481|http://www.presbykasson.org/
+o36835531765703|Transformation City Church|44.0576|-92.5211||3240 40th Ave NW|Rochester|MN|55901|(507) 281-3536|https://www.tccrochester.net/
+o38070047150116|Iglesia Del Nazareno Torres De Libertad|44.0673|-92.7600||515 Walnut St|Mantorville|MN|55955|(507) 779-2848|http://idnkasson.com/|||es
+o38559977223120|St John's Lutheran Church Mazeppa WELS|44.2723|-92.5448|lutheran|525 2nd Ave NE|Mazeppa|MN|55956|(507) 884-9801
+o39472757163817|St Mark's Episcopal Church|44.4477|-92.2682|episcopal|110 S Oak St|Lake City|MN|55041|(651) 345-2674|http://www.episcopalchurch.org/parish/st-marks-episcopal-church-lake-city-mn
+o42050170136058|Immaculate Conception Church|44.2657|-92.1104|catholic|22032 Wabasha County Rd 18|Kellogg|MN|55945|(507) 534-3321|http://www.saintjoachimchurch.org
+o42250393743486|Servant of The Shepherd Church|44.8577|-92.6218||103 N 4th St|River Falls|WI|54022|(715) 425-6910|https://www.servantoftheshepherdchurch.com/
+o42700997060337|Chinese Christian Church of Woodbury|44.9325|-92.9635||1083 Weir Dr #500|Woodbury|MN|55125|(651) 313-5923|http://www.3cw.org/|||zh
+o43316647691412|Heartwood Church|44.9629|-92.9751||6477 10th St N|Oakdale|MN|55128|(651) 739-2940|http://heartwood.church/
+o44516412481867|Redeeming Grace Community Church|44.4489|-92.2704|nondenom|213 N Oak St|Lake City|MN|55041|(651) 345-3625|http://www.umc.org
+o46187199686124|Zion Holden Lutheran Parish|44.0876|-92.1094|lutheran|207 N 1st St|McGrath|MN|56350|(320) 592-3231
+o49085497261800|Spirit of Grace Church - River Falls|44.8576|-92.6251||127 S 2nd St|River Falls|WI|54022|(715) 425-6233|https://www.spiritofgracerf.org/
+o49840499730978|Bethel's Rock Church|44.4842|-92.9093||32057 64th Ave|Cannon Falls|MN|55009|(612) 614-3979|http://Bethelsrockcf.org/
+o50124696780423|Joy Lutheran Church|44.7556|-92.7875|lutheran|1435 St Croix St|Prescott|WI|54021|(715) 262-5800|https://joy-church.org/
+o50493107962735|Bethel Covenant Church|44.6883|-92.5535||W8405 County Rd KK|Trenton|WI|54011|(715) 792-2397|https://bethelcov.org/
+o5074105217960|St Lukes Episcopal Church|44.7394|-92.8521|episcopal|615 Vermillion St|Hastings|MN|55033|(651) 437-9855|http://www.stlukesmn.org/
+o51186071760578|Concord Church of Christ|44.1512|-92.8382|churchofchrist|55080 200th Ave|West Concord|MN|55985|(507) 527-2723|http://www.concordchurchmn.com/
+o51251064571058|New Life In Christ Church|44.9659|-92.3716||1080 7th Ave|Baldwin|WI|54002|(715) 688-4686|http://www.NewLifeBaldwin.com/
+o51454732590076|Calvary Christian Church|44.7309|-92.8634||907 15th St W|Hastings|MN|55033|(651) 437-5950|http://calvaryhastings.org/
+o51600937082786|Living Hope Ministries|44.9700|-92.3739||920 Curtis St|Baldwin|WI|54002|(715) 684-3079
+o51904028788995|Grace Lutheran Church|44.4222|-92.0079|lutheran|N311 Lincoln St|Nelson|WI|54756|(651) 565-4742
+o56178026995874|Spring Garden Church|44.4426|-92.8263||10239 County 1 Blvd|Cannon Falls|MN|55009|(507) 263-5532|http://www.spring-garden.org
+o58166535228505|River of Life Church|44.7379|-92.8529||800 Vermillion St|Hastings|MN|55033|(651) 437-3965|http://riveroflifehastings.org/
+o60037395230901|Saint John's Lutheran Church|44.5121|-92.3566|lutheran|33635 Highway 61 Blvd|Red Wing|MN|55066|(651) 345-2757
+o63835739008845|First Covenant Church Of Red Wing|44.5406|-92.5488||2302 Twin Bluff Rd|Red Wing|MN|55066|(651) 388-2385|http://redwingfirstcov.org/
+o63962503817908|St Michael's Catholic Church|44.2724|-92.9909|catholic|108 Bullis St|Kenyon|MN|55946|(507) 789-6120|http://www.stmichaelskenyon.com/
+o66303779777457|Calvary Chapel Red Wing|44.5638|-92.6377|nondenom|491 MN-19|Red Wing|MN|55066|(651) 385-7700|https://www.calvaryredwing.org/
+o66400236231254|Restoration Ministries|44.9400|-92.9851||47 Century Ave S|Maplewood|MN|55119|(763) 367-0469|http://Restorationministriesmn.org/
+o66953584986093|Trinity Lutheran Church|44.3246|-92.3903|lutheran|35973 Wabasha County Rd 17|Lake City|MN|55041|(507) 753-2576|http://www.trinitylutheranchurch.com/
+o6743615718333|Peace United Methodist Church|44.1429|-92.2203|methodist|52497 275th Ave|Elgin|MN|55932|(507) 876-2651|http://www.umc.org
+o67452399592110|Iglesia Cristiana Nueva Jerusalem|44.0629|-92.4891||3819 18th Ave NW|Rochester|MN|55901|(507) 319-5596|http://icnuevajerusalem.com/|||es
+o68814238888463|United Methodist Church|44.2698|-92.9890|methodist|429 4th St|Kenyon|MN|55946|(507) 789-6531|http://www.umc.org
+o71417846181581|Crowded House Church|44.9166|-92.9324||8595 Central Park Pl|St Paul|MN|55129|(651) 505-0533|http://crowdedhouse.church/
+o72118776111797|Minneola Church|44.3695|-92.7595||13628 County 50 Blvd|Goodhue|MN|55027|(507) 218-7177|http://www.minneolalutheranchurch.com/
+o72393030758156|Eagle Brook Church|44.8856|-92.9329||4200 Pioneer Dr|Woodbury|MN|55129|(651) 429-9227|http://www.eaglebrookchurch.com/
+o73588147851188|Immanuel Lutheran Church|44.9757|-92.2946|lutheran|2526 80th Ave|Woodville|WI|54028|(715) 698-2500|http://immanuelwoodville.com/
+o7381113792600|The River Church (offices)|44.8598|-92.6242||215 N 2nd St Ste 103|River Falls|WI|54022|(715) 426-9987|https://theriverrf.org
+o75328728755082|St. Elizabeth Ann Seton Catholic Church|44.7303|-92.8960|catholic|2035 15th St W|Hastings|MN|55033|(651) 437-4254|http://www.seasparish.org/
+o78259769621914|NorthLight Community Church|44.0340|-92.6330|nondenom|820 7th St NE|Byron|MN|55920|(507) 271-0928|http://www.northlightchurch.org/
+o80334807416908|Valley Creek Community Church|44.9134|-92.9335|nondenom|8490 Woodbury Xing|Woodbury|MN|55125|(651) 739-9444|http://www.valleycreekchurch.com
+o81251820258396|First Presbyterian Church|44.7318|-92.4873|presbyterian|509 W Main St|Ellsworth|WI|54011|(715) 273-4429|http://firstandlaurel.blogspot.com
+o86497256969204|Emmaus Church|44.8443|-92.2369||S200 Sabin Ave|Spring Valley|WI|54767|(715) 778-4333|https://www.emmauschurchsv.com/
+o86805216299285|St. John Evangelical Lutheran "Church on the Hill"|44.7282|-92.8781|lutheran|15199 2825 East St|Hastings|MN|61356|(815) 875-2313
+o88392400748409|Cornerstone Bible Church|44.7364|-92.8415|nondenom|735 10th St E|Hastings|MN|55033|(651) 437-5458|https://cornerstone55033.wixsite.com/mysite
+o88841049785441|Living Road Church|44.9855|-92.7213||1400 Carmichael Rd|Hudson|WI|54016|(712) 660-8885|http://www.livingroad.org/
+o89117021227846|Zion Covenant Church|44.7345|-92.4785||210 N Beulah St|Ellsworth|WI|54011|(715) 941-1206|http://zioncovenant.org/
+o89361819453161|Iglesia Adventista Hispana de Red Wing|44.5525|-92.5314|adventist|550 Maple St|Red Wing|MN|55066|||||es
+o92032464074458|Minnesota-Wisconsin Baptist|44.0001|-92.4546|baptist|519 16th St SE|Rochester|MN|55904|(507) 282-3636|https://www.mwbc.org/
+o9319005492062|Immanuel Bible Chapel|44.7414|-92.8713||1046 5th St W|Hastings|MN|55033|(651) 437-3584|http://www.immanuelbiblechapel.org/
+o93282885541937|Revival Center Minnesota|44.9228|-92.9584||7305 Afton Rd|Woodbury|MN|55125|(612) 244-5085|http://www.RevivalCenterMN.org/
+o9383698828918|Hiawatha Valley Baptist Church|44.5567|-92.4785|baptist|27675 271st St|Red Wing|MN|55066|(651) 388-3248|http://www.hiawathavalley.org
+o93859129752732|St Ambrose Catholic Church Woodbury|44.9204|-92.9438|catholic||Woodbury|MN
+o97278182410650|United Church of Christ|44.3837|-92.0353|ucc|317 2nd St W|Wabasha|MN|55981|(651) 565-4791|http://www.ucc.org
+o98599845889602|Anchor Point Church|44.3096|-92.0016||51 Red School Ln|Kellogg|MN|55945|(651) 560-4880|http://apcwabasha.com/
+o99217360467945|Harbor Church|44.7877|-92.8825||11125 Point Douglas Dr S|Cottage Grove|MN|55033|(651) 493-7974|http://theharborchurch.com/
+r12741964|King of Kings Lutheran Church|44.9259|-92.9331|lutheran|1538 Radio Drive|Woodbury|MN|55125|(651) 738-3110|http://www.kingofkingswoodbury.org/
 r1901180|Assisi Heights Convent|44.0407|-92.4802|catholic||Rochester|MN|||http://www.rochesterfranciscan.org/index.php/en/
 w1002177813|Trinity Presbyterian Church|44.0359|-92.4498|presbyterian|1310 10th Avenue NE|Rochester|MN|55906
-w1016685019|Valley Baptist Church|44.9365|-92.7725|baptist|860 Saint Croix Trail South|Lakeland|MN|55043||http://www.myvalleybaptistchurch.com/home.html
-w1028513296|Missionary Sisters of St. Peter Claver|44.9446|-92.9833||265 Century Avenue North|Woodbury|MN|55125
+w1016685019|Valley Baptist Church|44.9365|-92.7725|baptist|860 Saint Croix Trail South|Lakeland|MN|55043|(651) 436-5278|http://www.myvalleybaptistchurch.com/home.html
+w1028513296|Missionary Sisters of St. Peter Claver|44.9446|-92.9833||265 Century Avenue North|Woodbury|MN|55125|(651) 738-9704|http://www.clavermissionarysisters.org/
 w1041841483|Harvestime Outreach Church|44.9802|-92.7016||498 Jacobs Lane|Hudson|WI|54016|(715) 386-4057|https://www.harvestimeoutreach.org/|Su 10:00
-w1058713884|Trinity Presbyterian Church|44.9182|-92.9433|presbyterian|2125 Tower Drive|Woodbury|MN|55125||https://trinitywoodbury.org/
-w1124512280|Calvary Assembly of God|44.9455|-92.1977|pentecostal|2988 60th Avenue|Wilson|WI||(715) 772-4625|https://www.calvaryagwilson.com/|Su 11:00
-w1136577725|Spring Garden Lutheran Church|44.4280|-92.8268|lutheran||Belle Creek|MN
+w1058713884|Trinity Presbyterian Church|44.9182|-92.9433|presbyterian|2125 Tower Drive|Woodbury|MN|55125|(651) 738-0045|https://trinitywoodbury.org/
+w1124512280|Calvary Assembly of God|44.9455|-92.1977|pentecostal|2988 60th Avenue|Wilson|WI|54027|(715) 772-4625|https://www.calvaryagwilson.com/|Su 11:00
+w1136577725|Spring Garden Lutheran Church|44.4280|-92.8268|lutheran|10239 County 1 Blvd|Belle Creek|MN|55009|(507) 263-5532|http://www.spring-garden.org/
 w1227070425|First Baptist|44.9418|-92.2865|baptist||Woodville|WI
-w1245439412|Holy Trinity|44.3687|-92.5148|catholic||Bellechester|MN
+w1245439412|Holy Trinity|44.3687|-92.5148|catholic|221 Chester Ave|Bellechester|MN|55027|(651) 923-4305|https://www.holytrinitygoodhue.org/st-mary-bellechester
 w124904636|Mt. Zion Lutheran Church|44.9666|-92.7419|lutheran|505 Thirteenth Street South|Hudson|WI|54016|(715) 386-5409|https://mtzionhudson.com/
-w125711157|Mount Moriah Lutheran Church|44.0409|-92.6494|lutheran||Byron|MN|55920
-w125711162|Byron United Methodist Church|44.0342|-92.6473|methodist|503 1st Avenue Northwest|Byron|MN|55920
-w128944516|Esdaile Lutheran Church|44.6202|-92.4379|lutheran||Bay City|WI
-w1307292025|Memorial Lutheran Church|44.9036|-92.7861|lutheran||Afton|MN
+w125711157|Mount Moriah Lutheran Church|44.0409|-92.6494|lutheran|923 2nd Ave NW|Byron|MN|55920|(507) 775-2460|http://www.mtmoriahluth.org/
+w125711162|Byron United Methodist Church|44.0342|-92.6473|methodist|503 1st Avenue Northwest|Byron|MN|55920|(507) 775-6610|http://www.gbgm-umc.org/byronumc
+w128944516|Esdaile Lutheran Church|44.6202|-92.4379|lutheran|W6111 CR-EE|Bay City|WI|54723|(715) 594-3182|https://www.eidsvoldsvea.com/
+w1307292025|Memorial Lutheran Church|44.9036|-92.7861|lutheran|15730 S Afton Blvd|Afton|MN|55001|(651) 436-1138|http://www.memoriallutheran.org/
 w1324028078|Lund Mission Covenant Church|44.5393|-92.2008||W10899 County Road CC|Stockholm|WI|54769|(715) 448-3890|https://www.lundcov.com/
-w1324034484|Sabylund Lutheran Church|44.5359|-92.2092|lutheran|W11137 County Road J|Stockholm|WI|54769||http://sabylundlutheran.org/
+w1324034484|Sabylund Lutheran Church|44.5359|-92.2092|lutheran|W11137 County Road J|Stockholm|WI|54769|(715) 448-3285|http://sabylundlutheran.org/
 w1324034493|St Sophia Liberal Catholic Church|44.5193|-92.2253|catholic|N3036 Anker Lane|Stockholm|WI|54769||https://stsophiastockholm.org/
-w1335102093|Ono United Methodist Church|44.6556|-92.2567|methodist||Plum City|WI
-w134119145|Holden Lutheran Church|44.3207|-92.8935|lutheran||Wanamingo|MN
-w136228319|Bethel Lutheran Church|44.0144|-92.4581|lutheran||Rochester|MN
+w1335102093|Ono United Methodist Church|44.6556|-92.2567|methodist|N 3297 County Rd CC|Plum City|WI|54750|(715) 647-2101|http://www.umc.org
+w134119145|Holden Lutheran Church|44.3207|-92.8935|lutheran|6949 30th Ave Blvd|Wanamingo|MN|55946|(507) 789-6677|https://holdenlutheranchurch.org/
+w136228319|Bethel Lutheran Church|44.0144|-92.4581|lutheran|810 3rd Ave SE|Rochester|MN|55904|(507) 288-6430|http://bethellutheran.com/
 w136462842|Saint Mary's Chapel|44.0209|-92.4796|catholic||Rochester|MN
-w137758480|Grace Lutheran Church|44.1647|-92.5335|lutheran||Oronoco|MN|55960
-w137770219|First Presbyterian Church of Oronoco|44.1604|-92.5339|presbyterian|30 3rd St NW|Oronoco|MN|||https://pcusa.org/congregation/pc-oronoco-church-oronoco-mn
+w137758480|Grace Lutheran Church|44.1647|-92.5335|lutheran|45 1st Ave NE|Oronoco|MN|55960|(507) 367-4329|http://www.gracelutheranoronoco.com/
+w137770219|First Presbyterian Church of Oronoco|44.1604|-92.5339|presbyterian|30 3rd St NW|Oronoco|MN|55960|(507) 367-4711|https://pcusa.org/congregation/pc-oronoco-church-oronoco-mn
 w138177290|Resurrection Lutheran Church|44.0710|-92.4912|lutheran||Rochester|MN
-w138182329|Pax Christi Church|44.0659|-92.4898|catholic|4105 18th Avenue Northwest|Rochester|MN|55901||https://paxchristichurch.org/
+w138182329|Pax Christi Church|44.0659|-92.4898|catholic|4105 18th Avenue Northwest|Rochester|MN|55901|(507) 282-8542|https://paxchristichurch.org/
 w138286679|Congregational Church|44.0122|-92.4858|ucc|974 Skyline Drive SW|Rochester|MN|55902|(507) 289-4581|https://www.congoroch.org/|Su 10:00
-w139496795|Church of the Resurrection|44.0002|-92.4449|catholic|1600 11th Avenue Southeast|Rochester|MN|55904
-w139497760|Church of the Savior|44.0009|-92.4474|nondenom|971 16th Street Southeast|Rochester|MN|55904
-w139961001|Seventh Day Adventist Church|44.0611|-92.4814|adventist|1100 37th Street Northwest|Rochester|MN|55901
-w140089057|Rochester Covenant Church|44.0745|-92.5098|other||Rochester|MN
-w140335072|Grace Lutheran Church|44.0315|-92.4498|lutheran||Rochester|MN
-w140486180|Holy Cross Lutheran Church|44.0526|-92.4770|lutheran||Rochester|MN
-w140632545|Peace United Church of Christ|44.0375|-92.4599|ucc|1503 2nd Avenue NE|Rochester|MN|55906
-w141597907|Rochester Church of Christ|44.0214|-92.4728|churchofchrist||Rochester|MN
-w142072553|Autumn Ridge Church|44.0059|-92.5187|nondenom||Rochester|MN
-w142666902|Christ Our Rock Lutheran Church|44.0543|-92.4319|lutheran|3040 Stonehedge Drive Northeast|Rochester|MN|55906
-w142670137|First Church of the Nazarene|44.0569|-92.4443|nazarene||Rochester|MN
-w142867923|Evangel United Methodist Church|44.0528|-92.4560|methodist||Rochester|MN
-w143787502|Community Presbyterian Church|44.0807|-92.5190|presbyterian||Rochester|MN
+w139496795|Church of the Resurrection|44.0002|-92.4449|catholic|1600 11th Avenue Southeast|Rochester|MN|55904|(507) 288-5528|http://www.rescathroch.org/
+w139497760|Church of the Savior|44.0009|-92.4474|nondenom|971 16th Street Southeast|Rochester|MN|55904|(507) 289-7491|http://www.churchofthesavior.org/
+w139961001|Seventh Day Adventist Church|44.0611|-92.4814|adventist|1100 37th Street Northwest|Rochester|MN|55901|(507) 289-2589|http://www.rochestersdachurch.org/
+w140089057|Rochester Covenant Church|44.0745|-92.5098|other|4950 31st Ave NW|Rochester|MN|55901|(507) 289-2990|http://rochcov.org/
+w140335072|Grace Lutheran Church|44.0315|-92.4498|lutheran|800 E Silver Lake Dr NE|Rochester|MN|55906|(507) 289-7833|http://www.gracebythelake.org/
+w140486180|Holy Cross Lutheran Church|44.0526|-92.4770|lutheran|2703 9th Ave NW|Rochester|MN|55901|(507) 289-1354|http://holycross-church.org
+w140632545|Peace United Church of Christ|44.0375|-92.4599|ucc|1503 2nd Avenue NE|Rochester|MN|55906|(507) 282-6117|http://www.peaceunited.us/
+w141597907|Rochester Church of Christ|44.0214|-92.4728|churchofchrist|632 2nd St SW|Rochester|MN|55902|(507) 289-5036|http://rochesterchurchofchrist.org/
+w142072553|Autumn Ridge Church|44.0059|-92.5187|nondenom|3611 Salem Rd SW|Rochester|MN|55902|(507) 288-8880|http://www.AutumnRidge.church/
+w142666902|Christ Our Rock Lutheran Church|44.0543|-92.4319|lutheran|3040 Stonehedge Drive Northeast|Rochester|MN|55906|(507) 252-5088|http://www.christourrock.org/
+w142670137|First Church of the Nazarene|44.0569|-92.4443|nazarene|3343 East Circle Dr NE|Rochester|MN|55906|(507) 289-7503|http://lifebridgenaz.org/
+w142867923|Evangel United Methodist Church|44.0528|-92.4560|methodist|2645 N Broadway Ave|Rochester|MN|55906|(507) 289-4817|https://www.evangelum.org/
+w143787502|Community Presbyterian Church|44.0807|-92.5190|presbyterian|3705 Fairway Pl NW|Rochester|MN|55901|(507) 280-9291|http://www.cpcrochester.org/
 w144057691|Christ Community Church|44.0790|-92.5287|nondenom|4400 55th Street NW|Rochester|MN|55901|(507) 282-5569|https://www.cccrochester.org/
-w144060585|Calvary Baptist Church|44.0844|-92.5127|baptist|5905 Silas Dent Road Northwest|Rochester|MN|55901
-w144061502|Mercy Hill Church|44.0920|-92.5168|nondenom||Rochester|MN
-w144176905|Midwest Bible Baptist Church|44.0866|-92.5076|baptist|5930 Bandel Road Northwest|Rochester|MN|55901
-w144179966|Hosanna Lutheran Church|44.0827|-92.5055|lutheran||Rochester|MN
-w145219040|Cornerstone Baptist Church|44.1931|-92.5941|baptist||Pine Island|MN
+w144060585|Calvary Baptist Church|44.0844|-92.5127|baptist|5905 Silas Dent Road Northwest|Rochester|MN|55901|(507) 289-6750|http://www.cbcroch.org/
+w144061502|Mercy Hill Church|44.0920|-92.5168|nondenom|6301 34th Ave NW|Rochester|MN|55901|(507) 282-7201|http://www.mercyhillrochester.org/
+w144176905|Midwest Bible Baptist Church|44.0866|-92.5076|baptist|5930 Bandel Road Northwest|Rochester|MN|55901|(507) 288-8866|http://www.midwestbiblebaptistchurch.org/
+w144179966|Hosanna Lutheran Church|44.0827|-92.5055|lutheran|2815 57th St NW|Rochester|MN|55901|(507) 285-0092|http://www.hosannalutheran.org/
+w145219040|Cornerstone Baptist Church|44.1931|-92.5941|baptist|857 Rolling View Ln SE|Pine Island|MN|55963|(507) 356-4306|https://www.cornerstonepi.org/connect
 w1466363965|ForGiven Church|44.9534|-92.0835||312 Main Street|Knapp|WI|54749||https://www.facebook.com/ForGivenChurchKnapp/
-w147006259|Saint Paul's Lutheran Church|44.2009|-92.6486|lutheran||Pine Island|MN
-w147006265|Pine Island United Methodist|44.2045|-92.6467|methodist||Pine Island|MN
+w147006259|Saint Paul's Lutheran Church|44.2009|-92.6486|lutheran|214 3rd St SW|Pine Island|MN|55963|(507) 356-8925|http://www.saintpaulpimn.org/
+w147006265|Pine Island United Methodist|44.2045|-92.6467|methodist|200 N Main St|Pine Island|MN|55963|(507) 356-4553|http://www.piumc.org/
 w147100510|Pine Island Assembly of God|44.1974|-92.6466|pentecostal||Pine Island|MN
-w147111741|GoodNews Evangelical Free Church|44.2048|-92.6466|||Pine Island|MN
-w147112673|Saint Michael's Catholic Church|44.1978|-92.6533|catholic||Pine Island|MN
+w147111741|GoodNews Evangelical Free Church|44.2048|-92.6466||208 Main St N|Pine Island|MN|55963|(507) 356-4834|http://www.goodnewsefc.org
+w147112673|Saint Michael's Catholic Church|44.1978|-92.6533|catholic|451 5th St SW|Pine Island|MN|55963|(507) 356-2822|https://www.corpuschristiafc.org
 w1473440782|Christ the Lord Lutheran Church|44.8199|-92.9049|lutheran|9998 90th Street South|Cottage Grove|MN|55016|(651) 459-7597|https://christthelord.net/|Su 07:45,10:00; Mo 18:30
 w1477329002|St. Bridget Catholic Church|44.9531|-92.1779|catholic|120 Depot Street|Wilson|WI|54027|(715) 796-2241||Mo 16:00, Th 16:00
 w148532104|Riverwood Community Church|44.5349|-92.9110|nondenom||Cannon Falls|MN
 w148780753|Saint Paul's Lutheran Church|44.5105|-92.9218|lutheran|30289 59th Avenue Way|Cannon Falls|MN|55009|(507) 263-7604|https://www.stpaulscannonfalls.com/
-w148789487|St Pius V Church|44.5053|-92.9064|catholic||Cannon Falls|MN
-w148789492|First English Lutheran Church|44.5035|-92.9081|lutheran||Cannon Falls|MN
-w148897693|First Baptist Church|44.5102|-92.8999|baptist||Cannon Falls|MN
+w148789487|St Pius V Church|44.5053|-92.9064|catholic|410 Colvill St W|Cannon Falls|MN|55009|(507) 263-2578|http://stpiusvcf.org/
+w148789492|First English Lutheran Church|44.5035|-92.9081|lutheran|511 W Belle St|Cannon Falls|MN|55009|(507) 263-3042|http://www.firstenglishchurch.com/
+w148897693|First Baptist Church|44.5102|-92.8999|baptist|401 Bridge St N|Cannon Falls|MN|55009|(507) 263-3343|http://cannonvalley.church
 w148907010|Church of Christ|44.5155|-92.9060|churchofchrist||Cannon Falls|MN
 w148911070|Church of the Redeemer|44.5077|-92.9039|episcopal||Cannon Falls|MN
-w149070378|Saint Ansgars Lutheran Church|44.5112|-92.8827|lutheran||Cannon Falls|MN
-w149274772|Wangen Prairie Lutheran Church|44.4529|-92.9546|lutheran||Cannon Falls|MN
-w149285303|Our Saviour's Evangelical Lutheran|44.5084|-92.8802|lutheran||Cannon Falls|MN|||https://www.oursavioursluth.org/
-w149289601|Christ United Methodist Church|44.5224|-92.9581|methodist||Cannon Falls|MN
-w152768830|Highpoint Church|44.0410|-92.5334|nondenom|4545 North Frontage Road NW (Hwy 14 W)|Rochester|MN|55901||https://www.highpointchurch.com/|Su 09:00; Su 11:00
-w1539840526|Zion Lutheran Church|44.9559|-92.2918|lutheran|221 Lockwood Street|Woodville|WI|||https://www.zionwoodville.org/
-w1540118597|Knapp United Methodist|44.9539|-92.0815|methodist|203 Main Street|Knapp|WI|54749||https://www.wisconsinumc.org/our-churches/2936441
-w156759706|Calvary Evangelical Free Church|44.0807|-92.4978|other|5500 25th Avenue Northwest|Rochester|MN|55901
-w1570428364|United Methodist Church|44.6371|-92.0316|methodist|6313 North Prescott Street|Arkansaw|WI|54721||https://umc-mod.com/|Su 10:10
-w1570428379|Arkansaw Community of Christ|44.6392|-92.0284|||Durand|WI
-w157052229|Oasis Church|44.0630|-92.4895|nondenom|1815 38th Street Northwest|Rochester|MN|55901
-w157351627|Christ the King Catholic Church|44.0320|-92.6489|catholic|202 4th Street Northwest|Byron|MN|55920
-w157353638|Christ Lutheran Church|44.0295|-92.6495|lutheran|201 Frontage Road Northwest|Byron|MN|55920
+w149070378|Saint Ansgars Lutheran Church|44.5112|-92.8827|lutheran|7459 MN-19|Cannon Falls|MN|55009|(507) 263-3645|http://www.stansgars.org/
+w149274772|Wangen Prairie Lutheran Church|44.4529|-92.9546|lutheran|34289 County 24 Blvd|Cannon Falls|MN|55009|(507) 298-7719|http://wangenprairie.org/
+w149285303|Our Saviour's Evangelical Lutheran|44.5084|-92.8802|lutheran|30370 County 24 Blvd|Cannon Falls|MN|55009|(507) 263-3835|https://www.oursavioursluth.org/
+w149289601|Christ United Methodist Church|44.5224|-92.9581|methodist|29470 Gaylord Ave|Cannon Falls|MN|55009|(507) 757-8043|https://christunitedmethodist.org/
+w152768830|Highpoint Church|44.0410|-92.5334|nondenom|4545 North Frontage Road NW (Hwy 14 W)|Rochester|MN|55901|(507) 289-7575|https://www.highpointchurch.com/|Su 09:00; Su 11:00
+w1539840526|Zion Lutheran Church|44.9559|-92.2918|lutheran|221 Lockwood Street|Woodville|WI|54028|(715) 698-2707|https://www.zionwoodville.org/
+w1540118597|Knapp United Methodist|44.9539|-92.0815|methodist|203 Main Street|Knapp|WI|54749|(715) 665-2535|https://www.wisconsinumc.org/our-churches/2936441
+w156759706|Calvary Evangelical Free Church|44.0807|-92.4978|other|5500 25th Avenue Northwest|Rochester|MN|55901|(507) 282-4612|https://www.calvaryefree.church/
+w1570428364|United Methodist Church|44.6371|-92.0316|methodist|6313 North Prescott Street|Arkansaw|WI|54721|(715) 672-5611|https://umc-mod.com/|Su 10:10
+w1570428379|Arkansaw Community of Christ|44.6392|-92.0284||n6378 County Rd D|Durand|WI|54721|(715) 285-5803|https://www.cofchrist.org/basic-beliefs
+w157052229|Oasis Church|44.0630|-92.4895|nondenom|1815 38th Street Northwest|Rochester|MN|55901|(507) 289-8596|https://www.youtube.com/@oasischurchrochestermn2057
+w157351627|Christ the King Catholic Church|44.0320|-92.6489|catholic|202 4th Street Northwest|Byron|MN|55920|(507) 775-6455|http://www.christthekingcatholicchurch.org
+w157353638|Christ Lutheran Church|44.0295|-92.6495|lutheran|201 Frontage Road Northwest|Byron|MN|55920|(507) 775-6646|http://www.clcbyron.org/
 w1584598155|Saint Matthews Lutheran Church|44.8727|-92.1967|lutheran|3006 State Highway 29|Spring Valley|WI|54767
-w159445794|The Grove United Methodist Church|44.9192|-92.9552|methodist|7465 Steepleview Road|Woodbury|MN|55125
+w159445794|The Grove United Methodist Church|44.9192|-92.9552|methodist|7465 Steepleview Road|Woodbury|MN|55125|(651) 738-0305|http://www.thegrovemn.church/
 w159761749|Word of Grace Foursquare Church|44.0336|-92.4542|pentecostal|937 7th Avenue Northeast|Rochester|MN|55906
-w1597980255|Village Church of Baldwin|44.9594|-92.3720|||Baldwin|WI
-w159932493|Mount Olive Lutheran Church|44.0542|-92.4883|lutheran|2830 18th Avenue Northwest|Rochester|MN|55901
-w159936337|Lighthouse Family Church|44.0504|-92.4812|pentecostal|1225 Elton Hills Drive Northwest|Rochester|MN|55901||https://www.lighthousefamilychurch.org/
-w160067425|People of Hope Church|44.0211|-92.5204|lutheran|3703 Country Club Road West|Rochester|MN|55902
+w1597980255|Village Church of Baldwin|44.9594|-92.3720||1650 8th Ave|Baldwin|WI|54002|(715) 705-2278|http://www.thevillagechurchbaldwin.com/
+w159932493|Mount Olive Lutheran Church|44.0542|-92.4883|lutheran|2830 18th Avenue Northwest|Rochester|MN|55901|(507) 288-1580|http://molive.org/
+w159936337|Lighthouse Family Church|44.0504|-92.4812|pentecostal|1225 Elton Hills Drive Northwest|Rochester|MN|55901|(507) 288-2591|https://www.lighthousefamilychurch.org/
+w160067425|People of Hope Church|44.0211|-92.5204|lutheran|3703 Country Club Road West|Rochester|MN|55902|(507) 280-9766|https://www.peopleofhope.com
 w160073115|Saints Kosmas & Damianos Orthodox Church|44.0238|-92.4729|orthodox|703 West Center Street|Rochester|MN|55902|(507) 282-1529|https://www.rochesterorthodoxchurch.org/|Su 09:45
 w160074602|Co-Cathedral of Saint John the Evangelist|44.0232|-92.4686|catholic|11 4th Avenue Southwest|Rochester|MN|55902|(507) 288-7372|https://www.sj.org
 w160607283|Christ United Methodist Church|44.0188|-92.4693|methodist|400 5th Avenue SW|Rochester|MN|55902|(507) 289-4019|https://cumethodist.com/
-w161281744|Gloria Dei Lutheran Church|44.0350|-92.4796|lutheran|1212 12th Avenue Northwest|Rochester|MN|55901
-w161281765|Church of St. Pius X|44.0358|-92.4809|catholic|1315 12th Avenue Northwest|Rochester|MN|55901||https://www.piusx.org/
+w161281744|Gloria Dei Lutheran Church|44.0350|-92.4796|lutheran|1212 12th Avenue Northwest|Rochester|MN|55901|(507) 289-1841|http://www.gloria-dei.com/
+w161281765|Church of St. Pius X|44.0358|-92.4809|catholic|1315 12th Avenue Northwest|Rochester|MN|55901|(507) 288-8238|https://www.piusx.org/
 w161405780|Bethany Church|44.0430|-92.4933|methodist|1835 19th Avenue Northwest|Rochester|MN|55901||http://www.bethanyum.com/home.htm
-w161405782|St Luke's Episcopal Church|44.0453|-92.4928|episcopal|1884 22nd Street Northwest|Rochester|MN|55901||https://stlukesepiscopal.org/
+w161405782|St Luke's Episcopal Church|44.0453|-92.4928|episcopal|1884 22nd Street Northwest|Rochester|MN|55901|(507) 288-2469|https://stlukesepiscopal.org/
 w161408729|True Life Church|44.0462|-92.4966|lutheran|2204 22nd Street Northwest|Rochester|MN|55901||https://www.trueliferochester.org/
 w161840398|Living Hope Church|44.0429|-92.5132||3342 19th Street Northwest|Rochester|MN|55901|(507) 722-1198|https://discoverlivinghope.com|Su 10:00|w
-w161935564|Destiny Church|44.0575|-92.5208|nondenom|3240 40th Avenue NW|Rochester|MN|55901
+w161935564|Destiny Church|44.0575|-92.5208|nondenom|3240 40th Avenue NW|Rochester|MN|55901|(507) 281-3536|http://www.destinyrochester.com/
 w163428366|Berean Community Church|44.0569|-92.5329|other|Kenosha Drive Northwest|Rochester|MN|55901
-w163510331|Echo Church|44.0456|-92.5238|nondenom|2171 Superior Drive NW|Rochester|MN|55901
-w165479237|Hope Summit Christian Church|44.0049|-92.4558|nondenom|1315 6th Avenue Southeast|Rochester|MN|55904||https://www.hopesummitchurch.com/
+w163510331|Echo Church|44.0456|-92.5238|nondenom|2171 Superior Drive NW|Rochester|MN|55901|(507) 208-1980|http://www.WeAreTheEcho.church/
+w165479237|Hope Summit Christian Church|44.0049|-92.4558|nondenom|1315 6th Avenue Southeast|Rochester|MN|55904|(507) 288-3293|https://www.hopesummitchurch.com/
 w166316762|United Methodist|44.9708|-92.7400|methodist|1401 Laurel Avenue|Hudson|WI|54016|(715) 386-3921|http://umchudson.org/|Su 08:30, 10:30|w
-w166631991|Holy Family Catholic Church|44.0468|-92.7468|catholic|Mantorville Avenue North|Kasson|MN
-w168176316|Vang Lutheran Church|44.3704|-92.9994|lutheran||Dennison|MN|||||w
+w166631991|Holy Family Catholic Church|44.0468|-92.7468|catholic|Mantorville Avenue North|Kasson|MN|55944|(507) 634-7520|http://holyfamilykasson.org
+w168176316|Vang Lutheran Church|44.3704|-92.9994|lutheran|2060 County 49 Blvd|Dennison|MN|55018|(507) 645-6042|http://dennisonvang.org/||w
 w176801719|St. Patrick Catholic Church|44.9771|-92.7358|catholic|1500 Vine Street|Hudson|WI|54016|(715) 381-5120|https://www.stpatrickofhudson.org/|Sa 17:00; Su 08:30,10:30; Jun-Aug Su 08:30,10:30,19:00|w
-w193417112|Trinity Lutheran Church|44.0208|-92.4709|lutheran||Rochester|MN
+w193417112|Trinity Lutheran Church|44.0208|-92.4709|lutheran|222 6th Ave SW|Rochester|MN|55902|(507) 289-1531|http://www.trinitylutheranchurch.org/
 w198997847|Aspelund Emmanuel Lutheran Church|44.3276|-92.8715|lutheran||Wanamingo|MN
-w203046243|Our Savior's Lutheran Church|44.0451|-92.4329|lutheran|Viola Road Northeast|Rochester|MN|55906
-w203194395|All Saints Lutheran Church|44.8322|-92.9696|lutheran||Cottage Grove|MN
+w203046243|Our Savior's Lutheran Church|44.0451|-92.4329|lutheran|Viola Road Northeast|Rochester|MN|55906|(507) 289-3021|http://www.rochesteroslc.org/
+w203194395|All Saints Lutheran Church|44.8322|-92.9696|lutheran|8100 Belden Blvd|Cottage Grove|MN|55016|(651) 459-1117|http://www.allsaintscg.org/
 w230521890|Red Wing Seventh-day Adventist Church|44.5682|-92.6216|adventist|4562 Highway 61 North|Red Wing|MN|55066|(507) 384-9075
-w235764469|Hope Lutheran Church|44.7032|-92.8322|lutheran|16898 Michael Avenue|Hastings|MN|55033
+w235764469|Hope Lutheran Church|44.7032|-92.8322|lutheran|16898 Michael Avenue|Hastings|MN|55033|(651) 480-2273|http://hopeofhastings.com/
 w235764471|Rivertown Church|44.6814|-92.8031|||Prescott|MN
-w244124797|First Baptist Church of River Falls|44.8505|-92.6081|baptist||River Falls|WI
+w244124797|First Baptist Church of River Falls|44.8505|-92.6081|baptist|814 S Wasson Ln|River Falls|WI|54022|(715) 425-5220|http://www.fbcrf.org/
 w249460415|Bethel Lutheran Church - Highlands Campus|44.9666|-92.7018|lutheran|504 Frontage Road|Hudson|WI|54016|(715) 381-8254|https://bethelhudson.org/|Sa 17:00; Su 09:30, 11:00
-w259490168|First Presbyterian Church|44.0201|-92.4705|presbyterian|512 3rd Street SW|Rochester|MN|55902
-w259493228|Zumbro Lutheran Church|44.0164|-92.4669|lutheran||Rochester|MN
-w259646091|Calvary Episcopal Church|44.0220|-92.4678|episcopal||Rochester|MN
-w261276110|Hilltop Fellowship Church|44.2296|-92.2710|nondenom||Millville|MN|||||w
-w261626694|Redeemer Lutheran Church|44.0131|-92.4542|lutheran||Rochester|MN
+w259490168|First Presbyterian Church|44.0201|-92.4705|presbyterian|512 3rd Street SW|Rochester|MN|55902|(507) 282-1618|https://fpcrochester.org
+w259493228|Zumbro Lutheran Church|44.0164|-92.4669|lutheran|624 3rd Ave SW|Rochester|MN|55902|(507) 288-2649|http://www.zumbrolutheran.org/
+w259646091|Calvary Episcopal Church|44.0220|-92.4678|episcopal|111 3rd Ave SW|Rochester|MN|55902|(507) 282-9429|http://www.calvary-rochester.org/
+w261276110|Hilltop Fellowship Church|44.2296|-92.2710|nondenom|58451 Wabasha County Rd 2|Millville|MN|55957|(507) 798-2421|||w
+w261626694|Redeemer Lutheran Church|44.0131|-92.4542|lutheran|869 7th Ave SE|Rochester|MN|55904|(507) 289-5147|http://www.redeemer-rochester.com/
 w262480077|Tewanidoc Ethiopian Orthodox Church|44.0232|-92.4524|orthodox|804 East Center Street|Rochester|MN|55904
-w262482326|St Francis Catholic Church|44.0200|-92.4479|catholic||Rochester|MN
-w262595880|Calvary Chapel|44.0320|-92.4483|nondenom|814 11th Avenue NE|Rochester|MN|55906|(507) 254-9345
+w262482326|St Francis Catholic Church|44.0200|-92.4479|catholic|1114 3rd St SE|Rochester|MN|55904|(507) 288-7313|http://www.stfrancis-church.org/
+w262595880|Calvary Chapel|44.0320|-92.4483|nondenom|814 11th Avenue NE|Rochester|MN|55906|(507) 254-9345|https://www.youtube.com/@CCRochesterMN
 w264708616|Embrace St. Croix|44.9401|-92.7698|methodist|16600 7th Street South|Lakeland|MN|55043|(651) 436-8691|https://iamembrace.com/stcroix
 w276423471|Camp Galilee|44.7772|-92.9624||11975 Grey Cloud Trail South|Cottage Grove|MN
-w305630294|Living Vine Church|44.9772|-92.7551||309 Vine Street|Hudson|WI|||https://lvhudson.org/
-w313630109|Urland Lutheran Church|44.3990|-92.8929|lutheran|6940 County 9 Boulevard|Cannon Falls|MN|55009|(507) 263-5544
+w305630294|Living Vine Church|44.9772|-92.7551||309 Vine Street|Hudson|WI|54016|(715) 386-9589|https://lvhudson.org/
+w313630109|Urland Lutheran Church|44.3990|-92.8929|lutheran|6940 County 9 Boulevard|Cannon Falls|MN|55009|(507) 263-5544|http://www.urland.org/
 w314070070|Lands Lutheran Church|44.2929|-92.7004|lutheran|16640 Highway 60 Boulevard|Zumbrota|MN|55992|(507) 732-5482|https://www.landslutheran.org/
 w316453897|Bible Baptist Church|44.9967|-92.7581|baptist|545 Sixth Street North|Hudson|WI|54016|(715) 386-2362|https://biblebaptisthudson.com/|Su 10:30, 18:00
-w337178571|Ethiopian Evangelical Church in Minnesota|44.9967|-92.9574||7360 33th Street North|Oakdale|MN|55128||https://eecmn.org/
+w337178571|Ethiopian Evangelical Church in Minnesota|44.9967|-92.9574||7360 33th Street North|Oakdale|MN|55128|(651) 248-2649|https://eecmn.org/
 w340453188|Bethel Lutheran Church|44.9798|-92.7550|lutheran|920 Third Street|Hudson|WI|54016|(715) 386-8821|https://bethelhudson.org/|Su 08:00
-w351291688|Luther Memorial Lutheran Church|44.8545|-92.6218|lutheran|420 South 4th Street|River Falls|WI|54022
-w351291689|Newman Center Chapel|44.8545|-92.6210||425 East Cascade Avenue|River Falls|WI|54022
-w351294409|First United Methodist|44.8576|-92.6254|methodist||River Falls|WI
+w351291688|Luther Memorial Lutheran Church|44.8545|-92.6218|lutheran|420 South 4th Street|River Falls|WI|54022|(715) 425-2675|http://www.LMCRF.org/
+w351291689|Newman Center Chapel|44.8545|-92.6210|catholic|425 East Cascade Avenue|River Falls|WI|54022|(715) 425-7234
+w351294409|First United Methodist|44.8576|-92.6254|methodist|127 S 2nd St|River Falls|WI|54022|(715) 425-6233
 w353740075|First Presbyterian Church|44.9783|-92.7324|presbyterian|1901 Vine Street|Hudson|WI|54016|(715) 386-2851|https://www.fpchudson.net/|Su 09:30
 w356579969|St. Bridget Catholic Church|44.8631|-92.6212|catholic|211 East Division Street|River Falls|WI|54022|(715) 425-1870|https://www.saintbridgets.org/|Sa 17:00; Su 09:30, 11:00
 w357025624|Ezekiel Lutheran|44.8565|-92.6248|lutheran|202 South 2nd Street|River Falls|WI|54022|(715) 425-8294|https://www.ezekiellutheran.org/|Su 08:30, 10:45
-w361822043|Saint Francis of Assisi Catholic Church|44.9297|-92.7662|catholic|16770 13th Street South|Lake St. Croix Beach|MN|55043||https://stfrancislscbmn.org/
+w361822043|Saint Francis of Assisi Catholic Church|44.9297|-92.7662|catholic|16770 13th Street South|Lake St. Croix Beach|MN|55043|(651) 436-7817|https://stfrancislscbmn.org/
 w364839001|Trinity Presbyterian Church (PCA)|44.0491|-92.4180|presbyterian|2577 Schaeffer Lane Northeast|Rochester|MN|55906|(507) 282-6377|https://www.trinityrochester.org/
 w367646297|Immanuel Lutheran Church|44.1654|-92.3357|lutheran||Hammond|MN
-w367864766|Douglas United Methodist Church|44.1086|-92.5687|methodist|6507 75th Street NW|Oronoco|MN|55960|(507) 281-3526
+w367864766|Douglas United Methodist Church|44.1086|-92.5687|methodist|6507 75th Street NW|Oronoco|MN|55960|(507) 281-3526|http://www.douglasumcmn.com
 w369322780|First Covenant Church of River Falls|44.8743|-92.6208|other|1374 North Main Street|River Falls|WI|54022|(715) 425-2640|https://www.rfcov.org/|Su 09:30
 w381853081|Cornerstone Church|44.9810|-92.7538||1024 Fourth Street|Hudson|WI|54016|(715) 377-1400|https://cornerstonehudson.org/|Su 10:00, 18:00; We 19:30
-w381856250|Christ Center Assembly of God|44.9787|-92.7148|pentecostal|810 North View Drive|Hudson|WI||(715) 386-5441|https://christcenterhudson.com/|Su 10:00
-w381856253|St. Paul's Episcopal Church|44.9789|-92.7008|episcopal|502 County Highway UU|Hudson|WI|54016|(715) 386-2348||Su 08:00,10:30
+w381856250|Christ Center Assembly of God|44.9787|-92.7148|pentecostal|810 North View Drive|Hudson|WI|54016|(715) 386-5441|https://christcenterhudson.com/|Su 10:00
+w381856253|St. Paul's Episcopal Church|44.9789|-92.7008|episcopal|502 County Highway UU|Hudson|WI|54016|(715) 386-2348|https://episcopalchurchhudson.com/|Su 08:00,10:30
 w382141711|Emmanuel Lutheran Church|44.9783|-92.7294|lutheran|712 Grandview Drive|Hudson|WI|54016|(715) 386-9851|https://www.emmanuelhudson.org/|Su 09:00
 w395202002|Trinity Lutheran Church|44.9827|-92.7516|lutheran|1205 Sixth Street|Hudson|WI|54016|(715) 386-9313|https://www.trinityhudson.org/|Su 08:45,10:15; We 18:45
 w403759114|Trinity Family Center Church|44.9787|-92.6764|lutheran|614 Badlands Road|Hudson|WI|54016|(715) 381-1414|https://www.trinityhudson.org/|Su 09:00,10:30
-w448061289|Lutheran Church of Peace|44.9400|-92.9851|lutheran|47 Century Avenue South|Maplewood|MN|55119
-w451474226|Church of Saint Mary's|44.6032|-92.9355|catholic|8433 239th Street East|Hampton|MN|55031
-w451807338|St. Joseph Catholic Church|44.6011|-92.8135|catholic||Miesville|MN
+w448061289|Lutheran Church of Peace|44.9400|-92.9851|lutheran|47 Century Avenue South|Maplewood|MN|55119|(651) 739-7094|http://www.LCPeace.org/
+w451474226|Church of Saint Mary's|44.6032|-92.9355|catholic|8433 239th Street East|Hampton|MN|55031|(651) 437-9030|https://stmarys-newtrier.com/
+w451807338|St. Joseph Catholic Church|44.6011|-92.8135|catholic|23955 Nicolai Ave|Miesville|MN|55033|(651) 437-3526|http://www.stjosephmiesville.com/
 w451982926|Riverwood Community Church|44.5097|-92.9323|nondenom|5343 Highway 19 Boulevard|Cannon Falls|MN|55009|(507) 263-2304|http://riverwoodonline.org/
-w458693889|Journey Church|44.8515|-92.6116|pentecostal|605 Valley View Drive|River Falls|WI|54022||https://www.journeychurchrf.org/|Su 09:30|w
-w459677867|Cross Lutheran Church|44.9787|-92.5504|lutheran|1246 East Graham Street|Roberts|WI||(715) 749-3551|https://robertscrosslutheran.com/|Su 09:00; We 19:00
-w529093322|St. John Lutheran Church|44.9204|-92.8927|lutheran||Woodbury|MN|||https://stjohnwoodbury.org/
-w531864049|Our Saviour's Lutheran Church|44.7376|-92.8568|lutheran|400 9th Street West|Hastings|MN|55033
-w531866401|Resurrection United Methodist of Hastings|44.7310|-92.8595|methodist|615 15th Street West|Hastings|MN|55033
-w583268213|Eagle Brook Church|44.9364|-92.8812||11125 Eastview Road|Woodbury|MN|55129|||Sa 16:00, 18:00; Su 09:00, 11:00
+w458693889|Journey Church|44.8515|-92.6116|pentecostal|605 Valley View Drive|River Falls|WI|54022|(715) 425-6336|https://www.journeychurchrf.org/|Su 09:30|w
+w459677867|Cross Lutheran Church|44.9787|-92.5504|lutheran|1246 East Graham Street|Roberts|WI|54023|(715) 749-3551|https://robertscrosslutheran.com/|Su 09:00; We 19:00
+w529093322|St. John Lutheran Church|44.9204|-92.8927|lutheran|1975 St Johns Dr|Woodbury|MN|55129|(651) 436-6621|https://stjohnwoodbury.org/
+w531864049|Our Saviour's Lutheran Church|44.7376|-92.8568|lutheran|400 9th Street West|Hastings|MN|55033|(651) 437-9052|http://www.osel.org
+w531866401|Resurrection United Methodist of Hastings|44.7310|-92.8595|methodist|615 15th Street West|Hastings|MN|55033|(651) 437-4398|http://www.REZumc.org/
+w583268213|Eagle Brook Church|44.9364|-92.8812||11125 Eastview Road|Woodbury|MN|55129|(651) 429-9227|https://www.eaglebrookchurch.com/woodbury|Sa 16:00, 18:00; Su 09:00, 11:00
 w593156516|Faith Community Church|44.9755|-92.7201|baptist|777 Carmichael Road|Hudson|WI|54016|(715) 386-4070|https://www.fcchudson.com/|Su 09:00, 11:00
-w599157853|Valley View Assembly of God|44.4577|-92.2835|pentecostal||Lake City|MN
-w603184386|Gospel Lighthouse|44.8370|-92.9816|||Saint Paul Park|MN
-w603184391|Community United Church of Christ|44.8370|-92.9910|ucc||Saint Paul Park|MN
-w603184398|St Thomas Aquinas|44.8410|-92.9864|||Saint Paul Park|MN
+w599157853|Valley View Assembly of God|44.4577|-92.2835|pentecostal|305 W Grant St|Lake City|MN|55041|(651) 345-3432|https://www.vvaglc.org/
+w603184386|Gospel Lighthouse|44.8370|-92.9816|pentecostal|1145 Dayton Ave|Saint Paul Park|MN|55071|(651) 252-4142|https://the-gospel-lighthouse.hub.biz
+w603184391|Community United Church of Christ|44.8370|-92.9910|ucc|1145 Summit Ave|Saint Paul Park|MN|55071|(651) 459-2543|http://www.stpaulparkucc.org
+w603184398|St Thomas Aquinas|44.8410|-92.9864|catholic|920 Holley Ave #1|Saint Paul Park|MN|55071|(651) 459-2131|http://www.st-thomas-aquinas.com/
 w603184402|Summit Ave Church of Christ|44.8420|-92.9968|churchofchrist||Saint Paul Park|MN
 w603190114|Minnesota Pentacostal Assembly|44.8458|-92.9911|||Saint Paul Park|MN
-w603190145|Household of Faith Church|44.8387|-92.9767|||Cottage Grove|MN
+w603190145|Household of Faith Church|44.8387|-92.9767||1090 Chicago Ave|Cottage Grove|MN|55071|(651) 459-0505|https://www.hofchurchmn.com/
 w603207265|Christ Redeemer Church|44.8271|-92.9334||8500 Hillside Trail South|Cottage Grove|MN|55016|(651) 243-2729|https://www.christredeemermn.org/|Su 10:30|w
-w603207279|St Rita's Catholic Church|44.8342|-92.9321|catholic||Cottage Grove|MN
-w603436356|Crossroads Church Cottage Grove Campus|44.8343|-92.9250|||Cottage Grove|MN
-w603436359|Lighthouse Baptist Church|44.8330|-92.9062|baptist||Cottage Grove|MN
-w603509576|St Luke Lutheran Church|44.8476|-92.9501|lutheran||Cottage Grove|MN
-w607537315|Newport Lutheran Church|44.8708|-92.9976|lutheran|900 15th Street|Newport|MN|55055
-w607537316|Newport United Methodist Church|44.8729|-92.9935|methodist|1596 11th Avenue|Newport|MN|55055
-w607556025|Hope Community Church|44.8294|-92.9431|nondenom||Cottage Grove|MN
-w607556030|Alley Church|44.8197|-92.9380|lutheran|8944 Indahl Avenue South|Cottage Grove|MN|55016||https://thealley.church/home|Su 10:00
+w603207279|St Rita's Catholic Church|44.8342|-92.9321|catholic|8694 80th St S|Cottage Grove|MN|55016|(651) 459-4596|http://www.saintritas.org/
+w603436356|Crossroads Church Cottage Grove Campus|44.8343|-92.9250||7955 Ivystone Ave S|Cottage Grove|MN|55016
+w603436359|Lighthouse Baptist Church|44.8330|-92.9062|baptist|9979 80th St S|Cottage Grove|MN|55016|(612) 888-5935|https://lighthousebaptistmn.com/
+w603509576|St Luke Lutheran Church|44.8476|-92.9501|lutheran|7000 Hinton Ave S|Cottage Grove|MN|55016|(651) 459-1222|https://www.buzzsprout.com/2639708
+w607537315|Newport Lutheran Church|44.8708|-92.9976|lutheran|900 15th Street|Newport|MN|55055|(651) 459-2447|http://www.newportlutheran.com/
+w607537316|Newport United Methodist Church|44.8729|-92.9935|methodist|1596 11th Avenue|Newport|MN|55055|(651) 459-2747|http://newportumc.org/
+w607556025|Hope Community Church|44.8294|-92.9431|nondenom|8300 Hyde Ave S|Cottage Grove|MN|55016|(651) 459-6242|http://www.got-hope.org/
+w607556030|Alley Church|44.8197|-92.9380|lutheran|8944 Indahl Avenue South|Cottage Grove|MN|55016|(651) 459-2063|https://thealley.church/home|Su 10:00
 w626418376|Hope Church|44.9716|-92.9463|orthodox|7910 15th Street North|Lake Elmo|MN|55128|(651) 738-9652|https://hopechurchoakdale.com/
 w678013991|Sacred Heart of Jesus Catholic Church|44.8469|-92.2370|catholic||Spring Valley|WI
-w685029144|Saint Henry Catholic Church|44.6971|-92.0203|catholic|460 County Road D|Eau Galle|WI|54737
+w685029144|Saint Henry Catholic Church|44.6971|-92.0203|catholic|460 County Road D|Eau Galle|WI|54737|(715) 283-4448|http://www.gcatholic.org/churches/usa-07/31552.htm
 w697056832|First Congregational Church River Falls|44.8582|-92.6224|ucc|110 North 3rd Street|River Falls|WI|54022|(715) 425-2052|https://firstchurchrf.org/|Su 10:00
-w712511707|Word of Life Church|44.0190|-92.4463||400 13th Avenue Southeast|Rochester|MN|55904
+w712511707|Word of Life Church|44.0190|-92.4463|pentecostal|400 13th Avenue Southeast|Rochester|MN|55904|(507) 281-6379|http://www.wordofliferochester.com/
 w737164609|Our Lady of the Rosary Chapel (Latin)|44.0639|-92.3616|catholic|5820 Viola Road Northeast|Rochester|MN|55906||https://olr-chapel.org
 w738393728|St. Aloysius Church|44.0922|-92.0174|catholic||Elba|MN
-w763300741|Rochester Baptist Church|44.0277|-92.4484|baptist|420 11th Avenue NE|Rochester|MN|55906|(507) 287-9771
-w787317522|Discovery Community Church|44.8431|-92.9895|nondenom||Saint Paul Park|MN
-w787318866|Peaceful Grove United Methodist|44.8197|-92.9326|methodist||Cottage Grove|MN
-w825277124|Resurrection Lutheran Church|44.8899|-92.9049|lutheran|9925 Bailey Road|Woodbury|MN|55129||https://www.liveresurrection.org
-w844103865|First United Methodist Church|44.5632|-92.5344|methodist|403 West Avenue|Red Wing|MN
-w845496056|Bremen Evangelical Lutheran Church|44.2009|-92.3298|lutheran||Hammond|MN
-w885319202|Life Tabernacle|44.7385|-92.8522||719 Vermillion Street|Hastings|MN|55033||https://www.lifetabupc.com/
-w891694419|St. Ambrose Catholic Church|44.8893|-92.9016|catholic||Woodbury|MN
+w763300741|Rochester Baptist Church|44.0277|-92.4484|baptist|420 11th Avenue NE|Rochester|MN|55906|(507) 287-9771|http://rochestercommunitybaptist.com
+w787317522|Discovery Community Church|44.8431|-92.9895|nondenom|828 Portland Ave|Saint Paul Park|MN|55071|(651) 459-9328|http://www.TryDiscovery.org/
+w787318866|Peaceful Grove United Methodist|44.8197|-92.9326|methodist|8600 90th St S|Cottage Grove|MN|55016|(651) 738-0305|http://thegrovemn.church
+w825277124|Resurrection Lutheran Church|44.8899|-92.9049|lutheran|9925 Bailey Road|Woodbury|MN|55129|(651) 730-1000|https://www.liveresurrection.org
+w844103865|First United Methodist Church|44.5632|-92.5344|methodist|403 West Avenue|Red Wing|MN|55066|(651) 388-3262|http://rwumc.org/
+w845496056|Bremen Evangelical Lutheran Church|44.2009|-92.3298|lutheran|56468 330th Ave|Hammond|MN|55957|(507) 876-2746
+w885319202|Life Tabernacle|44.7385|-92.8522||719 Vermillion Street|Hastings|MN|55033|(651) 212-2021|https://www.lifetabupc.com/
+w891694419|St. Ambrose Catholic Church|44.8893|-92.9016|catholic|4125 Woodbury Dr|Woodbury|MN|55129|(651) 768-3030|http://www.saintambroseofwoodbury.org
 w895120874|Five Oaks Church|44.8845|-92.9460||4416 Radio Drive|Woodbury|MN|55129|(651) 459-7485|https://www.fiveoaks.church/
 w895123123|Crossroads Church Woodbury|44.8631|-92.9057||5900 Woodbury Drive|Woodbury|MN|55129|(651) 294-7700|https://crossroadschurch.cc
-w895280505|Woodbury Lutheran Church|44.9239|-92.9566|lutheran||Woodbury|MN
-w895280506|Christ Episcopal Church|44.9227|-92.9584|episcopal||Woodbury|MN
-w916733276|New Life Church of Woodbury|44.8939|-92.9714||6758 Bailey Road|Woodbury|MN|55125
-w947997452|Woodbury Baptist Church|44.9302|-92.9712|baptist||Woodbury|MN
-w957241646|St John the Baptist Catholic Church|44.6739|-92.9671|catholic|106 Main Street West|Vermillion|MN|55085
+w895280505|Woodbury Lutheran Church|44.9239|-92.9566|lutheran|7380 Afton Rd|Woodbury|MN|55125|(651) 739-5144|http://www.woodburylutheran.org/ministries/outreach/celebraterecovery
+w895280506|Christ Episcopal Church|44.9227|-92.9584|episcopal|7305 Afton Rd|Woodbury|MN|55125|(651) 735-8790|http://www.christchurch-woodbury.org
+w916733276|New Life Church of Woodbury|44.8939|-92.9714||6758 Bailey Road|Woodbury|MN|55125|(651) 459-0444|http://www.nlcwoodbury.org/
+w947997452|Woodbury Baptist Church|44.9302|-92.9712|baptist|6695 Upper Afton Rd|Woodbury|MN|55125|(651) 738-7700|https://www.woodburybaptist.org/
+w957241646|St John the Baptist Catholic Church|44.6739|-92.9671|catholic|106 Main Street West|Vermillion|MN|55085|(651) 437-9030|http://www.stjohns-vermillion.com/
 w984802122|Faith Community Church|44.1569|-92.8987|nondenom|305 State Street North|West Concord|MN|55985|(507) 527-2245|https://www.fccwc.org/
 w984987084|Trinity Lutheran Church|44.1514|-92.9042|lutheran|301 Highland Street|West Concord|MN|55985|(507) 527-2778|https://trinitychurchwc.net/
 w984987085|First Baptist Church|44.1495|-92.9005|baptist|225 Arnold Street|West Concord|MN|55985|(507) 527-2244
 w984987087|West Concord Catholic Church|44.1473|-92.9011|catholic|720 1st Street West|West Concord|MN|55985|(507) 527-2384
-w987591701|Hegre Lutheran Church|44.1974|-92.9255|lutheran|51939 State Highway 56|Kenyon|MN|55946|(507) 527-2353
+w987591701|Hegre Lutheran Church|44.1974|-92.9255|lutheran|51939 State Highway 56|Kenyon|MN|55946|(507) 527-2353|http://www.lutheransonline.com/hegrelutheran
 w993183015|Zwingle United Church of Christ|44.1638|-92.7764|ucc|23148 County Road 24|West Concord|MN|55985|(507) 356-4340|https://sites.google.com/view/zwingliucc/home

@@ -1,39 +1,70 @@
-n11060496451|Little Shasta Church|41.7111|-122.3898|||Montague|CA||||Su 10:30-11:00
-n14517818829|St Barnabas Episcopal Church|41.3206|-122.3282|episcopal|701 Lassen Lane|Mount Shasta|CA|96067||https://www.sbecms.org/|Su 10:00
+n11060496451|Little Shasta Church|41.7111|-122.3898|||Montague|CA|96064|(530) 459-3833||Su 10:30-11:00
+n14517818829|St Barnabas Episcopal Church|41.3206|-122.3282|episcopal|701 Lassen Lane|Mount Shasta|CA|96067|(530) 926-5326|https://www.sbecms.org/|Su 10:00
 n2634690778|Christian Life Center|41.2224|-122.2778|||Dunsmuir|CA
-n3297733761|Mount Shasta Methodist Church|41.3136|-122.3173|methodist||Mount Shasta|CA
+n3297733761|Mount Shasta Methodist Church|41.3136|-122.3173|methodist|520-A N Mt Shasta Blvd|Mount Shasta|CA|96067|(530) 926-2700
 n358809284|Berean Fundamental Church|41.7385|-122.6550|||Yreka|CA
-n358809286|Bethel Assembly of God Church|41.7321|-122.6564|pentecostal||Yreka|CA
-n358809288|Church of Christ|41.7371|-122.6397|churchofchrist||Yreka|CA
-n358809292|Church of the Nazarene|41.7240|-122.6439|nazarene||Yreka|CA
-n358809301|Faith Center Foursquare Church|41.7355|-122.6485|pentecostal||Yreka|CA
-n358809302|First Baptist Church|41.7338|-122.6372|baptist||Yreka|CA
+n358809286|Bethel Assembly of God Church|41.7321|-122.6564|pentecostal|1115 Lane St|Yreka|CA|96097|(530) 842-3690|http://www.ag.org
+n358809288|Church of Christ|41.7371|-122.6397|churchofchrist|623 W Lennox St|Yreka|CA|96097|(530) 598-0392|http://sjcoc.com/
+n358809292|Church of the Nazarene|41.7240|-122.6439|nazarene|415 Evergreen Ln|Yreka|CA|96097|(530) 842-2689|http://YNAZ.com/
+n358809301|Faith Center Foursquare Church|41.7355|-122.6485|pentecostal|900 North St|Yreka|CA|96097|(530) 842-5433
+n358809302|First Baptist Church|41.7338|-122.6372|baptist|230 N Oregon St|Yreka|CA|96097|(530) 598-8442|http://Countrybaptistyreka.com/
 n358809304|First Church of Christ Scientist|41.7316|-122.6388|||Yreka|CA
 n358809307|First Southern Baptist Church|41.7240|-122.6420|baptist||Yreka|CA
-n358809322|Mount Zion Lutheran Church|41.7393|-122.6414|lutheran||Yreka|CA
+n358809322|Mount Zion Lutheran Church|41.7393|-122.6414|lutheran|825 Knapp St|Yreka|CA|96097|(530) 842-3915|http://www.mtzionyreka.org/
 n358821336|Calvary Chapel|41.4279|-122.3845|nondenom||Weed|CA
 n358821337|Church of Christ|41.2979|-122.3045|churchofchrist||Mount Shasta|CA
 n358821342|Church of the Nazarene|41.3179|-122.3400|nazarene||Mount Shasta|CA
-n358821876|First Baptist Church|41.2518|-122.1353|baptist||McCloud|CA
-n4819544893|Yreka United Methodist Church|41.7375|-122.6442|methodist||Yreka|CA
+n358821876|First Baptist Church|41.2518|-122.1353|baptist|121 Water St|McCloud|CA|96057|(530) 964-2660
+n4819544893|Yreka United Methodist Church|41.7375|-122.6442|methodist|502 N Fairchild St|Yreka|CA|96097|(530) 842-4291
 n5096595675|Mountain Christian Fellowship|41.4743|-122.3525|||Weed|CA
 n5591644436|Horse Creek Community Church|41.8238|-122.9915|nondenom|28836 CA 96|Horse Creek|CA
+o110445228335396|Coffee Creek Community Church|41.0854|-122.7134|nondenom|4770 HC 2|Trinity Center|CA|96091|(530) 266-3880|http://coffeecreekcampground.com
+o114126821842875|Evangelical Free Church Of Mt Shasta|41.2970|-122.3238||1030 W A Barr Rd|Mount Shasta|CA|96067|(530) 926-2700|http://www.snowcrest.net/efc
+o12177118983912|Reformation Church|41.7250|-122.5202||711 E Webb St|Montague|CA|96064|(530) 459-3664|http://www.reformationchurch.com
+o130103879993230|Weed Church Of Christ|41.4493|-122.3613|churchofchrist|19104 1st Ave|Weed|CA|96094|(530) 938-3119|http://www.weedchurchofchrist.net
+o14393708999157|McCloud Presbyterian Church|41.2558|-122.1383|presbyterian|428 California Ave|McCloud|CA|96057|(530) 964-2381
+o144640116931166|The Gathering Yreka|41.7323|-122.6561||1115 Lane St|Yreka|CA|96097|(530) 435-7640|http://tgyreka.com/
+o175763071126155|Seventh-day Adventist Church|41.2904|-122.2920|adventist|12 CA-89|Mt Shasta|CA|96067|(530) 926-2803|https://mountshastaca.adventistchurch.org/
+o180197327907564|Big Springs Community Church|41.6237|-122.4059|nondenom|7220 County Highway A12|Montague|CA|96064|(530) 598-7584|https://www.bigspringsurc.com
+o191145923984975|Reformed BPC|41.4749|-122.3547||20510 Big Springs Rd Ste a|Weed|CA|96094|(208) 290-7936
+o192755551931762|Grenada Community Berean Church|41.6429|-122.5244||512 6th St|Grenada|CA|96038|(530) 436-2529|http://grenadaberean.org/
+o19521888395090|Mt Shasta Baptist Church|41.4362|-122.3877|baptist|1245 Church Ave|Weed|CA|96094|(530) 938-2512|http://www.abc-usa.org
+o198645173630258|First Baptist Church|41.3192|-122.3322|baptist|812 Lassen Ln|Mt Shasta|CA|96067|(530) 926-5095|http://www.fbcmountshasta.com/
+o202645345892882|Lake Shastina Community Bible Church|41.4936|-122.3669|nondenom|5826 Jackson Ranch Rd|Weed|CA|96094|(530) 938-2525|http://www.lscbc.org
+o206808091418860|Weed Berean Church|41.4461|-122.3703||2515 US-97|Weed|CA|96094|(530) 938-2860
+o207047561520158|Calvary Of The Siskiyous|41.6992|-122.6393||2138 Fairlane Rd|Yreka|CA|96097|(530) 842-4267|https://www.calvaryofthesiskiyous.com/
+o217274699345615|CrossPoint Community Church Yreka|41.7240|-122.6418|nondenom|921 S Oregon St|Yreka|CA|96097|(530) 842-1158|http://crosspointyreka.com/
+o239596234348944|Yreka Christian Fellowship|41.7001|-122.6405||2101 Fairlane Rd|Yreka|CA|96097|(530) 842-2091|http://www.ycfonline.com/
+o243395794844740|The Gathering|41.3187|-122.3059||534 Everitt Memorial Hwy|Mt Shasta|CA|96067|(530) 925-9831|http://www.tgshasta.org/
+o245088720446198|Shasta Valley Christian Fellowship|41.7278|-122.5310||211 S 13th St|Montague|CA|96064|(530) 459-0400
+o26271293889825|Berean Fundamental Church|41.4124|-122.3826||750 S Weed Blvd|Weed|CA|96094|(530) 938-2860
+o266340708423005|Mountain Christian Fellowship|41.2884|-122.3037||2324 S Mt Shasta Blvd|Mt Shasta|CA|96067|(530) 926-6755|http://mcfshasta.com/
+o270756200143727|Hornbrook Community Bible Church|41.9089|-122.5601|nondenom|430 Henley Hornbrook Rd|Hornbrook|CA|96044|(530) 475-0236|http://hornbrookcommunitybiblechurch.com
+o30186691625742|Wayside Cogic|41.4352|-122.3874|pentecostal|1147 Church Ave|Weed|CA|96094|(530) 938-1731
+o45128547679071|Ministerios Ebenezer Iglesia De Cristo Promesa De Dios|41.7200|-122.6401||1217 S Main St|Yreka|CA|96097|(530) 408-8423||||es
+o45956518989595|I Am Temple|41.3125|-122.2959||1137 McCloud Ave|Mt Shasta|CA|96067|(530) 918-9182|http://www.saintgermainfoundation.com
+o69094392371625|Siskiyou Christian Fellowship|41.7382|-122.6551||203 Wetzel Way|Yreka|CA|96097|(530) 435-8133
+o70705006183360|Reformed BPC|41.6237|-122.4060|||Montague|CA||(208) 290-7936
+o74565519397746|Lemurian Vortex|41.3193|-122.3184||822 N Mt Shasta Blvd|Mt Shasta|CA|96067|(408) 667-7443
+o82810655235500|Dolphin Star Temple - Pleiadian Lightwork|41.3171|-122.3170||109 E Ivy St|Mt Shasta|CA|96067|(530) 926-1122|http://www.dolphinstartemple.org/
+o94243313132801|Christ Lutheran Church-Lcms|41.3204|-122.3332|lutheran|1124 Pine Grove Dr|Mount Shasta|CA|96067|(530) 926-6395|http://www.lcms.org
+o94785601801244|Fort Jones Community Church|41.6213|-122.8306|nondenom|13007 CA-3|Fort Jones|CA|96032|(530) 468-2201|http://www.fjchurch.org
 w1122186001|Church of Christ|41.2315|-122.2715|churchofchrist|4101 Hope Lane|Dunsmuir|CA
 w1430498973|Charity Mission|41.6038|-122.9765|||Fort Jones|CA
 w1436247150|Callahan Community Church|41.3084|-122.8010|nondenom||Etna|CA
 w1479155089|Seventh-day Adventist Church|41.5310|-122.9075|adventist|5235 N State Highway 3|Etna|CA|96027|(530) 467-3984|https://adventistchurch.org
-w1510443064|Scott Valley Berean Church|41.4548|-122.8977|other||Etna|CA|||||w
+w1510443064|Scott Valley Berean Church|41.4548|-122.8977|other|134 Church St|Etna|CA|96027|(530) 467-3715|https://www.scottvalleyberean.org/||w
 w1523242136|Saint Marks Episcopal Church|41.7308|-122.6380|episcopal||Yreka|CA
-w1537348169|Assembly of God Church of Dunsmuir|41.2223|-122.2767|pentecostal|4304 Stagecoach Road|Dunsmuir|CA|96025
+w1537348169|Assembly of God Church of Dunsmuir|41.2223|-122.2767|pentecostal|4304 Stagecoach Road|Dunsmuir|CA|96025|(530) 235-0139|http://www.ag.org
 w1541157391|Immaculate Conception Catholic Church|41.7617|-122.6239|catholic|1508 Hawkinsville Humbug Road|Hawkinsville|CA|96097|(530) 842-4874
 w1544684808|Saint Joseph Catholic Church|41.2562|-122.1386|catholic|213 West Colombero Drive|McCloud|CA|96057|(530) 926-4477|https://www.stanthonymtshasta.com/
 w1544687033|Saint Joseph Catholic Church|41.7301|-122.6379|catholic|312 4th Street|Yreka|CA|96097|(530) 842-4874|https://hwy3catholic.org/
-w1567484038|Grace Community Presbyterian Church|41.4311|-122.3787|presbyterian|1090 North Davis Avenue|Weed|CA|96094||https://www.gracecpc.org/
-w1596546260|Hope Community Church|41.3193|-122.3362|nondenom|974 Lassen Lane|Mount Shasta|CA|96067||https://hopeemcca.com/|Su 10:30
-w489744131|Yreka Adventist Christian School|41.7166|-122.6453|adventist|346 Payne Lane|Yreka|CA|96097||https://www.yacschool.com/
+w1567484038|Grace Community Presbyterian Church|41.4311|-122.3787|presbyterian|1090 North Davis Avenue|Weed|CA|96094|(530) 938-4571|https://www.gracecpc.org/
+w1596546260|Hope Community Church|41.3193|-122.3362|nondenom|974 Lassen Lane|Mount Shasta|CA|96067|(530) 926-2847|https://hopeemcca.com/|Su 10:30
+w489744131|Yreka Adventist Christian School|41.7166|-122.6453|adventist|346 Payne Lane|Yreka|CA|96097|(530) 842-4536|https://www.yacschool.com/
 w755325943|Cascade Community Church|41.2086|-122.2731|nondenom|5962 Dunsmuir Avenue|Dunsmuir|CA|96025|(530) 235-2527|https://dunsmuircascade.com/
 w759060929|Saint John the Evangelist Catholic Church|41.2124|-122.2725|catholic|5603 Shasta Avenue|Dunsmuir|CA|96025|(530) 926-4477|https://www.scd.org/parish/st-john-evangelist-parish-dunsmuir|Su 11:00-12:30; Fr 09:00-22:30
-w759287661|Etna United Methodist Church|41.4565|-122.8953|methodist||Etna|CA
+w759287661|Etna United Methodist Church|41.4565|-122.8953|methodist|137 Diggles St|Etna|CA|96027|(530) 467-3612
 w759288511|Saint Mary Catholic Church|41.4596|-122.8981|catholic|387 Center Street|Etna|CA|96027|(530) 842-4874
 w759292378|Saint Anthony Catholic Church|41.3135|-122.3165|catholic|507 Pine Street|Mount Shasta|CA|96067|(530) 926-4477|http://www.stanthonymtshasta.com
 w802240749|Sacred Heart Catholic Church|41.6049|-122.8427|catholic|11630 Main Street|Fort Jones|CA|96032|(530) 842-4874|https://hwy3catholic.org/

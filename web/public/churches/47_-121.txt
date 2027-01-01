@@ -1,78 +1,142 @@
-n12437680198|Awaken Wenatchee|47.4323|-120.3134|||Wenatchee|WA
+n12437680198|Awaken Wenatchee|47.4323|-120.3134||2 Fifth St|Wenatchee|WA|98801|(509) 669-0551|http://awakenwenatchee.com
 n13176078292|Good Samaritan Ministries|47.4177|-120.2940|||East Wenatchee|WA
-n13958751634|Lighthouse Christian Ministry|47.4196|-120.3061|||Wenatchee|WA
+n13958751634|Lighthouse Christian Ministry|47.4196|-120.3061||526 S Wenatchee Ave|Wenatchee|WA|98801|(509) 888-4864|http://wenatcheelighthouse.org/
 n6466943088|God's World Exploration Station|47.5153|-120.6291|||Leavenworth|WA
-n8692726017|Chi Alpha CWU|47.0027|-120.5437|||Ellensburg|WA
+n8692726017|Chi Alpha CWU|47.0027|-120.5437||1009 N Wildcat Way|Ellensburg|WA|98926|(417) 862-2781|http://xacentral.com/
 n9156422598|LifeChurch|47.3994|-120.2858|||East Wenatchee|WA
-n9156455535|Our Saviors Lutheran Church|47.4219|-120.2823|lutheran||East Wenatchee|WA
-r16766892|Calvary Crossroads Church|47.4415|-120.3321||1301 Maple Street|Wenatchee|WA|98801
-r16777100|Wenatchee First Assembly|47.4467|-120.3402|pentecostal|1520 McKittrick Street|Wenatchee|WA|98801
-r16786595|Holy Apostles Catholic Church|47.4179|-120.2659|catholic|1315 8th Street Northeast|East Wenatchee|WA|98802|(509) 884-5444
-w1030603201|Cashmere United Methodist Church|47.5197|-120.4696|methodist|213 South Division Street|Cashmere|WA|98815
-w1036542284|St James Episcopal Church|47.5213|-120.4661|episcopal|222 Cottage Avenue|Cashmere|WA|98815
-w1056153576|Cashmere Church of God|47.5165|-120.4863|pentecostal|5735 Pioneer Drive|Cashmere|WA|98815
+n9156455535|Our Saviors Lutheran Church|47.4219|-120.2823|lutheran|1050 Eastmont Ave|East Wenatchee|WA|98802|(509) 884-0980|http://www.oursaviorswenatchee.com/
+o111248632423479|Calvary Chapel Fellowship Wenatchee|47.4409|-120.2927|nondenom|2200 N Baker Ave|East Wenatchee|WA|98802|(509) 888-7771|http://www.ccwenatchee.org
+o11236392147784|Calvary Bible Church|47.4247|-120.3199|nondenom|605 1st St|Wenatchee|WA|98801|(509) 662-2818|https://calvarybiblewenatchee.org
+o112512252557727|Our Lady of the Assumption Catholic Church|47.5589|-120.5899|catholic|9554 Jeske Rd|Peshastin|WA|98847|(509) 548-5119|https://olassumption.com/
+o112958749289768|Cashmere Seventh-day Adventist Church|47.5171|-120.4775|adventist|507 Pioneer Ave|Cashmere|WA|98815|(509) 782-3411|https://cashmeresda.org/
+o11749783289930|Friends Church|47.6632|-120.2294|quaker|2848 Entiat River Rd|Entiat|WA|98822|(509) 784-1342|http://www.entiatfriendschurch.org/index.html
+o123149014206886|Wenatchee Valley Baptist Church|47.4047|-120.3149|baptist|650 Crawford Ave|Wenatchee|WA|98801|(509) 663-4868|http://www.wvbaptist.org
+o127571097610665|St Lukes Episcopal Church|47.4221|-120.3177|episcopal|428 King St|Wenatchee|WA|98801|(509) 662-5635|http://www.stlukes-wenatchee.org/
+o129742204453349|The Living Room|47.4079|-120.2776||230 N Georgia Ave|East Wenatchee|WA|98802|(509) 888-4341|http://www.tlrchurch.com
+o141646199867137|Foothills Foursquare Church|47.4199|-120.3090|pentecostal|315 S Mission St|Wenatchee|WA|98801|(509) 663-8761|https://foothills4.churchcenter.com/home
+o142023490573688|Church of Shekinah Glory|47.1956|-120.9498||506 Power St|Cle Elum|WA|98922|(509) 674-9737|http://churchofshekinahglory.org/
+o146247318897092|Celebration Lutheran Church|47.4174|-120.2773|lutheran|801 8th St NE|East Wenatchee|WA|98802|(509) 884-3817|http://clcewen.org/
+o147369994177068|Living Stone Church|47.8415|-120.0166||216 N Emerson St|Chelan|WA|98816|(509) 682-5953|http://www.lscchelan.org/
+o147481059930655|Kehillah Shuvu Wenatchee|47.4181|-120.2621||835 N Keller Ave|East Wenatchee|WA|98802|(509) 470-0206|https://www.kehillahshuvu.org/
+o149828099443650|Chelan Adventist Church|47.8459|-120.0182|adventist|109 E Highland Ave|Chelan|WA|98816|(509) 682-5622|http://www.chelanadventist.org/
+o163317614525646|Trinity United Methodist Church|47.4174|-120.2703|methodist|850 N James Ave|East Wenatchee|WA|98802|(509) 884-4508|http://www.firstumchurch.org
+o167832927015846|Iglesia Cristiana Restauración|47.4062|-120.2705||11 N Iowa Ave|East Wenatchee|WA|98802|(509) 342-4210||||es
+o174752346365535|Breath of Life Church|47.4426|-120.2954||65 23rd St NE|East Wenatchee|WA|98802|(509) 886-5755|http://bolwenatchee.org/
+o182289538761466|Praise Center|47.4182|-120.3076||435 S Mission St|Wenatchee|WA|98801|(509) 886-9410|http://praisecenteronline.com/
+o187295016742800|Our Lady of the Snows|47.5976|-120.6712|catholic|145 Wheeler St|Leavenworth|WA|98826|(509) 548-5119|http://www.ourladyofthesnows.info
+o190011507575767|Child Evangelism Fellowship|47.4169|-120.3200||800 Orondo Ave|Wenatchee|WA|98801|(509) 662-2320|http://www.cefonline.com
+o190050156388484|Light in the Valley Community Church|47.5700|-120.6037|nondenom|8455 Main St|Peshastin|WA|98847|(509) 668-1317|http://www.lightinthevalley.org/
+o190739938995271|Roslyn Presbyterian Church|47.2247|-120.9946|presbyterian|207 N 1st St|Roslyn|WA|98941|(509) 649-3572|https://www.roslynchurch.org/
+o19292021638679|Church of the Nazarene|47.1952|-120.9344|nazarene|302 E 2nd St|Cle Elum|WA|98922|(509) 674-2954|http://www.nazarene.org
+o197007423646301|Lake Chelan Lutheran Church|47.8438|-120.0209|lutheran|216 W Nixon Ave|Chelan|WA|98816|(509) 682-9063
+o19827180039535|Lincoln Park Baptist Church|47.4046|-120.3051|baptist|286 Crawford Ave|Wenatchee|WA|98801|(509) 662-5500|http://lpbcwenatchee.org/
+o201368377465304|Cascade Baptist Church|47.4180|-120.3055|baptist|517 S Wenatchee Ave|Wenatchee|WA|98801|(864) 992-5789
+o202546313414529|Hope Church for Wenatchee|47.4242|-120.3136|nondenom|11 N Chelan Ave|Wenatchee|WA|98801|(509) 670-0044|https://hopechurchwenatchee.com/
+o203220802894207|Sunnyslope Church|47.4780|-120.3465||3330 School St|Wenatchee|WA|98801|(509) 255-3217|http://www.sunnyslopechurch.org/
+o205094158171548|Eastmont Community Church|47.4119|-120.2774|nondenom|783 4th St NE|East Wenatchee|WA|98802|(509) 884-7253|https://youtube.com/@eastmontcommunitychurch
+o20964824318560|Cascade Baptist Church|47.4044|-120.2071|baptist|3721 Airport Way|East Wenatchee|WA|98802
+o216089204319772|New Song Community Church|47.4062|-120.2708|nondenom|11 N Iowa Ave|East Wenatchee|WA|98802|(509) 886-0310|http://newsongcc.org/
+o220227934419348|Peshastin Assembly of God|47.5691|-120.6024|pentecostal|8349 Lake St|Peshastin|WA|98847|(509) 548-7523|http://www.ag.org
+o222027481750206|Chelan Church of the Nazarene|47.8381|-120.0147|nazarene|301 E Okanogan Ave|Chelan|WA|98816|(509) 682-5135|http://chelannazarene.org/
+o225532957157980|Cle Elum Seventh-day Adventist Church|47.1959|-120.9363|adventist|115 E 2nd St|Cle Elum|WA|98922|(509) 674-5919|https://www.adventistdirectory.org
+o227491383340117|St Paul's Lutheran|47.4240|-120.3165|lutheran|312 Palouse St|Wenatchee|WA|98801|(509) 662-4757|http://www.stpaulwen.com/
+o228944629847457|Iglesia F.E Rios De Agua Viva Wenatchee|47.4101|-120.3242||1011 S Miller St|Wenatchee|WA|98801|||||es
+o233242433784728|Power House Ministry Center|47.4256|-120.3127||30 N Wenatchee Ave|Wenatchee|WA|98801|(509) 888-6632|http://www.wenatcheepowerhouse.com
+o234793413096070|Pacific Crest Church|47.4251|-120.3072||3 N Worthen St|Wenatchee|WA|98801|(509) 433-7040|http://www.pacificcrestchurch.org/
+o238442049427151|Christ Center|47.5215|-120.4629||206 Vine St|Cashmere|WA|98815|(509) 782-2825|http://christcentercashmere.com
+o242100488607421|Orondo Community Church|47.6211|-120.2278|nondenom|13966 US-2|Orondo|WA|98843|(509) 784-2887|https://orondocommunitychurch.org/
+o242710437150153|RealLife NCW|47.8350|-120.0206||215 Webster Ave|Chelan|WA|98816|(509) 679-3137|https://www.reallifencw.com/
+o24623511686242|Resonate Church Ellensburg|47.0004|-120.5087||840 Cowboy Ln|Ellensburg|WA|98926|(253) 906-1016|http://www.resonate.net/
+o250760936122225|Faith Presbyterian Church of East Wenatchee|47.4009|-120.2608|presbyterian|200 S Kentucky Ave|East Wenatchee|WA|98802|(509) 884-8115|http://www.faithpreseco.org/
+o262597964514228|Centro Cristiano Ministries|47.8819|-120.1496||115 Paloalto Ln|Manson|WA|98831|(509) 687-6262|http://ag.org/top
+o267775469652506|Grace Covenant Church|47.4186|-120.3053||11 Spokane St Ste 100|Wenatchee|WA|98801|(509) 888-8235|http://gracecitychurch.com
+o269551243927014|Manson United Methodist Church|47.8863|-120.1589|methodist|28 Boetzke Ave|Manson|WA|98831|(509) 687-3311
+o271348812010069|Life Church|47.3988|-120.2850||400 Rock Island Rd|East Wenatchee|WA|98802|(509) 884-3232|http://lifechurchwa.com/
+o274313254427123|North Shore Bible Church|47.8829|-120.1547|nondenom|123 Wapato Point Pkwy|Manson|WA|98831|(509) 687-3636|http://www.northshorebc.org/
+o278355515818754|Plain Community Church|47.7630|-120.6649|nondenom|12565 Chapel Dr|Leavenworth|WA|98826|(509) 763-3621|http://plaincommunitychurch.org/
+o34314067482436|Pentecostal Church of God|47.4080|-120.2708|pentecostal|155 N Iowa Ave|East Wenatchee|WA|98802|(509) 886-1913|http://www.pcg.org
+o38382706077128|Kingdom Embassy|47.4040|-120.2879||181 1st St SE|East Wenatchee|WA|98802|(509) 884-4226|https://kingdomembassychurch.snappages.site/
+o42397977834390|Anamchara Ministries|47.1851|-120.9510||515 Madison Ave|South Cle Elum|WA|98943|(509) 885-5996|http://www.AnamcharaMonastery.org/
+o43133970501959|First Slavic Baptist Church|47.4128|-120.2660|baptist|490 N June Ave|East Wenatchee|WA|98802|(509) 668-0363
+o49317553573711|East Wenatchee Community of Christ|47.4142|-120.2899||690 N Baker Ave|East Wenatchee|WA|98802|(509) 670-2029|http://www.cofchrist.org/
+o5015462724627|HiStory Chapel|47.6476|-120.0667||409 E Locust St|Waterville|WA|98858|(515) 371-3535
+o5658980550863|Grace Baptist Church|47.1991|-120.9445|baptist|415 W 5th St|Cle Elum|WA|98922|(509) 674-5936|http://www.gracebaptistchurch.us/
+o56820019689359|Iglesia Bautista Fundamental Emmanuel|47.4166|-120.3114|baptist|502 S Walker Ave|Wenatchee|WA|98801|(509) 387-7546||||es
+o58544858634700|Apple Valley Baptist Church|47.4183|-120.3074|baptist|435 S Mission St|Wenatchee|WA|98801|(509) 662-0780|http://applevalleybaptistchurch.org
+o60245141840050|Abundant Life Tabernacle|47.3792|-120.2151||1418 S Tyee Ave|East Wenatchee|WA|98802|(509) 884-8205|http://abundantlifemuskegon.com
+o70611811794855|Valley Community Church|47.4727|-120.3283|nondenom|333 Ohme Garden Rd|Wenatchee|WA|98801|(509) 663-8808|http://www.vccwenatchee.org
+o75788974401793|Swiftwater Church|47.2240|-120.9971||Not a mailing addresse|Roslyn|WA|98941|(509) 955-8655|https://swiftwaterchurch.com/
+o8723437640506|Leavenworth Christian Fellowship|47.5542|-120.6008||7591 US Highway 97|Peshastin|WA|98847|(509) 548-4222|http://leavenworthweddings.com
+o92270566104625|Rock Church|47.1955|-120.9287||514 E 3rd St|Cle Elum|WA|98922||http://www.therockchurch.info/
+o96585066759920|Grant Missionary Baptist Church|47.4023|-120.2602|baptist|125 S Kentucky Ave|East Wenatchee|WA|98802|(509) 884-7748|http://www.grantmbc.org
+r16766892|Calvary Crossroads Church|47.4415|-120.3321||1301 Maple Street|Wenatchee|WA|98801|(509) 888-2767|http://www.calvarycrossroads.com/
+r16777100|Wenatchee First Assembly|47.4467|-120.3402|pentecostal|1520 McKittrick Street|Wenatchee|WA|98801|(509) 662-3431|http://wfa.church/
+r16786595|Holy Apostles Catholic Church|47.4179|-120.2659|catholic|1315 8th Street Northeast|East Wenatchee|WA|98802|(509) 884-5444|https://holy-apostles.netlify.app/
+w1030603201|Cashmere United Methodist Church|47.5197|-120.4696|methodist|213 South Division Street|Cashmere|WA|98815|(509) 782-3811|https://cashmereunitedmethodistchurch.org/
+w1036542284|St James Episcopal Church|47.5213|-120.4661|episcopal|222 Cottage Avenue|Cashmere|WA|98815|(509) 782-1590
+w1056153576|Cashmere Church of God|47.5165|-120.4863|pentecostal|5735 Pioneer Drive|Cashmere|WA|98815|(509) 782-3043
 w1093743966|Lutheran St. Paul's Kirche|47.6224|-120.0048|lutheran|87 North Lake Avenue|Waterville|WA|98858
-w1212806372|Grace City Church|47.4701|-120.3405|nondenom|277 Melody Lane|Wenatchee|WA|98801
-w1228177712|Three Holy Hierarchs Antiochian Orthodox Church|47.4524|-120.3459|orthodox||Wenatchee|WA
-w1228792070|Wenatchee Brethren-Baptist Church United|47.4155|-120.3134|mennonite|535 Okanogan Avenue|Wenatchee|WA|98801
-w1228797506|New Life Center|47.4120|-120.2845||310 5th Street Northeast|East Wenatchee|WA|98802||||w
-w1228797566|Chapel of the Valley|47.4108|-120.2823||378 Eastmont Avenue|East Wenatchee|WA|98802
-w1254392545|Cashmere Presbyterian Church|47.5226|-120.4656|presbyterian|303 Maple Street|Cashmere|WA|98815
-w1257175728|Cascade Mountain Bible Church|47.6194|-120.6502|nondenom|11025 Chumstick Highway|Leavenworth|WA|98826
-w1263243282|Mid-Valley Baptist Church|47.5369|-120.5567|baptist|8345 Stine Hill Road|Dryden|WA|98821
-w1265269283|Monitor United Methodist Church|47.4849|-120.4177|methodist|3799 Fairview Canyon Road|Monitor|WA|98836
-w1284218292|Saint Francis De Sales Catholic Church|47.8423|-120.0206|catholic|215 West Allen Avenue|Chelan|WA|98816
-w1284218421|Lake Chelan United Methodist Church|47.8410|-120.0162|methodist|206 North Emerson Street|Chelan|WA|98816
-w1284537098|Entiat Warehouse Community Church|47.6909|-120.2079|nondenom|14916 United States Highway 97A|Entiat|WA|98822
+w1212806372|Grace City Church|47.4701|-120.3405|nondenom|277 Melody Lane|Wenatchee|WA|98801|(509) 888-8235|https://www.freedomcon26.com/
+w1228177712|Three Holy Hierarchs Antiochian Orthodox Church|47.4524|-120.3459|orthodox|1915 N Western Ave|Wenatchee|WA|98801|(509) 263-6441|http://wenorthodox.com/
+w1228792070|Wenatchee Brethren-Baptist Church United|47.4155|-120.3134|mennonite|535 Okanogan Avenue|Wenatchee|WA|98801|(509) 662-3681|http://www.wbbcu.org/
+w1228797506|New Life Center|47.4120|-120.2845|pentecostal|310 5th Street Northeast|East Wenatchee|WA|98802|(509) 884-6163|https://www.nlcwenatchee.com/||w
+w1228797566|Chapel of the Valley|47.4108|-120.2823||378 Eastmont Avenue|East Wenatchee|WA|98802|(509) 884-3561|http://www.chapelofthevalleyncw.com/
+w1254392545|Cashmere Presbyterian Church|47.5226|-120.4656|presbyterian|303 Maple Street|Cashmere|WA|98815|(509) 782-2431|http://www.cashmerepres.org/
+w1257175728|Cascade Mountain Bible Church|47.6194|-120.6502|nondenom|11025 Chumstick Highway|Leavenworth|WA|98826|(509) 548-4331|http://Www.cmbiblechurch.org/
+w1263243282|Mid-Valley Baptist Church|47.5369|-120.5567|baptist|8345 Stine Hill Road|Dryden|WA|98821|(509) 782-2616|http://www.midvalleybaptist.org/
+w1265269283|Monitor United Methodist Church|47.4849|-120.4177|methodist|3799 Fairview Canyon Road|Monitor|WA|98836|(509) 782-2601|http://umc.org
+w1284218292|Saint Francis De Sales Catholic Church|47.8423|-120.0206|catholic|215 West Allen Avenue|Chelan|WA|98816|(509) 682-2433|http://www.yakimadiocese.org
+w1284218421|Lake Chelan United Methodist Church|47.8410|-120.0162|methodist|206 North Emerson Street|Chelan|WA|98816|(509) 682-2241|http://www.lakechelanumc.org/Lake_Chelan_UMC/Welcome.html
+w1284537098|Entiat Warehouse Community Church|47.6909|-120.2079|nondenom|14916 United States Highway 97A|Entiat|WA|98822|(509) 784-2710|http://www.ewc.church/
 w1297717957|Stemilt Community Church|47.3334|-120.2551|nondenom|5201 Stemilt Loop Road|Wenatchee|WA|98801
-w1323076909|Christ Center Cashmere|47.5221|-120.4908|pentecostal|5800 Kimber Road|Cashmere|WA|98815
-w1339169750|Thorp Community Church|47.0671|-120.6709|nondenom||Thorp|WA
-w160179612|1st Baptist Church|47.5964|-120.6620|baptist|429 Evans Street|Leavenworth|WA|98826
+w1323076909|Christ Center Cashmere|47.5221|-120.4908|pentecostal|5800 Kimber Road|Cashmere|WA|98815|(509) 295-8006|http://christcentercashmere.com/
+w1339169750|Thorp Community Church|47.0671|-120.6709|nondenom|150 1st St|Thorp|WA|98946|(509) 964-2222
+w160179612|1st Baptist Church|47.5964|-120.6620|baptist|429 Evans Street|Leavenworth|WA|98826|(509) 470-7745|http://leavenworthbaptist.com/
 w165350942|Eastmont Baptist Church|47.3984|-120.2619|baptist||Wenatchee|WA
-w165350944|Faith Lutheran Church|47.4080|-120.2805|lutheran||East Wenatchee|WA
+w165350944|Faith Lutheran Church|47.4080|-120.2805|lutheran|171 Eastmont Ave|East Wenatchee|WA|98802|(509) 884-7623|https://www.faithlutheranwen.com/
 w165350945|Iglesia Cristiana Pentecosta|47.4008|-120.2611|pentecostal||Wenatchee|WA||||||es
-w165350961|Columbia Grove Covenant Church|47.4561|-120.2953||19 McElmurry Lane|East Wenatchee|WA|98802
-w165556578|Bethel Baptist Church|47.4248|-120.2824|baptist||Wenatchee|WA
-w165556623|East Wenatchee Seventh-Day Adventist Church|47.4211|-120.2691|adventist||Wenatchee|WA
+w165350961|Columbia Grove Covenant Church|47.4561|-120.2953||19 McElmurry Lane|East Wenatchee|WA|98802|(509) 884-4001|http://www.columbiagrove.org/
+w165556578|Bethel Baptist Church|47.4248|-120.2824|baptist|1354 Eastmont Ave|Wenatchee|WA|98802|(509) 884-5391|http://www.Bethelwenatchee.com/
+w165556623|East Wenatchee Seventh-Day Adventist Church|47.4211|-120.2691|adventist|1201 10th St NE|Wenatchee|WA|98802|(509) 884-3815|http://www.valleyviewsda.com/
 w165785172|First Church of Christ, Scientist|47.4020|-120.3036|other||Wenatchee|WA
-w165785208|Cornerstone Christian Church|47.4241|-120.3146||12 North Chelan Avenue|Wenatchee|WA|98801
-w165848606|First Presbyterian Church|47.4034|-120.3252|presbyterian||Wenatchee|WA
-w174357080|Church of Christ - King's Orchard|47.4279|-120.3415|churchofchrist||Wenatchee|WA
-w174357081|Church of God Faith of Abraham|47.4511|-120.3457|pentecostal|1835 Western Avenue|Wenatchee|WA
-w174357083|First Church of the Nazarene|47.4102|-120.3240|nazarene||Wenatchee|WA
-w174357085|First United Mechodist Church|47.4221|-120.3242|methodist||Wenatchee|WA
-w174357093|Sage Hills Church|47.4289|-120.3423|methodist|1601 Fifth Street|Wenatchee|WA||(509) 662-1502|https://sagehillschurch.com/
-w174357099|Wenatchee Adventist Church|47.4307|-120.3466|adventist||Wenatchee|WA
-w192592476|Immaculate Conception Church|47.2255|-120.9923|catholic||Roslyn|WA
-w243018125|Waterville Federated Church|47.6480|-120.0764||224 West Ash Street|Waterville|WA|98858
-w243018132|Lutheran Church|47.6462|-120.0710|lutheran||Waterville|WA
-w243089600|Saint Joseph Catholic Church|47.6495|-120.0712|catholic|101 East Poplar Street|Waterville|WA|98858
-w270904906|Cle Elum Alliance|47.1849|-120.9477|||South Cle Elum|WA
-w270914153|Cle Elum Community Church|47.1968|-120.9356|nondenom||Cle Elum|WA
-w270918522|St John the Baptist Catholic Church|47.1960|-120.9420|catholic||Cle Elum|WA
+w165785208|Cornerstone Christian Church|47.4241|-120.3146||12 North Chelan Avenue|Wenatchee|WA|98801|(509) 663-2149|https://www.cornerstonechurchwenatchee.com/
+w165848606|First Presbyterian Church|47.4034|-120.3252|presbyterian|1400 S Miller St|Wenatchee|WA|98801|(509) 663-1187|http://www.saddlerockepc.org/
+w174357080|Church of Christ - King's Orchard|47.4279|-120.3415|churchofchrist|1610 Orchard Ave|Wenatchee|WA|98801|(509) 663-0768|http://harvestcoc.com/
+w174357081|Church of God Faith of Abraham|47.4511|-120.3457|pentecostal|1835 Western Avenue|Wenatchee|WA|98801|(509) 662-3865
+w174357083|First Church of the Nazarene|47.4102|-120.3240|nazarene|1011 S Miller St|Wenatchee|WA|98801|(509) 663-6025|http://wenatcheenaz.org/
+w174357085|First United Mechodist Church|47.4221|-120.3242|methodist|941 Washington St|Wenatchee|WA|98801|(509) 663-1607|http://www.firstumchurch.org/
+w174357093|Sage Hills Church|47.4289|-120.3423|methodist|1601 Fifth Street|Wenatchee|WA|98801|(509) 662-1502|https://sagehillschurch.com/
+w174357099|Wenatchee Adventist Church|47.4307|-120.3466|adventist|508 N Western Ave|Wenatchee|WA|98801|(509) 663-4032|http://www.wenatcheeadventist.org/
+w192592476|Immaculate Conception Church|47.2255|-120.9923|catholic|211 N B St|Roslyn|WA|98941|(509) 674-2531|http://parishworld.org/web/
+w243018125|Waterville Federated Church|47.6480|-120.0764||224 West Ash Street|Waterville|WA|98858|(509) 745-8785|http://watervillefederated.com/
+w243018132|Lutheran Church|47.6462|-120.0710|lutheran|203 S Chelan Ave|Waterville|WA|98858|(509) 745-8655
+w243089600|Saint Joseph Catholic Church|47.6495|-120.0712|catholic|101 East Poplar Street|Waterville|WA|98858|(509) 745-8513|https://yakimadiocese.org/directory-parishes/listing/waterville-st-joseph-parish/
+w270904906|Cle Elum Alliance|47.1849|-120.9477||327 Madison St|South Cle Elum|WA|98943|(509) 674-2664|http://www.cleelumalliance.org/
+w270914153|Cle Elum Community Church|47.1968|-120.9356|nondenom|417 E Railroad Ave|Cle Elum|WA|98922|(509) 674-6856|http://calvarychapelcleelum.com/
+w270918522|St John the Baptist Catholic Church|47.1960|-120.9420|catholic|303 W 2nd St|Cle Elum|WA|98922|(509) 674-2531|http://ukccatholic.org/
 w374886308|Peshastin United Church of Christ|47.5701|-120.6036|ucc|8455 Main Street|Peshastin|WA|98847
-w374886309|New Life Church|47.5542|-120.6008||7591 US Highway 97|Peshastin|WA|98847
-w374987212|Dryden Community Church|47.5403|-120.5608|nondenom|6801 Dryden Avenue|Dryden|WA|98821
-w402452995|Cashmere Baptist Church|47.5218|-120.4706|baptist|103 Aplets Way|Cashmere|WA|98815
-w427326148|Saint Andrew's Episcopal Church|47.8397|-120.0184|episcopal|120 East Woodin Avenue|Chelan|WA
-w447803214|Mercer Creek Church|47.0069|-120.5479||1410 North B Street|Ellensburg|WA
-w447803216|Grace Episcopal Church|47.0043|-120.5479|episcopal|1201 North B Street|Ellensburg|WA|98926
-w447803807|Seventh-day Adventist Church|47.0060|-120.5541|adventist||Ellensburg|WA||||Sa 10:00-12:00
-w452156628|St. Joseph's Catholic Church|47.4171|-120.3344|catholic|625 South Elliott Avenue|Wenatchee|WA|98801||https://www.stjosephwen.org/
-w453388376|Catholic Church|47.5190|-120.4703|catholic|300 South Division Street|Cashmere|WA|98815
+w374886309|New Life Church|47.5542|-120.6008||7591 US Highway 97|Peshastin|WA|98847|(509) 548-4222|http://newlifeleavenworth.com/
+w374987212|Dryden Community Church|47.5403|-120.5608|nondenom|6801 Dryden Avenue|Dryden|WA|98821|(509) 782-2935
+w402452995|Cashmere Baptist Church|47.5218|-120.4706|baptist|103 Aplets Way|Cashmere|WA|98815|(509) 782-2869|http://www.cashmerebaptistchurch.com
+w427326148|Saint Andrew's Episcopal Church|47.8397|-120.0184|episcopal|120 East Woodin Avenue|Chelan|WA|98816|(509) 682-2851|http://standrews-chelan.org/
+w447803214|Mercer Creek Church|47.0069|-120.5479||1410 North B Street|Ellensburg|WA|98926|(509) 933-7800|http://www.mercercreek.org/
+w447803216|Grace Episcopal Church|47.0043|-120.5479|episcopal|1201 North B Street|Ellensburg|WA|98926|(509) 962-2951|http://graceellensburg.org/
+w447803807|Seventh-day Adventist Church|47.0060|-120.5541|adventist|415 W 14th Ave|Ellensburg|WA|98926|(509) 968-5254|https://www.ellensburgadventist.org/contact|Sa 10:00-12:00
+w452156628|St. Joseph's Catholic Church|47.4171|-120.3344|catholic|625 South Elliott Avenue|Wenatchee|WA|98801|(509) 662-4569|https://www.stjosephwen.org/
+w453388376|Catholic Church|47.5190|-120.4703|catholic|300 South Division Street|Cashmere|WA|98815|(509) 782-2643|http://www.ourladyofthesnows.info
 w541243332|Iglesia Rio de Vida|47.4239|-120.3113||20 South Wenatchee Avenue|Wenatchee|WA|98801|(509) 663-7393|https://riodevida.org|||es
-w635437396|Grace Lutheran Church|47.4233|-120.3358|lutheran|1408 Washington Street|Wenatchee|WA|98801
-w635454182|Calvary Chapel|47.0004|-120.5087|nondenom||Ellensburg|WA
-w73960329|Community United Methodist Church|47.5973|-120.6625|methodist|418 Evans Street|Leavenworth|WA|98826
-w73960348|Seventh Day Adventist Church|47.6112|-120.6694|adventist|10600 Ski Hill Drive|Leavenworth|WA|98826
-w744326487|Episcopal Church of the Resurrection|47.2247|-120.9970|episcopal|202 West Arizona Avenue|Roslyn|WA|98941
-w759271013|Church of the Nazarene|47.5938|-120.6691|other|128 Prospect Street|Leavenworth|WA|98826
-w759271026|Spirit Life Center|47.5955|-120.6684||210 Benton Street|Leavenworth|WA|98826
-w759271027|Faith Lutheran Church|47.5957|-120.6679|lutheran|224 Benton Street|Leavenworth|WA|98826
-w801842191|Valley Christian Center|47.3988|-120.3075||1621 Methow Street|Wenatchee|WA|98801
-w821176813|Grace Lutheran Church|47.5220|-120.4628|lutheran|401 Elberta Avenue|Cashmere|WA|98815
-w821176819|Evergreen Baptist Church|47.5239|-120.4859|baptist|5837 Evergreen Drive|Cashmere|WA|98815
-w886335274|First Baptist Church|47.4055|-120.2592|baptist|1700 Grant Road|East Wenatchee|WA|98802
+w635437396|Grace Lutheran Church|47.4233|-120.3358|lutheran|1408 Washington Street|Wenatchee|WA|98801|(509) 663-2189|https://www.glcwen.org/
+w635454182|Calvary Chapel|47.0004|-120.5087|nondenom|840 Cowboy Ln|Ellensburg|WA|98926|(509) 968-5555|https://calvaryellensburg.com
+w73960329|Community United Methodist Church|47.5973|-120.6625|methodist|418 Evans Street|Leavenworth|WA|98826|(509) 548-5619|https://www.leavenworthumc.org/
+w73960348|Seventh Day Adventist Church|47.6112|-120.6694|adventist|10600 Ski Hill Drive|Leavenworth|WA|98826|(509) 548-4345|http://www.adventist.org/
+w744326487|Episcopal Church of the Resurrection|47.2247|-120.9970|episcopal|202 West Arizona Avenue|Roslyn|WA|98941|(509) 649-2283|http://ecroslyn.org/
+w759271013|Church of the Nazarene|47.5938|-120.6691|other|128 Prospect Street|Leavenworth|WA|98826|(509) 548-5292|http://www.lcn.org/
+w759271026|Spirit Life Center|47.5955|-120.6684||210 Benton Street|Leavenworth|WA|98826|(509) 548-7138|http://www.ag.org
+w759271027|Faith Lutheran Church|47.5957|-120.6679|lutheran|224 Benton Street|Leavenworth|WA|98826|(509) 548-7010|http://faithleavenworth.org/
+w801842191|Valley Christian Center|47.3988|-120.3075||1621 Methow Street|Wenatchee|WA|98801|(509) 663-6760|http://www.Valley-Christian-Fellowship.weebly.com/
+w821176813|Grace Lutheran Church|47.5220|-120.4628|lutheran|401 Elberta Avenue|Cashmere|WA|98815|(509) 782-3583|http://glsfl.org
+w821176819|Evergreen Baptist Church|47.5239|-120.4859|baptist|5837 Evergreen Drive|Cashmere|WA|98815|(509) 782-1662|http://christforcashmere.org/
+w886335274|First Baptist Church|47.4055|-120.2592|baptist|1700 Grant Road|East Wenatchee|WA|98802|(509) 884-4530|https://ewfbc.org/
 w903652826|Rock Island Community Church|47.3754|-120.1445|nondenom|304 Rock Island Drive|Rock Island|WA|98850
-w903663391|Independent Baptist Church|47.0030|-120.5539|baptist|1104 North Okanogan Street|Ellensburg|WA|98926|||Su 11:00, 18:00
-w943612700|Lake Chelan Bible Church|47.8378|-120.0167|nondenom|204 East Okanogan Avenue|Chelan|WA|98816
+w903663391|Independent Baptist Church|47.0030|-120.5539|baptist|1104 North Okanogan Street|Ellensburg|WA|98926|(509) 607-2028||Su 11:00, 18:00
+w943612700|Lake Chelan Bible Church|47.8378|-120.0167|nondenom|204 East Okanogan Avenue|Chelan|WA|98816|(509) 888-7660|http://www.chelanchurch.com/

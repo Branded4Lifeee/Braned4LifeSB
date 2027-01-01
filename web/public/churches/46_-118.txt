@@ -1,54 +1,128 @@
 n12915225113|Fellowship Hall|46.3774|-117.0025|lutheran||Lewiston|ID
 n12915225114|Sanctuary|46.3772|-117.0025|lutheran||Lewiston|ID
-n356540777|Onecho Church|46.7565|-117.4616|||Pullman|WA
+n356540777|Onecho Church|46.7565|-117.4616|nondenom|11361 Almota Rd|Pullman|WA|99111|(509) 397-3484|http://www.onecho.org/
 n356550314|Full Gospel Church|46.3406|-117.0508|pentecostal||Asotin|WA
-w1005615837|Harvest Church|46.4149|-117.0524||1100 Elm Street|Clarkston|WA|99403||https://www.lcharvest.church
+o100691209910860|CORNERSTONE Christian Church|46.3208|-117.9778|||Dayton|WA||(509) 520-5584|https://substack.com/profile/521952459-cornerstone-christian-church/note/c-279817803
+o10513410087906|First Christian Church|46.3180|-117.9752|disciples|410 S 3rd St|Dayton|WA|99328|(509) 382-2330|https://www.daytonchristianchurch.org
+o108077961634937|First Church of God|46.4128|-117.0498|pentecostal|910 Sycamore St|Clarkston|WA|99403|(509) 758-2363
+o110607127654535|Palouse Church of Christ|46.7586|-117.1691|churchofchrist|4902 WA-27|Pullman|WA|99163|(425) 582-1586|http://www.palousechurchofchrist.org/
+o113330307673892|Granite Lake Community Church|46.4181|-117.0265|nondenom|231 5th St|Lewiston|ID|83501|(208) 750-1081|http://www.granitelakecommunitychurch.org
+o116430491468399|Campus Christian Fellowship|46.7233|-117.1875||345 SW Kimball Dr|Pullman|WA|99163|(509) 334-1035|https://linktr.ee/Campus_Christian_Fellowship
+o117564670384020|His Banner Spirit Filled Church|46.4158|-117.0445||712 5th St|Clarkston|WA|99403|(509) 295-4211
+o121778661308910|Lewis-Clark Community of Christ|46.4031|-117.0604||1315 Highland Ave|Clarkston|WA|99403|(208) 289-3943
+o124107839343650|Real Life Church|46.7182|-117.1831||1234 S Grand Ave|Pullman|WA|99163|(509) 339-6365|http://RLCPullman.com/
+o125371961468265|Canyon Creek Church|46.7310|-117.0032||417 S Jackson St|Moscow|ID|83843|(425) 582-2366
+o129025249152192|United Methodist Church|46.3400|-117.0506|methodist|313 2nd St|Asotin|WA|99402|(509) 243-4423|http://www.umc.org
+o131144907944861|Sycamore Baptist Church|46.4129|-117.0493|baptist|816 Sycamore St|Clarkston|WA|99403|(509) 730-5929
+o132693156475236|Dayton Seventh-day Adventist Church|46.3063|-117.9614|adventist|1525 S 4th St|Dayton|WA|99328|(509) 382-4020|https://www.daytonadventist.org/
+o134734334444784|Abundant Life Church|46.3979|-117.0678||1483 16th Ave|Clarkston|WA|99403|(509) 758-4911|http://abundantlc.org/
+o144691771510052|Still Waters Baptist Church|46.4076|-117.0224|baptist|710 13th Ave|Lewiston|ID|83501|(208) 798-7322
+o148705744540921|Valley Spiritual Center|46.3815|-117.0998||2707 27th St|Clarkston|WA|99403|(509) 758-8098|http://Valleyspiritualcenter.info/
+o149228610585683|Pomeroy Baptist Church|46.4731|-117.6016|baptist|161 S 7th St|Pomeroy|WA|99347|(509) 843-2454
+o150369816278168|Dayton Church of the Nazarene|46.3187|-117.9751|nazarene|404 E Tremont St|Dayton|WA|99328|(509) 382-2644|http://www.nazarene.org
+o15649572737459|Refuge Church|46.7299|-117.1816||122 N Grand Ave|Pullman|WA|99163||http://refugepullman.com/
+o157885203679991|Bridge Bible Fellowship|46.7154|-117.0131|nondenom|960 W Palouse River Dr|Moscow|ID|83843|(208) 882-0674|http://bridgebible.org
+o158167496059777|St. Katherine Antiochian Orthodox Mission|46.7408|-117.1726|orthodox|1275 N Grand Ave|Pullman|WA|99163|(208) 503-3776|http://stkatherines.net/
+o171811464373980|Uniontown Community Church|46.5389|-117.0847|nondenom|101 S Union Ave|Uniontown|WA|99179|(509) 229-3777|http://uniontowncc.wordpress.com
+o177762178767613|Concordia Lutheran Church|46.7363|-117.1591|lutheran|1015 NE Orchard Dr|Pullman|WA|99163|(509) 332-2830|http://www.concordiapullman.org/
+o186535956524064|All Saints Catholic Parish|46.4075|-117.0026|catholic|1220 21st St|Lewiston|ID|83501|(208) 743-6101|http://st-theresascatholicchurch.org
+o187270928741914|Encounter Ministries Church|46.7346|-117.1770||645 N Grand Ave|Pullman|WA|99163|(509) 715-1500|https://www.encounterministries.org
+o188789137005696|Apostolic Faith Church, Pullman|46.7196|-117.1823|pentecostal|915 SE High St|Pullman|WA|99163|(509) 338-5869|http://www.apostolicfaith.org/
+o194924303755124|Redeemer Lutheran Church|46.3169|-117.9736|lutheran|601 S 3rd St|Dayton|WA|99328|(509) 382-4662|http://www.lcmc-nw.com/
+o205757998797931|Mission Church|46.3941|-117.0811||2377 Appleside Blvd|Clarkston|WA|99403|(509) 758-3570
+o208409963652986|Confluence Community Church|46.4035|-117.0687|nondenom|1449 Highland Ave|Clarkston|WA|99403|(208) 503-2142|http://www.confluencechurch.com/
+o214005852079539|Lewiston Seventh-day Adventist Church|46.4080|-117.0050|adventist|1212 19th St|Lewiston|ID|83501|(208) 743-1981|http://lewistonsda.org/
+o217000007831690|New Spring Missionary Baptist Church|46.4138|-117.0203|baptist|823 7th Ave|Lewiston|ID|83501|(208) 746-4409
+o225535282246778|Port Cities Reformed Baptist Church|46.4176|-117.0124|baptist|1424 Main St|Lewiston|ID|83501|(208) 305-8381|http://portcitiesreformed.org/
+o226466484579083|Church of Christ|46.4019|-117.0298|churchofchrist|302 Southway Ave|Lewiston|ID|83501|(208) 743-2711|http://www.lewistonchurchofchrist.org/
+o226969114453535|Palouse Federated Church|46.9143|-117.0771||635 N Bridge St|Palouse|WA|99161|(509) 878-1509|http://www.palousechurch.org/
+o228388448940660|First Congregational Church|46.3196|-117.9766|ucc|214 S 3rd St|Dayton|WA|99328|(509) 382-2471
+o230426098174929|Faith Bible Church|46.3840|-117.0054|nondenom|514 Warner Ave|Lewiston|ID|83501|(208) 746-3045|http://www.buzzfile.com/business/Faith-Bible-Church-208-746-3045
+o230886114806872|Christian Church|46.4712|-117.6010||310 S 8th St|Pomeroy|WA|99347|(509) 843-1931|https://www.youtube.com/@PomeroyChristianChurch/streams
+o231825562658125|Pullman Foursquare Church|46.7302|-117.1815|pentecostal|135 N Grand Ave|Pullman|WA|99163|(509) 332-8612|http://www.pullmanfoursquare.org/
+o237925082815737|Hills Church|46.7292|-117.1763||125 SE Spring St|Pullman|WA|99163|(509) 715-1192|http://www.hillschurch.com/
+o244483630160519|Grace Episcopal Church|46.3195|-117.9757|episcopal|301 S 3rd St|Dayton|WA|99328|(509) 382-4795
+o249047723398686|New Life Apostolic Church|46.3978|-117.0181|pentecostal|1010 21st Ave|Lewiston|ID|83501|(208) 743-5351|http://www.go2newlife.org
+o250414406066876|Christ Church|46.7315|-117.0029|reformed|403 S Jackson St|Moscow|ID|83843|(208) 882-2034|http://www.christkirk.com/
+o257810338452487|Colfax Community Church|46.8803|-117.3635|nondenom|109 S Mill St|Colfax|WA|99111|(509) 397-4292|https://www.colfaxcommunitychurch.com/
+o260715331182242|Catalyst Church|46.3198|-117.9742||311 S 4th St|Dayton|WA|99328|(509) 382-1972
+o263636413330284|St Thomas More Chapel & Catholic Newman Center|46.7198|-117.1931|catholic|820 NE B St|Pullman|WA|99163|(509) 332-6311|http://www.catholiccougs.org
+o263794869173914|First Baptist Church|46.4110|-117.0601|baptist|1328 Chestnut St|Clarkston|WA|99403|(509) 758-7701|http://www.clarkstonfirstbaptist.org
+o265599010300290|Emmanuel Baptist Church|46.4092|-117.0001|baptist|2200 11th Ave|Lewiston|ID|83501|(208) 746-1211|http://ebclewiston.org/
+o266640762969869|Calvary Chapel of The Palouse|46.9113|-117.0754|nondenom|215 E Church St|Palouse|WA|99161|(509) 553-2440|http://www.calvarychapelpalouse.com/
+o268248089473068|The Wesleyan Church|46.4149|-117.0524|methodist|1100 Elm St|Clarkston|WA|99403|(509) 758-6800|https://www.clarkstonwesleyan.com
+o271920115460078|Pioneer Baptist Church|46.2507|-117.2511|baptist|18750 Cloverland Rd|Asotin|WA|99402|(509) 243-4274|http://www.biblevslies.com
+o272850337072402|Pomeroy Church of the Nazarene|46.4731|-117.5986|nazarene|135 9th St|Pomeroy|WA|99347|(509) 843-1075|http://www.pomeroynazarenechurch.org/
+o275120223057862|New Ground Alliance Church|46.4071|-117.0492||817 Libby St|Clarkston|WA|99403|(509) 254-5797|http://www.newgroundalliance.org/
+o281097475781759|Starbuck Community Church|46.3190|-117.9827|nondenom|113 N Front St|Dayton|WA|99328|(509) 399-2259|http://starbuckcommunitychurch.placeweb.site
+o30783017336016|Valley Covenant Church|46.4109|-117.0142||9th Ave &|Lewiston|ID|83501|(208) 816-1340|https://www.valleycovenantchurch.org/
+o31569994807741|Congregational Presbyterian|46.4129|-117.0242|ucc|709 6th St|Lewiston|ID|83501|(208) 743-4444|http://www.congopres.org/
+o36415885406313|Echo Hills Church|46.3867|-117.0372||3215 Echo Hills Dr|Lewiston|ID|83501|(208) 746-0401|https://www.echohillschurch.com/
+o44359401162495|Clarkston First Assembly of God|46.4179|-117.0589|pentecostal|1303 Poplar St|Clarkston|WA|99403|(509) 758-8545|http://www.ag.org
+o45953828401415|Canyons Church|46.4153|-117.0687||717 15th St|Clarkston|WA|99403|(509) 295-4430|http://twitter.com/canyons_church
+o54931067702200|Celebration Church Clarkston|46.4143|-117.0617||1355 Elm St|Clarkston|WA|99403|(214) 399-4630|http://celebrationchurchlcv.org/
+o56114291344490|Holy Family Church|46.4108|-117.0504|catholic|917 Chestnut St|Clarkston|WA|99403|(509) 758-6102|http://hfparish.com/
+o59000488707144|Saint Peters Church-Episcopal|46.4715|-117.6018|episcopal|710 High St|Pomeroy|WA|99347|(509) 843-1871|http://stpeters.spokanediocese.org
+o59852121893973|River City Church|46.4136|-117.0227||707 7th Ave|Lewiston|ID|83501|(208) 743-7101|http://gatewaychurchlewiston.com/
+o60133070244541|Sonrise Baptist Church|46.3844|-117.0860|baptist|2620 22nd St|Clarkston|WA|99403|(509) 758-4996|http://www.sonrisebaptist.com
+o60144318904941|Clarkston UMC|46.4037|-117.0579|methodist|1242 Highland Ave|Clarkston|WA|99403|(509) 758-7551|http://clarkstonumchurch.com/
+o68621255707946|Faith Chapel|46.3107|-117.9958||653 Wagon Rd|Dayton|WA|99328|(509) 382-4728
+o75407894194516|Endicott Bible Church|46.9308|-117.6852|nondenom|200 Margin St|Endicott|WA|99125|(509) 657-3918
+o78227819877753|RCCG Glory of God Parish, Moscow, Idaho|46.7299|-117.0040||317 W 6th St Ste 108|Moscow|ID|83843|(208) 596-3875|http://www.rccggloryofgodparish.org/
+o90194227410724|United Methodist Church|46.4733|-117.6005|methodist|796 Columbia St|Pomeroy|WA|99347|(509) 843-3821|http://www.umc.org
+o94116292679996|Unity Church of Clearwater Valley|46.4048|-117.0085||1622 15th Ave|Lewiston|ID|83501|(208) 748-6053|http://www.unityofclearwatervalley.com/
+o96488325227445|Good News Fellowship Adventist|46.4051|-117.0876|adventist|2338 Florence Ln|Clarkston|WA|99403|(509) 780-8358|http://www.goodnewsfellowshipsda.org/
+o97250487074716|Endicott Wa SDA Church|46.9258|-117.6818|adventist|101 Banta St|Endicott|WA|99125|(509) 552-0506|https://www.endicottadventist.org/
+o97342857208097|Trinity Lutheran Church|46.4122|-117.0190|lutheran|920 8th Ave|Lewiston|ID|83501|(208) 743-4414|http://www.tlclewiston.org/
+o99609296140101|First United Methodist Church of Lewiston|46.4004|-117.0162|methodist|1906 Broadview Dr|Lewiston|ID|83501|(208) 743-2971|http://www.lewistonfirstumc.org/
+o99949569787390|Resonate Church|46.7220|-117.1826||915 SE High St|Pullman|WA|99163|(509) 339-6335|http://resonate.net/
+w1005615837|Harvest Church|46.4149|-117.0524|methodist|1100 Elm Street|Clarkston|WA|99403|(509) 758-6800|https://www.lcharvest.church
 w1005616668|First Presbyterian Church|46.4115|-117.0530|presbyterian||Clarkston|WA
-w1212408006|Evangelical Free Church of the Palouse|46.7544|-117.0655|||Pullman|WA
-w1299865893|Lutheran Church|46.4086|-117.0581|lutheran||Clarkston|WA
+w1212408006|Evangelical Free Church of the Palouse|46.7544|-117.0655||4812 Airport Rd|Pullman|WA|99163|(509) 872-3390|http://www.efreepalouse.org/
+w1299865893|Lutheran Church|46.4086|-117.0581|lutheran|1115 13th St|Clarkston|WA|99403|(509) 758-7751|http://oslfamily.org
 w1301435157|Dayton United Brethren Church|46.3118|-117.9666|mennonite|1106 South 4th Street|Dayton|WA|99328|(509) 382-4009|https://daytonunitedbrethren.com/
 w1301435181|Dayton First United Methodist Church|46.3202|-117.9774|methodist|110 South 3rd Street|Dayton|WA|99328|(509) 382-4671|https://www.facebook.com/FirstUnitedMethodistChurchDaytonWA
 w1314968674|St. Joseph's/St. Mark's Catholic Church|46.3191|-117.9803|catholic|112 South 1st Street|Dayton|WA|99328|(509) 382-2311|https://www.rcparishes.org/dayton.html|Su 11:15, We 08:00
-w1314968675|Community Bible Church|46.3196|-117.9779|nondenom|201 South 2nd Street|Dayton|WA|99328|||Su 09:30
-w1395302399|Grace Lutheran Evangelical Church|46.3773|-117.0025|lutheran||Lewiston|ID
+w1314968675|Community Bible Church|46.3196|-117.9779|nondenom|201 South 2nd Street|Dayton|WA|99328|(509) 382-4106|http://www.cbcdayton.org/|Su 09:30
+w1395302399|Grace Lutheran Evangelical Church|46.3773|-117.0025|lutheran|3434 6th St|Lewiston|ID|83501|(208) 743-8159|http://www.graceeluth.org/
 w256055518|New Bridges Community Church|46.3981|-117.0225|nondenom||Lewiston|ID
-w256317281|First Christian Church|46.4130|-117.0511|disciples||Clarkston|WA
-w261739062|Community Congregational United Church of Christ|46.7332|-117.1724|ucc||Pullman|WA
-w261739065|Trinity Lutheran Church|46.7390|-117.1625|lutheran||Pullman|WA
-w261739068|Living Faith Fellowship Church|46.7216|-117.1866|||Pullman|WA
-w261739069|Simpson United Methodist Church|46.7310|-117.1779|methodist||Pullman|WA
+w256317281|First Christian Church|46.4130|-117.0511|disciples|840 10th St|Clarkston|WA|99403|(509) 254-3971
+w261739062|Community Congregational United Church of Christ|46.7332|-117.1724|ucc|525 NE Campus St|Pullman|WA|99163|(509) 332-6411|https://www.youtube.com/@PullmanUCC
+w261739065|Trinity Lutheran Church|46.7390|-117.1625|lutheran|1300 NE Lybecker Rd|Pullman|WA|99163|(509) 332-1985|http://www.trinitypullman.org/
+w261739068|Living Faith Fellowship Church|46.7216|-117.1866||1035 S Grand Ave|Pullman|WA|99163|(509) 334-1035|http://www.LivingFaithFellowship.com/
+w261739069|Simpson United Methodist Church|46.7310|-117.1779|methodist|325 NE Maple St|Pullman|WA|99163|(509) 332-5212|http://www.simpsonumc.org/
 w261739070|Sacred Heart Catholic Church|46.7330|-117.1765|catholic||Pullman|WA
-w261964947|Macedonia Independent Baptist Church|46.9009|-117.3533|baptist|1904 North Oak Street|Colfax|WA
-w261965734|St Patrick's Church|46.8703|-117.3652|catholic|1018 South Main Street|Colfax|WA|||http://www.stpatrickscolfaxwa.com/home.html
-w261965737|First Baptist Church|46.8817|-117.3632|baptist|200 North Mill Street|Colfax|WA|||https://www.firstbaptistcolfax.org/
+w261964947|Macedonia Independent Baptist Church|46.9009|-117.3533|baptist|1904 North Oak Street|Colfax|WA|99111|(509) 397-3907|http://www.macedoniaindependentbaptist.com/
+w261965734|St Patrick's Church|46.8703|-117.3652|catholic|1018 South Main Street|Colfax|WA|99111|(509) 397-3921|http://www.stpatrickscolfaxwa.com/home.html
+w261965737|First Baptist Church|46.8817|-117.3632|baptist|200 North Mill Street|Colfax|WA|99111|(509) 397-4676|https://www.firstbaptistcolfax.org/
 w261967502|Catalyst Church|46.8688|-117.3747||1185 West Fairview Drive|Colfax|WA|||https://catalystchurch.life/
 w261967503|United Methodist Church|46.8802|-117.3633|methodist|109 South Mill Street|Colfax|WA
-w261967506|Catalyst Church|46.8743|-117.3732||714 South Hillcrest Drive|Colfax|WA|||https://catalystchurch.life/
+w261967506|Catalyst Church|46.8743|-117.3732||714 South Hillcrest Drive|Colfax|WA|99111|(509) 397-6629|https://catalystchurch.life/
 w261967507|Plymouth Congregational Church|46.8781|-117.3645|ucc|321 South Main Street|Colfax|WA
-w262961028|Albion Community Church|46.7918|-117.2516|nondenom|301 West 1st Street|Albion|WA
+w262961028|Albion Community Church|46.7918|-117.2516|nondenom|301 West 1st Street|Albion|WA|99102|(509) 332-6965|http://www.albionchurch.org/
 w280940186|Baptist Church|46.3193|-117.9809|baptist|166 East Main Street|Dayton|WA|99328
-w288807232|Pullman Presbyterian Church|46.7363|-117.1601|presbyterian|1630 Northeast Stadium Way|Pullman|WA
-w379234126|Trinity Lutheran Church|46.9274|-117.6829|lutheran||Endicott|WA
-w379437508|Selbu Lutheran Church|46.7355|-117.8297|lutheran|6004 Mud Flat Road|LaCrosse|WA
-w381169545|Saint Boniface Catholic Church|46.5368|-117.0898|catholic||Uniontown|WA
-w381169559|Saint Gall Catholic Church|46.5704|-117.1291|catholic|310 Steptoe Street|Colton|WA
-w447943638|Anatone Methodist Community Church|46.1353|-117.1334|methodist||Lewiston|WA
-w537496167|Trinity Reformed Church|46.7149|-117.0021|reformed||Moscow|ID
+w288807232|Pullman Presbyterian Church|46.7363|-117.1601|presbyterian|1630 Northeast Stadium Way|Pullman|WA|99163|(509) 332-2659|http://www.pullmanpc.org/
+w379234126|Trinity Lutheran Church|46.9274|-117.6829|lutheran|217 4th St|Endicott|WA|99125|(509) 657-3329|http://www.trinitylutheranendicott.com/
+w379437508|Selbu Lutheran Church|46.7355|-117.8297|lutheran|6004 Mud Flat Road|LaCrosse|WA|99143|(509) 549-3492|http://www.digitalarchives.wa.gov/Collections/TitleInfo/1454
+w381169545|Saint Boniface Catholic Church|46.5368|-117.0898|catholic|205 S St Boniface St|Uniontown|WA|99179|(509) 229-3548
+w381169559|Saint Gall Catholic Church|46.5704|-117.1291|catholic|310 Steptoe Street|Colton|WA|99113|(509) 229-3548
+w447943638|Anatone Methodist Community Church|46.1353|-117.1334|methodist|1036 Pine St|Lewiston|WA|99401|(509) 256-3382
+w537496167|Trinity Reformed Church|46.7149|-117.0021|reformed|101 E Palouse River Dr|Moscow|ID|83843|(208) 882-2300|http://www.trinitykirk.com/
 w537541038|Saint Augustine Catholic Church|46.7292|-117.0065|catholic|628 Deakin Avenue|Moscow|ID|83843|(208) 882-4613|http://www.vandalcatholics.org
-w546696438|Church of Christ Pullman|46.7372|-117.1661|churchofchrist||Pullman|WA
-w558415484|St. James Episcopal Church|46.7369|-117.1627|episcopal|1410 NE Stadium Way|Pullman|WA
-w563513504|Emmanuel Baptist Church|46.7171|-117.1681|baptist||Pullman|WA
-w567955090|Sacred Heart Catholic Curch|46.7331|-117.1751|catholic|400 Northeast Ash Street|Pullman|WA
+w546696438|Church of Christ Pullman|46.7372|-117.1661|churchofchrist|1125 NE Stadium Way|Pullman|WA|99163|(509) 332-6815|https://www.church24.cc/company-church-christ-pullman-in-pullman-wa-25481
+w558415484|St. James Episcopal Church|46.7369|-117.1627|episcopal|1410 NE Stadium Way|Pullman|WA|99163|(214) 200-6289|http://pullmankpc.org/
+w563513504|Emmanuel Baptist Church|46.7171|-117.1681|baptist|1300 SE Sunnymead Way|Pullman|WA|99163|(509) 332-5015|http://www.ebcpullman.org/
+w567955090|Sacred Heart Catholic Curch|46.7331|-117.1751|catholic|400 Northeast Ash Street|Pullman|WA|99163|(509) 332-5312|http://sacredheartpullman.org/
 w574796275|Emmanuel Lutheran Church|46.7352|-117.0157|lutheran|1036 West A Street|Moscow|ID|83843|(208) 882-3915|http://www.emmanuelmoscow.org/|Su 09:30
 w578212304|Pullman Adventist Church|46.7167|-117.1666|adventist|1120 SE Klemgard St|Pullman|WA||||Sa 11:30-12:30|w
-w718222014|Saint Stanislaus|46.4159|-117.0239|catholic||Lewiston|ID
-w835099379|United Church of Moscow|46.7334|-117.0024|disciples|123 West 1st Street|Moscow|ID|83843
+w718222014|Saint Stanislaus|46.4159|-117.0239|catholic|633 5th Ave|Lewiston|ID|83501|(208) 743-7331|http://allsaintslewiston.org
+w835099379|United Church of Moscow|46.7334|-117.0024|disciples|123 West 1st Street|Moscow|ID|83843|(208) 882-2924|https://youtube.com/@unitedchurchofmoscow
 w835130827|Moscow Seventh-Day Adventist Church|46.7357|-117.0142|adventist|1015 West C Street|Moscow|ID|83843
 w917582755|The Church in Pullman|46.7112|-117.1944||537 State Route 27|Pullman|WA
-w921028400|Peace Lutheran Church|46.8837|-117.3658|lutheran|309 North Lake Street|Colfax|WA|||https://peacelutherancolfax.org/
-w921028401|Colfax Church of the Nazarene|46.8921|-117.3619|nazarene|1103 North Morton Street|Colfax|WA|||https://www.colfaxnaz.org/
-w936775955|Truth Baptist Church|46.4123|-117.0218|baptist|812 8th Street|Lewiston|ID|83501
-w936799227|Episcopal Church of the Nativity|46.4128|-117.0212|episcopal||Lewiston|ID
+w921028400|Peace Lutheran Church|46.8837|-117.3658|lutheran|309 North Lake Street|Colfax|WA|99111|(509) 397-2121|https://peacelutherancolfax.org/
+w921028401|Colfax Church of the Nazarene|46.8921|-117.3619|nazarene|1103 North Morton Street|Colfax|WA|99111|(509) 397-2242|https://www.colfaxnaz.org/
+w936775955|Truth Baptist Church|46.4123|-117.0218|baptist|812 8th Street|Lewiston|ID|83501|(208) 413-7939|http://www.TruthLewiston.com/
+w936799227|Episcopal Church of the Nativity|46.4128|-117.0212|episcopal|731 8th St|Lewiston|ID|83501|(208) 743-9121|http://nativitylewiston.org/
 w940582727|LaCrosse United Methodist Church|46.8133|-117.8785|methodist|301 East 3rd Street|LaCrosse|WA
 w940582728|St. Joseph Catholic Church|46.8135|-117.8777|catholic|308 East 2nd Street|LaCrosse|WA
-w940582731|Country Bible Church|46.7777|-117.7030|nondenom||LaCrosse|WA
+w940582731|Country Bible Church|46.7777|-117.7030|nondenom|23552 WA-127|LaCrosse|WA|99143|(509) 549-3630|http://countrybiblechurch.org

@@ -1,35 +1,91 @@
-n291042663|Chisholm Baptist Church|47.4830|-92.8982|baptist||Chisholm|MN
-n3256408863|Immanuel Evangelical Lutheran Church|47.8059|-92.2746|lutheran|304 Spruce Street|Tower|MN|55790
-n3256422995|St. Martin's Catholic Church|47.8071|-92.2674|catholic|107 North 3rd Street|Tower|MN|55790
-n3256427460|St. James Presbyterian Church|47.8061|-92.2747|presbyterian|302 Spruce Street|Tower|MN|55790
-n3256440667|St. Paul's Lutheran Church|47.8159|-92.2386|lutheran|36 Church Street|Soudan|MN|55782
+n291042663|Chisholm Baptist Church|47.4830|-92.8982|baptist|5001 Co Hwy 5|Chisholm|MN|55719|(218) 618-1022|http://www.chisholmbaptist.org/
+n3256408863|Immanuel Evangelical Lutheran Church|47.8059|-92.2746|lutheran|304 Spruce Street|Tower|MN|55790|(218) 753-2378|http://www.immanuel-fishlake.org
+n3256422995|St. Martin's Catholic Church|47.8071|-92.2674|catholic|107 North 3rd Street|Tower|MN|55790|(218) 753-4310|http://www.dioceseduluth.org/Tower--St--Martin
+n3256427460|St. James Presbyterian Church|47.8061|-92.2747|presbyterian|302 Spruce Street|Tower|MN|55790|(218) 753-6005|http://www.stjamestowermn.com
+n3256440667|St. Paul's Lutheran Church|47.8159|-92.2386|lutheran|36 Church Street|Soudan|MN|55782|(218) 753-5341
 n3256680667|St. Mary's Episcopal Church|47.8065|-92.2689|episcopal|201 North 2nd Street|Tower|MN|55790
-n3256696985|Soudan Baptist Church|47.8157|-92.2391|baptist|32 Church Street|Soudan|MN|55782
-n4421463370|Saint Joseph's Catholic Church|47.4844|-92.4741|catholic||Gilbert|MN
-n5792870682|Evangelical Covenant Church|47.8531|-92.6863|||Cook|MN
+n3256696985|Soudan Baptist Church|47.8157|-92.2391|baptist|32 Church Street|Soudan|MN|55782|(218) 753-3902
+n4421463370|Saint Joseph's Catholic Church|47.4844|-92.4741|catholic|515 Summit St N|Gilbert|MN|55741|(218) 741-9551|https://www.resj.org
+n5792870682|Evangelical Covenant Church|47.8531|-92.6863||11 2nd St E|Cook|MN|55723|(218) 666-2266|http://www.cookcovenantchurch.com
 n5893721922|Messiah Lutheran Church|47.5189|-92.5922|lutheran|Enterprise Dr S|Mountain Iron|MN|55768
-n7985607616|Holy Rosary Church|47.5319|-92.2385|catholic||Aurora|MN
-n7985607618|United Methodist Church-Aurora|47.5312|-92.2347|methodist||Aurora|MN
-n7985607658|Redeemer Lutheran Church|47.5278|-92.2474|lutheran||Aurora|MN
-n7985832288|Our Savior's Lutheran Church|47.5237|-92.2326|lutheran||Aurora|MN
-n7985832296|Assembly of God Church|47.5169|-92.2344|pentecostal||Aurora|MN
-n7985832297|First Baptist Church|47.5166|-92.2351|baptist||Aurora|MN
-n8679989008|Expectancy|47.5326|-92.6199|||Mountain Iron|MN
-n8870787391|Hope Lutheran Church|47.6581|-92.2238|lutheran|5088 Highway 21|Embarrass|MN|55732|(218) 984-2037
-w1207621897|Chisholm United Methodist Church|47.4860|-92.8809|methodist|307 1st Avenue Southwest|Chisholm|MN
-w1207622166|St Joseph's Catholic Church|47.4850|-92.8814|catholic|113 4th Street Southwest|Chisholm|MN
-w1207622218|Faith Lutheran (ELCA) Church|47.4860|-92.8804|lutheran|302 1st Avenue Southwest|Chisholm|MN
-w1235004101|Hope Lutheran Church Toivola|47.1668|-92.8085|lutheran||Toivola|MN
+n7985607616|Holy Rosary Church|47.5319|-92.2385|catholic|16 W 5th Ave N|Aurora|MN|55705|(218) 229-3210
+n7985607618|United Methodist Church-Aurora|47.5312|-92.2347|methodist|110 E 4th Ave N|Aurora|MN|55705|(218) 229-2113|http://auroramnumc.org/
+n7985607658|Redeemer Lutheran Church|47.5278|-92.2474|lutheran|500 Central Ave W|Aurora|MN|55705|(218) 229-3208|https://gloriadeivirginia.360unite.com/welcome
+n7985832288|Our Savior's Lutheran Church|47.5237|-92.2326|lutheran|302 S 2nd St E|Aurora|MN|55705|(218) 229-3214|http://www.oslcaurora.org/
+n7985832296|Assembly of God Church|47.5169|-92.2344|pentecostal||Aurora|MN||(218) 229-2183|http://ag.org
+n7985832297|First Baptist Church|47.5166|-92.2351|baptist|5491 Poplar St|Aurora|MN|55705|(218) 229-2672|http://www.cbinternet.com/~fbca
+n8679989008|Expectancy|47.5326|-92.6199||8861 Main St|Mountain Iron|MN|55768|(218) 735-1132|http://www.expectancy.live/
+n8870787391|Hope Lutheran Church|47.6581|-92.2238|lutheran|5088 Highway 21|Embarrass|MN|55732|(218) 984-2037|https://sites.google.com/view/hlc-embarrass-mn
+o101975352835725|Christian Way Fellowship AOG|47.0708|-92.7334||9996 Elm St|Meadowlands|MN|55765|(218) 427-2397|http://www.mnaog.org
+o104944099233375|St Archangel Michael Orthodox Church|47.4018|-92.9304|orthodox|710 E 40th St|Hibbing|MN|55746|(218) 254-4112|http://www.saintarchangelmichael.org
+o10668388927253|First Baptist Church|47.8552|-92.6853|baptist|210 1st Ave NE|Cook|MN|55723|(218) 666-5979|http://www.firstbaptistcook.org/
+o106984035666680|Hope Evangelical Church|47.1758|-92.4787||9191 US-53|Cotton|MN|55724|(218) 482-3445|http://www.hopeevangelical.org
+o110833685720672|North Hope Church|47.5322|-92.2557||802 W 3rd Ave N|Aurora|MN|55705|(218) 288-1007|http://www.northhopechurch.org/
+o110911452332869|Riverside Chapel|47.3646|-92.5994||8706 Church Ln|Forbes|MN|55738|(218) 744-6155|https://www.riversidechapelforbesefc.org/
+o127209050819062|Heritage Trail Bible Church|47.4981|-92.4065|nondenom|5266 Heritage Trail|Gilbert|MN|55741|(218) 741-7418|http://www.heritagetrailbiblechurch.org
+o131101040451466|Grace Baptist Church|47.5172|-92.5348|baptist|705 S 3rd Ave W|Virginia|MN|55792|(218) 749-1426|http://gracebaptistvirginia.org/
+o142314483048485|Chisholm Assembly of God|47.4807|-92.8886|pentecostal|430 Iron Dr|Chisholm|MN|55719|(218) 254-0026|http://chisholmag.com/
+o149422849348246|Church of St. John the Baptist (Catholic)|47.5203|-92.5344|baptist||Virginia|MN
+o150990573039604|Legacy Church|47.5112|-92.5609||5465 Mountain Iron Dr #400|Mountain Iron|MN|55792|(218) 219-3844|http://www.legacyquadcitiesmn.com
+o151707429298883|First Baptist Church|47.4006|-92.9318|baptist|605 E 41st St|Hibbing|MN|55746|(218) 263-6672|http://www.hibbingbaptist.org/
+o153311667637035|North Star Church|47.4273|-92.9399||212 E Howard St|Hibbing|MN|55746|(218) 263-1403|https://northstarchurchofhibbing.snappages.site/
+o155820465136047|Good Shepherd Lutheran Church|47.5204|-92.5346|lutheran|230 3rd St S|Virginia|MN|55792|(218) 750-9332|https://www.youtube.com/@GoodShepherdVirginia/videos
+o156042711126871|St. Basil of Ostrog Serbian Orthodox Church|47.4839|-92.8910|orthodox|543 6th St SW|Chisholm|MN|55719|(218) 208-4590|https://www.stbasilofostrog.org/
+o160381815449495|Rockwell Church|47.4868|-92.5293||93 Midway Dr|Virginia|MN|55792|(218) 741-4446|https://wellfaith.buzzsprout.com/
+o165202457241995|Gilbert Community Church|47.4889|-92.4675|nondenom|202 Wisconsin Ave W|Gilbert|MN|55741|(218) 741-1614|http://www.gilbertcommunityumc.org/
+o169345963504787|Church of the Holy Family (Catholic)|47.4642|-92.5383|catholic||Eveleth|MN
+o170678177595049|Grace Lutheran Church (LCMS)|47.4982|-92.8864|lutheran|508 9th St NW|Chisholm|MN|55719|(218) 254-3466|http://www.gracelutheranchisholm.org
+o178721168971350|Our Lady of Sacred Heart Church|47.4932|-92.7798|catholic|118 Pennsylvania Ave|Buhl|MN|55713|(218) 254-5703|http://www.buhlchisholmcatholic.org
+o178974957810680|Lakeland Baptist Church|47.4402|-92.3426|baptist|4441 Lost Lake Rd|Gilbert|MN|55741|(218) 865-4691
+o189557269013122|Our Savior's Lutheran Church|47.4241|-92.9360|lutheran|501 E 23rd St|Hibbing|MN|55746|(218) 263-7422|http://oslchibbing.org/
+o191497100101162|Evangelical Free Church of Embarrass|47.6748|-92.2792||5606 Taylor Rd|Embarrass|MN|55732|(218) 984-3402|https://efreechurch.com/
+o194252168075233|St Mark's Lutheran Church|47.4144|-92.2597|lutheran|4096 County Road 100|Aurora|MN|55705|(218) 638-2222|http://www.frontiernet.net/~stmarkspalo
+o206375797686315|North Star Church|47.3978|-92.9556||704 W 41st St|Hibbing|MN|55746|(218) 929-9020|https://www.northstarhibbing.org
+o20864267833075|Iron Range Baptist Church KJV|47.4014|-92.6714|baptist|9357 MN-37|Iron|MN|55751|(218) 227-6305
+o209381127903356|Open Door Church|47.4061|-92.9542||12025 Corey Tracts Rd|Hibbing|MN|55746|(218) 262-1796|https://linktr.ee/opendoorchurchhibbing
+o209443676063375|North Star Church Virginia|47.5253|-92.5332||302 N 2nd Ave W|Virginia|MN|55792|(218) 741-2400|http://www.northstarvirginia.org/
+o216401108009819|Hibbing Seventh-Day Adventist Church|47.4141|-92.9366|adventist|418 E 31st St|Hibbing|MN|55746|(218) 263-8669|https://www.adventistdirectory.org
+o226121887574619|First Lutheran Church|47.4249|-92.9394|lutheran|2201 3rd Ave E|Hibbing|MN|55746|(218) 263-8388|http://www.firsthibbing.org/
+o231674173224817|Sand Lake Chapel|47.6606|-92.6417||9038 Biss Rd|Britt|MN|55710|(218) 741-1899|http://umcfellowship.org/Northern_Minnesota_Churches/Sand_Lake_Chapel
+o238477806042795|Hibbing Alliance Church|47.3988|-92.9438||4220 3rd Ave W|Hibbing|MN|55746|(218) 262-6685|http://www.hibbingalliance.org/
+o241419467190015|St Mary's Church|47.8521|-92.6793|catholic|124 5th St SE|Cook|MN|55723|(218) 666-5334
+o24207964760345|Biwabik Covenant Church|47.5281|-92.3348||700 Vermilion Trail|Biwabik|MN|55708|(218) 865-6216|https://www.youtube.com/@biwabikcovenantchurch3693
+o247953522840721|Trinity Lutheran Church|47.8501|-92.6863|lutheran|231 2nd St E|Cook|MN|55723|(218) 666-5965|http://www.trinitycook.org/
+o248530987481576|Resurrection Catholic Church|47.4626|-92.5383|catholic|301 Adams Ave|Eveleth|MN|55734|(218) 744-3277|http://resurrectioncatholicchurch1.placeweb.site
+o248718290037084|True Hope Fellowship|47.4902|-92.5223||1 Sunrise Dr|Virginia|MN|55792|(218) 741-2124|http://www.truehopefellowship.com/
+o254191727249230|Hibbing Christian Assembly|47.4249|-92.9433||2201 2nd Ave W|Hibbing|MN|55746|(218) 263-8938|https://give.tithe.ly/
+o260054030715843|Virginia Church of Christ|47.5061|-92.5524|churchofchrist|1114 20th St S|Virginia|MN|55792|(218) 741-5205|http://www.virginiachurchofchrist.com
+o264187169810893|Abundant Life Church|47.4010|-92.9185||1637 E 40th St|Hibbing|MN|55746|(218) 263-5433|http://www.alchibbing.org/
+o268842793780247|St James Episcopal Church|47.4264|-92.9337|episcopal|2028 7th Ave E|Hibbing|MN|55746|(218) 263-5764|http://stjamesepiscopalchurch.org/
+o270592946957857|Grace Lutheran Church|47.4031|-92.9516|lutheran|4010 9th Ave W|Hibbing|MN|55746|(218) 263-3955|http://www.gracehibbing.com/
+o278832697067522|Woodlands Bible Church|47.4615|-92.5376|nondenom|204 Adams Ave|Eveleth|MN|55734|(218) 248-8155|http://www.woodlandsbible.org/
+o279763227269566|Community United Church of Christ|47.5329|-92.3423|ucc|501 Main St|Biwabik|MN|55708|(218) 865-6621|http://www.ucc.org/
+o280084248174277|Palo Congregational Church|47.3839|-92.2609|ucc|5530 Loop 36|Aurora|MN|55705|(218) 638-2902
+o30344319039050|Grace & Truth Bible Church|47.5304|-92.2452|nondenom|404 W 3rd Ave N|Aurora|MN|55705|(218) 229-3831|http://www.gtbconline.com
+o34903763964143|Blessed Sacrament Parish|47.4284|-92.9363|catholic|1924 5th Ave E|Hibbing|MN|55746|(218) 262-1694|http://www.blsachibbing.org
+o42335496447432|Gloria Dei Lutheran Church|47.6708|-92.4191|lutheran|6959 Highway 169|Virginia|MN|55792|(218) 741-1977|http://www.gloriadeilutheranschool.net
+o48854940333736|Wesley United Methodist Church|47.4241|-92.9388|methodist|303 E 23rd St|Hibbing|MN|55746|(218) 263-3653|http://www.unitedmethodisthibbing.org/
+o51240533029138|Hibbing First Assembly Of God|47.4011|-92.9184|pentecostal|1637|Hibbing|MN|55746|(218) 263-7848
+o54859969235302|First Lutheran Church|47.4935|-92.7774|lutheran|320 Pennsylvania Ave|Buhl|MN|55713|(218) 258-3876|http://firstlutheransd.org
+o79954579246457|Cornerstone Family Church|47.5232|-92.5377||415 Chestnut St|Virginia|MN|55792|(218) 750-7595
+o81434604053498|St. John's Catholic Church|47.5326|-92.3400|catholic|600 Main Street|Biwabik|MN|55708|(218) 865-6774|http://www.dioceseduluth.org/index.php
+o90776994774578|St Paul's Episcopal Church|47.5206|-92.5344|episcopal|231 3rd St S|Virginia|MN|55792|(218) 741-1379|http://stpaulsespiscopalchurch.placeweb.site
+o91581806466556|Pike Apostolic Lutheran Church|47.6472|-92.4228|pentecostal|6997 Oberg Rd|Embarrass|MN|55732|(218) 741-8354
+o98734924039725|Faith United Lutheran Church|47.4008|-92.6294|lutheran|8964 MN-37|Iron|MN|55751|(218) 744-2784|https://www.faithunitedlutheran.org/
+w1207621897|Chisholm United Methodist Church|47.4860|-92.8809|methodist|307 1st Avenue Southwest|Chisholm|MN|55719|(218) 254-4241|http://www.umc.org
+w1207622166|St Joseph's Catholic Church|47.4850|-92.8814|catholic|113 4th Street Southwest|Chisholm|MN|55719|(218) 254-5703|http://www.chisholmbuhlcatholic.org/
+w1207622218|Faith Lutheran (ELCA) Church|47.4860|-92.8804|lutheran|302 1st Avenue Southwest|Chisholm|MN|55719|(218) 254-2251|http://www.faithlutheranchisholm.org
+w1235004101|Hope Lutheran Church Toivola|47.1668|-92.8085|lutheran|10672 Arkola Rd|Toivola|MN|55765|(218) 427-2779
 w441983599|Sacred Heart Church|47.5338|-92.5426|catholic||Virginia|MN
 w442508089|Virginia Bible Chapel|47.5182|-92.5418||600 South 7th Avenue West|Virginia|MN|55792|(218) 741-4833|https://www.virginiabiblechapel.org/
 w442528501|Hope Community Presbyterian Church|47.5216|-92.5383|presbyterian|212 South 5th Avenue West|Virginia|MN|55792|(218) 741-7336|https://hopecommunitypc.org/
 w442870004|Our Savior's Lutheran Church|47.5165|-92.5509|lutheran|1111 8th Street South|Virginia|MN|55792|(218) 741-6207|https://www.oslcmn.com/
-w442997018|Trinity Lutheran Church|47.5118|-92.5465|lutheran||Virginia|MN
+w442997018|Trinity Lutheran Church|47.5118|-92.5465|lutheran|900 13th St S|Virginia|MN|55792|(218) 741-1911|http://tlcvirginiamn.com/
 w443116218|Gethsemane Lutheran Church|47.5196|-92.5472|lutheran|901 4th Street South|Virginia|MN|55792|(218) 741-4961|http://www.gelc.info.php53-9.dfw1-2.websitetestlink.com/
 w443116221|The Salvation Army|47.5190|-92.5528|salvation|507 South 12th Avenue West|Virginia|MN|55792|(218) 741-1889|https://www.salvationarmyusa.org/
-w443116227|Peace United Methodist Church|47.5207|-92.5472|methodist|303 South 9th Avenue West|Virginia|MN|55792|(218) 741-7738
-w443691682|United In Christ Lutheran Church|47.4646|-92.5218|lutheran|201 Station 44 Road|Eveleth|MN|55734|(218) 744-2694
-w562581026|Blessed Sacrament Catholic Church|47.4232|-92.9331|catholic||Hibbing|MN
-w848629587|Faith Lutheran Church Lutheran church|47.5203|-92.1384|lutheran||Hoyt Lakes|MN
+w443116227|Peace United Methodist Church|47.5207|-92.5472|methodist|303 South 9th Avenue West|Virginia|MN|55792|(218) 741-7738|http://www.werpeaceumc.com/
+w443691682|United In Christ Lutheran Church|47.4646|-92.5218|lutheran|201 Station 44 Road|Eveleth|MN|55734|(218) 744-2694|http://www.unitedinchristlutheran.org
+w562581026|Blessed Sacrament Catholic Church|47.4232|-92.9331|catholic|2310 7th Ave E|Hibbing|MN|55746|(218) 262-5541|http://blessedsacramenthibbing.org/
+w848629587|Faith Lutheran Church Lutheran church|47.5203|-92.1384|lutheran|301 Kennedy Memorial Dr|Hoyt Lakes|MN|55750|(218) 225-2715|http://www.faithlutheranhoytlakes.com/
 w848629598|Queen of Peace Rectory|47.5197|-92.1339|||Hoyt Lakes|MN
 w848629604|Trinity United Methodist Church|47.5191|-92.1339|methodist||Hoyt Lakes|MN

@@ -1,24 +1,24 @@
-n2485805584|Hydro Methodist Church|35.5502|-98.5787|methodist||Hydro|OK
-n2485809312|Hydro Christian Church|35.5496|-98.5747|||Hydro|OK
-n2485809315|Hydro Church of Christ|35.5493|-98.5744|churchofchrist||Hydro|OK
-n2485810618|Bethel Mennonite|35.5510|-98.5707|mennonite||Hydro|OK
-n357385413|Apache Church|35.0876|-98.4712|||Fort Cobb|OK
-n357387733|Caddo Church|35.1039|-98.4214|||Fort Cobb|OK
+n2485805584|Hydro Methodist Church|35.5502|-98.5787|methodist|589 Arapaho Ave|Hydro|OK|73048|(405) 663-2516
+n2485809312|Hydro Christian Church|35.5496|-98.5747|mennonite|94948 N 2450 Rd|Hydro|OK|73048|(405) 663-2301|https://pvmcok.org/
+n2485809315|Hydro Church of Christ|35.5493|-98.5744|churchofchrist|300 E Main St|Hydro|OK|73048|(405) 663-2095|http://hydrochurchofchrist.com/
+n2485810618|Bethel Mennonite|35.5510|-98.5707|mennonite|612 Coffee St|Hydro|OK|73048|(405) 663-2749
+n357385413|Apache Church|35.0876|-98.4712|baptist|County Road 1330|Fort Cobb|OK|73038
+n357387733|Caddo Church|35.1039|-98.4214|baptist||Fort Cobb|OK
 n357387859|Canaan Church|35.3284|-98.1306|||Minco|OK
 n357388115|Carnegie Church|35.0823|-98.5592|||Carnegie|OK
 n357388332|Cedar Church|35.6095|-98.6506|||Weatherford|OK
-n357388352|Cedar Creek Church|35.0923|-98.5867|||Carnegie|OK
+n357388352|Cedar Creek Church|35.0923|-98.5867|||Carnegie|OK|||http://www.yellowpages.com/carnegie-ok/cedar-creek-united-methodist-church
 n357388440|Cedar Valley Church|35.4520|-98.4834|||Hinton|OK
 n357389043|Church of the First Born|35.7831|-98.6148|||Thomas|OK
-n357389357|Cogar Church|35.3331|-98.1489|||Binger|OK
-n357389401|Coleman Chapel|35.6814|-98.1709|||Calumet|OK
+n357389357|Cogar Church|35.3331|-98.1489|methodist|16016 County Street 2720|Binger|OK|73059|(405) 530-2000|https://www.okumc.org/churchdetail/178449
+n357389401|Coleman Chapel|35.6814|-98.1709||16430 N Maple Rd|Calumet|OK|73014|(405) 998-1937|http://iolok.com
 n357390330|Deep Dale Church|35.5362|-98.2192|||Calumet|OK
 n357391460|Elderberry Church|35.0437|-98.1184|||Verden|OK
-n357391993|Etna Church|35.7009|-98.5429|||Watonga|OK
+n357391993|Etna Church|35.7009|-98.5429|methodist|RR 1 Box 60|Watonga|OK|73040|(580) 623-4283
 n357392990|Friendship Church|35.2404|-98.0246|||Pocasset|OK
 n357393525|Grandview Church|35.6967|-98.2645|||Geary|OK
 n357394363|Hazel Dell Church|35.3628|-98.0784|||Union City|OK
-n357394382|Heaston Church|35.4642|-98.0784|||El Reno|OK
+n357394382|Heaston Church|35.4642|-98.0784||7501 S Heaston Rd|El Reno|OK|73036|(405) 262-9035|http://www.heastonchurch.com/
 n357394487|Herold Church|35.3600|-98.9226|||Bessie|OK
 n357394732|Highland Church|35.2181|-98.4639|||Eakly|OK
 n357395248|Independence Church|35.7689|-98.9123|||Custer City|OK
@@ -31,15 +31,15 @@ n357399127|Mount Vernon Church|35.1467|-98.6706|||Carnegie|OK
 n357399189|Mount Zion Church|35.4217|-98.5012|||Lookeba|OK
 n357399272|Mountain View Church|35.3570|-98.2362|||Binger|OK
 n357399453|New Harmony Church|35.1456|-98.6537|||Carnegie|OK
-n357399514|New Hope Church|35.0003|-98.1812|||Anadarko|OK
-n357400131|Oakdale Church|35.2912|-98.5003|||Eakly|OK
+n357399514|New Hope Church|35.0003|-98.1812|baptist|25194 County Road 1390|Anadarko|OK|73005|(405) 638-0176|http://baptist-church-online.org
+n357400131|Oakdale Church|35.2912|-98.5003|baptist|8049 State Highway 152|Eakly|OK|73053|(405) 797-3327|http://www.sasolo.com/oakdalembc
 n357400431|Olivet Church|35.6298|-98.0303|||El Reno|OK
 n357402132|Pleasant Hill Church|35.6245|-98.7742|||Weatherford|OK
-n357402229|Pleasant Valley Church|35.3889|-98.5703|||Eakly|OK
+n357402229|Pleasant Valley Church|35.3889|-98.5703|baptist|12041 OK-58|Eakly|OK|73048|(405) 542-7328
 n357402260|Pleasant View Church|35.1751|-98.5481|||Carnegie|OK
-n357402264|Pleasant View Mennonite Church|35.6389|-98.6320|mennonite||Weatherford|OK
-n357402805|Rainy Mountain Indian Mission|35.0492|-98.7906|baptist||Gotebo|OK
-n357402965|Red Rock Church|35.5453|-98.1314|||Calumet|OK
+n357402264|Pleasant View Mennonite Church|35.6389|-98.6320|mennonite|94948 N 2450 Rd|Weatherford|OK|73048|(405) 663-2301|https://pleasant-view-mennonite-ok.hub.biz/
+n357402805|Rainy Mountain Indian Mission|35.0492|-98.7906|baptist||Gotebo|OK|||https://lindquist.cul.columbia.edu/catalog/burke_lindq_056_1217
+n357402965|Red Rock Church|35.5453|-98.1314|methodist|250 N Red Rock Rd|Calumet|OK|73014|(405) 893-2259|http://www.redrockumc.com/
 n357402980|Red Stone Church|35.0703|-98.3576|||Anadarko|OK
 n357403393|Rock Springs Church|35.1306|-98.2476|||Anadarko|OK
 n357403627|Roseland Church|35.8420|-98.8801|||Thomas|OK
@@ -53,104 +53,215 @@ n357409257|Zion Church|35.4501|-98.7654|||Weatherford|OK
 n357409265|Zion Church|35.6753|-98.6859|||Thomas|OK
 n357413084|Chapel Hill Church|35.4938|-98.8852|||Clinton|OK
 n357413548|Botone Memorial Church|35.0867|-98.5323|||Carnegie|OK
-n357459496|Church of the Nazarene|35.0703|-98.2498|nazarene||Anadarko|OK
+n357459496|Church of the Nazarene|35.0703|-98.2498|nazarene|601 W Virginia Ave|Anadarko|OK|73005|(580) 467-1990
 n357459500|First Baptist Church|35.0751|-98.2537|baptist||Anadarko|OK
-n357459505|First Christian Church|35.0748|-98.2456|disciples||Anadarko|OK
-n357459515|Grace Church|35.0728|-98.2417|||Anadarko|OK
-n357459520|Greater First Baptist Church|35.0787|-98.2362|baptist||Anadarko|OK
-n357459526|Indian Capital Baptist Church|35.0795|-98.2409|baptist||Anadarko|OK
-n357459532|Saint Pauls United Methodist Church|35.0781|-98.2384|methodist||Anadarko|OK
+n357459505|First Christian Church|35.0748|-98.2456|disciples|212 SW 2nd St|Anadarko|OK|73005|(405) 247-3093|https://anadarkofirst.tithelysetup.com/
+n357459515|Grace Church|35.0728|-98.2417|||Anadarko|OK||(405) 247-3521|http://www.experiencegrace.org/
+n357459520|Greater First Baptist Church|35.0787|-98.2362|baptist|502 E Washington St|Anadarko|OK|73005|(405) 247-3677|http://www.churchfinder.com/churches/ok/anadarko/greater-first-baptist-church
+n357459526|Indian Capital Baptist Church|35.0795|-98.2409|baptist|116 W Kansas Ave|Anadarko|OK|73005
+n357459532|Saint Pauls United Methodist Church|35.0781|-98.2384|methodist|305 E Washington Ave|Anadarko|OK|73005|(405) 247-7522|http://www.okumc.org/churchdetail/178319
 n357459535|Saint Thomas Lutheran Church|35.0581|-98.2448|lutheran||Anadarko|OK
 n357459538|Victory Assembly of God|35.0706|-98.2373|pentecostal||Anadarko|OK
-n357459543|Virginia Avenue Baptist Church|35.0703|-98.2364|baptist||Anadarko|OK
+n357459543|Virginia Avenue Baptist Church|35.0703|-98.2364|baptist|601 E Virginia Ave|Anadarko|OK|73005|(405) 247-3051
 n357460554|First Christian Church|35.1073|-98.6017|disciples||Carnegie|OK
 n357460615|Bible Baptist Church|35.0326|-98.9498|baptist||Gotebo|OK
 n357460649|Faith Baptist Church|35.0578|-98.0039|baptist||Chickasha|OK
-n357460906|Broadway Heights Baptist Church|35.5100|-98.9801|baptist||Clinton|OK
-n357460910|Church of Christ|35.5162|-98.9881|churchofchrist||Clinton|OK
+n357460906|Broadway Heights Baptist Church|35.5100|-98.9801|baptist|431 S 16th St|Clinton|OK|73601|(580) 323-1932|https://broadwayheights.church/contact
+n357460910|Church of Christ|35.5162|-98.9881|churchofchrist|2601 Custer Ave|Clinton|OK|73601|(580) 323-1648|http://www.clintonokcoc.org
 n357460924|Clinton Indian Baptist Church|35.5164|-98.9656|baptist||Clinton|OK
-n357460931|Cumberland Presbyterian Church|35.5134|-98.9981|presbyterian||Clinton|OK
-n357460938|Custer Avenue Baptist Church|35.5162|-98.9815|baptist||Clinton|OK
+n357460931|Cumberland Presbyterian Church|35.5134|-98.9981|presbyterian|500 S 30th St|Clinton|OK|73601|(580) 323-3440|http://www.cumberland.org/
+n357460938|Custer Avenue Baptist Church|35.5162|-98.9815|baptist|220 N 17th St|Clinton|OK|73601|(580) 323-1284|http://theavenueclinton.church/
 n357460943|Faith Christian Fellowship|35.5162|-98.9818|||Clinton|OK
 n357460948|Baptist Hispanic Mission|35.5167|-98.9779|baptist||Clinton|OK
 n357460954|First Assembly of God|35.5170|-98.9776|pentecostal||Clinton|OK
-n357460959|First Baptist Church|35.5145|-98.9715|baptist||Clinton|OK
+n357460959|First Baptist Church|35.5145|-98.9715|baptist|900 Frisco Ave|Clinton|OK|73601|(580) 323-1331|http://www.clintonfbc.com/
 n357460962|First Christian Church|35.4678|-98.9943|disciples||Clinton|OK
 n357460965|First Church of God|35.5139|-98.9756|pentecostal||Clinton|OK
 n357460969|First Mennonite Church|35.5078|-98.9840|mennonite||Clinton|OK
-n357460972|First United Methodist Church|35.5146|-98.9724|methodist||Clinton|OK
+n357460972|First United Methodist Church|35.5146|-98.9724|methodist|1001 Frisco Ave|Clinton|OK|73601|(580) 323-3179|http://www.clintonfumc.church/
 n357460975|Nazarene Church|35.5145|-98.9773|nazarene||Clinton|OK
-n357460979|Trinity Lutheran Church|35.5095|-98.9765|lutheran||Clinton|OK
+n357460979|Trinity Lutheran Church|35.5095|-98.9765|lutheran|440 S 13th St|Clinton|OK|73601|(580) 323-2052|http://www.lutheranpartnersok.org/clinton
 n357460982|Pentecostal Holiness Church|35.5178|-98.9815|pentecostal||Clinton|OK
-n357460992|Templo Monte Sinai Church|35.5103|-98.9643|||Clinton|OK||||||es
-n357461127|Bible MB Church|35.3006|-98.9889|||New Cordell|OK
-n357461137|First Assembly of God Church|35.3056|-98.9892|pentecostal||New Cordell|OK
+n357460992|Templo Monte Sinai Church|35.5103|-98.9643|||Clinton|OK|73601|||||es
+n357461127|Bible MB Church|35.3006|-98.9889||1020 N Market St|New Cordell|OK|73632|(580) 832-3287|https://bible-m-b-church.hub.biz/
+n357461137|First Assembly of God Church|35.3056|-98.9892|pentecostal|1502 N Market St|New Cordell|OK|73632|(580) 832-2819
 n357461142|First Presbyterian Church|35.2927|-98.9899|presbyterian||New Cordell|OK
-n357463217|United Methodist Church|35.0825|-98.0890|methodist||Verden|OK
-n357463374|Saint Rose of Lima Catholic Church|35.8539|-98.4190|catholic|900 North Clarence Nash Boulevard|Watonga|OK|73772|(405) 375-4581
+n357463217|United Methodist Church|35.0825|-98.0890|methodist|109 Main St|Verden|OK|73092|(405) 453-7170|http://www.umc.org
+n357463374|Saint Rose of Lima Catholic Church|35.8539|-98.4190|catholic|900 North Clarence Nash Boulevard|Watonga|OK|73772|(405) 375-4581|https://catholicmasstime.org/church/st-rose-of-lima/14099
 n357463381|Christ Gospel Church|35.8512|-98.4045|||Watonga|OK
-n357463388|Christian Church|35.8478|-98.4134|||Watonga|OK
-n357463395|Church of Christ|35.8532|-98.4153|churchofchrist||Watonga|OK
-n357463401|Church of God in Christ|35.8430|-98.4059|pentecostal||Watonga|OK
-n357463405|First Assembly of God Church|35.8478|-98.4015|pentecostal||Watonga|OK
-n357463409|First Baptist Church|35.8470|-98.4137|baptist||Watonga|OK
-n357463415|Mount Calvary Lutheran Church|35.8503|-98.4162|lutheran||Watonga|OK
+n357463388|Christian Church|35.8478|-98.4134||400 N Noble Ave|Watonga|OK|73772|(580) 623-7600|http://www.watongachristian.com/
+n357463395|Church of Christ|35.8532|-98.4153|churchofchrist|912 N Leach Ave|Watonga|OK|73772|(580) 623-4704|http://www.watongachurchofchrist.org/
+n357463401|Church of God in Christ|35.8430|-98.4059|pentecostal|210 S Spiece Ave|Watonga|OK|73772|(580) 747-0830
+n357463405|First Assembly of God Church|35.8478|-98.4015|pentecostal||Watonga|OK||(580) 623-5696|http://www.ag.org/
+n357463409|First Baptist Church|35.8470|-98.4137|baptist|301 N Noble Ave|Watonga|OK|73772|(580) 623-5158|https://youthcamp.oklahomabaptists.org/registrations/790f5243-bada-40d0-82dc-77cd17c9f33e/camper_forms/new
+n357463415|Mount Calvary Lutheran Church|35.8503|-98.4162|lutheran|621 N Leach Ave|Watonga|OK|73772|(580) 623-5099|http://www.mclcgalesburg.org/index.php
 n357463420|Pentecostal Church of God|35.8434|-98.4167|pentecostal||Watonga|OK
-n357463427|Trinity Baptist Church|35.8539|-98.4195|baptist||Watonga|OK
+n357463427|Trinity Baptist Church|35.8539|-98.4195|baptist|700 N Clarence Nash Blvd|Watonga|OK|73772|(580) 623-7287|http://trinityvail.com/
 n357463441|United Meethodist Church|35.8487|-98.4123|||Watonga|OK
 n357463493|Catholic Parish Hall|35.5323|-98.6990|catholic||Weatherford|OK
-n357463498|Church of Christ|35.5384|-98.6845|churchofchrist||Weatherford|OK
-n357463501|Church of the Nazarene|35.5273|-98.7112|nazarene||Weatherford|OK
-n357463504|Emmanuel Baptist Church|35.5331|-98.7006|baptist||Weatherford|OK
-n357463509|Federated Church|35.5284|-98.7081|||Weatherford|OK
+n357463498|Church of Christ|35.5384|-98.6845|churchofchrist|1701 Pine Ave|Weatherford|OK|73096|(580) 772-3434|http://weatherfordcoc.org/
+n357463501|Church of the Nazarene|35.5273|-98.7112|nazarene|301 W Franklin Ave|Weatherford|OK|73096|(580) 772-3471|https://www.swokdnaz.org
+n357463504|Emmanuel Baptist Church|35.5331|-98.7006|baptist|719 N Kansas St|Weatherford|OK|73096|(580) 772-3413|http://www.EBCWeatherford.com/
+n357463509|Federated Church|35.5284|-98.7081||302 N Custer St|Weatherford|OK|73096|(580) 772-3206|http://www.thefederatedchurch.net/
 n357463513|First Assembly of God Church|35.5414|-98.6776|pentecostal||Weatherford|OK
-n357463517|Pine Acres Mennonite Church|35.5389|-98.6865|mennonite||Weatherford|OK
-n357463521|First Baptist Church|35.5361|-98.6865|baptist||Weatherford|OK
-n357463524|Grace Lutheran Church|35.5299|-98.7067|lutheran||Weatherford|OK
+n357463517|Pine Acres Mennonite Church|35.5389|-98.6865|mennonite|1321 Lark Rd|Weatherford|OK|73096|(580) 772-2190|http://www.pineacres.org/
+n357463521|First Baptist Church|35.5361|-98.6865|baptist|1510 E Davis Ave|Weatherford|OK|73096|(580) 772-2771|http://www.fbcweatherford.com/
+n357463524|Grace Lutheran Church|35.5299|-98.7067|lutheran|120 E Proctor Ave|Weatherford|OK|73096|(580) 772-0266|https://grace-lutheran-church-5.square.site
 n357463528|First United Methodist Church|35.5341|-98.7131|methodist||Weatherford|OK
 n357463532|Restoration Church|35.5273|-98.7084|||Weatherford|OK
-n357463535|Southwestern Christian Church|35.5289|-98.6898|||Weatherford|OK
+n357463535|Southwestern Christian Church|35.5289|-98.6898|||Weatherford|OK||(580) 772-6052|https://southwesternchurch.com/pages/plan-a-visit
 n357463542|Saint Marks Episcopal Church|35.5314|-98.7184|episcopal||Weatherford|OK
 n357463545|Wesley Foundation Church|35.5342|-98.7124|||Weatherford|OK
 n357464991|Behel Assembly of God Church|35.0959|-98.4428|pentecostal||Fort Cobb|OK
-n357464993|First Baptist Church|35.0984|-98.4403|baptist||Fort Cobb|OK
+n357464993|First Baptist Church|35.0984|-98.4403|baptist|224 Towakonie Ave|Fort Cobb|OK|73038|(405) 643-2635|http://www.macedoniabaptistchurch.org
 n357465038|All-Tribes Community Church|35.6298|-98.3240|nondenom||Geary|OK
 n357465040|Christian Church Disciples|35.6298|-98.3198|||Geary|OK
 n357465042|Church of Christ|35.6300|-98.3195|churchofchrist||Geary|OK
 n357465044|Church of God|35.6320|-98.3198|pentecostal||Geary|OK
-n357465046|First Baptist Church|35.6314|-98.3201|baptist||Geary|OK
+n357465046|First Baptist Church|35.6314|-98.3201|baptist|204 W Main St|Geary|OK|73040|(405) 884-5505|http://garbc.org
 n357465048|First Mennonite Church|35.6333|-98.3170|mennonite||Geary|OK
-n357465051|First United Methodist Church|35.6312|-98.3209|methodist||Geary|OK
+n357465051|First United Methodist Church|35.6312|-98.3209|methodist|307 W Main St|Geary|OK|73040|(405) 884-2422|http://www.firstmethodistplano.org
 n357465053|Macedonia Baptist Church|35.6342|-98.3151|baptist||Geary|OK
-n357465055|Free Methodist Church|35.6237|-98.3167|methodist||Geary|OK
+n357465055|Free Methodist Church|35.6237|-98.3167|methodist|624 S Canadian Ave|Geary|OK|73040|(405) 884-6189|http://fmcusa.org/
 n357465352|Christian Church|35.4703|-98.3556|||Hinton|OK
-n357465357|Church of Christ|35.4695|-98.3584|churchofchrist||Hinton|OK
-n357465360|First Baptist Church|35.4723|-98.3573|baptist||Hinton|OK
-n357465362|Methodist Church|35.4706|-98.3581|methodist||Hinton|OK
-n357465463|Hydro First Baptist Church|35.5480|-98.5781|baptist||Hydro|OK
-n6456336379|Grace Assembly of God|35.5168|-98.7303|baptist|10345 OK 54|Weatherford|OK|73096
-n8893223482|First Baptist Church|35.0963|-98.7487|baptist|411 Randlett Street|Mountain View|OK||(580) 347-2561|https://fbcmountainview.com/wp/
-w1034068194|First Christian Church|35.7458|-98.7449|disciples||Thomas|OK
+n357465357|Church of Christ|35.4695|-98.3584|churchofchrist|307 S Spencer St|Hinton|OK|73047|(405) 542-6101
+n357465360|First Baptist Church|35.4723|-98.3573|baptist|120 N Clark St|Hinton|OK|73047|(405) 542-6151|http://www.fbchinton.org/
+n357465362|Methodist Church|35.4706|-98.3581|methodist|222 W Market|Hinton|OK|73047|(405) 542-3347|http://www.umc.org
+n357465463|Hydro First Baptist Church|35.5480|-98.5781|baptist|428 Arapaho Ave|Hydro|OK|73048|(405) 663-2386
+n6456336379|Grace Assembly of God|35.5168|-98.7303|baptist|10345 OK 54|Weatherford|OK|73096|(580) 774-1400|http://www.wfordgraceag.net
+n8893223482|First Baptist Church|35.0963|-98.7487|baptist|411 Randlett Street|Mountain View|OK|73062|(580) 347-2561|https://fbcmountainview.com/wp/
+o109272007260188|Pentecostal Holiness Church|35.4765|-98.3527|pentecostal|1400 N Broadway Ave|Hinton|OK|73047|(405) 542-6164|http://pentecostalholinesschurch3.placeweb.site
+o11293388453885|Gospel Lighthouse Church|35.0721|-98.2267||1102 E Central Blvd|Anadarko|OK|73005|(405) 247-9350|http://www.gospellighthouseanadarko.com/
+o113336689173404|Custer City First Baptist Church|35.6640|-98.8834|baptist||Custer City|OK||(580) 593-2378
+o116488815282358|The Lost Cowboy Church|35.2323|-98.2656||21051 County Rd 1230|Gracemont|OK|73042||http://thelostcowboychurch.org/
+o118767414440630|Freedom Worship Center|35.7457|-98.7557||211 N 15th St|Thomas|OK|73669|(580) 661-2743|http://www.fwcthomas.com/
+o120007663883798|Square Top Baptist Church|35.1108|-98.3014|baptist|31085 Squaretop Rd|Anadarko|OK|73005|(405) 247-9363|http://stbcanadarko.com/
+o120477076271418|Cedar Hill Church Of God|35.0571|-98.2672|pentecostal|1702 Lavaugh Rd|Anadarko|OK|73005
+o122744923474521|First Baptist Church|35.2928|-98.9901|baptist|215 N College St|New Cordell|OK|73632|(580) 832-2896|http://www.fbccordell.com
+o125693171290827|Binger church of Christ|35.3116|-98.3429|churchofchrist|116 W Cottonwood St|Binger|OK|73009|(405) 656-2477
+o126256153228310|Rock of Restoration Church|35.5356|-98.2393||120 S Walbaum Rd|Geary|OK|73014|(405) 884-2862|http://rorchurch.com/
+o126454742183302|Chief Cornerstone Baptist Church|35.6334|-98.3172|baptist|300 N Broadway|Geary|OK|73040|(405) 884-2734
+o126851301850493|Weatherford Indian Baptist Church|35.5283|-98.7117|baptist|304 N 7th St|Weatherford|OK|73096|(405) 677-5786
+o12758572705187|Loyal United Methodist Church|35.9739|-98.1187|methodist|319 Park Ave|Loyal|OK|73756|(405) 729-4265|http://www.umc.org/
+o128880694715985|Trinity Baptist Church of Weatherford, OK|35.5313|-98.7184|baptist|901 E Huber Ave|Weatherford|OK|73096|(580) 772-5975|http://www.trinityweatherford.net/
+o129784892697300|Saint John's Lutheran Church|35.4683|-98.3582|lutheran|400 S Spencer St|Hinton|OK|73047|(405) 542-6472
+o130348840757884|Fort Cobb Church of Christ|35.0967|-98.4397|churchofchrist|322 Ponjo Ave|Fort Cobb|OK|73038|(405) 643-2243|http://fortcobb.church/
+o133497033708682|Christian Church|35.6645|-98.8816||625 Orchard St|Custer City|OK|73639|(580) 593-2550|http://fcclife.me
+o135675570583003|FBC Anadarko StudentsCenter|35.0569|-98.2531|baptist|704 W Petree Rd|Anadarko|OK|73005|(405) 247-6629|http://www.fbcanadarko.org/
+o139249156525767|Oakdale Missionary Baptist Church|35.3630|-98.3665|baptist|8049 State Highway 152|Lookeba|OK|73053|(405) 797-3327|http://www.sasolo.com/oakdalembc
+o148811009927564|Pentecostal Holiness Church|35.0967|-98.7504|pentecostal|620 Randlett St|Mountain View|OK|73062|(580) 347-2726|http://www.iphc.org/
+o153955972025533|Crossroads Ministries|35.5509|-98.5786||619 N Arapaho Ave|Hydro|OK|73048|(405) 663-2864
+o155478925590996|Binger New Vision Church of God|35.3087|-98.3440|pentecostal|619 W Main St|Binger|OK|73009|(405) 687-1213
+o155926944547964|Koinonia Indian Mennonite Church|35.5114|-98.9403|mennonite|10348 N 2270 Rd|Clinton|OK|73601|(580) 366-1170
+o156018728455939|First Baptist Church of Arapaho|35.5779|-98.9583|baptist|601 Main St|Arapaho|OK|73620|(580) 323-0436
+o156145826851888|Alfalfa Baptist Church|35.2271|-98.6064|baptist||Carnegie|OK|73015|(580) 637-2530|http://caddobaptistassociation.com
+o158505887589311|Sickles Community Church|35.3557|-98.4516|nondenom|10151 County Road 1145|Lookeba|OK|73053|(405) 457-6531|https://sickles-community-church-ok.hub.biz
+o158710950610166|Southeast Church of Christ|35.5047|-98.9590|churchofchrist|900 Glenn Smith Rd|Clinton|OK|73601|(580) 323-3483|http://church-of-christ.org
+o163088094806020|First Baptist Church Thomas|35.7461|-98.7469|baptist|301 N Main St|Thomas|OK|73669|(580) 661-3839|https://fbcthomas.com/
+o170950915989831|First Baptist Church|35.7521|-98.7454|baptist|900 N 6th St|Thomas|OK|73669|(580) 661-2446|http://www.fbcweatherford.com
+o173987372849273|Oney Baptist Church|35.2331|-98.4106|baptist|208 E1230 Rd|Binger|OK|73001|(405) 643-5015|http://olneybaptistchurch.com
+o174733874761346|Swappingback Indian Baptist Church|35.6863|-98.2246|baptist|Swappingback Mission|Geary|OK|73040
+o177084403919302|Clinton Free Will Baptist Church|35.5206|-98.9767|baptist|700 N 13th St|Clinton|OK|73601|(580) 323-4831
+o177653787814538|Assembly of God Church|35.5732|-98.9662|pentecostal|1120 F St|Arapaho|OK|73620|(580) 323-7779|http://www.ag.org
+o17949022509674|The Way Church|35.3039|-98.9874||1307 N Glenn L English St|New Cordell|OK|73632
+o179692642656240|Weatherford Fumc|35.5339|-98.7131|methodist|817 N 7th St|Weatherford|OK|73096|(580) 772-5565|https://www.instagram.com/weatherfordfirstumc
+o184320338615749|First Baptist Church|35.7267|-98.3790|baptist|201 N 4th St|Greenfield|OK|73043|(580) 623-5891|http://lifewaylink.com/fbcgreenfield
+o185735475455415|New Hope Fellowship|35.5161|-98.9826||1805 Custer Ave|Clinton|OK|73601|(580) 323-4571|https://youtube.com/@newhopefellowshipchurch9168
+o188650557518876|Southside Church of Christ|35.5451|-98.5730|churchofchrist|428 E 2nd St|Hydro|OK|73048|(405) 663-8008|https://www.southside-churchofchrist.com/visit-us
+o190310311964419|4th and College Church of Christ|35.2959|-98.9900|churchofchrist|501 N College St|New Cordell|OK|73632|(580) 832-3283|http://4thandcollege.com/
+o19076301789703|Fort Cobb Methodist Church, Main St|35.0978|-98.4378|methodist|218 W Main St|Fort Cobb|OK|73038|(405) 643-2645
+o192353048443190|Templo de Alabanza Watonga|35.8446|-98.4122||109 N Weigle Ave|Watonga|OK|73772|||||es
+o193614722654960|Christian Church-Disciples of Christ|35.5284|-98.7075|disciples|302 N Custer St|Weatherford|OK|73096|(580) 772-3206
+o194531509748697|Native American Baptist|35.8389|-98.4164|baptist|399 N Washington|Canton|OK|73724|(580) 886-2875
+o195916236916054|Host Ministries|35.5134|-98.9676||605 Avant Ave|Clinton|OK|73601|(580) 323-2862
+o198529853768767|Chapel Hill United Methodist Church|35.4947|-98.8699|methodist|E1050 RD & N2310 RD|Clinton|OK|73601|(580) 225-0262
+o199817061772394|Christ Gospel Church|35.0710|-98.2374||416 E Kentucky Ave|Anadarko|OK|73005
+o201120509158641|Christian Church|35.5496|-98.5749||237 E Main St|Hydro|OK|73048|(405) 663-2694|http://fcclife.me
+o202210978100635|First Assembly of God|35.0683|-98.2464|pentecostal|216 W Alabama Ave|Anadarko|OK|73005|(405) 247-5528|https://help.tithe.ly/hc/en-us/articles/7270752061335
+o202437975531122|Cordell First United Methodist Church|35.2895|-98.9881|methodist|216 S Glenn L English St|New Cordell|OK|73632|(580) 832-3343|http://www.umc.org
+o204653583610057|The Edge Church|35.5143|-98.9645||101 S 4th St|Clinton|OK|73601|(855) 334-3248|http://theedge.church
+o209422333883400|Church of the Nazarene|35.1072|-98.6028|nazarene|7 Ash St|Carnegie|OK|73015|(580) 654-2629|http://www.nazarene.org/
+o211320961197815|Calumet United Methodist Church|35.6001|-98.1208|methodist|219 W 2nd St|Calumet|OK|73014|(405) 893-2259|http://www.CalumetUMC.com/
+o211660144134945|Freedom Fire Ministry|35.5568|-98.2093||23100 Jones Rd NW|Calumet|OK|73014
+o212034328217767|New Beginnings Assembly of God|35.3059|-98.9767|pentecostal|1221 E 14th St|New Cordell|OK|73632|(580) 832-2819|http://ag.org
+o214576078494143|Ola First Baptist Church|35.0522|-98.2721|baptist|205 Oliver Dr|Anadarko|OK|73005|(479) 489-5519
+o215214625960601|First Christian Church|35.6297|-98.3192|disciples|205 S Blaine Ave|Geary|OK|73040|(405) 884-5564|http://www.FCCGeary.com/
+o218162438567829|Oasis Church|35.8442|-98.4142||121 W Main St|Watonga|OK|73772|(580) 623-5271|https://www.oasisok.church/
+o219097627503848|Eagle City Christian Church|35.9342|-98.5854||74589 N 2477 Rd|Canton|OK|73724
+o219288219958384|Canaan Baptist Church|35.3129|-98.1309|baptist|17092 County Street 2730|Minco|OK|73059|(405) 966-2549
+o221612208971428|St. Ann's Catholic Church|35.2944|-98.9846|catholic|522 E 3rd St|New Cordell|OK|73632
+o222685939516236|Gracemont Assembly Of God|35.1881|-98.2604|pentecostal|Us 281|Gracemont|OK|73042|(405) 966-2468
+o223427165026862|First Christian Church|35.6022|-98.1201|disciples|203 N Flynn Ave|Calumet|OK|73014|(405) 893-2214
+o224832396640261|Judah House of Praise|35.2857|-98.9839||614 S Magnolia Ave|New Cordell|OK|73632|(580) 832-3155|http://www.judahhouse.org/ph
+o226024292238499|Liberty Church International|35.5273|-98.7083||109 W Franklin Ave|Weatherford|OK|73096|(580) 772-8007|http://lci.online/
+o227396080563796|Chi Alpha Campus Ministries|35.5337|-98.7048||806 N Bradley St|Weatherford|OK|73096
+o230997392485647|First United Methodist Church|35.0734|-98.2456|methodist|202 S W Oklahoma Ave|Anadarko|OK|73005|(405) 247-3175|http://www.umc.org/
+o232042214122135|Thomas Methodist Church - Thomas, OK|35.7466|-98.7453|methodist|216 E Kansas St|Thomas|OK|73669|(580) 661-3884|http://www.umc.org
+o234500012822246|Iglesia Bautista Tabernaculo de Adoracion|35.5192|-98.9770|baptist|519 N 14th St|Clinton|OK|73601|(580) 445-1400||||es
+o234758992255304|Abundant Life Worship Center 221 Hayes Clinton Okla|35.5122|-98.9630||222 Hayes Ave|Clinton|OK|73601
+o236951069514917|New Hope Missionary Baptist Church|35.8434|-98.4047|baptist|220 N Newer Ave|Watonga|OK|73772|(580) 623-3258
+o237875041186004|Cedar Lake Chapel|35.4250|-98.1938||21640 W 5th St|Hinton|OK|73047|(405) 284-6336
+o239787307410977|New Hope Church Pentecostal Holiness|35.1033|-98.6094|pentecostal|423 W 3rd St|Carnegie|OK|73015|(405) 590-9540|https://www.instagram.com/newhopecarnegie
+o241561272542697|Faith Church Hinton|35.4828|-98.3532||1006 N Broadway St|Hinton|OK|73047||http://www.faithchurch.family/hinton/
+o243506326672918|Colony Presbyterian Church|35.3489|-98.6768|presbyterian|285 E Seger St|Colony|OK|73021|(405) 929-7329|http://www.pcusa.org
+o243889586474566|Grove Kids Children's Ministry|35.4607|-98.7891||1860 Longmire Rd|Conroe|TX|77304|(936) 756-8988|https://www.conroechurch.org/grovekids/
+o246470511460811|Templo de Alabanza Weatherford|35.5416|-98.6776||1709 Lyle Rd|Weatherford|OK|73096|(405) 476-2087||||es
+o250662732776367|Watonga First United Methodist Church|35.8478|-98.4118|methodist|420 N Weigle Ave|Watonga|OK|73772|(580) 623-5122|http://www.umc.org/
+o251910343829508|Ware's Chapel United Methodist Church|35.0439|-98.3204|methodist|County Street 2621|Anadarko|OK|73005
+o252046205698643|Church of Christ|35.0598|-98.2518|churchofchrist|Church of Christ|Anadarko|OK|73005|(405) 247-5206|http://www.church-of-christ.org
+o254785562338339|The Crossing - Clinton Oklahoma|35.5173|-98.9763||1300 Dunn Ave|Clinton|OK|73601|(580) 323-2904|https://www.zeffy.com/en-US/donation-form/tithes-and-offering-5
+o257267893474687|Calvary Baptist Church|35.5534|-98.6842|baptist|10088 Lark Rd|Weatherford|OK|73096|(580) 772-1033|http://come2cbc.com/
+o267937051480185|Bethany Baptist Church|35.5102|-98.9605|baptist|100 E Locust Ave|Clinton|OK|73601|(580) 323-4867|http://www.go2bethany.com
+o272232735331469|Hinton Missionary Baptist Church|35.4557|-98.3589|baptist|1503 S Broadway Ave|Hinton|OK|73047|(918) 971-8282|https://hinton-missionary-baptist-church.hub.biz/
+o27306951327271|Immaculate Heart of Mary Catholic Church|35.6008|-98.1212|catholic|101 N Freehome Ave|Calumet|OK|73014
+o281299947774726|Iglesia Cristo nuestra Esperanza - Christ our Hope Church|35.5088|-98.9719|||Clinton|OK|73601|(580) 275-2152|https://tithe.ly/give|||es
+o30067298944511|United Methodist Church of Watonga|35.8584|-98.4122|methodist|203 Rice Dr|Watonga|OK|73772|(580) 623-5920|http://www.gbgm-umc.org/Watongaumc
+o3093808578745|New Life Assembly|35.6054|-98.3024|pentecostal|8155 Hwy 281|Geary|OK|73040|(405) 884-2663|https://start.cortera.com/company/research/k6q8qul3s/new-life-assembly
+o36286744475930|Binger Baptist Church|35.3083|-98.3448|baptist|110 S Apache Ave|Binger|OK|73009|(405) 656-2314
+o36417337686855|Better Life Baptist Church|35.8419|-98.4133|baptist|306 S Noble Ave|Watonga|OK|73772|(405) 820-6758
+o36722352947784|Scott Baptist Church|35.4204|-98.2252|baptist||Hinton|OK|73047|(405) 284-6346
+o42235466466275|J J Methvin Memorial United Methodist|35.0751|-98.2341|methodist|615 E Broadway St|Anadarko|OK|73005|(405) 247-6828|http://www.umc-oimc.org/
+o4409362624122|New Life Church|35.5353|-98.6545||4200 Carriage Wy|Weatherford|OK|73096||http://newlifeok.church/
+o54379080984150|Gracemont Trinitarian Holiness Church|35.1894|-98.2551|pentecostal|510 Gracemont St|Gracemont|OK|73042|(405) 966-2334
+o58233429259708|Eakly First Baptist Church|35.3033|-98.5554|baptist|219 W 2nd St|Eakly|OK|73033|(405) 461-4835|https://www.youtube.com/channel/UCZoWIIaLk1pxs-nsYF-eEcw
+o60998161948016|Gracemont First Baptist Church|35.2259|-98.2593|baptist|210 N 2nd St|Gracemont|OK|73042|(405) 966-2276|http://www.abc-usa.org
+o67871039177501|New Life Church|35.0660|-98.3936||4200 Carriage Way|Weatherford|OK|73096||http://newlifeok.church/
+o69376024882721|Unleashed - Bethany Church Youth|35.7441|-98.7552||723 W Broadway St|Thomas|OK|73669|(580) 661-2544|http://www.bethanybic.com
+o7127016246421|Cornerstone Church|35.5010|-98.9839|pentecostal|1900 Lexington Ave|Clinton|OK|73601|(580) 323-1686|http://www.cornerstoneclinton.church/
+o72809505658579|First Baptist Church|35.1058|-98.6058|baptist|120 W Main St|Carnegie|OK|73015|(580) 654-1299|https://www.fbccarnegie.com/
+o73001432281867|Loyal Evangelical Church|35.9710|-98.1209|||Loyal|OK|73756|(405) 729-4279|http://www.loyalchurch.org/
+o74379940549|Beulah Land Church of God & Christ|35.6243|-98.3194|pentecostal|725 S Blaine Ave|Geary|OK|73040|(405) 884-2828
+o75546769091492|Swappingback Indian Baptist Church|35.6021|-98.2248|baptist|Swappingback Mission|Geary|OK|73040
+o76718661852671|Northside church of Christ|35.3064|-98.9870|churchofchrist|1501 N Glenn L English St|New Cordell|OK|73632|(580) 832-2557|http://www.northsidecordell.org/
+o84751365991905|Grace Family Fellowship Church|35.3028|-98.9889||1307 N Glenn English St|New Cordell|OK|73632|(580) 832-5632|http://www.harvestokc.com
+o86561964414123|FCC Kids|35.5140|-98.9932|disciples|111 S 28th St|Clinton|OK|73601|(580) 323-0214|http://www.fccclinton.org/
+o87018119817196|Independence United Methodist Church|35.7544|-98.9042|methodist|22919 E 8600 Rd|Custer City|OK|73639
+o88814290890858|First Baptist Church|35.0699|-98.8700|baptist|201 Commercial Ave|Gotebo|OK|73041|(580) 538-4544|https://youtube.com/@FBCGotebo
+o90590872544226|First Christian Church of Putnam|35.8563|-98.9686|disciples||Putnam|OK
+o92916133188755|First Christian Church|35.4545|-98.3589|disciples|1613 S Broadway Ave|Hinton|OK|73047|(405) 542-6203|http://www.firstchristianchurchhinton.com/
+o94317029611918|Kolbe Catholic Student Campus|35.5320|-98.7075|catholic|620 Custer St|Weatherford|OK|73096||http://swosucatholic.org/
+o94420044760844|Bethel Baptist Church|35.0636|-98.2508|baptist|501 W Florida Ave|Anadarko|OK|73005|(405) 247-2511|http://www.anadarkobethel.com/
+w1034068194|First Christian Church|35.7458|-98.7449|disciples|217 N 6th St|Thomas|OK|73669|(580) 661-2510|http://www.thomaschristianchurch.org/
 w1090321374|Mount Pleasant Church|35.7968|-98.5431|||Watonga|OK
 w1121041701|Sacred Heart Catholic Church|35.4726|-98.3571|catholic|204 North Clark|Hinton|OK|73047|(580) 772-3209
 w1121043208|Saint Eugene Catholic Church|35.5329|-98.6971|catholic|704 North Bryan Street|Weatherford|OK|73096|(580) 772-3209|https://www.steugenewf.com/
 w1121044654|Saint Mary Catholic Church|35.5074|-98.9753|catholic|1218 Knox Avenue|Clinton|OK|73601|(580) 323-0345|https://www.stmarysclintonok.org/
-w1153901312|Saint Patrick Catholic Church|35.0588|-98.2596|catholic||Anadarko|OK||(405) 247-5255|https://www.stpatrickanadarko.org/
+w1153901312|Saint Patrick Catholic Church|35.0588|-98.2596|catholic|1101 W Petree Rd|Anadarko|OK|73005|(405) 247-5255|https://www.stpatrickanadarko.org/
 w1361305558|Colony Baptist Church|35.3521|-98.6746|baptist||Colony|OK
-w1363317058|Peace Church|35.3921|-98.9755|||Bessie|OK
-w1363784252|Calvary Baptist Church|35.2973|-98.9766|baptist||New Cordell|OK
+w1363317058|Peace Church|35.3921|-98.9755|lutheran|11206 N 2250 Rd|Bessie|OK|73622|(580) 337-6344|http://www.peacelutheranchurch.com
+w1363784252|Calvary Baptist Church|35.2973|-98.9766|baptist|E 5th St|New Cordell|OK|73632|(580) 832-3932|http://www.calvarybaptist.org/
 w1364043553|Sharon Church|35.1901|-98.8638|||Gotebo|OK
 w1427166427|Hitchcock United Methodist Church|35.9703|-98.3484|methodist|317 Broadway|Hitchcock|OK|73744
-w1427420312|First Baptist Church|35.0826|-98.0870|baptist|120 US 62|Verden|OK|73092|||Mo-Fr 09:00-12:00; Sa off; Su 09:30-19:00
-w1427423678|Pentecostal Lighthouse Church of God|35.0840|-98.0890|pentecostal||Verden|OK||||Su 10:00-11:00,18:00-19:00; We 18:00-19:00
+w1427420312|First Baptist Church|35.0826|-98.0870|baptist|120 US 62|Verden|OK|73092|(405) 453-7347|https://www.fbcverden.org/|Mo-Fr 09:00-12:00; Sa off; Su 09:30-19:00
+w1427423678|Pentecostal Lighthouse Church of God|35.0840|-98.0890|pentecostal|4th St|Verden|OK|73092|(405) 453-7728|http://www.pcg.org|Su 10:00-11:00,18:00-19:00; We 18:00-19:00
 w1427539785|Hitchcock Community Church|35.9635|-98.3502|nondenom||Watonga|OK
 w1448528343|Saint Basil the Great Orthodox Mission|35.5290|-98.7067|orthodox|323 North State Street|Weatherford|OK|73096|(580) 613-0173|https://www.saintbasil.org/|We 07:00-08:45, 16:30-17:15; Th 17:00-17:45; Fr 16:30-17:15; Su 09:30-11:15
-w1490864233|Saint Paul's Episcopal Church|35.5115|-98.9682|episcopal|321 South 7th Street|Clinton|OK|73601
+w1490864233|Saint Paul's Episcopal Church|35.5115|-98.9682|episcopal|321 South 7th Street|Clinton|OK|73601|(580) 323-2160|http://www.stpaulsclinton.org/
 w1491064338|Whirlwind Mission|35.8405|-98.4012|episcopal|1000 East Russworm Street|Watonga|OK|73772
-w231151090|Corn Mennonite Brethren Church|35.3775|-98.7831|mennonite|100 West Main Street|Corn|OK|73024||https://cornmbchurch.com/|Su 10:30
+w231151090|Corn Mennonite Brethren Church|35.3775|-98.7831|mennonite|100 West Main Street|Corn|OK|73024|(580) 343-2274|https://cornmbchurch.com/|Su 10:30
 w251210155|New Life Church|35.5503|-98.5718||506 East 6th Street|Hydro|OK|73048||https://linktr.ee/newlifechurchok|Su 08:15,09:30,10:45
-w723262935|Union Baptist Church|35.8432|-98.4110|baptist||Watonga|OK
-w723262982|Watonga Church of the Nazarine|35.8405|-98.3967||1412 East Russworm Street|Watonga|OK|73772||https://watonganaz.com/
+w723262935|Union Baptist Church|35.8432|-98.4110|baptist|200 S Burford Ave|Watonga|OK|73772|(580) 623-7646|http://www.unionbaptistwsnc.org
+w723262982|Watonga Church of the Nazarine|35.8405|-98.3967|nazarene|1412 East Russworm Street|Watonga|OK|73772|(580) 623-5375|https://watonganaz.com/
 w723282823|Bible Believing Babtist Church|35.8458|-98.4141|baptist||Watonga|OK
 w725706597|Christ Gospel Church|35.8441|-98.4073|||Watonga|OK
 w725706598|Chuch of God In Christ|35.8430|-98.4060|||Watonga|OK

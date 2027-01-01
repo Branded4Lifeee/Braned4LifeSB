@@ -283,6 +283,7 @@ final roomRows = <RoomRow>[
       _p('riders/leftcard', msg('Left on the road'), 'd78', 'tap card nfc hidden find geocache testimony qr sticker'),
       _p('riders/stones', msg('Standing stones'), 'd30', 'memorial place location testimony joshua twelve stones remember voice'),
       _p('riders/roadbible', msg('The road Bible'), 'd46', 'traveling bible passed on rider map leather share'),
+      _p('riders/findchurch', msg('Church directory and map'), 'd69', 'church finder map near me search name denomination directions navigation gps route a to z list add missing church'),
     ],
   ),
   (

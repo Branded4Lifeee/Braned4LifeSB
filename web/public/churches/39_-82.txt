@@ -1,9 +1,9 @@
-n11511151302|Life Church|39.2858|-81.5344|||Parkersburg|WV
+n11511151302|Life Church|39.2858|-81.5344||3246 Dudley Ave|Parkersburg|WV|26104|(304) 916-1699|http://lifechurchpkb.org/new
 n13988653002|Heritage Mennonite Church|39.9679|-81.5373|mennonite||Byesville|OH
-n14096952054|Bethel Worship Center|39.1354|-81.8608||39782 SR 7|Reedsville|OH|45772
-n14210373491|Harmony Lutheran Church|39.9155|-81.5206|lutheran||Pleasant City|OH
-n1596864380|Saint Marys Church of the Nazarene|39.4174|-81.1835|nazarene||Saint Marys|WV
-n1596912506|Pleasants Christian Outreach Center|39.3901|-81.2069|||Saint Marys|WV
+n14096952054|Bethel Worship Center|39.1354|-81.8608||39782 SR 7|Reedsville|OH|45772|(740) 667-6793|http://bethelwc.org
+n14210373491|Harmony Lutheran Church|39.9155|-81.5206|lutheran|12002 Kenyon Ave|Pleasant City|OH|43722|(740) 685-5615
+n1596864380|Saint Marys Church of the Nazarene|39.4174|-81.1835|nazarene|1450 N Pleasants Hwy|Saint Marys|WV|26170|(304) 684-9530
+n1596912506|Pleasants Christian Outreach Center|39.3901|-81.2069||219 2nd St|Saint Marys|WV|26170|(304) 684-9319
 n3288902695|First Assembly of God Parkersburg|39.2570|-81.5873|pentecostal|139 Hill Avenue|Parkersburg|WV|26101|(304) 485-0121|http://www.firstagparkersburg.org/
 n356515283|Bear Run Church|39.2801|-81.1440|||Harrisville|WV
 n356515332|Beechgrove Church|39.0105|-81.6219|||Ravenswood|WV
@@ -11,7 +11,7 @@ n356515355|Bell United Methodist Church|39.0076|-81.2090|methodist||Elizabeth|WV
 n356515387|Bethany Church|39.0954|-81.0209|||Harrisville|WV
 n356515399|Bethel Chapel|39.0615|-81.1629|||Harrisville|WV
 n356515417|Bethel United Methodist Church|39.0801|-81.4165|methodist||Elizabeth|WV
-n356515421|Bethel Baptist Church|39.2504|-81.6243|baptist||Blennerhassett|WV
+n356515421|Bethel Baptist Church|39.2504|-81.6243|baptist|15 Bethel Rd|Blennerhassett|WV|26101|(304) 863-5636|http://bethelbaptistwv.com/
 n356515504|Big Island Run Church|39.0823|-81.2654|||Elizabeth|WV
 n356515515|Big Run Church|39.2334|-81.1779|||Cairo|WV
 n356515818|Cairo Church|39.1970|-81.1565|||Cairo|WV
@@ -25,13 +25,13 @@ n356516723|Fairview Church|39.0348|-81.4862|||Elizabeth|WV
 n356516935|Ford Church|39.0992|-81.7171|||Parkersburg|WV
 n356517040|French Creek Church|39.3301|-81.1246|||Saint Marys|WV
 n356517099|Gates Ridge Church|39.0396|-81.5777|||Parkersburg|WV
-n356517105|Gihon Church|39.2390|-81.5719|||Parkersburg|WV
+n356517105|Gihon Church|39.2390|-81.5719|methodist|1275 Gihon Rd|Parkersburg|WV|26101|(304) 485-3153
 n356517128|Glendale Church|39.2929|-81.1412|||Ellenboro|WV
 n356517176|Goose Run Church|39.2092|-81.2273|||Cairo|WV
-n356517182|Gospel Chapel|39.2487|-81.5940|||Parkersburg|WV
+n356517182|Gospel Chapel|39.2487|-81.5940||2177 Dupont Rd|Parkersburg|WV|26101
 n356517391|Hardman Church|39.0576|-81.0515|||Harrisville|WV
 n356517604|Highland Church|39.3092|-81.0462|||Ellenboro|WV
-n356517697|Hopewell Church|39.1767|-81.6765|||Parkersburg|WV
+n356517697|Hopewell Church|39.1767|-81.6765|churchofchrist|6985 Harris Hwy|Parkersburg|WV|26181|(304) 863-6127|http://www.church-of-christ.org/
 n356517732|Hoy Chapel|39.0109|-81.1387|||Grantsville|WV
 n356517764|Hurshers Church|39.2856|-81.0268|||Ellenboro|WV
 n356518002|King Knob Church|39.1251|-81.0607|||Harrisville|WV
@@ -57,7 +57,7 @@ n356520290|Pleasant Valley Church|39.3392|-81.0634|||Ellenboro|WV
 n356520351|Point Lookout United Methodist Church|39.4517|-81.0784|methodist||Grandview|WV
 n356520371|Pond Creek Baptist Church|39.0687|-81.6596|baptist||Parkersburg|WV
 n356520490|Prosperity Church|39.0065|-81.0976|||Grantsville|WV
-n356520721|River Hill Church|39.2637|-81.6097|||Blennerhassett|WV
+n356520721|River Hill Church|39.2637|-81.6097|methodist|Blennerhassett Hts|Blennerhassett|WV|26101|(304) 863-5840|http://www.umc.org
 n356520855|Rockcamp Church|39.2095|-81.0048|||Harrisville|WV
 n356520966|Rose Hill United Methodist Church|39.0823|-81.4468|methodist||Elizabeth|WV
 n356521001|Ross Church|39.1706|-81.4407|||Parkersburg|WV
@@ -80,84 +80,84 @@ n356522660|Wesleyan Chapel|39.0692|-81.3587|methodist||Elizabeth|WV
 n356523075|Zoar Church|39.3659|-81.1037|||Saint Marys|WV
 n356523549|Eddy Chapel|39.3806|-81.1307|||Saint Marys|WV
 n356523824|Horseneck Church|39.3206|-81.2940|||Belmont|WV
-n356524033|Middle Ridge Baptist Church|39.2856|-81.3290|baptist||Parkersburg|WV
+n356524033|Middle Ridge Baptist Church|39.2856|-81.3290|baptist|273 Middle Ridge Ln|Parkersburg|WV|26184
 n356524200|Nash Springs Church|39.3231|-81.2921|||Belmont|WV
 n356524289|Pilgrim Church|39.3842|-81.2132|||Saint Marys|WV
-n356524294|Pine Grove Church|39.3315|-81.4321|||Parkersburg|WV
+n356524294|Pine Grove Church|39.3315|-81.4321|baptist|12717 Emerson Ave|Parkersburg|WV|26104|(304) 464-4853|http://pgbcwv.org/
 n356524311|Point Lookout United Methodist Church|39.4320|-81.1273|methodist||Saint Marys|WV
 n356524380|Ruckman Church|39.3401|-81.2543|||Belmont|WV
-n356524524|Union Valley Church|39.2956|-81.4635|||Parkersburg|WV
+n356524524|Union Valley Church|39.2956|-81.4635|baptist|3349 Old St Marys Pike|Parkersburg|WV|26104|(304) 428-6773
 n356524594|Zion Church|39.5090|-81.0443|||Friendly|WV
 n356525957|Apostolic Gospel Temple|39.2506|-81.5390|pentecostal||Parkersburg|WV
 n356525959|Apostolic Hour of Faith Church|39.2437|-81.5337|pentecostal||Parkersburg|WV
-n356525962|Baptist Temple|39.2706|-81.5324|baptist||Parkersburg|WV
-n356525964|Beechwood Heights Church of Christ|39.2881|-81.5440|churchofchrist||Parkersburg|WV
+n356525962|Baptist Temple|39.2706|-81.5324|baptist|1825 Park Ave|Parkersburg|WV|26101|(304) 428-4494
+n356525964|Beechwood Heights Church of Christ|39.2881|-81.5440|churchofchrist|901 31st St|Parkersburg|WV|26104|(304) 834-1913
 n356525966|Beechwood Presbyterian Church|39.2892|-81.5482|presbyterian||Parkersburg|WV
 n356525967|Bethany United Methodist Church|39.2651|-81.5493|methodist||Parkersburg|WV
 n356525969|Bethel African Methodist Episcopal Church|39.2662|-81.5551|methodist||Parkersburg|WV
-n356525971|Bible Baptist Church|39.2904|-81.5215|baptist||Parkersburg|WV
+n356525971|Bible Baptist Church|39.2904|-81.5215|baptist|4100 Cypress St|Parkersburg|WV|26104|(304) 422-4982
 n356525981|Broad Street Wesleyan Holiness Church|39.2792|-81.5301|pentecostal||Parkersburg|WV
-n356525983|Broadway Baptist Church|39.2409|-81.5343|baptist||Parkersburg|WV
-n356525984|Broadway Church of the Nazarene|39.2434|-81.5351|nazarene||Parkersburg|WV
-n356525986|Broadway Gospel Mission|39.2370|-81.5376|||Parkersburg|WV
+n356525983|Broadway Baptist Church|39.2409|-81.5343|baptist|4013 10th Ave|Parkersburg|WV|26101|(304) 422-3240|http://broadwaybaptistchurch.org
+n356525984|Broadway Church of the Nazarene|39.2434|-81.5351|nazarene|901 Broadway Ave|Parkersburg|WV|26101|(304) 422-7837|http://www.broadwaynaz.com/
+n356525986|Broadway Gospel Mission|39.2370|-81.5376||4124 14th Ave|Parkersburg|WV|26101|(304) 428-6314|http://www.Thegospelmission.com/
 n356525987|Calvary Temple Evangelical Church|39.2684|-81.5548|||Parkersburg|WV
 n356525990|Camden Avenue Church of God|39.2552|-81.5524|pentecostal||Parkersburg|WV
 n356525995|Christ Gospel Church|39.2695|-81.5443|||Parkersburg|WV
-n356525997|Christ Lutheran Church|39.3356|-81.5435|lutheran|4513 Grand Central Avenue|Vienna|WV|26105
-n356525999|Christ United Methodist Church|39.2731|-81.5447|methodist||Parkersburg|WV
+n356525997|Christ Lutheran Church|39.3356|-81.5435|lutheran|4513 Grand Central Avenue|Vienna|WV|26105|(304) 295-9241|http://christlutheranviennawv.org/
+n356525999|Christ United Methodist Church|39.2731|-81.5447|methodist|715 16th St|Parkersburg|WV|26101|(304) 422-3016|http://www.umc.org
 n356526000|Church of Christ|39.2698|-81.5457|churchofchrist||Parkersburg|WV
-n356526005|Edgelawn United Methodist Church|39.2323|-81.5201|methodist||Parkersburg|WV
-n356526007|Emmanuel Baptist Church|39.2751|-81.5348|baptist||Parkersburg|WV
+n356526005|Edgelawn United Methodist Church|39.2323|-81.5201|methodist|4804 4th Ave|Parkersburg|WV|26101|(304) 428-9777
+n356526007|Emmanuel Baptist Church|39.2751|-81.5348|baptist|1710 23rd St|Parkersburg|WV|26101|(304) 485-5171|http://www.ebcwv.com/
 n356526009|Epworth United Methodist Church|39.2476|-81.5329|methodist||Parkersburg|WV
 n356526010|Evangelical Methodist Tabernacle|39.2514|-81.5551|methodist||Parkersburg|WV
-n356526014|First Assembly of God Church|39.2709|-81.5418|pentecostal||Parkersburg|WV
-n356526015|First Baptist Church|39.2679|-81.5569|baptist||Parkersburg|WV
-n356526017|First Christian Church|39.2759|-81.5410|disciples||Parkersburg|WV
+n356526014|First Assembly of God Church|39.2709|-81.5418|pentecostal|1501 Oak St|Parkersburg|WV|26101|(304) 428-2594
+n356526015|First Baptist Church|39.2679|-81.5569|baptist|813 Market St|Parkersburg|WV|26101|(681) 588-0088|http://www.fbcpkb.church/
+n356526017|First Christian Church|39.2759|-81.5410|disciples|1400 Washington Ave|Parkersburg|WV|26101|(304) 485-5253|https://giv.li/9muaix
 n356526022|First Church of Christ Scientist|39.2688|-81.5327|||Parkersburg|WV
-n356526028|First Church of the Nazarene|39.2715|-81.5351|nazarene||Parkersburg|WV
-n356526029|First Lutheran Church|39.2729|-81.5368|lutheran||Parkersburg|WV
-n356526031|First Presbyterian Church|39.2745|-81.5535|presbyterian||Parkersburg|WV
-n356526033|First United Methodist Church|39.2701|-81.5562|methodist||Parkersburg|WV
+n356526028|First Church of the Nazarene|39.2715|-81.5351|nazarene|1810 19th St|Parkersburg|WV|26101|(304) 422-2844|http://parkersburg1stnazarene.com
+n356526029|First Lutheran Church|39.2729|-81.5368|lutheran|1701 19th St|Parkersburg|WV|26101|(304) 428-6174|http://firstlutheranparkersburg.com/
+n356526031|First Presbyterian Church|39.2745|-81.5535|presbyterian|1341 Juliana St|Parkersburg|WV|26101|(304) 422-5426|http://www.fpcpburgwv.org/
+n356526033|First United Methodist Church|39.2701|-81.5562|methodist|1001 Juliana St|Parkersburg|WV|26101|(304) 428-0111|https://firstumcparkersburg.org/
 n356526043|Lauchport Baptist Church|39.2534|-81.5693|baptist||Parkersburg|WV
 n356526045|Launchport United Methodist Church|39.2540|-81.5673|methodist||Parkersburg|WV
-n356526046|Liberty Street Church of God|39.2673|-81.5393|pentecostal||Parkersburg|WV
-n356526048|Lighthouse Assembly of God Church|39.3440|-81.5376|pentecostal||Vienna|WV
-n356526053|Lynn Street Church of Christ|39.2740|-81.5435|churchofchrist||Parkersburg|WV
+n356526046|Liberty Street Church of God|39.2673|-81.5393|pentecostal|1301 Liberty St|Parkersburg|WV|26101|(304) 428-4121|http://libertystreetchurch.com/
+n356526048|Lighthouse Assembly of God Church|39.3440|-81.5376|pentecostal|5513 Grand Central Ave|Vienna|WV|26105|(304) 295-7131|http://viennaag.com
+n356526053|Lynn Street Church of Christ|39.2740|-81.5435|churchofchrist|1714 Lynn St|Parkersburg|WV|26101|(304) 420-2392|http://www.lynnstreetchurch.com/
 n356526060|Murdoch Avenue Methodist Church|39.2912|-81.5462|methodist||Parkersburg|WV
-n356526065|Nineteenth Street Church of God|39.2787|-81.5515|pentecostal||Parkersburg|WV
-n356526067|North End Church of Christ|39.2879|-81.5354|churchofchrist||Parkersburg|WV
-n356526069|North Parkersburg Baptist Church|39.2864|-81.5380|baptist||Parkersburg|WV
-n356526075|Parkersburg Seventh Day Adventist Church|39.2711|-81.5321|adventist||Parkersburg|WV
-n356526080|Parkview United Methodist Church|39.2712|-81.5215|methodist||Parkersburg|WV
+n356526065|Nineteenth Street Church of God|39.2787|-81.5515|pentecostal|505 19th St|Parkersburg|WV|26101|(304) 428-5625|http://www.19thstreetcog.org/
+n356526067|North End Church of Christ|39.2879|-81.5354|churchofchrist|1301 W Virginia Ave|Parkersburg|WV|26104|(304) 422-0489|http://www.northendchurch.com/
+n356526069|North Parkersburg Baptist Church|39.2864|-81.5380|baptist|3109 Emerson Ave|Parkersburg|WV|26104|(304) 428-3293|http://www.northpbc.org/
+n356526075|Parkersburg Seventh Day Adventist Church|39.2711|-81.5321|adventist|1901 Park Ave|Parkersburg|WV|26101|(304) 428-1330|https://parkersburgwv.adventistchurch.org/
+n356526080|Parkview United Methodist Church|39.2712|-81.5215|methodist|2210 Fairview Ave|Parkersburg|WV|26101|(304) 485-6164
 n356526082|Pilgrim Holiness Church|39.3240|-81.5493|pentecostal||Vienna|WV
 n356526085|Reamer Street Gospel Tabernacle|39.2506|-81.5329|||Parkersburg|WV
 n356526087|Community of Christ|39.2820|-81.5476|||Parkersburg|WV
 n356526091|Saint Andrews United Methodist Church|39.2759|-81.5432|methodist||Parkersburg|WV
-n356526094|Saint John United Methodist Church|39.3317|-81.5460|methodist||Vienna|WV
-n356526104|Seventh Street United Methodist Church|39.2673|-81.5301|methodist||Parkersburg|WV
-n356526106|South Parkersburg United Methodist Church|39.2332|-81.5406|methodist||Parkersburg|WV
-n356526107|Stephenson Memorial United Methodist Church|39.2655|-81.5398|methodist||Parkersburg|WV
-n356526109|Stout Memorial United Methodist Church|39.2854|-81.5262|methodist||Parkersburg|WV
-n356526111|Sunrise Baptist Church|39.2695|-81.5057|baptist||Parkersburg|WV
-n356526118|Tenth Avenue Church of God|39.2479|-81.5487|pentecostal||Parkersburg|WV
-n356526119|Thirtysixth Streeth Church of Christ|39.3281|-81.5460|churchofchrist||Vienna|WV
-n356526121|Trinity Episcopal Church|39.2663|-81.5614|episcopal||Parkersburg|WV
-n356526123|Trinity United Methodist Church|39.2479|-81.5496|methodist||Parkersburg|WV
-n356526124|Vienna Baptist Church|39.3287|-81.5479|baptist||Vienna|WV
+n356526094|Saint John United Methodist Church|39.3317|-81.5460|methodist|3911 Grand Central Ave|Vienna|WV|26105|(304) 295-7102|http://wvumc.org/
+n356526104|Seventh Street United Methodist Church|39.2673|-81.5301|methodist|1801 7th St|Parkersburg|WV|26101|(304) 422-1842|http://7thstumc.org
+n356526106|South Parkersburg United Methodist Church|39.2332|-81.5406|methodist|1813 Rayon Dr|Parkersburg|WV|26101|(304) 428-1195|http://www.southparkersburgumc.org/
+n356526107|Stephenson Memorial United Methodist Church|39.2655|-81.5398|methodist|805 Liberty St|Parkersburg|WV|26101|(304) 428-1574|http://umc.org
+n356526109|Stout Memorial United Methodist Church|39.2854|-81.5262|methodist|3329 Broad St|Parkersburg|WV|26104|(304) 428-1179|http://www.stoutmemorial.org/
+n356526111|Sunrise Baptist Church|39.2695|-81.5057|baptist|709 Hill St|Parkersburg|WV|26104|(304) 485-4912|https://tithe.ly/give
+n356526118|Tenth Avenue Church of God|39.2479|-81.5487|pentecostal|2410 10th Ave|Parkersburg|WV|26101|(304) 588-7972
+n356526119|Thirtysixth Streeth Church of Christ|39.3281|-81.5460|churchofchrist|610 36th St|Vienna|WV|26105|(304) 295-9696|http://36thstreetchurch.com/
+n356526121|Trinity Episcopal Church|39.2663|-81.5614|episcopal|430 Juliana St|Parkersburg|WV|26101|(304) 422-3362|http://trinity-church.org/
+n356526123|Trinity United Methodist Church|39.2479|-81.5496|methodist|2406 10th Ave|Parkersburg|WV|26101|(303) 839-1493|https://www.trinitylincoln.org
+n356526124|Vienna Baptist Church|39.3287|-81.5479|baptist|3401 Grand Central Ave|Vienna|WV|26105|(304) 295-4578|http://www.viennabaptist.com/
 n356526126|Vienna Church of the Nazarene|39.3196|-81.5401|nazarene||Vienna|WV
-n356526129|Wayside United Methodist Church|39.3262|-81.5498|methodist||Vienna|WV
-n356526131|Wesley United Methodist Church|39.3209|-81.5532|methodist||Vienna|WV
-n356526134|Westminster Presbyterian Church|39.3412|-81.5357|presbyterian||Vienna|WV
-n356526136|Zion Baptist Church|39.2659|-81.5390|baptist||Parkersburg|WV
-n356527576|Pleasant Valley Church|39.2434|-81.3651|||Parkersburg|WV
+n356526129|Wayside United Methodist Church|39.3262|-81.5498|methodist|3001 Grand Central Ave|Vienna|WV|26105|(304) 295-4896|http://www.waysideumc.org/
+n356526131|Wesley United Methodist Church|39.3209|-81.5532|methodist|497 21st St|Vienna|WV|26105|(304) 295-6943|http://umc.org
+n356526134|Westminster Presbyterian Church|39.3412|-81.5357|presbyterian|708 54th St|Vienna|WV|26105|(304) 295-6097|http://www.westminster-pres.org/
+n356526136|Zion Baptist Church|39.2659|-81.5390|baptist||Parkersburg|WV||(304) 422-0091|https://zionbaptistpkb.org/
+n356527576|Pleasant Valley Church|39.2434|-81.3651||5844 Progress Ridge Rd|Parkersburg|WV|26180
 n356530417|Lightner Memorial Missionary United Methodist Church|39.2309|-81.5157|methodist||Parkersburg|WV
 n356530658|Calcutta United Methodist Church|39.3500|-81.1951|methodist||Saint Marys|WV
-n356530676|George Street Church of Christ|39.3904|-81.2076|churchofchrist||Saint Marys|WV
+n356530676|George Street Church of Christ|39.3904|-81.2076|churchofchrist|108 George St|Saint Marys|WV|26170|(304) 684-7811|https://vimeo.com/georgestchurch
 n356530725|Raven Rock United Methodist Church|39.4401|-81.1481|methodist||Saint Marys|WV
 n356530729|Saint Marys Church of the Nazarene|39.3885|-81.2080|nazarene||Saint Marys|WV
-n356530732|Saint Marys First Baptist Church|39.3904|-81.2021|baptist||Saint Marys|WV
+n356530732|Saint Marys First Baptist Church|39.3904|-81.2021|baptist|425 Barkwill St|Saint Marys|WV|26170|(304) 684-2873|https://www.fbcstmaryswv.com/
 n356530737|Saint Marys United Presbyterian Church|39.3902|-81.2043|presbyterian||Saint Marys|WV
-n356530759|Willow Island Baptist Church|39.3527|-81.3110|baptist||Belmont|WV
+n356530759|Willow Island Baptist Church|39.3527|-81.3110|baptist|7116 S Pleasants Hwy|Belmont|WV|26170
 n356530794|First Christian Church|39.5601|-81.0026|disciples||Sistersville|WV
 n356531038|Owl Hill Methodist Church|39.0187|-81.3121|methodist||Elizabeth|WV
 n356531356|Church of Christ|39.0395|-81.1776|churchofchrist||Elizabeth|WV
@@ -166,59 +166,59 @@ n357387333|Barnett Ridge Church|39.3617|-81.6250|||Dunham|OH
 n357387340|Barnett Ridge Church|39.3674|-81.6174|||Dunham|OH
 n357387677|Beaver Baptist Church|39.8940|-81.2929|baptist||Quaker City|OH
 n357388023|Berg Church|39.5025|-81.3979|||Whipple|OH
-n357388195|Bethel Church|39.1387|-81.9029|||Chester|OH
-n357388384|Bethel Church|39.1962|-81.8296|||Coolville|OH
-n357388390|Bethel Church|39.4323|-81.5257|||Marietta|OH
-n357388403|Bethel Church|39.9010|-81.5835|||Pleasant City|OH
-n357388406|Bethel Church|39.9634|-81.2257|||Barnesville|OH
+n357388195|Bethel Church|39.1387|-81.9029|nondenom|39645 Silver Ridge Rd|Chester|OH|45772
+n357388384|Bethel Church|39.1962|-81.8296|methodist|826 Old Seven Rd|Coolville|OH|45723
+n357388390|Bethel Church|39.4323|-81.5257||5570 Warren Chapel Rd|Marietta|OH|45750|(740) 376-9460
+n357388403|Bethel Church|39.9010|-81.5835|methodist||Pleasant City|OH
+n357388406|Bethel Church|39.9634|-81.2257|||Barnesville|OH|43713|(740) 359-0477
 n357388525|Bethlehem Church|39.9528|-81.5226|||Byesville|OH
 n357390918|Center Memorial Church|39.5187|-81.6929|||Waterford|OH
 n357391130|Chapel Church|39.6881|-81.8515|||McConnelsville|OH
-n357391351|Chestnut Level Church|39.9881|-81.0286|||Belmont|OH
+n357391351|Chestnut Level Church|39.9881|-81.0286||61820 Chestnut Level Rd|Belmont|OH|43718|(740) 238-6047
 n357391882|Clarks Chapel|39.8523|-81.5423|||Pleasant City|OH
 n357392118|Coen Church|39.8887|-81.4148|||Senecaville|OH
 n357392873|Cutler Chapel|39.3492|-81.5782|||Vienna|OH
-n357393081|Decatur Church|39.2930|-81.7329|||Parkersburg|OH
-n357393750|East Union United Presbyterian Church|39.9670|-81.6581|presbyterian||Cambridge|OH
+n357393081|Decatur Church|39.2930|-81.7329|methodist|3214 State Route 555|Parkersburg|OH|45742|(740) 989-2343|http://umc.org
+n357393750|East Union United Presbyterian Church|39.9670|-81.6581|presbyterian||Cambridge|OH|43762|(740) 432-4341|http://www.pcusa.org
 n357394735|Fairchild Church|39.3579|-81.7160|||Barlow|OH
 n357394871|Fairview Church|39.5787|-81.7479|||Stockport|OH
-n357396558|Gospel Tabernacle|39.3398|-81.7107|||Parkersburg|OH
-n357396890|Green Valley Church|39.7759|-81.4268|||Sarahsville|OH
+n357396558|Gospel Tabernacle|39.3398|-81.7107||2945 Veto Rd|Parkersburg|OH|45784|(740) 447-1934
+n357396890|Green Valley Church|39.7759|-81.4268|churchofchrist|22150 Woodsfield Rd|Sarahsville|OH|43779|(740) 732-1030|http://www.church-of-christ.org
 n357397191|Haines Church|39.6206|-81.5111|||Macksburg|OH
 n357397221|Halleys Ridge Church|39.8236|-81.5591|||Belle Valley|OH
-n357397523|Harmony Church|39.9397|-81.6150|||Cambridge|OH
+n357397523|Harmony Church|39.9397|-81.6150|||Cambridge|OH|43732|(740) 685-3403
 n357397795|Hazael Church|39.0373|-81.8107|||Ravenswood|OH
 n357398934|Hopewell Church|39.6109|-81.8737|||Malta|OH
 n357399028|Horeb Church|39.9140|-81.0501|||Wilson|OH
 n357401664|Manchester Baptist Church|39.7167|-81.6223|baptist||Sharon|OH
 n357403292|Mount Ephraim Church|39.5954|-81.3771|||Lower Salem|OH
-n357403450|Mount Olive Church|39.6131|-81.6255|||Ludlow|OH
+n357403450|Mount Olive Church|39.6131|-81.6255|nondenom|1475 Finkle Hill Rd|Ludlow|OH|45715|(740) 984-1890|http://www.mountolivechurch.org/about/history
 n357403635|Mount Zion Church|39.9312|-81.3157|||Quaker City|OH
 n357405142|Palmer United Methodist Church|39.4676|-81.7143|methodist||Watertown|OH
 n357405528|Pine Grove Church|39.0570|-81.9415|||Chester|OH
 n357405943|Pleasant Hill Church|39.8272|-81.4836|||Sarahsville|OH
-n357406041|Pleasant Ridge Church|39.9245|-81.1037|||Jerusalem|OH
+n357406041|Pleasant Ridge Church|39.9245|-81.1037|methodist|57302 Stumptown Rd|Jerusalem|OH|43713|(740) 757-2254
 n357407035|Rich Fork Church|39.7012|-81.1518|||Woodsfield|OH
 n357408435|Saint Andrews Church|39.9409|-81.4148|||Senecaville|OH
 n357409149|Saint Johns Church|39.9298|-81.3492|||Salesville|OH
-n357411195|Salem Baptist Church|39.9648|-81.4146|baptist||Lore City|OH
-n357411366|Sandy Ridge Church|39.9456|-81.1029|||Barnesville|OH
+n357411195|Salem Baptist Church|39.9648|-81.4146|baptist|59907 Salem Rd|Lore City|OH|43778|(740) 801-1999|http://www.salembchurch.com/about-us.html
+n357411366|Sandy Ridge Church|39.9456|-81.1029|churchofchrist|58624 Lower Sandy Ridge Rd|Barnesville|OH|43713|(740) 425-1857|http://www.church-of-christ.org
 n357413521|Success Church|39.1292|-81.8276|||Chester|OH
 n357416641|Wesley Chapel|39.9423|-81.2726|||Quaker City|OH
-n357417184|White Chapel|39.1777|-81.8015|||Coolville|OH
+n357417184|White Chapel|39.1777|-81.8015|||Coolville|OH||(740) 667-6639|http://whitechapelchurch.com
 n357417382|Williamson Church|39.6220|-81.5465|||Dexter City|OH
 n357418425|Zion Church|39.2070|-81.9843|||Athens|OH
 n357418561|Zion Church|39.9517|-81.0393|||Bethesda|OH
-n357425015|Marietta Church of Christ|39.4120|-81.4404|churchofchrist||Marietta|OH
-n357425027|Harmar Hill Church of Christ|39.4162|-81.4726|churchofchrist||Marietta|OH
-n357425034|Sand Hill United Methodist Church|39.3773|-81.3848|methodist||Marietta|OH
-n357425038|Reno Christian Church|39.3773|-81.3935|||Marietta|OH
+n357425015|Marietta Church of Christ|39.4120|-81.4404|churchofchrist|228 S 7th St|Marietta|OH|45750|(740) 568-9235|http://Www.mariettachurchofchrist.com/
+n357425027|Harmar Hill Church of Christ|39.4162|-81.4726|churchofchrist|200 Edgewood Dr|Marietta|OH|45750|(740) 373-1350|http://harmarhillcofc.org/
+n357425034|Sand Hill United Methodist Church|39.3773|-81.3848|methodist|725 C20|Marietta|OH|45750|(740) 373-8712|https://sandhill.churchcenter.com/home
+n357425038|Reno Christian Church|39.3773|-81.3935|churchofchrist|27220 State Route 7|Marietta|OH|45750|(740) 373-3710|https://renocc.org/
 n357426921|Antioch Church|39.5517|-81.9051|||Chesterhill|OH
 n357427042|Mount Olivet Church|39.5702|-81.7413|||Stockport|OH
 n357458400|Road Fork Baptist Church|39.6683|-81.3138|baptist||Stafford|OH
 n357458413|Whipple Community Church|39.5215|-81.4115|nondenom||Whipple|OH
 n357459100|Allens Chapel|39.7926|-81.3757|||Summerfield|OH
-n357466462|Our Lady of Mercy Church|39.5234|-81.5254|catholic||Lowell|OH
+n357466462|Our Lady of Mercy Church|39.5234|-81.5254|catholic|5001 Lowell Hill Rd|Lowell|OH|45744|(740) 896-2207|http://olmlowell.com/
 n357468164|Eagle Ridge Methodist Church|39.0470|-81.9001|methodist||Chester|OH
 n357468169|Flatwoods Methodist Church|39.0698|-81.9765|methodist||Chester|OH
 n357468171|Forest Run United Methodist Church|39.0323|-81.9793|methodist||Hartford City|OH
@@ -227,7 +227,7 @@ n357468258|Our Lady of Loretto Church|39.1079|-81.8140|catholic||Chester|OH
 n357468282|Saint Johns Church|39.0479|-81.9549|||Chester|OH
 n357470044|Ebenezer Mennonite Church|39.7353|-81.9149|mennonite||Blue Rock|OH
 n357470056|Joy Christian Church|39.4692|-81.9390|||Chesterhill|OH
-n357470108|Pennsville Church of Christ|39.5748|-81.8551|churchofchrist||Stockport|OH
+n357470108|Pennsville Church of Christ|39.5748|-81.8551|churchofchrist|1670 S State Route 377|Stockport|OH|43787|(740) 557-3719|http://www.church-of-christ.org
 n357470113|Pennsville United Methodist Church|39.5753|-81.8540|methodist||Stockport|OH
 n357470148|Ringgold Free Methodist Church|39.5903|-81.9790|methodist||Corning|OH
 n357470186|Solomon Evangelical Lutheran Church|39.7446|-81.9569|lutheran||Blue Rock|OH
@@ -240,23 +240,23 @@ n357470383|Chandlersville Church of Christ|39.8978|-81.8243|churchofchrist||Zane
 n357470390|Chandlersville United Methodist Church|39.8976|-81.8232|methodist||Zanesville|OH
 n357470439|Gaysport Methodist Church|39.8023|-81.8918|methodist||Blue Rock|OH
 n357470443|High Hill Presbyterian Church|39.8287|-81.7711|presbyterian||Zanesville|OH
-n357470515|Rix Mills United Presbyterian Church|39.9245|-81.7460|presbyterian||New Concord|OH
-n357472859|Bearwallow Church of Christ|39.1742|-81.9818|churchofchrist||Athens|OH
+n357470515|Rix Mills United Presbyterian Church|39.9245|-81.7460|presbyterian|2770 Rix Mills Rd|New Concord|OH|43762|(740) 844-0347|http://www.pcusa.org
+n357472859|Bearwallow Church of Christ|39.1742|-81.9818|churchofchrist|43093 Bearwallow Ridge Rd|Athens|OH|45723
 n357472861|Alfred United Methodist Church|39.1720|-81.9235|methodist||Athens|OH
 n357472872|Joppa Methodist Church|39.1504|-81.7993|methodist||Coolville|OH
-n357472878|Eden United Brethren in Christ Church|39.1549|-81.7581|mennonite||Coolville|OH
+n357472878|Eden United Brethren in Christ Church|39.1549|-81.7581|mennonite||Coolville|OH||(740) 378-6244
 n357472935|Nease Settlement Church|39.0212|-81.9504|||Syracuse|OH
 n357472968|Community of Christ|39.0237|-81.8321|||Ravenswood|OH
 n357472979|Keno Church of Christ|39.1006|-81.8635|churchofchrist||Chester|OH
 n357472984|Long Bottom Christian Church|39.0862|-81.8007|||Ravenswood|OH
 n357472989|Long Bottom United Methodist Church|39.0856|-81.8035|methodist||Chester|OH
 n357472999|Portland United Methodist Church|39.0029|-81.7687|methodist||Ravenswood|WV
-n357473303|Caldwell United Methodist Church|39.7467|-81.5185|methodist||Caldwell|OH
-n357473312|Church of Christ|39.7467|-81.5207|churchofchrist||Caldwell|OH
-n357473320|First Baptist Church|39.7481|-81.5176|baptist||Caldwell|OH
+n357473303|Caldwell United Methodist Church|39.7467|-81.5185|methodist|537 Main St|Caldwell|OH|43724|(740) 732-4033|http://www.caldwellohumc.org/
+n357473312|Church of Christ|39.7467|-81.5207|churchofchrist|601 North St|Caldwell|OH|43724|(740) 732-4971|http://firstchurchofchrist63.placeweb.site/
+n357473320|First Baptist Church|39.7481|-81.5176|baptist|518 North St|Caldwell|OH|43724|(740) 732-2047|http://www.abc-usa.org
 n357473330|First Church of the Nazarene|39.7456|-81.5160|nazarene||Caldwell|OH
-n357473335|First Presbyterian Church|39.7481|-81.5185|presbyterian||Caldwell|OH
-n357473987|Ebenezer United Methodist Church|39.6262|-81.7752|methodist||McConnelsville|OH
+n357473335|First Presbyterian Church|39.7481|-81.5185|presbyterian|532 North St|Caldwell|OH|43724|(740) 732-4767|http://firstprescaldwell.info
+n357473987|Ebenezer United Methodist Church|39.6262|-81.7752|methodist|Ebenezer Church Rd|McConnelsville|OH|43756
 n357474200|Meigs Church of Christ|39.6940|-81.7699|churchofchrist||Bristol|OH
 n357474214|Mount Zion Presbyterian Church|39.8631|-81.7496|presbyterian||Cumberland|OH
 n357474228|Oak Grove Methodist Church|39.7573|-81.7157|methodist||Bristol|OH
@@ -264,11 +264,11 @@ n357474230|Oakland United Methodist Church|39.5087|-81.7342|methodist||Stockport
 n357474257|Pisgah United Methodist Church|39.7123|-81.8699|methodist||Malta|OH
 n357474260|Pleasant Grove Church|39.1370|-81.8243|||Coolville|OH
 n357474310|Salt Creek Baptist Church|39.9328|-81.8702|baptist||Zanesville|OH
-n357474323|Smiths Chapel United Methodist Church|39.6229|-81.6607|methodist||Ludlow|OH
-n357479766|Church of Christ|39.9888|-81.1797|churchofchrist||Barnesville|OH
-n357479768|First Christian Church|39.9895|-81.1787|disciples||Barnesville|OH
-n357479772|Main Street United Methodist Church|39.9881|-81.1793|methodist||Barnesville|OH
-n357479807|First Baptist Church|39.7637|-81.1134|baptist||Woodsfield|OH
+n357474323|Smiths Chapel United Methodist Church|39.6229|-81.6607|methodist|2033 State Route 83|Ludlow|OH|45715|(740) 558-2000
+n357479766|Church of Christ|39.9888|-81.1797|churchofchrist|235 W Main St|Barnesville|OH|43713|(740) 425-2574|http://www.barnesvillecoc.com/resources
+n357479768|First Christian Church|39.9895|-81.1787|disciples|219 W Church St|Barnesville|OH|43713|(740) 425-2480|http://www.fccbarnesville.org/
+n357479772|Main Street United Methodist Church|39.9881|-81.1793|methodist|230 W Main St|Barnesville|OH|43713|(740) 425-1196
+n357479807|First Baptist Church|39.7637|-81.1134|baptist|114 N Paul St|Woodsfield|OH|43793|(740) 472-1941|http://www.woodsfieldfbc.com
 n357479811|Saint Joseph Catholic Church|39.7890|-81.2626|catholic||Lewisville|OH
 n357482686|Asbury Chapel|39.7911|-81.0097|||Cameron|OH
 n357482703|Ashbury Church|39.2554|-81.9535|||Athens|OH
@@ -280,7 +280,7 @@ n357482876|Bolon Ridge Church|39.8115|-81.0123|||Beallsville|OH
 n357483017|Cedar Ridge Church|39.4981|-81.4929|||Devola|OH
 n357483036|Centenary Church|39.3673|-81.7851|||Parkersburg|OH
 n357483041|Centennial Church|39.2937|-81.8104|||Coolville|OH
-n357483286|East Sunsbury Church|39.8200|-81.0071|||Beallsville|OH
+n357483286|East Sunsbury Church|39.8200|-81.0071|baptist|50595 Bolon Ridge Rd|Beallsville|OH|43716|(740) 926-1377|https://www.eastsunsburybaptistchurch.com/
 n357483337|Epworth Church|39.4662|-81.7779|||Chesterhill|OH
 n357483364|Fairview Church|39.4873|-81.7612|||Stockport|OH
 n357483395|Fletchers Chapel|39.7076|-81.0433|||Antioch|OH
@@ -292,38 +292,38 @@ n357483741|Lawrence Baptist Church|39.4979|-81.2515|baptist||Saint Marys|OH
 n357483764|Liberty Church|39.5912|-81.2646|||Lower Salem|OH
 n357483814|Low Gap Church|39.6076|-81.1587|||Brownsville|OH
 n357483818|Lynch Church|39.4501|-81.4021|||Marietta|OH
-n357483902|Moffets Church|39.7226|-81.0973|||Woodsfield|OH
+n357483902|Moffets Church|39.7226|-81.0973||40220 OH-255|Woodsfield|OH|43793
 n357483924|Mount Carmel Church|39.4098|-81.8971|||Amesville|OH
 n357483930|Mount Hope Church|39.6220|-81.2184|||Stafford|OH
 n357483950|Mount Vernon Church|39.5679|-81.1659|||Brownsville|OH
 n357483965|Mount Zion Bible Christian Church|39.4838|-81.9207|||Chesterhill|OH
-n357483976|Muskingum Valley Church|39.5370|-81.2134|||Saint Marys|OH
+n357483976|Muskingum Valley Church|39.5370|-81.2134|baptist|845 Tice Run Rd|Saint Marys|OH|45767|(740) 864-2099|https://www.kjvchurches.com/churches/united-states/ohio/new-matamoras/muskingum-valley-baptist-church-new-matamoras-oh
 n357484151|PawPaw Church|39.5679|-81.3376|||Lower Salem|OH
 n357484214|Pisgah United Methodist Church|39.5537|-81.9938|methodist||Glouster|OH
 n357484225|Pleasant Hill Church|39.5195|-81.9357|||Chesterhill|OH
 n357484255|Point Pleasant Church|39.5137|-81.2246|||Saint Marys|OH
-n357484397|Saint Johns Church|39.8376|-81.1757|||Miltonsburg|OH
+n357484397|Saint Johns Church|39.8376|-81.1757||35560 Miltonsburg Calais Rd|Miltonsburg|OH|43793|(740) 483-1669|http://monroecountycatholic.org
 n357484471|Scotts Ridge Church|39.5376|-81.3132|||Lower Salem|OH
 n357484479|Seneca Valley Church|39.8478|-81.2623|||Summerfield|OH
 n357484672|Tabor Church of Christ|39.4982|-81.8176|churchofchrist||Chesterhill|OH
-n357484835|Unity Baptist Church|39.6431|-81.0512|baptist||Antioch|OH
-n357484902|Wagner Union Church|39.4512|-81.4290|||Marietta|OH
+n357484835|Unity Baptist Church|39.6431|-81.0512|baptist|37710 State Route 800|Antioch|OH|43946|(740) 213-4310
+n357484902|Wagner Union Church|39.4512|-81.4290||1584 Glendale Rd|Marietta|OH|45750|(740) 376-0937
 n357484931|Washington Hall Church|39.5448|-81.1237|||Grandview|OH
 n357485009|Wesleyan Church|39.4484|-81.8454|methodist||Chesterhill|OH
 n357485081|Wilson Chapel|39.3715|-81.9112|||Amesville|OH
-n357485122|Wolf Creek Church of Christ|39.6103|-81.9290|churchofchrist||Malta|OH
+n357485122|Wolf Creek Church of Christ|39.6103|-81.9290|churchofchrist|505 OH-78 Scenic|Malta|OH|43758|(740) 962-4956
 n357485254|Mount Zion Church|39.7847|-81.0470|||Woodsfield|OH
 n357485324|East Canaan Church|39.3073|-81.9560|||Athens|OH
-n357494215|Saint James Roman Catholic Church|39.6467|-81.8501|catholic||McConnelsville|OH
+n357494215|Saint James Roman Catholic Church|39.6467|-81.8501|catholic|257 E Bell Ave|McConnelsville|OH|43756|(740) 962-2856|http://StJamesMcConnelsville.org/
 n357507131|Sutton Methodist Church|39.0291|-81.8738|methodist||Racine|OH
-n357507271|Norwood United Methodist Church|39.4190|-81.4326|methodist||Marietta|OH
+n357507271|Norwood United Methodist Church|39.4190|-81.4326|methodist|23 Colegate Dr|Marietta|OH|45750|(740) 374-5606|http://www.umc.org/
 n357508196|Marietta Bible Center|39.4259|-81.4671|||Marietta|OH
 n357508201|Wayne Street Congregational Church|39.4117|-81.4407|ucc||Marietta|OH
 n357510267|Bethel African Methodist Episcopal Church|39.9873|-81.1807|methodist||Barnesville|OH
 n357510293|Cold Methodist Episcopal Church (Razed)|39.9379|-81.1465|methodist||Barnesville|OH
 n357510327|Hunter Christian Church|39.9484|-81.0573|||Bethesda|OH
 n357510412|Second Church of Christ|39.9884|-81.1793|churchofchrist||Barnesville|OH
-n357510999|Saint Bernards Church|39.5496|-81.6357|||Beverly|OH
+n357510999|Saint Bernards Church|39.5496|-81.6357|catholic|309 7th St|Beverly|OH|45715|(740) 984-2555|http://stbernardbeverly.org/
 n357513031|Stillwater Meeting House|39.9873|-81.1509|quaker||Barnesville|OH
 n357522995|Mount Ephriam Methodist Church|39.8490|-81.4154|methodist||Sarahsville|OH
 n357522999|Mount Zion Lutheran Church|39.8748|-81.5248|lutheran||Pleasant City|OH
@@ -331,75 +331,341 @@ n357523016|Palestine Church of Christ|39.8979|-81.3034|churchofchrist||Quaker Ci
 n357523038|Shafers Church|39.6123|-81.4768|||Macksburg|OH
 n357523193|Brownsville Methodist Church|39.5884|-81.0840|methodist||Brownsville|OH
 n357523808|Highland Ridge Community Church|39.5167|-81.4566|nondenom||Whipple|OH
-n4666258126|Beallsville Church Of Christ|39.8568|-81.0628|churchofchrist||Wilson|OH
-n6237120026|St Ambrose Catholic Church|39.2871|-81.6664|catholic||Parkersburg|OH
-n9975117596|Lubeck Church of Christ|39.2352|-81.6318|churchofchrist||Parkersburg|WV
-n9975117597|Lubeck United Methodist Church|39.2341|-81.6311|methodist||Parkersburg|WV
-w1012802924|Pleasant Hill Church|39.5101|-81.3381|||Whipple|OH
+n4666258126|Beallsville Church Of Christ|39.8568|-81.0628|churchofchrist|52125 Twp Rd 134|Wilson|OH|43716|(740) 926-1288|http://church-of-christ.org/
+n6237120026|St Ambrose Catholic Church|39.2871|-81.6664|catholic|5080 School House Rd|Parkersburg|OH|45742|(740) 423-7422|http://www.stambroseohio.org
+n9975117596|Lubeck Church of Christ|39.2352|-81.6318|churchofchrist|23 Meldahl Rd|Parkersburg|WV|26181|(304) 863-6504|http://www.lubeckcoc.org/
+n9975117597|Lubeck United Methodist Church|39.2341|-81.6311|methodist|1771 Harris Hwy|Parkersburg|WV|26181|(304) 863-6082
+o100915320328259|Chesterhill Church of Christ|39.4863|-81.8675|churchofchrist|7675 Marion St|Chesterhill|OH|43728|(740) 554-5454|http://www.church-of-christ.org/
+o101076898100283|Rosemar Church Of Christ|39.3014|-81.5264|churchofchrist|595 Rosemar Rd|Parkersburg|WV|26104|(304) 422-4087|http://www.rosemarcoc.org/
+o101641107569176|Holy Trinity Lutheran Church|39.9032|-81.5551|lutheran|10252 Pine St|Pleasant City|OH|43772|(740) 685-5991|http://www.holytrinitylutheranchurch.com
+o104867522412834|New Hope Baptist Church|39.3190|-81.5278|baptist|1777 Rosemar Rd|Vienna|WV|26105|(304) 580-8000|https://www.nhbc-wv.org
+o106458970844505|The Gathering|39.2475|-81.5324||514 Myrtle St|Parkersburg|WV|26101
+o107015862042350|Washington United Methodist Church|39.2401|-81.6797|methodist|10468 Dupont Rd|Washington|WV|26181|(304) 863-6203
+o108345718969452|Southside Southern Baptist Church|39.2314|-81.5552|baptist|2004 Gihon Rd|Parkersburg|WV|26101|(304) 485-2799|https://www.sbc.net/
+o109241654431001|St. Michael’s Catholic Church|39.7453|-81.3667|catholic|44935 Carlisle Rd|Caldwell|OH|43724|(740) 838-4842
+o10952043632378|Hope Mission|39.2699|-81.5465||1300 Lynn St|Parkersburg|WV|26101|(740) 336-9046|http://parkersburghopemission.com/
+o110046478047170|Landmark Baptist Church|39.2484|-81.5767|baptist|310 8th Ave|Parkersburg|WV|26101|(304) 485-1063|http://www.lbcparkersburg.com/
+o110351312852892|Marietta Church of God|39.4255|-81.4364|pentecostal|501 Colegate Dr|Marietta|OH|45750|(740) 373-4219|http://www.mariettacog.com/
+o110691661193991|Freedom Gospel Mission Church|39.0848|-81.8040||51329 Bald Knob Rd|Long Bottom|OH|45743|(740) 517-5808
+o111416915036943|Worship Center|39.9492|-81.9478||3130 East Pike|Zanesville|OH|43701|(740) 455-3623|http://www.jackandsusanharris.com
+o111544449133866|Old Cambridge Baptist Church|39.9825|-81.5744|baptist|10145 Brick Church Rd|Cambridge|OH|43725|(740) 432-5722|http://oldcambridgebaptist.org
+o112441067958254|Barlow Presbyterian Church|39.3988|-81.6645|presbyterian|10655 OH-550|Vincent|OH|45784|(740) 678-2556|http://barlowpresbyterianchurch.placeweb.site
+o115259732530673|Woodsfield Church of Christ|39.7744|-81.1308|churchofchrist|860 Lewisville Rd|Woodsfield|OH|43793|(740) 472-5321|http://woodsfieldchurchofchrist.org/
+o116285467183695|Evangelical Methodist Church|39.2310|-81.5574|methodist|1906 Gihon Rd|Parkersburg|WV|26101|(304) 428-7711|http://www.parkersburgemc.org
+o116290023405893|Faith Gospel Church|39.2228|-81.5795||1228 Lost Pavement Rd|Parkersburg|WV|26101|(304) 428-4252|http://faithgospelchurch.org/
+o116810595960980|Camden Temple|39.2530|-81.5408||3015 Camden Ave|Parkersburg|WV|26101|(304) 834-8946
+o117209874426037|Shekinah Christian Fellowship|39.9883|-81.1783||145 W Main St|Barnesville|OH|43713|(740) 624-0612|https://paypal.me/ShekinahBarnesville
+o118155999793708|St Paul Lutheran Church|39.9036|-81.5454|lutheran|110 Mill St|Pleasant City|OH|43772|(740) 685-5615
+o118435370694022|Macksburg United Methodist Church|39.6324|-81.4560|methodist|390 Mechanic St|Macksburg|OH|45746|(740) 783-3655|http://www.umc.org
+o119750402457529|Lower Paw Paw Church of Christ|39.5528|-81.3964|churchofchrist|9660 OH-821|Lower Salem|OH|45745|(740) 585-2621
+o119816168671695|Sunrise Church of Christ|39.2128|-81.4950|churchofchrist|598 Old Turnpike Rd|Parkersburg|WV|26104|(304) 422-0511|http://www.sunrisechurchofchrist.org/
+o11991086775373|Fort Boreman House of Prayer|39.2577|-81.5617||52 Bradford Ave|Parkersburg|WV|26101
+o120028079864465|Saint John Catholic Church|39.4665|-81.5448|catholic|17784 State Route 676|Marietta|OH|45750|(740) 896-3566|http://www.stjohnchurchtown.com/
+o120076550242882|End Time Harvest Full Gospel|39.2653|-81.5363|pentecostal|1460 Seventh St|Parkersburg|WV|26101|(304) 422-6001
+o121347794751878|St Stephen Catholic Church|39.7494|-81.5265|catholic|1036 Belford St|Caldwell|OH|43724|(740) 732-4129
+o122487738005900|St. James Catholic Church|39.5506|-81.5461|catholic|257 E. Bell Ave.|McConnelsville|OH|45715||http://StJamesMcConnelsville.org/
+o122739491600062|Center Point Church|39.2866|-81.7775||3557 Federal Rd|Little Hocking|OH|45742|(304) 485-0944
+o124692983732691|Grace Coommunity Church|39.5243|-81.0608||502 Front St #7|New Matamoras|OH|45767|(740) 865-3981
+o125376169400037|The Anchor Church of Woodsfield|39.7587|-81.1152||301 E Marietta St|Woodsfield|OH|43793|(440) 458-0090
+o127089854418063|People's Church|39.3733|-81.4885||1067 Old River Rd|Williamstown|WV|26187|(304) 375-2114|http://peoples-church.org
+o128939129501664|Victory Assembly of God|39.1900|-81.5044|pentecostal|49 Scarce Fat Rd|Mineral Wells|WV|26150|(304) 489-5448|http://www.victorywv.org/
+o130999436385255|Reflection Church|39.2256|-81.5046||3087 Staunton Tpke|Parkersburg|WV|26104|(304) 834-1551|https://reflectionchurch.app/
+o131990248647656|The First Baptist Church of Belpre|39.2775|-81.6179|baptist|500 Beach Dr|Belpre|OH|45714|(740) 423-7480|http://firstbaptistchurchofbelpre.placeweb.site
+o132045224243886|Marietta First Church of the Nazarene|39.4409|-81.4460|nazarene|100 Mill Creek Rd|Marietta|OH|45750|(740) 373-5406|https://m1nazchurch.com/
+o132568611208369|Stockport Church of Christ|39.5492|-81.7943|churchofchrist|1800 Main St|Stockport|OH|43787|(740) 559-3322|http://www.church-of-christ.org
+o132843102945951|Calvary Apostolic Tabernacle - UPCI|39.0545|-81.4016|pentecostal|322 Palestine Rd|Elizabeth|WV|26143|(304) 481-5136|https://calvaryapostolictabernacle.com/
+o133582496215979|St Paul Lutheran Church|39.2853|-81.5262|lutheran|3500 Broad St|Parkersburg|WV|26104|(304) 428-5826|https://www.stpaulwv.org/
+o137101490919560|St Monicas Parish|39.2326|-81.6349||1944 Harris Hwy|Washington|WV|26181|(304) 863-8780
+o139617138869744|The Journey on Park Avenue|39.2704|-81.5323||1825 Park Ave|Parkersburg|WV|26101|(765) 389-2565|http://Thejourneyonpark.com/
+o139671008743864|Ritchie Church of the Nazarene|39.2300|-81.0350|nazarene|2357 Ellenboro Rd|Harrisville|WV|26362|(304) 643-4655
+o139843156662145|Batesville United Methodist Church|39.9139|-81.2825|methodist|115 Main Pike St|Quaker City|OH|43773|(740) 685-0742
+o14180869895932|Portland-Racine Community of Christ|39.0105|-81.8354||Lovett Rd|Portland|OH|45770
+o142604777035503|Hockingport United Methodist Church|39.1894|-81.7512|methodist|28821 Pavillion St|Coolville|OH|45723|(740) 667-3180|http://umc.org
+o142979531227678|St Johns Evangelical Church|39.5308|-81.5070||312 4th St|Lowell|OH|45744|(740) 896-2940
+o144386336175258|Sharon Avenue Free Methodist Church|39.9349|-81.9911|methodist|1330 Sharon Ave|Zanesville|OH|43701|(740) 453-2417|http://www.freemethodistchurch.org
+o144532643816394|Lore City United Methodist Church|39.9840|-81.4591|methodist||Lore City|OH|43755
+o144608999910995|Marietta Baptist Temple|39.4263|-81.4818|baptist|1119 Lancaster St|Marietta|OH|45750|(740) 374-4047
+o144650348109919|Pleasant Grove Church|39.3328|-81.3728||Bull Run Rd|Waverly|WV|26184||http://pleasantgroveum.weebly.com/
+o146933232296358|Center Free Methodist Church|39.7990|-81.4653|methodist|48296 Seneca Lake Rd|Sarahsville|OH|43779||https://gracefreemethodist.org
+o147027758421844|Mcfarlan Community Church|39.0781|-81.2031|nondenom|7919 Staunton Turnpike|Macfarlan|WV|26148|(304) 679-3236
+o147270933120103|Evergreen Bible Church|39.4010|-81.4071|nondenom|113 Ellsworth Ave|Marietta|OH|45750|(740) 374-8109|http://www.evergreenbiblechurch.com
+o148026866195492|Valley View Baptist Church|39.3736|-81.3870|baptist|309 Long Acre St|Marietta|OH|45750|(740) 373-8988|http://www.valleyviewbaptist.org/
+o148128640530372|Team Jesus Ministries|39.0560|-81.9753||43845 Hartinger Rd|Pomeroy|OH|45769|(740) 992-3100
+o15110744743955|Newark Baptist Church|39.1177|-81.3986|baptist|4362 Newark Rd|Elizabeth|WV|26143|(304) 275-8605|http://newarkbaptistchurch2.placeweb.site
+o151266896138116|Anchor Baptist Church|39.9879|-81.1517|baptist|998 Shamrock Dr|Barnesville|OH|43713
+o151300866180196|The Rock Full Gospel Church|39.9634|-81.9180|pentecostal|4200 Boggs Rd|Zanesville|OH|43701|(740) 487-1675|https://www.therockzville.com/
+o151812114779218|Blennerhassett Church of the Nazarene|39.2601|-81.5783|nazarene|421 Marrtown Rd|Parkersburg|WV|26101|(304) 422-3879|http://www.nazarene.org
+o152241393366601|West Virginia Baptist Convention|39.2704|-81.5558|baptist|1019 Juliana St|Parkersburg|WV|26101|(304) 422-6449|http://www.wvbc.org/
+o15335573859673|The Shelter House Assembly of God|39.8092|-81.8902|pentecostal|8460 S River Rd|Blue Rock|OH|43720|(740) 252-9343|https://www.ag.org/
+o154013109272046|Marietta Community Church|39.4097|-81.4611|nondenom|200 Franklin St|Marietta|OH|45750|(740) 885-2101|https://mccmariettachurch.wixsite.com/home
+o154620219539682|Freedom Gate Church|39.3934|-81.4032||104 Tennis Center Dr|Marietta|OH|45750|(740) 373-0867|https://www.fgc.life/
+o155845159726773|Rockport Church of Christ|39.0869|-81.5452|churchofchrist|7173 Southern Hwy|Rockport|WV|26169|(304) 665-7192
+o155858289629078|Gospel Tabernacle|39.0500|-81.5868||11337 Pond Creek Rd|Rockport|WV|26169|(304) 474-3374
+o159489251188066|Salesville Church Of Faith|39.9745|-81.3366||119 Locust St|Salesville|OH|43778|(740) 679-3108
+o159994912656352|Father’s House|39.2751|-81.5874||1305 Washington Blvd|Belpre|OH|45714|(740) 989-2303|https://youtube.com/@fathershousechurchofgod3780
+o160218298503831|Celebration Center|39.3484|-81.3256||7957 S Pleasants Hwy|Saint Marys|WV|26170|(304) 665-7777|http://webs.com
+o161398361701850|Malta Methodist Church|39.6485|-81.8610|methodist|390 S Main St|Malta|OH|43758|(740) 962-4596|http://www.maltaumc.org
+o16200670216178|City Bible Church|39.3340|-81.5353|nondenom|1101 46th St|Vienna|WV|26105|(304) 916-7414|https://www.youtube.com/@thecitybiblechurch/videos
+o162098895602788|First Presbyterian Church|39.9337|-81.4624|presbyterian|158 High St|Senecaville|OH|43780|(740) 685-5680|http://www.pcusa.org
+o162744974595958|North Pleasants Apostolic Tabernacle|39.4174|-81.1835|pentecostal|87 Iron Horse Dr|St Marys|WV|26170|(304) 684-7675|https://linktr.ee/npat.church
+o163258768863224|Amazing Grace Community Church|39.1691|-81.8495|nondenom|42019 Main St|Tuppers Plains|OH|45783|(740) 667-9710|https://www.youtube.com/@darlgc/streams
+o166178306955133|Torch Baptist Church|39.2405|-81.7442|baptist|4047 Ellis Rd|Coolville|OH|45723|(740) 667-3987|https://youtube.com/@torchbaptistchurch4296
+o166612325040194|Living Water Fellowship|39.9699|-81.2945||287 Fair St|Quaker City|OH|43773|(740) 679-2871|http://www.livingwaterfellowship.com/
+o166914219732194|Newport United Methodist Church|39.3942|-81.2288|methodist|420 Greene St|Newport|OH|45768|(740) 473-2714|http://www.newportcenterumc.org/
+o167763393677548|Smithville United Methodist Church|39.0596|-81.0919|methodist|CR-16/34|Smithville|WV|26178
+o167901964284097|Friendly United Methodist Church|39.5156|-81.0595|methodist|2135 WV-2|Friendly|WV|26146|(304) 652-2469
+o168019260026511|St. Elizabeth of Hungary Mission|39.0548|-81.4002|catholic|24 Butternut St|Elizabeth|WV|26143|(681) 236-2700|https://stelizabethhungarywv.org/en/
+o169933910601040|Pathway Church|39.3657|-81.3896|||Marietta|OH|||http://pathwaymarietta.com/
+o170880102254627|Tri County Worship|39.0568|-81.5504||9886 Slate Creek Rd|Rockport|WV|26169|(304) 474-3643|https://youtube.com/@tcwcrockportwv
+o173209414646061|Redeemer Anglican Church|39.2712|-81.5218|episcopal|2210 Fairview Ave|Parkersburg|WV|26101|(304) 834-8682|http://redeemerpark.org/
+o173787208264824|Grace Episcopal Church|39.3917|-81.2071|episcopal|317 Riverside Dr|St Marys|WV|26170|(304) 684-7976|http://www.episcopalchurch.org/parish/grace-episcopal-church
+o174079751902482|Dewey Avenue Church of Christ|39.3934|-81.2024|churchofchrist|701 Dewey Ave|St Marys|WV|26170|(304) 684-3939|http://www.deweyavenuechurchofchrist.org/
+o17423807058037|Sharpsburg Church on joy rd|39.4362|-81.9130|||Amesville|OH
+o174788402820699|Bethel AME Church|39.2660|-81.5440|methodist|1103 Laird Ave|Parkersburg|WV|26101|(304) 485-9441|http://bethelame.org
+o17637242903310|Harrison Street United Methodist Church|39.2073|-81.0476|methodist|603 Harrison St|Harrisville|WV|26362|(304) 643-2338|http://umc.org
+o177887550221064|Stockport United Methodist Church|39.5468|-81.7929|methodist|3455 Market St|Stockport|OH|43787|(740) 559-3381|http://www.stockportunitedmethodistchurch.blogspot.com.ee
+o179338482032363|Local Church|39.4009|-81.4071||113 Ellsworth Ave|Marietta|OH|45750|(740) 236-3888|http://lchurch.org/
+o180314855010255|Freedom Missionary Baptist Church|39.3616|-81.6248|baptist|1959 Barnett Ridge Rd|Belpre|OH|45714
+o181070630187313|Morgan Baptist church|39.6231|-81.7664|baptist|2910 east OH-60|McConnelsville|OH|43756|(740) 525-3078|https://www.morganbaptist.org/
+o181411559154719|Newport Church of Christ|39.4005|-81.2280|churchofchrist|25 Woodland Dr|Newport|OH|45768|(740) 473-1298|http://church-of-christ.org
+o181928013306928|Main Avenue United Methodist Church|39.9700|-81.5359|methodist|223 Main St|Byesville|OH|43723|(740) 685-2912|https://main-avenue-united-methodist-church.hub.biz/
+o182350119504722|3FC Ministries"''|39.3773|-81.3949||199 Sandhill Rd|Marietta|OH|45750|(740) 629-1459|https://l.facebook.com/l.php
+o183043206043979|Seneca Lake Baptist Assembly|39.9044|-81.4263|baptist|55819 Skyline Dr|Senecaville|OH|43780|(740) 685-5751|http://Scbo.org/
+o183234385105468|The Healing Chapel|39.2352|-81.7610||W Belpre Pike|Coolville|OH|45723
+o184088912227040|Church of His Presence - Parkersburg|39.2672|-81.5301||1801 Seventh St|Parkersburg|WV|26101||http://CHP.life/
+o184993998528492|Harmony Hill Baptist Church|39.5917|-81.0836|baptist|41051 Trail Run Rd|New Matamoras|OH|45767|(740) 907-8745
+o185085494785308|Faith Fellowship Church|39.2554|-81.5524||2101 Camden Ave|Parkersburg|WV|26101|(304) 893-9836
+o185700661906339|Centenary United Methodist Church|39.3777|-81.7985|methodist|OH-555|Cutler|OH|45724
+o186265700126426|Calvary Memorial Church|39.2627|-81.5160||607 Wayside Farms Rd|Parkersburg|WV|26104|(304) 422-1772|http://calvaryparkersburg.church/
+o186330122388741|Christian Life Center|39.2505|-81.5387||3211 6th Ave|Parkersburg|WV|26101|(304) 422-4895|http://www.wvclc.org
+o18633965501040|Neelysville Church of Christ|39.6215|-81.7563|churchofchrist|3486 E State Route 60 NE|McConnelsville|OH|43756|(740) 962-5321|http://www.church-of-christ.org
+o186850418676064|Broadback Church|39.3758|-81.2664|baptist|518 Triplett St|Belmont|WV|26134
+o187108917043938|Murphytown United Methodist Church|39.2331|-81.4418|methodist|1380 Murphytown Rd|Davisville|WV|26142|(304) 485-7140|http://www.umdata.org/ChurchProfile.aspx
+o188544830899495|The Word Church|39.2637|-81.6097||1198 Blennerhassett Heights Rd|Parkersburg|WV|26101
+o189786652462080|The River Family Christian Center|39.5317|-81.6524||19025 State Rte 339|Waterford|OH|45786|(740) 984-8401|http://www.theriverfcc.com/visit/
+o189979927220683|Chapel Hill United Methodist Church|39.7210|-81.1043|methodist|39716 State Route 255|Woodsfield|OH|43793|(740) 472-1560
+o19039403888640|Central Christian Church|39.4334|-81.4387||807 Colegate Dr|Marietta|OH|45750|(740) 373-4718
+o191690935922856|River Valley Community Church|39.3189|-81.5384|nondenom|1412 27th St|Vienna|WV|26105|(304) 295-7801|http://www.rvccnaz.com
+o193012770401762|Faith Baptist Church|39.3084|-81.5502|baptist|1103 10th St|Vienna|WV|26105|(304) 295-8464|https://give.tithe.ly/
+o194687587323644|Sand Hill United Methodist|39.3702|-81.4904|methodist|1295 Old River Rd|Williamstown|WV|26187|(304) 375-2802
+o19499404418558|Belleville Baptist Church|39.1514|-81.7132|baptist|9877 Harris Hwy|Belleville|WV|26133|(304) 861-0007
+o196160026113080|Gravel Hill Baptist Church|39.5670|-81.0102|baptist|33125 OH-800|New Matamoras|OH|45767|(740) 865-3067
+o197259794057802|New Life Church at Caldwell|39.7484|-81.5166||518 West St|Caldwell|OH|43724
+o19849708603019|Burnt Hill Community Church|39.3569|-81.4475|nondenom|304 Burnt Hill Rd|Williamstown|WV|26187|(304) 893-2661
+o199039100043073|Newport Baptist Church|39.3917|-81.2293|baptist|255 Greene St|Newport|OH|45768|(860) 514-8601|https://www.youtube.com/channel/UC7BhQ1QCKtzdujkJjKH7EFQ
+o199711555882013|Souls Harbor Baptist Church|39.4301|-81.4143|baptist|115 Caywood Rd|Marietta|OH|45750|(740) 373-8118|https://www.sermonaudio.com/broadcasters/115/
+o199713696460070|Shalom Baptist Church|39.9667|-81.5373|baptist|259 S 2nd St|Byesville|OH|43723|(740) 705-0519|http://www.youtube.com/@shalombaptist2005
+o199770854379376|Woodsfield Community Bible Church|39.7656|-81.1150|nondenom|211 N Main St|Woodsfield|OH|43793
+o200476509266003|Harrisville Baptist Church|39.2087|-81.0524|baptist|212 S Court St|Harrisville|WV|26362|(304) 643-2289
+o200718773843491|Living Faith|39.3734|-81.6655||6771 State Rte 339|Vincent|OH|45784|(740) 445-5005|http://livingfaith.org
+o200885154757906|Decatur Baptist Church|39.3322|-81.7556|baptist|6687 State Route 555|Little Hocking|OH|45742|(740) 989-2533|https://decaturbaptistchurch.org/
+o201028053510090|Trinity United Church of Christ|39.7832|-81.2192|ucc|47345 Lewisville Northern Rd|Lewisville|OH|43754|(740) 567-3356|http://www.ucc.org
+o203709312148227|Waterford Church of the Nazarene|39.5415|-81.6445|nazarene|111 Marquis Ave|Waterford|OH|45786|(740) 984-2659|https://waterfordnazarene.com/
+o205103102069848|Corpus Christi Catholic Church|39.7916|-81.5577|catholic|221 Main St|Belle Valley|OH|43717|(740) 732-7202
+o205576363408107|Presbyterian Church Beverly|39.5470|-81.6399|presbyterian|200 4th St|Waterford|OH|45715|(740) 984-4256|http://www.pcusa.org
+o206146711223782|New Life Baptist Church|39.1607|-81.6859|baptist||Belleville|WV|26133|(304) 861-0159|http://newlifechurchwv.com/
+o208710887004082|Reveal Church McConnelsville|39.6510|-81.8534||210 N Kennebec Ave|McConnelsville|OH|43756||https://www.revealministries.org/
+o20878524709176|Pleasant View Baptist Church|39.2107|-81.5721|baptist|2176 Pettyville Rd|Parkersburg|WV|26101|(304) 485-0450|https://www.kjvchurches.com/churches/united-states/west-virginia/parkersburg/pleasant-view-baptist-church-5
+o208958530664874|Kites Run Ev Methodist Church|39.3212|-81.5386|methodist|2807 15th Ave|Vienna|WV|26105|(304) 295-8494
+o210353707414416|Philo United Methodist Church|39.8638|-81.9091|methodist|153 Main St|Philo|OH|43771|(740) 674-6670|http://www.umc.org
+o210830762914971|Pioneer Presbyterian Church|39.2849|-81.6115|presbyterian|873 Farson St|Belpre|OH|45714|(740) 423-5890|http://pioneerpc.org/
+o211707597634795|Beverly Baptist Church|39.5481|-81.6339|baptist|405 5th St|Beverly|OH|45715|(740) 984-2504|https://www.sbc.net/
+o212379620635628|Belmont Ridge Christian Church|39.8992|-81.0005||55905 Belmont Ridge Rd|Beallsville|OH|43716|(740) 926-9900
+o214402305517585|Fellowship 41 Church|39.7456|-81.5165||218 West St|Caldwell|OH|43724|(859) 940-2853|http://www.fellowship41.com/
+o214442130110877|Bible Missionary Church (Weslyan Holiness)|39.3933|-81.4830|pentecostal|70 Bramblewood Heights Rd|Marietta|OH|45750|(740) 525-3586
+o214540196165376|Escape Student Ministries|39.2664|-81.5387||1406 13th St|Parkersburg|WV|26101|(304) 615-5665|http://escapecommunityministries.org/
+o215290281073076|Church of Christ|39.7961|-81.3354|churchofchrist|602 E Cross St|Summerfield|OH|43788|(740) 838-6434|http://www.church-of-christ.org
+o215707529711780|Community Of Christ|39.2255|-81.5051||3087 Staunton Tpke|Parkersburg|WV|26104|(304) 485-4033|http://www.cofchrist.org
+o216461838823981|Jerusalem United Methodist Church|39.8521|-81.0938|methodist|51745 E Main St|Jerusalem|OH|43747|(740) 926-1617|http://www.jmpumc.org
+o216899802269942|Sistersville Church of Christ|39.5594|-81.0002|churchofchrist|219 Oxford St|Sistersville|WV|26175|(304) 652-1391|http://Sistersville.org/
+o219449812822237|New Matamoras United Methodist Church|39.4223|-81.4593|methodist|602 3rd St|Marietta|OH|45750|(740) 865-2415
+o226124860145762|Friendship Ridge Christian Fellowship|39.3219|-81.6222||4485 Braun Rd|Belpre|OH|45714|(740) 541-0340
+o226657671255623|Sts. Peter and Paul Catholic Church|39.9826|-81.4553|catholic|136 High Ave|Lore City|OH|43755|(740) 685-5582|http://www.stspeterandpaulchurch.org
+o226760056797827|Little Hocking Church of Christ|39.2477|-81.7157|churchofchrist|708 Township Rd 297|Little Hocking|OH|45742|(740) 989-5137|http://lhcoc.com
+o229216867818060|Homeland Community Church|39.2553|-81.5524|nondenom|2101 Camden Ave|Parkersburg|WV|26101|(304) 420-9086
+o233739061910215|Church Of Judah|39.2785|-81.5855||1226 Putnam Howe Dr|Belpre|OH|45714|(740) 423-9965|https://www.churchofjudahfwc.com
+o237279048200592|Ullman Church of Christ|39.5497|-81.6313|churchofchrist|512 Ullman St|Beverly|OH|45715|(740) 984-4603|http://www.church-of-christ.org
+o237392142208100|Lubeck Community Baptist Church|39.2339|-81.6288|baptist|154 Homewood Rd|Parkersburg|WV|26101|(304) 861-1273|https://www.lubeckcommunitybaptist.church/
+o238969663222842|Calais Church|39.8570|-81.2772||29880 Miltonsburg-Calais Rd|Quaker City|OH|43773|(740) 309-1228
+o239716284734510|Ebenezer Mennonite Church|39.6553|-81.9545|mennonite|3497 N Finley Rd|Malta|OH|43758|(740) 962-2765
+o241924982355069|Grace Baptist Church|39.2935|-81.5250|baptist|55 Rosemar Rd|Parkersburg|WV|26104|(304) 485-4071|https://gbcparkersburg.org/
+o243742476050653|Cumberland United Methodist Church|39.8520|-81.6572|methodist|437 W Main St|Cumberland|OH|43732|(740) 607-8332|http://www.umc.org
+o244250610264807|Quaker City Umc|39.9708|-81.3018|methodist|60 W Main St|Quaker City|OH|43773|(740) 679-2485
+o246587997204909|Carmel Sutton Church|39.0155|-81.8828||31435 Pleasant View Rd|Racine|OH|45771|(740) 949-2229|http://carmelsutton.church/
+o250402235405891|The Independent Baptist Church|39.3240|-81.5524|baptist|406 27th St|Vienna|WV|26105|(304) 295-7447
+o250533132434154|Fresh Fire Ministries|39.2443|-81.5284||3901 Camden Ave|Parkersburg|WV|26101|(304) 428-5433|https://freshfireministriesintl.org
+o252035098383410|Faith Harvest Church|39.2201|-81.8108||25577 Cemetery Rd|Coolville|OH|45723|(740) 667-6973
+o252313596653878|New Life Church|39.7616|-81.1164||146 S Main St|Woodsfield|OH|43793|(740) 472-1755|http://www.newlifechurch.org
+o253879041539904|Larkmead Gospel Church|39.2397|-81.6006|||Parkersburg|WV
+o256097836843384|Barlow Vincent Church of Christ|39.3686|-81.6668|churchofchrist|6429 State Rte 339|Vincent|OH|45784|(740) 678-2309|http://www.bvcoc.net/
+o256110439193239|New Harmony Baptist Church|39.6669|-81.4817|baptist|39536 Marietta Rd|Caldwell|OH|43724|(740) 783-7665|http://www.newharmonychurch.org/
+o25639323370775|Calvary Baptist Church|39.3940|-81.2017|baptist|800 Dewey Ave|St Marys|WV|26170|(304) 684-9227|http://wv-calvary.com/
+o256973848928873|Washington Street Church of Christ|39.8504|-81.0374|churchofchrist|52771 Washington St|Beallsville|OH|43716|(740) 926-5055|http://www.washingtonstreetcoc.com/
+o259031687591536|Refuge Reformed Baptist Church|39.9825|-81.1733|baptist|94 Shady Ln|Barnesville|OH|43713|(740) 425-2231|https://newlifebarnesville.org/
+o25932355140872|Summit Valley United Methodist|39.3543|-81.5122|methodist|877 Williams Hwy|Vienna|WV|26105|(304) 295-9449|http://umc.org/
+o259565995112850|Crossroads Church|39.3351|-81.4179||7390 Old Saint Marys Pike|Waverly|WV|26184|(304) 464-4430|http://crossroadswaverly.com/
+o26115919960808|St Paul's United Methodist Church|39.1721|-81.8455|methodist|42216 OH-7|Tuppers Plains|OH|45783|(740) 667-6386
+o261214179412343|South Side Baptist Church|39.2004|-81.0441|baptist|1335 S Spring St|Harrisville|WV|26362|(304) 643-4037
+o263796948178477|Father’s House Church|39.0058|-81.9881||98 N Front St|Hartford City|WV|25253||https://forms.gle/XVHF7YsNTXpAgRn69
+o263874845923583|First Congregational Church|39.4155|-81.4566|ucc|318 Front St|Marietta|OH|45750|(740) 373-0741|http://ucc.org/
+o264029101078799|Circle S Cowboy Church|39.1371|-81.7403||481 River Ln|Belleville|WV|26133
+o264356882000337|Calvary Baptist Church|39.9659|-81.5433|baptist|245 S 6th St|Byesville|OH|43723|(740) 685-2193|https://linktr.ee/cbcbyesville
+o264535111709002|St John's Luth Church|39.8574|-81.9077||568 Main St|Philo|OH|43771|(740) 674-6295|http://www.lcms.org
+o265769933548888|The Warehouse Church|39.2852|-81.5531||2501 Garfield Ave|Parkersburg|WV|26101|(304) 966-6175|https://www.ticketweb.com/event/matthew-west-come-home-for-the-warehouse-church-tickets/14295494
+o266294463939928|New Matamoras United Methodist Church|39.5240|-81.0625|methodist|602 3rd St|New Matamoras|OH|45767|(740) 865-2415|http://www.umc.org
+o26687932378002|St Elizabeth of Hungry Catholic CH|39.0608|-81.3968|catholic|773 Route 14 Rd|Elizabeth|WV|26143|(304) 275-4226
+o267310288868920|Vanderhoof Baptist Church|39.1973|-81.8555|baptist|23305 Moyis Rd|Coolville|OH|45723|(740) 667-6888|https://www.flickr.com/photos/vanderhoofbaptistchurch/
+o267838384107127|Faith Baptist Church|39.7911|-81.5537|baptist|Noble Township Road 108 |Belle Valley|OH|43717|(740) 732-5644|https://faithbaptistoh.com/
+o268732130280887|Davisville Community Chapel|39.2037|-81.4982||746 Maple St|Davisville|WV|26104
+o269350510868289|Philo Baptist Church|39.8595|-81.9081|baptist|450 Main St|Philo|OH|43771|(740) 674-4130|https://www.sbc.net/
+o270648155596945|Cornerstone South Family Life|39.6475|-81.8548||160 S 5th St|McConnelsville|OH|43756|(740) 962-3542|http://cornerstonesouthchurch.mysite.com/
+o271697463903897|Bateshill Church of Christ|39.8073|-81.4448|churchofchrist|20988 Zep Rd E|Sarahsville|OH|43779|(740) 732-5797|https://www.youtube.com/channel/UCET0gQXNrfVxjKTpkZU7esg
+o272511571726908|One Church|39.2753|-81.5435||1900 St Marys Ave|Parkersburg|WV|26101|(681) 229-0988|http://www.the1.church/
+o272625869265933|The Body|39.2290|-81.0338||2479 Ellenboro Rd A|Harrisville|WV|26362|(304) 997-0750
+o272896260611019|The Refuge Church|39.3440|-81.5377||5513 Grand Central Ave|Vienna|WV|26105||https://www.therefugechurchonline.com/find-us
+o276476765753435|Buffalo Presbyterian Church|39.8514|-81.6620|presbyterian|302 W Main St|Cumberland|OH|43732|(740) 638-2877|http://www.pcusa.org
+o276567848666101|FBC Woodsfield|39.7634|-81.1138||114 N Paul St|Woodsfield|OH|43793|(740) 472-1941|http://fbwoodsfield.org/
+o276932805647751|Mount Hermon United Brethren Church|39.0910|-81.9688|mennonite|36411 Wickham Rd|Pomeroy|OH|45769|(740) 985-4220
+o27876869511050|East Main Church of Christ|39.9859|-81.1734|churchofchrist|329 E South St|Barnesville|OH|43713|(740) 425-2397|http://www.eastmaincofc.com/
+o279334280645401|St Lukes United Methodist Church|39.2095|-81.0501|methodist|320 E Main St|Harrisville|WV|26362|(304) 643-4124
+o279368682947305|Canaanville United Methodist Church|39.3268|-81.9971|methodist|9184 McAfee Rd|Athens|OH|45701|(740) 592-2242|http://www.canaanvilleumc.org/
+o281289347673502|St Marys United Methodist Church|39.3911|-81.2067|methodist|104 Washington St|St Marys|WV|26170|(304) 684-3018|http://www.smwvumc.com
+o28222478103944|Willowdale Baptist Church|39.0289|-81.6923|baptist|5768 Little Pond Creek Rd|Ravenswood|WV|26164|(304) 273-2058|https://www.paypal.com/donate/
+o31156620145922|Beverly United Methodist Church|39.5498|-81.6348|methodist|700 Park St|Beverly|OH|45715|(740) 984-2100|http://www.beverlyumc.com
+o31884253703623|New Concord church of Christ|39.9863|-81.7372|churchofchrist|13333 Maple Ln|New Concord|OH|43762|(740) 826-4971|http://www.newconcordchurch.org/
+o32703029424916|Full Gospel Temple|39.3355|-81.7542|pentecostal|39 Veto Rd|Little Hocking|OH|45742|(740) 989-2707
+o35375165647226|New Matamoras church of Christ|39.5230|-81.0657|churchofchrist|401 Broadway Ave|New Matamoras|OH|45767|(740) 865-3851|http://bethanycrawford12.wixsite.com/newmatcoc
+o36164508623513|Tri-City Baptist Church|39.2281|-81.5242|baptist|913 Grandview Manor|Parkersburg|WV|26101|(304) 428-0767|http://www.tricitywv.com/
+o3685380087387|Mt Carmel United Methodist CHR|39.2001|-81.4634|methodist|6251 Staunton Tpke|Davisville|WV|26142|(304) 485-0354
+o37515306990433|faith chapel|39.2354|-81.7855||3601 Ireland Rd|Coolville|OH|45723|(740) 667-0287|http://church.re
+o39564927655235|Church Reedsville United Methodist|39.1215|-81.7476|methodist|66158 State Route 124|Reedsville|OH|45772|(740) 378-6240|http://truevalue.com
+o40120283436936|Duncan Falls Presbyterian Church|39.8728|-81.9153|presbyterian|376 Main St|Duncan Falls|OH|43734|(740) 674-6365|http://www.pcusa.org
+o40873341356543|St. Michael's Byzantine Catholic Church|39.9021|-81.5422|catholic|408 Walnut St|Pleasant City|OH|43772|(740) 685-3292|https://www.archpitt.org/place/pleasantcityoh-2
+o4382009878245|Kennonsburg Church|39.9315|-81.3693||57599 Kennonsburg Rd|Salesville|OH|43778|(740) 679-2365|http://umc.org
+o43820631511439|Jerusalem church of Christ|39.8511|-81.1010|churchofchrist|51655 W Main St|Jerusalem|OH|43747
+o4462814732924|Engage Student Ministries|39.9696|-81.5437|pentecostal|102 S 7th St|Byesville|OH|43723|(740) 685-2553|http://byesvilleag.org/about-us/ministries
+o44791709482745|Gospel Baptist Church|39.2314|-81.7348|baptist|29541 E Belpre Pike|Coolville|OH|45723|(740) 667-3149|http://www.gbctorch.com/
+o44983718714774|The Anchor Church of McConnelsville|39.6477|-81.8422||934 E Main St|McConnelsville|OH|43756||http://theanchor.church/
+o46898302533245|Heart of Worship Church|39.2512|-81.5566||1630 8th Ave|Parkersburg|WV|26101|(304) 485-3256|https://pburghowchurch.com/
+o47036422125006|Wolf Creek Church of Christ|39.7641|-81.1152|churchofchrist|505 N State Route 78 NW|Woodsfield|OH|43758|(740) 962-5737
+o4729193147297|Little Hocking Methodist Church|39.2608|-81.7000|methodist|20 Federal Rd|Little Hocking|OH|45742|(740) 989-2374
+o47328336917159|Bible Baptist Church|39.9697|-81.5420|baptist|207 S 5th St|Byesville|OH|43723|(740) 685-6101|http://www.bbc-kjv.com/
+o47521698222399|Hills United Methodist Church|39.4264|-81.3609|methodist|55 T44|Marietta|OH|45750|(740) 373-1818|http://umc.org
+o48862201982930|Soul's Refuge Church|39.2694|-81.5440||1311 Dillaway St|Parkersburg|WV|26101
+o48927423125126|Pennsville United Methodist Church|39.4755|-81.8087|methodist|1712 State Route 676|Stockport|OH|43787|(740) 557-3141|http://www.foothillsdistrict.org/
+o4899889695940|Stop Nine Church of Christ|39.9755|-81.5487|churchofchrist|60330 Southgate Rd|Byesville|OH|43723|(740) 685-2591|http://stop9churchofchrist.com/
+o55270867037736|The Reach United|39.2256|-81.5046||3087 Staunton Tpke|Parkersburg|WV|26104|(304) 916-8468|http://www.thereachunited.com
+o56026533770783|Stafford United Methodist Church|39.7131|-81.2786|methodist|30127 Main St|Stafford|OH|43786|(740) 567-3131|http://umc.org
+o56610171318970|Living Word Church|39.2851|-81.5179|pentecostal|3514 Roseland Ave|Parkersburg|WV|26104|(304) 485-9778
+o57400318364813|Parkersburg Christian Church|39.2496|-81.5520||2200 10th Ave|Parkersburg|WV|26101|(304) 422-2742|https://www.kyowva.com
+o59432974791183|Marrtown Road Church of Christ|39.2546|-81.5848|churchofchrist|825 Marrtown Rd|Parkersburg|WV|26101|(304) 422-7458
+o59809951613840|Christian Church Disciples Office|39.2761|-81.5407||1402 Washington Ave|Parkersburg|WV|26101|(304) 428-1681|https://www.christianchurchinwv.org/
+o61281958295286|Brush Creek Church of God|39.8709|-81.9842|pentecostal|4040 Center Rd|Zanesville|OH|43701|(740) 454-3831
+o61600856463029|The Cross Church|39.2707|-81.5527||1122 Market St|Parkersburg|WV|26101|(304) 865-0253|https://www.thecrosschurch.net/
+o65155465816257|Fairlawn Baptist Church|39.2539|-81.6129|baptist|215 Fairlawn Dr|Parkersburg|WV|26101|(304) 863-6782|http://www.fairlawnbaptist.com
+o66976840142669|Southern Baptist Fellowship of Elizabeth AWANA|39.0550|-81.3984|baptist|155 Palestine Rd|Elizabeth|WV|26143|(304) 275-0814
+o67319596902510|Malta Bible Church|39.6483|-81.8620|nondenom|411 S Main St|Malta|OH|43758|(740) 962-6625|http://www.maltabiblechurch.com/
+o6738816940090|Twin Rivers Baptist Church|39.4903|-81.4405|baptist|110 D A V Rd|Whipple|OH|45788|(740) 376-0440|http://www.twinriversbaptist.org/
+o68370890139120|Hickory Hills Church of Christ|39.1578|-81.8496|churchofchrist|49790 Hickory Hill|Reedsville|OH|45772|(740) 667-6347|https://hickory-hills-church-of-christ.hub.biz
+o69160308668796|Grace Brethren Church|39.2196|-81.7994|mennonite|26180 Rock St|Coolville|OH|45723|(740) 667-3710|http://gracebrethren.org
+o69287398508221|Calvary Mission Church|39.2697|-81.5058|||Parkersburg|WV
+o70770635722400|Salesville United Methodist Church|39.9724|-81.3360|methodist|Main St|Salesville|OH|43778|(740) 255-0404|http://umc.org
+o71450823319010|Jefferson Baptist Temple|39.2327|-81.5349|baptist|4429 Erie St|Parkersburg|WV|26101
+o75297527837730|Caldwell Church of the Nazarene|39.7436|-81.5138|nazarene|6 Cumberland St|Caldwell|OH|43724|(740) 732-5152|http://www.caldwellnaz.org/
+o78971489611409|Lowell United Methodist Church|39.5310|-81.5081|methodist|323 4th St|Lowell|OH|45744|(740) 896-3256|https://lowellcc.wixsite.com/lowellchristian
+o80322139211230|Marietta Bible Center Church|39.4592|-81.4624||4070 State Route 60|Marietta|OH|45750|(740) 373-5551|https://sites.google.com/view/mariettabiblecenterchurch/home
+o80459155162528|Greenbrier United Methodist Church|39.6391|-81.1169|methodist|39276 Greenbrier Rd|New Matamoras|OH|45767|(970) 405-5642
+o80601527830777|Pleasant City Methodist Church|39.8520|-81.6589|methodist|400 W Main St|Cumberland|OH|43732|(740) 685-9100
+o81075167730266|Lighthouse Baptist Church|39.9871|-81.7463|baptist|136 Rix Mills Rd|New Concord|OH|43762|(740) 923-5021|http://www.lighthousebaptist.church/
+o81080490948370|Grace Baptist Church|39.4722|-81.4677|baptist|101 Masonic Park Rd|Marietta|OH|45750|(740) 860-5422|https://gracebaptistdevola.weebly.com/
+o83152316355158|Cornerstone Gospel Church|39.3215|-81.5348||3100 17th Ave|Vienna|WV|26105|(304) 295-9383|http://www.cgchurch.org
+o84952169085673|Coolville United Methodist Church|39.2230|-81.7952|methodist|26460 Main St|Coolville|OH|45723|(740) 667-6672
+o84956584390610|Sonora United Methodist Church|39.9838|-81.9062|methodist|4540 Old Country Ln|Zanesville|OH|43701|(740) 453-2532|http://umc.org
+o86582277625424|Grace Church of Meigs County|39.0591|-81.9982||42091 Pomeroy Pike|Pomeroy|OH|45769|(740) 416-9490|http://www.gracechurchmeigs.org/
+o87614713695336|River of Life Church|39.4097|-81.4610||200 Franklin St|Marietta|OH|45750|(740) 374-8967|http://www.riveroflifechurch.com
+o88250626034995|Barlow Community Methodist Church and Living Faith Church|39.3960|-81.6672|methodist|11142 SR 550|Barlow|OH|45712|(740) 336-2235
+o8888307831212|New Life Worship Center|39.0542|-81.3868||521 Little Kanawha Pkwy|Elizabeth|WV|26143|(304) 482-3470
+o90213600795747|United Methodist Church/Ava, Ohio|39.6559|-81.4735|methodist|Marietta Road/St Rt 821/Ava|Caldwell|OH|43724
+o9036337949346|North Hills Baptist Church|39.4437|-81.4481|baptist|108 Stonecrest Dr|Marietta|OH|45750|(740) 373-9816
+o90664871167169|Father Heart Ministries|39.6480|-81.8601||23 3rd St|Malta|OH|43758|(740) 962-6201
+o90918339431365|Hope Freewill Baptist Church|39.2630|-81.4650|baptist|916 Winding Rd|Parkersburg|WV|26104|(304) 485-8719
+o91293645532111|Christ Mission Baptist Church|39.2471|-81.6182|baptist|537 Harris Hwy|Parkersburg|WV|26101|(304) 863-8315
+o91392907355467|St. Patrick's Anglican Church|39.2686|-81.5551|episcopal|946 Market St|Parkersburg|WV|26101|(304) 893-9095|http://www.stpatrickwv.org/
+o93091922009921|Beallsville First Christian Church|39.8481|-81.0364||52734 Main St|Beallsville|OH|43716
+o94496686959809|Cornerstone Full Gospel Church|39.8796|-81.9086|pentecostal|4509 Salt Creek Dr|Duncan Falls|OH|43734|(740) 674-5062|http://www.cornerstonefullgospel.com/
+o94844918211501|FUMC Williamstown|39.4008|-81.4530||304 W 5th St|Williamstown|WV|26187|(304) 375-6386|https://www.love-firstumc.org/
+o96248719158804|First Baptist Church|39.5067|-81.0823|baptist|90 Morningside Dr|New Matamoras|OH|45767|(740) 864-2077|http://www.firstb.org
+o96270807448418|Grace Christian Church|39.7713|-81.1295||741 Lewisville Rd|Woodsfield|OH|43793|(740) 472-5880|https://gracechurchsc.org/
+o98236473647756|Porterfield Baptist Church|39.2887|-81.6633|baptist|39 Hollywood Dr|Little Hocking|OH|45742|(740) 423-8442|http://www.lovelead.life/
+o99025501980331|Cedar Grove United Methodist Church|39.2156|-81.5006|methodist|168 Old Turnpike Rd|Parkersburg|WV|26104|(304) 485-2985|http://cedargrovechristianministries.org/
+o99047189630325|Waverly Church of Christ|39.3364|-81.3785|churchofchrist|2nd St|Waverly|WV|26184|(304) 464-4129
+o99852969996978|Cow Creek Church|39.3457|-81.2730||Cow Creek|Saint Marys|WV|26170
+o99910222432411|Duncan Falls Baptist Church|39.8729|-81.9096|baptist|240 Mill St|Duncan Falls|OH|43734|(740) 674-4551
+w1012802924|Pleasant Hill Church|39.5101|-81.3381||7243 Stanleyville Rd|Whipple|OH|45788|(740) 336-9924
 w1012802948|Waxler Church|39.5417|-81.3445|||Lower Salem|OH
 w1013377832|Merrell Ridge Church|39.6008|-81.1933|||Brownsville|OH
 w1014652358|Woodsfield Church|39.7465|-81.0827|||Woodsfield|OH
 w1015023980|Creighton Ridge Church of Christ|39.6638|-81.2605|churchofchrist||Stafford|OH
 w1015023985|Saint Henry Roman Catholic Church|39.6294|-81.3383|catholic||Lower Salem|OH
 w1015024063|Zion Church|39.6249|-81.3124|||Lower Salem|OH
-w1015037089|Pleasant Ridge Church|39.6623|-81.2073|||Stafford|OH
+w1015037089|Pleasant Ridge Church|39.6623|-81.2073|churchofchrist|38838 Pleasant Ridge Rd|Stafford|OH|45734|(704) 434-6431|http://www.prbcshelby.org/
 w1018903222|Memorial Chapel|39.7452|-81.1524|||Woodsfield|OH
-w1026221146|Saint John Catholic Church|39.3896|-81.2043|catholic|310 Washington Street|St. Marys|WV|26170|(304) 684-7669
+w1026221146|Saint John Catholic Church|39.3896|-81.2043|catholic|310 Washington Street|St. Marys|WV|26170|(304) 684-7669|https://stjohncatholic.org/
 w1046549475|Hines Chapel|39.6921|-81.2394|||Stafford|OH
 w1047201156|Sutherland Church|39.7274|-81.2693|||Stafford|OH
 w1049395404|Mount Tabor Church|39.7217|-81.3232|||Stafford|OH
 w1050370605|Faith Christian Center|39.9635|-81.9173||4200 Boggs Road|Zanesville|OH|43701|(740) 252-3298|http://www.faithchristiancenter.us/|Su 10:00
 w1055187890|Ogles Ridge Church|39.6662|-81.3950|||Macksburg|OH
-w1056988263|Saint Marys Church of the Immaculate Conception|39.7239|-81.4155|||Caldwell|OH
+w1056988263|Saint Marys Church of the Immaculate Conception|39.7239|-81.4155|catholic|43700 Fulda Rd|Caldwell|OH|43724|(740) 732-6494|http://www.stmarysrc.com
 w1060124134|Archers Ridge Church|39.7531|-81.4272|||Caldwell|OH
 w1061862139|Barrys Ridge Church|39.7913|-81.5032|||Caldwell|OH
-w1079399771|Wildwood Church of Christ|39.9348|-81.9910|churchofchrist|1330 Sharon Avenue|Zanesville|OH|43701|(740) 891-3625||Su 10:00
+w1079399771|Wildwood Church of Christ|39.9348|-81.9910|churchofchrist|1330 Sharon Avenue|Zanesville|OH|43701|(740) 891-3625|https://fscoc.churchtrac.com/|Su 10:00
 w1084025488|Mount Hope Church|39.4922|-81.2251|||Saint Marys|OH
 w1084026571|Saint Jacobs Church|39.4741|-81.4275|||Devola|OH
 w1084028480|Good Hope Church|39.5722|-81.4514|||Warner|OH
 w1084032389|Mount Liberty Church|39.3343|-81.8306|||Athens|OH
 w1084052485|Saint Johns Church|39.2373|-81.9832|||Athens|OH
-w1084052924|Mount Hermon Church|39.4300|-81.8689|||Chesterhill|OH
-w1084053690|South Canaan Church|39.2838|-81.9628|||Athens|OH
+w1084052924|Mount Hermon Church|39.4300|-81.8689|nondenom|21852 State Route 550|Chesterhill|OH|45711|(740) 538-1528
+w1084053690|South Canaan Church|39.2838|-81.9628|baptist|17506 S Canaan Rd|Athens|OH|45701|(740) 662-3405|http://www.southcanaanbaptist.org
 w1084058705|Federal Valley Church|39.4264|-81.9676|||Amesville|OH
 w1090323226|Westwood Baptist Church|39.9486|-81.9660|baptist|2395 East Pike|Zanesville|OH|43701|(740) 452-4229|https://www.westwoodbaptistzanesville.com/|Su 08:00,10:30,18:00
-w1090697126|Tree of Life Christian Fellowship|39.9308|-81.9728||2220 Chandlersville Road|Zanesville|OH|43701
+w1090697126|Tree of Life Christian Fellowship|39.9308|-81.9728||2220 Chandlersville Road|Zanesville|OH|43701|(740) 452-8807|http://treeoflifezanesville.com/
 w1090798311|Bush Church|39.8583|-81.1377|||Malaga|OH
-w1090832153|Potter's House Church|39.9360|-81.9991||1018 Marietta Street|Zanesville|OH|43701|(740) 297-7495|http://www.pottershousezanesville.com/|Su 10:30
+w1090832153|Potter's House Church|39.9360|-81.9991|pentecostal|1018 Marietta Street|Zanesville|OH|43701|(740) 297-7495|http://www.pottershousezanesville.com/|Su 10:30
 w1092572545|Rushing Wind Biker Church|39.9690|-81.8821||5715 East Pike|Zanesville|OH|43701|(740) 923-5002||Sa 18:00
-w1095532292|Putnam Church|39.4736|-81.4848|||Devola|OH
-w1095751140|Pleasant Grove Church|39.9562|-81.9592|methodist|400 Pleasant Grove Road|Zanesville|OH|43701|||Su 10:45
+w1095532292|Putnam Church|39.4736|-81.4848|ucc|707 Masonic Park Rd|Devola|OH|45750|(740) 350-5732|https://putnamchurch.org/
+w1095751140|Pleasant Grove Church|39.9562|-81.9592|methodist|400 Pleasant Grove Road|Zanesville|OH|43701|(740) 453-2627|http://www.umc.org|Su 10:45
 w1096122301|New Hope Full Gospel Church|39.9544|-81.9345|pentecostal|3550 East Pike|Zanesville|OH|43701|(740) 455-2495|https://www.newhopefullgospel.com/|Su 10:00
-w1150986304|Valley Church|39.4476|-81.1459|||Saint Marys|OH
-w1156989238|Duncan Falls United Methodist Church|39.8721|-81.9125|methodist|296 Main Street|Philo|OH
+w1150986304|Valley Church|39.4476|-81.1459|baptist|75 McMahan Rd|Saint Marys|OH|45767|(740) 473-2521
+w1156989238|Duncan Falls United Methodist Church|39.8721|-81.9125|methodist|296 Main Street|Philo|OH|43734|(740) 674-6288
 w1182000949|Beech Grove Chapel|39.9826|-81.5745|||Cambridge|OH
 w1182830106|Maranatha Bible Church|39.9269|-81.9716|nondenom|2400 Chandlersville Road|Zanesville|OH|43701|(740) 454-7765|https://mbczanesville.com/|Su 09:15,10:30,18:00, We 19:00
-w1189954962|Norwich Methodist Church|39.9869|-81.7910|methodist|10585 North Street|Norwich|OH|43767
-w1189954965|Norwich Presbyterian Church|39.9831|-81.7964|presbyterian|10245 Norwich Drive|Norwich|OH|43767||https://pcusa.org/congregation/norwich-church-norwich-oh
+w1189954962|Norwich Methodist Church|39.9869|-81.7910|methodist|10585 North Street|Norwich|OH|43767|(740) 872-3043
+w1189954965|Norwich Presbyterian Church|39.9831|-81.7964|presbyterian|10245 Norwich Drive|Norwich|OH|43767|(740) 872-9879|https://pcusa.org/congregation/norwich-church-norwich-oh
 w1191271238|Vincent United Methodist Church|39.3772|-81.6698|methodist|115 Main Street|Vincent|OH|45784
 w1191271262|Saint Ambrose Church|39.3768|-81.6712||137 High Street|Vincent|OH|45784
 w1236101143|Mount Moriah Church|39.2852|-81.4930|||Parkersburg|WV
-w1237287256|Riddles Chapel|39.2334|-81.0196|||Harrisville|WV
+w1237287256|Riddles Chapel|39.2334|-81.0196||236 Riddle Chapel Rd|Harrisville|WV|26362|(304) 643-4100|http://www.riddleschapel.org/
 w1243304063|East Forty Church of Christ|39.9724|-81.8510|churchofchrist|7522 East Pike|Norwich|OH|43701|(740) 872-3711|https://east40.church/|Su 08:30,10:00
-w1255713578|Christ the Saviour Orthodox Church|39.9626|-81.5418|orthodox|286 South 5th Street|Byesville|OH|43723||https://www.orthodoxohio.org/|Su 10:00
-w1257310414|Ark Springs Baptist Church|39.8097|-81.7423|baptist||Cumberland|OH
+w1255713578|Christ the Saviour Orthodox Church|39.9626|-81.5418|orthodox|286 South 5th Street|Byesville|OH|43723|(567) 356-1777|https://www.orthodoxohio.org/|Su 10:00
+w1257310414|Ark Springs Baptist Church|39.8097|-81.7423|baptist|8085 Big Muskie Dr|Cumberland|OH|43727|(740) 638-5029|https://www.arkspringbaptistchurch.net
 w1269036267|Church of the Nazarene|39.6512|-81.8589|nazarene||Malta|OH
 w1269036308|First Presbyterian Church|39.6499|-81.8512|presbyterian||McConnelsville|OH
-w1269036332|Trinity Methodist Church|39.6491|-81.8486|methodist||McConnelsville|OH
-w1269177022|Grace Methodist Church|39.6478|-81.8494|methodist||McConnelsville|OH
-w1269177154|Seventh Street Church of Christ|39.6479|-81.8518|churchofchrist||McConnelsville|OH
+w1269036332|Trinity Methodist Church|39.6491|-81.8486|methodist|98 N 10th St|McConnelsville|OH|43756|(303) 839-1493|https://www.mcconnelsvillemethodistchurch.com/
+w1269177022|Grace Methodist Church|39.6478|-81.8494|methodist|73 S 9th St|McConnelsville|OH|43756|(740) 962-6155|http://umc.org
+w1269177154|Seventh Street Church of Christ|39.6479|-81.8518|churchofchrist|93 S 7th St|McConnelsville|OH|43756|(740) 962-2321|http://www.church-of-christ.org
 w1285055187|Saint John's Lutheran Church - Stovertown|39.8330|-81.9878|lutheran|6575 Center Road|Philo|OH|43771|(740) 697-0202|https://stovertownelca.com/|Su 10:00
 w1288053591|Senecaville United Methodist Church|39.9348|-81.4629|methodist|203 High Street|Senecaville|OH|43780|(740) 685-5506|https://www.umc.org/en/find-a-church/church/?id=57484
-w1316467998|The Rock Worship Center|39.2900|-81.5332|nondenom|1305 37th Street|Parkersburg|WV|26104||https://therockpkb.com/|Su 10:00-12:00; We 19:00-21:00
+w1316467998|The Rock Worship Center|39.2900|-81.5332|nondenom|1305 37th Street|Parkersburg|WV|26104|(304) 422-9605|https://therockpkb.com/|Su 10:00-12:00; We 19:00-21:00
 w1328910832|Elizabeth Church of Christ|39.0595|-81.3960|churchofchrist||Elizabeth|WV
 w1328910871|Elizabeth Church of the Nazarene|39.0598|-81.3955|nazarene||Elizabeth|WV
-w1328910875|Elizabeth United Methodist Church|39.0636|-81.3957|methodist||Elizabeth|WV
-w1328947251|Big Island Run Church|39.0587|-81.4017|||Elizabeth|WV
-w1329168701|Elizabeth Baptist Church|39.0625|-81.3926|baptist||Elizabeth|WV
+w1328910875|Elizabeth United Methodist Church|39.0636|-81.3957|methodist|49 Juliana St|Elizabeth|WV|26143|(304) 275-8960|https://www.youtube.com/@ElizabethUnitedMethodistChurch
+w1328947251|Big Island Run Church|39.0587|-81.4017||193 Meadow View Ln|Elizabeth|WV|26143||https://bigislandrunchurch.com/
+w1329168701|Elizabeth Baptist Church|39.0625|-81.3926|baptist|804 Mulberry St|Elizabeth|WV|26143|(304) 275-3365|http://elizabethbaptistchurch.net
 w1340840875|Graysville Church of Christ|39.6639|-81.1711|churchofchrist||Woodsfield|OH
 w1344384910|Shiloh United Methodist Church|39.2748|-81.4155|methodist||Parkersburg|WV
 w1390520299|Heritage Mennonite Church|39.9723|-81.7235|mennonite|59777 West Road|New Concord|OH|43762
-w1421765212|Belle Valley United Methodist Church|39.7871|-81.5479|methodist||Belle Valley|OH
+w1421765212|Belle Valley United Methodist Church|39.7871|-81.5479|methodist||Belle Valley|OH|43724|(740) 732-2423|http://noblecountylife.wordpress.com
 w1455317857|McKendree United Methodist Church|39.6571|-81.8082|methodist||McConnelsville|OH
 w1475199240|Union Chapel|39.4174|-81.0249|||Middlebourne|WV
 w1475199588|Maple Lane Church|39.3585|-81.0377|||Saint Marys|WV
@@ -420,136 +686,136 @@ w1479082138|Pine Twist Baptist Church|39.0767|-81.2915|baptist||Elizabeth|WV
 w1479082355|Merrell Church|39.1261|-81.4370|||Elizabeth|WV
 w1479082560|Two Ripple Run Church|39.0523|-81.3825|||Elizabeth|WV
 w1479090065|Pleasant Grove Church|39.3065|-81.3619|||Parkersburg|WV
-w1479091319|Red Hill United Methodist Church|39.2485|-81.4742|methodist||Parkersburg|WV
-w1479091895|Rosemar United Methodist Church|39.3109|-81.5262|methodist||Vienna|WV
+w1479091319|Red Hill United Methodist Church|39.2485|-81.4742|methodist|114 Red Hill Church Rd|Parkersburg|WV|26104|(304) 485-7140|http://umc.org
+w1479091895|Rosemar United Methodist Church|39.3109|-81.5262|methodist|1272 Rosemar Rd|Vienna|WV|26105|(304) 295-6427|http://www.umc.org
 w1479094858|Bethel Presbyterian Church|39.3326|-81.4215|presbyterian||Parkersburg|WV
 w1479100720|Reinersville Methodist Church|39.6879|-81.6615|methodist||Bristol|OH
-w1479101743|Vaught Chapel|39.1515|-81.4347|||Parkersburg|WV
+w1479101743|Vaught Chapel|39.1515|-81.4347|methodist|11705 Staunton Turnpike|Parkersburg|WV|26180|(304) 489-9427
 w1479103658|Limestone Church|39.0543|-81.5505|||Elizabeth|WV
-w1487610141|Chester United Methodist Church|39.0877|-81.9190|methodist|State Route 248|Chester|OH|45720
+w1487610141|Chester United Methodist Church|39.0877|-81.9190|methodist|State Route 248|Chester|OH|45720|(740) 985-4342
 w1487610152|Chester First Church of the Nazarene|39.0877|-81.9177|nazarene|State Route 248|Chester|OH|45720
-w1504466726|Chesterhill United Methodist Church|39.4906|-81.8679|methodist|1375 Mill Street|Chesterhill|OH|43728
-w1504513228|Layman United Methodist Church|39.4072|-81.7235|methodist|323 Brownrigg Road|Cutler|OH|45724
-w1504528759|Liberty United Brethren|39.4680|-81.8132|mennonite|470 Sheets Road|Stockport|OH|43787
+w1504466726|Chesterhill United Methodist Church|39.4906|-81.8679|methodist|1375 Mill Street|Chesterhill|OH|43728|(740) 554-3761|http://umc.org
+w1504513228|Layman United Methodist Church|39.4072|-81.7235|methodist|323 Brownrigg Road|Cutler|OH|45724|(740) 374-3103
+w1504528759|Liberty United Brethren|39.4680|-81.8132|mennonite|470 Sheets Road|Stockport|OH|43787|(740) 554-2685|https://ubcentral.org
 w1508692878|Chesterhill Church of the Nazarene|39.4865|-81.8675|nazarene|7665 Marion Street|Chesterhill|OH|43728
 w1509526529|Chesterfeild Quaker Meeting|39.4874|-81.8640|quaker|1510 Coal Street|Chesterhill|OH|43728
 w1550892419|Smithville Baptist Church|39.0745|-81.0936|baptist||Harrisville|WV
 w1565297604|Deerfield Presbyterian Church|39.6641|-81.9550|presbyterian||Malta|OH
-w1572417674|Tuppers Plains Methodist Church|39.1687|-81.8489|methodist|SR 681|Tuppers Plains|OH|45783
-w1574991909|Hemlock Grove Church of Christ|39.1211|-81.9860|churchofchrist||Chester|OH
-w1581906291|Morning Star United Methodist Church|39.0204|-81.9252|methodist||Syracuse|OH
+w1572417674|Tuppers Plains Methodist Church|39.1687|-81.8489|methodist|SR 681|Tuppers Plains|OH|45783|(740) 541-0676
+w1574991909|Hemlock Grove Church of Christ|39.1211|-81.9860|churchofchrist|38387 Hemlock Grove Rd|Chester|OH|45769
+w1581906291|Morning Star United Methodist Church|39.0204|-81.9252|methodist|46480 Twp Rd 698|Syracuse|OH|45771
 w1583958239|Barlow Methodist Church|39.3978|-81.6552|methodist||Barlow|OH
-w174340782|Lighthouse Baptist Church|39.3928|-81.6695|baptist|SR 339|Barlow|OH
-w37054627|Church of Christ|39.5482|-81.6374|churchofchrist||Beverly|OH
-w379771508|Williamstown Church of God|39.3997|-81.4481|pentecostal||Williamstown|OH
-w384207996|First Baptist Church of Williamstown|39.4024|-81.4478|baptist|431 Highland Avenue|Williamstown|OH|26187||https://fbcwilliamstown.org
-w385049114|First United Methodist Church|39.4009|-81.4532|methodist||Williamstown|OH
-w385152809|First Presbyterian Church|39.4006|-81.4542|presbyterian||Williamstown|OH
-w385154907|Christ Memorial Church|39.4026|-81.4548||409 Columbia Avenue|Williamstown|OH|26187
+w174340782|Lighthouse Baptist Church|39.3928|-81.6695|baptist|SR 339|Barlow|OH|45784|(740) 678-2738|http://lbchurch.com/
+w37054627|Church of Christ|39.5482|-81.6374|churchofchrist|229 5th St|Beverly|OH|45715|(740) 984-4180|http://fifthstreetchurch.com
+w379771508|Williamstown Church of God|39.3997|-81.4481|pentecostal|511 Highland Ave|Williamstown|OH|26187||https://www.facebook.com/share/191wpthVnG/
+w384207996|First Baptist Church of Williamstown|39.4024|-81.4478|baptist|431 Highland Avenue|Williamstown|OH|26187|(304) 375-5888|https://fbcwilliamstown.org
+w385049114|First United Methodist Church|39.4009|-81.4532|methodist|304 W 5th St|Williamstown|OH|26187|(304) 375-6386|http://fumcwilliamstown.org
+w385152809|First Presbyterian Church|39.4006|-81.4542|presbyterian|314 W Fifth St|Williamstown|OH|26187|(304) 375-6211|https://secure.myvanco.com/L-ZBS4
+w385154907|Christ Memorial Church|39.4026|-81.4548|episcopal|409 Columbia Avenue|Williamstown|OH|26187|(304) 375-6506
 w386065433|Brown Chapel|39.9966|-81.7362|||New Concord|OH
-w390505015|Evergreen Bible Church|39.3959|-81.4509|nondenom||Williamstown|WV||(304) 375-4877
-w390505048|Williamstown Church of Christ|39.3958|-81.4496|churchofchrist||Williamstown|WV
+w390505015|Evergreen Bible Church|39.3959|-81.4509|nondenom|118 W 9th St|Williamstown|WV|26187|(304) 375-4877|http://evergreenbiblechurch.com/
+w390505048|Williamstown Church of Christ|39.3958|-81.4496|churchofchrist|111 W 9th St|Williamstown|WV|26187|(304) 375-6477
 w390729725|Williams Creek Baptist Church|39.3784|-81.4375|baptist|681 Access Road|Williamstown|WV
 w391058172|Rosedale Church of Christ|39.3990|-81.4579|churchofchrist|501 Caroline Avenue|Williamstown|WV
-w394496660|South Parkersburg Baptist Church|39.2409|-81.5465|baptist|1655 Blizzard Drive|parkersburg|WV|26101
-w398072052|The Celebration Center|39.2776|-81.6019||1944 Washington Boulevard|Belpre|OH|45714
+w394496660|South Parkersburg Baptist Church|39.2409|-81.5465|baptist|1655 Blizzard Drive|parkersburg|WV|26101|(304) 422-7722|http://spbcwv.org/
+w398072052|The Celebration Center|39.2776|-81.6019|pentecostal|1944 Washington Boulevard|Belpre|OH|45714|(740) 423-9673
 w398562156|Saint Francis Xavier Catholic Church|39.2659|-81.5594|catholic|532 Market Street|Parkersburg|WV|26101|(304) 422-6786|https://www.stx-pburg.org/
-w399099588|Mineral Wells Baptist Church|39.1797|-81.5160|baptist||Parkersburg|WV
-w399099590|Mineral Wells Church of Christ|39.1800|-81.5177|churchofchrist||Parkersburg|WV
+w399099588|Mineral Wells Baptist Church|39.1797|-81.5160|baptist|1569 Elizabeth Pike|Parkersburg|WV|26150|(304) 489-1605|http://www.mineralwellsbaptistchurch.com/
+w399099590|Mineral Wells Church of Christ|39.1800|-81.5177|churchofchrist|18 Spencer Ln|Parkersburg|WV|26150|(304) 489-4101|http://mineralwellschurch.org
 w399099593|Grace Fellowship|39.1813|-81.5191|||Parkersburg|WV
-w399330260|Mount Pleasant United Methodist Church|39.1835|-81.5213|methodist||Parkersburg|WV
-w399334072|Grace Brethren Church|39.2406|-81.5478|mennonite||Parkersburg|WV
-w399339858|Camden Avenue Church of Christ|39.2532|-81.5427|churchofchrist||Parkersburg|WV
+w399330260|Mount Pleasant United Methodist Church|39.1835|-81.5213|methodist|62 Turkey Foot Rd|Parkersburg|WV|26150|(304) 481-5064|http://www.mympumc.net
+w399334072|Grace Brethren Church|39.2406|-81.5478|mennonite|1610 Blizzard Dr|Parkersburg|WV|26101|(304) 422-5390|http://www.churchfinder.com/churches/wv/parkersburg/grace-brethren-church
+w399339858|Camden Avenue Church of Christ|39.2532|-81.5427|churchofchrist|2900 Camden Ave|Parkersburg|WV|26101|(304) 428-0504|http://www.camdenavenuechurchofchrist.com
 w399751652|Pettyville United Methodist|39.2127|-81.5442|methodist||Parkersburg|WV
-w399751655|Grace Gospel Church|39.2128|-81.5424|||Parkersburg|WV
-w399751670|Mount Zion Church|39.1742|-81.5062|baptist||Parkersburg|WV
+w399751655|Grace Gospel Church|39.2128|-81.5424||6239 Pike St|Parkersburg|WV|26101|(304) 489-1209|http://www.gracegospel.com/
+w399751670|Mount Zion Church|39.1742|-81.5062|baptist|2226 Elizabeth Pike|Parkersburg|WV|26150|(304) 489-2499|http://www.mtzionmineralwells.com/
 w399820125|Ninteenth Street Church of God|39.2788|-81.5514|pentecostal||Parkersburg|WV
 w456464371|Fairview Church|39.4756|-81.1238|||Grandview|OH
 w456464671|West Union Church|39.6607|-81.0127|||Antioch|OH
-w484642384|Main Street Christian Church|39.6491|-81.8555|||McConnelsville|OH
-w501152177|Big Tygart Methodist Church|39.1340|-81.5468|methodist||Parkersburg|WV
+w484642384|Main Street Christian Church|39.6491|-81.8555|churchofchrist|9 N 4th St|McConnelsville|OH|43756|(740) 962-3877|http://www.mstcoc.org/
+w501152177|Big Tygart Methodist Church|39.1340|-81.5468|methodist|3722 Southern Hwy|Parkersburg|WV|26150|(304) 489-1721
 w537988946|Mound Hill Church|39.4405|-81.9797|||Amesville|OH
 w538299274|Stewart United Methodist Church|39.3055|-81.8961|methodist||Athens|OH
-w538299276|Stewart Wesleyan|39.3080|-81.8924|methodist||Athens|OH
+w538299276|Stewart Wesleyan|39.3080|-81.8924|methodist|8721 OH-144|Athens|OH|45778|(740) 662-0010
 w541497762|Davisson Chapel|39.2115|-81.1339|||Cairo|WV
 w541515456|Mount Olive Church|39.1886|-81.3307|||Parkersburg|WV
 w541777473|Kanawha Chapel|39.2025|-81.4659|||Parkersburg|WV
-w637613890|Barnesville Church of the Nazarene|39.9863|-81.1750|nazarene||Barnesville|OH
-w637613894|First Presbyterian Church|39.9889|-81.1774|presbyterian||Barnesville|OH
-w637613896|First United Methodist Church of Barnesville|39.9894|-81.1777|methodist||Barnesville|OH
-w637614620|Assumption Catholic Church|39.9884|-81.1806|catholic||Barnesville|OH
-w654368242|Blue Rock Baptist Church|39.8192|-81.8181|baptist||Blue Rock|OH
-w659355676|First Assembly of God|39.2098|-81.0487|pentecostal||Harrisville|WV
-w659355678|First Apostolic Church|39.2097|-81.0482|pentecostal||Harrisville|WV
+w637613890|Barnesville Church of the Nazarene|39.9863|-81.1750|nazarene|124 S Lincoln Ave|Barnesville|OH|43713|(740) 425-2053|http://www.barnesvillenazarene.com
+w637613894|First Presbyterian Church|39.9889|-81.1774|presbyterian|124 N Chestnut St|Barnesville|OH|43713|(740) 425-3144
+w637613896|First United Methodist Church of Barnesville|39.9894|-81.1777|methodist|123 W Church St|Barnesville|OH|43713|(740) 425-3245
+w637614620|Assumption Catholic Church|39.9884|-81.1806|catholic|306 W Main St|Barnesville|OH|43713|(740) 425-2181|http://www.btville.com
+w654368242|Blue Rock Baptist Church|39.8192|-81.8181|baptist|7835 Wion Ridge Rd|Blue Rock|OH|43727
+w659355676|First Assembly of God|39.2098|-81.0487|pentecostal|509 E Main St|Harrisville|WV|26362|(304) 643-2848|http://www.ag.org
+w659355678|First Apostolic Church|39.2097|-81.0482|pentecostal|26362|Harrisville|WV|26362|(304) 643-2878|http://firstapostolicchurch.homestead.com
 w659373735|Catholic Church|39.2137|-81.0408|catholic||Harrisville|WV
-w664030796|Congregational Church|39.2740|-81.5692|ucc|228 Main Street|Belpre|OH|45714
+w664030796|Congregational Church|39.2740|-81.5692|ucc|228 Main Street|Belpre|OH|45714|(740) 423-8311|http://www.ucc.org
 w664032376|Saint James Greek Orthodox Church|39.2717|-81.5734|orthodox|120 Maple Street|Belpre|OH|45714|(937) 479-6935|https://stjamesbelpre.org/
-w664033672|Saint Mark’s United Methodist Church|39.2746|-81.5730|methodist|302 Maple Street|Belpre|OH|45714
-w664036707|Belpre Heights United Methodist Church|39.2815|-81.5784|methodist|720 Clement Avenue|Belpre|OH|45714
-w664037482|Belpre Church of the Nazarene|39.2777|-81.5864|nazarene|1301 Putnam Howe Drive|Belpre|OH|45714
-w664039377|Mullen Memorial Baptist Church|39.2772|-81.5917|baptist|1520 Putnam Howe Drive|Belpre|OH|45714
-w664045622|Rockland United Methodist Church|39.2800|-81.6078|methodist|2300 Washington Boulevard|Belpre|OH|45714
-w664047202|The Belpre Church of Christ|39.2807|-81.6247|churchofchrist|2932 Washington Boulevard|Belpre|OH|45714
-w664048934|Whitman Chapel AME Church|39.2762|-81.5677|methodist|410 Florence Street|Belpre|OH|45714
-w664219361|Walnut Street Church of Christ|39.2759|-81.5711|churchofchrist|401 Walnut Street|Belpre|OH|45714
-w664225238|Veto Presbyterian Church|39.3423|-81.6715|presbyterian|4537 State Route 336|Belpre|OH|45784
+w664033672|Saint Mark’s United Methodist Church|39.2746|-81.5730|methodist|302 Maple Street|Belpre|OH|45714|(740) 423-7065|http://www.stmarksbelpre.com/
+w664036707|Belpre Heights United Methodist Church|39.2815|-81.5784|methodist|720 Clement Avenue|Belpre|OH|45714|(740) 423-7915|https://studio.youtube.com/channel/UCm8SBQB59y-NlffTYRvQ2XQ
+w664037482|Belpre Church of the Nazarene|39.2777|-81.5864|nazarene|1301 Putnam Howe Drive|Belpre|OH|45714|(740) 423-8945|https://belprenaz.churchcenter.com/home
+w664039377|Mullen Memorial Baptist Church|39.2772|-81.5917|baptist|1520 Putnam Howe Drive|Belpre|OH|45714|(740) 423-8743|https://www.youtube.com/@mullenmemorialbaptist
+w664045622|Rockland United Methodist Church|39.2800|-81.6078|methodist|2300 Washington Boulevard|Belpre|OH|45714|(740) 423-7785|http://rocklandfellowship.org/
+w664047202|The Belpre Church of Christ|39.2807|-81.6247|churchofchrist|2932 Washington Boulevard|Belpre|OH|45714|(740) 423-7021|http://belprechurch.com/
+w664048934|Whitman Chapel AME Church|39.2762|-81.5677|methodist|410 Florence Street|Belpre|OH|45714|(740) 423-8996
+w664219361|Walnut Street Church of Christ|39.2759|-81.5711|churchofchrist|401 Walnut Street|Belpre|OH|45714|(740) 423-9040|http://wscchrist.org/
+w664225238|Veto Presbyterian Church|39.3423|-81.6715|presbyterian|4537 State Route 336|Belpre|OH|45784|(740) 993-0500|http://www.vetopca.org/
 w664729816|Warren Church|39.3637|-81.5433|||Vienna|OH
-w664729817|Warren Chapel Methodist Church|39.4194|-81.5711|methodist|2205 Warren Chapel Rd|Fleming|OH|45729
-w664729818|Tunnel United Methodist Church|39.3949|-81.5464|methodist|65 Coffman Rd|Marietta|OH|45750
-w664729827|Open Door Baptist Church|39.4118|-81.4615|baptist|301 Franklin Street|Marietta|OH|45750
-w664729828|Gilman United Methodist Church|39.4122|-81.4591|methodist|312 Gilman Avenue|Marietta|OH|45750
-w664729832|First Baptist Church|39.4171|-81.4526|baptist|301 4th Street|Marietta|OH|45750
-w664729833|St Luke's Lutheran Church|39.4193|-81.4541|lutheran|401 Scammel Street|Marietta|OH|45750
+w664729817|Warren Chapel Methodist Church|39.4194|-81.5711|methodist|2205 Warren Chapel Rd|Fleming|OH|45729|(740) 374-5634
+w664729818|Tunnel United Methodist Church|39.3949|-81.5464|methodist|65 Coffman Rd|Marietta|OH|45750|(740) 374-5634|http://tunnelumc.org/
+w664729827|Open Door Baptist Church|39.4118|-81.4615|baptist|301 Franklin Street|Marietta|OH|45750|(740) 373-7771|http://www.opendoorkc.com
+w664729828|Gilman United Methodist Church|39.4122|-81.4591|methodist|312 Gilman Avenue|Marietta|OH|45750|(740) 373-6478|http://www.gilman-umc.org/
+w664729832|First Baptist Church|39.4171|-81.4526|baptist|301 4th Street|Marietta|OH|45750|(740) 373-1273|http://www.firstbaptistmarietta.com
+w664729833|St Luke's Lutheran Church|39.4193|-81.4541|lutheran|401 Scammel Street|Marietta|OH|45750|(740) 373-1716|http://www.youtube.com/@st.lukesvideos1201
 w683227853|Wesley United Methodist Church|39.2641|-81.0567|methodist||Ellenboro|WV
-w745505636|Saint Paul's United Church of Christ|39.4198|-81.4532|ucc||Marietta|OH
-w760163816|United Methodist Church of Woodsfield|39.7638|-81.1149|methodist||Woodsfield|OH
-w766050291|Grand Central Church of Christ|39.3455|-81.5350|churchofchrist||Vienna|WV
+w745505636|Saint Paul's United Church of Christ|39.4198|-81.4532|ucc|401 5th St|Marietta|OH|45750|(740) 373-3757|http://www.stpaulsmarietta.org/
+w760163816|United Methodist Church of Woodsfield|39.7638|-81.1149|methodist|136 N Main St|Woodsfield|OH|43793|(740) 472-1592|http://www.umc.org
+w766050291|Grand Central Church of Christ|39.3455|-81.5350|churchofchrist|5805 Grand Central Ave|Vienna|WV|26105|(304) 295-5116|http://www.grandcentralchurch.com/
 w768707601|The Westminster Presbyterian Church|39.9949|-81.7313|presbyterian|17 North Liberty Street|New Concord|OH|43762|(740) 826-4584|https://www.pcusa.org/congregations/6869/|Su 10:30
 w768707602|New Concord United Methodist Church|39.9953|-81.7327|methodist|20 East High Street|New Concord|OH|43762|(740) 826-4617|https://newconcordumc.org/|Su 08:30,10:30
 w768707603|College Drive Presbyterian Church|39.9947|-81.7346|presbyterian|2 West High Street|New Concord|OH|43762|(740) 826-4036|https://www.collegedrive.org/|Su 10:30, Su 09:30 "June-August"
-w772544866|Basilica of Saint Mary of the Assumption|39.4213|-81.4559|catholic||Marietta|OH
-w772544870|First Presbyterian Church|39.4210|-81.4567|presbyterian||Marietta|OH
-w772544873|Christ United Methodist Church|39.4205|-81.4573|methodist||Marietta|OH
-w772544874|Crown of Life Evangelical Lutheran Church|39.4201|-81.4569|lutheran||Marietta|OH
-w772544875|Church of Christ|39.4242|-81.4550|churchofchrist||Marietta|OH|45750
-w772544876|Faith United Methodist Church|39.4234|-81.4527|methodist||Marietta|OH|45750
+w772544866|Basilica of Saint Mary of the Assumption|39.4213|-81.4559|catholic|506 4th St|Marietta|OH|45750|(740) 373-3643|http://www.stmarysmarietta.org/
+w772544870|First Presbyterian Church|39.4210|-81.4567|presbyterian|501 4th St|Marietta|OH|45750|(740) 373-1800|https://static1.squarespace.com/static/5a4d3e62e9bfdf966bd6c8a7/t/6b12d1d7d18578402596354d/1796395479641/Bulletin+December+6%2C+2026+Advent+2+Cantata..pdf
+w772544873|Christ United Methodist Church|39.4205|-81.4573|methodist|301 Wooster St|Marietta|OH|45750|(740) 373-1512|http://www.christumcmarietta.org/
+w772544874|Crown of Life Evangelical Lutheran Church|39.4201|-81.4569|lutheran|300 Wooster St|Marietta|OH|45750|(740) 374-3664|http://crownlutheran.org/
+w772544875|Church of Christ|39.4242|-81.4550|churchofchrist|534 6th St|Marietta|OH|45750|(740) 373-3240|http://www.church-of-christ.org
+w772544876|Faith United Methodist Church|39.4234|-81.4527|methodist|503 N 7th St|Marietta|OH|45750||http://arcanumfaith.thechurchco.com
 w772544877|New Life United Pentecostal Church|39.4203|-81.4493|pentecostal||Marietta|OH
-w772544878|St. Luke's Episcopal Church|39.4168|-81.4555|episcopal|320 2nd Street|Marietta|OH
-w774689838|Saint Pauls United Church of Christ|39.7590|-81.1182|ucc||Woodsfield|OH
-w774691602|Saint Sylvesters Catholic Church|39.7567|-81.1186|catholic||Woodsfield|OH
+w772544878|St. Luke's Episcopal Church|39.4168|-81.4555|episcopal|320 2nd Street|Marietta|OH|45750|(740) 373-5132|http://stlukes-marietta.org/
+w774689838|Saint Pauls United Church of Christ|39.7590|-81.1182|ucc|303 S Main St|Woodsfield|OH|43793|(740) 472-0365|http://www.ucc.org
+w774691602|Saint Sylvesters Catholic Church|39.7567|-81.1186|catholic|334 S Main St|Woodsfield|OH|43793|(740) 472-0187|https://www.monroecountycatholic.org
 w774698829|First Presbyterian Church|39.7608|-81.1152|presbyterian||Woodsfield|OH
 w829622763|Logan Memorial United Methodist|39.2684|-81.5612|methodist||Parkersburg|WV
-w829895090|Downtown Bethel House of God|39.2664|-81.5600|||Parkersburg|WV
-w849111310|Harvest Time Church of God|39.5184|-81.0697|pentecostal||New Matamoras|OH
+w829895090|Downtown Bethel House of God|39.2664|-81.5600||517 Market St|Parkersburg|WV|26101|(304) 917-4163|http://www.downtownbethel.org/
+w849111310|Harvest Time Church of God|39.5184|-81.0697|pentecostal|1015 Park Ave|New Matamoras|OH|45767|(740) 865-9903
 w849430081|Beech Grove Presbyterian Church|39.4263|-81.3609|presbyterian||Marietta|OH
 w849430098|Moss Run Church|39.4617|-81.3234|||Marietta|OH
 w849430108|Pine Ridge Church|39.4406|-81.2559|||Saint Marys|OH
 w849445983|Number Nine Church|39.4077|-81.3064|||Belmont|OH
 w849445988|Independence Chapel|39.4645|-81.2009|||Saint Marys|OH
-w850224706|Belmont United Methodist Church|39.3798|-81.2588|methodist||Belmont|WV
-w850224707|Belmont Baptist Church|39.3797|-81.2598|baptist||Belmont|WV
+w850224706|Belmont United Methodist Church|39.3798|-81.2588|methodist|405 3rd St|Belmont|WV|26134
+w850224707|Belmont Baptist Church|39.3797|-81.2598|baptist|301 Clark St|Belmont|WV|26134|(304) 665-2637|http://www.belmontfbc.com/
 w859250129|Shiloh Church|39.0093|-81.3710|||Elizabeth|WV
-w859707495|Bethesda Baptist Church|39.0280|-81.4065|baptist||Elizabeth|WV
+w859707495|Bethesda Baptist Church|39.0280|-81.4065|baptist|45 Bethesda Cir|Elizabeth|WV|26160
 w859991392|Pleasant View Church|39.3222|-81.6210|||Dunham|OH
-w868219614|Tabor Ridge Church of Christ|39.4982|-81.8175|churchofchrist||Chesterhill|OH
+w868219614|Tabor Ridge Church of Christ|39.4982|-81.8175|churchofchrist|6727 Tabor Ridge Rd|Chesterhill|OH|43787|(740) 557-3169|http://www.church-of-christ.org
 w876262635|Saint Pauls United Church of Christ|39.6132|-81.0363|ucc||Brownsville|OH
 w886634667|Jericho Methodist Church|39.6157|-81.1082|methodist||Brownsville|OH
 w913700113|Church of God|39.4221|-81.4518|pentecostal||Marietta|OH
 w919605858|Harmar Hill Chapel|39.4156|-81.4680|||Marietta|OH
-w919608983|Pinehurst Christian Church|39.4081|-81.4979|catholic||Marietta|OH
-w919613927|Boaz Baptist Church|39.3633|-81.4885|baptist||Boaz|WV
-w919652180|Lighthouse Baptist Church|39.3451|-81.5245|baptist||Vienna|WV
-w919652841|Fellowship Baptist Church|39.3382|-81.5196|baptist||Vienna|WV
+w919608983|Pinehurst Christian Church|39.4081|-81.4979|catholic|20307 State Route 550|Marietta|OH|45750|(740) 373-1866|http://www.PinehurstChristianChurch.org/
+w919613927|Boaz Baptist Church|39.3633|-81.4885|baptist|2358 Williams Hwy|Boaz|WV|26187|(304) 375-3674|http://www.boazbaptist.org
+w919652180|Lighthouse Baptist Church|39.3451|-81.5245|baptist|7200 Grand Central Ave|Vienna|WV|26105|(304) 295-9687|http://www.movdeafbaptistchurch.com/
+w919652841|Fellowship Baptist Church|39.3382|-81.5196|baptist|3300 Rosemar Rd|Vienna|WV|26105|(304) 295-8982|http://www.fellowshipchurch.net/amplify
 w919683741|Saint Michael Catholic Church|39.3437|-81.5386|catholic|Grand Central Avenue|Vienna|WV|26105|(304) 295-6109|https://stmichaelvienna.com/
 w919716202|Saint Margaret Mary Catholic Church|39.2805|-81.5405|catholic|2500 Dudley Avenue|Parkersburg|WV|26101|(304) 428-1262|https://www.stmmdwc.org/
-w919757386|Saint Pauls United Methodist Church|39.2708|-81.5539|methodist||Parkersburg|WV
-w919757588|Memorial Church of the Good Shepherd|39.2671|-81.5465|catholic||Parkersburg|WV|||https://www.goodshepherdwv.org/
+w919757386|Saint Pauls United Methodist Church|39.2708|-81.5539|methodist|219 11th St|Parkersburg|WV|26101|(304) 422-2552|http://www.umc.org
+w919757588|Memorial Church of the Good Shepherd|39.2671|-81.5465|catholic|903 Charles St|Parkersburg|WV|26101|(304) 428-1525|https://www.goodshepherdwv.org/
 w919763312|Mount Pleasant Church|39.3568|-81.4472|||Boaz|WV
-w919792861|Calvary Church|39.2887|-81.5689|||Belpre|OH
+w919792861|Calvary Church|39.2887|-81.5689|nondenom|100 T1357|Belpre|OH|45714|(740) 423-8535
 w919792863|Belpre Christian Academy|39.2873|-81.5698|||Belpre|OH
-w919986779|Fairview Church|39.2158|-81.6563|methodist||Parkersburg|WV
+w919986779|Fairview Church|39.2158|-81.6563|methodist|380 New England Ridge Rd|Parkersburg|WV|26181|(304) 863-6423
 w919989409|Bethany Christian Church|39.1887|-81.7287|||Parkersburg|WV
-w967150312|Bells Church|39.7065|-81.5470|||Caldwell|OH
+w967150312|Bells Church|39.7065|-81.5470|methodist|16002 Bells Church Ln|Caldwell|OH|43724
 w967150315|Centerville Community Church|39.6456|-81.6278|nondenom||Ludlow|OH
 w976076843|Crum Ridge Church|39.6888|-81.3319|||Stafford|OH
 w976077712|Hartshorn Ridge Church|39.7050|-81.2171|||Stafford|OH

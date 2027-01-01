@@ -1,16 +1,16 @@
 n13609410363|New Hope Free Lutheran Church|45.6639|-97.0494|lutheran|401 1st Avenue East|Sisseton|SD|57262|(218) 790-2192|https://newhopesisseton.org/
-n1709353060|United Methodist|45.7932|-97.7524|methodist||Britton|SD
+n1709353060|United Methodist|45.7932|-97.7524|methodist|604 8th St|Britton|SD|57430|(605) 448-2458|https://www.dakotasumc.org/about/find-a-church/britton
 n357081373|Buffalo Lake Church|45.6230|-97.3023|||Long Hollow|SD
 n357081443|Calvary Church|45.0644|-97.7162|||Clark|SD
 n357082208|Egeland Church|45.2000|-97.3517|||Webster|SD
 n357082453|Ferkingstad Church|45.8958|-97.0206|||New Effington|SD
-n357082800|Goodhue Church|45.1297|-97.3926|||Florence|SD
+n357082800|Goodhue Church|45.1297|-97.3926|lutheran|15555 441st Ave|Florence|SD|57235|(605) 758-2362
 n357083590|Hope Church|45.6747|-97.2220|||Long Hollow|SD
 n357084670|Mayason Church|45.7836|-97.2118|||Veblen|SD
 n357085023|Mountain Head Church|45.8947|-97.3631|||Veblen|SD
 n357085218|Nidaros Church|45.8922|-97.2223|||Veblen|SD
 n357085565|Palestina Church|45.9219|-97.2640|||Veblen|SD
-n357085853|Pleasant Valley Church|45.8925|-97.6662|||Britton|SD
+n357085853|Pleasant Valley Church|45.8925|-97.6662||10302 427TH Ave|Britton|SD|57430|(605) 448-5747|http://brittonlutheranparish.com
 n357086781|Saint Johns Church|45.0425|-97.0856|||Watertown|SD
 n357086810|Saint Joseph Church|45.4809|-97.2612|||Enemy Swim|SD
 n357086851|Saint Luke Church|45.8391|-97.3218|||Veblen|SD
@@ -30,20 +30,58 @@ n357097994|Bergen Church|45.4400|-97.7145|||Bristol|SD
 n357098118|Falnes Church|45.5588|-97.6704|||Langford|SD
 n357098138|Fron Church|45.5280|-97.5712|||Roslyn|SD
 n357098175|Highlanda Church|45.6177|-97.7115|||Langford|SD
-n357098305|Rose Hill Church|45.6313|-97.5973|||Britton|SD
-n357098315|Saint Johns Church|45.1658|-97.0656|||Watertown|SD
+n357098305|Rose Hill Church|45.6313|-97.5973||12099 Rose Hill Rd|Britton|SD|57454|(605) 493-6717|http://www.rosehillefc.com/
+n357098315|Saint Johns Church|45.1658|-97.0656|lutheran|45704 153rd St|Watertown|SD|57266|(605) 432-5464|http://peaceinmilbank.com/
 n357098630|Lebanon Lutheran Church|45.2672|-97.1648|lutheran||Summit|SD
 n357098895|Oneroad Bethel Church|45.5444|-97.1354|||Agency Village|SD
 n357098922|Zion Church|45.9208|-97.0615|||New Effington|SD
 n357752570|Bergen Church|45.9575|-97.2495|||Veblen|ND
 n357754412|Emmanuel Church|45.9433|-97.4168|||Veblen|ND
+o121582871893354|Jesus Church of Webster|45.3401|-97.5196||1400 Main St|Webster|SD|57274|(605) 868-8453|http://jcwebster.org/
+o121971980712915|Our Savior's Lutheran Church|45.8635|-97.2896|lutheran|103 Lund St|Veblen|SD|57270|(605) 738-2479|https://www.oslcveblen.com/pastoral-staff
+o122912182798904|St James Episcopel Church At Enemy Swim, Sd|45.4283|-97.2898|||Waubay|SD
+o126626664437402|Langford Lutheran Parish|45.6017|-97.8341|lutheran|108 Walnut St|Langford|SD|57454|(605) 493-6534|http://langfordlutheran.com/
+o131649304495033|Tabor Lutheran Church|45.3408|-97.5107|lutheran|620 E Highway 12|Webster|SD|57274|(605) 881-4144
+o131957825251798|American Lutheran Church|45.3321|-97.5228|lutheran|121 W 7th Ave|Webster|SD|57274|(605) 345-3714|http://alcwebster.blogspot.com/
+o138605749774333|St. John's Lutheran Church - Britton, SD|45.7918|-97.7505|lutheran|401 Main Ave|Britton|SD|57430|(605) 448-5235|https://stjohnbritton.com/
+o141119942360193|St James Episcopel Church At Enemy Swim, Sd|45.3469|-97.2765|||Waubay|SD
+o146401324565551|Journey of Faith & Bristol Methodist Churches|45.3345|-97.5182|methodist|105 9th Ave E|Webster|SD|57274
+o163607744420751|Grace Lutheran Church|45.6646|-97.0462|lutheran|421 3rd Ave E|Sisseton|SD|57262|(605) 698-7636|https://glcsisseton.com/
+o176181050569024|Christian Outreach Center|45.6541|-97.0396||11938 Whipple Rd|Sisseton|SD|57262|(605) 698-3494|http://cocfamily.com/
+o180302082769660|Fron Lutheran Church, LCMC|45.5004|-97.4925|lutheran||Roslyn|SD||(605) 486-4241|https://www.youtube.com/channel/UCB5_JS3DHm44Ifa4PyIySNg
+o200022824539761|Catholic Community Center|45.6660|-97.0503|catholic|120 Chestnut St E|Sisseton|SD|57262|(605) 698-7414|http://www.nesdcatholics.org
+o200138937718311|Zoar Norwegian Lutheran Church|45.5439|-97.2418|lutheran||Grenville|SD
+o213993170455133|St Catherine Parish|45.6657|-97.0512||619 Main St|Sisseton|SD|57262|(605) 698-7206
+o216748574935127|First Baptist Church|45.3325|-97.5263|baptist|436 W 7th Ave|Webster|SD|57274|(605) 345-2677
+o219308374636223|Zion Lutheran Church|45.3338|-97.3024|lutheran|224 W 5th Ave|Waubay|SD|57273|(605) 947-4535|http://emanuelzion.com/
+o21933004383015|Bethany Baptist Church Waubay SD|45.4236|-97.2897|baptist|13529 446th Ave|Waubay|SD|57273|(605) 924-1698
+o221945624516217|First Presbyterian Church of Langford|45.6028|-97.8322|presbyterian||Langford|SD
+o223492237852731|Palestine Evangelical Lutheran Church|45.9214|-97.2642|lutheran||Veblen|SD|||http://en.wikipedia.org/wiki/index.html
+o224033230820311|First Baptist Church|45.6594|-97.0597|baptist|626 Hickory St W|Sisseton|SD|57262|(605) 698-7165|http://firstb.org
+o227375331398413|Westside Wesleyan Church|45.3463|-97.7562|methodist|120 Co Rd 33|Bristol|SD|57219|(605) 492-3635
+o249598879913144|Cornerstone Bible Church|45.7916|-97.7681|nondenom|1902 Vander Horck St|Britton|SD|57430|(605) 448-0043|http://cornerstonebritton.com/
+o262529419525872|Hope Lutheran Church|45.3049|-97.0389|lutheran|307 Pine St|Summit|SD|57266|(605) 398-6150|https://www.seesummitsd.com
+o263324603345005|First Presbyterian Church|45.6636|-97.0480|presbyterian|202 Maple St E|Sisseton|SD|57262|(605) 698-7146|http://www.pcusa.org/
+o268441108504505|First Lutheran Church|45.8570|-97.1040|lutheran|283 Main St|Claire City|SD|57224|(605) 652-4633|http://brittonlutheranparish.com
+o274728641458|Christ the King Catholic Church|45.3366|-97.5190|catholic|1101 E 1st St|Webster|SD|57274|(605) 743-8158|http://webstersd.com
+o35034785427905|Sacred Heart Parish|45.6160|-97.4208|catholic|114 S 2nd St|Eden|SD|57232|(605) 486-4702|http://www.ourladyofthesnowsd.org/
+o40456382229691|Emanuel Lutheran Church|45.6636|-97.0417|lutheran|321 7th Ave E|Sisseton|SD|57262|(605) 698-7116|http://emanuelzion.com/
+o49758682098457|Assembly of God Church|45.6579|-97.0512|pentecostal|210 Orchard Dr|Sisseton|SD|57262|(605) 698-7687|http://www.ag.org
+o5120028918161|Freedom Church Webster|45.3318|-97.5203||615 Main St|Webster|SD|57274|(605) 590-1254|https://www.freedomchurch.online/sunday-hub-webster
+o52891676475406|New Helgen & Goodhue Lutheran Church|45.0562|-97.3303|lutheran|507 Lee Ave|Clear Lake|SD|57235|(605) 758-2362|http://www.goodhuelutheran.org
+o59208619953392|Sunset Colony|45.8059|-97.8882||41632 109th St|Britton|SD|57430|(605) 448-2168|http://britton.k12.sd.us
+o60784173541992|St John's Lutheran Church|45.3334|-97.5198|lutheran|820 Main St|Webster|SD|57274|(605) 345-3415|http://stjohnswebstersd.blogspot.com
+o65263531107961|St. James Episcopal Church of the Sisseton Mission|45.4283|-97.2914|episcopal|County road 1 Enemy Swim|Waubay|SD|57273|(605) 265-1228
+o7000784972605|Bradley First Lutheran Church|45.0642|-97.7170|lutheran||Bradley|SD
+o74379417512687|Dakota Alliance Church|45.6597|-97.0552||308 Hickory St W|Sisseton|SD|57262|(605) 698-4299|http://www.nativealliance.org/sisseton.htm
+o78395938966491|First Presbyterian Church|45.7945|-97.7523|presbyterian|804 5th St|Britton|SD|57430|(605) 448-2460|http://brittonpres.org
 w1078677741|Saint James Church|45.4338|-97.2979|||Enemy Swim|SD
 w1386204405|Zion Reformed Church|45.7385|-97.9206|reformed|303 Center Street|Amherst|SD|57421
-w1465377668|St. John de Britto Catholic Church|45.7905|-97.7532|catholic|812 8th Street|Britton|SD|57430
+w1465377668|St. John de Britto Catholic Church|45.7905|-97.7532|catholic|812 8th Street|Britton|SD|57430|(605) 448-5379|http://www.ourladyofthesnowsd.org/
 w1576968209|Roslyn Lutheran Church|45.4942|-97.4922|lutheran|721 Main Street|Roslyn|SD|57261
-w583025878|Our Savior's Lutheran Church|45.3329|-97.3045|lutheran||Waubay|SD
+w583025878|Our Savior's Lutheran Church|45.3329|-97.3045|lutheran|26 4th Ave|Waubay|SD|57273|(605) 947-4580
 w583025882|Immaculate Conception Catholic Church|45.3361|-97.3053|catholic|615 North Main Street|Waubay|SD|57273
 w787318510|Long Hollow Church|45.6879|-97.1668|||Long Hollow|SD
-w788028931|St. Peter's Church|45.6681|-97.0441|catholic||Sisseton|SD
+w788028931|St. Peter's Church|45.6681|-97.0441|catholic|525 Chestnut St E|Sisseton|SD|57262|(605) 249-2700
 w882666216|Goodwill Church|45.5696|-97.0733|||Agency Village|SD
 w883070549|Ascension Church|45.4623|-97.0538|||Spring Grove Township|SD

@@ -1,97 +1,170 @@
 n10003529549|Oasis Church|47.7151|-116.9016|||Post Falls|ID
-n10048522024|Potter's House Christian Church|47.7013|-116.7873|||Coeur d'Alene|ID
-n10054831602|Compel Community Church|47.7143|-116.7899|nondenom||Coeur d'Alene|ID
-n10688878897|Victory Church|47.8113|-116.8962|||Rathdrum|ID
-n11054194088|Calvary Chapel|47.7364|-116.7856|nondenom||Dalton Gardens|ID
-n11068223407|One Place Church|47.7471|-116.7898|||Hayden|ID
+n10048522024|Potter's House Christian Church|47.7013|-116.7873||213 West Appleway Ave. #7|Coeur d'Alene|ID|83814|(208) 676-9660
+n10054831602|Compel Community Church|47.7143|-116.7899|nondenom|235 W Sunset Ave|Coeur d'Alene|ID|83815|(208) 755-7700|http://www.compelchurch.net/
+n10688878897|Victory Church|47.8113|-116.8962||8052 Main St|Rathdrum|ID|83858|(208) 699-6013
+n11054194088|Calvary Chapel|47.7364|-116.7856|nondenom|80 E Wilbur Ave|Dalton Gardens|ID|83815|(208) 765-9673|http://calvarychapelcda.com/
+n11068223407|One Place Church|47.7471|-116.7898||190 W Centa Dr|Hayden|ID|83835|(208) 930-4182|https://linktr.ee/oneplacechurch
 n14068778291|The Heart Church|47.7153|-116.9351||927 East Polston Avenue|Post Falls|ID||(208) 665-7808|https://theheart.online/||w
 n3283218747|Dalton Gardens Church of Christ|47.7304|-116.7765|churchofchrist|6439 North 4th Street|Coeur d'Alene|ID|83815|(208) 772-0541|https://www.dgchurch.org/
-n5593713586|Worley Community Church|47.3973|-116.9171|nondenom||Worley|ID
-n7036389917|The Salvation Army Kroc Center|47.7058|-116.8103|salvation||Coeur d'Alene|ID
-n8940594544|Abundant Christian Life|47.8119|-116.8892|||Rathdrum|ID
-r14671554|Christ the King Lutheran Church|47.6795|-116.7612|lutheran||Coeur d'Alene|ID
-w1020918387|Post Falls Seventh-day Adventist Church|47.7311|-116.9045|adventist|3297 East Poleline Avenue|Post Falls|ID
-w1021478863|Community Presbyterian Church|47.7118|-116.9452|presbyterian|417 North William Street|Post Falls|ID
+n5593713586|Worley Community Church|47.3973|-116.9171|nondenom|30203 S 1st St|Worley|ID|83876|(208) 686-1441|https://www.worleycommunitychurch.org
+n7036389917|The Salvation Army Kroc Center|47.7058|-116.8103|salvation|1765 W Golf Course Rd|Coeur d'Alene|ID|83815|(208) 763-0636|https://www.kroccda.org/kroc-cda/worship
+n8940594544|Abundant Christian Life|47.8119|-116.8892|pentecostal|15381 N Highway 41|Rathdrum|ID|83858|(208) 659-7833
+o101092852187018|Pathway Church|47.7048|-116.7658||3115 N 15th St|Coeur D'Alene|ID|83815|(208) 664-3862|http://www.pathwaycda.org/
+o105909920049691|Gates of Praise Assembly|47.9467|-116.7065||30300 3rd St|Athol|ID|83801
+o109913131508924|New Life Baptist Church|47.5291|-116.2420|baptist|1008 S Division St|Pinehurst|ID|83850|(208) 682-9966|http://newlifebaptistchurchidaho.org
+o112980667320954|Garden Church|47.6818|-116.7649||925 N 15th St|Coeur D'Alene|ID|83814|(208) 476-1177|http://www.anthemcda.com/
+o116806855191570|North Community Church|47.8040|-116.8945|nondenom|8037 W Montana St|Rathdrum|ID|83858|(208) 661-8691
+o116863750405870|Coeur d'Alene Bible Church|47.7200|-116.7758|nondenom|5350 N 4th St|Coeur D'Alene|ID|83815|(208) 664-4883|http://www.cdabible.org/
+o12439194795533|New Beginnings Baptist Church|47.8183|-116.8753|baptist|16138 N Westwood Dr|Rathdrum|ID|83858|(208) 687-1803|http://www.newbeginningsrathdrum.com/
+o138411089909029|St Vicent De Paul|47.7149|-116.9500||202 W Seltice Way|Post Falls|ID|83854|(208) 773-6836|http://www.stvincentdepaulcda.org
+o139725929972830|Immaculate Conception Catholic Church|47.7119|-116.9406|catholic|495 N Lincoln St|Post Falls|ID|83854|(208) 773-7442
+o140701816804513|Northwest Family Church|47.5339|-116.1213|pentecostal|321 S Division St|Kellogg|ID|83837|(208) 773-4780|http://northwestfamily.church/
+o14229506891701|Bell Tower Westwood Chapel|47.8117|-116.8963||8015 W Main St|Rathdrum|ID|83858|(208) 457-8880|https://belltowerfuneralhome.com
+o150812973389022|Revelation Church Coeur d'Alene|47.6766|-116.7770||618 E Wallace Ave|Coeur D'Alene|ID|83814|(208) 640-6565|http://www.revelationcda.com/
+o164047939468543|Faith Presbyterian|47.7579|-116.7794|presbyterian|9485 N Maple St|Hayden|ID|83835|(208) 772-5251|https://faith-presbyterian-church.faithlifesites.com
+o16473920855274|Northwest Family Church West|47.7199|-116.9003||3555 E 12th Ave|Post Falls|ID|83854|(208) 773-4780|http://northwestfamily.church/
+o167449292481606|Pinehurst Community Bible Church|47.5386|-116.2368|nondenom||Pinehurst|ID|83850|(406) 224-7339|http://pinehurstbiblechurch.org/
+o168776080904956|Moore On Life|47.7108|-116.9174||1869 E Seltice Way|Post Falls|ID|83854|(800) 715-1444|https://mooreonlife.com
+o17059276614814|Osburn Christian Center|47.5437|-116.1284||525 W Cameron Ave|Kellogg|ID|83873|(208) 329-5837
+o170842707209439|Benedictine Hall|47.3144|-116.5699||239 S 10th St|St Maries|ID|83861|(208) 245-4652
+o171516603274368|Elmore United Methodist Church|47.0233|-116.8845|methodist|6147 US-95|Potlatch|ID|83855|(208) 691-0884|https://www.elmorechurch.org/
+o176712400992329|North Idaho Church of God|47.7562|-116.7874|pentecostal|9297 N Government Wy Ste H|Hayden|ID|83835|(208) 216-9131
+o177427554483567|First Baptist Church|47.3123|-116.5612|baptist|520 S 2nd St|Saint Maries|ID|83861|(208) 245-4827|http://1stbaptistofstmaries.wixsite.com/mysite
+o184663467758623|All of Life Church|47.7100|-116.9239||1600 E Seltice Way|Post Falls|ID|83854|(208) 551-1425|http://www.alloflife.church/
+o185898076431232|Ramsey Road Bible Church|47.7406|-116.8066|nondenom|7610 N Ramsey Rd|Coeur D'Alene|ID|83815|(208) 762-4253|https://www.r2church.org
+o186280974557454|Calvary Independent Baptist|47.7198|-116.9484|baptist|100 W 12th Ave|Post Falls|ID|83854|(208) 777-3175|http://www.idahobaptist.com/
+o18844359124783|Covenant OPC|47.7875|-116.8035||1250 W Lancaster Rd|Hayden|ID|83854|(208) 494-2522|https://www.sermonaudio.com/broadcasters/cdareformed/
+o190228353965311|Mountain View Bible Church|47.7447|-116.9583|nondenom|3974 N Chase Rd|Post Falls|ID|83854|(208) 773-2615|http://mountainviewbible.org/
+o191897944640252|First United Methodist Church (Coeur d'Alene, Idaho)|47.6764|-116.7720|methodist||Coeur D'Alene|ID
+o193707461959195|Plummer Assembly of God|47.3661|-116.9405|pentecostal||Plummer|ID||(208) 582-2250|http://plummerassembly.org/
+o19437101017555|LifeSource Community Church|47.7292|-116.8068|nondenom|1470 W Hanley Ave|Coeur D'Alene|ID|83815|(208) 981-9154|http://www.lifesourcecc.org
+o195958651860568|First Lutheran Church|47.9687|-116.8674|lutheran|32529 6th Ave|Spirit Lake|ID|83869|(208) 623-2275
+o199962899814310|Zion Baptist Church|47.7236|-116.9259|baptist|1527 E 16th Ave|Post Falls|ID|83854|(208) 687-2600|http://zbcbaltimore.com
+o207281750074901|Landmark United Pentecostal|47.7679|-116.7868|pentecostal|10583 N Government Wy|Hayden|ID|83835|(208) 762-4801
+o208026312289622|Lighthouse Baptist Church with Pastor Larry|47.2969|-116.5270|baptist|32 Timberock Ln|St Maries|ID|83861|(208) 245-5127
+o208886113285086|Post Falls Baptist Church|47.7238|-116.9474|baptist|1608 N Spokane St|Post Falls|ID|83854|(208) 773-5870|http://postfallsbaptist.com/index.php/182-2
+o209927395137516|Spirit Lake Baptist Church|47.9644|-116.8720|baptist|32129 N 3rd Ave|Spirit Lake|ID|83869|(208) 623-5680|https://www.slbc2u.com/
+o211979281024328|St. Maries, Idaho church of Christ|47.3177|-116.5683|churchofchrist|201 N 8th St|St Maries|ID|83861|(208) 245-1417|https://findthechurch.net
+o218794926582400|Shepherd of the Hills Lutheran Church|47.8203|-116.8850|lutheran|13541 W Hwy 53|Rathdrum|ID|83858|(208) 687-1809|http://rathdrumlutheran.org/
+o223402991072424|Mission Northwest|47.7002|-116.8931||601 S Ross Point Rd|Post Falls|ID|83854|(208) 777-2733|https://www.missionnorthwest.org/
+o229300077616472|Amotqn - Living Water Ministry|47.3354|-116.8825||279 6th St|Plummer|ID|83851|(208) 651-8204|http://www.amotqn.org/
+o233931086284651|Coeur d'Alene Church of the Nazarene|47.7141|-116.7763|nazarene|4000 N 4th St #5114|Coeur D'Alene|ID|83815|(208) 667-3543|http://www.cdanaz.org/
+o234572749846075|Spirit Lake Presbyterian Church|47.9684|-116.8697|presbyterian|6174 Jefferson St|Spirit Lake|ID|83869|(208) 623-4382|http://spiritlakepresbyterianchurch.org/
+o236959921122503|Blessed Sacrament Lutheran Church|47.7548|-116.7968|lutheran|9140 N Reed Rd|Hayden|ID|83835|(406) 262-3298|https://haydenlutheran.org/
+o245890911433536|Pacc|47.7458|-116.8351|nondenom|3639 W Prairie Ave|Hayden|ID|83835|(208) 772-7541
+o25054951327529|Church Of The Temple|47.3165|-116.5682||816 Main Ave|St Maries|ID|83861|(208) 245-7943|https://churchofthetemple.org
+o251288558013732|Calvary Christian Fellowship|47.9789|-116.8704||19967 ID-41|Spirit Lake|ID|83869|(208) 623-4260|http://calverychristianspiritlake.com
+o251332953115978|Our Savior Lutheran Church|47.5367|-116.2347|lutheran|15 S Division St|Pinehurst|ID|83850|(208) 682-2050
+o25517962329802|Transform Ministries CDA|47.6767|-116.7801||424 E Wallace Ave|Coeur D'Alene|ID|83814|(208) 610-6109|http://www.TransformCDA.com/
+o255536903880257|Real Life Ministries - Hayden Campus|47.7579|-116.7795||9485 N Maple St|Hayden|ID|83835|(208) 777-7325|https://linktr.ee/reallifehayden
+o260988637016244|Trinity Church|47.6920|-116.7754||720 E Poplar Ave|Coeur D'Alene|ID|83814|(208) 219-7638|http://www.trinitycda.org/
+o270541760473893|Real Life Ministries Silver Valley|47.5426|-116.2298||708 N Division St|Pinehurst|ID|83850|(208) 682-4801|https://rlmsv.myspreadshop.com/
+o271524347388800|Inspire Church, Inc.|47.7150|-116.9016||761 N Thornton St Ste B|Post Falls|ID|83854|(321) 427-8358|http://inspire-church.com
+o272389671701275|Walnut Avenue Gospel Chapel|47.6880|-116.7831||224 E Walnut Ave|Coeur D'Alene|ID|83814|(208) 640-6250
+o272847170314474|Grace Baptist Church|47.7602|-116.9656|baptist|13329 W Hayden Ave|Post Falls|ID|83854|(208) 773-8702|http://gracereachingministries.com/
+o275277136248725|Community of the Holy Spirit|47.7160|-116.8078||4800 N Ramsey Rd|Coeur D'Alene|ID|83815
+o30444252513996|Crossroads Community Church at Rose Lake, Idaho|47.5388|-116.4724|nondenom|14872 S Queen St|Cataldo|ID|83810|(208) 518-7000
+o32675191979616|Neighborhood Church|47.7199|-116.9003||3555 E 12th Ave|Post Falls|ID|83854|(208) 274-0502|http://journeyofhope.church/
+o53335433969779|Community Presbyterian Church|47.3154|-116.5714|presbyterian|1100 W College Ave|St Maries|ID|83861|(208) 245-2686|http://www.smpresbyterian.org/
+o56782457583215|Church of the Nazarene|47.3374|-116.6107|nazarene|175 Grandview Dr|St Maries|ID|83861|(208) 245-4594|http://www.stmariesnazarene.com/
+o58173470071364|Bayview Bible Church|47.9838|-116.5640|nondenom|20298 E Perimeter Rd|Bayview|ID|83803|(208) 683-1962|http://bayviewbiblechurch.org/
+o61471559568848|Living Word Fellowship|47.7102|-116.9244||1600 E Seltice Way|Post Falls|ID|83854|(208) 457-1665
+o61844387127834|College Ave Baptist Church|47.3155|-116.5687|baptist|830 W College Ave|St Maries|ID|83861|(509) 926-8885|https://collegeavenuechurch.com/
+o64120315508729|Real Life Ministries- North Campus|47.9485|-116.7726||30447 N Roughstock Rd|Athol|ID|83801|(208) 500-2172|http://www.reallifeministries.com/northcampus
+o64692130038781|The Way Home Church|47.1119|-116.3933||64164 State Highway 3|Fernwood|ID|83830
+o74364411166598|Worship Center|47.5429|-116.1798||307 Main St|Smelterville|ID|83868|(208) 783-8902|https://www.youtube.com/@MyWCLife
+o75386766682651|Falls Worship Center - House of Prayer|47.7434|-116.7949||7780 N Mineral Dr|Coeur D'Alene|ID|83815|(208) 661-1314
+o76895391335818|St Maries Assembly of God Church|47.3122|-116.5861|pentecostal|405 S 23rd St|St Maries|ID|83861|(208) 245-3030|https://saintmariesaog.org/
+o78612673611824|St Paul's Lutheran Church|47.3156|-116.5697|lutheran|130 S 10th St|St Maries|ID|83861|(208) 245-5420|https://www.splcstmaries.org/
+o82191343117032|Canvas Church|47.6975|-116.7751||2200 N 7th St|Coeur D'Alene|ID|83814|(208) 667-5481|http://www.canvascda.com/
+o85673575647746|Silver Valley Worship Center|47.5344|-116.1224|nazarene|307 S Main St|Kellogg|ID|83837|(208) 783-8902|http://www.svwc.net
+o87129857907625|His Church at Sanders|47.1054|-116.7955||11249 Sanders Rd|Tensed|ID|83870|(208) 820-4574|https://www.hischurchsanders.org
+o92136120173609|St. Luke's Episcopal Church|47.6768|-116.7794|episcopal|501 E Wallace Ave|Coeur D'Alene|ID|83814|(208) 664-5533|http://www.stlukescda.org/
+o93121315653319|Anglican Church of the Reformation|47.7300|-116.9276|episcopal|1138 E Poleline Ave|Post Falls|ID|83854|(207) 894-0177|https://northidahoanglicans.org/
+o96326646950153|Crossroads Baptist Church|47.5388|-116.4724|baptist|14872 S Queen St|Cataldo|ID|83810|(208) 682-3221|http://crbctw.org
+r14671554|Christ the King Lutheran Church|47.6795|-116.7612|lutheran|1700 E Pennsylvania Ave|Coeur d'Alene|ID|83814|(208) 664-9231|https://ctkcda.com/
+w1020918387|Post Falls Seventh-day Adventist Church|47.7311|-116.9045|adventist|3297 East Poleline Avenue|Post Falls|ID|83854|(208) 773-4471|http://www.postfallssda.org/
+w1021478863|Community Presbyterian Church|47.7118|-116.9452|presbyterian|417 North William Street|Post Falls|ID|83854|(208) 773-2527|http://www.pfcpc.org/
 w1037007570|Sacred Heart Mission|47.1454|-116.9150|catholic|149 Byrnes Loop|DeSmet|ID|83824|(208) 274-5871
-w1075214644|Cornerstone Baptist Church|47.7461|-116.8399|baptist||Hayden|ID
-w1075214645|Heritage Baptist Church|47.7440|-116.8953|baptist||Post Falls|ID
-w1083555252|Calvary Chapel Lighthouse|47.7874|-116.7953|nondenom|650 West Lancaster Road|Hayden|ID
-w1085136187|American Lutheran Church|47.5388|-116.1175|lutheran||Kellogg|ID
-w1092403086|Real Life Ministries|47.7258|-116.9017|nondenom||Post Falls|ID
-w1092403091|His Place Evangelical Free Church|47.7241|-116.9073|||Post Falls|ID
-w1092470721|Journey of Hope|47.7199|-116.9003|||Post Falls|ID
-w1092470729|River of Life Friends Church|47.7204|-116.9042|quaker||Post Falls|ID
+w1075214644|Cornerstone Baptist Church|47.7461|-116.8399|baptist|3983 W Prairie Ave|Hayden|ID|83835|(208) 772-9190|https://cornerstonebaptisthayden.org/
+w1075214645|Heritage Baptist Church|47.7440|-116.8953|baptist|8076 W Prairie Ave|Post Falls|ID|83854|(208) 773-3864|https://postfallschurch.com
+w1083555252|Calvary Chapel Lighthouse|47.7874|-116.7953|nondenom|650 West Lancaster Road|Hayden|ID|83835|(208) 762-3777|http://www.calvarychapellighthouse.com/
+w1085136187|American Lutheran Church|47.5388|-116.1175|lutheran|15 Mullan Ave E|Kellogg|ID|83837|(208) 786-7791
+w1092403086|Real Life Ministries|47.7258|-116.9017|nondenom|1860 N Cecil Rd|Post Falls|ID|83854|(208) 777-7325|http://reallifeministries.com/
+w1092403091|His Place Evangelical Free Church|47.7241|-116.9073||3079 E 16th Ave|Post Falls|ID|83854|(208) 777-9654|http://www.hisplace.org/
+w1092470721|Journey of Hope|47.7199|-116.9003||3555 E 12th Ave|Post Falls|ID|83854|(208) 274-0502|https://www.journeyofhope.church
+w1092470729|River of Life Friends Church|47.7204|-116.9042|quaker|3263 E 12th Ave|Post Falls|ID|83854|(208) 773-5014|http://www.riveroflifefriends.com/
 w1096158729|Sun City Church|47.7237|-116.8785||5073 East 16th Avenue|Post Falls|ID|83854||https://www.suncitychurch.com/postfalls|Su 10:00
-w1096403843|Lutheran Church of the Master|47.7159|-116.8075|lutheran||Coeur d'Alene|ID
-w1097515668|Freedom Fellowship|47.7002|-116.8038|||Coeur d'Alene|ID
+w1096403843|Lutheran Church of the Master|47.7159|-116.8075|lutheran|4800 N Ramsey Rd|Coeur d'Alene|ID|83815|(208) 765-1002|http://lcmcda.org
+w1097515668|Freedom Fellowship|47.7002|-116.8038||1604 W Lee Ct|Coeur d'Alene|ID|83814|(208) 449-3389|https://www.freedomfellowshipchurch.org/
 w1098326246|The Most High Pentecostal Church|47.7052|-116.7844|pentecostal||Coeur d'Alene|ID
-w1098867014|CDA Adventist Church|47.6939|-116.7846|adventist||Coeur d'Alene|ID
-w1098894200|Coeur d Alene Worship Center|47.6947|-116.7796|||Coeur d'Alene|ID
-w1098894221|Real Life Ministries|47.6915|-116.7814||1701 North 4th Street|Coeur d'Alene|ID|83814||https://www.reallifeministries.com/coeur-d-alene|Su 08:00,09:45,11:30
-w1099480153|House Of Faith Wesleyan Church|47.6846|-116.7828|methodist||Coeur d'Alene|ID
-w1099480201|Church of Christ at Coeur d'Alene|47.6825|-116.7812|churchofchrist||Coeur d'Alene|ID
-w1100765854|Trinity Lutheran Church|47.6798|-116.7792|lutheran||Coeur d'Alene|ID
-w1100977758|Real Life Ministries Coeur d'Alene|47.6778|-116.7809|||Coeur d'Alene|ID
-w1100977792|First Baptist Church|47.6766|-116.7799|baptist||Coeur d'Alene|ID
-w1101224575|First Presbyterian Church|47.6746|-116.7788|presbyterian||Coeur d'Alene|ID
-w1101872920|Family Life Center-Foursquare Church|47.6731|-116.7646|pentecostal||Coeur d'Alene|ID
-w1150490240|The River Church|47.7276|-116.9226|||Post Falls|ID
+w1098867014|CDA Adventist Church|47.6939|-116.7846|adventist|111 E Locust Ave|Coeur d'Alene|ID|83814|(208) 664-5473|http://www.cdaadventist.org/
+w1098894200|Coeur d Alene Worship Center|47.6947|-116.7796||1921 N 5th St|Coeur d'Alene|ID|83814|(208) 667-6852|http://www.cdaworshipcenter.com/
+w1098894221|Real Life Ministries|47.6915|-116.7814||1701 North 4th Street|Coeur d'Alene|ID|83814|(208) 664-4238|https://www.reallifeministries.com/coeur-d-alene|Su 08:00,09:45,11:30
+w1099480153|House Of Faith Wesleyan Church|47.6846|-116.7828|methodist|1103 N 3rd St|Coeur d'Alene|ID|83814|(208) 664-5440|http://www.cdahouseoffaith.com/
+w1099480201|Church of Christ at Coeur d'Alene|47.6825|-116.7812|churchofchrist|917 N 4th St|Coeur d'Alene|ID|83814|(208) 664-2458|http://www.churchcda.org/
+w1100765854|Trinity Lutheran Church|47.6798|-116.7792|lutheran|812 N 5th St|Coeur d'Alene|ID|83814|(208) 664-5743|https://www.trinitylutherancda.org/
+w1100977758|Real Life Ministries Coeur d'Alene|47.6778|-116.7809||610 N 4th St|Coeur d'Alene|ID|83814|(208) 664-4238|http://www.rlmcda.com
+w1100977792|First Baptist Church|47.6766|-116.7799|baptist|424 E Wallace Ave|Coeur d'Alene|ID|83814|(208) 667-5429|http://www.abc-usa.org
+w1101224575|First Presbyterian Church|47.6746|-116.7788|presbyterian|521 E Lakeside Ave|Coeur d'Alene|ID|83814|(208) 667-8446|http://www.1stpresdowntown.org/
+w1101872920|Family Life Center-Foursquare Church|47.6731|-116.7646|pentecostal|1502 Sherman Ave|Coeur d'Alene|ID|83814|(509) 435-8032|http://www.foursquare.org/churches/30383
+w1150490240|The River Church|47.7276|-116.9226|||Post Falls|ID||(208) 304-8536|https://theriverag.church/
 w1152017747|Northwest Family Church|47.7236|-116.9260|||Post Falls|ID
-w1152331603|Fellowship Bible Church|47.7206|-116.9367|nondenom||Post Falls|ID
+w1152331603|Fellowship Bible Church|47.7206|-116.9367|nondenom|1220 N Idaho St|Post Falls|ID|83854|(208) 457-9345|https://fellowshipbiblepostfalls.org/
 w1164338629|Spirit Valley Christian Fellowship|47.9910|-116.8794|||Spirit Lake|ID
-w1182065704|North Country Chapel|47.7176|-116.9783|nondenom|2281 West Seltice Way|Post Falls|ID
-w1182139125|Summit Northwest Ministries|47.7151|-116.9675|adventist||Post Falls|ID
+w1182065704|North Country Chapel|47.7176|-116.9783|nondenom|2281 West Seltice Way|Post Falls|ID|83854|(208) 773-7100|http://www.northcountrychapel.com/
+w1182139125|Summit Northwest Ministries|47.7151|-116.9675|adventist|1486 W Seltice Way|Post Falls|ID|83854|(208) 773-5950|http://www.summitnorthwest.org/
 w1182519052|Calvary Lutheran Church|47.7181|-116.9527|lutheran||Post Falls|ID
-w1190689712|Grace Bible Church|47.7439|-116.7887|nondenom||Hayden|ID
-w1190855562|Lake City Church|47.7270|-116.8062||6000 North Ramsey Road|Coeur d' Alene|ID|83815
-w1191983539|The Vine Church|47.7548|-116.7968|||Hayden|ID
-w1191983557|Family Worship Center|47.7630|-116.7959|||Hayden|ID
+w1190689712|Grace Bible Church|47.7439|-116.7887|nondenom|152 W Prairie Ave|Hayden|ID|83815|(208) 772-2717|http://www.gracebiblecda.com
+w1190855562|Lake City Church|47.7270|-116.8062||6000 North Ramsey Road|Coeur d' Alene|ID|83815|(208) 676-0632|https://linktr.ee/Lakecity.church
+w1191983539|The Vine Church|47.7548|-116.7968||9140 N Reed Rd|Hayden|ID|83835|(208) 449-2080|http://www.thevineidaho.org/
+w1191983557|Family Worship Center|47.7630|-116.7959||697 W Dakota Ave|Hayden|ID|83835|(208) 772-4267|http://www.haydenfwc.com/
 w1192137233|Journey Ministries|47.7586|-116.8006|||Hayden|ID
-w1210798221|New Life Church|47.7580|-116.8677|||Hayden|ID
+w1210798221|New Life Church|47.7580|-116.8677||6068 W Hayden Ave|Hayden|ID|83858|(208) 687-3606|http://www.newlifehayden.com/
 w1210826031|Peace Lutheran Church|47.7460|-116.8717|lutheran|8134 North Meyer Road|Post Falls|ID|83854|(208) 765-0727|https://www.peace-lutheran.church|Su 10:00
 w1214585296|The Altar|47.7010|-116.7727|||Coeur d'Alene|ID
 w1288449484|Spirit Lake Seventh-day Adventist Church|47.9719|-116.8690|adventist|32771 N 5th Ave|Spirit Lake|ID|83869|(208) 623-3838|https://www.spiritlakesda.org/|Sa 09:15,10:45
-w1289247181|Hayden Bible Church|47.7648|-116.7829|nondenom||Hayden|ID
+w1289247181|Hayden Bible Church|47.7648|-116.7829|nondenom|290 E Miles Ave|Hayden|ID|83835|(208) 423-8864|http://www.haydenbiblefellowship.org/
 w1346834781|St. Joseph Catholic Church|47.9587|-116.8711|catholic|6284 West Maryland Street|Spirit Lake|ID|83869|(208) 773-4715|https://stjosephsl.org
-w1353080538|St. Maries Adventist Church|47.3141|-116.5685|adventist|310 South 9th Street|Saint Maries|ID|83861||https://www.saintmariesadventist.org/|Sa 11:00
-w1409123393|Hertiage Baptist Church|47.7362|-116.8995|baptist||Post Falls|ID
-w1418354388|Church of the Nazarene Post Falls|47.7200|-116.9524|nazarene||Post Falls|ID
-w184089523|Hayden Lake Seventh-Day Adventist Church|47.7888|-116.7856|adventist||Hayden|ID
+w1353080538|St. Maries Adventist Church|47.3141|-116.5685|adventist|310 South 9th Street|Saint Maries|ID|83861|(208) 245-4165|https://www.saintmariesadventist.org/|Sa 11:00
+w1409123393|Hertiage Baptist Church|47.7362|-116.8995|baptist|3578 N Charleville Rd|Post Falls|ID|83854|(208) 773-3864|http://www.postfallschurch.com/
+w1418354388|Church of the Nazarene Post Falls|47.7200|-116.9524|nazarene|308 W 12th Ave|Post Falls|ID|83854|(208) 981-0037|http://www.nazarene.org
+w184089523|Hayden Lake Seventh-Day Adventist Church|47.7888|-116.7856|adventist|12940 N Government Way|Hayden|ID|83835|(208) 762-5718|http://www.haydenlakeadventist.org/
 w271347559|Christian Life Center|47.5434|-116.1215|||Kellogg|ID
-w271347562|First Baptist Church|47.5431|-116.1283|baptist||Kellogg|ID
+w271347562|First Baptist Church|47.5431|-116.1283|baptist|507 W Brown Ave|Kellogg|ID|83837|(208) 770-8896|http://www.kelloggbaptist.org/
 w288852886|Saint George Catholic Church|47.7280|-116.9461|catholic|2004 North Lucas Street|Post Falls|ID|83877|(208) 773-4715|https://www.stgeorgesidaho.com/
-w308996314|The Cause Church|47.6731|-116.7716|||Coeur d'Alene|ID
-w374481928|Anthem Friends Church|47.7670|-116.7900|quaker||Hayden|ID
-w374481930|True North Church|47.7680|-116.7871|||Hayden|ID
-w382495861|Harrison Community Baptist Church|47.4551|-116.7854|baptist|100 Pine Street|Harrison|ID|83833
+w308996314|The Cause Church|47.6731|-116.7716||1010 E Sherman Ave|Coeur d'Alene|ID|83814|(208) 758-0033|http://www.thecausecda.com/
+w374481928|Anthem Friends Church|47.7670|-116.7900|quaker|251 W Miles Ave|Hayden|ID|83835|(208) 772-7544|http://www.anthemhayden.com/
+w374481930|True North Church|47.7680|-116.7871||10583 N Government Wy|Hayden|ID|83835|(208) 762-6397|http://www.truenorthchurch.org/
+w382495861|Harrison Community Baptist Church|47.4551|-116.7854|baptist|100 Pine Street|Harrison|ID|83833|(208) 689-3506|http://www.harrisonbaptist.org/
 w382498071|Our Lady of Perpetual Help Catholic Church|47.4549|-116.7846|catholic|100 Frederick Avenue|Harrison|ID|83833
 w382544454|Tensed Community Church|47.1609|-116.9203|nondenom|110 C Street|Tensed|ID|83870
-w382915613|Fernwood Community Bible Church|47.1124|-116.3935|nondenom||Saint Maries|ID
-w448217101|Resolute Ministries|47.6980|-116.8011|||Coeur d'Alene|ID
-w488501560|Maple Street Community Church|47.7579|-116.7795|nondenom|9485 North Maple Street|Hayden|ID|83835
-w506666271|Athol Baptist|47.9365|-116.6966|baptist||Athol|ID
-w513511513|Mountain View Congregational Church|47.5438|-116.1284|ucc||Kellogg|ID
-w518611001|Community United Methodist Church|47.7294|-116.8068|methodist|147 West Hanley Avenue|Coeur d' Alene|ID|83815
-w570946249|Mountain Lakes Bible Church|47.6977|-116.7758|baptist||Coeur d'Alene|ID
-w575187143|Plummer Bible Church|47.3345|-116.8897|nondenom||Plummer|ID
-w575187147|Living Hope Adventist Church|47.3349|-116.8834|adventist|675 C Street|Plummer|ID|83851||https://www.plummeradventist.org/|Sa 10:00|w
+w382915613|Fernwood Community Bible Church|47.1124|-116.3935|nondenom|64100 State Highway 3|Saint Maries|ID|83830|(208) 245-2258|http://upriverbible.com/
+w448217101|Resolute Ministries|47.6980|-116.8011||1165 W Ironwood Dr|Coeur d'Alene|ID|83814|(208) 667-8527|https://www.resolutecda.com/
+w488501560|Maple Street Community Church|47.7579|-116.7795|nondenom|9485 North Maple Street|Hayden|ID|83835|(208) 772-2372|http://www.logosfellowshipcda.com/
+w506666271|Athol Baptist|47.9365|-116.6966|baptist|29145 N Sylvan Rd|Athol|ID|83801|(208) 683-2802|http://www.atholbaptistchurch.org/
+w513511513|Mountain View Congregational Church|47.5438|-116.1284|ucc|525 W Cameron Ave|Kellogg|ID|83837|(208) 786-8801
+w518611001|Community United Methodist Church|47.7294|-116.8068|methodist|147 West Hanley Avenue|Coeur d' Alene|ID|83815|(208) 765-8800|https://linktr.ee/cdaumc
+w570946249|Mountain Lakes Bible Church|47.6977|-116.7758|baptist|2215 N 7th St|Coeur d'Alene|ID|83814|(208) 664-9083
+w575187143|Plummer Bible Church|47.3345|-116.8897|nondenom|1090 D St|Plummer|ID|83851|(208) 659-8645|http://plummerbible.wixsite.com/plummerbiblechurch
+w575187147|Living Hope Adventist Church|47.3349|-116.8834|adventist|675 C Street|Plummer|ID|83851|(509) 520-0568|https://www.plummeradventist.org/|Sa 10:00|w
 w585305444|Our Lady of Mercy Catholic Church|47.3330|-116.8912|catholic|1173 E Street|Plummer|ID|83851
 w663355751|St. John the Baptist Orthodox Church|47.7259|-116.8847|orthodox|4718 East Horsehaven Avenue|Post Falls|ID|83854|(208) 777-1128|https://www.stjohnorthodox.org/|We 18:00-18:45; Sa 18:00-18:45; Su 10:00-11:45|w
-w848429665|Candlelight Christian Fellowship|47.7242|-116.7934||5725 North Pioneer Drive|Coeur d'Alene|ID|83815||https://candlelight.org/
+w848429665|Candlelight Christian Fellowship|47.7242|-116.7934||5725 North Pioneer Drive|Coeur d'Alene|ID|83815|(208) 772-7755|https://candlelight.org/
 w896428068|The Assembly|47.5339|-116.1210|||Kellogg|ID
-w907883660|Grace Evangelical Free Church|47.5080|-116.0001|other||Osburn|ID
+w907883660|Grace Evangelical Free Church|47.5080|-116.0001|other|214 N 2nd St|Osburn|ID|83849|(208) 753-8392|http://graceosburn.org/
 w908209875|NorthStar Baptist Church|47.7457|-116.8092|baptist|8145 North Ramsey Road|Hayden|ID|83835|(208) 762-7600|https://northstarbaptist.org|Su 10:30
-w961742413|Saint Pius X Catholic Church|47.7030|-116.7770|catholic|625 East Haycraft Avenue|Coeurs d'Alene|ID|83814||https://www.stpiuscda.org|Mo-Tu 08:30-09:00, Th 08:30-09:00, Fr 12:00-12:30, Sa 17:00-18:00, Su 08:00-09:00, 10:00-11:00, 18:00-19:00
+w961742413|Saint Pius X Catholic Church|47.7030|-116.7770|catholic|625 East Haycraft Avenue|Coeurs d'Alene|ID|83814|(208) 765-5108|https://www.stpiuscda.org|Mo-Tu 08:30-09:00, Th 08:30-09:00, Fr 12:00-12:30, Sa 17:00-18:00, Su 08:00-09:00, 10:00-11:00, 18:00-19:00
 w961742824|Saint Thomas the Apostle Catholic Church|47.6762|-116.7733|catholic|919 East Indiana Avenue|Coeur d'Alene|ID|83814|(208) 664-9259|https://stthomascda.org/|Tu-Fr 08:00-08:30, Sa 08:00-08:30, 17:00-18:00, Su 08:00-09:00, 10:00-11:00
 w962124824|Saint Mary Immaculate Catholic Church|47.3146|-116.5695|catholic|921 West Jefferson Avenue|Saint Maries|ID|83861|(208) 245-2977
 w962777810|St. Joan of Arc Roman Catholic Church|47.7290|-116.8847|catholic|4772 East Poleline Avenue|Post Falls|ID|83854|(208) 660-6036|https://www.stjoanarc.com/|Mo,We,Fr 06:30-07:00,08:00-08:30,11:00-11:30; Tu,Th,Sa 06:30-07:00,08:00-08:30; Su 07:00-08:00,08:45-09:45,10:30-11:30,13:00-14:00,17:00-18:00
-w963473357|Saint Rita Catholic Church|47.5325|-116.1200|catholic|27 Kellogg Avenue|Kellogg|ID|83837|(208) 784-7361
-w963800774|Saint Stanislaus Catholic Church|47.8107|-116.8952|catholic|812 West 2nd Street|Rathdrum|ID
+w963473357|Saint Rita Catholic Church|47.5325|-116.1200|catholic|27 Kellogg Avenue|Kellogg|ID|83837|(208) 784-7361|http://www.myspps.org
+w963800774|Saint Stanislaus Catholic Church|47.8107|-116.8952|catholic|812 West 2nd Street|Rathdrum|ID|83858|(208) 773-4715|http://www.stgeorgesidaho.com
 w963803560|Saint Michael Catholic Church|47.3974|-116.9200|catholic|9824 West I Street|Worley|ID|83876|(208) 686-1023
 w964676941|Living Water Fellowship|47.8123|-116.8975||14739 West Highway 53|Rathdrum|ID
 w964733705|Athol Church of God|47.9458|-116.7057|pentecostal|5865 McTavish Avenue|Athol|ID
-w964733722|Athol Seventh-Day Adventist Church|47.9480|-116.7062|adventist|5825 East Highway 54|Athol|ID
-w965396664|Heart of the City Church|47.7150|-116.7966|||Coeur d'Alene|ID
+w964733722|Athol Seventh-Day Adventist Church|47.9480|-116.7062|adventist|5825 East Highway 54|Athol|ID|83801|(208) 683-3672|https://www.atholadventist.org/
+w965396664|Heart of the City Church|47.7150|-116.7966||772 W Kathleen Ave|Coeur d'Alene|ID|83815|(208) 665-7808|https://linktr.ee/THEHEARTYTH
 w966355593|Dwelling Place|47.8030|-116.8930||14438 North Highway 41|Rathdrum|ID|83858||https://www.dwellingplaceidaho.com/|Su 10:00
-w966370849|Calvary Rathdrum|47.8093|-116.8942||15095 North McCartney Street|Rathdrum|ID
-w966370879|Rathdrum Bible Church|47.8094|-116.8894|nondenom|15127 North Stevens Street|Rathdrum|ID
+w966370849|Calvary Rathdrum|47.8093|-116.8942||15095 North McCartney Street|Rathdrum|ID|83858|(208) 687-4341|http://www.calvaryrathdrum.com
+w966370879|Rathdrum Bible Church|47.8094|-116.8894|nondenom|15127 North Stevens Street|Rathdrum|ID|83858|(208) 687-0303|http://www.rathdrumbible.org/

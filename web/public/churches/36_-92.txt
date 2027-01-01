@@ -1,9 +1,9 @@
-n12164126909|First Baptist Church of Thomasville|36.7895|-91.5314|baptist||Thomasville|MO
-n12450012576|Viola Baptist Church|36.3984|-91.9755|baptist||Viola|AR
+n12164126909|First Baptist Church of Thomasville|36.7895|-91.5314|baptist|MO-99|Thomasville|MO|65438|(508) 565-4327
+n12450012576|Viola Baptist Church|36.3984|-91.9755|baptist|9333 US-62|Viola|AR|72583|(870) 458-2191
 n12450016922|First Missionary Baptist Church|36.3708|-91.8324|baptist|112 South Spruce Street|Salem|AR|72576
-n12450048710|Salem First Assembly of God|36.3573|-91.8061|pentecostal||Salem|AR
-n12450048711|First Baptist Church|36.3570|-91.7990|baptist|552 Highway 62 East|Salem|AR|72576
-n13557061001|St. Paul Lutheran Church|36.9895|-91.9643|lutheran||Willow Springs|MO|65793
+n12450048710|Salem First Assembly of God|36.3573|-91.8061|pentecostal|118 Pinto Pl|Salem|AR|72576|(870) 895-3295|http://salemfirstassembly.com/
+n12450048711|First Baptist Church|36.3570|-91.7990|baptist|552 Highway 62 East|Salem|AR|72576|(870) 895-2330|http://salemfirstbaptist.org/
+n13557061001|St. Paul Lutheran Church|36.9895|-91.9643|lutheran|701 E Main St|Willow Springs|MO|65793|(417) 372-7535|https://www.stpaulwillow.com/
 n358022981|Antioch Church|36.8726|-91.8307|||West Plains|MO
 n358023922|Bennett Chapel|36.8026|-91.7313|||West Plains|MO
 n358024399|Bethlehem Church|36.8860|-91.5680|||Birch Tree|MO
@@ -24,17 +24,17 @@ n358039452|Pleasant Grove Church|36.9739|-91.6207|||Mountain View|MO
 n358039489|Pleasant Hill Church|36.7307|-91.9605|||West Plains|MO
 n358040160|Redburn Church|36.7176|-91.6076|||Brandsville|MO
 n358041815|Shiloh Church|36.5376|-91.6449|||Koshkonong|MO
-n358042066|Smith Chapel|36.7551|-91.7754|||West Plains|MO||(417) 256-9990
+n358042066|Smith Chapel|36.7551|-91.7754|baptist|7384 US-160|West Plains|MO|65775|(417) 256-9990
 n358042887|Stony Point Church|36.5962|-91.5851|||Koshkonong|MO
 n358044289|Union Hill Church|36.6365|-91.7415|||Brandsville|MO
-n358044600|Victory Mission Church|36.7378|-91.6849|||Brandsville|MO
+n358044600|Victory Mission Church|36.7378|-91.6849||9395 County Road 8040|Brandsville|MO|65775|(417) 256-2747
 n358044901|Walker Church|36.5992|-91.5693|||Koshkonong|MO
 n358044930|Walkers Chapel|36.9639|-91.7974|||Mountain View|MO
-n358047135|China Union Church|36.6134|-91.8990|||South Fork|MO
+n358047135|China Union Church|36.6134|-91.8990||State Rte JJ|South Fork|MO|65775|(417) 257-1152
 n358047150|Macedonia Church|36.7509|-91.3960|||Alton|MO
 n358047158|Cumberland Church|36.7673|-91.3876|||Alton|MO
 n358047163|Hilltop Holiness Church|36.8395|-91.7465|pentecostal||West Plains|MO
-n358047211|County Line Church|36.8878|-91.5351|||Birch Tree|MO
+n358047211|County Line Church|36.8878|-91.5351|||Birch Tree|MO|65438
 n358051410|Full Gospel Church|36.9273|-91.9585|pentecostal||Willow Springs|MO
 n358051417|Lost Camp Church|36.9198|-91.8624|||Willow Springs|MO
 n358051420|Center Hill Church|36.9414|-91.7613|||Mountain View|MO
@@ -49,7 +49,7 @@ n358051609|Garfield Church|36.5845|-91.3254|||Alton|MO
 n358051646|Pine Grove Missionary Baptist Church|36.7145|-91.0954|baptist|||MO
 n358051663|Lebanon Church|36.5420|-91.0760||||MO
 n358052037|Forest Dell Church|36.9331|-91.7393|||Mountain View|MO
-n358052479|Stuart Union Church|36.5490|-91.8885|||South Fork|MO
+n358052479|Stuart Union Church|36.5490|-91.8885||13654 Co Rd 8110|South Fork|MO|65775
 n358054485|Arytown Church|36.5540|-91.3796|||Thayer|MO
 n358055126|Township Line Church|36.6115|-91.8338|||West Plains|MO
 n358055895|Couch Church|36.6020|-91.4021|||Alton|MO
@@ -57,13 +57,13 @@ n358055896|Rose Hill Church|36.5192|-91.4274|||Thayer|MO
 n358055898|Jeff Church|36.5045|-91.3799|||Thayer|MO
 n358056360|Mount Zion Church|36.5873|-91.9788|||South Fork|MO
 n358056364|Hope Rest Church|36.7453|-91.9560|||West Plains|MO
-n358056377|Spring Creek Church|36.7056|-91.9621|||West Plains|MO
-n358056440|Hill Top Chapel|36.6290|-91.8582|||West Plains|MO
+n358056377|Spring Creek Church|36.7056|-91.9621|nondenom|3432 E State Rte K|West Plains|MO|65775|(417) 256-4911|http://www.springcreekwp.online/
+n358056440|Hill Top Chapel|36.6290|-91.8582||11164 MO-17|West Plains|MO|65775|(417) 257-2522|http://hilltopchapel.org
 n358056450|Southern Hills Church|36.6956|-91.8126|||West Plains|MO
 n358056458|Valley View Church|36.6753|-91.7765|||West Plains|MO
 n358056504|Pilgrims Rest Church|36.8031|-91.6851|||West Plains|MO
 n358056506|Chapel Hill Church|36.9353|-91.6835|||Mountain View|MO
-n358056538|Center Point Church|36.5448|-91.2529||||MO
+n358056538|Center Point Church|36.5448|-91.2529||143 H Hwy||MO|65778|(417) 938-4330
 n358056539|Community Church|36.5473|-91.2962|nondenom||Alton|MO
 n358056540|Dellhalf Church|36.5040|-91.3354|||Thayer|MO
 n358056541|Byrd Church|36.5184|-91.3137||||MO
@@ -109,14 +109,14 @@ n358967908|Blackwell Den Church|36.4467|-91.0968|||Pocahontas|AR
 n358968153|Bradford Chapel|36.3311|-91.2842||293 Bradford Cemetery Road|Ravenden|AR|72459
 n358968224|Bristol Church|36.3056|-91.2896|||Ravenden Springs|AR
 n358968490|Burks Chapel|36.3676|-91.7093|||Salem|AR
-n358968554|Cabin Creek Church|36.3128|-91.4299|||Hardy|AR
+n358968554|Cabin Creek Church|36.3128|-91.4299||244 AR-175|Hardy|AR|72542
 n358968686|Campground Church|36.1462|-91.5994|||Evening Shade|AR
 n358969140|Chapel Hill Church|36.1276|-91.9224|||Melbourne|AR
 n358969360|Christian Chapel|36.1945|-91.9690|||Oxford|AR
 n358969517|Clear Lake Church|36.1248|-91.0351|||Portia|AR
 n358969521|Clear Spring Church|36.1345|-91.1698|||Black Rock|AR
 n358969703|Concord Church|36.0231|-91.7763|||Mount Pleasant|AR
-n358970062|Cumberland Church|36.0612|-91.8207|||Melbourne|AR
+n358970062|Cumberland Church|36.0612|-91.8207|presbyterian||Melbourne|AR|72556
 n358970303|Diles Creek Church|36.4826|-91.2732|||Ravenden Springs|AR
 n358970380|Draytons Chapel|36.0081|-91.7179|||Sidney|AR
 n358970526|Eden Church|36.4170|-91.1190|||Pocahontas|AR
@@ -129,7 +129,7 @@ n358971651|Grapesville Church|36.3528|-91.0582|||Pocahontas|AR
 n358971892|Gum Spring Church|36.4062|-91.8868|||Salem|AR
 n358972063|Hanns Church|36.4405|-91.4207|||Mammoth Spring|AR
 n358972369|Heart Church|36.3270|-91.7085|||Salem|AR
-n358974254|Lebanon Church|36.0815|-91.4237|||Strawberry|AR
+n358974254|Lebanon Church|36.0815|-91.4237|baptist|234 Push Rd|Strawberry|AR|72466||https://youtube.com/channel/UCfNLAfSSdCGqoWk8DDJa02w
 n358974389|Liberty Church|36.1324|-91.8663|||Melbourne|AR
 n358974404|Liberty Hill Church|36.2370|-91.9682|||Oxford|AR
 n358974406|Liberty Hill Church|36.2942|-91.7626|||Salem|AR
@@ -137,8 +137,8 @@ n358974547|Lone Oak Church|36.1500|-91.3513|||Ravenden|AR
 n358975712|Moten Church|36.4556|-91.5801|||Mammoth Spring|AR
 n358976183|Mount Vernon Church|36.1340|-91.1076|||Black Rock|AR
 n358976508|Nazarene Church|36.3415|-91.6418|nazarene||Cherokee Village|AR
-n358976782|New Hope Church|36.0872|-91.2345|||Lynn|AR
-n358976790|New Hope Church|36.3781|-91.4078|||Hardy|AR
+n358976782|New Hope Church|36.0872|-91.2345|baptist|2720 Highway 117|Lynn|AR|72415|(870) 878-1033
+n358976790|New Hope Church|36.3781|-91.4078|baptist|1252 AR-175|Hardy|AR|72542|(870) 966-4997|https://new-hope-baptist-church-ar-18.hub.biz/
 n358978082|Pilot Church|36.4042|-91.5829|||Cherokee Village|AR
 n358978136|Pine Grove Church|36.0081|-91.8501|||Melbourne|AR
 n358978410|Pleasant Grove Church|36.1548|-91.2432|||Imboden|AR
@@ -153,8 +153,8 @@ n358979016|Red Hill Church|36.0759|-91.9565|||Melbourne|AR
 n358979203|Rings Chapel|36.0026|-91.4893|||Cave City|AR
 n358979315|Rockwood Church|36.4484|-91.8221|||Salem|AR
 n358981230|Spring Hill Church|36.1997|-91.8817|||Oxford|AR
-n358981239|Spring Lake Church|36.2983|-91.3997|||Hardy|AR
-n358981241|Spring River Church|36.3606|-91.4765|||Hardy|AR
+n358981239|Spring Lake Church|36.2983|-91.3997|baptist|10 Acres Rd|Hardy|AR|72482|(870) 966-3694
+n358981241|Spring River Church|36.3606|-91.4765||12485 US-63|Hardy|AR|72542|(870) 856-4144
 n358981571|Sweet Home Church|36.1020|-91.8124|||Franklin|AR
 n358982402|Union Missionary Church|36.0248|-91.3568|||Strawberry|AR
 n358982919|Walnut Grove Church|36.4917|-91.1982|||Ravenden Springs|AR
@@ -165,25 +165,25 @@ n358991762|Arbor Grove Church|36.0178|-91.0421|||Minturn|AR
 n358994343|Church of Christ|36.4510|-91.5759|churchofchrist||Mammoth Spring|AR
 n358994355|Saint Andrews Episcopal Church|36.4959|-91.5418|episcopal||Mammoth Spring|AR
 n358994362|State Line Church|36.4840|-91.8260|||Salem|AR
-n358999971|Belview Baptist Church|36.0792|-91.9151|baptist||Melbourne|AR
-n359000034|Midway Baptist Church|36.0545|-91.8510|baptist||Melbourne|AR
+n358999971|Belview Baptist Church|36.0792|-91.9151|baptist||Melbourne|AR||(870) 368-7785
+n359000034|Midway Baptist Church|36.0545|-91.8510|baptist|524 Airport Rd|Melbourne|AR|72556|(870) 368-4508
 n359000041|Myron Baptist Church|36.1837|-91.7046|baptist||Horseshoe Bend|AR
-n359000056|Oxford Baptist Church|36.2207|-91.9286|baptist||Oxford|AR
-n359000060|Oxford United Methodist Church|36.2212|-91.9282|methodist||Oxford|AR
+n359000056|Oxford Baptist Church|36.2207|-91.9286|baptist||Oxford|AR||(870) 258-3959|https://www.oxfordbc.org/contact
+n359000060|Oxford United Methodist Church|36.2212|-91.9282|methodist|200 Main St|Oxford|AR|72565
 n359000067|Philadelphia Methodist Church|36.1109|-91.8670|methodist||Melbourne|AR
 n359000099|Saddle Baptist Church|36.3545|-91.6393|baptist||Cherokee Village|AR
 n359000102|Sage Baptist Church|36.0453|-91.8146|baptist||Melbourne|AR
-n359000151|Zion Hill Baptist Church|36.0801|-91.7690|baptist||Franklin|AR
+n359000151|Zion Hill Baptist Church|36.0801|-91.7690|baptist|4865 AR 289 Hwy|Franklin|AR|72573|(870) 346-5965
 n359006278|Birdell Church of Christ|36.2437|-91.0762|churchofchrist||Pocahontas|AR
 n359006289|Dalton Church of Christ|36.4209|-91.1443|churchofchrist||Ravenden Springs|AR
 n359006305|Hamil Church|36.4051|-91.0648|||Pocahontas|AR
-n359006339|Noland Church of Christ|36.1923|-91.0512|churchofchrist||Pocahontas|AR
+n359006339|Noland Church of Christ|36.1923|-91.0512|churchofchrist|5438 Hwy 166 S|Pocahontas|AR|72455|(870) 378-5551
 n359006357|Ravenden Springs Church of Christ|36.3153|-91.2226|churchofchrist||Ravenden Springs|AR
 n359011451|Antioch Baptist Church|36.3953|-91.0498|baptist||Pocahontas|AR
 n359011492|Bear Creek United Methodist Church|36.0898|-91.6654|methodist||Evening Shade|AR
 n359011521|Bethany Church of Christ|36.3590|-91.2462|churchofchrist||Ravenden Springs|AR
 n359011572|Birdell Church|36.2190|-91.0971|||Imboden|AR
-n359011817|Corinth United Methodist Church|36.1827|-91.5660|methodist||Ash Flat|AR
+n359011817|Corinth United Methodist Church|36.1827|-91.5660|methodist|631 Fairground Rd|Ash Flat|AR|72513
 n359011946|English Bluff Church of Christ|36.4612|-91.3343|churchofchrist||Cherokee Village|AR
 n359011994|Finley Creek Baptist Church|36.0484|-91.7571|baptist||Mount Pleasant|AR
 n359012011|Forrest Chapel United Methodist Church|36.1562|-91.8749|methodist||Oxford|AR
@@ -199,55 +199,231 @@ n359013880|Union Hill Church|36.4201|-91.4743|||Cherokee Village|AR
 n359013912|Valley Chapel Church of Christ|36.2853|-91.1735|churchofchrist||Ravenden Springs|AR
 n359020532|Mount Calm Church|36.4517|-91.9935|||Viola|AR
 n5240579122|Oak Grove Baptist Church|36.0531|-91.1979|baptist||Lynn|AR
-n5470049264|Pioneer Baptist Church|36.9973|-91.4862|baptist||Birch Tree|MO|65438|||Su 10:00 "Sunday School"; Su 11:00 "Worship"
-n7942107097|First Baptist Church of Cherokee Village|36.2621|-91.5431|baptist||Highland|AR
-r8201110|Meeting Place of Mammoth Spring Church of Christ|36.4950|-91.5401|churchofchrist||Mammoth Spring|AR
+n5470049264|Pioneer Baptist Church|36.9973|-91.4862|baptist|10293 Old Hwy 60|Birch Tree|MO|65438|(573) 953-0052||Su 10:00 "Sunday School"; Su 11:00 "Worship"
+n7942107097|First Baptist Church of Cherokee Village|36.2621|-91.5431|baptist|6 Iroquois Dr|Highland|AR|72529|(870) 257-3112|http://www.fbccv.org
+o102077717334942|Assembly of God Church|36.2040|-91.1789|pentecostal|506 W 2nd St|Imboden|AR|72434|(870) 869-2018|http://www.ag.org
+o105224173690670|Midway Pentecostal Church|36.5061|-91.5431|pentecostal|1468 Webber Rd|Thayer|MO|65791|(417) 264-2530
+o10557211505395|Ward Street Church of Christ|36.3153|-91.5007|churchofchrist|3832 US-412|Hardy|AR|72542|(870) 955-8058|http://wardstchurchofchrist.blogspot.com/
+o106154117895009|First Landmark Missionary Baptist Church|36.0579|-91.8969|baptist|542 E Main St|Melbourne|AR|72556|(870) 405-3412
+o10618086846326|New Bethel Church|36.0279|-91.8181|baptist|1511 Ar 69 Hwy|Sage|AR|72573|(479) 209-4262
+o10673713976183|Assembly of God Church|36.2165|-91.7570|pentecostal|1001 1st St|Horseshoe Bend|AR|72512|(870) 670-5452|http://www.ag.org
+o10768928769303|Shepherd of the Hills Lutheran|36.2149|-91.7586|lutheran|508 Profession Dr|Horseshoe Bend|AR|72512|(870) 670-5482|https://shepherdofthehills.life
+o107863024312101|Spring River Presbyterian Church|36.3128|-91.4926|presbyterian|151 W Wahpeton Hill Rd|Hardy|AR|72542|(870) 856-3426
+o109984211637392|Journey Church Ozarks|36.7378|-91.8560||315 W Thornburgh St|West Plains|MO|65775|(417) 257-7957|http://www.journeyozarks.com/
+o111462041387671|Brandsville Church of Christ|36.6511|-91.6952|churchofchrist|Main St|Brandsville|MO|65688|(417) 256-4069|https://www.brandsville.org/
+o113615730092542|Refuge Apostolic Church|36.5257|-91.5413|pentecostal|217 Arch St|Thayer|MO|65791|(417) 280-5943|http://refugechurch.com/
+o114527960032579|First Baptist Church|36.2168|-91.7593|baptist|511 W Church St|Horseshoe Bend|AR|72512|(870) 670-5707|http://www.inallthingspray.org/biblepathway&id=17
+o115911913539400|Word of Life Tabernacle|36.3345|-91.4928|||Hardy|AR|72542|(870) 856-4709|http://Wordoflifetab.com/
+o116411877592260|Willow Springs Seventh-Day Adventist Church|36.9925|-91.9669|adventist|314 N Walnut St|Willow Springs|MO|65793|(417) 469-2090|http://www.willowsprings22.adventistchurchconnect.org/
+o117262522433531|Alton First Baptist|36.6878|-91.3966|baptist|Hwy 19 & Tucker Creek Rd|Alton|MO|65606|(417) 372-0142|https://first-baptist-church-of-alton.webnode.page/
+o117632135195113|St. Paul Lutheran Church|36.7297|-91.8764|lutheran|291 N Kentucky Ave|West Plains|MO|65775|(417) 256-6685|http://www.saintpaulwelcomesyou.org
+o117633009134664|Koshkonong Methodist Church|36.5971|-91.6453|methodist||Koshkonong|MO|65692
+o11796960255880|Mission Community Church|36.7293|-91.8761|nondenom|220 N Kentucky Ave|West Plains|MO|65775|(417) 274-1725
+o11811195479439|Little Zion Baptist Church|36.9786|-91.8021|baptist|1975 State Rte V|Mountain View|MO|65548
+o12040762837861|Mount Zion Southern Baptist Church, Union, Arkansas|36.2214|-91.9287|baptist|Just Before the|Oxford|AR|72565|(870) 750-2365
+o121149990300741|South Fork Community Church|36.6276|-91.9601|nondenom|3414 Co Rd 7140|West Plains|MO|65775|(417) 255-2133|http://www.usachurches.org/church/south-fork-church.htm
+o125313994744480|Sidney Baptist Church|36.0044|-91.6598|baptist|9 Branch St|Sidney|AR|72577|(870) 283-7525|http://www.sidneybaptistchurch.com
+o129017069686031|New Life Full Gospel|36.1079|-91.1186|pentecostal|3671 Highway 63|Black Rock|AR|72415|(870) 878-6378
+o131076884253827|Cornerstone Family Worship|36.7027|-91.8118||2062 US-63|West Plains|MO|65775|(417) 255-1414
+o133076386140303|King of Kings Anglican Church|36.9981|-91.6996|episcopal|300 E 3rd St|Mountain View|MO|65548|(417) 942-5631|https://www.kingofkingsmv.com/
+o1334942022445|First Baptist Church of Birch Tree|36.8872|-91.5346|baptist|108 State Highway 99|Birch Tree|MO|65438|(573) 292-3324|http://www.inallthingspray.org/biblepathway&id=17
+o1375144310251|First Assembly of God Church|36.5118|-91.5390|pentecostal|395 Industrial Dr|Thayer|MO|65791|(417) 821-1005
+o140357354871346|Vian Creek Baptist Church|36.0733|-91.6144|baptist|454581 E 966 Rd|Vian|OK|74962|(918) 773-3017
+o140898961340706|Shalom Baptist Church|36.2083|-91.0461|baptist|4372 State Hwy 166|Pocahontas|AR|72455|(870) 955-8005|http://www.shalombaptist-pocahontas.com/
+o14460743090731|Powhatan Methodist Church|36.0824|-91.1203|methodist|AR-25|Powhatan|AR|72458
+o145407002220576|Church of Jesus Christ|36.2330|-91.0297||2323 Hwy 166 S|Pocahontas|AR|72455
+o147282399469590|New Life Apostolic Church|36.2220|-91.6055|pentecostal|59 Sharp St|Ash Flat|AR|72513|(870) 257-3775|http://newlifeashflat.com
+o147296817797074|Melbourne Community Church|36.0585|-91.8595|nondenom|114 Jackson St|Melbourne|AR|72556|(870) 368-4644|http://melbournecommunitychurch.org
+o150343924535617|First Baptist Church Mammoth Spring|36.4140|-91.5214|baptist|388 Saddler Falls Rd|Mammoth Spring|AR|72554|(870) 625-2612
+o151463565230935|Abundant Life Church|36.2600|-91.5586||200 Hospital Dr|Cherokee Village|AR|72529|(870) 710-7079|http://www.abundantlifechurchofhighland.org/
+o15237417088589|Wyte Rayvn Church|36.5199|-91.9091||4574 MO-142|West Plains|MO|65775|(417) 293-1238|http://witerayvn.org
+o155362252449920|First United Pentecostal Church|36.0568|-91.8749|pentecostal|99 Winfree Ln|Melbourne|AR|72556|(870) 686-7131
+o15629901863832|St Paul United Methodist Church|36.5217|-91.5513|methodist|745 Business Route 63|Thayer|MO|65791|(417) 264-3296|http://umc.org
+o156467135632716|Faith Chapel Freewill Baptist Church|36.7118|-91.8275|baptist|1078 Co Rd 8530|West Plains|MO|65775|(417) 256-8332|http://faithchapelfwb.com
+o158125653952307|Covenant Reformed Church|36.7285|-91.8402|reformed|Ozarks Christian Academy|West Plains|MO|65775|(417) 414-0895|http://covenantreformedopc.org/
+o159849688668472|Grace Believers Church|36.9911|-91.7302||8357 Co Rd 3140|Mountain View|MO|65548|(417) 362-9645
+o161491821010974|Thayer First Baptist Church|36.5247|-91.5405|baptist|112 N 3rd St|Thayer|MO|65791|(417) 264-3403|https://www.thayerfbc.org/
+o165337021394760|Smithville Baptist Church|36.0804|-91.3043|baptist|62 Truman St|Smithville|AR|72466|(870) 528-3458
+o165670380794759|Beautiful Feet Ministry|36.2609|-91.5243||33 Meadowbrook Dr|Highland|AR|72542|(870) 856-3886|http://highlandassembly.com
+o165865411039215|Divine Mercy United Pentecostal Church|36.3081|-91.5474|pentecostal|2 Samoset Dr|Cherokee Village|AR|72529|(870) 291-2347
+o166971654739718|Imboden Methodist Episcopal Church, South|36.2047|-91.1736|methodist||Imboden|AR
+o168130897314107|Pomona Christian Church|36.8694|-91.9090||5040 County Road 1390|Pomona|MO|65789|(417) 469-2575|http://www.pomonachristian.com/
+o168656227974074|Lighthouse Baptist Church|36.2782|-91.3793|baptist|7 Ponderosa Dr|Williford|AR|72482|(870) 966-4750
+o169091496995065|BASIC Church|36.3156|-91.4771||1 Woodland Hills Rd|Hardy|AR|72542|(870) 847-5274
+o172321607993612|Graceway Bible Church|36.9720|-91.9359|nondenom|2364 Co Rd 1270|Willow Springs|MO|65793|(417) 855-0464|http://www.gracewaymo.com/
+o172673896342760|Berean Baptist Church|36.7945|-91.8057|baptist|7050 County Road 2570|West Plains|MO|65775|(417) 257-1499|https://www.sbc.net/
+o172812816879093|Horseshoe Bend Untd Methodist Chr|36.2169|-91.7569|methodist|600 W Church St|Horseshoe Bend|AR|72512|(870) 670-5392|http://horseshoebend-umc.org
+o17286042727960|Calvary Missionary Baptist Church|36.3247|-91.1992|baptist|17723 AR-90|Ravenden Springs|AR|72460|(870) 869-0081
+o176122792866434|Ozarks Bible Church|36.3230|-91.9606|nondenom|9135 Byron Rd|Salem|AR|72576|(870) 510-7573
+o177972663372492|Ash Flat Church of God|36.2282|-91.6042|pentecostal|124 Arnhart St|Ash Flat|AR|72513|(501) 574-8294|http://churchofgod.org/
+o178285568024387|St. Louis, Mo|36.7239|-91.8921|||West Plains|MO|||http://stlouis-mo.gov/
+o178877484601153|Fellowship Southern Baptist Church|36.3180|-91.4999|baptist|54 Bobo Dr|Hardy|AR|72542|(870) 955-0213|http://foothillsbaptistchurch.com/
+o181529997748399|Van Buren First Baptist Church|36.9966|-91.0138|baptist|304 Sycamore St|Van Buren|MO|63965|(573) 323-4235|http://vbfirst.org/
+o18187550144070|Sacred Heart Mission Church|36.5270|-91.5520|catholic|3612 Best Cir Dr|Thayer|MO|65791|(417) 264-3535
+o184148494244503|Prayer Ministry|36.7270|-91.8511||202 Walnut St|West Plains|MO|65775|(417) 256-3128|http://westplainsfirst.org
+o186108321662037|First Baptist Church of Evening Shade|36.0713|-91.6229|baptist|196 W Main St|Evening Shade|AR|72532|(870) 266-3491|http://firstbaptistnorthadams.org
+o187189574222467|Victory Pentecostal Holiness Church|36.9906|-91.4924|pentecostal|Sunset St|Birch Tree|MO|65438
+o188042421714257|LifePoint of West Plains|36.6954|-91.8130||1962 County Road 8660|West Plains|MO|65775|(417) 256-9181|http://www.lifepointwestplains.org/
+o188498282295020|Pomona Church of Christ|36.8669|-91.9153|churchofchrist|4331 State Rte N|Pomona|MO|65789|(417) 469-2312|http://www.church-of-christ.org
+o18861544096703|Willow Springs Church of Christ|36.9806|-91.9769|churchofchrist|2850 Bolerjack Rd|Willow Springs|MO|65793|(417) 469-5611|http://willowspringscoc.org/
+o189599774053502|Highland Hills Baptist Church|36.2630|-91.5255|baptist|2021 Highway 62 412|Highland|AR|72542|(870) 856-4060|http://www.highlandhillsbaptistchurch.com
+o192960061031630|Shiloh Assembly of God|36.1433|-91.9271|pentecostal|50 W Ar 56 Hwy|Brockwell|AR|72517|(870) 919-3601
+o19328756035234|Starting Point at Pine Grove|36.3517|-91.0522|baptist|8745 AR-90 W|Pocahontas|AR|72455|(870) 248-1244|https://www.sbc.net/
+o193862567067979|Centerpoint Church of God of Prophecy|36.5441|-91.2531|pentecostal|149 H Hwy|Myrtle|MO|65778
+o19389132374932|Westside Church of Christ|36.2925|-91.0060|churchofchrist|3644 Hwy 90 W|Pocahontas|AR|72455
+o195246435131848|Doty Family Ministries|36.2433|-91.7591||504 Industrial St|Horseshoe Bend|AR|72512|(870) 926-9934|http://dotyfamilyministries.com
+o196268037038109|Washington Avenue Church Of Christ 1350 Washington Avenue|36.7409|-91.8521|churchofchrist|1350 Washington Ave|West Plains|MO|65775
+o198868392178389|CrossRoads Cowboy Church|36.9912|-91.8177||Pine Street just down from the Police Station|Mountain View|MO|65548|(417) 247-1140|http://www.crcowboychurch.com/
+o200351441952163|First Church of God|36.7605|-91.8750|pentecostal|1700 Wayhaven Ave|West Plains|MO|65775|(417) 256-3079|http://fcogwp.org/
+o200930731672406|Oak Grove Baptist Church- Birch Tree, MO|36.9660|-91.4489|baptist|11525 MO-Y|Birch Tree|MO|65438
+o201206840397380|Brandsville Church of God|36.6614|-91.7197|pentecostal|10902 US Highway 63|West Plains|MO|65775|(417) 256-8846
+o201919288403028|Mountain View Nazarene Church|36.9980|-91.7057|nazarene|300 W 4th St|Mountain View|MO|65548|(417) 247-0858|http://www.nazarene.org
+o202618146424068|Assembly of God Parsonage|36.0579|-91.8769|pentecostal|50 Fairview St|Melbourne|AR|72556|(870) 368-4398|http://www.ag.org
+o204511557606329|Township Line Church|36.7298|-91.8761||11996 County Road 8530|West Plains|MO|65775|(417) 256-1115|https://www.townshipline.org
+o204513649085430|Thayer Church of Christ|36.5225|-91.5336|churchofchrist|300 Monroe St|Thayer|MO|65791|(417) 264-7702|https://thayerchurchofchrist.net/
+o206039130130860|Cedar Glade Baptist Encampment|36.2076|-91.2053|baptist|5671 Highway 63|Imboden|AR|72434|(870) 869-2255
+o207193237843787|Lynn church of Christ|36.0062|-91.2537|churchofchrist|237 AR-25|Lynn|AR|72440|(870) 528-3760|http://lynnchurchofchrist.com/
+o207568691859312|Lake Charles Full Gospel Church|36.0902|-91.1516|pentecostal|6 Lawrence Rd 245|Powhatan|AR|72458|(870) 878-6440
+o208527702868830|Fairview Baptist Church|36.1538|-91.8444|baptist|5215 E Ar 56 Hwy|Violet Hill|AR|72584|(870) 322-7316
+o210704450830758|Ash Flat United Methodist Church|36.2232|-91.6105|methodist|24 Church St|Ash Flat|AR|72513|(870) 994-7175
+o211033809888887|Ozark Christian Tabernacle|36.7338|-91.8755||780 N Kentucky Ave|West Plains|MO|65775|(417) 257-7772
+o214523960876525|Center of GOD Church|36.7039|-91.9679||2 Miles West on State Route K from 60/63|West Plains|MO|65775|(417) 255-1541
+o215579633711576|River of Life Church of God of Prophecy|36.7257|-91.8443|pentecostal|223 Johnson St|West Plains|MO|65775|(317) 260-3104
+o215640251332229|Endurance Church|36.7204|-91.8786||805 Worley Dr|West Plains|MO|65775|(417) 257-2838|http://www.eclive.org/endurance-women/
+o217104124689255|Crossroads Baptist Church Ash Flat|36.1690|-91.5413|baptist||Ash Flat|AR
+o218536611362257|Cornerstone Reformed Baptist Church|36.7287|-91.8531|baptist|28 Court Square|West Plains|MO|65775|(573) 317-6263|http://www.cornerstone1689.com/
+o221067118363875|Viola Church of Christ|36.3967|-91.9817|churchofchrist|9733 US-62|Viola|AR|72583|(870) 458-2212|https://viola.churchofchrist.info
+o222370799972112|Cumberland Presbyterian Church|36.3563|-91.8368|presbyterian|1189 AR-9|Salem|AR|72576
+o222633708063419|South Mo Baptist Assembly|36.9965|-91.0150|baptist|1404 Highway 34|Van Buren|MO|63965|(573) 323-4286|http://www.smbacamp.org
+o223071815578219|Mountain View Christian Church|36.9818|-91.7163||1505 MO-17|Mountain View|MO|65548|(417) 934-6843|http://mountainviewchristiancamp.org/
+o223388866160289|Crossroads Baptist Church Ash Flat|36.2311|-91.6092|baptist||Ash Flat|AR
+o224236465171073|St Stephen's Episcopal Church|36.2151|-91.7593|episcopal|1005 3rd St|Horseshoe Bend|AR|72512|(870) 670-4207
+o22513578470895|Christ Vision Ministries|36.2237|-91.6054||24 E Main St|Ash Flat|AR|72513|(870) 705-1715
+o225387584526450|Mount Zion Southern Baptist Church, Union, Arkansas|36.2616|-91.9196|baptist|3 N 1st St|Oxford|AR|72565
+o22720042008821|Rescue Church|36.7366|-91.8626||1010 W 6th St|West Plains|MO|65775|(417) 256-0559|http://www.rescuechurchwp.com/
+o228092601423986|First Free Will Baptist Church|36.2572|-91.0011|baptist|2835 US-62|Pocahontas|AR|72455|(870) 892-4203|https://pocahontaschurch.com/
+o228233745414181|Assembly of God|36.3832|-91.8436|pentecostal|261 Civic Center Pl|Salem|AR|72576|(870) 895-3295|http://www.salemfirstassemblyofgod.com
+o228527503793280|Hilltop Holiness Church|36.9858|-91.9688|pentecostal|411 Hill St|Willow Springs|MO|65793|(417) 252-7612
+o230225576375108|Willow Springs Presbyterian Church|36.9929|-91.9695|presbyterian|210 N Center St|Willow Springs|MO|65793|(417) 469-2009|http://www.pcusa.org
+o231692799057867|Sovereign Grace Community Church|36.5252|-91.5387|nondenom|125 Front St|Thayer|MO|65791|(870) 751-3005|http://sovereigngracecommunitychurch.com/
+o231959325934219|New Hope Church of God|36.1440|-91.9259|pentecostal|4077 AR-9|Brockwell|AR|72517|(870) 373-2916
+o234939732235012|Bethel Baptist Church|36.6341|-91.9250|baptist|4228 County Road 7100|West Plains|MO|65775|(417) 256-9367|http://bethelonline.org/
+o235132852706997|First Church of God|36.9994|-91.7041|pentecostal|205 W 5th St|Mountain View|MO|65548|(417) 934-2747|https://give.tithe.ly/
+o235361652149124|Calvary Baptist Church|36.1570|-91.6183|baptist|3388 US-167|Ash Flat|AR|72532|(870) 994-7958|https://www.CalvaryES.org/
+o239062793641243|Alton Assembly of God|36.6926|-91.4001|pentecostal|Hodges St|Alton|MO|65606|(417) 778-3101|http://altonassemblymo.wixsite.com/altonmo
+o241520114238398|Agnos Church of Christ|36.2522|-91.5839|churchofchrist|11883 Highway 62 E|Ash Flat|AR|72513|(870) 994-7887|https://church-near-me.com/biz/agnos-church-of-christ-ash-flat-ar-52852
+o242485512506307|Brandsville Pentecostal Mission|36.6509|-91.6974|pentecostal|305 E Brandsville Main St|West Plains|MO|65775||http://www.bpmchurch.org/
+o242912801870816|Salem Praise and Worship Fellowship|36.3728|-91.8392||682 US-62|Salem|AR|72576|(870) 860-8620|http://www.salemarchurch.com/
+o243209010367266|Alton Church of Christ|36.6968|-91.3987|churchofchrist|1571 RR 71|Alton|MO|65606
+o243316132680308|Byron Cumberland Presbyterian Church|36.3225|-91.9571|presbyterian|8936 Byron Rd|Salem|AR|72576
+o24573050040112|Common Ground Church|36.5054|-91.5392||10612 US 63 (North of Thayer about a mile on Rt. 63) \nHeading north|Thayer|MO|65791
+o247028348883818|Apostolic Faith Tabernacle United Pentecostal Church|36.9808|-91.7100|pentecostal|1403 State Rte WW|Mountain View|MO|65548|(417) 986-1965|https://app.easytithe.com/app/giving/aftmtnview
+o247460238286642|Alton United Methodist Church|36.6929|-91.3992|methodist|304 Hodges St|Alton|MO|65606|(417) 778-6266|http://www.altonumc.org
+o248407208914709|Christian Activity Center|36.5241|-91.5427||420 Chestnut St|Thayer|MO|65791|(417) 264-2515|http://www.cacesl.org
+o249836998525294|First Southern Baptist Church|36.1091|-91.0988|baptist|445 Beech St|Black Rock|AR|72415|(870) 878-6480|http://firstbaptistdurango.org
+o250070853081977|Christian Tabernacle|36.3887|-91.4146||1419 AR-175|Hardy|AR|72542|(870) 966-3355|https://christian-tabernacle-ar-3.hub.biz/
+o25065812402503|Melbourne Church of Christ|36.0595|-91.8933|churchofchrist|56 Burgundy Pl|Melbourne|AR|72556|(870) 368-7886
+o250949960643129|First Christian Church|36.9929|-91.9696|disciples|310 N Center St|Willow Springs|MO|65793|(417) 469-2429|http://fcclife.me
+o251087317693550|Holly Grove Presbyterian Church|36.3244|-91.1594|presbyterian||Ravenden Springs|AR
+o252995519055863|Melbourne United Methodist Church|36.0625|-91.9057|methodist|233 Lunen St|Melbourne|AR|72556|(870) 368-4438|http://www.melbourneumc.org
+o253102890036841|First Christian Church|36.4936|-91.5452|disciples|S 7th St &|Mammoth Spring|AR|72554|(870) 625-3516|http://roseburgfcc.org
+o259210136958445|Hardy Church of Christ|36.3168|-91.4816|churchofchrist|305 Johnson|Hardy|AR|72542|(870) 847-6024|http://www.church-of-christ.org/
+o260538889291735|Smithville United Methodist Church|36.0773|-91.3082|methodist||Smithville|AR||(870) 637-3687|http://www.umc.org/
+o260823141463514|Crossway Fellowship Church|36.9864|-91.9739||220 Drew St|Willow Springs|MO|65793|(417) 469-1064|http://crosswayfellowship.church/
+o260958994391212|Christ In You Outreach Ministries|36.2388|-91.5975||75A Industrial Dr|Ash Flat|AR|72513|(870) 994-1700
+o264925878808101|Good Shepherd Lutheran Church - West Plains, MO|36.7313|-91.8527|lutheran|403 N Washington Ave|West Plains|MO|65775|(870) 421-1974|http://www.wels.net/
+o266006027701853|Immanuel Lutheran Church|36.7191|-91.8740|lutheran|1051 Preacher Roe Blvd|West Plains|MO|65775|(417) 256-3407|https://www.immanuellutheranchurch.com
+o270135947641145|Redeemed Church|36.9922|-91.6999||304 S Ash St|Mountain View|MO|65548|(417) 942-6136
+o270395394602315|Salem Church of Christ|36.3662|-91.8194|churchofchrist|144 US-62|Salem|AR|72576|(870) 895-2455|http://www.churchofchristsalem.org
+o275547067943845|Lynn United Methodist Church|36.0089|-91.2529|methodist|10 School St|Lynn|AR|72440|(870) 761-5300
+o278252603581408|Seventh-day Adventist Church|36.7845|-91.8945|adventist|3555 US-63|West Plains|MO|65775|(417) 257-8887|http://westplains22.adventistchurchconnect.org/article/2/about-us
+o278782437184492|Greentown Lighthouse Church|36.5137|-91.5440||821 7th St|Thayer|MO|65791|(417) 264-7705
+o28092272281552|First Baptist Church|36.0611|-91.9064|baptist|Ar9 Ar 58 Spur Hwy|Melbourne|AR|72556|(870) 368-4369|https://www.fbcsb.org
+o281115365284971|Pentecostal Church of God|36.9974|-91.6963|pentecostal|3rd and Marr st.|Mountain View|MO|65548|(417) 247-2805
+o32484904202278|Friendship Baptist Church|36.2606|-91.5193|baptist|32 Liberty Hill Rd|Highland|AR|72542|(870) 856-4418|http://BuildingGodlyGenerations.org/
+o32839571725287|Franklin Baptist Church|36.1717|-91.7739|baptist|111 E First St|Franklin|AR|72536|(870) 322-8252
+o33148338881595|Lanton Baptist Church|36.5143|-91.8019|baptist|MO-17|West Plains|MO|65775|(417) 256-8816|http://www.unitedfwb.com
+o34538084170803|Good News Free will Baptist church|36.5197|-91.9079|baptist|4600 MO-142|West Plains|MO|65775|(417) 293-5755
+o36326849585492|Village Bible Church|36.2703|-91.5344|nondenom|22 Caxambas Dr|Cherokee Village|AR|72529|(870) 257-2769
+o37367632010129|Mount Zion Church of God of Prophecy|36.9879|-91.0216|pentecostal|454 Old Brg Rd|Van Buren|MO|63965
+o38539602145172|First General Baptist Church|36.9656|-91.9349|baptist|2507 Railroad Drive|Willow Springs|MO|65793|(417) 469-2079|http://www.fgbconline.org
+o38571344411139|Peace Lutheran Church|36.2619|-91.5446|lutheran|4 Iroquois Dr|Cherokee Village|AR|72529|(870) 257-3957|http://www.peacecv.net/
+o39625081572789|First Baptist Church|36.4950|-91.5445|baptist|615 Bethel Ave|Mammoth Spring|AR|72554|(870) 625-3273|http://www.mammothspringfbc.com
+o42009258829452|First Presbyterian Church|36.9963|-91.7000|presbyterian|324 2nd St|Mountain View|MO|65548|(417) 934-2682|http://www.pcusa.org/
+o42069668782355|Light In The Wilderness Church|36.2452|-91.6119||412 Highway 62 W|Ash Flat|AR|72513|(870) 994-7729|http://www.litwchurch.com/
+o43552250218031|First United Methodist Church of Mammoth Spring, AR|36.4958|-91.5422|methodist|415 Main St|Mammoth Spring|AR|72554|(870) 625-7221
+o43829786180910|Ravenden Baptist Church|36.2373|-91.2571|baptist|167 S 2nd St|Ravenden|AR|72459
+o45932613641489|FGBC online|36.9715|-91.9458|baptist|2507 Railroad Dr|Willow Springs|MO|65793|(417) 469-2709|http://www.fgbconline.org/
+o47385287033382|Melbourne First Baptist Church|36.0600|-91.9147|baptist|145 AR-9 Spur|Melbourne|AR|72556
+o51153888531261|St George Catholic Church|36.9957|-91.0155|catholic|205 Ash St|Van Buren|MO|63965|(573) 323-8576
+o54275998839191|Pleasant Hill FWB Church|36.5713|-91.5153|baptist|61 County Road 298|Thayer|MO|65791|(417) 280-1161
+o54734956245675|Saint Andrew's Episcopal Church (Mammoth Spring, Arkansas)|36.4950|-91.5328|episcopal||Mammoth Spring|AR
+o6015015506495|Black Rock Church of Christ|36.1082|-91.1118|churchofchrist|1296 Elm St|Black Rock|AR|72415|(870) 878-6420|http://brcoc.org/
+o61476641169001|Eli Lindsey United Methodist|36.2376|-91.2583|methodist|116 S 2nd St|Ravenden|AR|72459|(870) 869-2324
+o62645484726583|Koinonia Christian Fellowship|36.2101|-91.2019||73 Lawrence 1671 Rd|Imboden|AR|72434
+o68747335757539|Sidney Cumberland Presbyterian Church|36.0041|-91.6659|presbyterian|201 AR-58|Sidney|AR|72577
+o69646955190889|Cherokee Village United Methodist Church|36.3112|-91.5350|methodist|21 Otter Dr|Cherokee Village|AR|72529|(870) 257-3869|http://www.cherokeevillageumc.org/
+o70446353856848|New Life Church|36.5391|-91.5476||120 W Adams St|Thayer|MO|65791|(417) 264-7939
+o71130077083757|Mt. Vernon Baptist Church|36.1081|-91.1034|baptist|730 Elm St|Black Rock|AR|72415|(870) 759-2199|http://www.mvbcblackrock.com
+o71337942832733|New Song Baptist Church|36.2519|-91.3614|baptist|423 College Rd|Williford|AR|72482|(870) 966-4300
+o74204622616999|Church of the Nazarene|36.7310|-91.8594|nazarene|312 Pennsylvania Ave|West Plains|MO|65775|(417) 274-4913|http://www.nazarene.org/
+o77940739043997|WestRidge Church of Christ|36.2579|-91.0234|churchofchrist|3954 US-62|Pocahontas|AR|72455|(870) 892-4705|http://www.westridgechurchofchrist.org/
+o84479013167360|Calvary General Baptist Church|36.7909|-91.8947|baptist|3575 County Road 1710|West Plains|MO|65775|(417) 257-7046
+o87719652547602|The Bridge Church|36.6710|-91.7674||10105 US-63|West Plains|MO|65775
+o88416984156976|Ash Flat Church of Christ|36.2233|-91.6081|churchofchrist|560 Ash Flat Dr|Ash Flat|AR|72513|(870) 994-2430
+o88612192589716|First Landmark Missionary Baptist Church|36.2634|-91.5212|baptist|2117 US-62|Highland|AR|72542|(870) 856-3681|http://abaptist.org
+o95983149903120|Grace Tabernacle|36.1210|-91.1784||33 Lawrence Rd 221|Black Rock|AR|72415||https://www.GraceTabernacle.us/
+o99209718906247|Agnos Church of Christ|36.2668|-91.6694|churchofchrist|11883 Highway 62 E|Ash Flat|AR|72513|(870) 994-7887|https://church-near-me.com/biz/agnos-church-of-christ-ash-flat-ar-52852
+o9942299960558|First Assembly of God|36.8663|-91.9072|pentecostal|4505 State Rte N|Pomona|MO|65789|(417) 256-9215|http://www.ag.org
+o9954416352307|Faith Assembly of God|36.0568|-91.6090|pentecostal|2186 US-167|Evening Shade|AR|72532|(870) 751-0834|https://www.youtube.com/channel/UCSn7XMjHrxpMEV-_Bxctfdw
+o99822662813824|Central Calvary Baptist Church|36.7421|-91.9052|baptist|4607 State Route CC|West Plains|MO|65775|(417) 256-9246|https://open.spotify.com/show/74sC7hXkpyBEhTq4iTGfaA
+r8201110|Meeting Place of Mammoth Spring Church of Christ|36.4950|-91.5401|churchofchrist|110 S 3rd St|Mammoth Spring|AR|72554|(870) 625-3217|http://www.mammothspringchurchofchrist.com
 w1028510313|Saint Michael Catholic Church|36.2611|-91.5510|catholic|49 Tekakwitha Drive|Cherokee Village|AR|72529|(870) 257-2850
 w1028758133|Saint Mary of the Mount Catholic Church|36.2159|-91.7561|catholic|1002 1st Street|Horseshoe Bend|AR|72512|(870) 670-5896
-w1050602918|Sutton Free Will Baptist Church|36.2542|-91.0480|baptist|5421 Highway 62 West|Pocahontas|AR|72455||https://www.suttonchurch.org/
+w1050602918|Sutton Free Will Baptist Church|36.2542|-91.0480|baptist|5421 Highway 62 West|Pocahontas|AR|72455|(870) 892-3807|https://www.suttonchurch.org/
 w1092447239|Evergreen Church|36.6517|-91.8312|||West Plains|MO
-w1153659466|Hardy Baptist Church|36.3186|-91.4866|baptist||Hardy|AR
+w1153659466|Hardy Baptist Church|36.3186|-91.4866|baptist|411 Church St|Hardy|AR|72542|(870) 856-3767
 w1264662909|Williford Methodist Church|36.2529|-91.3596|methodist||Ravenden|AR
 w1285526973|Victory Church|36.6828|-91.4005|||Alton|MO
 w1287461211|Hardy United Methodist Church|36.3177|-91.4825|methodist|102 East 4th Street|Hardy|AR|72542
-w1292743020|First Assembly of God|36.2059|-91.1952|pentecostal||Imboden|AR
-w1292745222|Church of Christ|36.2032|-91.1787|churchofchrist||Imboden|AR
-w1292746993|United Methodist Church|36.2028|-91.1733|methodist||Imboden|AR
-w1292895841|First Baptist Church of Imboden|36.2036|-91.1773|baptist|405 West 3rd Street|Imboden|AR|72434
-w1292952601|Ravenden Church of Christ|36.2328|-91.2501|churchofchrist||Ravenden|AR
+w1292743020|First Assembly of God|36.2059|-91.1952|pentecostal|5569 US-63|Imboden|AR|72434|(870) 810-9209|http://www.ifachurch.com/
+w1292745222|Church of Christ|36.2032|-91.1787|churchofchrist|506 W 3rd St|Imboden|AR|72434|(870) 869-3143|https://www.imbodenchurchofchrist.com
+w1292746993|United Methodist Church|36.2028|-91.1733|methodist||Imboden|AR|||http://ImbodenUMC.org/
+w1292895841|First Baptist Church of Imboden|36.2036|-91.1773|baptist|405 West 3rd Street|Imboden|AR|72434|(870) 869-2962|http://www.imbodenfbc.com
+w1292952601|Ravenden Church of Christ|36.2328|-91.2501|churchofchrist|293 S 1st St|Ravenden|AR|72459
 w1293326442|Dry Valley Church|36.9424|-91.0950|||Van Buren|MO
-w1346048995|Viola Assembly Of God|36.3941|-91.9980|pentecostal|10750 Highway 62 West|Viola|AR|72583
+w1346048995|Viola Assembly Of God|36.3941|-91.9980|pentecostal|10750 Highway 62 West|Viola|AR|72583|(870) 321-2869|http://www.ag.org
 w1351678583|Cotton Creek Church|36.5840|-91.2651|||Alton|MO
-w1374218674|First Baptist Assembly|36.3178|-91.2253|baptist||Ravenden Springs|AR
+w1374218674|First Baptist Assembly|36.3178|-91.2253|baptist|79 Upper Janes Creek Rd|Ravenden Springs|AR|72460
 w1425478599|South Van Buren General Baptist Church|36.9771|-91.0106|baptist||Van Buren|MO
 w1532507164|Apostalic Temple|36.9959|-91.5030||Sunset Street|Birch Tree|MO|65438
-w194856156|First Baptist Church|36.7268|-91.8511|baptist||West Plains|MO
+w194856156|First Baptist Church|36.7268|-91.8511|baptist|202 Walnut St|West Plains|MO|65775|(417) 256-3128|http://www.westplainsfirst.org
 w194856622|United Free Will Baptist Church|36.7202|-91.8422|baptist|607 Lanton Road|West Plains|MO|65775|(417) 255-2015|https://unitedfwb.com/
-w466470355|Church of Christ|36.7272|-91.8496|churchofchrist||West Plains|MO
-w466682825|First Presbyterian Church|36.7272|-91.8524|presbyterian||West Plains|MO
+w466470355|Church of Christ|36.7272|-91.8496|churchofchrist|111 S Curry St|West Plains|MO|65775|(417) 256-3925|https://www.currystreetchurchofchrist.com/
+w466682825|First Presbyterian Church|36.7272|-91.8524|presbyterian|112 S Aid Ave|West Plains|MO|65775|(417) 256-4247
 w467479951|First Baptist Church South Campus|36.7261|-91.8520|baptist||West Plains|MO
 w467676195|LifePoint of West Plains|36.7328|-91.8616|pentecostal||West Plains|MO
 w467769212|Sixth Street Church of God|36.7366|-91.8627|pentecostal||West Plains|MO
-w469705530|First United Methodist Church|36.7286|-91.8568|methodist|503 West Main Street|West Plains|MO|65775
-w469705535|First Christian Church|36.7281|-91.8560|disciples||West Plains|MO
+w469705530|First United Methodist Church|36.7286|-91.8568|methodist|503 West Main Street|West Plains|MO|65775|(417) 256-6167|http://fumcwestplains.com/
+w469705535|First Christian Church|36.7281|-91.8560|disciples|422 W Main St|West Plains|MO|65775|(417) 256-2887|http://fccalive.net
 w469734586|Victory Family Worship Center|36.7280|-91.8609||904 West Main Street|West Plains|MO|65775|(417) 256-7700
-w469734598|Calvary Pentecostal Tabernacle|36.7281|-91.8662|pentecostal||West Plains|MO
-w472648699|All Saints Episcopal Church|36.7278|-91.8495|episcopal||West Plains|MO
+w469734598|Calvary Pentecostal Tabernacle|36.7281|-91.8662|pentecostal|1444 W Main St|West Plains|MO|65775|(417) 256-6455|https://www.justcalvary.com/
+w472648699|All Saints Episcopal Church|36.7278|-91.8495|episcopal|107 S Curry St|West Plains|MO|65775|(417) 256-2215|https://allsaintswestplains.org/
 w480651693|Chruch of Christ|36.7373|-91.8611|||West Plains|MO
 w480666501|Second Baptist Church|36.7354|-91.8500|baptist|908 Saint Louis Street|West Plains|MO|65775|(417) 256-7448
 w480666505|First Congregational Methodist|36.7364|-91.8499|methodist|1002 Saint Louis Street|West Plains|MO|65775|(417) 257-1004
 w480722597|First Free Will Baptist Church|36.7380|-91.8560|baptist||West Plains|MO
-w484969402|First General Baptist Church|36.7424|-91.8481|baptist|409 Joe Jones Boulevard|West Plains|MO|65775|(417) 256-4309
+w484969402|First General Baptist Church|36.7424|-91.8481|baptist|409 Joe Jones Boulevard|West Plains|MO|65775|(417) 256-4309|http://garbc.org
 w522180455|Central Church of Christ|36.7207|-91.8351|churchofchrist|1310 Butler Avenue|West Plains|MO|65775|(417) 256-8551|https://churchofchristcentral.com/
-w522180464|St. Mary's Catholic Church|36.7187|-91.8342|catholic|1551 Bill Virdon Boulevard|West Plains|MO|65775|(417) 256-2556
+w522180464|St. Mary's Catholic Church|36.7187|-91.8342|catholic|1551 Bill Virdon Boulevard|West Plains|MO|65775|(417) 256-2556|http://www6.stmaryschurch.org
 w533187915|His Place House of Worship|36.7189|-91.8801||1849 County Road 6460|West Plains|MO|65775|(417) 204-4816|https://hisplacewp.org/
-w533187916|Faith Assembly|36.7204|-91.8787||805 Worley Drive|West Plains|MO|65775|(417) 256-9214|https://faithwp.com
+w533187916|Faith Assembly|36.7204|-91.8787|pentecostal|805 Worley Drive|West Plains|MO|65775|(417) 256-9214|https://faithwp.com
 w534962940|Lifeline Ministries|36.7172|-91.8437||915 Lanton Road|West Plains|MO|65775|(417) 256-6056|https://ozarkslifeline.com
 w543925970|First Free Will Baptist Church|36.7161|-91.8785|baptist|1814 County Road 6460|West Plains|MO|65775|(417) 256-7377|https://www.ffwbcwp.org/
 w543925978|Trinity Worship Center|36.7259|-91.8803||1807 East State Highway K|West Plains|MO|65775|(417) 256-7906
 w544803010|Friendship Church|36.7910|-91.8948|||West Plains|MO
 w545049561|Center of God Church|36.7218|-91.9134|||West Plains|MO
-w578238716|Willow Springs United Methodist Church|36.9934|-91.9681|methodist|311 North Harris Street|Willow Springs|MO|65793|(417) 469-3671
+w578238716|Willow Springs United Methodist Church|36.9934|-91.9681|methodist|311 North Harris Street|Willow Springs|MO|65793|(417) 469-3671|http://www.umc.org/
 w578238731|Willow Springs First Baptist Church|36.9937|-91.9669|baptist|402 North Harris Street|Willow Springs|MO|65793|(417) 469-3295|https://www.firstbaptistws.org/
 w578927520|Thayer Free Will Baptist Church|36.5285|-91.5446|baptist|308 Oak Street|Thayer|MO|65791|(417) 264-7669|http://www.thayerfreewillbaptistchurch.org/
 w597848710|Junction Hill Pentecostal Church|36.7558|-91.7937|pentecostal|7063 County Road 1120|West Plains|MO|65775|(417) 257-1055|https://junctionhillpentecostalchurch.com

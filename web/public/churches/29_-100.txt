@@ -1,49 +1,117 @@
 n11804719975|Uvalde Mennonite Church|29.2520|-99.8221|mennonite||Uvalde|TX
-n356836917|First Mexican Baptist Church|29.3508|-99.1478|baptist||Hondo|TX
+n356836917|First Mexican Baptist Church|29.3508|-99.1478|baptist|1700 14th St|Hondo|TX|78861
 n356836921|West End Baptist Church|29.3505|-99.1503|baptist||Hondo|TX
 n356836927|Church of Christ|29.3437|-99.1421|churchofchrist||Hondo|TX
 n356841844|Garner Road Baptist Church|29.2165|-99.7651|baptist||Uvalde|TX||||Su 10:00-12:00,18:00-19:00; We 19:00-20:00
-n356841854|Trinity Lutheran Church|29.2205|-99.7898|lutheran||Uvalde|TX
+n356841854|Trinity Lutheran Church|29.2205|-99.7898|lutheran|762 N Getty St|Uvalde|TX|78801|(830) 278-9474|http://www.trinitylutheranuvalde.com/give
 n356841858|La Divina Trinidad Methodist Church|29.2008|-99.7823|methodist||Uvalde|TX
-n356841879|Trinity Fellowship of Uvalde Church|29.2252|-99.7792|||Uvalde|TX
-n6114392951|St. Paul Luthren Church|29.3520|-99.1415|lutheran||Hondo|TX
-w1064409076|Apostolic Assembly of the Faith|29.2034|-99.7938|pentecostal||Uvalde|TX
-w1064409082|New Light Missionary Baptist Church|29.2048|-99.7949|baptist||Uvalde|TX
+n356841879|Trinity Fellowship of Uvalde Church|29.2252|-99.7792||804 N 4th St|Uvalde|TX|78801|(830) 275-3010
+n6114392951|St. Paul Luthren Church|29.3520|-99.1415|lutheran|1303 Ave M|Hondo|TX|78861|(830) 426-2343|http://www.stpaulhondo.org/
+o120725413786533|First Baptist Church|29.7210|-99.7631|baptist|Highway 83|Leakey|TX|78873|(830) 232-5344|http://firstbaptistchurchleakey.com
+o123077223867507|St Peters Cemetary Sabinal texas|29.3224|-99.4469|catholic||Sabinal|TX
+o129107426907033|Frio Canyon Baptist Church|29.7134|-99.7634|baptist|919 S US Hwy 83|Leakey|TX|78873|(830) 232-5883|http://friocanyonbaptistchurch.com/
+o132806994570095|Uvalde Methodist Church|29.2120|-99.7896|methodist|301 N High St|Uvalde|TX|78801|(830) 278-3135|http://www.uvaldemethodist.org/
+o134176342232677|The Light Of The World Church|29.2066|-99.7957||566 W Main St|Uvalde|TX|78801|(619) 573-5304|https://www.lldm.org
+o143799013535520|Faith Tabernacle Full Gospel Church|29.0558|-99.0142|pentecostal|105 W 1st St|Moore|TX|78057|(830) 931-1206|http://FTFGC.org/
+o147277102975740|Leakey Church of Christ|29.7273|-99.7598|churchofchrist|229 3rd St|Leakey|TX|78873|(830) 232-6933|http://Leakeychurchofchrist.org/
+o151453658167465|Iglesia Bautista La Fe|29.2358|-99.7993|baptist|308 W Pacific St|Uvalde|TX|78801|(830) 591-1323||||es
+o153991474483496|Bread of Life Christian Fellowship|29.2185|-99.7917||700 N High St|Uvalde|TX|78801|(830) 278-5113|http://boluvalde.churchcenter.com/
+o158881791273213|Revive Church Uvalde|29.2064|-99.7928||110 S Grove St|Uvalde|TX|78801|(830) 900-7009|http://www.revivechurchuvalde.com/
+o161551713130269|Yancey United Methodist Church|29.1394|-99.1451|methodist|255 CR-743|Yancey|TX|78886|(830) 426-3658
+o162423416116137|Baptist Temple Church|29.2134|-99.7757|baptist|620 E Main St|Uvalde|TX|78801|(830) 278-5684|http://btcuvalde.com/
+o164737434064873|Concan Baptist Mission|29.5074|-99.7196|baptist|23711 N US Highway 83|Concan|TX|78838|(830) 232-4411|http://concanbaptistmission.org
+o169716718781062|St Dominic Church, D'hanis Tx|29.3279|-99.2593|catholic||Hondo|TX|||https://www.pinterest.com/pin/247627679484534586/
+o169912937714628|Templo El Paraiso|29.1672|-99.8133||10 Uvalde Estates Dr|Uvalde|TX|78801|(830) 278-3955|http://www.temploep.org/|||es
+o173531572480322|D'Hanis Parish Hall|29.3287|-99.2761|catholic|375 Co Rd 5214|D'Hanis|TX|78850|(830) 363-7269|http://www.holycross-dhanis.org/
+o180967761411132|Jesus Christ Revealed ministries|29.2028|-99.7859||519 S High St|Uvalde|TX|78801|(830) 261-7115
+o185162022665208|Concan Church Of Christ|29.5013|-99.7228|churchofchrist|23169 US-83|Concan|TX|78838|(830) 232-4058|https://concanchurchofchrist.org
+o186517332522800|First Baptist Church|29.3227|-99.4690|baptist|607 N San Antonio St|Sabinal|TX|78881|(888) 984-4912|http://www.firstbaptistchurchsabinal.org/
+o187689355717466|Sabinal Methodist Church|29.3174|-99.4682|methodist|200 Fisher Ave W|Sabinal|TX|78881|(830) 988-2535|http://sabinalmethodistchurch.org
+o196577601403079|Iglesia Bautista Unida|29.2078|-99.8017|baptist|817 Fort Clark Rd|Uvalde|TX|78801||http://iglesiabautistaunida.webs.com/|||es
+o199114680983404|Thousand Hills Cowboy Church|29.9881|-99.0932||292 Peterson Farm Rd|Kerrville|TX|78028|(830) 367-5294|http://1000hillscc.org/
+o202869215317828|Living Springs Assembly of God|29.7414|-99.0306|pentecostal|Purple Sage|Bandera|TX|78003|(830) 796-7932|http://www.livingsprings.co
+o203233978499236|Church Of The Nazarene|29.2278|-99.7944|nazarene|311 E Sabinal St|Uvalde|TX|78801|(281) 386-7939|http://www.nazarene.org/
+o205951427850766|First Baptist Church|29.2115|-99.7890|baptist|220 N High St|Uvalde|TX|78801|(830) 278-6283|http://fbcuvalde.com/
+o21385281262500|CrossRoads Community Church Uvalde|29.2279|-99.7943|nondenom|E Sabinal St|Uvalde|TX|78801||http://www.crossroadscommunitychurch.net/
+o224193961646321|Moore Baptist Church|29.0627|-99.0068|baptist|420 FM 462|Moore|TX|78057|(830) 663-5380
+o224215775254693|Alto Frio Baptist Encampment|29.6998|-99.7519|baptist|1120 Haby Ranch Rd|Leakey|TX|78873|(830) 232-5271|http://www.altofrio.com/
+o230282976105257|Trinity Church|29.9505|-99.0409|||Center Point|TX|78010|(830) 285-4293|http://trinitychurchcp.com/
+o230680154796356|Medina Community Church|29.7941|-99.2469|nondenom|263 Reed Ave|Medina|TX|78055|(830) 589-2646|https://medinacommunitychurch.net/
+o231376974916127|Templo Melec AD|29.3507|-99.1353||602 16th St|Hondo|TX|78861|(830) 998-5909||||es
+o234322702030395|Utopia Baptist Church|29.6154|-99.5257|baptist|241 Johnson St|Utopia|TX|78884|(830) 966-3688|http://utopiabaptist.com/
+o238949970945424|Central Christian Church|29.3221|-99.4671||516 N Center St|Sabinal|TX|78881|(830) 988-2751|http://sabinalcentralchristianchurch.com
+o241293420655649|CTC Biker Church|29.9752|-99.1847||111 Camino Real Rd|Kerrville|TX|78028|(830) 257-1228|https://ctc-biker-church.hub.biz
+o244480276149163|Primera Iglesia Bautista|29.2079|-99.7944|baptist|507 Boone St|Uvalde|TX|78801|(830) 278-2298|https://www.chamberofcommerce.com/.../8241384-primera-iglesia-bautista|||es
+o244921178092778|Family Worship Center|29.9938|-99.1008||103 Laurel Way|Kerrville|TX|78028|(830) 896-1727|https://www.familyworshipcenterkerrville.com
+o244994799862479|St John's Parish Hall|29.3469|-99.1462|catholic||Hondo|TX|||https://local.yahoo.com/info-19430051-st-john-s-catholic-church-hondo
+o245431883803597|First Baptist Church of Yancey|29.1393|-99.1441|baptist|293 Church St|Yancey|TX|78886|(830) 426-0049
+o245876965666079|Mother of Mercy Messengers|29.9345|-99.0419||667 FM 480|Center Point|TX|78010|(830) 634-7765|http://www.thedivinemercy.org/momm/index.php
+o247400375156711|Leakey Methodist Church|29.7293|-99.7623|methodist|419 N Market St|Leakey|TX|78873|(830) 232-6266|http://leakeyumc.org/index.html
+o25052726338368|Hondo Methodist Church|29.3505|-99.1403|methodist|1006 16th St|Hondo|TX|78861|(830) 584-0300|http://www.hondo.church/
+o253823213882537|Getty Street Church of Christ|29.2081|-99.7840|churchofchrist|125 E Garden St|Uvalde|TX|78801|(830) 278-5659|https://www.uvaldechurchofchrist.com/
+o254154139628999|Church of Christ|29.3228|-99.4673|churchofchrist|204 N Center St|Sabinal|TX|78881|(830) 988-2725|http://www.theseeker.org
+o255708781287822|SonRise Christian Fellowship|29.7315|-99.0924||2036 TX-16|Bandera|TX|78003|(210) 347-6284
+o256516615676744|The Potter's House Church|29.2164|-99.7716||201 N 5th St|Uvalde|TX|78801|(830) 279-2712|https://www.uvaldepottershouse.com
+o25672101764233|Sonlight Chapel Full Gospel Church|29.9442|-99.0395|pentecostal|453 Kelly St|Center Point|TX|78010|(830) 634-3444
+o260085398819715|The Rio Frio Church|29.6369|-99.7374||RR 1120|Rio Frio|TX|78879|(830) 486-5065
+o260523405523636|Emmanuel Lutheran Church|29.2918|-99.6359|lutheran|250 S FM 1049|Knippa|TX|78870|(830) 934-2132|http://elcknippa.org/
+o262030952159226|Life Church|29.2382|-99.8026|pentecostal|676 W Antonio St 55 E|Uvalde|TX|78801|(210) 347-5969
+o268975153835043|BCC Youth|29.7418|-99.0309||151 Purple Sage Rd|Bandera|TX|78003|(830) 460-3366
+o269592673616107|Victory Baptist Church|29.3434|-99.1637|baptist|2903 US Highway 90 W|Hondo|TX|78861|(830) 426-2111|http://www.victory-baptist.org
+o27853383998681|Quihi Bethlehem Lutheran Church|29.4109|-99.0261|lutheran|3901 FM 2676|Hondo|TX|78861|(830) 426-4636|https://www.quihibethlehemlutheranchurch.org/
+o28148451546598|Cornerstone Baptist Church of Hondo|29.3486|-99.1403|baptist|1014 18th St|Hondo|TX|78861|(830) 275-0853|http://www.cbhondo.org/
+o28787103488658|The Shepherd's Gate Community Church|29.7512|-99.0239|nondenom|615 Polly Peak Dr|Bandera|TX|78003|(830) 688-6132
+o316955481735|Templo Cristiano Tree City Assembly|29.2108|-99.7914||231 N Park St|Uvalde|TX|78801|(830) 278-4672|https://sites.google.com/tcassembly.com/tcassembly/home|||es
+o3212862396665|Bandina Church of Christ|29.7661|-99.1846|churchofchrist|248 Hill Rd|Bandera|TX|78003|(830) 850-0545|http://www.church-of-christ.org
+o36008647424962|Risen Community Church|29.2374|-99.7919|nondenom|2210 Milam St|Uvalde|TX|78801|(830) 900-7350
+o56610007150165|Knippa church of Christ|29.2938|-99.6394|churchofchrist|11207 E US Highway 90|Knippa|TX|78870
+o59185015140224|St. Augustine Catholic Church|29.0551|-99.0127|catholic||Moore|TX|78057|(830) 663-2244|https://www.archsa.org/parishes/st-augustine
+o74450015250005|Reagan Wells Baptist Church|29.5412|-99.8475|baptist|8415 RR-1051|Uvalde|TX|78801|(830) 232-5504|http://www.reaganwellsbaptistchurch.org
+o76474713473397|Cowboy Church in God's Country|29.3794|-99.1418||374 County Road 341|Hondo|TX|78861|(830) 426-2323|https://godscountryfellowship.com/
+o76845512782402|Trinity Temple Church|29.3204|-99.4673||108 W Rheiner Ave|Sabinal|TX|78881|(830) 988-2927
+o83654814247170|Iglesia Nueva Jerico|29.1740|-99.8232||367 Windmill Rd|Uvalde|TX|78801|(830) 279-1933|https://www.bizapedia.com/tx/iglesia-bautista-nueva-jerico-inc.html|||es
+o86252879570580|St. Philip's Episcopal Church|29.2137|-99.7881|episcopal|343 N Getty St|Uvalde|TX|78801|(830) 278-5223|http://www.stphilipsuvalde.org/
+o94748503844893|Cowboy Country Church in D'Hanis|29.3167|-99.3478||US highway 90|D'Hanis|TX|78850
+o9669095302875|Thunder in the Hills Church|29.9756|-99.1847||111 Camino Real|Kerrville|TX|78028|(830) 895-3000
+o96740649605440|Turtle Creek Community Church|29.9866|-99.2406|nondenom|130 Molina Dr S|Kerrville|TX|78028|(830) 257-7637
+o98178955020112|Redeeming Grace Fellowship|29.2029|-99.7859||519 S High St|Uvalde|TX|78801|(830) 279-0322|http://www.cmalliance.org/
+w1064409076|Apostolic Assembly of the Faith|29.2034|-99.7938|pentecostal|536 Flores St|Uvalde|TX|78801|(830) 591-2029|http://www.churchangel.com/church/Apostolic-Church-250875.htm
+w1064409082|New Light Missionary Baptist Church|29.2048|-99.7949|baptist|542 W Garden St|Uvalde|TX|78801|(830) 591-1791|http://www.newlightbaptistchurch.org
 w1064409648|Sacred Heart Catholic Church|29.2119|-99.7947|catholic|408 Fort Clark Road|Uvalde|TX|78801|(830) 278-3448|https://shcuvalde.org/
 w1064560143|Seventh Day Adventist Church|29.2177|-99.7921|adventist||Uvalde|TX
-w1064566551|New Testament Fellowship Church|29.2054|-99.7905|||Uvalde|TX
-w1064868006|First Baptist Church of Hondo|29.3429|-99.1456|baptist|2400 Avenue P|Hondo|TX|78861
-w1070108925|Center Point Christian Church|29.9423|-99.0354||104 Church Street|Center Point|TX|78010
-w1070112841|Center Point United Methodist Church|29.9434|-99.0355|methodist|118 Church Street|Center Point|TX|78010
-w1070112852|First Baptist Church|29.9418|-99.0324|baptist|104 Avenue C|Center Point|TX|78010
+w1064566551|New Testament Fellowship Church|29.2054|-99.7905||220 S Crisp St|Uvalde|TX|78801|(830) 278-1827|http://www.ntfmathis.com
+w1064868006|First Baptist Church of Hondo|29.3429|-99.1456|baptist|2400 Avenue P|Hondo|TX|78861|(830) 426-4047|http://www.fbchondo.org
+w1070108925|Center Point Christian Church|29.9423|-99.0354||104 Church Street|Center Point|TX|78010|(830) 634-7524|http://disciples.org/congregations/claiming-their-
+w1070112841|Center Point United Methodist Church|29.9434|-99.0355|methodist|118 Church Street|Center Point|TX|78010|(210) 861-2563|https://www.cptxumc.org/
+w1070112852|First Baptist Church|29.9418|-99.0324|baptist|104 Avenue C|Center Point|TX|78010|(830) 634-2677|http://www.firstb.org
 w1104818015|Son Rise Christian Fellowship|29.7315|-99.0924||2036 State Highway 16 North|Bandera|TX|78003
-w1182136516|Church In the Valley|29.7174|-99.7629|nondenom|724 South Market Street|Leakey|TX|78873
+w1182136516|Church In the Valley|29.7174|-99.7629|nondenom|724 South Market Street|Leakey|TX|78873|(830) 232-6090|http://www.churchinthevalley-leakey.com
 w1253348391|Saint Raymond of Pennafort Catholic Church|29.7285|-99.7630|catholic|326 Mountain Street|Leakey|TX|78873|(830) 232-5852
 w1299672085|Medina United Methodist Church|29.7941|-99.2468|methodist|263 Reed Avenue|Medina|TX|78055
 w1558531040|Saint John the Evangelist Catholic Church|29.3454|-99.1401|catholic|2102 Avenue J|Hondo|TX|78861|(830) 741-2236|https://www.stjohnshondo.com/
 w1559799804|Saint Joseph Catholic Church|29.2971|-99.6395|catholic|109 Houston Street|Knippa|TX|78870|(830) 988-2255|https://stpatricksabinal.org/st-josephs-knippa
 w1572096867|Immaculate Heart of Mary Catholic Church|29.1393|-99.1418|catholic|213 County Road 743|Yancey|TX|78886|(830) 363-7268
-w475355366|Bandera United Methodist Church|29.7248|-99.0727|methodist|1103 Cedar Street|Bandera|TX|78003
+w475355366|Bandera United Methodist Church|29.7248|-99.0727|methodist|1103 Cedar Street|Bandera|TX|78003|(830) 796-3849|http://Banderamc.org/
 w495259082|Saint Stanislaus Catholic Church|29.7209|-99.0752|catholic|302 7th Street|Bandera|TX|78003|(830) 460-4712|https://www.ststanislausbandera.com/
-w495261562|Bandera First Baptist Church|29.7278|-99.0718|baptist|1302 Pecan Street|Bandera|TX|78003
-w496966342|Christ Chapel|29.7156|-99.0611||844 State Highway 173 South|Bandera|TX|78003
-w499988290|Garnerfield Road Baptist Church|29.2165|-99.7651|baptist|1220 Garner Field Road|Uvalde|TX|78801
-w501057298|First Presbyterian Church|29.2129|-99.7872|presbyterian||Uvalde|TX
-w666401998|Bandera Church of Christ|29.7313|-99.0747|churchofchrist|1402 Sycamore Street|Bandera|TX|78003
-w679145371|White Rock Christian Fellowship|29.7337|-99.0656||473 Old San Antonio Highway|Bandera|TX|78003
-w679168083|Grace Lutheran Church|29.7339|-99.0771|lutheran|451 State Highway 173 North|Bandera|TX|78003
-w679168085|St. Christopher's Episcopal Church|29.7331|-99.0768|episcopal|395 State Highway 173 North|Bandera|TX|78003
-w680469253|Community of Christ Church|29.7282|-99.0696||1502 Hackberry Street|Bandera|TX|78003
-w693595667|Ridin the River Cowboy Fellowship|29.7985|-99.0755||5767 State Highway 173 North|Bandera|TX|78003
+w495261562|Bandera First Baptist Church|29.7278|-99.0718|baptist|1302 Pecan Street|Bandera|TX|78003|(830) 796-4171|http://www.fbcbandera.com/
+w496966342|Christ Chapel|29.7156|-99.0611||844 State Highway 173 South|Bandera|TX|78003|(830) 796-7154|http://christchapelbandera.org/
+w499988290|Garnerfield Road Baptist Church|29.2165|-99.7651|baptist|1220 Garner Field Road|Uvalde|TX|78801|(830) 486-9012|http://www.garner-field-rd.baptist-church-online.com
+w501057298|First Presbyterian Church|29.2129|-99.7872|presbyterian|300 N Getty St|Uvalde|TX|78801|(830) 278-2286|http://www.pcusa.org
+w666401998|Bandera Church of Christ|29.7313|-99.0747|churchofchrist|1402 Sycamore Street|Bandera|TX|78003|(830) 796-4752|https://banderachurchofchrist.org/
+w679145371|White Rock Christian Fellowship|29.7337|-99.0656||473 Old San Antonio Highway|Bandera|TX|78003|(830) 796-4700|http://whiterockcm.org
+w679168083|Grace Lutheran Church|29.7339|-99.0771|lutheran|451 State Highway 173 North|Bandera|TX|78003|(830) 796-3091
+w679168085|St. Christopher's Episcopal Church|29.7331|-99.0768|episcopal|395 State Highway 173 North|Bandera|TX|78003|(830) 796-4387|http://www.stchrisbandera.org/
+w680469253|Community of Christ Church|29.7282|-99.0696||1502 Hackberry Street|Bandera|TX|78003|(830) 796-7154|http://www.christchapelbandera.org
+w693595667|Ridin the River Cowboy Fellowship|29.7985|-99.0755||5767 State Highway 173 North|Bandera|TX|78003|(830) 460-0710|https://www.facebook.com/profile.php
 w693642487|Medina Church of Christ|29.7998|-99.2525|churchofchrist|14203 State Highway 16 North|Medina|TX|78055
-w693642503|Stringtown Road Church of Christ|29.7982|-99.2473|churchofchrist|196 Stringtown Road|Medina|TX|78055
-w693643701|Medina First Baptist Church|29.7944|-99.2477|baptist|255 Patterson Avenue|Medina|TX|78055
-w708319406|Church On the Hill|29.3373|-99.1582||2610 30th Street|Hondo|TX|78861
-w714062413|New Fountain United Methodist Church|29.3868|-99.0582|methodist|2980 FM 2676|Hondo|TX|78861
-w714070304|Tarpley Baptist Church|29.6578|-99.2787|baptist|141 Valentine Lane|Tarpley|TX|78883
-w714094526|Utopia First United Methodist Church|29.6176|-99.5293|methodist|527 Cypress Street|Utopia|TX|78884
-w714094543|Utopia Church of Christ|29.6138|-99.5267|churchofchrist|132 Main Street|Utopia|TX|78884
-w714121825|St. Mary's Catholic Church|29.7411|-99.5529|catholic|32141 Ranch Road 187|Utopia|TX|78884
+w693642503|Stringtown Road Church of Christ|29.7982|-99.2473|churchofchrist|196 Stringtown Road|Medina|TX|78055|(210) 913-5653|https://stringtownroad.churchofchrist.info/
+w693643701|Medina First Baptist Church|29.7944|-99.2477|baptist|255 Patterson Avenue|Medina|TX|78055|(830) 589-2395|http://www.fbcmedina.org/
+w708319406|Church On the Hill|29.3373|-99.1582||2610 30th Street|Hondo|TX|78861|(830) 426-5511|https://www.churchonthehill.com/gatherings/services/
+w714062413|New Fountain United Methodist Church|29.3868|-99.0582|methodist|2980 FM 2676|Hondo|TX|78861|(830) 426-4219|http://www.newfountain.org/
+w714070304|Tarpley Baptist Church|29.6578|-99.2787|baptist|141 Valentine Lane|Tarpley|TX|78883|(830) 562-3741|http://tarpleybaptist.org/
+w714094526|Utopia First United Methodist Church|29.6176|-99.5293|methodist|527 Cypress Street|Utopia|TX|78884|(830) 966-3400|https://www.utopiaumc.com
+w714094543|Utopia Church of Christ|29.6138|-99.5267|churchofchrist|132 Main Street|Utopia|TX|78884|(830) 966-3629|https://www.thelordsway.com/site9/contacts.asp
+w714121825|St. Mary's Catholic Church|29.7411|-99.5529|catholic|32141 Ranch Road 187|Utopia|TX|78884|(830) 966-6268
 w714148343|Gateway Fellowshup Church of Bandera|29.7414|-99.0306||151 Purple Sage Road|Bandera|TX|78003
-w794270668|Twin Lakes Independent Baptist Church|29.7769|-99.0640|baptist|207 Lake View Drive|Bandera|TX|78003
+w794270668|Twin Lakes Independent Baptist Church|29.7769|-99.0640|baptist|207 Lake View Drive|Bandera|TX|78003|(830) 796-4830|http://www.twin-lake.com
 w843037069|Saint Patrick Catholic Church|29.3213|-99.4710|catholic|501 North Orange Street|Sabinal|TX|78881|(830) 988-2255|https://stpatricksabinal.org/

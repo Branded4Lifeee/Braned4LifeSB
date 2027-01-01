@@ -1,10 +1,10 @@
-n11968250355|Chattaroy Church of God|37.7000|-82.2953|pentecostal||Chattaroy|WV
-n12386867772|Clintwood Baptist Church|37.1494|-82.4584|baptist||Clintwood|VA
-n13535560222|Liberty Freewill Baptist Church|37.4846|-82.5106|baptist|170 Town Mountain Road|Pikeville|KY|41501
+n11968250355|Chattaroy Church of God|37.7000|-82.2953|pentecostal|548 Buffalo Creek Rd|Chattaroy|WV|25661|(304) 235-3005|http://www.chattaroychurchofgod.com/
+n12386867772|Clintwood Baptist Church|37.1494|-82.4584|baptist|179 Clintwood Main St|Clintwood|VA|24228|(276) 926-4844|http://www.clintwoodbaptist.org/
+n13535560222|Liberty Freewill Baptist Church|37.4846|-82.5106|baptist|170 Town Mountain Road|Pikeville|KY|41501|(606) 637-7778
 n1709085643|Guiding Light Freewill Baptist Church|37.1959|-82.0083|baptist||Oakwood|VA
-n2372852042|Warfield Missionary Baptist Church|37.8446|-82.4154|baptist||Warfield|KY
-n2392091862|First Baptist Church of Pikeville|37.4831|-82.5186|baptist||Pikeville|KY
-n2496353894|Hindman Methodist Church|37.3143|-82.9478|methodist||Hindman|KY
+n2372852042|Warfield Missionary Baptist Church|37.8446|-82.4154|baptist|KY-292|Warfield|KY|41267|(606) 395-6990|https://sites.google.com/site/warfieldbaptistchurch/
+n2392091862|First Baptist Church of Pikeville|37.4831|-82.5186|baptist|126 4th St|Pikeville|KY|41501|(606) 432-8113|http://fbcpikeville.org/
+n2496353894|Hindman Methodist Church|37.3143|-82.9478|methodist|27 Cokesbury Rd|Hindman|KY|41822|(606) 785-5210|http://www.hindmanmc.org/
 n356515169|Baisden Church|37.8501|-82.3238|||Kermit|WV
 n356515170|Baisdentown Church|37.8054|-82.3171|||Kermit|WV
 n356515384|Bethany Church|37.8295|-82.2296|||Williamson|WV
@@ -13,7 +13,7 @@ n356515885|Caney Church|37.7604|-82.2237|||Delbarton|WV
 n356515901|Canterbury Church|37.8232|-82.2424|||Williamson|WV
 n356516247|Cow Creek Church|37.7273|-82.0357|||Omar|WV
 n356516265|Crawley Creek Church|37.9040|-82.0565|||Logan|WV
-n356516266|Crawley Creek Church|37.9534|-82.0562|||Chapmanville|WV
+n356516266|Crawley Creek Church|37.9534|-82.0562|baptist|3173 Crawley Creek Rd|Chapmanville|WV|25508|(304) 778-4770|https://tithe.ly/give
 n356516387|Dempsey Branch Church|37.8520|-82.0235|||Mount Gay|WV
 n356516607|Elizabeth Church|37.9570|-82.2413|||Logan|WV
 n356516615|Elk Creek Church|37.7384|-82.1729|||Delbarton|WV
@@ -29,13 +29,13 @@ n356519044|Moses Fork Church|37.9737|-82.3968|||Warfield|WV
 n356519052|Mothers United Church|37.8973|-82.4099|||Warfield|WV
 n356519058|Mount Aria Church|37.9220|-82.1201|||Logan|WV
 n356519132|Mount Mariah Church|37.9576|-82.2465|||Logan|WV
-n356519365|Mountaineer Church|37.9712|-82.1479|||Chapmanville|WV
+n356519365|Mountaineer Church|37.9712|-82.1479|baptist|1 Kristopher Ln|Chapmanville|WV|25524|(304) 855-8690
 n356519374|Mud Fork Church|37.8448|-82.0560|||Verdunville|WV
 n356519375|Mud Fork Church|37.8807|-82.1085|||Verdunville|WV
 n356519394|Muncy Valley Church|37.6521|-82.0410|||Red Jacket|WV
 n356519531|Number 21 Church|37.8082|-82.0701|||Holden|WV
 n356519532|Number 22 Church|37.7543|-82.0979|||Holden|WV
-n356519533|Number 7 Church|37.8257|-82.0812|||Holden|WV
+n356519533|Number 7 Church|37.8257|-82.0812||1318 Copperas Fork Rd|Holden|WV|25625|(304) 239-2537
 n356519669|Old Zion Church|37.7751|-82.3346|||Williamson|WV
 n356519993|Pilgrim Rest Church|37.9179|-82.1426|||Logan|WV
 n356520003|Pine Creek Church|37.7573|-82.0185|||Omar|WV
@@ -45,44 +45,44 @@ n356520581|Rebecca Church|37.7784|-82.1726|||Delbarton|WV
 n356521251|Samaria Church|37.8943|-82.2229|||Logan|WV
 n356521310|Sardis Church|37.7709|-82.1351|||Delbarton|WV
 n356521945|Stoney Hill Church|37.8790|-82.4113|||Warfield|WV
-n356521978|Stricker Bible Church|37.9601|-82.0491|nondenom||Chapmanville|WV
-n356522035|Sunrise Terrace Church|37.9429|-82.0212|||Chapmanville|WV
+n356521978|Stricker Bible Church|37.9601|-82.0491|nondenom||Chapmanville|WV|25508|(304) 855-5400
+n356522035|Sunrise Terrace Church|37.9429|-82.0212||73 Veres Dr|Chapmanville|WV|25508
 n356522137|Thomas Copley Church|37.9351|-82.4938|||Inez|WV
 n356522169|Trace Church|37.8912|-82.2118|||Logan|WV
 n356522170|Trace Fork Church|37.7759|-82.2184|||Delbarton|WV
-n356522799|Whitman Church|37.7982|-82.0476|||Holden|WV
+n356522799|Whitman Church|37.7982|-82.0476|nondenom|3309 Whitman Creek Rd|Holden|WV|25652|(304) 239-3636|http://www.20whitmanchurch.org/
 n356523050|Zion Church|37.8215|-82.2474|||Williamson|WV
 n356523108|Riverview Church|37.8632|-82.4182|||Warfield|WV
-n356523109|Marrowbone Church|37.8590|-82.3754|||Kermit|WV
+n356523109|Marrowbone Church|37.8590|-82.3754|baptist|144 Left Fork Marrowbone Crk|Kermit|WV|25674|(304) 316-6208
 n356523111|Little Rosie Church|37.7096|-82.2575|||Chattaroy|WV
-n356523113|Shiloh Church|37.6762|-82.2629|||Williamson|WV
-n356536288|Calvary Baptist Church|37.6718|-82.2910|baptist||Williamson|WV
+n356523113|Shiloh Church|37.6762|-82.2629||890 Vinson St|Williamson|WV|25661|(304) 235-6762
+n356536288|Calvary Baptist Church|37.6718|-82.2910|baptist|1314 W 4th Ave|Williamson|WV|25661|(304) 235-5283
 n356536293|Church of God|37.6673|-82.1282|pentecostal||Red Jacket|WV
-n356536299|East Williamson Baptist Church|37.6629|-82.2624|baptist||Williamson|KY
-n356536303|First Baptist Church|37.6737|-82.2757|baptist||Williamson|WV
+n356536299|East Williamson Baptist Church|37.6629|-82.2624|baptist|414 Peter St|Williamson|KY|25661|(304) 235-3740|http://www.fbcwilliamson.com
+n356536303|First Baptist Church|37.6737|-82.2757|baptist|78 N Harvey St|Williamson|WV|25661|(304) 235-1930|http://fbcwilliamson.com/
 n356536304|First Christian Church|37.7045|-82.2740|disciples||Chattaroy|WV
 n356536305|First Mount Zion Baptist Church|37.6648|-82.2676|baptist||Williamson|KY
-n356536306|First Presbyterian Church|37.6756|-82.2763|presbyterian||Williamson|WV
+n356536306|First Presbyterian Church|37.6756|-82.2763|presbyterian|29 W 6th Ave|Williamson|WV|25661|(304) 235-5120|http://fpcwilliamson.org/
 n356536325|Pilgrim Holiness Church|37.6645|-82.2613|pentecostal||Williamson|KY
-n356536339|Triumph Baptist Church|37.6745|-82.2743|baptist||Williamson|WV
-n356537971|Church of Christ|37.9720|-82.0187|churchofchrist||Chapmanville|WV
+n356536339|Triumph Baptist Church|37.6745|-82.2743|baptist|620 Logan St|Williamson|WV|25661|(304) 235-2095
+n356537971|Church of Christ|37.9720|-82.0187|churchofchrist|73 Denver St|Chapmanville|WV|25508|(304) 855-8886|http://chapmanvillecoc.com/
 n356538009|Logan Holiness International Church|37.8420|-82.0085|pentecostal||Mount Gay|WV
-n356538043|Truthway Assembly of God Church|37.9469|-82.0163|pentecostal||Chapmanville|WV
-n356559919|Austin Chapel|37.0948|-82.0512|||Honaker|VA
+n356538043|Truthway Assembly of God Church|37.9469|-82.0163|pentecostal|2832 Thunder Rd|Chapmanville|WV|25508|(304) 855-9267|http://www.ag.org
+n356559919|Austin Chapel|37.0948|-82.0512|methodist|3957 Old Grissom Crk Rd|Honaker|VA|24260
 n356560023|Bear Branch Church|37.2115|-82.1882|||Grundy|VA
-n356560127|Bethany Church|37.0421|-82.0258|||Honaker|VA
+n356560127|Bethany Church|37.0421|-82.0258|baptist|7523 Finney Rd|Honaker|VA|24260|(276) 873-6900|https://www.bethanybaptistchurch.com
 n356560135|Bethany Church|37.4048|-82.1110|||Big Rock|VA
-n356560298|Big Fox Church|37.1677|-82.1328|||Grundy|VA
+n356560298|Big Fox Church|37.1677|-82.1328||1261 Baldwin Rd|Grundy|VA|24656
 n356560309|Big Pawpaw Church|37.1662|-82.2049|||Haysi|VA
 n356560424|Breeding Chapel|37.1321|-82.1151|||Grundy|VA
 n356560636|Caney Fork Church|37.0315|-82.4010|||Coeburn|VA
 n356560637|Caney Fork Church|37.0873|-82.3843|||Clintwood|VA
 n356560908|Clinchview Church|37.0373|-82.1090|||Lebanon|VA
-n356561021|Corinth Church|37.0796|-82.0701|||Honaker|VA
-n356561046|Counts Chapel|37.1196|-82.3399|||Clinchco|VA
+n356561021|Corinth Church|37.0796|-82.0701|baptist|8459 Helen Henderson Hwy|Honaker|VA|24646
+n356561046|Counts Chapel|37.1196|-82.3399||1058 Nealy Rdg|Clinchco|VA|24226
 n356561206|Delphia Church|37.0082|-82.2526|||Dante|VA
 n356561214|Deskins Church|37.1668|-82.0690|||Oakwood|VA
-n356561312|Dyers Chapel|37.0891|-82.3591|||Clintwood|VA
+n356561312|Dyers Chapel|37.0891|-82.3591|||Clintwood|VA||(276) 835-1455
 n356561380|Elk Creek Church|37.4676|-82.0326|||Grundy|VA
 n356561691|Fletcher's Ridge Old Regular Baptist Church|37.1360|-82.0461|baptist||Oakwood|VA
 n356561783|Fremont Church|37.1151|-82.3844|||Clintwood|VA
@@ -91,12 +91,12 @@ n356562503|Hurricane Church|37.1076|-82.0967|||Grundy|VA
 n356562505|Hurricane Fork Church|37.0093|-82.1526|||Cleveland|VA
 n356562522|Independence Church|37.0065|-82.0718|||Lebanon|VA
 n356562629|Jerusalem Church|37.1882|-82.0029|||Oakwood|VA
-n356562860|Lebanon Church|37.0875|-82.4456|||Clintwood|VA
+n356562860|Lebanon Church|37.0875|-82.4456|baptist|113 Barefoot Holw|Clintwood|VA|24228
 n356562980|Little Martha Church|37.1926|-82.1260|||Vansant|VA
 n356563023|Lockhart Chapel|37.0250|-82.0193|||Honaker|VA
 n356563050|Long Fork Church|37.1082|-82.4929|||Clintwood|VA
 n356563074|Looney Creek Church|37.3154|-82.1385|||Grundy|VA
-n356563175|Maple Grove Baptist Church|37.0122|-82.4074|baptist||Coeburn|VA
+n356563175|Maple Grove Baptist Church|37.0122|-82.4074|baptist|6478 Doctor Ralph Stanley Hwy|Coeburn|VA|24230|(276) 395-6945|http://www.maplegrove.church/
 n356563202|Martin Chapel|37.0407|-82.3146|||Dante|VA
 n356563252|McCown Church|37.0151|-82.2560|||Dante|VA
 n356563331|Middle Branch Church|37.0776|-82.2949|||Clintwood|VA
@@ -107,7 +107,7 @@ n356563837|Mountain View Church|37.0584|-82.0618|||Honaker|VA
 n356564310|Open Fork Church|37.0515|-82.3590|||Clintwood|VA
 n356564524|Pilgrims Home Church|37.2253|-82.1967|||Grundy|VA
 n356564546|Pine Grove Church|37.0250|-82.4591|||Coeburn|VA
-n356564604|Pippin Chapel|37.0079|-82.4713|||Coeburn|VA
+n356564604|Pippin Chapel|37.0079|-82.4713||7004 DC Caney Ridge Rd|Coeburn|VA|24230
 n356564728|Poplar Creek Church|37.2696|-82.1465|||Grundy|VA
 n356564874|Rachel Chapel|37.0808|-82.4525|||Clintwood|VA
 n356564928|Ratcliff Chapel|37.1415|-82.1085|||Grundy|VA
@@ -116,55 +116,55 @@ n356565598|Saint Stephens Church|37.0693|-82.3465|||Clintwood|VA
 n356565831|Yates Chapel|37.0965|-82.4368|||Clintwood|VA
 n356566418|Sweet Home Church|37.0759|-82.4543|||Clintwood|VA
 n356570122|Philadelphia Chapel|37.1871|-82.5029|||Clintwood|VA
-n356570126|Calvary Church|37.1354|-82.5238|||Clintwood|VA
+n356570126|Calvary Church|37.1354|-82.5238|baptist|1440 Dickenson Hwy|Clintwood|VA|24228|(276) 926-4988
 n356570152|Addison Chapel|37.0126|-82.5352|||Wise|VA
-n356570521|Big Ridge Presbyterian Church|37.2107|-82.3324|presbyterian||Haysi|VA
+n356570521|Big Ridge Presbyterian Church|37.2107|-82.3324|presbyterian||Haysi|VA|24256|(276) 835-8821
 n356570864|Cane Patch Church|37.0990|-82.6790|||Pound|VA
 n356571100|Clintwood Bible Church|37.1432|-82.4843|nondenom||Clintwood|VA
 n356571214|Counts Church|37.1468|-82.2818|||Haysi|VA
-n356571300|Cumberland Church|37.2237|-82.4246|||Clintwood|VA
+n356571300|Cumberland Church|37.2237|-82.4246|mennonite|4188 Skeetrock Rd|Clintwood|VA|24228|(276) 926-8810|http://www.brethren.org
 n356571609|Fairview Church|37.1098|-82.5838|||Pound|VA
 n356571681|Firbie Chapel|37.0932|-82.5595|||Pound|VA
-n356571689|Flat Gap Church|37.0895|-82.6907|||Whitesburg|VA
+n356571689|Flat Gap Church|37.0895|-82.6907|baptist|5742 N Fork Rd|Whitesburg|VA|24279|(276) 796-6000
 n356571753|Francis Pine Chapel|37.1392|-82.5742|||Pound|VA
 n356571966|Grassy Church|37.2973|-82.2815|||Elkhorn City|VA
-n356572127|Hamilton Chapel|37.1295|-82.5740|||Pound|VA
+n356572127|Hamilton Chapel|37.1295|-82.5740||Clintwood Hwy|Pound|VA|||https://www.mapquest.com/.../business-pound/hamilton-chapel-357698981
 n356572154|Harmony Chapel|37.1031|-82.5964|||Pound|VA
-n356572313|Hill Ridge Church|37.1340|-82.4118|||Clintwood|VA
+n356572313|Hill Ridge Church|37.1340|-82.4118|baptist|1480 Hill Ridge|Clintwood|VA|24228
 n356572546|Independent Bible Church|37.0901|-82.6352|nondenom||Pound|VA
 n356572903|Lick Creek Church|37.1279|-82.3115|||Clinchco|VA
 n356572990|Little Zion Church|37.1666|-82.5254|||Clintwood|VA
-n356573004|Lone Pine Chapel|37.1426|-82.6204|||Pound|VA
+n356573004|Lone Pine Chapel|37.1426|-82.6204||7932 South Mountain Rd|Pound|VA|24279
 n356573129|Marthas Chapel|37.0807|-82.6588|||Pound|VA
-n356573285|Mill Creek Church|37.1568|-82.3290|||Clinchco|VA
+n356573285|Mill Creek Church|37.1568|-82.3290||1756 Mill St|Clinchco|VA|24226
 n356573850|Old Regular Church|37.0465|-82.5832|||Wise|VA
-n356574155|Pound River Church|37.2073|-82.3899|||Clintwood|VA
-n356574211|Pyles Memorial Church|37.0973|-82.5779|||Pound|VA
+n356574155|Pound River Church|37.2073|-82.3899||6061 The Lake Rd|Clintwood|VA|24228|(276) 926-4521|http://www.poundriverchurch.com/
+n356574211|Pyles Memorial Church|37.0973|-82.5779|baptist|10341 Right Fork Rd|Pound|VA|24279
 n356574403|Rose Hill Church|37.1473|-82.3918|||Clinchco|VA
 n356574570|Sand Lick Church|37.1809|-82.2740|||Haysi|VA
 n356574773|Shumac Grove Church|37.2137|-82.2510|baptist|Dickenson Highway|Haysi|VA|24256
 n356574803|Skeen Union Church|37.0279|-82.5571|||Wise|VA
-n356574805|Skeetrock Church|37.2109|-82.4132|||Clintwood|VA
+n356574805|Skeetrock Church|37.2109|-82.4132|nondenom|174 Omega Ln|Clintwood|VA|24228|(276) 926-5582
 n356574868|Solid Rock Church|37.1754|-82.4232|||Clintwood|VA
 n356574901|Splashdam Church|37.2123|-82.2974|||Haysi|VA
 n356575346|Union Church|37.1671|-82.3613|||Clinchco|VA
 n356575655|Willis Chapel|37.1908|-82.3014|||Haysi|VA
 n356575817|Hubbard Chapel|37.0526|-82.5649|||Wise|VA
-n356584737|Mount Olive Baptist Church|37.2202|-82.3349|baptist||Haysi|VA
+n356584737|Mount Olive Baptist Church|37.2202|-82.3349|baptist|216 Mount Olive Ln|Haysi|VA|24256|(276) 395-4406
 n356584746|Osborne Gap Church of Christ|37.1875|-82.5289|churchofchrist||Clintwood|VA
 n358579686|Alliance Church|37.1995|-82.5904|||Jenkins|KY
-n358580082|Apple Orchard Church of Regular Baptist|37.6720|-82.4955|baptist||Pikeville|KY
-n358580476|Baker Branch Church|37.8593|-82.7588|||Paintsville|KY
-n358580760|Barnetts United Baptist Church|37.8326|-82.8729|baptist||Paintsville|KY
+n358580082|Apple Orchard Church of Regular Baptist|37.6720|-82.4955|baptist|10770 Brushy Rd|Pikeville|KY|41501|(606) 631-6062
+n358580476|Baker Branch Church|37.8593|-82.7588|baptist|187 Baker Branch Rd|Paintsville|KY|41263|(606) 789-0032
+n358580760|Barnetts United Baptist Church|37.8326|-82.8729|baptist|3123 KY-40|Paintsville|KY|41256|(606) 297-2661
 n358580876|Beachwald Church|37.7629|-82.8652|||Paintsville|KY
 n358580960|Beaver Creek Church|37.3248|-82.3263|||Elkhorn City|KY
 n358581247|Bells Chapel|37.9720|-82.6663|||Louisa|KY
 n358581577|Bethel Church|37.1804|-82.6196|||Jenkins|KY
 n358581612|Bethel Church|37.7393|-82.9154|||Paintsville|KY
-n358581872|Big Cowan Church|37.0679|-82.8574|||Whitesburg|KY
+n358581872|Big Cowan Church|37.0679|-82.8574|baptist|81 Sturgill Branch|Whitesburg|KY|41858
 n358582428|Blue Spring Church|37.5651|-82.1901|||Matewan|KY
-n358582576|Borders Chapel United Methodist Church|37.9254|-82.6685|methodist||Paintsville|KY
-n358583230|Buckfield Church|37.4040|-82.5190|||Pikeville|KY
+n358582576|Borders Chapel United Methodist Church|37.9254|-82.6685|methodist|6612 State Hwy 581|Paintsville|KY|41264
+n358583230|Buckfield Church|37.4040|-82.5190|baptist|48 Buckfield Rd|Pikeville|KY|41501|(606) 639-8756
 n358583304|Bull Creek Church|37.6307|-82.7504|||Dwale|KY
 n358583677|Camp Branch Chapel|37.1951|-82.8285|||Whitesburg|KY
 n358583820|Caney Creek Old Regular Baptist Church|37.3545|-82.5538|baptist||Pikeville|KY
@@ -173,9 +173,9 @@ n358583857|Cannons Chapel|37.8815|-82.8777|||Paintsville|KY
 n358583886|Card Creek Church|37.3571|-82.2643|||Elkhorn City|KY
 n358584299|Cedar Bottom Church|37.4943|-82.3626|||Pikeville|KY
 n358584864|Chestnut Grove Church|37.6709|-82.9143|||Prestonsburg|KY
-n358584870|Chestnut Grove Church|37.9201|-82.7265|||Paintsville|KY
+n358584870|Chestnut Grove Church|37.9201|-82.7265|baptist|327 August Cir|Paintsville|KY|41232|(606) 297-6200
 n358584945|Chloe Creek Church|37.4523|-82.4763|||Pikeville|KY
-n358585190|Tom Moore Memorial Baptist Church|37.7032|-82.7713|baptist||Prestonsburg|KY
+n358585190|Tom Moore Memorial Baptist Church|37.7032|-82.7713|baptist|1454 Stephens Branch Rd|Prestonsburg|KY|41653|(606) 889-0580
 n358585624|Concord Church|37.8143|-82.7765|||Paintsville|KY
 n358585629|Concord Baptist Church|37.9817|-82.4801|baptist||Louisa|KY
 n358586628|Davella Church of Christ|37.7957|-82.5713|churchofchrist||Inez|KY
@@ -186,7 +186,7 @@ n358587544|Earley Church|37.7840|-82.4482|||Kermit|KY
 n358587795|Elizabeth Church|37.1926|-82.7415|||Fleming-Neon|KY
 n358587836|Elkhorn Church|37.2073|-82.5665|||Jenkins|KY
 n358587840|Elkhorn Church|37.2204|-82.5635|||Jenkins|KY
-n358588056|Endicott Church|37.6584|-82.6308|||Prestonsburg|KY
+n358588056|Endicott Church|37.6584|-82.6308|baptist|1384 Cr-3385|Prestonsburg|KY|41653|(606) 471-8500
 n358588098|Enterprise Church|37.9134|-82.8496|||Paintsville|KY
 n358588108|Enterprize Church|37.3357|-82.6343|||Pikeville|KY
 n358589092|Four Square Church|37.0165|-82.9671|||Cumberland|KY
@@ -195,17 +195,17 @@ n358589461|Friendship Church|37.9343|-82.5038|||Inez|KY
 n358589494|Frozen Creek Church|37.5033|-82.4530|||Pikeville|KY
 n358589783|Georges Creek United Baptist Church|37.9134|-82.7402|baptist||Paintsville|KY
 n358590222|Gospel Light Church|37.8512|-82.4393|||Warfield|KY
-n358590762|Grethel Church|37.4698|-82.6338|||Pikeville|KY
+n358590762|Grethel Church|37.4698|-82.6338|baptist|2181 State Hwy 3379|Pikeville|KY|41631|(606) 587-2043
 n358592747|Hollybush Church|37.3476|-82.8552|||Pippa Passes|KY
 n358593036|Horn Chapel|37.7087|-82.7702|||Prestonsburg|KY
 n358593424|Hylton Church|37.2296|-82.5215|||Clintwood|KY
 n358593508|Indian Bottom Church|37.1432|-82.9641|||Blackey|KY
 n358593693|Island Creek Church|37.4418|-82.5424|||Pikeville|KY
-n358594462|Joppa Church|37.3523|-82.6957|||Wheelwright|KY
+n358594462|Joppa Church|37.3523|-82.6957||22815 KY-122|Wheelwright|KY|41650||http://www.parkvillebaptist.org
 n358594799|Kettlecamp Church|37.2779|-82.3851|||Elkhorn City|KY
 n358595646|Left Beaver Church|37.5507|-82.7502|||Martin|KY
 n358595961|Lick Fork Church|37.7580|-82.8185|||Paintsville|KY
-n358596162|Little Colly Church|37.1826|-82.8568|||Whitesburg|KY
+n358596162|Little Colly Church|37.1826|-82.8568|baptist|2042 State Hwy 1148|Whitesburg|KY|41858
 n358596181|Little Dove Church|37.4818|-82.4300|||Pikeville|KY
 n358596185|Little Dove Church|37.5098|-82.6874|||Pikeville|KY
 n358596189|Little Ethel Church|37.9776|-82.6377|||Louisa|KY
@@ -219,16 +219,16 @@ n358596514|Locust Grove United Baptist Church|37.8787|-82.7938|baptist||Paintsvi
 n358596603|Lonesome Dove Church|37.5915|-82.3354|||Williamson|KY
 n358596639|Long Fork Church|37.7334|-82.9249|||Paintsville|KY
 n358596811|Low Gap United Baptist Church|37.8606|-82.9443|baptist||Paintsville|KY
-n358597403|Marshall Branch Church|37.2065|-82.5824|||Jenkins|KY
+n358597403|Marshall Branch Church|37.2065|-82.5824||400 Marshall Br|Jenkins|KY|41537|(606) 832-2651
 n358597532|Mary Elizabeth Church|37.6884|-82.3765|||Williamson|KY
 n358597550|Marys United Baptist Church|37.9706|-82.7229|baptist||Blaine|KY
-n358598174|Meade Branch Church|37.9982|-82.6618|||Louisa|KY
-n358598214|Meathouse Fork Church|37.5309|-82.3557|||Pikeville|KY
+n358598174|Meade Branch Church|37.9982|-82.6618|baptist|9 Vanhoose Ln Hollow|Louisa|KY|41230|(606) 340-7581|https://www.tiktok.com/@meadesbranchfwb
+n358598214|Meathouse Fork Church|37.5309|-82.3557|baptist|810 Meathouse Rd|Pikeville|KY|41539|(606) 631-1910
 n358599057|Mothers Home Church|37.4870|-82.6174|||Pikeville|KY
 n358599124|Mount Carmel Church|37.5945|-82.2738|||Williamson|KY
 n358600011|Mud Creek Church|37.5190|-82.6510|||Betsy Layne|KY
 n358600600|New Life Church|37.5915|-82.7015|||Allen|KY
-n358601389|Octavia Church|37.5559|-82.2824|||Williamson|KY
+n358601389|Octavia Church|37.5559|-82.2824|baptist|1167 Pinsonfork Rd|Williamson|KY|41567|(606) 353-0783
 n358601447|Old Bethel Church|37.9209|-82.8907|||Paintsville|KY
 n358601518|Old Friendship Church|37.8287|-82.7449|||Paintsville|KY
 n358601608|Old Pond Church|37.6273|-82.2638|||Williamson|KY
@@ -239,19 +239,19 @@ n358602730|Phillip Cove Church|37.8540|-82.6532|||Paintsville|KY
 n358602859|Pilgrim Church|37.3554|-82.7004|||Wheelwright|KY
 n358602877|Pilgrim Rest Church|37.4195|-82.7485|||McDowell|KY
 n358602884|Pilgrim Rest Church|37.6112|-82.4465|||Pikeville|KY
-n358602888|Pilgrims House Church|37.6229|-82.4165|||Pikeville|KY
+n358602888|Pilgrims House Church|37.6229|-82.4165||3591 Brushy Rd|Pikeville|KY|41571
 n358602891|Pilgrims Rest Church|37.2690|-82.6113|||Pikeville|KY
-n358603748|Point Pleasant Church|37.9607|-82.9285|||Blaine|KY
+n358603748|Point Pleasant Church|37.9607|-82.9285|baptist|Barn Rock Farm|Blaine|KY|41219
 n358604118|Powell Creek Church|37.4034|-82.4071|||Pikeville|KY
 n358604253|Primitive Church|37.4768|-82.4282|||Pikeville|KY
 n358604309|Providence Baptist Church|37.3568|-82.7874|baptist||Wheelwright|KY
 n358604356|Pruitt Memorial Church|37.6851|-82.8154|||Prestonsburg|KY
-n358604663|Rebecca Church|37.3801|-82.4340|||Pikeville|KY
-n358604948|Richardson Chapel|37.9406|-82.6285|||Inez|KY
+n358604663|Rebecca Church|37.3801|-82.4340||8511 Millard Hwy|Pikeville|KY|41501
+n358604948|Richardson Chapel|37.9406|-82.6285||31 KY-2033|Inez|KY|41230|(606) 673-4135
 n358605318|Rockhouse Church|37.2315|-82.7943|||Whitesburg|KY
-n358605321|Rockhouse Church|37.8164|-82.8475|||Paintsville|KY
+n358605321|Rockhouse Church|37.8164|-82.8475||75 State Hwy 2039|Paintsville|KY|41222|(606) 297-8417|http://rockhousecenterforthearts.org/
 n358606610|Salem Church|37.5395|-82.6429|||Betsy Layne|KY
-n358606614|Salem Church|37.5629|-82.4660|||Pikeville|KY
+n358606614|Salem Church|37.5629|-82.4660|methodist|111 Taylor Hl|Pikeville|KY|41501|(606) 631-9580|http://www.SalemUnitedMC.org
 n358606699|Saltlick Church|37.4712|-82.9071|||Wayland|KY
 n358606729|Salyers Church|37.6826|-82.9307|||Prestonsburg|KY
 n358606740|Samaria Church|37.4118|-82.6499|||Pikeville|KY
@@ -261,22 +261,22 @@ n358608109|Snivley Chapel|37.6170|-82.5485|||Pikeville|KY
 n358608296|Spurlock Creek Church|37.5040|-82.7171|||McDowell|KY
 n358608309|Stafford Fork Church|37.8601|-82.6202|||Inez|KY
 n358608419|Stonecoal Church|37.4743|-82.8324|||Wayland|KY
-n358608495|Sugar Grove United Baptist Church|37.9339|-82.8317|baptist||Paintsville|KY
-n358608524|Sulphur Spring Church|37.8676|-82.6010|||Inez|KY
+n358608495|Sugar Grove United Baptist Church|37.9339|-82.8317|baptist|7729 KY Route 201|Paintsville|KY|41255|(606) 265-7729
+n358608524|Sulphur Spring Church|37.8676|-82.6010||4236 Tomahawk Rd|Inez|KY|41262
 n358608568|Swampton Church|37.6432|-82.9999|||Prestonsburg|KY
 n358608683|Taylor Church|37.5890|-82.2690|||Williamson|KY
-n358608750|The Bible Fellowship Church|37.6579|-82.7715|nondenom||Prestonsburg|KY
+n358608750|The Bible Fellowship Church|37.6579|-82.7715|nondenom|1626 Town Bridge|Prestonsburg|KY|41653
 n358608760|The Mary Church|37.8784|-82.5888|||Inez|KY
 n358608762|Thealka Church|37.8256|-82.7947|||Paintsville|KY
 n358608862|Tolson Branch Church|37.1156|-82.9531|||Blackey|KY
 n358608869|Toms Creek United Baptist Church|37.8443|-82.7632|baptist||Paintsville|KY
 n358608986|Turkey Creek Church|37.9056|-82.4935|||Inez|KY
-n358609088|Old Union Regular Baptist Church of Jesus Christ|37.8267|-82.8401|baptist||Paintsville|KY
+n358609088|Old Union Regular Baptist Church of Jesus Christ|37.8267|-82.8401|baptist|871 KY-40|Paintsville|KY|41256
 n358609257|Varney Branch Church|37.5137|-82.3524|||Pikeville|KY
 n358609351|Waldo Wayside Church|37.5637|-82.9971|||Prestonsburg|KY
 n358609932|Wolf Creek Church of the Brethren|37.7273|-82.4426|mennonite||Williamson|KY
 n358610131|Zion Church|37.4451|-82.6546|||Pikeville|KY
-n358610315|Zion Deliverance Church|37.4445|-82.8046|pentecostal||Wayland|KY
+n358610315|Zion Deliverance Church|37.4445|-82.8046|pentecostal|31 River St|Wayland|KY|41666|(606) 358-2464
 n358610316|Wayland United Methodist Church|37.4479|-82.8068|methodist||Wayland|KY
 n358610318|Topmost Baptist Church|37.3864|-82.7872|baptist||Wayland|KY
 n358610320|Steel Creek Regular Baptist Church|37.4382|-82.7796|baptist||Wayland|KY
@@ -288,8 +288,8 @@ n358610345|Old Carr Church|37.2379|-82.9213|||Whitesburg|KY
 n358610346|Little Home Church|37.2104|-82.9352|||Blackey|KY
 n358610348|Letcher Independence Church|37.1698|-82.9296|||Blackey|KY
 n358610349|James Memorial Church|37.1668|-82.9971|||Blackey|KY
-n358610350|Dixon Memorial Church|37.1595|-82.9341|||Blackey|KY
-n358610352|Cody Bible Church|37.2151|-82.9379|nondenom||Blackey|KY
+n358610350|Dixon Memorial Church|37.1595|-82.9341|||Blackey|KY|41826
+n358610352|Cody Bible Church|37.2151|-82.9379|nondenom|22 Pelfrey Ln|Blackey|KY|41847|(606) 642-3009|http://www.churchfinder.com/churches/ky/redfox/cody-bible-church
 n358610354|Blair Branch Church|37.1733|-82.9185|||Blackey|KY
 n358610355|Bennett Adams Church|37.1287|-82.9146|||Whitesburg|KY
 n358610361|Elliott Chapel|37.3962|-82.6540|||Pikeville|KY
@@ -300,45 +300,45 @@ n358610367|Church of God of Prophecy|37.3868|-82.7277|pentecostal||Wheelwright|K
 n358610369|Clear Creek Church|37.3882|-82.7288|||Wheelwright|KY
 n358610370|Pine Grove Baptist Church|37.3932|-82.7360|baptist||Wheelwright|KY
 n358610372|Church of Christ at Galveston|37.4351|-82.6257|churchofchrist||Pikeville|KY
-n358610373|The Little Rachel Church of Jesus Christ of Old Regular Baptist|37.4379|-82.6288|baptist||Pikeville|KY
+n358610373|The Little Rachel Church of Jesus Christ of Old Regular Baptist|37.4379|-82.6288|baptist|4724 Branhams|Pikeville|KY|41635
 n358610374|Zion Church of Old Regular Baptist|37.4509|-82.6782|baptist||McDowell|KY
-n358610377|Little Rosa Church of Old Regular Baptist|37.4509|-82.7268|baptist||McDowell|KY
-n358610378|First Baptist Church|37.4549|-82.7396|baptist||McDowell|KY
-n358610381|Drift Presbyterian Church|37.4807|-82.7471|presbyterian||McDowell|KY
-n358610382|Valley View Mennonite Church|37.3882|-82.9441|mennonite||Hindman|KY
-n358610385|Rockford United Christian Baptist Church|37.4623|-82.8904|baptist||Wayland|KY
+n358610377|Little Rosa Church of Old Regular Baptist|37.4509|-82.7268|baptist|899 KY Route 680|McDowell|KY|41647|(606) 377-6446|http://www.oldregularbaptist.com
+n358610378|First Baptist Church|37.4549|-82.7396|baptist|61 KY-680|McDowell|KY|41647|(606) 377-6168|http://www.mcdowellfirst.org/
+n358610381|Drift Presbyterian Church|37.4807|-82.7471|presbyterian|29 Burton Collins Dr|McDowell|KY|41619
+n358610382|Valley View Mennonite Church|37.3882|-82.9441|mennonite|3607 Possum Trot Rd|Hindman|KY|41831|(606) 438-5391|https://www.pilgrimministry.org/congregations/map
+n358610385|Rockford United Christian Baptist Church|37.4623|-82.8904|baptist|1409 Rock Fork Rd|Wayland|KY|41630|(606) 946-2855
 n358610386|Saltlick Pentecostal Church|37.4715|-82.8993|pentecostal||Wayland|KY
 n358610389|Saltlick United Baptist Church|37.4707|-82.9068|baptist||Wayland|KY
-n358610390|Mousie Baptist Church|37.4190|-82.8771|baptist||Wayland|KY
+n358610390|Mousie Baptist Church|37.4190|-82.8771|baptist|9914 KY-550|Wayland|KY|41839|(606) 946-2702|https://www.bizapedia.com/ky/first-baptist-church-of-mousie-inc.html
 n358610391|Balls Fork Old Regular Baptist Church|37.3870|-82.9443|baptist||Hindman|KY
 n358610405|Rebecca Old Regular Baptist Church|37.2959|-82.7649|baptist||Wheelwright|KY
-n358610412|Moores Chapel|37.2023|-82.6796|||Fleming-Neon|KY
-n358610413|Millstone Baptist Church|37.1873|-82.7432|baptist||Fleming-Neon|KY
+n358610412|Moores Chapel|37.2023|-82.6796|baptist|2236 Highway 343|Fleming-Neon|KY|41835|(606) 832-2337
+n358610413|Millstone Baptist Church|37.1873|-82.7432|baptist|848 State Hwy 803|Fleming-Neon|KY|41838|(606) 855-4840|https://www.yellowpages.com/.../millstone-missionary-baptist-church-12308735
 n358610414|Holy Angels Catholic Church|37.2032|-82.6796|catholic||Fleming-Neon|KY
 n358610432|Voice of Victory Revival Church|37.3707|-82.5832|||Pikeville|KY
 n358610433|Union Church|37.3151|-82.5840|||Pikeville|KY
 n358610434|Gospel Chapel|37.2696|-82.6088|||Pikeville|KY
 n358610437|Bethlehem Church|37.3573|-82.5582|||Pikeville|KY
-n358610438|Bethel Freewill Baptist Church|37.3240|-82.5852|baptist||Pikeville|KY
-n358610441|Hylton Church|37.2393|-82.5113|||Clintwood|KY
+n358610438|Bethel Freewill Baptist Church|37.3240|-82.5852|baptist|14 Edger Osborne Rd|Pikeville|KY|41572|(606) 639-0007|http://bethelfreewillbaptistchurch.placeweb.site
+n358610441|Hylton Church|37.2393|-82.5113|baptist|12080 Elkhorn Crk|Clintwood|KY|41512|(606) 639-9563|https://hylton-freewill-baptist-church.hub.biz/
 n358610442|Little Trimble Church|37.2468|-82.5004|||Clintwood|KY
 n358610447|Upper Toler Creek Church|37.4632|-82.6085|||Pikeville|KY
-n358610449|Toler Creek Church|37.4762|-82.6118|||Pikeville|KY
+n358610449|Toler Creek Church|37.4762|-82.6118|baptist|4423 Toler Crk|Pikeville|KY|41635|(606) 478-3707|https://tolercreekfwbc.webs.com/locateus.htm
 n358610450|Little Creek Church|37.3882|-82.5152|||Pikeville|KY
-n358610453|Energyville Church|37.3787|-82.5407|||Pikeville|KY
-n358610454|Aldersgate Church|37.3921|-82.5625|||Pikeville|KY
-n358610455|First Christian Church|37.4776|-82.5063|disciples||Pikeville|KY
+n358610453|Energyville Church|37.3787|-82.5407|baptist|100 Nursing Home Ln|Pikeville|KY|41501|(606) 639-8987
+n358610454|Aldersgate Church|37.3921|-82.5625|methodist|6765 Robinson Creek Rd|Pikeville|KY|41560|(606) 639-6012|http://www.aldersgatede.org
+n358610455|First Christian Church|37.4776|-82.5063|disciples|313 Chloe Rd|Pikeville|KY|41501|(606) 437-4527|https://fccpikeville.org/
 n358610457|Island Creek Church|37.4491|-82.5839|||Pikeville|KY
 n358610458|Church of Prophecy|37.4337|-82.5113|||Pikeville|KY
 n358610481|Reynolds Fork Church|37.3020|-82.9213|||Pippa Passes|KY
 n358610482|Mount Zion Church|37.3037|-82.9754|||Hindman|KY
-n358610483|Ivy Point Old Regular Baptist Church|37.3593|-82.9263|baptist||Pippa Passes|KY
-n358610485|Happy Home Church|37.2662|-82.9963|||Hindman|KY
+n358610483|Ivy Point Old Regular Baptist Church|37.3593|-82.9263|baptist|4146 KY-550|Pippa Passes|KY|41839
+n358610485|Happy Home Church|37.2662|-82.9963||5289 Big Branch Rd|Hindman|KY|41773
 n358610528|Ball Branch Old Regular Baptist Church|37.4162|-82.8782|baptist||Wayland|KY
 n358610592|Sookeys Creek Church|37.4051|-82.5349|||Pikeville|KY
 n358610744|Little Minnie Church|37.5290|-82.5796|||Coal Run Village|KY
 n358610745|Freedom Church|37.6026|-82.5157|||Pikeville|KY
-n358610746|Mayflower Church|37.5943|-82.5338|||Pikeville|KY
+n358610746|Mayflower Church|37.5943|-82.5338|baptist|6476 Caney Creek Rd|Pikeville|KY|41501|(606) 432-6087
 n358610748|Mare Creek Church|37.5682|-82.6154|||Betsy Layne|KY
 n358610749|Liberty Hope Church|37.5459|-82.5599|||Pikeville|KY
 n358610751|Victory Church|37.5354|-82.5943|||Pikeville|KY
@@ -346,7 +346,7 @@ n358610752|Cynthiann Church|37.5179|-82.5990|||Pikeville|KY
 n358610755|Laura Church|37.5004|-82.5885|||Pikeville|KY
 n358610756|Stonecoal Church|37.5303|-82.5384|||Pikeville|KY
 n358610758|Burning Springs Church|37.5187|-82.4724|||Pikeville|KY
-n358610760|Zebulon Church|37.5471|-82.4610||6088 Zebulon Highway|Pikeville|KY|41501||http://www.henrytmahan.com/zebulongrace.htm
+n358610760|Zebulon Church|37.5471|-82.4610|baptist|6088 Zebulon Highway|Pikeville|KY|41501|(606) 631-9053|http://www.henrytmahan.com/zebulongrace.htm
 n358610762|Maranatha Church|37.5548|-82.4532|||Pikeville|KY
 n358610765|Freeborn Church|37.5600|-82.1470|||Matewan|KY
 n358610766|Faith Church|37.6120|-82.1701|||Matewan|WV
@@ -357,46 +357,46 @@ n358610773|Little Hope Church|37.5543|-82.2482|||Williamson|KY
 n358610776|Heenon Church|37.6639|-82.4814|||Pikeville|KY
 n358610779|Rockhouse Church|37.6582|-82.3918|||Williamson|KY
 n358610780|Mount Zion Church|37.6382|-82.3799|||Williamson|KY
-n358610781|Piso Church|37.6440|-82.4660|||Pikeville|KY
+n358610781|Piso Church|37.6440|-82.4660|baptist|1875 Right Fork of Brushy Rd|Pikeville|KY|41571|(606) 631-1599
 n358610785|Buffalo United Baptist Church|37.7950|-82.7497|baptist||Van Lear|KY
 n358610791|Little Friendship Church|37.8267|-82.6904|||Paintsville|KY
 n358610795|Riches of Jesus Independent Baptist Church|37.8587|-82.6813|baptist||Paintsville|KY
-n358610797|Wells Chapel|37.8312|-82.6975|||Paintsville|KY
+n358610797|Wells Chapel|37.8312|-82.6975||10061 KY-40|Paintsville|KY|41204
 n358610798|Little Rachael United Baptist Church|37.5829|-82.9618|baptist||Prestonsburg|KY
 n358610801|Brushy Fork Church|37.5645|-82.9166|||Prestonsburg|KY
 n358610802|Little Rachel Church|37.5618|-82.9963|||Prestonsburg|KY
 n358610805|The Father House Church|37.6757|-82.7982|||Prestonsburg|KY
-n358610807|Town Branch Church|37.6576|-82.7713|||Prestonsburg|KY
+n358610807|Town Branch Church|37.6576|-82.7713||1457 Town Br|Prestonsburg|KY|41653|(606) 872-0832|http://www.yellowpages.com/prestonsburg-ky/mip/town-branch-church-10050531
 n358610809|Tomahawk Freewill Baptist Church|37.8715|-82.5902|baptist||Inez|KY
-n358610811|Davisport Freewill Baptist Church|37.8384|-82.6035|baptist||Inez|KY
+n358610811|Davisport Freewill Baptist Church|37.8384|-82.6035|baptist|2462 Rockhouse Rd|Inez|KY|41262|(606) 534-3046
 n358610812|Trace Fork United Baptist Church|37.8329|-82.6152|baptist||Inez|KY
-n358610823|Liberty Church|37.7759|-82.8546|||Paintsville|KY
+n358610823|Liberty Church|37.7759|-82.8546|baptist|3567 State Hwy 825|Paintsville|KY|41222|(606) 297-6641|http://www.libertybcdenver.org/
 n358610825|Highland Church|37.7884|-82.8049|||Paintsville|KY
 n358610830|Concord United Baptist Church|37.8190|-82.7649|baptist||Paintsville|KY
 n358610836|Staffordsville Church|37.8381|-82.8396|||Paintsville|KY
-n358610839|Ramey Branch Church|37.8743|-82.8741|||Paintsville|KY
+n358610839|Ramey Branch Church|37.8743|-82.8741||3399 KY-172|Paintsville|KY|41219|(606) 297-4499
 n358610840|Day Star Christian Center|37.8634|-82.7996|||Paintsville|KY
 n358610843|Tutor Key Church|37.8645|-82.7777|||Paintsville|KY
 n358610858|Corn Fork Church|37.6787|-82.7260|||Prestonsburg|KY
-n358610886|Christian Union Enterprise Baptist Church|37.9840|-82.9621|baptist||Blaine|KY
+n358610886|Christian Union Enterprise Baptist Church|37.9840|-82.9621|baptist|4540 KY Route 469 # 4682|Blaine|KY|41226|(606) 265-3222
 n358610887|Keaton Fork Church of Jesus Christ|37.9615|-82.9738|||Blaine|KY
 n358610889|Paint Valley Church|37.9451|-82.9949|||Paintsville|KY
 n358610890|Cold Springs Baptist Church|37.9068|-82.9304|baptist||Paintsville|KY
 n358610892|Old Cold Springs United Baptist Church|37.9043|-82.9282|baptist||Paintsville|KY
 n358610893|Peaceful Valley Independent Baptist Church|37.9143|-82.9185|baptist||Paintsville|KY
 n358610896|Church of Christ|37.8818|-82.8382|churchofchrist||Paintsville|KY
-n358610897|Church of Christ|37.8904|-82.8060|churchofchrist||Paintsville|KY
-n358610903|Richardson Missionary Baptist Church|37.9423|-82.6415|baptist||Inez|KY
-n358610904|Walnut Grove Freewill Baptist Church|37.9278|-82.7038|baptist||Paintsville|KY
-n358610906|Freewill Baptist Church|37.9745|-82.7093|baptist||Louisa|KY
+n358610897|Church of Christ|37.8904|-82.8060|churchofchrist|2245 Ky Route 1559|Paintsville|KY|41257|(606) 297-3645|http://www.stambaugh.church/
+n358610903|Richardson Missionary Baptist Church|37.9423|-82.6415|baptist|13007 State Hwy 1690|Inez|KY|41230|(606) 626-5109
+n358610904|Walnut Grove Freewill Baptist Church|37.9278|-82.7038|baptist|57 Walnut Grove Church Rd|Paintsville|KY|41232|(606) 673-4660|https://local.yahoo.com/info-15334141-walnut-grove-church-lowmansville
+n358610906|Freewill Baptist Church|37.9745|-82.7093|baptist|6764 KY-1760|Louisa|KY|41230|(606) 673-1413
 n358610910|New Hope Community Church|37.8954|-82.5521|nondenom||Inez|KY
 n358610911|Big Laurel Church|37.9854|-82.5435|||Louisa|KY
 n358610913|Favored Church|37.9993|-82.5852|||Louisa|KY
 n358610915|The Church of Jesus Christ Called Zion|37.9193|-82.5674|||Inez|KY
-n358610917|Vineyard Church|37.9231|-82.5390|nondenom||Inez|KY
+n358610917|Vineyard Church|37.9231|-82.5390|nondenom|57 Vineyard Vly|Inez|KY|41224|(606) 298-4780
 n358610918|Kirk Memorial Church|37.8787|-82.5307|||Inez|KY
-n358610919|Calf Creek Community Church|37.9181|-82.5015|nondenom||Inez|KY
-n358610925|Fairview Church|37.8070|-82.8882|||Paintsville|KY
+n358610919|Calf Creek Community Church|37.9181|-82.5015|nondenom||Inez|KY||(606) 298-2559
+n358610925|Fairview Church|37.8070|-82.8882|baptist|137 Green Valley Rd|Paintsville|KY|41256|(606) 297-1911|https://www.youtube.com/@FairviewFreeWillBaptistChu-b4k
 n358610926|Ballot Church|37.7929|-82.9182|||Paintsville|KY
 n358610928|Piegon Church|37.8306|-82.9752|||Paintsville|KY
 n358610929|Oil Springs Church|37.8295|-82.8874|||Paintsville|KY
@@ -404,7 +404,7 @@ n358610931|Oil Springs Church|37.8654|-82.9518|||Paintsville|KY
 n358610932|Old Little Paint Church|37.8406|-82.9441|||Paintsville|KY
 n358610933|State Road Fork Church|37.7915|-82.9993|||Salyersville|KY
 n358610940|Saint John Neumann Church|37.8743|-82.4113|||Warfield|WV
-n358610942|Trinity Church|37.8355|-82.4091|||Kermit|KY
+n358610942|Trinity Church|37.8355|-82.4091|baptist|877 River Front Rd|Kermit|KY|41231|(606) 395-6792
 n358610945|Faith Church|37.8226|-82.4074|||Kermit|KY
 n358610946|Union Church|37.7976|-82.4201|||Kermit|KY
 n358610948|Antioch Church|37.7593|-82.4601|||Kermit|KY
@@ -414,7 +414,7 @@ n358610952|Little Home United Baptist Church|37.7879|-82.3990|baptist||Kermit|KY
 n358610953|Cold Springs Church|37.5726|-82.8263|||Langley|KY
 n358610955|Bethel Church|37.5278|-82.8013|||Langley|KY
 n358610957|Stephens Branch Church|37.5548|-82.7871|||Langley|KY
-n358610965|Big Creek Church|37.6443|-82.3546|||Williamson|KY
+n358610965|Big Creek Church|37.6443|-82.3546|baptist|1983 N Big Creek Rd|Williamson|KY|41514|(606) 353-7261
 n358610967|Rogers Park Church|37.6712|-82.3107|||Williamson|KY
 n358611003|Middle Fork United Baptist Church|37.8270|-82.5632|baptist||Inez|KY
 n358611013|Franks Creek Church|37.9493|-82.8571|||Blaine|KY
@@ -425,14 +425,14 @@ n358611058|Mount Zion United Baptist Church|37.9440|-82.6310|baptist||Inez|KY
 n358611071|New Friendship Church|37.9537|-82.5354|||Inez|KY
 n358611075|Little Blaine United Baptist Church|37.9920|-82.7252|baptist||Blaine|KY
 n358611093|Benedict Church|37.6423|-82.6749|||Dwale|KY
-n358611108|Pleasant Home Church|37.6545|-82.7360|||Prestonsburg|KY
+n358611108|Pleasant Home Church|37.6545|-82.7360|baptist|71 Wrights Ln|Prestonsburg|KY|41653|(606) 874-9812|http://www.churchfinder.com/.../ky/prestonsburg/pleasant-home-baptist-church
 n358614186|Charity Chapel|37.8540|-82.5093|||Inez|KY
 n358616326|Burning Fork Community Church|37.7373|-82.8443|nondenom||Paintsville|KY
-n358616327|Mud Creek Baptist Church|37.6159|-82.8443|baptist||Prestonsburg|KY
+n358616327|Mud Creek Baptist Church|37.6159|-82.8443|baptist|3686 Ky Route 404|Prestonsburg|KY|41607|(606) 653-8523
 n358616331|Lake Front Church of God|37.7503|-82.1807|pentecostal||Delbarton|WV
 n358616333|Pentecostal Church of God|37.6983|-82.9562|pentecostal||Prestonsburg|KY
-n358616334|First Christian Church|37.6802|-82.7806|disciples||Prestonsburg|KY
-n358616335|Saint James Episcopal Church|37.6856|-82.8145|episcopal||Prestonsburg|KY
+n358616334|First Christian Church|37.6802|-82.7806|disciples||Prestonsburg|KY||(606) 886-8551|http://www.fcc-online.org
+n358616335|Saint James Episcopal Church|37.6856|-82.8145|episcopal||Prestonsburg|KY||(606) 886-8046|http://www.stjamesdiolex.org
 n358616351|Abbott United Baptist Church|37.6922|-82.8655|baptist||Prestonsburg|KY
 n358616436|Calvary Church|37.5036|-82.4474|||Pikeville|KY
 n358616453|Community Baptist Church|37.3536|-82.4225|baptist||Elkhorn City|KY
@@ -443,29 +443,29 @@ n358616560|Holly Bush Old Regular Baptist Church|37.3480|-82.8564|baptist||Pippa
 n358616570|Mount Olive Baptist Church|37.3489|-82.8972|baptist||Pippa Passes|KY
 n358616571|Mullins True Baptist Church|37.3254|-82.8165|baptist||Pippa Passes|KY
 n358616596|Holy Spirit Lutheran Church|37.5426|-82.5834|lutheran||Pikeville|KY
-n358616606|Immanuel Baptist Church|37.5381|-82.5827|baptist||Pikeville|KY
+n358616606|Immanuel Baptist Church|37.5381|-82.5827|baptist|5469 N Mayo Trail|Pikeville|KY|41501|(606) 437-7642|http://www.ibcpikeville.com/
 n358616906|Payne Gap Church|37.1537|-82.6706|||Jenkins|KY
 n358616921|Sandlick Church|37.1235|-82.8377|||Whitesburg|KY
 n358616939|Sergeant Church|37.1474|-82.7708|||Whitesburg|KY
 n358617001|Carbon Glow Church|37.1788|-82.9514|||Blackey|KY
 n358617022|Cram Creek Church|37.1198|-82.7660|||Whitesburg|KY
 n358617040|Doty Church|37.1790|-82.9333|||Blackey|KY
-n358617046|Eolia Church|37.0541|-82.7938|||Whitesburg|KY
+n358617046|Eolia Church|37.0541|-82.7938|baptist|1554 Highway 806|Whitesburg|KY|40826||http://paypal.me/ebcgiving
 n358617075|Louisia A Church|37.4344|-82.4175|||Pikeville|KY
 n358617107|Mikes Branch Church|37.5727|-82.4785|||Pikeville|KY
 n358617110|Mill Branch Regular Baptist Church|37.5895|-82.2686|baptist||Williamson|KY
-n358617126|Mouthcard Baptist Church|37.3849|-82.2565|baptist||Big Rock|KY
+n358617126|Mouthcard Baptist Church|37.3849|-82.2565|baptist|185 N Levisa Rd|Big Rock|KY|41548|(606) 835-2038|http://en.wikipedia.org/wiki/Mouthcard
 n358617200|Pine Grove Regular Baptist Church|37.3161|-82.4831|baptist||Pikeville|KY
 n358617234|Ratcliff Creek Church|37.5045|-82.4936|||Pikeville|KY
 n358617254|Salem United Methodist Church|37.5211|-82.4744|methodist||Pikeville|KY
 n358617271|Shepardmen Church|37.4811|-82.0652|||Grundy|KY
-n358618013|Hindman United Baptist Church|37.3448|-82.9766|baptist||Hindman|KY
+n358618013|Hindman United Baptist Church|37.3448|-82.9766|baptist|228 Old Garner Rd|Hindman|KY|41822
 n358618015|Mallet Regular Baptist Church|37.2753|-82.8901|baptist||Pippa Passes|KY
 n358618017|Mount Olive Old Regular Baptist Church|37.3252|-82.8886|baptist||Pippa Passes|KY
 n358618040|Mountain View Church|37.3808|-82.2971|||Elkhorn City|KY
 n358618105|Edo Church|37.4967|-82.2623|||Pikeville|KY
 n358618235|Four Square Gospel Church|37.3004|-82.9114|||Pippa Passes|KY
-n358618236|New Home Regular Baptist Church|37.3476|-82.9527|baptist||Hindman|KY
+n358618236|New Home Regular Baptist Church|37.3476|-82.9527|baptist|2233 KY-550|Hindman|KY|41831
 n358618308|Belles Chapel|37.9672|-82.6708|||Louisa|KY
 n358618460|Liberty Hope Baptist Church|37.3386|-82.3969|baptist||Elkhorn City|KY
 n358618470|Little Flock Regular Baptist Church|37.4480|-82.3936|baptist||Pikeville|KY
@@ -476,95 +476,514 @@ n358618513|Conley International Pentecostal Church Of Christ|37.7461|-82.9853|ch
 n358618617|Mash Fork Missionary Baptist Church|37.7765|-82.9867|baptist||Salyersville|KY
 n3615179103|Fletcher's Ridge Freewill Baptist Church|37.1239|-82.0531|baptist||Oakwood|VA
 n3615214912|Venia Chapel Church|37.0912|-82.0502|baptist||Honaker|VA
-n3615233944|Grundy Church of Christ|37.2824|-82.1052|churchofchrist||Grundy|VA
-n5254946355|First Christian Church of Paintsville|37.8133|-82.8091|disciples||Paintsville|KY
-n5254949990|Mayo Memorial United Methodist|37.8161|-82.8072|methodist||Paintsville|KY
+n3615233944|Grundy Church of Christ|37.2824|-82.1052|churchofchrist|1348 Poe Town St|Grundy|VA|24614|(276) 935-2985|http://www.grundycc.weebly.com/
+n5254946355|First Christian Church of Paintsville|37.8133|-82.8091|disciples|514 Main St|Paintsville|KY|41240|(606) 789-4480|http://www.fccpaintsville.org/
+n5254949990|Mayo Memorial United Methodist|37.8161|-82.8072|methodist|325 3rd St|Paintsville|KY|41240|(606) 789-3296|https://Kyumc.org
 n5254956154|Encounter Missions|37.8093|-82.7941|||Paintsville|KY
-n5254981375|First Baptist Church of Paintsville|37.8158|-82.8058|baptist||Paintsville|KY
-n5254995871|Paintsville United Baptist Church|37.8148|-82.8088|baptist||Paintsville|KY
-n6630285958|Regional Church of God|37.6934|-82.1833|pentecostal||Delbarton|WV
-n7434824489|Garden Baptist Church|37.1998|-82.0071|baptist|9417 Garden Creek Road|Oakwood|VA|24631
+n5254981375|First Baptist Church of Paintsville|37.8158|-82.8058|baptist|330 College St|Paintsville|KY|41240|(606) 789-3168|http://fbcpaintsville.net/
+n5254995871|Paintsville United Baptist Church|37.8148|-82.8088|baptist|505 2nd St|Paintsville|KY|41240
+n6630285958|Regional Church of God|37.6934|-82.1833|pentecostal|167 WV-65|Delbarton|WV|25670|(304) 475-3468|http://www.regionalchurch.org/
+n7434824489|Garden Baptist Church|37.1998|-82.0071|baptist|9417 Garden Creek Road|Oakwood|VA|24631|(276) 498-3233
 n8902450664|Auxier United Methodist Church|37.7375|-82.7579|methodist|88 North River Street|Auxier|KY|41602
-w1009178949|Calvary Baptist Church of Betsy Layne|37.5568|-82.6297|baptist|80 Pike Floyd Hollow|Betsy Layne|KY|41605
-w1011399114|Highland Church|37.6065|-82.3257|||Williamson|KY
+o100607207563107|Greater Mt. Zion Missionary Baptist Church|37.8292|-82.0441|baptist|Back Alley Weaver St|Logan|WV|25625
+o102536270484482|Jamboree Church of God|37.4998|-82.1368|pentecostal|36487 KY-194|Phelps|KY|41553|(606) 456-7896
+o10322870254707|Pleasant Valley Church|37.4648|-82.4983||605 Harolds Branch Rd|Pikeville|KY|41501
+o104077912923332|Georges Fork Church|37.1366|-82.5116||296 Old Georges Fork Rd|Clintwood|VA|24228
+o105737763681203|First Church of God|37.3936|-82.2243|pentecostal|1668 Fedscreek Rd|Fedscreek|KY|41524|(606) 835-2853
+o106038369958296|Big Rock Church of Christ|37.3542|-82.1904|churchofchrist|1033 Rte 2450|Big Rock|VA|24603|(276) 530-7190|http://church-of-christ.org
+o106272911221922|Golden Springs Freewill Baptist Church|37.8766|-82.4049|baptist|1539 Stonecoal Rd|Kermit|WV|25674|(304) 393-3113
+o106626385514415|Majestic Church of Christ|37.5482|-82.1034|churchofchrist|47700 State Highway 194 E|Majestic|KY|41547|(606) 456-3443|http://www.church-of-christ.org
+o108638393005968|Van Lear FWB Church|37.7714|-82.7602|baptist|2687 Ky Route 302|Van Lear|KY|41265|(606) 789-6523|https://van-lear-fwb-church.hub.biz
+o108809343482388|Pentecostal Tabernacle United Holy Church|37.6768|-82.2673|pentecostal|558 Mulberry St|Williamson|WV|25661|(304) 236-3511
+o109126434492231|Kimper Church of God|37.4856|-82.2865|pentecostal|4278 Upper Johns Creek|Kimper|KY|41539|(606) 835-2265|https://kimper-church-of-god.hub.biz
+o10964573995236|Cornerstone Apostolic Church|37.4841|-82.1346|pentecostal|25 Beech Crk|Phelps|KY|41553|(606) 456-4400|http://www.cornerstoneapostolic.org/
+o109866834116757|McVeigh Baptist Church|37.6103|-82.2678|baptist|67 Little Mudlick Br|Belfry|KY|41514|(606) 257-5907
+o11042072086784|Mc Roberts Church of Christ|37.2196|-82.7082|churchofchrist|3033 Highway 317|Jackhorn|KY|41825|(606) 855-7738
+o110427309474163|Church of God in Jesus Christ|37.8970|-82.4310|pentecostal|231 Jennies Creek Rd|Kermit|WV|25674
+o112335003542996|Burdine Freewill Baptist Church|37.1907|-82.5981|baptist|11835 Highway 805|Jenkins|KY|41537|(606) 832-4113
+o112582396792826|Tutor Key Community Baptist Church|37.8578|-82.7878|baptist|2877 Ky Route 581|Paintsville|KY
+o112596799759492|Resurgence Church|37.8149|-82.8053||236 2nd St|Paintsville|KY|41240|(606) 372-1241
+o113028764745049|Trace Church of God|37.8729|-82.1756|pentecostal|99 Mt Hope Dr|Dingess|WV|25671|(304) 752-1464
+o113062253518611|Destination Community Church|37.6685|-82.7726|nondenom|161 E Court St|Prestonsburg|KY|41653|(606) 477-3192|https://www.destinationcommunitychurch.com/
+o113781256564488|Omaha Bible Church|37.2754|-82.8416|nondenom|41 Omaha Church Ln|Pine Top|KY|41843|(606) 785-5163
+o114480282728747|Cornerstone Church|37.1181|-82.7939||676 State Hwy 2034|Whitesburg|KY|41858|(606) 633-9944|http://www.cornerstonechurchky.org/
+o114632995127324|First Baptist Church|37.6664|-82.7746|baptist|157 S Front St|Prestonsburg|KY|41653|(606) 886-8681|http://www.fbcprestonsburg.org/
+o114914683513550|Topmost Baptist Church|37.3567|-82.7966|baptist|35 Potato Branch Rd|Topmost|KY|41862|(606) 447-2935|https://www.baptisttop1000.com
+o115010025465800|Kingscreek Community Church|37.0769|-82.9232|nondenom|12023 Highway 160|Whitesburg|KY|41858|(606) 633-2090|https://kingscreek-community-church.hub.biz/
+o115641195548619|Creekside Church|37.4520|-82.5333||1576 Island Creek Rd|Pikeville|KY|41501|(606) 433-0489|http://www.creeksidechurch.net/
+o115830663613097|Garrett Church of God|37.4772|-82.8329|pentecostal|43 Bank St|Garrett|KY|41630|(606) 358-4264|http://www.g-cog.webs.com
+o116142037520607|Mt. Gay Freewill Baptist Church|37.8472|-82.0126|baptist||Logan|WV
+o116259596424570|Seventh Day Adventist Church|37.6476|-82.8595|adventist|421 Jack Arnett Branch|Prestonsburg|KY|41653|(606) 886-3459|http://www.prestonsburg22.adventistchurchconnect.org/
+o116554413302144|St Joseph Catholic Church|37.2503|-82.1049|catholic|1007 Independence Rd|Grundy|VA|24614|(276) 935-2815
+o118146985215293|Harman Holiness Church|37.3030|-82.1866|pentecostal|2569 Bull Creek Rd|Grundy|VA|24614|(276) 531-8121|http://www.harmanholinesschurch.com
+o118510373435352|Tarkhill Bread Of Life Church|37.9943|-82.8514||703 Tarkhill Branch Rd|Blaine|KY|41124
+o118759618138794|Full Gospel Jesus Church|37.8440|-82.4092|pentecostal|937 Jennies Crk|Kermit|WV|25674|(304) 393-4027
+o119569252567866|Unity Freewill Baptist Church|37.3352|-82.4745|baptist|1405 Rockhouse Creek Rd|Elkhorn City|KY|41522|(606) 754-0709|https://www.bing.com/mapspreview
+o120065251193444|Betsy Layne United Methodist Church|37.5542|-82.6324|methodist|57 Caldwell St|Betsy Layne|KY|41605|(606) 478-1708|http://www.archive.org
+o12047325903573|Borderland Baptist Church|37.7272|-82.3166|baptist|25 Deskins Dr|Williamson|WV|25661|(304) 235-4966
+o120792933377112|Oil Springs Community Church|37.8101|-82.9429|nondenom|7814 KY-40|Oil Springs|KY|41238|(606) 297-3679|http://umc.org/
+o120825801751842|Bible Baptist Church of Colson|37.2255|-82.8421|baptist|71 Halo Rd|Whitesburg|KY|41858|(606) 633-8611
+o121187050566419|Living Stone Baptist Church|37.7031|-82.1535|baptist|276 Rockhouse Fork Rd|Delbarton|WV|25670
+o122379810905664|Calvary Temple Church|37.8223|-82.4013||1958 River Front Rd|Lovely|KY|41231|(606) 395-6831|http://calvarytemplechurch.org
+o1224432526481|The Community Well Church|37.8094|-82.7942|baptist|509 Depot Rd|Paintsville|KY|41240|(606) 548-1914
+o122552791591303|Faith-Harvest Church|37.7880|-82.8052||3804 KY-321|Hagerhill|KY|41222|(606) 793-7392
+o122615316981474|Snively Chapel c/o Salem Gospel Fellowship, Inc.|37.6175|-82.5493||9807 State Highway 194 W|Pikeville|KY|41501|(606) 631-9580
+o122993572236321|Brushy Creek Baptist Church|37.6608|-82.3909|baptist||Pikeville|KY||(606) 631-4224
+o123967716238663|Pound Church of Christ|37.0736|-82.6002|churchofchrist|9530 Jasper Rd|Pound|VA|24279|(276) 796-5767|https://www.facebook.com/home.php
+o125155423836563|Inez Church of Christ|37.8429|-82.5169|churchofchrist|800 Coldwater Rd|Inez|KY|41224|(606) 395-5625|http://www.inez.churchofchrist.info/
+o126624535625512|Big Prater Baptist Church|37.1876|-82.1306|baptist||Vansant|VA|24656|(276) 597-8191
+o126647697342705|Grace Fellowship|37.4825|-82.5189||115 Wolford St|Pikeville|KY|41501|(606) 437-7244|http://www.gracefellowshippikevilleky.com/
+o127121128930596|Pikeville Free Will Baptist Church|37.4761|-82.4990|baptist|494 Chloe Rd|Pikeville|KY|41501|(606) 653-2536|http://pikevillefwb.com/
+o127375668729655|Rockfork United Christian Baptist Church|37.4711|-82.8523|baptist|1409 Rock Fork Rd|Garrett|KY|41630|(606) 358-5511
+o128044459697308|Christ Community Baptist Church|37.6825|-82.7937|baptist|171 Abbott Creek Rd|Prestonsburg|KY|41653|(606) 305-7102|http://ccbcky.com/
+o128124635640189|Pine Chapel Freewill Baptist Church|37.1752|-82.6264|baptist|321 Wrights Hollow Rd|Jenkins|KY|41537|(606) 855-0030
+o128241391408659|South Mayo Church of Christ|37.4388|-82.5103|churchofchrist|2164 S Mayo Trail|Pikeville|KY|41501||http://www.southmayococ.org/
+o128307913239179|Jesus Way Church, Belfry Kentucky|37.6322|-82.2655||PO Box 925 (mailing address)\n\nRt 119 next to Speedway Gas Station physical add|Belfry|KY|41514|(606) 353-1333|http://www.ravinfieldsministries.homestead.com/
+o128376911530074|Little Carr Bible Church|37.2438|-82.9302|nondenom|49 Bible Ln|Mallie|KY|41836|(606) 642-4100|https://www.opendi.us/sassafras-ky/1840621.html
+o128973925968003|Emmanuel Baptist Church|37.9944|-82.6577|baptist|45 Emmanuel Cir|Louisa|KY|41230|(606) 673-3224
+o129065651261783|Belfry Freewill Baptist Church|37.6042|-82.2727|baptist|140 Right Fork Pecco Hollow|Huddy|KY|41514|(606) 353-0426
+o129077215504955|20 Whitman Community Church|37.8201|-82.0272|nondenom|20 Whitman Creek Rd|Whitman|WV|25652|(304) 688-9943|http://www.20whitmanchurch.org/default.asp
+o129635168276650|First Church of God|37.8114|-82.8039|pentecostal|205 8th St|Paintsville|KY|41240|(606) 789-3995|https://first-church-of-god-ky-10.hub.biz/
+o129710254844511|West Van Lear Church of Christ|37.7856|-82.7796|churchofchrist|79 Richmond St|West van Lear|KY|41268|(606) 371-2063|https://wvlcc.com/
+o129909530431834|Allen Baptist Church|37.6387|-82.7532|baptist|354 US-23|Prestonsburg|KY|41653|(606) 949-1810|https://www.allenbaptist.com/
+o130373265457535|Mountain Community Fellowship|37.8163|-82.7921||199 Greentown Loop|Paintsville|KY|41240|(606) 367-8174|http://www.mcfpaintsville.com
+o130976013933004|Little Prater Church of Christ|37.2482|-82.1118|churchofchrist|1299 Little Prater Rd|Grundy|VA|24614|(276) 935-2085|http://www.littleprateronline.com/
+o131523339613647|Victory Baptist Church|37.2187|-82.1044|baptist|2093 Lovers Gap Rd|Vansant|VA|24656|(276) 597-2761
+o131909258428292|Grace Baptist Church|37.4277|-82.4996|baptist|160 Grace Trl|Pikeville|KY|41501|(606) 437-7262|http://www.thisisgrace.net/
+o132816359981454|Inez Church Of Nazarene|37.8650|-82.5407|nazarene|153 Old Middle Fork Rd|Inez|KY|41224|(606) 298-7847|http://www.nazarene.org/
+o132970685702961|Pikeville Apostolic Church|37.4823|-82.4298|pentecostal|4754 Raccoon Rd|Raccoon|KY|41557|(859) 432-3552
+o133426182285468|Garrett First Baptist Church|37.4795|-82.8336|baptist|368 Front St|Garrett|KY|41630|(606) 358-2721|http://www.yellowpages.com/garrett-in/mip/first-baptist-church-2332130
+o133696098195792|Harold Church of Christ|37.5313|-82.6264|churchofchrist|6 Right Penhook Rd|Harold|KY|41635|(606) 478-2251|https://www.youtube.com/channel/UCMVQNydiYr22P17w4K8fAXw
+o134016387571056|St. Martha Catholic Church, Prestonsburg, Kentucky|37.5573|-82.7663|catholic|60 Marthas Vineyard|Martin|KY|41653|(606) 874-9526
+o13420172170337|Breeden Church of God|37.9231|-82.2641|pentecostal|6418 Breeden Crk|Breeden|WV|25666
+o134438459672382|Hindman Student Ministries|37.3312|-82.9868||130 Main Street West|Hindman|KY|41822|(606) 785-9253
+o135751851017733|21 Holden Memorial FWB Church|37.8275|-82.0653|||Holden|WV|25625|(304) 239-0071
+o136573274401381|Gospel Church Of God In Jesus Christ - White Church|37.8565|-82.4142|pentecostal|Left Fork Of Marrowbone|Kermit|WV|25674
+o137934683307208|Mt Zion Missionary Baptist Church Pikeville KY|37.4860|-82.5217|baptist|310 Bypass Rd|Pikeville|KY|41501
+o138727260956386|Powerhouse Church of Jesus - Neon, KY|37.1966|-82.6975||1045 Highway 343|Neon|KY|41840
+o138904675388277|Clinchco Missionary Baptist Church|37.2078|-82.3150|baptist|193 Williams St|Clinchco|VA|24226|(276) 835-9582
+o139672458681264|Little Dove Primitive Baptist Church|37.0440|-82.7704|baptist|1664 Smith Crk|Eolia|KY|40826|(606) 671-0161
+o139929059162098|Pikeville Church of God MPGT|37.4869|-82.5249|pentecostal|119 Redale Rd|Pikeville|KY|41501||http://yahoo.com/
+o141779655685889|Victory Baptist Church|37.3482|-82.9565|baptist|8 Possum Trot Rd|Leburn|KY|41831|(606) 946-2131
+o142584876040038|Pigeon EB Church|37.8320|-82.9622||1284 Ky Route 1409|Oil Springs|KY|41238
+o143238227628381|Faith Revelation Ministries|37.6698|-82.7817||62 S Harkins Ave|Prestonsburg|KY|41653|(606) 263-4911|https://www.facebook.com/frmservantleadership
+o143712876938813|Pie Church of God|37.6568|-82.0877|pentecostal|13 Raven Hill|Delbarton|WV|25696|(304) 426-7995
+o143931655376502|Lord's House|37.5472|-82.1587||29 Church House Ln|Phelps|KY|41553|(606) 456-4032
+o144200128657213|Calvary Bible Baptist Church|37.4476|-82.5043|baptist|1881 S Mayo Trail|Pikeville|KY|41501|(606) 437-7822
+o144554706028118|Gospel Of Faith|37.3868|-82.5443||5620 Robinson Creek Rd|Robinson Creek|KY|41560|(606) 639-2537|http://www.Gospel-of-faith.com/
+o144807800464876|Whitco Pentecostal Faith Tabernacle|37.1217|-82.8434|pentecostal|50 Susan Cook Dr|Whitesburg|KY|41858|(606) 633-1097
+o145519959562572|Tabernacle of Praise|37.9152|-82.7358|pentecostal|9429 US-23|Lowmansville|KY|41232|(606) 297-5601
+o14625439041363|Hope Free Will Baptist Church|37.1302|-82.5611|baptist|9601 Meade Rd|Pound|VA|24279|(276) 796-7293
+o148582686896104|Turner Old Regular Baptist Church|37.1791|-82.3169|baptist|(37.1795945|Clinchco|VA|24226
+o151454771053346|Lovely Freewill Baptist Church|37.8265|-82.4012|baptist|1681 Riverfront Road|Lovely|KY|41231|(606) 395-6329
+o152171511434877|Justiceville Bible Baptist Church|37.4154|-82.4525|baptist|5199 E Shelbiana Rd|Pikeville|KY|41501|(606) 432-2298|http://justicevillebbc.com
+o152215423378342|Williamson Area Church of Christ|37.6597|-82.3048|churchofchrist|1323 Turkey Creek Rd|Belfry|KY|41514|(606) 237-4673|http://williamsonareachurchofchrist.wordpress.com
+o152727117197138|New Beginnings Ministry|37.6734|-82.2786||6 E 2nd Ave|Williamson|WV|25661|(304) 928-4244
+o154795615765097|Buck Branch United Baptist Church|37.7582|-82.4885|baptist|3829 S Wolf Crk|Pilgrim|KY|41250|(606) 395-0078
+o15728530432607|Splashdam Freewill Baptist Church|37.2185|-82.3007|baptist|RR 1 Box 495|Haysi|VA|24256|(276) 865-5358
+o157307518784161|Aflex Baptist Church|37.6563|-82.2565|baptist|1516 State Highway 292 E|Belfry|KY|41514|(606) 237-8421
+o157645840570510|The Branch|37.6661|-82.7361||71 Cooley St|Prestonsburg|KY|41653|(606) 506-4386|http://www.thebranchchurchky.org/
+o158108748610855|Silver Creek Church|37.9040|-82.4415||86 Lick Br Rd|Crum|WV|25669|(304) 393-4101|http://silvercreekchurch.com/
+o158597475376209|Cherry Tree Church of Worship|37.8421|-82.0080||710 Riverview Ave|Logan|WV|25601|(304) 752-0016
+o160261822419001|Famine Time Ministries|37.3040|-82.3512|||Elkhorn City|KY|41522|(606) 432-5665
+o160337774419298|Cornerstone Christian Church|37.4795|-82.5368||222 Hambley Blvd|Pikeville|KY|41501|(606) 437-6725|http://www.cornerstonepike.org/
+o161423198873250|Ferrells Creek Church-Christ|37.3407|-82.3709|churchofchrist|15135 Ferrells Creek Rd|Belcher|KY|41513|(606) 754-4160|http://www.church-of-christ.org
+o161457011653601|Hagerhill Freewill Baptist Church|37.7748|-82.8030|baptist|2344 State Hwy 1428|Hagerhill|KY|41222|(606) 789-4427
+o161745908305838|Beauty Church of the Nazarene|37.8408|-82.4316|nazarene|8324 Beauty Rd|Warfield|KY|41267|(606) 395-0205|http://beautynaz.bravehost.com
+o162197994813222|Presbyterian Church|37.4777|-82.5586|presbyterian|508 Cedar Creek Rd|Pikeville|KY|41501|(606) 437-4578|http://www.fpcpikeville.com/
+o163687972959173|Mountain Life Church|37.1572|-82.6307|pentecostal|12634 Apostolic Dr|Jenkins|KY|41537|(276) 870-0700|https://www.instagram.com/mountainlifechurch
+o164531583905513|Shining Light United Baptist|37.9748|-82.0279|baptist|664 Crawley Creek Rd|Chapmanville|WV|25508|(304) 855-3368|https://leliahicks2017.wixsite.com/shining-light-united
+o164669817126642|Duncan Gap Free Will Baptist Church|37.0357|-82.5155|baptist|8022 Duncan Gap Rd|Wise|VA|24293|(276) 328-0008
+o165510456025282|Salem Church of Old Regular Baptist|37.6608|-82.2748|baptist|30 Salem Hill|South Williamson|KY|41503
+o166179959984408|Victory Temple Holiness Church in Jesus Name|37.4168|-82.4544|pentecostal|5051 E Shelbiana Rd|Pikeville|KY|41501
+o166927861172529|Road Creek Church of Christ|37.3577|-82.3915|churchofchrist|12133 Regina Belcher Hwy|Elkhorn City|KY|41559|(606) 754-9883
+o167450436218159|Allegheny Freewill Baptist|37.2761|-82.4809|baptist|1320 Allegheny Rd|Hellier|KY|41534|(606) 754-7090
+o1682537139591|Letcher Independent Baptist Church|37.2052|-82.8714|baptist|2349 Highway 7 N|Whitesburg|KY|41858|(606) 633-1346|http://www.letcherindependentbaptist.org
+o169048414427596|Crawley Creek Church of God|37.9335|-82.0620|pentecostal|153 Co Hwy 3/08|Chapmanville|WV|25508|(304) 855-8401|https://crawley-creek-fwb-church.hub.biz/
+o169080383298378|Rawl Freewill Baptist Church|37.6601|-82.2548|baptist|1124 Midland Ave|Williamson|WV|25661|(304) 235-2600
+o169102210224224|Corinth Missionary Baptist Church|37.1970|-82.6965|baptist|1093 Highway 343|Neon|KY|41840||http://corinthmissionarybaptistchurch.org/
+o170953637829449|Crossroads Community Church|37.9756|-82.0160|nondenom|49 Friendly Neighbor Dr|Chapmanville|WV|25508|(304) 310-2529
+o170972874059575|Lighthouse Apostolic Church|37.4024|-82.2033|pentecostal|3547 Fedscreek Rd|Steele|KY|41566|(606) 835-2718
+o171818151178189|Graceway|37.5324|-82.7866||8410 Ky Route 80|Langley|KY|41645|(606) 285-3136
+o172116507025629|West Prestonsburg Independent Baptist Church|37.6710|-82.7851|baptist||Prestonsburg|KY
+o172334211189274|Mayking Church of Christ|37.1326|-82.7649|churchofchrist|242 Mayking Btm|Whitesburg|KY|41837|(606) 633-3906|https://mayking-church-of-christ.hub.biz/
+o172583291379830|Cross Ridge Baptist Church|37.4613|-82.7547|baptist|9239 KY-122|McDowell|KY|41647|(606) 377-2560
+o172672304425849|Birchfield Church|37.0466|-82.5834||8821 Bean Gap Rd|Pound|VA|24279|(276) 796-9255
+o172751510116004|Kings Chapel Church|37.1136|-82.8538||127 Orchard Rd|Whitesburg|KY|41858|(606) 633-4555|http://www.churchangel.com/church/Kings-Chapel-Church-100491.htm
+o173227894211590|Holy Trinity Anglican Church|37.8948|-82.3326|episcopal|2700 Jennies Creek Rd|Kermit|WV|25674|(304) 513-8393|http://www.uoccusa.weebly.com
+o174026222883366|St. Barbara Catholic Church|37.9698|-82.0396|catholic|33 Sawmill Rd|Chapmanville|WV|25508|(304) 855-7962
+o174762238963779|McVeigh United Pentecostal Church|37.5475|-82.2643|pentecostal|4371 Pond Creek Rd|Pinsonfork|KY|41555|(606) 625-4128
+o174853055993622|Clinchco Pentecostal Church|37.1666|-82.3579|pentecostal|Vocational Dr.|Clinchco|VA|24226|(276) 495-1119
+o174856659882605|Indian Creek Free Will Baptist Church|37.0500|-82.5996|baptist|US-23|Wise|VA|24279|(276) 796-9031
+o175985776883441|Mt Hope Freewill Baptist|37.8754|-82.1271|baptist|Mount Hope Drive|Dingess|WV|25671|(304) 752-9735
+o176365274649475|Phelps Free Will Baptist Church|37.5042|-82.1356|baptist|36790 State Highway 194 E|Phelps|KY|41553|(606) 456-8584
+o177773384753696|Prestonsburg Church of Christ|37.6697|-82.7287|churchofchrist|88 Ky Route 1428|Prestonsburg|KY|41653|(606) 886-6223|http://www.pburgchurchofchrist.com/
+o178327821900319|Maryetta United Baptist Church|37.8470|-82.0481|baptist|4129 Mud Fork Rd|Verdunville|WV|25649|(304) 752-3937
+o178504328989945|Warehouse Church|37.6467|-82.7415||1674 Water Gap Rd|Prestonsburg|KY|41653|(606) 949-1126|http://www.warehousechurch.life/
+o178787822986301|Crum Church of Christ|37.9052|-82.4460|churchofchrist|266 Crum Rd|Crum|WV|25669||https://www.youtube.com/@FifteenMinutesintheBible
+o178794751966613|Haven Of Rest Ministries|37.7523|-82.6540||1601 Airport Road|Inez|KY|41224|(606) 298-0520
+o179344013438583|Sitka Freewill Baptist Church|37.8858|-82.8318|baptist||Sitka|KY|41255|(606) 297-6150
+o179368417096532|Haymond Freewill Baptist Church|37.1802|-82.6849|baptist|5045 Hwy 805|Cromona|KY|41810|(606) 855-4005|https://sites.google.com/view/haymondfreewillbaptistchurch/home
+o180574615796493|Blackey Missionary Baptist Church|37.1373|-82.9837|baptist|207 Main St Loop|Blackey|KY|41804|(606) 633-3434
+o181728672394594|Matthew 28:19|37.6706|-82.2924||81 Parkway Dr|Williamson|WV|25661|(304) 235-5307
+o18267896372122|Raccoon Primitive Baptist Church|37.4839|-82.4299|baptist|4656 Raccoon Rd|Raccoon|KY|41557|(606) 437-6937
+o183074350117843|Glory Bound Freewill Baptist Church|37.2558|-82.4908|baptist|790 Sycamore Rd|Ashcamp|KY|41512|(606) 754-5386
+o1831400667496|Rural Church Development|37.3035|-82.9478||22 Francis Holw|Hindman|KY|41822|(606) 785-4544
+o184018346109963|Martin County Free Will Baptist Church|37.7816|-82.4544|baptist|60 Luster Ln|Pilgrim|KY|41250|(606) 631-4102
+o184093145327579|Riceville Freewill Baptist Church|37.7394|-82.8936|baptist||Paintsville|KY|41240|(606) 297-5200|https://www.youtube.com/channel/UCnFECgHV8ZLfaL28-rI6xWA
+o184522381991254|Craft Colly Baptist Church|37.1597|-82.7987|baptist|3100 Crafts Colley Rd|Ermine|KY|41815
+o184597981187705|Jesus Tabernacle Church|37.4051|-82.1963||3730 Feds Creek Rd|Steele|KY|41566|(606) 835-1522
+o184663331723978|Church of God of Prophecy|37.6705|-82.7828|pentecostal|Harkins Ave|Prestonsburg|KY|41653|(606) 226-3263|http://www.kycogop.org/about-us/locate-a-church-near-you/prestonsburg.html
+o185095515663409|Staffordsville Freewill Baptist Church|37.8377|-82.8481|baptist|750 Little Mudlick Rd|Staffordsville|KY|41256|(606) 297-5221
+o185265973416092|Penny Road Community Church|37.3568|-82.5736|nondenom|71-105 Penny Hwy|Pikeville|KY|41501
+o185281926886477|Big Mud Lick First Church of God|37.8333|-82.8588|pentecostal|77 Ky Route 172|Staffordsville|KY|41256|(606) 297-1974
+o18610735334937|Virgie Baptist Church|37.3353|-82.5812|baptist|1365 KY-610|Virgie|KY|41572|(606) 639-4268|http://www.sbc.net/
+o18634534413481|Paintsville Church of Christ|37.8092|-82.7991|churchofchrist|412 11th St|Paintsville|KY|41240|(606) 789-6219|http://www.paintsvillechurchofchrist.com/
+o186905595020188|First Baptist Church|37.6674|-82.1284|baptist|County Rte 252/57|Delbarton|WV|25678
+o188495475451123|Ignite|37.1909|-82.7144||909 Highway 317|Neon|KY|41840||https://www.igniteawakening.org/contact
+o188551862254744|Clintwood Church of Christ|37.1527|-82.4513|churchofchrist|640 East Main Street|Clintwood|VA|24228|(276) 926-8501|http://www.clintwoodchurchofchrist.com
+o188671776864919|Church of Jesus|37.3003|-82.1234||25328 Riverside Dr|Grundy|VA|24614|(276) 385-5348|http://Churchofjesusgrundy.com/
+o188695547095915|Church of God Little Mud Lick|37.8404|-82.8494|pentecostal|991 Little Mudlick Rd|Staffordsville|KY|41256|(606) 297-6337
+o189287209012277|Stopover Church of God|37.5161|-82.0940|pentecostal|50283 KY-194|Stopover|KY|41568|(606) 456-7990|https://www.churchofgod.org/
+o190078263523704|Grassy Creek Free Will Baptist Church|37.5194|-82.4332|baptist|1090 Grassy Br|Raccoon|KY|41557|(606) 437-7289|http://www.nafwb.org
+o190685524547488|Hedgeview Christian Baptist Church|37.8506|-82.0212|baptist|#15 Mud Fork|Verdunville|WV
+o190712848220866|White Earl Rev|37.7494|-82.3251||93 Stokes St|Williamson|WV|25661|(304) 235-5633
+o191926905537223|Dickenson First Presbyterian Church|37.2056|-82.2906|presbyterian|23727 Dickenson Hwy|Haysi|VA|24256|(276) 865-5650|http://www.sermonaudio.com/source_detail.asp
+o192002324868601|Faith Community Church|37.6820|-82.7822|nondenom|141 Burke Ave|Prestonsburg|KY|41653|(606) 886-8087
+o192142870053019|Concord Independent Church|37.7840|-82.7960|||Hagerhill|KY|41222|(606) 788-0323|http://www.yellowbook.com/profile/concord-independent-church_1492279856.html
+o192292053214277|Bridge of Hope Christian Ministries|37.3577|-82.5540||166 Lick Branch Ln|Pikeville|KY|41501|(606) 639-9253
+o192362024025827|East Point Church of Christ|37.7234|-82.7863|churchofchrist|5809 Ky Route 1100 E|East Point|KY|41216
+o192944855254396|Canada Freewill Baptist Church|37.6046|-82.3304|baptist|257 Meathouse Frk|Canada|KY|41519|(606) 353-4049|https://www.canadafwbc.org/
+o1938238085464|Premium Baptist Church|37.1325|-82.7712|baptist|4014 Highway 160 # 9178|Whitesburg|KY|41858|(606) 633-5751
+o193929228216769|Lick Fork Church|37.1486|-82.4884||4944 Coeburn Rd|Clintwood|VA|24228|(276) 926-6460
+o195650689169409|Chattaroy Missionary Baptist Church|37.7039|-82.2799|baptist|1401 Buffalo Creek Rd|Williamson|WV|25661|(304) 235-2446
+o196032478292727|Kingdom Harvest Church|37.7984|-82.2864||390 WV-65|Lenore|WV|25676|(304) 475-3805
+o197125445384682|Millstone Methodist Church|37.1680|-82.7517|methodist||Millstone|KY
+o197166603764407|Ferrells Creek Church of Christ.|37.5226|-82.5713|churchofchrist||Pikeville|KY|||http://www.church-of-christ.org
+o198373208988766|First Baptist Church of Martin|37.5710|-82.7494|baptist|190 Ice Plant Hollow|Martin|KY|41649|(606) 285-3441|https://www.kybaptist.org/churches/first-baptist-church-martin-2
+o199023123644047|Church of Christ|37.4824|-82.5177|churchofchrist|140 3rd St|Pikeville|KY|41501|(606) 437-6725|https://thebiblemessenger.com/
+o199312093791899|East Kermit Church of God|37.8114|-82.3956|pentecostal||Kermit|WV
+o20006947091968|Pinsonfork Church of God|37.5496|-82.2647|pentecostal|4224 Pond Creek Rd|Pinsonfork|KY|41555|(606) 353-4663|https://give.tithe.ly/
+o20023530721027|Webb Freewill Baptist Church.|37.9722|-82.4753|baptist|46 Church House Rd|Crum|WV|25669|(304) 544-2009
+o200426651366037|Fellowship Baptist Church|37.3457|-82.1690|baptist|2405 Home Creek Rd|Grundy|VA|24614|(276) 530-7474
+o200877553185113|Faith Tabernacle|37.8421|-82.0083||1016 Enterprise Dr|Logan|WV|25601|(304) 928-4113
+o201015921020203|First Baptist Church|37.4815|-82.5449|baptist|160 W Cedar Dr|Pikeville|KY|41501|(606) 432-7273
+o20121405352477|Pilgrim's Prayer Church|37.2764|-82.5898||June|Jenkins|KY|41537||https://solidrockassociation.com/pilgrims-prayer
+o201803602016017|Union Hill GB Church|37.4621|-82.5595||8556 Whitelick Rd|Corydon|KY|42406||http://www.westernkyhistory.org/kentucky/church/unhill.html
+o20311999756062|Emma United Methodist Church|37.6358|-82.7007|methodist|97 Weddington Ln|Prestonsburg|KY|41653|(606) 263-4927
+o203369298330061|Oasis Church of God|37.4448|-82.5050|pentecostal|1956 S Mayo Trail|Pikeville|KY|41501|(606) 794-7933|http://bit.ly/oasispikeville
+o203440794267214|Fords Branch Church of Christ|37.4162|-82.5213|churchofchrist|146 Church of Christ Way|Pikeville|KY|41501|(606) 432-4525|https://fordsbranch.church/
+o204455191258737|Martin Branch Free Will Baptist Church|37.4531|-82.8147|baptist|1933 Ky Route 7|Wayland|KY|41666|(606) 358-4030|http://www.martinbranch.fwbchurch.com
+o205813924456156|Rockhouse Freewill Baptist Chr|37.7754|-82.2438|baptist|180 Railroad Ave|Delbarton|WV|25670|(304) 475-3049
+o206206919715792|Lighthouse Community Church|37.1991|-82.8273|nondenom|6257 Highway 931 N|Whitesburg|KY|41858|(606) 633-2066
+o206934087004206|Elkhorn Community Church|37.2785|-82.3831|nondenom|3040 Elkhorn Creek|Elkhorn City|KY|41522|(606) 225-6561|http://elkhorncommunitychurch.com/
+o207646827101043|Trimble Chapel Church|37.6365|-82.7457||79 Trimble Chapel Sq|Prestonsburg|KY|41653|(606) 874-2324|https://plus.google.com/u/0/116144808380259997479
+o208282444865659|Lick Creek Holiness Church|37.3802|-82.2970|pentecostal|604 Lick Creek Rd|Lick Creek|KY|41540|(606) 835-2125|http://baileyfuneralhomeinc.com/
+o209166485864751|House Of Prayer & Worship|37.4322|-82.4828||3128 E Shelbiana Rd|Pikeville|KY|41501|(606) 213-7570
+o209744972050518|Shelby Church of Christ|37.4289|-82.4900|churchofchrist|685 Shelby Yard|Shelbiana|KY|41501|(606) 437-4553|http://www.shelbychurchofchrist.org
+o209902176510358|Clintwood United Methodist Church|37.1510|-82.4545|methodist|426 Dickenson Hwy|Clintwood|VA|24228|(276) 926-6853
+o211310166072049|Carcassonne New Covenant Ministries|37.1753|-82.9770||158 New Covenant Rd|Sassafras|KY|41847|(606) 633-3865
+o212928328182850|Eastside Free Will Baptist Church|37.8269|-82.7651|baptist|6100 Main St|Thelma|KY|41260|(606) 789-1777|https://www.easytithe.com/cp/FormManager
+o213939981376285|The Revival Center of Prestonsburg|37.6846|-82.7766||1372 N Lake Dr|Prestonsburg|KY|41653|(606) 356-1151|http://www.cfoashland.com/rcp.html
+o214395435562347|OGC of Whitman|37.8255|-82.0294||51 W Walnut Hl Rd|Logan|WV|25652|(304) 239-2444
+o214524712999983|Wheelwright Community Church|37.3324|-82.7214|nondenom|1624 KY-306|Wheelwright|KY|41669|(606) 452-2497
+o215110320021643|Wolfpit Community Baptist Church|37.3489|-82.4236|baptist|1750 Marrowbone Creek Rd|Elkhorn City|KY|41522|(606) 754-0737
+o215333376665420|Lewis Creek Pentecostal Church|37.0043|-82.8988|pentecostal|132 Knotty Pine Rd|Partridge|KY|40862|(606) 589-4974
+o216341015711868|Union Chapel|37.1691|-82.0671||2577 Deskins Rd|Vansant|VA|24656|(276) 312-5537
+o216625766288687|Prestonsburg Church of God|37.6802|-82.7805|pentecostal|202 University Dr|Prestonsburg|KY|41653|(606) 886-3165|http://www.prestonsburgchurch.org
+o216666863693350|The Church of Liberty and Unity|37.6754|-82.2921||504 Gum St|Williamson|WV|25661||http://thechurchofliberty.wixsite.com/website
+o217431880512625|Doermann Memorial Presbyterian Church|37.1392|-82.9793|presbyterian|271 High St|Blackey|KY|41804|(606) 632-2718|http://www.pcusa.org
+o21781352251457|The Glory Church of Jesus Christ|37.3407|-82.9812||381 E Main St|Hindman|KY|41822|(606) 785-0930
+o218070535687638|Meta Baptist Church|37.5648|-82.4457|baptist|8807 Meta Hwy|Pikeville|KY|41501|(606) 637-1965|http://www.metabaptist.org/
+o219313595848294|Summit Church Whitesburg|37.1127|-82.8055||95 Maryland Dr|Whitesburg|KY|41858
+o220139430018651|Belle's Chapel Freewill Baptist Church|37.9724|-82.6670|baptist|78 Colt Ln|Louisa|KY|41230|(606) 673-3724
+o221233049266859|Williamson Church of God|37.6698|-82.2730|pentecostal|10 Brook St|Williamson|WV|25661|(304) 235-6258|https://www.churchofgod.org/
+o221546013701259|Prater Creek Baptist Church|37.5682|-82.6987|baptist|274 Orchard Br|Allen|KY|41603|(606) 874-3305
+o222885090186612|Southside Free Will Baptist|37.8119|-82.8095|baptist|204 S Mayo Trail|Paintsville|KY|41240|(606) 789-8161|http://www.southsidepaintsville.com/
+o22296116136493|Golden Memorial Church|37.8665|-82.5369||126 E Main St|Inez|KY|41224|(606) 298-4284
+o223737671249284|Truth Ministries|37.1287|-82.8570||3495 Highway 15|Whitesburg|KY|41858|(606) 632-9708|http://www.truth-ministries.com
+o224128031539934|Hi Hat Community Church|37.3880|-82.7295|nondenom|19398 KY-979|Hi Hat|KY|41636|(606) 639-6981
+o224165729802526|Grace Baptist Church of Dingess|37.9007|-82.2496|baptist|5731 Dingess Rd|Dingess|WV|25671|(304) 601-2942
+o224535246899652|Ivis Bible Church|37.3178|-82.9526|nondenom|2378 Highway 160 S|Hindman|KY|41822|(606) 785-5615|https://ivis-bible-church.hub.biz/
+o224615280317287|Calvary Church of God|37.8111|-82.7951|pentecostal|217 Depot Rd|Paintsville|KY|41240|(606) 372-1941|http://www.paintsvillecalvarycog.org
+o224692090151340|Harman Memorial Baptist Church|37.2941|-82.2004|baptist|4321 Bull Creek Rd|Grundy|VA|24614|(276) 531-8625|http://www.harmanbaptist.com/
+o225155296207060|Highway Abundant Life Church|37.2325|-82.1255||1230 Redbud Hwy|Honaker|VA|24260|(276) 202-2981
+o225330340078190|Millard Fellowship Church|37.4172|-82.4254||64 Millard Church Rd|Shelbiana|KY|41562|(606) 899-4073
+o226428509223698|Greene Hollow Pentecostal Church|37.0119|-82.5323|pentecostal|10312 Green Hollow Rd|Wise|VA|24293
+o226906316452073|Shelby Valley Church of Christ|37.3315|-82.5582|churchofchrist|10334 Caney Hwy|Pikeville|KY|41572|(606) 639-4911|http://www.shelbyvalleychurchofchrist.com/
+o226941549344414|Little Paint Church of God|37.7188|-82.8015|pentecostal|671 Little Paint Crk|East Point|KY|41216|(606) 886-3699|http://littlepaint.org/
+o228071637458953|Pikeville Wesleyan Church|37.4825|-82.5320|methodist|181 Garred St|Pikeville|KY|41501|(606) 205-3056
+o228248849005520|Big Branch Church of Christ|37.2306|-82.1235|churchofchrist|4670 Dismal River Rd|Oakwood|VA|24631|(276) 935-2480|http://www.bigbranchchurch.org/about
+o228305605891208|Upper Chloe Church of God|37.4639|-82.4577|pentecostal|1429 Upper Chloe Rd|Pikeville|KY|41501
+o228612233096966|Lakeside Free Will Baptist Church|37.8293|-82.8880|baptist|11793 State Hwy 580|Staffordsville|KY|41256|(606) 297-1404
+o228664021847280|Sitka Free Will Baptist Church|37.9395|-82.8071|baptist|295 Honey Ln|Stambaugh|KY|41257|(606) 297-6150
+o229159126730994|Family Covenant Church|37.4825|-82.5189||109 S Auxier Ave|Pikeville|KY|41501|(606) 433-0344
+o229476156761777|Cow Creek Freewill Baptist Church|37.6368|-82.6886|baptist|496 KY-194|Prestonsburg|KY|41653|(606) 874-9593
+o229747796757611|New Life Fellowship|37.2087|-82.0015||10669 Riverside Dr|Oakwood|VA|24631|(276) 498-3900|http://newlifefellowship.com
+o230373219239383|West Williamson Freewill Baptist Church|37.6734|-82.2901|baptist|429 Victoria St|Williamson|WV|25661
+o230388106616088|Valley Grace Freewill Baptist Church|37.3856|-82.5769|baptist|7711 Robinson Creek Rd|Virgie|KY|41572|(606) 639-3009
+o231090222535930|Victory By Faith Ministries|37.4829|-82.5168||138 Scott Ave|Pikeville|KY|41501|(606) 437-6131
+o23272894587449|Pine Creek Freewill Baptist Church|37.1831|-82.4949|baptist|5520 Brush Creek Rd|Clintwood|VA|24228|(276) 926-8202
+o232734045599271|First Baptist Church|37.1210|-82.5989|baptist|11292 Riverside Dr|Pound|VA|24279|(276) 796-4962|http://fbctyler.org
+o23374417018826|Church of God In Jesus Name|37.5188|-82.1540|pentecostal|38605 State Highway 194 E|Phelps|KY|41553|(606) 456-3687
+o234333263753694|East Point Fellowship Church|37.6576|-82.2494||1516 State rt 292e|Belfry|KY|41514|(606) 257-1393|https://eastpointfellowship.church/
+o234373740575808|Barrenshe Church of God|37.5480|-82.1366|pentecostal|440 Barrenshe Creek Rd|Freeburn|KY|41528|(606) 984-6200|http://www.churchofgod.org
+o234635891470060|Anchor Point Church|37.6266|-82.2479|methodist|1449 State Hwy 319|Hardy|KY|41514|(606) 353-9485|https://theanchorpoint.church/
+o236110843500878|Blessed Hope Freewill Baptist Church|37.4121|-82.4508|baptist|5465 E Shelbiana Rd|Pikeville|KY|41501
+o23737348299941|Marrowbone Missionary Baptist Church|37.3317|-82.4387|baptist|3783 Marrowbone Creek Rd|Elkhorn City|KY|41522|(606) 262-2061|http://marrowbonebaptist.com/
+o237494335939577|Verdunville Church of God|37.8468|-82.0447|pentecostal|2385 Mud Fork Rd|Verdunville|WV|25649|(304) 752-4605|http://www.verdunvillecog.com/
+o239109568014479|Johns Creek First Church of God|37.4992|-82.3456|pentecostal|262 Fire Station Rd|Kimper|KY|41539
+o23938599019928|God's Lighthouse|37.7466|-82.0029||16 Barnabus Rd|Omar|WV|25638
+o240034819568901|Warfield Missionary Baptist Church|37.8576|-82.5220|baptist|1508 Main St|Inez|KY|41224|(606) 395-6990
+o240500817528013|New Dyanointing Worship Center|37.5511|-82.6309||417 George Rd|Betsy Layne|KY|41605|(606) 213-3656
+o241004511799368|Zebulon Church of Christ|37.5317|-82.4696|churchofchrist|4627 Zebulon Hwy|Pikeville|KY|41501|(606) 432-3214
+o241039385781228|Rock Fork Bible Church|37.4618|-82.8829|nondenom|1828 Rock Fork Rd|Garrett|KY|41630|(606) 946-2907|https://www.chamberofcommerce.com/.../7893236-rock-fork-bible-church
+o241580872826824|Elkhorn City Methodist Church|37.3040|-82.3534|methodist|145 Main St|Elkhorn City|KY|41522|(606) 477-4968
+o241759394537828|Inez First Baptist Church|37.8670|-82.5402|baptist|99 W Main St|Inez|KY|41224|(606) 626-1607|http://www.inezfbc.com
+o241891811173680|stone coal old regular baptist church|37.4741|-82.8334|baptist|116 Baptist Bottom|Garrett|KY|41630
+o241973273887251|Praise Assembly of God|37.6400|-82.7464|pentecostal|2218 Water Gap Rd|Prestonsburg|KY|41653|(606) 339-6289|http://praiseassemblygoodnews.com/
+o24325298275492|New Hope Christian Church|37.3002|-82.0294||4810 Slate Creek Rd|Grundy|VA|24614|(276) 935-8288
+o245046535721701|Community Freewill Baptist Church|37.6706|-82.7191|baptist||Prestonsburg|KY||(606) 886-7898
+o246378835285062|Tookland Pentecostal Church|37.2506|-82.1059|pentecostal|19866 Riverside Dr|Grundy|VA|24614|(276) 935-7850|http://www.tooklandpentecostalchurch.org
+o247024351816806|Hope Freewill Baptist Church|37.3328|-82.5803|baptist|Rte 610|Virgie|KY|41572|(606) 639-0240|http://hopefreewillbaptistchurch.weebly.com
+o247218236692449|First United Methodist Church|37.6657|-82.7730|methodist|256 S Arnold Ave|Prestonsburg|KY|41653|(606) 886-8031|http://www.umc.org
+o248941115994205|New freedom worship|37.1853|-82.6455||8027 KY-805|Jenkins|KY|41537|(606) 832-6002|https://www.yellowpages.com/jenkins-ky/mip/new-freedom-worship-17947821
+o249392869588860|Garden United Methodist Church|37.1962|-82.0083|methodist|TMI Road|Oakwood|VA|24624
+o249805264883502|Beefhide First Alliance Church|37.2783|-82.6068||989 Beefhide Crk|Jenkins|KY|41537|(606) 639-4220|http://www.cmalliance.org/
+o251505524476863|Victorious Faith Church|37.6533|-82.7859||114 Victory Ln|Prestonsburg|KY|41653|(606) 263-2858|http://vfc.life/
+o251902262619839|Toler Freewill Baptist Church|37.6375|-82.2523|baptist|22 Broadhead Holw|Belfry|KY|41514|(606) 353-9944
+o252224480109|Turkey Creek Free Will Baptist|37.6650|-82.3220|baptist|1011 Taylor Fork|Belfry|KY|41514|(606) 237-0014|https://turkey-creek-free-will-baptist-church.hub.biz
+o252438390067692|Amazing Grace Worship Center|37.5140|-82.5193|baptist|441 Adams Rd|Pikeville|KY|41501
+o252456558863228|Pippins Chapel Church|37.0069|-82.4708||6928 Caney Ridge Rd|Coeburn|VA|24230
+o253651136341061|Gleanhayes Baptist Church|37.9868|-82.4824|baptist|US-52|Genoa|WV|25517
+o2546313813615|Rocky Hill Baptist Church, Chapmanville, 25508|37.9717|-82.0200|baptist||Chapmanville|WV
+o255021832653597|Longfork Freewill Baptist Church|37.3037|-82.6508|baptist|4908 Long Fork Rd|Virgie|KY|41572|(606) 639-8921
+o255074550027610|Solid Rock Church|37.3973|-82.5350|||Pikeville|KY||(606) 637-1800|http://www.solidrockky.com/
+o256848220629942|Martin Church of Christ|37.5736|-82.7533|churchofchrist|75 Jennys St|Martin|KY|41649|(606) 285-0238|http://www.church-of-christ.org
+o256931849988083|First Baptist Church of Chapmanville|37.9712|-82.0179|baptist|437 Main St|Chapmanville|WV|25508|(864) 313-8642
+o260167995122074|Rock Fork United Church|37.4573|-82.8960||1409 Rock Fork Rd|Garrett|KY|41630|(606) 946-2855
+o260539646144310|Faith Christian Church|37.5056|-82.1343||36937 State Highway 194 E|Phelps|KY|41553|(606) 456-8777|https://www.facebook.com/phelpsfaithchristianchurch
+o26054017348889|Stone Branch Church of God|37.9840|-82.0309|pentecostal|1830 Lincoln Hwy|Chapmanville|WV|25508|(304) 855-6999|https://www.churchofgod.org/
+o261197449978996|Rachel Chapel Freewill Baptist Church|37.0743|-82.4528|baptist|Rachel Chapel Rd|Coeburn|VA|24230|(276) 835-1531
+o261251175261771|Phelps First Baptist Church|37.5089|-82.1411|baptist|37455 KY-194|Phelps|KY|41553|(606) 456-3410
+o262047036985784|Laurel Creek Freewill Baptist Church|37.8240|-82.2420|baptist||Dingess|WV
+o262053095685764|Rockvine Baptist Church|37.0264|-82.8702|baptist|13897 Highway 119 S|Partridge|KY|40862|(606) 589-0024
+o262842592669511|Faith Baptist Church|37.2882|-82.5968|baptist|422 KY-610|Jenkins|KY|41520|(606) 639-9772|http://fbcmyra.com
+o263118501283079|Monahill Memorial Freewill Baptist Church|37.8200|-82.0021|baptist|44 Dogpatch Rd|Logan|WV|25601|(304) 752-2713
+o263928455810137|Isom Presbyterian Church|37.1875|-82.8965|presbyterian||Isom|KY|41824|(606) 633-7442
+o26634740293447|Freedom Freewill Baptist Church|37.9107|-82.5488|baptist|Rt 3|Inez|KY|41224|(606) 298-5010
+o266385071480887|Prater Creek Baptist Church|37.6379|-82.7036|baptist|274 Orchard Br|Banner|KY|41603|(606) 874-3305|http://pcbaptist.org
+o267198245059989|First Presbyterian Church|37.6854|-82.7761|presbyterian|1430 N Lake Dr|Prestonsburg|KY|41653|(606) 886-2214|http://www.firstprescos.org
+o267909592192011|McAndrews Church of Christ|37.5676|-82.2673|churchofchrist|2659 Pond Creek Rd|McAndrews|KY|41543|(606) 353-6515|http://mcandrewschurchofchrist.worldbibleschool.org/
+o268189570461260|Blackey Baptist Church|37.4480|-82.0110|baptist|1027 Knox Creek Dr|Hurley|VA|24620|(276) 566-7254|http://www.blackeybaptistchurch.org/
+o269486938694551|Premium Baptist Youth|37.0687|-82.9197|baptist|160 High Hl|Whitesburg|KY|41858|(606) 633-5751
+o269497682538089|Biggs Church Of God|37.4092|-82.2393|pentecostal|Hwy 194E|Phyllis|KY|41524
+o270595909659738|Neon Reformed Presbyterian Church|37.1915|-82.7133|presbyterian|986 Highway 317|Neon|KY|41840|(606) 855-7242|http://www.neonreformed.com/
+o270929793993528|Riverside Baptist Church|37.5697|-82.6441|baptist|253 S Main St|Tram|KY|41663
+o272553506778603|Trinityfull Gospel Church|37.1547|-82.7643|pentecostal|101 Chip Dr|Thornton|KY|41855|(606) 633-2211
+o273316943194269|Little Garden Pentecostal Church Full Gospel Ministries|37.2079|-82.0116|pentecostal|1077 Little Garden Rd|Oakwood|VA|24631
+o273704871063327|Stone Coal Road Ch of Christ|37.5449|-82.4935||1150 Left Fork of Joes Crk|Pikeville|KY|41501|(606) 432-2662
+o273826721223285|Warfield Church of God|37.8432|-82.4180|pentecostal|KY-40|Warfield|KY|41267|(606) 395-6009
+o274894923536407|Sandy Valley Baptist Church|37.3182|-82.8976|baptist|31 Verna Mae Dr|Pippa Passes|KY|41844|(606) 497-5449
+o275545086365919|Hardy Church of Christ|37.6200|-82.2434|churchofchrist|2010 State Highway 319|Hardy|KY|41531|(606) 353-4143|https://hardy-church-of-christ.webnode.com/contact/
+o277504431497230|New Jerusalem Worship Temple|37.7861|-82.7808||611 KY-302|West van Lear|KY|41268|(606) 793-1850
+o278715895725340|Hueysville Church of Christ|37.4982|-82.8393|churchofchrist|Mulberry Ln|Hueysville|KY|41640||https://hueysvillechurchofchrist.org
+o279337041966838|Glory Bound Freewill Baptist Church|37.2652|-82.4321|baptist|6718 Elkhorn Creek|Ashcamp|KY|41512|(606) 754-0001|https://glory-bound-freewill-baptist-church.hub.biz/
+o279542204031836|Mt. Carmel Freewill Baptist Church|37.8492|-82.0017|baptist|401 City View Dr|Logan|WV|25601
+o279928683851181|Newtown Church|37.6273|-82.0858||1752 Mate Creek Rd|Matewan|WV|25678|(304) 785-1278
+o280055108413949|Grace Fellowship Teen Ministry|37.1916|-82.3041||1026 Backbone Rdg|Haysi|VA|24256|(276) 865-4500|http://www.m.gracefellowshiphaysi.org/cgi-sys/suspendedpage.cgi
+o280582917578955|Hemphill Free Will Baptist Church|37.2115|-82.7060|baptist|2580 KY-317|Jackhorn|KY|41825|(606) 855-4158
+o280946441369027|Peter Creek Presbyterian Ch|37.5135|-82.1519|presbyterian|38191 State Highway 194 E|Phelps|KY|41553|(606) 456-7433|http://www.facebook.com/petercreekpres
+o28106847542679|Refuge Church of God and Living Hope Ministries|37.8626|-82.5279|pentecostal|946 E Main St|Inez|KY|41224|(606) 791-5859|http://www.churchofgod.org/
+o281272628727368|Feds Creek Baptist Church Page|37.4006|-82.2056|baptist|3038 Fedscreek Rd|Steele|KY|41566|(606) 637-2044
+o30185029698698|Tom's Creek Freewill Baptist Church|37.8667|-82.7890|baptist|81 Church Dr|Paintsville|KY|41240|(606) 297-6101
+o30303003490949|Breaks Church of Christ|37.2945|-82.2802|churchofchrist|(37.294511|Breaks|VA|24607
+o30379551759267|Matewan United Methodist Church|37.6225|-82.1634|methodist|4749 Frist Ave|Matewan|WV|25678|(304) 426-4042|https://umcmission.org
+o31037154545611|Valleyview Freewill Baptist Church|37.1483|-82.4603|baptist|W Main St|Clintwood|VA|24228|(276) 926-8731|http://valleyviewfwbchurch.net
+o31209019738177|Coal Run Church of Christ|37.5166|-82.5653|churchofchrist|149 Church St|Pikeville|KY|41501|(606) 432-1876|http://coalrunchurchofchrist.org/
+o32283142544910|Hurricane Baptist Church - Wise|37.0033|-82.5370|baptist|6903 Hurricane Rd|Wise|VA|24293|(276) 328-2652|http://hurricanebaptistwise.com/
+o36441973190010|Calf Creek United Baptist|37.9238|-82.4955|baptist|3520 Tug River Rd|Inez|KY|41224|(606) 298-3030
+o37163611893856|Highland Avenue Free Will Baptist Church|37.6665|-82.7683|baptist|346 S Highland Ave|Prestonsburg|KY|41653|(606) 886-3013|http://www.highlandave.fwbchurch.com/
+o37668192759234|Flat Gap Baptist Church|37.9346|-82.8863|baptist|75 Flatgap Dr|Flatgap|KY|41219|(606) 265-4800
+o37733221236699|Little Dove United Baptist Church|37.7726|-82.2377|baptist|911 WV-65|Delbarton|WV|25661|(681) 416-3093|https://share.google/6kRObvVFeoMgg777p
+o39663957707396|RIVER of LIFE Free Will Baptist Church|37.4178|-82.6474|baptist|11680 Ky Route 979|Teaberry|KY|41660|(606) 587-2128
+o40469484953083|Upper Praise and Worship Center|37.3643|-82.4080||10519 Regina Belcher Hwy|Regina|KY|41522
+o41205878187513|Poor Bottom Freewill Baptist Church|37.3269|-82.4993|baptist|3786 Poor Bottom Rd|Elkhorn City|KY|41522|(606) 754-8817
+o42399472080215|Maytown First Baptist Church|37.5349|-82.7814|baptist|63 Cr-1224|Langley|KY|41645|(606) 285-5131|https://www.mapquest.com/.../maytown-first-baptist-church-351986838
+o43936456432241|Faith Life Church of Hindman|37.3869|-82.9449||3538 Possum Trot Rd|Leburn|KY|41831
+o43991208128678|Striker Bible Church|37.9572|-82.0523|nondenom|Crawley Creek Rd|Chapmanville|WV|25508|(304) 855-4197
+o4479849957360|Refuge Community Church|37.1923|-82.7132|nondenom|1032 Highway 317|Neon|KY|41840||http://refugeccneon.wordpress.com
+o45258328873564|Calvary Baptist Church|37.2761|-82.8942|baptist|4002 Highway 582|Pine Top|KY|41843|(606) 785-5975|http://www.calvarybaptist.org/
+o47347866828162|Butterfly Church of the Living God|37.5276|-82.7913||1983 Couchtown Rd|Busy|KY|41723|(606) 436-2357
+o47722631514721|Calvary Temple Church|37.1371|-82.8224||Sandlick Creek Rd|Whitesburg|KY|41858|(606) 633-0065|https://calvary-temple-church-of-god-mountain-assembly.hub.biz/
+o48067186472262|Rawl Church Of God In Jesus Name|37.6523|-82.2184|pentecostal|419 Dick Williamson Br|Williamson|WV|25661
+o48316214188252|Greenbriar Baptist Church|37.2074|-82.2295|baptist||Haysi|VA|24256
+o48447206952643|Pilgrim Home Community Church|37.9047|-82.4930|nondenom|4441 Turkey Creek|Inez|KY|41224|(606) 534-7990
+o49125712592351|McRoberts United Pentecostal Church|37.2030|-82.6804|pentecostal|2245 State Hwy 343|McRoberts|KY|41835
+o49270235110106|Faith First Baptist Church|37.3623|-82.4063|baptist|10678 Regina Belcher Hwy|Regina|KY|41522|(606) 754-8305|https://www.kybaptist.org/churches/faith-first-baptist-church-2
+o49763798063821|Clincho Miss|37.1670|-82.3614||16973 Dickenson Hwy|Clinchco|VA|24226|(276) 835-9582
+o50752826322620|Memorial United Methodist Church|37.6758|-82.2896|methodist|504 Gum St|Williamson|WV|25661|(304) 235-3521|http://www.gbgm-umc.org/memorial-wv
+o51465292386725|Sharondale Church of Christ|37.6117|-82.2681|churchofchrist|40 Little Mudlick Br|Belfry|KY|41514|(606) 353-9819|http://www.sharondale.org/
+o5230872496247|First Christian Church Prestonsburg|37.6719|-82.7773|disciples||Prestonsburg|KY
+o53425318986611|Central United Baptist Church|37.8445|-82.0156|baptist|2673 Logan Blvd|Logan|WV|25601|(304) 239-2457|http://www.centralubc.org/
+o53468157078724|Bells Chapel Freewill Baptist Church|37.9160|-82.7569|baptist|6440 Highway 23|Lowmansville|KY|41232|(606) 673-3724
+o54898597891819|Whitman Freewill Baptist Church|37.8171|-82.0244|baptist|320 Farley Rd|Whitman|WV|25652|(304) 239-3000
+o55096312640337|Dorton General Baptist Church|37.2715|-82.5759|baptist|Jenkins Hwy|Jenkins|KY|41520|(606) 794-9806
+o55113611349708|Freeburn Church of God|37.5600|-82.1472|pentecostal|43095 KY-194|Freeburn|KY|41528|(606) 456-7078
+o55362506578602|Grace Baptist Church|37.3075|-82.1478|baptist|27071 Riverside Dr|Grundy|VA|24614|(276) 935-8708|http://www.gracebaptistsumter.org/
+o55529807832549|First Presbyterian Church of Pound|37.1031|-82.5965|presbyterian|10619 State Rte T 693|Pound|VA|24279|(276) 207-0721|http://pcusa.org
+o56609515297527|Meally Freewill Baptist|37.7955|-82.7464|baptist|3910 KY-40|Meally|KY|41234|(606) 789-1757
+o57547451734482|New Beginnings Assembly of God|37.1714|-82.6359|pentecostal|79 Freedom Ln|Jenkins|KY|41537|(606) 832-9138
+o58091056632068|Tabernacle of Truth Church|37.3458|-82.3631||15777 Ferrells Creek Rd|Belcher|KY|41513
+o5868440509949|Kitchen Community Church|37.9825|-82.0319|nondenom|Kitchen Hill Road|Chapmanville|WV|25508|(304) 855-7238
+o5958555061283|Nolan Free Will Baptist Church|37.7403|-82.3309|baptist|30 Nolan St|Williamson|WV|25661|(304) 235-2919|http://www.nolanfwbchurch.com
+o59684257389342|Upper Grapevine Church of Christ|37.4545|-82.2876|churchofchrist|19267 Grapevine Rd|Phyllis|KY|41554|(606) 835-4405
+o59958360193940|Forgiven Ministries41858|37.1177|-82.8230||102 E Main St|Whitesburg|KY|41858
+o60560819260268|Sidney Missionary Baptist Church|37.6196|-82.3519|baptist|17429 E Big Creek Rd|Sidney|KY|41564|(606) 552-3302|http://www.sidneymissionarybaptistchurch.com/
+o60938350622771|Holy Sacrament Catholic Church|37.9388|-82.0114|catholic|2111 Thunder Rd|Chapmanville|WV|25508|(304) 752-3571
+o61033441199520|First Baptist Church of Forest Hills|37.6347|-82.2935|baptist|1940 Forest Hills Rd|Forest Hills|KY|41527|(606) 257-1353|http://fbcforesthillsky.com/
+o61199045397612|Little Hannah Old Regular Baptist Church|37.4457|-82.5422|baptist|331 Left Fork of Island Crk|Pikeville|KY|41501|(606) 213-0807|https://oldregularbaptist.com/
+o63410233812494|First Church of God|37.1916|-82.7127|pentecostal|13 Rescue St|Neon|KY|41840|(606) 855-4791
+o63824825755884|Jubilee Christian Assembly|37.4438|-82.5052||1978 S Mayo Trail|Pikeville|KY|41501|(606) 437-0292
+o6385386212890|Bethel Temple Church|37.7479|-82.3248||Big Splint Holw|Williamson|WV|25661|(304) 235-3970|http://betheltemplechurchministries.org
+o64309943970009|Lower Toler Church of Christ|37.5031|-82.6292|churchofchrist|1816 Toler Creek Rd|Harold|KY|41635|(606) 478-3838|https://www.21stcc.com/ccusa/ccusa_lookup.cfm
+o65292470559668|Whitesburg Church of the Nazarene|37.1207|-82.8537|nazarene|379 Hwy. 931 S. Whitesburg KY|Whitesburg|KY|41858
+o65832552431615|Auxier Freewill Baptist Church|37.7364|-82.7576|baptist|83 Grace Ave|Auxier|KY|41653|(606) 886-3490|http://www.auxierfwbchurch.com
+o66675765078317|Promise Land Ministries International|37.1504|-82.4557||Jettie Baker Main Street|Clintwood|VA|24228|(276) 926-6828|http://promiselandministryinternational.com/site/cs/contactus.asp
+o68569754060867|St James Episcopal Church|37.6657|-82.7731|episcopal|256 S Arnold Ave|Prestonsburg|KY|41653|(419) 560-6381|https://www.episcopalassetmap.org/dioceses/diocese-lexington/list/st-james-episcopal-church
+o69333200068198|Inez Freewill Baptist Church|37.8628|-82.5277|baptist|937 E Main St|Inez|KY|41224|(606) 298-7358
+o70019950072438|United Christian Church|37.3771|-82.7393||156 Meades Btm|Hi Hat|KY|41636|(606) 452-1080|https://www.facebook.com/United.Christian.hihat.ky/
+o70726866194264|Burdine Church of God of Prophecy|37.1872|-82.6065|pentecostal||Jenkins|KY|41517|(606) 616-1877
+o70846053348575|Vogel Day United Methodist Church|37.5290|-82.6216|methodist|163 1st St|Harold|KY|41635|(606) 478-5197
+o72333667182229|Cornerstone Christian Center|37.9334|-82.3315|||Dingess|WV
+o72374408489170|Fifth Avenue Church of Christ|37.6747|-82.2767|churchofchrist|11 W Fifth Ave|Williamson|WV|25661|(304) 235-1545
+o73491954378762|Peeks Branch Alliance Church|37.2132|-82.5949||McPeeks Branch|Burdine|KY|41517
+o73710439982255|Virgie Alliance Church|37.3333|-82.5809||610 High St|Virgie|KY|41572|(606) 639-9316
+o74496197080521|Old Route 3 Independent Baptist Church|37.8881|-82.5551|baptist|1913 Rockcastle Rd|Inez|KY|41224
+o74623132035709|Fitzpatrick First Baptist Church|37.6706|-82.8081|baptist|1063 Big Branch Abbott Crk|Prestonsburg|KY|41653|(606) 886-6204|http://www.fitzpatrickbaptist.com/
+o74677474113481|Mountain View Freedom Of Worship Church|37.1896|-82.4114||109 Skeetrock Rd|Clintwood|VA|24228
+o76159837133493|Brushy Creek Baptist Church|37.6640|-82.4683|baptist|8408 Brushy Rd|Varney|KY|41571|(606) 631-4224
+o76437127704893|Connection Church|37.4729|-82.5323||220 S Mayo Trail|Pikeville|KY|41501|(606) 437-2600|https://www.ourconnection.church/
+o77145211499542|Leckieville Freewill Baptist Church|37.6616|-82.2675|baptist||South Williamson|KY|41514|(606) 237-8477
+o77644660065781|Coleman's Chapel|37.2084|-82.1857||1012 Viers Branch Rd|Vansant|VA|24656|(276) 597-8888
+o78285509919752|Bethel Baptist Chapel|37.2777|-82.0991|baptist|2148 Coon Branch Rd|Grundy|VA|24614|(276) 566-8002
+o79044425381720|Zion United Baptist Church|37.9196|-82.5688|baptist||Tomahawk|KY|41262
+o79196930282827|Williamson Seventh-day Adventist Church|37.6705|-82.2736|adventist|115 Brook St|Williamson|WV|25661|(304) 235-3497|http://williamson22.adventistchurchconnect.org/
+o79414815614812|First Baptist Church|37.6459|-82.2648|baptist|90 Black Gem Rd|Belfry|KY|41514|(606) 237-4577|http://www.belfryfbc.com/contact-us
+o79477745812111|Pleasant Valley Church|37.3965|-82.4336||605 Harolds Branch Rd|Pikeville|KY|41501
+o79903082799277|Victory Baptist Church|37.5223|-82.5638|baptist|281 Childers Rd|Pikeville|KY|41501|(606) 432-0773|http://www.victorybaptistpikeville.com
+o81216036538826|Nolan Street Church|37.7430|-82.3329||249 W Nolan St|Williamson|WV|25661||http://www.nolanstreetchurch.com/
+o81377641009665|Buck Branch United Baptist Church|37.8749|-82.5181|baptist||Inez|KY|||http://www.buckbranchlabs.com/
+o82605848026697|Glory Church|37.4863|-82.5294||231 Redale Rd|Pikeville|KY|41501|(606) 205-5842|http://glorychurchpike.com/visit
+o83546493273983|New Harvest Church|37.2209|-82.1390||4519 Lovers Gap Rd|Vansant|VA|24656|(276) 312-7787|https://giv.li/ibem7u
+o83642227072815|Piney Community Church|37.9962|-82.1067|nondenom|112 Piney Fork Rd|Harts|WV|25508|(304) 855-8081
+o83898025232988|Dwale Community Church|37.1942|-82.4143|nondenom|579 Skeetrock Rd|Clintwood|VA|24228|(276) 926-6533
+o84825979660499|Jacks Creek Baptist Church|37.3276|-82.7404|baptist|2899 KY-1498|Bevinsville|KY|41606|(606) 452-4110
+o86138988296636|Neon United Methodist Church|37.1900|-82.7153|methodist|826H Main St|Fleming-Neon|KY|41840|(606) 639-8096|http://www.faithstreet.com/church/fleming-baptist-church-neon-ky
+o8646218794875|Gulnare Free Will Baptist Church|37.6283|-82.5477|baptist|111 Sycamore Rd|Pikeville|KY|41501
+o86662243630604|Fleming Baptist Church|37.1915|-82.7044|baptist|675 State Hwy 343|Fleming-Neon|KY|41840|(606) 213-8739
+o87782616021568|New Beginning Church of God|37.5929|-82.3713|pentecostal||Sidney|KY|||https://www.facebook.com/steve.charles.98031
+o88492806675535|Third Avenue Freewill Baptist Church|37.6675|-82.7715|baptist|195 S Central Ave|Prestonsburg|KY|41653|(606) 886-6566
+o88665718802962|Caney Creek Freewill Baptist Church|37.3322|-82.5620|baptist|175 Booker Frk|Pikeville|KY|41501|(606) 639-8118|https://www.youtube.com/channel/UC6brjoUW11eJ38JcmbIl8Jg
+o88780156603355|Elevate Church|37.6840|-82.7769||1332 N Lake Dr|Prestonsburg|KY|41653||http://elevatechrist.org/
+o89358935764680|Grace Baptist Temple|37.6751|-82.2907|baptist|1618 Fourth Ave|Williamson|WV|25661|(304) 235-2537|http://gbtwv.com/
+o89482679135927|Solid Rock Independent Church|37.8147|-82.7763||1011 Ky Route 1145|Paintsville|KY|41240
+o89590285055298|Paintsville First Church of the Nazarene|37.8161|-82.8062|nazarene|421 College St|Paintsville|KY|41240|(606) 789-9245|http://www.nazarene.org
+o90110535869883|Upper Crawley Creek Community Church|37.9232|-82.0687|nondenom|42 Robert Adams Dr|Chapmanville|WV|25508|(304) 855-7866
+o90653391974494|Ferbie Chapel Church|37.0932|-82.5595|baptist|10145 Ferbie Rd|Pound|VA|24279|(276) 796-9201|https://ferbie-chapel-church.hub.biz/
+o90726575156218|Bluesprings Freewill Baptist Church|37.5638|-82.1924|baptist|5672 State Highway 1056|Ransom|KY|41558|(606) 427-9940
+o91544058826859|Wheelwright Freewill Baptist Church|37.3523|-82.7160|baptist|21 Lees Lndg|Bypro|KY|41612|(606) 452-4888|https://wheelwright.fwbchurch.com
+o92641562387305|First United Methodist Church|37.8137|-82.8087|methodist|505 Main St|Paintsville|KY|41240|(606) 789-4354|http://www.paintsvillefumc.org
+o92902332724073|Whitehouse Community Church|37.8715|-82.6973|nondenom|612 Whitehouse Rd|Paintsville|KY|41240|(606) 297-7664
+o93291732207093|Truth Tabernacle Apostolic Church|37.6726|-82.2781|pentecostal|603 Logan St|Williamson|WV|25661|(606) 625-0011
+o93686348593372|Hubbards Chapel|37.0524|-82.5637||8713 Hubbard Hollow Rd|Pound|VA|24279|(276) 796-4400
+o94620310215365|Tomahawk Missionary Baptist Church|37.8674|-82.5968|baptist|2026 Rock House Rd|Tomahawk|KY|41262|(606) 298-7484|http://www.tomahawkmbc.com/
+o94704732339209|Community Lighthouse Church|37.5950|-82.2737||28 Church St|Huddy|KY|41535|(606) 519-3089|http://www.communitylighthouseministries.org/
+o95549818801541|Red Bush Enterprise Baptist|37.9401|-82.9510|baptist|10729 KY-172|Flatgap|KY|41219|(606) 265-4600
+o96641142307219|Deliverance Tabernacle Church Homecreek|37.3578|-82.0835|pentecostal|8401 Home Creek Rd|Grundy|VA|24614|(276) 530-7904
+o96929657248044|Dry Fork Church|37.2175|-82.0696|baptist|2782 Dry Fork Rd|Vansant|VA|24656|(276) 312-1449
+o97867896672183|Sandlick Presbyterian Church|37.1814|-82.2738|presbyterian|2222 State Hwy 607|Haysi|VA|24220|(276) 409-5338|https://www.sandlickpresbyterianchurch.org/visit
+o98169086450134|Harman Freewill Baptist Church|37.3030|-82.1835|baptist|2384 Bull Creek Rd|Grundy|VA|24614|(276) 531-9823
+w1009178949|Calvary Baptist Church of Betsy Layne|37.5568|-82.6297|baptist|80 Pike Floyd Hollow|Betsy Layne|KY|41605|(606) 478-5389|https://www.mapquest.com/.../calvary-southern-baptist-church-356721810
+w1011399114|Highland Church|37.6065|-82.3257|||Williamson|KY|41519|(606) 353-7011|https://sites.google.com/site/highlandpresbyterian/
 w1016660026|Walnut Grove Church|37.9089|-82.3782|||Warfield|WV
 w1047495365|Christ Temple Church of God|37.6717|-82.2737|churchofchrist||Williamson|WV
 w1062254258|Pilgrims Home Church of Old Regular Baptist|37.4927|-82.6526|baptist||Pikeville|KY
-w1062257510|Owsley Church|37.5107|-82.5902|||Coal Run Village|KY
+w1062257510|Owsley Church|37.5107|-82.5902|||Coal Run Village|KY|41501
 w1075129547|Wesley United Methodist|37.6146|-82.7277|methodist||Allen|KY
-w1085922108|Davis Chapel|37.0447|-82.4941|||Wise|VA
-w1104141301|Saint Francis of Assisi Catholic Church|37.4993|-82.5344|catholic|137 Bryan Street|Pikeville|KY|41501|(606) 437-6117
-w1104143600|Saint Martha Catholic Church|37.6632|-82.7328|catholic|60 Martha's Vineyard|Prestonsburg|KY|41653|(606) 874-9526
-w1104145790|Saint Michael Catholic Church|37.8115|-82.7993|catholic|720 Washington Avenue|Paintsville|KY|41240|(606) 789-4455
+w1085922108|Davis Chapel|37.0447|-82.4941|baptist|8307 Chaho Rd|Wise|VA|24230|(276) 395-3846
+w1104141301|Saint Francis of Assisi Catholic Church|37.4993|-82.5344|catholic|137 Bryan Street|Pikeville|KY|41501|(606) 437-6117|http://stfrancispikeville.org/
+w1104143600|Saint Martha Catholic Church|37.6632|-82.7328|catholic|60 Martha's Vineyard|Prestonsburg|KY|41653|(606) 874-9526|http://www.prestonsburg.cdlex.org
+w1104145790|Saint Michael Catholic Church|37.8115|-82.7993|catholic|720 Washington Avenue|Paintsville|KY|41240|(606) 789-4455|https://st-michael-s-catholic-church-ky.hub.biz/
 w1104206993|Saint George Catholic Church|37.1731|-82.6332|catholic|22 Dotty Lane|Jenkins|KY|41537|(606) 832-2409||We-Th 09:00; Fr 12:00; Sa-Mo 09:00; Tu off
-w1115262293|Pikeville United Methodist Church|37.4780|-82.5186|methodist||Pikeville|KY
-w1115262294|New Beginnings Church|37.4781|-82.5180|||Pikeville|KY
+w1115262293|Pikeville United Methodist Church|37.4780|-82.5186|methodist|107 Main St|Pikeville|KY|41501|(606) 437-7315|http://www.pikevilleumc.org/
+w1115262294|New Beginnings Church|37.4781|-82.5180||116 Main St|Pikeville|KY|41501|(606) 727-2100|http://NBFC.church/
 w1306417439|Grundy Bible Church|37.2750|-82.1039|nondenom||Grundy|VA
-w1319391794|Valley View Church|37.1490|-82.4708|baptist|4964 Dickenson Highway|Clintwood|VA|24228
-w1320204380|Cherryville Missionary Baptist Church|37.9875|-82.5940|baptist||Louisa|KY
+w1319391794|Valley View Church|37.1490|-82.4708|baptist|4964 Dickenson Highway|Clintwood|VA|24228|(276) 926-8731|http://valley-viewchurch.com/
+w1320204380|Cherryville Missionary Baptist Church|37.9875|-82.5940|baptist|7777 State Hwy 1690|Louisa|KY|41230|(606) 673-3979
 w1359209171|Ivyton Baptist Church|37.7089|-82.9782|baptist|15 Church House Road|Salyersville|KY|41465
-w1388663533|Grundy Baptist Church|37.2773|-82.0949|baptist||Grundy|VA
+w1388663533|Grundy Baptist Church|37.2773|-82.0949|baptist|1283 Edgewater Dr|Grundy|VA|24614|(276) 935-2908|http://www.grundybaptist.org/
 w1414745105|Saint Marys Catholic Church|37.8236|-82.0602|catholic||Holden|WV
-w1420294220|Faith Bible Church|37.1660|-82.3576|nondenom|279 Number Ten Street|Clinchco|VA|24226
+w1420294220|Faith Bible Church|37.1660|-82.3576|nondenom|279 Number Ten Street|Clinchco|VA|24226|(276) 835-9665|http://www.faithbiblechurch.com
 w1420294248|Clinchco Missionary Baptist|37.1666|-82.3614|baptist|16947 Dickenson Highway|Clinchco|VA|24226
-w1427327829|Tabernacle Church|37.6660|-82.7722|||Prestonsburg|KY
+w1427327829|Tabernacle Church|37.6660|-82.7722||266 S Lake Dr|Prestonsburg|KY|41653|(606) 263-1142
 w1446538895|Lick Fork Church|37.0861|-82.4873|||Clintwood|VA
 w1451603518|Guiding Light Community Church|37.2993|-82.3373|nondenom||Elkhorn City|KY
 w1451603525|East Elkhorn (Freewill Baptist Church)|37.3033|-82.3390|baptist||Elkhorn City|KY
-w1451672237|Sulphur Springs Independent Baptist Church|37.2960|-82.3618|baptist||Elkhorn City|KY
+w1451672237|Sulphur Springs Independent Baptist Church|37.2960|-82.3618|baptist|965 W Russell St|Elkhorn City|KY|41522|(606) 754-9800|http://www.sulphurspringschurch.com
 w1451939972|Elkhorn City Church of Christ|37.3021|-82.3508|churchofchrist||Elkhorn City|KY
 w1451939988|Elkhorn City Church of God|37.3035|-82.3488|pentecostal||Elkhorn City|KY
-w1472748920|Hannah Church|37.9117|-82.1360|||Logan|WV
+w1472748920|Hannah Church|37.9117|-82.1360|baptist|5380 Harts Creek Rd|Logan|WV|25524|(304) 855-5101
 w1474961477|Elk Creek Church|37.7310|-82.1366|||Delbarton|WV
 w1475299669|Oakwood Presbyterian Church|37.2114|-82.0040|presbyterian|10889 Riverside Drive|Oakwood|VA|24631
-w1490408387|First Assembly of God|37.5591|-82.7569|pentecostal|440 KY Route 122|Martin|KY|41649
-w1505423309|Jenkins United Methodist Church|37.1724|-82.6325|methodist|9464 KY-805|Jenkins|KY
+w1490408387|First Assembly of God|37.5591|-82.7569|pentecostal|440 KY Route 122|Martin|KY|41649|(606) 793-8148
+w1505423309|Jenkins United Methodist Church|37.1724|-82.6325|methodist|9464 KY-805|Jenkins|KY|41537|(606) 633-0240
 w1505423310|Jenkins First Baptist Church|37.1721|-82.6329|baptist|9558 KY-805|Jenkins|KY||||Su 11:00
 w1527314711|Russell Prater Church|37.2244|-82.2360|baptist|1023 Arcade Road|Haysi|VA|24256|||Sa[4]; Su[4]
 w1527322113|Haysi Church of Christ|37.2092|-82.2869|churchofchrist|129 O'Quinn Street|Haysi|VA|24256
-w1527355451|Emmanuel Church|37.2117|-82.3318|baptist|5423 Big Ridge Road|Haysi|VA|24256
+w1527355451|Emmanuel Church|37.2117|-82.3318|baptist|5423 Big Ridge Road|Haysi|VA|24256|(276) 210-0690|https://oldregularbaptist.com/
 w1527355643|Little Freedom Church|37.1883|-82.0839|baptist|4443 Deskins Road|Vansant|VA|24656
 w1527360190|Bethlehem Church|37.2872|-82.1512|baptist|1082 Bethlehem Church Rd|Grundy|VA|24614
-w1562946066|Calvery Baptist Church|37.9521|-82.0172|baptist||Chapmanville|WV
-w1562946404|Abbot Creek Freewill Baptist Church|37.6846|-82.8192|baptist|1790 Abbott Creek Road|Prestonsburg|KY|41653
+w1562946066|Calvery Baptist Church|37.9521|-82.0172|baptist|99 Sunset Ct|Chapmanville|WV|25508|(304) 855-7353|http://www.calvarybaptistchapmanville.org/
+w1562946404|Abbot Creek Freewill Baptist Church|37.6846|-82.8192|baptist|1790 Abbott Creek Road|Prestonsburg|KY|41653|(606) 886-6168|https://twitter.com/AbbottCreekFWB
 w1564132164|Chapmanville United Baptist|37.9607|-82.0225|baptist||Chapmanville|WV
 w1589201720|Big Elk Old Zion United Baptist Church|37.8904|-82.4649|baptist||Warfield|KY
 w1591949578|Sutton Mission|37.4108|-82.4570|||Pikeville|KY
 w1596145994|Temple Bell Church|37.9612|-82.4845|||Inez|KY
-w243420977|Boldman Freewill Baptist Church|37.5294|-82.6220|baptist|142 Church Street|Harold|KY|41635
-w383996382|Betsy Layne Freewill Baptist|37.5504|-82.6337|baptist||Betsy Layne|KY
-w383996384|Betsy Layne Church of Christ|37.5523|-82.6308|churchofchrist||Betsy Layne|KY
-w392190048|First United Methodist Church|37.6747|-82.2799|methodist||Williamson|WV
+w243420977|Boldman Freewill Baptist Church|37.5294|-82.6220|baptist|142 Church Street|Harold|KY|41635|(606) 478-9130
+w383996382|Betsy Layne Freewill Baptist|37.5504|-82.6337|baptist|Cr-1112M|Betsy Layne|KY|41635|(606) 478-2532|https://betsy-layne-freewill-baptist-church-ky.hub.biz
+w383996384|Betsy Layne Church of Christ|37.5523|-82.6308|churchofchrist|US-23|Betsy Layne|KY|41605|(606) 478-9843|http://www.church-of-christ.org
+w392190048|First United Methodist Church|37.6747|-82.2799|methodist|101 Second Ave|Williamson|WV|25661|(304) 235-2560
 w392190059|Sacred Heart Catholic Church|37.6762|-82.2782|catholic|160 West 4th Avenue|Williamson|WV|25661|(304) 235-3027|http://www.sacredheartwilliamson.com/
 w392190060|Saint James African Methodist Episcopal Church|37.6745|-82.2749|methodist||Williamson|WV
 w392190061|Saint Pauls Episcopal Church|37.6769|-82.2781|episcopal||Williamson|WV
-w392384672|Word of Life Church|37.8479|-82.0159|||Mount Gay|WV
-w392535688|Connolly Memorial Baptist Church|37.7117|-82.1841|baptist||Delbarton|WV
+w392384672|Word of Life Church|37.8479|-82.0159||518 Mud Fork Rd|Mount Gay|WV|25601|(304) 752-4927|http://www.wolwv.org/
+w392535688|Connolly Memorial Baptist Church|37.7117|-82.1841|baptist||Delbarton|WV|25670|(304) 475-4266|https://www.delbartonwv.us/business/connolly-memorial-baptist-church
 w438224702|Parsley Bottom Freewill Baptist Church|37.7884|-82.2659|baptist||Williamson|WV
 w462720274|Mt Zion Church|37.0801|-82.6605|baptist||Pound|VA
 w476250831|Maryatta Church|37.8559|-82.0686|||Verdunville|WV
-w543631295|House of Refuge Place for New Beginnings|37.8134|-82.8076|||Paintsville|KY
-w543631300|Highland Church of Christ|37.8171|-82.7887|churchofchrist||Paintsville|KY
+w543631295|House of Refuge Place for New Beginnings|37.8134|-82.8076||416 Main St|Paintsville|KY|41240|(606) 789-9777|http://houseofrefugepaintsville.weebly.com/
+w543631300|Highland Church of Christ|37.8171|-82.7887|churchofchrist|821 Euclid Ave|Paintsville|KY|41240|(606) 789-6433
 w547089477|Gladyfork Freewill Baptist Church|37.0916|-82.6297|baptist||Pound|VA
 w547106865|Calvary Baptist Church|37.0917|-82.6515|baptist||Pound|VA||||Su 11:00
-w556298154|Greasy Creek Freewil Baptist Church|37.3851|-82.4900|baptist|3169 Shelby Dry Fork|Shelbiana|KY|41562|||Tu 19:00; Sa 19:00; Su 10:00; Su 11:00
+w556298154|Greasy Creek Freewil Baptist Church|37.3851|-82.4900|baptist|3169 Shelby Dry Fork|Shelbiana|KY|41562|(606) 433-1583||Tu 19:00; Sa 19:00; Su 10:00; Su 11:00
 w705642289|Delbarton United Baptist Church|37.7129|-82.1867|baptist||Delbarton|WV
 w741348204|Little Rock Regular Baptist Church|37.1576|-82.7391|baptist||Fleming-Neon|KY|||||w
-w743453735|First Baptist Church|37.1158|-82.8208|baptist||Whitesburg|KY
-w743585094|Thornton Regular Baptist Church|37.1365|-82.7643|baptist||Whitesburg|KY
+w743453735|First Baptist Church|37.1158|-82.8208|baptist|170 Madison St|Whitesburg|KY|41858|(606) 633-2277|http://whitesburgfbc.org/
+w743585094|Thornton Regular Baptist Church|37.1365|-82.7643|baptist|532 Mayking Btm|Whitesburg|KY|41837
 w743585108|Mayking Baptist Church|37.1336|-82.7641|baptist||Whitesburg|KY
 w744412874|Grace Way United Methodist Church|37.5325|-82.7867|methodist||Langley|KY
-w748807755|Whitesburg United Methodist|37.1178|-82.8249|methodist||Whitesburg|KY
-w748848779|Graham Memorial Presbyterian Church|37.1175|-82.8269|presbyterian||Whitesburg|KY
-w781142863|Emmanuel Baptist Church|37.1708|-82.6349|baptist||Jenkins|KY
-w781285399|Elkhorn City Baptist Church|37.3041|-82.3491|baptist||Elkhorn City|KY
-w781353334|Hindman First Baptist Church|37.3349|-82.9837|baptist||Hindman|KY
-w782210451|Caney Baptist Church|37.3272|-82.8835|baptist||Pippa Passes|KY
-w886271344|Buchanan Church|37.2644|-82.1073|||Grundy|VA
+w748807755|Whitesburg United Methodist|37.1178|-82.8249|methodist|283 Main St|Whitesburg|KY|41858|(606) 633-2348|http://www.umc.org
+w748848779|Graham Memorial Presbyterian Church|37.1175|-82.8269|presbyterian|18 Broad Way|Whitesburg|KY|41858|(606) 633-2142|http://first-pres.org
+w781142863|Emmanuel Baptist Church|37.1708|-82.6349|baptist|Hwy 805|Jenkins|KY|41537|(606) 832-4318
+w781285399|Elkhorn City Baptist Church|37.3041|-82.3491|baptist|200 Patty Loveless Dr|Elkhorn City|KY|41522|(606) 754-4781
+w781353334|Hindman First Baptist Church|37.3349|-82.9837|baptist|130 W Main St|Hindman|KY|41822|(606) 785-5689|http://www.hindmanfirstbaptist.com/
+w782210451|Caney Baptist Church|37.3272|-82.8835|baptist|4744 Highway 899|Pippa Passes|KY|41844|(606) 368-2212|https://youtube.com/@caney-basptist-church
+w886271344|Buchanan Church|37.2644|-82.1073|presbyterian|21223 Anchorage Cir|Grundy|VA|24614|(276) 935-2293
 w914293703|Rugby Church|37.0485|-82.4502|||Clintwood|VA
-w914294113|Millard Peuther Chapel|37.1165|-82.4068|||Clintwood|VA
+w914294113|Millard Peuther Chapel|37.1165|-82.4068||842 DC Caney Ridge Rd|Clintwood|VA|24228|(276) 835-9127
 w914294563|Tarpon Freewill Baptist Church|37.1855|-82.3494|baptist||Clinchco|VA
 w914295216|Looney Chapel|37.2102|-82.1144|||Vansant|VA
-w914296541|Vansant Baptist Church|37.2259|-82.0985|baptist|1471 Lovers Gap Road|Vansant|VA|24656
-w914296542|Vansant Church of Christ|37.2272|-82.0990|churchofchrist|1383 Lovers Gap Road|Vansant|VA|24656
+w914296541|Vansant Baptist Church|37.2259|-82.0985|baptist|1471 Lovers Gap Road|Vansant|VA|24656|(276) 597-7600|http://www.vansantbaptist.org/
+w914296542|Vansant Church of Christ|37.2272|-82.0990|churchofchrist|1383 Lovers Gap Road|Vansant|VA|24656|(276) 597-7960|http://www.vansantchurch.com/
 w914773912|Bull Creek Church|37.2979|-82.1928|||Grundy|VA

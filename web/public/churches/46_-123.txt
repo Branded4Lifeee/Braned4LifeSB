@@ -1,8 +1,8 @@
-n11057688201|New Hope City Church|46.1388|-122.9335||1416 Commerce Avenue|Longview|WA|98632||http://www.newhopecitychurch.com
-n11072203102|Renewal City Church|46.1339|-122.9361|||Longview|WA
+n11057688201|New Hope City Church|46.1388|-122.9335||1416 Commerce Avenue|Longview|WA|98632|(360) 425-7005|http://www.newhopecitychurch.com
+n11072203102|Renewal City Church|46.1339|-122.9361||1101 Commerce Ave|Longview|WA|98632|(360) 431-6537|https://www.rcclongview.org/contact
 n12371960192|Iglesia de Avivamiento|46.1349|-122.9355|||Longview|WA||||||es
-n14481813174|The Salvation Army|46.1411|-122.9291|salvation||Longview|WA
-n1815297268|First Church of God|46.5639|-122.2957|pentecostal||Morton|WA
+n14481813174|The Salvation Army|46.1411|-122.9291|salvation|1639 10th Ave|Longview|WA|98632|(360) 423-3990|https://give-nw.salvationarmy.org/give/166929/
+n1815297268|First Church of God|46.5639|-122.2957|pentecostal|1251 Main Ave|Morton|WA|98356|(360) 496-5160
 n1815297269|Morton Seventh-day Adventist Church|46.5639|-122.2918|adventist||Morton|WA
 n356540486|Logan Hill Church|46.6595|-122.8335|||Chehalis|WA
 n4592025390|Springs of Living Water Chapel|46.7299|-122.9437|||Centralia|WA
@@ -10,189 +10,273 @@ n5759472140|LifeCenter|46.5351|-122.7623|||Toledo|WA
 n7778373582|Calvery Chapel|46.1404|-122.9041|||Kelso|WA
 n9223038347|River of Life|46.6666|-122.9710||49 Northeast Division Street|Chehalis|WA|98532|(360) 748-9337
 n9223038356|Iglesia de Dios Pentecostes Peniel|46.6658|-122.9704|pentecostal|536 North Market Boulevard|Chehalis|WA|98532|(360) 304-1349||||es
-n9247487036|Faith Temple Word of Life Center|46.7126|-122.9620|||Centralia|WA
-n9310042646|St. Mary's Church|46.7196|-122.9610|||Centralia|WA
+n9247487036|Faith Temple Word of Life Center|46.7126|-122.9620||519 W Cherry St|Centralia|WA|98531|(360) 330-2667|https://www.yellowpages.com/centralia-wa/mip/faith-temple-word-of...
+n9310042646|St. Mary's Church|46.7196|-122.9610|catholic|225 N Washington Ave|Centralia|WA|98531|(360) 748-4953|http://wlpcatholic.org
 n9555515909|Shekinah Christian Center|46.1307|-122.9248||1015 3rd Avenue|Longview|WA|98632|(360) 423-1300|https://shekinahchristiancenter.com|Mo-Fr 09:00-15:00; Su 08:00-13:00
-r13434622|First United Methodist Church|46.7135|-122.9629|methodist||Centralia|WA
-r6307484|Central Christian Church|46.1476|-122.9079||401 Crawford Street|Kelso|WA|98626|(360) 425-3420
-r6724962|Robert Gray Baptist Church|46.1696|-122.9935|baptist||Longview|WA
-r7162852|Grace Lutheran|46.1336|-122.9565|lutheran||Longview|WA
-w1081932613|Sacred Heart Church|46.4917|-122.9393|catholic||Winlock|WA
-w1123188836|Longview Bible Baptist Church|46.1602|-122.9982|baptist||Longview|WA
-w113824867|St. Mary Catholic Church|46.2756|-122.9004|catholic||Castle Rock|WA
+o102047513402761|In Spirit and Truth Ministries Church|46.8896|-122.6910||210 Centre St N|Rainier|WA|98576|(360) 764-0480
+o103115754730640|The Fountain Church|46.9947|-122.9170||6005 Tyee Dr SW|Tumwater|WA|98512|(360) 280-7113|http://fountainchurch.com
+o110206797034476|God's Place Ministries|46.5351|-122.7620||100 Oyler Rd|Ethel|WA|98542|(360) 978-4216|http://godsplaceministries.com/
+o115714204373280|Christ Covenant Church - Lewis County|46.7491|-122.9513||233 S Market Blvd|Chehalis|WA|98532|(360) 520-5440
+o118184504882888|Riverside Community Church|46.0887|-122.9394|nondenom|305 W 3rd St|Rainier|OR|97048|(503) 556-1216|http://riversiderainier.com/
+o119871988024677|First Baptist Church|46.8684|-122.8447|baptist|15000 Old Highway 99 SE|Tenino|WA|98589|(360) 264-2886|http://www.garbc.org
+o120087556933448|Christ Covenant Church - Lewis County|46.6598|-122.9623||233 S Market Blvd|Chehalis|WA|98532|(360) 520-5440
+o122514093663328|Reign Church|46.1527|-122.9001||1209 N Minor Rd|Kelso|WA|98626|(360) 577-0620|http://reign.church/
+o131485104025051|Love Church in Roy|46.9958|-122.5562||9414 282nd St S|Roy|WA|98580
+o142158283184131|Unity|46.7086|-122.9586||800 S Pearl St|Centralia|WA|98531|(360) 330-5259|https://unityconsultingllc.com
+o143743022458438|The Potter's House|46.7112|-122.9650||902 Alder St|Centralia|WA|98531|(360) 736-0185|http://www.CentraliaOBC.org/
+o144392548660445|New Beginnings Church|46.6636|-122.9751||603 NW St Helens Ave|Chehalis|WA|98532|(360) 748-7831|http://go2newbc.com/
+o14879811757525|Grace Bible Church|46.1915|-122.9150|nondenom||Kelso|WA||(360) 423-4035|http://gracebiblechurchnw.com/
+o150299961853064|Life Center|46.7184|-122.9586||201 N Rock St|Centralia|WA|98531|(360) 736-5898|http://www.yourlifecenter.com/
+o163827755880107|Chuukese New Life in Christ Church|46.1291|-122.9330||951 Delaware St|Longview|WA|98632|(971) 716-3931|http://www.newandlivingwaychurch.org
+o164883089431196|iGnite Church On Fire|46.9376|-122.5916||602 103rd Ave NE|Yelm|WA|98597|(360) 458-5010|http://ignitechurchonfire.org
+o165388494111282|Templo Cristiano Emanuel|46.1290|-122.9397|pentecostal|814 15th Ave|Longview|WA|98632|(360) 846-0500||||es
+o169099495570768|Cornerstone Fellowship|46.6112|-122.9700||277 Brown Rd E|Chehalis|WA|98532|(360) 748-6587
+o170293474823268|Real Life Communities Church|46.9865|-122.9199||940 Israel Rd SW|Tumwater|WA|98501|(360) 963-5665|http://www.rlcc-oly.org/
+o171027528150402|Yelm Central Church of Christ|46.9554|-122.6067|churchofchrist|1311 Crystal Springs St NW|Yelm|WA|98597|(360) 458-4530|http://www.church-of-christ.org
+o183192577831276|Jericho Paintball Ministries|46.9029|-122.6951||12639 Hubbard St SE|Rainier|WA|98576|(360) 402-8306|http://www.jerichopaintball.com
+o188109136523891|Rainier Community Church|46.0893|-122.9406|nondenom|321 W C St|Rainier|OR|97048|(503) 556-5661|http://www.rainiercomcog.org/
+o189840023297737|Salvage Yard|46.1704|-122.9466||3609 Columbia Heights Rd|Longview|WA|98632|(360) 578-2424|https://www.columbiaheights.org/
+o191810446593210|Littlerock Community Fellowship|46.9211|-122.9963||11510 Littlerock Rd SW|Olympia|WA|98512|(360) 753-7341|http://littlerockcf.org
+o194294430322651|Set Free NW|46.6107|-122.8755||3149 Jackson Hwy|Chehalis|WA|98532|(360) 310-0577|https://setfreenw.org/
+o197239705955831|Living Waters Christian Fellowship|46.2719|-122.9110||525 3rd Ave SW|Castle Rock|WA|98611|(360) 967-8258|http://lwcf.life/
+o200396183607194|Castle Rock Nazarene Church|46.2796|-122.9015|nazarene|456 Pioneer Ave NE|Castle Rock|WA|98611|(360) 274-6546|http://www.castlerocknaz.com/
+o207005801608490|Pathway Church of God|46.7050|-122.9874|pentecostal|1416 S Scheuber Rd #9018|Centralia|WA|98531|(360) 736-3698|http://www.pathwaychurchofgod.org/
+o210607636586200|Alder Presbyterian Church|46.8021|-122.2917|presbyterian|50109 School Rd|Eatonville|WA|98328|(360) 569-0828|https://alder-presbyterian-church.hub.biz/
+o21137588839123|Iglesia Hogar De Fe|46.7300|-122.9857||1227 Harrison Ave|Centralia|WA|98531|(360) 740-9754|http://www.hogardefe.com/|||es
+o211830883079149|The Outpost Church Yelm|46.9506|-122.6244||1315 W Yelm Ave|Yelm|WA|98597|(360) 567-6759|http://theoutpostchurch.org/
+o212504568909983|Columbia Bible Church|46.0872|-122.9353|nondenom|407 E 2nd St|Rainier|OR|97048|(503) 369-0010|http://www.columbiabiblechurch.net
+o212822857427958|Valley of Blessing Ministries|46.5460|-122.8607||142 Avery Rd E|Chehalis|WA|98532|(360) 520-3249|https://www.vobministry.org/
+o21455503700601|Offut Lake Community Church|46.9132|-122.8318|nondenom|4110 119th Ave SE|Tenino|WA|98589|(360) 264-7775
+o219618688868557|Sound Life Church Eatonville|46.8667|-122.2740||570 Eatonville Hwy W|Eatonville|WA|98328
+o21997056192400|Iglesia Fuente de Vida|46.1628|-122.9405||3136 Columbia Heights Rd|Longview|WA|98632|(360) 270-8163|https://sites.google.com/view/icfdv-longview|||es
+o227266223288981|Rivertown Church LongviewKelso|46.1385|-122.9335||1400 Commerce Ave|Longview|WA|98632|(360) 334-7321
+o228030534015046|Apostolic Faith Church|46.6627|-122.9669|pentecostal|196 NW Cascade Ave|Chehalis|WA|98532|(360) 748-4811|http://www.apostolicfaith.org/
+o228632120071879|Neighborhood Christian Center|46.7186|-122.1830||127 Mineral Rd N|Mineral|WA|98355|(360) 492-3491|http://www.mineralneighborhoodchurch.org
+o233651478964924|Casa de Dios y Puerta del Cielo|46.7169|-122.9589||100 S Rock St|Centralia|WA|98531|(360) 338-5708||||es
+o241008133724390|Grace Evangelical Church of Vader|46.4022|-122.9544|||Vader|WA
+o242954484283118|Tanwax Country Chapel|46.9248|-122.3557||36417 Mountain Hwy E|Eatonville|WA|98328|(360) 832-3584|http://www.tanwaxcc.com/
+o244673345989163|Church of the Way|46.2719|-122.9110||523 3rd Ave SW|Castle Rock|WA|98611|(360) 967-2188|https://cotw.life/contact-us
+o247368803862804|Centralia Christian Church|46.7191|-122.9703||1215 W Main St|Centralia|WA|98531|(360) 736-7655|http://www.centraliachristian.org/
+o255423788719147|Church of the Nazarene|46.7229|-122.9675|nazarene|1119 W 1st St|Centralia|WA|98531|(360) 736-9981|http://www.centraliachurch.com/
+o256514099785179|New Beginnings Community Church|46.5254|-122.6282|nondenom|181 Fuller Rd|Salkum|WA|98582|(360) 985-7700|http://www.nbccsalkum.com
+o256854781445283|Word of Life Christian Center|46.6112|-122.9700||277 Brown Rd E|Chehalis|WA|98532|(360) 748-1921|http://www.churchfinder.com/churches/wa/chehalis/word-life-christian-center
+o257048006664120|Calvary Chapel|46.7448|-122.9529|nondenom|2308 N Pearl St|Centralia|WA|98531|(360) 827-3291|http://www.calvarychapelcentralia.com/contact
+o258583304485087|Parkside Church|46.9991|-122.5576||9414 282nd St S|Roy|WA|98580|(253) 843-2259|http://www.parkside-church.net
+o263703553990483|Community Of Christ Church|46.1320|-122.9462||2020 Delaware St|Longview|WA|98632|(360) 425-5417|http://www.cofchrist.org/
+o265467349944209|Morton Community Bible Church|46.5571|-122.2724|nondenom|150 Division Ave|Morton|WA|98356|(360) 496-6887|https://www.vmchurches.org/c/morton-community-bible-congregation/
+o268547481634904|Highlands Baptist Church|46.1241|-122.9521|baptist|416 20th Ave|Longview|WA|98632|(360) 425-1960|https://highlandsbaptistchurch.wordpress.com/
+o280410989911664|New Hope Fellowship Church|46.9798|-122.3248||8120 304th St E|Graham|WA|98338|(253) 846-2162|http://www.newhopefellowship.com
+o29060984361701|Grace Church|46.6505|-122.9453|baptist|1866 S Market Blvd|Chehalis|WA|98532|(360) 748-8628|http://Gracechehalis.com/
+o35441344594033|HopeCity NW|46.9815|-122.9156||815 73rd Ave SW|Tumwater|WA|98501|(360) 358-3166|https://www.hopecitynw.org/
+o36290822600868|Iglesia Nueva Vision•New vision Church|46.1412|-122.9704||1435 33rd Ave|Longview|WA|98632|(360) 762-2332||||es
+o3644033157667|Yelm Church of Christ|46.9474|-122.6009|churchofchrist|607 Rhoton Rd NW|Yelm|WA|98597|(360) 446-2454|http://www.YelmChurchofChrist.com/
+o39825459016160|Christ the King Church|46.9392|-122.6050||206 3rd St SE|Yelm|WA|98597|(360) 358-3242
+o41014367504587|Hope Point Church|46.0732|-122.3438||202 S 65th St|Tacoma|WA|98408|(253) 234-7191|http://tacomahope.org/
+o43631659034240|Iglesia De Jesucristo Pentecostal|46.1913|-122.9163|pentecostal|99 Garden St|Kelso|WA|98626|(360) 353-2370||||es
+o43696023965939|Pleasant View Community Church|46.0059|-122.3492|nondenom|14756 Lewis River Rd|Ariel|WA|98603|(360) 231-4287|https://www.pvcchurch.com/
+o46642972016016|Agape Bible Church|46.0106|-122.8865|nondenom|70024 Goble Rd|Rainier|OR|97048|(503) 556-1537
+o51027882586413|Shilo Christian Fellowship|46.0851|-122.9311||701 E E St|Rainier|OR|97048|(360) 353-6867|http://www.shilohfellowship.org
+o54057736676835|Longview Community Church-Saint Helen's Addition|46.1244|-122.9589|nondenom||Longview|WA|||http://www.cityseekr.com/longview/practical-information/poi-longview-community-church-saint-helen-s-addition-822588.html
+o55856521069897|North Pacific District Bible|46.4872|-122.8676||142 Campground Ln|Winlock|WA|98596|(360) 864-6040
+o61235447854163|Iglesia Cristiana Resurreccion|46.7268|-122.9984||3320 Borst Ave|Centralia|WA|98531|(360) 736-5715||||es
+o62076436424533|Maytown Assembly of God & Christmas Island|46.8976|-122.9434|pentecostal|2920 Tierney St SW|Olympia|WA|98512|(360) 584-9746|http://maytownag.com/
+o62880740137572|Hope Church Centralia|46.7155|-122.9515||302 E Main St|Centralia|WA|98531|(360) 736-6249|https://hopechurchcentralia.com/
+o63880461718574|Chehalis Foursquare Church|46.6703|-122.9735|pentecostal|990 NW State Ave|Chehalis|WA|98532|(360) 748-4746|http://www.foursquare.org
+o66943564917805|Hudson Park Bible Church|46.0877|-122.9955|nondenom|75212 Larson Rd|Rainier|OR|97048
+o76790782249038|Renewal City Church|46.1434|-122.8918|||Kelso|WA||(360) 703-3678|http://www.rcclongview.org/
+o78556131420715|Cowboy Baptist Church Roy Wa|46.9526|-122.5532|baptist|9205 336th St S|Roy|WA|98580|(360) 458-2777|https://cowboybaptistchurch.weebly.com/index.html
+o82488385169300|Church of God Valley View|46.1414|-122.9703|pentecostal|1435 33rd Ave|Longview|WA|98632|(360) 423-8362|http://valleyviewcog.com
+o82568078599274|Gather Church|46.7169|-122.9588||100 S Rock St|Centralia|WA|98531|(360) 827-0264|http://www.gatherchurch.com/
+o83348170357534|New Song Worship Center|46.1948|-122.9173||161 Aaron Dr|Kelso|WA|98626|(360) 560-0252
+o83617999323150|First Church Of God|46.1667|-122.9987|pentecostal|2335 46th Ave|Longview|WA|98632|(360) 636-0370|https://lvchog.org
+o84011121767419|New Day Christian Centre|46.8390|-122.9186||17110 Violet Prairie Rd SE|Tenino|WA|98589|(360) 264-4379|http://www.newdaychristiancentre.com
+o84257808995798|The Remnant US Church|46.9824|-122.9089||208 Tumwater Blvd SW|Tumwater|WA|98501|(360) 451-0306|http://TheRemnantUS.com/
+o8784825614360|Iglesia De Dios De Sion M.M|46.1359|-122.9350||1215 Commerce Ave Apt A|Longview|WA|98632|(360) 819-5366||||es
+o87878423789786|Assembly of God Church|46.5549|-122.2768|pentecostal|417 3rd St|Morton|WA|98356|(360) 496-6633|http://www.ag.org/
+o88206928555115|Newlife Church|46.1652|-122.9883||2441 42nd Ave|Longview|WA|98632|(360) 423-0190|http://www.newlifelv.com/
+o89830840455216|Calvary Chapel Longview|46.1405|-122.9043|nondenom|902 Ash St|Kelso|WA|98626|(360) 578-6258|http://www.cclongview.com/
+o98199442417315|Mountain Ministries Church|46.1858|-122.7378||353 Maranatha Rd|Kelso|WA|98626|(360) 749-2243|https://give.tithe.ly/
+o99183239777920|Iglesia Comunidad Cristiana|46.9985|-122.8455||5501 Wiggins Rd SE|Olympia|WA|98501|(360) 870-6075||||es
+r13434622|First United Methodist Church|46.7135|-122.9629|methodist|506 S Washington Ave|Centralia|WA|98531|(360) 736-7311|https://linktr.ee/cfumc
+r6307484|Central Christian Church|46.1476|-122.9079||401 Crawford Street|Kelso|WA|98626|(360) 425-3420|http://centralchristian.com
+r6724962|Robert Gray Baptist Church|46.1696|-122.9935|baptist|2448 46th Ave|Longview|WA|98632|(360) 425-8250|http://www.robertgraychurch.org/
+r7162852|Grace Lutheran|46.1336|-122.9565|lutheran|2725 Dover St|Longview|WA|98632|(360) 414-4147|http://www.glclongview.org/
+w1081932613|Sacred Heart Church|46.4917|-122.9393|catholic|216 NW Arden Ave|Winlock|WA|98596|(360) 785-3591|https://www.toledotel.com
+w1123188836|Longview Bible Baptist Church|46.1602|-122.9982|baptist|2045 44th Ave|Longview|WA|98632|(360) 636-2372|http://longviewbiblebaptistchurch.com/
+w113824867|St. Mary Catholic Church|46.2756|-122.9004|catholic|120 Powell Rd|Castle Rock|WA|98611|(360) 425-4660|http://stroselongview.com/
 w1156183672|Three Rivers Bible Church|46.1492|-122.9101|nondenom|102 Harris Street|Kelso|WA|98626|(360) 636-5528||Su 10:30-12:00|w
 w1156201889|Onalaska First Church of God|46.5755|-122.7162|pentecostal|133 3rd Avenue|Onalaska|WA|98570|(360) 978-4161|https://ofcog-y.faithlifesites.com/
 w1156511714|Onalaska Assembly of God|46.5731|-122.7187|pentecostal|133 Leonard Road|Onalaska|WA|98570|(360) 978-4978|http://www.onalaskaag.com/|Su 10:45
 w1188504589|House of Prayer for All Nations|46.1290|-122.9317|||Longview|WA
-w1188511325|The Bridge Church|46.1389|-122.9305|||Longview|WA
-w1189722682|Trinity Evangelical Lutheran Church|46.1363|-122.9451|lutheran||Longview|WA
+w1188511325|The Bridge Church|46.1389|-122.9305||1448 11th Ave|Longview|WA|98632|(360) 577-0996|http://www.bridgeoflongview.com/
+w1189722682|Trinity Evangelical Lutheran Church|46.1363|-122.9451|lutheran|2021 Washington Way|Longview|WA|98632|(360) 423-6750|http://www.longviewtrinitylutheran.com/
 w1192770966|The Living Word Church|46.1477|-122.9220|||Kelso|WA
-w1193019451|Valley Church of Christ|46.1593|-122.9918|churchofchrist||Longview|WA
+w1193019451|Valley Church of Christ|46.1593|-122.9918|churchofchrist|4153 Ocean Beach Hwy|Longview|WA|98632|(360) 577-1508|http://www.church-of-christ.org
 w1193023097|Iglesia Cristiana El Maná del Cielo|46.1594|-122.9891|||Longview|WA||||||es
 w1193418193|Valley Christian Fellowship|46.1628|-122.9405|||Longview|WA
-w1193818635|Pacific Way Church of Christ|46.1782|-122.9886|churchofchrist||Longview|WA
+w1193818635|Pacific Way Church of Christ|46.1782|-122.9886|churchofchrist|4634 Pacific Way|Longview|WA|98632|(360) 577-0157|https://www.sites.google.com/a/lockyearcomputers.com/church-of-christ/home
 w1205220616|Old Apostolic Lutheran Church|46.4816|-122.8945|pentecostal|126 North Military Road|Winlock|WA|98596
 w1206550842|Peace Evangelical Lutheran Church|46.6172|-122.8903|lutheran|2071 Bishop Road|Chehalis|WA|98532|(360) 748-4108|https://www.chehalislutheran.org
 w1207097493|Iglesia De Dios Pentecostes Puerta Del Cielo|46.5291|-122.4829|pentecostal|224 East State Street|Mossyrock|WA|98564|(360) 623-3043||Mo 19:00-20:00; We-Th 19:00-22:00; Sa 19:00-22:00; Su 17:00-20:00||es
 w1239334971|Shoestring Valley Community Church|46.6112|-122.6050|nondenom|104 Frase Road|Onalaska|WA|98570|(360) 978-6184|https://svcchurch.com/
 w1243951374|Offutt Lake Community Church|46.9140|-122.8305|nondenom|4110 119th Avenue Southeast|Tenino|WA|98589
-w1245134492|St George Byzantine Church|46.9853|-122.7324|catholic|9730 Yelm Highway Southeast|Olympia|WA|98513
-w1245143220|East Olympia Community Church|46.9671|-122.8376|nondenom|8213 Rich Road Southeast|Olympia|WA|98501
+w1245134492|St George Byzantine Church|46.9853|-122.7324|catholic|9730 Yelm Highway Southeast|Olympia|WA|98513|(360) 489-4573|https://www.saintgeorgeolympia.org/
+w1245143220|East Olympia Community Church|46.9671|-122.8376|nondenom|8213 Rich Road Southeast|Olympia|WA|98501|(360) 456-8715|http://www.tumwater.k12.wa.us/Domain/13
 w1246761866|Calvary Baptist Church|46.9664|-122.5511|baptist|9010 320th Street South|Roy|WA|98580|(253) 843-2792|https://calvarybaptistroy.com/|Su 10:00|w
-w1251484789|Blessed Hope Baptist Church|46.8958|-122.8556|baptist|3046 Angus Drive Southeast|Tenino|WA|98589
-w1290287508|Westminster Presbyterian Church|46.6639|-122.9682|presbyterian||Chehalis|WA
+w1251484789|Blessed Hope Baptist Church|46.8958|-122.8556|baptist|3046 Angus Drive Southeast|Tenino|WA|98589|(360) 264-6473|http://blessedhopebaptistchurch.net
+w1290287508|Westminster Presbyterian Church|46.6639|-122.9682|presbyterian|Church: 349 North Market Boulevard Office:|Chehalis|WA|98532|(360) 748-0091|http://www.chehaliswpc.org/
 w1300206879|Faith Baptist Church|46.6658|-122.9506|baptist|436 Coal Creek Road|Chehalis|WA|98532|(360) 740-0263|https://www.fbc-wa.org/|Su 10:30-12:00, 18:00-19:00
-w1377152870|New Life Fellowship|46.9853|-122.2961||10209 299th Street East|Graham|WA|98338
-w1377331304|Evangel Christian Fellowship|46.1375|-122.9318|||Longview|WA
+w1377152870|New Life Fellowship|46.9853|-122.2961||10209 299th Street East|Graham|WA|98338|(253) 846-8650|http://nlfofgraham.com/
+w1377331304|Evangel Christian Fellowship|46.1375|-122.9318||1335 11th Ave|Longview|WA|98632|(360) 577-6508|https://www.youtube.com/@evangelchristianfellowship
 w1421067529|Nativity of the Blessed Virgin Mary Catholic Church|46.0875|-122.9351|catholic|315 East 2nd Street|Rainier|OR|97048|(503) 556-5641|https://nativityofbvm.org/
-w181216188|Eatonville United Methodist Church|46.8690|-122.2665|methodist|185 Mashell Avenue North|Eatonville|WA|98328
-w200205448|South Union Church of God|46.9425|-122.9075|pentecostal|10026 Tilley Road South|Olympia|WA|98512
-w202233667|Mountain View Church|46.9865|-122.9199|||Tumwater|WA
+w181216188|Eatonville United Methodist Church|46.8690|-122.2665|methodist|185 Mashell Avenue North|Eatonville|WA|98328|(360) 832-4021|http://www.umc.org/
+w200205448|South Union Church of God|46.9425|-122.9075|pentecostal|10026 Tilley Road South|Olympia|WA|98512|(360) 943-5516|https://www.amazon.com/hz/wishlist/ls/1K6FF73JRI1BC/
+w202233667|Mountain View Church|46.9865|-122.9199||940 Israel Rd SW|Tumwater|WA|98501|(360) 943-0795|http://www.mvcnlife.org/
 w224773041|The Salvation Army Center for Worship & Service|46.7180|-122.9515|salvation||Centralia|WA
-w224773054|Centralia Bible Chapel|46.7179|-122.9555|nondenom|209 North Pearl Street|Centralia|WA|98531|(360) 736-2483
-w230742442|St Columban Catholic Church|46.9389|-122.6105|catholic|506 1st Street South|Yelm|WA|98597
-w230742443|Saint Peters Catholic Church|46.8557|-122.8565|catholic|149 Keithahn Street South|Tenino|WA|98589
-w230742444|First Presbyterian Church|46.8574|-122.8505|presbyterian|196 Central Avenue East|Tenino|WA|98589
-w230742446|Jesus Name Pentecostal Church|46.9433|-122.6066|pentecostal|204 Jefferson Avenue Northwest|Yelm|WA|98597
-w230742451|United Methodist Church|46.9385|-122.6082|methodist||Yelm|WA
+w224773054|Centralia Bible Chapel|46.7179|-122.9555|nondenom|209 North Pearl Street|Centralia|WA|98531|(360) 736-2483|http://www.centraliabiblechapel.org/
+w230742442|St Columban Catholic Church|46.9389|-122.6105|catholic|506 1st Street South|Yelm|WA|98597|(360) 458-3031|https://saintcolumbanyelm.org/
+w230742443|Saint Peters Catholic Church|46.8557|-122.8565|catholic|149 Keithahn Street South|Tenino|WA|98589|(360) 458-3031|http://www.saintpetersparish.org
+w230742444|First Presbyterian Church|46.8574|-122.8505|presbyterian|196 Central Avenue East|Tenino|WA|98589|(360) 264-5136|http://www.fpctenino.org/
+w230742446|Jesus Name Pentecostal Church|46.9433|-122.6066|pentecostal|204 Jefferson Avenue Northwest|Yelm|WA|98597|(360) 764-5554|http://www.yelmjesusnamepc.com
+w230742451|United Methodist Church|46.9385|-122.6082|methodist|408 2nd St SE|Yelm|WA|98597|(360) 458-2033|http://www.umc.org
 w230744499|First Baptist Church|46.9378|-122.5911|baptist|602 103rd Avenue Northeast|Yelm|WA|98597|(360) 458-5767|http://www.firstbaptistyelm.org/
 w230744501|Yelm Prairie Christian Center|46.9388|-122.5929||501 103rd Avenue Northeast|Yelm|WA|98597
-w230744502|Yelm Seventh Day Adventist Church|46.9314|-122.5680|adventist|17525 State Route 507|Yelm|WA|98597||||w
-w231623205|First Baptist Church|46.9922|-122.9014|baptist|405 X Street Southeast|Tumwater|WA|98501
-w231624524|Northstar Church|46.9871|-122.9066||6820 Capitol Boulevard South|Tumwater|WA|98501
-w231624526|Grace Community Covenant Church|46.9989|-122.8453|||Olympia|WA
-w231638332|Sunbreak Missionary Baptist|46.9861|-122.7747|baptist|7722 Yelm Highway Southeast|Olympia|WA|98513
-w231638336|Emanuel Lutheran Church|46.9392|-122.6050|lutheran|206 3rd Street Southeast|Yelm|WA|98597
-w231640031|Prairie Baptist Fellowship|46.9312|-122.5671|baptist|17533 State Route 507|Yelm|WA|98597
-w231640032|Calvary Chapel of Yelm|46.8985|-122.6085|nondenom|13025 Morris Road Southeast|Yelm|WA|98597
-w231640033|New Life Christian Center|46.8964|-122.6061||13036 Morris Road Southeast|Yelm|WA|98597
-w231640035|Crossroads Community Covenant Church|46.9218|-122.5698||11520 Bald Hills Road Southeast|Yelm|WA|98597
-w231653313|Rainier Chapel|46.8895|-122.6873||204 Binghampton St E|Rainier|WA|98576||https://www.rainierchapel.org/
+w230744502|Yelm Seventh Day Adventist Church|46.9314|-122.5680|adventist|17525 State Route 507|Yelm|WA|98597|(360) 458-5144|https://www.adventistdirectory.org||w
+w231623205|First Baptist Church|46.9922|-122.9014|baptist|405 X Street Southeast|Tumwater|WA|98501|(360) 943-1710|https://www.tumwaterbaptistchurch.com/
+w231624524|Northstar Church|46.9871|-122.9066|pentecostal|6820 Capitol Boulevard South|Tumwater|WA|98501||https://northstarcog.com
+w231624526|Grace Community Covenant Church|46.9989|-122.8453|nondenom|5501 Wiggins Rd SE|Olympia|WA|98501|(360) 491-8954|http://www.accessgrace.org
+w231638332|Sunbreak Missionary Baptist|46.9861|-122.7747|baptist|7722 Yelm Highway Southeast|Olympia|WA|98513|(360) 438-0455|http://sunbreakchurch.org/
+w231638336|Emanuel Lutheran Church|46.9392|-122.6050|lutheran|206 3rd Street Southeast|Yelm|WA|98597|(360) 458-3861|http://www.yelmemanuel.org/
+w231640031|Prairie Baptist Fellowship|46.9312|-122.5671|baptist|17533 State Route 507|Yelm|WA|98597|(360) 458-9222
+w231640032|Calvary Chapel of Yelm|46.8985|-122.6085|nondenom|13025 Morris Road Southeast|Yelm|WA|98597|(360) 400-2372|http://calvarychapelyelm.org/
+w231640033|New Life Christian Center|46.8964|-122.6061||13036 Morris Road Southeast|Yelm|WA|98597|(360) 458-3090|https://www.newlifeyelm.org/
+w231640035|Crossroads Community Covenant Church|46.9218|-122.5698||11520 Bald Hills Road Southeast|Yelm|WA|98597|(360) 400-7877|http://www.crossroadscov.com/
+w231653313|Rainier Chapel|46.8895|-122.6873||204 Binghampton St E|Rainier|WA|98576|(360) 446-2614|https://www.rainierchapel.org/
 w231656302|Bucoda Christian Assembly|46.7997|-122.8678||102 Main Street North|Bucoda|WA|98530
-w231656304|Assembly of God Church|46.8566|-122.8576|pentecostal|626 Sussex Avenue West|Tenino|WA|98589
-w231656305|Fountain of Truth Church|46.8586|-122.8524||112 Lincoln Avenue West|Tenino|WA|98589
-w231656306|Cornerstone Community Church|46.8685|-122.8447|nondenom||Tenino|WA
-w232288914|Grace Baptist Church|46.8102|-122.9940|baptist|19136 Loganberry Street Southwest|Rochester|WA|98579
-w233392848|Cooks Hill Community Church|46.7130|-122.9958|nondenom||Centralia|WA
-w233392855|Seventh-Day Adventist Church|46.7117|-122.9805|adventist||Centralia|WA
-w233395926|Harrison Square Presbyterian Church|46.7303|-122.9850|presbyterian||Centralia|WA
-w233395928|Immanuel Lutheran Church|46.7310|-122.9941|lutheran||Centralia|WA
-w233408511|Centralia Community Church of God|46.7266|-122.9986|pentecostal||Centralia|WA
-w233408512|Grace Foursquare Church|46.7267|-122.9928|pentecostal||Centralia|WA
+w231656304|Assembly of God Church|46.8566|-122.8576|pentecostal|626 Sussex Avenue West|Tenino|WA|98589|(360) 264-2737|http://www.ag.org/
+w231656305|Fountain of Truth Church|46.8586|-122.8524||112 Lincoln Avenue West|Tenino|WA|98589|(360) 485-2808|http://www.SimplicityInChrist.net
+w231656306|Cornerstone Community Church|46.8685|-122.8447|nondenom|15000 Old Highway 99 SE|Tenino|WA|98589|(360) 264-2886|http://tenino.church/
+w232288914|Grace Baptist Church|46.8102|-122.9940|baptist|19136 Loganberry Street Southwest|Rochester|WA|98579|(360) 273-9240|http://www.graceinrochester.org/
+w233392848|Cooks Hill Community Church|46.7130|-122.9958|nondenom|2400 Cooks Hill Rd|Centralia|WA|98531|(360) 736-6133|http://www.cookshillcc.org/
+w233392855|Seventh-Day Adventist Church|46.7117|-122.9805|adventist|1607 Military Rd|Centralia|WA|98531|(360) 736-4262|http://www.centraliasda.org/
+w233395926|Harrison Square Presbyterian Church|46.7303|-122.9850|presbyterian|1227 Harrison Ave|Centralia|WA|98531|(360) 736-9996|http://www.harrisonsquarepc.com/
+w233395928|Immanuel Lutheran Church|46.7310|-122.9941|lutheran|1209 Scheuber Rd N|Centralia|WA|98531|(360) 736-9270|http://www.ilccentralia.org/
+w233408511|Centralia Community Church of God|46.7266|-122.9986|pentecostal|3320 Borst Ave|Centralia|WA|98531|(360) 736-7606|http://www.cccog.com/
+w233408512|Grace Foursquare Church|46.7267|-122.9928|pentecostal|3030 Borst Ave|Centralia|WA|98531|(360) 736-0778|http://www.gracefoursquarechurch.com/
 w233460163|Lighthouse Community Church|46.6636|-122.9752|nondenom||Chehalis|WA
-w233460168|Central Evangelical Free Church|46.7443|-122.9989||2333 Sandra Avenue|Centralia|WA
-w233461446|Chehalis United Methodist Church|46.6614|-122.9634|methodist||Chehalis|WA
+w233460168|Central Evangelical Free Church|46.7443|-122.9989||2333 Sandra Avenue|Centralia|WA|98531|(360) 736-2061|http://CentraliaCBEFC.org/
+w233461446|Chehalis United Methodist Church|46.6614|-122.9634|methodist|16 S Market Blvd|Chehalis|WA|98532|(360) 748-7334|http://Chehalisumc.org/
 w233533293|Dayspring Baptist Church|46.6479|-122.9384|baptist||Chehalis|WA
-w233545412|St John Lutheran Church|46.6455|-122.9334|lutheran||Chehalis|WA
-w233548679|St. Timothy Episcopal Church|46.6468|-122.9465|episcopal|1826 Southwest Snively Avenue|Chehalis|WA|98532
-w233548687|Jesus' Name Pentecostal|46.6293|-122.9354|pentecostal||Chehalis|WA
-w233554606|Bethel Church|46.6031|-122.9030|||Napavine|WA
-w233558667|Napavine Assembly of God|46.5778|-122.9067|pentecostal||Napavine|WA
+w233545412|St John Lutheran Church|46.6455|-122.9334|lutheran|2190 Jackson Hwy|Chehalis|WA|98532|(360) 748-4741|http://stjohnschehalis.net
+w233548679|St. Timothy Episcopal Church|46.6468|-122.9465|episcopal|1826 Southwest Snively Avenue|Chehalis|WA|98532|(360) 748-8232|http://www.sttimothychehalis.org
+w233548687|Jesus' Name Pentecostal|46.6293|-122.9354|pentecostal|1582 Bishop Rd|Chehalis|WA|98532|(360) 748-4977|http://JNPC.org/
+w233554606|Bethel Church|46.6031|-122.9030|pentecostal|132 Kirkland Rd|Napavine|WA|98532|(360) 748-0119|http://www.bethel-church.com/
+w233558667|Napavine Assembly of God|46.5778|-122.9067|pentecostal|414 2nd Ave NE|Napavine|WA|98532|(360) 262-0285|http://Napavineag.com/
 w233573766|Napavine Baptist Church|46.5742|-122.9081|baptist|104 2nd Avenue Southeast|Napavine|WA|98565|(360) 262-3861|https://napavinebaptist.com|Su 11:00+
-w233574570|United Methodist Church|46.4907|-122.9403|methodist||Winlock|WA
-w233580755|Winlock Assembly of God Church|46.4866|-122.9391|pentecostal||Winlock|WA
+w233574570|United Methodist Church|46.4907|-122.9403|methodist|107 NW Benton Ave|Winlock|WA|98596|(360) 785-4241|http://www.umc.org
+w233580755|Winlock Assembly of God Church|46.4866|-122.9391|pentecostal|702 SE 1st St|Winlock|WA|98596|(360) 785-3011|http://www.livingstoneassembly.com/
 w233809265|Toledo Presbyterian Church|46.4392|-122.8484|presbyterian|312 Augustus Street|Toledo|WA|98591|(360) 864-2479|https://toledopresbyterian.com|Su 10:30
-w233809273|Toledo First Baptist|46.4463|-122.8468|baptist|1278 WA 505|Toledo|WA|98591||https://toledofirstbaptist.com/|Su 08:00-11:00; We 06:30-08:00
-w233811542|Church of Christ|46.4425|-122.8460|nondenom|300 Saint Helens Street|Toledo|WA||(360) 864-6081||Tu, Su 11:00-12:00
-w233811546|Toledo New Life Assembly|46.4422|-122.8482|||Toledo|WA
-w234053985|McKenna Community Church|46.9395|-122.4853|nondenom|4108 350th Street South|Roy|WA
-w234177170|Castle Rock Christian Church|46.2723|-122.9062|baptist|542 Huntington Avenue South|Castle Rock|WA|98611
+w233809273|Toledo First Baptist|46.4463|-122.8468|baptist|1278 WA 505|Toledo|WA|98591|(360) 864-2550|https://toledofirstbaptist.com/|Su 08:00-11:00; We 06:30-08:00
+w233811542|Church of Christ|46.4425|-122.8460|nondenom|300 Saint Helens Street|Toledo|WA|98591|(360) 864-6081|http://www.church-of-christ.org|Tu, Su 11:00-12:00
+w233811546|Toledo New Life Assembly|46.4422|-122.8482|pentecostal|420 Silver St|Toledo|WA|98591|(360) 864-4366|http://www.toledonewlife.org/
+w234053985|McKenna Community Church|46.9395|-122.4853|nondenom|4108 350th Street South|Roy|WA|98580|(360) 458-5300|http://mckennacommunitychurch.com/
+w234177170|Castle Rock Christian Church|46.2723|-122.9062|baptist|542 Huntington Avenue South|Castle Rock|WA|98611|(360) 274-6771|http://www.cr-cc.org/
 w234177177|Full Gospell Church|46.2720|-122.9110|pentecostal||Castle Rock|WA
 w234177196|St. Paul Lutheran|46.2737|-122.9085|lutheran|312 1st Avenue Southwest|Castle Rock|WA|98611|(360) 274-6604|https://www.stpaulcastlerock.org/|Tu-Fr 09:00-13:00; Su 09:30-10:30
-w234177208|Castle Rock United Methodist|46.2741|-122.9093|methodist||Castle Rock|WA
-w234192262|Timberlake Church|46.2600|-122.8941|||Castle Rock|WA
+w234177208|Castle Rock United Methodist|46.2741|-122.9093|methodist|241 1st Ave SW|Castle Rock|WA|98611|(360) 274-4252|https://www.castlerockumc.org/
+w234192262|Timberlake Church|46.2600|-122.8941||1955 Huntington Ave S|Castle Rock|WA|98611|(360) 274-7711|https://linktr.ee/Timberlakecr
 w234332487|Castle Rock Seventh-day Church|46.2970|-122.9079|adventist|7531 Old Pacific Highway North|Castle Rock|WA|98611|(360) 274-6090|http://castlerock22.adventistchurchconnect.org/
 w238346069|Sacred Heart Catholic Church|46.5564|-122.2835|catholic||Morton|WA
 w238395632|Morton United Methodist Church|46.5580|-122.2791|methodist||Morton|WA
 w247886153|Center of Life and Hope|46.9926|-122.8235||6131 Rainier Road Southeast|Lacey|WA|98513
-w252657844|Mountain View Baptist Church|46.7302|-122.9799|baptist|1201 Belmont Avenue|Centralia|WA|98531
+w252657844|Mountain View Baptist Church|46.7302|-122.9799|baptist|1201 Belmont Avenue|Centralia|WA|98531|(360) 736-1139|http://passion4christ.org/
 w254748797|Victory Baptist Church|46.8890|-122.6929|baptist|207 Olympia Street West|Rainier|WA|98576
-w256365391|Church of God|46.8562|-122.8558|pentecostal|497 Sussex Avenue West|Tenino|WA|98589
-w263386854|Eatonville Baptist Church|46.8623|-122.2802|baptist|825 Eatonville Highway East|Eatonville|WA|98328
-w264975782|Saint Francis Xavier Mission|46.4671|-122.8224|||Toledo|WA
-w264981159|Jackson Prairie Assembly of God|46.5455|-122.8233|pentecostal||Napavine|WA
-w265074749|Christian Fellowship of Winlock|46.4863|-122.9236|||Winlock|WA
-w265074771|St Paul Evangelical Lutheran Church|46.4843|-122.9135|lutheran||Winlock|WA
+w256365391|Church of God|46.8562|-122.8558|pentecostal|497 Sussex Avenue West|Tenino|WA|98589|(360) 264-2886
+w263386854|Eatonville Baptist Church|46.8623|-122.2802|baptist|825 Eatonville Highway East|Eatonville|WA|98328|(360) 832-6913|http://www.baptistnetworknw.org
+w264975782|Saint Francis Xavier Mission|46.4671|-122.8224|catholic|139 Spencer Rd|Toledo|WA|98591|(360) 864-4126|http://wlpcatholic.org/
+w264981159|Jackson Prairie Assembly of God|46.5455|-122.8233|pentecostal|4224 Jackson Hwy|Napavine|WA|98532|(360) 262-9533
+w265074749|Christian Fellowship of Winlock|46.4863|-122.9236||630 Cemetery Rd|Winlock|WA|98596|(360) 785-4280|http://cfwinlock.org/
+w265074771|St Paul Evangelical Lutheran Church|46.4843|-122.9135|lutheran|379 WA-505|Winlock|WA|98596|(360) 785-3507
 w265077658|Winlock Seventh-Day Adventist Church|46.5078|-122.9359|adventist||Winlock|WA
-w265137863|Alder Street Baptist Church|46.7101|-122.9671|baptist||Centralia|WA
+w265137863|Alder Street Baptist Church|46.7101|-122.9671|baptist|1010 Alder St|Centralia|WA|98531|(360) 209-4310|http://alderstreetbaptist.wixsite.com/alder-street-baptist
 w265137865|Open Bible Church|46.7112|-122.9648|nondenom||Centralia|WA
-w265138096|Church of Christ|46.7107|-122.9512|churchofchrist||Centralia|WA
+w265138096|Church of Christ|46.7107|-122.9512|churchofchrist|502 E Plum St|Centralia|WA|98531|(360) 736-9798|http://www.church-of-christ.org
 w265283302|Church of the Nazerene|46.7231|-122.9676|||Centralia|WA
 w265286506|First Christian Church|46.7194|-122.9701|disciples||Centralia|WA
 w266176685|Mossyrock Community Church|46.5302|-122.4833|nondenom|201 Mossyrock Avenue|Mossyrock|WA|98564|(360) 983-3747||Su 10:45|w
-w269919365|Toutle Christian Fellowship|46.3229|-122.7398|||Castle Rock|WA
+w269919365|Toutle Christian Fellowship|46.3229|-122.7398||5067 Spirit Lake Hwy|Castle Rock|WA|98649|(360) 967-5411|http://www.toutle.org/
 w270240499|Grace United Methodist Church|46.4025|-122.9559|methodist|618 D Street|Vader|WA
-w270240503|Vader Assembly of God|46.4035|-122.9599|pentecostal|302 6th Street|Vader|WA||(360) 295-3756
-w293268766|Promise Church|46.1362|-122.9400|||Longview|WA
-w305181484|Living Water Yelm Foursquare Church|46.9368|-122.5983|pentecostal|717 Yelm Avenue East|Yelm|WA|98597||https://livingwater.com/yelm|Su 09:00,11:00|w
-w305303121|Mountain View Baptist Church|46.1868|-122.9125|baptist|232 Lexington Avenue|Kelso|WA|98626|||Su 10:00 "Sunday school", Su 11:00 "church service"
+w270240503|Vader Assembly of God|46.4035|-122.9599|pentecostal|302 6th Street|Vader|WA|98593|(360) 295-3756|http://www.ag.org/
+w293268766|Promise Church|46.1362|-122.9400||1170 17th Ave|Longview|WA|98632|(360) 998-2935|https://www.soulshowers.org/promisefoodministry
+w305181484|Living Water Yelm Foursquare Church|46.9368|-122.5983|pentecostal|717 Yelm Avenue East|Yelm|WA|98597|(360) 754-5830|https://livingwater.com/yelm|Su 09:00,11:00|w
+w305303121|Mountain View Baptist Church|46.1868|-122.9125|baptist|232 Lexington Avenue|Kelso|WA|98626|(360) 200-3966||Su 10:00 "Sunday school", Su 11:00 "church service"
 w305303125|Lexington Bible Fellowship|46.1915|-122.9165|nondenom||Kelso|WA
-w305304583|Kelso-Longview Seventh Day Adventist Church|46.1768|-122.9136|adventist||Kelso|WA
+w305304583|Kelso-Longview Seventh Day Adventist Church|46.1768|-122.9136|adventist|1185 West Side Highway|Kelso|WA|98626|(360) 423-7344
 w305314814|North Gate City Church|46.1529|-122.9003|||Kelso|WA
-w305314820|Spirit of Life Church of God|46.1534|-122.9074|pentecostal||Kelso|WA
-w305314827|Fellowship Assembly of God Church|46.1590|-122.9087|pentecostal||Kelso|WA
-w305318484|New & Living Way Church|46.1458|-122.9103|||Kelso|WA
-w305318489|Kelso United Methodist Presbyterian Church|46.1467|-122.9101|methodist||Kelso|WA
-w305318495|New Horizons Church|46.1466|-122.8925|||Kelso|WA||||Su 10:00
-w305318496|Cowlitz Way Baptist Church|46.1468|-122.9062|baptist||Kelso|WA
-w305318502|Gloria Dei Lutheran Church|46.1472|-122.9081|lutheran|402 Crawford Street|Kelso|WA|98626
-w305318508|East Hills Alliance Church|46.1502|-122.8969|||Kelso|WA
-w305354733|Abundant Life Church of the Nazarene|46.1407|-122.9111|nazarene||Kelso|WA
-w305478001|The Potter's House Church of Longview|46.1319|-122.9483|||Longview|WA
-w305478041|First Christian Church|46.1312|-122.9470|disciples||Longview|WA
-w305487324|Church of the Nazarene|46.1292|-122.9400|nazarene||Longview|WA
-w305608596|Faith Lutheran Brethren Church|46.1499|-122.9177|lutheran||Kelso|WA
-w305793296|Beacon Hill Baptist Church|46.1773|-122.9316|baptist|158 Niblett Way|Longview|WA|98632
-w305802316|Westview Church|46.1666|-122.9986|||Longview|WA
+w305314820|Spirit of Life Church of God|46.1534|-122.9074|pentecostal|1120 3rd Ave N|Kelso|WA|98626|(360) 636-1214
+w305314827|Fellowship Assembly of God Church|46.1590|-122.9087|pentecostal|1517 4th Ave N|Kelso|WA|98626|(360) 636-0590|http://www.ag.org
+w305318484|New & Living Way Church|46.1458|-122.9103||215 Academy St|Kelso|WA|98626|(360) 703-3340|http://www.newandlivingway.church/
+w305318489|Kelso United Methodist Presbyterian Church|46.1467|-122.9101|methodist|206 Cowlitz Way|Kelso|WA|98626|(360) 423-7480|http://kelsoumpc.org/
+w305318495|New Horizons Church|46.1466|-122.8925||405 N 19th Ave|Kelso|WA|98626|(360) 578-2648|http://www.newhorizonskelso.org/|Su 10:00
+w305318496|Cowlitz Way Baptist Church|46.1468|-122.9062|baptist|600 Cowlitz Way|Kelso|WA|98626|(360) 430-5208|http://eastkelsobaptistchurch.com
+w305318502|Gloria Dei Lutheran Church|46.1472|-122.9081|lutheran|402 Crawford Street|Kelso|WA|98626|(360) 577-1536|http://www.gloriadeilutherankelso.com/
+w305318508|East Hills Alliance Church|46.1502|-122.8969||1405 Burcham St|Kelso|WA|98626|(360) 423-0521|http://www.easthills.org/
+w305354733|Abundant Life Church of the Nazarene|46.1407|-122.9111|nazarene|615 S 4th Ave|Kelso|WA|98626|(360) 577-0456|http://www.abundantlifenazarene.com/
+w305478001|The Potter's House Church of Longview|46.1319|-122.9483||2116 E Kessler Blvd|Longview|WA|98632|(360) 218-2841|http://Www.pottershouselongview.com/
+w305478041|First Christian Church|46.1312|-122.9470|disciples|2000 E Kessler Blvd|Longview|WA|98632|(360) 425-4220|http://lvfirstchristian.org/
+w305487324|Church of the Nazarene|46.1292|-122.9400|nazarene|814 15th Ave|Longview|WA|98632|(360) 577-1100|http://www.longviewnazarene.org/
+w305608596|Faith Lutheran Brethren Church|46.1499|-122.9177|lutheran|210 Fishers Ln|Kelso|WA|98626|(360) 425-4390
+w305793296|Beacon Hill Baptist Church|46.1773|-122.9316|baptist|158 Niblett Way|Longview|WA|98632|(360) 423-0385|http://www.beaconhillbaptistchurch.net/
+w305802316|Westview Church|46.1666|-122.9986||2335 46th Ave|Longview|WA|98632|(360) 636-0370|http://www.westviewchurchfamily.org/
 w305926731|New Life Fellowship Church|46.1653|-122.9882|pentecostal||Longview|WA
-w305929377|Calvary Community Church|46.1637|-122.9763|nondenom||Longview|WA
-w305929380|Longview Presbyterian Church|46.1646|-122.9746|presbyterian||Longview|WA
+w305929377|Calvary Community Church|46.1637|-122.9763|nondenom|2655 38th Ave|Longview|WA|98632|(360) 423-1160|http://www.calvarylv.org/
+w305929380|Longview Presbyterian Church|46.1646|-122.9746|presbyterian|3808 Pennsylvania St|Longview|WA|98632|(360) 577-8951|http://longviewpres.org/
 w305929383|Columbia Heights Assembly|46.1705|-122.9465|||Longview|WA
-w305929650|Valley View Church|46.1431|-122.9634|pentecostal|1712 30th Avenue|Longview|WA|98632|||Su 10:00
-w306001346|Northlake Baptist Church|46.1472|-122.9512|baptist||Longview|WA
-w306001364|Valley Christian Fellowship|46.1556|-122.9556|||Longview|WA
-w306001372|Longview United Methodist Church|46.1565|-122.9557|methodist||Longview|WA
-w306164720|First Baptist Church of Longview|46.1224|-122.9343|baptist||Longview|WA
-w333533708|Church of God of Prophecy|46.1304|-122.9072|pentecostal||Kelso|WA
-w357018704|Christ's Church|46.7666|-122.1938||54001 180th Avenue Court East|Elbe|WA|98330|||Su 10:30
-w357018769|The Little White Church of Elbe|46.7644|-122.1944|lutheran||Elbe|WA
-w366358328|Eatonville Church of Christ|46.8696|-122.2658|churchofchrist|204 Washington Avenue North|Eatonville|WA|98328
-w366979902|Father's House|46.1418|-122.9339||1228 Washington Way|Longview|WA|98632
+w305929650|Valley View Church|46.1431|-122.9634|pentecostal|1712 30th Avenue|Longview|WA|98632|(360) 703-3136|http://valleyviewchurch.online/|Su 10:00
+w306001346|Northlake Baptist Church|46.1472|-122.9512|baptist|2614 Ocean Beach Hwy|Longview|WA|98632|(360) 423-3805|http://northlake-church.org/
+w306001364|Valley Christian Fellowship|46.1556|-122.9556||2911 Pacific Way|Longview|WA|98632|(360) 916-8574|http://www.vcflongview.org/
+w306001372|Longview United Methodist Church|46.1565|-122.9557|methodist|2851 30th Ave|Longview|WA|98632|(360) 425-4927|http://www.umclongview.com/
+w306164720|First Baptist Church of Longview|46.1224|-122.9343|baptist|747 Wheeler St|Longview|WA|98632|(360) 423-1150|http://fbclongview.com/
+w333533708|Church of God of Prophecy|46.1304|-122.9072|pentecostal|1008 Walnut St|Kelso|WA|98626|(360) 414-7045
+w357018704|Christ's Church|46.7666|-122.1938||54001 180th Avenue Court East|Elbe|WA|98330|(253) 303-2387|http://Christschurchatelbe.org/|Su 10:30
+w357018769|The Little White Church of Elbe|46.7644|-122.1944|lutheran|54206 Mountain Hwy E|Elbe|WA|98330|(253) 846-1585|http://www.cityseekr.com/elbe/tourist-attractions-sightseeing/poi-elbe-evangelical-lutheran-church-819743.html
+w366358328|Eatonville Church of Christ|46.8696|-122.2658|churchofchrist|204 Washington Avenue North|Eatonville|WA|98328|(360) 832-6220|http://www.church-of-christ.org
+w366979902|Father's House|46.1418|-122.9339||1228 Washington Way|Longview|WA|98632|(360) 423-7826|http://www.fathershousechurch.com/
 w366979917|First Assembly of God|46.1455|-122.9084|pentecostal||Kelso|WA
-w370524254|Riverview Community Church|46.0018|-122.8413|nondenom||Kalama|WA
+w370524254|Riverview Community Church|46.0018|-122.8413|nondenom|6325 Old Pacific Hwy S|Kalama|WA|98625||http://www.kalamariverview.com/
 w381501122|Baptist Church|46.5236|-122.5896|baptist||Mossyrock|WA
-w384129401|Rainier Community Church of God|46.0893|-122.9403|pentecostal||Rainier|OR
-w384129404|Rainier United Methodist Church|46.0885|-122.9359|methodist||Rainier|OR
-w388618370|Rivers of Joy|46.1461|-122.9265|||Longview|WA
-w443128294|Saint Rose De Viterbo Catholic Church|46.1327|-122.9529|catholic|2571 Nichols Boulevard|Longview|WA|98632|(360) 425-4660
-w447942685|Emmanuel Lutheran Church|46.1327|-122.9494|lutheran||Longview|WA
-w447942686|Longview Community Church|46.1343|-122.9499|nondenom||Longview|WA
+w384129401|Rainier Community Church of God|46.0893|-122.9403|pentecostal|74950 Rockcrest St|Rainier|OR|97048|(503) 556-8211|https://rainierchurch.wixsite.com/rainierassemblyofgod
+w384129404|Rainier United Methodist Church|46.0885|-122.9359|methodist|101 E C St|Rainier|OR|97048|(503) 556-3440|https://www.lc-umc.org/
+w388618370|Rivers of Joy|46.1461|-122.9265||817 Ocean Beach Hwy|Longview|WA|98632|(360) 577-4220|http://www.riversofjoychurch.org
+w443128294|Saint Rose De Viterbo Catholic Church|46.1327|-122.9529|catholic|2571 Nichols Boulevard|Longview|WA|98632|(360) 425-4660|http://www.stroselongview.com/
+w447942685|Emmanuel Lutheran Church|46.1327|-122.9494|lutheran|2218 E Kessler Blvd|Longview|WA|98632|(360) 423-3250|https://youtube.com/@elclongview2981
+w447942686|Longview Community Church|46.1343|-122.9499|nondenom|2323 Washington Way|Longview|WA|98632|(360) 423-6380|https://www.longviewcommunitychurch.org/
 w447942687|Three Rivers House of Prayer|46.1344|-122.9496|||Longview|WA
-w496746577|First Baptist Church|46.2764|-122.9085|baptist||Castle Rock|WA||(360) 274-4113||Su 11:00+
+w496746577|First Baptist Church|46.2764|-122.9085|baptist|211 Front Ave NW|Castle Rock|WA|98611|(360) 274-4113|https://www.firstbaptistcastlerock.com/|Su 11:00+
 w498646946|Heritage Baptist Church|46.8583|-122.8356|baptist|1315 Sussex Ave East|Tenino|WA|98589
 w535225359|Centralia Bible Baptist Church|46.6989|-122.9581|baptist|1511 South Gold Street|Centralia|WA|98531|(360) 669-0113|https://centraliabbc.org|Su 10:00,17:30; We 18:00
 w542660716|Onalaska Seventh-day Adventist Church|46.5768|-122.7234|adventist|177 Kerr Road|Onalaska|WA|98570|(360) 978-4276|https://www.onalaskasda.org/|Sa 09:30,10:45; Tu 18:30
-w542674236|Community Presbyterian Church|46.5782|-122.7193|presbyterian|288 Carlisle Avenue|Onalaska|WA|98570
+w542674236|Community Presbyterian Church|46.5782|-122.7193|presbyterian|288 Carlisle Avenue|Onalaska|WA|98570|(360) 978-4523|http://www.cpconalaska.org/
 w603905794|Mossyrock Assembly of God|46.5306|-122.4846|pentecostal|118 Mossyrock Avenue|Mossyrock|WA|98564|(360) 983-3342|https://mossyrockassemblyofgod.com|Su 10:30
-w616016820|Morton Central Lutheran Church|46.5549|-122.2758|lutheran||Morton|WA
-w647470521|Bethel Lutheran Church|46.1580|-122.9392|lutheran||Longview|WA
-w661912172|Valley Heart Assembly of God|46.8815|-122.6982|pentecostal|11318 Vail Cut Off Road Southeast|Rainier|WA|98576||https://valleyheart.org/
-w706821685|St. Matthew Episcopal Church|46.2786|-122.9012|episcopal|412 Pioneer Avenue Northeast|Castle Rock|WA|98611
-w714107130|St. Stephen Episcopal Church|46.1410|-122.9454|episcopal|1428 22nd Avenue|Longview|WA|98632
-w755555822|Kelso First Baptist Church|46.1434|-122.9094|baptist||Kelso|WA
+w616016820|Morton Central Lutheran Church|46.5549|-122.2758|lutheran|400 2nd St|Morton|WA|98356|(360) 496-5773
+w647470521|Bethel Lutheran Church|46.1580|-122.9392|lutheran|2900 Parkview Dr|Longview|WA|98632|(360) 577-8240|http://bethanylongview.org/
+w661912172|Valley Heart Assembly of God|46.8815|-122.6982|pentecostal|11318 Vail Cut Off Road Southeast|Rainier|WA|98576|(360) 446-2626|https://valleyheart.org/
+w706821685|St. Matthew Episcopal Church|46.2786|-122.9012|episcopal|412 Pioneer Avenue Northeast|Castle Rock|WA|98611|(360) 274-9393|http://www.episcopalchurch.org/parish/st-matthews-episcopal-church-castle-rock-wa
+w714107130|St. Stephen Episcopal Church|46.1410|-122.9454|episcopal|1428 22nd Avenue|Longview|WA|98632|(360) 423-5600|http://www.sslv.org/
+w755555822|Kelso First Baptist Church|46.1434|-122.9094|baptist|214 S 4th Ave|Kelso|WA|98626|(360) 423-2513|http://www.kelsofbc.com/
 w755681681|Grace Bible Fellowship|46.1416|-122.9032|nondenom||Kelso|WA
 w772742975|Longview Foursquare Church|46.1241|-122.9520|pentecostal||Longview|WA
-w778986308|Immaculate Heart of Mary Catholic Church|46.1434|-122.8871|catholic|2200 Allen Street|Kelso|WA|98626|(360) 423-3650
-w779348855|Rainier Assembly of God|46.0960|-122.9621|pentecostal||Rainier|OR
+w778986308|Immaculate Heart of Mary Catholic Church|46.1434|-122.8871|catholic|2200 Allen Street|Kelso|WA|98626|(360) 423-3650|https://www.stroselongview.com/
+w779348855|Rainier Assembly of God|46.0960|-122.9621|pentecostal|75950 Rockcrest St|Rainier|OR|97048|(503) 556-8211|http://www.rainierag.org
 w814783130|United Methodist Chuch|46.0081|-122.8434|methodist||Kalama|WA
-w826810378|Rose Valley Friends Church|46.0963|-122.8280|quaker||Kelso|WA
-w830532190|Exodus Church|46.1478|-122.9547|||Longview|WA
-w832828759|Faith Family Christian Center|46.1560|-122.9832|||Longview|WA
+w826810378|Rose Valley Friends Church|46.0963|-122.8280|quaker|1437 Rose Valley Rd|Kelso|WA|98626|(360) 425-3222|http://Rosevalleyfriends.com/
+w830532190|Exodus Church|46.1478|-122.9547||2746 Ocean Beach Hwy|Longview|WA|98632|(360) 577-0580|http://exoduschristianfellowship.org
+w832828759|Faith Family Christian Center|46.1560|-122.9832||2203 38th Ave|Longview|WA|98632|(360) 425-2440|http://www.faithfamilydaycare.com/
 w832960910|Grace Bible Fellowship|46.1413|-122.9704|nondenom|1435 33rd Avenue|Longview|WA||||Su 10:45
-w841864802|Saint Joseph Parish Hall|46.0089|-122.8398|catholic||Kalama|WA
-w860588976|Faith Baptist Church|46.7566|-122.0557|baptist|28514 State Route 706 East|Ashford|WA|98304
-w942730750|United Pentecostal Church|46.1607|-122.9960|pentecostal||Longview|WA
-w981885604|East Kelso Baptist Church|46.1463|-122.8785|baptist||Kelso|WA
-w990105941|Iglesia Cristiana Principe De Paz|46.1499|-122.9046||901 North 7th Avenue|Kelso|WA|98626|||||es
-w991853233|First Christian Church|46.6632|-122.9682|disciples||Chehalis|WA
-w992256646|St. Joseph Catholic Church|46.6559|-122.9613|catholic|123 Southwest 6th Street|Chehalis|WA|98532
+w841864802|Saint Joseph Parish Hall|46.0089|-122.8398|catholic|136 N 4th St|Kalama|WA|98625|(360) 425-4660|http://stroselongview.com/
+w860588976|Faith Baptist Church|46.7566|-122.0557|baptist|28514 State Route 706 East|Ashford|WA|98304|(360) 569-0902|http://www.faithinashford.com
+w942730750|United Pentecostal Church|46.1607|-122.9960|pentecostal|4333 Ocean Beach Hwy|Longview|WA|98632|(360) 636-0580|https://lupchurch.org/
+w981885604|East Kelso Baptist Church|46.1463|-122.8785|baptist|110 Corduroy Rd|Kelso|WA|98626|(360) 425-2140|http://www.eastkelsobaptistchurch.com/
+w990105941|Iglesia Cristiana Principe De Paz|46.1499|-122.9046||901 North 7th Avenue|Kelso|WA|98626|(360) 270-2164||||es
+w991853233|First Christian Church|46.6632|-122.9682|disciples|111 NW Prindle St|Chehalis|WA|98532|(360) 748-3702|http://chehalischristian.org/
+w992256646|St. Joseph Catholic Church|46.6559|-122.9613|catholic|123 Southwest 6th Street|Chehalis|WA|98532|(360) 748-4953|http://www.wlpcatholic.org/

@@ -1,72 +1,267 @@
-n10099451601|Seventh-Day Adventist Church|40.5584|-105.0404|adventist||Fort Collins|CO||(970) 893-2968|http://www.fcsdachurch.org/
+n10099451601|Seventh-Day Adventist Church|40.5584|-105.0404|adventist|2040 Nancy Gray Ave|Fort Collins|CO|80525|(970) 893-2968|http://www.fcsdachurch.org/
 n10705673837|Living Faith Christian Fellowship|40.0333|-105.0540|||Erie|CO
-n10835765088|Christ Church International|40.1684|-105.1027|||Longmont|CO|||||w
-n10836167912|Trailhead Church|40.1672|-105.1023|||Longmont|CO
-n10874616522|Vineyard Longmont|40.1818|-105.1021|nondenom||Longmont|CO
+n10835765088|Christ Church International|40.1684|-105.1027||527 Main St|Longmont|CO|80501|(303) 772-5996|http://www.youtube.com/christchurchintl||w
+n10836167912|Trailhead Church|40.1672|-105.1023||470 Main St|Longmont|CO|80501|(720) 378-7654|https://trailheadcc.com
+n10874616522|Vineyard Longmont|40.1818|-105.1021|nondenom||Longmont|CO||(303) 702-9600|http://www.vineyardlongmont.org/
 n10894992075|World Restoration Fire Church|40.1964|-105.1013|||Longmont|CO
-n10932554992|Life House|40.1482|-105.1032|||Longmont|CO
+n10932554992|Life House|40.1482|-105.1032||917 S Main St # 500|Longmont|CO|80501|(720) 494-1576|http://www.lifedepot.org
 n10932562443|Frontier Church|40.1482|-105.1033|||Longmont|CO
-n11444037908|Front Range Christian Fellowship|40.2066|-105.1034|||Longmont|CO
-n11448805872|Faith Community Lutheran Church|40.2038|-105.1231|lutheran||Longmont|CO
-n11495666650|Longmont Church of Christ|40.1501|-105.1122|churchofchrist||Longmont|CO
-n11822811083|Bethlehem Lutheran Church|40.1854|-105.1078|lutheran|1000 15th Avenue|Longmont|CO|80501|||Su 08:00,10:15
-n11822811084|Light of Christ ECC|40.1851|-105.1075||1000 15th Avenue|Longmont|CO|80501|||Sa 17:00
-n12856914968|Granby Baptist Church|40.0871|-105.9262|baptist|1000 East Garnet Avenue|Granby|CO|80446||https://www.granbybaptistchurch.com/|We 19:00; Su 09:30,10:30
-n13626152556|Shepherd of the Mountains Lutheran Church|40.3903|-105.4893|lutheran||Estes Park|CO|||https://smlcestes.org/
-n13680509690|Impact Rock Church|40.0325|-105.0541||710 Austin Avenue|Erie|CO|80516
-n13846514301|The Well|40.1809|-105.1161||1240 Francis Street|Longmont|CO||(720) 899-4888|https://longmontwell.org
+n11444037908|Front Range Christian Fellowship|40.2066|-105.1034||10667 Park Ridge Ave|Longmont|CO|80504|(303) 682-1077|https://front-range-christian-fellowship.hub.biz/
+n11448805872|Faith Community Lutheran Church|40.2038|-105.1231|lutheran|9775 Ute Hwy|Longmont|CO|80504|(303) 776-8771|http://www.FCLC.org/
+n11495666650|Longmont Church of Christ|40.1501|-105.1122|churchofchrist|741 S Bowen St|Longmont|CO|80501|(303) 651-9427|https://www.twinpeakscoc.com
+n11822811083|Bethlehem Lutheran Church|40.1854|-105.1078|lutheran|1000 15th Avenue|Longmont|CO|80501|(303) 776-3290|http://www.bethlehem-lutheran.net/|Su 08:00,10:15
+n11822811084|Light of Christ ECC|40.1851|-105.1075|catholic|1000 15th Avenue|Longmont|CO|80501|(303) 772-3785|http://www.lightofchristecc.org|Sa 17:00
+n12856914968|Granby Baptist Church|40.0871|-105.9262|baptist|1000 East Garnet Avenue|Granby|CO|80446|(970) 557-3290|https://www.granbybaptistchurch.com/|We 19:00; Su 09:30,10:30
+n13626152556|Shepherd of the Mountains Lutheran Church|40.3903|-105.4893|lutheran|2000 Ptarmigan Trail|Estes Park|CO|80517|(970) 586-3900|https://smlcestes.org/
+n13680509690|Impact Rock Church|40.0325|-105.0541||710 Austin Avenue|Erie|CO|80516|(303) 835-4214|https://www.impactrock.com/gala
+n13846514301|The Well|40.1809|-105.1161||1240 Francis Street|Longmont|CO|80501|(720) 899-4888|https://longmontwell.org
 n13918233161|Tahosa Chapel|40.1043|-105.4918|||Ward|CO
-n14021232332|Livermore Community Church|40.7950|-105.2196|nondenom||Fort Collins|CO|||https://www.livermorechurch.com/
-n14225502039|Stonebridge Church|40.7047|-105.0127||8251 Wellington Boulevard|Wellington|CO|80549||https://www.stonebridgewellington.com/
-n14240490416|St Aidan's Episcopal Church|40.0087|-105.2626|episcopal||Boulder|CO
-n14240490417|University Lutheran Chapel|40.0085|-105.2637|lutheran||Boulder|CO
+n14021232332|Livermore Community Church|40.7950|-105.2196|nondenom|284 W County Road 74E|Fort Collins|CO|80536|(970) 484-3080|https://www.livermorechurch.com/
+n14225502039|Stonebridge Church|40.7047|-105.0127||8251 Wellington Boulevard|Wellington|CO|80549|(970) 818-8117|https://www.stonebridgewellington.com/
+n14240490416|St Aidan's Episcopal Church|40.0087|-105.2626|episcopal|2425 Colorado Ave|Boulder|CO|80302|(303) 443-2503|http://www.saintaidans.org/
+n14240490417|University Lutheran Chapel|40.0085|-105.2637|lutheran|1202 Folsom St|Boulder|CO|80302|(303) 443-8720|http://www.universitylutheranchapel.com/
 n14400760303|Reimagine Life Ministries Iglesia Vida Abundante|40.6020|-105.0772|||Fort Collins|CO||||||es
-n14504039517|Heart of Longmont United Methodist Church|40.1781|-105.0997|methodist|350 11th Avenue|Longmont|CO|80501||https://www.heartoflongmont.org/
+n14504039517|Heart of Longmont United Methodist Church|40.1781|-105.0997|methodist|350 11th Avenue|Longmont|CO|80501|(303) 776-3523|https://www.heartoflongmont.org/
 n1972865948|All Souls Church|40.0210|-105.2920||345 Mapleton Avenue|Boulder|CO|80304|(720) 443-7662|https://www.allsoulsboulder.org/
-n2031310166|Shepherd of the Hills|40.0723|-105.1884|lutheran||Gunbarrel|CO|||https://www.shepherdboulder.org
-n2073941586|Niwot United Methodist Church|40.0733|-105.1817|methodist||Gunbarrel|CO||(303) 530-0241
+n2031310166|Shepherd of the Hills|40.0723|-105.1884|lutheran|7077 Harvest Rd|Gunbarrel|CO|80301|(303) 530-4422|https://www.shepherdboulder.org
+n2073941586|Niwot United Methodist Church|40.0733|-105.1817|methodist|7405 Lookout Rd|Gunbarrel|CO|80503|(303) 530-0241|http://www.niwotumc.org/
 n2077121904|Seventh Day Baptist|40.0139|-105.1950|baptist||Boulder|CO||(303) 541-9097
-n2341178427|First United Methodist Church|40.3087|-105.0864|methodist||Berthoud|CO
-n358911699|Saint Bartholomew Church|40.3867|-105.5227|||Estes Park|CO
+n2341178427|First United Methodist Church|40.3087|-105.0864|methodist|820 9th St|Berthoud|CO|80513|(970) 532-2142|http://www.berthoudumc.org/
+n358911699|Saint Bartholomew Church|40.3867|-105.5227|episcopal|880 MacGregor Ave|Estes Park|CO|80517|(970) 586-4504|https://www.stbartsepiscopalchurch.org/
 n358946060|Boulder Seventh-day Adventist Church|40.0208|-105.2919|adventist|345 Mapleton Avenue|Boulder|CO|80304|(303) 442-1522|http://www.boulderadventistchurch.org/
-n358947372|Westview Presbyterian Church|40.1855|-105.1302|presbyterian||Longmont|CO|||https://wvpres.org
-n358947376|Longmont Church of the Nazarene|40.1807|-105.1281|nazarene||Longmont|CO
-n358947403|Eternal Savior Lutheran Church|40.0125|-105.1304|lutheran||Louisville|CO
-n358947407|City On the Hill Church|40.0150|-105.1792|||Boulder|CO
-n358947832|Lord of the Valley Lutheran Church|40.0615|-105.9290|lutheran||Granby|CO
-n358947837|Central Assembly of God Church|40.0883|-105.9461|pentecostal||Granby|CO
-n358947846|Church of Christ|40.0930|-105.9386|churchofchrist||Granby|CO
-n358948013|Central Presbyterian Church|40.1659|-105.1008|presbyterian||Longmont|CO
-n358948018|Calvary United Reformed Church|40.3789|-105.1316|reformed||Loveland|CO
-n6556469266|Saint Paul's Episcopal Church|40.5629|-105.0727|episcopal||Fort Collins|CO
+n358947372|Westview Presbyterian Church|40.1855|-105.1302|presbyterian|1500 Hover St|Longmont|CO|80501|(303) 776-3242|https://wvpres.org
+n358947376|Longmont Church of the Nazarene|40.1807|-105.1281|nazarene|2111 Mountain View Ave|Longmont|CO|80501|(303) 776-7066|http://www.longmontnaz.org/
+n358947403|Eternal Savior Lutheran Church|40.0125|-105.1304|lutheran|2688 Northpark Dr|Louisville|CO|80026|(303) 665-6105|http://www.eternalsavior-lutheran.org/
+n358947407|City On the Hill Church|40.0150|-105.1792||7483 Arapahoe Rd|Boulder|CO|80303|(303) 440-3873|https://www.cityonthehill.com/
+n358947832|Lord of the Valley Lutheran Church|40.0615|-105.9290|lutheran|63294 US-40|Granby|CO|80446|(970) 887-9252|https://lordofthevalley.org/
+n358947837|Central Assembly of God Church|40.0883|-105.9461|pentecostal|257 W Topaz Ave|Granby|CO|80446|(970) 887-3522
+n358947846|Church of Christ|40.0930|-105.9386|churchofchrist|288 Co Rd 61|Granby|CO|80446|(970) 887-2601|https://www.middleparkcoc.com
+n358948013|Central Presbyterian Church|40.1659|-105.1008|presbyterian|402 Kimbark St|Longmont|CO|80501|(303) 776-6833|https://www.youtube.com/@centralongmont9942
+n358948018|Calvary United Reformed Church|40.3789|-105.1316|reformed|3901 14th St SW|Loveland|CO|80537|(970) 667-0603|http://www.sermonaudio.com/calvaryurc
+n6556469266|Saint Paul's Episcopal Church|40.5629|-105.0727|episcopal|301 E Stuart St|Fort Collins|CO|80525|(970) 482-2668|http://www.stpauls-fc.org/
 n7662465657|Dannen Chapel|40.3407|-105.5709|||Estes Park|CO
 n7696325451|Ponder Chapel|40.3412|-105.5705|||Estes Park|CO
-n8086413314|Redemption Church|40.3974|-105.0749|||Loveland|CO|||https://redemptionloveland.org/
-n8978471418|Wellington Filling Station|40.7042|-105.0029|||Wellington|CO
-n9236755416|Calvary Derby Hill Church|40.3727|-105.0764|baptist|207 19th Street Southeast|Loveland|CO|||https://www.derbyhill.thecalvary.org/
+n8086413314|Redemption Church|40.3974|-105.0749||565 N Cleveland Ave|Loveland|CO|80537|(970) 776-9529|https://redemptionloveland.org/
+n8978471418|Wellington Filling Station|40.7042|-105.0029|nondenom|8445 3rd St|Wellington|CO|80549|(970) 568-3884|http://www.wellingtoncommunitychurch.com
+n9236755416|Calvary Derby Hill Church|40.3727|-105.0764|baptist|207 19th Street Southeast|Loveland|CO|80537|(970) 669-0236|https://www.derbyhill.thecalvary.org/
 n9382678436|The Grove Church|40.5153|-105.0766|methodist|5124 South College Avenue|Fort Collins|CO|||https://thegrovefc.com/|Su 10:30
-n9458967507|Grace Community Church|40.3779|-105.0808|baptist||Loveland|CO|||https://gracecomm.org/|Su 08:30,10:30
+n9458967507|Grace Community Church|40.3779|-105.0808|baptist|240 Barberry Pl|Loveland|CO|80537|(970) 593-0473|https://gracecomm.org/|Su 08:30,10:30
+o101895038953491|Saint John's Lutheran Church|40.5738|-105.0735|lutheran|305 E Elizabeth St|Fort Collins|CO|80524|(970) 482-5316|http://www.stjohnsfc.org/
+o102533756911346|Calvary Church|40.3911|-105.0735||201 S Lincoln Ave|Loveland|CO|80537|(970) 966-8042|http://www.calvarychurchloveland.com
+o103492996243010|United Church of Christ of Highland Lake|40.2460|-105.0143|ucc|17008 Co Rd 5|Mead|CO|80542|(303) 886-3519|http://www.historichighlandlake.org
+o103638846208027|Whole Life Church|40.5610|-105.0764||2020 S College Ave Unit C1|Fort Collins|CO|80525|(970) 224-1206|https://www.wholelifechurch.org
+o10586807756938|Third Day Church|40.5535|-105.0683||608 E Drake Rd|Fort Collins|CO|80525|(970) 402-2400|http://www.thirddaychurch.org
+o106207241581312|Ambassador Baptist Church|40.1667|-105.1280|baptist|2015 3rd Ave|Longmont|CO|80501|(303) 772-8422
+o108018290536634|Poudre Valley church of Christ|40.5559|-105.0981|churchofchrist|1200 Raintree Dr|Fort Collins|CO|80526|(970) 215-5797|http://www.poudrevalleychurchofchrist.org/
+o108319376962064|Fort Collins Chinese Evangelical Free Church|40.5555|-105.1159||2140 Valley Forge Ave|Fort Collins|CO|80526|(970) 481-0684|https://fccefc.org|||zh
+o109227287217229|Connection Church Longmont|40.1576|-105.1219||105 S Sunset St G|Longmont|CO|80501|(720) 340-2122|https://linktr.ee/cclongmont
+o10924124405106|Living Waters Pentecostal Church|40.0576|-105.2826|pentecostal|4571 Broadway|Boulder|CO|80304|(303) 499-9965|http://www.livingwatersboulder.com/
+o109310644440476|The Church At Longmont|40.1707|-105.1121|baptist|701 Bowen St|Longmont|CO|80501|(303) 776-1128|http://www.frontierchurchlongmont.com/
+o109753778228531|Park Fellowship Church|40.3729|-105.5072||340 S St Vrain Ave|Estes Park|CO|80517|(970) 586-4340|http://www.parkfellowship.org
+o116651082443929|Lifespring Covenant Church|40.3846|-105.1068||743 S Dotsero Dr|Loveland|CO|80537|(970) 667-4730|http://www.lifespringchurch.org/
+o117303788901659|Our Savior's Evangelical Lutheran Church|40.1884|-105.1112|lutheran|1221 17th Ave|Longmont|CO|80501|(920) 254-7614|https://www.oursaviorson17th.org/
+o120712025768853|First Church of Christ, Scientist|40.5819|-105.0979||1230 W Mulberry St|Fort Collins|CO|80521|(970) 682-2425|https://christiansciencefortcollins.com/index.html
+o122639550869145|Iglesia Mundo Pentecostal de Loveland CO|40.3912|-105.0735|pentecostal|201 S Lincoln Ave|Loveland|CO|80537|(970) 689-6148|https://give.tithe.ly/|||es
+o123003511842838|Annunciation Chapel - SSPX|40.6546|-105.0725|catholic|290 E County Rd 56|Fort Collins|CO|80524|(970) 484-4868|http://www.saintisidore.org/ft-collins.htm
+o124412686260186|The Church At Loveland|40.3983|-105.0909|baptist|1003 W 6th St|Loveland|CO|80537|(970) 667-1442|http://www.churchatloveland.org/
+o124452138607757|Iglesia Hispana Adventista Ebenezer de Loveland|40.4095|-105.0664|adventist|815 E 16th St|Loveland|CO|80538|||||es
+o129827980694154|Two Rivers Church, Fort Collins|40.5854|-105.0707||201 Whedbee St|Fort Collins|CO|80524||https://tworiverschurchfc.com
+o13319417628570|Church Of Divine Light|40.0180|-105.2777||1332 Pearl St Fl 2|Boulder|CO|80302|(303) 530-0920
+o133712935860967|Calvary Bible Church|40.0537|-105.0542|nondenom|615 Evans St|Erie|CO|80516|(303) 442-3484|http://www.calvarybible.com
+o135992638890778|Christian Church of Estes Park|40.3495|-105.4394||4655 US-36|Estes Park|CO|80517|(970) 586-8586|http://www.funchurch.com
+o137123885044859|Summit Church|40.3748|-105.5083||156 1st St|Estes Park|CO|80517|(970) 577-1158|https://epsummitchurch.online.church/
+o139601712987782|Community of Christ|40.5857|-105.0743||220 E Oak St|Fort Collins|CO|80524|(970) 482-9206|http://cofchristrm.org/FortCollins
+o14066963277762|First Presbyterian Church|40.3059|-105.0854|presbyterian|531 8th St|Berthoud|CO|80513|(970) 532-2192|http://firstpresberthoud.org/
+o141798972403936|The Well Fellowship and Ministries Loveland-Johnstown Colorado|40.4081|-105.0463||Shipping Address Only - See Website for Meeting Location|Loveland|CO|80538|(970) 541-9673|http://thewellloveland.com/
+o141900748070253|Loveland Vineyard Community|40.4022|-105.0563|nondenom|900 Josephine Ct|Loveland|CO|80537|(970) 667-8668|http://www.vineyardusa.org/
+o142263488643864|Overlook Chapel|40.3390|-105.5906|||Estes Park|CO
+o142836745468384|St. Francis of Assisi Anglican Church|40.3265|-105.5010|episcopal|3480 St Francis Way|Estes Park|CO|80517|(970) 577-0601|https://stfrancisestespark.com/
+o1450559853420|Saint Theresa Catholic Church|40.1670|-105.0818|catholic|436 E 5th Ave|Longmont|CO|80504|(303) 833-2966|http://www.archden.org/parishes/parish.php
+o145804760952335|The Living Stone Church|40.0487|-105.0160||3180 Co Rd 5|Erie|CO|80516|(720) 739-0967|http://www.thelivingstone.church/
+o147069477931439|Messiah Lutheran Church|40.1822|-105.1171|lutheran|1335 Francis St|Longmont|CO|80501|(303) 776-2573|http://messiahlongmont.org/
+o151577044896814|Citylight Church|40.5768|-105.1157||833 S Taft Hill Rd|Fort Collins|CO|80521|(970) 694-7976|https://linktr.ee/citylightfoco
+o151599380083544|Korean Church of Fort Collins|40.5799|-105.0864||601 S Whitcomb St|Fort Collins|CO|80521|(970) 223-4331||||ko
+o153311545717867|Commonplace Church|40.5810|-105.0737||500 Mathews St|Fort Collins|CO|80524||http://thecommonplacechurch.com
+o15420219390216|Clearwater Church|40.5512|-105.0560|nondenom|2700 S Lemay Ave|Fort Collins|CO|80525|(970) 223-5770|https://visit.clearwaterchurch.com/visit
+o156714581334126|Estes Park Seventh-day Adventist Church|40.3808|-105.5380|adventist|450 Valley Rd|Estes Park|CO|80517|(970) 586-2830|http://adventist.org
+o156821012693521|Keystone Church Loveland Colorado|40.4154|-105.0199||4255 Buffalo Mountain Dr|Loveland|CO|80538
+o158154163315798|Allenspark Community Church|40.1946|-105.5268|nondenom|16 Washington St|Allenspark|CO|80510|(303) 747-2821|http://www.allensparkcommunitychurch.org
+o159729853210157|Love Collective Church|40.4175|-105.1043||2525 Van Buren Ct|Loveland|CO|80538|(970) 236-3549|http://www.lovecollective.church/
+o160136213352800|The Exchange|40.1841|-105.1068||833 15th Ave|Longmont|CO|80501|(303) 407-8789|http://www.exchangemessage.org/
+o160991016609909|1ra Iglesia Apostolica de la fe en Cristo Jesus|40.1742|-105.1169|pentecostal|1500 9th Ave|Longmont|CO|80501|(719) 240-4332|http://iafcj.org/|||es
+o162153484270275|Envision Community Church|40.1661|-105.1008|nondenom||Longmont|CO
+o162187322963850|Boulder Church of Christ|40.0093|-105.2639|churchofchrist|1290 Folsom St|Boulder|CO|80302|(303) 829-0834
+o163290397491003|Loveland Protestant Reformed Church|40.4519|-105.0672|reformed|707 E 57th St|Loveland|CO|80538|(616) 283-9950
+o163963491412906|New Hope Fellowship Erie Baptist Church|40.0514|-105.0519|baptist|580 Cheesman St|Erie|CO|80516|(303) 828-0638|http://newhope-eriebaptist.org/
+o164408890638668|Hopewell Baptist Church|40.1792|-105.1010|baptist|1146 Kimbark St|Longmont|CO|80501|(303) 651-1325|http://www.hbclongmont.com/
+o166043849806683|StillwaterChurch|40.4084|-105.0755||3503 E 15th St|Loveland|CO|80538|(970) 667-4323|https://stillwaterlove.churchcenter.com/giving
+o166858002259085|Lumin - Lutheran Campus Ministry|40.5760|-105.0966|lutheran|805 S Shields St|Fort Collins|CO|80521|(970) 482-2160|https://lcmcsu.org
+o167295167954255|Victory Baptist Church|40.3808|-105.4920|baptist|1751 N Lake Ave #110|Estes Park|CO|80517|(970) 599-0027|https://www.youtube.com/@victorybaptistchurch7497/streams
+o169144726559379|Iglesia Unidos Por Cristo|40.1506|-105.1146||1351 Grand Ave|Longmont|CO|80501|(303) 725-2478||||es
+o169810482556412|Harvest Baptist Church|40.0572|-105.1792|baptist|7493 Old Mill Trl|Boulder|CO|80301|(303) 530-4412|http://www.harvestbaptistboulder.org
+o170398544677866|Westview Church|40.0141|-105.1947||6710 Arapahoe Rd|Boulder|CO|80303|(720) 697-7990|http://www.westviewboulder.org/
+o176800854443002|Message of Life Ministries|40.3752|-105.0850||605 18th St SW|Loveland|CO|80537|(970) 663-5433|http://www.messageoflife.com/
+o177373703591475|Pratt Parkway Christians|40.1398|-105.1089||1601 S Pratt Pkwy|Longmont|CO|80501|(925) 596-0362|https://www.prattparkwaychristians.org/
+o178699532887097|St Johns Baptist Catholic Church|40.1500|-105.1129|baptist|804 S Lincoln St|Longmont|CO|80501|(303) 678-1469
+o179847954055477|Church of the Lookout|40.0733|-105.1708||7845 Lookout Rd|Longmont|CO|80503|(303) 449-3330|http://www.thelookout.church/
+o180044548131217|Orchard Community Church|40.0489|-105.0478|nondenom|470 Briggs St|Erie|CO|80516|(303) 485-0922|http://orchardcommunity.church/
+o180122485497135|Iasis Christ Fellowship|40.5440|-105.1157||3207 S Taft Hill Rd|Fort Collins|CO|80526|(970) 416-9392|http://www.iasisfc.com/
+o181039253836203|Metropolitan Community Church Family In Christ|40.5294|-105.0799|nondenom|4223 S Mason St|Fort Collins|CO|80525|(970) 221-0811|http://www.mccfic.org/content
+o183659749027600|Trailhead Church|40.5901|-105.0328||2506 Zurich Dr|Fort Collins|CO|80524|(970) 773-5436|https://trailheadwellington.org
+o184809956827343|Loveland Bible Church|40.3955|-105.0692|nondenom|400 N Adams Ave|Loveland|CO|80537|(970) 667-5707|http://www.lovelandbiblechurch.org/
+o185984908689019|Ministerios Mundiales Longmont|40.1877|-105.1045||703 17th Ave|Longmont|CO|80501|(720) 435-1458|https://www.ministeriosmundialeslongmont.org/
+o186009705674987|Abiding Love Lutheran Church|40.3931|-105.0361|lutheran|2825 E 1st St|Loveland|CO|80537|(970) 622-2030|http://www.abidinglovechurch.org/
+o187291655511828|New Life Christian Church|40.6802|-105.0033||6557 Buttercup Dr Unit 5|Wellington|CO|80549|(970) 672-6351|https://linktr.ee/nlcchurch
+o188941269005370|Harvest Time Church|40.6853|-105.6223||3040 11th Ave.|Evans|CO|80620|(970) 356-9251
+o189642897248287|BOLD Church|40.0505|-105.0165||3280 Co Rd 5|Erie|CO|80516|(303) 656-9164|https://www.boldchurch.co/
+o190405641595941|Mountain View Bible Fellowship|40.3547|-105.5065|nondenom|1575 S St Vrain Ave|Estes Park|CO|80517|(970) 394-2404|http://mvbf.org/
+o190788980901199|Mill City Church|40.5510|-105.0562||2700 S Lemay Ave|Fort Collins|CO|80525|(970) 658-0645|http://www.millcitychurch.org/
+o192505221693957|Cornerstone Church of Estes Valley|40.3725|-105.4814|baptist|2200 Mall Rd|Estes Park|CO|80517|(970) 586-2463|https://www.ccestes.com/
+o194021721473955|Christ Our Savior Lutheran Church|40.1705|-105.0825|lutheran|640 Alpine St|Longmont|CO|80504|(303) 776-1789|http://www.coslongmont.org/
+o196114691830888|Wellington United Methodist Fellowship|40.7048|-105.0128|methodist|8251 Wellington Blvd|Wellington|CO|80549|(970) 568-9642
+o197132841830073|St. Stephen's Episcopal Church|40.1435|-105.1069|episcopal|1303 S Bross Ln|Longmont|CO|80501|(303) 776-1072|http://www.ststephenslongmont.org/
+o197434605373028|Essence of Life Apostolic Church|40.1534|-105.1125|pentecostal|425 S Bowen St|Longmont|CO|80501|(303) 678-8215|http://essenceoflifeapostolicchurch.com/boulder
+o199875792109497|Vintage City Church|40.4865|-105.0856||7115 Avondale Rd|Fort Collins|CO|80525|(970) 430-5528|http://www.vintagecitychurch.com
+o200870768979194|First United Presbyterian Church|40.3952|-105.0716|presbyterian|400 E 4th St|Loveland|CO|80537|(970) 667-8161|http://www.1ston4th.com/
+o201550860337848|Grace Fellowship|40.6020|-105.0772||1201 N College Ave|Fort Collins|CO|80524|(970) 545-0744
+o201971140726954|Hope Boulder|40.0006|-105.2351||4705 Baseline Rd|Boulder|CO|80303|(303) 736-2405|https://hopeboulder.org/welcome
+o202937106848770|Calvary Chapel Loveland|40.3953|-105.0790|nondenom|240 W 4th St|Loveland|CO|80537|(970) 667-0321|http://www.calvaryloveland.org/
+o20400987034762|Trinity United Methodist Church|40.3998|-105.0751|methodist|801 Cleveland Ave|Loveland|CO|80537|(970) 667-4381|http://www.tumc-loveland.org/
+o208193890334946|Bent Tree Church|40.4479|-105.0770||5400 N Garfield Ave|Loveland|CO|80538|(970) 667-4667|http://www.benttreechurch.com
+o208887560924586|Boulder Valley Baptist Church|40.0334|-105.2722|baptist|1925 Glenwood Dr|Boulder|CO|80304|(720) 471-1921|https://www.bvbcboulder.com/
+o209197655293987|Restoration Tabernacle|40.1877|-105.1045||703 17th Ave|Longmont|CO|80501|(720) 298-2955|http://www.restorationtab.org/
+o210274813141495|Chapel Of Miracles|40.0376|-105.1887||7075 Valmont Rd|Boulder|CO|80301|(303) 442-2490
+o210986982480577|Epiphany Anglican Fellowship|40.1672|-105.1022|episcopal|470 Main St|Longmont|CO|80501|(303) 870-0376|https://www.epiphanyanglican.org/
+o212884707715528|Bible Baptist Church of Erie|40.0734|-105.0549|baptist|5050 NE County Line Rd #1|Erie|CO|80516|(303) 828-5109|http://www.biblebaptisterie.com/
+o212930025824125|Journey|40.1382|-105.1265||2000 Pike Rd STE A|Longmont|CO|80501|(303) 774-7672|http://www.journeyoflongmont.org/
+o218052318233114|St. Thomas Church|40.5558|-105.0980||1200 Raintree Dr|Fort Collins|CO|80526|(970) 222-7598|http://www.saintt.org
+o219198985271785|Spirit and Truth Church|40.4955|-105.0822||320 W Trilby Rd|Fort Collins|CO|80525|(720) 206-8719|http://www.spiritandtruthfc.org/
+o220615410535341|Crossroads Church|40.3946|-105.0734||Inside MetroLux Dine-In Theatres|Loveland|CO|80537|(970) 203-9201|https://linktr.ee/crossroadsconnect
+o221062637734113|Namaqua UU Congregation|40.3965|-105.0674||745 E 5th St|Loveland|CO|80537|(970) 236-6320|http://www.namaquauu.org/
+o22639304063949|Galilee Baptist Church|40.4177|-105.1042|baptist|2525 Van Buren Ct|Loveland|CO|80538|(970) 669-3274
+o226700694980488|Pinewood Springs Community Church|40.2712|-105.3567|nondenom|260 Button Rock Rd|Lyons|CO|80540|(303) 823-6272|http://www.pcusa.org
+o226794339969041|St Peter's Anglican Church|40.4334|-105.0868|episcopal|4044 Duffield Ave|Loveland|CO|80538|(970) 292-8595|https://stpetersloveland.org/
+o229103471574243|Mead United Methodist Church|40.2374|-105.0014|methodist|501 Palmer Ave|Mead|CO|80542|(970) 535-4249|https://meadumc.org/
+o22984853869261|Boulder Bible Chapel|40.0309|-105.2876||3090 7th St|Boulder|CO|80304|(303) 449-4530|http://boulder.bizlistusa.com
+o230521778959568|Christ's Church of the Rockies|40.4276|-105.0694||3429 N Monroe Ave|Loveland|CO|80538|(970) 397-6035|http://www.ccrloveland.com/
+o232324473837394|Impact Church|40.4074|-105.1253||3419 W Eisenhower Blvd|Loveland|CO|80537|(970) 699-0077|http://www.impactchurchloveland.org/
+o233290854241464|Great Exchange Church|40.0093|-105.2734||1600 Pleasant Street|Boulder|CO|80302|(720) 383-7795|http://www.greatexchange.cc
+o234103613182076|The Altar Church|40.5129|-105.0005||5236 Strauss Cabin Rd|Fort Collins|CO|80528|(970) 689-5238|https://www.thealtarfc.com/
+o234189288314498|St. Mary Magdalene Episcopal Church|40.0617|-105.1697|episcopal|4775 Cambridge St|Boulder|CO|80301|(303) 530-1421|http://www.smmboulder.org/
+o238729141766257|Christian Promise Fellowship|40.2043|-105.2484||12650 N Foothills Hwy|Longmont|CO|80503|(720) 651-0067|https://www.instagram.com/cpf.church/
+o240640765192009|Colorado House of Prayer|40.5830|-105.0752||328 Remington St|Fort Collins|CO|80524|(970) 293-3030|https://linktr.ee/coloradohouse
+o241488259662233|Church of the Brethren|40.1886|-105.1683|mennonite|7861 Hygiene Rd|Longmont|CO|80503
+o24151422299452|Pinewood Church|40.0210|-105.2919||345 Mapleton Ave|Boulder|CO|80304|(720) 600-7591|http://pinewood.church/
+o242246457699962|Lutheran Church Of Hope|40.4195|-105.0688|lutheran|2595 Monroe Ave|Loveland|CO|80538|(970) 663-6500|https://hopewdm.org
+o242535149851872|Venture Church|40.1970|-105.1112||2101 Gay St|Longmont|CO|80501|(303) 776-2400|http://www.venture-church.org/
+o242750331584638|Iglesia Luz de Esperanza|40.1829|-105.0980||1351 Collyer St|Longmont|CO|80501|(720) 526-3230|http://www.iglesialuz.org/|||es
+o244659047939402|All Nations Church & Deliverance Center|40.5881|-105.0507|pentecostal|1412 Webster Ave|Fort Collins|CO|80524|(970) 493-7938|http://ancfortcollins.com/
+o246194552710855|New Creation Church|40.1719|-105.1091||737 Bross St|Longmont|CO|80501|(303) 776-4225|http://www.newcreation.net/
+o246667268864490|Flatirons Community Church Winter Park|40.0615|-105.9241|nondenom|62927 US-40|Granby|CO|80446|(970) 531-8902|https://www.flatironschurchwp.com/
+o24948451631480|Summit foursquare church|40.1877|-105.1044|pentecostal|703 17th Ave|Longmont|CO|80501|(303) 776-6859|http://www.summit4square.org
+o250989617507738|Faith Baptist Church - Bus Ministry|40.1844|-105.1067|baptist|833 15th Ave|Longmont|CO|80501|(303) 776-5655|http://www.fbclongmont.org/
+o251830412910911|Union Congregational Church|40.0728|-105.5080|ucc|20 Modoc St|Ward|CO|80481
+o252084419326382|Rocky Mountain Evangelical Church|40.3394|-105.5322||451 Promontory Dr|Estes Park|CO|80517|(970) 586-0873|http://www.rockymountainchurch.com/
+o252473174734159|Valley Christian Church|40.3972|-105.0476||697 N Denver Ave|Loveland|CO|80537|(970) 663-5996|http://VCCLoveland.com/
+o252598264007991|Church Of The Nazarene|40.4221|-105.0872|nazarene|807 W 29th St|Loveland|CO|80538|(970) 667-4323|http://www.nazarene.org
+o25287972052377|Casa Del Padre|40.4049|-105.0776||1208 N Garfield Ave|Loveland|CO|80537|(970) 342-4794|http://ag.org
+o253207239158937|Redeemer Longmont|40.1840|-105.1178||1500 14th Ave|Longmont|CO|80501|(720) 526-2386|http://www.redeemerlongmont.com/
+o254227438559351|Pathways Church Fort Collins|40.6152|-105.0565||1118 Miramont Dr|Fort Collins|CO|80524|(970) 430-5268|http://www.pathwaysfc.com
+o25505962497923|Church of Christ|40.3994|-105.0835|churchofchrist|731 N Roosevelt Ave|Loveland|CO|80537|(970) 669-8416|http://www.lvlndchurchofchrist.org/
+o2553256374461|Connections Church|40.5629|-105.0574||1800 S Lemay Ave|Fort Collins|CO|80525
+o258085021689752|Flatirons Foursquare Church|40.0005|-105.2354|pentecostal|4705 Baseline Rd|Boulder|CO|80303|(303) 499-9010|https://boulderflatironsfoursquare.churchfoyer.com
+o258834234340596|Aquinas and More Catholic Goods|40.6058|-105.0753|catholic|1331 Red Cedar Cir|Fort Collins|CO|80524|(719) 495-7493|http://www.aquinasandmore.com
+o259042403209214|Trinity Church in the Pines|40.2514|-105.8260||604 Lake Ave|Grand Lake|CO|80447|(970) 627-3510|http://www.tcpgrandlake.org/
+o260160188454736|River of Life Christian Fellowship|40.4058|-105.0727||1306 N Lincoln Ave|Loveland|CO|80537|(970) 613-9718|https://rlcf.church/
+o261557359320978|Mary of Magdala|40.5632|-105.0730|catholic|301 E Stuart St|Fort Collins|CO|80525|(970) 493-9536|http://www.marymagdalafc.org/
+o262264907711154|Flatirons Community Church Longmont|40.1480|-105.1256|nondenom|1850 Industrial Cir|Longmont|CO|80501|(303) 664-5524|http://flatironschurch.com/
+o262547617796143|Templo Gethsemani|40.5782|-105.0651||726 E Laurel St|Fort Collins|CO|80524|(970) 889-7880||||es
+o264101505394138|Church of Christ|40.3555|-105.4971|churchofchrist|1470 Fish Creek Rd|Estes Park|CO|80517|(970) 586-4793|http://www.estesparkchurchofchrist.com/
+o264202956498150|In Him Bible Church|40.1539|-105.1145|nondenom|1323 Sherman Dr|Longmont|CO|80501|(303) 772-8117|http://www.inhimbiblechurch.org/
+o264415306423289|Mount Calvary Lutheran Church|40.3754|-105.5077|lutheran|950 N St Vrain Ave|Estes Park|CO|80517|(970) 586-4646|https://sites.google.com/site/mountcalvarylutheranchurch
+o266728613727450|FUMC Boulder Family Ministries|40.0198|-105.2773||1421 Spruce St|Boulder|CO|80302|(303) 442-3770|https://fumcboulder.org/familylife/children/
+o269265927879119|Grandview Church|40.2329|-105.0022||520 Welker Ave|Mead|CO|80542|(970) 535-0561|http://www.grandviewchurchmead.org/
+o269768392946973|Eden Valley Seventh-day Adventist Church|40.4568|-105.2205|adventist|9248 World Mission Dr|Loveland|CO|80538|(970) 667-1770|https://www.edenvalleysda.com/
+o273963373304127|First Congregational United Church of Christ|40.1746|-105.1172|ucc|1500 9th Ave|Longmont|CO|80501|(303) 776-4940|http://www.ucclongmont.org
+o274025625557589|Crestview Church|40.0060|-105.2473||3665 Madison Ave|Boulder|CO|80303|(303) 444-5780|http://www.crestviewchurch.org/
+o275954295263720|Reach Boulder|40.0166|-105.2797||1877 Broadway|Boulder|CO|80302|(720) 460-0013|http://reachboulder.org
+o277018655664593|Celebration Church-loveland|40.3916|-105.1150||186 S Wilson Ave|Loveland|CO|80537|(970) 412-1419
+o2791740146991|New Generation Brazilian Church|40.5336|-105.0800||3901 S Mason St|Fort Collins|CO|80525
+o27924694051480|The Pursuit Church|40.5238|-105.0384||2112 E Harmony Rd|Fort Collins|CO|80528|(970) 206-9600|http://www.pursuitchurch.com
+o280891584218395|Grace Evangelical Free Church|40.2026|-105.1366||2415 Lake Park Dr|Longmont|CO|80503|(303) 772-5685|http://www.graceefc.org
+o2809715940326|Starhouse|40.0483|-105.3262||3476 Sunshine Canyon Rd|Boulder|CO|80302|(303) 245-8452|http://www.thestarhouse.org
+o32965923162141|Prince of Peace Lutheran Church|40.4439|-105.0684|lutheran|620 E 50th St|Loveland|CO|80538|(970) 430-9424
+o33158550005248|St. Catherine's Church|40.1947|-105.5257|||Allenspark|CO
+o38369555335349|Valley Community Church|40.0037|-105.0109|nondenom|3100 Ridge View Dr|Erie|CO|80516|(720) 583-5739|http://www.valleycommunityco.org/
+o40198681547520|Peace Lutheran Church|40.0506|-105.2601|lutheran|2790 Jay Rd|Boulder|CO|80304|(303) 444-7434|http://www.peacelutheranboulder.com/
+o42304790411831|Spirit and Truth Church|40.5831|-105.0752||328 Remington St|Fort Collins|CO|80524|(720) 206-8719|http://www.spiritandtruthfc.org/
+o43633744017320|Pleasant Valley Church of Christ|40.6297|-105.1738|churchofchrist|5220 Rist Canyon Rd|Bellvue|CO|80512|(970) 484-4761|http://pleasantvalleycoc.org/
+o44508634534436|Vintage City Church|40.5682|-105.0426||1501 Academy Ct Ste 101|Fort Collins|CO|80524|(970) 779-7086|https://vintagecitychurch.com
+o44738541703745|New Freedom Outreach Center|40.3053|-105.0769||250 Mountain Ave|Berthoud|CO|80513|(970) 344-5139|http://www.newfreedomministry.com/
+o45533968308338|New Hope Ministries|40.5831|-105.0752||328 Remington St|Fort Collins|CO|80524|(303) 520-9481
+o47241092510656|Community Church of the Rockies|40.2502|-105.8310|nondenom|301 Marina Dr|Grand Lake|CO|80447|(970) 775-4629|http://www.communitychurchoftherockies.org/
+o47383509811971|Victory Church|40.1423|-105.1414||1285 S Fordham St|Longmont|CO|80503|(303) 426-8888|http://www.victorydenver.com/longmont
+o47468240536481|Zion Lutheran Church|40.7055|-105.0062|lutheran|8322 2nd St|Wellington|CO|80549|(970) 568-9301|http://Zionofwellington.org/
+o49029848713782|Worship Ministry|40.3890|-105.0547||462 Thrush Ave|Loveland|CO|80537|(970) 203-0417|http://www.worshipministry.com
+o51564271899542|Trinity Lutheran Church|40.4258|-105.0913|lutheran|3333 Duffield Ave|Loveland|CO|80538|(970) 667-5700|http://www.trinityloveland.org/
+o52817691618179|Boulder Korean Church|40.0061|-105.2470||3665 Madison Ave|Boulder|CO|80303|(303) 549-3185|http://boulderkoreanchurch.org|||ko
+o53033656454086|Fort Collins Christian Church|40.5254|-105.0484||4512 McMurry Ave|Fort Collins|CO|80525||http://www.foco.church/
+o56399510863648|Faith Now Fellowship|40.3885|-105.0576||1383 Warbler St|Loveland|CO|80537|(970) 775-2676|http://faithnow.org/
+o57419132818951|Legacy Church Fort Collins|40.5948|-105.0575||600 9th St|Fort Collins|CO|80524|(970) 213-8502|http://www.legacychurchfc.com/
+o58738460351293|Casa De Dios Shalom|40.0259|-105.2565|pentecostal|2897 Mapleton Ave #700|Boulder|CO|80301|(720) 448-2829|https://checkout.square.site/merchant/EXTTM4BMC94PE/checkout/7U6UVA5R5O745BQMFEOM3Y3D|||es
+o60325787977324|Choice City Church|40.5778|-105.0595||725 S Lemay Ave|Fort Collins|CO|80524
+o60671506292411|White Fields Community Church|40.1631|-105.0385|nondenom|2950 Colorful Ave|Longmont|CO|80504|(303) 775-3485|http://www.whitefieldschurch.com/
+o60749734654743|Trinity Baptist Church|40.1742|-105.0964|baptist|904 Atwood St|Longmont|CO|80501|(303) 776-2171|http://trinityvail.com/
+o64591338580589|The Altar Church - Fort Collins|40.5153|-105.0767||1621 W Harmony Rd|Fort Collins|CO|80526|(970) 689-5238
+o6791593964679|Altitude Community Worship Center|40.5822|-105.1163||2130 W Mulberry St|Fort Collins|CO|80521|(970) 221-1111|http://altitudeworship.com/
+o68131198375273|Iglesia Cosecha Maranatha|40.2066|-105.1033||10667 Park Ridge Ave|Longmont|CO|80504|(720) 256-5231||||es
+o6833687398373|The Church in Fort Collins|40.5773|-105.0707||717 Whedbee St|Fort Collins|CO|80524|(970) 482-2008
+o68676501427750|Campion Seventh-day Adventist Church|40.3478|-105.0837|adventist|300 42nd St SW|Loveland|CO|80537|(970) 667-7403|http://campion.church/
+o69797276949133|Voice Of Truth Tabernacle|40.5805|-105.0955||600 S Shields St|Fort Collins|CO|80521|(970) 430-5083|http://www.comeHigher.com/
+o72547788078095|EPIC Church|40.3515|-105.5075||1820 S St Vrain Ave|Estes Park|CO|80517|(720) 561-9491
+o73111914837126|Resonate Church Fort Collins|40.5750|-105.0847||1101 Center Ave Mall|Fort Collins|CO|80521|(509) 339-6335|https://fort-collins.resonate.net
+o75049987564508|Hygiene United Methodist Church|40.1886|-105.1772|methodist|7542 Hygiene Rd|Longmont|CO|80503|(303) 776-0700|http://www.hygieneumc.org
+o75895403211861|Christ Our Hope Anglican Church|40.5155|-105.0768|episcopal|5124 S College Ave|Fort Collins|CO|80525|(970) 218-9036|http://www.christourhopeanglican.org/
+o78146455225397|Adullam|40.1649|-105.0871||340 Lashley St|Longmont|CO|80504|(720) 763-6498
+o78302179700326|Vida Abundante|40.1963|-105.1004||420 21st Ave|Longmont|CO|80501|(720) 998-7000|https://www.tengovida.com/
+o78533517908217|Community of Christ|40.1705|-105.0935||641 Martin St|Longmont|CO|80501|(816) 833-1000|https://cofchrist.org
+o79110550486416|The River|40.2379|-105.2880||18668 N St Vrain Dr|Lyons|CO|80540|(303) 823-6469|http://www.therivercolorado.org
+o79626873430616|Poudre Christian Fellowship|40.6865|-105.3052||10108 Poudre Canyon Rd|Bellvue|CO|80512|(970) 224-0394|http://poudrecf.com/
+o81124007515479|White Fields Community Church|40.1714|-105.1043|nondenom|700 Longs Peak Ave|Longmont|CO|80501|(303) 775-3485|http://www.whitefieldschurch.com
+o8124867454947|Living Word Christian Fellowship|40.2513|-105.8256||624 Lake Ave|Grand Lake|CO|80447|(970) 627-3119|http://lwcfgl.org/
+o85817599980416|St John's Episcopal Church|40.0877|-105.9359|episcopal|390 E Garnet Ave|Granby|CO|80446|(970) 887-2742|http://www.stjohnsgranby.org/
+o86668116944478|Cairn Christian Church|40.0160|-105.1039||1700 Stonehenge Dr|Lafayette|CO|80026|(303) 665-4013|http://www.cairnchristian.com/
+o89122562110741|Emissaries of Divine Light|40.4495|-105.2183||100 Sunrise Ranch Rd|Loveland|CO|80538|(970) 679-4200|http://www.emissaries.org/
+o90363880522660|Grace Apostolic Church|40.1553|-105.1037|pentecostal|195 S Main St #6|Longmont|CO|80501|(303) 550-6270|http://www.graceapostolicchurchco.com/
+o92260499397565|Iglesia Bautista Emmanuel en Longmont.|40.1871|-105.0981|baptist|1601 Collyer St|Longmont|CO|80501|(970) 576-5437|https://www.sbc.net/|||es
+o93121660325334|Erie United Methodist Church|40.0508|-105.0503|methodist|604 Holbrook St|Erie|CO|80516|(303) 828-3906|https://www.youtube.com/@erieunitedmethodistchurch9440
+o93648817513730|Rocky Mountain Bible Baptist|40.1842|-105.0923|baptist|1450 Martin St|Longmont|CO|80504|(303) 776-9660|http://www.rmbbclongmont.com
+o94154930497304|Loveland UCC|40.4002|-105.0728|ucc|800 N Lincoln Ave|Loveland|CO|80537|(970) 667-4884|http://lovelanducc.org/
+o96803005252037|Revive Church|40.6333|-105.1628||4608 Rist Canyon Rd|Laporte|CO|80535|(970) 658-3062|http://www.revivenoco.co/
+o97976720318194|Presbyterian Community Church|40.3666|-105.4949|presbyterian|1700 Brodie Ave|Estes Park|CO|80517|(970) 586-4404|http://pccrusa.org/
+o99076198562028|Valley Community Church|40.0000|-105.0891|nondenom|200 E Baseline Rd|Lafayette|CO|80026|(720) 583-5739|https://www.valleycommunityco.org
+o99829196209262|Shiloh Christian Church|40.5300|-105.0698||400 Boardwalk Dr|Fort Collins|CO|80525|(970) 402-5910|http://shilohchristiancolorado.org/
 r10741796|First Presbyterian Church|40.5809|-105.0778|presbyterian|531 South College Avenue|Fort Collins|CO|80524|(970) 482-6107|http://www.firstpresfc.org
 r10956270|First Christian Church|40.4134|-105.0722|disciples|2000 North Lincoln Avenue|Loveland|CO|80538|(970) 667-1318|https://www.lovefirstcommunity.org/|Su 10:00
 w1013855206|Waypoint Church|40.4954|-105.0825||320 West Trilby Road|Fort Collins|CO
-w1059101607|Salt and Light Reformed Presbyterian Church|40.2094|-105.1316|reformed|9498 Anhawa Avenue|Longmont|CO|80503|(720) 606-3438||Su 10:00
-w1064074883|Victory Apostolic Church|40.0483|-105.2787|pentecostal|1501 Quince Avenue|Boulder|CO|80304
+w1059101607|Salt and Light Reformed Presbyterian Church|40.2094|-105.1316|reformed|9498 Anhawa Avenue|Longmont|CO|80503|(720) 606-3438|http://saltandlightrpchurch.org/|Su 10:00
+w1064074883|Victory Apostolic Church|40.0483|-105.2787|pentecostal|1501 Quince Avenue|Boulder|CO|80304|(303) 447-0772|http://www.actboulder.com
 w106860464|Harmony Presbyterian Church|40.5299|-105.0701|presbyterian|400 Boardwalk Drive|Fort Collins|CO|80525|(970) 226-0603|http://www.harmonypres.com/
-w106861951|Front Range Baptist Church|40.5231|-105.0670|baptist||Fort Collins|CO
+w106861951|Front Range Baptist Church|40.5231|-105.0670|baptist|625 E Harmony Rd|Fort Collins|CO|80525|(970) 223-5757|https://www.youtube.com/@FrontRangeBaptistChurch
 w108162721|Heart of the Rockies|40.4959|-105.0603||6501 Brittany Street|Fort Collins|CO|80525|(970) 223-1230|http://heartoftherockies.org/
 w108165287|Discovery Fellowship Church|40.4939|-105.0607||6630 Brittany Street|Fort Collins|CO|80525|(970) 204-6787|http://dfchurch.com/
 w1092181117|Holy Family Catholic Church|40.5920|-105.0857|catholic|328 North Whitcomb Street|Fort Collins|CO|80521|(970) 482-6599|https://holyfamilyfc.com/
 w1120645404|River of Life Fellowship|40.7036|-105.0182|nondenom|3161 County Road 62E|Wellington|CO|80549|(970) 568-0838
-w1122756184|First Evangelical Lutheran Church|40.1636|-105.1055|lutheran|803 3rd Avenue|Longmont|CO|80501
-w1177354767|Lyons Community Church|40.2249|-105.2696|nondenom|350 W Main Street|Lyons|CO|80540
-w1198531589|Old Stone Congregational Church|40.2255|-105.2700|ucc||Lyons|CO
+w1122756184|First Evangelical Lutheran Church|40.1636|-105.1055|lutheran|803 3rd Avenue|Longmont|CO|80501|(303) 960-7309|http://www.firstluth.org/
+w1177354767|Lyons Community Church|40.2249|-105.2696|nondenom|350 W Main Street|Lyons|CO|80540|(303) 823-6245|http://www.lyonscommunitychurch.org/
+w1198531589|Old Stone Congregational Church|40.2255|-105.2700|ucc|408 High St|Lyons|CO|80540|(303) 823-6981
 w1220678256|Saint John the Baptist Catholic Church|40.1654|-105.0987|catholic|323 Collyer Street|Longmont|CO|80501|(303) 776-0737|https://johnthebaptist.org/
-w1223698827|Little Church in the Pines|40.0530|-105.3767|||Gold Hill|CO
-w125240729|Christ United Methodist|40.5522|-105.0735|methodist|301 East Drake Road|Fort Collins|CO|80525|(970) 226-2341
+w1223698827|Little Church in the Pines|40.0530|-105.3767||414 Gold Run Rd|Gold Hill|CO|80302
+w125240729|Christ United Methodist|40.5522|-105.0735|methodist|301 East Drake Road|Fort Collins|CO|80525|(970) 226-2341|http://cumc-fc.org
 w127656146|Timberline Church|40.5475|-105.0373||2908 South Timberline Road|Fort Collins|CO|80525|(970) 482-4387|https://www.timberlinechurch.org/
 w1287920223|Saints Peter and Paul Greek Orthodox Church|40.0507|-105.2222|orthodox|5640 Jay Road|Boulder|CO|80301|(303) 581-1434|https://www.stspeterandpaulboulder.org/
-w144618900|Saint Luke Orthodox Christian Church|40.0324|-105.0564|orthodox|722 Austin Avenue|Erie|CO|||https://www.stlukeorthodox.org/|Su 09:00
-w167476330|Buckhorn Presbyterian Church|40.4834|-105.2106|presbyterian||Masonville|CO
+w144618900|Saint Luke Orthodox Christian Church|40.0324|-105.0564|orthodox|722 Austin Avenue|Erie|CO|80516|(303) 665-4013|https://www.stlukeorthodox.org/|Su 09:00
+w167476330|Buckhorn Presbyterian Church|40.4834|-105.2106|presbyterian|8762 N Co Rd 27|Masonville|CO|80538|(970) 667-2308|http://www.buckhornpres.org
 w169521753|Grace Church Presbyterian|40.5840|-105.0697|presbyterian|300 Whedbee Street|Fort Collins|CO|80524|(970) 568-8649|http://www.gracefortcollins.org/
 w169901045|First United Methodist Church|40.5735|-105.0674|methodist|1005 Stover Street|Fort Collins|CO|80524|(970) 482-2436|http://www.fcfumc.net/
 w170060727|LifePointe Church|40.5678|-105.0638|baptist|900 East Prospect Road|Fort Collins|CO|80525|(970) 484-4053|http://sharethelife.org
@@ -78,55 +273,55 @@ w174405419|Peak Community Church|40.5812|-105.0739|nondenom|500 Mathews Street|F
 w174576211|Abbey of Saint Walburga|40.9456|-105.3664|catholic|1029 Benedictine Way|Virginia Dale|CO||(970) 472-0612|https://www.walburga.org/
 w176413323|The Bridge Church|40.5767|-105.1156||833 South Taft Hill Road|Fort Collins|CO|80521|(970) 484-9575|http://www.bridgecolorado.org
 w176413324|Saint John XXIII Catholic Church|40.5738|-105.0988|catholic|1220 University Avenue|Fort Collins|CO|80521|(970) 484-3356|http://www.john23.com
-w176413328|Providence Bible Church|40.5677|-105.1045|nondenom|1516 West Prospect Road|Fort Collins|CO|80526||https://providence-bible.org/
+w176413328|Providence Bible Church|40.5677|-105.1045|nondenom|1516 West Prospect Road|Fort Collins|CO|80526|(970) 988-6579|https://providence-bible.org/
 w176413329|Faith Evangelical Free Church|40.5334|-105.0953||3920 South Shields Street|Fort Collins|CO|80526|(970) 226-2095|http://www.faithefc.org/
-w176413330|Fellowship Bible Church|40.5541|-105.1144|nondenom|2550 South Taft Hill Road|Fort Collins|CO||(970) 221-2777
+w176413330|Fellowship Bible Church|40.5541|-105.1144|nondenom|2550 South Taft Hill Road|Fort Collins|CO|80526|(970) 221-2777|http://www.fortcollinsbiblechurch.com/
 w176413333|Plymouth Congregational Church|40.5679|-105.0933|ucc|916 West Prospect Road|Fort Collins|CO|80526|(970) 482-9212|http://www.plymouthucc.org
 w176413343|Shepherd of the Hills Lutheran Church|40.5705|-105.1147|lutheran|1200 South Taft Hill Road|Fort Collins|CO|80521|(970) 482-9692|http://www.sothftc.org/
 w176413345|St. Peter’s Evangelical Lutheran Church|40.5227|-105.0703|lutheran|4610 Hogan Drive|Fort Collins|CO|80525|(970) 226-3481|http://www.stpeterwels.com/
 w176413346|Summitview Community Church|40.5524|-105.1063|nondenom|1601 West Drake Road|Fort Collins|CO|80526|(970) 530-1000|http://www.summitview.com/
 w176413349|Unity of Fort Collins|40.5961|-105.1025|other|1401 West Vine Drive|Fort Collins|CO|80521|(970) 482-1620|http://www.unityfc.org/
 w176413350|Vineyard Church of the Rockies - North Campus|40.5763|-105.0557|nondenom|1201 Riverside Avenue|Fort Collins|CO|80524|(970) 484-5999|http://www.vineyardotr.org/main/
-w176413373|Antioch Community Church|40.5535|-105.0685|nondenom|608 East Drake Road|Fort Collins|CO|80525|(970) 227-0901
+w176413373|Antioch Community Church|40.5535|-105.0685|nondenom|608 East Drake Road|Fort Collins|CO|80525|(970) 227-0901|http://www.antiochfc.org/
 w180522356|Fort Collins Church of Christ|40.5728|-105.0489|churchofchrist|1449 Riverside Avenue|Fort Collins|CO|80524|(970) 412-5685|http://www.fortcollinschurchofchrist.com/
 w183384788|Genesis Project|40.5830|-105.0494||400 South Link Lane|Fort Collins|CO|80524||https://genesisfortcollins.com/
 w215326848|Westminster Presbyterian Church|40.5741|-105.1087|presbyterian|1709 West Elizabeth Street|Fort Collins|CO|80521|(970) 482-7214|http://www.westpresftc.com/||w
-w215702009|Grace Lutheran Church|40.0057|-105.2767|lutheran|1001 13th Street|Boulder|CO
+w215702009|Grace Lutheran Church|40.0057|-105.2767|lutheran|1001 13th Street|Boulder|CO|80302|(303) 442-1883|http://www.graceboulder.org/
 w218493411|Trinity Lutheran Church|40.5630|-105.0729|lutheran|301 East Stuart Street|Fort Collins|CO|80525|(970) 482-1226|http://www.trinitylutheranfc.org/
 w218819656|Calvary Baptist Temple|40.5901|-105.1214|baptist|2420 LaPorte Avenue|Fort Collins|CO|80521|(970) 416-0143|http://www.calvarybaptisttemple.net
-w219359883|Overland Church|40.5388|-105.0875||620 West Horsetooth Road|Fort Collins|CO|80526
-w222246433|Grace Commons Church|40.0176|-105.2749|presbyterian|1820 15th Street|Boulder|CO|80302||https://www.gracecommons.org/
+w219359883|Overland Church|40.5388|-105.0875||620 West Horsetooth Road|Fort Collins|CO|80526||http://overlandchurch.org/
+w222246433|Grace Commons Church|40.0176|-105.2749|presbyterian|1820 15th Street|Boulder|CO|80302|(303) 402-6400|https://www.gracecommons.org/
 w222967988|Faith Church|40.4184|-105.1149||2707 North Wilson Avenue|Loveland|CO|80538|(970) 663-0522|http://www.faithepc.org/
 w222968104|King of Glory Church|40.4229|-105.1170|lutheran|2919 North Wilson Avenue|Loveland|CO|80538|(970) 669-5983|https://www.kingofgloryloveland.com/
 w223226581|Foothills Baptist Church|40.4141|-105.1338|baptist|4000 West 22nd Street|Loveland|CO|80538|(970) 669-1767|https://www.foothillsbaptistchurch.com/
-w225816505|God's Country Cowboy Church|40.4095|-105.1568||5505 West Eisenhower Boulevard|Loveland|CO|||https://godscountrycowboychurch-loveland.com/
+w225816505|God's Country Cowboy Church|40.4095|-105.1568||5505 West Eisenhower Boulevard|Loveland|CO|80537|(970) 635-0044|https://godscountrycowboychurch-loveland.com/
 w231977241|Gateway Baptist Church|40.3903|-105.0979|baptist|325 South Taft Avenue|Loveland|CO|80537|(970) 663-3835|http://www.gbcloveland.org/
-w236667973|City Park Church|40.5814|-105.1080||1725 West Mulberry Street|Fort Collins|CO|80521|(970) 482-4310|http://www.iccfc.com/
+w236667973|City Park Church|40.5814|-105.1080|nondenom|1725 West Mulberry Street|Fort Collins|CO|80521|(970) 482-4310|http://www.iccfc.com/
 w240455699|Unity Church|40.0288|-105.2644|nondenom|2855 Folsom Street|Boulder|CO|80304||https://unityofboulder.com
-w240894074|Valmont Community Presbyterian Church|40.0337|-105.2110|presbyterian|3262 61st Street|Boulder|CO|80301||https://valmontchurch.org/
-w242109074|First Congregational Church|40.0196|-105.2809|ucc|1128 Pine Street|Boulder|CO|80302
-w242114155|First Methodist Episcopal Church|40.0198|-105.2774|methodist||Boulder|CO
-w242146658|Trinity Lutheran|40.0203|-105.2806|lutheran|1211 Pine Street|Boulder|CO|80302||https://www.trinityboulder.org/
+w240894074|Valmont Community Presbyterian Church|40.0337|-105.2110|presbyterian|3262 61st Street|Boulder|CO|80301|(303) 442-2135|https://valmontchurch.org/
+w242109074|First Congregational Church|40.0196|-105.2809|ucc|1128 Pine Street|Boulder|CO|80302|(303) 442-1787|http://www.firstcong.net
+w242114155|First Methodist Episcopal Church|40.0198|-105.2774|methodist|1421 Spruce St|Boulder|CO|80302|(303) 442-3770|http://www.fumcboulder.org/
+w242146658|Trinity Lutheran|40.0203|-105.2806|lutheran|1211 Pine Street|Boulder|CO|80302|(303) 442-2300|https://www.trinityboulder.org/
 w242146662|Sacred Heart of Jesus Catholic Church|40.0211|-105.2787|catholic|1316 Mapleton Avenue|Boulder|CO|80302|(303) 442-6158|https://shjboulder.org/
-w242146671|First Church of Christ Scientist|40.0210|-105.2800||2243 13th Street|Boulder|CO|80302
-w242146709|Pine Street Church|40.0204|-105.2798||1237 Pine Street|Boulder|CO|80302||https://www.pinestreetchurch.net/
-w242288330|Saint Johns Episcopal Church|40.0210|-105.2774|episcopal|1419 Pine Street|Boulder|CO|80302||https://www.stjohnsboulder.org/
+w242146671|First Church of Christ Scientist|40.0210|-105.2800||2243 13th Street|Boulder|CO|80302|(303) 444-1770|http://www.cschurchboulder.com
+w242146709|Pine Street Church|40.0204|-105.2798||1237 Pine Street|Boulder|CO|80302|(303) 442-6530|https://www.pinestreetchurch.net/
+w242288330|Saint Johns Episcopal Church|40.0210|-105.2774|episcopal|1419 Pine Street|Boulder|CO|80302|(303) 442-5246|https://www.stjohnsboulder.org/
 w242405805|Saint Thomas Aquinas University Parish|40.0034|-105.2746|catholic|898 14th Street|Boulder|CO|80302|(303) 443-8383|https://www.thomascenter.org/
 w247355665|Redeemer Lutheran Church|40.4783|-105.0442|lutheran|7755 Greenstone Trail|Fort Collins|CO|80525|(970) 225-9020|http://redeemerconnect.com/
 w247355831|Crossroads Church|40.4492|-105.0945||5420 Taft Avenue|Loveland|CO|80538|(970) 203-9201|http://www.crossroadscolorado.com
 w249378208|Saint Spyridon Orthodox Church|40.4222|-105.0872|orthodox|807 West 29th Street|Loveland|CO|80538|(970) 667-5778|https://www.saintspyridon.church/
 w256711120|St. Walburga Church|40.9454|-105.3662|catholic||Fort Collins|CO
 w259493103|Longs Peak United Methodist Church|40.1835|-105.1353|methodist|1421 Elmhurst Drive|Longmont|CO|80503|(303) 776-0399|https://www.lpumc.org/
-w272221884|South Gate Church|40.4955|-105.0784||6541 South College Avenue|Fort Collins|CO||(970) 530-4283|http://southgatefc.com/
+w272221884|South Gate Church|40.4955|-105.0784||6541 South College Avenue|Fort Collins|CO|80525|(970) 530-4283|http://southgatefc.com/
 w278753791|LaPorte Church of Christ|40.6259|-105.1351|churchofchrist||LaPorte|CO|80535|(970) 484-5803|http://www.sfaw.org/
-w278753792|LaPorte Presbyterian Church|40.6308|-105.1479|presbyterian|3820 County Road 54G|LaPorte|CO|80535|(970) 482-0151
+w278753792|LaPorte Presbyterian Church|40.6308|-105.1479|presbyterian|3820 County Road 54G|LaPorte|CO|80535|(970) 482-0151|http://www.pcusa.org/congregations/1180
 w299619225|The Crossing|40.5378|-105.0966|other|3601 South Shields Street|Fort Collins|CO|80526|(970) 430-6844|http://thecrossingfc.org/
 w321269017|Our Lady of the Mountains Catholic Church|40.3818|-105.5081|catholic|920 Big Thompson Avenue|Estes Park|CO|80517|(970) 586-8111|https://www.olmestes.org/
 w325614073|Foothills Assembly of God|40.5449|-105.0811|pentecostal|305 West Swallow Road|Fort Collins|CO|80526|(970) 507-8958|http://www.foothillsassembly.com/
 w332623523|American Baptist Church|40.5805|-105.0955|baptist|600 South Shields Street|Fort Collins|CO|80521|(970) 482-2173|http://abcfortcollins.org
-w337285355|Immanuel Christian Reformed|40.5628|-105.1145|reformed|1900 South Taft Hill Road|Fort Collins|CO|80526
-w337844556|Estes Park United Methodist Church|40.3973|-105.5677|methodist|1509 Fish Hatchery Road|Estes Park|CO|80517
-w341298640|Saint Catherine's Chapel on the Rock|40.2470|-105.5357|catholic|10758 State Highway 7|Allenspark|CO|80510
+w337285355|Immanuel Christian Reformed|40.5628|-105.1145|reformed|1900 South Taft Hill Road|Fort Collins|CO|80526|(970) 484-3583|http://www.immanuel-crc.org/
+w337844556|Estes Park United Methodist Church|40.3973|-105.5677|methodist|1509 Fish Hatchery Road|Estes Park|CO|80517|(970) 586-4153|http://epumc.org/
+w341298640|Saint Catherine's Chapel on the Rock|40.2470|-105.5357|catholic|10758 State Highway 7|Allenspark|CO|80510|(303) 747-0201|http://campstmalo.org
 w341298643|Saint Catherine of Siena Chapel|40.2463|-105.5386|catholic|10758 State Highway 7|Allenspark|CO|80510|(303) 747-2786|https://campstmalo.org/
 w341365652|LaPorte Outreach Church|40.5912|-105.1145||220 North Taft Hill Road|Fort Collins|CO|80521|(970) 419-8463|http://www.laporteoutreach.org/
 w343363693|Word of Life Lutheran Brethren Church|40.5440|-105.1155|lutheran|3207 South Taft Hill Road|Fort Collins|CO|80526|(970) 226-1932|http://www.wordoflifelbchurch.com
@@ -137,50 +332,50 @@ w354994603|Our Saviour's Lutheran Church|40.5592|-105.0573|lutheran|2000 South L
 w355851569|Council Tree Covenant Church|40.5206|-105.0591||4825 South Lemay Avenue|Fort Collins|CO|80525|(970) 223-6507|http://counciltreecovenant.com/
 w355851576|Saint Elizabeth Ann Seton Catholic Church|40.5100|-105.0567|catholic|5450 South Lemay Avenue|Fort Collins|CO|80525|(970) 226-1303|https://seas-parish.org/
 w355851587|Spirit of Joy Lutheran Church|40.5242|-105.0589|lutheran|4501 South Lemay Avenue|Fort Collins|CO|80525|(970) 223-5303|http://www.sojoyfc.org
-w379815138|Peace With Christ Lutheran Church|40.5468|-105.1029|lutheran|1412 West Swallow Road|Fort Collins|CO|80526||https://fortcollinsco.church/|Su 08:00,10:45
+w379815138|Peace With Christ Lutheran Church|40.5468|-105.1029|lutheran|1412 West Swallow Road|Fort Collins|CO|80526|(970) 226-4721|https://fortcollinsco.church/|Su 08:00,10:45
 w397498971|Calvary Chapel|40.5315|-105.0955|nondenom|4036 South Shields Street|Fort Collins|CO|80526|(970) 218-9036|http://www.christourhopeanglican.org/
 w420886330|23 Church|40.5229|-105.1061|pentecostal|1621 West Harmony Road|Fort Collins|CO|80526||http://www.23church.org/fort-collins
-w425205750|Immanuel Lutheran Church/School|40.4413|-105.0753|lutheran|4650 Sunview Drive|Loveland|CO|80538||https://church.immanuelloveland.org/
-w430127042|Meadowlark Church of Christ|40.5484|-105.0856|churchofchrist|2810 Meadowlark Avenue|Fort Collins|CO|80526
-w430215974|Foundations Church|40.4067|-105.0438||1380 North Denver Avenue|Loveland|CO|80537||http://www.foundationschurch.org/
+w425205750|Immanuel Lutheran Church/School|40.4413|-105.0753|lutheran|4650 Sunview Drive|Loveland|CO|80538|(970) 667-4506|https://church.immanuelloveland.org/
+w430127042|Meadowlark Church of Christ|40.5484|-105.0856|churchofchrist|2810 Meadowlark Avenue|Fort Collins|CO|80526|(970) 223-7788|http://www.meadowlarkchurch.org/
+w430215974|Foundations Church|40.4067|-105.0438||1380 North Denver Avenue|Loveland|CO|80537|(970) 663-7625|http://www.foundationschurch.org/
 w448901277|Salvation Army|40.5336|-105.0801|salvation|3901 South Mason Street|Fort Collins|CO|80525||https://fortcollins.salvationarmy.org
-w453317550|Church Of Christ|40.3498|-105.0967|churchofchrist||Loveland|CO||||Su 10:00
+w453317550|Church Of Christ|40.3498|-105.0967|churchofchrist|4100 S Taft Ave|Loveland|CO|80537|(970) 667-3322|http://www.lovelandcofc.org|Su 10:00
 w458577733|Mount Olive Lutheran Church|40.3568|-105.0980|lutheran|3411 South Taft Avenue|Loveland|CO|80537|(970) 669-7350|https://mountolivelutheranchurch.360unite.com/home
 w465795355|Sunrise Valley|40.4478|-105.2201|||Masonville|CO
-w471925951|Boulder Chinese Baptist Church|40.0514|-105.2353|baptist|5075 Jay Road|Boulder|CO|80301|||||zh
-w500758565|All Saints Episcopal Church Columbarium|40.4270|-105.0962|episcopal|3448 Taft Avenue|Loveland|CO|80538
+w471925951|Boulder Chinese Baptist Church|40.0514|-105.2353|baptist|5075 Jay Road|Boulder|CO|80301|(720) 298-0260|https://www.sbc.net/|||zh
+w500758565|All Saints Episcopal Church Columbarium|40.4270|-105.0962|episcopal|3448 Taft Avenue|Loveland|CO|80538|(970) 667-0303|http://www.allsaintsloveland.org/
 w514611343|Sara Smith Outdoor Chapel|40.3431|-105.5816|||Estes Park|CO
 w514858560|Vista Seventh-day Adventists Fellowship|40.1710|-105.1016|adventist|701 Kimbark Street|Longmont|CO|80501||https://www.vistasda.com/
-w548035684|Lifebridge Community Church|40.2054|-105.1100|nondenom||Longmont|CO
-w556883791|Divine Savior Lutheran Church|40.1023|-105.1590|lutheran||Niwot|CO
+w548035684|Lifebridge Community Church|40.2054|-105.1100|nondenom|10345 Ute Hwy|Longmont|CO|80504|(303) 776-2927|http://www.lbcc.org
+w556883791|Divine Savior Lutheran Church|40.1023|-105.1590|lutheran|7070 N 83rd St|Niwot|CO|80503|(303) 652-2419|http://www.divinesavior.org
 w584488605|Saint Francis Of Assisi Catholic Church|40.1372|-105.1523|catholic|3791 Pike Road|Longmont|CO|80503|(303) 772-6322|https://sfassisi.org/
-w599130928|Calvary Bible Evangelical Church|40.0407|-105.2508||3245 Kalmia Avenue|Boulder|CO|80301
-w604738730|Stillwater Community Chapel|40.1978|-105.8687|||Grand Lake|CO
-w609943809|Friends Meeting|40.0533|-105.2747|quaker|1825 Upland Avenue|Boulder|CO|80304
+w599130928|Calvary Bible Evangelical Church|40.0407|-105.2508|nondenom|3245 Kalmia Avenue|Boulder|CO|80301|(303) 442-3484|http://www.calvarybible.com/
+w604738730|Stillwater Community Chapel|40.1978|-105.8687||10300 US Highway 34|Grand Lake|CO|80447|(970) 627-3937|https://stillwater-chapel.org/
+w609943809|Friends Meeting|40.0533|-105.2747|quaker|1825 Upland Avenue|Boulder|CO|80304|(303) 447-2168
 w682560767|Our Lady of the Snow Catholic Church|40.0884|-105.9227|catholic|300 11th Street|Granby|CO|80446|(970) 887-0032|https://grandcatholic.com/
-w685682915|Grace Place|40.3032|-105.1044||375 Meadowlark Drive|Berthoud|CO|80513||https://www.graceplace.org/
-w685753952|Berthoud Family Church|40.3089|-105.1495||3982 Nations Way|Berthoud|CO|80513
-w686187755|Rocky Mountain Christian Church|40.1031|-105.1327|||Niwot|CO
+w685682915|Grace Place|40.3032|-105.1044||375 Meadowlark Drive|Berthoud|CO|80513|(970) 532-9886|https://www.graceplace.org/
+w685753952|Berthoud Family Church|40.3089|-105.1495||3982 Nations Way|Berthoud|CO|80513|(970) 532-0717|http://www.berthoudfamilychurch.org/
+w686187755|Rocky Mountain Christian Church|40.1031|-105.1327||9447 Niwot Rd|Niwot|CO|80503|(303) 652-2211|https://rocky.church/locations/
 w693436818|Saint Joseph Catholic Church|40.5874|-105.0811|catholic|300 West Mountain Avenue|Fort Collins|CO|80521|(970) 482-4148|https://www.stjosephfc.org/
-w707951419|Ryssby Church|40.1395|-105.2065||9000 63rd Street|Niwot|CO|80503
-w753766429|Saint Scholastica Catholic Church|40.0505|-105.0524|catholic||Erie|CO|80516|(303) 828-4221|https://www.stscholasticaerie.org/
-w753862719|Beggars' Gate Church|40.4213|-105.0786||122 West 29th Street|Loveland|CO|||https://beggarsgate.com/
+w707951419|Ryssby Church|40.1395|-105.2065||9000 63rd Street|Niwot|CO|80503|(303) 960-7309|http://pdfhost.focus.nps.gov/docs/NRHP/Text/84000797.pdf
+w753766429|Saint Scholastica Catholic Church|40.0505|-105.0524|catholic|575 Wells St|Erie|CO|80516|(303) 828-4221|https://www.stscholasticaerie.org/
+w753862719|Beggars' Gate Church|40.4213|-105.0786||122 West 29th Street|Loveland|CO|80538|(970) 292-8643|https://beggarsgate.com/
 w764473287|Legett Christian Center|40.3411|-105.5705||456 Longhouse Way|Estes Park|CO
-w764473288|Hyde Chapel|40.3406|-105.5708|||Estes Park|CO
+w764473288|Hyde Chapel|40.3406|-105.5708||2515 Tunnel Rd|Estes Park|CO|80511|(970) 586-3341|https://www.ymcarockies.org
 w779435976|Bethel United Methodist Church|40.0334|-105.2722|methodist|1925 Glenwood Drive|Boulder|CO|80304
-w781891611|Zion Lutheran Church|40.4095|-105.0668|lutheran|815 East 16th Street|Loveland|CO|80538||https://zionloveland.com/
+w781891611|Zion Lutheran Church|40.4095|-105.0668|lutheran|815 East 16th Street|Loveland|CO|80538|(970) 667-1836|https://zionloveland.com/
 w785672390|Saint Anne Catholic Church|40.2518|-105.8158|catholic|360 Hancock Street|Grand Lake|CO|80447|(303) 567-4662|https://grandcatholic.com/
-w797703300|Good Shepherd Church|40.4276|-105.0695||3429 North Monroe Avenue|Loveland|CO|80538||https://gschurch.info/
+w797703300|Good Shepherd Church|40.4276|-105.0695||3429 North Monroe Avenue|Loveland|CO|80538|(970) 669-3675|https://gschurch.info/
 w839935065|Poudre Canyon Chapel|40.6980|-105.6233||33707 West Highway 14|Bellvue|CO|80512
-w843803372|Mountain View Presbyterian Church|40.4184|-105.0771|presbyterian|2500 North Garfield Avenue|Loveland|CO|80538
-w846612374|Virginia Dale Church|40.9395|-105.3431|||Fort Collins|CO
+w843803372|Mountain View Presbyterian Church|40.4184|-105.0771|presbyterian|2500 North Garfield Avenue|Loveland|CO|80538|(970) 663-3810|http://www.mymvpc.com/
+w846612374|Virginia Dale Church|40.9395|-105.3431|nondenom|30437 US-287|Fort Collins|CO|80536||http://www.VirginiaDaleChurch.org/
 w846831908|Chapel|40.7348|-105.5239|||Rustic|CO
-w886788080|City Church Boulder|40.0517|-105.2594||2801 Jay Road|Boulder|CO|80301
-w887960358|Church of Christ of Longmont|40.1829|-105.0983|churchofchrist|1351 Collyer Street|Longmont|CO|80501
+w886788080|City Church Boulder|40.0517|-105.2594||2801 Jay Road|Boulder|CO|80301|(904) 414-6771|https://signup.24-7prayer.com/signup/d9dd51
+w887960358|Church of Christ of Longmont|40.1829|-105.0983|churchofchrist|1351 Collyer Street|Longmont|CO|80501|(303) 776-2625|http://www.longmontcoc.org/
 w944961637|Saint John the Evangelist Catholic Church|40.4040|-105.0999|catholic|1730 West 12th Street|Loveland|CO|80537|(970) 635-5800|https://www.saintjohns.us/
-w947775084|St. Luke's Episcopal Church|40.5612|-105.0661|episcopal|2000 Stover Street|Fort Collins|CO|80525||https://stlukesfc.org/|Su 08:00; Su 10:30
-w97341630|Columbine Unity Church|40.0142|-105.1458|||Louisville|CO
+w947775084|St. Luke's Episcopal Church|40.5612|-105.0661|episcopal|2000 Stover Street|Fort Collins|CO|80525|(970) 493-7512|https://stlukesfc.org/|Su 08:00; Su 10:30
+w97341630|Columbine Unity Church|40.0142|-105.1458||8900 Arapahoe Rd|Louisville|CO|80303|(303) 546-0114|http://www.unitysouthcentral.org/
 w97343137|Vinelife Church|40.0735|-105.1706||7845 Lookout Road|Gunbarrel|CO|80503
-w97510760|The New Church|40.0140|-105.1256|||Lafayette|CO
-w97517114|Saint Columba Antiochian Orthodox Church|40.0009|-105.0739|orthodox|726 North 119th Street|Lafayette|CO|80026||https://stcolumbachurch.org/
+w97510760|The New Church|40.0140|-105.1256||1370 Forest Park Cir|Lafayette|CO|80026|(303) 443-9220|http://www.ncbv.org/
+w97517114|Saint Columba Antiochian Orthodox Church|40.0009|-105.0739|orthodox|726 North 119th Street|Lafayette|CO|80026|(970) 391-1576|https://stcolumbachurch.org/
 w99441401|Immaculate Conception Catholic Church|40.0072|-105.1011|catholic|715 Cabrini Drive|Lafayette|CO|80026|(303) 665-5103|https://lafayettecatholic.org/

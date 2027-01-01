@@ -1,6 +1,6 @@
-n12467994738|Trinity Episcopal Church|37.9956|-91.6119|episcopal|120 East Scioto Street|Saint James|MO|65559|||Su 10:00
+n12467994738|Trinity Episcopal Church|37.9956|-91.6119|episcopal|120 East Scioto Street|Saint James|MO|65559|(573) 265-7667|http://www.trinityepiscopalstjames.org/|Su 10:00
 n1532338505|Life Church|37.9673|-91.7565|nondenom||Rolla|MO
-n1920735531|First Assembly of God|37.9574|-91.7685|pentecostal||Rolla|MO
+n1920735531|First Assembly of God|37.9574|-91.7685|pentecostal|1608 N Oak St|Rolla|MO|65401|(573) 364-1266|https://rollafirst.church/
 n358023000|Antioch Church|37.2134|-91.0740|||Ellington|MO
 n358023197|Assembly of God Church|37.2270|-91.9854|pentecostal||Houston|MO
 n358023577|Barnicle Church|37.9228|-91.4571|||Steelville|MO
@@ -10,38 +10,38 @@ n358024089|Bethany Chapel|37.1423|-91.2876|||Eminence|MO
 n358024227|Bethel Church|37.5837|-91.7813|||Sherrill|MO
 n358024422|Bible Church|37.0106|-91.0760|nondenom||Van Buren|MO
 n358024452|Big Creek Church|37.2608|-91.8498|baptist||Raymondville|MO
-n358024921|Boone Creek Church|37.4423|-91.8359|||Licking|MO
+n358024921|Boone Creek Church|37.4423|-91.8359|baptist|10864 Highway 137|Licking|MO|65542|(573) 674-3171|http://boonecreekbaptistlickingmo.org/%20%20%20%20%20%20%20%20%20%20%20this%20links%20you%20to%20church%20calendar
 n358026101|Carr Church|37.8109|-91.4965|||Salem|MO
 n358026104|Carr Creek Church|37.1942|-91.1035|||Ellington|MO
 n358026670|Center Valley Church|37.2862|-91.6404|||Raymondville|MO
 n358026695|Central Church|37.3282|-91.9015|||Houston|MO
 n358027033|Church of God|37.8795|-91.7482|pentecostal||Rolla|MO
-n358028059|Corinth Church|37.5189|-91.5635|||Salem|MO
+n358028059|Corinth Church|37.5189|-91.5635|baptist|776 County Road 6300|Salem|MO|65560|(573) 729-7407|http://www.corinthbaptist-Salem.org/
 n358028328|Crow Church|37.5739|-91.8410|||Sherrill|MO
 n358028419|Dagonia Church|37.3125|-91.1212|||Ellington|MO
 n358028623|Dickens Valley Church|37.2592|-91.0537|||Ellington|MO
-n358028871|Dry Fork Church|37.5753|-91.6251|||Salem|MO
+n358028871|Dry Fork Church|37.5753|-91.6251|baptist|2134 County Road 6090|Salem|MO|65560|(573) 729-4646
 n358029976|Fairview Church|37.3464|-91.4268||||MO
 n358031057|Gospel Chapel|37.5187|-91.7704|||Licking|MO
 n358031148|Grand View Church|37.2237|-91.8915|||Houston|MO
 n358031741|Happy Home Church|37.5006|-91.1199|||Centerville|MO
 n358032314|Hepsida Church|37.4886|-91.7172|||Licking|MO
 n358032653|Highland Church|37.8087|-91.6065|||Rolla|MO
-n358033409|Jadwin Church|37.4944|-91.5634|||Salem|MO
+n358033409|Jadwin Church|37.4944|-91.5634|churchofchrist|27 County Rd 6307|Salem|MO|65560|(573) 729-4320|http://church-of-christ.org
 n358033658|Joy Church|37.5412|-91.6604|||Salem|MO
 n358033992|Lady of Perpetual Help Church|37.6262|-91.9179|||Sherrill|MO
 n358037773|New Harmony Church|37.5981|-91.6646|||Salem|MO
 n358037993|New Salem Church|37.5145|-91.7752|||Licking|MO
-n358038900|Ozark Church|37.2739|-91.9096|||Houston|MO
+n358038900|Ozark Church|37.2739|-91.9096|baptist|17490 Ozark Rd|Houston|MO|65483|(417) 967-2940|http://www.ozarkbaptistchurch.com/
 n358039308|Pilgrim Rest Church|37.0189|-91.6488|||Mountain View|MO
 n358039310|Pilot Grove Church|37.6245|-91.6627|||Salem|MO
 n358039322|Pine Church|37.5028|-91.8229|||Licking|MO
 n358039604|Pleasant Point Church|37.9519|-91.4186|||Steelville|MO
 n358039967|Primitive Church|37.7745|-91.6824|||Rolla|MO
-n358040096|Rambo Church|37.6287|-91.8807|||Sherrill|MO
-n358040410|Rock Spring Church|37.5684|-91.7899|||Sherrill|MO
+n358040096|Rambo Church|37.6287|-91.8807|pentecostal||Sherrill|MO|65436|(573) 435-9401|http://ag.org
+n358040410|Rock Spring Church|37.5684|-91.7899|baptist|14392 Highway C|Sherrill|MO|65542|(573) 201-4658|http://www.rockspringsbaptistchurch.org/
 n358040556|Round Pond Church|37.6731|-91.6615|||Salem|MO
-n358041227|Saint Sylvester Church|37.1317|-91.3554|||Eminence|MO
+n358041227|Saint Sylvester Church|37.1317|-91.3554|catholic||Eminence|MO|65466|(417) 712-6392
 n358042160|Solid Rock Church|37.0720|-91.8726|||Willow Springs|MO
 n358043053|Street Chapel|37.3925|-91.6199|||Salem|MO
 n358043104|Success Church|37.6517|-91.6957|||Salem|MO
@@ -65,54 +65,54 @@ n358055154|Salem Apostolic Church|37.5737|-91.5582|pentecostal||Salem|MO
 n358055157|Jamison Full Gospel Temple|37.6034|-91.5451|pentecostal||Salem|MO
 n358055163|Gospel Assembly Church|37.6437|-91.5721|||Salem|MO
 n358055166|Mount Olive Missionary Baptist Church|37.6709|-91.5349|baptist||Salem|MO
-n358055168|Full Gospel Church|37.6720|-91.5174|pentecostal||Salem|MO
-n358055173|New Home Church|37.6512|-91.4246|||Salem|MO
-n358055878|Redeemer Church|37.9323|-91.7418|||Rolla|MO
+n358055168|Full Gospel Church|37.6720|-91.5174|pentecostal|2995 MO-19|Salem|MO|65560|(573) 729-7878|http://www.salemfullgospel.com
+n358055173|New Home Church|37.6512|-91.4246|baptist|2024 Mo-W|Salem|MO|65560|(573) 729-6362
+n358055878|Redeemer Church|37.9323|-91.7418|lutheran|1701 MO-72|Rolla|MO|65401|(573) 364-7071|http://www.redeemerrolla.org
 n358055879|Rolla Seventh-day Adventist Church|37.9330|-91.7484|adventist|810 Highway O|Rolla|MO|65401|(573) 364-3782|http://rolla22.adventistchurchconnect.org/
-n358055882|Salem Avenue Church|37.9348|-91.7454|||Rolla|MO
-n358055884|Church of the Nazarene|37.9527|-91.7378|nazarene||Rolla|MO
+n358055882|Salem Avenue Church|37.9348|-91.7454|baptist|1501 MO-72|Rolla|MO|65401|(573) 364-4442|http://www.salemavenue.church/
+n358055884|Church of the Nazarene|37.9527|-91.7378|nazarene|1901 E 10th St|Rolla|MO|65401|(573) 364-1901|http://rollanazarene.com/
 n358055885|New Life Church|37.9692|-91.7427|||Rolla|MO
 n358055886|New Hope Church of Christ|37.9713|-91.7361|churchofchrist|10430 County Road 3060|Rolla|MO|65401|(573) 528-0567
 n358055889|Baptist Temple|37.9823|-91.7068|baptist||Rolla|MO
-n358058521|Immaculate Conception Catholic Church|37.9970|-91.6090|catholic|316 East Scioto Street|St. James|MO|65559|||Su 09:30
-n358061424|Midvale Church|37.2112|-91.7296|||Raymondville|MO
+n358058521|Immaculate Conception Catholic Church|37.9970|-91.6090|catholic|316 East Scioto Street|St. James|MO|65559|(573) 265-7269||Su 09:30
+n358061424|Midvale Church|37.2112|-91.7296||4800 MO-17|Raymondville|MO|65571|(417) 932-4442
 n358063049|Bassinger Union Memorial Chapel|37.6534|-91.7640|||Edgar Springs|MO
 n358063064|Bee Fork Church|37.4412|-91.0912|||Centerville|MO
-n358063085|Berryman Church|37.9112|-91.1254||||MO
-n358063108|Bethel Church|37.7839|-91.0557|||Viburnum|MO
+n358063085|Berryman Church|37.9112|-91.1254|pentecostal|91 State Hwy Y||MO|65565|(573) 786-8725
+n358063108|Bethel Church|37.7839|-91.0557||13166 Bailey Branch Rd|Viburnum|MO|63664|(573) 244-5295|http://www.adambethelchurch.com/
 n358063372|Cantrell Church|37.4475|-91.9399|||Licking|MO
 n358063512|Cedar Hill Church|37.6881|-91.8371|||Edgar Springs|MO
-n358063527|Center Point Church|37.9759|-91.2990|||Steelville|MO
+n358063527|Center Point Church|37.9759|-91.2990|baptist|347 MO-8|Steelville|MO|65565|(573) 775-2296|http://www.meramecba.com
 n358063529|Center Post Church|37.8445|-91.1265|||Viburnum|MO
-n358063555|Christ the King Church|37.4464|-91.1996||||MO
+n358063555|Christ the King Church|37.4464|-91.1996||16215 MO-72||MO|63629
 n358063556|Church of God|37.7773|-91.8385|pentecostal||Rolla|MO
 n358063578|Coffee Church|37.8934|-91.3607|||Steelville|MO
 n358063647|Czar Church|37.7587|-91.1224|||Viburnum|MO
 n358063716|Ecclesia Church|37.7537|-91.1171|||Viburnum|MO
 n358063740|Enon Church|37.6489|-91.7635|||Edgar Springs|MO
 n358063756|Evening Shade Church|37.6842|-91.8327|||Edgar Springs|MO
-n358063828|Davisville Community Christian Church|37.8027|-91.2089|nondenom|41 Highway V|Davisville|MO|65456|||Su 10:00, 18:00
+n358063828|Davisville Community Christian Church|37.8027|-91.2089|nondenom|41 Highway V|Davisville|MO|65456|(573) 308-7351||Su 10:00, 18:00
 n358063838|Freedom Church|37.0759|-91.9488|||Sargent|MO
 n358063898|Greeley Church|37.5117|-91.2018||||MO
 n358063972|Hickory Grove Church|37.6828|-91.0851|||Viburnum|MO
 n358064006|Horner Church|37.0798|-91.2485|||Winona|MO
-n358064023|Huzzah Church|37.8970|-91.1560|||Steelville|MO
+n358064023|Huzzah Church|37.8970|-91.1560|baptist|14 Huzzah Creek Rd|Steelville|MO|65565|(573) 786-2195
 n358064039|Indian Creek Church|37.7481|-91.0770|||Viburnum|MO
 n358064098|Joseph Chapel|37.7793|-91.0102|||Viburnum|MO
-n358064101|Kaintuck Church|37.8309|-91.8938|||Rolla|MO
+n358064101|Kaintuck Church|37.8309|-91.8938|baptist|18275 State Route T|Rolla|MO|65550|(573) 435-6210
 n358064191|Little Vine Church|37.4759|-91.1987||||MO
 n358064236|Lookout Church|37.7828|-91.1424|||Viburnum|MO
 n358064269|Manger of Bethlehem Church|37.0134|-91.4921|||Birch Tree|MO
 n358064328|Midland Church|37.9353|-91.3046|||Steelville|MO
 n358064333|Mill Creek Church|37.8453|-91.9462|||Rolla|MO
 n358064364|Moores Chapel|37.0976|-91.8940|||Sargent|MO
-n358064397|Mount Olive Church|37.9500|-91.8929|||Doolittle|MO
+n358064397|Mount Olive Church|37.9500|-91.8929|baptist|17746 Co Rd 8190|Doolittle|MO|65550|(573) 762-2087|http://www.mtolivenewburg.com/
 n358064466|Mount Zion Baptist Church|37.8498|-91.8207|baptist||Rolla|MO
 n358064499|New Harmony Church|37.6025|-91.1732|||Viburnum|MO
-n358064524|New Home Church|37.9600|-91.9399|||Doolittle|MO
+n358064524|New Home Church|37.9600|-91.9399|baptist|10675 County Road 8490|Doolittle|MO|65550|(573) 762-3279
 n358064603|Ohlman Church|37.4239|-91.1104|||Centerville|MO
-n358064654|Philadelphia Church|37.7737|-91.8568|||Edgar Springs|MO
-n358064667|Pilot Knob Church|37.8159|-91.8010|||Rolla|MO
+n358064654|Philadelphia Church|37.7737|-91.8568|baptist|22225 Co Rd 7490|Edgar Springs|MO|65401|(573) 435-6366|http://www.pbchurch.org
+n358064667|Pilot Knob Church|37.8159|-91.8010|pentecostal|19315 S US Highway 63|Rolla|MO|65401|(573) 364-3687
 n358064702|Pleasant Grove Church|37.0728|-91.8918|||Willow Springs|MO
 n358064703|Pleasant Grove Church|37.7214|-91.0951|||Viburnum|MO
 n358064732|Polk Church|37.3662|-91.1284|||Centerville|MO
@@ -120,26 +120,148 @@ n358064745|Prescott Church|37.4312|-91.9215|||Licking|MO
 n358064836|Rhea Church|37.8134|-91.7702|||Rolla|MO
 n358064881|Roach Union Church|37.9587|-91.8585|||Doolittle|MO
 n358064967|Sellers Church|37.7692|-91.1687|||Viburnum|MO
-n358065088|Straightway Church|37.9650|-91.2724|||Steelville|MO
+n358065088|Straightway Church|37.9650|-91.2724|baptist|22 Missouri BB|Steelville|MO|65565|(573) 775-2433|https://straightway-baptist-church-mo.hub.biz/
 n358065091|Sugar Grove Church|37.7920|-91.0629|||Viburnum|MO
 n358065203|Union Church|37.6487|-91.4415|||Salem|MO
 n358065219|United Church|37.9762|-91.2785|||Steelville|MO
-n358065535|Howes Mill Union Church|37.6335|-91.2611|||Viburnum|MO
+n358065535|Howes Mill Union Church|37.6335|-91.2611||115 County Rd 5260|Viburnum|MO|65560
 n358065541|Kent Chapel|37.7345|-91.4449|||Salem|MO
 n358066058|Oak Grove Church|37.9170|-91.0696||||MO
 n358066064|Crossville Church|37.5281|-91.2310||||MO
 n358066780|Niece Church|37.0217|-91.9649|||Willow Springs|MO
 n358084621|City of Light and Life Ministries|37.9867|-91.6549|||Saint James|MO
-n358084624|Church of God|37.9988|-91.6294|pentecostal||Saint James|MO
-n358084627|Forest City Christian Church|37.9948|-91.6290|||Saint James|MO
-n358084630|Calvary Apostolic Church|37.9956|-91.6265|pentecostal||Saint James|MO
-n358084636|First Church of God|37.9971|-91.6244|pentecostal||Saint James|MO
-n5443540036|First Baptist Church|37.0016|-91.4923|baptist|State Highway FF|Birch Tree|MO|65438||https://fbcbirchtree.org/|Su 11:00,17:00
-n6092505955|Seventh Day Adventist|37.6672|-91.5241|adventist||Salem|MO
+n358084624|Church of God|37.9988|-91.6294|pentecostal|306 N Louise Ave|Saint James|MO|65559|(573) 265-8545
+n358084627|Forest City Christian Church|37.9948|-91.6290||1070 W James Blvd|Saint James|MO|65559|(573) 265-6670|http://forestcitychristianchurch.placeweb.site
+n358084630|Calvary Apostolic Church|37.9956|-91.6265|pentecostal|802 W James Blvd|Saint James|MO|65559|(417) 718-8600|http://www.cacupc.webs.com/
+n358084636|First Church of God|37.9971|-91.6244|pentecostal|615 W James Blvd|Saint James|MO|65559|(573) 265-3465|http://fcogstj.com/
+n5443540036|First Baptist Church|37.0016|-91.4923|baptist|State Highway FF|Birch Tree|MO|65438|(573) 292-3324|https://fbcbirchtree.org/|Su 11:00,17:00
+n6092505955|Seventh Day Adventist|37.6672|-91.5241|adventist|2496 N Highway 19|Salem|MO|65560|(573) 729-2712|https://www.adventistdirectory.org
 n9448513917|Sacred Heart Catholic Church|37.0018|-91.9755|catholic|49 US-60 Business|Willow Springs|MO|65793
+o102415508200687|NDCM Rolla, MO-72|37.9119|-91.7258||12719 County Road 5110|Rolla|MO|65401|(573) 426-6788|http://www.ndcm.org/
+o103637237117857|Celebration Church|37.9214|-91.7798||1327 S Bishop Ave|Rolla|MO|65401|(573) 364-7258
+o103697587491691|Christian Fellowship|37.9156|-91.7774||1390 S Bishop Ave|Rolla|MO|65401|(573) 308-6631|http://www.christianfellowshiprolla.org/
+o105593364444983|Rocky Creek Worship Center|37.0693|-91.2651||13516 CR 525|Winona|MO|65588|(573) 996-6278
+o106906696912295|Holy Cross Lutheran Church|37.3144|-91.9617|lutheran|1419 S Sam Houston Blvd|Houston|MO|65483|(417) 967-2204|http://holycrosshoustonmo.org/
+o107672404107484|Rock Springs Baptist Church|37.5762|-91.7866|baptist|14392 Highway C|Licking|MO|65542|(573) 201-4658|http://www.rockspringsbaptistchurch.org/
+o114127019156021|Trinity Baptist Church|37.0001|-91.9625|baptist|1001 N Harris St|Willow Springs|MO|65793|(417) 469-3246
+o116129238473780|Solid Rock Pentecost Church|37.6726|-91.5353|pentecostal|758 Highway 68|Salem|MO|65560
+o116891631052112|Newburg Assembly|37.9133|-91.9030||67 E 1st St|Newburg|MO|65550
+o119244850944477|Emmanuel United Methodist Church|37.7115|-91.1339|methodist|70 MO-49|Viburnum|MO|65566|(573) 244-3320
+o11952180666505|Center Ridge Pentecostal Church|37.8403|-91.2310|pentecostal|145 Hobo Rd|Davisville|MO|65456|(573) 743-6399|https://give.tithe.ly/
+o123071038983055|Rolla Bible Church|37.9516|-91.7404|nondenom|1801 E 10th St|Rolla|MO|65401|(573) 364-1559|http://rollabiblechurch.org/
+o123496902625585|Souls Harbor Family Worship|37.2773|-91.9710||6296 Highway 63|Houston|MO|65483|(417) 967-2222|http://www.soulsharborfamilyworship.com
+o127455662531279|St John Catholic Mission|37.4967|-91.8674|catholic|222 State Hwy 32|Licking|MO|65542|(573) 674-4010
+o128550724558494|First Baptist Church|37.4953|-91.8573|baptist|223 S Main St|Licking|MO|65542|(573) 674-3141
+o128912199083686|Nhim Fellowship|37.9625|-91.3519|||Steelville|MO||(573) 259-7561
+o129182061123730|First Christian Church|37.3163|-91.9563|disciples|202 MO-17|Houston|MO|65483|(417) 967-3830|http://fcclife.me
+o129888346452173|Houston Bible Baptist Church|37.3433|-91.9408|baptist|16700 Oak Hill Drive Rd|Houston|MO|65483|(417) 260-0943|http://www.HoustonBibleBaptist.com/
+o135518120343734|Jerome Apostolic Faith Church|37.9272|-91.9864|pentecostal|23030 State Rte D|Jerome|MO|65529|(254) 433-3687
+o13649570206234|Hopewell Baptist Church Big Piney mo 65550|37.9454|-91.8835|baptist|HIGHWAY TT|Rolla|MO|65550
+o140693490383301|New Harmony Church|37.6138|-91.6292||5841 State Hwy 32|Salem|MO|65560|(573) 729-5991|http://www.nharmony.org/
+o144851823336891|Tenth Street Baptist Church|37.9522|-91.7543|baptist|1111 E 10th St|Rolla|MO|65401|(573) 364-4001
+o14505118700951|Pilgrim Rest Community Church|37.0197|-91.7132|nondenom|1110 State Route Ra|Mountain View|MO|65548|(417) 934-5124|http://mountain-view-mo.missouri-bd.com
+o145935542787693|Look Out Assembly of God|37.7827|-91.1423|pentecostal|585 Adams Rd|Viburnum|MO|65566|(573) 743-3327|http://www.ag.org
+o154579715517223|St John Vianney Catholic Church|37.0037|-91.7056|catholic|7904|Mountain View|MO|65548|(417) 712-6392
+o156236259193889|Gear City Church|37.9448|-91.7679||305 E 1st St|Rolla|MO|65401|(573) 364-2026|http://www.gearcitychurch.com/
+o163659532757988|St John Lutheran Church|37.9982|-91.6186|lutheran|229 W James Blvd|St James|MO|65559|(573) 265-3226|http://www.stjlutheranchurch.com/
+o167488247013573|First Baptist Church|37.1507|-91.3568|baptist||Eminence|MO|65466|(573) 226-3718|https://www.fbcefamily.com/
+o174834805266776|Grace Community Church|37.6389|-91.5343|nondenom|600 S Water St|Salem|MO|65560|(573) 729-4573|http://www.gccsalem.org/
+o177788528176713|Unite Youth|37.9646|-91.3608|pentecostal|29 Church St|Steelville|MO|65565|(573) 775-2044|https://steelvilleag.org/ministries/uniteyouth/
+o180728604840138|First Baptist Church of Bunker|37.4566|-91.2111|baptist||Bunker|MO|63629|(573) 689-2701|https://sites.google.com/view/fbcbunker/home
+o182863965278405|First Baptist Church|37.9176|-91.9006|baptist||Newburg|MO|65550|(573) 762-2955|http://fbctyler.org
+o183909212039910|Church Of Christ|37.0007|-91.7033|churchofchrist||Mountain View|MO||(417) 934-2600
+o186464808220329|Lenox Community Fellowship Church|37.6533|-91.7642||11611 MO-H|Lenox|MO|65541
+o186920254463210|St James Christian Church|37.9966|-91.6106|methodist|227 E Scioto St|St James|MO|65559|(573) 265-3478|http://sjcc4u.org/
+o189188204049503|New Horizon Church of the Nazarene|37.3434|-91.9432|nazarene|16697 Amber Dr|Houston|MO|65483|(417) 217-8899|http://www.newhorizonnaz.wixsite.com/nhnazarene
+o19096633273486|Central Community Church of God|37.9471|-91.7686|pentecostal|400 N Olive St|Rolla|MO|65401|(573) 364-1025|http://www.cccogrolla.com/
+o197856490818721|Salem Lutheran Church|37.6355|-91.5329|lutheran|403 E Scenic Rivers Blvd|Salem|MO|65560|(573) 729-5512|http://salemmo.com
+o199085767349079|First Free Will Baptist Church|37.3168|-91.9576|baptist|1221 Thomasville Rd|Houston|MO|65483|(417) 967-4164|http://garbc.org
+o201510383441208|Houston Fellowship Seventh-day Adventist Church|37.3211|-91.9715|adventist|756 S Airport Rd|Houston|MO|65483|(417) 967-4121|http://www.HoustonSDA.com/
+o203364594776866|Shannondale Community Center|37.7116|-91.5420||62 CR-3273|Salem|MO|65560|(573) 858-3284|http://eminencemo.com
+o205234137186416|Macedonia United Baptist|37.6227|-91.1861|baptist|1450 Highway Ac|Boss|MO|65440|(573) 626-1160|http://centralmissouriassociation.com
+o208208375681741|Tabernacle Of Praise|37.9743|-91.7583|pentecostal|10730 County Road 2040|Rolla|MO|65401|(573) 578-8539
+o209824473582425|First Baptist Church|37.7191|-91.1347|baptist|Highway Y & Airport Rd|Viburnum|MO|65566|(573) 244-5667|http://www.fbcviburnum.com/
+o209918920743975|Viburnum FWB Church|37.7195|-91.1393|baptist|63 N Highway 49|Viburnum|MO|65566
+o211993446950710|Ozark Highlands Christian Church|37.9504|-91.7074||10100 Vineyard Dr|Rolla|MO|65401|(573) 364-0022|http://ozarkhighlandschristianchurch.org/
+o213016430871412|The Mosaic Rolla|37.9401|-91.8010||1701 Martin Springs Dr|Rolla|MO|65401|(573) 795-6165|https://mailchi.mp/248b3cd16ba6/sign-up-for-the-mosaic-memo
+o214630824415008|Licking Assembly of God|37.4966|-91.8634|pentecostal|211 Highway 63|Licking|MO|65542||http://Lickingag.com/
+o217730495310870|Summersville Christian Church|37.1849|-91.6559||697 N Main Ave|Summersville|MO|65571|(417) 932-5200|http://www.summersvillechristian.org/
+o218568011986304|Gladden Baptist Church|37.4962|-91.4548|baptist|13028 S Highway 19|Salem|MO|65560|(573) 729-6908
+o221052176460614|First Baptist Church|37.7046|-91.8664|baptist|Highway Ff &|Edgar Springs|MO|65462|(573) 435-6319|https://first-baptist-church-mo-312.hub.biz/
+o224305829996504|Apostolic Pentecostal Church|37.9336|-91.7718|pentecostal|750 S Rolla St|Rolla|MO|65401|(573) 364-6225|http://www.rollaupc.org/
+o22561710522947|Westside Family Life Center|37.0110|-91.9905||1274 County Road 5270|Willow Springs|MO|65793|(417) 469-3360|http://wflc.net/
+o225643382078908|Grace Baptist Church|37.0807|-91.6548|baptist|270 S Highway 17|Summersville|MO|65571|(417) 932-6688|http://www.gracebaptist.org
+o227028594632820|United Methodist Church-Licking|37.6444|-91.5361|methodist|208 N Main St|Salem|MO|65560|(573) 674-3686|http://lickingumc.org
+o227428528552245|Church of Christ|37.1777|-91.6560|churchofchrist|520 Richards St|Summersville|MO|65571|(417) 247-7662
+o22962086633181|First Presbyterian Church of Rolla|37.9518|-91.7604|presbyterian|919 E 10th St|Rolla|MO|65401|(573) 364-3852|http://www.rollapresby.org/
+o230017875434621|First Baptist Church|37.9674|-91.3570|baptist|308 W Main St|Steelville|MO|65565|(573) 775-2848|https://www.fbcsteelville.com/
+o231677304767587|LPHC Licking Pentecostal Holiness Church|37.4892|-91.8624|pentecostal|498 College Ave|Licking|MO|65542|(573) 674-3273
+o232201370263440|Church of God|37.8606|-91.2766|pentecostal|Highway 19|Cherryville|MO|65446|(573) 743-6262|http://churchofgod.cc
+o236968251428892|Fort Wyman Baptist Church|37.9393|-91.7734|baptist|320 Fort Wyman Rd|Rolla|MO|65401|(573) 364-6010|http://www.yellowpages.com/rolla-mo/mip/fort-wyman-baptist-church-4254926
+o239864179764491|First Freewill Baptist Church|37.9438|-91.7682|baptist|302 Rhodes Ave|Rolla|MO|65401|(573) 364-8652
+o239867192203141|New Hope Baptist Church - Solo Community|37.2373|-91.9572|baptist|16477 Highway UU|Solo|MO|65564|(417) 967-2687
+o245384504535153|Oak Grove Baptist Church|37.6383|-91.5492|baptist|700 S Missouri Ave|Salem|MO|65560|(573) 729-3523|http://www.oakgrovesalem.org
+o245462532300550|Winona Assembly of God|37.0041|-91.3388|pentecostal|922 Hale St|Winona|MO|65588|(573) 325-4225|https://ag.org/
+o246041789701993|Northside Baptist Church|37.3391|-91.9494|baptist|8791 Highway 63|Houston|MO|65483|(417) 967-4808|http://www.inallthingspray.org/biblepathway&id=17
+o247517144984876|Houston United Methodist Church|37.3221|-91.9601|methodist|422 Hawthorn St|Houston|MO|65483|(417) 967-2372|https://give.tithe.ly/
+o249210604110008|Life Church Rolla|37.9546|-91.7533||1425 Hauck Dr|Rolla|MO|65401|(573) 578-5430|http://www.lifechurchrolla.com/
+o249854690668437|Faith In the Word Ministries|37.1782|-91.6495||740 2nd St|Summersville|MO|65571|(417) 932-5683|http://www.fitwm.com/
+o25053700855125|Salem Church of Christ|37.6308|-91.5355|churchofchrist|1700 S Main St|Salem|MO|65560|(573) 729-7511|http://salemcoc.net/
+o254947479896440|Faith Baptist Church|37.1227|-91.6612|baptist|2424 Highway 17|Summersville|MO|65571|(307) 214-4767|https://faithbaptistsummersville.com/
+o255364638596643|Revival Tabernacle|37.6393|-91.5360||111 W Franklin St|Salem|MO|65560|(573) 729-4611
+o255752865972047|Believers Chapel|37.1942|-91.1035||21710 Cr 549|Winona|MO|63638|(573) 663-2683
+o255863796386614|Chapel of St. John|37.6674|-91.5125||25 CR-4128|Salem|MO|65560|(573) 368-6868
+o256428323245146|Houston Church of Christ|37.3195|-91.9692|churchofchrist|1126 MO-17|Houston|MO|65483|(417) 967-0245|http://houstonchurchofchrist.org/
+o258715775316052|First Assembly of God|37.0077|-91.0044|pentecostal|1507 Main St|Van Buren|MO|63965|(573) 323-8284|http://firstagvb.org/
+o25878283687586|Salem United Methodist Church|37.6349|-91.5277|methodist|801 State Hwy 32|Salem|MO|65560|(573) 729-4551|https://www.salemmoumc.com/
+o260504460088261|Walking Faith Ministries|37.6819|-91.5102|baptist|4624 County Road 4110|Salem|MO|65560|(573) 729-7500|http://walkingfaithsalem.churchtrac.com/
+o261661777735901|Licking Christian Church|37.5065|-91.8600||318 N Main St|Licking|MO|65542|(573) 674-2055|http://www.lickingchristianchurch.org/
+o262323812923347|Fellowship Tabernacle|37.1416|-91.3766||15152 Old West Eminence Rd|Eminence|MO|65466|(573) 996-6736
+o263940961872919|Harvest Worship Center|37.9509|-91.7417||1706 E 10th St|Rolla|MO|65401|(573) 426-3904|http://rollaharvest.org/
+o264064378485348|Pentecostal Church of God|37.6458|-91.5440|pentecostal|900 W 4th St|Salem|MO|65560|(573) 729-8192|https://www.facebook.com/salempcg
+o267721999351743|First Baptist Church|37.3226|-91.9703|baptist|1241 Hawthorn St|Houston|MO|65483|(417) 967-2297|http://fbch.life/
+o268296801492698|Raymondville Community Church|37.3386|-91.8338|nondenom||Raymondville|MO|65555|(417) 457-6571
+o269025677339115|Assembly of God|37.7028|-91.8664|pentecostal|102 Oak St|Edgar Springs|MO|65462|(573) 435-9228
+o271014207901979|Landmark Baptist Church|37.9693|-91.7425|baptist|2295 Old St James Rd|Rolla|MO|65401|(573) 364-6555|http://www.landmarkbaptistrolla.com/
+o271164543929454|Freewill Baptist Church|37.6419|-91.5358|baptist|104 W Condrey St|Salem|MO|65560|(573) 729-3336
+o273012558165332|Calvary Assembly of God Rolla|37.9153|-91.7685|pentecostal|148 W Little Oaks Rd|Rolla|MO|65401|(573) 341-2489|https://calvaryrolla.weebly.com/
+o278197166922259|Church of Christ Rolla|37.9557|-91.7899|churchofchrist|1303 Nagogami Rd|Rolla|MO|65401|(573) 364-3488|https://www.instagram.com/rollachurchofchrist/
+o279700568425919|Ridgeview Christian Church|37.9424|-91.7792||806 Ridgeview Rd|Rolla|MO|65401|(573) 364-1841|http://ridgecc.com/
+o280681518642716|Community Crossroads Church|37.3389|-91.8493||265 Orchard St|Raymondville|MO|65555
+o30989021360473|Winona Christian Church|37.0112|-91.3235||8642 MO-19|Winona|MO|65588|(417) 483-3267|http://winonachristianchurch.com/
+o32283864591393|Steelville Presbyterian Church|37.9698|-91.3554|presbyterian|211 N First St|Steelville|MO|65565|(573) 775-2590|http://www.steelvillepresbyterian.org/
+o39383885163891|New Life Ministries|37.9287|-91.7794||1036 S Bishop Ave|Rolla|MO|65401|(573) 341-5515
+o39843732960951|Second Baptist Church|37.6446|-91.5296|baptist|701 E 3rd St|Salem|MO|65560|(573) 729-3681|http://the2nd.com
+o42943924586688|First Baptist Church of Cherryville|37.8598|-91.2760|baptist|20123 Highway 19|Cherryville|MO|65446|(573) 743-6121|http://fbctyler.org
+o44182026200775|Montauk Baptist Church|37.4480|-91.6941|baptist|8818 Highway 119|Salem|MO|65560|(573) 548-2414|http://montaukabc.org
+o47273191503474|Shannondale Community Church|37.3897|-91.4376|nondenom|41277 State Highway 19|Salem|MO|65560|(573) 858-3284
+o49454622978033|Canaan Community Church|37.8184|-91.4348|nondenom|1284 Hwy M|Cook Station|MO|65449|(228) 209-3860
+o49515515242955|Grace and Truth Fellowship Church|37.9977|-91.6163||120 W Eldon St|St James|MO|65559|(573) 261-3032|http://www.gtf.church/
+o56932209816928|Jacks Fork Country Church|37.1423|-91.3577||18084 Main St|Eminence|MO|65466
+o58122637762879|Anutt Community Church|37.7171|-91.7231|nondenom|5231 Hwy O|Rolla|MO|65401|(573) 729-2901
+o58304665714056|Van Buren Church of Christ|37.0031|-91.0124|churchofchrist|1102 Broadway St|Van Buren|MO|63965
+o62362854175400|Grace Church Rolla|37.9128|-91.7757||12640 US-63|Rolla|MO|65401|(573) 368-3040
+o62568806692233|St. Jude Chapel|37.4526|-91.6819||Park Office|Salem|MO|65560|(573) 729-4291|http://www.salemsacredheart.org
+o69687424869032|Central Baptist Church|37.2927|-91.9675|baptist|6659 US-63|Houston|MO|65483|(417) 967-6680|https://www.centralbaptisthouston.org/
+o71924801210936|Steelville First Assembly Of God|37.9601|-91.3598|pentecostal|29 Church St|Steelville|MO|65565|(573) 775-2044|http://www.steelvillefirstassembly.org
+o77261130260515|Eastwood Community Church|37.0036|-91.0152|nondenom|C Hwy|Van Buren|MO|63965|(573) 323-4803|http://sites.google.com/site/eastwoodcommunitychurch12/
+o78438479255683|First Baptist Church|37.1810|-91.6583|baptist|455 Rogers Ave|Summersville|MO|65571|(417) 932-4579|http://garbc.org
+o79886768184741|First Baptist Church of Jerome|37.9233|-91.9789|baptist|21996 Main St|Jerome|MO|65529|(573) 465-1052
+o80056790080245|First Church of God|37.3239|-91.9563|pentecostal|418 S Grand Ave|Houston|MO|65483|(417) 967-3921|http://www.fhchurchofgod.org/
+o81768859238604|Life Church|37.2999|-91.9699||1010 Indian Creek Trail|Houston|MO|65483|(417) 967-3567|http://www.life.cc
+o82871591953395|New Life Free Will Baptist Church|37.5073|-91.8608|baptist|321 N Main St|Licking|MO|65542|(573) 674-2479
+o8457814445951|Mount Calvary Powerhouse Church Mtn View|37.0005|-91.6941||609 E 5th St|Mountain View|MO|65548|(573) 686-7844|http://www.ronwebbministries.com/
+o8605880359488|Abounding Hope Baptist Church|37.4985|-91.8593|baptist|112 W Highway 32|Licking|MO|65542|(573) 674-1004|http://www.abounding-hope.org
+o89225540492513|Solid Rock Christian Church|37.9885|-91.6345||12525 Co Rd 3390|St James|MO|65559|(573) 265-5003|http://www.srcchurch.org/
+o91876218865306|Hope Lutheran NALC|37.9490|-91.7751|lutheran|612 N State St|Rolla|MO|65401|(573) 364-0051
+o92050094082673|Living Water Worship Center|37.9448|-91.7708||101 N Elm St|Rolla|MO|65401|(573) 247-9864
+o93067203173583|Fundamental Bible Baptist Church|37.1396|-91.7294|baptist|2860 Highway W|Summersville|MO|65571|(417) 932-4913|http://fundamentalbbc.org/
+o96341219327598|West Eminence Christian Church|37.1468|-91.3778||17769 MO-106|Eminence|MO|65466|(573) 351-8495|https://www.eminencechristianchurch.org
+o96733753641126|Lighthouse Gospel Tabernacle|37.7542|-91.1164||198 S Highway Y|Steelville|MO|65565|(573) 244-3372|http://lighthousegospeltabernacle.com/event/youth-camp
+o9872658320735|Set Free Church - Missouri|37.7083|-91.1337||63 S Highway 49|Viburnum|MO|65566|(573) 604-3838|http://setfreemo.cc/
 w1308074050|Nogle Church|37.1562|-91.8388|||Sargent|MO
 w1361866863|Salem Avenue Baptist Church|37.9349|-91.7449|baptist||Rolla|MO
-w1384132474|Flat Rock Church|37.1926|-91.5229|||Eminence|MO
+w1384132474|Flat Rock Church|37.1926|-91.5229|churchofchrist|8210 Cr 336|Eminence|MO|65571|(417) 331-0251
 w1384717649|Bethel Church|37.1737|-91.7087|||Mountain View|MO
 w1384717655|Ashley Creek Church|37.4178|-91.6801|||Raymondville|MO
 w1384717658|Mount Olive Church|37.4524|-91.7463|||Licking|MO
@@ -148,15 +270,15 @@ w1384717673|Steely Chapel|37.1837|-91.9975|||Sargent|MO
 w1413052048|Oakdale Church|37.2538|-91.9959|||Houston|MO
 w1443787471|Assembly of God Church|37.1469|-91.3581|pentecostal|103 Vine Street|Eminence|MO|65466
 w246034732|Saint Patrick Catholic Church|37.9573|-91.7745|catholic|17 Saint Patricks Lane|Rolla|MO|65401|(573) 364-1435|http://church.stpatsrolla.org/
-w246034735|Immanuel Lutheran Church|37.9520|-91.7789|lutheran|801 West 11th Street|Rolla|MO|65401
-w246034743|Christ Church|37.9519|-91.7733|episcopal|1000 North Main Street|Rolla|MO|65401|(573) 364-1499
-w436500860|First Baptist Church|37.9504|-91.7682|baptist||Rolla|MO
-w436513875|First United Methodist Church of Rolla|37.9505|-91.7740|methodist||Rolla|MO
-w436535641|Greentree Christian Church|37.9505|-91.7450|||Rolla|MO
+w246034735|Immanuel Lutheran Church|37.9520|-91.7789|lutheran|801 West 11th Street|Rolla|MO|65401|(573) 364-4525|http://ilcrolla.org
+w246034743|Christ Church|37.9519|-91.7733|episcopal|1000 North Main Street|Rolla|MO|65401|(573) 364-1499|http://christepiscopalrolla.com/
+w436500860|First Baptist Church|37.9504|-91.7682|baptist|801 N Cedar St|Rolla|MO|65401|(573) 364-3060|http://www.fbcrolla.org/
+w436513875|First United Methodist Church of Rolla|37.9505|-91.7740|methodist|803 N Main St|Rolla|MO|65401|(573) 364-3980|http://www.firstumcrolla.org/
+w436535641|Greentree Christian Church|37.9505|-91.7450||800 Greentree Rd|Rolla|MO|65401|(573) 364-2649|http://www.greentreerolla.org
 w525573111|Pleasant Hill Church|37.9591|-91.4052|||Steelville|MO
-w597156028|Salem Christian Church|37.6456|-91.5391|||Salem|MO
-w597156051|First Baptist Church of Salem|37.6442|-91.5409|baptist||Salem|MO
-w597156089|Sacred Hearth Catholic Church|37.6424|-91.5408|catholic||Salem|MO
-w601161487|First Bapist Church|37.0000|-91.7074|baptist||Mountain View|MO
+w597156028|Salem Christian Church|37.6456|-91.5391|pentecostal|302 W 4th St|Salem|MO|65560|(573) 729-4462|http://www.salemchristianchurch.net
+w597156051|First Baptist Church of Salem|37.6442|-91.5409|baptist|201 N McArthur Ave|Salem|MO|65560|(573) 729-4863|http://www.firstbaptistsalem.org/
+w597156089|Sacred Hearth Catholic Church|37.6424|-91.5408|catholic|602 W Butler St|Salem|MO|65560|(573) 729-4291|http://salemsacredheart.org
+w601161487|First Bapist Church|37.0000|-91.7074|baptist|409 US-60|Mountain View|MO|65548|(417) 934-2621|http://www.mvfbc.org/
 w611313642|Lighthouse Assembly|37.6370|-91.5594|||Salem|MO
 w674312539|Vineyard Church|37.9496|-91.7733|nondenom|708 North Main Street|Rolla|MO|65401||http://vineyardrolla.org/

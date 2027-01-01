@@ -1,10 +1,10 @@
-n12084061112|Harvest of Faith|34.9799|-90.0166||1520 Colonial Hills Drive|Southaven|MS|38671|||Su 11:00
-n13231439522|Christ Fellowship Presbyterian (PCA)|34.9529|-90.0169|presbyterian|6341 US-51|Horn Lake|MS|38637
+n12084061112|Harvest of Faith|34.9799|-90.0166||1520 Colonial Hills Drive|Southaven|MS|38671|(662) 393-9610|https://harvestoffaith.com|Su 11:00
+n13231439522|Christ Fellowship Presbyterian (PCA)|34.9529|-90.0169|presbyterian|6341 US-51|Horn Lake|MS|38637|(901) 609-6174|http://www.cfpca.org/
 n356851484|Holmes Terrace Baptist Church|34.9990|-90.0226|baptist||Southaven|TN
 n357923663|Adams Chapel|34.1173|-90.5316|||Clarksdale|MS
 n357923710|Alexander Church|34.4171|-90.3387|||Falcon|MS
 n357924031|Antioch Church|34.0012|-90.9354|||Gunnison|MS
-n357924039|Antioch Church|34.2190|-90.0212|||Pope|MS
+n357924039|Antioch Church|34.2190|-90.0212||Benson Rd|Pope|MS|38620|(662) 563-4801
 n357924050|Antioch Church|34.5832|-90.3554|||Tunica|MS
 n357924061|Antioch Church Number 2|34.6862|-90.0420|||Coldwater|MS
 n357924112|Armistead Church|34.3515|-90.6143|||Friars Point|MS
@@ -36,7 +36,7 @@ n357928139|East Dubbs Church|34.5470|-90.3573|||Lula|MS
 n357928217|Cistern Hill Church|34.7940|-90.3865|||Tunica|MS
 n357928334|Clear Creek Church|34.0791|-90.2053|||Crowder|MS
 n357928360|Clear Lake Church|34.7432|-90.2901|||Tunica|MS
-n357928675|Concord Church|34.3390|-90.0195|||Batesville|MS
+n357928675|Concord Church|34.3390|-90.0195|baptist|10204 Curtis Rd|Batesville|MS|38606|(662) 563-4228|https://giv.li/8gn9km
 n357928855|Corinth Church|34.7215|-90.2998|||Tunica|MS
 n357928862|Corn Cobb Church|34.2907|-90.1248|||Batesville|MS
 n357928928|County Line Church|34.0298|-90.4634|||Tutwiler|MS
@@ -47,8 +47,8 @@ n357929192|Cypress Grove Church|34.6704|-90.2526|||Tunica|MS
 n357929459|Dickerson Chapel|34.3943|-90.3757|||Falcon|MS
 n357929848|Eagle Grove Church|34.3507|-90.3729|||Jonestown|MS
 n357929865|Easley Church|34.3932|-90.1770|||Sledge|MS
-n357930254|Green Church|34.7418|-90.1295|||Hernando|MS
-n357930422|Evansville Church|34.6493|-90.1881|||Senatobia|MS
+n357930254|Green Church|34.7418|-90.1295|baptist|139 Ella Green Rd|Hernando|MS|38618|(662) 892-0048
+n357930422|Evansville Church|34.6493|-90.1881|baptist|471 Evansville Rd|Senatobia|MS|38618|(662) 562-8195|http://Evansvillebaptist.online/
 n357930549|Fairhaven Church|34.4826|-90.2179|||Crenshaw|MS
 n357930597|Fairview Church|34.4537|-90.1715|||Sledge|MS
 n357930631|Fant Church|34.3068|-90.5484|||Coahoma|MS
@@ -66,43 +66,43 @@ n357931906|Good Hope Church|34.7726|-90.2623|||Southaven|MS
 n357931950|Goodwill Church|34.2773|-90.1681|||Marks|MS
 n357932217|Green River Church|34.4465|-90.3365|||Falcon|MS
 n357932264|Greenhill Church|34.2432|-90.3550|||Marks|MS
-n357932803|Hammond Hill Church|34.5540|-90.0045|||Senatobia|MS
+n357932803|Hammond Hill Church|34.5540|-90.0045||3785 Hammond Hill Rd|Senatobia|MS|38668|(662) 526-9515
 n357932909|Harmonious Church|34.4343|-90.0395|||Batesville|MS
 n357933060|Harvey Chapel|34.0729|-90.5895|||Clarksdale|MS
 n357933413|Hickory Grove Church|34.1026|-90.6282|||Clarksdale|MS
 n357933503|Hill Chapel|34.6557|-90.0043|||Senatobia|MS
 n357933768|Holly Grove Church|34.4151|-90.3409|||Falcon|MS
-n357933795|Hollywood Church|34.4676|-90.2826|||Sledge|MS
+n357933795|Hollywood Church|34.4676|-90.2826|baptist|2020 Wadlington Rd|Sledge|MS|38670|(662) 382-5553|http://www.hollywoodchurch.com
 n357933897|Hooper Chapel|34.0690|-90.8115|||Duncan|MS
 n357934027|Hopewell Church|34.7820|-90.3951|||Tunica|MS
-n357934082|Howard Chapel|34.4965|-90.0145|||Como|MS
-n357934172|Hunter Chapel|34.6362|-90.1098|||Senatobia|MS
+n357934082|Howard Chapel|34.4965|-90.0145||2457 Dunlap Rd|Como|MS|38619|(662) 526-9442
+n357934172|Hunter Chapel|34.6362|-90.1098||873 Hunter Chapel Rd|Senatobia|MS|38665|(260) 249-5198|https://www.hunterschapel.com/
 n357934237|Independence Church|34.2443|-90.0043|||Courtland|MS
-n357934375|Jackson Grove Church|34.1426|-90.0373|||Crowder|MS
+n357934375|Jackson Grove Church|34.1426|-90.0373|churchofchrist|3758 Bethel Rd|Crowder|MS|38927|(662) 647-3448
 n357934430|Jazzland Church|34.2715|-90.4568|||Jonestown|MS
 n357934473|Jenkins Chapel|34.6745|-90.3048|||Tunica|MS
 n357934525|Jerusalem Church|34.4804|-90.5237|||Lula|MS
 n357934749|Jones Chapel|34.3073|-90.3820|||Jonestown|MS
 n357935055|Kyles Church|34.6107|-90.4584|||Tunica|MS
 n357935155|Lambert Chapel|34.5559|-90.1301|||Crenshaw|MS
-n357935856|Locke Station Church|34.2782|-90.1559|||Marks|MS
+n357935856|Locke Station Church|34.2782|-90.1559|baptist|19 Bill Locke Rd|Marks|MS|38646|(662) 326-4058|http://www.bizapedia.com/ms/locke-station-baptist-church.html
 n357935880|Locust Grove Church|34.1196|-90.7251|||Alligator|MS
 n357935925|Lone Oak Church|34.2671|-90.6723|||Clarksdale|MS
 n357936162|Macedonia Chapel|34.2534|-90.3898|||Jonestown|MS
 n357936297|Macedonia Church|34.0557|-90.7162|||Duncan|MS
 n357936302|Macedonia Church|34.1529|-90.4168|||Clarksdale|MS
 n357936305|Macedonia Church|34.1748|-90.6954|||Clarksdale|MS
-n357936309|Macedonia Church|34.3340|-90.0580|||Batesville|MS
+n357936309|Macedonia Church|34.3340|-90.0580|baptist||Batesville|MS|||https://macedoniabatesville.net
 n357936312|Macedonia Church|34.3351|-90.2743|||Falcon|MS
 n357936317|Macedonia Church|34.4201|-90.2562|||Falcon|MS
-n357936321|Macedonia Church|34.5550|-90.2890|||Crenshaw|MS
+n357936321|Macedonia Church|34.5550|-90.2890||2945 Walnut Lake Rd|Crenshaw|MS|38626
 n357936330|Macedonia Church|34.7068|-90.3932|||Tunica|MS
-n357936332|Macedonia Church|34.7504|-90.3570|||Tunica|MS
+n357936332|Macedonia Church|34.7504|-90.3570|baptist|1091 Macedonia Dr|Tunica|MS|38676|(662) 363-5934|http://www.macedoniamissionarybaptistchurch.com
 n357936415|Magnolia Church|34.1762|-90.6354|||Clarksdale|MS
 n357936652|Mary Bethel Church|34.3057|-90.4593|||Jonestown|MS
 n357936851|McDonald Grove Church|34.2962|-90.1509|||Marks|MS
 n357936876|McGee Chapel|34.5002|-90.0576|||Senatobia|MS
-n357936931|McIvor Church|34.3705|-90.0135|||Batesville|MS
+n357936931|McIvor Church|34.3705|-90.0135|baptist|2588 Barnacre Rd|Batesville|MS|38606
 n357937163|Mercy Seat Church|34.1979|-90.5009|||Clarksdale|MS
 n357937293|Millers Union Church|34.7451|-90.2984|||Tunica|MS
 n357937490|Morning Glory Church|34.1918|-90.6259|||Clarksdale|MS
@@ -113,7 +113,7 @@ n357937579|Morning Star Church|34.5537|-90.5087|||Helena-West Helena|MS
 n357937602|Morning Star Church|34.8265|-90.2723||4816 Kirby Road|Robinsonville|MS|38664
 n357937744|Mount Aaron Church|34.3213|-90.6271|||Friars Point|MS
 n357938050|Mount Carmel Church|34.1882|-90.5382|||Clarksdale|MS
-n357938106|Mount Evia Church|34.3396|-90.1143|||Batesville|MS
+n357938106|Mount Evia Church|34.3396|-90.1143|baptist|4776 Curtis Rd|Batesville|MS|38606|(662) 578-0404
 n357938286|Mount Harmon Church|34.0457|-90.6943|||Duncan|MS
 n357938352|Mount Hope Church|34.0748|-90.6729|||Alligator|MS
 n357938357|Mount Hope Church|34.1209|-90.8276|||Alligator|MS
@@ -161,7 +161,7 @@ n357941543|Oak Ridge Church|34.2857|-90.6359|||Clarksdale|MS
 n357942080|Paducah Well Church|34.0354|-90.0937|||Charleston|MS
 n357942135|Palestine Church|34.0676|-90.6593|||Alligator|MS
 n357942389|Pawpaw Church|34.2310|-90.4303|||Clarksdale|MS
-n357942451|Peach Creek Church|34.4392|-90.0569|||Batesville|MS
+n357942451|Peach Creek Church|34.4392|-90.0569|baptist|3107 Parks Place Rd|Batesville|MS|38619|(662) 426-1080
 n357942681|Peters Rock Church|34.1593|-90.7462|||Alligator|MS
 n357942748|Phillips Chapel|34.4398|-90.2109|||Sledge|MS
 n357942897|Pilgrim Rest Church|34.3465|-90.5468|||Coahoma|MS
@@ -185,7 +185,7 @@ n357945944|Saint John Church|34.0618|-90.7454|||Duncan|MS
 n357945946|Saint John Church|34.3621|-90.2023|||Falcon|MS
 n357946017|Saint Johns Church|34.2504|-90.5712|||Clarksdale|MS
 n357946023|Saint Johns Church|34.8073|-90.3251|||Horseshoe Lake|MS
-n357946055|Saint Joseph Church|34.4826|-90.1793|||Crenshaw|MS
+n357946055|Saint Joseph Church|34.4826|-90.1793|baptist|6198 Land Fill Rd|Crenshaw|MS|38621|(662) 382-7347|https://www.opendi.us/crenshaw-ms/5251110.html
 n357946097|Saint Lukes Church|34.3282|-90.4301|||Jonestown|MS
 n357946101|Saint Lukes Church|34.8220|-90.2434|||Southaven|MS
 n357946170|Saint Marks Church|34.4501|-90.5479|||Lula|MS
@@ -196,7 +196,7 @@ n357946469|Saint Pauls Church|34.0315|-90.7854|||Duncan|MS
 n357946473|Saint Pauls Church|34.1407|-90.5359|||Clarksdale|MS
 n357946475|Saint Pauls Church|34.2948|-90.4212|||Jonestown|MS
 n357946478|Saint Pauls Church|34.6382|-90.4282|||Tunica|MS
-n357946481|Saint Pauls Church|34.7076|-90.3591|||Tunica|MS
+n357946481|Saint Pauls Church|34.7076|-90.3591||5559 White Oak Rd|Tunica|MS|38676|(662) 357-0888|https://www.chamberofcommerce.com/tunica-ms/3725392-greater-new-st...
 n357946587|Saint Peter Church|34.6565|-90.1098|||Senatobia|MS
 n357946594|Saint Peters Church|34.8226|-90.3429|||Horseshoe Lake|MS
 n357946729|Salem Church|34.5740|-90.0654|||Senatobia|MS
@@ -234,8 +234,8 @@ n357950657|Visitor Chapel|34.1384|-90.3468|||Lambert|MS
 n357950755|Walkers Chapel|34.1787|-90.1812|||Crowder|MS
 n357951093|Wesley Chapel|34.3601|-90.2109|||Falcon|MS
 n357951111|Wesley Church|34.2662|-90.0304|||Batesville|MS
-n357951124|West Antioch Church Number 1|34.6412|-90.0195|||Senatobia|MS
-n357951183|West Marks Church|34.2621|-90.2931|||Marks|MS
+n357951124|West Antioch Church Number 1|34.6412|-90.0195||928 Veazey Rd|Senatobia|MS|38618|(662) 562-9808
+n357951183|West Marks Church|34.2621|-90.2931|baptist|105 Collins Rd|Marks|MS|38646|(662) 326-4264|http://www.westmarksbaptistchurch.org/zp-core/setup/index.php
 n357951243|Westlake Church|34.4795|-90.4540|||Lula|MS
 n357951357|White Oak Church|34.4912|-90.1620|||Crenshaw|MS
 n357951369|White Plains Church|34.0050|-90.7530|||Duncan|MS
@@ -246,28 +246,28 @@ n357951596|Willow Spring Church|34.1740|-90.0087|||Pope|MS
 n357951777|Woodland Chapel|34.2129|-90.3554|||Lambert|MS
 n357952182|Zion Traveler Church|34.2658|-90.7178|||Clarksdale|MS
 n357963281|Ebenezer Church|34.6259|-90.0043|||Senatobia|MS
-n357964222|Belen Baptist Church|34.2721|-90.3515|baptist||Marks|MS
+n357964222|Belen Baptist Church|34.2721|-90.3515|baptist||Marks|MS|||http://www.beldenbaptistchurch.com/
 n357964226|Blue Lake Baptist Church|34.1462|-90.1704|baptist||Crowder|MS
-n357964242|First Baptist Church of Lambert|34.2029|-90.2843|baptist||Lambert|MS
-n357964245|First Baptist Church of Marks|34.2559|-90.2698|baptist||Marks|MS
-n357964247|First Baptist Church of Sledge|34.4298|-90.2193|baptist||Sledge|MS
+n357964242|First Baptist Church of Lambert|34.2029|-90.2843|baptist|812 6th St|Lambert|MS|38643|(662) 326-7772
+n357964245|First Baptist Church of Marks|34.2559|-90.2698|baptist|300 Maple St|Marks|MS|38646|(662) 326-7253|http://firstboynton.com
+n357964247|First Baptist Church of Sledge|34.4298|-90.2193|baptist|435 William Ave|Sledge|MS|38670|(419) 450-0681
 n357964265|James Church|34.4073|-90.2237|||Sledge|MS
 n357964267|Marks Church of Christ|34.2578|-90.2679|churchofchrist||Marks|MS
-n357964270|Marks Presbyterian Church|34.2551|-90.2701|presbyterian|511 Locust Street|Marks|MS|38646
-n357964273|Marks United Methodist Church|34.2571|-90.2687|methodist||Marks|MS
+n357964270|Marks Presbyterian Church|34.2551|-90.2701|presbyterian|511 Locust Street|Marks|MS|38646|(662) 326-7227|http://www.markspres.org
+n357964273|Marks United Methodist Church|34.2571|-90.2687|methodist|400 E Main St|Marks|MS|38646|(662) 326-3681|http://www.lgumc.org
 n357964276|Miller Church|34.4821|-90.2506|||Crenshaw|MS
 n357964285|Mount Olive Church|34.4273|-90.2279|||Sledge|MS
-n357964326|Silent Grove Baptist Church|34.2534|-90.2740|baptist||Marks|MS
-n357964333|Valley Queen Missionary Baptist Church|34.2551|-90.2770|baptist||Marks|MS
+n357964326|Silent Grove Baptist Church|34.2534|-90.2740|baptist|535 1st St|Marks|MS|38646|(662) 326-6861
+n357964333|Valley Queen Missionary Baptist Church|34.2551|-90.2770|baptist|404 Humphrey Ave|Marks|MS|38646|(662) 326-7381|https://www.joinmychurch.com/churches/Valley-Queen-Missionary-Baptist...
 n357964338|Walnut Baptist Church|34.1493|-90.3993|baptist||Clarksdale|MS
 n357966547|Tabernacle Faith Center Holiness Church|34.8175|-90.3393|pentecostal|Casino Strip Resort Boulevard|Horseshoe Lake|MS
 n357966570|Withers Church|34.6115|-90.4595|||Tunica|MS
-n357968780|Pleasant Grove Church|34.1734|-90.0131|||Pope|MS
+n357968780|Pleasant Grove Church|34.1734|-90.0131|baptist|3706 Pope Crowder Rd|Pope|MS|38927|(662) 563-7750|https://mt-pleasant-baptist-church-ms-3.hub.biz/
 n357970383|Rayford Chapel Baptist Church|34.1896|-90.5679|baptist||Clarksdale|MS
-n357970938|Church of Christ|34.0068|-90.0526|churchofchrist||Charleston|MS
-n357970940|Church of God|34.0073|-90.0470|pentecostal||Charleston|MS
-n357970948|First Baptist Church|34.0068|-90.0554|baptist||Charleston|MS
-n357970955|First Presbyterian Church|34.0084|-90.0556|presbyterian||Charleston|MS
+n357970938|Church of Christ|34.0068|-90.0526|churchofchrist|410 E Main St|Charleston|MS|38921|(662) 647-2017
+n357970940|Church of God|34.0073|-90.0470|pentecostal|703 E Main St|Charleston|MS|38921|(662) 647-4504|https://www.thechurchofgod.cc
+n357970948|First Baptist Church|34.0068|-90.0554|baptist|178 George Payne Cossar Blvd|Charleston|MS|38921|(662) 647-5558|https://fbccharleston.org/
+n357970955|First Presbyterian Church|34.0084|-90.0556|presbyterian|211 W Gay St|Charleston|MS|38921|(662) 647-5382|http://FirstPresCharleston.org/
 n357970979|Popular Springs Church|34.1512|-90.0754|||Crowder|MS
 n357970985|Providence Church|34.0057|-90.3315|||Sumner|MS
 n357970996|Saint John Baptist Church|34.0107|-90.0598|baptist||Charleston|MS
@@ -275,96 +275,96 @@ n357970997|Saint John Catholic Church|34.0050|-90.0608|catholic||Charleston|MS
 n357971018|Tutwiler Baptist Church|34.0187|-90.4331|baptist||Tutwiler|MS
 n357971028|White Lake Church|34.0248|-90.2004|||Charleston|MS
 n357971032|Wrights Chapel Church of God and Christ|34.0134|-90.4395|pentecostal||Tutwiler|MS
-n357976055|Bell Grove Baptist Church|34.1954|-90.5607|baptist||Clarksdale|MS
-n357976075|Calvary Baptist Temple|34.1976|-90.5865|baptist||Clarksdale|MS
+n357976055|Bell Grove Baptist Church|34.1954|-90.5607|baptist|707 Florida Ave|Clarksdale|MS|38614|(662) 624-2157|http://www.uniongrovebaptist.com
+n357976075|Calvary Baptist Temple|34.1976|-90.5865|baptist|435 Spruce St|Clarksdale|MS|38614|(662) 627-5685|http://www.sprucestreetbaptist.com
 n357976086|Centennial Baptist Church|34.1973|-90.5712|baptist||Clarksdale|MS
-n357976091|Chapel Hill Baptist Church|34.2032|-90.5612|baptist||Clarksdale|MS
+n357976091|Chapel Hill Baptist Church|34.2032|-90.5612|baptist||Clarksdale|MS||(662) 624-4406|http://www.chmbc07.org/
 n357976104|Cherry Street Baptist Church|34.1998|-90.5887|baptist||Clarksdale|MS
-n357976110|Church of Christ|34.1948|-90.5598|churchofchrist||Clarksdale|MS
-n357976117|Church of Christ|34.2026|-90.5837|churchofchrist||Clarksdale|MS
-n357976125|Church of the Lord Jesus Christ of the Apostolic Faith|34.2032|-90.5582|pentecostal||Clarksdale|MS
+n357976110|Church of Christ|34.1948|-90.5598|churchofchrist|721 McKinley St|Clarksdale|MS|38614|(662) 627-1340|http://www.church-of-christ.org
+n357976117|Church of Christ|34.2026|-90.5837|churchofchrist|236 Lynn Ave|Clarksdale|MS|38614|(662) 624-4248|http://church-of-christ.org
+n357976125|Church of the Lord Jesus Christ of the Apostolic Faith|34.2032|-90.5582|pentecostal|1316 Martin Luther King Blvd|Clarksdale|MS|38614|(662) 624-5400
 n357976134|Church of the Nazarene|34.1971|-90.6029|nazarene||Clarksdale|MS
 n357976145|Carmel Church|34.1973|-90.5595|adventist|700 McKinley Street|Clarksdale|MS|38614|(662) 624-4765|https://carmelms.adventistchurch.org/
 n357976148|Cunningham Church of God in Christ|34.1929|-90.5670|pentecostal||Clarksdale|MS
-n357976159|Damascus Baptist Church|34.2068|-90.5482|baptist||Lyon|MS
+n357976159|Damascus Baptist Church|34.2068|-90.5482|baptist|2300 Martin Luther King Blvd|Lyon|MS|38614|(662) 624-4713
 n357976190|First Christian Church|34.1962|-90.5701|disciples||Clarksdale|MS
-n357976195|First Presbyterian Church|34.2014|-90.5973|presbyterian|900 West 2nd Street|Clarksdale|MS|38614
-n357976218|Greater First Apostolic Temple|34.2007|-90.5584|pentecostal||Clarksdale|MS
-n357976258|Jerusalem Baptist Church|34.1948|-90.5590|baptist||Clarksdale|MS
-n357976270|Kings Temple Missionary Baptist Church|34.2046|-90.5579|baptist||Clarksdale|MS
-n357976273|Liberty Baptist Church|34.2189|-90.5397|baptist||Lyon|MS
-n357976287|Lyon Baptist Church|34.2165|-90.5398|baptist||Lyon|MS
-n357976291|Lyon United Methodist Church|34.2189|-90.5386|methodist||Lyon|MS
-n357976364|New Bethel Baptist Church|34.1868|-90.5662|baptist||Clarksdale|MS
+n357976195|First Presbyterian Church|34.2014|-90.5973|presbyterian|900 West 2nd Street|Clarksdale|MS|38614|(662) 624-2280|http://www.firstpresclarksdale.com/
+n357976218|Greater First Apostolic Temple|34.2007|-90.5584|pentecostal|474 Florida Ave|Clarksdale|MS|38614|(662) 624-9701|http://www.yellowpages.com/clarksdale-ms/mip/first-apostolic-faith-temple...
+n357976258|Jerusalem Baptist Church|34.1948|-90.5590|baptist|835 Florida Ave|Clarksdale|MS|38614|(662) 624-6518|https://jerusalem-baptist-church-ms.hub.biz
+n357976270|Kings Temple Missionary Baptist Church|34.2046|-90.5579|baptist|1402 Lyon Ave|Clarksdale|MS|38614|(662) 627-3864|http://kingstemplebcclarksdale.com/
+n357976273|Liberty Baptist Church|34.2189|-90.5397|baptist|104 Killebrew St|Lyon|MS|38645|(662) 457-2457|https://www.chamberofcommerce.com/.../9804069-liberty-baptist-church
+n357976287|Lyon Baptist Church|34.2165|-90.5398|baptist|304 Killebrew St|Lyon|MS|38645|(662) 624-4819
+n357976291|Lyon United Methodist Church|34.2189|-90.5386|methodist|206 Bobo St|Lyon|MS|38645
+n357976364|New Bethel Baptist Church|34.1868|-90.5662|baptist|101 18th St|Clarksdale|MS|38614|(662) 624-5373|https://new-bethel-missionary-baptist-church-ms-1.hub.biz/
 n357976382|New Centennial Missionary Baptist Church|34.1871|-90.5665|baptist||Clarksdale|MS
 n357976387|New Hope Baptist Church|34.1921|-90.5762|baptist||Clarksdale|MS
-n357976391|New Morning Star Baptist Church|34.1929|-90.5620|baptist||Clarksdale|MS
-n357976401|Oakhurst Baptist Church|34.2004|-90.5945|baptist||Clarksdale|MS
-n357976494|Saint Pauls United Methodist Church|34.1999|-90.5986|methodist||Clarksdale|MS
-n357976532|Silent Grove Baptist Church|34.1921|-90.5776|baptist||Clarksdale|MS
-n357976582|Union Grove Baptist Church|34.2024|-90.5475|baptist||Clarksdale|MS
+n357976391|New Morning Star Baptist Church|34.1929|-90.5620|baptist|1103 Espy Dr|Clarksdale|MS|38614|(662) 627-2026
+n357976401|Oakhurst Baptist Church|34.2004|-90.5945|baptist|828 W 2nd St|Clarksdale|MS|38614|(662) 624-8551|https://www.facebook.com/oakhurstlive/
+n357976494|Saint Pauls United Methodist Church|34.1999|-90.5986|methodist|1012 W 2nd St|Clarksdale|MS|38614|(662) 624-6893
+n357976532|Silent Grove Baptist Church|34.1921|-90.5776|baptist|337 Madison Ave|Clarksdale|MS|38614|(662) 627-2765|http://baptist-church-online.com
+n357976582|Union Grove Baptist Church|34.2024|-90.5475|baptist|2237 N State St|Clarksdale|MS|38614|(662) 624-2157|https://www.yellowpagesgoesgreen.org/Clarksdale-MS/Union
 n357979137|New Salem Church|34.6418|-90.4457|||Tunica|MS
 n357979449|Bethlehem Church|34.9187|-90.2023|||Walls|MS
 n357979475|Bynums Chapel|34.9845|-90.0154|||Southaven|MS
-n357979479|Cal Bluff Church|34.9484|-90.1315|||Walls|MS
+n357979479|Cal Bluff Church|34.9484|-90.1315|baptist|8200 Nail Rd|Walls|MS|38680|(662) 781-3019
 n357979505|Chanels Chapel|34.9212|-90.1223|||Walls|MS
 n357979531|Counts Chapel|34.9012|-90.1320|||Southaven|MS
-n357979549|New Bethlehem Church|34.9332|-90.0598|||Horn Lake|MS
-n357979561|Dean Hill Church|34.8755|-90.0821|||Southaven|MS
+n357979549|New Bethlehem Church|34.9332|-90.0598|presbyterian|3961 Church Rd|Horn Lake|MS|38651|(662) 863-7366|https://www.nonprofitfacts.com/MS/New-Bethlehem-Cemetery-Assoc-Inc.html
+n357979561|Dean Hill Church|34.8755|-90.0821|baptist|5100 Dean Rd|Southaven|MS|38651|(662) 429-1038
 n357979573|Edgefield Church|34.9926|-90.2157|||Walls|MS
 n357979576|Edmundson Church|34.9922|-90.0044|||Southaven|MS
 n357979611|Glenn Chapel|34.9034|-90.1140|||Southaven|MS
 n357979614|Good Hope Church|34.8290|-90.1932|||Southaven|MS
-n357979617|Haliburton Church|34.9051|-90.0246|||Southaven|MS
+n357979617|Haliburton Church|34.9051|-90.0246||1970 Star Landing Rd|Southaven|MS|38651|(662) 429-8614
 n357979624|Hines Chapel|34.9309|-90.0784|||Horn Lake|MS
 n357979702|Lakeside Church|34.8707|-90.2193|||Horseshoe Lake|MS
 n357979714|Liberty Hill Church|34.9014|-90.1510|||Walls|MS
 n357979755|Moon Chapel|34.9384|-90.0426|||Horn Lake|MS
 n357979767|Morning Star Church|34.9401|-90.2137|||Walls|MS
-n357979789|Mount Olive Church|34.9483|-90.0868|||Horn Lake|MS
+n357979789|Mount Olive Church|34.9483|-90.0868|baptist|5484 Nail Rd|Horn Lake|MS|38637|(662) 781-9899|https://twinlakesbaptistchurch.com
 n357979794|Mount Zion Church|34.9334|-90.1548|||Walls|MS
 n357979827|Norfolk Church|34.9854|-90.2382|||Walls|MS
 n357979832|Oak Grove Baptist Church|34.8818|-90.0787|baptist||Southaven|MS
-n357979834|Oak Hill Church|34.7424|-90.0491|||Hernando|MS
+n357979834|Oak Hill Church|34.7424|-90.0491|baptist|3440 Wheeler Rd|Hernando|MS|38632|(662) 429-0244|http://www.michaelominor.com/the_hill
 n357979837|Oliver Chapel|34.8451|-90.0251|||Hernando|MS
 n357979845|Pettis Chapel|34.8898|-90.2362|||Horseshoe Lake|MS
 n357979852|Pleasant Hill Church|34.7857|-90.0862|||Hernando|MS
-n357979857|Prospect Church|34.9765|-90.0601|||Southaven|MS
-n357979859|Saint Marys Church|34.8673|-90.0287|||Hernando|MS
+n357979857|Prospect Church|34.9765|-90.0601|baptist|7990 Horn Lake Rd|Southaven|MS|38637|(662) 393-5895
+n357979859|Saint Marys Church|34.8673|-90.0287||505 St Mary Ln|Hernando|MS|38632|(662) 429-8108|https://www.chamberofcommerce.com/.../3762836-st-mary-mbe-church
 n357979864|Saint Pauls Church|34.9632|-90.1226|||Walls|MS
 n357979884|Union Hill Church|34.7804|-90.1862|||Southaven|MS
 n357979904|Zion Hill Church|34.7659|-90.0248|||Hernando|MS
-n357980125|Carriage Hills Baptist Church|34.9815|-90.0084|baptist||Southaven|MS
-n357980140|Colonial Hills Baptist Church|34.9767|-90.0268|baptist||Southaven|MS
-n357980156|Eudora Baptist Church|34.8315|-90.1495|baptist||Southaven|MS
+n357980125|Carriage Hills Baptist Church|34.9815|-90.0084|baptist|8352 Farmington Dr W|Southaven|MS|38671|(662) 342-1772|https://carriagehillsbaptist.wordpress.com/preschool/
+n357980140|Colonial Hills Baptist Church|34.9767|-90.0268|baptist||Southaven|MS||(662) 393-2445|http://www.colonialhills.church/students
+n357980156|Eudora Baptist Church|34.8315|-90.1495|baptist||Southaven|MS||(662) 429-6129|http://www.firstbaptisteudora.com
 n357980185|First United Methodist Church|34.9862|-90.0154|methodist||Southaven|MS
 n357980188|First Assembly of God Church|34.9859|-90.0284|pentecostal||Southaven|MS
 n357980273|Lake View Church|34.9851|-90.1334|||Walls|MS
 n357980303|Minor Memorial Church|34.9623|-90.1131|||Walls|MS
-n357980314|Nesbit Church of Christ|34.8818|-90.0026|churchofchrist||Hernando|MS
-n357980322|New Hope Church|34.9709|-90.1868|||Walls|MS
-n357980374|Pleasant Grove Church|34.7945|-90.1470|||Hernando|MS
-n357980383|Prince of Peace Lutheran Church|34.9789|-90.0162|lutheran||Southaven|MS
-n357980396|Sacred Heart Church|34.9504|-90.1526|catholic||Walls|MS
+n357980314|Nesbit Church of Christ|34.8818|-90.0026|churchofchrist|685 Nesbit Rd|Hernando|MS|38651|(662) 469-4499|http://www.nesbitchurchofchrist.org/
+n357980322|New Hope Church|34.9709|-90.1868||7564 Norfolk Rd|Walls|MS|38680|(662) 781-2713
+n357980374|Pleasant Grove Church|34.7945|-90.1470||4426 MS-301|Hernando|MS|38632|(662) 429-9648
+n357980383|Prince of Peace Lutheran Church|34.9789|-90.0162|lutheran|8089 Highway 51 N|Southaven|MS|38671|(662) 393-3432|http://Peaceinsouthaven.org/
+n357980396|Sacred Heart Church|34.9504|-90.1526|catholic|6473 Highway 161|Walls|MS|38680|(662) 781-0450
 n357980415|Saint Timothys Episcopal Church|34.9520|-90.0154|episcopal||Horn Lake|MS
 n357980441|Sunrise Church|34.8226|-90.0693|||Hernando|MS
-n357980456|Trinity Church|34.8073|-90.1784|||Southaven|MS
+n357980456|Trinity Church|34.8073|-90.1784|baptist|10715 Bluff Rd|Southaven|MS|38632|(662) 429-9318|http://www.trinitywallstreet.org
 n357981117|Johnson Kemper Church|34.0554|-90.8570|||Duncan|MS
 n357981290|Bullards Chapel Christian Methodist Episcopal Church|34.8598|-90.1309|methodist||Southaven|MS
-n357982390|Springfield Missionary Baptist Church|34.9881|-90.0195|baptist||Southaven|MS
-n357982422|Church of God|34.9762|-90.0323|pentecostal||Southaven|MS
-n357982424|First Baptist Church|34.9620|-90.0301|baptist||Horn Lake|MS
-n357982427|First Baptist Church|34.9909|-90.0195|baptist||Southaven|MS
-n357982429|Highway Baptist Church|34.9698|-90.0170|baptist||Southaven|MS
+n357982390|Springfield Missionary Baptist Church|34.9881|-90.0195|baptist|8770 US-51|Southaven|MS|38671|(662) 393-0067|https://www.springfieldbaptist.net
+n357982422|Church of God|34.9762|-90.0323|pentecostal|2432 Colonial Hills Dr|Southaven|MS|38671|(662) 280-0661
+n357982424|First Baptist Church|34.9620|-90.0301|baptist||Horn Lake|MS||(662) 393-7620|http://www.fbchl.org/
+n357982427|First Baptist Church|34.9909|-90.0195|baptist|8888 US-51|Southaven|MS|38671|(662) 393-4380|http://www.fbcsouthaven.com/
+n357982429|Highway Baptist Church|34.9698|-90.0170|baptist|7515 US-51|Southaven|MS|38671|(662) 393-9240
 n357982434|Mid South Church of Christ|34.9770|-90.0037|churchofchrist||Southaven|MS
-n357982436|Horn Lake United Methodist Church|34.9615|-90.0268|methodist||Horn Lake|MS
+n357982436|Horn Lake United Methodist Church|34.9615|-90.0268|methodist|6890 Center St E|Horn Lake|MS|38637|(662) 781-1333|https://www.mississippi-umc.org/churchdetail/493433
 n357984527|Fleets Church|34.2834|-90.5020|||Jonestown|MS
 n357987511|Zion Number 2 Church|34.7643|-90.0626|||Hernando|MS
-n357990818|Arkabutla Baptist Church|34.6979|-90.1245|baptist||Senatobia|MS
-n357990865|Strayhorn Baptist Church|34.6129|-90.1434|baptist||Senatobia|MS
+n357990818|Arkabutla Baptist Church|34.6979|-90.1245|baptist|8410 Arkabutla Rd|Senatobia|MS|38618|(662) 850-8580|https://linktr.ee/arkabutlabaptistchurch
+n357990865|Strayhorn Baptist Church|34.6129|-90.1434|baptist|3617 Highway 4 W|Senatobia|MS|38665|(662) 562-5185|http://www.strayhornbaptist.org/
 n357993023|Pleasant Grove Baptist Church|34.4409|-90.0926|baptist||Crenshaw|MS
 n357998913|Church of God|34.9981|-90.0194|pentecostal||Southaven|TN
-n357998915|Holy Spring Baptist Church|34.9989|-90.0226|baptist||Southaven|TN
+n357998915|Holy Spring Baptist Church|34.9989|-90.0226|baptist|5480 Vandergreen Dr|Southaven|TN|38116|(901) 281-1212
 n357998942|Eudora Presbyterian Church|34.8350|-90.1486|presbyterian||Southaven|MS
 n358967699|Bethlehem Church|34.3215|-90.8998|||Lake View|AR
 n358967705|Bethlehem Church|34.3757|-90.9848|||Lake View|AR
@@ -378,7 +378,7 @@ n358968368|Bruins Chapel|34.8782|-90.3270|||Horseshoe Lake|AR
 n358968642|Calvary Church|34.7237|-90.7679|||Marianna|AR
 n358969679|Community Church|34.8615|-90.5910|nondenom||Hughes|AR
 n358969818|Corinth Church|34.6070|-90.9462|||Marvell|AR
-n358969885|County Line Church|34.6440|-90.9004|||Rondo|AR
+n358969885|County Line Church|34.6440|-90.9004|baptist|116 Lee Rd 189|Rondo|AR|72366|(870) 407-0008|http://www.countylinebaptistchurch.net
 n358970090|Cypert Church|34.5007|-90.9562|||Marvell|AR
 n358970571|Elizabeth Church|34.4973|-90.8943|||Marvell|AR
 n358971005|Fourth Saint Church|34.5734|-90.6468|||Helena-West Helena|AR
@@ -391,15 +391,15 @@ n358974272|Lee County Church|34.7309|-90.9448|||Aubrey|AR
 n358974500|Little Zion Church|34.4362|-90.7123|||Lake View|AR
 n358974525|Locust Grove Church|34.9359|-90.2757|||Horseshoe Lake|AR
 n358974945|Maney Church|34.4012|-90.6896|||Friars Point|AR
-n358975452|Midway Church|34.6001|-90.8918|||Marvell|AR
+n358975452|Midway Church|34.6001|-90.8918|baptist|3632 Phillips Road 115|Marvell|AR|72366|(870) 829-1121|http://midway-church-marvell-usa.placestars.com
 n358975613|Morning Grove Church|34.4476|-90.7257|||Lake View|AR
 n358975627|Morning Star Church|34.3682|-90.9087|||Lake View|AR
-n358975801|Mount Gallard Church|34.8518|-90.9082|||Moro|AR
+n358975801|Mount Gallard Church|34.8518|-90.9082|baptist|5611 AR-261|Moro|AR|72360|(870) 295-5157
 n358975870|Mount Lula Church|34.3909|-90.7476|||Lake View|AR
-n358975877|Mount Mariah Church|34.5782|-90.9554|||Marvell|AR
+n358975877|Mount Mariah Church|34.5782|-90.9554|baptist|17380 Highway 49|Marvell|AR|72366|(870) 829-3249
 n358975961|Mount Olive Church|34.4795|-90.7504|||Lake View|AR
 n358975964|Mount Olive Church|34.5118|-90.9326|||Marvell|AR
-n358975969|Mount Olive Church|34.5965|-90.6801|||Helena-West Helena|AR
+n358975969|Mount Olive Church|34.5965|-90.6801|baptist|139 Phillips Rd 229|Helena-West Helena|AR|72355|(870) 339-3335
 n358975975|Mount Olive Church|34.8668|-90.8634|||Haynes|AR
 n358976089|Mount Pleasant Church|34.0509|-90.9529|||Gunnison|AR
 n358976095|Mount Pleasant Church|34.4054|-90.7676|||Lake View|AR
@@ -438,8 +438,8 @@ n358980564|Scruggs Chapel|34.8479|-90.9126|||Moro|AR
 n358980585|Sequell Church|34.4968|-90.9565|||Marvell|AR
 n358980673|Shady Grove Church|34.7632|-90.5462|||Helena-West Helena|AR
 n358980676|Shady Grove Church|34.8304|-90.7071|||Marianna|AR
-n358981234|Spring Lake Church|34.5915|-90.6969|||Lexa|AR
-n358981291|Star of Bethlehem Church|34.5332|-90.8190|||Marvell|AR
+n358981234|Spring Lake Church|34.5915|-90.6969|baptist|2518 Phillips Rd 241|Lexa|AR|72355|(870) 572-5467
+n358981291|Star of Bethlehem Church|34.5332|-90.8190|baptist|2415 Phillips County Rd 353 Rd|Marvell|AR|72374|(870) 572-2727
 n358981737|Third Zion Church|34.6865|-90.8473|||Rondo|AR
 n358982043|True Light Church|34.2187|-90.9707||||AR
 n358982091|Tucker Grove Church|34.5779|-90.8721|||Marvell|AR
@@ -449,35 +449,35 @@ n358983014|Wards Chapel|34.4698|-90.9876|||Marvell|AR
 n358984144|Zion Chapel|34.0640|-90.9832|||Gunnison|AR
 n358984196|Zion Hill Church|34.2773|-90.8854|||Lake View|AR
 n358984237|Zion Traveler Church|34.2168|-90.9518||||AR
-n358988073|First Christian|34.7753|-90.7768||568 West Chestnut Street|Marianna|AR|72360|(870) 295-3866|http://fccmarianna.faithlifesites.com
-n358988075|First United Pentecostal Church|34.7737|-90.7757|pentecostal||Marianna|AR
+n358988073|First Christian|34.7753|-90.7768|disciples|568 West Chestnut Street|Marianna|AR|72360|(870) 295-3866|http://fccmarianna.faithlifesites.com
+n358988075|First United Pentecostal Church|34.7737|-90.7757|pentecostal|586 W Main St|Marianna|AR|72360|(870) 295-6057|https://mariannaupc.churchtrac.com/give
 n358988087|Saint Luke African Methodist Episcopal Church|34.7732|-90.7648|methodist||Marianna|AR
-n358988089|Marianna Second Baptist Church|34.7732|-90.7665|baptist||Marianna|AR
+n358988089|Marianna Second Baptist Church|34.7732|-90.7665|baptist|271 W Main St|Marianna|AR|72360|(870) 295-9514|http://marianna-second-baptist-church.placestars.com/
 n358988096|Marianna Church of Christ|34.7643|-90.7665|churchofchrist||Marianna|AR
-n358988101|First United Methodist Church of Marianna|34.7716|-90.7573|methodist||Marianna|AR
-n358988105|Marianna Missionary Baptist Church|34.7732|-90.7609|baptist||Marianna|AR
-n358988110|Marianna First Baptist Church|34.7732|-90.7590|baptist||Marianna|AR
+n358988101|First United Methodist Church of Marianna|34.7716|-90.7573|methodist|59 S Poplar St|Marianna|AR|72360|(870) 295-3681|http://dewittfumc.org
+n358988105|Marianna Missionary Baptist Church|34.7732|-90.7609|baptist||Marianna|AR||(870) 740-3899
+n358988110|Marianna First Baptist Church|34.7732|-90.7590|baptist|47 W Main St|Marianna|AR|72360|(870) 295-9131|http://fbcmarianna.com/
 n358988117|Brickeys Community Baptist Church|34.8615|-90.5913|baptist||Hughes|AR
 n358988191|New Bethel Church|34.8493|-90.6590|||Marianna|AR
 n358988198|Holly Grove Church|34.7807|-90.6751|||Marianna|AR
 n358988211|Taylor Chapel|34.8918|-90.6398|||Forrest City|AR
 n358988214|Church of God|34.8943|-90.6421|pentecostal||Forrest City|AR
-n358988282|Sequell Church|34.6576|-90.8168|||Rondo|AR
+n358988282|Sequell Church|34.6576|-90.8168||119 McKee St|Rondo|AR|72355|(870) 295-2200
 n358999250|Church of God of Prophecy|34.5462|-90.6346|pentecostal||Helena-West Helena|AR
 n358999252|First Assembly of God Church|34.5479|-90.6407|pentecostal||Helena-West Helena|AR
-n358999255|West Helena United Methodist Church|34.5443|-90.6393|methodist||Helena-West Helena|AR
-n358999257|West Helena Baptist Church|34.5443|-90.6371|baptist||Helena-West Helena|AR
+n358999255|West Helena United Methodist Church|34.5443|-90.6393|methodist|109 N 6th St|Helena-West Helena|AR|72390|(870) 572-2559|http://www.umc.org
+n358999257|West Helena Baptist Church|34.5443|-90.6371|baptist|702 Plaza Ave|Helena-West Helena|AR|72390|(870) 572-3768
 n358999260|West Helena Church of the Nazarene|34.5401|-90.6376|nazarene||Helena-West Helena|AR
 n358999267|Pilgrims Rest Church|34.3900|-90.8658|||Lake View|AR
-n358999284|Faith Outreach Ministries|34.5579|-90.6446|||Helena-West Helena|AR
+n358999284|Faith Outreach Ministries|34.5579|-90.6446|||Helena-West Helena|AR||(870) 572-5673|http://www.youtube.com/@FaithOutreachChurchwh
 n358999287|Church of God|34.5473|-90.6434|pentecostal||Helena-West Helena|AR
-n358999313|Antioch Church|34.5657|-90.6723|||Helena-West Helena|AR
-n358999319|Wycamp Missionary Church|34.5562|-90.7054|||Helena-West Helena|AR
+n358999313|Antioch Church|34.5657|-90.6723||102 Shadow Ln|Helena-West Helena|AR|72390|(870) 572-6318
+n358999319|Wycamp Missionary Church|34.5562|-90.7054||2426 US 49|Helena-West Helena|AR|72390
 n358999351|Saint Luke Church|34.6432|-90.9279|||Aubrey|AR
 n358999367|Hicks Church|34.5654|-90.9818|||Marvell|AR
 n358999385|Ashberry Church|34.5462|-90.9029|||Marvell|AR
 n358999402|Saint Peters Church|34.5529|-90.8029|||Lexa|AR
-n358999409|Barton Baptist Church|34.5548|-90.7679|baptist||Lexa|AR
+n358999409|Barton Baptist Church|34.5548|-90.7679|baptist|9718 Highway 85|Lexa|AR|72355|(870) 572-7922
 n358999428|Church of God|34.3070|-90.8207|pentecostal||Lake View|AR
 n358999430|Church of the Living God|34.3209|-90.8754|||Lake View|AR
 n358999447|Lambrook Baptist Church|34.3357|-90.9676|baptist||Lake View|AR
@@ -485,13 +485,13 @@ n358999476|Saint Marys Church|34.4934|-90.6940|||Helena-West Helena|AR
 n358999481|Springdale Church|34.5409|-90.5996|||Helena-West Helena|AR
 n359001316|Hawkins Chapel|34.7607|-90.9651|||Moro|AR
 n359001320|Peters Rock Church|34.7723|-90.8373|||Marianna|AR
-n359001337|Saint Johns Church|34.7965|-90.8115|||Marianna|AR
+n359001337|Saint Johns Church|34.7965|-90.8115||1477 Lee 403 Rd|Marianna|AR|72360|(870) 295-3281
 n359003162|Bright Star Church|34.9584|-90.3382|||Horseshoe Lake|AR
 n359003171|Church of Jesus Christ|34.9037|-90.3657|||Horseshoe Lake|AR
 n359003260|Lake Shore Church|34.9482|-90.3412|||Horseshoe Lake|AR
 n359003289|Mosley Temple Church|34.9762|-90.3379|||Anthonyville|AR
 n359006452|Thomas Grove Church|34.9479|-90.3370|||Horseshoe Lake|AR
-n359011548|Bethlehem Baptist Church|34.7620|-90.8121|baptist||Marianna|AR
+n359011548|Bethlehem Baptist Church|34.7620|-90.8121|baptist|903 Lee 305 Rd|Marianna|AR|72360
 n359012026|Freedonia Church|34.5143|-90.6387|||Helena-West Helena|AR
 n359012044|First Friendship Baptist Church|34.6829|-90.7679|baptist||Rondo|AR
 n359012194|Haven Chapel|34.8304|-90.6012|||Marianna|AR
@@ -506,10 +506,10 @@ n359013884|Union Liberty Missionary Baptist Church|34.8322|-90.6048|baptist||Mar
 n359013946|Walls Chapel Baptist Church|34.8482|-90.8932|baptist||Haynes|AR
 n359020397|Gumwood Church|34.2593|-90.9409||||AR
 n359020539|Saint Matthews Church|34.5318|-90.6528|||Helena-West Helena|AR
-n359021254|Paradise Missionary Baptist Church|34.7695|-90.7551|baptist||Marianna|AR
-n359021281|Freedonia Church|34.9884|-90.8534|||Forrest City|AR
-n359021286|Landmark Church|34.9993|-90.7815|||Forrest City|AR
-n359021289|Saint Paul Church|34.9606|-90.7865|||Forrest City|AR
+n359021254|Paradise Missionary Baptist Church|34.7695|-90.7551|baptist|22 Hill St|Marianna|AR|72360|(870) 295-4413
+n359021281|Freedonia Church|34.9884|-90.8534||38 Sfc 219|Forrest City|AR|72335|(870) 581-2783
+n359021286|Landmark Church|34.9993|-90.7815||1107 S Washington St|Forrest City|AR|72335|(870) 633-4356|http://landmarkbcfc.com/
+n359021289|Saint Paul Church|34.9606|-90.7865||260 SFC 808|Forrest City|AR|72335|(870) 633-0523
 n359021293|Pentecost Church|34.9345|-90.7823|pentecostal||Haynes|AR
 n359021297|Church of Christ|34.9709|-90.7309|churchofchrist||Forrest City|AR
 n359021456|Calvary Bible Church|34.9487|-90.9807|nondenom||Palestine|AR
@@ -524,32 +524,296 @@ n359021546|Pilgrims Rest Church|34.9498|-90.8279|||Forrest City|AR
 n359021553|Red Gum Church|34.9706|-90.4873|||Hughes|AR
 n359021557|Saint Johns Church|34.9151|-90.4440|||Hughes|AR
 n359021559|Saint Johns Church|34.9412|-90.4442|||Hughes|AR
-n359021576|Shady Grove Church|34.9348|-90.7529|||Forrest City|AR
+n359021576|Shady Grove Church|34.9348|-90.7529|||Forrest City|AR|||http://www.shadygrove-church.org/
 n359021581|Shiloh Church|34.9209|-90.9073|||Palestine|AR
 n359021602|Union Grove Church|34.9137|-90.9435|||Palestine|AR
 n359021628|West Union Church|34.9362|-90.9435|||Palestine|AR
 n359021651|Windmill Church|34.9926|-90.4759|||Hughes|AR
 n4849955897|Church|34.8168|-90.0105|||Hernando|MS
 n4849955899|Church|34.8154|-90.0004|||Hernando|MS
-n5766163471|Trinity|34.9768|-90.0263|baptist|2101 Colonial Hills Drive|Southaven|MS|38671|||Su 09:00; 10:30
-n9876672121|Elaine Baptist Church|34.3084|-90.8537|baptist|217 Main Street|Elaine|AR|72333
+n5766163471|Trinity|34.9768|-90.0263|baptist|2101 Colonial Hills Drive|Southaven|MS|38671|(662) 349-3333|http://trinitysouthaven.org|Su 09:00; 10:30
+n9876672121|Elaine Baptist Church|34.3084|-90.8537|baptist|217 Main Street|Elaine|AR|72333|(870) 827-3401|http://www.arkansasvalleyba.com/church.php
+o100030920952746|Twin Lakes Baptist Church|34.9477|-90.0893|baptist|5900 Twin Lakes Dr|Horn Lake|MS|38637|(662) 781-1374|http://tlc.org
+o100729727802694|First Saint Paul M.B. Church|34.5590|-90.6803|baptist|300 CR 231|West Helena|AR|72390|(870) 572-2870
+o101966134190925|Awakening Church|34.9856|-90.0186||8625 US-51|Southaven|MS|38671|(662) 782-4522|http://www.myawakeningchurch.com/
+o10284238164934|Charleston Church of God|34.0013|-90.0491|pentecostal|659 S Cossar Ave|Charleston|MS|38921||http://www.charlestoncog.com/
+o103602838756029|St. Paul Missionary Baptist Church|34.5359|-90.5871|baptist|1132 Walnut St|Helena|AR|72342|(870) 572-2870|http://stpaulsac.org
+o103670470937148|Twin City Church of Christ|34.5544|-90.6736|churchofchrist|1615 US 49 Hwy W|West Helena|AR|72390|(870) 572-1215
+o106797634229095|True Vine Missionary Baptist Church|34.5465|-90.6525|baptist|415 West Garland Avenue|West Helena|AR|72390|(870) 572-7739|http://www.truevinebaptistchurch.com
+o107754799470422|Christ Temple Pentecostal Church|34.9960|-90.7834|pentecostal|434 B Ave|Forrest City|AR|72335|(870) 633-1752|http://thewellnessjourney.com
+o107949392125909|Goodway United Pentecostal Church|34.2626|-90.1531|pentecostal|1331 Billock Rd|Marks|MS|38646|(601) 770-7286|https://Goodway.churchtrac.com/
+o108375926659528|Bible Deliverance Center|34.7786|-90.7672|pentecostal|185 Er Gaines St|Marianna|AR|72360|(870) 295-3003
+o109390243542139|St, Mary # 1 M. B. Church|34.5499|-90.6418||309 Anderson|West Helena|AR|72390|(870) 228-2373
+o112708351172288|Lake View Baptist Church|34.5368|-90.1941|baptist|6772 MS-3|Crenshaw|MS|38621|(662) 382-7822|http://www.lakeviewbaptist.com
+o113354376509025|King Solomon M.B. Church|34.5173|-90.6415||Helena|Helena|AR|72342||http://www.kingsolomonmbchurch.com
+o113557799033620|Lambert United Methodist Church|34.2030|-90.2842|methodist|629 8th St|Lambert|MS|38643|(662) 326-3151|http://www.umc.org
+o113633080896350|FPC Children’s Ministry|34.2015|-90.5973||900 W 2nd St|Clarksdale|MS|38614||https://www.firstpresclarksdale.com/
+o114272245171501|Haynes Baptist Church|34.9685|-90.9007|baptist|101 N Main St|Palestine|AR|72372|(870) 633-4992
+o114295035178415|Greater St Mary's Restoration|34.5551|-90.7543||5298 US 49|Lexa|AR|72355|(870) 572-9994
+o114598645567595|Church of God|34.7751|-90.8003|pentecostal|1340 US-79|Marianna|AR|72360|(870) 295-4621|http://www.thechurchofgod.cc/
+o115560909479202|First Baptist Church|34.6847|-90.3841|baptist|1005 Main St|Tunica|MS|38676|(662) 363-2665|http://www.fbctunica.org/
+o116322873142702|Mt Carmel Mb Church|34.2042|-90.5503||441 Ohio Ave|Clarksdale|MS|38614|(662) 627-2005|http://www.mtcarmelmbchurch.com
+o116511638816473|St Matthew Marvell|34.5638|-90.9310||15537 Highway 49|Marvell|AR|72366|(870) 829-3819
+o117940049959465|New Prospect Missionary Baptist Church|34.9921|-90.0606|baptist|9022 Horn Lake Rd|Southaven|MS|38671|(662) 393-5895|https://new-prospect-missionary-baptist-church-ms-3.hub.biz/
+o117940997665113|Union Hill Church|34.9758|-90.9027||968 SFC 858|Palestine|AR|72372|(870) 581-2175
+o11810323359339|MORO FULL Gospel Church|34.8015|-90.9953|pentecostal|2499 Highway 78 W|Moro|AR|72368|(870) 821-0795
+o119163615296116|Pleasant Grove Missionary Baptist Church|34.4997|-90.1977|baptist|113 Levee St|Crenshaw|MS|38621|(662) 382-7010
+o11917146261377|Walnut Grove Church|34.7702|-90.7711||109 Marne Blvd|Marianna|AR|72360|(870) 295-9117|https://www.chamberofcommerce.com/.../46639654-walnut-grove-church
+o119292017854455|Iglesia del Nazareno Libertad en Cristo|34.9704|-90.0213||1761 Dorchester Dr|Southaven|MS|38671|(662) 812-9921||||es
+o120343475702860|Bradley Temple|34.2046|-90.5545||1686 Dr M.L.K. Jr. Blvd|Clarksdale|MS|38614|(662) 624-8630
+o120557989397258|New Hope Baptist Church|34.3211|-90.4545|baptist|495 S Church St|Jonestown|MS|38639|(662) 358-4888
+o120831995642309|Christ The King Ministries|34.1883|-90.5582||953 Gooden Cove|Clarksdale|MS|38614|(662) 592-4758
+o123200180208929|The Worship Center International|34.9857|-90.0283||2220 Cresthill Dr W #1900|Southaven|MS|38671|(662) 772-1800|http://www.theworshipcenterdesoto.org/
+o124100479294790|No Soul Left Behind Ministries|34.2045|-90.2873||509 10th St|Lambert|MS|38643
+o124197948448872|DeSoto Woods Church|34.9414|-90.0082||1030 Haywood Dr|Southaven|MS|38671|(662) 342-2272
+o125031403759843|CH Kids|34.9725|-90.0179||7701 Highway 51 N|Southaven|MS|38671|(662) 393-2445|http://colonialhills.church/students
+o127548054646094|First United Pentecostal Church|34.2102|-90.5766|pentecostal|115 Ritch St|Clarksdale|MS|38614|(662) 624-2102|http://www.upci.org
+o128961975157282|SouthPoint Church|34.9928|-90.0264||2010 Stateline Rd W|Southaven|MS|38671|(662) 253-8338|https://www.southpoint.tv/
+o130169276447746|Life Fellowship Church|34.9633|-90.1044||6444 Goodman Rd|Walls|MS|38680|(662) 470-6240|http://lfchurch.tv
+o130314798532329|Advance Church|34.4160|-90.7031||7730 Cliffdale rd.|Fayetteville|NC|28314|(910) 339-0640|https://www.advancechurch910.com/
+o132609687445236|Twin Assembly of God|34.9789|-90.9019|pentecostal|802 N Main St|Palestine|AR|72372|(870) 581-2501|http://www.ag.org
+o134685263288504|Second Baptist Church|34.5483|-90.6422|baptist|302 E Baldwin Ave|West Helena|AR|72390|(870) 572-3264|http://www.secondbaptistwh.org/
+o135335614614727|First Baptist Church|34.0187|-90.4343|baptist|300 First St|Tutwiler|MS|38963|(662) 345-8985|http://www.clarksdalebaptistchurch.net
+o135473262398019|LifeSpace|34.9486|-90.0287||2294 Nail Rd W|Horn Lake|MS|38637|(662) 393-2008|http://onthecrossroad.com/
+o135946093133391|Lake Cormorant MB Church|34.9046|-90.2024|baptist|12001 Star Landing Rd|Lake Cormorant|MS|38641|(662) 781-3563
+o136104012896511|Lexa Baptist Church Study|34.5967|-90.7519|baptist|213 Cedar St|Lexa|AR|72355|(870) 572-6533
+o136197339123939|Gateway Baptist Church-Clarksdale|34.1381|-90.5273|baptist|323 Adams Cir|Clarksdale|MS|38614
+o140060332052418|Crowder Baptist Church|34.1734|-90.1374|baptist|300 Perkins St|Crowder|MS|38622|(662) 326-8339|https://twitter.com/
+o140413295046522|Elaine Church of God|34.3092|-90.8515|pentecostal|100 Allen Ave|Elaine|AR|72333|(870) 718-2852
+o141764976957668|Resting Place Christian Center|34.9570|-90.0249||1973 Hobbs Cv|Horn Lake|MS|38637||http://www.rpchristiancenter.com/
+o141903918796844|Cumberland Presbyterian Church|34.9714|-90.9016|presbyterian|223 S Main St|Palestine|AR|72372|(870) 581-2600|http://Cpcpalestine.com/
+o142457423052791|Love Temple Fellowship Church|34.7040|-90.2390||1475 Harpole St|Tunica|MS|38676|(662) 357-0702
+o143002177106802|Walls Chapel CME Church|34.9533|-90.1551||6315 W Railroad Ave|Walls|MS|38680|(662) 781-0057
+o144488251025693|Antioch Church of God in Christ|34.6989|-90.3809|pentecostal|1984 Old Hwy 61 N|Tunica|MS|38676|(662) 363-3362|https://antioch-church-of-god-in-christ-ms.hub.biz/
+o146441711027102|First Baptist Church|34.9497|-90.4716|baptist|201 Church St|Hughes|AR|72348|(870) 339-2915
+o14678671965599|New Growth In Christ Empowerment Church|34.8449|-90.0127||1090 Robertson Rd|Hernando|MS|38632||https://giv.li/hc03xt
+o147668941586869|Still Standing International Ministries|34.5420|-90.6359||802 Cleburne Ave|West Helena|AR|72390|(870) 753-8191
+o147979131766498|Bethlehem Missionary Baptist Church|34.4463|-90.4615|baptist|Lula To Moon Lake Road|Lula|MS|38644||https://royoliver122.wixsite.com/mysite
+o153786446300788|Crenshaw Church of God|34.5099|-90.0856|pentecostal|7042 MS-310|Como|MS|38619|(662) 526-5576
+o154943889221025|Days Temple Church of God In Christ|34.9994|-90.7878|pentecostal|114 W Day St|Forrest City|AR|72335|(870) 633-9757|http://www.yellowpages.com/forrest-city-ar/mip/days-temple-church-of-god...
+o15512276415563|Mt. Calm MB Church|34.6824|-90.0704||4923 Arkabutla Rd|Coldwater|MS|38618|(662) 612-6403
+o15582224695937|Goodman Road Baptist Church|34.9634|-90.0676|baptist|4368 Goodman Rd|Horn Lake|MS|38637|(662) 393-8983|http://goodmanroadbaptist.org/
+o158241911137652|St.Luke M.B.Church|34.5266|-90.4539||12983 Old Highway 61 South|Dundee|MS|38626|(662) 363-5957
+o161334674752164|Union Hill Mb Church|34.7718|-90.1755||9945 Pratt Rd|Hernando|MS|38632|(662) 429-2527|http://unionhillmbchurch.webs.com
+o161410207619969|New Beginning Church|34.9906|-90.7752||2007 Sycamore Dr|Forrest City|AR|72335|(870) 270-1223
+o162475272107478|Crenshaw Church Of God|34.5112|-90.1760|pentecostal|18 Sees Chapel Rd|Crenshaw|MS|38621|(662) 560-0835|https://churchofgod.org/
+o162500039033369|Church of God Forest City|34.9945|-90.7947|pentecostal|1433 Whitaker St|Forrest City|AR|72335|(870) 633-2234|http://www.churchofgodfca.com
+o162859394057022|Church Road Baptist Church|34.9339|-90.0544|baptist|3660 Church Rd|Horn Lake|MS|38637|(662) 393-5442|https://crbchornlake.org
+o163375959607676|Living Hope Church|34.9608|-90.0068||983 Goodman Rd W Ste 105|Horn Lake|MS|38637|(662) 349-9712|https://www.livinghopechurch.com
+o165262623554814|New Beginnings Church of God|34.9494|-90.0968|pentecostal|6101 MS-301|Horn Lake|MS|38680|(901) 326-5816
+o165373502496957|Calvary Baptist Church|34.1995|-90.5571|baptist|535 Barnes Ave|Clarksdale|MS|38614|(662) 627-6850|http://www.cbcrew.com
+o168461181634136|1161union Street Church of Christ|34.7037|-90.3776|churchofchrist|1161 Union St|Tunica|MS|38676
+o169291680982044|Glenn's Chapel Church|34.8741|-90.1347||8235 Highway 301 N|Lake Cormorant|MS|38641|(901) 489-9582|http://www.churchfinder.com/churches/ms/lake-cormorant/glenns-chapel
+o170011597487973|Rising Sun Baptist Church|34.8175|-90.0390|baptist|2840 W Oak Grove Rd|Hernando|MS|38632|(662) 429-8014
+o170392835682571|Friars Point United Methodist Church|34.3742|-90.6365|methodist|270 2nd St|Friars Point|MS|38631||http://m.facebook.com
+o172282412896306|Harvestland Church|34.8493|-90.9709||1803 AR-261|Moro|AR|72368|(501) 538-7369|http://www.harvestlandmoro.org/
+o172847457276624|Bryant Lane Cowboy Church|34.5107|-90.0808||7277 MS-310|Como|MS|38619|(662) 288-3441|https://www.youtube.com/@bryantlanecowboychurch7277
+o173285745773961|Tunica Church of God|34.6817|-90.3757|pentecostal|1211 US-61|Tunica|MS|38676|(662) 382-5621
+o173769977416831|Believers Flourishing Church|34.9473|-90.0161||5932 Highway 51 N Ste C|Horn Lake|MS|38637|(662) 631-4072|https://believersfederationcenter.org
+o174753041462125|Macedonia Missionary Baptist Church|34.3144|-90.0602|baptist|2609 Macedonia Rd|Batesville|MS|38606|(662) 563-0608|http://www.macedoniabatesville.net
+o174823610796693|Flag Lake Baptist Church|34.6098|-90.1772|baptist|1628 MS-4|Sarah|MS|38665|(662) 560-4000
+o176196151027744|Mount Calvary Baptist Church Tutwiler, Ms|34.0130|-90.4249|baptist||Tutwiler|MS
+o176598956221028|Pleasant Grove Baptist Church Trenton,AR|34.4994|-90.8696|baptist|4400 Highway 316 S|Marvell|AR|72366|(870) 829-3482|http://www.pleasantgrovetrenton.org/
+o177110130474297|Freedom Biker Church|34.8854|-90.0136||1379 Nesbit Dr|Nesbit|MS|38651|(901) 604-7730|http://www.fbcmiss.com
+o177125370778623|The Rock Church|34.9920|-90.0214||1760 Main St|Southaven|MS|38671|(901) 878-2058
+o177147991141024|Belmount M. B. Church|34.2578|-90.2680|baptist|551 E Main St|Marks|MS|38646|(662) 326-3808|http://www.churchangel.com/church/Bellmount-Mb-Church-141707.htm
+o177426021983047|Morning Star Baptist Church Robinsonville MS|34.7939|-90.2729|baptist|4816 Kirby Road|Robinsonville|MS|38664
+o177469191102362|New Hope MB Church|34.9633|-90.1044||6444 Goodman Rd|Walls|MS|38680|(662) 781-2713|http://www.thehopewalls.org/
+o178414077697999|St. Peter M.B. Church|34.5143|-90.6380||8641 Phillips Road 300|Helena|AR|72342|(870) 338-7164|http://www.cameronroofingny.com
+o180400383802658|Tabernacle of Praise and Worship|34.6202|-90.1658|pentecostal|783 Lewers Chapel Rd|Senatobia|MS|38668|(662) 562-4173
+o180635456165319|New Covenant Church|34.1756|-90.5979||800 Bramlett-Davenport Rd|Clarksdale|MS|38614|(662) 624-6586
+o183216757571050|Second Eudora MB Church|34.8305|-90.1400||8491 MS-304|Hernando|MS|38632|(662) 429-0509
+o183690789701222|Fountain Of Life International Ministry|34.3216|-90.4575||199 Main St|Jonestown|MS|38639
+o185420733208059|Mount Perion Missionary Baptist|34.6605|-90.7331|baptist|4866 Lee Rd 215|La Grange|AR|72360|(870) 298-2616
+o187783041224703|St Michael's Community House|34.8873|-90.0135||1360 Nesbit Rd|Nesbit|MS|38651|(662) 429-8424|http://www.poshusa.org
+o187960764406918|Abundant Harvest Church|34.0126|-90.0545||701 Martin Luther King St|Charleston|MS|38921|(662) 625-6131|http://www.theharvestms.com/
+o188715971077728|Scott Chapel Baptist Church|34.6548|-90.3503|baptist|2588 Fish Lake Rd|Tunica|MS|38676|(662) 363-3848|https://www.chamberofcommerce.com/.../3910102-scotts-chapel-m-b-church
+o189035106908806|Tunica First Seventh-Day Adventist Church|34.6860|-90.3735|adventist|1090 Jacks Ave|Tunica|MS|38676|(662) 613-1457|https://linktr.ee/TheQuadDistrict
+o189727682207747|New Beginning M.b. Church|34.1989|-90.5883||531 Cherry St|Clarksdale|MS|38614
+o190146145485640|Great View Bible M.B. Church|34.1997|-90.3027||1869 Caffey Rd|Lambert|MS|38643
+o190277113731062|Compel Church|34.9354|-90.0482||3360 Church Rd|Horn Lake|MS|38637|(662) 893-1338|http://compel.church/
+o191306516747304|Second Baptist Church|34.5965|-90.7493|baptist|113 Maple Street|Lexa|AR|72355|(713) 465-3408|https://www.second.org
+o194488791294101|Trinity United Methodist Ch|34.2340|-90.2806|methodist|1937 Charley Pride Hwy|Marks|MS|38646|(731) 225-0759|http://www.yellowpages.com/marks-ms/trinity-united-methodist-church
+o194995853136899|Hammond Hill Baptist Church|34.5447|-90.0040|baptist|Hammond Hill Rd|Como|MS|38619|(662) 526-9515
+o198146903009254|Compel Church (horn Lake)|34.9616|-90.0085||6935 Windchase Dr|Horn Lake|MS|38637|(662) 893-1338|https://compel.church
+o198476885393906|Elcannon Missionary Baptist Church|34.9312|-90.8626|baptist|2926 St Francis 815 Rd|Palestine|AR|72372
+o199625373794982|West End Church|34.9630|-90.1164||7180 Goodman Rd|Walls|MS|38680|(662) 781-2151|http://westend.ms/
+o200098821565124|Galilee Baptist Church|34.5363|-90.5854|baptist|206 Adams|Helena|AR|72342|(870) 338-3024
+o201079347474556|First Presbyterian Church Marianna|34.7742|-90.7592|presbyterian||Marianna|AR
+o203828168699176|Salem Missionary Baptist Church|34.4142|-90.8059|baptist|11973 HWY 44|Helena|AR|72642|(870) 842-0518
+o204208303998918|Wright Temple Church Of God In Christ|34.0145|-90.4384|pentecostal|426 West St|Tutwiler|MS|38963|(662) 345-6253
+o206406494121276|Taylors Chapel CME Church|34.9977|-90.8091||113 Farr St|Forrest City|AR|72335|(870) 630-1688
+o20678713063280|Enon Baptist Church|34.2501|-90.0986|baptist|7216 Dummyline Rd|Batesville|MS|38606
+o208205319259749|Zion Hill Missionary Baptist Church|34.5341|-90.5883|baptist|1108 Pecan|Helena|AR|72342|(870) 338-3712
+o208271034798171|New Beginnings Church|34.5338|-90.6368||554 S 7th|West Helena|AR|72390|(870) 572-4455
+o208639600646511|Manasseh Christian Fellowship|34.5484|-90.6456||855 Airport Rd|West Helena|AR|72390|(870) 633-2538
+o210787630017853|First Baptist Church of Days|34.8972|-90.1040|baptist|2650 Highway 301 N|Lake Cormorant|MS|38641|(901) 351-0849
+o211633585914173|Burning Bush Ministries|34.9916|-90.0125|||Southaven|MS
+o211906569257287|Women's Hope Center|34.2172|-90.5410||200 Old Rd|Lyon|MS|38614|(662) 627-7442|http://m.yelp.com/biz/womens-hope-center1-lyon
+o212964459925267|Church of the Living God|34.5523|-90.6605||201 Memphis|West Helena|AR|72390|(870) 572-6305|https://www.zeffy.com/donation-form/6f9077c8-db69-403a-b2e6-47ff06c3d1c4
+o21319957133396|Pilgrim Rest AME Church|34.2023|-90.5474|methodist|2224 8th St|Clarksdale|MS|38614||https://www.ame-church.com/
+o21428220952173|Dennis Chapel Missionary Baptist Church|34.1909|-90.5764|baptist|419 Madison Ave|Clarksdale|MS|38614|(662) 627-9083
+o214675016359452|Free Grace Baptist Church|34.7103|-90.3416|baptist|2719 Dulaney Rd|Tunica|MS|38676|(662) 363-6965|https://www.chamberofcommerce.com/tunica-ms/religious-organizations
+o218772165199468|Iglesia De Southaven|34.9861|-90.0178|pentecostal|8615 Highway 51 N|Southaven|MS|38671|(662) 548-1757||||es
+o219754337943175|Whitestone M B Church|34.1755|-90.6376||400 Bramlett Davenport Rd|Clarksdale|MS|38614|(662) 621-1044
+o2214227376185|Fountain of Life United Deliverance Church|34.3210|-90.4561|pentecostal|199 Main St|Jonestown|MS|38639|(662) 313-6087
+o221451794682251|Longtown Church of God|34.5558|-90.1297|pentecostal|7757 Tate Panola Rd|Sarah|MS|38665|(662) 382-5756
+o223168263229453|St Matthew Church|34.2015|-90.2862||Highway 3 &|Lambert|MS|38643|(662) 326-2283|https://mobile.myamplify.io/landing/nemM
+o223500369086783|Hughes Chapel Baptist Church|34.9507|-90.4679|baptist|500 Blackwood St|Hughes|AR|72348|(870) 339-3277|https://www.chamberofcommerce.com/hughes-ar/baptist-churches
+o22463177665979|The City of Truth|34.1962|-90.5707||600 Yazoo Ave|Clarksdale|MS|38614|(662) 624-5911|http://www.mycityoftruth.org/
+o225113862715271|St Luke Ame Church|34.7734|-90.7639|methodist|215 W Main St|Marianna|AR|72360|(870) 295-9630
+o227116255008759|St Luke Baptist Church|34.3274|-90.4368|baptist|1860 Coldwater River Rd|Coahoma|MS|38617|(662) 358-4595|https://start.cortera.com/.../l7q4puo8p/st-luke-baptist-church
+o229687256594808|Pine Hill Presbyterian Church|34.0568|-90.0317|presbyterian|Pine Hill Rd|Oakland|MS|38948
+o230074883224116|Lord Of Glory Baptist Church|34.2687|-90.5199|baptist|19245 Highway 61 N|Lyon|MS|38645|(662) 624-8700
+o231686254113989|Community Full Gospel Assembly|34.0006|-90.0213|pentecostal|6464 Hwy 32|Charleston|MS|38921|(662) 647-0226
+o233375795006306|THOI Church|34.9916|-90.0126||1295 Main St|Southaven|MS|38671|(662) 985-8738
+o234337739653290|Aubrey Landmark Missionary Baptist Church|34.7225|-90.8999|baptist|201 Broadway|Aubrey|AR|72311|(870) 295-3032
+o237652870134827|Royal Heights Church of Christ|34.9516|-90.0395|churchofchrist|2761 Valleybrook Rd|Horn Lake|MS|38637|(662) 510-8333
+o239569279910767|Mountain Movers C.O.G.I.C.|34.4263|-90.2209|pentecostal|12880 Charley Pride Hwy N|Sledge|MS|38670|(662) 382-5626|https://www.tracktvlinks.com/watch-mountain-movers-2013
+o240231223206051|United Pentecostal Church|34.5516|-90.6714|pentecostal|405 Porter Dr|West Helena|AR|72390|(870) 572-6927|http://www.upci.org
+o240859430895564|Miracle Temple Apostolic Church|34.5410|-90.6534|pentecostal|229 S Coanza|West Helena|AR|72390|(870) 572-0075
+o241110519806225|True Word Ministries|34.9823|-90.0131||1320 Brookhaven Dr|Southaven|MS|38671
+o242745678522509|Mars Hill Church|34.8919|-90.9271||1122 Lee Rd 814|Palestine|AR|72372|(870) 317-8848
+o24316493565917|Fredonia M.B. Church|34.6780|-90.3782|baptist|1250 Peabody Ave|Tunica|MS|38676|(662) 363-1319
+o243482932449212|Colonial Hills Church|34.9847|-90.0177||8525 US-51|Southaven|MS|38671|(662) 393-2445|https://colonialhills.church/southaven
+o244342693592400|Tunica United Methodist Church|34.6854|-90.3818|methodist|1043 School St|Tunica|MS|38676|(662) 363-2137|http://www.tunicamethodist.church/
+o245364797851677|Humber Chapel Missionary Baptist Church|34.2633|-90.6717|baptist|13251 MS-1|Clarksdale|MS|38614
+o245565000720359|Church of Christ|34.7702|-90.7759|churchofchrist|531 Atkins Blvd|Marianna|AR|72360|(870) 295-3484|http://www.church-of-christ.org
+o246242745761885|New Town Missionary Baptist|34.0069|-90.0567|baptist|Dr Martin Luther King Jr Dr|Charleston|MS|38921|(662) 647-3663|http://www.newtownmb.com
+o246534230893692|Rise Again Baptist Church|34.1953|-90.5636|baptist|735 Mississippi Ave|Clarksdale|MS|38614|(662) 627-9479
+o246788575078616|Northern Mississippi Music Department|34.1985|-90.5744|pentecostal|376 Sunflower Ave|Clarksdale|MS|38614|(662) 627-1545|http://www.nmcogic.org/
+o247482150183903|Little Texas Baptist Church|34.6267|-90.3021|baptist|5942 Highway 4|Tunica|MS|38676
+o248187661241575|Lakeview Baptist Church|34.9849|-90.1338|baptist|8550 Desoto Rd|Walls|MS|38680|(662) 781-1448|http://www.lakeviewbaptist.com
+o24865490654371|St Mary Baptist Church|34.9446|-90.4619|baptist|230 S Tucker Rd|Hughes|AR|72348|(870) 339-2443
+o250656090395600|Tabernacle House of Prayer Holiness Church|34.9044|-90.0169|pentecostal|1505 Old Star Landing Rd|Nesbit|MS|38651|(662) 671-3430
+o251072870241082|Minor Memorial United Methodist Church|34.9631|-90.0996|methodist|6120 Goodman Rd|Walls|MS|38680|(662) 781-1333|http://www.minormemorial.org/
+o251216200513825|Midwest Church of Christ|34.6850|-90.0634|churchofchrist|4512 Arkabutla Rd|Coldwater|MS|38618|(662) 562-6473|http://www.church-of-christ.org
+o252009699105016|Lane Chapel|34.6890|-90.3847||6128 Fox Island Rd|Tunica|MS|38676|(662) 363-2890
+o253473342922012|Macedonia Concord Community Center|34.3389|-90.0525||8302 Curtis Rd|Batesville|MS|38606|(662) 563-5253
+o254122031906164|Mt. Zion MB Baptist Church|34.0435|-90.0749|baptist|4644 Highway 35 N|Charleston|MS|38921|(662) 647-0723
+o256343214991239|Featherstone Chapel AME|34.6188|-90.0655|methodist|hgwy #4|Senatobia|MS|38668
+o256417360875349|Pastor of Mt.Zion Church of Deliverance|34.5214|-90.5910|pentecostal|631Supt. Alex Smith Ave.|Helena|AR||(870) 253-2004
+o259931655474755|St Andrew's Episcopal Church|34.7721|-90.7609|episcopal|49 S Carolina St|Marianna|AR|72360|(870) 295-2534|http://episcopalarkansas.org/congregation/st-andrews-marianna/
+o263648495086690|Zion Hill MB Church|34.7714|-90.0238|baptist|6030 Robertson Gin Rd|Hernando|MS|38632|(662) 429-2965|http://www.zionhillmbchernando.org/
+o264130067639680|New Prospect Missionary Baptist Church|34.3667|-90.6376|baptist|500 Andrew Thompson|Friars Point|MS|38631
+o2642403745461|Pleasant Valley Baptist Church|34.1954|-90.5821|baptist|1051 Walnut St|Clarksdale|MS|38614|(662) 624-2061|http://www.pleasantvalleybaptist.com
+o2642439546677|Eudora United Methodist Church|34.8300|-90.1312|methodist|2060 Baldwin Rd S|Hernando|MS|38632|(901) 490-3718
+o266883831699565|Upper Room Pentecostal Church|34.5549|-90.6915|pentecostal|1736 US 49|West Helena|AR|72390||https://www.youtube.com/@UpperRoomPentCOGIC
+o267866304292664|Lifespring Church|34.9923|-90.0095||1090 Main St B|Southaven|MS|38671|(662) 863-9722|http://lifespringsouthaven.com/
+o26844468062101|Victory Temple COGIC|34.9992|-90.7949|pentecostal|1009 Whitaker St|Forrest City|AR|72335|(870) 630-1401|http://www.victorytemplecogic.org/
+o268565243701888|Vintage Church|34.9515|-90.0403||2761 Valleybrook Rd|Horn Lake|MS|38637|(901) 489-5046|http://www.vintagedesoto.com/
+o269986095924404|Living Word Ministry|34.9040|-90.1139||6995 Star Landing Rd|Lake Cormorant|MS|38641|(662) 404-6454|http://childcarecenter.us/provider_detail/living_word_ministry_lake_cormrant_ms
+o270767049475216|Faith In Action Ministry|34.9655|-90.0590||125 Van Voris St|Batesville|MS|38606|(662) 934-4805|http://www.fiaministrieslive.org
+o271257437627664|Pleasant Hill Youth Choir|34.8169|-90.0104||1190 W Oak Grove Rd|Hernando|MS|38632|(662) 429-8777|https://www.pleasanthillmbchurch.org
+o271616325683099|Friendship M. B Church|34.3604|-90.6364||1600 Alice St|Friars Point|MS|38631||https://netministries.org/see/churches.exe/ch27447
+o271643151153101|Breath of Life Christian Center - Forrest City, AR|34.9942|-90.7700||1550 Linden Rd|Forrest City|AR|72335|(901) 373-7219|http://www.bolcc.org/
+o272169054043964|Greater Power House Cogic|34.5439|-90.6401|pentecostal|501 W Plaza St|West Helena|AR|72390|(870) 572-9448|http://www.powerhousecogic.com/download/congregation.pdf
+o272282599405219|The Community Church|34.9038|-90.0350|nondenom|2475 Star Landing Rd|Nesbit|MS|38651|(662) 469-4138|http://thecommunitychurch.site/
+o272624628211574|Growing Faith Missionary Baptist Church|34.7309|-90.9446|baptist|5511 Lee 119 Rd|Marianna|AR|72360|(501) 607-4104
+o274054722722361|Rollins United Methodist Church|34.0294|-90.4626|methodist|500 Second St.|Tutwiler|MS|38963||https://giv.li/59j608
+o274146187501563|Mount Zion M. B. Church of Lambert|34.1972|-90.2839||721 Riverside Ave|Lambert|MS|38643|(662) 326-9423|https://www.bizapedia.com/ms/mount-zion-mb-church-of-lambert.html
+o274240853099476|Mount Calvary Missionary Baptist Church|34.7699|-90.7675|baptist|296 Moton St|Marianna|AR|72360|(870) 295-4522|http://www.elmindia.org
+o276063005685838|Holly Grove Mbc|34.5059|-90.1988|baptist|601 Jones St|Crenshaw|MS|38621|(662) 382-7222
+o276519329568828|Church of Christ|34.9750|-90.9014|churchofchrist|516 N Main St|Palestine|AR|72372|(870) 581-2966|http://www.churches-of-christ.net/usa/ar_n_r.html
+o276920228719158|Kingdom Connections Church|34.7720|-90.7575||55 S Poplar St|Marianna|AR|72360|(870) 298-2701|http://www.kcchurchonline.org/
+o278400146512786|Antioch Baptist Church|34.9525|-90.1523|baptist|6461 MS-161|Walls|MS|38680|(662) 781-0075|http://www.antiochwalls.com/
+o279482520542171|Haynes Baptist Church|34.8907|-90.7929|baptist|101 Main St|Haynes|AR|72341|(870) 633-4992
+o279516523411854|New Haven Missionary Baptist Church|34.5504|-90.6639|baptist|404 West St|West Helena|AR|72390|(870) 572-6314
+o29422780301835|Channel Hill M.B. Church|34.9334|-90.1171|baptist|7170 Church Rd|Walls|MS|38680|(662) 781-2483|http://www.churchfinder.com/churches/ms/walls/channel-hill-baptist-church
+o30309437162300|Mt Olive MB Church - Batesville, MS|34.3399|-90.1059||5419 Curtis Rd|Batesville|MS|38606
+o30503522180670|St. John MB Church Of Charleston, MS|34.0100|-90.0595||331 N Church St|Charleston|MS|38921|(662) 647-3812|http://charlestoncathedral.com
+o30613691469553|Kelly Chapel Church of God|34.7838|-90.3232|pentecostal|1010 Hambrick St|Robinsonville|MS|38664|(662) 363-2147|https://kelly-chapel-church-of-god-in-christ.hub.biz/
+o30702715269352|Tunica Church of Christ|34.6962|-90.3760|churchofchrist|1777 Highway 61 N|Tunica|MS|38676|(662) 363-2829|http://www.church-of-christ.org/
+o32535006055527|Faith Baptist Church|34.9800|-90.7434|baptist|2733 State Hwy 334|Forrest City|AR|72335|(870) 633-3127
+o33080045264910|Hinds Chapel United Methodist Church|34.9328|-90.0796|methodist|5105 Church Rd|Lake Cormorant|MS|38641|(662) 781-9357|http://www.umc.org
+o334888015105|Moro Baptist Church|34.7952|-90.9921|baptist|1383 AR-238|Moro|AR|72368|(870) 768-4483
+o34080202459625|Living Word Ministry|34.9484|-90.1018||6230 Nail Rd|Walls|MS|38680|(662) 548-5411|http://godslivingwordministry.org
+o35321551999111|The Truth Church|34.9947|-90.0058||918 Town and Country Dr|Southaven|MS|38671|(901) 308-6925|http://www.thetruthcity.org/
+o36401787170529|Beautiful Zion Missionary Baptist Church|34.5211|-90.5898|baptist|218 Pontotoc|Helena|AR|72342|(870) 995-1429|http://www.upspring.com/beautiful-zion-baptist-church-helena-ar.html
+o37341710098647|Christian Fellowship Church Clarksdale|34.1920|-90.5653||420 Birch St|Clarksdale|MS|38614|(662) 627-2747
+o37508108232934|newlife CHRISTIAN CENTER MINISTRIES|34.2042|-90.5681||601 E 2nd St|Clarksdale|MS|38614
+o38078410269770|Northwest Church of Christ|34.9947|-90.0059|churchofchrist|918 Town and Country Dr|Southaven|MS|38671|(662) 548-5556|http://www.nwestchurchofchrist.org
+o38781607143794|New Paradise MB Church|34.2532|-90.2770||320 Catchings St|Marks|MS|38646|(662) 326-7479|https://start.cortera.com/.../l3m2kvj1n/new-paradise-mb-church
+o39066810706436|Mary Bethel Missionary Baptist Church|34.3271|-90.4531|baptist||Jonestown|MS||(402) 217-0358|http://mtbethelmissionarybaptistchurch.org/
+o3987560904339|Forrest City Church of God|34.9820|-90.7829|pentecostal||Forrest City|AR||(870) 633-0566|http://forrestcitycog.org/
+o4029701928575|Mt Zion Missonary Baptist Church|34.4696|-90.9878|baptist|12688 Highway 316 S|Marvell|AR|72366|(870) 829-9048
+o40371626678750|First Assembly of God|34.9557|-90.0346|pentecostal|6550 Camelot Rd|Horn Lake|MS|38637|(662) 393-2970|http://www.ag.org
+o40773747227582|St James Church of God|34.7686|-90.7598|pentecostal|67 W Louisiana St|Marianna|AR|72360|(870) 295-9901
+o41010549118932|Union Grove Baptist Church|34.9985|-90.8053|baptist|2004 Adkins St|Forrest City|AR|72335|(870) 633-8857|https://union-grove-bapt-church.hub.biz
+o41112557211149|Cathedral of Hope Community Church|34.9758|-90.0285|nondenom|1010 Woodlawn St|Memphis|TN|38107|(901) 921-6757|http://COHCCglobal.com/
+o42028962873222|Iglesia Casa de Poder|34.9947|-90.0059||918 Town and Country Dr|Southaven|MS|38671|(662) 393-2053||||es
+o42146655915061|West Tallahatchie Church of God|34.1956|-90.5686|pentecostal|641 W Tallahatchie St|Clarksdale|MS|38614|(662) 627-6239|http://churchofgodanderson.com
+o42697734975314|Church Road Church of Christ|34.9337|-90.1144|churchofchrist|7002 Church Rd|Walls|MS|38680|(901) 500-0448
+o43653948106606|GHOPE M.B. Church|34.1971|-90.5589||707 Florida Ave|Clarksdale|MS|38614|(662) 483-1152
+o46922676306337|Faith Temple COGIC|34.1993|-90.5506|pentecostal|1930 N State St|Clarksdale|MS|38614|(662) 645-2941
+o47022465405474|Mt Tabor Baptist Church|34.5358|-90.5893|baptist|1160 Holly St|Helena|AR|72342|(870) 338-7029
+o47845153495924|Restoration Church|34.5388|-90.1950||6644 MS-3|Crenshaw|MS|38621|(573) 797-0053
+o48396194478430|Truevine Missionary Baptist Church of Mattson|34.0753|-90.6167|baptist|145 Myles Rd|Clarksdale|MS|38614|(662) 624-2150|http://www.clarksdalebaptistchurch.net
+o49662860703998|First Baptist Church|34.5366|-90.6229|baptist|522 Grand Ave|Helena|AR|72342|(870) 338-8346|http://www.abc-usa.org
+o51253104023170|Victory Temple of Deliverence|34.5244|-90.4248||1052 Ryals Rd|Dundee|MS|38626|(662) 357-0887
+o56551827024269|Bullards Chapel CME Church|34.8456|-90.1312||678 Baldwin Rd S|Lake Cormorant|MS|38641|(662) 429-5384|http://www.bullardschapelcme.com/
+o58700647752123|New Fellowship Baptist Church|34.9769|-90.0104|baptist|1175 Rasco Rd W|Southaven|MS|38671|(662) 280-0260|http://itsthebible.20m.com
+o58765237813949|Anderson St Church Of Christ|34.2527|-90.2767|churchofchrist|541 Anderson St|Marks|MS|38646|(662) 710-6595
+o59793299847934|Dominion Faith Worship Center|34.9633|-90.0577||3828 Goodman Rd W # B|Horn Lake|MS|38637|(662) 280-1415|http://www.dominionfaithchurch.org/about-us
+o59854073967956|Crenshaw Baptist Church|34.5030|-90.1903|baptist|299 E Missouri Ave|Crenshaw|MS|38621|(662) 382-5945
+o61679041840351|Macedonia|34.2032|-90.5666||210 Fairland Pl|Clarksdale|MS|38614|(662) 645-2378
+o62921395628891|Long Lake Plantation|34.4874|-90.6291||296 Phillips Rd 401|Helena|AR|72342|(870) 338-8802
+o63195286689467|Metropolitan Baptist church|34.1979|-90.5707|baptist|428 Ashton Ave|Clarksdale|MS|38614|(662) 624-9320
+o64499334537451|First Assembly of God|34.7677|-90.7529|pentecostal|149 E Dr Martin Luther King Jr Dr|Marianna|AR|72360|(870) 295-2782|http://www.firstagmarianna.org/
+o64921930117008|True Bible Way Church of Jesus Christ|34.1914|-90.5752||520 Hickory St|Clarksdale|MS|38614|(662) 627-1706
+o67773487572715|Trenton Missionary Baptist Church|34.5537|-90.9284|baptist|316 Highway 1 S|Marvell|AR|72366|(870) 228-2808
+o67774122776098|First Baptist Church|34.4596|-90.7851|baptist|180 Phillips 351 Rd|Lexa|AR|72355|(870) 572-3206
+o69383357672704|Shiloh Deliverance Ministry|34.7810|-90.7661|pentecostal|272 Er Gaines St|Marianna|AR|72360|(870) 295-5495|http://shilohdeliverancem.wixsite.com/shilohdeliverance
+o69605584610543|Tabernacle Southaven|34.9725|-90.0179||Tabernacle Southaven|Southaven|MS|38671|(662) 404-8857|http://Tabsouthaven.org/
+o69903771715428|Praise-Life Fellowship|34.9869|-90.0187||8649 Highway 51 N|Southaven|MS|38671|(662) 606-0081
+o70226038571974|First Assembly of God|34.2086|-90.5675|pentecostal|203 Church St|Clarksdale|MS|38614|(662) 624-4169|http://Clarksdaleag.org/
+o71252232390440|Power of the Spirit Ministry|34.2025|-90.5594||1227 Martin Luther King Blvd|Clarksdale|MS|38614|(662) 902-4490
+o71925678955719|King Solomon Missionary Baptist Church|34.5119|-90.6352|baptist|8365 Pc 300 Rd|Helena|AR|72342|(870) 662-9730|http://stpetermbc.com/
+o74772079554177|Hope Church|34.5417|-90.6301||276 Richmond Dr|West Helena|AR|72390|(501) 655-0359|http://hopechurchar.com/
+o75729304571333|Greater Mount Zion Church of God|34.2522|-90.2740|pentecostal|655 1st St|Marks|MS|38646|(662) 326-8010
+o76262502897235|World Mission Society Church of God|34.9849|-90.0138|pentecostal|8613 Bunker Hill Dr|Southaven|MS|38671|(662) 253-8320|http://english.watv.org/
+o77975725584432|Wall Chapel MBC|34.8464|-90.9082|baptist|4851 Highway 121 N|Moro|AR|72368|(870) 295-6158|http://wallchapelmbc.weebly.com/
+o78114298282320|Episcopal Church of the Epiphany|34.6858|-90.3807|episcopal|1061 Shady Ln|Tunica|MS|38676|(662) 363-2393|http://www.episcopalchurch.org/parish/episcopal-church-epiphany-tunica-ms
+o79957093529755|Victory United Methodist Church|34.9906|-90.7753|methodist|2007 Sycamore Dr|Forrest City|AR|72335|(870) 630-9055
+o81425867674430|New Covenant Baptist Church|34.2014|-90.5644|baptist|803 Martin Luther King Blvd|Clarksdale|MS|38614|(662) 627-1278
+o81942818111307|Empowerment Christian Ministries|34.9620|-90.0244||1941 Goodman Rd W Stuite 102 & 103|Horn Lake|MS|38637
+o83248735279135|Glover's Grove Missionary Baptist Church|34.9412|-90.1841|baptist|5530 Sanders Rd|Walls|MS|38680|(662) 403-7868
+o8364143831061|New Zion Missionary Baptist Church|34.7011|-90.3803|baptist|2138 Old Hwy 61 N|Tunica|MS|38676|(662) 357-0940
+o84002438929508|Shady Grove Missionary Baptist Church|34.1846|-90.4397|baptist|959 Shady Grove Rd|Lyon|MS|38645||https://giv.li/wdyn1q
+o8446912540986|Manifold Wisdom|34.9475|-90.0161|||Horn Lake|MS||(662) 470-4726
+o84871239041716|Rose Chapel Church of God in Christ|34.5092|-90.1960|pentecostal|William Stokes St|Crenshaw|MS|38621
+o86271496644260|Fourth Street Baptist Church|34.5735|-90.6458|baptist|1226 N 4th St|West Helena|AR|72390|(870) 572-1155|http://www.4thstcog.com
+o86328607390306|West Acres Baptist Church|34.5544|-90.6725|baptist|1241 W Highway 49|West Helena|AR|72390|(870) 572-1440
+o88296450678490|New Beginning Ministry|34.2012|-90.5675||318 Desoto Ave|Clarksdale|MS|38614|(662) 627-1076
+o88836271403310|Source of Peace Christian Church|34.9332|-90.0521||3509 Church Rd|Nesbit|MS|38651
+o8958593552891|Third Day Morning Fellowship Church|34.9868|-90.0063||915 Brandywine Dr|Southaven|MS|38671|(662) 393-8741|http://thirdday.com
+o90145441176521|Iglesia De Cristo Cambio De Vida. Ebenezer|34.9799|-90.0154||8096 US-51|Southaven|MS|38671|(901) 900-0679||||es
+o90229657928447|Marks First United Pentecostal Church|34.2483|-90.2606|pentecostal|101 Academy Dr|Marks|MS|38646|(901) 674-6955
+o90773804048204|Wofford Chapel M.B. Church|34.5318|-90.6508||104 Renee St|West Helena|AR|72390|(870) 572-2995
+o90930666059630|Riverside Baptist Church|34.2178|-90.5723|baptist|135 E Lee Dr|Clarksdale|MS|38614|(662) 624-5820|https://tithely.app.link/riverside-baptist-church
+o93300819112124|Crowder Assembly of God|34.1703|-90.1376|pentecostal|251 6th St W|Crowder|MS|38622|(662) 561-5363|http://www.ag.org
+o94134910405767|Calvary Baptist Church|34.9348|-90.0152|baptist|5145 Highway 51 N|Horn Lake|MS|38637|(662) 393-3239|http://www.gocalvary.org/
+o95505080407195|Power of Faith|34.9631|-90.0323||2400 Goodman Rd W|Horn Lake|MS|38637|(901) 864-1496
+o96279502079586|West Antioch#2 M.B. Church|34.6853|-90.0428||3330 Arkabutla Rd|Coldwater|MS|38618|(662) 562-9950|http://www.westantioch2.org/
+o98661446235296|Faith Church At Charleston Ms|34.0027|-90.0288||6372 MS Highway 32 E|Charleston|MS|38921
+o99550843629915|Calvary Baptist Church|34.5539|-90.7190|baptist|97 Phillips 302|West Helena|AR|72390|(870) 572-5010
 w1017422083|Saint Elizabeth Catholic Church|34.2094|-90.5713|catholic|130 Florence Avenue|Clarksdale|MS|38614|(662) 624-4301|https://stelizabethclarksdale.org/
-w1020156433|Good Shepherd Catholic Church|34.8253|-90.2752|catholic|1329 Casino Center Drive Extended|Robinsonville|MS|38664|(662) 357-0250
+w1020156433|Good Shepherd Catholic Church|34.8253|-90.2752|catholic|1329 Casino Center Drive Extended|Robinsonville|MS|38664|(662) 357-0250|https://ctkshaven.com
 w1028759344|Saint Mary of the Lake Catholic Church|34.9471|-90.3286|catholic|626 Horseshoe Circle|Horseshoe Lake|AR|72348|(870) 338-6990
-w1029114275|Saint Andrew Catholic Church|34.7727|-90.7596|catholic|54 West Tennessee Street|Marianna|AR|72360|(870) 338-6990
+w1029114275|Saint Andrew Catholic Church|34.7727|-90.7596|catholic|54 West Tennessee Street|Marianna|AR|72360|(870) 338-6990|http://saint-andrews-catholic-church-marianna-usa.placestars.com
 w1065577856|Union Chapel|34.0157|-90.5226|||Tutwiler|MS
 w1065577858|Antioch Church|34.0529|-90.5119|||Tutwiler|MS
 w1065577861|Hebrew Church|34.0793|-90.4965|||Tutwiler|MS
 w1065577863|Mount Eagle Church|34.0702|-90.4602|||Tutwiler|MS
 w1065577865|Holly Grove Church|34.1029|-90.4640|||Clarksdale|MS
 w1065577871|Palestine Church|34.0382|-90.3979|||Tutwiler|MS
-w1077146558|Elaine United Methodist Church|34.3073|-90.8539|methodist|202 Kelly Avenue|Elaine|AR|72315
+w1077146558|Elaine United Methodist Church|34.3073|-90.8539|methodist|202 Kelly Avenue|Elaine|AR|72315|(870) 827-6531
 w1088235032|Pleasant Ridge Church|34.6672|-90.3251|||Tunica|MS
 w1088428018|Moon Chapel|34.6406|-90.3695|||Tunica|MS
-w1088428024|New Hope Church|34.6414|-90.3581|||Tunica|MS
+w1088428024|New Hope Church|34.6414|-90.3581||1030 White Oak Rd|Tunica|MS|38676|(662) 363-4038
 w1088825275|McNeil Church|34.5031|-90.2893|||Crenshaw|MS
 w1088975003|Oak Grove Church|34.4426|-90.3078|||Falcon|MS
-w1089604049|Berea Church|34.5121|-90.3660|||Lula|MS
+w1089604049|Berea Church|34.5121|-90.3660|baptist|1000 Berea Rd|Lula|MS|38626
 w1089605083|Rising Sun Church|34.5173|-90.3935|||Lula|MS
 w1090001723|Friendship Church|34.5393|-90.4798|||Helena-West Helena|MS
 w1098504164|New Morning Star Church|34.6985|-90.4431|||Tunica|MS
@@ -560,19 +824,19 @@ w1110467365|Oak Grove Church|34.6958|-90.3056|||Tunica|MS
 w1111940378|Mount Zion Church|34.5922|-90.4280|||Tunica|MS
 w1112195670|Phillips Church|34.5570|-90.3043|||Crenshaw|MS
 w1123541253|Belmont Church|34.7139|-90.2646|||Tunica|MS
-w1128461913|Mount Moriah Baptist Church|34.7972|-90.9081|baptist||Moro|AR
+w1128461913|Mount Moriah Baptist Church|34.7972|-90.9081|baptist|1486 AR-121|Moro|AR|72368
 w1147832724|Peters Rock Church|34.5582|-90.3919|||Helena-West Helena|MS
 w1167702199|Hopewell Church|34.5196|-90.1214|||Crenshaw|MS
-w1167702200|Askew Grove Church|34.5183|-90.1216|||Crenshaw|MS
+w1167702200|Askew Grove Church|34.5183|-90.1216|baptist|521 Longtown Rd|Crenshaw|MS|38665
 w1168424763|Robinson Chapel|34.3616|-90.4943|||Coahoma|MS
-w1168425871|Helena-West Helena 2nd Baptist Church|34.5402|-90.6494|baptist||Helena-West Helena|AR
+w1168425871|Helena-West Helena 2nd Baptist Church|34.5402|-90.6494|baptist|167 W Park Ave|Helena-West Helena|AR|72390|(870) 572-9647|http://SecondBaptist.com/
 w1168427185|Saint Pauls Church|34.5406|-90.7202|||Helena-West Helena|AR
-w1168427797|Jackson Chapel|34.5830|-90.6979|||Lexa|AR
+w1168427797|Jackson Chapel|34.5830|-90.6979|pentecostal|1937 Phillips 241 Rd|Lexa|AR|72355|(870) 572-1900
 w1168429016|Saint Johns Church|34.6140|-90.7854|||Lexa|AR
 w1168429279|Friendship Church|34.6298|-90.8176|||Rondo|AR
 w1174492432|Precious Chapel|34.1439|-90.9835||||AR
 w1184272598|Thompson Chapel|34.4803|-90.5429|||Helena-West Helena|MS
-w1202359960|New Bethel Missionary Baptist Church|34.7639|-90.7584|baptist|346 South Poplar Street|Marianna|AR|72360
+w1202359960|New Bethel Missionary Baptist Church|34.7639|-90.7584|baptist|346 South Poplar Street|Marianna|AR|72360|(870) 298-2304|https://nbmbchurchministry.wixsite.com/worshiptogether
 w1220096123|Sweet Home Church|34.9266|-90.3818|||Horseshoe Lake|AR
 w1280575071|Mount Gilean Church|34.5407|-90.7669|||Lexa|AR
 w1281073518|Calvary Church|34.5070|-90.7748|||Helena-West Helena|AR
@@ -580,24 +844,24 @@ w1302657222|Lake View Church|34.4152|-90.8031|||Lake View|AR
 w1303803464|Spring Grove Missonary Baptist Church|34.8866|-90.7928|baptist|8003 Highway 1|Haynes|AR|72341|(870) 633-0209|https://springgrove400.wixsite.com/mysite
 w1303831352|Mount Olive Church|34.9132|-90.7742|||Haynes|AR
 w1307629471|The Wellspring Church|34.9482|-90.0286||2294 Nail Road|Horn Lake|MS|38671
-w1315962876|Tocowa Church|34.2240|-90.0596|||Crowder|MS
+w1315962876|Tocowa Church|34.2240|-90.0596|baptist|956 Tocowa Rd|Crowder|MS|38620
 w1316821386|Scotts Chapel|34.6551|-90.3805|||Tunica|MS
 w1328516423|Locust Grove Church|34.9540|-90.5658|||Hughes|AR
 w1334579171|Mount Zion Church|34.7154|-90.8165|||Rondo|AR
-w1338081796|St. John's Episcopal Church|34.5289|-90.5889|episcopal|625 Pecan Street|Helena|AR|72342
-w1338081798|First United Methodist Church|34.5283|-90.5888|methodist|502 Porter Street|Helena|AR|72342
-w1429074970|New Light Baptist Church|34.5222|-90.5903|baptist||Helena-West Helena|AR
-w1430090733|Morning Star Church|34.5055|-90.6007|||Helena-West Helena|AR
-w1435515664|First Baptist Church|34.5287|-90.5904|baptist|600 Franklin Street|Helena|AR|72342
+w1338081796|St. John's Episcopal Church|34.5289|-90.5889|episcopal|625 Pecan Street|Helena|AR|72342|(870) 338-8115|http://www.stjohnshelena.org/
+w1338081798|First United Methodist Church|34.5283|-90.5888|methodist|502 Porter Street|Helena|AR|72342|(870) 338-7418|http://www.umc.org/
+w1429074970|New Light Baptist Church|34.5222|-90.5903|baptist|522 Arkansas St|Helena-West Helena|AR|72342|(870) 338-8677|http://www.cameophotobooth.com
+w1430090733|Morning Star Church|34.5055|-90.6007|baptist|865 Biscoe St|Helena-West Helena|AR|72342|(870) 338-6727
+w1435515664|First Baptist Church|34.5287|-90.5904|baptist|600 Franklin Street|Helena|AR|72342|(870) 338-6764|http://www.firstb.org
 w1435515687|Carter Chapel|34.5265|-90.5916|methodist|515 Columbia Street|Helena|AR|72342
 w1436244518|New Zion Missionary Baptist Church|34.5437|-90.6507|baptist|229 Ladino Street|Helena-West Helena|AR|72390
 w1442748543|Paradise Church|34.6854|-90.8058|||Rondo|AR
-w1450106804|Silver Cloud Church|34.5088|-90.5984|||Helena-West Helena|AR
-w1450106842|Calvary Baptist Church|34.5401|-90.5896|baptist||Helena-West Helena|AR
+w1450106804|Silver Cloud Church|34.5088|-90.5984|baptist|206 Riverview St|Helena-West Helena|AR|72342|(870) 338-6822
+w1450106842|Calvary Baptist Church|34.5401|-90.5896|baptist|1517 Holly St|Helena-West Helena|AR|72342|(870) 338-9095
 w1450920071|Morning Star Church|34.3235|-90.8445|||Lake View|AR
 w1460802480|Ashbury Baptist Church|34.5546|-90.9140|baptist||Marvell|AR
 w1460802481|1st Presbyterian Church|34.5542|-90.9141|presbyterian||Marvell|AR
-w1460802488|Fountain Head Baptist Church|34.5527|-90.9108|baptist||Marvell|AR
+w1460802488|Fountain Head Baptist Church|34.5527|-90.9108|baptist|504 Willis Dr|Marvell|AR|72366|(870) 829-3292|https://www.chamberofcommerce.com/marvell-ar/8144663-fountain-head...
 w1460802505|1st Christian Church|34.5565|-90.9108|||Marvell|AR
 w1460802514|Calvary Missionary Baptist Church|34.5567|-90.9081|baptist||Marvell|AR
 w1460802516|Church of Christ|34.5586|-90.9084|churchofchrist||Marvell|AR
@@ -607,39 +871,39 @@ w1460802545|Apostolic Life Center Church|34.5602|-90.9233|pentecostal||Marvell|A
 w1460816953|St. Luke Church of God in Christ|34.3132|-90.8571|pentecostal||Lake View|AR
 w1460816959|Elaine Chruch of God|34.3094|-90.8579|||Lake View|AR
 w1460816961|Kingdon Builders Ministry|34.3088|-90.8567|||Lake View|AR
-w1485537961|First United Methodist Church|34.0068|-90.0561|methodist||Charleston|MS
+w1485537961|First United Methodist Church|34.0068|-90.0561|methodist|100 E Main St|Charleston|MS|38921|(662) 647-8736|http://www.umc.org
 w1486227165|Spring Lake Church|34.6701|-90.9634|||Aubrey|AR
 w1495132345|Grace Baptist Church|34.2147|-90.5753|baptist|505 Friars Point Road|Clarksdale|MS|38614
-w1499513094|Commerce Boulevard Christian Church|34.8165|-90.3840||2906 Casino Strip Resort Boulevard|Robinsonville|MS|38664
+w1499513094|Commerce Boulevard Christian Church|34.8165|-90.3840|baptist|2906 Casino Strip Resort Boulevard|Robinsonville|MS|38664|(662) 363-5883|http://commerceblvd.org/
 w1503193937|Macedonia Church|34.4467|-90.8033|||Lake View|AR
-w1529188734|Clarksdale Baptist Church|34.2049|-90.5717|baptist||Clarksdale|MS
-w1529188750|Saint Georges Episcopal Church|34.2047|-90.5713|episcopal||Clarksdale|MS
+w1529188734|Clarksdale Baptist Church|34.2049|-90.5717|baptist|401 1st St|Clarksdale|MS|38614|(662) 624-2538|http://clarksdalebaptistchurch.net/
+w1529188750|Saint Georges Episcopal Church|34.2047|-90.5713|episcopal|106 Sharkey Ave|Clarksdale|MS|38614|(662) 627-7875|http://www.stgeorgesclarksdale.com/
 w1536039777|Southland Church of Christ|34.5980|-90.6905|churchofchrist||Lexa|AR
-w1548207287|New Pleasent Hill Church|34.7135|-90.1505|||Hernando|MS
-w1548207290|Church of Christ|34.7112|-90.1679|churchofchrist|4771 Bluff Road|Coldwatr|MS
+w1548207287|New Pleasent Hill Church|34.7135|-90.1505|baptist|1327 Bend Rd|Hernando|MS|38618|(662) 562-0580
+w1548207290|Church of Christ|34.7112|-90.1679|churchofchrist|4771 Bluff Road|Coldwatr|MS|38618|(662) 562-8937|http://www.bluffrdcoc.org/
 w1549873075|Paradise Church|34.6050|-90.0036|||Senatobia|MS
 w1551120841|First Christian Church|34.2087|-90.5681|disciples||Clarksdale|MS
 w1556401994|Morning Star Church|34.6941|-90.6674|||Helena-West Helena|AR
-w1572078867|Lula Baptist Church|34.4525|-90.4768|baptist||Lula|MS
+w1572078867|Lula Baptist Church|34.4525|-90.4768|baptist|1088 Kennebrew Rd|Lula|MS|39209|(601) 213-7099|http://www.faithstreet.com/church/lula-baptist-church-jackson-ms
 w1572078874|Lula United Methodist Church|34.4528|-90.4751|methodist||Lula|MS
 w1593016882|Long Lake Church|34.4917|-90.6321|||Helena-West Helena|AR
-w1593526436|Greater First Baptist Church|34.5447|-90.6517|baptist||Helena-West Helena|AR
-w1593526451|Pettis Memorial Church|34.5445|-90.6537|||Helena-West Helena|AR
+w1593526436|Greater First Baptist Church|34.5447|-90.6517|baptist|125 N Coanza|Helena-West Helena|AR|72390|(870) 572-6036|http://www.yellowpages.com/west-helena-ar/first-baptist-church
+w1593526451|Pettis Memorial Church|34.5445|-90.6537||121 S Coanza|Helena-West Helena|AR|72390|(870) 572-5046|http://netministries.org/see/churches.exe/ch06926
 w1596285450|Shiloh Baptist Church|34.2323|-90.0202|baptist||Pope|MS
-w473929951|First Baptist Church|34.5571|-90.9123|baptist||Marvell|AR
+w473929951|First Baptist Church|34.5571|-90.9123|baptist|707 Carruth Ave|Marvell|AR|72366|(870) 829-2961|https://fbcmarvell.wordpress.com/about
 w486541443|Pleasant Plain Church|34.9353|-90.5790|||Hughes|AR
 w486541444|Saint Johns Missionary Baptist Church|34.8613|-90.5961|baptist||Hughes|AR
-w505427967|Becks Spur Baptist Church|34.9866|-90.8524|baptist||Forrest City|AR
+w505427967|Becks Spur Baptist Church|34.9866|-90.8524|baptist|180 SFC 219|Forrest City|AR|72335|(870) 581-2477
 w505436248|Macedonia Church|34.9979|-90.7325|||Madison|AR
-w686395499|Immaculate Conception Catholic Church|34.2015|-90.5535|catholic|510 Ritchie Avenue|Clarksdale|MS|38614|(662) 624-4029
-w686395500|Saint James Temple Church of God in Christ|34.1982|-90.5735|pentecostal||Clarksdale|MS
+w686395499|Immaculate Conception Catholic Church|34.2015|-90.5535|catholic|510 Ritchie Avenue|Clarksdale|MS|38614|(662) 624-4029|http://www.immaculateconception-parish.org
+w686395500|Saint James Temple Church of God in Christ|34.1982|-90.5735|pentecostal|105 Martin Luther King Blvd|Clarksdale|MS|38614|(662) 624-4811|http://www.churchofgod.cc
 w686395501|First Baptist M.B. Church|34.1983|-90.5731|baptist||Clarksdale|MS
-w686395502|Friendship African Methodist Episcopal Church|34.1980|-90.5722|methodist||Clarksdale|MS
-w686395503|Haven United Methodist Church|34.1984|-90.5716|methodist||Clarksdale|MS
-w697324462|First United Methodist Church|34.2037|-90.5705|methodist||Clarksdale|MS
-w700867081|Pilgrim Church|34.6873|-90.7680|||Rondo|AR
+w686395502|Friendship African Methodist Episcopal Church|34.1980|-90.5722|methodist|120 Dr M.L.K. Jr. Blvd|Clarksdale|MS|38614|(662) 624-2245|https://linktr.ee/FAMEClarksdale
+w686395503|Haven United Methodist Church|34.1984|-90.5716|methodist|404 Yazoo Ave|Clarksdale|MS|38614|(662) 624-5181|http://www.umc.org/
+w697324462|First United Methodist Church|34.2037|-90.5705|methodist|405 E 2nd St|Clarksdale|MS|38614|(662) 624-8596|https://www.clarksdalemethodistchurch.com/
+w700867081|Pilgrim Church|34.6873|-90.7680|baptist|6220 AR-1|Rondo|AR|72360|(870) 295-2417
 w714273825|Union Hill Church|34.9141|-90.9239|||Palestine|AR
-w718053197|Christ the King Catholic Church|34.9318|-90.0031|catholic|785 Church Road West|Southaven|MS|38671|(662) 342-1073
-w721049512|Centennial Baptist Church|34.5257|-90.5909|baptist||Helena-West Helena|AR
+w718053197|Christ the King Catholic Church|34.9318|-90.0031|catholic|785 Church Road West|Southaven|MS|38671|(662) 342-1073|https://ctkshaven.com/
+w721049512|Centennial Baptist Church|34.5257|-90.5909|baptist|618 York St|Helena-West Helena|AR|72342|(501) 742-3836
 w869336197|Oak Grove Baptist Church|34.8169|-90.0681|baptist||Hernando|MS
-w998336101|Saint Mary Catholic Church|34.5229|-90.5920|catholic|123 Columbia Street|Helena|AR|72342|(870) 338-6990
+w998336101|Saint Mary Catholic Church|34.5229|-90.5920|catholic|123 Columbia Street|Helena|AR|72342|(870) 338-6990|http://www.catholic-church.org

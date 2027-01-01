@@ -1,176 +1,429 @@
-n13109331982|King of Kings|41.6356|-70.9254|||New Bedford|MA
-n14174532849|West Dennis Community Church|41.6646|-70.1706|nondenom|288 Main Street|West Dennis|MA|02670
-n14210627813|Congregational Church of South Dennis|41.6761|-70.1562|ucc|234 Main Street|South Dennis|MA|02660
-n14270870395|West Falmouth United Methodist Church|41.6048|-70.6350|methodist||West Falmouth|MA
+n13109331982|King of Kings|41.6356|-70.9254||71 William St|New Bedford|MA|02740|(508) 991-7600
+n14174532849|West Dennis Community Church|41.6646|-70.1706|nondenom|288 Main Street|West Dennis|MA|02670|(508) 398-6420|http://westdennisucc.org/
+n14210627813|Congregational Church of South Dennis|41.6761|-70.1562|ucc|234 Main Street|South Dennis|MA|02660|(508) 394-5992
+n14270870395|West Falmouth United Methodist Church|41.6048|-70.6350|methodist|636 W Falmouth Hwy|West Falmouth|MA|02574|(508) 548-0011|http://www.umc.org/
 n14376000385|Christian Congregation in the United States|41.9494|-70.7123|||Plymouth|MA
-n358259607|Smith Neck Friends Meeting Church|41.5618|-70.9559|quaker||South Dartmouth|MA
+n358259607|Smith Neck Friends Meeting Church|41.5618|-70.9559|quaker|594 Smith Neck Rd|South Dartmouth|MA|02748|(508) 997-8372|https://snfm.org
 n358259609|Apponagansett Church|41.5848|-70.9920|||New Bedford|MA
-n358259612|Saint James Church|41.6234|-70.9250|||New Bedford|MA
+n358259612|Saint James Church|41.6234|-70.9250|catholic|233 County St|New Bedford|MA|02740|(508) 992-9408|http://guadalupenewbedford.com/
 n358259613|Sacred Heart Church|41.6470|-70.9336|catholic||New Bedford|MA
 n358259615|Calvary Church|41.6894|-70.9399|||Acushnet|MA
 n358259616|Saint Theresas Church|41.6929|-70.9323|||Acushnet|MA
 n358259618|Perry Hill Church|41.7095|-70.8845|||Acushnet|MA
-n358259620|Clifford Chapel|41.7187|-70.9359|||Acushnet|MA
+n358259620|Clifford Chapel|41.7187|-70.9359||3670 Acushnet Ave|Acushnet|MA|02745|(508) 998-7793
 n358259627|Mullein Hill Chapel|41.8170|-70.9728|||Lakeville|MA
 n358263210|East End Meetinghouse Church|41.6057|-70.5684|||East Falmouth|MA
-n358263229|West Parrish Church|41.6982|-70.3839|||West Barnstable|MA
+n358263229|West Parrish Church|41.6982|-70.3839|ucc|2049 Meetinghouse Way|West Barnstable|MA|02668|(508) 362-4445|http://westparish.org/
 n358263266|Grace Memorial Chapel|41.5536|-70.5514|||East Falmouth|MA
 n358263275|Saint Anthonys Church|41.5781|-70.5671|catholic|167 East Falmouth Highway|East Falmouth|MA|02536|(508) 548-0108|https://stanthonyscapecod.org/
-n358263276|Faunce Church|41.8482|-70.6023|||Plymouth|MA
+n358263276|Faunce Church|41.8482|-70.6023||158 Halfway Pond Rd|Plymouth|MA|02360|(508) 927-2634|http://www.fauncechurch.org
 n358263343|Lamberts Cove Church|41.4375|-70.6678|||Tisbury|MA
 n358263447|East Rochester Church|41.7848|-70.7773|||Wareham|MA
 n358264019|The Chapel of Saint James the Fisherman|41.9278|-70.0154|episcopal|Route 6|Wellfleet|MA|02667|(508) 349-2188|https://www.stjameschapelwellfleet.org/
 n358264058|Saint Judes Chapel|41.6446|-70.4439|||Mashpee|MA
 n358264061|New Boston Chapel|41.6520|-70.8620|||New Bedford|MA
-n358265511|First Congregational Church|41.9391|-70.0283|ucc||Wellfleet|MA
-n358265541|Cataumet Methodist Church|41.6768|-70.6042|methodist||Pocasset|MA
-n358269221|Saint Rose of Lima Church|41.7446|-70.8482|||Rochester|MA
-n358279584|First Baptist Church|41.2815|-70.0972|baptist||Nantucket|MA
+n358265511|First Congregational Church|41.9391|-70.0283|ucc|200 Main St|Wellfleet|MA|02667|(508) 349-6877|http://www.wellfleetchurch.org/
+n358265541|Cataumet Methodist Church|41.6768|-70.6042|methodist|1091 County Rd|Pocasset|MA|02534|(508) 563-3555|http://bournecataumetparish.org/
+n358269221|Saint Rose of Lima Church|41.7446|-70.8482|catholic|282 Vaughan Hill Rd|Rochester|MA|02770|(508) 947-0444|http://www.cranberrycatholic.org/P4/home
+n358279584|First Baptist Church|41.2815|-70.0972|baptist||Nantucket|MA||(508) 228-4930|https://www.summerstreetchurch.org/contact
 n358279586|First Church of Christ Scientist|41.2815|-70.1100|||Nantucket|MA
 n358279590|Friends Meeting House|41.2818|-70.0956|quaker||Nantucket|MA
 n358279613|Nantucket Worship Center|41.2690|-70.0936|||Nantucket|MA
-n358279650|Chilmark Community Church|41.3448|-70.7448|nondenom||Chilmark|MA
+n358279650|Chilmark Community Church|41.3448|-70.7448|nondenom|9 Menemsha Rd|Chilmark|MA|02535|(508) 645-3100|http://www.chilmarkchurch.org/
 n358279665|Island Christian Church|41.4376|-70.6678|||Tisbury|MA
-n358279685|Our Lady Star of the Sea Roman Catholic Church|41.4534|-70.5584|catholic||Oak Bluffs|MA
+n358279685|Our Lady Star of the Sea Roman Catholic Church|41.4534|-70.5584|catholic|22 Massasoit Ave|Oak Bluffs|MA|02557|(508) 693-0342|http://goodshepherdmv.com
 n358279689|Sacred Heart Church|41.4529|-70.5614|catholic||Oak Bluffs|MA
-n358279690|Saint Andrew's Episcopal Church|41.3908|-70.5137|episcopal||Edgartown|MA
-n358279699|Trinity Episcopal Church|41.4573|-70.5567|episcopal||Oak Bluffs|MA
-n358279701|Trinity Park Methodist Church|41.4560|-70.5600|methodist||Oak Bluffs|MA
-n358279712|Advent Lutheran Church|41.8825|-70.9062|lutheran||Middleborough|MA
-n358279723|Bethel African Methodist Episcopal Zion Church|41.9570|-70.6681|methodist||Plymouth|MA
-n358279761|Central Congregational Church|41.8915|-70.9098|ucc||Middleborough|MA
+n358279690|Saint Andrew's Episcopal Church|41.3908|-70.5137|episcopal|34 N Summer St|Edgartown|MA|02539|(508) 627-5330|http://www.standrewsmv.org/
+n358279699|Trinity Episcopal Church|41.4573|-70.5567|episcopal|PO Box 2147|Oak Bluffs|MA|02557|(508) 693-3780
+n358279701|Trinity Park Methodist Church|41.4560|-70.5600|methodist|40 Trinity Park|Oak Bluffs|MA|02557|(508) 693-4424|http://www.umc-mv.org/
+n358279712|Advent Lutheran Church|41.8825|-70.9062|lutheran|62 E Grove St|Middleborough|MA|02346|(508) 947-8819|http://www.luther95.org
+n358279723|Bethel African Methodist Episcopal Zion Church|41.9570|-70.6681|methodist|6 Sever St|Plymouth|MA|02360|(508) 746-4239|https://tithe.ly/give
+n358279761|Central Congregational Church|41.8915|-70.9098|ucc|2 Webster St|Middleborough|MA|02346|(508) 947-1256|http://linktr.ee/centralcongo
 n358279784|Christ Episcopal Church|41.9657|-70.6767|episcopal||Plymouth|MA
 n358279786|Christ Evangelical Church|41.8468|-70.8606|||Rock Village|MA
-n358279790|Church in the Pines|41.7982|-70.7661|||Wareham|MA
-n358279791|Church of Christ|41.9984|-70.7470|churchofchrist||Kingston|MA
-n358279797|Church of the Good Shepherd|41.7566|-70.7163|episcopal||Wareham|MA|||https://goodshepherdwareham.org/
-n358279799|Church of the Nazarene|41.7620|-70.6792|nazarene||Wareham|MA
+n358279790|Church in the Pines|41.7982|-70.7661||17 Carver Rd|Wareham|MA|02576|(508) 295-3021|http://www.churchinthepines.org
+n358279791|Church of Christ|41.9984|-70.7470|churchofchrist|50 Pembroke St|Kingston|MA|02364|(781) 582-9319|http://churchofchristkingston.org/
+n358279797|Church of the Good Shepherd|41.7566|-70.7163|episcopal|74 High St|Wareham|MA|02571|(508) 295-2840|https://goodshepherdwareham.org/
+n358279799|Church of the Nazarene|41.7620|-70.6792|nazarene|6 Rogers Ave|Wareham|MA|02571|(508) 295-9268|http://www.enazarene.org
 n358279836|Faith Baptist Church|41.8201|-70.7367|baptist||Wareham|MA
-n358279838|Faith Baptist Church of Plymouth|41.9204|-70.7881|baptist||Carver|MA
+n358279838|Faith Baptist Church of Plymouth|41.9204|-70.7881|baptist|190 Center St|Carver|MA|02330|(508) 866-5919|http://www.faithbaptistcarver.com/
 n358279844|Feed My Lambs Fellowship Church|41.7512|-70.7395|||Wareham|MA
-n358279845|First Baptist Church of Plymouth|41.9490|-70.6767|baptist||Plymouth|MA
-n358279867|First Congregational Church|41.9087|-70.8848|ucc||Middleborough|MA
-n358279873|First Congregational Church|41.7026|-70.7628|ucc||Marion|MA
-n358279886|First Congregational Church|41.7651|-70.7248|ucc||Wareham|MA
+n358279845|First Baptist Church of Plymouth|41.9490|-70.6767|baptist|41 Westerly Rd|Plymouth|MA|02360|(508) 746-3555|http://www.fbcplymouth.com/
+n358279867|First Congregational Church|41.9087|-70.8848|ucc|6 Plympton St|Middleborough|MA|02346|(508) 947-1881|http://fccmiddleboro.org
+n358279873|First Congregational Church|41.7026|-70.7628|ucc|28 Main St|Marion|MA|02738|(508) 748-1053|http://www.marionfirstchurch.org
+n358279886|First Congregational Church|41.7651|-70.7248|ucc|11 Gibbs Ave|Wareham|MA|02571|(508) 295-1630|http://www.fccwareham.org/
 n358279977|Hebron Tabernacle Church|41.7595|-70.7028|||Wareham|MA
 n358280010|Kingston Baptist Church|41.9934|-70.7311|baptist||Kingston|MA
-n358280018|Lakeville United Church|41.8454|-70.9495|||Lakeville|MA
+n358280018|Lakeville United Church|41.8454|-70.9495|ucc|1 Precinct St|Lakeville|MA|02347|(508) 947-4979|http://www.lakevilleucc.net/
 n358280043|Marion United Methodist Church|41.7276|-70.7773|methodist||Marion|MA
-n358280055|Mayflower Congregational Church|41.9934|-70.7303|ucc||Kingston|MA
+n358280055|Mayflower Congregational Church|41.9934|-70.7303|ucc|207 Main St|Kingston|MA|02364|(781) 585-3167|https://www.mayflowerkingston.org/plan
 n358280075|Mount Carmel Baptist Church|41.8407|-70.7475|baptist||Carver|MA
 n358280083|New Covenant Fellowship Church|41.9932|-70.8056|||Kingston|MA
 n358280115|Open Door Church of God|41.9215|-70.7878|pentecostal||Carver|MA
-n358280116|Our Lady of Lourdes Church|41.8858|-70.7655|catholic||Carver|MA
-n358280139|Plymouth Rock Holiness Church|41.9559|-70.6639|pentecostal||Plymouth|MA
-n358280140|Plymouth Rock Bible Church|41.9318|-70.7348|nondenom||Plymouth|MA
+n358280116|Our Lady of Lourdes Church|41.8858|-70.7655|catholic|86 Court St|Carver|MA|02360|(508) 746-0663|https://www.maryqueenofmartyrs.org/
+n358280139|Plymouth Rock Holiness Church|41.9559|-70.6639|pentecostal|34 Main St|Plymouth|MA|02360|(508) 747-3035|http://www.plymouthrockholinesschurch.blogspot.com
+n358280140|Plymouth Rock Bible Church|41.9318|-70.7348|nondenom|267 Carver Rd|Plymouth|MA|02360|(508) 746-3433|https://plymouthrockbiblechurch.org/
 n358280143|Plymouth United Methodist Church|41.9454|-70.7000|methodist||Plymouth|MA
-n358280146|Plympton Congregational Church|41.9559|-70.8153|ucc||Plympton|MA
-n358280153|Rock Village Church|41.8412|-70.8606|||Rock Village|MA
+n358280146|Plympton Congregational Church|41.9559|-70.8153|ucc|254 Main St|Plympton|MA|02367|(781) 585-5764|https://www.ucc.org/
+n358280153|Rock Village Church|41.8412|-70.8606||92 Miller St|Rock Village|MA|02346|(508) 947-3949|http://www.rockvillagechurch.org
 n358280171|Saint Davids Episcopal Church|41.9896|-70.8621|episcopal||Halifax|MA
-n358280174|Saint Gabriels Church|41.7029|-70.7642|||Marion|MA
-n358280178|Saint Patricks Church|41.7576|-70.7175|catholic||Wareham|MA|||https://www.stpatrickswareham.org/
-n358280179|Saint Ritas Church|41.7029|-70.7642|||Marion|MA
-n358280181|Saint Thomas Aquinas Church|41.9976|-70.9881|||Bridgewater|MA
-n358280201|Second Church of Plymouth|41.9240|-70.5695|||Manomet|MA
-n358280204|Silver Lake Chapel|41.9998|-70.7985||33 Lake Street|Plympton|MA|02367|||Su 11:00
+n358280174|Saint Gabriels Church|41.7029|-70.7642||124 Front St|Marion|MA|02738|(508) 748-1507|http://www.stgabrielsmarion.org/
+n358280178|Saint Patricks Church|41.7576|-70.7175|catholic|82 High St|Wareham|MA|02571|(508) 295-2411|https://www.stpatrickswareham.org/
+n358280179|Saint Ritas Church|41.7029|-70.7642|catholic|121 Front St|Marion|MA|02738|(508) 758-3719|http://www.anthonyandrita.com/
+n358280181|Saint Thomas Aquinas Church|41.9976|-70.9881|catholic|103 Center St|Bridgewater|MA|02324|(508) 697-9528|http://www.stthomasaquinas.com
+n358280201|Second Church of Plymouth|41.9240|-70.5695||518 State Rd|Manomet|MA|02345|(508) 224-7220|http://www.secondchurchofplymouth.org/
+n358280204|Silver Lake Chapel|41.9998|-70.7985||33 Lake Street|Plympton|MA|02367|(781) 585-5204|http://www.silverlakechapel.org/|Su 11:00
 n358280213|South Shore Community Church|41.7582|-70.7150|nondenom||Wareham|MA
-n358280221|Tabernacle of Praise Church|41.7604|-70.7381|pentecostal||Wareham|MA
+n358280221|Tabernacle of Praise Church|41.7604|-70.7381|pentecostal|187 Hathaway St|Wareham|MA|02571|(508) 295-8116|http://www.tabernacle-of-praise.com
 n358280235|Trinity Covenant Church|41.9612|-70.9825|||Bridgewater|MA
-n358280238|Trinity Episcopal Church|41.9920|-70.9775|episcopal||Bridgewater|MA
+n358280238|Trinity Episcopal Church|41.9920|-70.9775|episcopal|91 Main St|Bridgewater|MA|02324|(508) 697-4311|http://www.trinitybridgewater.com/
 n358280259|Wesley United Methodist Church|41.7651|-70.7250|methodist||Wareham|MA
-n358280279|Zion Lutheran Church|41.9784|-70.6913|lutheran||North Plymouth|MA
-n358283110|Cape Cod Covenant Church|41.7298|-70.1409|||Dennis|MA
+n358280279|Zion Lutheran Church|41.9784|-70.6913|lutheran|384 Court St|North Plymouth|MA|02360|(508) 746-3041|http://www.zionplymouth.org/
+n358283110|Cape Cod Covenant Church|41.7298|-70.1409||11 Satucket Rd|Dennis|MA|02631|(508) 385-2223|https://www.capecodcovenantchurch.com/visit_us
 n358283111|Cape Cod Bible Alliance Church|41.7754|-70.0147|||Orleans|MA
-n4228903994|Christ the King Catholic Church|41.6166|-70.4955|catholic|3 Job's Fishing Road|Mashpee|MA|02649||https://christthekingparish.com/|Sa 16:00, Su 08:30,10:30,17:30
-n9072539559|Grace Episcopal Church|41.4581|-70.6048|episcopal||Vineyard Haven|MA
-n9755470707|Saint Margaret of Scotland Church|41.7460|-70.6118|||Buzzards Bay|MA
+n4228903994|Christ the King Catholic Church|41.6166|-70.4955|catholic|3 Job's Fishing Road|Mashpee|MA|02649|(508) 477-7700|https://christthekingparish.com/|Sa 16:00, Su 08:30,10:30,17:30
+n9072539559|Grace Episcopal Church|41.4581|-70.6048|episcopal|36 Woodlawn Ave|Vineyard Haven|MA|02568|(508) 693-0332|http://www.graceepiscopalmv.org/
+n9755470707|Saint Margaret of Scotland Church|41.7460|-70.6118||141 Main St|Buzzards Bay|MA|02532|(508) 759-7777|http://stmargaretbbay.com/
 n9837556867|Saint Peter's Episcopal Church|41.7472|-70.6098|episcopal|165 Main Street|Buzzards Bay|MA|02532|(508) 759-5641|https://www.saintpetersbb.org/
 n9837556903|Bay Community Alliance Church|41.7525|-70.6015||40 Cypress Street|Buzzards Bay|MA|02532|(508) 759-5141|https://www.baycommunity.org/
+o100690067720079|Iglesia De Cristo Agua De Vida|41.6609|-70.9276||1417 Acushnet Ave|New Bedford|MA|02746|(774) 451-4091||||es
+o100711850163961|Saint David's Episcopal Church|41.6625|-70.1921|episcopal|205 Old Main St|South Yarmouth|MA|02664|(508) 394-4222|http://www.stdavidscapecod.org/
+o100791628795571|Congregational Church of South Dartmouth|41.5890|-70.9406|ucc|17 Middle St|South Dartmouth|MA|02748|(508) 993-6676|http://congochurchsd.org
+o102904748650106|Evangelical Baptist Church|41.6660|-70.1926|baptist|1240 RT-28|South Yarmouth|MA|02664|(508) 760-3997
+o104383253668351|Our Lady of Perpetual Help|41.6567|-70.9257|catholic|235 N Front St|New Bedford|MA|02746|(508) 992-9378
+o10636104033698|Landmark Revival Christian Church|41.5760|-70.5796||141 Falmouth Road (RT28)|East Falmouth|MA|02601||http://www.landmarkrevivalchristianchurch.com/
+o106432667835605|Grace Harbor Church|41.6376|-70.9310||519 County St|New Bedford|MA|02740|(508) 996-2100|http://www.graceharborchurch.net/
+o107137151696034|South Baptist Church|41.6109|-70.9141|baptist|745 Brock Ave|New Bedford|MA|02744|(508) 999-5007|http://southbaptistnb.org
+o107140567601412|Church Of The Vine|41.8887|-70.7703||5 Wareham St|Carver|MA|02330|(508) 866-5864|https://thevinecarver.com
+o107475440623699|Assembléia de Deus Ministério do Belém - Hyannis|41.6577|-70.2846|pentecostal|163 Barnstable Rd|Barnstable|MA|02601|(508) 280-6793|http://adbelem.org/
+o108128582620943|Wc Church|41.5594|-70.5933||95 Spring Bars Rd|Falmouth|MA|02540|(774) 310-0038
+o10817210401948|Cape Cod Seventh Day Adventist Church|41.6534|-70.3848|adventist|2736 Falmouth Rd|Osterville|MA|02655|(508) 367-8305|http://www.capecodsda.org/
+o108413868696797|New Life Church Fellowship|41.9938|-70.8436||284 Monponsett St|Halifax|MA|02338|(339) 244-4147
+o108857925322905|Northside United Methodist Church|41.7258|-70.1393|methodist|701 Airline Rd|Brewster|MA|02631|(508) 385-8622
+o109285519859935|Evangelical Church of the Nations|41.6427|-70.9486||129 Hathaway Blvd|New Bedford|MA|02740|(508) 993-0800|https://evangelicalchurchofthenations.godaddysites.com/
+o110741728591823|St Andrew's By the Sea Hyannis Port MA.|41.6309|-70.3074||Sunset Hill Irving Ave|Hyannis Port|MA|02647||http://www.standrewshyannisport.org/
+o11096933688066|The Bridge|41.8927|-70.9096||31 Center St|Middleborough|MA|02346||https://linktr.ee/thebridgemiddleboro
+o111935025680698|United Methodist Church of Martha's Vineyard|41.4556|-70.6041|methodist|89 William St|Vineyard Haven|MA|02568|(508) 955-3154|http://www.islandfoodpantry.org
+o112278076411391|St. Elizabeth Ann Seton Catholic Church|41.6313|-70.6326|catholic|481 Quaker Rd|North Falmouth|MA|02556|(508) 548-0108|http://saintelizabethseton.org
+o11252136773297|North Rochester Congregational Church|41.7823|-70.8939|ucc|247 North Ave|Rochester|MA|02770
+o112564079199435|Temple Christ Messiah|41.9278|-70.7484||339 Carver Rd|Plymouth|MA|02360|(508) 747-3930
+o114230695430074|St-James Church New Bedfrod|41.6185|-70.9219||2 Acushnet Ave|New Bedford|MA|02744|(508) 997-8729
+o114643646278072|Holy Name of the Sacred Heart of Jesus|41.6518|-70.9372||121 Mt Pleasant St|New Bedford|MA|02740|(508) 992-3184|https://whalingcitycatholics.org/craft-fair-raffle-tickets
+o114836651352771|Acushnet Wesley United Methodist Church|41.6827|-70.9144|methodist|67 Main St|Acushnet|MA|02743|(508) 995-7197|http://acushnetwesleyumc.com/
+o115448948635788|St Julie Billiart Church|41.6349|-70.9672|catholic|494 Slocum Rd|North Dartmouth|MA|02747|(508) 993-2351|https://www.saintjulies.org/parish-apostolates/ladies-guild/
+o11595261598853|Church Of The Good Shepherd|41.6575|-70.9082|episcopal|357 Main St|Fairhaven|MA|02719|(508) 992-2281|https://www.goodshepherdwatertown.org
+o117271602965993|Family of Christ|41.6407|-70.9827|pentecostal|11 Anderson Way|Dartmouth|MA|02747|(774) 271-0241|http://FamilyofChristchurchma.org/
+o118019876494306|New Life Christian Fellowship|41.8916|-70.9068|baptist|23 Wareham St|Middleboro|MA|02346|(774) 766-1266|http://nlbministries.com/
+o119467692379639|Emmaus Bible Church|41.8408|-70.7476|nondenom|17-19 Church St|Carver|MA|02366|(508) 866-7448|http://emmausbiblechurch.com/
+o119736885437500|Union Church|41.8578|-70.7585||29 S Main St|Carver|MA|02330
+o120684688100426|South Harwich Methodist Church|41.6779|-70.0467|methodist||Harwich|MA|||http://en.wikipedia.org/wiki/index.html
+o120743685731395|Vineyard - A Community Church|41.9880|-70.7193|nondenom|8 Hilltop Ave|Kingston|MA|02364|(781) 585-4776|http://www.thevineyardchurch.tv/
+o121341126193365|Revival Church for the Nations|41.9749|-70.6842||1 Prince St|Plymouth|MA|02360|(774) 225-1058|https://tithe.ly/give/
+o123692999624405|Summer Street Church|41.2812|-70.1015||1 Summer St|Nantucket|MA|02554|(508) 228-4930|http://www.summerstreetchurch.org/
+o123783988419336|Revival Church For The Nations in Falmouth|41.5826|-70.5979|nazarene|292 Brick Kiln Rd|Falmouth|MA|02536|(781) 408-9005|http://www.nazarene.org
+o124459439203290|St. Francis of Assisi Catholic Church|41.6371|-70.9400|catholic|247 North St|New Bedford|MA|02740|(508) 997-7732
+o125025877024256|St Mary's Religious Education|41.5925|-70.9428|catholic|789 Dartmouth St|South Dartmouth|MA|02748|(508) 992-7505|http://www.stmarysdartmouth.org/
+o125242442059611|Pentecostal Assembly Church|41.6494|-70.9491|pentecostal||New Bedford|MA
+o126394051419276|Corpus Christi Parish|41.7282|-70.4550|catholic|324 Quaker Meetinghouse Rd|Sandwich|MA|02537|(508) 888-0209|http://www.corpuschristiparish.org/
+o126803605499377|The Bridge Church|41.7450|-70.6587|pentecostal|15 Highland Ave|Onset|MA|02558|(508) 295-3111|http://www.thebridgeonset.org/
+o126888227878388|Bridgewater United Methodist Church|41.9883|-70.9751|methodist|35 School St|Bridgewater|MA|02324|(508) 697-9165|https://www.southshoreparish.com/
+o128624642129745|Sisters of Divine Providence|41.9484|-70.7339|catholic|Bishops Hwy|Kingston|MA|02364|(781) 585-7707|https://cdpsisters.org/locations/kingston
+o130282108841228|New Bedford Seventh-day Adventist Church|41.6497|-70.9600|adventist|546 Lantern Ln|New Bedford|MA|02740|(508) 996-0212|http://www.newbedfordsda.org/
+o133332417770450|St Joseph's of Fairhaven|41.6410|-70.8986|catholic|74 Spring St|Fairhaven|MA|02719|(508) 994-9714|http://stjosephparishfairhaven.weebly.com/
+o1335201345093|Union Chapel|41.5544|-70.5863||55 Narragansett St|East Falmouth|MA|02536|(508) 693-5350
+o134103103004088|Souls For Jesus Ministry|41.3698|-70.5252||57 David Ave|Vineyard Haven|MA|02568|(508) 685-7690
+o134910907611399|Igreja Universal|41.6138|-70.9321||37-41 Rockdale Ave|New Bedford|MA|02740|(508) 205-9293|http://universalchurchusa.org/pt
+o135834093501159|South Chatham Community Church|41.6796|-70.0239|nondenom|2555 Main St|Chatham|MA|02659|(508) 432-4248|http://www.chatham-church.com/
+o136049485172562|Church Of God Of Prophecy|41.6362|-70.9413|pentecostal|600 Kempton St|New Bedford|MA|02740
+o137725053244019|Manomet Bible Church|41.8881|-70.5386|nondenom|1214 State Rd|Plymouth|MA|02345|(508) 224-9497|http://manometbiblechurch.com/
+o1380739057320|Our Lady of Hope|41.6983|-70.3555|catholic|1581 Main St|Barnstable|MA|02668|(508) 362-8122
+o142264519030794|St. Andrew's Traditional Anglican Church|41.8356|-70.8599|episcopal||Middleborough|MA|02346|(508) 944-4321|http://www.standrewstpec.org/
+o146538243106288|Faith Community Church|41.3699|-70.5252|nondenom|231 Meeting House Way|Edgartown|MA|02539|(508) 627-8918|https://www.fccmv.org/
+o147124395032308|Lighthouse Christian Fellowship|41.7665|-70.5061||6 Merchants Rd|Sandwich|MA|02563|(508) 888-8282|http://www.lighthousecapecod.org
+o14727611900838|Christian Science Church|41.6539|-70.2901||94 Stevens St|Hyannis|MA|02601|(508) 775-0874|https://christianscience.com/prayer-and-health/inspirational-media/publications
+o147955401465092|Old Whaling Church|41.3905|-70.5153||89 Main St|Edgartown|MA|02539|(508) 627-4442|http://www.mvpreservation.org/whale.html
+o149738709445795|New Life Christian Fellowship|41.6437|-70.8912||148 Huttleston Ave|Fairhaven|MA|02719|(508) 999-1313|http://www.nlchristianfellowship.com
+o149896244112380|St John's The Baptist Club|41.9068|-70.7778|baptist|50 Silva St|Carver|MA|02330|(508) 866-4636
+o150646877729936|Mattapoisett Congregational Church|41.6604|-70.8126|ucc|27 Church St|Mattapoisett|MA|02739|(508) 758-2671|http://mattapoisettcongregationalchurch.org/
+o151635227403183|Chiltonville Congregational Church|41.9374|-70.6298|ucc|6 River St|Plymouth|MA|02360|(508) 746-2823
+o153712216126247|Thacher Hall|41.7057|-70.2432||266 Main St|Yarmouth Port|MA|02675|(508) 744-7368|https://www.thacherhall.org/support
+o153919934666657|Long Plain Baptist Church|41.7368|-70.8957|baptist|1180 Main St|Acushnet|MA|02743|(508) 763-8466|https://www.longplainbc.com
+o154067813893236|Missionary Assembly of God Church in Nantucket|41.2861|-70.1021|pentecostal|62 Centre St|Nantucket|MA|02554|(508) 332-9324
+o154634665699730|Cape Cod Bible Church|41.6953|-70.1210|nondenom|621 Depot St|Harwich|MA|02645|(508) 430-2737|https://www.capecodbiblechurch/
+o155305709322841|Union Baptist Church|41.6342|-70.9347|baptist|109 Court St|New Bedford|MA|02740|(508) 992-8844|http://Ubcnewbedford.org/
+o155365502646701|Maronite Servants of Christ the Light|41.6114|-70.9814|catholic|856 Tucker Rd|North Dartmouth|MA|02747|(508) 996-1753|http://www.maroniteservants.org/
+o158646156090244|Iglesia Evangelica Peniel|41.6855|-70.9345||929 Ashley Blvd|New Bedford|MA|02745|(774) 400-8566||||es
+o15895482392648|St. Mary Plymouth (Sts. Mary and Joseph Collaborative (St. Mary North Plymouth & St. Joseph Kingston)|41.9740|-70.6842|catholic|313 Court St|Plymouth|MA|02360|(781) 585-6679|http://stsmaryjoseph.org/
+o159005948867801|Village Green|41.5544|-70.6194||54 Main St|Falmouth|MA|02540|(508) 444-8651|http://www.villagegreeninncapecod.com
+o159235664953898|Cape Cod Church|41.6173|-70.5365||1205 Nathan Ellis Hwy|Falmouth|MA|02536|(508) 540-6884|http://capecodchurch.com/
+o159728772575910|First Congregational Church|41.6830|-70.9226|ucc|2195 Acushnet Ave|New Bedford|MA|02745|(508) 995-3714|http://firstcongnewbedford.org/
+o160113094401415|Anchored In Christ|41.6150|-70.9311||651 Orchard St|New Bedford|MA|02744|(508) 999-6429
+o165926349081294|St Paul's United Methodist Church|41.6353|-70.9493|methodist|884 Kempton St|New Bedford|MA|02740|(508) 993-0614
+o166941780632209|Comunidad Católica Hispana de Cape Cod|41.6494|-70.2864|catholic|347 South St|Hyannis|MA|02601|(508) 775-0818|http://stfrancishyannis.homestead.com/sfx1.html|||es
+o170462027464709|Grace Episcopal Church|41.6325|-70.9292|episcopal|133 School St|New Bedford|MA|02740|(508) 993-0547|http://gracechurchnb.org/
+o171651185831174|First Congregational Church|41.6360|-70.9042|ucc|34 Center St|Fairhaven|MA|02719|(508) 993-3368|http://www.firstcongfairhaven.com/
+o172523928099530|Covenant Community Church|41.7357|-70.4547|nondenom|360 Quaker Meeting House Rd|East Sandwich|MA|02537|(508) 888-7723|http://www.sandwichcovenantchurch.org/
+o173279556402705|Calvary Pentecostal Church|41.7624|-70.9676|pentecostal|33 Braley Rd|East Freetown|MA|02717|(508) 763-8343|http://calvarypentecostalchurch.org
+o175495599657773|Freedom Church|41.5937|-70.5821||91 Cold Spring Ln|Falmouth|MA|02536||http://www.freedomchurchcapecod.com/
+o176712436135556|Christian Cultural Community Church|41.9784|-70.6913|nondenom|384 Court St|Plymouth|MA|02360|(781) 570-1263|https://christianculturalcommunitychurch.business.site
+o177970170019110|Zion Union Church|41.6749|-70.2960||805 Attucks Ln|Hyannis|MA|02601|(508) 771-4311
+o180010812506819|Warren First Congregational Church-Federated Church|41.5247|-70.6694|ucc||Woods Hole|MA
+o181241980686694|st anthony.s parish|41.6610|-70.8133|catholic|22 Barstow St|Mattapoisett|MA|02739|(508) 758-3719|http://anthonyandrita.com/
+o181312646050926|New Life South Coast|41.6158|-70.9280||1331-1335|New Bedford|MA|02744|(774) 206-1422|http://www.newlifesouthcoast.com/
+o182037418703028|His Love Reaching Church|41.6150|-70.9311|pentecostal|651 Orchard St #302|New Bedford|MA|02744|(508) 999-5683|http://forhisgloryca.org/
+o182646905110092|Craigville Tabernacle|41.6422|-70.3320||251 Lake Elizabeth Dr|Barnstable|MA|02632|(207) 329-9628|http://www.craigvilletabernacle.org/
+o183607295930063|Edify Church|41.6728|-70.8522|||Medford|MA||(617) 294-0012|https://edifyboston.com/
+o184208231348666|Iglesia De Dios Ministerio De Restauracion|41.6561|-70.9293||87 Ashley Blvd|New Bedford|MA|02746|||||es
+o185161500473009|Baptist Temple Park|41.4605|-70.5650|baptist|Church Avenue|Oak Bluffs|MA
+o185800070094153|Our Lady of Victory Parish|41.6475|-70.3440|catholic|230 S Main St|Centerville|MA|02632|(508) 775-5744|http://www.olvparish.org/
+o187321440227118|Evangelical Zion Church|41.7996|-70.7650||2239 Cranberry Hwy|Wareham|MA|02571|(508) 291-1578|http://www.yellowpages.com/
+o188364467255081|New Bedford Portuguese Seventh-day Adventist Church|41.6218|-70.9453|adventist|413 Rockdale Ave|New Bedford|MA|02740|(508) 992-8754|https://newbedfordportuguesema.adventistchurch.org
+o191621741560295|New Seasons Worship Center|41.7491|-70.9435|pentecostal|34 County Rd|East Freetown|MA|02717|(508) 995-8807|http://www.newseasonsworshipcenter.org/
+o191838584453196|Harwich United Methodist Church|41.7007|-70.0148|methodist|1 Church St|Harwich|MA|02645|(508) 432-3734
+o19246475459124|Forestdale Baptist Church|41.6900|-70.5015|baptist|110 Route 130|Forestdale|MA|02644|(508) 419-1768|http://www.myforestdalechurch.com
+o1944268813932|New Beginnings Christian Church|41.7055|-70.3756||2401 Meetinghouse Way|West Barnstable|MA|02668|(203) 645-8344|http://nbchristianchurch.org/
+o197071113213182|Presbyterian Church of Cape Cod|41.6932|-70.3446|presbyterian|2391 Iyannough Rd|West Barnstable|MA|02668|(508) 362-2011|http://www.presbyterianchurchofcapecod.com/
+o197466186303488|Smith Mills Christian Congregational Church|41.6405|-70.9827|ucc|11 Anderson Way|North Dartmouth|MA|02747|(508) 994-6422|http://www.smithmillschurch.org/
+o197974048929435|Saint Pius X Parish Life Center|41.6720|-70.1868|catholic|25 Barbara St|South Yarmouth|MA|02664|(508) 398-6889|http://www.stpiusxsy.com
+o198412113831559|Vineyard Crossroads|41.7635|-70.6845|nondenom|218 Sandwich Rd|Wareham|MA|02571||http://www.vineyardcrossroads.org/
+o201881700637100|City of Joy Church|41.6335|-70.9262||56 Spring St|New Bedford|MA|02740|(508) 974-5999|http://www.comcityofjoy.com/
+o202081688640006|Hope Evangelical Community Church|41.6450|-70.9748|nondenom|88 Hathaway Rd|North Dartmouth|MA|02747|(508) 997-8854|http://hopechurch88.org/
+o203634473493649|IEQ Plymouth|41.9684|-70.6840||131 Standish Ave|Plymouth|MA|02360|(508) 208-4691|http://www.ieqplymouth.org/
+o203640526437892|Open Door Baptist Church|41.6163|-70.9272|baptist|132 Jouvette St|New Bedford|MA|02744|(774) 202-6856|http://opendoorbaptistchurch.org
+o203935886952522|Christ Lutheran Church|41.5877|-70.6106|lutheran|485 Brick Kiln Rd|Falmouth|MA|02540|(508) 548-5689|https://www.christlutherancapecod.org/home
+o205109602886553|Our Lady's Chapel|41.6349|-70.9268|catholic|600 Pleasant St|New Bedford|MA|02740|(508) 996-8274|http://marymediatrix.com/
+o205142773158667|St Lawrence Martyr Catholic Church|41.6391|-70.9314|catholic|110 Summer St|New Bedford|MA|02740|(508) 992-4251|http://saintlawrencemartyr.com
+o205583160473230|Emanuel New Bedford|41.6646|-70.9354||123 Church St|New Bedford|MA|02746|(508) 229-3507
+o206642249806580|Immanuel Baptist Church|41.6673|-70.9298|baptist|195 Whitman St|New Bedford|MA|02745|(508) 999-6802
+o208960502484894|Freedom Church|41.6357|-70.4512||53 Main St|Cotuit|MA|02635||https://FreedomChurchCapeCod.com
+o209408340771419|East Freetown Congregational Christian Church|41.7747|-70.9594|ucc|4 Washburn Rd|East Freetown|MA|02717|(508) 763-3685|http://www.efccc.net/
+o209454684164289|Church In The Pines|41.8255|-70.7710||30 East St|Middleborough|MA|02346|(508) 295-3021|http://www.churchinthepines.org/
+o209835707740138|Christian Congregation in the United States|41.6985|-70.3406||49 John Maki Rd|Barnstable|MA|02668|(508) 862-9949|https://www.ccnamerica.org/hyannis.html
+o210129090508643|First Baptist Church|41.6943|-70.6135|baptist|298 Barlows Landing Rd|Bourne|MA|02559|(508) 563-3164|http://www.pocassetbaptist.org/
+o210182743772108|Assembly of Christian Churches|41.6403|-70.9372||124 Sycamore St|New Bedford|MA|02740|(508) 996-0655
+o21115530252421|Trinity Christian Church|41.7652|-70.7244||462 Main St|Wareham|MA|02571|(508) 273-7754|http://www.TrinityChristianChurchWareham.com/
+o211556710094727|CapeFaith Church|41.6490|-70.3929||251 Osterville West Barnstable Rd|Osterville|MA|02655|(508) 420-2252|http://capefaith.org/
+o213123066130312|theCause|41.6550|-70.2792||232 Main St|Hyannis|MA|02601|(774) 470-2254|http://www.theCauseChurch.tv/
+o214497853428762|Landmark Revival Christian Church|41.6639|-70.2933||141 Falmouth Rd|Barnstable|MA|02601|(508) 737-9391|http://www.landmarkrevivalchristianchurch.com/
+o214525974067010|Doorway to Heaven Worship Center|41.7066|-70.9498||81 Welby Rd|New Bedford|MA|02745|(774) 202-0387
+o21708903203136|Christian Revival Temple|41.6521|-70.9276||844 Acushnet Ave|New Bedford|MA|02740|(508) 993-8421|http://www.cfc818.org
+o218837575281146|Immaculate Conception Chapel|41.7664|-70.0607|catholic|2584 Main St|Brewster|MA|02631||http://immaculateconceptionchapel.placeweb.site
+o219580082776245|Bible Baptist Church|41.9786|-70.6878|baptist|377 Court St|Plymouth|MA|02360|(508) 746-6400|http://friendsandfamilyforum.blogspot.com/
+o219811147366886|Full Blessing's Church|41.6201|-70.9274||277 Rivet St|New Bedford|MA|02744|(508) 991-5019
+o221099502991727|LifeHouse Church|41.8752|-70.8928||17 Jericho Rd|Middleboro|MA|02346|(508) 947-8002|http://www.lifehousechurchne.com/
+o223206202890919|Fountain of Life Church|41.6714|-70.2951||45 Plant Rd|Barnstable|MA|02601|(508) 771-4455|http://www.fountainoflife.com
+o223449110258009|St. Peter's Lutheran Cape Cod|41.7175|-70.0318|lutheran|310 Route 137|Harwich|MA|02645|(508) 432-5172|http://stpeterslutherancapecod.org
+o223968241040969|Mattapoisett Friends Meeting|41.6653|-70.7836|quaker|103 Marion Rd|Mattapoisett|MA|02739|(508) 758-9625|http://mattapoisettquakers.org
+o224403171590645|New Life Baptist Church|41.8011|-70.5569|baptist|128 Herring Pond Rd|Plymouth|MA|02360|(774) 404-1510|http://capeway.weebly.com
+o224405435121410|Lagoinha Martha's Vineyard Church|41.4554|-70.6037|nondenom|14 Church St|Vineyard Haven|MA|02568|(508) 560-6932|http://lagoinhamarthasvineyard.online/
+o225789519612410|UU Falmouth|41.6077|-70.5662||840 Sandwich Rd|Falmouth|MA|02536|(508) 457-0449|http://www.uuffm.org/
+o226426520194606|Assembleia De Deus|41.6843|-70.2810||959 Mary Dunn Rd|Hyannis|MA|02601|(774) 822-0159|http://www.tocandovidas.com
+o226756741586853|Faith Assembly of God Church|41.6557|-70.2921|pentecostal|154 Bearses Way|Hyannis|MA|02601|(508) 775-3742|http://www.faithhyannis.com/
+o227300087475190|Assembleia Pentecostal|41.6579|-70.9253|pentecostal|215 Sawyer St|New Bedford|MA|02746|(508) 996-9865|http://pentecostalassembly.org/
+o227394283563018|Anglican Church the Good|41.6263|-70.3848|episcopal|73 W Bay Rd #1|Barnstable|MA|02655|(508) 420-0800|http://anglicanchurchthegood.placeweb.site
+o228725529818337|Pilgrim United Church of Christ|41.6328|-70.9256|ucc|635 Purchase St|New Bedford|MA|02740|(508) 997-9086|https://tithe.ly/give
+o23047179949382|Hope Baptist Church|41.6685|-70.1478|baptist|35 MA-134|Dennis|MA|02660|(508) 398-7193|http://www.hopebaptist.us
+o23096807877854|Mary Queen of Martyrs|41.9593|-70.6693|catholic|86 Court St|Plymouth|MA|02360|(508) 746-0663|https://www.maryqueenofmartyrs.org/
+o231312613133361|Trinity Lutheran Church|41.6414|-70.8915|lutheran|16 Temple Pl|Fairhaven|MA|02719|(508) 993-6351|http://tlcfhvn.org/
+o231652109473519|Harvest Church South|41.6106|-70.9159|||New Bedford|MA
+o232590826712472|Maranata Christian Church|41.6485|-70.2953||407 North St|Barnstable|MA|02601
+o232873101769899|Lakeville Family Worship Center|41.8168|-70.9726||86 Highland Rd|Lakeville|MA|02347|(508) 947-4149|http://lakevillefamilyworshipcenter.placeweb.site
+o233388464978416|Faith Community Church|41.9469|-70.6976|nondenom|29 Carver Rd|Plymouth|MA|02360|(508) 746-1642
+o234833016821023|St Anthony's|41.7893|-70.7577|catholic|35 Gault Rd|Wareham|MA|02571|(508) 291-7309|http://stanthonys.placeweb.site
+o235501479021644|Redeeming Family Church|41.6613|-70.9420||167 Jefferson St|New Bedford|MA|02746|(508) 991-8684|https://www.redeemingfamilychurch.com/
+o237011873861647|St Mary Of Magdala Ecumenical Catholic Church|41.7174|-70.0319|catholic|310 Route 137|Harwich|MA|02645||https://stmaryofmagdalachurch.org
+o237041254660212|Igreja Grace River|41.9857|-70.9903||516 Bedford St|Bridgewater|MA|02324|(508) 562-8282|https://www.youtube.com/@graceriverfc
+o238594810981700|Christ Church Episcopal|41.6684|-70.0637|episcopal|671 Route 28|Harwich Port|MA|02646|(508) 432-1787|http://christepiscopalharwich.org/
+o241676790002951|The Potter House|41.6814|-70.9222||2163-2165 Acushnet Ave|New Bedford|MA|02745|(617) 271-9357|http://cdanb.net/
+o241817482727908|Blessed Kateri Church|41.9216|-70.7190||126 S Meadow Rd|Plymouth|MA|02360|(508) 747-1568
+o243001329405238|Coastline Baptist Church|41.6484|-70.2248|baptist|Building of Seacoast Village|Yarmouth|MA|02673|(508) 321-3063|http://Coastlinecc.org/
+o2437994842045|7 Days Adventist|41.6354|-70.9343|adventist|280 Elm St|New Bedford|MA|02740|(508) 997-6618|https://www.adventistdirectory.org
+o244386874690487|William Knibb Memorial Baptist Church - Falmouth, Jamaica|41.5514|-70.6112|baptist|31 King St|Falmouth|MA|02540
+o246257637628755|Sons of God Apostolic Baptist Church|41.6557|-70.9317|pentecostal|441 Coggeshall St|New Bedford|MA|02746|(508) 997-1672|http://scarletcordcathedral.org/
+o24879761484070|Mid-Cape Assembly of God|41.6632|-70.1258|pentecostal|142 Depot St|Dennis Port|MA|02639|(508) 394-2345|http://midcapeag.org
+o249390639651891|First Pentecostal Church|41.6484|-70.4690|pentecostal|258 Main St|Mashpee|MA|02649|(508) 477-1505|https://carmatbel.wixsite.com/fpcofjesuschrist1
+o249530137325444|St Peter's Episcopal Church|41.5882|-70.9443|episcopal|351 Elm St|Dartmouth|MA|02748|(774) 510-5661|http://www.stpetersdartmouth.org/
+o250255310479303|First Baptist Church|41.9325|-70.9652|baptist|111 Plymouth St|Middleboro|MA|02346|(508) 947-5382|http://www.fbcnm.org/
+o250595515471185|Igreja Universal|41.6671|-70.3028||11 Enterprise Rd|Hyannis|MA|02601|(507) 418-3256|https://universalchurchusa.org/pt
+o251678892891345|Saint Joseph Saint Therese Parish|41.6746|-70.9226||51 Duncan St|New Bedford|MA|02745|(508) 995-5235|http://www.sjstparishnb.org
+o253838391160358|Saint Mary Star of the Sea Mission|41.7426|-70.6504|catholic|4-2 Onset Bay Ln|Wareham|MA|02532|(508) 759-7777|https://stmargaretbbay.org/
+o255696159594536|First Baptist Church|41.6355|-70.9285|baptist|149 William St|New Bedford|MA|02740|(508) 992-6843|http://www.newbedford-ma.gov/Tourism/DestinationNB/HousesofWorship.html
+o258251015249609|New Life Tabernacle UPC|41.6360|-70.9451||741 Kempton St|New Bedford|MA|02740|(508) 997-2720|http://www.newlifetabernacleupc.com/
+o258671518285508|Sacred Heart Chapel|41.7018|-70.2469|catholic|32 Summer St|Yarmouth|MA|02675|(508) 775-0818|http://stfrancishyannis.homestead.com
+o259153682436676|St. Joseph's Kingston MA|41.9942|-70.7404||270 Main St|Kingston|MA|02364|(781) 585-6679|http://www.stjosephkingston.com/index.html
+o259473467258389|Church Of God in Christ International Massachusetts|41.6829|-70.9227|pentecostal|2220 Acushnet Ave|New Bedford|MA|02745|(508) 202-0484|http://www.cogicma.com/
+o260187421074032|Christ Church Parish Plymouth|41.9625|-70.6738||149 Court St|Plymouth|MA|02360|(508) 746-4959|http://www.christchurchplymouth.org/
+o26187630053366|Living Hope Family Church|41.6504|-70.2953||46 Mitchells Way|Hyannis|MA|02601|(508) 790-3415|http://www.livinghopefamilychurch.com/
+o262546692645419|Church of the Nazarene|41.6813|-70.1463|nazarene|209 Upper County Rd|South Dennis|MA|02660|(508) 394-4854|http://www.nazarene.org
+o263044479012067|Jones River Community Chapel|41.9934|-70.7307||213 Main St|Kingston|MA|02364||http://www.JRCCKingston.org/
+o264772709000247|Grace Lighthouse Church|41.7692|-70.6991||2703 Cranberry Hwy|Wareham|MA|02571|(774) 678-4495|http://www.gracelighthouse.org/
+o267965273802474|Long Plain Friends Meetinghouse|41.7474|-70.9013|quaker|1341 Main St|Acushnet|MA|02743|(508) 763-5822|https://www.eventseeker.com/venue/1158705-long-plain-friends-meetinghouse-new-bedford
+o268668527143831|Bible Baptist Church|41.8875|-70.7686|baptist|115 Main St|Carver|MA|02330|(617) 653-3113|http://www.CarverBibleBaptist.com/
+o268771764032091|St Andrew's Episcopal Church|41.6687|-70.9295|episcopal|169 Belleville Rd|New Bedford|MA|02745|(508) 992-9274|http://www.standrewsnb.org/
+o269174058827029|Grace Church of East Dennis|41.7482|-70.1471||16 Center St|East Dennis|MA|02641|(508) 385-3989|http://www.efreecapecod.com
+o269240212295962|New Life Ministries International|41.2837|-70.0997||11 Center St|Nantucket|MA|02554|(508) 901-5541|http://servantsheartinternational.com
+o272335989523463|New Testament Church|41.8130|-70.5591||1120 Long Pond Rd|Plymouth|MA|02360|(508) 888-1879|http://www.tntchurch.com/
+o272816191711640|Our Lady of Purgatory Rectory|41.7333|-70.9433|catholic|4254 Acushnet Ave|New Bedford|MA|02745|(508) 996-8934|https://www.ourladyofpurgatory.org/
+o272870388090606|St John the Evangelist Roman Catholic Parish|41.6937|-70.6189|catholic|841 Shore Rd|Pocasset|MA|02559|(508) 563-5887|http://www.stjohnspocasset.org
+o273078722406431|St. Aidan's Chapel|41.5395|-70.9521||185 Smith Neck Rd|Dartmouth|MA|02748|(508) 996-2008|http://staidanschapel.org
+o277376335138281|Casa Generacion De Gloria|41.6193|-70.9282||486 Orchard St|New Bedford|MA|02740|(787) 203-0445
+o278330149378479|Waquoit Congregational Church|41.5857|-70.5242|ucc|15 Parsons Ln|East Falmouth|MA|02536|(508) 548-5269|http://waquoitchurch.org/wordpress/
+o278412626799772|Our Lady of Mount Carmel|41.6196|-70.9277|catholic|230 Bonney St|New Bedford|MA|02744|(508) 993-4704|http://olmcnb.com
+o278539518844403|South Coast Community Church|41.6362|-70.9042|nondenom|34 Center St|Fairhaven|MA|02719|(508) 838-4168|http://www.sccc.org
+o278913456603189|Quaker Meetings|41.6334|-70.9281|quaker|83 Spring St|New Bedford|MA|02740|(508) 990-0710|http://Quaker.org/
+o280990648223911|Heritage Christian Church|41.6349|-70.5813||655 Boxberry Hill Rd|East Falmouth|MA|02536|(508) 564-6342|http://www.hcconcapecod.com/
+o29541936772410|Calvary Assembly of God Portuguese Church|41.6673|-70.9313|pentecostal|385 Ashley Blvd|New Bedford|MA|02745|(508) 984-0454|http://assembleiadedeusdocalvario.com/
+o3023876297484|Iglesia Pentecostal Monte Sinai|41.6567|-70.9270|pentecostal|1140 Acushnet Ave|New Bedford|MA|02746|(401) 345-1054||||es
+o31363578188763|Craigville Conference Center|41.6386|-70.3357||39 Prospect Ave|Centerville|MA|02632|(508) 775-1265|http://craigvilleretreats.org
+o36738785764541|St. John Neumann Catholic Parish|41.7785|-70.9333|catholic|157 Middleboro Rd|East Freetown|MA|02717|(508) 763-2240|http://www.sjnfreetown.org/
+o36814324851364|Shipyard Church|41.9785|-70.6916||384 Court St|Plymouth|MA|02360||https://shipyardchurch.org/
+o37127548465792|The Beal House|41.9927|-70.7322||222 Main St|Kingston|MA|02364|(781) 585-3051|http://kingstonuu.org
+o37717928331720|Revival Church for the Nations|41.4166|-70.5880||60 Edgartown-Vineyard Haven Rd|Oak Bluffs|MA|02568|(508) 696-3835|http://avivamentomundial.org/congregacao/detalhes.aspx
+o38294246073495|Halifax Congregational Church|41.9911|-70.8614|ucc|503 Plymouth St|Halifax|MA|02338|(781) 293-6393|http://www.halifaxcongregationalchurch.org/
+o386874913459|Homeless Not Hopeless|41.6453|-70.2795||314 Ocean St|Hyannis|MA|02601|(508) 957-2334|http://www.homelessnothopeless.org
+o39547416556590|First Baptist Church|41.6515|-70.2870|baptist|486 Main St|Hyannis|MA|02601|(508) 775-1846|http://www.fbchyannis.org/
+o40743132459072|MeetingHouse Church|41.8923|-70.9104||3 Nickerson Ave|Middleborough|MA|02346|(774) 322-8338|http://meetinghousechurch.com/
+o41692937439732|Spanish Church of God 42 S. Sixth St. New Bedford MA|41.6307|-70.9270|pentecostal|42 S 6th St|New Bedford|MA|02740|(774) 202-0244|https://www.churchofgod.org/
+o42406732119220|Iglesia Pleno Renacer|41.6561|-70.9265||299 Coggeshall St|New Bedford|MA|02746|(508) 971-5359||||es
+o43326921641707|Shachah Praise & Worship Center|41.6473|-70.9390||95 Willow St|New Bedford|MA|02740|(857) 413-6242|http://www.rdpwc.com/
+o44175002538072|His Mercy Church|41.6834|-70.9224||2240 Acushnet Ave|New Bedford|MA|02745|(774) 206-1179
+o45921413956740|Wellfleet United Methodist Church|41.9388|-70.0297|methodist|246 Main St|Wellfleet|MA|02667|(508) 349-7217|http://www.umc.org/
+o46276592381252|Good Shepherd Parish Center|41.4556|-70.5671||55 School St|Oak Bluffs|MA|02557|(508) 693-0342|http://www.goodshepherdmv.com/
+o46624458550312|South Middleboro United Methodist Church|41.8243|-70.8272|methodist|563 Wareham St #28|Middleborough|MA|02346|(508) 947-6131|http://www.middleboromethodists.com
+o46686755327843|International Church of the Nazarene|41.6297|-70.9259|nazarene|286 Pleasant St #1|New Bedford|MA|02740|(508) 993-8484|http://www.nazarene.org/
+o4684163625362|Our Lady of the Immaculate Conception|41.6646|-70.9260|catholic|136 Earle St|New Bedford|MA|02746|(508) 992-9892
+o49720797466944|First Spiritualist Church Of Onset|41.7453|-70.6585||17 Highland Ave|Onset|MA|02558|(774) 454-3985|http://www.church1.org/
+o49909033838918|Victory Baptist Church|41.6421|-70.9053|baptist|7 Park Ave|Fairhaven|MA|02719|(508) 997-4388|http://www.vbc1976.com/
+o5020818387856|Our Lady of the Annunciation Chapel|41.6687|-70.1284|catholic|187 Upper County Road|Dennis Port|MA|02639|(508) 432-4000|https://holytrinitycapecod.org
+o53953749390834|Community of Jesus|41.7988|-70.0067||5 Bay View Dr|Orleans|MA|02653|(508) 255-1094|http://www.communityofjesus.org/
+o56619830046404|Iglesia Evangelica Metodista Getsemani|41.6189|-70.9233||109 1/2 County St|New Bedford|MA|02744|(774) 328-4081||||es
+o5771843892998|New Day Ministries Community Church|41.6334|-70.4590|nondenom|11 Cape Dr Ste 9|Mashpee|MA|02649||http://www.newdayministries.org
+o58006715669997|Lighthouse Cape Cod Church|41.6654|-70.2891||90 Hinckley Rd|Barnstable|MA|02601|(508) 862-8060|http://www.prajesus.com/
+o58619880270539|Onset Foursquare Church|41.7461|-70.6624|pentecostal|301 Onset Ave|Wareham|MA|02538|(508) 291-1595|http://www.peopleofgateway.com/
+o59564540403112|Federated Church|41.4569|-70.6105||45 Summer St|Vineyard Haven|MA|02568|(508) 627-4421|http://federatedchurchmv.org
+o60636500908027|MVCMA Tabernacle|41.4555|-70.5602||Martha's Vineyard|Oak Bluffs|MA|02557|(508) 693-0525|http://www.mvcma.org
+o60809334544954|Saint Kateri|41.9215|-70.7203||140 S Meadow Rd|Plymouth|MA|02360|(508) 747-5464|http://saintkateriplymouth.org
+o62008077234949|Brave Foursquare Church|41.9857|-70.9903|pentecostal|340 Pleasant St|Bridgewater|MA|02324|(508) 697-6625|http://faithchapelbridgewater.yolasite.com
+o63492733256154|Union Chapel of Hyannis Port|41.6319|-70.3039||15 Wachusett Ave|Barnstable|MA|02647|(508) 534-8720
+o64113673249718|Grace and Faith Anglican Church|41.9617|-70.9832|episcopal|1095 South St|Bridgewater|MA|02324|(401) 663-4298|http://www.graceanglicanchurchbridgewater.org/
+o64343154313403|North Baptist Church|41.6468|-70.9317|baptist|750 County St|New Bedford|MA|02740|(508) 999-5007|http://nbaptistchurchnb.org
+o65238332164446|United House of Prayer-All|41.6370|-70.9363||419 Kempton St|New Bedford|MA|02740|(508) 999-4715|http://unitedhouseofprayerall.placeweb.site
+o6562233559505|Iglesia Rebaño Casa de Adoracion|41.6367|-70.9296||205 Middle St|New Bedford|MA|02740|(774) 202-1117||||es
+o66961161423265|#4CapeCod - Ig. Quadrangular|41.6517|-70.3156||25 Lincoln Rd|Hyannis|MA|02601||https://4capecod.com/
+o6703346771371|St Philip's Episcopal Church|41.6586|-70.8079|episcopal|34 Water St|Mattapoisett|MA|02739
+o67723461217331|Lagoinha Cape Cod Church|41.6648|-70.2991||58 Corporation St|Barnstable|MA|02601|(603) 509-6104
+o67772142161425|Christian Fellowship Center|41.6895|-70.9400|pentecostal|822 Church St|New Bedford|MA|02745|(508) 995-9996|http://www.cfcnewbedford.org/
+o67970703012055|Haven Baptist Church|41.6375|-70.9310|baptist|519 County St|New Bedford|MA|02740|(508) 992-1186|http://havenbaptistchurch.org
+o68135786222295|Friends of South Pond Chapel|41.9097|-70.6441||211 Long Pond Rd|Plymouth|MA|02360|(508) 746-3555|http://www.fbcplymouth.com/
+o68520683909316|The Inter-church Council Of Greater New Bedford|41.6342|-70.9245||128 Union St Ste 100|New Bedford|MA|02740|(508) 993-6242
+o7079864614952|Fall River Diocese|41.6630|-70.3427|catholic|97 Hayes Rd|Barnstable|MA|02632|(508) 775-8191|http://www.fallriverdiocese.org
+o71032748252037|Long Plain United Methodist Church|41.7395|-70.8969|methodist|1215 Main St|Acushnet|MA|02743|(508) 763-5044|https://lpumc.church/
+o72293505034988|Canaan Bilingual Seventh-day Adventist Church|41.6560|-70.2567|adventist|204 MA-28|Yarmouth|MA|02673|(508) 827-1497
+o7313701344623|St Martin's Episcopal Church|41.6206|-70.9240|episcopal|136 Rivet St|New Bedford|MA|02744|(508) 994-8972|http://Stmartinsnb.org/
+o73927937531539|Comunidade Evangelica do Cape Cod|41.6520|-70.2141||845 MA-28|Yarmouth|MA|02664|(774) 810-8208|https://linktr.ee/comunidade.capecod
+o75982873465671|Primeira Igreja Batista Brasileira em Plymouth|41.9724|-70.6819||5 Castle St|Plymouth|MA|02360|(508) 830-0076
+o7617945172953|North Falmouth Congregational Church|41.6426|-70.6180|ucc|155 Old Main Rd|Falmouth|MA|02556|(508) 563-2177|http://northfalmouthucc.com/
+o78208200642736|Temple of Restoration|41.6213|-70.9272|baptist|60 Thompson St|New Bedford|MA|02740|(508) 993-0582|http://www.restorationtime.com/
+o7847051585667|Cornerstone Community Church|41.8097|-70.9750|nondenom|111 Highland Rd|Lakeville|MA|02347|(508) 946-0933
+o79441669208051|Iglesia De Cristo Misionera New Bedford|41.6514|-70.9307||160 Weld St 1ST FLOOR|New Bedford|MA|02740|(508) 567-2696|http://icm1c.org/|||es
+o81182197465673|People's Christian Church|41.6834|-70.9225||2240 Acushnet Ave|New Bedford|MA|02745|(508) 998-1296|https://peopleschristian.com/
+o8637275270776|Faith Community Church|41.4172|-70.5825|nondenom||Oak Bluffs|MA|02568|(508) 338-7158
+o86649108593934|South Congregational Church|41.6457|-70.3465|ucc|565 Main St|Barnstable|MA|02632|(508) 775-8332|http://southcongregationalchurch-centerville.org/
+o86844011869831|First Congregational Church Of Yarmouth|41.7261|-70.1869|ucc|Route 6|Yarmouth Port|MA|02675|(508) 362-6977
+o87519163431206|Sacred Heart Church|41.8932|-70.9149|catholic|340 Centre St|Middleboro|MA|02346|(508) 947-0444|http://cranberrycatholic.org
+o87886242827840|South Yarmouth United Methodist Church|41.6665|-70.1858|methodist|318 Old Main St|South Yarmouth|MA|02664|(508) 398-9482|http://www.syumc.org/
+o87944435501129|Seamen's Bethel Church|41.6352|-70.9237||15 Johnny Cake Hl|New Bedford|MA|02740|(508) 992-3295|https://seamensbethel.org
+o88335252496016|Our Lady of Angels Feast Grounds|41.6631|-70.9065|catholic|7 Jesse St|Fairhaven|MA|02719|(508) 990-0502|https://www.clministry.com
+o89651334201453|St Mary Of Magdala Church|41.6680|-70.0919||326 Lower County Rd|Harwich Port|MA|02646|(508) 432-0027|http://www.stmaryofmagdalachurch.org
+o90518886602534|Swift Memorial United Methodist Church|41.7771|-70.5324|methodist|10 Williston Rd|Sagamore Beach|MA|02562|(508) 888-0170
+o95795501543034|Victory Chapel|41.6813|-70.3003||320 Kidd's Hill Rd|Barnstable|MA|02601|(508) 778-2350|http://www.victorychapel.com
+o98701757338534|New Testament Baptist Church|41.6764|-70.2493|baptist|491 Higgins Crowell Rd|Yarmouth|MA|02673|(508) 771-3276|http://www.ntbcfl.org
+o99773509836105|Centro Cristiano Emanuel|41.6333|-70.9301||430 County St|New Bedford|MA|02740|(508) 229-3507|https://emanuelinternacional.com
 r8793143|Quaker Meeting House|41.6011|-70.6364|quaker|572 West Falmouth Highway|Falmouth|MA|02574||||w
 w1548191082|New Hope Chapel|41.9150|-70.6548||6 Joshua's Way|Plymouth|MA|02360|(508) 830-4644|https://www.newhopeplymouth.com/
-w196423548|Congregational Church|41.6867|-70.0762|ucc||Harwich|MA|||https://www.firstchurchofharwich.org/
-w196424043|Holy Trinity Church|41.6699|-70.1004|catholic|246 Route 28|West Harwich|MA|||https://holytrinitycapecod.org/
-w196424708|Pilgrim Congregational Church|41.6674|-70.0764|ucc|527 Route 28|Harwich Port|MA|||http://www.pilgrimchurchharwichport.com/|Su 10:00
-w196442039|First Church|41.9983|-70.0546||3 First Parish Lane|Truro|MA
+w196423548|Congregational Church|41.6867|-70.0762|ucc|697 Main St|Harwich|MA|02645|(508) 432-1053|https://www.firstchurchofharwich.org/
+w196424043|Holy Trinity Church|41.6699|-70.1004|catholic|246 Route 28|West Harwich|MA|02671|(508) 432-4000|https://holytrinitycapecod.org/
+w196424708|Pilgrim Congregational Church|41.6674|-70.0764|ucc|527 Route 28|Harwich Port|MA|02646|(508) 432-1668|http://www.pilgrimchurchharwichport.com/|Su 10:00
+w196442039|First Church|41.9983|-70.0546|ucc|3 First Parish Lane|Truro|MA|02666|(508) 388-4889|http://www.firstparishtruro.com/
 w196513218|Saint Francis Xavier Parish|41.6834|-70.9096|catholic|125 Main Street|Acushnet|MA|02743|(508) 995-7600|https://www.sfxparish.com/
 w207989218|Saint Joseph's Chapel|41.5278|-70.6707|catholic|37 Millfield Street|Falmouth|MA
 w211859476|Brazilian Assembly of God|41.6838|-70.2818|pentecostal|959 Mary Dunn Road|Hyannis|MA
-w211859504|The Federated Church of Hyannis|41.6542|-70.2816||320 Main Street|Hyannis|MA|02601||https://federatedchurch.org/
-w211860740|Saint Francis Xavier Church|41.6494|-70.2865||341;347 South Street|Hyannis|MA
-w211868870|St. Mary's Church|41.7038|-70.3088|||Barnstable Village|MA
+w211859504|The Federated Church of Hyannis|41.6542|-70.2816||320 Main Street|Hyannis|MA|02601|(508) 775-0298|https://federatedchurch.org/
+w211860740|Saint Francis Xavier Church|41.6494|-70.2865|catholic|341;347 South Street|Hyannis|MA|02601|(508) 775-0818|https://sfxhyannis.org/
+w211868870|St. Mary's Church|41.7038|-70.3088|episcopal|3055 Main St|Barnstable Village|MA|02630|(508) 362-3977|http://www.stmarysbarnstable.org/
 w211873582|Harbor Church|41.6591|-70.3220||957 Falmouth Road|Hyannis|MA|02601|(508) 827-6564|https://www.harborchurch.com/
 w211876250|Saint George Greek Orthodox Church|41.6595|-70.3285|orthodox|1130 Falmouth Road|Centerville|MA|02632|(508) 775-3045|https://www.stgeorge-capecod.com/
-w211880127|Agape Ministries|41.6577|-70.3492||20 Camp Opechee Road|Centerville|MA
-w211880910|1st Luthern Church|41.6964|-70.3528||1663 Main Street|West Barnstable|MA
-w211886744|Christ Chapel|41.6774|-70.3702|baptist|1200 Old Stage Road|West Barnstable|MA
-w211943114|St. Peter's Church and Nursery School|41.6208|-70.3736||421 Wianno Avenue|Osterville|MA
-w211946223|Our Lady of the Assumption|41.6266|-70.3827|catholic|86 Wianno Avenue|Osterville|MA
+w211880127|Agape Ministries|41.6577|-70.3492||20 Camp Opechee Road|Centerville|MA|02632|(508) 360-4767|https://www.instagram.com/agapeministrieshyannis/
+w211880910|1st Luthern Church|41.6964|-70.3528|lutheran|1663 Main Street|West Barnstable|MA|02668|(508) 362-3161|https://firstcapecod.org/
+w211886744|Christ Chapel|41.6774|-70.3702|baptist|1200 Old Stage Road|West Barnstable|MA|02632|(508) 420-1200|http://www.christchapelcapecod.org/
+w211943114|St. Peter's Church and Nursery School|41.6208|-70.3736|episcopal|421 Wianno Avenue|Osterville|MA|02655|(508) 428-3561
+w211946223|Our Lady of the Assumption|41.6266|-70.3827|catholic|86 Wianno Avenue|Osterville|MA|02655|(508) 428-2011|http://www.assumption-capecod.org/
 w211946690|1717 Meetinghouse Church|41.6985|-70.3839|||West Barnstable|MA
-w211947560|Osterville Baptist Church|41.6285|-70.3854|baptist|824 Main Street Osterville|Barnstable|MA|02655
-w211950207|Cape Cod Church of Christ|41.6776|-70.3917|churchofchrist|493 Race Lane|Marstons Mills|MA|02648
-w211953992|Community Church|41.6542|-70.4115|nondenom|2135 Main Street|Marstons Mills|MA
+w211947560|Osterville Baptist Church|41.6285|-70.3854|baptist|824 Main Street Osterville|Barnstable|MA|02655|(508) 428-2787|http://www.OstervilleBaptist.org/
+w211950207|Cape Cod Church of Christ|41.6776|-70.3917|churchofchrist|493 Race Lane|Marstons Mills|MA|02648|(508) 428-8799|http://www.capecodchurchofchrist.org/index.php
+w211953992|Community Church|41.6542|-70.4115|nondenom|2135 Main Street|Marstons Mills|MA|02648|(508) 428-7974
 w211958867|Parsonage of Cotuit Federated Church|41.6183|-70.4344||868 Main Street|Cotuit|MA
-w211959331|Cotuit Federated Church|41.6179|-70.4365|methodist|40 School Street|Cotuit|MA|02635||https://www.cotuitfederatedchurch.org/|Su 10:00|w
-w211963086|Saint Michael the Archangel Orthodox Church|41.6364|-70.4497|orthodox|62 Main Street|Cotuit|MA|02635||https://stmichaelcapecod.org/|Su 10:00
+w211959331|Cotuit Federated Church|41.6179|-70.4365|methodist|40 School Street|Cotuit|MA|02635|(508) 428-6163|https://www.cotuitfederatedchurch.org/|Su 10:00|w
+w211963086|Saint Michael the Archangel Orthodox Church|41.6364|-70.4497|orthodox|62 Main Street|Cotuit|MA|02635|(508) 420-1113|https://stmichaelcapecod.org/|Su 10:00
 w211963820|Gateway Christian Center|41.6350|-70.4605||4966 Falmouth Road|Cotuit|MA|02635|||Su 10:00
-w212144232|Bourne Methodist Church|41.7429|-70.5964|methodist|37 Sandwich Road|Bourne|MA
-w212191604|Cape Cod Bible Alliance|41.7753|-70.0263||3600 Main Street|Orleans|MA
-w212197505|Trinity Lutheran Church|41.7605|-70.0846|lutheran|1883 Main Street|Brewster|MA
-w212197522|Brewster Baptist Church|41.7591|-70.0845|baptist|1848 Main Street|Brewster|MA
-w212200660|Our Lady of the Cape Church|41.7436|-70.1247|catholic|468 Stony Brook Road|Brewster|MA
-w212207890|Saint Basil's Chapel|41.9868|-70.9689||122 Park Avenue|Bridgewater|MA
-w212209064|Bridgewater New Jerusalem Church|41.9885|-70.9762||2 Bedford Street|Bridgewater|MA|||https://www.bridgewaternewchurch.org/
-w212209156|Central Square Congregational Church|41.9895|-70.9769|ucc|71 Central Square|Bridgewater|MA|||https://csccucc.org/
-w212321656|United Parish of Carver|41.8875|-70.7686||115 Main Street|Carver|MA|02330
-w212353558|Our Lady of Grace Catholic Church|41.6849|-70.0195|catholic|60 Meetinghouse Road|South Chatham|MA
+w212144232|Bourne Methodist Church|41.7429|-70.5964|methodist|37 Sandwich Road|Bourne|MA|02532|(508) 759-4898|https://bcwfparish.org/
+w212191604|Cape Cod Bible Alliance|41.7753|-70.0263||3600 Main Street|Orleans|MA|02631|(508) 896-2453|http://www.capecodbiblealliance.org/
+w212197505|Trinity Lutheran Church|41.7605|-70.0846|lutheran|1883 Main Street|Brewster|MA|02631|(508) 896-3396|http://CapeCodLutheran.org/
+w212197522|Brewster Baptist Church|41.7591|-70.0845|baptist|1848 Main Street|Brewster|MA|02631|(508) 896-3381|https://www.brewsterbaptistchurch.org/
+w212200660|Our Lady of the Cape Church|41.7436|-70.1247|catholic|468 Stony Brook Road|Brewster|MA|02631|(508) 385-3252|http://www.ourladyofthecape.org
+w212207890|Saint Basil's Chapel|41.9868|-70.9689|catholic|122 Park Avenue|Bridgewater|MA|02324|(508) 697-1346|http://stbasilchapel.placeweb.site/
+w212209064|Bridgewater New Jerusalem Church|41.9885|-70.9762||2 Bedford Street|Bridgewater|MA|02324|(508) 697-3068|https://www.bridgewaternewchurch.org/
+w212209156|Central Square Congregational Church|41.9895|-70.9769|ucc|71 Central Square|Bridgewater|MA|02324|(508) 697-6016|https://csccucc.org/
+w212321656|United Parish of Carver|41.8875|-70.7686||115 Main Street|Carver|MA|02330|(508) 866-4493
+w212353558|Our Lady of Grace Catholic Church|41.6849|-70.0195|catholic|60 Meetinghouse Road|South Chatham|MA|02657
 w212353687|Redemption Rock|41.6877|-70.0209||195 Meetinghouse Road|South Chatham|MA|||https://redemptionrock.net/
-w212628832|Dennis Union Church|41.7373|-70.1918||713 Route 6a|Dennis|MA
-w212973992|Federated Church|41.3884|-70.5151|||Edgartown|MA
-w212973999|Saint Elizabeth Church|41.3900|-70.5152||86 Main Street|Edgartown|MA
-w213070099|Falmouth Baptist Church|41.5501|-70.5989|baptist|60 Central Park Court|Falmouth|MA
-w213071138|Saint Thomas Chapel|41.5450|-70.6027||440 Grand Avenue|Falmouth|MA|02541
-w213072359|Saint Patrick Church|41.5519|-70.6087|catholic|501 Main Street|Falmouth|MA|02540
-w213073401|Wesley Church|41.5595|-70.6111||270 Gifford Street|Falmouth|MA
-w213077508|First Congregational Church|41.5545|-70.6188|ucc|68 Main Street|Falmouth|MA
-w213077597|Saint Barnabas's Episcopal Church|41.5532|-70.6190|episcopal|91 Main Street|Falmouth|MA|02540
+w212628832|Dennis Union Church|41.7373|-70.1918||713 Route 6a|Dennis|MA|02638|(508) 385-3543|http://www.duchurch.org/
+w212973992|Federated Church|41.3884|-70.5151|nondenom|45 S Summer St|Edgartown|MA|02539|(508) 627-4421|http://www.federatedchurchmv.org
+w212973999|Saint Elizabeth Church|41.3900|-70.5152||86 Main Street|Edgartown|MA|02539|(508) 627-5017|http://goodshepherdmv.com
+w213070099|Falmouth Baptist Church|41.5501|-70.5989|baptist|60 Central Park Court|Falmouth|MA|02540|(508) 548-3260|http://www.falmouthbaptist.com
+w213071138|Saint Thomas Chapel|41.5450|-70.6027|catholic|440 Grand Avenue|Falmouth|MA|02541|(508) 548-1065|http://www.stpatricksonline.org
+w213072359|Saint Patrick Church|41.5519|-70.6087|catholic|501 Main Street|Falmouth|MA|02540|(508) 548-1065|http://www.stpatricksonline.org
+w213073401|Wesley Church|41.5595|-70.6111|methodist|270 Gifford Street|Falmouth|MA|02540|(508) 548-3050|http://www.jwumcfalmouth.org
+w213077508|First Congregational Church|41.5545|-70.6188|ucc|68 Main Street|Falmouth|MA|02540|(508) 548-3700|http://www.firstcongregationalfalmouth.org/
+w213077597|Saint Barnabas's Episcopal Church|41.5532|-70.6190|episcopal|91 Main Street|Falmouth|MA|02540|(508) 548-3863|http://www.stbfalmouth.org/
 w213090336|Church of the Messiah|41.5222|-70.6627|episcopal|22 Church Street|Woods Hole|MA|02543|(508) 548-2145|https://www.churchofthemessiahwoodshole.org/
 w213340976|Cuttyhunk Union Methodist Church|41.4213|-70.9297|methodist||New Bedford|MA
 w213671789|St. Mark of Ephesus Orthodox Church|41.9948|-70.7380|orthodox|261 Main Street|Kingston|MA|02364|(508) 927-6220|https://stmarkofephesusma.org/|Su 10:00
-w213679232|Lakeville Church of the Nazarene|41.8541|-70.9399|nazarene|180 Main Street|Lakeville|MA
-w213679393|Saints Martha and Mary Church|41.8382|-70.9449||354 Bedford Street|Lakeville|MA
-w213827952|Saint Marys Our Lady of the Isle Roman Catholic Church|41.2838|-70.0985|catholic|3 Federal Street|Nantucket|MA
-w213828441|Saint Pauls Episcopal Church|41.2819|-70.0992|episcopal|16 Fair Street|Nantucket|MA
-w213828665|Nantucket United Methodist Church|41.2833|-70.0999|methodist|2 Centre Street|Nantucket|MA
-w213830340|First Congregational Church|41.2860|-70.1020|ucc|62 Centre Street|Nantucket|MA
+w213679232|Lakeville Church of the Nazarene|41.8541|-70.9399|nazarene|180 Main Street|Lakeville|MA|02347|(508) 946-5287|http://thelcn.org/
+w213679393|Saints Martha and Mary Church|41.8382|-70.9449|catholic|354 Bedford Street|Lakeville|MA|02347|(508) 947-2107|http://cranberrycatholic.org
+w213827952|Saint Marys Our Lady of the Isle Roman Catholic Church|41.2838|-70.0985|catholic|3 Federal Street|Nantucket|MA|02554|(508) 228-0100|http://stmarysnantucket.org/
+w213828441|Saint Pauls Episcopal Church|41.2819|-70.0992|episcopal|16 Fair Street|Nantucket|MA|02554|(508) 228-0916|http://www.stpaulschurchnantucket.org/
+w213828665|Nantucket United Methodist Church|41.2833|-70.0999|methodist|2 Centre Street|Nantucket|MA|02554|(508) 228-1882|http://www.nantucketmethodistchurch.com
+w213830340|First Congregational Church|41.2860|-70.1020|ucc|62 Centre Street|Nantucket|MA|02554|(508) 228-0950|http://www.nantucketfcc.org/
 w214250228|Bass River Community Baptist Church|41.6594|-70.1994|baptist|88 Old Main Street|South Yarmouth|MA
-w214252151|Chapel of Our Lady of the Highway|41.6595|-70.2044|catholic|1044 Main Street|South Yarmouth|MA|02664||https://www.stpiusxsy.com/mass-schedule
-w214267093|First Congressional Church|41.7060|-70.2390||329 Route 6a|Yarmouth|MA
-w214268673|West Yarmouth Congregational Church|41.6506|-70.2458|ucc|383 Main Street|West Yarmouth|MA|02673
-w214505170|Mashpee Congregational Church|41.5671|-70.4706|ucc|259 Shore Drive|Mashpee Neck|MA
-w214507772|Old Indian Church|41.6249|-70.4801||410 Meetinghouse Road|Mashpee|MA
+w214252151|Chapel of Our Lady of the Highway|41.6595|-70.2044|catholic|1044 Main Street|South Yarmouth|MA|02664|(508) 398-2248|https://www.stpiusxsy.com/mass-schedule
+w214267093|First Congressional Church|41.7060|-70.2390|ucc|329 Route 6a|Yarmouth|MA|02675|(508) 362-6977|http://www.fccyarmouth.org/
+w214268673|West Yarmouth Congregational Church|41.6506|-70.2458|ucc|383 Main Street|West Yarmouth|MA|02673|(508) 775-0891|http://wyccucc.org
+w214505170|Mashpee Congregational Church|41.5671|-70.4706|ucc|259 Shore Drive|Mashpee Neck|MA|02649|(508) 477-9211|http://mashpeecongregationalchurch.org/
+w214507772|Old Indian Church|41.6249|-70.4801||410 Meetinghouse Road|Mashpee|MA|02649|(508) 477-0208|https://old-indian-meeting-house.hub.biz
 w214508094|Mashpee Baptist Church|41.6476|-70.4818|baptist|27 Great Neck Road North|Mashpee|MA|02649|(508) 477-1330|http://www.mashpeebaptistchurch.com/
-w214564833|Central United Methodist Church|41.8938|-70.9107|methodist|14 School Street|Middleborough|MA|||https://www.middleboroumc.com/
-w214565029|Church of Our Saviour|41.8928|-70.9117||120 Center Street|Middleborough|MA|||https://cosmiddleboro.org/
-w214569981|North Congregational Church|41.9326|-70.9805|ucc|38 Plymouth Street|Middleborough|MA|02346
+w214564833|Central United Methodist Church|41.8938|-70.9107|methodist|14 School Street|Middleborough|MA|02346|(508) 947-2612|https://www.middleboroumc.com/
+w214565029|Church of Our Saviour|41.8928|-70.9117|episcopal|120 Center Street|Middleborough|MA|02346|(508) 947-1900|https://cosmiddleboro.org/
+w214569981|North Congregational Church|41.9326|-70.9805|ucc|38 Plymouth Street|Middleborough|MA|02346|(508) 947-0732|http://www.nccuccmiddleboro.org/
 w214671235|St. John the Baptist Church|41.6271|-70.9269|baptist||New Bedford|MA|||||w
-w214673000|St. Anthony of Padue|41.6602|-70.9284||1359 Acushnet Avenue|New Bedford|MA||(508) 993-1691|https://www.saintanthonynewbedford.com/
+w214673000|St. Anthony of Padue|41.6602|-70.9284|catholic|1359 Acushnet Avenue|New Bedford|MA|02746|(508) 993-1691|https://www.saintanthonynewbedford.com/
 w214680127|Center Trinity United Methodist Church|41.6356|-70.9310|methodist|230 Elm Street|New Bedford|MA|02741|||closed
-w214682061|St. Gabriel the Archangel Parish|41.6827|-70.9311|catholic|359 Tarkiln Hill Road|Acushnet|MA
-w214712079|New Bedford First Church of the Nazarene|41.6502|-70.9645|nazarene|764 Hathaway Road|New Bedford|MA|02740
-w214923140|Union Chapel|41.4546|-70.5582|nondenom|55 Narragansett Avenue|Oak Bluffs|MA
-w215736745|Church of the Pilgrimage|41.9559|-70.6647||15 Town Square|Plymouth|MA|02360
-w215736763|First Parish Church|41.9554|-70.6649||19 Town Square|Plymouth|MA
-w215740797|Pilgrim Reformed Bible Church|41.9770|-70.6873|baptist|363 Court Street|Plymouth|MA|02360||https://pilgrimreformed.weebly.com/
-w215855302|First Congregational Church|41.7316|-70.8226|ucc|7 Constitution Way|Rochester|MA
-w215934384|Calvary Chapel Cape Cod|41.7179|-70.4856|nondenom|10 Jan Sebastian Drive|Sandwich|MA|02563
-w215936004|St. John's|41.7576|-70.4959|episcopal|159;159-161 Main Street|Sandwich|MA|02563
-w215936545|The Congregational Church|41.7577|-70.4994|ucc|136 Main Street|Sandwich|MA
-w216360888|First Baptist Church|41.4543|-70.6045|baptist||Vineyard Haven|MA
-w216361342|Saint Augustine's Church|41.4557|-70.6065|catholic|56 Franklin Street|Tisbury|MA
-w216364111|Vineyard Assembly of God|41.4389|-70.6313|pentecostal|1048 State Road|Tisbury|MA
-w217066948|Our Lady of Lourdes|41.9275|-70.0132|catholic|479 Old Kings Highway|Wellfleet|MA
-w217100064|West Tisbury Congregational Church|41.3813|-70.6750|ucc|1051 State Road|West Tisbury|MA
+w214682061|St. Gabriel the Archangel Parish|41.6827|-70.9311|catholic|359 Tarkiln Hill Road|Acushnet|MA|02745|(508) 995-3593|http://www.stgabrielnb.org/
+w214712079|New Bedford First Church of the Nazarene|41.6502|-70.9645|nazarene|764 Hathaway Road|New Bedford|MA|02740|(508) 994-8724|http://nbfirst.org/
+w214923140|Union Chapel|41.4546|-70.5582|nondenom|55 Narragansett Avenue|Oak Bluffs|MA|02557|(508) 693-5350|https://www.eventseeker.com/venue/756684-union-chapel-marthas-vineyard
+w215736745|Church of the Pilgrimage|41.9559|-70.6647||15 Town Square|Plymouth|MA|02360|(508) 746-3026|https://www.churchofthepilgrimage.org/
+w215736763|First Parish Church|41.9554|-70.6649||19 Town Square|Plymouth|MA|02360|(508) 747-1606|http://www.firstparishplymouthuu.org/
+w215740797|Pilgrim Reformed Bible Church|41.9770|-70.6873|baptist|363 Court Street|Plymouth|MA|02360|(508) 813-6216|https://pilgrimreformed.weebly.com/
+w215855302|First Congregational Church|41.7316|-70.8226|ucc|7 Constitution Way|Rochester|MA|02770|(508) 763-4314|http://www.rochestercongregational.com/
+w215934384|Calvary Chapel Cape Cod|41.7179|-70.4856|nondenom|10 Jan Sebastian Drive|Sandwich|MA|02563|(774) 413-5322|http://www.calvarychapelcapecod.org/
+w215936004|St. John's|41.7576|-70.4959|episcopal|159;159-161 Main Street|Sandwich|MA|02563|(508) 888-2828|https://stjohnssandwich.org/
+w215936545|The Congregational Church|41.7577|-70.4994|ucc|136 Main Street|Sandwich|MA|02563|(508) 888-0434|https://www.youtube.com/firstchurchsandwichucc
+w216360888|First Baptist Church|41.4543|-70.6045|baptist|43 Spring St|Vineyard Haven|MA|02568|(508) 693-1539|http://firstbaptistvineyardhaven.org
+w216361342|Saint Augustine's Church|41.4557|-70.6065|catholic|56 Franklin Street|Tisbury|MA|02568|(508) 693-0342|http://goodshepherdmv.com
+w216364111|Vineyard Assembly of God|41.4389|-70.6313|pentecostal|1048 State Road|Tisbury|MA|02568|(508) 696-7576|http://www.vineyardag.com/
+w217066948|Our Lady of Lourdes|41.9275|-70.0132|catholic|479 Old Kings Highway|Wellfleet|MA|02667|(508) 349-2222|http://www.ololwellfleet.org
+w217100064|West Tisbury Congregational Church|41.3813|-70.6750|ucc|1051 State Road|West Tisbury|MA|02575|(508) 693-2842|http://www.wtcongregationalchurch.org/
 w217100103|Mayhew Chapel|41.4236|-70.6756||120 Christiantown Road|West Tisbury|MA
-w351460578|Osterville Methodist Church|41.6346|-70.3890|methodist|57 Pond Street|Barnstable|MA|02655
-w498598696|Saint Bonaventure Parish|41.9113|-70.5524||801 State Road|Plymouth|MA|02360
-w618564665|St. Mary's Catholic Church|41.6628|-70.9081|catholic|440 Main Street|Fairhaven|MA|02719
+w351460578|Osterville Methodist Church|41.6346|-70.3890|methodist|57 Pond Street|Barnstable|MA|02655|(508) 428-2811|http://www.ostervillechurch.com/
+w498598696|Saint Bonaventure Parish|41.9113|-70.5524|catholic|801 State Road|Plymouth|MA|02360|(508) 224-3636|http://www.stbonaventureplymouth.org/
+w618564665|St. Mary's Catholic Church|41.6628|-70.9081|catholic|440 Main Street|Fairhaven|MA|02719|(508) 992-7300|https://www.osvhub.com/stmarysfairhaven/giving/funds

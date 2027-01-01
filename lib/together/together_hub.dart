@@ -6,6 +6,7 @@ import 'package:flutter/material.dart';
 
 import '../data/bible_repository.dart';
 import '../data/user_data.dart';
+import '../guide/guide.dart';
 import '../i18n/i18n.dart';
 import '../messages/messages_api.dart' show Unread;
 import '../plans/group_plans.dart';
@@ -94,6 +95,14 @@ class TogetherHub extends StatelessWidget {
               onTap: open,
             ),
           if (LiveHooks.open case final open?) ...[
+            GalleryRow(
+              leading: const Icon(Icons.church_outlined),
+              title: t('Church directory and map'),
+              under: t(
+                'Every church, by name, by place or A to Z, and the way there',
+              ),
+              onTap: () => Guide.open?.call(context, 'riders/findchurch'),
+            ),
             GalleryRow(
               leading: const Icon(Icons.ring_volume_outlined),
               title: t('Pray with me now'),

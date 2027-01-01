@@ -1,176 +1,591 @@
-n1040808757|Hilltop Baptist|38.8575|-104.6996|baptist||Colorado Springs|CO
-n1113016764|Northside Church of Christ|38.9219|-104.7209|churchofchrist||Colorado Springs|CO
-n1113018098|Nor'wood Bible Church|38.9166|-104.7268|nondenom||Colorado Springs|CO
-n1113030961|New Life Midtown|38.9054|-104.7396|||Colorado Springs|CO
-n1113037293|Bethel Lutheran Church|38.9069|-104.7354|lutheran||Colorado Springs|CO
+n1040808757|Hilltop Baptist|38.8575|-104.6996|baptist|6915 Palmer Park Blvd|Colorado Springs|CO|80915|(719) 597-1880|https://hilltopbaptistcos.com/home
+n1113016764|Northside Church of Christ|38.9219|-104.7209|churchofchrist|6180 Templeton Gap Rd|Colorado Springs|CO|80923|(719) 598-8722|https://www.springschurchofchrist.org/
+n1113018098|Nor'wood Bible Church|38.9166|-104.7268|nondenom|5865 Templeton Gap Rd|Colorado Springs|CO|80923|(719) 597-8422|http://www.norwood.org/
+n1113030961|New Life Midtown|38.9054|-104.7396||5090 Austin Bluffs Pkwy|Colorado Springs|CO|80918|(719) 357-9250|https://midtown.newlifechurch.org/
+n1113037293|Bethel Lutheran Church|38.9069|-104.7354|lutheran|4925 Farmingdale Dr|Colorado Springs|CO|80917|(719) 570-9800|http://www.bethellutheran.net/
 n11914366057|The Church of Pentecost USA|38.7886|-104.7533|pentecostal|3015 Jet Wing Drive|Colorado Springs|CO|80916
-n12134296603|Trace Church|38.9167|-104.8201|||Colorado Springs|CO
-n12291213195|The Church of God|38.2440|-104.6677|pentecostal||Pueblo|CO
-n12329351781|Agape Korean Church|38.8473|-104.7289||5312 Galley Road|Colorado Springs|CO|80915|(719) 661-7646||||ko
-n12329351782|Vanguard Church Central|38.8888|-104.7590||3950 North Academy Boulevard|Colorado Springs|CO|80917|||Su 09:00,11:00
+n12134296603|Trace Church|38.9167|-104.8201||5805 Mark Dabling Blvd|Colorado Springs|CO|80919|(719) 900-8145|https://www.youtube.com/@TraceChurch
+n12291213195|The Church of God|38.2440|-104.6677|pentecostal|42 Pennwood Ln|Pueblo|CO|81005|(719) 334-1728|http://thechurchofgod.org/
+n12329351781|Agape Korean Church|38.8473|-104.7289||5312 Galley Road|Colorado Springs|CO|80915|(719) 661-7646|http://www.agapecos.org/|||ko
+n12329351782|Vanguard Church Central|38.8888|-104.7590||3950 North Academy Boulevard|Colorado Springs|CO|80917|(719) 591-8800|https://www.vanguardchurch.org/|Su 09:00,11:00
 n12329351783|Iglesia Palabra Viva y Eficaz|38.8888|-104.7581||3950 North Academy Boulevard|Colorado Springs|CO|80917|(719) 465-9483||||es
 n12333442754|Charis Christian Center|38.9833|-104.7897|nondenom|10285 Federal Drive|Colorado Springs|CO|80908|(719) 227-0380|https://www.charischristiancenter.com|Su 08:30,10:30; We 19:00
-n12335245531|Cowboy Church|38.8278|-104.8419|||Colorado Springs|CO
-n12478967183|First United Methodist Church|38.2769|-104.6109|methodist||Pueblo|CO
-n12540229765|Spirit Life Restoration|38.7746|-104.7806||1036 Maxwell Street|colorado springs|CO|80906
-n12743743357|Korean Glory Full Gospel Church|38.8541|-104.7303|pentecostal||Colorado Springs|CO||||||ko
+n12335245531|Cowboy Church|38.8278|-104.8419||410F S 8th St|Colorado Springs|CO|80905|(719) 522-0220|http://www.integritycowboychurch.org
+n12478967183|First United Methodist Church|38.2769|-104.6109|methodist|310 W 11th St|Pueblo|CO|81003|(719) 544-1917|http://www.firstumcpueblo.org/
+n12540229765|Spirit Life Restoration|38.7746|-104.7806||1036 Maxwell Street|colorado springs|CO|80906|(719) 391-1048|https://www.spiritliferestorationchurch.org/contact-us
+n12743743357|Korean Glory Full Gospel Church|38.8541|-104.7303|pentecostal|5235 Palmer Park Blvd|Colorado Springs|CO|80915|(719) 550-9191|http://ag.org|||ko
 n12786171746|Hope Church CO|38.8414|-104.7475||593 North Murray Boulevard|Colorado Springs|CO|80915|(719) 499-8155||Su 09:45-11:45; We 19:00-20:30||es
-n12790896378|Abundant Life Ministries|38.2901|-104.5936|||Pueblo|CO|||https://www.abundantlifepueblo.com/
+n12790896378|Abundant Life Ministries|38.2901|-104.5936||1001 Constitution Rd|Pueblo|CO|81001|(719) 546-1522|https://www.abundantlifepueblo.com/
 n12802437553|Pueblo Divine Science Church|38.2569|-104.6233||115 East Routt Avenue|Pueblo|CO|81004|(719) 543-0812|https://pueblodivinescience.org/
 n12802767679|World Mission Society Church of God|38.2559|-104.6220|pentecostal|217 East Routt Avenue|Pueblo|CO|81004
-n12811835191|Broadway Christian Church|38.2574|-104.6214|nondenom|206 Broadway Avenue|Pueblo|CO|81004||https://www.broadwaychristianchurch.net/
-n12839226684|Redeemer Baptist Church|38.2354|-104.3318|baptist||Avondale|CO
+n12811835191|Broadway Christian Church|38.2574|-104.6214|nondenom|206 Broadway Avenue|Pueblo|CO|81004|(719) 543-3355|https://www.broadwaychristianchurch.net/
+n12839226684|Redeemer Baptist Church|38.2354|-104.3318|baptist|49801 US-50|Avondale|CO|81022|(719) 947-3053
 n12843101767|Tabor Lutheran Church|38.2548|-104.6269|lutheran|102 East Orman Avenue|Pueblo|CO|81004|(719) 544-1683|http://www.taborlutheranchurchpueblo.org/
-n12876322393|The Catholic Center|38.8441|-104.7617|catholic|750 Citadel Drive West|Colorado Springs|CO||(719) 573-7364|https://www.catholiccitadel.com|Mo-Sa 11:00-20:00|w
-n12876583765|River of Grace Church|38.3332|-104.7419||84 South Masters Drive|Pueblo West|CO|81007
-n12954713637|Zeal Church|38.8434|-104.7651|||Colorado Springs|CO
+n12876322393|The Catholic Center|38.8441|-104.7617|catholic|750 Citadel Drive West|Colorado Springs|CO|80909|(719) 573-7364|https://www.catholiccitadel.com|Mo-Sa 11:00-20:00|w
+n12876583765|River of Grace Church|38.3332|-104.7419||84 South Masters Drive|Pueblo West|CO|81007|(719) 647-9686|http://riverofgracechurch.com/
+n12954713637|Zeal Church|38.8434|-104.7651||755 Citadel Dr W Ste 100 Unit A|Colorado Springs|CO|80909|(719) 652-9415|https://zealchurch.regfox.com/z-con-2026
 n13014293252|Radiant Church|38.8686|-104.7535||4020 Maizeland Road|Colorado Springs|CO|80909|(719) 597-4402|https://radiantchurch.org/central-campus/|Su 10:00
 n13014725442|Heart of Worship Ministries|38.8766|-104.7629||3445 Parkmoor Village Drive|Colorado Springs|CO|80917|(719) 573-0058|https://howministries.org
-n13305571746|Saint John the Baptist Greek Orthodox Church|38.2495|-104.6171|orthodox|1010 Spruce Street|Pueblo|CO|||https://www.stjohngoc-pueblo.org/
-n13398740873|First Church of the Nazerene|38.2394|-104.6568|||Pueblo|CO
+n13305571746|Saint John the Baptist Greek Orthodox Church|38.2495|-104.6171|orthodox|1010 Spruce Street|Pueblo|CO|81004|(719) 544-8554|https://www.stjohngoc-pueblo.org/
+n13398740873|First Church of the Nazerene|38.2394|-104.6568|nazarene|84 Stanford Ave|Pueblo|CO|81005|(719) 564-3209|http://www.pfcnazarene.org/
 n13522085770|Pikes Peak Metropolitan Community Church|38.8367|-104.8597|nondenom|1102 South 21st Street|Colorado Springs|CO|80904|(719) 634-3771|https://www.ppmcc.org/|Su 10:00
 n13800170546|Banner Missionary Baptist Church|38.2367|-104.3508|baptist||Avondale|CO
-n13800170548|Avondale United Methodist|38.2368|-104.3490|methodist||Avondale|CO
-n13808608964|Faith Lutheran Church|38.7474|-104.7390|lutheran||Security|CO
+n13800170548|Avondale United Methodist|38.2368|-104.3490|methodist|233 US-50 BUS|Avondale|CO|81022|(719) 320-1901
+n13808608964|Faith Lutheran Church|38.7474|-104.7390|lutheran|315 Security Blvd|Security|CO|80911|(719) 392-5076
 n14073937896|Springs Church|38.9521|-104.7984||1515 Auto Mall Loop|Colorado Springs|CO|80920|(719) 488-8331|https://www.springs.church|Tu-Th 09:00-17:00; Fr-Mo off
 n3006270899|Colorado Oriental Mission Church|38.8540|-104.7558|||Colorado Springs|CO
 n3155698495|Colorado Springs Apostolic Church|38.8425|-104.7982|pentecostal|1505 East Monument Street|Colorado Springs|CO|80909||http://www.csac.name/
-n358929198|Hanover Church|38.5792|-104.4607|||Pueblo|CO
+n358929198|Hanover Church|38.5792|-104.4607|nondenom|17480 S Peyton Hwy|Pueblo|CO|80928|(719) 684-4191
 n358929229|Plainview Church|38.2519|-104.6644|||Pueblo|CO
-n358929394|Grace Church|38.2342|-104.5433|||Blende|CO
-n358929401|Vineland Church|38.2275|-104.4600|||Pueblo|CO
+n358929394|Grace Church|38.2342|-104.5433|nondenom|1405 25th Ln|Blende|CO|81006|(719) 542-1281|https://www.gracecommunitybc.com/
+n358929401|Vineland Church|38.2275|-104.4600|methodist|1587 36th Ln|Pueblo|CO|81006|(719) 948-2984|https://www.vinelandmethodistchurch.org/
 n358929415|San Jose Church|38.1909|-104.3022|||Avondale|CO
-n358929484|Highlands Church|38.4531|-104.1300||||CO
+n358929484|Highlands Church|38.4531|-104.1300|baptist|5237 Highland Church Rd||CO|81025
 n358944237|Mount Saint Francis|38.9486|-104.8753|||Colorado Springs|CO|||https://www.franciscanretreatcenter.org/
 n441418107|Rocky Mountain Calvary|38.8941|-104.7556||4285 North Academy Boulevard|Colorado Springs|CO|80918|(719) 597-1133|https://rmcalvary.org|Sa 18:00; Su 09:00,11:00; We 18:30|w
-n4770496629|Cheyenne Mountain Presbyterian Church|38.7675|-104.8085|presbyterian|4450 Westmeadow Drive|Colorado Springs|CO|80906
-n5045463517|Colorado Springs Fellowship|38.9311|-104.8183|||Colorado Springs|CO
-n5072524324|Peak City Church|38.9264|-104.7964|nondenom|1710 Dublin Boulevard|Colorado Springs|CO|80918||https://peakcityco.com|Su 08:30,10:00,11:30
-n5793066976|New Jerusalem Missionary Church|38.7285|-104.7275|||Widefield|CO
+n4770496629|Cheyenne Mountain Presbyterian Church|38.7675|-104.8085|presbyterian|4450 Westmeadow Drive|Colorado Springs|CO|80906|(719) 635-9022|http://www.cmpca.net/
+n5045463517|Colorado Springs Fellowship|38.9311|-104.8183||451 Windchime Pl|Colorado Springs|CO|80919|(719) 597-8800|http://www.csfc.org/
+n5072524324|Peak City Church|38.9264|-104.7964|nondenom|1710 Dublin Boulevard|Colorado Springs|CO|80918|(719) 357-6721|https://peakcityco.com|Su 08:30,10:00,11:30
+n5793066976|New Jerusalem Missionary Church|38.7285|-104.7275||5485 Alegre St|Widefield|CO|80817|(719) 390-5012
 n6033362385|Trinity United Methodist Church|38.8491|-104.8515|methodist|701 North 20th Street|Colorado Springs|CO|80904|(719) 633-9295|https://trinityumccsp.com|Su 10:00
-n6173290185|Adriance United Methodist|38.2993|-104.6298|methodist||Pueblo|CO
-n7159676762|Discovery Church|38.8953|-104.7516|||Colorado Springs|CO
+n6173290185|Adriance United Methodist|38.2993|-104.6298|methodist|2936 Morris Ave|Pueblo|CO|81008|(719) 544-5739|http://www.umc.org
+n7159676762|Discovery Church|38.8953|-104.7516||4304 Austin Bluffs Pkwy|Colorado Springs|CO|80918|(719) 596-7359|http://discovery.church/
 n7201819473|Calvary Chapel Cornerstone|38.9244|-104.7929|nondenom|1824 Dominion Way|Colorado Springs|CO|80918
-n8655738017|Calvary Worship Center|38.8563|-104.8638||501 Castle Rd|Colorado Springs|CO|80904
-n9071068804|Grace Baptist Church|38.8818|-104.8193|baptist||Colorado Springs|CO
-n9071130467|Saint Pauls United Methodist Church|38.8636|-104.7671|methodist||Colorado Springs|CO
+n8655738017|Calvary Worship Center|38.8563|-104.8638||501 Castle Rd|Colorado Springs|CO|80904|(719) 632-3311|http://www.cwccs.org/
+n9071068804|Grace Baptist Church|38.8818|-104.8193|baptist|3500 N Nevada Ave|Colorado Springs|CO|80907|(719) 593-7887
+n9071130467|Saint Pauls United Methodist Church|38.8636|-104.7671|methodist|2111 Carlton Ave|Colorado Springs|CO|80909|(719) 634-7046|https://www.youtube.com/@St.PaulsUMCCS
 n9491614019|Fervent Church|38.8810|-104.7554|nondenom|3337 North Academy Boulevard|Colorado Springs|CO|80917||https://fervent.org/|Su 10:00
-n9506324633|Casa de Oración Colorado Springs|38.8247|-104.7826|||Colorado Springs|CO
-n9923002300|Shepherd Of The Springs Lutheran Church|38.9290|-104.7962|lutheran|6755 Earl Drive|Colorado Springs|CO||(719) 396-4710|https://sslc-cos.org/
-r14650932|Northeast Bible Chapel|38.8578|-104.7862||1740 McArthur Avenue|Colorado Springs|CO|80909||https://www.northeastbiblechapel.org/
-r18699257|Mesa Bible Church|38.2592|-104.6178|nondenom|702 Main Street|Pueblo|CO|81004|||We 19:00-20:00; Su 10:15-12:00
+n9506324633|Casa de Oración Colorado Springs|38.8247|-104.7826||2515 Airport Rd|Colorado Springs|CO|80910|(719) 291-3778
+n9923002300|Shepherd Of The Springs Lutheran Church|38.9290|-104.7962|lutheran|6755 Earl Drive|Colorado Springs|CO|80918|(719) 396-4710|https://sslc-cos.org/
+o100088915830567|New Testament Christian Church|38.8496|-104.7781||1219 Yuma St|Colorado Springs|CO|80909|(719) 360-9393|https://www.myntcc.org/coloradospringsco
+o100188808607693|New Life Church-Manitou SPRGS|38.8580|-104.9064||455 El Paso Blvd|Manitou Springs|CO|80829|(719) 594-6602|http://www.newlifechurch.org/manitousprings
+o100307522114144|First Christian Church|38.9121|-104.8300|disciples|5550 Tech Center Dr|Colorado Springs|CO|80919|(719) 291-0755|http://www.outreach.com/
+o102911220525919|Word of Truth Worship Center|38.8746|-104.6820||2964 Loot Dr|Colorado Springs|CO|80939|(719) 338-9184|https://www.wordoftruthworshipcenter.org/
+o103705097136672|Bethlehem MBC of Pueblo CO|38.2482|-104.6168||1044 Spruce St|Pueblo|CO|81004|(719) 542-0420|http://Bethlehemmbcofpuebloco.org/
+o104755219098803|Boulder Street Church|38.8393|-104.8090||828 E Boulder St|Colorado Springs|CO|80903|(719) 475-0224|http://www.boulderstreet.org/
+o105154575385730|Life Chapel|38.8867|-104.7594||3617 Betty Dr|Colorado Springs|CO|80917|(719) 465-2671|http://www.lifechapel.co/lklc
+o105241363784439|First Evangelical Free Church|38.8614|-104.8662||820 N 30th St|Colorado Springs|CO|80904|(719) 634-3144|http://www.1freechurch.org
+o106211623036254|Life Community Church|38.7535|-104.7315|nondenom|800 Hackberry Dr|Colorado Springs|CO|80911|(719) 392-7091|http://lcc-cs.org/
+o106560283126770|Pikes Peak Primitive Baptist Church|38.8374|-104.8438|baptist|1299-1201 W Pikes Peak Ave|Colorado Springs|CO|80904|(719) 495-2982
+o108509045141690|International Christian Fellowship of CO Springs|38.8052|-104.7558||1865 S Academy Blvd|Colorado Springs|CO|80916|(719) 510-7269|https://icfcoloradosprings.churchcenter.com/pages/home
+o108960673330617|Waypoint Church|38.9203|-104.7103||6350 Windom Peak Blvd|Colorado Springs|CO|80923|(719) 733-3317|http://waypointcos.org/
+o11020805087564|International Anglican Church|38.8508|-104.7940|episcopal|1305 N Union Blvd|Colorado Springs|CO|80909|(719) 629-7048|http://www.springsiac.org/
+o111308749041612|The Jesus Church|38.8757|-104.8068||3018 Virginia Ave|Colorado Springs|CO|80907||http://thejesuschurchcos.com/
+o111573250090238|Pikes Peak Bikers Church|38.8426|-104.7983||1505 E Monument St|Colorado Springs|CO|80909|(719) 600-9894
+o112203060344240|The Springs Journey Church|38.8888|-104.8440||1250 Vondelpark Dr|Colorado Springs|CO|80907|(719) 598-8501|http://www.springsjourney.com/
+o112301277695967|King Solomon Baptist Church|38.8459|-104.7004|baptist|910 Peterson Rd|Colorado Springs|CO|80915|(719) 637-3830|http://ksbc.us/
+o112740783402916|The Living Word Christian Center|38.8247|-104.7821||2535 Airport Rd|Colorado Springs|CO|80910|(719) 473-3843|https://giv.li/8k1a9i
+o114317005194791|The Life Church|38.2703|-104.5638||36 Merritt Ct|Pueblo|CO|81001|(719) 543-7000|http://tlcpueblo.com/
+o114642100206518|Morgan Memorial Chapel|38.8428|-104.8323||701 N Spruce St|Colorado Springs|CO|80905|(719) 447-8739|http://www.morganmemorial.org/
+o11488678047263|Avad Christian Fellowship|38.8831|-104.7572||3542 N Academy Blvd|Colorado Springs|CO|80917|(719) 209-4942
+o114941195481246|Emmanuel Missionary Baptist Church|38.9159|-104.7612|baptist|3615 Vickers Dr|Colorado Springs|CO|80918|(719) 635-4865|http://www.godiswithus.org/
+o115222354575723|Crown of Life Lutheran Church|38.3312|-104.7372|lutheran|145 S Abarr Dr|Pueblo|CO|81007|(719) 547-9496|http://www.pwcrown.com/
+o115499553724736|Victory Life Church|38.8890|-104.8436||1250 Vondelpark Dr|Colorado Springs|CO|80907|(719) 452-8400|https://victorylifechurch.com/locations/coloradosprings
+o115647305135426|Peterson AFB Chapel|38.8270|-104.7024||455 Vincent St Bldg 1410|Colorado Springs|CO|80914
+o115671206743784|Christ Temple Community Church|38.8098|-104.7494|nondenom|1613 S Murray Blvd|Colorado Springs|CO|80916|(719) 645-5502
+o115823085145803|Rocky Mountain Baptist Church|38.2261|-104.6454|baptist|2901 O Neal Ave|Pueblo|CO|81005|(719) 546-9602|http://RockyMountainBaptist.com/
+o11663542962342|New Spring Church|38.8667|-104.7639||3435 Maizeland Rd|Colorado Springs|CO|80909|(719) 536-0706|http://www.newspringcos.org/
+o11834766168610|Southwest Church of Christ|38.2397|-104.6634|churchofchrist|1635 S Pueblo Blvd|Pueblo|CO|81005|(719) 564-3873|http://www.swchurchofchrist.org/
+o11855497968244|Prussman Gospel Service|38.7415|-104.7813||1850 Prussman Blvd|Colorado Springs|CO|80913|(719) 526-5279|http://www.facebook.com/GospelService
+o118600675354296|Liberty Baptist Church|38.2980|-104.6353|baptist|2207 W 29th St|Pueblo|CO|81008|(719) 545-2648|http://libertybaptistpueblo.com/
+o118743801680793|Soldiers Memorial Chapel|38.7401|-104.7958||6333 Martinez St Bldg 1500|Colorado Springs|CO|80913||https://www.carson.army.mil/Chaplain/chapels.html
+o119010210698400|Payne Chapel AME Church|38.8497|-104.7608|methodist|3625 Marion Dr|Colorado Springs|CO|80909|(719) 358-9314|https://subsplash.com/u/-7BSZ7W/give
+o119377929014497|Freedom Ministries|38.9170|-104.8200||5825 Mark Dabling Blvd|Colorado Springs|CO|80919|(719) 286-0195|http://www.freedomministries.org
+o119928396529787|First Presbyterian Church|38.2758|-104.6098|presbyterian|220 W 10th St|Pueblo|CO|81003|(719) 542-7322|http://www.firstprespueblo.org/
+o121394576299334|Highland Park Baptist Church|38.2308|-104.6611|baptist|3939 Redwood Ln|Pueblo|CO|81005|(719) 561-9452
+o121438802234379|Iglesia Cristiana El Tabernáculo de Dios|38.8367|-104.8327||401 W Bijou St|Colorado Springs|CO|80905|||||es
+o122604126670817|Church on the Ranch|38.8852|-104.7587||3685 Jeannine Dr|Colorado Springs|CO|80917|(719) 531-7444|http://www.churchontheranch.org/
+o123222538647244|Crossroads Christian Center|38.7363|-104.7269||145 Fontaine Blvd|Colorado Springs|CO|80911|(719) 328-1440|http://www.springscrossroads.org/
+o123401921305586|Gateway Presbyterian Church|38.8606|-104.8639|presbyterian|731 Castle Rd|Colorado Springs|CO|80904|(719) 473-3430|http://www.gatewaypres.org/
+o124713307928951|Saint Peter the Apostle Episcopal|38.2254|-104.6617|episcopal|3939 Pueblo Blvd|Pueblo|CO|81005|(719) 561-4567|http://coloradodiocese.org/
+o124750268283090|Cross & Crown Church|38.8954|-104.8629||4455 Arrowswest Dr|Colorado Springs|CO|80907|(719) 596-3333|https://crosscrownchurch.org/
+o125674306207656|First Baptist Church of Peaceful Valley|38.7364|-104.6803|baptist|7925 Fontaine Blvd|Colorado Springs|CO|80925|(719) 392-4444|http://WWW.FBCPV.NET/
+o125840233824326|Fellowship Of The Rockies Fountain|38.7079|-104.6837||7755 C and S Rd|Fountain|CO|80817|(719) 633-4659|http://forchurch.org
+o125956395008540|New Direction Baptist Church|38.8034|-104.7470|baptist|2076 Jet Wing Dr|Colorado Springs|CO|80916|(719) 623-9053
+o127110260991743|Christian Growth Center|38.2856|-104.5966||1906 N Hudson Ave|Pueblo|CO|81001|(719) 924-5155|https://jctm.us
+o12744993990426|Iglesia Bethel Casa de Dios|38.8496|-104.7878||1218 Prairie Rd|Colorado Springs|CO|80909|(720) 255-9437||||es
+o127452004264493|Peakview Church of God|38.8369|-104.8328|pentecostal|401 W Bijou St|Colorado Springs|CO|80905|(719) 227-8647|https://peakviewcog.wixsite.com/peakviewcog
+o127609152215724|Fresh Wind Community Church|38.8452|-104.7476|nondenom|805 N Murray Blvd|Colorado Springs|CO|80915|(719) 596-2598|http://freshwindcommunitychurch.org
+o128001865921443|Grace Church of the Nazarene|38.8037|-104.8032|nazarene|1615 E Cheyenne Rd|Colorado Springs|CO|80905|(719) 473-7725|http://www.csgrace.org
+o128442620687465|Fresh Wind Church|38.8376|-104.7861||2323 E Boulder St #80909|Colorado Springs|CO|80909|(719) 459-0847
+o129429554256224|Palace of Peace SDA Church|38.8160|-104.7323|adventist|1150 Aeroplaza Dr|Colorado Springs|CO|80916|(719) 368-1039|http://popsda.com/
+o129654518766565|Northside Christian Church|38.2981|-104.6269||2901 High St|Pueblo|CO|81008|(719) 542-1272|http://coloradonorthsidechristian.com/
+o130135512918707|Revive Church|38.9368|-104.6096||7189 Meridian Rd|Peyton|CO|80831|(719) 257-3322|http://revivechurch.tv/
+o130166991288034|Foot of the Cross Ministries|38.2481|-104.6442||1025 S Prairie Ave|Pueblo|CO|81005|(719) 561-4132
+o131606657282286|Greater Christ Temple Apostolic Church|38.8852|-104.7360|pentecostal|4985 N Carefree Cir|Colorado Springs|CO|80917|(719) 573-0484|https://www.gctachurch.org/
+o13256721611028|Garden Ranch Baptist Church|38.8871|-104.7617|baptist|3830 Van Teylingen Dr|Colorado Springs|CO|80917|(719) 591-1487|http://gardenranch.org/
+o132884180612175|Lexington Church Building|38.9578|-104.7710|||Colorado Springs|CO
+o133707554201042|New Heights Baptist Church|38.3051|-104.6351|baptist|3304 Baltimore Ave|Pueblo|CO|81008|(719) 671-3629|http://www.newheightspueblo.org/
+o133730776686888|Central Christian Church|38.2846|-104.5954||1902 N Hudson Ave|Pueblo|CO|81001|(719) 544-9822|http://cccpueblo.com/
+o136651212511872|Reach Church|38.9135|-104.6815||5605 N Marksheffel Rd|Colorado Springs|CO|80923|(719) 574-0099|https://www.reachchurchnetwork.org/colorado-springs
+o137571460690655|Ascension Lutheran Church|38.8687|-104.7839|lutheran|2505 N Circle Dr|Colorado Springs|CO|80909|(719) 634-1694|http://www.ascensioncos.org/
+o138025574210814|Fount of Life Lutheran Church|38.8539|-104.7043|lutheran|6650 Omaha Blvd|Colorado Springs|CO|80915|(719) 596-2222|https://www.fountoflife.com/
+o138363709966946|Angelus Chapel|38.8151|-104.7811||1104 S Circle Dr|Colorado Springs|CO|80910|(719) 422-4111|http://www.theangelusfuneraldirectors.com/contact-us
+o138644485182132|New Resurrection Baptist Church|38.8249|-104.8107|baptist|601 S Prospect St|Colorado Springs|CO|80903|(719) 630-8709|http://newresurrectionmissionarybaptistchurch.org/
+o139256278190855|Faith Baptist Church|38.1294|-104.0178|baptist|212 2nd St|Fowler|CO|81039|(719) 263-4443|http://www.faithbaptistfowler.org/
+o140010455134882|Agape Carson|38.7401|-104.7958||6333 Martinez St|Colorado Springs|CO|80913||http://agapecarson.com/
+o140853610497602|Newsong, a spirit filled church family in Colorado Springs|38.8556|-104.7561||1515 N Academy Blvd|Colorado Springs|CO|80909|(719) 354-7888|http://newsongcs.com/
+o141205961397215|Mary Queen Of Heaven|38.1271|-104.0262||602 7th St|Fowler|CO|81039|(719) 263-4455|http://www.arkvalleyparishes.org
+o141404003838124|Heart of the Springs Church|38.8704|-104.7945||2726 N Union Blvd|Colorado Springs|CO|80909|(719) 632-1565|http://www.hots.church/
+o141443220411922|Pikes Peak Park Baptist Church|38.8005|-104.7597|baptist|3725 El Morro Rd|Colorado Springs|CO|80910|(719) 597-9004|http://www.pppbc.org/
+o142594859253800|Iglesia Bethel Casa de Dios|38.8034|-104.7470||1218 Prairie Rd|Colorado Springs|CO|80909|(720) 255-9437||||es
+o143850718891506|Foothills God’s Missionary Church|38.8344|-104.8687||2500 Busch Ave|Colorado Springs|CO|80904|(719) 471-3013|http://emiministries.com
+o146572772294066|Colorado Cowboys for Jesus Church|38.8456|-104.8569||n 80904|Colorado Springs|CO|80904|(719) 499-7587|https://www.unitedstateschurches.com
+o146752440111533|Mesa Hills Bible Church|38.8503|-104.8355|nondenom|615 W Uintah St|Colorado Springs|CO|80905|(719) 635-3566|http://www.mesahills.org
+o147152970807380|Redeemer Lutheran Church|38.8650|-104.8151|lutheran|2226 N Corona St|Colorado Springs|CO|80907|(719) 633-7661|http://www.redeemerconnect.com
+o147482379696050|Manna Church|38.7932|-104.7939||2755 Janitell Rd|Colorado Springs|CO|80906|(719) 300-6061|http://cos.manna.church/
+o148309970138034|Iglesia Tabernáculo|38.8508|-104.7595||3701 E San Miguel St|Colorado Springs|CO|80909|(719) 960-1974||||es
+o149147933707048|Trinity Church of the Nazarene|38.9046|-104.7709|nazarene|5055 El Camino Dr|Colorado Springs|CO|80918|(719) 599-7990|https://cstrinity.org/
+o149462694443481|Grace Mountain Church|38.8249|-104.7692||3195 Airport Rd|Colorado Springs|CO|80910|(719) 473-7365|https://www.gracemountainco.org/
+o149723405086939|St Johns Baptist Church|38.8210|-104.8111|baptist|902 S Prospect St|Colorado Springs|CO|80903|(719) 634-5687
+o150894423195387|Colorado Springs Baptist Church|38.8954|-104.7146|baptist|6130 Barnes Rd|Colorado Springs|CO|80922|(719) 822-2000|http://www.csbaptist.org/
+o151024962730466|Fellowship Bible Church|38.9098|-104.8178|nondenom|5590 N Nevada Ave|Colorado Springs|CO|80918|(719) 593-2433
+o151650061694249|Pitkin Avenue Baptist Church|38.1297|-104.0252|baptist|301 7th St|Fowler|CO|81039|(719) 263-4315
+o152125278266644|Rocky Mountain Yearly Meeting|38.8331|-104.7763||2748 E Pikes Peak Ave|Colorado Springs|CO|80909|(720) 855-8727|https://rmym.org/contact-us-2
+o152566995954546|FORYouth|38.8094|-104.8399||1625 S 8th St|Colorado Springs|CO|80905|(719) 633-4659|http://forchurch.org/
+o153450315195222|Charis Kids|38.9015|-104.8399||720 Elkton Dr|Colorado Springs|CO|80907|(719) 227-0380|http://www.charischristiancenter.com/
+o154236230359580|Family Worship Center|38.3108|-104.6544||3800 Parker Blvd|Pueblo|CO|81008|(719) 544-1575|http://fwc.life/
+o154506278674182|Anchor Point Church|38.9158|-104.7836||2340 Vickers Dr|Colorado Springs|CO|80918||http://anchorpointcos.com/
+o154898066592020|Springs Korean Methodist Church|38.8323|-104.7553|methodist|3840 E Pikes Peak Ave|Colorado Springs|CO|80909|(240) 271-5815||||ko
+o15533962473133|Austin Bluffs Community Church|38.9054|-104.7396|nondenom|5090 Austin Bluffs Pkwy|Colorado Springs|CO|80918|(719) 598-0424|http://www.abcchurch.com
+o155843288448189|Ark of the Rockies Church|38.8671|-104.7559||2376 Academy Pl|Colorado Springs|CO|80909|(719) 231-5711|http://home.comcast.net/~myarkchurch/site/
+o157650579702288|Restored Life Church|38.7868|-104.7551||3123 S Academy Blvd|Colorado Springs|CO|80916|(719) 551-0005|http://www.restoredlifechurch.org/
+o157730498559365|Harvest Time Redeeming Ministry|38.6892|-104.7099||500 Columbine St|Fountain|CO|80817|(719) 246-9758|https://htrm2005.wixsite.com/newhtrm
+o158374245480953|Prince of Peace Lutheran Church|38.8476|-104.7394|lutheran|4720 Galley Rd|Colorado Springs|CO|80915|(719) 596-5293
+o159267003644266|New Beginning Christian Church|38.7767|-104.7870||2230 B St|Colorado Springs|CO|80906|(719) 576-1525
+o15948394503968|New Life Bible Church|38.2280|-104.6428|nondenom|2320 S Prairie Ave|Pueblo|CO|81005|(719) 583-8393|http://www.newlifebiblepueblo.org
+o160862002938197|Victory Outreach Pueblo|38.2513|-104.6161||900 E Routt Ave|Pueblo|CO|81004|(719) 584-7722|http://victoryoutreachpueblo.org/
+o160907914214432|Colorado Freedom Church|38.8457|-104.7021||6862 Galley Rd|Colorado Springs|CO|80915|(719) 387-1618|https://www.coloradofreedomchurch.com/
+o160922001240992|First United Methodist Church|38.6966|-104.7060|methodist|1003 N Santa Fe Ave|Fountain|CO|80817|(719) 382-5113|http://www.fumcfountain.org/
+o161478544659791|Living Branches Community Church|38.9110|-104.7713|nondenom|3042 Montebello Dr W|Colorado Springs|CO|80918|(719) 534-0153
+o161875758337114|Claremont Seventh-day Adventist Church|38.2479|-104.6292|adventist|1503 W Arroyo Ave|Pueblo|CO|81004|(719) 545-8720|http://claremont22.adventistchurchconnect.org/
+o161951612924897|The Crossing Church CMA|38.8562|-104.7299||1628 Babcock Ln|Colorado Springs|CO|80915|(719) 332-8480|http://thecrossingcma.org/
+o162705371628490|Christian House of Prayer|38.7703|-104.7476||4360 Bradley Rd|Colorado Springs|CO|80911|(719) 596-7469|http://www.chopcos.org
+o163295459317649|Calvary Chapel Eastside|38.8406|-104.7333|nondenom|5070 Edison Ave|Colorado Springs|CO|80915|(719) 577-4693|http://www.cceschurch.com/
+o163363933223580|Apostolic Christian Church|38.9797|-104.8040|pentecostal|1275 Old Ranch Rd|Colorado Springs|CO|80921|(719) 532-1284|http://www.accncosprings.com
+o163408587505959|Rooted Church|38.8784|-104.7000||2825 Pony Tracks Dr|Colorado Springs|CO|80922|(719) 337-5794|https://www.rootedcos.org/
+o164481354158507|New Apostolic Church|38.7697|-104.7483|pentecostal|4265 Bradley Rd|Colorado Springs|CO|80911|(719) 266-4212|http://www.nac-usa.org/
+o165512795913286|Breathe Reformed Baptist Church|38.8812|-104.7545|baptist|3464 W Carefree Cir|Colorado Springs|CO|80917||http://www.breathechurch.org
+o166469680224546|The Original "O" St. John's Baptist Church-OSJ|38.8250|-104.7818|baptist|2561 Airport Rd|Colorado Springs|CO|80910||http://theosjofcoloradosprings.webs.com/
+o167648098914832|Lifegate Baptist Church|38.8567|-104.7274|baptist|5410 Palmer Park Blvd|Colorado Springs|CO|80915|(719) 487-1111|http://www.lifegatebc.org
+o168333496426159|First Baptist Church|38.2756|-104.6121|baptist|405 W 9th St|Pueblo|CO|81003|(719) 544-8177|http://www.abc-usa.org
+o168657902211983|Iglesia Ni Cristo|38.7542|-104.7388||331 Main St|Colorado Springs|CO|80911|(719) 309-6819||||es
+o169805194332656|Sagecreek Bible Church|38.9208|-104.4990|nondenom|6160 Murr Rd|Peyton|CO|80831|(719) 733-3773|http://www.sagecreekbiblechurch.net/
+o170063910848559|First Friends Church|38.8329|-104.7764|quaker|2748 E Pikes Peak Ave|Colorado Springs|CO|80909|(719) 635-4011
+o172122316553136|Peoples United Methodist Church|38.9066|-104.6807|methodist|5110 Tamlin Rd|Colorado Springs|CO|80938|(719) 596-0368|http://www.peoplesunitedmethodistchurch.com/
+o17225705468475|Revival Springs Int'l Church|38.8248|-104.7940||575 S Union Blvd|Colorado Springs|CO|80910|(719) 360-6703|https://www.revivalspringsintl.com/
+o173229984726881|King of Kings Lutheran Church|38.2246|-104.6600|lutheran|2561 Vinewood Ln|Pueblo|CO|81005|(719) 564-7360|http://www.kingofkingspueblo.org/
+o173257992270843|High Plains Fellowship|38.8958|-104.5468||4355 Los Ranchitos Dr|Peyton|CO|80831|(719) 298-4283|http://www.highplainsfellowship.com/
+o175117973146568|Radiant Church|38.9579|-104.7323||8630 Scarborough Dr|Colorado Springs|CO|80920|(719) 597-4402|http://www.radiantchurch.org/
+o175295355915682|Bethel Temple|38.2846|-104.6329||1605 W 19th St|Pueblo|CO|81003|(719) 583-8593|http://bethel-temple.com
+o175979898114460|Perfect Peace Baptist Church|38.8219|-104.8226|baptist|832 S Nevada Ave|Colorado Springs|CO|80903|(719) 635-5970|https://perfectpeacebaptistcoloradosprings.churchfoyer.com
+o176423816368063|Family of Faith Lutheran Church|38.9235|-104.5876|lutheran|6355 E Blaney Rd|Peyton|CO|80831|(719) 367-5303|https://drive.google.com/drive/folders/1FvOJt_ioxNlQVsTEu3DXL5bwsNW07RBE
+o176449416787687|Restoration of Life Ministries International|38.7534|-104.7388||567 Marquette Dr|Colorado Springs|CO|80911|(866) 556-5241|http://www.rolmichurch.life/
+o176990917104211|Our Lady of the Visitation Catholic Church|38.7541|-104.4141|catholic|34201 County Road 33|Kiowa|CO|80117|(303) 646-4964|http://www.olvonline.org/
+o178132915149934|Faith Baptist Church|38.8268|-104.7802|baptist|314 S Circle Dr|Colorado Springs|CO|80910|(719) 632-1844|http://faithbaptistchurchcos.org
+o178326809366524|Christian Evangelical Church of God|38.2219|-104.6207|pentecostal|2803 E Orman Ave|Pueblo|CO|81004|(719) 564-5990
+o179349676748812|God's Divine Plan of Salvation Church|38.2527|-104.6268||630 Broadway Ave|Pueblo|CO|81004|(719) 242-1958
+o179926265023415|The Master's House|38.8441|-104.7395||740 Wooten Rd Ste 108|Colorado Springs|CO|80915|(719) 301-5568|https://mastershouse.org/
+o180791335472050|Trinity Baptist Church|38.8208|-104.8142|baptist|617 E Fountain Blvd|Colorado Springs|CO|80903|(719) 635-8789|https://trinitybaptistch.org/
+o18338375784334|Fountain Valley Baptist Church|38.6843|-104.7102|baptist|500 Alabama Ave|Fountain|CO|80817|(719) 382-5204|http://www.fountainvalleybaptist.org
+o183995211259505|Story Church|38.8411|-104.8340||502 N Walnut St|Colorado Springs|CO|80905|(719) 776-0473|http://www.storychurch.co/
+o184015748072904|Rocky Mountain Family Church|38.2940|-104.5930||1700 Horseshoe Dr|Pueblo|CO|81001|(719) 584-7766|https://linktr.ee/rmfcpueblo
+o184733774674089|Free Will Baptist Church|38.3208|-104.7437|baptist|54 W Hahns Peak Ave|Pueblo|CO|81007|(719) 251-8910|https://www.youtube.com/@freewillbaptistchurchpueblo/streams
+o186971759908224|Fountain Independent Baptist|38.6841|-104.7008|baptist|201 N Main St|Fountain|CO|80817|(719) 382-5466
+o187264341791873|World Mission Society Church of God|38.8485|-104.7938|pentecostal|1131 N Union Blvd|Colorado Springs|CO|80909|(719) 357-4845
+o187537545753498|Emmaus Road Reformed Baptist Church|38.8975|-104.8125|baptist|4845 Mallow Rd|Colorado Springs|CO|80907|(719) 648-2379|http://emmausroadreformed.com/
+o187795874476666|스프링스 순복음 교회|38.8116|-104.7720||1420 Shasta Dr|Colorado Springs|CO|80910|(719) 419-7130|https://springsfgc.wixsite.com/springs|||ko
+o188097619295427|Mt. Calvary Lutheran Church|38.8517|-104.7764|lutheran|1318 N Circle Dr|Colorado Springs|CO|80909|(719) 634-1053|http://www.mountcalvary.q.westoffice.net
+o188792202932788|Fountain Of Life Community Church|38.2571|-104.6413|nondenom|540 Alma Ave|Pueblo|CO|81004|(719) 546-0551|https://www.fountainoflifecommunitychurch.com
+o189238790417387|New Beginnings Church|38.2663|-104.6262||631 W Corona Ave|Pueblo|CO|81004|(719) 546-0891|http://www.pueblonewbeginnings.com/
+o190616024310544|Agape Fellowship|38.2537|-104.6268||611 Broadway Ave|Pueblo|CO|81004|(719) 542-1411|http://agapepueblo.com/
+o190664198378695|St. Clare Chapel at Penrose-St. Francis|38.9385|-104.7167||6001 E Woodmen Rd|Colorado Springs|CO|80923
+o191124979880780|The Door Christian Church|38.2196|-104.6605||3922 Hollybrook Ln|Pueblo|CO|81005||http://thedoorpueblo.com
+o191256926199236|True Spirit Baptist Church|38.7996|-104.7339|baptist|5120 Astrozon Blvd|Colorado Springs|CO|80916|(719) 575-9287|http://www.truespiritbaptistchurch.com/
+o191649118781915|Colorado Springs Foursquare Church|38.8658|-104.8075|pentecostal|2403 Templeton Gap Rd|Colorado Springs|CO|80907|(719) 632-5491
+o191666661729267|House of Doxa International Ministry|38.8229|-104.7595||411 Lakewood Cir|Colorado Springs|CO|80910|(719) 678-7495
+o191755954075298|Overcomers Church|38.8227|-104.7594||411 Lakewood Cir|Colorado Springs|CO|80910|(719) 937-6160|http://overcomers29.wixsite.com/overcomers-church
+o191839206680720|Redemption Fellowship Colorado Springs|38.8889|-104.7557||3945 N Academy Blvd Suites A&B|Colorado Springs|CO|80918|(719) 599-4590|https://www.redemptionfellowshipcos.org/
+o192319567169344|Timberline Baptist Church|38.8612|-104.9165|baptist|512 Canon Ave|Manitou Springs|CO|80829|(719) 685-4121|https://timberlinebaptist.net
+o192327682222058|Gospel Light Partners|38.9381|-104.7506||4050 Lee Vance Vw|Colorado Springs|CO|80918|(800) 446-7735|https://gospellightpartners.com
+o192626617243396|Emmanuel Missionary Baptist Church|38.8340|-104.8339|baptist|1 S Walnut St|Colorado Springs|CO|80905|(719) 375-0814
+o192884276915754|Falcon Baptist Church|38.9134|-104.6215|baptist|11095 Eggar Dr|Peyton|CO|80831|(719) 495-3859|http://www.falconbaptist.com/index.html
+o193169639624146|Templo Eben-Ezer Idp|38.2387|-104.6410||2525 Baystate Ave|Pueblo|CO|81004|(719) 553-8759||||es
+o194156379200816|Sunnyside Christian Church|38.8629|-104.7470||2025 N Murray Blvd|Colorado Springs|CO|80915|(719) 596-1659|http://www.sunnysidechristian.com
+o194632150849993|Family Worship Center UPC|38.9312|-104.8142||6805 Corporate Dr|Colorado Springs|CO|80919|(719) 599-0509|http://www.myworshipcenter.com/
+o19564813402280|Word of Life Church|38.8328|-104.8396||124 S 8th St|Colorado Springs|CO|80905|(719) 448-9141|https://www.life.church
+o195978917206078|Zeal Church|38.8564|-104.7254||5515 Palmer Park Blvd|Colorado Springs|CO|80915|(719) 375-0698|https://zealchurch.com
+o196440615330153|Church Of The Lord Of Glory Manna|38.8372|-104.8347||500 W Bijou St|Colorado Springs|CO|80905|(719) 635-1057|https://churchofthelordofglory.com
+o197256945339502|Cornerstone Community Church|38.9761|-104.6205|nondenom|11243 Londonderry Dr|Peyton|CO|80831|(719) 639-4471|http://falconcommunity.church/
+o197617361473962|Iglesia Centro Mundial De Alabanza|38.8390|-104.7789||2601 E St Vrain St|Colorado Springs|CO|80909|(719) 460-4392|https://www.centromundialdealabanza.com/|||es
+o197922785215665|Pueblo New Hope Church|38.2838|-104.6249||1229 W 18th St|Pueblo|CO|81003|(719) 546-2476|http://netministries.org/see/churches.exe/ch24369
+o197981930052726|Pueblo Eastwood Heights Apostolic Church|38.2790|-104.5639|pentecostal|2608 E 12th St|Pueblo|CO|81001|(719) 766-1857
+o199002401826827|Lake Ave. Baptist Church|38.2431|-104.6260|baptist|1345 Lake Ave|Pueblo|CO|81004|(719) 542-0113|http://www.abc-usa.org/
+o199517255445126|Cornerstone Assembly of God|38.2547|-104.6337|pentecostal|703 Van Buren St|Pueblo|CO|81004|(719) 542-4133|http://ag.org
+o199627219517905|Eighth Street Missionary Baptist|38.2741|-104.6149|baptist|600 W 8th St|Pueblo|CO|81003|(719) 542-7521|http://www.esmbc-pueblo.org/
+o199819208346001|Church of the Most High|38.8190|-104.7804||845 S Circle Dr|Colorado Springs|CO|80910|(719) 638-6050|http://cotmh.org
+o200825915699365|Lighthouse Deliverance Ministries|38.8218|-104.7968|pentecostal|811 S Meade Ave|Colorado Springs|CO|80910|(719) 229-3999|http://www.lighthousedeliveranceministry.com/
+o201231117390135|First Christian Church dba Bear Creek Christian Church|38.8345|-104.8595|disciples|1380 21st St|Colorado Springs|CO|80904|(719) 633-8888|http://www.firstchristiancos.org/
+o204776091243817|Milagro Christian Church (DOC)|38.2287|-104.6630||2111 S Pueblo Blvd|Pueblo|CO|81005|(719) 545-6400|http://milagrocc.org
+o204826354647128|Grace Lutheran Church|38.8391|-104.8039|lutheran|1128 E Boulder St|Colorado Springs|CO|80903|(719) 634-2478|http://www.gracelutherancos.org/
+o204895683215873|Ellicott Open Door Community Church|38.8605|-104.4052|nondenom|2055 N Log Rd|Calhan|CO|80808|(719) 683-3404|http://ellicottopendoorchurch.org/
+o205493670957812|Christian Church of Fowler|38.1290|-104.0251|methodist|107 W Florence Ave|Fowler|CO|81039|(719) 263-5350|http://fowlerchristianchurch.com/
+o206882668482180|Heritage Baptist Church|38.3387|-104.6044|baptist|2122 Overton Rd|Pueblo|CO|81008|(719) 543-4308|http://www.youtube.com/@HeritageBaptistChurch-y2n
+o208665293625592|Fellowship Of The Rockies|38.2342|-104.6602||3892 W Northern Ave|Pueblo|CO|81005|(719) 544-5000|http://www.fellowshipoftherockies.org/
+o208785621379998|Fresh Wind Ministries Pueblo|38.2941|-104.6176||2602 2nd Ave|Pueblo|CO|81003|(719) 406-3313
+o209277497997325|Relevant Word Ministries|38.8182|-104.8088||1040 S Institute St|Colorado Springs|CO|80903|(719) 635-6640|http://relevantword.org
+o209326834746578|Blessed Life Christian Center-BLCC|38.8251|-104.7467||4393 Airport Rd|Colorado Springs|CO|80916|(719) 424-0691
+o210323865532641|Vineyard Church of the Springs|38.8950|-104.8436|nondenom|4301 Forrest Hill Rd|Colorado Springs|CO|80907|(719) 465-2470|http://www.vineyardcots.org/
+o210554721712131|Israelite Church of God In Christ|38.7427|-104.7337|pentecostal|123 Security Blvd|Colorado Springs|CO|80911|(719) 392-3322|http://www.israelitecogic.org/
+o21269927905356|1ra Iglesia apostólica de la fe en Cristo Jesús|38.8890|-104.8439||1250 Vondelpark Dr|Colorado Springs|CO|80907|(720) 233-5253|https://www.iafcj.org/nosotros|||es
+o2129767992657|The Pando Collective|38.8972|-104.8148||301 Austin Bluffs Pkwy|Colorado Springs|CO|80918|(303) 883-9002
+o213140282915387|Life Church CS|38.8514|-104.7760||1318 N Circle Dr|Colorado Springs|CO|80909|(719) 310-7263|http://www.lifechurchcs.com
+o213829716420953|Diocesan Ministry Fund|38.2679|-104.6135||101 N Greenwood St|Pueblo|CO|81003|(719) 544-9861|https://www.dioceseofpueblo.org
+o216609257531315|Pueblo First Seventh-day Adventist Church|38.2257|-104.6601|adventist|3910 O Neal Ave|Pueblo|CO|81005|(719) 564-6193|http://pueblofirst22.adventistchurchconnect.org/
+o219612714581420|Saint James Church|38.8984|-104.8266||4615 Northpark Dr|Colorado Springs|CO|80918|(719) 264-1002|https://saintjameschurch.com
+o220029240514590|Holy Rosary Parish Catholic Church Pueblo|38.2927|-104.6357|catholic||Pueblo|CO
+o220163891335951|Oratory of Saint Michael the Archangel - Colorado|38.9194|-104.8172|catholic|900 S Congress Ave|Austin|TX|78704
+o220743376364282|Covenant Reformed Presbyterian Church|38.2320|-104.6602|presbyterian|3913 Sandalwood Ln|Pueblo|CO|81005|(719) 404-1833|http://www.covrefpca.org/
+o220761321010305|Dutch Sheets Ministry|38.8964|-104.8403||1015 Garden of the Gods Rd|Colorado Springs|CO|80907|(719) 419-7840|http://dutchsheets.org
+o221331805178912|Revelation Church Of Jesus Christ|38.2477|-104.6198||1101 Cedar St|Pueblo|CO|81004|(719) 877-9501
+o221354603787920|First Congregational United Church of Christ|38.2602|-104.6248|ucc|228 W Evans Ave|Pueblo|CO|81004|(719) 544-1892|http://www.pueblofirstucc.com/
+o221785976771813|Pueblo Incense House of Prayer|38.3319|-104.7151||78 N Silicon Dr|Pueblo|CO|81007|(719) 250-4697|https://www.pihopco.com/
+o222072755212206|Bena Ministries|38.7880|-104.7535||3045 Jet Wing Dr|Colorado Springs|CO|80916
+o222178321572362|Life Changing Praise Center|38.8375|-104.7633||308 Auburn Dr|Colorado Springs|CO|80909|(719) 210-7204
+o222515892841278|GracePointe Church|38.7548|-104.7385||305 Norman Dr|Colorado Springs|CO|80911|(719) 392-3402|http://gracepointe-church.com/
+o222834836143501|Colorado Christian Fellowship|38.8047|-104.7477|churchofchrist|2076 Jet Wing Dr|Colorado Springs|CO|80916|(719) 418-6983|https://ccfyourhome.org/contact-us
+o223102452260461|Solid Rock Christian Center|38.8085|-104.7780||2520 Arlington Dr|Colorado Springs|CO|80910|(719) 393-7625|https://www.solidrockcos.org/
+o223195413015511|Redemption Hill Church|38.8366|-104.7609||124 Delaware Dr|Colorado Springs|CO|80909|(719) 596-4461|http://redemptionhill719.org/
+o223287388374914|Inspiration Church|38.8497|-104.7877|pentecostal|1218 Prairie Rd|Colorado Springs|CO|80909|(719) 960-7303|http://theinspirationchurch.com/
+o224147750076941|Tabernacle Baptist Church|38.2751|-104.5748|baptist|2002 E 8th St|Pueblo|CO|81001|(719) 545-4043|http://pueblotbc.net/
+o224936484930211|Pulpit Rock Church|38.8972|-104.8149||301 Austin Bluffs Pkwy|Colorado Springs|CO|80918|(719) 598-6767|http://www.pulpitrock.com
+o224947038680599|Iglesia Revive Pueblo|38.2786|-104.5593||2845 E 11th St|Pueblo|CO|81001|(719) 822-1350||||es
+o225621866643497|Trailside Church|38.9557|-104.8224|baptist|5085 Mercy Trail|United States Air Force Academy|CO|27523|(919) 398-3533|http://www.trailside.org/
+o226904459385137|First Free Methodist Church|38.2939|-104.6176|methodist|717 W 26th St|Pueblo|CO|81003|(719) 545-2488
+o228033660641326|Magnify Church|38.9628|-104.7520||4025 Family Pl|Colorado Springs|CO|80920|(719) 502-5274|http://www.magnifyefc.org/
+o229119403450924|Colorado Springs Korean Methodist Church America|38.8470|-104.7758|methodist|2905 Galley Rd|Colorado Springs|CO|80909|(719) 551-0897||||ko
+o229280692824031|Young Life|38.8404|-104.8259||420 N Cascade Ave|Colorado Springs|CO|80903|(719) 575-9151|https://Younglife.org
+o229559266784470|The Hope Church|38.7767|-104.7872||2230 B St|Colorado Springs|CO|80906|(907) 687-3203|http://thcnation.org/
+o22958079134807|City Gate Ministries Church|38.2998|-104.6156||3003 N Elizabeth St|Pueblo|CO|81008|(303) 994-2315|https://youtube.com/@citygateministries3648
+o229942412093970|Rush Christian Church|38.8403|-104.0898||39950 CO-94|Rush|CO|80833|(719) 351-9614|http://rushchristianchurch.com/
+o232407686767583|True Life Community Church|38.8414|-104.7474|nondenom|593 N Murray Blvd|Colorado Springs|CO|80915|(719) 271-6882|http://www.truelifetoday.com/
+o23250748683782|Church Of God-colorado Springs|38.8415|-104.7755|pentecostal|627 N Circle Dr|Colorado Springs|CO|80909|(719) 577-9066|https://churchofgodcs.com
+o232902204470584|Westminster Presbyterian church|38.2477|-104.6562|presbyterian|10 University Cir|Pueblo|CO|81005|(719) 561-8031|http://www.wpcpueblo.org
+o233280570870995|West Street Baptist Church|38.2764|-104.6167|baptist|1001 West St|Pueblo|CO|81003|(719) 545-8839|https://weststreetbaptistpueblo.churchfoyer.com
+o233332426693204|COS Church Of God 7th day|38.7947|-104.7903|pentecostal|2756 Janitell Rd|Colorado Springs|CO|80906|(719) 578-9818|http://coscog7.org/
+o233355269731443|Word Mission Church International|38.8406|-104.7413||4620 Edison Ave Unit i|Colorado Springs|CO|80915|(719) 235-5535|http://wordmissionchurchinternational.org/
+o234081371890788|American Mother's Chapel|38.8719|-104.8701||3130 N 30th St|Colorado Springs|CO|80904|(719) 520-9999|http://www.americanelectrician.us/
+o234186781398342|Iglesia de Jesucristo Pentecostal UPCI|38.8373|-104.7935|pentecostal|1826 E Platte Ave #100|Colorado Springs|CO|80909|(719) 505-8004||||es
+o236488362561369|Grace First Church|38.8951|-104.8437||4301 Forrest Hill Rd|Colorado Springs|CO|80907|(719) 822-1991
+o236583805028657|Covenant United Reformed Church|38.8973|-104.8112|reformed|4825 Mallow Rd|Colorado Springs|CO|80907|(209) 481-9941|http://www.urccovenant.org/
+o237032969982927|Valley Christian Church|38.6658|-104.6817||14555 Link Rd|Fountain|CO|80817|(719) 382-3736|http://vccfamily.info/
+o237465294257005|The Church In The Springs|38.7919|-104.7531||2805 Jet Wing Dr|Colorado Springs|CO|80916|(719) 459-8130|http://churchinthesprings.com/
+o237751558851792|The New Covenant Church|38.8274|-104.8122||719 E Costilla St|Colorado Springs|CO|80903|(720) 722-5035
+o238003332441441|Church of God By Grace|38.2694|-104.5794|pentecostal|1722 E 2nd St|Pueblo|CO|81001|(719) 778-4607|http://www.cogbygrace.com
+o238340559422671|Ebenezer Baptist Church|38.8386|-104.7531|baptist|4040 E Bijou St|Colorado Springs|CO|80909|(719) 999-5484
+o238847914344891|Space Base Delta 1 Chapel|38.8267|-104.7021||455 Vincent St|Colorado Springs|CO|80914|(719) 556-4442|https://eis.afspc.af.mil/unit/21sw/home/Wing
+o239851402165432|GraceLife Church|38.3107|-104.6321|||Pueblo|CO||(719) 977-3039|http://www.gracelifepueblo.org/
+o240668415854309|Springs Lighthouse|38.9021|-104.7671||4777 N Academy Blvd|Colorado Springs|CO|80918|(719) 661-8580|http://www.SpringsLighthouse.org/
+o240684105358670|Iglesia Casa De Dios Pueblo|38.2999|-104.6157||3003 N Elizabeth St|Pueblo|CO|81008|(719) 744-7218|https://www.casadediospueblo.com/|||es
+o240950262536978|Faith Christian Fellowship of Pueblo Colorado Inc.|38.2239|-104.6435||2612 S Prairie Ave|Pueblo|CO|81005|(719) 250-2046
+o241092807372225|Roman Catholic Diocese of Pueblo|38.2669|-104.6203|catholic||Pueblo|CO||(719) 544-9861|http://www.dioceseofpueblo.org/
+o242031746823183|Paradigm Shift|38.9572|-104.7663||3472 Research Pkwy Ste 104|Colorado Springs|CO|80920|(719) 321-2477|https://www.shiftingparadigms.org/contact
+o242158541019600|Voice Of The Cross Ministries|38.2777|-104.5747||2006 E 11th St|Pueblo|CO|81001|(719) 252-6910|https://tlh.ihub.app/home
+o242993784270320|Westside Church|38.9310|-104.8434||825 Allegheny Dr|Colorado Springs|CO|80919|(719) 266-6723|http://www.westsidechurchpca.org/
+o24321070533373|SolidRock Baptist Church|38.8145|-104.8406|baptist|1301 S 8th St #116|Colorado Springs|CO|80905|(719) 418-6814
+o243422500678844|Resurrection Lutheran Church|38.7886|-104.7462|lutheran|4444 Moonbeam Dr|Colorado Springs|CO|80916|(719) 392-7045|http://www.resurrectionlcms.com/
+o24388503690022|Lakeside Church Of Christ|38.8247|-104.8039|churchofchrist|603 S Hancock Ave|Colorado Springs|CO|80903|(719) 630-0519|https://lakeside.churchofchrist.info
+o244676186046107|Rise Church|38.9060|-104.7741||5125 N Union Blvd|Colorado Springs|CO|80918|(719) 377-2342|http://risechurchcs.org/
+o244780881695494|Saint Luke's Lutheran Church|38.9082|-104.7738|lutheran|5265 N Union Blvd|Colorado Springs|CO|80918|(719) 598-4397|http://www.saintlukes-cs.org/
+o245377505811779|Amazing Church Colorado|38.8453|-104.7475||805 N Murray Blvd|Colorado Springs|CO|80915|(719) 581-4667|http://amazingchurchcolorado.com/
+o245760570188275|Good Shepherd Fellowship|38.2654|-104.5894||1216 E Beech St|Pueblo|CO|81001|(719) 545-3872|https://gsfpueblo.com/
+o246057223101564|New Vision Christian Center COGIC|38.8286|-104.7580|pentecostal|254 S Academy Blvd|Colorado Springs|CO|80910|(719) 352-1990
+o247512377265632|Solomon Faith Temple|38.8409|-104.7342||5050 Edison St|Colorado Springs|CO|80915|(719) 694-8128|https://www.linkedin.com/in/solomon-faith-temple-fpcod-ba667054
+o248294226235256|Victory Worship Church|38.8727|-104.8203||2818 N Nevada Ave|Colorado Springs|CO|80907|(719) 477-0000|http://www.vwchurch.org/
+o248595474071533|Majestic Baptist Church|38.3010|-104.7198|baptist|494 E Hemlock Dr|Pueblo|CO|81007|(719) 647-9200|http://majesticchurch.org/
+o248917422510913|Family Christian Center|38.8756|-104.8070||3018 Virginia Ave|Colorado Springs|CO|80907|(719) 636-2191
+o249892509462927|Whosoever Will Christian Center|38.8447|-104.8139||623 E Dale St|Colorado Springs|CO|80903|(719) 447-9824|http://Whosoeverwill.org/
+o250434796444266|Widefield Community Bible Church|38.7243|-104.7123|nondenom|700 Quebec St|Colorado Springs|CO|80911|(719) 375-5352|http://widefieldbible.org/
+o250563578668880|Evangelist COGIC Church|38.2462|-104.6194|pentecostal|1148 Cedar St|Pueblo|CO|81004|(719) 621-4905|https://www.churcheslist.com
+o25172828959339|Front Range Alliance Church|38.9070|-104.8646||5210 Centennial Blvd|Colorado Springs|CO|80919|(719) 260-0333|http://www.frontrangealliance.org/
+o252037612704497|Campus Ministry|38.8379|-104.8258|catholic|228 N Cascade Ave|Colorado Springs|CO|80903|(719) 465-3291|http://www.diocs.org/
+o252040725058023|Church for All Nations|38.7917|-104.7861||2188 Executive Cir|Colorado Springs|CO|80906|(719) 329-1820|http://churchforallnations.com
+o25289804455066|Korean American United Methodist Church|38.8868|-104.7415|methodist|4550 N Carefree Cir|Colorado Springs|CO|80917|(719) 570-0300|http://www.umc.org|||ko
+o253390580696002|Christ Church Pueblo West|38.3019|-104.7621||1099 S McCulloch Blvd|Pueblo|CO|81007|(719) 647-1499|http://www.christchurch.pw/
+o253704565906646|Veterans Chapel|38.7327|-104.7685||6917 Titus Blvd|Colorado Springs|CO|80913||https://www.woodmenvalley.org/page/414
+o254862162922413|Village Christian Church|38.8764|-104.8017||3113 Primrose Dr|Colorado Springs|CO|80907|(719) 634-6139|http://www.villagechristianchurch.org/home.asp
+o255709025044147|Revolution Church - Colorado Springs, CO|38.9059|-104.7846||2380 Montebello Dr W|Colorado Springs|CO|80918|(720) 795-7447
+o25599104440164|Iglesia Adventista del Séptimo Día Hispana-Colorado Springs|38.8175|-104.7827|adventist|2626 E Fountain Blvd|Colorado Springs|CO|80910|||||es
+o256142422328638|First Lutheran Church|38.8554|-104.8234|lutheran|1515 N Cascade Ave|Colorado Springs|CO|80907|(719) 632-8836|http://flccs.net/
+o256226463316540|Faith Baptist Church|38.2716|-104.5010|baptist|169 30 1/2 Ln|Pueblo|CO|81006|(719) 252-0011|https://faithbaptistpueblo.com
+o25644216605706|Vida En Victoria|38.8189|-104.7585||1050 S Academy Blvd|Colorado Springs|CO|80910|(719) 477-3619
+o25661768394530|People's Methodist Episcopal Church|38.8403|-104.8150|methodist||Colorado Springs|CO
+o257102844091343|Mountain View Bible Church- Colorado Springs|38.7545|-104.7383|nondenom|305 Norman Dr|Colorado Springs|CO|80911|(719) 368-6301|http://www.mountainviewbc.org/
+o258062635895515|Lighthouse Baptist Church|38.8933|-104.7471|baptist|4280 Hopeful Dr|Colorado Springs|CO|80917|(719) 444-8502|http://lbcsprings.org/
+o260321503170256|Wilson Community Church|38.9267|-104.8676|nondenom|6460 Flying W Ranch Rd|Colorado Springs|CO|80919|(719) 598-0407|http://www.wilsoncos.org/
+o261896180233005|New Hope Ministries|38.2775|-104.5729||1010 Troy Ave|Pueblo|CO|81001|(719) 544-1326|https://newhopeministriespueblo-com.webs.com
+o26199925320698|Praise Assembly of God|38.2868|-104.5728|pentecostal|2000 Troy Ave|Pueblo|CO|81001|(719) 544-9486|http://www.pueblopraise.org/
+o262573185284364|New Bethany Missionary Baptist Church|38.2348|-104.6427|baptist|2622 Lakeview Ave|Pueblo|CO|81004|(719) 561-4427|https://newbethany.thechurchco.com
+o263521538298857|The Redeemed Christian Church of God Living Faith Sanctuary|38.8019|-104.7568|pentecostal|2055 S Murray Blvd|Colorado Springs|CO|80916|(719) 313-9053|http://rccglivingfaith.org/
+o263647028390366|PW Living Water Fellowship|38.3206|-104.7034||198 S Purcell Blvd #140|Pueblo|CO|81007|(719) 621-1275|http://www.pwlivingwater.org
+o264758223139498|Riverstone Chapel|38.9267|-104.6029||12050 Falcon Hwy|Peyton|CO|80831|(719) 521-8222|https://riverstonechapelco.org/
+o265285353796740|Communion of Saints Church|38.8491|-104.7514||1205 Potter Dr|Colorado Springs|CO|80909|(719) 203-7640|https://cosdowntown.org/
+o266306649954768|Victory Life Ministries|38.2408|-104.6384||2315 Sprague Ave|Pueblo|CO|81004|(719) 320-1930|http://www.firstworksministry.com
+o266525875889883|The Ecumenical Church of Pueblo West|38.3273|-104.7710||434 S Conquistador Ave|Pueblo|CO|81007|(719) 547-3088|http://www.ecopw.org
+o266836035536644|The Table at Highland Park|38.8509|-104.7824||2550 E San Miguel St|Colorado Springs|CO|80909|(719) 470-0202|http://highlandpark-cos.org/
+o267132023542689|Ascent Church|38.9032|-104.7678||4870 Flintridge Dr|Colorado Springs|CO|80918|(719) 598-5511|https://www.ascent.church
+o26763748438391|Austin Bluffs Evangelical Free Church|38.8666|-104.7639||3435 Maizeland Rd|Colorado Springs|CO|80909|(719) 596-3333|https://www.crosscrownchurch.org
+o267697096729116|Freedom Baptist Church|38.8376|-104.7632|baptist|312 Auburn Dr|Colorado Springs|CO|80909|(719) 596-5499|http://fbccos.blogspot.com
+o268251004530840|Full Gospel Korean Church|38.8117|-104.7721|pentecostal|1420 Shasta Dr|Colorado Springs|CO|80910|(719) 635-3304|https://springsfgc.wixsite.com/springs|||ko
+o269668548789525|ClayHouse Church|38.9290|-104.7221||5620 Dublin Blvd|Colorado Springs|CO|80923|(719) 268-6868|http://clayhouse.church/
+o26968456172517|New Light Baptist Church|38.6869|-104.7043|baptist|474 N Santa Fe Ave|Fountain|CO|80817|(719) 646-4612
+o269732037198866|2da IAFCJ Colorado Springs, CO.|38.8410|-104.8339||502 N Walnut St|Colorado Springs|CO|80905|(281) 707-9252|http://iafcj.org/
+o269976351101861|Cross Creek Church|38.7092|-104.6955|baptist|1320 C and S Rd|Fountain|CO|80817|(719) 382-5535|http://www.crosscreekfountain.com/
+o270018239188068|Heights Church|38.9738|-104.7342||11795 Grand Lawn Cir|Colorado Springs|CO|80924|(719) 396-9380
+o271340475373645|Servants of the Holy Family Catholic Church|38.9489|-104.6702|catholic|8528 Kenosha Dr|Colorado Springs|CO|80908|(719) 985-4129|https://x.com/HolyFamilyCO
+o271965475210329|Aberdeen Baptist Church|38.2671|-104.6368|baptist|301 Cleveland St|Pueblo|CO|81004|(719) 542-5935|http://www.aberdeenpueblo.org/
+o272283154924243|Grace and Peace Church|38.8268|-104.8272||25 W Cimarron St|Colorado Springs|CO|80903|(719) 203-1506|http://graceandpeacecos.org/
+o272933489823271|The Salvation Army Fountain Valley Corps|38.7643|-104.7450|salvation|208 Cunningham Dr|Colorado Springs|CO|80911|(719) 382-1182|http://TSAFV.org/
+o273004818353350|SonRise Church|38.3296|-104.7270||421 E Spaulding Ave|Pueblo|CO|81007|(719) 545-0557|http://www.sonrisepueblo.org
+o273557330531984|Cornerstone Baptist Church|38.8339|-104.8214|baptist||Colorado Springs|CO|80903
+o273926826904837|Emmanuel Independent Baptist Church|38.7355|-104.7271|baptist|30 Widefield Blvd|Colorado Springs|CO|80911|(719) 290-3728|http://www.eibcwidefield.com/
+o275753395671222|Solid Rock|38.2777|-104.5747||1318 King Ridge Rd|Pueblo|CO|81007|(719) 369-4048
+o277007944534539|Pikes Peak Church of Christ|38.8392|-104.8462|churchofchrist|1402 W Pikes Peak Ave|Colorado Springs|CO|80904|(719) 634-6138|http://pikespeakchurchofchrist.org/
+o277149076897917|Fresh Start Baptist Church|38.7079|-104.7021|baptist|2105 Monterey Way|Fountain|CO|80817|(719) 633-8448|http://www.freshstartbaptistchurch.org/
+o277909532077771|Tower Of Faith And Deliverance Tabernacle|38.8864|-104.7605|pentecostal|3613 Betty Dr|Colorado Springs|CO|80917|(719) 377-3975|http://www.toweranddeliverance.com
+o278761771305681|Peak View Baptist Church|38.9803|-104.5761|baptist|10255 Lambert Rd|Peyton|CO|80831||http://peakview.church/
+o278764757171791|Fellowship Bible Church|38.8437|-104.8546|nondenom|2002 W Pikes Peak Ave|Colorado Springs|CO|80904|(719) 593-2433
+o281151603318862|RMC Ellicott|38.8612|-104.3879||2150 N Ellicott Hwy|Calhan|CO|80808|(719) 896-4717
+o29305833889673|Bethany Lutheran Church|38.2976|-104.5910|lutheran|1802 Sheridan Rd|Pueblo|CO|81001|(719) 544-5269|http://BethanyPueblo.org/
+o296364790194|Sovereign Grace Chapel|38.7106|-104.8216||320 Cherokee Dr|Colorado Springs|CO|80926|(719) 527-9762|https://www.sovereigngracema.org
+o29729783767060|Down Home Bible Church|38.9309|-104.3269|nondenom|6955 Soap Weed Rd|Calhan|CO|80808|(719) 491-1597
+o30953281473852|Hills Christian Church|38.9820|-104.5893||10480 Rainbow Bridge Dr|Peyton|CO|80831|(719) 347-5116|https://www.hillschristianchurch.com/
+o31314734069484|Lighthouse Temple|38.8572|-104.8735||111 N 32nd St|Colorado Springs|CO|80904|(719) 473-4653|http://lighthousetemplechurch.com/
+o31377422401311|Souls Harbor Church|38.8789|-104.7964|pentecostal|1715 4th St|Colorado Springs|CO|80907|(719) 471-7272|https://www.soulsharborchurchcos.org
+o33379800031622|Times of Refreshing Church|38.6832|-104.7018||123 W Ohio Ave|Fountain|CO|80817|(719) 382-0508
+o33693367595016|Holy Rosary Catholic Church|38.2873|-104.6471|catholic|2400 W 22nd St|Pueblo|CO|81003|(719) 545-7219|https://start.cortera.com/.../l3l0nrs7r/holy-rosary-parish-offices
+o34222909112713|Highest Praise Fellowship|38.2956|-104.6147||2710 N Elizabeth St|Pueblo|CO|81003|(719) 240-7410|http://www.highestpraisefellowship.org
+o34755766869416|Bradley Road Baptist Church|38.7695|-104.7462|baptist|4395 Bradley Rd|Colorado Springs|CO|80911|(719) 679-6842
+o3523244063679|Wayfarers' Chapel Colorado Springs|38.8109|-104.8273||214 W Navajo St|Colorado Springs|CO|80905|(719) 459-9430|http://WayfarersChapelCO.org/
+o3553617005944|Pueblo West Baptist Church|38.3307|-104.7397|baptist|180 E Croyden Dr|Pueblo|CO|81007|(719) 547-2858|http://pueblowestbaptistchurch.com
+o35788388231171|Lake Avenue Community Church|38.2432|-104.6259|nondenom|1345 Lake Ave|Pueblo|CO|81004|(719) 569-6804|http://www.lakeavenue.org/
+o36834084790948|St Luke's Anglican Church|38.8674|-104.8362|episcopal|2425 N Chestnut St|Colorado Springs|CO|80907|(719) 473-7950|http://slaccs.org/
+o36971599700341|Church Of Christ|38.7668|-104.7363|churchofchrist|4945 Cable Ln|Colorado Springs|CO|80911|(719) 392-3957|http://www.church-of-christ.org
+o37357496912284|Hope Colorado Springs|38.8951|-104.7518||4304 Austin Bluffs Pkwy|Colorado Springs|CO|80918||http://hopecosprings.church
+o38782642972051|5th Seed Ministry|38.7767|-104.7872||2230 B St #301|Colorado Springs|CO|80906|(719) 464-9956
+o39046341361260|Venga Tu Reino|38.8807|-104.7385||3445 Oro Blanco Dr|Colorado Springs|CO|80917|(719) 432-7803|http://vengatureino.org/
+o40104077780508|Payne Chapel Ame|38.8188|-104.8081|methodist|1001 S Institute St|Colorado Springs|CO|80903|(719) 442-1947|http://www.paynechapel.org/
+o40197446312496|Kendrick Bible Church|38.6533|-104.0171|nondenom|2985 County Road K|Rush|CO|80833|(719) 478-5576|http://kendrickchurch.blogspot.com
+o42095193732734|Mt Shadow Baptist Church|38.3685|-104.7176|baptist|947 N Gantts Fort Ave|Pueblo|CO|81007|(719) 561-0977|http://msbcvision.org/
+o43607066011133|Restoration and Deliverance Worship Center|38.9060|-104.7740|pentecostal|5125 N Union Blvd|Colorado Springs|CO|80918|(719) 492-0887
+o43764079509768|City Church|38.2801|-104.5907||1320 N Kingston Ave|Pueblo|CO|81001|(719) 299-4779|http://www.CityChurchPueblo.com/
+o4407202933889|Holy Cross Anglican Church|38.8483|-104.8667|episcopal|2703 W Cucharras St|Colorado Springs|CO|80904|(719) 283-6051|https://www.csanglican.com/
+o4480533773130|Northeast Church of Christ|38.8463|-104.7090|churchofchrist|6640 Galley Rd|Colorado Springs|CO|80915|(719) 644-6640|http://nechurchofchrist.org/
+o44894755879224|Restored Hope Church|38.8419|-104.7731||623 Tia Juana St|Colorado Springs|CO|80909|(719) 217-7378
+o45174820275689|First Baptist Church|38.1280|-104.0246|baptist|422 S Main St|Fowler|CO|81039|(719) 263-4935|http://www.abc-usa.org
+o45330341549268|Fountain Faith Fellowship|38.6589|-104.6902||11485 Old Pueblo Rd|Fountain|CO|80817|(719) 382-3022|http://www.f3church.org/
+o46015830953368|New Life East|38.8985|-104.6889||4620 Antelope Ridge Dr|Colorado Springs|CO|80922|(719) 594-6602|https://east.newlifechurch.org/
+o46936547856156|Ridgeview Baptist Church|38.9656|-104.7924|baptist|9130 Explorer Dr|Colorado Springs|CO|80920|(719) 357-6515|http://www.ridgeviewministries.com
+o47000232920902|Christian Evangel Church|38.2219|-104.6209||2803 E Orman Ave|Pueblo|CO|81004|(719) 564-3988
+o47213519183927|Iglesia De Dios Restauracion Y Esperanza|38.8406|-104.7412||4620 Edison Ave Ste F|Colorado Springs|CO|80915|(504) 957-8112|https://churchofgodes.org/|||es
+o4805060153234|First Church of God|38.2640|-104.6274|pentecostal|528 W Abriendo Ave|Pueblo|CO|81004|(719) 542-8541
+o48187199025565|Shiloh Chapel|38.8335|-104.7950||1724 E Pikes Peak Ave|Colorado Springs|CO|80909|(719) 533-0112|http://www.shilohchapel.org
+o49368871397463|Victory World Outreach- Pueblo|38.2713|-104.6176||801 W 4th St|Pueblo|CO|81003|(719) 688-3674|https://vwopueblo.paulhardin.org/easterpyv
+o49875232862368|Gloria De Sion Church|38.2718|-104.5702||2211 E 4th St|Pueblo|CO|81001|(719) 544-0415|https://www.riodevidapueblo.com/
+o50034331639088|Mountain View Calvary Chapel|38.2998|-104.6154|nondenom|3003 N Elizabeth St Ste d|Pueblo|CO|81008|(719) 543-1612
+o50934636335858|HarvestDowntown|38.8400|-104.8191||411 N Weber St|Colorado Springs|CO|80903|(719) 520-0197|http://harvestdowntown.org/
+o51049976350185|The FOUNT Church.|38.8421|-104.7912||629 Swope Ave|Colorado Springs|CO|80909|(719) 646-3276|https://www.thefountchurch.com/
+o51477028596550|River Rock Church Colorado Springs|38.8922|-104.8489||4135 Centennial Blvd|Colorado Springs|CO|80907|(719) 362-6022|http://www.riverrockchurch.net/
+o52240066904137|Iglesia de Dios Centro Cristiano|38.8387|-104.5333||15910 CO-94|Colorado Springs|CO|80930|(719) 425-1049|https://www.youtube.com/channel/UCE4QhgRm-ZI3zFo8IMdYCWA/|||es
+o52551036886215|Woodmen Valley Chapel - Downtown|38.8385|-104.8248||16 E Platte Ave|Colorado Springs|CO|80903
+o53850790897876|Colorado Springs Worship Center CLGI|38.8829|-104.7597||3440 N Carefree Cir|Colorado Springs|CO|80917|(719) 645-0453
+o54948504312871|Connections|38.3310|-104.7407|||Pueblo|CO|81007|(719) 250-5069|http://www.connectionspw.org/
+o55346393804317|Victory Life Church|38.8596|-104.7926||2007 E La Salle St|Colorado Springs|CO|80909|(719) 213-1858|https://victorylifecos.com/
+o55553900130288|Trinity Covenant Reformed Church|38.8686|-104.7973|reformed|2511 N Logan Ave|Colorado Springs|CO|80907|(719) 590-1477
+o56245378380165|Grace Community Church|38.9695|-104.6322|nondenom|9475 Grace Church Vw|Peyton|CO|80831|(719) 494-1576|http://www.gccfalcon.org/
+o57221743623950|St. Raphael Episcopal Church|38.7658|-104.7411|episcopal|802 Leta Dr|Colorado Springs|CO|80911|(719) 392-3563|http://straphaelepiscopalchurch.org/
+o59242821524236|Iglesia Pentecostal Jesus Puerta Del Cielo|38.8187|-104.7800|pentecostal|845 S Circle Dr|Colorado Springs|CO|80910|||||es
+o59392940850556|Refreshing Word Church|38.8579|-104.7744||1815 N Circle Dr|Colorado Springs|CO|80909|(719) 418-3499|http://www.refreshingwordchurch.org/
+o59586969906344|All Peoples Praise Center Assembly Of God|38.7883|-104.7547|pentecostal|3075 S Academy Blvd|Colorado Springs|CO|80916|(719) 424-7112|https://all-peoples-praise-center.hub.biz/
+o59688968909447|First AME Church|38.2461|-104.6182|methodist|613 W Mesa Ave|Pueblo|CO|81004|(719) 544-8125|https://firstamepueblo.wordpress.com/
+o59899540836141|Colorado Springs Central Seventh-Day Adventist Church|38.8508|-104.7937|adventist|1305 N Union Blvd|Colorado Springs|CO|80909|(719) 578-5616|http://www.centralsda.org/
+o59906173727589|Grace Presbyterian Church|38.8682|-104.7972|presbyterian|2511 N Logan Ave|Colorado Springs|CO|80907|(719) 634-1365|http://gracepresbyterian.net
+o60601061675540|4 Bar S Gathering|38.1505|-104.7997||6675 CO-78|Pueblo|CO|81005|(719) 659-9717|https://4barsgathering.wixsite.com/4bars
+o61471194632031|The People's Church of Colorado Springs|38.8283|-104.8317||402 Conejos St|Colorado Springs|CO|80903|(719) 210-3121|http://thepeopleschurch.online/
+o61822423718873|Action In Action Ministries|38.8198|-104.8113||930 S Prospect St|Colorado Springs|CO|80903|(719) 619-9412|https://www.actioninactionministries.com/
+o62181861741764|Stratmoor Hills Methodist Church|38.7861|-104.7965|methodist|1705 Cheyenne Meadows Rd|Colorado Springs|CO|80906|(719) 576-0005|http://stratmoorhillsmethodist.org/
+o6365115540367|Ellicott Baptist Church|38.8380|-104.3815|baptist|24075 State Highway 94|Calhan|CO|80808|(719) 683-2453|https://www.instagram.com/ellicottbaptistchurch
+o639453289311|Open Bible Baptist Church|38.8202|-104.7933|baptist|824 S Union Blvd|Colorado Springs|CO|80910|(719) 475-2001|http://www.openbiblecares.org/
+o63952112727676|Verity Baptist Church|38.8549|-104.7944|baptist|1520 N Union Blvd Ste 200|Colorado Springs|CO|80909|(719) 638-6706|http://www.veritybaptist.org/
+o64175497023430|Emmanuel Presbyterian Church (Colorado Springs, Colorado)|38.8458|-104.8317|presbyterian||Colorado Springs|CO
+o64870382660850|Center For Inner Peace|38.2805|-104.6176||740 W 15th St|Pueblo|CO|81003|(719) 543-2349|http://www.centerforinnerpeace.org/
+o65703276383596|Grace Bible Church|38.9059|-104.7637|nondenom|5075 Flintridge Dr|Colorado Springs|CO|80918|(719) 598-6688|http://gracebiblecs.com
+o65938157381062|Casa de Oracion|38.8222|-104.7967||811 S Meade St|Colorado Springs|CO|80910|(719) 407-1446
+o66108533666024|Springs First Church of the Nazarene|38.8146|-104.7511|nazarene|4120 E Fountain Blvd|Colorado Springs|CO|80916|(719) 596-5119|http://www.springsfirst.church/
+o66450556310639|Community Love Church|38.2546|-104.6338||1902 Saint Clair Ave|Pueblo|CO|81004|(719) 557-9466|http://communitylove.tithelysetup8.com
+o66852897004845|Mountain View Church of Christ|38.8653|-104.8045|churchofchrist|1080 E La Salle St|Colorado Springs|CO|80907|(719) 475-1411|http://www.mvcoc.org/
+o6743164340976|Friendship Baptist Church|38.8444|-104.8135|baptist|633 E Dale St|Colorado Springs|CO|80903|(719) 473-8186|http://friendshipbccs.com/
+o683661542483|Calvary Church|38.2499|-104.6447||5 Tulane St|Pueblo|CO|81005|(719) 561-4173|http://www.calvarypueblo.com/
+o69578407659599|Faith Covenant Bible Chapel|38.8747|-104.8023||1311 Columbine Blvd|Colorado Springs|CO|80907|(719) 473-2370|https://www.netministries.org/churches/ch12492
+o69875778530770|Heart Song Church|38.8875|-104.7559||3815 N Academy Blvd|Colorado Springs|CO|80917|(719) 598-7612
+o70031528411850|Flashpoint Student Ministries|38.7668|-104.7363||4945 Cable Ln|Colorado Springs|CO|80911|(719) 299-0773|http://www.flashpointstudents.org/
+o70064454365337|Covenant Grace Church|38.9594|-104.7890||8570 Criterion Dr Ste 154|Colorado Springs|CO|80920||https://www.covenant-grace.org
+o71553221147584|Cross Fellowship Church|38.9892|-104.6997||10915 Black Forest Rd|Colorado Springs|CO|80908|(719) 495-4185|http://crossfc.org/
+o71914713644028|Iglesia del Nazareno "Eastborough" - ministerio en español|38.8324|-104.7509||4127 Browning Ave|Colorado Springs|CO|80910|(719) 580-4862||||es
+o72372301732069|City of Jesus Fellowship|38.8973|-104.7397||4730 Barnes Rd|Colorado Springs|CO|80917|(719) 573-6199|https://secure.myvanco.com/L-Z9ME/home
+o72519615331274|Gateway Pentecostal-Colorado Springs|38.7697|-104.7552|pentecostal|3905 Bradley Rd|Colorado Springs|CO|80911|(719) 392-6316|https://gatewaypentecostal.org/
+o72698153066715|Row 5, V7PC|38.8796|-104.7524||4055 S Nonchalant Cir|Colorado Springs|CO|80917||http://www.v7pc.org
+o74587328826456|Set Free God's House|38.8369|-104.7879||2225 E Platte Ave|Colorado Springs|CO|80909|(719) 203-4683|http://setfreegodshouse.org/
+o75699217923641|Amazing Grace Fellowship|38.3303|-104.7330||142 S Stardust Dr|Pueblo|CO|81007|(719) 547-1600|https://www.agfpw.org/
+o76376536150642|St Michael's Episcopal Church|38.9391|-104.8148|episcopal|7400 Tudor Rd|Colorado Springs|CO|80919|(719) 598-3244|http://www.stmikeschurch.com/
+o77790120533250|Korean Baptist Church|38.8262|-104.7604|baptist|3740 Airport Rd|Colorado Springs|CO|80910|(415) 940-1156|http://www.cskbc.org|||ko
+o77841431635735|Roswell Community Church|38.8722|-104.8275|nondenom|2728 Beacon St|Colorado Springs|CO|80907|(719) 636-1515|https://www.roswellcommunitychurchcs.com/
+o77904481175918|Iglesia Nueva Vida|38.8437|-104.7753||801 N Circle Dr|Colorado Springs|CO|80909|(719) 598-1853|http://www.iglesiainv.com/|||es
+o78072416818759|Issues of Life Church Ministries|38.7532|-104.7409||320 Main St|Colorado Springs|CO|80911|(719) 465-3496|https://www.youtube.com/channel/UCcKY1nRSP7uXbOTLWuAf5WQ
+o78425305807820|Colorado Springs Christian Church|38.9029|-104.8555||5080 List Dr|Colorado Springs|CO|80919|(719) 260-1890
+o78758295385671|MSBN Colorado|38.9363|-104.7623||7290 Lexington Dr|Colorado Springs|CO|80918|(385) 264-8703|http://www.semeadores.com/
+o78800256670083|Arise Fellowship Church|38.2499|-104.6154||945 E Evans Ave|Pueblo|CO|81004|(719) 994-2825
+o79788378247203|Missio Dei|38.9517|-104.5988||8308 Del Rio Rd|Peyton|CO|80831|(719) 357-6441|http://missiodeifalcon.org/
+o80059871631217|Colorado Springs Chinese Evangelical Church|38.8864|-104.7597||3617 Betty Dr|Colorado Springs|CO|80917|(719) 622-1800|http://www.cscci.org/ct|||zh
+o8032158922706|Lynn Gardens Baptist Church|38.2235|-104.6572|baptist|3804 W Pueblo Blvd|Pueblo|CO|81005|(719) 564-4434|http://www.lynngardensbc.net/
+o80905566049755|Awakening Church|38.8808|-104.7388||3445 Oro Blanco Dr|Colorado Springs|CO|80917|(719) 550-0775|http://www.yourawakening.org/
+o8113126176316|The Avenue Pueblo|38.2582|-104.6470||3030 Thatcher Ave|Pueblo|CO|81005|(719) 561-1512|http://avenuepueblo.org/
+o81455476094843|Steel City Fellowship|38.2902|-104.5963||1401 Jerry Murphy Rd|Pueblo|CO|81001||https://steelcityfellowship.com/
+o81929937434912|Chadbourn Gospel Mission|38.8283|-104.8316||402 Conejos St|Colorado Springs|CO|80903|(719) 473-5496
+o82044631691534|Mesa Christian Fellowship|38.2440|-104.5178||28726 E US Highway 50|Pueblo|CO|81006|(719) 948-4490|http://mesachristianfellowship.com/
+o82227082791230|Outside The Gates Worship Center|38.6891|-104.7052||709 Dale St Ste B|Fountain|CO|80817|(719) 648-5339|http://outsidethegatesworship.com/contact-us
+o83486034477094|Kingdom Rock Church|38.8566|-104.8531||2120 King St|Colorado Springs|CO|80904|(719) 205-7238
+o85052486125613|Heritage Pentecostal Church|38.7894|-104.7484|pentecostal|2950 Monica Dr W|Colorado Springs|CO|80916|(719) 390-5130|http://csfpc.com
+o85328650206363|Redeemer's Heart Church|38.9060|-104.7740||5125 N Union Blvd|Colorado Springs|CO|80918|(719) 357-8113|http://www.redeemersheart.org/
+o85643787364222|Friendship Assembly of God|38.8847|-104.7166|pentecostal|3685 New Center Point|Colorado Springs|CO|80922|(719) 574-3155|http://www.friendshipassembly.org/
+o87445100990088|Christian Deaf Church|38.8958|-104.7354||4965 Barnes Rd Lower Level|Colorado Springs|CO|80917||https://cschristiandeafchurch.com/
+o87510045492222|Legacy Wesleyan Church|38.8411|-104.8340|methodist|502 N Walnut St|Colorado Springs|CO|80905|(719) 473-7113|https://westside-first-wesleyan-church.hub.biz/
+o87510858302738|Solid Rock Baptist Church|38.1301|-104.0315|baptist|705 W Pitkin Ave|Fowler|CO|81039|(719) 928-2011|http://solidrockfowler.org/
+o87978063306404|Peak Bible Church|38.8476|-104.7395|nondenom|4720 Galley Rd|Colorado Springs|CO|80915|(719) 271-9698|http://www.peakbible.org/
+o88022285462471|Core Christian Community Center|38.9108|-104.6087||5450 Meridian Rd|Peyton|CO|80831
+o90976281889|Bountiful Blessings COGIC|38.7678|-104.7964|pentecostal|1640 Lashelle Way|Colorado Springs|CO|80906|(719) 471-3607|http://www.bountifulblessingscolorado.org/
+o91856333488341|Victory Life Church Outreach|38.9501|-104.7727||8250 Lexington Dr|Colorado Springs|CO|80920|(719) 900-1747|https://victorylifechurch.com/locations/colorado-springs-outreach/
+o93393235950102|Greater Works Church|38.8036|-104.7591||1980 S Academy Blvd Ste C|Colorado Springs|CO|80916|(719) 358-8384|http://www.greaterworkschurchcos.org/
+o94946702936181|Slavic Bible Church|38.7897|-104.7530|nondenom|2975 Jet Wing Dr|Colorado Springs|CO|80916|(719) 471-3843|http://slavicbible.org/
+o96694703589753|Epic Life Ministries|38.8973|-104.7397||4730 Barnes Rd|Colorado Springs|CO|80917|(719) 445-9782
+o96922948838581|Eastside Church of Christ|38.9177|-104.7626|churchofchrist|5905 Flintridge Dr|Colorado Springs|CO|80918|(719) 598-0344|http://www.eastsidesprings.com/
+o97032598879809|Casa de Oracion Colorado Springs|38.8768|-104.8013||Planet Fitness|Colorado Springs|CO|80910|(719) 407-1446
+o99196559845284|Finished Work Worship Center|38.8689|-104.7016||6789 Bismark Rd Ste 210|Colorado Springs|CO|80922|(719) 574-7197|http://www.fwwc-cs.com
+o99361467744346|Philippian Church Of God|38.8566|-104.7910|pentecostal|2003 Lelaray St|Colorado Springs|CO|80909|(719) 473-8733|https://www.philippianchurch.weebly.com
+o99614691373955|New Day Church|38.3260|-104.7143||694 E Spaulding Ave|Pueblo West|CO|81007|(719) 251-5977|https://ndcpueblo.com
+r14650932|Northeast Bible Chapel|38.8578|-104.7862||1740 McArthur Avenue|Colorado Springs|CO|80909|(719) 632-2350|https://www.northeastbiblechapel.org/
+r18699257|Mesa Bible Church|38.2592|-104.6178|nondenom|702 Main Street|Pueblo|CO|81004|(719) 299-4673||We 19:00-20:00; Su 10:15-12:00
 w1018359282|Greater Tri-Rock Baptist Church|38.8363|-104.8033|baptist|1204 East Bijou Street|Colorado Springs|CO|80909
-w1056141942|West Assembly of God|38.1276|-104.0285|pentecostal|406 West Eugene Avenue|Fowler|CO|81039||https://www.westassembly.org/
-w1155258230|Chapel of Our Saviour Episcopal Church|38.7961|-104.8437|episcopal||Colorado Springs|CO
-w1315771162|Life Church|38.9657|-104.7379|||Black Forest|CO
-w1347413201|Korean Baptist Church|38.9705|-104.7953|baptist|9565 Otero Avenue|Colorado Springs|CO|80920|||||ko
+w1056141942|West Assembly of God|38.1276|-104.0285|pentecostal|406 West Eugene Avenue|Fowler|CO|81039|(719) 263-4372|https://www.westassembly.org/
+w1155258230|Chapel of Our Saviour Episcopal Church|38.7961|-104.8437|episcopal|8 4th St|Colorado Springs|CO|80906|(719) 633-2667|http://chapelcos.org/
+w1315771162|Life Church|38.9657|-104.7379||9306 Grand Cordera Pkwy|Black Forest|CO|80924|(719) 662-2421|http://www.Life.Church/coloradosprings
+w1347413201|Korean Baptist Church|38.9705|-104.7953|baptist|9565 Otero Avenue|Colorado Springs|CO|80920|(719) 494-8000|https://www.joyfulbaptistchurch.com/|||ko
 w1359967335|St. John the Baptist Orthodox Church|38.9412|-104.6653|orthodox|7530 Mohawk Road|Colorado Springs|CO|80908|(719) 323-5353|https://stjohnscos.org/|Su 09:30
 w1415729901|Holy Rosary Chapel|38.8972|-104.9733|catholic|4435 Holiday Trail|Cascade|CO|80809|(719) 633-8711|https://www.sacredheartcos.org/
-w1473870120|Restoration Church|38.7222|-104.6537||9355 Peaceful Valley Road|Widefield|CO||(719) 382-8331|https://www.restchurch.org/
-w1539911653|Eastside Church of Christ|38.2717|-104.5786|churchofchrist|1801 E 4th St|Pueblo|CO||||Su 11:00|w
+w1473870120|Restoration Church|38.7222|-104.6537||9355 Peaceful Valley Road|Widefield|CO|80925|(719) 382-8331|https://www.restchurch.org/
+w1539911653|Eastside Church of Christ|38.2717|-104.5786|churchofchrist|1801 E 4th St|Pueblo|CO|81001|(719) 501-5052|https://churchofchrist.info/eastsidepueblo.churchofchrist.info/|Su 11:00|w
 w164066386|New Life Church|38.9925|-104.7953|nondenom|11025 Voyager Parkway|Colorado Springs|CO|80921|(719) 594-6602|https://north.newlifechurch.org/|Fr 18:30; Su 09:00,11:00|w
-w164066388|World Prayer Center|38.9918|-104.7973||11005 Voyager Parkway|Colorado Springs|CO|80921|(719) 536-9100|||w
+w164066388|World Prayer Center|38.9918|-104.7973||11005 Voyager Parkway|Colorado Springs|CO|80921|(719) 536-9100|http://www.desperationonline.com||w
 w186430603|First Presbyterian Church|38.8363|-104.8209|presbyterian|119 North Nevada Avenue|Colorado Springs|CO|80903|(719) 884-6100|http://www.first-pres.org/|Su 08:20, 09:45, 11:10, 17:00 "Also at 9:45 a.m. in Fellowship Hall. North campus off Voyager Parkway service at 11:00 a.m."
 w186430611|First Church of Christ, Scientist|38.8393|-104.8245|other|325 North Cascade Avenue|Colorado Springs|CO|80903||https://www.christiansciencecoloradosprings.org/
 w186430623|First Christian Church|38.8388|-104.8245|disciples|16 East Platte Avenue|Colorado Springs|CO|80903|(719) 633-8888|https://www.firstchristiancos.org/
-w186578853|Rose of Sharon Temple|38.8307|-104.8203||229 East Cucharras Street|Colorado Springs|CO|80903
+w186578853|Rose of Sharon Temple|38.8307|-104.8203||229 East Cucharras Street|Colorado Springs|CO|80903|(719) 473-8730|http://www.theworldforchrist.net
 w186586970|Saint George's Anglican Church|38.8335|-104.8205|episcopal|217 East Pikes Peak Avenue|Colorado Springs|CO|80903|(719) 434-3364|http://www.saintgeorgesanglicanchurch.com/||w
 w186586998|First United Methodist Church|38.8398|-104.8221|methodist|420 North Nevada Avenue|Colorado Springs|CO|80903|(719) 471-8522|https://www.fumc-cs.org/
-w186705340|Pleasant Valley Baptist Church|38.8543|-104.8683|baptist||Colorado Springs|CO
-w186705345|Pikes Peak United Methodist Church|38.8522|-104.8694|methodist|2927 West Pikes Peak Avenue|Colorado Springs|CO|80904
-w188301136|East United Methodist Church|38.8426|-104.7984|methodist||Colorado Springs|CO||(719) 634-2801|https://www.eastumc.org/
+w186705340|Pleasant Valley Baptist Church|38.8543|-104.8683|baptist|3010 W Bijou St|Colorado Springs|CO|80904|(719) 635-5811|http://www.pleasantvalley4christ.org/
+w186705345|Pikes Peak United Methodist Church|38.8522|-104.8694|methodist|2927 West Pikes Peak Avenue|Colorado Springs|CO|80904|(719) 634-3589|https://pikespeakunitedmethodistchurch.com
+w188301136|East United Methodist Church|38.8426|-104.7984|methodist|1505 E Monument St|Colorado Springs|CO|80909|(719) 634-2801|https://www.eastumc.org/
 w188301141|Divine Redeemer Catholic Church|38.8467|-104.7981|catholic|926 Farragut Avenue|Colorado Springs|CO|80909|(719) 633-5559|https://www.divineredeemer.net/
-w188301180|First Southern Baptist Church|38.8503|-104.7996|baptist||Colorado Springs|CO
-w188301521|Saint Mary's Cathedral|38.8363|-104.8266|catholic|22 West Kiowa Street|Colorado Springs|CO|80903|(719) 473-4633
-w192034421|Woodmen Valley Chapel|38.9333|-104.8208|||Colorado Springs|CO
+w188301180|First Southern Baptist Church|38.8503|-104.7996|baptist|1409 Palmer Park Blvd|Colorado Springs|CO|80909|(719) 633-4625|https://fsbc.org
+w188301521|Saint Mary's Cathedral|38.8363|-104.8266|catholic|22 West Kiowa Street|Colorado Springs|CO|80903|(719) 473-4633|http://www.stmaryscathedral.org/
+w192034421|Woodmen Valley Chapel|38.9333|-104.8208||290 E Woodmen Rd|Colorado Springs|CO|80919|(719) 388-5000|http://www.woodmenvalley.org
 w192573854|Saint Patrick Catholic Church|38.9247|-104.7904|catholic|6455 Brook Park Drive|Colorado Springs|CO|80918|(719) 598-3595|https://stpatscs.org/
-w192740949|Rock Family Church|38.9356|-104.7545||4005 Lee Vance View|Colorado Springs|CO|80918
-w192838811|Vista Grande Community Church|38.9106|-104.7758|nondenom||Colorado Springs|CO
-w192890052|Anchor Way Baptist Church|38.8784|-104.8064|baptist||Colorado Springs|CO
-w193022966|Christ the King Lutheran Church|38.9251|-104.8457|lutheran||Colorado Springs|CO
-w193425785|Grace Brethren Church|38.7897|-104.7530|mennonite|2975 Jet Wing Drive|Colorado Springs|CO|80916
-w193971441|Beth El Mennonite Church|38.8981|-104.7803|mennonite|4625 Ranch Drive|Colorado Springs|CO|80918
-w194063867|Eastborough Church Of The Nazarene|38.8330|-104.7514|nazarene||Colorado Springs|CO|||https://eastnaz.com/
+w192740949|Rock Family Church|38.9356|-104.7545||4005 Lee Vance View|Colorado Springs|CO|80918|(719) 531-6600|http://rockfamilychurch.com/linkinbio
+w192838811|Vista Grande Community Church|38.9106|-104.7758|nondenom|5460 N Union Blvd|Colorado Springs|CO|80918|(719) 599-3057|http://vgcc.org/
+w192890052|Anchor Way Baptist Church|38.8784|-104.8064|baptist|3125 Virginia Ave|Colorado Springs|CO|80907|(719) 633-3476|http://www.anchorway.org/
+w193022966|Christ the King Lutheran Church|38.9251|-104.8457|lutheran|950 Vindicator Dr|Colorado Springs|CO|80919|(719) 362-3483|http://www.ctkcs.org
+w193425785|Grace Brethren Church|38.7897|-104.7530|mennonite|2975 Jet Wing Drive|Colorado Springs|CO|80916|(719) 390-8096|http://www.gracebrethrenonline.org
+w193971441|Beth El Mennonite Church|38.8981|-104.7803|mennonite|4625 Ranch Drive|Colorado Springs|CO|80918|(719) 636-2716|http://bethelmennonite.org/
+w194063867|Eastborough Church Of The Nazarene|38.8330|-104.7514|nazarene|4123 E Pikes Peak Ave|Colorado Springs|CO|80909|(719) 596-1929|https://eastnaz.com/
 w194227468|Heritage Baptist Church|38.8552|-104.7380|baptist|4808 Palmer Park Boulevard|Colorado Springs|CO|80915|(719) 596-2176|http://heritagebaptistco.us/
 w194227503|Rustic Hills Baptist Church|38.8607|-104.7473|baptist|1927 North Murray Boulevard|Colorado Springs|CO|80915|(719) 596-0051|https://www.rustichillsbaptist.org/
 w194417005|Holy Apostles Catholic Church|38.8849|-104.7375|catholic|4925 North Carefree Circle|Colorado Springs|CO|80917|(719) 597-4249|https://www.holyapostlescc.org/||w
-w194528189|Fellowship of the Rockies|38.8093|-104.8400||1625 South 8th Street|Colorado Springs|CO|80905
+w194528189|Fellowship of the Rockies|38.8093|-104.8400||1625 South 8th Street|Colorado Springs|CO|80905|(719) 633-4659|http://www.forchurch.org/
 w194878357|Church for All Nations|38.9269|-104.7168||6540 Templeton Gap Road|Colorado Springs|CO|80923|(719) 591-1800|https://churchforallnations.com/
-w194878408|Mountain Springs Church|38.9398|-104.6917|||Falcon|CO
+w194878408|Mountain Springs Church|38.9398|-104.6917||7345 Adventure Way|Falcon|CO|80923|(719) 495-6688|https://mountainsprings.church/
 w194895455|Woodmen Road Baptist Church|38.9402|-104.6982|baptist|7465 Horseshoe Road|Colorado Springs|CO|80923|(719) 641-7929|https://www.woodmenroadfwb.com|Su 11:00,17:30; We 18:30
 w195066602|Cornerstone Baptist Church|38.9162|-104.7603|baptist|3615 Vickers Drive|Colorado Springs|CO|80918
-w195066657|Calvary United Methodist Church|38.8937|-104.7528|methodist||Colorado Springs|CO
+w195066657|Calvary United Methodist Church|38.8937|-104.7528|methodist|4210 Austin Bluffs Pkwy|Colorado Springs|CO|80918|(719) 599-7250|http://www.calvary-umc.org/
 w195851245|Central Church of the Nazarene|38.8509|-104.7823|nazarene|2550 East San Miguel Street|Colorado Springs|CO|80909
-w196623175|Community Church of Christ|38.8544|-104.7846|churchofchrist|2502 Palmer Park Boulevard|Colorado Springs|CO|80909
+w196623175|Community Church of Christ|38.8544|-104.7846|churchofchrist|2502 Palmer Park Boulevard|Colorado Springs|CO|80909|(816) 833-1000|http://www.cofchrist.org
 w196809675|Holy Cross Lutheran Church|38.8609|-104.7487|lutheran|4125 Constitution Avenue|Colorado Springs|CO|80909|(719) 596-0661|https://www.holycrosscs.org/
-w196809688|Faith Presbyterian|38.8550|-104.7752|presbyterian|1529 North Circle Drive|Colorado Springs|CO|80909
-w197102417|Briargate Church|38.9699|-104.7967|pentecostal|9550 Otero Avenue|Colorado Springs|CO|80920
+w196809688|Faith Presbyterian|38.8550|-104.7752|presbyterian|1529 North Circle Drive|Colorado Springs|CO|80909|(719) 596-4895|https://www.faithchurch.co
+w197102417|Briargate Church|38.9699|-104.7967|pentecostal|9550 Otero Avenue|Colorado Springs|CO|80920|(719) 528-6060|http://churchatbriargate.org/
 w197122861|Clay House|38.9291|-104.7221|other||Colorado Springs|CO
-w197314713|Vista Grande Baptist Church|38.9114|-104.7211|baptist||Colorado Springs|CO
-w197415142|Faith Evangelical Free Church|38.9240|-104.7243|other|6065 Oakwood Boulevard|Colorado Springs|CO|80923
+w197314713|Vista Grande Baptist Church|38.9114|-104.7211|baptist|5680 Stetson Hills Blvd|Colorado Springs|CO|80917|(719) 598-2139|https://www.vgbc.org/
+w197415142|Faith Evangelical Free Church|38.9240|-104.7243|other|6065 Oakwood Boulevard|Colorado Springs|CO|80923|(719) 531-6858|https://www.faith-efc.org
 w197609467|The Vietnamese Holy Martyrs Catholic Church|38.8502|-104.8167|catholic|1133 North Wahsatch|Colorado Springs|CO|80903|(719) 351-1845|https://www.nicecatholics.com/|||vi
 w197615821|Independent Missionary Baptist Church|38.8404|-104.8152|baptist|527 East Saint Vrain Street|Colorado Springs|CO|80903
 w197615830|New Hope Church of God|38.8391|-104.8186|pentecostal|317 East Boulder Street|Colorado Springs|CO|80903
-w197615851|Holy Reformation Church House of Prayer|38.8389|-104.8182||324 North Wahsatch Avenue|Colorado Springs|CO|80903
+w197615851|Holy Reformation Church House of Prayer|38.8389|-104.8182||324 North Wahsatch Avenue|Colorado Springs|CO|80903|(719) 465-3470
 w198384309|Saint Andrew Kim Catholic Church|38.8321|-104.7423|catholic|4515 East Pikes Peak Avenue|Colorado Springs|CO|80916|(719) 638-0100|https://standrewkimcos.org/
 w198404824|Central United Methodist Church|38.8466|-104.7462|methodist|4373 Galley Road|Colorado Springs|CO|80915|(719) 597-6642|https://cumccs-31342.mydraftsite.cloud/|Su 10:00
 w198404861|Korean New Life Church|38.8466|-104.7453||943 Emory Circle|Colorado Springs|CO|80915|(719) 473-7797|https://www.csknlc.com/|Su 11:00; We 10:00; Tu-Sa 06:00||ko
 w198876232|First Baptist Church of Colorado Springs|38.8349|-104.8191|baptist|317 East Kiowa Street|Colorado Springs|CO|80903|(719) 632-6603|http://www.firstbaptist-cs.org/
-w198876240|Immanuel Lutheran|38.8337|-104.8084|lutheran||Colorado Springs|CO
+w198876240|Immanuel Lutheran|38.8337|-104.8084|lutheran|846 E Pikes Peak Ave|Colorado Springs|CO|80903|(719) 636-5011|http://www.immanuelcos.org/
 w198876321|New Covenant Church of God in Christ|38.8377|-104.8194|pentecostal|301 East Platte Avenue|Colorado Springs|CO|80903|(719) 475-7740|https://www.newcovenantcogic.org/
-w199955272|Villiage Seven Presbytierian Church|38.8809|-104.7523|presbyterian|4040 Nonchalant Circle South|Colorado Springs|CO|80917
+w199955272|Villiage Seven Presbytierian Church|38.8809|-104.7523|presbyterian|4040 Nonchalant Circle South|Colorado Springs|CO|80917|(719) 574-6700|http://www.v7pc.org/
 w200249901|Holy Theophany Orthodox Church|38.8714|-104.8361|orthodox|2770 North Chestnut Street|Colorado Springs|CO|80907|(719) 473-9238|https://theophany.org/|Su 09:30
 w202771440|Household of Faith Baptist Church & University|38.8510|-104.7531|baptist|3980 East San Miguel Street|Colorado Springs|CO|80909|(719) 380-9573
-w202771476|Pentecostal Universal Ministries of Truth|38.8485|-104.7570|pentecostal|1115 North Academy Boulevard|Colorado Springs|CO|80909||http://www.universalministriesoftruth.org/
-w203054830|Faith Evangelical Covenant Church|38.8959|-104.7354||4965 Barnes Road|Colorado Springs|CO|80917
-w204348202|Victory World Outreach|38.7876|-104.7604|||Security|CO
-w204770454|Springs Community Church|38.9363|-104.7623|nondenom||Colorado Springs|CO
-w205115878|Living Hope A Covenant Church|38.9298|-104.7770|||Colorado Springs|CO
+w202771476|Pentecostal Universal Ministries of Truth|38.8485|-104.7570|pentecostal|1115 North Academy Boulevard|Colorado Springs|CO|80909|(719) 748-6022|http://www.universalministriesoftruth.org/
+w203054830|Faith Evangelical Covenant Church|38.8959|-104.7354||4965 Barnes Road|Colorado Springs|CO|80917|(719) 574-2324|http://www.thewellcov.org/
+w204348202|Victory World Outreach|38.7876|-104.7604||3150 S Academy Blvd|Security|CO|80916|(719) 392-1231|https://www.youtube.com/@VictoryWorldOutreach/streams
+w204770454|Springs Community Church|38.9363|-104.7623|nondenom|7290 Lexington Dr|Colorado Springs|CO|80918|(719) 590-1705|https://www.springsco.church/
+w205115878|Living Hope A Covenant Church|38.9298|-104.7770||6750 N Union Blvd|Colorado Springs|CO|80918|(719) 531-5101|http://www.livinghopecov.com
 w205175115|Our Lady of Guadalupe Catholic Church|38.8324|-104.7765|catholic|2715 East Pikes Peak Avenue|Colorado Springs|CO|80910|(719) 633-7204|http://www.olgcos.org
 w205260299|Springs of Life Church|38.8488|-104.7593||3704 East Uintah Street|Colorado Springs|CO|80909
 w205880927|Springs Reformed Church|38.8659|-104.7753|reformed|2315 North Circle Drive|Colorado Springs|CO|80909|(719) 299-2708|https://www.springsreformed.org|Su 09:30
-w206067312|Covenant Presbyterian|38.9543|-104.7724|presbyterian|2845 Parliament Drive|Colorado Springs|CO|80920|(719) 598-0800||Mo-Th 08:30-16:30; Fr-Sa off; Su 10:15-11:45
+w206067312|Covenant Presbyterian|38.9543|-104.7724|presbyterian|2845 Parliament Drive|Colorado Springs|CO|80920|(719) 598-0800|http://www.covenant-pres.org/|Mo-Th 08:30-16:30; Fr-Sa off; Su 10:15-11:45
 w206231107|North Springs Alliance Church|38.9474|-104.7908|||Colorado Springs|CO
 w206231146|The Road Church|38.9529|-104.7881|baptist|2025 Parliament Drive|Colorado Springs|CO|80920|(719) 598-5086|https://www.theroad.org|Mo-Th 09:00-16:00; Fr-Su off
-w207412648|The Sanctuary Church|38.8427|-104.8547|||Colorado Springs|CO
+w207412648|The Sanctuary Church|38.8427|-104.8547||1930 W Colorado Ave|Colorado Springs|CO|80904|(719) 634-7232|http://tscwest.org/
 w207412650|Bethany Baptist Church|38.8429|-104.8543|baptist|1930 West Colorado Avenue|Colorado Springs|CO|80904
 w207412689|Academy Christian Church - Westside|38.8437|-104.8545||2002 West Pikes Peak Avenue|Colorado Springs|CO|80904
 w207412699|Sacred Heart Catholic Church|38.8437|-104.8563|catholic|2030 West Colorado Avenue|Colorado Springs|CO|80904|(719) 633-8711|https://www.sacredheartcos.org
-w208620617|Sunrise United Methodist Church|38.9412|-104.7778|methodist|2655 Briargate Boulevard|Colorado Springs|CO|80920|(719) 598-7013
-w225448962|First Baptist Church of Black Forest|38.9893|-104.6994|baptist||Black Forest|CO
+w208620617|Sunrise United Methodist Church|38.9412|-104.7778|methodist|2655 Briargate Boulevard|Colorado Springs|CO|80920|(719) 598-7013|http://www.sunriseumc.org/
+w225448962|First Baptist Church of Black Forest|38.9893|-104.6994|baptist|10915 Black Forest Rd|Black Forest|CO|80908|(719) 495-4185|http://www.fbcbf.org
 w225449783|Our Lady of the Pines Catholic Church|38.9910|-104.6988|catholic|11020 Teachout Road|Colorado Springs|CO|80908|(719) 495-2351|https://www.ourladyofthepines.org/||w
-w229362497|Springs Tabernacle Christian Fellowship|38.9988|-104.7123||6160 Burgess Road|Black Forest|CO
-w230625925|Archangel Michael Greek Orthodox Church|38.8635|-104.8067|orthodox|2215 Paseo Road|Colorado Springs|CO||(719) 634-5678|https://www.amgoc.org/
-w231789318|Grace and St. Stephen's Episcopal Church|38.8432|-104.8226|episcopal|601 North Tejon Street|Colorado Springs|CO|80903||https://www.gssepiscopal.org/
+w229362497|Springs Tabernacle Christian Fellowship|38.9988|-104.7123||6160 Burgess Road|Black Forest|CO|80908|(719) 495-1827|http://springstabernacle.com/
+w230625925|Archangel Michael Greek Orthodox Church|38.8635|-104.8067|orthodox|2215 Paseo Road|Colorado Springs|CO|80907|(719) 634-5678|https://www.amgoc.org/
+w231789318|Grace and St. Stephen's Episcopal Church|38.8432|-104.8226|episcopal|601 North Tejon Street|Colorado Springs|CO|80903|(719) 328-1125|https://www.gssepiscopal.org/
 w232099982|Saint Francis|38.8562|-104.8233|lutheran|13 East Caramillo Street|Colorado Springs|CO|80907
 w232100000|Corpus Christi Catholic Church|38.8667|-104.8242|catholic|2330 North Cascade Avenue|Colorado Springs|CO|80907|(719) 633-1457|http://www.CorpusChristiCOS.org
-w234217698|Cavalry Baptist Church|38.8101|-104.8181|baptist|1712 South Corona Avenue|Colorado Springs|CO|80905
+w234217698|Cavalry Baptist Church|38.8101|-104.8181|baptist|1712 South Corona Avenue|Colorado Springs|CO|80905|(719) 632-4442|https://springscalvary.churchcenter.com/setup
 w234382529|Saint Joseph Catholic Church|38.8073|-104.8183|catholic|1830 South Corona Avenue|Colorado Springs|CO|80905|(719) 632-9903|https://www.stjosephcos.org||w
-w236946502|Vietnamese Evangelical Baptist Church|38.8159|-104.7818|baptist||Colorado Springs|CO||||||vi
-w240085614|Salem Evangelical Lutheran Church and School|38.8917|-104.8343|lutheran|4318 North Chestnut Street|Colorado Springs|CO|80907||http://www.salemlutheran.net/
+w236946502|Vietnamese Evangelical Baptist Church|38.8159|-104.7818|baptist|2626 Verde Dr|Colorado Springs|CO|80910|(719) 442-0289||||vi
+w240085614|Salem Evangelical Lutheran Church and School|38.8917|-104.8343|lutheran|4318 North Chestnut Street|Colorado Springs|CO|80907|(719) 599-0200|http://www.salemlutheran.net/
 w295295194|Meridian Point Church|38.9108|-104.6088||5450 Meridian Road|Peyton|CO|80831|(719) 683-2704|http://www.meridianpointchurch.com
 w305662969|Our Lady of Perpetual Help Catholic Church|38.8591|-104.9235|catholic|218 Ruxton Avenue|Manitou Springs|CO|80829|(719) 633-8711|https://www.sacredheartcos.org
-w306484345|Christian Science Reading Room|38.8399|-104.8229|other|407 North Tejon Street|Colorado Springs|CO|80903|(719) 632-5678|https://www.christiansciencecoloradosprings.org/
 w306484382|First Congregational United Church of Christ of Colorado Springs|38.8412|-104.8236|ucc|20 East Saint Vrain Street|Colorado Springs|CO|80903|(719) 635-3549|https://fcucc.org/
 w306484465|New Life Downtown|38.8394|-104.8235||330 North Tejon Street|Colorado Springs|CO|80903|(719) 577-4291|http://goldhilljavadowntown.com/
-w334272756|Community Congregational Church, United Church of Christ|38.8565|-104.9139|ucc|103 Pawnee Avenue|Manitou Springs|CO|80829
+w334272756|Community Congregational Church, United Church of Christ|38.8565|-104.9139|ucc|103 Pawnee Avenue|Manitou Springs|CO|80829|(719) 428-7825|http://www.cccManitou.org/
 w346589407|Saint Gabriel, The Archangel Catholic Church|38.9565|-104.7375|catholic|8755 Scarborough Drive|Colorado Springs|CO|80920|(719) 528-8407|https://www.saintgabriel.net/
-w355556700|Pikes Peak Christian Church|38.7687|-104.7354|||Security|CO
-w38425477|Saint Andrews Episcopal|38.8580|-104.9167|episcopal|808 Manitou Avenue|Manitou Springs|CO|80829||https://www.saintandrewsmanitousprings.com/
-w401138190|Woodmen Valley Chapel|38.9437|-104.6740|||Falcon|CO
-w402286851|Our Savior's Lutheran Church|38.3134|-104.7498|lutheran|275 West John Powell Boulevard|Pueblo West|CO|81007
-w402286872|Oasis Christian Church|38.3199|-104.7417||347 Del Norte Avenue|Pueblo West|CO|81007
-w416500983|Broadmoor Community Church|38.7944|-104.8326|ucc|315 Lake Avenue|Colorado Springs|CO|80906
+w355556700|Pikes Peak Christian Church|38.7687|-104.7354||4955 Bradley Rd|Security|CO|80911|(719) 392-9061|https://linktr.ee/PikesPeakChristianChurch
+w38425477|Saint Andrews Episcopal|38.8580|-104.9167|episcopal|808 Manitou Avenue|Manitou Springs|CO|80829|(719) 685-9259|https://www.saintandrewsmanitousprings.com/
+w401138190|Woodmen Valley Chapel|38.9437|-104.6740||8292 Woodmen Vly Vw #5093|Falcon|CO|80908|(719) 534-5200|http://www.woodmenvalley.org
+w402286851|Our Savior's Lutheran Church|38.3134|-104.7498|lutheran|275 West John Powell Boulevard|Pueblo West|CO|81007|(719) 547-2300|http://www.oursaviorspueblowest.com/
+w402286872|Oasis Christian Church|38.3199|-104.7417||347 Del Norte Avenue|Pueblo West|CO|81007|(719) 647-0800|http://www.theoasiscc.com/
+w416500983|Broadmoor Community Church|38.7944|-104.8326|ucc|315 Lake Avenue|Colorado Springs|CO|80906|(719) 473-1807|https://linktr.ee/broadmoorcommunitychurchcos
 w446305008|Gateway Church|38.9135|-104.6819|||Falcon|CO
-w544258833|Saint Leander Catholic Church|38.2735|-104.5864|catholic|1402 East 7th Street|Pueblo|CO|81001|(719) 544-8411
-w545109960|Ascension Episcopal Church|38.2832|-104.6129|episcopal|420 West 18th Street|Pueblo|CO|81003||https://www.ascensionpueblo.org/
-w551478712|Parkhill Church & School|38.3174|-104.6222|||Pueblo|CO
-w55770025|Cragmor Christian Reformed Church|38.8888|-104.8021|reformed|1225 Acacia Drive|Colorado Springs|CO|80907
+w544258833|Saint Leander Catholic Church|38.2735|-104.5864|catholic|1402 East 7th Street|Pueblo|CO|81001|(719) 544-8411|https://stleander.org/
+w545109960|Ascension Episcopal Church|38.2832|-104.6129|episcopal|420 West 18th Street|Pueblo|CO|81003|(719) 543-4253|https://www.ascensionpueblo.org/
+w551478712|Parkhill Church & School|38.3174|-104.6222|baptist|4235 Parkhill Pl|Pueblo|CO|81008|(719) 544-6154|http://www.parkhillpueblo.com/
+w55770025|Cragmor Christian Reformed Church|38.8888|-104.8021|reformed|1225 Acacia Drive|Colorado Springs|CO|80907|(719) 598-7184|http://Cragmorcrc.org/
 w561912752|Trinity Lutheran Church & School|38.2652|-104.6303|lutheran|701 West Evans Avenue|Pueblo|CO|81004
 w561913251|Shrine of Saint Therese Catholic Church|38.2630|-104.6426|catholic|300 Goodnight Avenue|Pueblo|CO|81004|(719) 542-1788|http://www.shrine-sttherese-pueblo.org
-w599456618|Calvary Fellowship Fountain Valley|38.7667|-104.7363|||Security|CO
+w599456618|Calvary Fellowship Fountain Valley|38.7667|-104.7363||4945 Cable Ln|Security|CO|80911|(719) 382-3711|http://calvaryfountain.org/
 w676731501|Llader Church|38.5504|-104.1644||||CO
-w682547903|Pauline Memorial Chapel|38.7918|-104.8545|||Colorado Springs|CO
+w682547903|Pauline Memorial Chapel|38.7918|-104.8545||2 Park Ave|Colorado Springs|CO|80906|(719) 471-9700|http://www.stpaulcos.org
 w682813518|Cathedral of the Sacred Heart|38.2769|-104.6121|catholic|414 West 11th Street|Pueblo|CO|81003|(719) 544-5175|https://www.shcathedral.net/
 w683026232|Christ the King Catholic Church|38.2944|-104.5911|catholic|1708 Horseshoe Drive|Pueblo|CO|81001|(719) 542-9248|https://www.ctkpueblo.org/
 w683028235|Holy Family Catholic Church|38.2355|-104.6450|catholic|2827 Lakeview Avenue|Pueblo|CO|81005|(719) 564-2696|https://holyfamilyparishpueblo.org/
@@ -178,15 +593,15 @@ w683034501|Our Lady of Mount Carmel Catholic Church|38.2572|-104.6101|catholic|4
 w683266077|Our Lady of the Meadows Catholic Church|38.2464|-104.6711|catholic|23 Starling Drive|Pueblo|CO|81005|(719) 561-3580|https://www.olm-parish.com/
 w683268918|Saint Anne Catholic Church|38.2797|-104.5626|catholic|2701 East 12th Street|Pueblo|CO|81001|(719) 545-2644|https://stannespueblo.org/
 w683271327|Saint Francis Xavier Catholic Church|38.2360|-104.6181|catholic|611 Logan Avenue|Pueblo|CO|81004|(719) 564-1125|http://sfxavierpueblo.org/
-w683274572|Saint Joseph Catholic Church|38.2433|-104.5808|catholic|1145 South Aspen Road|Pueblo|CO|81006|(719) 544-1886
-w683470779|Saint Mary Help of Christians Catholic Church|38.2465|-104.6088|catholic|307 East Mesa Avenue|Pueblo|CO|81006|(719) 296-8778|||w
-w683627024|Saint Paul the Apostle Catholic Church|38.3067|-104.7941|catholic|1132 West Oro Grande Drive|Pueblo West|CO|81007
+w683274572|Saint Joseph Catholic Church|38.2433|-104.5808|catholic|1145 South Aspen Road|Pueblo|CO|81006|(719) 544-1886|https://www.stjosephparish-pueblo.com/
+w683470779|Saint Mary Help of Christians Catholic Church|38.2465|-104.6088|catholic|307 East Mesa Avenue|Pueblo|CO|81006|(719) 296-8778|http://www.slovenianheritage.com||w
+w683627024|Saint Paul the Apostle Catholic Church|38.3067|-104.7941|catholic|1132 West Oro Grande Drive|Pueblo West|CO|81007|(719) 647-1500|http://www.saintpaulapostlechurch.org/
 w683628122|Saint Pius X Catholic Church|38.3024|-104.6298|catholic|3130 Morris Avenue|Pueblo|CO|81008|(719) 542-4264|https://www.stpius-pueblo.com/
 w683729781|Our Lady of Lourdes Catholic Mission|38.0756|-104.9836|catholic|8800 Maryknoll Boulevard|Beulah|CO|81023|(719) 485-3243
-w683809416|Sacred Heart Catholic Church|38.2360|-104.3471|catholic|240 US 50 Business East|Avondale|CO|81022|(719) 947-3092
-w683818191|Saint Therese Catholic Church|38.2436|-104.4597|catholic|1133 36th Lane|Vineland|CO|81006|(719) 544-1886
-w759009956|Grand View Baptist Church|38.0727|-104.9487|baptist|8326 CO-78|Beulah|CO|81023
-w759023450|Beulah United Methodist Church|38.0728|-104.9891|methodist|5903 Pennsylvania Avenue|Beulah|CO|81023
+w683809416|Sacred Heart Catholic Church|38.2360|-104.3471|catholic|240 US 50 Business East|Avondale|CO|81022|(719) 947-3092|https://sacred-heart-in-avondale.hub.biz
+w683818191|Saint Therese Catholic Church|38.2436|-104.4597|catholic|1133 36th Lane|Vineland|CO|81006|(719) 544-1886|http://dioceseofpueblo.org
+w759009956|Grand View Baptist Church|38.0727|-104.9487|baptist|8326 CO-78|Beulah|CO|81023|(719) 485-3112|https://www.grandviewbeulah.com/
+w759023450|Beulah United Methodist Church|38.0728|-104.9891|methodist|5903 Pennsylvania Avenue|Beulah|CO|81023|(719) 485-3405|http://beulahmethodistchurch.org/
 w799236121|Grace Tabernacle Church|38.8482|-104.8668||2703 West Cucharras Street|Colorado Springs|CO|80904
 w802244980|Saint Paul Catholic Church|38.7912|-104.8551|catholic|9 El Pomar Road|Colorado Springs|CO|80906|(719) 471-9700|https://www.stpaulcos.org/||w
 w802334335|Holy Trinity Catholic Church|38.8760|-104.8001|catholic|3122 Poinsetta Drive|Colorado Springs|CO|80907|(719) 633-2132|http://www.holytrinitycos.org||w
@@ -195,10 +610,10 @@ w804062019|Immaculate Conception Catholic Church|38.7521|-104.7319|catholic|626 
 w804062613|Saint Dominic Catholic Church|38.7535|-104.7484|catholic|5354 Highway 85|Security|CO|80911|(719) 392-7653|https://www.stdominiconline.org/
 w804744688|Saint Benedict Catholic Church|38.9282|-104.6008|catholic|12130 Falcon Highway|Falcon|CO|80831|(719) 495-1426|https://www.stbenedictfalcon.org/
 w84968783|Living Hope Church|38.8400|-104.8385||640 Manitou Boulevard|Colorado Springs|CO|80905|(719) 473-9436|https://www.livinghopecolorado.org/
-w865274188|Archangel Michael Orthodox Church|38.2499|-104.6198|orthodox|801 West Summit Avenue|Pueblo|CO|81004||https://www.orthodoxpueblo.org/|Su 09:30
+w865274188|Archangel Michael Orthodox Church|38.2499|-104.6198|orthodox|801 West Summit Avenue|Pueblo|CO|81004|(719) 545-4148|https://www.orthodoxpueblo.org/|Su 09:30
 w865279744|Grace Christian|38.2528|-104.6269||630 Broadway Avenue|Pueblo|CO|81004|(719) 543-7430|https://www.gracechristianpueblo.org/
-w904173673|Full Gospel Christian Assembly|38.2741|-104.5919|pentecostal||Pueblo|CO
-w905832088|Pueblo Christian Center|38.2397|-104.6632|||Pueblo|CO
-w905832089|Wesley United Methodist Church|38.2405|-104.6573|methodist||Pueblo|CO
-w905949850|Good Shepherd United Methodist|38.7659|-104.7384|methodist||Security|CO
-w929416341|High Country Baptist Church|38.8893|-104.8122|baptist|865 Westmoreland Road|Colorado Springs|CO|80907
+w904173673|Full Gospel Christian Assembly|38.2741|-104.5919|pentecostal|1101 E 7th St|Pueblo|CO|81001|(719) 545-0429|https://full-gospel-christian-assembly.hub.biz
+w905832088|Pueblo Christian Center|38.2397|-104.6632||1605 S Pueblo Blvd|Pueblo|CO|81005|(719) 564-3310|http://pueblochristiancenter.com/
+w905832089|Wesley United Methodist Church|38.2405|-104.6573|methodist|85 Stanford Ave|Pueblo|CO|81005|(719) 561-8746|http://www.wesleyumcpueblo.org/
+w905949850|Good Shepherd United Methodist|38.7659|-104.7384|methodist|1201 Leta Dr|Security|CO|80911|(719) 392-5782|http://www.gsumc-cs.org/
+w929416341|High Country Baptist Church|38.8893|-104.8122|baptist|865 Westmoreland Road|Colorado Springs|CO|80907|(719) 473-2446

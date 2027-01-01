@@ -2,7 +2,7 @@
   // Groups and churches near you. The whole list comes to the phone and the
   // phone does the measuring, so nobody learns where the reader is.
   import { onMount } from 'svelte';
-  import { host, msg, t } from '../host';
+  import { host, msg, put, recall, t } from '../host';
   import { sheetPage } from '../sheets.svelte';
   import world from '../content/world.json';
   import type { Church } from '../churches';
@@ -22,6 +22,14 @@
   function claim(c: Church) { Object.assign(form, { title: c.name.slice(0, 60), area: [c.town, c.state].filter(Boolean).join(', '), place: [c.street, c.zip].filter(Boolean).join(', '), spot: `${c.lat.toFixed(1)},${c.lon.toFixed(1)}`, osm: c.id, site: c.site, when: c.times.slice(0, 80), denom: c.kind, proof: '' }); yes = false; adding = true; scrollTo(0, 0); }
   function shut() { adding = false; if (form.osm) Object.assign(form, { title: '', area: '', place: '', spot: '', osm: '', site: '', when: '', denom: '', proof: '' }); }
   let boots = $state(false), yes = $state(false);
+  /** Opens the church directory with something to do there. */
+  function over(key: string, what: unknown) { put(key, what); setTimeout(() => host.visit('riders/findchurch'), 300); }
+  onMount(() => {
+    // Sent over from the directory: "This is my church", or one that joined.
+    const c = recall<Church | null>('near.claim', null), id = recall('near.see', '');
+    if (c) { put('near.claim', null); kind = 'church'; claim(c); }
+    else if (id) { put('near.see', ''); kind = 'church'; x.p.id = id; }
+  });
   onMount(async () => { all = (await host.api('POST', '/sheets/near', {}).catch(() => null))?.data?.all ?? []; });
   const at = (s?: string) => (s ? (s.split(',').map(Number) as [number, number]) : null);
   function far(s?: string) { const p = at(s); if (!p || !me) return Infinity; const r = Math.PI / 180; const h = Math.sin(((p[0] - me.lat) * r) / 2) ** 2 + Math.cos(me.lat * r) * Math.cos(p[0] * r) * Math.sin(((p[1] - me.lon) * r) / 2) ** 2; return 12742 * Math.asin(Math.sqrt(h)); }
@@ -88,7 +96,8 @@
 {:else if !x.p.id}
   <div class="seg" role="group" aria-label={t('What are you looking for?')}><button aria-pressed={kind === 'group'} onclick={() => (kind = 'group')}>{t('Groups')}</button><button aria-pressed={kind === 'church'} onclick={() => (kind = 'church')}>{t('Churches on the way')}</button></div>
   {#if kind === 'church'}
-  <Churches bind:place={spotted} mine={claim} joined={all ?? []} see={(id) => { x.p.id = id; scrollTo(0, 0); }} />
+  <button class="btn wide" onclick={() => host.visit('riders/findchurch')}>{t('Open the map and the whole church directory')}</button>
+  <Churches bind:place={spotted} mine={claim} joined={all ?? []} see={(id) => { x.p.id = id; scrollTo(0, 0); }} go={(c) => over('road.go', c)} missing={() => over('church.add', true)} />
   {:else}
   <svg class="world" viewBox="{mid[0] - span / 2} {mid[1] - span / 2.6} {span} {span / 1.3}" role="img" aria-label={t('Map')}><path class="land" d={land} stroke-width={span / 420} /><path class="states" d={states} stroke-width={span / 700} />
     {#each list as o (o.id)}{@const p = at(o.spot)}{#if p}<circle cx={X(p[1])} cy={Y(p[0])} r={span / 70} />{/if}{/each}{#if me}<circle class="me" cx={X(me.lon)} cy={Y(me.lat)} r={span / 46} stroke-width={span / 260} />{/if}</svg>

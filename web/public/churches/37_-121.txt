@@ -1,201 +1,566 @@
-n11963258390|ST. Jude Parish|37.5833|-120.9382|catholic|3824 Mitchell Road|Ceres|CA|95307
-n11970946261|Ceres Christian Church|37.5866|-120.9312||3502 Roeding rd|Ceres|CA|95307
+n11963258390|ST. Jude Parish|37.5833|-120.9382|catholic|3824 Mitchell Road|Ceres|CA|95307|(209) 537-0516|https://www.stjudeceres.org/
+n11970946261|Ceres Christian Church|37.5866|-120.9312||3502 Roeding rd|Ceres|CA|95307|(209) 324-2403|https://www.cereschristianchurch.org/celebraterecovery
 n11982350670|Monte Vista Chapel|37.5222|-120.8298||1619 East Monte Vista Avenue|Turlock|CA|95382|(209) 634-4935|https://mvcturlock.com/
-n12848208471|Grace Baptist Fellowship|37.6339|-120.9742|baptist|330 South Santa Cruz Avenue|Modesto|CA|95354||https://www.gbfreformed.org
-n12950021234|Centenary|37.6720|-120.9932|methodist||Modesto|CA
+n12848208471|Grace Baptist Fellowship|37.6339|-120.9742|baptist|330 South Santa Cruz Avenue|Modesto|CA|95354|(209) 522-2004|https://www.gbfreformed.org
+n12950021234|Centenary|37.6720|-120.9932|methodist|1911 Toyon Ave|Modesto|CA|95350|(209) 527-5441|http://centenarychurch.net/
 n12956966601|Iglesia Alcance Victoria Victory Outreach|37.6635|-120.9948|||Modesto|CA||||||es
 n13045125401|Sierra Presbyterian Church|37.3327|-120.4792|presbyterian|3603 M Street|Merced|CA|95348
-n13311636167|First Baptist Church|37.7853|-120.9941|baptist|1511 Catherine Way|Escalon|CA|95320
+n13311636167|First Baptist Church|37.7853|-120.9941|baptist|1511 Catherine Way|Escalon|CA|95320|(209) 838-3213|http://fbcescalon.org/
 n1748183595|Buck Meadows Church|37.8145|-120.0617|||Greeley Hill|CA
 n1846479018|Calvary Temple Baptist Church|37.4862|-120.8579|baptist||Turlock|CA
 n1846479021|United Pentecostal Church of Turlock|37.4861|-120.8579|pentecostal||Turlock|CA
 n2364075477|Circle of Hope Ministry|37.4793|-120.0645|||Mariposa|CA
-n3364665979|St. Mary's Catholic Church|37.7635|-120.8618|catholic||Oakdale|CA
-n358830240|Jamestown Methodist Church|37.9516|-120.4219|methodist||Jamestown|CA
-n358830257|Saint James Episcopal Church|37.9874|-120.3849|episcopal|42 Snell Street|Sonora|CA|95370
-n358830258|Saint Patricks Catholic Church|37.9849|-120.3849|catholic||Sonora|CA
-n358830264|Sonora United Methodist Church|37.9852|-120.3849|methodist||Sonora|CA
-n358830270|Community Assembly of God Church|37.9633|-120.2371|pentecostal||Tuolumne|CA
+n3364665979|St. Mary's Catholic Church|37.7635|-120.8618|catholic|1225 Olive St|Oakdale|CA|95361|(209) 847-2715|http://stmarysoftheannunciation.catholicweb.com
+n358830240|Jamestown Methodist Church|37.9516|-120.4219|methodist|18193 Seco St|Jamestown|CA|95327|(209) 984-3521|http://jamestownchristianfellowship.org
+n358830257|Saint James Episcopal Church|37.9874|-120.3849|episcopal|42 Snell Street|Sonora|CA|95370|(209) 532-1580|http://www.stjamessonora.org/
+n358830258|Saint Patricks Catholic Church|37.9849|-120.3849|catholic|116 Bradford St|Sonora|CA|95370|(209) 532-7139|https://www.instagram.com/stpatricksparishsonoraca/
+n358830264|Sonora United Methodist Church|37.9852|-120.3849|methodist|90 Yaney Ave|Sonora|CA|95370|(209) 532-4850|http://www.sonora-umc.org/
+n358830270|Community Assembly of God Church|37.9633|-120.2371|pentecostal||Tuolumne|CA|95379|(209) 928-3118|http://www.ag.org/
 n358830275|Pentecostal Church of God|37.9619|-120.2349|pentecostal||Tuolumne|CA
 n358830283|Soulsbyville United Methodist Church|37.9849|-120.2646|methodist||Tuolumne|CA
 n358830305|Mountain Lutheran Worship Church|37.8262|-120.2548|lutheran||Big Oak Flat|CA|95305
-n358830307|Our Lady of Mount Carmel Catholic Church|37.8260|-120.2550|catholic|11700 Catholic Cemetery Street|Big Oak Flat|CA|95305
-n358833541|Wildwood Community Church|37.7472|-120.1327|nondenom||Greeley Hill|CA
-n358834706|Cathedral of Faith Assembly of God Church|37.1136|-120.2724|pentecostal||Chowchilla|CA|||||w
-n358834717|Chowchilla New Life Apostolic Church|37.1169|-120.2593|pentecostal||Chowchilla|CA
-n358834724|Church of Christ|37.1183|-120.2635|churchofchrist||Chowchilla|CA
-n358834727|First Assembly of God Church|37.1199|-120.2596|pentecostal||Chowchilla|CA
+n358830307|Our Lady of Mount Carmel Catholic Church|37.8260|-120.2550|catholic|11700 Catholic Cemetery Street|Big Oak Flat|CA|95305|(209) 532-7139|http://www.ourladymountcarmel.net
+n358833541|Wildwood Community Church|37.7472|-120.1327|nondenom|10348 Fiske Rd|Greeley Hill|CA|95311|(209) 878-3846
+n358834706|Cathedral of Faith Assembly of God Church|37.1136|-120.2724|pentecostal|1504 Robertson Blvd|Chowchilla|CA|93610|(559) 665-3761|https://www.ag.org/church||w
+n358834717|Chowchilla New Life Apostolic Church|37.1169|-120.2593|pentecostal|520 Colusa Ave|Chowchilla|CA|93610|(559) 665-1676|http://www.newlifeforus.com/
+n358834724|Church of Christ|37.1183|-120.2635|churchofchrist|701 Trinity Ave|Chowchilla|CA|93610|(559) 960-2507|http://www.church-of-christ.org/
+n358834727|First Assembly of God Church|37.1199|-120.2596|pentecostal|317 Orange Ave|Chowchilla|CA|93610|(559) 665-4872|http://www.ag.org
 n358834729|First Baptist Church|37.1188|-120.2649|baptist||Chowchilla|CA
 n358834730|First Presbyterian Church|37.1188|-120.2627|presbyterian||Chowchilla|CA
 n358834731|First Southern Baptist Church|37.1199|-120.2707|baptist||Chowchilla|CA
 n358834733|First United Methodist Church|37.1216|-120.2652|methodist||Chowchilla|CA
-n358834735|Grace Tabernacle Church|37.0769|-120.1928|||Chowchilla|CA
+n358834735|Grace Tabernacle Church|37.0769|-120.1928||19492 Avenue 22 3/4|Chowchilla|CA|93610|(559) 665-1449|http://gracepraise.org
 n358834738|Lighthouse Church of God|37.1136|-120.2677|pentecostal||Chowchilla|CA
-n358834741|Saint Columbia Catholic Church|37.1211|-120.2582|catholic||Chowchilla|CA
-n358834742|Seventh Day Adventist Church|37.0727|-120.3110|adventist||Chowchilla|CA
-n358834745|Trinity Lutheran Church|37.1174|-120.2649|lutheran||Chowchilla|CA
-n358834747|United Pentecostal Church|37.1227|-120.2580|pentecostal||Chowchilla|CA
+n358834741|Saint Columbia Catholic Church|37.1211|-120.2582|catholic|213 Orange Ave|Chowchilla|CA|93610|(559) 665-3376
+n358834742|Seventh Day Adventist Church|37.0727|-120.3110|adventist|22310 Rd 13|Chowchilla|CA|93610|(559) 665-2931|https://chowchillaca.adventistchurch.org/
+n358834745|Trinity Lutheran Church|37.1174|-120.2649|lutheran|821 Trinity Ave|Chowchilla|CA|93610|(559) 665-4601|http://trinitylutheranchowchilla.com/
+n358834747|United Pentecostal Church|37.1227|-120.2580|pentecostal|215 S 1st St|Chowchilla|CA|93610|(209) 704-5740
 n358834783|Pentecostal Church of God|37.1099|-120.2668|pentecostal||Chowchilla|CA
 n358834822|Church of God in Christ|37.3908|-120.6094|pentecostal||Winton|CA
 n358834929|Free Will Baptist Church|37.3022|-120.4796|baptist||Merced|CA
 n358834950|Saint Lukes Episcopal Church|37.3052|-120.4827|episcopal||Merced|CA
 n358835022|Ephesus Apostolic Church|37.2877|-120.4794|pentecostal||Merced|CA
-n358835132|Berkeley Avenue Baptist Church|37.5185|-120.8312|baptist|2813 North Berkeley Avenue|Turlock|CA|95382
-n358835139|Four Seasons Christian Fellowship|37.4916|-120.8505|baptist||Turlock|CA
+n358835132|Berkeley Avenue Baptist Church|37.5185|-120.8312|baptist|2813 North Berkeley Avenue|Turlock|CA|95382|(209) 632-4159|http://www.berkeleyavenue.org/
+n358835139|Four Seasons Christian Fellowship|37.4916|-120.8505|baptist|216 Columbia St|Turlock|CA|95380|(209) 634-1172|http://4seasonscf.com/
 n358835143|Church of Christ|37.5008|-120.8419|churchofchrist||Turlock|CA
 n358835160|First Baptist Church|37.4930|-120.8510|baptist||Turlock|CA
 n358835170|New Life Temple|37.4916|-120.8516|||Turlock|CA
-n358835171|First Church of God|37.4930|-120.8591|pentecostal||Turlock|CA
-n358835175|First Presbyterian Church|37.5168|-120.8312|presbyterian|2619 North Berkeley Avenue|Turlock|CA|95382
+n358835171|First Church of God|37.4930|-120.8591|pentecostal|857 W Main St|Turlock|CA|95380|(209) 634-4444|http://apcturlock.org/
+n358835175|First Presbyterian Church|37.5168|-120.8312|presbyterian|2619 North Berkeley Avenue|Turlock|CA|95382|(209) 202-3977|http://www.Fpturlock.com/
 n358835177|Monte Sinai Iglesisa Pentecostes|37.4866|-120.8579|pentecostal||Turlock|CA
-n358835199|Calvary Chapel Turlock|37.4919|-120.8529|lutheran||Turlock|CA
+n358835199|Calvary Chapel Turlock|37.4919|-120.8529|lutheran||Turlock|CA||(209) 634-4200|http://www.ccturlock.org/
 n358835200|North Side Assembly of God Church|37.5008|-120.8424|pentecostal||Turlock|CA
 n358835204|Pentecostal Pathfinders Church|37.5008|-120.8430|pentecostal||Turlock|CA
 n358835206|Portuguese Assembly of God Church|37.4996|-120.8491|pentecostal||Turlock|CA
-n358835213|Saint Thaddeus Holy Apostolic Church of the East Assyrians|37.4999|-120.8398|pentecostal||Turlock|CA
+n358835213|Saint Thaddeus Holy Apostolic Church of the East Assyrians|37.4999|-120.8398|pentecostal|820 E Canal Dr|Turlock|CA|95380|(209) 669-7678
 n358835216|Seventh Day Adventist Church|37.4919|-120.8525|adventist||Turlock|CA
 n358835277|Bethel Bible Church|37.6391|-120.9919|nondenom||Modesto|CA
 n358835278|Bethel Pentecostal Church|37.6410|-120.9924|pentecostal||Modesto|CA
-n358835284|Church of Christ|37.6441|-120.9877|churchofchrist||Modesto|CA
+n358835284|Church of Christ|37.6441|-120.9877|churchofchrist|225 Downey Ave|Modesto|CA|95354|(209) 571-0162|https://csmodesto.com/
 n358835287|Church of the Four Square Gospel|37.6449|-120.9883|||Modesto|CA
 n358835288|Church of the Nazarene;Central Valley Specialty Hospital|37.6433|-120.9905|nazarene|730 17th Street|Modesto|CA||(209) 248-7700|https://centralvalleyspecialty.org/
 n358835297|First Christian Church|37.6449|-120.9988|disciples||Modesto|CA
 n358835298|First Church of Christ Scientist|37.6410|-120.9941|||Modesto|CA
-n358835299|First Methodist Church|37.6435|-120.9924|methodist||Modesto|CA
+n358835299|First Methodist Church|37.6435|-120.9924|methodist|850 16th St|Modesto|CA|95354|(209) 522-9046|http://www.firstumcmodesto.org/
 n358835301|Free Methodist Church|37.6422|-120.9910|methodist||Modesto|CA
 n358835308|First Presbyterian Church|37.6427|-120.9952|presbyterian||Modesto|CA
 n358835319|Pentecostal Church|37.6294|-120.9960|pentecostal||Modesto|CA
-n358835322|Community of Christ|37.6460|-120.9952|||Modesto|CA
-n358835323|Saint Johns Chapel of the Valley|37.6452|-120.9877|||Modesto|CA
-n358835330|Seventh Day Adventist Church|37.6430|-120.9910|adventist||Modesto|CA
+n358835322|Community of Christ|37.6460|-120.9952|baptist|1320 L St|Modesto|CA|95354|(209) 577-8112|https://www.sbc.net/
+n358835323|Saint Johns Chapel of the Valley|37.6452|-120.9877||430 Downey Ave|Modesto|CA|95354|(209) 575-5860|http://www.StJohnsPOG.org/
+n358835330|Seventh Day Adventist Church|37.6430|-120.9910|adventist|1614 H St|Modesto|CA|95354|(209) 521-6460|http://www.modestosda.org/
 n358835404|Saint Louis Catholic Church|37.6627|-120.4616|catholic||Merced|CA
-n358835414|Church of Christ|37.7680|-120.8494|churchofchrist||Oakdale|CA
-n358835432|First Baptist Church|37.7666|-120.8497|baptist||Oakdale|CA
+n358835414|Church of Christ|37.7680|-120.8494|churchofchrist||Oakdale|CA||(209) 847-2268|http://www.oakdalechurchofchrist.com/
+n358835432|First Baptist Church|37.7666|-120.8497|baptist|162 N 2nd Ave|Oakdale|CA|95361|(209) 845-8082|http://lbcoakdale.org/
 n358835435|First Church of Christ Scientist|37.7683|-120.8499|||Oakdale|CA
 n358835436|Free Methodist Church|37.7651|-120.8476|methodist||Oakdale|CA
 n358835464|Pentecostal Church of God|37.7691|-120.8472|pentecostal||Oakdale|CA
 n358835470|Saint Lukes Lutheran Church|37.7638|-120.8524|lutheran||Oakdale|CA
-n358835472|Saint Matthias Episcopal Church|37.7655|-120.8491|episcopal||Oakdale|CA
+n358835472|Saint Matthias Episcopal Church|37.7655|-120.8491|episcopal|101 S 1st Ave|Oakdale|CA|95361|(209) 847-2012|http://saintmatthiasoakdale.com/
 n358835474|Seventh Day Adventist Church|37.7685|-120.8444|adventist||Oakdale|CA
 n358835476|Truth for Today Church|37.7644|-120.8516|||Oakdale|CA
-n358837397|Farmington United Methodist Church|37.9288|-120.9988|methodist||Manteca|CA
-n4215377827|Church of Christ|37.7619|-120.8434|churchofchrist||Oakdale|CA
+n358837397|Farmington United Methodist Church|37.9288|-120.9988|methodist|25626 Elm St|Manteca|CA|95230|(209) 886-5441|http://www.umc.org/
+n4215377827|Church of Christ|37.7619|-120.8434|churchofchrist|520 S Sierra Ave|Oakdale|CA|95361|(800) 550-6880|http://www.oakdalecoc.com/
 n4823940655|Christian Reformed Church|37.7651|-120.8502|reformed||Oakdale|CA
-n5970323719|Westside Ministries|37.4915|-120.8594||952 Columbia Avenue|Turlock|CA|95380
+n5970323719|Westside Ministries|37.4915|-120.8594||952 Columbia Avenue|Turlock|CA|95380|(209) 667-8593|https://www.westsideministriesturlock.com/donate
 n8442035617|Sierra Bible Church|37.9571|-120.3114|nondenom|15171 Tuolumne Road|Sonora|CA|95370|(209) 532-1381|https://sierrabible.com/
-n8947025952|Chowchilla Family Worship Center|37.1232|-120.2618|||Chowchilla|CA
-r4174539|Atwater Baptist Church|37.3539|-120.6009|baptist|2124 First Street|Atwater|CA|95301
-w1085755459|Annunciation Greek Orthodox Church|37.6734|-120.9891|orthodox|313 Tokay Avenue|Modesto|CA||(209) 522-7694|https://www.goannunciation.org/
-w1146126815|Church of Christ|37.5008|-120.8723|churchofchrist|801 North Tully Road|Turlock|CA|95380
-w1146673665|First United Methodist Church of Turlock|37.5050|-120.8300|methodist|1660 Arbor Way|Turlock|CA|95380
-w1146675707|Saint Francis Episcopal Church|37.5012|-120.8374|episcopal|915 East Main Street|Turlock|CA|95380|(559) 825-7148||Su 10:00-12:00
-w1168885382|New Life Community Church|37.7336|-120.9546|nondenom|6443 Estelle Avenue|Riverbank|CA|95367||https://www.newliferiverbank.org/|Su 09:30-10:30
+n8947025952|Chowchilla Family Worship Center|37.1232|-120.2618||238 Kings Ave|Chowchilla|CA|93610|(559) 665-1613|http://chowchillafwc.com/
+o100062194194817|Assyrian Church of the East; VBS|37.5236|-120.8242||2107 E Monte Vista Ave|Denair|CA|95316
+o100322273964449|Living Oak Prayer Ministry|37.4955|-120.8435||169 S Thor St|Turlock|CA|95380|(209) 250-0466|https://livingoakprayer.org
+o100369396025166|Life Restoration Church|37.3230|-120.4681||3312 G St|Merced|CA|95340
+o100769889398609|Life Church Turlock|37.4821|-120.8562||655 Jordan Ave|Turlock|CA|95380|(209) 667-2575|https://linktr.ee/lifechurchturlock
+o100826001954096|Village Chapel-Free Will Baptist|37.6016|-120.9572|baptist|1825 Central Ave|Ceres|CA|95307|(209) 537-0997|https://www.villagechapelceres.com/
+o103555433623830|Oakdale Family Church of the Nazarene|37.7586|-120.8664|nazarene|1700 W F St|Oakdale|CA|95361|(209) 847-4215|https://forms.gle/EpEjU4SJC3QHAm9TA
+o104089324030508|Valley Harvest Church|37.3099|-120.4800|||Merced|CA|95344|(209) 756-6777|http://www.Mercedvalleyharvest.org/
+o104556919410342|Alamo Assembly of God Church|37.0870|-120.4375|pentecostal|23274 Road 6|Chowchilla|CA|93610|(559) 665-4003
+o105135994331294|Apostolic Assembly By-Faith|37.7679|-120.8409|pentecostal|185 East Ave|Oakdale|CA|95361|(209) 847-2849|http://www.apostolicassembly.org
+o105571535320997|Life Community Church|37.7644|-120.8485|nondenom|105 E G St|Oakdale|CA|95361|(209) 847-5993|http://www.lccoakdale.church/
+o107364158243662|Waterford Apostolic Church|37.6446|-120.7605|pentecostal|501 C St|Waterford|CA|95386|(209) 262-6568
+o107975246087460|Community Bible Church (offices)|37.6429|-120.7597|nondenom|328 D St|Waterford|CA|95386|(209) 874-2532|https://cbcwaterford.org
+o109087908323203|Cornerstone Church Los Banos|37.0503|-120.8538||1848 S Center Ave|Los Banos|CA|93635|(209) 710-8947|http://csclb.org/
+o109150255800979|Merced Revival Center|37.3250|-120.5285||2525 Beachwood Dr|Merced|CA|95348|(209) 631-0985
+o109334692183903|Full Gospel Church In Christ|37.4292|-120.7764|pentecostal|9650 Hillside Dr|Delhi|CA|95315|(209) 656-8474
+o109538770315911|Centro Calvario|37.3606|-120.5865|pentecostal|985 E Bellevue Rd|Atwater|CA|95301|(209) 631-3597
+o109873620162038|Iglesia De Cristo El Nuevo Amanecer|37.6526|-120.9678||547 Rose Ave|Modesto|CA|95355|(209) 600-2623||||es
+o110229894898496|Modesto Revival Center FCT|37.6072|-120.9792||1601 Midway Ave|Modesto|CA|95358|(209) 408-8139|https://modesto-revival-center.hub.biz
+o110748926629928|Faith Word Ministries|37.3828|-120.7274||848 Prusso St|Livingston|CA|95334
+o111461916461162|New Life Fellowship Apostolic|37.6764|-120.9839|pentecostal|2400 Langford Ave|Modesto|CA|95350|(209) 496-4042
+o111725548903970|Home Church|37.1248|-120.2588||105 N Front St Ste A|Chowchilla|CA|93610|(661) 487-7330|https://www.chowchillahomechurch.com/
+o111839707553881|Bethlehem Christian Center|37.6329|-120.9969||417 N 7th St|Modesto|CA|95354|(925) 584-5347|http://bccmodesto.com/
+o112295987475382|House of Grace Oakdale|37.7645|-120.8419|pentecostal|353 S 5th Ave|Oakdale|CA|95361|(209) 404-6805
+o112481901912032|First Baptist Church of Merced|37.3268|-120.4766|baptist|500 Buena Vista Dr|Merced|CA|95348|(209) 383-7729|http://www.fbcmerced.com
+o112614287226211|Living Word Los Baños|37.0630|-120.8532|||Los Banos|CA||(831) 245-7711
+o112979061195235|River Oak Grace Community Church|37.7802|-120.8532|nondenom|7712 Rodden Rd|Oakdale|CA|95361|(209) 847-9428|http://www.ROG.church/
+o11385156951750|Holy Cross Armenian Apostolic Church|37.5317|-120.8464|pentecostal|4183 St George Pl|Turlock|CA|95382|(209) 634-3737
+o114327300494685|Compass Point Church|37.5142|-120.8255||2006 E Tuolumne Rd|Turlock|CA|95382|(209) 448-5161|http://www.compasspointturlock.com/
+o114425651207056|The Savior's Church|37.6784|-120.9824||913 Floyd Ave|Modesto|CA|95350|(209) 687-6548|http://thesaviorschurch.net/
+o115494704634822|Dry Creek Community Church|37.7275|-120.9590|nondenom|6101 Oakdale Rd|Riverbank|CA|95367|(209) 863-0164
+o115634888405191|Mar Zaia Cathedral|37.6964|-120.9729||1457 Mable Ave|Modesto|CA|95355|(209) 526-2860|http://acoecalifornia.org
+o117070150176878|Hope Commons|37.6419|-120.9525||300 Trask Ln|Modesto|CA|95354|(209) 404-4027|http://www.cityseekr.com/modesto/practical-information/poi-new-hope-christian-fellowship-918504.html
+o117238988768408|Los Verdaderos Pentecostales|37.6312|-120.9969|pentecostal|315 6th St|Modesto|CA|95354
+o120112103549137|Apostolic Tabernacle UPC of Merced - West Campus|37.2929|-120.4916|pentecostal|742 N St|Merced|CA|95341|(209) 723-0100|http://www.upcmerced.com
+o120221785506331|Shiloh Church Modesto|37.6863|-120.9576||3330 Oakdale Rd|Modesto|CA|95355|(209) 248-5919
+o121518310684866|First Freewill Baptist Church|37.5132|-120.8491|baptist|2217 Geer Rd|Turlock|CA|95382|(209) 632-0404|http://www.lifegatefwbturlock.org/
+o121554466027774|Seventh Day Adventist Churches|37.9835|-120.3912|adventist|40 N Forest Rd|Sonora|CA|95370|(209) 532-3337|https://adventistdirectory.org
+o121844567659948|Creative Life Center|37.6858|-120.9954||145 Woodrow Ave Ste a-2|Modesto|CA|95350|(209) 988-2066
+o122850847597363|First Missionary Baptist Church|37.7345|-120.9307|baptist|6th & Sierra Ave|Riverbank|CA|95367|(209) 869-3401
+o123787723524708|Valley Grace Church|37.5929|-120.9543||2701 4th St|Ceres|CA|95307|(209) 571-4884|http://Valleygrace.church/
+o124072843363581|Hoffmeister Center|37.3037|-120.4816||1920 Canal St|Merced|CA|95340|(209) 723-0491|http://www.cpcmerced.org/
+o124548741132665|Atwater Christian Tabernacle|37.3609|-120.5848||1031 E Bellevue Rd|Atwater|CA|95301|(209) 812-4396
+o125250077962212|Riverbank Free Holiness Church|37.7325|-120.9284|pentecostal|3718 Patterson Rd|Riverbank|CA|95367|(209) 869-0718
+o125310232727407|First Baptist Church Inc|37.8295|-120.2555|baptist|11347 Wards Ferry Rd|Big Oak Flat|CA|95305|(209) 962-7038
+o126030057415290|Modesto Free Will Baptist Church|37.6638|-120.9897|baptist|225 E Orangeburg Ave|Modesto|CA|95350|(209) 577-5035|http://www.mfwb.org
+o12624072564157|Living Grace|37.7259|-120.9311||6000 Terminal Ave|Riverbank|CA|95367|(209) 262-7339
+o12770295130344|Iglesia Ministerios Nueva Vida|37.3603|-120.5949||196 E Bellevue Rd|Atwater|CA|95301|(209) 891-9382||||es
+o127764960799715|Assembly Of God|37.6387|-120.8989|pentecostal|5213 Yosemite Blvd|Modesto|CA|95357|(209) 634-5626
+o127865534677077|Sierra Foothills Community Church|37.7623|-120.8587|nondenom|1040 W F St|Oakdale|CA|95361|(209) 847-2914|http://www.sfccfmc.org
+o129760789077095|St. Joseph's Mission|37.9639|-120.2357|catholic|18473 Gardner Ave|Tuolumne|CA|95379|(209) 586-3161|http://omnsanct.org
+o129859054135059|4 Life International Center|37.3037|-120.4901||928 W Main St|Merced|CA|95340|(209) 262-7339|http://www.4lifechurch.org/
+o12999400923239|House of Prayer Pentecostal|37.2793|-120.4515|pentecostal|590 S Henry St|Merced|CA|95341|(209) 385-3787|http://www.yelp.com/biz/the-house-of-prayer-merced
+o130282448881651|Copper Canyon Baptist Church|37.9816|-120.6417|baptist|217 School St|Copperopolis|CA|95228|(209) 785-9295|http://www.coppercanyon.church/
+o13270163367842|Apostolic Movement Church|37.6072|-120.9790|pentecostal|1601 Midway Ave|Modesto|CA|95358|(209) 552-6955
+o1339161638000|Table Mountain Chapel|37.9778|-120.4439||19633 Rawhide Rd|Sonora|CA|95370|(209) 678-3794
+o134242678118258|River Worship Center|37.2918|-120.4590||1407 Merced Ave|Merced|CA|95341|(209) 626-5464|http://www.RiverWCMerced.org/
+o13424929390038|Church of the Resurrection, Merced|37.3325|-120.4541||1455 E Yosemite Ave|Merced|CA|95340||http://resurrectionepiscopalmerced.org/
+o134773984545884|Saron Lutheran Church|37.8002|-120.9912|lutheran|1742 North St|Escalon|CA|95320|(209) 838-7695|https://saronlutheranescalon.weebly.com/
+o135084936413841|New Hope Community Church|37.5245|-120.8799|nondenom|3446 N Golden State Blvd|Turlock|CA|95382|(209) 667-4093|http://www.newhopeturlock.org/
+o136195686669664|Enclave Community Church|37.5005|-120.8425|nondenom|581 E Canal Dr|Turlock|CA|95380|(209) 667-5996|http://www.enclavecc.com/
+o136231505916169|Valley Christian Center|37.0601|-120.8457||726 I St|Los Banos|CA|93635|(209) 270-5590|http://www.vcclb.com/
+o136647166500376|Iglesia Pentecostal Landmark|37.3497|-120.6163|pentecostal|1927 Olive Ave|Atwater|CA|95301|(209) 358-0781|http://www.churchfinder.com/churches/ca/atwater/landmark-tabernacle|||es
+o137802396380583|Trinity Church Assembly of God|37.7967|-120.9898|pentecostal|1900 California St|Escalon|CA|95320|(209) 838-3000|http://www.escalontrinitychurch.org/
+o138668769848306|The Well|37.6394|-120.7547||13027 Yosemite Blvd|Waterford|CA|95386|(209) 874-1500|http://www.the132well.org/
+o138691690933058|Haven of Hope Church|37.5567|-120.9148||5450 7th St|Keyes|CA|95328|(209) 668-7721|https://www.steepleandstitch.com/collections/haven-of-hope
+o139589485405590|Nueva Esperanza Covenant Church|37.1127|-120.0551||4680 Alamo St|Simi Valley|CA|93063||http://www.nuevaesperanzacc.com/
+o139685908152494|Blessed Hope Assyrian Church - BHAC|37.4920|-120.8531||125 S Orange St|Turlock|CA|95380|(209) 250-1411
+o140561529967266|The Serving Church Fellowship|37.6785|-120.9870||505 Floyd Ave|Modesto|CA|95350|(209) 845-7378
+o141698692342079|Sanctuary Church|37.7690|-120.8456||522 East E Street|Oakdale|CA|95361||http://sanctuaryoakdale.org/
+o141861019931289|Celebrate Christ Community Church|37.5934|-120.9525|nondenom|2561 5th St|Ceres|CA|95307|(209) 620-7132
+o142061671716158|Assembly of God|37.6015|-120.8633|pentecostal|2007 5th St|Hughson|CA|95326|(209) 883-4476|http://www.ag.org/
+o142546941664674|Calvary Chapel Sonora|37.9824|-120.2607|nondenom|19889 Soulsbyville Rd|Soulsbyville|CA|95372|(209) 533-8820|http://www.ccsonora.com/
+o143334676454140|Apostolic Tabernacle Church|37.2956|-120.4377|pentecostal|2745 CA-140|Merced|CA|95340|(209) 723-0545|https://atmerced.churchcenter.com/people/forms/364771
+o145007038444206|Waterford Church of Christ|37.6404|-120.7700|churchofchrist|220 N Pasadena Ave|Waterford|CA|95386|(209) 840-2621|https://www.waterfordcocca.com/
+o145234632546903|Apostolic Tabernacle UPC of Merced - Atwater Campus|37.3599|-120.6032|pentecostal|2550 Linden St|Atwater|CA|95301|(209) 723-0545|http://at.church/
+o146329988923899|La Luz Del Mundo|37.2891|-120.4905||451 Canal St|Merced|CA|95341|(209) 504-4055
+o14712522589554|House of Rest Church|37.6359|-120.9954||500 9th St|Modesto|CA|95354|(209) 565-3044|http://www.houseofrestchurch.com/
+o148394633140831|Richland Faith Assembly of God|37.6126|-120.9667|pentecostal|1201 Richland Ave|Ceres|CA|95351|(209) 538-3838|http://www.richlandfaith.com/
+o148583321599726|Cornerstone Community Church|37.6748|-120.9845|nondenom|2200 Sunrise Ave|Modesto|CA|95350|(209) 544-2566|http://www.cstonenaz.com/
+o149416762032472|New Hope Church|37.2977|-120.4594|baptist|1207 E 21st St|Merced|CA|95340|(209) 722-4900|http://www.faithstreet.com/church/greater-new-hope-baptist-church-merced-ca
+o149962902685367|First Missionary Baptist Church|37.7941|-120.9870|baptist|2145 Jackson Ave|Escalon|CA|95320|(510) 857-2237
+o151417154401948|Creekside Community Church|37.9792|-120.3468|nondenom|13650 Bergel Rd|Sonora|CA|95370|(209) 532-3205|http://newcreeksidecommunitychurch.com/
+o151418064588722|St. Matthew Assyrian-Chaldean Catholic Church|37.5897|-120.9512|catholic|3005 6th St|Ceres|CA|95307|(209) 541-1660|http://www.stmatthewca.org/
+o151749654923095|Iglesia Bautista Vida Abundante|37.6411|-120.7428|baptist|116 E St|Waterford|CA|95386|||||es
+o152360846311712|The Connection Church|37.9651|-120.3300||14326 Tuolumne Rd|Sonora|CA|95370|(209) 454-6778|https://www.connectionsonora.com/
+o153617323680811|Chowchilla First Free Will Baptist Church|37.1092|-120.2674|baptist|1529 Truman Dr|Chowchilla|CA|93610|(209) 974-4170
+o153640026735980|Victory Outreach Church of Modesto|37.6423|-120.9912||710 16th St|Modesto|CA|95354|(209) 484-8869|https://pushpay.com/g/victoryoutreachmodesto
+o154972622110996|VIPM Church|37.6358|-120.9987||720 G St|Modesto|CA|95354
+o155309015961869|Our Lady of Lourdes Catholic Church|37.2283|-120.2503|catholic|13145 Le Grand Rd|Le Grand|CA|95333|(209) 382-0459|http://mountcarmel.org
+o155625783991879|Old Brethren Church|37.9721|-120.2611|mennonite|19220 Cherokee Rd|Tuolumne|CA|95379|(209) 928-5822
+o155640804454677|Grace Anglican Church|37.4975|-120.8408|episcopal|180 S Denair Ave|Turlock|CA|95380|(209) 585-3775|http://graceanglicanturlock.com/
+o157715506819679|Village Christian Fellowship|37.6381|-120.8985||5216 Yosemite Blvd|Modesto|CA|95357|(209) 534-1847|https://www.vcfempire.com/content/home.html
+o159192375225740|Apostolic Assembly|37.6320|-120.8995|pentecostal|515 S Abbie St|Empire|CA|95319|(209) 566-8900
+o159485609104602|Valley Home Missionary Baptist Church|37.8315|-120.9159|baptist|Valley Home Rd|Oakdale|CA|95361
+o159980150639819|Triumphant Believers Center|37.3160|-120.4549||1365 E Alexander Ave|Merced|CA|95340|(209) 722-2835|http://www.tbcmerced.com/
+o160212723467692|Harmony Primitive Baptist Church|37.5987|-120.8628|baptist|7200 Locust St|Hughson|CA|95326|(209) 883-2799
+o16034740124639|Illuminate Christian Center|37.5084|-120.8670||1757 Carnegie St|Turlock|CA|95380|(209) 668-3005|http://www.illuminatechristiancenter.org/
+o160539240141128|First Modesto Apostolic Church|37.6205|-120.9801|pentecostal|917 Sonora Ave|Modesto|CA|95351|(209) 524-1762|http://apostolicassembly.org
+o161868689517715|New Canaan Missionary Baptist Church|37.0748|-120.8347|baptist|424 Mercey Springs Rd|Los Banos|CA|93635|(209) 826-5912|https://www.newcanaanlb.org/
+o163209060305598|Our Lady of Mount Carmel Catholic Church|37.8346|-120.2111|catholic|17700 Old Highway 120|Groveland|CA|95321|(209) 962-5126
+o163447222734436|Christian Heights Assembly of God|37.9661|-120.3437|pentecostal|13711 Joshua Way|Sonora|CA|95370|(209) 532-7305|http://christianheights.net/
+o163526266044502|Waterford Assembly of God|37.6392|-120.7702|pentecostal|150 N Pasadena Ave|Waterford|CA|95386|(209) 874-9877|https://theassemblyag.org/
+o163852723363602|Grace Community Church|37.0079|-120.0721|nondenom|17755 Rd 26|Madera|CA|93638|(559) 674-1172|https://www.gccmadera.com/
+o164242241353181|Faith Bible Church|37.3180|-120.4439|nondenom|2222 E Olive Ave|Merced|CA|95340|(916) 534-9338|https://www.faithbiblechurch.com
+o164606610497846|The Door Christian Center|37.3128|-120.4699||2933 G St|Merced|CA|95340|(209) 720-6792|http://www.merced.doorcfm.com
+o16568744535935|SOZO Fellowship|37.9793|-120.3175||14888 Peaceful Valley Rd|Sonora|CA|95370|(209) 352-6061|https://sozofellowshipchurch.com/
+o166674135075306|Sonora Community Church|37.9929|-120.4099|nondenom|20415 Jamestown Rd|Sonora|CA|95370|(209) 536-4087|http://www.sonoracommunity.org/
+o166888486521787|The Hope|37.3636|-120.6162||2100 Fruitland Ave|Atwater|CA|95301|(209) 358-5632|http://www.thehope.live/
+o167168326710937|Saints John and Luke Lutheran Church|37.8278|-120.9135|lutheran|4606 Michigan Ave|Oakdale|CA|95361|(209) 368-2288|http://www.stlukestjohn.org
+o167169753037556|Sacred Heart Church Of Turlock,Ca|37.4212|-120.7866|catholic||Delhi|CA|||https://shparish.net
+o168057811623724|Church Of The Cross / Iglesia De La Cruz|37.4336|-120.7755||15917 El Capitan Way|Delhi|CA|95315|(209) 656-1439||||es
+o168388545060975|St Joseph's Catholic Church|37.6703|-120.9582|catholic|1813 Oakdale Rd|Modesto|CA|95355|(209) 551-4973|http://www.stjmod.com/
+o168636860316639|Centro De Avivamiento|37.3250|-120.5283||2525 Beachwood Dr|Merced|CA|95348|(209) 388-9551
+o170171674563052|Shelter Cove Community Church|37.7010|-120.9741|nondenom|4242 Coffee Rd|Modesto|CA|95357|(209) 567-3200|http://www.sheltercovelive.com/
+o17147920485153|Waterford Church of the Brethren|37.6412|-120.7662|mennonite|301 Church St|Waterford|CA|95386|(209) 874-9804
+o171697800349181|Modesto Vineyard Christian Fellowship|37.6424|-120.9977|nondenom|1222 J St|Modesto|CA|95354|(209) 323-1932|http://www.modestovineyard.org/
+o174030339452116|Gospel Defenders Church|37.3303|-120.5282||2909 Beachwood Dr|Merced|CA|95348|(209) 384-3304|http://gospeldefenderschurch.com/
+o174662437240315|New Life Church|37.2981|-120.4927||1129 P St|Merced|CA|95341|(209) 430-5393
+o174883187477494|Lighthouse Family Church|37.5009|-120.8531||323 W Canal Dr|Turlock|CA|95380|(209) 648-7440|https://www.lighthousefamilychurchturlock.com
+o175771904514816|One Church Riverbank|37.7273|-120.9588|pentecostal|6101 Oakdale Rd|Riverbank|CA|95367|(209) 521-5440|http://onechurch.com/riverbank
+o176081620584508|First Church of Christ Holiness USA|37.2884|-120.4878|churchofchrist|509 Martin Luther King Jr Way|Merced|CA|95341|(916) 949-1251
+o176138869473511|Iglesia Apostolica Rios de Agua Viva|37.4916|-120.8516|pentecostal|201 S Laurel St|Turlock|CA|95380|(209) 266-1911||||es
+o176260366993036|Impact Community Church|37.7852|-120.9944|nondenom|1511 Catherine Way|Escalon|CA|95320||https://linktr.ee/impactservices
+o178397065806634|Valley Bible Church|37.3230|-120.4690|nondenom|3312 G St|Merced|CA|95340|(209) 384-1387|https://www.valleybiblemerced.com/
+o178443816371161|Soul Harvest Worship Center|37.6785|-120.9871||505 Floyd Ave|Modesto|CA|95350|(209) 521-5157|https://soulharvestwc.churchcenter.com/
+o17859269903953|Fresh Start Ministries|37.6352|-120.9693||1608 Mono Dr|Modesto|CA|95354
+o179782538457502|Liberty Fellowship|37.3501|-120.5956||1900 Shaffer Rd|Atwater|CA|95301|(209) 358-5701|http://lfatwater.com/
+o179802122374619|Empire Church of Christ|37.6452|-120.9023|churchofchrist|434 Church St|Modesto|CA|95357|(209) 303-1318|https://www.empirecofc.com/
+o179805243047296|Liberty Landmark Missionary Baptist Church|37.7006|-120.9895|baptist|341 Claratina Ave|Modesto|CA|95356|(209) 544-1520|https://bit.ly/VidoesNewTestamentPregnantPassages
+o180526181426773|LightHouse Family Church|37.5865|-120.9312||3502 Roeding Rd|Ceres|CA|95307|(209) 648-7440|https://www.cereschristianchurch.org/
+o180533134790641|Iglesias Cristiana Emmanuel|37.1191|-120.2627||607 Trinity Ave|Chowchilla|CA|93610|(209) 872-7210
+o180586152981352|First United Pentecostal Church|37.7348|-120.9371|pentecostal|3208 Stanislaus St|Riverbank|CA|95367|(209) 869-2815
+o181316557826124|Grace Community Christian Church|37.5799|-120.9256||3754 E Service Rd|Ceres|CA|95307|(209) 531-1902|http://www.graceceres.org/
+o181490617662243|Heritage Church|37.8011|-120.9977||1155 Escalon Ave|Escalon|CA|95320|(209) 838-7600|https://www.heritagechurchonline.org/
+o181854966403482|Oakdale Christian Church|37.7676|-120.8551||330 Maxwell Ave|Oakdale|CA|95361|(209) 847-3029|https://www.oakdalechristianchurch.com
+o181910925534849|Iglesia-ebenezer-iciusaceres.ca.|37.5988|-120.9571||2109 Central Ave|Ceres|CA|95307|(661) 401-9606|https://www.facebook.com/iciusaceresca|||es
+o182204414129236|Free Methodist Church|37.6659|-120.9654|methodist|1520 Rose Ave|Modesto|CA|95355|(209) 522-3583|http://www.modestofm.org
+o183957688110049|Church in the Park|37.6363|-120.9747||236 S Santa Cruz Ave|Modesto|CA|95354|(209) 324-4733|http://www.churchintheparkmodesto.org/
+o184145195847479|Spiritual Science Church|37.4966|-120.8419||533 Crane Ave|Turlock|CA|95380|(209) 668-7702
+o184324160244665|Templo Rosa de Saron|37.6098|-120.9881||421 Rio Grande Ave|Modesto|CA|95351|(209) 450-3620|http://www.abc-usa.org|||es
+o186689983960572|Oak Valley Church|37.7619|-120.8560||175 S Bryan Ave|Oakdale|CA|95361|(209) 847-2213|http://www.oakvalleychurch.com/
+o18733020968714|Harvest Church Hatch Rd Campus|37.6088|-120.9598||1960 E Hatch Rd|Modesto|CA|95351|(209) 667-5683|https://harvestonline.church
+o188964924856994|The Lighthouse Church|37.6402|-120.7610||218 F St|Waterford|CA|95386|(209) 735-2778
+o191845679549231|Pentecostal Church of God|37.7944|-120.9955|pentecostal|1400 1st St|Escalon|CA|95320|(209) 342-7705|https://www.nonprofitfacts.com/CA/Pentecostal-Tabernacle.html
+o191846456416937|Trinity Reformed Church|37.6567|-120.9782|reformed|960 El Terino Ave|Modesto|CA|95350|(209) 523-3220|http://www.trinityreformed.com
+o191908839171582|Hilmar Family Church|37.3984|-120.8473||19840 Dayton Ave|Hilmar|CA|95324|(209) 634-6255
+o19226454950359|Iglesia Cristiana Roca De Salvacion|37.5804|-120.9492||2519 Service Rd|Ceres|CA|95307|(209) 402-6685||||es
+o193817725156058|Victory Outreach Los Banos|37.0676|-120.8546||80 G St D|Los Banos|CA|93635|(408) 665-6169
+o194354880553211|Gateway Community Church|37.5235|-120.8030|nondenom|3440 Lester Rd|Denair|CA|95316|(209) 667-0168|http://www.gatewaydenair.com/
+o19486206686947|Iglesia Apostólica de Oakdale Emanuel|37.7680|-120.8408||185 East Ave|Oakdale|CA|95361||https://youtube.com/@firstoakdaleapostolicchurch|||es
+o194898363888575|Modesto Deaf Church|37.6786|-120.9869||505 Floyd Ave|Modesto|CA|95350|(209) 522-3496|http://sherwood.org
+o195926637347281|IAFCJ Stockton|37.6138|-120.9788||1102 Leo Ave|Modesto|CA|95351
+o19724900651756|Whitmore Church of Christ|37.5943|-120.9989|churchofchrist|416 W Whitmore Ave|Modesto|CA|95358|(209) 537-3205|http://www.whitmorechurchofchrist.org
+o197674220027271|Oasis of Hope Church|37.7356|-120.9216||6600 Claus Rd|Riverbank|CA|95367|(209) 869-3536|https://www.youtube.com/@oasisofhopechurch7673
+o197684456773356|Greater Zion M.B. Church|37.6388|-120.9631||120 San Juan Dr|Modesto|CA|95354
+o199003368657646|Hilmar Covenant Church|37.4119|-120.8512||20056 American Ave|Hilmar|CA|95324|(209) 668-0400|http://hilmarcovenant.org/
+o20053362277790|Oakdale fellowship of N.A.|37.7621|-120.8582||1040 W F St|Oakdale|CA|95361
+o201202037177136|First Southern Baptist Church of Ceres|37.5842|-120.9415|baptist|2813 Don Pedro Rd|Ceres|CA|95307|(209) 538-0833|https://www.sbc.net/
+o201835378381819|Valley Harvest Church|37.1189|-120.2647||717 Robertson Blvd|Chowchilla|CA|93610|(559) 665-2613|http://www.valley-harvest.org/
+o202045042313765|St Thomas Assyrian-Chaldean|37.5194|-120.8314|catholic|2901 N Berkeley Ave|Turlock|CA|95382|(209) 668-0677|http://www.saintthomasvoice.com
+o203665044918785|Hughson Free Will Baptist Church|37.5941|-120.8657|baptist|2525 Charles St|Hughson|CA|95326|(209) 883-0574|http://fwbchughson.org/
+o20384445661305|The Father's House|37.6431|-120.9887||346 Burney St|Modesto|CA|95354|(559) 314-4582
+o204230769374227|Grace Baptist Church|37.9817|-120.2917|baptist|19765 Grace Way|Sonora|CA|95370|(209) 532-4246|http://www.gbcsonora.com/
+o204694225852160|Ceres Seventh-day Adventist Church|37.6067|-120.9573|adventist|1633 N Central Ave|Ceres|CA|95307|(209) 538-1024|https://www.nadadventist.org/
+o205200382891774|Central Avenue General Baptist|37.6152|-120.9564|baptist|944 N Central Ave|Modesto|CA|95351|(209) 538-7545
+o205307561937712|Knights Ferry Community Church|37.8202|-120.6708|nondenom|12600 Shurl St|Oakdale|CA|95361|(209) 881-0337|http://www.knightsferrychurch.org/
+o206625376845340|First Baptist Church|37.5339|-120.7935|baptist|4528 N Gratton Rd|Denair|CA|95316|(209) 250-0060|http://fbctyler.org/
+o209692436996125|Saint Frances of Rome Church|37.7372|-120.9446|catholic|2827 Topeka St|Riverbank|CA|95367|(209) 869-2996|http://www.stfrancesofrome.org
+o209791579570504|Full Gospel Truth Church|37.1173|-120.2673|pentecostal|1020 W Robertson Blvd|Chowchilla|CA|93610|(559) 665-2603|https://the-full-gospel-truth-church-inc-of-california.hub.biz
+o211437966864329|Lifespring Church|37.3011|-120.4832||452 W Main St|Merced|CA|95340|(209) 327-0308|http://www.lifespringchurch.net/
+o211477275414908|Mountain View Church|37.7717|-120.8429||311 N 8th Ave|Oakdale|CA|95361|(209) 845-7191|http://mv.churchcenter.com/
+o213182447657909|Bethel Community Church|37.0618|-120.8506|nondenom|415 I St|Los Banos|CA|93635|(209) 827-0797|http://www.bethelcommunitychurch.net/
+o21360952088633|The House of Worship|37.7257|-120.9311|pentecostal|6000 Terminal Ave|Riverbank|CA|95367|(209) 502-7549
+o214862195027706|New Hope Landmark Missionary Baptist Church, Keyes, California.|37.5557|-120.9119|baptist|5528 8th St|Keyes|CA|95328|(209) 202-8970
+o214866658387657|Apostolic Pentecostal Revival Truth Ministries|37.5894|-120.9532|pentecostal|Ministerio Apostolico|Ceres|CA|95307|(209) 585-7867
+o214965566069323|Iglesia Del Valle Central|37.5920|-120.9525||2735 5th St|Ceres|CA|95307|(209) 567-2454|https://iglesiadelvalle.com|||es
+o215816765138433|Harvest Sonora|37.9828|-120.3862||210 W Stockton Rd|Sonora|CA|95370|(209) 559-3995|https://sonorachurch.com/
+o216066842124191|Limitless Church Modesto|37.6900|-120.9578||3524 Oakdale Rd|Modesto|CA|95357|(209) 422-6592|https://limitlessministries.net/
+o218863710492395|Hope Tree Church|37.5919|-120.9559||2745 2nd St|Ceres|CA|95307|(209) 531-2614|http://hopetreechurch.com/
+o219121725214421|Escalon Seventh-Day Adventist Church|37.7940|-120.9867|adventist|2149 Jackson Ave|Escalon|CA|95320|(209) 838-7815|https://www.adventistdirectory.org
+o219631245144134|Rock Church of Turlock|37.5129|-120.8494||2111 Geer Rd Ste 208|Turlock|CA|95382|(209) 669-1182|http://www.rockchurchofturlock.com
+o221737102251602|Empire Church of the Brethren|37.6387|-120.9008|mennonite|5101 Yosemite Blvd|Empire|CA|95319|(209) 522-4302|http://empirecob.org/
+o222389514307825|Iglesia Comunitaria Cristiana Emanuel|37.6028|-120.9484||1813 Moffett Rd|Ceres|CA|95307|(209) 592-3366|http://www.iglesiaccemanuel.com/|||es
+o222887934502914|Calvary Baptist Church|37.6400|-120.9674|baptist|1732 Miller Ave|Modesto|CA|95354|(209) 524-0922|http://www.cbcmodesto.org/
+o223374083028892|Mercy City Church Merced|37.3027|-120.4840||560 W 18th St|Merced|CA|95340||https://linktr.ee/mercycitychurch
+o223531027290317|Pilgrim Temple Church|37.8212|-120.2170||19701 Vernal Dr|Groveland|CA|95321|(209) 962-6963
+o223597101640777|Christ Our Redeemer Anglican Church|37.3122|-120.4780|episcopal|St. Joseph's Chapel|Merced|CA|95340|(209) 585-9142
+o223870110235028|Escalon Presbyterian Church|37.7966|-120.9932|presbyterian|1612 1st St|Escalon|CA|95320|(209) 838-2798|https://escalonpres.churchcenter.com/registrations
+o224283418811444|Igreja Portuguesa Nova Esperanca|37.4042|-120.8507||20025 Bloss Ave|Hilmar|CA|95324|(209) 277-2337
+o225464370304296|Iglesia De Cristo Carros Rayados|37.3757|-120.6150||6061 N Winton Way|Winton|CA|95388|(209) 261-3586|http://www.iglesiadecristocarrosrayados.org/|||es
+o225499631627429|Pleasant Home Dunkard Brethren Church|37.6743|-120.9222|mennonite|3960 Sharon Ave|Modesto|CA|95355|(209) 551-8634|http://www.dunkardbrethrenchurch.com
+o226901234730809|Church of Christ|37.6084|-120.8709|churchofchrist|1519 Tully Rd|Hughson|CA|95326|(209) 883-2571|http://Www.hughsonchurchofchrist.com/
+o226954840807014|Amistad Cristiana Church|37.6391|-120.9743||121 N Santa Cruz Ave|Modesto|CA|95354|(209) 577-2860|http://amistadcristiana.net/
+o227463818545502|Hope Church|37.5871|-120.9572||3315 Central Ave|Ceres|CA|95307|(209) 538-3565|http://ceresupc.com/
+o228321855703065|Vibrant Life|37.7020|-120.9930|||Modesto|CA|95356|(209) 551-8299|http://www.vibrantlifemodesto.com/
+o228538355586436|St. George Catholic Church|37.1311|-120.4920|catholic|10760 S CA-59|El Nido|CA|95317|(559) 665-3376
+o229658253632190|Generational Hope Church|37.2947|-120.4593||1350 Yosemite Pkwy|Merced|CA|95341|(209) 631-5952|http://www.mymerced.com/churches.html
+o231349888021966|The Door Christian Church|37.6862|-120.9951||3321 McHenry Ave|Modesto|CA|95350|(209) 457-0613|https://doorchurchmod.com/
+o23204517560983|Mount Hermon Missionary Baptist Church|37.2960|-120.4155|baptist|543 N Kibby Rd|Merced|CA|95340|(209) 725-3435|https://www.gofundme.com/f/b6kv9r-church-building-fund&rcid=r01-156676310428-274be1b6db1f4843&pc=ot_co_campmgmt_m
+o233197786784047|St. Paul Episcopal Church Modesto Ca.|37.5892|-120.9426|episcopal||Ceres|CA
+o236892705911570|Shepherd's Temple COGIC|37.1061|-120.2534|pentecostal|16283 Ave 24 1/2|Chowchilla|CA|93610|(559) 665-1076
+o237542373776968|Church of God of Prophecy|37.7328|-120.9415|pentecostal|2934 Patterson Rd|Riverbank|CA|95367|(209) 869-2009|http://www.cogop.org
+o239718460411002|Orangeburg Avenue Baptist Church|37.6638|-120.9887|baptist|313 E Orangeburg Ave|Modesto|CA|95350|(209) 577-2575|http://oabcmodesto.com/
+o239843468159840|Valley Christian Church|37.3478|-120.6086||1201 Cedar Ave|Atwater|CA|95301|(209) 658-7777|https://www.atwatervcchurch.com/
+o241757689347335|Church of Christ Sonora|37.9699|-120.3348|churchofchrist|14054 Tuolumne Rd|Sonora|CA|95370|(209) 532-9449|http://www.church-of-christ.org
+o244039947042005|Casa Mundial de Oracion|37.6389|-120.9488||2549 Yosemite Blvd|Modesto|CA|95354|(209) 661-1017|https://casadeoracionstockton.com/contacto
+o244153425801099|Bethel Tabernacle|37.5804|-120.9520|pentecostal|2425 E Service Rd|Ceres|CA|95307|(209) 537-9880|http://netministries.org/see/churches/ch02010
+o244864240554364|Central Valley Presbyterian Church|37.6066|-120.9600|presbyterian|2020 Academy Pl|Ceres|CA|95307|(209) 401-6710|http://www.centralvalleypresbyterian.org/
+o245228812312269|Via Dolorosa Congregational Christian Church in Modesto CA|37.6109|-120.9975|ucc|1331 Cascade Ave|Modesto|CA|95351|(209) 681-7174|http://disciples.org/congregation/listing/via-dolorosa-congregational-christian-church/claim
+o245778287318351|Templo Jordan|37.4822|-120.8562||655 Jordan Ave|Turlock|CA|95380|(209) 542-4174|http://ag.org|||es
+o245999843330725|Pentecostal Church|37.6022|-120.8520|pentecostal|7781 Fox Rd|Hughson|CA|95326|(209) 883-4977|https://ccpcg.org/our-churches
+o247337786618413|Iglesia ni Cristo|37.7298|-120.9272||3754 Texas Ave|Riverbank|CA|95367|(209) 502-7351|https://directory.iglesianicristo.net/locales/riverbank-california|||es
+o250198651182930|Iglesia Jesucristo Para Las Naciones|37.7585|-120.8642||122 Ash Ave|Oakdale|CA|95361|(209) 613-9521||||es
+o25060170672516|Lifeline Church|37.3608|-120.5847||1031 E Bellevue Rd|Atwater|CA|95301
+o251119310369533|First Southern Baptist Church|37.6401|-120.7591|baptist|132 E St|Waterford|CA|95386|(209) 874-1812|https://www.youtube.com/@FBCWaterfordYoutube/videos
+o251656915092094|New Medothist Church 1031 Iowa Ave Los Banos, Ca.|37.0619|-120.8613||1031 Iowa Ave|Los Banos|CA|93635
+o252140338067918|Church of Christ|37.7595|-120.9981|churchofchrist|25260 E River Rd|Escalon|CA|95320|(209) 838-6558
+o253573431854491|Iglesia De Dios|37.0598|-120.8479||630 J St|Los Banos|CA|93635|(209) 752-1022|https://www.churchofgod.org/|||es
+o253652829017373|Echoes of Praise|37.5912|-120.9533||2928 4th St|Ceres|CA|95307|(209) 227-3809
+o25442182716765|Turlock Seventh-day Adventist Church|37.5150|-120.8394|adventist|2400 N Olive Ave|Turlock|CA|95382|(209) 632-2426|https://www.youtube.com/@turlocksdachurch
+o254512447530820|Redeemer Modesto|37.6431|-120.9918||1614 H St|Modesto|CA|95354|(209) 523-8990|http://redeemermodesto.com/
+o254566725857846|Vision Familiar LB|37.0592|-120.8636||821 W L St|Los Banos|CA|93635|(209) 826-3250
+o254760236307180|St. Johns Catholic Church|37.4909|-120.5328|catholic|2615 Turlock Rd|Snelling|CA|95369
+o255379141433919|Centro de Avivamiento|37.5273|-120.7947||4724 Main St|Denair|CA|95316|(209) 585-9468|http://hotmail.com
+o256109243354409|Encounter Church|37.3985|-120.8473||19840 Dayton Ave|Hilmar|CA|95324|(209) 250-2524|https://encounterca.net/
+o256117579561308|Hickman Community Church|37.6224|-120.7492|nondenom|854 I St|Hickman|CA|95323|(209) 874-1180|http://hickmanchurch.org/
+o256477614002909|Grace Community Church|37.2969|-120.4716|nondenom|290 E Main St|Merced|CA|95340|(209) 383-5250|http://gracecommunitymerced.com/
+o256777896368303|Standard Community Church|37.9700|-120.3143|nondenom|19030 Standard Rd|Sonora|CA|95370|(209) 770-0123|http://www.standardcommunitychurch.org
+o258197708645227|Modesto Christian Center|37.6683|-120.9068||1644 Dewitt Rd|Modesto|CA|95357|(209) 551-3512|http://modestochristiancenter.godaddysites.com/
+o258346849100106|Iglesia Santuario De Jesucristo|37.5894|-120.9530||3030 4th St|Ceres|CA|95307|(209) 499-7169||||es
+o25891309680717|Centro Cristiano Vida Nueva|37.1198|-120.2705||435 N 10th St|Chowchilla|CA|93610|(559) 598-6951
+o259291295035892|Lighthouse Baptist Church|37.5291|-120.7935|baptist|4809 E Zeering Rd|Denair|CA|95316|(209) 450-8936|https://www.denairchurch.com/
+o259979923385418|Modesto Foursquare Church|37.6449|-120.9886|pentecostal|510 Burney St|Modesto|CA|95354|(209) 577-5029|http://modestofoursquare.com/
+o26022727803016|Redemption Hill Church|37.6607|-120.9942||1209 B McHenry Ave|Modesto|CA|95350|(209) 622-0805|http://www.rhcmodesto.com/
+o260314368201427|Grace Worship Center|37.6917|-120.9745||1313 Sylvan Meadows Dr|Modesto|CA|95355|(209) 551-2927|http://graceworshipcenter.net
+o262223573586166|Catheys Valley Baptist Church|37.4053|-120.0864|baptist|4565 Cornetts Entrance Rd|Catheys Valley|CA|95306|(209) 742-7770|http://www.catheysvalleybaptist.org/
+o262665194014902|Portuguese Assembly of God|37.4197|-120.9318|pentecostal|24530 August Ave|Hilmar|CA|95324|(209) 669-6871|https://www.ag.org/
+o262668204537368|Sunshine Community Church|37.6079|-120.9957|nondenom|1535 Eureka St|Modesto|CA|95358|(209) 846-0364|http://www.sccmodesto.org
+o263710947975628|Lake Don Pedro Baptist Church|37.7006|-120.3347|baptist|4175 Abeto St|La Grange|CA|95329|(209) 703-1441|http://www.ldpbaptistchurch.org/
+o264741453305478|Cornerstone Baptist Church|37.6461|-120.9876|baptist|503 Scenic Dr|Modesto|CA|95350|(209) 204-1294|https://www.cornerstonemodesto.com/
+o265047226591915|Iglesia Emmanuel Turlock|37.4979|-120.8721||581 N Tully Rd|Turlock|CA|95380|(209) 602-9452||||es
+o267258942633359|True Vine Apostolic Church|37.7649|-120.8474|pentecostal|233 E G St|Oakdale|CA|95361|(209) 847-4860|http://www.truevineapostolic.org/
+o267521894222501|Covenant Grove Church|37.7095|-120.9411||4825 Roselle Ave|Modesto|CA|95357|(209) 576-1559|https://linktr.ee/covenantgrove
+o267621468505954|Celebration Center|37.6572|-120.9944||945 McHenry Ave|Modesto|CA|95350|(209) 523-7962|http://linktr.ee/celebrationcenter
+o267632705604299|Turlock Believers Church|37.5183|-120.8498||2851 Geer Rd # D|Turlock|CA|95382|(209) 667-1566|https://www.paypal.com/donate/
+o267857739979314|New Life Apostolic Church|37.2968|-120.4420|pentecostal|2427 E Santa Fe Ave|Merced|CA|95340|(209) 722-6142
+o268002561140596|Waterford Seventh-Day Adventist Church|37.6404|-120.7443|adventist|13701 Yosemite Blvd|Waterford|CA|95386|(209) 874-2496|https://www.waterfordsda.com/
+o268934168653002|Hilltop Church|37.9813|-120.3887||412 W Stockton St|Sonora|CA|95370|(209) 532-3517|http://www.hilltopsonora.com/
+o269596083125698|Saint Matthew Lutheran Church|37.9681|-120.3408|lutheran|13880 Joshua Way|Sonora|CA|95370|(209) 532-4639|http://www.stmatthewchurchsonora.org/
+o270238633451944|Airport Assembly of God|37.6308|-120.9733|pentecostal|603 Benson Ave|Modesto|CA|95354|(209) 577-0132|https://ag.org/church
+o270645288320873|First Missionary Baptist Church|37.7690|-120.8606|baptist|1141 Walnut St|Oakdale|CA|95361|(209) 847-6204|http://www.ourchurch.com/member/f/fmbc1141
+o272656362497883|Iglesia Apostolica Roca Fuerte|37.6372|-120.9746|pentecostal|180 S Santa Cruz Ave|Modesto|CA|95354|(209) 303-7059||||es
+o273198462467420|The Rock Church|37.6354|-120.9683||1630 Mono Dr|Modesto|CA|95354|(209) 613-9734|http://www.yellowpages.com/modesto-ca/the-rock-church
+o274144624463461|Alliance Church of Merced|37.3747|-120.4642||1171 Old Lake Rd|Merced|CA|95340|(209) 349-8070|https://acom.church/
+o275584563401282|United Assyrian Evangelical Church|37.5167|-120.8319||2619 N Berkeley Ave|Turlock|CA|95382|(209) 535-1117
+o276231350561709|Community Praise Tabernacle/First UPC of Riverbank|37.7336|-120.9545||6443 Estelle Ave|Riverbank|CA|95367|(209) 869-0557|https://linktr.ee/riverbankcpt
+o276303682650502|Kings Way|37.4981|-120.8719||581 N Tully Rd|Turlock|CA|95380|(209) 667-7736
+o277039942283213|Harvest Presbyterian Church|37.6028|-120.9486|presbyterian|1813 Moffett Rd|Ceres|CA|95307|(209) 537-3519|http://www.harvestpres.org/
+o278128954092200|Iglesia Adventista Hispana de Modesto - Modesto Hispanic SDA|37.6344|-120.9718|adventist|327 Kerr Ave|Modesto|CA|95354|(209) 567-2866|http://www.modestohispanicsda.org/|||es
+o278401161914307|Saint Peter Lutheran Church|37.6712|-120.9308|lutheran|3461 Merle Ave|Modesto|CA|95355|(209) 551-0563|http://www.stpetermodesto.org
+o280269049534295|Mountain Lutheran Church Elca|37.8590|-120.1950|lutheran|13000 Down To Earth Ct|Groveland|CA|95321|(209) 962-4064|http://www.mountainlutheranchurch.org
+o28130416809925|Eastridge Community Church Of The Nazarene|37.6665|-120.9548|nazarene|2300 E Briggsmore Ave|Modesto|CA|95355|(209) 521-9672
+o28734252027039|Hughson Missionary Baptist Church|37.5986|-120.8677|baptist|2200 2nd St|Hughson|CA|95326|(209) 416-0480|http://www.Hughsonmbc.com/
+o29713950077965|The House Modesto|37.6680|-120.9775||1601 Coffee Rd|Modesto|CA|95355|(209) 529-7346|https://linktr.ee/thehouse
+o30209765087816|Sovereign Grace Community Church|37.5969|-120.8629|nondenom|7201 Hughson Ave|Hughson|CA|95326|(209) 448-9472|http://www.sovereigngracecommunitychurch.org/
+o30653033907918|Conservative Baptist|37.9429|-120.2608|baptist|17301 Silver Spur Dr|Tuolumne|CA|95379|(209) 928-4230|http://www.nextgenchurches.com
+o30684940712705|El Buen Samaritano|37.6098|-120.9865||529 Rio Grande Ave|Modesto|CA|95351|(209) 527-5188|http://ag.org
+o32231977034081|Fellowship Bible Chapel|37.5006|-120.8433||501 E Canal Dr|Turlock|CA|95380|(209) 450-9908|http://www.fellowshipbiblechurch.org
+o32881049186027|Christ Our Redeemer Anglican Church|37.3475|-120.5964|episcopal|St. Joseph's Chapel|Atwater|CA|95340|(209) 585-9142|http://www.redeemermerced.com/
+o33228394373442|Faith Point Church|37.7691|-120.8419||840 E F St|Oakdale|CA|95361|(209) 601-7784
+o33586591510374|St. Mary's Catholic Mission Church|37.3286|-120.8536|catholic|2809 Railroad Ave|Stevinson|CA|95374|(209) 667-8961
+o34626827284591|CEF NorCal Central Valley North|37.5197|-120.8515||2925 Niagra St|Turlock|CA|95382|(209) 250-2561|http://www.cefnorcal.org/centralvalleynorth
+o34844032220780|Community United Methodist Church of Oakdale|37.7659|-120.8642|methodist|1480 Poplar St|Oakdale|CA|95361|(209) 847-7777|http://MethodistChurchOakdale.org/
+o35356093080300|Word of Life|37.0594|-120.8320||1510 Canal Farm Ln|Los Banos|CA|93635|(209) 826-6090|http://www.wordoflifechristian.org
+o36085708532761|Cornerstone Community Church|37.1266|-120.2406|nondenom|208 Fig Tree Rd|Chowchilla|CA|93610|(559) 665-1182|http://ccchowchilla.com/
+o36339572960660|Tuolumne Community Baptist Church|37.9605|-120.2364|baptist|18426 Fir Ave|Tuolumne|CA|95379|(209) 928-1838|https://www.youtube.com/channel/UC-6klqYmOFZGujPe2AbBm8Q
+o36737541277914|Victory Outreach Merced Church|37.3084|-120.4981||1507 W 18th St|Merced|CA|95340|(209) 233-9776|https://www.vomercedchurch.org/
+o37206083837936|First Baptist Church of Ceres|37.5920|-120.9525|baptist|2735 5th St|Ceres|CA|95307|(209) 537-4507|http://ceresfirstbaptist.org/
+o38494012607046|Escalon United Methodist Church|37.7945|-120.9887|methodist|2000 Jackson Ave|Escalon|CA|95320|(209) 838-2792|http://www.umc.org/
+o38808922472253|Iglesia ADN Nuevo|37.4799|-120.9408||1507 S Mitchell Rd|Turlock|CA|95380|||||es
+o39486322502795|Coulterville Christian Fellowship|37.7126|-120.1954|methodist|5033 Main St|Coulterville|CA|95311|(209) 878-3216|http://www.coultervillechristian.com
+o40301519432932|Saint Paul's Episcopal Church|37.6658|-120.9565|episcopal|1528 Oakdale Rd|Modesto|CA|95355|(209) 522-3267|https://saintpaulsmodesto.org
+o40854652681|Geneva Presbyterian Church|37.6573|-120.9762|presbyterian|1229 E Fairmont Ave|Modesto|CA|95350|(209) 524-6841|http://genevapc.org/
+o43031131691425|Oak Hill Presbyterian Church|37.9784|-120.3171|presbyterian|14892 Peaceful Valley Rd|Sonora|CA|95370|(209) 532-3879
+o43432068497660|Iglesia De Jesus Cristo Templo Betel|37.3498|-120.6157||1311 Maple St|Atwater|CA|95301|(209) 357-2550||||es
+o43958310312451|Redemption Church|37.2880|-120.4380||2711 E Childs Ave|Merced|CA|95341|(209) 233-0680|https://youtube.com/@RedemptionMerced
+o44374228806919|New Hope Community Church of the Nazarene|37.9845|-120.3837|nazarene|53 Bradford St|Sonora|CA|95370|(209) 694-7080|https://findachurch.nazarene.org
+o44845168120351|Denair Landmark Missionary|37.5251|-120.7939|baptist|3516 N Gratton Rd|Denair|CA|95316|(209) 634-7856|http://www.denairmbc.com
+o45500339378438|Buenas Nuevas, Livingston|37.3824|-120.7237|pentecostal|1329 F St|Livingston|CA|95334|(209) 394-7828|https://www.youtube.com/channel/UCVas_G6kFYYHy4Kizt-X3Zw
+o45626663937207|Calvary Chapel Oakdale|37.7653|-120.8451|nondenom|220 S Sierra Ave|Oakdale|CA|95361|(209) 848-1495
+o46887077648020|The River Church|37.3539|-120.5955||103 E Cindy Dr|Atwater|CA|95301|(209) 357-0556|http://therivr.org
+o4692401155283|Valley Hope Community Church|37.5073|-120.8567|nondenom|610 W Hawkeye Ave|Turlock|CA|95380|(209) 634-3922|http://www.valleyhopechurch.org/
+o47481784301849|MisiÓN Evangelistica Cristo Viene PrepÁRate|37.0615|-120.8467||623 H St|Los Banos|CA|93635|(714) 600-3902||||es
+o477472466854|Bible Way Tabernacle|37.6127|-120.9875||502 Broadway Ave|Modesto|CA|95351|(209) 527-3510
+o47780038575620|Lugar de Sanidad|37.6021|-120.8522||7781 Fox Rd|Hughson|CA|95326||http://lugardesanidad.org/
+o47889011896203|Merced Baptist Church|37.3019|-120.4927|baptist|1004 W 15th St|Merced|CA|95340|(209) 628-0455|https://x.com/MBChurch2005
+o48196825452600|Home Community Church|37.4707|-120.7393|nondenom|12516 Cortez Ave|Turlock|CA|95380||https://homecommunitychurch.org
+o48405963180760|Community Church of LB|37.0602|-120.8487|nondenom|560 J St|Los Banos|CA|93635
+o49679401389417|Familia Cristiana Nueva Generacion|37.0750|-120.8476||404 Overland Ave|Los Banos|CA|93635|(350) 239-2327|http://www.fcng.org/
+o50402963343056|Greeley Hill Baptist Church|37.7380|-120.1290|baptist|10241 Holtzel Rd|Coulterville|CA|95311|(209) 878-3262|http://www.theghbc.org/
+o50826307545274|Iglesia Internacional Casa de Dios Modesto|37.6567|-120.9935||1233 Kansas Ave|Modesto|CA|95351|(650) 921-3117|https://iicddmodesto.com/|||es
+o51026119346624|This Ain't Your Mama's Church|37.3231|-120.4689||3312 G St|Merced|CA|95340|(209) 906-0000|http://thisaintyourmamaschurch.godaddysites.com/
+o51054591972097|Iglesia de Cristo Carros Rayados-Modesto|37.6079|-120.9956||1535 Eureka St|Modesto|CA|95358|(209) 605-2152|http://www.iglesiadecristocarrosrayados.org/|||es
+o51792090130565|Greater Glory Community Church|37.6449|-120.9987|nondenom|1320 L St|Modesto|CA|95354
+o53060158786254|Off The Cross Ministries|37.5536|-120.9098||5628 8th St|Keyes|CA|95328|(209) 250-0141|https://www.offthecrossministries.org/
+o55145540008402|One Church Modesto|37.6533|-120.9535||2361 Scenic Dr|Modesto|CA|95355|(209) 521-5440|http://www.onechurch.com/
+o57467399730573|New Jerusalem Missionary Baptist Church|37.6412|-120.9943|baptist|1328 H St|Modesto|CA|95354|(209) 568-2168
+o57493221578278|Mar Gewargis Parish|37.4861|-120.8579||612 West Ave S|Turlock|CA|95380|(209) 614-5466
+o58242721381580|Anchor Baptist Church|37.7066|-120.9998|baptist|4622 Glass Ct|Modesto|CA|95356|(209) 581-3996|http://www.nbcmodesto.org
+o58316030994113|The Barn Church|37.3747|-120.4643||1171 Old Lake Rd|Merced|CA|95340||http://www.barnchurchmerced.com/
+o59299752713035|El Renuevo|37.0644|-120.8471||501 F St|Los Banos|CA|93635
+o59834070786888|Calvary Lutheran Church|37.6524|-120.9673|lutheran|547 Rose Ave|Modesto|CA|95355|(209) 524-2192|https://clcmodesto.nm-secure.com/index.cfm
+o60447016637244|Harvest Fellowship Church|37.9721|-120.3267||19270 Hillsdale Dr|Sonora|CA|95370|(209) 743-9150|http://www.fireinthebush.com
+o60448343910647|Freedom Church|37.5286|-120.7940||3957 N Gratton Rd|Denair|CA|95316|(209) 631-3100
+o60627316218016|First Church Of Christ, Scientist Sonora|37.9863|-120.3838||69 N Washington St|Sonora|CA|95370|(209) 532-4141|https://www.christiansciencesonora.org
+o60631380127496|Cornerstone Church|37.7650|-120.8501||131 W F St|Oakdale|CA|95361|(209) 847-5692|http://www.oakdalecrc.org/
+o6084535421186|Escalon Christian Reformed Church|37.7960|-120.9858|reformed|2203 California St|Escalon|CA|95320|(209) 838-7223|http://www.escaloncrc.org/
+o63104121393813|1st Pentecostal Church of God|37.6084|-120.9621|pentecostal|1850 E Hatch Rd|Modesto|CA|95351|(209) 556-9723|http://grace-mm.org
+o63462570792912|Our Fathers House|37.0581|-120.8421||1005 I St|Los Banos|CA|93635|(209) 829-0496|http://www.ofh.church/
+o63758348087931|The Journey Church|37.9765|-120.3283||14425 Mono Way|Sonora|CA|95370|(209) 532-4681|http://www.welcometothejourney.org/
+o63965146311384|Merced Living Word|37.2968|-120.4716||290 E Main St|Merced|CA|95340|(209) 354-4498|https://www.bizapedia.com/ca/living-word-harvest-merced-inc.html
+o64797378746739|Calvary Baptist Church|37.3159|-120.4549|baptist|1365 E Alexander Ave|Merced|CA|95340|(209) 354-4188
+o64948712944784|Crossroads Church Lake Tulloch|37.9797|-120.6387||411 Main Street|Copperopolis|CA|95228|(209) 785-4463|http://www.crossroadslaketulloch.org
+o67883626010101|The River Worship Center|37.3041|-120.4903||939 W Main St|Merced|CA|95340|(209) 410-8130
+o68206894022268|Hughson United Methodist Church|37.6016|-120.8627|methodist|2007 6th St|Hughson|CA|95326|(209) 883-4952|http://www.hughsonumc.com/
+o68296800409351|Modesto Covenant Church|37.6786|-120.9822||913 Floyd Ave|Modesto|CA|95350|(209) 527-4110|http://www.mcclife.net/
+o68730793682824|Parkwood Seventh-Day Adventist Church|37.7007|-120.9906|adventist|301 Claratina Ave|Modesto|CA|95356|(209) 523-5221|https://parkwood.adventistfaith.org
+o7005710420022|Ceres Church of Christ|37.5899|-120.9468|churchofchrist|2610 Lawrence St|Ceres|CA|95307|(209) 537-8787|http://churches-of-christ.net/usa/ca_churches.html
+o72208566833932|Sunrise Christian Church|37.5217|-120.8376||1000 E Monte Vista Ave|Turlock|CA|95382|(209) 632-8862|http://www.sunrisechristianchurch.com
+o72431207419867|First Baptist Church|37.5981|-120.8619|baptist|2230 6th St|Hughson|CA|95326|(209) 883-4848|http://www.fbchughson.org
+o72888821296363|Oakdale Seventh-Day Adventist Church|37.7696|-120.8626|adventist|1290 Walnut St|Oakdale|CA|95361|(209) 847-4200|http://oakdaleca.adventistchurch.org/
+o73514986264758|Tuolumne United Methodist|37.9648|-120.2338|methodist|18851 Cedar St|Tuolumne|CA|95379|(209) 928-1376
+o73853762552348|El Buen Samaritano and Betania Church|37.7022|-120.9929||147 Auto Center Ct|Modesto|CA|95356|(209) 595-9005
+o7415511698207|Victory In Praise Modesto Church|37.6356|-120.9987||720 G St|Modesto|CA|95354|(209) 522-1888|https://youtu.be/G5BPDgPUkN4
+o74339954047336|Oakdale Rescue Mission|37.7640|-120.8495||131 W G St|Oakdale|CA|95361|(209) 322-3575|https://www.zeffy.com/en-US/donation-form/donate-to-change-lives-13976
+o74657955207777|New Hope Church Escalon|37.7957|-120.9911||1766 Jackson Ave|Escalon|CA|95320|(209) 838-3375
+o75327219719605|The House Iglesia Hispana|37.6679|-120.9762||1601 Coffee Rd|Modesto|CA|95355|||||es
+o75501186353057|La Familia de Dios|37.4902|-120.8513||316 S Laurel St|Turlock|CA|95380|(209) 620-0529|https://chat.whatsapp.com/CbHIuvPiGZ13gAcN9gw0sr|||es
+o76121637459142|Iglesia La Puerta Abierta|37.0613|-120.8616||1031 Iowa Ave|Los Banos|CA|93635|(650) 430-9269||||es
+o76841102875641|Church Of The Living God Merced Ca|37.2878|-120.4758||334 E Childs Ave|Merced|CA|95341|(209) 230-3427|https://www.punchbowl.com/vendors/ca-california/merced/1920645
+o7735852129487|Iglesia Fuego Pentecostal|37.3267|-120.4766|pentecostal|500 Buena Vista Dr|Merced|CA|95348|(209) 355-0955||||es
+o7913012605452|St. Mary Ancient Church of the East|37.6021|-120.8605||7401 Fox Rd|Hughson|CA|95326|(209) 883-2833|http://www.yellowpages.com/hughson-ca/mip/st-mary-holy-apostolic-catholic...
+o79173538879965|Heritage Christian Church|37.9771|-120.3259||19530 Hillsdale Dr|Sonora|CA|95370|(209) 532-8550
+o808758737284|The Gathering|37.9777|-120.3270||14439 Mono Way|Sonora|CA|95370|(209) 694-3419|http://www.thegatheringsonora.church/
+o82194016895794|The Pursuit of Truth Church|37.5016|-120.8374||900 Pioneer Ave|Turlock|CA|95380|(209) 605-9823|http://pursuitoftruth.church/
+o82540086169855|New Beginnings Christian Center|37.4296|-120.7758||9711 Stephens St|Delhi|CA|95315|(209) 634-1814
+o82622372914783|Remedy Youth|37.6770|-120.9212||2500 Claus Rd|Modesto|CA|95355|(209) 551-4463|http://www.thewellmodesto.org/
+o83338675694239|Groveland Evangelical Free Church|37.8507|-120.2248||19172 Ferretti Rd|Groveland|CA|95321|(209) 962-7131|http://www.grovelandefc.com
+o84161697798655|Sierra Baptist Church|37.7620|-120.8664|baptist|74 N Lee Ave|Oakdale|CA|95361|(209) 847-2464|http://www.thegoodnewschurch.org/
+o84306945969299|Saint Joseph Catholic Church|37.6742|-120.9508|catholic||Modesto|CA
+o84353565865615|Celebrate Recovery|37.7802|-120.8531||7712 Rodden Rd|Oakdale|CA|95361|(209) 247-7103|http://www.riveroakgrace.org
+o84831045396302|Groveland Christian Fellowship|37.8384|-120.2281||18829 Foote St|Groveland|CA|95321|(209) 614-3609|https://www.grovelandcf.com/
+o84878425109098|Copperopolis Congregational Church|37.9797|-120.6388|ucc||Copperopolis|CA
+o85026393978828|Lake Tulloch Bible Church|37.9379|-120.6032|nondenom|3566 Spangler Ln #3|Copperopolis|CA|95228|(209) 785-4302|http://www.ltbchurch.com
+o86387025932997|Turlock Christian Life Center|37.4292|-120.7781||9664 Hinton Ave|Delhi|CA|95315|(209) 668-8889|http://www.turlockclc.org/
+o86867002498116|New Beginnings Church|37.0594|-120.8634||821 W L St|Los Banos|CA|93635|(209) 826-2350|http://nbschurch.com/
+o86878375546529|Country Cowboy Church|37.9800|-120.3271||14535 Peaceful Valley Rd|Sonora|CA|95370|(209) 588-1056|http://www.countrycowboychurch.com/
+o91518974180684|North Modesto Church Of God|37.6720|-120.9982|pentecostal|1918 Sherwood Ave|Modesto|CA|95350|(209) 521-9148|http://www.nmchog.org
+o92398884428394|Calvary Chapel of Merced|37.3192|-120.4554|nondenom|1345 E Olive Ave|Merced|CA|95340|(209) 722-9948|http://calvarychapelmerced.org/
+o92771691978421|La Loma Grace Community Church|37.6398|-120.9736|nondenom|1315 La Loma Ave|Modesto|CA|95354|(209) 523-3738|http://www.lalomagrace.org/
+o93394829176955|Landmark Missionary Baptist Church|37.6402|-120.7727|baptist|12034 Pecan Ave|Waterford|CA|95386|(209) 874-2030
+o93978365680228|Love Faith Hope|37.3021|-120.4862|pentecostal|1666 N St|Merced|CA|95340|(209) 354-4594|http://bafcmerced.org/
+o96992622025911|Holy Ground Ministry|37.5007|-120.8528||305 W Canal Dr|Turlock|CA|95380|(209) 667-4826|https://giv.li/3j8kgo
+o98437379439383|Riverbank Assembly of God|37.7348|-120.9380|pentecostal|3126 Stanislaus St|Riverbank|CA|95367|(209) 869-2496|http://www.ag.org
+o99327372968375|Iglesia Cristiana Betesda|37.0022|-120.0745||17408 Rd 26|Madera|CA|93638|(559) 662-1580||||es
+r4174539|Atwater Baptist Church|37.3539|-120.6009|baptist|2124 First Street|Atwater|CA|95301|(209) 358-5427|http://www.atwaterbaptist.com/
+w1085755459|Annunciation Greek Orthodox Church|37.6734|-120.9891|orthodox|313 Tokay Avenue|Modesto|CA|95350|(209) 522-7694|https://www.goannunciation.org/
+w1146126815|Church of Christ|37.5008|-120.8723|churchofchrist|801 North Tully Road|Turlock|CA|95380|(209) 632-4593|http://www.turlockcoc.org/
+w1146673665|First United Methodist Church of Turlock|37.5050|-120.8300|methodist|1660 Arbor Way|Turlock|CA|95380|(209) 668-3000|http://fumcturlock.org/
+w1146675707|Saint Francis Episcopal Church|37.5012|-120.8374|episcopal|915 East Main Street|Turlock|CA|95380|(559) 825-7148|http://episcopalstfrancis.org|Su 10:00-12:00
+w1168885382|New Life Community Church|37.7336|-120.9546|nondenom|6443 Estelle Avenue|Riverbank|CA|95367|(209) 502-7059|https://www.newliferiverbank.org/|Su 09:30-10:30
 w1190666299|Hazels Christian Preschool & Childcare Center|37.6658|-120.9566|baptist|1528 Oakdale Road|Modesto|CA|95355|||Mo-Fr 06:00-18:00
-w1213386384|Saint John's Assyrian Presbyterian Church|37.4936|-120.8403|presbyterian|450 South Palm Street|Turlock|CA|95380||https://stjohnsapc.wordpress.com/
+w1213386384|Saint John's Assyrian Presbyterian Church|37.4936|-120.8403|presbyterian|450 South Palm Street|Turlock|CA|95380|(209) 632-4788|https://stjohnsapc.wordpress.com/
 w1213386438|Apostolic Assembly|37.4908|-120.8488|pentecostal|232 Lander Avenue|Turlock|CA|95380|(209) 226-1650
 w1275064520|Centro Biblico Apostolico|37.7303|-120.9492|pentecostal|6248 Jackson Avenue|Riverbank|CA|95367|||Su 12:00
-w1287499117|Galilee Missionary Baptist Church|37.0759|-120.1964|baptist||Chowchilla|CA
-w1292289212|Mar Addai Parish|37.5000|-120.8400|pentecostal|830 East Canal Drive|Turlock|CA|95380|(209) 250-0786
-w1293764931|Sacred Heart Catholic Church|37.4989|-120.8380|catholic|1200 Lyons Avenue|Turlock|CA|95380
+w1287499117|Galilee Missionary Baptist Church|37.0759|-120.1964|baptist|22491 Fairmead Blvd|Chowchilla|CA|93610|(559) 665-5402|https://galilee-missionary-baptist-church-ca.hub.biz/
+w1292289212|Mar Addai Parish|37.5000|-120.8400|pentecostal|830 East Canal Drive|Turlock|CA|95380|(209) 250-0786|http://acoecalifornia.org
+w1293764931|Sacred Heart Catholic Church|37.4989|-120.8380|catholic|1200 Lyons Avenue|Turlock|CA|95380|(209) 634-8432|http://shparish.net/contact-us
 w1293764932|Sacred Heart Parish|37.4984|-120.8366|catholic|1301 Cooper Avenue|Turlock|CA|95380|(209) 634-8578|https://shparish.net/
 w1311454813|Good Shepherd Lutheran Church|37.4987|-120.8396|lutheran|640 North Minaret Avenue|Turlock|CA|95380|(209) 667-7712|https://gslct.org/|Su 08:45,11:15
-w1312121399|Templo La Hermosa|37.2960|-120.4218|pentecostal|3610 E State Hwy 140|Merced|CA|95340||https://www.tlhmerced.com/|||es
-w1321770247|Church of Christ Turlock|37.4958|-120.8420|churchofchrist|500 Crane Avenue|Turlock|CA|95380
+w1312121399|Templo La Hermosa|37.2960|-120.4218|pentecostal|3610 E State Hwy 140|Merced|CA|95340|(209) 233-9365|https://www.tlhmerced.com/|||es
+w1321770247|Church of Christ Turlock|37.4958|-120.8420|churchofchrist|500 Crane Avenue|Turlock|CA|95380|(209) 840-1165|http://turlockcoc.com/
 w1341419512|Saint Anthony's Roman Catholic Church|37.6016|-120.8514|catholic|7820 Fox Road|Hughson|CA|95326|(209) 883-4310|https://stanthony.info/|Mo-Fr 07:00,08:00; Sa 05:00,06:30; Su 08:30,10:00,11:30,13:00,17:00
 w1354864363|Old German Baptist Brethren Church|37.6398|-120.8489|baptist|7901 Yosemite Boulevard|Empire|CA
-w1368037877|First Christian Church of Turlock|37.4973|-120.8409|nondenom|180 South Denair Avenue|Turlock|CA|95380|(209) 634-6635
-w1372826942|Crossroads Church|37.5052|-120.8249||1360 North Johnson Road|Turlock|CA|95380|(209) 667-1100
+w1368037877|First Christian Church of Turlock|37.4973|-120.8409|nondenom|180 South Denair Avenue|Turlock|CA|95380|(209) 634-6635|http://www.disciples.org/congregation/listing/first-christian-church-69/claim
+w1372826942|Crossroads Church|37.5052|-120.8249||1360 North Johnson Road|Turlock|CA|95380|(209) 667-1100|http://www.crossroadsturlock.com/
 w1388903875|Mitchell Community Church|37.4787|-120.9406|nondenom|1507 South Mitchell Road|Turlock|CA|95380|(209) 632-5335|https://www.mcchurchturlock.org/
 w1389441843|Assyrian Evangelical Church|37.4996|-120.8461||500 Monroe Avenue|Turlock|CA|95380|(209) 632-4546
 w1433894638|Full Gospel Assembly|37.4858|-120.8380|pentecostal|1010 South 1st Street|Turlock|CA|95380|||Su 09:30-10:30
 w1436625677|Turlock First Bpatist Church|37.4934|-120.8512|baptist|290 West Olive Avenue|Turlock|CA|95380|(209) 668-7221|http://www.firstturlock.com/|Su 10:30
-w1498798013|Mar Gewargis Assyrian Church of the East|37.5807|-120.9436|other|3900 Brickit Court|Ceres|CA|95307|(209) 252-5737
-w163348418|The Salvation Army Turlock Corps|37.4853|-120.8494|salvation|893 Lander Avenue|Turlock|CA|95380
-w281221369|New Life Christian Center|37.5131|-120.8820|||Turlock|CA
-w297137669|Harvest Christian Center|37.4915|-120.8480||130 3rd Street|Turlock|CA|95380||||w
-w297486652|HCC Harp Center|37.4919|-120.8473|||Turlock|CA
+w1498798013|Mar Gewargis Assyrian Church of the East|37.5807|-120.9436|other|3900 Brickit Court|Ceres|CA|95307|(209) 252-5737|https://margewargisparish.square.site/
+w163348418|The Salvation Army Turlock Corps|37.4853|-120.8494|salvation|893 Lander Avenue|Turlock|CA|95380|(209) 667-6091|http://www.salvationarmyturlock.org/
+w281221369|New Life Christian Center|37.5131|-120.8820||2918 W Tuolumne Rd|Turlock|CA|95380|(209) 667-5433|http://www.newlifecc.com/
+w297137669|Harvest Christian Center|37.4915|-120.8480||130 3rd Street|Turlock|CA|95380|(209) 667-5683|http://harvestonline.church/||w
+w297486652|HCC Harp Center|37.4919|-120.8473||133 3rd St|Turlock|CA|95380|(209) 669-3980
 w299939470|Summit Church|37.3268|-120.4775|nondenom|500 Buena Vista Drive|Merced|CA|95348||https://www.summitchurchmerced.org
-w306152238|United Methodist Pioneer Hall|37.3962|-120.6994|methodist|11705 West Olive Avenue|Livingston|CA|95334
+w306152238|United Methodist Pioneer Hall|37.3962|-120.6994|methodist|11705 West Olive Avenue|Livingston|CA|95334|(209) 394-2264|http://umclivingston.org/
 w306470885|Church Of God In Christ Mennonite|37.3920|-120.6494|pentecostal||Winton|CA
-w311695298|African Methodist Episcopal Zion|37.2929|-120.4915|methodist|742 N Street|Merced|CA|95341
-w311695330|Antioch Baptist Church|37.2895|-120.4887|baptist|404 West 6th Street|Merced|CA|95341
-w311695343|Apostolic Assembly Church|37.3830|-120.7151|pentecostal|816 Hammett Avenue|Livingston|CA|95334
+w311695298|African Methodist Episcopal Zion|37.2929|-120.4915|methodist|742 N Street|Merced|CA|95341|(209) 722-2832
+w311695330|Antioch Baptist Church|37.2895|-120.4887|baptist|404 West 6th Street|Merced|CA|95341|(209) 722-5120|http://antioch-church.org
+w311695343|Apostolic Assembly Church|37.3830|-120.7151|pentecostal|816 Hammett Avenue|Livingston|CA|95334|(209) 394-4955|http://businessfinder.nj.com/NJ-Livingston/Apostolic-Church
 w311695344|Apostolic Assembly Of Faith In Christ Jesus|37.0643|-120.8471|pentecostal|501 F Street|Los Banos|CA|93635
 w311695348|Ariel Dear Found Family Church|37.3426|-120.5981||282 Broadway Avenue|Atwater|CA|95301
 w311695357|Assemblies Of God Northern Calif|37.0594|-120.8636|pentecostal|821 West L Street|Los Banos|CA|93635
-w311695358|Assemblies Of God|37.3839|-120.7158|pentecostal|2220 D Street|Livingston|CA|95334
+w311695358|Assemblies Of God|37.3839|-120.7158|pentecostal|2220 D Street|Livingston|CA|95334|(209) 818-3889|https://app.ministryone.com/landing/oGOR
 w311695361|Atwater Assembly Of God|37.3501|-120.5939|pentecostal||Atwater|CA
-w311695365|Atwater Christian Life Center|37.3431|-120.5953||1200 Shaffer Road|Atwater|CA|95301
-w311695367|Atwater Community Bible Church|37.3734|-120.6129|nondenom|5890 North Winton Way|Winton|CA|95388
-w311695397|Atwater United Methodist Church|37.3599|-120.6031|methodist|1090 West Bellevue Road|Atwater|CA|95301
+w311695365|Atwater Christian Life Center|37.3431|-120.5953||1200 Shaffer Road|Atwater|CA|95301|(209) 358-1988|https://giv.li/6qv39f
+w311695367|Atwater Community Bible Church|37.3734|-120.6129|nondenom|5890 North Winton Way|Winton|CA|95388|(209) 358-8503|https://faithcommunitybible.org/
+w311695397|Atwater United Methodist Church|37.3599|-120.6031|methodist|1090 West Bellevue Road|Atwater|CA|95301|(209) 358-6172|http://atwatermethodists.org/
 w311695427|Berea Lutheran Church|37.4039|-120.8505|lutheran|20019 West Bloss Avenue|Hilmar|CA|95324
-w311695435|Bethany Church|37.3356|-120.5987||3291 North Giannini Road|Atwater|CA|95301
+w311695435|Bethany Church|37.3356|-120.5987|pentecostal|3291 North Giannini Road|Atwater|CA|95301|(209) 357-2557
 w311695436|Bethel Pentecostal Church-God|37.0619|-120.8505|pentecostal|415 I Street|Los Banos|CA|93635
 w311695437|Bethesda Apostolic Faith Church|37.3031|-120.4773|pentecostal||Merced|CA
-w311695442|Bible Baptist Church|37.3446|-120.5460|baptist|3842 North Santa Fe Drive|Atwater|CA|95301
-w311695443|Bible Christian Church|37.2313|-120.2514||3782 South Washington Street|Le Grand|CA|95333
+w311695442|Bible Baptist Church|37.3446|-120.5460|baptist|3842 North Santa Fe Drive|Atwater|CA|95301|(209) 383-3083
+w311695443|Bible Christian Church|37.2313|-120.2514||3782 South Washington Street|Le Grand|CA|95333|(209) 389-0350
 w311695480|Bread Of Life Christian Fellowship|37.3479|-120.6086||1251 Cedar Avenue|Atwater|CA|95301
-w311695493|Buhach Pentecost Inc|37.3296|-120.5785|pentecostal|2889 North Buhach Road|Atwater|CA|95301
+w311695493|Buhach Pentecost Inc|37.3296|-120.5785|pentecostal|2889 North Buhach Road|Atwater|CA|95301|(209) 358-9801
 w311695541|Calgary First Assembly Of God|37.3985|-120.8472|pentecostal|19840 West Dayton Avenue|Hilmar|CA|95324
 w311695555|Calvary Assembly Of God|37.2979|-120.4969|pentecostal||Merced|CA
-w311695557|Calvary Baptist Church|37.0612|-120.8572|baptist|302 West K Street|Los Banos|CA|93635
+w311695557|Calvary Baptist Church|37.0612|-120.8572|baptist|302 West K Street|Los Banos|CA|93635|(209) 826-3682|http://www.calvarybaptist.org
 w311695559|Calvary Temple Worship Center|37.3137|-120.5045|pentecostal|2740 North Highway 59|Merced|CA|95348|(209) 383-6686|https://calvarytemplemerced.com/
-w311695596|Central Presbyterian Church|37.3043|-120.4824|presbyterian|520 West 20th Street|Merced|CA|95340
-w311695632|Christian Church Of The Valley|37.2989|-120.4590||2212 Cherry Avenue|Merced|CA|95340
-w311695633|Christian Life Center|37.3177|-120.4629||650 East Olive Avenue|Merced|CA|95340
+w311695596|Central Presbyterian Church|37.3043|-120.4824|presbyterian|520 West 20th Street|Merced|CA|95340|(209) 723-0491|http://cpcmerced.org/
+w311695632|Christian Church Of The Valley|37.2989|-120.4590||2212 Cherry Avenue|Merced|CA|95340|(209) 722-5656|https://www.christianchurchofthevalley.com
+w311695633|Christian Life Center|37.3177|-120.4629||650 East Olive Avenue|Merced|CA|95340|(209) 383-2273|http://www.clcmerced.net/
 w311695634|Church Assembly Of God|37.3825|-120.7236|pentecostal|1329 F Street|Livingston|CA|95334
-w311695635|Church Of Christ|37.0595|-120.8609|churchofchrist|645 West L Street|Los Banos|CA|93635
+w311695635|Church Of Christ|37.0595|-120.8609|churchofchrist|645 West L Street|Los Banos|CA|93635|(209) 826-5291
 w311695636|Church Of Christ|37.2905|-120.4967|churchofchrist|855 West 4th Street|Merced|CA|95341
 w311695637|Church Of Christ|37.3498|-120.6140|churchofchrist|1280 Sierra Vista Street|Atwater|CA|95301
-w311695638|Church Of God In Christ, Mennonite|37.4536|-120.7020|mennonite|11329 North Ballico Avenue|Ballico|CA|95303||https://ballicomennonite.org/|Su 10:45,19:00
+w311695638|Church Of God In Christ, Mennonite|37.4536|-120.7020|mennonite|11329 North Ballico Avenue|Ballico|CA|95303|(209) 656-1444|https://ballicomennonite.org/|Su 10:45,19:00
 w311695639|Church Of God In Christ|37.0562|-120.8128|pentecostal|2533 East Pacheco Boulevard|Los Banos|CA|93635
 w311695640|Church Of God In Christ|37.0639|-120.8434|pentecostal||Los Banos|CA
 w311695642|Church Of The Living God|37.2961|-120.5013||717 T Street|Merced|CA|95341
-w311695643|Church Of The Nazarene|37.3441|-120.5951|nazarene|1374 Shaffer Road|Atwater|CA|95301
+w311695643|Church Of The Nazarene|37.3441|-120.5951|nazarene|1374 Shaffer Road|Atwater|CA|95301|(209) 358-8110|http://www.atwaternaz.com/
 w311695644|Bear Creek Community Church|37.3188|-120.4506|nazarene|1717 East Olive Avenue|Merced|CA|95340|(209) 723-3707|https://www.bearcreeknaz.org/
-w311695646|Church of Christ|37.3024|-120.4753|churchofchrist|61 West 20th Street|Merced|CA|95340
-w311695647|Church of Christ|37.3845|-120.7240|churchofchrist|639 2nd Street|Livingston|CA|95334
-w311695648|Church of Christ|37.2956|-120.4504|churchofchrist|2050 East Highway Yosemite Park Way|Merced|CA|95340
-w311695649|Church of Christ|37.3425|-120.5943|churchofchrist|181 East Broadway Avenue|Atwater|CA|95301
+w311695646|Church of Christ|37.3024|-120.4753|churchofchrist|61 West 20th Street|Merced|CA|95340|(209) 383-2095|http://www.church-of-christ.org
+w311695647|Church of Christ|37.3845|-120.7240|churchofchrist|639 2nd Street|Livingston|CA|95334|(559) 515-2591|http://twitter.com/lcocupdates
+w311695648|Church of Christ|37.2956|-120.4504|churchofchrist|2050 East Highway Yosemite Park Way|Merced|CA|95340|(209) 722-2852|http://www.mercedchurchofchrist.org/
+w311695649|Church of Christ|37.3425|-120.5943|churchofchrist|181 East Broadway Avenue|Atwater|CA|95301|(209) 358-3143|https://www.youtube.com/@AtwaterCoC
 w311695675|Community Of Christ|37.3162|-120.4548||1365 East Alexander Avenue|Merced|CA|95340
 w311695686|Cornerstone Worship Center Pentecostal Church|37.2982|-120.4928|pentecostal|1129 P Street|Merced|CA|95341
-w311695692|Cortez Presbyterian Church|37.4703|-120.7392|presbyterian|12516 North Cortez Avenue|Turlock|CA|95380
+w311695692|Cortez Presbyterian Church|37.4703|-120.7392|presbyterian|12516 North Cortez Avenue|Turlock|CA|95380|(209) 632-6093|http://www.pcusa.org
 w311695735|Day Spring Christian|37.0580|-120.8421||1005 I Street|Los Banos|CA|93635
-w311695746|Delhi Community Presbyterian|37.4335|-120.7755|presbyterian|15917 West El Capitan Way|Delhi|CA|95315
+w311695746|Delhi Community Presbyterian|37.4335|-120.7755|presbyterian|15917 West El Capitan Way|Delhi|CA|95315|(209) 427-2186
 w311695752|Delhi Missionary Baptist Church|37.4046|-120.7512|baptist|14525 West Campground Road|Delhi|CA|95315
-w311695816|El Nido Missionary Baptist Church|37.1419|-120.4925|baptist|10021 South Highway 59|El Nido|CA|95317
+w311695816|El Nido Missionary Baptist Church|37.1419|-120.4925|baptist|10021 South Highway 59|El Nido|CA|95317|(209) 722-5887|http://www.elnidombc.org
 w311695831|Emmanuel Baptist Church|37.2942|-120.4997|baptist|1147 West 6th Street|Merced|CA|95341
 w311695832|Emmanuel Baptist Church|37.3784|-120.7239|baptist|1310 Main Street|Livingston|CA|95334
-w311695843|Evangelical Free Church Of Merced|37.3112|-120.4690||2876 G Street|Merced|CA|95340
-w311695846|Evergreen Christian Center|37.3737|-120.6147||5935 North Winton Way|Winton|CA|95388
-w311695853|Faith Mission Ministries Inc|37.3050|-120.4889|baptist|909 West 18th Street|Merced|CA|95340
+w311695843|Evangelical Free Church Of Merced|37.3112|-120.4690||2876 G Street|Merced|CA|95340|(209) 384-7028|https://linktr.ee/creeksidemerced
+w311695846|Evergreen Christian Center|37.3737|-120.6147||5935 North Winton Way|Winton|CA|95388|(209) 357-3000|http://www.evergreenchristiancenter.org
+w311695853|Faith Mission Ministries Inc|37.3050|-120.4889|baptist|909 West 18th Street|Merced|CA|95340|(209) 580-4185|http://faithmissionministries.com
 w311695896|First Assembly Of God|37.2947|-120.4593|baptist|1350 East Yosemite PKWY|Merced|CA|95341
-w311695897|First Assembly of God Church|37.2949|-120.4597|pentecostal|1320 East Yosemite PKWY|Merced|CA|95341
-w311695899|First Baptist Church|37.0642|-120.8414|baptist||Los Banos|CA
-w311695901|First Baptist Church|37.4266|-120.7749|baptist|9498 North Hillside Drive|Delhi|CA|95315
-w311695902|First Baptist Church|37.3523|-120.6085|baptist|1683 Fifth Street|Atwater|CA|95301
-w311695905|First Church Of Christ Scientist|37.2980|-120.4593||2150 Cherry Avenue|Merced|CA|95340
-w311695906|First Church Of The Nazarene|37.0771|-120.8361|nazarene|1238 Santa Barbara Avenue|Los Banos|CA|93635
-w311695907|First Church of God|37.3636|-120.6161|pentecostal|2100 Fruitland Avenue|Atwater|CA|95301
+w311695897|First Assembly of God Church|37.2949|-120.4597|pentecostal|1320 East Yosemite PKWY|Merced|CA|95341|(209) 383-6130|http://www.mercedfirstassembly.com
+w311695899|First Baptist Church|37.0642|-120.8414|baptist|809 D St|Los Banos|CA|93635|(209) 826-3780|http://www.firstbaptistchurchoflosbanos.com
+w311695901|First Baptist Church|37.4266|-120.7749|baptist|9498 North Hillside Drive|Delhi|CA|95315|(209) 632-0571|https://www.sbc.net/
+w311695902|First Baptist Church|37.3523|-120.6085|baptist|1683 Fifth Street|Atwater|CA|95301|(209) 358-3545|https://www.fbcatwater.com/
+w311695905|First Church Of Christ Scientist|37.2980|-120.4593|churchofchrist|2150 Cherry Avenue|Merced|CA|95340|(209) 355-3659
+w311695906|First Church Of The Nazarene|37.0771|-120.8361|nazarene|1238 Santa Barbara Avenue|Los Banos|CA|93635|(209) 826-5317|https://www.msnaz.org/
+w311695907|First Church of God|37.3636|-120.6161|pentecostal|2100 Fruitland Avenue|Atwater|CA|95301|(209) 358-5632|http://www.afcog.org
 w311695908|First Church of God|37.3163|-120.4508|pentecostal|3022 Parsons Avenue|Merced|CA|95340
-w311695934|First Southern Baptist Church of Winton|37.3935|-120.6182|baptist|7264 West Myrtle Avenue|Winton|CA|95388
+w311695934|First Southern Baptist Church of Winton|37.3935|-120.6182|baptist|7264 West Myrtle Avenue|Winton|CA|95388|(209) 358-6975|https://www.wintonchurch.org/
 w311695961|Foursquare Gospel|37.2968|-120.4716|pentecostal|290 East Main Street|Merced|CA|95340
 w311695972|Friendship Baptist Church|37.2893|-120.5016|baptist|1108 West 2nd Street|Merced|CA|95341
-w311695973|Friendship Missionary Baptist|37.2949|-120.4994|baptist|668 S Street|Merced|CA|95341
+w311695973|Friendship Missionary Baptist|37.2949|-120.4994|baptist|668 S Street|Merced|CA|95341|(209) 722-5801
 w311695990|Gateway Community Church|37.3304|-120.4655|nondenom|353 East Donna Drive|Merced|CA|95340|(209) 723-4283
-w311695991|Gateway Community Reformed|37.3302|-120.4662|||Merced|CA||(209) 723-4283|||w
-w311696000|God In Christ Mennonite|37.3745|-120.7319|mennonite|13483 West Peach Avenue|Livingston|CA|95334
-w311696001|God In Christ Mennonite|37.3908|-120.6093|mennonite|7099 North California Street|Winton|CA|95388
+w311695991|Gateway Community Reformed|37.3302|-120.4662||353 E Donna Dr|Merced|CA|95340|(209) 723-4283|http://www.gatewaymerced.org/||w
+w311696000|God In Christ Mennonite|37.3745|-120.7319|mennonite|13483 West Peach Avenue|Livingston|CA|95334|(209) 394-8294|https://livmen.net
+w311696001|God In Christ Mennonite|37.3908|-120.6093|mennonite|7099 North California Street|Winton|CA|95388|(209) 358-6604|http://www.wintonmennonite.org
 w311696003|Good Tidings Church|37.4297|-120.7763||9915 North Stephens Street|Delhi|CA|95315
 w311696006|Grace Fellowship Foursquare Church|37.2973|-120.4729|pentecostal|140 East Main Street|Merced|CA|95340
 w311696013|Greater New Hope Baptist Church|37.2761|-120.4757|baptist|839 Mather Road|Merced|CA|95341
-w311696057|Harvest Two Outreach|37.2968|-120.4740||161 East 16th Street|Merced|CA|95340
+w311696057|Harvest Two Outreach|37.2968|-120.4740||161 East 16th Street|Merced|CA|95340|(209) 384-0770|http://h2omin.org/
 w311696079|Hilmar Christian Tabernacle|37.4038|-120.8541||20215 West Bloss Avenue|Hilmar|CA|95324
 w311696083|Gym & Offices|37.4119|-120.8512||20056 West American Avenue|Hilmar|CA|95324
-w311696088|Hilmar First Southern Baptist|37.4090|-120.8510|baptist|20060 West Second Street|Hilmar|CA|95324
-w311696101|Holy Cross Lutheran Church|37.3602|-120.6085|lutheran|1495 Underwood Avenue|Atwater|CA|95301
-w311696102|Holy Ground Ministry|37.3947|-120.7905||16700 West Oak Street|Delhi|CA|95315
-w311696103|Holy Rosary Catholic Church|37.4107|-120.8556|catholic|8427 North Cypress Street|Hilmar|CA|95324
+w311696088|Hilmar First Southern Baptist|37.4090|-120.8510|baptist|20060 West Second Street|Hilmar|CA|95324|(209) 667-0306|http://www.hilmarfirstbaptist.com/
+w311696101|Holy Cross Lutheran Church|37.3602|-120.6085|lutheran|1495 Underwood Avenue|Atwater|CA|95301|(209) 358-3471|http://holycrossatwater.wordpress.com/
+w311696102|Holy Ground Ministry|37.3947|-120.7905||16700 West Oak Street|Delhi|CA|95315|(209) 668-4659
+w311696103|Holy Rosary Catholic Church|37.4107|-120.8556|catholic|8427 North Cypress Street|Hilmar|CA|95324|(209) 667-8961|http://www.hilmarholyrosary.org
 w311698322|First Christian Church|37.3191|-120.4552|disciples|1345 East Olive Avenue|Merced|CA|95340
 w311698878|Church of the King|37.3862|-120.7230||1471 B Street|Livingston|CA|95334
 w311710157|Sanctuary|37.4118|-120.8505||8515 North Lander Avenue|Hilmar|CA|95324
@@ -206,74 +571,74 @@ w311711151|Landmark Missionary Baptist Church|37.2918|-120.4590|baptist|1407 Mer
 w311711163|Latin-American Council Of Christian|37.0671|-120.8392||1000 East B Street|Los Banos|CA|93635
 w311711182|Le Grand Methodist Church|37.2306|-120.2515|methodist|3801 South Washington Street|Le Grand|CA|95333
 w311711194|Liberty Baptist Church|37.2555|-120.9991|baptist|444 5th Street|Gustine|CA|95322
-w311711203|Lighthouse Baptist Church|37.0587|-120.8537|baptist||Los Banos|CA
+w311711203|Lighthouse Baptist Church|37.0587|-120.8537|baptist||Los Banos|CA||(209) 675-6622|http://www.losbanoslighthouse.org/
 w311711282|Macias Raymond & Ilene|37.0476|-120.6268||16461 South Colony Street|Dos Palos|CA|93620
-w311711336|Merced Bethel Seventh Day Adventist Church|37.2966|-120.5004|adventist|810 T Street|Merced|CA|95341||https://mercedbethelca.adventistchurch.org/
+w311711336|Merced Bethel Seventh Day Adventist Church|37.2966|-120.5004|adventist|810 T Street|Merced|CA|95341|(209) 383-5779|https://mercedbethelca.adventistchurch.org/
 w311711413|Message Of Peace Christian Center|37.4197|-120.9318||9029 North Prairie Flower Road|Turlock|CA|95324
 w311711437|Missionary Baptist Church of Merced|37.2908|-120.4411|baptist|1244 North Weaver Avenue|Merced|CA|95341
 w311711454|Mount Olive Baptist Church|37.3498|-120.6158|baptist|1311 Maple Street|Atwater|CA|95301
-w311711458|Mt Olive Baptist Church|37.3447|-120.6024|baptist|559 Broadway Avenue|Atwater|CA|95301
+w311711458|Mt Olive Baptist Church|37.3447|-120.6024|baptist|559 Broadway Avenue|Atwater|CA|95301|(209) 358-3031|http://www.mtoliveatwater.org/
 w311711459|Mt Pisgah Zion Church|37.2917|-120.4886||740 Canal Street|Merced|CA|95341
 w311711460|Mt Zion Baptist Church|37.2687|-120.4780|baptist||Merced|CA
 w311711475|New Faith Tabernacle Church of God in Christ|37.2932|-120.4793|pentecostal||Merced|CA
-w311711476|New Faith Tabernacle|37.2906|-120.4775||208 East 10th Street|Merced|CA|95341
+w311711476|New Faith Tabernacle|37.2906|-120.4775||208 East 10th Street|Merced|CA|95341|(209) 723-4178|http://nftccmerced.com/
 w311711478|New Life Assembly|37.3023|-120.5042||1167 W Drive|Merced|CA|95341
-w311711480|New Life Community Church|37.3489|-120.6105|nondenom|1299 Fifth Street|Atwater|CA|95301
-w311711519|Olive East Seventh Day Adventist Church|37.3180|-120.4439|adventist|2222 East Olive Avenue|Merced|CA|95340
-w311711524|Our Lady of Lourdes|37.2956|-120.3192|catholic|9305 East Amistad Street|Le Grand|CA|95365
-w311711525|Our Lady of Mercy Roman Catholic Church|37.3056|-120.4806|catholic|459 West 21St Street|Merced|CA|95340
+w311711480|New Life Community Church|37.3489|-120.6105|nondenom|1299 Fifth Street|Atwater|CA|95301|(209) 358-8885
+w311711519|Olive East Seventh Day Adventist Church|37.3180|-120.4439|adventist|2222 East Olive Avenue|Merced|CA|95340|(209) 383-4449|https://www.mercedsda.org/
+w311711524|Our Lady of Lourdes|37.2956|-120.3192|catholic|9305 East Amistad Street|Le Grand|CA|95365|(209) 382-0459|http://dioceseoflaredo.org/
+w311711525|Our Lady of Mercy Roman Catholic Church|37.3056|-120.4806|catholic|459 West 21St Street|Merced|CA|95340|(209) 383-3924|http://www.olmstpatrick.org
 w311711527|Our Redeemer Lutheran Church|37.3836|-120.7219|lutheran|1505 E Street|Livingston|CA|95334
-w311711579|Pentecostal Church Of God|37.2921|-120.3132|pentecostal|9684 East Stanford Avenue|Le Grand|CA|95365
+w311711579|Pentecostal Church Of God|37.2921|-120.3132|pentecostal|9684 East Stanford Avenue|Le Grand|CA|95365|(209) 875-3686
 w311711581|Pentecostal Church of God|37.3915|-120.6136|pentecostal|7133 North Winton Way|Winton|CA|95388
-w311711599|Planada Community Church|37.2921|-120.3215|nondenom|9182 East Stanford Avenue|Le Grand|CA|95365
+w311711599|Planada Community Church|37.2921|-120.3215|nondenom|9182 East Stanford Avenue|Le Grand|CA|95365|(209) 382-0331
 w311711624|Providence Christian School|37.3332|-120.4433||2300 East Yosemite Avenue|Merced|CA|95340
-w311711689|Roman Catholic Bishop Of Fresno|37.3314|-120.5768|catholic||Atwater|CA
-w311711691|Roman Catholic Bishop Of Fresno|37.0547|-120.8548|catholic|1545 Center Avenue|Los Banos|CA|93635
+w311711689|Roman Catholic Bishop Of Fresno|37.3314|-120.5768|catholic|3003 N Buhach Rd|Atwater|CA|95301
+w311711691|Roman Catholic Bishop Of Fresno|37.0547|-120.8548|catholic|1545 Center Avenue|Los Banos|CA|93635|(209) 826-4246|https://stjosephlosbanos.com/
 w311711692|Roman Catholic Bishop Of Fresno|37.4270|-120.7789|catholic||Delhi|CA
-w311711703|Sacred Heart Roman Catholic Church|37.2973|-120.4872|catholic|560 West 13th Street|Merced|CA|95341
-w311711706|Saint Albans Episcopal Church|37.0593|-120.8590|episcopal|401 West L Street|Los Banos|CA|93635
-w311711707|Saint Anthonys Roman Catholic Church|37.3558|-120.6145|catholic||Atwater|CA
+w311711703|Sacred Heart Roman Catholic Church|37.2973|-120.4872|catholic|560 West 13th Street|Merced|CA|95341|(209) 383-6604|http://Sacredheartmerced.org/
+w311711706|Saint Albans Episcopal Church|37.0593|-120.8590|episcopal|401 West L Street|Los Banos|CA|93635|(209) 826-2812
+w311711707|Saint Anthonys Roman Catholic Church|37.3558|-120.6145|catholic|1799 N Winton Way|Atwater|CA|95301|(209) 358-5743|https://www.stanthonyatwater.org
 w311711708|Saint Lukes Episcopal Church|37.3317|-120.4735|episcopal||Merced|CA|||||w
-w311711709|Saint Matthew Baptist Church|37.2961|-120.4905|baptist||Merced|CA
+w311711709|Saint Matthew Baptist Church|37.2961|-120.4905|baptist|1057 N St|Merced|CA|95341|(209) 722-2581|http://www.go2smbc.org/
 w311711715|Salvation Army Laotian Ministries|37.3012|-120.5008|salvation|1440 West 12th Street|Merced|CA|95341
-w311711744|Second Baptist Church|37.2921|-120.4982|baptist|501 Q Street|Merced|CA|95341
-w311711748|Seventh Day Adventist|37.3839|-120.7218|adventist|703 4th Street|Livingston|CA|95334
-w311711749|Seventh Day Adventist|37.0751|-120.8477|adventist|404 Overland Avenue|Los Banos|CA|93635
-w311711756|Shepherd Of The Valley|37.3326|-120.4541||1455 East Yosemite Avenue|Merced|CA|95340
+w311711744|Second Baptist Church|37.2921|-120.4982|baptist|501 Q Street|Merced|CA|95341|(209) 723-4701|https://www.chamberofcommerce.com/.../32486969-second-baptist-church
+w311711748|Seventh Day Adventist|37.3839|-120.7218|adventist|703 4th Street|Livingston|CA|95334|(209) 470-8887|http://livingstonhispanic22.adventistchurchconnect.org/
+w311711749|Seventh Day Adventist|37.0751|-120.8477|adventist|404 Overland Avenue|Los Banos|CA|93635|(209) 826-0552|http://www.adventist.org
+w311711756|Shepherd Of The Valley|37.3326|-120.4541|lutheran|1455 East Yosemite Avenue|Merced|CA|95340|(209) 383-0632|http://www.thesovlutheran.net/
 w311711824|St John's Evangelical|37.0557|-120.8572||250 West Adams Avenue|Los Banos|CA|93635
 w311711825|St Josephs Ccd Center|37.0598|-120.8598||1136 Idaho Avenue|Los Banos|CA|93635
 w311711826|St Mary Magdalene Orthodox Church|37.3747|-120.4637|orthodox||Merced|CA
 w311711827|Saint Mary Magdalene Orthodox Church|37.3477|-120.5964|orthodox|1635 Shaffer Road|Atwater|CA|95301|(209) 617-9389|https://www.stmarymagdalenechurch.org/|Su 10:00
 w311711828|St Paul Lutheran Church|37.3122|-120.4437|lutheran|2916 North McKee Road|Merced|CA|95340
-w311711831|St. Patrick's Parish|37.3328|-120.4635|catholic|671 East Yosemite Avenue|Merced|CA|95340
+w311711831|St. Patrick's Parish|37.3328|-120.4635|catholic|671 East Yosemite Avenue|Merced|CA|95340|(209) 383-3924|http://www.olmstpatrick.org
 w311711921|Stevinson Pentecost|37.3306|-120.8505|pentecostal|2962 North Highway 165|Stevinson|CA|95374
-w311711922|Stevinson Union Chapel|37.3274|-120.8530||20222 West Third Avenue|Stevinson|CA|95374
-w311711982|Templo La Hermosa|37.2962|-120.4156||543 North Kibby Road|Merced|CA|95340|||||es
+w311711922|Stevinson Union Chapel|37.3274|-120.8530||20222 West Third Avenue|Stevinson|CA|95374|(209) 634-8038
+w311711982|Templo La Hermosa|37.2962|-120.4156||543 North Kibby Road|Merced|CA|95340|(209) 600-4045|http://www.tlhmerced.com|||es
 w311712007|Times Of Refreshing|37.2902|-120.4922||517 M Street|Merced|CA|95341
 w311712030|Trinity Baptist Church|37.3251|-120.5285|baptist|2525 North Beachwood Drive|Merced|CA|95348
 w311712032|Triumph & Kingdom Of God|37.3609|-120.5864||985 East Bellevue Road|Atwater|CA|95301
-w311712052|United Methodist Church of Merced|37.2959|-120.4638|methodist|899 East Yosemite PKWY|Merced|CA|95340
-w311712053|United Methodist Church|37.0615|-120.8616|methodist|1031 Iowa Avenue|Los Banos|CA|93635
-w311712058|Unity Church of Merced|37.3097|-120.4752|||Merced|CA
+w311712052|United Methodist Church of Merced|37.2959|-120.4638|methodist|899 East Yosemite PKWY|Merced|CA|95340|(209) 722-5777|http://www.umcmerced.org/
+w311712053|United Methodist Church|37.0615|-120.8616|methodist|1031 Iowa Avenue|Los Banos|CA|93635|(209) 826-4181|http://umclb.net/
+w311712058|Unity Church of Merced|37.3097|-120.4752||305 W 26th St|Merced|CA|95340|(209) 723-3427|https://www.youtube.com/@unitymerced7144
 w311712074|Valley Baptist Church|37.3231|-120.4687|baptist||Merced|CA
-w311712091|Victory Baptist Church|37.3516|-120.6084|baptist|1399 Grove Avenue|Atwater|CA|95301
-w311712161|Westside Community Church|37.0606|-120.8349|nondenom|614 South Mercey Springs Road|Los Banos|CA|93635
+w311712091|Victory Baptist Church|37.3516|-120.6084|baptist|1399 Grove Avenue|Atwater|CA|95301|(209) 358-4989|http://vbcatwater.com/
+w311712161|Westside Community Church|37.0606|-120.8349|nondenom|614 South Mercey Springs Road|Los Banos|CA|93635|(209) 826-5314|http://www.wcclb.org/
 w311712192|Word Of Life Apostolic|37.0614|-120.8467|pentecostal||Los Banos|CA
-w311712196|Yosemite Church|37.3325|-120.4432|||Merced|CA
+w311712196|Yosemite Church|37.3325|-120.4432||2230 E Yosemite Ave|Merced|CA|95340|(209) 383-5038|https://yc.church/
 w311722641|Saint Judes Roman Catholic Church|37.3886|-120.7190|catholic||Livingston|CA
-w311722944|St Jude Thaddeus Catholic Church|37.3890|-120.7187|catholic||Livingston|CA
-w393170640|Cornerstone Covenant|37.5305|-120.8633||4105 Crowell Road|Turlock|CA|95382|||Su 10:00
-w456519543|One Church Turlock|37.5096|-120.8461|pentecostal|200 North Avenue|Turlock|CA|95382
-w461490759|Denair Friends Church|37.5299|-120.7944|quaker||Denair|CA
-w461517448|Connecting Point Church of the Nazarene|37.5212|-120.8116|nazarene|3200 East Monte Vista Avenue|Denair|CA||||We 18:30; Su 10:00
-w477835113|All Saints Catholic Church|37.5301|-120.8569|catholic||Turlock|CA
-w480258766|Our Lady of the Assumption Catholic Church|37.4680|-120.8666|catholic|2602 South Walnut Road|Turlock|CA|95380
+w311722944|St Jude Thaddeus Catholic Church|37.3890|-120.7187|catholic|330 Franci St|Livingston|CA|95334|(209) 394-7512|http://www.dioceseoffresno.org
+w393170640|Cornerstone Covenant|37.5305|-120.8633||4105 Crowell Road|Turlock|CA|95382|(209) 667-6768|http://www.cornerstonecov.org/|Su 10:00
+w456519543|One Church Turlock|37.5096|-120.8461|pentecostal|200 North Avenue|Turlock|CA|95382|(209) 667-1749|http://www.onechurch.com/
+w461490759|Denair Friends Church|37.5299|-120.7944|quaker|4033 N Gratton Rd|Denair|CA|95316|(209) 632-2000|http://www.denairfriendschurch.org/
+w461517448|Connecting Point Church of the Nazarene|37.5212|-120.8116|nazarene|3200 East Monte Vista Avenue|Denair|CA|95316|(209) 668-4080|http://www.cpnaz.com/|We 18:30; Su 10:00
+w477835113|All Saints Catholic Church|37.5301|-120.8569|catholic|4040 McKenna Dr|Turlock|CA|95382|(209) 669-0473|https://linktr.ee/allsaintsuniversityparish
+w480258766|Our Lady of the Assumption Catholic Church|37.4680|-120.8666|catholic|2602 South Walnut Road|Turlock|CA|95380|(209) 634-2222|http://www.olassumption.net/
 w575174953|Church Of Nazareth|37.5954|-120.9221|||Ceres|CA
 w582641175|Morgan Chapel|37.9263|-120.3146|||Sonora|CA
 w582668539|St. Susanna Orthodox Church|37.9946|-120.4097|orthodox|10825 Robinwood Lane|Sonora|CA|95370|(209) 280-8376|https://www.stsusanna.com/|Su 08:40
 w585187059|Chi Alpha|37.5215|-120.8578||780 West Monte Vista Avenue|Turlock|CA|95382||http://stanxa.com/
-w632308005|Hope Church of Turlock|37.4901|-120.8512||316 South Laurel Street|Turlock|CA|95380||https://www.hopechurchturlock.org/
+w632308005|Hope Church of Turlock|37.4901|-120.8512||316 South Laurel Street|Turlock|CA|95380|(209) 667-1191|https://www.hopechurchturlock.org/
 w685589105|Trinity Full Gospel|37.4862|-120.8388|pentecostal|115 I Street|Turlock|CA|95380|||Su 09:45
-w798946616|Calvary Baptist Church|37.5209|-120.8406|baptist|700 East Monte Vista Avenue|Turlock|CA|95382
-w798947677|Harvest Christian Center|37.5209|-120.8371|pentecostal|1000 East Monte Vista Avenue|Turlock|CA|95382
+w798946616|Calvary Baptist Church|37.5209|-120.8406|baptist|700 East Monte Vista Avenue|Turlock|CA|95382|(209) 632-2391|https://www.cbcturlock.org/
+w798947677|Harvest Christian Center|37.5209|-120.8371|pentecostal|1000 East Monte Vista Avenue|Turlock|CA|95382|(209) 667-5683|http://www.harvestturlock.org
 w883972799|Korean United Church of Modesto|37.7015|-120.9933||130 Auto Center Court|Modesto|CA|||https://kuc-modesto.org||w|ko

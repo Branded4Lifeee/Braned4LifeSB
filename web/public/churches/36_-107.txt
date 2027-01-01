@@ -1,9 +1,9 @@
 n11771713789|The Rock|36.0046|-106.0637||919 Riverside Drive|Espanola|NM|87532
 n12200486451|Capilla de Nuestra Señora de Guadalupe|36.1183|-106.0398||County Road 41|Los Luceros|NM
 n12200486481|La Villita Church|36.1042|-106.0487|||Ohkay Owingeh Pueblo|NM
-n13111754280|St. Jerome's Episcopal Church|36.9108|-106.5789|episcopal||Chama|NM
+n13111754280|St. Jerome's Episcopal Church|36.9108|-106.5789|episcopal|331 State Highway 29|Chama|NM|87520|(575) 756-4503
 n13112581448|El Duende Church|36.0739|-106.1228|catholic|19578 US 84|Hernandez|NM|87537
-n13112581449|New Life Church|36.0548|-106.1164|||Hernandez|NM|87537
+n13112581449|New Life Church|36.0548|-106.1164|pentecostal|19437 US Highway 84/285|Hernandez|NM|87537|(505) 927-8425|https://www.newlifebilingual.org/
 n13112581532|La Capilla de San Antonio Church|36.0429|-106.1028|catholic|461 El Camino de Abajo Road|San Jose|NM|87566
 n13791668951|San Joaquin Church - Los Ojos|36.7263|-106.5340||14 County Road 329|Ensenada|NM|87551
 n13791669006|Church of St. Michael|36.7008|-106.6035||319 NM 531|La Puente|NM|87551
@@ -18,16 +18,29 @@ n357590948|Alcalde United Methodist Church|36.0907|-106.0531|methodist|24 County
 n357592721|Capilla de San Miguel|36.1870|-106.4398|||Abiquiu|NM
 n357595088|Immaculate Conception Church|36.1008|-106.1481|catholic|61 County Road 135|Chili|NM|87537
 n357598693|San Antonio Church|36.6000|-106.4728|||Tierra Amarilla|NM
-n357598696|San Antonio Catholic Church|36.1776|-106.1852|catholic|310 County Road 142|Medanales|NM|87548
+n357598696|San Antonio Catholic Church|36.1776|-106.1852|catholic|310 County Road 142|Medanales|NM|87548|(505) 685-4462
 n357598860|Santa Teresa Church|36.1532|-106.6797|||Los Alamos|NM
 n357598889|Santo Niño Church|36.2214|-106.7850||26 Co Road 422|Gallina|NM|87017
 n357603610|Christ of the Desert Monastery|36.3780|-106.6808||1305 Forest Road 151|Abiquiu|NM|87510|(575) 613-4233|https://christdesert.org/
-n357606375|Valley Gospel Fellowship Church|36.9034|-106.5806|||Chama|NM
+n357606375|Valley Gospel Fellowship Church|36.9034|-106.5806||493 Terrace Ave|Chama|NM|87520
 n357606736|Santo Niño Catholic Church|36.7009|-106.5518|catholic|23 Rio Arriba County Road 15|Tierra Amarilla|NM|87575|(575) 588-7473|https://www.elvallecatolico.org/
 n357607129|Presbyterian|36.0223|-106.9583|presbyterian||Cuba|NM
-n357607233|First Baptist Church|36.9033|-106.5806|baptist||Chama|NM
+n357607233|First Baptist Church|36.9033|-106.5806|baptist|499 Maple Ave|Chama|NM|87520|(575) 756-2513|http://www.fbchama.org
 n357607415|Chama Church of Christ|36.9045|-106.5789|churchofchrist|Terrace Avenue|Chama|NM
 n357614560|Chapel of Santa Cruz de Ojo Caliente Historic Site|36.3028|-106.0477||14 Los Banos Drive|Ojo Caliente|NM|87549
+o117889956309069|New Hope Family Worship Center|36.0140|-106.0454||1430 Latia Rd|Espanola|NM|87532|(505) 753-9962|http://www.newhopeespanola.com/
+o181468348233819|First Indian Baptist Church|36.0073|-106.0468|baptist|1442 E Fairview Ln|Espanola|NM|87532|(505) 747-2726
+o205988225955722|Victory Outreach Church of the Espanola Valley|36.0010|-106.0864||810 B N Paseo De Onate|Espanola|NM|87532|(505) 747-8713|http://voev.org/
+o243668906971955|Chama Valley Worship Center|36.8994|-106.5836||899 Pine Ave|Chama|NM|87520|(575) 756-1923|http://www.chamavalley.com
+o245783817123029|Good News Baptist Church|36.9351|-106.9661|baptist|13735 US-64|Dulce|NM|87528|(575) 759-1390|https://www.youtube.com/channel/UCPsE94pmHDtQgsSu4gSCa8A
+o33569487366642|Fellowship Christain Faith|36.2292|-106.8176||1969 State Highway 96|Gallina|NM|87017|(575) 638-1088
+o39338954943728|Jicarilla Apache Reformed Church|36.9358|-106.9964|reformed|45 Sandhill Dr|Dulce|NM|87528|(575) 759-3354
+o45806960655783|Victory Faith Church|36.0090|-106.0843||823 Angel Duran Dr|Espanola|NM|87532|(505) 753-5873|https://www.victoryfaithespanola.com/
+o73321111613770|Espanola Valley Church of Christ|36.0103|-106.0648|churchofchrist|1311 N Riverside Dr|Espanola|NM|87532|(505) 753-7474|http://www.church-of-christ.org/
+o77923900580928|Chama Community Church|36.9045|-106.5788|nondenom|347 Terrace Ave|Chama|NM|87520|(575) 756-2515|http://chama.com
+o8550637231596|El Buen Pastor|36.0189|-106.0618||609 Calle Rivera|Espanola|NM|87532|(505) 747-0094|http://ebpassembly.com/
+o85888377766497|Word of Life Fellowship|36.0045|-106.0885||907 Cll Jose De La Cruz|Espanola|NM|87532|(505) 747-9374
+o90875597272532|Come As You Are Christian Fellowship|36.0333|-106.9657||6519 US-550|Cuba|NM|87013|(505) 709-0101
 w1031053273|Saint Anthony Catholic Church|36.9414|-106.9942|catholic|3760 Sandhill Drive|Dulce|NM|87528|(575) 759-1307
 w1031531242|Saint Francis of Assisi Catholic Church|36.9307|-106.9324|catholic|21 County Road 356|Dulce|NM|87528|(575) 759-1307
 w1281368802|Santo Nino de Atocha|36.5393|-106.4863|catholic|5 County Road 310|Canjilon|NM|87518
@@ -37,14 +50,14 @@ w321225605|Immaculate Conception Catholic Church|36.0210|-106.9583|catholic|6440
 w321225626|Cuba Presbyterian Church|36.0244|-106.9605|presbyterian|22 Church Road|Cuba|NM|87013
 w321225695|New Life|36.0229|-106.9578|||Cuba|NM
 w321687166|Potter House Cuba Christian Center|36.0160|-106.9633||6371 Main Street|Cuba|NM|87013
-w321687177|First Baptist|36.0151|-106.9646|baptist||Cuba|NM
+w321687177|First Baptist|36.0151|-106.9646|baptist|6361 US-550|Cuba|NM|87013|(575) 289-3435
 w553806143|Santo Niño de Atocha Catholic Church|36.0962|-106.9569|catholic|Road 496|La Jara|NM|87027|(575) 289-3803
 w591313074|Santo Tomas El Apostol|36.2077|-106.3190|catholic||Abiquiu|NM
-w707536640|San Juan Nepomuceno Catholic Church|36.3444|-106.1887|catholic|1191 Main Street|El Rito|NM|87530|(575) 581-4714
+w707536640|San Juan Nepomuceno Catholic Church|36.3444|-106.1887|catholic|1191 Main Street|El Rito|NM|87530|(575) 581-4714|http://san-juan-nepomucene-parish.us-yellow.com/
 w766809524|San Juan Pueblo-Ohkay Owingeh-San Juan Bautista|36.0542|-106.0716|catholic|185 Po Pay Avenue|Ohkay Owingeh Pueblo|NM|87566|(505) 852-4179|https://www.sanjuanandtewa.com/|||es
-w797234725|San Jose Church|36.7301|-106.5723||101 Main Street|Los Ojos|NM|87551
+w797234725|San Jose Church|36.7301|-106.5723|catholic|101 Main Street|Los Ojos|NM|87551
 w828197903|East Penitente Morada of Abiquiú|36.2065|-106.3158|catholic|3 County Road 188|Abiquiu|NM|87510
-w871580568|First Baptist Church of Espanola|36.0005|-106.0576|baptist||Española|NM
+w871580568|First Baptist Church of Espanola|36.0005|-106.0576|baptist|913 La Joya St|Española|NM|87532|(505) 753-2805|http://fbcespanola.org
 w871586843|St. Anne's Catholic Church|36.0947|-106.0483|catholic|15 Los Pachecos|Alcalde|NM|87511
 w909975532|San Jose De Chama Catholic Church|36.0568|-106.1198|catholic|19452 US-84|Hernandez|NM|87537
 w911456509|Saint Patrick Catholic Church|36.9107|-106.5781|catholic|352 Pine Avenue|Chama|NM|87520|(575) 756-2926|https://elvallecatolico.org

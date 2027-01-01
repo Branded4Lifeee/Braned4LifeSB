@@ -1,25 +1,25 @@
-n10596419409|Newton Baptist Church|31.3350|-85.6000|baptist|174 E King|Newton|AL|36352
-n10966239330|Heritage Baptist Church|31.2604|-85.4260|baptist||Dothan|AL
-n11026276608|High Pointe Church|31.3255|-85.8909||90 County Road 539|Enterprise|AL|36330||https://myhpc.com/|Su 08:15, 09:45, 11:30
-n11188744236|Louisville Baptist Church|31.7861|-85.5536|baptist|1900 Main Street|Louisville|AL|36048
+n10596419409|Newton Baptist Church|31.3350|-85.6000|baptist|174 E King|Newton|AL|36352|(334) 299-3307|http://www.newtonbaptist.net/
+n10966239330|Heritage Baptist Church|31.2604|-85.4260|baptist|1951 Westgate Pkwy|Dothan|AL|36303|(334) 793-7859|http://www.discoverheritage.org
+n11026276608|High Pointe Church|31.3255|-85.8909||90 County Road 539|Enterprise|AL|36330|(334) 475-3707|https://myhpc.com/|Su 08:15, 09:45, 11:30
+n11188744236|Louisville Baptist Church|31.7861|-85.5536|baptist|1900 Main Street|Louisville|AL|36048|(334) 266-5485
 n13314767394|Saint Michael the Archangel Orthodox Church|31.2383|-85.4054|orthodox|1535 Montgomery Highway|Dothan|AL||(430) 558-0056|https://www.stmichaelchurchdothan.com/||w
-n14061569318|Christ The King|31.3194|-85.8547|lutheran||Enterprise|AL
-n14074836981|North Range Street Church of Christ|31.2417|-85.3836|churchofchrist||Dothan|AL
-n14074844568|Church of Dothan|31.2363|-85.3974|||Dothan|AL
-n14089925663|New Vision Church|31.2353|-85.4087|||Dothan|AL
+n14061569318|Christ The King|31.3194|-85.8547|lutheran|208 E Watts St|Enterprise|AL|36330|(334) 347-6716|http://enterpriselutheran.org/
+n14074836981|North Range Street Church of Christ|31.2417|-85.3836|churchofchrist|1815 N Range St|Dothan|AL|36303|(334) 718-6146
+n14074844568|Church of Dothan|31.2363|-85.3974|pentecostal|881 N Oates St|Dothan|AL|36303|(334) 794-6422
+n14089925663|New Vision Church|31.2353|-85.4087||786 N Park Ave|Dothan|AL|36303|(334) 618-6227
 n14422163778|Calvary Chapel Dothan|31.2515|-85.4185|baptist|3702 Ross Clark Circle|Dothan|AL||(334) 435-4724|https://www.calvarychapeldhn.com/
-n14501926714|Victory Baptist Church|31.1911|-85.3802|baptist||Dothan|AL
+n14501926714|Victory Baptist Church|31.1911|-85.3802|baptist|2284 3rd Ave|Dothan|AL|36301|(334) 794-2536|http://www.vbcdothan.com/
 n358679178|Aimwell Church|31.6054|-85.0283|||Fort Gaines|GA
 n358680138|Beauchamp Chapel|31.7507|-85.0010|||Cuthbert|GA
-n358680359|Berry Chapel Baptist Church|31.8300|-85.0906|baptist||Eufaula|GA
-n358682466|Cedar Springs Free Will Baptist Church|31.2017|-85.0252|baptist||Columbia|GA
+n358680359|Berry Chapel Baptist Church|31.8300|-85.0906|baptist|17 Cool Branch Rd|Eufaula|GA|39854|(229) 308-5806
+n358682466|Cedar Springs Free Will Baptist Church|31.2017|-85.0252|baptist|4628 Cedar Springs Rd|Columbia|GA|39823|(229) 372-4949|http://www.churchangel.com/church/Cedar-Springs-Freewill-Baptist-Church...
 n358686409|Green Grove Missionary Baptist Church|31.9117|-85.0031|baptist||Eufaula|GA
 n358690173|Liberty Assembly Of God Church|31.1814|-85.0701|pentecostal||Dothan|GA
 n358690186|Liberty Church|31.9455|-85.0105|||Eufaula|GA
 n358692950|Morning Star Church|31.2960|-85.0624|||Columbia|GA
 n358693110|Mount Ararat Church|31.3752|-85.0006|||Blakely|GA
 n358695108|New Bethel Church|31.5051|-85.0186|||Blakely|GA
-n358696616|Oak Grove A.M.E. Church|31.4032|-85.0419|methodist||Blakely|GA
+n358696616|Oak Grove A.M.E. Church|31.4032|-85.0419|methodist|8668 Howard Landing Rd|Blakely|GA|39823
 n358698867|Piney Grove Church|31.5411|-85.0201|||Fort Gaines|GA
 n358699120|Pleasant Grove AME Church|31.4677|-85.0199|methodist||Blakely|GA
 n358702348|Saint Pauls Church|31.1488|-85.0366|||Dothan|GA
@@ -28,91 +28,91 @@ n358703632|Shiloh Missionary Church|31.3525|-85.0618|||Columbia|GA
 n358706174|Thompson Grove Baptist Church|31.5724|-85.0102|baptist||Fort Gaines|GA
 n358709811|Zion Free Will Baptist Church|31.2847|-85.0033|baptist||Blakely|GA
 n358709997|Zion Watch Church|31.3038|-85.0109|||Blakely|GA
-n358749653|Fort Gaines Baptist Church|31.6042|-85.0493|baptist||Fort Gaines|GA
+n358749653|Fort Gaines Baptist Church|31.6042|-85.0493|baptist|223 Washington St|Fort Gaines|GA|39851|(229) 768-2354
 n358749661|Fort Gaines Presbyterian Church|31.6075|-85.0495|presbyterian||Fort Gaines|GA
 n358749702|Springfield Missionary Baptist Church|31.6091|-85.0474|baptist||Fort Gaines|GA
 n358755473|Cedar Springs Church|31.1850|-85.0311|||Dothan|GA
 n358768035|Bethel Church|31.4874|-85.0177|||Blakely|GA
 n358768233|Bethlehem Church|31.1213|-85.0340|||Dothan|GA
-n358768977|Cedar Springs Church|31.1935|-85.0324|||Columbia|GA
+n358768977|Cedar Springs Church|31.1935|-85.0324|baptist||Columbia|GA|||http://www.faithstreet.com/church/cedar-springs-baptist-church-ashford-al
 n358769996|Ebenezer AME Church|31.2776|-85.0731|methodist||Columbia|GA
 n358770993|Good Hope Church|31.1835|-85.0569|||Dothan|GA
 n358905214|Adoniram Baptist Church|31.4959|-85.1586|baptist||Abbeville|AL
 n358905267|Allen Chapel|31.5666|-85.5447|||Ozark|AL
 n358905363|Antioch Assembly of God Church|31.0104|-85.2250|pentecostal||Malone|AL
 n358905364|Antioch Church|31.0111|-85.5378|||Graceville|AL
-n358905365|Antioch Church|31.0149|-85.4260|||Graceville|AL
+n358905365|Antioch Church|31.0149|-85.4260|baptist|2325 Singletary Rd|Graceville|AL|36375|(334) 791-4817
 n358905367|Greater Antioch Missionary Baptist Church|31.0344|-85.0973|baptist||Malone|AL
 n358905376|Antioch Baptist Church|31.0757|-85.7988|baptist||Eunola|AL
-n358905383|Antioch Church|31.1513|-85.7288|||Hartford|AL
+n358905383|Antioch Church|31.1513|-85.7288|baptist|271 Co Rd 47|Hartford|AL|36344|(334) 588-0497|http://www.antioch-church.org
 n358905393|Antioch Church|31.6643|-85.6099|||Clio|AL
-n358905398|Antioch Missionary Baptist Church|31.7460|-85.8866|baptist||Troy|AL
+n358905398|Antioch Missionary Baptist Church|31.7460|-85.8866|baptist|3306 Co Rd 3310|Troy|AL|36079|(334) 536-0248
 n358905399|Antioch Church|31.7834|-85.4311|||Clayton|AL
-n358905405|Antioch Church|31.9469|-85.1250|||Eufaula|AL
-n358905537|Asbury Methodist Church|31.2535|-85.9791|methodist||Enterprise|AL
+n358905405|Antioch Church|31.9469|-85.1250|baptist||Eufaula|AL|36027|(334) 687-5932|http://www.antioch-church.org
+n358905537|Asbury Methodist Church|31.2535|-85.9791|methodist|3554 Co Rd 636|Enterprise|AL|36323|(334) 763-1135|https://www.youtube.com/playlist
 n358905703|Balkum Chapel|31.4138|-85.1944|||Dothan|AL
-n358905861|Bay Springs Baptist Church|31.2132|-85.5220|baptist||Dothan|AL
+n358905861|Bay Springs Baptist Church|31.2132|-85.5220|baptist|South Bay Springs Road and|Dothan|AL|36305|(334) 692-3138|http://www.bayspringsbaptistdothan.com/
 n358905995|Bellevue Church|31.4638|-85.0947|||Blakely|AL
 n358906012|Benevolent Grove Church|31.9274|-85.9447|||Troy|AL
-n358906077|Bethany Baptist Church|31.3416|-85.9449|baptist||New Brockton|AL
+n358906077|Bethany Baptist Church|31.3416|-85.9449|baptist|1805 County Road 533|New Brockton|AL|36351|(334) 894-2344|http://www.bethanynewbrockton.org/
 n358906122|Bethel Baptist Church|31.1672|-85.6766|baptist||Hartford|AL
 n358906130|Bethel Baptist Church|31.2900|-85.6456|baptist||Newton|AL
 n358906138|Bethel Church|31.5575|-85.1829|||Abbeville|AL
 n358906141|Bethel Church|31.6451|-85.4845|||Blue Springs|AL
-n358906260|Bethesda Baptist Church|31.0735|-85.5338|baptist||Slocomb|AL
+n358906260|Bethesda Baptist Church|31.0735|-85.5338|baptist|2873 Old Chipley Rd|Slocomb|AL|36375|(334) 886-2123
 n358906282|Bethlehem Assembly of God Church|31.0553|-85.1905|pentecostal||Cottonwood|AL
-n358906284|Bethlehem Church|31.1568|-85.5049|||Malvern|AL
-n358906285|Bethlehem Baptist Church|31.2576|-85.4844|baptist||Dothan|AL
-n358906287|Bethlehem Church|31.3572|-85.2895|||Headland|AL
-n358906288|Bethlehem Church|31.5735|-85.3202|||Abbeville|AL
+n358906284|Bethlehem Church|31.1568|-85.5049||2616 Co Rd 70|Malvern|AL|36375
+n358906285|Bethlehem Baptist Church|31.2576|-85.4844|baptist|416 Bethlehem Rd|Dothan|AL|36350|(334) 793-7963|https://bbcdothan.com/
+n358906287|Bethlehem Church|31.3572|-85.2895|baptist|2506 AL-134|Headland|AL|36345|(334) 693-3000|http://bbcheadland.com/
+n358906288|Bethlehem Church|31.5735|-85.3202|baptist|1299 County Road 25|Abbeville|AL|36310|(334) 585-3840
 n358906291|Bethlehem Church|31.6966|-85.8761|||Brundidge|AL
-n358906295|Bethlehem Church|31.9471|-85.2460|||Eufaula|AL
+n358906295|Bethlehem Church|31.9471|-85.2460|baptist|3810 Old Batesville Rd|Eufaula|AL|36053|(334) 687-2631
 n358906345|Bethsaida Church|31.9157|-85.6051|||Clayton|AL
-n358906375|Beulah Baptist Church|31.2757|-85.3908|baptist||Dothan|AL
+n358906375|Beulah Baptist Church|31.2757|-85.3908|baptist|3225 Headland Ave|Dothan|AL|36303|(334) 794-6176|http://bbcdothan.org
 n358906377|Beulah Church|31.2893|-85.7885|||Level Plains|AL
 n358906721|Blue Springs Church|31.6801|-85.5236|||Blue Springs|AL
 n358907090|Browns United Methodist Church|31.5130|-85.4684|methodist||Ozark|AL
-n358907285|Burns Church|31.1046|-85.5455|||Slocomb|AL
-n358907609|Calvary Church|31.0668|-85.3097|||Cottonwood|AL
-n358907617|Calvary Baptist Church|31.3719|-85.8862|baptist||New Brockton|AL
+n358907285|Burns Church|31.1046|-85.5455|pentecostal|1710 Co Rd 30|Slocomb|AL|36375|(334) 886-2110
+n358907609|Calvary Church|31.0668|-85.3097|baptist|267 Metcalf St|Cottonwood|AL|36320|(334) 691-2398
+n358907617|Calvary Baptist Church|31.3719|-85.8862|baptist|State Highway 51 and|New Brockton|AL|36330|(334) 894-6216|http://cbcenterprise.org/
 n358907621|Calvary Church|31.4410|-85.6299|||Ozark|AL
-n358907629|Calvary Church|31.6638|-85.6069|||Clio|AL
+n358907629|Calvary Church|31.6638|-85.6069||415 Co Rd 8|Clio|AL|36017|(334) 397-2278|http://www.calvarychurchclio.com/
 n358908036|Cedar Grove Church|31.5232|-85.2258|||Abbeville|AL
-n358908114|Cedar Springs Baptist Church|31.2482|-85.2044|baptist||Webb|AL
-n358908152|Center Baptist Church|31.2801|-85.2379|baptist||Webb|AL
+n358908114|Cedar Springs Baptist Church|31.2482|-85.2044|baptist|3754 Cedar Springs Rd|Webb|AL|36312|(334) 790-2119
+n358908152|Center Baptist Church|31.2801|-85.2379|baptist|546 Center Church Rd|Webb|AL|36376|(334) 702-1967|http://centerbaptistchurch1.placeweb.site
 n358908155|Center United Methodist Church|31.4668|-85.3285|methodist||Newville|AL
 n358908216|Center Ridge Methodist Church|31.1957|-85.9252|methodist||Coffee Springs|AL
-n358908222|Center Ridge Baptist Church|31.5581|-85.6787|baptist||Ariton|AL
+n358908222|Center Ridge Baptist Church|31.5581|-85.6787|baptist|3573 AL-123|Ariton|AL|36311|(334) 344-9733|http://www.centerridgebc.com/
 n358908224|Center Ridge Church|31.6352|-85.9699|||Troy|AL
 n358908226|Center Ridge Church|31.9578|-85.5489|||Clayton|AL
-n358908534|Christian Grove Church|31.8060|-85.2363|||Eufaula|AL
+n358908534|Christian Grove Church|31.8060|-85.2363||1203 5 Mile Rd|Eufaula|AL|36027
 n358908541|Christian Home Church|31.0549|-85.7139|||Hartford|AL
 n358908543|Christian Home Baptist Church|31.0900|-85.5607|baptist||Slocomb|AL
 n358908676|Church of Peace|31.1010|-85.9113|||Geneva|AL
-n358908743|Claybank Church|31.4468|-85.6627|||Ozark|AL
-n358909082|Collins Chapel|31.3874|-85.9347|||New Brockton|AL
-n358909199|Concord Baptist Church|31.4079|-85.3969|baptist||Newville|AL
+n358908743|Claybank Church|31.4468|-85.6627||Near 1566|Ozark|AL|36360|(334) 774-9321
+n358909082|Collins Chapel|31.3874|-85.9347|methodist|206 Morton St|New Brockton|AL|36351||https://www.ame-church.com/
+n358909199|Concord Baptist Church|31.4079|-85.3969|baptist|6286 Co Rd 73|Newville|AL|36345|(334) 718-8848|http://www.concordheadland.com
 n358909202|Concord Church|31.6218|-85.5627|||Blue Springs|AL
 n358909384|Corinth Church|31.0748|-85.5104|||Malvern|AL
-n358909492|Countyline Missionary Baptist Church|31.1013|-85.5848|baptist||Slocomb|AL
+n358909492|Countyline Missionary Baptist Church|31.1013|-85.5848|baptist|598 County Line Dr|Slocomb|AL|36375|(334) 886-2117|http://www.countylinembc.org/
 n358909494|County Line Church|31.1993|-85.6577|||Clayhatchee|AL
-n358909496|County Line Baptist Church|31.2543|-85.7920|baptist||Level Plains|AL
-n358909552|Cowarts Creek Freewill Baptist Church|31.1531|-85.3071|baptist||Dothan|AL
+n358909496|County Line Baptist Church|31.2543|-85.7920|baptist|1000 Highway 92|Level Plains|AL|36330|(334) 347-6082|http://www.CLBC.church/
+n358909552|Cowarts Creek Freewill Baptist Church|31.1531|-85.3071|baptist|Lucy Grade Rd|Dothan|AL|36312|(334) 899-8928
 n358909639|Creel Church|31.7345|-85.3697|||Abbeville|AL
-n358909892|Daleville Church|31.2902|-85.7169|||Daleville|AL
-n358910653|Ebenezer Baptist Church|31.2637|-85.1770|baptist||Columbia|AL
+n358909892|Daleville Church|31.2902|-85.7169|pentecostal|534 Holman Bridge Rd|Daleville|AL|36322|(334) 598-6279|https://www.ucfinternational.org
+n358910653|Ebenezer Baptist Church|31.2637|-85.1770|baptist|3894 Ebenezer Rd|Columbia|AL|36319|(334) 793-3674|http://www.ebenezercolumbia.com/
 n358910655|Ebenezer Church|31.8529|-85.9227|||Troy|AL
-n358910723|Eden Missionary Baptist Church|31.1217|-85.9476|baptist||Coffee Springs|AL
+n358910723|Eden Missionary Baptist Church|31.1217|-85.9476|baptist|3385 N County Road 65|Coffee Springs|AL|36318|(334) 684-2822|http://www.edenbaptist.org
 n358910815|Elam Church|31.6771|-85.9561|||Troy|AL
 n358910821|Elam Church|31.9052|-85.5238|||Clayton|AL
 n358910855|Elizabeth Church|31.2243|-85.1260|||Columbia|AL
-n358910978|Enterprise Church|31.1510|-85.2789|||Dothan|AL
+n358910978|Enterprise Church|31.1510|-85.2789|baptist|25 Enterprise Church Rd|Dothan|AL|36312|(334) 899-5681
 n358911073|Evergreen Church|31.6062|-85.6309|||Ariton|AL
 n358911199|Faith View Church|31.3293|-85.8585|||Enterprise|AL
 n358911250|Faulk Church|31.7118|-85.6552|||Clio|AL
 n358911287|Fellowship Baptist Church|31.1154|-85.7465|baptist||Hartford|AL
-n358911822|New Mount Zion Free Will Baptist Church|31.5645|-85.2560|baptist||Abbeville|AL
-n358911893|Friendly Church|31.7499|-85.3699|||Abbeville|AL
+n358911822|New Mount Zion Free Will Baptist Church|31.5645|-85.2560|baptist|336 Rock Hill Cir|Abbeville|AL|36310|(334) 585-6999
+n358911893|Friendly Church|31.7499|-85.3699|pentecostal|35 Cooper Rd|Abbeville|AL|36016|(334) 775-7615|https://www.amnag.org/churches/listing/friendly-assembly-of-god
 n358911914|Friendship Bible Church|31.1410|-85.1705|nondenom||Ashford|AL
 n358911957|Friendship Chapel|31.4363|-85.6319|||Ozark|AL
 n358911968|Friendship Church|31.0200|-85.1250|||Malone|AL
@@ -123,19 +123,19 @@ n358912756|Glad Tidings Church|31.0493|-85.7352|||Black|AL
 n358913054|Good Tidings Church|31.5727|-85.3949|||Abbeville|AL
 n358913086|Goodman Church|31.2909|-85.9944|||Enterprise|AL
 n358913288|Grantham Church|31.0604|-85.2727|||Cottonwood|AL
-n358913450|Greater Friendship A.M.E. Church|31.5826|-85.0979|methodist|395 CR 91|Shorterville|AL|36310
+n358913450|Greater Friendship A.M.E. Church|31.5826|-85.0979|methodist|395 CR 91|Shorterville|AL|36310|(334) 441-7506
 n358913543|Green Valley Church|31.5582|-85.3869|||Abbeville|AL
 n358914366|Mount Pleasant Primitive Baptist Church|31.4246|-85.8913|baptist||New Brockton|AL
-n358914532|Harpers Joy Church|31.1057|-85.3455|||Dothan|AL
+n358914532|Harpers Joy Church|31.1057|-85.3455|pentecostal|1509 Harper Joy Rd|Dothan|AL|36301|(334) 677-3035|http://Harpersjoyag.org/
 n358914746|Haw Hill Church|31.5682|-85.8999|||Ariton|AL
-n358914948|Hebron Baptist Church|31.3575|-85.2149|baptist||Dothan|AL
+n358914948|Hebron Baptist Church|31.3575|-85.2149|baptist||Dothan|AL|36345||http://hebronbaptistchurch5.placeweb.site/
 n358915475|Hickory Grove Baptist Church|31.0548|-85.2409|baptist||Cottonwood|AL
-n358915966|Holloway Church|31.2435|-85.9638|||Enterprise|AL
+n358915966|Holloway Church|31.2435|-85.9638|pentecostal|1127 County Road 639|Enterprise|AL|36318|(334) 347-3591
 n358915995|Holly Spring Church|31.6452|-85.9758|||Troy|AL
 n358916060|Holy Church|31.4388|-85.5933|||Ozark|AL
 n358916154|Hopeful Primitive Baptist Church|31.4869|-85.7112|baptist||Ozark|AL
 n358916183|Hopewell Church|31.5982|-85.4283|||Blue Springs|AL
-n358916400|Howards Grove Church|31.1051|-85.2568|||Cottonwood|AL
+n358916400|Howards Grove Church|31.1051|-85.2568||Co Rd 55|Cottonwood|AL|36320|(334) 691-2579
 n358916563|Hurricane Methodist Church|31.0789|-85.6554|methodist||Hartford|AL
 n358917035|Jerusalem Church|31.6479|-85.5355|||Blue Springs|AL
 n358917331|Jones Chapel A.M.E. Church|31.9458|-85.7567|methodist||Troy|AL
@@ -149,9 +149,9 @@ n358919960|Midway Church|31.5329|-85.2260|||Abbeville|AL
 n358920063|Millville Church|31.0282|-85.7118|||Black|AL
 n358920346|Mornin Star Church|31.2934|-85.9313|||Enterprise|AL
 n358920471|Mount Aerial Church|31.8177|-85.2644|||Eufaula|AL
-n358920488|Mount Ararat Baptist Church|31.2818|-85.2889|baptist||Webb|AL
+n358920488|Mount Ararat Baptist Church|31.2818|-85.2889|baptist|Otis Buie Rd|Webb|AL|36376|(334) 699-2221|http://www.mt-ararat.org
 n358920556|Mount Carmel Church|31.7638|-85.8669|||Brundidge|AL
-n358920591|Mount Enon Church|31.0977|-85.3913|||Dothan|AL
+n358920591|Mount Enon Church|31.0977|-85.3913|baptist|3167 Iris Rd|Dothan|AL|36301|(334) 677-5340|http://www.mountenonbaptist.com/index.cfm
 n358920599|Mount Gilead Primitive Baptist Church|31.1963|-85.6847|baptist||Clayhatchee|AL
 n358920635|Mount Hebron Church|31.2832|-85.5786|||Pinckard|AL
 n358920675|Mount Hillard Baptist Church|31.9295|-85.6778|baptist||Louisville|AL
@@ -160,29 +160,29 @@ n358920823|Mount Nebo Church|31.7640|-85.8922|||Troy|AL
 n358920826|Mount Nebo Church|31.8615|-85.5755|||Louisville|AL
 n358920884|Mount Olive Church|31.2385|-85.5202|||Dothan|AL
 n358920892|Mount Olive Church|31.4960|-85.3822|||Newville|AL
-n358920895|Mount Olive Missionary Baptist Church|31.6036|-85.7142|baptist||Ariton|AL
+n358920895|Mount Olive Missionary Baptist Church|31.6036|-85.7142|baptist|258 W Mincey Bridge Rd|Ariton|AL|36311|(334) 762-2498|http://www.mountolivechurch.net
 n358920919|Mount Olive Church|31.9865|-85.7911|||Troy|AL
-n358921097|Mount Pleasant Church|31.3235|-85.4383|||Napier Field|AL
+n358921097|Mount Pleasant Church|31.3235|-85.4383|baptist|1550 Parramore Rd|Napier Field|AL|36303|(334) 983-4611|http://www.mpbcdothan.com/
 n358921099|Mount Pleasant Church|31.4002|-85.2185|||Dothan|AL
 n358921106|Mount Pleasant Church|31.9470|-85.8728|||Troy|AL
-n358921202|Mount Sinai Church|31.4171|-85.3753|||Newville|AL
+n358921202|Mount Sinai Church|31.4171|-85.3753|baptist|Ozark Rd|Newville|AL|36353|(334) 889-4578|http://hchg.org/archives/churches/61-mt-sinai-baptist-church-history
 n358921327|Mt. Zion United Methodist Church|31.2527|-85.1672|methodist||Columbia|AL
 n358921335|Mount Zion Baptist Church|31.3968|-85.1178|baptist||Columbia|AL
 n358921337|Mount Zion Church|31.5035|-85.1427|||Abbeville|AL
 n358921349|Mount Zion Church|31.6854|-85.3105|||Abbeville|AL
 n358921366|Mount Zion Church|31.8227|-85.4613|||Clayton|AL
-n358921369|Mount Zion Church|31.8343|-85.6547|||Louisville|AL
+n358921369|Mount Zion Church|31.8343|-85.6547|baptist|777 County Road 9|Louisville|AL|36048|(334) 372-3074|http://mountzionfamily.com/
 n358921543|Mountain View Church|31.9340|-85.7669|||Troy|AL
 n358921886|New Harmony Freewill Baptist Church|31.0246|-85.2451|baptist||Cottonwood|AL
 n358921992|New Hope Church|31.3332|-85.5194|||Midland City|AL
 n358921997|New Hope Church|31.4388|-85.4638|||Dothan|AL
 n358922002|New Hope Missionary Baptist Church|31.6343|-85.2272|baptist||Abbeville|AL
 n358922005|New Hope Church|31.6507|-85.5694|||Blue Springs|AL
-n358922012|New Hope Church|31.6731|-85.3138|||Abbeville|AL
+n358922012|New Hope Church|31.6731|-85.3138|baptist|3819 Co Rd 31|Abbeville|AL|36310|(334) 585-1092
 n358922177|New Mount Pleasant Missionary Baptist Church|31.9521|-85.8754|baptist||Troy|AL
-n358922198|New Post Oak Church|31.0400|-85.6332|||Slocomb|AL
+n358922198|New Post Oak Church|31.0400|-85.6332|pentecostal|103 Co Rd 14|Slocomb|AL|36344
 n358922203|New Prospect Church|31.0097|-85.6334|||Graceville|AL
-n358922207|New Prospect Church|31.0987|-85.9880|||Samson|AL
+n358922207|New Prospect Church|31.0987|-85.9880||Co Rd 19|Samson|AL|36477|(334) 898-2694
 n358922209|New Prospect Church|31.4313|-85.2019|||Abbeville|AL
 n358922268|New Salem Church|31.5004|-85.0747|||Fort Gaines|AL
 n358922481|Oak Grove Church|31.2041|-85.8922|||Coffee Springs|AL
@@ -190,47 +190,47 @@ n358922494|Oak Grove Church|31.7243|-85.3324|||Abbeville|AL
 n358922820|Old Salem Church|31.5277|-85.0730|||Fort Gaines|AL
 n358923318|Pea Creek Church|31.7957|-85.5994|||Louisville|AL
 n358923324|Pea Creek Church|31.8313|-85.5805|||Louisville|AL
-n358923466|Peniel Baptist Church|31.6110|-85.4969|baptist||Blue Springs|AL
+n358923466|Peniel Baptist Church|31.6110|-85.4969|baptist|2710 County Road 41|Blue Springs|AL|36374|(334) 797-9833
 n358923830|Pilgrims Rest Church|31.0114|-85.5050|||Graceville|AL
 n358923955|Pine Grove Baptist Church|31.9988|-85.8183|baptist||Troy|AL
-n358924213|Piney Grove Methodist Church|31.1505|-85.4341|methodist||Rehobeth|AL
+n358924213|Piney Grove Methodist Church|31.1505|-85.4341|methodist|21 Piney Grove Rd|Rehobeth|AL|36301|(334) 677-5053|https://piney-grove-methodist-church.hub.biz/
 n358924220|Winslette Chapel|31.2368|-85.5697|||Dothan|AL
-n358924225|Piney Grove Church|31.2382|-85.2899|||Webb|AL
+n358924225|Piney Grove Church|31.2382|-85.2899|baptist|5 Piney Grove Church Rd|Webb|AL|36376|(334) 793-3026|http://www.pineygrovembcwebb.org
 n358924233|Piney Grove Church|31.4977|-85.1708|||Abbeville|AL
-n358924410|Pleasant Grove Church|31.6641|-85.1280|||Fort Gaines|AL
+n358924410|Pleasant Grove Church|31.6641|-85.1280|baptist|4989 Co Rd 97|Fort Gaines|AL|36310|(334) 795-6146
 n358924425|Pleasant Grove Baptist Church|31.8887|-85.5300|baptist||Clayton|AL
 n358924543|Pleasant Hill Baptist Church|31.1091|-85.6177|baptist||Slocomb|AL
-n358924551|Pleasant Hill Freewill Baptist Church|31.3446|-85.2983|baptist||Headland|AL
+n358924551|Pleasant Hill Freewill Baptist Church|31.3446|-85.2983|baptist|Co Rd 13|Headland|AL|36345|(334) 200-4295|http://pleasanthillfwbchurch.com/
 n358924575|Pleasant Hill Church|31.8793|-85.7222|||Troy|AL
 n358924697|Pleasant Home Baptist Church|31.0079|-85.7816|baptist||Black|AL
-n358924723|Pleasant Plains Church|31.8321|-85.4402|||Clayton|AL
+n358924723|Pleasant Plains Church|31.8321|-85.4402||487 County Road 53|Clayton|AL|36016||http://pleasant-plains-church-1.placestars.com/
 n358924750|Pleasant Ridge United Methodist Church|31.0846|-85.9521|methodist||Geneva|AL
-n358925396|Providence Church|31.1124|-85.8430|||Eunola|AL
+n358925396|Providence Church|31.1124|-85.8430||4602 AL-85|Eunola|AL|36316
 n358925408|Providence Church|31.8010|-85.8780|||Troy|AL
 n358925628|Ramah Church|31.8579|-85.7530|||Troy|AL
 n358926643|Rocky Mount Church|31.8571|-85.6536|||Louisville|AL
-n358926669|Rocky Mountain Church|31.3824|-85.2602|||Headland|AL
-n358926676|Rocky Mountain Church|31.5288|-85.2972|||Abbeville|AL
+n358926669|Rocky Mountain Church|31.3824|-85.2602|baptist|332 Country Garden Rd # 270|Headland|AL|36345|(334) 693-4512
+n358926676|Rocky Mountain Church|31.5288|-85.2972||457 County Road 42 W|Abbeville|AL|36310|(334) 585-3522
 n358927555|St. James AME Church|31.0037|-85.8165|methodist||Eunola|AL
-n358927770|Saint Lukes African Methodist Episcopal Church|31.8902|-85.1374|methodist|240 Doctor T V McCoo Boulevard South|Eufaula|AL|36027
+n358927770|Saint Lukes African Methodist Episcopal Church|31.8902|-85.1374|methodist|240 Doctor T V McCoo Boulevard South|Eufaula|AL|36027|(334) 687-9037|https://www.livestockxchange.com
 n358927810|Saint Marks Church|31.7643|-85.3760|||Clayton|AL
-n358927860|Saint Paul Church|31.1230|-85.7237|||Hartford|AL
+n358927860|Saint Paul Church|31.1230|-85.7237|methodist|3431 County Road 36|Hartford|AL|36344|(334) 588-2239|http://www.umc.org
 n358927886|Saint Pauls Church|31.2063|-85.8355|||Enterprise|AL
 n358927888|Saint Paul Baptist Church|31.2376|-85.2342|baptist||Webb|AL
-n358927910|Saint Peter Church|31.2271|-85.5152|||Dothan|AL
-n358927922|Saint Peters Church|31.7432|-85.4252|||Blue Springs|AL
-n358927949|Saint Rose Church|31.5718|-85.5433|||Ozark|AL
+n358927910|Saint Peter Church|31.2271|-85.5152||241 Marshall Rd|Dothan|AL|36305|(334) 692-5701|http://stpeters.com
+n358927922|Saint Peters Church|31.7432|-85.4252|baptist|1969 County Road 53|Blue Springs|AL|36016|(334) 367-9634
+n358927949|Saint Rose Church|31.5718|-85.5433||6967 Co Rd 33|Ozark|AL|36374
 n358927954|Saint Stephens Church|31.2285|-85.1235|||Columbia|AL
 n358928007|Salem Baptist Church|31.6145|-85.5625|baptist||Blue Springs|AL
-n358928221|Sardis Church|31.0299|-85.6819|methodist|649 County Road 67|Black|AL
+n358928221|Sardis Church|31.0299|-85.6819|methodist|649 County Road 67|Black|AL||(334) 588-3075|http://sardismethodistchurch.org
 n358928231|Sardis Church|31.8685|-85.2638|||Eufaula|AL
 n358928273|Sardis Missionary Baptist Church|31.2084|-85.5567|baptist||Dothan|AL
-n358928417|Shady Grove Church|31.1566|-85.3197|||Dothan|AL
-n358928419|Shady Grove Church|31.1664|-85.9900|||Coffee Springs|AL
-n358928421|Shady Grove Missionary Baptist Church|31.2375|-85.7830|baptist||Clayhatchee|AL
+n358928417|Shady Grove Church|31.1566|-85.3197||1547 Lucy Grade Rd|Dothan|AL|36301|(334) 677-5765
+n358928419|Shady Grove Church|31.1664|-85.9900|pentecostal|1216 Shady Grove Rd|Coffee Springs|AL|36318|(334) 360-3370
+n358928421|Shady Grove Missionary Baptist Church|31.2375|-85.7830|baptist||Clayhatchee|AL|36322|(334) 347-9871
 n358928434|Shady Grove Baptist Church|31.9054|-85.6132|baptist||Louisville|AL
-n358928545|Shady Grove Missionary Baptist Church|31.7497|-85.9524|baptist||Troy|AL
-n358928693|Shiloh Baptist Church|31.1149|-85.6705|baptist||Hartford|AL
+n358928545|Shady Grove Missionary Baptist Church|31.7497|-85.9524|baptist||Troy|AL|36079|(334) 670-0225
+n358928693|Shiloh Baptist Church|31.1149|-85.6705|baptist|873 N Shiloh Rd|Hartford|AL|36344|(334) 588-3540|https://www.sbchartford.org/
 n358928700|Shiloh Church|31.4021|-85.9955|||New Brockton|AL
 n358928707|Shiloh Church|31.6479|-85.8741|||Brundidge|AL
 n358928709|Shiloh African Methodist Episcopal Church|31.9405|-85.5571|methodist||Clayton|AL
@@ -245,14 +245,14 @@ n358930399|Triumph Church|31.7319|-85.4237|||Blue Springs|AL
 n358930447|Tumbleton Church|31.3863|-85.2547|||Newville|AL
 n358930499|Turner Chapel|31.7210|-85.9416|||Troy|AL
 n358930677|Union Baptist Church|31.1534|-85.5960|baptist||Slocomb|AL
-n358930730|Union Grove Baptist Church|31.3988|-85.5847|baptist||Ozark|AL
+n358930730|Union Grove Baptist Church|31.3988|-85.5847|baptist|1635 Co Rd 30|Ozark|AL|36360
 n358930735|Union Grove Missionary Baptist Church|31.7335|-85.2594|baptist||Abbeville|AL
-n358930781|Union Hill Missionary Baptist Church|31.0596|-85.2869|baptist||Cottonwood|AL
+n358930781|Union Hill Missionary Baptist Church|31.0596|-85.2869|baptist|1499 Dyras Rd|Cottonwood|AL|36320|(334) 691-2617
 n358930783|Union Hill Freewill Baptist Church|31.0705|-85.6181|baptist||Slocomb|AL
-n358930786|Union Hill Church|31.0992|-85.3119|||Cottonwood|AL
+n358930786|Union Hill Church|31.0992|-85.3119|baptist|AL-53|Cottonwood|AL|36301|(334) 691-2401|http://Thehillcottonwood.com/
 n358931308|Webster Church|31.8982|-85.7397|||Troy|AL
 n358931371|Welcome Church|31.4610|-85.2860|||Newville|AL
-n358931547|Whitaker United Methodist Church|31.0038|-85.5761|methodist||Graceville|AL
+n358931547|Whitaker United Methodist Church|31.0038|-85.5761|methodist|11498 Co Rd 49|Graceville|AL|36375
 n358931595|White Oak Church|31.8007|-85.1688|||Eufaula|AL
 n358931727|Williams Chapel|31.0063|-85.1513|||Malone|AL
 n358931821|Wilsonville Church|31.9346|-85.2916|||Eufaula|AL
@@ -264,12 +264,12 @@ n358941179|Faith Church|31.3457|-85.1730|||Columbia|AL
 n358941191|The Most Holy Church|31.5971|-85.2302|||Abbeville|AL
 n358941196|Wesley Hill Church|31.4091|-85.2977|||Newville|AL
 n358941198|Ball Hill Church|31.1660|-85.6349|||Slocomb|AL
-n358941242|Chancellor Church|31.1805|-85.8785|||Coffee Springs|AL
+n358941242|Chancellor Church|31.1805|-85.8785|pentecostal|10527 N State Highway 27|Coffee Springs|AL|36316|(334) 379-0693|https://youtube.com/@ronniebyrd8281
 n358941261|Eato Highway Church|31.0830|-85.6063|||Slocomb|AL
-n358941311|Faith Temple Church|31.0482|-85.8360|||Eunola|AL
+n358941311|Faith Temple Church|31.0482|-85.8360||1892 AL-52|Eunola|AL|36344|(334) 684-3091
 n358941325|Gospel Hill Church|31.1516|-85.6944|||Hartford|AL
 n358941333|Highfalls Assembly of God Church|31.1011|-85.7993|pentecostal||Eunola|AL
-n358941339|House of Prayer Church|31.1516|-85.6547|||Hartford|AL
+n358941339|House of Prayer Church|31.1516|-85.6547||1036 T Peacock Rd|Hartford|AL|36344
 n358941345|Long Branch Church|31.1157|-85.9213|||Coffee Springs|AL
 n358941355|Mars Hill Church|31.0868|-85.8510|||Eunola|AL
 n358941366|Mount Moriah Church|31.1243|-85.6641|||Hartford|AL
@@ -277,167 +277,167 @@ n358941369|Mount Myrah Church|31.1743|-85.8280|||Coffee Springs|AL
 n358941371|Oak Grove Church|31.0877|-85.7760|||Hartford|AL
 n358941378|Pilgrim Home Church|31.1641|-85.5441|||Malvern|AL
 n358941442|Whaley Chapel|31.1549|-85.6666|||Hartford|AL
-n358941451|Alabama Avenue Baptist Church|31.2382|-85.3797|baptist||Dothan|AL
+n358941451|Alabama Avenue Baptist Church|31.2382|-85.3797|baptist|727 Alabama Ave|Dothan|AL|36303|(334) 792-7622|http://aambc727.com
 n358941475|Big Creek United Methodist Church|31.0750|-85.4316|methodist||Rehobeth|AL
 n358941489|Central Assembly of God Church|31.2316|-85.4022|pentecostal||Dothan|AL
 n358941492|Central Baptist Church|31.2180|-85.4008|baptist||Dothan|AL
-n358941500|Church of God|31.2296|-85.3838|pentecostal||Dothan|AL|||||w
-n358941502|Church of God and Christ|31.1786|-85.2306|pentecostal||Ashford|AL
-n358941505|Church of God in Christ|31.2357|-85.3988|pentecostal||Dothan|AL
+n358941500|Church of God|31.2296|-85.3838|pentecostal|106 Farmer St|Dothan|AL|36303|(334) 479-8636|http://allentemplecogic.org/||w
+n358941502|Church of God and Christ|31.1786|-85.2306|pentecostal|711 Oak St|Ashford|AL|36312|(334) 618-0398|http://www.churchofgod.cc
+n358941505|Church of God in Christ|31.2357|-85.3988|pentecostal|504 Houston St|Dothan|AL|36303|(334) 792-1513
 n358941516|Columbia Baptist Church|31.2932|-85.1197|baptist||Columbia|AL
-n358941558|First Assembly of God Church|31.2216|-85.3872|pentecostal||Dothan|AL
-n358941565|First Christian Church|31.2451|-85.4178|disciples|1401 North Cherokee Avenue|Dothan|AL|||||w
+n358941558|First Assembly of God Church|31.2216|-85.3872|pentecostal|405 E Washington St|Dothan|AL|36301|(334) 405-0531
+n358941565|First Christian Church|31.2451|-85.4178|disciples|1401 North Cherokee Avenue|Dothan|AL|36303|(334) 792-2401|https://www.firstchristiandothan.org/||w
 n358941577|First Methodist Church|31.1852|-85.2341|methodist||Ashford|AL
-n358941579|First Missionary Baptist Church|31.2321|-85.3972|baptist||Dothan|AL
+n358941579|First Missionary Baptist Church|31.2321|-85.3972|baptist|370 Chickasaw St|Dothan|AL|36303|(334) 792-8351|https://www.fmbcfamily.org/contact.html
 n358941589|Old Friendship Primitive Baptist Church|31.1533|-85.2254|baptist||Ashford|AL
 n358941596|Gospel Light House Pentecostal Church|31.2238|-85.4035|pentecostal||Dothan|AL
 n358941628|Family Harvest Worship Center|31.0085|-85.2108|||Malone|AL
 n358941686|New Life Church|31.0285|-85.1958|||Malone|AL
-n358941689|New Miranda Baptist Church|31.2499|-85.3873|baptist||Dothan|AL
+n358941689|New Miranda Baptist Church|31.2499|-85.3873|baptist|1221 Wagf Rd|Dothan|AL|36303|(334) 794-2831
 n358941691|New Poplar Springs Church|31.2580|-85.2255|||Webb|AL
-n358941694|North Highland Baptist Church|31.2352|-85.3983|baptist||Dothan|AL
-n358941707|Peace Missionary Church|31.1607|-85.3760|||Dothan|AL
-n358941722|Pleasant Plains Baptist Church|31.3041|-85.2247|baptist||Webb|AL
+n358941694|North Highland Baptist Church|31.2352|-85.3983|baptist|407 Houston St|Dothan|AL|36303|(334) 792-8192|http://www.northhighlandbaptistchurch.lbu.com
+n358941707|Peace Missionary Church|31.1607|-85.3760|||Dothan|AL|36301|(334) 673-4924
+n358941722|Pleasant Plains Baptist Church|31.3041|-85.2247|baptist|County Road 22 and|Webb|AL|36345|(334) 693-3658|https://pleasant-plains-baptist-church.hub.biz
 n358941762|Second Baptist Church|31.2907|-85.1082|baptist||Columbia|AL
 n358941767|South Lena Baptist Church|31.2138|-85.3955|baptist||Dothan|AL
-n358941782|Tabernacle Methodist Church|31.1824|-85.4680|methodist||Taylor|AL
+n358941782|Tabernacle Methodist Church|31.1824|-85.4680|methodist|4205 S Brannon Stand Rd|Taylor|AL|36305|(334) 671-5800|https://tumcdothan.wixsite.com/2018
 n358941794|Trinity Presbyterian Church|31.2032|-85.3972|presbyterian||Dothan|AL
 n358941813|Wicksburg Church|31.2099|-85.6202|||Dothan|AL
 n358943846|Clayhatchee Church|31.2435|-85.7022|||Clayhatchee|AL
 n358943888|Faith Church|31.3982|-85.6513|||Ozark|AL
-n358943904|Lighthouse Church|31.4505|-85.6222|||Ozark|AL
+n358943904|Lighthouse Church|31.4505|-85.6222||575 Bingham Ave|Ozark|AL|36360|(334) 403-5152|https://www.tlcog.net/
 n358943941|Mount Pleasant Church|31.5041|-85.5483|||Ozark|AL
-n358943984|Shiloh Missionary Baptist Church|31.2425|-85.7296|baptist|5015 AL 85|Clayhatchee|AL|36322
+n358943984|Shiloh Missionary Baptist Church|31.2425|-85.7296|baptist|5015 AL 85|Clayhatchee|AL|36322|(334) 598-5060|http://shilohmbcdaleville.org
 n358943991|Springfield Church|31.5438|-85.7811|||Ariton|AL
-n358943999|Sylvan Grove United Methodist Church|31.3539|-85.4644|methodist||Napier Field|AL
+n358943999|Sylvan Grove United Methodist Church|31.3539|-85.4644|methodist|County Road 14 and|Napier Field|AL|36350|(334) 494-2726
 n358944015|Union Hill Church|31.4813|-85.5385|||Ozark|AL
 n358944027|Wesley Chapel|31.2627|-85.4905|||Dothan|AL
 n358945743|Bethlehem Church|31.9690|-85.3230|||Eufaula|AL
 n358945745|Big Creek Church|31.7229|-85.6922|||Clio|AL
 n358945752|Clayton Presbyterian Church|31.8784|-85.4465|presbyterian||Clayton|AL
-n358945757|Clio Baptist Church|31.7079|-85.6113|baptist||Clio|AL
+n358945757|Clio Baptist Church|31.7079|-85.6113|baptist|3313 Elamville St|Clio|AL|36017|(334) 200-6291|http://Cliobaptistchurch.com/
 n358945762|Clio Methodist Church|31.7088|-85.6086|methodist||Clio|AL
-n358945774|First African Baptist Church|31.8897|-85.1384|baptist||Eufaula|AL
-n358945823|Pleasant Hill Baptist Church|31.7432|-85.2363|baptist||Eufaula|AL
-n358945850|Tabernacle Baptist Church|31.8901|-85.1402|baptist||Eufaula|AL
-n358945852|Thankful Baptist Church|31.9115|-85.1499|baptist||Eufaula|AL
+n358945774|First African Baptist Church|31.8897|-85.1384|baptist|301 S Forsyth St|Eufaula|AL|36027|(334) 687-6707|https://fabceufaula.wixsite.com/mysite
+n358945823|Pleasant Hill Baptist Church|31.7432|-85.2363|baptist|105 Pleasant Hill Rd|Eufaula|AL|36027
+n358945850|Tabernacle Baptist Church|31.8901|-85.1402|baptist|404 E Union St|Eufaula|AL|36027|(334) 687-5858|http://tbckingsport.weebly.com
+n358945852|Thankful Baptist Church|31.9115|-85.1499|baptist|1064 N Eufaula Ave|Eufaula|AL|36027|(334) 687-8438|http://www.thankfulbaptist.com
 n358945857|Walker Temple Church|31.8624|-85.3852|||Clayton|AL
 n358945859|Wesleyan Methodist Protestant Church|31.8743|-85.4499|methodist||Clayton|AL
 n358946580|Corinth Church|31.9052|-85.7527|||Troy|AL
 n358946687|Battens Church|31.2618|-85.8902|||Enterprise|AL
 n358946694|New Life Church|31.2882|-85.7974|||Level Plains|AL
-n358946770|Jack Assembly of God Church|31.5676|-85.9939|pentecostal||Troy|AL
+n358946770|Jack Assembly of God Church|31.5676|-85.9939|pentecostal|Co Rd 208|Troy|AL|36346|(334) 897-6762
 n358946780|Keyton Church|31.2835|-85.8252|||Enterprise|AL
-n358946813|New Hope Baptist Church|31.5541|-85.8680|baptist||Ariton|AL
-n358946873|Saint Bulah Baptist Church|31.3154|-85.8641|baptist||Enterprise|AL
+n358946813|New Hope Baptist Church|31.5541|-85.8680|baptist|5711 CR-114|Ariton|AL|36010|(334) 735-2817|http://newlife-ministries.org
+n358946873|Saint Bulah Baptist Church|31.3154|-85.8641|baptist|121 S Carroll St|Enterprise|AL|36330|(334) 347-7743|http://www.nationalbaptist.com
 n358946898|Greater Holy Temple Church|31.4071|-85.8816|||New Brockton|AL
 n358946905|Abundant Life Emanuel Church|31.5141|-85.8877|||New Brockton|AL
 n358946913|Westgate Church|31.3366|-85.7913|||Level Plains|AL
 n358949847|Church of God|31.0377|-85.8774|pentecostal||Geneva|AL
 n358949855|First Baptist Church|31.0430|-85.8666|baptist||Geneva|AL
-n358949871|First United Methodist Church|31.0346|-85.8660|methodist||Geneva|AL
-n358949886|Maple Avenue Baptist Church|31.0482|-85.8883|baptist||Geneva|AL
-n358949891|Prosperity Missionary Baptist Church|31.1074|-85.6960|baptist||Hartford|AL
-n358952913|Headland Avenue Baptist Church|31.2324|-85.3919|baptist||Dothan|AL
+n358949871|First United Methodist Church|31.0346|-85.8660|methodist|304 S Academy St|Geneva|AL|36340|(334) 684-2363|http://www.genevafumc4u.weebly.com/
+n358949886|Maple Avenue Baptist Church|31.0482|-85.8883|baptist|1009 W Maple Ave|Geneva|AL|36340|(334) 684-9617|http://www.mabcgeneva.com/
+n358949891|Prosperity Missionary Baptist Church|31.1074|-85.6960|baptist|607 Railroad Ave|Hartford|AL|36344|(334) 588-6013
+n358952913|Headland Avenue Baptist Church|31.2324|-85.3919|baptist|254 Headland Ave|Dothan|AL|36303|(334) 712-0200|http://gbbcmd.com
 n358952920|Lafayette Street Methodist Episcopal Church|31.2191|-85.3894|methodist||Dothan|AL
-n358952934|Taylor Methodist Church|31.1632|-85.4699|methodist||Taylor|AL
-n358952941|Webb Baptist Church|31.2650|-85.2759|baptist||Webb|AL
+n358952934|Taylor Methodist Church|31.1632|-85.4699|methodist|1310 State Highway 605|Taylor|AL|36301
+n358952941|Webb Baptist Church|31.2650|-85.2759|baptist|310 Wallace Buie Rd|Webb|AL|36376|(334) 792-3740|http://www.webbbaptist.com
 n358954935|Assembly of God Church|31.8038|-85.9680|pentecostal||Troy|AL
 n358954943|Bells Chapel Church|31.9996|-85.9713|||Troy|AL
-n358954950|Bethel Baptist Church|31.8154|-85.9658|baptist||Troy|AL
+n358954950|Bethel Baptist Church|31.8154|-85.9658|baptist|300 Dr L.C. McMillian Ave|Troy|AL|36081|(334) 566-0152|http://TroyBethelMBC.com/
 n358954973|Beulah Baptist Church|31.7995|-85.9758|baptist||Troy|AL
-n358954992|Calvary Baptist Church|31.8166|-85.9716|baptist||Troy|AL
+n358954992|Calvary Baptist Church|31.8166|-85.9716|baptist|W Orange St|Troy|AL|36081|(334) 566-3760|http://www.calvarybaptist.org
 n358954997|Canaan Church|31.9032|-85.8236|||Troy|AL
 n358955014|Conecuh River Church of Christ|31.8479|-85.9972|churchofchrist||Troy|AL
-n358955029|First Baptist Church|31.8099|-85.9736|baptist||Troy|AL
-n358955031|First Methodist Church|31.8090|-85.9719|methodist||Troy|AL
-n358955033|First Missionary Baptist Church|31.8107|-85.9686|baptist||Troy|AL
-n358955036|First Presbyterian Church|31.7974|-85.9513|presbyterian||Troy|AL
+n358955029|First Baptist Church|31.8099|-85.9736|baptist|200 W College St|Troy|AL|36081|(334) 566-3600|http://www.troyfbc.org/
+n358955031|First Methodist Church|31.8090|-85.9719|methodist|213 N Three Notch St|Troy|AL|36081|(334) 566-4400|http://www.troyfirstmethodist.com/
+n358955033|First Missionary Baptist Church|31.8107|-85.9686|baptist|319 N Brundidge St|Troy|AL|36081|(334) 566-3905|http://www.fmbctroy.org/
+n358955036|First Presbyterian Church|31.7974|-85.9513|presbyterian|105 S George Wallace Dr|Troy|AL|36081|(334) 321-9064|http://www.troyfpc.com/
 n358955047|Gods Way Church|31.7604|-85.9619|||Troy|AL
 n358955051|Good Way Baptist Church|31.8129|-85.9719|baptist||Troy|AL
 n358955070|Joyce Methodist Episcopal Church|31.8090|-85.9638|methodist||Troy|AL
-n358955078|Lily Baptist church|31.8060|-85.9811|baptist||Troy|AL
+n358955078|Lily Baptist church|31.8060|-85.9811|baptist|199 Dean St|Troy|AL|36081|(334) 770-0175
 n358955082|Monticello Church|31.8243|-85.7830|||Troy|AL
 n358955085|Morning Star Baptist Church|31.8149|-85.9630|baptist||Troy|AL
-n358955097|Northside Baptist Church|31.8277|-85.9558|baptist||Troy|AL
+n358955097|Northside Baptist Church|31.8277|-85.9558|baptist|1540 N Three Notch St|Troy|AL|36081|(334) 566-2206|https://northsidedixon.com
 n358955107|Park Street Methodist Church|31.7990|-85.9644|methodist||Troy|AL
-n358955134|Saint Marks Episcopal Church|31.8104|-85.9777|episcopal||Troy|AL
+n358955134|Saint Marks Episcopal Church|31.8104|-85.9777|episcopal|401 W College St|Troy|AL|36081|(334) 566-2619|http://www.saintmarkstroy.org/
 n358955137|Saint Martin Catholic Church|31.8085|-85.8061|catholic||Brundidge|AL
 n358955139|Saint Peters Baptist Church|31.8046|-85.9650|baptist||Troy|AL
 n358955140|Second Baptist Church|31.8077|-85.9706|baptist||Troy|AL
 n358955145|Shilo Baptist Church|31.8096|-85.9647|baptist||Troy|AL
 n358955148|Shiloh Baptist Church|31.8039|-85.9708|baptist||Troy|AL
-n358955150|Southside Baptist Church|31.8018|-85.9652|baptist||Troy|AL
+n358955150|Southside Baptist Church|31.8018|-85.9652|baptist|522 S Brundidge St|Troy|AL|36081|(334) 566-2263|https://www.southsidetroy.com/
 n358955178|Whitewater Church|31.7057|-85.8941|||Brundidge|AL
-n358960364|Newville Baptist Church|31.4223|-85.3378|baptist||Newville|AL
+n358960364|Newville Baptist Church|31.4223|-85.3378|baptist|212 N Railroad St|Newville|AL|36353|(334) 889-4458|http://newville-baptist-church.placestars.com
 n358960439|Adams Street Baptist Church|31.2266|-85.3760|baptist||Dothan|AL
 n358960544|Coffee Springs Church of Christ|31.1730|-85.9138|churchofchrist||Coffee Springs|AL
 n358960549|Coffee Springs Methodist Church|31.1696|-85.9091|methodist||Coffee Springs|AL
 n358960556|First Baptist Church of Coffee Springs|31.1707|-85.9109|baptist||Coffee Springs|AL
 n358960563|Mount Carmel Primitive Baptist Church|31.1642|-85.9160|baptist||Coffee Springs|AL
-n358966467|Abbeville Methodist Church|31.5696|-85.2497|methodist||Abbeville|AL
+n358966467|Abbeville Methodist Church|31.5696|-85.2497|methodist|100 W Kelly|Abbeville|AL|36310|(334) 585-3121|https://www.abbevillemethodist.com/
 n358970068|Perote Church|31.9510|-85.7063|||Troy|AL
 n358970582|Church by Faith|31.2355|-85.3888|||Dothan|AL
-n358970641|Victoria Baptist Church|31.5316|-85.9388|baptist||New Brockton|AL
+n358970641|Victoria Baptist Church|31.5316|-85.9388|baptist|11750 Highway 125|New Brockton|AL|36323|(334) 897-5471|http://www.victoriabaptist.com
 n358970653|Clintonville Baptist Church|31.4143|-85.8913|baptist||New Brockton|AL
-n358970658|Cool Springs Baptist Church|31.2301|-85.8222|baptist||Enterprise|AL
-n358970670|Dorcas Baptist Church|31.5971|-85.9080|baptist||Troy|AL
-n358970675|Eanon Baptist Church|31.5188|-85.8627|baptist||Ozark|AL
-n358970677|El Bethel Church|31.4963|-85.8369|||Ozark|AL
+n358970658|Cool Springs Baptist Church|31.2301|-85.8222|baptist|3004 County Road 708|Enterprise|AL|36330|(334) 417-0172|http://www.coolspring.org
+n358970670|Dorcas Baptist Church|31.5971|-85.9080|baptist|1733 County Road 110|Troy|AL|36346|(334) 648-1113
+n358970675|Eanon Baptist Church|31.5188|-85.8627|baptist|3609 County Road 148|Ozark|AL|36351||http://eanonbaptist.org/
+n358970677|El Bethel Church|31.4963|-85.8369|pentecostal|11629 Highway 51|Ozark|AL|36351|(334) 894-2268|http://www.ag.org/
 n358970724|Little Elam Baptist Church|31.2318|-85.9791|baptist||Coffee Springs|AL
-n358970729|Macedonia Baptist Church|31.3406|-85.7766|baptist||Level Plains|AL
+n358970729|Macedonia Baptist Church|31.3406|-85.7766|baptist|4127 Rucker Blvd|Level Plains|AL|36330|(334) 347-7364|http://mbcofenterprise.org/
 n358970738|Grace Assembly of God Church|31.3057|-85.6504|pentecostal||Newton|AL
-n358970741|Mount Calvary Baptist Church|31.3632|-85.9944|baptist||New Brockton|AL
-n358970748|Mount Zion Baptist Church|31.3327|-85.8033|baptist||Enterprise|AL
-n358970759|New Home Baptist Church|31.2952|-85.9478|baptist||Enterprise|AL
-n358970769|New Sumnerhill Church|31.2931|-85.7269|||Daleville|AL
+n358970741|Mount Calvary Baptist Church|31.3632|-85.9944|baptist|970 Co Rd 528|New Brockton|AL|36351|(334) 894-5135
+n358970748|Mount Zion Baptist Church|31.3327|-85.8033|baptist|1705 Rucker Blvd|Enterprise|AL|36330|(334) 347-7678|http://mtzionpaducah.org
+n358970759|New Home Baptist Church|31.2952|-85.9478|baptist|43 Co Rd 620|Enterprise|AL|36330|(334) 347-3646|http://www.newhomebaptist.org/
+n358970769|New Sumnerhill Church|31.2931|-85.7269|baptist|88 St Mark's Dr|Daleville|AL|36322|(334) 406-1055
 n358970771|New Tabernacle Church|31.5138|-85.8063|||Ozark|AL
-n358970783|Pleasant Ridge Primitive Baptist Church|31.4874|-85.9708|baptist||New Brockton|AL
-n358970785|Pleasant Shade Baptist Church|31.3236|-85.8888|baptist||Enterprise|AL
-n358970789|Popular Springs Baptist Church|31.4029|-85.9141|baptist||New Brockton|AL
+n358970783|Pleasant Ridge Primitive Baptist Church|31.4874|-85.9708|baptist|3698 Co Rd 228|New Brockton|AL|36323
+n358970785|Pleasant Shade Baptist Church|31.3236|-85.8888|baptist|1891 Damascus Rd|Enterprise|AL|36330|(334) 347-5195|http://pleasantshade.org/
+n358970789|Popular Springs Baptist Church|31.4029|-85.9141|baptist|819 N John St|New Brockton|AL|36351|(334) 894-5082|http://poplarspringsbaptist.org
 n358970803|Saint John Baptist Church|31.5529|-85.8561|baptist||Ariton|AL
-n358970822|Union Grove Baptist Church|31.2338|-85.9258|baptist||Coffee Springs|AL
-n358970824|Union Grove Church|31.2588|-85.8430|||Enterprise|AL
+n358970822|Union Grove Baptist Church|31.2338|-85.9258|baptist|2525 County Road 643|Coffee Springs|AL|36316|(334) 393-4760|http://www.churchfinder.com/churches/al/chancellor/union-grove-baptist-church
+n358970824|Union Grove Church|31.2588|-85.8430|baptist|5333 Co Rd 708|Enterprise|AL|36330|(334) 308-1048
 n358970829|White Rock Church|31.6663|-85.9930|||Troy|AL
 n358970836|Ebenezer Church|31.4857|-85.7797|||Ozark|AL
-n358970846|Mount Zion Baptist Church|31.4825|-85.9173|baptist||New Brockton|AL
+n358970846|Mount Zion Baptist Church|31.4825|-85.9173|baptist|Co Rd 223|New Brockton|AL|36351
 n358970853|Pea River Baptist Church|31.4916|-85.8399|baptist||Ozark|AL
-n358972029|Greater Parks African Methodist Episcopal Chapel|31.2357|-85.4016|methodist||Dothan|AL|||||w
+n358972029|Greater Parks African Methodist Episcopal Chapel|31.2357|-85.4016|methodist|1000 Montana St|Dothan|AL|36303|(334) 671-2866|http://www.ame-church.com||w
 n358972144|Saint Peter African Methodist Episcopal Church|31.7076|-85.6039|methodist||Clio|AL
 n358972165|New Bethel African Methodist Episcopal Church|31.0343|-85.8791|methodist||Geneva|AL
 n358972204|Zion African Methodist Episcopal Church|31.2193|-85.3975|methodist||Dothan|AL
-n358972217|Saint Paul African Methodist Episcopal Church|31.8093|-85.9661|methodist||Troy|AL
+n358972217|Saint Paul African Methodist Episcopal Church|31.8093|-85.9661|methodist|608 E Academy St|Troy|AL|36081|(334) 566-3311
 n358974348|Immanuel Bible Church|31.0898|-85.5060|baptist||Malvern|AL
 n358974607|Lee Chapel|31.0105|-85.6330|||Graceville|AL
 n358974630|Lewis Chapel|31.7799|-85.3535|||Clayton|AL
-n358975065|Marvin Chapel Assembly of God Church|31.2077|-85.9897|pentecostal||Coffee Springs|AL
-n358975343|Mount Calvary Church|31.0253|-85.5157|||Graceville|AL
+n358975065|Marvin Chapel Assembly of God Church|31.2077|-85.9897|pentecostal|1021 Co Rd 625|Coffee Springs|AL|36318
+n358975343|Mount Calvary Church|31.0253|-85.5157||2376 Grady Garner Rd|Graceville|AL|36375|(410) 728-6720|http://www.mountcalvary.com/index.php
 n358975391|Mount Harmon Baptist Church|31.8869|-85.7078|baptist||Troy|AL
 n358975436|Mount Liberty Baptist Church|31.3060|-85.7747|baptist||Level Plains|AL
 n358975508|Mount Olive Church|31.9282|-85.4164|||Clayton|AL
 n358975568|Mount Pisgah Baptist Church|31.4532|-85.4266|baptist||Newville|AL
 n358975591|Mount Pleasant Church|31.8399|-85.5749|||Louisville|AL
-n358975665|Mount Zion Assembly of God Church|31.3093|-85.4519|pentecostal||Grimes|AL
-n358975880|New Hinson Baptist Church|31.0492|-85.5149|baptist||Graceville|AL
+n358975665|Mount Zion Assembly of God Church|31.3093|-85.4519|pentecostal|1078 County Road 112|Grimes|AL|36350|(334) 983-3963|https://mtzionag.churchcenter.com/pages/new-here
+n358975880|New Hinson Baptist Church|31.0492|-85.5149|baptist|1143 County Road 48|Graceville|AL|36375|(334) 886-3097|https://new-hinson-baptist-church.hub.biz/
 n358976027|New Teamon Baptist Church|31.0316|-85.5997|baptist||Graceville|AL
-n358976035|New Zion Freewill Baptist Church|31.3997|-85.2628|baptist||Newville|AL
-n358976299|Old Salem Church|31.4798|-85.7411|||Ozark|AL
-n358976315|Old Tabernacle Methodist Church|31.4952|-85.8369|methodist||Ozark|AL
+n358976035|New Zion Freewill Baptist Church|31.3997|-85.2628|baptist||Newville|AL|36345|(334) 693-5024|https://newzionfreewillbaptist.weebly.com
+n358976299|Old Salem Church|31.4798|-85.7411|baptist|2116 County Road 38|Ozark|AL|36360|(334) 774-1830
+n358976315|Old Tabernacle Methodist Church|31.4952|-85.8369|methodist|11596 AL-51|Ozark|AL|36351
 n358976342|Old Union Grove Church|31.9602|-85.6683|||Midway|AL
 n358976360|Old Zion Baptist Church|31.5541|-85.1800|baptist||Abbeville|AL
 n358976408|Panther Creek Baptist Church|31.1925|-85.5845|baptist||Dothan|AL
 n358976435|Paran Primitive Baptist Church|31.7657|-85.8991|baptist||Troy|AL
 n358976507|Pilgrim's Rest Baptist Church - East|31.0258|-85.1220|baptist||Malone|AL
-n358976509|Pilgrims Rest Church|31.2043|-85.5777|||Dothan|AL
+n358976509|Pilgrims Rest Church|31.2043|-85.5777|baptist|Cumbie Rd|Dothan|AL|36352|(904) 392-1309|https://pilgrimsrestbaptist.org/
 n358976541|Pine Hope Church|31.7332|-85.5463|||Louisville|AL
-n358976571|Piney Grove Primitive Baptist Church|31.3736|-85.3659|baptist||Headland|AL
+n358976571|Piney Grove Primitive Baptist Church|31.3736|-85.3659|baptist|1947 S Broad St|Headland|AL|36345|(334) 693-5700|http://www.PineyGrovePBC.org/
 n358976665|Pleasant Grove Primitive Baptist Church|31.4352|-85.5883|baptist||Ozark|AL
-n358976706|Pleasant Hill Baptist Church|31.0905|-85.1492|baptist||Dothan|AL
+n358976706|Pleasant Hill Baptist Church|31.0905|-85.1492|baptist|3245 S County 81 Rd|Dothan|AL|36343|(334) 522-3465|http://pleasanthillbc.org
 n358976713|Pleasant Hill Primitive Baptist Church|31.8593|-85.9511|baptist||Troy|AL
-n358976757|Pleasant Ridge Methodist Church|31.3020|-85.9323|methodist||Enterprise|AL
+n358976757|Pleasant Ridge Methodist Church|31.3020|-85.9323|methodist|3902 County Road 610|Enterprise|AL|36330||http://pleasant-ridge-united-methodist.e-zekielcms.com/
 n358976766|Pleasant Valley Missionary Baptist Church|31.1561|-85.8865|baptist||Coffee Springs|AL
-n358976797|Pondtown Church|31.0703|-85.7123|||Hartford|AL
-n358976888|Providence Missionary Baptist Church|31.2350|-85.7306|baptist||Clayhatchee|AL
+n358976797|Pondtown Church|31.0703|-85.7123||Pondtown Cemetery|Hartford|AL|36344|(334) 588-3468|http://pondtownchurch.com/
+n358976888|Providence Missionary Baptist Church|31.2350|-85.7306|baptist|10 Providence Ln|Clayhatchee|AL|36322|(334) 598-4987|https://pbc.churchtrac.com/
 n358976947|Ramer Church|31.0341|-85.3305|||Cottonwood|AL
 n358977320|Saint Jeans Church|31.6018|-85.4749|||Blue Springs|AL
 n358977460|Saint Pauls Church|31.8249|-85.3597|||Clayton|AL
@@ -445,9 +445,9 @@ n358977483|Salem Baptist Church|31.3696|-85.8385|baptist||Enterprise|AL
 n358977580|Sardis Methodist Church|31.2116|-85.8508|methodist||Coffee Springs|AL
 n358977583|Sardis Baptist Church|31.3500|-85.2382|baptist||Dothan|AL
 n358977585|Sardis Baptist Church|31.6164|-85.2822|baptist|1791 County Road 133|Abbeville|AL|36310|(334) 585-3850
-n358977649|Shady Grove Church|31.1483|-85.1769|||Ashford|AL
-n358977843|Smyrna Baptist Church|31.2286|-85.3343|baptist||Dothan|AL
-n358977933|Spring Hill Freewill Baptist Church|31.0988|-85.1194|baptist||Dothan|AL
+n358977649|Shady Grove Church|31.1483|-85.1769||355 S County Road 75|Ashford|AL|36370||https://www.chchurch.com/
+n358977843|Smyrna Baptist Church|31.2286|-85.3343|baptist|Huskey Rd|Dothan|AL|36303|(334) 792-6243|http://www.smyrnabaptistdothan.com/
+n358977933|Spring Hill Freewill Baptist Church|31.0988|-85.1194|baptist|2763 S Springhill Rd|Dothan|AL|36343|(334) 522-3394
 n358977976|Springfield Church|31.2216|-85.2335|||Ashford|AL
 n358978195|Tolbert Baptist Church|31.4307|-85.2802|baptist||Newville|AL
 n358978244|Triumph Church|31.0242|-85.1507|||Malone|AL
@@ -456,114 +456,114 @@ n358978333|Union Grove Church|31.9839|-85.6817|||Union Springs|AL
 n358978387|Union Hill Methodist Church|31.8374|-85.9275|methodist||Troy|AL
 n358978424|Union Springs Missionary Baptist Church|31.4566|-85.3493|baptist||Newville|AL
 n358978426|Union Springs Primitive Baptist Church|31.6877|-85.8877|baptist||Brundidge|AL
-n358978613|Wesley Chapel United Methodist Church|31.1179|-85.7879|methodist||Hartford|AL
+n358978613|Wesley Chapel United Methodist Church|31.1179|-85.7879|methodist|4844 Co Rd 41|Hartford|AL|36344|(334) 588-0734
 n358978615|Wesley Chapel Methodist Church|31.4099|-85.8472|methodist||Enterprise|AL
 n358978717|Williams Memorial Presbyterian Church|31.8924|-85.9458|presbyterian||Troy|AL
 n358978738|Woodland Grove Baptist Church|31.4546|-85.9666|baptist||New Brockton|AL
-n358978910|Mount Pleasant Baptist Church|31.2482|-85.8905|baptist||Enterprise|AL
-n358978914|Perdue Assembly of God Church|31.6057|-85.9666|pentecostal||Troy|AL
-n358978917|Roeton Baptist Church|31.5973|-85.8331|baptist||Ariton|AL
+n358978910|Mount Pleasant Baptist Church|31.2482|-85.8905|baptist|4015 AL-27|Enterprise|AL|36316|(334) 347-1305|http://www.ourmpbc.org/
+n358978914|Perdue Assembly of God Church|31.6057|-85.9666|pentecostal|2382 County Road 201|Troy|AL|36079|(334) 282-2475|http://www.thisisnlc.com/
+n358978917|Roeton Baptist Church|31.5973|-85.8331|baptist|6320 County Road 110|Ariton|AL|36010|(334) 735-2137
 n358980089|Christ Temple Outreach Ministries|31.5568|-85.1862||2836 State Highway 10 E|Abbeville|AL|36310
 n358980091|Church of Abbeville|31.6607|-85.3724|||Abbeville|AL
-n358980097|First Baptist Church|31.5630|-85.0905|baptist||Fort Gaines|AL
+n358980097|First Baptist Church|31.5630|-85.0905|baptist||Fort Gaines|AL|36373
 n358980111|Pentecostal Gospel Church|31.5941|-85.1127|pentecostal||Fort Gaines|AL
 n358980119|Philadelphia Church|31.4413|-85.2777|||Newville|AL
-n358980128|Saint Paul Church|31.6160|-85.1619|||Abbeville|AL
+n358980128|Saint Paul Church|31.6160|-85.1619|baptist|5058 Co Rd 46|Abbeville|AL|36373|(334) 585-1899
 n358980131|Hillcrest Baptist Church|31.4541|-85.6258|baptist||Ozark|AL
 n358980960|Capps Church|31.5032|-85.2994|||Abbeville|AL
-n358980977|Chalkhead Baptist Church|31.4095|-85.5526|baptist||Ozark|AL
+n358980977|Chalkhead Baptist Church|31.4095|-85.5526|baptist|495 County Road 35|Ozark|AL|36360|(334) 774-2814|http://www.chalkheadbaptist.com/
 n358981034|Old Friendship African Methodist Episcopal Church|31.6033|-85.0835|methodist||Fort Gaines|AL
 n358981194|Oakey Grove Baptist Church|31.4890|-85.2595|baptist||Abbeville|AL
 n358981214|Pilgrims Rest Freewill Baptist Church|31.5727|-85.1738|baptist||Abbeville|AL
-n358981221|Pleasant Hill United Methodist Church|31.4318|-85.6738|methodist||Ozark|AL
+n358981221|Pleasant Hill United Methodist Church|31.4318|-85.6738|methodist|2926 Andrews Ave|Ozark|AL|36360|(334) 774-5588
 n358981250|Saint Michaels Church|31.6515|-85.3905|||Abbeville|AL
-n358981389|First United Methodist Church of Ozark|31.4595|-85.6392|methodist||Ozark|AL
+n358981389|First United Methodist Church of Ozark|31.4595|-85.6392|methodist|167 E Broad St|Ozark|AL|36360|(334) 774-2569|https://firstozarkumc.org
 n358982027|First Baptist Church of Kelly|31.3274|-85.6438|baptist||Newton|AL
 n358982032|Holy Faith Mission Full Gospel Church|31.5429|-85.6747|pentecostal||Ozark|AL
 n358982036|Klondyke Baptist Church|31.3791|-85.6063|baptist||Newton|AL
-n358982039|Midland City Methodist|31.3180|-85.4940|methodist||Midland City|AL
-n358982044|Skipperville United Methodist Church|31.5583|-85.5465|methodist||Ozark|AL
+n358982039|Midland City Methodist|31.3180|-85.4940|methodist|1372 Hinton Waters Ave|Midland City|AL|36350|(334) 983-1409
+n358982044|Skipperville United Methodist Church|31.5583|-85.5465|methodist|5088 Highway 105|Ozark|AL|36374|(334) 774-3293|http://www.awfumc.org/churches/detail/23398
 n358982131|Advance Church of God|31.8882|-85.1499|pentecostal||Eufaula|AL
-n358982140|Browns Cathedral Church of God in Christ|31.8810|-85.1438|pentecostal||Eufaula|AL
-n358982145|Calvary Baptist Church|31.8760|-85.1480|baptist||Eufaula|AL
+n358982140|Browns Cathedral Church of God in Christ|31.8810|-85.1438|pentecostal|303 E Boundry St|Eufaula|AL|36027|(334) 687-8832
+n358982145|Calvary Baptist Church|31.8760|-85.1480|baptist|107 Baker Dr|Eufaula|AL|36027|(334) 687-3850|http://www.calvaryeufaula.com
 n358982150|Church of God|31.8860|-85.1438|pentecostal||Eufaula|AL
-n358982155|Church of the First Born of the Living God|31.8871|-85.1508|||Eufaula|AL
+n358982155|Church of the First Born of the Living God|31.8871|-85.1508||431 Russell St|Eufaula|AL|36027|(334) 687-4231|https://rosegardenfbc.wixsite.com/eufaula
 n358982168|First Freewill Baptist Church|31.8857|-85.1580|baptist||Eufaula|AL
-n358982178|New Mount Zion African Methodist Episcopal Church|31.8829|-85.1433|methodist||Eufaula|AL
-n358982187|Star Baptist Church|31.8813|-85.1585|baptist||Eufaula|AL
+n358982178|New Mount Zion African Methodist Episcopal Church|31.8829|-85.1433|methodist||Eufaula|AL|36027|(334) 232-4556
+n358982187|Star Baptist Church|31.8813|-85.1585|baptist|1300 Rivers Ave|Eufaula|AL|36027|(334) 687-9125|http://www.starbaptistchurch.org/
 n358982192|Texasville United Methodist Church|31.7151|-85.4232|methodist||Blue Springs|AL
 n358982197|Western Heights Missionary Baptist Church|31.8849|-85.1588|baptist||Eufaula|AL
 n358982201|Adams Chapel United Methodist Church|31.7195|-85.3839|methodist||Blue Springs|AL
 n358982207|Anderson Baptist Church|31.6774|-85.4841|baptist||Blue Springs|AL
-n358982221|Belcher Bethel Baptist Church|31.7674|-85.3149|baptist||Eufaula|AL
-n358982225|Bethel United Methodist Church|31.4737|-85.5105|methodist||Ozark|AL
-n358982231|Bethel Assembly of God Church|31.6041|-85.7049|pentecostal||Ariton|AL
+n358982221|Belcher Bethel Baptist Church|31.7674|-85.3149|baptist|68 Belcher Bethel Church Rd|Eufaula|AL|36027|(334) 618-6102|http://www.bbbc-bakerhill.com/
+n358982225|Bethel United Methodist Church|31.4737|-85.5105|methodist|6084 E County Road 36|Ozark|AL|36360|(334) 795-0199|http://bethelmethodistchurch.org/
+n358982231|Bethel Assembly of God Church|31.6041|-85.7049|pentecostal|7497 Highway 51|Ariton|AL|36311|(334) 762-2128
 n358982246|Campground Baptist Church|31.4187|-85.6790|baptist||Ozark|AL
 n358982260|Corinth Free Will Baptist Church|31.3958|-85.5027|baptist||Midland City|AL
-n358982265|Corinth Baptist Church|31.7077|-85.4699|baptist||Blue Springs|AL
+n358982265|Corinth Baptist Church|31.7077|-85.4699|baptist||Blue Springs|AL|36016
 n358982287|Dykes Baptist Church|31.8538|-85.6224|baptist||Louisville|AL
 n358982300|Evergreen Baptist Church|31.9207|-85.5928|baptist||Clayton|AL
-n358982319|Glad Tidings Assembly of God Church|31.6514|-85.5228|pentecostal||Blue Springs|AL
+n358982319|Glad Tidings Assembly of God Church|31.6514|-85.5228|pentecostal||Blue Springs|AL|36017|(334) 621-0059
 n358982343|Holmes Freewill Baptist Church|31.6374|-85.6786|baptist||Ariton|AL
 n358982348|Indian Creek Baptist Church|31.9861|-85.6506|baptist||Midway|AL
 n358982383|Magnolia United Methodist Church|31.6279|-85.4903|methodist||Blue Springs|AL
 n358982404|Mount Carmel United Methodist Church|31.4253|-85.4865|methodist||Dothan|AL
-n358982423|Mount Level Baptist Church|31.8885|-85.1613|baptist||Eufaula|AL
-n358982447|New Hope Baptist Church|31.5456|-85.4338|baptist||Abbeville|AL
+n358982423|Mount Level Baptist Church|31.8885|-85.1613|baptist|240 Laney Ave|Eufaula|AL|36027|(334) 687-4406
+n358982447|New Hope Baptist Church|31.5456|-85.4338|baptist|4239 CR-69|Abbeville|AL|36374|(334) 795-3511
 n358982475|Pine Level Baptist Church|31.7104|-85.5263|baptist||Blue Springs|AL
-n358982510|Pleasant Grove Baptist Church|31.5085|-85.7061|baptist||Ozark|AL
-n358982519|Pleasant Ridge United Methodist Church|31.5460|-85.7538|methodist||Ariton|AL
-n358982531|Pleasant Ridge Baptist Church|31.5762|-85.5978|baptist||Ozark|AL
+n358982510|Pleasant Grove Baptist Church|31.5085|-85.7061|baptist|1124 County Road 11|Ozark|AL|36360|(334) 774-8484|http://www.pleasantgroveozark.net/
+n358982519|Pleasant Ridge United Methodist Church|31.5460|-85.7538|methodist||Ariton|AL|36311||https://www.pleasantridgecommunitychurch.com/
+n358982531|Pleasant Ridge Baptist Church|31.5762|-85.5978|baptist|Co Rd 15|Ozark|AL|36311
 n358982547|Pleasant View Presbyterian Church|31.8058|-85.4046|presbyterian||Clayton|AL
 n358982553|Pond Bethel United Methodist Church|31.7199|-85.3308|methodist||Abbeville|AL
-n358982559|Post Oak Baptist Church|31.5124|-85.6540|baptist||Ozark|AL
+n358982559|Post Oak Baptist Church|31.5124|-85.6540|baptist|4108 N Union Ave|Ozark|AL|36360|(334) 774-5823
 n358982564|Post Oak United Methodist Church|31.5171|-85.6477|methodist||Ozark|AL
 n358982578|Rocky Mount Baptist Church|31.4796|-85.5999|baptist||Ozark|AL
-n358982587|Saint John African Methodist Episcopal Church|31.8832|-85.1510|methodist||Eufaula|AL
-n358982614|Southside Baptist Church|31.4171|-85.6128|baptist||Ozark|AL
+n358982587|Saint John African Methodist Episcopal Church|31.8832|-85.1510|methodist|901 Dale Rd|Eufaula|AL|36027|(334) 232-4535|http://stjohname.org/
+n358982614|Southside Baptist Church|31.4171|-85.6128|baptist|902 S Highway 123|Ozark|AL|36360|(334) 774-6911|https://youtube.com/@southsidebaptiststream8821
 n358982619|Street Memorial United Methodist Church|31.8991|-85.6113|methodist||Louisville|AL
 n358982626|Union Baptist Church|31.8396|-85.3994|baptist||Clayton|AL
-n358982652|Washington Street United Methodist Church|31.8880|-85.1457|methodist||Eufaula|AL|||||w
+n358982652|Washington Street United Methodist Church|31.8880|-85.1457|methodist|416 S Eufaula Ave|Eufaula|AL|36027|(334) 687-4574|https://www.washingtonstreetumceufaula.com/||w
 n358982658|Wesley Chapel United Methodist Church|31.5227|-85.4499|methodist||Ozark|AL
-n358982667|Zion Baptist Church|31.8854|-85.1494|baptist||Eufaula|AL
+n358982667|Zion Baptist Church|31.8854|-85.1494|baptist|624 Stevens Ave|Eufaula|AL|36027|(334) 616-7752|https://giv.li/iaqxp2
 n358982672|Edwin United Methodist Church|31.6660|-85.3738|methodist||Abbeville|AL
-n358982681|Asbury United Methodist Church|31.5129|-85.5442|methodist||Ozark|AL
-n358982686|Ewell Bible Baptist Church|31.4228|-85.5736|baptist||Ozark|AL
+n358982681|Asbury United Methodist Church|31.5129|-85.5442|methodist|2536 County Road 33|Ozark|AL|36360|(334) 774-1592|http://www.asburyumcmadison.com
+n358982686|Ewell Bible Baptist Church|31.4228|-85.5736|baptist|2443 E Highway 27|Ozark|AL|36360|(334) 774-4127|http://www.ewellbaptist.org/
 n358982691|Ewell Assembly of God Church|31.4313|-85.5508|pentecostal||Ozark|AL
 n358982695|Mabson United Methodist Church|31.4684|-85.5620|methodist||Ozark|AL
-n358982700|Morgan Baptist Church|31.5557|-85.5130|baptist||Ozark|AL
-n358982705|Rocky Head Baptist Church|31.5635|-85.7736|baptist||Ariton|AL
-n358983967|Hillcrest Baptist Church|31.3279|-85.8538|baptist||Enterprise|AL
-n358983972|Lee Street Baptist Church|31.3232|-85.8455|baptist||Enterprise|AL
-n358983976|New Brockton Baptist Church|31.3857|-85.9288|baptist||New Brockton|AL
-n358983983|Park Avenue Baptist Church|31.3077|-85.8483|baptist||Enterprise|AL
+n358982700|Morgan Baptist Church|31.5557|-85.5130|baptist|3797 Co Rd 333|Ozark|AL|36374|(334) 774-6360|http://morgan-baptist-church-asbury-usa.placestars.com/
+n358982705|Rocky Head Baptist Church|31.5635|-85.7736|baptist|1983 Highway 51|Ariton|AL|36311|(334) 740-6470|http://www.rockyhead.com/
+n358983967|Hillcrest Baptist Church|31.3279|-85.8538|baptist|500 Alberta St|Enterprise|AL|36330|(334) 347-2516|http://www.hbce.org/
+n358983972|Lee Street Baptist Church|31.3232|-85.8455|baptist|630 E Lee St|Enterprise|AL|36330|(334) 347-4981|http://www.LeeStreetBaptist.org/
+n358983976|New Brockton Baptist Church|31.3857|-85.9288|baptist|118 N Dawkins St|New Brockton|AL|36351|(334) 894-5339|http://www.newbrocktonumc.org/
+n358983983|Park Avenue Baptist Church|31.3077|-85.8483|baptist|300 E Park Ave|Enterprise|AL|36330|(334) 347-8264|http://www.theparkchurchenterprise.com/
 n358984217|Chapel of the Flags|31.3441|-85.7094|||Daleville|AL
 n358984222|Fifth Avenue Chapel|31.3266|-85.7152|||Daleville|AL
 n358985576|Community Church|31.1385|-85.5410|nondenom||Malvern|AL
-n358987457|El Bethel Baptist Church|31.1655|-85.8835|baptist||Coffee Springs|AL
+n358987457|El Bethel Baptist Church|31.1655|-85.8835|baptist|9432 AL-27|Coffee Springs|AL|36316|(334) 684-9544|https://www.elbethelbaptist.org/contact-us
 n358987548|Leddon Church|31.0499|-85.9350|||Geneva|AL
 n358987851|Tramp Church|31.1716|-85.8249|||Coffee Springs|AL
 n358994356|New Pilgrim Church|31.2429|-85.1691|||Columbia|AL
 n358994544|Carmel Church|31.7638|-85.8672|||Brundidge|AL
-n358994548|Mount Olive Church|31.6984|-85.8870|||Brundidge|AL
+n358994548|Mount Olive Church|31.6984|-85.8870||3933 Co Rd 3319|Brundidge|AL|36079
 n358994638|Elamville Church|31.6679|-85.6524|||Clio|AL
-n358994640|Emmanuel Church|31.6685|-85.6524|||Clio|AL
+n358994640|Emmanuel Church|31.6685|-85.6524|baptist||Clio|AL
 n358994645|Freemount African Methodist Episcopal Church|31.7982|-85.2413|methodist||Eufaula|AL
 n358994650|Lords Church|31.8624|-85.3874|||Clayton|AL
 n358994665|Triumph Church|31.6474|-85.6744|||Ariton|AL
 n358995114|First Independent All Nation Gospel Holy Church|31.7693|-85.9149|||Troy|AL
-n358995118|Fountain of Life Church|31.7719|-85.9180|||Troy|AL
-n358995121|Full Gospel Church|31.8338|-85.7124|pentecostal||Louisville|AL
+n358995118|Fountain of Life Church|31.7719|-85.9180||40 County Rd 5516|Troy|AL|36081|(334) 770-0254|http://www.cornerstoneoflife.org/
+n358995121|Full Gospel Church|31.8338|-85.7124|pentecostal|4281 County Road 6631|Louisville|AL|36005|(334) 735-5541
 n358995123|Full Gospel Church|31.9165|-85.9177|pentecostal||Troy|AL
 n358995184|Militant Pillar Ground of Truth Church|31.7546|-85.8008|||Brundidge|AL
 n358995229|Spring Hill Church|31.6554|-85.9544|||Troy|AL
-n358995478|Piney Grove Assembly of God Church|31.2396|-85.5708|pentecostal||Dothan|AL
-n358995783|Christian Home Church of Christ|31.2396|-85.6422|churchofchrist||Clayhatchee|AL
-n358995787|Enon Church|31.2164|-85.2771|||Cowarts|AL
+n358995478|Piney Grove Assembly of God Church|31.2396|-85.5708|pentecostal|206 S County Road 9|Dothan|AL|36352|(334) 692-3514|http://ag.org
+n358995783|Christian Home Church of Christ|31.2396|-85.6422|churchofchrist|463 W State Hwy 92|Clayhatchee|AL|36352|(334) 692-3837|https://christianhomechurchofchrist.com/
+n358995787|Enon Church|31.2164|-85.2771|churchofchrist|1366 Enon Rd|Cowarts|AL|36376|(334) 899-8085|http://enon.churchofchrist.info/
 n358996369|Carrs Chapel|31.8921|-85.8694|||Troy|AL
 n358996422|Greater Dunn Chapel|31.8874|-85.8797|||Troy|AL
-n358996520|Mount Olive Church|31.7927|-85.7573|||Brundidge|AL
-n358996522|Mount Scilla Church|31.9918|-85.4488|||Midway|AL
+n358996520|Mount Olive Church|31.7927|-85.7573|baptist|2708 AL-130|Brundidge|AL|36005|(334) 461-9230
+n358996522|Mount Scilla Church|31.9918|-85.4488|baptist|1432 County Road 49|Midway|AL|36053|(334) 529-4190
 n358996532|Murphys Chapel Church|31.9496|-85.9133|||Troy|AL
 n358996599|Saint Emmanuel Church|31.9452|-85.2344|||Eufaula|AL
 n358996627|Spring Hill Church|31.7762|-85.4685|||Louisville|AL
@@ -573,55 +573,441 @@ n358996728|Ceader Hill Church|31.9679|-85.2130|||Eufaula|AL
 n358997233|Mount Zion Church|31.9977|-85.7722|||Union Springs|AL
 n359001866|Echo United Methodist Church|31.4780|-85.4684|methodist||Ozark|AL
 n359001873|Freedom Church|31.4771|-85.6010|||Ozark|AL
-n359001883|Hosanna Church|31.3304|-85.7841|||Level Plains|AL
+n359001883|Hosanna Church|31.3304|-85.7841||502 County Road 17|Level Plains|AL|36330|(334) 701-2998|http://www.iglesiahosanna.org/
 n359001903|Logan Road Church|31.3824|-85.6394|||Ozark|AL
 n359001924|Mount Olive Church|31.5479|-85.7794|||Ariton|AL
 n359001932|New Covenant Church|31.2819|-85.5947|||Pinckard|AL
 n359001962|Omega Assembly of God Church|31.4799|-85.4652|pentecostal||Ozark|AL
 n359002034|True Light Church|31.2979|-85.7915|||Level Plains|AL
-n359004169|First Assembly of God Church|31.1011|-85.7037|pentecostal||Hartford|AL
-n359004173|Geneva Church of God and Christ|31.0345|-85.8722|pentecostal||Geneva|AL
-n359004176|Saint John Baptist Church|31.0357|-85.8735|baptist||Geneva|AL
-n359004179|Westside United Methodist Church|31.0488|-85.8883|methodist||Geneva|AL
-n359004183|Balkum Baptist Church|31.4154|-85.2269|baptist||Newville|AL
+n359004169|First Assembly of God Church|31.1011|-85.7037|pentecostal|506 W Burch St|Hartford|AL|36344
+n359004173|Geneva Church of God and Christ|31.0345|-85.8722|pentecostal|403 S Fulton St|Geneva|AL|36340|(334) 684-3822
+n359004176|Saint John Baptist Church|31.0357|-85.8735|baptist|204 E Promenade Ave|Geneva|AL|36340|(334) 684-3794|http://stjohnbaptistchurch.org
+n359004179|Westside United Methodist Church|31.0488|-85.8883|methodist|1010 W Maple Ave|Geneva|AL|36340|(334) 684-9653|http://www.umc.org
+n359004183|Balkum Baptist Church|31.4154|-85.2269|baptist|1153 County Road 55|Newville|AL|36345|(855) 685-0409|https://www.balkumbc.org
 n359004476|Abundant Life Center Church|31.7149|-85.8286|||Brundidge|AL
-n359004490|Community Church of God in Christ|31.7310|-85.8208|pentecostal||Brundidge|AL
-n359004502|New Jerusalem Holiness Church|31.7385|-85.8299|pentecostal||Brundidge|AL
-n359004507|Saint Paul United Methodist Church|31.7299|-85.8213|methodist||Brundidge|AL
-n359004550|Gods Way Baptist Church|31.7688|-85.9605|baptist||Troy|AL
+n359004490|Community Church of God in Christ|31.7310|-85.8208|pentecostal||Brundidge|AL|36010
+n359004502|New Jerusalem Holiness Church|31.7385|-85.8299|pentecostal||Brundidge|AL|36010|(334) 344-9715
+n359004507|Saint Paul United Methodist Church|31.7299|-85.8213|methodist|513 Galloway Rd|Brundidge|AL|36010|(334) 735-3804
+n359004550|Gods Way Baptist Church|31.7688|-85.9605|baptist|1100 Elba Hwy|Troy|AL|36079|(334) 566-3607|https://www.pikecountychristianacademy.com/
 n359004554|Greater Macedonia Miracle Temple|31.8260|-85.9577|||Troy|AL
 n359004556|Green Drive Baptist Church|31.8082|-85.9963|baptist||Troy|AL
-n359004563|McClure Town Church of God in Christ|31.8488|-85.9566|pentecostal||Troy|AL
+n359004563|McClure Town Church of God in Christ|31.8488|-85.9566|pentecostal|441 County Road 7749|Troy|AL|36081
 n359004566|New Life Church|31.8329|-85.9902|||Troy|AL
 n359004568|Outreach Endtime Deliverance Church|31.8556|-85.9963|pentecostal|22432 U.S. Highway 231|Troy|AL|36081
 n4642173225|Timbers Drive Church|31.1990|-85.4340|baptist|1461 Timbers Drive|Dothan|AL|36301|(334) 792-3316|https://www.timbersdrivechurch.org/||w
-n4642173226|Faith Deliverance Ministries of Brerachah|31.1998|-85.4188|pentecostal|1310 West Carroll Street|Dothan|AL|36301
+n4642173226|Faith Deliverance Ministries of Brerachah|31.1998|-85.4188|pentecostal|1310 West Carroll Street|Dothan|AL|36301|(334) 678-1744
 n4742535317|Power in the Word Ministries|31.2204|-85.3961|||Dothan|AL
 n4884487153|Wiregrass Church|31.2272|-85.4032||900 West Main Street|Dothan|AL|36301|(334) 678-6115|https://wiregrasschurch.org/|Su 09:30,11:00
 n6875643299|Southside Baptist Church Annex|31.8019|-85.9642|baptist|522 South Brundidge Street|Troy|AL
-n7607808682|God's Way Baptist Church|31.7498|-85.2247|baptist||Eufaula|AL
+n7607808682|God's Way Baptist Church|31.7498|-85.2247|baptist|271 Pleasant Hill Rd|Eufaula|AL|36027|(334) 687-2341|http://godwaybaptistchurch.placeweb.site
 n7607829466|Antioch Baptist Church|31.9385|-85.1363|baptist||Eufaula|AL
-n7607829467|Eufaula Church of Christ|31.9261|-85.1441|churchofchrist||Eufaula|AL|36072|(334) 687-6345|http://www.eufaulacofc.org/
+n7607829467|Eufaula Church of Christ|31.9261|-85.1441|churchofchrist|US-431|Eufaula|AL|36072|(334) 687-6345|http://www.eufaulacofc.org/
 n7690684536|Lighthouse Community Church|31.5713|-85.2815|nondenom|1328 U.S. Highway 431|Abbeville|AL|36310|||Su 10:30; We 18:00
-n9531180561|Corinth Baptist Church|31.0739|-85.5150|baptist||Malvern|AL
-n9531232104|Smithville Missionary Baptist Church|31.0977|-85.4171|baptist||Rehobeth|AL
+n9531180561|Corinth Baptist Church|31.0739|-85.5150|baptist||Malvern|AL||(334) 792-6062
+n9531232104|Smithville Missionary Baptist Church|31.0977|-85.4171|baptist|160 W Smithville Rd|Rehobeth|AL|36301|(334) 792-6547|http://www.smithvillebaptist.com
 n9536566098|Pansey Church of Christ|31.1641|-85.1564|churchofchrist||Ashford|AL
-n9536765804|Saint Mary Baptist Church|31.1437|-85.0882|baptist||Dothan|AL
+n9536765804|Saint Mary Baptist Church|31.1437|-85.0882|baptist|St Mary Rd|Dothan|AL|36343|(334) 522-3623
 n9537681347|Good Shepard Catholic Church|31.2942|-85.1077|catholic||Columbia|AL
 n9687338593|Friendship Assembly of God Church|31.1693|-85.4599|pentecostal||Taylor|AL
-n9687526728|Wicksburg Assembly of God Church|31.2056|-85.6178|pentecostal||Dothan|AL
+n9687526728|Wicksburg Assembly of God Church|31.2056|-85.6178|pentecostal|887 AL-103|Dothan|AL|36375|(334) 435-1968|https://www.wicksburgassembly.com
 n9717436939|Faith Deliverance Tabernacle|31.4145|-85.5512|pentecostal||Ozark|AL
 n9717491275|Friendship AME Church|31.3915|-85.5898|methodist||Ozark|AL
+o100348773635943|First Presbyterian Church|31.3127|-85.8504|presbyterian|100 Daleville Ave|Enterprise|AL|36330|(334) 347-9515|https://www.1stpreschurch.net/
+o101030643696203|Sardis Missionary Baptist|31.3550|-85.3393|baptist|115 County Road 238 # 299|Headland|AL|36345|(334) 693-5318|http://sardisbaptistchurch.org
+o10106888233273|Westview Baptist Church|31.3177|-85.8707|baptist|809 Damascus Rd|Enterprise|AL|36330|(334) 475-4247|https://give.tithe.ly/
+o101197639179372|Henry County Church of Christ|31.5644|-85.2813|churchofchrist|1706 US Hwy 431 S|Abbeville|AL|36310|(334) 379-4400
+o101512497464149|Trinity Life Church|31.8632|-85.3846||2827 Highway 30|Clayton|AL|36016|(334) 775-3154
+o101686222692837|Fellowship Baptist Church|31.4982|-85.3493|baptist|5651 AL-27|Newville|AL|36353|(334) 585-2399
+o102811929919456|Harvest Church|31.1910|-85.3818||200 Blissett Dr|Dothan|AL|36301|(334) 677-3816
+o103111330928600|Mt Sinai Baptist Church|31.4228|-85.3509|baptist|Ozark Rd|Newville|AL|36353|(334) 889-4578|http://mtsinai-baptistchurch.org
+o103122227800100|Haven of Grace Fellowship|31.3099|-85.6847||19 Price St|Daleville|AL|36322|(334) 598-8289|http://www.hgfdaleville.com/
+o103248757101130|The Well of Dothan Church|31.2218|-85.3945||213 W Crawford St|Dothan|AL|36301|(334) 500-0046
+o103503794879898|Willow Oaks Church of Christ|31.4256|-85.6553|churchofchrist|660 Willow Oaks Dr|Ozark|AL|36360|(334) 464-0415
+o103819872387947|Glory Nation Church|31.8166|-85.9686||1001 N Three Notch St|Troy|AL|36081
+o106575277352915|First Baptist Church Of Ashford|31.1848|-85.2379|baptist|411 3rd Ave|Ashford|AL|36312|(334) 899-3624
+o106715049251086|Episcopal Church of the Nativity|31.2250|-85.4072|episcopal|205 Holly Ln|Dothan|AL|36301|(334) 793-7616|http://www.nativitydothan.org/
+o107092863510743|Trinity Church - Geneva, Al|31.1022|-85.6961||2694 W Al-52|Geneva|AL|36340|(334) 684-1166|https://trinitygeneva.com/
+o107886254895524|Fellowship Baptist Church|31.8683|-85.2081|baptist|530 AL-30|Eufaula|AL|36027|(334) 687-7942|https://www.youtube.com/channel/UCsqMzRzTxzKi1FZ6PR5mDMQ
+o108152011500080|Grace Point|31.2760|-85.3913||3225 Headland Ave|Dothan|AL|36303|(334) 618-8239
+o109217329637168|New Believers International Church|31.2017|-85.3727||1307 Travis Rd|Dothan|AL|36301|(813) 601-6774|http://www.newbelieversinternationalchurch.com
+o109429232020688|Ozark Church of Christ|31.4695|-85.6355|churchofchrist|177 Myrtle Dr|Ozark|AL|36360|(334) 774-8680|http://ozarkalabamachurchofchrist.com/
+o109517983637201|Abbeville Memorial Church of God|31.5647|-85.2542|pentecostal|309 Pine St|Abbeville|AL|36310|(334) 585-9444|http://abbevillememorialchurchgod.placeweb.site
+o109747200545763|Hartford Highway Church of Christ|31.1901|-85.4550|churchofchrist|4186 Hartford Hwy|Taylor|AL|36305|(334) 618-6317|http://www.hartfordhighway.com/
+o110188115326026|First Assembly of God Church|31.0464|-85.8774|pentecostal|W Maple Ave|Geneva|AL|36340
+o110206544426353|Rocky Branch Congregational Holiness Church|31.3140|-85.4995|ucc|12260 CR-59|Midland City|AL|36350|(334) 794-7758
+o112176374168077|The GPKidz|31.3690|-85.8378||5730 Shellfield Rd|Enterprise|AL|36330||http://www.mygpchurch.com
+o113082312731615|Casa de Dios Puerta del Cielo|31.3396|-85.7799||3939 Rucker Blvd|Enterprise|AL|36330|(334) 390-1299||||es
+o113353131195260|New Life Church|31.2375|-85.4089||964 N Park Ave|Dothan|AL|36303|(334) 792-5433|http://www.nlcdothan.org/
+o114285165232670|Grace Missionary Baptist Church|31.2052|-85.3763|baptist|2330 County Road 18|Newville|AL|36353|(334) 797-3115|https://sites.google.com/site/gmbcdothan/
+o11542568682088|Dothan Messianic Worship Center|31.1661|-85.4162||2026 Campbellton Hwy|Dothan|AL|36301|(863) 397-8798
+o115925800107590|Ole Wretched Man Ministry|31.2201|-85.4311||2932 Ross Clark Cir|Dothan|AL|36301|(334) 316-2716
+o117185264812263|Jackson Chapel Church|31.5034|-85.2972||395 County Road 105|Headland|AL|36345|(334) 585-1165
+o117747578896306|Cowboy Church of Geneva|31.0451|-85.8269||CORNER OF HIGHWAY 52 & ANTIOCH DR|Hartford|AL|36344
+o119012404146998|Bible Way Cooljc|31.2673|-85.4148||2848 Denton Rd|Dothan|AL|36303|(334) 792-6832|http://www.biblewaydothan.com/
+o119852831580222|Enterprise First Assembly of God|31.3136|-85.8310|pentecostal|537 Boll Weevil Cir|Enterprise|AL|36330|(334) 347-8447|http://efa-enterprise-first-assembly.com
+o119953972622107|Hilton United Methodist Church|31.2943|-85.0654|methodist|406 S Old River Rd|Blakely|GA|39823
+o120195465560361|Restoration Pentecostal Ministries|31.1823|-85.4683|pentecostal|4359 S Brannon Stand Rd|Taylor|AL|36301|(334) 701-9382
+o121110587816603|Living Water Church|31.3592|-85.3306||824 E Main St|Headland|AL|36345||https://thelivingwaterchurch.com/
+o122267867434779|New Beginning Church|31.2218|-85.2337||1240 N County 55 Rd|Ashford|AL|36312|(334) 648-9454
+o122373853636883|Poplar Springs Baptist Church|31.2562|-85.2496|baptist|9317 E State Highway 52|Webb|AL|36376|(334) 792-4792
+o122466160339578|Greater Sardis Missionary Baptist Church|31.4581|-85.6505|baptist|707 W Reynolds St|Ozark|AL|36360|(334) 774-7111|http://gsmbc.com/
+o122932047456652|Iglesia Bautista PIBHE Alfa Y Omega|31.3075|-85.8469|baptist||Enterprise|AL||||||es
+o123319651409210|Fountain Living Water Ministries|31.3271|-85.8285||206 Apache Dr|Enterprise|AL|36330|(334) 475-4108
+o123418969382085|Midway Assembly of God|31.3324|-85.5351|pentecostal|37 Private Rd 1539|Pinckard|AL|36350|(334) 983-3692|http://midwayassembly.sermon.tv/
+o12471111315776|New Life Pentecostal Church|31.2971|-85.7907|pentecostal|3288 Co Rd 709|Enterprise|AL|36330|(334) 347-2890|http://www.nlpc.net/
+o12522328728423|Pleasant Hill Missionary Baptist Church|31.7950|-85.9648|baptist|CR-4425|Troy|AL|36010|(334) 735-5763|http://businessfinder.al.com/pleasant-hill-baptist-church-brundidge-al.html
+o125322787275736|Grace Temple Holiness Church|31.4318|-85.6330|pentecostal|333 Gunter St|Ozark|AL|36360|(334) 445-0721
+o125977713351267|Richland Baptist Church|31.8163|-85.8454|baptist||Banks|AL|||http://richland-baptist-church-richland-usa.placestars.com/
+o126242960267305|Outlet Ministries Christian Life Center|31.5759|-85.2823||2050 Industrial Park Rd|Abbeville|AL|36310|(334) 632-0424
+o126252685052517|Grimes United Methodist|31.3100|-85.4681|methodist|319 County Road 25|Midland City|AL|36350|(334) 983-3752|http://www.grimesumc.org/
+o12680706659470|First Missionary Baptist Church|31.8831|-85.1090|baptist|100 Clay St|Georgetown|GA|39854|(229) 334-9365
+o127782280355781|Total Restoration Ministry|31.3162|-85.4543||301 Broadway St|Dothan|AL|36303|(334) 983-1177
+o127844646225219|Emmanuel Temple Church|31.2345|-85.3889||314 Doris Ln|Dothan|AL|36303|(334) 793-9000|https://emmanuel-temple-church-al.hub.biz
+o1285800963642|CBA Christian Ministry Center|31.2085|-85.3660||1306 Ross Clark Cir|Dothan|AL|36301|(334) 699-2855|http://www.sabachurches.com/
+o128793905903971|Victory Tabernacle Church|31.3950|-85.9212||527 N John St|New Brockton|AL|36351|(334) 494-0793
+o12899955893039|Freedom Bible Church Of Enterprise|31.3374|-85.7834|nondenom|3690 Rucker Blvd|Enterprise|AL|36330|(305) 778-3635|http://www.freedombiblechurchent.com/
+o131198069900442|Ariton Baptist Church|31.5981|-85.7171|baptist|157 Atlantic Rd|Ariton|AL|36311|(334) 762-2523|http://www.aritonbc.org/
+o131712554140817|First Assembly of God|31.1812|-85.2447|pentecostal|120 Elmer Rd|Ashford|AL|36312|(334) 899-3567|http://www.ag.org/
+o131734009911616|New Beginnings Church|31.4683|-85.6550||24 W County Road 72|Ariton|AL|36311||https://newbeginningsfaith.com/
+o132352182492197|New Glorious Church of God|31.4081|-85.9869|pentecostal|314 County Road 263|Elba|AL|36323|(334) 894-2321|http://www.churchfinder.com/churches/al/elba/new-glorious-church-god
+o13240760383165|Dothan Tabernacle|31.2104|-85.4347||2867 Fortner St|Dothan|AL|36305|(334) 791-2347
+o132629948174928|Mt. Zion Missionsry Baptist|31.3219|-85.7916|baptist||Enterprise|AL
+o134077240233039|New Beginning Ministries International - Kingdom Life Center|31.2273|-85.4041||1000 W Main St|Dothan|AL|36301|(334) 635-0209|https://www.brandnewbeginning.org/
+o134673393635011|Freedom Christian Fellowship|31.0151|-85.7453||774 Burnt St|Black|AL|36314|(850) 557-2238
+o135493534390848|Faith Tabernacle Community|31.1946|-85.3782||1665 Coe Dairy Rd|Dothan|AL|36301|(334) 673-1769
+o136579347900746|Fresh Hope International Church|31.3018|-85.8353||501 Plaza Dr|Enterprise|AL|36330|(334) 406-3020|https://www.freshhopeEnterprise.net
+o136685082150582|Westside Church of Christ|31.4620|-85.6561|churchofchrist|968 Martin Luther King Jr Ave|Ozark|AL|36360|(334) 400-7328
+o138490072583627|New Freedom Church|31.2604|-85.2713||115 Depot St|Webb|AL|36376|(334) 435-6865|http://www.newfreedomchurch.org/
+o1386331720687|BBC Kids|31.3414|-85.9431|baptist|1805 County Road 533|New Brockton|AL|36351|(334) 894-2344
+o139673884733467|Shiloh Missionary Baptist Church|31.6324|-85.7445|baptist|4980 County Road 4430|Brundidge|AL|36010||http://www.shilohmissionarybapt.org/
+o139832697132582|Troy, AL- The Pentecostal Church of God|31.8086|-85.9672|pentecostal|406 E Walnut St|Troy|AL|36081|(334) 566-6601|http://www.pcg.org
+o140073312203810|Pilgrim Rest Church|31.6982|-85.2083||1318 CR-92|Abbeville|AL|36310
+o140768623862001|Midway Community Church|31.7872|-85.9675|nondenom|40 Shamrock Ln|Honoraville|AL|36042||http://www.midwaycommunitychurch.org/about-2/leadership/
+o140843305864022|Brown's Chapel|31.6136|-85.0474||315 Church St|Fort Gaines|GA|39851|(229) 768-3462
+o141709169965508|Joy Divine Apostolic Church|31.4561|-85.6388|pentecostal|144 E College St|Ozark|AL|36360|(334) 774-2050
+o142466554675814|Malvern Baptist Church|31.2359|-85.4763|baptist|101 Church St|Malvern|AL|36375||http://malvernbaptist.ca/em/our-staff.php
+o143790799136592|Pinckard Methodist Church|31.3096|-85.5457|methodist|196 Old Campbellton Hwy|Pinckard|AL|36371|(334) 983-3064|http://umc.org
+o14476173795660|Sola Baptist Church|31.2011|-85.3678|baptist|810 Hedstrom Dr|Dothan|AL|36301||https://solabaptistchurch.com/about
+o144795263639048|House of Prayer|31.2179|-85.3771||1100 Cabot St|Dothan|AL|36301|(334) 793-9236|https://www.chamberofcommerce.com/dothan-al/28490934-house-of-prayer
+o14489414714278|LivingHope Church - Dothan|31.2098|-85.3669||708 Haven Dr|Dothan|AL|36301|(701) 861-0295|https://livinghopedothan.weebly.com/
+o145351614170795|Antioch Baptist Church|31.3311|-85.6024|baptist|336 Florence St|Newton|AL|36352|(334) 299-3836|http://ambcnewtonal.org/
+o145607751321149|Iglesia Pentecostes Luz Y Verdad|31.1987|-85.4388|pentecostal|996 Prevatt Rd|Dothan|AL|36301|(334) 596-7673|http://iglesia-pentecostal-luz-y-verdad-dothan-al.business.site/|||es
+o146381849525014|Outreach For Souls Church|31.5710|-85.2518||200 W Williams St|Abbeville|AL|36310|(334) 585-3345
+o146726579752018|Victory Tabernacle|31.3839|-85.6389|pentecostal|3060 Dean Church Rd|Ozark|AL|36360|(334) 774-6555|http://victorytabernacle.com/
+o147498313640916|Empowered Worship Center|31.1851|-85.2341||500 Adams St|Ashford|AL|36312|(334) 648-0529
+o147605164444390|New Life In Jesus Ministry|31.2498|-85.3885||1924 Reeves St #230|Dothan|AL|36303|(334) 792-6690|https://www.chamberofcommerce.com
+o147941988302745|Tennille Road Church of Christ|31.6437|-85.8059|churchofchrist|133 County Rd 4430|Brundidge|AL|36010
+o148788340605717|Johns Chapel AME Church|31.3026|-85.8542|methodist|605 Geneva Hwy|Enterprise|AL|36330|(334) 393-2661|http://johnschapelamec.org
+o148950883010140|St Mark Amez Church|31.4589|-85.6503||155 Liberty Ave|Ozark|AL|36360|(334) 774-8174|http://www.stmarkamezion.com/
+o149743547209758|Grace Harvest Church|31.2247|-85.3985||475 W Main St|Dothan|AL|36301|(334) 794-7223|http://www.graceharvestchurch.com
+o151192775990576|New Birth Center Cogic|31.9216|-85.1934|pentecostal|2425 Fox Ridge Rd|Eufaula|AL|36027|(334) 687-0604|http://www.churchfinder.com/churches/al/eufaula/new-birth-center-cogic
+o153138223621524|The Greater Springfield Baptist Church|31.3819|-85.9273|baptist|307 S Mcgowan St|New Brockton|AL|36351|(334) 894-2110
+o153678299792792|Greater Shiloh Baptist Church|31.3558|-85.3372|baptist|12 Martin Luther King Dr|Headland|AL|36345|(334) 693-3590|http://www.greatershilohmbc.org/
+o153872352085596|Life Changers Worship Center|31.7884|-85.9639||1320 S Brundidge St|Troy|AL|36081|(334) 399-2637
+o154831058648027|Mt Olive Christian|31.2155|-85.3881||701 S Appletree St|Dothan|AL|36301|(334) 677-1410
+o155220832550566|Madrid Baptist Church|31.0353|-85.4018|baptist|283 Decatur Rd|Madrid|AL|36320|(334) 792-6495|http://www.madridbaptistchurch.org/
+o155997548029128|Word of Truth Family Church|31.4090|-85.6011||5474 US-231|Ozark|AL|36360|(888) 314-2282
+o156458648258311|Lighthouse Baptist Church|31.1042|-85.6806|baptist|698 Slocomb Rd|Hartford|AL|36344|(334) 723-4070|http://www.lbchartford.com/
+o157746507590430|First Assembly of God|31.2305|-85.4467|pentecostal|3615 W Main St|Dothan|AL|36305|(334) 793-4194|http://www.dothanfirstassembly.org
+o158992474717538|Church With U|31.3359|-85.8521||1032 Boll Weevil Cir|Enterprise|AL|36330|(334) 417-0231|http://www.churchwithu.com/
+o159456693486979|Landmark Baptist Church|31.2635|-85.4562|baptist|2008 John D Odom Rd|Dothan|AL|36303|(334) 792-4234|http://www.LBCDothan.wordpress.com/
+o160536934655723|Holiness With Christ|31.4160|-85.6112|pentecostal|123 S Painter Ave Ste G|Ozark|AL|36360|(334) 237-2292|http://holinesswithchrist.yolasite.com
+o160747003741405|St Peter AME Church|31.3533|-85.3352|methodist|401 Hollon St|Headland|AL|36345|(334) 693-9101|https://www.ame-church.com/
+o161893789082288|Church of Purpose|31.2031|-85.3971||1588 S Oates St|Dothan|AL|36301|(334) 246-1036|https://churchofpurpose.snappages.site/
+o16269948042892|College Avenue Church of Christ|31.3130|-85.8561|churchofchrist|211 W College St|Enterprise|AL|36330|(334) 347-8917|http://www.enterprisechurch.com/
+o163525856453646|Bethel AME Church-Hartford, Al|31.1069|-85.7009|methodist|500 N Ollie Glass Ave|Hartford|AL|36344|(334) 701-9318
+o164461437954726|Spirit Led Ministry|31.3146|-85.4572||239 Headquarters St|Napier Field|AL|36303|(334) 618-5497
+o166804430654342|Sanctuary Church Geneva|31.0188|-85.8924||301 S Ward St|Geneva|AL|36340|(334) 248-6052|http://sanctuarygeneva.com/
+o167127979271217|Temple Of Refuge Deliverance Ministries|31.6657|-85.6662|pentecostal|4232 Highway 51 S|Ariton|AL|36311|(334) 344-9305
+o168300228561731|Church on Boll Weevil Circle|31.3296|-85.8794|baptist|2017 Boll Weevil Cir|Enterprise|AL|36330|(334) 417-0343|https://www.youtube.com/@churchonbollweevilcircle742
+o169500880904174|Abbeville First Assembly of God|31.5608|-85.2483|pentecostal|203 Ash Dr|Abbeville|AL|36310|(334) 596-1619|http://www.AbbevilleFirstAssembly.org/
+o170469113291447|Sardis Baptist Church|31.2078|-85.5658|baptist|11901 Fortner St|Newton|AL|36352|(334) 692-3510
+o171195525594205|His Love Church of the Assemblies of God|31.1836|-85.4088|pentecostal|717 Campbellton Hwy|Dothan|AL|36301|(334) 794-2159|http://hislovechurch.com
+o173456805735719|Liberty Free Will Baptist Church|31.1631|-85.3449|baptist|2620 Eddins Rd|Dothan|AL|36301|(334) 886-9770
+o175782638706835|First True Outreach Ministries|31.2304|-85.3955||208 W Powell St|Dothan|AL|36303|(334) 678-6330
+o176690957225727|Dothan Baptist Church|31.1930|-85.4520|baptist|374 S Shady Ln|Dothan|AL|36305|(334) 712-4866
+o176763583047242|True Disciples Ministries|31.3529|-85.3435||26 E Main St|Headland|AL|36345|(334) 785-5168
+o177119547252878|Jesus Christ Church Of God|31.8709|-85.1566|pentecostal|1790 S Eufaula Ave|Eufaula|AL|36027
+o17770418946478|Cornerstone Church|31.2727|-85.4570||2685 John D Odom Rd|Dothan|AL|36303|(334) 983-1848|http://www.ccdothan.org/
+o178013292720892|Pinckard Baptist Church|31.3117|-85.5481|baptist|1312 AL-134|Pinckard|AL|36371|(334) 983-1125
+o180134697571899|Vision Korean Baptist Church|31.3078|-85.7164|baptist|136 Old Highway 134|Daleville|AL|36322|(334) 503-0369|https://vision-korean-baptist-church.hub.biz/|||ko
+o181172471241134|St. Matthias Anglican Church|31.2449|-85.4543|episcopal|108 Obrannan Park Dr|Dothan|AL|36303|(334) 714-3420|http://stmatthiasdothan.org/
+o181344270123476|Sweet Bethel Baptist Church|31.3086|-85.3498|baptist|701 Bethel Rd|Kinsey|AL|36345|(334) 693-5377|http://www.bit.ly/love2give
+o181381741445783|Connect Church|31.3847|-85.9277|pentecostal|303 E Mckinnon St|New Brockton|AL|36351|(334) 464-9996|http://lifeatconnect.church/
+o182638745173972|First Apostolic Church of Troy|31.7920|-85.9651|pentecostal|1114 S Brundidge St|Troy|AL|36081|(334) 672-7419|https://linktr.ee/facoftroy
+o183507892998153|Elam Baptist Christian Fellowship|31.8906|-85.5102|baptist|589 AL-239|Clayton|AL|36016|(334) 775-8723
+o183745107551972|Vision Ministries|31.2247|-85.3993||545 W Main St Ste 305|Dothan|AL|36301|(334) 671-0307|http://vision-ministries-inc.hub.biz
+o183836673657807|New Teamon Baptist Church|31.2330|-85.3982|baptist|3813 S County Road 85|Slocomb|AL|36375|(334) 886-2424
+o185958954146253|Living Covenant|31.3857|-85.6963||406 Ben St|Ozark|AL|36360|(334) 237-2480
+o186132848811397|Honeysuckle Road Congregation|31.2162|-85.4356||986 Honeysuckle Rd|Dothan|AL|36305|(334) 792-6285|http://hrcmember.tripod.com
+o186444312060322|Abundant Life Center of Hope|31.3103|-85.7124||247 N Daleville Ave|Daleville|AL|36322|(334) 347-4779|https://abundantlifecenterofhope.com/
+o186967400597269|Cottonwood First Baptist Church|31.0549|-85.3021|baptist|12702 Cottonwood Rd|Cottonwood|AL|36320|(334) 691-2249|https://www.fbccottonwood.org
+o187175257218620|Mt. Olive Church of Christ - Troy Alabama|31.8449|-85.9510|churchofchrist|468 County Road 7708|Troy|AL|36081|(334) 315-9717|http://mtolive.churchofchrist.info/
+o187316102768166|Lively Stones Ministries|31.4346|-85.6362||187 Parker Hills Dr|Ozark|AL|36360|(334) 774-1039
+o18766838273065|Greater Dothan Baptist Church|31.1842|-85.3785|baptist|2041 Mimosa Dr|Dothan|AL|36301|(334) 671-0711|http://www.forgottenpockets.org/
+o187970611655683|All Nations Family Worship Center|31.2817|-85.5948||2715 County Road 55|Newton|AL|36352|(334) 661-0757|http://www.anfwcconnect.com/
+o189657389649977|Evangelical Outreach Community Church - EOCC|31.2195|-85.3847|nondenom|601 E Lafayette St|Dothan|AL|36301|(334) 500-0194
+o189720350054003|First United Pentecostal|31.0180|-85.8921|pentecostal|301 S Ward St|Geneva|AL|36340|(334) 684-0414
+o190009473845533|New Bethel Baptist Church|31.7961|-85.5508|baptist|1752 Main St|Louisville|AL|36048|(334) 266-5898
+o190745868848191|Victory Family Church|31.2756|-85.3912||3225 Headland Ave|Dothan|AL|36303|(334) 446-4872|http://www.ilovemyvictory.com/
+o191267481772506|4cs Cowboy Church|31.3729|-85.9159||413 Byrd Mill Rd|New Brockton|AL|36351|(334) 494-5919
+o191518899883812|Hamilton Crossroads Church of Christ|31.6473|-85.8098|churchofchrist|74 County Road 4435|Brundidge|AL|36010|(334) 735-3646|https://www.hamiltoncrossroadscoc.com/
+o19230153828561|First United Methodist Church|31.1079|-85.5938|methodist|102 Commerce St|Slocomb|AL|36375|(334) 886-2897|http://www.umc.org/
+o192450829267531|Christ Community Church of God|31.3080|-85.8314|pentecostal|1303 E Park Ave|Enterprise|AL|36330|(334) 347-6118|http://www.christcommunityal.com/
+o193313084278385|Sanctuary Of Praise Ministries|31.3212|-85.4965|pentecostal|96 3rd St|Midland City|AL|36350|(334) 299-3896
+o19447271416249|La Cosecha United Ministries|31.1754|-85.4025||3518 S Oates St|Dothan|AL|36301|(334) 446-6146|https://www.youtube.com/@lacosechaunited8692
+o195731826750931|Grace Church|31.2451|-85.4179|episcopal|1401 N Cherokee Ave|Dothan|AL|36303|(334) 798-0000|http://www.gracechurchdothan.com/
+o197872223241599|Acts Church Christian Center, Inc.|31.2778|-85.4538||2937 Baggett Rd|Dothan|AL|36303|(334) 983-5188
+o198821988693127|Grace Baptist Church|31.4218|-85.6114|baptist|1955 Parker Dr|Ozark|AL|36360|(334) 774-2311|http://www.gbc-ozark.com
+o200961613253145|Mt. Pisgah Worship Center|31.8003|-85.9681||210 Normal Ave|Troy|AL|36081|(334) 770-1008|https://mpwc.adventistchurch.org/
+o201211633293398|Faith Assembly of God|31.3106|-85.8753|pentecostal|499 Meredith St|Enterprise|AL|36330|(334) 393-6620|http://www.ag.org/
+o201400676243356|Lakeside Christian Fellowship|31.6527|-85.1142||3834 County Road 97|Abbeville|AL|36310|(334) 585-3811|http://www.lcfabbeville.com/
+o201665850805390|Mt. Enon Baptist Church|31.3938|-85.4733|baptist|231 CR-515|Midland City|AL|36350
+o202474471588614|Wings Chapel|31.3221|-85.7210|||Fort Rucker|AL|36322|(334) 255-9566
+o202504521353073|The Gate Church|31.8936|-85.1386||410 E Broad St|Eufaula|AL|36027|(334) 687-4581|http://www.mygatechurch.com/
+o203276117621392|Shorterville Baptist Church|31.3442|-85.4506|baptist||Fort Gaines|GA|||http://www.sbc.net/church/6643-36373/shorterville-baptist-church
+o203788681425750|Headland Community Church|31.3512|-85.3431|nondenom|32 S Main St|Headland|AL|36345|(334) 237-3482
+o203890369639534|Life Chapel Ministries|31.1975|-85.4406||3148 Hartford Hwy|Dothan|AL|36305|(334) 790-0143
+o204298979063101|SHOCK Student Ministry|31.4962|-85.8357|pentecostal|11629 Highway 51|New Brockton|AL|36351|(334) 389-4291
+o205154001140290|Central Baptist Church|31.2028|-85.4360|baptist|1812 Honeysuckle Rd|Dothan|AL|36305|(334) 794-9214|http://www.centralbaptistdothan.org
+o20527654172371|New Shiloh Missionary Baptist Church|31.7992|-85.9650|baptist|717 Park St|Troy|AL|36081|(334) 566-7222|http://www.newshilohchurch.com
+o205333742668923|Pea Creek Missionary Baptist Church|31.8094|-85.6102|baptist|County Road 17|Louisville|AL|36048
+o205874594308076|Westgate Church of Christ|31.2402|-85.4357|churchofchrist|619 Westgate Pkwy|Dothan|AL|36303|(334) 793-2280|https://wcc.church
+o206435626753501|Living Word Tabernacle of Praise|31.3092|-85.8427|pentecostal|500 Mill Ave|Enterprise|AL|36330|(334) 494-4105
+o207081562932903|First Missionary Baptist Church|31.4542|-85.6488|baptist|724 Andrews Ave|Ozark|AL|36360|(334) 774-0240
+o207127084575730|Memorial Church of God In Christ|31.3889|-85.9350|pentecostal|117 Langston St|New Brockton|AL|36351|(334) 894-2130
+o207304478905068|Greater Zion Baptist Church|31.0488|-85.2991|baptist|345 Wood St|Cottonwood|AL|36320|(334) 691-3028|https://greater-zion-baptist-church-al.hub.biz/
+o207922672136992|Heritage Church|31.3337|-85.7979||2911 Rucker Blvd|Enterprise|AL|36330|(334) 347-1991|http://www.heritageenterprise.org/
+o208284639700267|Park Chapel AME Church Parsonage|31.2467|-85.4060|methodist|113 Aspen Cir|Dothan|AL|36303|(334) 792-5033|http://parkcentralchurch.org
+o209712924533119|Place Of Grace Church|31.1049|-85.5935||181 Railroad Ave|Slocomb|AL|36375|(334) 886-3932
+o210167431070731|South Brundidge Street Church of Christ|31.7971|-85.9665|churchofchrist|820 S Brundidge St|Troy|AL|36081|(334) 403-4223|http://sbschurchofchrist.com/
+o210291590566890|Ozark First Assembly|31.4661|-85.6125|pentecostal|170 Country Club Dr|Ozark|AL|36360|(334) 774-4941|http://www.ozarkfirstag.org
+o21125656437734|Living Waters Family Worship Center|31.0183|-85.8920||303 S Ward St|Geneva|AL|36340|(334) 867-0135
+o212034931204954|Repentance Church of God|31.8534|-85.1660|pentecostal|55 Edna St|Eufaula|AL|36027|(334) 687-0260
+o212097970660544|Pilgrim Rest Baptist Church|31.1756|-85.2306|baptist|104 Grimsley Dr|Ashford|AL|36312|(602) 258-0831|https://www.scribd.com/.../Pilgrim-s-Rest-Baptist-Church-Case
+o212374560406767|New Holy Temple Church Of God|31.0967|-85.5873|pentecostal|818 S State Highway 103|Slocomb|AL|36375|(334) 886-7441
+o212698124201998|Springhill Emmanual Church|31.6557|-85.9518||2561 AL-167|Brundidge|AL|36010|(334) 344-9631
+o213082083288862|Mt. Sinai Holiness Church|31.2962|-85.4480|pentecostal|1603 Napier Field Rd|Grimes|AL|36350
+o213349562534573|Sardis Free Will Baptist Church|31.8731|-85.2177|baptist|660 AL-30|Eufaula|AL|36027|(334) 687-9521|http://sardisfwbch.org/
+o213787764557859|Second Chance Outreach Ministries|31.5618|-85.2532||514 Kirkland St|Abbeville|AL|36310|(334) 575-5125
+o213967320304643|Reformation Church|31.3275|-85.5291||12544 US-231|Pinckard|AL|36350
+o214671443636584|Harvest Free Will Baptist Church|31.4373|-85.6659|baptist|1694 Deese Rd|Ozark|AL|36360|(334) 774-3706|http://www.harvestfwbministries.org
+o215493866146119|Georgetown United Methodist|31.8844|-85.1053|methodist|824 Church St|Georgetown|GA|39854|(706) 577-3994
+o216034216519630|Union Baptist Church|31.3072|-85.7078|baptist|4149 County Road 28|Slocomb|AL|36375||http://www.unionbaptistwsnc.org/
+o217855551006277|Shiloh Missionary Baptist Church|31.6293|-85.8242|baptist|4980 County Road 3328|Brundidge|AL|36010||http://www.shilohmissionarybapt.org/
+o218494847338397|The Bridge Church of Enterprise|31.3066|-85.8205|pentecostal|1601 E Park Ave|Enterprise|AL|36330|(334) 389-2416|http://www.bridgechurchenterprise.com/
+o219171830239206|Malvern New Life Church|31.1541|-85.5237||170 Newlife Rd|Slocomb|AL|36375|(334) 655-8263
+o219173766297465|Troy Church Of Christ|31.8087|-85.9731|churchofchrist|117 W Walnut St|Troy|AL|36081|(334) 309-6957|http://mtolive.churchofchrist.info/
+o2196136993651|The New Birth of Emmanuel Outreach Center|31.1057|-85.7005||310 W Kirkland St Ste 300|Hartford|AL|36344|(334) 588-2056|http://decisiononedebtrelief.com
+o219913218664769|United Christian Fellowship of Dothan|31.2191|-85.3897||208 E Lafayette St|Dothan|AL|36301|(334) 699-6760|http://www.ucfinternational.org/
+o220557211684312|Lily White Church|31.6985|-85.8869||3961 County Road 3319|Troy|AL|36079|(334) 735-9387
+o220792106175675|New Mt Moriah Missionary Baptist Church|31.2103|-85.3799|baptist|948 3rd Ave|Dothan|AL|36301|(334) 794-4282
+o22116814066079|7th United Holiness Church|31.2377|-85.3701|pentecostal|1101 Worthy Ave|Dothan|AL|36303|(334) 677-2991|https://www.yellowpages.com/dothan-al/mip/7th-united-holiness-church-7536613
+o221271050230282|St. Rose Baptist Church|31.5883|-85.5362|baptist|33 County Road 28|Skipperville|AL|36374
+o222222174252983|All Tribes Native American Indian Assembly of God|31.2955|-85.4769|pentecostal|1566 Alpha St|Midland City|AL|36350|(334) 237-8276|http://www.alltribesag.org/
+o222477694566004|Kingdom Empowerment Ministries|31.8905|-85.1385||227 S Forsyth Ave|Eufaula|AL|36027|(334) 232-4526|https://kingdom-empowerment-ministries-al-1.hub.biz/
+o223293205461733|Life Changers Christian Church|31.3098|-85.8510||102 Geneva Hwy|Enterprise|AL|36330
+o22346205872263|House of Prayer Church of God|31.4431|-85.6296|pentecostal|719 Matthews Ave|Ozark|AL|36360|(334) 790-3581
+o223544946953715|Now Faith Ministries Pentecostal Church|31.2200|-85.3740|pentecostal|103 6th Ave|Dothan|AL|36301|(334) 200-5620
+o22355059055520|New Hope Independent Holy Church of God|31.7289|-85.8175|pentecostal|715 N Main St|Brundidge|AL|36010
+o224577621341488|Church of God In Christ|31.6603|-85.3696|pentecostal|4338 County Road 75 N|Clopton|AL|36317|(334) 585-2114|http://www.churchofgod.cc
+o226111348618638|Faith Independent Baptist Church|31.3414|-85.7615|baptist|4481 Rucker Blvd|Enterprise|AL|36330|(334) 406-2774|http://www.faithibc.com/
+o226292199794232|Greater Holy Temple COGIC|31.3707|-85.9062|pentecostal|1447 US-84|New Brockton|AL|36351|(334) 697-4396|https://www.ghtcogic.org/
+o229779940232366|Vine Church|31.8307|-85.9939||450 US-231|Troy|AL|36079|(334) 566-9101|http://www.TheVineTroy.com/
+o230410995991770|Relevant Church|31.9386|-85.1350||1530 N Eufaula Ave|Eufaula|AL|36027
+o23046156053960|Sorrell Chapel|31.8026|-85.9580||105-293 Luther Dr|Troy|AL|36082
+o230565758350692|Bethesda Apostolic Faith Temple|31.2302|-85.3648|pentecostal|800 Lennox Ave|Dothan|AL|36303|(334) 791-8942
+o232716428695907|Faith Christian Center|31.4287|-85.6287||853 Lakeview Rd|Ozark|AL|36360|(334) 443-0295|http://Faithozark.church/
+o233571521239973|Southside Church of Christ|31.3055|-85.8537|churchofchrist|212 Ellis St|Enterprise|AL|36330|(334) 347-2084|https://www.youtube.com/channel/UCGe-_bzDTy1dy2_YcK7rpQg
+o234676695824927|St James Baptist Church|31.2174|-85.3959|baptist|511 S Lena St|Dothan|AL|36301|(334) 479-8510
+o23503790342894|The River Of Ozark Church|31.3788|-85.6063||3885 AL-123|Ozark|AL|36360|(334) 372-2299
+o235998021109982|First Holiness Church|31.2344|-85.3764|pentecostal|902 Webb Rd|Dothan|AL|36303|(334) 671-9581
+o236211464844655|Malvern Baptist Church|31.1385|-85.5199|baptist|161 Church St|Malvern|AL|36375|(334) 792-8409|http://www.malvernbaptistchurch.org.uk
+o237042689381707|Burdeshaw Street Baptist|31.2276|-85.3828|baptist|714 E Burdeshaw St|Dothan|AL|36303|(334) 793-7754|http://www.yellowpages.com/dothan-al/mip/burdeshaw-street-baptist-12239153
+o2371291196610|Church of God's Living Word|31.8939|-85.1374|pentecostal|126 Dr T V McCoo Blvd N|Eufaula|AL|36027|(229) 669-1625
+o238392119320808|Gateway Church|31.3381|-85.3672||1641 State Highway 134 W|Headland|AL|36345|(334) 547-0733|http://www.gatewaypeople.com/
+o238523038107742|New Life Ministries|31.2096|-85.3999||655 W Selma St|Dothan|AL|36301|(470) 476-7304|https://new-life-ministries-al-3.hub.biz/
+o23860858420583|Rhema Rock Church Dothan|31.2680|-85.3741||327 Roney Rd|Dothan|AL|36303|(334) 479-8652|https://linktr.ee/RhemaRockFamily
+o238686012702147|Oil of Joy Ministry|31.1836|-85.4085||717 Campbellton Hwy|Dothan|AL|36301|(334) 792-1438
+o239804257304094|Bethel Fellowship Church|31.2178|-85.4008||430 Fortner St|Dothan|AL|36301|(334) 446-1756
+o241317030296059|Geneva Worship Center|31.0455|-85.8988|nondenom|193 Goat Hill Rd|Geneva|AL|36340|(334) 470-1852|http://www.Genevaworshipcenter.com/
+o241468519665489|Trinity Church|31.0584|-85.8216||2694 AL-52|Hartford|AL|36340|(334) 684-1166|http://trinitygeneva.org
+o242011654008896|Pleasant Grove Baptist Church|31.5752|-85.2556|baptist|Forty Nine Eight Nine Co Rd Ninety Seven|Abbeville|AL|36310|(334) 792-1382
+o242152402363411|Church at the Crossing - Dothan, Al|31.2487|-85.3911||offices only - not Sunday location|Dothan|AL|36303|(334) 446-3774|http://www.churchatthecrossing.tv/
+o242547248401943|First Korean Baptist Church of Enterprise|31.3371|-85.7568|baptist|4922 Rucker Blvd|Enterprise|AL|36330|(334) 393-2023|http://www.ww12.firstkoreanbaptistchurch.org/|||ko
+o243470749569896|Iglesia el Calvario Dothan|31.2394|-85.4103||1864 Montgomery Hwy|Dothan|AL|36303|(334) 699-5182||||es
+o243494343583954|Troy Seventh-Day Adventist Church|31.7682|-85.9085|adventist|13332 US-231|Troy|AL|36081|(334) 566-0186|https://www.adventistdirectory.org
+o243767714770398|Southpoint Church|31.8429|-85.1635||159 Oaks Landing Dr|Eufaula|AL|36027|(334) 616-0808|http://www.southpoint-church.org/
+o245086940355982|The Pentecostal Church of God|31.8552|-85.0707|pentecostal|1039 S GA-39|Georgetown|GA|39854
+o246648338471091|Dothan Vineyard Church|31.2545|-85.4819|nondenom|150 Bethlehem Rd|Midland City|AL|36350|(334) 671-0093|http://www.dothanvineyard.com/
+o246712495489891|Abundant Life Christian Fellowship Church|31.4185|-85.6349||1649 Lakeview Rd|Ozark|AL|36360|(334) 443-0302
+o248279872076233|Crossroads Community Church|31.3021|-85.8351|nondenom|501 Plaza Dr Ste 211|Enterprise|AL|36330|(334) 347-3947|http://crossroadsenterprise.org
+o248387132320666|Greater Eternal Light Church|31.2564|-85.3746||2622 Kinsey Rd|Dothan|AL|36303|(334) 792-1273|https://www.eternallight.org/site
+o249632611281161|Stonebridge Church of God|31.4635|-85.6158|pentecostal|689 Skipperville Rd|Ozark|AL|36360|(334) 249-5925|http://stonebridge.org
+o249955090867953|Faith Baptist Church|31.2218|-85.3031|baptist|234 Olaff Rd|Cowarts|AL|36321|(334) 792-4247|http://www.faithbaptistcowarts.com/
+o250413353047916|Church of God By Faith|31.2206|-85.3860|pentecostal|211 S Ussery St|Dothan|AL|36301|(334) 671-9313|http://www.cogbf.org
+o250434385215844|Pleasant Grove Missionary Baptist|31.3092|-85.8124|baptist|805 Coppinville Rd|Enterprise|AL|36330|(334) 347-2987
+o251988900434985|The Kingdom Centers|31.2498|-85.3890||1924 Reeves St|Dothan|AL|36303|(334) 792-3330
+o252960077164973|Saint Peter Baptist Church|31.7845|-85.9550|baptist|310 Corman Ave|Troy|AL|36081|(334) 566-6050|http://thepetebaptistchurch.org
+o253127550086843|Deliverance Group|31.2265|-85.3923|pentecostal|104 E Adams St|Dothan|AL|36301
+o254314228357228|New Way Church|31.3611|-85.8749||3551 Salem Rd|Enterprise|AL|36330|(334) 489-4800|http://www.newwaychurchlife.org/
+o254326969126091|Sardis Missionary Baptist Church, Headland, Ala.|31.2322|-85.3661|baptist|115 County Road 238|Headland|AL|36345|(334) 693-5318|http://sardisbaptistchurch.org/
+o255303056737876|Solid Rock Deliverance Center|31.8780|-85.1544|pentecostal|1044 Dale Rd|Eufaula|AL|36027|(334) 687-0888
+o256984462598210|The Vine Church|31.7626|-85.9532||601 Enzor Rd|Troy|AL|36079|(334) 566-9101|http://www.thevinetroy.com
+o257326490272411|St Walden Mission Baptist Church|31.2031|-85.3971|baptist|1588 S Oates St|Dothan|AL|36301|(334) 699-1551
+o257417215749479|St Peter Baptist Church|31.5674|-85.2453|baptist|120 Girard St|Abbeville|AL|36310|(334) 585-3582|http://spbcvideos.blogspot.com
+o257810725477732|Midland City Baptist Church|31.3173|-85.4971|baptist|1188 Hinton Waters Ave|Midland City|AL|36350|(334) 237-9274|http://midlandcitybc.org/
+o257822038163303|New Bethel COGIC Of Enterprise|31.3120|-85.8638|pentecostal|401 Griswald St|Enterprise|AL|36330
+o258554536784025|Panther Creek FWB Church|31.0788|-85.5022||297 W Mulvern Hwy|Slocomb|AL|36375|(334) 790-4675
+o258671175273613|Grace Baptist Church|31.8563|-85.1772|baptist|9 Cheneyhatchee Dr|Eufaula|AL|36027|(334) 687-5397
+o259390800435682|Parks Chapel AME Church Capital Fund, Dothan AL.|31.2100|-85.3764|methodist|1053 E Selma St|Dothan|AL|36301|(334) 794-4811|https://local.yahoo.com/info-14822227-park-chapel-ame-church-Dothan
+o259441603172930|Revival For Lost Souls Church|31.7799|-85.5615||7 Highway 130|Louisville|AL|36048|(334) 266-5013
+o259915073772366|First United Methodist Church|31.3067|-85.7154|methodist|44 S Daleville Ave|Daleville|AL|36322|(334) 598-2684
+o260120277068531|Refuge Church|31.3079|-85.8217||1507 E Park Ave|Enterprise|AL|36330|(334) 245-3166
+o260790554626306|Newton First Assembly of God|31.3334|-85.5970|pentecostal|147 Edwards St|Newton|AL|36352|(334) 299-3896|https://www.newtonfirstassembly.com/
+o261258774242422|Christian Faith Fellowship Temple|31.4158|-85.6788||4081 Andrews Ave|Ozark|AL|36360|(334) 733-3085|http://www.christianfaithministries.net
+o261516353316920|Temple Of Refuge Deliverance Ministries|31.7050|-85.6188|pentecostal|4232 Highway 51 S|Ariton|AL|36311|(334) 344-9305
+o263570187221106|CPC Eufaula|31.9150|-85.1488||1136 N Eufaula Ave|Eufaula|AL|36027|(334) 687-0033|http://www.cpceufaula.com/
+o263762867653812|St. Mary's Baptist Church|31.3243|-85.8629|baptist|100 Dominey St|Enterprise|AL|36330|(334) 347-4221|https://saint-mary-s-baptist-church.hub.biz/
+o26466675461456|Union Hill Free Will Baptist Church|31.1147|-85.6113|baptist|1125 Hill St|Slocomb|AL|36375
+o265653139334143|Mount Olive Missionary Baptist Church|31.2913|-85.1087|baptist|202 Koonce St|Columbia|AL|36319|(334) 696-4122
+o266370768091265|City Church Dothan Assemblies of God|31.2102|-85.4026|pentecostal|836 W Selma St|Dothan|AL|36301|(334) 794-2405|http://www.citychurchdothan.com/
+o266771460575656|Iglesia Cristia Na|31.9205|-85.1475||1246 N Eufaula Ave|Eufaula|AL|36027|(334) 232-4778|https://www.bizapedia.com/al/iglesia-cristiana-de-eufaula.html|||es
+o266821657584487|Mt. Olive Youth Church|31.2349|-85.3797||723 Webb Rd|Dothan|AL|36303|(334) 792-3319|http://mountolive25.adventistchurchconnect.org/
+o267502492906628|Covenant Methodist Church|31.2316|-85.4455|methodist|3610 W Main St|Dothan|AL|36305|(334) 793-4440|http://covenantdothan.org/
+o26761436216220|Enterprise Primitive Baptist Church|31.3027|-85.8358|baptist|221 US-84 BUS|Enterprise|AL|36330||http://www.enterprisePBC.org/
+o270074289690097|Church Of God By Faith Inc|31.4555|-85.6490|pentecostal|214 King Ave|Ozark|AL|36360|(334) 774-9493
+o273811804493726|Pentecostal Church Tree of Life Inc.|31.4552|-85.6385|pentecostal|146 Martin St|Ozark|AL|36360|(334) 498-0212|http://pentecostal-church.mappop.com/
+o274124109706574|Christ Church International|31.1758|-85.4028||3500 S Oates St|Dothan|AL|36301|(334) 671-1150|http://www.ccidothan.org/
+o274943666087893|Gordon Baptist Church|31.1452|-85.0977|baptist|310 Leslie St|Gordon|AL|36343|(334) 718-7903
+o27564350012704|Springhill Community Church|31.6907|-85.9611|nondenom|241 CR-2296|Troy|AL|36079
+o276943970253286|Center Ridge Baptist Church|31.9524|-85.5506|baptist|822 CR-25|Midway|AL|36053|(334) 529-3440
+o279984033975995|Cottonwood First Assembly of God|31.0748|-85.3088|pentecostal|11271 Cottonwood Rd|Cottonwood|AL|36320|(334) 797-8894|http://www.cottonwoodfirst.com/
+o28238948863198|Union Missionary Baptist Church|31.7269|-85.8173|baptist|602 N Main St|Brundidge|AL|36010|(334) 672-1495|http://www.umbcbrundidge.com/
+o29337071901142|Stringer St AME Church|31.2337|-85.3725|methodist|1900 Stringer St|Dothan|AL|36303|(334) 479-8231|https://stringerstreetamec.com
+o30322046105004|Logos Baptist Church|31.1874|-85.4528|baptist|736 S Shady Ln|Dothan|AL|36301|(334) 803-0475|https://linktr.ee/logosdothan
+o30865661812526|Mount Mariah Baptist Church|31.8155|-85.4008|baptist|11 Mt Mariah Church Rd|Clayton|AL|36016|(334) 775-7100
+o31021468279143|Behold The Lamb Of God Ministries|31.2319|-85.3955||250 Chickasaw St|Dothan|AL|36303|(786) 261-5697|http://businessfinder.al.com/934412
+o32793915221965|Church Of Christ|31.1027|-85.7098|churchofchrist|801 W Commerce St|Hartford|AL|36344|(334) 714-1206
+o33804601376934|Iglesia Adventista del Séptimo Día Enterprise Hispana|31.3015|-85.8559|adventist|811 Geneva Hwy|Enterprise|AL|36330|(901) 569-3014||||es
+o34116577207122|Southside Commumity Church|31.8804|-85.1601||705 W Boundary St|Eufaula|AL|36027|(334) 695-0265
+o36956419809062|Abundant Life Holiness Church|31.3121|-85.9287|pentecostal|17568 AL-134|Enterprise|AL|36330|(334) 494-4344|https://www.alhcenterprise.com/
+o37272810830523|Baptist Bethel|31.3076|-85.6202|baptist|2291 County Road 31|Newton|AL|36352|(334) 299-0086
+o37370654225441|Beulah Baptist Church|31.1849|-85.0358|baptist|61 Beulah St|Jakin|GA|39832|(229) 372-4568|http://beulahbaptistchurch.org
+o37609810887639|Trinity Methodist Church|31.4540|-85.6259|methodist|246 Church Ave|Ozark|AL|36360|(334) 443-1296
+o37719093975102|ImmanuEl's Fountain Christian Fellowship|31.2083|-85.3798||1100 3rd Ave|Dothan|AL|36301|(334) 246-0607|http://www.ifcfgwu.org/
+o39541378847676|Church of the Highlands / Troy Campus|31.7984|-85.9571||601 University Ave|Troy|AL|36082|(205) 980-5577|https://www.churchofthehighlands.com/campuses/troy
+o40200806727284|Lighthouse Outreach Ministries|31.2397|-85.5438||9437 US-84|Newton|AL|36352|(334) 790-3477|http://lighthouseoutreachministries.com
+o40483365161187|Oakey Grove Freewill Baptist Church|31.7399|-85.3437|baptist|2632 AL-131|Clayton|AL|36016|(334) 687-7186
+o40681263440479|Love's Way Church|31.3231|-85.9023|pentecostal|19305 AL-134|Enterprise|AL|36330|(334) 393-6731|http://www.loveswayofenterprise.com
+o43148758723129|Daleville Church of God|31.3005|-85.7202|pentecostal|151 Industrial Blvd|Daleville|AL|36322|(334) 796-1119
+o44604642085728|Dothan Community Church|31.2704|-85.3902|nondenom|4390 Westgate Pkwy|Dothan|AL|36303|(334) 794-9464|http://www.dothancommunitychurch.com/
+o44663288997783|The Well|31.3144|-85.7116||561 N Daleville Ave|Daleville|AL|36322|(334) 504-4622
+o44782585806442|New Covenant Christian Fellowship|31.2698|-85.3768||3500 Reeves St|Dothan|AL|36303|(334) 714-1733
+o4519976447654|Primera Iglesia Bautista Hispana De En|31.3162|-85.8542|baptist|109 E Lee St|Enterprise|AL|36330|||||es
+o45271993476638|Victory Tabernacle Pentecostal|31.0958|-85.7131|pentecostal|10005 E State Highway 52|Hartford|AL|36344|(334) 588-2838|http://www.victorytabernacle.com/
+o45967432668627|New Beginning Universal|31.7205|-85.8155||106 N Main St|Brundidge|AL|36010|(334) 590-2325|https://www.facebook.com/profile.php
+o46179797939470|Promise Land Church|31.7395|-85.3434|||Clayton|AL
+o46341640251126|Epworth United Methodist Church|31.8655|-85.2012|methodist|440 AL-30|Eufaula|AL|36027|(334) 687-2145|http://www.umc.org
+o46957089207316|First Missionary Baptist Church, Newville, Al|31.4278|-85.3423|baptist|285 Lodge St|Newville|AL|36353
+o47625687637276|Church at the Grove|31.2580|-85.2798||7185 Old Webb Rd|Webb|AL|36376|(334) 673-7601
+o48416018807891|Iglesia Nuevo Comienzo|31.2141|-85.3930||805 S Oates St|Dothan|AL|36301|(706) 570-6735||||es
+o48829892664581|The Crossing Church|31.0326|-85.8629||617 S Commerce St|Geneva|AL|36340|(334) 248-3845|http://www.thecrossinggeneva.church/
+o50218989165893|Pleasant Hill Baptist|31.6906|-85.7672|baptist|2947 County Rd 4421|Brundidge|AL|36010|(334) 735-5763
+o50369149795349|Collegedale Church of Christ|31.7966|-85.9526|churchofchrist|701 John M Long Drive|Troy|AL|36082|(334) 566-7492|http://www.collegedalecoc.org
+o50748929332151|Mary Magdalene Baptist Church|31.5633|-85.2441|baptist|167 Girard St|Abbeville|AL|36310|(334) 585-3696
+o51176564605501|Living Waters Ministry|31.1060|-85.7027||190 McLeod Dr|Hartford|AL|36344|(334) 588-0243
+o52784667032010|Oil Of Joy Ministries Inc|31.2388|-85.4058||1561 Montgomery Hwy|Dothan|AL|36303|(334) 596-4499|https://oil-of-joy-ministry.hub.biz/
+o53210491196514|Sylverine Missionary Baptist|31.1796|-85.7995|baptist|468 Donnell St|Chancellor|AL|36316|(334) 588-2102
+o54036747351803|First Troy Seventh Day Adventist Church|31.8001|-85.9675|adventist|210 W Normal Ave|Troy|AL|36081|(334) 566-1060|http://www.adventist.org
+o54330498765496|Haw Hill Assembley Of God Church|31.6028|-85.8852||17996 Highway 125|Brundidge|AL|36010|(334) 735-5154|http://adcag.org/churches/listing/haw-hill-assembl
+o54602058385783|New Mt Zion Baptist|31.2572|-85.3748|baptist|2627 Kinsey Rd|Dothan|AL|36303|(334) 673-9770|https://new-mt-zion-baptist.hub.biz/
+o54719314509289|Faith Full Gospel Church|31.1035|-85.6688|pentecostal|12642 AL-52|Hartford|AL|36344|(334) 726-0220|https://www.faithfullgospel.org/aboutus.html
+o55056518400935|Morning Star Baptist Church|31.3095|-85.8532|baptist|117 Pledger St|Enterprise|AL|36330|(617) 298-0278|http://morningstarbaptistchurch.org
+o55150635776901|Grace Bible Church|31.7903|-85.9635|nondenom|1213 Park St|Troy|AL|36081||https://www.gbctroy.com/
+o552609006618|Pentecostal Outreach|31.3084|-85.8499|pentecostal|201 E Park Ave|Enterprise|AL|36330|(334) 347-7600
+o55697707832170|Cornerstone Church of God In Christ|31.2606|-85.4116|pentecostal|2410 Denton Rd|Dothan|AL|36303|(334) 803-0197
+o55898958109205|New Life International Pentecostal Church|31.2990|-85.8578|pentecostal|1079 Geneva Hwy|Enterprise|AL|36330|(334) 390-3402|https://new-life-int.org/
+o56114180260028|Macedonia Missionary Baptist Church|31.5087|-85.6501|baptist|AL-123|Ozark|AL|36360|(334) 445-2099
+o56267408387289|New Covenant Mission Ministries/ Bread of Life|31.8835|-85.1495||701 Stevens Ave|Eufaula|AL|36027|(334) 695-6552
+o56311903330513|Northside Assembly of God|31.2701|-85.3697|pentecostal|645 Roney Rd|Dothan|AL|36303|(334) 671-0308|http://Northsideassembly.net/
+o56425675080601|Shady Grove Assembly Of God|31.1633|-85.9513|pentecostal|1002 County Road 63|Coffee Springs|AL|36318|(334) 898-2805
+o57183754420773|Holy Temple Ministries|31.2219|-85.3948||217 W Crawford St|Dothan|AL|36301|(334) 677-4608
+o57422293835120|Church of Christ|31.3074|-85.7096|churchofchrist|277 AL-134|Daleville|AL|36322|(334) 598-2479|http://www.church-of-christ.org
+o58154738751539|Tabernacle Baptist Church|31.2352|-85.3889|baptist|409 E Stough St|Dothan|AL|36303|(334) 794-9187|http://tbckingsport.weebly.com/
+o58434137012976|Georgetown Church of Christ|31.8861|-85.1013|churchofchrist|307 Harrison St|Georgetown|GA|39854|(229) 334-3220|http://www.church-of-christ.org/
+o58627308809680|St. Michael's Episcopal Church|31.4444|-85.6482|episcopal|811 Camilla Ave|Ozark|AL|36360|(334) 733-5056|http://www.episcopalchurch.org/parish/st-michaels-episcopal-church-ozark-al
+o58638812130566|The Life Church Of Eufaula|31.8851|-85.1566||704 McNab St|Eufaula|AL|36027
+o59175170480669|Balkum Baptist Church Youth|31.3994|-85.2286|baptist|1153 CR-55|Headland|AL|36345|(334) 693-3717|http://www.balkumbc.org/
+o60414241828134|Madrid Methodist Church|31.0357|-85.3916|methodist|61 Vuelta St|Madrid|AL|36320|(334) 258-6475
+o62160206522416|Youngblood Temple COGIC|31.7992|-85.9696|pentecostal|108 Bula Rd|Troy|AL|36081||http://youngbloodtemplecogic.webs.com/
+o63015437716349|Pleasant Grove CME|31.7651|-85.9004||7 County Road 5520|Troy|AL|36081|(334) 219-3591|http://PGCME.ORG/
+o63281735849166|Pentecostal Deliverance Faith Temple #2|31.0543|-85.2976|pentecostal||Cottonwood|AL
+o63642399539026|Clayton First Assembly of God Church|31.8726|-85.4337|pentecostal|255 Eufaula Ave|Clayton|AL|36016|(334) 775-7253|http://www.ag.org
+o63956977332099|Primera Iglesia Cristiana De Eufaula|31.9205|-85.1471||1246 N Eufaula Ave|Eufaula|AL|36027|(334) 695-5623|https://linktr.ee/iglesiacristianadeeufaula|||es
+o64259308337038|The Church of Jesus Christ|31.3167|-85.8603||307 W Watts St|Enterprise|AL|36330|(334) 390-1748
+o64324330258930|FBC Geneva|31.0363|-85.8644||309 S Commerce St|Geneva|AL|36340|(334) 684-9910|http://www.fbcgeneva.org
+o64399137475814|New Attitude Christian Fellowship|31.2388|-85.4060||1579 Montgomery Hwy|Dothan|AL|36303|(334) 333-1569
+o64617384545792|Destiny Church Dothan|31.2507|-85.3880||1950 Reeves St|Dothan|AL|36303|(334) 792-5300|http://www.destinychurchinc.com
+o65032610415276|First United Methodist Church|31.3853|-85.9272|methodist|118 N Dawkins St|New Brockton|AL|36351|(334) 894-5339|http://www.umc.org
+o66319548230568|Haleburg United Methodist Church|31.4094|-85.1386|methodist|Co Rd 123|Haleburg|AL|36319|(334) 723-6728
+o66791632319171|St Luke United Methodist Church|31.3272|-85.8501|methodist|201 Heath|Enterprise|AL|36330|(334) 347-9023|http://www.stlukeenterprise.org/
+o67019590092510|Geneva Church of Christ|31.0485|-85.8828|churchofchrist|602 W Maple Ave|Geneva|AL|36340|(334) 684-3215
+o67028444307884|Mt Silla Baptist Church - Clayton|31.8526|-85.3997|baptist|1636 Bud Gary Rd|Clayton|AL|36016
+o67169303920104|The Grace Place Church|31.3696|-85.8375||5730 Shellfield Rd|Enterprise|AL|36330|(334) 347-5214|https://www.youtube.com/@GracePlaceChurch/streams
+o67227842670880|Taylor Baptist Church|31.1684|-85.4643|baptist|4156 Taylor Rd|Taylor|AL|36301|(334) 792-3533|http://www.taylorroad.org
+o68347200700727|Triumphant Cross Lutheran Church|31.2630|-85.4430|lutheran|2643 Murphy Mill Rd|Dothan|AL|36303|(334) 671-8282|https://holy.ghost.io/
+o68988272481181|Devco Baptist Church|31.0205|-85.8937|baptist|1008 Sizemore Hwy|Geneva|AL|36340|(334) 684-3430|https://devco-baptist-church.hub.biz/
+o69984563679486|Bethel Baptist Church|31.3085|-85.8348|baptist|1107 E Park Ave|Enterprise|AL|36330|(334) 389-1551|https://www.bethelbaptistenterprise.org/
+o70314221897525|Center Missionary Baptist Church|31.4674|-85.3282|baptist|4344 AL-173|Newville|AL|36353|(334) 889-4710
+o70418274947177|New Mount Pleasant Baptist Church Thompson Community|31.4146|-85.9619|baptist|439 W Railroad Ave|Union Springs|AL|36089
+o71065862611287|Mt Pleasant Baptist Church|31.8941|-85.8518|baptist|5797 CR-6600|Troy|AL|36081
+o71384380300957|Dothan Christian Fellowship|31.2645|-85.4559||2054 John D Odom Rd|Dothan|AL|36303|(334) 671-5083|https://dothanchristianfellowship.com
+o71454946927039|Friendship Baptist Church|31.3139|-85.8442|baptist|501 Friendship St|Enterprise|AL|36330|(334) 347-3161|http://fmbcenterprise.com/
+o71819126483215|Center Ridge Church|31.1732|-85.9153||530 Co Rd 56|Coffee Springs|AL|36318
+o7192218225253|Pleasant Grove AME Zion Church|31.4350|-85.5875|methodist|AL-27|Ozark|AL|36360|(334) 774-0360
+o72199006576962|Iglesia Rosa de Saron Int.|31.3038|-85.7247||188 Robert|Daleville|AL|36322|||||es
+o72731303710626|Oasis Worship Center|31.1900|-85.3752||208 Tv Rd|Dothan|AL|36301|(334) 803-0082|http://oasisdothan.church/
+o731418126845|Murphys Chapel United Methodist Church|31.9310|-85.9138|methodist||Troy|AL|||http://murphyschapel.org/
+o74603754232687|The Cathedral|31.3999|-85.9727|||Elba|AL|36323|(334) 208-3846
+o77531665816226|Harvest Church|31.4614|-85.6394||264 N Union Ave|Ozark|AL|36360
+o78294994445862|First Assembly of God|31.8699|-85.1520|pentecostal|250 State Docks Rd|Eufaula|AL|36027|(334) 687-4128|http://eufaulafirstag.org/
+o79350175772938|New Glorious COGIC|31.3127|-85.8370|pentecostal|314 County Road 263|Enterprise|AL|36323|(334) 894-2321|http://www.churchfinder.com/churches/al/elba/new-glorious-church-god
+o7937503403962|Troy Community Church|31.7767|-85.9990|nondenom|1300 Henderson Hwy|Troy|AL|36079|(334) 556-1835|http://troycommunitychurch.com/contact-troycc.php
+o79696607284853|Haleburg Baptist Church|31.4086|-85.1379|baptist|1114 Main St|Haleburg|AL|36319|(334) 696-4351|https://jba.church/project/haleburg-baptist-church
+o79709819484928|Banks Baptist Church|31.8154|-85.8421|baptist|31 E Troy St|Banks|AL|36005|(334) 672-6245
+o79925849682215|Daleville Heights Church of Christ|31.3141|-85.7065|churchofchrist|248 Donnell Blvd|Daleville|AL|36322|(334) 598-9000|https://daleville-heights-church-of-christ.hub.biz/
+o80138152619370|Ridgecrest Baptist Church|31.4369|-85.6612|baptist|1971 Deese Rd|Ozark|AL|36360|(334) 774-5610|http://www.RidgecrestBaptistOzark.org/
+o8061280999738|Korean Full Gospel Church|31.3370|-85.7906|pentecostal|3351 Lynn Rd|Enterprise|AL|36330|(334) 347-2255|http://koreanfullgospelchurch.placeweb.site/|||ko
+o82749916502147|Greater Bethlaham Missionary Baptist Church|31.3150|-85.4884|baptist|Bennett St|Midland City|AL|36350|(334) 983-6693|http://bbcdothan.com
+o84568337500377|Green Hill Presbyterian Church|31.3246|-85.8451|presbyterian|735 E Lee St|Enterprise|AL|36330|(334) 347-9530|http://www.greenhillpresbyterianchurch.org/
+o84675302323226|Faith Deliverance Full Gospel Holiness Church|31.2279|-85.3652|pentecostal||Dothan|AL||(334) 702-7246
+o88681087289034|Point of Praise Church|31.3306|-85.6402||32 Co Rd 415|Daleville|AL|36322|(334) 790-2726
+o89764287290036|Faithview Church|31.3293|-85.8587||216 Dauphin St|Enterprise|AL|36330|(334) 475-2828
+o89896811313892|Shiloh Missionary Baptist Church|31.3165|-85.4884|baptist|996 Delta St|Midland City|AL|36350|(334) 983-3067
+o90781241864097|Cottonwood Community Church|31.0532|-85.3030|nondenom|1331 Metcalf St|Cottonwood|AL|36320|(334) 691-2622
+o91888513679702|Antioch Baptist Church Cemetary|31.1155|-85.6768|baptist|1444 N State Highway 123|Hartford|AL|36344|(806) 884-9699|https://www.findagrave.com/cemetery/1981979/antioch-baptist-church-cemetery
+o92208744500624|Beth El Faith Church|31.3353|-85.7930||3180 Rucker Blvd|Enterprise|AL|36330|(334) 475-4156|https://beth-el-faith-church-al.hub.biz
+o92479632964883|Christian Life Church|31.9135|-85.1508||38 US-82|Eufaula|AL|36027|(334) 687-7757|http://www.clceufaula.com/
+o93178136220077|River Of Life Apostolic Church|31.8856|-85.1601|pentecostal|603 Pump Station Rd|Eufaula|AL|36027|(256) 476-8230
+o93438940529646|WhiteWater Missionary Baptist Church|31.3160|-85.8747|baptist||Enterprise|AL|||https://www.leagle.com/decision/1976472341So2d131_1468
+o94958998742348|Crossroads Baptist Church|31.2658|-85.4189|baptist|2574 Westgate Pkwy|Dothan|AL|36303|(334) 794-8202|http://www.crossroadsdothan.com/
+o95335764640877|United Methodist Church District|31.2246|-85.4363|methodist|172 Belmont Dr|Dothan|AL|36305|(334) 792-4259|http://alwfumf.org/contact
+o95838176133484|Geneva Presbyterian Church|31.0370|-85.8651|presbyterian|209 S Commerce St|Geneva|AL|36340|(334) 684-2131|http://www.genevachurch.org/main03
+o96544555060424|Grant Chapel AME Church|31.1804|-85.2330|methodist|418 7th Ave|Ashford|AL|36312|(334) 899-4187
+o96816014865050|New Life Christian Fellowship Church|31.7393|-85.7864||164 County Road 4409|Brundidge|AL|36010|(334) 536-0418|https://www.youtube.com/@dalevillechristianfellowsh8059/streams
+o97128914988545|Rainbow Meadows Baptist Church|31.2756|-85.4469|baptist|3480 Napier Field Rd|Dothan|AL|36303|(334) 983-6373|https://www.sbc.net/
+o98148642337266|Dothan Country Fellowship|31.1009|-85.4273||211 Johnny Murphy Rd|Dothan|AL|36301|(850) 693-0095|https://give.tithe.ly/
 r13243853|Ridgecrest Baptist Church|31.2144|-85.4112|baptist|1231 Fortner Street|Dothan|AL|36301|(334) 792-9406|https://www.rbcdothan.org/|Su 08:15,10:50
-r14615819|Bethel Baptist Church|31.1752|-85.3591|baptist||Dothan|AL
-r18677251|First Methodist Church|31.2276|-85.4105|methodist|1380 West Main Street|Dothan|AL||(334) 793-3555|https://www.fumcdothan.org/
-r6278840|First Baptist Church|31.8920|-85.1435|baptist||Eufaula|AL|||||w
+r14615819|Bethel Baptist Church|31.1752|-85.3591|baptist|3257 E Cottonwood Rd|Dothan|AL|36301|(334) 792-5908|http://www.bbcdothan.org/
+r18677251|First Methodist Church|31.2276|-85.4105|methodist|1380 West Main Street|Dothan|AL|36301|(334) 793-3555|https://www.fumcdothan.org/
+r6278840|First Baptist Church|31.8920|-85.1435|baptist|125 S Randolph Ave|Eufaula|AL|36027|(334) 687-2045|http://www.fbceufaula.org/||w
 r9527924|Saint Martin of Tours Catholic Church|31.7777|-85.9608|catholic|725 Elba Highway|Troy|AL|36079|(334) 566-2630|https://stmartinoftourscatholicchurch.com
 w1009956851|Ariton United Methodist Church|31.5912|-85.7251|methodist|5839 AL 51|Ariton|AL|36311
-w1018430444|Goodwater Church|31.2141|-85.6275|||Dothan|AL
+w1018430444|Goodwater Church|31.2141|-85.6275|baptist|AL-123|Dothan|AL|36352|(334) 692-3593|http://www.netministries.org/see/churches.exe/ch14367
 w1026457506|New Hope Church|31.0837|-85.4788|||Rehobeth|AL
 w1026461912|Brundidge Church of Christ|31.7096|-85.8240|churchofchrist||Brundidge|AL
-w1073599675|Bush Memorial Baptist Church|31.7859|-85.9537|baptist||Troy|AL
+w1073599675|Bush Memorial Baptist Church|31.7859|-85.9537|baptist|605 S George Wallace Dr|Troy|AL|36081|(334) 566-4141|http://www.bushbaptistchurch.org/
 w1079038929|Grace Episcopal Church|31.8772|-85.4499|episcopal||Clayton|AL
 w1081272055|Saint Johns Church|31.0476|-85.0421||5529 CR 95|Malone|AL
 w1084476530|Macedonia Baptist Church|31.6979|-85.0876|baptist||Fort Gaines|GA
@@ -629,95 +1015,95 @@ w1084477892|Poplar Springs Church|31.6080|-85.0917|||Fort Gaines|AL
 w1084480834|Eufala Church of God|31.7851|-85.1721|pentecostal|4097 Highway 431 South|Eufaula|AL|36027|(334) 687-4581|https://www.eufaulacog.org/|Su 10:45, 17:00; Tu 09:00; We 18:00
 w1084481538|White Oak United Methodist Church|31.7802|-85.1773|methodist|4180 Highway 431 South|Eufaula|AL|36027|(334) 687-5991
 w1084481836|Sandville Missionary Baptist Church|31.7690|-85.1913|baptist||Eufaula|AL
-w1084482267|Mount Olive Church|31.7455|-85.1564|||Eufaula|AL
+w1084482267|Mount Olive Church|31.7455|-85.1564|baptist|12466 AL-95|Eufaula|AL|36310|(334) 687-4333|http://www.mobcfamilylifecenter.webs.com/
 w1084482474|Chester Chapel Freewill Baptist Church|31.7197|-85.1792|baptist||Abbeville|AL
 w1084482554|Free Gift Church|31.7191|-85.1492|||Abbeville|AL
-w1084488605|Magnolia Bible Church|31.8529|-85.1659|nondenom||Eufaula|AL
-w1084488607|Cross Baptist Church|31.8544|-85.1675|baptist||Eufaula|AL
-w1084488610|Sardis Church|31.8512|-85.1657|||Eufaula|AL
+w1084488605|Magnolia Bible Church|31.8529|-85.1659|nondenom|55 Edna St|Eufaula|AL|36027|(334) 687-5720
+w1084488607|Cross Baptist Church|31.8544|-85.1675|baptist|33 Early St|Eufaula|AL|36027|(334) 232-4343|http://www.crossbaptisteufaula.com/
+w1084488610|Sardis Church|31.8512|-85.1657|baptist|Old Abbeville Hwy|Eufaula|AL|36027|(334) 687-5999|http://www.sardisbaptist.com
 w1084490366|Shiloh AME Church|31.8840|-85.3210|methodist||Eufaula|AL
-w1084493508|Mount Scilla Church|31.8551|-85.4014|||Clayton|AL
-w1086287441|Mount Nebo Church|31.0820|-85.0494||3090 CR 95|Dothan|AL
+w1084493508|Mount Scilla Church|31.8551|-85.4014|baptist|1636 Bud Gary Rd|Clayton|AL|36016|(334) 775-7900
+w1086287441|Mount Nebo Church|31.0820|-85.0494||3090 CR 95|Dothan|AL|36343|(334) 522-3476
 w1086287460|Jerusalem Church|31.0639|-85.0515||914 North Jerusalem Road|Dothan|AL
-w1090595465|Mount Gilead Baptist Church|31.2006|-85.4802|baptist|2864 South Brannon Stand Road|Dothan|AL|36305
-w1091112536|Rehobeth Church|31.1215|-85.4522|||Rehobeth|AL
+w1090595465|Mount Gilead Baptist Church|31.2006|-85.4802|baptist|2864 South Brannon Stand Road|Dothan|AL|36305|(334) 792-4842|http://mgbcdothan.com/
+w1091112536|Rehobeth Church|31.1215|-85.4522|baptist|4444 S State Hwy 605|Rehobeth|AL|36301|(334) 677-5893|http://rbcrehobeth.com/
 w1092211427|Williams Chapel Methodist Church|31.6978|-85.7709|methodist||Brundidge|AL
-w1092211431|Lily Hill Baptist Church|31.6981|-85.7677|baptist||Brundidge|AL
-w1092211698|Springfield Church|31.6727|-85.7602|||Brundidge|AL
+w1092211431|Lily Hill Baptist Church|31.6981|-85.7677|baptist|92 County Road 4420|Brundidge|AL|36010|(334) 735-2042|http://lily-hill-baptist-church.placestars.com
+w1092211698|Springfield Church|31.6727|-85.7602|baptist|4507 County Road 4421|Brundidge|AL|36010|(334) 735-2121|https://springfield-baptist-church.churchcenter.com/home
 w1092212004|Pleasant Hill Church|31.6621|-85.7635|||Ariton|AL
-w1092212122|Tennille Church|31.6232|-85.7669|||Ariton|AL
+w1092212122|Tennille Church|31.6232|-85.7669|methodist||Ariton|AL
 w1092213349|Hamilton Cross Roads Church of Christ|31.6425|-85.8073|churchofchrist||Brundidge|AL
-w1092213427|Mount Olive Church|31.6524|-85.8452|||Brundidge|AL
-w1092213651|Shady Grove Church|31.6686|-85.8303|||Brundidge|AL
+w1092213427|Mount Olive Church|31.6524|-85.8452|pentecostal|3820 AL-125|Brundidge|AL|36010|(334) 735-5074
+w1092213651|Shady Grove Church|31.6686|-85.8303|baptist|5375 AL-125|Brundidge|AL|36010|(334) 735-2130|http://shady-grove-church-victoria-usa.placestars.com
 w1092213763|New Zion Church|31.6733|-85.8134|||Brundidge|AL
-w1092215078|New Hope Missionary Baptist Church|31.7292|-85.8167|baptist||Brundidge|AL
-w1092215079|County Line Baptist Church|31.7279|-85.8190|baptist||Brundidge|AL
-w1092215342|Brundidge United Methodist Church|31.7213|-85.8155|methodist||Brundidge|AL
-w1092215345|Salem Baptist Church|31.7174|-85.8153|baptist||Brundidge|AL
+w1092215078|New Hope Missionary Baptist Church|31.7292|-85.8167|baptist|712 N Main St|Brundidge|AL|36010
+w1092215079|County Line Baptist Church|31.7279|-85.8190|baptist|227 Galloway Rd|Brundidge|AL|36010|(334) 735-0254|https://county-line-missionary-baptist-church-al-1.hub.biz/
+w1092215342|Brundidge United Methodist Church|31.7213|-85.8155|methodist|140 N Main St|Brundidge|AL|36010|(334) 735-3180|http://www.brundidgemethodistchurch.com/
+w1092215345|Salem Baptist Church|31.7174|-85.8153|baptist|217 S Main St|Brundidge|AL|36010|(334) 735-3409|http://www.salembaptist.com/
 w1092217651|Elam Church|31.6749|-85.6686|||Clio|AL
 w1092217654|Saint Louis Church|31.6710|-85.6618|||Clio|AL
 w1092217702|Sweet Oak Church|31.6651|-85.6662|||Clio|AL
 w1092217704|Elamville Assymbly of God|31.6685|-85.6617|pentecostal||Clio|AL
-w1092217808|Clio First Missionary Baptist Church|31.7021|-85.6129|baptist||Clio|AL
+w1092217808|Clio First Missionary Baptist Church|31.7021|-85.6129|baptist|3388 Elamville St|Clio|AL|36017|(334) 379-1755|https://sites.google.com/view/cfmbc/home
 w1092217886|Pea River Presbyterian Church|31.7385|-85.6030|presbyterian||Clio|AL|||||w
 w1092217894|Mount Zion Church|31.7543|-85.5886|||Louisville|AL
 w1100739461|Union Springs Free Will Baptist Church|31.1939|-85.1539|baptist||Ashford|AL
-w1102218094|Watermark Church|31.1819|-85.2497||103 Elmer Road|Ashford|AL|36312
+w1102218094|Watermark Church|31.1819|-85.2497||103 Elmer Road|Ashford|AL|36312|(334) 899-3624|https://watermarkchurch.churchcenter.com/people/forms/110213
 w1102988663|Pleasant Grove Church|31.1857|-85.2061|||Ashford|AL
-w1103046759|Wayside Baptist Church|31.1902|-85.2339|baptist|910 North Broadway Street|Ashford|AL
+w1103046759|Wayside Baptist Church|31.1902|-85.2339|baptist|910 North Broadway Street|Ashford|AL|36312|(334) 899-3465|https://wayside-baptist-church-al.hub.biz
 w1104445998|Mt. Carmel Missionary Baptist Church|31.1789|-85.2334|baptist||Ashford|AL
-w1109683743|Oakey Grove Church|31.2202|-85.1883|||Ashford|AL
+w1109683743|Oakey Grove Church|31.2202|-85.1883||County Rd 33|Ashford|AL|36312|(334) 899-8777
 w1179874714|Cowarts Assembly of God|31.1929|-85.3077|pentecostal||Cowarts|AL
-w1180285614|Riverview Baptist Church|31.8387|-85.9939|baptist||Troy|AL
-w1180295504|Park Memorial United Methodist Church|31.7768|-85.9605|methodist||Troy|AL
+w1180285614|Riverview Baptist Church|31.8387|-85.9939|baptist|828 US-231|Troy|AL|36081|(334) 566-6508|https://riverview-baptist-church-al-1.hub.biz
+w1180295504|Park Memorial United Methodist Church|31.7768|-85.9605|methodist|750 Elba Hwy|Troy|AL|36079|(334) 566-3881|https://parkmemorial.churchtrac.com/
 w1180505554|Greater Bethel A.M.E. Church|31.6121|-85.7965|methodist||Ariton|AL
 w1180505680|Jesus Christ Church of God the Bibleway|31.7169|-85.8302|pentecostal|7307 U.S. Highway 231 South|Brundidge|AL|36010|(334) 735-0499|https://www.jesuschristchurchofgodthebibleway.com/
-w1180505686|Brundidge Church of God|31.7080|-85.8249|pentecostal||Brundidge|AL
-w1180554324|West View Heights United Methodist Church|31.4433|-85.6496|methodist||Ozark|AL
-w1180554373|Saint Paul African Methodist Episcopal Church|31.4538|-85.6497|methodist||Ozark|AL
+w1180505686|Brundidge Church of God|31.7080|-85.8249|pentecostal|1001 US-231|Brundidge|AL|36010|(334) 672-0074
+w1180554324|West View Heights United Methodist Church|31.4433|-85.6496|methodist|512 Camilla Ave|Ozark|AL|36360|(334) 774-8547|http://www.umc.org
+w1180554373|Saint Paul African Methodist Episcopal Church|31.4538|-85.6497|methodist|774 E Andrews Ave|Ozark|AL|36360|(334) 445-0176|http://www.faithstreet.com/church/st-paul-a-dot-m-e-church-ozark-al
 w1180787246|Columbia Methodist Church|31.2922|-85.1096|methodist|108 East Church Street|Columbia|AL
 w1207578400|Prospect Baptist Church|31.7621|-85.4705|baptist|2013 County Road 43|Clayton|AL|36016
-w1213975910|Antioch Baptist Church|31.1311|-85.2156|baptist||Ashford|AL
-w1216664865|First United Methodist Church|31.3130|-85.8522|methodist|217 South Main Street|Enterprise|AL|36330||https://www.fmce.church/
+w1213975910|Antioch Baptist Church|31.1311|-85.2156|baptist|3250 S Rocky Creek Rd|Ashford|AL|36312|(334) 899-5664|http://www.antiochbaptist.org
+w1216664865|First United Methodist Church|31.3130|-85.8522|methodist|217 South Main Street|Enterprise|AL|36330|(334) 347-3467|https://www.fmce.church/
 w1220372152|Frith Hill Church|31.1284|-85.3115|||Dothan|AL
 w1222352659|Love Hill Church|31.1130|-85.2759|||Dothan|AL
 w1233967760|Saint Stephen Methodist Church|31.1448|-85.0868|methodist||Dothan|AL
 w1233967766|Shiloh Baptist Church|31.3081|-85.1893|baptist||Columbia|AL
-w1238157964|Higher Praise|31.1031|-85.6971|||Hartford|AL
-w1240090825|First United Methodist Church|31.1020|-85.6965|methodist||Hartford|AL
-w1240090827|Hartford Baptist Church|31.1014|-85.6957|baptist||Hartford|AL
+w1238157964|Higher Praise|31.1031|-85.6971||100 W Commerce St|Hartford|AL|36344||https://www.nonprofitfacts.com/AL/Higher-Praise-Ministries-Inc.html
+w1240090825|First United Methodist Church|31.1020|-85.6965|methodist|205 S 3rd Ave|Hartford|AL|36344|(334) 588-2255|http://www.hartfordfumc.org/
+w1240090827|Hartford Baptist Church|31.1014|-85.6957|baptist|105 E Burch St|Hartford|AL|36344|(334) 588-2236|http://hartfordbaptist.com/
 w1254507071|Clayton Missionary Baptist Church|31.0511|-85.2180|baptist||Cottonwood|AL
 w1258473690|Rocky Creek United Methodist Church|31.1166|-85.1994|methodist||Ashford|AL
 w1262664013|Mount Pleasant Primitive Baptist Church|31.1789|-85.3641|baptist|2901 East Cottonwood Road|Dothan|AL
-w1262664016|Trinity Lutheran Church|31.1772|-85.3612|lutheran|105 Luther Way|Dothan|AL
-w1263307215|Zebulon Church|31.9072|-85.8068|||Troy|AL
-w1302888179|Cloverdale Baptist Church|31.1924|-85.3906|baptist||Dothan|AL
-w1310946913|Pilgrim Home Baptist Church|31.2430|-85.6121|baptist||Dothan|AL
-w1314505831|Liberty Baptist Church|31.1629|-85.1768|baptist||Ashford|AL
-w1330809028|Memphis Baptist Church|31.1409|-85.3668|baptist||Dothan|AL
-w1335155953|First Methodist Church Eufaula|31.8908|-85.1452|methodist|101 East Barbour Street|Eufaula|AL||(334) 687-8227|https://www.fumceufaula.org/||w
+w1262664016|Trinity Lutheran Church|31.1772|-85.3612|lutheran|105 Luther Way|Dothan|AL|36301|(334) 792-9745|https://youtube.com/@trinitylcmsdothan5262
+w1263307215|Zebulon Church|31.9072|-85.8068||6892 AL-223|Troy|AL|36081
+w1302888179|Cloverdale Baptist Church|31.1924|-85.3906|baptist|806 Dexter St|Dothan|AL|36301|(334) 792-0059|http://www.cloverdaledothan.com/
+w1310946913|Pilgrim Home Baptist Church|31.2430|-85.6121|baptist|13534 US-84|Dothan|AL|36352|(334) 692-3024|http://www.pilgrimhomewicksburg.org/
+w1314505831|Liberty Baptist Church|31.1629|-85.1768|baptist|477 Liberty Rd|Ashford|AL|36370|(334) 899-4956|http://www.lbcpansey.org/
+w1330809028|Memphis Baptist Church|31.1409|-85.3668|baptist|4595 Eddins Rd|Dothan|AL|36301|(334) 677-5387|http://www.mbcdothan.com/
+w1335155953|First Methodist Church Eufaula|31.8908|-85.1452|methodist|101 East Barbour Street|Eufaula|AL|36027|(334) 687-8227|https://www.fumceufaula.org/||w
 w1337866889|Saint Peters Church|31.0248|-85.4578|||Graceville|AL
-w1341638272|Shady Grove Church|31.1483|-85.3898||3503 Hodgesville Road|Dothan|AL
-w1343926462|First Baptist Church|31.1102|-85.5939|baptist||Slocomb|AL
+w1341638272|Shady Grove Church|31.1483|-85.3898|baptist|3503 Hodgesville Road|Dothan|AL|36301|(334) 677-7445
+w1343926462|First Baptist Church|31.1102|-85.5939|baptist||Slocomb|AL||(334) 886-2200|http://www.fbcslocomb.org/
 w1347455877|Agape Powerhouse Church of God by Faith|31.1467|-85.0945|pentecostal||Dothan|AL
-w1347455879|A Family With a Heart for God Christian Church|31.1460|-85.0949|||Dothan|AL
+w1347455879|A Family With a Heart for God Christian Church|31.1460|-85.0949||649 Tifton Rd|Dothan|AL|36343|(334) 522-2058
 w1347679541|St. Joseph Baptist Church|31.1537|-85.1761|baptist||Ashford|AL
 w1381013936|Bluff Springs Baptist Church|31.1893|-85.2656|baptist||Ashford|AL
-w1419030761|Taylor Assembly of God Church|31.1454|-85.4625|pentecostal||Taylor|AL
+w1419030761|Taylor Assembly of God Church|31.1454|-85.4625|pentecostal|131 Rice Rd|Taylor|AL|36301|(334) 677-5257|https://give.tithe.ly/
 w1424277338|Pleasant Grove Church|31.0274|-85.4898|||Graceville|AL
 w1426938450|Little Vine Primitive Baptist Church|31.2065|-85.4356|baptist||Dothan|AL
 w1427240039|New Providence Baptist Church|31.0690|-85.4773|baptist||Rehobeth|AL
-w1428077038|Prince of Peace Lutheran Church|31.4359|-85.6677|lutheran|2454 West Andrews Avenue|Ozark|AL|36360
-w1430403739|First Presbyterian Church|31.2298|-85.4360|presbyterian||Dothan|AL
+w1428077038|Prince of Peace Lutheran Church|31.4359|-85.6677|lutheran|2454 West Andrews Avenue|Ozark|AL|36360|(334) 774-6758|http://princeofpeaceozark.org
+w1430403739|First Presbyterian Church|31.2298|-85.4360|presbyterian|3012 W Main St|Dothan|AL|36305|(334) 794-3128
 w1465626637|Ebenezer Baptist Church|31.8804|-85.8330|baptist||Troy|AL
 w1465630352|Union Hill Church|31.8417|-85.9505|||Troy|AL
-w1465631038|Antioch Church|31.8358|-85.8616|||Troy|AL
-w1465631917|Spring Hill Church|31.6909|-85.9611|||Troy|AL
+w1465631038|Antioch Church|31.8358|-85.8616|baptist|333 AL-223|Troy|AL|36005|(334) 243-5775|https://youtube.com/@antiochmissionarybaptistch2302
+w1465631917|Spring Hill Church|31.6909|-85.9611|baptist|64 County Rd 3350|Troy|AL|36079|(334) 566-4499
 w1465635095|Enon Church|31.8242|-85.7048|||Louisville|AL
 w1465639160|Sardis Church|31.7568|-85.7364|||Brundidge|AL
 w1465639544|Richland Baptist Church|31.7330|-85.7267|baptist||Brundidge|AL
 w1465640188|Ramah Primitive Baptist Church|31.8610|-85.7281|baptist||Troy|AL
-w1465641747|Saint Johns Church|31.6284|-85.8875|||Brundidge|AL
+w1465641747|Saint Johns Church|31.6284|-85.8875|baptist|2158 County Road 3341|Brundidge|AL|36010
 w1467735476|Mount Zion Church|31.6484|-85.2539|||Abbeville|AL
 w1467735534|Mount Enon Church|31.6660|-85.3757|||Abbeville|AL
 w1467735799|Liberty Methodist Church|31.6812|-85.2022|methodist||Abbeville|AL
@@ -725,75 +1111,75 @@ w1467735969|Union Freewill Baptist Church|31.5195|-85.1911|baptist||Abbeville|AL
 w1467736004|Union Church|31.4995|-85.2054|||Abbeville|AL
 w1467736212|New Prospect Freewill Baptist Church|31.6741|-85.4112|baptist||Blue Springs|AL
 w1467736248|Lawrenceville Missionary Baptist Church|31.6555|-85.2691|baptist||Abbeville|AL
-w1467736311|Shorterville Baptist Church|31.5619|-85.1068|baptist||Fort Gaines|AL
+w1467736311|Shorterville Baptist Church|31.5619|-85.1068|baptist|896 County Road 65|Fort Gaines|AL|36373|(334) 585-2644
 w1467736751|Fellowship Church|31.5041|-85.3393|||Abbeville|AL
-w1467736917|Old Center United Methodist Church|31.4838|-85.4101|methodist||Newville|AL
-w1467737039|Pleasant Grove Missionary Baptist Church|31.5611|-85.3259|baptist||Abbeville|AL
-w1467737192|County Line Primitive Baptist Church|31.7036|-85.2758|baptist||Abbeville|AL
-w1489039402|First Baptist Church|31.2942|-85.1110|baptist|200 North Main Street|Columbia|AL|||https://www.fbccolumbia.net/
-w1489195469|Saint James Church|31.8955|-85.1453|||Eufaula|AL|||||w
-w1491385282|First Baptist Church|31.3167|-85.8555|baptist||Enterprise|AL
-w1491400116|First Presbyterian Church|31.8948|-85.1434|presbyterian||Eufaula|AL|||||w
-w1491473082|First Baptist Church|31.3517|-85.3383|baptist||Headland|AL
-w1493550603|Cowarts Baptist Church|31.2010|-85.3059|baptist|2819 Jordan Avenue|Cowarts|AL
-w1493556016|Saint Elizabeth Missionary Baptist Church|31.0345|-85.8462|baptist||Eunola|AL
-w1493556726|Daleville Baptist Church|31.3106|-85.7078|baptist||Daleville|AL
-w1523635747|Headland United Methodist Church|31.3480|-85.3459|methodist||Headland|AL
+w1467736917|Old Center United Methodist Church|31.4838|-85.4101|methodist|764 Henry County 89|Newville|AL|36353
+w1467737039|Pleasant Grove Missionary Baptist Church|31.5611|-85.3259|baptist|2547 Co Rd 40|Abbeville|AL|36310|(334) 585-5255
+w1467737192|County Line Primitive Baptist Church|31.7036|-85.2758|baptist|7627 US-431|Abbeville|AL|36310
+w1489039402|First Baptist Church|31.2942|-85.1110|baptist|200 North Main Street|Columbia|AL|36319|(334) 696-4502|https://www.fbccolumbia.net/
+w1489195469|Saint James Church|31.8955|-85.1453|episcopal|100 St James Pl|Eufaula|AL|36027|(334) 687-3619|http://www.stjameschurcheufaula.com/||w
+w1491385282|First Baptist Church|31.3167|-85.8555|baptist|302 N Main St|Enterprise|AL|36330|(334) 393-5683|http://www.fbcenterprise.com
+w1491400116|First Presbyterian Church|31.8948|-85.1434|presbyterian|201 N Randolph Ave|Eufaula|AL|36027|(334) 687-2523|http://firstpresbyterianeufaula.org/||w
+w1491473082|First Baptist Church|31.3517|-85.3383|baptist|301 E Church St|Headland|AL|36345|(334) 693-3220|http://www.fbcheadland.com
+w1493550603|Cowarts Baptist Church|31.2010|-85.3059|baptist|2819 Jordan Avenue|Cowarts|AL|36321|(334) 794-2424|http://www.cowartsbaptist.com/
+w1493556016|Saint Elizabeth Missionary Baptist Church|31.0345|-85.8462|baptist|611 Florida St|Eunola|AL|36340|(334) 684-0355
+w1493556726|Daleville Baptist Church|31.3106|-85.7078|baptist|100 Donnell Blvd|Daleville|AL|36322|(334) 598-4530
+w1523635747|Headland United Methodist Church|31.3480|-85.3459|methodist|103 W King St|Headland|AL|36345|(334) 693-2956|http://www.headlandmethodist.com/
 w1528290719|Shiloh Word Fellowship Church|31.6405|-85.4376|||Blue Springs|AL
 w1528290729|Blue Springs Word of Truth Church|31.6805|-85.5397|||Blue Springs|AL
 w1528290730|Sykes Creek Baptist Church|31.6887|-85.5549|baptist||Blue Springs|AL
-w1530583622|Cedar Grove Church|31.3573|-85.5090|||Midland City|AL
+w1530583622|Cedar Grove Church|31.3573|-85.5090|baptist|2797 County Road 14|Midland City|AL|36350|(850) 896-9613
 w1536561957|Camp Springs Baptist Church|31.3796|-85.1592|baptist||Columbia|AL
-w1538420179|Ozark Baptist Church|31.4564|-85.6402|baptist|282 South Union Avenue|Ozark|AL||(334) 774-9381
-w1539120042|Kinsey Baptist Church|31.2956|-85.3448|baptist|6745 Walden Drive|Kinsey|AL
-w1539509549|Fadette Pentecostal Ministries Church|31.0475|-85.5382|pentecostal||Graceville|AL
+w1538420179|Ozark Baptist Church|31.4564|-85.6402|baptist|282 South Union Avenue|Ozark|AL|36360|(334) 774-9381|http://www.ozarkbaptist.org/
+w1539120042|Kinsey Baptist Church|31.2956|-85.3448|baptist|6745 Walden Drive|Kinsey|AL|36303|(334) 794-2561|http://Kinseybaptistchurch.org/
+w1539509549|Fadette Pentecostal Ministries Church|31.0475|-85.5382|pentecostal|5161 AL-103|Graceville|AL|36375|(334) 886-2102
 w1541187475|Madrid Assembly Of God|31.0348|-85.3902|pentecostal||Dothan|AL
-w1543231641|Georgetown Baptist Church|31.8826|-85.1017|baptist|196 High Street|Georgetown|GA||(229) 334-2042|||w
-w1544664288|Hodgesville Church|31.0835|-85.3710|||Dothan|AL
-w1545753559|Rocky Mount Church|31.8108|-85.3224|||Eufaula|AL
+w1543231641|Georgetown Baptist Church|31.8826|-85.1017|baptist|196 High Street|Georgetown|GA|39854|(229) 334-2042|http://www.brownbearsw.com/cal/georgetownbaptc||w
+w1544664288|Hodgesville Church|31.0835|-85.3710|baptist|11190 S County Road 33|Dothan|AL|36301|(334) 677-5523
+w1545753559|Rocky Mount Church|31.8108|-85.3224|methodist|962 County Road 79 S|Eufaula|AL|36027
 w1548929822|Reformation Church|31.4579|-85.6388|presbyterian|187 South East Avenue|Ozark|AL|36360
-w1584569563|Evergreen Presbyterian Church|31.2398|-85.4192|presbyterian|1103 North Pontiac Avenue|Dothan|AL||(334) 792-7898|https://www.evergreenpres.church/
-w211324262|Cornerstone Church of God is Christ|31.2605|-85.4116|methodist||Dothan|AL
-w422751005|Northview Christian Church|31.2479|-85.3874|||Dothan|AL|||https://www.nccfamily.org/
-w423858627|Mount Zion Baptist Church|31.6086|-85.7933|baptist||Ariton|AL
+w1584569563|Evergreen Presbyterian Church|31.2398|-85.4192|presbyterian|1103 North Pontiac Avenue|Dothan|AL|36303|(334) 792-7898|https://www.evergreenpres.church/
+w211324262|Cornerstone Church of God is Christ|31.2605|-85.4116|methodist|2410 Denton Rd|Dothan|AL|36303||http://clicks.superpages.com/ct/clickThrough
+w422751005|Northview Christian Church|31.2479|-85.3874||200 Dome Ln|Dothan|AL|36303|(334) 678-0404|https://www.nccfamily.org/
+w423858627|Mount Zion Baptist Church|31.6086|-85.7933|baptist|US Highway 231 and|Ariton|AL|36010|(334) 536-0220
 w423858634|New Salem Church|31.6078|-85.8006|||Ariton|AL
-w448738884|Pleasant Grove Baptist Church|31.8761|-85.2265|baptist||Eufaula|AL
+w448738884|Pleasant Grove Baptist Church|31.8761|-85.2265|baptist||Eufaula|AL|36016|(334) 687-2153
 w485358412|Greystone United Methodist Church|31.2060|-85.4588|methodist|4401 Fortner Street|Dothan|AL|36305|(334) 794-6725|http://www.greystonedothan.org/
 w485371972|Headland Presbyterian Church|31.2896|-85.3699|presbyterian||Kinsey|AL
-w485903902|Pathway Baptist Church|31.2232|-85.4579|baptist||Dothan|AL
-w520478742|Glory To Him Church|31.3884|-85.6964|nondenom|6193 West Andrews Avenue|Ozark|AL|36360|||Su 10:00, We 19:00
-w540284779|Open Door Baptist Church|31.3325|-85.8077|baptist|1509 Rucker Boulevard|Enterprise|AL
-w540284874|Adams Street Church of Christ|31.3129|-85.8662|churchofchrist|701 West Adams Street|Enterprise|AL
-w540286802|Parkview Baptist Church|31.8850|-85.1462|baptist|608 South Eufaula Avenue|Eufaula|AL|||https://parkvieweufaula.com/
-w540292517|Grace Baptist Church|31.2341|-85.4340|baptist|344 Westgate Parkway|Dothan|AL|||https://westgatechurch.family/
-w556263726|Greater Saint Paul Missionary Baptist Church|31.3157|-85.5481|baptist||Pinckard|AL||(334) 983-6096
+w485903902|Pathway Baptist Church|31.2232|-85.4579|baptist|3551 Flowers Chapel Rd|Dothan|AL|36305|(334) 677-2877|http://www.twitter.com/PBCDothan
+w520478742|Glory To Him Church|31.3884|-85.6964|nondenom|6193 West Andrews Avenue|Ozark|AL|36360|(334) 774-7677|http://www.gthchurch.com/|Su 10:00, We 19:00
+w540284779|Open Door Baptist Church|31.3325|-85.8077|baptist|1509 Rucker Boulevard|Enterprise|AL|36330|(334) 347-4983|https://odbaptist.com
+w540284874|Adams Street Church of Christ|31.3129|-85.8662|churchofchrist|701 West Adams Street|Enterprise|AL|36330|(334) 393-3714|http://www.church-of-christ.org
+w540286802|Parkview Baptist Church|31.8850|-85.1462|baptist|608 South Eufaula Avenue|Eufaula|AL|36027|(334) 687-2444|https://parkvieweufaula.com/
+w540292517|Grace Baptist Church|31.2341|-85.4340|baptist|344 Westgate Parkway|Dothan|AL|36303|(334) 794-2337|https://westgatechurch.family/
+w556263726|Greater Saint Paul Missionary Baptist Church|31.3157|-85.5481|baptist|356 Randolph St|Pinckard|AL|36371|(334) 983-6096|http://www.tuugo.us/Companies/greater-st-paul-missionary/0310005054410
 w556555795|Restoration Church|31.3079|-85.4942||14997 US Highway 231|Midland City|AL|36350|||Su 10:00-12:00, Su 17:00-18:00
-w621478189|Philadelphia Church|31.1596|-85.1175|||Dothan|AL
+w621478189|Philadelphia Church|31.1596|-85.1175|baptist|24 Philadelphia Rd|Dothan|AL|36343|(334) 522-3373|http://www.philadelphiabaptistchurch.com
 w660179203|Judson Missionary Baptist Church|31.6526|-85.1770|baptist||Abbeville|AL
 w663187474|Harvest Church|31.2102|-85.4316||2727 Fortner Street|Dothan|AL|36305|(334) 702-6555|https://www.harvestdothan.com/|Su 08:45,10:45
-w675522939|Faith Freewill Baptist Church|31.1880|-85.3789|baptist|2551 Third Avenue|Dothan|AL
+w675522939|Faith Freewill Baptist Church|31.1880|-85.3789|baptist|2551 Third Avenue|Dothan|AL|36301||http://www.pinehillsfwb.com/
 w675522947|Dothan First SDA Church|31.1885|-85.3739|adventist|2012 East Cottonwood Road|Dothan|AL|36301
-w686366933|Saint Columba Catholic Church|31.2291|-85.4295|catholic|2700 West Main Street|Dothan|AL|36301|(334) 793-5802
+w686366933|Saint Columba Catholic Church|31.2291|-85.4295|catholic|2700 West Main Street|Dothan|AL|36301|(334) 793-5802|http://www.stcolumbacatholic.com
 w686506346|Saint John the Evangelist Catholic Church|31.3277|-85.8521|catholic|123 Heath Street|Enterprise|AL|36330|(334) 347-6751|https://www.stjohnenterprise.org/
-w686507986|Holy Redeemer Catholic Church|31.8926|-85.1514|catholic|515 West Broad Street|Eufaula|AL|36027|(334) 687-3716|||w
+w686507986|Holy Redeemer Catholic Church|31.8926|-85.1514|catholic|515 West Broad Street|Eufaula|AL|36027|(334) 687-3716|http://catholiceufaula.org||w
 w686527719|Saint Mary Catholic Church|31.0391|-85.8668|catholic|100 South Commerce Street|Geneva|AL|36340|(334) 797-6920
-w686530226|Saint John Catholic Church|31.4438|-85.6486|catholic|475 Camilla Avenue|Ozark|AL|36361|(334) 774-6826
+w686530226|Saint John Catholic Church|31.4438|-85.6486|catholic|475 Camilla Avenue|Ozark|AL|36361|(334) 774-6826|http://sjccozark.weconnect.com
 w722793865|First Baptist Church|31.2246|-85.3965|baptist|300 West Main Street|Dothan|AL|36301|(334) 792-5117|https://www.fbcdothan.org/|Su 10:30|w
 w788003132|Mount Zion Church|31.7558|-85.0495|||Eufaula|GA
-w788003252|New Lowell Church|31.7301|-85.0916|||Eufaula|GA
+w788003252|New Lowell Church|31.7301|-85.0916|||Eufaula|GA|||https://www.newlifechurchgt.com/
 w788003343|New Hope Church|31.7470|-85.0798|||Eufaula|GA
 w788145301|Saint Pauls Church|31.8122|-85.0344|||Eufaula|GA
 w791308355|Emanuel AME Church|31.7203|-85.0469|methodist||Fort Gaines|GA
-w791366544|Fort Gaines United Methodist Church|31.6059|-85.0514|methodist||Fort Gaines|GA
+w791366544|Fort Gaines United Methodist Church|31.6059|-85.0514|methodist|120 Commerce St|Fort Gaines|GA|39851|(229) 768-2048|http://www.umc.org
 w791374272|Mount Zion Church|31.6474|-85.0425|||Fort Gaines|GA
-w799337697|Mount Gilead Church|31.6783|-85.0087|||Fort Gaines|GA
+w799337697|Mount Gilead Church|31.6783|-85.0087|baptist|808 Cottonhill Rd|Fort Gaines|GA|39851|(229) 768-3391|https://fortgaines.com/mt_gilead_baptist.html
 w799337720|Saint Peters Church|31.6776|-85.0464|||Fort Gaines|GA
 w803728394|Cannon Grove Church|31.6666|-85.0205|||Fort Gaines|GA
 w823711513|Trinity Baptist Church|31.3741|-85.3280|baptist|15786 U.S. Highway 431|Headland|AL|36345|(334) 693-3266|https://www.headlandalabama.com/southern-baptist/140-trinity-baptist-church|Su 11:00, 18:00
 w826613859|Dothan First Assembly|31.2302|-85.4463|nondenom|3615 West Main Street|Dothan|AL|36305|(334) 793-4149|https://dothan1st.org/
-w839538230|Hickory Grove Church|31.5787|-85.2229|||Abbeville|AL
-w839773019|Saint John AME Church|31.5763|-85.2637|methodist||Abbeville|AL
-w879821757|Beulah Hill Baptist Church|31.8171|-85.8416|baptist||Troy|AL
+w839538230|Hickory Grove Church|31.5787|-85.2229|baptist|939 Hickory Grove Rd|Abbeville|AL|36310|(334) 797-9335|http://www.hickorygrovefwb.org
+w839773019|Saint John AME Church|31.5763|-85.2637|methodist|109 St Johns Rd|Abbeville|AL|36310|(334) 585-4724|https://www.ame-church.com/
+w879821757|Beulah Hill Baptist Church|31.8171|-85.8416|baptist|63 Carl Simmons Dr|Troy|AL|36005|(334) 243-5588|http://bidasem.com
 w880044684|Bethel Baptist Church|31.7937|-85.8266|baptist||Brundidge|AL
 w880048505|Clayhill Church|31.7566|-85.8082|||Brundidge|AL
 w880049743|Sweet Pilgrim Church|31.7598|-85.7693|||Brundidge|AL
@@ -801,35 +1187,35 @@ w880051844|Shiloh Church|31.7814|-85.7481|||Brundidge|AL
 w880052902|Saint Lukes Church|31.7767|-85.6190|||Louisville|AL
 w880059363|Bethlehem Church|31.8147|-85.5304|||Louisville|AL
 w880059364|Salem Church|31.8151|-85.5278|||Louisville|AL
-w880065439|Clayton Baptist Church|31.8800|-85.4500|baptist||Clayton|AL
-w880065440|Clayton United Methodist Church|31.8810|-85.4501|methodist||Clayton|AL
-w893924686|First Baptist Church|31.0363|-85.8645|baptist||Geneva|AL
+w880065439|Clayton Baptist Church|31.8800|-85.4500|baptist|30 N Midway St|Clayton|AL|36016|(334) 775-3505|https://www.sbc.net/
+w880065440|Clayton United Methodist Church|31.8810|-85.4501|methodist|41 N Midway St|Clayton|AL|36016|(334) 775-3537
+w893924686|First Baptist Church|31.0363|-85.8645|baptist|309 S Commerce St|Geneva|AL|36340|(334) 684-9910|http://www.fbcgeneva.org/
 w894244866|Bellwood Church|31.1724|-85.7940|||Clayhatchee|AL
 w894244869|Silverene Church|31.1778|-85.7967|||Clayhatchee|AL
-w894244871|New Hope Church|31.1945|-85.8118|||Enterprise|AL
-w902515371|First Baptist Church|31.5683|-85.2497|baptist||Abbeville|AL
-w946895876|Selma Baptist Church|31.1906|-85.4203|baptist||Dothan|AL|||||w
+w894244871|New Hope Church|31.1945|-85.8118|baptist|1588 New Hope Rd|Enterprise|AL|36316|(334) 588-2020
+w902515371|First Baptist Church|31.5683|-85.2497|baptist|100 Columbia Rd|Abbeville|AL|36310|(334) 585-2367|http://www.fbcabbeville.net/
+w946895876|Selma Baptist Church|31.1906|-85.4203|baptist|3255 S Park Ave|Dothan|AL|36301|(334) 793-4602|https://selmadothan.church/||w
 w946897471|First Church of God|31.1946|-85.3786|pentecostal||Dothan|AL
-w946906952|Abundant Life Assembly of God|31.1921|-85.3572|pentecostal|996 Prevatt Road|Dothan|AL|||||w
-w946909884|Berean Baptist Church|31.1974|-85.3766|baptist||Dothan|AL
+w946906952|Abundant Life Assembly of God|31.1921|-85.3572|pentecostal|996 Prevatt Road|Dothan|AL|36301|(334) 790-2739|||w
+w946909884|Berean Baptist Church|31.1974|-85.3766|baptist|1381 E Cottonwood Rd|Dothan|AL|36301|(334) 794-4985|http://www.bereanbaptist.com
 w946910001|Grandview Baptist Church|31.2101|-85.3764|baptist||Dothan|AL
-w946910521|Church of God|31.2016|-85.3706|pentecostal|601 Hedstrom Drive|Dothan|AL
-w946913802|Highland Park United Methodist Church|31.2081|-85.4087|methodist||Dothan|AL
-w946913892|Southside Baptist Church|31.2083|-85.3886|baptist||Dothan|AL
-w946914048|South Park Church of Christ|31.2095|-85.4101|churchofchrist|1440 South Park Avenue|Dothan|AL
-w946915214|Cloverdale Methodist Church|31.1985|-85.3931|methodist||Dothan|AL
-w946919290|Cherry Street African Methodist Episcopal Church|31.2271|-85.3871|methodist|308 North Cherry Street|Dothan|AL|36303
-w946920051|Patterson Street Freewill Baptist Church|31.2270|-85.3773|baptist|406 Patterson Street|Dothan|AL||(334) 793-7681|https://pattersonstreetfwb.org/
-w946922656|First Church of the Nazarene|31.2143|-85.4349|nazarene||Dothan|AL
-w946981147|Magnolia Freewill Baptist Church|31.2914|-85.4723|baptist||Grimes|AL
+w946910521|Church of God|31.2016|-85.3706|pentecostal|601 Hedstrom Drive|Dothan|AL|36301|(334) 343-2621|http://dothancog.org/
+w946913802|Highland Park United Methodist Church|31.2081|-85.4087|methodist|1619 S Park Ave|Dothan|AL|36301|(334) 792-8870|http://www.hpdothan.com/
+w946913892|Southside Baptist Church|31.2083|-85.3886|baptist|423 E Cottonwood Rd|Dothan|AL|36301|(334) 794-6794|http://www.sbcdothan.org/
+w946914048|South Park Church of Christ|31.2095|-85.4101|churchofchrist|1440 South Park Avenue|Dothan|AL|36301|(334) 794-6977|http://www.church-of-christ.org/
+w946915214|Cloverdale Methodist Church|31.1985|-85.3931|methodist|102 Rollins Ave|Dothan|AL|36301|(334) 792-2789|https://cloverdalemontgomery.org
+w946919290|Cherry Street African Methodist Episcopal Church|31.2271|-85.3871|methodist|308 North Cherry Street|Dothan|AL|36303|(334) 793-9664|http://www.cityseekr.com/dothan/practical-information/poi-cherry-street-ame-church-899177.html
+w946920051|Patterson Street Freewill Baptist Church|31.2270|-85.3773|baptist|406 Patterson Street|Dothan|AL|36303|(334) 793-7681|https://pattersonstreetfwb.org/
+w946922656|First Church of the Nazarene|31.2143|-85.4349|nazarene|1081 Honeysuckle Rd|Dothan|AL|36305|(334) 792-6974|http://www.dothannaz.com/
+w946981147|Magnolia Freewill Baptist Church|31.2914|-85.4723|baptist|Mance Newton Rd|Grimes|AL|36350
 w946992854|Triumph Church of God|31.2372|-85.4019|pentecostal||Dothan|AL
-w946994665|New Bethel Missionary Baptist Church|31.2352|-85.3701|baptist||Dothan|AL
-w947003486|Westwood Presbyterian Church|31.2406|-85.4765|presbyterian|5480 West Main Street|Dothan|AL|||https://westwoodpca.org/||w
+w946994665|New Bethel Missionary Baptist Church|31.2352|-85.3701|baptist|1110 Allen Rd|Dothan|AL|36303|(334) 793-7134|http://newbethelmbcdothan.org/
+w947003486|Westwood Presbyterian Church|31.2406|-85.4765|presbyterian|5480 West Main Street|Dothan|AL|36305|(334) 794-4080|https://westwoodpca.org/||w
 w947115682|Grandview Assembly of God Church|31.2178|-85.3771|pentecostal||Dothan|AL
-w955523481|Apostolic Faith Pentecostal Church|31.1951|-85.3769|pentecostal||Dothan|AL
+w955523481|Apostolic Faith Pentecostal Church|31.1951|-85.3769|pentecostal|1745 Coe Dairy Rd|Dothan|AL|36301|(334) 792-0877|https://linktr.ee/Podothan
 w955523494|Grandview Baptist Church|31.1936|-85.3301|baptist|2400 Forrester Road|Dothan|AL|36301|(334) 792-1515|https://www.gbcdothan.org/|Su 10:45
-w955862564|First Freewill Baptist Church|31.2197|-85.3665|baptist||Dothan|AL
-w970281500|Grimes Church|31.3085|-85.4433|||Grimes|AL
-w989267859|Goodman Missionary Baptist Church|31.2794|-85.9936|baptist||Enterprise|AL
-w990619254|Mount Zion Church|31.0219|-85.2945|||Cottonwood|AL
-w99257321|Clopton United Methodist Church|31.6089|-85.4284|methodist||Blue Springs|AL
+w955862564|First Freewill Baptist Church|31.2197|-85.3665|baptist|1679 E Main St|Dothan|AL|36301|(334) 793-9376
+w970281500|Grimes Church|31.3085|-85.4433|methodist|4 Parramore Rd|Grimes|AL|36350|(334) 983-3755
+w989267859|Goodman Missionary Baptist Church|31.2794|-85.9936|baptist|6561 Co Rd 625|Enterprise|AL|36330|(334) 347-7714|http://www.goodmanbaptistchurch.wixsite.com/jd4u
+w990619254|Mount Zion Church|31.0219|-85.2945|baptist|1415 Mt Zion Rd|Cottonwood|AL|36343|(706) 359-3887
+w99257321|Clopton United Methodist Church|31.6089|-85.4284|methodist|Co Rd 68|Blue Springs|AL|36374

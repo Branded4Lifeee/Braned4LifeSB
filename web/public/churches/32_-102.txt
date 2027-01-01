@@ -3,15 +3,15 @@ n356709665|Lakeview Church|32.2640|-101.7215|||Stanton|TX
 n356719222|Prairie View Church|32.3521|-101.5354|||Big Spring|TX
 n356721193|Salem Church|32.3321|-101.3532|||Sand Springs|TX
 n356727288|West Nobel Mission|32.3876|-101.8321||County Road 3701|Lenorah|TX
-n356824157|Templo Elim Spanish Assembly of God Church|32.7254|-101.9535|pentecostal||Lamesa|TX||||||es
-n356824161|Crestview Baptist Church|32.7332|-101.9790|baptist||Lamesa|TX
-n356824165|Northside Baptist Church|32.7432|-101.9552|baptist||Lamesa|TX
-n356824169|Saint John Baptist Church|32.7232|-101.9452|baptist||Lamesa|TX
-n356824172|Second Baptist Church|32.7457|-101.9652|baptist||Lamesa|TX
-n356824176|Sunset Baptist Church|32.7376|-101.9696|baptist||Lamesa|TX
+n356824157|Templo Elim Spanish Assembly of God Church|32.7254|-101.9535|pentecostal|612 S Avenue F|Lamesa|TX|79331|(806) 872-5717|http://www.ag.org|||es
+n356824161|Crestview Baptist Church|32.7332|-101.9790|baptist|610 N Avenue V|Lamesa|TX|79331|(806) 872-8414|http://www.peoplesharingjesus.com
+n356824165|Northside Baptist Church|32.7432|-101.9552|baptist|406 N 12th St|Lamesa|TX|79331|(806) 872-3002|https://www.northsidebaptistchurchlamesa.org/
+n356824169|Saint John Baptist Church|32.7232|-101.9452|baptist|108 SE 10th St|Lamesa|TX|79331|(806) 872-5022|http://stjohnlamesa.com/
+n356824172|Second Baptist Church|32.7457|-101.9652|baptist|1705 N Bryan Ave|Lamesa|TX|79331|(806) 872-7400|http://secondbaptistlamesa.com/
+n356824176|Sunset Baptist Church|32.7376|-101.9696|baptist|1604 N 9th St|Lamesa|TX|79331|(806) 872-8122
 n356824184|Saint John Episcopal Church|32.7420|-101.9571|episcopal||Lamesa|TX
-n356824197|First Presbyterian Church|32.7192|-101.9619|presbyterian||Lamesa|TX
-n356832147|Saint Paul Lutheran Church|32.2464|-101.4751|lutheran||Big Spring|TX
+n356824197|First Presbyterian Church|32.7192|-101.9619|presbyterian||Lamesa|TX||(806) 872-3262|http://www.fpclamesa.org/pages/student-lunch%20twitter.com/FSLatFPC
+n356832147|Saint Paul Lutheran Church|32.2464|-101.4751|lutheran|810 Scurry St|Big Spring|TX|79720|(432) 267-7163|https://www.myplainview.com
 n356832153|Christs Community Church|32.2362|-101.4723|nondenom||Big Spring|TX
 n356832275|First Church of God|32.2354|-101.4698|pentecostal||Big Spring|TX
 n356832278|McGee Chapel Church of God in Christ|32.2534|-101.4910|pentecostal||Big Spring|TX
@@ -20,55 +20,117 @@ n356832472|Bakers Chapel African Methodist Episcopal Church|32.2612|-101.4851|me
 n356832474|Assembly of God Church Evangel Temple|32.2357|-101.4648|pentecostal||Big Spring|TX
 n356832478|Grace Baptist Fellowship|32.2445|-101.4499|baptist|1512 Birdwell Lane|Big Spring|TX|79720|(432) 267-7157
 n356832481|First Mexican Baptist Church|32.2562|-101.4873|baptist||Big Spring|TX
-n356832483|Hillcrest Baptist Church|32.2338|-101.4963|baptist|2000 West FM 700|Big Spring|TX|79720
+n356832483|Hillcrest Baptist Church|32.2338|-101.4963|baptist|2000 West FM 700|Big Spring|TX|79720|(432) 267-1639|https://www.hillcrestbigspring.org/
 n356832487|New Mount Zion Baptist Church|32.2446|-101.4707|baptist||Big Spring|TX
 n356832489|Northside Baptist Church|32.2623|-101.4832|baptist||Big Spring|TX
-n4728449433|First Baptist Church|32.1308|-101.7917|baptist|200 Broadway Street|Stanton|TX|79782
+n4728449433|First Baptist Church|32.1308|-101.7917|baptist|200 Broadway Street|Stanton|TX|79782|(432) 756-2831|https://www.youtube.com/@FBCStantonTX
 n4738543628|Templo Vidanueva|32.1223|-101.7943|||Stanton|TX||||||es
 n4738562371|Iglesia Bautista Calvario|32.1279|-101.7845|baptist||Stanton|TX||||||es
 n4738611735|Christadelphian Ecclesia|32.1284|-101.7962|||Stanton|TX
-n4738611747|St. Joseph Catholic Church|32.1327|-101.7891|catholic||Stanton|TX
-n8790050708|Footprints Redemption|32.0406|-101.9889|||Chub|TX
+n4738611747|St. Joseph Catholic Church|32.1327|-101.7891|catholic|405 Convent St|Stanton|TX|79782|(432) 756-3743|https://sanangelodiocese.org/stanton
+n8790050708|Footprints Redemption|32.0406|-101.9889|||Chub|TX|79706|(432) 664-9113
+o100519366874613|Circuit Riders Cowboy Church|32.1591|-101.5122||5108 Nichols Rd|Big Spring|TX|79720|(432) 398-5362|http://www.circuitriderscowboychurch.com
+o12465970046766|The Faith of God Church|32.7427|-101.9575||605 N 12th St|Lamesa|TX|79331|(806) 872-8792
+o130421802147984|Primera Mision Bautista|32.9657|-101.8317|baptist|702 7th St|Odonnell|TX|79351|(806) 428-3870||||es
+o144960350704874|Johnson Memorial Cogic|32.7210|-101.9434|pentecostal|212 SE 13th St|Lamesa|TX|79331|(806) 872-8165
+o15240947063348|Mosaic Community Church|32.7327|-101.9560|nondenom|706 N 1st St|Lamesa|TX|79331|(806) 416-8489|http://www.mosaiclamesa.org/
+o154325738445933|Immaculate Heart Of Mary|32.2080|-101.4788|catholic|1009 Hearn St|Big Spring|TX|79720|(432) 267-4124
+o15805172430882|Ebenezer Baptist Church|32.7224|-101.9429|baptist|1208 S Canyon Ave|Lamesa|TX|79331
+o162390369719145|Fellowship Baptist Church|32.0133|-101.8896|baptist|3025 FM 1379|Midland|TX|79706|(432) 684-7505|http://www.fbcgreenwood.com/
+o170509958521234|Family Faith Center|32.2464|-101.4635||810 E 11th Pl|Big Spring|TX|79720|(432) 267-6001|https://www.ffcbigspring.org/connect
+o173998390394861|Howard College BSM|32.2546|-101.4496|baptist|1733 Yale Ave|Big Spring|TX|79720||http://linktr.ee/HowardCollegeBSM
+o176910769958919|Mt Olive Baptist Church|32.7230|-101.9418|baptist|1201 S Detroit Ave|Lamesa|TX|79331|(806) 872-4722|http://www.mountolivebaptist.org
+o188971806599972|First Assembly of God Church|32.2503|-101.4794|pentecostal|310 W 4th St|Big Spring|TX|79720|(325) 436-4573|http://firstassemblylivingwaters.org/
+o191464925717309|Salem Baptist Church|32.3724|-101.2558|baptist|8911 Old Colorado City Hwy|Coahoma|TX|79511|(432) 394-4655
+o195465251893250|My Redeemer Church|32.2509|-101.4519||1008 Birdwell Ln|Big Spring|TX|79720|(432) 466-1525
+o195878521728473|Greater Vision Ministries Lamesa Tx.|32.7310|-101.9508||311 S 2nd St|Lamesa|TX|79331|(806) 544-9819
+o201153594146048|Lighthouse Restoration Church|32.2437|-101.4655|||Big Spring|TX||(432) 264-0550
+o207212485382929|East Side Baptist Church|32.2544|-101.4633|baptist|1108 E 6th St|Big Spring|TX|79720|(432) 267-1915|http://eastsidebaptistbigspring.com/
+o207925818835121|Spirit and Truth Church|32.2477|-101.4616||1004 Locust St|Big Spring|TX|79720|(432) 661-4751
+o209480810371938|Greenwood Baptist Church|32.0277|-101.8968|baptist|10909 FM-307|Midland|TX|79706|(432) 682-4188|http://www.gwoodbc.com/
+o211564917397978|River of Life Fellowship|32.7320|-101.9517||401 S 1st St|Lamesa|TX|79331|(806) 872-0661|http://riverlamesa.com
+o215670787075873|Trinity Rhema Church|32.0745|-101.9228||10221 E Highway 80|Midland|TX|79706|(432) 652-2777|http://www.trinityrhema.org/
+o216427697126120|Big Spring Full Gospel Fellowship|32.2546|-101.4695|pentecostal|309 S Benton St|Big Spring|TX|79720|(432) 213-7495
+o220998384289444|Lamesa Christian Fellowship|32.7537|-101.9555||201 N 22nd St|Lamesa|TX|79331|(806) 872-6438|http://lamesachristianfellowship.blogspot.com
+o222385338831081|First Baptist Church of Tarzan|32.3117|-101.9786|baptist|2747 CR D3600|Tarzan|TX|79783||http://fbctarzan.org/
+o223353298300840|Church of the Nazarene|32.7318|-101.9591|nazarene|912 N 1st St|Lamesa|TX|79331|(806) 872-3479|http://www.nazarene.org
+o224695728623892|Ackerly Baptist Church|32.5291|-101.7125|baptist|103 Avenue E|Ackerly|TX|79713|(432) 353-4451
+o227254296442744|Cornerstone Covenant Church|32.2451|-101.4643||706 E 12th St|Big Spring|TX|79720|(432) 264-0015|http://www.cccbigspring.org/
+o23549647962293|Greenwood Church of Christ|32.0227|-101.9211|churchofchrist|9501 FM-307|Midland|TX|79706|(432) 685-1249|https://greenwood-church-of-christ-f-m-307.hub.biz
+o238064376169728|Ira Church of God|32.5817|-101.0032|pentecostal|6060 FM1606|Ira|TX|79527|(325) 573-4828
+o238068636154988|Primera Iglesia Bautista|32.7377|-101.9451|baptist|509 NE 4th St|Lamesa|TX|79331|(806) 872-2831|http://pibsanjose.org|||es
+o243816682843733|Crestview Baptist Church|32.2785|-101.4689|baptist|2305 Gatesville Rd|Big Spring|TX|79720|(432) 213-4177
+o244235863506329|Mt Bethel Baptist Church|32.2552|-101.4888|baptist|630 Sgt Paredez St|Big Spring|TX|79720|(432) 263-4069
+o24503505841533|New Life Ministries Church of God|32.2627|-101.4833|pentecostal|204 NW 10th St|Big Spring|TX|79720|(432) 264-0771
+o250919288356562|Baptist Temple Church|32.2453|-101.4681|baptist|400 E 11th Pl|Big Spring|TX|79720|(432) 267-8287|http://btcbigspring.org
+o254827706996741|Spring Tabernacle Church|32.2345|-101.5135||1209 Wright St|Big Spring|TX|79720|(432) 213-0264
+o25541063930157|Living Waters Church|32.2506|-101.4788|||Big Spring|TX||(432) 267-7971|http://livingwatersbigspring.com
+o257168908037850|Iglesia Bautista La Fe|32.2551|-101.4650|baptist|408 State St|Big Spring|TX|79720|(432) 267-7512||||es
+o262301420615540|Circuit Riders Cowboy Church|32.2503|-101.4791||6701 N Service Rd|Big Spring|TX|79720|(432) 214-6542|https://www.circuitriderscowboychurch.org/
+o263752742406933|Ira Baptist Church|32.5833|-101.0025|baptist|10909 TX-350|Snyder|TX|79527|(325) 573-6277|http://www.fbcira.com/
+o264263240898094|Blessed Hands Deaf Church|32.2283|-101.4758||705 W FM-700|Big Spring|TX|79720|(432) 267-8223|https://www.fbcbigspring.org
+o2702075307624|The Church Of God Of The Firstborn|32.7407|-101.9423|pentecostal|n 79331|Lamesa|TX|79331|(806) 759-1274
+o276131137004505|Faith Temple Dayspring Church|32.7373|-101.9624||805 N Bryan Ave|Lamesa|TX|79331|(806) 201-0922
+o277378208801452|Covenant Ranch Fellowship|32.3583|-101.0149||302 Hughes St|Westbrook|TX|79565|(713) 408-8805|http://www.covenantranch.com
+o277477857979094|Westbrook First Baptist Church|32.3581|-101.0105|baptist|207 McKinney St|Westbrook|TX|79565|(325) 644-3321
+o278448394984614|Midway Baptist Church|32.2698|-101.3819|baptist|6200 S Service Rd|Big Spring|TX|79720|(432) 263-6274|http://midwaybaptistchurchbigspring.com
+o34403730148423|The Church at Forsan|32.1102|-101.3648|baptist|201 Main St|Forsan|TX|79733|(432) 457-2342|https://forsan.church/
+o34519973911387|La Trinidad United Methodist Church|32.7277|-101.9585|methodist|1002 S 4th St|Lamesa|TX|79331|(806) 872-5237|https://www.bigspringdistrictumc.com/churches
+o35742964473371|Ackerly Church of Christ|32.5255|-101.7146|churchofchrist|405 4th St|Ackerly|TX|79713|(432) 353-4771|https://ackerly.churchofchrist.info/
+o58516545835396|Vision Worship Center|32.7346|-101.9462|||Lamesa|TX|79331|(806) 200-0522
+o646363665511|Life Church|32.2462|-101.4707||1004 Johnson St|Big Spring|TX|79720|(432) 348-9350|https://golifechurch.net/
+o67608109147666|New Life Baptist Church|32.9657|-101.8274|baptist|407 7th St|Odonnell|TX|79351
+o69003761405811|Alive In Christ Lutheran Church|32.2307|-101.4421|lutheran|2805 Lynn Dr|Big Spring|TX|79720|(432) 264-7818|http://aliveinchristtx.org/
+o71693288413843|The Door Church Lamesa|32.7332|-101.9523||410 N 1st St|Lamesa|TX|79331|(575) 318-5504
+o72953757058935|Templo Belen|32.2344|-101.4641||2205 Goliad St|Big Spring|TX|79720|(432) 267-2111|https://start.cortera.com/company/research/k3s3lvl2j/templo-belen|||es
+o75244982825560|Spring Creek Fellowship|32.2443|-101.4467||1801 FM700|Big Spring|TX|79720|(432) 714-4584|http://springcreekfellowship.org/
+o82656256958372|Klondike Baptist Church|32.5584|-101.9577|baptist|801 County Rd 30|Lamesa|TX|79331|(806) 462-7754
+o8687220731185|Grace Lutheran Church|32.7413|-101.9619|lutheran|1002 N 11th St|Lamesa|TX|79331|(806) 872-2858|https://m.facebook.com/pages/grace-lutheran-church-lc-ms/120465494635755
+o87258083312084|J/C Ministry|32.7343|-101.9471||202 N Boston Ave|Lamesa|TX|79331|(806) 200-1530
+o87672583341715|Isaiah 58|32.2467|-101.4745||809 Scurry St|Big Spring|TX|79720|(432) 263-4758
+o88135812572561|First Presbyterian Church|32.2968|-101.3067|presbyterian|209 N 1st St|Coahoma|TX|79511|(432) 394-4450|http://www.fbccoahoma.org/
+o91729285964878|Family Harvest Church|32.7340|-101.9544||512 N 2nd St|Lamesa|TX|79331|(806) 340-0035
+o93619467303542|Big Spring Seventh-day Adventist Church|32.2034|-101.4811|adventist|4319 Parkway Rd|Big Spring|TX|79720|(432) 267-5381|https://www.adventistdirectory.org
 r12401151|St Paul Church|32.2509|-101.4518||1008 Birdwell Lane|Big Spring|TX|79720
-r14607233|First Baptist Church|32.2281|-101.4756|baptist|705 West Marcy Drive|Big Spring|TX|79720
+r14607233|First Baptist Church|32.2281|-101.4756|baptist|705 West Marcy Drive|Big Spring|TX|79720|(432) 267-8223|http://www.fbcbigspring.org/
 w1023116774|Knapp Baptist Church|32.6272|-101.1197|baptist|15032 FM 1610|Ira|TX|79527
-w1024770924|Gail First Baptist Church|32.7698|-101.4499|baptist|400 West Wasson Avenue|Gail|TX|79738
+w1024770924|Gail First Baptist Church|32.7698|-101.4499|baptist|400 West Wasson Avenue|Gail|TX|79738|(806) 756-4363|http://garbc.org
 w1024957406|Gail Church of Christ|32.7751|-101.4481|churchofchrist|632 Peach Street|Gail|TX|79738
 w1144499838|Saint Pius X Catholic Church|32.9741|-101.8236|catholic|3021 County Road P|O'Donnell|TX|79351|(806) 428-3490
 w1216030977|St. James Baptist Church|32.1245|-101.7949|baptist||Stanton|TX
-w1255206013|First Christian Church|32.2482|-101.4684|disciples||Big Spring|TX
-w1255206014|St. Mary's Episcopal Church|32.2475|-101.4680|episcopal||Big Spring|TX
+w1255206013|First Christian Church|32.2482|-101.4684|disciples|911 Goliad St|Big Spring|TX|79720|(432) 517-4821|http://fcclife.me/
+w1255206014|St. Mary's Episcopal Church|32.2475|-101.4680|episcopal|1001 South Goliad St|Big Spring|TX|79721|(432) 267-8201|http://stmarystexas.org/
 w1255223770|St. Thomas Catholic Church|32.2593|-101.4809|catholic||Big Spring|TX
 w1255223771|St. Paul's Lutheran Church|32.2463|-101.4753|lutheran||Big Spring|TX
-w1255469006|Hillside Christian Church Big Spring Campus|32.2068|-101.4917||4204 Wasson Road|Big Spring|TX|79720||https://hillsideonline.com/big-spring
-w1255471027|Holy Trinity|32.2087|-101.4791|catholic|1009 Hearn Street|Big Spring|TX|||https://bigspringcatholic.org/
-w1255488231|Sand Springs Baptist Church|32.2327|-101.4670|baptist|201 East 24th Street|Big Spring|TX|||http://sandspringsbaptist.com/
+w1255469006|Hillside Christian Church Big Spring Campus|32.2068|-101.4917||4204 Wasson Road|Big Spring|TX|79720|(432) 315-3040|https://hillsideonline.com/big-spring
+w1255471027|Holy Trinity|32.2087|-101.4791|catholic|1009 Hearn Street|Big Spring|TX|79720|(432) 714-4930|https://bigspringcatholic.org/
+w1255488231|Sand Springs Baptist Church|32.2327|-101.4670|baptist|201 East 24th Street|Big Spring|TX|79720|(432) 517-4035|http://sandspringsbaptist.com/
 w1255488239|Spring of Life Church|32.2352|-101.4655||400 East 21st Street|Big Spring|TX
-w1255491411|Iglesia Bautista Central Church|32.2333|-101.4724|baptist||Big Spring|TX||||||es
+w1255491411|Iglesia Bautista Central Church|32.2333|-101.4724|baptist|2105 S Lancaster St|Big Spring|TX|79720|(432) 267-3396||||es
 w1285500288|Church of Christ|32.1302|-101.8021|churchofchrist|1104 West Blocker Street|Stanton|TX|79782
 w1286735163|Tarzan Church of Christ|32.3049|-101.9742|churchofchrist|2758 State Highway 176|Tarzan|TX|79783
 w1454511385|Community Of Christ|32.1300|-101.8039|||Stanton|TX
-w233003496|Trinity Baptist Church|32.2441|-101.4484|baptist|1701 East FM 700|Big Spring|TX|79720
-w243907468|Church of Christ 14th and Main|32.2413|-101.4712|churchofchrist||Big Spring|TX
-w243907471|First Church of the Nazarene|32.2408|-101.4759|nazarene||Big Spring|TX
-w300681879|Church of Christ|32.7451|-101.9605|churchofchrist|702 North 14th Street|Lamesa|TX|79331
-w544691044|Church of Christ Cedar Ridge|32.2386|-101.4482|churchofchrist||Big Spring|TX
-w718503270|Northridge United Methodist Church|32.7579|-101.9478|methodist|2612 Lubbock Highway|Lamesa|TX|79331
+w233003496|Trinity Baptist Church|32.2441|-101.4484|baptist|1701 East FM 700|Big Spring|TX|79720|(432) 267-6344|https://tbcbigspring.com/
+w243907468|Church of Christ 14th and Main|32.2413|-101.4712|churchofchrist|1401 S Main St|Big Spring|TX|79720|(432) 263-1303|https://www.14thandmainchurchofchrist.com
+w243907471|First Church of the Nazarene|32.2408|-101.4759|nazarene|1400 S Lancaster St|Big Spring|TX|79720|(432) 267-7015|http://www.nazfamily.org
+w300681879|Church of Christ|32.7451|-101.9605|churchofchrist|702 North 14th Street|Lamesa|TX|79331|(806) 872-8369|http://www.lamesachurchofchrist.com
+w544691044|Church of Christ Cedar Ridge|32.2386|-101.4482|churchofchrist|2110 Birdwell Ln|Big Spring|TX|79720|(432) 213-3499
+w718503270|Northridge United Methodist Church|32.7579|-101.9478|methodist|2612 Lubbock Highway|Lamesa|TX|79331|(806) 872-5959|https://northridge-united-methodist-church.hub.biz/
 w718503271|Calvary United Pentecostal Church|32.7534|-101.9591|pentecostal||Lamesa|TX
-w734270317|Grace Fellowship Church of God|32.2582|-101.4498|pentecostal|603 Tulane Avenue|Big Spring|TX|79720
-w734270364|Big Spring Methodist Church|32.2505|-101.4781|methodist|407 South Gregg Street|Big Spring|TX|79720
-w738894576|First Baptist Church|32.7308|-101.9566|baptist|801 South 1st Street|Lamesa|TX|79331
-w738894577|Saint Margaret Mary Catholic Church|32.7299|-101.9583|catholic|909 South 2nd Street|Lamesa|TX|79331|(806) 872-3536
-w738894607|Cornerstone Fellowship|32.7334|-101.9541||213 North Houston Avenue|Lamesa|TX|79331
-w738895258|First Baptist Church O'Donnell|32.9656|-101.8288|baptist|701 Standefer Street|O'Donnell|TX|79351
+w734270317|Grace Fellowship Church of God|32.2582|-101.4498|pentecostal|603 Tulane Avenue|Big Spring|TX|79720|(432) 267-8593
+w734270364|Big Spring Methodist Church|32.2505|-101.4781|methodist|407 South Gregg Street|Big Spring|TX|79720|(432) 267-6394|http://fumcbs.com/ministries/childrens-ministries
+w738894576|First Baptist Church|32.7308|-101.9566|baptist|801 South 1st Street|Lamesa|TX|79331|(806) 872-5451|http://fbcbrownfield.org
+w738894577|Saint Margaret Mary Catholic Church|32.7299|-101.9583|catholic|909 South 2nd Street|Lamesa|TX|79331|(806) 872-3536|http://catholiclubbock.org/
+w738894607|Cornerstone Fellowship|32.7334|-101.9541||213 North Houston Avenue|Lamesa|TX|79331|(806) 370-0370|http://www.cornerstonelamesa.com/
+w738895258|First Baptist Church O'Donnell|32.9656|-101.8288|baptist|701 Standefer Street|O'Donnell|TX|79351|(806) 428-3236|https://tithe.ly/give
 w738895280|O'Donnell Church of Christ|32.9675|-101.8267|churchofchrist|305 5th Street|O'Donnell|TX|79351
 w738895288|First United Methodist Church O'Donnell|32.9681|-101.8306|methodist|612 5th Street|O'Donnell|TX|79351
-w751113705|First United Methodist Church|32.7348|-101.9531|methodist|409 North 3rd Street|Lamesa|TX|79331
-w823888126|Stanton Church of Christ|32.1313|-101.7890|churchofchrist|210 North Saint Mary Street|Stanton|TX|79782
-w823888799|Stanton First United Methodist Church|32.1309|-101.7885|methodist|208 East Saint Anna Street|Stanton|TX|79782
-w823888818|Hosanna Christian Fellowship|32.1399|-101.8069||2001 State Highway 137|Stanton|TX|79782
-w909578871|College Baptist Church|32.2491|-101.4503|baptist|1105 Birdwell Lane|Big Spring|TX|79720
-w909613746|Coahoma First Baptist|32.2985|-101.3056|baptist|201 North Main Street|Coahoma|TX|79511
-w909613747|Coahoma First United Methodist Church|32.2994|-101.3055|methodist|401 North Main Street|Coahoma|TX|79511
-w909613748|Coahoma Church of Christ|32.2985|-101.3064|churchofchrist|311 North 2nd Street|Coahoma|TX|79511
-w913689000|First Presbyterian Church|32.2490|-101.4731|presbyterian|701 Runnels Street|Big Spring|TX|79720
+w751113705|First United Methodist Church|32.7348|-101.9531|methodist|409 North 3rd Street|Lamesa|TX|79331|(806) 872-5409|http://fmclamesa.com/
+w823888126|Stanton Church of Christ|32.1313|-101.7890|churchofchrist|210 North Saint Mary Street|Stanton|TX|79782|(432) 756-3629|http://sjcoc.com/
+w823888799|Stanton First United Methodist Church|32.1309|-101.7885|methodist|208 East Saint Anna Street|Stanton|TX|79782|(432) 756-2303|http://www.fmcstanton.com/
+w823888818|Hosanna Christian Fellowship|32.1399|-101.8069||2001 State Highway 137|Stanton|TX|79782||http://www.hosannachristianfellowship.org/
+w909578871|College Baptist Church|32.2491|-101.4503|baptist|1105 Birdwell Lane|Big Spring|TX|79720|(432) 267-7429|http://collegebaptist.com/
+w909613746|Coahoma First Baptist|32.2985|-101.3056|baptist|201 North Main Street|Coahoma|TX|79511|(432) 394-4348|http://www.fbccoahoma.org/
+w909613747|Coahoma First United Methodist Church|32.2994|-101.3055|methodist|401 North Main Street|Coahoma|TX|79511|(432) 394-4432|http://methodist.org.uk/
+w909613748|Coahoma Church of Christ|32.2985|-101.3064|churchofchrist|311 North 2nd Street|Coahoma|TX|79511|(432) 394-4277
+w913689000|First Presbyterian Church|32.2490|-101.4731|presbyterian|701 Runnels Street|Big Spring|TX|79720|(432) 263-4211

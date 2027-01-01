@@ -1,19 +1,19 @@
-n13743609270|Austin Avenue Church of Christ|31.7128|-98.9791|churchofchrist|1020 Austin Avenue|Brownwood|TX|76801
-n14005297023|First Baptist Church|31.9793|-98.9245|baptist||Rising Star|TX||(254) 259-2182|https://www.mayfbc.org/
+n13743609270|Austin Avenue Church of Christ|31.7128|-98.9791|churchofchrist|1020 Austin Avenue|Brownwood|TX|76801|(325) 646-0855|http://www.austinavenue.org/
+n14005297023|First Baptist Church|31.9793|-98.9245|baptist|18955 Cunningham St|Rising Star|TX|76857|(254) 259-2182|https://www.mayfbc.org/
 n356699326|Baggett Creek Church|31.9040|-98.4064|||Gustine|TX
 n356700044|Bethel Church|31.7322|-98.7468|||Zephyr|TX
 n356700562|Blue Ridge Church|31.6423|-98.1109|||Hamilton|TX
-n356700601|Board Church|31.8896|-98.4692|||Gustine|TX
+n356700601|Board Church|31.8896|-98.4692|baptist|2870 County Road 304|Gustine|TX|76442|(254) 879-2693|https://board-baptist-church.hub.biz
 n356706491|Gentrys Mill Church|31.7874|-98.2184|||Hamilton|TX
 n356708660|Immanuel Church|31.6760|-98.3131|||Hamilton|TX
 n356708678|Indian Creek Church|31.8985|-98.5342|||Comanche|TX
 n356709045|Jones Chapel|31.7552|-98.9114|||Early|TX
 n356710180|Logan Valley Church|31.8626|-98.7895|||Blanket|TX
 n356710591|Lund Valley Church|31.7007|-98.2075|||Hamilton|TX
-n356712101|Mount Pleasant Church|31.9363|-98.6112|||Comanche|TX
+n356712101|Mount Pleasant Church|31.9363|-98.6112|baptist|951 Hwy 2247|Comanche|TX|76442|(325) 356-2827
 n356719280|Providence Church|31.7765|-98.0648|||Hamilton|TX
 n356719816|Rock House Church|31.7018|-98.0128|||Hamilton|TX
-n356723294|Salt Creek Church|31.8154|-98.9009|||Brownwood|TX
+n356723294|Salt Creek Church|31.8154|-98.9009|baptist|7775 FM3100|Brownwood|TX|76802|(325) 646-3897|https://saltcreekbaptist-early.com/
 n356723994|Shiloh Church|31.8501|-98.5144|||Comanche|TX
 n356725271|Sweetwater Church|31.9843|-98.6392|||Comanche|TX
 n356726511|Union Grove Church|31.9113|-98.9795|||Brownwood|TX
@@ -29,95 +29,200 @@ n356739278|Live Oak Church|31.5620|-98.0948|||Hamilton|TX
 n356740341|McCreaville Church|31.0469|-98.3412|||Lampasas|TX
 n356740548|Midway Church|31.2355|-98.0190|||Copperas Cove|TX
 n356741040|Mount Olive Church|31.5945|-98.4694|||Goldthwaite|TX
-n356741644|New Hope Church|31.1518|-98.9200|||San Saba|TX
+n356741644|New Hope Church|31.1518|-98.9200|presbyterian|9615 Farm To Market 2732|San Saba|TX|76877
 n356741898|North Bennett Church|31.5286|-98.4342|||Goldthwaite|TX
 n356742283|Okland Church|31.4818|-98.9623|||Brownwood|TX
 n356742855|Pecan Grove Church|31.2371|-98.6350|||San Saba|TX
-n356743443|Pompey Mountain Church|31.6199|-98.6328|||Mullin|TX
+n356743443|Pompey Mountain Church|31.6199|-98.6328||20 Co Rd 128|Mullin|TX|76864
 n356744543|Rock Shoals Cumberland Church|31.1691|-98.9053|||San Saba|TX
 n356744667|Rough Creek Church|31.0866|-98.6114|||San Saba|TX
 n356745533|Saint Pauls Church|31.5963|-98.2406|||Hamilton|TX
-n356745537|Saint Pauls Church|31.6214|-98.0559|||Hamilton|TX
+n356745537|Saint Pauls Church|31.6214|-98.0559|lutheran|1446 Farm to Market Rd 3340|Hamilton|TX|76531|(254) 386-5976
 n356746052|School Creek Church|31.2174|-98.1173|||Lampasas|TX
-n356746352|Shiloh Church|31.3476|-98.9467|||Richland Springs|TX
+n356746352|Shiloh Church|31.3476|-98.9467|nondenom|5003 FM-45|Richland Springs|TX|76871|(325) 452-3133|https://www.shilohbiblechurch.net
 n356816400|Southside Assembly of God Church|31.6995|-98.9905|pentecostal||Brownwood|TX
 n356816402|Baptist Church|31.7102|-98.9798|baptist||Brownwood|TX
 n356816406|Central Baptist Church|31.7113|-98.9861|baptist||Brownwood|TX
-n356816409|Faith Baptist Church|31.6938|-98.9878|baptist||Brownwood|TX
+n356816409|Faith Baptist Church|31.6938|-98.9878|baptist|2001 14th St|Brownwood|TX|76801|(325) 646-7147|https://faithbaptistbwd.church/
 n356816415|Fellowship Baptist Church|31.7038|-98.9931|baptist||Brownwood|TX
 n356816418|First Baptist Church|31.7318|-98.9884|baptist||Brownwood|TX
-n356816422|First Mexican Baptist Church|31.7144|-98.9939|baptist||Brownwood|TX
+n356816422|First Mexican Baptist Church|31.7144|-98.9939|baptist|1600 Melwood Ave|Brownwood|TX|76801|(325) 646-1492|https://first-mexican-baptist-church-tx-16.hub.biz/
 n356816427|Heart of Texas Baptist Area Church|31.7177|-98.9875|baptist||Brownwood|TX
-n356816433|Little Zion Baptist Church|31.7227|-98.9926|baptist||Brownwood|TX
-n356816442|Milton Avenue Baptist Church|31.7199|-98.9759|baptist||Brownwood|TX
-n356816445|Southside Baptist Church|31.6818|-98.9609|baptist||Brownwood|TX
-n356816449|Victory Baptist Church|31.7088|-98.9956|baptist||Brownwood|TX
-n356816454|Woodcreek Baptist Church|31.6727|-98.9731|baptist||Brownwood|TX
-n356816458|Church of Christ|31.6846|-98.9675|churchofchrist||Brownwood|TX
-n356816462|First Church of the Nazarene|31.7021|-98.9820|nazarene||Brownwood|TX
-n356816465|Saint Johns Episcopal Church|31.7196|-98.9856|episcopal||Brownwood|TX
-n356816471|Central United Methodist Church|31.7065|-98.9800|methodist||Brownwood|TX
+n356816433|Little Zion Baptist Church|31.7227|-98.9926|baptist|601 Cordell St|Brownwood|TX|76801|(325) 646-6800|https://www.mtzionnashville.org
+n356816442|Milton Avenue Baptist Church|31.7199|-98.9759|baptist|702 Milton Ave|Brownwood|TX|76801|(325) 646-0866|https://milton-avenue-baptist-church.hub.biz
+n356816445|Southside Baptist Church|31.6818|-98.9609|baptist|1219 Indian Creek Dr|Brownwood|TX|76801|(325) 646-0844|http://southsidebrownwood.org/
+n356816449|Victory Baptist Church|31.7088|-98.9956|baptist|2202 Center Ave|Brownwood|TX|76801|(325) 643-2147|http://victory-baptist.org
+n356816454|Woodcreek Baptist Church|31.6727|-98.9731|baptist||Brownwood|TX|76801|(325) 646-0745
+n356816458|Church of Christ|31.6846|-98.9675|churchofchrist|3201 4th St|Brownwood|TX|76801|(325) 646-7102|http://www.4thstreetcoc.org
+n356816462|First Church of the Nazarene|31.7021|-98.9820|nazarene|1715 Avenue I|Brownwood|TX|76801|(325) 646-6487|http://www.nazarene.org
+n356816465|Saint Johns Episcopal Church|31.7196|-98.9856|episcopal|700 Main St|Brownwood|TX|76801|(325) 646-7482|https://www.episcopalchurch.org
+n356816471|Central United Methodist Church|31.7065|-98.9800|methodist|1501 2nd St|Brownwood|TX|76801|(325) 646-9621|http://cumcwaco.com
 n356816475|Seventh Day Adventist Church|31.7027|-98.9892|adventist||Brownwood|TX
 n356816479|Christ Chapel Church|31.7352|-98.9906|||Brownwood|TX
-n356816484|Greater Faith Community Church|31.7174|-98.9898|nondenom||Brownwood|TX
+n356816484|Greater Faith Community Church|31.7174|-98.9898|nondenom|417 Wesley St|Brownwood|TX|76801|(325) 643-1320|https://www.hflm.org
 n356816487|River of Life Community Church|31.6979|-98.9684|nondenom||Brownwood|TX
 n356821166|First Baptist Church|31.9076|-98.5934|baptist||Comanche|TX
 n356821171|Good Shepherd Baptist Church|31.9065|-98.6014|baptist||Comanche|TX
 n356821175|Grace Baptist Church|31.8935|-98.6050|baptist||Comanche|TX
-n356821181|Church of Christ|31.9016|-98.6025|churchofchrist||Comanche|TX
-n356821189|Hope Lutheran Church|31.9065|-98.6014|lutheran||Comanche|TX
+n356821181|Church of Christ|31.9016|-98.6025|churchofchrist|500 N Pearl St|Comanche|TX|76442|(325) 356-3411|http://church-of-christ.org
+n356821189|Hope Lutheran Church|31.9065|-98.6014|lutheran|300 E Cedar Ave|Comanche|TX|76442|(325) 356-5165|http://www.hopelutheranchurch.net
 n356834215|Second Baptist Church|31.0793|-98.1689|baptist||Lampasas|TX
-n356834220|Church of Christ|31.0705|-98.1870|churchofchrist||Lampasas|TX
-n356834228|Community Church|31.0657|-98.1792|nondenom||Lampasas|TX
-n356838452|United Pentecostal Church|31.1932|-98.7217|pentecostal||San Saba|TX
+n356834220|Church of Christ|31.0705|-98.1870|churchofchrist|407 W Ave B|Lampasas|TX|76550|(512) 626-5702|http://sjcoc.com/
+n356834228|Community Church|31.0657|-98.1792|nondenom|219 E 3rd St|Lampasas|TX|76550|(512) 556-2595|http://lampasascommunitychurch.com
+n356838452|United Pentecostal Church|31.1932|-98.7217|pentecostal||San Saba|TX||(325) 372-3036|https://www.sansabaupc.org/
+o106726112708303|Iglesia de Cristo|31.9015|-98.6020||207 E Paine Ave|Comanche|TX|76442|(325) 356-5585||||es
+o109111853089511|The New Life Pentecostals|31.9150|-98.5910|pentecostal|2210 N Austin St|Comanche|TX|76442|(325) 356-1833|http://www.upci.org
+o110143850164355|First Baptist Church of Comanche|31.9010|-98.6056|baptist|407 N Houston St|Comanche|TX|76442|(325) 356-2051|http://www.fbccomanche.com/
+o113749185511705|Lampasas Bible Church|31.0912|-98.1536|nondenom|282 County Rd 3430|Lampasas|TX|76550|(830) 992-9066|http://Lampasasbiblechurch.com/
+o114321516189178|Awaken Church Brownwood|31.7306|-98.9884||585 W Commerce St|Brownwood|TX|76801||http://awakenbrownwood.ac/
+o119724211342996|Victory Life Brownwood|31.7281|-98.9690||901 C C Woodson Rd|Early|TX|76802|(325) 646-3420|http://www.victorylifechurch.com/brownwood
+o123441414839821|Hicks Chapel C.O.G.I.C|31.0595|-98.1788||1102 S Chestnut St|Lampasas|TX|76550|(512) 556-2936
+o123690021519780|East Side Baptist Church|31.9116|-98.5888|baptist|207 Highway 3381|Comanche|TX|76442|(325) 356-3667|http://esbccomanche.com/
+o125246197992131|The Lamkin Church|31.8215|-98.2666||185 County Road 286|Gustine|TX|76455|(254) 386-4130
+o126745687886069|Brownwood Evangelism Center|31.7006|-98.9921|nondenom|2515 Ave D|Brownwood|TX|76801|(325) 643-3500|http://www.pentecostalsofbrownwood.org/
+o128224764078424|Calvary Baptist Church|31.7028|-98.0993|baptist|161 TX-22|Hamilton|TX|76531|(254) 386-3290|http://www.cbchamilton.org/
+o129117222223527|Equine Champions for Christ|31.7441|-98.1635||3299 W Highway 36|Hamilton|TX|76531|(254) 386-0076
+o134107138706516|Indian Gap Baptist Church|31.6671|-98.4145|baptist|370 FM1702|Hamilton|TX|76531|(325) 998-2427|https://www.indiangapbaptist.com/
+o137154454673301|United Pentecostal Church of Goldthwaite|31.4509|-98.5687|pentecostal|910 4th St|Goldthwaite|TX|76844|(325) 451-0953|https://youtube.com/@upcgoldthwaite
+o142957990054090|First Baptist Church Lometa, TX|31.2161|-98.3946|baptist|207 W Main St|Lometa|TX|76853|(512) 991-8086|http://www.fbclometa.com/
+o144092217900444|Abundant Life Church|31.7307|-98.9883||585 W. Commerce St.|Brownwood|TX|76801|(325) 643-4738|https://www.calvarybrownwood.org/sheepish
+o149628358746708|Victory Christian Fellowship|31.7037|-98.1339||100 Hercules St|Hamilton|TX|76531|(254) 386-8552|https://vcf.life/
+o154663383175005|Iglesia Nueva Vida|31.6582|-98.9978||5701 Co Rd 225|Brownwood|TX|76801|(325) 642-6843|http://nuevavida.church/|||es
+o155456849044903|Haven Of Hope|31.7083|-98.9957||2202 Center Ave|Brownwood|TX|76801|(325) 998-5710
+o155592537941056|Early Church|31.7445|-98.9387||1023 Early Blvd|Early|TX|76802|(325) 646-2935|https://earlychurch.com
+o156641863897969|Bend United Methodist Church|31.0973|-98.5137|methodist|14130 Farm to Market 580|San Saba|TX|76824|(325) 628-3599|http://www.bendtxumc.org/
+o157177951514675|Heart of Texas Baptist Network|31.7549|-98.9110|baptist|1809 Early Blvd|Early|TX|76802|(325) 643-1348|http://www.heartoftexasmissions.org/
+o159061559609787|First Baptist Church|31.8266|-98.7879|baptist|504 Main St|Blanket|TX|76432|(325) 748-5721|http://www.firstbaptistblanket.org/
+o160328999918685|Priddy Baptist Church|31.6741|-98.5097|baptist|1343 TX-16|Comanche|TX|76442|(325) 648-2660
+o163353590394324|Goldthwaite Church of Christ|31.4527|-98.5723|churchofchrist|1312 Reynolds St|Goldthwaite|TX|76844|(325) 451-1472|https://goldthwaitechurch.com/
+o164266767487568|Church of the Hills|31.1929|-98.3832||14149 US-183|Lometa|TX|76853|(512) 752-3316|http://www.churchofthehillstx.com/
+o167012657469287|Zion Hill Baptist Church|31.9724|-98.5622|baptist|109 County Road 411|Comanche|TX|76442|(325) 330-3409|https://www.zionhillcabot.com
+o169063104042311|La Hermosa Ministries Inc|31.7197|-98.9910||1105 Victoria St|Brownwood|TX|76801
+o170501489493468|First Christian Church|31.6994|-98.9905|disciples|2411 Coggin Ave|Brownwood|TX|76801|(325) 646-8901|http://fcclife.me/
+o17212996627629|HarvesTime Tabernacle|31.7408|-98.9519||215 Homewood Cir|Early|TX|76802|(325) 430-1256|https://harvestimetab.com/
+o172857654209453|Board Baptist Church|31.8990|-98.5855|baptist|County Road 304|Comanche|TX|||https://board-baptist-church.hub.biz/
+o173497162042219|Blanket Methodist Church|31.8260|-98.7875|methodist|511 Main St|Blanket|TX|76432
+o175692942113717|First Methodist Church|31.6898|-98.9803|methodist|2500 11th St|Brownwood|TX|76801|(325) 643-1555|http://www.fmcbrownwood.life
+o17790701524333|New Beginnings Fellowship Church of Mills County|31.5204|-98.7340||545 FM 573|Mullin|TX|76864|(325) 203-0818
+o184460640379317|Gustine United Methodist Church|31.8454|-98.4036|methodist|100 W Main St|Gustine|TX|76455|(325) 356-2120
+o186455131892189|Goldthwaite First Assembly of God Church|31.4544|-98.5742|pentecostal||Goldthwaite|TX||(480) 694-3903
+o187150517850307|First Methodist Church of Comanche|31.8986|-98.6021|methodist|217 E Grand Ave|Comanche|TX|76442|(325) 356-2120|http://comanchemethodist.org/
+o187386898030501|Kempner Church of Christ|31.0842|-98.0015|churchofchrist|309 Hill St|Kempner|TX|76539|(512) 932-2377|https://kempnerchurchofchrist.org/
+o188687449308126|FBC Explorers|31.4536|-98.5710|baptist|1407 Fisher St|Goldthwaite|TX|76844|(325) 648-3369|http://www.fbcgoldthwaite.com
+o190301662268611|Zephyr Baptist Church|31.6790|-98.7972|baptist|11280 Highway 84 E|Zephyr|TX|76890|(325) 739-5981|http://www.zephyrbaptistchurch.org/
+o191840422264189|Board Baptist Church|31.9526|-98.5635|baptist|County Road 304|Comanche|TX|||https://board-baptist-church.hub.biz/
+o192232978252295|Early Church of Christ|31.7418|-98.9492|churchofchrist|900 Early Blvd|Early|TX|76802|(325) 643-2504|http://www.earlychurchofchrist.org/
+o193513233888395|Redeemer Church|31.7208|-98.9802||101 Fisk Ave|Brownwood|TX|76801||http://www.redeemerbrownwood.com/
+o194726452527016|St Luke's Episcopal Church|31.1940|-98.7258|episcopal|601 W Dry St|San Saba|TX|76877|(325) 372-4731
+o197481255834896|St Mary's Catholic Church|31.7172|-98.9884|catholic|1105 Main St|Brownwood|TX|76801|(325) 646-7455|http://www.stmarybwd.org/
+o197891127499357|Center City Baptist Church|31.4711|-98.4088|baptist|6 County Road 249|Goldthwaite|TX|76844|(325) 948-3987|https://www.centercitybaptist.org/driving-directions
+o200549488879805|Avenue W Church of Christ|31.6898|-98.9601|churchofchrist|800 Avenue W|Brownwood|TX|76801|(325) 642-7823
+o201524501996760|Fellowship Baptist Church|31.4574|-98.5535|baptist|13 FM 2005 E|Goldthwaite|TX|76844|(325) 646-7984|https://www.Fellowshipgoldthwaite.com/
+o204280370767582|San Saba's First Baptist KIDS|31.1950|-98.7098|baptist|1306 E Wallace St|San Saba|TX|76877|(325) 340-9832|http://sansabafbc.org/
+o20766357137700|New Beginnings Pentecostal Church|31.7278|-98.9864|pentecostal|1001 Belle Plain St|Brownwood|TX|76801|(325) 643-6089
+o210764146230564|Grace Bible Fellowship Church|31.9811|-98.0301|nondenom|111 E 1st St|Hico|TX|76457|(254) 796-2232
+o21301865920790|Brownwood Church|31.7059|-98.9801||1501 2nd St|Brownwood|TX|76801|(325) 644-8784|http://brownwood.church/
+o21525551623674|Park Heights church of Christ|31.7023|-98.1075|churchofchrist|1300 E Boynton|Hamilton|TX|76531|(254) 386-3953|http://www.parkheightscoc.com/
+o215874641449943|Fairy Baptist Church|31.9332|-98.0066|baptist|FM-1602|Hico|TX|76457|(254) 796-2720|http://www.fairybaptistchurch.com/
+o227064622701237|Abiding Life Fellowship Church|31.8877|-98.6060||205 W Summit Ave|Comanche|TX|76442|(325) 356-4025|http://www.abidinglifefellowship.org/about-us/whatwebelieve/
+o232924627475078|Littleville Baptist Church|31.7199|-98.1171|baptist|108 E Hoard St|Hamilton|TX|76531|(254) 386-5336
+o235605430416471|First Baptist Church Gustine|31.8433|-98.4042|baptist|203 S Leon St|Gustine|TX|76455|(325) 500-5678|http://fbcgustine.com/
+o236335300977879|Early First Baptist Church|31.7408|-98.9452|baptist|103 Garmon Dr|Early|TX|76802|(325) 646-6596|http://www.earlyfbc.org/
+o242431384231184|Church of the Living God|31.6976|-98.9893||1413 13th St|Brownwood|TX|76801|(325) 646-3058|http://churchofthelivinggodbrownwood.com/
+o242874932772241|St. John Lutheran Church|31.7021|-98.1018|lutheran|122 Cheyenne Mesa|Hamilton|TX|76531|(254) 386-3158|http://stjohnhamilton.org/
+o244136843717815|Lee Chapel AME Church|31.7238|-98.9913|methodist|911 Beaver St|Brownwood|TX|76801|(325) 646-0612
+o244232847128285|Grace Methodist Church|31.6932|-98.1290|methodist|1101 S Rice St|Hamilton|TX|76531|(254) 784-3342
+o245283174077647|Midtown Church|31.7015|-98.9781|baptist|1813 3rd St|Brownwood|TX|76801|(325) 643-9001|http://www.midtownchurchbrownwood.com/
+o24765716265646|Barn Church Ministries|31.6550|-98.0039||7374 TX-36|Hamilton|TX|76531|(254) 216-0503
+o247909806540637|Freedom Fellowship Church|31.7469|-98.9359||1040 Early Blvd|Early|TX|76802|(325) 488-5769
+o251435655735975|Central Baptist Church|31.1968|-98.7294|baptist|1008 W Brown St|San Saba|TX|76877|(325) 372-7304|http://Centralbaptistsansaba.com/
+o252526465431237|Western Heritage Cowboy Church|31.4374|-98.5685||88 US-183|Goldthwaite|TX|76844|(903) 312-9521|https://whccgoldthwaite.org/
+o252773026671860|Milton Baptist Church|31.6905|-98.9755|baptist|1800 Good Shepherd Dr|Brownwood|TX|76801|(325) 646-0866
+o253649880886890|Faith Baptist Church|31.6505|-98.0845|baptist|110 Co Rd 404|Hamilton|TX|76531|(254) 386-3860
+o253969070925241|The Worship Center|31.7220|-98.9865||506 Edwards St|Brownwood|TX|76801|(325) 646-4104
+o255333780681116|Christ Chapel Church of Brownwood|31.7754|-98.9915||2101 Coggin Ave|Brownwood|TX|76801|(325) 643-1135|http://www.christchapelbrownwood.com
+o260228175917375|Evant Methodist Church|31.4775|-98.1522|methodist|235 N US Highway 281|Evant|TX|76525|(254) 471-5637
+o263212164419463|Grace Lutheran Church LCMS|31.7076|-98.9792|lutheran|1401 1st St|Brownwood|TX|76801|(325) 646-2045|http://www.gracelutheranchurch.com
+o268025655793435|Carlton Baptist Church|31.9185|-98.1753|baptist|5746 FM 219|Carlton|TX|76436|(254) 785-2827
+o27033691517490|A Breath of Praise Church Brownwood|31.7232|-98.9903||711 Bailey St|Brownwood|TX|76801|(512) 431-6685|https://www.youtube.com/@ABOPCB
+o271040599137807|Bethlehem Primitive Baptist Church of Izoro, TX|31.3513|-98.0708|baptist|4555 Farm Road 1690|Gatesville|TX|76596||https://bpbcizoro.wordpress.com/
+o276564240911417|Methodist Parsonage|31.9635|-98.9224|methodist|18001 N Highway 183|May|TX|76857|(254) 259-2278
+o276988074487002|Grace Chapel|31.7166|-98.9861||Center Ave|Brownwood|TX|76801
+o277277621370553|Evant Church of Christ|31.4768|-98.1543|churchofchrist|310 W Brooks Dr|Evant|TX|76525|(254) 471-5705|http://www.evantchurchofchrist.org/
+o277605617241142|First Assembly, San Saba|31.1879|-98.7187|pentecostal|1205 S High St|San Saba|TX|76877
+o33123454714463|First Baptist Church of Mullin Texas|31.5587|-98.6635|baptist|344 E Connally St|Mullin|TX|76864|(325) 985-3599|http://www.mullinfirstbaptist.church/
+o37442318465214|Life Church Brownwood|31.6693|-98.9656||1910 Indian Creek Rd|Brownwood|TX|76801|(325) 646-7222|http://www.lifechurchbwood.com/
+o38671787445994|Sacred Heart Catholic Church|31.9089|-98.6025|catholic|1206 N Pearl St|Comanche|TX|76442|(254) 965-5693|http://www.stbrendanscc.org/
+o39754004901981|Living Waters Worship Center|31.6973|-98.1252||720 S Bell St|Hamilton|TX|76531|(254) 386-5020|https://www.youtube.com/channel/UCcNnCesUaUcANEuLrojbPrw
+o43449474935613|Lampasas Primitive Baptist Church|31.0407|-98.1588|baptist|3160 US-183|Lampasas|TX|76550|(512) 785-8322
+o44552455374261|True Vine Fellowship Sanctuary|31.9634|-98.0385||Hwy 281|Hico|TX|76457|(817) 614-9624|http://www.truevinefellowship.net/
+o46577688533142|Pearl Church of Christ|31.4102|-98.0350|churchofchrist|6730 FM-183 E|Gatesville|TX|76528
+o50747665854946|Sidney Baptist Church|31.9485|-98.7378|baptist|151 Co Rd 165|Sidney|TX|76442|(325) 998-4356|http://www.sidneybaptistchurch.com
+o53360581390785|Crosslines Ministries|31.7179|-98.9863||907 Clark St|Brownwood|TX|76801||http://www.crosslines.net/
+o54134097369871|Cross Community Church|31.7250|-98.9897|nondenom|505 Cordell St|Brownwood|TX|76801
+o55771032535765|Western Heritage Cowboy Church|31.4806|-98.5686||188 US Highway 84 W|Goldthwaite|TX|76844|(325) 648-2656
+o61414722415589|Calvary Baptist Church|31.6989|-98.9848|baptist|1719 9th St|Brownwood|TX|76801|(325) 646-6139|http://www.calvarybaptistbrownwood.org/
+o61751877045691|Bethlehem Primitive Baptist Church of Izoro, TX|31.2958|-98.0737|baptist|4555 Farm Road 1690|Gatesville|TX|76596||https://bpbcizoro.wordpress.com/
+o61796885942933|Woodland Heights Church of Christ|31.6756|-98.9657|churchofchrist|3710 Savoy Dr|Brownwood|TX|76801|(325) 643-3281|http://www.church-of-christ.org
+o63399888845263|Blanket Church Of Christ|31.8229|-98.7876|churchofchrist|820 Main St|Blanket|TX|76432
+o63687875748861|Full Gospel Church|31.8962|-98.5969|pentecostal|700 E Oak Ave|Comanche|TX|76442
+o63871000063447|Live Oak Bible Church|31.6933|-98.1290|nondenom|1101 S Rice St|Hamilton|TX|76531|(254) 386-3285
+o68048969029948|Union Presbyterian Church|31.7176|-98.9831|presbyterian|700 Fisk Ave|Brownwood|TX|76801|(325) 646-8569|http://www.unionpresbrownwood.org/
+o73988862470340|Zion Lutheran Church|31.6753|-98.5083|lutheran|TX-16|Comanche|TX|76870|(325) 966-3345|http://www.zionpriddy.com/
+o80746030817229|Iglesia Bautista Bet-El|31.2153|-98.3934|baptist|210 S 4th St|Lometa|TX|76853|(512) 752-3402|https://iglesia-bautista-bet-el.hub.biz|||es
+o85814827758152|St. Mary's Anglican Church|31.7039|-98.1251|episcopal|120 W Main St|Hamilton|TX|76531|(254) 386-5271
+o8963102880876|Live Oak Church|31.9611|-98.5270||1551 Co Rd 416|Comanche|TX|76442|(254) 396-1834|http://liveoakcomanche.com/
+o92681368654354|Church First Baptist|31.7935|-98.2284|baptist|9773 State Highway 36|Flat|TX|76526|(254) 487-2041|http://www.fbcflat.org
+o93500744324392|Life Point Baptist Church|31.7422|-98.9304|baptist|599 Sunrise Dr|Early|TX|76802|(325) 200-8531|http://PointToLife.Wordpress.com/
+o98040727878067|First United Methodist Church|31.1969|-98.7225|methodist|204 W Brown St|San Saba|TX|76877|(325) 372-3120|http://sansabafirstumc.com/times.htm
 r12905888|Church of Christ|31.2707|-98.9453|churchofchrist|103 Carter Street|Richland Springs|TX|76871
-r13426948|St Mary's Episcopal Church|31.0638|-98.1806|episcopal|501 South Chestnut Street|Lampasas|TX|76550
-r13447833|Adamsville Baptist Church|31.3094|-98.1688|baptist|17084 North US Highway 281|Lampasas|TX|76550
-r18050111|First Baptist Church|31.0642|-98.1831|baptist|402 South Key Avenue|Lampasas|TX|76550
-w1001214250|First Presbyterian Church|31.0648|-98.1810|presbyterian|401 South Chestnut Street|Lampasas|TX|76550
+r13426948|St Mary's Episcopal Church|31.0638|-98.1806|episcopal|501 South Chestnut Street|Lampasas|TX|76550|(512) 556-5433|http://www.ourstmarys.org/
+r13447833|Adamsville Baptist Church|31.3094|-98.1688|baptist|17084 North US Highway 281|Lampasas|TX|76550|(512) 768-3480|http://adamsvillebaptist.org/
+r18050111|First Baptist Church|31.0642|-98.1831|baptist|402 South Key Avenue|Lampasas|TX|76550|(512) 556-3673|https://www.fbclampasas.com/
+w1001214250|First Presbyterian Church|31.0648|-98.1810|presbyterian|401 South Chestnut Street|Lampasas|TX|76550|(512) 556-3715|https://www.firstpresbyterianlampasas.org/
 w1001892267|Tabernacle United Pentecostal Church|31.0527|-98.1768|pentecostal|1801 South Key Avenue|Lampasas|TX|76550
-w1001892309|Grace Fellowship Church|31.0390|-98.1827||2974 South US Highway 281|Lampasas|TX|76550
-w1001895468|Saint Mary of the Immaculate Conception Catholic Church|31.0729|-98.1852|catholic|701 North Key Avenue|Lampasas|TX|76550
-w1002829552|Open Gate Cowboy Church|31.0805|-98.1702||1602 East Avenue J|Lampasas|TX|76550
-w1002833801|First Baptist Church|31.0815|-98.0037|baptist|11915 Central Texas Expressway|Kempner|TX|76539
-w1002833804|Kempner United Methodist Church|31.0803|-98.0029|methodist|12038 Central Texas Expressway|Kempner|TX|76539
-w1002840411|Lampasas Baptist Church|31.0578|-98.1385|baptist|133 County Road 4126|Lampasas|TX|76550
+w1001892309|Grace Fellowship Church|31.0390|-98.1827||2974 South US Highway 281|Lampasas|TX|76550|(512) 556-4044|http://www.gracefolks.org/
+w1001895468|Saint Mary of the Immaculate Conception Catholic Church|31.0729|-98.1852|catholic|701 North Key Avenue|Lampasas|TX|76550|(512) 556-5544|http://stmarycatholic.faith/
+w1002829552|Open Gate Cowboy Church|31.0805|-98.1702||1602 East Avenue J|Lampasas|TX|76550|(512) 589-3751|http://opengate-cc.org/
+w1002833801|First Baptist Church|31.0815|-98.0037|baptist|11915 Central Texas Expressway|Kempner|TX|76539|(512) 932-3195|http://www.fbcgraham.com
+w1002833804|Kempner United Methodist Church|31.0803|-98.0029|methodist|12038 Central Texas Expressway|Kempner|TX|76539|(512) 566-3015|http://kempnerumc.org/
+w1002840411|Lampasas Baptist Church|31.0578|-98.1385|baptist|133 County Road 4126|Lampasas|TX|76550|(512) 422-6503|http://www.fbclampasas.com/
 w1003302874|Adamsville Presbyterian Church|31.3007|-98.1656|presbyterian||Lampasas|TX
 w1003328390|Lometa Church of Christ|31.2160|-98.3958|churchofchrist|304 West Main Street|Lometa|TX|76853
-w1003328391|Lometa United Methodist Church|31.2152|-98.3960|methodist|100 South Second Street|Lometa|TX|76853
+w1003328391|Lometa United Methodist Church|31.2152|-98.3960|methodist|100 South Second Street|Lometa|TX|76853|(512) 752-3661
 w1079364975|First Baptist Spanish Church|31.2181|-98.3946|baptist|200 North Fourth Street|Lometa|TX|76853
 w1107197651|Jesus Name House of Prayer|31.8895|-98.6035|||Comanche|TX
-w1107209838|Saint Matthew Episcopal Church|31.9016|-98.6035|episcopal||Comanche|TX
-w1268000019|Early Methodist Church|31.7467|-98.9329|methodist|1073 Early Boulevard|Early|TX|76802
+w1107209838|Saint Matthew Episcopal Church|31.9016|-98.6035|episcopal|500 N Austin St|Comanche|TX|76442|(325) 356-2997
+w1268000019|Early Methodist Church|31.7467|-98.9329|methodist|1073 Early Boulevard|Early|TX|76802|(325) 646-2300|http://www.umc.org
 w1426501244|Saint Thomas Catholic Church|31.7077|-98.1065|catholic|843 Nicholson|Hamilton|TX|76531|(254) 865-6724
 w1429125871|Good Shepherd Catholic Church|31.2146|-98.3973|catholic|411 West Main Street|Lometa|TX|76550|(512) 556-5544|https://stmarycatholic.faith/
-w1462682509|Community Church|31.0649|-98.1647|nondenom|1601 East 4th Street|Lampasas|TX|76550
-w1462976451|Faith Lutheran Church|31.0468|-98.1711|lutheran|182 Old Austin Road|Lampasas|TX|76550
+w1462682509|Community Church|31.0649|-98.1647|nondenom|1601 East 4th Street|Lampasas|TX|76550|(512) 556-2595|https://www.lampasascommunitychurch.org/
+w1462976451|Faith Lutheran Church|31.0468|-98.1711|lutheran|182 Old Austin Road|Lampasas|TX|76550|(512) 556-3514|http://faithlampasas.com/
 w469578742|Book of Acts Revival Center|31.8488|-98.1118||10162 North US Highway 281|Hico|TX|76457
-w680818382|New Covenant Church|31.0628|-98.1620||1604 Central Texas Expressway|Lampasas|TX|76550
+w680818382|New Covenant Church|31.0628|-98.1620||1604 Central Texas Expressway|Lampasas|TX|76550|(512) 556-6131|http://newcovenantlampasas.com/
 w711867550|Coggin Avenue Baptist Church|31.7038|-98.9845|baptist|1815 Coggin Avenue|Brownwood|TX|76801|(325) 646-1506|https://www.cogginchurch.org/|Su 08:30-09:45,09:45-11:00,11:00-12:15
 w711867551|Coggin Connection Center|31.7049|-98.9837|baptist|1715 Coggin Avenue|Brownwood|TX|76801|(325) 646-1506|https://www.cogginchurch.org/|Su 09:45-11:00
 w711867552|Coggin Education Center|31.7037|-98.9837|baptist|1804 Coggin Avenue|Brownwood|TX|76801|(325) 646-1506|https://www.cogginchurch.org/|Su 09:45-11:00
-w734229423|Church of Christ|31.9833|-98.0300|churchofchrist|301 North Pecan Street|Hico|TX|76457
-w734229427|First Baptist Church|31.9800|-98.0339|baptist|211 South Walnut Street|Hico|TX|76457
-w734281487|Brownwood First Baptist Church|31.7173|-98.9841|baptist|208 Austin Avenue|Brownwood|TX|76801
-w734281643|Calvary Church|31.7307|-98.9883||585 West Commerce Street|Brownwood|TX|76801
-w736832066|First Street Church of Christ|31.0662|-98.1847|churchofchrist|201 West 1st Street|Lampasas|TX|76550
-w737131330|First United Methodist Church|31.0581|-98.1687|methodist|2 Alexander Lane|Lampasas|TX|76550
-w745965814|First Baptist Church|31.4748|-98.1516|baptist|200 East Live Oak Street|Evant|TX|76525
-w745972103|Saint Peter Catholic Church|31.4515|-98.5718|catholic|1212 Reynolds Street|Goldthwaite|TX|76844
-w745973288|First Presbyterian Church|31.1953|-98.7196|presbyterian|207 East Commerce Street|San Saba|TX|76877
+w734229423|Church of Christ|31.9833|-98.0300|churchofchrist|301 North Pecan Street|Hico|TX|76457|(254) 796-4848|http://www.hicochurchofchrist.org
+w734229427|First Baptist Church|31.9800|-98.0339|baptist|211 South Walnut Street|Hico|TX|76457|(254) 796-4238|http://www.firstbaptisthico.com/
+w734281487|Brownwood First Baptist Church|31.7173|-98.9841|baptist|208 Austin Avenue|Brownwood|TX|76801|(325) 646-8505|http://www.fbcbwd.com/
+w734281643|Calvary Church|31.7307|-98.9883||585 West Commerce Street|Brownwood|TX|76801|(325) 643-4738|https://calvarychurch.cc/weekend-locations/brownwood/
+w736832066|First Street Church of Christ|31.0662|-98.1847|churchofchrist|201 West 1st Street|Lampasas|TX|76550|(512) 556-3716|https://firststreetchurchofchrist.org/
+w737131330|First United Methodist Church|31.0581|-98.1687|methodist|2 Alexander Lane|Lampasas|TX|76550|(512) 556-5513|https://www.lampasasmethodist.com/
+w745965814|First Baptist Church|31.4748|-98.1516|baptist|200 East Live Oak Street|Evant|TX|76525|(254) 471-5829
+w745972103|Saint Peter Catholic Church|31.4515|-98.5718|catholic|1212 Reynolds Street|Goldthwaite|TX|76844|(325) 648-3732|https://www.austindiocese.org/parishfinder
+w745973288|First Presbyterian Church|31.1953|-98.7196|presbyterian|207 East Commerce Street|San Saba|TX|76877|(325) 372-5311|http://fpcsansaba.org/
 w745973300|San Saba Christadelphian Chapel|31.1952|-98.7210|other|101 East Commerce Street|San Saba|TX|76877
-w745973330|The Father's House|31.1944|-98.7151||704 East Commerce Street|San Saba|TX|76877
-w760439588|First Presbyterian Church|31.7086|-98.1217|presbyterian|600 North Rice Street|Hamilton|TX|76531
-w760628088|First United Methodist Church|31.7045|-98.1260|methodist|215 West Main Street|Hamilton|TX|76531
-w760636495|First Baptist Church|31.7018|-98.1234|baptist|220 South Bell Street|Hamilton|TX|76531
-w760636504|Outreach Church of Christ|31.7057|-98.1231|churchofchrist|302 North Rice Street|Hamilton|TX|76531
-w765278360|First United Methodist Church|31.9823|-98.0344|methodist|400 West 1st Street|Hico|TX|76457
-w947142508|Christ the Rock Church|31.0613|-98.1470||2514 Central Texas Expressway|Lampasas|TX|76550
-w952745938|Hill Country Bible Church|31.1962|-98.7178|nondenom|417 East Wallace Street|San Saba|TX|76877
+w745973330|The Father's House|31.1944|-98.7151||704 East Commerce Street|San Saba|TX|76877|(325) 372-5916|http://www.thefathershousesansaba.org/
+w760439588|First Presbyterian Church|31.7086|-98.1217|presbyterian|600 North Rice Street|Hamilton|TX|76531|(254) 386-5668|http://www.pcusa.org
+w760628088|First United Methodist Church|31.7045|-98.1260|methodist|215 West Main Street|Hamilton|TX|76531|(254) 386-8155|http://www.umc.org
+w760636495|First Baptist Church|31.7018|-98.1234|baptist|220 South Bell Street|Hamilton|TX|76531|(254) 386-8141|http://www.hamilton1stbaptistchurch.org/
+w760636504|Outreach Church of Christ|31.7057|-98.1231|churchofchrist|302 North Rice Street|Hamilton|TX|76531|(254) 386-3370|http://www.outreachchurchofchrist.com
+w765278360|First United Methodist Church|31.9823|-98.0344|methodist|400 West 1st Street|Hico|TX|76457|(254) 796-4539|http://www.fumchico.com/
+w947142508|Christ the Rock Church|31.0613|-98.1470||2514 Central Texas Expressway|Lampasas|TX|76550|(512) 556-5185|http://www.ctrc.life/
+w952745938|Hill Country Bible Church|31.1962|-98.7178|nondenom|417 East Wallace Street|San Saba|TX|76877|(325) 372-4882|http://www.hcbcss.com/
 w952817060|Saint Mary Catholic Church|31.1961|-98.7253|catholic|504 West Wallace Street|San Saba|TX|76877|(325) 372-3679|https://www.stmaryssansaba.org/
-w952817079|First Baptist Church|31.1961|-98.7224|baptist|208 West Wallace Street|San Saba|TX|76877
-w952817080|Church of Christ|31.1955|-98.7222|churchofchrist|201 West Wallace Street|San Saba|TX|76877
+w952817079|First Baptist Church|31.1961|-98.7224|baptist|208 West Wallace Street|San Saba|TX|76877|(800) 976-7024|https://sansabafbc.org/
+w952817080|Church of Christ|31.1955|-98.7222|churchofchrist|201 West Wallace Street|San Saba|TX|76877|(325) 372-5584
 w959943948|First Christian Church|31.2746|-98.9488|disciples|402 West Main Street|Richland Springs|TX|76871
-w959946579|First Baptist Church|31.2713|-98.9439|baptist|106 East Fire Station Street|Richland Springs|TX|76871
+w959946579|First Baptist Church|31.2713|-98.9439|baptist|106 East Fire Station Street|Richland Springs|TX|76871|(325) 452-3318|https://www.youtube.com/channel/UCsgUQwQdwt0ymMT-lZ5zn9Q

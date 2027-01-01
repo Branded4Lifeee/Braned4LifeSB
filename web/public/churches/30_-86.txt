@@ -1,9 +1,9 @@
 n11984060082|Victory Pentecostal Church|30.2855|-85.6331|pentecostal||Lynn Haven|FL
-n12000532743|Agape Presbyterian Church|30.1210|-85.5937|presbyterian||Parker|FL
-n12000545351|First Baptist Church Of Deerpoint Lake|30.2571|-85.5863|baptist||Lynn Haven|FL
+n12000532743|Agape Presbyterian Church|30.1210|-85.5937|presbyterian|5730 E Highway 98|Parker|FL|32404|(850) 215-5858
+n12000545351|First Baptist Church Of Deerpoint Lake|30.2571|-85.5863|baptist|5940 County Rd 2311|Lynn Haven|FL|32404|(850) 640-1878|http://www.youtube.com/@DeerPointLakeChurch
 n14174040087|Glory Hill Church|30.5067|-85.1997|||Altha|FL
-n14177372193|St. Paul AME Church|30.4322|-85.0371|methodist||Blountstown|FL
-n14184506722|Oasis of Love Tabernacle|30.2898|-85.5419|||Panama City|FL
+n14177372193|St. Paul AME Church|30.4322|-85.0371|methodist|16076 SE River St|Blountstown|FL|32424|(850) 674-8706
+n14184506722|Oasis of Love Tabernacle|30.2898|-85.5419||7721 Co Rd 2301|Panama City|FL|32404|(850) 630-6730|https://the-oasis-of-love-apparel.printify.me/
 n14196202362|St. John AME Church|30.5970|-85.8100|methodist|||FL
 n14212606622|Cedar Grove Baptist Church|30.7759|-85.8044|baptist||Bonifay|FL
 n358690753|Abe Springs Baptist Church|30.3940|-85.1505|baptist||Blountstown|FL
@@ -11,17 +11,17 @@ n358690760|Abigail Church|30.6041|-85.7399|||Chipley|FL
 n358690775|Adventist Church|30.5332|-85.2664|adventist||Altha|FL
 n358690847|Allen Chapel|30.8527|-85.0655|||Greenwood|FL
 n358691027|Antioch Church|30.6327|-85.0644|||Altha|FL
-n358691033|Antioch A.M.E. Church|30.7836|-85.2880|methodist||Marianna|FL
-n358691040|Mount Calvary Holiness Church of Christ|30.9562|-85.4869|churchofchrist||Graceville|FL
-n358691425|Bear Creek Church|30.3199|-85.4408|||Panama City|FL
-n358691575|Bonnett Pond Community Church|30.6390|-85.6356|nondenom||Chipley|FL
-n358691622|Bethany Baptist Church|30.9326|-85.6497|baptist||Graceville|FL
-n358691697|Bethel Primitive Baptist Church|30.7225|-85.7511|baptist||Bonifay|FL
-n358691707|Bethel Church|30.9396|-85.5860|||Graceville|FL
+n358691033|Antioch A.M.E. Church|30.7836|-85.2880|methodist|3701 US-90|Marianna|FL|32446|(850) 526-3951
+n358691040|Mount Calvary Holiness Church of Christ|30.9562|-85.4869|churchofchrist|1320 FL-2|Graceville|FL|32440|(850) 263-2810
+n358691425|Bear Creek Church|30.3199|-85.4408|pentecostal|11412 N Bear Creek Rd|Panama City|FL|32404|(850) 722-4423|https://www.youtube.com/@bearcreekag5971
+n358691575|Bonnett Pond Community Church|30.6390|-85.6356|nondenom|2680 Bonnett Pond Rd|Chipley|FL|32428|(850) 638-8780
+n358691622|Bethany Baptist Church|30.9326|-85.6497|baptist|1404 SH 79|Graceville|FL|32425|(850) 547-9272
+n358691697|Bethel Primitive Baptist Church|30.7225|-85.7511|baptist|1661 Bethel Rd|Bonifay|FL|32427
+n358691707|Bethel Church|30.9396|-85.5860|baptist|1349 Co Rd 173|Graceville|FL|32440|(850) 263-6589|http://bethelbaptistgraceville.com/
 n358691758|Bethlehem Church|30.9032|-85.7164||1622 Bethlehem Church Road|Bonifay|FL|32425
 n358691785|Beulah Anna Baptist Church|30.9299|-85.9785|baptist||Geneva|FL
 n358691818|Beulah Church|30.8971|-85.5576|||Graceville|FL
-n358692252|Blue Lake Baptist Church|30.7448|-85.5503|baptist||Chipley|FL
+n358692252|Blue Lake Baptist Church|30.7448|-85.5503|baptist|1405 Blue Lake Rd|Chipley|FL|32428|(850) 638-1034|http://www.bluelakechipley.com/
 n358692536|Bright Prospect Church|30.7171|-85.2766|||Marianna|FL
 n358693090|Campground Church|30.8276|-85.8862|||DeFuniak Springs|FL
 n358693116|Camps Head Church|30.5449|-85.2755|||Altha|FL
@@ -31,337 +31,714 @@ n358693889|Collin Chapel|30.9641|-85.1772|||Malone|FL
 n358693963|Concord Church|30.9760|-85.7549|||Black|FL
 n358694134|Corinth Church|30.8193|-85.9693|||DeFuniak Springs|FL
 n358694492|Cypress Creek Missionary Baptist Church|30.2849|-85.2464|baptist||Wewahitchka|FL
-n358694496|Cypress Creek Community Church|30.6995|-85.4333|nondenom||Chipley|FL
+n358694496|Cypress Creek Community Church|30.6995|-85.4333|nondenom|1772 Macedonia Rd|Chipley|FL|32431|(850) 638-0360|http://www.cypresscreekchurch.com
 n358694499|Cypress Grove Assembly of God|30.8000|-85.0437|pentecostal||Marianna|FL
-n358694537|Damascus Free Will Baptist Church|30.7487|-85.2890|baptist||Marianna|FL
-n358694869|St. Patrick Lutheran Church|30.6321|-85.5524|lutheran||Chipley|FL
+n358694537|Damascus Free Will Baptist Church|30.7487|-85.2890|baptist|Damascus Loop|Marianna|FL|32448|(850) 482-5878|https://www.damascusfreewillbaptist.com/
+n358694869|St. Patrick Lutheran Church|30.6321|-85.5524|lutheran|1705 Pioneer Rd|Chipley|FL|32428|(850) 774-7317|http://stpatricklutheran.org/
 n358695189|Ebenezer Baptist Church|30.5759|-85.7102|baptist||Crystal Lake|FL
 n358695405|Ephesus Church|30.9823|-85.3531|||Campbellton|FL
 n358695569|Evergreen Church|30.6727|-85.1135|||Marianna|FL
 n358695916|Flat Creek Church|30.7124|-85.5169|||Chipley|FL
-n358696242|Friendship Missionary Baptist Church|30.7900|-85.1992|baptist||Marianna|FL
+n358696242|Friendship Missionary Baptist Church|30.7900|-85.1992|baptist|3096 Old U S Rd|Marianna|FL|32446|(850) 526-7112|https://www.friendshipcharlotte.org
 n358696249|Friendship Church|30.8480|-85.4244|||Chipley|FL
-n358696253|Friendship Baptist Church|30.9649|-85.2012|baptist||Malone|FL
-n358696258|Frink Church|30.3533|-85.2069|||Blountstown|FL
+n358696253|Friendship Baptist Church|30.9649|-85.2012|baptist|5507 Friendship Church Rd|Malone|FL|32445|(850) 569-2379|https://tithe.ly/give
+n358696258|Frink Church|30.3533|-85.2069|baptist|11030 SW Frink Baptist Church Rd|Blountstown|FL|32430|(850) 557-4531|https://frinkbaptistchurch.wixsite.com/frink
 n358696329|Galilee United Methodist Church|30.8840|-85.5098|methodist||Graceville|FL
 n358696345|Gap Pond Free Will Baptist Church|30.5426|-85.5667|baptist||Crystal Lake|FL
-n358696550|Glass Church|30.8585|-85.4299|||Chipley|FL
-n358696901|Greenwood Chapel|30.8702|-85.1402|||Greenwood|FL
-n358696968|Gully Springs Baptist Church|30.7930|-85.7318|baptist||Bonifay|FL
+n358696550|Glass Church|30.8585|-85.4299||4005 Glass Rd|Chipley|FL|32431|(850) 352-2302
+n358696901|Greenwood Chapel|30.8702|-85.1402|methodist|5426 Fort Rd|Greenwood|FL|32443|(850) 594-1112|https://greenwood-chapel-of-ame-church.hub.biz
+n358696968|Gully Springs Baptist Church|30.7930|-85.7318|baptist|2824 Highway 90|Bonifay|FL|32425|(850) 547-3920|http://www.gullysprings.org/
 n358697102|Washington Primitive Baptist Church|30.6740|-85.6098|baptist||Chipley|FL
 n358697167|Hasty Pond Church|30.5860|-85.1906|||Altha|FL
-n358697293|Hickory Grove Church|30.9821|-85.1106|||Malone|FL
+n358697293|Hickory Grove Church|30.9821|-85.1106||5787 Grove Rd|Malone|FL|32423
 n358697319|Hickory Level Church|30.6548|-85.2994|||Marianna|FL
-n358697529|Holiness Church|30.6291|-85.9822|pentecostal||DeFuniak Springs|FL
+n358697529|Holiness Church|30.6291|-85.9822|pentecostal|8292 County Hwy 183 S|DeFuniak Springs|FL|32455|(850) 307-7638
 n358697536|Holly Grove Church|30.7247|-85.2310|||Marianna|FL
-n358697572|Holmes Creek Church|30.8085|-85.5594|||Chipley|FL
+n358697572|Holmes Creek Church|30.8085|-85.5594|baptist|335 Cope Rd|Chipley|FL|32428|(850) 638-1406|http://holmescreekbc.com/
 n358697611|Holyneck MB Church|30.9173|-85.3120|||Campbellton|FL
-n358697754|Hudson Hill Church|30.8573|-85.9385|||DeFuniak Springs|FL
+n358697754|Hudson Hill Church|30.8573|-85.9385|||DeFuniak Springs|FL|32464|(850) 956-2988
 n358697792|Hurricane Creek Baptist Church|30.9775|-85.9889|baptist||Geneva|FL
 n358698589|Knox Hill Church|30.6349|-85.9513|||DeFuniak Springs|FL
 n358698766|Lakeview United Methodist Church|30.6926|-85.7565|methodist||Bonifay|FL
 n358699008|Liberty Church|30.6202|-85.7630|||Chipley|FL
 n358699012|Liberty Church|30.8591|-85.7294|||Bonifay|FL
 n358699018|Liberty Hill Primitive Baptist Church|30.9680|-85.6058|baptist||Graceville|FL
-n358699250|Rocky Creek Baptist Church|30.6963|-85.1419|baptist||Marianna|FL
+n358699250|Rocky Creek Baptist Church|30.6963|-85.1419|baptist|5458 Rocky Creek Rd|Marianna|FL|32448|(850) 526-7508|http://www.rockycreekbaptist.com/
 n358699443|Long Beach Church|30.1871|-85.7752|||Panama City Beach|FL
 n358699585|Lovewood Freewill Baptist Church|30.8263|-85.4522|baptist||Chipley|FL
-n358699701|Macedonia's First Baptist Church|30.5342|-85.0526|baptist||Blountstown|FL
+n358699701|Macedonia's First Baptist Church|30.5342|-85.0526|baptist|20300 NE Macedonia Rd|Blountstown|FL|32424|(850) 674-3397|https://macedonia-first-baptist-church-fl.hub.biz/
 n358699710|Macedonia Church|30.7006|-85.4326|||Chipley|FL
 n358699761|Magnolia Church|30.6305|-85.9877|||DeFuniak Springs|FL
 n358700368|Midway Church|30.6799|-85.0794|||Marianna|FL
 n358700372|Midway United Methodist Church|30.9878|-85.8632|methodist||Eunola|FL
 n358700430|Mills Church|30.6852|-85.2388|||Marianna|FL
-n358700693|Mount Ida Methodist Church|30.9476|-85.8653|methodist||Eunola|FL
-n358700707|Mount Ararat A.M.E. Church|30.7699|-85.3141|methodist||Marianna|FL
-n358700752|Carmel Assembly of God|30.9220|-85.7025|pentecostal||Black|FL
-n358700754|Mount Cello Missionary Baptist Church|30.6959|-85.1633|baptist||Marianna|FL
-n358700940|Mount Olive Church|30.6185|-85.1121|||Altha|FL
-n358700946|Mount Olive AME Church|30.7209|-85.3061|methodist||Marianna|FL
-n358700952|Mount Olive Baptist Church|30.8460|-85.6689|baptist||Bonifay|FL
-n358700956|Mount Olive Assembly of God Church|30.9326|-85.8838|pentecostal||Geneva|FL
-n358700959|Mount Olive Baptist Church|30.9746|-85.0878|baptist||Malone|FL
-n358701044|Mount Pleasant Church|30.8513|-85.9055|||DeFuniak Springs|FL
-n358701236|East Mount Zion United Methodist Church|30.9061|-85.6032|methodist||Graceville|FL
+n358700693|Mount Ida Methodist Church|30.9476|-85.8653|methodist|1302 Mt Ida Rd|Eunola|FL|32464|(334) 685-1499|http://www.mtidacmc.net/
+n358700707|Mount Ararat A.M.E. Church|30.7699|-85.3141|methodist|Leland Rd|Marianna|FL|32448|(850) 352-2677|http://mountararatchurch.com
+n358700752|Carmel Assembly of God|30.9220|-85.7025|pentecostal|1484 Carmel Church Rd|Black|FL|32425|(850) 547-3266|http://www.carmelassembly.org/
+n358700754|Mount Cello Missionary Baptist Church|30.6959|-85.1633|baptist|2112 FL-71|Marianna|FL|32448
+n358700940|Mount Olive Church|30.6185|-85.1121|baptist|5779 Hansford Rd|Altha|FL|32448|(850) 451-1109
+n358700946|Mount Olive AME Church|30.7209|-85.3061|methodist|2135 Fairview Rd|Marianna|FL|32448|(850) 482-7917
+n358700952|Mount Olive Baptist Church|30.8460|-85.6689|baptist|3187 Mt Olive Rd|Bonifay|FL|32425|(850) 849-1856
+n358700956|Mount Olive Assembly of God Church|30.9326|-85.8838|pentecostal|1371 Co Rd 179A|Geneva|FL|32464|(850) 956-2680
+n358700959|Mount Olive Baptist Church|30.9746|-85.0878|baptist|6045 Highway 2|Malone|FL|32423|(850) 569-5080|https://baptistchurchmtoli.wixsite.com/mtolive/home-mt-olive-baptist-church
+n358701044|Mount Pleasant Church|30.8513|-85.9055|pentecostal|1996 Mt Pleasant Rd|DeFuniak Springs|FL|32464|(850) 956-4300|http://ag.org/
+n358701236|East Mount Zion United Methodist Church|30.9061|-85.6032|methodist|1590 Highway 173|Graceville|FL|32440|(850) 263-4610|http://PayPal.me/eastmountzion
 n358701238|Mount Zion Missionary Baptist Church|30.9571|-85.2399|baptist||Malone|FL
 n358701242|Mount Zion Church|30.9605|-85.6644|||Black|FL
-n358701462|New Bethany Assembly of God|30.6647|-85.8429|pentecostal||DeFuniak Springs|FL
-n358701485|New Bethel Church|30.9452|-85.3880|||Campbellton|FL
-n358701509|New Effort Church|30.7930|-85.7549|||Bonifay|FL
-n358701626|New Hope Baptist Church|30.7833|-85.2825|baptist||Marianna|FL
+n358701462|New Bethany Assembly of God|30.6647|-85.8429|pentecostal|2338 Shakey Joe Rd|DeFuniak Springs|FL|32462||http://newbethanyag.com/
+n358701485|New Bethel Church|30.9452|-85.3880||2506 New Bethel Rd|Campbellton|FL|32426|(850) 263-6777|http://www.dothaneagle.com
+n358701509|New Effort Church|30.7930|-85.7549||2709 New Effort Church Rd|Bonifay|FL|32425
+n358701626|New Hope Baptist Church|30.7833|-85.2825|baptist||Marianna|FL||(850) 482-6406
 n358701631|New Hope Free Will Baptist Church|30.8506|-85.0359|baptist||Greenwood|FL
-n358701633|New Hope Assembly of God Church|30.9130|-85.4881|pentecostal||Graceville|FL
+n358701633|New Hope Assembly of God Church|30.9130|-85.4881|pentecostal|1314 Bunker Rd|Graceville|FL|32440|(850) 263-3002|http://newhopeassembly.org
 n358701690|New Orange Church|30.7027|-85.4794|||Chipley|FL
-n358701693|New Prospect Church|30.7860|-85.4908|||Chipley|FL
-n358701716|New Salem Baptist Church|30.7459|-85.3075|baptist||Marianna|FL
-n358701726|New Smyrna Church|30.8697|-85.6919|||Bonifay|FL
+n358701693|New Prospect Church|30.7860|-85.4908|baptist|761 New Prospect Rd|Chipley|FL|32428|(850) 703-3363
+n358701716|New Salem Baptist Church|30.7459|-85.3075|baptist|3478 Kynesville Rd|Marianna|FL|32448|(850) 209-3809
+n358701726|New Smyrna Church|30.8697|-85.6919|pentecostal|1849 Adolph Whitaker Rd|Bonifay|FL|32425|(850) 547-9559|http://ag.org
 n358701767|God's Way Ministries #1|30.5263|-85.0302|||Blountstown|FL
-n358701771|New Zion Baptist Church|30.9666|-85.7679|baptist||Black|FL
+n358701771|New Zion Baptist Church|30.9666|-85.7679|baptist|1179 Highway 177A|Black|FL|32425|(850) 956-2970|http://newzion-baptistchurch.org
 n358701775|New Home Baptist Church|30.8816|-85.5573|baptist||Graceville|FL
-n358702055|Oak Grove Church|30.4752|-85.8405|||Crystal Lake|FL
-n358702064|Oak Grove Baptist Church|30.7470|-85.9027|baptist||DeFuniak Springs|FL
+n358702055|Oak Grove Church|30.4752|-85.8405|baptist|5933 SR-79|Crystal Lake|FL|32437|(850) 867-7147|http://www.oakgrovembchurch.net
+n358702064|Oak Grove Baptist Church|30.7470|-85.9027|baptist|2697 Oak Grove Rd|DeFuniak Springs|FL|32455|(850) 209-6497|https://m.youtube.com/channel/UCOohdt9dXY9c9ENYpeoHXBQ
 n358702444|Open Pond Church|30.8827|-85.9024|||Geneva|FL
 n358702500|Orange Hill United Methodist Church|30.6897|-85.5213|methodist||Chipley|FL
-n358702566|Otter Creek Methodist Church|30.7784|-85.9534|methodist||DeFuniak Springs|FL
+n358702566|Otter Creek Methodist Church|30.7784|-85.9534|methodist||DeFuniak Springs|FL|32455
 n358702940|Pebble Hill Church|30.7582|-85.2419|||Marianna|FL
 n358702990|Perch Pond Church|30.5763|-85.5952|||Chipley|FL
-n358703118|Pilgrim Rest Church|30.6641|-85.3199|||Marianna|FL
-n358703120|Heaven's Way Biker Church|30.8526|-85.4399|||Chipley|FL
+n358703118|Pilgrim Rest Church|30.6641|-85.3199|pentecostal|3347 Pilgrim Rest Church Rd|Marianna|FL|32448|(850) 579-2300
+n358703120|Heaven's Way Biker Church|30.8526|-85.4399|baptist|3924 Woodrest Rd|Chipley|FL|32431|(850) 573-1448
 n358703306|Pine Ridge Church|30.6799|-85.3405|||Marianna|FL
 n358703310|Pine Ridge Church|30.9880|-85.6997|||Black|FL
-n358703368|Piney Grove Free Will Baptist Church|30.7036|-85.5928|baptist||Chipley|FL
-n358703370|Piney Grove Church|30.7615|-85.4209|||Chipley|FL
+n358703368|Piney Grove Free Will Baptist Church|30.7036|-85.5928|baptist|1783 Piney Grove Rd|Chipley|FL|32428|(850) 638-1904
+n358703370|Piney Grove Church|30.7615|-85.4209|baptist|2136 Piney Grove Rd|Chipley|FL|32431|(850) 352-3800
 n358703417|East Pittman Free Will Baptist Church|30.9481|-85.8144|baptist||Black|FL
 n358703469|Pleasant Grove United Methodist Church|30.6582|-85.8431|methodist||DeFuniak Springs|FL
 n358703475|Pleasant Grove Church|30.8830|-85.3038|||Marianna|FL
-n358703479|Pleasant Grove Church|30.9863|-85.5547|||Graceville|FL
+n358703479|Pleasant Grove Church|30.9863|-85.5547||1047 Wyatt Odom Rd|Graceville|FL|32440
 n358703513|Pleasant Hill Church|30.6777|-85.0385|||Sneads|FL
 n358703519|Pleasant Hill Freewill Baptist Church|30.7005|-85.7202|baptist||Bonifay|FL
-n358703546|Pleasant Ridge Baptist Church|30.8504|-85.9781|baptist||DeFuniak Springs|FL
-n358703549|Pleasant Ridge Church|30.9652|-85.2670|||Malone|FL
-n358703556|Pleasant Valley Church|30.6602|-85.9366|||DeFuniak Springs|FL
+n358703546|Pleasant Ridge Baptist Church|30.8504|-85.9781|baptist|1985 Pleasant Ridge Rd|DeFuniak Springs|FL|32464|(850) 956-2805
+n358703549|Pleasant Ridge Church|30.9652|-85.2670|baptist|5481 Pleasant Ridge Rd|Malone|FL|32446|(850) 263-8007
+n358703556|Pleasant Valley Church|30.6602|-85.9366|baptist|3100 State Highway 81|DeFuniak Springs|FL|32455|(850) 836-8803
 n358703670|Poplar Head United Methodist Church|30.9737|-85.9082|methodist||Geneva|FL
-n358703673|Poplar Head Baptist Church|30.4509|-85.1844|baptist||Blountstown|FL
-n358703688|Poplar Springs Baptist Church|30.8400|-85.5074|baptist||Chipley|FL
+n358703673|Poplar Head Baptist Church|30.4509|-85.1844|baptist|19118 FL-73|Blountstown|FL|32430|(850) 674-4201
+n358703688|Poplar Springs Baptist Church|30.8400|-85.5074|baptist|1098 Lovewood Rd|Chipley|FL|32440|(850) 638-4162|http://PoplarSpringsBaptistChurch.org/
 n358703735|Post Oak Church|30.9302|-85.1013|||Malone|FL
-n358703861|Providence Church|30.7307|-85.0166|||Sneads|FL
+n358703861|Providence Church|30.7307|-85.0166|baptist|6940 Providence Church Rd|Sneads|FL|32442|(850) 592-5481|http://www.pbcgrandridge.com/
 n358704097|Red Hill United Methodist Church|30.9583|-85.6815|methodist||Black|FL
 n358704149|Reedy Church|30.8971|-85.9849|||DeFuniak Springs|FL
-n358704413|Rock Hill Church|30.7519|-85.4590|||Chipley|FL
-n358704937|Saint John Church|30.6827|-85.9733|||DeFuniak Springs|FL
+n358704413|Rock Hill Church|30.7519|-85.4590||339 Rock Hill Church Rd|Chipley|FL|32431|(850) 317-5228|http://www.rockhill-church.org/
+n358704937|Saint John Church|30.6827|-85.9733||307 Knox Hill Rd|DeFuniak Springs|FL|32455|(850) 836-4018
 n358704997|Saint Johns Church|30.6463|-85.9708|||DeFuniak Springs|FL
-n358705006|Saint John's Free Will Baptist Church|30.7664|-85.6953|baptist||Bonifay|FL
+n358705006|Saint John's Free Will Baptist Church|30.7664|-85.6953|baptist|975 Saint Johns Rd|Bonifay|FL|32425|(850) 547-0005
 n358705128|Saint Mark Church|30.7930|-85.2494|||Marianna|FL
 n358705210|Saint Mary Missionary Baptist Church|30.8954|-85.4057|baptist||Campbellton|FL
-n358705246|St. Matthews Missionary Baptist Church|30.7286|-85.7790|baptist||Bonifay|FL
-n358705252|Saint Michael Church|30.9060|-85.4383|||Campbellton|FL
-n358705283|Saint Paul AME Church|30.9439|-85.4074|methodist||Campbellton|FL
+n358705246|St. Matthews Missionary Baptist Church|30.7286|-85.7790|baptist|4156 St Matthews Rd|Bonifay|FL|32427|(850) 548-5700
+n358705252|Saint Michael Church|30.9060|-85.4383|baptist|1902 Jacob Rd|Campbellton|FL|32431|(850) 260-1077
+n358705283|Saint Paul AME Church|30.9439|-85.4074|methodist|5180 FL-273|Campbellton|FL|32426|(850) 263-0333
 n358705508|Saint Phillips Church|30.9305|-85.3033|||Campbellton|FL
 n358705606|Salem Methodist Church|30.8672|-85.5790|methodist||Chipley|FL
-n358705779|Sandy Mountain Church|30.5473|-85.4112|||Chipley|FL
-n358705839|Sapp Holiness Church|30.7271|-85.4254|pentecostal||Chipley|FL
+n358705779|Sandy Mountain Church|30.5473|-85.4112||22008 Sandy Mountain Church Rd|Chipley|FL|32438|(850) 348-2855|https://www.placekeeper.com/Florida/Betts-295130.html
+n358705839|Sapp Holiness Church|30.7271|-85.4254|pentecostal|2207 Sapp Rd|Chipley|FL|32431
 n358705915|Scott Church|30.6759|-85.2819|||Marianna|FL
-n358706114|Shady Grove Church|30.6591|-85.0010|||Sneads|FL
-n358706125|Shady Grove Baptist Church|30.8551|-85.7607|baptist||Bonifay|FL
-n358706326|Shiloh Baptist Church|30.7430|-85.5996|baptist||Chipley|FL
-n358706334|Mount Shiloh AME ﻿Church|30.9781|-85.0330|methodist||Malone|FL
+n358706114|Shady Grove Church|30.6591|-85.0010|pentecostal|7541 Shady Grove Rd|Sneads|FL|32442|(850) 573-5077|http://www.shadygrovephc.com
+n358706125|Shady Grove Baptist Church|30.8551|-85.7607|baptist|1955 Highway 177A|Bonifay|FL|32425|(850) 547-3517|http://www.sbalive.net
+n358706326|Shiloh Baptist Church|30.7430|-85.5996|baptist|1976 Shiloh Ln|Chipley|FL|32428|(850) 638-1014|http://www.ShilohBaptist.net/
+n358706334|Mount Shiloh AME ﻿Church|30.9781|-85.0330|methodist|Biscayne Rd|Malone|FL|32423|(850) 569-1044
 n358707048|Spring Hill Church|30.8452|-85.6858|||Bonifay|FL
 n358707051|Springhill United Methodist Church|30.8996|-85.4562|methodist||Graceville|FL
-n358707402|Sunny Hill Church|30.5781|-85.0712|||Altha|FL
+n358707402|Sunny Hill Church|30.5781|-85.0712|pentecostal|19352 Co Rd 274|Altha|FL|32421|(850) 762-8220
 n358707425|Sunnyside Church|30.9096|-85.5360|||Graceville|FL
-n358707940|Travelers Rest Free Will Baptist Church|30.4565|-85.1885|baptist||Blountstown|FL
-n358708299|Union Hill Missionary Baptist Church|30.7917|-85.2456|baptist||Marianna|FL
+n358707940|Travelers Rest Free Will Baptist Church|30.4565|-85.1885|baptist|19573 NW Sr-73|Blountstown|FL|32430|(850) 674-5761|http://www.trfwbc.com/
+n358708299|Union Hill Missionary Baptist Church|30.7917|-85.2456|baptist|3115 Union Hill Rd|Marianna|FL|32446|(850) 526-5711
 n358708301|Union Hill Missionary Baptist Church|30.9345|-85.7403|baptist||Black|FL
-n358708346|Unity Baptist Church|30.6391|-85.8724|baptist||DeFuniak Springs|FL
-n358708804|Welcome Assembly|30.8319|-85.0276|||Marianna|FL
-n358708891|West Pittman Baptist Church|30.9081|-85.9215|baptist||Geneva|FL
-n358709065|White Pond Baptist Church|30.6674|-85.4088|baptist||Chipley|FL
+n358708346|Unity Baptist Church|30.6391|-85.8724|baptist|3274 River Rd|DeFuniak Springs|FL|32462|(850) 535-4669|http://www.unitybaptistjax.com
+n358708804|Welcome Assembly|30.8319|-85.0276|pentecostal|6794 Messer Rd|Marianna|FL|32442|(850) 592-5077|http://www.wfldag.org
+n358708891|West Pittman Baptist Church|30.9081|-85.9215|baptist|1603 Bradley Rd|Geneva|FL|32464|(850) 956-4100
+n358709065|White Pond Baptist Church|30.6674|-85.4088|baptist|1392 Faith Dr|Chipley|FL|32420|(850) 557-0088|http://sherrifejes2.wix.com/online-business-card
 n358709073|Whitewater Baptist Church|30.9759|-85.8114|baptist||Black|FL
-n358709235|Winterville Assembly of God|30.8640|-85.7708|pentecostal||Bonifay|FL
+n358709235|Winterville Assembly of God|30.8640|-85.7708|pentecostal|1897 Highway 177A|Bonifay|FL|32425|(850) 547-9565|http://wintervilleassembly.com/
 n358710683|New Union Church|30.6730|-85.2396|||Marianna|FL
 n358710707|Sylvania A.M.E. Church|30.6132|-85.6711|methodist||Chipley|FL
 n358710713|Wildwood Church|30.7800|-85.0445|||Marianna|FL
 n358719676|McChapel AME Church|30.9268|-85.2359|methodist||Malone|FL
 n358719694|Cottage Hill Church|30.8144|-85.1116|||Greenwood|FL
 n358719701|United Church|30.6852|-85.2383|||Marianna|FL
-n358719708|Salem Freewill Baptist Church|30.7248|-85.3860|baptist||Chipley|FL
+n358719708|Salem Freewill Baptist Church|30.7248|-85.3860|baptist|2555 Kynesville Rd|Chipley|FL|32431|(850) 579-4194
 n358721387|Gritney Church|30.8221|-85.8316|||Bonifay|FL
-n358721390|Union Church|30.8388|-85.8297|||Bonifay|FL
+n358721390|Union Church|30.8388|-85.8297|pentecostal|2225 Bonifay Gritney Rd|Bonifay|FL|32425|(850) 548-5094|http://www.unionpentecostalchurch.com
 n358722289|St. Luke A.M.E. Church|30.5446|-85.8351|methodist||Crystal Lake|FL
 n358722652|Church of Christ|30.1099|-85.2013|churchofchrist||Wewahitchka|FL
 n358722661|First Church of the Nazarene|30.1614|-85.6499|nazarene||Panama City|FL
 n358722664|Christ Unity Church|30.1863|-85.7097|||Panama City|FL
 n358722673|Covenant Presbyterian Church|30.1877|-85.7097|presbyterian||Panama City|FL
-n358722683|Hiland Park Baptist Church|30.2002|-85.6263|baptist|2611 US 231|Panama City|FL|32405
-n358722699|Springfield Community Church|30.1571|-85.6180|nondenom||Springfield|FL
+n358722683|Hiland Park Baptist Church|30.2002|-85.6263|baptist|2611 US 231|Panama City|FL|32405|(850) 785-6530|http://hilandpark.org/
+n358722699|Springfield Community Church|30.1571|-85.6180|nondenom||Springfield|FL||(850) 785-4097|http://www.springfieldcommunitychurch.net/
 n358722702|Victory Tabernacle Assembly of God|30.1863|-85.8152|pentecostal||Panama City Beach|FL
 n358722705|Gulf Beach Baptist Church|30.1808|-85.8138|baptist||Panama City Beach|FL
-n358722708|Saint Bernadette Catholic Church|30.1849|-85.8208|catholic||Panama City Beach|FL
+n358722708|Saint Bernadette Catholic Church|30.1849|-85.8208|catholic||Panama City Beach|FL||(850) 234-3266|http://www.stbernadette.com
 n358722712|Saint Thomas by the Sea Episcopal Church|30.1988|-85.8416|episcopal||Panama City Beach|FL
 n358722721|Gulf Presbyterian Church|30.2085|-85.8555|presbyterian||Panama City Beach|FL
 n358722724|Saint Dominic Roman Catholic Church|30.1738|-85.6527|catholic||Panama City|FL
-n358722728|Saint Johns Catholic Church|30.1674|-85.6888|catholic||Panama City|FL
+n358722728|Saint Johns Catholic Church|30.1674|-85.6888|catholic|1008 Fortune Ave|Panama City|FL|32401|(850) 763-1821|http://www.saintjohnpc.org/
 n358722737|Glenwood Church of Christ|30.1599|-85.1596|churchofchrist||Wewahitchka|FL
 n358722740|Church of God in Christ Antioch Temple|30.1863|-85.6333|pentecostal||Panama City|FL
 n358722743|Cherry Hill Church of God of Prophecy|30.1419|-85.5902|pentecostal||Callaway|FL
-n358722746|Saint Andrews Church of God of Prophecy|30.1752|-85.6999|pentecostal||Panama City|FL
+n358722746|Saint Andrews Church of God of Prophecy|30.1752|-85.6999|pentecostal|2400 W 15th St|Panama City|FL|32401|(850) 867-6579|https://stapc.com/
 n358722749|Holy Nativity Episcopal Church|30.1960|-85.6888|episcopal||Panama City|FL
 n358722752|Saint Patricks Episcopal Church|30.1752|-85.6902|episcopal||Panama City|FL
 n358722759|Holy Temple Church of God in Christ|30.1780|-85.6944|pentecostal||Panama City|FL
 n358722762|Trinity Lutheran Church|30.1835|-85.7166|lutheran||Panama City|FL
-n358722765|Presbyterian Church in America|30.1919|-85.6916|presbyterian||Panama City|FL
-n358722769|Parkway Baptist Church|30.1752|-85.6263|baptist||Panama City|FL
+n358722765|Presbyterian Church in America|30.1919|-85.6916|presbyterian|2350 Frankford Ave|Panama City|FL|32405|(850) 769-7448|https://www.covpca.com/
+n358722769|Parkway Baptist Church|30.1752|-85.6263|baptist|2608 E 15th St|Panama City|FL|32405|(850) 785-6302|http://www.nwcbap.org/cedar-grove-baptist-church.html
 n358722772|Parker Assembly of God Church|30.1558|-85.6597|pentecostal||Panama City|FL
 n358722775|Macedonia Baptist Church|30.1960|-85.6652|baptist||Panama City|FL
 n358722778|New Bethel Baptist Church|30.1738|-85.6902|baptist||Panama City|FL
 n358722781|Cedar Grove Baptist Church|30.1683|-85.6277|baptist||Panama City|FL
-n358722786|Tabernacle Baptist Church|30.1703|-85.6477|baptist||Panama City|FL
-n358722789|Calvary Baptist Church|30.1765|-85.6648|baptist||Panama City|FL
+n358722786|Tabernacle Baptist Church|30.1703|-85.6477|baptist|1204 N Palo Alto Ave|Panama City|FL|32401|(850) 785-0121|https://tabernacle-baptist-church-fl.hub.biz/
+n358722789|Calvary Baptist Church|30.1765|-85.6648|baptist|1529 Mulberry Ave|Panama City|FL|32405|(850) 763-9861|http://calbaptist.org
 n358722792|Central Baptist Church|30.1558|-85.6527|baptist||Panama City|FL
 n358722796|Galilean Baptist Church|30.1669|-85.6499|baptist||Panama City|FL
 n358722799|Jesus Saves Baptist Church|30.6627|-85.6541|baptist||Chipley|FL
-n358722803|Mount Calvary Baptist Church|30.1726|-85.6444|baptist||Panama City|FL
+n358722803|Mount Calvary Baptist Church|30.1726|-85.6444|baptist|1047 E 13th Ct|Panama City|FL|32401|(850) 785-7306|http://www.mtcalvarybaptistchurch.org/
 n358722808|Cook Memorial Baptist Church|30.1724|-85.6458|baptist||Panama City|FL
 n358722814|First Baptist Church|30.1710|-85.1569|baptist||Wewahitchka|FL
-n358722817|First Baptist Church of Panama City|30.1696|-85.6735|baptist||Panama City|FL
-n358722821|Greater Friendship Baptist Church|30.1891|-85.7097|baptist||Panama City|FL
+n358722817|First Baptist Church of Panama City|30.1696|-85.6735|baptist||Panama City|FL||(850) 392-0403|http://www.firstbaptistpc.com/
+n358722821|Greater Friendship Baptist Church|30.1891|-85.7097|baptist|2501 Michigan Ave|Panama City|FL|32405|(850) 769-4409|https://www.fbcpanamacity.com/
 n358722832|First Assembly of God Church|30.2002|-85.8402|pentecostal||Panama City Beach|FL
 n358722836|First Assembly of God of Lynn Haven|30.2391|-85.6541|pentecostal||Lynn Haven|FL
 n358722843|Calvary Cathedral Assembly of God Church|30.1516|-85.6305|pentecostal||Panama City|FL
 n358722845|Callaway Assembly of God Church|30.1453|-85.5888|pentecostal|5718 Cherry Street|Callaway|FL|32404|(850) 215-9150|https://callawayag.org/
 n358722853|Bayou George Assembly of God Church|30.2624|-85.5408|pentecostal||Panama City|FL
-n358722858|Apostolic Pentecostal Church|30.1669|-85.6374|pentecostal||Panama City|FL
+n358722858|Apostolic Pentecostal Church|30.1669|-85.6374|pentecostal||Panama City|FL||(850) 871-8155|http://fortscottapostolics.org
 n358722862|Greater Bethel African Methodist Episcopal Church|30.1780|-85.6652|methodist||Panama City|FL
-n358730689|Williams Memorial United Methodist Church|30.3025|-85.1297|methodist||Blountstown|FL
-n358730692|Abe Springs Pentacostal Holiness Church|30.3749|-85.1500|pentecostal||Blountstown|FL
+n358730689|Williams Memorial United Methodist Church|30.3025|-85.1297|methodist|7662 FL-71|Blountstown|FL|32424|(850) 428-0136
+n358730692|Abe Springs Pentacostal Holiness Church|30.3749|-85.1500|pentecostal|12579 SW County Road 275|Blountstown|FL|32424|(850) 674-1516|https://sites.google.com/view/abespringspentecostalholinessc
 n358730697|New Home Church|30.4383|-85.2227|||Blountstown|FL
-n358730702|Carr Church|30.4679|-85.1971|||Blountstown|FL
-n358730706|Magnolia Baptist Church|30.4731|-85.1280|baptist||Blountstown|FL
+n358730702|Carr Church|30.4679|-85.1971||20509 FL-73|Blountstown|FL|32430|(850) 674-1225
+n358730706|Magnolia Baptist Church|30.4731|-85.1280|baptist|16448 NW Magnolia Church Rd|Blountstown|FL|32421|(850) 272-0232|http://www.magnoliabaptist.net
 n358730730|Bethel Church|30.4661|-85.0722|||Blountstown|FL
-n358730736|Christian Home Church|30.4786|-85.0463|||Blountstown|FL
-n358730801|Dalkeith Church|30.0155|-85.1591|||Wewahitchka|FL
+n358730736|Christian Home Church|30.4786|-85.0463||19244 SR-69|Blountstown|FL|32424|(850) 674-5194
+n358730801|Dalkeith Church|30.0155|-85.1591|baptist|2223 Highway 381|Wewahitchka|FL|32465|(850) 814-8353|https://dalkeithbaptistchurch.com/
 n358732799|Humility Church|30.2771|-85.0419|||Blountstown|FL
 n358732802|Eureka Church (closed)|30.2334|-85.0255|||Wewahitchka|FL
 n358735348|Saint Andrew Assembly of God Church|30.1766|-85.7027|pentecostal||Panama City|FL
 n358737765|Faith Assembly of God|30.9505|-85.5715|pentecostal||Graceville|FL
-n358737769|Pleasant Grove Baptist Church|30.9760|-85.5378|baptist||Graceville|FL
+n358737769|Pleasant Grove Baptist Church|30.9760|-85.5378|baptist|1117 Highway 171|Graceville|FL|32440|(334) 798-2252
 n358737772|Selma Church|30.9640|-85.5637|||Graceville|FL
-n358737776|Damascus Baptist Church|30.9376|-85.5189|baptist||Graceville|FL
+n358737776|Damascus Baptist Church|30.9376|-85.5189|baptist|5083 SR-77|Graceville|FL|32440|(850) 263-6063
 n358941424|Spring Hill Church|30.9960|-85.7691|||Black|AL
-n4226772611|Northstar Church|30.1910|-85.7005||2355 Saint Andrews Boulevard|Panama City|FL|32405||https://www.northstaronline.cc
-n4687428821|Panama City First Church of the Nazarene|30.1793|-85.7083|nazarene|3610 West 17th Street|Panama City|FL|32401
+n4226772611|Northstar Church|30.1910|-85.7005||2355 Saint Andrews Boulevard|Panama City|FL|32405|(850) 215-4812|https://www.northstaronline.cc
+n4687428821|Panama City First Church of the Nazarene|30.1793|-85.7083|nazarene|3610 West 17th Street|Panama City|FL|32401|(850) 763-4852|http://www.pcnaz.church/
 n4726389219|Pentacostal Church|30.1073|-85.2008|||Wewahitchka|FL
-n4726389220|Assembly of God Church|30.1031|-85.1999|pentecostal||Wewahitchka|FL
-n4732323896|First Baptist Church|30.1100|-85.2000|baptist||Wewahitchka|FL
+n4726389220|Assembly of God Church|30.1031|-85.1999|pentecostal|138 E Orange Ave|Wewahitchka|FL|32465|(850) 639-2661|https://glad-tidings-assembly-of-god-church-fl.hub.biz/
+n4732323896|First Baptist Church|30.1100|-85.2000|baptist|436 FL-71|Wewahitchka|FL|32465|(850) 639-2789|http://www.wewafbc.com/
 n5610338690|Magnolia AME Church|30.8141|-85.2792|methodist||Marianna|FL
-n5983911258|First Presbyterian Church|30.1603|-85.6593|presbyterian||Panama City|FL
-n6370049480|Saint John the Baptist Episcopal Church|30.1747|-85.2044|episcopal|4060 North Hwy 71|Wewahitchka|FL|32465
-n7684553240|Restore Church|30.8047|-85.3764|pentecostal|3276 Main Street|Cottondale|FL|32431|(850) 325-0324||Su 10:45
+n5983911258|First Presbyterian Church|30.1603|-85.6593|presbyterian|100 E 7th St|Panama City|FL|32401|(850) 785-7423|http://firstprespc.org/
+n6370049480|Saint John the Baptist Episcopal Church|30.1747|-85.2044|episcopal|4060 North Hwy 71|Wewahitchka|FL|32465|(850) 639-2280|http://www.episcopalchurch.org/parish/st-john-baptist-episcopal-church-wewahitchka-fl
+n7684553240|Restore Church|30.8047|-85.3764|pentecostal|3276 Main Street|Cottondale|FL|32431|(850) 325-0324|http://www.restorechurch850.com/|Su 10:45
 n7684553241|First United Methodist Church|30.7992|-85.3770|methodist|3199 Main Street|Cottondale|FL|32431|(850) 352-4426|https://www.umc.org/en/find-a-church/church?id=28318|Su 11:00
 n8616130797|Mt. Olive A.M.E. Church|30.6117|-85.9421|methodist|6280 State Highway 81|Ponce De Leon|FL|32455
 n8888349317|Restoration in Christ Bilingual Ministries|30.1534|-85.5734||6825 SR-22|Callaway|FL
-n9548457835|Greater Saint Luke AME Church|30.9529|-85.1555|methodist||Malone|FL
+n9548457835|Greater Saint Luke AME Church|30.9529|-85.1555|methodist|5255 11th Ave|Malone|FL|32445|(850) 569-5188|https://www.stlukeame.com
 n9549117454|Pleasant Hill Primitive Baptist Church|30.9642|-85.5290|baptist||Graceville|FL
-n9573099464|Smith Chapel Assembly of God Church|30.9813|-85.7749|pentecostal||Black|FL
-n9708690758|Sweet Gum Head Church of Christ|30.9795|-85.9589|churchofchrist||Geneva|FL
-n9738558941|St. Mary Missionary Baptist Church|30.4356|-85.0379|baptist||Blountstown|FL
-n9740813118|Open Arms Assembly of God|30.3315|-85.2243|pentecostal||Blountstown|FL
-n9742007696|Clarksville Baptist Church|30.4334|-85.1873|baptist||Blountstown|FL
-n9856537931|Red Oak Community Mennonite Church|30.4699|-85.1454|mennonite||Blountstown|FL
-n9856877882|Victory Hill Penecostal Holiness Church|30.5054|-85.1243|pentecostal||Blountstown|FL
+n9573099464|Smith Chapel Assembly of God Church|30.9813|-85.7749|pentecostal|2549 Smith Chapel Rd|Black|FL|32425|(850) 956-4383|http://www.ag.org
+n9708690758|Sweet Gum Head Church of Christ|30.9795|-85.9589|churchofchrist|1101 Highway 185|Geneva|FL|32464|(334) 531-1556
+n9738558941|St. Mary Missionary Baptist Church|30.4356|-85.0379|baptist|16345 SE River St|Blountstown|FL|32424|(850) 674-8716|https://st-mary-s-missionary-baptist-church-fl-2.hub.biz/
+n9740813118|Open Arms Assembly of God|30.3315|-85.2243|pentecostal|9996 Smith Tower Rd|Blountstown|FL|32430|(850) 768-2223|http://openarmsassemblyofgod.com/
+n9742007696|Clarksville Baptist Church|30.4334|-85.1873|baptist|16207 Demont Rd|Blountstown|FL|32430|(850) 674-5233|https://clarksville-baptist-church-fl.hub.biz/
+n9856537931|Red Oak Community Mennonite Church|30.4699|-85.1454|mennonite|19247 NW County Road 275|Blountstown|FL|32421|(850) 345-0982
+n9856877882|Victory Hill Penecostal Holiness Church|30.5054|-85.1243|pentecostal|15947 NW Ashley Shiver Rd|Blountstown|FL|32421|(850) 674-6000|http://www.victoryhill.org
 n9857490660|Chipola Primitive Baptist Church|30.5682|-85.1275|baptist||Altha|FL
 n9857527409|Kynesville United Methodist Church|30.7303|-85.3590|methodist||Marianna|FL
 n9857576973|Bethlehem Baptist Church|30.7310|-85.3543|baptist||Marianna|FL
-n9858852096|New Beginnings Worship Center|30.6474|-85.0394|||Altha|FL
-n9859221535|Second Macedonia Missionary Baptist Church|30.9532|-85.1539|baptist||Malone|FL
+n9858852096|New Beginnings Worship Center|30.6474|-85.0394||1165 Highway 69|Altha|FL|32442|(850) 592-5791|https://newbeginningworshipcenter.org/
+n9859221535|Second Macedonia Missionary Baptist Church|30.9532|-85.1539|baptist|5346 15th St|Malone|FL|32445|(850) 569-2882|http://smbapt.org
 n9859393816|New Galilee Missionary Baptist Church|30.7220|-85.2309|baptist||Marianna|FL
-n9859448562|Saint Luke's Episcopal Church|30.7757|-85.2320|episcopal||Marianna|FL
-n9859478737|Springfield A.M.E. Church|30.8722|-85.3473|methodist||Campbellton|FL
-n9859597875|Lovedale Baptist Church|30.8791|-85.0438|baptist||Greenwood|FL
-n9859746306|New Hope Missionary Baptist Church|30.8548|-85.0764|baptist||Greenwood|FL
+n9859448562|Saint Luke's Episcopal Church|30.7757|-85.2320|episcopal|4362 Lafayette St|Marianna|FL|32446|(850) 482-2431|http://www.stlukesmarianna.org/
+n9859478737|Springfield A.M.E. Church|30.8722|-85.3473|methodist|4194 Union Rd|Campbellton|FL|32446|(850) 352-4252
+n9859597875|Lovedale Baptist Church|30.8791|-85.0438|baptist|6595 Lovedale Rd|Greenwood|FL|32423|(850) 592-5415|https://www.lovedalebaptistchurch.com/
+n9859746306|New Hope Missionary Baptist Church|30.8548|-85.0764|baptist|3996 Wintergreen Rd|Greenwood|FL|32443|(850) 592-8802
 n9859761963|Gethsemane Church of Christ Written in Heaven|30.8985|-85.0774|churchofchrist||Greenwood|FL
 n9859772283|Northside Baptist Church|30.8311|-85.0532|baptist||Greenwood|FL
 n9859810093|Dellwood Methodist Church|30.8243|-85.0511|methodist||Greenwood|FL
-n9859822394|Dellwood Baptist Church|30.8224|-85.0555|baptist||Marianna|FL
-n9860932353|Bethlehem A.M.E. Church|30.8081|-85.3386|methodist||Marianna|FL
-n9861052582|Greater Buckhorn Baptist Church|30.8702|-85.2044|baptist||Greenwood|FL
-n9861124466|First Baptist Church of Campbellton|30.9486|-85.3952|baptist||Campbellton|FL
+n9859822394|Dellwood Baptist Church|30.8224|-85.0555|baptist|6512 Blue Springs Rd|Marianna|FL|32443|(850) 592-6954|http://dellwoodbaptist.org/
+n9860932353|Bethlehem A.M.E. Church|30.8081|-85.3386|methodist|3100 Lovewood Rd|Marianna|FL|32431|(850) 352-2111|https://bethlehem-ame-church-fl.hub.biz/
+n9861052582|Greater Buckhorn Baptist Church|30.8702|-85.2044|baptist|4691 Highway 162|Greenwood|FL|32446|(850) 594-5761|https://www.chamberofcommerce.com/.../1840900-buckhorn-baptist-church
+n9861124466|First Baptist Church of Campbellton|30.9486|-85.3952|baptist|2405 Highway 2|Campbellton|FL|32426|(850) 263-3183
 n9861124612|True Church of God's Five Fold Ministries|30.9494|-85.3959|pentecostal||Campbellton|FL
-n9861197631|Pleasant Hill Baptist Church|30.7336|-85.0361|baptist||Sneads|FL
-n9861267723|Grand Ridge United Methodist Church|30.7105|-85.0192|methodist||Sneads|FL
+n9861197631|Pleasant Hill Baptist Church|30.7336|-85.0361|baptist|6704 Reddoch Rd|Sneads|FL|32442|(850) 592-2273
+n9861267723|Grand Ridge United Methodist Church|30.7105|-85.0192|methodist|6911 Iowa St|Sneads|FL|32442|(850) 592-6800|http://umc.org/
 n9861504658|Cypress Community Church|30.7155|-85.0793|nondenom||Marianna|FL
 n9861530614|Holly Grove Free Will Baptist Church|30.7611|-85.2300|baptist||Marianna|FL
 n9861702404|Ebenezer Baptist Church|30.7039|-85.3321|baptist||Marianna|FL
-n9861774637|First Presbyterian Church|30.7758|-85.2266|presbyterian||Marianna|FL
-n9862779391|Liberty Hill Church|30.9453|-85.1102|||Malone|FL
-n9863349490|Marvin Chapel Freewill Baptist Church|30.7136|-85.1889|baptist||Marianna|FL
-n9864068079|Mount Tabor M.B. Church|30.8338|-85.1366|||Greenwood|FL
+n9861774637|First Presbyterian Church|30.7758|-85.2266|presbyterian|2898 Jefferson St|Marianna|FL|32446|(850) 526-2430|https://www.firstpresmarianna.org/
+n9862779391|Liberty Hill Church|30.9453|-85.1102|baptist|5239 Liberty Hill Rd|Malone|FL|32423|(850) 569-5949|https://www.mapquest.com/.../liberty-hill-baptist-church-4119311
+n9863349490|Marvin Chapel Freewill Baptist Church|30.7136|-85.1889|baptist|2041 Hope School Dr|Marianna|FL|32448|(850) 482-5375|http://marvinchapelfwb.com
+n9864068079|Mount Tabor M.B. Church|30.8338|-85.1366|baptist|3695 Poplar Springs Rd|Greenwood|FL|32446|(850) 594-4161|https://www.themttmbc.org/visit_us
 n9866432498|Pope Chapel AME Church|30.7820|-85.1875|methodist||Marianna|FL
 n9866622057|St. John M.B. Church|30.8200|-85.2699|||Marianna|FL
-n9953197834|Live Oak Baptist Church|30.5791|-85.8659|baptist||DeFuniak Springs|FL
+n9953197834|Live Oak Baptist Church|30.5791|-85.8659|baptist|5211 Millers Ferry Rd|DeFuniak Springs|FL|32462|(850) 535-2352
 n9953274421|Miracle Valley Spirit of Holiness Church|30.5588|-85.6369|pentecostal||Crystal Lake|FL
 n9953685697|New Hope Methodist Church|30.5755|-85.8079|methodist||Crystal Lake|FL
-n9953696412|Orange Hill Baptist Church|30.6563|-85.5515|baptist|3485 Gainer Road|Bradford|FL
+n9953696412|Orange Hill Baptist Church|30.6563|-85.5515|baptist|3485 Gainer Road|Bradford|FL|32428|(850) 638-7103
 n9953708938|New Orange Baptist Church|30.7019|-85.4921|baptist||Chipley|FL
-n9953743454|Orange Hill Missionary Baptist Church|30.6958|-85.4993|baptist||Chipley|FL
-n9953757306|Oakie Ridge Baptist Church|30.6366|-85.4906|baptist|2971 Gilberts Mill Road|Chipley|FL
+n9953743454|Orange Hill Missionary Baptist Church|30.6958|-85.4993|baptist|816 Sunday Rd|Chipley|FL|32428|(850) 638-0640
+n9953757306|Oakie Ridge Baptist Church|30.6366|-85.4906|baptist|2971 Gilberts Mill Road|Chipley|FL|32428|(850) 638-4627|http://www.oakieridgebaptistchurch.com
 n9953779696|Poplar Head Independent Free Will Baptist Church|30.7184|-85.6444|baptist||Chipley|FL
-n9954062368|St. Joseph A.M.E. Church|30.6694|-85.5512|methodist||Chipley|FL
-n9955174772|Sunny Hills Community Church|30.5649|-85.5811|nondenom|3768 Country Club Boulevard|Chipley|FL
-n9955214404|White Double Pond Community Church|30.5961|-85.5529|nondenom||Chipley|FL
-n9955258232|Grace and Glory Worship Center|30.7653|-85.5069||912 Brickyard Road|Chipley|FL|32428
-n9955265041|Journey Church|30.6168|-85.7120|||Chipley|FL
-n9956464136|First Baptist Church|30.7219|-85.9364|baptist||DeFuniak Springs|FL
-n9957853885|Bethlehem Baptist Church|30.9093|-85.7331|baptist|1572 CR 177|Bonifay|FL|32425
-n9957938366|New Hope Baptist Church|30.9518|-85.8790|baptist||Geneva|FL
-n9957978316|Evergreen Missionary Baptist Church|30.8246|-85.8848|baptist||DeFuniak Springs|FL
-n9957985019|Calvary Baptist Church|30.7659|-85.6738|baptist||Bonifay|FL
-n9958118307|Izagora Congregational Methodist Church|30.9100|-85.8409|ucc||Black|FL
-n9958585508|Hickory Hill Baptist Church|30.8217|-85.9255|baptist||DeFuniak Springs|FL
+n9954062368|St. Joseph A.M.E. Church|30.6694|-85.5512|methodist|1401 Monroe Sheffield Rd|Chipley|FL|32428|(850) 638-9958
+n9955174772|Sunny Hills Community Church|30.5649|-85.5811|nondenom|3768 Country Club Boulevard|Chipley|FL||(850) 773-9966
+n9955214404|White Double Pond Community Church|30.5961|-85.5529|nondenom|3208 Clement Ct|Chipley|FL|32428
+n9955258232|Grace and Glory Worship Center|30.7653|-85.5069||912 Brickyard Road|Chipley|FL|32428||http://www.GraceandGloryChipley.com/
+n9955265041|Journey Church|30.6168|-85.7120|pentecostal|3119 Main St|Chipley|FL|32462|(850) 535-4635
+n9956464136|First Baptist Church|30.7219|-85.9364|baptist|2879 N Highway 81|DeFuniak Springs|FL|32455|(850) 836-4046|https://facebook.com/firstbaptistpdl
+n9957853885|Bethlehem Baptist Church|30.9093|-85.7331|baptist|1572 CR 177|Bonifay|FL|32425|(850) 956-3080
+n9957938366|New Hope Baptist Church|30.9518|-85.8790|baptist|1954 Highway 2|Geneva|FL|32464
+n9957978316|Evergreen Missionary Baptist Church|30.8246|-85.8848|baptist|2156 Highway 179A|DeFuniak Springs|FL|32464|(850) 548-5949|http://www.holmescountybaptist.com/
+n9957985019|Calvary Baptist Church|30.7659|-85.6738|baptist|595 Son-In-Law Rd|Bonifay|FL|32425|(850) 614-1301|http://calvarybonifay.com/
+n9958118307|Izagora Congregational Methodist Church|30.9100|-85.8409|ucc|1501 Co Rd 179|Black|FL|32425|(850) 956-2236
+n9958585508|Hickory Hill Baptist Church|30.8217|-85.9255|baptist|1656 Hickory Hill Rd|DeFuniak Springs|FL|32464|(850) 956-4116|http://www.hickoryhillbaptist.com/
 n9958731342|Live Oak Assembly of God|30.8300|-85.7432|pentecostal||Bonifay|FL
 n9959749506|New Bayview Church of God of Prophecy|30.9783|-85.7329|pentecostal||Black|FL
-n9959872048|Pine Hill Church|30.8833|-85.6829|||Bonifay|FL
-n9960039690|Reedy Assembly of God|30.9054|-85.9856|pentecostal||DeFuniak Springs|FL
+n9959872048|Pine Hill Church|30.8833|-85.6829||1765 Robbins Bridge Rd|Bonifay|FL|32425|(850) 658-1394
+n9960039690|Reedy Assembly of God|30.9054|-85.9856|pentecostal|1310 Reedy Rd|DeFuniak Springs|FL|32464|(850) 333-9352
 n9960274979|Sweet Gum Head Church of Christ Fellowship Hall|30.9792|-85.9593|churchofchrist||Geneva|FL
+o100007698995340|Cornerstone Baptist Church|30.1928|-85.7578|baptist|213 Carolyn Ave|Panama City Beach|FL|32407|(850) 814-7213|https://cornerstonepcb.org/
+o10013388509278|West Bay Baptist Church|30.2934|-85.8634|baptist|15302 Memorial Cir|Panama City Beach|FL|32413|(850) 726-0040|http://www.westbaybaptistchurch.com
+o102121365649593|Galilean Baptist Church|30.2481|-85.5542|baptist|6008 John Pitts Rd|Panama City|FL|32404|(850) 258-4219|http://GalileanBaptistPC.com/
+o102234361049278|Hard Labor Church|30.6739|-85.6097||2191 Owens Pond Rd|Chipley|FL|32428
+o10334619934001|First Baptist Church-Youngstown|30.3651|-85.4388|baptist|12005 US-231|Youngstown|FL|32466|(850) 785-6146|http://www.firstbaptistpc.com/youngstown
+o103591175994419|Sherlene Mcclary Ministries|30.2247|-85.6337||1307 S Inverness Rd|Lynn Haven|FL|32444|(850) 271-8193|http://www.thegdc.org
+o104481428955472|New Hoskie Baptist Church|30.8738|-85.1665|baptist|4252 Allen St|Greenwood|FL|32443|(850) 594-7243
+o104883559145422|Northstar Church - Panama City Beach|30.2010|-85.8234||11901 Panama City Beach Pkwy|Panama City Beach|FL|32407|(850) 215-4812|https://northstar.church
+o106082257387367|Word of Truth-United Pentecostal Church|30.4540|-85.0476|pentecostal|17544 NE Church St|Blountstown|FL|32424|(850) 674-4605|http://wordoftruthupc.com
+o106485686021808|Church of Jesus Christ|30.7867|-85.8045||4468 Lake Cir Dr|Caryville|FL|32427|(850) 548-5544
+o107958001834144|First United Methodist Church|30.7790|-85.5408|methodist|1285 Jackson Ave|Chipley|FL|32428|(850) 638-0010|http://unitedmethodistchurchofchipley.com/
+o109316760563971|Maranatha Seventh-day Adventist Church|30.1742|-85.6427|adventist|1217 E 14th Ct|Panama City|FL|32401|(850) 785-3720|http://maranatha39.adventistchurchconnect.org/
+o109543813146016|Red Bay Baptist Church|30.5904|-85.9578|baptist|9738 Rock Hill Rd|Ponce de Leon|FL|32455|(850) 836-5189
+o110903144082354|Christian Haven Church|30.6402|-85.5734||2612 Finch Cir|Chipley|FL|32428|(850) 638-4310
+o111832454684026|First United Pentecostal Church|30.1073|-85.2007|pentecostal|619 FL-71|Wewahitchka|FL|32465|(850) 639-5623|http://www.upci.org
+o112531487974445|East Side Baptist Church|30.1518|-85.6230|baptist|236 Kraft Ave|Panama City|FL|32401|(850) 785-3589|http://www.panamacitybaptistchurch.com/
+o113457986547248|Greater United Church of Christ Written in Heaven|30.7163|-85.2329|ucc|2079 Unity Rd|Marianna|FL|32448|(850) 394-4368|https://www.tallahasseediocesecocwih.com/
+o113847701833604|24/7 Family Church|30.3943|-85.6868||13410 Highway 77|Panama City|FL|32409|(850) 532-6008|http://247church.life/
+o113875022004623|Spirit Filled Church of God in Christ|30.7420|-85.8033|pentecostal|2128 Pate Pond Rd|Caryville|FL|32427|(850) 276-1721
+o114050062591592|Snowhill AME Church|30.9790|-85.1605|methodist|5695 Snow Hill Rd|Malone|FL|32445|(850) 693-9081|https://snowhillamechurch.wixsite.com/website
+o114072765252630|St. Luke Missionary Baptist Church|30.1756|-85.6899|baptist|1500 Fountain Ave|Panama City|FL|32405|(858) 769-4195|http://slmbc.com/
+o115096327172962|New Mt Olive Baptist Church|30.7746|-85.2390|baptist|2870 Barnes St|Marianna|FL|32448|(850) 482-7595|http://mountolive.org
+o115105850431115|Lighthouse Community Church|30.7037|-85.2306|nondenom|1904 FL-73|Marianna|FL|32448|(850) 526-5585|http://lighthousecommunity.com
+o115610340242540|Sanctuary Marianna Pentecostal|30.7772|-85.2570|pentecostal|4070 Old Cottondale Rd|Marianna|FL|32448|(850) 482-8720|https://www.sanctuarypom.com
+o116859041987340|Bethesda Baptist Church|30.2345|-85.6555|baptist|1601 Tennessee Ave|Lynn Haven|FL|32444|(850) 271-5010|https://giv.li/af0w5s
+o118197987574622|Marianna Seventh-day Adventist Church|30.7510|-85.1895|adventist|4878 US-90|Marianna|FL|32446|(850) 526-2487|https://mariannafl.adventistchurch.org/
+o118284739207937|Spirit of Life Church|30.5831|-85.5926||4283 Highway 77|Chipley|FL|32428|(850) 486-8574|https://www.spiritoflifechurchchipley.com/
+o118771734885654|New Bethel Baptist Church|30.1602|-85.6347|baptist|1942 E 7th St|Panama City|FL|32401|(850) 763-8341|http://www.newbethel1908.org/
+o119123198210218|Calvary Hill Pentecostal Church|30.6271|-85.7064|pentecostal|3652 Roche Ave|Vernon|FL|32462|(850) 535-5050|https://calvary-hill-pentecostal-church.hub.biz
+o121799093741783|First Baptist Church|30.2431|-85.6482|baptist|1005 Ohio Ave|Lynn Haven|FL|32444|(850) 265-3688|http://www.fbclynnhaven.org/
+o1218601890483|LifeWay Church|30.1734|-85.6998||2801 W 14th St|Panama City|FL|32401||http://www.lifewaychurchpc.com/
+o123319648503322|House of Prayer 2|30.1116|-85.2162||148 North St|Wewahitchka|FL|32465|(850) 639-2433|http://www.houseofprayer2.com
+o125833334862458|St Theresa Catholic Church|30.5446|-85.6135|catholic|2056 Sunny Hills Blvd|Chipley|FL|32428|(850) 773-3406|http://www.parishesonline.com/scripts/HostedSites/Org.asp
+o126680244403860|New Bethel Ame|30.6139|-85.7130|methodist|3312 Pompey Ave|Vernon|FL|32462|(850) 535-0029
+o127784964535912|First Presbyterian Church|30.7823|-85.5403|presbyterian|658 5th St|Chipley|FL|32428|(850) 638-1629|http://www.chipleypresbyterian.org/
+o128142497298987|Phillip Meeks Ministries|30.8747|-85.9036||1836 Highway 179A|Westville|FL|32464|(850) 956-2201
+o129588659911485|Iglesia Cristiana Jesus Es Rey|30.1749|-85.6889||1815 W 15th St Unit 12|Panama City|FL|32401|(448) 205-0807||||es
+o129922768793069|Our Lady of the Rosary|30.2448|-85.5644|catholic|5622 Julie Dr|Panama City|FL|32404|(850) 740-1003|http://www.parishesonline.com
+o132795587061255|Unison Church|30.1602|-85.6561||4498 Tanterville Dr|Panama City|FL|32405|(850) 998-3321|https://6974fb0ac71ea.site123.me/
+o134205422106566|New Beginning Outreach Ministries|30.8968|-85.4094||2254 Magnolia Dr|Jacob City|FL|32431|(850) 263-6700
+o135329579539901|Grace Assembly At Chipley|30.7928|-85.5384||567 Main St|Chipley|FL|32428|(850) 638-1791|http://www.gracechipley.org/
+o135830950262198|Courts of Praise Church International|30.7007|-85.5693||1720 Clayton Rd|Chipley|FL|32428|(850) 638-2000|http://www.courtsofpraise.org/
+o135884010695247|Become Church|30.4338|-85.0380||16218 SE River St|Blountstown|FL|32424|(850) 867-0994|http://Www.freshstartbt.org/
+o136302884002867|Abundant Life Community Church|30.1792|-85.6657|nondenom|1556 Chandlee Ave|Panama City|FL|32405|(850) 785-7241
+o136374016032332|Eastgate Christian Fellowship|30.1869|-85.7631||7145 US-98|Panama City Beach|FL|32407|(850) 235-1528|http://www.eastgatefellowship.net
+o136943996578543|Blountstown Community Church|30.4263|-85.0591|nondenom|16345 SE CR-69|Blountstown|FL|32424|(850) 674-7023|https://blountstown-community-church.hub.biz/
+o137249303585340|Thy Kingdom Come Global Ministries * Revelation 22:17|30.1676|-85.6611||1042 Grace Ave|Panama City|FL|32401|(850) 258-7750|http://www.tkcglobalministries.com
+o137648526623507|Blountstown United Methodist Church|30.4437|-85.0478|methodist|20500 Central Ave W|Blountstown|FL|32424|(850) 674-8254|https://blountstownumc.org
+o13781602895627|New Life Fellowship|30.7797|-85.5395||695 5th St|Chipley|FL|32428|(850) 638-1134|https://newlifechipley.org/
+o138340411690410|East Side Assembly of God Church|30.7745|-85.2006|pentecostal|4723 Hatton St|Marianna|FL|32446|(850) 526-2422|http://www.eastsideaog.org/
+o138358853449715|The New Midway Baptist Church|30.1727|-85.5989|baptist|5008 E 14th St|Panama City|FL|32404|(850) 785-4851
+o139712627696519|New Easter Missionary Baptist Church|30.9655|-85.5160|baptist|977 Hope Ave|Graceville|FL|32440|(850) 263-4184|http://www.churchfinder.com/churches/fl/graceville
+o140119693400872|Christ Our Savior Lutheran Church|30.2014|-85.8368|lutheran|300 Clara Ave|Panama City Beach|FL|32407|(850) 233-6249|http://www.christoursaviorpcb.com/
+o140459622889236|Holmes Valley Community Church|30.5767|-85.7452|nondenom|3685 Reno Dr|Vernon|FL|32462|(850) 849-5527|https://youtube.com/@TheValleyChurch3685
+o140684772803173|St Francis Catholic Church|30.4389|-85.0493|catholic|16498 SW Gaskin St|Blountstown|FL|32424|(850) 674-4482|http://www.parishesonline.com/find/st-francis-of-assisi-catholic-church-32424
+o140859994896898|Rivertown Community Church|30.7756|-85.2180|nondenom|4534 Lafayette St|Marianna|FL|32446|(850) 394-9070|http://www.rivertown.cc/
+o141888041407466|West Bay Community Church|30.3155|-85.8091|nondenom|W Highway 388|Panama City Beach|FL|32413
+o143083768982000|Ebro Baptist Church|30.4432|-85.8839|baptist|5360 Casey Rd|Ebro|FL|32437|(850) 535-0555|http://ebrobaptistchurch.com/
+o143169860764807|St Michael and All Angels Anglican Catholic Church|30.2208|-85.6702|episcopal|711 Venetian Way|Panama City|FL|32405|(850) 271-0404
+o143528420283352|R. G. Lee Chapel|30.9625|-85.5053||5400 College Dr|Graceville|FL|32440
+o143559156215648|Victory FULL Gospel Tabernacle|30.2740|-85.6449|pentecostal|1700 Buchanan St|Panama City|FL|32409
+o143838155343326|Mount Olive AME Church Parsonage|30.1778|-85.6891|methodist|1616 Flower Ave|Panama City|FL|32405|(850) 763-0228|http://mtoliveamechurch6.placeweb.site/
+o144643461748046|Faith Covenant Fellowship Church (Pentecostal)|30.7488|-85.5901|pentecostal|1262 FL-277|Chipley|FL|32428|(858) 658-4157
+o145865862267501|Miracle Restoration Church of God in Christ|30.7832|-85.2418|pentecostal|2993 Smith St|Marianna|FL|32446
+o146013130174977|Bruce Assembly of God|30.4734|-85.9621|pentecostal|133 Church Rd|Ponce de Leon|FL|32455|(850) 585-5939|https://www.bruceagchurch.com/
+o146449913691379|New Home Baptist Church|30.7662|-85.6767|baptist||Bonifay|FL
+o147835129939611|The Wreck|30.2216|-85.6630||4102 W Highway 390|Lynn Haven|FL|32444|(850) 265-2166|https://linktr.ee/Ecf_wreck
+o148080986127673|Living Spirit Community Church|30.3688|-85.4530|nondenom|10734 E Highway 388|Youngstown|FL|32466|(850) 624-1634
+o148716025626815|Friendship Assembly of God Church|30.8041|-85.4142|pentecostal|3258 Sapp Rd|Cottondale|FL|32431|(850) 326-1707|http://friendshipcottondale.org/
+o149581026594350|Truth Fellowship Community Church|30.1876|-85.8161|nondenom|11205 Hutchison Blvd Unit D|Panama City Beach|FL|32407|(850) 238-3304
+o149802786178542|Rivertown Community Church|30.7332|-85.5421|nondenom|1317 State Park Rd|Chipley|FL|32428|(850) 260-0707|http://rivertown.cc
+o149844392656014|Deerpoint Lake Assembly of God|30.3077|-85.6102|pentecostal|3317 New Church Rd|Panama City|FL|32409|(850) 265-8356|http://deerpointlakeag.com
+o150385995622668|Wewahitchea First Presbyterian|30.0586|-85.1834|presbyterian|180 Kyes Ln|Wewahitchka|FL|32465|(850) 639-2803
+o152654901669664|Alford Assembly of God|30.6914|-85.3902|pentecostal|1743 Carolina St|Alford|FL|32420|(850) 579-5103|http://ag.org
+o153102217163031|Church Of Christ Glenwood|30.1713|-85.6493|churchofchrist|708 E 13th St|Panama City|FL|32401|(850) 819-7062
+o153636282416908|Route Vernon Church of Christ|30.5407|-85.8362|churchofchrist|4068 Jackson Comm Rd|Vernon|FL|32462|(850) 535-4562|http://www.church-of-christ.org
+o154409075706064|Berean Baptist Church|30.7558|-85.5527|baptist|1438 Nearing Hills Dr|Chipley|FL|32428|(850) 638-8397|http://bereanbaptistchipleyfl.com/
+o155046113285994|MMM Panama City|30.1764|-85.6108||3323 E 15th St|Panama City|FL|32405|(813) 704-8029|https://www.youtube.com/watch
+o155855467310127|Immanuel Baptist Church|30.1519|-85.6308|baptist|216 College Ave|Panama City|FL|32401|(850) 785-3459|http://www.ImmanuelChurchPC.com/
+o156533034457251|Greater New Birth Ministries|30.1782|-85.6831||2900 Minnesota Avenue|Panama City|FL|32405|(850) 257-1279|https://linktr.ee/greaternbm
+o157059707580386|Testimony Of Praise Tabernacle|30.3708|-85.5287||7202 Brett Rd|Youngstown|FL|32466|(850) 867-6748
+o157414930406715|St James Ame Church|30.1605|-85.6361|methodist|1807 E 7th St|Panama City|FL|32401|(850) 784-0808|http://www.stjamesamechurch.com
+o157605852911837|Grace Methodist Church|30.7833|-85.2458|methodist|4203 Kelson Ave|Marianna|FL|32446|(850) 482-4753|http://www.umc.org
+o158583147441592|Mt Zion Baptist Church|30.7900|-85.6759|baptist|406 M.L.K. Jr Ave|Bonifay|FL|32425|(850) 547-5542|https://www.yellowpages.com/bonifay-fl/mt-zion-baptist-church
+o161665016781207|Mount Ararat Missionary Baptist Church|30.7862|-85.5361|baptist|1233 Old Bonifay Rd|Chipley|FL|32428|(850) 638-8923
+o162819044860546|First Baptist Chipley|30.7724|-85.5406|baptist|1300 South Blvd|Chipley|FL|32428|(850) 638-1830|http://www.firstbaptistchipley.com
+o163124101868329|Friendship CME|30.9607|-85.3534||5411 Avery Rd|Campbellton|FL|32426|(850) 263-1111
+o163172970858249|Crossroads Baptist Church|30.8033|-85.3763|baptist|3267 Main St|Cottondale|FL|32431|(334) 379-8099|http://www.crossroadsbaptistcottondalefl.org
+o163897773413260|End Time Revival Crusade|30.4406|-85.0498||16659 SW Mimosa St|Blountstown|FL|32424|(850) 674-4341
+o165771789999203|Palo Alto Church of Christ|30.2085|-85.6151|churchofchrist|3119 Highway 231|Panama City|FL|32405|(850) 763-1481|https://www.youtube.com/channel/UCR7dupRS-mOY_w4Vi5qMq7g
+o166583654911151|First Baptist Church of Sunny Hills|30.5389|-85.5997|baptist|1886 Sunny Hills Blvd|Chipley|FL|32428|(850) 773-3142
+o167273465534128|Wings of Love Ministries|30.4366|-85.4196||488 W HWY 20|Fountain|FL|32438|(850) 640-7851|http://wingsofloveministries.com/
+o167996168872881|Pentecostal Worship Center|30.2687|-85.5275|pentecostal|6804 Bayou George Dr|Panama City|FL|32404|(850) 784-0750|http://www.pwcim.org
+o168932132304163|First Presbyterian Church|30.4505|-85.0511|presbyterian|20325 NW|Blountstown|FL|32424|(850) 674-1800|http://www.pcusa.org
+o169020545215335|His Way Love & Worship Center|30.1570|-85.6360||541 Elm Ave|Panama City|FL|32401
+o170638481954127|Iglesia De Dios Pentecostal, Templo Puerta La Hermosa|30.1756|-85.6650|pentecostal|1501 Mulberry Ave Ste 3|Panama City|FL|32405|(850) 541-6097||||es
+o170970776004397|West Florida Ministry Network|30.7018|-85.1840|pentecostal|1878 Highway 71|Marianna|FL|32448|(850) 482-2986|http://westflorida.ag/
+o171112591353586|Destiny Worship Center|30.2090|-85.8439||13300 Panama City Beach Pkwy|Panama City Beach|FL|32407|(850) 502-2013|https://www.destinyworshipcenter.com/panama-city-beach-campus
+o171374925303383|Kinard Community Holiness Church|30.2854|-85.2393|pentecostal|9908 Co Rd 392|Wewahitchka|FL|32449
+o171942914779950|Blountstown First Assembly of God|30.4444|-85.0609|pentecostal|16872 NW 13th St|Blountstown|FL|32424|(850) 674-4331
+o172667210136147|First United Methodist Church|30.1557|-85.6481|methodist|822 E Hwy 98|Panama City|FL|32401|(850) 763-6537|http://www.fumc-pc.org/
+o173579956709784|St. Matthew Missionary Baptist Church|30.7953|-85.3683|baptist|3144 Willow St|Cottondale|FL|32431|(850) 352-1007|http://www.stmatthewsbc.org
+o173782683488550|New Hope Missionary Baptist Church|30.1283|-85.2195|baptist|133 Freeman Rouse Rd|Wewahitchka|FL|32465|(850) 639-4489
+o174526068823076|Potter's Temple First Born Church of Living God|30.1615|-85.6375||714 Redwood Ave|Panama City|FL|32401|(850) 763-0396|https://www.chamberofcommerce.com/panama-city-fl/1289256-potters
+o175198053337329|Calvary Panama City|30.2168|-85.6693||3701 W Hwy 390|Panama City|FL|32405|(850) 295-3764|http://www.calvarypanamacity.com/
+o175663964423144|Woodlawn Church|30.2036|-85.8190||219 N Alf Coleman Rd|Panama City Beach|FL|32407|(850) 234-3196|http://www.woodlawnpcb.org
+o177452217454848|Four Winds Church|30.1866|-85.7757||1913 Cauley Ave|Panama City Beach|FL|32407||https://www.kindridgiving.com/App/Giving/kindrid-wv3i34a
+o177513480146819|Ingathering Worship Center|30.7835|-85.2766||2990 Heritage Rd|Marianna|FL|32448|(850) 693-5773
+o177792861069092|Old Country Church|30.1519|-85.5994||262 N Hwy 22 A|Callaway|FL|32404|(850) 215-6555
+o177909290536034|Pine Log Community Church|30.4127|-85.9267|nondenom|11732 Church Rd|Ebro|FL|32437|(850) 851-8532|http://www.pinelogcommunitychurch.com/
+o181188203721146|Sunrise Worship Center|30.7807|-85.2589||2957 Hall St|Marianna|FL|32448|(850) 394-4967|https://sunrise-worship-center-inc.hub.biz/
+o18234193694855|North Bay Community Church|30.1793|-85.6888|nondenom|1706 Flower Ave|Panama City|FL|32405|(850) 522-8200|http://www.churchofgod.org
+o183359134782305|St Paul Anglican Church Lynn Haven, FL|30.2441|-85.6539|episcopal|508 W 10th St|Lynn Haven|FL|32444|(850) 333-2743
+o185040993458651|Eastside Baptist Church|30.7592|-85.1992|baptist|4785 US-90|Marianna|FL|32446|(850) 526-2004|http://www.eastsidebaptistchurch.com
+o185151055680327|Hillcrest Baptist Church|30.5331|-85.2665|baptist|6974 NW CR-274|Altha|FL|32421|(850) 209-2253|http://hillcrestbaptist.cc
+o185391384207436|Rivertown Community Church|30.4666|-85.0720|nondenom|19359 SR-71|Blountstown|FL|32424|(850) 633-4633|http://www.rivertown.cc
+o18610705497479|Panama City Church of Christ|30.2094|-85.6688|churchofchrist|3339 Florida Ave|Panama City|FL|32405|(850) 769-5008|http://Www.panamacitychurchofchrist.com/
+o186160689715446|Holy Nativity Episcopal Church|30.1505|-85.6468|episcopal|222 N Bonita Ave|Panama City|FL|32401|(850) 747-4000|http://www.holy-nativity.org/
+o186343942855834|First Free Will Baptist Church|30.1789|-85.6640|baptist|305 Airport Rd|Panama City|FL|32405|(850) 785-0302|https://www.churchangel.com/directory/listing/first-free-will-baptist-church-124/
+o186453670359233|Lighthouse Evangelism Church|30.4780|-85.4199||18190 Railroad Ave|Fountain|FL|32438|(850) 625-6400
+o186491847797908|Henshaw Chapel AME Church|30.7954|-85.3702|methodist|2730 Glastel St|Cottondale|FL|32431|(850) 352-2900|https://henshaw-chapel-ame-church.hub.biz/
+o186747273247918|Rock Solid Church|30.2963|-85.5432||8106 Hwy 2301|Panama City|FL|32404|(850) 532-6004|http://www.rocksolidpc.com/
+o186993372818557|St Matthew's Episcopal Church|30.7766|-85.5515|episcopal|736 West Blvd|Chipley|FL|32428|(850) 638-7837
+o188179258990238|West Bonifay Baptist Church|30.7974|-85.6865|baptist|609 W Indiana Ave|Bonifay|FL|32425|(850) 547-3230
+o188751733071974|Triumph Church Of God|30.1166|-85.2098|pentecostal|1378 W River Rd|Wewahitchka|FL|32465|(850) 639-4292
+o188772308292095|Victory Temple The Whole World of Truth|30.1704|-85.6461||831 E 12th Ct|Panama City|FL|32401|(850) 319-7216
+o189885757079768|North Bay SDA Church|30.2862|-85.6149|adventist|7512 Kingswood Rd|Panama City|FL|32409|(850) 271-0387|https://northbayfl.adventistchurch.org/
+o190031701401752|A Calvary Chapel Church Panama City Beach|30.2018|-85.8086|nondenom|601 Richard Jackson Blvd|Panama City Beach|FL|32407|(850) 290-2144|http://calvarypcb.com/
+o190989769922695|Grace Episcopal Church|30.1899|-85.7912|episcopal|9101 Panama City Beach Pkwy|Panama City Beach|FL|32407|(850) 235-4136|http://www.gracespirit.org
+o191322554661414|New Covenant Worship Center|30.1743|-85.6423||1227 E 14th Ct|Panama City|FL|32401|(850) 387-8850
+o192522569442480|St. Andrew Baptist Church|30.1758|-85.7022|baptist|3010 W 15th St|Panama City|FL|32401|(850) 785-8596|https://www.sabc.org
+o193004950310315|Outreach Baptist Church|30.2260|-85.8900|baptist|220 S Arnold Rd|Panama City Beach|FL|32413|(850) 249-7939|http://outreachbaptistchurch.net/
+o193647603976653|Bethel Missionary Baptist Church|30.7189|-85.0743|baptist|2137 McLeod St|Grand Ridge|FL|32442|(850) 592-4108
+o193977990857263|Bayou George Christian Church|30.2913|-85.5395||7814 Hwy 2301|Panama City|FL|32404|(850) 763-6167|http://www.mybgcc.com/
+o194677484800750|MTD Community Outreach Church|30.1553|-85.6630||2501 Velma Ave|Panama City|FL|32405
+o194869292222223|Lighthouse Church|30.1863|-85.7877||1616 Allison Ave|Panama City Beach|FL|32407||http://www.lighthousepcb.com
+o195062965290462|First United Methodist Church|30.7932|-85.6782|methodist|202 N Oklahoma St|Bonifay|FL|32425|(850) 547-3785|http://www.bonifayfirst.org/
+o195391170799126|First Assembly of God|30.2399|-85.9123|pentecostal|17829 Panama City Beach Pkwy|Panama City Beach|FL|32413|(850) 234-6726|http://agpcb.org/
+o195462103380853|Vernon Evangelistic Church|30.6171|-85.7124||HIGHWAY 79|Vernon|FL|32462|(850) 535-0138
+o195668187665134|Connections Worship Center|30.7804|-85.5384|||Chipley|FL||(850) 849-0050
+o196075347029068|Life Out Loud Church|30.8299|-85.7431||2118 Live Oak Rd|Bonifay|FL|32425|(850) 547-0194|https://www.paypal.me/LOLChurch
+o196114883532850|Congregation of YHWH|30.1688|-85.6923||1107 Frankford Ave|Panama City|FL|32401|(850) 347-5740|http://www.congregationyhwhpc.com/
+o196602415222422|Browntown Community Church|30.9830|-85.4651|nondenom|5781 Browntown Rd|Graceville|FL|32440|(850) 263-1737
+o196606378788804|Blountstown First Pentecostal|30.4452|-85.0474|pentecostal|17000 NW Angle St|Blountstown|FL|32424|(850) 674-8864|http://www.youtube.com/@BFPHC
+o196624357724338|FirstStudents PC|30.1591|-85.6622|baptist|600 Jenks Ave|Panama City|FL|32401|(850) 785-6146|https://mailchi.mp/548ab969534a/dnwo-wknd-info-19875891
+o196944586338001|Spirit and the Bride Harvest Ministries|30.8372|-85.6816||2059 Highway 177|Bonifay|FL|32425
+o198487800837954|Alford Baptist Church|30.6944|-85.3895|baptist|1764 Carolina St|Alford|FL|32420|(850) 579-2192
+o199729231961996|Wewahitchka Church of God|30.1043|-85.2026|pentecostal|109 Bay Ave|Wewahitchka|FL|32465|(850) 639-2221
+o200992892048964|Wings of Love Ministry|30.2007|-85.6297||2429 E Orlando Rd|Panama City|FL|32405|(850) 747-1977
+o201760876827882|Trinity Baptist Church|30.7855|-85.2503|baptist|3023 Bumpnose Rd|Marianna|FL|32446|(850) 482-3705|http://www.trinitymarianna.com/
+o201844212290915|Grace Covenant Church|30.2265|-85.5942||4113 Barber St|Panama City|FL|32404||http://www.gccgo.org/
+o202795617783116|Carlisle Baptist Church|30.1313|-85.5738|baptist|835 S Berthe Ave|Panama City|FL|32404|(850) 871-2811|http://carlislebaptist.com/
+o203713519752543|Love Center Missionary Baptist Church|30.1672|-85.6205|baptist|3100 E 11th St|Panama City|FL|32401|(850) 522-0363|https://love-center-missionary-baptist-church.hub.biz/
+o205389841007066|Grace Fellowship Christian Church|30.8046|-85.8111||2249 Highway 179|Bonifay|FL|32425|(863) 634-9517|http://www.mygfcc.org/
+o206547036809370|First Baptist Grace Building|30.1586|-85.6614|baptist|570 Grace Ave|Panama City|FL|32401|(850) 913-0687
+o207724794614682|Callaway Community Church|30.1506|-85.5980|nondenom|5110 Beaver St|Callaway|FL|32404|(850) 867-7828
+o208023424636974|Shekinah Glory Power House|30.1775|-85.6885||1603 Fortune Ave|Panama City|FL|32405|(850) 785-5531|http://www.shekinahglory.com
+o209822337412869|Greenwood United Methodist|30.8715|-85.1620|methodist|4220 Bryan St|Greenwood|FL|32443|(850) 573-3104
+o210228660368677|Cedar Springs Assembly of God|30.8496|-85.9440|pentecostal|1989 Co Rd 181|Westville|FL|32464|(850) 956-4417|http://www.ag.org
+o210740004670367|God's Vineyard Worship Center|30.8189|-85.6725|nondenom|1873 Highway 79|Bonifay|FL|32425|(850) 535-2471
+o211019651188778|Greater Praise and Deliverance|30.1518|-85.6113|pentecostal|227 Claire Ave|Springfield|FL|32401|(850) 481-0398
+o21191839154106|Grand Ridge Church of God|30.7250|-85.0191|pentecostal|6908 Burke St|Grand Ridge|FL|32442|(850) 592-5301|http://www.churchofgod.cc
+o2123501576871|Blountstown Church of God|30.4453|-85.0681|pentecostal|19304 NW North Ave|Blountstown|FL|32424|(850) 674-3599|http://www.blountstowncog.com/contact.html
+o212746784276798|Poplar Springs Missionary Baptist Church|30.7582|-85.1363|baptist|2662 Poplar Springs Rd|Marianna|FL|32446|(850) 526-3176
+o212774469931608|First Baptist Church Sunnyside|30.2588|-85.9507|baptist|21321 Panama City Beach Pkwy|Panama City Beach|FL|32413|(850) 775-1223
+o213020774379307|Mt Olive Missionary Baptist|30.1725|-85.6486|baptist|719 E 13th Ct|Panama City|FL|32401|(850) 763-2423|https://mt-olive-missionary-baptist-church-fl.hub.biz/
+o213412979137111|Greater Faith First Born Church|30.1640|-85.6351||1904 E 9th St|Panama City|FL|32401|(850) 257-5000
+o213562880298593|St. Temple Apostolic Church|30.1748|-85.6902|pentecostal|1423 Fountain Ave|Panama City|FL|32401|(850) 769-8133|http://www.yellowpages.com/panama-city-fl/apostolic-church
+o21452382207172|Beach Vineyard Church|30.2019|-85.8234|nondenom|11901 Panama City Beach Pkwy|Panama City Beach|FL|32407|(850) 235-3299|http://www.beachvineyard.org
+o215443872899361|Abide United Methodist Church|30.1831|-85.7174|methodist|4400 W 19th St|Panama City|FL|32405||http://abideumc.org/
+o215784424603462|True Holiness COCWH|30.4307|-85.0357|pentecostal|15965 SE River St|Blountstown|FL|32424|(850) 674-8414
+o21791626497736|Whole Armor Of God Worship Center|30.1487|-85.6141||3529 Saint John St|Panama City|FL|32401|(850) 763-9007
+o218175349745002|The Crossing Worship Center|30.2858|-85.6044||7325 Resota Beach Rd|Panama City|FL|32409
+o218487532375759|Springfield Baptist Church|30.1534|-85.6124|baptist|3615 E 3rd St|Springfield|FL|32401|(850) 785-6591
+o218799733662121|House of Healing Church|30.7765|-85.5823||1816 US-90|Chipley|FL|32428|(850) 676-4387|http://houseofhealingupc.org/
+o219254198672244|Elevation Life Church|30.1734|-85.7021||1321 Beck Ave|Panama City|FL|32401|(850) 814-9795|http://www.elevationlifechurch.com/
+o219372973605550|The Praise and Empowerment Center|30.1584|-85.6344||540 Elm Ave|Panama City|FL|32401|(850) 319-9422
+o21953300394738|First Baptist Church Callaway|30.1526|-85.5706|baptist|6930 FL-22|Callaway|FL|32404|(850) 871-2772|http://fbccallaway.com/
+o219583659469983|Saint Andrews Presbyterian Church|30.1735|-85.7023|presbyterian|3007 W 14th St|Panama City|FL|32401|(850) 785-8358
+o219754497071496|First Baptist Church|30.9571|-85.5150|baptist|987 8th Ave|Graceville|FL|32440|(850) 263-3323
+o219776184678261|Bonnett Pond Community Church|30.5114|-85.6530|nondenom|2680 Bonnett Pond Rd|Chipley|FL|32428|(850) 638-8780
+o220237301999554|Cove Baptist Church|30.1468|-85.6497|baptist|100 N Macarthur Ave|Panama City|FL|32401|(850) 785-1524|http://covebaptistpc.org/
+o220572183022920|Spring Valley Holiness Church|30.4367|-85.8941|pentecostal|5607 Strickland Rd|Ebro|FL|32437
+o221641629884630|Ministries of God International Worship|30.7794|-85.2851||2949 New Hope Rd|Marianna|FL|32448|(850) 482-8977
+o223722042384746|True Holiness Church|30.4765|-85.8649|pentecostal|5099 Little Rock Cir|Ebro|FL|32437|(850) 535-0511|https://true-holiness-church-fl.hub.biz/
+o224289338268753|Presbytery of Florida|30.5889|-85.6689||3368 Harmony Rd|Chipley|FL|32428|(850) 535-2335|http://www.presbyteryofflorida.net/
+o224476306050799|Wausau Assembly Of God|30.7691|-85.2388|pentecostal|3537 Washington St|Marianna|FL|32463|(850) 638-0883|http://www.wausauag.org/
+o225180237425387|Mt. Ida Congregational Methodist Church|30.9478|-85.8652|ucc|1305 Mt Ida Rd|Westville|FL|32464|(334) 685-1499|http://www.mtidacmc.net/
+o2264780432764|First Baptist Church of Altha|30.5704|-85.1284|baptist|15660 NW Chipola St|Altha|FL|32421|(850) 762-3348|http://www.althafirstbaptist.com/
+o22725707016968|New Harvest Fellowship Church|30.1355|-85.2077||1800 FL-71|Wewahitchka|FL|32465|(850) 639-3716
+o227369212108444|St Joseph the Worker Catholic Church|30.7532|-85.5529|catholic|1664 Main St|Chipley|FL|32428|(850) 638-7654|http://stjosephtheworker.ptdiocese.org/
+o227398997983810|East Side Christian Church|30.1524|-85.5869||5906 FL-22|Panama City|FL|32404|(850) 871-5053
+o227807830989405|Antioch Temple COGIC|30.1499|-85.6144|pentecostal|3501 E 2nd St|Panama City|FL|32401|(850) 814-3761|https://church-of-god-in-christ-antioch-temple.hub.biz/
+o228526481267868|Bethel Baptist Church|30.7896|-85.6744|baptist|560 Martin Luther King Ave|Bonifay|FL|32425|(850) 263-6589|http://bethelbc.org
+o228779276133506|Sts Peter and Paul Vietnamese Catholic Church|30.1663|-85.6254|catholic|1003 N East Ave|Panama City|FL|32401|(850) 785-4574|https://discovermass.com/church/st-peter-and-st-paul-panama-city-fl|||vi
+o229212186399245|First Free Will Baptist Church|30.7718|-85.5486|baptist|1387 South Blvd|Chipley|FL|32428|(850) 638-0598|http://ffwbchipley.com/
+o231537340058404|Sand Hills Assembly of God Church|30.4057|-85.6896|pentecostal|14032 FL-77|Panama City|FL|32409|(850) 265-0029|http://www.sandhillsag.org/
+o23241890073413|Panama City Pentecostal Church|30.1761|-85.6728|pentecostal|748 W 15th St|Panama City|FL|32401|(850) 658-4157
+o232429111461880|Neal's Temple|30.1676|-85.6472||900 E 11th St|Panama City|FL|32401|(850) 215-9759
+o234513558510838|First Baptist Bonifay|30.7947|-85.6800|baptist|311 N Waukesha St|Bonifay|FL|32425|(850) 547-2420|http://www.fbbonifay.com/
+o234600580742738|CrossPoint Church of Ponce De Leon|30.7225|-85.9525||1488 US-90|Ponce de Leon|FL|32455|(850) 836-4023|https://crosspointpdl.churchcenter.com/registrations/events/3631068
+o235192845472638|Westville Assembly of God|30.7753|-85.8551|pentecostal|Co Rd 181|Westville|FL|32464|(850) 548-5074
+o23543689069233|Liberty Baptist Church-Callaway FL|30.1528|-85.5991|baptist|5000 E Highway 22|Panama City|FL|32404
+o236014671108888|The Way Church PCB|30.2889|-85.8588||14813 School Dr|Panama City Beach|FL|32413|(850) 888-0042|http://TheWayPCB.com/
+o236634463208917|Redemption Lutheran Church|30.1676|-85.6371|lutheran|1700 E 11th St #4439|Panama City|FL|32401|(850) 763-0201
+o236712322091091|Southport Community Holiness Church|30.2875|-85.6435|pentecostal||Panama City|FL
+o237250358462756|Blue Springs Baptist Conference Center|30.7534|-85.1835|baptist|2650 Lakeshore Dr|Marianna|FL|32446|(850) 526-3676|http://www.flbaptist.org
+o237627952189526|Carter's Temple First Born Church|30.1173|-85.2108||308 Williamsburg Rd|Wewahitchka|FL|32465|(850) 639-4229
+o238040177176056|Church of the Nazarene|30.4574|-85.0523|nazarene|17826 Crozier St|Blountstown|FL|32424|(850) 674-8196
+o239454951991964|2nd Mount Moriah Baptist Church|30.1469|-85.6090|baptist|3808 E 1st Ct|Panama City|FL|32401|(850) 785-2656
+o241236494534403|Altha United Methodist Church|30.5693|-85.1269|methodist|25515 Main St|Altha|FL|32421
+o241748942789618|First Assembly of God|30.7986|-85.3789|pentecostal|2636 Milton St|Cottondale|FL|32431|(850) 352-4626|http://cottondaleag.org/
+o24189328178319|Holy Temple Church of God|30.1633|-85.6488|pentecostal|802 E 8th Ct|Panama City|FL|32401|(850) 785-7321|https://holy-temple-church-of-god-in-christ-fl.hub.biz/
+o243059152060122|True Word Of God Ministry|30.9493|-85.5163||5239 Brown St|Graceville|FL|32440
+o243448970406856|Calvary Baptist Bonifay|30.7665|-85.6824|baptist|Son in Law Rd|Bonifay|FL|32425||http://calvarybonifay.com/
+o244310289833275|St James Ame Church|30.7756|-85.2420|methodist|2891 Orange St|Marianna|FL|32448|(850) 526-3440|http://stjamesamechurch.homestead.com
+o24465861104329|Sand Hills Baptist Church|30.4409|-85.6891|baptist|6758 Highway 77|Chipley|FL|32428|(850) 773-8900|http://Sandhillsbaptistchurch.website2.me/
+o244845380233820|Springhill M. B. Church Thomasville GA|30.5811|-85.2850||4293 Hall Rd|Thomasville|GA|31757|(229) 228-6557
+o246041454694882|First United Methodist|30.1107|-85.2009|methodist|335 N Highway 71|Wewahitchka|FL|32465|(850) 639-2744
+o246203287722798|Trinity United Methodist Church|30.1529|-85.6300|methodist|2322 E 3rd St|Panama City|FL|32401|(850) 763-2432
+o247144010257411|DiscoverLife Church|30.6345|-85.5868||3493 Washington St|Wausau|FL|32428|(850) 486-0695|https://warhill.com/chipley
+o249133170428370|Hiland Park United Methodist Church|30.2016|-85.6294|methodist|2921 Bradenton Ave|Panama City|FL|32405|(850) 769-1300|http://www.umc.org
+o249711478184108|The Outpouring|30.9639|-85.5638||3813 Highway 2|Graceville|FL|32440|(850) 628-6878|http://theoutpouring.life/
+o249838871765791|Fellowship Church of Praise|30.1533|-85.6275||2511 E 3rd St|Panama City|FL|32401|(850) 769-5442|http://www.PCFCP.org/
+o250133274582214|Bayou George House of Prayer|30.2618|-85.5200||7635 Bayou George Dr|Panama City|FL|32404|(850) 849-5921|https://bghpchurch.com/
+o250508110366448|First Assembly of God Church|30.2896|-85.6468|pentecostal|7809 Highway 2302|Panama City|FL|32409|(850) 271-0907|https://ag.org/church
+o250693593927977|Calvary Christian Baptist Church|30.2488|-85.5652|baptist|5515 Titus Rd|Panama City|FL|32404|(850) 258-0869
+o251118348838715|Round Lake Baptist Church|30.6557|-85.3931|baptist|1174 Shores Rd|Alford|FL|32420|(850) 579-4563
+o251192609297236|Living Water Ministries|30.2370|-85.6485||1407 Ohio Ave|Lynn Haven|FL|32444|(850) 248-2717|https://Livingwaterministriesfl.online/
+o252092842580160|Seventh-Day Church|30.1976|-85.6829||2700 Lisenby Ave|Panama City|FL|32405|(850) 785-7831|http://panamacity22.adventistchurchconnect.org
+o252121180720311|Bible Believers Baptist Church|30.1309|-85.6059|baptist|4634 US-98 BUS|Parker|FL|32404|(850) 871-4828|http://biblebelieversbaptistchurch.org
+o252263858542247|Marianna-Panama City|30.7775|-85.2533||2913 Optimist Dr|Marianna|FL|32448|(850) 482-4905|http://mariannapcdistrict.org
+o252571885226176|Salem AME Church|30.9831|-85.4686|methodist|5729 Browntown Rd|Graceville|FL|32440|(850) 263-3344
+o252874300873549|The Sanctuary Assembly of God Church|30.4367|-85.8746|pentecostal|6688 Dog Track Rd|Ebro|FL|32437|(850) 535-4955|http://www.ag.org
+o254400850410278|Rock Solid Church|30.2581|-85.5923||4800 Co Rd 2321|Panama City|FL|32404||http://www.rocksolidpc.com
+o255129849564151|New Wave Ministries|30.2108|-85.6474||205 Mosley Dr|Lynn Haven|FL|32444|(409) 276-7853
+o256371362838840|FBC Blountstown|30.4415|-85.0454|baptist|16693 SE Pear St|Blountstown|FL|32424|(850) 266-7535|http://fbcblountstown.com/
+o257119645309118|Truth Church|30.7637|-85.5443||1377 Brickyard Rd Ste 6|Chipley|FL|32428|(850) 898-8582|http://www.truthchipley.com/
+o257205407476716|St Luke Baptist Church|30.7741|-85.2422|baptist|2871 Orange St|Marianna|FL|32448|(850) 526-4070|http://en.wikipedia.org/wiki/St._Luke_Baptist_Church
+o257887802351162|Wausau Assembly of God|30.6317|-85.5884|pentecostal|3537 Washington St|Wausau|FL|32463|(850) 638-0883|http://www.wausauag.org/
+o25797434438607|Grace Church Bonifay|30.7658|-85.6868||497 Saint Johns Rd|Bonifay|FL|32425
+o259006678494050|Faith Cornerstone Church Ministries|30.9618|-85.1766||5460 Collins Chapel Rd|Malone|FL|32445|(850) 569-5600
+o259394882389953|Neighborhood Evangelistic Ministries Inc|30.1602|-85.6233||623 Kraft Ave|Panama City|FL|32401|(850) 215-3851
+o259443093002474|St Andrew Primitive Baptist Church|30.1865|-85.7080|baptist|2100 Michigan Ave|Panama City|FL|32405|(850) 872-2146|https://standrewprimitivebaptist.com/
+o260030888254417|Miracle Deliverance|30.1631|-85.6501|pentecostal|816 N Cove Blvd|Panama City|FL|32401|(850) 215-5929|http://www.miracledeliveranceofpc.com/index2.html
+o261448922725859|All Nations Church Panama City|30.1273|-85.5122||6320 FL-22|Panama City|FL|32404|(850) 739-3321|http://ancpanamacity.com/
+o261967847803501|The Bridge Church|30.5364|-85.6412||4135 Pine Log Rd|Chipley|FL|32428|(850) 326-1420|http://www.thebridgeatsunnyhills.com/
+o262075375900946|Victory Baptist Church|30.1679|-85.6897|baptist|1905 W 11th St|Panama City|FL|32401|(850) 785-9016|http://victorybaptistpc.com/
+o264912392686141|The Rock of Panama City Beach|30.2388|-85.9036||130 Griffin Blvd|Panama City Beach|FL|32413|(850) 588-4505
+o266757042475381|Vernon First Baptist Church|30.6221|-85.7105|baptist|2888 Church St|Vernon|FL|32462|(850) 388-2004
+o268247975352038|First Baptist Church of Malone|30.9547|-85.1640|baptist|5366 9th St|Malone|FL|32445|(850) 569-2426
+o271356419458307|Page Pond Assembly of God|30.5391|-85.1946|pentecostal|23422 NW Murdock Dr|Altha|FL|32421|(504) 621-1250|http://ag.org
+o271870723644347|Tribe Church|30.1915|-85.6396||2413 Harris Ave|Panama City|FL|32405|(850) 785-7625|http://www.tribechurch.com/
+o27213955953940|Christian Covenant Church|30.7090|-85.0183||2011 Finley Ave|Grand Ridge|FL|32442|(850) 633-7864
+o272379289883192|Johnson Temple First Born|30.7720|-85.5300||805 Orange St|Chipley|FL|32428|(850) 638-2599
+o27251307262822|Our Lady Queen of Peace Catholic Church|30.4745|-85.4225|catholic|18005 Lazy Ln|Fountain|FL|32438|(850) 722-0466|https://saintdominicmedia.wordpress.com/pensacola-tallahassee-diocese/fountain
+o273416614258915|Pentecostal Temple COGIC|30.1707|-85.6501|pentecostal|1224 N Cove Blvd|Panama City|FL|32401|(850) 784-6760|http://www.pentecostalcogic.org
+o274629557240088|Red Bay Church of Christ|30.6157|-85.9412|churchofchrist|41 Church of Christ Rd|Ponce de Leon|FL|32455|(850) 836-2255|http://www.church-of-christ.org
+o275041791905655|Beacon of Hope Assembly of God|30.1957|-85.6254|pentecostal|2617 N East Ave|Panama City|FL|32405|(850) 763-1144|https://tithe.ly/give
+o276157342956487|Heaven's FIRE Church of Deliverance|30.1590|-85.6519|pentecostal|601 E 6th St|Panama City|FL|32401
+o276729966916338|Trinity PowerHouse Church of God By Faith|30.7728|-85.2418|pentecostal|2854 Orange St|Marianna|FL|32448|(850) 526-4610|http://www.cogbf.org
+o276933882134025|Peaceful Assurance Baptist Church, Inc.|30.7259|-85.2167|baptist|4562 Magnolia Rd|Marianna|FL|32448
+o27708217877471|St Anne's Catholic Church|30.7843|-85.2379|catholic|3009 5th St|Marianna|FL|32446|(850) 482-3734|http://Stannemar.PTDiocese.org/
+o277083388723116|Wausau Pentecostal Holiness|30.6328|-85.5904|pentecostal|2201 Pioneer Rd|Wausau|FL|32428|(850) 415-6552|https://wausau-pentecostal-holiness-fl.hub.biz
+o278562015782521|Graceville Community Church|30.9458|-85.5134|nondenom|1005 Prim Ave|Graceville|FL|32440|(850) 263-0305
+o279479535487330|House of Prayer Worship Center|30.7745|-85.5512||763 West Blvd|Chipley|FL|32428|(850) 638-3922
+o280011494341018|Blessed Trinity Catholic Church|30.8030|-85.6988|catholic|2331 Hwy 177A|Bonifay|FL|32425|(850) 547-3735|http://pensacolachs.org
+o281178191717096|First United Methodist Church|30.9565|-85.5051|methodist|1111 8th Ave|Graceville|FL|32440|(850) 263-3342|http://www.umc.org
+o281474454038497|The New Beginning A.O.T.S. Church|30.1603|-85.6561||662 Cone Ave|Panama City|FL|32401|(850) 914-0031|http://www.thenewbeginningpc.blogspot.com
+o29385411109155|Emmaus Methodist Church|30.1249|-85.4978|methodist|1206 Hwy 2297|Panama City|FL|32404|(850) 871-3903|https://www.facebook.com/EmmausMC
+o29568280076688|St John AME Church|30.9979|-85.4121|methodist|2201 A M E Rd|Campbellton|FL|32426|(850) 263-0025|https://st-john-ame-church-ga-6.hub.biz
+o30345401169378|Church at Four Hills|30.7660|-85.6867||497 St Johns Rd|Bonifay|FL|32425|(850) 768-1008|http://churchatfourhills.org/
+o30660841957838|Southport Fellowship Church|30.3163|-85.6133||9206 Kingswood Rd|Panama City|FL|32409|(850) 750-7732|https://southportfc.org/
+o30874899645663|Greater Deliverance|30.1569|-85.6266|pentecostal|2515 E 5th St|Panama City|FL|32401|(850) 784-3624|http://thegdc.org/
+o31447694346371|Zion Hope Baptist Church|30.1766|-85.6512|baptist|1520 Louisiana Ave|Panama City|FL|32405|(850) 784-9460|https://www.bizapedia.com/fl/zion-hope-baptist-church-inc.html
+o32064849021795|Whats Next Ministries|30.1331|-85.2385||Wewahitchka Fl|Wewahitchka|FL|32465|(850) 890-7017
+o3304750372912|Ever Increasing Word of Faith|30.7978|-85.2845||3749 Skyview Rd|Marianna|FL|32446|(850) 526-4704|http://www.eiwof.org/
+o3378601440692|Macedonia Baptist Church|30.1620|-85.6506|baptist|717 Martin Luther King Jr Blvd|Panama City|FL|32401|(850) 785-1072|http://www.macedoniapc.org/
+o36245617141475|Ascension Lutheran Church|30.7838|-85.2649|lutheran|3975 Highway 90|Marianna|FL|32446|(850) 482-4691
+o37822324986692|First Baptist Church of Fountain Fla|30.4907|-85.4163|baptist|18906 Highway 231|Fountain|FL|32438|(850) 722-9534|http://fbctyler.org/
+o38218083677023|New Family Assembly of God|30.2465|-85.5609|pentecostal|5715 Highway 231|Panama City|FL|32404|(850) 325-0540
+o38504111980354|Tabernacle|30.2001|-85.6915||2810 Frankford Ave|Panama City|FL|32405|(850) 873-8030
+o38771742806497|Gulfview United Methodist Church|30.2486|-85.9349|methodist|245 Wisteria Ln|Panama City Beach|FL|32413|(850) 234-2889|http://gulfviewatthebeach.org/
+o40310334820135|Prayer Chainers Mission of God|30.3553|-85.0661||19455 McDaniel Rd|Blountstown|FL|32424|(850) 674-5548
+o40532610232238|Calvary Baptist Church|30.4547|-85.0487|baptist|17603 NE Charlie Johns St|Blountstown|FL|32424|(850) 674-2425|http://cbs.edu
+o40539425030320|Brannonville Community Church|30.2275|-85.5929|nondenom|4337 Brannon Rd|Panama City|FL|32404|(850) 785-7291
+o41405723179196|First Church of God|30.1571|-85.6396|pentecostal|1503 E 5th St|Panama City|FL|32401|(850) 785-4891
+o41749915243906|Apostolic Gateway Church of Panama City|30.1761|-85.6840|pentecostal|1529 Lisenby Ave|Panama City|FL|32405|(850) 730-8843|http://www.apostolicgateway.org
+o4229712070380|Cypress United Methodist Church|30.7105|-85.0735|methodist|6267 Cemetary Ave|Grand Ridge|FL|32442|(850) 592-5945
+o43233334170136|Springfield United Methodist|30.1608|-85.6175|methodist|701 School Ave|Springfield|FL|32401|(850) 769-0374|https://www.springfieldumcpc.org/
+o43299300740124|First Baptist Church of Bayou George|30.2624|-85.5405|baptist|6227 Highway 2301|Panama City|FL|32404|(850) 763-7541|http://Bayougeorgefirstbaptist.org/
+o44547964226467|Mt Zion Primitive Baptist Church|30.1675|-85.6431|baptist|1021 Cypress Ave|Panama City|FL|32401|(850) 785-3997|https://mount-zion-primitive-baptist-church-fl-1.hub.biz
+o44579853401045|H C McCray Educational Center|30.1501|-85.6096||209 Detroit Ave|Springfield|FL|32401|(850) 785-4849
+o44997356886271|North Bay Baptist Church|30.2405|-85.6547|baptist|1202 Virginia Ave|Lynn Haven|FL|32444|(850) 265-5482|https://www.sbc.net/
+o46799012990530|Family of God Baptist Church|30.1567|-85.6480|baptist|901US 98 Business|Panama City|FL|32401|(850) 769-4021|http://www.fogbc.com/
+o47396633704308|St. Andrew United Methodist Church|30.1678|-85.6911|methodist|2001 W 11th St|Panama City|FL|32401|(850) 785-1564|http://sa-umc.com/
+o4828294453318|Cherry Street Church of Christ|30.1457|-85.5802|churchofchrist|6321 Cherry St|Panama City|FL|32404|(850) 252-7728|http://www.cherrystreetcofc.com/
+o4896598125864|Bonifay Seventh-day Adventist Church|30.7874|-85.6869|adventist|604 S Mathushek St|Bonifay|FL|32425|(850) 547-2621|http://www.adventist.org/
+o49130025326444|Fountain's Victory Tabernacle|30.4891|-85.4183||18801 Highway 231|Fountain|FL|32438|(850) 832-1397|http://fountainsvictorytabernacle.com/
+o49822401586904|First Baptist Church Of Parker|30.1308|-85.6069|baptist|4630 E Highway 98|Panama City|FL|32404|(850) 785-6530
+o51101568485804|New Bayview Church of God of Prophecy|30.7660|-85.6962|pentecostal|1097 New Bayview Church Rd|Bonifay|FL|32425|(850) 547-3968
+o51533067686240|Fifth United Holiness Church|30.7734|-85.5292|pentecostal|776 Peach St|Chipley|FL|32428|(850) 676-1119|http://www.5thunitedholinesschurch.com/
+o52262154725207|Jerusalem AME Church|30.7146|-85.2309|methodist|2055 FL-73|Marianna|FL|32448|(850) 482-5085
+o53228500882002|New Judson Missionary Baptist Church|30.1616|-85.6491|baptist|717 E 7th Ct|Panama City|FL|32401|(850) 784-1790
+o53560744577320|Greater Bethel AME Church|30.1640|-85.6525|methodist|829 Hamilton Ave|Panama City|FL|32401|(850) 785-9612|http://www.churchfinder.com/churches/fl/panama-city/greater-bethel-ame-church
+o54844581269597|1st Free Will Baptist Church of Malone|30.9602|-85.1618|baptist|5440 10th St|Malone|FL|32445|(850) 569-2786
+o55251801789838|Harvest Worship Center|30.2323|-85.6119||3238 E Highway 390|Panama City|FL|32405|(850) 271-9647|http://Harvestchurchpanamacity.com/
+o55994922883764|North Bay Chapel|30.2792|-85.6072||3733 Hwy 2321|Panama City|FL|32409|(850) 527-1373
+o56501165486223|Grace Assembly at Vernon|30.6229|-85.7163||3349 Mc Fatter Ave|Vernon|FL|32462|(850) 260-5335|http://www.gracevernon.org/
+o57012084840733|First Baptist Church-Marianna|30.7758|-85.2289|baptist|2897 Green St|Marianna|FL|32446|(850) 526-4200|http://fbcmarianna.org/
+o57835298722811|God's Servants Ministries|30.1729|-85.6510||1304 Roosevelt Dr|Panama City|FL|32401|(850) 769-6481
+o58182882470320|Grant Tabernacle AME Church|30.7969|-85.5366|methodist|419 Martin Luther King Dr|Chipley|FL|32428|(850) 638-7970|https://grant-tabernacle-ame-church.hub.biz
+o5913052525267|Yes Lord Deliverance Cogic|30.7769|-85.5359|pentecostal|739 7th St|Chipley|FL|32428|(850) 638-7004
+o59381108726871|Bayside Church|30.1761|-85.6736||1598 Balboa Ave|Panama City|FL|32405|(850) 481-1499|http://WWW.BAYSIDECHURCHPC.COM/
+o59459057620650|Chipley Church of Christ|30.7642|-85.5378|churchofchrist|1295 Brickyard Rd|Chipley|FL|32428|(850) 600-7061
+o60057949488441|Westside Baptist Church Wewahitchka|30.1090|-85.2101|baptist|842 W River Rd|Wewahitchka|FL|32465|(850) 639-5719|https://www.wewawestsidebaptist.com/
+o60786551961839|First Church of the Nazarene|30.7831|-85.2257|nazarene|2987 S Madison St|Marianna|FL|32446|(850) 526-3962|http://nazarene.org
+o60919254154100|Deliverance Baptist Church|30.7703|-85.2063|pentecostal|4660 Highway 90|Marianna|FL|32446|(850) 209-5865
+o61200456187095|Rocky Creek Tabernacle|30.7021|-85.1460||1890 Delta Ln|Marianna|FL|32448
+o62610486664523|New Hope Missionary Baptist Church|30.7836|-85.2491|baptist||Marianna|FL||(850) 592-8802
+o63643678560818|Woodstock Kidz PCB|30.2332|-85.9017|baptist|17495 Panama City Beach Pkwy|Panama City Beach|FL|32413|(850) 234-0488|https://pcb.woodstockchurch.tv/
+o65423715171662|Believers Outreach Ministries|30.7843|-85.3078||3471 US-90|Marianna|FL|32446|(850) 526-4100
+o65443723259313|Apostolic Church Of Praise|30.8585|-85.4298|pentecostal|4005 Veteran Rd|Cottondale|FL|32431|(850) 658-2677
+o65744185085931|Radiant New Life Church|30.2974|-85.4881||8904 Highway 231|Panama City|FL|32404|(850) 361-8181|http://www.rnl.church/
+o65871937308400|All Things New Worship Center, Inc.|30.7811|-85.5378||1328 North Railroad Ave|Chipley|FL|32428|(850) 726-0750|https://churchatn.wixsite.com/atnwc
+o66296089674509|Word of Truth United|30.4422|-85.0661||19397 SW S St|Blountstown|FL|32424|(850) 557-7246
+o66688980422837|Brannonville Baptist Church|30.2266|-85.5944|baptist|4113 Barber St|Panama City|FL|32404|(850) 769-0294
+o68219762763393|Marianna Church of God|30.8130|-85.2068|pentecostal|3449 Caverns Rd|Marianna|FL|32446||http://watersoflife.org/
+o70416692940645|Second West Missionary Baptist|30.7753|-85.2537|baptist|4110 Herring Ave|Marianna|FL|32448|(850) 482-7731|https://second-west-missionary-baptist-association.hub.biz
+o7049458287078|Bonifay First Assembly of God|30.7822|-85.6806|pentecostal|1009 S Waukesha St|Bonifay|FL|32425|(850) 547-0400|http://www.bonifayfirstassemblyofgod.com
+o70869287897465|St Paul Ame Church|30.1498|-85.6137|methodist|3517 E 2nd St|Springfield|FL|32401|(850) 763-7720
+o71783139010536|Forest Park Church|30.1892|-85.6846||1401 W 23rd St|Panama City|FL|32405|(850) 785-6296|https://linktr.ee/ForestParkChurchPC
+o72543183005383|Grace Fellowship Church|30.1463|-85.6000||117 N Hwy 22 A|Springfield|FL|32404|(850) 866-8297|http://www.gracefellowshippc.com
+o74539357703571|Life & Praise Assembly Of God|30.1589|-85.5917|pentecostal|615 N Tyndall Pkwy|Panama City|FL|32404|(850) 763-5598
+o74763908993365|Tyndall Chapel (worship Services Location)|30.0727|-85.6043||206 Suwannee Rd|Tyndall AFB|FL|32403|(850) 283-2925|http://www.tyndall.af.mil
+o7559714659259|Living Water Church|30.7832|-85.1898||FL-71|Marianna|FL|32446|(850) 557-9380
+o76240361618955|Michigan Avenue Church of Christ|30.1847|-85.7083|churchofchrist|2002 Michigan Ave|Panama City|FL|32405|(850) 640-2370|http://machurchofchfrist.com/
+o7819391806448|Altha Church of God|30.5763|-85.1243|pentecostal|26000 Fuqua Cir|Altha|FL|32421|(850) 762-8294|https://www.althachurchofgod.com/
+o7868503269716|New Hope United Methodist Church|30.5997|-85.7526|methodist|3676 Highway 79|Vernon|FL|32462|(850) 319-6755
+o78997974612025|Maranatha Family Church|30.9921|-85.1402||5434 Kimbrough Ln|Bascom|FL|32423
+o7958731005375|Hiland Park United Pentecostal Church|30.2034|-85.6227|pentecostal|3024 Altha Ave|Panama City|FL|32405|(850) 527-0175|http://hpupchurch.com/
+o82002866888734|Greater Friendship Baptist Church|30.1626|-85.6467|baptist|909 E 8th St|Panama City|FL|32401|(850) 763-7536|https://greater-friendship-baptist-church-fl-2.hub.biz/
+o82110202782477|Refuge Assembly of God|30.1302|-85.6054|pentecostal|922 W Park St|Panama City|FL|32404|(850) 624-4893|http://www.refugeag.org/
+o82436128849726|The Sanctuary Of Hope Revival Center|30.1744|-85.6095||3414 E 15th St|Springfield|FL|32405|(850) 624-5819|https://www.paypal.com/donate/
+o84563613723700|Southside Assembly of God|30.4205|-85.0698|pentecostal|15164 Sr 71 S|Blountstown|FL|32424|(850) 674-8884|https://www.ag.org
+o84707540787527|Caverns Road Church of Christ|30.7885|-85.2252|churchofchrist|4448 River Rd|Marianna|FL|32446|(850) 482-2605|http://www.cavernsroadcoc.org/
+o85168435081530|Grand Ridge Baptist Church|30.7151|-85.0208|baptist|2093 Porter Ave|Grand Ridge|FL|32442|(850) 592-4846|http://www.pbcgrandridge.com
+o85837245944931|First Baptist Church|30.7972|-85.3762|baptist|3172 Main St|Cottondale|FL|32431|(850) 352-4586|http://www.cottondalefbc.com/contact
+o86693196045736|Fisrt Methodist Parsonage|30.9607|-85.5156|methodist|5390 Brown St|Graceville|FL|32440|(850) 263-6701
+o88709412805747|Rock Deliverance Praise and Worship|30.4401|-85.8749|pentecostal|5414 Obies St|Ebro|FL|32437|(850) 535-2008
+o88953044258973|Oasis Worship Center|30.1845|-85.7786||8400 Front Beach Rd|Panama City Beach|FL|32407|(877) 638-4777|http://www.oasisrevival.com/
+o89124325117785|Christian Center Church|30.8035|-85.1964||4791 Sheffield Dr|Marianna|FL|32446|(850) 526-4476|http://www.c3marianna.com/
+o89459084083612|Malone United Methodist Church|30.9579|-85.1633|methodist|5160 8th Ave|Malone|FL|32445|(850) 573-3104|http://www.umc.org
+o89496999199044|Gateway Baptist Church|30.4498|-85.0454|baptist|17667 Main St N|Blountstown|FL|32424|(850) 674-5725|http://gateway.com
+o90319761838951|Mt Zion Ame Church|30.1759|-85.6512|methodist|1510 Louisiana Ave|Panama City|FL|32405|(850) 522-1800
+o90538305167650|West Bay Holiness Community Church|30.2984|-85.8496|pentecostal|8038 County Rd 388|Panama City Beach|FL|32413|(850) 890-2667
+o91926785254476|Gulflife Church|30.1734|-85.6997||2801 W 14th St|Panama City|FL|32401|(850) 248-2680
+o91996647521930|1st Providence Community Missionary Baptist Church|30.1676|-85.5960|baptist|5209 E 11th St|Panama City|FL|32404|(850) 481-1571
+o92124708005145|WellSpring Christian Center|30.1679|-85.6499|||Panama City|FL
+o92247326025064|Church of God By Faith|30.6141|-85.7071|pentecostal|3012 Church St|Vernon|FL|32462|(850) 535-0089|http://www.cogbf.org
+o93012303828966|Wausau United Methodist Church|30.6332|-85.5875|methodist|3513 Washington St|Wausau|FL|32463|(850) 638-3616
+o94170108239364|Primera Iglesia Bautista Esperanza|30.7699|-85.2306|baptist|2816 McPherson St #4443|Marianna|FL|32448|(850) 557-1557||||es
+o9420147209190|Life Apostolic Church|30.7557|-85.8801|pentecostal|1910 US-90|Westville|FL|32464
+o94423433018214|Gulf Beach Presbyterian Church|30.2260|-85.8892|presbyterian|271 S Arnold Rd|Panama City Beach|FL|32413|(850) 234-3161|http://www.pinkchurch.org/
+o94445548005515|First Baptist Church of Esto|30.9835|-85.6466|baptist|1050 SH 79|Esto|FL|32425|(850) 263-8288|https://firstbaptistchurchesto.weebly.com
+o94539540210894|Northside Baptist Church|30.7283|-85.9384|baptist|2831 FL-81|Ponce de Leon|FL|32455|(850) 270-7341|http://nbcinpdl.org/
+o94566428933241|High Praise Panama City|30.1527|-85.5676||7124 E Highway 22|Panama City|FL|32404|(850) 874-9745|http://www.highpraisepc.com
+o94927341131358|East Bay Baptist Church|30.1385|-85.5047|baptist|508 Highway 2297|Panama City|FL|32404|(850) 871-3806|http://www.eastbaybc.com
+o9596782187834|Free Spirit Community Church|30.1673|-85.6116|nondenom|3706 E 11th St|Panama City|FL|32401|(850) 902-4005|http://freespiritcc.org/
+o96138056667429|Catalyst Church|30.2188|-85.6667||3901 W Hwy 390|Panama City|FL|32405|(850) 329-8202|http://www.catalystchurch.us/
+o9746890800391|Millville Advent Christian Church|30.1530|-85.6314||2220 E 3rd St|Panama City|FL|32401|(850) 785-5972|https://millville-advent-christian-church.hub.biz
+o98797328755999|Evangel Church|30.7579|-85.1952||4792 Highway 90|Marianna|FL|32446|(850) 526-2232|http://www.evangelonline.net/
+o98825905619374|Oak Grove Pentecostal Ministries|30.9694|-85.8125|pentecostal|1131 Highway 179|Bonifay|FL|32425|(850) 956-4339|http://www.oakgrovepm.com/
+o98959127226613|TLC Fellowship|30.6219|-85.7120||3045 Main St|Vernon|FL|32462
+o99268531473090|First Mount Moriah Baptist Church|30.1479|-85.6169|baptist|3401 St John St|Panama City|FL|32401|(850) 785-8066|http://firstmtmoriah.com
+o99568004426746|Fountain Pentecostal Ministries|30.5129|-85.4118|pentecostal|20105 Highway 231|Fountain|FL|32438|(850) 381-3741
+o99986546322360|Beachside Fellowship|30.2369|-85.8963||17601 Ashley Dr|Panama City Beach|FL|32413|(850) 233-3443
 r8845273|Woodland United Methodist Church|30.2035|-85.8191|methodist|219 North Alf Coleman Road|Panama City Beach|FL|32407
-r8846672|Parkway Presbyterian Church|30.1379|-85.5906|presbyterian|505 South Tyndall Parkway|Callaway|FL|32404
-r8848903|First Assembly of God|30.1790|-85.6257|pentecostal|1701 North East Avenue|Cedar Grove|FL|32405
-w1000754583|Moss Hill Methodist Church|30.5841|-85.6776|methodist||Crystal Lake|FL
-w1064765391|Living Waters Ministries|30.2136|-85.6458|||Lynn Haven|FL
-w1064765394|Lynn Haven United Methodist Church|30.2073|-85.6459|methodist||Panama City|FL
+r8846672|Parkway Presbyterian Church|30.1379|-85.5906|presbyterian|505 South Tyndall Parkway|Callaway|FL|32404|(850) 785-7081|http://www.parkwaypcfl.org
+r8848903|First Assembly of God|30.1790|-85.6257|pentecostal|1701 North East Avenue|Cedar Grove|FL|32405|(850) 769-3558|http://www.firstassemblypc.org
+w1000754583|Moss Hill Methodist Church|30.5841|-85.6776|methodist||Crystal Lake|FL|32428
+w1064765391|Living Waters Ministries|30.2136|-85.6458||2900 Minnesota Ave|Lynn Haven|FL|32444|(850) 248-4357|http://www.livingwaterministrieslhfl.org
+w1064765394|Lynn Haven United Methodist Church|30.2073|-85.6459|methodist|3203 Minnesota Ave|Panama City|FL|32405|(850) 265-5231|https://lhm.online
 w1065381154|Central Pentecostal Ministries|30.2159|-85.6482|pentecostal||Lynn Haven|FL
-w1073732962|Cornerstone Family Fellowship|30.1776|-85.6610||122 Airport Road|Panama City|FL|32405
-w1074636511|Temple Baptist Church|30.2339|-85.6212|baptist|2813 CR 390|Lynn Haven|FL|32444
-w1074667176|Grace Presbyterian Church|30.1916|-85.6843|presbyterian|1415 Airport Road|Panama City|FL|32405
-w1080795104|Little Rock Church|30.8568|-85.6310|||Chipley|FL
-w1086095331|Eastside Baptist Church|30.6391|-85.6899|baptist||Chipley|FL
-w1087135090|First Presbyterian Church|30.2456|-85.6523|presbyterian||Lynn Haven|FL
-w1089914130|Harris Chapel Holiness Church|30.8573|-85.8635|pentecostal||DeFuniak Springs|FL
-w1098726070|Lynn Haven Church of God|30.2360|-85.6337|pentecostal||Lynn Haven|FL
-w1098968666|Allen Chapel African Methodist Episcopal Church|30.2377|-85.6377|methodist||Lynn Haven|FL
-w1099009363|New Hope Missionary Baptist Church|30.2372|-85.6404|baptist||Lynn Haven|FL
+w1073732962|Cornerstone Family Fellowship|30.1776|-85.6610||122 Airport Road|Panama City|FL|32405|(850) 770-4047|http://www.cffpc.org
+w1074636511|Temple Baptist Church|30.2339|-85.6212|baptist|2813 CR 390|Lynn Haven|FL|32444|(850) 265-6048|https://www.sbc.net/
+w1074667176|Grace Presbyterian Church|30.1916|-85.6843|presbyterian|1415 Airport Road|Panama City|FL|32405|(850) 769-4000|http://www.gracechurchpc.com/
+w1080795104|Little Rock Church|30.8568|-85.6310|pentecostal|1923 Highway 173|Chipley|FL|32425|(850) 547-4444|http://littlerockamezion.org
+w1086095331|Eastside Baptist Church|30.6391|-85.6899|baptist|3385 Roche Ave|Chipley|FL|32462|(850) 703-1722|http://eastsidebaptistvernon.org/
+w1087135090|First Presbyterian Church|30.2456|-85.6523|presbyterian|810 Georgia Ave|Lynn Haven|FL|32444|(850) 265-2051|http://www.firstchurchlh.org/
+w1089914130|Harris Chapel Holiness Church|30.8573|-85.8635|pentecostal|1830 Highway 179|DeFuniak Springs|FL|32425|(850) 547-3888
+w1098726070|Lynn Haven Church of God|30.2360|-85.6337|pentecostal|1417 Texas Ave|Lynn Haven|FL|32444|(360) 831-5005
+w1098968666|Allen Chapel African Methodist Episcopal Church|30.2377|-85.6377|methodist|1318 Mississippi Ave|Lynn Haven|FL|32444|(850) 265-8682
+w1099009363|New Hope Missionary Baptist Church|30.2372|-85.6404|baptist|1401 Iowa Ave|Lynn Haven|FL|32444|(850) 248-0307|https://new-hope-missionary-baptist-church-fl-5.hub.biz/
 w1101776264|Cypress Baptist Church|30.7115|-85.0711|baptist||Marianna|FL
-w1101878362|The Dove Church|30.2825|-85.6339|||Lynn Haven|FL
-w1112782679|Jenks Avenue Church of Christ|30.2086|-85.6617|churchofchrist||Panama City|FL
-w1117547991|First Assembly of God|30.7829|-85.2471|pentecostal|4186 Lafayette Street|Marianna|FL|32446
-w1203009652|First Baptist Church|30.9243|-85.1195|baptist||Malone|FL
-w1203009653|Bascom United Methodist Church|30.9238|-85.1184|methodist||Malone|FL
-w1203009689|Bascom Assembly of God Church|30.9283|-85.1339|pentecostal||Malone|FL
+w1101878362|The Dove Church|30.2825|-85.6339||7308 Highway 77|Lynn Haven|FL|32409|(850) 265-2815|http://thedovepc.org/
+w1112782679|Jenks Avenue Church of Christ|30.2086|-85.6617|churchofchrist|3332 Jenks Ave|Panama City|FL|32405|(850) 763-5661|http://www.jenkschurchofchrist.com/
+w1117547991|First Assembly of God|30.7829|-85.2471|pentecostal|4186 Lafayette Street|Marianna|FL|32446|(850) 482-2800|http://www.mariannafirst.com/
+w1203009652|First Baptist Church|30.9243|-85.1195|baptist|4951 Basswood Rd|Malone|FL|32423|(850) 569-2699|http://fbctyler.org/
+w1203009653|Bascom United Methodist Church|30.9238|-85.1184|methodist|4942 Basswood Rd|Malone|FL|32423|(850) 569-2231|http://www.bumchurch.com
+w1203009689|Bascom Assembly of God Church|30.9283|-85.1339|pentecostal|5516 Hummingbird Rd|Malone|FL|32423|(850) 272-7775|http://www.bascomassembly.org
 w1539964554|Pentacostal|30.2007|-85.6272|pentecostal|2905 Sarasota Avenue|Panama City|FL|32405
-w1568000001|Aldersgate United Methodist|30.2694|-85.5294|methodist|7225 US 231|Panama City|FL|32404|(850) 258-7661
+w1568000001|Aldersgate United Methodist|30.2694|-85.5294|methodist|7225 US 231|Panama City|FL|32404|(850) 258-7661|http://umc.org
 w254448936|New Foundation Church|30.1589|-85.5918||615 North Tyndall Parkway|Callaway|FL|32404
-w327036397|Greenwood Baptist Church|30.8670|-85.1621|baptist||Greenwood|FL
+w327036397|Greenwood Baptist Church|30.8670|-85.1621|baptist|4156 Bryan St|Greenwood|FL|32443|(850) 594-3883
 w343608311|St. Mary A.M.E. Church|30.7626|-85.7982|methodist||Bonifay|FL
-w404306825|Wesley Center|30.7756|-85.2299|methodist||Marianna|FL
-w431590708|Emerald Beach Church of Christ|30.1953|-85.8254|churchofchrist|301 Alf Coleman Road|Panama City Beach|FL|32407
+w404306825|Wesley Center|30.7756|-85.2299|methodist|2901 Caledonia St|Marianna|FL|32446|(850) 482-4502|http://fumcofmarianna.com/
+w431590708|Emerald Beach Church of Christ|30.1953|-85.8254|churchofchrist|301 Alf Coleman Road|Panama City Beach|FL|32407|(850) 235-7992|http://www.emeraldbeachchurch.org/
 w574898477|Apostolic Church|30.1070|-85.1985|pentecostal||Wewahitchka|FL
-w634482356|Lighthouse Church|30.1885|-85.7115||West 23rd Street|Panama City|FL|32405
-w636381182|Kingdom Life Ministries|30.4104|-85.6856|||Crystal Lake|FL
-w636393328|St. Andrew's Episcopal Church|30.1649|-85.6872|episcopal|1608 West Beach Drive|Panama City|FL|32401
-w636693823|Parker United Methodist Church|30.1305|-85.5919|methodist|908 South Tyndall Parkway|Parker|FL|32404
-w637025172|Trinity Lutheran Church|30.1677|-85.6759|lutheran|1001 West 11th Street|Panama City|FL|32401
-w637061956|Good Shepard Lutheran Church|30.1299|-85.5907|lutheran|929 South Tyndall Parkway|Callaway|FL|32404
-w637579663|Gulf Beach Baptist Church|30.1847|-85.8073|baptist|10620 Hutchison Boulevard|Panama City Beach|FL|32407
-w637648079|Brown's Temple|30.1756|-85.6913||1501 Lincoln Avenue|Panama City|FL|32405
+w634482356|Lighthouse Church|30.1885|-85.7115||West 23rd Street|Panama City|FL|32405|(850) 230-9030|http://www.lighthousefam.com/
+w636381182|Kingdom Life Ministries|30.4104|-85.6856||306 Spikes Rd|Crystal Lake|FL|32409|(850) 814-0974|http://www.thekingdomlife.homestead.com
+w636393328|St. Andrew's Episcopal Church|30.1649|-85.6872|episcopal|1608 West Beach Drive|Panama City|FL|32401|(850) 763-7636|http://standrewsepiscopalpc.org/
+w636693823|Parker United Methodist Church|30.1305|-85.5919|methodist|908 South Tyndall Parkway|Parker|FL|32404|(850) 871-4747|http://parkergmc.org/
+w637025172|Trinity Lutheran Church|30.1677|-85.6759|lutheran|1001 West 11th Street|Panama City|FL|32401|(850) 763-2412|https://www.trinitylutheranpanamacity.org/
+w637061956|Good Shepard Lutheran Church|30.1299|-85.5907|lutheran|929 South Tyndall Parkway|Callaway|FL|32404|(850) 871-6311|http://www.gslcpc.org/
+w637579663|Gulf Beach Baptist Church|30.1847|-85.8073|baptist|10620 Hutchison Boulevard|Panama City Beach|FL|32407|(850) 234-8892|http://www.gulfbeachbaptist.org
+w637648079|Brown's Temple|30.1756|-85.6913||1501 Lincoln Avenue|Panama City|FL|32405|(850) 785-5290|https://brown-temple-fl-1.hub.biz
 w637648155|Northside|30.1832|-85.6673||530 Airport Road|Panama City|FL|32405|(850) 785-6137|http://www.northsidepc.org/
 w637685902|Northstar Church|30.1483|-85.5909||162 North Tyndall Parkway|Callaway|FL|32404|(850) 215-4812|http://northstar.church/
 w637719467|First Pentacostal Church|30.1488|-85.5918|pentecostal|179 North Tyndall Parkway|Callaway|FL|32404|(850) 785-6371|https://www.fpcofpc.com/
 w637950215|We Care Outreach Ministries|30.1565|-85.6218|||Springfield|FL
-w637969219|Saint Patrick's Episcopal Church|30.1754|-85.5957|episcopal|4025 East 15th Street|Springfield|FL|32404
-w637974315|Living Word Church|30.1816|-85.6544||1815 Wilson Avenue|Panama City|FL|32405
-w637982589|Lighthouse Baptist Church|30.1759|-85.6107|baptist|3323 East 15th Street|Springfield|FL|32405
-w637983409|St. Dominic Catholic Church|30.1756|-85.6131|catholic|3308 East 15th Street|Cedar Grove|FL|32405
-w638033218|Heritage Bible Church|30.2087|-85.6652|nondenom|3380 State Avenue|Panama City|FL|32405
+w637969219|Saint Patrick's Episcopal Church|30.1754|-85.5957|episcopal|4025 East 15th Street|Springfield|FL|32404|(850) 625-0154|https://www.stpatrickspanamacity.org/
+w637974315|Living Word Church|30.1816|-85.6544||1815 Wilson Avenue|Panama City|FL|32405|(850) 769-0272|http://www.livingword.com/
+w637982589|Lighthouse Baptist Church|30.1759|-85.6107|baptist|3323 East 15th Street|Springfield|FL|32405|(850) 481-1385|http://www.lighthousebaptistchurchpc.org/
+w637983409|St. Dominic Catholic Church|30.1756|-85.6131|catholic|3308 East 15th Street|Cedar Grove|FL|32405|(850) 785-4574|http://www.saintdominicpc.com/
+w638033218|Heritage Bible Church|30.2087|-85.6652|nondenom|3380 State Avenue|Panama City|FL|32405|(850) 785-9897|http://www.heritagebiblechurch.net/
 w639220478|Messiah Lutheran Church|30.2170|-85.6695|lutheran|3701 West Highway 390|Panama City|FL|32405
-w646505490|St. Thomas by the Sea Episcopal Church|30.2471|-85.9359|episcopal|20400 First Avenue|Panama City Beach|FL|32413
+w646505490|St. Thomas by the Sea Episcopal Church|30.2471|-85.9359|episcopal|20400 First Avenue|Panama City Beach|FL|32413|(850) 234-2919|http://episcopalchurchespcb.org/st-thomas
 w690012216|Saint John The Theologian Greek Orthodox Church|30.2048|-85.6598|orthodox|136 West Baldwin Road|Panama City|FL|32405|(850) 769-3616|https://stjohnpanamacity.church/|Su 10:00-11:45
 w744628946|Wesleyan Church|30.2430|-85.6482|methodist||Lynn Haven|FL
-w776769819|Central Baptist Church|30.2017|-85.6526|baptist||Panama City|FL
-w776769858|Grace Baptist Church|30.1988|-85.6504|baptist||Panama City|FL
-w795930877|Pine Grove Church|30.3889|-85.0793|||Blountstown|FL
+w776769819|Central Baptist Church|30.2017|-85.6526|baptist|424 E Baldwin Rd|Panama City|FL|32405|(850) 769-6000|http://www.centralbaptistpanamacity.org
+w776769858|Grace Baptist Church|30.1988|-85.6504|baptist|2745 FL-77|Panama City|FL|32405|(850) 818-3883|http://www.gracebaptistpc.org/
+w795930877|Pine Grove Church|30.3889|-85.0793||18650 SE Wrennie Moody Rd|Blountstown|FL|32424|(850) 674-3888
 w795930881|New Hope God's Way Ministries|30.3541|-85.0681|||Blountstown|FL
 w823066949|Influence Church|30.8799|-85.3635||4300 Highway 231|Marianna|FL|32446|(850) 849-7613|https://www.weareinfluence.org|Su 10:00
-w852183768|Noma Assemblies of God|30.9849|-85.6182|pentecostal|1062 Tindell Street|Graceville|FL
+w852183768|Noma Assemblies of God|30.9849|-85.6182|pentecostal|1062 Tindell Street|Graceville|FL|32425|(850) 557-9041|https://paypal.me/nomaag
 w864511844|West Side Church|30.1090|-85.2100|||Wewahitchka|FL
-w881264219|Shiloh Church|30.6201|-85.7037|||Chipley|FL
-w903233923|Amazing Grace Lutheran Church|30.1944|-85.6617|lutheran||Panama City|FL
+w881264219|Shiloh Church|30.6201|-85.7037|baptist|3013 Moss Hill Rd|Chipley|FL|32462|(850) 535-9565
+w903233923|Amazing Grace Lutheran Church|30.1944|-85.6617|lutheran|2530 Jenks Ave|Panama City|FL|32405|(850) 784-1455|https://www.amazinggracepanamacity.com/events

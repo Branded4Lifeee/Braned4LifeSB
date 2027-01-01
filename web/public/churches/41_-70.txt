@@ -1,8 +1,14 @@
-n358279642|Union Chapel|41.2629|-69.9667|||Siasconset|MA
-r19524053|St. Christopher's|41.6821|-69.9602|episcopal|625 Main Street|Chatham|MA
-w212343212|Holy Redeemer Catholic Church|41.6850|-69.9585|catholic|44 Highland Avenue|Chatham|MA
-w212343531|The First United Methodist Church|41.6811|-69.9597|methodist|569 Main Street|Chatham|MA
-w212343877|First Congregational Church|41.6830|-69.9610|ucc|650 Main Street|Chatham|MA
-w212920935|United Methodist Church of Eastham|41.8399|-69.9781|methodist|3200 State Highway|Eastham|MA|02642||https://easthamumc.org/
+n358279642|Union Chapel|41.2629|-69.9667||18 New St|Siasconset|MA|02564|(508) 257-6616|http://www.sconsetchapel.org/
+o109351799893468|Church of the Holy Spirit|41.7659|-69.9850||204 Monument Rd|Orleans|MA|02653|(508) 255-0433|http://holyspiritorleans.org/
+o193631458911615|Nauset Fellowship UU|41.8301|-69.9782||220 Samoset Rd|Eastham|MA|02642|(508) 240-1979|http://www.nfuu.org
+o214186176590392|Orleans United Methodist Church|41.7857|-69.9872|methodist|73 Main St|Orleans|MA|02653|(508) 255-0622|http://orleansumc.org/
+o25823347971426|Nauset Baptist Church|41.8441|-69.9847|baptist|1050 Great Pond Rd|Eastham|MA|02651|(508) 255-2709|http://nausetbaptistchurch.org/
+o258647928644917|St. Joan Of Arc Roman Catholic Church|41.7939|-69.9879|catholic|61 Canal Rd|Orleans|MA|02653|(508) 240-7818|http://joanarc.org
+o423495880355|Federated Church of Orleans|41.7849|-69.9744||162 Main St|Orleans|MA|02653|(508) 255-3060|http://www.fedchurchorleans.org/
+r19524053|St. Christopher's|41.6821|-69.9602|episcopal|625 Main Street|Chatham|MA|02633|(508) 945-2832|https://www.stchristopherschatham.org/map-and-contact/
+w212343212|Holy Redeemer Catholic Church|41.6850|-69.9585|catholic|44 Highland Avenue|Chatham|MA|02633|(508) 945-0677|http://www.holyredeemerchatham.org/
+w212343531|The First United Methodist Church|41.6811|-69.9597|methodist|569 Main Street|Chatham|MA|02633|(508) 945-0474|http://chathammethodist.org
+w212343877|First Congregational Church|41.6830|-69.9610|ucc|650 Main Street|Chatham|MA|02633|(508) 945-0800|http://www.chathamcongregational.org/index.html
+w212920935|United Methodist Church of Eastham|41.8399|-69.9781|methodist|3200 State Highway|Eastham|MA|02642|(508) 255-8774|https://easthamumc.org/
 w212920983|Chapel in the Pines|41.8301|-69.9782||220 Samoset Road|Eastham|MA|02642
-w217064665|Grace Chapel|41.8994|-69.9857||25 Lieutenant Island Road|Eastham|MA
+w217064665|Grace Chapel|41.8994|-69.9857|pentecostal|25 Lieutenant Island Road|Eastham|MA|02667|(508) 349-9323|http://www.gracechapelwellfleet.org/about.html

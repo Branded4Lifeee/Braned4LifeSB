@@ -1,36 +1,87 @@
-n1869494156|Umapine 7th day church|45.9749|-118.4965|adventist||Walla Walla|OR
-n357290036|Tutuilla Mission|45.6304|-118.7149|||Pendleton|OR
-n5008276385|La Grande Church of the Nazarene|45.3124|-118.0781|nazarene||La Grande|OR
-n5008276413|Lagrande Seventh Day Adventist|45.3131|-118.0704|adventist||La Grande|OR
-n5008276891|Church of Christ|45.3124|-118.0820|churchofchrist||La Grande|OR
-n5008391222|Zion Lutheran Church|45.3199|-118.0969|lutheran||La Grande|OR
-n5029521648|Adams Community Church|45.7672|-118.5635|nondenom||Adams|OR
-n5029547179|Athena Christian Church|45.8133|-118.4878|||Athena|OR
+n1869494156|Umapine 7th day church|45.9749|-118.4965|adventist|84685 Ringer Rd|Walla Walla|OR|97862|(509) 956-6050|http://www.umapineadventist.org/
+n357290036|Tutuilla Mission|45.6304|-118.7149|presbyterian|45682 Tutuilla Rd|Pendleton|OR|97801|(541) 310-2137|https://checkout.square.site/merchant/ML1GHTJ1728MF/checkout/U4DEXIR5CV33UF7DFI3WFDE3
+n5008276385|La Grande Church of the Nazarene|45.3124|-118.0781|nazarene|109 18th St|La Grande|OR|97850|(541) 963-3402|http://www.lagrandenazarene.com/
+n5008276413|Lagrande Seventh Day Adventist|45.3131|-118.0704|adventist|2702 Adams Ave|La Grande|OR|97850|(541) 963-4018|http://lagrande22.adventistchurchconnect.org/
+n5008276891|Church of Christ|45.3124|-118.0820|churchofchrist|2107 Gekeler Ln|La Grande|OR|97850|(541) 805-5070
+n5008391222|Zion Lutheran Church|45.3199|-118.0969|lutheran|902 Fourth St|La Grande|OR|97850|(541) 963-5998|http://zionlagrande.org/
+n5029521648|Adams Community Church|45.7672|-118.5635|nondenom|160 North Main Street|Adams|OR|97810|(541) 566-9457
+n5029547179|Athena Christian Church|45.8133|-118.4878|baptist|5th St|Athena|OR|97813|(541) 566-3422|http://www.athenachristian.com/
 n5104445414|Christ the King Lutheran Church|45.9299|-118.3919|lutheran|325 Southwest 6th Avenue|Milton-Freewater|OR|97862|(541) 938-5889|https://www.lutheransontheloose.org/
+o100099644995710|St Peters Episcopal Church|45.3248|-118.0961|episcopal|1001 O Ave|La Grande|OR|97850|(541) 963-3623|http://www.episdioeo.org
+o106501463098212|New Song Community Church|45.3252|-118.0637|nondenom|3008 Cove Ave|La Grande|OR|97850|(541) 963-9132|https://newsonglg.churchcenter.com/
+o106520740016663|The Foundry Church|45.3334|-118.1021||507 Palmer Ave|La Grande|OR|97850
+o110144403696598|Blue Mountain Valley|45.8055|-118.4940||78600 1st St|Athena|OR|97813|(541) 566-3530|http://www.bluemountainvalleyadventist.org/
+o136452152097588|Stateline Community Church|45.9927|-118.3881|nondenom|85440 OR-11|Milton-Freewater|OR|97862|(541) 938-7552|http://statelinecommunity.church/
+o141179483626949|La Grande United Methodist Church|45.3197|-118.0972|methodist|902 4th St|La Grande|OR|97850|(541) 963-2498
+o141441461384557|Calvary Chapel Pendleton|45.6492|-118.7911|nondenom|1909 SW Athens Ave|Pendleton|OR|97801|(541) 966-8912|http://calvarychapelpendleton.com/
+o145583677995120|Wesley United Methodist Church|45.9272|-118.3847|methodist|816 S Main St|Milton-Freewater|OR|97862|(541) 938-5760|http://www.umoi.org/churches/detail/24
+o148016475441623|A Place To Pray|45.3284|-118.1007||1812 1st St|La Grande|OR|97850|(541) 962-0172|http://www.aplacetopray.org/
+o148697703994519|First Christian Church-Disciples of Christ|45.3258|-118.0980|disciples|901 Penn Ave|La Grande|OR|97850|(541) 963-2623|http://firstchristianlagrande.org/
+o149993561508542|Mission Assembly of God Church|45.6673|-118.6549|pentecostal|47328 Short Mile Rd|Pendleton|OR|97801|(541) 377-0834|http://www.ag.org/
+o150441171159371|Love International Church|45.9407|-118.3973||412 N Main St|Milton-Freewater|OR|97862|(509) 200-0905
+o156288755347230|Church of The Brethren|45.8148|-118.4250|mennonite|206 S Water St|Weston|OR|97886|(541) 566-3693|http://service.convio.net/notfound.html
+o157680160790749|Grace Baptist Church|45.6610|-118.8128|baptist|2809 SW Goodwin Ave|Pendleton|OR|97801|(541) 276-3031|https://gracebaptistpendleton.aplos.org/
+o159021673160611|Creekside Church|45.6452|-118.8254||1711 SW 44th St|Pendleton|OR|97801|(541) 276-6015|http://www.crkside.org/
+o165410230283426|Life Church|45.4809|-118.8359||222 SW 3rd St|Pilot Rock|OR|97868|(541) 443-2500|http://www.sharelife.church/
+o172311302817014|Faith Bible Church|45.9362|-118.3919|nondenom|102 S Main St|Milton-Freewater|OR|97862|(317) 727-8957
+o175005219202077|Church of the Nazarene|45.6604|-118.8107|nazarene|2801 SW Hailey Ave|Pendleton|OR|97801|(541) 276-6350
+o179094355306301|Assembly of God Weston|45.8138|-118.4249|pentecostal|115 N Water St|Weston|OR|97886|(541) 566-3784
+o180676770355061|Summerville Baptist Church|45.4890|-118.0035|baptist|507 Jefferson St|Summerville|OR|97876|(541) 534-9155|http://www.summervillebaptistchurch.com/
+o192240617903732|Reformation Family Church|45.3358|-118.0936|nondenom|1114 Y Ave|La Grande|OR|97850|(541) 663-0610|https://linktr.ee/reformationfc
+o194752395982659|Bethel Church Pendleton|45.6805|-118.8405||1109 Airport Rd|Pendleton|OR|97801|(541) 276-7559|http://www.ag.org/
+o195478975719081|First Landmark Missionary Baptist Church|45.3284|-118.1007|baptist|1812 1st St|La Grande|OR|97850|(541) 605-0215|http://www.flmbclagrande.com/
+o209590224901803|First Community Church Of God|45.9273|-118.3853|pentecostal|13 SW 8th Ave|Milton Freewater|OR|97862|(541) 861-3733
+o220417993501971|Cornerstone Community|45.6678|-118.7823|nondenom|200 SE Hailey Ave|Pendleton|OR|97801|(541) 276-3987|http://www.cornerstonependleton.com/
+o223013101976737|The Way Church|45.3331|-118.1022||507 Palmer Ave|La Grande|OR|97850|(541) 975-4403|http://www.thewaychurchlagrande.org/
+o227455784823240|Faith Lutheran Church|45.3120|-118.0872|lutheran|104 S 12th St|La Grande|OR|97850|(541) 963-2831|https://www.lgfaithlcms.org
+o236976476697933|Pendleton Lighthouse Church|45.6752|-118.8086||417 NW 21st St|Pendleton|OR|97801|(541) 276-6588|http://pendletonlighthouse.com/
+o23804005727389|Episcopal Church of St James|45.9275|-118.3872|episcopal|719 Pierce St|Milton-Freewater|OR|97862|(541) 938-3739|http://stjamesmiltonfreewater.worpress.com
+o253236782208122|Ingle Chapel Congregational|45.9915|-118.4036|ucc|85372 OR-339|Milton-Freewater|OR|97862|(541) 938-7002|http://www.inglechapel.org/
+o255439100091144|Mountain Life Church|45.3350|-118.0599||10700 S Walton Rd|Island City|OR|97850|(541) 805-0073|http://www.mtnlifechurch.com/
+o258519285724598|Damascus Road Ministries|45.3145|-118.0977||905 C Ave|La Grande|OR|97850|(541) 962-1533|https://www.damascusroadministry.com
+o263405030704229|Grace Presbyterian Church|45.9290|-118.3850|presbyterian|703 S Main St|Milton-Freewater|OR|97862|(541) 938-3842|http://www.pbyofeasternoregon.org
+o26668900261815|Pendleton Baptist Church|45.6531|-118.8150|baptist|3202 SW Nye Ave|Pendleton|OR|97801|(541) 276-7590|https://www.sbc.net/
+o269703674472529|Peace Lutheran Church|45.6740|-118.7962|lutheran|210 NW 9th St|Pendleton|OR|97801|(541) 276-7592|http://www.peaceinpendleton.com/
+o278863182919174|Greasewood Finnish Apostolic Lutheran Church|45.7756|-118.6631|pentecostal||Adams|OR
+o281450357719543|St.Andrews Mission Church Pendleton Oregon Food Oasis|45.6326|-118.6295|catholic|48022 St Andrews Rd|Pendleton|OR|97801
+o34347248679648|First Christian Church|45.9306|-118.3868|disciples|518 S Main St|Milton-Freewater|OR|97862|(541) 938-3854|http://miltonfreewatercc.com/
+o36103520448648|Mt Zion Community Baptist Church|45.6627|-118.7999|baptist|1614 SW Hailey Ave|Pendleton|OR|97801|(541) 276-4081
+o39173276555459|GrandeREACH|45.3422|-118.0455||10200 N McAlister Rd|Island City|OR|97850|(541) 786-6730|https://grandereach.org/
+o40115119745142|First Baptist Church|45.9362|-118.3916|baptist|102 S Main St|Milton-Freewater|OR|97862|(541) 938-7481|http://www.abc-usa.org
+o48452898632367|Hub City Church|45.3282|-118.0944||115 Depot St|La Grande|OR|97850|(734) 645-1200|http://www.hubcitylagrande.com/
+o56160005806186|Valley Christian Center|45.9441|-118.3973||800 N Main St|Milton-Freewater|OR|97862|(541) 938-7161|http://vccag.churchcenter.com/
+o56993672058300|Mission Longhouse|45.6642|-118.6646||Confederated Way|Pendleton|OR|97801
+o7203017704002|Berean Baptist Church|45.6716|-118.7961|baptist|8 NW 9th St|Pendleton|OR|97801|(541) 276-5239|https://youtube.com/@bbc_pendleton_or
+o7463534866684|Pilot Rock Nazarene Church|45.4778|-118.8361|nazarene|589 SW Cedar St|Pilot Rock|OR|97868|(509) 520-1830
+o76188880167295|Pendleton First Assembly of God Church|45.6732|-118.7659|pentecostal|1911 SE Court Ave|Pendleton|OR|97801|(541) 276-6417|http://pendletonfirst.com/
+o7960116166244|Christ Church La Grande|45.3270|-118.0917||1413 Adams Ave|La Grande|OR|97850||http://www.ChristChurchLaGrande.com/
+o81817748090968|Crossroads Community Church|45.3310|-118.1015|nondenom|601 Jefferson Ave|La Grande|OR|97850|(541) 963-4342|https://youtube.com/@crossroadslagrande
+o90137966212249|Bethel Baptist Church|45.9363|-118.3953|baptist|209 SW 1st Ave|Milton-Freewater|OR|97862|(541) 938-3111|http://www.bethelbaptistmf.com/
+o96254715680042|Helix Community Church|45.8503|-118.6579|nondenom|401 Harrison St|Helix|OR|97835|(541) 457-2265
 w1116356183|Camas Bible church|45.1336|-118.9342|nondenom||Ukiah|OR
 w1242709564|Church of The Nazerine|45.6604|-118.8107|||Pendleton|OR
-w1328487124|Saint Francis of Assisi Catholic Church|45.9458|-118.4007|catholic|925 Vining Street|Milton-Freewater|OR|97862|(541) 938-5436
+w1328487124|Saint Francis of Assisi Catholic Church|45.9458|-118.4007|catholic|925 Vining Street|Milton-Freewater|OR|97862|(541) 938-5436|https://masstimes.org/map
 w1328487461|Saint Helen Catholic Church|45.4757|-118.8339|catholic|740 Southwest Birch Street|Pilot Rock|OR|97868|(541) 443-3151
-w1419050524|Saint Andrew Catholic Mission|45.6343|-118.6241|catholic|48022 Saint Andrew's Road|Pendleton|OR|97801|(541) 276-0767
-w251366643|Pendleton Faith Center|45.6736|-118.7877|pentecostal|South Main Street|Pendleton|OR
+w1419050524|Saint Andrew Catholic Mission|45.6343|-118.6241|catholic|48022 Saint Andrew's Road|Pendleton|OR|97801|(541) 276-0767|https://www.mysavings.com
+w251366643|Pendleton Faith Center|45.6736|-118.7877|pentecostal|South Main Street|Pendleton|OR|97801|(541) 276-9569|https://pendletonfaithcenter.com/
 w264052973|The Salvation Army|45.6707|-118.7844|salvation||Pendleton|OR
-w265262192|First Presbyterian Church|45.6711|-118.7895|presbyterian||Pendleton|OR
-w266222001|First United Methodist Church|45.6715|-118.7842|methodist|352 Southeast 2nd Street|Pendelton|OR
-w266225166|Episcopal Church of the Redeemer|45.6724|-118.7856|episcopal||Pendleton|OR
+w265262192|First Presbyterian Church|45.6711|-118.7895|presbyterian|201 SW Dorion Ave|Pendleton|OR|97801|(541) 276-7681|http://www.pendletonpresbyterian.com/
+w266222001|First United Methodist Church|45.6715|-118.7842|methodist|352 Southeast 2nd Street|Pendelton|OR|97801|(541) 276-2616
+w266225166|Episcopal Church of the Redeemer|45.6724|-118.7856|episcopal|241 SE 2nd St|Pendleton|OR|97801|(541) 276-3809|http://www.pendletonepiscopal.org/
 w408450913|Grande Ronde Community Church|45.3293|-118.0902|nondenom|410 Fir Street|La Grande|OR|97850|(541) 963-7410|https://grcommunitychurch.org/
 w408450917|First Presbyterian Church|45.3269|-118.0941|presbyterian|1308 Washington Avenue|La Grande|OR|97850|(541) 963-5114|http://www.fpclagrande.org/
 w415101005|First Christian Church|45.6744|-118.7893|disciples|215 North Main Street|Pendleton|OR|97801|(541) 276-5358|https://www.fccpendleton.org/
-w469896478|Pendleton Church of God|45.6598|-118.8096|pentecostal||Pendleton|OR
+w469896478|Pendleton Church of God|45.6598|-118.8096|pentecostal|712 SW 27th St|Pendleton|OR|97801|(541) 276-1894|http://www.pendletoncog.com/
 w511110354|Community Presbyterian Church|45.4808|-118.8360|presbyterian||Pilot Rock|OR
 w514544417|Ukiah Presbyterian Church|45.1340|-118.9320|presbyterian||Ukiah|OR
-w588519741|Living Word Christian Center|45.6755|-118.8114||401 Northgate|Pendleton|OR|97801||https://www.livingwordcc.com/|Su 10:00; We 18:00
+w588519741|Living Word Christian Center|45.6755|-118.8114||401 Northgate|Pendleton|OR|97801|(541) 278-8082|https://www.livingwordcc.com/|Su 10:00; We 18:00
 w608009310|La Grande First Baptist Church|45.3269|-118.0948|baptist|1702 6th Street|La Grande|OR|97850|(541) 963-3911|https://www.lagrandefbc.org|Su 10:00 "Morning Worship Service"
-w649373897|Calvary Chapel|45.3272|-118.0899|nondenom||La Grande|OR
-w649373906|New Hope Christian Chruch|45.3336|-118.0708|nondenom||La Grande|OR
+w649373897|Calvary Chapel|45.3272|-118.0899|nondenom|1433 Jefferson Ave|La Grande|OR|97850|(541) 963-5884|http://cclagrande.com/
+w649373906|New Hope Christian Chruch|45.3336|-118.0708|nondenom|2630 Bearco Loop|La Grande|OR|97850|(541) 786-5681|http://www.NewHopeLaGrande.com/
 w649611499|NewLife|45.3349|-118.0600|nondenom||Island City|OR
-w649611500|Faith Center|45.3395|-118.0490|pentecostal||Island City|OR
+w649611500|Faith Center|45.3395|-118.0490|pentecostal|10300 S D St|Island City|OR|97850|(541) 963-8063|http://lg4square.com
 w649775553|Our Lady of the Valley Catholic Church|45.3217|-118.0963|catholic|1002 L Avenue|La Grande|OR|97850|(541) 963-7341|https://olvcatholic.org/
 w779417120|Saint Mary Catholic Church|45.6737|-118.7785|catholic|800 Southeast Court Avenue|Pendleton|OR|97801|(541) 276-3615|http://www.stmaryspendleton.org/
 w804790839|Sacred Heart Catholic Church|45.8156|-118.4878|catholic|5th Street|Athena|OR|97813|(541) 276-0767
-w860509848|Pendleton Seventh-day Adventist Church|45.6642|-118.7988|adventist|1401 Southwest Goodwin Place|Pendleton|OR|97801||https://www.pendletonadventist.org/
+w860509848|Pendleton Seventh-day Adventist Church|45.6642|-118.7988|adventist|1401 Southwest Goodwin Place|Pendleton|OR|97801|(541) 276-0882|https://www.pendletonadventist.org/
 w930755917|Pendleton Free Methodist Church|45.6450|-118.8255|methodist|1744 Southwest 44th Street|Pendleton|OR|97801||https://www.pendfmc.org/

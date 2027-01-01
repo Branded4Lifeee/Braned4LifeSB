@@ -1,12 +1,55 @@
-n4634245361|Heppner Christian Church|45.3555|-119.5551|||Heppner|OR
-n4634245364|Seventh Day Adventist Church|45.3584|-119.5574|adventist||Heppner|OR
-n631431173|Crossroads Community|45.7836|-119.2204|||Stanfield|OR
-r7637234|First United Methodist Church;Grace and Mercy Lutheran Church|45.8417|-119.2892|methodist|191 East Gladys Avenue|Hermiston|OR|97838|(541) 289-4535||Su 11:00; Su 08:45
-w1051382045|Living Faith Church|45.8502|-119.2582||1161 Diagonal Road|Hermiston|OR|97838|(541) 567-4486
-w1324256645|Saint William Catholic Church|45.5011|-119.8256|catholic|110 Main Street|Ione|OR|97843|(541) 676-9462
-w1328486366|Our Lady of Guadalupe Catholic Church|45.8288|-119.6860|catholic|78922 Olson Road Southeast|Boardman|OR|97818|(541) 481-2024
+n4634245361|Heppner Christian Church|45.3555|-119.5551||293 NW Gale St|Heppner|OR|97836|(541) 676-9209|http://www.heppnerchamber.com/organizations/189
+n4634245364|Seventh Day Adventist Church|45.3584|-119.5574|adventist|560 Minor St|Heppner|OR|97836|(541) 701-9732|http://www.heppneradventist.org/
+n631431173|Crossroads Community|45.7836|-119.2204|nondenom|350 NW Sherman St|Stanfield|OR|97875|(541) 449-3434|https://www.walmart.com/registry/RR/2ecb960d-c374-4e07-86a9-eb4c5ac68dea
+o105119953474161|Echo Community Church|45.7429|-119.1949|nondenom|21 N Bonanza St|Echo|OR|97826|(541) 376-8108
+o122780928254156|Ione Community Church|45.5015|-119.8232|nondenom|375 E Main St|Ione|OR|97843|(541) 422-7530|http://ionecommunitychurch.org/
+o123887066985265|Solid Rock Community Church|45.8405|-119.2929|nondenom|140 SW 2nd St|Hermiston|OR|97838|(541) 567-6937|http://www.northwestdistrict.org/
+o129038783583088|Lexington Reformed Baptist Church|45.4452|-119.6879|baptist|210 Water St|Lexington|OR|97839|(541) 975-3161
+o132236572926080|Bethlehem Lutheran Church|45.8369|-119.3009|lutheran|515 SW 7th St|Hermiston|OR|97838|(541) 567-6811|http://www.bethlehemhermiston.org/
+o133133851232549|Landmark Missionary Baptist Church|45.8477|-119.2891|baptist|125 E Beech Ave|Hermiston|OR|97838|(541) 567-3232|https://www.youtube.com/@LegacyPianoHymns
+o133919542455907|Iglesia cristiana en espanol Fuente De Vida Hermiston|45.8489|-119.2878||225 E Dogwood Ave|Hermiston|OR|97838|(541) 571-1351||||es
+o139414617412621|Hermiston SDA Church|45.8348|-119.3045|adventist|855 W Highland Ave|Hermiston|OR|97838|(541) 567-8241|http://www.hermistonadventist.org/
+o147345720208376|Presbyterian Church|45.9130|-119.3516|presbyterian|14 Martin Dr|Umatilla|OR|97882|(541) 922-3250
+o148929809882936|St John's Episcopal Church|45.8415|-119.2803|episcopal|665 E Gladys Ave|Hermiston|OR|97838|(541) 567-6672|https://sites.google.com/site/stjohnsecusa/
+o150149445936768|Desert Rose Ministries|45.8402|-119.2831||512 E Main St|Hermiston|OR|97838|(541) 667-9566|http://www.desertroseministry.com
+o166859768499249|Trinity Lutheran Church|45.8394|-119.2964|lutheran|485 W Locust Ave|Hermiston|OR|97838|(541) 567-6471|https://trinitylutheranhermiston.com/
+o179014162379816|Victory Lighthouse Church|45.8572|-119.2687||1940 NE 10th St|Hermiston|OR|97838|(541) 567-4494|http://www.upci.org
+o181789369955445|Boardman Community Church|45.8405|-119.7071|nondenom|300 2nd St NW|Boardman|OR|97818|(541) 656-6918|http://www.boardmancommunitychurch.com/
+o184214715314887|Iglesiaadventistadehermiston|45.8363|-119.2841|adventist|440 E Pine Ave|Hermiston|OR|97838|(541) 567-7753|https://iasdhermiston.wixsite.com/sdachurch
+o184752006614290|Cowboy Church USR|45.8826|-119.2967||81012 N Highway 395|Hermiston|OR|97838|(541) 571-5580
+o191839091694139|First Christian Church|45.8344|-119.3023|disciples|775 W Highland Ave|Hermiston|OR|97838|(541) 567-3013|http://hermistonfcc.com/
+o196770575123953|Grace Baptist Church|45.8367|-119.3104|baptist|555 SW 11th St|Hermiston|OR|97838|(541) 567-9497|https://www.sbc.net/
+o197085363292674|Templo Fe, Esperanza y Amor|45.8483|-119.2916||70 W Cherry Ave #1015|Hermiston|OR|97838|(541) 564-7977|http://www.templofe.com/|||es
+o199367755238880|Iglesia Apostolica De La Fe|45.8637|-119.2914|pentecostal|2415 N 1st St|Hermiston|OR|97838|(509) 619-9203||||es
+o207941754164810|Cornerstone Baptist Church|45.8406|-119.2890|baptist|193 E Main St|Hermiston|OR|97838|(541) 203-0109|https://www.cornerstonehermiston.org/
+o207966741857993|ZEAL Church|45.8393|-119.2794|pentecostal|730 E Hurlburt Ave|Hermiston|OR|97838|(541) 567-5831|https://lnk.bio/wearezealchurch
+o212598169853299|All Saints Episcopal Church|45.3573|-119.5540|episcopal|140 Church St|Heppner|OR|97836|(541) 676-9970
+o213489315067893|The Sovereign Ecclesia|45.8803|-119.2961||80866 N Highway 395|Hermiston|OR|97838|(541) 656-8186|http://www.thesovereignecclesia.com/
+o217816407954120|HermNaz Youth|45.8392|-119.3182|nazarene|1520 W Orchard Ave|Hermiston|OR|97838|(541) 567-3677|http://www.hermistonnazarene.org
+o236960235669835|Oasis Vineyard Church|45.8301|-119.2785|nondenom|1255 S Hwy 395|Hermiston|OR|97838|(541) 303-1102|http://www.oasisvineyard.us/
+o24251967156833|Mision Iglesia Evangelica Pentecostes Eben-Ezer|45.8405|-119.3013|pentecostal|715 W Hermiston Ave|Hermiston|OR|97838|(541) 371-7764||||es
+o27244372985970|Faith Presbyterian Church|45.8343|-119.2738|presbyterian|1005 SE 9th St|Hermiston|OR|97838|(541) 567-9642|http://faith-presbyterian.org/
+o278875002400180|Church of Christ West Side|45.8389|-119.3295|churchofchrist|2185 W Orchard Ave|Hermiston|OR|97838|(541) 567-0743|http://www.churchofchristhermiston.org
+o279786435035223|Valby Lutheran Church|45.3165|-119.8420|lutheran|60492 Valby Rd|Ione|OR|97843|(541) 422-7515
+o35173978887332|Willow Creek Baptist Church|45.3584|-119.5574|baptist|560 Minor St|Heppner|OR|97836|(541) 219-2316|https://sites.google.com/wcbcheppner.org/wcbch
+o39029858491757|Lutheran Church Hope & Valby Parrish|45.3480|-119.5470|lutheran|675 S Alfalfa St|Heppner|OR|97836|(541) 676-9970|https://www.allsaintsandhope.org
+o44114183083866|Iglesia Bautista Fundamental de Hermiston|45.8403|-119.2837|baptist|480 E Main St|Hermiston|OR|97838|(541) 571-6822||||es
+o48225531626377|Christian Life Center|45.3619|-119.5615||535 Morgan St|Heppner|OR|97836|(541) 310-0022|http://www.clc-church.com
+o50715406669257|Irrigon Seventh-day Adventist Church|45.8963|-119.5014|adventist|205 Tumbleweed Blvd|Irrigon|OR|97844|(541) 922-3895|http://www.irrigonadventist.org/
+o53792120074374|Rekindle Church|45.8364|-119.2842||440 E Pine Ave|Hermiston|OR|97838|(509) 845-6797|http://Myrekindle.com/
+o61784900589674|Family Worship Center|45.8983|-119.4912|pentecostal|330 8th St NE|Irrigon|OR|97844|(541) 922-3054|http://www.irrigonfwc.org/
+o62721884184336|Hermiston Christian Center|45.8343|-119.3229||1825 W Highland Ave|Hermiston|OR|97838|(541) 567-3480|https://linktr.ee/hcc_hermiston
+o72947487283018|New Hope Community Church|45.8279|-119.2782|nondenom|1350 S Hwy 395|Hermiston|OR|97838|(541) 567-8441|http://www.newhopeon395.com/
+o82657777499764|The Country Church|45.8674|-119.2192||32742 Diagonal Blvd|Hermiston|OR|97838|(541) 564-0305
+o93113544432965|Stanfield Baptist Church|45.7832|-119.2152|baptist|310 E Wheeler Ave|Stanfield|OR|97875|(541) 449-3313|http://www.stanfieldbaptist.com
+o94453246213621|The King's Garden Church|45.8297|-119.7037|baptist|200 Willow Fork Dr SW|Boardman|OR|97818|(541) 481-9437|http://www.boardmanchurch.org/
+o97379550607132|Asamblea Apostólica De Harrisonburg Virginia|45.8457|-119.2829||2540 N Valley Pike|Harrisonburg|VA|22802|(540) 820-6400|http://apostolicassemblytemplolahermosa.webs.com|||es
+r7637234|First United Methodist Church;Grace and Mercy Lutheran Church|45.8417|-119.2892|methodist|191 East Gladys Avenue|Hermiston|OR|97838|(541) 289-4535|http://graceandmercylutheran.org/|Su 11:00; Su 08:45
+w1051382045|Living Faith Church|45.8502|-119.2582||1161 Diagonal Road|Hermiston|OR|97838|(541) 567-4486|https://linktr.ee/lfyhermiston
+w1324256645|Saint William Catholic Church|45.5011|-119.8256|catholic|110 Main Street|Ione|OR|97843|(541) 676-9462|http://www.saintpatschurch.com/
+w1328486366|Our Lady of Guadalupe Catholic Church|45.8288|-119.6860|catholic|78922 Olson Road Southeast|Boardman|OR|97818|(541) 481-2024|https://www.yellowpagesgoesgreen.org/Boardman-OR/Our
 w1362356836|Paterson Community Church|45.9408|-119.6025|nondenom||Irrigon|WA
-w362667928|Assembly of God Church|45.9176|-119.3394|pentecostal||Umatilla|OR
+w362667928|Assembly of God Church|45.9176|-119.3394|pentecostal|710 L St|Umatilla|OR|97882|(541) 922-3462|https://assembly-of-god-church-of-umatilla.hub.biz
 w469023593|Heppner United Methodist Church|45.3577|-119.5546|methodist||Heppner|OR
-w778460544|Our Lady of Angels Catholic Church|45.8403|-119.2977|catholic|565 West Hermiston Avenue|Hermiston|OR|97838|(541) 567-5812
+w778460544|Our Lady of Angels Catholic Church|45.8403|-119.2977|catholic|565 West Hermiston Avenue|Hermiston|OR|97838|(541) 567-5812|http://www.ourladyofangelscc.org/
 w804809244|Saint Patrick Catholic Church|45.3580|-119.5551|catholic|525 Gale Street|Heppner|OR|97836|(541) 676-9462|https://www.saintpatschurch.com/

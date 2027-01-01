@@ -1,17 +1,62 @@
-n10233867836|St. Edwin's Catholic Church|47.2940|-101.0305|catholic||Washburn|ND
-n10233867849|Western Baptist Church|47.2920|-101.0302|baptist||Washburn|ND
-n10233867850|First Lutheran Church|47.2902|-101.0272|lutheran||Washburn|ND
+n10233867836|St. Edwin's Catholic Church|47.2940|-101.0305|catholic|906 Northgate Rd|Washburn|ND|58577|(701) 462-3340|https://centralmcleansaints.com/
+n10233867849|Western Baptist Church|47.2920|-101.0302|baptist|414 5th Ave|Washburn|ND|58577|(701) 462-3521|http://www.washburnnd.com/
+n10233867850|First Lutheran Church|47.2902|-101.0272|lutheran|709 5th Ave|Washburn|ND|58577|(701) 462-3775|http://flcwashburn.com/
 n357752407|Banner Church|47.7033|-101.5902|||Garrison|ND
 n357757217|Mount Zion Church|47.7461|-101.6993|||White Shield|ND
 n357759147|Saint Johns Church|47.3711|-101.9396|||Zap|ND
-n357759515|Saint Pauls Church|47.4297|-101.4979|||Pick City|ND
+n357759515|Saint Pauls Church|47.4297|-101.4979|lutheran||Pick City|ND
 n357759563|Saint Peters Church|47.6747|-101.6535|||White Shield|ND
-n357762577|Trinity Church|47.4880|-101.5057|||Pick City|ND
+n357762577|Trinity Church|47.4880|-101.5057|lutheran|540 45th Ave NW|Pick City|ND|58545|(701) 442-3409
 n357764630|Spring Lake Church|47.9286|-101.4254|||Minot|ND
+o104402981912|Birka Lutheran Church|47.3571|-101.2270|lutheran|3297 4th St SW|Washburn|ND|58577
+o111201896313523|St Nicholas Catholic Church|47.6537|-101.4145|catholic|235 2nd St NE|Garrison|ND|58540|(701) 463-2327|http://www.stnicholaschurchgarrison.com
+o112020952109131|Immanuel Baptist Church|47.2682|-101.7691|baptist|400 Sunny Dr|Beulah|ND|58523|(701) 873-4177|http://ibcbeulah.com/
+o113756216961502|Garrison Church of God|47.6596|-101.4146|pentecostal|235 Hancock Way|Garrison|ND|58540|(701) 463-2813
+o116289129371944|St. Matthew Lutheran Church|47.2957|-101.6280|lutheran|302 3rd St NW|Hazen|ND|58545|(701) 748-2680|http://www.stmatthewhazen.org/giveplus/
+o121419535683363|Calvary Church|47.9199|-101.6770|presbyterian|641 Fredern St|Ryder|ND|58779|(701) 758-2221|http://www.northernplainspresbytery.com
+o123437215279345|Peace Lutheran Church|47.2989|-101.6235|lutheran|520 Central Ave N|Hazen|ND|58545|(701) 748-2150|https://www.plchazen.org
+o127866742465439|First Baptist Church|47.8670|-101.2560|baptist|2401 359th Ave SE|Max|ND|58759|(701) 679-2713|http://www.abc-usa.org
+o131693528190000|Cornerstone Community Church|47.8390|-101.9366|nondenom||Harvey|ND||(701) 324-4261|http://www.cornerstoneharvey.org/
+o135923658818568|Augustana Lutheran Church|47.4537|-101.1390|lutheran|505 3rd St|Underwood|ND|58576|(701) 442-5280|https://sites.google.com/view/augustana-underwood/home
+o137081860451230|New Bethel Congregational Church|47.2939|-101.6472|ucc|18 13th Ave SW|Hazen|ND|58545|(701) 748-2436
+o137423853908220|New Life Worship Center|47.2706|-101.7839||416 7th St NW|Beulah|ND|58523|(701) 707-9852|http://thenewlifenetwork.com/
+o138946363109692|Assembly Of God|47.6475|-101.4132|pentecostal|209 Trooper Ave|Garrison|ND|58540|(701) 463-7462|http://www.ag.org
+o140138053691786|Peace Lutheran Church|47.6571|-101.4208|lutheran|505 2nd St NW|Garrison|ND|58540|(701) 463-2073
+o15007144823560|Churches & Parsonages|47.2945|-101.0308||906 Northgate Rd|Washburn|ND|58577|(701) 462-3340
+o163797585332126|St Joseph's Catholic Church|47.2666|-101.7772|catholic|115 3rd St NE|Beulah|ND|58523|(701) 873-5397|http://www.bismarckdiocese.com/
+o168596603465829|St Matthew Lutheran Church|47.8217|-101.2958|lutheran|313 Main St|Max|ND|58759|(701) 679-2755
+o170251530244945|St Paul Lutheran Church|47.6582|-101.4085|lutheran|622 5th Ave NE|Garrison|ND|58540|(701) 463-2019|https://stpaulgarrisonnd.com/
+o170734732045229|United Methodist Church|47.2961|-101.0212|methodist|1002 John Wesley Ln|Washburn|ND|58577|(701) 462-3220|http://www.umc.org
+o181694280673703|Cornerstone Baptist Church|47.2434|-101.7844|baptist|1720 Cottontail Dr|Beulah|ND|58523|(701) 873-2683|http://www.beulahNDchurch.com/
+o18673677893908|Center United Methodist Church|47.1165|-101.3001|methodist|1st St E|Center|ND|58530|(701) 794-3245
+o187219793273850|St. Bonaventure's Church|47.4539|-101.1409||503 Grant Ave|Underwood|ND|58576|(701) 442-5229|http://centralmcleansaints.com
+o199402500948946|First Congregational Church UCC|47.6538|-101.4161|ucc|35 2nd Ave NE|Garrison|ND|58540|(701) 463-2514|http://firstcongregationalchurch79.placeweb.site
+o199767364182143|St. Martin's Catholic Church|47.1177|-101.2955|catholic|322 2nd St E|Center|ND|58530|(701) 794-3601
+o206656036487501|Faith Evangelical|47.4587|-101.1423||402 County Road 14|Underwood|ND|58576|(701) 442-5333|http://www.faithevangelicalunderwood.org/
+o214805457660037|St Peters Lutheran Church|47.1117|-101.4265|lutheran|2095 44th Ave SW|New Salem|ND|58563|(701) 794-8705|http://stpeterzion.org/
+o22405462920556|St. Paul Lutheran Church|47.1151|-101.2967|lutheran|102 Butte Ave|Center|ND|58530|(701) 794-3166|http://www.splccenter.com
+o231268872815456|St Martin's Catholic Church|47.2932|-101.6280|catholic|101 3rd Ave SW|Hazen|ND|58545|(701) 748-2121|https://saints2b.org/staff
+o234015265530144|Lighthouse Assembly of God|47.3141|-101.3842|pentecostal|104 South Ave|Stanton|ND|58571|(701) 745-3766|http://www.ag.org/
+o237387024654879|Churches & Parsonages|47.2822|-101.7812|lutheran|200 19th St NW|Beulah|ND|58523|(701) 873-5650|http://www.princeofpeacebeulah.org
+o243735361700921|Hazen Methodist Church|47.2958|-101.6229|methodist|2 3rd St NE|Hazen|ND|58545|(701) 748-2339|http://umc.org
+o247480416771585|Concordia Lutheran Church|47.2709|-101.7727|lutheran|801 Beacon Ln|Beulah|ND|58523|(701) 873-4388|http://www.concordiabeulah.org/
+o253045308920420|English Lutheran Church|47.2948|-101.6260|lutheran|146 Main St W|Hazen|ND|58545|(701) 748-2480|http://elchazen.weebly.com/
+o255008685986263|Trinity Lutheran Church|47.8563|-101.5012|lutheran|221 Prairie St|Douglas|ND|58735|(701) 529-4421
+o25878515676115|Cornerstone Community Fellowship|47.3056|-101.6295||404 Divide St|Hazen|ND|58545|(701) 748-3473|https://cornerstonecommunityfellowship.org
+o280622556311461|Grace Evangelical Free Church|47.2828|-101.7806||2012 Central Ave N|Beulah|ND|58523|(701) 873-5430|http://www.graceefree.com
+o29293146970552|St John's Lutheran Church|47.4559|-101.1427|lutheran|213 Summit St|Underwood|ND|58576|(701) 442-5467|http://stjohnslutheranchurch60.placeweb.site
+o30876192728824|Concordia Lutheran Church|47.8294|-101.0792|lutheran|309 Highway St|Benedict|ND|58716|(701) 861-9915
+o34341519938305|Our Savior Lutheran Church|47.8209|-101.2985|lutheran|504 Carvell St|Max|ND|58759|(701) 861-9915
+o42695412989095|Truth Community Church|47.2668|-101.7810|nondenom|220 3rd St NW|Beulah|ND|58523|(701) 873-2910|https://truthcc.org/
+o51937343830740|Prairie View Church of God|47.2841|-101.7817|pentecostal|2200 2nd Ave NW|Beulah|ND|58523|(701) 873-5444|https://prairieview.church/
+o54203323271773|St. Paul's Lutheran Church, Riverdale, ND|47.5019|-101.3716|lutheran|3RD St|Riverdale|ND|58565|(701) 654-7598
+o56105851110683|Faith Evangelical Church|47.2716|-101.0490||406 County Road 14|Underwood|ND|58576|(844) 760-4894|http://www.faithevangelicalunderwood.org/
+o85474745480827|Hazen Christian Fellowship|47.2930|-101.6440||102 12th Ave NW|Hazen|ND|58545|(701) 748-2002|http://www.hazenchristianfellowship.com
+o87138990712254|Beulah Faith Community Church of the Nazarene|47.2740|-101.7652|nazarene|1107 Parkway Dr|Beulah|ND|58523|(701) 873-5630|http://www.beulahnazarene.com/
 w690941719|Bible Church|47.4443|-101.2281|nondenom||Underwood|ND
 w690941744|Birka Church|47.3574|-101.2484|||Stanton|ND
 w800860114|Lutheran Church|47.9669|-101.9574|lutheran||Plaza|ND
-w800860443|St. Elizabeth|47.9630|-101.8065|catholic||Makoti|ND
+w800860443|St. Elizabeth|47.9630|-101.8065|catholic|120 4th Ave|Makoti|ND|58756|(701) 862-3484
 w802563136|Immanuel Church|47.7315|-101.7972|||White Shield|ND
 w802592128|Saint Pauls Church|47.5881|-101.8655|||White Shield|ND
-w918315869|Zion Lutheran Church of Beulah|47.2691|-101.7785|lutheran||Beulah|ND||||We 19:00-20:00; Su 09:00-10:00
+w918315869|Zion Lutheran Church of Beulah|47.2691|-101.7785|lutheran|112 5th St NW|Beulah|ND|58523|(701) 873-4397|https://www.zionlutheranbeulah.com/|We 19:00-20:00; Su 09:00-10:00

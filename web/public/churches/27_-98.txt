@@ -1,156 +1,526 @@
-n11982900869|Immaculate Conception Church|27.9743|-97.4018|catholic||Taft|TX
-n12752859228|Our Lady of Guadalupe Church|27.2212|-97.7908|catholic||Sarita|TX
-n12762617316|St. Michael the Archangel Catholic Church|27.8041|-97.7971|catholic||Banquete|TX
-n13738440078|Our Lady of Mt Caramel Catholic Church|27.8797|-97.3266|catholic||Portland|TX|||https://olmcportland.com/
-n14064743897|Nuestra Señora de San Juan de los Lagos, Madre de Iglesia Catholic Church|27.7268|-97.4472|catholic|1775 Frio Street|Corpus Christi|TX|||||w|es
+n11982900869|Immaculate Conception Church|27.9743|-97.4018|catholic|120 E Escobedo St #2633|Taft|TX|78390|(361) 528-2626|http://icgrandprairie.org
+n12752859228|Our Lady of Guadalupe Church|27.2212|-97.7908|catholic|103 S Main St|Sarita|TX|78385|(361) 294-5350|http://www.churchangel.com/church/Our-Lady-Of-Guadalupe-423262.htm
+n12762617316|St. Michael the Archangel Catholic Church|27.8041|-97.7971|catholic|4317 Fourth St|Banquete|TX|78339|(361) 387-8371|http://www.diocesecc.org/index.cfm
+n13738440078|Our Lady of Mt Caramel Catholic Church|27.8797|-97.3266|catholic|702 W Broadway Ave|Portland|TX|78374|(361) 643-1049|https://olmcportland.com/
+n14064743897|Nuestra Señora de San Juan de los Lagos, Madre de Iglesia Catholic Church|27.7268|-97.4472|catholic|1775 Frio Street|Corpus Christi|TX|78417|(361) 852-0249|http://www.diocesecc.org/index.cfm||w|es
 n2698713293|Most Previous Blood Catholic Church|27.7039|-97.4200|catholic|3502 Saratoga Boulevard|Corpus Christi|TX|78415|(361) 854-3800|https://www.mpbchurch.org/
-n2776577647|St. Johns United Methodist Church|27.7212|-97.3528|methodist||Corpus Christi|TX
+n2776577647|St. Johns United Methodist Church|27.7212|-97.3528|methodist|5300 S Alameda St|Corpus Christi|TX|78412|(361) 991-4342|http://www.sjmethodist.com/
 n356720543|Saint Anthony Church|27.7827|-97.5943|||Robstown|TX
 n356818054|Apostolic Temple Church|27.9334|-97.1508|pentecostal||Aransas Pass|TX
 n356818059|First Assembly of God Church|27.9097|-97.1425|pentecostal||Aransas Pass|TX
-n356818087|Faith Mission Church of God in Christ|27.9128|-97.1422|pentecostal||Aransas Pass|TX
-n356834602|University Baptist Church|27.5291|-97.8777|baptist||Kingsville|TX
-n356835454|El Buen Pastor United Methodist Church|27.7696|-97.4036|methodist||Corpus Christi|TX
-n356835458|Iglesia Metodista Unida Church|27.7934|-97.4078|methodist||Corpus Christi|TX||||||es
-n356835462|Oak Park United Methodist Church|27.8003|-97.4350|methodist||Corpus Christi|TX
-n356835468|Saint Peters by the Sea Methodist Church|27.6590|-97.2872|methodist||Corpus Christi|TX
-n356835483|Marantha Pentecostal Church|27.7877|-97.4362|pentecostal||Corpus Christi|TX
+n356818087|Faith Mission Church of God in Christ|27.9128|-97.1422|pentecostal|514 N Rife St|Aransas Pass|TX|78336|(361) 758-5260|http://www.faithmissionchurch.org
+n356834602|University Baptist Church|27.5291|-97.8777|baptist|1324 N Armstrong Ave|Kingsville|TX|78363|(361) 592-4143|http://www.ubckingsville.com
+n356835454|El Buen Pastor United Methodist Church|27.7696|-97.4036|methodist|1762 15th St|Corpus Christi|TX|78404|(361) 884-9703|http://www.umc.org/
+n356835458|Iglesia Metodista Unida Church|27.7934|-97.4078|methodist|1610 Comanche St|Corpus Christi|TX|78401|(361) 882-9533|http://www.kelseymemorial.org/|||es
+n356835462|Oak Park United Methodist Church|27.8003|-97.4350|methodist|878 Oak Park Ave|Corpus Christi|TX|78408|(361) 882-7715|http://umc.org
+n356835468|Saint Peters by the Sea Methodist Church|27.6590|-97.2872|methodist|1541 Waldron Rd|Corpus Christi|TX|78418|(361) 937-1456|https://www.stpetersbytheseacorpuschristi.org/
+n356835483|Marantha Pentecostal Church|27.7877|-97.4362|pentecostal|210 Old Robstown Rd|Corpus Christi|TX|78408|(361) 882-4778
 n356835488|Monte Sion Pentecostal Church|27.7803|-97.4336|pentecostal||Corpus Christi|TX
 n356835492|Pentecostal Holiness Church|27.7772|-97.4180|pentecostal||Corpus Christi|TX
-n356835496|El Divino Salvador Presbyterian Church|27.7620|-97.4222|presbyterian||Corpus Christi|TX
-n356835501|First Presbyterian Manse Church|27.7911|-97.6686|presbyterian||Robstown|TX
-n356835509|Jackson Woods Presbyterian Church|27.8420|-97.5730|presbyterian||Corpus Christi|TX
-n356835518|Parkway Presbyterian Church|27.7478|-97.3787|presbyterian||Corpus Christi|TX
+n356835496|El Divino Salvador Presbyterian Church|27.7620|-97.4222|presbyterian|2438 Belton St|Corpus Christi|TX|78416|(361) 884-7141|http://www.eldivinosalvador.org/
+n356835501|First Presbyterian Manse Church|27.7911|-97.6686|presbyterian|115 E Ave B|Robstown|TX|78380|(361) 737-6009
+n356835509|Jackson Woods Presbyterian Church|27.8420|-97.5730|presbyterian|10500 Stonewall Blvd|Corpus Christi|TX|78410|(361) 241-3205|https://www.facebook.com/JacksonWoodsPresbyterianChurch/
+n356835518|Parkway Presbyterian Church|27.7478|-97.3787|presbyterian|3707 Santa Fe St|Corpus Christi|TX|78411|(361) 852-7349|https://www.instagram.com/parkway_presbyterian_cc/
 n356835527|Seventh Day Church of God|27.7642|-97.4628|pentecostal||Corpus Christi|TX
 n356835531|Arlington Heights Community Church|27.8275|-97.5511|nondenom||Corpus Christi|TX
 n356835535|Chapel of Spiritual Light Church|27.7803|-97.3980|||Corpus Christi|TX
 n356835543|Society of Our Lady Church|27.7942|-97.6686|||Robstown|TX
 n356835551|Turcotte Piper Chapel Church|27.5848|-97.7986|||Bishop|TX
 n356835619|Parkside Church of God|27.7373|-97.4075|pentecostal||Corpus Christi|TX
-n356835624|Greater Shiloh Church of God in Christ|27.7531|-97.4542|pentecostal||Corpus Christi|TX
+n356835624|Greater Shiloh Church of God in Christ|27.7531|-97.4542|pentecostal|1901 Cliff Maus Dr|Corpus Christi|TX|78416|(361) 855-9886|https://greater-shiloh-church-of-god-in-christ-tx.hub.biz/
 n356835628|Hatch Street Church of God in Christ|27.8047|-97.4100|pentecostal||Corpus Christi|TX
 n356835632|James Chapel Church of God in Christ|27.7859|-97.4111|pentecostal||Corpus Christi|TX
-n356835650|Saint Bartholomews Episcopal Church|27.7214|-97.3615|episcopal||Corpus Christi|TX
+n356835650|Saint Bartholomews Episcopal Church|27.7214|-97.3615|episcopal|622 Airline Rd|Corpus Christi|TX|78412|(361) 991-2954|http://www.stbartcc.org/
 n356835658|Saint Thomas and Martin Episcopal Church|27.7995|-97.4380|episcopal||Corpus Christi|TX
-n356835662|Trinity by the Sea Episcopal Church|27.8272|-97.0623|episcopal||Port Aransas|TX
+n356835662|Trinity by the Sea Episcopal Church|27.8272|-97.0623|episcopal|433 Trojan St|Port Aransas|TX|78373|(361) 749-6449|http://www.trinitybythesea.org/
 n356835675|Abiding Savior Lutheran Church|27.7221|-97.3899|lutheran||Corpus Christi|TX
 n356835679|Christ Lutheran Church|27.7589|-97.4126|lutheran||Corpus Christi|TX
-n356835683|Gethsemane Lutheran Church|27.7173|-97.4133|lutheran||Corpus Christi|TX
-n356835687|Lord of Life Lutheran Church|27.6717|-97.2986|lutheran||Corpus Christi|TX
-n356835698|Resurrection Lutheran Church|27.8289|-97.5563|lutheran||Corpus Christi|TX
-n356835705|Mcardle Road Baptist Church|27.7211|-97.3883|baptist||Corpus Christi|TX
+n356835683|Gethsemane Lutheran Church|27.7173|-97.4133|lutheran|3434 Holly Rd|Corpus Christi|TX|78415|(361) 693-5444|http://www.gethluthcc.org/
+n356835687|Lord of Life Lutheran Church|27.6717|-97.2986|lutheran|1317 Flour Bluff Dr|Corpus Christi|TX|78418|(361) 937-8158
+n356835698|Resurrection Lutheran Church|27.8289|-97.5563|lutheran|201 Princess Dr|Corpus Christi|TX|78410|(361) 504-4008|http://corpus.clclutheran.org/
+n356835705|Mcardle Road Baptist Church|27.7211|-97.3883|baptist|4326 McArdle Rd|Corpus Christi|TX|78411|(361) 208-2887|http://www.cckpc.org/
 n356835718|Morgan Avenue Baptist Church|27.7786|-97.4061|baptist||Corpus Christi|TX
-n356835734|Mount Zion Missionary Baptist Church|27.7936|-97.6592|baptist||Robstown|TX
-n356835741|New Hope Independent Baptist Church|27.7037|-97.3529|baptist||Corpus Christi|TX
-n356835747|New Hope Missionary Baptist Church|27.5884|-97.8067|baptist||Bishop|TX
+n356835734|Mount Zion Missionary Baptist Church|27.7936|-97.6592|baptist|730 E Ave F|Robstown|TX|78380|(361) 387-3300|http://mtzionmissionarybaptistchurchofzioncity.com
+n356835741|New Hope Independent Baptist Church|27.7037|-97.3529|baptist|6402 McArdle Rd|Corpus Christi|TX|78412|(361) 991-1789|http://newhopecorpus.com/
+n356835747|New Hope Missionary Baptist Church|27.5884|-97.8067|baptist|614 W Third St N Ave G|Bishop|TX|78343
 n356835752|Primera Iglesia Bautista of Flour Bluff Church|27.6581|-97.2917|baptist||Corpus Christi|TX||||||es
 n356835756|Primitive Baptist Church|27.8359|-97.5978|baptist||Robstown|TX
 n356835761|Prince of Peace Baptist Mission Church|27.8000|-97.4625|baptist||Corpus Christi|TX
 n356835766|Rising Star Baptist Church|27.7489|-97.4480|baptist||Corpus Christi|TX
-n356835770|South Crest Baptist Church|27.7281|-97.4043|baptist||Corpus Christi|TX
+n356835770|South Crest Baptist Church|27.7281|-97.4043|baptist|4909 Carroll Ln|Corpus Christi|TX|78415|(361) 853-9758|https://southcrest.org
 n356835776|Star of Zion Baptist Church|27.7936|-97.6597|baptist||Robstown|TX
 n356835780|Templo Baptist Church|27.7790|-97.4361|baptist||Corpus Christi|TX||||||es
-n356835783|True Faith Baptist Church|27.7509|-97.4408|baptist||Corpus Christi|TX
-n356835788|Waldron Road Baptist Church|27.6539|-97.2914|baptist||Corpus Christi|TX
-n356835792|West Heights Baptist Church|27.7959|-97.4411|baptist||Corpus Christi|TX
-n356835796|Windsor Park Baptist Church|27.7266|-97.3673|baptist||Corpus Christi|TX
+n356835783|True Faith Baptist Church|27.7509|-97.4408|baptist|4605 Columbia St|Corpus Christi|TX|78416|(361) 853-2842|https://true-faith-baptist-church-tx-1.hub.biz/
+n356835788|Waldron Road Baptist Church|27.6539|-97.2914|baptist|2042 Waldron Rd|Corpus Christi|TX|78418|(361) 937-3772|http://wrbc.cc/
+n356835792|West Heights Baptist Church|27.7959|-97.4411|baptist||Corpus Christi|TX|78408|(361) 883-7534
+n356835796|Windsor Park Baptist Church|27.7266|-97.3673|baptist|517 Sheridan Dr|Corpus Christi|TX|78412|(361) 992-5788|https://windsorparkcc.com/
 n356835804|Zion Memorial Baptist Church|27.8381|-97.5692|baptist||Corpus Christi|TX
 n356835809|Christs Church of Corpus Christi|27.7153|-97.4207|||Corpus Christi|TX
-n356835813|Our Lady of the Pillar Church|27.7567|-97.4419|catholic||Corpus Christi|TX
-n356835818|Our Lady of the Rosary Church|27.8025|-97.5203|catholic||Corpus Christi|TX
-n356835822|Perpetual Help Catholic Church|27.7027|-97.3671|catholic||Corpus Christi|TX
-n356835826|Saint Andrew by the Sea Catholic Church|27.5896|-97.2250|catholic||Corpus Christi|TX
-n356835830|Saint Cyril and Methodius Church|27.7289|-97.4122|||Corpus Christi|TX
-n356835834|Saint James Catholic Church|27.5896|-97.8066|catholic||Bishop|TX
-n356835837|Saint Josephs Catholic Church|27.7842|-97.4133|catholic||Corpus Christi|TX
-n356835846|Saint Theresa Church|27.8109|-97.4705|||Corpus Christi|TX
+n356835813|Our Lady of the Pillar Church|27.7567|-97.4419|catholic|1101 Bloomington St|Corpus Christi|TX|78416|(361) 852-6327|http://ourladyofcc.org/
+n356835818|Our Lady of the Rosary Church|27.8025|-97.5203|catholic|1123 Main Dr|Corpus Christi|TX|78409|(361) 241-2004|http://ourladyoftherosarycc.com/
+n356835822|Perpetual Help Catholic Church|27.7027|-97.3671|catholic|5830 Williams Dr|Corpus Christi|TX|78412|(361) 991-7891|http://olphcctx.org/
+n356835826|Saint Andrew by the Sea Catholic Church|27.5896|-97.2250|catholic|14238 Encantada Ave|Corpus Christi|TX|78418|(361) 949-7193|http://standrewcctx.org/
+n356835830|Saint Cyril and Methodius Church|27.7289|-97.4122|catholic|3210 S Padre Island Dr|Corpus Christi|TX|78415|(361) 853-7371|http://sscmc.org/
+n356835834|Saint James Catholic Church|27.5896|-97.8066|catholic|603 W 3rd St|Bishop|TX|78343|(361) 584-3250|http://stjamescatholicchurch.org/
+n356835837|Saint Josephs Catholic Church|27.7842|-97.4133|catholic|710 S 19th St|Corpus Christi|TX|78405|(361) 882-7912|https://www.stjosephcorpuschristi.com/
+n356835846|Saint Theresa Church|27.8109|-97.4705|catholic|1302 Lantana St|Corpus Christi|TX|78407|(361) 289-2759|https://sainttheresacc.org/
 n356835850|Church of Christ|27.5839|-97.7961|churchofchrist||Bishop|TX
-n356835853|Church of Christ|27.8000|-97.4697|churchofchrist||Corpus Christi|TX
-n356835857|Church of Christ|27.7189|-97.4000|churchofchrist||Corpus Christi|TX
-n356835874|Church of Christ in Flour Bluff|27.6269|-97.3080|churchofchrist||Corpus Christi|TX
+n356835853|Church of Christ|27.8000|-97.4697|churchofchrist|5674 Hampshire Rd|Corpus Christi|TX|78408|(361) 462-4428|http://www.church-of-christ.org/
+n356835857|Church of Christ|27.7189|-97.4000|churchofchrist|5253 Weber Rd|Corpus Christi|TX|78411|(361) 853-7701|http://www.webercofc.com/
+n356835874|Church of Christ in Flour Bluff|27.6269|-97.3080|churchofchrist|3745 Waldron Rd|Corpus Christi|TX|78418|(361) 937-5758
 n356835877|Hillcrest Church of Christ|27.7990|-97.4183|churchofchrist||Corpus Christi|TX
 n356835888|Church of God Prophecy|27.7403|-97.4105|pentecostal||Corpus Christi|TX
-n356835891|First Church of God|27.7499|-97.4453|pentecostal||Corpus Christi|TX
+n356835891|First Church of God|27.7499|-97.4453|pentecostal|902 W Point Rd|Corpus Christi|TX|78416|(361) 855-5705|http://www.fhchurchofgod.org
 n356835894|Free Church of God and Christ in Jesus Name|27.7656|-97.4272|pentecostal||Corpus Christi|TX
 n356835897|Eighteenth Street Baptist Church|27.7720|-97.4083|baptist||Corpus Christi|TX
 n356835901|Faith Baptist Church|27.7981|-97.4792|baptist||Corpus Christi|TX
-n356835913|First Baptist Church|27.5842|-97.7972|baptist||Bishop|TX
+n356835913|First Baptist Church|27.5842|-97.7972|baptist|311 E 5th St|Bishop|TX|78343|(361) 584-3546|http://fbcbishop.org/
 n356835917|First Baptist Church Flour Bluff|27.6734|-97.2778|baptist||Corpus Christi|TX
 n356835921|First Baptist Church Robstown|27.7934|-97.6642|baptist||Robstown|TX
-n356835926|Friendship Baptist Church|27.7488|-97.4506|baptist||Corpus Christi|TX
+n356835926|Friendship Baptist Church|27.7488|-97.4506|baptist|4726 Friendship Dr|Corpus Christi|TX|78416|(361) 852-0134|https://friendship-baptist-church-tx-43.hub.biz/
 n356835930|Genesis Baptist Church|27.7124|-97.3638|baptist||Corpus Christi|TX
-n356835934|Jerusalem Baptist Church|27.7425|-97.4036|baptist||Corpus Christi|TX
-n356836087|Bethel Assembly of God Church|27.7267|-97.4114|pentecostal||Corpus Christi|TX
+n356835934|Jerusalem Baptist Church|27.7425|-97.4036|baptist|3125 Horne Rd|Corpus Christi|TX|78415|(361) 765-7622
+n356836087|Bethel Assembly of God Church|27.7267|-97.4114|pentecostal|3305 S Padre Island Dr|Corpus Christi|TX|78415|(361) 852-2995|http://www.behealed.net/bethel/churchhistory.htm
 n356836090|First Assembly of God Church|27.7984|-97.6617|pentecostal||Robstown|TX
 n356836093|Glad Tidings Assembly of God Church|27.7989|-97.4697|pentecostal||Corpus Christi|TX
-n356836097|Templo Elim Assemblies of God Church|27.7428|-97.4161|pentecostal||Corpus Christi|TX||||||es
-n356836101|Bethel Baptist Church|27.7314|-97.4253|baptist||Corpus Christi|TX
-n356836106|Brighton Park Baptist Church|27.6666|-97.3639|baptist||Corpus Christi|TX
+n356836097|Templo Elim Assemblies of God Church|27.7428|-97.4161|pentecostal|2625 Gollihar Rd|Corpus Christi|TX|78415|(361) 853-7639|http://www.elimcc.net/|||es
+n356836101|Bethel Baptist Church|27.7314|-97.4253|baptist|2601 Milo St|Corpus Christi|TX|78415|(361) 852-3353|https://www.sbc.net/
+n356836106|Brighton Park Baptist Church|27.6666|-97.3639|baptist|3418 Airline Rd|Corpus Christi|TX|78414|(361) 991-2910|http://www.brightonpark.org/
 n356836112|Bring Your Bible Baptist Church|27.8347|-97.5672|baptist||Corpus Christi|TX
 n356836124|Brownlee Baptist Church|27.7748|-97.4044|baptist||Corpus Christi|TX
 n356836131|Calvario Baptist Church|27.7500|-97.4319|baptist||Corpus Christi|TX
-n356836138|Calvary First Baptist Church|27.7725|-97.4267|baptist||Corpus Christi|TX
-n356836148|Liberty Baptist Church|27.8482|-97.5787|baptist||Corpus Christi|TX
+n356836138|Calvary First Baptist Church|27.7725|-97.4267|baptist|2906 Carver Dr|Corpus Christi|TX|78405|(361) 882-4781|https://youtube.com/@CalvaryFirstBaptistChurch-CC
+n356836148|Liberty Baptist Church|27.8482|-97.5787|baptist|10919 10919|Corpus Christi|TX|78410|(361) 242-2033|http://www.libertybaptistchurchcctx.com/
 n356838427|First Presbyterian Church|27.9039|-97.1550|presbyterian||Aransas Pass|TX
-n356838433|Our Lady of the Assumption Church|27.8679|-97.2129|catholic|2414 South Main Street|Ingleside|TX|78362
-n356838585|First Baptist Church of Taft|27.9811|-97.3933|baptist||Taft|TX
+n356838433|Our Lady of the Assumption Church|27.8679|-97.2129|catholic|2414 South Main Street|Ingleside|TX|78362|(361) 776-2446|https://www.OLOAingleside.org/
+n356838585|First Baptist Church of Taft|27.9811|-97.3933|baptist|420 Green Ave|Taft|TX|78390|(361) 528-2202|http://www.fbctafttx.com/
 n356838587|Grace Baptist Church|27.8795|-97.3253|baptist||Portland|TX
-n356838591|Second Baptist Church|27.9125|-97.1572|baptist||Aransas Pass|TX
-n356838593|Catholic Church|27.9042|-97.1480|catholic||Aransas Pass|TX
-n356838602|Portland Church of the Nazarene|27.8892|-97.3247|nazarene||Portland|TX
-n356838606|Episcopal Church of Our Saviour|27.8989|-97.1530|episcopal||Aransas Pass|TX
-n356838610|Faith Lutheran Church|27.9117|-97.1514|lutheran||Aransas Pass|TX
+n356838591|Second Baptist Church|27.9125|-97.1572|baptist|134 S 12th St|Aransas Pass|TX|78336|(361) 758-2467
+n356838593|Catholic Church|27.9042|-97.1480|catholic|342 S Rife St|Aransas Pass|TX|78336|(361) 758-2662|http://www.stmaryss.org
+n356838602|Portland Church of the Nazarene|27.8892|-97.3247|nazarene|400 Lang Rd|Portland|TX|78374|(361) 643-8024|https://portland-tx.alluschurches.com
+n356838606|Episcopal Church of Our Saviour|27.8989|-97.1530|episcopal|822 S McCampbell St|Aransas Pass|TX|78336|(361) 758-3479
+n356838610|Faith Lutheran Church|27.9117|-97.1514|lutheran|938 W Lott Ave|Aransas Pass|TX|78336|(361) 758-3145|http://www.faithlutheranaransaspasstx.org/
 n356838617|Saint Stephen Lutheran Church|27.8903|-97.3272|lutheran||Portland|TX
-n356838840|Assembly of God Church|27.8892|-97.3247|pentecostal||Portland|TX
+n356838840|Assembly of God Church|27.8892|-97.3247|pentecostal|402 Lang Rd|Portland|TX|78374|(361) 643-3204|http://portlandrevivalcenter.com/
 n356838859|Faith Baptist Church|27.9885|-97.3905|baptist||Taft|TX
-n356838865|First Baptist Church|27.9006|-97.1489|baptist||Aransas Pass|TX
-n356852253|Old Saint Anthonys Catholic Church|27.7829|-97.5949|catholic||Robstown|TX
+n356838865|First Baptist Church|27.9006|-97.1489|baptist|627 S Houston St|Aransas Pass|TX|78336|(361) 758-3066|https://www.firstbaptistap.com/
+n356852253|Old Saint Anthonys Catholic Church|27.7829|-97.5949|catholic|3918 Co Rd 61|Robstown|TX|78380|(361) 876-1799
 n5006190508|Korean Grace Presbyterian Church of Corpus Christi|27.7209|-97.3876|presbyterian|4444 McArdle Road|Corpus Christi|TX|78411|(361) 425-9384||||ko
-n5839213651|Holy Family Catholic Church|27.7651|-97.4239|catholic||Corpus Christi|TX
+n5839213651|Holy Family Catholic Church|27.7651|-97.4239|catholic|2509 Nogales St|Corpus Christi|TX|78416|(361) 882-3245|http://www.holyfamilycc.net
 n9400712244|Island In The Son United Methodist Church|27.6422|-97.1979|methodist|10650 Hwy 361|Corpus Christi|TX|78418|(361) 749-0884|https://www.islandintheson.com
-r7626170|Church of Christ - Parkway|27.7391|-97.3936|churchofchrist||Corpus Christi|TX
+o10098985507591|Wesley United Methodist Church|27.7317|-97.3938|methodist|3915 Gollihar Rd|Corpus Christi|TX|78415|(361) 854-4367|http://www.umc.org
+o102397308733299|Rising Star Baptist Church|27.7173|-97.4128|baptist|3502 Holly Rd|Corpus Christi|TX|78415|(361) 852-3292|http://risingstarbaptist.org
+o105386210605997|The Exchange Worship Center|27.6944|-97.4162||6801 Weber Rd|Corpus Christi|TX|78413|(361) 739-0054|http://theexchangewc.org/
+o106423770368280|Latin Church of the Nazarene|27.5149|-97.8509|nazarene|1266 E Kenedy Ave|Kingsville|TX|78363|(361) 592-6350|http://www.nazarene.org/
+o107547239815069|Gulf Coast Christian Church|27.7257|-97.3625||4710 S Alameda St|Corpus Christi|TX|78412|(361) 492-7755|http://www.gc3.church/
+o107965680846499|Love and Grace Church|27.7744|-97.4044||1559 S Brownlee Blvd|Corpus Christi|TX|78404|(361) 814-4232
+o110829310718310|The Bridge Church|27.7893|-97.6642||416 E Main Ave|Robstown|TX|78380|(361) 726-7014
+o11108738723610|Metropolitan Community Church of Corpus Christi|27.7870|-97.4026|nondenom|501 S Staples St|Corpus Christi|TX|78401|(361) 882-8255|http://www.mcccorpuschristi.org
+o111713888337977|Gethsemane Presbyterian Church|27.5170|-97.8500|presbyterian|1312 E Kleberg Ave|Kingsville|TX|78363|(361) 592-8684|http://chuirgethsemane.blogspot.com/
+o111732395208612|Corpus Christi Christian Fellowship|27.6812|-97.3851||6602 S Staples St|Corpus Christi|TX|78413|(361) 993-2223|http://www.cccfellowship.com/
+o114040094784460|Primera Asamblea De Dios|27.7809|-97.4296|pentecostal|402 Cheyenne St|Corpus Christi|TX|78405|(361) 299-0036|http://www.padios.org|||es
+o114416141742600|Banquete First Baptist Church|27.8073|-97.7975|baptist|5683 TX-44|Banquete|TX|78339|(361) 726-2464
+o114823771984825|Antioch Baptist Church|27.9118|-97.1424|baptist|236 W Maddox Ave|Aransas Pass|TX|78336|(361) 758-3611|https://www.antiochbaptistchurch.us
+o115042297143504|Galilean Lutheran Church|27.6734|-97.3733|lutheran|3321 Cimarron Blvd|Corpus Christi|TX|78414|(361) 991-4593|http://www.galileanlutheran.org/
+o115611347943956|Restoration Christ Lives Church|27.7890|-97.4031||1116 Laredo St|Corpus Christi|TX|78401|(361) 717-2672
+o115972483522531|Koinonia Church|27.7340|-97.4094||4730 Kostoryz Rd|Corpus Christi|TX|78415|(361) 563-7235|http://koinoniacc.com/
+o11629549866666|Universal Church|27.7711|-97.4050||1821 Ayers St|Corpus Christi|TX|78404|(361) 726-7367|http://universalchurchusa.org/es
+o116463848098267|Mission Robstown|27.7897|-97.6650||329 E Main Ave|Robstown|TX|78380|(361) 549-8029
+o117945380616333|Victory Gospel Chapel|27.7994|-97.4187||1224 Stillman Ave|Corpus Christi|TX|78407|(210) 212-6545
+o118384571316195|Faith and Victory Church|27.8065|-97.6578||1509 Bauer Rd|Robstown|TX|78380|(361) 696-0151
+o118403819132550|El Buen Pastor Asamblea De Dios|27.9630|-97.9352|pentecostal|306 Voelkel Ave|Orange Grove|TX|78372|(361) 563-0629||||es
+o118615328331605|Iglesia Bautista Southside|27.6692|-97.4064|baptist|5025 Yorktown Blvd|Corpus Christi|TX|78413|(361) 779-1091|https://www.iglesiasouthside.com/|||es
+o120671504881912|The Cross|27.5168|-97.8778||109 N Armstrong St|Kingsville|TX|78363
+o120911386685051|St Anthony's Church|27.7890|-97.6745|catholic|204 Dunne Ave|Robstown|TX|78380|(361) 387-2774|http://stanthonyrobstown.org/
+o121003440041644|Greater Powerhouse Church|27.9809|-97.3981||102 Packing House Ave|Taft|TX|78390|(361) 528-4115
+o121999520545140|Queen Of Peace Retreat Center|27.8085|-97.4691||1200 Lantana St|Corpus Christi|TX|78407|(361) 658-9898|http://coastalbendemmaus.org
+o12291705111476|Holy Cross Orthodox Church|27.6650|-97.3880|orthodox|6006 Bobtail Dr|Corpus Christi|TX|78414|(361) 249-7908|https://gregsolisjr.wixsite.com/holycrosscorpus
+o123199722661971|Wings of Fellowship Church in Agua Dulce, Tx|27.7814|-97.9156||1222 2nd St|Agua Dulce|TX|78330|(361) 562-2824
+o123315096752948|Good News Baptist Church|27.7792|-97.4284|baptist|3303 Navajo St|Corpus Christi|TX|78405|(361) 888-5133
+o125773660093729|Arlington Heights Church of Christ|27.8324|-97.5475|churchofchrist|2722 Rand Morgan Rd|Corpus Christi|TX|78410|(361) 241-1612|http://www.ahchurchofchrist.org/
+o126192261902644|St John's Lutheran Church|27.5842|-97.7968|lutheran|301 E Main St|Bishop|TX|78343|(361) 584-2873|https://www.stjohnbishop.org/
+o127758624213338|Emmaus Church|27.7365|-97.3866||3875 S Staples St|Corpus Christi|TX|78411|(361) 444-3281|http://emmauschurch.net/
+o128170990018654|St John First Baptist Church|27.8007|-97.4122|baptist|1620 N Port Ave|Corpus Christi|TX|78401|(361) 334-3503|http://www.sjfbc.org
+o128177924320244|Primera Iglesia Bautista|27.5907|-97.8055|baptist|405 N Ave F|Bishop|TX|78343|(361) 584-2050||||es
+o129395801737624|Ingleside Church of the New Testament|27.8816|-97.2064||2508 Church St|Ingleside|TX|78362|(361) 776-3816|http://ntchurch.org/
+o129801441193904|Padre Island Baptist Church|27.6243|-97.2224|baptist|14253 S Padre Island Dr|Corpus Christi|TX|78418|(361) 949-8273|http://theislandchurch.com/
+o130384997329815|Saints Cyril & Methodius Catholic|27.6676|-97.3851|catholic||Corpus Christi|TX
+o130495503129712|Emmanuel Christian Church|27.5233|-97.8450|pentecostal|1624 E Santa Gertrudis St|Kingsville|TX|78363|(361) 592-1439|http://ecckingsville.com/
+o13151619569031|Pursuit City Church|27.7692|-97.4110||1602 Baldwin Blvd|Corpus Christi|TX|78404|(361) 239-8012|http://www.pursuitcc.com/
+o132603703999645|Grace Church|27.4954|-97.8676||2200 S 6th St|Kingsville|TX|78363|(361) 522-3815
+o133279310935128|Grace Point Church|27.9024|-97.3202||1702 US Highway 181|Portland|TX|78374|(361) 643-2000|http://www.gracepointportland.org
+o13424883397929|Templo Sion Pentecostal Holiness|27.7916|-97.6726|pentecostal|318 W Ave B|Robstown|TX|78380|(361) 387-8778|https://templo-sion-pentecostal-holiness.hub.biz|||es
+o134804061878884|First Baptist Church|27.9238|-97.2891|baptist|206 N Gregory Ave|Gregory|TX|78359|(361) 643-3812
+o136266088246867|New Testament Christian Church of Corpus Christi|27.6705|-97.2889||1126 Stone St|Corpus Christi|TX|78418|(253) 355-1870|https://myntcc.org/corpuschristitx/
+o13645081466776|Emanuel Christian Fellowship|27.7834|-97.4236||2924 Ruth St|Corpus Christi|TX|78405|(361) 452-8340|https://www.ecf-cc.org
+o138431702512522|Ingleside Methodist Church|27.8822|-97.2085|methodist|2572 Church St|Ingleside|TX|78362|(361) 776-2820|http://www.inglesideumc.com/
+o138598054708015|our savior lutheran church|27.7260|-97.4513|lutheran|Greenwood|Corpus Christi|TX|78417|(361) 857-5673|http://locator.lcms.org/nchurches_frm/c_detail.asp
+o138696191837388|New Hope Church|27.9030|-97.1506||417 W Nelson Ave|Aransas Pass|TX|78336|(361) 226-1424|https://www.newhopelbk.com
+o140449290879717|Epiphany Episcopal Church|27.5181|-97.8720|episcopal|206 N 3rd St|Kingsville|TX|78363|(361) 595-5535|https://www.episcopalassetmap.org/dioceses/diocese-west-texas/list/episcopal-church-epiphany
+o140767754657334|Grace Church Of Port Aransas|27.8187|-97.0698||1801 S 11th St|Port Aransas|TX|78373||https://gracechurchporta.com
+o142700344161818|Kingsville Christian Fellowship|27.5148|-97.8724||401 W King Ave|Kingsville|TX|78363|(361) 993-2223|https://kc-fellowship.com/
+o142948166053622|Gateway Christian Center|27.6710|-97.2822||925 NAS Dr|Corpus Christi|TX|78418|(361) 937-5494
+o143187337038149|Victory Gospel International Corpus Christi Tx|27.7569|-97.4483||4301 Barrera Dr|Corpus Christi|TX|78416
+o144033244678368|Kingdom Acts|27.7572|-97.4023||1213 Cambridge Dr|Corpus Christi|TX|78404|(361) 334-2910
+o145175748017147|New Life Church|27.6724|-97.2975||1241 Flour Bluff Dr|Corpus Christi|TX|78418|(361) 992-9921|http://www.newlifecorpus.com/
+o145777288186428|Tabernacle of Holiness Church|27.7538|-97.4195|pentecostal|2310 Pearse Dr|Corpus Christi|TX|78415|(361) 425-9744
+o145932833692605|St. James of Nusibin Syriac Orthodox Church|27.6521|-97.2933|orthodox|2126 Waldron Rd|Corpus Christi|TX|78418|(361) 939-8610
+o14669014037647|Brooks Worship Center|27.8047|-97.4102|methodist|2101 N Port Ave|Corpus Christi|TX|78401|(361) 452-6864|http://brooksworshipcenter.weebly.com/
+o146766105000693|Orange Grove Church of Christ|27.9591|-97.9409|churchofchrist|510 W Orange St|Orange Grove|TX|78372|(361) 739-8204|http://orangegrovechurchofchrist.com/
+o147296647148929|St Patrick Church|27.7527|-97.3867|catholic|3350 S Alameda St|Corpus Christi|TX|78411|(361) 855-7391|https://www.stpatrickchurchcc.org/
+o1484834435179|Victory Outreach Corpus Christi|27.7338|-97.4099||4741 Kostoryz Rd|Corpus Christi|TX|78415|(361) 834-7577
+o148695280897638|Coastal Bend Fellowship|27.5079|-97.8474||1500 E Caesar Ave|Kingsville|TX|78363|(361) 592-2342|http://www.coastalbendfellowship.com/
+o148808383101773|Abide Church|27.5301|-97.8768||717 W Corral Ave|Kingsville|TX|78363
+o150010394879300|Iglesia Bautista Emanuel Corpus Christi|27.7812|-97.4041|baptist|1101 10th St|Corpus Christi|TX|78404||https://linktr.ee/ibemanuelcorpus|||es
+o151081821491747|Tabernacle Of Holiness Church-Pastor Roger & Nena Vaiz|27.7426|-97.4248|pentecostal|4701 Ayers St|Corpus Christi|TX|78415
+o15110132146972|Bridge of Life Church|27.7479|-97.4228||4402 Crosstown Expy|Corpus Christi|TX|78416|(713) 515-6009
+o151970378491713|FaithPoint Church|27.5124|-97.8617|pentecostal|508 S 10th St|Kingsville|TX|78363|(361) 592-3239|https://www.youtube.com/channel/UCdQvIjdhvAczjJzwYtrFOkw
+o152156343457459|First Christian Church|27.8970|-97.3446|disciples|1103 Lang Rd|Portland|TX|78374|(361) 643-2864
+o153841743346314|Cornerstone Christian Fellowship|27.7494|-97.4276||4406 Prescott St|Corpus Christi|TX|78416|(361) 853-0662|http://chriskaye.com
+o153971518007811|St. Paul AME Church Kingsville|27.5084|-97.8745|methodist|531 W Warren Ave|Kingsville|TX|78363|(361) 592-0645|http://www.stpaulame.homestead.com
+o154326590213803|Living Proof Church|27.7772|-97.4027||1341 S Alameda St|Corpus Christi|TX|78404|(361) 548-0049|https://www.livingproof.com
+o154488178273926|The House Of Prayer|27.2983|-97.8148||6266 US-77|Riviera|TX|78379
+o15450719055359|Freedom Church Ministries International|27.6969|-97.4027||4426 Clearwater Dr|Corpus Christi|TX|78413|(361) 426-1629|https://www.youtube.com/@FreedomChurchMinistriesInterna
+o154766289697309|CoF Corpus|27.6977|-97.4129||6606 Weber Rd|Corpus Christi|TX|78413|(361) 853-0203|http://www.CoFCorpus.church/
+o155119118848950|St John the Baptist Family Festival|27.6739|-97.4089|baptist|7522 Everhart Rd|Corpus Christi|TX|78413|(361) 991-4400|http://www.stjohnsfest.com
+o156261158036299|Casa de Dios CC|27.7589|-97.4128||3402 Ayers St|Corpus Christi|TX|78415|(361) 905-2016|http://www.CasadeDios.cc/|||es
+o158393652820723|Solid Rock United Pentecostal Church|27.7072|-97.3831|pentecostal|5017 Curtis Clark Dr|Corpus Christi|TX|78411|(361) 992-4471|http://solidrockupc.org/
+o159589802741503|New Life at the Cross|27.8045|-97.6184||4176 FM 1694|Robstown|TX|78380|(361) 434-0355|https://newlifeatthecross.com/
+o160006166545177|Landmark Apostolic Pentecostal Church|27.9116|-97.1668|pentecostal|517 S Ave A|Aransas Pass|TX|78336|(361) 758-2559|http://www.landmarkapc.org/
+o160528426190678|Iglesia Evangelica Methodista Libre|27.7565|-97.4100|methodist|3500 Naples St|Corpus Christi|TX|78415|||||es
+o161451113841975|El Redentor|27.7943|-97.6709||214 W Avenue E|Robstown|TX|78380|(361) 767-7747
+o162006600332649|Our Lady of Consolation Church|27.3335|-97.7503|catholic|204 Palm Ave|Riviera|TX|78379|(361) 297-5255|http://Ourladyatriviera.com/
+o162961886253020|Greater Faith Church|27.7797|-97.4046||1315 Craig St|Corpus Christi|TX|78404|(361) 232-3385|http://greaterfaithchurchcctx.org/
+o163411284126444|St. Joseph Church|27.7944|-97.3967||505 N Upper Broadway St|Corpus Christi|TX|78401|(361) 882-6191
+o163763827891185|Church Without Walls|27.6735|-97.2831||737 Claride St|Corpus Christi|TX|78418|(361) 461-0475|http://www.churchww.com
+o164418643235756|Trinity Our Savior Lutheran Church|27.7648|-97.4018|lutheran|808 Louisiana Ave|Corpus Christi|TX|78404|(361) 884-4041|http://www.trinityoursavior.org/
+o165339709156046|Calvary Church Robstown|27.8236|-97.6367||2131 Interstate Highway 69 Access Rd|Robstown|TX|78380|(361) 765-5104|http://www.instagram.com/ccrobstown
+o165710765587947|South Shore Christian Church|27.7256|-97.3628||4710 S Alameda St|Corpus Christi|TX|78412|(361) 992-6391|https://southshorecorpus.com/
+o166568898921372|Coastal Community Church|27.7553|-97.3921|nondenom|610 Glazebrook St|Corpus Christi|TX|78404|(804) 873-4206|http://www.coastalcommunitycc.com/
+o166641252933978|River Hills Baptist Church at Oak Park|27.7961|-97.4398|baptist|641 Villa Dr|Corpus Christi|TX|78408|(361) 387-7584|http://www.rhbc.cc
+o167139155778484|ChristCentral Baptist Church|27.8579|-97.6481|baptist|side by vet clinic at the rear by CCBC trailer|Corpus Christi|TX|78410|(361) 504-4098|https://youtube.com/@christcentralbaptistchurch532
+o168442650685731|First Baptist Church|27.8816|-97.2078|baptist|2547 Church St|Ingleside|TX|78362|(361) 776-2465|http://www.fbcingleside.com/
+o16973997954773|Living Word Church|27.6992|-97.3758||5633 S Staples St|Corpus Christi|TX|78411|(361) 283-9476
+o17139960771138|Betel Iglesia Bautista Bíblica|27.9459|-97.6478|baptist|16777 County Rd 1726|Odem|TX|78370|(361) 587-8680|http://Bienvenidosabetel.com/|||es
+o171797948781203|Waves of Glory Apostolic Center|27.7999|-97.4379|pentecostal|4100 Up River Rd|Corpus Christi|TX|78408|(361) 866-9227
+o172090544019740|Impact City Church|27.6937|-97.3649||2033 Airline Rd|Corpus Christi|TX|78412|(361) 334-0831|http://www.impactcitychurch.com
+o172131012136067|St. Peter Prince of the Apostles|27.8403|-97.5945|catholic|3901 Violet Rd|Corpus Christi|TX|78410|(361) 241-3249|http://www.stpeterprince.net/
+o174080840677069|Bible Baptist Church|27.9604|-97.5737|baptist|5319 US-77|Odem|TX|78370|(361) 364-8026|https://bbcotx.wordpress.com
+o174222433241612|First United Methodist Church|27.9056|-97.1563|methodist|523 S 8th St|Aransas Pass|TX|78336|(361) 758-2233|http://www.youtube.com/@APTXGMC
+o176317173888686|Missionary Sisters of Jesus and Mary|27.8610|-97.6190||12940 Leopard St|Corpus Christi|TX|78410|(361) 241-1955|http://ark4kids.com
+o176554243933636|Church of Christ at Riverside|27.8654|-97.6270|churchofchrist|4701 Cornett Dr|Corpus Christi|TX|78410|(361) 241-4239|http://riversidecofc.org/
+o176613135629286|Corpus Christi Seventh-Day Adventist Church|27.6740|-97.3662|adventist|6645 Downing St|Corpus Christi|TX|78414|(361) 991-6968|http://www.adventist.org
+o176818238260072|Templo Jerusalem|27.7908|-97.6732||325 W Main Ave|Robstown|TX|78380|(361) 387-5821|http://www.ag.org|||es
+o177006447934995|Templo Centro De Fe|27.7435|-97.3963||3509 Cottonwood St|Corpus Christi|TX|78411|(361) 225-4227||||es
+o177042441196095|Christian Apostolic Faith|27.7997|-97.4629|pentecostal|701 Mc Bride Ln|Corpus Christi|TX|78408|(361) 289-0122
+o177523232722882|St Gertrude the Great Catholic Church|27.5060|-97.8643|catholic|1120 S 8th St|Kingsville|TX|78363|(361) 592-7351|http://www.stgertrudechurchkingsville.org/
+o17793537889090|St Helena of the True Cross of Jesus|27.6740|-97.3428|catholic|7634 Wooldridge Rd|Corpus Christi|TX|78414|(361) 994-8783|http://www.sthelenacc.com
+o180432890857172|Templo Nueva Jerusalem|27.6925|-97.5786||2614 Tierra Poniente Cir|Corpus Christi|TX|78415|(361) 687-7691|https://www.templonuevajerusalen.com/|||es
+o180923391963134|Cathedral Of The Palms Church|27.7509|-97.3872||3401 S Alameda St|Corpus Christi|TX|78411|(361) 853-0126|http://www.cathedralofthepalms.com
+o182121193352590|Iglesia Cristiana Bet-el Robstown|27.7963|-97.6770||600 N Flores St|Robstown|TX|78380|(361) 387-7975|http://www.nonprofitfacts.com/TX/Iglesia-Cristiana-Bet-El.html|||es
+o182468938128635|City Church - Corpus Christi|27.7194|-97.3746||4425 S Staples St|Corpus Christi|TX|78411|(361) 852-1810|http://www.citychurchcc.com/
+o183096359751949|Immaculate Conception Church|27.9178|-97.2944|catholic|107 Church St|Gregory|TX|78359|(361) 643-4505|http://iccgregory.org/
+o183724325422124|Freedom Church Ministries International|27.6773|-97.2774||4426 Clearwater Dr|Corpus Christi|TX|78413|(361) 426-1629|https://www.youtube.com/@FreedomChurchMinistriesInterna
+o183883205202535|New Life Church|27.7082|-97.3645||5801 McArdle Rd|Corpus Christi|TX|78412|(361) 992-9921|https://newlifecorpus.com
+o184078226589148|Word Of Life Christian Center|27.8363|-97.5747|catholic|2907 Mckinzie Rd|Corpus Christi|TX|78410|(361) 331-6507
+o184784971943597|Iglesia Bautista Emanuel|27.8723|-97.2124|baptist|627 S Main St|Ingleside|TX|78362|(361) 776-7898|https://www.youtube.com/channel/UC6M8b_SYYAEJhNrY0Vp2DWA|||es
+o184809409113950|Eternal Life Fellowship Church|27.7726|-97.4230||2802 Greenwood Dr|Corpus Christi|TX|78405
+o185401706633699|First United Methodist Church|27.8999|-97.3253|methodist|4545 Wildcat Dr|Portland|TX|78374|(361) 777-2000|https://www.fumcportlandtx.org/
+o185764308017714|People's Baptist Church|27.7230|-97.5221|baptist|1355 FM 665 Rd|Corpus Christi|TX|78415|(361) 852-1155|https://www.roloffhomes.com
+o187217815428952|Jesucristo es la Respuesta|27.5244|-97.8562||813 N 14th St|Kingsville|TX|78363
+o187996048581347|Iglesia Cristiana Cielos Abiertos|27.8471|-97.5891|||Corpus Christi|TX||(361) 877-5029||||es
+o189498771508822|San Patricio Baptist Church|27.9548|-97.7696|baptist|4842 County Road 1059|Mathis|TX|78368|(361) 547-9765
+o189718440024426|Iglesia Cristiana Pentecostés Fuente De Vida|27.7051|-97.3851|pentecostal|5002 Cain Dr|Corpus Christi|TX|78411|(734) 818-9868|https://www.churchofgod.org/|||es
+o189942883275344|Calvary Coastlands|27.6695|-97.3569|nondenom|3001 Rodd Field Rd|Corpus Christi|TX|78414|(361) 814-7771|http://www.cccorpus.org/
+o190878751588756|Rock City Church|27.6685|-97.2851||10309 S Padre Island Dr|Corpus Christi|TX|78418|(361) 353-4421|http://www.rockcitycorpus.com/
+o191068636123973|Kingsville SDA Church|27.5038|-97.8515|adventist|1201 Senator Carlos Truan Blvd|Kingsville|TX|78363|(302) 670-8421|https://kingsvillespanish.adventistchurch.org/
+o192156411344399|The Breath of Life|27.5142|-97.8861||1401 W Kenedy Ave|Kingsville|TX|78363|(361) 219-9174
+o192226362908481|San Anthonys. Church Robstown Texas|27.7972|-97.6769|catholic||Robstown|TX
+o192676160415577|St Joseph Catholic Church|27.5276|-97.8498|catholic|1430 Brookshire St|Kingsville|TX|78363|(361) 592-5689|http://sjcatholicchurch.org
+o193358808181235|St Paul Lutheran Church|27.5823|-97.7899|lutheran|801 E Main St|Bishop|TX|78343|(361) 584-2778|http://www.stpaulbishop.org/
+o194939843867753|Tabernacle of Praise Church|27.7157|-97.4206|pentecostal|5918 Kostoryz Rd|Corpus Christi|TX|78415|(361) 225-0907|http://www.top-cc.org/
+o196887257000133|Primera Iglesia Bautista|27.7968|-97.6802|baptist|600 Western Ave|Robstown|TX|78380|(361) 387-5831|https://plus.google.com/115037643647981625710|||es
+o197931770380752|Nueva Esperanza Iglesia Cristiana|27.7885|-97.4357||226 Old Robstown Rd|Corpus Christi|TX|78408|(361) 884-7477||||es
+o198560852038175|Trinity Baptist Church|27.9740|-97.1407|baptist|3330 FM 1069|Aransas Pass|TX|78336|(361) 758-7215|http://www.tbcnj.org
+o198757663840707|The Grove Baptist Church|27.9525|-97.9406|baptist|610 S Reynolds St|Orange Grove|TX|78372|(361) 382-2407|http://www.reachthegrove.com/
+o198968559922926|Fellowship of Christian Families|27.5097|-97.8756||616 W Doddridge Ave|Kingsville|TX|78363|(361) 595-0050|https://fellowship-of-christian-families.hub.biz/
+o199127499628195|Faith Temple of Christ Wdm|27.7484|-97.4486||4733 Barrera Dr|Corpus Christi|TX|78416|(361) 852-0790
+o199197572168675|Quiet Time Ministries|27.7425|-97.4038||4204 Kostoryz Rd|Corpus Christi|TX|78415|(361) 857-0500|http://quiettimeministries.org/
+o199217479225742|St John of the Cross Catholic Church|27.9576|-97.9416|catholic|200 S Metz St|Orange Grove|TX|78372|(361) 384-2795|http://www.st-johnog.org/
+o199464207902802|Harvest Tabernacle Church|27.7318|-97.4134||3101 McArdle Rd|Corpus Christi|TX|78415|(361) 334-2910|http://www.harvesttabernacle.org/
+o200410655443359|Templo Cristo Rey De Gloria|27.7390|-97.4082||3126 Gollihar Rd|Corpus Christi|TX|78415|(361) 855-2501|http://www.templocristorey.com/|||es
+o200545403603637|Full Gospel Church|27.9777|-97.5587|pentecostal|6067 Highway 77|Sinton|TX|78370|(361) 364-9077|https://www.fullgospelbaptist.org
+o200693978580857|Tabernacle Of Holiness Church-Pastor Roger & Nena Vaiz|27.7107|-97.3624|pentecostal|4701 Ayers St Suite 603 Corpus Christi TX 78415|Corpus Christi|TX|78415
+o201184565210340|Cross Trails Cowboy Church|27.9404|-97.9060||1911 E FM 624|Orange Grove|TX|78372|(361) 384-9593
+o201445616699461|Calvary Chapel 3rd Coast|27.8781|-97.3208|nondenom|200 W Broadway Ave|Portland|TX|78374|(361) 658-2854|http://cc3c.org/
+o20160088562676|Family Life Church|27.7381|-97.3936||3737 Brawner Pkwy|Corpus Christi|TX|78411|(361) 852-4600|http://familylifechurch.com/
+o203459005486805|St. Thomas More Catholic Church|27.7662|-97.4043|catholic|2045 18th St|Corpus Christi|TX|78404|(361) 888-9308|http://stthomasmorecc.org/
+o203517697579301|Iglesia Bautista Vida Nueva|27.8366|-97.5745|baptist|2907 McKinzie Rd|Corpus Christi|TX|78410|(361) 510-9019||||es
+o204707262345009|North Bay Church of Christ|27.8851|-97.3278|churchofchrist|1501 Denver St|Portland|TX|78374|(361) 643-6444|http://northbayfamily.org/
+o205511334701106|Victory Life Fellowship|27.7798|-97.4072||1201 S Brownlee Blvd|Corpus Christi|TX|78404|(361) 882-5569|http://victorylife.us/
+o205824116236137|Casa de Luz (Iglesia de Dios Pentecostal MI)|27.7831|-97.4233|pentecostal|2924 Ruth St|Corpus Christi|TX|78405|(847) 630-0995||||es
+o205842046267522|Bethel Baptist Church|27.8921|-97.1935|baptist|2248 Morgan Ln|Ingleside|TX|78362|(361) 776-3850|http://www.bethelingleside.com/
+o206018622905249|Church of Christ|27.8008|-97.6721|churchofchrist|301 W Ave J|Robstown|TX|78380|(361) 387-1841|http://church-of-christ.org
+o206711198821006|RCCG House Of Grace Corpus Christi|27.6762|-97.3600||6814 Sandra Ln|Corpus Christi|TX|78414|(361) 756-9889|https://x.com/RCCGHOGCorpus
+o207027663102693|Lighthouse Baptist Church|27.7194|-97.4174|baptist|3226 Holly Rd|Corpus Christi|TX|78415|(361) 814-8883|http://www.lhbaptistchurch.com/
+o207093011513073|Keepers Of The Lighthouse Ministries|27.5143|-97.8717||323 W Kenedy Ave|Kingsville|TX|78363|(361) 214-1481
+o207691256127041|Kingdom Life Church|27.6331|-97.3039||3409 Waldron Rd|Corpus Christi|TX|78418|(361) 431-5002|https://www.kingdomlifechurchcc.org/
+o211600549346328|Iglesia Bautista Southside Baptist Church|27.7832|-97.6780|baptist|1000 Ruben Chavez Rd|Robstown|TX|78380|(361) 387-5864||||es
+o21211599725104|Primera Iglesia Bautista Odem|27.9530|-97.5839|baptist|407 W Rachal St|Odem|TX|78370|(361) 563-9034||||es
+o212506364700747|Christ Redeemer Church|27.7369|-97.3870||3857 S Staples St|Corpus Christi|TX|78411|(361) 739-0929|http://www.crcmckinney.com
+o213149187276542|La Vina Del Senor|27.7333|-97.4060||4670 Cosner Dr|Corpus Christi|TX|78415|(361) 854-0043
+o213889952357386|Spirit Life Fellowship|27.7165|-97.3444||5730 S Alameda St|Corpus Christi|TX|78412|(361) 334-7476|http://www.spiritlifefellowshipag.org/
+o213948455019774|Iglesia Adventista Del Septimo Dia de Helen.|27.7390|-97.4166|adventist|4637 Helen St|Corpus Christi|TX|78415|(361) 389-6503|http://www.elevangeliodejesus.org/|||es
+o214503891859751|Templo Esperanza de Vida|27.7516|-97.4479||4550 Barrera Dr|Corpus Christi|TX|78416|(361) 717-4147||||es
+o214889480691444|Caribbean Baptist Church|27.6361|-97.3018|baptist|3125 Waldron Rd|Corpus Christi|TX|78418|(361) 939-8516|https://www.cbc-corpus.com
+o216512931456731|Maranatha|27.7319|-97.4131||3101 McArdle Rd|Corpus Christi|TX|78415|(361) 854-2522|http://www.hopechurchcc.org
+o21786093394635|New Anointing Pentecostal Church|27.7978|-97.6590|pentecostal|610 E I Ave|Robstown|TX|78380|(361) 944-0195
+o218130628311825|St. Paul United Church of Christ|27.6732|-97.3933|ucc|5525 Lipes Blvd|Corpus Christi|TX|78413|(361) 994-8899|https://stpaulcorpuschristi.org/donate/
+o218609137071787|Faith Lutheran Church|27.9758|-97.3868|lutheran|1040 Gregory St|Taft|TX|78390|(361) 528-3110|http://www.flcsl.org
+o218839285613240|Mt Pilgrim Baptist Church|27.7955|-97.4116|baptist|1913 Mestina St|Corpus Christi|TX|78408|(361) 884-7576|https://mount-pilgrim-baptist-church-tx.hub.biz/
+o219152372849121|Resolute Church|27.6999|-97.4163||6606 Jefferson St|Corpus Christi|TX|78413||http://resolutecorpus.com/
+o219215192779578|Sacred Heart Catholic Church|27.7934|-97.4046|catholic|1322 Comanche St|Corpus Christi|TX|78401|(361) 883-6082|http://www.sacredheartcorpus.org
+o219815931544625|Iglesiade Dios Alpha Y Omega|27.7838|-97.4202||722 S Port Ave|Corpus Christi|TX|78405|(361) 882-1825||||es
+o220398677496301|Iglesia Cristiana La Trinidad|27.7678|-97.4249||2634 Tarlton St|Corpus Christi|TX|78416|(361) 884-7624|http://www.disciples.org/congregation/listing/la-trinidad-christian-church/claim|||es
+o222692551227685|Restoration Fellowship Church|27.7466|-97.4450||5002 Chancellor Row|Corpus Christi|TX|78416|(361) 249-9217|https://www.rfccc.com/
+o222746062629061|Christian Triumph Church of God|27.7824|-97.4185|pentecostal|905 S 24th St|Corpus Christi|TX|78405|(361) 884-6924
+o223993622190355|The Encounter Church|27.7602|-97.4023||1012 Annapolis Dr|Corpus Christi|TX|78404|(361) 800-5948|https://www.paypal.me/encounterchurch1
+o224119491337362|First Church of the Nazarene|27.7809|-97.4305|nazarene|410 Virginia Ave|Corpus Christi|TX|78405
+o225011061360881|First Baptist Church|27.5160|-97.8716|baptist|312 W King Ave|Kingsville|TX|78363|(361) 592-3344|http://firstkingsville.org/
+o226054643565523|Ground Zero Biker Church|27.7251|-97.4156||Kostoryz|Corpus Christi|TX|78415
+o226406733954187|Holy Cross Catholic Church|27.8008|-97.4034|catholic|1109 N Staples St|Corpus Christi|TX|78401|(361) 888-4012|http://www.holycrosscctx.org/
+o227038020591882|Church of Hope|27.8611|-97.6220||13024 Leopard St|Corpus Christi|TX|78410|(361) 241-2472|http://www.churchofhope.org/
+o227272302330872|Christian Out Reach|27.7788|-97.4319||510 Hiawatha St|Corpus Christi|TX|78405|(361) 888-5823
+o227285784627115|Cornerstone Church|27.6326|-97.3030||3409 Waldron Rd|Corpus Christi|TX|78418|(361) 939-8475|http://www.cornerstonechurchcc.org
+o227890169418991|Third Coast Church|27.7362|-97.3866||3875 S Staples St|Corpus Christi|TX|78411|(361) 445-5953|https://thirdcoastchurch.churchcenter.com/people/forms/117888
+o228529396618909|Ebenezer Worship Center|27.7904|-97.6652||107 E Ave B|Robstown|TX|78380|(361) 480-1450|http://Eworshipcenter.com/
+o229545107950434|True Vine Ministries Worship Center|27.9962|-97.5431||6699 US-77|Sinton|TX|78387
+o230328262451813|Casa de Dios puerta del cielo Corpus Christi|27.7034|-97.4108|||Corpus Christi|TX||||||es
+o230818318419604|Riviera Praise and Worship Church|27.2989|-97.8155||116 E N Blvd|Riviera|TX|78379|(361) 296-4007
+o231031968287202|Saint Bartholomews Church Corpus Christi, Texas|27.7208|-97.3610||648 Belmeade Dr|Corpus Christi|TX|78412
+o232118498234028|Riviera United Methodist Church|27.2974|-97.8173|methodist|231 Cypress Ave|Riviera|TX|78379|(361) 296-3987|http://www.umc.org
+o232281409503302|Christian Revival Center|27.8435|-97.5884||4202 Violet Rd|Corpus Christi|TX|78410|(361) 242-1171|http://www.crcupc.org
+o234409322131776|Messiah Lutheran Church|27.8600|-97.6587|lutheran|4102 Trinity River Dr|Corpus Christi|TX|78410|(361) 387-7748|http://messiahlcms-cc.org/
+o234580028413750|First Presbyterian Church|27.9811|-97.3918|presbyterian|510 McIntyre Ave|Taft|TX|78390|(361) 528-3205|http://firstpresaugusta.org
+o234885195407334|St. John Nepomucene Catholic Church|27.7959|-97.6683|catholic|603 N 1st St|Robstown|TX|78380|(361) 933-1200|http://www.stjohnnrtx.org/
+o235278351799289|Our Lady Of Guadalupe Mission|27.2981|-97.8177|catholic|2nd St|Riviera|TX|78379|(361) 297-5255
+o237512706676758|Sisters of the Incarnate Word and Blessed Sacrament of Corpus Christi|27.6762|-97.3995||5201 Lipes Blvd|Corpus Christi|TX|78413|(361) 882-5413|http://www.iwbscc.org/
+o237646925573516|Jesus is the Rock Church|27.5207|-97.8488||1431 E Alice Ave|Kingsville|TX|78363|(361) 228-4762|https://www.chamberofcommerce.com/.../38318776-jesus-is-rock-church
+o238364279957919|Word Of God Church|27.9003|-97.1715||1630 W Highland Ave|Aransas Pass|TX|78336|(361) 758-8196
+o238419358979709|First Christian Church of Aransas Pass|27.9026|-97.1495|disciples|337 W Nelson Ave|Aransas Pass|TX|78336|(361) 758-3530|http://www.fccofap.com/
+o238663849517335|St. Thomas Aquinas Newman Center and Chapel|27.5295|-97.8840|catholic|1457 Retama St|Kingsville|TX|78363|(361) 221-8759|http://newmankingsville.com/
+o239380855192206|The Lord Is Peace Church|27.7338|-97.4093|pentecostal|4730 Kostoryz Rd|Corpus Christi|TX|78415|(361) 853-9840|https://lordispeace.org/
+o239408015808271|First Presbyterian Church|27.5166|-97.8709|presbyterian|302 W Kleberg Ave|Kingsville|TX|78363|(361) 592-2114
+o239680795333445|New Beginnings Apostolic Church|27.7124|-97.3639|pentecostal|5732 Kimbrough Dr|Corpus Christi|TX|78412|(361) 299-0589
+o240921986608879|St John Lutheran Church|27.8333|-97.6330|lutheran|3316 Hummingbird Ln|Robstown|TX|78380|(361) 387-9481|http://stjohnrobstown.wix.com/stjohnrobstown
+o241340970340282|Annaville Baptist Church|27.8417|-97.5930|baptist|4025 Violet Rd|Corpus Christi|TX|78410|(361) 241-9557|http://annaville.com/contact-us
+o243206775612582|Kingdom Church|27.5290|-97.8774||1324 N Armstrong St|Kingsville|TX|78363|(361) 592-4143|https://www.kingdomchurchkingsville.com/
+o243574498945731|Lexington Baptist Church|27.7247|-97.4073|baptist|3525 S Padre Island Dr|Corpus Christi|TX|78415|(361) 855-1554|http://www.lbc-cc.org
+o243782531623943|Sacred Heart of Jesus|27.9499|-97.5868|catholic|401 W Willis St|Odem|TX|78370|(361) 368-9156|http://sacredheartofjesusbook.com/church-t.html
+o245078430240403|Church of Christ Cheyenne|27.7831|-97.4301|churchofchrist|245 Cheyenne St|Corpus Christi|TX|78405
+o247347932394950|The Net Fellowship|27.6602|-97.3059||2029 Flour Bluff Dr|Corpus Christi|TX|78418|(361) 779-7818|http://www.thenetfellowship.com/
+o249607927224350|Christ Life Church Corpus Christi|27.7437|-97.3864||901 Brawner Pkwy|Corpus Christi|TX|78411|(361) 945-2447|http://www.christlifecorpus.com/
+o250807587117266|Freedom Church Coastal Bend|27.9006|-97.1713||1630 W Highland Ave|Aransas Pass|TX|78336|(361) 947-1547|http://www.freedomchurchcb.org/
+o251110252050541|St Thomas The Apostle Catholic Church|27.8667|-97.6906|catholic|16602 FM-624|Robstown|TX|78380|(361) 387-1312|http://christon624.com
+o251128263116127|Templo Betel Assembly Of God|27.5220|-97.8608|pentecostal|628 E Richard Ave|Kingsville|TX|78363|(361) 592-3428||||es
+o251503853483414|The Door Christian Fellowship Church|27.5068|-97.8676||1021 S 6th St|Kingsville|TX|78363|(361) 246-2987|http://www.kingsvilletxchurch.com
+o252011892941723|Iglesia Puerta de Restauracion|27.7503|-97.4320|pentecostal|1801 Gollihar Rd|Corpus Christi|TX|78416|(361) 533-2073||||es
+o252669114671905|Living Word Fellowship Church|27.7225|-97.3496||402 Poenisch Dr|Corpus Christi|TX|78412|(361) 991-7437
+o25318673262310|Agape Fellowship & Training Center|27.8655|-97.2155||2291 Main St|Ingleside|TX|78362|(361) 776-3201|https://www.agape-ingleside.org/
+o253224536448409|Odem Church of Christ|27.9447|-97.5875|churchofchrist|1101 Voss Ave|Odem|TX|78370|(361) 424-2047|http://www.odemcofc.com/
+o253254104532959|Northwest Baptist Church|27.8352|-97.6202|baptist|3071 FM 1694|Robstown|TX|78380|(361) 387-6026
+o253405304720724|Iglesia Ni Cristo|27.7774|-97.4007||1002 Elizabeth St|Corpus Christi|TX|78404|(361) 452-0359|http://incmedia.org|||es
+o253548087328645|Ingleside First Assembly of God Church|27.8712|-97.2125|pentecostal|2521 Main St|Ingleside|TX|78362|(361) 776-2755|http://www.ag.org
+o254108651831204|Riviera Apostolic Church|27.3098|-97.8183|pentecostal|6202 US-77|Riviera|TX|78379|(940) 390-8616|http://www.rivieraapostolicchurch.org/
+o254284570928392|Templo la Hermosa|27.9128|-97.1496||303 N 7th St|Aransas Pass|TX|78336|(361) 947-1617||||es
+o254524618920950|Primera iglesia bautista|27.9131|-97.1416|baptist|605 N Rife St|Aransas Pass|TX|78336|(361) 205-4542||||es
+o254880249760149|Friendship Missionary Baptist Church|27.5113|-97.8745|baptist|527 W Fordyce Ave|Kingsville|TX|78363
+o255190484623736|Our Lady of Corpus Christi|27.8067|-97.4708|catholic|1002 Lantana St|Corpus Christi|TX|78407|(361) 289-9095|http://ourladyofcorpuschristi.org/
+o257543239488629|Macedonia Church of Our Lord|27.8006|-97.4107||1916 Winnebago St|Corpus Christi|TX|78401|(361) 887-7729|http://www.etdcooljc.org
+o259540997528014|New Hope Covenant|27.7243|-97.4147||5354 Kostoryz Rd|Corpus Christi|TX|78415|(361) 765-4290|https://www.youtube.com/@newhopecovenantCC
+o261494843392164|Corpus Christi Spanish Seventh-Day Adventist Church|27.7766|-97.4154|adventist|2217 Sarita St|Corpus Christi|TX|78405|(302) 670-8421|https://www.iasdcorpus.org/
+o2618318217961|Primera Iglesia Bautista|27.8681|-97.6183|baptist|4701 Cynthia St|Corpus Christi|TX|78410|(361) 241-5129||||es
+o262168559011839|El Shaddai Church|27.7846|-97.4061||1413 Morris Ave|Corpus Christi|TX|78401|(361) 880-7154|https://www.bizapedia.com/tx/el-shaddai-church.html
+o262896847310801|CrossBridge Fellowship Church|27.7990|-97.4234||3002 Buffalo St|Corpus Christi|TX|78408|(361) 882-3613|http://crossbridgefellowship.com/
+o26355518120651|Trinity Fellowship|27.7719|-97.4084||1595 18th St|Corpus Christi|TX|78404
+o266117692095903|North Bay Fellowship|27.8975|-97.1961|baptist|3530 N Main St|Ingleside|TX|78362|(361) 776-3076|http://www.northbayfellowship.com/
+o266310131149997|Kids Unlimited|27.6937|-97.4486||7451 Bay Area Dr|Corpus Christi|TX|78415|(361) 993-5900|https://churchunlimited.com/kids
+o266585556914732|Primera Iglesia Bautista El Buen Pastor Ingleside|27.8867|-97.2064|baptist|3095 Main St|Ingleside|TX|78362|(361) 776-7231|http://www.churchfinder.com/churches/tx/ingleside/primera-iglesia-bautista|||es
+o2669430265107|New Harvest Transformation Center|27.7773|-97.4180||2601 Headley St|Corpus Christi|TX|78405|(361) 215-9744|https://nhtc.cc/
+o26735333372921|Miracle Worship Center|27.5286|-97.8541||1111 E D Ave|Kingsville|TX|78363|(361) 516-0098
+o267925271302424|All Saints Episcopal Church|27.7549|-97.3976|episcopal|3026 S Staples St|Corpus Christi|TX|78404|(361) 855-6294|http://www.allsaints-cc.org/
+o268441244531026|BT Church Kingsville Campus|27.4989|-97.8554||1900 Brahma Blvd|Kingsville|TX|78363|(361) 592-4911|https://www.bt.church/
+o268841701019804|Church of Christ Highway|27.9748|-97.3867|churchofchrist|220 Meyer Ave|Taft|TX|78390|(361) 528-5062
+o269318283222818|Retama Park Baptist Church|27.4906|-97.8638|baptist|515 E General Cavazos Blvd|Kingsville|TX|78363|(361) 592-6429|http://retamaparkbaptist.net/
+o270009266015717|First Presbyterian Church of Corpus Christi|27.7885|-97.3968|presbyterian|430 S Carancahua St|Corpus Christi|TX|78401|(361) 884-4057|http://www.firstprescc.com/
+o270867864255666|Unity Spiritual Center of Corpus Christi|27.6354|-97.2991||546 Caribbean Dr|Corpus Christi|TX|78418|(361) 882-8363
+o271515522773872|The New Beginning Church|27.5165|-97.8656||314 W Maple Ave|Riviera|TX|78379|(361) 522-2663
+o273275265139348|Prince of Peace Mennonite Church|27.7567|-97.4274|mennonite|1802 Horne Rd|Corpus Christi|TX|78416|(361) 853-8554|http://www.mennowdc.org
+o273451461311206|Calvary Baptist Church|27.9161|-97.1386|baptist|210 W Myrtle Ave|Aransas Pass|TX|78336|(361) 226-1543|http://souledoutcjf.weebly.com
+o275292643365311|Pax Christi Liturgical Retreat Center|27.8631|-97.6293|catholic|4601 Calallen Dr|Corpus Christi|TX|78410|(361) 241-2833|http://www.paxchristisisterscc.org/
+o276314904068468|Westhaven Baptist Church|27.7534|-97.4542|baptist|1902 Cliff Maus Dr|Corpus Christi|TX|78416|(361) 855-9311|http://westhavenbaptist.org
+o276396625546275|Strong Tower Fellowship|27.8558|-97.5931||11802 Up River Rd|Corpus Christi|TX|78410|(361) 537-8020|http://strongtowerfellowship.com/index.htm
+o276767404469097|Restoration Encounter Ministry|27.7533|-97.3824|pentecostal|3401 Santa Fe St|Corpus Christi|TX|78411|(361) 886-5005|https://openvalleyministry.org
+o27797682409431|Destination Pointe Church|27.8598|-97.6712||15552 Northwest Blvd|Robstown|TX|78380|(361) 904-3103|http://destinationpointechurch.org/
+o278107789866174|Open Fields Assembly Of God|27.9757|-97.3947|pentecostal|115 Toland Ave|Taft|TX|78390|(361) 528-2270|http://stxmn.org/
+o278437531562230|West Shore Baptist Church|27.9984|-97.9077|baptist|150 FM-534|Sandia|TX|78383|(361) 547-6153|http://www.westshorebc.org/
+o278935494151803|Calvary Baptist Church|27.7446|-97.4205|baptist|2421 Gollihar Rd|Corpus Christi|TX|78415|(361) 855-6382|https://www.calvarybaptistchurchcc.com/
+o279298920027784|Monte Sinai Christian Church|27.7934|-97.6761||513 W Avenue C|Robstown|TX|78380||http://www.ishcc.org/TX/Robstown/monte-sinai-church
+o280311762879910|Church of Acts|27.7453|-97.3935||3811 Carroll Ln|Corpus Christi|TX|78411|(361) 852-3551|https://churchofactscc.com/
+o28037343811180|Sandcastle Church|27.7148|-97.1446||109 Sea Bird Ln|Port Aransas|TX|78373||https://youtube.com/@pastorbobbierben-sandcastl5051
+o30281388793117|Glory Full Gospel Church|27.7238|-97.4532|pentecostal|6262 Greenwood Dr|Corpus Christi|TX|78417|(361) 929-5503|https://maps.app.goo.gl/rJc1tnagqjW177ir8
+o30872561441911|Mayfield Drive Independent Baptist Church|27.8417|-97.5866|baptist|11006 Mayfield Dr|Corpus Christi|TX|78410|(361) 726-9216|https://www.mdibc.com
+o31699964643831|First Baptist Church of Odem|27.9476|-97.5873|baptist|307 W Turner St|Odem|TX|78370|(361) 368-4091|http://www.FBCOdem.com/
+o3176580784601|Corpus Christi Cowboy Church|27.6743|-97.2921||1024 McIver St|Corpus Christi|TX|78418|(361) 937-5673|http://www.corpuschristicowboychurch.org
+o32217246164603|St Martin Catholic Church|27.5234|-97.8650|catholic|715 N 8th St|Kingsville|TX|78363|(361) 592-4602|http://www.stmartinkingsville.org/
+o33077266800238|River Hills Baptist Church|27.8639|-97.6858|baptist|16318 FM-624|Robstown|TX|78380|(361) 387-7584|http://www.rhbc.cc/
+o33366387080317|Potters House Corpus Christi|27.7716|-97.4276||2933 Carver Dr|Corpus Christi|TX|78405|(346) 450-3804
+o34492495389700|Primeria Iglesia Bautista|27.9208|-97.2935|baptist|310 State St|Gregory|TX|78359|(361) 229-6978||||es
+o3491661956578|Oak Ridge Baptist Church|27.9044|-97.3190|baptist|2100 Buddy Ganem Dr|Portland|TX|78374|(361) 321-4673|http://www.orbcportland.com/
+o35276732400195|Templo Damasco|27.7792|-97.4300||501 Cheyenne St|Corpus Christi|TX|78405|(361) 887-9961|https://templo-damasco.hub.biz|||es
+o36934580040088|Worship Center of Corpus Christi|27.7801|-97.4701||929 N Padre Island Dr|Corpus Christi|TX|78406|(361) 299-1960|https://worshipcenterofcc.org
+o37636965217743|City On A Hill International|27.7977|-97.4788||5901 Leopard St|Corpus Christi|TX|78409|(361) 814-2624|https://cityonahillcc.com/
+o37796214009626|Lighthouse Tabernacle|27.6249|-97.3127||715 Yorktown Blvd|Corpus Christi|TX|78418|(361) 939-7373|https://lighthouse-tabernacle.myewebsite.com
+o38347993199675|First Baptist Church|27.7640|-97.3830|baptist|3115 Ocean Dr|Corpus Christi|TX|78404|(361) 888-8228|http://www.firstcorpus.org/
+o38805576997538|Agua Dulce Baptist Church|27.7841|-97.9132|baptist|1308 Longhorn Dr.|Agua Dulce|TX|78330|(361) 766-2052|http://aguadulce.church/
+o40359982499094|Ricardo Baptist Church|27.4233|-97.8549|baptist|221 N School Rd|Kingsville|TX|78363|(361) 592-1480|https://www.sbc.net/
+o40864948128981|Church of Grace|27.7901|-97.6671||211 E Main Ave|Robstown|TX|78380
+o40952254179329|The Experience Church|27.8288|-97.5563||9777 Leopard St|Corpus Christi|TX|78410||http://www.thexperience.faith/
+o41124207789804|Church Unlimited Northwest Campus|27.8592|-97.6652||15314 Northwest Blvd|Robstown|TX|78380|(361) 387-5985|http://www.wearechurchunlimited.com
+o41673722572876|Centerpoint Chapel|27.7254|-97.3629||4710 S Alameda St|Corpus Christi|TX|78412|(361) 658-8270|https://centerpoint-chapel-903.outreachapps.com/
+o41882091896157|Corpus Christi Altar of Prayer Church|27.7534|-97.4167||3945 Ayers St|Corpus Christi|TX|78415|(361) 851-1966|http://altarofprayer.placeweb.site
+o43294989096701|Grace Church Coastal Bend|27.7126|-97.3176||7000 Ocean Dr|Corpus Christi|TX|78412|(361) 851-7430|http://gracechurchcoastalbend.com/
+o45529990709418|St. Frances of Rome|27.7837|-97.9095||405 Pearle Ave|Agua Dulce|TX|78330|(361) 998-2216
+o4595835182678|Our Lady Of The Most Holy Trinity Church|27.7356|-97.4003|catholic|4421 Carroll Ln|Corpus Christi|TX|78411|(361) 857-6279|https://olmhtchurch.org
+o46925287685068|Church Unlimited|27.6033|-97.2228||15205 S Padre Island Dr Ste 200|Corpus Christi|TX|78418|(361) 360-1550|http://wearechurchunlimited.com
+o47600733221771|St Pius X Church|27.7182|-97.3645|catholic|5620 Gollihar Rd|Corpus Christi|TX|78412|(361) 993-4053|http://www.stpiusxcc.org/
+o47660407121960|Believe Church|27.7200|-97.3747||4420 S Staples St|Corpus Christi|TX|78411|(361) 334-9723|http://www.thebelieversfellowship.org
+o4766619192631|Bible Believers Baptist Church|27.8136|-97.5483|baptist|1701 Rand Morgan Rd|Corpus Christi|TX|78410|(361) 241-6100|http://www.my3bc.com
+o47908116241160|Tuloso-Midway Baptist Church|27.8301|-97.5573|baptist|9774 Leopard St|Corpus Christi|TX|78410|(210) 381-0757
+o47966733438262|El Redentor United Methodist Church|27.5837|-97.8049|methodist|406 W 6th St|Bishop|TX|78343|(361) 584-2181
+o48072491895344|Lighthouse Church|27.9546|-97.5827||411 Kime St|Odem|TX|78370|(361) 236-5790|https://lighthousechurchdilley.com
+o48166686469464|Trinity Worship Center|27.6859|-97.3499||7010 Holly Rd|Corpus Christi|TX|78412|(361) 991-4444|http://www.trinityworshipcc.com/
+o48725037181383|Boundless Love Fellowship|27.7226|-97.3754||4925 Gollihar Rd|Corpus Christi|TX|78412|(361) 563-3053
+o48996391822355|Family Life Outreach Church|27.7785|-97.4775||270 Heinsohn Rd|Corpus Christi|TX|78406|(361) 299-1222|http://www.floccc.org/
+o49180749408351|Grace Bible Fellowship|27.7867|-97.4155|nondenom|2339 Agnes St|Corpus Christi|TX|78405|(361) 510-9136|http://corpuschristians.com/
+o4995665517025|Pilgrim Rest Missionary Baptist Church|27.7736|-97.4250|baptist|2801 Sabinas St|Corpus Christi|TX|78405|(361) 879-0179
+o5008566729052|Kingdom Life Church|27.5903|-97.8092||811 W 3rd St|Bishop|TX|78343|(361) 459-4212
+o50624685106449|Amazing Grace Christian Church|27.9867|-97.3919||801 Victoria Ave|Taft|TX|78390|(361) 779-5030
+o5101024802171|St. Paul the Apostle Catholic Church|27.6489|-97.2930|catholic|2233 Waldron Rd|Corpus Christi|TX|78418|(361) 937-3864|http://www.stpaultheapostlecc.com/
+o51493032290056|Country Tabernacle Church|27.9003|-97.7817|pentecostal|5818 FM-666|Robstown|TX|78380|(361) 387-9885
+o51930311584369|Holy Family Catholic Church|27.9838|-97.3898|catholic|646 McIntyre Ave|Taft|TX|78390|(361) 528-3132|http://www.yellowpages.com/taft-tx/holy-family-catholic-church
+o53573260327470|The The Remnant House of worship|27.8970|-97.1495||843 S Commercial St|Aransas Pass|TX|78336
+o53863732164075|Christ Apostolic Tabernacle|27.6507|-97.2931|pentecostal|2149 Waldron Rd|Corpus Christi|TX|78418|(361) 885-5038|http://www.christapostolic.net
+o54979643449933|Sinai Evangelistic Center - Templo Sinai|27.7489|-97.4032||3001 Norton St|Corpus Christi|TX|78415|(361) 854-4285||||es
+o56061456694966|Higher Praise Church|27.6735|-97.2940||9729 S Padre Island Dr|Corpus Christi|TX|78418
+o56978923127176|Bridgeway Church|27.6651|-97.3577||3202 Rodd Field Rd|Corpus Christi|TX|78414|(361) 906-2201|https://bridgewaychurchcc.org/
+o5725038962447|First Lutheran Church|27.9537|-97.9431|lutheran|600 Dibrell St|Orange Grove|TX|78372|(361) 384-2712|https://firstogtx.wordpress.com/
+o58133232526563|Church of Christ PO Box 696 Aransas Pass, TX 78335|27.8965|-97.1519|churchofchrist|962 S Houston St|Aransas Pass|TX|78336|(361) 758-2611|https://aransaspasscofc.com/
+o59280614873475|Trinity Lutheran Church|27.5152|-97.8718|lutheran|401 W King Ave|Kingsville|TX|78363|(361) 592-7242|https://www.trinitykv.wixsite.com
+o59730124892186|11th Street Christian Church, Tx|27.9076|-97.1588||1157 W Nelson Ave|Aransas Pass|TX|78336|(361) 758-9325
+o60118331725382|Iglesia De Cristo|27.7832|-97.4301||241 Cheyenne St|Corpus Christi|TX|78405|(361) 882-8483||||es
+o60197532979306|Fuente Church|27.7994|-97.6603||509 TX-44|Robstown|TX|78380
+o60198318884998|Starks Memorial Church of God|27.7487|-97.4452|pentecostal|936 National Dr|Corpus Christi|TX|78416|(361) 853-2805
+o6046202490269|Lirio De Los Valles Church|27.5268|-97.8735||428 W Ave B|Kingsville|TX|78363|(361) 595-0082
+o62050485951014|Bayshore Bible Church|27.6830|-97.3487|nondenom|2145 Rodd Field Rd|Corpus Christi|TX|78414|(361) 444-5402|https://www.youtube.com/live/VjrjsQLi1yk
+o62667534559334|Iglesia Catolica Christ the King|27.7601|-97.4156|catholic|3423 Rojo St|Corpus Christi|TX|78415|(361) 883-2821|http://www.ctk-cc.org/|||es
+o62695709696007|Praise Victory Church|27.5309|-97.8445||1800 E Corral Ave|Kingsville|TX|78363|(361) 221-8073
+o62787075801456|First United Methodist Church|27.9444|-97.5906|methodist|1301 Haisley Ave|Odem|TX|78370|(361) 368-9187|https://www.venmo.com/u/OdemFUMC
+o64006123236366|King Star Baptist Church|27.5113|-97.8735|baptist|605 S 2nd St|Kingsville|TX|78363|(361) 592-2522
+o64229928050093|St John Baptist Church|27.7370|-97.4456|baptist|5445 Greenwood Dr|Corpus Christi|TX|78417|(361) 855-9351|http://www.stjohnbc.org
+o65349711550768|First United Methodist Church|27.5173|-97.8693|methodist|123 N 5th St|Kingsville|TX|78363|(361) 228-2078|http://www.umc.org
+o65359027468640|Turning Point Family Church|27.6955|-97.4154||6751 Weber Rd Ste 8|Corpus Christi|TX|78413|(361) 209-1004|http://turningpointfamilycc.org
+o66355945475915|Journey Church|27.8575|-97.6000||12150 I-37 Access Rd|Corpus Christi|TX|78410|(361) 242-2272|http://myjourneychurch.co
+o66820877575301|Our Lady of Guadalupe Catholic Church|27.7777|-97.4316|catholic|540 Hiawatha St|Corpus Christi|TX|78405|(361) 882-1951|http://olgcctx.com/
+o67845107050491|Strong Tower Fellowship|27.8729|-97.3242||433 Houston St|Portland|TX|78374|(361) 643-2871
+o69487761748027|Corpus Christi Community Church|27.6882|-97.4782|nondenom|1306 FM 43|Corpus Christi|TX|78415|(361) 210-6789|https://www.cccommunitychurch.org
+o69721780895672|Revive Church Corpus Christi|27.6363|-97.3020||3125 Waldron Rd|Corpus Christi|TX|78418|(361) 589-9136|http://www.revivechurchcorpus.org/
+o71454504764244|City On A Hill|27.7172|-97.4120||3516 Holly Rd|Corpus Christi|TX|78415|(361) 814-2624|http://cityonahill-cc.com
+o72407822547535|Faith Heritage Church|27.7503|-97.4061||1518 Devon Dr|Corpus Christi|TX|78415|(361) 991-2631
+o73436720988702|Macedonia Baptist Church|27.9045|-97.1553|baptist|750 W Greenwood Ave|Aransas Pass|TX|78336|(361) 758-5241|http://www.macedoniabaptistchurch.org
+o7641810858648|Segunda Iglesia Bautista|27.7194|-97.4100|baptist|5405 Carroll Ln|Corpus Christi|TX|78415|(361) 852-0919||||es
+o76966393636850|Central Baptist Church|27.8848|-97.2058|baptist|2555 Tiner Ln|Ingleside|TX|78362|(361) 776-2140
+o77382303620445|Community Baptist Church|27.2927|-97.8127|baptist|6311 S Highway 77|Riviera|TX|78379|(361) 296-3779
+o78736900261621|El Mesias Baptist Church|27.7543|-97.4493|baptist|4418 Molina Dr|Corpus Christi|TX|78416|(361) 853-7103|https://elmesias-baptist-church.hub.biz/
+o78866585078268|Grace United Methodist Church|27.8568|-97.6503|methodist|14521 Northwest Blvd|Corpus Christi|TX|78410|(361) 933-0109|http://www.ccgrace.cc/
+o79001561811883|Abundant Life Fellowship|27.8282|-97.5517||9550 Leopard St|Corpus Christi|TX|78410|(361) 241-0090|http://abundantlifecorpuschristi.com/
+o79216099423616|Rios de Agua Viva|27.7782|-97.4099||1821 Morgan Ave|Corpus Christi|TX|78404|(361) 687-6601
+o80502140289469|Schoenstatt Movement Center|27.7326|-97.3681|catholic|4343 Gaines St|Corpus Christi|TX|78412|(361) 992-9841
+o80812005197568|Our Lady of Mount Carmel Mission|27.7688|-97.5394|catholic|1080 S Clarkwood Rd|Corpus Christi|TX|78406|(361) 265-0610
+o81665793057806|First Baptist Church|27.8316|-97.0599|baptist|200 N Station St|Port Aransas|TX|78373|(361) 749-6479|http://www.fbcporta.com/
+o822345273703|El Buen Pastor United Methodist Church|27.5203|-97.8632|methodist|416 N 9th St|Kingsville|TX|78363|(361) 592-6689|http://www.umc.org/
+o82237854717498|No Limits Church|27.8369|-97.5859||4035 Starlite Ln|Corpus Christi|TX|78410||http://www.nolimitschurch.co/
+o84829211175491|St Paul United Methodist Church|27.8016|-97.4050|methodist|1202 Sam Rankin St|Corpus Christi|TX|78401|(361) 884-7056
+o85038599409303|Providence Reformed Episcopal Church|27.7786|-97.4029|episcopal|1201 Morgan Ave|Corpus Christi|TX|78404|(361) 728-3720|http://www.providencerec.org/
+o86024271394510|Church of the Good Shepherd|27.7863|-97.3963||700 S Upper Broadway St|Corpus Christi|TX|78401|(361) 882-1735|http://www.cotgs.org/
+o86486209694643|First United Methodist Church|27.7976|-97.6617|methodist|501 E Ligustrum Blvd|Robstown|TX|78380|(361) 387-2932|http://umc.org
+o86623163906173|Dominican Sisters|27.8505|-97.6089||12217 Hearn Rd|Corpus Christi|TX|78410|(361) 242-8829|http://dominican-sisters.net
+o86966213486514|Calvary Lighthouse Church|27.9118|-97.3371||7251 Buddy Ganem Dr|Taft|TX|78374|(361) 633-3308|https://www.youtube.com/@CalvaryLighthouseChurch
+o87044767443428|Central Baptist Church|27.5187|-97.8574|baptist|901 E Henrietta Ave|Kingsville|TX|78363|(361) 592-2381|https://www.sbc.net/
+o87558161253727|Breakthrough Church|27.7720|-97.4007||1817 S Alameda St|Corpus Christi|TX|78404
+o87883371750703|Lily of the Valley Ebenezer Church|27.5268|-97.8735||428 W B Ave|Kingsville|TX|78363
+o87963204501334|Faith Family Baptist Church|27.6361|-97.3357|baptist|78413|Corpus Christi|TX|78418
+o88414988092648|Our Lady of Guadalupe Catholic Church|27.9637|-97.6678|catholic||Odem|TX
+o88756746910415|Family Worship Center of Corpus Christi|27.7766|-97.4269||3251 Baldwin Blvd|Corpus Christi|TX|78405|(361) 563-8359
+o90443348002094|Champion's Fellowship Church|27.7691|-97.4105||2637 Terrace St|Corpus Christi|TX|78404|(361) 882-4746
+o90650620889227|Mission Church Corpus Christi|27.6885|-97.3631||2222 Airline Rd|Corpus Christi|TX|78414|(361) 701-3755
+o90901550170491|St Paul Lutheran Church|27.5095|-97.8622|lutheran|521 E Doddridge Ave|Kingsville|TX|78363|(361) 592-6531|http://www.stpaulkingsville.com/
+o91153646297197|Iglesia Bautista El Cordero De Dios|27.7311|-97.4088|baptist|3336 McArdle Rd|Corpus Christi|TX|78415|(361) 855-1556|https://iglesia-bautista-el-cordero-de-dios.hub.biz/|||es
+o91241627865113|First Presbyterian Church|27.8871|-97.3258|presbyterian|1701 Crosby St|Portland|TX|78374|(361) 643-0000|http://www.1stpresportland.com
+o91349043967546|Diocese of Corpus Christi|27.7682|-97.4086||1426 Baldwin Blvd|Corpus Christi|TX|78404|(361) 885-7501|http://www.diocesecc.org
+o91471131340053|Templo Trinidad|27.7971|-97.4020||719 Waco St|Corpus Christi|TX|78401|(361) 881-8443|https://www.youtube.com/channel/UCN8b77yAvKQWRgncgrxfAwg|||es
+o91532021338282|Faith Community Church Corpus Christi|27.6703|-97.3551|nondenom|2902 Rodd Field Rd|Corpus Christi|TX|78414|(361) 701-3039|https://faithcommunitychurch2902.wordpress.com
+o94519541435994|Crossroads Church|27.9105|-97.1419||417 N Houston St|Aransas Pass|TX|78336|(361) 758-2044|https://youtube.com/@CrossroadsChurchAransasPass
+o95842736474824|God's Glory Baptist Church|27.6731|-97.2943|baptist|1122 Baywood Ln|Corpus Christi|TX|78418|(361) 777-6125|http://www.lakesidebaptistchurch.com
+o97049483127434|Truth Community Church|27.4751|-97.8376|nondenom|2205 E Escondido Rd|Kingsville|TX|78363|(361) 728-9530|http://truthkingsville.com/
+o9783743437716|Iglesia De Valle|27.4942|-97.8578||2405 Brahma Blvd|Kingsville|TX|78363|||||es
+o98503351263498|Grace Community Church|27.6688|-97.3016|nondenom|1514 Flour Bluff Dr|Corpus Christi|TX|78418|(361) 208-2381|http://www.gracecommunitycc.com/
+o98593732105774|First Christian Church|27.7532|-97.3823|disciples|3401 Santa Fe St|Corpus Christi|TX|78411|(361) 854-3044|http://www.fcc-cc.org/
+o99577284809790|Coastal Bend Family Worship Center|27.9050|-97.1542||520 S Saunders St|Aransas Pass|TX|78336|(361) 758-8221|https://cbfwc.org/
+o99925676265936|Central Christian Church|27.7932|-97.6665||201 E Avenue D|Robstown|TX|78380|(361) 387-8421|http://www.centralaz.com
+r7626170|Church of Christ - Parkway|27.7391|-97.3936|churchofchrist|4141 Brawner Pkwy|Corpus Christi|TX|78411|(361) 855-9810|http://www.parkwaychurchofchrist.us/
 w1015277541|St. Joseph Catholic Church|27.8314|-97.0602|catholic|110 North Station Street|Port Aransas|TX|78373|(361) 749-5825|https://stjosephportaransas.com||w
-w1144571783|Port Aransas Church of Christ|27.8356|-97.0605|churchofchrist||Port Aransas|TX
-w1332741291|Community Presbyterian Church|27.8321|-97.0632|presbyterian||Port Aransas|TX
-w205231821|Travis Baptist Church|27.7089|-97.4052|baptist||Corpus Christi|TX
-w262235846|Chruch Unlimited|27.6931|-97.4496||7451 Bay Area Drive|Corpus Christi|TX|78415
-w262713481|Saint Marks Episcopal Church|27.6797|-97.3651|episcopal||Corpus Christi|TX
+w1144571783|Port Aransas Church of Christ|27.8356|-97.0605|churchofchrist|205 E Brundrett Ave|Port Aransas|TX|78373|(361) 749-5498|http://www.church-of-christ.org
+w1332741291|Community Presbyterian Church|27.8321|-97.0632|presbyterian|113 S Alister St|Port Aransas|TX|78373|(361) 749-5319|https://communitypresbyterianchurch.org/contact-jelm
+w205231821|Travis Baptist Church|27.7089|-97.4052|baptist|5802 Weber Rd|Corpus Christi|TX|78413|(361) 853-9967|http://www.travisbaptist.org/
+w262235846|Chruch Unlimited|27.6931|-97.4496||7451 Bay Area Drive|Corpus Christi|TX|78415|(361) 993-5900|http://churchunlimited.com
+w262713481|Saint Marks Episcopal Church|27.6797|-97.3651|episcopal|2727 Airline Rd|Corpus Christi|TX|78414|(361) 994-0285|http://stmarkscc.com/
 w262725945|Second Baptist Church|27.6792|-97.3892|baptist|6701 South Staples Street|Corpus Christi|TX|78413|(361) 994-0266|https://www.2bc.org/
-w264399262|Saint Luke's United Methodist Church|27.7563|-97.3927|methodist|3151 Reid Drive|Corpus Christi|TX|78404|(361) 854-5374
-w264399276|Lindale Baptist Church|27.7558|-97.3920|baptist|610 Glazebrook Street|Corpus Christi|TX|78404|(361) 855-7763
-w386535496|Church Unlimited|27.6617|-97.3597||3402 Rodd Field Road|Corpus Christi|TX|78414
-w399282246|United Methodist Church|27.7829|-97.3950|methodist|900 South Shoreline Boulevard|Corpus Christi|TX
+w264399262|Saint Luke's United Methodist Church|27.7563|-97.3927|methodist|3151 Reid Drive|Corpus Christi|TX|78404|(361) 854-5374|http://stlukesmethodistcctx.org/
+w264399276|Lindale Baptist Church|27.7558|-97.3920|baptist|610 Glazebrook Street|Corpus Christi|TX|78404|(361) 855-7763|http://www.LindaleBaptistChurch.com/
+w386535496|Church Unlimited|27.6617|-97.3597||3402 Rodd Field Road|Corpus Christi|TX|78414|(361) 360-1523|https://churchunlimited.com/ythunlimited
+w399282246|United Methodist Church|27.7829|-97.3950|methodist|900 South Shoreline Boulevard|Corpus Christi|TX|78401|(361) 884-0391|http://ccfumc.com/
 w435067912|Asbury United Methodist Church|27.6666|-97.3975|methodist|7501 South Staples Street|Corpus Christi|TX|78413|(361) 992-7501|https://asburycc.org/
 w498584086|Saint Philip the Apostle Catholic Church|27.6704|-97.3750|catholic|3513 Cimarron Road|Corpus Christi|TX|78414|(361) 991-5146|https://www.stphilipcc.com/||w
-w511873458|Southside Community Church|27.6677|-97.3634|presbyterian|3346 Airline Road|Corpus Christi|TX|78414|(361) 992-4977
+w511873458|Southside Community Church|27.6677|-97.3634|presbyterian|3346 Airline Road|Corpus Christi|TX|78414|(361) 992-4977|http://www.southsidepca.org/contact.html
 w522422217|Harborview Chapel|27.8244|-97.3887||3710 Seagull Boulevard|Corpus Christi|TX|78402|(361) 884-5447
-w524793897|Grace Presbyterian Church|27.6596|-97.3838|presbyterian||Corpus Christi|TX
-w524798860|Kings Crossing Church of Christ|27.6629|-97.3913|churchofchrist||Corpus Christi|TX
-w524799272|Heritage Baptist Chuch|27.6690|-97.4032|baptist||Corpus Christi|TX
-w524806600|Fellowship of Oso Creek|27.6507|-97.3615|||Corpus Christi|TX
+w524793897|Grace Presbyterian Church|27.6596|-97.3838|presbyterian|6301 Yorktown Blvd|Corpus Christi|TX|78414|(361) 985-8585|http://www.GraceChurchCorpus.com/
+w524798860|Kings Crossing Church of Christ|27.6629|-97.3913|churchofchrist|5901 Yorktown Blvd #5802|Corpus Christi|TX|78414|(361) 992-8251|https://kingscrossingcoc.com/
+w524799272|Heritage Baptist Chuch|27.6690|-97.4032|baptist|5217 Yorktown Blvd|Corpus Christi|TX|78413|(361) 855-4222|http://www.heritagebaptistcctx.org/
+w524806600|Fellowship of Oso Creek|27.6507|-97.3615||7402 Yorktown Blvd|Corpus Christi|TX|78414|(361) 993-4463|http://osocreek.org/
 w524806602|Church of Christ - South|27.6662|-97.3566|churchofchrist||Corpus Christi|TX
-w524971958|Solid Rock Church|27.6730|-97.4070|||Corpus Christi|TX
-w524972116|Yorktown Baptist Church|27.6699|-97.4057|baptist||Corpus Christi|TX
-w524972203|Saint John the Baptist Catholic Church|27.6741|-97.4090|catholic||Corpus Christi|TX
-w525184408|Lord of the Harvest Church|27.6950|-97.3373||7333 McArdle Road|Corpus Christi|TX|78412
-w525221983|Summit Church|27.7027|-97.4115|||Corpus Christi|TX
-w525282141|Trinity Church of the Nazarene|27.7034|-97.4107|nazarene||Corpus Christi|TX
-w525421533|Covenant Baptist Church|27.6914|-97.3466|baptist||Corpus Christi|TX
-w529850630|Solid Rock Church|27.7621|-97.4123|||Corpus Christi|TX
-w530070255|Primera Iglesia Bautista|27.7619|-97.4142|baptist||Corpus Christi|TX||||||es
-w530451807|St Matthew Baptist Church|27.8008|-97.4008|baptist|1101 Waco Street|Corpus Christi|TX|78401
+w524971958|Solid Rock Church|27.6730|-97.4070||4922 Yorktown Blvd|Corpus Christi|TX|78413|(361) 887-6465|https://solidrock.tv/yorktown
+w524972116|Yorktown Baptist Church|27.6699|-97.4057|baptist|5025 Yorktown Blvd|Corpus Christi|TX|78413|(361) 993-9675|http://www.yorktown.cc/
+w524972203|Saint John the Baptist Catholic Church|27.6741|-97.4090|catholic|7522 Everhart Rd|Corpus Christi|TX|78413|(361) 991-4400|http://www.sjbcctx.org/
+w525184408|Lord of the Harvest Church|27.6950|-97.3373||7333 McArdle Road|Corpus Christi|TX|78412|(361) 993-0222|http://lothchurch.com/
+w525221983|Summit Church|27.7027|-97.4115||6301 Weber Rd|Corpus Christi|TX|78413|(361) 806-2211|http://www.summitchurchkansas.com/
+w525282141|Trinity Church of the Nazarene|27.7034|-97.4107|nazarene|6225 Weber Rd|Corpus Christi|TX|78413|(361) 853-1234|http://www.cctrinitynaz.org/
+w525421533|Covenant Baptist Church|27.6914|-97.3466|baptist|7001 Williams Dr|Corpus Christi|TX|78412|(361) 549-3414|http://covenantbaptistcc.com
+w529850630|Solid Rock Church|27.7621|-97.4123||3035 Ayers St|Corpus Christi|TX|78404|(361) 887-6465|http://www.solidrock.tv/
+w530070255|Primera Iglesia Bautista|27.7619|-97.4142|baptist|1509 Tarlton St|Corpus Christi|TX|78415|(361) 884-3582|https://pibcc.org|||es
+w530451807|St Matthew Baptist Church|27.8008|-97.4008|baptist|1101 Waco Street|Corpus Christi|TX|78401|(361) 884-4121|http://www.stmattbc.com/
 w530452305|Corpus Christi Cathedral|27.7945|-97.3970|catholic|505 North Upper Broadway|Corpus Christi|TX|78401|(361) 883-4213|https://www.cccathedral.com/
-w530453052|Saint Nicholas Greek Orthodox Church|27.7877|-97.3961|orthodox|502 South Chaparral Street|Corpus Christi|TX||(361) 883-9843|https://www.stnicholasgoc.net/
-w594470639|Incarnete Word Covent|27.6749|-97.3985|||Corpus Christi|TX
-w615629665|King's Way Family Church|27.4995|-97.8447||1727 Senator Carlos Truan Boulevard|Kingsville|TX|78363
-w673370035|Annaville Seventh Day Adventist Church|27.8322|-97.5984|adventist||Robstown|TX
-w673370037|Saint Andrews Episcopal Church|27.8611|-97.6228|episcopal||Robstown|TX
-w673370039|Saint Marys Catholic Church|27.8681|-97.6185|catholic||Robstown|TX
-w673370040|Guadalupe Church|27.9719|-97.6792|||Edroy|TX
-w707479269|Gracepoint Church|27.9069|-97.3207||4755 Wildcat Drive|Portland|TX|78374
-w707870672|First Baptist Church of Portland|27.8828|-97.3197|baptist|1305 Wildcat Drive|Portland|TX|78374||https://fbcportlandtx.org/
-w707898017|Portland Church of Christ|27.8915|-97.3221|churchofchrist||Portland|TX|||http://www.portlandtxcofc.com/index.html
-w707926276|St. Christopher's by-the-Sea|27.8769|-97.3188|episcopal||Portland|TX|||http://www.stchrisport.com/
-w817658164|Island Presbyterian Church|27.5965|-97.2303|presbyterian||Corpus Christi|TX
-w840373508|Calallen Baptist Church|27.8697|-97.6244|baptist|13505 I-37 Access Road|Corpus Christi|TX|78410|||Su 11:00; We 18:00
+w530453052|Saint Nicholas Greek Orthodox Church|27.7877|-97.3961|orthodox|502 South Chaparral Street|Corpus Christi|TX|78401|(361) 883-9843|https://www.stnicholasgoc.net/
+w594470639|Incarnete Word Covent|27.6749|-97.3985||5201 Lipes Blvd|Corpus Christi|TX|78413|(361) 882-5413|http://www.iwbscc.org/
+w615629665|King's Way Family Church|27.4995|-97.8447||1727 Senator Carlos Truan Boulevard|Kingsville|TX|78363|(361) 592-5132|http://www.kingswayfamilychurch.org/
+w673370035|Annaville Seventh Day Adventist Church|27.8322|-97.5984|adventist|2710 Violet Rd|Robstown|TX|78410|(361) 241-5501|http://www.annavillesda.org/
+w673370037|Saint Andrews Episcopal Church|27.8611|-97.6228|episcopal|13026 Leopard St|Robstown|TX|78410|(361) 241-9240|http://www.standrewsincc.org/
+w673370039|Saint Marys Catholic Church|27.8681|-97.6185|catholic|4849 Cynthia St|Robstown|TX|78410|(361) 241-3432|http://stmarycathedrallansing.catholicweb.com
+w673370040|Guadalupe Church|27.9719|-97.6792|catholic|18013 Co Rd 25A|Edroy|TX|78370|(361) 368-9156
+w707479269|Gracepoint Church|27.9069|-97.3207||4755 Wildcat Drive|Portland|TX|78374|(361) 643-2000|https://www.gracepointportland.org/serve
+w707870672|First Baptist Church of Portland|27.8828|-97.3197|baptist|1305 Wildcat Drive|Portland|TX|78374|(361) 643-6506|https://fbcportlandtx.org/
+w707898017|Portland Church of Christ|27.8915|-97.3221|churchofchrist|2009 Wildcat Dr|Portland|TX|78374|(361) 643-6571|http://www.portlandtxcofc.com/index.html
+w707926276|St. Christopher's by-the-Sea|27.8769|-97.3188|episcopal|820 Wildcat Dr|Portland|TX|78374|(361) 643-3514|http://www.stchrisport.com/
+w817658164|Island Presbyterian Church|27.5965|-97.2303|presbyterian|14030 Fortuna Bay Dr|Corpus Christi|TX|78418|(361) 949-8770
+w840373508|Calallen Baptist Church|27.8697|-97.6244|baptist|13505 I-37 Access Road|Corpus Christi|TX|78410|(361) 241-4272|https://linktr.ee/CalallenBaptistChurch|Su 11:00; We 18:00
 w882998292|Our Lady Star of the Sea|27.8202|-97.3929|catholic|3110 E Causeway Blvd|Corpus Christi|TX|78402|(361) 883-4507|https://olsscc.org/

@@ -1,77 +1,166 @@
 n358629130|Church of Christ|38.9686|-98.2809|churchofchrist||Vesper|KS
-n358629133|Saint John Church|38.9964|-98.1520||966 n highway 14|Lincoln|KS|67455
-n358629141|Saint Pauls Church|38.9439|-98.0803|||Lincoln|KS
+n358629133|Saint John Church|38.9964|-98.1520|lutheran|966 n highway 14|Lincoln|KS|67455|(785) 524-4039|http://www.stjohnlincoln.com/
+n358629141|Saint Pauls Church|38.9439|-98.0803|lutheran|2282 E Fox Dr|Lincoln|KS|67455|(785) 524-4046|http://www.stpaulslincoln.org/
 n358629194|Trinity Church|38.7542|-98.8756|||Russell|KS
-n358629233|Excelsior Church|38.8413|-98.3391|lutheran||Ellsworth|KS
+n358629233|Excelsior Church|38.8413|-98.3391|lutheran|9th Road and Avenue C|Ellsworth|KS|67490
 n358629263|Immanuel Church|38.7081|-98.9120|||Russell|KS
 n358629267|American Church|38.7150|-98.9129|||Russell|KS
 n358629278|Shannon Friends Church|38.7256|-98.7640|quaker||Russell|KS
-n358629462|Salem Church|38.4639|-98.4054|||Bushton|KS
-n358629467|Holy Name Church|38.4931|-98.4426|||Bushton|KS
-n358629470|Ebenezer Church|38.3911|-98.2756|||Lyons|KS
+n358629462|Salem Church|38.4639|-98.4054|methodist|517 Avenue E|Bushton|KS|67427|(620) 562-3334|http://www.umc.org
+n358629467|Holy Name Church|38.4931|-98.4426|catholic|296 3rd Rd|Bushton|KS|67427|(620) 257-3503|http://www.stpaulslyons.com/
+n358629470|Ebenezer Church|38.3911|-98.2756|methodist|1210 Avenue J|Lyons|KS|67554|(620) 257-2795
 n358629522|Bergtal Church|38.3189|-98.9773|||Pawnee Rock|KS
-n358629564|Ellinwood Church|38.2897|-98.5726|||Ellinwood|KS
-n358629590|Midland Church|38.2536|-98.0884|||Lyons|KS
-n358629641|Peace Church|38.1592|-98.6579|||Hudson|KS
+n358629564|Ellinwood Church|38.2897|-98.5726|baptist|503 SE 110 Ave A|Ellinwood|KS|67526|(620) 564-2875|http://www.ellinwoodfbc.org
+n358629590|Midland Church|38.2536|-98.0884|ucc|1955 22nd Rd|Lyons|KS|67579|(620) 422-3678|https://www.ucc.org/church/midland-community-ucc
+n358629641|Peace Church|38.1592|-98.6579||492 NE 140th St|Hudson|KS|67545|(620) 786-9780|http://www.ucc.org
 n358629644|Mount Pleasant Church|38.2467|-98.6923|||Great Bend|KS
 n358629652|West Salem Church|38.1439|-98.3256|||Huntsville|KS
 n358629656|Triumph Church|38.1731|-98.2887|||Alden|KS
-n358629689|Eden Valley Church|38.0431|-98.8401|||Saint John|KS
+n358629689|Eden Valley Church|38.0431|-98.8401||502 NW 60th St|Saint John|KS|67576|(620) 549-6433|http://www.brethren.org/church/45040-Eden-Valle.html
 n358629695|New Hope Church|38.1006|-98.7473|||Saint John|KS
-n358629701|Calvary Church|38.0133|-98.6001|||Stafford|KS
+n358629701|Calvary Church|38.0133|-98.6001|baptist|804 NE 40th St|Stafford|KS|67578|(620) 234-5327|http://www.cbcstafford.org/
 n358629706|Fairview Church|38.0428|-98.3915|||Huntsville|KS
-n358629713|Sterling Church|38.0872|-98.2528|||Huntsville|KS
+n358629713|Sterling Church|38.0872|-98.2528|nondenom|3017 N Sterling Rd|Huntsville|KS|67579|(620) 204-5475|http://sterlingbiblechurch.com/index.htm
 n358629719|Fairview Church|38.0581|-98.0359|||Hutchinson|KS
-n358629724|Salem Church|38.1161|-98.1426|||Nickerson|KS
-n358639554|Central Baptist Church|38.3640|-98.7843|baptist||Great Bend|KS
-n358639556|Central Free Will Baptist Church|38.3720|-98.7795|baptist||Great Bend|KS
-n358639561|Church of Christ|38.3630|-98.7674|churchofchrist||Great Bend|KS
-n358639563|Church of the Nazarene|38.3661|-98.8001|nazarene||Great Bend|KS
+n358629724|Salem Church|38.1161|-98.1426|nondenom|5603 N Salem Rd|Nickerson|KS|67561|(620) 422-3466|http://salemcommunitychurch.net
+n358639554|Central Baptist Church|38.3640|-98.7843|baptist|3301 Lakin Ave|Great Bend|KS|67530|(620) 793-8491|https://www.centralbaptistchurchofgb.com/
+n358639556|Central Free Will Baptist Church|38.3720|-98.7795|baptist|2000 Monroe St|Great Bend|KS|67530|(620) 797-1271|https://great-bend.heritage-baptist-church.us
+n358639561|Church of Christ|38.3630|-98.7674|churchofchrist|1122 Stone St|Great Bend|KS|67530|(620) 792-4647|https://www.greatbendchurchofchrist.com/
+n358639563|Church of the Nazarene|38.3661|-98.8001|nazarene|4811 Broadway Ave|Great Bend|KS|67530|(620) 793-6139|http://gbfirstnaz.org/
 n358639566|Evangelical Friends Church|38.3653|-98.8111|quaker||Great Bend|KS
 n358639568|First Assembly of God Church|38.3583|-98.8120|pentecostal||Great Bend|KS
-n358639570|First Baptist Church|38.3711|-98.7601|baptist||Great Bend|KS
+n358639570|First Baptist Church|38.3711|-98.7601|baptist|1601 19th St|Great Bend|KS|67530|(620) 792-3894|https://first-baptist-church-ks-85.hub.biz/
 n358639573|First Christian Church|38.3670|-98.7681|disciples||Great Bend|KS
 n358639574|First Church of Christ Science|38.3642|-98.7718|||Great Bend|KS
-n358639576|First Church of God|38.3642|-98.7620|pentecostal||Great Bend|KS
+n358639576|First Church of God|38.3642|-98.7620|pentecostal|1224 Baker Ave|Great Bend|KS|67530|(620) 793-5231|http://www.firstchurchofgod.info/
 n358639579|First Congregational United Church of Christ|38.3686|-98.7856|ucc||Great Bend|KS
-n358639581|First Southern Baptist Church|38.3706|-98.7840|baptist||Great Bend|KS
-n358639585|First United Methodist Church|38.3653|-98.7676|methodist||Great Bend|KS
+n358639581|First Southern Baptist Church|38.3706|-98.7840|baptist|3301 19th St|Great Bend|KS|67530|(620) 793-8444|http://www.fsbcgreatbend.com/
+n358639585|First United Methodist Church|38.3653|-98.7676|methodist|2123 Forest Ave|Great Bend|KS|67530|(620) 792-2148|http://www.gbfumc.org/
 n358639588|Great Bend Bible Church|38.3658|-98.7926|nondenom||Great Bend|KS
 n358639594|Heritage Baptist Temple|38.3631|-98.7834|baptist||Great Bend|KS
 n358639598|Immanuel Baptist Church|38.3761|-98.7576|baptist||Great Bend|KS
 n358639603|King Memorial United Methodist Church|38.3678|-98.7718|methodist||Great Bend|KS
-n358639606|Our Savior Lutheran Church|38.3653|-98.8151|lutheran||Great Bend|KS
+n358639606|Our Savior Lutheran Church|38.3653|-98.8151|lutheran||Great Bend|KS|67530|(620) 792-6901|http://oursaviorchurch.org
 n358639609|Prairie Foursquare Church|38.3664|-98.7665|pentecostal||Great Bend|KS
-n358639611|Saint John's Episcopal Church|38.3732|-98.7853|episcopal|2107 Polyantha Tyler Street|Great Bend|KS|67530
-n358639613|Saint Mark Lutheran Church|38.3731|-98.7812|lutheran||Great Bend|KS
+n358639611|Saint John's Episcopal Church|38.3732|-98.7853|episcopal|2107 Polyantha Tyler Street|Great Bend|KS|67530|(620) 792-6011
+n358639613|Saint Mark Lutheran Church|38.3731|-98.7812|lutheran|2101 Jackson St|Great Bend|KS|67530|(620) 792-4796
 n358639619|Prince of Peace Catholic Church|38.3669|-98.7936|catholic|4100 Broadway Avenue|Great Bend|KS|67530|(620) 792-1396|https://greatbendcatholic.com/
 n358639623|Saint Rose Catholic Church|38.3661|-98.7620|catholic||Great Bend|KS
-n358642781|Grace Lutheran Church|38.3438|-98.2165|lutheran||Lyons|KS
-n358642783|Saint Pauls Catholic Church|38.3362|-98.2092|catholic||Lyons|KS
-n358642786|First Christian Church|38.3457|-98.2043|disciples||Lyons|KS
-n358642788|First Baptist Church|38.3458|-98.2050|baptist||Lyons|KS
+n358642781|Grace Lutheran Church|38.3438|-98.2165|lutheran|1111 W Lincoln St|Lyons|KS|67554|(620) 257-2204|http://www.kslcms.org
+n358642783|Saint Pauls Catholic Church|38.3362|-98.2092|catholic|1205 S Douglas Ave|Lyons|KS|67554|(620) 257-3503|http://stpaulslyons.com/
+n358642786|First Christian Church|38.3457|-98.2043|disciples|220 West Ave S|Lyons|KS|67554|(620) 257-2071|https://tithely.app.link/first-christian-church-of-lyons
+n358642788|First Baptist Church|38.3458|-98.2050|baptist||Lyons|KS||(620) 257-5622|http://fbctyler.org
 n358642791|First Methodist Church|38.3470|-98.2062|methodist||Lyons|KS
-n358642793|First Presbyterian Church|38.3458|-98.2063|presbyterian||Lyons|KS
+n358642793|First Presbyterian Church|38.3458|-98.2063|presbyterian|221 S Pioneer Ave|Lyons|KS|67554|(620) 257-3064|http://www.pcusa.org
 n4503631622|Great Bend Seventh-day Adventist Church|38.3608|-98.8305|adventist|7 Southwest 30 Avenue|Great Bend|KS|67530|(620) 793-5096|https://greatbend22.adventistchurchconnect.org/
-n5173095037|Fairview United Methodist Church|38.0581|-98.1607|methodist||Hutchinson|KS
-n9951645490|Bible Baptist Church|38.8994|-98.8619|baptist||Russell|KS
-n9951663787|Otterbein United Methodist Church|38.8909|-98.8608|methodist||Russell|KS
-n9951666235|Trinity United Methodist Church|38.8878|-98.8606|methodist||Russell|KS
-w1492279641|Pentecostal Church of God International Movement|38.3684|-98.7761|pentecostal|2701 17th Street|Great Bend|KS|67530|||||es
-w1492286748|First Congregational United Church of Christ|38.3733|-98.7857|ucc|3400 21st Street|Great Bend|KS|67350
-w1492685551|Refreshed and Redeemed Church of the Nazarene|38.7283|-98.2199|nazarene|307 Webb Street|Ellsworth|KS|67439
-w1492687357|Divine Hope Church|38.7324|-98.2284||103 West 4th Street|Ellsworth|KS|67439
-w1511724178|Saint John Lutheran Church|38.8899|-98.8595|lutheran|425 North Main Street|Russell|KS
-w1512083411|St. Mary Queen of Angels Catholic Church|38.8807|-98.8629|catholic|415 South Windsor Street|Russell|KS
-w277414618|Concordia Lutheran Church|38.5219|-98.7823|lutheran||Hoisington|KS|67544
-w433173159|St. Wenceslaus Catholic Church|38.8223|-98.4728|catholic||Wilson|KS||(785) 658-3361|https://salinadiocese.org/diocesan-directory/parishes-list/parish-listing/524-st-wenceslaus-parish-wilson
-w433173162|Immanuel Lutheran Church|38.8228|-98.4759|lutheran||Wilson|KS
-w577718327|Saint John the Evangelist Catholic Church|38.5182|-98.7772|catholic|108 East 5th Street|Hoisington|KS
-w577736314|First United Presbyterian Church|38.3769|-98.7737|presbyterian||Great Bend|KS
-w577739069|Trinity Lutheran Church|38.3756|-98.7765|lutheran||Great Bend|KS
-w720628068|Emmanuel Lutheran Church|38.5236|-98.7798|lutheran|1101 North Vine Street|Hoisington|KS|||https://www.sofcentralkansas.org/
-w720628888|New Life Baptist Church|38.5245|-98.7813|baptist|364 12th Street|Hoisington|KS|||https://www.facebook.com/pg/newlifebaptistchurchhoisington
+n5173095037|Fairview United Methodist Church|38.0581|-98.1607|methodist|410 N Fairview Rd|Hutchinson|KS|67561
+n9951645490|Bible Baptist Church|38.8994|-98.8619|baptist|1421 N Lincoln St|Russell|KS|67665|(785) 483-4807|http://www.bbcrussellks.com
+n9951663787|Otterbein United Methodist Church|38.8909|-98.8608|methodist|120 W Wisconsin St|Russell|KS|67665|(785) 483-2629|https://russellomc.com/
+n9951666235|Trinity United Methodist Church|38.8878|-98.8606|methodist|221 N Maple St|Russell|KS|67665|(785) 483-2440|http://russelltrinityumc.org/
+o100130448076024|St. Joseph Catholic Church|38.8569|-98.5792|catholic|I-70 E|Dorrance|KS|67634
+o101205483260201|Solid Word Ministries of Kansas|38.3963|-98.7646||242-A Hwy 281|Great Bend|KS|67530|(620) 797-0185
+o10800831301520|First Baptist Church|38.8230|-98.4681|baptist|2710 Ave A|Wilson|KS|67490|(785) 658-2499|http://www.wilsonbaptist.com/
+o111726769988754|Claflin United Methodist Church|38.5232|-98.5359|methodist|120 3rd St|Claflin|KS|67525|(620) 587-3505|http://www.facebook.com/l.php
+o113085094116864|Holy Family Parish Odin Kansas|38.5637|-98.6091|catholic|1387 NE 90 Ave|Claflin|KS|67525|(620) 587-3628|http://iccholyfamily.com/
+o12350061108135|Church of Christ|38.8859|-98.8504|churchofchrist|29 N Franklin St|Russell|KS|67665|(785) 483-2697|http://church-of-christ.org
+o125871614168337|St Bernard's Catholic Church|38.7349|-98.2289|catholic|911 N Kansas Ave|Ellsworth|KS|67439|(785) 472-3136|http://www.stbstistj.com/
+o130719785906514|King's Cross Church - Lyons|38.2107|-98.2052|||Sterling|KS||(937) 597-1880|http://www.kingscrosslyons.org/
+o130962214325865|CrossPoint Sterling|38.2022|-98.2081||109 W Garfield Ave|Sterling|KS|67579|(620) 663-4164|http://www.crosspointnow.net
+o134172943152092|CrossPoint Church|38.3331|-98.7639|baptist|57 SE 20 Rd|Great Bend|KS|67530|(620) 663-4164|http://crosspointnow.net
+o135161207881766|Praise Chapel Revival Lyons|38.3572|-98.2016||700 N Grand Ave|Lyons|KS|67554|(805) 330-7816
+o138755180957112|Little River Congregational Church|38.3974|-98.0113|ucc|410 Clinton St|Little River|KS|67457|(620) 899-8412|https://www.facebook.com/LittleRiverCongregational/
+o143654031218194|First Baptist Church of Nickerson|38.1517|-98.0858|baptist|504 W Ave C|Nickerson|KS|67561|(620) 422-3882|http://1BaptistNickerson.webstarts.com/
+o145584082758376|Catholic Church Parish Hall|38.7111|-98.1564|catholic|127 N Missouri Ave|Kanopolis|KS|67454|(785) 472-4628
+o15261318993268|Midland UCC Church|38.2589|-98.0879|ucc|1955 22nd Rd|Sterling|KS|67579|(620) 422-3678|https://www.ucc.org/church/midland-community-ucc
+o15330781455785|St Paul's United Church of Christ|38.5850|-98.4080|ucc|301 E Nassau Ave|Holyrood|KS|67450|(785) 252-3410|http://www.ucc.org
+o15446879138225|Zion Lutheran Church|38.5233|-98.5391|lutheran|121 5th St|Claflin|KS|67525|(620) 587-3698
+o157276897965267|First United Methodist Church|38.2110|-98.2070|methodist|137 N Broadway Ave|Sterling|KS|67579|(620) 278-2615|https://sterlingfirst.org/
+o158131141770000|Heartland Community Church|38.3599|-98.8014|nondenom|4907 10th St|Great Bend|KS|67530|(620) 603-6061|http://www.heartlandgb.com/
+o158164441816284|Church of Christ|38.3411|-98.2118|churchofchrist|831 W Taylor St|Lyons|KS|67554|(785) 843-0770|http://www.church-of-christ.org
+o159096056792246|Iglesia Bautista Nueva Esperanza|38.3586|-98.7392|baptist|440 Grapevine St|Great Bend|KS|67530|(620) 793-5266||||es
+o162254973766775|First Christian Church|38.3669|-98.8044|disciples|5230 Broadway Ave|Great Bend|KS|67530|(620) 793-6603|https://www.firstchristianchurchgb.com/
+o162914978475967|Calvary Baptist Church|38.3524|-98.5863|baptist|307 W A St|Ellinwood|KS|67526|(620) 564-2070|http://www.calvarybaptistellinwood.com/
+o164974074763183|Dominican Sisters|38.3664|-98.7733|catholic|2527 Broadway Ave|Great Bend|KS|67530|(620) 792-1835|http://oppeace.org
+o167254359719760|Crosswinds of Kansas Bikers Church|38.3642|-98.7654||1219 Main St|Great Bend|KS|67530|(620) 282-1908
+o171231132999101|First Baptist Church|38.2097|-98.2081|baptist|125 W Main St|Sterling|KS|67579|(620) 278-2394|http://www.hutchfbc.org
+o174745195014700|Smoky Hill Baptist Church|38.7356|-98.2151|baptist|1007 Evans St|Ellsworth|KS|67439|(785) 472-5587|http://www.smokyhillbaptistchurch.com
+o17498125329715|First Bible Baptist Church|38.3476|-98.8179|baptist|5962 4th St|Great Bend|KS|67530|(620) 792-2936|https://www.firstbiblebaptist.com/
+o177636680566313|Christ's Bible Church|38.1455|-98.0795|nondenom|3 Cheney St|Nickerson|KS|67561|(620) 422-3337|http://Christsbiblechurch.org/
+o179947020022382|Lyons Kansas FUMC|38.3473|-98.2060|methodist|101 S Pioneer Ave|Lyons|KS|67554|(620) 257-5161|https://tinyurl.com/Lyons-FUMC
+o181152662514314|St Mary's Parish House|38.5849|-98.4135||207 S Frank St|Holyrood|KS|67450|(785) 252-3627|http://www.salinadiocese.org/parishes/parishdetails.asp
+o185437149592572|Church of the Nazarene|38.5213|-98.7809|nazarene|359 W 9th St|Hoisington|KS|67544|(620) 653-4122|http://www.nazarene.org
+o187983201780357|First Presbyterian Church|38.8275|-98.4733|presbyterian|420 24th St|Wilson|KS|67490|(785) 658-2191|http://www.pcusa.org
+o188902451772766|United Methodist Church|38.7100|-98.1563|methodist|103 S Missouri Ave|Kanopolis|KS|67454|(785) 472-4970|http://unitedmethodistchurch261.placeweb.site
+o194660436906208|Encounter Church|38.3563|-98.8114|pentecostal|601 S Patton Rd|Great Bend|KS|67530|(620) 792-5211|http://www.encounterchurchgb.com/
+o196900561527192|Lcc|38.2135|-98.2073||309 N Broadway Ave|Sterling|KS|67579|(620) 904-4231|https://www.lilcubchildcare.org
+o201864099605914|First Baptist Church|38.5692|-98.3198|baptist|320 Wichita Ave|Lorraine|KS|67459|(785) 472-5334
+o202254564899351|Faith Bible Church|38.3469|-98.2224|nondenom|102 S Coronado St|Lyons|KS|67554|(620) 257-2466|http://www.faithbiblelyons.blogspot.com/
+o205470243654832|Nickerson United Methodist Church|38.1456|-98.0678|methodist|8200 N Riverton Rd|Nickerson|KS|67561|(620) 422-3351|http://www.umc.org
+o206808866749354|Cornerstone Fellowship|38.3762|-98.7580||1609 24th St|Great Bend|KS|67530|(620) 792-7852
+o207489532426660|Harvest Bible Church Ellsworth KS|38.7342|-98.2151|nondenom|907 Evans St|Ellsworth|KS|67439|(785) 531-1969|https://www.youtube.com/@HarvestBibleChurchEllsworth
+o212239002027286|Dial A Prayer|38.3474|-98.2063||101 S Pioneer Ave|Lyons|KS|67554|(620) 257-5181|http://dial-a-prayer.com
+o214414132068459|Holy Trinity Parish Hall|38.3975|-98.0135|catholic|151-199 W Prospect Ave|Little River|KS|67457|(620) 897-6443|https://holytrinitylittleriver.com/about
+o217292750655462|St Paul Lutheran Church|38.6410|-98.9590|lutheran|402 Main St|Galatia|KS|67565|(620) 617-1590
+o220228159011528|Trinity Community Church|38.1049|-98.6575|nondenom|207 Highland Ave|Hudson|KS|67545|(620) 458-5301|https://m.facebook.com/Trinity-Community-Church-Hudson-KS-351680791519607
+o223926744555753|Foundry Methodist Church|38.3661|-98.8063|methodist|5401 Broadway Ave|Great Bend|KS|67530|(620) 793-3327|http://www.FoundryMethodistChurch.org/
+o227441444206200|United Emmanuel Lutheran Church|38.7151|-98.9130|lutheran|3130 182nd St|Russell|KS|67665|(620) 935-4365
+o228131651679412|First Baptist Church|38.2896|-98.5729|baptist|503 SE 110 Ave # A|Ellinwood|KS|67526|(620) 564-2875|http://www.ellinwoodfbc.org
+o230445507833462|First United Methodist Church of St. John|38.0000|-98.7491|methodist|807 E 1st Ave|St John|KS|67576|(620) 549-3896
+o23319410977011|River Of Life Foursquare Church|38.3641|-98.7656|pentecostal|1219 Main St|Great Bend|KS|67530|(620) 792-4933|http://www.pastordave.net
+o233619470701883|Trinity United Methodist Church|38.3669|-98.8123|methodist|5700 Broadway Ave|Great Bend|KS|67530|(620) 793-6016
+o235241454050657|First Baptist Church|38.3558|-98.5751|baptist|456 E 2nd St|Ellinwood|KS|67526|(785) 658-2499|http://ellinwoodfbc.org
+o240632046510758|Hoisington Bible Church|38.5147|-98.7719|nondenom|501 E 2nd St|Hoisington|KS|67544|(620) 653-4533|http://hbcks.org/
+o250386228525327|United Methodist Church|38.3548|-98.5852|methodist|300 W 1st St|Ellinwood|KS|67526|(620) 564-2056|http://www.umc.org
+o258654320797783|Bunker Hill United Methodist Church|38.8726|-98.7049|methodist|729 Elm St|Bunker Hill|KS|67626|(785) 483-2629|http://otterbeinumc.com
+o259633380962742|United Presbyterian Church|38.2135|-98.2075|presbyterian|309 N Broadway Ave|Sterling|KS|67579|(620) 278-3217|http://Upcsterling.com/
+o259745559437908|Immaculate Conception Parish Hall|38.5248|-98.5333|catholic|110 Williamson St|Claflin|KS|67525|(620) 587-3628|http://iccholyfamily.com/
+o260951419435341|Bushton Methodist Church|38.5125|-98.3957|methodist|213 S 3rd St|Bushton|KS|67427|(620) 562-3393|https://www.umc.org/find-a-church/church
+o263243998284554|First Lutheran Church|38.8453|-98.5864|lutheran|417 Coleman Ave|Dorrance|KS|67634|(785) 666-4486|http://www.flcpittsburgh.org
+o266640246695314|Ellinwood Community Church|38.3620|-98.5880|nondenom|701 N Fritz Ave|Ellinwood|KS|67526|(620) 564-2950|https://www.ellinwoodcommunitychurch.com/
+o271349032886026|St Mark's Episcopal Church|38.3424|-98.2031|episcopal|520 East Ave S|Lyons|KS|67554|(620) 257-5955|https://www.stmarkschurchlyons.org/
+o272342150730599|Community Christian Church|38.4046|-98.7278||253 NE 30 Rd|Great Bend|KS|67530|(620) 792-8215|http://communitychristiangb.com/
+o273698227161194|New Jerusalem Church|38.2668|-98.9796||300 Santa Fe Ave|Pawnee Rock|KS|67567|(620) 982-4520
+o279536173365638|Little River First UMC|38.3981|-98.0133|methodist|405 Harrison St|Little River|KS|67457|(620) 897-6460|http://lrfumc.com/
+o32058065742926|Grace Community Church|38.3552|-98.7925|nondenom|210 McKinley St|Great Bend|KS|67530|(620) 792-7814|http://www.gracegreatbend.org/
+o33906162733384|St John's Lutheran Church|38.3592|-98.5870|lutheran|512 N Wilhelm Ave|Ellinwood|KS|67526|(620) 564-2044|http://www.stjohnellinwood.org/
+o35882135002730|The Chapel of Hope Russell, Ks|38.8876|-98.8489||67 S Culp St|Russell|KS|67665|(620) 617-8244
+o38100419415842|Encounter Church Sterling Campus|38.2150|-98.2056|pentecostal|407 N 6th St|Sterling|KS|67579|(620) 792-5211|http://www.encounterchurchsterling.com/
+o48182055243452|First United Methodist Church|38.7311|-98.2295|methodist|322 N Douglas Ave|Ellsworth|KS|67439|(785) 472-3870|http://ellsworthmethodist.org/
+o49774646340673|Immanuel Lutheran Church|38.7342|-98.2275|lutheran|905 Stanberry St|Ellsworth|KS|67439|(785) 472-4045|https://www.lcms.org/
+o50694664297561|St Peter Lutheran Parish Hall|38.5860|-98.4062|lutheran|209 N County Rd|Holyrood|KS|67450|(785) 252-3280|http://stpeterlutheranchurch4.placeweb.site
+o51038966605790|Second Baptist Church|38.8940|-98.8555|baptist|420 E 9th St|Russell|KS|67665|(785) 483-5150
+o51052616841888|St. John the Apostle Catholic Church|38.0025|-98.7535|catholic|609 E 4th Ave|St John|KS|67576|(620) 549-3847|https://stjohnchurchofchrist.org/
+o53105472983676|Calvary Chapel Assembly of God|38.8910|-98.8474|pentecostal|540 N Ober St|Russell|KS|67665|(785) 483-1726|http://www.calvarychapel.com/
+o53463377365756|Faith Community Church|38.3611|-98.8293|nondenom|293 W Barton County Rd|Great Bend|KS|67530|(620) 793-8084|https://faith4greatbend.com/
+o56236090560973|Alden United Methodist Church|38.2450|-98.3126|methodist|301-399 Pioneer St|Alden|KS|67512|(620) 534-3411
+o6067514897050|St Joseph's Church|38.3560|-98.5822|catholic|299 N Main St|Ellinwood|KS|67526|(620) 564-2990
+o6377154138886|Calvary Baptist Church|38.2029|-98.2093|baptist|218 W Garfield Ave|Sterling|KS|67579|(620) 278-3671|http://calvarybaptist.org
+o6519547336217|First Baptist Church|38.0022|-98.7631|baptist|308 N Exchange St|St John|KS|67576|(620) 549-6357
+o65529778933961|Assembly of God of Ellsworth|38.7328|-98.2285|pentecostal|106 W 8th St|Ellsworth|KS|67439|(785) 472-3232|http://www.agellsworth.com/
+o65929129275910|Iglesia De La Cosecha|38.3557|-98.7557|pentecostal|222 Frey St|Great Bend|KS|67530|(620) 514-0388||||es
+o76322201736679|Sterling Church of Christ|38.2057|-98.2069|churchofchrist|337 S Broadway Ave|Sterling|KS|67579|(620) 204-6500
+o76846929125870|Geneseo United Methodist Church|38.5186|-98.1581|methodist|407 8th St|Geneseo|KS|67444|(620) 824-6498|http://www.umc.org
+o785690026618|First Presbyterian Church|38.7306|-98.2279|presbyterian|405 N Lincoln Ave|Ellsworth|KS|67439|(785) 472-5557
+o88539351098270|First Congregational Church|38.8916|-98.8584|ucc|209 E Wisconsin St|Russell|KS|67665|(785) 483-2746|http://uccwebservices.ucc.org
+o90735494713305|St Paul Lutheran Church|38.8209|-98.2625|lutheran|449 13th Rd|Ellsworth|KS|67439|(785) 472-3712|https://sites.google.com/site/ewstpaulslutheran
+o92249486592087|United Methodist Church|38.8271|-98.4755|methodist|2404 Ave F|Wilson|KS|67490|(785) 658-3490
+o93214090998129|Assembly of God Church|38.3484|-98.2003|pentecostal|114 N State St|Lyons|KS|67554|(620) 257-2246|https://assembly-of-god-church-ks.hub.biz/
+o94910243074525|Lyons Church of the Nazarene|38.3483|-98.1971|nazarene|421 E Main St|Lyons|KS|67554|(620) 894-4006|http://www.nazarene.org
+w1492279641|Pentecostal Church of God International Movement|38.3684|-98.7761|pentecostal|2701 17th Street|Great Bend|KS|67530|(785) 223-4270||||es
+w1492286748|First Congregational United Church of Christ|38.3733|-98.7857|ucc|3400 21st Street|Great Bend|KS|67350|(620) 792-5346|http://ucc.org/
+w1492685551|Refreshed and Redeemed Church of the Nazarene|38.7283|-98.2199|nazarene|307 Webb Street|Ellsworth|KS|67439|(800) 733-2767
+w1492687357|Divine Hope Church|38.7324|-98.2284||103 West 4th Street|Ellsworth|KS|67439|(785) 472-1402
+w1511724178|Saint John Lutheran Church|38.8899|-98.8595|lutheran|425 North Main Street|Russell|KS|67665|(785) 483-5358|http://www.stjohnrussell.com/
+w1512083411|St. Mary Queen of Angels Catholic Church|38.8807|-98.8629|catholic|415 South Windsor Street|Russell|KS|67665|(785) 483-2871|http://www.stmaryrussell.com
+w277414618|Concordia Lutheran Church|38.5219|-98.7823|lutheran|460 W 9th St|Hoisington|KS|67544|(620) 653-4644|http://www.concordia-hoisington.org
+w433173159|St. Wenceslaus Catholic Church|38.8223|-98.4728|catholic|2811 Avenue D|Wilson|KS|67490|(785) 658-3361|https://salinadiocese.org/diocesan-directory/parishes-list/parish-listing/524-st-wenceslaus-parish-wilson
+w433173162|Immanuel Lutheran Church|38.8228|-98.4759|lutheran|2819 Ave F|Wilson|KS|67490|(785) 658-2252|https://sites.google.com/view/immanuellutheranchurchks/home
+w577718327|Saint John the Evangelist Catholic Church|38.5182|-98.7772|catholic|108 East 5th Street|Hoisington|KS|67544|(620) 653-2695|http://stjohnevangelistparish.com/
+w577736314|First United Presbyterian Church|38.3769|-98.7737|presbyterian|2400 Washington St|Great Bend|KS|67530|(620) 792-2594|http://www.fpcgb.org/
+w577739069|Trinity Lutheran Church|38.3756|-98.7765|lutheran|2701 24th St|Great Bend|KS|67530|(620) 793-7894|https://tlcgbks.org/
+w720628068|Emmanuel Lutheran Church|38.5236|-98.7798|lutheran|1101 North Vine Street|Hoisington|KS|67544|(620) 653-4345|https://www.sofcentralkansas.org/
+w720628888|New Life Baptist Church|38.5245|-98.7813|baptist|364 12th Street|Hoisington|KS|67544|(620) 653-4028|https://www.facebook.com/pg/newlifebaptistchurchhoisington
 w720744708|First United Methodist Church of Hoisington|38.5155|-98.7824|methodist|467 West 3rd Street|Hoisington|KS|||http://fumchoisington.org/
-w720781160|First Street Church of God|38.5135|-98.7706|pentecostal||Hoisington|KS
-w734760184|St. Ann Church|38.5166|-98.9386|catholic|115 Cleveland Avenue|Olmitz|KS||||Su 10:30
+w720781160|First Street Church of God|38.5135|-98.7706|pentecostal|601 E 1st St|Hoisington|KS|67544|(918) 894-9580
+w734760184|St. Ann Church|38.5166|-98.9386|catholic|115 Cleveland Avenue|Olmitz|KS|67564|(620) 586-3306||Su 10:30
 w835822003|Sterling Reformed Presbyterian Church|38.2159|-98.2106|reformed|421 North 8th Street|Sterling|KS|67579|(620) 278-3507|https://sterlingchurch.org|Su 11:00, 16:30

@@ -1,313 +1,827 @@
-n10313880923|PineLands Community Church|39.5829|-74.3685|nondenom||Tuckerton|NJ
-n11379551804|High Place Church|39.9078|-74.9782|||Cherry Hill|NJ
-n12761812118|Covenant Baptist Church|39.9605|-74.8069|baptist|528 Main Street|Lumberton|NJ|08048||https://www.cbclumberton.com/|Su 11:00
+n10313880923|PineLands Community Church|39.5829|-74.3685|nondenom|200 Mathistown Rd|Tuckerton|NJ|08087|(609) 812-0073|http://www.pinelands.church/
+n11379551804|High Place Church|39.9078|-74.9782||1720 E Marlton Pike|Cherry Hill|NJ|08003|(856) 330-4752|https://highplacechurch.com/
+n12761812118|Covenant Baptist Church|39.9605|-74.8069|baptist|528 Main Street|Lumberton|NJ|08048|(609) 267-9424|https://www.cbclumberton.com/|Su 11:00
 n1308071185|Union Chapel By-The-Sea|39.2244|-74.6351|||Ocean City|NJ
 n13465016011|Four Anchors Church|39.9154|-74.9313|baptist|9 East Stow Road|Marlton|NJ|08053|(609) 200-1612|https://www.4anchors.org|Su 08:30,10:30
-n13699929691|Ocean City Baptist Church|39.2765|-74.5759|baptist||Ocean City|NJ
-n14067298867|Holy Eucharist Catholic Church|39.8448|-74.7134|catholic||Tabernacle Township|NJ
-n14235819520|Impact Church|39.2144|-74.7086|pentecostal|44 NJ-50|Seaville|NJ|08230
-n14248939408|First Baptist Church Medford|39.8993|-74.8210|baptist||Medford|NJ
-n357716741|Village Lutheran Church|39.8719|-74.1941|lutheran||Lacey Township|NJ
-n357717100|Grace Church|39.3854|-74.5357|||Pleasantville|NJ
-n357717106|Mount Pleasant Church|39.4022|-74.5143|||Pleasantville|NJ
-n357717153|Highland Church|39.4621|-74.5143|||Galloway Township|NJ
+n13699929691|Ocean City Baptist Church|39.2765|-74.5759|baptist|300 E 8th St|Ocean City|NJ|08226|(609) 399-4747|http://www.ccoceancity.com
+n14067298867|Holy Eucharist Catholic Church|39.8448|-74.7134|catholic|520 Medford Lakes Rd|Tabernacle Township|NJ|08088|(609) 268-8383|http://www.holyeucharist.org/
+n14235819520|Impact Church|39.2144|-74.7086|pentecostal|44 NJ-50|Seaville|NJ|08230|(609) 624-3377|http://impactchurch.co/
+n14248939408|First Baptist Church Medford|39.8993|-74.8210|baptist|42 Bank St|Medford|NJ|08055|(609) 654-8214|https://www.youtube.com/@FBC-medfordnj
+n357716741|Village Lutheran Church|39.8719|-74.1941|lutheran|701 Western Blvd|Lacey Township|NJ|08734|(609) 693-1333|http://www.villagelutheranchurch.net
+n357717100|Grace Church|39.3854|-74.5357||224 Shadeland Ave|Pleasantville|NJ|08232|(609) 641-4701|http://www.GraceTabernacleNJ.org/
+n357717106|Mount Pleasant Church|39.4022|-74.5143|methodist|801 N Main St|Pleasantville|NJ|08232|(609) 646-7767
+n357717153|Highland Church|39.4621|-74.5143|nondenom|515 S 4th Ave|Galloway Township|NJ|08205|(609) 652-7300
 n357717162|Mount Pleasant Church|39.3768|-74.6279|||Egg Harbor Township|NJ
-n357717165|Ocean Heights Church|39.3971|-74.6474|||Egg Harbor Township|NJ
-n357717179|Lakewood Chapel|39.4479|-74.7441|||Mays Landing|NJ
-n357717377|Mainland Church|39.4509|-74.4952|||Galloway Township|NJ
+n357717165|Ocean Heights Church|39.3971|-74.6474||1140 Ocean Heights Ave|Egg Harbor Township|NJ|08234|(609) 641-7406|http://www.oceanheights.com
+n357717179|Lakewood Chapel|39.4479|-74.7441||6155 Harding Hwy|Mays Landing|NJ|08330|(609) 625-2692|https://open.spotify.com/show/6azolgYaBsWNC5CBLvyINm
+n357717377|Mainland Church|39.4509|-74.4952|baptist|512 S Pitney Rd|Galloway Township|NJ|08205|(609) 652-7507|http://www.mainlandbc.com/
 n357717484|Mount Olive Church|39.3998|-74.5157|catholic||Pleasantville|NJ
 n357717493|Saint Marks Church|39.3891|-74.5210|||Pleasantville|NJ
-n357717506|Mount Pleasant Church|39.3843|-74.5404|||Pleasantville|NJ
+n357717506|Mount Pleasant Church|39.3843|-74.5404|baptist|1301 Columbia Ave|Pleasantville|NJ|08232|(609) 641-4342|http://www.mountpleasantchurch.com
 n357717525|Graves Temple|39.3876|-74.5502|||Pleasantville|NJ
-n357717529|Saint Paul Church|39.3859|-74.5407|||Pleasantville|NJ
-n357717689|Eternal Refuge Pentecostal|39.4174|-74.5200|pentecostal||Pleasantville|NJ
-n357718083|Asbury Church|39.1407|-74.7685|||Middle Township|NJ
-n357718688|Bethlehem Church|39.5598|-74.8529|||Hammonton|NJ
-n357719231|Calvary Lutheran Church|39.9029|-74.8088|lutheran||Medford|NJ
+n357717529|Saint Paul Church|39.3859|-74.5407|methodist|1203 Harrison Ave|Pleasantville|NJ|08232|(609) 641-2109
+n357717689|Eternal Refuge Pentecostal|39.4174|-74.5200|pentecostal|520 W California Ave|Pleasantville|NJ|08201|(609) 484-1877|https://youtube.com/@eternorefugio-aoinc
+n357718083|Asbury Church|39.1407|-74.7685|methodist|1811 N Route 9|Middle Township|NJ|08210|(609) 465-7601
+n357718688|Bethlehem Church|39.5598|-74.8529|baptist|9th St|Hammonton|NJ|08330|(609) 561-1022
+n357719231|Calvary Lutheran Church|39.9029|-74.8088|lutheran|3 Eayrestown Rd|Medford|NJ|08055|(609) 654-2489|http://www.calvary-medford.org/
 n357719833|Cistercian Monastery|39.9501|-74.8835|catholic||Mount Laurel|NJ
-n357721635|Faith Church|39.8887|-74.8229|||Medford|NJ
-n357721788|First Union Church|39.5509|-74.8543|||Hammonton|NJ
+n357721635|Faith Church|39.8887|-74.8229|presbyterian|318 Stokes Rd|Medford|NJ|08055|(609) 654-5148|http://www.faithchurch.org/
+n357721788|First Union Church|39.5509|-74.8543|baptist|854 Jackson Rd|Hammonton|NJ|08346|(609) 561-2554|http://fubcnewtonville.wordpress.com
 n357722656|Green Grove Church|39.7948|-74.9154|||Berlin|NJ
 n357723309|Hillman Church|39.8857|-74.9768|||Voorhees Township|NJ
 n357723826|Immaculate Conception Novitiate|39.8823|-74.9546|catholic||Marlton|NJ
 n357725153|Lower Bank Church|39.6077|-74.5571|||Hammonton|NJ
-n357726000|Mount Calvary Church|39.4432|-74.8113|||Weymouth Township|NJ
+n357726000|Mount Calvary Church|39.4432|-74.8113|baptist|6755 Millville Ave|Weymouth Township|NJ|08330|(609) 476-3671|http://www.newmountcalvarybaptist.com/
 n357726132|Mount Olive Church|39.4857|-74.8254|||Richland|NJ
-n357726246|Mount Zion Church|39.7479|-74.8857|||Chesilhurst|NJ
-n357726418|New Covenant Church|39.9859|-74.8660|||Westampton|NJ
-n357726646|Oak Grove Church|39.9187|-74.7154|||Southampton Township|NJ
-n357726905|Our Lady of Pompeii Church|39.4536|-74.9411|catholic||Vineland|NJ
-n357727000|Second Cape May Baptist Church|39.2515|-74.6624|baptist|600 US Route 9 South|Palermo|NJ
-n357727005|Scullville Bible Church|39.3486|-74.6613|nondenom||Egg Harbor Township|NJ
+n357726246|Mount Zion Church|39.7479|-74.8857|baptist|253 Stevens Ave|Chesilhurst|NJ|08004|(856) 768-4039|http://www.mtzbc.org
+n357726418|New Covenant Church|39.9859|-74.8660|presbyterian|240 Creek Rd|Westampton|NJ|08054|(856) 235-4055|http://www.pcusa.org
+n357726646|Oak Grove Church|39.9187|-74.7154|presbyterian|304 Philos Bridge Rd|Southampton Township|NJ|08088|(609) 859-2357|https://www.oakgrovechurchnj.org
+n357726905|Our Lady of Pompeii Church|39.4536|-74.9411|catholic|4680 Dante Ave|Vineland|NJ|08361|(856) 691-7526|http://pppnj.org
+n357727000|Second Cape May Baptist Church|39.2515|-74.6624|baptist|600 US Route 9 South|Palermo|NJ|08223|(609) 390-0681|http://www.secondcape.com/
+n357727005|Scullville Bible Church|39.3486|-74.6613|nondenom|1546 Somers Point Rd|Egg Harbor Township|NJ|08234|(609) 927-0209|https://scullvillebiblechurch.org/
 n357727863|Refuge Church|39.6759|-74.9535|||Monroe Township|NJ
 n357728195|Sacred Heart Church|39.7276|-74.9049|catholic||Cedar Brook|NJ
 n357728299|Jenkins Chapel|39.6955|-74.5282|||Washington Township|NJ
-n357728487|Saint Elizabeths Church|39.1580|-74.8377|catholic||Middle Township|NJ
+n357728487|Saint Elizabeths Church|39.1580|-74.8377|catholic|NJ-47|Middle Township|NJ|08218|(609) 861-5218|https://www.yellowpages.com/cape-may-court-house-nj/churches
 n357728562|Saint James Church|39.4440|-74.8210|||Weymouth Township|NJ
-n357728570|Saint James Church|39.7187|-74.9766|||Sicklerville|NJ
+n357728570|Saint James Church|39.7187|-74.9766||516 Church Rd|Sicklerville|NJ|08081|(856) 728-5535|http://www.way-station.org/
 n357728573|Saint James Church|39.9001|-74.6588|||Southampton Township|NJ
 n357728641|Saint Johns Church|39.4812|-74.8382|||Richland|NJ
-n357728649|Saint Johns Church|39.7279|-74.9243|||Cedar Brook|NJ
-n357728660|Saint Johns Church|39.8048|-74.9188|||Berlin Township|NJ
-n357728945|Saint Martins Church|39.9582|-74.8079|||Lumberton|NJ
+n357728649|Saint Johns Church|39.7279|-74.9243||141 Norcross Rd|Cedar Brook|NJ|08081
+n357728660|Saint Johns Church|39.8048|-74.9188|methodist|409 Fairview Ave|Berlin Township|NJ|08091|(856) 767-8951|http://www.umc.org
+n357728945|Saint Martins Church|39.9582|-74.8079||489 Main St|Lumberton|NJ|08048|(609) 261-4882|https://www.stmartinslumberton.com/
 n357729009|Saint Marys Church|39.8862|-74.9629|||Marlton|NJ
-n357729085|Saint Matthews Church|39.9686|-74.9445|||Moorestown|NJ
+n357729085|Saint Matthews Church|39.9686|-74.9445|lutheran|318 Chester Ave|Moorestown|NJ|08057|(856) 235-2055|http://www.stmatthew-lutheran.org/
 n357729098|Saint Michaels Church|39.5162|-74.9516|||Buena|NJ
-n357729103|Saint Michael's Lutheran Church|39.9246|-74.9980|lutheran|601 North Kings Highway|Cherry Hill|NJ|08034||https://www.stmichaelslutheranchurch.org/
-n357729239|Saint Peters Church|39.8851|-74.8338|||Medford|NJ
+n357729103|Saint Michael's Lutheran Church|39.9246|-74.9980|lutheran|601 North Kings Highway|Cherry Hill|NJ|08034|(856) 667-0973|https://www.stmichaelslutheranchurch.org/
+n357729239|Saint Peters Church|39.8851|-74.8338|episcopal|1 Hartford Rd|Medford|NJ|08055|(609) 654-2963|https://www.saintpeterschurch.org
 n357729295|Saint Rita Chapel|39.1648|-74.6835|||Sea Isle City|NJ
 n357729417|Saints Peter and Paul Church|39.6493|-74.9479|||Monroe Township|NJ
-n357729977|Seaville Church|39.1957|-74.7166|||Upper Township|NJ
+n357729977|Seaville Church|39.1957|-74.7166|methodist|3100 N Route 9|Upper Township|NJ|08230|(609) 624-9019|https://www.seavilleumc.org/
 n357729981|Second Church|39.0934|-74.8313|||Cape May Court House|NJ
 n357730258|Snyder Church|39.5921|-74.6029|||Mullica Township|NJ
-n357730974|Trinity Church|39.2650|-74.6472|||Ocean City|NJ
-n357730984|Trinity Church|39.7659|-74.9177|||Atco|NJ
+n357730974|Trinity Church|39.2650|-74.6472|methodist|20 N Shore Rd|Ocean City|NJ|08223|(609) 390-3248|http://www.trinityumcmarmora.org
+n357730984|Trinity Church|39.7659|-74.9177|methodist|438 Tansboro Rd|Atco|NJ|08004|(856) 210-6939|http://www.umc.org
 n357731123|Union Church|39.4807|-74.5793|||Galloway Township|NJ
-n357731894|Wiley Mission|39.8882|-74.9121|||Marlton|NJ
+n357731894|Wiley Mission|39.8882|-74.9121||101 E Main St|Marlton|NJ|08053|(856) 983-0506|http://www.wiley.church/
 n357740201|First Presbyterian Church|39.5954|-74.4518|presbyterian||Bass River Township|NJ
-n357740331|Saint Barnabas Catholic Church|39.9147|-74.1667|catholic||Berkeley Township|NJ
+n357740331|Saint Barnabas Catholic Church|39.9147|-74.1667|catholic|33 Woodland Rd|Berkeley Township|NJ|08721|(732) 269-2208|https://stbarnabasbayville.com/
 n357740336|Trinity United Methodist Church|39.9083|-74.1556|methodist||Berkeley Township|NJ
-n357740341|Christ Episcopal Church|39.9518|-74.1846|episcopal||Toms River|NJ
+n357740341|Christ Episcopal Church|39.9518|-74.1846|episcopal|415 Washington St|Toms River|NJ|08753|(732) 349-5506|http://www.christchurchtomsriver.org/
 n357740375|Faith Lutheran Church|39.9648|-74.0696|lutheran||Lavallette|NJ
-n357740379|Saint Bonaventure Church|39.9692|-74.0694|||Lavallette|NJ
-n357740397|Saint Elisabeth's Chapel|39.9573|-74.0687|||Seaside Heights|NJ
+n357740379|Saint Bonaventure Church|39.9692|-74.0694|catholic|103 Washington Ave|Lavallette|NJ|08735|(732) 375-3205|https://stpioparish.com
+n357740397|Saint Elisabeth's Chapel|39.9573|-74.0687||5 3rd Ave|Seaside Heights|NJ|08751|(732) 830-1425|http://www.stelisabethschapel.org/
 n357740411|Forked River Presbyterian Church|39.8425|-74.1889|presbyterian|131 North Main Street|Lacey Township|NJ|08731|(609) 693-5624|https://www.yellowpages.com/forked-river-nj/mip/forked-river-presbyterian-church-14070275|Mo-Fr 08:00-13:00; Su 10:00-12:30
-n357740416|Saint Pius X Catholic Church|39.8460|-74.1929|catholic||Forked River|NJ|||||w
+n357740416|Saint Pius X Catholic Church|39.8460|-74.1929|catholic|300 Lacey Rd|Forked River|NJ|08731|(609) 693-5107|http://www.churchofstpius.org/||w
 n357742819|Chatsworth Methodist Church|39.8165|-74.5340|methodist||Chatsworth|NJ
-n357743540|Grace Bible Baptist Church|39.7415|-74.7221|baptist||Hammonton|NJ
-n357743545|Batsto-Pleasant Mills United Methodist Church|39.6410|-74.6613|methodist||Hammonton|NJ
-n357743548|New Columbia-Nesco United Methodist Church|39.6379|-74.6988|methodist||Hammonton|NJ
-n357747367|First Assembly of God Church|39.9734|-74.1679|pentecostal||Toms River|NJ
-n357747369|East Dover Baptist Church|39.9709|-74.1524|baptist||Toms River|NJ
-n357747372|Saint Justin's Church|39.9792|-74.1394|||Toms River|NJ
-n357747374|Church of the Nazarene|39.9672|-74.2242|nazarene||Toms River|NJ
-n357747386|Holy Temple Church of God|39.9447|-74.2153|pentecostal||South Toms River|NJ
+n357743540|Grace Bible Baptist Church|39.7415|-74.7221|baptist|720 Quaker Bridge Rd|Hammonton|NJ|08088|(857) 523-2200|http://businessfinder.nj.com/grace-bible-baptist-church-vincentown-nj.html
+n357743545|Batsto-Pleasant Mills United Methodist Church|39.6410|-74.6613|methodist|Pleasant Mills Rd|Hammonton|NJ|08037|(609) 804-1844|https://www.batstovillage.org/church-1.htm
+n357743548|New Columbia-Nesco United Methodist Church|39.6379|-74.6988|methodist|3551 Nesco Rd|Hammonton|NJ|08037|(609) 561-7131|http://www.umc.org
+n357747367|First Assembly of God Church|39.9734|-74.1679|pentecostal|800 Bay Ave|Toms River|NJ|08753|(732) 330-4288|http://www.tomsriverag.org/
+n357747369|East Dover Baptist Church|39.9709|-74.1524|baptist|974 Bay Ave|Toms River|NJ|08753|(732) 270-4888
+n357747372|Saint Justin's Church|39.9792|-74.1394|catholic|975 Fischer Blvd|Toms River|NJ|08753|(732) 270-3980|http://www.stjustin.org/
+n357747374|Church of the Nazarene|39.9672|-74.2242|nazarene|188 Route 37 W|Toms River|NJ|08755|(732) 244-5463|http://trnazarene.com/
+n357747386|Holy Temple Church of God|39.9447|-74.2153|pentecostal|84 1st Ave|South Toms River|NJ|08757|(732) 240-4060|http://www.holytemplenj.org/
 n357747388|New Jerusalem African Methodist Episcopal Zion Church|39.9457|-74.2137|methodist||South Toms River|NJ
-n357747395|Saint Paul Lutheran Church|39.9378|-74.1892|lutheran||Beachwood|NJ
-n357747401|Saint Gertrude's Mission Church|39.9425|-74.1503|||Island Heights|NJ
-n357747403|First United Methodist Church|39.9422|-74.1489|methodist||Island Heights|NJ
+n357747395|Saint Paul Lutheran Church|39.9378|-74.1892|lutheran|130 Cable Ave|Beachwood|NJ|08722|(732) 349-0871|http://www.stpaul-lutheranchurch.com/
+n357747401|Saint Gertrude's Mission Church|39.9425|-74.1503|catholic|103 Central Ave|Island Heights|NJ|08732|(732) 288-0036|http://www.islandhts.org/st_gertrude
+n357747403|First United Methodist Church|39.9422|-74.1489|methodist|111 Ocean Ave|Island Heights|NJ|08732|(732) 929-0444|http://www.IHUMC.org/
 n357747408|Morning Star Presbyterian Church|39.8997|-74.1597|presbyterian||Berkeley Township|NJ
 n357747410|Emmanuel Baptist Church|39.9014|-74.1725|baptist||Berkeley Township|NJ
-n357747413|Cedar Creek Community Church|39.8969|-74.1864|nondenom||Berkeley Township|NJ
-n357751639|Oasis United Methodist Church|39.3952|-74.5262|methodist||Pleasantville|NJ
-n3663994468|Chestnut Assembly|39.4786|-74.9797|pentecostal||Vineland|NJ
-n4003087652|Our Lady Of Perpetual Help|39.9552|-74.9971|catholic|236 East Main Street|Maple Shade Township|NJ|08052
-n4043238607|Sovereign Grace Church|39.9089|-74.9335||111 East Greentree Road|Marlton|NJ|08053||http://www.sovgracenj.org/
-n4618616843|St. John Neumann|39.0317|-74.9343|catholic|842 Bayshore Road|Villas|NJ|08251
-n4618618820|St Barnabas By the Bay|39.0283|-74.9346|episcopal|13 West Bates Avenue|Villas|NJ|08251
-n4631143900|Holy Spirit Lutheran Church|39.0268|-74.9322|lutheran|1220 Bayshore Road|Villas|NJ
-n5644766781|Venice Park United Methodist Church|39.3730|-74.4475|methodist|2005 Morningside Avenue|Atlantic City|NJ|08401
-n6943135907|First Methodist Church|39.6846|-74.9938|methodist||Williamstown|NJ
+n357747413|Cedar Creek Community Church|39.8969|-74.1864|nondenom|370 Nixon Ave|Berkeley Township|NJ|08721|(732) 269-6204|http://www.cedarcreekmarina.com
+n357751639|Oasis United Methodist Church|39.3952|-74.5262|methodist|316 Martin Luther King Jr Ave|Pleasantville|NJ|08232|(609) 484-1141
+n3663994468|Chestnut Assembly|39.4786|-74.9797|pentecostal|2554 E Chestnut Ave|Vineland|NJ|08361|(856) 691-1205|http://www.chestnutassemblyofgod.org/
+n4003087652|Our Lady Of Perpetual Help|39.9552|-74.9971|catholic|236 East Main Street|Maple Shade Township|NJ|08052|(856) 667-8850|https://www.youtube.com/channel/UCoyoM_PU-egjY3WuPlcMlYw
+n4043238607|Sovereign Grace Church|39.9089|-74.9335||111 East Greentree Road|Marlton|NJ|08053|(856) 983-7550|http://www.sovgracenj.org/
+n4618616843|St. John Neumann|39.0317|-74.9343|catholic|842 Bayshore Road|Villas|NJ|08251|(609) 889-9840|http://www.parishesonline.com/find/st-raymond-church-08251
+n4618618820|St Barnabas By the Bay|39.0283|-74.9346|episcopal|13 West Bates Avenue|Villas|NJ|08251|(609) 886-5960|http://www.stbarnabasvillas.org/
+n4631143900|Holy Spirit Lutheran Church|39.0268|-74.9322|lutheran|1220 Bayshore Road|Villas|NJ|08251|(609) 886-2414|http://www.holyspiritvillas.com
+n5644766781|Venice Park United Methodist Church|39.3730|-74.4475|methodist|2005 Morningside Avenue|Atlantic City|NJ|08401|(609) 345-4600|http://veniceparkumc.org/
+n6943135907|First Methodist Church|39.6846|-74.9938|methodist|159 S Main St|Williamstown|NJ|08094|(856) 629-6459|http://www.1umcwilliamstown.com/
 n8117344201|St. Thomas|39.4039|-74.3671|||Brigantine|NJ
-n8600369828|Pinelands Church|39.9734|-74.2383||898 Route 37 West|Toms River|NJ|08755
-r18498091|St. Pauls Lutheran Church|39.9866|-74.8138|lutheran||Hainesport|NJ
-r18730044|Presbyterian Church of Toms River|39.9713|-74.1851|presbyterian||Toms River|NJ
-r20372235|Zion Lutheran Church|39.5316|-74.6439|lutheran||Egg Harbor City|NJ
-w1017249236|St Mary of the Pines Catholic Church|39.6985|-74.2772|catholic||Stafford Township|NJ
-w1028810512|Medford United Methodist Church|39.8860|-74.8325|methodist|2 Hartford Road|Medford|NJ|08055
-w1031881315|Church of St. Issac Jogues|39.9000|-74.8873||349 Evesboro Medford Road|Marlton|NJ|08053
+n8600369828|Pinelands Church|39.9734|-74.2383|reformed|898 Route 37 West|Toms River|NJ|08755|(732) 349-7557|http://www.pinelandsreformedchurch.org/JoinUs.html
+o100316297089976|Wells Memorial Presbyterian|39.1085|-74.7101|presbyterian|126 9th St|Avalon|NJ|08202|(609) 967-7221|http://www.wellspresbyterian.org/
+o100387301970264|First Baptist Church of Cape May|39.0809|-74.8250|baptist|101 S Main St|Cape May Court House|NJ|08210|(609) 465-5511
+o101066189852482|Holy Trinity Lutheran Church|39.6228|-74.1967|lutheran|5800 Long Beach Blvd|Beach Haven|NJ|08008|(609) 494-6888|http://www.holytrinitylbi.com/
+o102103646750057|Greater Mount Carmel Church of God|39.7983|-74.9135|pentecostal|250 Chestnut Ave|West Berlin|NJ|08091|(856) 767-1117
+o103364133100562|Calvary Baptist Church|39.6293|-74.3191|baptist|850 Railroad Dr|Tuckerton|NJ|08087|(609) 296-4606|http://www.CalvaryLEH.org/
+o103742439366819|Glory City Chapel International|39.4630|-74.4641||259 S New York Rd|Galloway|NJ|08205|(720) 978-9133|http://glorycitychapel.com
+o10376633995234|Life Mission Training Center|39.6145|-74.7810||111 8th St|Hammonton|NJ|08037|(609) 561-8105|http://www.life-mission.org
+o103860995797544|Vincentown United Methodist Church|39.9354|-74.7502|methodist|97 Main St|Southampton Twp|NJ|08088|(609) 859-2161|http://www.vincentownumc.org/
+o103910835808828|Impact Community Church|39.6498|-74.2949|nondenom|420 Main St|Eagleswood Twp|NJ|08092|(609) 549-5428|https://www.impactcc.org
+o104241786383252|Mt Olive Baptist Church|39.0765|-74.8230|baptist|46 E Atlantic Ave|Cape May Court House|NJ|08210|(609) 465-5081|http://mtpleasantmobc.org
+o105338472297322|Ukrainian Evangelical Baptist Church|39.5055|-74.9749|baptist|N Brewster Rd|Vineland|NJ|08360|(856) 691-6571|https://www.uebchurch.com
+o106011299685692|First Global Methodist church (formerly First Korean United Methodist Church)|39.8974|-74.9539|methodist|1995 Marlton Pike E|Cherry Hill|NJ|08003|(856) 424-9686|http://firstmethodistch.org/|||ko
+o106382088945951|Centenary United Methodist Church|39.7926|-74.9301|methodist|149 S White Horse Pike|Berlin|NJ|08009|(856) 767-3881|https://www.berlincentumc.org/
+o106645917446652|Church Without Borders|39.9009|-74.8205||60 Branch St|Medford|NJ|08055|(609) 891-8991|http://www.cwbnj.com/
+o106706687765901|Mauricetown H Aleyville United|39.2845|-74.9946|methodist|9571 Noble St|Commercial Twp|NJ|08329|(856) 785-1757|https://www.commercial.k12.nj.us
+o107272868715463|Church of Christ|39.3598|-74.5582|churchofchrist|2535 Shore Rd|Northfield|NJ|08225|(609) 646-1181|https://m.youtube.com/@northfieldchurchofchrist7559
+o107291360032288|Presbyterian Church|39.4525|-74.7276|presbyterian|6001 Main St|Mays Landing|NJ|08330|(609) 625-2937|http://www.presbymayslanding.org/
+o108051735763574|Lord of Life Lutheran Church|39.8526|-74.7593|lutheran|1 Winchester Ct|Tabernacle Twp|NJ|08088|(609) 268-0262|http://www.lordlife.us/
+o10809190658231|Grace Fellowship Church Ministry|39.9196|-74.9910||319 Cambridge Rd|Cherry Hill|NJ|08034|(267) 912-1114|http://www.GFCMinistry.com/
+o108311140310400|New Jerusalem Church|39.3621|-74.4340|pentecostal|1713 Arctic Ave|Atlantic City|NJ|08401|(609) 428-6080|http://gmail.com/
+o108770749655293|Mount Zion Commandment Church|39.1020|-74.8331||570 Goshen Rd|Cape May Court House|NJ|08210|(609) 408-7773|https://www.mtzioncommandment.com/blog
+o108918287575467|Wellspring Church|39.4326|-74.7055||601 Babcock Rd|Mays Landing|NJ|08330|(609) 829-2188|http://www.wellspring-church.com/
+o111246547842606|Christ the King Reformed Presbyterian Church|39.0042|-74.7923|presbyterian|301 Atlantic Ave|North Wildwood|NJ|08260|(609) 522-8489|http://copccapemay.weebly.com/
+o111482263580125|In His Image Ministries|39.3891|-74.5212||119 S Franklin Blvd|Pleasantville|NJ|08232|(609) 677-9987
+o111834817121104|New Hope Training Inc|39.8164|-74.9267||154 Cooper Rd Ste 802|West Berlin|NJ|08091|(856) 767-2188
+o112458000920181|Iglesia Adventista Septimodia|39.6351|-74.8030|adventist|113 Vine St|Hammonton|NJ|08037|(609) 567-4704|http://www.newjerseyconference.org/|||es
+o112557138630483|Holy Trinity Episcopal Church|39.2584|-74.6094|episcopal|2998 Bay Ave|Ocean City|NJ|08226|(609) 399-1019|http://www.holytrinityoc.org/
+o112702088756565|First Seventh Day Adventist Church of Newtonville|39.5735|-74.8752|adventist|955 Route 54|Newtonville|NJ|08346||https://newtonvillefirst22.adventistchurchconnect.org
+o113214277459194|Messiah Lutheran Brethren Church|39.9106|-74.5626|lutheran|530 Virginia Dr|Browns Mills|NJ|08015|(609) 893-1700|http://www.messiahlbc.org/
+o113506608323455|Cedar Brook Bible Church|39.7146|-74.9002|nondenom|19 S Cedarbrook Rd|Winslow Twp|NJ|08081|(609) 561-4489|http://cedarbrook.blogspot.com/
+o113741998394356|St Joseph's Catholic Church|39.1540|-74.6928|catholic|4308 Landis Ave|Sea Isle City|NJ|08243|(609) 263-0520|http://www.stjosephsic.org/
+o113778768745016|Rhema Word of Life Fellowship Church|39.8305|-74.9238||33 Signal Hill Dr|Voorhees|NJ|08043|(856) 988-7555|http://www.rwolfc.org/
+o113946216819913|Church of the Good Shepherd|39.7928|-74.9333||108 W Broad Ave|Berlin|NJ|08009|(856) 767-0160|http://www.churchofthegoodshepherd.net/
+o114755357921560|Love Fellowship Temple COGIC|39.5127|-74.9654|pentecostal|366 Wheat Rd|Buena|NJ|08310|(609) 334-6166
+o11536493859855|Mission Point Church|39.3185|-74.6057||900 W New York Ave|Somers Point|NJ|08244|(609) 927-9328|http://www.mymissionpoint.com/godmothers-cafe
+o115729459767025|New Life Church of Cape May County|39.0363|-74.9321||209 Bayshore Rd|Villas|NJ|08251|(609) 886-3940|http://newlifechurchcmc.org/
+o115929577856866|Medford Friends Meeting|39.8991|-74.8253|quaker|14 Union St|Medford|NJ|08055|(609) 953-8914|https://medfordfriendsmeeting.org/
+o116427011134820|Mt Zion Uame Church|39.7741|-74.9587||514 Evergreen Ave|Winslow Twp|NJ|08009|(856) 768-3076
+o11686863241916|Court House Church of Christ|39.0753|-74.8233|churchofchrist|102 E Pacific Ave|Middle Twp|NJ|08210|(609) 465-3964|http://www.lccnow.com
+o117145564086982|Mays Landing Baptist Church|39.4473|-74.7431|baptist|6192 Harding Hwy|Mays Landing|NJ|08330|(609) 464-3100
+o118030321508917|First Baptist Church of Richland|39.4973|-74.8784|baptist|320 Washington Ave|Buena Vista Twp|NJ|08350|(856) 697-0066
+o119282688179523|Margate Community Church|39.3243|-74.5096|nondenom|8900 Ventnor Ave|Margate City|NJ|08402|(609) 822-7147|http://www.margatecommunitychurch.com/
+o11952485520397|Pine Grove Baptist Church|39.8841|-74.8797|baptist|1000 Old Marlton Pike E|Marlton|NJ|08053|(856) 498-9339
+o119627862006167|Masonville-Rancocas United Methodist Church|39.9802|-74.8706|methodist|200 Masonville Rd|Mt Laurel|NJ|08054|(856) 234-0941|https://www.masumc.org/
+o120630529787545|St John's Lutheran Church|39.6763|-74.9824|lutheran|1002 S Main St|Williamstown|NJ|08094|(856) 875-8742|http://stjohnselc1002.org/
+o121797950874858|Franciscan Missionary Sisters of the Infant Jesus|39.8868|-74.9798|catholic|1215 Kresson Rd|Cherry Hill|NJ|08003|(856) 428-8834|http://fmijusa.org
+o123561780245626|Williamstown Assembly of God Church|39.6648|-74.9621|pentecostal|214 E Malaga Rd|Williamstown|NJ|08094|(856) 728-5700|https://williamstownag.com/
+o123625925445037|Trinity Church NJ|39.9779|-74.2083||1134 Lakewood Rd|Toms River|NJ|08753|(732) 608-7931|http://www.trinitynewjersey.com/
+o12380410883849|Faith To Faith Fellowship|39.7489|-74.9989||702 Liberty Pl|Sicklerville|NJ|08081|(856) 629-4375|http://fffministries.org/
+o124173351765238|Harvest Church|39.6582|-74.7809|pentecostal|272 US-206|Hammonton|NJ|08037|(609) 561-1239|https://www.harvestchurchnj.com/
+o124224389163426|Crossroads Fellowship|39.3947|-74.5228||101 N 1st St|Pleasantville|NJ|08232|(609) 407-1750|http://www.crossnj.org/
+o125166832755472|International Revival Tabernacle|39.9494|-74.5464||201 Choctaw Dr|Pemberton Twp|NJ|08015|(609) 893-6836|http://www.irtministries.com
+o125317759023167|Hellier Missionary Baptist Church|39.4677|-74.6000|baptist|8450 Marrowbone Creek Rd|Elkhorn City|KY|41522
+o125683515491518|First Baptist Church|39.7320|-74.8664|baptist|57 White Horse Pike|Chesilhurst|NJ|08089|(856) 767-5592|http://fbctyler.org/
+o126576354683791|Good Shepherd United Methodist Church|39.3706|-74.5510|methodist|207 Northfield Ave|Northfield|NJ|08225|(609) 641-3219|http://goodshepherdumc.com/
+o127204096881164|The Soar Church|39.2319|-74.7974||1324 Dehirsch Ave|Woodbine|NJ|08270|(609) 861-2847|http://thesoarchurch.com/
+o12847785418885|Fellowship Alliance Chapel|39.9176|-74.8282||199 Church Rd|Medford|NJ|08055|(609) 953-7333|http://www.myfac.org/
+o12928968573849|Faith Bible Baptist Church|39.3829|-74.6338|baptist|2063 Ocean Heights Ave|Egg Harbor Twp|NJ|08234|(609) 653-1775|http://www.fbbceht.org/
+o12941390206344|Atco United Presbyterian Church|39.7718|-74.8838|presbyterian|2259 Atco Ave|Waterford Twp|NJ|08004|(856) 767-5602|http://Www.atcopres.org/
+o129596302457026|Saint Nicholas Church|39.5318|-74.6366||525 St Louis Ave|Egg Harbor City|NJ|08215|(609) 652-0008|http://clicks.superpages.com/ct/clickThrough
+o12993893548404|Iglesia Pentecostal Rhoboth Pozo de Restauracion|39.0243|-74.9329|pentecostal|1420 Bayshore Rd|Lower Twp|NJ|08251|||||es
+o130077386056168|First Presbyterian Church|39.9970|-74.7850|presbyterian|125 Garden St|Mt Holly|NJ|08060|(609) 267-0330|http://www.firstpresmtholly.org/
+o130095045158395|Vital Church|39.9927|-74.2012||150 Intermediate North Way|Toms River|NJ|08753|(732) 930-1145|http://www.vitalchurchnj.com
+o130355276724950|First Holiness Church COGIC|39.5758|-74.7228|pentecostal|302 Locust St|Mullica Twp|NJ|08217|(609) 567-3669
+o130387216333366|Eureka Transformation Church|39.0135|-74.8767||3800 Route 9 S|Rio Grande|NJ|08242|(609) 551-4417|https://www.TransformingNJ.com/
+o130478227695374|Christ Community Church/GUP Inc.|39.4827|-74.8886|nondenom|150 Cedar Ave|Richland|NJ|08350|(856) 498-5228
+o130892253462169|Tuckerton Area Inner Church Food|39.5775|-74.3627||641 Radio Rd|Little Egg Harbor Twp|NJ|08087|(609) 296-1345
+o131084691923318|Christ the Good Shepherd|39.4624|-74.9954|catholic|1655 Magnolia Rd|Vineland|NJ|08361|(856) 691-9077|https://christtheshepherdvineland.org/
+o131267122721391|Prince of Peace Lutheran Church|39.8934|-74.9200|lutheran|61 E Route 70|Marlton|NJ|08053|(856) 983-0607|http://www.popmarlton.org/
+o132654898701688|Liberty Tabernacle Family Worship Center|39.9009|-74.8205||60 Branch St|Medford|NJ|08055|(856) 956-6016
+o132978626760802|Lacey United Methodist Church|39.8441|-74.1951|methodist|203 Lacey Rd|Forked River|NJ|08731|(609) 693-5222|http://laceyumc.org
+o133776598964933|Abundant Life Praise & Worship Center Inc.|39.4371|-74.9241||3043 Union Rd|Vineland|NJ|08361|(856) 305-9134|http://alpwc.org/
+o13386552093617|Messiah Lutheran Church|39.1661|-74.7445|lutheran|2298 US-9|Dennis Twp|NJ|08210|(609) 486-6043|http://www.lutheran-nj.org/
+o133916570058164|Calvary Chapel Vineland|39.4257|-74.9441|nondenom|4630 Mays Landing Rd|Vineland|NJ|08361|(856) 696-9409|http://ccvineland.org/
+o134213982285763|Lions Of Judah 7 Ministries|39.7618|-74.8872||505 White Horse Pike|Atco|NJ|08004|(856) 809-6556|https://lionsofjudah7ministr.wixsite.com/lionsofjudah7
+o134914095685294|Reformation Lutheran Church|39.4373|-74.4837|lutheran|E Biscayne Ave|Galloway Twp|NJ|08205|(609) 652-8431|https://www.rlc.church/
+o135078872055239|Holy Trinity Assembly of Living God|39.4981|-74.6863||2602 NJ-50|Mays Landing|NJ|08330|(609) 804-0484
+o135291466506020|Bethel Viva Church|39.7431|-74.2346||26 Gunning River Rd|Barnegat|NJ|08005|(609) 849-7592
+o136048745531851|Bayview Baptist Church|39.8903|-74.1612|baptist|800 Atlantic City Blvd|Bayville|NJ|08721|(732) 914-2041|http://christianbible.church
+o136409626002869|Hibbard John L Rev|39.9825|-74.6822||34 Arneys Mount Rd|Pemberton|NJ|08068|(609) 894-8163
+o136579277017066|Haven of Hope and Deliverance C.O.G.I.C|39.4811|-74.8383|pentecostal|6422 Dehirsch Ave|Mays Landing|NJ|08330|(609) 837-2767
+o137065716255782|Wright Memorial Presbyterian Church|39.7513|-74.2238|presbyterian|330 S Main St|Barnegat|NJ|08005|(609) 698-3358|http://www.wrightchurch.org
+o138056947365577|Brown Outreach Christian Center|39.7047|-74.9288||264 Cedarbrook Rd|Winslow Twp|NJ|08081|(856) 629-7478
+o138327649772676|Anglican Church of Transformation|39.4530|-74.7268|episcopal|114 RT-50|Mays Landing|NJ|08330|(609) 837-0156|http://transformationchurch.me/
+o138458301392601|Slavic Evangelical Baptist Church|39.4731|-74.9264|baptist|5337 Chestnut Ave|Vineland|NJ|08360|(609) 364-0576|https://linktr.ee/vsbchurch
+o138991889511706|Jersey Shore Baptist Church|39.4785|-74.5108|baptist|216 S Wrangleboro Rd|Galloway Twp|NJ|08205|(609) 748-4955|http://www.pastorerickson.com/
+o139177728869592|Living Word Baptist Church|39.9412|-74.1865|baptist|320 Compass Ave|Beachwood|NJ|08722|(732) 281-8787
+o1396562418273|Unity Church of Christ|39.9463|-74.9395|churchofchrist|629 S Church St|Mt Laurel|NJ|08054|(856) 914-0144|http://www.theunitychurch.org/
+o139739332749608|Chelsea Community Presbyterian Church|39.3530|-74.4483|presbyterian|9 S Chelsea Ave|Atlantic City|NJ|08401|(609) 344-2644
+o140255292133050|St.mary Church|39.7532|-74.2234||349 S Main St|Barnegat|NJ|08005||https://patersondiocese.org
+o141650985694196|The Link Online Ministry|39.8365|-74.9664|||Gibbsboro|NJ
+o142997409849016|Harbor Baptist Church|39.9835|-74.8425|baptist|2131 Marne Hwy|Hainesport|NJ|08036|(609) 267-4637|http://www.harbor4u.org/
+o143395367270415|Hope Community Church|39.3592|-74.6359|nondenom|391 Zion Rd|Egg Harbor Twp|NJ|08234|(609) 445-4665|http://hopecommunitypca.org/
+o143521197380612|Horne's Temple Lighthouse|39.2456|-74.8115||215 Washington Ave|Woodbine|NJ|08270|(609) 861-2801
+o144021384881571|First United Methodist Church of Mays Landing|39.4526|-74.7285|methodist|6011 Main St|Mays Landing|NJ|08330|(609) 625-9446|http://fumcmayslanding.org/
+o14402370026027|Iglesia Familia de Fe|39.6762|-74.9535||1735 Winslow Rd|Williamstown|NJ|08094|(609) 532-3156||||es
+o144908851349782|Central Jersey Christian Center|39.9557|-74.5560||527 Lakehurst Rd|Pemberton Twp|NJ|08015|(609) 735-0075|http://www.cjcconline.org
+o145617439211804|St Mary of the Lakes Roman Catholic Church|39.9010|-74.8267|catholic|196 Route 70|Medford|NJ|08055|(609) 654-2546|http://smlparish.org
+o145642794607009|Seashore Community Church of the Nazarene|39.0052|-74.8910|nazarene|446 Seashore Rd|Cape May|NJ|08204|(609) 886-6196|https://sccnaz.com/
+o147546496808075|Calvary Baptist Church|39.3963|-74.5248|baptist|111 N 3rd St|Pleasantville|NJ|08232|(609) 646-1576|http://calvaryes.org/
+o148092988396368|Temple of Love and Praise|39.8167|-74.9926||120 S White Horse Pike|Lindenwold|NJ|08021|(856) 689-0159
+o148208783570830|From the Heart Outreach Church|39.9500|-74.5904||1462 Junction Rd|Browns Mills|NJ|08015
+o148291734444715|King's Community Baptist Church|39.9273|-74.9946|baptist|395 Kings Hwy N|Cherry Hill|NJ|08034|(856) 667-1512
+o148345702675179|Grace Presbyterian Church|39.9547|-74.9005|presbyterian|550 Union Mill Rd|Mt Laurel|NJ|08054|(856) 234-0300
+o14932881823758|Refuge Church of Christ|39.3951|-74.5303|churchofchrist|520 W Washington Ave|Pleasantville|NJ|08232|(609) 641-7733|http://www.church-of-christ.org/
+o14999777145936|New City Fellowship|39.3667|-74.4341||1539 Adriatic Ave|Atlantic City|NJ|08401|(609) 442-1219|http://www.newcityac.org/
+o150208105606588|Bethany St Johns United Methodist Church|39.3927|-74.5400|methodist|615 Risley Ave|Pleasantville|NJ|08232|(609) 457-8799|http://www.umc.org
+o150977137783118|Holy Spirit Victory Church|39.7329|-74.2380||21 S Main St Ste 4|Barnegat|NJ|08005|(609) 489-3149
+o151300470535429|Mt. Calvery Apostolic Church|39.7738|-74.9568|pentecostal|223 Peartree Ave|Winslow Township|NJ|08009|(856) 767-1171
+o151562771442131|Celestial Church of Christ Mt Zion Parish|39.7221|-74.9766|churchofchrist|520 Sicklerville Rd|Winslow Twp|NJ|08081|(856) 524-6007
+o151788579356492|Williamstown 7th Day Adventist|39.6769|-74.9831|adventist|946 S Main St|Williamstown|NJ|08094|(856) 629-1141|https://williamstownnj.adventistchurch.org/
+o151903125763143|Cornerstone Bible Church|39.7540|-74.2227|nondenom||Waretown|NJ
+o152149162400608|Our Lady of Guadalupe Parish Shrine|39.8209|-74.9949|catholic|135 N White Horse Pike|Lindenwold|NJ|08021|(856) 627-2222|http://www.guadalupeshrinenj.org/
+o152420328196136|Catholic Campus Ministry Center|39.4893|-74.5522|catholic|235 Pomona Rd|Galloway Twp|NJ|08205|(609) 804-0200|http://wp.stockton.edu/honors/2011/09/20/the-newman-club
+o152577167373698|Assumption Church|39.4745|-74.4912|catholic|146 S Pitney Rd|Galloway Twp|NJ|08205|(609) 652-0008|http://assumption-galloway.org
+o153569206564867|Miracle Tabernacle Holy Church|39.9689|-74.6657||822 Pemberton Browns Mills Rd|Pemberton|NJ|08068|(609) 894-4695
+o156571249669518|St. John-in-the-Wilderness Episcopal Church, Gibbsboro NJ|39.8309|-74.9794|episcopal|77 Hilliards Rd|Gibbsboro|NJ|08026|(856) 783-8480|http://www.stjohninthewilderness.org/
+o156838259330390|New Apostolic Church|39.9875|-74.9890|pentecostal|716 Pomona Rd|Cinnaminson Twp|NJ|08077|(609) 518-9541|http://www.nac-usa.org/
+o157269481820083|Marlton Christadelphians|39.8854|-74.8945|presbyterian|515 E Main St|Marlton|NJ|08053|(856) 983-2171|http://therealbibletruth.com/
+o157637252913830|Saint Paul Church|39.0522|-74.7624||9910 3rd Ave|Stone Harbor|NJ|08247|(609) 967-3746|http://www.stbrendanthenavigatorparish.org
+o158721052680020|Breaking Walls Church|39.9963|-74.9687||2618 New Albany Rd|Cinnaminson Twp|NJ|08077||http://breakingwalls.org/
+o159190238474622|Iglesia De Dios El Consolador|39.6293|-74.8127||75 N Chew Rd|Hammonton|NJ|08037|(609) 704-2444||||es
+o160304254673016|New Freedom Bible Church|39.7584|-74.9260|nondenom|58 W Factory Rd|Winslow Twp|NJ|08009|(856) 767-1491|http://www.newfreedombiblechurch.com
+o160942940846354|Church of the Living Fire|39.9554|-74.5561||527 Lakehurst Rd|Pemberton Twp|NJ|08015|(609) 893-8496|http://churchlivingfire.org/
+o161629093467654|Truevine Memorial Baptist Church|39.9538|-74.5508|baptist|101 Firehouse Rd|Pemberton Twp|NJ|08015|(609) 893-3948
+o161822425735396|Blessed John Xxiii Parish|39.6845|-74.8890||250 S Route 73|Hammonton|NJ|08037|(609) 561-6116
+o161939591509770|Change Church Westampton|39.9992|-74.8049||895 Rancocas Rd|Westampton Twp|NJ|08060|(609) 434-0007|https://www.lifechange.org
+o162050087705520|Sanctuary of Praise Tabernacle|39.3796|-74.5349||1311 S Main St|Pleasantville|NJ|08232|(800) 670-0468
+o163632916472167|The New Jerusalem|39.9896|-74.8018||400 Washington St|Mt Holly|NJ|08060|(609) 267-7600
+o163873799006073|Renaissance Church Ministries|39.8026|-74.9807||260 Berlin Rd|Clementon|NJ|08021|(856) 818-8377|http://myrcm.church/
+o164017016810592|Millville Pilgrim Holiness Church|39.4101|-74.9970|pentecostal|1853 Mays Landing Rd|Millville|NJ|08332|(856) 825-7145|http://pilgrimholinesschurch.org
+o164381077655427|King of Kings Community Church|39.7214|-74.2458|nondenom|1000 N Main St|Manahawkin|NJ|08050|(609) 597-7177|http://www.hopeintheking.org
+o164439323504443|White Oak Baptist Church|39.8288|-74.9854|baptist|844 E Maple Ave|Lindenwold|NJ|08021|(856) 784-6392|https://www.streamingchurchesonline.com/white-oak-baptist-church-lindenwold-nj
+o166110257011281|Friendship Family Worship Center|39.4072|-74.8175||26 Estelle Ave|Weymouth Twp|NJ|08317|(609) 431-0591|https://www.ffwclive.com/
+o166991326754413|Church of the Epiphany|39.3359|-74.4845||21 S Troy Ave|Longport|NJ|08406|(609) 822-0285|http://forministry.com
+o167048086352544|First Baptist Church|39.0392|-74.8572|baptist|8 W Main Ave|Middle Twp|NJ|08252|(609) 465-5518|http://www.fbcwhitesboro.org/
+o16782160210641|St. Anthony Coptic Orthodox Church|39.9245|-74.8594|orthodox|267 Hartford Rd|Medford|NJ|08055|(609) 714-7100|http://www.saintanthonynj.org/
+o168182229907547|Praise Tabernacle|39.3653|-74.6212||2235 Ocean Heights Ave|Egg Harbor Twp|NJ|08234|(609) 927-4560|http://praisetabernacle.church/
+o168428978882900|Pentacostal Church World Wide Missionary Vision|39.5203|-74.9492||106 W Atlantic Ave|Minotola|NJ|08341|(856) 697-9593
+o168497467662482|Solid Rock United Pentecostal|39.3972|-74.6471|pentecostal|1140 Ocean Heights Ave|Egg Harbor Twp|NJ|08234|(609) 568-5209|http://SolidRockEHT.net/
+o1688267280457|Christ Evangelical Church|39.9600|-74.3570||300 Schoolhouse Rd|Manchester Twp|NJ|08759|(732) 350-0330|http://www.christevan.net/
+o170128720736606|Cedar Brook Baptist Church|39.7153|-74.9048|baptist|19 Cedar Brook Rd|Sicklerville|NJ|08081
+o170265958933662|Belleplain United Methodist Church|39.2699|-74.8637|methodist|Eldora Road|Woodbine|NJ
+o171035717766539|The Love Center Church|39.3725|-74.4454||2006 E Riverside Dr|Atlantic City|NJ|08401|(609) 347-1641
+o171198331452075|Fusion Church|39.4273|-74.5971||6300 Black Horse Pike|Egg Harbor Twp|NJ|08234|(609) 601-1299|http://fusionchurch.cc/youth
+o171282869929169|St Mark's Church of The Living God|39.6991|-74.2656||12 West St|Manahawkin|NJ|08050|(856) 339-9800
+o171708368925416|Chapel By The Sea - Upper Township|39.2362|-74.6826||1314 US-9 S|Upper Twp|NJ|08230|(609) 398-1563
+o171883897421129|Shore Points Presbyterian Church|39.2641|-74.6443|presbyterian|15 Lyndhurst Rd|Marmora|NJ|08223|(609) 390-0100|http://www.sppc.info/
+o174485290622737|The Gospel Church|39.4936|-74.8691|baptist|204 Sewell Ave|Richland|NJ|08350
+o174575934972117|Iglesia Alma Para Cristo|39.5212|-74.9422||200 S Willow St|Landisville|NJ|08326|(856) 266-0452||||es
+o174596890950114|Browns Mills Baptist Church|39.9604|-74.5676|baptist|401 Lakehurst Rd|Browns Mills|NJ|08015|(609) 893-7348|https://brownsmillsbaptist.org/
+o175065718501587|Holy Cross Lutheran Church|39.9974|-74.1698|lutheran|1500 Hooper Ave|Toms River|NJ|08753|(732) 255-4455|http://www.holycrosslutherannj.com/
+o176111342607708|Fusion Church Mays Landing Campus|39.4468|-74.6272||4215 Black Horse Pike|Mays Landing|NJ|08330||https://FusionChurch.cc
+o176494704846422|New Generation Church NJ|39.7721|-74.9178||20 E Taunton Rd|Berlin|NJ|08009|(856) 318-4290|http://newgnj.com/
+o17771790552308|Greengrove Baptist Church|39.7950|-74.9154|baptist|240 Cushman Ave|Berlin Twp|NJ|08091|(856) 767-5423|http://www.greengrovebaptist.com
+o178227572876571|Lacey Christian Assembly|39.8889|-74.2994||2206 Lacey Rd|Forked River|NJ|08731|(609) 693-6228|http://www.LaceyAssembly.com/
+o178293280053739|Shore Life Church|39.9714|-74.2373||833 NJ-37|Toms River|NJ|08755|(732) 244-3888|http://www.shorelife.church/
+o178530396199221|ILAN Restoration Fellowship|39.9551|-74.1997||22 Lien St|Toms River|NJ|08753|(732) 314-1956
+o179023889527823|Saint Ann's Church Food Distribution Center|39.9720|-74.5825|catholic|22 Trenton Rd|Browns Mills|NJ|08015|(609) 893-3246|http://www.stannschurch.org/
+o180205571807977|Cherry Hill Presbyterian Church|39.9173|-74.9751|presbyterian|1920 Old Cuthbert Rd|Cherry Hill|NJ|08034|(856) 354-9960|http://www.cherryhillchurch.org/
+o180746051441483|New Brooklyn United Methodist Church|39.6924|-74.9431|methodist|1336 E Malaga Rd|Williamstown|NJ|08094|(856) 629-8353|http://newbrooklynumc.org/
+o180827849321588|McKeon Hall|39.0265|-74.9328||Bayshore Rd & Washington Ave|Lower Twp|NJ|08251
+o181252193174555|North Wildwood United Methodist Church|39.0066|-74.7933|methodist|139 E 2nd Ave|North Wildwood|NJ|08260|(609) 522-2271|https://northwildwoodumc.com/
+o181837769214648|Saint Stephen's Episcopal Church|39.7818|-74.2035|episcopal|367 Route 9|Waretown|NJ|08758|(609) 698-8561|http://saintstephenswaretown.org/
+o181942918559276|Church By The Bay|39.4457|-74.5290||244 E White Horse Pike|Galloway Twp|NJ|08205|(609) 652-0246|http://www.churchbythebaynj.com/
+o182781918472710|Central Ocean City Union Chapel|39.2533|-74.6077||3144 Central Ave|Ocean City|NJ|08226||http://www.ocnjchapel.org
+o18337468133227|The Gathering Church|39.2995|-74.7521||119 NJ-50|Corbin City|NJ|08270|(609) 759-0497|http://www.thegatheringnj.cc/
+o184098242877239|Shore Points Church|39.9792|-74.2246|||Toms River|NJ
+o184612292085961|Ocean Christian Community|39.9518|-74.1863||405 Washington St|Toms River|NJ|08753|(732) 240-5998|http://occchurch.org
+o184992353726273|Lighthouse Community Church|39.3793|-74.5346|nondenom|1311 S Main St|Pleasantville|NJ|08232|(609) 383-1552|http://www.thelighthousecommunitychurch.org
+o185222630169091|Lutheran Social Ministries|39.9686|-74.9346|lutheran|255 E Main St|Moorestown|NJ|08057|(856) 235-1214|http://www.lsmnj.org/how-we-help/senior-healthcare
+o186158633805046|Grace Church Cherry Hill|39.8984|-74.9556||1989 NJ-70|Cherry Hill|NJ|08003|(732) 930-4228|https://gccupc.churchtrac.com/
+o186215688507028|One Direction Church|39.4811|-74.9196||217 NE Blvd|Vineland|NJ|08360||https://linktr.ee/onedirectionchurch
+o186444764842165|First Baptist Church|39.7327|-74.9307|baptist|224 New Brooklyn Rd|Winslow Twp|NJ|08009|(856) 629-6700|http://www.firstb.org/
+o187118203577459|Alive Again Alliance Church|39.9355|-74.3565||36 Lacey Rd|Manchester Twp|NJ|08759|(732) 242-4497|http://aliveagainalliance.com/
+o187208739170437|First United Methodist Church|39.0840|-74.8233|methodist|1 Church St|Cape May Court House|NJ|08210|(609) 465-7087|http://www.umc.org
+o187332047509856|Ministerios El Alfarero|39.8055|-74.9893||33 Berlin Rd|Clementon|NJ|08021|(609) 756-9529
+o187339388061304|Grace Baptist Church|39.8954|-74.8552|baptist|240 Old Marlton Pike|Medford|NJ|08055|(631) 220-9102
+o187771055733818|Great Commission Baptist Church|39.1235|-74.7942|baptist|18 Swainton Goshen Rd|Cape May Court House|NJ|08210|(609) 463-0108|http://greatcommissionbaptistchurch.placeweb.site
+o189834680528907|Winslow Baptist Church|39.7329|-74.9936|baptist|642 Sicklerville Rd|Sicklerville|NJ|08081|(856) 629-7007|http://www.winslowbaptist.com/
+o190155345485262|Rise City Church NJ|39.3686|-74.5609||1915 New Rd|Northfield|NJ|08225||http://www.risecitynj.com/
+o191876257910615|St Bartholomew's Episcopal Church|39.8985|-74.9555|episcopal|1989 NJ-70|Cherry Hill|NJ|08003|(856) 424-2229|https://www.youtube.com/@saintbartscherryhill
+o192107636455848|Tabernacle United Methodist Church|39.8451|-74.7115|methodist|166 Carranza Rd|Tabernacle Twp|NJ|08088|(609) 268-0200|http://www.Tabernacleumc.com/
+o192764627559543|New Beginnings Community Church|39.9562|-74.9911|nondenom|750 E Main St|Maple Shade|NJ|08052|(856) 235-0062
+o193024675930513|Holy Innocents' Episcopal Church|39.5595|-74.2399|episcopal|410 S Atlantic Ave|Beach Haven|NJ|08008|(609) 492-7571|http://www.hiecbh.com/
+o193093110114897|Holy Trinity House of Prayer Church of God in Christ|39.9846|-74.8295|pentecostal|1617 Cottage St|Hainesport|NJ|08036|(609) 914-4323|http://www.holytrinityhouseofprayer.org
+o193620898432768|Pleasantville Seashore Seventh-Day Adventist Church|39.3941|-74.5215|adventist|102 Linden Ave|Pleasantville|NJ|08232|(609) 641-1416|https://seashorenj.adventistchurch.org/
+o193686908159351|Community Gospel Chapel|39.8580|-74.9940||20 Bergen Ave|Voorhees|NJ|08043|(856) 375-2154|https://www.cgospelchapelnj.com/
+o194153787501350|St. Lawrence Church|39.8195|-74.9944||100 US-30|Lindenwold|NJ|08021|(856) 783-0363|http://businessfinder.nj.com/our-lady-of-guadalupe-church-laurel-springs...
+o194392163382168|Living Faith Alliance Church|39.4546|-74.9879||1987 S Lincoln Ave|Vineland|NJ|08361|(856) 696-3444|http://www.livingfaithalliance.org/
+o194626841515469|New Beginnings Community Church|39.9739|-74.9113|nondenom|750 E Main St|Moorestown|NJ|08057|(856) 235-0062
+o194648294055983|Church of St Mark and All Saints|39.4588|-74.4962|episcopal|429 S Pitney Rd|Galloway Twp|NJ|08205|(609) 652-6222|http://smasnj.org/
+o194685118854514|Green Creek Community Church|39.0480|-74.9011|nondenom|S Delsea Dr|Cape May Court House|NJ|08219|(609) 886-8060
+o194896929878458|Iglesia Roca De Refugio NJ|39.4603|-74.7227|pentecostal|1100 NJ-50|Mays Landing|NJ|08330|(609) 271-9061|http://www.evangelag.info|||es
+o196361347330253|Port Elizabeth United Methodist Church|39.3145|-74.9809|methodist|142 Port Elizabeth-Cumberland Rd|Maurice River Twp|NJ|08332|(856) 825-2258|http://PortElizabethNJUMC.org/
+o196874883093706|Mount Nebo Holy Church|39.9918|-74.7991||243 Chestnut St|Mt Holly|NJ|08060|(609) 267-2322|https://www.mountsinaiholychurchofamericainc.org/
+o197132558451615|seventh day adventist church|39.0698|-74.8315|adventist|1 4th Ave|Cape May Court House|NJ|08210|(856) 207-2749|http://www.adventist.org
+o19750906026682|Iglesia De Dios Monte Horeb|39.3864|-74.5429||1301 Jefferson Ave|Pleasantville|NJ|08232|(609) 641-2160|https://www.churchofgod.org/|||es
+o197646542004318|America's KESWICK|39.9502|-74.3435||601 Route 530|Manchester Twp|NJ|08759|(732) 350-1187|http://www.americaskeswick.org/
+o197740978248121|Shiloh Baptist Church|39.5364|-74.6383|baptist|640 Philadelphia Ave|Egg Harbor City|NJ|08215|(609) 965-2698
+o199016677462273|Evangelical Fellowship Church|39.3905|-74.5348||521 Doughty Rd|Pleasantville|NJ|08232|(609) 484-7003|https://www.mapquest.com/.../evangelical-fellowship-church-993052
+o199122461620653|Waves of Glory Christian Center|39.6812|-74.9926||130 Oak St|Williamstown|NJ|08094|(856) 728-0235
+o199934969641823|Victory A.M.E. Zion Church|39.3952|-74.5215|methodist|22 Lake Pl|Pleasantville|NJ|08232|(609) 241-0345|http://www.waycorp.net/
+o20020515041250|Center of Faith Fellowship|39.7720|-74.9175||20 E Taunton Rd|Berlin|NJ|08009|(856) 210-6078|http://pff-church.com
+o20078917406807|St Mark Lutheran Church|39.9673|-74.6637|lutheran|801 Pemberton Browns Mills Rd|Pemberton|NJ|08068|(609) 894-2800|http://www.stmarklutheranpemberton.org
+o201947098194394|The Embassy St James Bible Deliverance|39.5188|-74.6619|pentecostal|1406 W Dahlia Ave|Egg Harbor City|NJ|08215|(800) 376-4616|https://www.theembassystj.org/
+o202127354905995|Faith Temple Baptist Church|39.6818|-74.9919|baptist|367 Blue Bell Rd|Monroe Twp|NJ|08094|(856) 262-0759
+o2025540589368|The Greater Impact Worship Center|39.7937|-74.9297||90 E Broad Ave|Berlin|NJ|08009
+o202827854292563|Port Community Church|39.5198|-74.4926|nondenom|118 Main St|Port Republic|NJ|08241|(609) 867-9833|http://www.portcommunitychurch.com
+o202953195310746|St. Brendan the Navigator|39.0839|-74.7344||4912 Dune Dr|Avalon|NJ|08202
+o202966667983331|Living Faith Chapel|39.5572|-74.6878||5200 S White Horse Pike|Mullica Twp|NJ|08215|(609) 992-4548|http://www.livingfaithchapelnj.org
+o203101510021232|Rio Grande Bible Baptist Church|39.0161|-74.8803|baptist|1107 Route 47 S|Rio Grande|NJ|08242|(609) 886-9494
+o204375832636823|Moravian Church|39.5273|-74.6401||235 Boston Ave|Egg Harbor City|NJ|08215|(609) 965-1920|http://www.eggharborcitymoravian.org/contact.html
+o204433828237077|Covenant Bible Church|39.0003|-74.9323|nondenom|123 Fishing Creek Rd|Lower Twp|NJ|08204|(609) 886-2448|http://www.covenantpresbyterianchurchnj.com
+o204459032536917|St Andrew the Apostle Roman Catholic Church|39.8388|-74.9577|catholic|120 United States Ave E|Gibbsboro|NJ|08026|(856) 784-3878|http://www.churchofsaintandrews.org/
+o205308213325252|Church of the Resurrection|39.2662|-74.6557|catholic|200 Tuckahoe Rd|Marmora|NJ|08223|(609) 390-0664|http://www.saintmaxkolbe.com
+o205818144890060|New Life Christian Fellowship|39.3718|-74.4457||2040 E Riverside Dr|Atlantic City|NJ|08401|(609) 344-2699|http://www.newlifeofac.org/
+o206160679698981|Redeemer Orthodox Church|39.9485|-74.0740|orthodox|1600 Central Ave|Seaside Heights|NJ|08751|(732) 458-1119
+o206479351828886|Lutheran Church The Redeemer|39.4851|-74.9813|lutheran|2384 E Landis Ave|Vineland|NJ|08361|(856) 691-4278|http://www.redeemervineland.org/
+o207324417376594|Berlin Baptist Church|39.7938|-74.9298|baptist|90 E Broad St|Berlin|NJ|08009|(856) 767-0138|http://www.berlinbaptist.com/
+o207679011947753|Holy Communion Lutheran Church|39.7936|-74.9218|lutheran|442 NJ-73|Berlin|NJ|08009|(856) 767-0650|http://www.hclchurch.org/
+o208013340726941|One Hope Church|39.4288|-74.4930||306 N Shore Rd|Absecon|NJ|08201|(253) 709-8588
+o208133564927797|Our Lady of the Angels|39.0805|-74.8195|catholic|35 E Mechanic St|Cape May Court House|NJ|08210|(609) 465-5432|http://ourladyoftheangels.net/
+o208159399063411|New Life Assembly of God|39.3870|-74.6136|pentecostal|5071 Fernwood Ave|Egg Harbor Twp|NJ|08234|(609) 926-7000|http://nlanj.com/
+o208413314355813|Redeemed Christian Church Of God|39.8374|-74.9996|pentecostal|113 White Horse Rd W|Voorhees|NJ|08043|(856) 545-7400|http://rccggodspowerhouse.org
+o208718467603525|Crossroads Church of Shamong|39.8157|-74.7621||445 Oakshade Rd|Shamong Twp|NJ|08088|(609) 975-9838|http://www.crossroadschurchnj.com/
+o210369627454096|Remnants of Grace Apostolic Cathedral|39.3796|-74.5346|pentecostal|1311 S Main St|Pleasantville|NJ|08232|(808) 927-5575|https://remnants-of-grace.org/
+o210967671767922|Calvary Chapel Gateway|39.3822|-74.5567|nondenom|533 Tilton Rd|Northfield|NJ|08225||http://www.calvarychapelgateway.com/
+o21105768761970|Christ Gospel Church|39.0353|-74.8603|pentecostal|2209 US-9|Middle Twp|NJ|08252|(609) 465-7729|http://www.cgclovecenter.org
+o211124739318623|St Mary's Episcopal Church|39.3879|-74.5296|episcopal|118 W Bayview Ave|Pleasantville|NJ|08232|(609) 646-1604|http://www.stmaryspleasantville.org/
+o211347663574817|The Grace Trybe|39.8260|-74.9894||110 Berlin Rd N|Lindenwold|NJ|08021|(856) 486-4500|http://thegracetrybe.us/
+o211801849800020|Shawnee Baptist Church|39.8349|-74.7531|baptist|303 Oakshade Rd|Shamong Twp|NJ|08088|(609) 268-2500|http://www.shawneechurch.org/
+o212472870593777|Jesus in the Midst Ministries|39.6326|-74.7997||340 S Egg Harbor Rd|Hammonton|NJ|08037|(609) 567-3095|http://www.churchfinder.com/churches/nj/hammonton/jesus-midst-ministries
+o212747893542181|Greater Love Chapel COGIC|39.5721|-74.7194|pentecostal|279 Prince Albert St|Mullica Twp|NJ|08217|(609) 965-4095
+o213558280206345|Our Lady Of Guadalupe - Lindenwold Campus|39.8214|-74.9936|catholic|100 South Ave|Lindenwold|NJ|08021|(856) 627-8824|http://www.guadalupeparishshrine.org
+o213811234674188|Full Assurance Ministries|39.3840|-74.5294||820 S Main St|Pleasantville|NJ|08232|(609) 380-2124
+o213992922597049|Deeper Life Bible Church|39.7513|-74.8809|nondenom|688 White Horse Pike|Waterford Twp|NJ|08004|(856) 553-2755|https://dclm.org/
+o214344629066119|King David Mission|39.2392|-74.8210||717 Lincoln Ave|Woodbine|NJ|08270|(609) 861-4110
+o214668877188939|St Casimir's Catholic Church|39.2397|-74.8202|catholic|304 Clay St|Woodbine|NJ|08270|(609) 390-0664|http://saintmaxkolbe.com
+o214822497402751|Christ the Redeemer Parish|39.7692|-74.8940|catholic|318 Carl Hasselhan Dr|Atco|NJ|08004|(856) 767-0719|http://www.christtheredeemer.us/
+o215050076069981|House of miracles Evangelical church|39.6855|-74.9927||31 Poplar St|Williamstown|NJ|08094|(856) 885-4242|http://www.springsofhopeministries.com
+o215493742669300|Iglesia Pentecostal Jesucristo es el Camino al Cielo NJ|39.4034|-74.5117|pentecostal|850 N Main St|Pleasantville|NJ|08232|||||es
+o215567589497842|Commitment Community Church|39.8250|-74.9874|nondenom|2 Berlin Rd S|Lindenwold|NJ|08021|(856) 566-8500|http://www.commitmentchurch.org/
+o215597298472920|Gibbsboro United Methodist Church|39.8365|-74.9662|methodist|30 Clementon Rd W|Gibbsboro|NJ|08026|(856) 783-6959|http://www.gibbsboroumc.org/
+o216291724397192|Trinity Community Church|39.1265|-74.7117|nondenom|202 85th St|Sea Isle City|NJ|08243|(856) 304-0785
+o216382627780884|Way of Life Church|39.3446|-74.4687|pentecostal|5000 Ventnor Ave|Ventnor City|NJ|08406|(609) 823-6273
+o216444223762318|Center of Faith Fellowship|39.8678|-74.9970||1705 Haddonfield-Berlin Rd|Cherry Hill|NJ|08003|(856) 210-6078
+o21663896841144|First United Methodist Church|39.5858|-74.2221|methodist|101 E New Jersey Ave|Long Beach Twp|NJ|08008|(609) 492-9843|http://www.methodistchurcheslbi.org
+o216731536044889|Hope Chapel|39.7831|-74.9912||1006 Pine St|Pine Hill|NJ|08021|(856) 784-7999|http://hcpinehill.org/
+o217245294566146|Iglesia del Dios Vivo Columna y Apoyo de la Verdad La Luz del Mundo|39.3981|-74.5248||206 N 4th St|Pleasantville|NJ|08232||http://bereainternacional.com/|||es
+o217402662121389|First Baptist Church of Anglesea|39.0042|-74.7922|baptist|303 Atlantic Ave|Wildwood|NJ|08260|(609) 522-2951|http://fbcanglesea.weebly.com
+o217597979033719|The Evergreens Chapel|39.9834|-74.9472|||Moorestown|NJ||(856) 439-2000|http://evergreens.org/
+o220254053576418|Ocean County Baptist Church|39.9924|-74.1972|baptist|1380 Old Freehold Rd|Toms River|NJ|08753|(732) 341-5005|http://www.ocbcministries.org
+o220355608276166|Salem United Methodist Church|39.3838|-74.5299|methodist|815 S Main St|Pleasantville|NJ|08232|(609) 646-2220|http://www.fb.com/100087505609579
+o221560295880502|St. Padre Pio Shrine|39.5336|-74.9473|catholic|U.S. Route 40 & Central Avenue|Landisville|NJ|08326||http://www.stpadrepioshrinenj.org
+o222242729287739|Plant Water Grow|39.8467|-74.7122||160 Carranza Rd|Tabernacle Twp|NJ|08088|(609) 268-0576|http://www.weplantandwater.org/
+o222814137695027|Deeper Life Deliverance Ministries Inc.|39.6310|-74.8135|pentecostal|199 N Chew Rd|Hammonton|NJ|08037|(609) 567-2565|http://dldrestored.org/
+o224485201080942|St. Mary's Parish|39.7538|-74.2273|catholic|747 W Bay Ave|Barnegat|NJ|08005|(609) 698-5531|http://www.stmarybarnegat.com/
+o225482498467344|Manahawkin Baptist Church|39.6991|-74.2444|baptist|400 Beach Ave|Manahawkin|NJ|08050|(609) 597-7586|http://www.manahawkinbaptistchurch.org/
+o225579009804392|Restoration Station|39.9362|-74.8701||520 Hartford Rd|Mt Laurel|NJ|08054|(609) 614-2495|http://www.restorationstation.org/
+o225949759559804|Easton Bible Church|39.9661|-74.8494|nondenom|2407 Fostertown Rd|Hainesport|NJ|08036|(609) 267-4755|http://www.ebc.org/
+o225971148917039|Peace Lutheran Church|39.4714|-74.4934|lutheran|328 E Great Creek Rd|Galloway Twp|NJ|08205|(609) 748-1777
+o226155369680138|Iglesia Gracia|39.3231|-74.6000||701 New Hampshire Ave|Somers Point|NJ|08244|(609) 277-7688|https://www.tiktok.com/@iglesiagracia_|||es
+o226924806834355|St John's By the Sea Reformed Church|39.3385|-74.4812|reformed|6 S Sacramento Ave|Ventnor City|NJ|08406|(609) 822-3347|https://linktr.ee/stjohnsbytheseaanglicanchurch
+o227076625494488|Our Lady of the Blessed Sacrament Church of St. Michael|39.5146|-74.9518|catholic|504 S W Ave|Buena|NJ|08341|(856) 213-6259|https://www.olbsparishnj.com
+o227347239155931|Manahawkin United Methodist Church|39.6954|-74.2536|methodist|116 Stafford Ave|Manahawkin|NJ|08050|(609) 597-7666|http://manahawkinmethodist.org/
+o227497757132838|Heavenward Christian|39.2627|-74.6560||156 Stagecoach Rd|Marmora|NJ|08223|(609) 862-2838|http://www.heavenwardchristian.org/
+o228917980802525|Accelerate Church|39.9328|-74.9603||507 Kings Highway South|Mt Laurel|NJ|08054|(856) 209-6196|https://linktr.ee/acceleratechurch.tv
+o229679116367902|Albion Bible Church|39.7721|-74.9621|nondenom|250 Cross Keys Rd|Berlin|NJ|08009|(856) 767-1375|http://www.albionbiblechurch.com/
+o22999209666601|Saint Damien Parish|39.2438|-74.6177||3945 Asbury Ave|Ocean City|NJ|08226|(609) 399-6067
+o230014847868704|Church of the Living God|39.5407|-74.6332||1020-30 Philadelphia Ave|Egg Harbor City|NJ|08215|(609) 804-9380
+o230260762736145|Iglesia de Dios de la Profecia|39.9597|-74.9786||32 New Albany Rd|Moorestown|NJ|08057|(856) 745-2683|https://sites.google.com/view/cogopmoorestown|||es
+o230318643217506|Second Baptist Church|39.9903|-74.7999|baptist|306 Washington St|Mt Holly|NJ|08060|(609) 267-4732|http://www.secondbaptistmountholly.com/
+o231163950676571|Fresh Word Kingdom Assemblies|39.8432|-74.9445|pentecostal|110 Kresson Gibbsboro Rd|Voorhees|NJ|08043|(856) 441-4375|http://www.freshwordvoorhees.org/
+o231585376772228|Dennisville United Methodist Church|39.1918|-74.8212|methodist|134 Main St|Dennis Twp|NJ|08214|(609) 861-2196|http://historicumc.weebly.com/
+o231721164009709|God Is Love Church|39.4096|-74.5646||6688 Washington Ave|Egg Harbor Twp|NJ|08234|(609) 437-8480
+o232548142652187|Open Bible Baptist Church|39.6904|-74.9656|baptist|1073 New Brooklyn Rd|Williamstown|NJ|08094|(856) 629-3800|http://openbiblenj.org/
+o234993860772603|First Baptist Church|39.4883|-74.8305|baptist|1326 Annapolis Ave|Mays Landing|NJ|08330|(609) 909-0694|http://www.abc-usa.org
+o237553711641285|Good Shepherd Lutheran Church|39.5967|-74.3827|lutheran|500 Mathistown Rd|Little Egg Harbor Twp|NJ|08087|(609) 296-3585|http://www.lutheransonline.com/servlet/lo_procserv/dbpage=page&gid=20063063647063657801111555&pg=20063063647071293301111555
+o238985710886357|Green Creek Bethel United Methodist Church|39.0525|-74.9016|methodist|NJ-47|Cape May Court House|NJ|08219|(609) 889-0474|http://www.greencreekumc.org/
+o239094363889449|Barnegat Bay Assembly of God|39.7825|-74.2020|pentecostal|378 Route 9|Waretown|NJ|08758|(609) 698-3119|http://barnegatbayag.org/
+o23981072600971|Morning Star Church|39.9046|-74.2097||1 Morningstar Way|Bayville|NJ|08721|(732) 606-9700|http://www.morningstarchurch.org
+o240272261638885|Palavra Viva Church|39.9860|-74.8663||240 Creek Rd|Mt Laurel|NJ|08054|(609) 760-9992|http://palavravivachurch.org/
+o240629979790718|Whiting United Methodist Church|39.9429|-74.3589|methodist|55 Lacey Rd|Manchester Twp|NJ|08759|(732) 350-6878|http://www.whitingumc.org/
+o241375815351324|Westfield Friends Meeting|39.9959|-74.9923|quaker|2201 Riverton Rd|Cinnaminson Twp|NJ|08077|(856) 829-7569|https://www.westfieldfriends.org
+o24204943546846|Christian Faith Assembly|39.9870|-74.8102||810 Marne Hwy|Hainesport|NJ|08036|(609) 267-4436|http://www.christianfaithassembly.com/
+o242467386402391|Saint Charles Borromeo Church|39.9885|-74.9908||2226 Riverton Rd|Cinnaminson Twp|NJ|08077|(856) 829-1292|http://www.scbcinnaminson.com
+o242627000327254|Loving Grace Alliance Church|39.7657|-74.9080||49 Hayes Mill Rd|Atco|NJ|08004|(856) 335-5906|http://www.lovinggracealliance.com
+o242733298586286|St. John by-the-Sea Episcopal Church|39.0971|-74.7167|episcopal|Avalon Ave|Avalon|NJ|08202|(609) 967-7158|http://www.stjohnsavalon.org
+o243049751311537|Christ Church|39.0005|-74.9320||123 Fishing Creek Rd|Cape May|NJ|08204||https://www.youtube.com/@christchurch4729
+o243206210082356|St. Jude Syro Malabar Catholic Church of South Jersey|39.6844|-74.8889|catholic|250 NJ-73|Hammonton|NJ|08037
+o243495877045374|First United Methodist Church|39.6047|-74.3407|methodist|134 N Green St|Tuckerton|NJ|08087|(609) 296-9610|https://m.youtube.com/channel/UC5J8S_pHFgIiiV1QFlHQzLg
+o243500706209912|Redeeming Love Christian|39.4765|-74.5795||506 S Pomona Rd|Galloway Twp|NJ|08215|(609) 804-1574|http://www.rlcf.org/
+o24427948160258|St Marks Ame Church|39.8303|-74.9863|methodist|929 Walnut Ave|Lindenwold|NJ|08021|(856) 783-5063
+o245736189069571|Sea Isle City United Methodist Church|39.1566|-74.6944|methodist|4102 Central Ave|Sea Isle City|NJ|08243|(609) 263-3353
+o245758495544463|Ark & Altar Church|39.9092|-74.1551||510 Atlantic City Blvd Unit 3|Berkeley Twp|NJ|08721|(732) 930-2233|http://arkandaltar.com/
+o245938867306001|Restoration Life Church; Mount Laurel.|39.9355|-74.9319||505 Birchfield Dr|Mt Laurel|NJ|08054|(856) 206-9598|https://youtube.com/@judithimagorotv
+o246478842383960|Christian Revival Church|39.9708|-74.2327||734 NJ-37 #11|Toms River|NJ|08755|(732) 473-0717|https://give.cornerstone.cc/christianrevivalcenter
+o246851748336463|First Haitian Baptist Church|39.6811|-74.9908|baptist|101 Chestnut St|Williamstown|NJ|08094|(856) 450-9630|http://www.haitianbaptistchurch.com
+o2469777856908|Cumberland County Christian Church|39.4540|-74.9697||3141 Dante Ave|Vineland|NJ|08361|(856) 696-4114|http://www.cumberlandcountychristianchurch.org/
+o247398461867914|Abundant Life Worship Center Church|39.5318|-74.6536||32 New York Ave|Egg Harbor City|NJ|08215|(609) 965-7707|http://www.abundantlifeofehc.org/
+o247517572387587|St Andrews Episcopal Church|39.9960|-74.7883|episcopal|121 High St|Mt Holly|NJ|08060|(609) 267-0225|https://www.standrewschurch-mh.org/contact
+o247989754585660|Iglesia Ni Cristo|39.7114|-74.9121|churchofchrist|117 Cedarbrook Rd|Winslow Twp|NJ|08081|(609) 320-1737|http://www.church-of-christ.org|||es
+o248198471163401|Kresson Bible Church|39.8553|-74.9239|nondenom|329 Kresson - Gibbsboro Rd|Voorhees|NJ|08043|(856) 424-3038|http://kressonbiblechurch.org/
+o248955245651021|St Maxamillion Kolby Church|39.9594|-74.2694|||Toms River|NJ|||https://st-maxmilian-kolbe-church.hub.biz/
+o249564240571216|Garden Lake Bible Church|39.8137|-74.9995|nondenom|63 1st Ave|Lindenwold|NJ|08021|(856) 783-3802|https://youtube.com/@gardenlake8645
+o249941747184190|Bethany Baptist Church|39.8257|-74.9719|baptist|1115 E Gibbsboro Rd|Lindenwold|NJ|08021|(856) 784-2220|http://www.go2bethany.com/
+o250297604680278|The Glory Barn|39.7959|-74.8948||230 Dock Rd|Evesham Twp|NJ|08053|(609) 969-2286|http://www.glorytothenations.org/
+o251969430728868|Broad St Baptist Church|39.9993|-74.7835|baptist|300 Union St|Mt Holly|NJ|08060|(609) 261-0041|http://www.broadstreetbaptistmtholly.com/
+o252029345624159|Restoration Life Christian Center|39.9730|-74.9200||711 E Main St Ste 1a|Moorestown|NJ|08057|(856) 234-2322
+o252280004023668|St. Mary and St. Paul Coptic Orthodox Church|39.7527|-74.2218|orthodox|682 E Bay Ave|Barnegat|NJ|08005|(201) 936-3908
+o252515502112718|Covenant Presbyterian Church|39.9964|-74.9686|presbyterian|2618 New Albany Rd|Cinnaminson Twp|NJ|08077|(856) 829-7522|http://www.covenantpreschurch.org/
+o252847560347578|St. Paul Coptic Orthodox Church|39.4169|-74.6036|orthodox|3090 Tremont Ave|Egg Harbor Twp|NJ|08234|(609) 272-8533|https://www.youtube.com/@ctccoptic
+o25374327149514|Church of God Mount Hored|39.3866|-74.5430|pentecostal|1301 Jefferson Ave|Pleasantville|NJ|08232|(609) 241-6681|http://www.mthoreb.org/index.html
+o255734920330274|Bethel Commandment Church of the Living God of New Jersey|39.0364|-74.8624||402 S George St|Middle Twp|NJ|08252|(609) 465-4574|http://bccofnj.org/
+o256304538367973|Shiloh Baptist Church|39.2831|-74.5760|baptist|7 E 7th St|Ocean City|NJ|08226|(609) 938-9243
+o25662980708617|Warren Grove United Methodist Church|39.7504|-74.3702|methodist|1423 Main St|Stafford Twp|NJ|08005|(609) 713-1469
+o257285916811387|Weekstown Community Church|39.5923|-74.6064|nondenom|5663 Pleasant Mills Rd|Egg Harbor City|NJ|08215|(609) 804-1570|http://www.weekstowncommunitychurch.com
+o257883686694442|Red Lion Faith Chapel|39.8928|-74.7442||118 Red Lion Rd|Southampton Twp|NJ|08088|(609) 859-2211|http://www.redlionfaithchapel.net/
+o257992983365399|First Baptist Church of Browns Mills|39.9504|-74.5898|baptist|1462 Junction Rd|Browns Mills|NJ|08015|(609) 893-9155|http://www.abc-usa.org
+o258956826765565|Cornerstone Christian Assembly|39.6703|-74.9964||422 Corkery Ln|Williamstown|NJ|08094|(856) 629-9155|http://ccaofnj.org/
+o259142551967985|Whiting Assembly of God|39.9535|-74.3729|pentecostal|83 Lacey Rd|Manchester Twp|NJ|08759|(732) 350-4000|http://whitingassemblyofgod.org/
+o261213715116469|Community Church of the Nazarene|39.3693|-74.5668|nazarene|2151 Zion Rd|Northfield|NJ|08225|(609) 867-9960|http://www.northfieldnazarene.org/
+o261406789259676|Christ Fellowship Church|39.2019|-74.7100||3044 US-9|Upper Twp|NJ|08230|(609) 624-7711|http://www.christfellowshipnj.com/
+o261852203191576|Leeds Point Community Church|39.3716|-74.5644|nondenom|850 E Moss Mill Rd|Galloway Twp|NJ|08205|(609) 204-2322
+o261914114299053|Friendship AME Church|39.9540|-74.5196|methodist|711 Lakehurst Rd|Browns Mills|NJ|08015|(609) 288-2880|https://linktr.ee/friendshipame
+o262198904923756|Trinity AME Church|39.9849|-74.9990|methodist|307 N Fork Landing Rd|Cinnaminson Twp|NJ|08077|(856) 829-0222|https://business.google.com/u/1/dashboard/l/04701100188624791113
+o264290565772239|St. Mark's at the Crossing|39.6604|-74.9664||131 W Malaga Rd|Williamstown|NJ|08094|(856) 629-8762|http://www.stmarksfamily.com/
+o264975860332433|Grace Union United Methodist Church|39.6895|-74.8769|methodist|131 E Central Ave|Hammonton|NJ|08037|(609) 561-4638|http://guumc.org/
+o265014922924428|South Seaville United Methodist Church|39.1989|-74.7223|methodist|110 Corson Tavern Rd|Ocean View|NJ|08230|(609) 478-6163|http://www.southseavilleumc.com/
+o265830284573718|Sacred Heart Church|39.0978|-74.7182|catholic|25th St W & 1st Avenue|Avalon|NJ|08202|(609) 967-3746
+o265863376209987|The Rising Community Fellowship and Outreach Center|39.9739|-74.9113||750 Marne Hwy|Moorestown|NJ|08057|(856) 206-9795|http://therisingcommunity.com
+o266438919914760|Iglesia Cristiana Dios Con Nosotros|39.4966|-74.8831||1166 Harding Hwy|Buena|NJ|08310|(609) 839-2170||||es
+o266504673381560|Tuckahoe United Methodist Church|39.2924|-74.7547|methodist|112 NJ-49|Corbin City|NJ|08250|(609) 628-3216|https://give.tithe.ly/
+o26658507258792|New Life Wesleyan Church|39.5380|-74.6363|methodist|800 Philadelphia Ave|Egg Harbor City|NJ|08215|(609) 965-5835|http://www.newlifewesleyan.net
+o266972966119789|Community Reformed Church|39.9356|-74.3564|reformed|36 Lacey Rd|Manchester Twp|NJ|08759|(732) 350-0232
+o267185530492629|Ministerio Cristiano Impacto de Dios|39.3963|-74.5250||111 N 3rd St|Pleasantville|NJ|08232|(609) 328-2241|https://cash.app/$ImpactoDeDiosInc|||es
+o268279415311661|Christian Harvest Worship Center|39.7738|-74.9567||223 Peartree Ave|Berlin|NJ|08009|(856) 846-2459
+o268380885485333|Cedar Avenue Baptist Fellowship|39.4823|-74.8894|baptist|150 Cedar Ave|Richland|NJ|08350|(609) 805-8211|http://cabfinrichland.com/
+o268452917847805|First Presbyterian Church|39.2797|-74.5721|presbyterian|701 Wesley Ave|Ocean City|NJ|08226|(609) 399-1833|http://www.firstpresocnj.net/
+o269580378376569|St Bernadette's Church|39.3743|-74.5580|catholic|1421 New Rd|Northfield|NJ|08225|(609) 646-5611|https://stgiannanorthfieldnj.org
+o270160531415289|Immanuel Baptist Church|39.1401|-74.8530|baptist|340 N Delsea Dr|Middle Twp|NJ|08210|(609) 675-5613
+o270166379198989|Morning Star Church|39.4003|-74.5515||2816 Fire Rd|Egg Harbor Twp|NJ|08234|(609) 646-3719
+o270879949156206|St John's United Church|39.5335|-74.6469||307 London Ave|Egg Harbor City|NJ|08215|(609) 965-0659|http://stjohnsehc.org/
+o271088142835443|Pentecostal Church of God|39.9950|-74.7952|pentecostal|149 Rancocas Rd|Mt Holly|NJ|08060|(609) 267-9371|http://www.pcg.org
+o271224926531518|Gateway Church Inc.|39.3658|-74.4288|||Atlantic City|NJ|||http://www.gatewaychurchac.org/
+o271600274227442|First Baptist Church|39.2325|-74.7972|baptist|1324 Dehirsch Ave|Woodbine|NJ|08270|(609) 861-2040|http://www.firstbaptistwoodbine.com
+o272311620012518|Port Elizabeth Church of the Nazarene|39.3065|-74.9819|nazarene|3612 NJ-47|Port Elizabeth|NJ|08332|(856) 327-1529|http://nazarene.org/
+o272332288789394|Lighthouse Alliance Community Church|39.6021|-74.3566|nondenom|455 US-9|Little Egg Harbor Twp|NJ|08087|(609) 296-9673|http://www.lighthousealliance.net/
+o272466910860227|Dorchester United Methodist|39.2701|-74.9784|methodist|453 Main St|Maurice River Twp|NJ|08316|(856) 785-1098|http://www.unitedmethodistnj.com
+o272649796699518|Lifegate Church|39.3259|-74.5935||296 Bethel Rd|Somers Point|NJ|08244|(609) 927-2075|http://www.lifegatenj.org/
+o275548481645321|United Faith Church|39.7649|-74.2748||1160 W Bay Ave|Barnegat|NJ|08005|(609) 698-7200|https://www.unitedfaithchurchbarnegat.org/
+o276180801316146|United Methodist Church of Avalon|39.0936|-74.7250|methodist|3344 Dune Dr|Avalon|NJ|08202|(609) 967-4204|http://www.fumcavalon.com/
+o276199992295374|SIJ Memories|39.9001|-74.8870|catholic|349 Evesboro Medford Rd|Marlton|NJ|08053|(856) 797-0999|http://www.cosij.org/
+o277039237064863|Forked River Baptist Church|39.8575|-74.1828|baptist|21 Haines St|Lanoka Harbor|NJ|08734|(609) 693-2726|https://vimeo.com/forkedriverbc/videos
+o277075858100910|Freedom International Worship Center|39.9739|-74.9113||750 Marne Hwy|Moorestown|NJ|08057|(856) 355-8787|http://www.freedomawaits.org/
+o277090026923020|St.Paul Christian Methodist Episcopal Church Egg Harbor City|39.5242|-74.6550|methodist|1410 Fairmont St|Galloway Twp|NJ|08215|(609) 965-4347|https://www.givelify.com/donate/st-paul-cme-church-egg-harbor-city-nj-2j7wy5MjM5Nzc=/donation/amount
+o277197543164064|John Wesley United Methodist Church|39.1249|-74.8018|methodist|60 Swainton Goshen Rd|Cape May Court House|NJ|08210|(609) 465-2485
+o277971760012005|Calvary Chapel|39.9089|-74.1546|nondenom|517 Atlantic City Blvd|Bayville|NJ|08721|(732) 269-7050|http://ccberkeley.org
+o278317537609273|St Martin De Porres Church|39.6298|-74.7928||129 Park Ave|Hammonton|NJ|08037|(609) 561-4322
+o278428755013327|House of Glory Church|39.7934|-74.9309||120 S White Horse Pike|Berlin|NJ|08009|(856) 767-2880|http://www.houseofglorychurch.com/
+o27949660124331|Anchor Christian Fellowship|39.6627|-74.2831||610 US-9|West Creek|NJ|08092|(609) 597-4393|http://www.anchorchristianfellowship.org/
+o279596879041370|Trinity Alliance Church|39.5296|-74.5792||101 S Cologne Ave|Galloway Twp|NJ|08215|(609) 965-5076|http://www.tachurch.com
+o280038655588196|The Church Of Pentecost USA INC. Atlantic City Assembly|39.3973|-74.5270|pentecostal|128 N New Rd|Pleasantville|NJ|08232|(929) 575-3944
+o280565046068567|St. Mary's Church Barnegat|39.7480|-74.3069|||Barnegat|NJ
+o281115002889869|Laurel Springs Baptist Church|39.8230|-74.9981|baptist|35 Madison Ave|Laurel Springs|NJ|08021|(856) 784-6565|https://laurelspringsbaptistchurch.org/
+o281465965748641|Rosedale Baptist Church|39.6496|-74.8272|baptist|115 E 15th St|Hammonton|NJ|08037|(609) 561-4208
+o281471174283365|Greater Calvary Baptist Church|39.7457|-74.8928|baptist|128 Florence Ave|Winslow Twp|NJ|08004|(856) 767-3511
+o28611226438774|Faith Bible Church|39.4755|-74.9680|nondenom|3139 E Chestnut Ave|Vineland|NJ|08361|(856) 691-3460|http://www.faithbible.org/
+o29038708263956|Life Giving Word Family Worship Center|39.9388|-74.9508||127 Gaither Dr|Mt Laurel|NJ|08054|(856) 242-3642
+o29245375688408|Grace Falls Church|39.4290|-74.4932||306 N Shore Rd|Absecon|NJ|08201|(609) 377-5716|http://www.gracefallsac.org/contact-us/
+o30518343106897|Dias Creek United Methodist|39.0896|-74.8772|methodist|744 Dias Creek Rd|Cape May Court House|NJ|08210|(609) 465-5661|http://www.umc.org
+o3083620435649|Lumberton United Methodist Church|39.9641|-74.8026|methodist|5 Municipal Dr|Lumberton|NJ|08048|(609) 267-5536|http://lumbertonumc.com/
+o30878010188375|Harvester Of Souls International Ministries|39.9601|-74.3572||300 Schoolhouse Rd|Whiting|NJ|08759|(732) 350-5330|http://www.hosim.org/contact
+o3174662061892|Marmora Gospel Chapel|39.2647|-74.6439||22 Lyndhurst Rd|Upper Twp|NJ|08223|(609) 364-6621
+o31823811176345|Rock Christian Center|39.7939|-74.9216||442 NJ-73|Berlin|NJ|08009|(856) 366-9882|https://www.youtube.com/@TheRocksGospel
+o31855712128628|CTR Saint Anthony Church|39.7232|-74.8498|catholic|450 Pennington Ave|Waterford Twp|NJ|08089|(856) 767-7535
+o32303118180359|Bethlehem Lutheran Church|39.4058|-74.8252|lutheran|1219 12th Ave|Dorothy|NJ|08317|(609) 476-2707
+o32330377842740|Living Hope Christian Church|39.9152|-74.9559||7000 Atrium Way Ste 7|Mount Laurel|NJ|08054
+o32756423432616|Grace Bible Church|39.9366|-74.9374|nondenom|822 S Church St|Mt Laurel|NJ|08054|(856) 234-3449|http://www.roadtograce.org/
+o32947131987618|Avalon Beach Church|39.0931|-74.7177||30TH ST and the Beach|Avalon|NJ|08202||http://avalonbeachchurch.com/
+o33876998518462|Iglesia De Dios Mt. Holly Casa De Milagros|39.9964|-74.7868|pentecostal|35 Garden St|Mt Holly|NJ|08060|(609) 346-6347|http://www.churchofgod.org|||es
+o34312707817971|New Life Community Church|39.6412|-74.3385|nondenom|595 Parkertown Dr|Little Egg Harbor Twp|NJ|08087|(609) 296-2813|https://newlifechurchlive.com/
+o34671996268759|Celebration Church Pemberton|39.9693|-74.5903||111 Pemberton - Browns Mills Rd|Pemberton Twp|NJ|08015
+o34943593852297|St John Neumann Church|39.9515|-74.8874|catholic|560 Walton Ave|Mt Laurel|NJ|08054|(856) 235-1330|http://sjnmtl.org/
+o35727392856965|Yang Ji Koren Presbyterian Church|39.4573|-74.4966|presbyterian|437 S Pitney Rd|Galloway Twp|NJ|08205|(609) 335-6148|http://yjch.kr
+o36551114018269|The Cathedral Grace Family Church|39.3560|-74.4631||3901 Filbert Ave|Atlantic City|NJ|08401|(609) 317-4226|http://youtube.com/@gracefamilychurchac
+o36701205955061|New Life Church|39.4179|-74.5710||2577 Tilton Rd|Egg Harbor Twp|NJ|08234|(609) 484-9692|https://www.expnewlife.com/
+o36712171157905|Community Christian Church|39.8586|-74.1747||541 Liberty Way|Lanoka Harbor|NJ|08734|(609) 242-3740|http://communitychristianchurchnj.com/
+o36817672063790|Mater Ecclesiae Parish|39.7714|-74.9644|catholic|261 Berlin - Cross Keys Rd|Pine Hill|NJ|08009|(856) 753-3408|http://www.materecclesiae.org/
+o37854870168624|Immanuel Baptist Church|39.9553|-74.9989|baptist|6 S Poplar Ave|Maple Shade|NJ|08052|(856) 779-1807|http://www.ibclife.org
+o38324667863769|True Light Christian Worship Center Church|39.6597|-74.9217||462 Broadlane Rd|Williamstown|NJ|08094|(856) 629-3400
+o38860153708532|Whiting Bible Church|39.9539|-74.3764|nondenom|95 Lacey Rd|Manchester Twp|NJ|08759|(732) 350-9290|http://www.wbcnj.org/
+o39356403319338|Awaken Community Church|39.4774|-74.4596|nondenom|140 S New York Rd|Galloway Twp|NJ|08205
+o3978499015159|Piney Hollow United Methodist Church|39.5885|-74.9277|methodist|2033 Piney Hollow Rd|Newfield|NJ|08344|(609) 674-5792
+o40215677227461|Immanuel Orthodox Presbyterian Church|39.9054|-74.8262|presbyterian|101 Medford - Mount Holly Rd|Medford|NJ|08055|(609) 678-4612|http://www.immanuelonline.org/
+o40445047152196|South Jersey Presbyterian Church|39.9304|-74.9761|presbyterian|3737 Church Rd|Mt Laurel|NJ|08054|(856) 234-2435|http://mail.sjkpc.org
+o40603893401207|Sword of Fire Christian Church|39.2426|-74.8134||402 Adams Ave|Woodbine|NJ|08270|(609) 680-1614
+o40791136760574|Christ Lutheran Church|39.9396|-74.3514|lutheran|40 Schoolhouse Rd|Manchester Twp|NJ|08759|(732) 350-0900|http://www.christlutheranwhiting.com/
+o40804316970623|Southern Jersey Korean Faith Global Methodist Church|39.3490|-74.6546|methodist|125 School House Rd|Egg Harbor Twp|NJ|08234|(973) 349-7345||||ko
+o4085949941164|Blessed Sacrament Church|39.3280|-74.5041|catholic|11 N Kenyon Ave|Margate City|NJ|08402|(609) 822-8810|http://www.holytrinitydownbeach.org
+o41511510220269|Word of Life Christian Fellowship|39.4652|-74.5166||508 S 2nd Ave|Galloway Twp|NJ|08205|(570) 728-5382|https://www.wordoflifechristianfellowship.org/
+o41735731152978|Destined For Greatness Church of God in Christ|39.3998|-74.5158|pentecostal|619 N Main St|Pleasantville|NJ|08232|(609) 645-6925|http://www.dfgchurch.org/
+o43160834668645|St Paul United Methodist Church|39.9904|-74.7987|methodist|244 Washington St|Mt Holly|NJ|08060|(609) 267-8235|https://www.stpaulmtholly.org/
+o43630325313289|Barnegat Friends Meeting House|39.7504|-74.2150|quaker|614 E Bay Ave|Barnegat|NJ|08005|(609) 698-2058|https://www.barnegatquakers.org/
+o45325069013729|Charity Community Church|39.9188|-74.9735|nondenom|1950 Old Cuthbert Rd Ste k|Cherry Hill|NJ|08034|(856) 685-7302|http://www.charitycommunitychurchnj.com/
+o45554670626291|Living Water Community Church|39.9275|-74.1385|nondenom|400 Asbury Ave|Ocean Gate|NJ|08740|(732) 797-0575|http://www.livingwatercma.com/
+o46651226993549|West Wildwood Bible Church|39.0018|-74.8235|nondenom|9 Neptune Ave|West Wildwood|NJ|08260|(609) 523-8863|http://westwildwoodbiblechurch.wildwood.com
+o47527522643837|Saint Mark Baptist Church|39.9546|-74.5521|baptist|545 Lakehurst Rd|Browns Mills|NJ|08015|(609) 893-6178|http://www.markbaptistchurch.com
+o48678280570665|Lifepoint Church|39.3973|-74.5380||923 W Washington Ave|Pleasantville|NJ|08232|(609) 645-1317|http://www.lifepointnj.org
+o49469191989861|Pilgrim's Rest Disciples of Christ|39.7950|-74.9179|disciples|125 Cushman Ave|Berlin Twp|NJ|08091|(856) 767-8967
+o49679638861902|St Edward's Church|39.7887|-74.9910||500 Erial Rd|Pine Hill|NJ|08021|(856) 783-2670
+o496928539630|St Mary's Church|39.6794|-74.9875||32 Carroll Ave|Williamstown|NJ|08094|(856) 629-6142|http://smarys.org
+o5000021825452|St. John AME Zion church|39.4825|-74.8336|methodist|6892 Sewell Ave|Hamilton Twp|NJ|08342|(609) 533-0392
+o50721226991317|Pinelands UMC Youth Group|39.6101|-74.6248|methodist|5213 Pleasant Mills Rd|Hammonton|NJ|08037|(609) 804-1844|http://pinelandsumc.org
+o51174378501762|Macedonia Baptist Church|39.5251|-74.6566|baptist|Pittsburgh Ave &|Egg Harbor City|NJ|08215|(609) 965-4211
+o52210045697646|Shore Vineyard Church|39.9500|-74.2007|nondenom|1 S Main St|Toms River|NJ|08757|(732) 244-3888|http://www.shorevineyard.com
+o52242854622574|Milmay Christian Church|39.4506|-74.8665||1022 Tuckahoe Rd|Milmay|NJ|08340|(856) 507-9756|http://www.milmaychristianchurch.org/
+o52495757528103|Heavensway Baptist Church|39.3890|-74.6180|baptist|5082 Tremont Ave|Egg Harbor Twp|NJ|08234|(609) 653-9464|http://www.churchangel.com/church/Heavensway-Baptist-Church-166218.htm
+o53031085494722|Church of God of Prophecy|39.3833|-74.5496|pentecostal|113 Fabian Ave|Northfield|NJ|08225|(609) 272-2333|http://COGOP.org/
+o53862917260504|Calvary Chapel of Marlton|39.8902|-74.9184|nondenom|55 E Main St|Marlton|NJ|08053|(856) 983-1662|http://www.ccmarlton.org/
+o54185710051301|Restoration Christian Fellowship Church|39.7202|-74.9578|pentecostal|403 Andrews Rd|Sicklerville|NJ|08081|(856) 629-1764|http://www.rcfchurch.org/
+o54319310731698|Great Bay Gospel Fellowship|39.5755|-74.3675||820 Radio Rd|Little Egg Harbor Twp|NJ|08087|(609) 626-0080|http://www.greatbaygospel.com/
+o54468274518796|Sojourn Community Church|39.5244|-74.5305|nondenom|247 N Genoa Ave|Egg Harbor City|NJ|08215|(609) 357-9460|https://www.sojourncc.com/equip
+o55032570904533|Korean United Methodist Church of South Jersey|39.5525|-74.6812|methodist|5340 White Horse Pike|Egg Harbor City|NJ|08215|(609) 965-1222|http://www.umc.org|||ko
+o55178606828647|Cinnaminson Baptist Church|39.9923|-74.9692|baptist|2801 New Albany Rd|Cinnaminson Twp|NJ|08077|(856) 829-3434|http://cinnaminsonbc.org/
+o5620868368291|الكنيسة العربية شيرى هيل Arabic Community Church Cherry Hill|39.9174|-74.9752|nondenom|1920 Old Cuthbert Rd|Cherry Hill|NJ|08034|(760) 877-2046|http://www.cherryhillarabiccommunity.com/
+o56271046630157|St Anthony's Church|39.7701|-74.8943||318 Carl Hasselhan Dr|Atco|NJ|08004|(856) 767-7535
+o56278995288579|New Beginnings Church|39.9047|-74.2097||1 New Beginnings Wy|Bayville|NJ|08721|(732) 451-0777|https://newbeginningsnj.org/bayville/
+o57111980663559|Wilms Robert Rev|39.9534|-74.5356||20 Maricopa Trl|Browns Mills|NJ|08015|(609) 893-3416
+o57672836760582|New Life Church of Toms River|39.9590|-74.1999||700 Main St|Toms River|NJ|08753|(732) 349-0745|https://www.nlctr.com/
+o57744800788233|Fresh Start Church|39.4038|-74.6624||1049 Ocean Heights Ave|Egg Harbor Twp|NJ|08234|(609) 646-4693|http://shorefellowship.net
+o58177581326453|St. Peter's United Methodist Church|39.2823|-74.5784|methodist|501 E 8th St|Ocean City|NJ|08226|(609) 399-2988|https://stpoc.org
+o58204863568049|St. James Roman Catholic Church|39.3367|-74.4821|catholic|6415 Atlantic Ave|Ventnor City|NJ|08406|(609) 822-7105|https://www.holytrinitydownbeach.org
+o59054728488834|Faith in Christ Mission|39.6951|-74.9875||8 Gilbert Ct|Williamstown|NJ|08094|(856) 520-2708
+o59225716623518|Abundant Life Church|39.2144|-74.7085||44 Rt. 50|Seaville|NJ|08230|(609) 624-3377|http://alcseaville.com
+o59849843007960|Abundant Living Church|39.5680|-74.8800||849 NJ-54|Williamstown|NJ|08094|(609) 561-6019|https://abundantliving.churchcenter.com/home
+o60013407596285|Macedonia United Methodist Church|39.2796|-74.5796|methodist|941 Simpson Ave|Ocean City|NJ|08226|(609) 399-9317|http://www.umc.org/
+o60035477462012|Cumberland United Methodist|39.3707|-74.9420|methodist|5218 NJ-49|Millville|NJ|08332|(856) 825-6647|https://www.gnjumc.org/locations/cumberland-umc-in-millville
+o60072016179201|Winslow United Methodist Church|39.6570|-74.8660|methodist|27 Hall St|Winslow Twp|NJ|08037|(609) 567-8466|https://www.umc.org/find-a-church/church/13978
+o60096180629134|Mount Zion Baptist Church|39.3903|-74.5320|baptist|353 S New Rd|Pleasantville|NJ|08232|(609) 641-4337|https://www.tiktok.com/@mzbc81
+o6056595601039|Faith Chapel AME Zion Church|39.9958|-74.7930|methodist|156 King St|Mt Holly|NJ|08060|(609) 267-8762|http://www.churchangel.com/church/Faith-Chapel-Ame-Zion-Church-166853.htm
+o61054585780769|St. John Lutheran Church|39.2769|-74.5772|lutheran|1001 Central Ave|Ocean City|NJ|08226|(609) 399-0798|http://www.stjohnlutheranoc.org/
+o61549900392904|True Vine Ministries|39.9190|-74.1597||340 Route 9|Bayville|NJ|08721|(201) 250-2932
+o61733475400878|Kingdom Life Fellowship|39.7996|-74.9395||Lucien's Plaza|Berlin|NJ|08009|(856) 336-5453|http://www.klfnj.com/
+o62294768354539|New Beginnings Christian Church South|39.9189|-74.1974||Toms River Intermediate South|Beachwood|NJ|08722
+o63667620766346|Oceanville United Methodist Church|39.4701|-74.4611|methodist|190 S New York Rd|Galloway Twp|NJ|08231|(609) 404-7757
+o64030950007103|Church of Revelations|39.9441|-74.2037||200 Dover Rd|South Toms River|NJ|08757|(732) 674-4944
+o65506410272867|Emmanuel Community Church|39.9006|-74.1722|nondenom|331 Wheaton Ave|Bayville|NJ|08721|(732) 269-5690|http://www.eccbayville.org/
+o65782391853537|Dunamis Ministries Inc|39.3977|-74.5182||7 W Merion Ave|Pleasantville|NJ|08232|(609) 641-7472|https://dunamisministries96.wordpress.com
+o66237563802845|Living Water Christian Center|39.5581|-74.3709||1103 Radio Rd|Little Egg Harbor Twp|NJ|08087|(609) 294-1453|https://linktr.ee/livingwaterchristiancenter
+o66479336584967|Open Bible Baptist Church|39.3856|-74.9871|baptist|2625 E Main St|Millville|NJ|08332|(856) 825-7261|http://openbiblemillville.org/
+o66700490672225|Ocean Heights Presbyterian Church|39.3767|-74.6279|presbyterian|2116 Ocean Heights Ave|Egg Harbor Twp|NJ|08234|(609) 788-0271|http://www.ohchurch.org/
+o66853458583132|Holy Eucharist Church Tabernacle|39.8846|-74.6750|||Southampton Twp|NJ
+o66866187072138|Buddtown United Methodist Church|39.9382|-74.7032|methodist|520 Ridge Rd|Southampton Twp|NJ|08088|(609) 859-1645|http://umc.org
+o6913556866585|Converge Church|39.9654|-74.9859||802 N Lenola Rd|Moorestown|NJ|08057|(856) 234-3791|https://myconvergechurch.com/
+o69441865290198|Living Water-agua Viva Wesleyan Church|39.4029|-74.5146|methodist|810 Linden Ave|Pleasantville|NJ|08232|(609) 641-2392|http://lwwchurch.org
+o69540671447210|Fellowship Bible Baptist Church|39.8015|-74.9347|baptist|22 Zulker Ave|West Berlin|NJ|08091|(856) 767-4474|http://www.fellowshipbbc.com/
+o69687090401350|Faith Community Church|39.9082|-74.1552|nondenom|526 Route 9|Bayville|NJ|08721|(732) 269-9850|http://www.faithcommunitybayville.org/
+o70345455690539|Ambassadors Christian Church|39.9150|-74.9597||5 Carnegie Plaza|Cherry Hill|NJ|08003|(856) 222-0038|http://www.ambassadorschurch.com/
+o70521725449225|Christ Care Unit Missionary Baptist Church|39.7127|-74.9614|baptist|242 Sicklerville Rd|Sicklerville|NJ|08081|(856) 875-1633|http://www.christcareunitmbc.org
+o71401936840498|Garden Of Prayer Church - New Jersey|39.9731|-74.6822||64 Hanover St|Pemberton|NJ|08068|(609) 836-1148|https://www.facebook.com/profile.php
+o72477545739471|Iglesia apostoles y profetas atlantic city|39.3671|-74.4244||936 Baltic Ave|Atlantic City|NJ|08401|(609) 381-6838||||es
+o72551395868199|Calvary Bible Fellowship Church|39.3133|-74.9807|nondenom|41 Broadway|Maurice River Twp|NJ|08332|(856) 327-0202
+o72736443790463|Our Saviour Lutheran Church|39.0568|-74.7585|lutheran|9212 3rd Ave|Stone Harbor|NJ|08247|(609) 368-3031|http://oursaviourstoneharbor.org/
+o73106260512514|Sacred Heart Roman Catholic Church|39.9993|-74.7913|catholic|260 High St|Mt Holly|NJ|08060|(609) 267-0209|http://trentonsacredheart.org/
+o73209818770017|Bayshore Fellowship an FCM Church|39.8670|-74.1691||827 US-9|Lacey Twp|NJ|08734|(609) 891-5183|http://www.bayshorefellowship.com/
+o73355182397099|Cultivate Church|39.8640|-74.9607|nondenom|2303 E Evesham Rd|Voorhees|NJ|08043|(856) 429-6633|http://www.cultivatenj.com
+o73499037287719|Selah Ministries|39.5223|-74.9394||321 W Flower St|Landisville|NJ|08326|(856) 305-2400
+o73760175305294|Presbyterian Reformed Church of Corbin City|39.2808|-74.7499|presbyterian|1870 NJ-50|Woodbine|NJ|08270|(609) 827-4939|https://presbyterianreformed.org/
+o7448031962208|Casa de Salvación Ministries Inc|39.5439|-74.6665||416 Darmstadt Ave|Egg Harbor City|NJ|08215
+o75548111793720|Family USA|39.9781|-74.7984||716 Main St|Lumberton|NJ|08048|(609) 267-2657|http://lhtchurch.tv/
+o75552762443364|Harvest Tabernacle|39.3658|-74.4289||203 N South Carolina Ave|Atlantic City|NJ|08401|(302) 607-1193
+o765266473750|Faith Fellowship Community Church|39.7208|-74.9013|nondenom|767 Jackson Rd|Newtonville|NJ|08346|(609) 481-2398
+o76806877208846|Northfield Baptist Church|39.3693|-74.5626|baptist|1964 Zion Rd|Northfield|NJ|08225|(609) 646-3020|http://www.northfieldbaptist.com
+o76931619554956|Trinity Episcopal Church|39.9372|-74.7525|episcopal|18 Mill St|Southampton Twp|NJ|08088|(609) 859-2299|http://www.trinityvincentown.org/
+o77208622600368|Feathered Prayer Game Farm|39.9472|-74.6584||323 Magnolia Rd|Pemberton|NJ|08068|(609) 894-2855
+o77414801981113|One Hope In Christ Christian Fellowship|39.4322|-74.5086||560 New Jersey Ave|Absecon|NJ|08201
+o77862167361753|Grace Calvary Church|39.6429|-74.1806||1902 Long Beach Blvd|Ship Bottom|NJ|08008|(609) 494-7777|http://www.gracecalvary.org/
+o78222572015850|Linwood Community Church|39.3359|-74.5776|nondenom|1838 Shore Rd|Linwood|NJ|08221|(609) 927-2950|http://www.linwoodcommunity.church/
+o78387543504871|Apostles' Doctrine Church|39.4578|-74.7264||6108 7th St|Mays Landing|NJ|08330|(609) 226-4505
+o78560104462303|Life on the Vine Fellowship|39.4782|-74.9884||427 S Spring Rd|Vineland|NJ|08361|(856) 696-3604|http://www.lovchurch.com/
+o78835835641402|Greater Harvest Ministry|39.9963|-74.7867||35 Garden St|Mt Holly|NJ|08060|(609) 386-3607
+o78895195066182|Marlton United Methodist Church|39.8913|-74.9123|methodist|2 Marlborough Ave|Marlton|NJ|08053|(856) 983-9587|http://www.marltonumc.com/
+o80379075026383|East Berlin Community Church|39.7882|-74.9086|nondenom|115 Collings Ave|Berlin Twp|NJ|08091|(856) 767-5953|http://www.ebcchurch.org/
+o80724488336333|Joy Community Fellowship of Williamstown|39.6828|-74.9931||Meeting @ the Pfeiffer Community Center|Monroe Twp|NJ|08094||http://www.joycfwilliamstown.org/
+o81111847985716|Streams of Life Church|39.6669|-74.9704||1512 S Black Horse Pike|Williamstown|NJ|08094|(856) 649-8683|http://www.streamsoflife.com/
+o81339068836043|The Rock Church of South Jersey|39.9861|-74.8718||445 Masonville Rd|Mt Laurel|NJ|08054|(856) 291-3989|https://therocksj.org/
+o81813777194343|Iglesia Buenas Nuevas EHT|39.4292|-74.6119||3029 English Creek Ave|Egg Harbor Twp|NJ|08234|(609) 481-7872||||es
+o82841922152513|First United Methodist Church of Mount Holly|39.9949|-74.7868|methodist|25 Brainerd St|Mt Holly|NJ|08060|(609) 267-9055|https://www.mthollyfumc.com/
+o82939396841999|Metro Church in Cherry Hill|39.9156|-74.9610||5 Carnegie Plaza|Cherry Hill|NJ|08003|(215) 220-6255|http://metrophilly.org/cherry-hill
+o8343447546749|Wellspring Church|39.9538|-74.1971||36 Washington St|Toms River|NJ|08753|(732) 757-5058|https://www.wellspring.one/
+o83945390720926|Emmanuel Healing Deliverance Cathedral|39.8805|-74.1652|pentecostal|91 Atlantic City Blvd|Bayville|NJ|08721|(732) 608-0171|https://ehdm.org
+o84037962782169|Living Hope Christian Church|39.9782|-74.9494||Bridgeboro Road|Moorestown Township|NJ|08057
+o84089534512261|Bayside Chapel|39.7599|-74.2563||965 W Bay Ave|Barnegat|NJ|08005|(609) 607-8323
+o84274315032262|Mt. Moriah AME Church|39.9908|-74.7974|methodist|212 Washington St|Mt Holly|NJ|08060|(609) 267-8088
+o85196500719236|Grace Community Church|39.7211|-74.8798|nondenom|155 Pump Branch Rd|Winslow Twp|NJ|08089|(856) 767-1141|http://www.place4grace.org/
+o85899688462371|First Baptist Church of Vincentown|39.9378|-74.7509|baptist|39 Main St|Southampton Twp|NJ|08088|(609) 859-8967|http://www.fbcvnj.org/
+o86158334777613|Spray Beach Chapel|39.5782|-74.2284||23 24th St|Beach Haven|NJ|08008|(732) 552-9941|http://www.spraybeachinn.com/lbi-photo-gallery.cfm
+o86474034208644|Faith United Christian Church|39.7950|-74.9243||119 Washington Ave|Berlin|NJ|08009|(856) 767-5000
+o86758257019764|St. Mary's Church Barnegat|39.7443|-74.2411|||Barnegat|NJ
+o87385932668971|Church of Faith and Deliverance - Cofad|39.3677|-74.4208|pentecostal|116 N New Jersey Ave|Atlantic City|NJ|08401
+o87686245783041|First Baptist Church|39.5323|-74.6471|baptist|236 London Ave|Egg Harbor City|NJ|08215|(609) 965-2177|http://www.firstbaptistchurchehc.com/
+o88120724313611|Eldora United Methodist Church|39.2150|-74.9061|methodist|127 Paper Mill Rd|Dennis Twp|NJ|08270|(609) 703-8567|https://www.gnjumc.org/locations/eldora-umc-in-woodbine
+o89852665129333|Epiphany Lutheran Church|39.3871|-74.5214|lutheran|306 S Franklin Blvd|Pleasantville|NJ|08232|(609) 641-3656
+o9087035982527|Community Harvesters Church|39.3647|-74.4315||204 N New York Ave|Atlantic City|NJ|08401|(609) 705-0647
+o94864379962075|Disciples for Christ Church Of God|39.7574|-74.9158|pentecostal|377 Tannsboro Rd.|Winslow Township|NJ|08009|(856) 318-6040|http://www.dfccog.org
+o96760076643034|Atco Assembly of God|39.7754|-74.8614|pentecostal|615 Jackson Rd|Atco|NJ|08004|(856) 768-0022|http://www.atcoag.com/
+o97822971924019|Grace Cathedral Baptist Church|39.3607|-74.4251|baptist|1207 Pacific Ave|Atlantic City|NJ|08401|(609) 344-7223
+o97955741596178|St. Damien Parish Center|39.2739|-74.5828|catholic|1337 Asbury Ave|Ocean City|NJ|08226|(609) 399-0648|https://stdamienparish.com/
+o98072196000602|Strathmere United Methodist Church|39.2003|-74.6537|methodist|109 Commonwealth Ave|Upper Twp|NJ|08248|(609) 408-5630
+o98819895018438|New Growth Church|39.1830|-74.7274||2609 Shore Rd|Ocean View|NJ|08230|(609) 780-1299
+o99401906181546|The Church Of Your Destiny|39.6634|-74.9655||4 Concord Dr|Williamstown|NJ|08094|(856) 768-7770|http://www.thechurchofyourdestiny.org/
+o9953616046329|Divine Destiny Worship Center|39.7996|-74.9397||37 Clementon Rd Ste C|Berlin|NJ|08009|(609) 833-9440|http://divinedestinyworship.com/
+r18498091|St. Pauls Lutheran Church|39.9866|-74.8138|lutheran|910 Marne Hwy|Hainesport|NJ|08036|(609) 267-0740|http://www.stpaulsh.org/
+r18730044|Presbyterian Church of Toms River|39.9713|-74.1851|presbyterian|1070 Hooper Ave|Toms River|NJ|08753|(732) 349-1331|http://www.pctr.org/
+r20372235|Zion Lutheran Church|39.5316|-74.6439|lutheran|312 Philadelphia Ave|Egg Harbor City|NJ|08215|(609) 965-1813|http://zionlutheranchurch.us/
+w1017249236|St Mary of the Pines Catholic Church|39.6985|-74.2772|catholic|100 Bishop Ln|Stafford Township|NJ|08050|(609) 698-5531|http://www.stmaryscarnival.com
+w1028810512|Medford United Methodist Church|39.8860|-74.8325|methodist|2 Hartford Road|Medford|NJ|08055|(609) 654-8111|https://medfordumc.org/
+w1031881315|Church of St. Issac Jogues|39.9000|-74.8873|catholic|349 Evesboro Medford Road|Marlton|NJ|08053|(856) 797-0999|http://www.stisaacjogues.org
 w1032366171|Ventnor Community Church|39.3428|-74.4722|nondenom||Ventnor City|NJ
 w1049137429|Spanish SDA Church|39.3847|-74.5077|adventist||Pleasantville|NJ
 w1049172009|First Church of Christ, Scientist|39.3559|-74.4631|other|3901 Filbert Avenue|Atlantic City|NJ|08401
-w1050664922|Leeds Point Community Church|39.4922|-74.4380|nondenom||Smithville|NJ
-w1055243196|Absecon United Methodist Church|39.4269|-74.4999|methodist||Absecon|NJ
-w1060096224|Parish of Saint Vincent de Paul Church|39.4490|-74.6809|catholic|5021 Harding Highway|Mays Landing|NJ|||https://vincentdepaul.org/
-w1065331856|St. Augustine's Episcopal Church|39.3622|-74.4334|episcopal||Atlantic City|NJ
+w1050664922|Leeds Point Community Church|39.4922|-74.4380|nondenom|850 E Moss Mill Rd|Smithville|NJ|08205|(609) 404-9700
+w1055243196|Absecon United Methodist Church|39.4269|-74.4999|methodist|100 Pitney Rd|Absecon|NJ|08201|(609) 641-1265|http://abseconumc.com/
+w1060096224|Parish of Saint Vincent de Paul Church|39.4490|-74.6809|catholic|5021 Harding Highway|Mays Landing|NJ|08330|(609) 625-2124|https://vincentdepaul.org/
+w1065331856|St. Augustine's Episcopal Church|39.3622|-74.4334|episcopal|1709 Arctic Ave|Atlantic City|NJ|08401|(609) 345-0718
 w1081992588|Ocean Gate Church|39.9275|-74.1384|||Ocean Gate|NJ
-w1082409870|The Lutheran Church of the Holy Spirit|39.7034|-74.2543|lutheran||Stafford Township|NJ
-w1106772990|Jacobs Chapel|39.9296|-74.8851|||Mount Laurel|NJ
-w1136576619|Our Lady of Peace Parish|39.6796|-74.9876|catholic||Williamstown|NJ
-w1175393595|Corbin City Baptist Church|39.3018|-74.7546|baptist||Corbin City|NJ
-w1181193539|Lifepoint Church|39.4661|-74.4557|||Smithville|NJ
+w1082409870|The Lutheran Church of the Holy Spirit|39.7034|-74.2543|lutheran|333 N Main St|Stafford Township|NJ|08050|(609) 597-2696|http://www.lchsnj.org/
+w1106772990|Jacobs Chapel|39.9296|-74.8851|methodist|318 Elbo Ln|Mount Laurel|NJ|08054|(856) 235-7900|http://www.jacobschapelame.org/
+w1136576619|Our Lady of Peace Parish|39.6796|-74.9876|catholic|32 Carroll Ave|Williamstown|NJ|08094|(856) 629-6142|https://www.olopp.org/
+w1175393595|Corbin City Baptist Church|39.3018|-74.7546|baptist|212 Main St|Corbin City|NJ|08270|(609) 204-8087|http://www.corbincitybaptistchurch.org/
+w1181193539|Lifepoint Church|39.4661|-74.4557||733 Lily Lake Rd|Smithville|NJ|08205|(609) 645-1317|https://www.facebook.com/EspanoldeLifePoint/
 w1186874602|Calvary Chapel of Hammonton|39.6207|-74.7809|other|660 South Egg Harbor Road|Hammonton|NJ|08037|(609) 704-8778|https://cchammonton.org/
-w1186921842|Orthodox Church of the Mother of God|39.4546|-74.7306|orthodox|115 Hudson Street|Mays Landing|NJ|08330||https://churchmotherofgod.org/|Su 10:00
-w1187882883|Christ Community Church|39.8222|-74.9896|nondenom||Lindenwold|NJ
+w1186921842|Orthodox Church of the Mother of God|39.4546|-74.7306|orthodox|115 Hudson Street|Mays Landing|NJ|08330|(609) 645-2999|https://churchmotherofgod.org/|Su 10:00
+w1187882883|Christ Community Church|39.8222|-74.9896|nondenom|325 E Linden Ave|Lindenwold|NJ|08021|(856) 346-2220|http://ccclindenwold.org/
 w1211754009|Saint Johns Church|39.9540|-74.3764||95 Lacey Road|Whiting|NJ|08759
 w1255815413|Emmaus Church of Smithville|39.4936|-74.4564|methodist||Smithville|NJ
-w1266554294|Browns Mills Seventh-Day Adventist Church|39.9558|-74.5560|adventist|527 Lakehurst Road|Browns Mills|NJ|08015
-w1272038996|Cornerstone Baptist Church|39.9722|-74.5833|baptist|45 Trenton Road|Browns Mills|NJ|08015
-w1272038997|First Pentecostal Apostolic Mission|39.9727|-74.5836|pentecostal|47 Trenton Road|Browns Mills|NJ|08015
-w1272613943|Browns Mills United Methodist Church|39.9730|-74.5843|methodist|2 Pemberton – Browns Mills Road|Browns Mills|NJ|08015
+w1266554294|Browns Mills Seventh-Day Adventist Church|39.9558|-74.5560|adventist|527 Lakehurst Road|Browns Mills|NJ|08015|(609) 893-2720|http://adventist.org/
+w1272038996|Cornerstone Baptist Church|39.9722|-74.5833|baptist|45 Trenton Road|Browns Mills|NJ|08015|(609) 893-3714|http://cornerstonebaptistnj.com/
+w1272038997|First Pentecostal Apostolic Mission|39.9727|-74.5836|pentecostal|47 Trenton Road|Browns Mills|NJ|08015|(609) 997-9127|http://fpamission.org/
+w1272613943|Browns Mills United Methodist Church|39.9730|-74.5843|methodist|2 Pemberton – Browns Mills Road|Browns Mills|NJ|08015|(609) 893-8347
 w1311650176|Milmay Bible Church|39.4381|-74.8584|nondenom||Richland|NJ
 w1312949617|Elwood Gaskill United Methodist Church|39.5779|-74.7153|methodist|422 Elwood Road|Egg Harbor City|NJ
-w1317397413|Bajo Su Gloria Casa De Dios|39.3673|-74.4374||1717 Reverend J. J. Walters Avenue|Atlantic City|NJ|08401|(609) 464-9750||||es
+w1317397413|Bajo Su Gloria Casa De Dios|39.3673|-74.4374||1717 Reverend J. J. Walters Avenue|Atlantic City|NJ|08401|(609) 464-9750|https://bio.site/iglesiabajosugloria|||es
 w1318226303|Master Our Savior Church|39.8309|-74.9793||77 Hilliards Road|Gibbsboro|NJ|08026|(856) 344-5446
-w1324354051|Magnolia Road Methodist Church|39.9507|-74.6610|methodist|229 Magnolia Road|Pemberton|NJ|08068
-w1339893786|Saint James Church|39.6073|-74.8467|||Folsom|NJ
-w1341664641|Estell Manor Community Church|39.3764|-74.8274|nondenom||Weymouth Township|NJ
-w1347831126|Grace Gospel Church|39.9423|-74.2232|||South Toms River|NJ
-w1347846230|Pine Beach Chapel|39.9368|-74.1686|||Pine Beach|NJ
-w1347903281|Cedar Run Assembly of God Church|39.6823|-74.2696|pentecostal||Stafford Township|NJ
-w1347903283|West Creek United Methodist Church|39.6341|-74.3098|methodist||Eagleswood|NJ
-w1347952904|Holy Spirit Episcopal Church|39.6038|-74.3357|episcopal||Tuckerton|NJ
-w1347955607|First Presbyterian Church|39.6037|-74.3369|presbyterian||Tuckerton|NJ
+w1324354051|Magnolia Road Methodist Church|39.9507|-74.6610|methodist|229 Magnolia Road|Pemberton|NJ|08068|(609) 894-0770
+w1339893786|Saint James Church|39.6073|-74.8467|lutheran|1341 Mays Landing Rd|Folsom|NJ|08037|(609) 561-4488|http://www.stjamesfolsom.org/
+w1341664641|Estell Manor Community Church|39.3764|-74.8274|nondenom|146 Cumberland Ave|Weymouth Township|NJ|08319|(609) 476-3023|http://emcommunitychurch.org/
+w1347831126|Grace Gospel Church|39.9423|-74.2232||137 Attison Ave|South Toms River|NJ|08757|(732) 349-3883|https://www.gracegospelchurchnj.org/
+w1347846230|Pine Beach Chapel|39.9368|-74.1686||401 Hillside Ave|Pine Beach|NJ|08741|(732) 341-2066|http://www.pinebeachchapel.org/
+w1347903281|Cedar Run Assembly of God Church|39.6823|-74.2696|pentecostal|562 S Main St|Stafford Township|NJ|08092|(609) 597-3225|http://www.cedarrunchurch.org/
+w1347903283|West Creek United Methodist Church|39.6341|-74.3098|methodist|189 Church St|Eagleswood|NJ|08092|(609) 296-0770|https://gnjumc.org/
+w1347952904|Holy Spirit Episcopal Church|39.6038|-74.3357|episcopal|220 E Main St|Tuckerton|NJ|08087|(609) 296-9618|http://holyspirittuckerton.org/
+w1347955607|First Presbyterian Church|39.6037|-74.3369|presbyterian|210 E Main St|Tuckerton|NJ|08087|(609) 296-8894|http://www.FPCTuckerton.org/
 w1348023958|St. Theresa Roman|39.5877|-74.3568|catholic||Tuckerton|NJ
-w1348033584|Saint Pauls Methodist Church|39.5915|-74.4555|methodist||Bass River Township|NJ
+w1348033584|Saint Pauls Methodist Church|39.5915|-74.4555|methodist|5630 US-9|Bass River Township|NJ|08224|(609) 296-9134|http://www.umc.org
 w1348063090|Mount Zion Church|39.5394|-74.8385|||Hammonton|NJ
 w1348066438|Bethel Holy Temple Church|39.5525|-74.8500|||Hammonton|NJ
 w1348071789|Friendship Church|39.5347|-74.9218|||Buena|NJ
-w1348573450|St. Pio of Pietrelcina|39.9702|-74.0695|||Lavallette|NJ
-w1348776541|Union Church of Seaside Park|39.9201|-74.0784|||Seaside Park|NJ
-w1365801085|Holy Trinity Greek Orthodox Church|39.3818|-74.6074|orthodox|7004 Ridge Avenue|Egg Harbor Township|NJ||(609) 653-8092|https://www.holytrinityeggharbor.com/
-w1369655738|Greater Holy Trinity Baptist|39.3671|-74.4376|baptist|601 North Indiana Avenue|Atlantic City|NJ|08401
+w1348573450|St. Pio of Pietrelcina|39.9702|-74.0695|catholic|103 Washington Ave|Lavallette|NJ|08735|(732) 793-7291|http://www.stpioparish.com/
+w1348776541|Union Church of Seaside Park|39.9201|-74.0784||47 4th Ave|Seaside Park|NJ|08752|(732) 793-0978|http://www.theunionchurch.net/
+w1365801085|Holy Trinity Greek Orthodox Church|39.3818|-74.6074|orthodox|7004 Ridge Avenue|Egg Harbor Township|NJ|08234|(609) 653-8092|https://www.holytrinityeggharbor.com/
+w1369655738|Greater Holy Trinity Baptist|39.3671|-74.4376|baptist|601 North Indiana Avenue|Atlantic City|NJ|08401|(609) 783-8900|http://Trinitychurchac.com/
 w1382275718|Main Street Friends Meeting House|39.8975|-74.8222|quaker||Medford|NJ
-w1382372726|Protestant Community Church of Medford Lakes|39.8623|-74.8056|nondenom||Medford|NJ
-w1424828911|Nueva Jerusalen Ciudad de Luz Church|39.3620|-74.4339||1713 Arctic Avenue|Atlantic City|NJ|08401
+w1382372726|Protestant Community Church of Medford Lakes|39.8623|-74.8056|nondenom|100 Stokes Rd|Medford|NJ|08055|(609) 654-4220|http://protestantcommunitychurch.org
+w1424828911|Nueva Jerusalen Ciudad de Luz Church|39.3620|-74.4339||1713 Arctic Avenue|Atlantic City|NJ|08401|(609) 674-6446
 w1432017846|Saint Elizabeth Ann Seton Church|39.9373|-74.3488|catholic|30 Schoolhouse Road|Whiting|NJ|08769|(732) 350-5001|https://seaswhiting.org/|Mo-Fr 08:00,12:00; Sa[1] 08:00; Su 08:00,10:00,12:00
-w1434339911|Saint Marys Church|39.4714|-74.9220|||Vineland|NJ
-w1434436318|Weymouth United Methodist Church|39.5125|-74.7803|methodist|6971 Deep Run Road|Mays Landing|NJ|08330
+w1434339911|Saint Marys Church|39.4714|-74.9220||736 Union Rd|Vineland|NJ|08360|(856) 691-9721|http://stmarysschool.org
+w1434436318|Weymouth United Methodist Church|39.5125|-74.7803|methodist|6971 Deep Run Road|Mays Landing|NJ|08330|(609) 425-7368|https://www.gnjumc.org/locations/weymouth-umc-in-mays-landing
 w1449959158|Orthodox Church of the Holy Cross|39.9110|-74.8237|orthodox|11 Wilkins Station Road|Medford|NJ|08055|(609) 654-4865|https://holycrossmedford.org/|Su 10:00
-w1454953181|Mt. Zion Baptist Church|39.7432|-74.2346|baptist||Barnegat Township|NJ
+w1454953181|Mt. Zion Baptist Church|39.7432|-74.2346|baptist||Barnegat Township|NJ||(609) 698-2537|http://www.anchorbaptistchurchnj.com/contact.html
 w1458200611|Calvary Baptist Church|39.1704|-74.7403|baptist||Upper Township|NJ
-w1468129232|New Hope Fellowship|39.9778|-74.3661||661 Manchester Boulevard|Whiting|NJ|08759
-w1469350208|Smithville United Methodist Church|39.9799|-74.7500|methodist|719 Smithville Road|Eastampton|NJ|08060
-w1469965194|Friend's Meeting|39.9954|-74.7876|quaker|81 High Street|Mt Holly|NJ|08060|||Su 10:00-11:00
+w1468129232|New Hope Fellowship|39.9778|-74.3661||661 Manchester Boulevard|Whiting|NJ|08759|(732) 350-5330|http://www.newhopetoday.church/
+w1469350208|Smithville United Methodist Church|39.9799|-74.7500|methodist|719 Smithville Road|Eastampton|NJ|08060|(609) 261-1626|http://umc.org
+w1469965194|Friend's Meeting|39.9954|-74.7876|quaker|81 High Street|Mt Holly|NJ|08060|(609) 261-7575|http://www.mthollyquakers.org|Su 10:00-11:00
 w1486171651|Southside Baptist Church|39.9675|-74.7821|baptist|673 Eayrestown Road|Lumberton|NJ|08048|(609) 267-2988|https://ssbcnjonline.org/
-w1486731277|Wesley Church|39.2517|-74.7295|||Upper Township|NJ
-w1489418328|Saint Pauls United Methodist Church|39.5199|-74.4924|methodist||Port Republic|NJ
-w1489443128|St. Anthony of Padua Church|39.6609|-74.7810|||Hammonton|NJ
+w1486731277|Wesley Church|39.2517|-74.7295|methodist|400 Dennisville-Petersburg Rd|Upper Township|NJ|08270|(609) 628-2224|http://www.umc.org
+w1489418328|Saint Pauls United Methodist Church|39.5199|-74.4924|methodist|118 Main St|Port Republic|NJ|08241|(609) 652-6946|http://www.portrepublicmethodistchurch.com
+w1489443128|St. Anthony of Padua Church|39.6609|-74.7810|catholic|285 Trenton Rd|Hammonton|NJ|08037|(609) 561-3313|http://www.parishesonline.com
 w1490037267|Holy Virgin Protection Orthodox Church|39.5397|-74.8982|orthodox||Buena|NJ
-w1490055974|St. Mary's Episcopal Church|39.0555|-74.7602|episcopal||Stone Harbor|NJ
-w1491744383|Absecon Presbyterian Church|39.4270|-74.5025|presbyterian||Absecon|NJ
-w1492256009|Christ Episcopal Church|39.3251|-74.5875|episcopal||Somers Point|NJ
-w1492257173|Emmanuel Church|39.5298|-74.6487|||Egg Harbor City|NJ
+w1490055974|St. Mary's Episcopal Church|39.0555|-74.7602|episcopal|9425 3rd Ave|Stone Harbor|NJ|08247|(609) 368-5922|http://www.stmarysstoneharbor.org
+w1491744383|Absecon Presbyterian Church|39.4270|-74.5025|presbyterian|208 New Jersey Ave|Absecon|NJ|08201|(609) 641-3759|http://abseconpresby.org/
+w1492256009|Christ Episcopal Church|39.3251|-74.5875|episcopal|157 Shore Rd|Somers Point|NJ|08244|(609) 927-6262|http://christchurchspnj.org/
+w1492257173|Emmanuel Church|39.5298|-74.6487||101 Liverpool Ave|Egg Harbor City|NJ|08215|(609) 965-1678|http://www.emmanuel-nj.org
 w1492263131|Jacobus Evangelical Lutheran Church|39.6069|-74.8465|lutheran||Folsom|NJ
 w1492495887|Intercersores de Cristo A/D Church|39.5984|-74.8634|||Folsom|NJ||||||es
-w1492498389|Seaview Baptist Church|39.3336|-74.5807|baptist||Linwood|NJ
-w1493334087|Indian Mills United Methodist Church|39.7941|-74.7446|methodist||Tabernacle Township|NJ
-w1557428105|Ocean Community Church|39.7300|-74.2934|nondenom|1492 NJ 72|Manahawkin|NJ|08050||https://oceanchurch.squarespace.com/
-w1578019615|Wells Chapel African Methodist Episcopal Church|39.9455|-74.2011|methodist||Toms River|NJ
-w1589922866|Grant A.M.E. Church|39.7353|-74.8797|methodist||Chesilhurst|NJ
-w199424056|Beacon Evangelical Church|39.4639|-74.5016|||Galloway Township|NJ
-w238143757|Maris Stella Church|39.0838|-74.7345|catholic||Avalon|NJ
-w261442498|Sicklerville Church|39.7219|-74.9658|methodist|406 Church Road|Sicklerville|NJ|08081|||Su 09:30
-w266863882|Saint Catharine's Church|39.9271|-74.0772|catholic||Seaside Park|NJ
-w358369599|Our Lady of Perpetual Help Church|39.9431|-74.0740|catholic||Seaside Heights|NJ
-w362631435|Cape Community Church|39.0560|-74.8409|nondenom||Cape May Court House|NJ
-w362647380|Lighthouse Church|39.0469|-74.8479|||Cape May Court House|NJ
-w37804579|Our Lady of the Lakes|39.5930|-74.8844|catholic||Hammonton|NJ
-w382685365|Trinity Presbyterian Church;Trinity Church|39.9112|-74.9991|presbyterian|499 State Route 70|Cherry Hill|NJ|08034
+w1492498389|Seaview Baptist Church|39.3336|-74.5807|baptist|2025 Shore Rd|Linwood|NJ|08221|(609) 927-5015|http://www.seaviewchurch.com/
+w1493334087|Indian Mills United Methodist Church|39.7941|-74.7446|methodist|89 Indian Mills Rd|Tabernacle Township|NJ|08088|(609) 268-5699|http://umc.org/
+w1557428105|Ocean Community Church|39.7300|-74.2934|nondenom|1492 NJ 72|Manahawkin|NJ|08050|(609) 597-5151|https://oceanchurch.squarespace.com/
+w1578019615|Wells Chapel African Methodist Episcopal Church|39.9455|-74.2011|methodist|26 Center St|Toms River|NJ|08757|(732) 349-7530|https://www.ame-church.com/
+w1589922866|Grant A.M.E. Church|39.7353|-74.8797|methodist|720 4th Ave|Chesilhurst|NJ|08089|(856) 753-1216|https://www.youtube.com/@GrantAMECChesilhurst
+w199424056|Beacon Evangelical Church|39.4639|-74.5016||420 S 6th Ave|Galloway Township|NJ|08205|(609) 748-0001|http://www.beaconefc.org/
+w238143757|Maris Stella Church|39.0838|-74.7345|catholic|5012 Dune Dr|Avalon|NJ|08202|(609) 967-3746|http://www.stbrendanavalon.org/
+w261442498|Sicklerville Church|39.7219|-74.9658|methodist|406 Church Road|Sicklerville|NJ|08081|(856) 728-1636|http://www.sicklervillechurch.com/|Su 09:30
+w266863882|Saint Catharine's Church|39.9271|-74.0772|catholic|50 E St|Seaside Park|NJ|08752|(732) 793-0041|http://www.stcatharinesiena.com
+w358369599|Our Lady of Perpetual Help Church|39.9431|-74.0740|catholic|100 Grant Ave|Seaside Heights|NJ|08751|(732) 793-6881|http://ourladyph.com/
+w362631435|Cape Community Church|39.0560|-74.8409|nondenom|1159 Rte 9 S|Cape May Court House|NJ|08210|(609) 536-4100|http://capefellowship.org
+w362647380|Lighthouse Church|39.0469|-74.8479||1248 S Route 9|Cape May Court House|NJ|08210|(609) 465-6690|http://www.tlccma.org/
+w37804579|Our Lady of the Lakes|39.5930|-74.8844|catholic|19 Malaga Rd|Hammonton|NJ|08094|(609) 561-8313|https://www.jppc.net/onlinebulletins/6045template.pdf
+w382685365|Trinity Presbyterian Church;Trinity Church|39.9112|-74.9991|presbyterian|499 State Route 70|Cherry Hill|NJ|08034|(856) 428-2050|http://www.trinpres.org/
 w382739223|Fellowship Community Church|39.9282|-74.9007|nondenom|1520 Hainesport Road|Mount Laurel|NJ|08054
 w383205596|Mount Laurel Friends Meeting|39.9351|-74.8918|quaker|436 Moorestown-Mount Laurel Road|Mount Laurel|NJ|08054
 w39759419|Our Lady of Good Council|39.2438|-74.6177|catholic||Ocean City|NJ
-w402270419|Abundant Grace Church|39.9928|-74.2070|||Toms River|NJ
-w407835763|St Stephens Episcopal Church|39.9494|-74.3930|episcopal|180 County Rd 539|Manchester Township|NJ|08759
+w402270419|Abundant Grace Church|39.9928|-74.2070||108 Indian Head Rd|Toms River|NJ|08753|(732) 914-2058|http://www.abundantgracechurch.com/
+w407835763|St Stephens Episcopal Church|39.9494|-74.3930|episcopal|180 County Rd 539|Manchester Township|NJ|08759|(732) 350-2121|https://www.ststephenswhitingnj.org/
 w421200869|Marlton Korean Assembly of God|39.8573|-74.9241|pentecostal|503 Kresson Road|Voorhees|NJ|08043|||||ko
-w421582957|Hope Church|39.8562|-74.9478|methodist|700 Cooper Road|Voorhees|NJ|08043||https://www.meethope.org/
-w422889663|Pauline B. Grant CME Church|39.9954|-74.6634||293 Fort Dix Road|Pemberton|NJ|08068|(609) 894-4728
+w421582957|Hope Church|39.8562|-74.9478|methodist|700 Cooper Road|Voorhees|NJ|08043|(856) 751-4673|https://www.meethope.org/
+w422889663|Pauline B. Grant CME Church|39.9954|-74.6634||293 Fort Dix Road|Pemberton|NJ|08068|(609) 894-4728|http://www.paulinebgrantcmenj.org
 w424833801|Grace Episcopal Church|39.9709|-74.6795|episcopal|43 Elizabeth Street|Pemberton|NJ|08068|(609) 894-8001|https://www.graceepiscopalchurchnj.org
 w425957477|Pemberton United Methodist Church|39.9741|-74.6816|methodist|45 Hanover Street|Pemberton|NJ|08068|(609) 894-8015|https://pemberton-umc.org/
 w426926782|Pemberton First Baptist Church|39.9735|-74.6831|baptist|59 Hanover Street|Pemberton|NJ|08068|(609) 894-8163|http://www.p1bc.org/
-w427126566|Calvary Baptist Church|39.9636|-74.6807|baptist|5 Scrapetown Road|Pemberton|NJ|08068|(609) 894-8260
-w429558874|Fervent Church Voorhees|39.8619|-74.9525||904 Cooper Road|Voorhees|NJ|08043
+w427126566|Calvary Baptist Church|39.9636|-74.6807|baptist|5 Scrapetown Road|Pemberton|NJ|08068|(609) 894-8260|http://www.cbcpemberton.org
+w429558874|Fervent Church Voorhees|39.8619|-74.9525||904 Cooper Road|Voorhees|NJ|08043|(856) 477-3473|http://www.ferventchurch.com/
 w440711901|The Catholic Church of Saint Mary|39.9077|-74.9648|catholic|2001 Springdale Road|Cherry Hill|NJ|08003|(856) 424-1454|http://stmarycherryhill.org/
-w455430038|Marlton Assembly of God|39.8855|-74.8849|pentecostal|625 East Main Street|Marlton|NJ|08053||https://www.marltonag.org/
-w456136409|Mount Zion Church|39.8510|-74.9229|||Voorhees Township|NJ
-w468507305|St. Joseph's Roman Catholic Church|39.3164|-74.5935|catholic|606 Shore Road|Somers Point|NJ|08244
-w468549453|Fusion Church|39.3233|-74.5999||701 New Hampshire Avenue|Somers Point|NJ|08244
-w479935927|St. Thomas Moore|39.8846|-74.9667|catholic|1439 Springdale Road|Cherry Hill|NJ|08003
-w48570909|Brigantine Community Presbyterian Church|39.4019|-74.3743|presbyterian||Brigantine|NJ
-w508522241|The Landmark Church|39.2801|-74.5756|||Ocean City|NJ
-w508522243|Tabernacle Baptist Church|39.2808|-74.5756|baptist||Ocean City|NJ
-w550941245|Shiloh Baptist Church|39.3657|-74.4201|baptist||Atlantic City|NJ
+w455430038|Marlton Assembly of God|39.8855|-74.8849|pentecostal|625 East Main Street|Marlton|NJ|08053|(856) 596-1011|https://www.marltonag.org/
+w456136409|Mount Zion Church|39.8510|-74.9229|methodist|327 Route 73|Voorhees Township|NJ|08043|(856) 751-8007
+w468507305|St. Joseph's Roman Catholic Church|39.3164|-74.5935|catholic|606 Shore Road|Somers Point|NJ|08244|(609) 927-3568|http://stjosephsomerspoint.org/
+w468549453|Fusion Church|39.3233|-74.5999||701 New Hampshire Avenue|Somers Point|NJ|08244|(609) 601-1299|https://fusionchurch.cc
+w479935927|St. Thomas Moore|39.8846|-74.9667|catholic|1439 Springdale Road|Cherry Hill|NJ|08003|(856) 424-3212|http://www.stthomasmorenj.org/
+w48570909|Brigantine Community Presbyterian Church|39.4019|-74.3743|presbyterian|1501 W Brigantine Ave|Brigantine|NJ|08203|(609) 266-7942|http://brigchurch.org/
+w508522241|The Landmark Church|39.2801|-74.5756||300 E 8th St|Ocean City|NJ|08226|(609) 399-4747|http://thelandmark.church/links
+w508522243|Tabernacle Baptist Church|39.2808|-74.5756|baptist|760 West Ave|Ocean City|NJ|08226|(609) 399-6177|http://tabernaclebaptistchurch33.placeweb.site
+w550941245|Shiloh Baptist Church|39.3657|-74.4201|baptist|701 Atlantic Ave|Atlantic City|NJ|08401|(609) 449-1100|http://www.newshiloh.com
 w550945307|Victory First Presbyterian Deliverance Church|39.3624|-74.4230|pentecostal||Atlantic City|NJ
-w550945314|St. James A.M.E. Church|39.3634|-74.4303|methodist||Atlantic City|NJ
-w550945315|Second Baptist Church|39.3638|-74.4299|baptist||Atlantic City|NJ
-w550946389|Allen A.M.E. Church|39.3656|-74.4363|methodist|1717 Bishop Richard Allen Avenue|Atlantic City|NJ|08401
+w550945314|St. James A.M.E. Church|39.3634|-74.4303|methodist|101 N New York Ave|Atlantic City|NJ|08401|(609) 345-0179|http://www.stjamesamechurchac.org/
+w550945315|Second Baptist Church|39.3638|-74.4299|baptist|110 Rev Dr Isaac S Coles Plz|Atlantic City|NJ|08401|(609) 348-3580
+w550946389|Allen A.M.E. Church|39.3656|-74.4363|methodist|1717 Bishop Richard Allen Avenue|Atlantic City|NJ|08401|(609) 348-0300
 w550946390|Mt Zion Church of God in Christ|39.3661|-74.4369|pentecostal|419 North Indiana Avenue|Atlantic City|NJ|08401
-w550946391|Jethro Memorial Presbyterian Church|39.3657|-74.4382|presbyterian|423 North Ohio Avenue|Atlantic City|NJ|08401
-w550951012|Christ Gospel Church|39.3671|-74.4392||615 North Ohio Avenue|Atlantic City|NJ|08401
-w550951016|St. Nicholas of Tolentine Church|39.3607|-74.4275||1409;1401 Pacific Avenue|Atlantic City|NJ
-w550951017|Asbury United Methodist Church|39.3616|-74.4255|methodist||Atlantic City|NJ
-w551142591|Westminister Christian Worship|39.3531|-74.4481||9 South Chelsea Avenue|Atlantic City|NJ|08401
-w551155955|Chelsea Baptist Church|39.3540|-74.4473|baptist|2908 Atlantic Avenue|Atlantic City|NJ|08401
-w551155977|Our Lady Star of the Sea Church|39.3561|-74.4443|catholic||Atlantic City|NJ
+w550946391|Jethro Memorial Presbyterian Church|39.3657|-74.4382|presbyterian|423 North Ohio Avenue|Atlantic City|NJ|08401|(609) 344-5529|https://cityseeker.com/atlantic-city/916314-jethro-memorial-presbyterian-church
+w550951012|Christ Gospel Church|39.3671|-74.4392||615 North Ohio Avenue|Atlantic City|NJ|08401|(609) 345-7020|http://www.christgospel.org
+w550951016|St. Nicholas of Tolentine Church|39.3607|-74.4275|catholic|1409;1401 Pacific Avenue|Atlantic City|NJ|08401|(609) 345-1878|http://stnicholasac.org
+w550951017|Asbury United Methodist Church|39.3616|-74.4255|methodist|1213 Pacific Ave|Atlantic City|NJ|08401|(609) 348-1941|http://asburyumcac.org/
+w551142591|Westminister Christian Worship|39.3531|-74.4481||9 South Chelsea Avenue|Atlantic City|NJ|08401|(609) 289-8260
+w551155955|Chelsea Baptist Church|39.3540|-74.4473|baptist|2908 Atlantic Avenue|Atlantic City|NJ|08401|(609) 344-1442|http://www.chelseabaptistchurch.org/
+w551155977|Our Lady Star of the Sea Church|39.3561|-74.4443|catholic|2651 Atlantic Ave|Atlantic City|NJ|08401|(609) 345-1878
 w558065250|St. Francis of Assisi Church|39.6287|-74.1924|catholic|4700 Long Beach Boulevard|Brant Beach|NJ|08008|(609) 494-8813|https://www.stfrancisparishlbi.org
-w559496782|Union Baptist Temple|39.3689|-74.4273|baptist||Atlantic City|NJ
-w559496788|Iglesia Pentecostal Camino Al Cielo|39.3669|-74.4268|pentecostal||Atlantic City|NJ||||||es
-w559496789|St. Andrew By the Sea Lutheran Church|39.3670|-74.4242|lutheran||Atlantic City|NJ
-w587063302|Church of the Redeemer|39.3096|-74.5302|episcopal|108 South 20th Avenue|Longport|NJ|08403
-w590710466|Cedar Grove Methodist Church|39.9733|-74.1687|methodist||Toms River|NJ
-w590927258|Toms River Church of Christ|39.9744|-74.1840|churchofchrist||Toms River|NJ
-w591044375|Seventh Day Adventist Church|39.9651|-74.1753|adventist||Toms River|NJ
+w559496782|Union Baptist Temple|39.3689|-74.4273|baptist|335 N Pennsylvania Ave|Atlantic City|NJ|08401|(609) 345-4314|https://www.ubtchurch.org
+w559496788|Iglesia Pentecostal Camino Al Cielo|39.3669|-74.4268|pentecostal|214 N Pennsylvania Ave|Atlantic City|NJ|08401|(609) 350-6839||||es
+w559496789|St. Andrew By the Sea Lutheran Church|39.3670|-74.4242|lutheran|936 Baltic Ave|Atlantic City|NJ|08401|(609) 344-7333|http://standrewatlanticcity.org/
+w587063302|Church of the Redeemer|39.3096|-74.5302|episcopal|108 South 20th Avenue|Longport|NJ|08403|(609) 822-7222|http://www.redeemerlongport.org/
+w590710466|Cedar Grove Methodist Church|39.9733|-74.1687|methodist|797 Bay Ave|Toms River|NJ|08753|(732) 691-2415
+w590927258|Toms River Church of Christ|39.9744|-74.1840|churchofchrist|1126 Hooper Ave|Toms River|NJ|08753|(732) 244-2112|http://www.tomsriverchurchofchrist.org
+w591044375|Seventh Day Adventist Church|39.9651|-74.1753|adventist|626 Dave Marion Rd|Toms River|NJ|08753|(732) 244-6311|https://www.tomsriversdas.org/
 w591289202|Ministerio Rios de Agua Viva|39.3653|-74.4388||1908 Hummock Avenue|Atlantic City|NJ|08401|(609) 335-3651
 w591379166|Community Baptist Church|39.3693|-74.4220|baptist|234 North New Jersey Avenue|Atlantic City|NJ|08401|(609) 348-3881|https://communitybaptistchurchatlanticcity.org/|Su 11:00
-w591379168|New Hope Baptist Church|39.3687|-74.4220|baptist|704 Lexington Avenue|Atlantic City|NJ|08401
-w591379171|House of God|39.3672|-74.4209||711 Arctic Avenue|Atlantic City|NJ|08401
-w591379176|Hamilton Memorial United Methodist Church|39.3677|-74.4197|methodist|609 Arctic Avenue|Atlantic City|NJ|08401
-w591379179|Shiloh Temple Apostolic Cathedral|39.3696|-74.4193|pentecostal|505 Madison Avenue|Atlantic City|NJ|08401
-w591379180|Price Memorial AME Zion Church|39.3666|-74.4179|methodist|525 Atlantic Avenue|Atlantic City|NJ|08401
-w591385174|Grace Assembly of God Church|39.3683|-74.4133|pentecostal|201 Atlantic Avenue|Atlantic City|NJ|08401
-w593849905|Christ Our Light|39.9287|-74.9951|||Cherry Hill|NJ
+w591379168|New Hope Baptist Church|39.3687|-74.4220|baptist|704 Lexington Avenue|Atlantic City|NJ|08401|(609) 344-0949|https://giv.li/7i5vtg
+w591379171|House of God|39.3672|-74.4209||711 Arctic Avenue|Atlantic City|NJ|08401|(609) 348-3208
+w591379176|Hamilton Memorial United Methodist Church|39.3677|-74.4197|methodist|609 Arctic Avenue|Atlantic City|NJ|08401|(609) 345-3520|http://umc.org/
+w591379179|Shiloh Temple Apostolic Cathedral|39.3696|-74.4193|pentecostal|505 Madison Avenue|Atlantic City|NJ|08401|(609) 348-6127|https://www.youtube.com/@shilohacinc
+w591379180|Price Memorial AME Zion Church|39.3666|-74.4179|methodist|525 Atlantic Avenue|Atlantic City|NJ|08401|(609) 344-1751|http://pricememorial.org
+w591385174|Grace Assembly of God Church|39.3683|-74.4133|pentecostal|201 Atlantic Avenue|Atlantic City|NJ|08401|(609) 345-2730|http://www.graceassemblyofgodchurch.com/
+w593849905|Christ Our Light|39.9287|-74.9951||402 Kings Hwy N|Cherry Hill|NJ|08034|(856) 667-2440|http://www.christourlight.net/
 w594325152|Cropwell Friends Meeting House|39.8932|-74.9370|quaker|810 South Cropwell Road|Marlton|NJ
-w603490096|Solid Rock Baptist Church|39.7798|-74.9145|baptist||Berlin|NJ||(856) 767-5056|https://solidrockbaptist.org/
-w605364864|St. Mary's Episcopal Church|39.8059|-74.9893|episcopal||Clementon|NJ
-w610544283|Hammonton Baptist Church|39.6368|-74.8010|baptist||Hammonton|NJ
-w610544287|Presbyterian Church USA|39.6377|-74.8011|presbyterian||Hammonton|NJ
-w610547420|St. Joseph Church|39.6391|-74.8053|||Hammonton|NJ
-w610547430|Saint Marks Episcopal Church|39.6360|-74.7998|episcopal||Hammonton|NJ
-w610550284|Spanish Pentecostal Church|39.6375|-74.8071|pentecostal||Hammonton|NJ
-w610550304|First United Methodist Church|39.6384|-74.8003|methodist||Hammonton|NJ
-w614992614|Holy Trinity Parish (Epiphany) Church|39.3150|-74.5252|catholic||Longport|NJ
-w617190008|St Simon Stock|39.8036|-74.9497|catholic||Berlin Township|NJ
-w624490696|Greentree Church|39.3490|-74.6544|||Egg Harbor Township|NJ
+w603490096|Solid Rock Baptist Church|39.7798|-74.9145|baptist|420 S White Horse Pike|Berlin|NJ|08009|(856) 767-5056|https://solidrockbaptist.org/
+w605364864|St. Mary's Episcopal Church|39.8059|-74.9893|episcopal|33 Berlin Rd|Clementon|NJ|08021|(856) 435-2009|https://www.mightycause.com/organization/St-Marys-Episcopal-Church-Clementon-Nj
+w610544283|Hammonton Baptist Church|39.6368|-74.8010|baptist|19 S 3rd St|Hammonton|NJ|08037|(609) 561-6867
+w610544287|Presbyterian Church USA|39.6377|-74.8011|presbyterian|326 Bellevue Ave|Hammonton|NJ|08037|(609) 561-0168|http://www.hammontonpres.org/donate
+w610547420|St. Joseph Church|39.6391|-74.8053||226 French St|Hammonton|NJ|08037|(609) 561-3012|http://www.stjosephparish.org
+w610547430|Saint Marks Episcopal Church|39.6360|-74.7998|episcopal|300 Peach St|Hammonton|NJ|08037|(609) 561-2310|http://www.trcatholics.org/
+w610550284|Spanish Pentecostal Church|39.6375|-74.8071|pentecostal|100 French St|Hammonton|NJ|08037|(609) 567-1222|http://www.ag.org
+w610550304|First United Methodist Church|39.6384|-74.8003|methodist|398 Bellevue Ave|Hammonton|NJ|08037|(609) 561-1537|http://hammontonumc.org/
+w614992614|Holy Trinity Parish (Epiphany) Church|39.3150|-74.5252|catholic|2801 Ventnor Ave|Longport|NJ|08403|(609) 822-8940|http://www.church-of-the-epiphany.com
+w617190008|St Simon Stock|39.8036|-74.9497|catholic|178 W White Horse Pike|Berlin Township|NJ|08009|(856) 767-2563|https://www.stsimonstock.net/
+w624490696|Greentree Church|39.3490|-74.6544||125 School House Rd|Egg Harbor Township|NJ|08234|(609) 927-3838|http://www.greentree.org/
 w624490704|Palestine Church|39.3487|-74.6613|||Egg Harbor Township|NJ
-w625496755|Grace Lutheran Church|39.3243|-74.5875|lutheran||Somers Point|NJ
-w626548776|Faith Baptist Church|39.3866|-74.5472|baptist||Pleasantville|NJ
-w627705127|God Is Reaching Out Ministries|39.3546|-74.4425||2601 Pacific Avenue|Atlantic City|NJ|08401
-w627846236|St. Michael Church|39.3580|-74.4399|catholic|10 North Mississippi Avenue|Atlantic City|NJ|08401
-w627948709|Our Lady Of Sorrows|39.3528|-74.5692|catholic||Linwood|NJ||(609) 927-1154||24/7
-w628479014|Saint Nicholas Greek Orthodox Church|39.3606|-74.4307|orthodox|13 South Mount Vernon Avenue|Atlantic City|NJ||(609) 348-3495|https://stnicholas.nj.goarch.org/
-w629105849|St. Monica's Catholic Church|39.3655|-74.4261|catholic||Atlantic City|NJ
-w629105859|New York Avenue Church of God|39.3702|-74.4348|pentecostal|711 North New York Avenue|Atlantic City|NJ|08401
-w629370537|Our Lady Star of the East Church|39.3901|-74.5260|catholic||Pleasantville|NJ
-w63514105|Saint Joseph's Roman Catholic Church|39.9596|-74.1891|catholic||Toms River|NJ
+w625496755|Grace Lutheran Church|39.3243|-74.5875|lutheran|11 E Dawes Ave|Somers Point|NJ|08244|(609) 927-3082|http://linktr.ee/gracelutheranfriends
+w626548776|Faith Baptist Church|39.3866|-74.5472|baptist|829 Tilton Rd|Pleasantville|NJ|08232|(609) 646-1881|https://fbc829.nm-secure.com/
+w627705127|God Is Reaching Out Ministries|39.3546|-74.4425||2601 Pacific Avenue|Atlantic City|NJ|08401|(609) 347-1555
+w627846236|St. Michael Church|39.3580|-74.4399|catholic|10 North Mississippi Avenue|Atlantic City|NJ|08401|(609) 345-1878
+w627948709|Our Lady Of Sorrows|39.3528|-74.5692|catholic|724 Maple Ave|Linwood|NJ|08221|(609) 927-1154|http://www.ourladyofsorrows.us/|24/7
+w628479014|Saint Nicholas Greek Orthodox Church|39.3606|-74.4307|orthodox|13 South Mount Vernon Avenue|Atlantic City|NJ|08401|(609) 348-3495|https://stnicholas.nj.goarch.org/
+w629105849|St. Monica's Catholic Church|39.3655|-74.4261|catholic|108 N Pennsylvania Ave|Atlantic City|NJ|08401|(609) 345-1786|http://stmonicaofac.com
+w629105859|New York Avenue Church of God|39.3702|-74.4348|pentecostal|711 North New York Avenue|Atlantic City|NJ|08401|(609) 348-2744|https://new-york-avenue-church-of-god.hub.biz/
+w629370537|Our Lady Star of the East Church|39.3901|-74.5260|catholic|25 W Black Horse Pike|Pleasantville|NJ|08232|(609) 241-8109|http://www.olsechurch.org/
+w63514105|Saint Joseph's Roman Catholic Church|39.9596|-74.1891|catholic|685 Hooper Ave|Toms River|NJ|08753|(732) 349-0018|https://linktr.ee/stjoesparishtr
 w660419917|Mainland Assembly of God|39.3345|-74.5894|pentecostal||Linwood|NJ
-w678486478|Main Street Alliance Church|39.7212|-74.2457||1000 N Main St|Manahawkin|NJ
-w701735164|Brigantine Bible Church|39.4122|-74.3681|nondenom|103 Bayshore Avenue|Brigantine|NJ
-w711796100|St. Thomas Aquinas Church|39.5636|-74.2365|catholic||Beach Haven|NJ
-w712140694|Kynett United Methodist Church|39.5633|-74.2380|methodist|127 Centre Street|Beach Haven|NJ|08008
-w715826960|Ocean City Tabernacle|39.2823|-74.5706|||Ocean City|NJ
-w759780622|Zion United Methodist Church|39.3672|-74.5882|methodist|652 Zion Road|Egg Harbor Township|NJ|08234
+w678486478|Main Street Alliance Church|39.7212|-74.2457||1000 N Main St|Manahawkin|NJ|08050|(609) 597-7177|http://www.msachurch.com/
+w701735164|Brigantine Bible Church|39.4122|-74.3681|nondenom|103 Bayshore Avenue|Brigantine|NJ|08203|(609) 266-7797|http://www.brigantinebiblechurch.com/
+w711796100|St. Thomas Aquinas Church|39.5636|-74.2365|catholic|2nd St|Beach Haven|NJ|08008|(609) 494-8881
+w712140694|Kynett United Methodist Church|39.5633|-74.2380|methodist|127 Centre Street|Beach Haven|NJ|08008|(609) 492-0421|http://www.lbichurches.org/
+w715826960|Ocean City Tabernacle|39.2823|-74.5706||550 Wesley Ave|Ocean City|NJ|08226|(609) 399-1915|https://octabernacle.org/give/
+w759780622|Zion United Methodist Church|39.3672|-74.5882|methodist|652 Zion Road|Egg Harbor Township|NJ|08234|(609) 927-5544
 w770956501|Island Bible Church|39.5650|-74.2378|nondenom|215 3rd Street|Beach Haven|NJ|08008|(609) 492-7584|https://www.hopeoflbi.com/
-w775736057|Minotola United Methodist Church|39.5181|-74.9478|methodist||Buena|NJ
-w780376800|St. Peter’s-at-the-Light|39.7588|-74.1061|episcopal|609 Central Avenue|Barnegat Light|NJ|08006||https://stpeterslbi.org/
-w784012052|United Church of Surf City|39.6602|-74.1691||North 7th Street|Surf City|NJ|08008||http://www.unitedchurchofsurfcity.org/
-w784282278|St. Thomas of Villanova Church|39.6630|-74.1645|catholic|North Long Beach Boulevard|Surf City|NJ|08008||https://www.stfrancisparishlbi.org/
+w775736057|Minotola United Methodist Church|39.5181|-74.9478|methodist|905 S Central Ave|Buena|NJ|08341|(856) 697-1532|http://umc.org/
+w780376800|St. Peter’s-at-the-Light|39.7588|-74.1061|episcopal|609 Central Avenue|Barnegat Light|NJ|08006|(609) 494-2398|https://stpeterslbi.org/
+w784012052|United Church of Surf City|39.6602|-74.1691||North 7th Street|Surf City|NJ|08008|(609) 361-0891|http://www.unitedchurchofsurfcity.org/
+w784282278|St. Thomas of Villanova Church|39.6630|-74.1645|catholic|North Long Beach Boulevard|Surf City|NJ|08008|(609) 494-8861|https://www.stfrancisparishlbi.org/
 w785155985|Maris Stella Chapel|39.7020|-74.1385|catholic|7201 Long Beach Boulevard|Harvey Cedars|NJ|08008||https://www.marisstella.org/||w
-w785471303|St. Clare Church|39.7209|-74.1268|catholic|59 Long Beach Boulevard|Long Beach Township|NJ|08008||https://www.stfrancisparishlbi.org/
-w786298454|Zion Lutheran Church|39.7494|-74.1110|lutheran|1802 Central Avenue|Barnegat Light|NJ|08006||https://www.zionlbi.org/home
-w805580261|Saint Demetrios Greek Orthodox Church|39.0127|-74.7933|orthodox|321 Saint Demetrios Avenue|Wildwood|NJ||(609) 522-0152|https://www.stdemetriosnewjersey.com/
-w81139472|St Gianna Beretta Molla Parish|39.3735|-74.5568|catholic||Northfield|NJ
-w820792641|Trinity Episcopal Church|39.9628|-74.9506|episcopal||Moorestown|NJ
-w820792643|Hope Community Church|39.9621|-74.9518|nondenom||Moorestown|NJ
+w785471303|St. Clare Church|39.7209|-74.1268|catholic|59 Long Beach Boulevard|Long Beach Township|NJ|08008|(609) 494-8813|https://www.stfrancisparishlbi.org/
+w786298454|Zion Lutheran Church|39.7494|-74.1110|lutheran|1802 Central Avenue|Barnegat Light|NJ|08006|(609) 494-8676|https://www.zionlbi.org/home
+w805580261|Saint Demetrios Greek Orthodox Church|39.0127|-74.7933|orthodox|321 Saint Demetrios Avenue|Wildwood|NJ|08260|(609) 522-0152|https://www.stdemetriosnewjersey.com/
+w81139472|St Gianna Beretta Molla Parish|39.3735|-74.5568|catholic|1417 New Rd|Northfield|NJ|08225|(609) 646-5611|http://www.stgiannanorthfieldnj.org/
+w820792641|Trinity Episcopal Church|39.9628|-74.9506|episcopal|207 W Main St|Moorestown|NJ|08057|(856) 235-0811|http://www.trinitymoorestown.org/
+w820792643|Hope Community Church|39.9621|-74.9518|nondenom|235 W Main St|Moorestown|NJ|08057|(856) 235-8077|http://hope-ccm.org/
 w822750679|Our Lady of Good Counsel Church|39.9627|-74.9484|catholic|West Main Street|Moorestown|NJ
-w827189187|Second Baptist Church|39.9673|-74.9491|baptist||Moorestown|NJ
+w827189187|Second Baptist Church|39.9673|-74.9491|baptist|319 Mill St|Moorestown|NJ|08057|(856) 234-6396|https://www.sbcmoorestown.church/
 w827189198|St. Matthew's Lutheran Church|39.9684|-74.9449|lutheran||Moorestown|NJ
-w828559530|First Baptist Church|39.9637|-74.9479|baptist|West Main Street|Moorestown Township|NJ
-w83145730|St Elizabeth Ann Seton Catholic Church|39.4316|-74.5092|catholic||Absecon|NJ
-w83228722|Church of St. Katharine Drexel|39.4196|-74.6204|catholic|6075 West Jersey Avenue|egg harbor township|NJ|08234
-w839762052|Moorestown First United Methodist Church|39.9590|-74.9622|methodist||Moorestown|NJ
-w844005974|Bethel A.M.E. Church|39.9662|-74.9583|methodist||Moorestown|NJ
-w846581764|First Presbyterian Church of Moorestown|39.9776|-74.9494|presbyterian||Moorestown|NJ
-w852988161|Our Lady Queen of Peace Parish Worship Center|39.9828|-74.8276|catholic||Hainesport|NJ
-w859951224|First Church of Christ Scientist|39.9779|-74.2084|||Toms River|NJ
-w865132580|Saint Stevens Church|39.0365|-74.8579|||Rio Grande|NJ
+w828559530|First Baptist Church|39.9637|-74.9479|baptist|West Main Street|Moorestown Township|NJ|08057|(856) 235-1180|http://www.fbcmoorestown.org/
+w83145730|St Elizabeth Ann Seton Catholic Church|39.4316|-74.5092|catholic|591 New Jersey Ave|Absecon|NJ|08201|(609) 641-1480|http://SetonAbsecon.org/
+w83228722|Church of St. Katharine Drexel|39.4196|-74.6204|catholic|6075 West Jersey Avenue|egg harbor township|NJ|08234|(609) 645-7313|http://www.skd-parish.org/
+w839762052|Moorestown First United Methodist Church|39.9590|-74.9622|methodist|446 E Camden Ave|Moorestown|NJ|08057|(856) 235-0450|http://www.FMCMoorestown.com/
+w844005974|Bethel A.M.E. Church|39.9662|-74.9583|methodist|512 N Church St|Moorestown|NJ|08057|(856) 235-3152|https://www.bethelamechurch-moorestownnj.org/
+w846581764|First Presbyterian Church of Moorestown|39.9776|-74.9494|presbyterian|101 Bridgeboro Rd|Moorestown|NJ|08057|(856) 235-1688|http://www.fpcmoorestown.org/
+w852988161|Our Lady Queen of Peace Parish Worship Center|39.9828|-74.8276|catholic|1603 Marne Hwy|Hainesport|NJ|08036|(609) 267-0230|http://www.ourladyqop.org/
+w859951224|First Church of Christ Scientist|39.9779|-74.2084||1134 Route 166|Toms River|NJ|08753|(732) 349-1698|http://www.csprinceton.org
+w865132580|Saint Stevens Church|39.0365|-74.8579|methodist||Rio Grande|NJ|08210
 w867143205|New Hope Baptist Church|39.9479|-74.2230|baptist||Toms River|NJ
 w867143213|Christian Temple of Christ|39.9451|-74.2105|||South Toms River|NJ
-w867143214|Second Baptist Church|39.9443|-74.2110|baptist||South Toms River|NJ
-w872325116|Toms River Church of God|39.9815|-74.2100|pentecostal||Toms River|NJ
-w879325754|Union Church of Lavallette|39.9699|-74.0686||25 Pjiladelphia Ave.|Lavalette|NJ|08735
-w898031432|Saint Maximilian Kolbe Church|39.9546|-74.2599|catholic|130 Saint Maximilian Lane|Toms River|NJ|08757
-w905237973|First United Methodist Church|39.9721|-74.1986|methodist||Toms River|NJ
-w90957024|St Thomas the Apostle Catholic Church|39.4039|-74.3673|catholic||Brigantine|NJ
-w911679484|St. Mary of the Lakes Church|39.8731|-74.8188||40 Jackson Road|Medford Township|NJ|08055
+w867143214|Second Baptist Church|39.9443|-74.2110|baptist|2 1st St|South Toms River|NJ|08757|(732) 244-3309|http://www.secondbaptisttomsriver.org/
+w872325116|Toms River Church of God|39.9815|-74.2100|pentecostal|1186 Lakewood Rd|Toms River|NJ|08753|(848) 234-1236|https://www.youtube.com/@RefugeCityChurchofGod
+w879325754|Union Church of Lavallette|39.9699|-74.0686||25 Pjiladelphia Ave.|Lavalette|NJ|08735|(732) 793-6028|http://unionchurchlavallette.com
+w898031432|Saint Maximilian Kolbe Church|39.9546|-74.2599|catholic|130 Saint Maximilian Lane|Toms River|NJ|08757|(732) 914-0300|http://www.saintmaximiliankolbe.org/home
+w905237973|First United Methodist Church|39.9721|-74.1986|methodist|129 Chestnut St|Toms River|NJ|08753|(732) 349-8155|https://fumctr.com/contact-us/
+w90957024|St Thomas the Apostle Catholic Church|39.4039|-74.3673|catholic|331 8th St S|Brigantine|NJ|08203|(609) 266-2123|http://stthomasbrigantine.org/
+w911679484|St. Mary of the Lakes Church|39.8731|-74.8188|catholic|40 Jackson Road|Medford Township|NJ|08055|(609) 654-8208|http://www.smlparish.org/
 w917206759|Toms River Community Church|39.9525|-74.1976|nondenom|20 Robbins Street|Toms River|NJ|08753|(732) 240-9550||Su 10:00
-w933083315|Waretown United Methodist Church|39.7912|-74.1927|methodist|27 Bryant Road|Ocean Township|NJ|08758||https://waretownumc.org/
-w933083316|Lord of Lords Bible Community Church|39.7890|-74.1954|nondenom|442 US Highway 9|Ocean Township|NJ|08758||https://lordsbcc.org/
-w946842330|St Augustine Church|39.2729|-74.5808|catholic|1310 Ocean Avenue|Ocean City|NJ|08226
-w947304325|Asbury Church|39.3616|-74.6709|||Egg Harbor Township|NJ
-w964679242|Friendship Church|39.3453|-74.6041|||Linwood|NJ
-w972660349|Central United Methodist Church|39.3576|-74.5614|methodist||Linwood|NJ
-w98325277|Bethel Baptist Church|39.8948|-74.9686|baptist||Marlton|NJ
+w933083315|Waretown United Methodist Church|39.7912|-74.1927|methodist|27 Bryant Road|Ocean Township|NJ|08758|(609) 693-3134|https://waretownumc.org/
+w933083316|Lord of Lords Bible Community Church|39.7890|-74.1954|nondenom|442 US Highway 9|Ocean Township|NJ|08758|(609) 971-9700|https://lordsbcc.org/
+w946842330|St Augustine Church|39.2729|-74.5808|catholic|1310 Ocean Avenue|Ocean City|NJ|08226|(609) 399-0648|http://www.stdamienparish.com
+w947304325|Asbury Church|39.3616|-74.6709|methodist|290 Asbury Rd|Egg Harbor Township|NJ|08234|(609) 653-0606|http://www.asburyineht.com/
+w964679242|Friendship Church|39.3453|-74.6041|nondenom|4004 Ocean Heights Ave|Linwood|NJ|08234|(609) 338-7195|http://friendshipbible.org/
+w972660349|Central United Methodist Church|39.3576|-74.5614|methodist|5 Marvin Ave|Linwood|NJ|08221|(609) 927-4882|http://www.cumcnj.org/
+w98325277|Bethel Baptist Church|39.8948|-74.9686|baptist|1704 Springdale Rd|Marlton|NJ|08003|(856) 424-2331|http://bethelonline.org/tap
 w995135107|Victory Bible Church|39.6199|-74.7805|nondenom|816 S Egg Harbor Rd|Hammonton|NJ|08037|(609) 567-4466|https://vbcnj.org/

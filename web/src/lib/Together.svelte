@@ -16,6 +16,7 @@
     openStudy,
     openMessages,
     openLive,
+    openChurches,
   }: {
     /** Opens the reader at the chapter last read. */
     read: () => void;
@@ -27,6 +28,8 @@
     openMessages: () => void;
     /** Opens Live together, or one of its pages. */
     openLive: (key: string | null) => void;
+    /** Opens the church directory and map. */
+    openChurches: () => void;
   } = $props();
 
   let groups: { key: string; title: string; counts: Counts | null }[] = $state([]);
@@ -103,6 +106,14 @@
     <span class="words">
       <strong>{t('Live together')}</strong>
       <span>{t('Watch parties, sermons on every phone, game shows, the prayer hour')}</span>
+    </span>
+  </button>
+
+  <button class="messages" onclick={openChurches}>
+    <span class="glyph" aria-hidden="true">✝</span>
+    <span class="words">
+      <strong>{t('Church directory and map')}</strong>
+      <span>{t('Every church, by name, by place or A to Z, and the way there')}</span>
     </span>
   </button>
 

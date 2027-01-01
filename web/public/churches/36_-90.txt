@@ -1,11 +1,11 @@
-n11704969249|Sacred Heart Church|36.7966|-89.9560|catholic|115 E Market St|Dexter|MO||(573) 624-7333|https://shdexter.org
-n12165770138|Union City Church of God|36.4225|-89.0508|pentecostal||Union City|TN
-n13256736892|Riverwoods Church|36.0588|-89.3915|||Dyersburg|TN
+n11704969249|Sacred Heart Church|36.7966|-89.9560|catholic|115 E Market St|Dexter|MO|63841|(573) 624-7333|https://shdexter.org
+n12165770138|Union City Church of God|36.4225|-89.0508|pentecostal|417 S Home St|Union City|TN|38261|(731) 335-2964|https://www.churchofgod.org/
+n13256736892|Riverwoods Church|36.0588|-89.3915||636 US Highway 51 Byp W|Dyersburg|TN|38024|(731) 377-0362
 n13297254430|BHG|36.0557|-89.3760|||Dyersburg|TN
-n13386773062|Faith Lutheran Church of Dexter|36.7868|-89.9736|lutheran||Dexter|MO
-n13386834384|First Baptist Church of Morehouse|36.8448|-89.6878|baptist||Morehouse|MO
+n13386773062|Faith Lutheran Church of Dexter|36.7868|-89.9736|lutheran|1002 Saddle Spur Rd|Dexter|MO|63841|(573) 624-4921|https://www.faithlutherandexter.org/
+n13386834384|First Baptist Church of Morehouse|36.8448|-89.6878|baptist|210 E Beech|Morehouse|MO|63868|(573) 667-5788|https://www.sbc.net
 n13386851809|Methodist Church of Morehouse|36.8449|-89.6859|methodist||Morehouse|MO
-n356779021|The Center Church|36.0833|-89.1849|||Newbern|TN
+n356779021|The Center Church|36.0833|-89.1849||Edgewood Rd|Newbern|TN|38059|(731) 627-2018
 n356780256|Union Grove Church|36.1276|-89.1762|||Newbern|TN
 n356782047|Webb Chapel|36.3276|-89.3777|||Samburg|TN
 n356784123|Woodward Chapel|36.2473|-89.3887|||Ridgely|TN
@@ -15,42 +15,42 @@ n356790545|Bruces Chapel|36.1995|-89.4573|||Ridgely|TN
 n356790712|Bryants Chapel|36.1353|-89.3881|||Dyersburg|TN
 n356793699|Central Church|36.3242|-89.0023|||Rives|TN
 n356796020|Cool Springs Church|36.1467|-89.1398|||Trimble|TN
-n356799777|Ebenezer Church|36.3701|-89.2209|||Troy|TN
+n356799777|Ebenezer Church|36.3701|-89.2209|presbyterian|1630 Ebenezer Rd|Troy|TN|38260|(731) 536-4936|https://www.yellowpagesgoesgreen.org/Troy-TN/New
 n356800447|Emanuel Church|36.0101|-89.5951|||Dyersburg|TN
-n356800556|Emmaus Church|36.1428|-89.3145|||Newbern|TN
+n356800556|Emmaus Church|36.1428|-89.3145|baptist|4480 Lanes Ferry Rd|Newbern|TN|38059|(731) 676-1031|http://emmausbaptistchurchtn.com/
 n356800656|Englewood Church|36.3670|-89.1459|||Troy|TN
 n356801327|Fairview Church|36.1659|-89.3017|||Newbern|TN
-n356801340|Fairview Church|36.2384|-89.3006|||Obion|TN
-n356806128|Graves Chapel|36.3331|-89.2565|||Hornbeak|TN
-n356808881|Harmony Church|36.1626|-89.2287|||Trimble|TN
+n356801340|Fairview Church|36.2384|-89.3006|baptist|4138 Frog Level Rd|Obion|TN|38240
+n356806128|Graves Chapel|36.3331|-89.2565|pentecostal|98 Luther Davis Rd|Hornbeak|TN|38232|(731) 536-4523|https://www.churchofgod.org/
+n356808881|Harmony Church|36.1626|-89.2287|baptist|13155 TN-211|Trimble|TN|38059|(731) 627-9294
 n356815355|Laneview Church|36.1667|-89.0340|||Kenton|TN
 n356819071|Mayfield Church|36.0112|-89.1640|||Dyersburg|TN
 n356819798|Meacham Church|36.1428|-89.3495|||Dyersburg|TN
-n356820098|Midway Church|36.0559|-89.0801|||Dyer|TN
+n356820098|Midway Church|36.0559|-89.0801|baptist|850 Old Dyersburg Rd|Dyer|TN|38330
 n356820114|Midway Church|36.4326|-89.2970|||Samburg|TN
 n356820903|Morella Church|36.1740|-89.0478|||Kenton|TN
-n356821236|Mount Ararat Church|36.3787|-89.1600|||Troy|TN
+n356821236|Mount Ararat Church|36.3787|-89.1600|presbyterian|1465 Troy Hickman Rd|Troy|TN|38261|(731) 536-5406
 n356821595|Mount Herman Church|36.4916|-89.1142|||Woodland Mills|TN
 n356821707|Mount Manuel Church|36.4640|-89.3012|||Hickman|TN
 n356821757|Mount Moriah Church|36.2998|-89.2342|||Obion|TN
 n356821862|Mount Olive Church|36.0811|-89.0263|||Dyer|TN
 n356821866|Mount Olive Church|36.1184|-89.1617|||Newbern|TN
-n356821888|Mount Olive Church|36.4618|-89.1770|||Woodland Mills|TN
-n356822369|Mount Tirzah Church|36.0540|-89.1912|||Newbern|TN
+n356821888|Mount Olive Church|36.4618|-89.1770|baptist|4509 Crystal Rd|Woodland Mills|TN|38261|(731) 499-3730
+n356822369|Mount Tirzah Church|36.0540|-89.1912|baptist|1730 Tatumville Rd|Newbern|TN|38059
 n356822672|Mount Zion Church|36.3903|-89.3009|||Samburg|TN
-n356822688|Mount Zion Church|36.4940|-89.0717|||Woodland Mills|TN
+n356822688|Mount Zion Church|36.4940|-89.0717|methodist|5576 Mt Zion Rd|Woodland Mills|TN|38261|(731) 885-1796|http://www.umc.org
 n356823324|New Bethlehem Church|36.1326|-89.2181|||Newbern|TN
 n356823366|New Chapel|36.2617|-89.3237|||Hornbeak|TN
-n356823381|New Concord Church|36.2217|-89.0340|||Kenton|TN
-n356823824|New Salem Church|36.2153|-89.1016|||Kenton|TN
-n356824291|North Union Church|36.1646|-89.0751|||Kenton|TN
+n356823381|New Concord Church|36.2217|-89.0340|baptist||Kenton|TN||(731) 749-0304
+n356823824|New Salem Church|36.2153|-89.1016|baptist|4517 Old Turnpike Rd|Kenton|TN|38233|(731) 673-4182
+n356824291|North Union Church|36.1646|-89.0751||78 Preacher Dowland Rd|Kenton|TN|38233|(731) 673-4122
 n356824314|Northern Church|36.1487|-89.0095|||Rutherford|TN
-n356824828|Oak Ridge Church|36.2826|-89.2965|||Hornbeak|TN
+n356824828|Oak Ridge Church|36.2826|-89.2965|churchofchrist|1913 Oak Ridge Rd|Hornbeak|TN|38240
 n356825026|Obion Chapel|36.3323|-89.2573|||Hornbeak|TN
-n356825106|Old Bethlehem Church|36.1134|-89.0070|||Rutherford|TN
+n356825106|Old Bethlehem Church|36.1134|-89.0070|baptist|86 Old Bethlehem Rd|Rutherford|TN|38369|(731) 665-7245
 n356825293|Old Republican Church|36.4402|-89.1427|||Union City|TN
-n356827591|Pleasant Hill Church|36.3591|-89.0807|||Rives|TN
-n356827742|Pleasant Valley Church|36.4087|-89.0403|||Union City|TN
+n356827591|Pleasant Hill Church|36.3591|-89.0807|baptist|688 Sublett Rd|Rives|TN|38261|(731) 536-5596
+n356827742|Pleasant Valley Church|36.4087|-89.0403|methodist|1422 Pleasant Valley Ave|Union City|TN|38261|(731) 885-5203|http://www.memphis-umc.net
 n356828684|Prospect Church|36.1442|-89.3509|||Dyersburg|TN
 n356829516|Reelfoot Church|36.4706|-89.2487|||Hickman|TN
 n356829598|Rehoboth Church|36.2134|-89.4145|||Ridgely|TN
@@ -60,41 +60,41 @@ n356831483|Saint Johns Church|36.4887|-89.1223|||Woodland Mills|TN
 n356831809|Salem Church (Historic)|36.4606|-89.1245|||Woodland Mills|TN
 n356832038|Sanders Chapel|36.4215|-89.1426|||Union City|TN
 n356842434|Aldridge Church|36.2150|-89.3530|||Ridgely|TN
-n356842597|Antioch Baptist Church|36.3465|-89.3140|baptist||Hornbeak|TN
-n356843038|Bells Chapel|36.1169|-89.0685|||Rutherford|TN
+n356842597|Antioch Baptist Church|36.3465|-89.3140|baptist|512 Antioch Church Rd|Hornbeak|TN|38232
+n356843038|Bells Chapel|36.1169|-89.0685|presbyterian|309 Bells Chapel Rd|Rutherford|TN|38330|(731) 643-6729|http://www.cumberlandchurch.com
 n356843192|Bethel Baptist Church|36.3974|-89.1879|baptist||Troy|TN
-n356843257|Bethpage Church|36.1692|-89.0945|||Kenton|TN
-n356843804|Calvary Church|36.1917|-89.4487|||Ridgely|TN
+n356843257|Bethpage Church|36.1692|-89.0945|baptist|59 Bethpage Rd|Kenton|TN|38233|(731) 673-4494
+n356843804|Calvary Church|36.1917|-89.4487|baptist|309 Cockleburr Rd|Ridgely|TN|38080
 n356843872|Carmel Church|36.1293|-89.1834|||Newbern|TN
-n356844307|Clear Creek Church|36.0403|-89.0303|||Dyer|TN
+n356844307|Clear Creek Church|36.0403|-89.0303|baptist|503 Old Dyersburg Rd|Dyer|TN|38330
 n356844531|Cottonwood Church|36.2165|-89.5254|||Ridgely|TN
 n356850535|Hopewell Church|36.1127|-89.3815|||Dyersburg|TN
 n356850593|Rehoboth Church|36.0312|-89.2542|||Dyersburg|TN
 n356862408|Burnette Church|36.3137|-89.5176|||Ridgely|TN
-n356862419|Cottonwood Grove Baptist Church|36.2290|-89.5301|baptist||Ridgely|TN
+n356862419|Cottonwood Grove Baptist Church|36.2290|-89.5301|baptist|2980 TN-79|Ridgely|TN|38080|(731) 587-9232
 n356862459|Keefe Church|36.3352|-89.4412|||Tiptonville|TN
 n356862492|Madie Presbyterian Church|36.2821|-89.4610|presbyterian||Ridgely|TN
 n356862503|Mooring Church|36.3148|-89.5140|||Ridgely|TN
 n356862516|Phillippy Baptist Church|36.4826|-89.3784|baptist||Samburg|TN
-n356862538|Wynnburg Baptist Church|36.3290|-89.4715|baptist||Tiptonville|TN
+n356862538|Wynnburg Baptist Church|36.3290|-89.4715|baptist|115 Wynnburg Bluebank Rd|Tiptonville|TN|38079|(731) 253-7237
 n356862542|Wynnburg Methodist Church|36.3315|-89.4754|methodist||Tiptonville|TN
 n356867647|Cloverdale Church|36.2365|-89.3306|||Hornbeak|TN
 n356867773|Woodland Mills Baptist Church|36.4856|-89.1165|baptist||Woodland Mills|TN
-n356871612|Cool Springs Cumberland Presbyterian Church|36.1624|-89.1394|presbyterian||Trimble|TN
-n356871662|First Baptist Church of Kenton|36.2020|-89.0126|baptist||Kenton|TN
+n356871612|Cool Springs Cumberland Presbyterian Church|36.1624|-89.1394|presbyterian|37 Cool Springs Rd|Trimble|TN|38259|(731) 643-6153|http://www.cumberland.org/hfcpc/churches/CoolSpringsTrimbleTN.htm
+n356871662|First Baptist Church of Kenton|36.2020|-89.0126|baptist|204 S Poplar St|Kenton|TN|38233|(731) 749-5780|http://www.fbckenton.com/
 n356871705|Hopewell Methodist Episcopal Church South|36.0784|-89.0795|methodist||Dyer|TN
-n356881475|Calvary Baptist Church|36.4117|-89.0181|baptist||Union City|TN
+n356881475|Calvary Baptist Church|36.4117|-89.0181|baptist|2250 E Reelfoot Ave|Union City|TN|38261|(731) 885-2961|http://www.uccalvary.com/
 n356881480|Fremont Church of Christ|36.4363|-89.1751|churchofchrist||Union City|TN
 n356881483|Glass Church of Christ|36.2651|-89.2545|churchofchrist||Obion|TN
 n356881492|Protemus Cumberland Presbyterian Church|36.4037|-89.2370|presbyterian||Hornbeak|TN
 n356883180|Church of Christ|36.2376|-89.2876|churchofchrist||Obion|TN
 n356883232|Union Grove Church|36.2498|-89.0617|||Kenton|TN
-n356883240|Antioch Church|36.4689|-89.1867|||Woodland Mills|TN
+n356883240|Antioch Church|36.4689|-89.1867||486 W Newman Glover Rd|Woodland Mills|TN|38261|(731) 885-6435
 n356883274|Cobbs Chapel|36.3710|-89.2940|||Hornbeak|TN
 n356883380|Cunningham Church|36.2323|-89.4240|||Ridgely|TN
-n356889724|Miston Baptist Church|36.1679|-89.4908|baptist||Caruthersville|TN
-n356889736|Newbern First Baptist Church|36.1133|-89.2653|baptist||Newbern|TN
-n356895132|Beech Chapel|36.4050|-89.1367|||Union City|TN
+n356889724|Miston Baptist Church|36.1679|-89.4908|baptist|205 Miston Tank Rd|Caruthersville|TN|38080|(731) 285-1423
+n356889736|Newbern First Baptist Church|36.1133|-89.2653|baptist|114 W Main St|Newbern|TN|38059|(731) 627-2350|http://www.fbcnewbern.org/
+n356895132|Beech Chapel|36.4050|-89.1367||Beech Cemetery|Union City|TN|38261
 n358023533|Barnes Ridge Church|36.6953|-89.4095|||East Prairie|MO
 n358023906|Bement Church|36.8701|-89.4956|||Sikeston|MO
 n358024185|Bethel Church|36.1317|-89.9918|||Kennett|MO
@@ -107,7 +107,7 @@ n358028560|Deepwater Church|36.1911|-89.9777|||Kennett|MO
 n358028836|Dry Bayou Church|36.3023|-89.6940|||Caruthersville|MO
 n358028848|Dry Bayou Church|36.3090|-89.6831|||Caruthersville|MO
 n358030713|Full Gospel Mission|36.5553|-89.9277|pentecostal||Malden|MO
-n358030885|Gilead Hills Church|36.8601|-89.9484|||Bloomfield|MO
+n358030885|Gilead Hills Church|36.8601|-89.9484||16845 Co Rd 409|Bloomfield|MO|63841|(573) 820-6872
 n358031196|Gravel Ridge Church|36.8484|-89.2909|||Anniston|MO
 n358033030|Huie Church|36.4292|-89.8612|||Gideon|MO
 n358033496|Jerusalem Church|36.8239|-89.9698|||Dexter|MO
@@ -126,11 +126,11 @@ n358036159|Mounds Church|36.6731|-89.3006|||Hickman|MO
 n358036295|Mount Eria Church|36.7203|-89.3106|||East Prairie|MO
 n358036358|Mount Hope Church|36.8059|-89.2120|||Anniston|MO
 n358036545|Mount Olive Church|36.6428|-89.5120|||New Madrid|MO
-n358036631|Mount Pisgah Church|36.9476|-89.9070|||Bloomfield|MO
+n358036631|Mount Pisgah Church|36.9476|-89.9070||19933 Co Rd 504|Bloomfield|MO|63825
 n358037057|Mount Zion Church|36.6812|-89.2103|||Hickman|MO
 n358037635|New Bethel Church|36.7653|-89.9970|||Dexter|MO
 n358037649|New Bethel Church|36.7942|-89.6662|||Morehouse|MO
-n358037663|New Bethel Church|36.8584|-89.3745|||Charleston|MO
+n358037663|New Bethel Church|36.8584|-89.3745|baptist|731 County Road 407|Charleston|MO|63834|(573) 683-6848|http://Newbethelcharleston.com/
 n358037824|New Hope Church|36.3901|-89.9862|||Holcomb|MO
 n358038289|Northside Church|36.9017|-89.6029|||Sikeston|MO
 n358038340|Oak Grove Church|36.0426|-89.8951|||Steele|MO
@@ -144,13 +144,13 @@ n358039430|Pleasant Grove Church|36.0923|-89.6992|||Caruthersville|MO
 n358039433|Pleasant Grove Church|36.4673|-89.7148|||Portageville|MO
 n358039657|Pleasant Valley Church|36.8428|-89.9079|||Dexter|MO
 n358040651|Rush Ridge Church|36.9228|-89.1823|||Wilson City|MO
-n358040803|Saint Joe Church|36.8687|-89.8618|||Essex|MO
+n358040803|Saint Joe Church|36.8687|-89.8618|baptist|17537 State Hwy FF|Essex|MO|63825|(573) 568-2587|https://www.stjoebaptistchurch.com/
 n358041090|Saint Matthews Church|36.0159|-89.9451|||Gosnell|MO
 n358041136|Saint Paul Church|36.0812|-89.7709|||Steele|MO
 n358041911|Silent Hill Church|36.9609|-89.5531|||Blodgett|MO
 n358042541|Saint Mattews Church|36.9481|-89.3081|||Charleston|MO
-n358042568|Stanfield Church|36.4337|-89.9779|||Clarkton|MO
-n358043145|Sugar Tree Church|36.6958|-89.9916|||Bernie|MO
+n358042568|Stanfield Church|36.4337|-89.9779||22967 Co Rd 324|Clarkton|MO|63837|(573) 448-5442
+n358043145|Sugar Tree Church|36.6958|-89.9916|baptist|5537 County Road 607|Bernie|MO|63841|(573) 293-4326
 n358043766|Tatum Chapel|36.3370|-89.9396|||Kennett|MO
 n358043854|The Lighthouse Church|36.5853|-89.9798|||Malden|MO
 n358044117|Trotter Church|36.7742|-89.8112|||Essex|MO
@@ -166,27 +166,27 @@ n358047404|Mount Zion Church|36.5101|-89.8656|||Tallapoosa|MO
 n358047466|Stanley Church|36.3256|-89.7021|||Caruthersville|MO
 n358047476|Vinson Church|36.7003|-89.8668|||Dexter|MO
 n358047516|Saint Francis de Dales Church|36.9812|-89.3562|||Charleston|MO
-n358047578|Saint Francis Xavier Church|36.8762|-89.5920|||Sikeston|MO
+n358047578|Saint Francis Xavier Church|36.8762|-89.5920|catholic|245 W Front St|Sikeston|MO|63801|(573) 471-2447
 n358052115|Gravel Hill Church|36.9701|-89.8804|||Bell City|MO
-n358052246|Mount Zion Church|36.9062|-89.9090|||Bloomfield|MO
+n358052246|Mount Zion Church|36.9062|-89.9090|baptist|20002 County Road 510|Bloomfield|MO|63825|(573) 625-0983
 n358052309|Oak Ridge Church|36.9906|-89.9248|||Advance|MO
 n358052426|Pulltight Church|36.7823|-89.3192|||Anniston|MO
 n358054508|Dorena Church|36.6067|-89.2376|||Hickman|MO
 n358055536|Crow Church|36.7145|-89.5309|||Matthews|MO
 n358055538|New Mount Zion Church|36.6717|-89.7181|||Parma|MO
-n358061376|Dogwood Church|36.8245|-89.4540|||East Prairie|MO
+n358061376|Dogwood Church|36.8245|-89.4540|methodist|3114 W 416th Rd|East Prairie|MO|63845
 n358061402|Bridges Church|36.8689|-89.4012|||Charleston|MO
 n358066074|Ford Chapel|36.2953|-89.9790|||Kennett|MO
 n358581041|Beech Grove Church|36.5173|-89.2406|||Hickman|KY
-n358581720|Bethlehem Church|36.9523|-89.0202|||Wickliffe|KY
+n358581720|Bethlehem Church|36.9523|-89.0202||2342 Bethlehem Church Rd|Wickliffe|KY|42087|(270) 335-3336
 n358585666|Cone Creek Church|36.9770|-89.0603|||Wickliffe|KY
 n358585926|Corner Stone Church|36.5762|-89.3295|||Hickman|KY
 n358594233|Johnson Chapel|36.5520|-89.3281|||Hickman|KY
 n358597175|Madrid Bend Church|36.5123|-89.4934|||New Madrid|KY
-n358598374|Midway Church|36.5331|-89.3573|||Hickman|KY
+n358598374|Midway Church|36.5331|-89.3573|baptist|1273 Midway Rd|Hickman|KY|42050|(270) 236-2838|http://www.midwaybaptist.com
 n358599257|Mount Hermon Church|36.5070|-89.1206|||Woodland Mills|KY
 n358599260|Mount Hermon Church|36.5223|-89.1190|||Woodland Mills|KY
-n358600437|New Harmony Church|36.7020|-89.0315|||Clinton|KY
+n358600437|New Harmony Church|36.7020|-89.0315|baptist|73 Brent Rd|Clinton|KY|42031|(270) 653-2232|http://www.newharmonybaptist.com
 n358600919|North Ballard Church|36.9812|-89.0124|||Wickliffe|KY
 n358601368|Oakwood Church|36.6506|-89.0262|||Clinton|KY
 n358601379|Obion Church|36.7234|-89.0953|||Columbus|KY
@@ -195,164 +195,532 @@ n358605728|Rush Creek Church|36.5753|-89.0553|||Hickman|KY
 n358606946|Sassafras Ridge Church|36.5691|-89.3281|||Hickman|KY
 n358609517|Webbs Chapel|36.7687|-89.0251|||Arlington|KY
 n9091707017|St Eustachius Catholic Church|36.4277|-89.7037|catholic|200 West 4th Street|Portageville|MO|63873|(573) 379-5247|https://www.steustachiusparish.com/
+o102622471276529|Arlington United Methodist Church|36.7907|-89.0112|methodist||Arlington|KY|42021|(270) 655-5171|http://www.umc.org
+o103456756030866|People's Chapel Cme Church|36.0333|-89.4026||1319 Bose St|Dyersburg|TN|38024|(731) 286-4018|https://people-s-chapel-cme-church.hub.biz
+o103507481266607|First Baptist Church|36.4303|-89.6996|baptist|608 De Lisle Ave|Portageville|MO|63873|(573) 379-5340|http://www.firstbaptistchurchpineville.com
+o105099935200613|New Life Full Gospel Church|36.8113|-89.9701|pentecostal|13535 Co Rd 413|Dexter|MO|63841|(573) 614-4467
+o105742591793485|Mississippi Baptist Church|36.8483|-89.0571|baptist|3159 KY-123|Bardwell|KY|42023|(270) 628-3340
+o107780927533969|Cape First Of Sikeston|36.8977|-89.6000||1317 N Main St|Sikeston|MO|63801|(573) 471-4948|http://www.capefirst.org/ministries/sikestonfirst.htm
+o107839903642953|Ridgely Chapel Baptist Church|36.2709|-89.4844|baptist|552 Bishop St|Ridgely|TN|38080|(731) 264-9431|https://www.mapquest.com/.../ridgely-chapel-baptist-church-273445707
+o109139399820894|Healing Faith Family Worship|36.4319|-89.0824||2113 W Main St|Union City|TN|38261|(731) 599-9773
+o110066949445345|Calvary Christian Fellowship|36.9732|-89.0719||54 Linda Cir|Wickliffe|KY|42087|(270) 335-5331
+o110277253424476|Edith United Methodist Church|36.1118|-89.3828|methodist|3915 Millsfield Hwy|Dyersburg|TN|38024|(731) 287-9099
+o111100835697072|Full Gospel Church|36.7819|-89.3907|pentecostal|514 N Garfield St|East Prairie|MO|63845|(573) 649-2167|https://www.fullgospelep.com/
+o111319273343281|Malden 2nd General Baptist Church|36.5661|-89.9856|baptist|40928 Bernard Rd|Malden|MO|63863
+o111433223119797|Lilbourn General Baptist Church|36.5869|-89.6187|baptist|301 Roberts Ave|Lilbourn|MO|63862|(573) 688-2776
+o111730329734166|Samburg Baptist Church|36.3807|-89.3534|baptist|239 2nd Ave|Samburg|TN|38254|(731) 538-9237
+o112202576251534|Shiloh Missionary Baptist Church|36.4293|-89.0437|baptist|602 Melrose St|Union City|TN|38261|(731) 885-0069|https://shiloh-missionary-baptist-church-tn-1.hub.biz/
+o112303387735668|Clarkton First Presbyterian Church|36.4506|-89.9669|presbyterian|Main Street|Clarkton|MO|63837
+o112416312106619|Church of the Living God|36.4142|-89.0414||1211 S Miles Ave|Union City|TN|38261|(731) 599-9701|http://www.yellowpages.com/union-city-tn/anointed-church-of-the-living...
+o112641968840588|First Christian Church|36.7783|-89.3841|disciples|301 S Washington St|East Prairie|MO|63845|(573) 649-2193|http://www.fccep.org
+o112987131114973|New Bethel Church|36.4295|-89.6918||608 Foster Ave|Portageville|MO|63873|(573) 379-3720
+o113540199010623|Rock of Ages CME Church|36.3806|-89.4729||824 Lake St|Tiptonville|TN|38079|(731) 253-8134
+o114074122693139|St John M.B. Church #3|36.3808|-89.4717||908 Lake St|Tiptonville|TN|38079|(731) 253-8515
+o115671695889260|First Christian Church|36.4216|-89.0587|disciples|603 S 2nd St|Union City|TN|38261|(731) 885-0671|http://fcclife.me/
+o115803002348184|Northside Baptist Church|36.6796|-89.9671|baptist|1008 Front St|Bernie|MO|63822|(573) 293-5898
+o116046541600199|Church of Christ|36.6751|-89.9683|churchofchrist|608 N Oak St|Bernie|MO|63822|(573) 293-5620|http://www.berniechurchofchrist.com/
+o116135425014658|Living Waters|36.8774|-89.5942||328 W North St|Sikeston|MO|63801|(573) 472-4713|https://www.mapquest.com/.../business-sikeston/living-waters-8095626
+o116364110343605|Terra Nova Church|36.8815|-89.5678||1209 E Malone Ave|Sikeston|MO|63801|(573) 475-7505|http://www.goterranova.church/
+o118080228013195|Murray Lane Baptist Church|36.8666|-89.5991|baptist|807 W Murray Ln|Sikeston|MO|63801|(573) 471-0034|http://murraylane.org
+o118217362736825|First Baptist Church|36.4481|-89.9669|baptist|310 S Main St|Clarkton|MO|63837|(573) 448-3648|http://www.abc-usa.org
+o118265836244898|New Beginnings Church|36.7815|-89.3980||209 Powers St|East Prairie|MO|63845|(573) 360-0037|https://www.chamberofcommerce.com/.../30208431-new-beginnings-church
+o118951196798702|Pilgrim Rest Baptist Church|36.4289|-89.0488|baptist|720 E College St|Union City|TN|38261|(602) 258-0831
+o119676230114349|Life Changers Restoration Ministries|36.5855|-89.6126||601 S 5th St|Lilbourn|MO|63862|(573) 688-5277|https://share360.co/life-changers/
+o121095045432075|First Southern Baptist Church|36.5594|-89.9687|baptist|209 W Howard St|Malden|MO|63863|(573) 276-3807|http://www.FirstSouthernBaptist.com/
+o122197299914187|Portageville First Assembly of God|36.4398|-89.7014|pentecostal|558 W State Highway 162|Portageville|MO|63873|(573) 379-0289|http://agportageville.org
+o122535275115591|First Pentecostal Church|36.4333|-89.0856|pentecostal|2501 W Main St|Union City|TN|38261|(731) 599-2797|https://www.fpcunioncity.org/
+o124288182291035|First Presbyterian Church|36.5581|-89.9679|presbyterian|101 S Beckwith St|Malden|MO|63863|(573) 276-3631
+o124704753561134|Faith Fellowship Bible Way|36.7899|-89.9705||405 S One Mile Rd|Dexter|MO|63841|(573) 614-5424|https://faithfellowshipdex.wixsite.com/website
+o124900939744862|First General Baptist Church|36.7972|-89.9566|baptist|27 E Caster St|Dexter|MO|63841|(573) 624-8129|https://www.dexterchamber.com
+o125597972704823|Faith Pentecostal Church|36.0547|-89.8696|pentecostal||Holland|MO|63877|(479) 287-5275
+o126989539010860|Charleston, Missouri First Assembly Of God|36.9184|-89.3497|pentecostal|606 S Main St|Charleston|MO|63834|(573) 683-6381|https://youtube.com/@charlestonmofirstassemblyo7882
+o128019275100560|Mercy Seat Missionary Baptist Church|36.9205|-89.3538|baptist|415 W Marshall St|Charleston|MO|63834|(573) 683-4214|https://www.dandb.com/businessdirectory/mercyseatmissionarybaptist...
+o128934336323575|St Matthews Baptist Church|36.9204|-89.3513|baptist|503 S Franklin St|Charleston|MO|63834|(573) 683-4337|http://www.stmatthewsbc.org
+o12896768680998|Open Door Fellowship Outreach Ministries|36.8675|-89.6119||204 Jackson St|Sikeston|MO|63801|(573) 471-2500|http://www.yellowpages.com/sikeston-mo/mip/open-door-fellowship-481729025
+o129675571518458|Church of Jesus Christ|36.0939|-89.3811||120 Hamer Rd|Dyersburg|TN|38024||http://amybates23.wix.com/churchofjesuschrist
+o129829950362635|Oak Grove Baptist Church|36.7880|-89.0424|baptist|1349 Co Rd 1208|Arlington|KY|42021
+o129969543916024|Harvest Baptist Church|36.0949|-89.3927|baptist|544 Fuller Rd|Dyersburg|TN|38024|(731) 286-2400
+o130331585517268|Mount Pisgah Freewill Baptist Church|36.5913|-89.5233|baptist|300 Vandenvender Ave|New Madrid|MO|63869|(573) 748-7227|http://www.fwbquadstate.org
+o132280835394300|Bertrand United Methodist Church|36.9094|-89.4524|methodist|200 W Cedar St|Bertrand|MO|63823|(573) 380-3480
+o132530606043649|Peace Point Chapel|36.8756|-89.5807||503 E Kathleen St|Sikeston|MO|63801|(573) 471-8820|https://sikestonpeacepointchapelmo.adventistchurch.org/
+o134132140840371|Emmanuel Baptist Church|36.7976|-89.9712|baptist|401 N 1 Mile Rd|Dexter|MO|63841|(573) 624-7776|http://EBCDexter.org/
+o134300733330257|Matthews Church of Christ|36.7588|-89.5800|churchofchrist|302 E Main St|Matthews|MO|63867|(573) 481-9294
+o134761668457530|Cedar Street Missionary Church|36.2348|-89.7566||204 N Cedar St|Hayti|MO|63851|(573) 359-2526
+o135023202974503|The Freewill Church - “The Free Church”|36.8779|-89.5910|baptist||Sikeston|MO|||http://www.sikeston.org/churches/index.php
+o135819010678945|Faith Lutheran Church|36.4124|-89.0266|lutheran|2012 E Reelfoot Ave|Union City|TN|38261|(731) 885-9562|http://faithlutheranuc.org/
+o136949708240637|The Lighthouse|36.0819|-89.8321|pentecostal|303 S Walnut St|Steele|MO|63877|(870) 824-0354|http://www.alupcsteele.com
+o138080859780820|Bardwell Christian Church|36.8696|-89.0087|baptist|HIGHWAY 51|Bardwell|KY|42023|(270) 628-3861|http://disciples.org/find-congregation
+o138507656590132|Denton Assembly of God|36.0866|-89.8715|pentecostal|21 County Highway 466|Steele|MO|63877|(573) 695-3667|http://www.ag.org
+o140146408230618|Hornbeak Pentecostal Church|36.3368|-89.3039|pentecostal|258 W Main St|Hornbeak|TN|38232|(731) 446-0073|http://www.hornbeak.org/
+o140629193303159|Gideon Church of Christ|36.4595|-89.9172|churchofchrist|401 N Walker Ave|Gideon|MO|63848|(573) 448-3777|http://www.church-of-christ.org/
+o140724001213442|Wardell Baptist Church|36.2366|-89.7429|baptist|815 E Reed St|Hayti|MO|63851|(573) 628-3317
+o142349298676097|Holy Hills Baptist Church|36.0394|-89.4135|baptist|1975 Brewer Rd|Dyersburg|TN|38024|(731) 285-9432
+o143423760187982|New Beginnings Fellowship|36.8857|-89.5251||720 David Ln|Sikeston|MO|63801|(573) 475-8155|http://www.newbeginningsfellowship.com
+o143871552876685|First Baptist Church Parsonage|36.2322|-89.7515|baptist|100 E Main St|Hayti|MO|63851|(573) 359-0151
+o144680031531895|Harvest Assembly Of God|36.8117|-89.8598|pentecostal|209 Trotter St|Essex|MO|63846|(573) 283-5577|http://www.ag.org/
+o144801878610508|Bernie General Baptist Pantry|36.6703|-89.9647|baptist|201 Flemming St|Bernie|MO|63822|(573) 293-4714
+o144933580066388|Second Half Ministry|36.8696|-89.5525||110 County Line Rd|Sikeston|MO|63801|(573) 703-2806|http://secondhalfministry.org/
+o145712225583094|Seventh-day Adventist Church|36.0574|-89.4017|adventist|2355 Henry St|Dyersburg|TN|38024|(731) 285-4350|http://dyersburgtn.adventistchurch.org/
+o146020439579063|Agape Worship Center|36.2354|-89.7492||Rr 1 1041|Hayti|MO|63851|(573) 359-2695
+o146627862196258|Bethel Missionary Baptist Church|36.8876|-89.5740|baptist|128 5th St|Sikeston|MO|63801|(573) 471-3750
+o146791477427623|Morehouse Assembly of God|36.8483|-89.6874|pentecostal|106 N Scott St|Morehouse|MO|63868|(573) 667-5660|http://www.ag.org/
+o148603180993410|Cumberland Presbyterian Church|36.2020|-89.0143|presbyterian|301 W College St|Kenton|TN|38233|(731) 749-5600|http://www.cumberlandchurch.com
+o150283828202381|Divine Holiness|36.1786|-89.6502|pentecostal|1109 E 18th St|Caruthersville|MO|63830|(573) 333-4099|http://www.divineholiness.org
+o150321453399205|Eglise du Nazaréen El-Shaddai|36.2361|-89.7704||146 N Martin Luther King Dr|Hayti|MO|63851||https://youtube.com/@eglisedunazareenel-shaddai
+o150550626740482|Wardell Baptist Church|36.3509|-89.8193|baptist|104 Church St|Wardell|MO|63879|(573) 628-3317
+o150813660104886|Fellowship Baptist Church|36.8763|-89.5578|baptist|1801 Ables Rd|Sikeston|MO|63801|(573) 471-2778|https://www.youtube.com/channel/UCTCQOtaHTnxgDbJ3tM5NUdw
+o150870427967043|First Baptist Church|36.8838|-89.9302|baptist|201 Center St|Bloomfield|MO|63825|(573) 568-3400|http://fbcbloomfield.net/index.htm
+o151798990651008|Nelson Memorial United Methodist Church|36.7775|-89.3828|methodist|106 E Washington St|East Prairie|MO|63845|(573) 649-3969|http://www.umc.org
+o152570348870402|Miner Baptist Church|36.8994|-89.5381|baptist|416 State Hwy H|Miner|MO|63801|(573) 471-1331|http://minerbaptist.org/
+o154131778579514|Essex Methodist Church|36.8126|-89.8638|methodist|110 Darby St|Essex|MO|63846|(573) 421-0373
+o15441272976763|Stanfield General Baptist Church|36.4487|-89.9192|baptist|608 Gideon Ave|Gideon|MO|63848|(573) 448-5296
+o154774306184034|Apostolic Tabernacle|36.4530|-89.9196|pentecostal|301 S Main St|Gideon|MO|63848|(682) 561-8335
+o15487519541446|Temple of God's Glory|36.4307|-89.7013||106 E 7th St|Portageville|MO|63873|(573) 379-5530|https://www.mapquest.com/.../temple-of-gods-glory-8101209
+o156034131203753|Nebo Church|36.1054|-89.1377||390 Nebo Yorkville Road|Newbern|TN|38059
+o156668733862379|Christian Sabbath Assembly|36.0416|-89.3706||1300 W Schaffer St|Dyersburg|TN|38024|(731) 777-1047|http://www.dyersburgchurch.com/
+o158319931386869|Gospel Assembly Church|36.8820|-89.5578||228 Missouri Ave|Sikeston|MO|63801|(573) 471-2698|http://gospelassembly.org
+o158331236609955|Church Avenue Partners|36.0351|-89.3874||310 N Church Ave|Dyersburg|TN|38024|(731) 285-3204|http://metlife.com
+o158771503502747|Perry Chapel AME Church|36.9195|-89.3555|methodist|510 Sy Williams Blvd|Charleston|MO|63834|(573) 683-2770|http://www.perrychapelame.org/
+o158777580029285|Bernie United Methodist Church|36.6693|-89.9703|methodist|307 W Main Ave|Bernie|MO|63822|(573) 293-5685|http://www.umc.org/
+o161053066624239|First Christian Church|36.8883|-89.5821|disciples|1006 N Main St|Sikeston|MO|63801|(573) 471-3613|http://fccsikeston.com/
+o162631199452934|Blessed Assurance Ministries|36.7774|-89.3873||108 Shannon St|East Prairie|MO|63845|(573) 233-4803
+o164483243514229|Cobb Chapel United Methodist|36.3711|-89.2946|methodist|1310 N Shawtown Rd|Hornbeak|TN|38232|(731) 536-5832
+o16448833698403|TRUE Gospel Baptist Church|36.4301|-89.0446|baptist|700 Greenwood St|Union City|TN|38261|(731) 885-9840|http://www.truegospelbaptist.com
+o164585115498760|New Life New Beginning WOC|36.8788|-89.5838||508 E Center St|Sikeston|MO|63801|(573) 838-4718|http://www.nlibu.org/
+o165755639782860|Miracle Temple Church of God in Christ|36.3350|-89.8226|pentecostal|313 N Roosevelt St|Homestown|MO|63879
+o165786523621847|Tucker Street Church|36.0374|-89.3906||454 Tucker St|Dyersburg|TN|38024|(731) 286-0864
+o166124264915726|Open Door Church of God in Christ|36.0353|-89.4060|pentecostal|1582 Forrest St|Dyersburg|TN|38024|(731) 478-4740|http://opendoorcogic.moonfruit.com/
+o16744083514697|St James General Baptist|36.7686|-89.3839|baptist|107 Truman St|East Prairie|MO|63845|(573) 649-2089
+o167832126400602|Garden Ridge General Baptist Church|36.9643|-89.7861|baptist|27161 State Highway Y E|Bell City|MO|63735
+o168284118035826|Victory Baptist Church|36.7831|-89.3944|baptist|725 W Washington St|East Prairie|MO|63845|(573) 683-1007|http://victorybaptistchurch80.placeweb.site
+o168743826387534|Risen Church|36.7985|-89.9564||25 E Saint Francis St|Dexter|MO|63841|(573) 624-4641|http://www.wearerisen.org/
+o16878297945134|Hayti First United Methodist|36.2341|-89.7495|methodist|206 E Washington St|Hayti|MO|63851|(573) 359-1599
+o170318796221079|Faithway Baptist Church Troy, TN|36.3440|-89.1523|baptist|715 N US Highway 51|Troy|TN|38260|(731) 589-1050
+o170903710532010|New Jerusalem Temple|36.0404|-89.4052||1450 Upper Finley Rd|Dyersburg|TN|38024|(731) 882-1870|https://www.njtministries.org/
+o171090953022931|Lake Road Baptist Church|36.4408|-89.1215|baptist||Union City|TN|38261|(731) 885-0660
+o172091843485074|Church of Jesus Christ|36.1653|-89.2613||3301 Sharpsferry Rd|Newbern|TN|38059|(731) 627-2222|http://thechurchofjesuschrist.net
+o172137297324371|Free Will Bapt Church|36.6639|-89.9852||3348 Kay Dr|Bernie|MO|63822|(573) 276-3448
+o172235980899357|Friendship Baptist Church|36.8088|-89.9796|baptist|13437 Plaza Heights Ave|Dexter|MO|63841|(573) 624-6525
+o173261344411573|Junction Church of God|36.0354|-89.4999|pentecostal|62 Richwood Rd|Finley|TN|38030|(731) 285-1473|http://www.junction-church.com/
+o173871651518240|Glory of God Church of God In Christ|36.8712|-89.5848|pentecostal|219 Edmondson St|Sikeston|MO|63801|(573) 471-4200
+o174130736133401|Victory Baptist Church|36.9482|-89.0489|baptist|2456 Mayfield Rd|Wickliffe|KY|42087|(270) 335-5475|http://vb.org
+o175392824966447|Faith Missionary Baptist Church in Wickliffe|36.9760|-89.0857|baptist|585 Barlow Ln|Bedford|IN|47421|(765) 449-3750|http://www.fbclafayette.org/
+o176337894745308|Green Memorial COGIC|36.8702|-89.6062|pentecostal|113 Clayton Ave|Sikeston|MO|63801|(573) 471-7134|https://green-memorial-church-of-god-in-christ.hub.biz
+o176733937127301|Independent Free Holiness Church|36.0434|-89.4152|pentecostal|087 094.03|Dyersburg|TN|38024|(731) 285-0969
+o178488978487650|Pleasant Grove Missionary Baptist Church II|36.3940|-89.6515|baptist|1240 N State Highway K|Portageville|MO|63873|(573) 379-9797
+o178636670642233|Southern Baptist minister|36.4013|-89.7618|baptist||Portageville|MO||(573) 714-7368
+o178711717237752|The Assembly Church|36.8793|-89.9147|pentecostal|20034 State Hwy E|Bloomfield|MO|63825|(573) 568-3714|http://theassemblychurch.com/
+o178840336720290|Cottonwood Baptist Church|36.2632|-89.4756|baptist|125 Gratio Rd|Ridgely|TN|38080|(731) 264-9623|https://cottonwood-baptist-church.hub.biz/
+o179339154139882|Tiptonville Church of Christ|36.3781|-89.4795|churchofchrist|515 Church St|Tiptonville|TN|38079|(731) 253-6895|http://www.martinchurchofchrist.org
+o180565556674013|Portageville United Methodist|36.4286|-89.7008|methodist|110 E 5th St|Portageville|MO|63873|(573) 379-3603|http://athensfirstumc.org/
+o180708626803793|Lake Girardeau Assembly Of God Church|36.8632|-89.5835|pentecostal|4581 State Highway U|Whitewater|MO|63785||http://www.ag.org/
+o181314242701595|New Madrid United Methodist|36.5863|-89.5297|methodist|627 Mill St #623|New Madrid|MO|63869|(573) 748-5168|http://www.new-madrid.mo.us/
+o18132690098244|Wardell Church of The Nazarene|36.3573|-89.8150|nazarene|W Broad St|Wardell|MO|63879
+o18165636573783|Zion Grove Missionary Baptist Church|36.5683|-89.9602|baptist|708 Goldsmith St|Malden|MO|63863|(573) 276-5402
+o182074758330638|Vine Street Church of Christ|36.4267|-89.0481|churchofchrist|804 E Vine St|Union City|TN|38261|(731) 885-0606|http://www.church-of-christ.org
+o182565523625920|Travelers Rest Missionary Baptist|36.8745|-89.6074|baptist|224 Alabama St|Sikeston|MO|63801|(573) 471-8921|https://travelers-rest-missionary-baptist-church-mo-1.hub.biz/
+o183748444312377|Thomas Chapel CME Methodist|36.5683|-89.1790|methodist|1207 7th St|Hickman|KY|42050|(270) 236-9538|http://en.wikipedia.org/wiki/Thomas_Chapel_C.M.E._Church
+o183868623888058|First Christian Church|36.5606|-89.9661|disciples|214 N Madison St|Malden|MO|63863|(573) 276-2604|http://fcclife.me/
+o185245426646713|Greater Vision Church|36.3333|-89.1560||701 S Mary Jane St|Troy|TN|38260|(731) 536-6388|https://www.flickr.com/photos/creativeartsgvc/
+o185295139382347|Crossroads Worship Center|36.1757|-89.8259||4238 State Hwy J|Steele|MO|63826|(573) 757-9680
+o185603790611721|The Sanctuary of Southeast Missouri|36.9010|-89.6001||1506 N Main St|Sikeston|MO|63801|(573) 471-5334|https://www.youtube.com/@sanctuarysemo
+o18578331966718|Christ Apostolic Church of Bloomfield|36.8843|-89.9294|pentecostal|304 S Prairie St|Bloomfield|MO|63825
+o186579900868595|Nelson Memorial United Methodist Church|36.1771|-89.6713|methodist|106 East Washington Street|Caruthersville|MO|63845|(573) 649-3969
+o187196294823452|Concordia Lutheran Church|36.8863|-89.5892|lutheran|836 Park Ave|Sikeston|MO|63801|(573) 471-5842|https://theconcordminute.substack.com/
+o187774553763416|Church Malden First Assembly Of God|36.5708|-89.9664|pentecostal|403 Johnson St|Malden|MO|63863||http://www.ag.org/
+o188005423511824|PVGBC|36.5521|-89.8221||201 Missouri St|Risco|MO|63874|(573) 521-0377|http://www.pvgbc.church/
+o18863438341670|St John M.B. Church|36.1190|-89.2644|baptist|505 N Monroe St|Newbern|TN|38059|(731) 627-0247
+o189487516553777|Newbern Cumberland Presbyterian Church|36.1139|-89.2593|presbyterian|310 E Main St|Newbern|TN|38059|(731) 627-3646|http://cumberlandchurch.com
+o189847889129048|Engage Church Bloomfield|36.8936|-89.9324|baptist|501 Christian Dr|Bloomfield|MO|63825|(573) 568-3494|http://engagebloomfield.com/
+o189969831990329|Mount Calvary Missionary Baptist Church|36.8898|-89.5295|baptist|194 S Interstate Dr|Miner|MO|63801|(573) 471-3742|http://abaptist.org
+o190502627579354|Progressive Church of God In Christ|36.1792|-89.6581|pentecostal|513 E 18th St|Caruthersville|MO|63830|(573) 333-4948
+o191604576680135|Shiloh Baptist Church|36.9195|-89.3538|baptist|612 S Locust St|Charleston|MO|63834|(573) 683-3395|http://www.shilohbaptistchurch.net
+o192706249209079|NorthLake Church of God|36.3805|-89.4576|pentecostal|165 Keystone Dr|Tiptonville|TN|38079|(731) 442-9009
+o195115642727223|Wickliffe Baptist Church|36.9664|-89.0887|baptist|411 Tennessee St|Wickliffe|KY|42087|(270) 335-3598
+o195248439848121|Love & Truth Church|36.0399|-89.4109||475 US-51|Dyersburg|TN|38024|(731) 334-5572|https://solo.to/ltdyersburg
+o195412949266530|Parma First Baptist Church|36.6154|-89.8155|baptist|302 N East St|Parma|MO|63870|(573) 357-4581
+o195470801600863|Christian Tabernacle|36.8674|-89.5463||405 Lynual St # 60|Sikeston|MO|63801|(573) 472-3433
+o1963263163933|New Madrid Pentecostal Church|36.5863|-89.5361|pentecostal|1031 Mill St|New Madrid|MO|63869|(573) 748-5315
+o196361675780723|First Baptist Church Risco|36.5512|-89.8194|baptist|200 Alexander Ave|Risco|MO|63874|(573) 396-5557
+o196777523848083|First Baptist Church|36.7837|-89.3893|baptist|205 Pearl St|East Prairie|MO|63845|(573) 649-5781|https://www.fbceastprairie.org/
+o197212194852646|Steele Church of Christ|36.0861|-89.8322|churchofchrist|301 W Main St|Steele|MO|63877|(816) 317-5992|http://www.steelechurch.com/
+o19768524904088|Smith Avenue Church of God|36.8858|-89.5768|pentecostal|420 Smith Ave|Sikeston|MO|63801|(573) 471-0209|http://refinersfiremedia.com/
+o198289162784499|The Church of Jesus Christ Congregational|36.2288|-89.7722|ucc|540 Braggadocio Rd|Hayti|MO|63851|(573) 359-2685
+o198588291412244|Pilgrims Rest Missionary Baptist|36.5882|-89.6095|baptist|404 Ewing St|Lilbourn|MO|63862|(573) 688-2750
+o201602479051811|Cornerstone Baptist Church|36.9089|-89.4546|baptist|307 W Cedar St|Bertrand|MO|63823|(573) 427-9603|https://www.instagram.com/bertrand.cornerstone307/
+o202107235658947|Vision's Community Baptist Church Union City TN|36.4249|-89.0398|baptist|403 N Miles Ave|Union City|TN|38261|(731) 335-4538
+o202385024117441|The City of Growth|36.5731|-89.1686||205 Bernal Ave|Hickman|KY|42050
+o203342384248105|Liberty Hill Church|36.7956|-89.9579||12760 County Road 420|Dexter|MO|63841|(573) 568-3488|http://www.libertyhill.church/
+o205178474768359|Steele First Assembly of God|36.0822|-89.8279|pentecostal|300 E Main St|Steele|MO|63877|(573) 695-4541|http://www.steelefirstassembly.org/
+o20569216615949|FBC Bragg City|36.2689|-89.9117||151 W 2nd St|Bragg City|MO|63827|(573) 479-9981
+o206713463333846|First Baptist Church|36.5924|-89.6132|baptist|100 Dawson Ave|Lilbourn|MO|63862|(573) 688-2552|http://www.abc-usa.org
+o207340201772408|Kimball Baptist Church|36.5543|-89.9662|baptist|408 S Madison St|Malden|MO|63863|(573) 276-2785
+o208014259454002|Church Grove Baptist Church|36.0961|-89.2998|baptist|1060 W Main St|Newbern|TN|38059|(731) 377-9919
+o208632085763887|Community Bible Church of Union City Tennessee|36.4125|-89.0527|nondenom|1413 S Home St|Union City|TN|38261|(731) 507-0448|http://www.cbcuc.com/
+o209044129381527|Friendship MB Church, Marston, MO 63866|36.5898|-89.6078||200 E. Pecan Street|Lilbourn|MO|63866|(573) 326-0062
+o209987557739363|United Methodist Church|36.5606|-89.9680|methodist|201 W Park St|Malden|MO|63863|(573) 276-3236
+o210689515253949|New Covenant Christian Fellowship Ministries|36.8726|-89.5990||205 S West St|Sikeston|MO|63801|(573) 475-9326
+o210768724509710|Dimension Church|36.7994|-89.9521||1624 W Business US Highway 60|Dexter|MO|63841||http://www.dimension.church/
+o21282267393555|Living Stone Baptist Church|36.4354|-89.7104|baptist|514 W 12th St|Portageville|MO|63873|(573) 379-2400|http://www.livingstonebaptist.org/
+o214403728394678|River of Life Church Ridgely Tn|36.2644|-89.4828|churchofchrist|429 Lake St|Ridgely|TN|38080|(731) 264-5813|http://www.church-of-christ.org
+o215391486306890|St Paul's Episcopal Church|36.8901|-89.5849|episcopal|1010 N Main St|Sikeston|MO|63801|(573) 471-2680|https://sites.google.com/view/stpaulsepiscopalchurch/home
+o215980020037197|River Of Life Worship Center|36.5805|-89.9708||1601 N Douglass St|Malden|MO|63863
+o216473664122679|First Assembly of God|36.7869|-89.9726|pentecostal|911 Brown Pilot Ln|Dexter|MO|63841|(573) 624-3553|http://dexterfirstassembly.org
+o216782600488969|First Church of God|36.4287|-89.6993|pentecostal|500 King Ave|Portageville|MO|63873|(573) 379-5515|https://www.portagevillefcog.org/
+o217056034714196|New Deliverance Praise and Worship Center|36.8725|-89.5999|pentecostal|817 W Malone Ave|Sikeston|MO|63801|(573) 471-1533
+o217212009584294|Greater Victory Free Will Baptist Church|36.4332|-89.0480|baptist|800 E Todd St|Union City|TN|38261|(731) 884-8900|http://www.victoryhonda.com
+o218390426142006|Yorkville Ch of Christ Res|36.0755|-89.1203||189 Nebo Yorkville Rd|Dyer|TN|38330|(731) 643-6270
+o219914377908813|JY Church of God|36.4353|-89.7092|pentecostal|506 W 12th St Apt 2|Portageville|MO|63873|(573) 379-3554
+o220205345332466|Dyersburg Church of God of Prophecy|36.0404|-89.4068|pentecostal|1620 Upper Finley Rd|Dyersburg|TN|38024||http://fordyersburg.com/
+o220282713558411|United Pentecostal Church of Tiptonville|36.3723|-89.4351|pentecostal|1590 Lake Dr|Tiptonville|TN|38079
+o220513312284523|Mt Olive Baptist|36.5952|-89.5245|baptist|315 Missouri Ave|New Madrid|MO|63869|(573) 748-2081|http://mtolivebc.org
+o221076029170740|Stoklan Dr Christian Church|36.5795|-89.9755||1501 Stokelan Dr|Malden|MO|63863|(573) 276-2343|http://www.stokelandrive.com
+o221262023488794|Reelfoot Baptist Church|36.4590|-89.2338|baptist|1926 W Highway 22|Troy|TN|38260|(731) 885-2170|https://www.arkwebshost.com
+o22244660802254|Trinity Baptist Church|36.9008|-89.5986|baptist|1506 N Main|Sikeston|MO|63801|(573) 471-9435|http://www.tbcsikeston.com
+o223764996910430|Bible Baptist Church|36.3790|-89.1156|baptist|1397 US-51|Union City|TN|38261|(901) 485-0461
+o224129576014421|Calvery Indp Baptist Church|36.3022|-89.3899|baptist|6665 Push Rd|Hornbeak|TN|38232|(731) 538-3508
+o224160949940881|Spirit & Truth Worship Center|36.8823|-89.9255||309 Idalia Rd|Bloomfield|MO|63825|(573) 624-0419
+o2242277172974|New Prayer of Deliverance Ministries|36.5938|-89.5242|pentecostal|314 Tennessee Ave|New Madrid|MO|63869
+o224415809393753|Columbus Baptist Church|36.7595|-89.1044|baptist|1475 Polk Cir|Columbus|KY|42032|(270) 677-9023
+o224500236189242|Grace Bible Fellowship|36.8764|-89.6036|nondenom|330 Petty St|Sikeston|MO|63801|(573) 471-9435|http://GBFSIKESTON.COM/
+o225827327507737|Kenton Church of Christ|36.2012|-89.0141|churchofchrist|301 W Church St|Kenton|TN|38233|(731) 749-5804
+o226806110402149|United Voice of Zion|36.5962|-89.9698||2780 N Douglass St|Malden|MO|63863||http://voz4him.com/
+o226905769025922|Grace Presbyterian Church PCA|36.3391|-89.1637|presbyterian|123 N Main St|Troy|TN|38260
+o228605832395902|First Street Church of Christ|36.4275|-89.0568|churchofchrist|225 N 1st St|Union City|TN|38261|(731) 884-0861
+o231487786415181|The Way|36.0573|-89.3974||857 US-51 BYP|Dyersburg|TN|38024|(731) 285-2303|http://twlife.org/
+o23274616069939|True Light Church of Yah|36.2276|-89.7490||712 S 3rd St|Hayti|MO|63851|(573) 328-2255
+o233552025564392|New Hope Ministries and Resource|36.8747|-89.5987||124 N West St|Sikeston|MO|63801|(573) 471-5314
+o235233042488782|First Baptist Church|36.8894|-89.5872|baptist|1101 N Main St|Sikeston|MO|63801|(573) 471-4122|http://www.fbcsikeston.org/
+o235777293633626|St Paul Bapist Church Homestown Mo|36.3340|-89.8261|||Homestown|MO
+o236320275281465|Living Water Worship Center|36.8764|-89.9269||18094 State Highway 25|Bloomfield|MO|63825|(573) 568-4276|https://livingwaterworship.wixsite.com/lwwc/photos
+o236556510119737|Center United Methodist Church|36.0831|-89.1850|methodist|3900 Edgewood Rd|Newbern|TN|38059|(731) 571-2331
+o236796444028543|SBC Kids|36.4360|-89.0657||831 Everett Blvd|Union City|TN|38261||http://www.secondbaptistuc.com/
+o238368371521783|Beech Grove Baptist Church-Viar Community|36.0168|-89.3252|baptist|780 Viar Rd|Dyersburg|TN|38024
+o238857816189255|Parsonage Trinity Umc|36.8904|-89.9303|methodist|608 N Spring St|Bloomfield|MO|63825|(573) 568-3581
+o239372495409495|Lighthouse Church|36.8152|-89.9394||18555 Lighthouse Dr|Dexter|MO|63841|(573) 624-2500|http://www.lhcdexter.com/
+o241240668439078|Caruthersville First Pentecostal Church of God|36.2050|-89.6825|pentecostal|222 Co Rd 351|Caruthersville|MO|63830|(573) 333-1693|http://www.pcg.org
+o24228989748173|Renovatus Church|36.0328|-89.3846||@ TCC|Dyersburg|TN|38024|(731) 445-8449|http://www.renovatus.org/
+o243730952006824|Mile City Christian|36.7955|-89.9651||515 W Market St c|Dexter|MO|63841|(573) 820-1022
+o244892388168227|New Beginning Christian Outreach|36.6203|-89.9695||43382 MO-25|Malden|MO|63863
+o245109981483391|Arlington First Baptist Church|36.7885|-89.0155|baptist|129 KY-80|Arlington|KY|42021|(270) 655-5413|https://liinks.co/arlington.first.baptist
+o245327384840232|Faith Pentecostal Church|36.0830|-89.8347|pentecostal|312 Central St|Steele|MO|63877|(573) 695-4956
+o245801508647991|Essex First Baptist Church|36.8134|-89.8640|baptist|110 Brandon St|Essex|MO|63846|(573) 614-0922|http://www.firstbaptistessex.org
+o247096680518637|St. Paul Missionary Baptist Church|36.2005|-89.0124|baptist|306 Tilghman St|Kenton|TN|38233|(731) 749-9749|https://st-paul-missionary-baptist-church-tn.hub.biz/
+o247809235401908|Zion Rock Baptist Church|36.4240|-89.6954|baptist|508 Haynes Dr|Portageville|MO|63873|(573) 379-2001
+o248292776460179|Our Redeemer Lutheran Church|36.4270|-89.0566|lutheran|203 N 1st St # 1|Union City|TN|38261|(731) 885-2747
+o249056372676592|First Christian Church|36.7929|-89.9539|disciples|224 E Stoddard St|Dexter|MO|63841|(573) 624-4341
+o249177189609445|Twelfth Street Baptist Church|36.1828|-89.6568|baptist|410 E 12th St|Caruthersville|MO|63830|(573) 333-5201
+o251539908874653|Main Street Church of Christ|36.3331|-89.1674|churchofchrist|508 S Main St|Troy|TN|38260|(731) 536-4328|http://mainstreetchurchofchrist.org
+o251929326098124|Assembly of God Church|36.9594|-89.4295|pentecostal|418 State Highway 77|Charleston|MO|63834|(573) 675-3246|http://www.ag.org
+o253846685324670|First United Methodist Church|36.3786|-89.4783|methodist|536 Church St|Tiptonville|TN|38079|(731) 253-7414|http://fumcshelbyville.wordpress.com
+o2545472675453|Mount Zion Missionary Baptist|36.2300|-89.7698|baptist|410 Rapoport St|Hayti|MO|63851|(573) 359-2581
+o254757174765774|Remnant house|36.5953|-89.6156||299 Main St|Lilbourn|MO|63862||http://remnanthouselilbourn.com/
+o255406922545058|St John #3 Missionary Baptist Church|36.3732|-89.4779|baptist|Lake Str|Tiptonville|TN|38079
+o255826451792730|Church Eastside Spiritual|36.2342|-89.7553||416 W Washington St|Hayti|MO|63851|(573) 359-2387
+o256426531284938|Broadmoor Church of Christ|36.2063|-89.4617|churchofchrist|13159 TN-78|Ridgely|TN|38080
+o256784142670759|Union City First Assembly|36.4185|-89.0578|pentecostal||Union City|TN
+o257193451732795|Samburg Pentecostal Church|36.3783|-89.3584|pentecostal|5672 W Hwy 22|Samburg|TN|38232|(731) 445-1231
+o257894355386223|New Womack Temple CME Church|36.0422|-89.3651||922 Lewis Ave|Dyersburg|TN|38024|(731) 286-4140|https://the-new-womack-temple-cme-church.hub.biz
+o258020760709492|Fairview Baptist Church of Newbern, TN|36.1659|-89.2960|baptist|4756 Biffle Rd|Newbern|TN|38059|(731) 445-8895|http://www.churchfinder.com/churches/tn/newbern/fairview-baptist-church
+o259107562923946|St Ann Catholic Church|36.5612|-89.9705|catholic|304 N Douglass St|Malden|MO|63863|(573) 328-4544|http://dioscg.org/index.php/about/diocesan-history/st-ann-parish-malden-mo
+o260163427928024|Life Church|36.8622|-89.5844||951 S Kingshighway|Sikeston|MO|63801|(573) 471-6020
+o260304916977639|Parr Avenue Church of Christ|36.0591|-89.3797|churchofchrist|2482 Parr Ave|Dyersburg|TN|38024|(731) 285-4341|http://parravechurchofchrist.com/
+o260651634943006|Church of Christ|36.3513|-89.8143|churchofchrist|114 Maple St|Wardell|MO|63879|(573) 628-3699|http://www.church-of-christ.org
+o2610544265915|Pleasant Hill MB|36.5711|-89.1852|baptist|903 Moscow Ave|Hickman|KY|42050|(270) 236-9233
+o262916703466036|Brown Chapel AME Church|36.4286|-89.0481|methodist|801 E College St|Union City|TN|38261|(731) 885-2675|http://brownchapel.weebly.com/
+o263979104741476|Morning Glory Covenant Ministry|36.2360|-89.7593||217 N Pemiscot St|Hayti|MO|63851|(573) 752-1180
+o264069876742905|Evergreen Missionary Baptist Church|36.5191|-89.6063|baptist|500 E Elm St|Marston|MO|63866|(573) 643-2786
+o264663761588008|Right Path Ministries|36.4148|-89.0517||1215 S Home St|Union City|TN|38261|(270) 254-0673|http://rightpath-uctn.webs.com/
+o265277979702525|Christian Chapel Church of Christ|36.2229|-89.0446|churchofchrist|3382 Concord Rd|Kenton|TN|38233|(731) 749-5512
+o265606920552046|Spoonerville Baptist Church|36.5500|-89.9725|baptist|801 Ohio St|Malden|MO|63863|(573) 281-2381
+o266798745896949|St. John's Missionary Baptist Church|36.8739|-89.6043|baptist|232 Westgate St|Sikeston|MO|63801|(573) 471-1855
+o267140277313460|Bethel Assembly of God Church|36.4528|-89.9184|pentecostal|301 Gideon Ave|Gideon|MO|63848|(573) 448-3934|http://www.ag.org
+o26733291009905|New Life Ministries of Union City|36.4300|-89.0443||701 Greenwood St|Union City|TN|38261|(731) 335-5161
+o267339309899189|Troy Church of Christ|36.3473|-89.1459|churchofchrist|1215 US-51|Troy|TN|38260|(731) 536-4611|http://www.troycofc.com/
+o267441016314064|Samburg Assembly of God|36.3821|-89.3517|pentecostal|253 N Reelfoot Ave|Hornbeak|TN|38232|(731) 538-9820
+o268024199261144|Remnant Ministries|36.5866|-89.9709||1905 Narvel Felts Dr|Malden|MO|63863|(573) 281-8647
+o270156205003258|Unity Full Gospel Church|36.6827|-89.9669|pentecostal|1116 N Drake St|Bernie|MO|63822|(573) 293-6599|http://paypal.me/Biblewaybernie
+o270226772291601|Parma Church of God|36.6105|-89.8174|pentecostal|401 S Broad St|Parma|MO|63870|(573) 357-2066|https://www.parmacog.org/
+o272318215145617|Wesley United Methodist Church|36.8760|-89.5721|methodist|600 Pine St|Sikeston|MO|63801|(573) 471-0384|http://umc.org/
+o274340665542701|Kenton United Methodist Church|36.2021|-89.0138|methodist|207 W College St|Kenton|TN|38233|(731) 446-2208
+o274462390855309|Vanduser church of Christ|36.9917|-89.6637|churchofchrist|5965 State Rte Z|Sikeston|MO|63801|(573) 472-1819
+o27607220691586|Jesus True Deliverance Ministries|36.1791|-89.6556|pentecostal|701 E 18th St|Caruthersville|MO|63830|(573) 333-1670
+o276204616371177|West End Baptist Church|36.8733|-89.6006|baptist|1004 Maud St|Sikeston|MO|63801|(573) 471-7157|https://west-end-missionary-baptist-church.hub.biz/
+o277400151927854|Southeast Missouri Community Church|36.6080|-89.9702|nondenom|40413 MO-25|Malden|MO|63863|(573) 276-8799|http://www.semocc.com/
+o277705057223959|First General Baptist Church|36.5796|-89.9731|baptist|601 Barrett Dr|Malden|MO|63863|(573) 276-3354|http://1GBMalden.org/
+o278006607894116|Sweet Prospect General Baptist Church|36.7936|-89.9424|baptist|1201 E Elk St|Dexter|MO|63841|(870) 634-6300|http://www.sweetprospectgbc.blogspot.com
+o27955525382262|Bethel Church of God In Christ|36.4303|-89.0478|pentecostal|805 E Gibbs St|Union City|TN|38261|(731) 885-0312|http://www.greaterbethelcogic.com/
+o280661823536122|Greater Love Apostolic Church|36.1099|-89.2780|pentecostal|Newbern|Newbern|TN|38059|(731) 334-0395
+o29403517300254|The Free Church|36.8760|-89.5837||338 Matthews Ave|Sikeston|MO|63801|(573) 475-9245
+o29761769145472|Cornerstone Baptist Church|36.8749|-89.5900|baptist|127 W Trotter St|Sikeston|MO|63801|(573) 471-5054|http://cbcofsikeston.com/page12.php
+o30200437815341|Compassion Church|36.8898|-89.5354||100 Outlet Dr|Sikeston|MO|63801|(573) 258-8990|http://www.compassionchurch.cc/sikeston
+o30743018049163|Central Church of Christ|36.1630|-89.6706|churchofchrist|3501 Playground Rd|Caruthersville|MO|63830|(573) 333-2275|https://www.church-of-christ.org
+o31264255339657|Macedonia Missionary Baptist Church|36.5658|-89.9616|baptist|700 N Edwards St|Malden|MO|63863|(573) 276-5970|http://www.macedoniamissionarybaptistchurch.com
+o31399882513535|Iglesia Juan 3:16 AD|36.4330|-89.0466||1002 N Clover St|Union City|TN|38261||http://www.churchomania.com/church/689362334484645/Iglesia+Juan+3:16+AD|||es
+o34026732089921|Hunter Memorial First Presbyterian Church|36.8852|-89.5956|presbyterian|723 Allen Blvd|Sikeston|MO|63801|(573) 471-3267
+o35751646109090|First Baptist Church|36.2616|-89.4873|baptist|300 S Main St|Ridgely|TN|38080|(731) 264-5972
+o36061284004086|Warehouse Church|36.0317|-89.3773||730 E Court St|Dyersburg|TN|38024|(731) 285-4503|https://www.warehouse-church.org/
+o36940501555055|Anchor Church of Union City|36.4318|-89.0832||2219 W Main St|Union City|TN|38261|(731) 592-2655
+o37051035723714|The Church of Jesus Christ Dyersburg|36.0352|-89.3623||1825 Cumberland St|Dyersburg|TN|38024
+o38369162377394|Charleston Church of Christ|36.9150|-89.3385|churchofchrist|701 S 9th St|Charleston|MO|63834|(573) 620-3594
+o3855854314482|Willingham Memorial Baptist Church|36.2820|-89.4609|baptist|435 Madie Thompson Rd|Ridgely|TN|38080|(731) 907-0587|https://linktr.ee/wmbc38080
+o38827314565218|Tanner Street Church of God|36.8812|-89.5819|pentecostal|619 Tanner St|Sikeston|MO|63801|(573) 471-5469|https://smartpay.profitstars.com/express/TSCOG
+o38891433051519|First United Methodist Church|36.8947|-89.5953|methodist|1307 N Main St|Sikeston|MO|63801|(573) 471-3283|http://www.sikestonfirstumc.org/
+o39738101547916|Parrish Chapel Baptist Church|36.0502|-89.4095|baptist||Dyersburg|TN||(731) 414-7201
+o39913551009075|Grand Avenue SDA Church|36.9169|-89.3520|adventist|807 S Grand Ave|Charleston|MO|63834|(573) 683-3047|http://www.adventist.org/
+o41331079086446|David's Chapel Baptist Church|36.5355|-89.2164|baptist|172 State Route 925|Hickman|KY|42050|(270) 236-4555
+o44125849609485|House of Prayer World Outreach Center|36.9257|-89.3556||216 N Elm St|Charleston|MO|63834|(573) 683-7559
+o4437773683844|Lake Chapel Missionary Baptist Church|36.5658|-89.1788|baptist|1318 S 7th St|Hickman|KY|42050|(270) 236-4569|http://www.churchfinder.com/.../hickman/lake-chapel-missionary-baptist-church
+o44603948850127|Canalou First Baptist Church|36.7512|-89.6877|baptist|628 E Van Buren St|Bolivar|MO|65613|(573) 258-0864
+o45975563108672|Iglesia Pentecostal Juan 3:16|36.4253|-89.0372|pentecostal|115 N Ford St|Union City|TN|38261|(731) 796-7435||||es
+o46322983574850|Cooter United Methodist Church|36.0881|-89.8284|methodist|182 Lynn Dr|Steele|MO|63877|(573) 695-4792|http://www.protopage.com/steeleumc
+o4644229023721|Malden United Pentecostal Church|36.5649|-89.9851|pentecostal|22439 State Highway J|Malden|MO|63863|(573) 276-2889
+o46941721293127|Church of Christ Shady Acres|36.8772|-89.5611|churchofchrist|1440 Ables Rd|Sikeston|MO|63801|(573) 471-5186|http://www.shadyacreschurch.com/
+o47345966898132|Caruthersville Wesleyan Church|36.1712|-89.6696|methodist|2601 Playground Rd|Caruthersville|MO|63830|(573) 388-1470|http://www.wesleyan.org/
+o48025575300264|Power House of God|36.7775|-89.3799|||East Prairie|MO||(573) 703-6149
+o48692836371550|First Baptist Church|36.6675|-89.9684|baptist|206 S Walnut St|Bernie|MO|63822|(573) 293-4415|http://www.firstb.org
+o49098606046267|First Church of God|36.7815|-89.3888|pentecostal|322 N Washington St|East Prairie|MO|63845|(573) 649-2138
+o49355735299520|Crosswind Church|36.4458|-89.0169||4440 Barham Rd|Union City|TN|38261|(731) 468-3388|http://www.crosswindchurch.net/
+o49482663572687|First United Methodist Church|36.7877|-89.9576|methodist|501 S Walnut St|Dexter|MO|63841|(573) 624-3344|http://crossroadsdextermo.com/
+o49582053855170|Ollie Grove Missionary Baptist Church|36.9192|-89.2100|baptist|4090 E Highway 60|Wyatt|MO|63882
+o49685841003432|Jesus Name Tabernacle|36.1773|-89.6752||1400 State Hwy U|Caruthersville|MO|63830|(573) 333-0068|http://www.jntupc.org/
+o50895331163623|Oasis Worship Center|36.1777|-89.6676||200 E 15TH St|Caruthersville|MO|63830|(573) 333-1041|https://www.oasisworshipcenter.com
+o51840697455021|Bertrand First Baptist Church|36.9087|-89.4470|baptist|104 S Poplar St|Bertrand|MO|63823|(573) 683-2006
+o52348521622394|Truth In Love Kingdom Fellowship|36.0257|-89.3531||2250 E Court St|Dyersburg|TN|38024|(731) 285-9849|http://www.tilkf.org/
+o52357803757157|Assembly of God Parsonage|36.4342|-89.7022|pentecostal|107 W 11th St|Portageville|MO|63873|(573) 379-3233|http://www.ag.org
+o52789503975790|The Refuge|36.4227|-89.0352||1711 E Church St|Union City|TN|38261|(731) 446-5802|http://www.refugechurchuc.com/
+o53030134844793|First Presbyterian Church|36.7913|-89.9564|presbyterian|201 S Locust St|Dexter|MO|63841|(573) 624-4250|http://www.first-pres.org
+o53194122945628|St John Missionary Baptist #2|36.3828|-89.4753|baptist|508 Cedar St|Tiptonville|TN|38079|(731) 253-7264
+o54572657498907|United Methodist Church of Charleston, Missouri|36.9229|-89.3257|methodist|1700 E Marshall St|Charleston|MO|63834|(573) 683-6188|http://charlestonumc.org/
+o54955382107174|Monument of Deliverance|36.2396|-89.7490|pentecostal|602 N 3rd St|Hayti|MO|63851|(573) 724-3403
+o55049791001779|Bloomfield Church of Christ|36.8814|-89.9261|churchofchrist|604 MO-25|Bloomfield|MO|63825|(573) 568-7392|http://bloomfieldchurchofchrist.com/contact-us/
+o56290441070715|Grace Methodist Church Dyersburg|36.0536|-89.3805|methodist|2240 Parr Ave|Dyersburg|TN|38024|(731) 203-0992|http://gracedyersburg.org/
+o57346521843140|New Hope Freewill Baptist Church|36.4262|-89.0447|baptist|1106 E Vine St|Union City|TN|38261|(731) 885-8311|http://fwbquadstate.org/New_Hope.htm
+o57573348366874|Kewanee Missionary Baptist Church|36.6718|-89.5541|baptist|12391 US-61|New Madrid|MO|63869|(573) 748-5449
+o57933292564340|The Sanctuary of Dyersburg|36.0606|-89.3530|pentecostal|2115 St John Ave|Dyersburg|TN|38024|(731) 676-9941|http://www.edpc.org
+o58583882415656|First Assembly of God Church|36.7805|-89.3778|pentecostal|405 North St|East Prairie|MO|63845|(573) 649-2067|http://www.ag.org/
+o59305875581847|Bethel Baptist Church|36.1017|-89.1188|baptist|12 Baseline Rd|Dyer|TN|38330|(731) 643-6597|http://bethelonline.org
+o61403253012446|TurningPointMinistries|36.5740|-89.1769||1506 Cantillion Dr|Hickman|KY|42050|(270) 627-1980
+o61881060481449|Pleasant Grove #2 Missionary Baptist Church|36.1843|-89.6587|baptist|61 E State Highway T|Portageville|MO|63873|(573) 379-9797
+o61929518597034|Jones St. Church of Christ|36.1176|-89.2685|churchofchrist|421 Jones St|Newbern|TN|38059|(731) 627-3151|http://www.church-of-christ.org
+o6335161481802|Trinity United Methodist Church|36.8863|-89.9379|methodist|704 W Missouri St|Bloomfield|MO|63825|(573) 568-3188|http://www.trinity-bloomfield.org/
+o63400014978379|West Hickman Baptist Church|36.5594|-89.1928|baptist|2645 S 7th St|Hickman|KY|42050|(270) 236-2342
+o63607985838370|Assembly of God|36.4492|-89.9691|pentecostal|301 S Madison St|Clarkton|MO|63837|(573) 448-3383|http://www.ag.org
+o6429028196210|Calvary Baptist Church|36.7903|-89.9416|baptist|205 S Cora Ave|Dexter|MO|63841|(573) 624-4141|http://www.calvarybaptist.org
+o66461179627595|Friendship Church of God In Christ|36.5695|-89.5929|pentecostal|7491 US Highway 61|New Madrid|MO|63869|(573) 934-1464
+o67627550060342|Prince of Peace Church|36.8702|-89.6055|baptist|924 Lora Ave|Sikeston|MO|63801|(573) 472-6222
+o68743539702575|Anchor Church|36.8773|-89.5884||126 E Front St|Sikeston|MO|63801|(573) 380-0523|http://www.anchorchurchsikeston.com/
+o69821575239616|First General Baptist Church of East Prairie|36.7787|-89.3883|baptist||East Prairie|MO||(573) 233-5442
+o72158813086975|The Community|36.0329|-89.3847||118 E Court St|Dyersburg|TN|38024|(731) 325-6641|http://tc.church/
+o72591940852186|Trinity Faith Christian Center|36.0298|-89.4058||1560 White Row|Dyersburg|TN|38024|(731) 377-8641
+o72816809899802|Landmark Pentecostal Church|36.5851|-89.9650|pentecostal|25638 County Road 120|Malden|MO|63863|(573) 276-3523
+o72946492942377|BASH Family Worship Center|36.0588|-89.8716||101 First Street|Holland|MO|63853||http://Hollandpcg.com/
+o75224106713124|Anchor of Hope Church|36.9645|-89.0845|pentecostal|712 Court St|Wickliffe|KY|42087|(270) 335-5371
+o75643955375847|Church of Christ|36.5645|-89.9877|churchofchrist|2020 State Hwy J|Malden|MO|63863|(573) 276-2488|http://www.church-of-christ.org
+o76222321947846|Trinity Gospel Church|36.8851|-89.5984||901 Davis Blvd|Sikeston|MO|63801|(573) 471-1735|http://www.trinitygospel.net
+o76496096954395|Old Bethel Baptist Church|36.9558|-89.5517|baptist|180 County Highway 449|Sikeston|MO|63801|(573) 481-9700
+o77259530100313|Hayti Church of Christ|36.2352|-89.7492|churchofchrist|300 E Madison St|Hayti|MO|63851|(270) 695-7368|http://www.hayticoc.com
+o7727762220010|Lilbourn Apostolic Church of Jesus Christ|36.5871|-89.6135|pentecostal|417 S 4th St|Lilbourn|MO|63862|(573) 688-2315
+o77498616364366|St Henry's Catholic Church|36.9241|-89.3476|catholic|304 Court St|Charleston|MO|63834|(573) 683-2114|http://sthenrychurch.org/
+o79363388861797|Good Hope Baptist Church|36.5176|-89.6162|baptist|303 W Main St|Marston|MO|63866|(573) 643-2600|http://www.goodhopechurch.org
+o79933601226789|The Kenton Church Of God|36.2024|-89.0274|pentecostal|511 W College St|Kenton|TN|38233|(731) 446-2236
+o80711805935873|Hornbeak United Methodist Church|36.3283|-89.2955|methodist|207 Glass Rd|Hornbeak|TN|38232
+o8121402559164|Lynn Oak Church|36.4479|-89.9739|baptist|31531 MO-25|Clarkton|MO|63837|(573) 717-0344
+o83770882954740|First Pentecostal Church of Dexter|36.8080|-89.9705|pentecostal|1213 N 1 Mile Rd|Dexter|MO|63841|(573) 625-5700|https://www.facebook.com/share/184ZJNwZzF/
+o83816583534800|New Life Deliverance Temple Pentecostal Power Church|36.1552|-89.6629|pentecostal|4025 S Ward Ave|Caruthersville|MO|63830|(314) 435-0133|https://nppci.org/
+o84349291455907|Greer Chapel|36.8910|-89.5382||103 MO-H|Sikeston|MO|63801|(573) 471-4453
+o84411902147728|Holy Trinity Church of Del|36.9200|-89.3572|pentecostal|604 Lon Moore St|Charleston|MO|63834|(573) 683-3794
+o84721060882780|Messiah’s House - SEMO|36.6000|-89.9860||1200 Vandenberg Ave|Malden|MO|63863|(573) 217-1140
+o8472993436453|The Pavilion|36.9013|-89.5698|pentecostal|1221 N Ingram Rd|Sikeston|MO|63801|(573) 471-4649|https://www.sikestonfirst.org/
+o84763885539962|Temple Baptist Church|36.1860|-89.6674|baptist|1200 Truman Blvd|Caruthersville|MO|63830|(573) 333-1613|http://www.churchfinder.com/churches/mo/caruthersville/temple-baptist-church
+o84946678864775|Northside Church of Jesus Christ|36.0793|-89.3245|||Dyersburg|TN|38024|(731) 285-8695|https://northside-church-of-jesus-christ.hub.biz/
+o85833984104035|Southside Baptist Church|36.9153|-89.3485|baptist|902 School St|Charleston|MO|63834|(573) 683-4704|http://www.southsidebaptistchurch.org/college_
+o86871130944029|Lutheran Grace Church|36.5675|-89.9755|lutheran|601 Burkhart St|Malden|MO|63863|(573) 276-3216|http://abidinggracedfw.org
+o88107640516883|Abundant Life In Christ|36.9071|-89.3551|baptist|709 E Cypress St|Charleston|MO|63834|(573) 427-0551
+o88175330388455|Laneview Baptist Church|36.1689|-89.0118|baptist|158 Old Rutherford-Kenton Rd|Kenton|TN|38233|(731) 665-6696
+o88383788510871|New Life Ministry|36.5826|-89.5523||341 US-61|New Madrid|MO|63869|(573) 748-5433|http://www.newmadridnewlife.com/
+o89624979291313|Emanuel Church of God In Christ|36.3800|-89.4739|pentecostal|809 Lake St|Tiptonville|TN|38079|(731) 253-9727
+o89666156966926|ONE Church-Sikeston|36.8682|-89.5461||405 Lynual St|Sikeston|MO|63801|(651) 808-2013|http://Onechurch-Sikeston.com/
+o89790820040012|Elm Street Baptist Church|36.8866|-89.3554|baptist|2668 N Highway 105|Charleston|MO|63834|(573) 683-3637|http://elmstbaptist.com/
+o90157174366147|Living Word Church|36.3387|-89.2931||252 N Main St|Hornbeak|TN|38232|(731) 446-0327
+o93009146847088|Johnson Chapel Missionary Baptist Church|36.5712|-89.1862|baptist|Rev.Robersin way|Hickman|KY|42050|(270) 236-2434
+o93021131397339|Church Without Walls|36.0567|-89.3950||2227 Lake Rd|Dyersburg|TN|38024|(731) 334-5398|http://cwwdyersburg.com/
+o93054813942147|Holland Baptist Church|36.0559|-89.8695|baptist|211 4th St|Holland|MO|63853|(573) 695-2968|http://www.hollandbaptistchurch.org
+o93264816748202|Troy Methodist Church|36.3392|-89.1657|methodist|226 W Westbrook St|Troy|TN|38260|(731) 536-4550|http://troytnumc.com/
+o94539676218785|First Pentecostal Church of Ridgely|36.1593|-89.4464|pentecostal|308 Lake St|Ridgely|TN|38080
+o95010744857541|New Madrid Baptist Church|36.5884|-89.5408|baptist|1240 Scott St|New Madrid|MO|63869|(573) 748-2596|https://www.newmadridbaptist.org/
+o95227387819676|North 6th St Evangelistic COGIC-Hayti|36.2373|-89.7458|pentecostal|405 N 6th St|Hayti|MO|63851
+o95741945004833|New Bethel Baptist Church|36.0227|-89.4422|baptist|725 Carter Ln|Dyersburg|TN|38024|(731) 287-7207
+o95965568077271|First Baptist Church|36.4521|-89.9169|baptist|301 E 4th St|Gideon|MO|63848|(573) 448-3405|http://firstbaptistgideon.com/
+o96198627306907|Bowman Street Church of Christ|36.8753|-89.6002|churchofchrist|224 Bowman St|Sikeston|MO|63801|(573) 475-8107|http://bowmanstcoc.org/
+o964437661004|Apostolic Pentecostal Church|36.8104|-89.9795|pentecostal|13487 Plaza Heights Ave|Dexter|MO|63841|(573) 935-8003
+o9680429564994|Mount Olive Missionary Baptist Church|36.5897|-89.6076|baptist|521 Benton St|Lilbourn|MO|63862|(573) 688-2160
+o97176157582263|East Hickman Baptist Church|36.5729|-89.1744|baptist|1522 Liberty St|Hickman|KY|42050|(270) 236-2300
+o97267726672885|First Church of the Nazarene|36.9014|-89.6023|nazarene|1521 N Main St|Sikeston|MO|63801|(573) 471-4403|http://www.communitynaz.church/
+o97979904200017|Abundant Life Fellowship Church|36.2518|-89.4893||835 Tank Rd|Ridgely|TN|38080|(731) 264-5166|http://www.abundantliferidgely.org/
+o98444570174247|Union City Baptist Temple|36.4138|-89.0258|baptist|1900 Longview Rd|Union City|TN|38261|(731) 885-1191|http://uc-baptist-temple.com/
+o98954521810754|Diehlstadt General Baptist Church|36.9586|-89.4341|baptist|264 S Julia St|Diehlstadt|MO|63834
+o99075738190122|Faith Temple Complex COGIC|36.2306|-89.7638|pentecostal|320 S Mallory St|Hayti|MO|63851|(573) 359-1623|http://www.FaithTempleComplex.com/
+o9910781151648|Safe Harbor Church Ministries|36.3328|-89.3015||228 W Main St|Hornbeak|TN|38232|(731) 335-0751
+o99954846082580|Church of Christ Main Street|36.1122|-89.2684|churchofchrist|306 W Main St|Newbern|TN|38059|(731) 627-3514
 r11206566|First Presbyterian Church|36.0563|-89.3994|presbyterian|1005 United States Route 51 Bypass West|Dyersburg|TN|38024|(731) 285-6284|https://fpcdyersburg.org/|Su 10:45
-r13015017|First Baptist Church Dyersburg|36.0342|-89.3873|baptist|220 Masonic Street|Dyersburg|TN
-r13015018|First United Methodist Church Dyersburg|36.0349|-89.3852|methodist||Dyersburg|TN
-r13027052|First Cumberland Presbyterian Church of Dyersburg|36.0550|-89.3797|presbyterian||Dyersburg|TN
+r13015017|First Baptist Church Dyersburg|36.0342|-89.3873|baptist|220 Masonic Street|Dyersburg|TN|38024|(731) 285-4811|http://www.fbcdyersburg.com
+r13015018|First United Methodist Church Dyersburg|36.0349|-89.3852|methodist|100 McGaughey St|Dyersburg|TN|38024|(731) 285-6454|http://www.fumcdyersburg.com
+r13027052|First Cumberland Presbyterian Church of Dyersburg|36.0550|-89.3797|presbyterian|2280 Parr Ave|Dyersburg|TN|38024|(731) 285-5703|http://www.cumberlandchurch.com/
 r14260847|Dyersburg First Assembly of God|36.0320|-89.3772|pentecostal|730 East Court Street|Dyersburg|TN|38024
 w1000322557|Saint Pauls Church|36.8493|-89.2566|||Anniston|MO
 w1004250672|Hopewell Church|36.7409|-89.8440|||Dexter|MO
 w1004984808|Taylor Church|36.7881|-89.8417|||Essex|MO
-w1006104438|Liberty Church|36.5170|-89.0084|||Union City|KY
-w1008639792|Second Baptist Church|36.4371|-89.0658|baptist||Union City|TN
-w1055191210|New Hope Pentecostal Power Church|36.0271|-89.3795|pentecostal||Dyersburg|TN||(731) 285-0564
-w1055191213|New Macedonia Church of God in Christ|36.0250|-89.3778|pentecostal|806 Bruce Street|Dyersburg|TN
-w1062693880|Faith Deliverance Church|36.0212|-89.3725|pentecostal||Dyersburg|TN
+w1006104438|Liberty Church|36.5170|-89.0084|baptist|2842 State Route 781 S|Union City|KY|42041
+w1008639792|Second Baptist Church|36.4371|-89.0658|baptist|831 Everett Blvd|Union City|TN|38261|(731) 885-5223|http://www.secondbaptistuc.com/
+w1055191210|New Hope Pentecostal Power Church|36.0271|-89.3795|pentecostal|609 Roberts Ave|Dyersburg|TN|38024|(731) 285-0564
+w1055191213|New Macedonia Church of God in Christ|36.0250|-89.3778|pentecostal|806 Bruce Street|Dyersburg|TN|38024|(731) 286-0676|http://thechurchofgodinchrist.wikia.com/wiki/Church_of_God_in_Christ
+w1062693880|Faith Deliverance Church|36.0212|-89.3725|pentecostal|1210 Lincoln Ave|Dyersburg|TN|38024|(731) 286-4415|http://fdacdyersburg.org/
 w1064487951|Grace Community Bible Church|36.0371|-89.3897|nondenom||Dyersburg|TN
 w1064487964|A Better Way Outreach Church|36.0306|-89.3804||532 East Cedar Street|Dyersburg|TN|38024
 w1065357725|Collins Chapel Methodist Church|36.0200|-89.3923|methodist||Dyersburg|TN
-w1065357728|Southside Baptist Church|36.0195|-89.3931|baptist||Dyersburg|TN
-w1065357731|The Church of Jesus Christ|36.0186|-89.3922|||Dyersburg|TN
-w1065357783|Word of Faith Church|36.0165|-89.3941|||Dyersburg|TN
-w1075462878|Evansville Baptist Church|36.0343|-89.4250|baptist||Dyersburg|TN
-w1075462885|Our Little Country Church|36.0334|-89.4238|||Dyersburg|TN
-w1105936832|Sacred Heart Catholic Church|36.5713|-89.1914|catholic|411 East Moulton Street|Hickman|KY|42050|(270) 236-2071
+w1065357728|Southside Baptist Church|36.0195|-89.3931|baptist|505 Christie St|Dyersburg|TN|38024|(731) 285-2403|https://www.sbc.net/
+w1065357731|The Church of Jesus Christ|36.0186|-89.3922|baptist|815 S Main Ave|Dyersburg|TN|38024|(731) 287-1786
+w1065357783|Word of Faith Church|36.0165|-89.3941||515 Laird St|Dyersburg|TN|38024|(731) 285-1002|https://www.mapquest.com/.../word-of-faith-baptist-church-27123912
+w1075462878|Evansville Baptist Church|36.0343|-89.4250|baptist|115 5th Ave|Dyersburg|TN|38024|(731) 285-8783
+w1075462885|Our Little Country Church|36.0334|-89.4238||2134 B St|Dyersburg|TN|38024|(731) 445-5588
+w1105936832|Sacred Heart Catholic Church|36.5713|-89.1914|catholic|411 East Moulton Street|Hickman|KY|42050|(270) 236-2071|https://sacredheartbg.org
 w1193304247|Anniston Christian Church|36.8263|-89.3287||305 N Highway 75|Anniston|MO|63820
 w1197575333|Dorena Church|36.6237|-89.2342|||Hickman|MO
-w1295972477|Samford Church|36.0658|-89.9150|||Steele|MO
+w1295972477|Samford Church|36.0658|-89.9150|churchofchrist|784 Missouri F|Steele|MO|63877|(573) 695-3997|http://www.samfordchurchofchrist.org/
 w1300412228|Olive Branch Church|36.8173|-89.8301|||Essex|MO
 w1303068613|Garden Ridge Church|36.9651|-89.7944|||Bell City|MO
-w1304337414|Tyler Baptist Church|36.0337|-89.7432|baptist|411 MO DD|Tyler|MO|63877
+w1304337414|Tyler Baptist Church|36.0337|-89.7432|baptist|411 MO DD|Tyler|MO|63877|(573) 333-2964
 w1304337416|Tyler Church of God|36.0340|-89.7409|pentecostal||Steele|MO
 w1305497713|New Prospect Church|36.6262|-89.9930|||Bernie|MO
 w1306606086|Mount Zion Church|36.8169|-89.7817|||Essex|MO
 w1306904840|Friendship Church|36.9172|-89.7239|||Morehouse|MO
 w1308256299|Beech Grove Church|36.9184|-89.8397|||Bloomfield|MO
-w1309109246|Dyersburg Second Baptist Church|36.0416|-89.3640|baptist||Dyersburg|TN
+w1309109246|Dyersburg Second Baptist Church|36.0416|-89.3640|baptist|1720 Schaffer St|Dyersburg|TN|38024|(731) 819-0355
 w1311255751|Union Grove Church|36.9988|-89.9637|||Advance|MO
 w1320706656|Sumach Church|36.3347|-89.9875|||Kennett|MO
 w1326101354|New Salem Church|36.4237|-89.6586|||Portageville|MO
-w1338073257|United Methodist Church|36.1905|-89.6566|methodist||Caruthersville|MO
+w1338073257|United Methodist Church|36.1905|-89.6566|methodist|512 Ward Ave|Caruthersville|MO|63830|(573) 333-2705
 w1341954920|Wyatt Baptist Church|36.9166|-89.2238|baptist||Wilson City|MO
-w1341954921|Faith Temple|36.9083|-89.2232|||Wyatt|MO
+w1341954921|Faith Temple|36.9083|-89.2232|pentecostal|211 GUM St|Wyatt|MO|63882|(573) 675-3600
 w1341954926|New Covenant Penticostal Holiness Church|36.9146|-89.2236|pentecostal||Wyatt|MO
-w1341954928|Ollie Grove Baptist Church|36.9218|-89.2240|baptist||Wilson City|MO
+w1341954928|Ollie Grove Baptist Church|36.9218|-89.2240|baptist|4090 E Highway 60|Wilson City|MO|63882
 w1341954929|New Haven|36.9226|-89.2223|||Wilson City|MO
-w1341970875|Immaculate Conception Catholic Church|36.4130|-89.0441|catholic||Union City|TN
-w1358295829|Cayce Methodist Church|36.5549|-89.0354|methodist||Hickman|KY
-w1358295831|Cayce Baptist Church|36.5568|-89.0401|baptist|195 KY-94|Fulton|KY|42041
-w1358388075|First Baptist Church|36.5715|-89.1934|baptist|205 East Moulton Street|Hickman|KY|42050
-w1358495606|The Church of Jesus Christ|36.5679|-89.2021||801 Ashland Street|Hickman|KY|42050
-w1368394459|Charleston First Babtist Church|36.9218|-89.3505|||Charleston|MO
-w1395996016|Cairo Pentecostal Church|36.9994|-89.1652|pentecostal|215 6th Street|Cairo|IL|62914
+w1341970875|Immaculate Conception Catholic Church|36.4130|-89.0441|catholic|1303 E Reelfoot Ave|Union City|TN|38261|(731) 885-0963|http://www.icuctn.org/
+w1358295829|Cayce Methodist Church|36.5549|-89.0354|methodist|195 State Route 94 W|Hickman|KY|42041|(270) 838-6882|https://www.youtube.com/@CayceMethodistChurch
+w1358295831|Cayce Baptist Church|36.5568|-89.0401|baptist|195 KY-94|Fulton|KY|42041|(270) 838-0015
+w1358388075|First Baptist Church|36.5715|-89.1934|baptist|205 East Moulton Street|Hickman|KY|42050|(270) 236-2424|http://tomquimby.com/
+w1358495606|The Church of Jesus Christ|36.5679|-89.2021||801 Ashland Street|Hickman|KY|42050|(270) 214-2888|https://rickeylee63.wixsite.com/mysite-1
+w1368394459|Charleston First Babtist Church|36.9218|-89.3505|baptist|301 S Main St|Charleston|MO|63834|(573) 683-6046|http://fbccharlestonmo.com
+w1395996016|Cairo Pentecostal Church|36.9994|-89.1652|pentecostal|215 6th Street|Cairo|IL|62914|(618) 734-9801|http://www.upci.org
 w1395996017|Episcopal Church of the Redeemer|36.9993|-89.1660|episcopal|600 Washington Avenue|Cairo|IL|62914
-w1426935544|McCullouch Chapel Baptist Church|36.0660|-89.4492|baptist|2277 McCullough Chapel Road|Dyersburg|TN|38024
+w1426935544|McCullouch Chapel Baptist Church|36.0660|-89.4492|baptist|2277 McCullough Chapel Road|Dyersburg|TN|38024|(731) 676-9261
 w1426935582|Mount Hope Church|36.0675|-89.4269||790 McCullough Chapel Road|Dyersburg|TN|38024
 w1433594081|First Assembly of God|36.2030|-89.1919|pentecostal|19 Pierce Street|Trimble|TN|38259
-w1433597545|Finley United Methodist Church|36.0361|-89.4805|methodist||Dyersburg|TN
-w1434406697|Phillips Street Church of Christ|36.0371|-89.3747|churchofchrist||Dyersburg|TN
-w1434419238|Hillcrest Baptist Church|36.0413|-89.3826|baptist||Dyersburg|TN
+w1433597545|Finley United Methodist Church|36.0361|-89.4805|methodist|5398 Highway 104 W|Dyersburg|TN|38030|(731) 413-9681
+w1434406697|Phillips Street Church of Christ|36.0371|-89.3747|churchofchrist|912 Phillips St|Dyersburg|TN|38024|(731) 285-5666|http://phillipsstreetcoc.com/
+w1434419238|Hillcrest Baptist Church|36.0413|-89.3826|baptist|825 Hillcrest Ave|Dyersburg|TN|38024|(731) 285-6530|https://www.hillcrestdyersburg.com/
 w1434667197|Fellowship Baptist Church|36.0883|-89.4957|baptist|3818 Lenox-Nauvoo Road|Lenox|TN|38047
-w1434667207|Lenox Baptist Church|36.0881|-89.4936|baptist|3961 Lenox-Nauvoo Road|Lenox|TN|38047
+w1434667207|Lenox Baptist Church|36.0881|-89.4936|baptist|3961 Lenox-Nauvoo Road|Lenox|TN|38047|(731) 287-0500|https://www.lenoxbaptist.com
 w1434713411|Hornbeak Church of Christ|36.3308|-89.2958|churchofchrist|202 Church Street|Hornbeak|TN|38232
-w1435383309|Sacred Heart Church|36.1895|-89.6563|catholic|605 Ward Avenue|Caruthersville|MO|||https://sacredheart-semo.org
-w1435383335|Presbyterian church|36.1900|-89.6579|presbyterian||Caruthersville|MO
+w1435383309|Sacred Heart Church|36.1895|-89.6563|catholic|605 Ward Avenue|Caruthersville|MO|63830|(573) 333-4301|https://sacredheart-semo.org
+w1435383335|Presbyterian church|36.1900|-89.6579|presbyterian|701 Carleton Ave|Caruthersville|MO|63830|(573) 333-0660
 w1436423497|True Church of Christ Divine|36.9997|-89.1701|churchofchrist|434 10th Street|Cairo|IL|62914
 w1442173276|Roellen Church of Christ|36.0235|-89.2831|churchofchrist|5865 TN-104|Roellen|TN|38024
 w1442173279|RoEllen Cumberland Presbyterian Church|36.0241|-89.2836|presbyterian|5836 TN-104|RoEllen|TN
-w1442173289|RoEllen Baptist Chruch|36.0248|-89.2829|baptist||Dyersburg|TN
-w1442185823|Yorkville Cumberland Presbyterian Church|36.1002|-89.1231|presbyterian||Dyer|TN
-w1442706876|Standing on the Word|36.0390|-89.3701|nondenom||Dyersburg|TN
-w1443043800|Greater Exodus Missionary Baptist Church|36.0404|-89.3688|baptist||Dyersburg|TN
+w1442173289|RoEllen Baptist Chruch|36.0248|-89.2829|baptist|5868 Highway 104 E|Dyersburg|TN|38024|(731) 285-5378
+w1442185823|Yorkville Cumberland Presbyterian Church|36.1002|-89.1231|presbyterian|17 Newbern Hwy|Dyer|TN|38389|(731) 643-6594|http://www.facebook.com/yorkvillecpchurch
+w1442706876|Standing on the Word|36.0390|-89.3701|nondenom|609 Harrell Ave|Dyersburg|TN|38024
+w1443043800|Greater Exodus Missionary Baptist Church|36.0404|-89.3688|baptist|805 Merriman Ave|Dyersburg|TN|38024|(731) 478-6093
 w1443793208|Church with No Real Doors|36.0857|-89.8313||230 West Main Street|Steele|MO|63877
 w1443970927|Holland Pentacostal Church of God|36.0591|-89.8730|pentecostal||Steele|MO
-w1444793319|Millsfield Baptist Church|36.1384|-89.3834|baptist||Dyersburg|TN
-w1446966103|Three Oaks Baptist Church|36.0505|-89.4371|baptist||Dyersburg|TN
+w1444793319|Millsfield Baptist Church|36.1384|-89.3834|baptist|5774 Millsfield Hwy|Dyersburg|TN|38024|(731) 259-0120
+w1446966103|Three Oaks Baptist Church|36.0505|-89.4371|baptist|1105 Resthome Rd|Dyersburg|TN|38024|(731) 288-0200|https://three-oaks-chapel-baptist-church.hub.biz/
 w1446973139|Church Grove Church|36.1098|-89.2951|||Newbern|TN
-w1447229531|First United Methodist Church of Hickman|36.5709|-89.1948|methodist|100 Church Street|Hickman|KY|42050
-w1447815454|Pilgrim Rest Baptist Church|36.0334|-89.4025|baptist||Dyersburg|TN
-w1450046185|Trimble First Baptist Church|36.2033|-89.1893|baptist||Trimble|TN|38259
-w1452398618|Holly Grove Baptist Church|36.0479|-89.8104|baptist|156 South Division Street|Cooter|MO|63839
+w1447229531|First United Methodist Church of Hickman|36.5709|-89.1948|methodist|100 Church Street|Hickman|KY|42050|(270) 236-2827|http://www.umc.org/
+w1447815454|Pilgrim Rest Baptist Church|36.0334|-89.4025|baptist|208 St George Ave|Dyersburg|TN|38024|(731) 285-7554|http://pilgrimrestdyersburg.com/
+w1450046185|Trimble First Baptist Church|36.2033|-89.1893|baptist|139 E Mitchell St|Trimble|TN|38259|(731) 297-8723|http://www.dyerbaptistassociation.com
+w1452398618|Holly Grove Baptist Church|36.0479|-89.8104|baptist|156 South Division Street|Cooter|MO|63839|(573) 695-4734|http://www.hollygrovebc.com/
 w1457608019|Miston Bapitst Church|36.1680|-89.4908|||Caruthersville|TN
-w1457787027|Church of Christ|36.8055|-89.9695|churchofchrist||Dexter|MO
-w1459896373|Cottonwood Point Baptist Church|36.0642|-89.6984|baptist||Caruthersville|MO
+w1457787027|Church of Christ|36.8055|-89.9695|churchofchrist|1014 N 1 Mile Rd|Dexter|MO|63841|(573) 624-8906|http://www.dexterchurchofchrist.com/
+w1459896373|Cottonwood Point Baptist Church|36.0642|-89.6984|baptist|54 Church Rd|Caruthersville|MO|63830|(573) 922-8080
 w1459914725|St. Paul's Episcopal Church|36.5705|-89.1953|episcopal|101 Church Street|Hickman|KY|42050
 w1459914742|First Christian Church|36.5705|-89.1959|disciples|110 Buchanan Street|Hickman|KY|42050
 w1465704862|Rives Church of Christ|36.3556|-89.0483|churchofchrist|3429 West Cross Street|Rives|TN
-w1469234139|Morning Star|36.0850|-89.8258||111 Boswell Street|Steele|MO
-w1469234140|Steele United Methodist Church|36.0827|-89.8288|methodist|200 East Main Street|Steele|MO|63877
-w1469234154|Cooter First Baptist Church|36.0827|-89.8320|baptist||Steele|MO
-w1473995810|First Baptist Church|36.2600|-89.1924|baptist||Obion|TN
-w1473995815|Obion First United Methodist Church|36.2596|-89.1932|methodist||Obion|TN
+w1469234139|Morning Star|36.0850|-89.8258|baptist|111 Boswell Street|Steele|MO|63877|(617) 298-0278|https://morning-star-baptist-church-mo-2.hub.biz/
+w1469234140|Steele United Methodist Church|36.0827|-89.8288|methodist|200 East Main Street|Steele|MO|63877|(573) 695-4523|http://www.umc.org
+w1469234154|Cooter First Baptist Church|36.0827|-89.8320|baptist|222 S Walnut St|Steele|MO|63877|(573) 695-3642|http://fbcsteele.com/
+w1473995810|First Baptist Church|36.2600|-89.1924|baptist|128 W Palestine Ave|Obion|TN|38240|(731) 536-5911|https://www.firstbaptistchurchinamerica.org
+w1473995815|Obion First United Methodist Church|36.2596|-89.1932|methodist|225 W Main Ave|Obion|TN|38240|(731) 536-5832|http://www.umc.org
 w1473995816|Obion Church of Christ|36.2591|-89.1932|churchofchrist||Obion|TN
-w1473995837|New Faith Worship Center|36.2619|-89.1895|||Obion|TN
-w1473995854|Saint James Baptist Church|36.2627|-89.1869|baptist||Obion|TN
-w1473995919|Troy Road Church of Christ|36.2651|-89.1861|churchofchrist||Obion|TN
-w1474001339|Troy First Baptist Church|36.3376|-89.1591|baptist||Troy|TN
-w1474491620|Tiptonville First Baptist Church|36.3786|-89.4782|baptist||Tiptonville|TN
-w1482949307|Fort Hudson Church|36.0631|-89.3471|||Dyersburg|TN
-w1492264342|First Baptish Chruch|36.2328|-89.7499|||Hayti|MO
-w1492264373|Calvary Baptist Church|36.2337|-89.7507|baptist||Hayti|MO
-w1492283331|St James Word of Faith|36.2300|-89.7488|||Hayti|MO
-w1500838397|Lakeview Baptist Church|36.3654|-89.4343|baptist||Tiptonville|TN
+w1473995837|New Faith Worship Center|36.2619|-89.1895||305 N Broadway St|Obion|TN|38240|(731) 536-6029
+w1473995854|Saint James Baptist Church|36.2627|-89.1869|baptist|512 Troy Rd|Obion|TN|38240|(731) 536-0766
+w1473995919|Troy Road Church of Christ|36.2651|-89.1861|churchofchrist|701 Troy Rd|Obion|TN|38240|(731) 536-5100|https://troyroadcofc.wixsite.com/troyroadcoc
+w1474001339|Troy First Baptist Church|36.3376|-89.1591|baptist|519 E Harper St|Troy|TN|38260|(731) 536-4710|https://www.troyfirstbaptist.org
+w1474491620|Tiptonville First Baptist Church|36.3786|-89.4782|baptist|619 Church St|Tiptonville|TN|38079|(731) 253-7617
+w1482949307|Fort Hudson Church|36.0631|-89.3471|baptist|2275 Saint John Ave|Dyersburg|TN|38024|(731) 285-6821|https://fort-hudson-baptist-church.hub.biz/
+w1492264342|First Baptish Chruch|36.2328|-89.7499|baptist|201 E Lincoln St|Hayti|MO|63851|(573) 359-0154
+w1492264373|Calvary Baptist Church|36.2337|-89.7507|baptist|102 S 2nd St|Hayti|MO|63851|(573) 359-1625|http://www.cbcrew.com
+w1492283331|St James Word of Faith|36.2300|-89.7488||500 S 3rd St|Hayti|MO|63851|(573) 359-0053|http://www.stjameswofministries.vpweb.com
+w1500838397|Lakeview Baptist Church|36.3654|-89.4343|baptist|15 Gooch Rd|Tiptonville|TN|38079|(731) 319-0100
 w1503110136|Cronanville Cumberland Presbyterian Church|36.4344|-89.4796|presbyterian||Tiptonville|TN
-w1507904822|Springhill Church|36.1136|-89.4338|||Dyersburg|TN
+w1507904822|Springhill Church|36.1136|-89.4338|baptist|6200 TN-78|Dyersburg|TN|38024|(731) 285-6552|https://www.springhillbc.net/
 w1507904843|Oak Grove Church|36.1074|-89.4292|||Dyersburg|TN
-w1518758199|Dyersburg Church of God|36.0377|-89.3730|pentecostal||Dyersburg|TN
+w1518758199|Dyersburg Church of God|36.0377|-89.3730|pentecostal|1014 Phillips St|Dyersburg|TN|38024|(731) 285-7222
 w1518776289|Hawthorne Baptist Church|36.0296|-89.3655|baptist||Dyersburg|TN
-w1519715428|Ross United Methodist Church|36.0335|-89.4070|methodist||Dyersburg|TN
-w1519715442|Apostolic Faith Church of Jesus Christ|36.0324|-89.4032|pentecostal||Dyersburg|TN
+w1519715428|Ross United Methodist Church|36.0335|-89.4070|methodist|101 Calcutt Ave|Dyersburg|TN|38024|(731) 285-1465
+w1519715442|Apostolic Faith Church of Jesus Christ|36.0324|-89.4032|pentecostal|301 St George Ave|Dyersburg|TN|38024|(731) 287-7366|http://apostolicfaith.org/
 w1524104506|New Bethelham Missionary Baptist Church|36.0268|-89.4393|baptist||Dyersburg|TN
-w1530209293|Yorkville Church of Christ|36.0989|-89.1192|churchofchrist||Dyer|TN
-w1532023342|Walnut Log Baptist Church|36.4672|-89.3147|baptist|4836 Walnut Log Road|Union City|TN|38261
-w1534321606|Hurricane Hill Church|36.0978|-89.3690|||Dyersburg|TN
-w1540299215|St James Episcopal Church|36.4245|-89.0538|episcopal||Union City|TN
-w1540299217|First Baptist Church of Union City|36.4244|-89.0525|baptist||Union City|TN
+w1530209293|Yorkville Church of Christ|36.0989|-89.1192|churchofchrist|7 Nebo Yorkville Rd|Dyer|TN|38389|(731) 643-6279
+w1532023342|Walnut Log Baptist Church|36.4672|-89.3147|baptist|4836 Walnut Log Road|Union City|TN|38261|(731) 538-9577
+w1534321606|Hurricane Hill Church|36.0978|-89.3690||2615 Hurricane Hill Rd|Dyersburg|TN|38024
+w1540299215|St James Episcopal Church|36.4245|-89.0538|episcopal|422 E Church St|Union City|TN|38261|(731) 885-9575|http://episwtn.org
+w1540299217|First Baptist Church of Union City|36.4244|-89.0525|baptist|509 E Church St|Union City|TN|38261|(731) 884-0820
 w1545436331|Cooter United Methodist Church|36.0446|-89.8036|methodist||Steele|MO
-w1547347782|Caruthersville First Baptist Church|36.1880|-89.6576|baptist||Caruthersville|MO
-w1547347785|Caruthersville First Christian Church|36.1870|-89.6584||901 Ward Avenue|Caruthersville|MO|63830
+w1547347782|Caruthersville First Baptist Church|36.1880|-89.6576|baptist|801 Ward Ave|Caruthersville|MO|63830|(573) 333-1631|http://www.fbcville.org/
+w1547347785|Caruthersville First Christian Church|36.1870|-89.6584|disciples|901 Ward Avenue|Caruthersville|MO|63830|(573) 333-1217|http://roseburgfcc.org
 w1547549279|St Paul's M. B. Church|36.1760|-89.6517|||Caruthersville|MO
-w1547756502|Caruthersville Church of God|36.1867|-89.6618|pentecostal|1100 Carleton Avenue|Caruthersville|MO|63830
-w1549761981|Glendale Church of Christ|36.1680|-89.3327|churchofchrist||Newbern|TN
-w1551173187|Union City Cumberland Presbyterian Church|36.4237|-89.0506|presbyterian||Union City|TN
-w1556430412|Lemalsamac Church|36.1198|-89.1827|||Newbern|TN
+w1547756502|Caruthersville Church of God|36.1867|-89.6618|pentecostal|1100 Carleton Avenue|Caruthersville|MO|63830|(573) 922-5080|http://www.caruthersvillefirst.com/
+w1549761981|Glendale Church of Christ|36.1680|-89.3327|churchofchrist|6739 Lanes Ferry Rd|Newbern|TN|38059|(731) 627-9050|http://glendale.churchofchrist.info/
+w1551173187|Union City Cumberland Presbyterian Church|36.4237|-89.0506|presbyterian|631 E Church St|Union City|TN|38261|(731) 885-9773|http://www.unioncityworship.com/
+w1556430412|Lemalsamac Church|36.1198|-89.1827|churchofchrist|5738 TN-77|Newbern|TN|38059|(731) 643-6816|http://www.church-of-christ.org
 w1556439997|Bogota Church of Christ|36.1644|-89.4398|churchofchrist||Dyersburg|TN
 w1556440003|Bogota Baptist Church|36.1610|-89.4368|baptist||Dyersburg|TN
-w1557438968|Bishop Street Church of Christ|36.4154|-89.0467|churchofchrist||Union City|TN
+w1557438968|Bishop Street Church of Christ|36.4154|-89.0467|churchofchrist|908 E Bishop St|Union City|TN|38261|(731) 885-7822|http://bishopstcoc.com/
 w1557438995|Oak Street Presbyterian Church|36.4160|-89.0415|presbyterian||Union City|TN
 w1559179951|Mount Zion Church|36.4100|-89.4528|||Tiptonville|TN
-w1561424778|First United Pentecostal Church|36.4163|-89.0478|pentecostal||Union City|TN
-w1561451451|First Church of God|36.4208|-89.0415|pentecostal||Union City|TN
+w1561424778|First United Pentecostal Church|36.4163|-89.0478|pentecostal|1105 Edwards St|Union City|TN|38261|(731) 885-6789|http://www.unioncityrevival.com/
+w1561451451|First Church of God|36.4208|-89.0415|pentecostal|415 S Miles Ave|Union City|TN|38261|(731) 885-3997
 w1568618167|Union Grove Church|36.0170|-89.3292|||Dyersburg|TN
-w1570113211|Exchange Street Church of Crist|36.4253|-89.0533|churchofchrist||Union City|TN
-w1570113229|Union City First Methodist Church|36.4261|-89.0531|methodist||Union City|TN
+w1570113211|Exchange Street Church of Crist|36.4253|-89.0533|churchofchrist|420 Exchange St|Union City|TN|38261|(731) 885-1507|http://www.exchangestchurch.org/
+w1570113229|Union City First Methodist Church|36.4261|-89.0531|methodist|420 E Main St|Union City|TN|38261|(731) 885-3573|http://www.fumcuc.org
 w1571414071|Mt. Zion Christian Methodist Episcopal Church|36.4284|-89.0444|methodist|401 Greenwood Street|Union City|TN|38261
-w1572299260|Star of Bethlehem Church|36.4218|-89.2697|||Samburg|TN
-w1572312972|Assembly of God Church|36.0957|-89.8928|pentecostal||Steele|MO
-w354901965|Fairview Church|36.0566|-89.3617|||Dyersburg|TN
+w1572299260|Star of Bethlehem Church|36.4218|-89.2697|pentecostal|3141 Marvin Vaught Rd|Samburg|TN|38260|(731) 676-5199
+w1572312972|Assembly of God Church|36.0957|-89.8928|pentecostal|21 County Highway 466|Steele|MO|63877|(573) 695-3667|http://www.ag.org
+w354901965|Fairview Church|36.0566|-89.3617||Ozment Rd|Dyersburg|TN|38024
 w376163595|Crocketts Chapel|36.3455|-89.4279|||Tiptonville|TN
-w500407729|Finley Pentecostal Church|36.0330|-89.4832|pentecostal|Mimosa Street|Finley|TN|38024
-w500407735|Finley Baptist Church|36.0342|-89.4823|baptist||Dyersburg|TN
-w556023804|Immaculate Conception Catholic Church|36.5877|-89.5288|catholic||New Madrid|MO
-w556023808|Davis Street Church of Christ|36.5876|-89.5297|churchofchrist||New Madrid|MO
-w836659966|Sunswept Baptist Church|36.4235|-89.0361|baptist||Union City|TN
-w964154181|Cornerstone Church of God|36.0413|-89.3917|pentecostal||Dyersburg|TN
-w967110916|Saint Marys Episcopal Church|36.0335|-89.3904|episcopal|108 North King Avenue|Dyersburg|TN|38024
+w500407729|Finley Pentecostal Church|36.0330|-89.4832|pentecostal|Mimosa Street|Finley|TN|38024|(731) 285-8172|http://www.finleyunited.com/
+w500407735|Finley Baptist Church|36.0342|-89.4823|baptist|9 Magnolia St|Dyersburg|TN|38030|(580) 209-2483|http://www.finleybaptist.com/
+w556023804|Immaculate Conception Catholic Church|36.5877|-89.5288|catholic|605 Davis St|New Madrid|MO|63869|(573) 748-5183|http://icnewmadrid.com/
+w556023808|Davis Street Church of Christ|36.5876|-89.5297|churchofchrist|621 Davis St|New Madrid|MO|63869|(573) 521-6374
+w836659966|Sunswept Baptist Church|36.4235|-89.0361|baptist|205 S Sunswept Dr|Union City|TN|38261|(731) 885-8525|http://sunsweptbaptist.org/
+w964154181|Cornerstone Church of God|36.0413|-89.3917|pentecostal|804 Lake Rd|Dyersburg|TN|38024|(731) 285-1577|http://cogtn.org/
+w967110916|Saint Marys Episcopal Church|36.0335|-89.3904|episcopal|108 North King Avenue|Dyersburg|TN|38024|(731) 285-3522|http://www.stmarysdyersburg.org/
 w967133082|Pavillion of Hope|36.0327|-89.3906||160 South King Avenue|Dyersburg|TN
 w967362245|Living Word|36.0321|-89.3919|||Dyersburg|TN|38024
-w967406356|West Dyersburg Church of Christ|36.0422|-89.4080|churchofchrist||Dyersburg|TN
-w967435510|God's Place|36.0478|-89.4055|||Dyersburg|TN
-w967435513|Dyersburg First Church of the Nazarene|36.0469|-89.4061|nazarene|1600 Highway 51 Bypass North|Dyersburg|TN|38024
-w967435514|Trinity Evangelical Lutheran Church|36.0451|-89.4067|lutheran|1500 Highway 51 Bypass North|Dyersburg|TN|38024
-w968316925|Church of the Holy Angels|36.0365|-89.3922|catholic||Dyersburg|TN
-w968341056|Grace Presbyterian Church|36.0326|-89.3932|presbyterian|605 Cheatham Street|Dyersburg|TN|38024
-w968341059|Dyersburg Community Church of Christ|36.0326|-89.3945|churchofchrist|140 South Connell Avenue|Dyersburg|TN|38024
-w969688331|Tabernacle Baptist Church|36.0316|-89.3802|baptist|539 East Court Street|Dyersburg|TN|38024
+w967406356|West Dyersburg Church of Christ|36.0422|-89.4080|churchofchrist|820 US Highway 51 Byp N|Dyersburg|TN|38024|(731) 285-0477|http://www.westdyersburg.com
+w967435510|God's Place|36.0478|-89.4055||1648 US Highway 51 Byp N|Dyersburg|TN|38024|(731) 285-5918|http://www.gpcministry-dyersburg.com/
+w967435513|Dyersburg First Church of the Nazarene|36.0469|-89.4061|nazarene|1600 Highway 51 Bypass North|Dyersburg|TN|38024|(731) 286-0200|http://www.nazarene.org
+w967435514|Trinity Evangelical Lutheran Church|36.0451|-89.4067|lutheran|1500 Highway 51 Bypass North|Dyersburg|TN|38024|(731) 285-9691|https://www.trinitylutheranchurch.com
+w968316925|Church of the Holy Angels|36.0365|-89.3922|catholic|535 Tucker St|Dyersburg|TN|38024|(731) 287-8000|http://Holyangelscc.com/
+w968341056|Grace Presbyterian Church|36.0326|-89.3932|presbyterian|605 Cheatham Street|Dyersburg|TN|38024|(731) 285-3767|http://www.gracepres.org
+w968341059|Dyersburg Community Church of Christ|36.0326|-89.3945|churchofchrist|140 South Connell Avenue|Dyersburg|TN|38024|(731) 325-5334|http://stjosephave.churchofchrist.info/
+w969688331|Tabernacle Baptist Church|36.0316|-89.3802|baptist|539 East Court Street|Dyersburg|TN|38024|(731) 285-3735|http://www.tabernaclecharlotte.org
 w969688373|Calvary Hill Baptist Church|36.0358|-89.3981|baptist||Dyersburg|TN
-w969966227|Westside Baptist Church|36.0382|-89.4036|baptist||Dyersburg|TN
-w970518206|Born Again Church|36.0347|-89.3978||913 Forrest Street|Dyersburg|TN|38024
-w970518222|Church of Christ|36.0333|-89.4013|churchofchrist||Dyersburg|TN
-w970518229|Salter's Chapel AME|36.0334|-89.3993|methodist||Dyersburg|TN
+w969966227|Westside Baptist Church|36.0382|-89.4036|baptist||Dyersburg|TN|38024|(731) 285-0847|http://www.westsidebaptistchurch.com
+w970518206|Born Again Church|36.0347|-89.3978||913 Forrest Street|Dyersburg|TN|38024|(901) 801-0021
+w970518222|Church of Christ|36.0333|-89.4013|churchofchrist|214 Saint Joseph Ave|Dyersburg|TN|38024|(731) 286-4485|http://stjosephave.churchofchrist.info
+w970518229|Salter's Chapel AME|36.0334|-89.3993|methodist|1016 Scott St|Dyersburg|TN|38024|(731) 286-4149
 w985189775|Shady Grove Church|36.0305|-89.9724|||Gosnell|MO
 w987899597|Oreena Church|36.2332|-89.8891|||Kennett|MO
 w988346683|Glass Memorial Church|36.2555|-89.7070|||Hayti|MO

@@ -1,30 +1,54 @@
-n3056970201|United Baptist Church|45.0818|-69.0395|baptist|53 Main Road|Charleston|ME|04422
-n3060641424|Sebec Corner Baptist Church|45.2289|-69.1010|baptist||Sebec|ME
-n358223710|Saint Joseph's Catholic Church|45.6789|-69.7761|catholic|4140 Rockwood Road|Rockwood|ME|||https://portlanddiocese.org/church/st-joseph-rockwood-township
+n3056970201|United Baptist Church|45.0818|-69.0395|baptist|53 Main Road|Charleston|ME|04422|(207) 285-3451
+n3060641424|Sebec Corner Baptist Church|45.2289|-69.1010|baptist|685 Milo Rd|Sebec|ME|04426|(207) 564-7542
+n358223710|Saint Joseph's Catholic Church|45.6789|-69.7761|catholic|4140 Rockwood Road|Rockwood|ME|04478|(207) 695-2262|https://portlanddiocese.org/church/st-joseph-rockwood-township
 n358230424|Atkinson Church|45.1776|-69.0817|||Milo|ME
 n358230439|Church of the Nazarene|45.1889|-69.2325|nazarene||Dover-Foxcroft|ME
-n358230442|Congregational Church of Dover-Foxcroft|45.1842|-69.2309|ucc||Dover-Foxcroft|ME
+n358230442|Congregational Church of Dover-Foxcroft|45.1842|-69.2309|ucc|824 W Main St|Dover-Foxcroft|ME|04426|(207) 564-2872|http://www.dfcongo.org/
 n358230455|Guilford Assembly of God Church|45.1720|-69.3864|pentecostal|37 High Street|Guilford|ME|04443
-n358230458|Guilford Center Baptist Church|45.1926|-69.3514|baptist||Guilford|ME
+n358230458|Guilford Center Baptist Church|45.1926|-69.3514|baptist|194 Butter St|Guilford|ME|04443|(207) 717-6364
 n358230472|Living Word Assembly of God Church|45.1839|-69.2231|pentecostal||Dover-Foxcroft|ME
-n358230493|Parkman Baptist Church|45.1324|-69.4343|baptist|693 State Highway 150|Parkman|ME|04443
-n358230500|Peoples United Methodist Church|45.4609|-69.6156|methodist||Greenville Junction|ME
-n358230516|Sebec Village Community Christian Church|45.2738|-69.1186|||Sebec|ME
+n358230493|Parkman Baptist Church|45.1324|-69.4343|baptist|693 State Highway 150|Parkman|ME|04443|(207) 876-2815
+n358230500|Peoples United Methodist Church|45.4609|-69.6156|methodist|407 Pritham Ave|Greenville Junction|ME|04442|(207) 695-3432|http://www.umc.org
+n358230516|Sebec Village Community Christian Church|45.2738|-69.1186||734 Sebec Village Rd|Sebec|ME|04481|(207) 564-8251
 n358230520|Shirley United Methodist Church|45.3653|-69.6256|methodist||Shirley|ME
 n358230527|United Baptist Church of Dover|45.1842|-69.2245|baptist||Dover-Foxcroft|ME
-n358230528|United Methodist Church|45.1842|-69.2250|methodist||Dover-Foxcroft|ME
-n358234748|Church of the Open Bible|45.0834|-69.0513||120 School Road|Charleston|ME|||http://www.charlestoncob.com/
+n358230528|United Methodist Church|45.1842|-69.2250|methodist|156 E Main St|Dover-Foxcroft|ME|04426|(207) 564-8055|http://www.umc.org/
+n358234748|Church of the Open Bible|45.0834|-69.0513||120 School Road|Charleston|ME|04422|(207) 285-3865|http://www.charlestoncob.com/
 n358235080|Wilderness Community Church|45.0237|-69.2884|nondenom||Dexter|ME
-n7199185654|Saint Augustines Episcopal Church|45.1691|-69.2311|episcopal|1213 Dexter Road|Dover-Foxcroft|ME|04426
+n7199185654|Saint Augustines Episcopal Church|45.1691|-69.2311|episcopal|1213 Dexter Road|Dover-Foxcroft|ME|04426|(207) 564-7075
+o102091743477499|Corinth United Methodist Church|45.0059|-69.0248|methodist|275 Main St|Corinth|ME|04427|(207) 285-3557|https://www.corinthunitedmethodist.com/
+o108327879480167|Dover Foxcroft Church of the Nazarene|45.1613|-69.2311|nazarene|4 Paine Rd|Dover Foxcroft|ME|04426|(207) 577-7100|http://nazarene.org/article/ntc-manchester-offers-study-abroad-opportunities
+o125478191881964|Calvary Chapel Maine Highlands|45.1921|-69.2299|nondenom|48 Morton Ave|Dover Foxcroft|ME|04426|(207) 564-9058|http://ccmainehighlands.org/
+o142995134544934|Trinity Baptist Church|45.0695|-69.8895|baptist|64 Old Canada Rd|Moscow|ME|04920|(207) 431-3280|http://www.tbcmoscow.com/
+o167030101123705|Calvary Chapel Corinth|45.0055|-69.0239|nondenom|284 Main St|Corinth|ME|04427|(207) 433-5998|https://www.youtube.com/@cccorinth
+o177918103326791|Anchor Holds Church of God|45.1815|-69.2248|pentecostal|57 High St|Dover Foxcroft|ME|04426|(207) 285-0023
+o220170966146795|Rockwood Community Church|45.6752|-69.7395|nondenom|1 Lake St|Rockwood|ME|04478|(207) 534-7325|http://unionchurchmoosehead.org
+o231463209803803|Apostolic Faith Tabernacle|45.0242|-69.2887|pentecostal|7 Pleasant St|Dexter|ME|04930|(207) 924-6416|http://www.upci.org
+o235883329518710|Lagrange Full Gospel Assembly|45.1818|-69.2197|pentecostal|4895 Bennoch Rd|Dover Foxcroft|ME|04453|(207) 943-5049
+o249350257412155|The Forks West Forks Congregational Church, UCC|45.3361|-69.9672|ucc|2890 US Rte 201|West Forks|ME|04985|(207) 649-5543|http://www.maineucc.org/
+o261704663580376|Grace Bible Church|45.1643|-69.3536|nondenom|40 Douty Hill Rd|Sangerville|ME|04479|(207) 876-2240|https://www.gracebiblechurchsangerville.com/
+o265156556406545|New Life Baptist Church|45.0941|-69.2123|baptist|2385 Dexter Rd|Dover Foxcroft|ME|04426|(207) 343-1864|http://www.nlbcdover.com/
+o280871666019911|Garland Community Baptist Church|45.0406|-69.1599|baptist|26 Oliver Hill Rd|Garland|ME|04939|(207) 924-6475
+o39550722834674|Cambridge Baptist Church|45.0270|-69.4750|baptist|9 N Rd|Cambridge|ME|04923|(207) 277-3234
+o49195994755461|FBC of Dexter, Maine|45.0244|-69.2901|baptist|5 Main St|Dexter|ME|04930|(207) 924-7167|http://www.fbcdexter.com/
+o5683723953288|New Hope Baptist Church|45.0171|-69.2893|baptist|130 Spring St|Dexter|ME|04930|(207) 924-7419|http://www.newhopedexter.org/
+o57571426438792|Swedish Lutheran Church|45.2858|-69.5028|lutheran||Monson|ME|||http://en.wikipedia.org/wiki/index.html
+o69521231729146|Garland Christian Fellowship|45.0346|-69.1553||108 Corinth Rd|Garland|ME|04939|(207) 200-1211|http://garlandchristianfellowship.org/
+o70420925194535|The Bridge Church|45.2289|-69.0978||676 Milo Rd|Sebec|ME|04481|(207) 717-4701
+o74500336151144|Greenville Union Church|45.4589|-69.5912||2 Moosehead Lake Rd|Greenville|ME|04441|(207) 695-2496|http://unionchurchmoosehead.org/
+o80540151873072|Antioch Missionary Baptist Church|45.0209|-69.2936|baptist|59 Main St|Dexter|ME|04930|(207) 217-4695
+o81427678898676|Power Source Ministries|45.0282|-69.2949||63 Abbott Hill Rd|Dexter|ME|04930|(207) 924-2101
+o87943219954487|Dexter Pentecostal Church|45.0135|-69.2945|pentecostal|48 Railroad Ave|Dexter|ME|04930|(207) 924-3350
+o96963064641456|Discovery Bible Church|45.1836|-69.2256|nondenom|146 E Main St|Dover Foxcroft|ME|04426|(207) 564-8935|http://Discovery-Bible-Church.com/
 w1515820740|Saint Thomas Aquinas Catholic Church|45.1815|-69.2260|catholic|43 High Street|Dover-Foxcroft|ME|04426|(207) 924-7104
-w301619013|Charleston Pentecostal Church|45.0734|-69.0362|pentecostal|185 Main Road|Charleston|ME|04422||https://www.charlestonchurch.net/
+w301619013|Charleston Pentecostal Church|45.0734|-69.0362|pentecostal|185 Main Road|Charleston|ME|04422|(207) 285-3504|https://www.charlestonchurch.net/
 w341328950|Abbot Evangelical Free Church|45.1870|-69.4530||102 Main Road|Abbot Village|ME|04406||https://www.abbotefreechurch.com/
 w392529781|Bingham Congregational Church|45.0575|-69.8819|ucc|7 Meadow Street|Bingham|ME|04920|(207) 672-3218|http://www.binghamcongregational.org/
 w395166575|Saint Peter Catholic Church|45.0546|-69.8804|catholic|26 Owens Street|Bingham|ME|04920|(207) 672-3912
-w405229980|Bingham Church of the Nazarene|45.0581|-69.8808|nazarene|26 Meadow Street|Bingham|ME|04920|(207) 672-3690
-w450071746|Monson Community Church|45.2874|-69.5012|nondenom|19 Greenville Road|Monson|ME|04464
-w547104423|Church of the Open Bible|45.4544|-69.5933||8 Sherwood Avenue|Greenville|ME|04441||https://www.cob-greenvillemaine.com/
-w547104455|New Life Church|45.4542|-69.5975||60 Mayhew Manor|Greenville|ME
-w637629630|Holy Family Catholic Church|45.4596|-69.5989|catholic|145 Pritham Avenue|Greenville|ME|04441
-w661873554|Guilford United Methodist Church|45.1697|-69.3868|methodist|3 School Street|Guilford|ME|04443
-w878617337|Saint Anne Catholic Church|45.0200|-69.2885|catholic|64 Free Street|Dexter|ME|04930|(207) 924-7104
+w405229980|Bingham Church of the Nazarene|45.0581|-69.8808|nazarene|26 Meadow Street|Bingham|ME|04920|(207) 672-3690|http://www.nazarene.org/
+w450071746|Monson Community Church|45.2874|-69.5012|nondenom|19 Greenville Road|Monson|ME|04464|(207) 997-3760|https://monsonmaine.org/local-establishments/religious-organizations/
+w547104423|Church of the Open Bible|45.4544|-69.5933||8 Sherwood Avenue|Greenville|ME|04441|(207) 695-3001|https://www.cob-greenvillemaine.com/
+w547104455|New Life Church|45.4542|-69.5975||60 Mayhew Manor|Greenville|ME|04441|(207) 695-4316|http://newlifechurchmoosehead.com/
+w637629630|Holy Family Catholic Church|45.4596|-69.5989|catholic|145 Pritham Avenue|Greenville|ME|04441|(207) 695-2262|https://holyfamilygreenville.org/
+w661873554|Guilford United Methodist Church|45.1697|-69.3868|methodist|3 School Street|Guilford|ME|04443|(207) 876-3372|http://www.umc.org
+w878617337|Saint Anne Catholic Church|45.0200|-69.2885|catholic|64 Free Street|Dexter|ME|04930|(207) 924-7104|https://ourladyofthesnowsme.org/

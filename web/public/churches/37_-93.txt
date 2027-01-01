@@ -1,24 +1,24 @@
-n11704952654|Sacred Heart Church|37.4982|-92.8222|catholic|310 Spruce Street|Conway|MO||(417) 589-6782
-n12043630218|Graceland New Testament Church|37.9977|-92.7836||70 State Road D|Camdenton|MO|65020
+n11704952654|Sacred Heart Church|37.4982|-92.8222|catholic|310 Spruce Street|Conway|MO|65632|(417) 589-6782|https://dioscg.org/about/diocesan-history/sacred-heart-parish-conway-mo
+n12043630218|Graceland New Testament Church|37.9977|-92.7836||70 State Road D|Camdenton|MO|65020|(573) 873-2055|http://gracelandmo.com
 n13249095456|Phillipsburg United Methodist|37.5530|-92.7873|methodist|184 Pearl Street|Phillipsburg|MO|65722
 n13249095457|Phillipsburg Baptist Church|37.5539|-92.7867|baptist|128 Center Street|Phillipsburg|MO|65722
-n1326863743|First Baptist Church|37.5022|-92.8328|baptist||Conway|MO
-n14400373945|Hope Church of the Nazarene|37.3403|-92.9244|nazarene||Marshfield|MO
-n2767129221|Cabool Second Baptist Church|37.1100|-92.0938|baptist||Cabool|MO
+n1326863743|First Baptist Church|37.5022|-92.8328|baptist|148 S Shiloh Ave|Conway|MO|65632|(417) 589-3232|http://www.firstbaptistconway.com
+n14400373945|Hope Church of the Nazarene|37.3403|-92.9244|nazarene|226 Church St|Marshfield|MO|65706|(417) 241-6868|https://www.marshfieldhope.com/
+n2767129221|Cabool Second Baptist Church|37.1100|-92.0938|baptist|13475 Industrial Dr|Cabool|MO|65689|(417) 962-3608|http://www.caboolsbc.com/
 n358022278|A B Church|37.8938|-92.8905|||Macks Creek|MO
-n358022733|Amity Church|37.4053|-92.7171|||Niangua|MO
+n358022733|Amity Church|37.4053|-92.7171||2737 Amity Rd|Niangua|MO|65713
 n358022988|Antioch Church|37.1742|-92.6699|||Seymour|MO
-n358023056|Antioch Church|37.6367|-92.5591|||Lebanon|MO
+n358023056|Antioch Church|37.6367|-92.5591|baptist|26011 Evanston Rd|Lebanon|MO|65536|(417) 532-3816
 n358023179|Ashley Church|37.1187|-92.5116|||Mansfield|MO
-n358023201|Assembly of God Church|37.9212|-92.2577|pentecostal||Crocker|MO
+n358023201|Assembly of God Church|37.9212|-92.2577|pentecostal|16642 MO-17|Crocker|MO|65452|(235) 203-9282|http://Crocker-assembly-of-god.axiaos.app/
 n358023782|Bear Thicket Church|37.5456|-92.7043|||Phillipsburg|MO
 n358024220|Bethel Church|37.2495|-92.7160|||Seymour|MO
 n358025331|Brush Arbor Church|37.0384|-92.6460|||Ava|MO
-n358025467|Buffalo Prairie Church|37.9761|-92.5916|||Camdenton|MO
-n358025988|Candock Church|37.7264|-92.7299|||Lebanon|MO
-n358026276|Caudle Church|37.1428|-92.4107|||Norwood|MO
+n358025467|Buffalo Prairie Church|37.9761|-92.5916|baptist|3477 State Rd E|Camdenton|MO|65591|(573) 317-9454
+n358025988|Candock Church|37.7264|-92.7299|baptist|26520 Hwy Aa|Lebanon|MO|65536|(417) 588-2792
+n358026276|Caudle Church|37.1428|-92.4107|baptist|2550 Thomas Rd|Norwood|MO|65717|(417) 746-8100
 n358026460|Cedar Grove Church|37.2498|-92.1740|||Mountain Grove|MO
-n358026520|Cedar Ridge Church|37.6534|-92.9127|||Buffalo|MO
+n358026520|Cedar Ridge Church|37.6534|-92.9127||521 Cedar Ridge Rd|Buffalo|MO|65590|(417) 345-6148|https://cedarridgemo.wixsite.com/cedar-ridge-church
 n358027004|Church of Christ|37.3203|-92.6027|churchofchrist||Hartville|MO
 n358027028|Church of God|37.2950|-92.4952|pentecostal||Hartville|MO
 n358028006|Coon Creek Church|37.3117|-92.4357|||Hartville|MO
@@ -31,7 +31,7 @@ n358028599|Detherage Church|37.6650|-92.5493|||Lebanon|MO
 n358029210|Ebenezer Church|37.3001|-92.8377|||Marshfield|MO
 n358029346|Elm Grove Church|37.9550|-92.4366|||Richland|MO
 n358029443|Emery Church|37.3564|-92.0240|||Houston|MO
-n358029455|Emmanuel Chapel|37.6412|-92.7435|||Lebanon|MO
+n358029455|Emmanuel Chapel|37.6412|-92.7435||20977 Normandy Dr|Lebanon|MO|65536|(417) 991-9212|http://www.emmanuelchapel.org
 n358029903|Fairmount Church|37.0687|-92.3224|||Mountain Grove|MO
 n358029971|Fairview Church|37.0270|-92.5218|||Ava|MO
 n358029973|Fairview Church|37.1720|-92.3213|||Mountain Grove|MO
@@ -40,25 +40,25 @@ n358029979|Fairview Church|37.4889|-92.5443|||Lebanon|MO
 n358029980|Fairview Church|37.5128|-92.5446|||Lebanon|MO
 n358030190|Fellowship Church|37.6934|-92.7460|||Lebanon|MO
 n358030613|Friendship Baptist Church|37.2467|-92.3000|baptist||Mountain Grove|MO
-n358030616|Friendship Church|37.2642|-92.9616|||Marshfield|MO
+n358030616|Friendship Church|37.2642|-92.9616|baptist|8400 State Hwy KK|Marshfield|MO|65706|(417) 468-5116|https://www.friendshipbaptist.com
 n358030620|Friendship Church|37.8153|-92.6349|||Lebanon|MO
 n358030913|Glad Hill Church|37.0670|-92.6377|||Mansfield|MO
 n358031012|Good Hope Church|37.3312|-92.8416|||Marshfield|MO
 n358031029|Goodwin Calvary Church|37.8686|-92.6524|||Camdenton|MO
 n358031309|Greenwood Church|37.1620|-92.1732|||Mountain Grove|MO
 n358031489|Hamilton Creek Church|37.1964|-92.1127|||Cabool|MO
-n358031642|Happy Hill Church|37.5928|-92.5213|||Lebanon|MO
+n358031642|Happy Hill Church|37.5928|-92.5213|||Lebanon|MO|65536||http://www.happyhillchurch.com/
 n358031731|Happy Home Church|37.4820|-92.7477|||Conway|MO
 n358031755|Happy Ridge Church|37.1766|-92.4693|||Hartville|MO
 n358031856|Harmony Church|37.5550|-92.8874|||Conway|MO
 n358032480|Hickory Ridge Church|37.3664|-92.1574|||Upton|MO
 n358032601|High Point Church|37.3556|-92.7391|||Niangua|MO
-n358032605|High Point Church|37.8997|-92.6052|||Camdenton|MO
-n358032630|High Prairie Church|37.3089|-92.7940|||Marshfield|MO
-n358032663|Highland Park Church|37.6584|-92.6443|||Lebanon|MO
-n358032693|Highway Church|37.0034|-92.6229|||Ava|MO
+n358032605|High Point Church|37.8997|-92.6052|baptist|5168 Bb-28|Camdenton|MO|65567|(417) 286-3045|http://www.highpointbaptist.org
+n358032630|High Prairie Church|37.3089|-92.7940|baptist|24013 State Rte 38|Marshfield|MO|65706|(417) 468-6585
+n358032663|Highland Park Church|37.6584|-92.6443|pentecostal|300 Jessie St|Lebanon|MO|65536|(417) 532-9271|http://www.highlandparkcog.org
+n358032693|Highway Church|37.0034|-92.6229|nazarene|Higgins Family Farm|Ava|MO|65608|(417) 683-5341|http://www.highwaynaz.org/
 n358032944|Hough Chapel|37.5453|-92.5066|||Lebanon|MO
-n358034154|Lead Hill Church|37.1106|-92.6299|||Mansfield|MO
+n358034154|Lead Hill Church|37.1106|-92.6299||1505 Lucky Rd|Mansfield|MO|65704
 n358034269|Liberty Church|37.5762|-92.9288|||Buffalo|MO
 n358034271|Liberty Church|37.5945|-92.7224|||Phillipsburg|MO
 n358034553|Little Creek Church|37.3039|-92.5635|||Hartville|MO
@@ -74,14 +74,14 @@ n358036092|Morning Sun Church|37.2214|-92.3196|||Mountain Grove|MO
 n358036304|Mount Everett Church|37.0373|-92.6049|||Ava|MO
 n358036390|Mt Horeb Church|37.9022|-92.7331|||Camdenton|MO
 n358036469|Mount Moriah Church|37.3145|-92.5074|||Hartville|MO
-n358036623|Mount Olivette Church|37.7070|-92.5805|||Lebanon|MO
+n358036623|Mount Olivette Church|37.7070|-92.5805|pentecostal|24902 Highway MM|Lebanon|MO|65536|(417) 532-7730|http://www.ag.org
 n358036684|Mount Pleasant Church|37.0514|-92.5688|||Mansfield|MO
 n358037074|Mount Zion Church|37.1789|-92.4229|||Norwood|MO
 n358037081|Mount Zion Church|37.2001|-92.1938|||Mountain Grove|MO
 n358037084|Mount Zion Church|37.2578|-92.6688|||Hartville|MO
 n358037103|Mount Zion Church|37.5956|-92.7980|||Phillipsburg|MO
 n358037252|Mountain Creek Church|37.7714|-92.7738|||Lebanon|MO
-n358037294|Mountain Valley Church|37.1892|-92.3513|||Mountain Grove|MO
+n358037294|Mountain Valley Church|37.1892|-92.3513|baptist|7730 Mountain Valley Rd|Mountain Grove|MO|65711|(417) 349-5157
 n358037431|Myetta Church|37.9611|-92.7010||2550 Old South 5|Camdenton|MO|65020
 n358037787|New Haven Church|37.0270|-92.4946|||Ava|MO
 n358037875|New Hope Church|37.5953|-92.5941|||Lebanon|MO
@@ -89,55 +89,55 @@ n358037877|New Hope Church|37.6142|-92.8509|||Phillipsburg|MO
 n358037974|New Prospect Church|37.5789|-92.9913|||Buffalo|MO
 n358038320|Oak Forest Church|37.0484|-92.4182|||Norwood|MO
 n358038362|Oak Grove Church|37.6623|-92.7899|||Lebanon|MO
-n358038407|Oak Hill Church|37.3023|-92.0646|||Houston|MO
+n358038407|Oak Hill Church|37.3023|-92.0646|||Houston|MO||(417) 217-1657
 n358038470|Oakland Church|37.6339|-92.5413|||Lebanon|MO
-n358038739|Orla Church|37.5228|-92.5785|||Lebanon|MO
+n358038739|Orla Church|37.5228|-92.5785|baptist|24698 Hwy V|Lebanon|MO|65536|(417) 588-1589
 n358039066|Pea Ridge Church|37.2124|-92.6076|||Hartville|MO
 n358039108|Peace Valley Church|37.1654|-92.4658|||Norwood|MO
 n358039439|Pleasant Grove Church|37.1631|-92.0518|||Cabool|MO
 n358039440|Pleasant Grove Church|37.2187|-92.9905|||Fordland|MO
-n358039443|Pleasant Grove Church|37.8120|-92.6171|||Lebanon|MO
+n358039443|Pleasant Grove Church|37.8120|-92.6171||32450 Pine View Dr|Lebanon|MO|65536|(417) 286-4202
 n358039492|Pleasant Hill Church|37.2323|-92.8580|||Diggins|MO
 n358039500|Pleasant Hill Church|37.8092|-92.9810|||Buffalo|MO
 n358039659|Pleasant Valley Church|37.1656|-92.6602|||Mansfield|MO
-n358039663|Pleasant Valley Church|37.3412|-92.4160|||Hartville|MO
+n358039663|Pleasant Valley Church|37.3412|-92.4160|baptist|6411 N Highway E|Hartville|MO|65667||http://greenvalleybaptistchurch.com/
 n358039697|Pleasant View Church|37.4556|-92.5202|||Lebanon|MO
 n358039971|Prior Church|37.0026|-92.3021|||Mountain Grove|MO
-n358039989|Prospect Church|37.3037|-92.7357|||Marshfield|MO
+n358039989|Prospect Church|37.3037|-92.7357|nondenom||Marshfield|MO||(417) 859-3040|http://www.umc.org
 n358040136|Reagan Church|37.8261|-92.6616|||Lebanon|MO
 n358040143|Red Hill Church|37.2248|-92.4902|||Hartville|MO
 n358040362|Rock Chapel|37.2217|-92.4013|||Hartville|MO
 n358041001|Saint Luke Church|37.4306|-92.9355|||Marshfield|MO
 n358041284|Salem Church|37.5695|-92.7227|||Phillipsburg|MO
 n358041565|Shady Church|37.3778|-92.5829|||Hartville|MO
-n358041602|Shady Grove Church|37.4431|-92.9896|||Marshfield|MO
+n358041602|Shady Grove Church|37.4431|-92.9896||2348 State Hwy EE|Marshfield|MO|65644
 n358042316|Southside Church|37.9936|-92.7182|||Camdenton|MO
 n358042900|Stony Point Church|37.1264|-92.3199|||Mountain Grove|MO
-n358043549|Sunshine Church|37.2676|-92.5500|||Hartville|MO
-n358043690|Sweet Home Church|37.9039|-92.1977|||Waynesville|MO
+n358043549|Sunshine Church|37.2676|-92.5500|pentecostal|3504 Sunshine Rd|Hartville|MO|65667|(417) 741-1423
+n358043690|Sweet Home Church|37.9039|-92.1977||19535 Bend Rd|Waynesville|MO|65452|(573) 842-9462
 n358043880|Thomas Chapel|37.6653|-92.5313|||Lebanon|MO
 n358043978|Tombleson Church|37.2276|-92.6346|||Hartville|MO
 n358044216|Union Chapel|37.0689|-92.9163|||Fordland|MO
 n358044232|Union Church|37.6264|-92.8338|||Phillipsburg|MO
-n358044233|Union Church|37.9270|-92.6721|||Camdenton|MO
+n358044233|Union Church|37.9270|-92.6721|baptist|2143 State Hwy P|Camdenton|MO|65020|(573) 346-6230
 n358044594|Victory Church|37.7175|-92.6677|||Lebanon|MO
 n358045119|Warden Chapel|37.4873|-92.8802|||Conway|MO
-n358045180|Washington Church|37.5934|-92.6674|||Lebanon|MO
+n358045180|Washington Church|37.5934|-92.6674||17792 Ostrich Dr|Lebanon|MO|65536|(417) 588-1244|http://www.washingtonchristianchurch.com/
 n358045607|Whetstone Church|37.1351|-92.3521|||Mountain Grove|MO
-n358045719|White Oak Pond Church|37.5731|-92.6424|||Lebanon|MO
+n358045719|White Oak Pond Church|37.5731|-92.6424|presbyterian|16551 Highway 5|Lebanon|MO|65536|(417) 532-5049|http://whiteoakpond.org/
 n358046055|Wolf Creek Church|37.1112|-92.5354|||Mansfield|MO
 n358046057|Wolf Creek Church|37.1787|-92.5248|||Hartville|MO
 n358046347|Zion Church|37.8709|-92.7113|||Camdenton|MO
-n358046558|Beulah Church|37.8770|-92.3674|||Richland|MO
+n358046558|Beulah Church|37.8770|-92.3674|||Richland|MO|||http://beulahpeople.com/
 n358046922|Mountview Church|37.9353|-92.4449|||Richland|MO
 n358047120|Benton Branch Church|37.6848|-92.9835|||Buffalo|MO
 n358047203|Mount Sinai Church|37.2841|-92.8753|||Marshfield|MO
 n358047427|Rock Springs Church|37.2767|-92.2074|||Upton|MO
-n358051044|Eureka Church|37.4528|-92.7093|||Conway|MO
+n358051044|Eureka Church|37.4528|-92.7093|||Conway|MO|65632
 n358051045|Macedonia Church|37.3900|-92.7457|||Niangua|MO
-n358051050|Prospect Church|37.3731|-92.7102|||Niangua|MO
+n358051050|Prospect Church|37.3731|-92.7102|baptist|1165 State Hwy M|Niangua|MO|65713|(417) 473-9710
 n358051053|Pleasant View Church|37.1884|-92.9377|||Fordland|MO
-n358051099|Prosperine Church|37.7931|-92.7663|||Lebanon|MO
+n358051099|Prosperine Church|37.7931|-92.7663|baptist|14431 Kinfolk Rd|Lebanon|MO|65463|(417) 588-1434
 n358051104|Dove Church|37.7900|-92.6818|||Lebanon|MO
 n358051133|Brush Creek Church|37.6128|-92.7146|||Lebanon|MO
 n358051155|Durbin Church|37.3750|-92.5024|||Hartville|MO
@@ -149,32 +149,32 @@ n358051275|Hopkins Church|37.2948|-92.3177|||Mountain Grove|MO
 n358051372|Fairview Church|37.0934|-92.3960|||Norwood|MO
 n358051741|Ballard Church|37.3720|-92.2218|||Upton|MO
 n358052032|Dudley Church|37.3731|-92.7738|||Niangua|MO
-n358052087|Flatwoods Church|37.6678|-92.8443|||Lebanon|MO
+n358052087|Flatwoods Church|37.6678|-92.8443||22862 State Hwy OO|Lebanon|MO|65536
 n358052189|Old Liberty Church|37.2540|-92.7518|||Marshfield|MO
 n358052458|Shiloh Church|37.0226|-92.5021|||Ava|MO
-n358055210|Bailey Chapel|37.7556|-92.9346|||Buffalo|MO
+n358055210|Bailey Chapel|37.7556|-92.9346||1481 MO-64|Buffalo|MO|65764|(573) 286-9543
 n358055222|Harmony Church|37.0898|-92.8149|||Seymour|MO
 n358055231|Nazarene Church|37.0323|-92.8268|nazarene||Ava|MO
 n358055232|Pleasant Ridge Church|37.0384|-92.8357|||Ava|MO
 n358055233|Christian Union Church|37.0434|-92.8302|||Ava|MO
 n358055234|Wagner Church|37.0614|-92.8718|||Fordland|MO
 n358055236|Bruner Church|37.0109|-92.9668|||Sparta|MO
-n358055239|West Finley Church|37.0945|-92.9699|||Fordland|MO
+n358055239|West Finley Church|37.0945|-92.9699|baptist|258 Olga Rd|Fordland|MO|65652|(417) 738-2122|http://www.webcobaptist.org
 n358055242|Green Hill Chapel|37.1237|-92.9605|||Fordland|MO
-n358055246|Mount Gillian Church|37.1148|-92.9174|||Fordland|MO
+n358055246|Mount Gillian Church|37.1148|-92.9174|baptist|3070 Green Hill Rd|Fordland|MO|65652|(417) 634-3897
 n358055253|Fairview Church|37.0867|-92.9085|||Fordland|MO
 n358055262|Cass Chapel|37.2228|-92.9185|||Fordland|MO
 n358055266|Seventh Day Adventist Church|37.3689|-92.8689|adventist||Marshfield|MO
-n358055268|Black Oak Church|37.3375|-92.7971|||Niangua|MO
-n358055275|Church of Christ|37.3276|-92.9067|churchofchrist||Marshfield|MO
+n358055268|Black Oak Church|37.3375|-92.7971|baptist|5433 State Highway DD|Niangua|MO|65706|(417) 468-3049
+n358055275|Church of Christ|37.3276|-92.9067|churchofchrist|1040 S Marshall St|Marshfield|MO|65706|(417) 849-9400
 n358055280|Calvary Church|37.3495|-92.9299|||Marshfield|MO
 n358055284|Haymes Chapel|37.4139|-92.9882|||Marshfield|MO
 n358055288|Full Gospel Church|37.4278|-92.9996|pentecostal||Marshfield|MO
 n358055291|Conway Church|37.4708|-92.8344|||Conway|MO
 n358055293|Good Spring Church|37.4398|-92.7793|||Niangua|MO
 n358055295|Copening Church|37.3760|-92.7817|||Niangua|MO
-n358055296|Twilight Church|37.5250|-92.8296|||Conway|MO
-n358055300|Lees Summit Church|37.6139|-92.8338|||Phillipsburg|MO
+n358055296|Twilight Church|37.5250|-92.8296||13000 Martingale Dr|Conway|MO|65632
+n358055300|Lees Summit Church|37.6139|-92.8338||11039 State Hwy 32|Phillipsburg|MO|65536|(417) 589-2647
 n358055305|Sportsmen Outdoor Chapel|37.7175|-92.8488|||Lebanon|MO
 n358055309|Dallas County Community Church|37.6753|-92.9932|nondenom||Buffalo|MO
 n358055311|London Smoke Church|37.6737|-92.9649|||Buffalo|MO
@@ -197,7 +197,7 @@ n358063263|Brownfield Missionary Church|37.6617|-92.3738|||Waynesville|MO
 n358063315|Calvary Church|37.8589|-92.0713|||Saint Robert|MO
 n358063500|Cedar Bluff Church|37.5653|-92.2549|||Roubidoux|MO
 n358063570|Claxton Church|37.4381|-92.4804||||MO
-n358063639|Crossroads Church|37.6817|-92.4302|||Lebanon|MO
+n358063639|Crossroads Church|37.6817|-92.4302||24174 Upton Dr|Lebanon|MO|65556|(417) 588-1945
 n358063661|Deer Lick Church|37.8314|-92.2682|||Waynesville|MO
 n358063726|Ellis Prairie Chapel|37.4139|-92.0207|||Roubidoux|MO
 n358063747|Eureka Church|37.8231|-92.4293|||Richland|MO
@@ -207,19 +207,19 @@ n358063796|Fairview Church|37.7164|-92.2663|||Waynesville|MO
 n358063803|Falcon Church|37.6023|-92.3752|||Lebanon|MO
 n358063883|Gospel Tabernacle Church|37.9617|-92.0893|||Dixon|MO
 n358064001|Hopewell Church|37.6709|-92.1018|||Saint Robert|MO
-n358064027|Idumea Church|37.7640|-92.3203|||Waynesville|MO
+n358064027|Idumea Church|37.7640|-92.3203|baptist|25975 Sherwood Ln|Waynesville|MO|65534|(573) 557-9743
 n358064164|Liberty Church|37.4056|-92.4074|||Hartville|MO
 n358064234|Long Hollow Church|37.5795|-92.1121|||Saint Robert|MO
 n358064298|McBride Church|37.4931|-92.4960|||Lebanon|MO
-n358064379|Mount Gibson Church|37.7849|-92.2110|||Waynesville|MO
-n358064436|Mount Pisgah Church|37.1245|-92.0149|||Sargent|MO
+n358064379|Mount Gibson Church|37.7849|-92.2110|baptist|25810 Springfield Rd|Waynesville|MO|65583|(573) 774-6453
+n358064436|Mount Pisgah Church|37.1245|-92.0149|baptist|2350 Mt Pisgah Rd|Sargent|MO|65689|(417) 962-3021
 n358064444|Mount Pleasant Church|37.7439|-92.4857|||Lebanon|MO
 n358064447|Mount Salem Church|37.6489|-92.4210|||Lebanon|MO
-n358064523|New Home Church|37.5862|-92.4060|||Lebanon|MO
+n358064523|New Home Church|37.5862|-92.4060|baptist|17705 Utility Dr|Lebanon|MO|65470|(417) 718-7444
 n358064624|Palace Church|37.6269|-92.1445|||Saint Robert|MO
 n358064636|Pea Ridge Church|37.0745|-92.0882|||Sargent|MO
 n358064673|Pine Flat Church|37.0487|-92.1160|||Cabool|MO
-n358064698|Pisgah Church|37.9470|-92.0663|||Dixon|MO
+n358064698|Pisgah Church|37.9470|-92.0663|baptist|14446 Columbia Rd|Dixon|MO|65459||https://pisgahbaptistdixon.wixsite.com/church
 n358064738|Porter Chapel|37.5111|-92.4382|||Lebanon|MO
 n358065094|Sunny View Church|37.6270|-92.4991|||Lebanon|MO
 n358065195|Union Chapel|37.3292|-92.2666|||Upton|MO
@@ -229,76 +229,310 @@ n358065610|Sheppard Church|37.9223|-92.1149|||Dixon|MO
 n358065979|Berean Church|37.7739|-92.3624|||Waynesville|MO
 n358066801|Cedar Valley Church|37.3270|-92.1993|||Upton|MO
 n8179808095|Dogwood Tabernacle|37.0281|-92.8537|nazarene||Ava|MO||||Su 10:30 "Scripture Service"; Su 12:30 "Worship Service"
+o101222325858641|S. Hwy. Five church of Christ|37.5769|-92.6422|churchofchrist|1940 S. Hwy. Five|Lebanon|MO|65536|(417) 532-4590|http://www.lebanonmissourichurchofchrist.com/
+o101334231282439|First Freewill Baptist Church|37.8119|-92.2329|baptist|2001 U.S. Route 66|Waynesville|MO|65583|(573) 774-6412|http://www.waynesvillefwb.com/about-us-1
+o102089422203043|Mtn Grove Full Gospel Church|37.1225|-92.2586|pentecostal|804 S Wall St|Mountain Grove|MO|65711|(417) 712-4456
+o103839191806361|First United Methodist Church|37.1280|-92.0994|methodist|501 Paul St|Cabool|MO|65689|(417) 962-4672
+o104457993262084|Gasconade Baptist Church|37.9093|-92.1384|baptist|16349 Holtsman Rd|Dixon|MO|65459|(573) 759-6112
+o106983687980544|Russ Church|37.5951|-92.5942||18020 State Hwy HH|Lebanon|MO|65536|(417) 664-6969
+o106989311501351|Heartland Baptist Fellowship|37.3406|-92.8662|baptist|74 Sweetbriar Dr|Marshfield|MO|65706|(417) 859-7513
+o107919311604051|Ozark Mennonite Church|37.1433|-92.7197|mennonite|811 Star Rd|Seymour|MO|65746|(417) 935-4664
+o108244941930095|Cornerstone Baptist Church|37.8598|-92.3855|baptist|802 E Jefferson Ave|Richland|MO|65556|(573) 765-5135|http://cbcrichland.org/
+o108399353300475|Highway of Holiness Church|37.1103|-92.4797|pentecostal|4902 Old Highway 60|Norwood|MO|65717|(417) 766-2144|https://www.hwyofholiness.org/
+o112350521169582|Willow Springs Church|37.1911|-92.2733|||Mountain Grove|MO|65711|(417) 926-3371
+o112905435031624|First Christian Church of Richland|37.8607|-92.3813|disciples|1200 MO-133|Richland|MO|65556|(573) 765-3384|http://www.fccrichland.com/
+o113874011316642|Restoration Community Church|37.3362|-92.9066|nondenom|109 Commercial St|Marshfield|MO|65706|(417) 425-5533|https://www.paypal.com/cgi-bin/webscr
+o115289341254875|First Baptist Church|37.9948|-92.0988|baptist|400 W 4th St|Dixon|MO|65459|(573) 759-7911|http://fbctyler.org/
+o115687982264554|New Life Christian Church - Marshfield Missouri|37.3355|-92.9003||408 S Olive St|Marshfield|MO|65706|(417) 241-3436|http://www.newlifechristianchurch.org
+o11587127025908|First Congregational Church|37.6843|-92.6630|ucc|180 Harwood Ave|Lebanon|MO|65536|(417) 532-4225|http://www.ucc.org/
+o116198593761740|Church of the Nazarene|37.7063|-92.6684|nazarene|1701 Lynn St|Lebanon|MO|65536|(417) 588-1418|http://www.nazarene.org
+o116368020390801|Diggins Baptist Church|37.1691|-92.8710|baptist|3700 Normandy Rd|Seymour|MO|65746|(417) 738-4114|http://digginsbaptist.com/
+o118319659423353|Rock of Ages Church|37.8080|-92.1264||15300 Texas Rd|St Robert|MO|65584|(573) 336-5624|http://roachurch.net
+o118557662692589|First Christian Church|37.1332|-92.2653|disciples|522 N Oakland Ave|Mountain Grove|MO|65711|(417) 926-3428|http://mgfcc.net/
+o119887361547640|Peace Lutheran Church|37.3385|-92.9032|lutheran|300 E Washington St|Marshfield|MO|65706|(417) 468-6061|http://peacelutheranwels.church/
+o120598802953145|Eureka Methodist Church|37.4425|-92.7037|methodist|Wildwood Rd|Niangua|MO|65713
+o120889119391924|Roby Christian Church|37.5155|-92.1442|baptist|12338 State Hwy 32|Roby|MO|65557|(417) 458-4617|http://www.robychristianchurch.org/
+o123216073059796|Harvest Church Lebanon|37.6600|-92.6685||926 Fowler Rd|Lebanon|MO|65536|(417) 532-6711|http://www.harvestupc.com/
+o12370697730701|Mansfield Cumberland Presbyterian Church|37.1053|-92.5846|presbyterian|307 S Phelps Ave|Mansfield|MO|65704||https://mansfieldcpc.wixsite.com/church
+o124133101764503|Union Grove Free Will Baptist Church|37.1427|-92.4105|baptist|2550 Thomas Rd|Norwood|MO|65717|(417) 746-8100
+o124603472939777|Words of Life Ministries|37.7604|-92.5945||24148 Iowa Rd|Lebanon|MO|65536|(417) 532-8050|http://www.wofl.org
+o124642790069345|Family of Faith Church|37.6804|-92.6612||33125 Anthony Rd|Lebanon|MO|65470|(417) 718-2606
+o125047880502892|First Christian Church|37.6764|-92.6602|disciples|500 S Madison Ave|Lebanon|MO|65536|(417) 532-4622|https://www.firstchristianchurchbeeville.org
+o125100026079518|Cabool Assembly of God Church|37.1240|-92.1140|pentecostal|1344 Ozark Ave|Cabool|MO|65689|(417) 962-5596
+o126935388566876|Camdenton church of Christ|37.9988|-92.7260|churchofchrist|11 Hidden Acres Rd|Camdenton|MO|65020|(573) 346-7526|http://camdenton.churchofchrist.info/
+o127063748875495|Marshfield Free Will Baptist Church|37.3337|-92.8988|baptist|522 S Locust St|Marshfield|MO|65706|(417) 468-7969
+o128405447710139|Porter Chapel of Competiton, MO|37.5098|-92.4318||12423 Mo-Z|Falcon|MO|65470|(417) 531-2129
+o129059588500911|Cross Creek Church|37.6802|-92.6669||219 W 2nd St|Lebanon|MO|65536|(417) 532-2228|http://www.crosscreekministries.org/
+o130368780626653|Sleeper Pentecostal Church|37.7602|-92.5829|pentecostal|24427 Ironstone Rd|Lebanon|MO|65536|(417) 532-8577
+o132084236345978|The Rock United Pentecostal Church|37.1183|-92.6763|pentecostal|570 Lucky Rd|Seymour|MO|65746|(417) 241-2814|http://Therockupc.net/
+o132192758896225|Manes Baptist Church|37.3797|-92.3656|baptist|7454 Main Rd|Mountain Grove|MO|65711
+o132864753146529|Greater Faith Church|37.8296|-92.2034||201 North St|Waynesville|MO|65583|(573) 855-5950
+o1340021415066|Stoutland Baptist Church|37.8125|-92.5153|baptist|167 Maple St|Stoutland|MO|65567|(417) 286-3377|http://vb.org
+o134725242759048|Trinity Free Will Baptist Church|37.1319|-92.1017|baptist|181 Mo-am|Cabool|MO|65689|(417) 254-0734
+o135985555627281|First Baptist Church|37.9135|-92.3341|baptist|26894 Apple St|Richland|MO|65556|(573) 736-2359
+o136028475144468|First Southern Baptist Church of Northview|37.2852|-92.9953|baptist|112 Arbor Ln|Marshfield|MO|65706|(417) 689-1819
+o136983854666163|Zion Lutheran Church|37.1700|-92.8553|lutheran|438 S Diggins Main St|Diggins|MO|65746|(417) 767-4019
+o137038736591940|West Side Church of God|37.6769|-92.6817|pentecostal|920 New Buffalo Rd|Lebanon|MO|65536|(417) 588-2913
+o137075041329069|Briarwood Baptist Church|37.8619|-92.0842|baptist|20355 Hobart Rd|Dixon|MO|65459|(573) 336-5698|https://www.briarwoodbaptistdixon.com/
+o137676508706536|Lighthouse Baptist Church|37.3370|-92.9240|baptist|1100 Spur Dr|Marshfield|MO|65706|(417) 942-0551|http://www.LBCWebster.com/
+o14237496967325|Trinity Lutheran Church|37.6675|-92.6643|lutheran|1300 Kent Dr|Lebanon|MO|65536|(417) 532-2717|http://www.trinitylebanon.com/
+o145124632677937|Prosperine Baptist Church|37.8229|-92.7258|baptist|17037 Highway E|Eldridge|MO|65463
+o145378970574681|The "Life" Church Of Mountain Grove|37.1312|-92.3241||8345 Outer Rd|Mountain Grove|MO|65711|(417) 812-0015|https://lifechurch65711.churchtrac.com/
+o146625918617991|Faith Pentecostal|37.6933|-92.7463|pentecostal|15916 MO-64|Lebanon|MO|65536|(417) 532-1996|http://www.faithpm.org/
+o147569118237236|Cowboy Meeting Place|37.1218|-92.5078||4390 Old Springfield Rd|Macomb|MO|65702
+o148684915054578|Lebanon Seventh-day Adventist Church|37.6563|-92.7096|adventist|17765 State Hwy 32|Lebanon|MO|65536|(417) 532-9618|http://lebanon25.adventistchurchconnect.org/
+o152222966110207|Crossbridge Church|37.3371|-92.9071|baptist|302 S Clay St|Marshfield|MO|65706|(417) 414-0822|http://crossbridgechurch.net/
+o152263432139128|Calvary Cowboy Church|37.6668|-92.6240||22945 County Rd 32-403|Lebanon|MO|65536|(417) 718-3682
+o152269308634086|Calvary Temple Church|37.1229|-92.2850||9241 Wheeler Arch Rd|Mountain Grove|MO|65711|(417) 926-5785|http://ctcmg.life/
+o153706401619143|Four Rivers Church|37.3496|-92.9299||317 Pleasant Prairie Rd|Marshfield|MO|65706|(417) 859-5433|http://www.fourriverschurch.org/
+o157487123347213|Divine Compassion Church of God|37.3918|-92.8283|pentecostal|342 State Hwy F|Niangua|MO|65713|(417) 531-0692
+o158683621123858|Liberty Free Will Baptist Church|37.5972|-92.7172|baptist|17866 Campground Rd|Phillipsburg|MO|65722
+o159120182437003|Stoutland United Methodist Church|37.8158|-92.5123|methodist|257 Elm St|Stoutland|MO|65567
+o159389951069239|Greater Community Baptist Church|37.8504|-92.1472|baptist|21325 State Hwy Y|St Robert|MO|65584|(573) 336-4477|http://greatercommunitymbc.com/
+o160030733577950|Glad Tidings Pentecostal Church|37.6453|-92.6493|pentecostal|2500 S Jefferson Ave|Lebanon|MO|65536|(417) 588-1804|http://www.pcg.org
+o160483477960260|Lebanon Community of Christ|37.7186|-92.6686||26059 Highway 5|Lebanon|MO|65536|(417) 588-2443|http://www.lebanoncofchristchurch.weebly.com/
+o161351550557233|First Day Church|37.1251|-92.1067|baptist|701 Hickory Ave|Cabool|MO|65689|(417) 259-1109
+o164458893306630|Crossroads EMC|37.3475|-92.9070||715 N Marshall St|Marshfield|MO|65706|(417) 859-2488|http://www.CrossroadsEMC.com/
+o164787315355827|Crocker Christian Church|37.9274|-92.2639||16200 Highway 17|Crocker|MO|65452|(573) 736-5121|http://www.crockercc.com/
+o165343749178|Antioch Southern Baptist Church|37.1719|-92.6628|baptist|651 Antioch Rd|Seymour|MO|65746|(417) 664-3199
+o166894005095328|Elim Foursquare|37.9841|-92.6986|pentecostal|808 Old South 5|Camdenton|MO|65020|(573) 346-3233|http://elimfoursquare.org/
+o168533820861593|Harmony Baptist Church|37.7858|-92.2542|baptist|22464 Spruce Rd|Waynesville|MO|65583|(573) 693-2513|http://hbcmo.org/
+o169155291950453|Vanzant Baptist Church|37.1308|-92.2635|baptist|100 N Main Ave|Mountain Grove|MO|65711
+o171613354855947|AGAPE Love Faith Church|37.8051|-92.1449||743 Missouri Ave #2|St Robert|MO|65584|(573) 340-3634
+o172978055441278|Trinity full Gospel Church|37.8248|-92.7464|pentecostal|16050-16138|Eldridge|MO|65536|(417) 426-5615
+o175169743907562|Laclede Cowboy Church|37.7932|-92.7664||14995 Kinfolk Rd|Eldridge|MO|65463|(417) 664-5498
+o175850891184908|Saint Marks United Methodist Church|37.3878|-92.8351|methodist|117 N Elm St|Niangua|MO|65713|(319) 415-1553|https://heartlandgmc.org/groups/st-marks-niangua/
+o176740193886427|LifePoint West Church|37.6413|-92.7435||20977 Normandy Dr|Lebanon|MO|65536||http://lifepointlebanon.com/
+o177489658739900|Living Word Worship Center|37.9618|-92.0892||13470 Hwy 28|Dixon|MO|65459|(573) 759-7878|http://livingwordchurchdixon.com
+o18025866162056|New Harvest Apostolic Church|37.8214|-92.1532|pentecostal|372 Old Route 66|St Robert|MO|65584|(270) 881-7800|https://newharvestapostolicchurch.com/
+o180278147592786|Odin Community Church|37.2693|-92.6198|nondenom|1990 Pyatt Rd|Hartville|MO|65667|(417) 844-5879
+o180720278602438|New Life Ministries|37.5561|-92.1589||13894 Highway 17|Plato|MO|65552|(417) 458-3305|http://www.newlife.com
+o181394873105587|Christian Tabernacle|37.8286|-92.1787||1126 Old Route 66|St Robert|MO|65584||http://www.bizapedia.com/mo/CHRISTIAN-TABERNACLE.html
+o182494635091483|Spanish Christian Lighthouse|37.8284|-92.2033||194 U.S. Route 66|Waynesville|MO|65583|(573) 774-5557
+o182983208593609|Hilltop Church|37.9522|-92.2416||22050 Burlington Rd|Crocker|MO|65452|(573) 433-4860
+o183262531686764|Trinity Worship Center Main Church|37.5967|-92.1344||15015 Highway Aw|Plato|MO|65552|(417) 458-4697|https://trinityworshiponline.org
+o184693461225794|Christian Church|37.1241|-92.1022||620 Pine St|Cabool|MO|65689|(417) 962-3180|http://www.caboolchristian.com/
+o185762675993574|Unity Freewill Baptist Church|37.6441|-92.6478|baptist|2520 S Jefferson Ave|Lebanon|MO|65536|(417) 588-3183|http://www.unityfwbchurch.com
+o186127746867762|Conway Christian Church|37.5006|-92.8200|pentecostal|205 S Pine St|Conway|MO|65632|(417) 262-6633|https://www.life360.org/conway
+o186791807519286|Success Baptist Church|37.4496|-92.0809|baptist|13715 State Hwy 32|Success|MO|65570|(417) 458-3380
+o189365820354245|Life Point Worship Centre|37.1385|-92.2622||1104 N Main St|Mountain Grove|MO|65711|(417) 926-0001|https://life-point-worship-centre-mo.hub.biz/
+o189420776502707|Bennett Spring Church of God|37.7268|-92.8572|pentecostal|26332 Hwy 64a|Lebanon|MO|65536|(417) 532-7531|http://bennettspringchurchofgod.weebly.com/
+o189607234640993|Dawson Assembly of God|37.2566|-92.3038|pentecostal|5625 Front Rd|Mountain Grove|MO|65711|(417) 259-0153
+o19042610318517|Hillcrest Baptist Church|37.6807|-92.6771|baptist|399 Hoover Ave|Lebanon|MO|65536|(417) 532-6159|https://www.thehillcrestchurch.org/
+o191592741912877|Crossing Over Southern Baptist Church|37.5015|-92.8196|baptist|102 S Pine St|Conway|MO|65632|(417) 718-6532
+o192873489696032|Banister Baptist Church|37.9208|-92.9955|baptist|1057 Mill School Rd|Macks Creek|MO|65786|(573) 363-5752
+o193083127126469|First Baptist Church of St Robert|37.8297|-92.1784|baptist|109 Church|St Robert|MO|65584|(573) 336-4943|http://firstdallas.org
+o193748029623502|Second Baptist Church|37.6778|-92.6619|baptist|360 S Madison Ave|Lebanon|MO|65536|(417) 532-2189|http://secondbaptistlebanon.com/
+o195578519826867|Seventh-Day Adventist Church|37.7957|-92.2428|adventist|25190 MO-17|Waynesville|MO|65583|(573) 337-9242|http://www.adventist.org/
+o196276429944103|Open Door Fellowship|37.1434|-92.1748||11625 Dunn Dr|Mountain Grove|MO|65711|(918) 724-4751
+o196850103310717|Sheppard Baptist Church|37.9259|-92.1000|baptist|14281 Cardinal Rd|Dixon|MO|65459|(573) 759-7334
+o197949375393761|Fordland United Methodist Church|37.1592|-92.9390|methodist|266 N Maple St|Fordland|MO|65652|(417) 767-4050|http://www.umc.org
+o198547059466282|Whetstone Baptist Church|37.1309|-92.3123|baptist|8595 Old Hwy 60|Mountain Grove|MO|65711|(417) 926-6258|http://Whetstonebaptistchurch.com/
+o198653526265453|Brentwood Church of Christ|37.3265|-92.8931|churchofchrist|1010 S Elm St|Marshfield|MO|65706|(417) 268-8712|http://www.church-of-christ.org
+o199132146204179|Ozark Bible Church|37.6567|-92.6977|nondenom|18312 State Hwy 32|Lebanon|MO|65536|(417) 532-5573|http://www.churchfinder.com/churches/mo/lebanon/ozark-bible-church
+o199671477498629|St Francis De Sales Catholic Church|37.6860|-92.6613|catholic|345 Grand Ave|Lebanon|MO|65536|(417) 532-4811|https://www.sfslebanon.org/
+o199857515172005|Graceway Bible Church|37.6682|-92.6326|nondenom|844 E Missouri 32|Lebanon|MO|65536|(417) 718-1386
+o200290050759732|Christ Fellowship Apostolic Pentecostal Church|37.6802|-92.6587|pentecostal|380 S Washington Ave|Lebanon|MO|65536|(417) 344-8919|http://www.ChristFellowshipLebanon.com/
+o20185733418202|Christ's Mission Church|37.8330|-92.1480||22535 State Hwy Y|St Robert|MO|65584|(573) 451-2636|http://christmissionchurch.com/
+o20632834222301|The Church Of Stormageddon|37.5936|-92.6676||17860 Ostrich Dr|Lebanon|MO|65536|(417) 288-3506|http://fangirlalliance.tumblr.com
+o2076569390060|Journey CC|37.6637|-92.6509||123 Evergreen Pkwy|Lebanon|MO|65536|(417) 588-2458|http://mid-americadisciples.org/
+o20905712298705|Norwood United Methodist Church|37.0820|-92.2141|methodist|10911 Dogwood Rd|Mountain Grove|MO|65711|(417) 926-5503
+o215962825308223|St Theresa's Church|37.9931|-92.1017||506 W 2nd St|Dixon|MO|65459|(573) 759-7521
+o215984514687620|First Free Will Baptist Church|37.1251|-92.2649|baptist|401 S Main St|Mountain Grove|MO|65711|(417) 926-5396|http://mountaingrovefirstfreewillbaptist.com/
+o217442631408574|Life360 Hartville|37.2412|-92.5086|pentecostal|5152 Highway 5|Hartville|MO|65667|(417) 288-2661|http://life360.org/hartville
+o21894170368681|Norwood First Baptist Church|37.1171|-92.3918|baptist|6637 Old Highway 60|Norwood|MO|65717|(417) 746-4655|http://norwoodfbc.com/
+o219552504475110|Concord Christian Church|37.8735|-92.3783||19914 Richfield Rd|Richland|MO|65556|(573) 765-4549|http://www.concord.faithweb.com
+o220706739791331|Faith Fellowship|37.3415|-92.0104||7798 Highway 17|Houston|MO|65483|(417) 967-4680
+o22278509917951|Apostolic Faith Pentecostal Church|37.7973|-92.2422|pentecostal|25070 MO-17|Waynesville|MO|65583|(573) 774-5423|https://www.kickmerch.com/collections/apostolic-faith-pentecostal-church-merch-store
+o223579351139339|Calvary Baptist Church|37.6471|-92.6489|baptist|2400 S Jefferson Ave|Lebanon|MO|65536|(417) 532-7530|http://www.calvarylebanon.com/
+o223848563967907|Life360 Plato|37.5038|-92.2202||10672 State Hwy 32|Plato|MO|65552|(417) 379-8441|https://life360.org/plato/
+o226842424863112|Morgan Southern Baptist Church|37.5103|-92.6833|baptist|19158 Highway J|Conway|MO|65632|(417) 589-3491|https://www.morganbaptist.church/
+o22868927178828|Ozark Hills Freewill Baptist Church|37.6451|-92.5993|baptist||Lebanon|MO
+o228982698364279|FBC Castle Courtyard|37.6812|-92.6678||311 N Madison Ave|Lebanon|MO|65536|(417) 664-0487
+o229672388967670|Bethel Free Will Baptist Church|37.3133|-92.9676|baptist|3668 State Hwy OO|Marshfield|MO|65706|(417) 468-5445
+o232453097900512|Lifepoint Church|37.6827|-92.6626||195 N Washington Ave|Lebanon|MO|65536|(417) 991-2911|http://www.lifepointlebanon.com/
+o232887290901445|Family Church|37.6633|-92.6312||9280|Lebanon|MO|65536|(417) 533-3655|https://www.youtube.com/@FamilyChurchToday
+o236426803075192|Renovation Church|37.1112|-92.5781||210 E Miller St|Mansfield|MO|65704|(417) 895-9804|https://renovationchurchmansfield.churchcenter.com/home
+o238284285203148|Grace Calvary Full Gospel Church|37.6913|-92.6640|pentecostal|685 Harwood Ave|Lebanon|MO|65536|(417) 532-2778|https://app.autobooks.co/pay/grace-calvary-full-g
+o238491660057680|The Potter's House|37.9915|-92.7137||2073 S Business Route 5|Camdenton|MO|65020|(573) 346-3951|http://www.pottershousecamdenton.com/
+o240826632750832|Timber Ridge Baptist Church|37.3853|-92.9945|baptist|1391 Timber Ridge Rd|Marshfield|MO|65706|(417) 859-2031
+o24164036570608|Heritage Baptist Church|37.6904|-92.6676|baptist|690 Lynn St|Lebanon|MO|65536|(417) 532-7518|http://hbclebanon.com
+o242261430038820|Seymour Cumberland Presbyterian Church|37.1463|-92.7680|presbyterian|290 S Main St|Seymour|MO|65746|(417) 547-4503
+o242558681746491|New Life Holiness Church|37.8689|-92.0835|pentecostal|20005 Hwy 28|Dixon|MO|65459|(573) 336-4008
+o244235815790008|Dixon Church of Christ|37.9831|-92.0933|churchofchrist|12000 Hwy 28|Dixon|MO|65459|(573) 690-9085|http://www.church-of-christ.org/
+o244250989572535|Mansfield Assembly Of God|37.1149|-92.5804|pentecostal|340 N Julie Ave|Mansfield|MO|65704|(417) 924-8319|http://mansfieldfirstassembly.com/
+o24468131044009|Grace Baptist Church|37.8631|-92.4091|baptist|306 Hillhouse Rd|Richland|MO|65556|(573) 765-4487|https://www.gracebaptistchurchmo.org/prayer
+o247045954030544|Church of Christ|37.1293|-92.2684|churchofchrist|411 W 1st St|Mountain Grove|MO|65711|(417) 926-4982|https://www.mountaingrovechurchofchrist.com/
+o248927728718087|Christian Church Oakhill|37.2936|-92.0659||6902 Douglas Rd|Houston|MO|65483|(417) 967-4438|http://oakhillcs.com
+o250460904023539|St. Paul Miracle Temple COGIC/Village Ministries|37.8216|-92.1488|pentecostal|214 Old Route 66|St Robert|MO|65584|(573) 528-0986|http://truelighttemplecogic1.placeweb.site
+o251004476861167|Set Free Ozark Ministries|37.1240|-92.0969||426 Ozark St|Cabool|MO|65689|(417) 962-9519
+o252795227927989|Grace Covenant Church of Mid Missouri|37.8213|-92.1604||577 Old Rte 66|St Robert|MO|65584|(573) 290-2144|https://mograce.org/
+o253112696877561|The River|37.7871|-92.2559||25625 MO-17|Waynesville|MO|65583|(573) 774-2541|http://theriver.net/
+o25521105574568|Competition Baptist Church|37.4846|-92.4306|baptist|33047 Alpine Ln|Falcon|MO|65470
+o255681222213272|The Well Church|37.3368|-92.8888||370 State Highway DD|Marshfield|MO|65706
+o256512597395281|Mountain Grove Family Church|37.1317|-92.2310||10410 US-60 BUS|Mountain Grove|MO|65711|(417) 926-6431|https://tithely.app.link/
+o256639078073967|Pisgah Baptist Church|37.6135|-92.9086|baptist|8 State Hwy P|Long Lane|MO|65590|(417) 733-4403
+o258089874320343|Marshfield Assembly of God|37.3322|-92.9318|pentecostal|1538 W Washington St|Marshfield|MO|65706|(417) 859-4065|http://www.marshfieldassemblyofgod.org/
+o258275778088689|Burnett Church|37.9610|-92.1144||15101 Church Ln|Dixon|MO|65459|(573) 759-3830|http://www.burnettchurch.org
+o258631178789579|Orla Baptist Church|37.6809|-92.6638|baptist|24698 Highway V|Lebanon|MO|65536|(417) 588-1589|http://www.lacledebaptistassociation.com/church.php
+o259621863509886|Fellowship Lighthouse Church|37.0130|-92.9857||235 S Marshfield Rd|Bruner|MO|65620|(417) 634-4274
+o262044336647457|Hartville Free Will Baptist Church|37.2614|-92.5105|baptist|5658 Highway Z|Hartville|MO|65667|(417) 204-0042|http://www.hartvillefwbchurch.com/
+o262502281074902|Corinth Baptist Church|37.0904|-92.4869|baptist|4706 Cottengim Rd|Macomb|MO|65702|(417) 746-4185|http://corinthbaptist.com
+o264029618736128|Plad Mennonite Church|37.7444|-92.9656|mennonite|1278 State Highway 64|Windyville|MO|65783|(417) 345-7523
+o264917441245095|Stoutland Christian Church|37.8074|-92.5100||141 Shady Dr|Stoutland|MO|65567|(417) 286-3728|http://stoutland.mo.phonepagesinc.com
+o265727863978041|Solid Rock Cowboy Church of the Nazarene|37.3779|-92.5849|nazarene|2652 Shaddy Rd|Grovespring|MO|65662|(417) 531-3711|http://www.solidrockchurch.org/
+o265928340834474|Hancock Christian Church|37.9874|-92.1797||18670 MO-133|Dixon|MO|65459|(573) 759-7835
+o266270077893990|First Baptist Church|37.8584|-92.4025|baptist|101 N Pine St|Richland|MO|65556|(573) 765-3821|http://www.fbcrichland.com/
+o266781541259668|Immanuel Lutheran Church|37.4613|-92.7193|lutheran|97 Orchid Rd|Niangua|MO|65632|(417) 589-2402|http://www.immanuellutheranfreeport.com
+o267238284125936|Calvary Presbyterian Church|37.8031|-92.1466|presbyterian|110 Susie Dr|St Robert|MO|65584|(636) 293-5946|http://calvarypresbyterianchurch.com
+o268255822352635|Camdenton Bible Baptist Church|37.9999|-92.7305|baptist|976 S Business Hwy 5|Camdenton|MO|65020|(573) 346-2804|http://www.camdentonbaptist.com/
+o268651538502414|Grace Community Church of Dixon|37.9933|-92.0967|nondenom|299 S Elm St|Dixon|MO|65459|(573) 917-4550
+o269039162229631|First United Methodist Church|37.6824|-92.6669|methodist|300 N Madison Ave|Lebanon|MO|65536|(417) 532-7153|http://www.1umclebanon.com/
+o26912005549437|Church of the Transfiguration|37.1307|-92.2587||408 E State St|Mountain Grove|MO|65711|(417) 926-5217
+o26951103613704|Sleeper Pentecostal Church|37.6684|-92.6609|pentecostal|24427 Ironstone Rd|Lebanon|MO|65536|(417) 532-8577
+o270217788132118|Grace Covenant Church|37.3351|-92.9063|baptist|424 S Marshall St|Marshfield|MO|65706|(417) 501-5765|http://gracecovenantchurchmo.com/
+o270669164161368|First Baptist Church|37.6819|-92.6678|baptist|311 N Madison Ave #2976|Lebanon|MO|65536|(417) 532-7168|http://www.fbclebanon.net
+o270847686556769|New Life Evangelistic Center|37.3186|-92.9615||3208 State Highway Oo|Marshfield|MO|65706|(417) 468-6188|http://www.newlifeevangelisticcenter.org
+o27302353484008|Little Creek Baptist Church|37.3186|-92.5679|baptist|7191 Alva Rd|Hartville|MO|65667|(417) 741-6700|http://www.littlecreek.life/
+o273479724527704|Spearhead Church|37.8222|-92.1581||512 Old Rte 66|St Robert|MO|65584|(573) 842-1660|http://spearheadchurch.com/
+o274820889873138|Diggins Baptist Church|37.1528|-92.7704|baptist||Seymour|MO||(417) 738-4114
+o275947483036779|Freedom Church|37.5056|-92.8431||823 W Jefferson Ave|Conway|MO|65632|(417) 664-2290
+o277278771298566|Southside Baptist Church|37.1216|-92.2667|baptist|806 S Lake St|Mountain Grove|MO|65711|(417) 259-1583
+o277434560568080|Kingdom Church|37.3398|-92.9241||1235 Spur Dr|Marshfield|MO|65706|(417) 413-4635|http://www.kingdomchurch.info/
+o277915797494251|Lighthouse Ministry Center|37.7326|-92.5982||24022 U.S. Route 66|Lebanon|MO|65536|(417) 588-9190|http://www.lighthouseministrycenter.com/
+o277956459050965|Book of Acts Revival Church|37.8198|-92.1550||421 Old Route 66|St Robert|MO|65584||http://www.oneElevencompany.com/
+o278553931662132|Hickory Hills Baptist Church|37.8418|-92.1491|baptist|16689 Hickory Hills Dr|St Robert|MO|65584|(573) 336-5191
+o278967749028623|Oasis Worship Center|37.6670|-92.6312||22044 State Hwy 32|Lebanon|MO|65536|(417) 588-1050|http://oasisworshipcenter2.placeweb.site
+o279596272522232|Clearfield Methodist Church|37.1603|-92.1094|methodist|401 Monroe St|Clearfield|IA|50840|(641) 782-0739
+o279911819157655|Union Mission Church|37.6873|-92.6596||401 Lincoln Ave|Lebanon|MO|65536|(417) 588-9644
+o280173726125096|Tabernacle Baptist Church|37.6735|-92.6679|baptist|929 Springfield Rd|Lebanon|MO|65536|(417) 532-4412|http://gospelbaptistchurch.com
+o280468909721730|Saint Robert Bellarmine Catholic Church|37.8198|-92.1523|catholic|367 Old Rte 66|St Robert|MO|65584|(573) 855-9249
+o30227654030734|Richland United Methodist Church|37.8597|-92.3841|methodist|1000 North Highway 133|Richland|MO|65556|(573) 765-3832|http://www.richlandunitedmethodist.org/
+o31275125116893|First Baptist Church of Waynesville|37.8303|-92.2015|baptist|202 N Benton St|Waynesville|MO|65583|(573) 774-2352|http://www.waynesvillefbc.org/
+o34732292162659|Church of Christ|37.6723|-92.6674|churchofchrist|1026 Springfield Rd|Lebanon|MO|65536|(417) 270-7184|http://www.churches-of-christ.net
+o37371290250168|Stonebrooke Church|37.8106|-92.2150||500 Gw Ln|Waynesville|MO|65583|(573) 774-3522|https://stonebrookechurch.com
+o37816854834218|Cornerstone Free Will Baptist Church|37.1394|-92.3029|baptist|8910 General Baptist Rd|Mountain Grove|MO|65711|(417) 926-6332|https://tithe.ly/give
+o38263292969804|Compass Church|37.3154|-92.9650||3470 State Hwy OO|Marshfield|MO|65706|(417) 241-3275|https://compasschurchmo.org/
+o38499163578814|New Hope Christian Life Center|37.1385|-92.2633||105 W 11th St|Mountain Grove|MO|65711|(417) 349-1095|http://newhopeclc.org/
+o42459025991695|Community Baptist Church|37.6958|-92.7462|baptist|15905 Highway 64|Lebanon|MO|65536|(417) 532-8421|http://www.communitybaptistchurchlebanon.com
+o43015663686533|Eagles Wings Family Church|37.2175|-92.5354||3595 Highway V|Hartville|MO|65667|(417) 741-7226
+o44324948883711|Specker Chapel|37.7529|-92.1068|||Fort Leonard Wood|MO|65473
+o45247821083351|Central Iowa Chapel|37.7522|-92.1227||742 W 11th St|Fort Leonard Wood|MO|65473
+o46348582016850|Ozark Hills Freewill Baptist Church|37.6971|-92.5850|baptist||Lebanon|MO
+o46996150474819|Church of Christ|37.9511|-92.2641|churchofchrist|208 N Commercial St|Crocker|MO|65452|(573) 736-2484|http://www.church-of-christ.org
+o47597312377672|Manna Church- Fort Leonard Wood|37.8109|-92.2155||500 Gw Ln|Waynesville|MO|65583|(573) 452-8729|https://flw.manna.church/
+o47790223393349|Marshfield Holiness Chapel|37.3744|-92.8767|pentecostal|427 Ginger Rd|Marshfield|MO|65706|(417) 473-6618
+o49161035519347|Little Finley Bible Chapel|37.0957|-92.7439||4567 State Highway K|Seymour|MO|65746|(417) 935-2157
+o51969083157994|Trinity Free Will Baptist Church|37.0571|-92.1050|baptist|181 Highway 181|Cabool|MO|65689|(417) 254-0734
+o52075670019649|Peace Chapel Assembly of God|37.4029|-92.1838|pentecostal|9699 Hwy M|Plato|MO|65552|(417) 458-3880|http://www.ag.org/
+o52626531617296|New Beginnings Revival Center|37.8026|-92.2434||24675 MO-17|Waynesville|MO|65583|(573) 774-6950
+o52660188399974|Realove Church|37.1531|-92.7671|nazarene|354 N Main St|Seymour|MO|65746|(417) 935-4721|https://realove.breezechms.com/form/Christmasbash
+o53520730362829|Main Post Chapel|37.7559|-92.1186||608 Minnesota Ave|Fort Leonard Wood|MO|65473|(573) 596-0131
+o54847322402373|First Baptist Church of Hartville|37.2470|-92.5126|baptist|215 W South St|Hartville|MO|65667|(417) 259-0842|https://youtube.com/@firstbaptistchurchhartville
+o55025542217124|United Methodist Church|37.9921|-92.0972|methodist|312 W 2nd St|Dixon|MO|65459|(573) 759-7251|http://www.umc.org
+o55131639584762|The House Mountain Grove|37.1327|-92.2495||910 E Dorris Ave|Mountain Grove|MO|65711|(417) 926-4571|http://www.mountaingrove.church/
+o55628931520051|Sleeper United Methodist Church|37.7505|-92.5796|methodist|24899 Garden Crest Rd|Lebanon|MO|65536|(417) 286-4100|http://umc.org/
+o55861172614671|Launch Student Ministries|37.3411|-92.0096||7804 Highway 17|Houston|MO|65483|(417) 260-4343|http://www.faithfellowshiphouston.org
+o55961765872645|Windyville Baptist Church|37.7117|-92.9291|baptist||Windyville|MO||(417) 818-2453
+o60056559000678|Divine Deliverance Church|37.8209|-92.2130|pentecostal|100 S Bates St|Waynesville|MO|65583|(573) 774-6975
+o60319166743257|First Baptist Church of Plato|37.5025|-92.2223|baptist|10550 Highway 32|Plato|MO|65552
+o64854482213066|Waypoint United Methodist Church|37.8119|-92.2383|methodist|301 State Hwy T|Waynesville|MO|65583|(573) 774-2299|http://www.waypointumc.org/
+o71091711442643|Mansfield Freewill Baptist Church|37.1117|-92.5808|baptist|211 W Columbus St|Mansfield|MO|65704|(417) 683-7370
+o71672256930098|Cabool General Baptist Church|37.1139|-92.1405|baptist|12480 Highway Ad|Cabool|MO|65689|(417) 962-5188
+o73257381192008|Swedeborg Christian Church|37.9127|-92.3318||17300 State Hwy T|Richland|MO|65556|(573) 465-5740
+o73260169816694|First Assembly of God|37.9993|-92.7288|pentecostal|1086 S MO-5-Br|Camdenton|MO|65020|(573) 873-2241|http://www.camdenton1stassembly.com/
+o74008153274912|Life360 Fordland|37.1571|-92.9415||213 W Main St|Fordland|MO|65652|(417) 447-9000|https://life360.org/fordland/
+o7689528499282|Marshfield Church of Christ|37.3328|-92.9069|churchofchrist|610 S Marshall St|Marshfield|MO|65706|(417) 468-4161|https://marshfield.churchofchrist.info/
+o77456042707827|Immanuel Fellowship Baptist Church|37.3444|-92.0050|baptist|15193 Piney Dr|Bucyrus|MO|65444
+o78497454979903|Faith Journey Church|37.1588|-92.9412||245 N Center St|Fordland|MO|65652|(417) 241-9865
+o79426281450043|Faith Baptist Church|37.7908|-92.2466|baptist|25475 MO-17|Waynesville|MO|65583|(573) 774-7797
+o81341722755109|Crocker Presbyterian Church|37.9542|-92.2641|presbyterian|414 N Commercial St|Crocker|MO|65452|(573) 736-5415|http://www.rollanet.org/-presby
+o82988372474025|Victory Fellowship Church|37.8085|-92.2140||24400 Southside Rd|Waynesville|MO|65583|(573) 774-6591|https://victoryfellowshipchurchofgod.org/
+o82998406744964|Norwood Assembly of God|37.1193|-92.4219|pentecostal|1459 S Hwy E|Norwood|MO|65717|(417) 554-3575|https://norwoodaog.churchtrac.com/
+o87033179466212|Deerlick Baptist Church|37.8312|-92.2673|baptist|23245 Reporter Rd|Waynesville|MO|65583|(573) 774-6627
+o87097556166942|Countryside Church of the Nazarene|37.1112|-92.4142|nazarene|150 E Norwood St|Norwood|MO|65717|(417) 746-4058|http://www.nazarene.org/
+o87280448302012|Trinity Episcopal Church|37.6836|-92.6630|episcopal|100 Harwood Ave|Lebanon|MO|65536|(417) 532-3433|https://www.youtube.com/channel/UCfpulD1wj4hg_sxMMS_Mpxw
+o89406680716001|Waynesville Church of the Nazarene|37.7867|-92.2618|nazarene|25850 Rocky Mt Ln|Waynesville|MO|65583|(573) 774-2022|http://www.WaynesvilleNazarene.org/
+o89851307807729|Greater Life Apostolic Church|37.1705|-92.8682|pentecostal|3710 Normandy Rd|Seymour|MO|65746|(417) 767-4162|http://greaterlifeapostolicchurch.org/
+o90424826437911|First Baptist Church|37.9561|-92.2638|baptist|600 N Commercial St|Crocker|MO|65452|(573) 736-2424|https://give.tithe.ly/
+o90696855094933|First Baptist Church|37.9667|-92.9669|baptist|12972 US-54|Macks Creek|MO|65786|(573) 363-5300|http://www.abc-usa.org
+o92410501632583|Church of the Brethren|37.1276|-92.1078|mennonite|1003 Garst St|Cabool|MO|65689|(417) 962-4268|http://www.brethren.org
+o93391051162337|Berean Baptist Church|37.7798|-92.3013|baptist|25000 Swindell Dr|Waynesville|MO|65583|(573) 765-4820
+o93526611802760|Still Useable Ministries Church|37.8275|-92.1734||956 Old Route 66|St Robert|MO|65584|(470) 436-3575|http://stilluseableministries.org/
+o95914657039027|Cedar Gap Baptist Church|37.1178|-92.6889|baptist|23774 US Highway 60|Seymour|MO|65746|(417) 935-4556
+o9765306194314|New Friendship Baptist Church|37.8201|-92.3259|baptist|26399 Rake Ln|Waynesville|MO|65583|(573) 765-3577
+o97676966177468|Shekinah Tabernacle Ministries|37.8213|-92.1605||577 Old Rte 66|St Robert|MO|65584|(573) 336-2336|http://shekinahtm.org
+o9935329895760|Dixon Assembly of God Church|37.9977|-92.1065|pentecostal|810 W 4th St|Dixon|MO|65459|(573) 759-7290|http://Dixonassembly.org/
 w1004821696|Phillipsburg Christian Church|37.5555|-92.7833|||Phillipsburg|MO
 w1085466107|Church of God in Christ, Mennonite|37.1155|-92.3902|pentecostal|6900 Old Highway 60|Mountain Grove|MO|65711|||Su 10:00,19:00|w
 w1105900239|Kirk Chapel|37.8249|-92.9808|||Buffalo|MO
-w1109880704|Highway of Holiness|37.1092|-92.5155|pentecostal||Mansfield|MO
-w1136242500|St. Paul's Lutheran Church|37.3450|-92.8994|lutheran||Marshfield|MO
-w1136265459|Faith Southern Baptist Church|37.3283|-92.9055|baptist||Marshfield|MO
-w1136265842|Marshfield Christian Church|37.3265|-92.9065|||Marshfield|MO
-w1136266479|Hillside Christian Church|37.3227|-92.9065|||Marshfield|MO
-w1140212794|Fordland First Baptist|37.1583|-92.9370|baptist||Fordland|MO
+w1109880704|Highway of Holiness|37.1092|-92.5155|pentecostal|4099 Cravens Rd|Mansfield|MO|65702|(417) 924-3432
+w1136242500|St. Paul's Lutheran Church|37.3450|-92.8994|lutheran|609 N Locust St|Marshfield|MO|65706|(417) 468-2577|http://www.stpaulslutheranmarshfield.org/
+w1136265459|Faith Southern Baptist Church|37.3283|-92.9055|baptist|1002 S Marshall St|Marshfield|MO|65706|(417) 859-3125|https://faith-missionary-baptist-az.hub.biz
+w1136265842|Marshfield Christian Church|37.3265|-92.9065||1061 State Rte A|Marshfield|MO|65706|(417) 859-3426|http://www.marshfieldchristianchurch.com/
+w1136266479|Hillside Christian Church|37.3227|-92.9065||769 Hillside Loop|Marshfield|MO|65706|(417) 859-6072|http://hccmarshfield.org/
+w1140212794|Fordland First Baptist|37.1583|-92.9370|baptist|391 E Main St|Fordland|MO|65652||https://www.fordland-fbc.com/
 w1157464233|Pleasant Grove Baptist Church|37.9468|-92.8746|baptist|2871 State Rd U|Macks Creek|MO|65786
-w1290262392|First Baptist Church|37.1103|-92.5863|baptist|201 Madison Avenue|Mansfield|MO|65704
-w1311576911|Bethlehem Church|37.8753|-92.3041|||Waynesville|MO
+w1290262392|First Baptist Church|37.1103|-92.5863|baptist|201 Madison Avenue|Mansfield|MO|65704|(417) 924-3306|https://fbcmansfield.com/
+w1311576911|Bethlehem Church|37.8753|-92.3041|baptist|19828 Redding Rd|Waynesville|MO|65556|(573) 765-4545
 w1330292091|Mount Olive Church|37.2409|-92.9828|||Marshfield|MO
 w1384732967|Providence Church|37.1882|-92.0901|||Cabool|MO
 w1384732977|Catholic Church|37.1234|-92.1029|catholic||Cabool|MO
-w1384732981|Cabool Christian Church|37.1241|-92.1022|||Cabool|MO
+w1384732981|Cabool Christian Church|37.1241|-92.1022|pentecostal|402 Main St|Cabool|MO|65689|(417) 967-6207|https://www.youtube.com/@lifesanctuarycabool4340
 w1384732987|Oak Grove Church|37.2112|-92.4029|||Mountain Grove|MO
 w1384749937|Oetting Church|37.1713|-92.5514|||Mansfield|MO
 w1384749940|Pleasant Hope Church|37.2125|-92.5941|||Hartville|MO
 w1384749941|Pleasant Hill Church|37.2507|-92.5643|||Hartville|MO
 w1384749947|Mount Carney Church|37.5183|-92.3683||||MO
-w1384749951|Pine Creek Church|37.5373|-92.2976|||Roubidoux|MO
+w1384749951|Pine Creek Church|37.5373|-92.2976|baptist|40179 Highway 32|Roubidoux|MO|65543
 w1384774026|Soldier Memorial Chapel|37.7625|-92.1209|catholic|Iowa Avenue|Fort Leonard Wood|MO|65473|(573) 596-2127|https://home.army.mil/wood/Garrison/chaplains/services|Su 09:00, Mo-Sa 12:00
-w1413052063|Clara Church|37.3052|-92.0248|||Houston|MO
+w1413052063|Clara Church|37.3052|-92.0248|baptist|7o38|Houston|MO|65483|(417) 967-3138
 w1421988394|Seymour Church of Christ|37.1560|-92.7824|churchofchrist||Seymour|MO
 w1423704128|First Baptist Church|37.1439|-92.2553|baptist|807 East 17th Street|Mountain Grove|MO|65711|(417) 926-3483|https://mgfbc.com/|Su 08:30,10:45,18:00; We 18:00
 w1424256374|Union Chapel|37.0887|-92.2428|||Mountain Grove|MO
-w1424258424|Sacred Heart Catholic Church|37.1306|-92.2606|catholic|302 East State Street|Mountain Grove|MO||(417) 926-3803
-w1443848357|Phillipsburg Christian Church|37.5510|-92.7855||304 Grover Street|Phillipsburg|MO|65722
+w1424258424|Sacred Heart Catholic Church|37.1306|-92.2606|catholic|302 East State Street|Mountain Grove|MO|65711|(417) 926-3803|http://dioscg.org
+w1443848357|Phillipsburg Christian Church|37.5510|-92.7855||304 Grover Street|Phillipsburg|MO|65722|(417) 589-2504|http://phillipsburgchristian.com/
 w1445288225|Pleasant Hill Baptist Church|37.0846|-92.1997|baptist||Mountain Grove|MO
 w1452177872|Holy Resurrection Monastery|37.3444|-92.7632|orthodox|224 Hospitality Road|Niangua|MO|65713|(417) 943-2070|https://holyresurrectionmonastery.org/
-w1456810804|South Street Church of God|37.1263|-92.2611|pentecostal||Mountain Grove|MO
+w1456810804|South Street Church of God|37.1263|-92.2611|pentecostal|400 E South St|Mountain Grove|MO|65711|(417) 926-3076
 w1486738180|Beulah Church|37.8784|-92.4530|||Richland|MO
 w1486740227|Concord Church|37.9870|-92.3571|||Crocker|MO
-w1503488006|Trinity United Methodist Church|37.1317|-92.2641|methodist|314 North Maple Street|Mountain Grove|MO|65711||https://www.moumethodist.org/churchdetail/1717422
+w1503488006|Trinity United Methodist Church|37.1317|-92.2641|methodist|314 North Maple Street|Mountain Grove|MO|65711|(417) 926-3176|https://www.moumethodist.org/churchdetail/1717422
 w1513861113|Life 360|37.1570|-92.9415|||Fordland|MO
-w1517800146|Marshfield United Methodist|37.3371|-92.8924|methodist||Marshfield|MO
+w1517800146|Marshfield United Methodist|37.3371|-92.8924|methodist|220 S Elm St|Marshfield|MO|65706|(417) 859-2472|http://www.marshfieldumc.org/
 w1544352174|Gospel Ridge Church|37.8248|-92.1336|pentecostal|Saint Robert Outer Road|Saint Robert|MO|65584||https://www.facebook.com/people/Gospel-Ridge-Church/100085427624533/|Su 10:00
-w1556579154|Faith Community Church of the Nazarene|37.1404|-92.2545|nazarene||Mountain Grove|MO
-w1582491105|First Baptist Church|37.3285|-92.9127|baptist||Marshfield|MO
+w1556579154|Faith Community Church of the Nazarene|37.1404|-92.2545|nazarene|1301 N Hovis St|Mountain Grove|MO|65711|(417) 926-5731|https://www.youtube.com/@faithcommunitynazarene417
+w1582491105|First Baptist Church|37.3285|-92.9127|baptist|1001 S White Oak Rd|Marshfield|MO|65706|(417) 468-2330|http://www.marshfieldfirst.org/
 w1583745600|Cold Creek Cowboy Church|37.0526|-92.6101|||Mansfield|MO
-w1583745604|Mansfield Christian Church|37.1117|-92.5969|||Mansfield|MO
-w1583745611|Mansfield Methodist Church|37.1098|-92.5842|methodist||Mansfield|MO
-w1583793831|Seymour Life Church|37.1576|-92.7741|||Seymour|MO
-w1583979241|First Baptist Church|37.1451|-92.7752|baptist||Seymour|MO
-w1583991971|Seymour Freewill Baptist|37.1386|-92.7726|baptist||Seymour|MO
-w1583991977|First Chrisitan Church|37.1476|-92.7710|||Seymour|MO
-w1583991979|Seymour United Methodist Church|37.1497|-92.7675|methodist||Seymour|MO
-w1584095788|New Beginning Baptist Church|37.1855|-92.8626|baptist||Diggins|MO
-w1584095789|Born Again Church|37.2298|-92.8819|baptist||Diggins|MO
-w1584095792|Fordland Church of Christ|37.1624|-92.9272|churchofchrist||Fordland|MO
-w1584154148|Christ Church|37.1570|-92.9441|||Fordland|MO
-w1584154154|Fordland Free Will Baptist Church|37.1573|-92.9506|baptist||Fordland|MO
-w1584292707|Temple Baptist Church|37.3349|-92.9010|baptist||Marshfield|MO
-w1584591863|Son Rise Christian Church|37.3469|-92.9380|||Marshfield|MO
-w1584672102|Holy Trinity Catholic Church|37.3389|-92.9004|catholic||Marshfield|MO
-w194856692|First Baptist Church|37.1233|-92.1041|baptist||Cabool|MO
-w242264891|Church of God|37.8213|-92.1568|pentecostal||Saint Robert|MO
-w242267440|Buckhorn Baptist Church|37.7827|-92.2718|baptist||Waynesville|MO
+w1583745604|Mansfield Christian Church|37.1117|-92.5969||851 W Commercial St|Mansfield|MO|65704|(417) 924-3250|http://Mansfieldchristianchurch.org/
+w1583745611|Mansfield Methodist Church|37.1098|-92.5842|methodist|206 N Lincoln Ave|Mansfield|MO|65704|(417) 689-2829|http://www.umc.org/
+w1583793831|Seymour Life Church|37.1576|-92.7741||627 Skyline Rd|Seymour|MO|65746|(417) 935-2187|http://seymourlifechurch.org/
+w1583979241|First Baptist Church|37.1451|-92.7752|baptist|605 W Mack Rd|Seymour|MO|65746|(417) 935-4313|https://fbcseymour.org/
+w1583991971|Seymour Freewill Baptist|37.1386|-92.7726|baptist|403 W Ventura Dr|Seymour|MO|65746
+w1583991977|First Chrisitan Church|37.1476|-92.7710|disciples|105 S Frances St|Seymour|MO|65746|(502) 975-4916|https://www.paypal.com/ncp/payment/5YYQ36DS35HEC
+w1583991979|Seymour United Methodist Church|37.1497|-92.7675|methodist|204 N Main St|Seymour|MO|65746|(417) 935-2586|http://www.umc.org
+w1584095788|New Beginning Baptist Church|37.1855|-92.8626|baptist|2311 Diggins Rd|Diggins|MO|65746|(417) 935-4927
+w1584095789|Born Again Church|37.2298|-92.8819|baptist|8386 State Rte FF|Diggins|MO|65706|(417) 848-7579
+w1584095792|Fordland Church of Christ|37.1624|-92.9272|churchofchrist|929 Barton Dr|Fordland|MO|65652|(417) 738-6277|http://fordlandchurchofchrist.org/
+w1584154148|Christ Church|37.1570|-92.9441||478 W Main St|Fordland|MO|65652|(417) 738-2403|http://fordlandchurchofchrist.org
+w1584154154|Fordland Free Will Baptist Church|37.1573|-92.9506|baptist|936 Price St|Fordland|MO|65652|(417) 241-0524|https://fordlandfwb.church/
+w1584292707|Temple Baptist Church|37.3349|-92.9010|baptist|431 S Olive St|Marshfield|MO|65706|(417) 859-4964|http://www.templebaptistmarshfield.org/
+w1584591863|Son Rise Christian Church|37.3469|-92.9380||673 Jump Rd|Marshfield|MO|65706|(417) 859-0773|http://www.son-risechristian.net/
+w1584672102|Holy Trinity Catholic Church|37.3389|-92.9004|catholic|515 E Washington St|Marshfield|MO|65706|(417) 859-2228|http://www.home.catholicweb.com/marshfieldhtcc
+w194856692|First Baptist Church|37.1233|-92.1041|baptist|801 Ozark St|Cabool|MO|65689|(417) 962-3106|http://www.fbccabool.com/
+w242264891|Church of God|37.8213|-92.1568|pentecostal|466 Old Rte 66|Saint Robert|MO|65584|(573) 336-4751|http://www.cgsr.org/
+w242267440|Buckhorn Baptist Church|37.7827|-92.2718|baptist|26195 Highway 17|Waynesville|MO|65583
 w242410613|Church of God in Christ|37.8153|-92.2206|pentecostal||Waynesville|MO
-w476190707|South Five Church|37.6607|-92.6487|||Lebanon|MO
-w476775784|Southern Heights Church|37.6554|-92.6488|||Lebanon|MO
-w591429241|Faith Evangelical Lutheran Church|37.8238|-92.1220|lutheran||Saint Robert|MO
-w591429242|First Assembly of God|37.8237|-92.1241|pentecostal||Saint Robert|MO
-w594286678|Westside Baptist Church|37.8194|-92.2141|baptist||Waynesville|MO
-w594376439|First Christian Church|37.8133|-92.2227|disciples||Waynesville|MO
-w599478864|Independence Church|37.7677|-92.4030|||Richland|MO
+w476190707|South Five Church|37.6607|-92.6487|churchofchrist|1940 S. Hwy. Five|Lebanon|MO|65536|(417) 532-4590|http://www.lebanonmissourichurchofchrist.com/
+w476775784|Southern Heights Church|37.6554|-92.6488||2080 S Jefferson Ave|Lebanon|MO|65536|(417) 532-2341|https://linktr.ee/shcclebanonmo
+w591429241|Faith Evangelical Lutheran Church|37.8238|-92.1220|lutheran|981 State Hwy Z|Saint Robert|MO|65584|(573) 336-4464|http://www.felclcms.org/
+w591429242|First Assembly of God|37.8237|-92.1241|pentecostal|919 State Hwy Z|Saint Robert|MO|65584|(573) 336-4452|http://www.strobertfirst.com/cgi-sys/suspendedpage.cgi
+w594286678|Westside Baptist Church|37.8194|-92.2141|baptist|801 Historic 66 W|Waynesville|MO|65583|(573) 774-6431|https://linktr.ee/westsidewaynesville
+w594376439|First Christian Church|37.8133|-92.2227|disciples|131 Hull Dr|Waynesville|MO|65583|(573) 774-2181|https://www.waynesvillefcc.com/
+w599478864|Independence Church|37.7677|-92.4030|baptist|3052 State Hwy AB|Richland|MO|65556|(573) 765-3685|http://www.independencebaptistchurch.com
 w600517143|Hazelgreen Methodist|37.7679|-92.4298|methodist||Richland|MO
-w603214582|Lebanon First Asembly of God|37.6433|-92.6744|||Lebanon|MO
-w604464864|Phillipsburg Church|37.5810|-92.7508|||Phillipsburg|MO
-w604746068|Church of Christ|37.5474|-92.8063|churchofchrist||Phillipsburg|MO
+w603214582|Lebanon First Asembly of God|37.6433|-92.6744|pentecostal|2601 W Elm St|Lebanon|MO|65536|(417) 532-6411|https://give.tithe.ly/
+w604464864|Phillipsburg Church|37.5810|-92.7508|pentecostal|16836 Route 66|Phillipsburg|MO|65722|(573) 981-1347|http://www.ag.org
+w604746068|Church of Christ|37.5474|-92.8063|churchofchrist|14425 U.S. Route 66|Phillipsburg|MO|65632|(417) 589-0088|http://www.church-of-christ.org
 w772005890|St Robert Bellermine|37.8191|-92.1532|catholic||Saint Robert|MO
-w809845575|Mt Gillian Baptist Church|37.1146|-92.9172|baptist||Fordland|MO
+w809845575|Mt Gillian Baptist Church|37.1146|-92.9172|baptist||Fordland|MO||(417) 634-3897

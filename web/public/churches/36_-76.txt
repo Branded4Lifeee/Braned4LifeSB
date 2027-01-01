@@ -1,38 +1,69 @@
-n13972455325|Powells Point Baptist|36.1198|-75.8318|baptist||Duck|NC
-n356605197|Sandbridge United Methodist Church|36.7230|-75.9368|methodist||Virginia Beach|VA
-n357796284|Holy Redeemer Church|36.0647|-75.6983|catholic||Kitty Hawk|NC
+n13972455325|Powells Point Baptist|36.1198|-75.8318|baptist|8383 Caratoke Hwy|Duck|NC|27966|(252) 491-8599|https://youtube.com/@powellspointbaptistchurch
+n356605197|Sandbridge United Methodist Church|36.7230|-75.9368|methodist|3041 Sandpiper Rd|Virginia Beach|VA|23456|(757) 721-3105|http://www.sandbridgeumc.org/
+n357796284|Holy Redeemer Church|36.0647|-75.6983|catholic|301 W Kitty Hawk Rd|Kitty Hawk|NC|27949|(252) 261-4700|http://www.obxcatholicparish.org
 n357796299|Colington United Methodist Church|36.0094|-75.7048|methodist|1949 Colington Road|Kill Devil Hills|NC|27948|||Su 09:30
-n357796302|Pleasant Branch Church|36.1329|-75.8380|||Duck|NC
-n357796316|Corinth Church|36.1869|-75.8645|||Grandy|NC
+n357796302|Pleasant Branch Church|36.1329|-75.8380|baptist|107 Foster Forbes Rd|Duck|NC|27966|(252) 491-8321
+n357796316|Corinth Church|36.1869|-75.8645|baptist|7300 Caratoke Hwy|Grandy|NC|27947|(252) 491-8136
 n357796317|Hebron Church|36.1793|-75.8634|||Grandy|NC
 n357798014|Piney Grove Church|36.1138|-75.8280|||Kitty Hawk|NC
-n357798015|Powells Point Church|36.1057|-75.8135|||Kitty Hawk|NC
-n357798485|Mount Zion Church|36.2407|-75.8774|||Grandy|NC
+n357798015|Powells Point Church|36.1057|-75.8135||197 Church Rd|Kitty Hawk|NC|27941|(252) 491-8331|http://www.ppccobx.org/
+n357798485|Mount Zion Church|36.2407|-75.8774|methodist|6480 Caratoke Hwy|Grandy|NC|27939|(252) 453-3559|http://www.mtziongrandy.org/
 n357798486|Cathedral of the Cross|36.2410|-75.8777|||Grandy|NC
-n357811061|Sharon Church|36.2788|-75.8916|||Grandy|NC
+n357811061|Sharon Church|36.2788|-75.8916|methodist|275 Poplar Branch Rd|Grandy|NC|27965|(252) 453-2806|http://www.sharon-umc.org/
 n357811063|Center Chapel|36.3627|-75.9666|||Coinjock|NC
-r6041387|First Presbyterian Church|36.8636|-75.9811|presbyterian||Virginia Beach|VA
-r6041388|Galilee Church|36.8675|-75.9822|episcopal||Virginia Beach|VA
-w1067201038|Knotts Island Baptist Church|36.5155|-75.9180|baptist|389 Woodleigh Road|Knotts Island|NC|27950
-w1067286768|Knotts Island United Methodist Church|36.5118|-75.9248|methodist|677 Knotts Island Road|Knotts Island|NC|27950
-w1083635113|Currituck Bible Baptist Church|36.2473|-75.8856|baptist|6339 Caratoke Highway|Grandy|NC|27939
+o110419673399922|Coinjock Baptist Church|36.3462|-75.9540|baptist|193 Worth Guard Rd|Coinjock|NC|27923|(252) 453-4020|http://www.coinjock.org/
+o111152243280441|Lighthouse Church|36.0636|-75.6937||100 Beacon Dr|Kitty Hawk|NC|27949|(252) 261-3500|http://www.obxchurch.org/
+o133073525827573|Gateway City Church|36.8489|-75.9878||2200 Parks Ave|Virginia Beach|VA|23451|(757) 943-9456
+o136289428770276|Calvary Chapel Outer Banks|36.0695|-75.6964|nondenom|3946 N Croatan Hwy|Kitty Hawk|NC|27949|(757) 567-5142|http://cc-outerbanks.com/
+o154327257021332|Son Rise Church of Christ|36.0003|-75.6553|churchofchrist|1311 Goldie St|Kill Devil Hills|NC|27948|(252) 441-8119|http://www.sonrisechurchofchrist.com/
+o160017042281651|Beach Church|36.8426|-75.9792||503 15th St|Virginia Beach|VA|23451|(757) 428-5441|http://www.thebeachchurch.org
+o160483756297382|Soundside Baptist Church|36.2417|-75.8746|baptist||Grandy|NC||(252) 455-6756
+o166391555915823|More Than Conquerors Church|36.7914|-75.9977||1101 Eaglewood Dr|Virginia Beach|VA|23454|(757) 368-4237|http://mtcchurch.church/
+o186418907388214|Bible Believers Baptist Church|36.7923|-75.9980|baptist|1064 Eaglewood Dr|Virginia Beach|VA|23454|(757) 428-3867|http://www.bbbchurch.com
+o188048736087512|Pungo Church of God|36.6967|-75.9981|pentecostal|3572 Robinson Rd|Virginia Beach|VA|23456|(757) 721-5189|http://emmanuelchristianctr.org
+o195812246598676|St johns apostolic church.meloding,virginia|36.8356|-75.9755|pentecostal|338 AVENUE|Virginia Beach|VA
+o198146896883144|Holy Redeemer Church|36.0223|-75.7175||301 Kitty Hawk Bay Dr N|Kill Devil Hills|NC|27948||http://www.obxcatholicparish.org/
+o203442746721916|Outer Banks Baptist Church|36.0278|-75.6721|baptist|216 W First St|Kill Devil Hills|NC|27948|(252) 441-4876|https://www.sbc.net/
+o207235346545078|Christian Advocate Baptist Church|36.2730|-75.9106|baptist|5855 Caratoke Hwy|Poplar Branch|NC|27965|(252) 453-8031
+o224843657103403|Salt Church|36.8830|-75.9857||5700 Atlantic Ave|Virginia Beach|VA|23451|(757) 598-1705|https://saltchurch.org
+o227383534651347|Center Chapel African Methodist Episcopal Church|36.3625|-75.9665|methodist|4364 Caratoke Hwy|Barco|NC|27917|(252) 453-3356
+o228735646696847|The New Jerusalem Church|36.8350|-75.9957||118 Bishop Thoroughgood Avenue|Virginia Beach|VA|23451|(757) 425-8431|http://www.newjerusalemvb.org/
+o248867985376583|Potter's House|36.8457|-75.9756||1709 Pacific Ave|Virginia Beach|VA|23451|(757) 428-3015|http://pottershouse.com
+o265458476667316|Halls Harbor Road Church of Christ|36.0985|-75.8101|churchofchrist|100 Ashley Ct|Harbinger|NC|27964|(252) 564-2122|http://www.obxcoc.com/
+o266086388826771|Poplar Branch Baptist Church|36.2510|-75.8798|baptist|709 Poplar Branch Rd|Grandy|NC|27939|(252) 453-8242|http://www.poplarbranchbc.org
+o29855262447802|Salt Church|36.8103|-75.9880||961 S Birdneck Rd|Virginia Beach|VA|23451|(757) 598-1705|https://www.saltchurch.org/
+o3363814346998|Mt. Bethel Outreach Ministry|36.1071|-75.8222||8598 Caratoke Hwy|Powells Point|NC|27966
+o35844991527108|Eastside Church Of Christ|36.7932|-75.9980|churchofchrist|1032 Eaglewood Dr|Virginia Beach|VA|23454|(757) 422-5386
+o3939748095243|Virginia Beach United Methodist Church|36.8466|-75.9756|methodist|212 19th St|Virginia Beach|VA|23451|(757) 428-7727|https://vbumc.org/
+o47313588910250|Trinity Church Oceanfront|36.8628|-75.9826||401 35th St|Virginia Beach|VA|23451|(757) 567-3105|http://www.trinitychurchvb.com/
+o5406459047506|New Life of Currituck|36.3770|-75.9714||4134 Caratoke Hwy|Barco|NC|27917|(252) 453-2773|https://www.newlifecurrituck.org/
+o7222670158085|Iglesia Camino de Esperanza|36.0818|-75.8029||162 Griggs Acres Rd|Point Harbor|NC|27964|(252) 421-0936||||es
+o77381448032573|Corolla Chapel|36.3798|-75.8330||1136 Corolla Village Rd|Corolla|NC|27927|(252) 453-4224|http://corollachapel.com/
+o91839701960351|Kitty Hawk United Methodist Church|36.0641|-75.7065|methodist|803 W Kitty Hawk Rd|Kitty Hawk|NC|27949|(252) 261-2062|http://kittyhawkumc.org
+o94751833742525|St. Stephen's Church of God in Christ|36.8337|-75.9989|pentecostal|189 S Birdneck Rd|Virginia Beach|VA|23451|(757) 428-0906
+o9866358404054|Mosaic Church Virginia Beach|36.8511|-75.9862||600 25th St|Virginia Beach|VA|23451||https://mosaicvb.org/
+r6041387|First Presbyterian Church|36.8636|-75.9811|presbyterian|300 36th St|Virginia Beach|VA|23451|(757) 428-6332
+r6041388|Galilee Church|36.8675|-75.9822|episcopal|3928 Pacific Ave|Virginia Beach|VA|23451|(757) 428-3573|http://galileechurch.net/
+w1067201038|Knotts Island Baptist Church|36.5155|-75.9180|baptist|389 Woodleigh Road|Knotts Island|NC|27950|(252) 429-3438|http://www.knottsislandonline.com
+w1067286768|Knotts Island United Methodist Church|36.5118|-75.9248|methodist|677 Knotts Island Road|Knotts Island|NC|27950|(252) 429-3544|https://give.tithe.ly/
+w1083635113|Currituck Bible Baptist Church|36.2473|-75.8856|baptist|6339 Caratoke Highway|Grandy|NC|27939|(252) 453-0048
 w1083638112|Grandy Assembly of God|36.2475|-75.8902|pentecostal|121 Augusta Drive|Grandy|NC|27939|(252) 453-2256|https://www.grandyag.org/
 w1090443467|Great Hope Church|36.3859|-75.9846|||Coinjock|NC
-w1262014494|Jarvisburg Church Of Christ|36.2016|-75.8631|churchofchrist|121 Forbes Road|Jarvisburg|NC|27947
-w1489615765|All Saints Episcopal Church|36.0968|-75.7356|episcopal|40 Pintail Trail|Southern Shores|NC|27949
-w1557916807|Iglesia Nuevo Camino|36.0133|-75.6826||1145 Colington Road|Kill Devil Hills|NC|27948|||||es
-w402297093|First Baptist Church|36.8628|-75.9826|baptist|401 35th Street|Virginia Beach|VA|23451
-w402393668|Rehoboth Baptist Church|36.8337|-75.9990|baptist|189 Birdneck Road|Virginia Beach|VA|23451
-w402393708|Mount Olive Baptist Church|36.8429|-75.9955|baptist|310 Birdneck Road|Virginia Beach|VA|23451
-w402398743|Shadowlawn Church|36.8374|-75.9789|baptist|520 Norfolk Avenue|Virginia Beach|VA|23451
-w402400706|Star of the Sea Catholic Church|36.8424|-75.9756|catholic|1404 Pacific Avenue|Virginia Beach|VA|23451||https://www.staroftheseaparish.com|Sa 17:00; Su 08:00,10:00,12:00; Tu "See bulletin"; We-Th,Fr[1,3-5] 08:00
+w1262014494|Jarvisburg Church Of Christ|36.2016|-75.8631|churchofchrist|121 Forbes Road|Jarvisburg|NC|27947|(252) 491-8412|http://www.jarvisburgchurch.com/
+w1489615765|All Saints Episcopal Church|36.0968|-75.7356|episcopal|40 Pintail Trail|Southern Shores|NC|27949|(252) 261-6674|http://www.allsaintsobx.org/
+w1557916807|Iglesia Nuevo Camino|36.0133|-75.6826||1145 Colington Road|Kill Devil Hills|NC|27948|(252) 715-1156||||es
+w402297093|First Baptist Church|36.8628|-75.9826|baptist|401 35th Street|Virginia Beach|VA|23451|(757) 428-6562|http://www.firstb.org
+w402393668|Rehoboth Baptist Church|36.8337|-75.9990|baptist|189 Birdneck Road|Virginia Beach|VA|23451|(757) 425-5225|http://www.rehobothvabch.com/
+w402393708|Mount Olive Baptist Church|36.8429|-75.9955|baptist|310 Birdneck Road|Virginia Beach|VA|23451|(757) 422-3797|https://www.mobchurchvb.com/
+w402398743|Shadowlawn Church|36.8374|-75.9789|baptist|520 Norfolk Avenue|Virginia Beach|VA|23451|(757) 428-4776|http://www.shadowlawnchurch.org/
+w402400706|Star of the Sea Catholic Church|36.8424|-75.9756|catholic|1404 Pacific Avenue|Virginia Beach|VA|23451|(757) 428-8547|https://www.staroftheseaparish.com|Sa 17:00; Su 08:00,10:00,12:00; Tu "See bulletin"; We-Th,Fr[1,3-5] 08:00
 w402406864|Virginia Beach United Baptist Church|36.8469|-75.9753|baptist|212 19th Street|Virginia Beach|VA|23451
-w402524936|Tabernacle United Methodist Church|36.7315|-75.9832|methodist||Virginia Beach|VA|23456
+w402524936|Tabernacle United Methodist Church|36.7315|-75.9832|methodist|1265 Sandbridge Rd|Virginia Beach|VA|23456|(757) 426-2396|http://www.tabernaclevb.com/
 w402544272|Free Will Church|36.7924|-75.9981||1064 Eaglewood Drive|Virginia Beach|VA|23454
-w402568329|Saint Simon's by the Sea|36.7462|-75.9461|episcopal||Virginia Beach|VA|23456
+w402568329|Saint Simon's by the Sea|36.7462|-75.9461|episcopal|308 Sandbridge Rd|Virginia Beach|VA|23456|(757) 301-3471|https://www.stsimonsvb.org/
 w494558868|Holy Redeemer by the Sea|36.0647|-75.6981|catholic||Kitty Hawk|NC
-w515391346|Duck Church|36.1667|-75.7549||1214 Duck Road|Duck|NC|27949
-w515533095|Liberty Christian Fellowship|36.0038|-75.7070||244 Williams Drive|Kill Devil Hills|NC|27948|||Su 10:00
-w515533378|Colington United Methodist|36.0093|-75.7048|methodist|1949 Colington Road|Kill Devil Hills|NC|27948|||Su 09:30
-w515542678|Outer Banks Presbyterian Church|36.0078|-75.6566|presbyterian|907 South Croatan Highway|Kill Devil Hills|NC|27948
-w515558159|Kitty Hawk Baptist Church|36.0693|-75.6963|baptist|3946 North Croatan Highway|Kitty Hawk|NC|27949
+w515391346|Duck Church|36.1667|-75.7549||1214 Duck Road|Duck|NC|27949|(252) 261-1525|http://www.duckchurch.org/
+w515533095|Liberty Christian Fellowship|36.0038|-75.7070||244 Williams Drive|Kill Devil Hills|NC|27948|(252) 441-6592|http://libertyobx.com/|Su 10:00
+w515533378|Colington United Methodist|36.0093|-75.7048|methodist|1949 Colington Road|Kill Devil Hills|NC|27948|(252) 441-2661|http://www.colingtonumc.org/|Su 09:30
+w515542678|Outer Banks Presbyterian Church|36.0078|-75.6566|presbyterian|907 South Croatan Highway|Kill Devil Hills|NC|27948|(252) 441-5897|http://www.outerbankspresbyterian.org/
+w515558159|Kitty Hawk Baptist Church|36.0693|-75.6963|baptist|3946 North Croatan Highway|Kitty Hawk|NC|27949|(252) 261-3516|http://www.kittyhawkbaptist.org/

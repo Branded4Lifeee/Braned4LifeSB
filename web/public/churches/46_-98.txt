@@ -1,16 +1,16 @@
-n10853802417|St. Bernard Catholic Church|46.9303|-97.7905|catholic||Oriska|ND
-n14234280901|St Aloysius Catholic Church|46.4393|-97.6825|catholic|701 Oak Street|Lisbon|ND|58054
-n14234327901|First Baptist church|46.4423|-97.6839|baptist|401 Forest Street|Lisbon|ND|58054
+n10853802417|St. Bernard Catholic Church|46.9303|-97.7905|catholic|606 5th St|Oriska|ND|58063|(701) 845-3713|http://fargodiocese.org
+n14234280901|St Aloysius Catholic Church|46.4393|-97.6825|catholic|701 Oak Street|Lisbon|ND|58054|(701) 683-4620|https://aloysius-vincent.com/
+n14234327901|First Baptist church|46.4423|-97.6839|baptist|401 Forest Street|Lisbon|ND|58054|(701) 683-4404|https://www.lisbonfirstbaptist.com/
 n14234353501|Presbyterian Church|46.4407|-97.6826|presbyterian|10 6th Avenue West|Lisbon|ND|58054
-n357752708|Bethel Church|46.7022|-97.2406|||Leonard|ND
+n357752708|Bethel Church|46.7022|-97.2406||15407 49th St SE|Leonard|ND|58052|(701) 645-2466|http://www.bethelgoshen.com
 n357753428|Christiania Church|46.6591|-97.0843|||Kindred|ND
 n357753542|Concordia Church|46.1675|-97.4473|||Milnor|ND
 n357754416|Emmanuel Church|46.2269|-97.9037|||Oakes|ND
 n357755151|Gol Aal Church|46.4068|-97.1130|||Wyndmere|ND
-n357755202|Goshen Church|46.8033|-97.2640|||Casselton|ND
+n357755202|Goshen Church|46.8033|-97.2640||4209 153rd Ave SE|Casselton|ND|58059|(701) 347-4938|http://www.bethelgoshen.com
 n357755888|Homestead Church|46.3408|-97.0712|||Wyndmere|ND
-n357755998|Immanuel Church|46.0066|-97.1145|||Lidgerwood|ND
-n357756005|Immanuel Church|46.2244|-97.3226|||Milnor|ND
+n357755998|Immanuel Church|46.0066|-97.1145|lutheran|9690 157th Ave SE|Lidgerwood|ND|58053|(701) 538-4849|https://www.immanuellutheranchurch.com
+n357756005|Immanuel Church|46.2244|-97.3226|lutheran|8199 147th Ave SE|Milnor|ND|58060|(701) 427-5572|https://immanuelbible.church
 n357757427|Nordheim Church|46.6241|-97.9926|||Litchville|ND
 n357758243|Preston Church|46.5772|-97.8919|||Lisbon|ND
 n357759471|Saint Paul Church|46.4716|-97.5595|||Lisbon|ND
@@ -18,20 +18,60 @@ n357759671|Salem Church|46.9819|-97.9173|||Valley City|ND
 n357762735|Viking Church|46.4705|-97.0815|||Barrie|ND
 n357762885|West Saint Olaf Church|46.5800|-97.6262|||Enderlin|ND
 n357765746|United Lutheran Church|46.4411|-97.1770|lutheran||Barrie|ND
-w125786909|St. Leo's Catholic Church|46.9029|-97.2105|catholic|211 Langer Avenue North|Casselton|ND|58012|||Sa 17:00; Su[1,3,5] 10:30; Su[2,4] 08:30
-w1507037881|West Prairie Church|46.6293|-97.1366|||Barrie|ND
-w233306779|Barrie Church|46.5705|-97.1279|||Barrie|ND
+o103431274059903|Bethel Church Kindred Campus|46.6531|-97.0128||255 Dakota St|Kindred|ND|58051|(701) 232-4476|https://www.bethelfc.com/kindred
+o104460182522452|St Arnold's Catholic Church|46.2551|-97.4526|catholic|107 3rd St|Milnor|ND|58060|(701) 427-9288|http://www.milnornd.com
+o105242616884851|Holy Cross and Immanuel Lutheran Churches|46.0737|-97.1488|lutheran|101 2nd Ave SE|Lidgerwood|ND|58053|(701) 538-4688|http://www.hcilc.com/
+o118273723836808|St Patrick's Catholic Church|46.6228|-97.6043|catholic|302 Bluff St|Enderlin|ND|58027|(701) 437-2791|http://www.fargodiocese.org
+o123864908673274|Kindred United Methodist Church|46.6478|-97.0155|methodist|271 Linden St|Kindred|ND|58051|(701) 428-3624|http://www.dakyouth.com
+o124270548472551|Wyndmere Lutheran Parish|46.2629|-97.1293|lutheran|318 3rd St|Wyndmere|ND|58081|(701) 439-2476|http://www.wyndmerelutheran.org/
+o128877601227820|St. Vincent's Catholic Church|46.2254|-97.6577|catholic|302 State Rte 13|Gwinner|ND|58040|(701) 683-4620|https://www.gwinnernd.com/index.asp
+o13507501128018|Peace Lutheran Church|46.2658|-97.0003|lutheran|300 Main St|Barney|ND|58008|(701) 439-2429|https://peacetrinitylcms.weebly.com/
+o141384146260462|Faith Lutheran Church ELCA|46.9268|-97.9998|lutheran|309 4th St NE|Valley City|ND|58072|(701) 845-4390|http://www.faithlutheranvc.org/
+o144049947157824|St. Peter Lutheran Church|46.7284|-97.3260|lutheran|4713 150th Ave SE|Leonard|ND|58052|(701) 347-4147|http://stpeterslutheranchurch3.placeweb.site
+o147915961333633|Kindred Lutheran Church|46.6498|-97.0169|lutheran|391 Spruce St|Kindred|ND|58051|(701) 428-3630|http://www.kindredlutheran.com/
+o149924451524779|Buffalo Lutheran Church|46.9217|-97.5468|lutheran|505 3rd St N|Buffalo|ND|58011|(701) 749-2309
+o15102537316077|Martin's Lutheran Church|46.9059|-97.2044|lutheran|502 Martins Ave N|Casselton|ND|58012|(701) 347-4289|http://www.martinslutheran.org/
+o15393716358611|Bergen Lutheran Church|46.0752|-97.1457|lutheran|11 4th Ave SE|Lidgerwood|ND|58053|(701) 538-4570
+o156786067339743|Milnor Lutheran Parish|46.2564|-97.4565|lutheran|321 2nd St|Milnor|ND|58060|(701) 427-9273|http://www.milnorlutheran.com/
+o159059736161568|Westminster Presbyterian Church|46.9036|-97.2131|presbyterian|242 6th Ave N|Casselton|ND|58012|(701) 347-4629|http://www.WPCasselton.com/
+o172533964028152|Old Stone Church|46.9215|-97.5513||206 Wilcox Ave N|Buffalo|ND|58011|(701) 633-8586|http://en.wikipedia.org/wiki/index.html
+o172746385783014|St. Catherine of Alexandria Parish|46.9282|-98.0000||540 3rd Ave NE|Valley City|ND|58072|(701) 845-0354|https://www.catherineofalexandria.org/
+o17596179582435|New Hope Lutheran Church|46.6493|-97.2465|lutheran|101 6th St S|Leonard|ND|58052|(701) 371-4989|http://newhope2.weebly.com/
+o177782877738118|St Maurice's Catholic Church|46.6429|-97.0117|catholic|5313 165th Ave SE|Kindred|ND|58051|(701) 428-3094|http://www.stmaurices.org/
+o199363593266578|St Petri Lutheran Church|46.6596|-97.8271|lutheran|12505 52nd St SE|Nome|ND|58062|(701) 924-8215
+o219427884646018|St Thomas Catholic Church|46.9218|-97.5492|catholic|401 3rd St N|Buffalo|ND|58011|(701) 633-5150|http://stleosnd.org
+o225716953328803|Holy Trinity Catholic Church|46.7645|-97.7875|catholic|419 1st Ave|Fingal|ND|58031|(701) 437-2791
+o236799008945387|Harvest Plains Church|46.8810|-97.0507||649 Knutson St|Mapleton|ND|58059|(701) 347-1311
+o252060997474341|Herby Lutheran Church|46.7160|-97.0661|lutheran|16205 27th St SE|Argusville|ND|58005|(701) 484-5239
+o267264679704329|Trinity Lutheran Church|46.4422|-97.6886|lutheran|418 5th Ave W|Lisbon|ND|58054|(701) 683-5841|http://trinitylutheranlisbon.org/
+o269352496444428|Hope AFLC Church|46.6225|-97.6013||228 5th Ave|Enderlin|ND|58027|(701) 437-3777
+o270585068017671|Kathryn-Nome-Fingal Lutheran Parish|46.8607|-97.9972|lutheran|Barnes County|Kathryn|ND||(701) 840-6268
+o37799603830776|Trinity Lutheran Church|46.6224|-97.6031|lutheran|319 4th Ave|Enderlin|ND|58027|(701) 437-2433|http://trinitylutheranchurch.com
+o43348329226319|Milnor United Methodist Church|46.2624|-97.4602|methodist|720 Main St|Milnor|ND|58060|(701) 427-9401|http://www.umc.org
+o50366008512657|CrossRoads Community Evangelical Free Church|46.9028|-97.2123||602 2nd St N|Casselton|ND|58012|(701) 347-1101|http://crossroadscommunityefc.org/
+o59260901454774|First United Methodist Church|46.6226|-97.6014|methodist|228 5th Ave|Enderlin|ND|58027|(701) 437-3407|http://www.dakyouth.com
+o59691515745652|St John's Catholic Church|46.2642|-97.1339|catholic|630 6th St|Wyndmere|ND|58081|(701) 439-2200|http://www.fargodiocese.org/
+o70131911234666|Gustaf Adolf Lutheran Church|46.2233|-97.6607|lutheran|207 1st St SE|Gwinner|ND|58040|(701) 678-2552|http://www.galutheranchurch.org/
+o7038155685793|Tower City Presbyterian Church|46.9196|-97.7041|presbyterian|13025 34th St SE|Tower City|ND|58071|(701) 749-2512
+o92886196493482|Gift of God Lutheran Church|46.8894|-97.0512|lutheran|125 6th Ave|Mapleton|ND|58059|(701) 715-2651|http://www.mapletonlutheran.com
+o9430528268619|Zion Lutheran Church|46.2207|-97.6613|lutheran|420 1st St SE|Gwinner|ND|58040|(701) 678-2401|http://www.ziongwinner.org/
+o95187451395329|Casselton United Methodist Church|46.9047|-97.2089|methodist|421 8th Ave N|Casselton|ND|58012|(701) 347-5239|http://www.umc.org
+o97123976187292|Messiah Lutheran Church|46.7614|-97.7952|lutheran|605 2nd St SE|Fingal|ND|58031|(701) 924-8309
+o99639394732754|Trinity Lutheran Parsonage|46.6174|-97.5914|lutheran|1123 Railway St|Enderlin|ND|58027|(701) 437-3944
+w125786909|St. Leo's Catholic Church|46.9029|-97.2105|catholic|211 Langer Avenue North|Casselton|ND|58012|(701) 347-4609|http://stleosparish.org|Sa 17:00; Su[1,3,5] 10:30; Su[2,4] 08:30
+w1507037881|West Prairie Church|46.6293|-97.1366|lutheran|15720 ND-46|Barrie|ND|58051|(701) 429-7101|https://westprairieaflc.com/
+w233306779|Barrie Church|46.5705|-97.1279||15740 58th St SE|Barrie|ND|58077
 w277944311|Gol Church|46.6052|-97.0328|||Kindred|ND
-w495079630|Nazareth Lutheran Church|46.1054|-97.7847|lutheran||Cogswell|ND|58017|||Su 08:30
+w495079630|Nazareth Lutheran Church|46.1054|-97.7847|lutheran|524 5th St|Cogswell|ND|58017|||Su 08:30
 w495079784|United Methodist Church|46.1064|-97.7838|methodist||Cogswell|ND|58017
 w496937921|Saint Mary's Catholic Church|46.1030|-97.6373|catholic|484 4th Street Southwest|Forman|ND|58032|(701) 724-3319|https://stcharlesoakes.org/|Su 08:30
 w496953482|Trinity Lutheran Church|46.1069|-97.6355|lutheran|410 Cedar Avenue Southwest|Forman|ND|58032|(701) 724-3349||Su 10:30
-w496962951|Nordland Lutheran Church|46.0515|-97.5050|lutheran|311 Cooper Street|Rutland|ND|58067
-w497194847|Standing Rock Lutheran Church|46.5236|-97.9338|lutheran|136 Mill Road|Fort Ransom|ND|58033
+w496962951|Nordland Lutheran Church|46.0515|-97.5050|lutheran|311 Cooper Street|Rutland|ND|58067|(701) 724-6433
+w497194847|Standing Rock Lutheran Church|46.5236|-97.9338|lutheran|136 Mill Road|Fort Ransom|ND|58033|(701) 973-2671
 w502998260|Saint Peters Church|46.6596|-97.8286|||Fingal|ND
 w503120342|Trinity Church|46.5146|-97.5318|||Sheldon|ND
 w507043711|Waldhiem Church|46.6672|-97.9349|||Fingal|ND
 w680624165|American Church|46.7284|-97.3260|||Leonard|ND
-w680624219|Canaan Church|46.7617|-97.1378|||Davenport|ND
+w680624219|Canaan Church|46.7617|-97.1378||4465 159th Ave SE|Davenport|ND|58021|(701) 347-4730|http://www.moraviannd.org/
 w868315666|Helendale Church|46.5832|-97.2396|||Leonard|ND
 w868315734|Zion Church|46.5367|-97.2180|||Barrie|ND

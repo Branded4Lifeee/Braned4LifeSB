@@ -1,7 +1,7 @@
 n354298362|Champion Hill Church|40.9669|-95.3936|||Emerson|IA
 n354299297|Covenanter Church|40.6884|-95.0677|presbyterian||Clarinda|IA
 n354302918|Fremont Church|40.8305|-95.1944|||Essex|IA
-n354302996|Fremont Church|40.8797|-95.2044|||Red Oak|IA
+n354302996|Fremont Church|40.8797|-95.2044|lutheran|1147 Ironwood Ave|Red Oak|IA|51638|(712) 379-3407
 n354307674|Kings Church|40.8742|-95.7550|||Thurman|IA
 n354308917|Locust Grove Church|40.6156|-95.4221|||Shenandoah|IA
 n354311273|Mount Olive Church|40.5944|-95.5933|||Hamburg|IA
@@ -9,178 +9,229 @@ n354311315|Mount Zion Church|40.8297|-95.6533|||Sidney|IA
 n354316313|Rose Hill Church|40.8217|-95.0333|||Clarinda|IA
 n354321299|Summit Church|40.6694|-95.3933|||Shenandoah|IA
 n354323479|Waubonsie Bible Church|40.9446|-95.7309|nondenom||Tabor|IA
-n354353997|Assembly of God Church|40.6070|-95.6557|pentecostal||Hamburg|IA
-n354354027|United Methodist Church|40.7192|-95.4821|methodist||Farragut|IA
-n354354031|Congregational United Church|40.7231|-95.4792|ucc||Farragut|IA
-n354354050|Baptist Church|40.6081|-95.6569|baptist||Hamburg|IA
+n354353997|Assembly of God Church|40.6070|-95.6557|pentecostal|307 H St|Hamburg|IA|51640|(712) 382-0644|http://www.ag.org/
+n354354027|United Methodist Church|40.7192|-95.4821|methodist|518 Essex Ave|Farragut|IA|51639|(712) 385-8352|http://www.umc.org
+n354354031|Congregational United Church|40.7231|-95.4792|ucc|1000 Tecumseh Ave|Farragut|IA|51639|(712) 385-8571|https://www.ucc.org/
+n354354050|Baptist Church|40.6081|-95.6569|baptist||Hamburg|IA|51640|(712) 382-2591|http://www.abc-usa.org
 n354354055|Free Methodist Church|40.6119|-95.6542|methodist||Hamburg|IA
 n354354069|United Methodist Church|40.6871|-95.5687|methodist||Riverton|IA
 n354354104|Tabor Congregational Church|40.9008|-95.6733|ucc||Tabor|IA||||Su 09:00
-n354354109|Saint Marys Catholic Church|40.6061|-95.6539|catholic||Hamburg|IA
-n354354118|First United Methodist Church|40.6049|-95.6558|methodist||Hamburg|IA
-n354354123|United Trinity Church|40.6036|-95.6519|||Hamburg|IA
+n354354109|Saint Marys Catholic Church|40.6061|-95.6539|catholic|1306 Washington St|Hamburg|IA|51640|(712) 382-4316|http://www.stmaryparishhamburg.parishesonline.com
+n354354118|First United Methodist Church|40.6049|-95.6558|methodist|1200 Park St|Hamburg|IA|51640|(712) 382-1468|http://www.umc.org
+n354354123|United Trinity Church|40.6036|-95.6519||1106 Jefferson St|Hamburg|IA|51640|(712) 382-2856|http://www.unitedtrinitychurch.org/
 n354354129|Victory Life Christian Center|40.7056|-95.6475|||Sidney|IA
-n354354142|Church of Christ|40.7499|-95.6501|churchofchrist||Sidney|IA
-n354354149|First Christian Church|40.8997|-95.6698|disciples||Tabor|IA
+n354354142|Church of Christ|40.7499|-95.6501|churchofchrist|1010 West St|Sidney|IA|51652|(402) 515-6208|http://www.church-of-christ.org/
+n354354149|First Christian Church|40.8997|-95.6698|disciples|515 New St|Tabor|IA|51653|(712) 800-0139|https://www.fcctabor.com/
 n354354222|Our Savior Lutheran Church;First Presbyterian Church|40.7494|-95.6475|lutheran||Sidney|IA
-n354354241|United Methodist Church|40.7647|-95.3717|methodist||Shenandoah|IA
-n354354250|Emmanuel Lutheran Church|40.7544|-95.3608|lutheran||Shenandoah|IA
+n354354241|United Methodist Church|40.7647|-95.3717|methodist|200 Church St|Shenandoah|IA|51601|(712) 246-2081|https://shen.church/
+n354354250|Emmanuel Lutheran Church|40.7544|-95.3608|lutheran|406 E Pioneer Ave|Shenandoah|IA|51601|(712) 246-3287|http://lakeviewemmanuel.com
 n354354256|Faith Christian Fellowship|40.7739|-95.3786|||Shenandoah|IA
-n354354265|Church of the Nazarene|40.7581|-95.3644|nazarene||Shenandoah|IA
+n354354265|Church of the Nazarene|40.7581|-95.3644|nazarene|811 S Center St|Shenandoah|IA|51601|(712) 246-3985|http://www.nazarene.org
 n354354275|Shenandoah Congregational United Church of Christ|40.7638|-95.3717|ucc|300 Church Street|Shenandoah|IA|51601|(712) 246-1340|http://www.shenandoahcongregationalucc.org/
 n354354300|New Testament Church of Christ|40.7697|-95.3847|churchofchrist||Shenandoah|IA
-n354354654|Strahan United Methodist Church|40.9503|-95.4997|methodist||Hastings|IA
+n354354654|Strahan United Methodist Church|40.9503|-95.4997|methodist|64632 360th St|Hastings|IA|51540|(712) 624-8221|http://www.strahaniowachurch.org/
 n354356978|Faith Covenant Church|40.8314|-95.2980|||Essex|IA
 n354356980|Presbyterian Church|40.8311|-95.3055|presbyterian||Essex|IA
 n354356992|Blanchard United Methodist Church|40.5794|-95.2176|methodist||Coin|IA
-n354357004|United Methodist Church|40.6568|-95.2340|methodist||Coin|IA
-n354357245|Presbyterian Church|40.6239|-95.1188|presbyterian||College Springs|IA
-n354357263|Saint Johns Lutheran Church|40.8297|-95.2994|lutheran||Essex|IA
-n354357357|Bethesda Lutheran Church|40.8433|-95.1036|lutheran||Clarinda|IA
-n354357361|Immanuel Lutheran Church|40.8122|-95.0800|lutheran||Clarinda|IA
+n354357004|United Methodist Church|40.6568|-95.2340|methodist|205 Crook St|Coin|IA|51636|(712) 583-3334|http://www.umc.org
+n354357245|Presbyterian Church|40.6239|-95.1188|presbyterian||College Springs|IA|51637|(712) 582-3322|http://www.pcusa.org
+n354357263|Saint Johns Lutheran Church|40.8297|-95.2994|lutheran|104 East St|Essex|IA|51638|(712) 379-3331|http://www.stjohnslutheranessex.com/
+n354357357|Bethesda Lutheran Church|40.8433|-95.1036|lutheran|2475 140th St|Clarinda|IA|51632|(712) 586-4584|https://swimwebsite.weebly.com
+n354357361|Immanuel Lutheran Church|40.8122|-95.0800|lutheran|1612 P Ave|Clarinda|IA|51632|(712) 542-3283|http://www.immanuelclarinda.org
 n354357417|Harvest Fellowship Church|40.6610|-95.0324|||Shambaugh|IA
 n354357475|Saint Paul Lutheran Church|40.7335|-95.1569|lutheran||Clarinda|IA
 n354357481|Peace Evangelical Lutheran Church|40.7620|-95.3711|lutheran|411 Church Street|Shenandoah|IA|51601|(712) 246-2806|https://peacelutheranchurch.wordpress.com/
 n354357518|Assembly of God Church|40.7633|-95.3749|pentecostal||Shenandoah|IA
-n354357522|Memorial Baptist Church|40.7611|-95.3755|baptist||Shenandoah|IA
-n354357541|Saint Marys Catholic Church|40.7647|-95.3722|catholic||Shenandoah|IA
-n354357546|First Baptist Church|40.7647|-95.3703|baptist||Shenandoah|IA
+n354357522|Memorial Baptist Church|40.7611|-95.3755|baptist|602 Maple St|Shenandoah|IA|51601|(712) 215-3285
+n354357541|Saint Marys Catholic Church|40.7647|-95.3722|catholic|512 W Thomas Ave|Shenandoah|IA|51601|(712) 246-1718|http://www.parishesonline.com/shenandoah
+n354357546|First Baptist Church|40.7647|-95.3703|baptist|411 W Clarinda Ave|Shenandoah|IA|51601|(712) 246-1970|http://www.abc-usa.org/
 n354357553|First Christian Church|40.7644|-95.3711|disciples||Shenandoah|IA
 n354357556|Trinity Lutheran Church|40.7594|-95.3712|lutheran|713 Church Street|Shenandoah|IA|51601|(712) 246-1131|https://www.trinityshenandoah.org/
-n354357560|Presbyterian Church|40.7622|-95.3678|presbyterian||Shenandoah|IA
-n354357564|Saint Johns Episcopal Church|40.7628|-95.3711|episcopal||Shenandoah|IA
+n354357560|Presbyterian Church|40.7622|-95.3678|presbyterian|200 W Clarinda Ave|Shenandoah|IA|51601|(712) 246-3592|https://www.pcusa.org/
+n354357564|Saint Johns Episcopal Church|40.7628|-95.3711|episcopal|401 Church St|Shenandoah|IA|51601|(712) 246-4790|https://www.episcopalchurch.org/find-a-church
 n354357587|Full Gospel Tabernacle|40.7633|-95.3750|pentecostal||Shenandoah|IA
 n354357596|Grace Community Fellowship|40.7661|-95.3808|||Shenandoah|IA
 n354357876|United Methodist Church|40.6080|-95.2915|methodist||Coin|IA
-n354358096|Mamrelund Lutheran Church|40.9822|-95.1000|lutheran||Stanton|IA
-n354358317|Evangelical Covenant Church|40.9814|-95.1003|||Stanton|IA
+n354358096|Mamrelund Lutheran Church|40.9822|-95.1000|lutheran|410 Eastern Ave|Stanton|IA|51573|(712) 829-2422
+n354358317|Evangelical Covenant Church|40.9814|-95.1003||308 Eastern Ave|Stanton|IA|51573|(712) 829-2543|https://www.instagram.com/covchurchstanton/
 n357752263|Bethany Church|40.0589|-95.8411|||Dawson|NE
-n357752331|Bethel United Methodist Church|40.0661|-95.5199|methodist||Falls City|NE
+n357752331|Bethel United Methodist Church|40.0661|-95.5199|methodist|70654 656 Ave|Falls City|NE|68355|(402) 883-2485|http://www.sites.google.com/site/bethelumcfallscity/home
 n357752349|Bethel Church|40.4072|-95.7536|||Auburn|NE
-n357753798|Coryell Chapel|40.4372|-95.9547|||Johnson|NE
+n357753798|Coryell Chapel|40.4372|-95.9547||73201 633 Ave|Johnson|NE|68378|(402) 856-2875
 n357755542|Falls Church|40.0225|-95.6330|||Falls City|NE
 n357755734|Fourmile Church|40.0589|-95.9464|||Humboldt|NE
 n357760895|Pleasant View Church|40.2625|-95.9369|||Humboldt|NE
 n357761229|Prospect Church|40.1961|-95.8594|||Humboldt|NE
 n357761930|Saint Bernards Church|40.5075|-95.8594|||Peru|NE
 n357762085|Saint Johns Church|40.3333|-95.9572|||Auburn|NE
-n357762195|Saint Josephs Church|40.5806|-95.9353|||Nebraska City|NE
-n357762217|Saint Marks Church|40.1161|-95.6869|||Verdon|NE
+n357762195|Saint Josephs Church|40.5806|-95.9353|catholic|5592 O Rd|Nebraska City|NE|68410|(402) 873-4569|http://www.stjosephschurch.net
+n357762217|Saint Marks Church|40.1161|-95.6869||64725 710 Rd|Verdon|NE|68457|(402) 416-1949|http://www.stmarkschapelne.com/
 n357762303|Saint Marys Church|40.1597|-95.4966|||Arago|NE
 n357762505|Saint Pauls Church|40.3781|-95.9331|||Auburn|NE
 n357762516|Saint Pauls Church|40.5447|-95.9922|||Talmage|NE
-n357762569|Saint Peters Church|40.1900|-95.5394|||Arago|NE
+n357762569|Saint Peters Church|40.1900|-95.5394|lutheran|65502 715 Rd|Arago|NE|68355|(402) 245-2855
 n357764758|Zion Church|40.0261|-95.8369|||Sabetha|NE
 n357764761|Zion Church|40.1011|-95.4900|||Arago|NE
-n357788464|Christ Lutheran Church|40.0681|-95.6044|lutheran||Falls City|NE
+n357788464|Christ Lutheran Church|40.0681|-95.6044|lutheran|2310 Barada St|Falls City|NE|68355|(402) 245-3324|https://fallscitylcms.blogspot.com/
 n357788468|Church of Christ|40.0717|-95.6055|churchofchrist||Falls City|NE
-n357788478|Saints Peter and Paul Church|40.0633|-95.5953|catholic||Falls City|NE
-n357788489|Saint Thomas Episcopal Church|40.0609|-95.6011|episcopal||Falls City|NE
-n357788492|First United Methodist Church|40.0622|-95.6011|methodist||Falls City|NE
-n357788494|First Brethren Church|40.0639|-95.6003|mennonite||Falls City|NE
+n357788478|Saints Peter and Paul Church|40.0633|-95.5953|catholic|1820 Fulton St|Falls City|NE|68355|(402) 245-3002|https://fcsacredheart.org
+n357788489|Saint Thomas Episcopal Church|40.0609|-95.6011|episcopal|1602 Harlan St|Falls City|NE|68355|(402) 245-2868|https://www.episcopalassetmap.org/dioceses/diocese-nebraska/list/st-thomas-episcopal-church
+n357788492|First United Methodist Church|40.0622|-95.6011|methodist|1700 Harlan St|Falls City|NE|68355|(402) 245-3281
+n357788494|First Brethren Church|40.0639|-95.6003|mennonite|1902 Lane St|Falls City|NE|68355|(402) 245-4246
 n357788497|Immanuel United Methodist Church|40.0636|-95.5989|methodist||Falls City|NE
-n357788499|Good News Assembly of God Church|40.0511|-95.5930|pentecostal||Falls City|NE
-n357788504|First Christian Church|40.0586|-95.6025|disciples||Falls City|NE
-n357788506|Saint Pauls Lutheran Church|40.0650|-95.6058|lutheran||Falls City|NE
-n357788508|Falls City First Baptist Church|40.0653|-95.5919|baptist||Falls City|NE
+n357788499|Good News Assembly of God Church|40.0511|-95.5930|pentecostal|601 Reavis St|Falls City|NE|68355|(402) 245-3977|http://www.mygnag.com/
+n357788504|First Christian Church|40.0586|-95.6025|disciples|1322 Stone St|Falls City|NE|68355|(402) 245-2398
+n357788506|Saint Pauls Lutheran Church|40.0650|-95.6058|lutheran|320 W 20th St|Falls City|NE|68355|(402) 245-3828|http://www.stpaulsfallscity.com/
+n357788508|Falls City First Baptist Church|40.0653|-95.5919|baptist|2023 Valley Ave|Falls City|NE|68355|(402) 245-3890|http://valleyavenue.org/
 n357788513|Falls City Seventh-day Adventist Church|40.0613|-95.5979|adventist|1618 Wilson Street|Falls City|NE|68355|(402) 245-2781|https://fallscity22.adventistchurchconnect.org/
-n357788515|Church of the Nazarene|40.0633|-95.5978|nazarene||Falls City|NE
+n357788515|Church of the Nazarene|40.0633|-95.5978|nazarene|1812 Wilson St|Falls City|NE|68355|(402) 245-2122|http://www.nazarene.org
 n357788518|First Presbyterian Church|40.0650|-95.6017|presbyterian||Falls City|NE
 n357788546|Verdon Christian Church|40.1483|-95.7128|||Verdon|NE
-n357788549|Prairie Union Baptist Church|40.2528|-95.7003|baptist||Shubert|NE
-n357788551|Barada United Methodist Church|40.2186|-95.5778|methodist||Shubert|NE
-n357788558|Grace Bible Fellowship Church|40.2331|-95.7733|nondenom||Stella|NE
+n357788549|Prairie Union Baptist Church|40.2528|-95.7003|baptist||Shubert|NE||(402) 883-2381
+n357788551|Barada United Methodist Church|40.2186|-95.5778|methodist|71691 652 Blvd|Shubert|NE|68355|(402) 245-4584
+n357788558|Grace Bible Fellowship Church|40.2331|-95.7733|nondenom|501 N Main St|Stella|NE|68442|(402) 883-2137
 n357788561|Community Church|40.2331|-95.7733|nondenom||Stella|NE
 n357788569|Immaculate Conception Catholic Church|40.0518|-95.4270|catholic||Rulo|NE
-n357788591|Christian Church|40.1644|-95.9475|||Humboldt|NE
-n357788593|Faith Lutheran Church|40.1697|-95.9467|lutheran||Humboldt|NE
-n357788596|United Methodist Church|40.1636|-95.9444|methodist||Humboldt|NE
-n357788598|First Presbyterian Church|40.1579|-95.9451|presbyterian||Humboldt|NE
+n357788591|Christian Church|40.1644|-95.9475||427 Central Ave|Humboldt|NE|68376|(402) 862-3117|http://disciples.org/congregations/claiming-their-names
+n357788593|Faith Lutheran Church|40.1697|-95.9467|lutheran|948 Central Ave|Humboldt|NE|68376|(402) 862-2437|https://www.lcms.org/
+n357788596|United Methodist Church|40.1636|-95.9444|methodist|340 Nemaha St|Humboldt|NE|68376|(402) 862-2595|http://www.umc.org
+n357788598|First Presbyterian Church|40.1579|-95.9451|presbyterian||Humboldt|NE||(402) 862-2072
 n357788601|Humboldt Bible Church|40.1581|-95.9489|nondenom||Humboldt|NE
 n357788603|Saint James Lutheran Church|40.1641|-95.9456|lutheran||Humboldt|NE
-n357788615|Saint Mary Catholic Church|40.1309|-95.8315|catholic||Dawson|NE
-n357788764|Trinity Lutheran Church|40.3817|-95.8347|lutheran||Auburn|NE
+n357788615|Saint Mary Catholic Church|40.1309|-95.8315|catholic|312 4th St|Dawson|NE|68337|(402) 855-3595|https://www.lincolndiocese.org
+n357788764|Trinity Lutheran Church|40.3817|-95.8347|lutheran|634 Alden Dr|Auburn|NE|68305|(402) 274-4210|https://www.trinitylutheranchurch.com/
 n357788767|Christian Church|40.3900|-95.8405|||Auburn|NE
 n357788772|Calvary Christian Center|40.3936|-95.8426|||Auburn|NE
-n357788774|New Life Church|40.3864|-95.8446|||Auburn|NE
-n357788776|Saint Joseph Catholic Church|40.3816|-95.8436|catholic||Auburn|NE
+n357788774|New Life Church|40.3864|-95.8446||1800 N St|Auburn|NE|68305|(402) 274-5211|http://www.auburnnewlife.church/
+n357788776|Saint Joseph Catholic Church|40.3816|-95.8436|catholic|2221 N St|Auburn|NE|68305|(402) 409-2258|http://auburnstjoseph.org/
 n357788779|Auburn Baptist Church|40.3778|-95.8437|baptist||Auburn|NE
-n357788781|Saint Paul Lutheran Church|40.3838|-95.8458|lutheran||Auburn|NE
-n357788785|Church of Christ|40.3822|-95.8457|churchofchrist||Auburn|NE
+n357788781|Saint Paul Lutheran Church|40.3838|-95.8458|lutheran|2012 O St|Auburn|NE|68305|(402) 274-3834|http://auburnstpaullutheran.com/
+n357788785|Church of Christ|40.3822|-95.8457|churchofchrist|2202 O St|Auburn|NE|68305|(402) 274-3452|http://www.church-of-christ.org/
 n357788789|Community Bible Fellowship|40.3921|-95.8373|nondenom||Auburn|NE
-n357788792|Auburn Evangelical Free Church|40.3899|-95.8397|||Auburn|NE
-n357788794|Auburn Berean Church|40.3879|-95.8443|||Auburn|NE
-n357788796|First Presbyterian Church|40.3858|-95.8437|presbyterian||Auburn|NE
+n357788792|Auburn Evangelical Free Church|40.3899|-95.8397||1100 15th St|Auburn|NE|68305|(402) 274-3027|http://www.auburnchristian.org/
+n357788794|Auburn Berean Church|40.3879|-95.8443||17th and N Streets|Auburn|NE|68305|(402) 274-3019|http://auburnbereanchurch.org/
+n357788796|First Presbyterian Church|40.3858|-95.8437|presbyterian|1322 19th St|Auburn|NE|68305|(402) 274-3531|https://auburnpresbyterian.org/
 n357788825|Saint Claras Catholic Church|40.4821|-95.7322|catholic|604 6th Street|Peru|NE|68421|(402) 274-3733|https://www.parishesonline.com/scripts/HostedSites/Org.asp?ID=24400
 n357788828|Peru Community Church|40.4778|-95.7315|disciples|520 Nebraska Street|Peru|NE|68421|(402) 872-3905|https://disciples-ne.org/congregations/southeast-ne
 n357788830|Nemaha Christian Church|40.3392|-95.6731|||Nemaha|NE
-n357788835|United Methodist Church|40.3383|-95.6719|methodist||Nemaha|NE
+n357788835|United Methodist Church|40.3383|-95.6719|methodist|606 1st St|Nemaha|NE|68414|(712) 636-4517
 n357788837|United Methodist Church|40.5227|-95.8683|methodist||Peru|NE
-n357788845|Saint Matthew Lutheran Church|40.4118|-95.9996|lutheran||Johnson|NE
+n357788845|Saint Matthew Lutheran Church|40.4118|-95.9996|lutheran|114 Mulberry St|Johnson|NE|68378|(402) 868-4545
 n357788852|Brock Christian Church|40.4802|-95.9596|||Brock|NE
-n357788854|United Methodist Church|40.4804|-95.9600|methodist||Brock|NE
+n357788854|United Methodist Church|40.4804|-95.9600|methodist|612 Main St|Brock|NE|68320|(402) 203-7448
 n357789321|Arbor Christian Fellowship|40.6760|-95.8556|||Nebraska City|NE
-n357789323|Saint Marys Episcopal Church|40.6760|-95.8567|episcopal||Nebraska City|NE
-n357789325|Presbyterian Church|40.6752|-95.8580|presbyterian||Nebraska City|NE
-n357789328|Faith Baptist Church|40.6757|-95.8598|baptist||Nebraska City|NE
+n357789323|Saint Marys Episcopal Church|40.6760|-95.8567|episcopal|116 S 9th St|Nebraska City|NE|68410|(402) 873-6517
+n357789325|Presbyterian Church|40.6752|-95.8580|presbyterian|1005 1st Corso|Nebraska City|NE|68410|(402) 873-5306|http://www.firstpresnc.org/
+n357789328|Faith Baptist Church|40.6757|-95.8598|baptist|1121 1st Corso|Nebraska City|NE|68410|(402) 873-7596|http://www.fbcnebraskacity.com
 n357789330|Nebraska City Seventh-day Adventist Church|40.6793|-95.8624|adventist|218 North 14th Street|Nebraska City|NE|68410|(402) 873-1224|https://nebraskacity22.adventistchurchconnect.org/
-n357789342|Saint Benedicts Catholic Church|40.6697|-95.8411|catholic||Nebraska City|NE
-n357789344|Saint Marys Catholic Church|40.6778|-95.8522|catholic||Nebraska City|NE
-n357789347|First Baptist Church|40.6746|-95.8536|baptist||Nebraska City|NE
-n357789349|First Christian Church|40.6772|-95.8547|disciples||Nebraska City|NE
-n357789354|Pentecostal Kings Church|40.6612|-95.8622|pentecostal||Nebraska City|NE
-n357789356|First Evangelical Lutheran Church|40.6741|-95.8650|lutheran||Nebraska City|NE
-n357789358|First United Methodist Church|40.6773|-95.8587|methodist||Nebraska City|NE
-n357789360|Christ Lutheran Church|40.6785|-95.8727|lutheran||Nebraska City|NE
+n357789342|Saint Benedicts Catholic Church|40.6697|-95.8411|catholic|411 5th Rue|Nebraska City|NE|68410|(402) 873-3047|http://www.stbens.org/
+n357789344|Saint Marys Catholic Church|40.6778|-95.8522|catholic|218 N 6th St|Nebraska City|NE|68410|(402) 873-3024|http://www.stmarysnebraskacity.com
+n357789347|First Baptist Church|40.6746|-95.8536|baptist|302 S 7th St|Nebraska City|NE|68410|(402) 873-3726|http://firstbaptistnc.com/
+n357789349|First Christian Church|40.6772|-95.8547|disciples|114 N 8th St|Nebraska City|NE|68410|(402) 873-6215|http://www.disciples-ne.org/
+n357789354|Pentecostal Kings Church|40.6612|-95.8622|pentecostal|1620 S 13th St|Nebraska City|NE|68410|(402) 873-9000|https://www.youtube.com/channel/UCi5tD1YPQ9z66ZJ_FR-JV-A/live
+n357789356|First Evangelical Lutheran Church|40.6741|-95.8650|lutheran|315 S 16th St|Nebraska City|NE|68410|(402) 873-5424|https://www.youtube.com/@FirstLutheranChurch-m6i
+n357789358|First United Methodist Church|40.6773|-95.8587|methodist|1023 1st Ave|Nebraska City|NE|68410|(402) 873-3821|https://fumcnebcity.org/
+n357789360|Christ Lutheran Church|40.6785|-95.8727|lutheran|2201 2nd Ave|Nebraska City|NE|68410|(402) 873-6824|http://www.christlutherannebcity.org/
 n357789363|Calvary Community Church|40.6764|-95.8593|nondenom||Nebraska City|NE
 n357791306|Plattsmouth Baptist Church|40.9958|-95.8961|baptist||Plattsmouth|NE
 n357791327|New Hope Community Church|40.9994|-95.8836|nondenom||Plattsmouth|NE
 n357791374|United Methodist Church|40.8135|-95.9228|methodist||Union|NE
-n357791380|United Methodist Church|40.8306|-95.9913|methodist||Nehawka|NE
+n357791380|United Methodist Church|40.8306|-95.9913|methodist|400 Washington St|Nehawka|NE|68413|(402) 650-6950
 n357791395|Mynard Liberty United Methodist Church|40.9737|-95.9241|methodist||Plattsmouth|NE
-n357791405|Murray Presbyterian Church|40.9153|-95.9303|presbyterian||Murray|NE
-n357791408|Murray Christian Church|40.9154|-95.9303|||Murray|NE
+n357791405|Murray Presbyterian Church|40.9153|-95.9303|presbyterian|105 W Main St|Murray|NE|68409|(402) 235-2754|http://www.murraypresbyterian.org/
+n357791408|Murray Christian Church|40.9154|-95.9303||304 W Young St|Murray|NE|68409|(402) 235-2527|http://www.murraychristianchurch.com/
 n358024307|Bethel Church|40.2189|-95.2014|||Mound City|MO
 n358026537|Centenary Church|40.3333|-95.0341|||Skidmore|MO
-n358040871|Saint Johns Church|40.5388|-95.4460|||Westboro|MO
+n358040871|Saint Johns Church|40.5388|-95.4460||22186 State Highway B|Westboro|MO|64498|(660) 984-5572
 n358041209|Saint Peters Church|40.3522|-95.5794|||Nemaha|MO
 n358056635|High Creek Church|40.5094|-95.5689|||Watson|MO
 n358066101|Sharps Grove Church|40.2508|-95.3747|||Craig|MO
-n9948459508|Holy Trinity Lutheran Church|40.1417|-95.2321|lutheran||Mound City|MO||||Su 10:30
-w1017268368|Harvest Fellowship|40.6609|-95.0324||505 Hersey Street|Shambaugh|IA|51651
+n9948459508|Holy Trinity Lutheran Church|40.1417|-95.2321|lutheran|1413 Nebraska St|Mound City|MO|64470|(660) 442-1029|https://www.holytrinitymcmo.org/|Su 10:30
+o102269315056029|Graham Union Church|40.2014|-95.0389||113 E Jackson St|Graham|MO|64455
+o114260001389187|Baptist Church|40.5089|-95.0325|baptist|225 S Sycamore St|Clearmont|MO|64431|(660) 729-3335|http://www.casaschurch.org
+o115017954301243|Cornerstone Church Nebraska City|40.6770|-95.9364|pentecostal|225 N 56th Rd|Nebraska City|NE|68410|(402) 873-6122|https://cornerstonechurchne.com/
+o122205646902653|Big Lake Baptist Church|40.0835|-95.3417|baptist|213 Lake Shore Dr|Big Lake|MO|64437|(660) 442-5967
+o124721157329521|Greater Hope Community Church|40.7401|-95.0343|nondenom|315 E Chestnut St|Clarinda|IA|51632|(712) 542-4629
+o125421088258748|Baptist Church|40.3382|-95.3873|baptist|604 Angell St|Fairfax|MO|64446|(660) 686-2794|http://www.fairfaxbaptistchurch.org/
+o127859206005902|Kids Club at Victory Life Christian Center|40.7494|-95.6475||1000 Illinois St|Sidney|IA|51652|(712) 374-3032|http://www.vlsidney.org/
+o128905017975655|Living Water Church|40.9972|-95.8960|baptist|1623 S 15th St|Plattsmouth|NE|68048|(402) 296-2568|http://lwcplattsmouth.org/
+o137607261768731|Falls City Cooperative Ministry|40.0580|-95.6027||1322 Stone St|Falls City|NE|68355|(402) 245-7466
+o13783629660536|Bethel Community Church|40.3745|-95.7533|nondenom|72999 643A Ave|Brownville|NE|68321
+o139632277545663|United Methodist Church|40.8982|-95.6692|methodist||Tabor|IA|51653|(712) 625-3811|http://www.umc.org/
+o141334256560726|NorthRidge Church|40.0635|-95.5988||1820 Morton St|Falls City|NE|68355|(402) 245-2167|https://northridgenetwork.org/falls-city
+o144163071119507|Christ Church of Falls City|40.0519|-95.6030||705 Stone St|Falls City|NE|68355|(402) 245-5972|http://www.fallscitynebraska.org
+o150537819313988|Lifehouse Chapel - ReLeasT Ministries|40.6802|-95.8723||406 N 22nd St|Nebraska City|NE|68410|(402) 990-1079|http://www.releast.com
+o151669912355398|Rock Port United Methodist Church|40.4126|-95.5166|methodist|211 W Opp St|Rock Port|MO|64482|(660) 744-2101|http://www.umc.org
+o154055594113759|United Methodist Church|40.7490|-95.6471|methodist|909 Illinois St|Sidney|IA|51652|(712) 374-2521|http://www.umc.org
+o160041506686881|Saint Ann Catholic Church|40.2378|-95.6831|catholic|507 Main St|Shubert|NE|68437|(402) 855-3595
+o163400380216102|Christian Fellowship|40.7742|-95.3778||906 Day St|Shenandoah|IA|51601|(712) 246-1143|http://www.fcf.org/
+o168560152574420|Calvary Chapel Church|40.7238|-95.0349|nondenom|1500 S 14th St|Clarinda|IA|51632|(712) 542-7399|http://www.calvarychapelclarinda.org/
+o169858544178791|Fairfax United Methodist Church|40.3406|-95.3938|methodist|305 N Broadway St|Fairfax|MO|64446|(660) 686-3314|http://disciples.org/congregation/listing/fairfax-christian-church/claim
+o179173875466264|Reformed Presbyterian Church|40.6846|-95.0770|presbyterian|2702 250th St|Clarinda|IA|51632|(712) 542-3257|http://reformedpresbyterian.org/congregations/show/clarinda
+o181805167908612|United Methodist Parsonage|40.1365|-95.2326|methodist|207 E Gillis St|Mound City|MO|64470
+o191865167252580|Watson Baptist Church|40.4789|-95.6219|baptist|209 East St|Watson|MO|64496|(402) 209-4006|http://www.watsonbaptistchurch.com
+o193777269638358|OT church|40.4469|-95.6250||27497 MO-AE|Cole Camp|MO|65325|(660) 668-3996
+o195376321169904|New Beginnings Church|40.7632|-95.3747||705 6th Ave|Shenandoah|IA|51601|(712) 246-4262|http://www.newbcchurch.com/
+o200350138117771|Immaculate Conception of the Blessed Virgin Mary Catholic Church|40.0517|-95.4340|catholic|Rouleau St & 6th St|Rulo|NE|68431|(402) 245-4731|https://www.lincolndiocese.org/directory/parishes/773-immaculate-conception-rulo
+o203612053914553|Christian Church Parsonage|40.4079|-95.5240||804 Summit Dr|Rock Port|MO|64482|(660) 744-2787
+o20711896085257|River of Hope Fellowship|40.0783|-95.1907||27765 Highway 159|Forest City|MO|64451|(660) 442-0197|https://riverofhopefellowship.org/
+o23910492943770|Shubert Christian Church|40.2348|-95.6831||203 Main St|Shubert|NE|68437|(402) 883-2724|http://www.disciples.org/congregation/listing/shubert-christian-church/claim
+o249183606262783|Brownville Christian Church|40.3977|-95.6622||522 Main St|Brownville|NE|68321|(402) 571-2038
+o265727882702283|First United Methodist Church|40.7395|-95.0397|methodist|223 W Washington St|Clarinda|IA|51632|(712) 542-3719
+o265794486897332|Saint Paul's Lutheran Church|40.1454|-95.6148|lutheran|65103 712 Rd|Falls City|NE|68355|(402) 245-4643|http://fallscitylcms.blogspot.com/
+o2684918114307|Tarkio Church of God|40.4404|-95.3775|pentecostal|205 Main St|Tarkio|MO|64491|(660) 736-4298|http://ag.org
+o273270738978190|Apostolic Christian Church|40.6845|-95.8658|pentecostal|917 N 16th St|Nebraska City|NE|68410|(402) 874-9355
+o275375187954448|St. John's Evangelical Lutheran Church (Corning, Missouri)|40.2478|-95.4544|lutheran||Falls City|NE|||http://en.wikipedia.org/wiki/index.html
+o275773423549064|Nishna Valley Christian Church|40.7697|-95.3841||415 N Fremont St|Shenandoah|IA|51601|(712) 246-5125|http://www.shenandoahchurch.com/
+o278706051975041|Auburn First United Methodist Church|40.3926|-95.8413|methodist|1205 L St|Auburn|NE|68305|(402) 274-3329|http://www.auburnneumc.com/
+o280432726019683|Mound City United Methodist Church - MO|40.1336|-95.2295|methodist|312 E 7th St|Mound City|MO|64470|(660) 442-3970|http://www.moundcitymounitedmethodistchurch.com/
+o32152928672330|Christian Church|40.2014|-95.0766||4th Street|Maitland|MO|64466|(660) 935-2505|http://www.disciples.org/congregation/listing/first-christian-church-532/claim
+o32710921767445|First ChristianChurch of Mound City|40.1322|-95.2278||402 E 5th St|Mound City|MO|64470|(660) 442-3104|http://www.firstchristianmoundcity.org
+o3546501378508|Tabor Nazarene Church|40.8929|-95.6738|nazarene|308 South St|Tabor|IA|51653|(712) 629-3045|https://tabornazarene.com/
+o36981966000409|NorthRidge Church|40.1661|-95.9483||625 Lincoln St|Humboldt|NE|68376|(785) 284-3060|http://www.northridgehumboldt.com/
+o42848952490202|First Lutheran Church-Elca|40.4078|-95.5159|lutheran|801 S Market St|Rock Port|MO|64482|(660) 744-2530|http://www.rpfirstlutheran.org/
+o44808145717361|St Paul The Apostle Catholic Church|40.4397|-95.3865|catholic|908 Elm St|Tarkio|MO|64491|(660) 736-4342|http://www.thegroveatfoxfarm.com/thegroveatfoxfarm.com/saint_paul_the_apostle_catholic_church.html
+o4634043550430|Nodaway Valley Christian Fellowship|40.5796|-95.0302||706 E Main St|Braddyville|IA|51631|(660) 254-1500|http://www.nodawayvalleychristianfellowship.com/
+o50234916835856|St. Oswalds In The Fields Episcopal Church|40.2776|-95.2367|episcopal|30996 X Ave|Skidmore|MO|64487|(660) 582-5832
+o58232939516396|Mt Zion Cuba Church|40.4469|-95.6250||11190 Cuba Dr|Grovespring|MO|65662
+o60319384040287|United Methodist Church|40.4115|-95.5081|methodist|505 E Cass St|Rock Port|MO|64482|(660) 744-2191|http://www.umc.org
+o6901271546563|First Baptist Church|40.8143|-95.9216|baptist|200 A St|Union|NE|68455|(402) 326-9544
+o72343188119537|Tarkio Presbyterian Church|40.4424|-95.3838|presbyterian|700 Maple St|Tarkio|MO|64491|(660) 736-4641|http://tarkiopresbyterianchurch.com
+o90989356344987|Providence Mennonite Church|40.3926|-95.7755|mennonite|64233 US Hwy 136|Auburn|NE|68305|(402) 862-5198
+w1017268368|Harvest Fellowship|40.6609|-95.0324||505 Hersey Street|Shambaugh|IA|51651|(712) 215-7353|http://www.harvestnow.org
 w1070103096|Shambaugh United Methodist Church|40.6576|-95.0342|methodist|402 Main Street|Shambaugh|IA|51651
-w1071099425|Shambaugh Church of God|40.6565|-95.0336|pentecostal|501 Main Street|Shambaugh|IA|51651
-w1075914762|Hillside Missionary Church|40.7294|-95.0369||920 South 16th Street|Clarinda|IA|51632
-w1084154369|Clarinda Reformed Presbyterian Church|40.7390|-95.0354|reformed|223 East Washington Street|Clarinda|IA|51632||https://www.clarindarpchurch.org/|Su 10:00,18:30
-w1293685318|Skidmore Christian Church|40.2897|-95.0843|nondenom|106 North Orchard Street|Skidmore|MO|64487|(660) 541-2667
+w1071099425|Shambaugh Church of God|40.6565|-95.0336|pentecostal|501 Main Street|Shambaugh|IA|51651|(712) 542-1073|https://give.tithe.ly/
+w1075914762|Hillside Missionary Church|40.7294|-95.0369||920 South 16th Street|Clarinda|IA|51632|(712) 542-5250|http://www.hillsidemc.org/
+w1084154369|Clarinda Reformed Presbyterian Church|40.7390|-95.0354|reformed|223 East Washington Street|Clarinda|IA|51632|(712) 542-3257|https://www.clarindarpchurch.org/|Su 10:00,18:30
+w1293685318|Skidmore Christian Church|40.2897|-95.0843|nondenom|106 North Orchard Street|Skidmore|MO|64487|(660) 541-2667|https://www.skidmorechristianchurch.com/
 w1295347391|United Methodist Church|40.2892|-95.0788|methodist|211 East Elm Street|Skidmore|MO|64487
 w1297372296|Burr Oak Church|40.2961|-95.1603|methodist|29607 Burr Oak Road|Skidmore|MO|64487
 w1297690226|Maitland Christian Church|40.2013|-95.0767||200 South 4th Street|Maitland|MO|64466
 w1333390227|Living Water Outreach Church of God|40.7364|-95.0340|pentecostal|322 East Grant Street|Clarinda|IA|51632||https://lwocog.com/
-w1333412368|Clarinda First Baptist Church|40.7307|-95.0375|baptist|800 South 16th Street|Clarinda|IA|51632||https://clarindafbc.weebly.com/
-w1333603853|Saint Paul Lutheran Church|40.7429|-95.1079|lutheran|2463 State Highway 2|Clarinda|IA|51632||https://www.stpaulslutheranchurch.net/
-w1333605640|Clarinda Methodist Church|40.7433|-95.0487|methodist|923 West State Street|Clarinda|IA|51632
-w1333677692|Calvary Baptist Church|40.7266|-95.0416|baptist||Clarinda|IA
-w1333677706|First Assembly of God Church|40.7288|-95.0428|pentecostal||Clarinda|IA
+w1333412368|Clarinda First Baptist Church|40.7307|-95.0375|baptist|800 South 16th Street|Clarinda|IA|51632|(712) 542-4362|https://clarindafbc.weebly.com/
+w1333603853|Saint Paul Lutheran Church|40.7429|-95.1079|lutheran|2463 State Highway 2|Clarinda|IA|51632|(712) 542-1505|https://www.stpaulslutheranchurch.net/
+w1333605640|Clarinda Methodist Church|40.7433|-95.0487|methodist|923 West State Street|Clarinda|IA|51632|(712) 542-3719|http://clarinda.church/
+w1333677692|Calvary Baptist Church|40.7266|-95.0416|baptist|1200 S 20th St|Clarinda|IA|51632|(712) 542-3902|https://www.facebook.com/search/top
+w1333677706|First Assembly of God Church|40.7288|-95.0428|pentecostal|422 W Orange St|Clarinda|IA|51632|(712) 542-4762|http://NLClarinda.org/
 w1334165555|Fairview Church of Christ|40.7287|-95.0459|churchofchrist||Clarinda|IA
 w1385908818|Benton Church|40.0622|-95.1923|||Mound City|MO
-w1458152838|First Christian Church|40.4469|-95.0637|disciples||Burlington Junction|MO
-w1458152839|United Methodist Church|40.4472|-95.0675|methodist||Burlington Junction|MO
-w1480406785|United Faith Church|40.7615|-95.6525|||Sidney|IA
+w1458152838|First Christian Church|40.4469|-95.0637|disciples|201-207 E 3rd St|Burlington Junction|MO|64428|(660) 725-4641|http://fccbj.blogspot.com
+w1458152839|United Methodist Church|40.4472|-95.0675|methodist|222 N Clarinda St|Burlington Junction|MO|64428|(660) 725-4101|http://www.umc.org
+w1480406785|United Faith Church|40.7615|-95.6525||1975 US-275|Sidney|IA|51652|(712) 374-2521|http://ufcsidney.org/
 w205400632|Liberty Baptist Church|40.7290|-95.7007|baptist||Sidney|IA
-w207695498|Calvary Community Church|40.6542|-95.8660|nondenom||Nebraska City|NE
-w207821495|Nebraska City Church of Christ|40.6669|-95.8586|churchofchrist|1102 South 10th Street|Nebraska City|NE|68401
-w262683789|Bethel United Church of Christ|40.6775|-95.8769|ucc||Nebraska City|NE
-w544916827|Christian Church|40.4106|-95.5157||501 S Market St|Rock Port|MO|64482
-w556188185|Rock Port Baptist Church|40.4102|-95.5139|baptist|109 East Calhoun Street|Rock Port|MO|64482|(660) 744-2366
+w207695498|Calvary Community Church|40.6542|-95.8660|nondenom|273 S 63rd Rd|Nebraska City|NE|68410|(402) 873-7205|http://www.calvarycommunityonline.com/
+w207821495|Nebraska City Church of Christ|40.6669|-95.8586|churchofchrist|1102 South 10th Street|Nebraska City|NE|68401|(402) 873-7241|http://ncncoc.org/
+w262683789|Bethel United Church of Christ|40.6775|-95.8769|ucc|2400 Central Ave|Nebraska City|NE|68410|(402) 873-6218|http://bethelucchurch.com/
+w544916827|Christian Church|40.4106|-95.5157||501 S Market St|Rock Port|MO|64482|(660) 744-2486|https://www.mid-americadisciples.org
+w556188185|Rock Port Baptist Church|40.4102|-95.5139|baptist|109 East Calhoun Street|Rock Port|MO|64482|(660) 744-2366|https://www.sbc.net/
 w556942320|Grace Church|40.4183|-95.5182||403 US Hwy 136 W|Rock Port|MO|64482|(660) 744-6363||We 19:00, Su 10:00
 w558047347|Clarinda Free Methodist Church|40.7401|-95.0343|methodist||Clarinda|IA
-w558047348|Saint John Lutheran Church|40.7405|-95.0331|lutheran|301 North 13th Street|Clarinda|IA|51632||https://www.stjohnclarinda.org/
-w558047349|Saint Clare Catholic Church|40.7417|-95.0344|catholic|300 East Lincoln Street|Clarinda|IA|51632
-w558047353|First Christian Church|40.7406|-95.0375|disciples||Clarinda|IA
-w558047355|Westminster Presbyterian Church|40.7410|-95.0384|presbyterian|322 North 16th Street|Clarinda|IA|51632||https://www.facebook.com/profile.php/?id=100079925184060
-w558047357|Trinity Presbyterian Church|40.7389|-95.0396|presbyterian|202 West Washington Street|Clarinda|IA|51632||https://www.facebook.com/profile.php/?id=100064726384649
-w754608940|Saint Patrick Catholic Church|40.8807|-95.4260|catholic||Shenandoah|IA
+w558047348|Saint John Lutheran Church|40.7405|-95.0331|lutheran|301 North 13th Street|Clarinda|IA|51632|(712) 542-3708|https://www.stjohnclarinda.org/
+w558047349|Saint Clare Catholic Church|40.7417|-95.0344|catholic|300 East Lincoln Street|Clarinda|IA|51632|(712) 542-2030
+w558047353|First Christian Church|40.7406|-95.0375|disciples|301 N 16th St|Clarinda|IA|51632|(712) 542-3905|http://fcclife.me/
+w558047355|Westminster Presbyterian Church|40.7410|-95.0384|presbyterian|322 North 16th Street|Clarinda|IA|51632|(712) 542-2865|https://www.facebook.com/profile.php/?id=100079925184060
+w558047357|Trinity Presbyterian Church|40.7389|-95.0396|presbyterian|202 West Washington Street|Clarinda|IA|51632|(712) 542-2987|https://www.facebook.com/profile.php/?id=100064726384649
+w754608940|Saint Patrick Catholic Church|40.8807|-95.4260|catholic|304 3rd St|Shenandoah|IA|51645|(712) 386-2277|http://www.stpatrickimogene.com/
 w816700331|Faith Baptist Church|40.0520|-95.6031|baptist||Falls City|NE
-w851506102|First Baptist Church of Tarkio|40.4315|-95.3870|baptist||Tarkio|MO
+w851506102|First Baptist Church of Tarkio|40.4315|-95.3870|baptist|20432 US Highway 59|Tarkio|MO|64491|(660) 623-9700|http://www.fbctarkio.com
 w856598343|Saint Pauls Church|40.6047|-95.4124|lutheran||Westboro|IA

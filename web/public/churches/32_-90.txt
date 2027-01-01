@@ -1,9 +1,9 @@
-n11030855121|Forest Church of Christ|32.3488|-89.4813|churchofchrist||Forest|MS
+n11030855121|Forest Church of Christ|32.3488|-89.4813|churchofchrist|1050 Highway 35 S|Forest|MS|39074|(601) 469-1299
 n12179463298|Shiloh Baptist Church|32.9228|-89.7042|baptist||Kosciusko|MS
 n357923878|Andrews Chapel|32.8137|-89.8856|||Pickens|MS
 n357923985|Antioch Church|32.8258|-89.3852|||Pearl River|MS
 n357924007|Antioch Church|32.9790|-89.1781|||Noxapater|MS
-n357924349|Barefoot Springs Church|32.3779|-89.7662|||Pelahatchie|MS
+n357924349|Barefoot Springs Church|32.3779|-89.7662|||Pelahatchie|MS|39145|(601) 854-5324
 n357925102|Bethel Church|32.8099|-89.5642|||Carthage|MS
 n357925106|Bethel Church|32.9192|-89.3827|||Pearl River|MS
 n357925364|Bethlehem Church|32.4646|-89.1696|||Decatur|MS
@@ -14,20 +14,20 @@ n357926036|Bluff Springs Church|32.5957|-89.1884|||Union|MS
 n357926041|Bluff Springs Church|32.6276|-89.1765|||Union|MS
 n357927008|Calvary Church|32.5396|-89.4762|||Walnut Grove|MS
 n357927190|Carolina Church|32.6982|-89.3050|||Pearl River|MS
-n357927410|Cedar Grove Baptist Church|32.9515|-89.7054|baptist||Sallis|MS
+n357927410|Cedar Grove Baptist Church|32.9515|-89.7054|baptist|2140 Attala Road 4027|Sallis|MS|39160|(662) 289-4387
 n357927419|Cedar Grove Church|32.9671|-89.5129|||Kosciusko|MS
 n357927463|Cedar Hill Church|32.7807|-89.7781|||Carthage|MS
-n357927470|Cedar Hill Church|32.8737|-89.0817|||Philadelphia|MS
-n357927536|Center Hill Church|32.7546|-89.0526|||Philadelphia|MS
+n357927470|Cedar Hill Church|32.8737|-89.0817|baptist||Philadelphia|MS|39350|(662) 803-7577
+n357927536|Center Hill Church|32.7546|-89.0526||11270 MS-486|Philadelphia|MS|39350||http://www.centerhillchurch.com/
 n357927583|Center Ridge Church|32.9662|-89.7845|||Sallis|MS
 n357927806|Cherry Chapel|32.7215|-89.3609|||Pearl River|MS
 n357927987|Christian Union Church|32.7932|-89.6484|||Carthage|MS
 n357928255|Clarks Chapel|32.7490|-89.8229|||Canton|MS
 n357928658|Concord Church|32.7846|-89.9684|||Pickens|MS
-n357928717|Cone Hill Church|32.2365|-89.8945|||Brandon|MS
+n357928717|Cone Hill Church|32.2365|-89.8945|baptist|1522 Shiloh Rd|Brandon|MS|39042|(601) 824-7322|http://www.churchfinder.com/.../brandon/kone-hill-missionary-baptist-church
 n357928924|County Line Church|32.7754|-89.4306|||Carthage|MS
 n357928955|Couparle Church|32.8557|-89.8206|||Pickens|MS
-n357929055|Cross Roads Church|32.2485|-89.7695|||Pelahatchie|MS
+n357929055|Cross Roads Church|32.2485|-89.7695|baptist|104 Crossroads Rd|Pelahatchie|MS|39145|(601) 546-2297|http://crbc.online/
 n357929057|Cross Roads Church|32.4556|-89.1801|||Decatur|MS
 n357929223|Damascus Church|32.9651|-89.5162|||Kosciusko|MS
 n357929417|Delydia Hill Church|32.9190|-89.5670|||Kosciusko|MS
@@ -36,7 +36,7 @@ n357930400|Erin Cumberland Church|32.5201|-89.2012|||Union|MS
 n357930441|Evening Star Church|32.8746|-89.9098|||Pickens|MS
 n357930661|Fellowship Church|32.4940|-89.1645|||Decatur|MS
 n357930743|First Pentecostal Church|32.9821|-89.0667|pentecostal||Noxapater|MS
-n357931002|Free Mission Church|32.7015|-89.7231|||Carthage|MS
+n357931002|Free Mission Church|32.7015|-89.7231||3398 Swamp Rd|Carthage|MS|39051|(601) 298-9997|https://www.chamberofcommerce.com/carthage-ms/3745100-free-mission...
 n357931011|Free Union Church|32.8576|-89.9192|||Pickens|MS
 n357931292|Galilee Church|32.7248|-89.4085|||Carthage|MS
 n357931300|Galilee Church|32.9193|-89.6667|||Kosciusko|MS
@@ -47,9 +47,9 @@ n357932246|Greenfield Church|32.8574|-89.0217|||Philadelphia|MS
 n357932906|Harmonia Methodist Church|32.9747|-89.7901|methodist||Sallis|MS
 n357933330|Henrys Chapel|32.8069|-89.1627|||Philadelphia|MS
 n357933466|High Hill Church|32.6249|-89.3173|||Pearl River|MS
-n357933479|Hight Church|32.9599|-89.0626|||Noxapater|MS
+n357933479|Hight Church|32.9599|-89.0626|pentecostal||Noxapater|MS|39346|(662) 724-4215|http://ag.org
 n357933789|Hollybush Church|32.4035|-89.8248|||Pelahatchie|MS
-n357933980|Hopewell Church|32.7763|-89.0696|||Philadelphia|MS
+n357933980|Hopewell Church|32.7763|-89.0696|methodist|1016 Co Rd 553|Philadelphia|MS|39350
 n357933982|Hopewell Church|32.9048|-89.8010|||Goodman|MS
 n357934124|Hudsons Chapel|32.5343|-89.2101|||Union|MS
 n357934216|Immaculate Conception Church|32.7329|-89.8162|catholic||Canton|MS
@@ -63,54 +63,54 @@ n357935332|Lee Chapel|32.6615|-89.8684|||Canton|MS
 n357935500|Liberty Church|32.7376|-89.8256|||Canton|MS
 n357935502|Liberty Church|32.9879|-89.1687|||Noxapater|MS
 n357935652|Little Hill Church|32.9754|-89.5112|||Kosciusko|MS
-n357935722|Little Rock Church|32.5132|-89.4623|||Walnut Grove|MS
+n357935722|Little Rock Church|32.5132|-89.4623|||Walnut Grove|MS|39074|(601) 625-7326|https://www.chamberofcommerce.com/.../3884364-little-rock-mb-church
 n357935750|Little Rocky Mount Church|32.0115|-89.0892|||Heidelberg|MS
 n357935892|Lodebar Church|32.2809|-89.7835|||Pelahatchie|MS
-n357935934|Lone Pine Church|32.5782|-89.9054|||Canton|MS
-n357935978|Longino Church|32.8126|-89.1012|||Philadelphia|MS
+n357935934|Lone Pine Church|32.5782|-89.9054|baptist|161 Lone Pine Rd|Canton|MS|39046
+n357935978|Longino Church|32.8126|-89.1012|baptist||Philadelphia|MS|39350|(601) 656-8794
 n357936024|Lottville Church|32.6699|-89.8315|||Canton|MS
-n357936093|Lucern Church|32.5115|-89.2240|||Union|MS
+n357936093|Lucern Church|32.5115|-89.2240|methodist|1663 Erin Lucern Rd|Union|MS|39365|(601) 635-2592|https://lucern-methodist-church.hub.biz/
 n357936538|Mars Hill Church|32.8440|-89.3531|||Pearl River|MS
-n357936545|Mars Hill Church|32.9432|-89.2459|||Pearl River|MS
+n357936545|Mars Hill Church|32.9432|-89.2459|baptist|3610 Mars Hill Rd|Pearl River|MS|39350
 n357936648|Mary Bethel Church|32.7712|-89.4798|||Carthage|MS
-n357936665|Mary Magdalene Church|32.7776|-89.9081|||Pickens|MS
+n357936665|Mary Magdalene Church|32.7776|-89.9081|baptist|1457 Loring Rd Exd|Pickens|MS|39045|(601) 859-2448|https://mary-magdalene-baptist-church-ms.hub.biz
 n357937530|Morning Star Church|32.7704|-89.9770|||Canton|MS
 n357937849|Mount Ary Church|32.9125|-89.0942|||Noxapater|MS
-n357938094|Mount Charity Church|32.8707|-89.4976|||Carthage|MS
+n357938094|Mount Charity Church|32.8707|-89.4976||535 Woods Rd|Carthage|MS|39051|(601) 267-9799
 n357938454|Mount Mary Church|32.8615|-89.8692|||Pickens|MS
-n357938497|Mount Moriah Church|32.9585|-89.9845|||Goodman|MS
+n357938497|Mount Moriah Church|32.9585|-89.9845|||Goodman|MS|||https://mtmoriahwinterpark.org
 n357938590|Mount Nebo Church|32.3613|-89.9245|||Brandon|MS
 n357938736|Mount Olive Church|32.7904|-89.3995|||Carthage|MS
-n357938740|Mount Olive Church|32.7974|-89.6026|||Carthage|MS
-n357938936|Mount Pilgrim Church|32.7346|-89.8634|||Canton|MS
+n357938740|Mount Olive Church|32.7974|-89.6026||2047 Harkins Rd|Carthage|MS|39051
+n357938936|Mount Pilgrim Church|32.7346|-89.8634|baptist|1001 Mt Pilgrim Rd|Canton|MS|39045|(662) 468-3535
 n357938966|Mount Pisgah Church|32.9315|-89.0394|||Noxapater|MS
-n357939077|Mount Pleasant Church|32.9536|-89.1371|||Noxapater|MS
+n357939077|Mount Pleasant Church|32.9536|-89.1371||637 Mount Pleasant Rd|Noxapater|MS|39346|(662) 724-2129
 n357939267|Mount Talley Church|32.9179|-89.1509|||Pearl River|MS
-n357939328|Mount Vernon Church|32.9962|-89.0867|||Noxapater|MS
-n357939508|Mount Zion Church|32.1560|-89.8792|||Brandon|MS
+n357939328|Mount Vernon Church|32.9962|-89.0867|baptist|200 Culberson Rd|Noxapater|MS|39346|(662) 724-2401
+n357939508|Mount Zion Church|32.1560|-89.8792||491 Mount Zion Church Rd|Brandon|MS|39042|(601) 825-7556|http://www.mtzionchurch.com
 n357939539|Mount Zion Church|32.6012|-89.2134|||Union|MS
 n357939543|Mount Zion Church|32.6382|-89.3590|||Walnut Grove|MS
 n357939549|Mount Zion Church|32.6418|-89.9698|||Canton|MS
-n357939551|Mount Zion Church|32.7068|-89.9856|||Canton|MS
+n357939551|Mount Zion Church|32.7068|-89.9856|baptist|294 Tithelo Rd|Canton|MS|39046|(601) 859-5692|https://mount-zion-cobbville-baptist-church.hub.biz
 n357939558|Mount Zion Church|32.7744|-89.5380|||Carthage|MS
 n357939575|Mount Zion Church|32.8410|-89.7670|||Carthage|MS
-n357939727|Mountain Ridge Church|32.2340|-89.8749|||Brandon|MS
-n357939791|Murphy Chapel|32.7785|-89.8459|||Pickens|MS
+n357939727|Mountain Ridge Church|32.2340|-89.8749||1773 Shiloh Rd|Brandon|MS|39042|(601) 825-5504
+n357939791|Murphy Chapel|32.7785|-89.8459|methodist|2261 Loring Rd|Pickens|MS|39045|(662) 468-2195|https://www.superpages.com/.../murphy-chapel-ame-zion-church-L0009063115.htm
 n357939818|Narrow Way Church|32.9082|-89.0948|||Noxapater|MS
-n357939988|New Banyon Church|32.9610|-89.8642|||Goodman|MS
-n357940020|New Bethel Church|32.7376|-89.2834|||Pearl River|MS
-n357940170|New Friendship Church|32.5907|-89.4070|||Walnut Grove|MS
-n357940205|New Harmony Church|32.7837|-89.2834|||Pearl River|MS
+n357939988|New Banyon Church|32.9610|-89.8642||2176 Attala Road 4102|Goodman|MS|39160|(662) 472-9700|http://newbanyonchurch.placeweb.site
+n357940020|New Bethel Church|32.7376|-89.2834|baptist|11681 MS-488|Pearl River|MS|39350|(601) 656-2301|https://www.newbethelsbc.com/prayer-list
+n357940170|New Friendship Church|32.5907|-89.4070|baptist|227 Johnson Town Rd|Walnut Grove|MS|39189|(601) 253-9373
+n357940205|New Harmony Church|32.7837|-89.2834|baptist|10161 Road 604|Pearl River|MS|39350|(601) 656-2425|http://www.newharmonybaptist.com
 n357940236|New Home Church|32.8901|-89.5401|||Carthage|MS
 n357940247|New Homer Church|32.0768|-89.0326|||Pachuta|MS
 n357940574|New Ireland Church|32.5632|-89.1784|||Union|MS
 n357940730|New Prospect Baptist Church|32.2021|-89.0245|baptist||Hickory|MS
 n357940739|New Prospect Church|32.7329|-89.2945|||Pearl River|MS
 n357940741|New Prospect Church|32.7585|-89.4003|||Carthage|MS
-n357940922|New Truelight Church|32.6801|-89.7851|||Carthage|MS
+n357940922|New Truelight Church|32.6801|-89.7851||363 John Day Rd|Carthage|MS|39046|(601) 859-5237|http://www.nonprofitfacts.com/MS/New-Truelight-M-B-Church.html
 n357940984|New Zion Church|32.6132|-89.3867|||Walnut Grove|MS
-n357940987|New Zion Church|32.8101|-89.1715|||Pearl River|MS
-n357941341|Oak Grove Missionary Baptist Church|32.4468|-89.8119|baptist||Pelahatchie|MS
+n357940987|New Zion Church|32.8101|-89.1715|pentecostal|11421 Co Rd 387|Pearl River|MS|39350|(601) 656-5665|http://www.newzionphilly.org/
+n357941341|Oak Grove Missionary Baptist Church|32.4468|-89.8119|baptist|193 Mary Crapps Rd|Pelahatchie|MS|39145|(601) 854-7122
 n357941353|Oak Grove Church|32.8421|-89.2365|||Pearl River|MS
 n357941697|Old Arbor Mount Zion Church|32.6324|-89.3426|||Walnut Grove|MS
 n357941722|Old Canaan Church|32.8268|-89.3134|||Pearl River|MS
@@ -118,26 +118,26 @@ n357942505|Pearlie Grove Church|32.1617|-89.9607|||Brandon|MS
 n357942918|Pilgrims Rest Church|32.3135|-89.9523|||Brandon|MS
 n357942957|Pinckney Church|32.5318|-89.1581|||Union|MS
 n357942967|Pine Bluff Church|32.5115|-89.3817|||Walnut Grove|MS
-n357943096|Pine Grove Church|32.6015|-89.3262|||Walnut Grove|MS
-n357943110|Pine Grove Church|32.7978|-89.3547|||Pearl River|MS
+n357943096|Pine Grove Church|32.6015|-89.3262|pentecostal|3379 Pine Grove Rd|Walnut Grove|MS|39189|(601) 625-7908|https://linktr.ee/pinegrovechurch
+n357943110|Pine Grove Church|32.7978|-89.3547|pentecostal|93 Adams Rd|Pearl River|MS|39051|(601) 267-3368
 n357943390|Plattsburg Church|32.9701|-89.2062|||Noxapater|MS
 n357943406|Pleasant Green Church|32.8393|-89.6279|||Carthage|MS
 n357943756|Pleasant Hill Church|32.9754|-89.5512|||Kosciusko|MS
 n357943863|Pleasant Ridge Church|32.4713|-89.3651|||Forest|MS
-n357944012|Pleasant Valley Church|32.6137|-89.2515|||Pearl River|MS
+n357944012|Pleasant Valley Church|32.6137|-89.2515||12850 Co Rd 210|Pearl River|MS|39365|(601) 656-9693|http://www.pleasantvalley.org
 n357944183|Poplar Church|32.4910|-89.2384|||Decatur|MS
 n357944344|Prairie Rest Church|32.4471|-89.8006|||Pelahatchie|MS
-n357944537|Providence Baptist Church|32.6307|-89.3123|baptist||Pearl River|MS
+n357944537|Providence Baptist Church|32.6307|-89.3123|baptist|12011 Road 101|Pearl River|MS|39350|(601) 656-5065|http://www.fbcia.org/
 n357944922|Rehobeth Baptist Church|32.4246|-89.8141|baptist|426 Rehobeth Road|Pelahatchie|MS|39145
 n357945011|Ridge Church|32.5551|-89.4751|||Walnut Grove|MS
 n357945037|Rising Chapel|32.6373|-89.6260|||Lena|MS
-n357945136|Robinhood Church|32.2085|-89.9681|||Brandon|MS
-n357945207|Rock Hill Church|32.1602|-89.8931|||Brandon|MS
+n357945136|Robinhood Church|32.2085|-89.9681|baptist|1451 Old Lake Rd|Brandon|MS|39042|(601) 825-0975|http://www.sites.google.com/site/robinhoodbaptistchurch
+n357945207|Rock Hill Church|32.1602|-89.8931|baptist|4656 Highway 18|Brandon|MS|39042|(601) 825-5804
 n357945217|Rock Hill Church|32.8076|-89.9092|||Pickens|MS
-n357945243|Rock Pisgah Church|32.0202|-89.7512|||Puckett|MS
-n357945269|Rocky Hill Church|32.5962|-89.3095|||Walnut Grove|MS
+n357945243|Rock Pisgah Church|32.0202|-89.7512|baptist|110 Rock Pisgah Church Rd|Puckett|MS|39114|(601) 847-0606
+n357945269|Rocky Hill Church|32.5962|-89.3095||10680 Rd 101|Walnut Grove|MS|39365|(601) 656-1536
 n357945918|Saint John Church|32.7301|-89.9203|||Canton|MS
-n357946093|Saint Lukes Church|32.7754|-89.8656|||Pickens|MS
+n357946093|Saint Lukes Church|32.7754|-89.8656||2000 Loring Rd Exd|Pickens|MS|39045
 n357946117|Saint Mark Church|32.9345|-89.8378|||Goodman|MS
 n357946216|Saint Marys Church|32.9768|-89.9265|||Goodman|MS
 n357946245|Saint Matthew Church|32.8071|-89.9768|||Pickens|MS
@@ -145,8 +145,8 @@ n357946346|Saint Paul Church|32.7060|-89.9479|||Canton|MS
 n357946351|Saint Paul Church|32.7065|-89.2295|||Pearl River|MS
 n357946509|Saint Peter Church|32.7779|-89.9356|||Pickens|MS
 n357946570|Saint Peters Church|32.8833|-89.9937|||Pickens|MS
-n357946695|Salem Church|32.8788|-89.1201|||Philadelphia|MS
-n357946698|Salem Church|32.8812|-89.4176|||Carthage|MS
+n357946695|Salem Church|32.8788|-89.1201|baptist|11170 Road 571|Philadelphia|MS|39350||http://www.salembaptistchurch.org/
+n357946698|Salem Church|32.8812|-89.4176||407 Salem Rd|Carthage|MS|39051|(601) 267-5047
 n357946703|Salem Methodist Church|32.9529|-89.5620|methodist||Kosciusko|MS
 n357946867|Sandy Ridge Church|32.8910|-89.8434|||Goodman|MS
 n357947461|Shiloh Church|32.2364|-89.8323|||Pelahatchie|MS
@@ -155,13 +155,13 @@ n357947820|Singleton United Methodist Church|32.9060|-89.5467|methodist||Koscius
 n357948023|Smithville Church|32.6949|-89.9173|||Canton|MS
 n357948323|Spring Grove Methodist Church|32.8901|-89.8165|methodist||Goodman|MS
 n357948416|Spring Hill Church|32.0040|-89.0403|||Heidelberg|MS
-n357948429|Spring Hill Church|32.5551|-89.1470|||Union|MS
+n357948429|Spring Hill Church|32.5551|-89.1470|||Union|MS|39365|(601) 774-5154
 n357948533|Spring Ridge Church|32.9101|-89.8915|||Goodman|MS
-n357948739|Steam Mill Church|32.6204|-89.3076|||Pearl River|MS
-n357949019|Sulphur Springs Church|32.5165|-89.3303|||Forest|MS
-n357949473|Taylor Hill Church|32.0496|-89.9748|||Braxton|MS
+n357948739|Steam Mill Church|32.6204|-89.3076|||Pearl River|MS|39365|(601) 416-7618
+n357949019|Sulphur Springs Church|32.5165|-89.3303|baptist|331 Sulphur Springs Rd|Forest|MS|39057|(601) 842-9586|http://sulphurspringsbaptistchurch.placeweb.site
+n357949473|Taylor Hill Church|32.0496|-89.9748||177 Taylor Hill Rd|Braxton|MS|39044
 n357949598|Thomastown Church|32.8874|-89.6542|||Kosciusko|MS
-n357949864|Tribulation Church|32.7097|-89.6379|||Carthage|MS
+n357949864|Tribulation Church|32.7097|-89.6379|baptist|500 Tribulation Rd|Carthage|MS|39051|(601) 267-3344
 n357950235|Union Church|32.5346|-89.4448|||Walnut Grove|MS
 n357950308|Union Grove Church|32.7649|-89.0339|||Philadelphia|MS
 n357950396|Union Ridge Baptist Church|32.9560|-89.0248|baptist||Noxapater|MS
@@ -169,83 +169,83 @@ n357950652|Virgin Mary Church|32.7089|-89.7556|||Carthage|MS
 n357951140|West Decatur Church|32.4399|-89.1484|||Decatur|MS
 n357951266|Wheatfield Church|32.6240|-89.2123|||Union|MS
 n357951355|White Oak Church|32.8610|-89.2924|||Pearl River|MS
-n357951983|Zion Chapel|32.6180|-89.9479|||Canton|MS
+n357951983|Zion Chapel|32.6180|-89.9479|methodist|361 Robinson Rd|Canton|MS|39046|(601) 859-5609
 n357952015|Zion Church|32.6396|-89.3587|||Walnut Grove|MS
 n357952116|Zion Hill Church|32.7814|-89.5337|||Carthage|MS
-n357966807|Carthage United Methodist Church|32.7379|-89.5337|methodist||Carthage|MS
-n357966809|Trinity Baptist Church|32.7396|-89.5203|baptist||Carthage|MS
-n357966815|Beacon Street Baptist Church|32.7718|-89.1267|baptist||Philadelphia|MS
-n357966819|Coldwater Baptist Church|32.7179|-89.2145|baptist||Pearl River|MS
-n357966824|East Philadelphia Baptist Church|32.7704|-89.0876|baptist||Philadelphia|MS
-n357966827|First Assembly of God Church|32.8049|-89.1190|pentecostal||Philadelphia|MS
-n357966829|First Baptist Church|32.7729|-89.1089|baptist||Philadelphia|MS
-n357966833|First Church of God|32.7790|-89.1042|pentecostal||Philadelphia|MS
-n357966835|First Presbyterian Church|32.7707|-89.1048|presbyterian||Philadelphia|MS
-n357966838|First United Methodist Church|32.7707|-89.1028|methodist||Philadelphia|MS
+n357966807|Carthage United Methodist Church|32.7379|-89.5337|methodist|201 E Franklin St|Carthage|MS|39051|(601) 267-8838|https://www.facebook.com/CarthageMC
+n357966809|Trinity Baptist Church|32.7396|-89.5203|baptist|207 Ellis St|Carthage|MS|39051|(601) 267-9334|http://www.tbcnj.org
+n357966815|Beacon Street Baptist Church|32.7718|-89.1267|baptist|835 W Beacon St|Philadelphia|MS|39350|(601) 656-4620|https://beacon-st-baptist-church.hub.biz/
+n357966819|Coldwater Baptist Church|32.7179|-89.2145|baptist|16920 Highway 21 S|Pearl River|MS|39350
+n357966824|East Philadelphia Baptist Church|32.7704|-89.0876|baptist||Philadelphia|MS||(601) 656-4797|http://www.epbc.church/
+n357966827|First Assembly of God Church|32.8049|-89.1190|pentecostal|998 Highway 19 N|Philadelphia|MS|39350|(601) 938-2471
+n357966829|First Baptist Church|32.7729|-89.1089|baptist|414 Pecan Ave|Philadelphia|MS|39350|(601) 656-5015|http://www.fbcphilly.com
+n357966833|First Church of God|32.7790|-89.1042|pentecostal|435 Columbus Ave|Philadelphia|MS|39350|(601) 656-4591|http://www.thechurchofgod.org
+n357966835|First Presbyterian Church|32.7707|-89.1048|presbyterian||Philadelphia|MS||(601) 656-4312
+n357966838|First United Methodist Church|32.7707|-89.1028|methodist|563 E Main St|Philadelphia|MS|39350|(601) 656-1376|http://www.phillyfirstmc.org/
 n357966846|Good Hope Baptist Church|32.7115|-89.1601|baptist||Philadelphia|MS
 n357966858|Holy Rosary Indian Mission Church|32.7029|-89.0537|catholic||Philadelphia|MS
-n357966866|Linwood Baptist Church|32.6625|-89.1513|baptist||Philadelphia|MS
+n357966866|Linwood Baptist Church|32.6625|-89.1513|baptist||Philadelphia|MS|39350|(601) 656-8125|http://www.linwoodbaptist.com
 n357966872|New Pleasantdale Baptist Church|32.7587|-89.1445|baptist||Philadelphia|MS
-n357966874|North Calvary Baptist Church|32.7890|-89.1112|baptist||Philadelphia|MS
-n357966877|Ocopla Baptist Church|32.7560|-89.0178|baptist||Philadelphia|MS
-n357966879|Philadelphia Church of Christ|32.7704|-89.0909|churchofchrist||Philadelphia|MS
-n357966883|Philadelphia Church of God|32.7665|-89.1245|pentecostal||Philadelphia|MS
-n357966891|Sandtown United Methodist Church|32.7947|-89.0014|methodist||Philadelphia|MS
-n357966894|Spring Creek Baptist Church|32.8337|-89.0403|baptist||Philadelphia|MS
-n357966897|Stevens Chapel United Methodist Church|32.7740|-89.1198|methodist||Philadelphia|MS
+n357966874|North Calvary Baptist Church|32.7890|-89.1112|baptist|922 Pecan Ave|Philadelphia|MS|39350|(601) 656-1808
+n357966877|Ocopla Baptist Church|32.7560|-89.0178|baptist|Hwy 16 E|Philadelphia|MS|39350
+n357966879|Philadelphia Church of Christ|32.7704|-89.0909|churchofchrist|1118 E Main St|Philadelphia|MS|39350|(601) 656-1741|http://churchofchrist429.placeweb.site
+n357966883|Philadelphia Church of God|32.7665|-89.1245|pentecostal||Philadelphia|MS||(601) 938-8586|http://www.churchofgod.org/
+n357966891|Sandtown United Methodist Church|32.7947|-89.0014|methodist|11950 MS-482|Philadelphia|MS|39350|(601) 656-7466|https://sandtownchurch.com/
+n357966894|Spring Creek Baptist Church|32.8337|-89.0403|baptist|12901 Road 614|Philadelphia|MS|39350|(601) 656-3511|http://www.springcreekbaptistchurch.org/
+n357966897|Stevens Chapel United Methodist Church|32.7740|-89.1198|methodist|233 Gum St|Philadelphia|MS|39350|(601) 656-2308|http://www.churchfinder.com/churches/ms/philadelphia/stevens-chapel
 n357966997|First United Church|32.3271|-89.7259|||Pelahatchie|MS
-n357971317|Pelahatchie Baptist Church|32.3143|-89.7987|baptist||Pelahatchie|MS
-n357971321|Pelahatchie Methodist Church|32.3147|-89.8015|methodist||Pelahatchie|MS
-n357976990|First Baptist Church|32.5718|-89.1189|baptist||Union|MS
-n357976993|First Presbyterian Church|32.5729|-89.1217|presbyterian||Union|MS
-n357977033|Macedonia Church|32.4557|-89.2709|||Lake|MS
-n357977045|Mount Zion Church|32.4818|-89.2920|||Forest|MS
-n357977150|Union United Methodist Church|32.5729|-89.1181|methodist||Union|MS
-n357980530|Central Assembly Church|32.2547|-89.9894|||Brandon|MS
+n357971317|Pelahatchie Baptist Church|32.3143|-89.7987|baptist|300 Church St|Pelahatchie|MS|39145|(601) 854-8809|http://www.pelahatchiebaptist.com/
+n357971321|Pelahatchie Methodist Church|32.3147|-89.8015|methodist|101 W Church St|Pelahatchie|MS|39145|(601) 854-8028|http://www.pelahatchiebaptist.org
+n357976990|First Baptist Church|32.5718|-89.1189|baptist|400 Main St|Union|MS|39365|(601) 774-8144|http://www.fbcunion.net/
+n357976993|First Presbyterian Church|32.5729|-89.1217|presbyterian|804 E Jackson Rd|Union|MS|39365|(601) 774-9257|http://firstpresunion.org
+n357977033|Macedonia Church|32.4557|-89.2709|baptist|420 Campus Dr|Lake|MS|39057
+n357977045|Mount Zion Church|32.4818|-89.2920||236 John Patrick Road|Forest|MS|39057
+n357977150|Union United Methodist Church|32.5729|-89.1181|methodist|303 E Jackson Rd|Union|MS|39365|(601) 774-9412|https://www.mississippi-umc.org/churchdetail/493322
+n357980530|Central Assembly Church|32.2547|-89.9894|pentecostal|995 S College St|Brandon|MS|39042|(601) 825-8188|https://www.brandonassembly.life/
 n357980533|Central Church|32.2985|-89.9474|||Brandon|MS
-n357980539|Eastside Church|32.3206|-89.7560|||Pelahatchie|MS
+n357980539|Eastside Church|32.3206|-89.7560|baptist|1143 Noblin Bridge Rd|Pelahatchie|MS|39145|(601) 988-5018
 n357980541|Fairs Hill Church|32.3232|-89.7598|||Pelahatchie|MS
 n357980549|Haynes Chapel|32.3549|-89.8587|||Pelahatchie|MS
 n357980551|Holiness Church|32.3913|-89.8773|pentecostal||Brandon|MS
-n357980557|Lake Harbor Church|32.4976|-89.9106|||Canton|MS
+n357980557|Lake Harbor Church|32.4976|-89.9106|baptist|3973 Highway 43 N|Canton|MS|39047|(601) 829-1947
 n357980568|Mount Pleasant Church|32.3960|-89.8673|||Pelahatchie|MS
-n357980573|New Friendship Church|32.2577|-89.9541|||Brandon|MS
-n357980576|New Truelight Church|32.4145|-89.9746|||Jackson|MS
+n357980573|New Friendship Church|32.2577|-89.9541|baptist|755 Shiloh Rd|Brandon|MS|39042|(601) 825-2436|http://www.theshipms.org/
+n357980576|New Truelight Church|32.4145|-89.9746|baptist|182 Church Rd|Jackson|MS|39047|(601) 829-1531
 n357980614|Rawls Chapel|32.3529|-89.8548|||Pelahatchie|MS
-n357980629|Shady Grove Church|32.4144|-89.9741|||Jackson|MS
-n357980636|Thorn Hill Church|32.2640|-89.7520|||Pelahatchie|MS
-n357980646|Wesley Church|32.4074|-89.9590|||Jackson|MS
+n357980629|Shady Grove Church|32.4144|-89.9741||306 Church Rd|Jackson|MS|39047|(601) 382-5983|http://www.yellowpages.com/brandon-ms/mip/shady-grove-cme-church-530786328
+n357980636|Thorn Hill Church|32.2640|-89.7520|baptist|237 Noblin Bridge Rd|Pelahatchie|MS|39145|(601) 613-2002
+n357980646|Wesley Church|32.4074|-89.9590|||Jackson|MS|39047|(601) 829-2757
 n357981350|New Testament Holiness Church|32.7793|-89.2712|pentecostal||Pearl River|MS
-n357981408|Sharon Church|32.6593|-89.9070|||Canton|MS
-n357981415|Pleasant Gift Church|32.6151|-89.8792|||Canton|MS
+n357981408|Sharon Church|32.6593|-89.9070|nondenom|114 Church Ln|Canton|MS|39046|(601) 859-5656|https://giv.li/9gm1t2
+n357981415|Pleasant Gift Church|32.6151|-89.8792|baptist|2055 Pleasant Gift Rd|Canton|MS|39046|(601) 859-3004|http://dandb.com
 n357981468|Cedar Grove Church|32.6501|-89.6137|||Lena|MS
-n357981476|Crossroads Church|32.6761|-89.7772|||Carthage|MS
+n357981476|Crossroads Church|32.6761|-89.7772|pentecostal|231A John Day Rd|Carthage|MS|39046|(601) 859-2588
 n357981482|Full Gospel Church|32.6801|-89.7890|pentecostal||Carthage|MS
-n357981491|Rising Star Chapel|32.6299|-89.8337|||Canton|MS
+n357981491|Rising Star Chapel|32.6299|-89.8337|baptist|127 Rising Chapel Rd|Canton|MS|39046|(601) 859-4393|https://rising-chapel-baptist-church.hub.biz/
 n357981506|Center Hill Church|32.8554|-89.5923|||Carthage|MS
 n357981511|Center Hill Church|32.8607|-89.5876|||Carthage|MS
 n357981515|Hebron Church|32.8187|-89.7395|||Carthage|MS
 n357981518|New Ebenezer Church|32.8905|-89.3546|||Pearl River|MS
 n357981523|New Salem Church|32.9626|-89.3840|||Kosciusko|MS
-n357981528|Corinth Church|32.8882|-89.5459|||Carthage|MS
+n357981528|Corinth Church|32.8882|-89.5459|baptist|1637 Corinth Rd|Carthage|MS|39051|(662) 705-3000|https://www.facebook.com/mycorinth/
 n357981540|Sand Hill Church|32.5127|-89.8624|||Canton|MS
 n357981551|Coal Bluff Church|32.5862|-89.7726|||Lena|MS
 n357981593|Beulah Baptist Church|32.9568|-89.4842|baptist||Kosciusko|MS
 n357981596|Nile Church|32.9451|-89.5154|||Kosciusko|MS
 n357981599|Center Church|32.9640|-89.4476|||Kosciusko|MS
 n357981604|New County Line Church|32.7690|-89.3182|||Pearl River|MS
-n357981636|Farmhaven Church|32.6810|-89.7670|||Carthage|MS
+n357981636|Farmhaven Church|32.6810|-89.7670|baptist|4497 MS-16|Carthage|MS|39046
 n357981642|Mount Cana Church|32.9643|-89.4234|||Kosciusko|MS
 n357981644|Mount Harmon Church|32.8946|-89.3906|||Pearl River|MS
 n357981692|Saint Mark Church|32.6749|-89.9071|||Canton|MS
-n357981695|Old Truelight Church|32.6654|-89.7806|||Carthage|MS
+n357981695|Old Truelight Church|32.6654|-89.7806|baptist|128 Summerlin Rd|Carthage|MS|39046|(601) 859-3555|https://old-truelight-m-b-church.hub.biz
 n357983928|Contrell Church|32.5449|-89.6184|||Lena|MS
 n357984419|Ephesus Church|32.4304|-89.4242|||Forest|MS
 n357984426|Eureka Church|32.2526|-89.2542|||Newton|MS
 n357984973|Hebron Church|32.4771|-89.4115|||Forest|MS
 n357985091|Hill Chapel|32.0663|-89.3226|||Louin|MS
-n357985543|Line Creek Church|32.3084|-89.7119|||Morton|MS
-n357985593|Lone Pilgrim Missionary Baptist Church|32.4785|-89.5153|baptist||Forest|MS
+n357985543|Line Creek Church|32.3084|-89.7119|baptist|2492 Line Creek Rd|Morton|MS|39117|(601) 732-2261|http://www.linecreekbaptistchurch.org/
+n357985593|Lone Pilgrim Missionary Baptist Church|32.4785|-89.5153|baptist|1023 W Lone Pilgrim Rd|Forest|MS|39074|(601) 625-0210
 n357986198|Mount Zion Church|32.4135|-89.5620|||Forest|MS
 n357986294|New Zion Church|32.3301|-89.5565|||Forest|MS
 n357986700|Pine Ridge Church|32.3493|-89.2728|||Lake|MS
@@ -255,51 +255,308 @@ n357986994|Saint Johns Church|32.3572|-89.6118|||Morton|MS
 n357987049|Saint Peter Church|32.3340|-89.5401|||Forest|MS
 n357987154|Pleasant Grove Church|32.3854|-89.6884|||Morton|MS
 n357987299|Triumph Church|32.0765|-89.3298|||Louin|MS
-n357989087|East Morton Baptist Church|32.3532|-89.6262|baptist||Morton|MS
-n357989131|First United Church|32.3538|-89.6298|||Morton|MS
-n357989150|Harperville Baptist Church|32.4938|-89.4887|baptist||Forest|MS
+n357989087|East Morton Baptist Church|32.3532|-89.6262|baptist|6462 US-80|Morton|MS|39117|(601) 732-8446
+n357989131|First United Church|32.3538|-89.6298|pentecostal|6222 US-80|Morton|MS|39117|(601) 732-8096|http://upci.org
+n357989150|Harperville Baptist Church|32.4938|-89.4887|baptist|10213 Old Hillsboro Rd|Forest|MS|39074|(601) 625-8683
 n357989167|Line Prairie Church|32.4010|-89.7034|||Morton|MS
 n357989216|Saint Peter Church|32.3306|-89.5388|||Forest|MS
-n357989225|Steele Baptist Church|32.4879|-89.4262|baptist||Forest|MS
-n357989226|Sylvester Church|32.4426|-89.4848|||Forest|MS
+n357989225|Steele Baptist Church|32.4879|-89.4262|baptist|8977 MS-21|Forest|MS|39074|(601) 469-4567|http://steelebaptistpastorium.placeweb.site/
+n357989226|Sylvester Church|32.4426|-89.4848|methodist|2085 S Little River Rd|Forest|MS|39074|(601) 469-2167|http://umc.org
 n357989917|Green Grove Church|32.2815|-89.3101|||Lake|MS
 n357990114|Concord Methodist Church|32.3549|-89.5948|methodist||Morton|MS
-n357992450|Carthage Presbyterian Church|32.7399|-89.5331|presbyterian||Carthage|MS
+n357992450|Carthage Presbyterian Church|32.7399|-89.5331|presbyterian|N Pearl St|Carthage|MS|39051|(601) 267-5700|http://carthagepresbyterianchurch.placeweb.site
 n357992452|Cedar Grove Baptist Church|32.6504|-89.6140|baptist||Lena|MS
 n357992459|Corinth Baptist Church|32.8885|-89.5465|baptist||Carthage|MS
-n357992460|County Line Baptist Church|32.9249|-89.5495|baptist||Kosciusko|MS
+n357992460|County Line Baptist Church|32.9249|-89.5495|baptist|3915 Singleton Rd|Kosciusko|MS|39051|(662) 289-7491
 n357992464|Damascus Church|32.8318|-89.5034|||Carthage|MS
-n357992480|First Baptist Church|32.7387|-89.5351|baptist||Carthage|MS
+n357992480|First Baptist Church|32.7387|-89.5351|baptist|402 N Van Buren St|Carthage|MS|39051|(601) 267-4583|http://www.fbcarthage.org/
 n357992490|Galilee Missionary Baptist Church|32.7293|-89.4042|baptist||Carthage|MS
-n357992495|Good Hope Baptist Church|32.6282|-89.6284|baptist||Lena|MS
+n357992495|Good Hope Baptist Church|32.6282|-89.6284|baptist|4270 MS-13|Lena|MS|39094||http://www.faithstreet.com/church/good-hope-baptist-church-lena-ms
 n357992503|Good Hope Methodist Church|32.6279|-89.6273|methodist||Lena|MS
-n357992603|Remus Missionary Baptist Church|32.8686|-89.3442|baptist||Pearl River|MS
+n357992603|Remus Missionary Baptist Church|32.8686|-89.3442|baptist|2981 Remus Rd|Pearl River|MS|39051|(601) 267-0490|http://www.remusbaptist.org/
 n357992606|Renfroe Baptist Church|32.8594|-89.4565|baptist||Carthage|MS
-n357992672|Walnut Grove Baptist Church|32.5940|-89.4584|baptist||Walnut Grove|MS
+n357992672|Walnut Grove Baptist Church|32.5940|-89.4584|baptist|104 Oak St|Walnut Grove|MS|39189|(601) 253-2391|https://youtube.com/@walnutgrovebaptistchurch-m24
 n357992674|Walnut Grove Cumberland Presbyterian Church|32.5991|-89.4602|presbyterian||Walnut Grove|MS
-n357992678|Wiggins Baptist Church|32.7037|-89.6329|baptist||Carthage|MS
+n357992678|Wiggins Baptist Church|32.7037|-89.6329|baptist|1940 Highway 16 W|Carthage|MS|39051|(601) 507-4226
 n357992679|Wiggins Methodist Church|32.7037|-89.6342|methodist||Carthage|MS
 n357992682|Zion Hill Primitive Baptist Church|32.8432|-89.4187|baptist||Carthage|MS
 n357993237|Sharon Methodist Church|32.6579|-89.9334|methodist||Canton|MS
 n357994124|Brandon Church of Christ|32.2763|-89.9779|churchofchrist||Brandon|MS
 n357994139|Church of God|32.2771|-89.9929|pentecostal||Brandon|MS
-n357994186|Fannin Baptist Church|32.4164|-89.9581|baptist||Jackson|MS
-n357994194|Fannin Methodist Church|32.4192|-89.9552|methodist||Jackson|MS
+n357994186|Fannin Baptist Church|32.4164|-89.9581|baptist|2757 Highway 471|Jackson|MS|39047|(601) 829-2897|http://fbcfannin.org/
+n357994194|Fannin Methodist Church|32.4192|-89.9552|methodist|2851 Highway 471|Jackson|MS|39047|(601) 829-2005|http://fanninchurch.com/
 n357994281|Miracle Temple Deliverance Church|32.5039|-89.8653|pentecostal||Canton|MS
-n357994355|Pine Valley Baptist Church|32.2826|-89.9898|baptist||Brandon|MS
+n357994355|Pine Valley Baptist Church|32.2826|-89.9898|baptist|209 Lakeland Dr|Brandon|MS|39042|(601) 824-0257|https://pine-valley-baptist-church-ms-1.hub.biz
 n357995273|Noxapater Methodist Church|32.9943|-89.0667|methodist||Noxapater|MS
 n357995399|Yockanookany Baptist Church|32.9312|-89.6223|baptist||Kosciusko|MS
 n357995400|Zama Baptist Church|32.9716|-89.3723|baptist||Kosciusko|MS
 n357995401|Zemuly Church|32.9487|-89.7223|||Sallis|MS
-n357995789|Conehatta Missionary Baptist Church|32.4503|-89.2806|baptist||Lake|MS
+n357995789|Conehatta Missionary Baptist Church|32.4503|-89.2806|baptist|8575 Highway 489|Lake|MS|39057|(601) 775-3888|http://www.churchangel.com/denominations/MS-Baptist/Conehatta.htm
 n357996563|Center Baptist Church|32.9461|-89.4315|baptist||Kosciusko|MS
 n357996797|Patterson Church|32.9774|-89.4312|||Kosciusko|MS
 n357996902|Smyrna Presbyterian Church|32.9894|-89.4868|presbyterian||Kosciusko|MS
-n357998492|Cedar Grove Church|32.5543|-89.6190|||Lena|MS
-n3608292704|Brandon Baptist Church|32.2709|-89.9590|baptist|Highway 80|Brandon|MS|39042||||w
-n5732645733|Forest Grove Presbyterian Church|32.7300|-89.7124|other||Carthage|MS
+n357998492|Cedar Grove Church|32.5543|-89.6190||18 E Watkins Rd|Lena|MS|39094|(601) 654-9336
+n3608292704|Brandon Baptist Church|32.2709|-89.9590|baptist|Highway 80|Brandon|MS|39042|(601) 824-1781|http://www.brandonbc.org||w
+n5732645733|Forest Grove Presbyterian Church|32.7300|-89.7124|other|2303 Forest Grove Rd|Carthage|MS|39051|(601) 267-7517
 n5743729048|Forest Grove Mrthodist Church|32.7317|-89.7127|methodist||Carthage|MS
-n7132331361|Mary Grove Church|32.5782|-89.9782|||Canton|MS
+n7132331361|Mary Grove Church|32.5782|-89.9782|||Canton|MS|39046|(601) 859-5771
+o100771070120072|Macedonia Church of God in Christ|32.3146|-89.1541|pentecostal|600 Martin Luther King Jr Dr|Newton|MS|39345|(601) 683-3619|http://www.macedoniacogicofnewton.mailchimpsites.com/
+o100833638924092|The Pointe Church|32.2391|-89.9914||1120 Star Rd|Brandon|MS|39042|(601) 591-1154|http://www.thepointebrandon.com/
+o101054350203791|Rising Chapel MB Church|32.6063|-89.6222|||Lena|MS
+o101162565121708|Iglesia Pentecostal Evangelio Completo|32.3561|-89.5930|pentecostal|67 Kalem Rd|Morton|MS|39117|(601) 697-5147||||es
+o10223664381213|Hope Indian Baptist Church|32.7671|-89.2185|baptist|207 Willis Rd|Grenada|MS|38901
+o103176254009240|Iglesia Getsemani M.A.V.|32.3634|-89.4622||1103 E 3rd St|Forest|MS|39074|(601) 469-0532|http://www.iglesiagetsemani.alive/fb/cristovive.com|||es
+o103337481454944|Pilgrim Rest Church|32.7222|-89.5873|||Carthage|MS|||http://www.pilgrimrestdallas.org/
+o103346061694121|Miracle Temple Church of God in Christ|32.4911|-89.4254|pentecostal|9204 MS-21|Forest|MS|39074|(601) 625-7500
+o104186969206289|Cornerstone Ministries|32.2676|-89.1343||244 Newton Calhoun Rd|Newton|MS|39345|(601) 917-7435
+o104302587662179|Good Samaritan Church|32.5661|-89.1157||106 Bolden St|Union|MS|39365
+o105016910713742|Homewood Baptist Church|32.2396|-89.5035|baptist|11565 Morton Marathon Rd|Forest|MS|39074|(601) 536-2732|http://www.newmtmoriahbaptistchurch.com
+o105154168461247|Mt Mariah Church|32.2533|-89.0849||249 Stamper Rd|Newton|MS|39345|(601) 683-6676|http://mtmoriahbaptistchurchla.com
+o105788194860942|St. Mark Church|32.6533|-89.9825||378 Goodloe Rd|Canton|MS|39046
+o108003167599778|Lena Penecostal Church|32.5886|-89.6024||833 Grand Ave|Lena|MS|39094|(601) 654-3003
+o108046722319652|Shiloh United Methodist Church|32.2410|-89.8338|methodist|2394 Shiloh Rd|Pelahatchie|MS|39145|(601) 854-8158
+o110219712610629|Cornerstone Church|32.7693|-89.2597||12700 Co Rd 147|Philadelphia|MS|39350
+o110488363287245|Wake Forest Pentecostal Church|32.8687|-89.6779|pentecostal|8584 Highway 429|Kosciusko|MS|39090
+o112101202603065|Cross Brand Cowboy Church|32.0129|-89.3941|baptist|28273 MS-18|Sylvarena|MS|39153|(601) 867-0986
+o112358113242799|Everett Baptist Church, Men|32.0175|-89.8338|baptist|Highway 13|Simpson|MS|39114
+o113032434608273|West Philadelphia Baptist Church|32.7740|-89.1212|baptist|256 Gum St|Philadelphia|MS|39350|(601) 656-1300|https://www.groupon.com/biz/ms/west-philadelphia-baptist-church
+o113127060121083|Victory Fellowship Church|32.6786|-89.1473||13920 Highway 15 S|Union|MS|39365|(601) 656-0301|http://www.victoryfellowship.net
+o11374528098061|St.Hill M.B. Church|32.3679|-89.1773|||Newton|MS|39345|(601) 683-6222
+o114584907006759|Salem Cumberland Presbyterian Church|32.5993|-89.3491|presbyterian|1683 Pine Grove Rd|Walnut Grove|MS|39189|(601) 507-1062
+o115092745669235|Mt Carmel Baptist Church|32.3167|-89.7924|baptist|101 Jackson Ave|Pelahatchie|MS|39145|(601) 854-8292
+o116731992195238|BridgePoint Church|32.2768|-89.9803||148 Michel St|Brandon|MS|39042|(601) 591-1334|https://bridgepointcotn.thechurchco.com/
+o11774372664796|New Hope Worship Center|32.3608|-89.4276||18426 Highway 80|Forest|MS|39074|(601) 469-3082|https://newhopechurch.tv
+o117822215278308|Mt. Nebo Missionary Baptist Church|32.7814|-89.1174|baptist|257 Carver Ave|Philadelphia|MS|39350|(601) 656-1446|http://mtnebohiddenite.com
+o119900043105660|Bibleway Temple Apostolic Church|32.7691|-89.1290|pentecostal|16181 Road 832|Philadelphia|MS|39350|(601) 490-1091
+o122128225759184|Bethsaida Baptist Church|32.6761|-89.0337|baptist|10690 Road 517|Philadelphia|MS|39350|(601) 656-5048
+o123137234247195|Triumph the Church and Kingdom of God in Christ Newton|32.3174|-89.1763||405 Oak St|Newton|MS|39345|(601) 683-6594|http://www.yellowpages.com/newton-ms/mip/triumph-church-16841628
+o123158750026090|Saint Mark M B Church|32.7459|-89.4970||2058 Highway 16 E|Carthage|MS|39051|(601) 267-3945
+o124436226154540|Jesus Name Pentecostal Church|32.5782|-89.0896|pentecostal|10141 Highway 492 E|Union|MS|39365|(601) 668-0848
+o12522427656340|Calvary Baptist Church|32.0474|-89.1402|baptist|2272 Highway 18|Louin|MS|39338|(601) 745-6585
+o126360010724636|Shield of Faith Ministry|32.7540|-89.1758||14751 MS-21|Philadelphia|MS|39350|(601) 663-0524
+o127205168681417|Greater Deliverance Church of God in Christ|32.3644|-89.4586|pentecostal|110 Old Hwy 21|Forest|MS|39074|(601) 469-2033|http://greaterdeliverance.info
+o127312483075562|Sand Ridge Baptist Church|32.3534|-89.3618|baptist|22321 Highway 80|Lake|MS|39092|(601) 775-3786|https://beacons.ai/sandridgebaptistchurch
+o127345454600147|For His Own Glory Ministries|32.6836|-89.3209||1310 Dr Brantley Rd|Philadelphia|MS|39350
+o128506774204985|Montrose Presbyterian Church|32.1234|-89.2367|presbyterian|346 Co Rd 20|Montrose|MS|39338|(601) 739-3537
+o129375033022163|Lucern Methodist Church|32.5281|-89.1519|methodist|1663 Erin Lucern Rd|Union|MS|39365|(601) 635-2592|http://www.churchfinder.com/churches/ms/union/lucern-methodist-church
+o129506965375631|Community Center Mission Baptist Church|32.0658|-89.2163|baptist|1771 County Road 16|Louin|MS|39338|(601) 739-3733
+o130558731805761|Crossway Community Church|32.7606|-89.1060|nondenom|809 Holland Ave|Philadelphia|MS|39350|(601) 389-8636|https://docs.google.com/forms/d/e/1FAIpQLSfy6d_cT4gc3374RiegFscgBWAdgCr-uZToq2pIg47QfELv9A/viewform
+o132944097322746|Greater Mount Calvery Baptist Church|32.7528|-89.5501|baptist|890 Red Dog Rd|Carthage|MS|39051|(601) 267-8205
+o134065635842599|Farmhaven Baptist Church|32.6490|-89.8127|baptist|420 Pat Luckett Rd|Canton|MS|39046|(601) 859-7238|http://farmhavenbaptistchurch.wordpress.com
+o134096548864338|Baptist Indian Center|32.7791|-89.2279|baptist|501 N Oswald Rd|Choctaw County|MS|39350|(601) 656-2161
+o135330547528284|Union Church, Union, MS|32.5722|-89.1052|churchofchrist|303 E Jackson Rd|Union|MS|39365|(601) 774-9412
+o135784998191052|Camden Baptist Church|32.7805|-89.8377|baptist|106 McCarty Rd|Camden|MS|39045|(601) 954-6749
+o139180130171014|New Bethel SBC|32.7723|-89.1126|baptist|11681 Highway 488|Philadelphia|MS|39350|(601) 656-2301|https://www.newbethelsbc.com/prayer-list
+o139389776620196|Spirit of Life Christian Center|32.7908|-89.2329||278 BIA Rte 0022|Philadelphia|MS|39350|(601) 389-5446|https://tbenj24.wixsite.com/spiritoflife
+o140841332533816|Church Arise|32.4389|-89.1074||15 W Broad St|Decatur|MS|39327
+o141077191257600|Mt. Helm MB Church Brandon|32.4104|-89.9240||833 Mount Helm Rd|Brandon|MS|39047|(601) 829-1527
+o143200570271321|Life Church of Jackson|32.2972|-89.9964||1037 MS-471|Brandon|MS|39042|(601) 992-2008|https://lifechurchms.org/
+o144312859447090|Lake United Methodist Church|32.3452|-89.3253|methodist|Church St|Lake|MS|39092|(601) 527-6983|http://www.clumc.org/
+o144391391582533|North Brandon Church of Christ|32.2940|-89.9982|churchofchrist|1029 Highway 471|Brandon|MS|39042|(601) 825-6497|http://Northbrandoncc.com/
+o144415069743977|Hangar Church|32.3006|-89.8627|||Brandon|MS|39042|(601) 750-0502
+o144590316601095|Pickens Baptist Church|32.8860|-89.9776|baptist|209 Yazoo St|Pickens|MS|39146|(662) 468-2189
+o145439477987429|Iglesia Bautista Internacional Las Americas|32.7250|-89.5554|baptist|1307 MS-16|Carthage|MS|39051|(318) 418-8997||||es
+o146526484888235|Good Shepherd Lutheran Church|32.3686|-89.9818|lutheran|6035 Highway 25|Brandon|MS|39047|(601) 992-4752
+o149107302624024|Walden Chapel United Methodist Church|32.9749|-89.9164|methodist|308 Franklin Rd|Goodman|MS|39079|(662) 472-2868|http://www.waldenchapelumc.org/
+o149516641098619|Pine Ridge Church|32.3249|-89.3068|||Decatur|MS|||http://pineridgechurch1.placeweb.site
+o151306823737922|King David Temple Church|32.7267|-89.5570||1425 Pilgrim Rest Rd|Carthage|MS|39051|(601) 267-0101|https://www.bizapedia.com/ms/king-david-temple-apostolic-church.html
+o151750210767025|Christian life tabernacle|32.8500|-89.1458||17111 Road 602|Philadelphia|MS|39350|(601) 325-8377
+o152635243037227|Mt Charity MB Church|32.7287|-89.5419|baptist|535 Woods Rd|Carthage|MS|39051|(601) 267-9799|http://www.mountainoflove.org/
+o152958365682502|St Luke's Episcopal Church AA|32.2740|-89.9888|episcopal|104 N College St|Brandon|MS|39042|(601) 825-5839|https://stlukes.dioms.org/
+o153259861753134|Great Commission Assembly of God|32.7413|-89.0901|pentecostal|17691 Highway 19 S|Philadelphia|MS|39350
+o153850087225851|New Centeridge M.B. Church|32.9961|-89.7391||3933 Attala Road 4116|Sallis|MS|39160|(662) 289-1904|https://www.chamberofcommerce.com/sallis-ms/baptist-churches
+o154915468675965|Antioch Baptist Church|32.0275|-89.1964|baptist||Louin|MS||(601) 764-2941
+o155749449779569|Ivy Street Church of Christ|32.7862|-89.1239|churchofchrist|601 Ivy St|Philadelphia|MS|39350|(601) 656-1005|http://www.church-of-christ.org
+o156720784558835|Pleasant Grove #2 Missionary Baptist|32.9312|-89.7889|baptist|7954 MS-14|Sallis|MS|39079
+o156946247509254|First Apostolic Church - Pelahatchie, MS|32.3090|-89.7924|pentecostal|508 Heslip St|Pelahatchie|MS|39145|(228) 219-1972|http://www.upci.org
+o157013179980405|Lee's Chapel AME Zion Church|32.6616|-89.8684|methodist|879 Old Highway 16|Canton|MS|39046|(601) 859-6005|https://giv.li/8g72wn
+o157696716267178|Spring Hill Church Paulding, MS|32.0070|-89.0132||180 County Road 3121|Paulding|MS|39348
+o159354953075232|Liberty Baptist Church|32.2784|-89.1295|baptist|1443 Liberty Church Rd|Newton|MS|39345|(601) 683-2234
+o162622590196320|Sylvarena Baptist Church|32.0140|-89.3909|baptist|28527 Highway 18 E|Raleigh|MS|39153|(601) 789-5347|http://sylvarenabaptistchurch.com
+o166254405918238|Pleasant Hill Church of God|32.6869|-89.5150|pentecostal|1448 Highway 35 S|Carthage|MS|39051|(662) 647-1458
+o166269024180539|Lynch Chapel United Methodist Church|32.3645|-89.4699|methodist|504 E 4th St|Forest|MS|39074|(601) 469-3745|http://www.forest-ms.com/religion/history.html
+o170070955435895|Church at the Arc|32.7657|-89.1366||138 Lakeside Dr Ste b|Philadelphia|MS|39350|(601) 728-0156
+o172786672307805|Lee's Chapel M.B. Church|32.5128|-89.8624||1166 N Sandhill Rd|Lena|MS|39094|(601) 829-3127|https://local.yahoo.com/info-15151919-lee-s-chapel-mb-church-brandon
+o17390166700978|Altare Baptist Church|32.2670|-89.1483|baptist|1060 Newton Calhoun Rd|Newton|MS|39345|(601) 683-3304|http://altarechurch.placeweb.site/
+o178467241857965|All Seasons Worship Center|32.3055|-89.4869||4160 MS-35|Forest|MS|39074|(601) 536-3640|http://www.allseasonsworshipcenter.net/
+o180437481813128|Faith Tabernacle Apostolic Church|32.7678|-89.0860|pentecostal|321 Williamson Ave|Philadelphia|MS|39350|(601) 389-5711|https://faith-tabernacle-apostolic-church.hub.biz/
+o181522432231408|The Apostolic Church|32.5378|-89.3610|pentecostal|14401 MS-21|Walnut Grove|MS|39189|(601) 540-1674
+o181734542504853|Mount Moriah Church|32.9020|-89.9604|||Pickens|MS|||https://mtmoriahwinterpark.org
+o181891734782092|Goodway Baptist Church|32.7798|-89.1170|baptist|255 Atkins St|Philadelphia|MS|39350|(601) 656-2777|https://goodway-baptist-church.hub.biz
+o182167100330349|Ebenezer M. B. Church|32.8905|-89.3759||563 Jones Ln|Carthage|MS|39051
+o182446368052658|Carver Av Nondenominational|32.7808|-89.1177|nondenom|251 Carver Ave|Philadelphia|MS|39350|(601) 656-5248
+o182510734307208|Pleasant Ridge Baptist Church|32.9989|-89.0690|baptist|90 Laura St|Noxapater|MS|39346|(662) 724-4659|http://www.pleasantridgebc.com
+o183940767063918|Fairview Baptist Church|32.8861|-89.9685|baptist|60 Peace St|Pickens|MS|39146|(662) 468-2893|http://fairviewbaptistchurch13.placeweb.site
+o184020677067107|Church of the King|32.3513|-89.6642||4209 US-80|Morton|MS|39117|(601) 732-8226|http://www.churchofthekingmcallen.org
+o184541009590062|GreenwoodChapel United Methodist Church|32.7212|-89.7129|methodist||Carthage|MS||(601) 741-0831
+o184864663801832|The Way Of The Cross Cowboy Baptist Church|32.9103|-89.1841|baptist|11051 Highway 395|Philadelphia|MS|39350|(662) 739-1432
+o185174533164552|First Baptist Church of Carthage,MS|32.7369|-89.5443|baptist|300 Pressley Rd|Carthage|MS|39051|(601) 267-9360|http://1stbaptistcarthage.org/
+o187468004193183|Springhill M B Church|32.5576|-89.1444||2903 Spring Hill Rd|Union|MS|39365|(601) 774-5451|http://www.springhillmbchurch.com
+o189100583878126|Standing Pine Baptist Church|32.6735|-89.4243|baptist|700 Highway 487 E|Carthage|MS|39051|(601) 416-2460
+o190332285274408|Pleasant Hill Baptist Church|32.6781|-89.5306|baptist|1471 McBeath Rd|Carthage|MS|39051||http://pleasanthillbaptist.net/
+o190368389404564|LifeSpring Church|32.3504|-89.6560||145 5th St|Morton|MS|39117|(601) 940-7115|http://www.mylifespring.org
+o190868211264610|New Chapel United Methodist Church|32.1997|-89.5755|methodist|1801 SCR 558|Pulaski|MS|39152|(601) 536-2028|http://www.umc.org
+o193418745208729|Truelight Baptist Church Walnut Grove, Ms|32.3708|-89.7847|baptist||Walnut Grove|MS
+o193506228669341|House of Prayer Community Church|32.0001|-89.9084|nondenom|4423 Simpson Highway 49|Braxton|MS|39044|(601) 847-6770
+o194950792350609|Walnut Hill MB Church|32.7269|-89.7544||727 Permenter Rd|Carthage|MS|39051|(601) 201-4641
+o195004695357322|New Hope Church of God In Christ|32.4813|-89.5286|pentecostal|1969 Hillsboro Ludlow Rd|Forest|MS|39074|(601) 625-7110
+o195544789802111|Cedar Grove Missionary Baptist Church|32.5470|-89.9949|baptist|998 Highway 43 S|Canton|MS|39046
+o196406253201723|Hillcrest Church|32.3105|-89.4870||3790 Highway 35 S|Forest|MS|39074|(601) 951-3794
+o196815825999758|Iglesia Pentecostes|32.3654|-89.4863|pentecostal|981 W 3rd St|Forest|MS|39074|(601) 469-0406||||es
+o198822453363351|Morningstar Baptist Church|32.7653|-89.0773|baptist|10351 Bounds Ave|Philadelphia|MS|39350|(601) 656-7271
+o199160444890258|Mt. Moriah Missionary Baptist Church|32.3604|-89.4836|baptist|6660 Morton-Marathon Rd|Pulaski|MS|39152|(601) 697-1793|http://www.mountmmbc.com/
+o199487088813509|Green Leaf MB Church|32.5813|-89.7048|baptist|557 Mapp Rd|Lena|MS|39094|(601) 654-3543
+o200212110278691|Salvation Hill Church of God In Christ|32.4118|-89.9577|pentecostal|132 Quimbly Rd|Brandon|MS|39047|(601) 829-2267|http://www.churchangel.com/church/Salvation-Hill-Fannin-Church-Of-God-In...
+o200392352578088|Shiloh Missionary Baptist Church|32.3491|-89.1171|baptist|1311 Shiloh Church Rd|Newton|MS|39345|(601) 683-6835
+o201702654940207|Life Changing Ministries|32.8868|-89.9675||46 Pearl St|Pickens|MS|39146||http://www.lifecogic.com
+o204810635988716|Beginning New Baptist Church|32.3717|-89.4837|baptist|818 Marion Blvd|Forest|MS|39074|(601) 469-9771
+o205060150804348|Galilee Missionary Baptist Church|32.7198|-89.5337|baptist||Carthage|MS||(757) 938-9620|http://www.newgalileemissionarybaptistchurch.com/
+o205455598938620|Christian Triumph Baptist Church|32.3546|-89.6505|baptist|184 Martin Luther King Dr|Morton|MS|39117|(601) 732-2327
+o206580907117020|Southside Methodist Church|32.7628|-89.1114|methodist|910 Range Ave|Philadelphia|MS|39350|(601) 656-9202
+o206989003078509|Antioch Christian Church|32.2691|-89.0455||3017 Highway 503|Newton|MS|39345|(601) 683-6595
+o207211246090632|Strong Tower Worship Center|32.3314|-89.6669||1270 MS-13|Morton|MS|39117|(601) 624-2770
+o207373535671511|Homewood United Methodist Church|32.2406|-89.5054|methodist|8720 MS-35|Forest|MS|39074|(601) 536-2120|http://www.homewoodumc.com
+o207423932951442|Greater Truevine Missionary|32.8838|-89.9655|baptist|309 W Liberty St|Pickens|MS|39146|(662) 468-3838
+o207985934931008|TrueLight Missionary Baptist Church|32.6196|-89.4553|baptist||Walnut Grove|MS
+o212063700889188|Grace Baptist Church|32.7669|-89.0975|baptist|111 Grace Ave|Philadelphia|MS|39350|(601) 656-1988|http://www.gracebaptist.com
+o212909636123056|Big Mount Zion Church|32.1547|-89.8843||449 Mount Zion Rd|Louise|MS|39097|(662) 836-3129
+o214165017081285|Pilgrim Rest M B Church|32.5310|-89.9817||701 Highway 43 S|Canton|MS|39046|(601) 859-6716
+o21497451782354|Congregation Church of God|32.5702|-89.1282|pentecostal|305 Gum St|Union|MS|39365|(601) 774-0641
+o216245990072724|Walker Hill Baptist Church|32.1651|-89.9296|baptist|100 Wade Patrick Rd|Brandon|MS|39042|(601) 825-6210
+o216927665143016|Gods Tabernacle Church|32.7687|-89.1229||392 Loper St|Philadelphia|MS|39350|(601) 656-6994
+o217143128287099|Clarke Venable Baptist Church|32.4387|-89.1129|baptist|362 W Broad St|Decatur|MS|39327|(601) 635-2828|http://www.clarkevenable.com/
+o217306484806647|Erin Presbyterian Church|32.5201|-89.1845|presbyterian|712 Rigdon Rd|Union|MS|39365|(601) 635-2465|http://www.erinpresbyterian.org
+o218953034707527|The Church at Northshore|32.4063|-89.9973||498 Northshore Pkwy|Brandon|MS|39047|(601) 829-1600|http://www.northshorerewired.com
+o222853805043378|New Zion Baptist Church|32.6027|-89.3983|baptist|2387 Johnson Town Rd|Walnut Grove|MS|39189
+o223122237429623|West Carthage Baptist Church|32.7296|-89.5456|baptist|810 MS-16|Carthage|MS|39051|(601) 267-7820|https://westcarthagebaptist.com
+o223490677265392|New Life Assembly of God|32.2663|-89.9760|pentecostal|300 Shiloh Rd|Brandon|MS|39042|(601) 824-3030|http://www.newlifebrandon.com
+o224502245625115|Goodhope Baptist Church|32.7281|-89.1602|baptist|1203 MS-485|Philadelphia|MS|39350|(601) 656-4549|http://www.goodhopechurch.org
+o225138668928426|Murray Temple Rebirth COGIC|32.4791|-89.5126|pentecostal|1170 W Lone Pilgrim Rd|Forest|MS|39074
+o226584923925000|Tabernacle of Praise Church of God in Christ|32.7838|-89.1181|pentecostal|280 Carver Ave|Philadelphia|MS|39350|(601) 656-6114
+o229399818848395|Decatur Church of God|32.4059|-89.0804|pentecostal|14558 MS-503|Decatur|MS|39327|(601) 562-7702|http://www.decaturcog.org/
+o230313760602114|Sharon Chapel AME Zion Church|32.6725|-89.9370|methodist|1777 Sharon Rd|Canton|MS|39046|(601) 859-6077|https://twitter.com/SharonChapel15
+o230786669481024|Clear Springs Baptist Church|32.0509|-89.3515|baptist|650 SCR 134|Louin|MS|39338
+o230894359226022|Little Zion United Methodist Church|32.3136|-89.7979|methodist|816 Second St|Pelahatchie|MS|39145|(601) 854-7300
+o231572296716449|Lucern Methodist Church|32.5126|-89.2164|methodist|1663 Erin Lucern Rd|Union|MS|39365|(601) 635-2592|https://lucern-methodist-church.hub.biz/
+o232757532653256|Beat Line Baptist Church|32.4499|-89.2168|baptist|4985 Caney Creek Rd|Conehatta|MS|39057
+o234079193016906|Greater Rose Hill M.B. Church|32.5683|-89.1266|catholic||Union|MS
+o234502520073661|Noxapater & Mt. Pisgah UMC|32.9820|-89.0627|methodist|4295 Mount Pisgah Rd|Noxapater|MS|39346|(662) 724-2461
+o235621492560147|Jerusalem Baptist Church|32.0662|-89.2183|baptist|1680 County Road 16|Louin|MS|39338|(601) 739-3374|http://jerusalembaptistchurch6.placeweb.site
+o236041231239213|Faith Church Carthage MS|32.9076|-89.5418||4458 Highway 35 N|Carthage|MS|39051|(601) 267-4603
+o236408825430798|Goodman Missionary Baptist Church|32.9677|-89.9138|baptist|44 Hickory St|Goodman|MS|39079|(662) 472-2694
+o236566859152738|Warren Hill Church by Grace|32.1045|-89.7694||105 Warren Hill Rd.|Puckett|MS|39151|(601) 941-4788
+o236932129648023|Hillsboro Baptist Church|32.4598|-89.5102|baptist|7292 Old Hillsboro Rd|Forest|MS|39074|(601) 625-7103|http://www.hillsborobaptistchurch.com
+o23788259091833|Puckett Baptist Church|32.0836|-89.7791|baptist||Puckett|MS|39042|(601) 825-5857|http://www.puckettbaptistchurch.org/
+o238216680483653|Good Hope Church|32.3864|-89.3425||7676 Old Hwy 80|Lake|MS|39092
+o240510179078781|Davis Landing Ministry|32.6826|-89.8923||190 Davis Family Rd|Canton|MS|39046|(601) 855-0251
+o241456831706447|Mt Carmel Baptist Church|32.8018|-89.3354|baptist|182 Mars Hill Rd|Carthage|MS|39051|(601) 301-0207|http://www.mountcarmelministries.org
+o242610403511658|Steam Mill Cumberland Presbyterian Church|32.6132|-89.3082|presbyterian|11551 Road 101|Union|MS|39365
+o242815849273552|Main Street Baptist Church|32.9690|-89.9083|baptist|9857 Main St|Goodman|MS|39079|(662) 472-2845|http://www.mainstreetbc.org
+o242827791010957|Jerusalem Temple Church|32.7844|-89.1197||414 Ivy St|Philadelphia|MS|39350|(601) 656-5339|http://jtchurch.com
+o24363269226666|The Cloud Church of Quitman|32.1234|-89.2306||5126 Highway 15|Louin|MS|39338|(601) 349-8025|http://www.thecloudchurches.com/
+o244601943774049|Mt Vernon Baptist Church|32.9931|-89.0639|baptist|200 Culberson Rd|Noxapater|MS|39346|(662) 724-2401|http://www.mtvernonbaptistchurch.net
+o245563428626763|Hickory Baptist Church|32.3146|-89.0257|baptist|139 Jackson St|Hickory|MS|39332|(601) 646-5663|https://www.westhickorybaptist.org/
+o245753579669013|Decatur Methodist Church|32.4388|-89.1115|methodist|268 W Broad St|Decatur|MS|39327|(601) 635-2042|http://www.decaturtel.net
+o245992136322028|Pearl River Community Baptist Church|32.7739|-89.2285|baptist|1408 Bia 0022|Philadelphia|MS|39350|(601) 656-9523
+o246443358869984|First Baptist Carthage|32.7401|-89.5279|baptist|402 N Van Buren St|Carthage|MS|39051|(601) 267-4583|http://fbcarthage.org
+o249397051922583|New Hope Fellowship Church|32.3795|-89.7701||173 Shady Oak Ln|Pelahatchie|MS|39145|(601) 732-9700
+o250115008671365|Calvary Assembly of God|32.3621|-89.6534|pentecostal|442 Morris Tullos Dr|Morton|MS|39117|(601) 732-8205
+o250131303293610|New Bethel Baptist Church|32.6219|-89.8728|baptist|101 James Reed Rd|Canton|MS|39046|(601) 859-2829
+o250718664433962|Christ Our Common Portion Ministries|32.3260|-89.4862||2089 Highway 35 S|Forest|MS|39074|(601) 564-0002
+o251692378445409|Global Vision Faith Center|32.7708|-89.0953||1006 E Main St|Philadelphia|MS|39350|(601) 656-8722|http://globalvisionfc.com/
+o255072567153436|ACH Memorial CME Church, Camden,Ms 39045|32.7546|-89.7829||5423 MS-43|Camden|MS|39045|(601) 201-7286|http://thecmechurch.org/
+o255652868417918|Waters Grove Baptist Church Parsonage|32.2182|-89.7665|baptist|1663 Highway 43 S|Pelahatchie|MS|39145|(601) 546-2156
+o256751169014738|Beulah Baptist Church|32.4742|-89.0135|baptist|12954 Hickory Little Rock Rd|Decatur|MS|39327|(601) 635-2515|http://www.beulahbaptistms.com/
+o260226829355638|Iglesia Bautista Renacer|32.5468|-90.0000|baptist|3117 Lathrop Ave|Racine|WI|53405|||||es
+o261071681791344|Sandridge Baptist Church|32.9587|-89.9149|baptist|6371 US-51|Goodman|MS|39079|(662) 472-9539
+o261346283711134|Embrace Church|32.3693|-89.4894||1030 Anderson St|Forest|MS|39074|(601) 469-2680|https://embracechurchforest.online/
+o262408933246303|Mt. Pleasant Baptist Church|32.0271|-89.4215|baptist|1255 SCR 132|Raleigh|MS|39153|(601) 789-5100|http://www.mpbc.homestead.com
+o263048784659985|Pine Ridge MB Baptist Church|32.4377|-89.1990|baptist|1599 Pine Ridge Church Rd|Decatur|MS|39327|(601) 635-3649|http://pineridgechurch.placeweb.site
+o264782996870228|The Sanctuary|32.8081|-89.1290|||Philadelphia|MS|39350
+o265699396261950|Reid Chapel Church of God|32.5494|-89.2532|pentecostal|Hwy 492|Conehatta|MS|39057|(601) 774-8027
+o266247484412535|Sharing the Word with the World|32.9537|-89.1367||Elijah Graham Road|Noxapater|MS|39346
+o267165869690762|Saint John Baptist Church|32.0161|-89.9140|baptist|1901 St John Rd|Braxton|MS|39044|(318) 655-1194
+o267221935033868|Evergreen Church of God in Christ|32.3173|-89.1774|pentecostal|Oak St|Newton|MS|39345
+o26844690435290|Mt. Pleasant Baptist Church|32.0331|-89.5228|baptist|1255 SCR-132|Raleigh|MS|39153|(601) 789-5100|http://www.mpbaptistchurch.com/
+o269204123911704|Pinelake Church - Reservoir Campus|32.3697|-89.9818|baptist|6071 Highway 25|Brandon|MS|39047|(601) 829-4500|http://pinelake.org/
+o269259173960372|Hope Fellowship Church|32.2773|-89.9930||500 N College St|Brandon|MS|39042|(601) 824-9088|http://www.hfcbrandon.org/
+o269368191851611|Murry Chapel Church of God in Christ|32.4355|-89.1172|pentecostal|132 Medgar Evers Dr|Decatur|MS|39327|(601) 635-3199
+o272479862296376|Grace Baptist Church|32.2881|-89.9987|baptist|1013 MS-471|Brandon|MS|39042|(601) 824-7334|http://www.gracebaptistonline.net/
+o27299360192679|Johns Baptist Church|32.3666|-89.9682|baptist|2059 Highway 471|Brandon|MS|39047|(601) 825-2112
+o273579452843938|Grove Pleasant Baptist Church|32.9623|-89.6165|baptist|2361 Highway 43 S|Kosciusko|MS|39090|(662) 289-3006
+o274330296287182|Lighthouse Church|32.8045|-89.3904||1650 Rice Creek Rd|Carthage|MS|39051|(601) 562-6788
+o275224036029890|Greater New Truelight Missionary Baptist Church|32.4159|-89.9638|baptist|182 Church Rd|Brandon|MS|39047|(601) 829-1531
+o27580953838792|Spring Creek Baptist Parsonage|32.6254|-89.2588|baptist|12641 Highway 21 S|Philadelphia|MS|39350|(601) 568-5225
+o275924439454383|Evergreen Christian Community Church|32.3168|-89.9277|nondenom|1011 Trickhambridge Rd|Brandon|MS|39042|(601) 825-7454|http://EC3Evergreen.org/
+o278749628787119|Union Grove Baptist Church|32.5671|-89.1168|baptist|106 James St|Union|MS|39365|(601) 774-3599
+o280100058108039|Hands of God Worship Center|32.3247|-89.1889||1562 W Church St|Newton|MS|39336|(601) 319-0719
+o280329129264717|Golden Grove Methodist Protestant Church|32.6301|-89.0894|methodist|11530 Road 501|Union|MS|39365|(601) 297-2697|http://goldengrove.themethodistprotestantchurch.org/
+o29293663764074|St. Luke Church of God in Christ|32.3174|-89.7925|pentecostal|719 College St|Pelahatchie|MS|39145|(601) 854-8989|http://www.stlukecogic.org
+o30673503319479|Shiloh Missionary Baptist Church|32.3553|-89.6473|baptist|Craft Ave|Morton|MS|39117|(601) 732-8596
+o31179407069237|Northside Pentecostal Church|32.5693|-89.1128|pentecostal|10170 Road 561|Philadelphia|MS|39350|(601) 656-2479
+o31307864363238|Agape Faith Full Gospel Christian Fellowship Church Inc.|32.4513|-89.4840|pentecostal|5972 Highway 35 N|Forest|MS|39074|(601) 507-1498
+o32610183604737|Sherman Hill Church|32.2677|-89.3794||3262 Sherman Hill Rd|Lake|MS|39092|(601) 536-3416|http://www.shermanhillvet.com
+o33887768788263|Lorena Baptist Church|32.3710|-89.4796|baptist|490 N Woodland Dr|Forest|MS|39074|(601) 335-1599
+o35678143662201|Baptist Student Union|32.4388|-89.1105|baptist|222 W Broad St|Decatur|MS|39327|(601) 635-2481|https://linktr.ee/ECCCSU
+o36239154491135|Pilgrim Rest Baptist Church|32.3128|-89.9367|baptist|925 Trickhambridge Rd|Brandon|MS|39042|(601) 591-2423|http://pilgrimway.com
+o36735421895651|Parkway Baptist Church|32.3181|-89.6678|baptist|2221 Highway 13 S|Morton|MS|39117|(601) 732-2874|http://parkwaybaptist.com
+o39143509445042|Rock Hill Baptist|32.1832|-89.9150|baptist|671 Cannon Dr|Brandon|MS|39042|(601) 825-5804|http://www.rockhillbaptistchurch.online
+o39315932008439|Bond Baptist Church|32.7716|-89.1177|baptist|14081 Highway 21 N|Philadelphia|MS|39350|(601) 389-1900|http://www.bondbaptist.com/
+o40080516540635|Beatline Baptist Church|32.6698|-89.0694|baptist|13180 CR-505|Philadelphia|MS|39350|(601) 656-9216
+o41128707689451|Stockyard Cowboy Church|32.0569|-89.2636||4034 MS-15|Louin|MS|39338|(601) 278-4980
+o42212296212758|Laurel Hill Baptist Church|32.6699|-89.3772|baptist|10540 Highway 488|Carthage|MS|39051|(601) 656-8116
+o43658202725216|Fellowship Congregational Methodist Church|32.7613|-89.5395|ucc|1510 Highway 35 N|Carthage|MS|39051|(601) 896-7350
+o44896057860826|Midway Baptist Church|32.2922|-89.1502|baptist|1876 MS-15|Newton|MS|39345|(601) 934-9933|http://www.midwaybaptist.com/
+o45597524597840|The Church of Jesus Christ of the Apostolic Faith|32.4537|-89.4920|pentecostal|1494 Old Jackson Rd|Forest|MS|39074|(601) 940-4620
+o45998666577828|Journey of Faith|32.1324|-89.8389||5413 Highway 18|Brandon|MS|39042|(601) 825-2112|http://jofbrandon.square.site/
+o47179569040401|First Pentecostal Church|32.7932|-89.1160|pentecostal|1104 Kosciusko Rd|Philadelphia|MS|39350|(601) 656-3290|http://www.phillyfpc.com/
+o47245003690669|Kalem Community Church|32.3553|-89.5935|nondenom|8320 US-80|Morton|MS|39117|(601) 672-9976
+o49291435426737|Mt Pisgah Mb Church|32.0406|-89.5137||258 Turner Chapel Rd|Raleigh|MS|39153|(601) 782-9939|http://mountpisgahchurch.org
+o49417596013117|St. Mark United Methodist Church|32.9241|-89.1165|methodist|10361 Road 840|Philadelphia|MS|39350
+o5071426324519|Hills Chapel Missionary Baptist Church|32.0664|-89.3226|baptist||Louin|MS|39338|(601) 789-5167
+o5116830911795|Iglesia Bautista Internacional Las Americas|32.7010|-89.6513|baptist|1307 Highway 16 W|Carthage|MS|39051|(956) 309-7537|http://www.churchfinder.com/.../carthage/iglesia-internacional-las-americas|||es
+o55544392516479|White Stone Missionary Baptist|32.3294|-89.2205|baptist|370 Grennie Morrow Rd|Lawrence|MS|39336|(601) 683-7082|http://whitestoneeagvis.com
+o5578527964215|Union Memorial United Methodist Church|32.9024|-89.9735|methodist|1264 Lexington St|Pickens|MS|39146|(662) 468-0571|http://www.umc.org
+o57618126793503|Calvary Baptist Church|32.0239|-89.9583|baptist|5110 US 49|Braxton|MS|39044|(601) 847-4009|http://www.calvaryofbraxton.com
+o59565754436880|The SANCTUARY of Newton|32.3215|-89.1632||103 S Main St|Newton|MS|39345|(601) 490-2883
+o59682042236662|Makarios Worship Center|32.6083|-89.9732||528 Hart Rd|Canton|MS|39046|(601) 855-7898|http://www.makariosworshipcenter.com/
+o62366153720210|Fannin MB Church|32.4130|-89.9575||2757 Highway 471|Brandon|MS|39047|(601) 829-2897
+o63807272448755|Greater Works Baptist Church|32.2746|-89.9899|baptist|105 Pearl St|Brandon|MS|39042||http://greaterworks.vpweb.com
+o64545679266491|Northside Pentecostal Church|32.8026|-89.1057|pentecostal|10071 Road 561|Philadelphia|MS|39350||http://www.yellowpages.com/philadelphia.../northside-pentecostal-church...
+o66519133858228|Hopewell Baptist Church|32.5237|-89.4589|baptist||Walnut Grove|MS||(601) 291-1983
+o66814860528879|Decatur M.B. Church|32.4354|-89.1158||192 Medgar Evers Dr|Decatur|MS|39327|(601) 635-2190
+o67604592143046|His Glory, Southern Gospel Quartet|32.3256|-89.5596||4361 Blossom Hill Rd|Morton|MS|39117|(601) 668-7727
+o67639954344656|St Michael Parish|32.3630|-89.4512|catholic|1352 E 3rd St|Forest|MS|39074|(601) 469-1916|https://stmichaelms.flocknote.com/
+o70027008628623|First Apostolic Church|32.7263|-89.5528|pentecostal|111 Dona Dr|Carthage|MS|39051|(601) 267-8676|https://faccarthage.com/
+o70403448848079|Good Hope Missionary Baptist Church|32.3130|-89.1814|baptist|1895 Pecan Rd|Newton|MS|39345|(601) 683-2432
+o70677227355424|Newton Christian Church|32.3926|-89.1170||12101 Highway 15|Newton|MS|39345|(601) 635-5961|https://youtube.com/@newtonchristianchurch9334
+o71410453304650|First Assembly Of God|32.6955|-89.5197|pentecostal|1406 Highway 35 S|Carthage|MS|39051|(601) 267-3506|https://www.firstassembly.org
+o73535984213000|Mt. Vernon Baptist Church|32.2282|-89.0726|baptist|877 Highway 503|Newton|MS|39345|(985) 290-7572
+o73866142309721|Fellowship Baptist Church|32.7556|-89.1692|baptist|19213 MS-21|Philadelphia|MS|39350
+o74234171457224|Mount Calvary Missionary Baptist|32.6186|-89.9637|baptist|170 Robinson Rd|Canton|MS|39046|(601) 859-5864
+o75063390890984|Pilgrim Rest MBC|32.3337|-89.6694|baptist|1055 Old Hwy 13 S|Morton|MS|39117|(601) 732-3900|http://www.pilgrimrestbaptistchurch.org
+o77578974358305|Union Pentecostal Church|32.5958|-89.1222|pentecostal|10123 Co Rd 321|Union|MS|39365|(601) 504-4144
+o79902360165135|MtZion CI Baptist Church|32.7607|-89.5358|baptist|2526 N Pearl St|Carthage|MS|39051||http://www.churchfinder.com/churches/ms/carthage/mt-zion-ci
+o80544332185611|Greenfield Missionary Baptist Church|32.7900|-89.0719|baptist|10901 Road 553|Philadelphia|MS|39350|(601) 389-2278|http://www.churchfinder.com/.../greenfield-missionarybaptist-church
+o82112599981798|First Baptist Church of Polkville|32.2600|-89.6888|baptist|6640 Highway 13 S|Morton|MS|39117|(601) 537-3390|http://www.fbcpolkville.org/
+o82788350101170|Antioch Baptist Church|32.3375|-89.3233|baptist|117 Needham Rd|Lake|MS|39092|(601) 775-8777|http://www.abcw.org
+o82985247717163|Farmhaven Church of Christ Holiness, USA|32.6803|-89.7728|churchofchrist|Sweet Wright Road|Canton|MS|39046
+o83553345130834|Apostolic Lighthouse Church|32.5834|-89.9976|pentecostal|1529 MS-43|Canton|MS|39046|(601) 859-7363|http://www.upci.org
+o8391773177685|Antioch Christian Church|32.2824|-89.1500||3017 MS-15|Newton|MS|39345
+o8396365472131|The Tabernacle|32.2974|-89.9970||1037 Highway 471|Brandon|MS|39042|(601) 825-0073|http://thetabernacleofbrandon.com
+o84470614741583|Bethel MB Church|32.8340|-89.9557|baptist|957 Old 51 Road # A # A|Pickens|MS|39146|(662) 468-0406
+o86847485635326|Mt Olive M B Church|32.4117|-89.3619|baptist|1722 Salem Rd|Forest|MS|39074|(601) 775-3401|https://youtube.com/@mtolivembcforestms
+o88204380990049|Louin Congregational Methodist Church|32.1185|-89.2458|ucc|200 County Road 20|Louin|MS|39338
+o88658427306505|Iglesia Cristiana Bet-el|32.3633|-89.4756||150 W 2nd St|Forest|MS|39074|(601) 287-3912|http://www.iglesiacristianabetelforest.com/|||es
+o90132925625695|Dixon Baptist Church|32.8361|-89.0310|baptist|13921 Highway 21 S|Philadelphia|MS|39350
+o92874166692154|Balucta MB Church|32.5326|-89.5875||7111 Hillsboro-Ludlow Rd|Forest|MS|39074|(601) 625-8667
+o93235706814050|High Hill Baptist Church|32.6266|-89.3343|baptist|3246 Dennis Rd|Walnut Grove|MS|39189
+o94143197715984|Pleasant Valley M B Church|32.6160|-89.2623||12850 Road 210|Philadelphia|MS|39365|(601) 656-9693
+o94647662145077|Noxapater Baptist Church|32.9942|-89.0667|baptist|311 W Alice St|Noxapater|MS|39346|(662) 736-5191|https://youtube.com/@noxapater_baptist
+o95160702262970|Lighthouse Church of God|32.8014|-89.1056|pentecostal|10070 Rd 561|Philadelphia|MS|39350|(601) 389-1090|http://www.lighthousecog.us
+o97382438870543|Grace United Baptist Church|32.4092|-89.0458|baptist|2087 Lebanon Church Rd|Decatur|MS|39327|(601) 656-1988
+o99000053193880|Redeemer Baptist Church of House|32.6349|-89.0179|baptist|13341 Highway 19 S|Union|MS|39365
+o99729250202990|Abundant Life Apostolic Church|32.7388|-89.5512|pentecostal|807 Martin Luther King Dr|Carthage|MS|39051|(601) 298-0700
 w1003712423|Mount Helens Church|32.4108|-89.8991|||Brandon|MS
 w1017625720|Sacred Heart Catholic Church|32.7413|-89.8218|catholic|1493 Highway 17|Camden|MS|39045|(662) 468-2354|https://www.sacredheartcamden.com/
 w1017632476|Saint Catherine Catholic Church|32.4578|-89.2621|catholic|9857 Highway 489|Conehatta|MS|39057|(601) 656-2880
@@ -309,57 +566,57 @@ w1019896544|Saint Therese Catholic Church|32.7802|-89.2235|catholic|10110 BIA Ro
 w1019897118|Holy Cross Catholic Church|32.7760|-89.1106|catholic|406 Wilson Street|Philadelphia|MS|39350|(601) 656-1841
 w1020153599|Holy Rosary Catholic Church|32.7060|-89.0534|catholic|10131 Holy Rosary Road|Philadelphia|MS|39350|(601) 656-2880
 w1066249309|Liberty Church|32.2754|-89.1210|||Newton|MS
-w1066249310|Corinth Church|32.3038|-89.1086|||Newton|MS
+w1066249310|Corinth Church|32.3038|-89.1086|baptist|232 Corinth Rd|Newton|MS|39345|(601) 683-6700|http://www.corinthbaptistchurch.com
 w1066249313|Poplar Springs Church|32.3054|-89.0956|||Newton|MS
-w1068892251|Saint Mary Church|32.4148|-89.1406|||Decatur|MS
+w1068892251|Saint Mary Church|32.4148|-89.1406|baptist|433 Mapp Rd|Decatur|MS|39327|(601) 635-2291
 w1076325955|Pleasant Ridge Baptist Church|32.3692|-89.0103|baptist||Hickory|MS
 w1076331680|Mount Olive Church|32.6879|-89.1065|||Philadelphia|MS
 w1076331841|Community Church|32.7245|-89.1033|nondenom||Philadelphia|MS
-w1076332220|Trinity Baptist Church|32.7589|-89.1095|baptist||Philadelphia|MS
-w1076332853|Saint Francis Episcopal Church|32.7594|-89.0941|episcopal||Philadelphia|MS
+w1076332220|Trinity Baptist Church|32.7589|-89.1095|baptist|595 Center Ave S|Philadelphia|MS|39350|(601) 656-6968|http://www.tbcphilly.net/
+w1076332853|Saint Francis Episcopal Church|32.7594|-89.0941|episcopal|10701 St Francis Dr|Philadelphia|MS|39350|(601) 656-2938|http://www.stfrancis.dioms.org/
 w1076451651|Phaltie Church|32.0144|-89.3065|||Bay Springs|MS
 w1076451683|Bethel Primitive Baptist Church|32.0254|-89.2746|baptist||Louin|MS
 w1076452457|Saint Paul Church|32.1073|-89.2333|||Montrose|MS
 w1076452492|Montrose Baptist Church|32.1234|-89.2366|baptist||Montrose|MS
 w1076460647|Saint Paul Church|32.0125|-89.5188|||Raleigh|MS
-w1076460773|First Baptist Church|32.0361|-89.5220|baptist||Raleigh|MS
-w1076460834|Raleigh United Methodist Church|32.0367|-89.5231|methodist||Raleigh|MS
+w1076460773|First Baptist Church|32.0361|-89.5220|baptist|154 Main St|Raleigh|MS|39153|(601) 782-4580|http://fbcraleighms.com/
+w1076460834|Raleigh United Methodist Church|32.0367|-89.5231|methodist|201 White Oak Ave|Raleigh|MS|39153|(601) 782-4202
 w1076569892|Bethel Church|32.1825|-89.5565|||Polkville|MS
 w1076569968|Good Hope Church|32.1935|-89.5596|||Polkville|MS
 w1076570400|Evangelist Temple Mission|32.2022|-89.5734|||Polkville|MS
 w1076571033|New Good Hope Church|32.2315|-89.5913|||Polkville|MS
-w1076572265|Pulaski Baptist Church|32.2747|-89.6032|baptist||Morton|MS
+w1076572265|Pulaski Baptist Church|32.2747|-89.6032|baptist||Morton|MS||(601) 732-1385|http://www.fbcpulaski.com/
 w1076572300|Mount Moriah Church|32.2696|-89.5756|||Forest|MS
 w1076572555|Luther Chapel|32.2186|-89.5443|||Forest|MS
 w1076572881|Gasque Chapel|32.1792|-89.5295|||Forest|MS
 w1076575638|Sharon Church|32.0898|-89.5743|||Raleigh|MS
 w1076576194|Boykin Church|32.0988|-89.5899|||Raleigh|MS
 w1076577985|Oak Grove Church|32.1739|-89.6660|||Polkville|MS
-w1076578135|Polkville First Baptist Church|32.1923|-89.6928|baptist||Polkville|MS
+w1076578135|Polkville First Baptist Church|32.1923|-89.6928|baptist|6640 MS-13|Polkville|MS|39117|(601) 537-3390|https://secure.myvanco.com/L-ZMD1/home
 w1076579141|Polkville Church|32.2093|-89.6708|||Polkville|MS
 w1076579460|Zion Church|32.1522|-89.7023|||Polkville|MS
-w1076702663|Mount Calvary Church|32.4428|-89.3414|||Forest|MS
-w1076702930|Salem Church|32.4192|-89.3561|||Forest|MS
-w1078340826|Gum Springs Church|32.0035|-89.9482|||Braxton|MS
-w1078575073|Jones Chapel|32.6681|-89.5343|||Carthage|MS
-w1078576584|Bethlehem Church|32.6249|-89.5469|||Lena|MS
+w1076702663|Mount Calvary Church|32.4428|-89.3414||1000 New Mount Calvary Rd|Forest|MS|39092
+w1076702930|Salem Church|32.4192|-89.3561|baptist|2296 Salem Rd|Forest|MS|39092|(601) 775-3081|http://www.inallthingspray.org/biblepathway&id=17
+w1078340826|Gum Springs Church|32.0035|-89.9482|baptist||Braxton|MS|39044
+w1078575073|Jones Chapel|32.6681|-89.5343|baptist|209 Chapel Rd|Carthage|MS|39051|(601) 267-8338
+w1078576584|Bethlehem Church|32.6249|-89.5469|||Lena|MS|39094||http://bethlehemchurch6.placeweb.site
 w1078576681|Tuscola Missionary Baptist Church|32.6200|-89.5275|baptist||Walnut Grove|MS
 w1078576884|Lena Methodist Church|32.5878|-89.6027|methodist||Lena|MS
-w1078577856|Lena Baptist Church|32.5876|-89.6017|baptist||Lena|MS
+w1078577856|Lena Baptist Church|32.5876|-89.6017|baptist|2 Sunnyside Dr|Lena|MS|39094|(601) 654-8822
 w1078578496|Harmony Church|32.6033|-89.5937|||Lena|MS
-w1078826395|Gulde Church|32.2959|-89.8630|||Pelahatchie|MS
-w1078827789|Jordan Grove Church|32.2958|-89.8845|||Brandon|MS
+w1078826395|Gulde Church|32.2959|-89.8630||216 Gulde Shiloh Rd|Pelahatchie|MS|39042||https://linktr.ee/Gulde_Church
+w1078827789|Jordan Grove Church|32.2958|-89.8845|baptist|146 Collier Cove|Brandon|MS|39042|(601) 854-5677|http://jordangrovemissionarybaptist.placeweb.site
 w1078828797|Saint Hill Church|32.3017|-89.9256|||Brandon|MS
-w1078829779|Andrew Chapel|32.3274|-89.9130|||Brandon|MS
-w1078831522|True Vine Church|32.3573|-89.9732|||Brandon|MS
-w1078936968|Freeny Baptist Church|32.7010|-89.4814|baptist||Carthage|MS
-w1078936971|Freeny Methodist Church|32.7015|-89.4805|methodist||Carthage|MS
+w1078829779|Andrew Chapel|32.3274|-89.9130|nondenom|1150 Trickhambridge Rd|Brandon|MS|39042
+w1078831522|True Vine Church|32.3573|-89.9732|baptist|124 Vine Dr|Brandon|MS|39047|(601) 829-1401|http://www.truevine.org/
+w1078936968|Freeny Baptist Church|32.7010|-89.4814|baptist|3427 Freeny Rd|Carthage|MS|39051|(601) 267-4172|http://goldenkeys.com
+w1078936971|Freeny Methodist Church|32.7015|-89.4805|methodist|3417 Freeny Rd|Carthage|MS|39051|(601) 267-3935
 w1078937081|Hope Well Church|32.6753|-89.4541|||Carthage|MS
 w1078937289|Standing Pine Church|32.6718|-89.4335|||Carthage|MS
-w1078937450|Free Trade Church of God|32.6993|-89.4162|pentecostal||Carthage|MS
+w1078937450|Free Trade Church of God|32.6993|-89.4162|pentecostal|146 Hanna Rd|Carthage|MS|39051|(601) 267-5895|http://Freetrade.church/
 w1078937916|New Bethel Church|32.6929|-89.4096|||Carthage|MS
 w1078938132|Springfield Church|32.6848|-89.3934|||Carthage|MS
-w1078938337|Madden Baptist Church|32.6825|-89.3494|baptist||Pearl River|MS
+w1078938337|Madden Baptist Church|32.6825|-89.3494|baptist|26 Thaggard Rd|Pearl River|MS|39051|(601) 267-5734
 w1078938338|Madden Methodist Church|32.6821|-89.3495|methodist||Pearl River|MS
 w1078938432|Pine Grove Church|32.6763|-89.3283|||Pearl River|MS
 w1078938503|Mount Bethany Church|32.6603|-89.2840|||Pearl River|MS
@@ -370,28 +627,28 @@ w1078939086|Oak Ridge Church|32.6806|-89.1725|||Philadelphia|MS
 w1078939189|Mount Carmel Church|32.7024|-89.1851|||Pearl River|MS
 w1079137069|Antioch Chistian Church|32.2600|-89.0499|||Hickory|MS
 w1079137449|Mount Vernon Church|32.2354|-89.0709|||Hickory|MS
-w1079137490|Mount Moriah Church|32.2516|-89.0827|||Hickory|MS
-w1079138072|Bartholomew Baptist Church|32.2168|-89.0799|baptist||Hickory|MS
+w1079137490|Mount Moriah Church|32.2516|-89.0827||249 Stamper Rd|Hickory|MS|39345|(601) 683-6676|http://mtmoriahbaptistchurchla.com/
+w1079138072|Bartholomew Baptist Church|32.2168|-89.0799|baptist||Hickory|MS|39356|(601) 727-7376
 w1079138251|Pleasant Hill Church|32.2460|-89.1488|||Newton|MS
 w1079138273|Altarie Church|32.2669|-89.1343|||Newton|MS
 w1079138330|Bethel Church|32.2840|-89.1809|||Newton|MS
 w1079138394|Mount Moriah Church|32.2736|-89.1942|||Newton|MS
 w1079138421|Pilgrim Grove Church|32.2679|-89.2035|||Newton|MS
-w1079138538|Saint John Church|32.2972|-89.2035|||Newton|MS
-w1079140582|Hopewell Church|32.1590|-89.0412|||Hickory|MS
+w1079138538|Saint John Church|32.2972|-89.2035|baptist|362 Lawrence Bethel Rd|Newton|MS|39345|(601) 745-9937|http://sjmbc2012.com
+w1079140582|Hopewell Church|32.1590|-89.0412|nondenom|2852 County Road 20|Hickory|MS|39356|(662) 447-5943
 w1079140585|Wesley Chapel|32.1699|-89.0342|||Hickory|MS
 w1079140678|Mount Olive Church|32.1354|-89.0750|||Montrose|MS
 w1079275562|Galilee Church|32.0052|-89.1743|||Louin|MS
-w1079275959|Antioch Missionary Baptist Church|32.0267|-89.2037|baptist||Louin|MS
+w1079275959|Antioch Missionary Baptist Church|32.0267|-89.2037|baptist|1611 Highway 18|Louin|MS|39338|(601) 764-2941|https://kideventpro.lifeway.com/myChurch/
 w1079343695|Oakland Church|32.4242|-89.0033|||Decatur|MS
 w1079343786|Shady Grove Church|32.4346|-89.0058|||Decatur|MS
 w1079343859|Mulberry Church|32.0536|-89.1376|||Louin|MS
-w1079344050|Community Baptist Church|32.0642|-89.2105|baptist||Louin|MS
+w1079344050|Community Baptist Church|32.0642|-89.2105|baptist|454 Co Rd 168|Louin|MS|39338|(601) 739-3733
 w1079344087|Reads Chapel Methodist Church|32.0661|-89.2181|methodist||Louin|MS
 w1079344190|Palestine Baptist Church|32.1239|-89.1937|baptist||Montrose|MS
 w1079344327|Pilgrim Rest Church|32.1883|-89.1866|||Montrose|MS
 w1079344371|Oak Grove Church|32.1890|-89.1732|||Montrose|MS
-w1079345183|Decedar Missionary Baptist Church|32.2052|-89.2930|baptist||Montrose|MS
+w1079345183|Decedar Missionary Baptist Church|32.2052|-89.2930|baptist|246 CR 246 Lawrence|Montrose|MS|39336|(601) 479-8000
 w1079345185|Mount Calvary Church|32.2027|-89.2965|||Montrose|MS
 w1079345283|Leaf River Church|32.1267|-89.3998|||Sylvarena|MS
 w1080106218|Union Grove Church|32.4673|-89.4228|||Forest|MS
@@ -415,189 +672,189 @@ w1081036259|Reids Chapel|32.5547|-89.2872|||Union|MS
 w1081036297|Gilmers Church|32.5561|-89.2907|||Union|MS
 w1081036339|White Plains Church|32.5499|-89.3056|||Walnut Grove|MS
 w1081036581|Sebastopol United Methodist|32.5720|-89.3348|methodist||Walnut Grove|MS
-w1081036582|Sebastopol Baptist Church|32.5725|-89.3354|baptist||Walnut Grove|MS
+w1081036582|Sebastopol Baptist Church|32.5725|-89.3354|baptist|43 Main St|Walnut Grove|MS|39359|(601) 625-8355
 w1081217664|True Light Church|32.6199|-89.4551|||Walnut Grove|MS
 w1081217827|Church of God in Christ|32.6082|-89.4632|pentecostal||Walnut Grove|MS
-w1081218189|Walnut Grove Methodist Church|32.5963|-89.4584|methodist||Walnut Grove|MS
-w1081551740|County Line Church|32.0535|-89.8096|||Puckett|MS
+w1081218189|Walnut Grove Methodist Church|32.5963|-89.4584|methodist|209 Spruce St|Walnut Grove|MS|39189
+w1081551740|County Line Church|32.0535|-89.8096|baptist||Puckett|MS|39114|(601) 824-9808|http://www.countylinebaptistchurch.net/
 w1082726700|Damascus Baptist Church|32.5550|-89.3884|baptist||Walnut Grove|MS
 w1082726787|Golden Grove Church|32.5509|-89.3765|||Walnut Grove|MS
 w1082727589|Crossroad Church|32.5671|-89.3633|||Walnut Grove|MS
 w1083826223|Sand Springs Church|32.3700|-89.0675|||Hickory|MS
-w1083826302|Little Rock Church|32.3763|-89.0713|||Decatur|MS
+w1083826302|Little Rock Church|32.3763|-89.0713||143 A C Thompson Rd|Decatur|MS|39345|(601) 635-4824
 w1083826446|Lebanon Church|32.3980|-89.0378|||Decatur|MS
 w1083826658|Roman Hill Church|32.4041|-89.0417|||Decatur|MS
 w1083826995|Greenwood Church|32.4446|-89.0721|||Decatur|MS
 w1083827438|Midway Church|32.4938|-89.0625|||Decatur|MS
-w1083827781|Hebron Church|32.5114|-89.0530|||Union|MS
+w1083827781|Hebron Church|32.5114|-89.0530|baptist|6601 Little Rock Decatur Rd|Union|MS|39337
 w1083828098|Greenland Baptist Church|32.5559|-89.0565|baptist||Union|MS
 w1083828813|Rock Creek Church|32.5628|-89.0273|||Union|MS
-w1083908926|Mount Zion Church|32.2571|-89.4449|||Forest|MS
+w1083908926|Mount Zion Church|32.2571|-89.4449||289 Zion Church Rd|Forest|MS|39092|(601) 536-2090|http://www.mtzionchurch.com/
 w1083909004|Hopewell Church|32.2767|-89.4503|||Forest|MS
 w1084104898|Liberty Church|32.3818|-89.4141|||Forest|MS
 w1084105743|Magnolia Heights Church|32.3585|-89.4138|||Forest|MS
-w1084105818|Union Grove Church|32.3928|-89.4478|||Forest|MS
+w1084105818|Union Grove Church|32.3928|-89.4478|baptist|341 Ephesus Rd|Forest|MS|39074|(601) 469-2229|https://union-grove-baptist-church-ms-1.hub.biz/
 w1084106812|New Hope Church|32.3792|-89.4789|||Forest|MS
-w1084704298|Pleasant Green Church|32.6954|-89.8816|||Canton|MS
-w1084946342|Newton Presbyterian Church|32.3216|-89.1614|presbyterian||Newton|MS
-w1084946896|Newton United Methodist Church|32.3258|-89.1569|methodist||Newton|MS
-w1084947700|Trinity Episcopal Church|32.3152|-89.1648|episcopal||Newton|MS
-w1084948097|Newton Church of Christ|32.3234|-89.1717|churchofchrist||Newton|MS
-w1084949705|Calvary Baptist Church|32.3263|-89.1753|baptist||Newton|MS
+w1084704298|Pleasant Green Church|32.6954|-89.8816|baptist|3920 MS-43|Canton|MS|39046|(601) 859-5186
+w1084946342|Newton Presbyterian Church|32.3216|-89.1614|presbyterian|202 E Church St|Newton|MS|39345|(601) 683-3617|http://www.fpcnewtonnj.org
+w1084946896|Newton United Methodist Church|32.3258|-89.1569|methodist|600 Decatur St|Newton|MS|39345|(601) 683-6738|http://newtonumc.com/
+w1084947700|Trinity Episcopal Church|32.3152|-89.1648|episcopal|102 Alta Vista Blvd|Newton|MS|39345
+w1084948097|Newton Church of Christ|32.3234|-89.1717|churchofchrist|701 W Church St|Newton|MS|39345|(601) 683-6447|http://www.our.homewithgod.com/ncc
+w1084949705|Calvary Baptist Church|32.3263|-89.1753|baptist|110 Ford Ave|Newton|MS|39345|(601) 683-3637|http://www.calvarybaptist.org
 w1084949708|New Testament Baptist Church|32.3241|-89.1755|baptist||Newton|MS
-w1084949709|Newton First Methodist Protestant Church|32.3261|-89.1825|methodist||Newton|MS
-w1084949847|Saint Clyde Church|32.3371|-89.1949|||Newton|MS
+w1084949709|Newton First Methodist Protestant Church|32.3261|-89.1825|methodist|8381 US-80|Newton|MS|39345|(601) 325-5381
+w1084949847|Saint Clyde Church|32.3371|-89.1949||820 Morgan Field Rd|Newton|MS|39345
 w1084950036|White Stone Church|32.3353|-89.2090|||Newton|MS
 w1084950037|Union Chapel Church|32.3353|-89.2333|||Newton|MS
-w1084950106|Jerusalem Church|32.3418|-89.2390|||Newton|MS
-w1084950128|Ebenezer Church|32.3621|-89.2286|||Newton|MS
+w1084950106|Jerusalem Church|32.3418|-89.2390|baptist|96 Lawrence Ebenezer Rd|Newton|MS|39336|(601) 683-6986|https://www.yellowpages.com/newton-ms/mip/jerusalem-baptist-church-8021878
+w1084950128|Ebenezer Church|32.3621|-89.2286|baptist|4442 Newton-Conehatta Rd|Newton|MS|39345
 w1084950259|Pleasant Valley Church|32.4019|-89.2371|||Lake|MS
 w1084950357|Pine Ridge Church|32.4382|-89.2063|||Decatur|MS
 w1084950374|Beatline Church|32.4486|-89.2160|||Decatur|MS
 w1085147994|Sharon Church|32.3843|-89.3005|||Lake|MS
-w1085147996|Hazel Church|32.3836|-89.2990|baptist||Lake|MS
+w1085147996|Hazel Church|32.3836|-89.2990|baptist|3175 Highway 489|Lake|MS|39092|(601) 775-3060|http://hazelbaptistchurch.placeweb.site
 w1085148167|Lake Church|32.3646|-89.3091|||Lake|MS
 w1085148296|Lake Holiness Church|32.3485|-89.3207|pentecostal||Lake|MS
 w1085148984|First Baptist Church|32.3447|-89.3267|baptist||Lake|MS
-w1085149240|Saint Mark Church|32.3034|-89.3500|||Lake|MS
+w1085149240|Saint Mark Church|32.3034|-89.3500|baptist|7445 Mudline Rd|Lake|MS|39092|(601) 775-0444
 w1085149843|Goodhope Church|32.3859|-89.3420|||Lake|MS
 w1085150054|Sharon Church|32.3906|-89.3578|||Lake|MS
-w1085150616|Pilgrim Branch Church|32.4906|-89.9232|||Gluckstadt|MS
-w1085397033|Open Bible Tabernacle|32.0422|-89.5133|||Raleigh|MS
+w1085150616|Pilgrim Branch Church|32.4906|-89.9232||4033 Highway 471|Gluckstadt|MS|39047|(601) 829-4140
+w1085397033|Open Bible Tabernacle|32.0422|-89.5133||Turner Chapel Rd|Raleigh|MS|39153|(601) 782-9996|https://open-bible-tabernacle-ms.hub.biz
 w1085397537|East Side Church|32.0352|-89.5067|||Raleigh|MS
 w1085405664|New Hope Baptist Church|32.9842|-89.7550|baptist||Sallis|MS
 w1085405946|Hill Springs Church|32.9932|-89.7195|||Sallis|MS
 w1085850321|Palestine Church|32.9819|-89.6595|||Kosciusko|MS
-w1086308138|Pine Grove Church|32.5709|-89.9234|||Canton|MS
+w1086308138|Pine Grove Church|32.5709|-89.9234|baptist|249 Pinegrove Rd|Canton|MS|39046|(601) 855-2060|http://www.thepinegrovemissionarybaptistchurch.com
 w1086315707|McDonald Church|32.6253|-89.6778|||Lena|MS
-w1086316007|Sweetwater Church|32.6135|-89.5802|||Lena|MS
+w1086316007|Sweetwater Church|32.6135|-89.5802|pentecostal|1498 Ealy Rd|Lena|MS|39094|(601) 654-3719
 w1086316863|Cash Church|32.5620|-89.5627|||Lena|MS
 w1086316965|Faith Baptist Church|32.5783|-89.5205|baptist||Walnut Grove|MS
 w1086317112|Union Ridge Church|32.5778|-89.5141|||Walnut Grove|MS
-w1086317323|Mount Olivett Church|32.5081|-89.5510|||Lena|MS
-w1086317342|Clifton Baptist Church|32.4687|-89.5704|baptist||Forest|MS
+w1086317323|Mount Olivett Church|32.5081|-89.5510|baptist|4340 Hillsboro-Ludlow Rd|Lena|MS|39074
+w1086317342|Clifton Baptist Church|32.4687|-89.5704|baptist|5034 Clifton-Hillsboro Rd|Forest|MS|39074|(601) 625-7833
 w1086317471|Macedonia Church|32.4740|-89.5959|||Forest|MS
 w1086318964|Allen Chapel|32.5421|-89.7517|||Lena|MS
 w1086319082|Holmes Church|32.5057|-89.7704|||Jackson|MS
-w1086319187|Eureka Church|32.5121|-89.7863|||Canton|MS
-w1086319242|Branch Church|32.4823|-89.7382|||Morton|MS
-w1086319577|Pleasant Gift Church|32.4893|-89.7324|||Lena|MS
-w1086319809|New Liberty Church|32.4341|-89.7119|||Morton|MS
+w1086319187|Eureka Church|32.5121|-89.7863|baptist|1221 Midway Rd|Canton|MS|39094|(601) 966-8665
+w1086319242|Branch Church|32.4823|-89.7382|baptist|3997 Measels Rd|Morton|MS|39117|(601) 732-8503|http://branchs.org
+w1086319577|Pleasant Gift Church|32.4893|-89.7324|baptist|865 Bilbro Rd|Lena|MS|39117|(601) 732-7191|https://pleasant-gift-mb-baptist-church-ms.hub.biz
+w1086319809|New Liberty Church|32.4341|-89.7119|baptist|191 Measels Rd|Morton|MS|39117|(601) 732-2255|https://get.tithe.ly/give-download-app
 w1086319832|Groveton Church|32.4305|-89.7111|||Morton|MS
 w1086319947|Pilgrim Rest Church|32.4377|-89.7297|||Morton|MS
-w1086320084|Leesburg Baptist Church|32.4395|-89.7549|baptist||Morton|MS
+w1086320084|Leesburg Baptist Church|32.4395|-89.7549|baptist|796 MS-481|Morton|MS|39117|(601) 854-5306|http://www.leesburgchurch.com/
 w1086320132|Church of Christ|32.4245|-89.7554|churchofchrist||Morton|MS
-w1086494882|Mount Zion Church|32.5628|-89.7091|||Lena|MS
+w1086494882|Mount Zion Church|32.5628|-89.7091|baptist|7179 MS-483|Lena|MS|39094|(256) 820-3931|https://www.mountzionbaptistchurch.net
 w1086495569|Greenleaf Church|32.5813|-89.7049|||Lena|MS
 w1086495706|New Home Church|32.5190|-89.6842|||Lena|MS
-w1086496231|Bethlehem Church|32.4567|-89.6579|||Morton|MS
-w1086501779|Cedar Grove Church|32.3523|-89.1886|||Newton|MS
-w1086501806|Saint Hill Church|32.3679|-89.1771|||Newton|MS
+w1086496231|Bethlehem Church|32.4567|-89.6579|baptist|8055 MS-13|Morton|MS|39117|(601) 732-8661|https://www.churchangel.com/church/Bethlehem-Baptist-Church-438034.htm
+w1086501779|Cedar Grove Church|32.3523|-89.1886|baptist|2548 Cedar Grove Rd|Newton|MS|39345|(601) 683-3627|http://www.cedargrovebc.co/
+w1086501806|Saint Hill Church|32.3679|-89.1771|||Newton|MS||(601) 683-6222
 w1086502273|Pine Bluff Church|32.3835|-89.1857|||Newton|MS
 w1086502507|Macedonia Church|32.4050|-89.1932|||Decatur|MS
-w1086503043|Pilgrim Rest Church|32.3985|-89.1680|||Decatur|MS
-w1086503353|Midway Church|32.3783|-89.1396|||Newton|MS
-w1086503467|Shiloh Church|32.3548|-89.1186|||Newton|MS
+w1086503043|Pilgrim Rest Church|32.3985|-89.1680||1554 Turkey Creek Rd|Decatur|MS|39327|(601) 683-7812
+w1086503353|Midway Church|32.3783|-89.1396|baptist|1876 Old Highway 15 Rd|Newton|MS|39345|(601) 934-9933|http://www.midwaybaptist.com/
+w1086503467|Shiloh Church|32.3548|-89.1186|baptist|1311 Shiloh Church Rd|Newton|MS|39345|(601) 683-6835|http://www.shilohmissionary.getwebnet.com
 w1086503681|Bethel Church|32.3305|-89.0469|||Hickory|MS
 w1086504665|Beulah Church|32.4788|-89.0169|||Decatur|MS
-w1086505188|Hopewell Church|32.5076|-89.0006|||Decatur|MS
+w1086505188|Hopewell Church|32.5076|-89.0006|baptist|7001 Hopewell Rd|Decatur|MS|39337|(601) 986-2468
 w1086644194|Big Rocky Mount Church|32.0054|-89.0797|||Heidelberg|MS
-w1087801944|Old Jerusalem Church|32.7759|-89.7036|||Carthage|MS
-w1087802058|New Jerusalem Church|32.7900|-89.7080|||Carthage|MS
-w1089789840|Pine Grove Church|32.6201|-89.0037|||Union|MS
+w1087801944|Old Jerusalem Church|32.7759|-89.7036||2845 Red Dog Rd|Carthage|MS|39051|(601) 298-9276
+w1087802058|New Jerusalem Church|32.7900|-89.7080|||Carthage|MS|39051
+w1089789840|Pine Grove Church|32.6201|-89.0037|baptist||Union|MS|39365|(601) 656-1919|https://www.springhillbc.com
 w1089791192|Cross Roads Church|32.6208|-89.0654|||Union|MS
-w1089791584|County Line Church|32.5875|-89.0737|||Union|MS
+w1089791584|County Line Church|32.5875|-89.0737|baptist|10661 MS-492|Union|MS|39365|(601) 774-9077
 w1089791738|Rock Branch Church|32.5448|-89.0849|||Union|MS
-w1089791911|Mount Zion Church|32.5187|-89.1146|||Union|MS
+w1089791911|Mount Zion Church|32.5187|-89.1146|ucc|20938 MS-15|Union|MS|39365|(601) 774-8382
 w1089792462|Sunny Hill Church|32.5021|-89.1026|||Decatur|MS
-w1091678573|New Hope Baptist Church|32.6408|-89.4785|baptist||Walnut Grove|MS
+w1091678573|New Hope Baptist Church|32.6408|-89.4785|baptist|4572 Starling Center Rd|Walnut Grove|MS|39189|(601) 988-3281|http://newhope-baptist.org
 w1091758637|Saint Johns Church|32.0146|-89.9122|||D'Lo|MS
 w1091758722|Bethany Church|32.0269|-89.8935|methodist||D'Lo|MS
-w1091758787|Campbell Creek Church|32.0166|-89.8689|||D'Lo|MS
-w1091758908|Rose Hill Church|32.0736|-89.8551|||Puckett|MS
-w1091759146|Cato Springs Baptist Church|32.0910|-89.8828|baptist||Puckett|MS
-w1091759621|Sylvarena Church|32.1294|-89.8237|||Puckett|MS
+w1091758787|Campbell Creek Church|32.0166|-89.8689||530 Campbell Creek Rd|D'Lo|MS|39114|(601) 845-7758
+w1091758908|Rose Hill Church|32.0736|-89.8551||159B Rose Hill Rd|Puckett|MS|39114|(601) 825-9088
+w1091759146|Cato Springs Baptist Church|32.0910|-89.8828|baptist||Puckett|MS|39042|(601) 825-6145
+w1091759621|Sylvarena Church|32.1294|-89.8237|baptist|1220 Johns Mayton Rd|Puckett|MS|39042|(601) 824-5109|http://www.sylvarenachurch.com
 w1091760763|New Mount Zion Church|32.1046|-89.7695|||Puckett|MS
-w1091760788|Union Baptist Church|32.1066|-89.7500|baptist||Puckett|MS
+w1091760788|Union Baptist Church|32.1066|-89.7500|baptist|1295 MS-13|Puckett|MS|39042|(601) 825-0116|http://www.unionbaptistwsnc.org
 w1091760857|Rock Bluff Church|32.1248|-89.7163|||Puckett|MS
 w1091761112|Bethel Church|32.1596|-89.7349|||Polkville|MS
-w1091761136|Waters Grove Church|32.1817|-89.7455|||Polkville|MS
-w1091762253|Concord Church|32.2203|-89.7389|||Polkville|MS
+w1091761136|Waters Grove Church|32.1817|-89.7455||754 Woodrow Martin Rd|Polkville|MS|39042|(601) 546-2945
+w1091762253|Concord Church|32.2203|-89.7389|baptist|555 Concord Rd|Polkville|MS|39145|(601) 546-2413
 w1091762438|Homestead Church|32.2222|-89.7148|||Polkville|MS
 w1091765543|Cooperville Baptist Church|32.2405|-89.7119|baptist||Polkville|MS
-w1091765948|Mount Olive Church|32.2687|-89.6885|||Polkville|MS
-w1091766335|Springfield Church|32.2673|-89.6573|||Polkville|MS
-w1091766377|Independence Church|32.2810|-89.6562|||Morton|MS
-w1091767763|Church of God|32.3303|-89.6657|pentecostal||Morton|MS
-w1091770187|Pleasant Hill Church|32.3272|-89.6613|||Morton|MS
-w1091771117|First Baptist Church|32.3513|-89.6585|baptist||Morton|MS
-w1091771118|First United Methodist Church|32.3521|-89.6592|methodist||Morton|MS
-w1091772893|North Morton Baptist Church|32.3624|-89.6528|baptist||Morton|MS
-w1091773636|Two Mile Church|32.3677|-89.6793|||Morton|MS
-w1091773705|Holy Hill Church|32.3609|-89.6709|||Morton|MS
-w1091773739|Mount Carmel Church|32.3728|-89.6850|||Morton|MS
+w1091765948|Mount Olive Church|32.2687|-89.6885||6199 MS-13|Polkville|MS|39117
+w1091766335|Springfield Church|32.2673|-89.6573|baptist|3285 Springfield Rd|Polkville|MS|39117|(601) 732-6673|https://springfieldbcmorton.churchtrac.com/
+w1091766377|Independence Church|32.2810|-89.6562|methodist|1213 Independence Rd|Morton|MS|39117|(601) 697-4732
+w1091767763|Church of God|32.3303|-89.6657|pentecostal|431 Old Highway 13 S|Morton|MS|39117|(601) 732-7008|http://mortoncog.com/
+w1091770187|Pleasant Hill Church|32.3272|-89.6613|baptist|100 Pleasant Hill Rd|Morton|MS|39117|(601) 732-2175
+w1091771117|First Baptist Church|32.3513|-89.6585|baptist|80 Church St|Morton|MS|39117|(601) 732-8941|http://fbcmortonms.org/
+w1091771118|First United Methodist Church|32.3521|-89.6592|methodist|29 S 2nd St|Morton|MS|39117|(601) 732-6124|http://www.mortonumc-ms.org/
+w1091772893|North Morton Baptist Church|32.3624|-89.6528|baptist|741 Morris Tullos Dr|Morton|MS|39117|(601) 732-2900|http://northmortonbaptistchurch.weebly.com
+w1091773636|Two Mile Church|32.3677|-89.6793||109 L G Sessums Rd|Morton|MS|39117
+w1091773705|Holy Hill Church|32.3609|-89.6709||211 Sanctified Rd|Morton|MS|39117|(601) 732-8847|https://www.mapquest.com/.../greater-holy-hill-284661670
+w1091773739|Mount Carmel Church|32.3728|-89.6850|baptist|MS-481|Morton|MS|39117|(601) 732-2411
 w1093466828|Galilee Church|32.0500|-89.7348|||Puckett|MS
 w1093467082|White Oak Church|32.0703|-89.6881|baptist||Puckett|MS
 w1093467423|Sardis Church|32.1204|-89.6480|||Polkville|MS
 w1093467507|Pleasant Hill Church|32.0122|-89.6370|||Raleigh|MS
 w1093467529|Crossroads Church|32.0237|-89.6117|||Raleigh|MS
-w1093467631|Salem Church|32.0154|-89.5888|||Raleigh|MS
+w1093467631|Salem Church|32.0154|-89.5888|baptist||Raleigh|MS|39153|(601) 269-3699
 w1093468605|Goodwater Church|32.1421|-89.5027|||Raleigh|MS
 w1093469208|Lorena Church|32.1914|-89.5059|||Forest|MS
 w1093469269|Union Grove Church|32.1877|-89.4796|||Forest|MS
 w1093469332|Mount Carmel Church|32.1736|-89.4584|||Forest|MS
 w1093469362|Carr Church|32.2054|-89.4073|||Forest|MS
-w1093469390|Galilee Church|32.2334|-89.3845|||Forest|MS
+w1093469390|Galilee Church|32.2334|-89.3845||208 Bessie Rd|Forest|MS|39092
 w1093469485|Pleasant Valley Church|32.2677|-89.3794|||Forest|MS
 w1093469526|Oak Grove Church|32.3050|-89.3983|||Forest|MS
-w1093469664|High Hill Church|32.2922|-89.4359|||Forest|MS
+w1093469664|High Hill Church|32.2922|-89.4359|methodist|6316 Highway 501 South|Forest|MS|39092
 w1093469697|Green Grove Church|32.2578|-89.4663|||Forest|MS
 w1093469748|Mars Hill Church|32.2966|-89.4906|||Forest|MS
-w1093470004|New Bethel Church|32.3467|-89.4738|||Forest|MS
-w1093470696|Assembly of God Church|32.3678|-89.4743|pentecostal||Forest|MS
+w1093470004|New Bethel Church|32.3467|-89.4738||101 Fountain Rd|Forest|MS|39074|(601) 469-2419
+w1093470696|Assembly of God Church|32.3678|-89.4743|pentecostal|309 N Banks St|Forest|MS|39074|(769) 274-6084
 w1093470792|Calvary Baptist Church|32.3697|-89.4769|baptist||Forest|MS
 w1093470809|Covenant Presbyterian Church|32.3719|-89.4843|presbyterian||Forest|MS
-w1094964125|Sunrise Church|32.7717|-89.4403|baptist||Carthage|MS
+w1094964125|Sunrise Church|32.7717|-89.4403|baptist|353 Midway Rd|Carthage|MS|39051|(601) 298-9977|https://www.sunrisebaptistcarthage.com/
 w1101576961|Old Pearl Valley Church|32.8655|-89.1791|||Pearl River|MS
 w1101576967|Pearl Valley Church|32.8669|-89.1716|||Pearl River|MS
 w1101577152|Macedonia Church|32.8828|-89.1865|||Pearl River|MS
 w1101577296|Sand Hill Church|32.9013|-89.2083|||Pearl River|MS
-w1101577840|Mars Hill Church|32.9410|-89.2538|||Pearl River|MS
+w1101577840|Mars Hill Church|32.9410|-89.2538||3116 Mars Hill Rd|Pearl River|MS|39350|(662) 724-4164
 w1101578528|Smallwood Church|32.9884|-89.2752|||Pearl River|MS
-w1199441667|Rocky Point Baptist Church|32.9143|-89.4761|baptist||Kosciusko|MS
+w1199441667|Rocky Point Baptist Church|32.9143|-89.4761|baptist|4005 Rocky Point Rd|Kosciusko|MS|39051|(601) 249-7207|http://rpbcleake.com/
 w1229185555|Seneasha Church|32.9338|-89.8323|||Goodman|MS
 w1259587987|Rock Hill Church|32.1028|-89.9854|||Braxton|MS
 w1271301676|Mount Pisgah Church|32.4752|-89.8669|||Jackson|MS
 w1307767556|Sims Chapel|32.6537|-89.9829|||Canton|MS
-w1317454921|Pearl Hill Church|32.7935|-89.4055|||Carthage|MS
+w1317454921|Pearl Hill Church|32.7935|-89.4055||351 Pearl Hill Rd|Carthage|MS|39051
 w1317455395|New Canaan Church|32.7809|-89.2753|||Pearl River|MS
 w1347689863|Reformation Cumberland Presbyterian Church|32.8184|-89.4872|presbyterian||Carthage|MS
-w1456908685|Braxton Baptist Church|32.0262|-89.9707|baptist||Braxton|MS
+w1456908685|Braxton Baptist Church|32.0262|-89.9707|baptist||Braxton|MS|||https://www.yellowpages.com/braxton-ms/first-baptist-church
 w1491136252|Pleasant Hill Missionary Baptist Church|32.8243|-89.8601|baptist|244 Cook Cobb Road|Pickens|MS
-w1492059521|Hope Baptist Church|32.7492|-89.2451|baptist||Pearl River|MS
-w1493574702|Pleasant Grove Church|32.8518|-89.5403|||Carthage|MS
-w1561499948|Greenwood Church|32.7163|-89.7135|||Carthage|MS
-w191001055|Meadow Grove Baptist Church|32.2470|-89.9568|baptist||Brandon|MS
+w1492059521|Hope Baptist Church|32.7492|-89.2451|baptist|13001 MS-488|Pearl River|MS|39350|(601) 416-8367|http://hopebaptistchurch14.placeweb.site/
+w1493574702|Pleasant Grove Church|32.8518|-89.5403||6602 Pleasant Grove Rd|Carthage|MS|39051|(601) 267-9980|http://www.PleasantGrove.info/
+w1561499948|Greenwood Church|32.7163|-89.7135||698 Greenwood Chapel Rd|Carthage|MS|39051|(601) 267-5007|http://www.umc.org
+w191001055|Meadow Grove Baptist Church|32.2470|-89.9568|baptist|3221 Louis Wilson Dr|Brandon|MS|39042|(601) 825-5704|https://linktr.ee/meadowgrove
 w296684882|Hopewell Church|32.0481|-89.3698|||Sylvarena|MS
-w333877484|Pinelake Church|32.3675|-89.9769|||Brandon|MS
-w380429592|Louin Baptist Church|32.0697|-89.2604|baptist||Louin|MS
-w430273713|Brandon Presbyterian Church|32.2716|-89.9888|presbyterian|College Street|Brandon|MS|39042
-w430275548|Rock Star Baptist Church|32.2738|-89.9912|baptist|303 Tamberlin Street|Brandon|MS|39042
+w333877484|Pinelake Church|32.3675|-89.9769||6071 MS-25|Brandon|MS|39047|(601) 829-4500|https://www.pinelake.org/
+w380429592|Louin Baptist Church|32.0697|-89.2604|baptist|75 County Road 1539|Louin|MS|39338|(601) 739-3477
+w430273713|Brandon Presbyterian Church|32.2716|-89.9888|presbyterian|College Street|Brandon|MS|39042|(601) 825-5259|http://www.brandonpres.com/
+w430275548|Rock Star Baptist Church|32.2738|-89.9912|baptist|303 Tamberlin Street|Brandon|MS|39042|(601) 825-2560|http://www.rockstarchurch.org/
 w481717150|Thomastown Christian Church|32.8658|-89.6686|||Carthage|MS
-w512400750|First United Methodist Church of Brandon|32.2722|-89.9859|methodist|205 Mary Ann Drive|Brandon|MS|39042
-w512676926|First Baptist Church of Brandon|32.2706|-89.9887|baptist|309 South College Street|Brandon|MS|39042
-w607787443|Oakdale Baptist Church|32.3532|-89.9705|baptist|1872 Hwy 471|Brandon|MS|39047
-w656386340|Forest Baptist Church|32.3616|-89.4704|baptist||Forest|MS
-w656386355|Forest Methodist Church|32.3630|-89.4698|methodist||Forest|MS
-w656613486|Forest Presbyterian Church|32.3620|-89.4721|presbyterian||Forest|MS
-w657746456|First Baptist Church|32.3207|-89.1597|baptist||Newton|MS
-w657845569|Morning Star Baptist Church|32.3152|-89.1573|baptist||Newton|MS
+w512400750|First United Methodist Church of Brandon|32.2722|-89.9859|methodist|205 Mary Ann Drive|Brandon|MS|39042|(601) 825-5958|http://www.brandonfirstmethodist.org/
+w512676926|First Baptist Church of Brandon|32.2706|-89.9887|baptist|309 South College Street|Brandon|MS|39042|(601) 825-6766|http://www.fbcbrandon.com
+w607787443|Oakdale Baptist Church|32.3532|-89.9705|baptist|1872 Hwy 471|Brandon|MS|39047|(601) 829-1360
+w656386340|Forest Baptist Church|32.3616|-89.4704|baptist|439 E 1st St|Forest|MS|39074|(601) 469-2206|https://forestbaptistchurch.net/
+w656386355|Forest Methodist Church|32.3630|-89.4698|methodist|501 E 3rd St|Forest|MS|39074|(601) 469-2604|https://forestumc.org/
+w656613486|Forest Presbyterian Church|32.3620|-89.4721|presbyterian|337 E First St|Forest|MS|39074|(601) 469-2235|http://www.forestpca.org/
+w657746456|First Baptist Church|32.3207|-89.1597|baptist|307 E Church St|Newton|MS|39345|(601) 683-2066|http://fbnewton.org/
+w657845569|Morning Star Baptist Church|32.3152|-89.1573|baptist|100 4th Ave|Newton|MS|39345|(601) 683-6773
 w680952693|Mount Nebo Church|32.0983|-89.4324|||Sylvarena|MS
 w708607024|Saint Michael Catholic Church|32.0334|-89.0396|catholic|1823 MS 503|Paulding|MS|39348|(601) 469-1916
 w708628690|New Hayes Chapel House of Worship|32.0346|-89.0369||1856 MS 503|Paulding|MS|39348
-w711374200|William Chapel United Methodist Church|32.0093|-89.0135|methodist|1345 MS 503|Vossburg|MS|39366|(601) 787-3010
-w823133853|Lone Pine Church|32.5414|-89.7872|||Canton|MS
+w711374200|William Chapel United Methodist Church|32.0093|-89.0135|methodist|1345 MS 503|Vossburg|MS|39366|(601) 787-3010|http://pauldingcharge.com/
+w823133853|Lone Pine Church|32.5414|-89.7872||527 Lone Pine Church Rd|Canton|MS|39145|(601) 854-7400
 w823145298|Evergreen United Methodist Church|32.3169|-89.9278|methodist||Brandon|MS
-w836240767|Antioch Church|32.1784|-89.7813|baptist||Polkville|MS
-w990990499|Midway Baptist Church|32.8081|-89.4406|baptist||Carthage|MS
-w992950909|Saint Anne Catholic Church|32.7479|-89.5367|catholic|207 Red Dog Road|Carthage|MS|39051|(601) 267-7190
+w836240767|Antioch Church|32.1784|-89.7813|baptist|2350 MS-43|Polkville|MS|39042|(601) 546-2464
+w990990499|Midway Baptist Church|32.8081|-89.4406|baptist|3142 Midway Rd|Carthage|MS|39051|(601) 253-6265
+w992950909|Saint Anne Catholic Church|32.7479|-89.5367|catholic|207 Red Dog Road|Carthage|MS|39051|(601) 267-7190|http://www.jacksondiocese.org

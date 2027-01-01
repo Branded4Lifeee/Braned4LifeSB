@@ -2,26 +2,65 @@ n357579705|Salt Creek Church|33.5807|-104.5201|||Roswell|NM
 n357580280|Shady Grove Church|33.3664|-104.4611|||Roswell|NM
 n357606510|Victory Temple PCG|33.3930|-104.5171||South Stanton Avenue|Roswell|NM|88201
 n357606866|First Church of the Nazarene|33.1151|-104.3271|nazarene||Hagerman|NM
-n357606869|Westside Church of Christ|33.1973|-104.3730|churchofchrist||Dexter|NM
-n357606906|Eastside Church of Christ|33.1973|-104.3730|churchofchrist||Dexter|NM
+n357606869|Westside Church of Christ|33.1973|-104.3730|churchofchrist|301 E 2nd St|Dexter|NM|88230|(575) 734-5855|http://www.eastsidechurchofchrist.us/
+n357606906|Eastside Church of Christ|33.1973|-104.3730|churchofchrist|301 E 2nd St|Dexter|NM|88230|(575) 734-5855|https://www.churchunion.us/company-st-eusebius-catholic-church-in-east-brady-pa-8320
 n357607162|Christ Light Ministry|33.3532|-104.4855|||Roswell|NM
 n357607989|Primera Iglesia Bautista|33.1973|-104.3730|baptist||Dexter|NM||||||es
-n357611191|First Presbyterian Church|33.1946|-104.3711|presbyterian||Dexter|NM
+n357611191|First Presbyterian Church|33.1946|-104.3711|presbyterian|201 W 5th St|Dexter|NM|88230|(575) 734-5797|http://www.fpcdexter.org/
 n357611195|Church of Christ|33.1954|-104.3741|churchofchrist||Dexter|NM
 n357611198|First Methodist Church|33.1957|-104.3718|methodist||Dexter|NM
 n357613816|Full Gospel Mission|33.1150|-104.3271|pentecostal||Hagerman|NM
 n357613820|Spanish Church of Christ|33.1151|-104.3271|churchofchrist||Hagerman|NM
 n357613823|Church of Christ|33.1151|-104.3270|churchofchrist||Hagerman|NM
-n357613826|First Baptist Church|33.1150|-104.3269|baptist||Hagerman|NM
+n357613826|First Baptist Church|33.1150|-104.3269|baptist|200 N Cambridge Ave|Hagerman|NM|88232|(575) 752-3228
 n357613829|Seventh Day Adventist Church|33.1149|-104.3271|adventist||Hagerman|NM
-n357613832|First United Methodist Church|33.1149|-104.3271|methodist||Hagerman|NM
+n357613832|First United Methodist Church|33.1149|-104.3271|methodist|221 Cambridge Ave|Hagerman|NM|88232|(575) 752-3578|http://www.umc.org
 n357613835|First Assembly of God Church|33.1150|-104.3271|pentecostal||Hagerman|NM
 n357613837|First Baptist Church|33.1973|-104.3730|baptist||Dexter|NM
 n357613840|Midway Baptist Church|33.1973|-104.3730|baptist||Dexter|NM
 n357613843|Assembly of God Church|33.1150|-104.3271|pentecostal||Hagerman|NM
-n3708927071|St. Mark's Lutheran Chruch|33.4319|-104.5224|lutheran||Roswell|NM
-n3738657542|Trinity United Methodist Church|33.3765|-104.5354|methodist||Roswell|NM
-n3738675538|Seventh Day Adventist Church|33.3581|-104.5359|adventist||Roswell|NM
+n3708927071|St. Mark's Lutheran Chruch|33.4319|-104.5224|lutheran|2911 N Main St|Roswell|NM|88201|(575) 623-0519|https://youtube.com/@stmarkslutheran9877
+n3738657542|Trinity United Methodist Church|33.3765|-104.5354|methodist|1413 S Union Ave|Roswell|NM|88203|(575) 622-0119|http://www.trinityroswell.com/
+n3738675538|Seventh Day Adventist Church|33.3581|-104.5359|adventist|2915 S Union Ave|Roswell|NM|88203|(575) 623-4636|https://roswellenglishnm.adventistchurch.org/
+o122892899120460|New Covenant Fellowship Church Of God|33.3799|-104.5460|pentecostal|1601 W McGaffey St|Roswell|NM|88203||http://www.ncfroswell.com
+o125768535452217|AFWC Apostolic Family Worship Center|33.4051|-104.5357|pentecostal|1103 N Union Ave|Roswell|NM|88201|(575) 622-1090
+o131212853580669|Highland Baptist Church|33.3664|-104.5279|baptist|2001 S Lea Ave|Roswell|NM|88203|(575) 622-9980|http://www.highlandbaptistchurch.lbu.com
+o132796585169158|First Assembly of God|33.4225|-104.5389|pentecostal|1224 W Country Club Rd|Roswell|NM|88201|(575) 622-2171|http://www.ag.org/
+o13822003434340|Friendship Missionary Baptist Church|33.3783|-104.5118|baptist|1220 S Johnson Rd|Roswell|NM|88203|(575) 623-6484
+o142679076974946|315 Kids Church|33.4186|-104.5603||2200 N Sycamore Ave|Roswell|NM|88201|(575) 623-4110|https://www.christschurchroswell.com/
+o153769189310789|Ave Maria Center|33.3870|-104.5178||401 E Bland St|Roswell|NM|88203|(575) 622-3531|http://www.ave-maria.com
+o168043714447590|Ware Tabernacle Baptist Church|33.3855|-104.5107|baptist|900 E Deming St|Roswell|NM|88203|(575) 622-0546
+o171834275132055|Victory Outreach Roswell|33.3908|-104.5587||2529 W Alameda St|Roswell|NM|88203|(575) 363-6008|http://voroswell.churchcenter.com/
+o175049780774749|Apostolic Assembly of the faith in Christ Jesus|33.4140|-104.5304|pentecostal|1721 N Maryland Ave|Roswell|NM|88201|(575) 910-1298|http://www.apostolicassembly.org/
+o182602718772491|One Tree Cowboy Fellowship|33.3652|-104.5035||1403 E Poe St|Roswell|NM|88203|(575) 910-1782|http://onetreecowboyfellowship.com/
+o197662694983336|Midway Assembly of God Church|33.2992|-104.4575|pentecostal|63 Yakima Rd|Dexter|NM|88230|(575) 347-5309|http://www.midwayaog.org
+o198643875704453|Light Of The World Church|33.3952|-104.5151||514 E 3rd St|Roswell|NM|88201|(575) 623-2683
+o203778661351196|Grace Community Church|33.4317|-104.5355|nondenom|935 W Mescalero Rd|Roswell|NM|88201|(575) 623-5438|http://www.roswellgrace.com/
+o204247302454895|Iglesia Vision Celestial|33.3780|-104.5140||509 E Wildy St|Roswell|NM|88203|||||es
+o211984604788102|Jefferson Street Methodist Church|33.8305|-104.4422|methodist|511 Jefferson Street|Natchez|MS|39120|(601) 442-3795|http://jeffersonstreetchurch.org/
+o220953723299427|Immanuel Church Of God In Christ|33.4036|-104.5363|pentecostal|1002 N Union Ave|Roswell|NM|88201|(575) 624-0105|http://www.cogicnm.org/site/cpage.asp
+o222720494072343|New Birth Ministries|33.3724|-104.5201||114 E Hobbs St|Roswell|NM|88203
+o230538788884803|Hope Family Church of God|33.3966|-104.5638|pentecostal|2803 W 4th St|Roswell|NM|88201|(575) 622-4210|http://thehopecenterupci.com/
+o233824987286309|Redeemer Lutheran Church|33.4245|-104.5517|lutheran|2525 N Spruce Ave|Roswell|NM|88201|(575) 627-7157|http://redeemerfl.com
+o236106679477952|Vanguard Reformed Church of Roswell|33.3765|-104.5352|reformed|1413 S Union Ave|Roswell|NM|88203|(575) 302-6123|http://reformedroswell.com/
+o240391665286129|Berrendo Baptist Church|33.4385|-104.5285|baptist|401 W Berrendo Rd|Roswell|NM|88201|(575) 622-1372|http://www.berrendobaptistchurch.org/
+o250084053032132|New Life Church of Roswell|33.3867|-104.5513||1800 W Bland St|Roswell|NM|88203|(575) 622-2989|http://newlife-roswell.org/
+o268380949637324|Iglesia Apostolica de la Fe en Cristo Jesus|33.3613|-104.5366|pentecostal|2600 S Union|Roswell|NM|88203|(575) 291-9342|https://www.iafcj.org|||es
+o270659132294465|Faith Worship Center|33.3603|-104.5366||2600 S Union Ave|Roswell|NM|88203|(575) 623-3916
+o273941387742913|Church Of Christ|33.3919|-104.5365|churchofchrist|W Walnut St|Roswell|NM|88203
+o280869959112683|NCF Roswell|33.3797|-104.5460||1601 W McGaffey St|Roswell|NM|88203|(817) 458-2328
+o29159607122942|Iglesia Cristiana Torre Fuerte Pentecostes|33.3864|-104.5906|pentecostal|507 S Spencer Ave|Roswell|NM|88203|(575) 386-9888||||es
+o36083612211519|Calvary Baptist Church|33.3912|-104.5372|baptist|1009 W Alameda St|Roswell|NM|88203|(575) 622-2553|http://cbcroswell.com/
+o4482752705150|Mountain View Baptist Church|33.3358|-104.5193|baptist|206 E Charleston Rd|Roswell|NM|88203|(575) 622-1019|http://www.mtviewbaptistchurch.com
+o56642444155867|Gateway Church International|33.4163|-104.5607||1900 N Sycamore Ave|Roswell|NM|88201|(575) 623-8670|http://gatewaychurchroswell.com/
+o59800685335690|Roswell Gospel Assembly Church|33.3511|-104.5139||429 E Brasher Rd|Roswell|NM|88203|(575) 622-2182
+o64797015716286|First Spanish Assembly of God|33.3787|-104.5144|pentecostal|1305 S Garden Ave|Roswell|NM|88203|(575) 625-0885|https://www.firstassemblyspanish.com
+o65636961640853|Midway Baptist Church|33.2928|-104.4484|baptist|134 Yakima Rd|Dexter|NM|88230|(575) 347-2909
+o66217750391096|Messianic Outreach Ministries Roswell|33.3928|-104.5410||101 S Sunset Ave|Roswell|NM|88203|(575) 627-5470|http://comor88203.wixsite.com/christianoutreachnm
+o8528410178283|Trinidad Community Baptist Church|33.3927|-104.5486|baptist|1707 W Juniper St|Roswell|NM|88203|(575) 622-2762
+o92441137734978|Country Club Church of Christ|33.4228|-104.5330|churchofchrist|700 W Country Club Rd|Roswell|NM|88201||https://www.ccrcoc.com/contact-prayer
+o93430375292512|Waymaker Church|33.3918|-104.5421||202 S Sunset Ave|Roswell|NM|88203|(575) 627-9190|http://waymakerchurch.org/
+o95588109947789|Redeemer Christian Fellowship|33.4376|-104.5356||900 W Berrendo Rd|Roswell|NM|88201|(575) 627-2008|http://www.redeemerchristianfellowship.org/
 w1033322412|Immaculate Conception Catholic Church|33.1913|-104.3758|catholic|400 6th Street|Dexter|NM|88230|(575) 734-5478|https://dexterimmaculate.org/
 w1033323946|Assumption Catholic Church|33.4301|-104.5282|catholic|2808 North Kentucky|Roswell|NM|88201|(575) 622-9895|https://www.assumption-roswell.org/
 w297954131|Our Lady of Guadalupe Chapel|33.4181|-104.5101|catholic||Roswell|NM
@@ -38,12 +77,12 @@ w368406929|Tabernacle Baptist Church|33.4049|-104.5241|baptist|115 West 11th Str
 w368406934|First Baptist Church|33.3982|-104.5267|baptist|500 North Pennsylvania Avenue|Roswell|NM|88201|(575) 623-2640|https://www.fbcroswell.org/
 w368543641|First Presbyterian Church|33.3951|-104.5281|presbyterian|400 West 3rd Street|Roswell|NM|88201|(575) 622-4910|http://fpcroswell.com/
 w368544471|First United Methodist Church|33.3950|-104.5265|methodist|200 North Pennsylvania Avenue|Roswell|NM|88201|(575) 622-1881|https://fumc-roswell.org/
-w368846433|First Church of the Nazarene|33.3985|-104.5579|nazarene|501 North Sycamore Avenue|Roswell|NM|88201|(575) 624-2614
+w368846433|First Church of the Nazarene|33.3985|-104.5579|nazarene|501 North Sycamore Avenue|Roswell|NM|88201|(575) 624-2614|https://www.ros1naz.org/
 w368846746|Westminster Presbyterian Church|33.3966|-104.5629|presbyterian|2801 West 4th Street|Roswell|NM|88201|(575) 622-2801|https://www.wpcroswell.org/
 w368847613|Calvary Chapel of Roswell|33.3965|-104.5647|nondenom|2901 West 4th Street|Roswell|NM|88201|(575) 623-8072|https://www.calvaryroswell.com/
 w369036030|First United Pentecostal Church|33.3872|-104.5427|pentecostal|602 South Mississippi Avenue|Roswell|NM|88203|(575) 622-1947
 w369200388|Iglesia La Luz Del Mundo|33.3951|-104.5134|other|211 North Garden Avenue|Roswell|NM|88201|(575) 624-8528|http://www.lldmusa.org/|||es
-w369204707|Iglesia Bautista Hispana El Cavario|33.3896|-104.5149|baptist|600 East Tilden Street|Roswell|NM|88201|(575) 623-8135||||es
+w369204707|Iglesia Bautista Hispana El Cavario|33.3896|-104.5149|baptist|600 East Tilden Street|Roswell|NM|88201|(575) 623-8135|https://kd027089.wixsite.com/iglesiaelcalvario|||es
 w369209921|Rivers of Life Outreach|33.3865|-104.5179||400 East Bland Street|Roswell|NM|88203|(575) 627-0668
 w369217099|Mount Gilead Baptist Church|33.3832|-104.5141|baptist|700 East Summit Street|Roswell|NM|88203|(575) 622-4767
 w369316756|Iglesia De Cristo Fiel|33.4012|-104.5316||801 North Washington Avenue|Roswell|NM|88201|||||es
@@ -52,6 +91,6 @@ w369617769|Saint Peter Catholic Church|33.3854|-104.5223|catholic|100 East Demin
 w369625443|Upper Room|33.3827|-104.5205||South Virginia Ave & East Van Buren Street|Roswell|NM|88203
 w369628386|Temple Betal Assembly of God|33.3810|-104.5189|pentecostal|221 East Jefferson Street|Roswell|NM|88203|(575) 623-6852
 w370133657|Neighborhood Church of the Nazarene|33.3819|-104.5288|nazarene|1019 South Lea Avenue|Roswell|NM|88203|(575) 623-0201|https://www.facebook.com/Neighborhood-Church-of-the-Nazarene-413764075401191/timeline/
-w715987047|Compass Church|33.3749|-104.5238||1512 South Main Street|Roswell|NM|88203
+w715987047|Compass Church|33.3749|-104.5238||1512 South Main Street|Roswell|NM|88203|(575) 622-4426
 w715987048|Redeemer Christian Fellowship|33.3759|-104.5242||1500 South Main Street|Roswell|NM|88203
-w716941056|Adventure Bible Church|33.3681|-104.5225|nondenom|1905 South Main Street|Roswell|NM|88203
+w716941056|Adventure Bible Church|33.3681|-104.5225|nondenom|1905 South Main Street|Roswell|NM|88203|(575) 704-0555|http://www.adventurechurchroswell.org/

@@ -1,22 +1,22 @@
 n10536949502|Oak Chapel|38.7817|-82.7594|||South Webster|OH
 n10536953200|Forest Hill Chapel|38.7790|-82.7617|||South Webster|OH
 n10536953202|Alpha Chapel|38.7777|-82.7602|||South Webster|OH
-n11488294356|Sacred Heart Catholic Church|38.4091|-82.4897|catholic||Huntington|WV||(304) 429-4318|http://shcchwv.com/
-n12478429447|Beulah Baptist Church|38.4539|-82.3270|baptist||Rome|OH|||https://www.ourbeulah.com
+n11488294356|Sacred Heart Catholic Church|38.4091|-82.4897|catholic|2015 Adams Ave|Huntington|WV|25704|(304) 429-4318|http://shcchwv.com/
+n12478429447|Beulah Baptist Church|38.4539|-82.3270|baptist|20 Township Road 1087|Rome|OH|45669|(304) 633-8011|https://www.ourbeulah.com
 n12692138006|Church of Jack|38.4018|-82.4233|||Huntington|WV
 n12692138008|Church of Gus|38.4019|-82.4235|||Huntington|WV
 n12692138009|Church of Bit|38.4017|-82.4235|||Huntington|WV
 n13624063778|Oak Hill Baptist Church|38.5068|-82.2913|baptist|7441 Oak Hill Road|Ona|WV|25545
-n14095917178|Legacy Ashland|38.4781|-82.6381|baptist||Ashland|KY
-n14484940321|Harmony Church|38.2591|-82.4497|||Wayne|WV
-n1711345719|Hurricane First Church of the Nazarene|38.4175|-82.0443|nazarene||Culloden|WV
+n14095917178|Legacy Ashland|38.4781|-82.6381|baptist|1701 Winchester Ave|Ashland|KY|41101|(606) 324-3100|http://legacyashland.com/
+n14484940321|Harmony Church|38.2591|-82.4497|baptist|7045 Route 152|Wayne|WV|25570|(304) 412-8897
+n1711345719|Hurricane First Church of the Nazarene|38.4175|-82.0443|nazarene|358 US-60|Culloden|WV|25510|(304) 562-5930|http://hurricanenaz.com/
 n2421404961|Wyoma Pentecostal Church|38.7633|-82.1289|pentecostal||Point Pleasant|WV
-n2496338829|Grayson Freewill Baptist Church|38.3337|-82.9002|baptist|E US Highway 60|Grayson|KY|41143
-n2932362415|Woodland Chapel Freewill Baptist Church|38.5781|-82.6386|baptist||Ironton|OH
+n2496338829|Grayson Freewill Baptist Church|38.3337|-82.9002|baptist|E US Highway 60|Grayson|KY|41143|(606) 474-0026
+n2932362415|Woodland Chapel Freewill Baptist Church|38.5781|-82.6386|baptist|116 Township Road 108|Ironton|OH|45638||https://www.woodlandchristianchurch.org/home.html
 n356514971|Aarons Creek Church|38.1187|-82.1396|||Hamlin|WV
-n356515072|Antioch Church|38.4081|-82.2174|||Barboursville|WV
+n356515072|Antioch Church|38.4081|-82.2174|baptist|523 Little Fudges Creek Rd|Barboursville|WV|25545|(304) 743-3485|https://www.churchonthecreek.org/
 n356515115|Atenville Church|38.0640|-82.1596|||Chapmanville|WV
-n356515194|Ball Creek Church|38.4059|-82.0637|||Culloden|WV
+n356515194|Ball Creek Church|38.4059|-82.0637||2 Creekside Dr|Culloden|WV|25510
 n356515217|Barker Ridge Church|38.5048|-82.2040|||Milton|WV
 n356515244|Bartram Chapel|38.1026|-82.5671|||Louisa|WV
 n356515275|Bear Branch Church|38.1279|-82.0193|||Hamlin|WV
@@ -26,13 +26,13 @@ n356515312|Beech Fork Church|38.1973|-82.2871|||Wayne|WV
 n356515316|Beech Grove Church|38.0104|-82.3063|||Wayne|WV
 n356515390|Bethany Church|38.4331|-82.0774|||Culloden|WV
 n356515406|Bethel Church|38.3790|-82.2029|||Barboursville|WV
-n356515440|Bethesda United Methodist Church|38.4298|-82.1943|methodist||Milton|WV
+n356515440|Bethesda United Methodist Church|38.4298|-82.1943|methodist|118 Co Rd 60/92|Milton|WV|25545|(304) 743-5074|http://www.bethesdamethodist.org/
 n356515450|Beulah Ann Church|38.4537|-82.2085|||Milton|WV
-n356515451|Beulah Chapel|38.4176|-82.1910|||Milton|WV
+n356515451|Beulah Chapel|38.4176|-82.1910|baptist||Milton|WV|25545
 n356515454|Beulah Church|38.3651|-82.4507|||Huntington|WV
-n356515494|Big Creek Church|38.2726|-82.4607|||Wayne|WV
+n356515494|Big Creek Church|38.2726|-82.4607|baptist|286 Big Creek Rd|Wayne|WV|25570|(304) 522-1261|https://www.kjvchurches.com/churches/united-states/west-virginia/wayne/big-creek-missionary-baptist-church
 n356515507|Big Laurel Church|38.2145|-82.0849|||Hamlin|WV
-n356515634|Bowen Ridge Church|38.3381|-82.3482|||Huntington|WV
+n356515634|Bowen Ridge Church|38.3381|-82.3482||4759 Green Valley Rd|Huntington|WV|25701|(304) 529-4855
 n356515728|Bryan Chapel|38.4918|-82.1693|||Milton|WV
 n356515753|Buffalo Church|38.3190|-82.1501|||Hamlin|WV
 n356515762|Buffalo Valley Church|38.3259|-82.5193|||Huntington|WV
@@ -45,19 +45,19 @@ n356516144|College Hill Church|38.7679|-82.0940|||Point Pleasant|WV
 n356516159|Comfort Church|38.1406|-82.4068|||Wayne|WV
 n356516160|Community Chapel|38.1909|-82.5840|||Louisa|WV
 n356516241|Cove Chapel|38.0879|-82.2754|||Wayne|WV
-n356516322|Cyrus Creek Church|38.4006|-82.2407|||Barboursville|WV
+n356516322|Cyrus Creek Church|38.4006|-82.2407|baptist|3544 Cyrus Creek Rd|Barboursville|WV|25504
 n356516357|Davis Chapel|38.3309|-82.3371|||Huntington|WV
 n356516432|Dock Creek Church|38.3390|-82.5752|||Kenova|WV
 n356516539|East Fork Church|38.0729|-82.1657|||Hamlin|WV
-n356516541|East Lynn Church|38.1773|-82.3726|||Wayne|WV
+n356516541|East Lynn Church|38.1773|-82.3726|pentecostal|790 L Fk Millers Cr-Little Lynn Creek|Wayne|WV|25570|(304) 849-5009|http://eastlynncog.org/
 n356516566|Ebenzer Church|38.3673|-82.5818|||Kenova|WV
 n356516567|Ecard Church|38.8517|-82.0382|||Point Pleasant|WV
 n356516568|Echo Church|38.1984|-82.4740|||Wayne|WV
-n356516641|Elmwood Church|38.3811|-82.2863|||Barboursville|WV
+n356516641|Elmwood Church|38.3811|-82.2863|baptist|1900 Martha Rd|Barboursville|WV|25504|(304) 736-1793|http://www.elmwoodbaptist.church/
 n356516701|Fairmont Church|38.0004|-82.4101|||Louisa|WV
 n356516749|Faith Church|38.3790|-82.3335|||Barboursville|WV
 n356516858|Five and Twenty Mile Church|38.5315|-82.0337|||Hurricane|WV
-n356516899|Florence Memorial United Methodist Church|38.2937|-82.4465|methodist||Wayne|WV
+n356516899|Florence Memorial United Methodist Church|38.2937|-82.4465|methodist|5294 WV-152|Wayne|WV|25535|(681) 284-7130|https://www.umc.org/en/find-a-church/church
 n356517004|Fourmile Church|38.2159|-82.2290|||West Hamlin|WV
 n356517153|Good Hope Church|38.4412|-82.0968|||Milton|WV
 n356517183|Gospel Tabernacle|38.8204|-82.1199|||Point Pleasant|WV
@@ -67,13 +67,13 @@ n356517243|Green Shoals Church|38.0176|-82.0804|||Chapmanville|WV
 n356517246|Green Valley Chapel|38.3726|-82.3702|||Huntington|WV
 n356517255|Greenbrier Church|38.1654|-82.4921|||Wayne|WV
 n356517308|Guiding Light Church|38.4170|-82.3013|||Barboursville|WV
-n356517315|Guyan Church|38.0334|-82.1729|||Chapmanville|WV
+n356517315|Guyan Church|38.0334|-82.1729|baptist|476 Little Harts Creek Rd|Chapmanville|WV|25524|(304) 310-1101
 n356517366|Haney Church|38.0776|-82.4163|||Wayne|WV
 n356517367|Haney Church|38.1018|-82.3979|||Wayne|WV
 n356517369|Haneys Branch Church|38.3567|-82.4893|||Huntington|WV
 n356517436|Harvey Creek Church|38.3079|-82.0485|||Hamlin|WV
 n356517492|Hebron Church|38.3781|-82.2493|||Barboursville|WV
-n356517565|Hickory Chapel|38.8490|-82.0743|||Point Pleasant|WV
+n356517565|Hickory Chapel|38.8490|-82.0743|nondenom|6731 Ripley Rd|Point Pleasant|WV|25550|(304) 593-2697
 n356517659|Hodge Memorial Church|38.1765|-82.5885|||Louisa|WV
 n356517694|Hopewell Church|38.1393|-82.4802|||Wayne|WV
 n356517901|Johnson Missionary Church|38.4292|-82.3482|||Rome|WV
@@ -84,26 +84,26 @@ n356518118|Laywell Church|38.3704|-82.0251|||Hurricane|WV
 n356518185|Liberty Church|38.1795|-82.2579|||Wayne|WV
 n356518259|Little Harts Church|38.0437|-82.1504|||Chapmanville|WV
 n356518264|Little Laurel Church|38.2206|-82.1262|||Hamlin|WV
-n356518295|Locust Grove Church|38.3559|-82.5071|||Huntington|WV
+n356518295|Locust Grove Church|38.3559|-82.5071|baptist|2888 Route 75|Huntington|WV|25704|(304) 429-7122|https://www.locustgrovebaptist.org/
 n356518344|Lost Creek Church|38.0420|-82.4629|||Louisa|WV
 n356518370|Lower Creek Church|38.4598|-82.1676|||Milton|WV
 n356518409|Lynn Chapel|38.2995|-82.4760|||Huntington|WV
-n356518416|Macedonia Church|38.3547|-82.3735|||Huntington|WV
+n356518416|Macedonia Church|38.3547|-82.3735|baptist|4298 Prices Creek Rd|Huntington|WV|25701|(304) 697-9755|http://www.macedoniamissionarybaptistchurch.com
 n356518614|Mary Magdalene Church|38.0065|-82.3243|||Wayne|WV
-n356518664|Mays Church|38.3120|-82.4218|||Huntington|WV
+n356518664|Mays Church|38.3120|-82.4218||2958 Beech Fork Rd|Huntington|WV|25535|(304) 942-7555
 n356518672|McClarity Branch Church|38.1568|-82.2426|||Hamlin|WV
-n356518837|Middle Creek Church|38.2679|-82.0654|||Hamlin|WV
+n356518837|Middle Creek Church|38.2679|-82.0654|baptist||Hamlin|WV|25523
 n356518898|Mill Creek Church|38.0481|-82.4840|||Louisa|WV
 n356518940|Mills Chapel|38.2879|-82.5015|||Wayne|WV
-n356518981|Montana Church|38.0870|-82.1918|||Hamlin|WV
+n356518981|Montana Church|38.0870|-82.1918||33 Barberry Rd|Hamlin|WV|25557
 n356519015|Morning Star Church|38.8206|-82.0682|||Point Pleasant|WV
 n356519135|Mount Moriah Church|38.2593|-82.2185|||West Hamlin|WV
-n356519253|Mount Union Church|38.3647|-82.4205|||Huntington|WV
+n356519253|Mount Union Church|38.3647|-82.4205|methodist|3931 Mt Union Rd|Huntington|WV|25701|(304) 523-7209
 n356519254|Mount Union Church|38.4854|-82.2663|||Athalia|WV
 n356519296|Mount Zion Church|38.1745|-82.0029|||Hamlin|WV
 n356519298|Mount Zion Church|38.1890|-82.1504|||Hamlin|WV
 n356519299|Mount Zion Church|38.2698|-82.5693|||Prichard|WV
-n356519332|Mount Zion Church|38.5620|-82.0690|||Buffalo|WV
+n356519332|Mount Zion Church|38.5620|-82.0690||406 Mount Zion Rd|Buffalo|WV|25082|(304) 743-6091|http://www.mtzionbaptistwv.com/
 n356519342|Mountain Home Church|38.0448|-82.2188|||Huntington|WV
 n356519356|Mountain Valley Church|38.7051|-82.0785|||Point Pleasant|WV
 n356519469|New Bethel Church|38.1378|-82.0433|||Hamlin|WV
@@ -111,7 +111,7 @@ n356519492|New Salem Church|38.0629|-82.2365|||Wayne|WV
 n356519497|Newcomb Creek Church|38.1995|-82.3860|||Wayne|WV
 n356519498|Newcomb Missionary Church|38.3195|-82.4760|||Huntington|WV
 n356519551|Oak Grove Church|38.1134|-82.5471|||Louisa|WV
-n356519661|Old Pleasant Church|38.0843|-82.5074|||Louisa|WV
+n356519661|Old Pleasant Church|38.0843|-82.5074|baptist|3776 Mill Creek|Louisa|WV|25517
 n356519680|Olive Baptist Church|38.4531|-82.2974|baptist||Barboursville|WV
 n356519802|Patrick Creek Church|38.1990|-82.4874|||Wayne|WV
 n356519847|Peniel Church|38.9237|-82.0093|||New Haven|WV
@@ -123,7 +123,7 @@ n356520150|Pisgah Church|38.3597|-82.2454|||Barboursville|WV
 n356520274|Pleasant Valley Church|38.3968|-82.1907|||Milton|WV
 n356520519|Providence Church|38.4698|-82.1065|||Milton|WV
 n356520531|Queens Ridge Church|38.0231|-82.2668|||Wayne|WV
-n356521056|Rush Branch Church|38.1101|-82.5021|||Louisa|WV
+n356521056|Rush Branch Church|38.1101|-82.5021|baptist|5542 Mill Creek|Louisa|WV|25514|(304) 385-4200
 n356521231|Salem Church|38.2856|-82.2785|||West Hamlin|WV
 n356521233|Salem Church|38.3031|-82.3054|||Huntington|WV
 n356521236|Salem Church|38.9670|-82.0315|||Middleport|WV
@@ -132,7 +132,7 @@ n356521476|Shiloh Church|38.2395|-82.5710|||Prichard|WV
 n356521523|Siloam Church|38.6726|-82.0224|||Buffalo|WV
 n356521662|Smith Chapel|38.2420|-82.5965|||Prichard|WV
 n356521794|Spilman Church|38.9790|-82.0759|||Middleport|WV
-n356521813|Spring Valley Church|38.3934|-82.5158|||Burlington|WV
+n356521813|Spring Valley Church|38.3934|-82.5158|presbyterian|1129 Spring Valley Dr|Burlington|WV|25701|(304) 429-2931
 n356521852|Spurlock Church|38.2429|-82.4243|||Wayne|WV
 n356521854|Spurlock Creek Church|38.5562|-82.2138|||Crown City|WV
 n356521927|Stone Branch Church|38.0101|-82.0126|||Chapmanville|WV
@@ -141,7 +141,7 @@ n356522045|Susanne Church|38.3918|-82.0824|||Culloden|WV
 n356522046|Susie Chapel|38.3854|-82.3595|||Huntington|WV
 n356522060|Sycamore Church|38.3584|-82.0224|||Hurricane|WV
 n356522110|Tenmile Church|38.1576|-82.1768|||Hamlin|WV
-n356522163|Toms Creek Church|38.2209|-82.4721|||Wayne|WV
+n356522163|Toms Creek Church|38.2209|-82.4721|baptist||Wayne|WV|25570|(304) 849-2305
 n356522189|Tri-state Church|38.3565|-82.5615|||Kenova|WV
 n356522192|Trinity Church|38.8209|-82.0310|||Point Pleasant|WV
 n356522222|Twelvepole Valley Church|38.1445|-82.4671|||Wayne|WV
@@ -167,22 +167,22 @@ n356524045|Millstone Church|38.6818|-82.1363|||Point Pleasant|WV
 n356524192|Mud Run Church|38.7131|-82.1435|||Point Pleasant|WV
 n356524533|Vinson Chapel|38.5521|-82.2654|||Crown City|WV
 n356524555|Westminster Church|38.7867|-82.1990|||Gallipolis|WV
-n356536414|Norwood Free Methodist Church|38.3873|-82.3803|methodist||Huntington|WV
-n356536535|Bates Memorial Presbyterian Church|38.4162|-82.3133|presbyterian||Barboursville|WV
+n356536414|Norwood Free Methodist Church|38.3873|-82.3803|methodist|3742 Norwood Rd|Huntington|WV|25705|(304) 525-6548|http://www.freemethodistchurch.org
+n356536535|Bates Memorial Presbyterian Church|38.4162|-82.3133|presbyterian|103 Jefferson Park Dr|Barboursville|WV|25705|(304) 736-1441|https://www.batesmempres.org/
 n356536648|First Baptist Church of Hurricane|38.4301|-82.0279|baptist||Hurricane|WV
 n356536649|First Church of the Nazarene|38.4306|-82.0232|nazarene||Hurricane|WV
-n356536650|Forrest Burdette United Methodist Church|38.4329|-82.0210|methodist||Hurricane|WV
-n356536653|Glad Tidings Assembly of God Church|38.4312|-82.0128|pentecostal||Hurricane|WV
-n356536659|Hurricane Evangelical Free Church|38.4223|-82.0457|||Culloden|WV
+n356536650|Forrest Burdette United Methodist Church|38.4329|-82.0210|methodist|2848 Putnam Ave|Hurricane|WV|25526|(304) 562-5903|http://www.forrestburdette.com/
+n356536653|Glad Tidings Assembly of God Church|38.4312|-82.0128|pentecostal|121 Mill Rd|Hurricane|WV|25526|(304) 562-3074|http://gladtidingswv.org/
+n356536659|Hurricane Evangelical Free Church|38.4223|-82.0457||93 Joy Ln|Culloden|WV|25510
 n356537143|Church of God|38.1995|-82.1890|pentecostal||Hamlin|WV
-n356537181|West Hamlin United Methodist Church|38.2865|-82.1938|methodist||West Hamlin|WV
+n356537181|West Hamlin United Methodist Church|38.2865|-82.1938|methodist|6662 Lincoln St|West Hamlin|WV|25571|(304) 824-3059
 n357386739|Antioch Church|38.9531|-82.6388|||Jackson|OH
 n357388127|Bethany Church|38.9501|-82.6729|||Jackson|OH
 n357388329|Bethel Chapel|38.4606|-82.4354|||Huntington|OH
 n357388355|Bethel Church|38.9723|-82.2802|||Vinton|OH
-n357388584|Big Branch Church|38.4527|-82.4735|||Huntington|OH
+n357388584|Big Branch Church|38.4527|-82.4735||2072 County Road 31|Huntington|OH|45619|(740) 451-1102|http://bigbranchchurch.org/
 n357389009|Blue Run Church|38.8795|-82.9143|||Minford|OH
-n357389095|Bonser Run Church|38.8004|-82.9188|||Portsmouth|OH
+n357389095|Bonser Run Church|38.8004|-82.9188|baptist|4594 Bonser Run Rd|Portsmouth|OH|45662
 n357389371|Brick Church|38.8945|-82.3040|||Rio Grande|OH
 n357389457|Brookdale Church|38.4092|-82.5364|||Burlington|OH
 n357389701|Bryn Hyfryd Church|38.8695|-82.5460|||Oak Hill|OH
@@ -193,104 +193,104 @@ n357390604|Carmel Church|38.9543|-82.4667|||Vinton|OH
 n357392940|Dark Hollow Church|38.9142|-82.6782|||Oak Hill|OH
 n357394412|Enterprise Church|38.4634|-82.5935|||Ashland|OH
 n357394416|Enterprise Church|38.9387|-82.2160|||Point Pleasant|OH
-n357394847|Fairview Church|38.9059|-82.8857|||Minford|OH
+n357394847|Fairview Church|38.9059|-82.8857|baptist|1625 Piketon Rd|Minford|OH|45648|(740) 820-2242|http://www.fairviewmbc.com/
 n357394927|Fallen Timber Church|38.9354|-82.9310|||Lucasville|OH
-n357395088|Finley Church|38.4759|-82.3340|||Rome|OH
+n357395088|Finley Church|38.4759|-82.3340||1638 Co Rd 12|Rome|OH|45669|(740) 886-8827|https://www.joinmychurch.com/churches/Finley-Chapel-United-Methodist-Church-Proctorville-Ohio-United-States/108812
 n357395458|Fourmile Church|38.9223|-82.6510|||Oak Hill|OH
 n357397274|Hamilton Church|38.9217|-82.7593|||Minford|OH
-n357397514|Harmony Church|38.4884|-82.4721|||Huntington|OH
+n357397514|Harmony Church|38.4884|-82.4721||77 Township Rd 84 S|Huntington|OH|45619
 n357398586|Holiday Drive Church|38.4437|-82.3403|||Rome|WV
 n357399096|Houston Hollow Church|38.8417|-82.9693|||Lucasville|OH
 n357400270|Koontz Church|38.9279|-82.3827|||Rio Grande|OH
 n357401217|Lookdale Church|38.4134|-82.5102|||Burlington|OH
 n357401580|Madison Missionary Church|38.9231|-82.8721|||Minford|OH
-n357402408|McKinley Chapel|38.4573|-82.3760|||Rome|OH
-n357402767|Milldale Church|38.7642|-82.9221|||New Boston|OH
+n357402408|McKinley Chapel|38.4573|-82.3760|||Rome|OH|45619|(304) 617-4254
+n357402767|Milldale Church|38.7642|-82.9221||1314 Milldale Rd|New Boston|OH|45662|(740) 456-4269|http://www.cccuhq.org/churches
 n357402943|Missionary Church|38.4540|-82.3513|||Rome|OH
 n357403273|Mount Carmel Church|38.9056|-82.8310|||Minford|OH
 n357403341|Mount Hope Church|38.4840|-82.4235|||Huntington|OH
 n357403473|Mount Pisgah Church|38.4518|-82.3752|||Rome|OH
-n357403496|Mount Pleasant Church|38.4431|-82.5018|||Huntington|OH
-n357405090|Owl Creek Church|38.9673|-82.8968|||Beaver|OH
+n357403496|Mount Pleasant Church|38.4431|-82.5018||6939 County Road 15|Huntington|OH|45619|(740) 894-6546|http://mpbcohio.com/
+n357405090|Owl Creek Church|38.9673|-82.8968||1442 Germany Rd|Beaver|OH|45648|(740) 820-8298
 n357406358|Poplar Ridge Church|38.9640|-82.2020|||Point Pleasant|OH
 n357406559|Prospect Church|38.9009|-82.2454|||Point Pleasant|OH
-n357407718|Rose of Sharon Church|38.4547|-82.3752|||Rome|OH
-n357411172|Salem Church|38.8887|-82.8171|||Minford|OH
+n357407718|Rose of Sharon Church|38.4547|-82.3752|||Rome|OH|45619
+n357411172|Salem Church|38.8887|-82.8171|nondenom|2299 Salem Rd|Minford|OH|45653|(740) 981-6850
 n357411629|Scioto Church|38.9480|-82.9859|||Lucasville|OH
-n357412600|Solida Church|38.4329|-82.5438|||Burlington|OH
+n357412600|Solida Church|38.4329|-82.5438|baptist|64 Private Rd 2114|Burlington|OH|45680|(740) 894-6040|http://solidabaptistchurch.com/contact/
 n357413300|Stockdale Church|38.9431|-82.8746|||Minford|OH
 n357413516|Submissive Church|38.4931|-82.3596|||Huntington|OH
 n357414281|Third Kyger Church|38.9823|-82.0893|||Middleport|OH
 n357415367|Union Chapel|38.4813|-82.3897|||Huntington|OH
-n357415763|Valley Church|38.7901|-82.9838|||Rosemount|OH
+n357415763|Valley Church|38.7901|-82.9838|methodist|4720 Scioto Trail|Rosemount|OH|45662|(740) 370-5490
 n357415897|Vega Church|38.9584|-82.4977|||Oak Hill|OH
 n357415957|Victory Chapel|38.9295|-82.9366|||Lucasville|OH
 n357416625|Wesley Chapel|38.9981|-82.2029|||Rutland|OH
 n357417191|White Gravel Church|38.9289|-82.8090|||Minford|OH
-n357460199|Ice Creek Church|38.4951|-82.5735|||Ashland|OH
-n357463630|Apostolic Gospel Church|38.5273|-82.6743|pentecostal||Ironton|OH
-n357463634|Calvary Baptist Church|38.5301|-82.6785|baptist||Ironton|OH
-n357463639|Central Christian Church|38.5260|-82.6711|||Ironton|OH
-n357463644|Christ Episcopal Church|38.5359|-82.6827|episcopal||Ironton|OH
-n357463648|Church of Christ|38.5184|-82.6612|churchofchrist||Ironton|OH
+n357460199|Ice Creek Church|38.4951|-82.5735|baptist|5121 OH-243|Ashland|OH|45638|(740) 532-0657|http://www.scook.org/
+n357463630|Apostolic Gospel Church|38.5273|-82.6743|pentecostal|1305 S 6th St|Ironton|OH|45638|(740) 302-3843|http://Greaterfaithironton.churchcenter.com/
+n357463634|Calvary Baptist Church|38.5301|-82.6785|baptist|824 S 5th St|Ironton|OH|45638|(740) 442-7098|http://www.cbcironton.org/
+n357463639|Central Christian Church|38.5260|-82.6711||1541 S 7th St|Ironton|OH|45638|(740) 532-2930|http://central-christian.com/
+n357463644|Christ Episcopal Church|38.5359|-82.6827|episcopal|501 Park Ave|Ironton|OH|45638|(740) 532-3528|http://christchurchironton.org/
+n357463648|Church of Christ|38.5184|-82.6612|churchofchrist|2503 S 10th St|Ironton|OH|45638|(740) 532-3365|http://10thandvinecofc.org/index.html
 n357463663|Ellison Street Church of the Nazarene|38.5551|-82.7135|nazarene||Hanging Rock|OH
-n357463669|Elm Street Church of the Nazarene|38.5448|-82.6946|nazarene||Ironton|OH
-n357463682|First Baptist Church of Ironton|38.5345|-82.6827|baptist||Ironton|OH
-n357463704|First Tabernacle Church|38.5292|-82.6702|||Ironton|OH
+n357463669|Elm Street Church of the Nazarene|38.5448|-82.6946|nazarene|317 Elm St|Ironton|OH|45638|(740) 532-1996|https://west-ironton-church-of-the-nazarene.hub.biz/
+n357463682|First Baptist Church of Ironton|38.5345|-82.6827|baptist|304 S 5th St|Ironton|OH|45638|(740) 532-1240|http://www.fbcironton.org/
+n357463704|First Tabernacle Church|38.5292|-82.6702||1301 S 10th St|Ironton|OH|45638|(740) 532-2031|http://www.buzzfile.com/business/First-Tabernacle-Church-740-532-2031
 n357463710|First United Methodist Church|38.5367|-82.6835|methodist||Ironton|OH
-n357463718|Gateway Baptist Church|38.5351|-82.6813|baptist||Ironton|OH
-n357463728|Memorial United Methodist Church|38.4956|-82.6468|methodist||Ashland|OH
-n357463739|Mount Olive Baptist Church|38.5281|-82.6779|baptist||Ironton|OH
-n357463746|Pine Street United Methodist Church|38.5256|-82.6757|methodist||Ironton|OH
+n357463718|Gateway Baptist Church|38.5351|-82.6813|baptist|310 S 6th St|Ironton|OH|45638|(740) 532-8837|https://soundcloud.com/user-890376026
+n357463728|Memorial United Methodist Church|38.4956|-82.6468|methodist|222 Memorial St|Ashland|OH|45638|(740) 532-5610|https://tithe.ly/give_new/www/
+n357463739|Mount Olive Baptist Church|38.5281|-82.6779|baptist|409 Mulberry St|Ironton|OH|45638|(740) 532-2096|http://netministries.org
+n357463746|Pine Street United Methodist Church|38.5256|-82.6757|methodist|1323 S 4th St|Ironton|OH|45638|(740) 533-1017
 n357463753|Community of Christ|38.5267|-82.6702|||Ironton|OH
-n357463758|Saint Joseph Catholic Church|38.5298|-82.6777|catholic||Ironton|OH
-n357463766|Saint Lawrence O'Toole Catholic Church|38.5373|-82.6824|catholic||Ironton|OH
-n357463772|Saint Paul Lutheran Church|38.5370|-82.6821|lutheran||Ironton|OH
-n357463778|Sharon Baptist Church|38.5201|-82.6704|baptist||Ironton|OH
-n357463786|South Point United Methodist Church|38.4156|-82.5854|methodist||South Point|WV
-n357463791|Zoar Baptist Church|38.4998|-82.6285|baptist||Ashland|OH
-n357463797|Junior Furnace Baptist Church|38.6227|-82.8096|baptist||Franklin Furnace|OH
+n357463758|Saint Joseph Catholic Church|38.5298|-82.6777|catholic|905 S 5th St|Ironton|OH|45638|(740) 532-0712|http://www.irontoncatholicchurches.com/
+n357463766|Saint Lawrence O'Toole Catholic Church|38.5373|-82.6824|catholic|611 Center St|Ironton|OH|45638|(740) 532-0561|http://irontoncatholicchurches.com
+n357463772|Saint Paul Lutheran Church|38.5370|-82.6821|lutheran|101 S 6th St|Ironton|OH|45638|(740) 532-4727|https://stpaullutheraniron.wixsite.com/splc
+n357463778|Sharon Baptist Church|38.5201|-82.6704|baptist|2010 S 5th St|Ironton|OH|45638|(740) 532-6518
+n357463786|South Point United Methodist Church|38.4156|-82.5854|methodist|202 3rd St E|South Point|WV|45680|(740) 377-4690|http://www.umc.org
+n357463791|Zoar Baptist Church|38.4998|-82.6285|baptist|1009 Marion Pike|Ashland|OH|45638|(740) 532-0496|http://www.zbcoh.com/
+n357463797|Junior Furnace Baptist Church|38.6227|-82.8096|baptist|2112 Jr Rd|Franklin Furnace|OH|45629|(740) 532-4959|http://ffibc.net
 n357465197|Ohio Avenue Christian Church|38.7484|-82.9391|||New Boston|OH
 n357465200|Mount Lebanon Baptist Chapel|38.7439|-82.9662|baptist||Portsmouth|OH
 n357465205|Apostolic Tower of Faith Church|38.7398|-82.9713|pentecostal||Portsmouth|OH
 n357465207|First Lutheran Church|38.7426|-82.9755|lutheran||Portsmouth|OH
-n357465210|Church of Christ|38.7422|-82.9745|churchofchrist||Portsmouth|OH
+n357465210|Church of Christ|38.7422|-82.9745|churchofchrist|1423 Summit St|Portsmouth|OH|45662|(740) 776-2233
 n357465213|Franklin Avenue United Methodist Church|38.7432|-82.9793|methodist||Portsmouth|OH|||||w
-n357465222|Pleasant Green Baptist Church|38.7424|-82.9892|baptist||Portsmouth|OH
+n357465222|Pleasant Green Baptist Church|38.7424|-82.9892|baptist|1421 Waller St|Portsmouth|OH|45662|(740) 354-4779|http://www.pleasantgreenbaptist.org/
 n357465229|Findlay Street United Methodist Church|38.7412|-82.9921|methodist||Portsmouth|OH
-n357465231|Apostolic Gospel Church|38.7326|-82.9752|pentecostal||Portsmouth|OH
+n357465231|Apostolic Gospel Church|38.7326|-82.9752|pentecostal|2037 Jackson St|Portsmouth|OH|45662|(740) 354-1108|http://www.apostolicgospelchurch.org/
 n357465238|Wesley United Methodist Church|38.7365|-82.9857|methodist||Portsmouth|OH
-n357465240|Holy Redeemer Catholic Church|38.7359|-82.9863|catholic||Portsmouth|OH
-n357465242|Temple Baptist Church|38.7346|-82.9896|baptist||Portsmouth|OH
-n357465246|First Christian Church|38.7325|-82.9948|disciples||Portsmouth|OH
+n357465240|Holy Redeemer Catholic Church|38.7359|-82.9863|catholic|1325 Gallia St|Portsmouth|OH|45662|(740) 354-2716|http://www.portsmouthcatholic.org
+n357465242|Temple Baptist Church|38.7346|-82.9896|baptist|1148 Gallia St|Portsmouth|OH|45662|(740) 353-6869|http://www.templetime.org/
+n357465246|First Christian Church|38.7325|-82.9948|disciples|843 3rd St|Portsmouth|OH|45662|(740) 354-1229|http://fcclife.me
 n357465248|Shadow of the Almighty Church|38.7342|-82.9941|||Portsmouth|OH
 n357465250|First United Methodist Church|38.7356|-82.9949|methodist||Portsmouth|OH
-n357465252|Evangel Temple Assembly of God Church|38.7365|-82.9942|pentecostal||Portsmouth|OH
-n357465256|Saint John Lutheran Church|38.6640|-82.7892|lutheran||Wheelersburg|OH
-n357465264|Rubyville Community Church|38.8273|-82.9270|nondenom||Portsmouth|OH
-n357465266|Twin Valley Baptist Church|38.7909|-82.9521|baptist||Rosemount|OH
-n357465277|Christ Community Church|38.7534|-82.9693|nondenom|2433 25th Street|Portsmouth|OH|45662|||Sa 17:00; Su 10:30
-n357465279|First Church of God|38.7520|-82.9374|pentecostal||New Boston|OH
-n357465282|New Boston First Church of the Nazarene|38.7523|-82.9352|nazarene||New Boston|OH
-n357465287|New Boston United Methodist Church|38.7542|-82.9349|methodist||New Boston|OH
+n357465252|Evangel Temple Assembly of God Church|38.7365|-82.9942|pentecostal|802 Gay St|Portsmouth|OH|45662|(740) 353-7655|http://www.ag.org
+n357465256|Saint John Lutheran Church|38.6640|-82.7892|lutheran|5600 Jr Furnace-Powellsville Rd|Wheelersburg|OH|45629|(740) 574-8028|http://www.stjohn-lutheran.com/
+n357465264|Rubyville Community Church|38.8273|-82.9270|nondenom||Portsmouth|OH|||https://subsplash.com/u/-NN2593/give
+n357465266|Twin Valley Baptist Church|38.7909|-82.9521|baptist|2797 State Route 139|Rosemount|OH|45662|(740) 456-6639|http://twinvalleybaptist.weebly.com
+n357465277|Christ Community Church|38.7534|-82.9693|nondenom|2433 25th Street|Portsmouth|OH|45662|(740) 353-1633|http://www.christscommunity.net/|Sa 17:00; Su 10:30
+n357465279|First Church of God|38.7520|-82.9374|pentecostal|3920 Gallia St|New Boston|OH|45662|(740) 456-4324|https://www.newbostonfcog.church/
+n357465282|New Boston First Church of the Nazarene|38.7523|-82.9352|nazarene|3962 Rhodes Ave|New Boston|OH|45662|(740) 456-6024|http://nazarene.org/
+n357465287|New Boston United Methodist Church|38.7542|-82.9349|methodist||New Boston|OH|45662|(740) 456-5437
 n357465293|Immanuel Baptist Church|38.7565|-82.9318|baptist||New Boston|OH
-n357465305|Saint Monica Catholic Church|38.7559|-82.9305|catholic||New Boston|OH
-n357465315|Sciotoville Church of the Nazarene|38.7606|-82.8941|nazarene||Sciotodale|OH
-n357465319|Church of Christ|38.7604|-82.8921|churchofchrist||Sciotodale|OH
-n357465323|Berean Baptist Church|38.7612|-82.8913|baptist||Sciotodale|OH
-n357465328|Sciotoville Christian Church|38.7590|-82.8904|||Sciotodale|OH
+n357465305|Saint Monica Catholic Church|38.7559|-82.9305|catholic|4252 Pine St|New Boston|OH|45662|(740) 456-5154|http://stmonicachurch.org
+n357465315|Sciotoville Church of the Nazarene|38.7606|-82.8941|nazarene|5409 Winchester Ave Apt A|Sciotodale|OH|45662|(740) 776-6929|http://www.jesusthenazarene.com
+n357465319|Church of Christ|38.7604|-82.8921|churchofchrist|5731 Gallia St|Sciotodale|OH|45662|(740) 776-1870|http://christglobalchurch.org/
+n357465323|Berean Baptist Church|38.7612|-82.8913|baptist|5526 Winchester Ave|Sciotodale|OH|45662|(740) 776-2277|http://www.bereanbch.org/
+n357465328|Sciotoville Christian Church|38.7590|-82.8904||5540 3rd St|Sciotodale|OH|45662|(740) 776-2049
 n357465330|Sciotoville United Methodist Church|38.7579|-82.8882|methodist||Sciotodale|OH
-n357466365|Grace Church|38.8515|-82.9035|||Minford|OH
+n357466365|Grace Church|38.8515|-82.9035|baptist|8186 OH-139|Minford|OH|45653|(740) 820-9003|http://www.gracebaptistminford.com
 n357466413|Long Run Church|38.8467|-82.9138|||Minford|OH
-n357469352|Heath United Methodist Church|38.9998|-82.0510|methodist||Middleport|OH
-n357469716|Christ United Methodist Church|38.7626|-82.2074|methodist||Gallipolis|OH
+n357469352|Heath United Methodist Church|38.9998|-82.0510|methodist|339 S 3rd Ave|Middleport|OH|45760|(740) 992-4182|https://heathchristumc.org
+n357469716|Christ United Methodist Church|38.7626|-82.2074|methodist||Gallipolis|OH||(740) 408-1349|http://www.umc.org
 n357469723|Cora Methodist Church|38.8265|-82.3724|methodist||Rio Grande|OH
 n357469749|Fair Haven Methodist Church|38.8431|-82.1485|methodist||Point Pleasant|OH
 n357469768|Kyger United Methodist Church|38.9809|-82.1554|methodist||Rutland|OH
 n357469799|Northup Baptist Church|38.7812|-82.2846|baptist||Gallipolis|OH
 n357469816|Peniel Presbyterian Church|38.8037|-82.5344|presbyterian||Oak Hill|OH
 n357469848|Centerpoint United Baptist Church|38.8520|-82.4554|baptist||Rio Grande|OH
-n357469854|Winchester Methodist Church|38.9895|-82.5393|methodist||Jackson|OH
+n357469854|Winchester Methodist Church|38.9895|-82.5393|methodist||Jackson|OH|45640
 n357473938|Clark Chapel|38.9452|-82.2737|||Vinton|OH
 n357474102|Hamilton Christian Church|38.9148|-82.7075|||Jackson|OH
 n357474163|Kyger Church|38.9601|-82.1301|||Addison|OH
@@ -300,21 +300,21 @@ n357474371|Westerman Church|38.8898|-82.2702|||Point Pleasant|OH
 n357474399|Little Kyger Church|38.9298|-82.1563|||Addison|OH
 n357475834|Pyro Presbyterian Church|38.9251|-82.5321|presbyterian||Oak Hill|OH
 n357482418|The Grace Community Church @ Bigelow|38.7338|-82.9989|nondenom|415 Washington Street|Portsmouth|OH|45662|(740) 354-2323|https://www.thegracecommunity.com/
-n357482575|Riverview Church|38.7501|-82.8713|||Sciotodale|OH
+n357482575|Riverview Church|38.7501|-82.8713||129 Hastings Hill Rd|Sciotodale|OH|45662|(740) 285-3716
 n357482619|Alexander Church|38.8009|-82.3246|||Rio Grande|OH
 n357482657|Apostolic Church|38.5623|-82.7067|pentecostal||Hanging Rock|OH
 n357482691|Asbury Church|38.7679|-82.3124|||Gallipolis|OH
 n357482799|Bethel Presbyterian Church|38.8528|-82.5967|presbyterian||Oak Hill|OH
-n357482827|Bethesda Methodist Church|38.7317|-82.3685|methodist||Huntington|OH
+n357482827|Bethesda Methodist Church|38.7317|-82.3685|methodist||Huntington|OH|45658||http://www.satelliteviews.net/cgi-bin/g.cgi
 n357482832|Bethlehem Church|38.6427|-82.3043|||Crown City|OH
 n357482844|Bloom Church|38.7981|-82.7627|||South Webster|OH
 n357482971|Bussey Hill Chapel|38.7542|-82.7863|||Wheelersburg|OH
-n357483001|Campbell Chapel|38.5331|-82.6566|||Ironton|OH
-n357483028|Centenary Church|38.5029|-82.6015|||Ashland|OH
+n357483001|Campbell Chapel|38.5331|-82.6566|baptist|1709 Campbell Dr|Ironton|OH|45638|(740) 532-4822
+n357483028|Centenary Church|38.5029|-82.6015||State Route 243|Ashland|OH|45638|(662) 640-5615|https://bkiser243.wixsite.com/centenarychurch
 n357483045|Center Point Church|38.5876|-82.3707|||Crown City|OH
-n357483122|Corinth Missionary Baptist Church|38.8499|-82.4644|baptist||Rio Grande|OH
+n357483122|Corinth Missionary Baptist Church|38.8499|-82.4644|baptist|3401 Jimes Emory Rd|Rio Grande|OH|45656|(740) 682-2700
 n357483233|Dickey Church|38.6931|-82.3242|||Crown City|OH
-n357483242|Dillon Chapel|38.5126|-82.3065|||Athalia|OH
+n357483242|Dillon Chapel|38.5126|-82.3065||14347 Market St|Athalia|OH|45669
 n357483299|Edna Chapel|38.6859|-82.2126|||Crown City|OH
 n357483316|Eifort Church|38.8309|-82.6577|||South Webster|OH
 n357483320|Elizabeth Chapel|38.7340|-82.2449|||Gallipolis|OH
@@ -326,28 +326,28 @@ n357483399|Forest Glen Church|38.5515|-82.3126|||Athalia|OH
 n357483411|Frederick Church|38.8087|-82.7629|||South Webster|OH
 n357483414|Free Church|38.8598|-82.7781|||South Webster|OH
 n357483419|Gallia Church|38.8070|-82.5079|||Oak Hill|OH
-n357483432|Germany Hollow Church|38.7212|-82.7960|||Wheelersburg|OH
+n357483432|Germany Hollow Church|38.7212|-82.7960|baptist|331 Germany Hollow Rd|Wheelersburg|OH|45694|(740) 574-9717
 n357483435|Gibson Chapel|38.5513|-82.3909|||Huntington|OH
 n357483468|Good Hope Church|38.6083|-82.3147|||Crown City|OH
-n357483509|Guyan Valley Church|38.5587|-82.3532|||Athalia|OH
-n357483554|Harrison Church|38.8659|-82.8382|||Minford|OH
+n357483509|Guyan Valley Church|38.5587|-82.3532||268 OH-218|Athalia|OH|45678|(740) 256-6170
+n357483554|Harrison Church|38.8659|-82.8382|baptist|12254 State Route 139|Minford|OH|45653|(740) 820-2735
 n357483560|Harrison Furnace Church|38.8376|-82.8735|||Minford|OH
-n357483620|Hickory Grove Church|38.8870|-82.6221|||Oak Hill|OH
+n357483620|Hickory Grove Church|38.8870|-82.6221||2878 Hickory Grove Rd|Oak Hill|OH|45656|(740) 978-7424
 n357483625|Highway Church|38.5965|-82.4979|||Aid|OH
-n357483650|Horeb Church|38.9018|-82.6128|||Oak Hill|OH
+n357483650|Horeb Church|38.9018|-82.6128||97 Franklin Valley Rd|Oak Hill|OH|45656||http://www.churchfinder.com/churches/oh/oak-hill/horeb-presbyterian-church
 n357483668|Immanuel Church|38.5306|-82.6782|||Ironton|OH
 n357483723|Kings Chapel|38.6293|-82.2200|||Crown City|OH
-n357483749|Leatherwood Church|38.5092|-82.5224|||Ashland|OH
+n357483749|Leatherwood Church|38.5092|-82.5224|baptist|330 County Road 131|Ashland|OH|45680|(740) 867-2161|http://www.leatherwoodmbc.org
 n357483756|Liberty Chapel|38.6356|-82.1971|||Crown City|OH
-n357483776|Lily Chapel|38.7537|-82.7785|||Wheelersburg|OH
+n357483776|Lily Chapel|38.7537|-82.7785|churchofchrist|1422 Turkey Foot Rd|Wheelersburg|OH|45694|(740) 574-8792|http://www.church-of-christ.org
 n357483795|Locust Grove Church|38.5942|-82.4243|||Aid|OH
-n357483807|Loran Street Church|38.5081|-82.6618|||Coal Grove|OH
+n357483807|Loran Street Church|38.5081|-82.6618|||Coal Grove|OH|45638|(740) 533-9230
 n357483823|Macedonia Church|38.7315|-82.5771|||Ashland|OH
-n357483832|Mamre Church|38.5604|-82.5790|||Ashland|OH
+n357483832|Mamre Church|38.5604|-82.5790|baptist|2367 Co Rd 182|Ashland|OH|45645|(740) 533-0767|http://mamre.org
 n357483880|Meads Church|38.7909|-82.8160|||Wheelersburg|OH
 n357483891|Midland Church|38.6020|-82.8418|||Franklin Furnace|OH
-n357483899|Mina Chapel|38.7732|-82.2384|||Gallipolis|OH
-n357483909|Monroe Chapel|38.8631|-82.6318|||Oak Hill|OH
+n357483899|Mina Chapel|38.7732|-82.2384||2667 Neighborhood Rd|Gallipolis|OH|45631|(740) 441-3016
+n357483909|Monroe Chapel|38.8631|-82.6318||3798 Monroe Hollow Rd|Oak Hill|OH|45656|(740) 682-7820
 n357483912|Moriah Church|38.9078|-82.5174|||Oak Hill|OH
 n357483923|Mount Carmel Church|38.6384|-82.7893|||Franklin Furnace|OH
 n357483927|Mount Hope Church|38.7184|-82.7218|||Wheelersburg|OH
@@ -355,7 +355,7 @@ n357483933|Mount Olive Church|38.7629|-82.6296|||South Webster|OH
 n357483938|Mount Pleasant Church|38.6442|-82.4204|||Aid|OH
 n357483962|Mount Zion Church|38.6915|-82.4202|||Ashland|OH
 n357483979|Myrtle Ridge Church|38.5498|-82.5113|||Aid|OH
-n357483983|Nazarene Church|38.5170|-82.6693|nazarene||Ironton|OH
+n357483983|Nazarene Church|38.5170|-82.6693|nazarene|2318 S 4th St|Ironton|OH|45638|(740) 532-3413|http://www.nazarene.org/
 n357483988|Nebo Church|38.8231|-82.4260|||Rio Grande|OH
 n357484062|Oakland Chapel|38.6012|-82.5643|||Ashland|OH
 n357484082|Okey Church|38.6492|-82.3788|||Huntington|OH
@@ -365,33 +365,33 @@ n357484138|Palestine Church|38.6334|-82.4027|||Aid|OH
 n357484142|Palestine Church|38.6998|-82.5332|||Ashland|OH
 n357484186|Pine Creek Chapel|38.7717|-82.6982|||South Webster|OH
 n357484190|Pine Creek Church|38.6842|-82.8163|||Wheelersburg|OH
-n357484194|Pine Grove Church|38.6101|-82.6979|||Lawrence|OH
+n357484194|Pine Grove Church|38.6101|-82.6979|baptist|197 Co Rd 26|Lawrence|OH|45638|(740) 533-3235
 n357484233|Pleasant Ridge Church|38.5367|-82.3521|||Athalia|OH
 n357484238|Pleasant Valley Church|38.6345|-82.7154|||Lawrence|OH
-n357484247|Plymouth Heights Church|38.6167|-82.8471|||Franklin Furnace|OH
+n357484247|Plymouth Heights Church|38.6167|-82.8471|nazarene|25 Arnette Dr|Franklin Furnace|OH|45629|(740) 354-9021|http://plymouthheightsnaz.com/
 n357484259|Pomaria Church|38.5081|-82.4285|||Huntington|OH
-n357484295|Quinn Chapel|38.5348|-82.6779|||Ironton|OH
+n357484295|Quinn Chapel|38.5348|-82.6779|methodist|514 S 8th St|Ironton|OH|45638|(740) 532-4260
 n357484319|Perkins Ridge Church|38.5669|-82.4272|||Huntington|OH
-n357484352|Royersville Church|38.6137|-82.6707|||Lawrence|OH
-n357484403|Saint Marys Church|38.6117|-82.6829|||Lawrence|OH
+n357484352|Royersville Church|38.6137|-82.6707|baptist|1781 Co Rd 26|Lawrence|OH|45638|(740) 532-6702
+n357484403|Saint Marys Church|38.6117|-82.6829|catholic|1059 Co Rd 26|Lawrence|OH|45638|(740) 532-0712|http://irontoncatholicchurches.com
 n357484424|Salem Baptist Church|38.8037|-82.4044|baptist||Rio Grande|OH
 n357484451|Sandfork Church|38.7659|-82.4549|||Rio Grande|OH
 n357484456|Sardis Presbyterian Church|38.8627|-82.5097|presbyterian||Oak Hill|OH
-n357484513|Slab Fork Church|38.6737|-82.5623|||Ashland|OH
+n357484513|Slab Fork Church|38.6737|-82.5623|methodist|7224 County Road 4|Ashland|OH|45659|(740) 643-0038
 n357484527|Slocum Station Church|38.7642|-82.8399|||Sciotodale|OH
-n357484624|Storms Creek Church|38.5420|-82.6716|||Ironton|OH
-n357484640|Sugar Creek Church|38.5479|-82.6271|||Ashland|OH
+n357484624|Storms Creek Church|38.5420|-82.6716|||Ironton|OH|45638|(740) 533-0457|http://www.stormscreek.com/
+n357484640|Sugar Creek Church|38.5479|-82.6271|baptist|94 County Rd 44 S|Ashland|OH|45638|(740) 533-2215|http://sugarcreekmbc.com
 n357484662|Sydenstricker Church|38.5131|-82.6621|||Coal Grove|OH
 n357484666|Symmes Creek Church|38.5209|-82.4599|||Huntington|OH
-n357484709|Tick Ridge Church|38.8109|-82.8107|||Wheelersburg|OH
+n357484709|Tick Ridge Church|38.8109|-82.8107|baptist|2675 Wheelers Mill Rd|Wheelersburg|OH|45694|(740) 352-3569|https://tickridge.churchtrac.com/
 n357484752|Triedstone Church|38.5256|-82.5671|||Ashland|OH
-n357484755|Triedstone Church|38.5334|-82.6768|||Ironton|OH
+n357484755|Triedstone Church|38.5334|-82.6768|baptist|615 Depot Sq|Ironton|OH|45638|(740) 532-8817|https://www.triedstonebaptistchurch.org
 n357484815|Union Church|38.5734|-82.5421|||Aid|OH
-n357484822|Union Church|38.7670|-82.8077|||Wheelersburg|OH
-n357484827|Union Baptist Church|38.8154|-82.5832|baptist||Oak Hill|OH
+n357484822|Union Church|38.7670|-82.8077|baptist|4576 State Route 140|Wheelersburg|OH|45694|(740) 776-1022|https://www.youtube.com/@UnionFWBChurch-Ohio
+n357484827|Union Baptist Church|38.8154|-82.5832|baptist||Oak Hill|OH||(740) 682-6057|http://www.unionbaptistchurch.com
 n357484890|Victory Church|38.6376|-82.2580|||Crown City|OH
 n357484898|Wagner Church|38.8031|-82.4824|||Rio Grande|OH
-n357484907|Waits Church|38.7634|-82.8477|||Sciotodale|OH
+n357484907|Waits Church|38.7634|-82.8477|baptist|1889 State Route 140|Sciotodale|OH|45662|(740) 776-0094|https://www.mapquest.com/.../waits-missionary-baptist-chr-5992953
 n357484912|Walnut Church|38.7087|-82.3888|||Huntington|OH
 n357484919|Walnut Ridge Church|38.6737|-82.3796|||Huntington|OH
 n357485046|White Church|38.7479|-82.3313|||Gallipolis|OH
@@ -400,41 +400,41 @@ n357485087|Windsor Chapel|38.5142|-82.3904|||Huntington|OH
 n357485216|Zoar Church|38.7042|-82.6024|||Lawrence|OH
 n357485223|Zoar Church|38.9490|-82.5485|||Oak Hill|OH
 n357485319|Rehobeth Church|38.7395|-82.5126|||Ashland|OH
-n357494004|Tried Stone Baptist Church|38.8145|-82.1999|baptist||Gallipolis|OH
+n357494004|Tried Stone Baptist Church|38.8145|-82.1999|baptist|730 4th Ave|Gallipolis|OH|45631|(740) 441-0803|https://triedstone-missionary-bapt-church.hub.biz
 n357497587|French City Church|38.8515|-82.2365|||Gallipolis|OH
 n357504101|Point Pleasant Church|38.5298|-82.4234|||Huntington|OH
-n357507493|South Point Church of the Nazarene|38.4215|-82.5810|nazarene||South Point|OH
-n357507522|Sciotodale Freewill Baptist Church|38.7537|-82.8602|baptist||Sciotodale|OH
+n357507493|South Point Church of the Nazarene|38.4215|-82.5810|nazarene|401 Solida Rd|South Point|OH|45680|(740) 377-9843|http://www.southpointnazarene.org/
+n357507522|Sciotodale Freewill Baptist Church|38.7537|-82.8602|baptist|1866 Shela Blvd|Sciotodale|OH|45662|(740) 776-7411|http://sfwb.thischurch.org
 n357509786|Eureka Church of God|38.6756|-82.1907|pentecostal||Crown City|OH
 n357509810|New Life Lutheran Church|38.8340|-82.2118|lutheran||Gallipolis|OH
-n357509830|Bride of Christ United Baptist Church|38.4242|-82.4901|baptist||Huntington|OH
-n357509863|Rockwood Baptist Church|38.4326|-82.4338|baptist||Huntington|OH
-n357512445|Chesapeake United Methodist Church|38.4267|-82.4573|methodist||Chesapeake|OH
-n357519905|Ash Street Freewill Baptist Church|38.9954|-82.0571|baptist||Middleport|OH
+n357509830|Bride of Christ United Baptist Church|38.4242|-82.4901|baptist|95 Pvt Dr 8380 Co Rd 15|Huntington|OH|45619
+n357509863|Rockwood Baptist Church|38.4326|-82.4338|baptist|612 Rockwood Ave|Huntington|OH|45619|(740) 867-6100|http://RockwoodBaptist.com/
+n357512445|Chesapeake United Methodist Church|38.4267|-82.4573|methodist|501 2nd Ave|Chesapeake|OH|45619|(740) 867-3848|http://www.umc.org
+n357519905|Ash Street Freewill Baptist Church|38.9954|-82.0571|baptist|398 Ash St|Middleport|OH|45760|(740) 992-6443|https://ash-street-church.hub.biz
 n357519906|Faith Chapel Open Bible Church|38.9959|-82.0540|nondenom||Middleport|OH
-n357530224|Porter Church|38.7681|-82.8424|||Sciotodale|OH
+n357530224|Porter Church|38.7681|-82.8424|baptist|1343 Dixon Mill Rd|Sciotodale|OH|45662|(740) 776-2958|https://www.porter.church
 n357533022|Rivers of Joy Baptist Church|38.8518|-82.8918|baptist||Minford|OH
 n358580047|Antioch Church|38.5020|-82.9653|||Portsmouth|KY
-n358580796|Barrett Creek Church|38.3451|-82.9741|||Grayson|KY
+n358580796|Barrett Creek Church|38.3451|-82.9741|baptist|1929 State Highway 1947|Grayson|KY|41143|(606) 475-9323
 n358581297|Bennett Chapel|38.6823|-82.9660|||Portsmouth|KY
 n358581783|Bethlehem Church|38.6745|-82.8816|||Wheelersburg|KY
 n358581843|Big Blaine Church|38.0151|-82.9191|||Blaine|KY
-n358582701|Bradley Gap Freewill Baptist Church|38.1448|-82.6938|baptist||Louisa|KY
+n358582701|Bradley Gap Freewill Baptist Church|38.1448|-82.6938|baptist|Cat Forkt Road|Louisa|KY|41230|(606) 686-2828|https://bradley-gap-freewill-bapt-church.hub.biz/
 n358582801|Brick Union Church|38.6437|-82.8729|||Franklin Furnace|KY
-n358583116|Brush Creek Church|38.4306|-82.7785|||Ashland|KY
-n358583187|Buchanan Chapel|38.2120|-82.6021|||Prichard|KY
-n358583780|Cane Creek Church|38.3865|-82.8393|||Grayson|KY
+n358583116|Brush Creek Church|38.4306|-82.7785|baptist|4268 Brush Crk|Ashland|KY|41121|(606) 928-8560|http://silverworksstudio.com
+n358583187|Buchanan Chapel|38.2120|-82.6021||81 Buchanan Chapel Rd|Prichard|KY|41129|(606) 686-3282|https://buchanan-chapel.hub.biz
+n358583780|Cane Creek Church|38.3865|-82.8393||16628 KY-207|Grayson|KY|41121
 n358584074|Carters Chapel|38.0726|-82.7082|||Louisa|KY
-n358584621|Chadwick Creek Church|38.3781|-82.6449|||Kenova|KY
+n358584621|Chadwick Creek Church|38.3781|-82.6449|baptist|5810 Brown Ln|Kenova|KY|41129|(606) 739-8351|http://www.facebook.com/chadwickscreek
 n358585445|Collier Creek Church|38.0208|-82.9212|||Blaine|KY
 n358586426|Culp Creek Chapel|38.4773|-82.8141|||Ashland|KY
-n358586523|Cynthia Chapel|38.0762|-82.6196|||Louisa|KY
+n358586523|Cynthia Chapel|38.0762|-82.6196||522 Cynthia Chapel Rd|Louisa|KY|41230|(606) 673-4995|https://www.realtor.com/.../270-Cynthia-Chapel-Rd_Louisa_KY_41230_M32611-22004
 n358586531|Cyrus Chapel|38.2834|-82.5960|||Prichard|KY
-n358586585|Danleyton Church|38.4792|-82.7602|||Flatwoods|KY
+n358586585|Danleyton Church|38.4792|-82.7602|baptist|5953 State Route 503|Flatwoods|KY|41144|(606) 836-0531
 n358586883|Dennis Chapel Methodist Church|38.1593|-82.7463|methodist||Louisa|KY
-n358587277|Dry Fork Community Church|38.1415|-82.8541|nondenom||Blaine|KY
-n358587455|Durbin Church|38.2887|-82.6088|||Prichard|KY
-n358587574|East Fork Church|38.2995|-82.7088|||Ashland|KY
+n358587277|Dry Fork Community Church|38.1415|-82.8541|nondenom|9622 KY-201|Blaine|KY|41180
+n358587455|Durbin Church|38.2887|-82.6088|baptist|7212 Durbin Rd|Prichard|KY|41129|(606) 739-6938|http://durbinibc.com/
+n358587574|East Fork Church|38.2995|-82.7088||20100 State Route 3|Ashland|KY|41168|(606) 929-9022|http://umc.org
 n358587801|Elizabeth Church|38.0254|-82.5282|||Louisa|WV
 n358587803|Elizabeth Church|38.0279|-82.9371|||Blaine|KY
 n358587972|Elouise United Baptist Church|38.1015|-82.5979|baptist||Louisa|KY
@@ -445,14 +445,14 @@ n358589680|Garred Chapel|38.2340|-82.7085|||Prichard|KY
 n358589738|Gehringer Church|38.4726|-82.7052|||Ashland|KY
 n358590010|Globe Church Of Christ|38.6662|-82.9018|churchofchrist||Portsmouth|KY
 n358590040|Goebel Church|38.3492|-82.9079|||Grayson|KY
-n358590369|Grassland Church|38.3184|-82.6768|||Ashland|KY
+n358590369|Grassland Church|38.3184|-82.6768|nondenom||Ashland|KY||(606) 928-9219|https://linktr.ee/GrasslandChurch
 n358590621|Green Valley Church|38.1709|-82.7271|||Louisa|KY
 n358592863|Hood Creek Church|38.4762|-82.7042|||Bellefonte|KY
 n358593293|Huff Run Church|38.2545|-82.9327|||Grayson|KY
 n358593588|Indian Run Church|38.5104|-82.7471|||Flatwoods|KY
-n358594085|Johns Run Church|38.2290|-82.9118|||Grayson|KY
+n358594085|Johns Run Church|38.2290|-82.9118||635 Johns Run|Grayson|KY|41143|(606) 474-9137
 n358595362|Laurel Gap Church|38.3692|-82.6518|||Ashland|KY
-n358595910|Liberty Church|38.3876|-82.7307|||Cannonsburg|KY
+n358595910|Liberty Church|38.3876|-82.7307||60 Route|Cannonsburg|KY|41102
 n358595917|Liberty Methodist Church|38.5923|-82.9404|methodist||Portsmouth|KY
 n358596046|Lindsey Chapel|38.3637|-82.9552|||Grayson|KY
 n358596217|Little Fork Church|38.1526|-82.9307|||Grayson|KY
@@ -462,94 +462,669 @@ n358597630|Mattie Church|38.0190|-82.7443|||Blaine|KY
 n358597739|Mayo Chapel|38.1776|-82.6140|||Louisa|KY
 n358597767|Mazie Church|38.0251|-82.9868|||Blaine|KY
 n358598402|Midway Church|38.1087|-82.7443|||Louisa|KY
-n358598618|Westwood Enterprise Baptist Church|38.4857|-82.6760|baptist||Ashland|KY
+n358598618|Westwood Enterprise Baptist Church|38.4857|-82.6760|baptist|1820 Hoods Creek Pike|Ashland|KY|41101|(606) 329-2277|http://westwoodbaptistchurch-ky.com
 n358598869|Moores Chapel|38.0448|-82.6440|||Louisa|KY
 n358599158|Mount Chapel Church|38.1973|-82.9485|||Grayson|KY
 n358599420|Mount Olive Church|38.4867|-82.9835|||Portsmouth|KY
 n358599431|Mount Oliver Church|38.6887|-82.9068|||Portsmouth|KY
-n358599453|Mount Olivet Church|38.2798|-82.7013|||Ashland|KY
+n358599453|Mount Olivet Church|38.2798|-82.7013|baptist|21610 State Route 3|Ashland|KY|41168|(606) 928-9705|http://mountolivenc.com
 n358599940|Mount Zion Church|38.2578|-82.6568|||Prichard|KY
 n358600109|Musick Chapel|38.3326|-82.7324|||Cannonsburg|KY
-n358600137|Myrtle Chapel|38.1268|-82.6549|||Louisa|KY
+n358600137|Myrtle Chapel|38.1268|-82.6549||2200 Five Forks-Twomile Creek Rd|Louisa|KY|41230
 n358600353|New Bethlehem Church|38.6534|-82.9913|||Portsmouth|KY
 n358600755|Newcomb Chapel|38.2056|-82.6749|||Prichard|KY
 n358600899|Noris Church|38.0004|-82.7043|||Louisa|KY
 n358600977|Northrup Church|38.0381|-82.5902|||Louisa|KY
 n358601328|Oakland Church|38.3995|-82.6554|||Ashland|KY
 n358601656|Old School Church|38.2523|-82.8360|||Grayson|KY
-n358603712|Plum Grove Church|38.5352|-82.8273|||Wurtland|KY
-n358604469|Raccoon Church|38.5137|-82.8982|||Greenup|KY
+n358603712|Plum Grove Church|38.5352|-82.8273|baptist|812 Plum Grove Rd|Wurtland|KY|41144|(606) 473-4743|http://www.plumgrovebaptistchurch.org/
+n358604469|Raccoon Church|38.5137|-82.8982||5944 KY-2|Greenup|KY|41144
 n358605301|Rockdale Church|38.4145|-82.6857|||Cannonsburg|KY
 n358605495|Rose Church|38.6079|-82.8629|||Franklin Furnace|KY
-n358605579|J D Ross Chapel|38.2501|-82.7585|||Ashland|KY
-n358606638|Salem Church|38.4212|-82.9721|||Grayson|KY
-n358606770|Sand Gap Church|38.4401|-82.8102|||Ashland|KY
+n358605579|J D Ross Chapel|38.2501|-82.7585||24250 Jacks Frk|Ashland|KY|41168|(606) 928-0960
+n358606638|Salem Church|38.4212|-82.9721|baptist|147 Salem Baptist Dr|Grayson|KY|41143||http://www.salembaptistgrayson.com/
+n358606770|Sand Gap Church|38.4401|-82.8102||75 Old Field Cemetery Rd|Ashland|KY|41121
 n358606927|Sandy Valley Baptist Church|38.1934|-82.8496|baptist||Grayson|KY
 n358606952|Savage Memorial Church|38.2692|-82.9174|||Grayson|KY
-n358607107|See Chapel|38.1079|-82.5954|||Louisa|KY
+n358607107|See Chapel|38.1079|-82.5954||32 Greenapple Rd|Louisa|KY|41230
 n358607315|Shawnee Church|38.5290|-82.7129|||Flatwoods|KY
-n358608079|Smoky Valley Church|38.0929|-82.6477|||Louisa|KY
+n358608079|Smoky Valley Church|38.0929|-82.6477|baptist||Louisa|KY||(606) 673-3170|https://smokey-valley-enterprise-baptist-church.hub.biz/
 n358608187|South Side Church|38.4044|-82.6011|||Catlettsburg|KY
-n358608398|Stinson Church|38.3384|-82.8891|||Grayson|KY
-n358608458|Straight Creek Church|38.3992|-82.7604|||Cannonsburg|KY
+n358608398|Stinson Church|38.3384|-82.8891|churchofchrist|310 B and L Ln|Grayson|KY|41143|(606) 474-2057
+n358608458|Straight Creek Church|38.3992|-82.7604||11007 KY-5|Cannonsburg|KY|41102|(606) 928-6770|https://straight-creek-nazarene.hub.biz/
 n358608831|Threemile Church|38.5409|-82.8175|||Wurtland|KY
 n358608946|Trinity Church|38.4237|-82.7018|||Summit|KY
-n358609041|Twin Fork Church|38.4173|-82.6193|||Catlettsburg|KY
+n358609041|Twin Fork Church|38.4173|-82.6193|nazarene|7542 KY-168|Catlettsburg|KY|41129|(606) 739-6677|https://twinforkcon.wixsite.com/twinforkcon
 n358609053|Tyrie Church|38.2390|-82.6393|||Prichard|KY
 n358609091|Union Church|38.3365|-82.8957|||Grayson|KY
 n358609225|Valley Church|38.7070|-82.9810|||Portsmouth|KY
 n358609388|Wallow Hole Church|38.0865|-82.9829|||Sandy Hook|KY
-n358609498|Wayside Church|38.4264|-82.7585|||Ashland|KY
+n358609498|Wayside Church|38.4264|-82.7585|baptist||Ashland|KY|41102
 n358609688|White Creek Church|38.3229|-82.6132|||Kenova|KY
 n358609706|White Oak Chapel|38.4931|-82.7224|||Flatwoods|KY
-n358609841|Williams Creek Church|38.4070|-82.7580|||Cannonsburg|KY
-n358609885|Wilson Creek Church|38.3454|-82.8452|||Grayson|KY
-n358609933|Wolf Creek Church|38.2779|-82.9785|||Grayson|KY
+n358609841|Williams Creek Church|38.4070|-82.7580||10422 KY-5|Cannonsburg|KY|41102|(606) 928-7159
+n358609885|Wilson Creek Church|38.3454|-82.8452|baptist|6995 Wilson Creek Rd|Grayson|KY|41143|(606) 474-2686
+n358609933|Wolf Creek Church|38.2779|-82.9785|baptist|2778 State Highway 1661|Grayson|KY|41143|(606) 474-5327|http://wolfcreekbaptist.com/
 n358615572|Hoods Creek Enterprise Baptist Church|38.4784|-82.7042|baptist||Bellefonte|KY
 n358615590|Oakland Church|38.3843|-82.6380|||Kenova|KY
 n358615610|Leach Station Church|38.3586|-82.5997|||Kenova|KY
 n358615611|Whites Creek Church|38.3407|-82.6114|||Kenova|KY
-n358615626|Burnaugh Missionary Baptist Church|38.2599|-82.5820|baptist||Prichard|KY
-n358615628|Kavanaugh Chapel Church|38.2529|-82.5865|||Prichard|WV
+n358615626|Burnaugh Missionary Baptist Church|38.2599|-82.5820|baptist|29675 Mayo Trl|Prichard|KY|41129|(606) 739-4209|http://www.burnaughbaptist.org/
+n358615628|Kavanaugh Chapel Church|38.2529|-82.5865||9380 Kavanaugh Rd|Prichard|WV|41129|(606) 356-2075|http://kcumc.tumblr.com
 n358616075|Brammer Gap Church|38.1697|-82.8200|||Louisa|KY
 n358616299|Gallup-Chapman United Methodist Church|38.0259|-82.6190|methodist||Louisa|KY
 n358616323|Oak Hill Church of God|38.0357|-82.2989|pentecostal||Wayne|WV
 n358616777|Davys Church|38.2469|-82.8855|||Grayson|KY
-n358616778|Pactolus United Methodist Church|38.3657|-82.9353|methodist||Grayson|KY
+n358616778|Pactolus United Methodist Church|38.3657|-82.9353|methodist||Grayson|KY|41143||https://pactolusumc.wordpress.com/
 n358617577|Deer Creek Chapel|38.2337|-82.9819|||Grayson|KY
 n358617584|Norton Branch Church|38.3303|-82.8066|||Grayson|KY
 n358618034|Hudgins Hill Baptist Church|38.2880|-82.9782|baptist||Grayson|KY
-n358618314|Cordell Freewill Baptist Church|38.0100|-82.7986|baptist||Blaine|KY
+n358618314|Cordell Freewill Baptist Church|38.0100|-82.7986|baptist|1842 Brushy Creek Rd|Blaine|KY|41124|(606) 652-4100
 n358618319|Evergreen Methodist Church|38.0597|-82.6913|methodist||Louisa|KY
 n358618321|Glenwood Church|38.2228|-82.7861|||Grayson|KY
 n358618326|Smith Chapel|38.1611|-82.8724|||Grayson|KY
 n358618330|Yatesville Church|38.1481|-82.6863|||Louisa|KY
 n358618442|Reedville Church|38.2553|-82.9129|||Grayson|KY
-n4630911889|Rome Church of Christ|38.4424|-82.3642|churchofchrist||Rome|WV
-n4631006729|First Baptist Church|38.4503|-82.3611|baptist||Rome|OH
-n4631006731|Christ Community Church|38.4437|-82.3631|nondenom||Rome|WV
-n5465713360|Christ Episcopal Church|38.8470|-82.1373|episcopal||Point Pleasant|WV
-n5465713364|First Church Of The Nazarene|38.8689|-82.1279|nazarene||Point Pleasant|WV
-n5465713368|River Of Life United Methodist Church|38.8870|-82.1545|methodist||Addison|OH
+n4630911889|Rome Church of Christ|38.4424|-82.3642|churchofchrist|86 Township Road 1056|Rome|WV|45669|(740) 886-6312|http://www.romecoc.com/
+n4631006729|First Baptist Church|38.4503|-82.3611|baptist|627 County Road 411|Rome|OH|45669|(740) 886-6905|http://www.fbcproctorville.com/
+n4631006731|Christ Community Church|38.4437|-82.3631|nondenom|20963 State Route 243|Rome|WV|45669|(740) 886-5001|http://www.cccbusco.org
+n5465713360|Christ Episcopal Church|38.8470|-82.1373|episcopal|804 Main St|Point Pleasant|WV|25550|(304) 675-3120
+n5465713364|First Church Of The Nazarene|38.8689|-82.1279|nazarene|2500 Mt Vernon Ave|Point Pleasant|WV|25550|(304) 675-5925|http://www.nazarene.org
+n5465713368|River Of Life United Methodist Church|38.8870|-82.1545|methodist|35 Hillview Dr|Addison|OH|45631|(740) 367-0270|http://umc.org
 n5939531987|reGeneration Church|38.4228|-82.4333|||Huntington|WV|25701
-n6186668816|Missio Dei Church|38.4229|-82.4437||26 Pullman Square|Huntington|WV|25701
-n6732298245|Kings Way Church|38.4889|-82.6647|||Ashland|KY
-n6800402753|Redemption Church|38.4211|-82.4415|||Huntington|WV
+n6186668816|Missio Dei Church|38.4229|-82.4437||26 Pullman Square|Huntington|WV|25701|(304) 691-0064|http://www.mdcwv.com/
+n6732298245|Kings Way Church|38.4889|-82.6647||340 Providence Hill Drive|Ashland|KY|41101|(606) 325-5183|http://www.kwcky.com/
+n6800402753|Redemption Church|38.4211|-82.4415||1021 4th Ave|Huntington|WV|25701|(304) 278-4802|http://www.redemptionwv.com/
 n7091557794|Ridgeview Community Bible Church|38.4118|-82.3252|nondenom||Barboursville|WV
 n7581403003|Victory Christian Center|38.1581|-82.9300|pentecostal|12397 Little Fork Road|Webbville|KY|41180|(606) 738-9544||Su 10:30; We 18:30
 n8418441608|Chesapeake Church of the Nazarene|38.4265|-82.4631|nazarene||Chesapeake|OH
-n8418517751|St. Ann's Catholic church|38.4288|-82.4550|catholic||Chesapeake|OH
-r10180948|Saint Johns Episcopal Church|38.4100|-82.3921|episcopal||Huntington|WV
-r10976036|Highlawn United Methodist Church|38.4295|-82.4033|methodist||Huntington|WV
-r10982339|Highlawn Presbyterian Church|38.4309|-82.4021|presbyterian|2814 Collis Avenue|Huntington|WV
+n8418517751|St. Ann's Catholic church|38.4288|-82.4550|catholic|310 3rd Ave|Chesapeake|OH|45619|(740) 867-4434|http://stannchurch.weebly.com/
+o100328938698007|Vertical Church Jackson|38.9910|-82.5462||721 Dixon Run Rd|Jackson|OH|45640||https://apps.apple.com/app/id6743930023
+o1013564129152|First United Methodist Church|38.4766|-82.6375|methodist|1811 Carter Ave|Ashland|KY|41101|(606) 324-6159|http://ashlandfirstumc.org/
+o102395037731982|Welcome Home Christian Fellowship|38.8718|-82.9961||10073 US Highway 23|Lucasville|OH|45648|(740) 259-0875
+o102814027164635|Route 5 Christian Baptist Church|38.4394|-82.7384|baptist|7203 KY-5|Ashland|KY|41102|(606) 928-7309
+o103188602572264|Freewill Sheridan Baptist|38.4666|-82.6027|baptist|449 County Road 1|South Point|OH|45680|(740) 377-4776
+o103199699572006|Old Philadelphia Tabernacle|38.9169|-82.8468||87 Slusher Rd|Minford|OH|45653|(740) 259-5829|https://www.youtube.com/@OldPhiladelphiaTabernacle
+o104401557184195|The Church of God|38.5414|-82.7308|pentecostal|501 Crump St|Raceland|KY|41169|(606) 836-1143|http://www.churchofgod.org
+o104489623792298|Antioch Freewill Baptist Church|38.7384|-82.7383|baptist|9335 Lick Run-Lyra Rd|Wheelersburg|OH|45694|(740) 574-4046
+o104520310361652|Calvary Episcopal Church|38.4800|-82.6420|episcopal|1337 Winchester Ave|Ashland|KY|41101|(606) 325-2328|https://linktr.ee/CalvaryAshlandKY
+o105017430882165|Victorious Life Christian Center|38.7542|-82.9347||4029 Gallia St|New Boston|OH|45662|(740) 876-4339
+o10538853351644|Martha Church of God|38.0059|-82.9267|pentecostal|1062 Highway 469|Martha|KY|41159
+o106823364188891|Christian Faith Outreach- South Point|38.4176|-82.5875|pentecostal|202 3rd St E|South Point|OH|45680|(740) 646-6617|https://www.cfoashland.com/cfo-south-point.html
+o107290906815298|Lighthouse Baptist Church|38.4197|-82.0323|baptist|2440 US-60|Hurricane|WV|25526|(304) 562-3900|http://www.lbchurricane.org
+o107467765074343|Sandhill Christian Baptist Church|38.6946|-82.8511|baptist|188 Midway Ave|Wheelersburg|OH|45694|(740) 574-1714|http://www.sandhillcbc.com/
+o107607479923076|Moore Street Tabernacle|38.4619|-82.6433||2608 Moore St|Ashland|KY|41101|(606) 324-8877|http://www.moorestreettabernacle.com
+o107635477080181|Marshall Catholic Newman Center|38.4211|-82.4306|catholic|1609 5th Ave|Huntington|WV|25703|(304) 525-4618|http://www.marshallcatholic.com
+o108255046304001|First Apostolic Church|38.5288|-82.7108|pentecostal|1202 Lester St|Flatwoods|KY|41139
+o108706249001835|Jackson Avenue Baptist Church|38.8751|-82.1245|baptist|2816 Jackson Ave|Point Pleasant|WV|25550|(304) 675-5278|http://www.jacksonavebaptist.wordpress.com
+o10888727063007|Fellowship Baptist Church|38.8370|-82.2336|baptist|600 McCormick Rd|Gallipolis|OH|45631|(740) 446-7044|http://fbcgallipolis.org
+o109009590488940|Community Missionary Baptist Church Kids4Truth|38.5039|-82.5901|baptist|4049 State Route 243|Ironton|OH|45638|(740) 533-9263|http://www.communitymissionarybaptistchurch.com/
+o109050724720114|Lighthouse Full Gospel Church|38.4389|-82.7046|pentecostal|6013 Harris Rd #6001|Ashland|KY|41102||https://lighthousefgc.org
+o110362206249746|Bloom Free Will Baptist Church|38.7921|-82.7689|baptist|7788 OH-140|Wheelersburg|OH|45694|(740) 778-3332|http://www.bloomfwb.com/
+o110549503240528|College Hill Church|38.7312|-82.1056||165 Wood School Rd|Gallipolis Ferry|WV|25515|(304) 675-2880
+o113290489020834|City Church Huntington|38.4141|-82.4439||817 8th St|Huntington|WV|25701||http://www.cchuntington.com/
+o11364526023388|Gospel Lighthouse Church|38.8397|-82.1217||254 Lighthouse Ln|Point Pleasant|WV|25550|(304) 675-4809|http://GospelLighthousePointPleasantWV.com/
+o114321486491194|Gallia Cornerstone Church|38.8754|-82.3006||1991 OH-850|Bidwell|OH|45614|(740) 245-0141
+o114388808237200|Bulaville Christian Church|38.8998|-82.1843||2337 Johnson Ridge Rd|Gallipolis|OH|45631|(740) 709-6107
+o114518543215915|First Baptist Church Lloyd|38.6217|-82.8669|baptist|87 Church St|Greenup|KY|41144|(606) 473-0886|http://Www.lloydbaptistchurch.com/
+o114631952148465|Lucasville Center Street Church|38.8757|-82.9994||60 Oakwood Ave|Lucasville|OH|45648
+o115081744060913|Portsmouth Baptist Church|38.7826|-82.9829|baptist|4370 Old Scioto Trl|Portsmouth|OH|45662|(740) 353-2909|https://www.youtube.com/@portsmouthbaptistchurch75
+o115451725693125|First Church Of Christ|38.7318|-82.8400|churchofchrist|1224 Dogwood Ridge Rd|Wheelersburg|OH|45694|(740) 574-5031|https://www.painesvillefirstchurch.org
+o115503788859380|Trinity Presbyterian Church (OPC)|38.4190|-82.4370|presbyterian|1221 6th Ave|Huntington|WV|25701|(304) 522-0877|http://www.graceopc.com/
+o115728256740249|Sovereign Grace Landmark Baptist Church|38.4353|-82.6072|baptist|1124 Center St #0|Catlettsburg|KY|41129||http://sglb.net/
+o117477354153824|The Filling Station|38.2044|-82.4369|baptist||Wayne|WV|||https://youtube.com/@the-filling-station
+o118136141643663|Fellowship Christian Baptist Church|38.2755|-82.9442|baptist||Grayson|KY|41143
+o119222118197572|Normal Presbyterian Church|38.4489|-82.6130|presbyterian|4316 Winchester Ave|Ashland|KY|41101|(606) 324-0382
+o11925571706800|First Apostolic Church|38.7523|-82.9745|pentecostal|2502 Grandview Ave|Portsmouth|OH|45662|(740) 354-7729|http://thefirstapostolicchurch.com/
+o119457372267871|Bear Creek United Methodist|38.2444|-82.6116|methodist|9626 KY-707|Catlettsburg|KY|41129|(606) 686-3535
+o120276486234632|Heritage Church|38.3799|-82.7133|baptist|13136 State Route 180|Ashland|KY|41102|(606) 928-4036|http://Heritagefwbc.com/
+o120597875723961|Freedom Baptist Church|38.5680|-82.6040|baptist|687 Co Rd 5|Kitts Hill|OH|45638|(740) 533-2629|http://www.freedomchurch.us
+o120824017780810|Etna Baptist Mission Church|38.6212|-82.6551|baptist|7420 OH-93|Pedro|OH|45638|(740) 532-2629
+o120995501706790|Living Faith Temple|38.7416|-82.9909||1329 Kinney St|Portsmouth|OH|45662|(740) 353-1210|https://www.facebook.com/LivingFaithTemplePortsmouth
+o121766733601190|Rosemount Nazarene Parsonage|38.7834|-82.9746|nazarene|1422 Rosemount Rd|Portsmouth|OH|45662|(740) 354-3511|https://youtube.com/channel/UCHP0wCmWxj-RwuoRHmbVw_A
+o121867298353746|Thurman United Methodist Church|38.8797|-82.7391|methodist|373 State Route 279|Oak Hill|OH|45656|(740) 245-5430
+o122590904456514|Tri-State Baptist Temple|38.4409|-82.5845|baptist|1300 County Road 60|South Point|OH|45680|(740) 377-4739|http://www.tsbtonline.com/
+o123398469721183|Mercy Village Church|38.3855|-82.3325||6330 Davis Creek Rd|Barboursville|WV|25504|(304) 410-0371|http://www.mercyvillage.church/
+o125171535733891|Rock of Salvation Baptist Church|38.3347|-82.4613|baptist|3880 WV-75|Huntington|WV|25704
+o12525712945065|Hitchins Free Will Baptist Chr|38.2690|-82.8527|baptist|725 Glancy Frk|Denton|KY|41132|(606) 474-6487
+o125758680663682|Isaac Park Church|38.0827|-82.6393||198 Clayton Branch Rd|Louisa|KY|41230
+o125812457474842|First Baptist Church|38.4198|-82.5879|baptist|101 Solida Rd|South Point|OH|45680|(740) 377-4110|http://fbcsp.com
+o126005615976091|Union Missionary Baptist Church|38.4537|-82.4106|baptist|17632 State Route 243|Chesapeake|OH|45619|(740) 867-4611|http://www.unionmissionary.org/
+o126521395809064|Meade Station Church of God|38.4104|-82.7083|pentecostal|10255 Cedar Hill Dr|Ashland|KY|41102|(606) 928-5263|http://meadestation.org
+o126676647954228|Lincoln Baptist Church|38.2480|-82.1913|baptist|5296 McClellan Hwy|Branchland|WV|25506
+o126898123665804|The Intersection- Ashland, Ky|38.4776|-82.6391||Ashland First Ch of The Nazarene|Ashland|KY|41101
+o127021209099257|7th Street Christian Baptist Church|38.7349|-82.9743|baptist|620 Broadway St|Portsmouth|OH|45662|(740) 353-3641
+o127298434731515|Living Hope Bible Church|38.4088|-82.3269|nondenom|5722 Stiles Dr|Huntington|WV|25705|(304) 633-4463|http://livinghopebible.net/
+o128629726289863|First Baptist Church|38.4082|-82.3773|baptist|65 Smith Dr|Huntington|WV|25705|(304) 522-7375
+o128927078563502|Highland Bend Christian Baptist Church|38.7711|-82.8710|baptist|115 Marne Ave|Portsmouth|OH|45662|(740) 935-4643
+o129619451622522|Ashland First Church of the Nazarene|38.4722|-82.6341|nazarene|2201 Bath Ave|Ashland|KY|41101|(606) 325-4631|http://AFCNKY.com/
+o129983388001917|Willard Church of Christ|38.2131|-82.9014|churchofchrist|8946 KY-1|Grayson|KY|41143|(606) 474-4082|http://www.church-of-christ.org
+o13067044597456|Rio Christian Church|38.8976|-82.3829||815 Township Hwy 325|Bidwell|OH|45614|(740) 709-1519|http://riochristianchurch.com/
+o131405551097454|Empowered Church|38.4145|-82.3049||60 River Place Ct|Barboursville|WV|25504|(304) 736-6345|http://www.empoweredtv.com
+o131853104890123|Christ Temple Church|38.4678|-82.6302||2601 Lexington Ave|Ashland|KY|41101|(606) 324-3251|http://ctcafmaywood.org/
+o132816474638354|Chapel Hill Church of Christ|38.8408|-82.2185|churchofchrist|234 Chapel Dr|Gallipolis|OH|45631|(740) 446-1494|http://www.chapelhillchurchofchrist.org
+o134039128364709|Ceredo Christian Baptist Church|38.4266|-82.3897|baptist|417 Main St|Huntington|WV|25507|(304) 453-1531|http://www.fbcceredo.org
+o134091389599234|Temple Baptist Church|38.5061|-82.7450|baptist|124 Reid St|Flatwoods|KY|41139|(606) 836-6294|http://templebaptistky.org/
+o134294869856665|Gallipolis Church of God Prophecy|38.8675|-82.2470|pentecostal|380 White Rd|Gallipolis|OH|45631|(740) 446-7900|http://www.cogop.org
+o134747514725219|Direction Church Kentucky|38.5195|-82.7203||2106 Argillite Rd|Flatwoods|KY|41139|(606) 694-6688|http://www.direction.church/
+o134894815994694|Hitchins Wesleyan Church|38.2816|-82.9216|methodist|3369 KY-773|Hitchins|KY|41146|(606) 474-9844
+o135161857488884|First Church of God|38.4374|-82.0128|pentecostal|3225 Putnam Ave|Hurricane|WV|25526|(304) 767-8314
+o135220391420729|Haverhill United Methodist Church|38.5848|-82.8304|methodist|43 Haverhill-Ohio Furnace Rd|Haverhill|OH|45636|(740) 574-8577
+o135922044271642|Ashland Grace Church of the Nazarene|38.4569|-82.6477|nazarene|2413 S 29th St|Ashland|KY|41102|(606) 324-7223|http://www.ashlandgrace.com/
+o135924328522394|Center Point Church|38.2836|-82.1888|baptist|6785 Straight Fork Rd|West Hamlin|WV|25571|(304) 824-5248|http://www.centerpointubchurch.org/
+o135987851095703|Wayside Chapel Pedro Ohio|38.7266|-82.6342||17027 State Route 93|Pedro|OH|45659|(740) 643-2731
+o136714705626608|Lavalette United Methodist Church|38.3310|-82.4532|methodist|4623 WV-152|Lavalette|WV|25535|(304) 523-5931|http://www.lavaletteumc.com/
+o137184081608509|Simpson Chapel United Methodist|38.8824|-82.3882|methodist|414 Lake Dr|Rio Grande|OH|45674|(740) 245-9140
+o13738637020401|Main Street Church of Christ|38.4293|-82.0315|churchofchrist|2582 Main St|Hurricane|WV|25526|(304) 562-0889|http://www.mainstchurchofchristonline.com/
+o13947228232033|True Life Ministries|38.8635|-82.1307||410 22nd St|Point Pleasant|WV|25550
+o140829841859130|Allen Chapel Ame Church|38.7383|-82.9877|methodist|Dr. James F|Portsmouth|OH|45662|(740) 354-3798
+o14159414439602|Sunshine Community Church|38.7077|-82.9486|nondenom|16 Tygarts Bnd|South Shore|KY|41175|(606) 932-9296|http://sunshinecommunitychurch.org/
+o141761903228327|Sanctuary Of Grace (sog)|38.4437|-82.3402||36 Township Road 1204|Proctorville|OH|45669|(740) 886-7557|https://sanctuaryofgrace.org
+o142499904306899|Bethel Worship Center|38.3671|-82.3222||950 State Hwy 10|Barboursville|WV|25504|(304) 736-1800|http://www.Bethelworshipcenterchurch.com/
+o142616159784832|Hurricane Road Grace Church|38.4367|-82.6330||3706 Hurricane Rd|Ashland|KY|41105|(606) 694-2721|https://www.hurricaneroadgracechurch.com/
+o143111951601199|Kingdom Ministries|38.8751|-82.2732||839 Kerr Rd|Bidwell|OH|45614|(740) 446-9043|http://www.kingdomestablishmentministries.net/
+o143236446259331|Blaine Church of God|38.0276|-82.8413|pentecostal|17655 KY-32|Blaine|KY|41124|(606) 652-5551|http://unitybaptistblaine.com/home.html
+o143739178077752|The Refinery|38.4334|-82.4072||2706 Latulle Ave|Huntington|WV|25702||https://therefinerylive.churchcenter.com/registrations/events/2879392
+o144250151310686|Milton Presbyterian Church|38.4372|-82.1332|presbyterian|1204 Smith St|Milton|WV|25541|(304) 743-9521|http://www.knoxmilton.com
+o145350984738264|Community Baptist Church|38.4329|-82.3645|baptist|4406 Ohio River Rd|Huntington|WV|25702|(681) 410-4364
+o145656820039940|First Baptist Church|38.7176|-82.9645|baptist|4915 James E Hannah Dr|South Shore|KY|41175|(606) 932-4331
+o145670441423687|Apostlic Revival Center|38.4835|-82.6720||1800 Main St W|Ashland|KY|41102|(740) 821-3089
+o145792017400939|Landmark Sovereign Grace Bapt|38.4086|-82.3656||1044 Cedar Crest Dr|Huntington|WV|25705|(304) 377-9216|http://netministries.org
+o145927024958109|Be Hope Church|38.5335|-82.6844||310 S 3rd St|Ironton|OH|45638|(740) 646-2685|https://behope.church/ironton/
+o146332534700747|ALC|38.4281|-82.3819||350 Staunton St|Huntington|WV|25702|(304) 525-4204|http://lifecathedral.com/
+o14664649167687|New Vision Baptist Church|38.2452|-82.4316|baptist|8846 WV-152|Wayne|WV|25570
+o146816030187961|Toney Christian Fellowship|38.0093|-82.0717||312 McClellan Hwy|Harts|WV|25524|(304) 855-9710
+o146877484384334|Catlettsburg Harvest Church of God|38.4033|-82.5977|pentecostal|105 36th St|Catlettsburg|KY|41129|(606) 739-5966|http://www.ccofg.net
+o146970594567687|Parish Life Center|38.5300|-82.6783||Parish Life Center|Ironton|OH|45638
+o148192477363311|Freedom Hall Tabernacle|38.7250|-82.9664||527 E 1st Ave|South Shore|KY|41175|(606) 694-4529|http://freedomhallchurch.weebly.com/
+o148670262005095|First Baptist Church|38.5502|-82.7265|baptist|916 Eastern Ave|Worthington|KY|41183|(606) 836-1988|https://m.facebook.com/pages/first-baptist-church-day-care-kindergarten/120487494630841
+o149916073411388|Rocky Fork Primitive Baptist Church|38.8707|-82.8152|baptist|2238 Kinker Rd|Minford|OH|45653|(740) 285-8604
+o150756783980483|Church of Christ, Fort Gay|38.1158|-82.5842|churchofchrist|175 Cedar Hts|Fort Gay|WV|25514|(304) 648-5531|http://www.church-of-christ.org
+o151228597194335|Wildwood Baptist Church|38.4537|-82.6570|baptist|3414 Charles St|Ashland|KY|41102|(606) 324-6771|http://www.wildwoodbaptistky.org/
+o151939267816041|Bethesda Missionary Baptist Church|38.1904|-82.4205|baptist|23859 E Lynn Rd|Wayne|WV|25570|(304) 849-6022
+o152290681892787|Dillon Chapel WV United Methodist Church|38.3800|-82.3357|methodist|4421 16th St Rd|Huntington|WV|25701|(304) 736-5853|http://www.umc.org
+o152854952831447|First Baptist Church of Chesapeake|38.4222|-82.4834|baptist|10322 County Road 1|Chesapeake|OH|45619|(740) 867-9667|http://fbcconline.org/contact/
+o15322950813011|Renewal Chapels|38.4080|-82.4794||830 14th St W|Huntington|WV|25704|(800) 399-9590|https://renewalchapels.org/
+o153406052570556|Fellowship community church|38.2801|-82.1147|nondenom|16 Cherry St|Hamlin|WV|25523
+o153619975601189|World Christian Outreach Ministries|38.9879|-82.5375||1215 Dixon Run Rd|Jackson|OH|45640|(740) 645-3052|http://worldchristianoutreachministries.com/
+o153846778957462|Glory Way Baptist Church|38.3420|-82.2366|baptist|5293 Roach Rd|Salt Rock|WV|25559
+o154070694884846|Calvary Chapel Hurricane|38.4305|-82.0231|nondenom|212 Dudding Ave|Hurricane|WV|25526|(304) 397-4545|http://www.cchwv.org/
+o154132329058365|Ohio Furnace Enterprise Baptist Church|38.6024|-82.7849|baptist|3132 Haverhill Ohio Furnace Rd|Ironton|OH|45638|(740) 533-2841
+o15416201858207|Siloam Baptist Church|38.7336|-82.8953|baptist|26008 US-23|South Shore|KY|41175|(606) 694-3724
+o154943046900518|Calvary Baptist Church of Chapman|38.0258|-82.6189|baptist|2154 KY-2037|Louisa|KY|41230|(606) 240-0339|http://www.calvarybaptistchapman.com/
+o155911624948959|St Paul's Lutheran Church|38.4770|-82.6445|lutheran|1320 Bath Ave|Ashland|KY|41101|(606) 324-3515|http://www.stpaulsashland.us/
+o156124707540966|Grace Wesleyan|38.4090|-82.0655|methodist|2200 Charleys Creek Rd|Culloden|WV|25510|(304) 743-5515|http://wearegrace.org
+o156763960292340|Cane Creek Freewill Baptist Church|38.4411|-82.8506|baptist|State Route 207|Argillite|KY|41121
+o156923808709095|Pollard Baptist Church|38.4717|-82.6623|baptist|444 Blackburn Ave|Ashland|KY|41101|(606) 324-3626
+o157261977028189|Dogwood Ridge Free Will Baptist Church|38.7283|-82.8403|baptist|1090 North St|Wheelersburg|OH|45694|(740) 876-8749
+o158100971420943|First Baptist Church|38.1177|-82.5949|baptist|49 Vancouver St|Fort Gay|WV|25514|(304) 648-5890|https://fbc.louisabaptist.com/
+o158276040768349|Insight Ministries|38.4386|-82.6073||208 10th St|Catlettsburg|KY|41129|(606) 739-0015
+o158528324328476|Garrett's Creek Community Church|38.2403|-82.4650|nondenom|1771 Garretts Creek Rd|Wayne|WV|25570|(304) 522-4257
+o159310440691163|Point Pleasant Seventh-day Adventist Church|38.8393|-82.0870|adventist|4751 Ripley Rd|Point Pleasant|WV|25550|(304) 381-5477|https://www.pointpleasantsda.org/
+o160342098947214|Faith Independent Baptist|38.4292|-82.6953|baptist|6900 US-60|Ashland|KY|41102|(606) 928-0119|http://faithindependentbaptist.org
+o160382073802388|Greenup First United Methodist Church|38.5767|-82.8344|methodist|607 Main St|Greenup|KY|41144|(606) 473-9236|http://www.umc.org
+o160526251902735|Salt of The World|38.4178|-82.4215||1933 Artisan Ave|Huntington|WV|25703|(304) 521-3226|http://www.sotwministries.com
+o160706029419498|Family Life Worship Center|38.5364|-82.6872||209 N 2nd St|Ironton|OH|45638|(606) 922-3445|https://www.facebook.com/familylifeworshipcenterIronton
+o16131647875368|C3 - Cross Community Church|38.5256|-82.6773|nondenom|1305 S 3rd St|Ironton|OH|45638|(740) 302-0888
+o161548849157669|High Praises Church|38.7637|-82.9356||1712 Harrisonville Ave|Portsmouth|OH|45662|(740) 876-4112
+o161820792208142|Assembly of God|38.4698|-82.6613|pentecostal|525 Blackburn Ave|Ashland|KY|41101|(606) 324-6657|http://ashlandkyag.org/
+o162283830502617|Cannonsburg Church of Christ|38.3873|-82.7097|churchofchrist|1617 Cannonsburg Rd|Ashland|KY|41102|(606) 327-1722
+o163064798886741|New Life Church of God|38.8446|-82.1461|pentecostal|576 State Route 7 N|Gallipolis|OH|45631|(740) 208-0544|http://www.newlifecog.net/
+o163110098926857|Fort Gay Freewill Baptist Church|38.1151|-82.5902|baptist|331 High St|Fort Gay|WV|25514
+o164583105840316|The Way Church|38.9294|-82.8092||4979 White Gravel McDaniel Rd|Minford|OH|45653|(740) 981-5020|http://thewaychurch.faith/
+o164859176815973|Wurtland Freewill Baptist Church|38.5490|-82.7684|baptist|1000 Wurtland Ave|Wurtland|KY|41144|(606) 833-8607
+o165116838520447|New Bethel Baptist Church|38.1326|-82.0297|baptist|3950 Upper Mud River Rd|Spurlockville|WV|25565|(304) 524-2554|http://newbethelbaptistschurch.com
+o165802562368355|Celebration Church|38.4085|-82.4871||610 19th St W|Huntington|WV|25704|(304) 429-2000|http://celebrationchurchwv.com/
+o166264888711099|Westside Grayson Church of God|38.3299|-82.9810|pentecostal|2020 W US Highway 60|Grayson|KY|41143|(606) 748-8464|http://www.westsidegrayson.org/
+o167148715764613|Mercerville Baptist Church|38.6624|-82.2732|baptist|117 Burlington Rd|Crown City|OH|45623|(740) 256-8157
+o167479463228893|Faith Independent Baptist Church|38.4806|-82.6439|baptist||Ashland|KY||(606) 928-0119|http://www.faithindependentbaptist.org/
+o167895775067669|Fuller Ridge Community Church|38.1533|-82.6628|nondenom|1939 Fullers Ridge Rd|Louisa|KY|41230|(606) 686-3497
+o167927284417453|Macedonia Missionary Baptist Church|38.4396|-82.5294|baptist|2237 Co Rd 120|South Point|OH|45680
+o168299131077445|Hope Community Church of Beaver|38.9571|-82.8564|nondenom|22 Church St|Beaver|OH|45613|(740) 941-6818
+o168687922390340|Living Waters Worship Center - LWWC|38.4125|-82.7093||1315 Marsh Hill Dr|Ashland|KY|41102|(606) 369-0213|https://give.tithe.ly/
+o168834815167583|Church of God|38.7468|-82.9477|pentecostal|3417 Gallia St|New Boston|OH|45662|(740) 456-4757|http://churchofgod.org
+o170431047194186|Philadelphia United Baptist|38.3217|-82.4436|baptist|1224 Beech Fork Rd|Lavalette|WV|25535|(304) 525-1914
+o170924620881215|Resurrection Hope United Methodist Church|38.5131|-82.6619|methodist|617 Wyanoke St|Ironton|OH|45638|(740) 533-1312
+o171749000486094|Abundant Life Pentecostal Church|38.5259|-82.7305|pentecostal|52 Bellefonte Rd|Raceland|KY|41169|(606) 836-2551|http://www.lifechurchhome.com/
+o171901257359420|Covenant Reformed Baptist Church|38.7426|-82.9753|baptist|1501 Grandview Ave|Portsmouth|OH|45662|(740) 876-4262|http://www.crbc-portsmouth.com/
+o172025230704015|Crum Chapel Church|38.4474|-82.6256|baptist|4900 Blackburn Ave|Ashland|KY|41101
+o173450573694215|Highlawn Avenue Church of God|38.4304|-82.1402|pentecostal|157 Highlawn Ave|Milton|WV|25541|(304) 743-7166
+o173452188768323|Ashland Baptist Church|38.4680|-82.6192|baptist|3232 Greenup Ave|Ashland|KY|41101|(606) 324-2955|http://www.ashlandbaptist.org/
+o174109079240353|Greater Love Temple of Deliverance|38.4071|-82.5299|pentecostal|Jefferson St|South Point|OH|45680|(740) 274-2050
+o174675888397113|Tunnel Hill Freewill Baptist Church|38.4796|-82.6601|baptist||Ashland|KY
+o175054424441393|Flatwoods Free Will Baptist Church|38.5274|-82.7231|baptist|2000 Crescent Dr|Flatwoods|KY|41139
+o17508462868367|Chesapeake Church Of The Nazarene|38.4394|-82.4123|nazarene|817 County Road 3|Huntington|WV|45619|(740) 867-4337|http://www.nazarene.org
+o175099024012484|Kingdom Inheritance Ministries|38.4177|-82.4127||2400 10th Ave|Huntington|WV|25703
+o175731392709200|Catlettsburg Southside Church of the Nazarene|38.4028|-82.6027|nazarene|8525 Cemetery Rd|Catlettsburg|KY|41129|(606) 831-6381|http://www.ekdnaz.org/new-gallery-1
+o177261476369640|Christ Temple Apostolic Church|38.7406|-82.9888|pentecostal|1202 13th St|Portsmouth|OH|45662|(740) 354-1090|https://christ-temple-apostolic-church-oh-4.hub.biz/
+o177642305811105|Freedom Family Worship Center|38.4429|-82.4053||1202 Co Rd 3|Chesapeake|OH|45619
+o177964004966382|Westwood Church of God|38.4682|-82.6819|pentecostal|349 McKnight St|Ashland|KY|41102|(606) 227-5018|https://westwoodcornerstone.org/
+o178165557251114|Greenbottom Baptist Church|38.5649|-82.2812|baptist|1195 Old WV-2|Lesage|WV|25537|(304) 416-1164|https://www.youtube.com/@greenbottommissionarybapti9650
+o178393999995504|Saint Peters Episcopal Church|38.4088|-82.4933|episcopal|2248 Adams Ave|Huntington|WV|25704|(304) 429-2241|https://www.facebook.com/groups/184007018333270/
+o178619776739238|Christian Baptist Campground|38.7247|-82.8537|baptist|11325 Gallia Pike|Wheelersburg|OH|45694
+o178740756837460|St. James AME Church|38.4802|-82.6448|methodist|333 12th St|Ashland|KY|41101|(606) 325-3665
+o17935226528566|Grace Baptist Church|38.9257|-82.1009|baptist|7051 Ohio River Rd|Point Pleasant|WV|25550|(304) 675-1921|http://www.GraceBaptistWV.org/
+o179851976493767|Focus 4:12 KUMC Youth|38.4003|-82.5790|methodist|503 15th St|Kenova|WV|25530|(304) 453-1112|http://www.kenovaumc.com/
+o180340283009200|Christ Methodist Church|38.4737|-82.6617|methodist|2335 Pollard Rd|Ashland|KY|41101|(606) 329-8787|http://christumc.info
+o180512916495541|Lifesong Church|38.5309|-82.6948||438 Boyd St|Russell|KY|41169|(606) 836-5433|http://WWW.LIFESONG.CHURCH/
+o180792688766578|New Life Church|38.4047|-82.3659||358 Cedar Crest Dr|Huntington|WV|25705|(304) 733-4423|https://nlcwv.com/
+o182434794008266|Burlington United Methodist Church|38.4074|-82.5308|methodist|7353 County Road 1|South Point|OH|45680|(740) 894-5610
+o182582489735398|LeSage Apostolic Church|38.4804|-82.2980|pentecostal|6475 Nine Mile Rd|Ona|WV|25537|(304) 654-3832|https://lesageapostolicchurch.org/
+o183843812801639|Church In the Valley|38.4254|-82.1244||1173 James River Tpke|Milton|WV|25541|(304) 743-4500|http://www.churchinthevalley.info/
+o183931913025391|Addison Freewill Baptist Church|38.8862|-82.1501|baptist|210 Addison Pike|Gallipolis|OH|45631|(740) 578-9044|https://www.addisonfwbchurch.org/
+o184474666464264|Leon Church of Christ|38.2887|-82.9844|churchofchrist|Leon Road|Grayson|KY|41143|(606) 474-0080
+o185240696908161|Victory Christian Center|38.1706|-82.8197||12397 Little Fork Rd|Webbville|KY|41180|(606) 738-9544|http://vccky.org
+o185709329536484|Plaza Community Church|38.5044|-82.6886|nondenom|784 Diederich Blvd|Russell|KY|41101|(606) 571-6387|https://plazacommunitychurch.org/
+o185767108838947|Gallipolis Christian Church|38.8321|-82.2734||4486 State Route 588|Gallipolis|OH|45631|(740) 446-1863|http://gallipolischristian.com
+o186262701847732|Ashland Pentecostal Holiness Church|38.4684|-82.6239|pentecostal|2950 Carter Ave|Ashland|KY|41101|(606) 324-6765
+o18805415538983|Catlettsburg Community Church|38.4161|-82.5980|nondenom|2712 Louisa St|Catlettsburg|KY|41129|(606) 304-7308
+o188259839130436|Oakland Avenue Baptist Church|38.4075|-82.5984|baptist|3265 Oakland Ave|Catlettsburg|KY|41129|(606) 739-4124|http://www.oaklandavenue.org/
+o188819777121911|Trinity Chapel|38.3577|-82.4354||4003 8th St|Huntington|WV|25701|(681) 204-7204
+o189286323719560|New Covenant Pentecostal Church|38.4335|-82.4302|pentecostal|3731 State Route 7|Chesapeake|OH|45619|(304) 617-3378|http://www.nbwcenter.net/
+o189345883429389|Truth Tabernacle|38.7365|-82.8617||7601 Ohio River Rd|Portsmouth|OH|45662|(740) 574-8449|http://www.truth-tabernacle.org
+o189463575498790|Wurtland Church of God|38.5088|-82.7775|pentecostal|3361 State Route 503|Greenup|KY|41144|(606) 836-0557|http://www.wurtlandchurchofgod.com/
+o189815167739411|Glory Hill Community Church|38.3801|-82.9769|nondenom|4872 N State Highway 7|Grayson|KY|41143
+o190819769681190|The Cross Church|38.8767|-82.9666||1821 State Route 728|Lucasville|OH|45648
+o192511416236039|Church of Christ of South Point|38.4287|-82.4558|churchofchrist|402 3rd Ave|Chesapeake|OH|45619|(740) 377-4846|http://southpointohiococ.org
+o192764537591354|Beulah Baptist Church|38.7415|-82.9879|baptist|1226 14th St|Portsmouth|OH|45662|(740) 353-1432|https://www.bbcportsmouth.com/
+o193108067821434|Cornerstone Pentecostal Church|38.5740|-82.8519|pentecostal|740 KY-3307|Greenup|KY|41144|(606) 923-8736
+o193436812595256|First Pentecostal Church|38.5154|-82.7228|pentecostal|1110 Bellefonte Rd|Flatwoods|KY|41139|(606) 836-7260|http://fpcflatwoods.com/
+o193838862660521|Faith Baptist Church|38.4845|-82.6806|baptist|2209 Hoods Creek Rd|Ashland|KY|41101|(606) 471-5703|https://www.youtube.com/channel/UCcxZKJx9aL_c9RlFxiEMgCw
+o193919790214831|Allen Chapel Church of Christ|38.6883|-82.9252|churchofchrist|81 Allen Chapel Rd|South Shore|KY|41175|(606) 547-5223
+o194229457834588|New Life Lutheran Church|38.8452|-82.2506|lutheran|900 Jackson Pike|Gallipolis|OH|45631|(740) 446-4889|http://www.newlifelutheranchurch.com/
+o194896848585491|Gallia Baptist Church|38.7974|-82.4959|baptist|799 Wagoner Rd|Patriot|OH|45658|(740) 379-2851
+o195193927910106|Upper Tabors Creek Church|38.1417|-82.5787|||Zelda|KY
+o195405154131175|LifeSpring Community Church|38.8675|-82.1260|nondenom|2414 Jackson Ave|Point Pleasant|WV|25550|(304) 812-3379|http://lifespring.live/
+o195581512024541|Wurtland Missionary Baptist Church|38.5491|-82.7783|baptist|600 Center St|Wurtland|KY|41144|(606) 836-5886|https://www.facebook.com/lowell.gullett/
+o195754560255008|Second Free Will Baptist Church|38.4599|-82.6428|baptist|2121 29th St|Ashland|KY|41101|(606) 324-5447
+o196948976387359|Centenary United Methodist Church|38.4701|-82.6231|methodist|2901 Winchester Ave|Ashland|KY|41101|(606) 324-4003|https://www.danvillecumc.org
+o197128881395620|Bethel House of God|38.0603|-82.7377||KY-32|Adams|KY|41201|(606) 652-4400|http://bhogonline.org/
+o197444990404021|Hoods Creek Free Will Baptist Church|38.4672|-82.7056|baptist|4018 State Route 5|Ashland|KY|41102|(606) 325-8351|http://netministries.org/see/churches.exe/ch26233
+o19762142691010|Walking with Christ Ministry International|38.4077|-82.5343||191 Township Road 1019|South Point|OH|45680|(740) 744-8336
+o197622620257282|West Russell Christian Baptist|38.5316|-82.6930|baptist|431 Etna St|Russell|KY|41169|(606) 836-1579|http://www.russellwarriors.com/
+o197937104127921|First Church of God|38.8670|-82.1275|pentecostal|2401 Jefferson Ave|Point Pleasant|WV|25550|(304) 675-3842|https://youtube.com/@pointpleasantfirstchurchofgod
+o199287694669296|Mead Memorial United Methodist Church|38.5315|-82.6954|methodist|501 Boyd St|Russell|KY|41169|(606) 836-6274
+o19944108711156|Hamlin Church of Christ|38.2755|-82.1048|churchofchrist|8041 Vine Ave|Hamlin|WV|25523|(304) 824-5310|https://www.church-of-christ.org
+o199452699872158|The Church of Mercy|38.4355|-82.6092||328 11th St|Catlettsburg|KY|41129|(606) 471-4160
+o199787762189635|Catlettsburg First Church|38.4320|-82.6047||1400 Center St|Catlettsburg|KY|41129|(606) 739-5657
+o199950362027561|Vertical Church Gallipolis|38.8063|-82.2072||25 Court St|Gallipolis|OH|45631|(740) 301-1608|http://verticalgallipolis.org/
+o200294892627081|Decatur Missionary Baptist|38.7118|-82.6401|baptist|15831 State Route 93|Pedro|OH|45659
+o200625308710735|Hobson Christian Fellowship Church|38.9860|-82.0807||38760 Sawmill Rd|Middleport|OH|45760|(740) 992-9686|https://hobson-christian-fellowship-church-1.hub.biz/
+o201093855001019|New Hope Church of God of Prophecy|38.3335|-82.9005|pentecostal|1784 US-60|Grayson|KY|41143|(606) 474-5031|http://www.cogop.org
+o201731897030736|Faith Baptist Church|38.7336|-82.8590|baptist|7950 Ohio River Rd|Wheelersburg|OH|45694|(740) 574-1817|https://www.fbcburg.com/
+o201748857149649|Pumpkin Center Community Church|38.4775|-82.8148|nondenom|1689 Culp Creek Rd|Argillite|KY|41121|(606) 316-5695
+o202031570661753|First Church of God|38.4457|-82.5939|pentecostal|2029 County Road 1|South Point|OH|45680|(740) 377-9545
+o202132562758884|Crook Chapel Church of God (Holiness)|38.3649|-82.3747|pentecostal|4063 Green Valley Rd|Huntington|WV|25701|(304) 525-0635
+o203048944064010|Fairview Bible Church|38.9806|-82.0113|nondenom|Gibbstown Rd|Letart|WV|25253|(304) 882-3159|http://fairviewbiblechurch.com/
+o203131610173944|Most Holy Trinity Catholic Church|38.7278|-82.8556|catholic|477 Dewey Ave|Wheelersburg|OH|45694|(209) 499-2349|http://mhtlatinmass.org/
+o203151963817132|Meades Branch Freewill Baptist Church|38.0066|-82.6596|baptist||Lowmansville|KY|||https://meades-branch-freewill-baptist-church.hub.biz/
+o203816169544907|New Life Family Worship Center|38.7630|-82.9354|||West Portsmouth|OH||(740) 727-8667
+o204013456619679|Open Door Bible Church|38.3347|-82.0706|nondenom|6711 WV-34|Culloden|WV|25510|(304) 824-7819|http://www.churchangel.com/church/Open-Door-Bible-Church-274804.htm
+o20475374203155|Louisa Free Will Baptist Church|38.0831|-82.6154|baptist|62 S Side Loop Rd|Louisa|KY|41230|(606) 638-4124
+o205143947533362|Lockdale Church|38.4136|-82.5103|||South Point|OH|45680|(740) 894-6008
+o205756125751351|Willing Heart Outreach Christ|38.8520|-82.0672||1081 Oshel Rd|Point Pleasant|WV|25550|(304) 675-8800
+o206297659018338|Boyd County Christian Church|38.4389|-82.7046||6021 Harris Rd|Ashland|KY|41102|(606) 929-9093|https://www.boyd.kyschools.us
+o206552619734462|House of Grace|38.4792|-82.6400||1557 Winchester Ave|Ashland|KY|41101|(606) 324-7599|https://www.houseofgraceusa.com
+o206652110708755|Providence Reformed PCA|38.3820|-82.3311|presbyterian|244 Evelyn Ln|Barboursville|WV|25504|(304) 736-0487|http://www.PRPCA.org/
+o207114419497515|Second Baptist Church|38.4440|-82.6124|baptist|4950 Williams Ave|Ashland|KY|41101|(606) 326-1833
+o207848204886839|Abundant Hope Baptist Church|38.4047|-82.2952|baptist|807 Barbara St|Barboursville|WV|25504|(304) 638-6828
+o208928464652568|River Valley Church|38.3575|-82.6984||15605 State Route 180|Catlettsburg|KY|41129|(304) 840-2955|http://www.rivervalley.cc/
+o209137552254400|Louisa Church of God|38.1099|-82.5951|pentecostal|9 Swan Ln|Louisa|KY|41230|(606) 371-4888|https://louisacog.weebly.com/
+o209845226192033|Faith Christian Assembly|38.5263|-82.7129||1500 Argillite Rd|Flatwoods|KY|41139|(606) 836-7238|http://www.faithchristianassembly.com/
+o209870684105685|CentrePointe.Church|38.4176|-82.6998||1524 Shopes Crk|Ashland|KY|41102||http://CentrePointe.Church/
+o210124819323283|Presbyterian Church of the Covenant|38.4199|-82.0330|presbyterian|2438 US Route 60|Hurricane|WV|25526|(304) 562-2012|http://first-pres.org
+o210596768877430|Jackson Seventh-Day Adventist Church|38.9866|-82.5898|adventist|11184 State Route 93|Jackson|OH|45640|(740) 286-0893|http://www.adventist.org
+o211285236547158|Trinity Chapel|38.3234|-82.4474|||Lavalette|WV||(304) 963-0679
+o211885894290317|Hitchins Gospel Mission|38.3385|-82.8889||279 B and L Ln|Grayson|KY|41143|(606) 928-8124
+o212167412164395|Hopewell United Methodist Church|38.4049|-82.9115|methodist|122 Hopewell Road|Grayson|KY|41143|(606) 831-0766
+o212170110205410|Christ the King Lutheran Church|38.4112|-82.3266|lutheran|5700 US-60|Barboursville|WV|25705|(304) 736-1402|http://www.ctkhuntington.org/
+o212745151503657|Durbin Church of the Nazarene|38.2702|-82.5822|nazarene|28410 US-23|Catlettsburg|KY|41129|(606) 739-8717
+o213084694111706|Coal Grove Church of the Nazarene|38.4988|-82.6462|nazarene|135 Center St|Coal Grove|OH|45638|(740) 532-0685|http://www.nazarene.org/
+o213275065645138|Calvary Independent|38.5430|-82.7326||Cs-4052|Raceland|KY|41169|(606) 833-0175
+o214746283605399|Shawnee Hills Baptist Church|38.7755|-82.9410|baptist|74 Hinkley Hollow Rd|Portsmouth|OH|45662|(740) 456-4028|http://www.shawneehillsbaptistchurch.org
+o214840571959159|Franklin Furnace Church of God|38.6215|-82.8471|pentecostal|466 Maynard Ave|Franklin Furnace|OH|45629
+o215116951924133|Mavity Free Will Baptist Church|38.3583|-82.6955|baptist|15596 Laurel Haven Ct|Catlettsburg|KY|41129|(606) 928-2917
+o215202428987519|Halls Chapel Church|38.4505|-82.2593||4171 Blue Sulphur Rd|Ona|WV|25545
+o215953281408074|Ironton Church of God of Prophecy|38.5377|-82.6582|pentecostal||Ironton|OH||(740) 532-7805
+o21625571546256|East Lynn Church of Christ|38.1670|-82.3792|churchofchrist|28 Co Hwy 37/26|East Lynn|WV|25512|(304) 638-9150
+o216274158748229|One Life Church|38.4139|-82.0477||318 Thompson Rd|Culloden|WV|25510|(304) 562-9168|http://OneLifeWV.com/
+o216359031313501|Church of Christ in Huntington|38.4274|-82.2933|churchofchrist|74 Perrywinkle Ln|Huntington|WV|25702|(304) 208-5996|http://www.inseasonandout.com/
+o216861767710050|Elizabeth Chapel Church|38.8098|-82.2040||55 Locust St|Gallipolis|OH|45631|(740) 446-4154|http://www.ecgallipolis.org/
+o21827334138657|Princess Chapel Church|38.3870|-82.7475||12340 Old Princess Rd|Ashland|KY|41102|(606) 483-9407|http://www.sermonaudio.com/princesschapel
+o218821681750474|Beech St Christian Church|38.4571|-82.6609||1672 Beech St|Ashland|KY|41102|(606) 324-1067|https://beechstreetchristianchurch.org/
+o219222228256249|Louisa Community Fellowship Church|38.1151|-82.6022|baptist|132 N Main Cross St|Louisa|KY|41230|(606) 471-2303|http://louisa-church.com/index.html
+o219352025748704|Catlettsburg Freewill Baptist|38.4015|-82.5984|baptist|3700 Valley St|Catlettsburg|KY|41129|(606) 739-6166
+o219600709993342|River of Life Apostolic Church|38.3486|-82.9352|pentecostal|598 C W Stevens Boulevard|Grayson|KY|41143|(502) 680-3050
+o22002263442276|Christian Baptist Youth|38.8657|-82.7873|baptist|738 Stockham Rd|Minford|OH|45653
+o220187253747222|Worthington Church of the Nazarene|38.5497|-82.7271|nazarene|920 Kentucky Ave|Worthington|KY|41183|(606) 836-5483|https://secure.egsnetwork.com/donate/41D5EACD724B429
+o220469149790373|Catlettsburg Church of Christ|38.4291|-82.6036|churchofchrist|1502 Center St|Catlettsburg|KY|41129|(606) 547-7350
+o220500833723512|Gospel Tabernacle Church of God|38.4682|-82.6267|pentecostal|2737 Herman Ave|Ashland|KY|41101|(606) 325-1741
+o221680157605474|Grace Baptist church|38.5147|-82.7338|baptist|29 Veronica Ln|Flatwoods|KY|41139|(606) 388-2263|http://gracehudson.org
+o222069620640027|Old Steam Baptist Church|38.5172|-82.7846|baptist||Russell|KY||(606) 834-8400|http://www.faithstreet.com/church/old-steam-baptist-church-wurtland-ky
+o222293908506023|First Christian Church|38.4767|-82.6360|disciples|1930 Winchester Ave|Ashland|KY|41101|(606) 324-5335|http://www.firstchristianchurch.org/
+o223114934837094|King Chapel Church|38.6293|-82.2200||795 King Cemetery Ln|Crown City|OH|45623|(740) 339-2265
+o223293116369997|Point Of Faith Church|38.8453|-82.0667||7764 Ripley Rd|Point Pleasant|WV|25550|(304) 675-2850
+o223397160376854|2nd Coming Family Life Church|38.4067|-82.4046||2510 Washington Blvd|Huntington|WV|25705|(304) 691-0531|http://Www.2ndcomingchurch.org/
+o223810865762047|Sacred Mission Church|38.7379|-82.8382||1549 Dogwood Ridge Rd|Wheelersburg|OH|45694||http://www.facebook.com/sacredmissionchurch
+o224113817402056|Crosspoint Community Church|38.3980|-82.5243|nondenom|4720 Waverly Rd|Huntington|WV|25704|(304) 429-1187|http://www.crosspointwv.org/
+o224393018822697|Dogwood Chapel Church of Christ In Christian Union|38.7399|-82.8360|churchofchrist|1033 Charlevoix Ave|Wheelersburg|OH|45694|(740) 574-8144|http://www.cccuhq.org/churches
+o224547980771123|Pleasant View Baptist Church|38.2497|-82.1888|baptist|21 Division St|Branchland|WV|25506|(304) 824-5003
+o224667671142845|Cornerstone Methodist Church|38.4591|-82.6441|methodist|2203 29th St|Ashland|KY|41101|(606) 324-6961|https://www.ashlandcornerstone.org/
+o224992852625777|Lucinda Baptist Church|38.5096|-82.3354|baptist|3407 Co Rd 66|Proctorville|OH|45669|(740) 886-6529
+o225220869588914|Ferrellsburg Church Of God|38.0262|-82.1071|pentecostal|137 Adkins Branch|Harts|WV|25524|(304) 855-3506
+o225650083517530|South Webster Community Church|38.8188|-82.7270|nondenom|37 Carmichael St|South Webster|OH|45682|(740) 778-8300
+o225710983475521|Bible Baptist|38.3448|-82.7005|baptist|16503 KY-3|Catlettsburg|KY|41129|(606) 928-2022
+o226580491937382|Lucasville Community of Christ|38.8877|-82.9715||1392 Thomas Hollow Rd|Lucasville|OH|45648|(740) 259-2210|http://www.cofchrist.org/
+o227091411463946|Vineyard Church of God|38.4215|-82.6389|pentecostal|5701 Catletts Creek Rd|Catlettsburg|KY|41129|(606) 739-9572|https://vineyard-church-of-god-the.hub.biz/
+o227618077825468|New Hope Church of God|38.3528|-82.7973|pentecostal|7927 US-60|Rush|KY|41168|(606) 475-9633
+o227748247262575|Creekside Church|38.4127|-82.0605||2530 Charleys Creek Rd|Culloden|WV|25510|(304) 806-2345|https://give.tithe.ly/
+o228146629059752|Bell Chapel Community Church|38.8213|-82.1786|nondenom|19 Bell Ave|Gallipolis|OH|45631
+o229267867676294|Cannonsburg Trinity Community Church|38.3866|-82.7025|nondenom|11620 Midland Trail Rd|Ashland|KY|41102|(606) 928-9855|http://www.umc.org
+o229326772229709|Sunrise Church of the Nazarene|38.4844|-82.5414|nazarene|531 County Road 17|South Point|OH|45680|(740) 867-4610
+o229746296855447|Candy Run Wesleyan Tabernacle|38.8711|-82.9470|methodist|1063 W Lucasville-Minford Rd|Lucasville|OH|45648|(740) 259-3873
+o231866905445202|C3 Church|38.4416|-82.5849||1342 Co Rd 60|South Point|OH|45680|(740) 302-0888|http://www.C3Church.tv/
+o23197667200656|Christian Faith Outreach|38.4687|-82.6279||2700 Herman Ave|Ashland|KY|41101|(606) 326-1400|http://www.cfoashland.com/
+o232172417183814|Pinnacle Church|38.9776|-82.3396||222 N Main St|Vinton|OH|45686|(740) 402-1723
+o233150543251604|New Beginning Church of the Nazarene|38.3782|-82.7061|nazarene|13500 Copley Rd|Ashland|KY|41102|(606) 928-3770|https://www.newbeginningnazarene.com/
+o233283621035669|Fairview Baptist Church|38.4815|-82.6745|baptist|2040 Main St W|Ashland|KY|41102|(606) 324-0669|http://www.fairviewbaptist.org/
+o233970329235498|Trinity Free Will Baptist Church|38.3990|-82.4633|baptist|2325 Johnstown Rd|Huntington|WV|25701|(304) 523-4962
+o234529315955367|Crossroads Baptist Church|38.3885|-82.7165|baptist|12699 US Route 60|Ashland|KY|41102|(606) 929-5808|http://ashland4christ.com
+o235897282120284|14 Mile Church of Christ|38.0765|-82.1653|churchofchrist|2189 McClellan Hwy|Ranger|WV|25557|(304) 855-4245
+o236274575115958|Getaway Community Church|38.4869|-82.4688|nondenom|12383 State Route 243|Chesapeake|OH|45619|(304) 638-7782
+o236354859982070|Faith Baptist Chapel|38.4465|-82.4047|baptist|43 Township Road 1010|Chesapeake|OH|45619
+o23705857224431|First Baptist Church of Grayson|38.3328|-82.9505|baptist|162 N Court St|Grayson|KY|41143|(606) 474-5641|https://www.firstbaptistgrayson.com/
+o237087651732615|Central Baptist Church|38.4671|-82.6267|baptist|600 29th St #0|Ashland|KY|41101|(606) 325-3421
+o237449733376811|Ashton Baptist Church|38.6273|-82.1649|baptist|33088 Huntington Rd|Ashton|WV|25503|(304) 576-2059
+o239401864833043|21st Street Tabernacle|38.4768|-82.6329||2100 Greenup Ave|Ashland|KY|41101|(606) 324-6677
+o239832215892674|Calvary Baptist Church|38.4580|-82.6671|baptist|3339 13th St|Ashland|KY|41102|(606) 325-2012|https://cbcky.org
+o239932642465462|The Gospel Tabernacle|38.2224|-82.4440|||Wayne|WV|25570
+o23995757202379|Swauger Valley FWB Church|38.7883|-82.8851||1219 Swauger Valley Rd|Portsmouth|OH|45662|(740) 776-4209
+o240102189671696|Jefferson Avenue Church of God|38.4071|-82.4894|pentecostal|2039 Jefferson Ave|Huntington|WV|25704|(304) 429-5571|http://jacog.com/
+o240496936690589|Wayne Church of God|38.2149|-82.4512|pentecostal|12177 WV-152|Wayne|WV|25570|(304) 521-7830
+o240648720939438|Liberty Baptist Church|38.4308|-82.1900|baptist|2469 Yates Crossing Rd|Milton|WV|25541|(304) 429-2588
+o241352681528216|Lincoln Church of God|38.2822|-82.1983|pentecostal|Virgnia St W|West Hamlin|WV|25506|(304) 824-7413
+o241696963909823|Rose Ridge Apostolic Church|38.5009|-82.6777|pentecostal|Rose Ridge|Ashland|KY|41164
+o242432287979755|Hamlin Baptist Church|38.2777|-82.1015|baptist|8138 Sycamore Ave|Hamlin|WV|25523|(304) 824-5899|http://jimcaldwell.podbean.com/
+o242512200595934|Valley View Mennonite Fellowship|38.7481|-82.3703|mennonite|2065 Hannan Trace Rd|Patriot|OH|45658|(740) 379-2707|http://www.mennonitemission.net
+o242598396233773|Burlington Baptist Church|38.4067|-82.5316|baptist|7309 Co Rd 1|South Point|OH|45680|(740) 894-5713|http://burlingtonbaptistchurch.net/
+o242777446678042|Presbyterian Church|38.8464|-82.1377|presbyterian|714 Main St|Point Pleasant|WV|25550|(304) 675-2170|http://ptpresby.org/
+o242918650421274|Fairview Missionary Baptist Church|38.8958|-82.8602|baptist|504 Eckhart Rd|Lucasville|OH|45648|(740) 820-8269
+o243444525767909|Chesapeake Pentecostal Church|38.4266|-82.4677|pentecostal|120 Township Rd 1043|Chesapeake|OH|45619|(740) 232-9129|http://www.chesapeakeupc.com/
+o243625478060020|Community Chapel Church|38.1907|-82.5775||Big Hurrican Ck. Rd.|Prichard|WV|25555|(304) 412-9227
+o243734836793294|All Saints Anglican Church|38.4323|-82.4005|episcopal|2900 1st Ave|Huntington|WV|25702|(304) 525-7276|http://www.allsaintsanglicanchurch.org
+o244682850404606|Little Jewel Old Regular Baptist Church|38.4785|-82.6686|baptist|204 Kentucky St #0|Ashland|KY|41102|(606) 324-6799|https://little-jewell-old-regular-baptist-church.hub.biz/
+o244779961607933|Remnant Recovery Church|38.5258|-82.6759||1323 S 4th St|Ironton|OH|45638
+o245874751373344|New Beginnings Assembly of God|38.3164|-82.9502|pentecostal|194 Promise Land Dr|Grayson|KY|41143|(606) 474-0313|https://linktr.ee/NewBeginningsAssemblyofGod
+o246037208349655|Trinity United Methodist Church|38.9423|-82.2915|methodist|9512 State Route 160|Vinton|OH|45614|(740) 388-8090
+o246177822481711|Church of Christ|38.2184|-82.4399|churchofchrist|313 Bluefield St|Wayne|WV|25570|(304) 272-9015|http://www.church-of-christ.org
+o246790493406655|Emmanuel United Methodist Church|38.8794|-82.9984|methodist|73 Scioto St|Lucasville|OH|45648|(740) 259-5036|https://www.lucasvilleemmanuelchurch.com/
+o246827936860644|Fairland Southern Baptist Church|38.4553|-82.3241|baptist|10178 County Rd 107|Proctorville|OH|45669|(740) 531-5404|https://fairlandsbc.com/
+o247115761475850|People's Community Church|38.4314|-82.0377|nondenom|411 Wallace St|Hurricane|WV|25526|(304) 610-3054|http://pcclife.org/
+o2472274063443|Living Word Church Sciotoville|38.7721|-82.8713|||Portsmouth|OH
+o247495668400615|Real Life Ministries Church|38.5504|-82.7037||1717 Reynolds St|Ironton|OH|45638|(740) 646-1155
+o2477539021373|Fishermans Net Minstries|38.8398|-82.1399||104 Main St|Point Pleasant|WV|25550
+o248622900790903|Good Shepherd United Methodist Church|38.8501|-82.0204|methodist|13468 Ripley Rd|Point Pleasant|WV|25550|(304) 675-5953|https://goodshepherdwv.com/
+o24918866840|Spencer Free Will Baptist Church|38.0005|-82.7045|baptist|4511 KY-1760|Louisa|KY|41230|(606) 652-4977
+o24922547818728|Reclaim Church|38.4110|-82.3876||3135 Washington Blvd|Huntington|WV|25705|(304) 241-6640
+o249353016408824|First Assembly of God|38.5416|-82.7398|pentecostal|8034 US-23|Raceland|KY|41169|(606) 836-9749|http://Racelandag.com/
+o250756214164023|Sheridan FBC|38.4654|-82.6030|baptist|512 County Road 1|South Point|OH|45680|(740) 377-9826|http://www.finduslocal.com/churches/ohio/south-point/sheridan-first-baptist
+o250974229027831|New Jerusalem Christian Center|38.5322|-82.6754||817 S 8th St|Ironton|OH|45638|(740) 533-7599
+o25127583784995|New Life Outreach Church|38.1184|-82.5871||20 Cedar Heights Rd|Fort Gay|WV|25514|(304) 648-7180|http://www.NLOwv.com/
+o25137852533672|Prichard Freewill Baptist Church|38.2345|-82.6048|baptist|125 Robertson Subdivision Rd|Prichard|WV|25555
+o251528364521810|Arabia Baptist Church|38.4852|-82.5655|baptist|6138 State Route 243|South Point|OH|45680|(740) 532-6835|http://www.ArabiaBaptistChurch.org/
+o251877759676251|Faith Free Will Baptist|38.3163|-82.8345|baptist|5592 Stinson Rd|Rush|KY|41168|(606) 324-5971
+o252392964526520|Coalton First Baptist Church|38.3522|-82.8041|baptist|RT.60 Exit 181|Rush|KY|41168|(606) 781-5681
+o253954365172444|Middleport Wesleyan Bible|38.9939|-82.0555|methodist|75 Pearl St|Middleport|OH|45760|(740) 992-2001
+o254601966584328|Peaceful Valley Church|38.2742|-82.2201||410-400|Branchland|WV|25506
+o254756841038721|Wayne Baptist Church|38.2224|-82.4400|baptist|510 River St|Wayne|WV|25570|(304) 272-3288|http://www.abc-usa.org
+o254903003878923|Brookdale FWB Church|38.4116|-82.5756||301Jefferson Avenue|South Point|OH|45680
+o255300564327199|Centerpoint FWB Church|38.8468|-82.4462||3267 Centerpoint Rd|Patriot|OH|45658
+o255420164582765|Faith Valley Church|38.8927|-82.1999||4315 Bulaville Pike|Gallipolis|OH|45631|(740) 441-1343
+o255611089048503|Liberty Missionary Baptist Church|38.3824|-82.7106|baptist|12835 Copley Rd|Ashland|KY|41102|(606) 928-6611|https://liberty-missionary-baptist-church-ky-1.hub.biz/
+o256661316200466|Genoa United Baptist Church|38.1250|-82.4633|baptist|2210 Old N&W Railroad Rd|Genoa|WV|25517
+o256788912114266|Community of Christ|38.5554|-82.7137||308 Ellison St|Ironton|OH|45638|(816) 833-1000|http://www.cofchrist.org/
+o256900753216557|Apostolic Faith Church|38.9214|-82.2962|pentecostal|190 Vale Rd|Bidwell|OH|45614|(740) 388-8868
+o258292226836898|Christ Fellowship Church Ky|38.3264|-82.9302||480 Hitchens Rd|Grayson|KY|41143
+o258828292647327|NuWave Student Ministries|38.4123|-82.4166||1400 Norway Ave|Huntington|WV|25705|(304) 525-3302|http://www.norwayave.org/
+o259469504842814|Valley of Decision Church|38.3474|-82.1776||4457 Trace Creek Road|Salt Rock|WV|25541|(304) 743-0048|http://www.valleyofdecisionchurch.com
+o259707581568808|First Church of God|38.7225|-82.9659|pentecostal|187 Main St|South Shore|KY|41175|(606) 498-4200|https://pastordmckenzie.wixsite.com/website
+o259886872895207|The Rock Church|38.7162|-82.8586||8901 Ohio River Rd|Wheelersburg|OH|45694
+o259918173427028|Sousanah Freewill Baptist Church|38.3917|-82.0824|baptist|2032 Charleys Creek Rd|Culloden|WV|25510|(304) 390-0071
+o260039055351961|Sanctuary of Praise|38.4194|-82.0763||1920R Town & Country Estates|Culloden|WV|25510|(304) 729-4911
+o260354224022429|Ethel United Baptist Church|38.2625|-82.0399|baptist|Scary Creek Rd|Hamlin|WV|25523
+o263838655701359|First Church Of Nazarene|38.3324|-82.9517|nazarene|105 S Court St|Grayson|KY|41143|(606) 474-9815
+o264035686670460|Walking By Faith Church|38.0289|-82.1317|baptist|3 Harts Crk|Harts|WV|25524|(304) 855-9885|https://www.walkingbyfaithbaptist.com/
+o264491657870650|Wurtland First Church of the Nazarene|38.5484|-82.7770|nazarene|619 Fulton Ave|Wurtland|KY|41144|(606) 836-5331|https://wurtland-church-of-the-nazarene.hub.biz/
+o264731758610642|Charity Free Will Baptist|38.8465|-82.9135|baptist|7432 OH-139|Lucasville|OH|45648|(740) 820-8527
+o264945604232705|Kilgore United Methodist Church|38.3451|-82.7798|methodist|14630 State Route 854|Rush|KY|41168|(606) 928-3296
+o265477456780357|Ashland Heights Wesleyan Church|38.4606|-82.6479|methodist|2271 Sellars St|Ashland|KY|41101|(606) 325-2176
+o265561000171965|Potters Wheel Pentecostals|38.8329|-82.1594|pentecostal|210 Upper River Rd|Gallipolis|OH|45631|(740) 416-1534|https://www.potterswheelpentecostalsofgallipolis.com/
+o265764688227535|Cornerstone Community Church, Ashland, KY|38.3703|-82.7134|nondenom|12001 Twin Ridge Ct|Ashland|KY|41102
+o266084226875242|New Beginnings Baptist Church|38.8796|-82.0540|baptist|8443 Sandhill Rd|Point Pleasant|WV|25550|(304) 675-4458
+o266219786586285|Midland Missionary Baptist Church|38.6586|-82.8523|baptist|6747 Gallia Pike|Franklin Furnace|OH|45629|(740) 464-8604
+o266237798511107|Milton United Methodist Church|38.4357|-82.1328|methodist|1007 Church St|Milton|WV|25541|(304) 743-6461|http://miltonwvumc.org/
+o266404934845713|Little White Oak Baptist Church|38.5428|-82.9761|baptist||Greenup|KY||(606) 923-3443|https://www.kjvchurches.com/churches/united-states/kentucky/greenup/load-independent-baptist-church-greenup-ky/
+o266753734285105|White Oak Baptist Church|38.9388|-82.2162|baptist|1555 Nibert Rd|Gallipolis|OH|45631|(740) 367-7112
+o267476069215840|Living Waters Revival Center|38.4163|-82.4707||831 Virginia Ave|Huntington|WV|25704|(304) 634-6030
+o26759600061421|High Adventure Church|38.0297|-82.1275||30 Fleming Dr|Harts|WV|25524|(304) 855-8411
+o267918912380068|Resurrected Life Church of God|38.8824|-82.9606|pentecostal|504 Morris Lane-Blue Run Rd|Lucasville|OH|45648|(740) 529-1709|https://lucasvillecog.org/
+o267964521271929|City Mission Church|38.5414|-82.6876||710 N 5th St|Ironton|OH|45638|(740) 532-5041|http://citymissionchurch.org
+o267985369069243|South Webster Baptist Church|38.8172|-82.7253|baptist|50 Tyrell St|South Webster|OH|45682|(740) 778-2089|https://south-webster-baptist-church.hub.biz
+o26800316081988|First Baptist Church|38.3896|-82.7030|baptist|11512 Midland Trail Rd|Ashland|KY|41102|(606) 928-8582
+o268200916142616|Ranger Full Gospel|38.1189|-82.1839|pentecostal|2926 McClellan Hwy|Ranger|WV|25557|(304) 855-3706
+o268552249033328|Grandview Church of God|38.4437|-82.6333|pentecostal|4546 Sherwood Dr|Ashland|KY|41101|(606) 325-8840|http://www.grandviewchurchofgod.worthyofpraise.org/
+o268735713808691|Pentecostal Lighthouse Church|38.3539|-82.5051|pentecostal|2909 Route 75|Huntington|WV|25704|(304) 453-3244
+o268970084432676|Bald Knob UB Church|38.5728|-82.5123||7170 County Road 6|Kitts Hill|OH|45645|(740) 643-2128
+o269843301554715|Willard Wesleyian Church|38.2109|-82.8973||9268 KY-1|Grayson|KY|41143|(606) 475-0309|https://www.wesleyan.org
+o269852053815187|Grayson United Pentecostal Church|38.3448|-82.9468|pentecostal|Hord Street|Grayson|KY|41143
+o270382575025858|Gospel Light Baptist Church|38.4237|-82.7025|baptist|1115 N Trinity Ln|Ashland|KY|41102|(606) 928-0016|https://gospellightashland.com/
+o270383401626317|England Hill FWB|38.3940|-82.6032||10201 Mayo Trail Rd|Catlettsburg|KY|41129|(304) 544-0173|http://www.englandhillfwb.com
+o270549727889333|Joshua Church|38.5213|-82.6747||1724 S 3rd St|Ironton|OH|45638|(502) 477-1987
+o271256081197520|Oak Grove Church of Christ|38.3107|-82.9190|churchofchrist|1525 Damron Br|Grayson|KY|41143|(606) 474-6230|http://www.oakgrovecoc.org/
+o271740277506272|First Altizer Free Will Baptist Church|38.4147|-82.3645|baptist|216 3rd St|Huntington|WV|25705|(304) 522-8247|http://www.wix.com/lphtml/parking
+o271798661752905|Madison Missionary Baptist Church|38.8711|-82.8636|baptist|13400 SR 335|Minford|OH|45653|(740) 820-2708
+o272398963382948|Salem United Baptist Church|38.2807|-82.2729|baptist|BOWENS CREEK ROAD|Branchland|WV|25506
+o273259828218331|But God Worship Center|38.5227|-82.6757||1606 S 3rd St|Ironton|OH|45638|(740) 307-3162|http://butgodworshipcenter.com/
+o274212521076158|Fallsburg Tabernacle Church|38.1757|-82.6749||6011 N Highway 3|Louisa|KY|41230|(606) 686-2712
+o27470349919028|Milton Free Methodist Church|38.4332|-82.1476|methodist|1741 US-60|Milton|WV|25541|(740) 744-8288
+o2751596910259|Old Philadelphia Tabernacle|38.8942|-82.5921||87 Slusher Rd|Oak Hill|OH|45653|(740) 259-5829|https://www.youtube.com/@OldPhiladelphiaTabernacle
+o275163524282940|New Heights Church|38.4346|-82.1353||1145 N Main St|Milton|WV|25541|(304) 743-1145|http://www.NewHeightsWV.com/
+o275251846377139|Jesus Church|38.4181|-82.5023||9136 County Road 1|South Point|OH|45680||https://cash.app/$RitaMuncy
+o276380327209024|Silver Memorial Original Free Will Baptist|38.8404|-82.1517|baptist|128 Rand Ave|Gallipolis|OH|45631
+o276415875377179|Cedar Street Baptist Church|38.4436|-82.3633|baptist|145 County Road 411|Proctorville|OH|45669|(740) 861-8769
+o276440861468326|Humble Church|38.8933|-82.5770||202 Evan St|Oak Hill|OH|45656|(740) 978-7205
+o277011392681728|Freedom's Promise Ministries|38.5819|-82.0017||19966 Winfield Rd|Fraziers Bottom|WV|25082|(304) 531-5353|http://www.freedomspromiseministries.net/
+o277012980262179|Garner Missionary Baptist Church|38.3115|-82.7131|baptist|19231 KY-3|Rush|KY|41168|(606) 928-2440
+o277103481221747|Salvation Army Portsmouth|38.7374|-82.9925|salvation|1001 9th St|Portsmouth|OH|45662|(740) 353-2400|http://www.portsmouth.salvationarmy.org/
+o277331099506085|Smokey Valley Enterprise Baptist|38.1102|-82.6623|baptist|1042 Chapel Rd|Louisa|KY|41230|(606) 638-4147|https://lycom.co
+o277550601479240|First Church Of The Nazarene|38.5235|-82.7313|nazarene|2310 Bellefonte Rd|Flatwoods|KY|41139|(606) 836-1654
+o278527642995417|Cherokee Freewill Baptist Chr|38.0289|-82.8402|baptist|5905 N Highway 201|Blaine|KY|41124|(606) 652-9412
+o279105278085289|Milton Church of Christ|38.4350|-82.1465|churchofchrist|1702 2nd St|Milton|WV|25541|(304) 743-8045|http://church-of-christ.org
+o279391212124659|Raceland Christian Church|38.5380|-82.7460||210 Caroline Rd|Russell|KY|41169|(606) 836-9924|http://www.racelandchristian.com
+o279762255195191|Cando Church Of FreeWill Baptist|38.0090|-82.7564|baptist|3060 Mattie Rd|Louisa|KY|41230|(606) 652-3620|http://www.app.sos.ky.gov
+o280105598955564|Risen King Church|38.4193|-82.0330||2438 US-60|Hurricane|WV|25526|(304) 562-5114|http://www.risenkingchurch.org/
+o280259606786069|Oakview Baptist Church|38.3917|-82.5836|baptist|1340 Barger Hill Rd|Kenova|WV|25530|(304) 453-1600
+o280260522427212|Reorganized Church of Jesus|38.5556|-82.7136||1508 S 9th St|Ironton|OH|45638|(740) 532-1621|http://cofchrist.org
+o28029195434038|Church of Christ at Fifth Street|38.3838|-82.4569|churchofchrist|2402 5th St|Huntington|WV|25701|(304) 528-9694|http://www.cocfifthstreet.com/
+o280480632500351|Church of Hope, Huntington, WV|38.4294|-82.4102||123 26th St|Huntington|WV|25703||http://www.church-of-hope.com/
+o280527017182211|Community Bible Church|38.8892|-82.9967|nondenom|230 Fairground Rd|Lucasville|OH|45648|(740) 259-2196|http://www.communitybiblechurchohio.com/
+o280913740809242|Pentecostal Holiness Tabernacle|38.5084|-82.7201|pentecostal|906 McCowan St|Flatwoods|KY|41139|(606) 388-2448|http://pentecostalholinesstab.com
+o280946623267930|Ebenezer Church|38.3678|-82.5817|baptist||Kenova|WV|25530|(304) 453-4726|https://tithe.ly/give
+o2845737174941|First Baptist Church Oak Hill|38.8879|-82.5357|baptist|13916 State Route 279|Oak Hill|OH|45656|(740) 682-6091|http://fbckenova.com
+o29265502101278|Main Street Baptist Church|38.4954|-82.6499|baptist|108 Main St|Coal Grove|OH|45638|(740) 377-2257
+o29677726631327|Harvest Baptist Church|38.9475|-82.6881|baptist|5416 Riegel Ridge Rd|Oak Hill|OH|45656|(740) 464-9922|https://www.harvest-baptist.church/
+o30740195122231|Greenup Church of God|38.5726|-82.8378|pentecostal|713 Highland Ave|Greenup|KY|41144|(606) 473-7909|http://www.freedomworship.org/
+o30982484965051|Gethsemane United Baptist Church|38.3802|-82.2944|baptist|3194 Booten Creek Rd|Barboursville|WV|25504|(304) 544-0829
+o31071594918256|Little Sandy Baptist Church|38.5455|-82.8652|baptist|3569 KY-3307|Greenup|KY|41144|(423) 255-8723|https://www.littlesandybaptist.com
+o32555437057203|Cyrus Chapel United Methodist|38.2889|-82.5981|methodist|7833 Durbin Rd|Catlettsburg|KY|41129|(606) 739-9029|http://archives.umc.org/Directory/ChurchDetails.asp
+o32578511052338|Load Christian Baptist Church|38.5479|-82.9726|baptist|16384 State Route 7|Greenup|KY|41144
+o33028370832654|Wildwood Church of God|38.4512|-82.6584|pentecostal|3500 S 29th St|Ashland|KY|41102|(606) 324-7520|http://www.Wildwood.church/
+o33100186867299|Summit Baptist Church|38.4359|-82.6951|baptist|1024 KY-716|Ashland|KY|41102|(606) 928-6551|http://summitchurch.org
+o33137354616294|Hurricane Church of Christ|38.4246|-82.0193|churchofchrist|600 Midland Trail|Hurricane|WV|25526|(304) 562-6491|http://hurricanechurchofchrist.com/
+o33200439121249|Holy Ghost Fire Pentecostal Church|38.3437|-82.9557|pentecostal|881 KY-1947|Grayson|KY|41143
+o3327106656070|First Southern Baptist Chapel|38.4248|-82.5761|baptist|113 Collins Ave|South Point|OH|45680|(740) 377-4549|http://fsbcofsouthpoint.net/
+o33507272059762|Grace Life Church|38.4199|-82.0456||93 Joy Ln|Culloden|WV|25510|(304) 993-5459|http://www.gracelifewv.com/
+o34150509854571|Jesus’ Church of Barboursville|38.3612|-82.2438||2862 Ousley Gap Rd|Barboursville|WV|25504
+o34385298917862|Trinity Assembly of God|38.4977|-82.6524|pentecostal|111 Lincoln St|Coal Grove|OH|45638|(740) 818-6035|http://trinityag.info/
+o35370614347408|Genoa Church of God|38.1150|-82.4600|pentecostal|22279 Route 152|Genoa|WV|25517|(304) 385-4600|http://www.genoachurchofgod.com/
+o36797956781488|Sacred Heart Mission Point Pleasant WV|38.8643|-82.1258|catholic|2222 Jackson Ave|Point Pleasant|WV|25550|(304) 273-2175|http://www.sacredheartcatholiccommunity.com
+o37582270782956|First Culloden Missionary Baptist Church|38.4180|-82.0643|baptist|2059 Church St|Culloden|WV|25510|(304) 743-1687
+o37887252231402|Bairtown Church of God|38.2403|-82.7541|pentecostal|Beartown Church Cemetary|Olive Hill|KY|41164|(606) 356-9135
+o3826184341151|Spring Valley Freedom Baptist Church|38.3835|-82.5220|baptist|1600 Spring Valley Dr|Huntington|WV|25704|(304) 429-4951|https://svfbc.com/
+o38271466710262|Fellowship Baptist Church|38.7258|-82.9427|baptist|23 Rainbow Ln|South Shore|KY|41175|(606) 932-9505
+o38742285114285|Mount Calvary Freewill Baptist Church|38.6784|-82.6631|baptist|OH-93|Pedro|OH|45659|(740) 533-0267
+o39006161669306|Willing Heart Outreach for Christ|38.8519|-82.1371||1301 Main St|Point Pleasant|WV|25550|(304) 675-8800
+o3937470985459|New Covenant Fellowship|38.1642|-82.5002||1753 Fort Gay Rd|Fort Gay|WV|25514
+o39580765264665|Unity Baptist Church|38.4576|-82.6461|baptist|2320 29th St|Ashland|KY|41101|(606) 324-7157|http://www.unitybaptistashland.com/
+o40401393101300|Jeffersonville Missionary Baptist Church|38.5059|-82.6455|baptist|412 Washington St|Coal Grove|OH|45638|(740) 532-0434|http://www.jeffersonvillembc.com/
+o40736280552947|South Point Christian Church|38.4227|-82.5869||101 Park Ave|South Point|OH|45680|(740) 377-2390
+o40910719842760|Wheelersburg Baptist Church|38.7294|-82.8547|baptist|11712 Gallia Pike|Wheelersburg|OH|45694|(740) 574-5116|http://www.wheelersburgbaptist.com/
+o41173048667373|Hilltop Christian Baptist Church|38.4848|-82.6732|baptist|713 Wheatley Rd|Ashland|KY|41101|(606) 325-7255|http://www.hilltopcbc.com/
+o41236916384479|Wheelersburg United Methodist Church|38.7279|-82.8541|methodist|11605 Gallia Pike|Wheelersburg|OH|45694|(740) 574-2900|http://burgchurch.com/
+o42060257331017|Pentecostal Truth Ministries|38.4127|-82.4771|pentecostal|1208 Adams Ave|Huntington|WV|25704|(304) 697-5600
+o42797338984255|Rome Presbyterian chuch|38.4467|-82.3526|presbyterian|378 Township Rd 1105|Proctorville|OH|45669
+o42902993480196|New Beginnings Church of God|38.4010|-82.5810|pentecostal|1616 Poplar St|Kenova|WV|25530|(304) 908-1034|http://www.nbchog.org/
+o44658414198465|Calvary Apostolic Lighthouse|38.5461|-82.7708|pentecostal|927 Monroe Ave|Wurtland|KY|41144|(606) 836-5552|https://www.calwurtland.com/
+o45298293828141|Living Word Tabernacle|38.4074|-82.5290||7448 County Road 1|South Point|OH|45680|(740) 894-1534|http://www.livingwordtabernacle.com
+o4589867089579|Rock of Salvation Community Church|38.3347|-82.4613|nondenom|3880 WV-75|Huntington|WV|25704
+o46217560251980|Wheelersburg Church of Christ|38.7136|-82.8542|churchofchrist|10599 Gallia Pike Rd|Wheelersburg|OH|45694|(740) 574-8177|http://www.wheelersburgchurch.com/
+o46591444621118|Wayne United Methodist Church|38.2208|-82.4434|methodist|615 Cleveland St|Wayne|WV|25570|(304) 272-3205|http://waynemethodist.com/
+o47098017737466|Lloyd Church of the Nazarene|38.6143|-82.8633|nazarene|157 Ohio River Rd|Greenup|KY|41144|(606) 473-7279|http://www.nazarene.org/
+o47231341352386|First Baptist Church|38.5133|-82.6882|baptist|901 Ashland Dr|Russell|KY|41169|(606) 836-5111|http://www.fbcrussell.org/
+o47240524117271|Clyffeside Worship|38.4553|-82.6154|churchofchrist|514 39th Street #0|Ashland|KY|41101|(606) 325-1182|http://www.church-of-christ.org
+o47565108001114|St Louis Catholic Church|38.8093|-82.2069|catholic|85 State St|Gallipolis|OH|45631|(740) 446-0669|http://stlouiscatholicchurchgallia.org/
+o48120193144877|Saltpetre Community Church|38.0811|-82.5524|nondenom|330 Saltpetre Rd|Fort Gay|WV|25514|(304) 648-7255|https://www.scc.life/
+o48584864896988|Faith Baptist Church|38.8503|-82.2994|baptist|3615 Jackson Pike|Bidwell|OH|45614|(740) 446-2607|http://faithbaptistbidwell.org/
+o48892561046379|Apostolic Lighthouse|38.7544|-82.9334|pentecostal|4140 Gallia St|New Boston|OH|45662|(740) 456-4982
+o49449244480784|Dwelling Place Church|38.5183|-82.6668||2319 S 6th St|Ironton|OH|45638|(740) 479-5618|http://www.dpcironton.com/
+o49698644782512|Westmoreland Church of Christ|38.4047|-82.5051|churchofchrist|3209 Auburn Rd|Huntington|WV|25704|(304) 429-4803|http://huntingtonchristianchurchdotorg.wordpress.com
+o50202993073050|Revolution Student Ministries|38.8498|-82.1370||1100 Main St|Point Pleasant|WV|25550|(304) 675-4061
+o50651520132023|Pleasant Ridge Church of Christ|38.5516|-82.3413|churchofchrist|159 Township Rd 235|Proctorville|OH|45669
+o50673852683727|Laywell Church of Christ|38.3704|-82.0310|churchofchrist|4824 Sycamore Rd|Culloden|WV|25510|(304) 562-9183
+o50843470230543|New Boston Church of God of Prophecy|38.7482|-82.9389|pentecostal|201 Ohio Ave|New Boston|OH|45662|(740) 529-0358|http://www.cogop.org/
+o51424059473087|Faith Gospel Church|38.7637|-82.1964||500 Church St|Gallipolis Ferry|WV|25515|(304) 675-1491
+o52256962339600|Freedom Chapel Church|38.4293|-82.4568||309 Big Branch Rd|Chesapeake|OH|45619|(740) 442-0940|http://www.freedomchapelchurch.org/
+o52365513259062|Trinity United Methodist Church|38.2774|-82.0990|methodist|8118 Dingess Ave|Hamlin|WV|25523|(304) 824-3787
+o53375084216037|Teays Valley Christian Church|38.4301|-82.0187||108 Lakeview Dr|Hurricane|WV|25526|(304) 562-9265|http://lakeviewchristian.weebly.com/
+o53433481729311|Lake Road Free Will Baptist|38.3039|-82.9653|baptist|2138 KY-7|Grayson|KY|41143|(606) 474-8561|https://lake-road-freewill-baptist-church.hub.biz/
+o53811112829209|Wurtland United Methodist Church|38.5484|-82.7791|methodist|502 Fulton Ave|Wurtland|KY|41144|(606) 836-1544|http://umc.org/
+o54915000825691|North Moreland Christian Baptist Church|38.7654|-82.9361|baptist|1910 Harrisonville Ave|Portsmouth|OH|45662|(740) 456-6066
+o55458426017601|New Beginning Community Church Louisa|38.1129|-82.6084|nondenom|109 S Lackey Ave|Louisa|KY|41230|(304) 648-2224
+o55686411810723|Kingdom Builders Evangelistic|38.7445|-82.9889||1629 Waller St|Portsmouth|OH|45662|(740) 353-0866|https://kingdom-builders-evangelistic-ministries.hub.biz/
+o55857200212094|Cornerstone Church of the Nazarene|38.7361|-82.8581|nazarene|12138 Gallia Pike Rd|Wheelersburg|OH|45694|(740) 574-2012|https://www.facebook.com/profile.php
+o56522066760796|Bible Apostolic Church|38.3866|-82.3844|pentecostal|3521 Hal Greer Blvd|Huntington|WV|25701|(304) 962-2450|https://linktr.ee/BibleApostolicChurch
+o56820887540216|Crane Creek Baptist Church|38.5130|-82.9575|baptist|84 Carmen Ln|Greenup|KY|41144|(606) 473-2243
+o57137394244997|True Light Baptist Church|38.7611|-82.8933|baptist|517 Harding Ave|Portsmouth|OH|45662|(740) 876-8808|http://www.truelightbaptistchurch.org
+o5985011825239|South Shore Church of God|38.7243|-82.9647|pentecostal|85 Cecil Robbins Ave|South Shore|KY|41175|(606) 932-6185
+o601481131928|Church of the King|38.5309|-82.6787||801 S 5th St|Ironton|OH|45638|(740) 532-6522|http://www.cotksouthernohio.org/
+o61711802064157|Better Life Church|38.4176|-82.6999||1524 Shopes Creek Rd|Ashland|KY|41102|(606) 780-0084
+o61737292510111|Chinns Branch Baptist Church|38.5400|-82.7644|baptist|298 KY-693|Greenup|KY|41144|(606) 836-7142
+o62469930096413|Ashland Bible Missionary Church|38.4570|-82.6298||1616 39th Street|Ashland|KY|41101|(606) 386-1363
+o62668681345190|Church of God|38.1164|-82.5945|pentecostal|8507 Vancouver St|Fort Gay|WV|25514|(304) 648-7065|http://www.churchofgod.org
+o63343243439825|Christ Temple Church|38.3986|-82.4567||2400 Johnstown Rd|Huntington|WV|25701|(304) 525-2400|https://www.ctcwv.com/
+o63553956982831|Fellowship of Faith|38.8961|-82.3797||20344 State Route 554|Bidwell|OH|45614|(740) 245-0900|http://www.fofriogrande.org/
+o63665655813178|Church of the Resurrection|38.4122|-82.4400||949 10th Ave|Huntington|WV|25701|(513) 265-3289|https://churchoftheresurrectionwv.com/
+o64081547435303|Apostolic Gospel Church|38.8212|-82.1776|pentecostal|1812 Eastern Ave|Gallipolis|OH|45631|(304) 593-3095
+o643793966067|First Baptist Church|38.5719|-82.8306|baptist|1116 E Main St|Greenup|KY|41144|(606) 473-9744|https://www.greenupfbc.net/contact
+o65352213014141|First Presbyterian Church|38.8084|-82.2060|presbyterian|51 State St|Gallipolis|OH|45631|(740) 446-1030|http://www.gallipolispresby.org/
+o65758109426555|Rush Baptist Church|38.3316|-82.7792|baptist|15628 KY-854|Rush|KY|41168|(606) 547-2844
+o65938299501722|Charity Fwb Church|38.8749|-82.8050||2083 Stockham Rd|Minford|OH|45653|(740) 820-8527
+o65949139065135|Lakeside Church|38.7549|-82.9282||Clayport St|New Boston|OH|45662|(740) 456-4994|https://www.podomatic.com/podcasts/lakesidecc
+o66570464005443|Yahshua's Sabbath Tabernacle|38.4430|-82.4674||1338 Co Rd 31|Chesapeake|OH|45619|(304) 523-6602|http://yahst.com/sermonNotes.php
+o66795083971222|Mason Street Baptist Church|38.4372|-82.1297|baptist|622 Mason St|Milton|WV|25541
+o66940241600404|Community Holiness Chapel|38.4844|-82.2990|pentecostal|6533 Sanns Dr|Lesage|WV|25537|(304) 529-7187|http://Communityholinesschapel.com/
+o67043882723925|Merritts Creek Church Of Christ|38.3341|-82.2766|churchofchrist|5229 State Hwy 10|Barboursville|WV|25504|(304) 948-1112
+o67752631324045|Catalpa Freewill Baptist Church|38.1846|-82.6087|baptist|24241 Highway 23|Louisa|KY|41129|(606) 686-2500
+o67797636846177|Church of Christ on Greasy Ridge|38.5297|-82.4234|churchofchrist|5964 County Road 2|Chesapeake|OH|45619|(740) 867-8076|http://www.greasyridge.churchofchrist.info/
+o67825084667621|Oakview Independent Baptist Church|38.4580|-82.6488|baptist|2726 Oakview Rd|Ashland|KY|41101||https://www.gospelgigs.com/showpage.asp
+o68405403819677|East Fork Freewill Baptist Church|38.0828|-82.1570|baptist|14 Mountain Rd|Ranger|WV|25557
+o69090271082096|Crook Chapel Church of God (Holiness)|38.4333|-82.1439|pentecostal|1503 Green Valley Rd|Milton|WV|25701|(304) 550-3484
+o69135053863514|Bear Creek Pentecostal|38.3184|-82.6768|pentecostal|18730 Bear Creek Rd|Catlettsburg|KY|41129|(606) 928-1277
+o69204535830874|Prayer chain of baker chapel church|38.1839|-82.7837||3900 Little Cat Fork Rd|Louisa|KY|41230|(606) 929-5361
+o69587074620689|Tri-state Worship Center|38.4211|-82.5690||901 Solida Rd|South Point|OH|45680|(740) 523-0231|https://tswc.org
+o69621135990583|Old Orchard Christian Church|38.4532|-82.6389||3600 Blackburn Ave|Ashland|KY|41101|(606) 325-2778|https://www.oldorchard.cc/
+o70400560331348|River City Fellowship|38.8077|-82.2093||252 3rd Ave|Gallipolis|OH|45631|(740) 446-2474|http://www.rivercityfellowship.com/
+o71154123370915|Oasis Christian Tabernacle|38.8606|-82.2020||3773 Georges Creek Rd|Gallipolis|OH|45631|(740) 446-7929|http://www.oasischristiantabernacle.com/
+o7130998116820|Community Presbyterian Church|38.4918|-82.6871|presbyterian|605 Bellefonte Princess Rd|Ashland|KY|41101|(606) 324-6484|http://communitypresbyterian.org/
+o71712279498897|Missional Community Baptist Church|38.8668|-82.9721|baptist|1101 Cook Rd|Lucasville|OH|45648|(740) 497-2851
+o71998679577936|Four Mile Christian Church|38.9829|-82.6419||6644 Four Mile Rd|Jackson|OH|45640|(740) 288-1622|http://www.yellowpages.com/jackson-oh/mip/fourmile-christian-church-455332525
+o72117868755184|Open word ministry|38.4228|-82.5059||2630 charlie creek rd|South Point|OH|45680|(304) 638-8713
+o72152751656299|Scioto Catholic|38.7253|-82.8384|catholic|2167 Lick Run Lyra Rd|Wheelersburg|OH|45694|(740) 574-5486|http://www.parishesonline.com/find/st-peter-in-chains-parish
+o72248743474437|Lighthouse Free Will Baptist Church|38.1185|-82.6096|baptist|103 Lock St|Louisa|KY|41230
+o72653517809314|Whosoever Worship Center|38.4680|-82.6192||3232 Greenup Ave|Ashland|KY|41101|(606) 324-9327
+o72712709137971|Christ Temple Apostolic Aoh|38.4179|-82.4244|pentecostal|1803 8th Ave|Huntington|WV|25703|(304) 525-4856|http://www.christtemplechurch.net
+o7416013164153|South Shore First United Methodist Chrurch|38.7172|-82.9606|methodist|950 Main Street|South Shore|KY|41175|(606) 932-3525
+o74657753194044|St Stephens Catholic Church|38.4300|-82.1908|catholic|651 Hollow Rd|Ona|WV|25545|(304) 743-3234|http://www.ststephens1.com/
+o74741610317321|Mt Zion Baptist Church|38.7407|-82.9905|baptist|1132 13th St|Portsmouth|OH|45662|(740) 353-7472|http://mtzionchapelbaptistchurch.weebly.com/
+o75909184747249|Spring Valley Freewill Baptist Church|38.3646|-82.5161|baptist|12 Hearth Pl|Huntington|WV|25704|(304) 429-3348
+o76047892418786|Leatherwood Missionary Baptist Church|38.4033|-82.5358|baptist|132 Township Road 1019|South Point|OH|45680|(740) 867-2161
+o76097362671705|Living Water Free Methodist Church|38.4151|-82.3618|methodist|119 5th St|Huntington|WV|25705|(360) 882-4220
+o76282802461177|Stockdale UCC|38.9568|-82.8571|ucc|499 OH-335|Beaver|OH|45613|(740) 820-4625|http://www.stockdaleucc.org/
+o76378734566694|Community Missionary Baptist Church|38.5366|-82.6830|baptist|4049 State Route 93 # 293|Ironton|OH|45638|(740) 533-9263|http://communitymissionarybaptistchurch.com
+o77292720739799|Heritage Baptist Church|38.8606|-82.2045|baptist|4045 Georges Creek Rd|Gallipolis|OH|45631|(740) 446-0188|http://www.hbc-ashland.com
+o77341056571107|Argillite Church of the Nazarene|38.4900|-82.8413|nazarene|KY-1|Argillite|KY|41121|(606) 473-3513|http://argillitenazarene.org/
+o77481617948429|Unity Full Gospel Fellowship|38.7564|-82.9319|pentecostal||New Boston|OH
+o77690362000551|Sandy City Free Will Baptist Church|38.4379|-82.6085|baptist|988 Center St|Catlettsburg|KY|41129|(606) 739-6948
+o78070693353770|Seventh-Day Adventist Church|38.4602|-82.6304|adventist|4009 Hart St|Ashland|KY|41101|(606) 329-0133|http://ashland25.adventistchurchconnect.org
+o7917536383259|Hope Baptist Church|38.9998|-82.0588|baptist|570 Grant St|Middleport|OH|45760|(740) 992-5334|http://www.hopetoledo.org
+o79753839733190|Mossy Bottom Chapel|38.4789|-82.6702||112 Marcum St|Ashland|KY|41102
+o79875890844585|King's Addition Baptist Church|38.7276|-82.9485|baptist|266 Kings Addition Ln|South Shore|KY|41175|(606) 932-4741
+o79935312080786|Transformation Community Church|38.4099|-82.4758|nondenom|1201 Madison Ave|Huntington|WV|25704|(304) 529-4757|https://www.transformationcc.com/
+o80131780879880|Advance Methodist Church|38.5145|-82.7201|methodist|1007 Bellefonte Rd|Flatwoods|KY|41139|(606) 836-5634|http://www.advancechurch.net/
+o80199885848778|Emmanuel Community Church|38.4096|-82.3996|nondenom||Huntington|WV||(304) 697-3002|http://emmanuelcommunity.org
+o80605529914681|East Hall Prayer Room|38.4239|-82.4266||Marshall Community and Technical College|Huntington|WV|25755
+o80782573012767|Hyland Heights Baptist Church|38.3897|-82.6038|baptist|7623 McComis Dr|Catlettsburg|KY|41129|(606) 739-6813|http://www.hhmbc.org
+o81064429305548|Bethel Presbyterian Church|38.8604|-82.5576|presbyterian|610 Gallia Blackfork Rd|Oak Hill|OH|45656|(740) 682-6196
+o81090585824211|River Cities Community Church|38.4159|-82.3185|nondenom|2096 US Route 60|Huntington|WV|25705|(304) 736-8197|http://www.roundchurch.net/
+o81607816391257|Westwood Christian Church|38.4831|-82.6702||424 Wheatley Rd|Ashland|KY|41101|(606) 329-2151|http://www.westwoodchristianchurch.net
+o82549580891365|Pleasant View Church|38.7321|-82.1744||Pleasant Ridge Rd|Gallipolis Ferry|WV|25515|(800) 952-1457
+o8297065156282|Abundant Life Baptist Church|38.4421|-82.3901|baptist|5995 OH-7|Proctorville|OH|45669|(740) 886-8396|http://www.albcohio.org/
+o83257588244424|Christ's Brethren Church|38.8274|-82.9270|mennonite|5877 N State Route 139|Lucasville|OH|45648|(740) 820-6877|http://www.plymouthbrethrenchristianchurch.org/media
+o83461310490509|Emmanul Baptist Church|38.4480|-82.9521|baptist|3486 Laurel Rd|Greenup|KY|41144|(606) 473-9134
+o83554851367860|Webb Chapel Church|38.1345|-82.7893||3737 KY-828|Louisa|KY|41230|(606) 686-2161
+o83589741052561|Canada Chapel|38.2284|-82.4214||1155 Rte Fork Wilson Creek|Wayne|WV|25570|(681) 204-7119
+o83641741880108|New Hope United Methodist Church|38.4474|-82.3743|methodist||Proctorville|OH|45669|(740) 886-5311|http://www.umc.org
+o83757462614182|Flatwoods Church of Christ|38.5201|-82.7198|churchofchrist|2100 Argillite Rd|Flatwoods|KY|41139|(606) 836-4207|http://www.flatwoodschurchofchrist.org/
+o83924391513152|The Church at the Falls|38.1749|-82.6734|baptist|3 Horseshoe Rd|Louisa|KY|41230|(606) 624-6471|https://www.scc.life/catf
+o84257787245145|First Christian Holiness Church|38.7495|-82.9400|pentecostal|321 Ohio Ave|New Boston|OH|45662|(740) 456-8116|http://1stchristianholinesschurch.yolasite.com
+o84654575774896|Hilltop Methodist Church|38.1132|-82.6175|methodist|816 Pine Hill Road|Louisa|KY|41230|(606) 638-4404|https://www.louisaunitedmethodistchurch.org/
+o84956749287086|The crossing bc|38.4388|-82.3866||6262 County Road 107|Proctorville|OH|45669|(606) 233-4608|http://www.thecrossingbc.com
+o85779209775675|Church of Christ In Christian Union Office|38.7582|-82.9325|churchofchrist|4205 Cedar St|Portsmouth|OH|45662|(740) 456-4390|http://www.cccuhq.org/churches
+o86537698474811|Christ Presbyterian Church|38.4120|-82.3602|presbyterian|55 W Pea Ridge Rd|Huntington|WV|25705|(681) 204-3904|https://christpreswv.org/
+o86629232966458|Scioto Baptist Church|38.9414|-82.9898|baptist|2111 Cockrells Run Rd|Lucasville|OH|45648|(740) 259-2787
+o88652017711433|Princess Church of Christ|38.3803|-82.7517|churchofchrist|906 Midland Trail|Ashland|KY|41102|(606) 739-6517
+o88741710838341|Oasis Christian Church|38.4135|-82.5102||8539 County Road 1|South Point|OH|45680|(304) 302-6913
+o90014798469269|New Hope Baptist Church|38.4711|-82.6266|baptist|2717 Carter Ave|Ashland|KY|41101|(606) 324-1795|https://www.nhmbchurchashland.com/
+o90261014895063|Crown City Wesleyan Church|38.5855|-82.2922|methodist|26074 OH-7|Crown City|OH|45623|(740) 256-6993|http://www.ccwc2015.wix.com/ccwc
+o9034812263621|Ironville Independent Baptist Church|38.4580|-82.6940|baptist|4421 Pine St|Ashland|KY|41102
+o907728764499|Jeanettes Creek Christian Baptist Church|38.6251|-82.8337|baptist|623 Jr Furnace-Powellsville Rd|Franklin Furnace|OH|45629|(740) 354-9649
+o90879192109662|Pentecostal Victory Chapel|38.7698|-82.8696|pentecostal|101 Labold Ave|Portsmouth|OH|45662|(740) 464-2613
+o91383321952973|New Life Fellowship Baptist Church|38.5327|-82.6965|baptist|418 Beech St|Russell|KY|41169|(606) 836-5594
+o91879297732602|reGeneration Church|38.4034|-82.3866||68 Holley Ave|Huntington|WV|25705|(304) 314-2548|http://www.regenerationwv.com/
+o92945386556101|Potters Wheel Pentecostals|38.8123|-82.1966|pentecostal|750 1st Ave|Gallipolis|OH|45631|(740) 446-6980|http://potterswheelpent.com
+o93687933166933|Union Baptist Church|38.4227|-82.1181|baptist|1295 James River Tpke|Milton|WV|25541|(304) 743-1300|http://www.unionbaptistwsnc.org
+o93963325681257|3:6 Ministries|38.7650|-82.8404||1650 Lang Slocum|Wheelersburg|OH|45694|(740) 858-9795
+o94187255030317|Hanging Rock Nazarene Church|38.5602|-82.7200|nazarene|400 Main St|Ironton|OH|45638|(740) 532-2098
+o94263855073147|FCC Grayson|38.3339|-82.9470||287 Pomeroy St|Grayson|KY|41143|(606) 474-5464|http://www.fccgrayson.com/
+o94476752348478|First Independent Baptist Church|38.3944|-82.5754|baptist|848 13th St|Kenova|WV|25530|(304) 453-6837|http://www.fimbckenova.org/contact-us.html
+o95032140114225|Church of Christ In Christian Union|38.8241|-82.1712|churchofchrist|2173 Eastern Ave|Gallipolis|OH|45631|(740) 446-7119|https://l.facebook.com/l.php
+o96399776179112|Defender Chapel Church|38.4379|-82.4139||689 County Road 3|Chesapeake|OH|45619
+o97037981760333|The Table Church|38.0982|-82.6137||113 Southland Drive Suite 4|Louisa|KY|41230|(606) 615-2872|http://www.TheTableLouisa.com/
+o97240592218974|Little Kyger Congregational Church|38.9094|-82.1386|ucc|Little Kyger Rd|Cheshire|OH|45620
+o98805991999002|Sandhill IPCC Sandhill Church|38.7286|-82.9207||Second St|South Shore|KY|41175|(740) 821-0766
+o99308019807083|39th Street Baptist Church of Jesus Christ|38.4550|-82.6187|baptist|732 39th Street|Ashland|KY|41101|(606) 325-0587
+o9960879449032|Freedom Tabernacle Church|38.2438|-82.7253||242 Freedom Tabernacle Rd|Webbville|KY|41180|(606) 652-9328
+r10180948|Saint Johns Episcopal Church|38.4100|-82.3921|episcopal|3000 Washington Blvd #1633|Huntington|WV|25705|(304) 525-9105|http://stjohnshuntingtonwv.org/
+r10976036|Highlawn United Methodist Church|38.4295|-82.4033|methodist|225 28th St|Huntington|WV|25702|(304) 525-3581
+r10982339|Highlawn Presbyterian Church|38.4309|-82.4021|presbyterian|2814 Collis Avenue|Huntington|WV|25702|(304) 522-1676|http://www.highlawnpc.org/
 r7826521|Holy Redeemer Church|38.7360|-82.9864|catholic||Portsmouth|OH
-r8632996|Fifth Avenue Baptist Church|38.4199|-82.4387|baptist||Huntington|WV|||http://fifthavenuebaptist.org/
-r8676376|Central Christian Church|38.4209|-82.4379|||Huntington|WV|||https://www.centralchristianhuntington.org/
-w1008267441|Eno Church|38.9727|-82.2382|||Vinton|OH
-w1043083641|First Christian Church|38.7201|-82.9679|disciples||South Shore|KY
-w1058303441|Gateway Church|38.4717|-82.6623||444 Blackburn Avenue|Ashland|KY|41101||https://thegate.life/|Su 09:30,11:15
+r8632996|Fifth Avenue Baptist Church|38.4199|-82.4387|baptist|1135 5th Ave|Huntington|WV|25701|(304) 523-0115|http://fifthavenuebaptist.org/
+r8676376|Central Christian Church|38.4209|-82.4379||1202 5th Ave|Huntington|WV|25701|(304) 525-7727|https://www.centralchristianhuntington.org/
+w1008267441|Eno Church|38.9727|-82.2382||52 Morgan Center Rd|Vinton|OH|45614|(740) 441-3647
+w1043083641|First Christian Church|38.7201|-82.9679|disciples|21 Church St|South Shore|KY|41175|(606) 694-7925
+w1058303441|Gateway Church|38.4717|-82.6623||444 Blackburn Avenue|Ashland|KY|41101|(606) 324-4283|https://thegate.life/|Su 09:30,11:15
 w1103976606|Saint Lawrence Catholic Church|38.5754|-82.8378|catholic|500 Laurel Street|Greenup|KY|41144|(606) 329-1607
-w1104135330|Holy Family Catholic Church|38.4820|-82.6471|catholic|900 Winchester Avenue|Ashland|KY|41101|(606) 329-1607
+w1104135330|Holy Family Catholic Church|38.4820|-82.6471|catholic|900 Winchester Avenue|Ashland|KY|41101|(606) 329-1607|http://holyfamily.space/
 w1115341423|Peaceful Valley Church|38.3540|-82.0797|baptist|1189 Coon Creek|Culloden|WV|25510
 w1115507761|Trace Fork Baptist Church|38.3351|-82.0637|baptist|6550 Hamlin Road|Culloden|WV|25510
 w1116536690|Central Big Creek Church|38.2945|-82.0193|baptist|3535 Harveys Creek Road|Hamlin|WV|25523
@@ -557,44 +1132,44 @@ w1117364517|Middle Fork Baptist Church|38.2623|-82.0464|baptist|6202 Straight Fo
 w1117680377|Pleasant Hill Baptist Church|38.3049|-82.0909|baptist|422 Mud River Road|West Hamlin|WV|25571
 w1119192615|Buffalo Church|38.3135|-82.1393|baptist|866 Buffalo Creek Road|West Hamlin|WV|25571
 w1119398313|Portersville Missionary Baptist Church|38.3363|-82.1290|baptist|1338 Mud River Road|West Hamlin|WV|25571
-w1273005209|Beech Hill United Methodist Church|38.7674|-82.0112|methodist||Leon|WV
-w1289601754|Barton Chapel|38.6366|-82.0687|||Buffalo|WV
-w1314830917|Sybene Missionary Baptist Church|38.4196|-82.5018|baptist||Huntington|OH
-w1335180232|First Presbyterian Church|38.4783|-82.6394|presbyterian||Ashland|KY
-w1342269812|Catlettsburg United Methodist Church|38.4161|-82.5983|methodist||South Point|KY
+w1273005209|Beech Hill United Methodist Church|38.7674|-82.0112|methodist|17868 Kanawha Valley Rd|Leon|WV|25187|(304) 920-0472|https://tithe.ly/give
+w1289601754|Barton Chapel|38.6366|-82.0687||962 Nowlin Dr|Buffalo|WV|25502|(304) 576-2780
+w1314830917|Sybene Missionary Baptist Church|38.4196|-82.5018|baptist|9231 County Road 1|Huntington|OH|45680|(740) 894-3070|http://sybenebaptistchurch.wix.com/home
+w1335180232|First Presbyterian Church|38.4783|-82.6394|presbyterian|1600 Winchester Ave|Ashland|KY|41101|(606) 324-4122|https://www.fpcaky.org/
+w1342269812|Catlettsburg United Methodist Church|38.4161|-82.5983|methodist|2712 Louisa St|South Point|KY|41129|(606) 739-4642|http://www.umc.org
 w1415496144|Bald knob United Brethren Church|38.5722|-82.5131|mennonite|7170 County Road 6|Kitts Hill|OH|45645||||w
-w1454966767|Fresh Start Church|38.9809|-82.5877|||Jackson|OH
-w1456823423|Sunshine Church of Christ|38.8389|-82.8515|churchofchrist||Minford|OH
-w1457341334|Trinity Wesleyan Church|38.9003|-82.5717|methodist||Oak Hill|OH|45656
-w1457341345|Oak Hill United Presbyterian Church|38.8967|-82.5700|presbyterian|East Cross Street|Oak Hill|OH|45656
+w1454966767|Fresh Start Church|38.9809|-82.5877||10744 State Route 93|Jackson|OH|45640
+w1456823423|Sunshine Church of Christ|38.8389|-82.8515|churchofchrist|20 Barklow Rd|Minford|OH|45662|(740) 820-3415|http://www.sunshine-church.org
+w1457341334|Trinity Wesleyan Church|38.9003|-82.5717|methodist|509 Elm St|Oak Hill|OH|45656|(740) 682-7688|http://www.trinitywesleyanchurchoakhill.com/
+w1457341345|Oak Hill United Presbyterian Church|38.8967|-82.5700|presbyterian|East Cross Street|Oak Hill|OH|45656|(740) 682-7507|http://www.pcusa.org
 w1458154992|Madison Church|38.9722|-82.9168||4178 Owl Creek Road|Lucasville|OH|45648
-w1458172858|Faith United Methodist Church|38.8956|-82.5762|methodist||Oak Hill|OH
-w1458536561|Evangelical Community Church|38.9089|-82.5678|nondenom|North Jackson Street|Oak Hill|OH|45656
-w1458536602|Oak Hill Church of the Nazarene|38.9194|-82.5720|nazarene|Zane Oak Road|Oak HIll|OH|45656
-w1458854430|Oak Hill United Methodist Church|38.8976|-82.5683|methodist|Monroe Street|Oak Hill|OH|45656
-w1460647775|Liberty Baptist Church|38.9023|-82.5630|baptist|Norman Street|Oak Hill|OH|45656
-w1460647782|Oak Hill Free Will Baptist Church|38.8955|-82.5560|baptist||Oak Hill|OH
+w1458172858|Faith United Methodist Church|38.8956|-82.5762|methodist|320 W Main St|Oak Hill|OH|45656|(740) 682-7544|http://gbhem.org/
+w1458536561|Evangelical Community Church|38.9089|-82.5678|nondenom|North Jackson Street|Oak Hill|OH|45656|(740) 682-4022|https://www.ecconf.org
+w1458536602|Oak Hill Church of the Nazarene|38.9194|-82.5720|nazarene|Zane Oak Road|Oak HIll|OH|45656|(740) 682-6647|http://nazarene.org/
+w1458854430|Oak Hill United Methodist Church|38.8976|-82.5683|methodist|Monroe Street|Oak Hill|OH|45656||http://galionsaintpaul.com
+w1460647775|Liberty Baptist Church|38.9023|-82.5630|baptist|Norman Street|Oak Hill|OH|45656|(740) 682-6775|https://www.libertybaptistoakhill.org
+w1460647782|Oak Hill Free Will Baptist Church|38.8955|-82.5560|baptist|12721 OH-279|Oak Hill|OH|45656||http://www.oakhillfwbchurch.com/
 w1473691721|Eddy Chapel|38.8149|-82.0052|||Point Pleasant|WV
 w1473693881|Zion Church|38.7354|-82.1166|||Point Pleasant|WV
 w1473696242|Mount Carmel Church|38.7060|-82.1210|||Point Pleasant|WV
 w1473698303|Potts Chapel|38.6753|-82.0985|||Buffalo|WV
 w1473699602|Hambrick Church|38.6954|-82.0294|||Leon|WV
-w1473707413|Mount Union Church|38.6275|-82.0224|||Buffalo|WV
+w1473707413|Mount Union Church|38.6275|-82.0224||19268 Jerrys Run Rd|Buffalo|WV|25082|(304) 208-6845
 w1473707623|Beale Chapel|38.6566|-82.1666|||Crown City|WV
 w1473709426|Moores Chapel|38.6142|-82.1454|||Crown City|WV
 w1473713919|Staten Chapel|38.5209|-82.0826|||Milton|WV
 w1480435123|Fourmile Church|38.9829|-82.6419|||Jackson|OH
-w1486754585|Pea Ridge Baptist Church|38.4152|-82.3187|baptist||Barboursville|WV
-w1486757270|Mud River Baptist Church|38.4180|-82.2400|baptist||Barboursville|WV
+w1486754585|Pea Ridge Baptist Church|38.4152|-82.3187|baptist|500 E Pea Ridge Rd|Barboursville|WV|25705|(304) 736-5572|http://www.pearidgebaptist.com/
+w1486757270|Mud River Baptist Church|38.4180|-82.2400|baptist|9348 Old US Rte 60|Barboursville|WV|25545|(304) 412-3440|http://www.mudriverbaptist.com/
 w1487018171|Lighthouse Baptist Church|38.4347|-82.1387|baptist|1405 West Main Street|Milton|WV|25541|(304) 743-1337
 w1502731673|Bailey Chapel|38.9935|-82.9906|||Piketon|OH
-w1507366349|Freewill Baptist Church|38.4307|-82.0353|baptist|2499 Virginia Avenue|Hurricane|WV|25526|||Su 18:00
-w1507902140|Little Ettie Baptist Church|38.9938|-82.8467|baptist|2707 Salem Cave Road|Beaver|OH|45613
-w1511129737|Miller Run Church|38.9137|-82.9812|||Lucasville|OH
-w1518979730|Mount Carmel Baptist Church|38.9233|-82.2911|baptist|SR 554|Bidwell|OH|45614
+w1507366349|Freewill Baptist Church|38.4307|-82.0353|baptist|2499 Virginia Avenue|Hurricane|WV|25526|(304) 743-3306||Su 18:00
+w1507902140|Little Ettie Baptist Church|38.9938|-82.8467|baptist|2707 Salem Cave Road|Beaver|OH|45613|(740) 222-2450
+w1511129737|Miller Run Church|38.9137|-82.9812||1560 Miller's Run Rd|Lucasville|OH|45648|(740) 259-2148|http://www.umc.org/
+w1518979730|Mount Carmel Baptist Church|38.9233|-82.2911|baptist|SR 554|Bidwell|OH|45614|(740) 388-8081|http://mtcarmelbidwell.org
 w1526643367|Countryside Baptist Church|38.8835|-82.3306|baptist|Harrisburg Road|Rio Grande|OH
-w1528134088|Minford Bible Baptist Church|38.8605|-82.8633|baptist|High Street|Minford|OH|45653
-w1528313481|South Webster United Methodist|38.8149|-82.7270|methodist|North Jackson Street|South Webster|OH|45682
+w1528134088|Minford Bible Baptist Church|38.8605|-82.8633|baptist|High Street|Minford|OH|45653|(740) 285-0053|http://www.minfordbbc.com
+w1528313481|South Webster United Methodist|38.8149|-82.7270|methodist|North Jackson Street|South Webster|OH|45682|(740) 529-1981|https://sites.google.com/view/south-webster-christ-methodist/home
 w1535114379|Bethesda Chapel Freewill Baptist Church|38.9745|-82.7713|baptist|2792 Spangenberg Road|Jackson|OH|45640
 w1542776654|Bias Chapel|38.5134|-82.1249|||Milton|WV
 w1543124183|Mount Zion Church|38.2911|-82.2193|||West Hamlin|WV
@@ -603,240 +1178,240 @@ w1545985930|Beauty of Holiness Church|38.9699|-82.5814|pentecostal|SR 93|Jackson
 w1545985934|Clay Church|38.9341|-82.5666||SR 93|Oak Hill|OH
 w1545985938|Old Country Tabernacle|38.8637|-82.5966||Tabernacle Road|Oak Hill|OH
 w1547052300|Community Christian Fellowship|38.8835|-82.4149||Trail's End|Rio Grande|OH
-w1549073328|Harrisburg Methodist Church|38.8988|-82.3452|methodist|Harrisburg Street|Rio Grande|OH
-w1549073352|New Hope Baptist Church|38.9019|-82.3522|baptist||Rio Grande|OH
-w1551317578|Salt Rock Church|38.3237|-82.2149|||West Hamlin|WV
-w1551900604|Friendly United Church|38.3318|-82.2397|||West Hamlin|WV
+w1549073328|Harrisburg Methodist Church|38.8988|-82.3452|methodist|Harrisburg Street|Rio Grande|OH|45614
+w1549073352|New Hope Baptist Church|38.9019|-82.3522|baptist|18671 State Route 554|Rio Grande|OH|45614|(740) 245-0422
+w1551317578|Salt Rock Church|38.3237|-82.2149|nondenom|5580 State RT 10|West Hamlin|WV|25559|(304) 710-5942|http://srcc.online/
+w1551900604|Friendly United Church|38.3318|-82.2397|baptist|5301 Smith Creek Rd|West Hamlin|WV|25559|(304) 736-6062
 w1554714008|Palermo Methodist Church|38.1701|-82.0573|methodist||Hamlin|WV
-w1558648858|Thurman United Methodist Church|38.8995|-82.4473|methodist||Rio Grande|OH
+w1558648858|Thurman United Methodist Church|38.8995|-82.4473|methodist|215 Broad St|Rio Grande|OH|45685|(740) 245-5430
 w1565011358|Susannah Church|38.3746|-82.1897|||Milton|WV
-w1565558128|Greenville Church|38.2692|-82.2465|||West Hamlin|WV
+w1565558128|Greenville Church|38.2692|-82.2465||1383 Bowen Creek Rd|West Hamlin|WV|25506
 w1571053735|Pyro Church of Christ|38.9199|-82.5388|churchofchrist|C H and D Road|Oak Hill|OH
 w1574912221|Bloomingdale Church|38.3473|-82.2942|||Barboursville|WV
 w1574943798|Bethel Baptist Church|38.1852|-82.0971|baptist||Hamlin|WV
 w1575087018|Mays Chapel|38.3376|-82.2832|||Barboursville|WV
-w1577718460|Rodney United Methodist Church|38.8494|-82.3055|methodist||Rio Grande|OH
-w1577718480|Rodney Pike Church of God|38.8516|-82.3005|pentecostal|440 OH-850|Bidwell|OH|45614
-w1580673285|Evergreen Church|38.5912|-82.0358|||Buffalo|WV
+w1577718460|Rodney United Methodist Church|38.8494|-82.3055|methodist||Rio Grande|OH|45631|(740) 245-5282|https://rodney-church-of-light-oh.hub.biz/
+w1577718480|Rodney Pike Church of God|38.8516|-82.3005|pentecostal|440 OH-850|Bidwell|OH|45614|(740) 245-9518|http://www.rpcog.com/
+w1580673285|Evergreen Church|38.5912|-82.0358||2657 Evergreen Rd|Buffalo|WV|25082
 w1580745585|Fairfield Church|38.5642|-82.1260|||Milton|WV
 w1580779770|Viers Chapel|38.7215|-82.0121|||Leon|WV
 w1581468871|Bethel Baptist Church|38.4676|-82.0328|baptist|73 Derby Hill Road|Hurricane|WV|25526|(304) 741-2899
-w1582463996|Ball Chapel|38.6097|-82.1102|||Buffalo|WV
+w1582463996|Ball Chapel|38.6097|-82.1102||265 Eighteen Mile Rd|Buffalo|WV|25503|(501) 605-6940|https://www.dandb.com/businessdirectory/ballschapelchurch-ashton...
 w1582472530|Guyan Creek Church|38.5521|-82.1466|||Milton|WV
 w1583774523|Union Baptist Church|38.5291|-82.2203|baptist||Athalia|WV
 w1584119346|Enom Church|38.3385|-82.1858|||West Hamlin|WV
 w1584222727|Brighton Methodist Episcopal Church|38.8003|-82.0401|methodist||Point Pleasant|WV
 w1595244161|Mildred Church|38.2329|-82.1841|||Hamlin|WV
 w283732362|Bethel Church|38.0911|-82.4678|||Louisa|WV
-w314910271|Second Presbyterian Church|38.7365|-82.9898|presbyterian||Portsmouth|OH
+w314910271|Second Presbyterian Church|38.7365|-82.9898|presbyterian|801 Waller St|Portsmouth|OH|45662|(740) 353-4159|http://www.secondpres-portsmouth.org/
 w314915589|Central Presbyterian Church|38.7511|-82.9881|presbyterian||Portsmouth|OH
-w314919718|Evangelical United Church of Christ|38.7343|-82.9984|ucc||Portsmouth|OH
-w314921133|Calvary Baptist Church|38.7395|-82.9782|baptist||Portsmouth|OH
-w314921134|Central Church of Christ|38.7399|-82.9756|churchofchrist||Portsmouth|OH
-w338390419|First Baptist Church|38.4174|-82.4446|baptist||Huntington|WV
-w338390420|First Congregational United Church of Christ|38.4185|-82.4466|ucc||Huntington|WV|||||w
-w338390421|First Presbyterian Church|38.4194|-82.4411|presbyterian||Huntington|WV
-w338390422|First United Methodist Church|38.4207|-82.4391|methodist|1124 5th Avenue|Huntington|WV|25701
-w338390424|Johnson Memorial United Methodist Church|38.4192|-82.4421|methodist||Huntington|WV
+w314919718|Evangelical United Church of Christ|38.7343|-82.9984|ucc|701 5th St|Portsmouth|OH|45662|(740) 354-1420|http://www.ucc.org
+w314921133|Calvary Baptist Church|38.7395|-82.9782|baptist||Portsmouth|OH||(740) 353-6844|http://www.becauseofcalvary.com/
+w314921134|Central Church of Christ|38.7399|-82.9756|churchofchrist|1211 Grandview Ave|Portsmouth|OH|45662|(740) 353-5846|http://central-church.life/
+w338390419|First Baptist Church|38.4174|-82.4446|baptist|801 6th Ave|Huntington|WV|25701|(304) 523-1712|http://www.fbchwv.com/
+w338390420|First Congregational United Church of Christ|38.4185|-82.4466|ucc|701 5th Ave #703|Huntington|WV|25701|(304) 522-2681|||w
+w338390421|First Presbyterian Church|38.4194|-82.4411|presbyterian|1015 5th Ave|Huntington|WV|25701|(304) 523-6476|https://christpreswv.org/
+w338390422|First United Methodist Church|38.4207|-82.4391|methodist|1124 5th Avenue|Huntington|WV|25701|(304) 522-0357|http://www.firstunitedmethodist.com/
+w338390424|Johnson Memorial United Methodist Church|38.4192|-82.4421|methodist|513 10th St|Huntington|WV|25701|(304) 525-8116|http://www.johnsonmemorialumc.com/
 w338390426|Salvation Army Chapel|38.4227|-82.4380|salvation||Huntington|WV
-w338390427|Trinity Episcopal Church|38.4196|-82.4396|episcopal||Huntington|WV
+w338390427|Trinity Episcopal Church|38.4196|-82.4396|episcopal|520 11th St|Huntington|WV|25701|(304) 529-6084|https://www.trinityhuntington.org/
 w349903545|Cross of Grace Lutheran Church|38.4435|-82.0204|lutheran|30 Grace Drive|Hurricane|WV|25526
 w349903558|River Ridge Church|38.4421|-82.0183||1 Saturn Way|Hurricane|WV|25526|(304) 397-6173|https://riverridge.tv/|Su 09:15, 11:00
-w349903595|Milton Baptist Church|38.4358|-82.1351|baptist|1123 Church Street|Milton|WV|25541
-w438225925|Saint Jude Catholic Church|38.0939|-82.6018|catholic|1121 Meadowbrook Lane|Louisa|KY|41230|(606) 638-3409
-w457042897|Campus Christian Center|38.4226|-82.4281||5th Avenue|Huntington|WV|25701
-w467247726|First Presbyterian Church|38.5379|-82.6842|presbyterian||Ironton|OH
-w479869999|Steele Memorial United Methodist Church|38.4039|-82.2969|methodist||Barboursville|WV
-w479965994|Church of Christ|38.4069|-82.2986|churchofchrist||Barboursville|WV
-w542252365|Concord Church|38.7867|-82.0604|||Point Pleasant|WV
+w349903595|Milton Baptist Church|38.4358|-82.1351|baptist|1123 Church Street|Milton|WV|25541|(304) 743-3461|https://www.givelify.com/donate/milton-baptist-church-milton-wv-2j7wy5MTUyNDYxNQ==/donation/amount
+w438225925|Saint Jude Catholic Church|38.0939|-82.6018|catholic|1121 Meadowbrook Lane|Louisa|KY|41230|(606) 638-3409|http://www.cdlex.org/index.cfm
+w457042897|Campus Christian Center|38.4226|-82.4281||5th Avenue|Huntington|WV|25701|(304) 696-2444|http://campuschristiancenter.org/
+w467247726|First Presbyterian Church|38.5379|-82.6842|presbyterian|201 N 5th St|Ironton|OH|45638|(740) 532-0601|https://psvonline.org/our-churches/ironton-first-presbyterian-church/
+w479869999|Steele Memorial United Methodist Church|38.4039|-82.2969|methodist|733 Shaw St|Barboursville|WV|25504|(304) 736-4583|http://www.SteeleMemorial.com/
+w479965994|Church of Christ|38.4069|-82.2986|churchofchrist|1120 McClung Ave|Barboursville|WV|25504|(304) 736-8351|http://www.barboursvillechurchofchrist.org/
+w542252365|Concord Church|38.7867|-82.0604|baptist|342 Jim Hill Rd|Point Pleasant|WV|25106
 w543977739|Dixie Park Freewill Baptist Church|38.3393|-82.9381|baptist||Grayson|KY
-w543977774|Bagby United Methodist|38.3337|-82.9488|methodist||Grayson|KY
-w544007961|First Church of Christ|38.3335|-82.9509|churchofchrist||Grayson|KY
-w547761959|Central Baptist Church|38.7410|-82.9811|baptist||Portsmouth|OH
-w547761973|Cornerstone United Methodist Church|38.7366|-82.9850|methodist||Portsmouth|OH
-w547946760|Calvary Chapel|38.7432|-82.9792|nondenom||Portsmouth|OH
+w543977774|Bagby United Methodist|38.3337|-82.9488|methodist|201 N Hord St|Grayson|KY|41143|(606) 474-4334|http://www.bagbyumc.org/
+w544007961|First Church of Christ|38.3335|-82.9509|churchofchrist|287 Pomeroy St|Grayson|KY|41143|(606) 474-5464|http://fccgrayson.org
+w547761959|Central Baptist Church|38.7410|-82.9811|baptist|1646 Highland Ave|Portsmouth|OH|45662|(740) 353-1569|http://www.portsmouthcbc.org
+w547761973|Cornerstone United Methodist Church|38.7366|-82.9850|methodist|808 Offnere St|Portsmouth|OH|45662|(740) 353-2548|https://cornerstonechurchportsmouth.com/
+w547946760|Calvary Chapel|38.7432|-82.9792|nondenom|1530 Franklin Ave|Portsmouth|OH|45662|(740) 353-1981|http://www.calvarychapel.com
 w547946809|Intermission Campus Ministry|38.7333|-82.9944|||Portsmouth|OH
-w548024590|Life Point|38.7383|-82.9818|||Portsmouth|OH
+w548024590|Life Point|38.7383|-82.9818||1644 11th St|Portsmouth|OH|45662|(740) 370-8311|http://lifepointportsmouth.com/
 w550663554|Grace Community Church|38.7337|-82.9989|nondenom||Portsmouth|OH
-w577832873|The Light of the World|38.4176|-82.4471||640 6th Avenue|Huntington|WV|25701|||Su 10:00
+w577832873|The Light of the World|38.4176|-82.4471||640 6th Avenue|Huntington|WV|25701|(713) 382-3836||Su 10:00
 w583611197|First Church of Christ Scientist|38.4116|-82.4363||1101 12th Street|Huntington|WV|25701
-w583822265|Calvary Baptist Church|38.4150|-82.4415|baptist||Huntington|WV
-w583822266|Bethel Temple Assembly of God Church|38.4136|-82.4416|pentecostal||Huntington|WV||||Su 10:45,18:00; We 19:00|w
-w584067745|Enslow Park Presbyterian Church|38.4047|-82.4315|presbyterian||Huntington|WV|||https://www.enslowpresbychurch.org/||w
+w583822265|Calvary Baptist Church|38.4150|-82.4415|baptist|915 8th Ave|Huntington|WV|25701|(304) 525-9387|http://calvarybaptist.com
+w583822266|Bethel Temple Assembly of God Church|38.4136|-82.4416|pentecostal|900 9th St|Huntington|WV|25701|(304) 523-3505||Su 10:45,18:00; We 19:00|w
+w584067745|Enslow Park Presbyterian Church|38.4047|-82.4315|presbyterian|1338 Enslow Blvd|Huntington|WV|25701|(304) 523-9920|https://www.enslowpresbychurch.org/||w
 w584963925|Saint Peter Claver Catholic Church|38.4157|-82.4317|catholic|828 15th Street|Huntington|WV|25701|(304) 523-7311|http://www.spcwv.com/
-w589717985|Original Glorious Church|38.4146|-82.4302|||Huntington|WV|||||w
-w602182830|First Baptist Church of Flatwoods|38.5235|-82.7176|baptist|1206 Bluegrass Street|Flatwoods|KY|41139
-w602184003|Bridges Christian Church|38.5051|-82.6942||1402 Kenwood Drive|Russell|KY|41169
-w610262891|New Baptist Church|38.4249|-82.4013|baptist|610 28th Street|Huntington|WV|25702|(304) 523-3355||Su 11:00-12:00, 18:00-19:30; We 18:30-19:30
-w613964898|Church of Christ|38.8333|-82.1391|churchofchrist||Henderson|WV
+w589717985|Original Glorious Church|38.4146|-82.4302||1516 10th Ave|Huntington|WV|25701|(304) 525-5393|http://www.gcogic.faithweb.com/||w
+w602182830|First Baptist Church of Flatwoods|38.5235|-82.7176|baptist|1206 Bluegrass Street|Flatwoods|KY|41139|(606) 836-5022|http://www.flatwoodsfbc.com/
+w602184003|Bridges Christian Church|38.5051|-82.6942||1402 Kenwood Drive|Russell|KY|41169|(606) 836-8944|http://www.bridgeschristianchurch.org/
+w610262891|New Baptist Church|38.4249|-82.4013|baptist|610 28th Street|Huntington|WV|25702|(304) 523-3355|http://www.newbaptistchurch.com/|Su 11:00-12:00, 18:00-19:30; We 18:30-19:30
+w613964898|Church of Christ|38.8333|-82.1391|churchofchrist|209 Walnut St|Henderson|WV|25106|(304) 675-5804|http://www.church-of-christ.org
 w614134218|Saint George Greek Orthodox Church|38.4101|-82.4441|orthodox|701 11th Avenue|Huntington|WV|25701|(304) 522-7890|https://www.stgeorgehwv.org/|Su 10:30-12:15
-w614134222|Saint Paul Evangelical Lutheran Church|38.4088|-82.4433|lutheran||Huntington|WV|||https://stpaulhuntington.org/
-w619006308|Macedonia Church|38.7303|-82.2896|||Gallipolis|OH
+w614134222|Saint Paul Evangelical Lutheran Church|38.4088|-82.4433|lutheran|721 12th Ave|Huntington|WV|25701|(304) 525-9630|https://stpaulhuntington.org/
+w619006308|Macedonia Church|38.7303|-82.2896|nondenom|233 Clay Lick Rd|Gallipolis|OH|45658|(740) 256-1450
 w619006311|Providence Church|38.6839|-82.2511|||Crown City|OH
-w619006313|Nicholas Church|38.7177|-82.2369|||Gallipolis|OH
+w619006313|Nicholas Church|38.7177|-82.2369||1495 Friendly Ridge Rd|Gallipolis|OH|45623
 w619006315|Canaan Missionary Baptist Church|38.7253|-82.2629|baptist||Gallipolis|OH
 w619006316|Bailey Chapel|38.7138|-82.2711|||Gallipolis|OH
-w619006317|Central Christian Church|38.7976|-82.2179|||Gallipolis|OH
-w619006318|Centenary United Methodist Church|38.7996|-82.2642|methodist||Gallipolis|OH
-w619006319|First Church of God|38.7972|-82.2417|pentecostal||Gallipolis|OH
+w619006317|Central Christian Church|38.7976|-82.2179||109 Garfield Ave|Gallipolis|OH|45631|(740) 446-0062|http://centralchristianchurchgallipolis.com/
+w619006318|Centenary United Methodist Church|38.7996|-82.2642|methodist|2887 State Route 141|Gallipolis|OH|45631|(740) 446-3434|https://centenary-methodist-church-gallipolis.webnode.com/
+w619006319|First Church of God|38.7972|-82.2417|pentecostal|1723 OH-141|Gallipolis|OH|45631|(740) 446-4404|http://www.gallipolisfcog.org/
 w621838407|Saint Joseph Catholic Church|38.4198|-82.4359|catholic|1304 6th Avenue|Huntington|WV|25701|(304) 525-5202|http://www.stjoeshuntington.org/
-w628808530|Spirit of the Lord United Holy Church|38.4174|-82.4485|||Huntington|WV|||||w
+w628808530|Spirit of the Lord United Holy Church|38.4174|-82.4485||544 6th Ave|Huntington|WV|25701|(304) 417-7585|||w
 w636165850|River Cities Lighthouse Church|38.4152|-82.4395||1033 8th Avenue|Huntington|WV|25701||||w
-w650734705|Mabert Road Baptist Church|38.7415|-82.9653|baptist||Portsmouth|OH
-w658466863|Minford Community Church|38.8666|-82.8767|nondenom|Lucasville-Minford Road|Minford|OH|45653
+w650734705|Mabert Road Baptist Church|38.7415|-82.9653|baptist|1325 Mabert Rd|Portsmouth|OH|45662|(740) 354-4711|https://mabert-road-baptist-church-study.hub.biz
+w658466863|Minford Community Church|38.8666|-82.8767|nondenom|Lucasville-Minford Road|Minford|OH|45653|(740) 820-3483|https://tithe.ly/give
 w658466868|Harrison Fellowship Hall|38.8653|-82.8390|baptist||Minford|OH
 w658466869|Harrison Freewill Baptist Church|38.8660|-82.8382|baptist||Minford|OH
-w658488446|Minford Nazarene Church|38.8652|-82.8582|nazarene|Bennett Road|Minford|OH
+w658488446|Minford Nazarene Church|38.8652|-82.8582|nazarene|Bennett Road|Minford|OH|45653|(740) 820-2194|http://www.nazarene.org
 w662986485|Christ the Savior Orthodox Church|38.2593|-82.4482|orthodox|6378 Route 152|Wayne|WV|25570|(304) 523-9300|https://christthesavior.net/|Sa 18:00-18:45; Su 09:15-11:00
 w662993639|Holy Spirit Orthodox Church|38.3823|-82.4579|orthodox|1 Woodhaven Drive|Huntington|WV|25701|(304) 529-6693|https://www.holyspiritwv.org/|Sa 17:00-17:45; Su 10:30-12:15
-w678814626|Barboursville First United Methodist Church|38.4100|-82.2956|methodist||Barboursville|WV
+w678814626|Barboursville First United Methodist Church|38.4100|-82.2956|methodist|615 Water St|Barboursville|WV|25504|(304) 736-6251
 w678964231|Reclaim Church|38.4084|-82.2955|||Barboursville|WV
-w679043448|Barboursville Baptist Church|38.4082|-82.2916|baptist||Barboursville|WV
+w679043448|Barboursville Baptist Church|38.4082|-82.2916|baptist|948 Main St|Barboursville|WV|25504|(304) 736-1634|https://bvillebaptist.wixsite.com/bbcc
 w679043457|Saint Andrews Episcopal Church|38.4091|-82.2917|episcopal||Barboursville|WV
-w679043458|Kuhn Memorial Presbyterian Church|38.4089|-82.2907|presbyterian||Barboursville|WV
-w696277906|River Cities Community Church|38.4117|-82.3633|nondenom||Huntington|WV
-w700145537|New Zion Church|38.6089|-82.4132|||Aid|OH
-w737067193|Christ United Methodist Church|38.4094|-82.3989|methodist||Huntington|WV
-w737067194|Beverly Hills Baptist Church|38.4073|-82.4018|baptist||Huntington|WV
-w737067195|Beverly Hills United Methodist Church|38.4068|-82.4039|methodist||Huntington|WV
-w737067196|Huntington Evangelistic Center Church|38.4068|-82.4047|||Huntington|WV
-w737067198|Walnut Hills Church of the Nazarene|38.4072|-82.4068|nazarene||Huntington|WV
-w737067200|Beverly Hills Presbyterian Church|38.4044|-82.4025|presbyterian||Huntington|WV
+w679043458|Kuhn Memorial Presbyterian Church|38.4089|-82.2907|presbyterian|955 Main St|Barboursville|WV|25504|(304) 736-4512
+w696277906|River Cities Community Church|38.4117|-82.3633|nondenom|4385 US Route 60|Huntington|WV|25705|(304) 736-8197|http://www.roundchurch.net
+w700145537|New Zion Church|38.6089|-82.4132|baptist|12963 County Road 2|Aid|OH|45696|(740) 643-0126
+w737067193|Christ United Methodist Church|38.4094|-82.3989|methodist|1458 28th St|Huntington|WV|25705|(304) 525-4561
+w737067194|Beverly Hills Baptist Church|38.4073|-82.4018|baptist|2650 North Terrace|Huntington|WV|25705|(304) 412-4383|http://lbchuntingtonwv.com/
+w737067195|Beverly Hills United Methodist Church|38.4068|-82.4039|methodist|2600 Washington Blvd|Huntington|WV|25705|(304) 529-3383|https://beverlyhillsumc.org/
+w737067196|Huntington Evangelistic Center Church|38.4068|-82.4047|nondenom|469 Norway Ave|Huntington|WV|25705|(681) 378-3550|https://huntingtoncommunitychurch.com/
+w737067198|Walnut Hills Church of the Nazarene|38.4072|-82.4068|nazarene|340 Norway Ave|Huntington|WV|25705|(681) 204-3922|https://m.youtube.com/@whnaz/featured
+w737067200|Beverly Hills Presbyterian Church|38.4044|-82.4025|presbyterian|469 Norway Ave|Huntington|WV|25705|(304) 529-4651|http://northvilleunitedpresbyterianchurch.wordpress.com
 w737067202|Our Lady Of Fatima Catholic Church|38.4041|-82.4010|catholic|545 Norway Avenue|Huntington|WV|25705|(304) 525-0866|http://www.ourfatimafamily.com/
-w737067203|Beverly Hills Church of Christ|38.4023|-82.3917|churchofchrist||Huntington|WV
-w737097530|Church of Christ|38.4124|-82.4171|churchofchrist||Huntington|WV
-w737097532|Young Chapel African Methodist Episcopal Church|38.4173|-82.4243|methodist||Huntington|WV
+w737067203|Beverly Hills Church of Christ|38.4023|-82.3917|churchofchrist|773 Norway Ave|Huntington|WV|25705|(304) 522-1714|http://www.church-of-christ.org/
+w737097530|Church of Christ|38.4124|-82.4171|churchofchrist|1400 Norway Ave|Huntington|WV|25705|(304) 525-3302|http://www.norwayave.org/
+w737097532|Young Chapel African Methodist Episcopal Church|38.4173|-82.4243|methodist|836 18th St|Huntington|WV|25703|(304) 522-9035|https://youngchapel-ame.org/
 w737097533|Ebenezer African Methodist Episcopal Church|38.4174|-82.4274|methodist||Huntington|WV
 w737097535|The Living Sanctuary|38.4160|-82.4272|||Huntington|WV
-w737097536|Shiloh Seventh-Day Adventist Church|38.4162|-82.4266|adventist||Huntington|WV
-w737097537|Sixteenth Street Baptist Church|38.4159|-82.4279|baptist||Huntington|WV
-w737097547|Eighteenth Street United Baptist Church|38.4094|-82.4233|baptist||Huntington|WV
+w737097536|Shiloh Seventh-Day Adventist Church|38.4162|-82.4266|adventist|1693 9th Ave|Huntington|WV|25703|(304) 523-3670|https://www.adventistdirectory.org
+w737097537|Sixteenth Street Baptist Church|38.4159|-82.4279|baptist|1647 9th Ave|Huntington|WV|25703|(304) 529-7304|http://16thstreetbaptist.org
+w737097547|Eighteenth Street United Baptist Church|38.4094|-82.4233|baptist|1541 18th St|Huntington|WV|25701|(304) 525-3594
 w737097548|Pilgrim Holiness Church|38.4110|-82.3875|pentecostal||Huntington|WV
-w737097549|Our Redeemer Lutheran Church|38.4103|-82.3894|lutheran||Huntington|WV
+w737097549|Our Redeemer Lutheran Church|38.4103|-82.3894|lutheran|3047 Washington Blvd|Huntington|WV|25705|(304) 529-7365|http://www.ourredeemerhuntington.org/site/questionnaire.asp
 w737098584|Huntington United Baptist Church|38.4137|-82.4256|baptist||Huntington|WV
-w739103144|Central Free Will Baptist Church|38.4165|-82.4501|baptist||Huntington|WV
-w740045132|Lighthouse Assembly of God|38.8674|-82.2543|pentecostal|4976 SR 160|Gallipolis|OH|45631
-w741273619|Gallipolis CCCU|38.8240|-82.1703||2173 Eastern Avenue|Gallipolis|WV|45631
+w739103144|Central Free Will Baptist Church|38.4165|-82.4501|baptist|451 6th Ave|Huntington|WV|25701|(304) 522-6183
+w740045132|Lighthouse Assembly of God|38.8674|-82.2543|pentecostal|4976 SR 160|Gallipolis|OH|45631|(740) 446-9281|https://lagcn.com
+w741273619|Gallipolis CCCU|38.8240|-82.1703||2173 Eastern Avenue|Gallipolis|WV|45631|(740) 446-7119|https://l.facebook.com/l.php
 w741302179|Church of Christ;First Church of God|38.8060|-82.2163|churchofchrist||Gallipolis|OH
-w741344381|Saint Peters Episcopal Church|38.8100|-82.2016|episcopal||Gallipolis|OH
+w741344381|Saint Peters Episcopal Church|38.8100|-82.2016|episcopal|541 2nd Ave|Gallipolis|OH|45631|(740) 446-2483
 w747965638|Providence Church|38.8539|-82.2584|||Gallipolis|OH
 w753541265|Expression Church|38.4023|-82.4916||115 Cheshire Way|Huntington|WV|25704|(304) 300-4324|https://expchurch.org/|Su 11:00; We 19:00
 w753598815|Spruce Lick Church|38.1359|-82.5526|||Louisa|WV
 w753599008|Bellomy Chapel|38.1928|-82.5976|||Prichard|WV
-w756749839|Summit Church of the Nazarene|38.4399|-82.7068|nazarene||Summit|KY
-w760088547|Huntington Community Church|38.4201|-82.4214|nondenom|2001 7th Avenue|Huntington|WV|25703
+w756749839|Summit Church of the Nazarene|38.4399|-82.7068|nazarene|401 KY-716|Summit|KY|41102|(606) 928-6065|http://summitnaz.com/
+w760088547|Huntington Community Church|38.4201|-82.4214|nondenom|2001 7th Avenue|Huntington|WV|25703|(304) 522-6770|http://legacychurchhuntington.com/
 w760088653|Saint Luke United Methodist Church|38.4207|-82.4214|methodist|2000 7th Avenue|Huntington|WV|25703
-w763500499|Saints John and Elizabeth Catholic Church|38.3437|-82.9542|catholic|799 KY 1947|Grayson|KY|41143|(606) 474-9979
+w763500499|Saints John and Elizabeth Catholic Church|38.3437|-82.9542|catholic|799 KY 1947|Grayson|KY|41143|(606) 474-9979|https://cdlex.org/sts-john-and-elizabeth/
 w766533507|Pea Ridge United Methodist|38.4117|-82.3236|methodist||Barboursville|WV
 w769785601|Tabernacle Baptist Church|38.4378|-82.3792|baptist||Proctorville|WV
-w786079675|Ceredo United Methodist Church|38.3959|-82.5586|methodist||Ceredo|WV
-w786961488|Rt. 60 Free Will Baptist Church|38.4018|-82.5807|baptist||Kenova|WV
-w786961492|Twentieth Street Baptist Church|38.4037|-82.5854|baptist||Kenova|WV
-w786961508|First Congregational Church of Ceredo|38.3968|-82.5594|ucc||Ceredo|WV
-w787126903|Ceredo Church of Christ|38.3964|-82.5545|churchofchrist||Ceredo|WV
+w786079675|Ceredo United Methodist Church|38.3959|-82.5586|methodist|372 Main St|Ceredo|WV|25507|(304) 908-1660
+w786961488|Rt. 60 Free Will Baptist Church|38.4018|-82.5807|baptist|1622 Oak St|Kenova|WV|25530|(304) 453-3425
+w786961492|Twentieth Street Baptist Church|38.4037|-82.5854|baptist|1921 Oak St|Kenova|WV|25530|(304) 453-1490|http://20thstreetbaptist.org/
+w786961508|First Congregational Church of Ceredo|38.3968|-82.5594|ucc||Ceredo|WV|25507|(606) 923-9256|http://naccc.org/
+w787126903|Ceredo Church of Christ|38.3964|-82.5545|churchofchrist|264 E 4th St|Ceredo|WV|25507|(304) 453-2087
 w788201247|Kenova United Methodist Church|38.4003|-82.5791|methodist||Kenova|WV
-w788204252|Kenova Church of God|38.3978|-82.5819|pentecostal||Kenova|WV
-w788204253|Pentecostal Church of God|38.3991|-82.5848|pentecostal||Kenova|WV
-w788204254|Church of Christ|38.4013|-82.5839|churchofchrist||Kenova|WV
-w788287793|First Presbyterian Church|38.3979|-82.5745|presbyterian||Kenova|WV
-w788287795|First Baptist Church of Kenova|38.3988|-82.5743|baptist||Kenova|WV
-w788290630|First Baptist Church of Ceredo|38.3946|-82.5588|baptist||Ceredo|WV
+w788204252|Kenova Church of God|38.3978|-82.5819|pentecostal|1601 Maple St|Kenova|WV|25530|(304) 453-4827|http://grandview.witnesstoday.org
+w788204253|Pentecostal Church of God|38.3991|-82.5848|pentecostal|1800 Sycamore St|Kenova|WV|25530|(304) 412-2076
+w788204254|Church of Christ|38.4013|-82.5839|churchofchrist|1801 Chestnut St|Kenova|WV|25530|(304) 453-3938|http://www.kenovachurchofchrist.org/
+w788287793|First Presbyterian Church|38.3979|-82.5745|presbyterian|1116 Chestnut St|Kenova|WV|25530|(304) 453-1681|http://www.presbyterianmission.org/
+w788287795|First Baptist Church of Kenova|38.3988|-82.5743|baptist|1120 Poplar St|Kenova|WV|25530|(304) 453-1811|http://www.fbckenova.com/
+w788290630|First Baptist Church of Ceredo|38.3946|-82.5588|baptist|448 Main St|Ceredo|WV|25507|(304) 453-2092|https://www.bible.com/organizations/d4c6e42e-3cb9-4365-910c-d5fd93df5a49
 w788290631|Ceredo Christian Baptist|38.3953|-82.5593|baptist||Ceredo|WV
-w788290632|Calvary Baptist Church|38.3979|-82.5588|baptist||Ceredo|WV
-w788320776|Independent Holiness Church of God|38.3980|-82.5181|pentecostal||Burlington|WV
-w788320780|Prince of Peace United Baptist Church|38.3967|-82.5221|baptist||Burlington|WV
-w789401793|Sixth Avenue Church of Christ|38.4220|-82.4219|churchofchrist||Huntington|WV
+w788290632|Calvary Baptist Church|38.3979|-82.5588|baptist|660 B St|Ceredo|WV|25507|(304) 544-2239
+w788320776|Independent Holiness Church of God|38.3980|-82.5181|pentecostal|4430 Piedmont Rd|Burlington|WV|25704|(304) 429-1721|http://www.kelloggchurch.com
+w788320780|Prince of Peace United Baptist Church|38.3967|-82.5221|baptist|4637 Piedmont Rd|Burlington|WV|25704|(304) 429-5738|https://www.princeofpeacefwb.org/
+w789401793|Sixth Avenue Church of Christ|38.4220|-82.4219|churchofchrist|530 20th St|Huntington|WV|25703|(304) 523-6181|http://www.church-of-christ.org
 w789619505|Walnut Hills Baptist Church|38.4114|-82.4062|baptist||Huntington|WV
 w789619506|Philadelphia United Baptist Church|38.4068|-82.4826|baptist||Huntington|WV
-w789619510|First Guyandotte Baptist Church|38.4286|-82.3880|baptist||Proctorville|WV
-w789619511|Twentysixth Street Baptist Church|38.4180|-82.4114|baptist||Huntington|WV
-w789619513|Good Samaritan United Methodist Church|38.4015|-82.4742|methodist||Huntington|WV
-w789619514|Highlawn Full Gospel Assembly Church|38.4257|-82.4130|pentecostal||Huntington|WV
-w789619516|Tucker Memorial Baptist Church|38.4095|-82.4900|baptist||Huntington|WV
+w789619510|First Guyandotte Baptist Church|38.4286|-82.3880|baptist|219 Richmond St|Proctorville|WV|25702|(304) 690-2694|https://www.mapquest.com/.../first-christian-baptist-church-3047070
+w789619511|Twentysixth Street Baptist Church|38.4180|-82.4114|baptist|2510 10th Ave|Huntington|WV|25703|(304) 522-4125|http://www.26stbaptist.org/
+w789619513|Good Samaritan United Methodist Church|38.4015|-82.4742|methodist|1610 Florence Ave|Huntington|WV|25701|(304) 525-6333|http://www.umc.org
+w789619514|Highlawn Full Gospel Assembly Church|38.4257|-82.4130|pentecostal|2485 4th Ave|Huntington|WV|25703|(304) 522-0911|http://hfga.org/
+w789619516|Tucker Memorial Baptist Church|38.4095|-82.4900|baptist|2014 Adams Ave|Huntington|WV|25704|(304) 429-4931|https://tithe.ly/give
 w789724008|Shiloah Seventh Day Adventist Church|38.4299|-82.3880|adventist||Proctorville|WV
 w789724009|Vintondale Church|38.3990|-82.4634|||Huntington|WV
-w789724010|Trinity Church of God|38.4288|-82.4067|pentecostal||Huntington|WV
+w789724010|Trinity Church of God|38.4288|-82.4067|pentecostal|2688 3rd Ave|Huntington|WV|25702|(304) 522-7313|http://trinity-church-of-god.com/
 w789724013|Charity United Baptist Church|38.4057|-82.5017|baptist||Huntington|WV||||Su 11:00,20:00
 w789724015|Madison Avenue Church of God|38.4099|-82.4757|pentecostal||Huntington|WV
-w789724022|New Beginning Apostle Church|38.4173|-82.4117|||Huntington|WV
-w789724031|Central United Methodist Church|38.4112|-82.4744|methodist||Huntington|WV
+w789724022|New Beginning Apostle Church|38.4173|-82.4117|pentecostal|1002 25th St|Huntington|WV|25703|(304) 525-2342|http://www.newbeginningchurch.com/
+w789724031|Central United Methodist Church|38.4112|-82.4744|methodist|1043 Jefferson Ave|Huntington|WV|25704|(304) 525-1121|http://www.centralwv.net
 w789725389|Good Shepherd Holiness Church|38.4079|-82.4745|pentecostal||Huntington|WV
-w789725399|Apostolic Life Cathedral|38.4281|-82.3819|pentecostal||Proctorville|WV
-w790175373|Crossroads Baptist Church|38.4010|-82.3870|baptist||Huntington|WV
-w790175382|Jackson Avenue Independent Holiness Church of God|38.4074|-82.4764|pentecostal||Huntington|WV
-w790175385|Guyandotte Church of Christ|38.4290|-82.3825|churchofchrist||Proctorville|WV
-w790175386|Riverview United Methodist Church|38.4128|-82.3718|methodist||Huntington|WV
+w789725399|Apostolic Life Cathedral|38.4281|-82.3819|pentecostal|350 Staunton St|Proctorville|WV|25702|(304) 525-4204|https://linktr.ee/ApostolicLifeCathedral
+w790175373|Crossroads Baptist Church|38.4010|-82.3870|baptist|875 Norway Ave|Huntington|WV|25705|(304) 523-3693|https://crossroadsbaptistwv.com/Home
+w790175382|Jackson Avenue Independent Holiness Church of God|38.4074|-82.4764|pentecostal|1301 Jackson Ave|Huntington|WV|25704|(304) 522-7800
+w790175385|Guyandotte Church of Christ|38.4290|-82.3825|churchofchrist|207 Staunton St|Proctorville|WV|25702|(304) 963-3318
+w790175386|Riverview United Methodist Church|38.4128|-82.3718|methodist|3800 Riverside Dr|Huntington|WV|25705|(304) 525-1912|http://www.harmonyumc.net/
 w790400950|Full Gospel Assembly|38.4162|-82.4184|pentecostal||Huntington|WV
-w790400951|Open Door Baptist Church|38.4074|-82.4866|baptist||Huntington|WV
-w790427217|Baptist Temple|38.4175|-82.4189|baptist||Huntington|WV
-w790427218|Second Guyandotte Missionary Baptist Church|38.4270|-82.3811|baptist||Proctorville|WV
-w790430292|Westmoreland Baptist Church|38.3999|-82.5052|baptist||Huntington|WV
-w790466403|Seventh Avenue Baptist Church|38.4139|-82.4596|baptist||Huntington|WV
-w790471846|Guyandotte Methodist Church|38.4277|-82.3896|methodist||Proctorville|WV
-w790471847|26th Street Church of Christ|38.4302|-82.4107|churchofchrist||Huntington|WV
-w790471849|Central Church of the Nazarene|38.4133|-82.4759|nazarene|1102 Adams Avenue|Huntington|WV|||https://www.huntingtoncentral.com/
-w790471850|Fourth Avenue United Methodist Church|38.4291|-82.3942|methodist||Proctorville|WV
-w790471851|Rock of Ages United Baptist Church|38.4220|-82.3880|baptist||Proctorville|WV
-w790471852|Huntington Gospel Chapel|38.4146|-82.4020|||Huntington|WV
-w790471853|New Day Ministry|38.4125|-82.4724|||Huntington|WV
-w790471854|First Church of the Nazarene|38.4294|-82.3960|nazarene||Proctorville|WV
-w790471855|Westmoreland United Methodist Church|38.4037|-82.5098|methodist||Burlington|WV
-w790471857|Grace Gospel Church|38.4124|-82.4759||1111 Adams Avenue|Huntington|WV
-w790471858|Vinson Memorial Christian Church|38.4003|-82.5100|||Burlington|WV
+w790400951|Open Door Baptist Church|38.4074|-82.4866|baptist|1900 Madison Ave|Huntington|WV|25704|(304) 429-1167|http://www.opendoorbaptist.com
+w790427217|Baptist Temple|38.4175|-82.4189|baptist|902 21st St|Huntington|WV|25703|(304) 525-5353|http://baptisttemple.net
+w790427218|Second Guyandotte Missionary Baptist Church|38.4270|-82.3811|baptist|714 5th Ave|Proctorville|WV|25702|(304) 523-1560
+w790430292|Westmoreland Baptist Church|38.3999|-82.5052|baptist|3401 Hughes St|Huntington|WV|25704|(304) 429-1348|http://www.westmorelandsbc.com/
+w790466403|Seventh Avenue Baptist Church|38.4139|-82.4596|baptist|240 W 7th Ave|Huntington|WV|25701|(304) 523-8774|http://fifthavenuebaptist.org
+w790471846|Guyandotte Methodist Church|38.4277|-82.3896|methodist|305 Main St|Proctorville|WV|25702|(304) 208-4567
+w790471847|26th Street Church of Christ|38.4302|-82.4107|churchofchrist|101 26th St|Huntington|WV|25703|(304) 522-0717|http://users.marshall.edu/~cole8/
+w790471849|Central Church of the Nazarene|38.4133|-82.4759|nazarene|1102 Adams Avenue|Huntington|WV|25704|(304) 525-2321|https://www.huntingtoncentral.com/
+w790471850|Fourth Avenue United Methodist Church|38.4291|-82.3942|methodist|3031 4th Ave|Proctorville|WV|25702|(304) 522-4432|http://www.4thaveumc.org
+w790471851|Rock of Ages United Baptist Church|38.4220|-82.3880|baptist|625 27/33 Buffington W St|Proctorville|WV|25702
+w790471852|Huntington Gospel Chapel|38.4146|-82.4020||1236 28th St|Huntington|WV|25705|(304) 948-5451|http://www.huntingtongospelchapel.org
+w790471853|New Day Ministry|38.4125|-82.4724||615 10th St W|Huntington|WV|25704|(304) 522-0605|https://www.bizapedia.com/wv/new-day-ministry-inc.html
+w790471854|First Church of the Nazarene|38.4294|-82.3960|nazarene|321 30th St|Proctorville|WV|25702|(304) 525-6839|http://www.hfcnaz.com/
+w790471855|Westmoreland United Methodist Church|38.4037|-82.5098|methodist|3602 Auburn Rd|Burlington|WV|25704|(304) 429-2816|http://www.westmorelandumc.com/
+w790471857|Grace Gospel Church|38.4124|-82.4759||1111 Adams Avenue|Huntington|WV|25704|(304) 522-8635|http://www.gracegospelwv.net/
+w790471858|Vinson Memorial Christian Church|38.4003|-82.5100||3800 Piedmont Rd|Burlington|WV|25704|(304) 429-2782|https://www.puretranquilityspa.com
 w790471859|Second Presbyterian Church|38.4123|-82.4706|presbyterian||Huntington|WV
-w790471860|Thomas Memorial Freewill Baptist Church|38.4242|-82.3868|baptist||Proctorville|WV
-w790471861|Madison Avenue Christian Church|38.4104|-82.4761|||Huntington|WV
-w790497639|Real Life Christian Center Church|38.4187|-82.4121|||Huntington|WV
-w790497640|Waverly Road Baptist Church|38.3993|-82.5179|baptist||Burlington|WV
-w790497641|Church of God|38.4166|-82.4150|pentecostal||Huntington|WV
+w790471860|Thomas Memorial Freewill Baptist Church|38.4242|-82.3868|baptist|527 Buffington St|Proctorville|WV|25702
+w790471861|Madison Avenue Christian Church|38.4104|-82.4761||722 12th St W|Huntington|WV|25704|(304) 522-4091|https://www.maccdocwv.com/
+w790497639|Real Life Christian Center Church|38.4187|-82.4121||2511 9th Ave|Huntington|WV|25703|(304) 697-7325|https://www.givelify.com/givenow/1.0/MTgwODQ=/selection
+w790497640|Waverly Road Baptist Church|38.3993|-82.5179|baptist|4412 Waverly Rd|Burlington|WV|25704|(304) 429-3403
+w790497641|Church of God|38.4166|-82.4150|pentecostal|2301 10th Ave|Huntington|WV|25703|(304) 522-7160|http://www.tenthavecog.com/
 w790497642|Huntington Christian Church|38.4046|-82.5051|||Burlington|WV
 w790497643|Fifth Avenue Freewill Baptist Church|38.4279|-82.3871|baptist||Proctorville|WV
 w792187708|Bethany Church|38.3980|-82.5731|||Kenova|WV
-w793049155|Good Shepherd Free Will Baptist Church|38.4101|-82.3348|baptist||Barboursville|WV
-w793658961|Sunshine Free Will Baptist Church|38.4007|-82.4873|baptist||Huntington|WV
+w793049155|Good Shepherd Free Will Baptist Church|38.4101|-82.3348|baptist|5470 W Pea Ridge Rd|Barboursville|WV|25705|(304) 743-1166
+w793658961|Sunshine Free Will Baptist Church|38.4007|-82.4873|baptist|2111 James River Rd|Huntington|WV|25701|(304) 429-3831|http://sunshinechurchwv.org/
 w793658965|Open Arms Church of God|38.4011|-82.4860|pentecostal||Huntington|WV
-w795369280|Lewis Memorial Baptist Church|38.4092|-82.3383|baptist||Barboursville|WV|||https://lmbc.org/
-w795731233|Farmdale Church of Christ|38.4128|-82.2981|churchofchrist||Barboursville|WV
-w797064025|Calvary Church|38.8857|-82.3779|||Rio Grande|OH
-w823630975|First Presbyterian Church|38.4173|-82.5986|presbyterian||South Point|KY
+w795369280|Lewis Memorial Baptist Church|38.4092|-82.3383|baptist|1358 W Pea Rdg Rd|Barboursville|WV|25705|(304) 736-7676|https://lmbc.org/
+w795731233|Farmdale Church of Christ|38.4128|-82.2981|churchofchrist|165 Farmdale Rd|Barboursville|WV|25504|(304) 736-5447|http://www.youtube.com/@FarmdaleChurchofChrist
+w797064025|Calvary Church|38.8857|-82.3779|baptist|11450 OH-588|Rio Grande|OH|45614|(740) 245-5228|http://www.calvarybaptist.org
+w823630975|First Presbyterian Church|38.4173|-82.5986|presbyterian|2512 Broadway St|South Point|KY|41129|(606) 739-6011|http://catlettsburgfpc.org/
 w828567834|King of Glory Church|38.4177|-82.4127|||Huntington|WV
 w829875907|Bethel Church|38.3967|-82.4580|||Huntington|WV
-w830438127|Encouragers Fellowship Church|38.4145|-82.4282||1030 Doulton Avenue|Huntington|WV
-w830438139|Glorious Church of God in Christ|38.4151|-82.4271|pentecostal||Huntington|WV
+w830438127|Encouragers Fellowship Church|38.4145|-82.4282||1030 Doulton Avenue|Huntington|WV|25701|(304) 525-8534|https://encouragers-fellowship-church.hub.biz/
+w830438139|Glorious Church of God in Christ|38.4151|-82.4271|pentecostal|1665 10th Ave|Huntington|WV|25701|(304) 529-3338
 w851883277|Simpson Chapel Methodist Church|38.8794|-82.3803|methodist||Rio Grande|OH
-w852177367|LaGrange Church|38.5648|-82.6701|||Ironton|OH
-w893943110|Antioch Missionary Baptist|38.4156|-82.4240|baptist||Huntington|WV
-w905082558|Trinity United Methodist Church|38.8452|-82.1375|methodist|615 Viand Street|Point Pleasant|WV|25550
-w905218282|Main Street Baptist Church|38.8500|-82.1370|baptist|1100 Main Street|Point Pleasant|WV|25550
+w852177367|LaGrange Church|38.5648|-82.6701|baptist|1261 Co Rd 21|Ironton|OH|45638|(740) 533-9330
+w893943110|Antioch Missionary Baptist|38.4156|-82.4240|baptist|1757 10th Ave|Huntington|WV|25701|(304) 529-4799|http://www.amb-wv.com/
+w905082558|Trinity United Methodist Church|38.8452|-82.1375|methodist|615 Viand Street|Point Pleasant|WV|25550|(304) 675-2220|http://trinityumcpointpleasantwv.org/
+w905218282|Main Street Baptist Church|38.8500|-82.1370|baptist|1100 Main Street|Point Pleasant|WV|25550|(304) 675-4061|http://www.msbcwv.org
 w911337500|Tyn Rhos Church|38.8538|-82.4130|||Rio Grande|OH
-w918434252|First Church of the Nazarene|38.7323|-82.9805|nazarene||Portsmouth|OH
-w918434844|Gateway Church|38.7342|-82.9807|||Portsmouth|OH
+w918434252|First Church of the Nazarene|38.7323|-82.9805|nazarene|456 Brown St #4420|Portsmouth|OH|45662|(740) 354-2516|http://www.pfnaz.org/
+w918434844|Gateway Church|38.7342|-82.9807||1702 6th St|Portsmouth|OH|45662|(740) 353-7600|https://gatewayportsmouth.wixsite.com/home
 w918435912|Manly United Methodist Church|38.7523|-82.9743|methodist||Portsmouth|OH
 w918436159|Portsmouth Seventh-day Adventist Church|38.7545|-82.9732|adventist|2109 27th Street|Portsmouth|OH|45662|(740) 353-2208|http://portsmouth23.adventistchurchconnect.org/
 w918436300|Boulevard Church|38.7587|-82.9838|||Portsmouth|OH
-w918462558|Rosemount Community Church|38.7838|-82.9789|nondenom||Rosemount|OH
-w920185788|Cheshire Baptist Church|38.9456|-82.1114|baptist||Addison|WV
+w918462558|Rosemount Community Church|38.7838|-82.9789|nondenom|1313 Rosemount Rd|Rosemount|OH|45662|(740) 354-5998|http://www.church-of-christ.org
+w920185788|Cheshire Baptist Church|38.9456|-82.1114|baptist|8057 OH-7|Addison|WV|45620|(740) 367-7801|http://www.cheshirebaptist.com/
 w920248794|New Hope Bible Baptist Church|38.8799|-82.1286|baptist||Addison|WV
-w920249195|Bellemead United Methodist Church|38.8809|-82.1254|methodist||Addison|WV
-w920249314|Sand Hill Church Of Christ|38.8734|-82.1206|churchofchrist||Point Pleasant|WV
+w920249195|Bellemead United Methodist Church|38.8809|-82.1254|methodist|510 Burdette St|Addison|WV|25550|(304) 675-1337
+w920249314|Sand Hill Church Of Christ|38.8734|-82.1206|churchofchrist|490 Sandhill Rd|Point Pleasant|WV|25550|(304) 675-2068
 w920250578|Church Of God Of Prophecy|38.8634|-82.1308|pentecostal||Point Pleasant|WV
-w920250772|Heights United Methodist Church|38.8615|-82.1347|methodist||Point Pleasant|WV
-w920894673|Nazarene Family Life Center|38.8172|-82.1893|nazarene||Gallipolis|OH
-w920895050|Paint Creek Baptist Church|38.8145|-82.1970|baptist||Gallipolis|OH
-w920895157|First Baptist Church|38.8098|-82.2044|baptist||Gallipolis|OH
+w920250772|Heights United Methodist Church|38.8615|-82.1347|methodist|2016 N Main St|Point Pleasant|WV|25550|(304) 675-2253|http://www.umc.org
+w920894673|Nazarene Family Life Center|38.8172|-82.1893|nazarene|1110 1st Ave|Gallipolis|OH|45631|(740) 446-4911
+w920895050|Paint Creek Baptist Church|38.8145|-82.1970|baptist|833 3rd Ave|Gallipolis|OH|45631|(740) 446-0954|https://paintcreekgallipolis.org/
+w920895157|First Baptist Church|38.8098|-82.2044|baptist||Gallipolis|OH||(740) 446-0324|http://firstbaptistgo.org/
 w920895173|Church of the Nazarene|38.8173|-82.1900|nazarene||Gallipolis|OH
 w920895496|Grace United Methodist Church|38.8112|-82.2015|methodist|600 2nd Avenue|Gallipolis|OH|45631|(740) 446-0555|https://www.gallipolisgrace.com/
 w920895970|John Gee African Methodist Episcopal Chapel|38.8137|-82.1969|methodist||Gallipolis|OH
 w920896183|Final Hour Church|38.8118|-82.1987|||Gallipolis|OH
 w920926951|Bruce Chapel|38.7456|-82.1770|||Gallipolis|WV
-w920927209|Jordan Church|38.7737|-82.1954|||Gallipolis|WV
-w920969309|Mount Zion Baptist Church|38.6124|-82.1791|baptist||Crown City|OH
+w920927209|Jordan Church|38.7737|-82.1954|baptist|2430 Clendenin Pike Rd|Gallipolis|WV|25515|(304) 675-5983|http://www.jordanbaptistchurchwv.org/
+w920969309|Mount Zion Baptist Church|38.6124|-82.1791|baptist|996 Valley View Dr|Crown City|OH|45623|(740) 256-6132
 w920969607|Eureka Church of Christ|38.6774|-82.1918|churchofchrist||Crown City|OH
 w921158858|Big 4 Church|38.6040|-82.2169|||Crown City|OH
 w921158933|Sunrise Church|38.5515|-82.2141|||Crown City|WV
 w921159119|Pilgrim Church|38.5856|-82.2923|||Crown City|OH
 w921159149|Lower Green Bottom Church|38.5555|-82.2829|||Crown City|WV
 w921159234|Crown City Methodist Church|38.5899|-82.2826|methodist||Crown City|OH
-w922098048|Coxs Landing United Methodist Church|38.4689|-82.3040|methodist||Barboursville|WV
-w922684594|Rose Hill Church|38.4561|-82.6779|||Ashland|KY
-w926226606|Cross Roads United Methodist Church|38.4025|-82.3882|methodist||Huntington|WV
+w922098048|Coxs Landing United Methodist Church|38.4689|-82.3040|methodist|5995 Big Seven Mile Rd|Barboursville|WV|25537|(304) 736-1432|http://coxlandingumc.org/
+w922684594|Rose Hill Church|38.4561|-82.6779|baptist|1001 Winslow Rd|Ashland|KY|41102|(606) 329-2821|http://www.rosehillashland.com/
+w926226606|Cross Roads United Methodist Church|38.4025|-82.3882|methodist|3146 Saltwell Rd|Huntington|WV|25705|(304) 522-7434|http://www.crossroadswv.com/

@@ -1,19 +1,43 @@
-n10298344709|Lutheran Church|21.9774|-159.3739|lutheran||Lihue|HI
-n10300476009|Koloa Church|21.9012|-159.4661|||Koloa|HI
-n10300476010|St. Raphaels Church|21.8939|-159.4575||3011 Hapa Road|Koloa|HI|||https://www.st-raphael-kauai.org/
-n1155712176|Church of Christ|21.9787|-159.3660|churchofchrist||Lihue|HI
-n14397059635|Lawai Valley Seventh Day Adventist Church|21.9238|-159.5074|adventist||Lawai|HI
+n10298344709|Lutheran Church|21.9774|-159.3739|lutheran|4602 Hoomana Rd|Lihue|HI|96766|(808) 245-2145|http://www.lihuelutheranchurch.com/
+n10300476009|Koloa Church|21.9012|-159.4661|pentecostal|3289 Poipu Rd|Koloa|HI|96756|(808) 742-6622|http://www.koloaunionchurch.org/
+n10300476010|St. Raphaels Church|21.8939|-159.4575|catholic|3011 Hapa Road|Koloa|HI|96756|(808) 742-1955|https://www.st-raphael-kauai.org/
+n1155712176|Church of Christ|21.9787|-159.3660|churchofchrist|3164 Elua St|Lihue|HI|96766|(808) 245-2231|https://drive.google.com/drive/folders/1-fLTevLrYvvrVri84K0rfqQSJ4suTXLu
+n14397059635|Lawai Valley Seventh Day Adventist Church|21.9238|-159.5074|adventist|3469 Koloa Rd|Lawai|HI|96741|(808) 332-9103|https://lawaivalleyhi.adventistchurch.org/
 n14397059638|Church Of Christ|21.9260|-159.5271|churchofchrist||Kalaheo|HI||||||es
-n14410012310|Lihue Baptist Church|21.9804|-159.3662|baptist||Lihue|HI
-n4636123048|Door Of Faith|21.9628|-159.7012|||Kekaha|HI
+n14410012310|Lihue Baptist Church|21.9804|-159.3662|baptist|3223 Elua St|Lihue|HI|96766|(808) 245-4160|http://www.lihuebaptistchurch.com/
+n4636123048|Door Of Faith|21.9628|-159.7012||8735 Kekaha Rd|Kekaha|HI|96752|(808) 320-3057
 n4636123049|Kekaha Catholic Church|21.9627|-159.7046|catholic||Kekaha|HI
-n4636123056|Kekaha Methodist Church|21.9635|-159.7070|methodist||Kekaha|HI
+n4636123056|Kekaha Methodist Church|21.9635|-159.7070|methodist|8563 Elepaio Rd|Kekaha|HI|96752|(808) 337-1464|http://www.westkauaiumc.org/
 n6330234462|Grace Community Missionary Church|21.9710|-159.3626|||Lihue|HI||||Su 09:15
-r15478265|Holy Cross Parish|21.9252|-159.5287|catholic||Kalaheo|HI
-w1051183668|Immaculate Conception Catholic Church|21.9903|-159.3640|catholic|4453 Kapaia Road|Lihue|HI|96766||https://www.icchurchlihue.com/
-w229951155|St. Theresa Church|21.9660|-159.7123|||Kekaha|HI
+o103453744123261|Sacred Heart Church|21.9065|-159.5847|catholic|2626 Melemele Rd|Eleele|HI|96705|(808) 332-8011
+o111391339518009|Kauai Baptist Church|21.9683|-159.3901|baptist|4475F Nuhou St|Lihue|HI|96766|(808) 346-5219|http://www.kauaibaptist.org/
+o111817253059375|Lihue United Church|21.9705|-159.3752||4340 Nawiliwili Rd|Lihue|HI|96766|(808) 245-6253|http://www.lihueunitedchurch.org/
+o113131345244814|Kauai Bible Church|21.9275|-159.4903|nondenom|2-4131 Kaumualii Hwy|Koloa|HI|96756|(808) 742-7514|http://www.kauaibiblechurch.com/
+o122490391248731|Kalaheo Missionary Church|21.9243|-159.5225||4480 Hokua Rd|Kalaheo|HI|96741|(808) 332-9916|http://www.kalaheomissionary.com/
+o122912092847505|King's Chapel|21.9045|-159.5859||4469 Waialo Rd|Eleele|HI|96705|(808) 335-6845|http://www.kingskauai.com/
+o1425010063744|Lihue First Church|21.9694|-159.3763||4320 Nawiliwili Rd|Lihue|HI|96766|(808) 245-2274|https://www.eventseeker.com/venue/898704-lihue-1st-church-kauai
+o148118594577077|Breath Of Life Christian Ministries Calvary Chapel|21.9248|-159.5076|nondenom|3469 Koloa Rd|Kalaheo|HI|96741|(808) 246-6102
+o148916844478814|Calvary Chapel Lihue|21.9773|-159.3685|nondenom|3-3100 Kuhio Hwy|Lihue|HI|96766|(808) 245-9673|http://www.cclihue.com/
+o198500867240306|Waimea United Church of Christ|21.9584|-159.6693|ucc|4080 Makeke Rd|Waimea|HI|96796|(808) 338-9962|http://www.waimeachurch.org
+o19943310242987|Waimea Baptist Church|21.9573|-159.6716|baptist|9611 Waimea Canyon Dr A|Waimea|HI|96796|(808) 338-1227|https://www.sbc.net/
+o211351323928071|Iglesia ni Cristo|21.9257|-159.5271||2-2455 Kaumualii Hwy|Kalaheo|HI|96741|(808) 332-8768||||es
+o218021780999285|Waimea Hawaiian Church|21.9551|-159.6683||4491 Halepule Rd|Waimea|HI|96796
+o223608047951085|Kauai Reflame Ministries International|21.9733|-159.3665||4337 Rice St|Lihue|HI|96766|(808) 864-4381|http://reflamekauai.com/
+o224348525685815|Westside Christian Center|21.9738|-159.7174|pentecostal|8041 Kekaha Rd|Kekaha|HI|96752|(808) 337-1642|http://www.westsidechristiancenter.org
+o254601340344040|Kauai Island Ministries|21.9742|-159.3608||3184 Unahe St|Lihue|HI|96766|(808) 246-0774|http://www.kimonline.org/home
+o254635119213968|Hanapepe United Church of Christ|21.9087|-159.5881|ucc|4481 Kona Rd|Hanapepe|HI|96716|(808) 335-5135|http://www.hanapepeucc.org
+o269534112001669|Church of the Nazarene|21.9085|-159.5890|nazarene|4476 Pepe Rd|Eleele|HI|96716|(808) 335-5584|http://www.hcn.church/
+o29954123361982|Apostolic Faith Church|21.9287|-159.4862|pentecostal|4461 Omao Rd|Koloa|HI|96756|(808) 742-9227|http://www.jesuscomingsoon.org
+o38545874671143|Eleele Baptist Church|21.9068|-159.5800|baptist|339 Mehana Rd|Eleele|HI|96705|(808) 335-6154
+o49993428991923|Maranatha Church of God|21.9254|-159.5254|pentecostal|2-2503 Kaumualii Hwy|Kalaheo|HI|96741|(808) 332-8460|https://www.kauai.church/
+o5582763001376|Sacred Hearts of Jesus and Mary Catholic Church|21.9580|-159.6739|catholic|9496 Kaumualii Hwy|Waimea|HI|96796|(808) 337-1548
+o64078037324025|Hope Collective|21.9726|-159.3664||4303 Rice St|Lihue|HI|96766|(808) 652-5309|http://www.hopecollective.church/
+o77838855439450|Saint Michael and All Angels Episcopal Church|21.9765|-159.3655|episcopal|4364 Hardy St|Lihue|HI|96766|(808) 245-3796|http://stmichaels-kauai.org/
+r15478265|Holy Cross Parish|21.9252|-159.5287|catholic|2-2370 Kaumualii Hwy|Kalaheo|HI|96741|(808) 332-8011|http://holycrosskalaheo.com/
+w1051183668|Immaculate Conception Catholic Church|21.9903|-159.3640|catholic|4453 Kapaia Road|Lihue|HI|96766|(808) 245-2432|https://www.icchurchlihue.com/
+w229951155|St. Theresa Church|21.9660|-159.7123|catholic|8343 Kaumualii Hwy|Kekaha|HI|96752|(808) 337-1784|http://www.sttheresakauai.com/
 w675094779|Breath of Life Christian Ministries|21.9727|-159.3665|||Lihue|HI||||Su 10:00; We 18:30
-w675759134|Lihue Christian Church|21.9716|-159.3665||2943 Kress Street|Lihue|HI|96766||https://www.lihuechristianchurch.org/|Su 09:30
+w675759134|Lihue Christian Church|21.9716|-159.3665||2943 Kress Street|Lihue|HI|96766|(808) 245-9223|https://www.lihuechristianchurch.org/|Su 09:30
 w953598325|Kauai Christian Fellowship|21.8869|-159.4504||2731 Ala Kinoiki Way|Koloa|HI|96756|(808) 742-9396|https://www.kauaichristian.org/
-w953740314|Hanapepe Hawaiian Congregation Church|21.9116|-159.5876|||Hanapepe|HI
+w953740314|Hanapepe Hawaiian Congregation Church|21.9116|-159.5876|ucc|3815 Iona Rd|Hanapepe|HI|96716|(808) 335-3505|http://www.hcucc.org/hanapepe-hawaiian-congregational-church
 w976468650|Niihau Church|21.9552|-159.6685|||Waimea|HI

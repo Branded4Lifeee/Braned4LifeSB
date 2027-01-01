@@ -1,32 +1,140 @@
-n2871206973|Connecting Point Church of the Nazarene|32.6927|-114.6337|nazarene|1900 South Avenue A|Yuma|AZ|85364
+n2871206973|Connecting Point Church of the Nazarene|32.6927|-114.6337|nazarene|1900 South Avenue A|Yuma|AZ|85364|(928) 783-6810|http://www.yumanazarene.org
 n3003739002|Saint Francis Catholic Church|32.6936|-114.6285|catholic|1815 South 8th Avenue|Yuma|AZ|85364|(928) 782-1875|http://www.stfrancisyuma.com/church/
-n4525447397|First Christian Church|32.6688|-114.5272|disciples|3261 South Avenue 6 East|Yuma|AZ|85365||https://fccyuma.org/
-n4694401625|Faith Horizon Baptist Church|32.6838|-114.4867|baptist||Fortuna Foothills|AZ
-n4706010026|Trinity United Methodist Church|32.6725|-114.6291|methodist||Yuma|AZ
-n4706010056|Morningside Southern Baptist Church|32.6753|-114.6292|baptist||Yuma|AZ
-n4706010062|Central Church of Christ|32.6763|-114.6272|churchofchrist||Yuma|AZ
-n4706010067|Calvary Chapel of Yuma|32.6679|-114.6250|nondenom||Yuma|AZ
-n5237135922|Pause Rest Worship Church|32.7658|-114.4102|||Fortuna Foothills|AZ
-n6321919985|Gloria de Cristo Lutheran Church|32.6550|-114.4404|lutheran||Fortuna Foothills|AZ||||||es
+n4525447397|First Christian Church|32.6688|-114.5272|disciples|3261 South Avenue 6 East|Yuma|AZ|85365|(928) 726-5616|https://fccyuma.org/
+n4694401625|Faith Horizon Baptist Church|32.6838|-114.4867|baptist|8519 E 24th St|Fortuna Foothills|AZ|85365|(928) 344-5082|http://www.faithhorizonbc.org/
+n4706010026|Trinity United Methodist Church|32.6725|-114.6291|methodist|3030 S 8th Ave|Yuma|AZ|85364|(928) 344-3013|http://TrinityYuma.org/
+n4706010056|Morningside Southern Baptist Church|32.6753|-114.6292|baptist|2900 S 8th Ave|Yuma|AZ|85364|(928) 344-2360|http://www.morningsideyuma.org/
+n4706010062|Central Church of Christ|32.6763|-114.6272|churchofchrist|651 W 28th St|Yuma|AZ|85364|(928) 344-3750|http://www.yumachurchofchrist.com/
+n4706010067|Calvary Chapel of Yuma|32.6679|-114.6250|nondenom|3280 S 4th Ave|Yuma|AZ|85365|(928) 343-4045|http://www.ccyuma.com/
+n5237135922|Pause Rest Worship Church|32.7658|-114.4102||Avenue 13e|Fortuna Foothills|AZ|85365
+n6321919985|Gloria de Cristo Lutheran Church|32.6550|-114.4404|lutheran|11273 E 40th St|Fortuna Foothills|AZ|85367|(928) 342-6002|http://www.gloriadecristo.com/|||es
 n8330166543|Gethsemane Baptist Church|32.4892|-114.7759|baptist||San Luis|AZ
 n9512078863|Parroquia Cristo Rey|32.7159|-114.7296|catholic|234 Avenida B|Los Algodones|CA|21970
-w1099354417|Grace Bible Fellowship|32.7214|-114.6249|nondenom|300 South 4th Avenue|Yuma|AZ|85364
+o100873999190675|Naós Church|32.7074|-114.6284||6300 E 24th St|Yuma|AZ|85365|(928) 388-9635|http://www.NaosChurch.com/
+o101038461147796|Mountain View Bible Church|32.6556|-114.4117|nondenom|12803 E 40th St|Yuma|AZ|85367|(928) 342-8158|http://MVBCYuma.com/
+o101590979259152|Gila Mountain Seventh-day Adventist Church|32.6528|-114.4448|adventist|12284 S Fortuna Rd|Yuma|AZ|85367|(928) 919-3184|http://www.adventist.org/
+o104286822031762|Primera Iglesia Apostolica de Yuma|32.7214|-114.6273|pentecostal|601 W 3rd St|Yuma|AZ|85364|(928) 580-6412|http://www.iglesiaapostolicadeyuma.org/|||es
+o105880627956103|Primera Iglesia|32.5667|-114.7693||9877 W County 18th St|Somerton|AZ|85350|(928) 627-3533||||es
+o1086982516609|Yuma Korean American Presbyterian Church|32.6583|-114.6508|presbyterian|3710 S Avenue B|Yuma|AZ|85365|(213) 327-5828|https://yumakc.org/new|||ko
+o109002171453047|World Harvest Church of Yuma|32.6960|-114.6175||350 E 18th St|Yuma|AZ|85364|(928) 261-7576|https://www.youtube.com/live/khxt97Vv-zo
+o113881418626306|Saint Paisios Orthodox Church|32.6699|-114.4842|orthodox|8621 S Frontage Rd|Yuma|AZ|85365|(928) 503-4018|http://www.saintpaisios.net/
+o113927891697555|Vertical Church|32.6546|-114.5254||6254 E 40th Ln|Yuma|AZ|85365|(928) 345-4758
+o113983057126959|Templo De Oración Asambleas de Dios|32.5968|-114.7158|pentecostal|634 W Main St|Somerton|AZ|85350|(928) 627-3574|https://templodeoracion.churchcenter.com/giving|||es
+o114298165491694|La Roca Yuma|32.7201|-114.6662||3780 W 4th St|Yuma|AZ|85364|(928) 345-8880|https://www.larocacc.com/yuma/
+o115004117609208|Church for the City|32.6419|-114.5676||3726 E County 13th St|Yuma|AZ|85365|(928) 344-2409|https://ctcfamily.com/tap
+o116832478093668|Christ Lutheran Church|32.6810|-114.5943|lutheran|2555 S Engler Ave|Yuma|AZ|85365|(928) 726-0773|http://www.ChristYuma.org/
+o118624248160585|Central Church of Christ|32.7232|-114.6277|churchofchrist|651 W 2nd St|Yuma|AZ|85364||http://www.yumachurchofchrist.com/
+o121672639335207|Faith Baptist Church|32.6988|-114.6294|baptist|1535 S 8th Ave|Yuma|AZ|85364|(928) 343-1418|https://linktr.ee/faithbaptistyuma
+o124140710064559|Templo Cristiano Vino Nuevo|32.4948|-114.7541||1962 E Juan Sanchez Blvd|San Luis|AZ|85349|(928) 627-4000||||es
+o124415575771633|Somerton community church|32.5969|-114.7119|nondenom|244 W Main St|Somerton|AZ|85350|(928) 257-8405
+o129099155387517|Assembly of God|32.6720|-114.1338|pentecostal|29365 Los Angeles Ave|Wellton|AZ|85356|(928) 785-4946|http://www.ag.org
+o12993716308889|Desert View Church|32.5710|-114.5641||17714 S Avenue 4 E|Yuma|AZ|85365|(928) 726-5630
+o137389001855040|Centro Cristiano Genesis|32.7213|-114.6385||1501 W 3rd St|Yuma|AZ|85364|(928) 373-2122
+o142745400828885|Iglesia Bautista Conservadora|32.7109|-114.6334|baptist|906 S Avenue A|Yuma|AZ|85364|(928) 783-4164||||es
+o144279560268122|Full Gospel Lighthouse Pentecostal Church of God|32.7139|-114.6595|pentecostal|3302 W 8th St|Yuma|AZ|85364|(928) 783-9519|https://www.youtube.com/channel/UC3rjY6_SXmYwzNxMRXO6osQ/
+o147361664058062|The Rose of Sharon Church of God in Christ|32.7196|-114.6319|pentecostal|401 S 10th Ave|Yuma|AZ|85364|(928) 782-0404
+o149714727100715|Iglesia Universal|32.7062|-114.6251||1198 S 4th Ave|Yuma|AZ|85364|(602) 278-8850|http://universalusa.org|||es
+o150380552671194|Arukah Restoration Church|32.6194|-114.5869||14450 S Ave 2 3/4 E|Yuma|AZ|85365|(928) 446-9173|http://arukah.online/
+o151958724646542|New Mountain Church|32.6561|-114.5801||3939 S Avenue 3 E Ste 130|Yuma|AZ|85365|(928) 615-8680|http://newmountainchurch.churchcenter.com/
+o154150781636260|Immanuel Southern Baptist Church|32.6847|-114.6093|baptist|1000 E 24th St|Yuma|AZ|85365|(928) 726-5953|http://www.immanuelyuma.org
+o156851229947004|Maranatha Baptist Church|32.7212|-114.6477|baptist|306 S 23rd Ave|Yuma|AZ|85364|(928) 329-9973|https://mbchurchyuma.org
+o157146822931190|Centro Familiar Cristiano Buenas Nuevas|32.5988|-114.6483||15749 S Avenue B|Somerton|AZ|85350|(928) 627-7800|http://www.youtube.com/@cfcbnsomerton2730
+o170473242877245|IAFCJ San Luis, AZ|32.5018|-114.7865||1329 N Main St|San Luis|AZ|85349
+o172721113660318|Iglesia Bautista Betania|32.5594|-114.5780|baptist|3195 E County 18 1/2 St|Yuma|AZ|85365|(928) 246-2837||||es
+o175403088188317|Somerton Apostolic Church|32.5984|-114.7129|pentecostal|250 N Union Ave|Somerton|AZ|85350|(928) 446-6844|https://somertonapostolicchurch.churchcenter.com/giving
+o182201429905202|Faith Lutheran Church|32.6860|-114.6288|lutheran|2215 S 8th Ave|Yuma|AZ|85364|(928) 783-7429
+o185417287083218|Iglesia Bautista de Somerton|32.5967|-114.7103|baptist|118 W Main St|Somerton|AZ|85350|(928) 259-6332||||es
+o186493324996025|Elohim Baptist Church|32.7216|-114.6309|baptist|898 W 3rd St|Yuma|AZ|85364|(928) 782-3800|http://faithfamilyjesus.com/churchprofile.php
+o19085455528979|San Luis Apostolic Assembly|32.4930|-114.7687|pentecostal|1330 Kennedy Ln|San Luis|AZ|85336|(928) 627-1670
+o191645383842749|Gila Mountain United Methodist Church|32.6723|-114.4136|methodist|12716 N Frontage Rd|Yuma|AZ|85367|(928) 342-0345|http://gilamountain.org/
+o192074490845020|Greater Hope Ministries Yuma Az|32.6578|-114.4436||11805 S Fortuna Rd|Yuma|AZ|85367|(928) 259-7812|http://www.greaterhopeministries.org
+o19311067327878|The Hope Center|32.7143|-114.6288||770 W 7th St|Yuma|AZ|85364|(928) 955-8676|http://www.thehopecenteryuma.org/
+o199009948614574|Champion Church|32.6621|-114.5456||3625 S Ave 5 E|Yuma|AZ|85365|(928) 783-7574|http://champion.church/
+o209224205082400|Calvary Chapel Foothills|32.6577|-114.4439|nondenom|11805 S Fortuna Rd|Yuma|AZ|85367|(928) 919-5785|http://ccfoothills.com/
+o209366291004233|Community Christian Church|32.7001|-114.5250||6480 US-95|Yuma|AZ|85365|(928) 344-1360|http://ccchurchyuma.org/
+o209564214466833|Living Hope Church of Yuma, AZ|32.7001|-114.5250||6480 US-95|Yuma|AZ|85365|(928) 272-0953|http://www.livinghopeyuma.com/
+o214745366577671|Strong Nation Church|32.6587|-114.6250||3780 S 4th Ave|Yuma|AZ|85365|(928) 488-8205|http://strongnationchurch.com/
+o219084588750490|Somerton United Methodist Church|32.5978|-114.7130|methodist|222 N Union Ave|Somerton|AZ|85350|(928) 627-4945|http://umc.org
+o222887251892133|Central Seventh Day Adventist|32.6813|-114.5033|adventist|7548 E 26th St|Yuma|AZ|85365|(928) 783-6533
+o223765436052588|Our Lady of Guadalupe Mission|32.7193|-114.6380|catholic|417 S 15th Ave|Yuma|AZ|85364|(928) 782-7516|http://www.icyuma.com/our-lady-of-guadalupe-mission.html
+o227890934825637|Bible Baptist Church|32.6848|-114.6028|baptist|1780 E 24th St|Yuma|AZ|85365|(928) 726-0745|https://www.bbcofyuma.com/
+o22997130555179|First Yuma Apostolic Church|32.7178|-114.6379|pentecostal|1451 W 5th St|Yuma|AZ|85364|(928) 376-7561|http://asambleaapostolica.org/
+o234999150839418|Valley Baptist Church|32.7136|-114.6666|baptist|3830 W 8th St|Yuma|AZ|85364|(928) 782-1259|http://www.vbcyuma.com/
+o241357025100546|Legacy Church|32.6581|-114.6231||3875 S 4th Ave|Yuma|AZ|85365|(928) 305-0027|http://legacychurchyuma.org/
+o241683424199427|Quechan Church of Nazarene|32.7411|-114.6373|nazarene|2149 H St|Winterhaven|CA|92283|(760) 572-5565|http://www.nazarene.org/
+o242106033926094|Parroquia Inmaculado Corazon De Maria|32.5978|-114.7122||310 W Spring St|Somerton|AZ|85350|(928) 627-2918|http://www.cathfnd.org/document.doc
+o244395508547995|Freedom Church|32.6585|-114.4420||11750 S Mesa Dr|Yuma|AZ|85367|(928) 246-1061|http://www.fbcyuma.org/
+o244680623772271|Destiny Christian Church|32.6509|-114.5796||3185 E 42nd St|Yuma|AZ|85365|(928) 344-5500|http://www.destinychristianchurch.com
+o245048396716549|Foothills Church of Christ|32.6711|-114.4151|churchofchrist|12654 N Frontage Rd|Yuma|AZ|85367|(928) 345-9500
+o247147962585144|Yuma Central Church of God Prophecy|32.6878|-114.6182|pentecostal|2192 S Maple Ave|Yuma|AZ|85364|(928) 200-8129
+o251657564415322|True Leaf & Church Brothers inc.|32.6745|-114.5891||2955 S Avenue 2 1/2 E|Yuma|AZ|85365||http://churchbrothers.com/content/
+o252507208401498|Connect Church Yuma|32.6670|-114.6475||2255 W 32nd St|Yuma|AZ|85364|(928) 581-5738|http://www.connectchurchyuma.com/
+o253431066154150|Damascus Road Community Church|32.6850|-114.6085|nondenom|2363 S Kennedy Ln Ste 6|Yuma|AZ|85365|(928) 287-2156|http://damascusroadyuma.org/
+o257090998882748|Shepherd of the Hills Lutheran Church|32.6597|-114.4421|lutheran|11201 E 38th Pl|Yuma|AZ|85367|(928) 345-9694|http://Sothyuma.org/
+o258058735036477|Harvest Presbyterian Church Yuma|32.7164|-114.6286|presbyterian|598 S 7th Ave|Yuma|AZ|85364|(928) 985-8224|http://Harvestopcyuma.org/
+o259222653090705|Iglesia de Jesucristo del Evangelio Completo|32.5898|-114.7188||809 S Cesar Chavez Ave|Somerton|AZ|85350|(928) 627-3311|http://www.iglesiadejesucristoparalasnaciones.com/|||es
+o265083768677564|Relevant Life Church|32.6981|-114.6721||4309 W 16th St|Yuma|AZ|85364|(928) 783-5366|http://relevantlifeaz.com/
+o266033381880586|Potter's House Christian Church|32.7110|-114.6272||902 S 6th Ave|Yuma|AZ|85364|(928) 750-6223|http://pottershousemesa.com
+o266751537367138|Victory Outreach Yuma|32.6587|-114.6250||3780 S 4th Ave|Yuma|AZ|85365|(928) 259-7333
+o267135112784013|Tierra Fertil Yuma|32.6657|-114.4787|nondenom|11358 S Ave 9 E|Yuma|AZ|85365|(928) 783-0995|http://www.tierrafertiliglesia.com/
+o267928806815822|Yuma's Pentecostal Assembly|32.6851|-114.7107|pentecostal|9830 S Somerton Ave|Yuma|AZ|85364|(928) 955-9830|http://ypachurch.com/
+o275712779800858|Real Life Church RLC|32.6999|-114.6668||1545 S Avenue C|Yuma|AZ|85364|(928) 539-1992|https://www.reallifeyuma.com/
+o276547941436259|Monte Sinai|32.5716|-114.6496||17662 S Avenue B|Somerton|AZ|85350|(928) 627-3208|https://iglesiamontesinai.net/
+o278399278876412|United Fellowship Church|32.7203|-114.6297||358 S 8th Ave|Yuma|AZ|85364|(928) 782-5384|http://www.unionbaptistchurch-yuma.com/
+o280340275990565|Seventh-day Adventist Community Services|32.7214|-114.6310|adventist|903 W 3rd St|Yuma|AZ|85364|(928) 329-1076
+o30517496958087|Yuma Central Seventh-day Adventist Church|32.6971|-114.6266|adventist|1681 S 6th Ave|Yuma|AZ|85364|(928) 783-6533|https://www.trendingupwardtogether.com/yuma
+o37608761252296|Desert Grace Community Church of the Nazarene|32.6710|-114.4257|nazarene|12134 N Frontage Rd|Yuma|AZ|85367|(928) 305-1132|http://www.desertgrace.org/
+o38277405847664|Centro Cristiano Agua Viva|32.6448|-114.5715||12677 S. Avenue 3½ E|Yuma|AZ|85365|(928) 955-6800|http://www.aguaviva.co/
+o38556500270790|First Assembly of God|32.6729|-114.6508|pentecostal|3000 S Avenue B|Yuma|AZ|85364|(928) 782-9238|http://www.yumafirstag.org/
+o39483109837580|Journey Church|32.6247|-114.5781||3225 E County 14th St|Yuma|AZ|85365|(928) 276-3228|http://jofyuma.org/
+o39946117264755|Mision Antioquia Church|32.6715|-114.1442|pentecostal|10409 Helen St|Wellton|AZ|85356
+o40326647350452|Iglesia Getsemani|32.4891|-114.7758||10302-|San Luis|AZ|85336|(928) 446-2200||||es
+o43758081443647|The Rock Church|32.6734|-114.6348||3100 S Avenue A|Yuma|AZ|85364|(928) 261-3289|http://www.therockyuma.com
+o47936183702929|Fishers of Men Ministry|32.7214|-114.6287||711 W 3rd St|Yuma|AZ|85364
+o48385444189383|First Pentecostal Church|32.6914|-114.6204|pentecostal|1992 S 1st Ave|Yuma|AZ|85364|(928) 888-9497|http://firstpentecostalyuma.org
+o50300500926150|Heritage Baptist Church|32.6574|-114.6504|baptist|11770 S Avenue B|Yuma|AZ|85365|(928) 344-3444|http://www.heritagebaptistyuma.com/
+o51188489419974|Iglesia De Cristo Yuma|32.6766|-114.5961||2255 E Palo Verde St|Yuma|AZ|85365|(928) 318-2041||||es
+o53000913717943|Ministerio Pescadores de Hombres|32.7215|-114.6287||711 W 3rd St|Yuma|AZ|85364|(928) 343-4002|http://pescadordhombresyuma.blogspot.com/
+o53140531672821|Remnant Church|32.7174|-114.6665|||Yuma|AZ
+o55097846381281|Sierra Vista Presbyterian Church|32.6769|-114.6208|presbyterian|150 W 28th St|Yuma|AZ|85364|(928) 726-6680|https://www.sierravistayuma.com/contact-us.html
+o57110954288028|Stone Ridge Church|32.6850|-114.5243||6300 E 24th St|Yuma|AZ|85365|(928) 314-4410|http://stoneridgechurch.com/
+o58356036315062|Cogop West Yuma AZ|32.7186|-114.6366||495 S 14th Ave|Yuma|AZ|85364|(928) 291-9790
+o59752695625443|Adoracion Eucaristica IC Church|32.7169|-114.6492||505 S Avenue B|Yuma|AZ|85364
+o60298405407278|New Life Yuma|32.7170|-114.6404||523 S 17th Ave|Yuma|AZ|85364|(619) 677-0251|https://linktr.ee/NLAChurch
+o66767764769983|Foothills Southern Baptist Church|32.6560|-114.4096|baptist|13148 E 40th St|Yuma|AZ|85367|(928) 342-3557|http://www.FoothillsFamily.net/
+o67397850572665|Fort Yuma United Methodist Church|32.7330|-114.6183|methodist|350 Picacho Rd|Winterhaven|CA|92283|(928) 257-4765
+o67557995122644|Immaculate Conception Catholic Church|32.7168|-114.6500|catholic|505 S Avenue B|Yuma|AZ|85364|(928) 782-7516|https://icyuma.org/
+o68398767999019|Iglesia Apostolica|32.6857|-114.6282|pentecostal|2215 S 8th Ave|Yuma|AZ|85364|(505) 242-4556||||es
+o69163447616977|First United Methodist Church|32.7216|-114.6228|methodist|298 W 3rd St|Yuma|AZ|85364|(928) 783-3674|http://www.yuma1st.org/
+o71043882723692|Calvary Baptist Church|32.6800|-114.6208|baptist|101 W 26th St|Yuma|AZ|85364|(928) 726-5655|http://www.calvarybaptistchurchyuma.com
+o71629875733795|Calvary Lutheran Church|32.7140|-114.6281|lutheran|711 S 7th Ave|Yuma|AZ|85364|(928) 783-3024|https://pushpay.com/g/calvarylutheran
+o76383260126169|Iglesia De Dios Nuevo Nacimiento|32.5965|-114.7118||241 W Main St|Somerton|AZ|85350|(928) 446-0470||||es
+o81052096135644|Yuma Spanish SDA Church|32.6847|-114.6202|adventist|2345 S 1st Ave|Yuma|AZ|85364|(928) 246-2887|https://yumaspanishaz.adventistchurch.org
+o85576721926351|Grace Fellowship Church|32.6707|-114.1434||28841 Arizona Ave|Wellton|AZ|85356|(928) 785-4858
+o87349207764|Christ the Redeemer Anglican Church|32.6860|-114.6288|episcopal|2215 S 8th Ave|Yuma|AZ|85364|(928) 343-9551|http://www.ctryuma.org/
+o87511760963294|Yuma Presbyterian Church|32.6826|-114.6179|presbyterian|2475 S Maple Ave|Yuma|AZ|85364|(928) 314-1270|https://kpcy.tistory.com
+o91188463076427|Iglesia Adventista Hispana de Foothills|32.6703|-114.4221|adventist|12284 S Frontage Rd|Yuma|AZ|85367|||||es
+o9483579621227|Vida Abundante|32.7365|-114.6335||465 1st St|Winterhaven|CA|92283|(928) 580-6105
+o95520306534653|Second Missionary Baptist Church|32.7206|-114.6368|baptist|325 S 14th Ave|Yuma|AZ|85364|(928) 782-1987
+o97386762145274|Desert Streams Bible Church|32.6483|-114.4083|nondenom|13179 E 44th St|Yuma|AZ|85367|(928) 955-5101|http://www.dsbcyuma.org/
+o99973754288014|Liberty Baptist Church|32.6845|-114.4978|baptist|7875 E 24th St #9|Yuma|AZ|85365|(928) 254-8867|http://lbcyuma.com/
+w1099354417|Grace Bible Fellowship|32.7214|-114.6249|nondenom|300 South 4th Avenue|Yuma|AZ|85364|(928) 783-0133
 w1182614008|Templo Cristo Rey|32.7158|-114.7296|catholic|234 Avenida B|Los Algodones|CA|21970|||||es
-w118742064|The Church on the Hill|32.7528|-114.7655|||Felicity|CA|92283||https://www.historyingranite.org/things-to-see/church-on-the-hill/
+w118742064|The Church on the Hill|32.7528|-114.7655||Hill of Prayer|Felicity|CA|92283|(760) 572-0100|https://www.historyingranite.org/things-to-see/church-on-the-hill/
 w1288164717|The Vertical Church|32.6703|-114.6180||3142 South Arizona Avenue|Yuma|AZ|85364|(928) 726-3007|https://vertical.church/|Su 08:30,10:00,11:30,13:00, 10:00 "Online"
-w1369816120|Iglesia Betania|32.7127|-114.6640|catholic|3615 West 8th Street|Yuma|AZ|85364||||w|es
-w1447032953|Saint Joseph Catholic Church|32.6972|-114.0226|catholic|8674 South Avenue 36 East|Wellton|AZ|85356||https://stjosephwellton.com/
-w1474111152|The Rock Church|32.6874|-114.5890|||Yuma|AZ
-w164580448|First Southern Baptist Church of Wellton|32.6523|-114.1409|baptist||Wellton|AZ
+w1369816120|Iglesia Betania|32.7127|-114.6640|catholic|3615 West 8th Street|Yuma|AZ|85364|(928) 248-5181|https://twitter.com/iglesiabetania||w|es
+w1447032953|Saint Joseph Catholic Church|32.6972|-114.0226|catholic|8674 South Avenue 36 East|Wellton|AZ|85356|(928) 785-4275|https://stjosephwellton.com/
+w1474111152|The Rock Church|32.6874|-114.5890||2555 E Gila Ridge Rd|Yuma|AZ|85365|(928) 259-7957|http://www.therockyuma.com/
+w164580448|First Southern Baptist Church of Wellton|32.6523|-114.1409|baptist|11711 Williams St|Wellton|AZ|85356|(928) 785-4049|http://FSBCWellton.com/
 w233765588|Cristo Rey|32.4682|-114.7559||Avenida Felix Contreras|San Luis Río Colorado|AZ
 w233765688|Parroquia de la Inmaculada Concepción|32.4800|-114.7816|catholic|Avenida Miguel Hidalgo y Costilla|San Luis Río Colorado|AZ|||https://diocesisdemexicali.org/business-directory/parroquia-inmaculada-concepcion/
 w252798488|Santa Eduviges|32.4630|-114.7367|||San Luis Río Colorado|AZ
 w274654849|Station Chapel|32.6552|-114.5834||Shaw Avenue|MCAS Yuma|AZ|85364|(928) 269-2371|https://www.mcasyuma.marines.mil/Resources/Chapel/
-w306199224|St. Paul's Episcopal Church|32.6993|-114.6382|episcopal|1550 South 14th Avenue|Yuma|AZ|85364||http://www.saintpaulsyuma.org
-w436707175|Mount Zion Church|32.6829|-114.5916|||Yuma|AZ
-w462623815|Saint Thomas Indian Mission|32.7308|-114.6156|catholic||Winterhaven|AZ|92283|(760) 572-0283
-w476201094|Prince of Peace Evangelical Lutheran Church|32.6599|-114.5307|lutheran||Yuma|AZ
+w306199224|St. Paul's Episcopal Church|32.6993|-114.6382|episcopal|1550 South 14th Avenue|Yuma|AZ|85364|(928) 782-5155|http://www.saintpaulsyuma.org
+w436707175|Mount Zion Church|32.6829|-114.5916||2445 E 24th St|Yuma|AZ|85365|(928) 726-7661|https://vbspro.events/p/zionchurchvbs
+w462623815|Saint Thomas Indian Mission|32.7308|-114.6156|catholic||Winterhaven|AZ|92283|(760) 572-0283|https://www.visityuma.com/destination/st-thomas-indian-mission
+w476201094|Prince of Peace Evangelical Lutheran Church|32.6599|-114.5307|lutheran|5954 E 38th St|Yuma|AZ|85365|(928) 726-8716|http://www.princeofpeaceyuma.com/
 w576078570|St. John Neumann Catholic Church|32.6551|-114.4367|catholic|11545 East 40th Street|Yuma|AZ|85365|(928) 342-3544|https://www.sjnyuma.com/|Sa 16:00, Su 07:30, Su 09:30, Su 11:30 "Spanish"
-w655753588|Templo Betel|32.6922|-114.6196|||Yuma|AZ||||||es
+w655753588|Templo Betel|32.6922|-114.6196||1950 S Madison Ave|Yuma|AZ|85364|(928) 783-5561||||es
 w687810098|St Jude Thaddeus Catholic Church|32.4960|-114.7850|catholic||Phoenix|AZ
 w820389338|Centro Cristiano El Alfarero|32.4411|-114.7298|pentecostal|48 Avenida Tlaxcala|San Luis Rio Colorado|AZ||||We 19:00-21:00, Su 12:00-14:00

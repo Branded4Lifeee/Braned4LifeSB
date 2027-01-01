@@ -1,96 +1,293 @@
-n1613817956|Aastad Church|46.1378|-96.0839|||Fergus Falls|MN
-n1616341816|Grove Lake Church|46.6455|-96.1301|||Norwegian Grove|MN
-n357752652|Bethany Church|46.4125|-96.7876|||Abercrombie|ND
-n357758464|Richland Church|46.5250|-96.8205|||Christine|ND
+n1613817956|Aastad Church|46.1378|-96.0839||Aastad Cemetery|Fergus Falls|MN|56537|(218) 736-4779
+n1616341816|Grove Lake Church|46.6455|-96.1301|lutheran|17511 470th St|Norwegian Grove|MN|56572|(218) 863-4273|http://grovelakechurch.com/
+n357752652|Bethany Church|46.4125|-96.7876|lutheran|17350 69th St SE|Abercrombie|ND|58075|(701) 892-4351|https://www.bethanyfreelutheran.com/
+n357758464|Richland Church|46.5250|-96.8205|lutheran|6143 172nd Ave SE|Christine|ND|58077|(701) 998-2826|https://pci.jotform.com/form/252648880321157
 n357759140|Saint Johns Church|46.1527|-96.6842|||Wahpeton|ND
 n357762131|South Pleasant Church|46.5730|-96.8537|||Christine|ND
-n357763185|Zion Church|46.4739|-96.9684|||Walcott|ND
-n6499058690|Living Grace Lutheran Church|46.8810|-96.3172|lutheran||Hawley|MN
-n6499058724|Hawley Lutheran Church|46.8818|-96.3198|lutheran||Hawley|MN
+n357763185|Zion Church|46.4739|-96.9684|methodist|6475 165th Ave SE|Walcott|ND|58077|(701) 372-3689|http://walcottzion.com/
+n6499058690|Living Grace Lutheran Church|46.8810|-96.3172|lutheran|407 6th St|Hawley|MN|56549|(218) 486-5880|http://www.livinggracehawley.org/
+n6499058724|Hawley Lutheran Church|46.8818|-96.3198|lutheran|510 8th St|Hawley|MN|56549|(218) 483-3396|http://www.hawleylutheran.org/
 n6499058725|Hls Rural Lutheran Ministry|46.8815|-96.3175|lutheran||Hawley|MN
-n7567024080|Bethlehem Lutheran Church|46.2807|-96.0746|lutheran||Fergus Falls|MN
-n7966267985|Assumption Church|46.6561|-96.4205|||Barnesville|MN
+n7567024080|Bethlehem Lutheran Church|46.2807|-96.0746|lutheran|102 W Junius Ave|Fergus Falls|MN|56537|(218) 736-5614|http://bethlehemff.org/
+n7966267985|Assumption Church|46.6561|-96.4205|catholic|307 Front St N|Barnesville|MN|56514|(218) 354-7320|https://assumptionbarnesville.org/
 n8886557547|Rollag Lutheran Church|46.7399|-96.2387|lutheran|10501 Highway 32|Rollag|MN|56549|(218) 937-5499|https://www.gprparish.org/our-churches/rollag-lutheran-church/
 n8886595752|Grong Church|46.7434|-96.2379||Highway 32|Rollag|MN|56549
 n9939629117|Northview Church|46.8283|-96.8213|pentecostal|3401 25th Street South|Prairie Rose|ND|58104|(701) 232-0003|https://northview.life
-r12348865|Nativity Catholic Church|46.8504|-96.7972|catholic||Fargo|ND|||https://www.nativitycatholicchurch.net/
-r2171428|Temple Baptist Church|46.9124|-96.7866|baptist||Fargo|ND
-r2505897|Trinity Lutheran Church|46.8723|-96.7688|lutheran||Fargo|MN
-w1047756413|New Life Lutheran Church|46.4756|-96.2808|lutheran||Rothsay|MN
-w117380073|Greater Refuge Tabernacle Ministry|46.8749|-96.8006||1344 Main Avenue|Fargo|ND
-w128515943|Saint Stephen's Episcopal Church|46.9061|-96.7802|episcopal||Fargo|ND
-w128515944|Messiah Lutheran Church, ELCA|46.9061|-96.7776|lutheran|2010 Elm Street North|Fargo|ND|58102
+o100485994683087|St John's Lutheran Church|46.6570|-96.4058|lutheran|1103 4th Ave NE|Barnesville|MN|56514|(218) 354-7158|http://stjohnsbarnesvillemn.360unite.com
+o103105976633002|All Nations Assemblies Of God-North Fargo|46.8879|-96.8191|pentecostal|2410 Great Northern Dr|Fargo|ND|58102|(701) 219-8349|http://Allnationsassemblyoffgod.org/
+o104261449522998|Meadow Ridge Bible Chapel|46.8740|-96.8634||2198 2nd Ave E|West Fargo|ND|58078|(701) 282-4772|https://meadowridgebiblechapel.org/
+o10562964993898|The Neighborhood Church and Community Center|46.8845|-96.8228||730 27th St N|Fargo|ND|58102|(701) 532-2727|https://tncfargo.com/
+o106365824473752|Dilworth Lutheran Church|46.8808|-96.7004|lutheran|406 3rd St NE|Dilworth|MN|56529|(218) 287-2628|http://www.dilworthlutheran.org/
+o109601844011326|Iglesia Harvest church|46.8868|-96.7614|pentecostal|1105 12th St N|Moorhead|MN|56560|(218) 422-6166|https://www.ag.org/|||es
+o112201815617728|Inspiration Church|46.2850|-96.5903||1130 Main St|Breckenridge|MN|56520|(218) 643-8610|http://inspirationchurch.org/
+o112753819145362|Prairie Heights Community Church|46.9030|-96.8016|nondenom|1800 University Dr N|Fargo|ND|58102|(701) 298-9181|https://www.prairieheights.com
+o114048990062220|Moorhead Christian Tabernacle|46.8626|-96.7570||1110 S 14th St|Moorhead|MN|56560|(701) 306-6658|https://www.facebook.com/moorheadct
+o115306803952246|St. John Lutheran Church|46.8553|-96.7872|lutheran|1710 5th St S|Fargo|ND|58103|(701) 232-8521|http://www.stjohnfargo.com/
+o116292485417245|Our Redeemer Lutheran Church|46.8636|-96.7566|lutheran|1000 14th St S|Moorhead|MN|56560|(218) 233-7569|http://www.ourredeemermoorhead.org/
+o116727393879773|First English Lutheran Church|46.0537|-96.6007|lutheran|201 3rd St S|Fairmount|ND|58030|(701) 474-5854|http://clicks.superpages.com/ct/clickThrough
+o118251396065595|Salvation Army|46.2782|-96.0638|salvation|622 E Vernon Ave|Fergus Falls|MN|56537|(218) 739-9692|https://centralusa.salvationarmy.org/northern/fergusfalls
+o118928319587171|Church of Praise International|46.8428|-96.8103||2500 18th St S|Fargo|ND|58103|(701) 541-9853
+o120880755688933|Central Lutheran Church|46.5358|-96.0597|lutheran|38953 County Highway 3|Pelican Rapids|MN|56572|(218) 863-8743|http://centrallutheranpr.org
+o121079329398879|Emmanuel Lutheran Church|46.8773|-96.7874|lutheran|107 Broadway N|Fargo|ND|58102|(701) 553-8546|https://galchuttemmanuel.weebly.com/location.html
+o123296678762396|Rock Church|46.8559|-96.8474||4101 17th Ave S|Fargo|ND|58103|(701) 446-8327|http://RockChurchFargo.com/
+o123728110954640|Hope Lutheran Church|46.8240|-96.8181|lutheran|3636 25th St S|Fargo|ND|58104|(701) 235-6629|http://www.fargohope.org
+o124065045975384|House Of Judah Ministry International|46.8766|-96.9012||127 Main Ave E|West Fargo|ND|58078
+o124284420371516|Maranatha Free Lutheran Church|46.8766|-96.5870|lutheran|101 Foundation Ave|Glyndon|MN|56547|(218) 498-2808|https://www.maranathafreelutheran.com/
+o125868126153042|Shepherd of the Prairie|46.7926|-96.8202||6151 25th St S|Fargo|ND|58104|(701) 235-5711|http://www.moraviannd.org/
+o13160448667576|Quarry Apostolic Ministries International Fargo Branch|46.8506|-96.8524|pentecostal|4243 19th Ave S|Fargo|ND|58103|(218) 416-2680|https://www.daghewardmills.org/
+o134124378813891|Abundant Life Assembly of God|46.2524|-96.0470|pentecostal|2929 Pebble Lake Rd|Fergus Falls|MN|56537|(218) 736-3928|http://abundantlifefergusfalls.com/
+o134615297951202|St Mark's Lutheran Worship Site|46.8638|-96.7930|lutheran|809 11th Ave S|Fargo|ND|58103|(701) 235-5591|http://www.stmarkslutheranfargo.com/
+o138254911548008|Foxhome Lutheran Church|46.2728|-96.3076|lutheran|101 Richmond Ave|Foxhome|MN|56543|(218) 643-2574|https://secure.myvanco.com/L-ZN1M
+o139630348837539|Apostolic Bible Church|46.8805|-96.7490|pentecostal|1910 5th Ave N|Moorhead|MN|56560|(218) 233-0617|http://www.moorheadupc.org
+o14073109446386|New Life Christian church LLCC.|46.8319|-96.8075||1700 32nd Ave S #4|Fargo|ND|58103
+o14148606504412|Woodland Baptist Church|46.3034|-96.0719|baptist|220 Skogmo Blvd|Fergus Falls|MN|56537|(218) 736-4776|http://www.woodlandbaptistchurch.net
+o143803830086558|Trinity Lutheran Church|46.0356|-96.0954|lutheran|297 Hwy 55|Wendell|MN|56590|(218) 458-2464|http://trinitylutheranchurchwendellmn.org
+o14402166121784|St Paul's Free Lutheran Church|46.8373|-96.7962|lutheran|2802 12th St S|Fargo|ND|58103|(701) 237-5555|http://www.stpaulsfreelutheran.org/
+o144440624264291|Living Grace Light Chapel International|46.8626|-96.8342||3333 13th Ave S|Fargo|ND|58104|(701) 799-3427
+o145205254120093|TRANSCEA Bible Church|46.8686|-96.8652|nondenom|4720 7th Ave S D|Fargo|ND|58103|(701) 353-9276
+o146493975180606|Concordia Lutheran Church|46.9627|-96.6602|lutheran|6637 80th Ave N|Glyndon|MN|56547|(218) 233-0459|http://www.concordianews.org
+o148988560484516|New Life Christian Center|46.2552|-96.6002||1021 Center St S|Wahpeton|ND|58075|(701) 642-3487|http://www.wahpetonnewlife.org/
+o152326106477741|United Methodist Church|46.0531|-96.6055|methodist|101 2nd Ave S|Fairmount|ND|58030|(701) 474-5716|http://www.umc.org
+o152772849038367|Triumph Lutheran Brethren Church|46.8238|-96.9024|lutheran|3745 Sheyenne St|West Fargo|ND|58078|(701) 281-3821|http://www.triumphlbc.org/
+o153633683349011|St. Philip's Catholic Church|46.0667|-96.9025|catholic|612 Main Ave S|Hankinson|ND|58041|(701) 242-7327|http://stphilip.weconnect.com
+o154562727621695|Winners Chapel International Fargo, North Dakota|46.8654|-96.8219||2600 9th Ave S|Fargo|ND|58103|(701) 219-0409
+o154854671507638|Flame of Faith United Methodist Church|46.8646|-96.8910|methodist|1222 6th St E|West Fargo|ND|58078|(701) 282-5765|http://www.flameoffaithumc.org/
+o154998059632525|Triumph Lutheran Brethren Church|46.8458|-96.7485|lutheran|2901 20th St S|Moorhead|MN|56560|(218) 233-4048|http://www.triumphlbc.org/
+o156439689296372|Red River Church|46.8698|-96.8817||607 9th St E|West Fargo|ND|58078|(701) 282-7180|http://www.redriverchurch.net/
+o157103691274776|Church of God's Word|46.8768|-96.9029|pentecostal|227 Main Ave W|West Fargo|ND|58078|(701) 639-6240|https://churchofgodsword.org/
+o15760275363913|Eastern North Dakota Synod ELCA|46.8579|-96.8544|lutheran|1555 43rd St S|Fargo|ND|58103|(701) 232-3381|http://www.eandsynod.org/
+o158777402246340|Walcott Lutheran Church|46.5497|-96.9347|lutheran|537 3rd St|Walcott|ND|58077|(701) 469-2183|https://www.shepherdparish.com
+o160266353077423|St John's Catholic Church|46.2641|-96.6025|catholic|115 2nd St N|Wahpeton|ND|58075|(701) 642-6982|http://www.stjohns-wahpeton.org/
+o163682293994055|Église Missionnaire de la Lumière Éternelle|46.8788|-96.8005||1335 2nd Ave N|Fargo|ND|58102|(407) 914-1977
+o164593064540858|Harvest Outreach Church|46.2887|-96.6166||1155 21st Ave N|Wahpeton|ND|58075|(701) 642-9445|http://harvestoutreachchurch.com/
+o166209873612680|Fountain of Life Alleluia Ministries International|46.8754|-96.8462||189 40th St S|Fargo|ND|58103|(609) 977-1239
+o166551494952759|Calvary Chapel Fergus Falls|46.2955|-96.0568|nondenom|1500 S Cascade St|Fergus Falls|MN|56537|(218) 531-9349|https://ccfergusfalls.com
+o166736466262938|Strandvik Church|46.8199|-96.0654||17040 Co Hwy 5|Lake Park|MN|56554|(218) 532-2558
+o167002238369151|River City Church|46.8745|-96.7848||323 Main Ave|Fargo|ND|58103|(701) 364-0088
+o169983425217057|The Lutheran Brethren Church|46.2762|-96.0901|lutheran|1020 W Alcott Ave|Fergus Falls|MN|56537|(218) 739-3336|http://www.clba.org/
+o17364762788068|Relevant Life Church|46.8644|-96.7948||1002 10th St S|Fargo|ND|58103|(218) 303-7521|https://visitrelevantlife.com/
+o174971264629760|Goshen Moravian Church|46.8233|-96.7794||4209 153rd Ave SE|Mapleton|ND|58059|(701) 347-4938
+o176573796127422|Hickson Lutheran Church|46.6672|-96.8119|lutheran|16 1st Ave|Hickson|ND|58047|(701) 588-4354|http://www.lutheransonline.com/shepluthpar
+o176650809409511|Fire & Light Ministries|46.3459|-96.0580||20624 Red Oak Dr|Fergus Falls|MN|56537|(218) 739-4030|http://www.flministries.net/
+o177334498493748|Submerge Church|46.8760|-96.9281||1351 Main Ave W|West Fargo|ND|58078||https://fargo.submergechurches.com
+o17900521287275|Trinity Lutheran Church|46.5695|-96.0783|lutheran|315 E Mill St|Pelican Rapids|MN|56572|(218) 863-2424|https://www.trinitypelicanrapids.org/
+o179289687137425|Stave Church Replica|46.8779|-96.7784||202 1st Ave N|Moorhead|MN|56560|(218) 299-5511
+o179646645661542|Grace United Methodist Church|46.2938|-96.0590|methodist|1100 Friberg Ave|Fergus Falls|MN|56537|(218) 739-2269|https://www.ffgrace.org/
+o182274764335105|Iglesia Del Nazareno Hispana|46.8808|-96.7004||406 3rd St NE|Dilworth|MN|56529|(218) 304-2487||||es
+o182785620134837|St. Katharine Drexel American National Catholic Church|46.8457|-96.7710|catholic|2900 5th St S|Moorhead|MN|56560||http://stkatharineancc.org/
+o183829068323991|Saint Odilia Independent Catholic Church|46.8320|-96.7736|catholic|401 40th Ave W|West Fargo|ND|58078|(701) 205-7076
+o184608837003303|Bethel Lutheran Church|46.2699|-96.6085|lutheran|607 6th St N|Wahpeton|ND|58075|(701) 642-4472|http://www.bethelwahpeton.com/
+o184974327515587|Calvary Apostolic Church|46.2827|-96.6055|pentecostal|1603 4th St N|Wahpeton|ND|58075|(701) 591-0280
+o185022143151418|Our Lady of Perpetual Guilt Catholic Church|46.2820|-96.3104|catholic|100 Main St|Foxhome|MN|56543
+o186753963133185|Beautiful Savior Lutheran Church|46.8449|-96.8227|lutheran|2601 23rd Ave S|Fargo|ND|58103|(701) 293-1047|http://beautifulsaviorfargo.com/
+o189286739474235|Galchutt Lutheran Church|46.3847|-96.8094|lutheran|105 Galchutt Ave|Wahpeton|ND|58075|(701) 553-8817|http://www.galchuttemmanuel.weebly.com/
+o190812568972412|River Valley Church|46.8755|-96.7253||1716 Center Ave W|Dilworth|MN|56529|(218) 233-3875|http://www.rivervalleychurch.info/
+o193761432228231|Bridgepointe Community Church|46.8770|-96.7533|nondenom|121 17th St N|Moorhead|MN|56560|(218) 233-7485|http://bridgepointcommunitychurch.wordpress.com/
+o195220118609444|Bethesda Lutheran Church|46.8324|-96.7739|lutheran|401 40th Ave S|Moorhead|MN|56560|(218) 236-1420|http://www.bethesdamhd.org/
+o196645479607676|First Lutheran Church|46.2890|-96.1184|lutheran|615 Grant St|Fergus Falls|MN|15219||http://www.flcpittsburgh.org/
+o197995953290120|Bible Baptist Church|46.8830|-96.8255|baptist|2902 7th Ave N|Fargo|ND|58102|(701) 866-1659
+o200443549204159|Immanuel Lutheran Church|46.2663|-96.6065|lutheran|420 3rd Ave N|Wahpeton|ND|58075|(701) 642-6910|https://www.immanuelwahp.com/
+o202078210599126|Champions Temple International - Fargo|46.8756|-96.8137||15 21st St S Ste 106|Fargo|ND|58103|(701) 850-5998|http://championstemple.org/contact/default.html
+o202464378157883|Highland Grove Church|46.9536|-96.2554||26193 73rd Ave N|Hitterdal|MN|56552|(218) 962-3303
+o202795714600867|Christ The King Lutheran Church|46.8555|-96.7567|lutheran|1900 14th St S|Moorhead|MN|56560|(218) 236-7576|http://ctkmhd.org/
+o20457201572738|Emmanuel Evangelical Free Church|46.8594|-96.8001||1401 13 1/2 St S|Fargo|ND|58103|(701) 540-8246
+o20544947534461|Livingstone Community Church|46.8798|-96.7882|nondenom|322 Broadway N Ste C|Fargo|ND|58102|(701) 885-2199
+o207838741812756|Thrive Church - Pelican Rapids|46.5580|-96.0838||1118 S Broadway|Pelican Rapids|MN|56572|(218) 234-2177|https://www.pelicanrapidsthrive.org/
+o208646840155814|Hilltop Celebration Church|46.2671|-96.0661||525 MN-210|Fergus Falls|MN|56537|(218) 736-4529|http://www.hilltopcelebrationchurch.com/
+o209253431331686|Iglesia Apostólica de la Fe en Cristo Jesús|46.8593|-96.7441||1500 23rd St S Unit 3|Moorhead|MN|56560|(320) 219-2719||||es
+o210696037558840|Moorhead Seventh-day Adventist Church|46.8588|-96.7563|adventist|1515 15th St S|Moorhead|MN|56560|(218) 287-8000|http://moorhead22.adventistchurchconnect.org/
+o211099336886469|Salem Lutheran Church|46.9760|-96.2594|lutheran|201 MN-32|Hitterdal|MN|56552|(218) 962-3213|http://www.salemhitterdal.org/
+o213703920921208|St Thomas Catholic Church|46.4370|-96.6828|catholic|114 Harris St|Kent|MN|56553|(218) 557-8312
+o216812596105311|Trinity Lutheran Church|46.1536|-96.8005|lutheran|206 School St|Great Bend|ND|58075|(701) 545-7422|https://peacetrinitylcms.weebly.com/
+o217907160404926|Cornerstone Evangelical Free Church|46.2872|-96.0846||411 N Broadway|Fergus Falls|MN|56537|(218) 998-4673|http://cornerstoneefree.org/
+o219828959002215|True North Church|46.8486|-96.8553||4314 20th Ave S|Fargo|ND|58103|(701) 997-6544|https://www.tnc.church/
+o220112283405588|Church Of Peace United Methodist|46.2685|-96.0726|methodist|1500 S Cascade St|Fergus Falls|MN|56537|(218) 736-6678|http://www.churchofpeaceff.com
+o22128332807994|United Church|46.3085|-96.0081|pentecostal|23014 Rus Dic Cir|Fergus Falls|MN|56537|(218) 998-0094|http://www.unitedchurchfergusfalls.info/
+o222633272174649|Westminster Presbyterian Church|46.7128|-96.5491|presbyterian|11927 123rd Ave S|Sabin|MN|56580|(218) 789-1488|http://www.bakerdownerchurch.org/
+o222671583651492|Bethel Church|46.8348|-96.8240||2702 30th Ave S|Fargo|ND|58103|(701) 232-4476|https://www.youtube.com/@bethelfc
+o223193888903942|Prairie Heights Church|46.8322|-96.8969||319 32nd Ave E|West Fargo|ND|58078|(701) 298-9181|http://www.prairieheights.com/
+o224479726450050|Hawley United Methodist Church|46.8786|-96.3249|methodist|1031 Main St|Hawley|MN|56549|(218) 483-4567|http://hawleyunitedmethodist.org
+o224560045949498|Valley Christian Church|46.2762|-96.5906||721 Main St|Breckenridge|MN|56520|(218) 643-3579|http://www.valleychristian.cc/
+o225478729321043|Zion Lutheran Church|46.2854|-96.0719|lutheran|202 E Summit Ave|Fergus Falls|MN|56537|(218) 736-2913|http://www.zionlutheranff.org
+o225665964154436|First Baptist Church|46.2706|-96.6101|baptist|701 7th St N|Wahpeton|ND|58075|(701) 591-0312|http://fbchurchbreck.org
+o22613822685696|Our Saviors Lutheran Church|46.6557|-96.4170|lutheran|302 3rd St NE|Barnesville|MN|56514|(218) 354-7101|https://sites.google.com/view/oslcbarnesvillemn/
+o226336327819364|The Way Station Church|46.2836|-96.0761||103 N Court St|Fergus Falls|MN|56537|(218) 205-1033
+o226550106450031|St. Elizabeth Parish - Elizabeth, MN|46.3813|-96.1375|catholic|706 W Pleasant Ave|Elizabeth|MN|56533|(218) 736-5230
+o229839887614430|Augustana Lutheran Church|46.2727|-96.0696|lutheran|308 E Douglas Ave|Fergus Falls|MN|56537|(218) 736-5308|http://www.augustanalutheran.org/
+o22996455235520|Shepherd of the Valley - West Fargo|46.8750|-96.9039||121 Sheyenne St|West Fargo|ND|58078|(701) 515-9081|https://www.welsfmchurches.com/west-fargo
+o230460658917800|Emmanuel Lutheran Church|46.4478|-96.7350|lutheran|Broadway|Abercrombie|ND|58001|(701) 553-8546|http://galchuttemmanuel.weebly.com
+o230836856096664|Rothsay Baptist Church|46.5175|-96.2201|baptist|38111 County Highway 21|Rothsay|MN|56579|(218) 867-2338
+o232404799142741|Scambler Union Church|46.6666|-96.0673|||Pelican Rapids|MN|56572|(218) 863-1862|https://www.ucc.org/church/scambler-union-united-church-of-christ
+o233801756426632|Church of Christ|46.8443|-96.7497|churchofchrist|1800 30th Ave S|Moorhead|MN|56560|(218) 291-1992|http://www.moorheadchurchofchrist.com/
+o236006841950040|Zion Lutheran Church|46.9873|-96.8789|lutheran|2933 171st Ave SE|Harwood|ND|58042|(701) 282-2113|https://www.cityofharwood.com/index.asp
+o236980093511394|Faith Lutheran Church|46.5651|-96.0833|lutheran|423 S Broadway|Pelican Rapids|MN|56572|(218) 863-6450|http://www.welcometofaith.org/
+o240526469286569|Antioch Church|46.8527|-96.8424||1749 38th St S|Fargo|ND|58103|(701) 639-0026|http://www.antiochchurchfm.com/
+o243429099841637|pelican rapids baptist church|46.5738|-96.0877|baptist|300 2nd St NW|Pelican Rapids|MN|56572|(218) 863-1626|http://www.firstb.org
+o244547185615796|Saint Leonard Catholic Church|46.5712|-96.0820|catholic|36 1st Ave NE|Pelican Rapids|MN|56572|(218) 863-5161|https://st-leonard-catholic-church-rectory.hub.biz
+o245541686153024|One Family Christian Center Int.|46.8726|-96.9176||345 11th St W|West Fargo|ND|58078|(701) 306-7696|https://linktr.ee/OFCCFARGO
+o247680765257403|Community Baptist Church|46.8262|-96.8206|baptist|3535 25th St S|Fargo|ND|58104|(701) 235-5483|http://www.cbcfargo.com/
+o247860507783416|Fergus Falls Celebrate Recovery|46.2972|-96.0714||1319 Cleveland Ave|Fergus Falls|MN|56537|(218) 205-7848|http://www.celebraterecovery.com/
+o248888310821298|Cormorant Lutheran Church|46.7445|-96.1101|lutheran|14314 County Highway 4|Lake Park|MN|56554|(218) 532-2694|http://www.cormorantlutheran.org/
+o248946090486305|First Congregational Church|46.5716|-96.0826|ucc|25 1st Ave NE|Pelican Rapids|MN|56572|(218) 863-1862|http://church-of-christ.org
+o250621004452521|South Immanuel Church|46.5158|-96.2198||38041 Co Hwy 21|Rothsay|MN|56579|(218) 867-2327
+o250632985186472|South Wild Rice Church|46.3836|-96.7364|||Wahpeton|ND
+o250949695302575|United Methodist Church|46.2788|-96.5895|methodist|910 Main St|Breckenridge|MN|56520|(218) 643-5158|http://breckumc.org/
+o251479249641979|St Mary's Catholic Church|46.2656|-96.5897|catholic|221 4th St N|Breckenridge|MN|56520|(218) 643-5173|http://www.redrivervalleyacc.com/
+o252888674839612|Grace Lutheran Church|46.4871|-96.0977|lutheran|726 Fergus Ave|Erhard|MN|56534|(218) 842-5205|http://gracechurchoferhard.org
+o255768077549676|Harvest Valley Church|46.7934|-96.8959|||Fargo|ND|||http://www.harvestvalley.church/
+o256918216177062|Bethel Lutheran Church|46.2769|-96.0850|lutheran|702 W Alcott Ave|Fergus Falls|MN|56537|(218) 736-5654|http://www.bethellutheran.church/
+o258024718915068|First Lutheran Church|46.2800|-96.0762|lutheran|402 S Court St|Fergus Falls|MN|56537|(218) 739-3348|http://www.firstlutheranchurchff.org/
+o258694677796413|Faith Journey Lutheran Church|46.8746|-96.8986|lutheran|127 2nd Ave E|West Fargo|ND|58078|(701) 282-3309|http://www.growinfaith.org/
+o259217491652058|Calvary Evangelical Free Church|46.5602|-96.0813||101 10th Ave SE|Pelican Rapids|MN|56572|(218) 863-2476|http://calvaryefreechurch.com/
+o262762274116903|Fargo Seventh-day Adventist Church|46.7973|-96.8369|adventist|5718 36th St S|Fargo|ND|58104|(701) 364-2244|https://youtube.com/@fargoadventist
+o263515368630517|Evergreen United Methodist Church|46.2677|-96.6179|methodist|1120 Evergreen Ct|Wahpeton|ND|58075|(701) 642-6202|http://evergreenumc.com/
+o263927761710218|Saint John Lutheran Church|46.3795|-96.1290|lutheran|102 Broadway W|Elizabeth|MN|56533|(218) 739-2538|http://stjohnslutheran.church
+o264343357490663|Hegland Lutheran Church|46.8343|-96.2716|lutheran|25494 40th Ave S|Hawley|MN|56549|(218) 937-5562
+o264541394820938|First Congregational United Church of Christ|46.8546|-96.7964|ucc|1101 17th Ave S|Fargo|ND|58103|(701) 232-8985|http://www.firstuccfargo.org
+o267430307808110|Fargo AIC Church|46.8594|-96.8294||1372 32nd St S|Fargo|ND|58103|(763) 486-9979
+o268960110625039|Fargo Labor Temple|46.8780|-96.8263||3002 1st Ave N|Fargo|ND|58102|(701) 232-7304
+o27241173112379|Valley Christian Church|46.8365|-96.7702||611 37 Ave S|Moorhead|MN|56560|(218) 297-1223|http://www.valleycc.com/
+o272454842272567|United Church Of Christ|46.2730|-96.6177|ucc|1202 Westmore Ave|Wahpeton|ND|58075|(701) 642-3336|http://uccwahpeton.org
+o274860416610552|Latter Rain Ministries|46.8801|-96.7923||321 9th St N|Fargo|ND|58102|(701) 232-4530|http://www.lrmfm.com/
+o275696198391403|Calvary Chapel Fargo|46.8694|-96.8248|nondenom|2796 5th Ave S|Fargo|ND|58103|(701) 232-1010|http://www.calvarychapelfargo.org
+o276861695832717|Liberty Lutheran Brethren Church|46.8323|-96.8076|lutheran|1702 32nd Ave S|Fargo|ND|58103|(701) 293-3331|http://www.libertylb.org/
+o277082656218543|Community Presbyterian Church|46.8695|-96.9049|presbyterian|702 Sheyenne St|West Fargo|ND|58078|(701) 282-4135|http://www.cpcwf.org/
+o27774067914787|Crosspointe Lutheran Church|46.8222|-96.8625|lutheran|4550 37 Ave S|Fargo|ND|58104|(701) 232-7677|http://crosspointelutheran.org
+o278010371478077|CrossRoads Church|46.2743|-96.0636||629 E Channing Ave|Fergus Falls|MN|56537|(218) 739-3391|https://www.crcff.com/
+o278802233564182|Wahpeton Seventh-day Adventist Church|46.2770|-96.6098|adventist|1301 7th St N|Wahpeton|ND|58075|(701) 642-3322|http://www.adventist.org/
+o280354471032990|Solum Lutheran Church|46.8345|-96.2189|lutheran|3767 280th St S|Hawley|MN|56549|(218) 483-4706|http://www.hawleylutheran.org
+o280536690637065|Bible Baptist Church|46.2706|-96.6064|baptist|422 7th Ave N|Wahpeton|ND|58075|(701) 642-2138|https://www.bbcwahpeton.org
+o28353111701623|Door Christian Church|46.8763|-96.7929||723 NP Ave N|Fargo|ND|58102|(701) 478-2276|http://thedoorfargo.wix.com/church
+o28654819408088|Atonement Lutheran Church|46.8105|-96.8059|lutheran|4601 University Dr S|Fargo|ND|58104|(701) 237-9651|http://www.atonementfargo.org/
+o30066729758183|Bethel Evangelical Free Church|46.8715|-96.8463||401 40th St S|Fargo|ND|58103|(701) 212-6637
+o30436149330755|Eagle Valley E Free Church|46.5735|-96.7579||17515 Co Rd 2|Christine|ND|58015|(701) 998-2067|http://eaglevalleyefc.com/
+o30927050553745|St Anthony Catholic Church|46.2706|-96.8758|catholic|200 Mooreton Ave N|Mooreton|ND|58061|(701) 274-8259|http://www.mooretonmantadorcatholic.org/
+o31502190808134|Federated Church|46.2854|-96.0777||224 N Union Ave|Fergus Falls|MN|56537|(218) 739-3227|http://www.federatedff.org/
+o32613084192472|Living Waters Lutheran Church|46.8190|-96.8593|lutheran|4451 40th Ave S|Fargo|ND|58104|(701) 282-0530|http://www.livingwaters.fm/
+o32994366574138|Metropolitan Baptist Church|46.8401|-96.8194|baptist|2612 25th St S|Fargo|ND|58103|(701) 237-6183|http://www.mbcfargo.org/
+o33178449790401|Gethsemane Episcopal Cathedral|46.8262|-96.8188|episcopal|3600 25th St S|Fargo|ND|58104|(701) 232-3394|http://gethsemanecathedralfargo.org/
+o33327759878216|Lutheran Church of the Good Shepherd|46.8320|-96.7349|lutheran|4000 28th St S|Moorhead|MN|56560|(218) 233-4980|https://www.gsmoorhead.org/
+o33405431821507|Brookdale Baptist Church|46.8322|-96.7567|baptist|1401 40th Ave S|Moorhead|MN|56560|(218) 233-8758|https://brookdale.church/
+o35593353717720|Redeemed Christian Church of God, Jesus House Fargo|46.8861|-96.7871|pentecostal|901 Broadway N|Fargo|ND|58102|(929) 393-1393|https://rccgjesushousefarg.wixsite.com/rccg
+o36608187918225|St. Benedict's Church|46.7251|-96.8418||11743 38th St. S|Horace|ND|58047|(701) 588-4288|http://stbensnd.org
+o36926706225408|Hope Lutheran Brethren Church|46.6454|-96.4146|lutheran|807 5th St SE|Barnesville|MN|56514|(218) 354-7466|http://www.hopelbc.org
+o39784199853|Trinity Lutheran Church|46.7772|-96.6542|lutheran|100 2nd Ave W|Sabin|MN|56580|(218) 789-7259|https://www.tlcsabin.com/
+o42078648397935|St James United Church|46.6521|-96.4174||201 3rd St SE|Barnesville|MN|56514|(218) 354-7198|http://www.jamesguild.com
+o43030002731540|Good Shepherd Lutheran Brethren Church|46.2876|-96.1174|lutheran|515 Western Ave|Fergus Falls|MN|56537|(218) 736-6926|http://www.goodshepherdlbc.org/
+o43431085237404|St Andrew Lutheran Church|46.8657|-96.8990|lutheran|1005 1st St|West Fargo|ND|58078|(701) 282-4195|http://www.standrewlcms.org/
+o44574686168468|Glyndon Lutheran Church|46.8723|-96.5802|lutheran|414 Parke Ave S|Glyndon|MN|56547|(218) 498-2368|http://glyndonlutheran.org/
+o47131886774540|Trinity Lutheran Church|46.2851|-96.0972|lutheran|1150 W Cavour Ave|Fergus Falls|MN|56537|(218) 736-4869|http://www.trinityff.org/
+o47334343619392|Christ Covenant Church|46.8198|-96.8109||1717 40th Ave S|Fargo|ND|58104||https://www.christcovenantfargo.org/
+o47926791009069|All Nations Assembly of God|46.8755|-96.8964|pentecostal|108 3rd St E|West Fargo|ND|58078|(701) 356-3235|http://allnationsassemblyoffgod.org
+o51025183205652|Friendship United Methodist Church|46.8187|-96.8186|methodist|3910 25th St S|Fargo|ND|58104|(701) 232-2450|https://www.calvaryfargo.com
+o52112186261059|God's Favor Ministries|46.8629|-96.7560||1110 14th St S|Moorhead|MN|56560|(205) 531-0945|http://www.laborersinchristministry.org/
+o53264887976082|LifePoint Sanctuary|46.8805|-96.7492||1910 5th Ave N|Moorhead|MN|56560|(701) 306-4293|http://lifepointsanctuary.com/
+o53763334359780|St John's Lutheran Church of Belford|46.0758|-96.8989|lutheran|303 2nd St NE|Hankinson|ND|58041|(701) 242-7741|https://www.sendlcms.org/hankinson
+o53879962695021|Vukka Lutheran Church|46.2737|-96.3071|lutheran|100 Prairie Ave|Foxhome|MN|56543
+o55859116331400|Light City Fargo|46.8288|-96.8023||3481 University Dr S Ste 101|Fargo|ND|58104
+o56410389862024|Faith Church|46.2818|-96.6168||1589 11th St N|Wahpeton|ND|58075|(701) 642-8416|http://www.wahpetonfaithchurch.com
+o56692797102355|St James Episcopal Church|46.2864|-96.0764|episcopal|321 S Lakeside Dr #2219|Fergus Falls|MN|56537|(218) 736-6736|http://www.churchonlakealice.org/
+o59321435299375|Saint Mary of the Lakes Church|46.7082|-96.0587|catholic|20996 County Highway 20|Detroit Lakes|MN|56501|(218) 439-3937|http://stmaryofthelakes.cc/
+o59434766658627|Lutheran Brethren Homes|46.2757|-96.0681|lutheran|824 S Sheridan St # 3022|Fergus Falls|MN|56537|(218) 736-6116|http://lbhomes.org
+o62124714219565|Rock Prairie Lutheran Church|46.1080|-96.0593|lutheran|23945 County Road 26|Elbow Lake|MN|56531|(218) 589-8550
+o67203126682461|Burning Hearts Church|46.8196|-96.8892||650 40th Ave E|West Fargo|ND|58078|(701) 289-7010|https://www.burningheartsfargo.com/
+o67545684043438|First Baptist Church|46.8545|-96.8054|baptist|1501 17th Ave S|Fargo|ND|58103|(701) 235-6361|http://www.firstbaptistfargo.com/
+o72820783008498|St Anthony’s Church|46.0563|-96.6028||204 N 2nd St|Fairmount|ND|58030|(701) 474-5518
+o76809006649172|Micah Community Church|46.7583|-96.9041|nondenom|413 Main St|Horace|ND|58047|(701) 850-9803|http://micahcommunitychurch.org/
+o77003271137991|Grace United Methodist Church|46.8631|-96.7526|methodist|1120 17th St S|Moorhead|MN|56560|(218) 233-1857|https://www.graceumcmoorhead.org/
+o77971543711074|Hildebrand Hall|46.6561|-96.4202||307 Front St N|Barnesville|MN|56514|(218) 354-2489
+o78755663856556|Augustana Lutheran Church|46.3777|-96.1306|lutheran|201 W Prairie Ave|Elizabeth|MN|56533|(218) 736-7724|http://augustanalutheran.org
+o81399238137823|Living Hope Baptist Church|46.8629|-96.9135|baptist|1245 8th St W|West Fargo|ND|58078|(701) 353-8677|http://www.livinghopewestfargo.org/
+o81443902906281|Grace Chapel|46.8686|-96.8652||4720 7th Ave S|Fargo|ND|58103|(701) 866-7861
+o82687810564778|Horace Lutheran Church|46.7688|-96.9020|lutheran|650 1st St E|Horace|ND|58047|(701) 282-0459|https://www.horacelutheran.org/
+o84267359164184|Blessed Sacrament Catholic Church|46.8720|-96.9027|catholic|210 5th Ave W|West Fargo|ND|58078|(701) 282-3321|http://www.BSCWF.org/
+o84494520626616|Living Faith Church|46.2961|-96.0656|ucc|1224 N Baird Ave|Fergus Falls|MN|56537|(218) 736-3445|https://soundcloud.com/livingfaithchurchfergusfalls
+o85629006456192|Western Presbyterian Church|46.1524|-96.1827|presbyterian|13018 County Highway 15|Fergus Falls|MN|56537|(218) 739-2717
+o88450630990847|Vukku Lutheran Church|46.2714|-96.3096|lutheran||Foxhome|MN
+o88486998880757|Abundant Life, Cogic, Inc|46.8698|-96.8820|pentecostal|607 9th St E|West Fargo|ND|58078|(701) 404-7709|https://lifecogic.org
+o90474010999440|Primera Iglesia|46.5664|-96.0818||317 SE 1st St|Pelican Rapids|MN|56572|(218) 863-4808||||es
+o91371355016462|Bethlehem Lutheran Church|46.8683|-96.8067|lutheran|613 16th St S|Fargo|ND|58103|(701) 235-6522|http://www.blcfargo.org/
+o9202789444032|Heartland Community Church|46.8761|-96.8703|nondenom|1751 Main Ave E|West Fargo|ND|58078|(701) 866-9305|http://heartlandwestfargo.com/
+o94738803590930|Harvest Fire Worship Center|46.9173|-96.7776|pentecostal|3000 Elm St N|Fargo|ND|58102|(267) 444-0832
+o98968091943364|Grace Lutheran Church|46.2830|-96.5894|lutheran|1100 Main St|Breckenridge|MN|56520|(218) 643-5286|http://brecklutheran.org
+r12348865|Nativity Catholic Church|46.8504|-96.7972|catholic|1825 11th St S|Fargo|ND|58103|(701) 232-2414|https://www.nativitycatholicchurch.net/
+r2171428|Temple Baptist Church|46.9124|-96.7866|baptist|2801 Broadway N|Fargo|ND|58102|(701) 232-6568|http://tbcfargo.org
+r2505897|Trinity Lutheran Church|46.8723|-96.7688|lutheran|213 8th St S|Fargo|MN|56560|(218) 236-1333|http://youtube.com/trinitymhd
+w1047756413|New Life Lutheran Church|46.4756|-96.2808|lutheran|102 Main Ave W|Rothsay|MN|56579|(218) 867-6557|http://www.newlifeparish.net/
+w117380073|Greater Refuge Tabernacle Ministry|46.8749|-96.8006||1344 Main Avenue|Fargo|ND|58103|(701) 977-2033
+w128515943|Saint Stephen's Episcopal Church|46.9061|-96.7802|episcopal|120 21st Ave N|Fargo|ND|58102|(701) 232-2076|http://ststephensfargo.org/
+w128515944|Messiah Lutheran Church, ELCA|46.9061|-96.7776|lutheran|2010 Elm Street North|Fargo|ND|58102|(701) 237-6770|http://www.messiahfargo.com/
 w128553562|Red River Seventh-Day Adventist Church & Elementary School|46.9172|-96.7778|adventist|3000 Elm St N|Fargo|ND|58102
 w1293550643|Faith Lutheran Church|46.5628|-96.7348|lutheran|302 1st Street|Wolverton|MN|56594|(218) 995-2556|https://www.faithwolverton.org/
-w1293556831|Comstock Lutheran Church|46.6609|-96.7453|lutheran||Comstock|MN
-w129852160|River of Life Church|46.8829|-96.8184||2402 7th Avenue North|Fargo|ND
+w1293556831|Comstock Lutheran Church|46.6609|-96.7453|lutheran|2044 Main St|Comstock|MN|56525|(218) 585-4345|http://comstocklutheranchurch.placeweb.site
+w129852160|River of Life Church|46.8829|-96.8184||2402 7th Avenue North|Fargo|ND|58102|(602) 483-9552|http://rolcfargo.com/
 w129858556|Golden Ridge Lutheran Church|46.8845|-96.8231|lutheran|730 27th Street North|Fargo|ND|58102|(701) 232-8613|http://goldenridgelutheran.weebly.com/
-w1313687869|St. Paul's|46.8901|-96.7974|catholic||Fargo|ND
+w1313687869|St. Paul's|46.8901|-96.7974|catholic|1141 University Dr N|Fargo|ND|58102|(701) 235-0142|http://bisoncatholic.org
 w132937065|Salem Evangelical Free Church|46.8643|-96.7945||1002 10th Street South|Fargo|ND|58103|(701) 237-6094|https://www.salemefc.org/
 w132974608|Cornerstone Baptist Church|46.8629|-96.7961|baptist|1130 11th Street South|Fargo|ND|58103|(701) 478-7787|https://cornerstonebaptistfargo.org/
-w133176739|Olivet Lutheran Church|46.8603|-96.7980|lutheran||Fargo|ND
-w134122905|Fargo Baptist Church|46.8464|-96.8323|baptist|3303 23rd Avenue South|Fargo|ND|58103
-w1380042683|Lysne Church|46.9640|-96.3751|lutheran||Hitterdal|MN
-w1449253767|Eksjo Lutheran Church|46.8782|-96.1633|lutheran||Lake Park|MN|||https://eksjolutheranchurch.org/
-w1452731943|Life Church|46.2912|-96.1353|pentecostal|901 County Highway 116|Fergus Falls|MN|56537||https://www.lifeonline.church
-w148546184|Hedemarken Lutheran Church|46.3974|-96.2137|lutheran||Carlisle|MN
+w133176739|Olivet Lutheran Church|46.8603|-96.7980|lutheran|1330 University Dr S|Fargo|ND|58103|(701) 235-6603|http://www.olivet.org/
+w134122905|Fargo Baptist Church|46.8464|-96.8323|baptist|3303 23rd Avenue South|Fargo|ND|58103|(701) 232-5500|http://www.fargobaptist.org
+w1380042683|Lysne Church|46.9640|-96.3751|lutheran|20500 80th Ave N|Hitterdal|MN|56549|(218) 483-4214|http://lysnelutheranmn.com/
+w1449253767|Eksjo Lutheran Church|46.8782|-96.1633|lutheran|11516 US-10|Lake Park|MN|56554|(218) 238-5762|https://eksjolutheranchurch.org/
+w1452731943|Life Church|46.2912|-96.1353|pentecostal|901 County Highway 116|Fergus Falls|MN|56537|(218) 739-3886|https://www.lifeonline.church
+w148546184|Hedemarken Lutheran Church|46.3974|-96.2137|lutheran|13208 300th St|Carlisle|MN|56537|(218) 736-7723|http://hedemarkenlutheranchurch1.placeweb.site
 w148610960|Immanuel Lutheran Church|46.3707|-96.0287|lutheran||Fergus Falls|MN
-w148659156|North Immanuel Lutheran Church|46.6094|-96.2136|lutheran||Norwegian Grove|MN
-w1491069489|Love of God Family Church|46.2913|-96.1030|pentecostal|829 North Tower Road|Fergus Falls|MN|56537
-w1493476906|The Naz|46.2974|-96.0715|nazarene|1319 North Cleveland Avenue|Fergus Falls|MN|56537||https://www.ffnaz.org/
-w1494625540|Calvary Free Lutheran Church|46.2982|-96.0521|lutheran|1416 County Highway 111|Fergus Falls|MN|56537
-w1517606949|Hope Evangelical Lutheran Church|46.3043|-96.0514|lutheran|1309 Stony Brook Road|Fergus Falls|MN|56537
+w148659156|North Immanuel Lutheran Church|46.6094|-96.2136|lutheran|12713 Co Hwy 30|Norwegian Grove|MN|56572|(218) 863-5447|http://nilchurch.org/
+w1491069489|Love of God Family Church|46.2913|-96.1030|pentecostal|829 North Tower Road|Fergus Falls|MN|56537|(218) 731-3448|http://loveofgodfamilychurch.com/linktree.html
+w1493476906|The Naz|46.2974|-96.0715|nazarene|1319 North Cleveland Avenue|Fergus Falls|MN|56537|(218) 736-2764|https://www.ffnaz.org/
+w1494625540|Calvary Free Lutheran Church|46.2982|-96.0521|lutheran|1416 County Highway 111|Fergus Falls|MN|56537|(218) 736-4282|http://www.calvaryfergusfalls.org/
+w1517606949|Hope Evangelical Lutheran Church|46.3043|-96.0514|lutheran|1309 Stony Brook Road|Fergus Falls|MN|56537|(218) 739-3945|http://www.HopeFF.org/
 w1524370345|Calvary Chapel|46.2687|-96.0724|nondenom|1500 South Cascade Street|Fergus Falls|MN|56537|(218) 531-9349|https://ccfergusfalls.com|Su 10:00
-w1530459927|Faith Lutheran Church|46.2954|-96.0691|lutheran|333 East Cedar Avenue|Fergus Falls|MN|56537
-w1533402318|St. Cecilia's Catholic Church|46.7771|-96.6510|catholic||Sabin|MN
+w1530459927|Faith Lutheran Church|46.2954|-96.0691|lutheran|333 East Cedar Avenue|Fergus Falls|MN|56537|(218) 736-5352|https://www.lcms.org/
+w1533402318|St. Cecilia's Catholic Church|46.7771|-96.6510|catholic|20 Holloway Ave S|Sabin|MN|56580|(218) 789-7685|https://stceciliascatholicchurch.org/
 w1595104691|Saint Johns Church|46.3837|-96.7365|||Kent|ND
-w162013627|Hope Lutheran Church|46.9145|-96.7880|lutheran||Fargo|ND
-w183682468|Ignite Church|46.8435|-96.7653||925 30th Avenue South|Moorhead|MN|56560||https://www.ignite.church/|Su 09:00-10:10,10:30-11:40
-w186248549|St. John the Divine Episcopal Church|46.8730|-96.7674|episcopal||Moorhead|MN
-w186251713|Faith Hope Love Church|46.8725|-96.7736|||Fargo|MN
-w186316986|First Congregational UCC|46.8703|-96.7674|ucc||Moorhead|MN
+w162013627|Hope Lutheran Church|46.9145|-96.7880|lutheran|2900 Broadway N|Fargo|ND|58102|(701) 235-6629|http://www.fargohope.org/
+w183682468|Ignite Church|46.8435|-96.7653||925 30th Avenue South|Moorhead|MN|56560|(218) 443-1462|https://www.ignite.church/|Su 09:00-10:10,10:30-11:40
+w186248549|St. John the Divine Episcopal Church|46.8730|-96.7674|episcopal|120 8th St S|Moorhead|MN|56560|(218) 233-0423|http://www.stjohndivine.org
+w186251713|Faith Hope Love Church|46.8725|-96.7736||204 4th St S|Fargo|MN|56560|(218) 236-7276|http://www.faithhopelovechurch.com/
+w186316986|First Congregational UCC|46.8703|-96.7674|ucc|406 8th St S|Moorhead|MN|56560|(218) 236-1756|http://moorheaducc.weebly.com/
 w186332763|St Joseph Roman Catholic Church|46.8722|-96.7640|catholic||Moorhead|MN
-w186333126|Red River Valley Chinese Christian Church|46.8705|-96.7630|||Moorhead|MN||||||zh
-w191788864|Our Savior's Lutheran Church|46.8819|-96.7593|lutheran||Moorhead|MN
-w191988378|Moorhead Baptist Church|46.8808|-96.7426|baptist|502 Highway 75 North|Moorhead|MN|||https://www.moorheadbaptistchurch.com/
-w194643353|St Francis de Sales Roman Catholic Church|46.8900|-96.7691|catholic||Fargo|MN|||https://stfrancismhd.org/
+w186333126|Red River Valley Chinese Christian Church|46.8705|-96.7630||1033 4th Ave S|Moorhead|MN|56560|(218) 233-3814|http://www.rrvccc.org/|||zh
+w191788864|Our Savior's Lutheran Church|46.8819|-96.7593|lutheran|610 13th St N|Moorhead|MN|56560|(218) 233-2412|http://www.oursaviorsmoorhead.org/
+w191988378|Moorhead Baptist Church|46.8808|-96.7426|baptist|502 Highway 75 North|Moorhead|MN|56560|(218) 233-9720|https://www.moorheadbaptistchurch.com/
+w194643353|St Francis de Sales Roman Catholic Church|46.8900|-96.7691|catholic|601 15th Ave N|Fargo|MN|56560|(218) 233-4780|https://stfrancismhd.org/
 w216216933|Ascension|46.8626|-96.7353|lutheran||Moorhead|MN
-w216541712|First Presbyterian Church of Moorhead|46.8457|-96.7711|presbyterian||Fargo|MN
-w241930529|Calvary Church|46.8398|-96.7351||2801 Village Green Boulevard|Moorhead|MN|56560
-w242420689|Maple Sheyenne Lutheran Church|46.9357|-96.9363|lutheran||West Fargo|ND
-w243657910|St Elizabeth Catholic Church|46.8790|-96.7028|catholic||Dilworth|MN|||https://www.stlizdilworth.org/
-w244322763|Lutheran Church of the Cross|46.8602|-96.8742|lutheran|1402 16th Street East|West Fargo|ND|58078|||Su 09:30; We 18:30
-w277374143|Sts. Anne and Joachim Catholic Church|46.8023|-96.8171|catholic||Prairie Rose|ND
+w216541712|First Presbyterian Church of Moorhead|46.8457|-96.7711|presbyterian|2900 5th St S|Fargo|MN|56560|(218) 233-1192|https://www.youtube.com/@firstpresbyterianchurchofm7576
+w241930529|Calvary Church|46.8398|-96.7351||2801 Village Green Boulevard|Moorhead|MN|56560|(218) 233-3921|http://calvarychurchvg.com/
+w242420689|Maple Sheyenne Lutheran Church|46.9357|-96.9363|lutheran|8711 40th Ave N|West Fargo|ND|58042|(701) 532-3924|https://www.sites.google.com/site/maplesheyenne/
+w243657910|St Elizabeth Catholic Church|46.8790|-96.7028|catholic|207 Main St N|Dilworth|MN|56529|(218) 287-2705|https://www.stlizdilworth.org/
+w244322763|Lutheran Church of the Cross|46.8602|-96.8742|lutheran|1402 16th Street East|West Fargo|ND|58078|(701) 282-0514|http://www.lcc-wf.com/|Su 09:30; We 18:30
+w277374143|Sts. Anne and Joachim Catholic Church|46.8023|-96.8171|catholic|5202 25th St S|Prairie Rose|ND|58104|(701) 235-5757|http://www.stsaaj.org/
 w277471136|Salem Church|46.7881|-96.8009|||Fargo|ND
-w284141113|Calvary United Methodist|46.8122|-96.8631|methodist||Prairie Rose|ND
-w284533674|The Summit Church|46.8468|-96.9036||2200 Shiloh Street (2200 BIK)|West Fargo|ND|58078
+w284141113|Calvary United Methodist|46.8122|-96.8631|methodist|4575 45th St S|Prairie Rose|ND|58104|(701) 232-5650|http://www.calvaryfargo.com/
+w284533674|The Summit Church|46.8468|-96.9036||2200 Shiloh Street (2200 BIK)|West Fargo|ND|58078|(701) 356-0953|http://www.TheSummitFargo.com/
 w496488388|Carmelite Monastery|46.2843|-96.7065||17765 78th Street Southeast|Wahpeton|ND||(701) 642-2360|https://carmelofmary.org/
 w496709376|Saint Johns Church|46.1382|-96.9165|||Hankinson|ND
-w597454255|St. Andrew's Catholic Church|46.8783|-96.3323|catholic|1418 Main Street|Hawley|MN||(218) 483-4264|https://standrewshawley.org/
-w598205756|Hawley Alliance Church|46.8870|-96.3159|||Hawley|MN
+w597454255|St. Andrew's Catholic Church|46.8783|-96.3323|catholic|1418 Main Street|Hawley|MN|56549|(218) 483-4264|https://standrewshawley.org/
+w598205756|Hawley Alliance Church|46.8870|-96.3159||404 Peters St|Hawley|MN|56549|(218) 483-3426|http://www.hawleyalliance.org/
 w639462155|St Paul's Church|46.0955|-96.4038|||Campbell|MN
-w643517425|St Gall's Catholic Church|46.0094|-96.3191|catholic||Campbell|MN
+w643517425|St Gall's Catholic Church|46.0094|-96.3191|catholic|56583|Campbell|MN|56565|(218) 369-2188|http://www.stolafelbowlake.org
 w680987766|Holy Cross Catholic Church|46.8394|-96.8870|catholic|2711 7th Street East|West Fargo|ND|58078|(701) 282-7217|https://holycrosswestfargo.com
-w692844517|St Francis Xavier Catholic Church|46.8802|-96.0958|catholic||Lake Park|MN
-w692846628|Lake Park Lutheran Church|46.8906|-96.0950|lutheran||Lake Park|MN
-w768890033|Holy Spirit Catholic Church|46.8965|-96.7896|catholic||Fargo|ND||||Sa 16:00; Su 07:30, 09:00, 11:00
-w85103465|Knollbrook Covenant Church|46.9171|-96.7879|||Fargo|ND
-w85160142|Faith United Methodist Church|46.9052|-96.7929|methodist||Fargo|ND
-w96899772|University Lutheran Center|46.8930|-96.7972|lutheran||Fargo|ND
+w692844517|St Francis Xavier Catholic Church|46.8802|-96.0958|catholic|2066 2nd St|Lake Park|MN|56554|(218) 238-6639|http://www.stfrancisxavier.cc/
+w692846628|Lake Park Lutheran Church|46.8906|-96.0950|lutheran|2002 2nd St|Lake Park|MN|56554|(218) 238-5823|http://www.lakeparklutheranchurch.com/
+w768890033|Holy Spirit Catholic Church|46.8965|-96.7896|catholic|1420 7th St N|Fargo|ND|58102|(701) 232-5900|http://www.holyspiritfargo.com/|Sa 16:00; Su 07:30, 09:00, 11:00
+w85103465|Knollbrook Covenant Church|46.9171|-96.7879||3030 Broadway N|Fargo|ND|58102|(701) 235-4622|http://www.gracecovenantfm.org/
+w85160142|Faith United Methodist Church|46.9052|-96.7929|methodist|909 19th Ave N|Fargo|ND|58102|(701) 232-6844|http://www.fargofaithumc.org/
+w96899772|University Lutheran Center|46.8930|-96.7972|lutheran|1201 13th Ave N|Fargo|ND|58102|(701) 232-2587|http://www.lcmndsu.org/
 w96904627|United Campus Ministry Center|46.8919|-96.7964|||Fargo|ND
-w96904667|Peace Lutheran Church, ELCA|46.8907|-96.7944|lutheran||Fargo|ND||||We 18:00; Su 09:00,11:00
+w96904667|Peace Lutheran Church, ELCA|46.8907|-96.7944|lutheran|1011 12th Ave N|Fargo|ND|58102|(701) 232-7166|http://www.fargopeace.org/|We 18:00; Su 09:00,11:00
 w97039917|All Saints Russian Orthodox Church|46.9096|-96.7870|orthodox|2415 Broadway|Fargo|ND|58102|(248) 764-0237|https://all-saints-fargo.org/|Su 09:00-10:45
-w97134295|Immanuel Lutheran Church|46.8926|-96.7881|lutheran||Fargo|ND
+w97134295|Immanuel Lutheran Church|46.8926|-96.7881|lutheran|1258 Broadway N|Fargo|ND|58102|(701) 293-7979|http://www.immanuelfargo.org
 w97146855|Holy Resurrection Orthodox Church|46.8996|-96.7857|orthodox|1603 5th Street North|Fargo|ND|58102|(701) 232-4152|https://orthodoxfargo.org/|Su 10:00
-w97635947|Plymouth Congregational Church|46.8862|-96.7872|ucc||Fargo|ND
+w97635947|Plymouth Congregational Church|46.8862|-96.7872|ucc|901 Broadway N|Fargo|ND|58102|(701) 235-9226|http://www.dexknows.com/INFO/701-235-9226
 w97656135|Saint Mary's Cathedral|46.8824|-96.7889|catholic|604 Broadway|Fargo|ND|58102|(701) 235-4289|https://www.cathedralofstmary.com/
-w97656845|First Lutheran Church - ELCA|46.8827|-96.7870|lutheran||Fargo|ND
+w97656845|First Lutheran Church - ELCA|46.8827|-96.7870|lutheran|619 Broadway N|Fargo|ND|58102|(701) 235-7389|https://www.flcfargo.org/
 w98201880|Pontoppidan Lutheran Church|46.8792|-96.7843|lutheran|304 4th Street North|Fargo|ND|58102|(701) 232-0998|https://www.pontonline.org/
-w98249893|First Presbyterian Church|46.8778|-96.7908|presbyterian||Fargo|ND||||Su 10:30
-w98262112|Elim Lutheran Church|46.8799|-96.7922|lutheran||Fargo|ND||||Su 09:30
-w98364366|United Methodist Church|46.8734|-96.7931|methodist||Fargo|ND
-w98364387|Lighthouse Church|46.8739|-96.7930|||Fargo|ND
-w98390087|Grace Lutheran Church|46.8696|-96.7929|lutheran||Fargo|ND
-w98555449|Saint Anthony of Padua Church|46.8671|-96.7942|catholic||Fargo|ND
-w996354796|Cornerstone Church|46.2832|-96.0765|other|207 West Lincoln Avenue|Fergus Falls|MN|56537|||Su 10:15
-w996467889|Our Lady of Victory Catholic Church|46.2851|-96.0809|catholic|207 North Vine Street|Fergus Falls|MN|56537
+w98249893|First Presbyterian Church|46.8778|-96.7908|presbyterian|650 2nd Ave N|Fargo|ND|58102|(701) 293-6311|http://www.firstpresfargo.org/|Su 10:30
+w98262112|Elim Lutheran Church|46.8799|-96.7922|lutheran|321 9th St N|Fargo|ND|58102|(701) 232-2574|https://www.elim-lutheran.org|Su 09:30
+w98364366|United Methodist Church|46.8734|-96.7931|methodist|906 1st Ave S|Fargo|ND|58103|(701) 232-4416|http://firstumcfargo.org/
+w98364387|Lighthouse Church|46.8739|-96.7930||21 9th St S|Fargo|ND|58103|(701) 361-9922|http://www.lhcfargo.org/
+w98390087|Grace Lutheran Church|46.8696|-96.7929|lutheran|821 5th Ave S|Fargo|ND|58103|(701) 232-1516|http://www.gracefargo.org/
+w98555449|Saint Anthony of Padua Church|46.8671|-96.7942|catholic|710 10th St S|Fargo|ND|58103|(701) 237-6063|http://stanthonyfargo.org/
+w996354796|Cornerstone Church|46.2832|-96.0765|other|207 West Lincoln Avenue|Fergus Falls|MN|56537|(218) 998-4673|https://cornerstonechurchff.org|Su 10:15
+w996467889|Our Lady of Victory Catholic Church|46.2851|-96.0809|catholic|207 North Vine Street|Fergus Falls|MN|56537|(218) 736-2429|https://www.instagram.com/ffolvchurch

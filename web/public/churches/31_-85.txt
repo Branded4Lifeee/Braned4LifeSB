@@ -1,20 +1,20 @@
-n10693860670|Marthanna Living Way of Christ Church|31.9557|-84.0572|||Leslie|GA
+n10693860670|Marthanna Living Way of Christ Church|31.9557|-84.0572||2765 US Highway 280 E|Leslie|GA|31743|(229) 874-4075
 n10740808178|Palmyra Missionary Baptist Church|31.6382|-84.1949|baptist||Albany|GA
 n10744253220|Parrott Baptist Church|31.8958|-84.5134|baptist||Dawson|GA
 n10747796186|Benevolence Baptist Church|31.8862|-84.7350|baptist||Cuthbert|GA
 n10747799255|Benevolence Baptist Church|31.8816|-84.7346|baptist||Cuthbert|GA
 n10751629105|Brooksville Baptist Church|31.8728|-84.6571|baptist||Cuthbert|GA
 n10751629106|Brooksville Methodist Church|31.8730|-84.6561|methodist||Cuthbert|GA
-n10757525321|Mt. Cilla Non-Denominational Church|31.6346|-84.7731|nondenom||Edison|GA
+n10757525321|Mt. Cilla Non-Denominational Church|31.6346|-84.7731|nondenom|44 Mt Cilla Church Rd|Edison|GA|39840|(229) 732-5551
 n10775066618|Sweet Field Missionary Baptist Church|31.5478|-84.6580|baptist||Morgan|GA
 n10779241817|New Provisor Missionary Baptist Church|31.5726|-84.0706|baptist||Albany|GA
-n10780490577|Saint Patrick's Episcopal Church|31.6121|-84.2735|episcopal|4800 Old Dawson Road|Albany|GA
+n10780490577|Saint Patrick's Episcopal Church|31.6121|-84.2735|episcopal|4800 Old Dawson Road|Albany|GA|31721|(229) 432-7964|http://www.stpatricksalbany.org/
 n12207668018|Incarnation Catholic Church|31.0238|-84.8937|catholic||Donalsonville|GA
-n12207668019|Donalsonville Church of Christ|31.0246|-84.8953|churchofchrist||Donalsonville|GA
+n12207668019|Donalsonville Church of Christ|31.0246|-84.8953|churchofchrist|5550 GA Highway 91|Donalsonville|GA|39845|(229) 524-5568|http://www.church-of-christ.org
 n358679211|Albany Church|31.5580|-84.1319|||Albany|GA
 n358679262|Allen Chapel AME Church|31.0323|-84.3215|methodist||Cairo|GA
-n358679308|Alpha Church|31.7371|-84.1652|||Leesburg|GA
-n358679454|Antioch Church|31.1870|-84.3741|||Newton|GA
+n358679308|Alpha Church|31.7371|-84.1652|baptist|182 Academy Ave N|Leesburg|GA|31763
+n358679454|Antioch Church|31.1870|-84.3741|baptist|3370 GA-97|Newton|GA|31730|(229) 294-0277
 n358679615|Arlington Church|31.4248|-84.7216|||Arlington|GA
 n358679761|Avalon Church|31.5693|-84.1744|||Albany|GA
 n358680025|Base Chapel|31.5502|-84.0491|||Albany|GA
@@ -23,11 +23,11 @@ n358680153|Beauty Grove Church|31.1001|-84.2538|||Pelham|GA
 n358680472|Bethel Baptist Church|31.0127|-84.2886|baptist||Cairo|GA
 n358680477|Bethel Church|31.1946|-84.9605|||Blakely|GA
 n358680691|Bethlehem Freewill Baptist Church|31.6351|-84.5591|baptist||Morgan|GA
-n358680695|Bethlehem Missionary Baptist Church|31.9567|-84.3662|baptist||Plains|GA
+n358680695|Bethlehem Missionary Baptist Church|31.9567|-84.3662|baptist|814 Thomas Mill Rd|Plains|GA|31780|(229) 846-4985|http://www.bbcmpls.org
 n358681020|Blooming Light Baptist Church|31.1362|-84.0953|baptist||Pelham|GA
 n358681405|Bright Star Church|31.3345|-84.8370|||Blakely|GA
 n358682017|Calvary Church|31.6027|-84.1794|||Albany|GA
-n358682025|Calvary Church|31.9713|-84.1291|||Leslie|GA
+n358682025|Calvary Church|31.9713|-84.1291|baptist|235 Calvary Church Rd|Leslie|GA|31764|(229) 874-5275|http://www.calvarybaptistchurch.com
 n358682470|Greater Cedar Springs Baptist Church|31.9914|-84.3525|baptist||Plains|GA
 n358682604|Chapel Hill Missionary Baptist Church|31.3977|-84.3320|baptist||Newton|GA
 n358682763|Cherry Hill Missionary Baptist Church|31.6525|-84.5123|baptist||Dawson|GA
@@ -37,17 +37,17 @@ n358682829|Christ Missionary Baptist Church|31.4844|-84.7995|baptist||Arlington|
 n358683447|Corinth Church|31.0293|-84.8276|||Donalsonville|GA
 n358683589|County Line Church|31.0791|-84.3091|||Pelham|GA
 n358683596|County Line Church|31.9380|-84.1267|||Leslie|GA
-n358683710|Crawford Grove Church|31.8688|-84.4277|||Dawson|GA
+n358683710|Crawford Grove Church|31.8688|-84.4277|baptist|5240 Plains Hwy|Dawson|GA|39842|(229) 995-2681
 n358684026|Darveys Chapel|31.5607|-84.7991|||Edison|GA
 n358684083|Davis Chapel AME Church|31.9650|-84.9929|methodist||Eufaula|GA
-n358684223|Delwood Baptist Church|31.0914|-84.4656|baptist||Bainbridge|GA
+n358684223|Delwood Baptist Church|31.0914|-84.4656|baptist|480 Delwood Church Rd|Bainbridge|GA|31730|(229) 456-2639
 n358684912|Ebenezer AME Church|31.5220|-84.9548|methodist||Blakely|GA
 n358685006|Elam Church|31.6119|-84.5730|||Morgan|GA
 n358685141|Enon Baptist Church|31.6134|-84.8362|baptist||Coleman|GA
 n358685145|Enterprise Church|31.7055|-84.5858|||Shellman|GA
 n358685147|Ephesus Church|31.4393|-84.2102|||Albany|GA
 n358685213|Evergreen MB Church|31.0870|-84.7311|||Colquitt|GA
-n358685441|First Bethesda Church|31.4616|-84.2496|||Albany|GA
+n358685441|First Bethesda Church|31.4616|-84.2496|baptist|7108 Newton Rd|Albany|GA|31721|(229) 719-9969|https://www.firstbethesdaofalbany.org/
 n358685465|First Macedonia Church|31.0669|-84.5461|||Bainbridge|GA
 n358685868|Gaines Chapel|31.7702|-84.5024|||Dawson|GA
 n358686357|Greater Macedonia Church|31.7668|-84.3320|||Dawson|GA
@@ -55,10 +55,10 @@ n358686396|Green Chapel|31.5921|-84.8866|||Coleman|GA
 n358686398|Green Grove Missionary Baptist Church|31.1669|-84.4366|baptist||Newton|GA
 n358686401|Green Grove C.M.E. Church|31.2815|-84.4423|||Newton|GA
 n358686403|Green Grove Baptist Church|31.6364|-84.4731|baptist||Dawson|GA
-n358686407|Green Grove Baptist Church|31.8982|-84.2652|baptist||Smithville|GA
+n358686407|Green Grove Baptist Church|31.8982|-84.2652|baptist|145 Rhodes St|Smithville|GA|31787|(229) 846-2608|http://www.greengrovebaptist.com
 n358686449|Green Point Church|31.9435|-84.5730|||Preston|GA
 n358686766|Habakkuk Church|31.2855|-84.1488|||Camilla|GA
-n358686978|Harmony Baptist Church|31.1198|-84.0474|baptist||Meigs|GA
+n358686978|Harmony Baptist Church|31.1198|-84.0474|baptist|1050 Harmony Rd|Meigs|GA|31765|(912) 294-0458
 n358686993|Harmony Church|31.2340|-84.6795|||Damascus|GA
 n358687320|Henderson Church|31.5746|-84.1196|||Albany|GA
 n358687984|Hopewell Missionary Baptist Church|31.4687|-84.6614|baptist||Arlington|GA
@@ -73,11 +73,11 @@ n358688674|Jacobs Chapel Freewill Baptist Church|31.6282|-84.6561|baptist||Ediso
 n358688802|Jerusalem Church|31.2985|-84.0318|||Sale City|GA
 n358688807|Jerusalem A.M.E. Church|31.3261|-84.9404|methodist||Blakely|GA
 n358688811|Jerusalem Church|31.8318|-84.4777|||Dawson|GA
-n358688828|Jerusalem Grove Baptist Church|31.8939|-84.2651|baptist||Smithville|GA
+n358688828|Jerusalem Grove Baptist Church|31.8939|-84.2651|baptist|211 Rhodes St|Smithville|GA|31787|(229) 846-4780
 n358688911|John the Baptist Church|31.1993|-84.4347|baptist||Newton|GA
-n358689487|Kimbell Chapel|31.1847|-84.5719|||Colquitt|GA
+n358689487|Kimbell Chapel|31.1847|-84.5719||2523 GA-91|Colquitt|GA|39837
 n358689497|Kinchafoonee Church|31.6748|-84.1823|||Albany|GA
-n358689582|Second Kiokee Missionary Baptist Church|31.4017|-84.6694|baptist||Arlington|GA
+n358689582|Second Kiokee Missionary Baptist Church|31.4017|-84.6694|baptist|5644 Nicklesville Rd|Arlington|GA|39813|(229) 725-6000
 n358689584|First Kiokee Missionary Baptist Church|31.6267|-84.3423|baptist||Albany|GA
 n358689711|Lake Pleasant Church|31.1999|-84.0921|||Sale City|GA
 n358689758|Lakeside Baptist Church|31.3405|-84.4275|baptist||Newton|GA
@@ -88,14 +88,14 @@ n358690555|Live Oak Freewill Baptist Church|31.2844|-84.5614|baptist||Damascus|G
 n358691005|Macedonia Church|31.2651|-84.8973|||Blakely|GA
 n358691007|Macedonia Church|31.2777|-84.8602|||Blakely|GA
 n358691010|Macedonia Church|31.4035|-84.5482|||Leary|GA
-n358691025|Macedonia Church|31.7208|-84.3452|||Dawson|GA
+n358691025|Macedonia Church|31.7208|-84.3452|baptist|219 Main St E|Dawson|GA|39842|(229) 886-4374
 n358691031|Macedonia Church|31.8699|-84.5885|||Dawson|GA
 n358691034|Macedonia Missionary Baptist Church|31.8902|-84.5073|baptist||Dawson|GA
 n358691277|Macedonia Church|31.8602|-84.1519|||Smithville|GA
 n358691463|Mars Hill Primitive Baptist Church|31.5734|-84.7768|baptist||Edison|GA
 n358691508|Marthanna Grove Church|31.9097|-84.1080|||Leslie|GA
 n358692151|Mercer Grove Church|31.6118|-84.0382|||Albany|GA
-n358692285|Midway Church|31.0439|-84.0656|||Meigs|GA
+n358692285|Midway Church|31.0439|-84.0656|baptist|988 Lawrence Rd|Meigs|GA|31765
 n358692288|Jakin Freewill Baptist Church|31.1040|-84.9656|baptist||Donalsonville|GA
 n358692291|Midway Missionary Baptist Church|31.1104|-84.9956|baptist||Donalsonville|GA
 n358692463|Mill Bethel Church|31.9738|-84.9155|||Lumpkin|GA
@@ -107,37 +107,37 @@ n358693076|Mount Airy Church|31.3452|-84.8674|||Blakely|GA
 n358693080|Mount Airy Baptist Church|31.3530|-84.2556|baptist||Newton|GA
 n358693082|Mount Airy Church|31.6934|-84.6641|||Shellman|GA
 n358693086|Mount Airy Church|31.9518|-84.7415|||Lumpkin|GA
-n358693182|Mount Calvary Church|31.4338|-84.1177|||Putney|GA
+n358693182|Mount Calvary Church|31.4338|-84.1177|baptist|11036 Stage Coach Rd|Putney|GA|31716|(229) 787-1003
 n358693191|Mount Calvary Church|31.5217|-84.9657|||Blakely|GA
 n358693197|Mount Calvary Church|31.6544|-84.6330|||Shellman|GA
 n358693201|Mount Calvary Church|31.6668|-84.1721|||Albany|GA
 n358693259|Mount Carmel Baptist Church|31.3660|-84.3963|baptist||Newton|GA
-n358693264|Mount Carmel Church|31.5882|-84.5410|||Morgan|GA
+n358693264|Mount Carmel Church|31.5882|-84.5410||391 GA-234|Morgan|GA|39862
 n358693370|Mount Ebel Church|31.6046|-84.7766|||Edison|GA
 n358693383|Mount Enon Baptist Church|31.3568|-84.5138|baptist||Leary|GA
 n358693386|Mount Enon Church|31.3993|-84.1136|||Baconton|GA
-n358693429|Mount Gilead Missionary Baptist Church|31.7523|-84.7574|baptist||Cuthbert|GA
-n358693476|Mt. Hebron Baptist Church|31.6693|-84.7866|baptist||Cuthbert|GA
+n358693429|Mount Gilead Missionary Baptist Church|31.7523|-84.7574|baptist|1565 District Line Rd|Cuthbert|GA|39840
+n358693476|Mt. Hebron Baptist Church|31.6693|-84.7866|baptist|1132 GA Highway 216|Cuthbert|GA|39840|(251) 363-4114
 n358693492|Mount Hope Baptist Church|31.7291|-84.1054|baptist||Leesburg|GA
 n358693529|Mount Hosea Church|31.2230|-84.9431|||Blakely|GA
 n358693551|Mount Mary Primitive Baptist Church|31.4913|-84.4460|baptist||Leary|GA
 n358693624|Mount Nebo Church|31.5991|-84.6044|||Morgan|GA
-n358693689|Mount Olive Baptist Church|31.1233|-84.2454|baptist||Pelham|GA
+n358693689|Mount Olive Baptist Church|31.1233|-84.2454|baptist|6200 Mt Olive Rd|Pelham|GA|31779|(229) 294-3891|https://www.dandb.com/.../mtolivebaptistchurch-pelham-ga-5406337.html
 n358693696|Mount Olive Missionary Baptist Church|31.2307|-84.6349|baptist||Damascus|GA
-n358693700|Mount Olive Church|31.2418|-84.7041|||Damascus|GA
+n358693700|Mount Olive Church|31.2418|-84.7041|pentecostal|580 Jeterville Rd|Damascus|GA|39837|(334) 202-1687
 n358693734|Mount Olive Church|31.9207|-84.5460|||Dawson|GA
 n358693741|Mount Olive Baptist Church|31.9858|-84.7175|baptist||Lumpkin|GA
 n358694052|Mount Pleasant Church|31.4640|-84.4894|||Leary|GA
-n358694062|Mt. Pleasant Baptist Church|31.7143|-84.0531|baptist||Albany|GA
+n358694062|Mt. Pleasant Baptist Church|31.7143|-84.0531|baptist|143 Mount Pleasant Rd|Albany|GA|31763|(229) 575-6808|http://www.mtpleasantmissionarybc.com/
 n358694066|Mount Pleasant Missionary Baptist Church|31.9652|-84.7007|baptist||Lumpkin|GA
 n358694166|Mt. Pleasant Baptist Church|31.8930|-84.2044|baptist||Smithville|GA
 n358694266|Mount Temple Church|31.7575|-84.4892|||Dawson|GA
-n358694279|Mount Vernon Church|31.0471|-84.3395|||Cairo|GA
+n358694279|Mount Vernon Church|31.0471|-84.3395|||Cairo|GA|39897|(229) 377-5156|http://www.mountvernonchurch.org/
 n358694282|Mount Vernon Baptist Church|31.6033|-84.9726|baptist||Fort Gaines|GA
 n358694290|Mt. Vernon Baptist Church|31.7848|-84.8503|baptist||Cuthbert|GA
 n358694402|Mt. Zion Baptist Church|31.2180|-84.1473|baptist||Camilla|GA
 n358694408|Mount Zion Missionary Baptist Church|31.2424|-84.3400|baptist||Newton|GA
-n358694430|Mount Zion Baptist Church|31.3038|-84.6674|baptist||Damascus|GA
+n358694430|Mount Zion Baptist Church|31.3038|-84.6674|baptist|17813 GA-200|Damascus|GA|39841|(229) 725-7070
 n358694436|Mount Zion Church|31.3813|-84.7110|||Arlington|GA
 n358694445|Mount Zion Missionary Baptist Church|31.5228|-84.5538|baptist|7888 GA 37|Leary|GA|39862
 n358694460|Mount Zion Baptist Church|31.6929|-84.3545|baptist||Dawson|GA
@@ -145,38 +145,38 @@ n358694466|Mount Zion Church|31.8171|-84.7071|||Cuthbert|GA
 n358694475|Mount Zion Baptist Church|31.8364|-84.9891|baptist||Eufaula|GA
 n358694497|Mount Zion Church|31.9904|-84.2823|||Americus|GA
 n358694771|Mountain Grove Church|31.7102|-84.4521|||Dawson|GA
-n358695116|New Bethel Baptist Church|31.6443|-84.7053|baptist||Edison|GA
+n358695116|New Bethel Baptist Church|31.6443|-84.7053|baptist|989 Eleven Bridges Rd|Edison|GA|39840|(229) 732-5422
 n358695123|New Bethel Baptist Church|31.8041|-84.5279|baptist||Dawson|GA
 n358695193|New Corinth Church|31.0179|-84.7618|||Donalsonville|GA
 n358695234|New Evergreen Church|31.3205|-84.5241|||Newton|GA
 n358695388|New Hope M. B. Church|31.1830|-84.5401|||Colquitt|GA
 n358695398|New Hope Church|31.2088|-84.0955|||Sale City|GA
-n358695402|New Hope Baptist Church|31.2717|-84.8264|baptist||Blakely|GA
+n358695402|New Hope Baptist Church|31.2717|-84.8264|baptist|3832 US Highway 27|Blakely|GA|39823|(229) 723-3696
 n358695413|New Hope Church|31.5010|-84.3180|||Albany|GA
 n358695415|New Hope Missionary Baptist Church|31.5182|-84.6715|baptist||Morgan|GA
 n358695439|New Hope Church|31.8393|-84.6210|||Shellman|GA
-n358695443|New Hope A.M.E. Church|31.9009|-84.2680|methodist||Smithville|GA
+n358695443|New Hope A.M.E. Church|31.9009|-84.2680|methodist||Smithville|GA|31787|(229) 846-2599
 n358695726|New Judson Church|31.6129|-84.9541|||Coleman|GA
 n358695728|New Corinth Baptist Church|31.9734|-84.1829|baptist||Americus|GA
 n358695732|New Lebanon Baptist Church|31.9640|-84.4141|baptist||Plains|GA
 n358695783|New Light Freewill Baptist Church|31.5858|-84.6050|baptist||Morgan|GA
 n358695828|New Mount Church|31.8585|-84.3191|||Bronwood|GA
 n358695832|New Mount Lebanon Church|31.9290|-84.6369|||Cuthbert|GA
-n358695863|New Pine Grove Church|31.7768|-84.0732|||Albany|GA
+n358695863|New Pine Grove Church|31.7768|-84.0732|baptist|833 Middle Rd N|Albany|GA|31763|(229) 759-9004
 n358695870|New Point Church|31.4853|-84.7001|||Arlington|GA
 n358695885|New Prospect AME Church|31.3436|-84.9832|methodist||Blakely|GA
 n358695888|New Prospect Missionary Baptist Church|31.4018|-84.7416|baptist||Arlington|GA
 n358695972|New Salem Free Will Baptist Church|31.1550|-84.7957|baptist||Colquitt|GA
 n358695976|New Salem C.M.E. Church|31.3545|-84.4931|||Leary|GA
-n358695979|New Salem Baptist Church|31.3975|-84.1125|baptist||Baconton|GA
+n358695979|New Salem Baptist Church|31.3975|-84.1125|baptist|9925 Stage Coach Rd|Baconton|GA|31716|(229) 787-5390|http://FB.ME/NSMBCGA
 n358696094|Newberry A.M.E. Church|31.0554|-84.9844|methodist||Donalsonville|GA
 n358696408|Notchaway Missionary Baptist Church|31.1913|-84.5174|baptist|||GA
-n358696592|Oak Grove Church|31.2144|-84.2885|||Camilla|GA
+n358696592|Oak Grove Church|31.2144|-84.2885|baptist|7141 Pipeline Rd|Camilla|GA|31730|(229) 336-8266|http://www.oakgrovebaptist.com
 n358696595|Oak Grove Free Will Baptist Church|31.2242|-84.7796|baptist||Colquitt|GA
 n358696605|Oak Grove Church|31.3557|-84.5819|||Damascus|GA
-n358696625|Oak Grove Missionary Baptist Church|31.5419|-84.3139|baptist||Albany|GA
+n358696625|Oak Grove Missionary Baptist Church|31.5419|-84.3139|baptist|1210 8 Mile Rd|Albany|GA|31721|(229) 439-1615
 n358696646|Oak Grove Church|31.8012|-84.5825|||Shellman|GA
-n358696821|Oakie Hill Missionary Baptist Church|31.5861|-84.2839|baptist||Albany|GA
+n358696821|Oakie Hill Missionary Baptist Church|31.5861|-84.2839|baptist|4713 Gillionville Rd|Albany|GA|31721|(229) 432-2163|http://oakhurstumc.com
 n358696898|Oakview Church of God|31.0357|-84.9427|pentecostal||Donalsonville|GA
 n358697243|Old Piney Grove Church|31.7305|-84.0652|||Albany|GA
 n358697532|Pachitla Church|31.7725|-84.6816|||Shellman|GA
@@ -198,9 +198,9 @@ n358698879|Piney Grove Church|31.8024|-84.3882|||Bronwood|GA
 n358698882|Piney Grove Baptist Church|31.8794|-84.1013|baptist||Leslie|GA
 n358699070|Plattsville Church|31.3419|-84.7140|||Damascus|GA
 n358699089|Greater United Pleasant Green Baptist Church|31.6414|-84.1039|baptist|1512 Philema Road|Leesburg|GA|31763
-n358699111|Pleasant Grove Missionary Baptist Church|31.4247|-84.0292|baptist||Albany|GA
+n358699111|Pleasant Grove Missionary Baptist Church|31.4247|-84.0292|baptist|775 Pleasant Grove Church Rd|Albany|GA|31705|(229) 436-9394
 n358699113|Pleasant Grove Baptist Church (demolished)|31.4598|-84.1684|baptist|4527 Blue Springs Road|Albany|GA|31721
-n358699122|Shiloh Missionary Baptist Church|31.5081|-84.0631|baptist||Albany|GA
+n358699122|Shiloh Missionary Baptist Church|31.5081|-84.0631|baptist|2331 Willson Rd|Albany|GA|31705|(229) 499-1109
 n358699126|Pleasant Grove Church|31.5293|-84.7821|||Edison|GA
 n358699139|Pleasant Grove Church|31.8386|-84.7551|||Cuthbert|GA
 n358699300|Pleasant Hill Church|31.0416|-84.7586|||Donalsonville|GA
@@ -208,7 +208,7 @@ n358699303|Pleasant Hill Church|31.0496|-84.6867|||Bainbridge|GA
 n358699306|Oak Long Missionary Baptist Church|31.0863|-84.8058|baptist|557 Helms Road|Colquitt|GA
 n358699309|Pleasant Hill Church|31.1383|-84.8882|||Donalsonville|GA
 n358699330|Pleasant Hill Baptist Church|31.6945|-84.4721|baptist||Dawson|GA
-n358699497|Pleasant Hill Baptist Church|31.2795|-84.1381|baptist||Camilla|GA
+n358699497|Pleasant Hill Baptist Church|31.2795|-84.1381|baptist|7053 GA-112|Camilla|GA|31730|(229) 336-7228
 n358699500|Pleasant Hill Missionary Baptist Church|31.7400|-84.9056|baptist||Coleman|GA
 n358699564|Pleasant View Church|31.1841|-84.1596|||Pelham|GA
 n358699572|Pleasant View Church|31.2671|-84.6138|||Damascus|GA
@@ -216,18 +216,18 @@ n358699949|Prospect Methodist Church|31.6855|-84.5768|methodist||Shellman|GA
 n358700039|Providence Church|31.0662|-84.0205|||Meigs|GA
 n358700256|Raleigh Church|31.5593|-84.1760|||Albany|GA
 n358700432|Red Hill Church|31.0126|-84.7857|||Donalsonville|GA
-n358700621|Rehoboth Baptist Church|31.7766|-84.6069|baptist||Shellman|GA
-n358701208|Rocky Bottom Missionary Baptist Church|31.6607|-84.5590|baptist||Dawson|GA
+n358700621|Rehoboth Baptist Church|31.7766|-84.6069|baptist|2967 US-82|Shellman|GA|39886|(229) 828-3635|https://www.facebook.com/RehobothBaptistChurchShellman
+n358701208|Rocky Bottom Missionary Baptist Church|31.6607|-84.5590|baptist|807 Five Forks Rd|Dawson|GA|39886
 n358701274|Rocky Hill Baptist Church|31.4434|-84.0625|baptist||Putney|GA
-n358701314|Rocky Ridge Church|31.0912|-84.9115|||Donalsonville|GA
-n358701461|Rose Hill Church|31.7700|-84.5086|||Dawson|GA
-n358701510|Rosinvick Missionary Baptist Church|31.4553|-84.8655|baptist|3614 Rockmine Road|Blakely|GA
+n358701314|Rocky Ridge Church|31.0912|-84.9115|baptist|1288 GA-39|Donalsonville|GA|39845|(229) 524-5884|http://www.rockyridgebc.com/
+n358701461|Rose Hill Church|31.7700|-84.5086||3553 Graves Hwy|Dawson|GA|39842|(229) 995-3727
+n358701510|Rosinvick Missionary Baptist Church|31.4553|-84.8655|baptist|3614 Rockmine Road|Blakely|GA|||http://rosinvickchurch.placeweb.site
 n358701644|Rural Hill Church|31.9585|-84.4794|||Plains|GA
 n358701750|Saint Clares Church|31.5523|-84.1556|||Albany|GA
 n358701817|Saint James Church|31.7685|-84.4421|||Dawson|GA
 n358701876|Saint John Vianney Church|31.2207|-84.1893|||Camilla|GA
 n358701909|Saint Johns Church|31.2752|-84.9412|||Blakely|GA
-n358701913|Saint Johns Church|31.3525|-84.8521|||Blakely|GA
+n358701913|Saint Johns Church|31.3525|-84.8521|baptist|Smokey Hollow|Blakely|GA|39823|(229) 724-7664
 n358701922|Saint Johns Church|31.4285|-84.9308|||Blakely|GA
 n358701932|Saint Johns Church|31.8024|-84.9608|||Cuthbert|GA
 n358702045|St. Luke Missionary Baptist Church|31.5577|-84.9276|baptist||Fort Gaines|GA
@@ -236,17 +236,17 @@ n358702051|Saint Lukes Church|31.6657|-84.7863|||Cuthbert|GA
 n358702059|Saint Lukes Church|31.9318|-84.4271|||Dawson|GA
 n358702122|Saint Marks Church|31.1171|-84.4846|||Bainbridge|GA
 n358702183|Saint Mary Church|31.4446|-84.0196|||Albany|GA
-n358702187|Saint Mary's Baptist Church|31.3118|-84.1833|baptist||Baconton|GA
-n358702189|Saint Maryland Baptist Church|31.3465|-84.9105|baptist||Blakely|GA
+n358702187|Saint Mary's Baptist Church|31.3118|-84.1833|baptist|6829 St Marys Rd|Baconton|GA|31716|(229) 787-5135
+n358702189|Saint Maryland Baptist Church|31.3465|-84.9105|baptist|Route 3|Blakely|GA|39823|(229) 723-6778
 n358702204|Saint Marys Church|31.1955|-84.6458|||Colquitt|GA
 n358702207|Saint Marys Church|31.2948|-84.7780|||Damascus|GA
 n358702249|Saint Mathews Church|31.8195|-84.4592|||Dawson|GA
 n358702260|Saint Matthews Church|31.0206|-84.9656|||Donalsonville|GA
-n358702263|Saint Matthews Baptist Church|31.3232|-84.3773|baptist||Newton|GA
+n358702263|Saint Matthews Baptist Church|31.3232|-84.3773|baptist|3290 Elmodel Hwy|Newton|GA|39870|(229) 734-9106
 n358702266|Saint Mathis Missionary Baptist Church|31.4640|-84.9763|baptist|3120 Simmons Road|Blakely|GA
 n358702302|Saint Paul's Methodist Church|31.4354|-84.7299|methodist||Arlington|GA
-n358702305|Saint Paul Missionary Baptist Church|31.5041|-84.4410|baptist||Leary|GA
-n358702307|Saint Pauls Baptist Church|31.5750|-84.0835|baptist|2605 Sylvester Highway|Albany|GA
+n358702305|Saint Paul Missionary Baptist Church|31.5041|-84.4410|baptist|St Paul Cemetery|Leary|GA|39862|(229) 792-6494
+n358702307|Saint Pauls Baptist Church|31.5750|-84.0835|baptist|2605 Sylvester Highway|Albany|GA|31705|(229) 435-1132
 n358702352|Saint Pauls Church|31.2285|-84.5688|||Damascus|GA
 n358702360|Saint Pauls Church|31.3330|-84.9609|||Blakely|GA
 n358702379|St Paul AME Church|31.9332|-84.3467|methodist||Smithville|GA
@@ -256,19 +256,19 @@ n358702562|Saint Stephens Church|31.5805|-84.1241|||Albany|GA
 n358702565|Saint Stephens Church|31.6591|-84.0794|||Albany|GA
 n358702632|Salem Church|31.0793|-84.3816|||Bainbridge|GA
 n358702638|Salem Church|31.2773|-84.7372|||Damascus|GA
-n358702656|Salem Baptist Church|31.5618|-84.7130|baptist||Edison|GA
+n358702656|Salem Baptist Church|31.5618|-84.7130|baptist|17912 GA-37|Edison|GA|39846
 n358702666|Salem Methodist Church|31.8016|-84.3323|methodist||Bronwood|GA
 n358702813|Sand Hill Church|31.8494|-84.5269|||Dawson|GA
-n358702850|Sanders Gift Church|31.7521|-84.3685|||Dawson|GA
-n358702960|Sardis Church|31.7824|-84.4363|||Dawson|GA
+n358702850|Sanders Gift Church|31.7521|-84.3685||2317 Sellers Rd|Dawson|GA|39842|(229) 698-3811|http://www.sanders.com
+n358702960|Sardis Church|31.7824|-84.4363|baptist|846 Summitt Dr NE|Dawson|GA|39842|(229) 995-3182|https://sardismbc.net
 n358702963|Sardis Baptist Church|31.8446|-84.4881|baptist||Dawson|GA
 n358703101|Sawhatchee Church|31.2757|-84.9909|||Blakely|GA
 n358703135|Scienceville Church|31.9526|-84.8683|||Lumpkin|GA
 n358703211|Second Belmont Church|31.3381|-84.4733|||Newton|GA
-n358703213|Second Bethesda Missionary Baptist Church|31.4845|-84.2304|baptist||Albany|GA
+n358703213|Second Bethesda Missionary Baptist Church|31.4845|-84.2304|baptist|6411 Newton Rd|Albany|GA|31721|(229) 435-2879|http://www.churchfinder.com/churches/ga/albany/second-bethesda-baptist-church
 n358703327|Shady Grove Church|31.3596|-84.6799|||Damascus|GA
-n358703339|Shady Grove Missionary Baptist Church|31.7676|-84.1446|baptist||Leesburg|GA
-n358703346|Shady Grove Church|31.9526|-84.1543|||Leslie|GA
+n358703339|Shady Grove Missionary Baptist Church|31.7676|-84.1446|baptist|714 GA-195|Leesburg|GA|31763|(229) 759-6924
+n358703346|Shady Grove Church|31.9526|-84.1543|baptist|1658 Hooks Mill Rd|Leslie|GA|31764|(229) 874-6672
 n358703447|Sharon Methodist Church|31.9072|-84.8907|methodist||Cuthbert|GA
 n358703623|Shiloh Church|31.0507|-84.6561|||Bainbridge|GA
 n358703627|Shiloh M.B. Church|31.1984|-84.8236|||Colquitt|GA
@@ -278,16 +278,16 @@ n358703642|Shiloh Church|31.9557|-84.0493|||Leslie|GA
 n358703865|Shorter Chapel|31.7341|-84.9496|||Coleman|GA
 n358704505|South Mount Zion Church|31.1526|-84.8600|||Colquitt|GA
 n358704571|Southside Church|31.2247|-84.2065|||Camilla|GA
-n358704703|Spring Creek Church|31.5308|-84.4894|||Leary|GA
+n358704703|Spring Creek Church|31.5308|-84.4894||3538 GA-55|Leary|GA|39862|(229) 792-6820
 n358704757|Spring Hill Free Will Baptist Church|31.3517|-84.0269|baptist||Sale City|GA
 n358704766|Spring Hill Church|31.6775|-84.1440|||Albany|GA
-n358704864|Springfield Baptist Church|31.1452|-84.9415|baptist||Donalsonville|GA
+n358704864|Springfield Baptist Church|31.1452|-84.9415|baptist|6677 GA-39|Donalsonville|GA|39861|(229) 793-4432|https://www.springfieldbaptistjakinga.org/
 n358704866|Springfield Baptist Church|31.1914|-84.5075|baptist|6373 Springfield Church Road||GA
-n358705507|Sunnyside Church|31.5696|-84.0938|||Albany|GA
+n358705507|Sunnyside Church|31.5696|-84.0938|baptist|320 S Mock Rd|Albany|GA|31705|(229) 432-2334|http://sunnysidebaptistchurch.com
 n358705942|Tennelle Chapel|31.5046|-84.7233|||Edison|GA
 n358706085|Thomas Grove Church|31.4722|-84.7437|||Arlington|GA
 n358706167|Thompson Church|31.1416|-84.6961|||Colquitt|GA
-n358706237|Thundering Springs Church|31.6738|-84.0685|||Albany|GA
+n358706237|Thundering Springs Church|31.6738|-84.0685|baptist|190 Thundering Springs Rd|Albany|GA|31763|(229) 436-2959
 n358706423|Travelers Rest Free Will Baptist Church|31.3168|-84.4408|baptist||Newton|GA
 n358706582|Trinity United Methodist Church|31.7960|-84.6936|methodist||Cuthbert|GA
 n358706744|Turner Chapel AME Church|31.8860|-84.5814|methodist||Dawson|GA
@@ -298,7 +298,7 @@ n358707194|Union Hill Primitive Baptist Church|31.0183|-84.2017|baptist||Cairo|G
 n358707200|Union Hill Church|31.0509|-84.1295|||Meigs|GA
 n358707216|Union Hill Church|31.7141|-84.6319|||Shellman|GA
 n358707328|Unity Church|31.0610|-84.7634|||Donalsonville|GA
-n358707621|Vilulah Baptist Church|31.6200|-84.8687|baptist||Coleman|GA
+n358707621|Vilulah Baptist Church|31.6200|-84.8687|baptist|809 Morgan Rd|Coleman|GA|39836|(229) 732-3593
 n358707625|Vilulah Church|31.6852|-84.7308|||Cuthbert|GA
 n358707630|Vincent United Methodist Church|31.5240|-84.8203|methodist||Edison|GA
 n358707652|Virgil Chapel|31.8158|-84.7846|||Cuthbert|GA
@@ -308,131 +308,131 @@ n358708337|Wesley Chapel|31.5974|-84.0171|||Albany|GA
 n358708778|White Corner Church|31.3521|-84.2849|||Newton|GA
 n358708840|White Pond Church|31.3370|-84.7961|||Damascus|GA
 n358708844|White Rock Church|31.1813|-84.0282|||Sale City|GA
-n358709216|Ebenezer Missionary Baptist Church|31.4603|-84.6046|baptist||Morgan|GA
+n358709216|Ebenezer Missionary Baptist Church|31.4603|-84.6046|baptist|170 Ebenezer Church Rd|Morgan|GA|39813|(229) 308-4504
 n358709260|Willis Grove Church|31.3450|-84.7883|||Damascus|GA
-n358709854|Zion Grove Missionary Baptist Church|31.2963|-84.2968|baptist||Newton|GA
+n358709854|Zion Grove Missionary Baptist Church|31.2963|-84.2968|baptist|7470 River Rd|Newton|GA|31730|(229) 336-8776|https://zion-grove-missionary-baptist-church.hub.biz/
 n358709886|Zion Hill Church|31.3421|-84.1046|||Baconton|GA
 n358709890|Zion Hill Church|31.3805|-84.7019|||Arlington|GA
-n358709894|Zion Hill Church|31.7160|-84.4518|||Dawson|GA
+n358709894|Zion Hill Church|31.7160|-84.4518|baptist|3470 Herod Hwy|Dawson|GA|39842|(229) 995-6209
 n358709979|Zion Rock Church|31.6685|-84.7082|||Cuthbert|GA
 n358720384|Williams Spring Church|31.4980|-84.1102|||Putney|GA
 n358720440|Wooten Church|31.7371|-84.1719|||Leesburg|GA
 n358720492|Saint James Baptist Church|31.3799|-84.1598|baptist|144 Martin Luther King Jr Drive Northeast|Baconton|GA|31716|(229) 787-5334|https://www.stjamesmbc.com/
-n358722118|Arlington Baptist Church|31.4367|-84.7241|baptist||Arlington|GA
+n358722118|Arlington Baptist Church|31.4367|-84.7241|baptist|17382 Highland Ave S|Arlington|GA|39813|(229) 725-4991|http://www.arlingtonbaptistgeorgia.com/
 n358722143|Dickey Presbyterian Church|31.5538|-84.6625|presbyterian||Morgan|GA
-n358722146|Edison Baptist Church|31.5585|-84.7396|baptist||Edison|GA
+n358722146|Edison Baptist Church|31.5585|-84.7396|baptist|19530 Hartford St|Edison|GA|39846|(229) 835-2448|http://www.enonbaptistchurch.org/
 n358722152|Faith Holiness Church|31.5130|-84.7313|pentecostal||Edison|GA
-n358722157|Leary Baptist Church|31.4891|-84.5146|baptist||Leary|GA
+n358722157|Leary Baptist Church|31.4891|-84.5146|baptist|4530 Depot St N|Leary|GA|39862|(229) 792-0259|https://learybc.wordpress.com
 n358722169|Morgan Baptist Church|31.5377|-84.5469|baptist||Morgan|GA
 n358722176|Morgan Methodist Church|31.5373|-84.5966|methodist||Morgan|GA
 n358722193|Pilgrims Rest Church|31.6129|-84.6046|||Morgan|GA
 n358722199|Saint Marks Church|31.5663|-84.6549|||Morgan|GA
-n358722203|Saint Maryland Church|31.5055|-84.5245|||Leary|GA
+n358722203|Saint Maryland Church|31.5055|-84.5245|baptist|5874 GA-37|Leary|GA|39862|(229) 792-6465|https://smbcleary.org/contact.html
 n358722321|Church of Christ|31.0954|-84.7044|churchofchrist||Colquitt|GA
-n358722330|First Baptist Church|31.1735|-84.7291|baptist||Colquitt|GA
+n358722330|First Baptist Church|31.1735|-84.7291|baptist|351 E Pine St|Colquitt|GA|39837|(229) 758-3576|http://www.firstbaptistchurchcolquitt.com
 n358722345|Hopewell Church|31.0719|-84.8776|||Donalsonville|GA
-n358722354|Macedonia Free Will Baptist Church|31.2503|-84.6602|baptist||Damascus|GA
-n358722650|Bellview Free Will Baptist Church|31.1574|-84.5991|baptist||Colquitt|GA
-n358722663|Colquitt United Methodist Church|31.1718|-84.7273|methodist||Colquitt|GA
-n358722967|Arlington Methodist Episcopal Church|31.4391|-84.7274|methodist||Arlington|GA
+n358722354|Macedonia Free Will Baptist Church|31.2503|-84.6602|baptist|30 Phillips Rd|Damascus|GA|39837
+n358722650|Bellview Free Will Baptist Church|31.1574|-84.5991|baptist|2018 Bellview Rd|Colquitt|GA|39837|(229) 758-2087|http://www.colquitt-georgia.com
+n358722663|Colquitt United Methodist Church|31.1718|-84.7273|methodist|453 Main St|Colquitt|GA|39837|(229) 758-3532|http://www.colquittumc.org/
+n358722967|Arlington Methodist Episcopal Church|31.4391|-84.7274|methodist||Arlington|GA|39813|(229) 725-4241|http://www.umc.org
 n358722971|Gethsemane F.W.B. Church|31.4404|-84.7300|baptist||Arlington|GA
 n358743712|Antioch Free Will Baptist Church|31.0449|-84.8732|baptist||Donalsonville|GA
-n358743718|Church of God|31.0666|-84.8785|pentecostal||Donalsonville|GA
+n358743718|Church of God|31.0666|-84.8785|pentecostal|5060 GA-91|Donalsonville|GA|39845|(229) 524-2587|https://www.donalsonvillega.org
 n358743725|Donalsonville Free Will Baptist Church|31.0460|-84.8808|baptist||Donalsonville|GA
 n358743734|First Assembly of God Church|31.0480|-84.8791|pentecostal||Donalsonville|GA
-n358743737|First Baptist Church|31.0379|-84.8806|baptist||Donalsonville|GA
-n358743744|First Presbyterian Church|31.0402|-84.8795|presbyterian||Donalsonville|GA
+n358743737|First Baptist Church|31.0379|-84.8806|baptist|409 S Woolfork Ave|Donalsonville|GA|39845|(229) 524-2166|http://www.fbcdonalsonville.com/
+n358743744|First Presbyterian Church|31.0402|-84.8795|presbyterian|300 S Tennille Ave|Donalsonville|GA|39845|(229) 524-5138|https://www.flintriverpresbytery.org
 n358743747|Friendship United Methodist Church|31.0402|-84.8806|methodist||Donalsonville|GA
 n358743754|Iron City Baptist Church|31.0150|-84.8090|baptist||Donalsonville|GA
 n358743761|Live Oak African Methodist Episcopal Church|31.0446|-84.8778|methodist||Donalsonville|GA
-n358743766|Macedonia Baptist Church|31.0424|-84.8755|baptist||Donalsonville|GA
+n358743766|Macedonia Baptist Church|31.0424|-84.8755|baptist|221 N Dowling Ave|Donalsonville|GA|39845|(229) 524-2818|https://macedonia-missionary-baptist-church-ga-2.hub.biz
 n358743799|Warrens Temple Church of God in Christ|31.0455|-84.8730|pentecostal||Donalsonville|GA
 n358744031|Saint Paul Missionary Baptist Church|31.0312|-84.3101|baptist||Cairo|GA
 n358744732|Assembly of God Church|31.3065|-84.4032|pentecostal||Newton|GA
 n358744739|Bethany Baptist Church|31.3088|-84.5987|baptist||Damascus|GA
 n358744742|Elmodel Church|31.3462|-84.4724|||Newton|GA
 n358744746|Macedonia Baptist Church|31.3971|-84.5389|baptist||Leary|GA
-n358744748|Milford Baptist Church|31.3848|-84.5440|baptist||Leary|GA
+n358744748|Milford Baptist Church|31.3848|-84.5440|baptist|1438 Millford Church Rd|Leary|GA|39862||https://milfordbaptistchurch.com
 n358744757|Newton Church|31.3168|-84.3542|||Newton|GA
-n358744761|Patmos Free Will Baptist Church|31.3764|-84.5656|baptist||Leary|GA
+n358744761|Patmos Free Will Baptist Church|31.3764|-84.5656|baptist|1165 GA-216|Leary|GA|39862
 n358746381|Arno Church|31.2330|-84.0332|||Sale City|GA
-n358746385|Bethel African Methodist Episcopal Church|31.1321|-84.1563|methodist||Pelham|GA
+n358746385|Bethel African Methodist Episcopal Church|31.1321|-84.1563|methodist|223 Cooper St NW|Pelham|GA|31779|(229) 294-9640|https://www.ame-church.com/
 n358746392|Branchville United Methodist Church|31.1429|-84.3200|methodist||Camilla|GA
-n358746397|Camilla Methodist Church|31.2300|-84.2092|methodist||Camilla|GA
+n358746397|Camilla Methodist Church|31.2300|-84.2092|methodist|39 S Harney St|Camilla|GA|31730|(229) 336-0301|http://www.camillaumc.com/
 n358746407|Church of Christ|31.2382|-84.2038|churchofchrist||Camilla|GA
 n358746409|Church of God Holiness|31.1236|-84.1499|pentecostal||Pelham|GA
 n358746416|East Pelham Missionary Baptist Church|31.1231|-84.1477|baptist||Pelham|GA
-n358746419|First Baptist Church|31.1255|-84.1555|baptist||Pelham|GA
-n358746422|First Baptist Church|31.2308|-84.2074|baptist||Camilla|GA
+n358746419|First Baptist Church|31.1255|-84.1555|baptist|177 Church St SW|Pelham|GA|31779|(229) 294-8073|http://www.pelhamfbc.org/
+n358746422|First Baptist Church|31.2308|-84.2074|baptist|27 E Broad St|Camilla|GA|31730|(229) 336-0271|http://fbcamilla.net/
 n358746434|Father's Home Freewill Baptist Church|31.1134|-84.3739|baptist|||GA
 n358746438|Friendship Church|31.2346|-84.2265|||Camilla|GA
 n358746441|Greenwood Freewill Baptist Church|31.1968|-84.3396|baptist||Camilla|GA
-n358746443|Hand Memorial United Methodist Church|31.1277|-84.1571|methodist||Pelham|GA|31779
-n358746449|Hopeful Baptist Church|31.1684|-84.3925|baptist||Newton|GA
+n358746443|Hand Memorial United Methodist Church|31.1277|-84.1571|methodist|266 Hand Ave W|Pelham|GA|31779|(229) 294-8390|http://www.handmemorial.com/
+n358746449|Hopeful Baptist Church|31.1684|-84.3925|baptist|2655 GA-97|Newton|GA|31730|(229) 294-4779|http://hopefulbaptist.com
 n358746451|Mt. Bethany Church of God in Unity|31.1348|-84.1506|baptist||Pelham|GA
 n358746467|Mothers Memorial Presbyterian Church|31.1271|-84.1546|presbyterian||Pelham|GA
-n358746471|Pebble City Baptist Church|31.2476|-84.0770|baptist||Sale City|GA
-n358746477|Pleasant Grove Missionary Baptist Church|31.1366|-84.1560|baptist||Pelham|GA
-n358746483|Saint Peters African Methodist Episcopal Church|31.2291|-84.2032|methodist||Camilla|GA
-n358746495|Summerhill Missionary Baptist Church|31.1333|-84.1562|baptist||Pelham|GA
+n358746471|Pebble City Baptist Church|31.2476|-84.0770|baptist|6108 Old GA Highway 3|Sale City|GA|31730
+n358746477|Pleasant Grove Missionary Baptist Church|31.1366|-84.1560|baptist|418 Love St NW|Pelham|GA|31779|(229) 294-8975|http://pleasantgrovebc.com
+n358746483|Saint Peters African Methodist Episcopal Church|31.2291|-84.2032|methodist|165 E Stephens St|Camilla|GA|31730|(229) 336-8888
+n358746495|Summerhill Missionary Baptist Church|31.1333|-84.1562|baptist|301 Love St NW|Pelham|GA|31779|(229) 294-4290|https://summerhill-baptist-church-ga.hub.biz
 n358746502|Union Baptist Church|31.2380|-84.2066|baptist||Camilla|GA
 n358746712|Meigs Methodist Church|31.0711|-84.0887|methodist||Meigs|GA
-n358746816|Saint Beulah Primitive Baptist Church|31.0668|-84.0849|baptist||Meigs|GA
+n358746816|Saint Beulah Primitive Baptist Church|31.0668|-84.0849|baptist|3048 Vine St|Meigs|GA|31765|(229) 683-3393
 n358748648|Mount Moriah Number 2 Church|31.4863|-84.1160|||Putney|GA
 n358749208|New Messiah Church|31.0055|-84.5091|||Bainbridge|GA
 n358749292|County Line Missionary Baptist Church|31.7243|-84.3321|baptist||Dawson|GA
 n358749308|Church of God|31.7782|-84.4430|pentecostal||Dawson|GA
 n358749318|Dawson Church of Christ|31.7721|-84.4441|churchofchrist||Dawson|GA
-n358749321|Dawson Methodist Church|31.7757|-84.4449|methodist||Dawson|GA
-n358749337|Episcopal Church of the Holy Spirit|31.7666|-84.4323|episcopal||Dawson|GA
-n358749340|First Assembly of God Church|31.7774|-84.4457|pentecostal||Dawson|GA
-n358749344|First Baptist Church|31.7760|-84.4438|baptist||Dawson|GA
+n358749321|Dawson Methodist Church|31.7757|-84.4449|methodist|306 Stonewall St NE|Dawson|GA|39842|(229) 995-2316|https://dawson-united-methodist-church.hub.biz/
+n358749337|Episcopal Church of the Holy Spirit|31.7666|-84.4323|episcopal|1170 Georgia Ave SE|Dawson|GA|39842|(229) 995-4729|http://holyspiritdawson.georgiaepiscopal.org/
+n358749340|First Assembly of God Church|31.7774|-84.4457|pentecostal|485 Stonewall St NE|Dawson|GA|39842|(229) 995-3388|http://www.ag.org
+n358749344|First Baptist Church|31.7760|-84.4438|baptist|309 Church St NE|Dawson|GA|39842|(229) 995-5817|http://firstbaptistdawson.org/
 n358749360|Herdod Baptist Church|31.7001|-84.4421|baptist||Dawson|GA
 n358749425|Pleasant Hill Presbyterian Church|31.8763|-84.4052|presbyterian||Bronwood|GA
-n358749428|Presbyterian Church of Dawson|31.7743|-84.4460|presbyterian||Dawson|GA
-n358749431|Raines Memorial Baptist Church|31.7799|-84.4444|baptist||Dawson|GA
+n358749428|Presbyterian Church of Dawson|31.7743|-84.4460|presbyterian|195 Stonewall St NE|Dawson|GA|39842|(229) 995-5481
+n358749431|Raines Memorial Baptist Church|31.7799|-84.4444|baptist|577 Orange St NE|Dawson|GA|39842|(229) 995-2636|https://linktr.ee/rainesbaptistchurch
 n358749481|Bethel Church|31.8249|-84.8897|||Cuthbert|GA
-n358749488|Carnegie Baptist Church|31.6429|-84.7771|baptist||Cuthbert|GA
+n358749488|Carnegie Baptist Church|31.6429|-84.7771|baptist|8 Eleven Bridges Rd|Cuthbert|GA|39840|(229) 310-1433
 n358749495|Cuthbert Presbyterian Church|31.7738|-84.7919|presbyterian||Cuthbert|GA
-n358749498|Cuthbert United Methodist Church|31.7736|-84.7910|methodist||Cuthbert|GA
-n358749507|Faith Baptist Church|31.7691|-84.7855|baptist||Cuthbert|GA
+n358749498|Cuthbert United Methodist Church|31.7736|-84.7910|methodist|187 Lumpkin St|Cuthbert|GA|39840|(229) 732-2071
+n358749507|Faith Baptist Church|31.7691|-84.7855|baptist||Cuthbert|GA||(229) 732-3829
 n358749511|Shellman Methodist Church|31.7580|-84.6158|methodist||Shellman|GA
-n358749514|First Baptist Church of Cuthbert|31.7724|-84.7935|baptist||Cuthbert|GA
+n358749514|First Baptist Church of Cuthbert|31.7724|-84.7935|baptist|567 College St|Cuthbert|GA|39840|(229) 732-2801|http://Cuthbertfbc.org/
 n358749565|Springvale Methodist Church|31.8280|-84.8805|methodist||Cuthbert|GA
-n358749626|Bluffton Baptist Church|31.5208|-84.8680|baptist|105 Broad Street|Blakely|GA
-n358749752|Arms of Faith Missionary Baptist Church|31.4142|-84.8398|baptist||Blakely|GA
+n358749626|Bluffton Baptist Church|31.5208|-84.8680|baptist|105 Broad Street|Blakely|GA|39824|(229) 641-2005
+n358749752|Arms of Faith Missionary Baptist Church|31.4142|-84.8398|baptist|2878 Bancroft Rd|Blakely|GA|39823|(229) 723-4574|http://WWW.ARMSOFFAITH.ORG/
 n358749763|Calvary Baptist Church|31.3611|-84.9275|baptist||Blakely|GA
 n358749766|Centerville Methodist Church|31.2745|-84.8960|methodist||Blakely|GA
 n358749770|Church of Christ|31.3746|-84.9346|churchofchrist||Blakely|GA
-n358749773|Church of God|31.3595|-84.9362|pentecostal||Blakely|GA
-n358749777|Church Street Church of Christ|31.3916|-84.9360|churchofchrist||Blakely|GA
+n358749773|Church of God|31.3595|-84.9362|pentecostal|21862 Lucile Rd|Blakely|GA|39823|(229) 309-0058
+n358749777|Church Street Church of Christ|31.3916|-84.9360|churchofchrist|1735 N Church St|Blakely|GA|39823|(229) 723-3176|http://www.churchfinder.com/churches/ga/blakely/church-street-church-christ
 n358749807|First Assembly of God Church|31.3760|-84.9324|pentecostal||Blakely|GA
 n358749810|First Baptist Church|31.0901|-84.9782|baptist||Donalsonville|GA
-n358749814|First Baptist Church|31.3774|-84.9358|baptist||Blakely|GA
-n358749817|First Free Will Baptist Church|31.3727|-84.9360|baptist||Blakely|GA
-n358749820|First United Methodist Church|31.3799|-84.9377|methodist||Blakely|GA
-n358749835|Hentown Church of Christ|31.2727|-84.8433|churchofchrist||Blakely|GA
-n358749851|Holy Family Catholic Church|31.3841|-84.9330|catholic||Blakely|GA
-n358749854|Holy Trinity Episcopal Church|31.3793|-84.9360|episcopal||Blakely|GA
+n358749814|First Baptist Church|31.3774|-84.9358|baptist|790 S Church St|Blakely|GA|39823|(229) 723-3448|https://youtube.com/@fbcblakely
+n358749817|First Free Will Baptist Church|31.3727|-84.9360|baptist|472 S Church St|Blakely|GA|39823|(229) 723-5685|http://www.garbc.org
+n358749820|First United Methodist Church|31.3799|-84.9377|methodist|397 College St|Blakely|GA|39823|(229) 723-3069|http://blakleyfirst.org/
+n358749835|Hentown Church of Christ|31.2727|-84.8433|churchofchrist|2155 Cooper Loop|Blakely|GA|39823|(229) 723-0822|http://www.church-of-christ.org
+n358749851|Holy Family Catholic Church|31.3841|-84.9330|catholic|519 Arlington Ave|Blakely|GA|39823|(229) 723-3339|http://holyfamilyblakely.diosav.net/
+n358749854|Holy Trinity Episcopal Church|31.3793|-84.9360|episcopal|501 College St|Blakely|GA|39823|(229) 723-3971|http://holytrinityblakely.georgiaepiscopal.org/
 n358749857|Jakin Church of God|31.0944|-84.9914|pentecostal||Donalsonville|GA
 n358749860|Jakin United Methodist Church|31.0952|-84.9799|methodist||Donalsonville|GA
 n358749873|Macedonia Church|31.4024|-84.9644|||Blakely|GA
 n358749875|Macedonia Church|31.4377|-84.9458|||Blakely|GA
-n358749886|Mount Olive Baptist Church|31.3866|-84.9355|baptist||Blakely|GA
+n358749886|Mount Olive Baptist Church|31.3866|-84.9355|baptist|1416 N Church St|Blakely|GA|39823|(229) 723-6259
 n358749896|Old Damascus Church|31.3101|-84.7338|||Damascus|GA
 n358749907|Southside Baptist Church|31.3651|-84.9363|baptist||Blakely|GA
-n358749916|Wesley Chapel African Methodist Episcopal Church|31.3846|-84.9363|methodist||Blakely|GA
-n358749918|Westview United Methodist Church|31.3816|-84.9488|methodist||Blakely|GA
+n358749916|Wesley Chapel African Methodist Episcopal Church|31.3846|-84.9363|methodist|1275 N Church St|Blakely|GA|39823|(229) 723-3688|http://www.churchangel.com/church/Wesley-Chapel-Ame-Church-55539.htm
+n358749918|Westview United Methodist Church|31.3816|-84.9488|methodist|82 Westview Dr|Blakely|GA|39823|(229) 723-3465|http://umc.org
 n358749922|White Plains Free Will Baptist Church|31.2463|-84.9194|baptist||Blakely|GA
 n358750146|Saint Mark Missionary Baptist Church|31.9816|-84.6232|baptist||Preston|GA
 n358750155|Weston Baptist Church|31.9742|-84.6098|baptist||Preston|GA
-n358755480|Antioch Baptist Church|31.7727|-84.7874|baptist||Cuthbert|GA
-n358755484|Friendship Baptist Church|31.7738|-84.7952|baptist||Cuthbert|GA
-n358755487|New Beginning Holiness Church|31.7649|-84.7999|pentecostal||Cuthbert|GA
-n358760950|Morris Baptist Church|31.7954|-84.9471|baptist||Cuthbert|GA
+n358755480|Antioch Baptist Church|31.7727|-84.7874|baptist|82 E Church St|Cuthbert|GA|39840|(229) 732-6888|https://www.antiochbaptistchurch.us
+n358755484|Friendship Baptist Church|31.7738|-84.7952|baptist|57 W Church St|Cuthbert|GA|39840|(229) 732-6042
+n358755487|New Beginning Holiness Church|31.7649|-84.7999|pentecostal|329 4th St|Cuthbert|GA|39840|(229) 732-5531
+n358760950|Morris Baptist Church|31.7954|-84.9471|baptist||Cuthbert|GA|||http://www.morrisstreetbaptist.org/
 n358760962|Union United Methodist Church|31.8757|-84.9378|methodist||Cuthbert|GA
 n358767419|Allen Chapel|31.2273|-84.9820|||Blakely|GA
-n358767510|Antioch Baptist Church|31.4806|-84.0184|baptist||Albany|GA
+n358767510|Antioch Baptist Church|31.4806|-84.0184|baptist|3512 Moultrie Rd|Albany|GA|31705|(229) 439-7262|http://www.abcw.org
 n358767957|Bethany United Methodist Church|31.1703|-84.2340|methodist||Camilla|GA
 n358768032|Bethel Primitive Baptist Church|31.1812|-84.9653|baptist||Blakely|GA
 n358768041|Bethel Church|31.8279|-84.3594|||Bronwood|GA
@@ -440,86 +440,381 @@ n358768171|Bethel Church|31.3042|-84.2473||8825 River Road|Hopeful|GA
 n358768236|Bethlehem Church|31.2518|-84.9613|||Blakely|GA
 n358768247|Bethlehem Free Will Baptist Church|31.6376|-84.6061|baptist||Morgan|GA
 n358768764|Calvary Church|31.2327|-84.9927|||Blakely|GA
-n358768770|Calvary Church|31.7743|-84.4624|||Dawson|GA
-n358769282|Colomokee Baptist Church|31.4618|-84.8878|baptist||Blakely|GA
+n358768770|Calvary Church|31.7743|-84.4624|baptist|674 W Lee St|Dawson|GA|39842|(229) 995-2377|http://www.calvarydawson.org/
+n358769282|Colomokee Baptist Church|31.4618|-84.8878|baptist|2222 Kolomoki Church Rd|Blakely|GA|39823|(229) 723-3674|https://www.colomokeebaptist.church/
 n358769292|Mount Zion Christian Fellowship Church (closed)|31.1871|-84.6899|||Colquitt|GA
-n358769363|Cook's Union United Methodist Church|31.1655|-84.5796|methodist||Colquitt|GA
+n358769363|Cook's Union United Methodist Church|31.1655|-84.5796|methodist|2271 Bellview Rd|Colquitt|GA|39837|(229) 220-7123
 n358769407|Cordray Church|31.5911|-84.5219|||Morgan|GA
 n358769469|County Line Church|31.2950|-84.6399|||Damascus|GA
-n358769599|Cuba Church|31.3013|-84.8635|||Blakely|GA
-n358769636|Damascus Baptist Church|31.7302|-84.7488|baptist||Cuthbert|GA
+n358769599|Cuba Church|31.3013|-84.8635|presbyterian|2554 Cuba Rd|Blakely|GA|39823|(229) 308-0882
+n358769636|Damascus Baptist Church|31.7302|-84.7488|baptist|2909 Fountain Bridge Rd|Cuthbert|GA|39840|(229) 732-5406
 n358770220|Enterprise Free Will Baptist Church|31.4201|-84.9625|baptist||Blakely|GA
 n358770224|Enterprise Baptist Church|31.5776|-84.8334|baptist||Edison|GA
 n358770301|Evergreen Baptist Church|31.1974|-84.2847|baptist||Camilla|GA
-n358770480|Flat Creek Baptist Church|31.2158|-84.8737|baptist||Blakely|GA
-n358770685|Friendship Church|31.2319|-84.1701|||Camilla|GA
-n358770687|Friendship Missionary Baptist Church|31.3600|-84.9993|baptist||Blakely|GA
+n358770480|Flat Creek Baptist Church|31.2158|-84.8737|baptist|1616 Three Notch Rd|Blakely|GA|39823|(229) 254-5060|https://www.flatcreekchurch.com/contact-us.html
+n358770685|Friendship Church|31.2319|-84.1701|baptist|4798 GA-37|Camilla|GA|31730|(229) 336-5791
+n358770687|Friendship Missionary Baptist Church|31.3600|-84.9993|baptist|2034 Luke Station Rd|Blakely|GA|39823|(229) 723-9523
 n358770690|Friendship Baptist Church|31.6863|-84.6212|baptist||Shellman|GA
 n358770693|Friendship Baptist Church|31.7046|-84.5372|baptist||Dawson|GA
 n358774590|Albany Seventh Day Adventist Church|31.5949|-84.1632|adventist||Albany|GA
-n358774597|Arcadia Baptist Church|31.5941|-84.1535|baptist||Albany|GA
+n358774597|Arcadia Baptist Church|31.5941|-84.1535|baptist|1214 N Jackson St|Albany|GA|31701|(229) 435-7600|https://arcadia-baptist-church.hub.biz/
 n358774600|Litman Cathedral|31.5730|-84.1791||1124 West Whitney Avenue|Albany|GA
-n358774602|Beacon Church|31.5110|-84.2029|||Albany|GA
+n358774602|Beacon Church|31.5110|-84.2029|baptist|5818 Newton Rd|Albany|GA|31721|(229) 435-2394|http://beaconbaptistalbany.wordpress.com
 n358774604|Berean Church|31.5793|-84.0521|||Albany|GA
 n358774610|Bethel Church|31.4691|-84.1307|||Putney|GA
-n358774613|Beulah Baptist Church|31.5666|-84.1555|baptist||Albany|GA
+n358774613|Beulah Baptist Church|31.5666|-84.1555|baptist|802 S Jefferson St|Albany|GA|31701|(229) 436-0920|http://www.beulahmbc.org/
 n358774619|Byne Memorial Baptist Church|31.5863|-84.1541|baptist||Albany|GA
 n358774623|C K Smith Memorial Presbyterian Church|31.5710|-84.1591|presbyterian||Albany|GA
 n358774652|East Albany Baptist Church|31.5777|-84.1407|baptist||Albany|GA
 n358774654|Eight Avenue Church of God|31.5967|-84.1756|pentecostal||Albany|GA
 n358774658|Eureka Baptist Church|31.5730|-84.1538|baptist||Albany|GA
-n358774660|Eureka Church|31.5135|-84.1675|||Albany|GA
-n358774669|Friendship Baptist Church|31.5775|-84.1569|baptist||Albany|GA
-n358774676|First Baptist Church of Putney GA|31.4755|-84.1271|baptist|1125 Antioch Road|Albany|GA|31705
+n358774660|Eureka Church|31.5135|-84.1675|baptist|1201 Lily Pond Rd|Albany|GA|31701|(229) 435-8991|http://eurekabaptistchurch.com
+n358774669|Friendship Baptist Church|31.5775|-84.1569|baptist|400 Pine Ave|Albany|GA|31701|(229) 436-1284|http://www.nationalbaptist.com/Index.cfm
+n358774676|First Baptist Church of Putney GA|31.4755|-84.1271|baptist|1125 Antioch Road|Albany|GA|31705|(229) 436-5101|http://www.fbcputney.com/
 n358774678|First Christian Church|31.5855|-84.1735|disciples||Albany|GA
 n358774681|First Church of Christ Scientist|31.5918|-84.1588|||Albany|GA
 n358774683|First Church of God in Christ|31.5705|-84.1591|pentecostal||Albany|GA
-n358774686|First Church of the Nazarene|31.5105|-84.1166|nazarene||Albany|GA
+n358774686|First Church of the Nazarene|31.5105|-84.1166|nazarene|1411 Liberty Expy SE|Albany|GA|31705|(470) 497-8266|http://www.nazarene.org/
 n358774701|Friendship Baptist Church|31.5768|-84.1663|baptist||Albany|GA
 n358774704|Gillionville Baptist Church|31.5851|-84.2796|baptist|4614 Gillionville Road|Albany|GA|31721|(229) 435-9738|http://www.gbchurch.net/
 n358774706|Grants Chapel Christian Methodist Episcopal Church|31.5630|-84.1599|methodist||Albany|GA
-n358774710|Greater Cutliff Grove Missionary Baptist Church|31.5774|-84.1702|baptist||Albany|GA
+n358774710|Greater Cutliff Grove Missionary Baptist Church|31.5774|-84.1702|baptist|835 W Broad Ave|Albany|GA|31701|(229) 435-0060|https://www.cutliffgrove.org
 n358774713|Hebrew Baptist Church|31.5688|-84.1555|baptist||Albany|GA
-n358774720|Agape Christian Worship Center|31.5188|-84.1606|||Albany|GA
-n358774723|Lakeside Church|31.6177|-84.1599|||Albany|GA
+n358774720|Agape Christian Worship Center|31.5188|-84.1606||3210 Martin Luther King Jr Dr|Albany|GA|31701|(229) 432-2897|http://www.agapealbany.org/
+n358774723|Lakeside Church|31.6177|-84.1599|baptist|2806 N Jefferson St|Albany|GA|31701|(229) 432-6191|http://lakesidealbany.com/vbs
 n358774727|Lutheran Church of our Savior|31.5893|-84.1763|lutheran||Albany|GA
 n358774756|Mount Moriah Baptist Church|31.5657|-84.1624|baptist||Albany|GA
-n358774760|Mount Olive Baptist Church|31.5661|-84.1603|baptist||Albany|GA
-n358774762|Mount Olive Baptist Church|31.5788|-84.1341|baptist||Albany|GA
+n358774760|Mount Olive Baptist Church|31.5661|-84.1603|baptist|506 Corn Ave|Albany|GA|31701|(229) 888-5958
+n358774762|Mount Olive Baptist Church|31.5788|-84.1341|baptist|302 Adkins St|Albany|GA|31705|(229) 435-9961
 n358774768|Mount Olive Primitive Baptist Church|31.5596|-84.1616|baptist||Albany|GA
-n358774771|Mount Pilgrim Baptist Church|31.5593|-84.1646|baptist||Albany|GA
+n358774771|Mount Pilgrim Baptist Church|31.5593|-84.1646|baptist|1501 Newton Rd|Albany|GA|31701|(229) 436-7476|http://mountpilgrimbaptistchurch.org/
 n358774773|Mount Zion First Baptist Church|31.5721|-84.1557|baptist||Albany|GA
 n358774776|New Testament Baptist Church|31.5832|-84.1624|baptist||Albany|GA
 n358774782|Northside Church of the Nazarene|31.5966|-84.1616|nazarene||Albany|GA
 n358774804|Radium Springs Baptist Church|31.5285|-84.1341|baptist||Albany|GA
-n358774824|Saint Teresa Roman Catholic Church|31.5835|-84.1549|catholic||Albany|GA
-n358774836|Shiloh Baptist Church|31.5727|-84.1557|baptist||Albany|GA
+n358774824|Saint Teresa Roman Catholic Church|31.5835|-84.1549|catholic|313 W Residence Ave|Albany|GA|31701|(315) 785-0740|https://stteresaschurch.org
+n358774836|Shiloh Baptist Church|31.5727|-84.1557|baptist|325 W Whitney Ave|Albany|GA|31701|(229) 435-3114|https://www.shilohbapt325albanyga.org/
 n358774853|Tabernacle Baptist Church|31.5988|-84.1616|baptist||Albany|GA
 n358774856|Thomas Memorial Church|31.5130|-84.2319|||Albany|GA
 n358774859|Trinity United Methodist Church|31.5782|-84.1388|methodist||Albany|GA
-n358774861|Victory Church|31.5716|-84.0630|||Albany|GA
+n358774861|Victory Church|31.5716|-84.0630|pentecostal|3250 Sylvester Rd|Albany|GA|31705|(229) 435-0900|https://www.victoryofalbany.com/
 n358774874|Westminster Presbyterian Church|31.5935|-84.1774|presbyterian||Albany|GA
 n5139898978|Saint Paul MB Church|31.0084|-84.6316|baptist||Bainbridge|GA
 n7314576733|Mount Calvary Freewill Baptist Church|31.2189|-84.5066|baptist||Newton|GA
 n7314607293|Cedar Grove Primitive Baptist Church|31.2568|-84.5793|baptist||Damascus|GA
 n7331140798|Union Baptist Church|31.5433|-84.6064|baptist||Morgan|GA
 n7444836741|Pleasant Hill Free Will Baptist Church|31.1598|-84.7515|baptist||Colquitt|GA
-n9038762867|Colquitt Assembly of God|31.1696|-84.7336|pentecostal||Colquitt|GA
+n9038762867|Colquitt Assembly of God|31.1696|-84.7336|pentecostal|107 W Crawford St|Colquitt|GA|39837|(229) 758-0316|http://www.churchfinder.com/churches/ga/colquitt/first-assembly-god
 n9193952830|Church of Praise|31.3007|-84.1805|||Camilla|GA
 n9531888375|Mount Ebel Baptist Church|31.4403|-84.7309|baptist||Arlington|GA
 n9560970114|Bible Way Church of Vada|31.0685|-84.4288|||Bainbridge|GA
 n9609187272|Union Primitive Baptist Church|31.7663|-84.4418|baptist||Dawson|GA
-n9620278225|Eureka Baptist Church|31.4807|-84.5091|baptist||Leary|GA
+n9620278225|Eureka Baptist Church|31.4807|-84.5091|baptist|3891 S Depot St|Leary|GA|39862|(229) 792-6596|https://www.clover.com/pay-widgets/27261e40-5e13-49e3-8bf2-c11ea315bfcf
 n9620374886|St. Maryland Baptist Church|31.5063|-84.5252|baptist||Leary|GA|||https://smbcleary.org/index.html
-n9673011079|Morgan Baptist Church|31.5377|-84.5970|baptist||Morgan|GA
-n9677769084|Mount Calvary Baptist Church|31.6309|-84.1924|baptist||Albany|GA
+n9673011079|Morgan Baptist Church|31.5377|-84.5970|baptist|119 Church St|Morgan|GA|39866|(229) 310-0062|http://morganbaptistchurch.com/
+n9677769084|Mount Calvary Baptist Church|31.6309|-84.1924|baptist|3137 Palmyra Rd|Albany|GA|31707|(229) 431-3116
 n9771392807|Eldorendo Holiness Church|31.1109|-84.6081|pentecostal||Colquitt|GA
-n9787606690|Zion Hope Baptist Church|31.7710|-84.1456|baptist||Leesburg|GA
-n9811591807|Meigs Mennonite Church|31.0869|-84.0738|mennonite||Meigs|GA
+n9787606690|Zion Hope Baptist Church|31.7710|-84.1456|baptist|426 Lumpkin Rd E|Leesburg|GA|31763|(229) 759-9721
+n9811591807|Meigs Mennonite Church|31.0869|-84.0738|mennonite|1860 Big Creek Rd|Meigs|GA|31765|(229) 683-3435
 n9893680164|Damascus Baptist Church|31.3009|-84.7190|baptist||Damascus|GA
 n9893682215|Damascus Methodist Church|31.3030|-84.7190|methodist||Damascus|GA
-n9894459154|Boykin Church of God|31.1044|-84.6823|pentecostal||Colquitt|GA
-n9896897430|First Pleasant Grove Church|31.3208|-84.3360|||Newton|GA
+n9894459154|Boykin Church of God|31.1044|-84.6823|pentecostal|50 Babcock Rd|Colquitt|GA|39837|(229) 400-5646
+n9896897430|First Pleasant Grove Church|31.3208|-84.3360||277 Main St|Newton|GA|39870|(229) 734-5986
+o100170450372736|Providence Church|31.6144|-84.2134||2504 Archwood Dr|Albany|GA|31707|(229) 888-8055|http://www.providence229.com
+o100751760898702|Berachah Fellowship Church|31.6164|-84.0351||1719 Cordele Rd|Albany|GA|31705|(229) 889-8100|http://www.berachahfellowshipchurch.org/
+o100973625821921|Edison United Methodist Church|31.5583|-84.7360|methodist|19315 Hartford St E|Edison|GA|39846|(229) 835-2686
+o101552597797014|Macedonia Baptist Church|31.8610|-84.1608|baptist|1079 GA Highway 377|Smithville|GA|31787|(229) 874-4556
+o103340892235440|Ebenezer Christian Center|31.5379|-84.1611||2325 S Madison St|Albany|GA|31701|(229) 439-1289
+o104781739664861|Abundant Life Fellowship Church|31.5792|-84.1061||214 E Rd|Albany|GA|31705|(229) 888-6379|https://abundant-life-fellowship-church-ga.hub.biz/
+o106693555016236|Hinsonton Baptist Church|31.1811|-84.0279|baptist|3026 White Church Rd|Meigs|GA|31765
+o108161909920700|Glorious Community Holiness Church Blakely Ga|31.3668|-84.9409|pentecostal||Blakely|GA
+o108369333450291|New Destiny Christian Church|31.5746|-84.1908||205 S Magnolia St|Albany|GA|31707|(229) 436-9399|https://www.timesunion.com/opinion/article/New-York-s-destiny-is-in-Albany...
+o110242810777626|Spirit Filled Temple|31.1770|-84.7285||214 Taylor St|Colquitt|GA|39837|(229) 758-2343
+o110269219975474|The Vine at Leesburg|31.7222|-84.1726||242 Walnut Ave S|Leesburg|GA|31763|(229) 814-1122|http://www.thevineatleesburg.com/
+o110827270560374|Branchville M.B. Church|31.1129|-84.6411||555 Babcock Rd|Colquitt|GA|39837
+o111653528572101|The Connection Church|31.1225|-84.1383||565 Harmony Rd SE|Pelham|GA|31779|(229) 403-6430
+o112209654506688|Wooden Grove Church|31.7369|-84.1718||139 Smithville Ave N|Leesburg|GA|31763
+o112632249972232|Artesian Christian Center|31.5736|-84.1175||302 Cason St|Albany|GA|31705|(229) 669-9995
+o114257763832505|Leesburg Methodist Church|31.7329|-84.1688|methodist|117 Starksville Ave N|Leesburg|GA|31763|(229) 759-2096|http://www.umcleesburg.com
+o114527802016461|Piney Grove Baptist Church|31.5391|-84.1597|baptist|2310 S Madison St|Albany|GA|31701|(229) 431-1013|http://pineygrovebcinc.org
+o114883200092813|Colquitt Church of God|31.1670|-84.7270|pentecostal|403 E Bush St|Colquitt|GA|39837|(229) 758-3133|https://www.churchofgod.org/
+o115261160753830|New Jerusalem Baptist Church|31.5608|-84.1609|baptist|527 Cedar Ave|Albany|GA|31701|(229) 436-3121|http://www.newjerusalemlive.com/index.html
+o115425694471750|Jones Chapel|31.7723|-84.7959||Jones Chapel|Cuthbert|GA|39840|(800) 664-9250
+o115621661694874|Mt. Zion International Ministries House of Prayer|31.5804|-84.1280||1101 Clark Ave Ste d|Albany|GA|31705|(229) 235-9780
+o116374496628335|St Matthew Missionary Baptist Church-Lee County|31.7882|-84.0140|baptist|888 Gus Martin Rd|Leesburg|GA|31763|(470) 648-0795
+o117327379551790|Gold Star Outreach|31.9238|-84.0313||329 Ferguson Rd|De Soto|GA|31743|(229) 874-4449
+o119061969683783|Northgate Presbyterian Church|31.6141|-84.2689|presbyterian|4401 Old Dawson Rd|Albany|GA|31721|(229) 883-6946|http://www.northgatepres.org/
+o119650164806766|Blooming Light Missionary Baptist Church|31.0769|-84.1638|baptist|3502 Mill Pond Rd|Pelham|GA|31779|(229) 294-9332
+o120561701378899|Williams Chapel|31.3419|-84.7140||10993 GA Highway 45|Damascus|GA|39841|(229) 725-3347
+o121514902021848|Gethsemane Worship Center|31.5994|-84.1619||1730 N Madison St|Albany|GA|31701|(229) 438-0388|http://gethsemaneworshipcenterinternational.org/
+o12166945586840|Christ's Sanctified Holy Church|31.6685|-84.0735||791 White Pond Rd|Leesburg|GA|31763|(229) 431-3007|http://www.cshcl.com
+o122730132186850|Willis Memorial First Born Church|31.1778|-84.7246||314 Bethel St|Colquitt|GA|39837|(229) 319-3135
+o124574710357506|Leslie United Methodist Church|31.9532|-84.0854|methodist|111 E Allen St|Leslie|GA|31764|(229) 874-5460|http://www.lesliesnc.org
+o124885447004308|Flint River Presbytery|31.6127|-84.2163||2800 Old Dawson Rd Ste 2 Box 312|Albany|GA|31707|(229) 435-9726|http://www.flintriverpresbytery.org/
+o125499396897522|Live Oak A.M.E. Church|31.0450|-84.8764|methodist|402 Baldwin St|Donalsonville|GA|39845|(229) 524-2395|http://www.netministries.org/see/churches/ch15897
+o12570094753145|Move Christian Church|31.6053|-84.1845||1501 Whispering Pines Rd|Albany|GA|31707|(229) 449-0764|https://www.MoveChristianChurch.com/
+o12712708450986|Cotton Assembly|31.1615|-84.0671|||Pelham|GA|31765|(229) 294-2099
+o127971108929166|First Baptist Church|31.7320|-84.1691|baptist|135 Main St E|Leesburg|GA|31763|(229) 759-6576|http://firstbaptistleesburg.org/
+o128171587151577|Smithville Baptist Church|31.9010|-84.2594|baptist|191 Church St|Smithville|GA|31787|(229) 846-4203
+o128918266120814|The Real Church|31.5380|-84.1556||2505 Martin Luther King Jr Dr|Albany|GA|31701|(229) 446-7556
+o129577734370460|New Hope Baptist Church|31.6579|-84.0950|baptist|1209 Graves Spring Rd|Leesburg|GA|31763|(229) 439-9997|https://www.newhopebaptist.net/contact
+o129783908795080|Rhema Word Cathedral|31.4979|-84.1103||1512 Williamsburg Rd|Albany|GA|31705|(229) 435-7324|https://www.rhemawordcathedral.org/
+o131978692929047|Christian Covenant Church|31.5893|-84.1769||1105 W 2nd Ave|Albany|GA|31707|(229) 591-9776|https://www.covenant-christian.org
+o132022971393005|Kamp Kirksey: First United Methodist Church|31.6075|-84.0054|methodist|2416 Kirksey Rd|Albany|GA|31705|(229) 432-7407|http://firstmethodistalbany.com/campkirksey
+o132548934594118|Second Shiloh Baptist Church|31.8276|-84.3598|baptist|205 4TH St|Bronwood|GA|39826|(229) 995-8446|http://www.secondshilohbaptistchurch.org
+o132568343283571|Christian Life Fellowship|31.3704|-84.1628||133 Daniels St SE|Baconton|GA|31716|(229) 787-6086
+o13310485017672|Mt Calvary Church|31.5713|-84.1886|catholic|1601 Gillespie Ave|Albany|GA|31707|(229) 432-0438|http://www.mountcalvary.com/index.php
+o133195174348720|Agape Community Church of Sasser Inc|31.7244|-84.3504|nondenom|180 Chinaberry St NE|Sasser|GA|39885
+o135469562968029|Celebration of Praise|31.5128|-84.2320||2405 Lily Pond Rd|Albany|GA|31721|(229) 854-4266
+o135518645558570|Pine Bluff Baptist Church|31.5866|-84.0734|baptist|499 Pine Bluff Rd|Albany|GA|31705|(229) 435-4080|https://www.youtube.com/@pinebluffbaptist4451
+o137651970995588|Zion Hill Baptist Church|31.9468|-84.0948|baptist|260 W Allen St|Leslie|GA|31764|(229) 874-9466
+o138196623281046|Faith Temple Church|31.7593|-84.7853|pentecostal|201 Nelson Coffin Dr|Cuthbert|GA|39840|(229) 732-6361
+o138424023351615|Greater Life Ministries|31.7633|-84.6050||38 Pine St|Shellman|GA|39886|(229) 679-5334
+o138829423566689|Kingdom Nation Ministries|31.1213|-84.8268||2000 GA-91|Colquitt|GA|39837|(229) 726-6666
+o140945296177201|St.John Baptist Church - Leslie, Ga.|31.9528|-84.0759|baptist|224 E Allen St|Leslie|GA|31764|(229) 874-7110|https://www.chamberofcommerce.com/.../2533389-st-johns-baptist-church
+o14508697119320|Covenant Presbyterian Church|31.6012|-84.2027|presbyterian|2126 W Edgewater Dr|Albany|GA|31707|(229) 436-5731|http://www.thechurchbythelake.com/
+o145749557783905|New Life Apostolic Church Ministry|31.5758|-84.1094|pentecostal|1606 E Broad Ave|Albany|GA|31705|(229) 403-6977|http://www.newlifealbany.org/
+o146226690127037|Newton Baptist Church|31.3152|-84.3434|baptist|279 W Broad Ave|Newton|GA|39870|(229) 734-5836|https://newton-baptist-church-ga.hub.biz
+o148055099904008|New Shady Grove Baptist Church|31.9196|-84.0328|baptist|401 Ferguson Rd # A|De Soto|GA|31743|(229) 874-6672
+o148387076414148|Beattie Road Church of Christ|31.5902|-84.2382|churchofchrist|1731 Beattie Rd|Albany|GA|31721|(229) 435-2193|https://beattieroadchurchofchrist.com/
+o14865587671|Mercedes Baptist Church|31.5080|-84.0503|baptist|2623 Moultrie Rd|Albany|GA|31705|(229) 432-1707
+o148693824476177|Church of Faith Ministries|31.0403|-84.8820||Midtown Shopping Center|Donalsonville|GA|39845|(229) 793-4716
+o152957059777657|Amazing Grace Baptist Church|31.6244|-84.1952|baptist|2217 Ledo Rd|Albany|GA|31707|(229) 238-9604|https://amazinggracechurchlee.com/
+o153424153756547|St Teresa Parish Activity Center|31.5834|-84.1892|catholic|421 Edgewood Ln|Albany|GA|31707|(229) 431-0904|http://stteresaschurch.org
+o153575282936202|Greater Faith & Deliverance Ministries Inc.|31.5754|-84.1873|pentecostal|1510 W Broad Ave|Albany|GA|31707|(229) 203-2666|http://www.thefaithcentercdc.org/
+o15424650016914|New Seasons Church at Radium Springs- Albany Georgia|31.5308|-84.1285|baptist|2402 Roxanna Rd|Albany|GA|31705|(229) 496-9857|http://Newseasonschurchga.org/
+o156068079790448|Gethsemane Freewill Baptist Church|31.4395|-84.7248|baptist|236 MLK Dr NE|Arlington|GA|39813|(229) 308-7697
+o156741109588914|Albany Bible Church|31.6328|-84.2096|nondenom|100 Grand Island Dr|Albany|GA|31707|(229) 435-1820|http://albanybiblechurch.org
+o158981103727764|Evangelistic Temple|31.5809|-84.1241||1210 E Roosevelt Ave|Albany|GA|31705|(229) 395-4187|http://www.evangelistictemplechurch.com/
+o159156443606987|Words of Restoration|31.5701|-84.1591||507 S Monroe St|Albany|GA|31701|(229) 496-1159|https://www.worimalbanyga.org
+o160413818153490|New Birth Fellowship Christian|31.5428|-84.1357||2106 Radium Springs Rd|Albany|GA|31705|(229) 439-4055|http://www.newbirthfellowshipchurch.com
+o16101968237039|Berean Baptist Church|31.5806|-84.1996|baptist|2035 W Broad Ave|Albany|GA|31707|(229) 436-5068
+o16112625252001|Second United Holiness Church|31.0336|-84.8727|pentecostal|Bourbon St|Donalsonville|GA|39845|(229) 524-8263
+o162309199787938|Christian Women's Alliance|31.1302|-84.1563||221 Bowen St NW|Pelham|GA|31779
+o162559566994413|Greater Faith Harvest Ministries|31.5936|-84.1537||1206 N Jackson St|Albany|GA|31701|(229) 234-9528|http://www.greaterfaithharvest.org/
+o16303770104841|Mount Hebron Baptist Church|31.5414|-84.1601|baptist|2224 S Madison St|Albany|GA|31701|(229) 435-4706|https://shop.floridaindianrivergroves.com/ecommerce/1023961
+o164965291732517|Victory Baptist Church|31.6436|-84.1012|baptist|1489 Philema Rd South|Leesburg|GA|31763|(229) 344-8825|http://www.vbcalbanyga.com/
+o16634907009663|Fellowship & Deliverance, Church of God in Christ|31.1252|-84.1519|pentecostal|178 Railroad Street|Pelham|GA|31779|(229) 236-1091|http://fellowship-deliverance.org
+o166398349072313|New Direction Christian Church|31.5617|-84.1786||1109 Centennial Ave|Albany|GA|31707|(229) 432-2306|https://newdirectionchristianchurch.org/contact-us
+o166770665331732|Mount Mariah Free Will Baptist Church|31.5694|-84.1743|baptist|1007 W Lincoln Ave|Albany|GA|31701|(229) 435-1170
+o167067663928011|The Church at the Groves|31.6368|-84.2426||130 McIntosh Farms Dr|Leesburg|GA|31763|(229) 439-7056|http://thegroves.church/learn-more
+o168206621797039|Eager Avenue Grace Church|31.5830|-84.1769||1102 Eager Ave|Albany|GA|31707|(229) 432-6969|http://www.rofgrace.com
+o170741367438822|Freedom Church of Albany|31.6221|-84.1588||429 Dunbar Ln|Albany|GA|31701|(229) 742-1949|http://www.freedomchurchofalbany.com/
+o171001018572410|Bethel CME|31.4870|-84.5131||187 Hand Ave|Leary|GA|39862|(229) 792-0012
+o172155279360243|Henderson Avenue Church of Christ|31.0410|-84.8775|churchofchrist|201 S Henderson Ave|Donalsonville|GA|39845|(229) 524-6087|http://www.church-of-christ.org
+o172904295962260|First Southern Methodist Church|31.6133|-84.1894|methodist|2510 Hilltop Dr|Albany|GA|31707|(229) 435-5113|http://athensfirstumc.org
+o176008878017511|Greenbriar Church|31.5851|-84.2384||3404 Gillionville Rd|Albany|GA|31721|(229) 405-1843|http://www.greenbriarchurch.net/
+o177967412778347|Mt Zion Baptist Church Family Center|31.5546|-84.1558|baptist|1905 Martin Luther King Dr|Albany|GA|31701|(229) 436-2418|http://www.mtzionofalbany.org
+o178024812025663|Church of the Kingdom of God|31.5628|-84.1597||509 Dorsett Ave|Albany|GA|31701|(229) 436-1363
+o179220695300451|Christ Love And Compassion Ministries Inc.|31.7357|-84.1707||112 2nd St E|Leesburg|GA|31763
+o179387646376300|The Apostolic Church of Jesus, Inc., Albany, Georgia|31.5405|-84.1631|pentecostal|615 Johnny W Williams Rd|Albany|GA|31701|(229) 889-1205|http://theacojinc.org/
+o179435532814406|Saints of God House of Worship|31.5749|-84.1717||928 W Oglethorpe Blvd|Albany|GA|31701|(229) 446-0434|http://saintsofgodhouseofworship1.placeweb.site
+o181139563788200|Isha Odom Ministries|31.5193|-84.1606||3200 Martin Luther King Jr Dr|Albany|GA|31701|(229) 432-2897|https://www.ishaodom.org
+o181519471823157|Heritage Full Gospel Church|31.6463|-84.2602|pentecostal|101 Hickory Grove Rd|Leesburg|GA|31763|(229) 432-1005|http://www.heritagefullgospel.com
+o181721830301986|Restoration Holiness Church inc.|31.7793|-84.4400|pentecostal|625 Nelson St NE|Dawson|GA|39842|(229) 995-5993|http://www.tiktok.com/@restorationholine
+o182009752626217|First Mount Moriah Baptist Church|31.4796|-84.1218|baptist|4325 Nichols St|Albany|GA|31705|(229) 435-2180
+o182412478202977|Liberty Baptist Church|31.5248|-84.1166|baptist|1109 Liberty Expy SE|Albany|GA|31705|(229) 435-0344|https://libertybaptistchurchofalbany.com
+o184594110319641|West Town United Methodist Church|31.5651|-84.2089|methodist|2400 W Gordon Ave|Albany|GA|31707|(229) 431-1149|http://umc.org
+o186102513086062|Church of the Living Word|31.5669|-84.1725|baptist|930 W Gordon Ave|Albany|GA|31701|(229) 883-8812
+o188004089542432|Albany Christian Church|31.6053|-84.1846||1501 Whispering Pines Rd|Albany|GA|31707|(229) 436-0416|http://www.albanychristianchurch.com
+o188341412932056|South Mount Zion Church of God|31.1705|-84.8432|pentecostal|696 Mayhaw Rd|Colquitt|GA|39837|(229) 758-2313
+o188422629632105|Family Worship Center|31.6191|-84.2314||3024 Kensington Ct|Albany|GA|31721|(229) 434-0342|http://www.myafwc.church/
+o190064291660598|Donalsonville church of Christ|31.0726|-84.8782|churchofchrist|5544 GA Highway 91|Donalsonville|GA|39845|(229) 524-6087
+o190209024153898|Greater Pines Chapel Missionary Baptist Church|31.5624|-84.1561|baptist|1203 S Jefferson St|Albany|GA|31701|(229) 434-0224
+o193242091448944|East Albany Church of God|31.5775|-84.0728|pentecostal|216 Pine Bluff Rd|Albany|GA|31705|(229) 289-7748
+o193554217594148|Green Pastures Primitive Baptist Church|31.6338|-84.2163|baptist|381 Fussell Rd|Leesburg|GA|31763|(229) 221-8397
+o193583721343351|Bronwood Road Church of Christ|31.7841|-84.4348|churchofchrist|904 Crawford St NE|Dawson|GA|39842|(229) 995-5003
+o194007691479093|New Hope|31.0629|-84.8779||5095 GA-91|Donalsonville|GA|39845|(229) 220-3325
+o194028849563970|First Monumental Faith Ministries|31.5504|-84.1366||1506 Radium Springs Rd|Albany|GA|31705|(229) 889-1443|http://www.firstmonumentalfaith.org/
+o194336181896316|A City on a Hill Church|31.5767|-84.1731||946 W Broad Ave|Albany|GA|31701|(229) 352-7013
+o195004663114882|Albany Grace Church of the Nazarene|31.5846|-84.2279|nazarene|3000 Gillionville Rd|Albany|GA|31721|(229) 888-3289|https://agcon.churchtrac.com/
+o196248216195857|Faith Deliverance Church|31.5830|-84.1220|pentecostal|1312 E Tift Ave|Albany|GA|31705|(229) 888-6951|http://faithdeliverancechurch.org
+o198283943617019|St Peters Missionery Baptist Chruch|31.5546|-84.1539|baptist|1907 S Jackson St|Albany|GA|31701|(229) 436-9982
+o199181882808264|Institutional First Baptist Church|31.5965|-84.1758|baptist|1410 N Slappey Blvd|Albany|GA|31701|(229) 888-7012|http://inst-fbchurch.com
+o202205925065688|New Beginning Holiness Church|31.7807|-84.4416|pentecostal|355 12th Ave NE|Dawson|GA|39842|(229) 995-6171
+o203562773397136|CrossPoint Church|31.1177|-84.1361|pentecostal|1640 US Highway 19 SE|Pelham|GA|31779|(229) 224-9323|https://www.bizapedia.com/ga/crosspoint-ministries-inc.html
+o203631030728058|Leslie Baptist Church|31.9525|-84.0865|baptist|106 S Bailey Ave|Leslie|GA|31764|(229) 874-4410|http://www.lesliebaptistchurch.org.uk
+o2040974317928|St John Baptist Church|31.2396|-84.2127|baptist|130 Newton St|Camilla|GA|31730|(229) 336-7477
+o204661337028286|Cray Chapel|31.5216|-84.1981||1918 Oak Haven Dr|Albany|GA|31721|(229) 435-3233|https://www.chamberofcommerce.com/.../23934796-cray-chapel-cme-church
+o205054916808285|New Poplar Springs Baptist Church|31.9026|-84.2584|baptist||Smithville|GA
+o205578045588245|Greater Fellowship Christian Ministries|31.6828|-84.2080||3352 Palmyra Rd|Leesburg|GA|31763
+o205795884982599|The Church of Leesburg|31.6774|-84.1439||896 Lovers Lane Rd|Leesburg|GA|31763|(229) 854-3374|http://www.thechurchofleesburg.com/
+o207300189131584|River Road Church Of Christ Incorporated|31.5500|-84.1560|churchofchrist|2023 Martin Luther King Dr|Albany|GA|31701|(229) 435-6464|http://www.riverroadchurchofchrist.com
+o207819694393786|Greater Deliverance Faith Ministries Inc.|31.7721|-84.4440|pentecostal|415 Johnson St SE|Dawson|GA|39842|(229) 205-2293
+o210570097539366|Liberty Parkway Church of God|31.6178|-84.1843|pentecostal|1501 Schley Ave|Albany|GA|31707|(229) 435-4686|https://www.churchofgod.org/
+o211245196529130|Sanctuary of Grace|31.5810|-84.1588||310 N Monroe St|Albany|GA|31701|(229) 435-9555|https://sanctuary-of-grace-ga.hub.biz/
+o213788172628983|Leesburg Church of Christ|31.7317|-84.1730|churchofchrist|115 Putnam St W|Leesburg|GA|31763|(229) 496-2551|https://www.lburgcoc.org/
+o214264922163647|New Zion Baptist Church|31.3718|-84.9497|baptist|11510 Columbia St Ste C|Blakely|GA|39823|(229) 723-9466
+o214322704665963|Spring Creek Missionary Baptist Church|31.6040|-84.2386|baptist|Hwy 55|Albany|GA|31721
+o214742391851649|Rehoboth Bible Baptist Church|31.5932|-84.1775|baptist|1115 5th Ave|Albany|GA|31707|(229) 496-1094
+o216197893657302|Majestic Kingdom Embassy, INC.|31.2387|-84.2265||615 Newton Rd|Camilla|GA|31730|(229) 319-0358|http://www.mkembassy.com/
+o21694828484938|Holy Hands Christian Ministries|31.5839|-84.1874||1637 Maryland Dr|Albany|GA|31707|(229) 594-1053|http://holyhandsministries.org/
+o21702270421550|The Greater Morris Temple First Born Church|31.7664|-84.7991||50-66 3rd St|Cuthbert|GA|39840|(229) 319-3135
+o217969526508922|St James Cme Church|31.3126|-84.7356||348 Bethel Saint James Rd|Damascus|GA|39841|(229) 725-4004
+o217980530095816|Greater Second Mt Olive|31.5993|-84.1148|baptist|1506 Owens Ave|Albany|GA|31705|(229) 888-5336
+o218485801634475|NGBM 2 - Cuthbert Campus|31.7661|-84.7902||644 Blakely St|Cuthbert|GA|39840|(844) 642-4636
+o218780982152888|Albany Gospel Chapel|31.6125|-84.1754||2556 N Slappey Blvd|Albany|GA|31701|(229) 435-3546|http://www.albanygospelchapel.com/
+o222897247179274|New Birth Ministries|31.7701|-84.7905||46 Maple St|Cuthbert|GA|39840
+o224218289430408|Southside Baptist Church|31.2114|-84.2194|baptist|831 Cairo Rd|Camilla|GA|31730|(229) 336-0511|http://www.sbccamilla.org
+o224475082963890|House Of Miracles|31.2266|-84.2022||151 Thomas St|Camilla|GA|31730|(229) 869-9899
+o224880068059224|Second Israelite Baptist Church|31.5884|-84.1203|baptist|1326 E 4th Ave|Albany|GA|31705|(229) 446-0507
+o225372964374747|Word of Faith|31.7797|-84.4479||593 Vine St NW|Dawson|GA|39842|(229) 995-3498|https://wofpm.wordpress.com
+o226946887409893|Goodson Road Church of Christ|31.2109|-84.1810|churchofchrist|4703 Goodson Rd|Camilla|GA|31730|(229) 336-9000|http://www.church-of-christ.org
+o227146551967320|Christ Holiness Church|31.1761|-84.7292|pentecostal|253 Washington St|Colquitt|GA|39837|(229) 758-8137
+o228921431270985|ATOC AME Church|31.7748|-84.4513|methodist|368 6th Ave NW|Dawson|GA|39842|(229) 995-5521|http://Www.faithlife.com/0a39905d3b48488ea06551ace675fa0e
+o230295106256565|Bethel Holiness Church|31.4769|-84.1292|pentecostal|4330 Radium Springs Rd|Albany|GA|31705|(229) 438-7210
+o231225840152989|Gethsemane Gospel Church|31.2173|-84.1999||561 Thomas St|Camilla|GA|31730|(229) 336-9898
+o231983420713366|Third Kiokee Baptist Church|31.5578|-84.1605|baptist|521 Carver Ave|Albany|GA|31701|(229) 435-9865|https://www.givelify.com/donate/third-kiokee-baptist-church-albany-ga-2j7wy5MTUwNzAyMA==/donation/amount
+o23355959056459|Westover Community Church|31.6034|-84.2204|nondenom|416 N Westover Blvd|Albany|GA|31707|(229) 436-1054|https://www.westovercommunitychurch.com/
+o234991894018835|Connections|31.6065|-84.2070||2401 Dawson Rd|Albany|GA|31707|(229) 496-9520
+o235229394392000|New Beginning of the Living Word Ministry|31.2152|-84.2039||585 S Harney St|Camilla|GA|31730
+o236050099103493|Rock Creek Church|31.6352|-84.1745||238 Cedric St|Leesburg|GA|31763|(229) 435-5551|http://www.rockcreekchurchga.com/
+o236566612277452|Central Baptist Church|31.5909|-84.1900|baptist|1618 W 3rd Ave|Albany|GA|31707|(229) 436-7263|http://www.albanycbc.com/
+o236814896686442|Christ Church|31.6044|-84.2780||505 Byron Plantation Rd|Albany|GA|31721|(229) 436-3373|http://www.umc.org
+o237580961625135|Trinity Lutheran LCMS|31.6047|-84.1848|lutheran|1508 Whispering Pines Rd|Albany|GA|31707|(229) 436-5272
+o237622295138753|Glorious Church of Jesus Christ|31.5751|-84.0798||2715 Sylvester Rd|Albany|GA|31705|(229) 438-9427|https://glorious-church-of-jesus-christ.hub.biz
+o237931861801130|Reflections Of Christ Kingdom World Outreach International|31.4860|-84.1161||1924 Liberty Expy|Albany|GA|31705|(229) 432-6989
+o238838245558016|The Pentecostal Church Of God|31.0668|-84.0863|pentecostal|4015 Cabin St|Meigs|GA|31765|(229) 683-9828|http://www.pcg.org
+o238950135474072|St John and St Mark Episcopal Church|31.5281|-84.1339|episcopal|2425 Cherry Laurel Ln|Albany|GA|31705|(229) 436-5268|http://www.stjohnandstmark.org
+o239082683701686|Kairos Worship Center|31.0740|-84.0862||1031 Alligood St|Meigs|GA|31765|(229) 683-3468
+o239097907920175|Morningside United Methodist Church|31.5731|-84.0954|methodist|121 S Mock Rd|Albany|GA|31705|(229) 435-8471|http://umc.org/
+o23936666009491|Open Door Worship Center|31.4828|-84.1164||2004 Liberty Expy|Albany|GA|31705|(229) 854-7159
+o241793819256041|Sale City Baptist Church|31.2583|-84.0218|baptist|239 S Barnes St|Sale City|GA|31784|(229) 357-0460|http://salecitybaptistchurch.org/
+o242564706374465|Victorious Life Church of Albany|31.5781|-84.1199||201 N Carroll St|Albany|GA|31705|(229) 420-8857|http://www.vlcalbanyonline.com/
+o242648743145046|Jerusalem Grove Missionary Baptist Church|31.8975|-84.2533|baptist|135 Long Dr|Smithville|GA|31787||http://www.JGMBC.org/
+o243467790794506|Mt. Zion Baptist Church|31.5480|-84.2253|baptist|901 S Westover Blvd|Albany|GA|31721|(229) 432-6837|http://www.mtzionofalbany.org/
+o244701291242095|Payne Chapel AME Church|31.7687|-84.7955|methodist|569 Andrew St|Cuthbert|GA|39840|(229) 732-2507|https://paynechapelcuthbert.wixsite.com/mysite
+o246548203491774|St. Peter Church|31.5527|-84.5405|||Leary|GA
+o24674727835823|Holy Temple|31.5479|-84.1365||1616 Radium Springs Rd|Albany|GA|31705|(229) 405-3556|https://www.yellowpagesgoesgreen.org/Albany-GA/Holy
+o246934206056626|Sowhatchee Baptist Church|31.2758|-84.9908|baptist|10581 Cedar Springs Rd|Blakely|GA|39823|(229) 723-5966
+o247872377343991|Family of Faith Chapel|31.5953|-84.1161||1323 N Maple St|Albany|GA|31705|(229) 854-5414|http://www.familyoffaithchapel.org/
+o249676797680404|New Life of Albany|31.5988|-84.0551||1200 Cordele Rd|Albany|GA|31705|(912) 501-6856|https://www.instagram.com/newlifeofalbany/
+o252016637049850|Turner Chapel MBC|31.5681|-84.7400||665 Martin Luther King Ave NW|Edison|GA|39846|(229) 835-3079|https://www.youtube.com/channel/UCeufRRytNSNRk57KE6G63Qw
+o255035435857005|Vision Ministries|31.5781|-84.1870||110 Baldwin Dr|Albany|GA|31707|(229) 435-1144
+o255344294403245|Avalon United Methodist Church|31.5849|-84.2306|methodist|3018 Gillionville Rd|Albany|GA|31721|(229) 436-2056|http://www.avalonchurchalbany.org/
+o25547670635391|Pine Cliff Baptist Church|31.2420|-84.3262|baptist|8193 Pinecliff Rd|Camilla|GA|31730|(229) 336-0973
+o255998833450420|Morning Star Missionary Baptist|31.0655|-84.0889|baptist|3065 Collins St|Meigs|GA|31765|(229) 683-3721
+o256140279433777|Harvest Kingdom Jubilee Ministries|31.5844|-84.1272||801 Swift St|Albany|GA|31705|(229) 291-5906
+o256475634522122|Weldon Springs Baptist Church|31.5047|-84.2222|baptist|2729 Leary Rd|Albany|GA|31721|(229) 446-0444|http://weldonspringsbaptistchurch.com
+o256637756096531|Davis Chapel Missionary Baptist|31.5606|-84.7997|baptist|Fain Hatchery Rd|Edison|GA|39846|(229) 835-2766
+o25891212086425|8th United Holiness Church|31.9582|-84.0866|pentecostal|100-118 W Bailey St|Leslie|GA|31764
+o261931409278435|Trinity Chapel Church|31.8195|-84.9179||3847 GA-50|Morris|GA|39867|(229) 732-5422|http://trinitychapelchurch.placeweb.site
+o262275977082251|BTCA Inc (Bethlehem Temple Church of Albany)|31.6102|-84.2126||2516 Dawson Rd Ste D & E|Albany|GA|31707|(229) 854-5239
+o26237312871345|First Free Will Baptist Church|31.6053|-84.2197|baptist|420 N Westover Blvd|Albany|GA|31707|(229) 436-4021|http://www.ffwbcalbany.org/
+o262716891287514|Restoration of Hope-Next Level Ministries|31.1255|-84.1541||138 Mathewson Ave SE|Pelham|GA|31779|(833) 338-6266|http://restorationofhopeministries.webs.com
+o263202862444582|True Power Ministries|31.7720|-84.4467||238 S Main St|Dawson|GA|39842|(229) 995-2879
+o26349426957512|Iron City United Methodist Church|31.0147|-84.8093|methodist|170 Williams St NE|Iron City|GA|31759|(229) 774-2318
+o264262497364622|Greater Grace Church of God|31.5801|-84.2198|pentecostal|205 S Westover Blvd|Albany|GA|31707|(229) 439-7047|https://soundcloud.com/user712405004/sets/parkaynews-1
+o265423662925846|Greater New Morning Star Church|31.5456|-84.1525||219 Wells Ave|Albany|GA|31701|(229) 405-1961|https://greater-new-morning-star-church.hub.biz/
+o265864102889663|Life Church|31.6322|-84.2318|pentecostal|588 Fussell Rd|Leesburg|GA|31763|(229) 594-1013|http://www.lifechurch229.com/
+o266776292849373|Oakridge Baptist Church|31.5487|-84.2053|baptist|1708 W Oakridge Dr|Albany|GA|31707|(229) 432-7613|https://www.dandb.com/businessdirectory/oakridgebaptistchurchinc...
+o26727836217836|New Vision Christian Center|31.0335|-84.8835||708 S Wiley Ave|Donalsonville|GA|39845|(229) 612-9022|http://www.newvisioncc.org
+o26779513276855|County Line Baptist Church|31.7249|-84.3433|baptist|County Line Rd NE|Sasser|GA|39885|(229) 698-6535
+o268953925028886|Pleasant Hill Baptist Church|31.8763|-84.4050|baptist|1787 Americus Hwy|Dawson|GA|39842|(229) 995-3841
+o268965558678641|New Lighthouse Community Church|31.9522|-84.3750|nondenom|145 W Pike St|Canonsburg|PA|15317|(724) 746-7396|http://newlighthousecommunitychurch.com/
+o269962088548696|LifeGate Church|31.6685|-84.2872||552 US Highway 82 W|Leesburg|GA|31763|(229) 446-1115|http://lifegatealbany.com
+o270023523404109|House of Prayer By Faith Gods|31.5774|-84.0976||212 Acorn St|Albany|GA|31705|(229) 888-1721
+o270165298842508|Burns Memorial United Methodist Church|31.1616|-84.0651|methodist|Stage Coach Rd|Pelham|GA|31765|(229) 873-5520
+o272581695154410|Mt Able Baptist Church|31.9538|-84.0838|baptist|155 Laramore St|Leslie|GA|31764|(229) 874-1843
+o274936827653096|Colquitt Freewill Baptist Church|31.1642|-84.7292|baptist|319 E Grow St|Colquitt|GA|39837|(229) 758-5070|http://Colquitt.church/
+o27532557763659|Cornerstone Church Ministries|31.5749|-84.1193||202 S Carroll St|Albany|GA|31705|(229) 883-1303
+o275518118367201|Church of Christ|31.6015|-84.2020|churchofchrist|2115 Dawson Rd|Albany|GA|31707|(229) 432-7035|http://www.thelordsway.com/site15/contacts.asp
+o27642833129754|Putney United Methodist Church|31.4704|-84.1209|methodist|1301 Dorough Ave|Albany|GA|31705|(229) 432-7891|http://www.umc.org/
+o277463515552164|Zion Free Will Baptist Church, Blakely, GA|31.2772|-84.9867|baptist||Blakely|GA||(229) 723-4835|http://www.zionfwb.org/
+o278204242637855|Rhema Word At Amehr|31.5751|-84.1629||610 W Oglethorpe Blvd|Albany|GA|31701|(229) 435-7324|http://www.rhemawordcathedral.com/
+o278455760682670|House of God Miracle Rvvl Church|31.5673|-84.1635||621 Cotton Ave|Albany|GA|31701|(229) 435-0872|https://house-of-god-miracle-revival-fellowship-church.hub.biz
+o278666393798344|Evangelical Faith Vision Ministries|31.5594|-84.1754|pentecostal|1506 S Slappey Blvd|Albany|GA|31701|(229) 436-7707|http://www.efvm.org/
+o279026866848927|free life church|31.5834|-84.1529||217 W Residence Ave|Albany|GA|31701
+o279342584949875|Faith Holiness Church|31.3737|-84.9274|pentecostal|268 Hogan Ave|Blakely|GA|39823|(229) 723-4538
+o280361575819156|Beulahland Baptist Church|31.7826|-84.4417|baptist|732 Lemon St NE|Dawson|GA|39842|(229) 995-3077|http://beulahlandbaptistchurch.com
+o280838130306826|Albany Baptist Church|31.5731|-84.0422|baptist|3521 Sylvester Rd|Albany|GA|31705|(229) 889-1368|http://albanybaptist.net
+o281350932261796|Faith Holiness Church|31.4308|-84.7224|pentecostal|16990 Highland Ave S|Arlington|GA|39813|(229) 210-5001
+o31246362380684|New Beginnings|31.5595|-84.1646||630 Jefferies Ave|Albany|GA|31701|(229) 594-7832
+o32444123317278|Weaver Temple COGIC|31.7679|-84.7847|pentecostal|King St|Cuthbert|GA|39840|(229) 732-2782
+o32553641211383|Hope City United Church|31.6124|-84.1798||1211 Stuart Ave|Albany|GA|31707|(229) 496-2052|http://hopecityuc.com/
+o3362717601517|The Refuge Church|31.6384|-84.1753||1451 U.S. Hwy 19 S Ste e|Leesburg|GA|31763|(229) 344-2150|http://therefuge.worthyofpraise.org
+o33639304596466|Sasser First Baptist Church|31.7192|-84.3451|baptist|168 Church St|Sasser|GA|39885|(229) 449-6251
+o35011910515934|Shiloh Baptist Church|31.6972|-84.9939|baptist|1974 Cottonhill Rd|Fort Gaines|GA|39851|(229) 768-3391
+o3630500178062|New Jerusalem Pentecostal Church|31.5447|-84.1651|pentecostal|2117 S Madison St|Albany|GA|31701|(229) 889-1533|http://www.ifminc.org/ministries/
+o36515754140385|Tabernacle Church Damascus ga|31.2340|-84.7307|||Colquitt|GA
+o39067480825342|Heritage Full Gospel Church|31.5255|-84.1166|pentecostal|1107 Liberty Expy|Albany|GA|31705|(229) 432-1005|http://www.churchofgod.org
+o39368569877576|Iglesia El Faro|31.5519|-84.1274||510 E Oakridge Dr|Albany|GA|31705|||||es
+o41318940986909|Grace Emmanuel Church of God In Christ|31.5782|-84.1389|pentecostal|501 Bonnyview Ave|Albany|GA|31705|(229) 888-9831
+o42739028234546|New Believers International Church|31.3654|-84.9341||1518 S Main St|Blakely|GA|39823|(229) 724-7400
+o43349701377492|Southside Baptist Church|31.5531|-84.1374|baptist|1415 Radium Springs Rd|Albany|GA|31705|(229) 432-0508|https://www.sbc.net/
+o43602653530442|Lee County Church of Christ|31.6568|-84.0884|churchofchrist|1249 Philema Rd|Leesburg|GA|31763|(229) 436-4463|http://leecountychurchofchrist.blogspot.com
+o44655066111289|The Church of The Living GOD, Inc.|31.5447|-84.1532|pentecostal|227 Talafax Rd|Albany|GA|31701|(229) 883-7221
+o44776531084262|Community Spiritual Bible|31.5774|-84.1813||1301 W Broad Ave|Albany|GA|31707|(229) 483-0777|https://community-spiritual-bible-study.hub.biz
+o4508173963293|New Hope Full Gospel Ministry|31.5489|-84.2003|pentecostal|1610 W Oakridge Dr|Albany|GA|31707|(229) 888-7363|https://www.paypal.com/donate/
+o46043963083528|Jakin Baptist Church|31.0910|-84.9808|baptist|1035 E Old Bainbridge Rd|Jakin|GA|39861|(229) 793-2463
+o46054209388611|Baconton Baptist Church|31.3762|-84.1655|baptist|171 Durham St SW|Baconton|GA|31716|(229) 787-5512|http://tuckerbaptistassociation.com
+o46973900530562|19th South Church of Christ|31.5401|-84.1136|churchofchrist|724 Liberty Expy SE|Albany|GA|31705|(229) 436-9667|https://church-of-christ.org
+o47059804215692|Lighthouse Evangelical Mission|31.0166|-84.8203||312 Dunham St|Iron City|GA|39859|(229) 774-2092
+o48088357219099|Kingdom Life Church Ministries|31.5242|-84.1161||1111 Liberty Expy|Albany|GA|31705|(229) 439-9708
+o48260854771638|Powerhouse Of Deliverance Church|31.1186|-84.1595|pentecostal|483 Barrow Ave SW|Pelham|GA|31779|(229) 328-1033
+o49157211859309|Bethany Temple Church Of God In Christ|31.5622|-84.1694|pentecostal|829 Odom Ave|Albany|GA|31701||http://www.go2bethany.com/
+o49733541241149|Pleasant Grove Ame Church|31.7703|-84.7810|methodist|2 US Highway 82 E|Cuthbert|GA|39840|(229) 732-3217
+o49753058987843|Forrester CommunityChurch|31.6648|-84.1335|||Leesburg|GA|31763|(229) 449-9810|http://www.forrestercommunitychurch.org/
+o50505174328935|Eastside Church of Christ|31.5643|-84.0955|churchofchrist|423 S Mock Rd|Albany|GA|31705|(229) 603-4314
+o51646038874117|Zion Christian Fellowship|31.5745|-84.1797||1201 W Highland Ave|Albany|GA|31707|(229) 439-8467
+o51932376213600|Perry Grove Missionary Baptist Church|31.9613|-84.0888|baptist|147 W Federal St|Leslie|GA|31764|(229) 874-6744
+o53937803151509|Shiloh Missionary Baptist Church - Dawson, Ga|31.7680|-84.4425|baptist|478 Walnut St SE|Dawson|GA|39842|(229) 310-9286|http://www.shilohbaptistchurch.net
+o54576283219339|Westview Baptist Church|31.6130|-84.1873|baptist|2509 Homewood Dr|Albany|GA|31707|(229) 435-9871|http://westviewbaptist.com/
+o54905830896310|Faith & Prayer Deliverance Ministries|31.5753|-84.1044|pentecostal|1720 E Broad Ave|Albany|GA|31705|(229) 496-1152
+o59211209419163|Friendship Missionary Baptist Church|31.5721|-84.0983|baptist|4585 GA Highway 37|Albany|GA|31730|(229) 336-5791
+o59328591748737|Cornerstone Assembly of God|31.1212|-84.1593|pentecostal|319 Palmer St SW|Pelham|GA|31779|(229) 921-3784|http://www.ag.org/
+o59448378911481|Unity of Albany|31.6256|-84.2295||178 Hugh Rd|Leesburg|GA|31763|(229) 435-1001
+o59641403638012|Christ Harvest Tabernacle Missionary Baptist Church|31.5614|-84.1833|baptist|1219 Centennial Ave|Albany|GA|31707|(229) 446-1251|https://christ-harvest-tabernacle-missionary-baptist.hub.biz
+o60158168097394|Leary United Methodist Church|31.4863|-84.5144|methodist|39467 Mercer Ave|Leary|GA|39862|(229) 792-6158
+o60500178365088|Destiny Center Church of God|31.2245|-84.2064|pentecostal|60 E Cochran St|Camilla|GA|31730|(229) 522-9603
+o605014197719|New Vision Ministries|31.5736|-84.1665||716 W Highland Ave|Albany|GA|31701|(229) 485-1135|https://www.chamberofcommerce.com
+o61152786249552|Blue Springs Baptist Church|31.5194|-84.1311|baptist|2719 Radium Springs Rd|Albany|GA|31705|(229) 432-1734|http://www.churchfinder.com/churches/ga/albany/blue-springs-baptist-church
+o64323105619766|Heritage Baptist Church|31.6120|-84.0382|baptist|1615 Cordele Rd|Albany|GA|31705|(229) 432-9853|http://www.hbcnyc.org
+o65449333719621|Parrott United Methodist Church|31.8970|-84.5135|methodist|108 Huckaby St NE|Parrott|GA|39877|(229) 938-9615
+o65451047430848|Alive City|31.5668|-84.2318|baptist|2804 Phillips Dr|Albany|GA|31721|(229) 405-2647|http://thealivecity.org/
+o65643507554738|Cathedral of Faith Church|31.7788|-84.4499||345 10th Ave NW|Dawson|GA|39842|(229) 995-3322
+o67632345868155|Calvary Worship Center Pelham Ga|31.1276|-84.1548||173 Hand Ave W|Pelham|GA|31779
+o67932194312983|Mt Zion Baptist Church|31.4904|-84.5152|baptist|4660 Depot St N|Leary|GA|39862|(229) 792-6291
+o68530600799067|Empowerment Temple|31.7651|-84.8000||329 4th St|Cuthbert|GA|39840
+o68576851698284|New Horizon Temple Of Deliverance|31.5747|-84.1536|pentecostal|210 S Jackson St|Albany|GA|31701|(404) 333-8082|https://newhorizon-tod.my.canva.site/
+o687344071408|Harvest Time Ministries|31.5754|-84.1891||1600 W Broad Ave|Albany|GA|31707|(229) 496-1440
+o69565600190896|Pleasant Hill Missionary Baptist Church|31.5595|-84.1381|baptist|115 Moultrie Rd|Albany|GA|31705|(229) 883-0464|https://www.pleasanthillmbchurch.org
+o70348221204493|Higher Heights Fellowship|31.5763|-84.0596||128 Bennett Dr|Albany|GA|31705|(229) 435-8880|https://www.freefood.org/l/ga_31705_higher-heights-fellowship-ministries
+o71920009573079|Beulah Baptist Church|31.2416|-84.2093|baptist|331 Peachtree St|Camilla|GA|31730|(229) 336-0625|http://beulahofcamilla.com/
+o72201940611907|Riders for Christ Cowboy Church|31.0513|-84.1298||1294 Union Hill Rd|Pelham|GA|31779|(229) 421-1541
+o74569288077620|Bethel Missionary Baptist Church|31.1776|-84.7272|baptist|400 N Martin Luther King Jr St|Colquitt|GA|39837|(229) 758-8144
+o76045413116362|Baconton United Methodist Church|31.3760|-84.1589|methodist|187 E Walton St|Baconton|GA|31716|(229) 436-2041|https://www.rchurch.com
+o76843738132860|Promise Land Church of God|31.5906|-84.1862|pentecostal|1518 W 3rd Ave|Albany|GA|31707|(229) 639-0305
+o77835615830101|The Cross Church|31.2163|-84.1859||647 GA-3|Camilla|GA|31730|(229) 330-2767|http://www.TheCrossChurchGA.com/
+o78040209362099|The Church Of Chill|31.5513|-84.0592||607 Bru blvd|Albany|GA|31704|(229) 288-2455
+o78857923649711|Trumpet Of God Ministries|31.5780|-84.1624||600 Pine Ave|Albany|GA|31701|(229) 432-1877
+o81208213780877|Freedom Church of Albany|31.5779|-84.1623||600 Pine Ave|Albany|GA|31701|(229) 496-2717|http://www.fcalbany.org/
+o81968699068491|Green Grove Baptist Church|31.5021|-84.5097|baptist|9494 Herod Hwy|Dawson|GA|39842|(229) 995-4899
+o82052300333994|House of God Saints In Christ|31.5727|-84.1789||1129 W Whitney Ave|Albany|GA|31707|(229) 439-2411|http://houseofgod.org
+o82905260603654|Mountain Grove Freewill Baptist|31.3826|-84.9398|baptist||Blakely|GA||(229) 835-3114|https://mountain-grove-freewill-baptist.hub.biz/
+o82921532644110|The Church of Jesus Christ Believers|31.5752|-84.1633||616 W Oglethorpe Blvd|Albany|GA|31701|(229) 439-0788|https://church-of-jesus-christ-believers.hub.biz/
+o83341470957150|Greater St. Mark|31.1150|-84.1574|baptist|1532 GA Highway 311|Camilla|GA|31730|(229) 328-7777|https://www.dandb.com/businessdirectory/greaterst.markmissionary...
+o83579676232624|Friendship Baptist Church of Lee County|31.7202|-84.2349|baptist|963 GA-32|Leesburg|GA|31763|(229) 759-1600|http://www.fbclee.com/
+o8376169974200|First Apostolic Church|31.5861|-84.0748|pentecostal|421 Lumpkin St|Albany|GA|31705|(229) 888-3850|http://1stapostolic.org
+o83820175560695|Palmyra Road United Methodist Church|31.5992|-84.1646|methodist|1600 Palmyra Rd|Albany|GA|31701|(229) 435-5411|http://umc.org/
+o83958656779026|New Zion Hill Baptist Church|31.5453|-84.1506|baptist|200 Wells Ave|Albany|GA|31701|(229) 446-7059|http://newzionhill.com/
+o85813505877528|First Faith Missionary Baptist Church|31.4951|-84.2196|baptist|2701 Lonesome Rd|Albany|GA|31721|(229) 420-4141
+o87098226750398|Walker Tabernacle Church of God in Christ|31.5653|-84.1548|pentecostal|816 Martin Luther King Jr Dr|Albany|GA|31701|(229) 436-8100
+o88338946318067|Hebron Church|31.9533|-84.3312||1951 GA Highway 49 S|Americus|GA|31719||https://hebronchurch.org
+o89068701587267|New True Fellowship Baptist Church|31.5710|-84.1777|baptist|1113 Gillespie Ave|Albany|GA|31707|(229) 485-1147|http://newtruefellowshipalbany.com/
+o90006460000980|Springhill Methodist|31.0009|-84.3128|methodist|370 Morrison Rd|Whigham|GA|39897|(229) 377-1137
+o90180801219971|The Alive Center|31.5704|-84.1081||1624 E Oglethorpe Blvd|Albany|GA|31705|(229) 405-2647|http://thealivecenter.org
+o92042755155085|Fresh Wind Ministry|31.1255|-84.1535||140 Mathewson Ave SE|Pelham|GA|31779
+o933189693315|St. Matthew Missionary Baptist Church|31.0390|-84.9645|baptist||Donalsonville|GA||(229) 524-6002
+o93342568772412|New St Stephens Baptist Church|31.5873|-84.1265|baptist|1100 E 3rd Ave|Albany|GA|31705|(229) 435-0715
+o94978928353154|Bibleway Baptist Church|31.5882|-84.1249|baptist|1200 E 4th Ave|Albany|GA|31705|(229) 888-9153|http://www.bwbc.us
+o9514455020836|Flint Reformed Baptist Church|31.6663|-84.1747|baptist|121 Creekside Dr|Leesburg|GA|31763|(229) 854-8766|http://flintreformed.org/
+o9627765532583|Jerusalem Missionary Baptist Church|31.6763|-84.3803|baptist|1881 Ben Arthur Rd|Dawson|GA|39842|(229) 995-4550
+o9649971413672|Southside Baptist Chr Pastonum|31.3520|-84.9413|baptist|72 Colonial Dr|Blakely|GA|39823|(229) 723-4974
+o97474495497204|Hopewell Missionary Baptist Church Albany, GA|31.5733|-84.3370|baptist|6400 Gillionville Rd|Albany|GA|31721
+o97991280487906|LifeSpring Church|31.6345|-84.2109||320 Fussell Rd|Leesburg|GA|31763|(229) 446-0209|https://linktr.ee/LifeSpringChurch
+o98372750154472|Victory Crossing Church|31.5844|-84.1278||801 Swift St|Albany|GA|31705
+o99836490388828|Walker Street Church of God|31.2382|-84.2041|pentecostal|138 Walker St|Camilla|GA|31730|(229) 220-2492
 w1087793343|Beulah Primitive Baptist Church|31.8822|-84.4573|baptist||Dawson|GA
 w1087793358|New Hope Church|31.9037|-84.4540|||Dawson|GA
 w1087793374|Enterprise Methodist Church|31.8942|-84.4231|methodist||Bronwood|GA
@@ -528,28 +823,28 @@ w1087793790|Hebron Baptist Church|31.9583|-84.3268|baptist||Smithville|GA
 w1087793795|Rylander Community Church|31.9687|-84.3385|nondenom||Plains|GA
 w1087793952|Bethel Primitive Baptist Church|31.9166|-84.2653|baptist||Smithville|GA
 w1087793962|Mitchell Grove Church|31.9511|-84.2931|||Smithville|GA
-w1087794411|Macedonia Baptist Church|31.9719|-84.5342|baptist||Preston|GA
+w1087794411|Macedonia Baptist Church|31.9719|-84.5342|baptist|5716 Macedonia Church Rd|Preston|GA|31824||http://www.mbcpreston.org/
 w1087794635|Sardis Church|31.9573|-84.6879|||Richland|GA
 w1183770115|Grace City Church|31.6471|-84.2459|nondenom|294 Oakland Parkway|Leesburg|GA|31763|(229) 888-8055|https://mygracecity.church/
-w1183770116|Chickasawhatchee Primitive Baptist Church|31.7732|-84.4224|baptist||Dawson|GA
+w1183770116|Chickasawhatchee Primitive Baptist Church|31.7732|-84.4224|baptist|1500 Leesburg Hwy|Dawson|GA|39842|(229) 995-4558
 w1183770120|Mount Olive Church|31.7146|-84.3428|||Dawson|GA
 w1263950674|New Life Christian Center|31.0712|-84.0896|||Meigs|GA
-w1263950691|Meigs Baptist Church|31.0741|-84.0901|baptist||Meigs|GA
+w1263950691|Meigs Baptist Church|31.0741|-84.0901|baptist|2014 Church St|Meigs|GA|31765|(229) 683-3563|http://www.churchfinder.com/churches/ga/meigs/meigs-baptist-church
 w1328885166|Friendship Baptist Church|31.5219|-84.8727|baptist||Blakely|GA
 w1344354295|Bronwood United Methodist Church|31.8283|-84.3641|methodist||Bronwood|GA
-w1344354336|Bronwood Baptist Church|31.8296|-84.3645|baptist||Bronwood|GA
-w1348494451|First Assembly of God Church|31.3697|-84.9584|pentecostal||Blakely|GA
+w1344354336|Bronwood Baptist Church|31.8296|-84.3645|baptist|140 geise st|Bronwood|GA|39826|(229) 995-3100
+w1348494451|First Assembly of God Church|31.3697|-84.9584|pentecostal|69 M L|Blakely|GA|39823|(229) 723-8032|http://firstassemblyofgod68.placeweb.site
 w1348494452|Abundant Life Ministries|31.3710|-84.9582|||Blakely|GA
-w1465040328|New Home Freewill Baptist Church|31.0978|-84.7953|baptist||Colquitt|GA
-w1567368265|First Presbyterian Church|31.2308|-84.2063|presbyterian||Camilla|GA
-w1583832162|Piney Grove Missionary Baptist Church|31.8831|-84.8401|baptist||Cuthbert|GA
+w1465040328|New Home Freewill Baptist Church|31.0978|-84.7953|baptist|80 Lane Rd|Colquitt|GA|39837|(229) 758-2330
+w1567368265|First Presbyterian Church|31.2308|-84.2063|presbyterian||Camilla|GA|31730|(229) 336-8428|http://1stpresalbany.org
+w1583832162|Piney Grove Missionary Baptist Church|31.8831|-84.8401|baptist|184 Piney Grove Church Rd|Cuthbert|GA|39840|(229) 732-6006|http://www.facebook.com/pages/Piney-Grove-Missionary-Baptist-Church/136976279648757
 w293222899|Refuge Worship Center|31.1148|-84.1286|||Pelham|GA
 w293222900|Soldiers of the Cross Apostolic Church|31.1163|-84.1321|pentecostal||Pelham|GA
-w335532894|Macedonia Baptist Church|31.0418|-84.1774|baptist|102 Macedonia Road|Pelham|GA|31779
+w335532894|Macedonia Baptist Church|31.0418|-84.1774|baptist|102 Macedonia Road|Pelham|GA|31779|(229) 294-0551
 w335603252|Mizpah Primitive Baptist Church|31.0593|-84.2626|baptist||Pelham|GA
 w337739307|Prosperity P. B. Church|31.0033|-84.4825|||Bainbridge|GA
-w338281232|Eldorendo Baptist Church|31.0453|-84.6492|baptist||Bainbridge|GA
-w339201858|Mount Pleasant Baptist Church|31.0699|-84.4148|baptist||Bainbridge|GA
+w338281232|Eldorendo Baptist Church|31.0453|-84.6492|baptist|1333 Old Eldorendo Rd|Bainbridge|GA|39837|(229) 246-6970|http://www.churchangel.com/church/Eldorendo-Baptist-Church-56618.htm
+w339201858|Mount Pleasant Baptist Church|31.0699|-84.4148|baptist|5008 Vada Rd|Bainbridge|GA|39834|(229) 246-0362
 w339298294|Mount Tabor Missionary Baptist Church|31.0507|-84.5054|baptist||Bainbridge|GA
 w339369057|New Home Free Will Baptist Church|31.0367|-84.3818|baptist||Bainbridge|GA
 w339443422|Oak Grove Church|31.0610|-84.4596|||Bainbridge|GA
@@ -559,48 +854,48 @@ w354980607|Antioch Baptist Church|31.8972|-84.0460|baptist||Leslie|GA
 w355385799|Phillips Grove Missionary Baptist Church|31.8540|-84.0820|baptist|2195 GA 195|Leesburg|GA|31763
 w355845487|Saint Matthews Baptist Church|31.8127|-84.0191|baptist|Gus Martin Road|Warwick|GA
 w469070311|Pleasant Hill Baptist Church|31.6076|-84.4010|baptist||Albany|GA
-w469435117|Mount Mary Church|31.6947|-84.3839|||Dawson|GA
-w469436300|Morning Star Baptist Church|31.5434|-84.0186|baptist|3730 Fleming Road|Albany|GA|31705
+w469435117|Mount Mary Church|31.6947|-84.3839|baptist|533 Bobby Locke Rd|Dawson|GA|39842|(229) 698-5547
+w469436300|Morning Star Baptist Church|31.5434|-84.0186|baptist|3730 Fleming Road|Albany|GA|31705|(229) 439-2341
 w469494319|Hopewell Missionary Baptist Church|31.5768|-84.3692|baptist||Albany|GA
 w469511968|Bethlehem Primitive Baptist Church|31.7038|-84.1428|baptist||Leesburg|GA
-w470248282|Byne Christian School|31.6217|-84.2153|||Albany|GA
-w502770097|Philema Road Baptist Church|31.6406|-84.1035|baptist|114 Stocks Dairy Road|Leesburg|GA|31763
+w470248282|Byne Christian School|31.6217|-84.2153|baptist|2832 Ledo Rd|Albany|GA|31707|(229) 436-5700|https://linktr.ee/byne
+w502770097|Philema Road Baptist Church|31.6406|-84.1035|baptist|114 Stocks Dairy Road|Leesburg|GA|31763|(229) 435-3135|http://www.philemaroad.com/
 w511547570|Zion Watch Missionary Baptist Church|31.9555|-84.8048|baptist||Lumpkin|GA
 w537321837|First Baptist Church of Albany|31.6398|-84.2451|baptist|145 Oakland Parkway|Leesburg|GA|31763|(229) 883-8000|https://www.firstalbany.org/
-w541559697|Hines Memorial Christian Methodist Episcopal Church|31.5822|-84.1618|methodist||Albany|GA
-w541563399|Adventist Fellowship Church|31.6333|-84.2163|adventist|381 Fussell Road|Leesburg|GA|31763||https://adventistfellowship.church/|Sa 10:00
-w544216823|Sherwood|31.6070|-84.1992|baptist|Whispering Pines Road|Albany|GA
+w541559697|Hines Memorial Christian Methodist Episcopal Church|31.5822|-84.1618|methodist|400 N Madison St|Albany|GA|31701|(229) 903-9211|http://www.cmeassociates.com/
+w541563399|Adventist Fellowship Church|31.6333|-84.2163|adventist|381 Fussell Road|Leesburg|GA|31763|(229) 436-3631|https://adventistfellowship.church/|Sa 10:00
+w544216823|Sherwood|31.6070|-84.1992|baptist|Whispering Pines Road|Albany|GA|31707|(229) 883-1910|https://sherwoodbaptist.net
 w545355096|Union Baptist Church|31.1166|-84.8358|baptist||Donalsonville|GA
-w560784388|First Church of the Nazarene|31.0443|-84.8826|nazarene|103 West Crawford Street|Donalsonville|GA|39845
-w612094575|Metropolitan Baptist Church|31.5641|-84.2142|baptist|2461 West Gordon Avenue|Albany|GA|31707
+w560784388|First Church of the Nazarene|31.0443|-84.8826|nazarene|103 West Crawford Street|Donalsonville|GA|39845|(229) 524-2457|http://www.dothanfirstnaz.org
+w612094575|Metropolitan Baptist Church|31.5641|-84.2142|baptist|2461 West Gordon Avenue|Albany|GA|31707|(229) 883-3090
 w614945591|Pilgrim Home Church|31.2272|-84.4431|||Newton|GA
-w614947404|Thankful Baptist Church|31.2317|-84.4415|baptist||Newton|GA
-w625170091|Union Missionary Baptist Church|31.5751|-84.1440|baptist||Albany|GA
+w614947404|Thankful Baptist Church|31.2317|-84.4415|baptist|4888 Newton Hwy|Newton|GA|39870|(229) 734-5401|http://www.thankfulbaptist.com
+w625170091|Union Missionary Baptist Church|31.5751|-84.1440|baptist|214 E Oglethorpe Blvd|Albany|GA|31705|(229) 436-9375|https://www.unionbaptistchurch.org
 w632349529|Bethel African Methodist Episcopal Church|31.5740|-84.1517|methodist|219 South Washington Street|Albany|GA|31701|(229) 435-8589|https://bethelamechurchofalbany.webs.com/
 w644958946|Graves Methodist Church|31.7697|-84.5181|methodist||Dawson|GA
-w644964395|Mount Early Missionary Baptist Church|31.6260|-84.0254|baptist||Albany|GA
-w644970311|Mount Zion Church|31.5223|-84.2278|||Albany|GA
+w644964395|Mount Early Missionary Baptist Church|31.6260|-84.0254|baptist|2101 Cordele Rd|Albany|GA|31705|(229) 436-6108|http://www.usachurches.org/church/mount-early-missionary-baptist-church.htm
+w644970311|Mount Zion Church|31.5223|-84.2278|baptist|1010 Old Pretoria Rd|Albany|GA|31721|(229) 439-0334|http://www.2mtzion.com/
 w747918917|County Line Baptist Church|31.1311|-84.5297|baptist||Bainbridge|GA
 w787202187|Antioch Church|31.6024|-84.8789|||Coleman|GA
 w791100481|Shiloh Church|31.7302|-84.9666|||Coleman|GA
-w791393790|Jordan Grove Baptist Church|31.6677|-84.2741|baptist||Albany|GA
+w791393790|Jordan Grove Baptist Church|31.6677|-84.2741|baptist|938 Oakland Rd|Albany|GA|31763|(229) 436-2901
 w799337736|Bethel Church|31.6797|-84.9580|||Coleman|GA
-w863153069|New Hope Church|31.1456|-84.1809|||Pelham|GA
-w863153841|Union Grove Baptist Church|31.1528|-84.1917|baptist||Pelham|GA
-w894163819|DeSoto United Methodist Church|31.9530|-84.0615|methodist||Leslie|GA
+w863153069|New Hope Church|31.1456|-84.1809|baptist|4294 New Hope Rd|Pelham|GA|31779|(229) 213-2190|https://hopechristian.net
+w863153841|Union Grove Baptist Church|31.1528|-84.1917|baptist|2293 Old Pelham Rd|Pelham|GA|31779|(229) 294-2169
+w894163819|DeSoto United Methodist Church|31.9530|-84.0615|methodist|137 Luke St|Leslie|GA|31743|(229) 874-1457
 w894163820|Zion Hope Missionary Baptist Church|31.9466|-84.0586|baptist||Leslie|GA
 w899399611|Union Baptist Church|31.7509|-84.6183|baptist||Shellman|GA
 w899399632|Agape Ministries INC|31.7526|-84.6230|||Shellman|GA
 w899399679|Bethel A.M.E Church|31.7521|-84.6155|methodist|97 John Smith Street|Shellman|GA|39886
-w899399849|First Baptist Church of Shellman|31.7592|-84.6142|baptist|3317 Pearl Street|Shellman|GA|39886
-w899400243|Pleasant Grove Baptist Church|31.7636|-84.6074|baptist|116 Pine Street|Shellman|GA|39886
-w930343008|First United Methodist Church of Albany|31.5803|-84.1542|methodist||Albany|GA
-w930343009|First Presbyterian Church|31.5794|-84.1533|presbyterian||Albany|GA
-w930345858|Saint Pauls Episcopal Church|31.5797|-84.1555|episcopal||Albany|GA
-w930377299|McAfee Grove Baptist Church|31.8151|-84.2118|baptist||Leesburg|GA
-w956276087|Zion Hope Baptist Church|31.9645|-84.2526|baptist||Smithville|GA
+w899399849|First Baptist Church of Shellman|31.7592|-84.6142|baptist|3317 Pearl Street|Shellman|GA|39886|(229) 679-5092|http://firstbaptistchurchshellman.org/
+w899400243|Pleasant Grove Baptist Church|31.7636|-84.6074|baptist|116 Pine Street|Shellman|GA|39886|(229) 679-5056
+w930343008|First United Methodist Church of Albany|31.5803|-84.1542|methodist|307 Flint Ave|Albany|GA|31701|(229) 432-7407|https://www.firstmethodistalbany.com/
+w930343009|First Presbyterian Church|31.5794|-84.1533|presbyterian|220 N Jackson St|Albany|GA|31701|(229) 432-6706|http://www.1stpresalbany.org/
+w930345858|Saint Pauls Episcopal Church|31.5797|-84.1555|episcopal|212 N Jefferson St|Albany|GA|31701|(229) 436-0196|http://www.stpaulsalbany.org/
+w930377299|McAfee Grove Baptist Church|31.8151|-84.2118|baptist|1403 US-19|Leesburg|GA|31763|(229) 759-2151
+w956276087|Zion Hope Baptist Church|31.9645|-84.2526|baptist|1681 US-19|Smithville|GA|31719|(229) 928-3362|http://www.zionhopechurch.org
 w965707365|Church of Christ|31.5828|-84.1770|churchofchrist|Eager Drive|Albany|GA
-w976314553|Porterfield Memorial United Methodist Church|31.6018|-84.2036|methodist|2200 Dawson Road|Albany|GA|31707
+w976314553|Porterfield Memorial United Methodist Church|31.6018|-84.2036|methodist|2200 Dawson Road|Albany|GA|31707|(229) 436-6336|http://linktr.ee/porterfield%20methodist
 w977480912|Mitchell Grove Baptist Church|31.7095|-84.8288|baptist||Cuthbert|GA
 w977541408|County Line Baptist Church|31.9413|-84.8789|baptist||Cuthbert|GA
 w979371977|Jackson Grove Church|31.9299|-84.0055|||Leslie|GA

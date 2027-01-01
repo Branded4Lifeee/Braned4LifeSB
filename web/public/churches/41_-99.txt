@@ -3,7 +3,7 @@ n357754963|Ebenezer Church|41.1197|-98.7092|||Howard City|NE
 n357755166|Emmanuel Church|41.0320|-98.2817|||Grand Island|NE
 n357755262|Evangelical Church|41.4956|-98.9306|||Ord|NE
 n357755347|Fairdale Church|41.3581|-98.4895|||Wolbach|NE
-n357755444|Fairview Church|41.2058|-98.0592|||Central City|NE
+n357755444|Fairview Church|41.2058|-98.0592|methodist|2398 13th Rd|Central City|NE|68826|(308) 624-1015|https://www.greatplainsumc.org/churchdetail/310680
 n357757386|Immanuel Church|41.2142|-98.8145|||Ashton|NE
 n357760307|Peace Lutheran Church|41.4308|-98.1437|lutheran||Belgrade|NE
 n357760436|Pinnacle Hill Church|41.5220|-98.0403|||Belgrade|NE
@@ -13,86 +13,102 @@ n357765218|Park Church|41.9808|-98.2773|||Elgin|NE
 n357780570|Sandhills Baptist Fellowship|41.7800|-98.6773|baptist||Ericson|NE
 n357780575|Saint Theresas Catholic Church|41.7800|-98.6772|catholic||Ericson|NE
 n357780582|Our Savior Lutheran Church|41.8853|-98.5523|lutheran||Bartlett|NE
-n357781373|Bethany Lutheran Church|41.6037|-98.9327|lutheran||Ord|NE
-n357781375|Saint Johns Lutheran Church|41.5970|-98.9273|lutheran||Ord|NE
-n357781378|Assembly of God Church|41.5967|-98.9259|pentecostal||Ord|NE
-n357781382|Bethel Baptist Church|41.6042|-98.9351|baptist||Ord|NE
-n357781385|United Methodist Church|41.6010|-98.9291|methodist||Ord|NE
-n357781387|Our Lady of Perpetual Help Church|41.6074|-98.9334|catholic||Ord|NE
-n357781389|Ord Christian Church|41.6161|-98.9432|||Ord|NE|68862
-n357781392|Evangelical Free Church|41.6117|-98.9443||921 N 28th Street|Ord|NE|68862
+n357781373|Bethany Lutheran Church|41.6037|-98.9327|lutheran|118 N 19th St|Ord|NE|68862|(308) 728-7674|http://www.bethanyelkhorn.org
+n357781375|Saint Johns Lutheran Church|41.5970|-98.9273|lutheran|725 S 14th St|Ord|NE|68862|(308) 728-5111
+n357781378|Assembly of God Church|41.5967|-98.9259|pentecostal|12 N State Hwy 11|Ord|NE|68862|(308) 728-7036|http://www.ag.org
+n357781382|Bethel Baptist Church|41.6042|-98.9351|baptist|212 N 21st St|Ord|NE|68862|(308) 728-5311|http://ordbethelbaptist.org/
+n357781385|United Methodist Church|41.6010|-98.9291|methodist|304 S 16th St|Ord|NE|68862|(308) 728-3642|http://www.ordfumc.weebly.com/
+n357781387|Our Lady of Perpetual Help Church|41.6074|-98.9334|catholic|527 N 19th St|Ord|NE|68862|(308) 728-3351|https://www.ordcatholicchurch.org/
+n357781389|Ord Christian Church|41.6161|-98.9432||1416 N 28th St|Ord|NE|68862|(308) 728-7088|http://www.ordchurch.com/
+n357781392|Evangelical Free Church|41.6117|-98.9443||921 N 28th Street|Ord|NE|68862|(308) 728-3058|http://www.ordnebraska.com/live/spiritual
 n357781466|United Methodist Church|41.2782|-98.9662|methodist|610 L Street|Loup City|NE|68853|(308) 745-0179|http://www.allparish.org/loup-city-umc/
 n357781468|United Presbyterian Church|41.2772|-98.9684|presbyterian||Loup City|NE
 n357781473|First Baptist Church|41.2770|-98.9662|baptist||Loup City|NE
-n357781476|Immanuel Lutheran Church|41.2761|-98.9590|lutheran||Loup City|NE
-n357781495|Saint Marys Catholic Church|41.1186|-98.8318|catholic||Rockville|NE
-n357781507|Saint Francis Catholic Church|41.2493|-98.7972|catholic||Ashton|NE
-n357781540|Wolbach Lutheran Church|41.3972|-98.3920|lutheran||Wolbach|NE
+n357781476|Immanuel Lutheran Church|41.2761|-98.9590|lutheran|205 N 1st St|Loup City|NE|68853|(308) 745-0808|http://www.ndlcms.org/
+n357781495|Saint Marys Catholic Church|41.1186|-98.8318|catholic|Rockville North East|Rockville|NE|68871
+n357781507|Saint Francis Catholic Church|41.2493|-98.7972|catholic|220 W Carleton St|Ashton|NE|68817|(308) 745-0315
+n357781540|Wolbach Lutheran Church|41.3972|-98.3920|lutheran|600 Center Ave|Wolbach|NE|68882|(308) 246-5638|http://www.trinitylutheranchurch.com
 n357781545|Saint Josephs Catholic Church|41.3964|-98.3895|catholic||Wolbach|NE
-n357781548|Wolbach Methodist Church|41.3975|-98.3951|methodist||Wolbach|NE
-n357781579|Chalkhills Community Church|41.4650|-98.7045|nondenom||Scotia|NE
+n357781548|Wolbach Methodist Church|41.3975|-98.3951|methodist|303 Drummond Ave|Wolbach|NE|68882|(308) 894-3045
+n357781579|Chalkhills Community Church|41.4650|-98.7045|nondenom|206 S Doane St|Scotia|NE|68875|(308) 245-3371|http://chccscotia.org/
 n357781584|Scotia Baptist Church|41.4650|-98.7045|baptist||Scotia|NE
-n357781592|Zion Lutheran Church|41.4664|-98.7031|lutheran||Scotia|NE
+n357781592|Zion Lutheran Church|41.4664|-98.7031|lutheran|201 Scotia Ave|Scotia|NE|68875|(308) 245-3151|http://www.zionscotia.org/
 n357781598|Cedar Hills Church|41.4664|-98.7031|||Scotia|NE
 n357781602|United Methodist Church|41.5498|-98.5297|methodist||Greeley Center|NE
 n357781607|Sacred Heart Church|41.5510|-98.5338|catholic||Greeley Center|NE
-n357782371|First Baptist Church|41.0005|-98.6073|baptist||Cairo|NE
-n357782373|Christ Lutheran Church|41.0006|-98.6073|lutheran||Cairo|NE
+n357782371|First Baptist Church|41.0005|-98.6073|baptist|107 E Nile St|Cairo|NE|68824|(308) 485-4768|https://podpoint.com/cairo-first-baptist-church
+n357782373|Christ Lutheran Church|41.0006|-98.6073|lutheran||Cairo|NE||(308) 485-4863|http://www.christlutheranchurchcairo.com
 n357782375|Cairo United Methodist Church|41.0006|-98.6073|methodist||Cairo|NE
 n357782565|Saint Boniface Catholic Church|41.9808|-98.0837|catholic|301 South 2nd Street|Elgin|NE|68636|(402) 843-2345|http://www.stbonparishes.com/
 n357782568|Trinity Lutheran Church|41.9845|-98.0801|lutheran||Elgin|NE
 n357782571|Elgin Community Christian Church|41.9839|-98.0812||110 North 4th Street|Elgin|NE|68636
-n357782968|Christ Lutheran Church|41.2106|-98.4623|lutheran||Saint Paul|NE
+n357782968|Christ Lutheran Church|41.2106|-98.4623|lutheran|1022 Elm St|Saint Paul|NE|68873|(308) 754-5135|http://www.clcstpaulne.org/
 n357782971|United Methodist Church|41.2083|-98.4678|methodist||Saint Paul|NE
-n357782973|Saint Marks Lutheran Church|41.2136|-98.4659|lutheran||Saint Paul|NE
-n357782975|Saints Peter and Paul Catholic Church|41.2100|-98.4587|catholic||Saint Paul|NE
-n357782978|Grace Baptist Church|41.2070|-98.4606|baptist||Saint Paul|NE
+n357782973|Saint Marks Lutheran Church|41.2136|-98.4659|lutheran|1306 Howard Ave|Saint Paul|NE|68873|(308) 750-1318|http://www.stmarkschurchsp.org
+n357782975|Saints Peter and Paul Catholic Church|41.2100|-98.4587|catholic|713 Elm St|Saint Paul|NE|68873|(308) 754-4002|https://howardcountycatholics.com/
+n357782978|Grace Baptist Church|41.2070|-98.4606|baptist|123 9th St|Saint Paul|NE|68873|(308) 754-4770|http://www.stpaulgrace.org/
 n357782980|Happy Church|41.2136|-98.4573|||Saint Paul|NE
-n357782983|First Presbyterian Church|41.2145|-98.4598|presbyterian||Saint Paul|NE
-n357782987|Saint Liborys Catholic Church|41.0820|-98.3553|catholic||Grand Island|NE
-n357782999|Saint Anthony of Padua Church|41.2135|-98.6319|catholic||Farwell|NE
-n357783008|United Methodist Church|41.2855|-98.5676|methodist||Elba|NE
+n357782983|First Presbyterian Church|41.2145|-98.4598|presbyterian|816 Indian St|Saint Paul|NE|68873|(308) 754-4258|http://firstpresbysp.my.canva.site/
+n357782987|Saint Liborys Catholic Church|41.0820|-98.3553|catholic|505 Spruce St|Grand Island|NE|68872|(308) 687-6276|http://www.stliborycatholic.com/
+n357782999|Saint Anthony of Padua Church|41.2135|-98.6319|catholic|103 Kearns Ave|Farwell|NE|68838|(308) 336-3349
+n357783008|United Methodist Church|41.2855|-98.5676|methodist|804 Pearl St|Elba|NE|68835|(210) 544-2835|http://www.greatplainsumc.org/
 n357783011|Saint Josephs Church|41.2856|-98.5677|||Elba|NE
-n357783023|First Baptist Church|41.1183|-98.5459|baptist||Dannebrog|NE
+n357783023|First Baptist Church|41.1183|-98.5459|baptist|203 1st St S|Dannebrog|NE|68831|(308) 226-2414|http://www.firstbaptistfargo.com/
 n357783025|Our Saviors Lutheran Church|41.1183|-98.5459|lutheran||Dannebrog|NE
 n357783028|Saint Peders Evangelical Church|41.1183|-98.5459|||Dannebrog|NE
-n357783038|Danish Evangelical Lutheran Church|41.3225|-98.7079|lutheran||Cotesfield|NE
+n357783038|Danish Evangelical Lutheran Church|41.3225|-98.7079|lutheran|2002 Wausau Rd|Cotesfield|NE|68835
 n357783041|Saint Peders Lutheran Church|41.1347|-98.6137|lutheran||Dannebrog|NE
 n357783050|Our Lady of Mount Carmel Church|41.2803|-98.7370|catholic||Ashton|NE
-n357783615|United Methodist Church|41.0275|-98.9133|methodist||Ravenna|NE
-n357783617|United Church of Christ|41.0270|-98.9152|ucc||Ravenna|NE
-n357783619|Bethlehem Lutheran Church|41.0262|-98.9186|lutheran||Ravenna|NE
-n357783622|Our Lady of Lourdes Catholic Church|41.0281|-98.9095|catholic||Ravenna|NE
-n357784866|Saint Michaels Catholic Church|41.6921|-98.0036|catholic||Albion|NE
-n357784869|First Baptist Church|41.6906|-98.0006|baptist||Albion|NE
-n357784875|United Methodist Church|41.6897|-98.0184|methodist||Albion|NE
+n357783615|United Methodist Church|41.0275|-98.9133|methodist|502 Grand Ave|Ravenna|NE|68869|(402) 416-2712|http://www.umc.org/
+n357783617|United Church of Christ|41.0270|-98.9152|ucc|421 Verona Ave|Ravenna|NE|68869|(308) 452-3927|http://www.ucc.org
+n357783619|Bethlehem Lutheran Church|41.0262|-98.9186|lutheran|324 Kufus Ave|Ravenna|NE|68869|(308) 452-3685|http://bethlehemlutheranravenna.com/index.html
+n357783622|Our Lady of Lourdes Catholic Church|41.0281|-98.9095|catholic|324 E Corinth St|Ravenna|NE|68869|(308) 452-3109|http://oll-ravenna.com/
+n357784866|Saint Michaels Catholic Church|41.6921|-98.0036|catholic|524 W Church St|Albion|NE|68620|(402) 395-2332|http://stmichaelalbion.com/
+n357784869|First Baptist Church|41.6906|-98.0006|baptist|305 S 4th St|Albion|NE|68620|(402) 395-2734|http://www.albionfirstbaptist.org/
+n357784875|United Methodist Church|41.6897|-98.0184|methodist||Albion|NE||(402) 395-2710|http://www.umc.org
 n357784878|Albion Bible Church|41.6903|-98.0067|nondenom||Albion|NE
 n357784890|United Methodist Church|41.5579|-98.1457|methodist||Cedar Rapids|NE
-n357784893|Saint Johns Lutheran Church|41.5591|-98.1463|lutheran||Cedar Rapids|NE
-n357784896|Saint Anthony Catholic Church|41.5603|-98.1509|catholic||Cedar Rapids|NE
-n357784941|Saint Mary Catholic Church|41.6231|-98.2380|catholic||Cedar Rapids|NE
+n357784893|Saint Johns Lutheran Church|41.5591|-98.1463|lutheran|111 S 3rd St|Cedar Rapids|NE|68627|(308) 358-0370
+n357784896|Saint Anthony Catholic Church|41.5603|-98.1509|catholic|508 W Main St|Cedar Rapids|NE|68627|(402) 395-2332|http://stanthonyschurch.net
+n357784941|Saint Mary Catholic Church|41.6231|-98.2380|catholic|343 Commercial St|Cedar Rapids|NE|68655
 n357784950|Saint John the Baptist Catholic Church|41.8545|-98.0745|catholic||Petersburg|NE
-n357785572|Christian Church|41.1186|-98.0031|||Central City|NE
+n357785572|Christian Church|41.1186|-98.0031||407 A Ave|Central City|NE|68826|(308) 946-2372|https://www.centralcityfcc.com/product-page/i-m-a-product-1
 n357785574|Friends Meeting House|41.1181|-98.0045|quaker||Central City|NE
-n357785579|Community Bible Church|41.1156|-98.0078|nondenom||Central City|NE
-n357785582|Saint Pauls Lutheran Church|41.1114|-98.0062|lutheran||Central City|NE
-n357785587|Grace Lutheran Church|41.1122|-98.0006|lutheran||Central City|NE
+n357785579|Community Bible Church|41.1156|-98.0078|nondenom|403 F Ave|Central City|NE|68826|(308) 946-2114|http://linktr.ee/cbccc.org
+n357785582|Saint Pauls Lutheran Church|41.1114|-98.0062|lutheran|820 G Ave|Central City|NE|68826|(308) 946-2680|https://youtube.com/stpaulscc
+n357785587|Grace Lutheran Church|41.1122|-98.0006|lutheran|1920 16th Ave|Central City|NE|68826|(308) 946-2064|http://www.stlukechicago.org
 n357785589|Presbyterian Church|41.1139|-98.0012|presbyterian||Central City|NE
-n357785591|United Methodist Church|41.1070|-98.0045|methodist||Central City|NE
-n357785594|Saint Michaels Catholic Church|41.1081|-98.0064|catholic||Central City|NE
+n357785591|United Methodist Church|41.1070|-98.0045|methodist|2601 18th Ave|Central City|NE|68826|(308) 946-2853|http://www.umc.org
+n357785594|Saint Michaels Catholic Church|41.1081|-98.0064|catholic|2402 20th Ave|Central City|NE|68826|(308) 946-2214|http://www.stmichaelchurch.net
 n357785598|Evangelical Free Church|41.1131|-98.0014|||Central City|NE
-n357785619|Saint John's Lutheran Church|41.2207|-98.2546|lutheran|504 Utica Street|Palmer|NE|||https://www.stjohnspalmer.org/
+n357785619|Saint John's Lutheran Church|41.2207|-98.2546|lutheran|504 Utica Street|Palmer|NE|68864|(308) 894-3545|https://www.stjohnspalmer.org/
 n357785624|First Church of Christ|41.2208|-98.2567|churchofchrist||Palmer|NE
-n357785627|Palmer United Methodist Church|41.2225|-98.2560|methodist||Palmer|NE
-n357785629|Restoration Place|41.2234|-98.2615||802 Omega Avenue|Palmer|NE
-n357785651|Baptist Church|41.0242|-98.1592|baptist||Chapman|NE
+n357785627|Palmer United Methodist Church|41.2225|-98.2560|methodist|1012 Commercial St|Palmer|NE|68864|(308) 894-3045|http://www.umc.org
+n357785629|Restoration Place|41.2234|-98.2615||802 Omega Avenue|Palmer|NE|68864|(308) 894-8345|http://paypal.me/RPPalmer
+n357785651|Baptist Church|41.0242|-98.1592|baptist|1001 Prairie St|Chapman|NE|68827|(308) 986-2237|http://firstb.org
 n357785940|Faith Baptist Church|41.0078|-98.0128|baptist||Marquette|NE
 n366489736|Saint Josaphat Convent|41.2806|-98.9698|||Loup City|NE
-w1028953802|Saint Bonaventure Catholic Church|41.8960|-98.0515|catholic||Petersburg|NE
-w1136800771|St. Michael's Catholic Church|41.6902|-98.3628|catholic|150 West Marguerite Street|Spalding|NE|68665
-w1222127361|Saint Josaphat Church|41.2816|-98.9694||704 North 9th Street|Loup City|NE|68853|(308) 745-0315
-w1534744179|Zion Lutheran Church|41.6905|-98.0020|lutheran||Albion|NE
+o104082782484140|St. John the Baptist in Petersburg|41.8546|-98.0756|baptist||Petersburg|NE||(402) 843-2345|https://cppnebraska.org/parishes/stjohnpetersburg/
+o104338586589320|Scotia United Methodist Church|41.3940|-98.6651|methodist|11th Street & Greeley Street|Scotia|NE|68875|(308) 991-6261
+o127505318760438|First Christian Church of Wellington|41.5086|-98.4375|disciples|123 W. 9th St|Wellington|KS|67152|(620) 326-2203|http://fccwellingtonks.org/
+o130138647326092|Our Saviour's Lutheran Church|41.1162|-98.5473|lutheran|403 Mill St S|Dannebrog|NE|68831|(308) 226-2482|http://www.oursaviours.com
+o131400454304490|Heartland Evangelical Free Church|41.0999|-98.0015||3208 17th Ave|Central City|NE|68826|(308) 946-2595|https://heartlandefc.org/
+o131536620979811|United Methodist Church|41.9839|-98.0813|methodist|110 N 4th St|Elgin|NE|68636|(402) 843-5550|http://www.umc.org/
+o134070982409958|Archer-Zion United Methodist|41.1474|-98.1747|methodist|1988 7th Rd|Archer|NE|68816|(308) 946-3578|http://hows.net/68816zumc
+o146738835925243|United Church of Christ|41.6911|-98.0028|ucc|236 S 5th St|Albion|NE|68620|(402) 395-2515
+o157139727390545|River Of Life Community Church|41.2131|-98.4570|nondenom|603 Howard Ave|Saint Paul|NE|68873|(308) 754-4100
+o168572389691237|Our Lady of Mount Carmel Church|41.6025|-98.9260|catholic|Ord North East|Ord|NE|68862||http://www.ourladys.tameside.sch.uk/
+o250389269302338|Mira Valley United Methodist Church|41.4954|-98.9304|methodist|47664 805th Rd|Ord|NE|68862|(308) 728-5864|http://www.umc.org
+o26459318679544|Calvary Loup City|41.2792|-98.9742||1148 K St|Loup City|NE|68853|(308) 708-8915|https://www.calvaryloupcity.org/
+o37460498324842|St. Joseph Catholic Church|41.2863|-98.5745|catholic|1803 Highway 11|Elba|NE|68835|(308) 754-4002|http://howardcountycatholics.com/
+o47241858662381|First Presbyterian Church (Spalding, Nebraska)|41.6869|-98.3586|presbyterian||Spalding|NE|||http://en.wikipedia.org/wiki/First_Presbyterian_Church_(Spalding,_Nebraska)
+o56698359479918|Zion United Methodist Church|41.1341|-98.1737|methodist|1999 7th Rd|Archer|NE|68816|(308) 795-2358|http://hows.net/68816zumc
+o80718822556429|Grace Bible Fellowship|41.1069|-98.0107|nondenom|2518 23rd Ave|Central City|NE|68826|(308) 201-1185|http://www.gracebiblecentral.com/
+w1028953802|Saint Bonaventure Catholic Church|41.8960|-98.0515|catholic|North R Road|Petersburg|NE|68652|(402) 843-2345|http://cppnebraska.org/
+w1136800771|St. Michael's Catholic Church|41.6902|-98.3628|catholic|150 West Marguerite Street|Spalding|NE|68665|(308) 497-2662|https://families-infaith.com/contact-us
+w1222127361|Saint Josaphat Church|41.2816|-98.9694|catholic|704 North 9th Street|Loup City|NE|68853|(308) 745-0315|http://stjosaphats.church/
+w1534744179|Zion Lutheran Church|41.6905|-98.0020|lutheran|319 S 5th St|Albion|NE|68620|(402) 395-2043|http://www.zionalbion.org/
 w1545500926|North Loup Seventh Day Baptist Church|41.4974|-98.7755|baptist|312 North A Street|North Loup|NE|68859|(308) 496-4247|http://www.northloupsdb.org/
-w1545500927|United Methodist Church|41.4955|-98.7696|methodist||North Loup|NE
-w365873001|First United Methodist Church|41.0046|-98.6006|methodist||Cairo|NE
-w893581715|Zion Lutheran Church|41.0978|-98.2682|lutheran||Grand Island|NE
+w1545500927|United Methodist Church|41.4955|-98.7696|methodist|United Methodist Church|North Loup|NE|68859|(308) 245-2119
+w365873001|First United Methodist Church|41.0046|-98.6006|methodist|506 E Kansas St|Cairo|NE|68824|(308) 485-4336|http://cairounitedmethodistchurch.weebly.com/
+w893581715|Zion Lutheran Church|41.0978|-98.2682|lutheran|1653 Worms Rd|Grand Island|NE|68872|(308) 687-6314|https://zionworms.org/

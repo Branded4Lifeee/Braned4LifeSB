@@ -1,51 +1,101 @@
-n10239259312|Gateway Church|45.5940|-121.1671||1111 Dry Hollow Road|The Dalles|OR|97058|(541) 298-8531
-n1936072564|First Baptist Church|45.7141|-121.4638|baptist||Bingen|WA
-n2020739120|Zion Lutheren Church|45.5977|-121.1893|lutheran||The Dalles|OR
-n357364975|Hood River Alliance Church|45.7061|-121.5383|||Hood River|OR
-n357364982|Immanuel Lutheran Church|45.7078|-121.5197|lutheran||Hood River|OR
-n357365011|Parkdale Church of the Nazarene|45.5217|-121.5947|nazarene||Hood River|OR
-n357365015|Parkdale Baptist Church|45.5461|-121.6092|baptist||Hood River|OR
+n10239259312|Gateway Church|45.5940|-121.1671||1111 Dry Hollow Road|The Dalles|OR|97058|(541) 298-8531|http://gatewaypresbyterian.com/
+n1936072564|First Baptist Church|45.7141|-121.4638|baptist|302 W Steuben St|Bingen|WA|98605|(509) 493-2424|https://www.sbc.net/church/2424-98605/first-baptist-church
+n2020739120|Zion Lutheren Church|45.5977|-121.1893|lutheran|101 W 10th St|The Dalles|OR|97058|(541) 296-9146|http://zioninthedalles.org/
+n357364975|Hood River Alliance Church|45.7061|-121.5383||2650 Montello Ave|Hood River|OR|97031|(541) 386-2812|http://hralliance.org/
+n357364982|Immanuel Lutheran Church|45.7078|-121.5197|lutheran|305 9th St|Hood River|OR|97031|(541) 386-3046|http://www.immanuelHR.org/
+n357365011|Parkdale Church of the Nazarene|45.5217|-121.5947|nazarene|4th & Van Nuys Dr|Hood River|OR|97041|(541) 352-6913|http://parkdalenazarene.org/
+n357365015|Parkdale Baptist Church|45.5461|-121.6092|baptist|6310 Dee Hwy|Hood River|OR|97041|(541) 352-6515|https://www.parkdalebaptist.org
 n357365029|Pine Grove-Odell United Methodist Church|45.6256|-121.5414|methodist||Hood River|OR
-n4813781262|Grace Baptist Church|45.7378|-121.5134|baptist||Hood River|WA
-r3732558|United Church of Christ Congregational|45.6003|-121.1850|ucc||The Dalles|OR
-w1215448718|River Christian Church|45.6980|-121.8873||252 Roosevelt Street|Stevenson|WA|98648||https://riverchristianchurch.net/
-w1312716751|Little Church in the Valley|45.8073|-121.9137|||Stevenson|WA
+n4813781262|Grace Baptist Church|45.7378|-121.5134|baptist|1280 W Jewett Blvd|Hood River|WA|98672|(509) 493-2597|http://www.grace-ws.org/
+o105604602387242|Cascade Locks Community Church|45.6695|-121.8911|nondenom|5 SW Benson Ave|Cascade Locks|OR|97014|(541) 374-8999|http://cascadelocks.net
+o106210014511516|Klickitat Valley Baptist Church|45.8164|-121.1520|baptist|201 2nd St|Lyle|WA|98628|(509) 369-1039|https://klickitatbaptist.org/
+o112129862201047|The Dalles Seventh-day Adventist Church|45.6021|-121.1298|adventist|501 Veterans Dr|The Dalles|OR|97058|(541) 298-1956|https://www.facebook.com/groups/TheDallesAdventistChurch/
+o119611598705695|Columbia Gorge Christian Fellowship|45.5932|-121.1568||2308 E 12th St|The Dalles|OR|97058|(541) 298-7202|http://gorgechristianfellowship.church/
+o123483789218738|Our Savior Lutheran Church|45.7169|-121.4646|lutheran|100 E Jefferson St|Bingen|WA|98605|(509) 493-2499|https://oursavior-lutheranchurch.weebly.com
+o125032346266936|Living Faith Church|45.6962|-121.8798||12 NW Vancouver Ave|Stevenson|WA|98648|(509) 774-7614|https://www.livefaithchurch.com/
+o127536019788117|Spirit of Grace Lutheran-Methodist Church|45.6861|-121.5255|methodist|1140 Tucker Rd|Hood River|OR|97031|(541) 386-3993|http://www.hoodriverchurch.com/
+o127721001700375|Christian Science Society|45.5989|-121.1844||701 Washington St|The Dalles|OR|97058|(541) 298-2711|http://ChristianScienceTheDalles.org/
+o130332965624858|Dufur Christian Church|45.4539|-121.1272||315 Harrison St|Dufur|OR|97021|(541) 467-2257|http://www.dufurchristianchurch.org/
+o132785701688995|KRHP Tv|45.5994|-121.1344||3350 Columbia View Dr|The Dalles|OR|97058|(541) 350-0840|http://www.krhp.org
+o134444945219646|New Life Pentecostal Church|45.6133|-121.2198|pentecostal|2616 W 10th St|The Dalles|OR|97058|(541) 296-3533|http://www.newlifeupc.org
+o134801452868883|House of Grace|45.7171|-121.4658||114 W Jefferson St|Bingen|WA|98605|(509) 493-1145|http://houseofgracewhitesalmon.org/
+o137965861119550|One Life Church|45.5951|-121.1531||2500 Old Dufur Rd|The Dalles|OR|97058|(541) 417-0540|http://www.onelifechurchthedalles.com/
+o144039448781845|Assembly of God Church|45.5614|-121.5636|pentecostal|5780 Highway 35|Mount Hood Parkdale|OR|97041|(541) 352-7269|http://www.ag.org
+o164525547096588|Asbury United Methodist Church|45.7083|-121.5169|methodist|616 State St|Hood River|OR|97031|(541) 386-2578|http://hraumc.org
+o18268639289743|First Baptist Church|45.6987|-121.8875|baptist|290 NW Roosevelt St|Stevenson|WA|98648|(509) 427-8342|http://www.stevensonbaptist.net
+o193467800506034|Gloria Dei Lutheran Church|45.6641|-121.5676|lutheran|4320 Portland Dr|Hood River|OR|97031|(541) 386-2332|http://gloriadeioregon.org/
+o20121107240879|Covenant Christian Church|45.5881|-121.1524||2630 E 18th St|The Dalles|OR|97058|(541) 298-5551|http://www.covenantccc.org/
+o214992834561266|Vineyard Christian Fellowship|45.7065|-121.5204|nondenom|508 9th St|Hood River|OR|97031|(541) 386-7070|http://www.vcfhr.org/
+o221821366103263|Wamic Community Church|45.2297|-121.2712|nondenom|80159 Dodson Rd|Tygh Valley|OR|97063|(541) 544-3032|http://wamiccommunitychurch.com/
+o2389179877750|Sovereign Grace Baptist Church|45.6265|-121.2442|baptist|1003 Sunflower St W|The Dalles|OR|97058|(541) 296-9651
+o243514639056927|Concordia Evangelical Lutheran Church|45.7020|-121.5225|lutheran|1107 Pine St|Hood River|OR|97031|(541) 386-4004|http://www.concordiahoodriver.org/
+o24606505529439|Episcopal Diocese of Eastern Oregon|45.6007|-121.1863|episcopal|601 Union St|The Dalles|OR|97058|(541) 298-4477|http://www.episdioeo.org
+o24781336247693|New Beginnings Church|45.7226|-121.4743||1000 SE Oak St|White Salmon|WA|98672|(509) 493-1909|http://newbeginningsws.org
+o250246310715263|Cornerstone Church|45.5995|-121.1991||1313 Mt Hood St|The Dalles|OR|97058|(541) 604-8986|http://cornerstonechurchtd.com/
+o252904502263481|Pinecrest Church of the Nazarene|45.7216|-121.4683|nazarene|255 Rhine Village Dr|White Salmon|WA|98672|(509) 493-2420|http://www.nazarene.org/
+o257867912036804|Saint Joseph's Church|45.7298|-121.4896|catholic|240 NW Washington St|White Salmon|WA|98672|(509) 493-2828|https://stjosephwhitesalmon.weshareonline.org/WS
+o264470338272980|White River Christian Fellowship|45.2355|-121.1564||83147 Tygh Valley Rd|Tygh Valley|OR|97063|(855) 846-7735|http://www.wrcfellowship.com/
+o266753298915759|Church of the Nazarene|45.7002|-121.5341|nazarene|2168 Belmont Dr|Hood River|OR|97031|(541) 386-2604|https://tithe.ly/give_new/www/
+o268692814166476|Solid Rock Community Church|45.5932|-121.1566|nondenom|2308 E 12th St|The Dalles|OR|97058|(541) 769-0239|http://www.firstchurchalbany.org
+o272456531064757|Lyle Celebration Center|45.6919|-121.2824||715 Washington St|Lyle|WA|98635|(509) 365-3971|https://lylecelebrationcenter.org/
+o30298053598824|St Marks Episcopal Church|45.7063|-121.5223|episcopal|400 11th St|Hood River|OR|97031|(541) 386-2077|https://stmarks-hr.weebly.com
+o3620246814963|Lifeline Baptist Church|45.5948|-121.1807|baptist|801 E 10th St|The Dalles|OR|97058|(541) 296-1508|http://www.milehichurch.org
+o39260601680046|Church of the Nazarene First|45.5996|-121.1992|nazarene|1313 Mount Hood St|The Dalles|OR|97058|(541) 296-2332|http://www.nazarene.org
+o4135266067745|River of Life Assembly|45.6921|-121.5226||979 Tucker Rd|Hood River|OR|97031|(541) 386-3656|http://rolahr.org/
+o41531698362983|Evergreen Community|45.7505|-121.6525||432 Jessup Rd|Bingen|WA|98605|(509) 538-2841
+o43303284385559|Bethany Lutheran Church in The Dalles|45.5937|-121.1567|lutheran|2323 E 12th St|The Dalles|OR|97058|(541) 298-8385|http://gorgelutherans.com/
+o45273661482816|Open Door Ministry|45.6877|-121.5751||4510 Riordan Hill Dr|Hood River|OR|97031|(541) 386-4739
+o48143554516630|United Methodist Church|45.7300|-121.4865|methodist|341 N Main Ave|White Salmon|WA|98672|(509) 493-1308|http://www.whitesalmonumc.org/
+o48844120902961|Shepherd of the Valley Bible Church|45.6972|-121.5179|nondenom|1631 8th St|Hood River|OR|97031|(541) 386-4421|http://svbchr.org/
+o51056621569663|Odell Church Of Christ|45.6354|-121.5470|churchofchrist|3784 Summit Dr|Hood River|OR|97031|(541) 490-7454
+o54290444575731|Faith Bible Church|45.6992|-121.5313|nondenom|1889 Belmont Ave|Hood River|OR|97031|(541) 386-3557|http://www.faithbibleonline.org
+o56454697339086|Maupin Community Evangelical|45.1759|-121.0810||490 5th St|Maupin|OR|97037|(541) 395-2653
+o56659072837802|Encounter Church|45.7226|-121.4743||1000 SE Oak St|White Salmon|WA|98672|(509) 493-1055|http://Encounterchurch.life/
+o60224172451345|Rowena Baptist Church|45.6734|-121.2720|baptist|5964 Mosier-The Dalles Hwy|The Dalles|OR|97058|(541) 296-5933
+o75136709313432|Hood River Valley Christian Church|45.6925|-121.5400||975 Indian Creek Rd|Hood River|OR|97031|(541) 386-2608|http://www.hoodrivervalleychristianchurch.org/
+o77178518891073|Truth Tabernacle of Hood River|45.6814|-121.5283||1331 Tucker Rd|Hood River|OR|97031|(541) 386-5454|http://www.connectattruth.org/
+o7931930669620|Belmont Drive Missionary Baptist Church|45.6941|-121.5618|baptist|4200 Belmont Dr|Hood River|OR|97031|(541) 386-4201|https://belmont-drive-missionary-baptist-church.hub.biz/
+o89495563660383|Covenant Hood River|45.7071|-121.5547||455 Frankton Rd|Hood River|OR|97031|(541) 386-8805|http://www.covenanthr.org/
+o93156990792142|Husum Church of God|45.7982|-121.4874|pentecostal|211 Main St|Husum|WA|98623|(509) 493-2724|http://orwacog.org/locations/husum-community-church-of-god
+r3732558|United Church of Christ Congregational|45.6003|-121.1850|ucc|111 E 5th St|The Dalles|OR|97058|(541) 296-2909|https://uccthedalles.org/
+w1215448718|River Christian Church|45.6980|-121.8873||252 Roosevelt Street|Stevenson|WA|98648|(509) 427-8342|https://riverchristianchurch.net/
+w1312716751|Little Church in the Valley|45.8073|-121.9137|baptist|41 Trout Creek Rd|Stevenson|WA|98610|(509) 427-8344|https://www.littlechurchinthevalley.net/
 w1323466437|Carson Bible Church|45.7280|-121.8210|nondenom|1131 Wind River Road|Carson|WA|98610|(509) 427-8373|https://carsonbiblechurch.org/|Su 10:00
-w1344536322|The Bridge Community Church|45.6952|-121.8866|nondenom||Stevenson|WA|||https://tbccstevenson.org/
-w1344536323|United Methodist Church|45.6948|-121.8861|methodist|325 Jefferson Street|Stevenson|WA|98648|(509) 427-5354
-w245568609|Carson Church of the Nazarene|45.7318|-121.8132|nazarene|92 Dalen Street|Carson|WA||(509) 427-8398|http://www.carsonnaz.org/
-w274633622|Our Lady Star of the Sea Catholic Church|45.6933|-121.8948|catholic||Stevenson|WA
-w280940717|First Church of Christ, Scientist|45.5990|-121.1846|||The Dalles|OR
+w1344536322|The Bridge Community Church|45.6952|-121.8866|nondenom|363 Jefferson St|Stevenson|WA|98648|(509) 427-5368|https://tbccstevenson.org/
+w1344536323|United Methodist Church|45.6948|-121.8861|methodist|325 Jefferson Street|Stevenson|WA|98648|(509) 427-5354|http://gbgm-umc.org/stevenson-wa-umc
+w245568609|Carson Church of the Nazarene|45.7318|-121.8132|nazarene|92 Dalen Street|Carson|WA|98610|(509) 427-8398|http://www.carsonnaz.org/
+w274633622|Our Lady Star of the Sea Catholic Church|45.6933|-121.8948|catholic|725 SW Rock Creek Dr|Stevenson|WA|98648|(509) 427-8478|https://www.stthomascamas.org/74
+w280940717|First Church of Christ, Scientist|45.5990|-121.1846|disciples|909 Court St|The Dalles|OR|97058|(541) 296-6189|http://FCCTD.com/
 w282807397|Templo Betel Asamblea de Dios|45.5991|-121.1876|pentecostal||The Dalles|OR||||||es
-w331558812|Cascade Locks Bible Fellowship|45.6742|-121.8779|nondenom||Cascade Locks|OR
-w404267540|Tucker Road Baptist Church|45.6783|-121.5332|baptist||Hood River|OR
+w331558812|Cascade Locks Bible Fellowship|45.6742|-121.8779|nondenom|550 NW Forest Ln|Cascade Locks|OR|97014|(541) 374-4444|http://clbiblefellowship.org/
+w404267540|Tucker Road Baptist Church|45.6783|-121.5332|baptist|1455 Tucker Rd|Hood River|OR|97031|(360) 944-0963|http://tuckerroadbaptist.com/
 w417101169|Saint John in the Woods Catholic Church|45.3435|-121.9539|catholic|24905 East Woodsey Way|Welches|OR|97067|(503) 622-6338|https://www.mjaparishescluster.org/contact-st-john
-w417101182|The Church On The Mountain|45.3483|-121.9620|nondenom||Welches|OR
-w490957553|First Baptist Church of Odell|45.6342|-121.5444|baptist|3080 Odell Highway|Odell|OR
-w499901723|Parkdale Community Church|45.5199|-121.5941|presbyterian|4910 Baseline Drive|Mount Hood|OR|97041|(541) 352-7747||Su 10:45
-w517815800|Bethel united church of christ|45.7271|-121.4817|ucc||White Salmon|WA|||||w
-w517815801|White Salmon Seventh-day Adventist Church|45.7279|-121.4810|adventist||White Salmon|WA|||https://wsadventist.org||w
+w417101182|The Church On The Mountain|45.3483|-121.9620|nondenom|68211 US-26|Welches|OR|97067|(503) 622-4079|https://www.tcotm.org
+w490957553|First Baptist Church of Odell|45.6342|-121.5444|baptist|3080 Odell Highway|Odell|OR|97031|(541) 354-1863
+w499901723|Parkdale Community Church|45.5199|-121.5941|presbyterian|4910 Baseline Drive|Mount Hood|OR|97041|(541) 352-7747|https://www.parkdalecommunitychurch.org/|Su 10:45
+w517815800|Bethel united church of christ|45.7271|-121.4817|ucc|480 E Jewett Blvd|White Salmon|WA|98672|(509) 493-1747|http://bethelwhitesalmon.org/||w
+w517815801|White Salmon Seventh-day Adventist Church|45.7279|-121.4810|adventist|509 NE Tohomish St|White Salmon|WA|98672|(509) 493-1752|https://wsadventist.org||w
 w592496195|Life In Christ Church|45.6006|-121.2151|pentecostal|3095 Cherry Heights Road|The Dalles|OR|97058|(541) 296-1136|https://christcenter.net/|Su 10:15
-w592762848|Emmanuel Baptist|45.6159|-121.2208|baptist||The Dalles|OR
-w592762850|Faith Luthren|45.6154|-121.2217|||Chenowith|OR
-w592762853|Lighthouse Pentacostal|45.6134|-121.2198||2616 West 10th Street|The Dalles|OR|97058
-w592779386|The Dalles Methodist Church|45.5958|-121.1868|methodist||The Dalles|OR
+w592762848|Emmanuel Baptist|45.6159|-121.2208|baptist|2819 W 10th St|The Dalles|OR|97058|(541) 296-2631|http://ebcthedalles.com/
+w592762850|Faith Luthren|45.6154|-121.2217|lutheran|2810 W 10th St|Chenowith|OR|97058|(541) 296-3586|http://faithlutheranchurchthedalles.com
+w592762853|Lighthouse Pentacostal|45.6134|-121.2198|pentecostal|2616 West 10th Street|The Dalles|OR|97058|(541) 296-3533|http://www.upci.org
+w592779386|The Dalles Methodist Church|45.5958|-121.1868|methodist|305 E 11th St|The Dalles|OR|97058|(541) 296-4675|http://www.thedallesumc.org/
 w592779387|The Big Dream Church for Christ|45.5947|-121.1864||335 East 12th Street|The Dalles|OR|97058|(541) 490-4599|https://www.facebook.com/bdcfc/|Su 10:00-01:30; Mo 07:00-09:30; Fr 07:00-09:30
-w592779392|Dalles Evangelical Church|45.5932|-121.1779|||The Dalles|OR
+w592779392|Dalles Evangelical Church|45.5932|-121.1779||1001 E 12th St|The Dalles|OR|97058|(541) 296-3730|http://www.theevangelicalchurch.com
 w592779393|First Christian Church|45.5880|-121.1525|disciples||The Dalles|OR
 w592799118|Church of Christ|45.6172|-121.1762|churchofchrist||Dallesport|WA
-w592799121|El Buen Pastor|45.5990|-121.1872|||The Dalles|OR
-w592799126|Saint Peter Catholic Church|45.6035|-121.2036|catholic|1222 West 10th Street|The Dalles|OR|97058|(541) 296-2026
+w592799121|El Buen Pastor|45.5990|-121.1872||800 Union St|The Dalles|OR|97058|(541) 980-5639
+w592799126|Saint Peter Catholic Church|45.6035|-121.2036|catholic|1222 West 10th Street|The Dalles|OR|97058|(541) 296-2026|http://www.stpeterstd.org/
 w593082962|La Iglasia Christiana Universal|45.6098|-121.2098|||The Dalles|OR
-w593086984|Calvery Baptist Church|45.5995|-121.1342|baptist||The Dalles|OR
+w593086984|Calvery Baptist Church|45.5995|-121.1342|baptist|3350 Columbia View Dr|The Dalles|OR|97058|(541) 296-2711|http://www.calvarythedalles.org
 w596792522|Saint Mary Catholic Church|45.6991|-121.5266|catholic|1501 Belmont Avenue|Hood River|OR|97031|(541) 386-3373|https://www.stmaryshr.org/
-w699782462|Riverside Community Church|45.7079|-121.5145|ucc||Hood River|OR
-w714358165|North Bonneville Community Church|45.6357|-121.9749|nondenom||North Bonneville|WA
-w749238688|Mt Adams Baptist Church|45.9953|-121.5240|baptist|2366 State Route 141|Trout Lake|WA|98650
-w756778326|Hood River Seventh-day Adventist Church|45.7085|-121.5243|adventist|1223 Oak Street|Hood River|OR|97031
+w699782462|Riverside Community Church|45.7079|-121.5145|ucc|317 State St|Hood River|OR|97031|(541) 386-1412|http://www.riversideucc.com/
+w714358165|North Bonneville Community Church|45.6357|-121.9749|nondenom|1150 Wacomac|North Bonneville|WA|98639|(509) 427-8142|http://northbonnevillecommunitychurch.wordpress.com/
+w749238688|Mt Adams Baptist Church|45.9953|-121.5240|baptist|2366 State Route 141|Trout Lake|WA|98650|(509) 395-2929|http://www.mountadamsbaptistchurch.com/
+w756778326|Hood River Seventh-day Adventist Church|45.7085|-121.5243|adventist|1223 Oak Street|Hood River|OR|97031|(541) 386-3220|http://hoodriveror.adventistchurch.org/
 w759058725|First Presbyterian Church|45.9980|-121.5291|presbyterian|7 Church Road|Trout Lake|WA|98650
-w792630051|St. Paul's Episcopal Church|45.5886|-121.1674|episcopal|1805 Minnesota Street|The Dalles|OR|97058
+w792630051|St. Paul's Episcopal Church|45.5886|-121.1674|episcopal|1805 Minnesota Street|The Dalles|OR|97058|(541) 296-9587|https://stpaulsthedalles.churchtrac.com/
 w803070753|Saint Alphonsus Catholic Church|45.4527|-121.1275|catholic|425 Northeast 2nd Street|Dufur|OR|97021|(541) 467-2580
-w851585368|Shepherd of the Hills Lutheran Church|45.6982|-121.8771|lutheran||Stevenson|WA
-w851585374|Stevenson Seventh Day Adventist Church|45.6955|-121.8804|adventist|41 2nd Street|Stevenson|WA
+w851585368|Shepherd of the Hills Lutheran Church|45.6982|-121.8771|lutheran|273 NE Lutheran Church Rd|Stevenson|WA|98648|(509) 427-5972|http://www.youtube.com/@shepherdofthehills7577
+w851585374|Stevenson Seventh Day Adventist Church|45.6955|-121.8804|adventist|41 2nd Street|Stevenson|WA|98648|(509) 427-8890|https://stevensonwa.adventistchurch.org/
 w851857729|Cascade Chapel Assembly Of God|45.6762|-121.8751|pentecostal||Stevenson|OR

@@ -1,97 +1,248 @@
 n12309454150|Our Lady Queen of Peace Chapel|46.8153|-92.1063|catholic||Duluth|MN
-n13201850995|St. James Catholic Church|46.7439|-92.1697|catholic||Superior|MN
-n13201895109|Our Savior's Lutheran Church|46.7436|-92.1634|lutheran|4825 Grand Avenue|Duluth|MN|55807
+n13201850995|St. James Catholic Church|46.7439|-92.1697|catholic|715 N 57th Ave W|Superior|MN|55807|(218) 624-0125|https://www.stjamesparishduluth.com/
+n13201895109|Our Savior's Lutheran Church|46.7436|-92.1634|lutheran|4825 Grand Avenue|Duluth|MN|55807|(218) 624-3648|http://oursaviorsduluth.org/
 n13619008541|Grace Baptist Church|46.5487|-92.5406|baptist||Mahtowa|MN||(218) 879-5749|https://www.gracecloquet.church/|Su 11:00
-n13833381317|Elim Lutheran Church|46.7416|-92.1753|lutheran|6101 Cody Street|Duluth|MN|55807
-n13833391184|Salem Covenant Church|46.7391|-92.1725|other|339 North 59th Avenue West|Duluth|MN|55807||https://www.salemcovenant.org/|Su 09:00; 10:45
-n13833468257|Christ Temple Church|46.7388|-92.1717||330 North 59th Avenue West|Duluth|MN|55807
-n13905402117|Believer's Church|46.7350|-92.1704|nondenom|30 North 58th Avenue West|Duluth|MN|55807|(218) 409-9660
-n13952610933|Emmanuel Baptist Church|46.8125|-92.1471|baptist||Duluth|MN
-n13952610970|Mount of Olives Baptist Church|46.8134|-92.1410|baptist|1500 Swan Lake Road|Duluth|MN|55811||https://mountofolives.net
-n13954353621|Bethany Community Church|46.7287|-92.1827|nondenom|6700 Grand Avenue|Duluth|MN|55807||https://www.bethanyduluth.org|Su 10:00
-n13954353622|New Fire Church|46.7378|-92.1732|nondenom|5919 Bristol Street|Duluth|MN|55807|||Su 10:00
-n13954439426|Asbury United Methodist Church|46.7277|-92.1845|methodist|6822 Grand Avenue|Duluth|MN|55807
-n14424629095|Shepherd of the Hills Lutheran Church|46.8070|-92.1485|lutheran|802 Maple Grove Road|Duluth|MN|55811
-n14462288883|St. Joseph's Catholic Church|46.8022|-92.1388|catholic|402 North Ebony Avenue|Duluth|MN|55811
-n14462492649|Living Stones Fellowship - Duluth House of Refuge|46.8016|-92.1361|pentecostal|115 West Myrtle Street|Duluth|MN|55811
-n14482978028|Holy Cross Lutheran Church|46.8024|-92.1317|lutheran||Duluth|MN
+n13833381317|Elim Lutheran Church|46.7416|-92.1753|lutheran|6101 Cody Street|Duluth|MN|55807|(218) 624-2690|http://elimlc.com/
+n13833391184|Salem Covenant Church|46.7391|-92.1725|other|339 North 59th Avenue West|Duluth|MN|55807|(218) 624-4859|https://www.salemcovenant.org/|Su 09:00; 10:45
+n13833468257|Christ Temple Church|46.7388|-92.1717||330 North 59th Avenue West|Duluth|MN|55807|(218) 348-1560
+n13905402117|Believer's Church|46.7350|-92.1704|nondenom|30 North 58th Avenue West|Duluth|MN|55807|(218) 409-9660|http://www.jfbduluth.com/
+n13952610933|Emmanuel Baptist Church|46.8125|-92.1471|baptist|1505 Eklund Ave|Duluth|MN|55811|(218) 727-6910|http://www.emmanuelbaptistduluthheights.org
+n13952610970|Mount of Olives Baptist Church|46.8134|-92.1410|baptist|1500 Swan Lake Road|Duluth|MN|55811|(218) 727-3749|https://mountofolives.net
+n13954353621|Bethany Community Church|46.7287|-92.1827|nondenom|6700 Grand Avenue|Duluth|MN|55807|(218) 628-2888|https://www.bethanyduluth.org|Su 10:00
+n13954353622|New Fire Church|46.7378|-92.1732|nondenom|5919 Bristol Street|Duluth|MN|55807|(218) 628-0760|http://newfire.church/|Su 10:00
+n13954439426|Asbury United Methodist Church|46.7277|-92.1845|methodist|6822 Grand Avenue|Duluth|MN|55807|(218) 624-0061|http://www.asburyduluth.org/
+n14424629095|Shepherd of the Hills Lutheran Church|46.8070|-92.1485|lutheran|802 Maple Grove Road|Duluth|MN|55811|(218) 722-4364|http://www.dulutheran.org/
+n14462288883|St. Joseph's Catholic Church|46.8022|-92.1388|catholic|402 North Ebony Avenue|Duluth|MN|55811|(218) 481-7161|https://www.stjosephduluth.com/
+n14462492649|Living Stones Fellowship - Duluth House of Refuge|46.8016|-92.1361|pentecostal|115 West Myrtle Street|Duluth|MN|55811|(218) 728-1754|http://www.duluthhouseofrefuge.com/
+n14482978028|Holy Cross Lutheran Church|46.8024|-92.1317|lutheran|410 N Arlington Ave|Duluth|MN|55811|(218) 722-0132|http://www.holycrossduluth.org/
 n2269966370|Duluth-Superior Friends Meeting|46.8047|-92.0765|quaker||Duluth|MN
 n2269973877|Loaves & Fishes Catholic Worker|46.8025|-92.0749|catholic||Duluth|MN
-n2269984189|Saint Paul's Episcopal Church|46.8032|-92.0761|episcopal||Duluth|MN
-n2490256294|Our Lady of Perpetual Help Catholic Church|46.0072|-92.3730|catholic||Danbury|WI
-n2495711631|St. William Catholic Church|46.5359|-92.1464|catholic||Superior|WI
+n2269984189|Saint Paul's Episcopal Church|46.8032|-92.0761|episcopal|1710 E Superior St|Duluth|MN|55812|(218) 724-3535|http://www.stpaulsduluth.org
+n2490256294|Our Lady of Perpetual Help Catholic Church|46.0072|-92.3730|catholic|7586 Main St E|Danbury|WI|54830|(715) 866-7321
+n2495711631|St. William Catholic Church|46.5359|-92.1464|catholic|3095 E County Road B|Superior|WI|54836|(715) 394-7919|https://superiorcatholics.org/contact-us
 n4824141376|Seventh Day Advent Church|46.7863|-92.1627|adventist|3210 Decker Road|Duluth|MN|55811|(218) 724-8561|http://duluth22.adventistchurchconnect.org/
-n5904401993|Norton Park United Methodists Church|46.7228|-92.1975|methodist|436 N North 79th Avenue West|Duluth|MN|55807
-n5904401994|Westside Vineyard|46.7224|-92.1954|nondenom|410 North 78th Avenue West|Duluth|MN|55807|(218) 464-1925
+n5904401993|Norton Park United Methodists Church|46.7228|-92.1975|methodist|436 N North 79th Avenue West|Duluth|MN|55807|(218) 624-1633|http://minnesotaumc.org/
+n5904401994|Westside Vineyard|46.7224|-92.1954|nondenom|410 North 78th Avenue West|Duluth|MN|55807|(218) 464-1925|http://wsvineyard.org
 n6747268163|Twelve Holy Apostles Orthodox Church|46.7947|-92.0916|orthodox|632 East 2nd Street|Duluth|MN|55805|(218) 722-5957|https://www.12holyapostles.org/
-n6791945550|New Life Community Church|46.6641|-92.4690|nondenom||Carlton|MN
-n6796212147|Northstar Baptist Church|46.7846|-92.1384|baptist|1315 South Arlington Avenue|Duluth|MN|55811
+n6791945550|New Life Community Church|46.6641|-92.4690|nondenom|1699 Highway 210|Carlton|MN|55718|(218) 384-3571|http://WorshipGodWithUs.com/
+n6796212147|Northstar Baptist Church|46.7846|-92.1384|baptist|1315 South Arlington Avenue|Duluth|MN|55811|(218) 722-0119|http://northstarbaptistchurch.com/
 n9244360891|Anchor Point Church|46.9747|-92.2134|||Fredenberg|MN
+o101301294391266|Country Peace Presbyterian Church|46.5908|-92.0668|presbyterian|4694 County Rd A|Superior|WI|54880|(715) 398-0466|https://www.pcusa.org
+o104592080301521|Heritage Baptist Church|46.8134|-92.1240|baptist|2015 Rice Lake Rd|Duluth|MN|55811|(218) 733-0676|http://www.heritagebaptismn.org
+o106021130682228|Grace Lutheran Church|46.8409|-92.2528|lutheran|5454 Miller Trunk Hwy|Hermantown|MN|55811|(218) 729-9054|http://www.gracehermantown.com/
+o107512858647416|Northeastern Minnesota Synod|46.7974|-92.0839||1111 London Rd|Duluth|MN|55802|(218) 724-4424|https://nemnsynod.org/
+o107726062196837|St. John's Lutheran Church|46.8655|-92.4706|lutheran|4893 Independence Rd|Saginaw|MN|55779|(218) 729-6708
+o109061534603288|Bethlehem Lutheran - Twig, Minnesota|46.8438|-92.2577|lutheran|6489 Industrial Rd|Saginaw|MN|55779|(218) 729-6139
+o110427214519880|Duluth Church of Christ|46.7820|-92.1580|churchofchrist|2344 Nanticoke St|Duluth|MN|55811
+o116791097808153|United Lutheran Church of Proctor|46.7494|-92.2247|lutheran|701 3rd Ave|Proctor|MN|55810|(218) 624-4255|https://www.bonfire.com/store/united-lutheran-church-of-proctor/
+o118884035400186|Faith United Methodist Church|46.7197|-92.0997|methodist|1531 Hughitt Ave|Superior|WI|54880|(715) 394-9608|http://www.harborhousecs.org/
+o119216190086760|Faith Baptist Church|46.0136|-92.9320|baptist|601 2nd St SE|Hinckley|MN|55037|(320) 384-6312|http://faithbaptistchurch207.placeweb.site
+o11938018986529|Glen Avon Presbyterian Church|46.8297|-92.0716|presbyterian|2105 Woodland Ave|Duluth|MN|55803|(218) 724-1604|http://glenavonchurch.org/
+o120681169137882|Northern Gate Ministries (formerly New Beginnings)|46.7221|-92.0809||1326 Pine Ave|Superior|WI|54880|(715) 394-6252|https://ngm.church
+o120793587661718|Salem Lutheran Church|46.5771|-92.6279|lutheran|2702 1st St|Barnum|MN|55707|(218) 380-7013|http://www.salemmahtowa.org/
+o120825327305831|The River's Edge Church|46.6637|-92.4198||506 Chestnut Ave|Carlton|MN|55718|(218) 384-4434
+o124127168247109|Kenwood Lutheran Church|46.8209|-92.1079|lutheran|2720 Myers Ave|Duluth|MN|55811|(218) 724-9291|http://www.kenwoodlutheran.org/
+o124422543387289|Oak Lake Lutheran Church|46.3967|-92.5935|lutheran|53131 Shadow Oak Rd|Kerrick|MN|55756|(218) 485-8710|http://www.oaklakechurch.org/
+o124545984085806|Waters of Life LC|46.9605|-92.1569||6221 Rice Lake Rd|Duluth|MN|55803|(218) 721-4476|http://www.WOLDuluth.org/
+o124657542277684|St Paul's Lutheran Church|46.2807|-92.6604|lutheran|7572 Birch St|Bruno|MN|55712|(320) 233-6138|http://plcms.com/
+o126311604009721|Duluth Apostolic Lutheran Church|46.7513|-92.3786|pentecostal|67 W Stark Rd|Esko|MN|55733|(218) 879-3241
+o128130454907435|Renew Church Duluth|46.6624|-92.2734||521 131st Ave W|Duluth|MN|55808|(218) 626-3309|https://www.renewchurchduluth.com/
+o12824444248505|Bethel Lutheran Church|46.6687|-92.1015|lutheran|5821 John Ave|Superior|WI|54880|(715) 392-2033|http://www.bethelsuperior.org
+o131337574851194|Trinity Lutheran Church|46.2780|-92.6598|lutheran|7576 Lincoln St|Bruno|MN|55712|(320) 838-3596|https://www.kettleriverchurchcoop.org/programs/trinity-lutheran-church
+o138295402594518|The River Church|46.8076|-92.0785|pentecostal|1902 E 4th St|Duluth|MN|55812|(218) 728-6471|http://www.riverchurchduluth.org/
+o139093147303327|Apostolic Faith Assembly|46.7252|-92.0962|pentecostal|1102 Cumming Ave|Superior|WI|54880|(715) 392-1670|http://superiorupc.org/
+o139656276221186|Lutheran Church Good Shepherd|46.8359|-92.0339|lutheran|1325 N 45th Ave E|Duluth|MN|55804|(218) 525-1922|https://youtube.com/@lutheranchurchofthegoodshe8021
+o139810892048107|Hope Lutheran Church|46.4522|-92.7620|lutheran|204 Elm Ave|Moose Lake|MN|55767|(218) 485-4673|https://www.hopeofmooselake.com/
+o154579894650091|Jesus Center Church|46.5027|-92.6885||3799 Main St|Barnum|MN|55707|(218) 389-3124
+o155645782301272|First Evangelical Covenant Church|46.7001|-92.0984||3311 Hammond Ave|Superior|WI|54880|(715) 392-4051|http://www.firstcovenantsuperior.org/
+o157268620659159|Faith Baptist Church|46.8077|-92.2800|baptist|5693 Maple Grove Rd|Hermantown|MN|55811|(218) 729-9470|http://fbchermantown.org/
+o159893151873073|St. Mark AME Church Duluth|46.7957|-92.0982|methodist|530 N 5th Ave E|Duluth|MN|55805|(218) 722-5349|http://Www.Stmark-AME.org/
+o160751961443185|Grace Presbyterian Church|46.7863|-92.1627|presbyterian|3210 Decker Rd|Duluth|MN|55811|(218) 349-3535|http://www.gracepresduluth.org
+o161154704602392|Lakeside Presbyterian Church|46.8292|-92.0334|presbyterian|4430 McCulloch St|Duluth|MN|55804|(218) 525-1967|http://www.lakesidepreschurch.org/
+o161974714868554|Forbes United Methodist Church|46.7413|-92.2189|methodist|33 Grove St|Proctor|MN|55810|(218) 624-9390|http://www.forbesproctor.net/
+o163336759919842|Assembly of God|46.1344|-92.8637|pentecostal|701 Commercial Ave N|Sandstone|MN|55072|(320) 245-0345|http://www.ag.org
+o163914193689352|Swan Lake Road Baptist Church|46.9778|-92.6109|baptist|8801 Swan Lake Rd|Alborn|MN|55702|(218) 345-6568
+o164010370086189|Concordia Lutheran Church|46.8374|-92.0760|lutheran|2501 Woodland Ave|Duluth|MN|55803|(218) 728-4229|http://www.duluthconcordia.org/
+o164145108670361|Neighborhood Church|46.7036|-92.2131||9030 Beaudry St|Duluth|MN|55808|(218) 451-2177|http://www.neighborhoodchurchmn.org/
+o168644565176320|Hillside United Methodist Church|46.7753|-92.1483|methodist|1801 Piedmont Ave|Duluth|MN|55811|(218) 727-4257|https://hillsideumchurch.com/
+o172345746518742|Great Lakes Church|46.8406|-92.0321||4501 Glenwood St|Duluth|MN|55804|(218) 525-4951|http://www.glcduluth.org/
+o174649954767874|Living Word Duluth Superior|46.7071|-92.3637||3 Hwy 61|Esko|MN|55733|(218) 251-0277|http://www.mylwds.org/
+o176384009675724|Good Hope - Lakeside|46.8406|-92.0220||1814 N 51st Ave E|Duluth|MN|55804|(218) 879-3828
+o178774477881740|Agc - Upci|46.7917|-92.1738||3882 Haines Rd|Duluth|MN|55811|(218) 727-6058|http://agcduluth.us/
+o184079228265426|Pilgrim Congregational Church|46.8118|-92.0734|ucc|2310 E 4th St|Duluth|MN|55812|(218) 724-8503|http://www.pilgrimduluth.org/
+o185098487314426|Westminster Presbyterian Church|46.7037|-92.2130|presbyterian|9030 Beaudry St|Duluth|MN|55808|(715) 296-3937
+o187004244931842|Saint Rose Catholic Church|46.7418|-92.2296|catholic|3 6th Ave|Proctor|MN|55810|(218) 624-7029
+o187005611645735|Holy Trinity Lutheran Church|46.4894|-92.8763|lutheran|5589 2nd Ave N|Kettle River|MN|55757|(218) 273-6221|http://holytrinitylutheranchurch9.placeweb.site
+o187634698217600|Beth Yeshua Twin Ports|46.7074|-92.0748||69 North 28th Street #26|Superior|WI|54880|(715) 392-1500|http://www.bethyeshuatwinports.com/
+o18885851326935|River of Life Church|46.7177|-92.4528||1002 Carlton Ave|Cloquet|MN|55720|(218) 391-6518|http://www.rolcloquet.com
+o189030165417695|St John's Church|46.8529|-92.0806|catholic|4230 St Johns Ave|Duluth|MN|55803|(218) 724-6332|https://www.saintjohnsduluth.org/
+o190254114817200|Spirit of God Lutheran Church|46.7655|-92.1326|lutheran|2431 W 3rd St|Duluth|MN|55806|(218) 727-5531|http://SpiritofGodLutheran.org/
+o192426022431297|Eastridge Community Church|46.8236|-92.1469|nondenom|3727 W Arrowhead Rd|Duluth|MN|55811|(218) 722-1545|https://linktr.ee/eccduluth
+o195783372772967|Clover Community Church|46.0118|-92.6217|nondenom|50380 State Highway 48|Hinckley|MN|55037|(320) 384-6639|https://clovercommunitychurch.wordpress.com
+o197254869633169|Harvest Church Duluth|46.7436|-92.2302||614 2nd St|Proctor|MN|55810|(218) 600-6150|http://harvestminnesota.org/
+o197763296316764|Finlayson United Methodist|46.2022|-92.9185|methodist||Finlayson|MN|55735|(320) 216-7169|https://www.finlaysonumc.org/
+o199541934797976|Darrow Road Wesleyan Church|46.6181|-92.0868|methodist|4020 S Darrow Rd|Superior|WI|54880|(715) 394-4401|http://www.darrowroad.org/
+o19998669831023|Engage Church|46.7585|-92.1338||2920 W Michigan St #200|Duluth|MN|55806|(352) 408-9412
+o206254109465838|Four Rivers Fellowship|46.9259|-92.9146||102 E 8th Ave|Floodwood|MN|55736|(507) 573-1269|https://give.tithe.ly/
+o207680868831657|Hope Lutheran Church|46.9294|-92.9149|lutheran|401 MN-73|Floodwood|MN|55736|(218) 476-2259|http://www.hopelutheranfloodwood.org/
+o209631564974965|Saint John's Church|46.9536|-92.1326||6110 Church Rd|Duluth|MN|55803|(218) 721-4857|https://www.saintjohnsduluth.org
+o212286735249967|Barnum United Methodist Church|46.5014|-92.6931|methodist|3762 Front St|Barnum|MN|55707|(218) 389-6876|http://www.barnumumc.org
+o214758320414077|St Francis Church|46.6530|-92.4195|catholic|509 Sunrise Dr|Carlton|MN|55718|(218) 384-4563|http://www.dioceseduluth.org/Carlton--St--Francis
+o215278487784048|Superior Seventh-day Adventist Church|46.7256|-92.0962|adventist|1028 Cumming Ave|Superior|WI|54880|(715) 394-6650|https://superiorwi.adventistchurch.org/
+o216546118322386|Diocese of Duluth|46.8168|-92.0662|catholic|2830 E 4th St|Duluth|MN|55812|(218) 724-9111|http://www.dioceseduluth.org/
+o218453855508711|Pioneer Parish|46.7063|-92.0805||229 N 28th St|Superior|WI|54880|(715) 392-4751
+o218667182065875|Cromwell Methodist Church|46.6794|-92.8841|methodist|Highway 210 And Highway 73|Cromwell|MN|55726
+o218695643736050|St. Elizabeth Catholic Church|46.6630|-92.2244|catholic|614 99th Ave W|Duluth|MN|55808|(218) 626-2283|http://www.dioceseduluth.org/Duluth--St--Elizabeth
+o227323454527866|First Love Full Gospel Church|46.7223|-92.1953|pentecostal|410 N 78th Ave W|Duluth|MN|55807|(218) 628-3084
+o229201128019332|St Luke's Catholic Church|46.1293|-92.8673|catholic|122 Commercial Ave N|Sandstone|MN|55072|(320) 245-5175|https://www.stpatrick-luke.org
+o229582149993023|Lake Superior Interfaith Community Church|46.8065|-92.0900|nondenom|1414 E Ninth St|Duluth|MN|55805|(218) 724-6554|https://www.lsicc.org/
+o230273963303697|Living Grace Church|46.0104|-92.7394||39105 State Highway 48|Hinckley|MN|55037||http://www.allgrace.org/
+o232789554577691|Mustard Tree Baptist Duluth|46.7828|-92.1032|baptist|Online|Duluth|MN|||https://www.mustardtreeduluth.com/
+o234431084470049|Safe Harbor Fellowship|46.7304|-92.0931|lutheran|632 Grand Ave|Superior|WI|54880|(715) 392-9944
+o235738078452523|Pike Lake Presbyterian Church|46.8658|-92.2706|presbyterian|5611 Martin Rd|Duluth|MN|55811|(218) 729-8445|http://northernlight.church
+o236407677031021|Faith Lutheran Church|46.3904|-92.9708|lutheran|16875 Farm to Market Rd|Sturgeon Lake|MN|55783|(218) 658-4424
+o237247146262484|Mt Olive Lutheran Church|46.8060|-92.0728|lutheran|2012 E Superior St|Duluth|MN|55812|(218) 724-2500|https://mtoliveduluth.org/
+o237855655498956|Faith Lutheran Church|46.9248|-92.5549|lutheran|5697 Hwy 7|Saginaw|MN|55779|(218) 345-6474
+o240133594459606|St John's Free Lutheran Church|46.8227|-92.1433|lutheran|3601 W Arrowhead Rd|Duluth|MN|55811|(218) 727-7270|http://stjohnsfreelutheran.com/
+o241272883743407|Catholic Diocese of Superior WI|46.7240|-92.0997|catholic|1201 Hughitt Ave|Superior|WI|54880|(715) 392-2937|http://catholicdos.org/
+o244442591348773|Faith Lutheran Church|46.8409|-92.0222|lutheran|1814 North 51st Avenue Waste|Duluth|MN|55804|(218) 525-2779|http://lakesidefaith.org
+o246076022815617|St Andrew's By The Lake|46.7546|-92.0746||2802 Minnesota Ave|Duluth|MN|55802|(218) 727-1262|http://www.standrewsbythelake.org/
+o246251639630971|Esko Apostolic Lutheran Church|46.7101|-92.3449|pentecostal|25 Church Rd|Esko|MN|55733|(218) 879-3882|http://www.esko-apostolic.org/
+o246271742916485|St. Raphael Catholic Church|46.8517|-92.2876|catholic|5779 Seville Rd|Duluth|MN|55811|(218) 729-7537|https://www.straphaelandstrose.com
+o246938055956889|Dell Grove Emmanuel Lutheran|46.1143|-92.9746|lutheran|16726 Grindstone Lake Rd|Sandstone|MN|55072|(320) 245-2449|http://www.gelsandstone.org/
+o247002823836688|Revive City Church of Duluth|46.8055|-92.0757||1830 E 1st St|Duluth|MN|55812|(218) 606-1169|http://www.revivecityduluth.com/
+o249159059996317|Assembly of God Parsonage|46.9322|-92.9125|pentecostal|219 1st Ave E|Floodwood|MN|55736|(218) 476-1677
+o249276206281840|Duluth Congregational Church|46.8241|-92.0495|ucc|3833 E Superior St|Duluth|MN|55804|(218) 525-1911
+o250021063618676|Moose Lake Covenant Church|46.4547|-92.7649||700 5th St|Moose Lake|MN|55767|(218) 485-4800|http://www.moosecov.com/
+o250550688377701|Danbury United Methodist Church|46.0082|-92.3704|methodist|7520 Water St|Swiss|WI|54830|(715) 866-8646
+o251497405142014|Bethlehem Lutheran Church|46.7493|-92.2263|lutheran|701 3rd St|Proctor|MN|55810|(218) 624-5828|https://www.bethlehem-church.org
+o254149684638590|Abundant Life of Duluth, MN|46.7378|-92.1732||5919 Bristol St|Duluth|MN|55807|(218) 628-0760|http://www.abundantlifeduluth.org/
+o255244334753912|Bethesda Lutheran Church|46.6643|-92.4201|lutheran|204 5th St N|Carlton|MN|55718|(218) 384-4501|http://www.bethesdacarlton.org
+o257499133809791|Northern Light Christian Church|46.8361|-92.3241||6108 Rose Rd|Duluth|MN|55810|(218) 341-6348|http://www.NorthernLight.Church/
+o259090655918783|Redemption Ministries|46.7852|-92.1035||118 N 3rd Ave W|Duluth|MN|55802
+o259571443563930|Redeemer Lutheran Church|46.6945|-92.2206|lutheran|9503 Grand Ave|Duluth|MN|55808|(218) 626-1630|http://redeemerlutheranchurch89.placeweb.site
+o260045700887036|St Paul Lutheran Church LCMS|46.0190|-92.9511|lutheran|405 2nd St NW|Hinckley|MN|55037|(320) 384-6267|https://www.stpaulhinckleymn.org/
+o261504382843976|Hinckley Seventh-Day Adventist Church|46.0142|-92.9293|adventist|550 1st St NE|Hinckley|MN|55037|(320) 384-6167
+o264336532424640|Floodwood New Life Community Church|46.9287|-92.9107|nondenom|11698 Hwy 8|Floodwood|MN|55736|(218) 476-2553
+o264684117974019|Hope City Church Duluth|46.7929|-92.0999||417 N 3rd Ave E|Duluth|MN|55805|(218) 830-2711|https://linktr.ee/hopecitychurchduluth
+o265686594559850|Northwood United Methodist Church|46.7063|-92.3812|methodist|62 W Highway 61|Esko|MN|55733|(218) 879-0233|http://northwoodesko.com/
+o267601632677569|Augustana Lutheran Church|46.7461|-92.2809|lutheran|3251 Midway Rd|Duluth|MN|55810|(218) 628-1306|http://augustana.com
+o267696995826298|Hope Lutheran Church|46.8077|-92.3446|lutheran|4093 Munger Shaw Rd|Duluth|MN|55720|(218) 729-6380|http://hopelutheranchurch.net
+o268502453137209|The Vineyard Church Eastside|46.8243|-92.0493|nondenom|3833 E Superior St|Duluth|MN|55804|(218) 525-3462|http://duluthvineyard.org/
+o269270781321043|Dewey Borea Gospel Tabernacle|46.5843|-92.1814||4954 S Dedham Rd|Superior|WI|54880|(715) 394-4831
+o270024243239814|St. Benedict Catholic Church|46.8233|-92.1017|catholic|1419 St Benedict St|Duluth|MN|55811|(218) 724-4828|https://sbsjjtriparish.org/
+o271175372155248|First Presbyterian Church|46.0115|-92.9039|presbyterian|1813 Fire Monument Rd|Hinckley|MN|55037|(320) 384-6440|http://www.firstpreshinckley.org/
+o271873539314000|New Life Lutheran Church|46.8258|-92.1730|lutheran|4320 Haines Rd|Duluth|MN|55811|(218) 464-4584|http://newlifeduluth.org/
+o274729398518127|Peace Lutheran Church|46.2022|-92.9209|lutheran|2177 MN-18|Finlayson|MN|55735|(320) 233-6138|http://plcms.com/
+o275571798965687|Zion Lutheran Church ELCA|46.0121|-92.7452|lutheran|38523 State Highway 48|Hinckley|MN|55037|(320) 384-0096|http://zionlutherancloverdale.org/
+o276409127231707|Hope United Methodist Church|46.8225|-92.0799|methodist|301 W St Marie St|Duluth|MN|55803|(218) 724-2266|http://HopeMethodistChurch.com/
+o278059775023271|Twin Ports Church|46.8432|-92.0814||3211 Allendale Ave|Duluth|MN|55803||http://twinportschurch.org/
+o27916693502910|Central Assembly of God|46.7029|-92.0960|pentecostal|3000 Hammond Ave|Superior|WI|54880|(715) 394-5567|http://www.centralassembly.church/
+o279596007891638|Bethlehem Lutheran Church|46.8947|-92.3687|lutheran|6537 Industrial Rd|Saginaw|MN|55779|(218) 729-6139|http://bethlehemsaginaw.org
+o30599973174692|Rock Hill Chester Park|46.8099|-92.0856||819 N 18th Ave E|Duluth|MN|55812|(218) 728-4714|http://RockHillCC.org/
+o35134938200708|Our Redeemer's Free Lutheran Church|46.7128|-92.1220|lutheran|2125 Missouri Ave|Superior|WI|54880|(715) 395-3787|http://our-redeemers.org/
+o36298596381078|Jesus Is Life Ministries Church|46.7404|-92.1694||501 N 57th Ave W|Duluth|MN|55807|(218) 624-7910|http://jlwm.org/
+o37356788973944|Church of Victory|46.2264|-92.7835||68479 Beaver Tail Rd|Askov|MN|55704|(320) 838-3602
+o3795906032436|Gethsemane Covenant Church|46.8352|-92.2387||4479 Ugstad Rd|Hermantown|MN|55811|(218) 729-6534|http://gethsemanecovenant.org/
+o38737677881392|St Philip Neri Catholic Church|46.8662|-92.4700|catholic|4904 Independence Rd|Saginaw|MN|55779|(218) 729-0190
+o40238803535066|Arise Church|46.7159|-92.4463||1604 Selmser Ave|Cloquet|MN|55720|(218) 499-9809|http://AriseChurch.life/
+o40415054671213|Trinity Episcopal Church|46.8079|-92.1964|episcopal|4903 Maple Grove Rd|Hermantown|MN|55811|(218) 729-7957|http://www.trinityhermantown.webs.com/
+o40721358659096|SonLife Community Church|46.6202|-92.3911|nondenom|417 Alcohol Rd|Wrenshall|MN|55797|(218) 384-4760|https://www.sonlifechurch.com
+o41109615107071|Woodland Wesleyan Church|46.1404|-92.2394|methodist|33921 State Road 35|Danbury|WI|54830|(715) 244-3649|http://www.superiorcitychurch.com/about-us/pastor-jason
+o41142262761373|Bethel Lutheran Church|46.7069|-92.4283|lutheran|1012 29th St|Scanlon|MN|55720|(218) 879-9723
+o41347711625927|Family of God Lutheran Church|46.8660|-92.1100|lutheran|4097 Martin Rd|Duluth|MN|55803|(218) 724-9210|https://www.youtube.com/@familyofgodlutheranchurch-7249
+o42761359471429|Son Life Community Church|46.6184|-92.3851|nondenom|108 Broadway|Wrenshall|MN|55797|(218) 384-4760|http://www.sonlifechurch.com
+o51633783975285|Rutlege Bible Church|46.2608|-92.8686|nondenom|2673 2nd Ave|Rutledge|MN|55795|(715) 816-4002
+o53132607424994|Holy Family Church|46.7470|-92.4911|catholic|280 Reservation Rd|Cloquet|MN|55720|(218) 879-9047
+o53397749899813|Faith Community Church of the Nazarene|46.0039|-92.3708|nazarene|7535 Peet St|Danbury|WI|54830||http://www.nazarene.org
+o54922422696795|West Side Church|46.4493|-92.9081||4496 Walczak Rd|Kettle River|MN|55757|(218) 382-0155|http://www.westsidechurch.com/cgi-sys/suspendedpage.cgi
+o56240669420946|Moose Lake United Methodist Church|46.4530|-92.7593|methodist|301 3rd St|Moose Lake|MN|55767|(218) 485-4605|http://www.mooselakeumc.com/
+o57447299808332|Zion Lutheran Church|46.0926|-92.3272|lutheran|78389 Main St|Sandstone|MN|55072|(320) 242-3822
+o60038302763805|St John's Free Lutheran Church|46.2003|-92.9288|lutheran|6461 Finlayson Rd|Finlayson|MN|55735|(320) 233-6462
+o63241267460245|Danforth Community Chapel|46.1429|-92.6373||57092 Wolf Creek Rd|Sandstone|MN|55712|(320) 245-2813|http://www.bruno-mn.minnesota-bd.com
+o64798499011744|Anchor Point Community Church|46.8363|-92.0196|nondenom|5202 Colorado St|Duluth|MN|55804|(218) 625-6200|http://www.anchorpointchurch.org/
+o70071630658685|Pine Hill Lutheran Church|46.7089|-92.2807|lutheran|5702 Old Highway 61|Duluth|MN|55810|(218) 624-9260|http://pinehilllutheranchurch1.placeweb.site
+o75247878370402|Memorial Drive Bible Fellowship|46.2181|-92.7455|nondenom|67331 State Highway 23|Askov|MN|55704|(320) 838-3733|http://www.memorialdrivebiblefellowship.com
+o75439159339548|Elim Lutheran Church|46.5196|-92.5063|lutheran|2077 County Road 6|Barnum|MN|55707|(218) 389-3129|http://www.elimblackhoof.org/
+o75718350158734|Lutheran Campus Ministry|46.8227|-92.0805|lutheran|321 Gold St|Duluth|MN|55811|(218) 728-1124|https://bulldoglink.d.umn.edu/organization/lutherancampusministry
+o81307691696444|Peace In Christ Lutheran Church|46.8082|-92.2083|lutheran|5007 Maple Grove Rd|Hermantown|MN|55811|(218) 729-9473|http://www.piclutheran.org/
+o83249069610178|Bethany Lutheran Church|46.6789|-92.8685|lutheran|5660 Highway 210|Cromwell|MN|55726|(218) 644-3640|http://www.bethanybethlehem.org/
+o83310360841869|Victory Way Outreach Ministry|46.7522|-92.1520|pentecostal|332 N 40th Ave W|Duluth|MN|55807|(218) 727-4483
+o84100269161083|BLC - Askov|46.1881|-92.7778|lutheran|6318 Kirke alle|Askov|MN|55704|(320) 838-3191|http://www.blcaskov.com/
+o84270754550820|Hawk Ridge Church of Christ|46.8405|-92.0340|churchofchrist|4401 Glenwood St|Duluth|MN|55804|(218) 481-1882|https://hawkridge.church/
+o84431549895398|Newman Catholic Campus Ministry|46.8223|-92.0820|catholic|421 W St Marie St|Duluth|MN|55811|(218) 728-3757|http://www.bulldogcatholic.org/
+o87214603388165|Family Worship Church|46.4408|-92.7784||4580 S Arrowhead Ln|Moose Lake|MN|55767|(218) 485-6033|https://mooselakechurch.com/contact
+o8949079664911|New Life Covenant Church|46.8960|-92.4081||5309 Dickerman Rd|Saginaw|MN|55779|(218) 729-5476|http://www.newlifecov.net/
+o90367315445087|Lake Point Church|46.7239|-92.1022||1226 Ogden Ave|Superior|WI|54880|(715) 817-3900|http://www.lakepointsuperior.com
+o92855917722270|St Michael's Church|46.8321|-92.0248|catholic|4901 E Superior St|Duluth|MN|55804|(218) 525-1902|https://www.stmichaelsduluth.org
+o9347507965932|Christ Lutheran Church|46.7843|-92.1599|lutheran|2415 Ensign St|Duluth|MN|55811|(218) 722-7537|http://clcduluth.org/
+o96240106291235|Duluth Bible Fellowship|46.6592|-92.2225|nondenom|313 97th Ave W|Duluth|MN|55808|(218) 626-4981|http://www.duluthbible.org
+o97877914093522|Hinckley Evangelical Free Church|46.0084|-92.9372||518 Barry Ave|Hinckley|MN|55037|(320) 384-6387|https://hinckleyefc.podbean.com/
 r20712145|One Life Community Church|46.8409|-92.0224|nondenom||Duluth|MN
-w1093943483|Duluth Gospel Tabernacle|46.7725|-92.1176|||Duluth|MN
+w1093943483|Duluth Gospel Tabernacle|46.7725|-92.1176||1515 W Superior St|Duluth|MN|55806|(218) 722-1928|http://www.thebridgeduluth.org/
 w1107975919|St. George Serbian Orthodox Church|46.6697|-92.2306|orthodox|1216 104th Avenue West|Duluth|MN|55808|(218) 626-1856|https://stgeorgeduluthchurch.com/
-w1127847423|Trinity Luthren Church|46.8027|-92.0925|lutheran||Duluth|MN
-w1128556301|First Lutheran Church|46.7974|-92.0838|lutheran||Duluth|MN
-w114714531|Hermantown Community Church|46.8065|-92.1933|pentecostal|4880 Maple Grove Road|Hermantown|MN||(218) 729-8797|https://www.hermantownchurch.com/
+w1127847423|Trinity Luthren Church|46.8027|-92.0925|lutheran|1108 E 8th St|Duluth|MN|55805|(218) 724-9369|https://tlcduluth.org/
+w1128556301|First Lutheran Church|46.7974|-92.0838|lutheran|1100 E Superior St|Duluth|MN|55802|(218) 728-3668
+w114714531|Hermantown Community Church|46.8065|-92.1933|pentecostal|4880 Maple Grove Road|Hermantown|MN|55811|(218) 729-8797|https://www.hermantownchurch.com/
 w1152565691|Old Apostolic Lutheran Church|46.8630|-92.0736|lutheran|3730 Martin Road|Duluth|MN|55803||https://oldapostoliclutheranchurch.org/woodland_park
-w1230752211|St. Patrick's Catholic Church|46.0143|-92.9407|catholic||Hinckley|MN
-w1230752301|First Lutheran Church|46.0133|-92.9411|lutheran||Hinckley|MN
+w1230752211|St. Patrick's Catholic Church|46.0143|-92.9407|catholic|203 Lawler Ave S|Hinckley|MN|55037|(320) 384-6313|http://www.st-patrick-parish.com
+w1230752301|First Lutheran Church|46.0133|-92.9411|lutheran|301 Lawler Ave S|Hinckley|MN|55037|(320) 384-6393|http://www.flchinckley.org/
 w1241613382|St Isidore's|46.3825|-92.8204|catholic||Sturgeon Lake|MN
-w1254705231|St. Mary's Catholic Church|46.3178|-92.8350|catholic||Willow River|MN
-w1273213339|Grace Luthern Church|46.1274|-92.8639||339 Division Street|Sandstone|MN|55072
+w1254705231|St. Mary's Catholic Church|46.3178|-92.8350|catholic|8115 Lake St|Willow River|MN|55795|(218) 372-3284|http://www.stmarywillowriver.org
+w1273213339|Grace Luthern Church|46.1274|-92.8639|lutheran|339 Division Street|Sandstone|MN|55072|(320) 245-2449|http://www.gelsandstone.org/
 w1318570656|Cathedral of Our Lady of the Rosary|46.8166|-92.0682|catholic|2801 East 4th Street|Duluth|MN|55812|(218) 728-3646|https://www.duluthcathedral.com/
-w1321707249|Mahtowa Covenant Church|46.5741|-92.6295|other|2732 2nd Street|Mahtowa|MN|55707
-w1388556603|Peace United Church of Christ|46.8047|-92.0979|ucc|1111 N 11th Ave E|Duluth|MN|55805
-w1420442326|Salem Lutheran Church|46.7900|-92.1766|lutheran||Duluth|MN
-w1420443863|Apostolic Gospel Church|46.7918|-92.1737|pentecostal|3882 Haines Road|Duluth|MN|55811
-w1453248065|St. Lawerence Church|46.7778|-92.1569|catholic|2410 Morris Thomas Road|Duluth|MN|55811|(218) 722-2259
+w1321707249|Mahtowa Covenant Church|46.5741|-92.6295|other|2732 2nd Street|Mahtowa|MN|55707|(218) 389-6307|http://www.covchurch.org
+w1388556603|Peace United Church of Christ|46.8047|-92.0979|ucc|1111 N 11th Ave E|Duluth|MN|55805|(218) 724-3637|http://www.peaceucc.org/
+w1420442326|Salem Lutheran Church|46.7900|-92.1766|lutheran|4715 Hermantown Rd|Duluth|MN|55811|(218) 727-1357|http://www.slecduluth.org/
+w1420443863|Apostolic Gospel Church|46.7918|-92.1737|pentecostal|3882 Haines Road|Duluth|MN|55811|(218) 727-6058|http://www.agcduluth.us
+w1453248065|St. Lawerence Church|46.7778|-92.1569|catholic|2410 Morris Thomas Road|Duluth|MN|55811|(218) 722-2259|http://catholicduluth.org/
 w1453413762|Bethany Lutheran Church|46.7668|-92.1300|lutheran||Duluth|MN
 w1453413794|R. Ralph Ministries|46.7664|-92.1314|||Duluth|MN
-w1453491379|Redemption Fellowship Ministry|46.7633|-92.1356||2701 West 3rd Street|Duluth|MN|55806
-w1535506515|Midway Christian Fellowship|46.7459|-92.2808||3251 Midway Road|Duluth|MN|55810||https://www.midwayfellowship.org/
-w1590515764|United Protestant Church|46.6947|-92.2117||830 88th Avenue West|Duluth|MN|55808||https://unitedprotestantchurch.org/
-w167030650|Saint Mary Star of the Sea|46.7928|-92.0971|catholic|325 East 3rd Street|Duluth|MN|55805|(218) 722-3078
-w175008970|Duluth Bible Church|46.8319|-92.0740|nondenom||Duluth|MN
-w184732649|Sawyer Chapel|46.6694|-92.6334||3247 Soukkala Rd|Sawyer|MN
-w195140259|Our Savior's Lutheran Church|46.7152|-92.1240|lutheran|1924 Wyoming Avenue|Superior|WI|54880
-w195152398|Hope Congregational Church|46.7162|-92.1248|ucc|1827 Wyoming Avenue|Superior|WI|54880
-w195360030|Calvary Baptist Church|46.7133|-92.1197|baptist|2812 North 21st Street|Superior|WI|54880
-w195493405|Bayside Baptist Church|46.7198|-92.1340|baptist|3915 North 16th Street|Superior|WI|54880
-w195493410|St. Alban's Episcopal Church|46.7199|-92.1318|episcopal|1510 New York Avenue|Superior|WI|54880
-w195592785|St. Francis Xavier Catholic Church|46.7034|-92.0474|catholic|2316 East 4th Street|Superior|WI|54880
-w195644100|Concordia Lutheran Church|46.7178|-92.1006|lutheran|1702 John Avenue|Superior|WI|54880
-w195774582|The Vineyard Church|46.7118|-92.0857|nondenom|603 Faxon Street|Superior|WI|54880
-w246422965|The Vineyard Church|46.8244|-92.1054|nondenom|1533 W Arrowhead Rd|Duluth|MN|55811||||w
+w1453491379|Redemption Fellowship Ministry|46.7633|-92.1356||2701 West 3rd Street|Duluth|MN|55806|(218) 348-4930|http://redemptionministryfellowship.org/
+w1535506515|Midway Christian Fellowship|46.7459|-92.2808||3251 Midway Road|Duluth|MN|55810|(218) 628-1306|https://www.midwayfellowship.org/
+w1590515764|United Protestant Church|46.6947|-92.2117||830 88th Avenue West|Duluth|MN|55808|(218) 626-2570|https://unitedprotestantchurch.org/
+w167030650|Saint Mary Star of the Sea|46.7928|-92.0971|catholic|325 East 3rd Street|Duluth|MN|55805|(218) 722-3078|http://stmarystaroftheseaduluth.com/
+w175008970|Duluth Bible Church|46.8319|-92.0740|nondenom|201 W St Andrews St|Duluth|MN|55803|(218) 724-5914|http://www.duluthbible.org/
+w184732649|Sawyer Chapel|46.6694|-92.6334||3247 Soukkala Rd|Sawyer|MN|55780|(218) 393-7011|http://sawyercemetery1.placeweb.site
+w195140259|Our Savior's Lutheran Church|46.7152|-92.1240|lutheran|1924 Wyoming Avenue|Superior|WI|54880|(715) 394-3472|http://www.superioroslc.com/
+w195152398|Hope Congregational Church|46.7162|-92.1248|ucc|1827 Wyoming Avenue|Superior|WI|54880|(715) 394-9363|http://www.ccccusa.com/
+w195360030|Calvary Baptist Church|46.7133|-92.1197|baptist|2812 North 21st Street|Superior|WI|54880|(715) 394-4241|https://calbaptist.org
+w195493405|Bayside Baptist Church|46.7198|-92.1340|baptist|3915 North 16th Street|Superior|WI|54880|(715) 394-6002|http://www.baysidesuperior.org/
+w195493410|St. Alban's Episcopal Church|46.7199|-92.1318|episcopal|1510 New York Avenue|Superior|WI|54880|(715) 392-2536|http://www.stalbanthemartyr.wordpress.com/
+w195592785|St. Francis Xavier Catholic Church|46.7034|-92.0474|catholic|2316 East 4th Street|Superior|WI|54880|(715) 398-7174|http://stfrancisxaviersuperior.com
+w195644100|Concordia Lutheran Church|46.7178|-92.1006|lutheran|1702 John Avenue|Superior|WI|54880|(715) 394-3762|http://www.concordiasuperior.org/
+w195774582|The Vineyard Church|46.7118|-92.0857|nondenom|603 Faxon Street|Superior|WI|54880|(218) 728-4714|https://www.rockhillcc.org/superior/
+w246422965|The Vineyard Church|46.8244|-92.1054|nondenom|1533 W Arrowhead Rd|Duluth|MN|55811|(218) 525-3462|http://www.duluthvineyard.org||w
 w264339189|The Landing Church|46.7251|-92.2152||9302 West Skyline Parkway|Duluth|MN|55810|(218) 729-2950|https://www.thelanding.church/|Mo, Tu, Th 09:00-16:00; We 09:00-19:30; Su 09:00-12:00|w
 w286357820|Cathedral of Christ the King Catholic Church|46.7213|-92.0942|catholic|1410 Baxter Avenue|Superior|WI|54880|(715) 392-8511|https://superiorcatholics.org/
-w293569526|St. Matthews Lutheran Church|46.7079|-92.3571|lutheran||Esko|MN
+w293569526|St. Matthews Lutheran Church|46.7079|-92.3571|lutheran|4 Elizabeth Ave|Esko|MN|55733|(218) 879-3510|https://www.youtube.com/@StMatthewsEsko
 w425894771|Zion Lutheran Church|46.7066|-92.4530|lutheran|1000 Washington Avenue|Cloquet|MN|55720|(218) 879-4647|https://zioncloquet.org/
-w458951710|Pilgrim Lutheran Church|46.7202|-92.0905|lutheran|820 Belknap Street|Superior|WI|54880||https://plcsuperior.org/
-w460266670|Zion Lutheran Church|46.7078|-92.0494|lutheran|2022 East 2nd Street|Superior|WI|54880
-w462987979|Holy Assumption Catholic Church|46.6719|-92.1048|catholic|5601 Tower Avenue|Superior|WI|54880
-w462987983|St. Anthony Catholic Church|46.6842|-92.0201|catholic|4315 East 3rd Street|Superior|WI|54880
-w49234807|First Presbyterian Church of Duluth|46.7911|-92.0963|presbyterian|300 East 2nd Street|Duluth|MN|55805|(218) 722-1745|||w
-w494889712|Big Lake Covenant Church|46.7214|-92.5965||702 Salmi Road|Cloquet|MN|55720
-w53306655|Rock Hill Community Church|46.7675|-92.1340|nondenom|2401 West 5th Street|Duluth|MN|55806||||w
-w543738590|Lakeview Covenant Church|46.8370|-92.0559|other|1001 Jean Duluth Road|Duluth|MN|55804
-w574934303|Hope Community Church|46.7190|-92.1052|other||Superior|WI
-w60942990|First United Methodist Church|46.7965|-92.1061|methodist|230 East Skyline Parkway|Duluth|MN|||https://www.fumcduluth.com/
-w617218519|United Presbyterian Church|46.7067|-92.0657|presbyterian||Superior|WI
-w617218526|Christ Lutheran Church|46.7054|-92.0626|lutheran||Superior|WI
-w625311202|Holy Family Catholic Church|46.7651|-92.1319|catholic|2430 West 3rd Street|Duluth|MN|55806
-w669734565|Good Hope Church|46.7102|-92.4647||55 Armory Road|Cloquet|MN|55720|(218) 879-3828|https://goodhope.ag/
+w458951710|Pilgrim Lutheran Church|46.7202|-92.0905|lutheran|820 Belknap Street|Superior|WI|54880|(715) 392-4731|https://plcsuperior.org/
+w460266670|Zion Lutheran Church|46.7078|-92.0494|lutheran|2022 East 2nd Street|Superior|WI|54880|(715) 398-3663|http://www.zionsuperior.org
+w462987979|Holy Assumption Catholic Church|46.6719|-92.1048|catholic|5601 Tower Avenue|Superior|WI|54880|(715) 394-7919|http://stwilliamparish.net/
+w462987983|St. Anthony Catholic Church|46.6842|-92.0201|catholic|4315 East 3rd Street|Superior|WI|54880|(715) 398-3261|https://superiorcatholics.org/
+w49234807|First Presbyterian Church of Duluth|46.7911|-92.0963|presbyterian|300 East 2nd Street|Duluth|MN|55805|(218) 722-1745|http://fpcduluth.org/||w
+w494889712|Big Lake Covenant Church|46.7214|-92.5965||702 Salmi Road|Cloquet|MN|55720|(218) 879-5142|http://www.covchurch.org
+w53306655|Rock Hill Community Church|46.7675|-92.1340|nondenom|2401 West 5th Street|Duluth|MN|55806|(218) 728-4714|http://rockhillcc.org/||w
+w543738590|Lakeview Covenant Church|46.8370|-92.0559|other|1001 Jean Duluth Road|Duluth|MN|55804|(218) 525-6625|http://bio.site/lakeviewcovenant
+w574934303|Hope Community Church|46.7190|-92.1052|other|1604 Banks Ave|Superior|WI|54880|(715) 394-9475|https://hccsuperior.churchcenter.com/
+w60942990|First United Methodist Church|46.7965|-92.1061|methodist|230 East Skyline Parkway|Duluth|MN|55811|(218) 727-5021|https://www.fumcduluth.com/
+w617218519|United Presbyterian Church|46.7067|-92.0657|presbyterian|229 North 28th Street|Superior|WI|54880|(715) 392-4751|http://www.upc-superior.com/
+w617218526|Christ Lutheran Church|46.7054|-92.0626|lutheran|320 N 28th St E|Superior|WI|54880|(715) 398-3680|http://christlutheran-superior.org/
+w625311202|Holy Family Catholic Church|46.7651|-92.1319|catholic|2430 West 3rd Street|Duluth|MN|55806|(218) 722-4445|http://www.holyfamilyduluth.org
+w669734565|Good Hope Church|46.7102|-92.4647|pentecostal|55 Armory Road|Cloquet|MN|55720|(218) 879-3828|https://goodhope.ag/
 w718500483|Gloria Dei Lutheran Church|46.7943|-92.0938|lutheran|219 North 6th Avenue East|Duluth|MN|55805|(218) 722-3381|https://gloriadeiduluth.org/_index.php
 w789742523|Presbytery of Northern Waters|46.6757|-92.0075|presbyterian||Parkland|WI
-w789742524|Twin Ports Baptist Church|46.6756|-92.0088|baptist||Parkland|WI
-w790239621|Northbay Community Church|46.7131|-92.0615|nondenom||Superior|WI
-w871740694|The Water's Edge Community Church|46.7676|-92.1287|nondenom|2202 West 3rd Street|Duluth|MN|55806
-w871740708|First Covenant Church|46.7683|-92.1270|||Duluth|MN
+w789742524|Twin Ports Baptist Church|46.6756|-92.0088|baptist|208 52nd Ave E|Parkland|WI|54880|(715) 398-6947|http://twinportsbaptistchurch.com/
+w790239621|Northbay Community Church|46.7131|-92.0615|nondenom|1316 E 5th St|Superior|WI|54880|(715) 398-6308|http://northbaychurch.org/
+w871740694|The Water's Edge Community Church|46.7676|-92.1287|nondenom|2202 West 3rd Street|Duluth|MN|55806|(218) 722-4141|http://www.thewatersedge.net/
+w871740708|First Covenant Church|46.7683|-92.1270||2101 W 2nd St|Duluth|MN|55806|(218) 722-5451|http://www.firstcovduluth.org/
 w874911768|Queen of Peach Parish|46.7193|-92.4590|catholic|102 4th Street|Cloquet|MN|55720|(218) 879-6793|https://www.qopparish.com/||w
 w875306576|St Pauls Lutheran Church|46.7091|-92.4447|lutheran|1705 Wilson Avenue|Cloquet|MN|55720|(218) 879-5956|https://stpaulscloquet.org/||w
 w875334361|Our Saviour's Lutheran Church|46.7126|-92.4522|lutheran|615 12th Street|Cloquet|MN|55720|(218) 879-1535|https://oursaviorscloquet.org/||w
 w875334372|Grace Baptist Church|46.7133|-92.4497|baptist|601 14th Street|Cloquet|MN|55720|(218) 879-5749|https://www.gracecloquet.com/
 w879863212|Neighborhood Church of Cloquet|46.7215|-92.4570|||Cloquet|MN||(218) 451-2177|https://neighborhoodchurchmn.org/|Su 10:00
 w887675342|Journey Christian Church|46.7066|-92.4485||1400 Washington Avenue|Cloquet|MN|55720|(218) 879-6765|https://www.cloquetchurch.com/|Sa 18:00; Su 08:30,10:30
-w94620520|Alliance Community Church|46.8225|-92.1209|nondenom||Duluth|MN||||Su 09:00-11:00
-w972387606|Community Worship Center|46.1260|-92.8692||114 Minnesota Street|Sandstone|MN|55072
-w972387660|Evangelical Free Church|46.1334|-92.8654||505 main st|Sandstone|MN|55072
+w94620520|Alliance Community Church|46.8225|-92.1209|nondenom|2621 W Arrowhead Rd|Duluth|MN|55811|(218) 722-2404|http://www.cmalliance.org|Su 09:00-11:00
+w972387606|Community Worship Center|46.1260|-92.8692||114 Minnesota Street|Sandstone|MN|55072|(320) 245-2464|http://www.cwcfamily.com/
+w972387660|Evangelical Free Church|46.1334|-92.8654||505 main st|Sandstone|MN|55072|(320) 245-2459|http://www.sandstoneefc.com/

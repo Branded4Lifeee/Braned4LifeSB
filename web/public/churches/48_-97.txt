@@ -1,49 +1,89 @@
 n3961851370|St. John the Baptist|48.3547|-96.7182|catholic||Argyle|MN
 n3962413224|Saterdal Lutheran Church|48.2229|-96.1083|lutheran|23855 170th Avenue Northeast|Thief River Falls|MN
 n3964739054|Bethlehem Lutheran Church|48.2626|-96.3249|lutheran|26497 130th Avenue Northwest|Newfolden|MN|56738
-n3966718421|Silver Creek Lutheran Church|48.2031|-96.1083|lutheran|22479 170th Avenue Northeast|Thief River Falls|MN
+n3966718421|Silver Creek Lutheran Church|48.2031|-96.1083|lutheran|22479 170th Avenue Northeast|Thief River Falls|MN|56701|(218) 681-7079
 n3969074143|Bethlehem Lutheran Church|48.1797|-96.0420|lutheran|20228 210th Street Northeast|Thief River Falls|MN
 n3969207537|Bethania Lutheran Free Church|48.3673|-96.4696|lutheran|19631 340 St. NW|Newfolden|MN
 n3975277960|Rindal Scandinavian Lutheran Church|48.2192|-96.2836|lutheran|23511 110th Avenue Northwest|Newfolden|MN
 n4032315647|Alma Lutheran Church|48.3119|-96.6555|lutheran|28098 300th Street Northwest|Argyle|MN|56713|(218) 437-8171|https://almaaflc.org
-n4052099001|Assumption Catholic Church of Florian|48.4424|-96.6273|catholic|26932 390th Street Northwest|Strandquist|MN|56758||https://www.wiktel.net/assumption/
+n4052099001|Assumption Catholic Church of Florian|48.4424|-96.6273|catholic|26932 390th Street Northwest|Strandquist|MN|56758|(218) 478-3578|https://www.wiktel.net/assumption/
 n4133714448|Zion Lutheran Church|48.5301|-96.4108|lutheran|450th Street Northwest|Karlstad|MN|56732
 n4208247136|Ringbo Emmanual Lutheran Church|48.3440|-96.1337|lutheran|15730 320th Street Northeast|Middle River|MN
 n4228866161|Salem Lutheran church|48.4854|-96.6726|lutheran|29053 420th Street Northwest|Stephen|MN
-n4525514211|Bethel Lutheran Church|48.6979|-96.1852|lutheran|930 Old Ridge Road|Greenbush|MN|56726
-n4729508139|Maria Lutheran Church|48.6453|-96.9129|lutheran||Kennedy|MN
-n6574877903|Blessed Sacrament Offices|48.6975|-96.1837|catholic||Greenbush|MN
-n6820786029|First Lutheran Church|48.4518|-96.8764|lutheran||Stephen|MN
-n6820786072|St Stephen Rectory|48.4495|-96.8778|catholic||Stephen|MN
-n6838518096|Saint Rose of Lima Catholic Church|48.3331|-96.8259|catholic||Argyle|MN
-n6838518097|Our Saviors Free Lutheran Church|48.3305|-96.8251|lutheran||Argyle|MN
+n4525514211|Bethel Lutheran Church|48.6979|-96.1852|lutheran|930 Old Ridge Road|Greenbush|MN|56726|(218) 782-2571
+n4729508139|Maria Lutheran Church|48.6453|-96.9129|lutheran|401 W County Road 7|Kennedy|MN|56733|(218) 674-4311
+n6574877903|Blessed Sacrament Offices|48.6975|-96.1837|catholic|300-316|Greenbush|MN|56726|(218) 782-2467|http://www.bscgreenbush.com/
+n6820786029|First Lutheran Church|48.4518|-96.8764|lutheran|573 Stephen Ave|Stephen|MN|56757|(218) 478-3895|http://www.flcstephen.com/
+n6820786072|St Stephen Rectory|48.4495|-96.8778|catholic|515 5th St|Stephen|MN|56757|(218) 478-2231|http://www.wiktel.net/ststephens
+n6838518096|Saint Rose of Lima Catholic Church|48.3331|-96.8259|catholic|501 3rd St|Argyle|MN|56713|(218) 437-6341
+n6838518097|Our Saviors Free Lutheran Church|48.3305|-96.8251|lutheran|502 1st St|Argyle|MN|56713|(218) 437-6476
 n6838518100|Our Saviour's Lutheran Church|48.3327|-96.8205|lutheran||Argyle|MN
-n6841714695|Lancaster Covenant Church|48.8571|-96.8052|||Lancaster|MN
-n6841714696|Sion Lutheran Church|48.8572|-96.8034|lutheran||Lancaster|MN
-w344190528|Resurrection Community Church|48.5767|-96.5217|lutheran||Karlstad|MN
+n6841714695|Lancaster Covenant Church|48.8571|-96.8052||108 3rd St|Lancaster|MN|56735|(218) 762-7901|https://www.lancastercovenant.com/
+n6841714696|Sion Lutheran Church|48.8572|-96.8034|lutheran|301 Central Ave|Lancaster|MN|56735|(218) 762-1691|http://www.sionlutheran.com/
+o102025352281469|NorthLand Assembly Badger|48.7817|-96.0144|baptist|114 Tamarack St|Badger|MN|56714|(218) 528-4557|http://www.northlandassembly.com/
+o105183045117205|Community Church|48.1229|-96.1313|nondenom|17042 160th Ave NE|Thief River Falls|MN|56701|(218) 681-2285|https://www.communitychurchinternational.org/
+o112410201369592|New Beginnings Parish|48.1942|-96.9976||199 Fering St|Alvarado|MN|56710|(218) 965-4638|http://newbeginningsparish.com/
+o115276393086359|Alma Free Lutheran Church|48.3862|-96.4657|lutheran|19594 350th St NW|Newfolden|MN|56738|(218) 874-2101|http://www.almaaflc.org
+o118526701351970|Abundant Life Lutheran Church|48.0965|-96.1749|lutheran|1602 Pennington Ave S|Thief River Falls|MN|56701|(218) 681-2300
+o131666581293160|Open Arms SDA fellowship|48.1139|-96.1735|adventist|401 St Paul Ave S|Thief River Falls|MN|56701|(218) 681-2790|https://openarmsfellowshipmn.adventistchurch.org/
+o132354195175440|Our Redeemer Lutheran Church|48.7839|-96.0121|lutheran|101 E Atlantic Ave|Badger|MN|56714|(218) 528-3231|http://www.ourredeemersofbadger.org/
+o134089999649417|Nexus Church|48.1191|-96.1707|pentecostal|246 Kendall Ave N|Thief River Falls|MN|56701|(218) 681-4716|http://www.nexuschurchmn.com/
+o147969303803876|Trinity Lutheran Church|48.1199|-96.1787|lutheran|325 Horace Ave N|Thief River Falls|MN|56701|(218) 681-1310|http://www.trinitylutherantrf.org/
+o152640066316197|Warren Evangelical Covenant Church|48.1954|-96.7622||112 N 6th St|Warren|MN|56762|(218) 745-4191|http://www.warrencovenantchurch.org/
+o16477251318561|Warren Assembly of God|48.1980|-96.7742|pentecostal|623 N Main St|Warren|MN|56762|(218) 745-7634|https://ag.org/
+o181210608539297|Westaker Free Lutheran Church|48.3570|-96.3232|lutheran|321 E Minnesota Ave|Newfolden|MN|56738|(218) 874-7925|https://www.westaker.org/
+o181972152771540|Holy Trinity Catholic Church|48.0787|-96.8608|catholic|37663 140th St NW|Warren|MN|56762|(218) 745-5853
+o182501252868958|St. Bernard's Catholic Church|48.1178|-96.1838|catholic|105 Knight Ave N|Thief River Falls|MN|56701|(218) 681-3571|http://www.stbernardscc.org/
+o198291558037263|Melo Lutheran Church|48.0792|-96.7033|lutheran|Rural Angus|Angus|MN|56762|(218) 689-2780|http://oursaviors-melo.org/
+o20917679557691|Our Saviors Church|48.1052|-96.1446||2075 Highway 59 S|Thief River Falls|MN|56701|(218) 681-4643|http://www.oursavioursaflctrf.com
+o23201142867975|United Free Lutheran Church|48.6946|-96.1897|lutheran|845 Old Ridge Rd|Greenbush|MN|56726|(218) 782-2249|http://www.unitedfreeaflc.com/
+o233197900494152|Zion Lutheran Church|48.2252|-96.3534|lutheran|14263 240th St NW|Viking|MN|56760|(218) 523-4995|http://zionluthchurch.com
+o237160338495068|St Mary's Catholic Church|48.7849|-96.0109|catholic||Badger|MN|56714|(218) 528-3268|http://stmaryscatholicchurch.com
+o245066745828823|Presbyterian Church|48.7787|-96.9476|presbyterian||Hallock|MN|56728|(218) 843-2196|http://www.pcusa.org/
+o254172796012127|Evangelical Free Church|48.3563|-96.3304||128 2nd St|Newfolden|MN|56738|(218) 874-8785|http://www.newfoldenefc.org/
+o256182123093053|St. Patrick's Catholic Church|48.7717|-96.9429|catholic|170 5th St S|Hallock|MN|56728|(218) 843-2323|http://saintpatrickhallock.com/
+o263836668487950|Cornerstone Baptist Church|48.1224|-96.1741|baptist|601 Dewey Ave N|Thief River Falls|MN|56701|(218) 689-2937|http://cornerstonetrf.org/
+o266129394981123|Our Savior's Lutheran Church|48.1957|-96.7755|lutheran|220 W Johnson Ave|Warren|MN|56762|(218) 745-4478|http://www.oursaviors-melo.org/
+o270975527329828|Grace United Methodist Church|48.1981|-96.7695|methodist|505 N 3rd St|Warren|MN|56762|(218) 745-4301|https://www.facebook.com/profile.php
+o271520805411907|Grace Lutheran Church|48.7731|-96.9441|lutheran|321 S Birch Ave|Hallock|MN|56728|(218) 843-3665|http://www.glcpa.org
+o276726354587497|Badger Creek Free Lutheran Church|48.7810|-96.0150|lutheran|202 Tamarack St|Badger|MN|56714|(218) 528-3247|https://www.aflc.org/
+o279629287431294|Bethlehem/Nazareth Lutheran Churches|48.3553|-96.3305|lutheran|145 2nd St SW|Newfolden|MN|56738||https://www.bethlehem-nazareth.org/
+o280687089888938|Silverton Lutheran Church|48.1361|-96.0884|lutheran|17982 180th St NE|Thief River Falls|MN|56701
+o29198037748554|Zion Lutheran Church|48.1949|-96.7580|lutheran|State Hwy 1|Warren|MN|56762|(218) 745-4766|http://zionlutheranwarren.org
+o32942109975792|First Lutheran Church|48.1947|-96.7628|lutheran|105 S 6th St|Warren|MN|56762|(218) 745-4221|http://www.flcpittsburgh.org
+o33704412967197|Viking Covenant Church|48.2205|-96.4073||111 3rd Ave|Viking|MN|56760|(218) 523-4735|https://www.vikingcovenant.com/
+o44782690327928|First Baptist Church|48.1204|-96.1781|baptist|414 Horace Ave N|Thief River Falls|MN|56701|(218) 681-2477|http://firstdallas.org
+o49056941760513|Oiland Church|48.8450|-96.1624||30714 210th Ave|Greenbush|MN|56726|(218) 782-3211|http://www.greenbushmn.govoffice2.com/
+o55839939298091|Kennedy Covenant Church|48.6451|-96.9046||603 E County Road 7|Kennedy|MN|56733|(218) 674-4336
+o73168691478825|Trinity Lutheran Church|48.7739|-96.9427|lutheran|215 3rd St S|Hallock|MN|56728|(218) 843-8887|http://www.trinitylutheranchurch.com/
+o79219729826595|Immanuel Lutheran Church|48.2176|-96.6088|lutheran|23511 260th Ave NW|Warren|MN|56762|(218) 779-6207|https://www.immanuellutheranchurchlcms.org/
+o84687669524576|Melo Lutheran Church|48.1051|-96.5864|lutheran|Rural Angus|Warren|MN|56762|(218) 689-2780|http://oursaviors-melo.org/
+o86097824025341|Eidsvold Lutheran Church|48.6596|-96.6062|lutheran|202 Cleveland Ave|Halma|MN|56729|(218) 265-2714
+o95238733238746|Harvest Church|48.1977|-96.7694||228 E Johnson Ave|Warren|MN|56762|(218) 382-4425|https://harvestchurchmn.com/
+w344190528|Resurrection Community Church|48.5767|-96.5217|lutheran|104 Mc Kinley Ave|Karlstad|MN|56732|(218) 436-3341|https://rcckarlstad.com/
 w344192703|Bethel Lutheran Church|48.5762|-96.5212|lutheran||Karlstad|MN
 w344197238|Karlstad Baptist Church|48.5790|-96.5237|baptist||Karlstad|MN
-w344198543|First Lutheran Church|48.5747|-96.5233|lutheran||Karlstad|MN
+w344198543|First Lutheran Church|48.5747|-96.5233|lutheran|306 Roosevelt Ave|Karlstad|MN|56732|(218) 436-2406|http://www.flckarlstad.com/
 w344201594|Karlstad Assembly of God|48.5745|-96.5176|pentecostal||Karlstad|MN
 w344365592|Seventh-Day Adventist Church|48.5676|-96.5124|adventist||Karlstad|MN
-w344368066|Gospel Tabernacle|48.5727|-96.5253|pentecostal||Karlstad|MN
-w344532464|St. Edward's Catholic Church|48.5786|-96.5146|catholic||Karlstad|MN
-w504461426|United Methodist Church|48.1177|-96.1779|methodist||Thief River Falls|MN
-w520632267|Zion Lutheran Church|48.7331|-96.6671|lutheran||Lake Bronson|MN
-w520667277|Community Covenant Church|48.7354|-96.6671|||Lake Bronson|MN
-w545903484|Evangelical Covenant Church|48.1186|-96.1627|||Thief River Falls|MN
-w545903564|St. John's Lutheran Church|48.1163|-96.1617|lutheran||Thief River Falls|MN
-w545903584|River of Life Church|48.1144|-96.1549|||Thief River Falls|MN
-w545909559|Our Saviour's Lutheran Church|48.1055|-96.1446|lutheran||Thief River Falls|MN
-w551186700|Thief River Falls Evangelical Free Church|48.1187|-96.1872|||Thief River Falls|MN
-w554102268|Thief River Falls Seven-Day Adventist Church|48.1049|-96.1688|adventist||Thief River Falls|MN
-w556342291|St Pauli Church|48.0348|-96.1124|||Thief River Falls|MN
-w577867822|St Joseph's Catholic Rectory|48.4401|-96.1652|catholic||Middle River|MN
-w577867826|First Lutheran Church|48.4377|-96.1642|lutheran||Middle River|MN
-w577929940|Nazareth Lutheran Church|48.2926|-96.1909|lutheran||Newfolden|MN
+w344368066|Gospel Tabernacle|48.5727|-96.5253|pentecostal|415 Pembina Trl S|Karlstad|MN|56732|(218) 436-2507|http://wiktel.net/kgtab/
+w344532464|St. Edward's Catholic Church|48.5786|-96.5146|catholic|119 Harding St|Karlstad|MN|56732|(218) 436-7833|http://bscgreenbush.com/
+w504461426|United Methodist Church|48.1177|-96.1779|methodist|116 Horace Ave N|Thief River Falls|MN|56701|(218) 681-4388|https://www.thiefriverumc.org/
+w520632267|Zion Lutheran Church|48.7331|-96.6671|lutheran|228 Hill St|Lake Bronson|MN|56734|(218) 754-2491
+w520667277|Community Covenant Church|48.7354|-96.6671||215 Main St|Lake Bronson|MN|56734|(218) 754-4700|http://www.communitycovenantchurch.org
+w545903484|Evangelical Covenant Church|48.1186|-96.1627||1425 3rd St E|Thief River Falls|MN|56701|(218) 681-4449|http://www.trfcovenantchurch.org/
+w545903564|St. John's Lutheran Church|48.1163|-96.1617|lutheran|101 S Pine Ave|Thief River Falls|MN|56701|(218) 681-4488|http://www.wiktel.net/stjohntrf
+w545903584|River of Life Church|48.1144|-96.1549||1565 US-59|Thief River Falls|MN|56701|(218) 681-1469|http://www.riveroflifechurchtrfmn.com/
+w545909559|Our Saviour's Lutheran Church|48.1055|-96.1446|lutheran||Thief River Falls|MN||(218) 681-4643|http://www.oursavioursaflctrf.com/
+w551186700|Thief River Falls Evangelical Free Church|48.1187|-96.1872||211 Arnold Ave N|Thief River Falls|MN|56701|(218) 681-3855|http://trfefc.org/
+w554102268|Thief River Falls Seven-Day Adventist Church|48.1049|-96.1688|adventist|1024 Tindolph Ave S|Thief River Falls|MN|56701|(218) 681-4606|http://www.trfsda.com/
+w556342291|St Pauli Church|48.0348|-96.1124||11015 170th Ave NE|Thief River Falls|MN|56701|(218) 681-3801|http://www.historicstpauli.org/
+w577867822|St Joseph's Catholic Rectory|48.4401|-96.1652|catholic||Middle River|MN|56737|(218) 222-3422
+w577867826|First Lutheran Church|48.4377|-96.1642|lutheran|210 Park Ave|Middle River|MN|56737|(218) 222-3622|http://www.wiktel.net/MRFirstLutheran
+w577929940|Nazareth Lutheran Church|48.2926|-96.1909|lutheran|202 Marshall Ave|Newfolden|MN|56738|(218) 449-3856|http://www.wiktel.net/nazlc
 w601813613|St. Olaf Lutheran Church|48.5736|-96.8945|lutheran||Kennedy|MN
-w620667581|Zion Lutheran Church|48.1216|-96.1820|lutheran||Thief River Falls|MN
-w633106922|Redeemer Lutheran Church|48.1116|-96.1633|lutheran||Thief River Falls|MN
-w639823968|Calvary Lutheran Church|48.0150|-96.2135|lutheran||Thief River Falls|MN
-w844897178|Epiphany Station|48.1205|-96.1820|||Thief River Falls|MN
+w620667581|Zion Lutheran Church|48.1216|-96.1820|lutheran|505 Main Ave N|Thief River Falls|MN|56701|(218) 681-3296|http://www.ziontrf.org/
+w633106922|Redeemer Lutheran Church|48.1116|-96.1633|lutheran|1300 Nora St E|Thief River Falls|MN|56701|(218) 681-3390
+w639823968|Calvary Lutheran Church|48.0150|-96.2135|lutheran|413 Water Ave|Thief River Falls|MN|56754|(218) 964-5750|https://penningtoncountyresources.org
+w844897178|Epiphany Station|48.1205|-96.1820||403 Main Ave N|Thief River Falls|MN|56701|(218) 683-5237|https://www.epiphanystation.com/
 w951310144|Holy Rosary Church|48.9552|-96.8211|catholic|3843 290Th Ave|Lancaster|MN|56735

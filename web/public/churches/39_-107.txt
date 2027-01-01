@@ -1,29 +1,67 @@
-n13650585238|The Stone Church Gathering|39.2832|-106.0626|nondenom|13 South Main Street|Alma|CO|||https://almastonechurch.com|Su 10:30
+n13650585238|The Stone Church Gathering|39.2832|-106.0626|nondenom|13 South Main Street|Alma|CO|80420|(719) 839-2362|https://almastonechurch.com|Su 10:30
 n2454925382|Chapel in the Pines|39.2145|-106.9383||5307 Owl Creek Road|Snowmass Village|CO|81615
-n6289395297|Calvary Chapel Vail Valley|39.6566|-106.6338|nondenom|31621 US-6|Edwards|CO|81632||https://ccvv.org/
+n6289395297|Calvary Chapel Vail Valley|39.6566|-106.6338|nondenom|31621 US-6|Edwards|CO|81632|(970) 926-3880|https://ccvv.org/
 n6289395338|Calvary Christian Fellowship|39.6442|-106.8864||35 Lindbergh Drive|Gypsum|CO|81637||https://acalvarychurch.com/
 n6595582785|Leadville Seventh-Day Adventist Church|39.2532|-106.2843|adventist||Leadville|CO
 n6786598528|St Dunstan's Angelican Church|39.6018|-106.0083|episcopal|40 Cove Boulevard|Dillon|CO|80435
 n9697456591|Leadville Community Church|39.2494|-106.2924|nondenom|623 Harrison Avenue|Leadville|CO|80461|(970) 390-5570|https://leadvillecommunitychurch.org|Su 10:00-12:00
+o102023285919132|Breckenridge Christian Ministries|39.4812|-106.0514||103 Sawmill Rd|Breckenridge|CO|80424|(970) 453-9393|http://www.bcmcommunity.org/
+o102196823025174|Lord of the Mountains Lutheran Church|39.6316|-106.0478|lutheran|56 US-6|Dillon|CO|80435|(970) 468-6809|http://www.lordofthemountains.org
+o113994099438329|Vail Interfaith Chapel|39.6412|-106.3784||19 Vail Rd|Vail|CO|81657|(970) 476-3347|http://www.vailchapel.com/
+o118574644003347|Crossroads Church Aspen|39.1956|-106.8300||726 W Francis St|Aspen|CO|81611|(970) 925-7828|https://stephenroysewoodrow.substack.com/p/the-great-physician-and-divine-healing
+o133085642914986|United Methodist Church of Eagle Valley|39.6553|-106.8252|methodist|333 E 2nd St|Eagle|CO|81631|(970) 328-6598|http://www.umcofeaglevalley.org/
+o142954870449654|Centro Cristiano Vida Nueva|39.6467|-106.6062||33520 US-6|Edwards|CO|81632|(970) 524-8432|https://www.nonprofitfacts.com/CO/Centro-Cristiano-Vida-Nueva-Eagle.html
+o143235242613247|Connect Church|39.6453|-106.9482||105 Oak Ridge Ct|Gypsum|CO|81637|(970) 393-6479|https://linktr.ee/ConnectChurchCO
+o143700427609559|Edwards Interfaith Chapel|39.6514|-106.6262||32138 US-6|Edwards|CO|81632|(970) 569-3284|http://edwardsinterfaithchapel.org
+o149145653104655|The Church at Agape Outpost|39.5555|-106.0464||15404 Highway 9|Breckenridge|CO|80424|(970) 453-1247|http://www.agapeoutpost.org/
+o166681158703115|Grace Fellowship Gypsum|39.6456|-106.8801||525 McGregor Dr|Gypsum|CO|81637|(970) 445-3101|http://www.gracefellowshipgypsum.com/
+o179228121378230|Chapel at Beaver Creek|39.6016|-106.5187||33 Elk Track Rd|Avon|CO|81620|(970) 845-9449|http://www.beavercreekchapel.com
+o20023037415634|Cornerstone Church|39.2490|-106.2909||117 E 6th St|Leadville|CO|80461|(720) 629-3129|http://www.coornerstonechurchbv.com
+o209813701035300|Summit Church Colorado|39.6288|-106.0446|||Dillon|CO
+o210417287171448|Gypsum Seventh-Day Adventist Church|39.6455|-106.9529|adventist|118 Eagle St|Gypsum|CO|81637||http://www.rmcsda.org/
+o210587532034337|Covenant Presbyterian Church|39.6412|-106.3787|presbyterian|19 Vail Rd|Vail|CO|81657|(970) 477-0383|http://covenantvail.org
+o21069884513289|Mountain Crest Baptist Church|39.2569|-106.2947|baptist|1600 Harrison Ave|Leadville|CO|80461|(719) 486-1390
+o228582152743413|Eagle Vineyard Church|39.6527|-106.8315|nondenom|422 McIntire St #3|Eagle|CO|81631|(970) 640-7206|http://www.eaglevineyard.com/
+o23187949826269|Snowmass Chapel|39.2145|-106.9383||5307 Owl Creek Rd|Snowmass Village|CO|81615|(970) 923-6192
+o236905753170973|St. Clare Parish|39.6016|-106.5188|catholic|33 Elk Track Rd|Avon|CO|81620|(970) 926-2821|http://www.stclareparish.com
+o237540986858398|St George's Episcopal Church|39.2466|-106.2937|episcopal|200 W 4th St|Leadville|CO|80461|(719) 486-3087|http://stgeorgeleadville.org/
+o242278832451733|Gracious Savior Lutheran Church|39.6466|-106.6062|lutheran|33520 US-6|Edwards|CO|81632|(970) 926-3550|http://www.gracioussavior.org/
+o247908433763858|First Lutheran Church of Gypsum|39.6455|-106.9529|lutheran|400 2nd St|Gypsum|CO|81637|(970) 524-7919|http://www.firstlutheranofgypsum.com/
+o260231580891192|Snowmass Chapel|39.1810|-106.8107||1280 S Ute Ave|Aspen|CO|81611|(970) 923-6192
+o260582728613108|Eagle River Presbyterian Church|39.6248|-106.4963|presbyterian|455 Nottingham Ranch Rd|Avon|CO|81620|(970) 748-0040|http://www.erpc.org/
+o265328505335110|New Life Assembly of God|39.6411|-106.5301|pentecostal|480 Nottingham Rd|Avon|CO|81620|(970) 827-4102|https://www.vailnewlife.org/
+o265909167505619|Iglesia Siloe Leadville|39.2361|-106.3154||1942 US Highway 24|Leadville|CO|80461|(719) 293-0551||||es
+o272478310298739|First Presbyterian Church|39.2424|-106.3067|presbyterian|299 McWethy Dr|Leadville|CO|80461|(719) 486-0673|http://firstpresleadville.org
+o278556105274386|Unity of the Mountains|39.6431|-106.5796||25 Mill Loft St|Edwards|CO|81632|(970) 260-7764|http://unityvail.com
+o30967010322547|Abundant Life Church|39.6393|-106.0728||400 Palmers Dr|Silverthorne|CO|80498|(970) 468-0870|http://summitcountychurch.org
+o39163457643398|Great Divide Calvary|39.5140|-106.0511||107 Denison Placer Road|Breckenridge|CO|80424|(970) 470-2877|http://www.greatdividecalvary.org/
+o43587641671856|Episcopal Church of the Transfiguration|39.6412|-106.3784|episcopal|19 Vail Rd|Vail|CO|81657|(970) 763-5945|https://episcopalvail.com/
+o46903091258448|Iglesia Apostólica Monte Sinaí|39.6465|-106.9481||106 Oak Ridge Dr Ste 208|Gypsum|CO|81637|(970) 376-2165||||es
+o51426953521933|Trinity Church|39.6418|-106.5959||90 Lariat Loop|Edwards|CO|81632|(970) 926-1759|http://www.trinityvailvalley.org/
+o5439695190757|Mount of the Holy Cross Lutheran Church|39.6412|-106.3784|lutheran|19 Vail Rd|Vail|CO|81657|(970) 476-6610|http://mountholycross.org/
+o64094417848112|Immanuel Fellowship|39.5725|-106.0848||83 Nancy's Place|Frisco|CO|80424|(970) 668-6060|https://linktr.ee/immanuel_fellowship
+o65221288066929|Iglesia Apostolica de la Fe en Cristo Jesus|39.6452|-106.9517|pentecostal|118 Eagle St|Gypsum|CO|81637|(720) 226-6829||||es
+o8083635389817|Good Shepherd Lutheran Church|39.2495|-106.3001|lutheran|530 W 8th St|Leadville|CO|80461|(719) 486-0280|http://goodshepherdleadville.org
+o9033815364153|First Baptist Church|39.6378|-106.9533|baptist|900 2nd St|Gypsum|CO|81637|(970) 524-7990|http://www.fbcgypsum.org/
 w131082457|Rocky Mountain Bible Church|39.5760|-106.0946|nondenom|600 East Main Street|Frisco|CO|80443|(970) 668-3395|https://www.rmbc.org|Su 10:00
 w1415826319|Saint Patrick Catholic Chapel|39.5851|-106.4281|catholic|458 Main Street|Minturn|CO|81645|(970) 827-9559|http://www.saintpatrickminturn.com
 w1415826515|Saint Patrick Catholic Church|39.5844|-106.4286|catholic|476 Pine Street|Minturn|CO|81645|(970) 827-9559|http://www.saintpatrickminturn.com
 w225428346|Saint Mary Catholic Church|39.4813|-106.0441|catholic|109 South French Street|Breckenridge|CO|80424|(970) 668-0250|https://www.summitcatholic.org/
-w225432017|Father Dyer United Methodist Church|39.4838|-106.0431|methodist||Breckenridge|CO
-w226266520|Christ Lutheran Church|39.5648|-106.0515|lutheran||Frisco|CO
-w226316030|Summit County Church of Christ|39.5666|-106.0913|churchofchrist|1002 7th Avenue|Frisco|CO|80443
-w227810723|Aspen Chapel|39.1940|-106.8409||77 Meadowood Drive|Aspen|CO|81611
-w228118782|Christ Episcopal Church|39.1968|-106.8272|episcopal||Aspen|CO
-w228279449|Christian Science Society|39.1933|-106.8308|other||Aspen|CO
+w225432017|Father Dyer United Methodist Church|39.4838|-106.0431|methodist|310 Wellington Rd|Breckenridge|CO|80424|(970) 453-2250|http://www.fatherdyer.church/
+w226266520|Christ Lutheran Church|39.5648|-106.0515|lutheran|16072 Highway 9|Frisco|CO|80424|(970) 453-8019|http://christlutheranbreck.org/
+w226316030|Summit County Church of Christ|39.5666|-106.0913|churchofchrist|1002 7th Avenue|Frisco|CO|80443|(970) 668-5072|http://summitcountychurchofchrist.com/
+w227810723|Aspen Chapel|39.1940|-106.8409|nondenom|77 Meadowood Drive|Aspen|CO|81611|(970) 925-7184|http://www.aspenchapel.org
+w228118782|Christ Episcopal Church|39.1968|-106.8272|episcopal|536 W North St|Aspen|CO|81611|(970) 925-3278|https://www.youtube.com/@ChristEpiscopalChurchAspen
+w228279449|Christian Science Society|39.1933|-106.8308|other|734 W Main St|Aspen|CO|81611|(970) 925-7315|http://csaspen.org/church-services
 w228881676|Saint Mary Catholic Church|39.1901|-106.8173|catholic|533 East Main Street|Aspen|CO|81611|(970) 925-7339|https://stmaryaspen.org/
-w239077778|The Vail Church|39.6268|-106.5092|nondenom||Avon|CO||||Su 08:00,09:30,11:00
+w239077778|The Vail Church|39.6268|-106.5092|nondenom|39209 US-6|Avon|CO|81620|(970) 949-6585|http://www.thevailchurch.com/|Su 08:00,09:30,11:00
 w255961943|Saint Joseph Catholic Mission|39.2266|-106.0011|catholic|5th Street|Fairplay|CO|80440|(719) 395-8424|http://www.strosebuenavista.org
-w304373437|Annunciation Catholic Church|39.2499|-106.2902|catholic|609 Poplar Street|Leadville|CO|80461
-w319511156|First Baptist Church|39.2584|-106.3004|baptist||Leadville North|CO
+w304373437|Annunciation Catholic Church|39.2499|-106.2902|catholic|609 Poplar Street|Leadville|CO|80461|(719) 486-3470|http://holyfamilyleadville.com
+w319511156|First Baptist Church|39.2584|-106.3004|baptist|219 Mountain View Dr|Leadville North|CO|80461|(719) 486-1321|http://fbcleadville.com/
 w480819325|The Old Church|39.2505|-106.2928|||Leadville|CO
 w601164947|Dillon Community Church|39.6308|-106.0438|nondenom|371 La Bonte Street|Dillon|CO|80435|(970) 468-2461|https://www.dillonchurch.org/|Jul-Aug: Su 09:30-10:30; Sep-May Su 09:30-10:30; 11:00-12:00
 w755085379|Saint Mary Catholic Mission|39.6549|-106.8270|catholic|215 Capitol Street|Eagle|CO|81631|(970) 926-1070|http://www.stclareparish.com
 w803146067|Holy Family Catholic Church|39.2441|-106.2974|catholic|426 West 2nd Street|Leadville|CO|80461|(719) 486-1382|https://holyfamilyleadville.com/
-w87651096|Copper Mountain Interfaith Chapel|39.5019|-106.1524||630 Copper Road|Copper Mountain|CO|80443|(970) 668-0250
+w87651096|Copper Mountain Interfaith Chapel|39.5019|-106.1524|nondenom|630 Copper Road|Copper Mountain|CO|80443|(970) 668-0250|http://coppermountaincommunitychurch.org/
 w959006737|Saint Clare of Assisi Catholic Church|39.6557|-106.6347|catholic|31622;31626 US-6|Edwards|CO|81632|(970) 926-2821|https://www.stclareparish.com
 w959006740|Our Lady of Peace Catholic Church|39.6485|-106.0809|catholic|89 Smith Ranch Road|Silverthorne|CO|80498|(970) 668-0250|https://www.summitcatholic.org/|Mo,We,Fr,Su 08:00; Sa 17:00; Su 10:00; We,Fr 18:00 "spanish", Sa 19:00 "spanish", Su 12:30 "spanish"; Su[1] 17:00 "youth"; Su[3] 17:00 "polish"|w

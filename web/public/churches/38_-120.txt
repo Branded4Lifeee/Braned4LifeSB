@@ -1,16 +1,44 @@
-n11072156614|Pax Christian Church|38.9281|-119.7289|||Gardnerville|NV|||https://paxchristian.church/
-n11577742401|Calvary Chapel Carson Valley|38.9110|-119.7298|nondenom||Gardnerville Ranchos|NV||(775) 265-3259|https://www.cvcalvarychapel.org/
-n358827596|Heavenly Valley Seventh Day Adventist Church|38.9436|-119.9588|adventist|3609 Vanda Lee Way|South Lake Tahoe|CA|96150
-n4215371871|Bridgeport Christian Fellowship|38.2642|-119.2214|||Bridgeport|CA
+n11072156614|Pax Christian Church|38.9281|-119.7289||1267 U.S. Hwy 395 N Ste D|Gardnerville|NV|89410|(775) 309-1003|https://paxchristian.church/
+n11577742401|Calvary Chapel Carson Valley|38.9110|-119.7298|nondenom|1004 Dresslerville Rd|Gardnerville Ranchos|NV|89460|(775) 265-3259|https://www.cvcalvarychapel.org/
+n358827596|Heavenly Valley Seventh Day Adventist Church|38.9436|-119.9588|adventist|3609 Vanda Lee Way|South Lake Tahoe|CA|96150|(530) 544-3525|http://www.tahoeadventist.org/
+n4215371871|Bridgeport Christian Fellowship|38.2642|-119.2214||294 Sierra View Dr|Bridgeport|CA|93517|(760) 932-7578|http://www.bridgeportcf.org/
+o117929979351560|Native American Church of the State of California|38.7938|-119.7528||98 Washoe Blvd|Markleeville|CA|96120|(530) 721-5244
+o124110313253947|Holy Family Catholic Church|38.9888|-119.1660|catholic|103 N West St|Yerington|NV|89447|(775) 463-2882|http://holyfamilyyerington.parishesonline.com/
+o131940218845887|Copper Hills Bible Church|38.9889|-119.1568|nondenom|Us 95 - Alt|Yerington|NV|89447
+o133820734924513|Mason Valley Assembly of God|38.9906|-119.1583|pentecostal|210 N Oregon St|Yerington|NV|89447|(775) 463-3797|http://www.ag.org
+o134064728507379|Yerington Vineyard Fellowship|38.9868|-119.1582|nondenom|307 Broadway Ave|Yerington|NV|89447|(775) 463-3715|http://yeringtonvcf.org/
+o136575468756702|Carson Valley Bible Church|38.9627|-119.7704|nondenom|1701 Lucerne St|Minden|NV|89423|(775) 782-3931|http://carsonvalleybiblechurch.com/
+o144166009391124|St. John the Baptist Catholic Church|38.6001|-119.2337|baptist|Nevada 338|Wellington|NV|89444|(775) 233-7392
+o16569651389104|Trinity Lutheran Church|38.9440|-119.7551|lutheran|1480 Douglas Ave|Gardnerville|NV|89410|(775) 782-8153|http://www.tlchildcare.com
+o181141450351016|Community United Methodist Church|38.9910|-119.1635|methodist|221 N Main St|Yerington|NV|89447|(775) 463-2174|http://www.yerington-cumc.org
+o186606582434566|Smith Valley United Methodist Church|38.7872|-119.3470|methodist|44 Rivers Rd|Smith|NV|89430|(775) 465-2452
+o193409938124224|Damascus Road Christian Assembly|38.9084|-119.7434||974 Tillman Ln|Gardnerville|NV|89460|(775) 265-3544|http://drcanv.org
+o204399314443025|Church Of Christ|38.9928|-119.1654|churchofchrist|414 N West St|Yerington|NV|89447|(775) 338-6946
+o205903134777178|Lake Tahoe Community Presbyterian Church|38.9299|-119.9811|presbyterian|2733 Lake Tahoe Blvd|South Lake Tahoe|CA|96150|(530) 544-3757|http://laketahoe.church/
+o207918237055077|MountainHouse|38.9422|-119.9594||3580 Blackwood Rd|South Lake Tahoe|CA|96150|(530) 544-4357|http://www.laketahoecf.com
+o215244802883375|New Hope Bible Fellowship Church|38.9473|-119.1934|nondenom|5 B 2nd S St|Yerington|NV|89447|(775) 463-5415|http://nhbfnv.com/
+o216952477624789|Tahoe Community Church|38.9677|-119.9280|nondenom|145 Daggett Way|Stateline|NV|89449|(775) 588-5860|http://www.tahoecommunitychurch.org/
+o229810150413709|St Alban's Episcopal Church|38.9872|-119.1653|episcopal|12 N West St|Yerington|NV|89447|(775) 463-5675|http://www.stalbansepiscopal.com
+o252801817400243|Walker Baptist Church|38.5145|-119.4713|baptist|95 E Mill Creek Ln|Coleville|CA|96107|(530) 495-2479|http://walkerbaptistca.org/
+o267803119482214|Infant Of Prague Catholic Church|38.2362|-119.2232|catholic|74936 US-395|Bridgeport|CA|93517|(760) 934-6276|http://www.mammothcatholicchurch.org/
+o268556200269453|Smith Valley Baptist Church|38.8046|-119.2911|baptist|888 Hudson Way|Smith|NV|89430|(775) 465-9399|http://www.smithvalleybaptistchurch.org/
+o27449072786201|Living Word Fellowship|38.8979|-119.7192||824 Pba'Ul St|Gardnerville|NV|89460|(775) 392-4231
+o281024435708089|Sweetwater Christian Fellowship - Cowboy Church|38.8014|-119.3063||2750 hwy 208|Smith|NV|89430|(775) 721-3163
+o40546211752163|Harvest Baptist Church of Yerington Nevada|38.9924|-119.1654|baptist|328 N West St|Yerington|NV|89447|(775) 344-8414|https://www.hbcynv.org/
+o51228715680945|Christian Fellowship|38.9139|-119.9972||1120 3rd St|South Lake Tahoe|CA|96150||http://www.calvaryny.org
+o64844008764215|Sierra Community Church|38.9212|-119.9814|nondenom|1165 Sierra Blvd|South Lake Tahoe|CA|96150|(530) 544-7055
+o75440623824031|Crossroads Nazarene Church|38.9149|-119.6966|nazarene|1788 Pinenut Rd|Gardnerville|NV|89410|(775) 782-4498|http://www.cvcrossroads.com/
+o85028769604687|St. John the Baptist Catholic Church|38.7868|-119.3299|baptist|11 Nevada 338|Smith Valley|NV|89430|(775) 233-7392
+o90507935959810|Yerington Church and Tent Ministry|38.9798|-119.1714||509 McCormick Ave|Yerington|NV|89447|(775) 344-8196
 w1173145881|Carson Valley United Methodist Church|38.9376|-119.7505|methodist|1375 Centerville Lane|Gardnerville|NV|89410|(775) 782-4600|https://carsonvalleyumc.com|Mo-Th 09:00-16:00,Fr 10:00-15:00,Su 08:00-12:00
 w1173190777|Shadow Mountain Church|38.9335|-119.7499|baptist|1311 Centerville Lane|Gardnerville|NV|89410|(775) 782-5513|https://www.smchurch.net
 w1173190778|Saint Gall Catholic Church|38.9351|-119.7506|catholic|1343 Centerville Lane|Gardnerville|NV|89410|(775) 782-2852|https://www.saintgall.org
-w1220153830|High Sierra Fellowship|38.9440|-119.7473|||Gardnerville|NV
+w1220153830|High Sierra Fellowship|38.9440|-119.7473||1250 Gilman Ave|Gardnerville|NV|89410|(775) 782-7486|https://www.hsfellowship.org
 w1288962613|Our Lady of Tahoe|38.9825|-119.9460|catholic|1 Elks Point Road|Zephyr Cove|NV|89448|(775) 588-2080|https://ourladyoftahoe.org|We,Th,Fr,Su 11:30; Sa 17:00; Su 08:00
 w1445681096|Our Lady of the Valley|38.5858|-119.5153|catholic||Walker|CA
-w222561756|Church of Christ of South Lake Tahoe|38.9437|-119.9588|churchofchrist||South Lake Tahoe|CA
-w222663712|Saint Theresa Catholic Church|38.9382|-119.9758|catholic|1041 Lyons Avenue|South Lake Tahoe|CA|96140||https://www.tahoecatholic.com/
-w222688249|First Baptist Church of South Lake Tahoe|38.9489|-119.9522|baptist||Stateline|CA
-w371819529|Alpine Christian Community Church|38.7757|-119.8247|nondenom|150 Old Pony Express Road|Markleeville|CA
+w222561756|Church of Christ of South Lake Tahoe|38.9437|-119.9588|churchofchrist|3609 Vanda Lee Way|South Lake Tahoe|CA|96150|(530) 208-9509|http://www.southtahoechurchofchrist.com
+w222663712|Saint Theresa Catholic Church|38.9382|-119.9758|catholic|1041 Lyons Avenue|South Lake Tahoe|CA|96140|(530) 544-3533|https://www.tahoecatholic.com/
+w222688249|First Baptist Church of South Lake Tahoe|38.9489|-119.9522|baptist|1053 Wildwood Ave|Stateline|CA|96150|(530) 544-2743|http://fbcslt.org/
+w371819529|Alpine Christian Community Church|38.7757|-119.8247|nondenom|150 Old Pony Express Road|Markleeville|CA|96120|(530) 694-1819
 w42154797|Bridgeport Community Church|38.2576|-119.2294|nondenom|80 Emigrant Street|Bridgeport|CA
-w444851872|Conventry Cross|38.9555|-119.7678|episcopal||Minden|NV
+w444851872|Conventry Cross|38.9555|-119.7678|episcopal|1631 Esmeralda Pl|Minden|NV|89423|(775) 782-4161|http://www.coventrycross.org

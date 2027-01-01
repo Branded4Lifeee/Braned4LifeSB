@@ -1,171 +1,375 @@
-n10129388553|Shallotte Presbyterian Church|33.9664|-78.3963|presbyterian|5070 M.H. Rourk Drive|Shallotte|NC|28470||https://shallottechurch.org/
-n10129460999|Living Water Baptist Church|33.9019|-78.6995|baptist|1569 Highway 9 East|Longs|SC|29568
+n10129388553|Shallotte Presbyterian Church|33.9664|-78.3963|presbyterian|5070 M.H. Rourk Drive|Shallotte|NC|28470|(910) 754-6929|https://shallottechurch.org/
+n10129460999|Living Water Baptist Church|33.9019|-78.6995|baptist|1569 Highway 9 East|Longs|SC|29568|(843) 399-5833|http://www.livingwaterbaptist.org/
 n11769915625|Tilly Swamp Baptist Church|33.8344|-78.8847|baptist|4619 Highway 90|Conway|SC|29526|(843) 399-6151|http://www.tillyswampbaptistchurch.org/
-n12042543105|Sacred Heart Catholic Church|33.9492|-78.0357|catholic||Southport|NC
+n12042543105|Sacred Heart Catholic Church|33.9492|-78.0357|catholic|5269 Dosher Cutoff SE|Southport|NC|28461|(910) 457-6173|http://www.home.catholicweb.com/shsouthport
 n12046388574|Trinity United Methodist Church|33.9208|-78.0197|methodist||Southport|NC
-n12894853165|OD Church of the Lost and Found|33.8215|-78.6734||316 Main Street|North Myrtle Beach|SC|29582
-n13802311494|First Baptist Church of Shallotte|33.9859|-78.3701|baptist|4486 Main Street|Shallotte|NC|28470||https://thefbcs.com/
-n253121292|Carolina Forest Community Church|33.7608|-78.9218|presbyterian||Myrtle Beach|SC
+n12894853165|OD Church of the Lost and Found|33.8215|-78.6734||316 Main Street|North Myrtle Beach|SC|29582|(843) 273-4754|https://www.odchurchnmb.com/
+n13802311494|First Baptist Church of Shallotte|33.9859|-78.3701|baptist|4486 Main Street|Shallotte|NC|28470|(910) 754-4048|https://thefbcs.com/
+n253121292|Carolina Forest Community Church|33.7608|-78.9218|presbyterian|1381 Carolina Forest Blvd|Myrtle Beach|SC|29579|(843) 903-1558|http://www.carolinaforest.org/
 n2700474625|Chapel|33.6354|-78.9462|||Myrtle Beach|SC
-n2707974255|Legacy Church|33.7067|-78.9852|||Forestbrook|SC
-n2707974256|Holy Lamb Lutheran Church|33.7069|-78.9842|lutheran||Forestbrook|SC
-n2724428385|Gathering Community Church|33.6239|-78.9701|nondenom||Surfside Beach|SC
-n2724444605|Surfside United Methodist Church|33.6215|-78.9706|methodist||Surfside Beach|SC
+n2707974255|Legacy Church|33.7067|-78.9852|||Forestbrook|SC||(843) 903-5425|http://www.legacychurchmb.org/
+n2707974256|Holy Lamb Lutheran Church|33.7069|-78.9842|lutheran|2541 Forestbrook Rd|Forestbrook|SC|29588|(843) 236-1344|http://www.holylambmyrtlebeach.org/
+n2724428385|Gathering Community Church|33.6239|-78.9701|nondenom|1504 Highway 17 N|Surfside Beach|SC|29575|(843) 828-3333|http://www.gatheringcommunitychurch.com
+n2724444605|Surfside United Methodist Church|33.6215|-78.9706|methodist|800 13th Ave N|Surfside Beach|SC|29575|(843) 238-2734|https://linktr.ee/surfsideumc
 n277322039|Myrtle Beach SDA Church|33.7616|-78.8856|adventist||Myrtle Beach|SC
-n2819106277|Socastee Baptist Church|33.6856|-78.9661|baptist||Myrtle Beach|SC
+n2819106277|Socastee Baptist Church|33.6856|-78.9661|baptist|3690 Socastee Blvd|Myrtle Beach|SC|29588|(843) 293-2762|http://www.socasteebaptist.com/
 n357080824|First Apostolic Church|33.8843|-78.6206|pentecostal||Little River|SC
 n357086099|Mc Neal Chapel|33.9127|-78.8286|||Conway|SC
-n357086443|Mount Calvary Church|33.9007|-78.8804|||Conway|SC
+n357086443|Mount Calvary Church|33.9007|-78.8804|baptist|5916 Highway 905|Conway|SC|29526|(843) 365-4811|https://www.youtube.com/@Mt.CalvaryNo.1MBC
 n357091140|Mount Calvery Church|33.8985|-78.6501|||Little River|SC
-n357091144|Mertle Hill Church|33.9213|-78.7492|||Longs|SC
+n357091144|Mertle Hill Church|33.9213|-78.7492|baptist|535 St Johns Cir|Longs|SC|29568|(843) 399-2111
 n357091148|Trueway Church|33.9113|-78.6481|||Little River|SC
 n357091175|Landmark Church|33.8507|-78.6433|||Cherry Grove Beach|SC
-n357091178|Lakeside Baptist Church|33.8299|-78.6636|baptist||North Myrtle Beach|SC
-n357091181|Pleasant Meadow Church|33.8507|-78.6435|||Cherry Grove Beach|SC
+n357091178|Lakeside Baptist Church|33.8299|-78.6636|baptist|615 11th Ave N|North Myrtle Beach|SC|29582|(843) 249-2162|http://www.lakesidebaptist.net/
+n357091181|Pleasant Meadow Church|33.8507|-78.6435||1449 Oyster Ln|Cherry Grove Beach|SC|29582|(843) 281-8929
 n357091186|Saint Delight Church|33.8680|-78.6375|||Little River|SC
-n357091195|North Myrtle Beach Pentecostal Church|33.8621|-78.6645|pentecostal||North Myrtle Beach|SC
-n357091199|North Myrtle Beach Assembly of God Church|33.8677|-78.6703|pentecostal||North Myrtle Beach|SC
-n357091202|Mount Pleasant Church|33.8702|-78.7047|||North Myrtle Beach|SC
+n357091195|North Myrtle Beach Pentecostal Church|33.8621|-78.6645|pentecostal|3959 Sea Mountain Hwy|North Myrtle Beach|SC|29566|(843) 399-7140
+n357091199|North Myrtle Beach Assembly of God Church|33.8677|-78.6703|pentecostal|3646 Sea Mountain Hwy|North Myrtle Beach|SC|29566|(843) 450-2261|http://ag.org
+n357091202|Mount Pleasant Church|33.8702|-78.7047|baptist|2440 Mt Zion Rd|North Myrtle Beach|SC|29566|(843) 399-0081
 n357113155|Bible Fellowship Church|33.7310|-78.9484|nondenom||Forestbrook|SC
-n357113185|Cedar Branch Church|33.9947|-78.7715|||Longs|SC
-n357113193|Central Baptist Church|33.7226|-78.8639|baptist||Myrtle Beach|SC
+n357113185|Cedar Branch Church|33.9947|-78.7715|baptist|744 State Rd S-26-910|Longs|SC|29569|(843) 756-1846|https://cedarbranchmbc.wixsite.com/cbmbc
+n357113193|Central Baptist Church|33.7226|-78.8639|baptist|950 38th Ave N|Myrtle Beach|SC|29577|(843) 626-5090|http://www.centralbaptistchurch.com
 n357113237|Community Church|33.8582|-78.9359|nondenom||Conway|SC
 n357113320|Episcopal Church of the Resurrection|33.6116|-78.9767|episcopal||Surfside Beach|SC
-n357113328|Faith Church|33.7539|-78.8226|||Myrtle Beach|SC
+n357113328|Faith Church|33.7539|-78.8226|presbyterian|805 79th Ave N|Myrtle Beach|SC|29572|(843) 449-7972|http://faithmyrtlebeach.org/
 n357113340|First Baptist Church of Inglis|33.6887|-78.8889|baptist|500 4th Avenue North|Myrtle Beach|SC|29577|(843) 448-3155|https://www.fbcmb.com/
-n357113343|First Baptist Church|33.8746|-78.6103|baptist||Little River|SC
-n357113349|First Church of Christ Scientist|33.7390|-78.8276|||Myrtle Beach|SC
-n357113352|First Presbyterian Church|33.6968|-78.8775|presbyterian||Myrtle Beach|SC
-n357113353|First United Methodist Church|33.6945|-78.8821|methodist||Myrtle Beach|SC
-n357113366|Freemont Church|33.9360|-78.7509|||Longs|SC
+n357113343|First Baptist Church|33.8746|-78.6103|baptist|4261 Oak St|Little River|SC|29566|(843) 491-3709
+n357113349|First Church of Christ Scientist|33.7390|-78.8276||408 66th Ave N|Myrtle Beach|SC|29572|(843) 449-5496|http://www.spirituality.com
+n357113352|First Presbyterian Church|33.6968|-78.8775|presbyterian|1300 N Kings Hwy|Myrtle Beach|SC|29577|(843) 448-4496|http://www.myrtlebeachpresbyterianchurch.org
+n357113353|First United Methodist Church|33.6945|-78.8821|methodist|901 N Kings Hwy|Myrtle Beach|SC|29577|(843) 448-7164|http://www.fmcmb.org/
+n357113366|Freemont Church|33.9360|-78.7509|baptist|541 Freemont Rd|Longs|SC|29568|(843) 399-1536|http://freemontmb.com/
 n357113377|Grand Strand Unity Church|33.7107|-78.8614|||Myrtle Beach|SC
-n357113414|King of Glory Lutheran Church|33.8310|-78.6656|lutheran||North Myrtle Beach|SC
-n357113418|Kingway Pentecostal Holiness Church|33.6682|-78.9136|pentecostal||Myrtle Beach|SC
-n357113422|Leon Church|33.9243|-78.7625|||Longs|SC
-n357113426|Little River United Methodist Church|33.8771|-78.6136|methodist|1629 US Highway 17|Little River|SC|29566
-n357113436|Midway Church|33.6902|-78.9078|||Myrtle Beach|SC
+n357113414|King of Glory Lutheran Church|33.8310|-78.6656|lutheran|805 11th Ave N|North Myrtle Beach|SC|29582|(843) 249-3954
+n357113418|Kingway Pentecostal Holiness Church|33.6682|-78.9136|pentecostal|2407 S Kings Hwy|Myrtle Beach|SC|29577|(843) 448-8042|http://www.iphc.org/
+n357113422|Leon Church|33.9243|-78.7625|baptist|9801 S Highway 905|Longs|SC|29568|(843) 399-6817
+n357113426|Little River United Methodist Church|33.8771|-78.6136|methodist|1629 US Highway 17|Little River|SC|29566|(843) 249-2329|https://www.lrumc.net/
+n357113436|Midway Church|33.6902|-78.9078|baptist|1110 Hwy 15|Myrtle Beach|SC|29577|(843) 448-6753|https://www.sbc.net/
 n357113458|Seventh Day Adventist Church|33.7421|-78.8393|adventist||Myrtle Beach|SC
-n357113465|Ocean View Church|33.7449|-78.8206|||Myrtle Beach|SC
-n357113476|Saint Philips Lutheran Church|33.7363|-78.8311|lutheran||Myrtle Beach|SC
-n357113477|Pine Grove Church|33.8610|-78.9389|||Conway|SC
-n357113484|Pleasant Grove Church|33.9608|-78.8064|baptist|2558 West Bear Grass Road|Loris|SC|29569
-n357113486|Pleasant Hill Church|33.9053|-78.8528|||Conway|SC
+n357113465|Ocean View Church|33.7449|-78.8206|baptist|7300 N Kings Hwy|Myrtle Beach|SC|29572|(843) 449-3384|http://www.ovbc.org/
+n357113476|Saint Philips Lutheran Church|33.7363|-78.8311|lutheran|6200 N Kings Hwy|Myrtle Beach|SC|29572|(843) 449-5345|http://www.stphiliplutheranchurchmb.com
+n357113477|Pine Grove Church|33.8610|-78.9389|baptist|4686 Old Reaves Ferry Rd|Conway|SC|29526|(843) 365-3512|http://www.pinegrovebaptistconway.org/
+n357113484|Pleasant Grove Church|33.9608|-78.8064|baptist|2558 West Bear Grass Road|Loris|SC|29569|(843) 756-5589
+n357113486|Pleasant Hill Church|33.9053|-78.8528|baptist|6907 Highway 905|Conway|SC|29526|(843) 756-7683|https://phbc.weebly.com/events.html
 n357113487|Pleasant Hill Church|33.6902|-78.9098|||Myrtle Beach|SC
-n357113493|Popular AME Church|33.8543|-78.7681|methodist|8415 Highway 90|Longs|SC|29568
-n357113500|Saint Andrews Church|33.7149|-78.8579|||Myrtle Beach|SC
-n357113504|Saint Johns Church|33.9229|-78.7589|||Longs|SC
-n357113505|St. Mary Missionary Baptist Church|33.7368|-78.9383|baptist||Fantasy Harbour|SC
-n357113511|Salem Church|33.8213|-78.9531|||Conway|SC
+n357113493|Popular AME Church|33.8543|-78.7681|methodist|8415 Highway 90|Longs|SC|29568|(843) 399-3878|http://poplarbluff.areaconnect.com/
+n357113500|Saint Andrews Church|33.7149|-78.8579|catholic|3601 N Kings Hwy|Myrtle Beach|SC|29577|(843) 448-6062|https://standrewcatholicchurch.org
+n357113504|Saint Johns Church|33.9229|-78.7589|methodist|9996 S Highway 905|Longs|SC|29568|(843) 399-0619
+n357113505|St. Mary Missionary Baptist Church|33.7368|-78.9383|baptist|307 Ronald McNair Blvd|Fantasy Harbour|SC|29579|(843) 236-7757|https://st-mary-missionary-baptist-church.hub.biz/
+n357113511|Salem Church|33.8213|-78.9531|methodist|2376 Highway 90|Conway|SC|29526|(843) 347-3045|https://salemchurchconwaysc.com/
 n357113514|Simpson Creek Church|33.9871|-78.8367|||Loris|SC
-n357113527|First Baptist Church of Surfside|33.6222|-78.9677|baptist||Surfside Beach|SC
-n357113528|Sweet Home Church|33.9996|-78.7528|||Longs|SC
-n357113540|Trinity Episcopal Church|33.7099|-78.8624|episcopal||Myrtle Beach|SC
-n357113543|True Vine Church|33.8221|-78.9062|||Conway|SC
-n357113544|Union Church|33.9049|-78.6625|||Little River|SC
-n357113548|United Baptist Church|33.8542|-78.8141|baptist|6920 Highway 90|Longs|SC|29568
-n357116699|Bethlehem Church|33.9038|-78.9031|||Conway|SC
-n357116846|Buck Creek Church|33.9524|-78.7234|||Longs|SC
-n357117201|Cherry Hill Baptist Church|33.9978|-78.8933|baptist||Loris|SC
+n357113527|First Baptist Church of Surfside|33.6222|-78.9677|baptist|711 16th Ave N|Surfside Beach|SC|29575|(843) 238-0206|http://fbcsurfside.org/
+n357113528|Sweet Home Church|33.9996|-78.7528|baptist|2430 Highway 9 W|Longs|SC|29568|(843) 756-8821|https://youtube.com/@sweethomechurch7
+n357113540|Trinity Episcopal Church|33.7099|-78.8624|episcopal|3000 N Kings Hwy|Myrtle Beach|SC|29577|(843) 448-8426|http://www.trinitymyrtlebeach.org/
+n357113543|True Vine Church|33.8221|-78.9062|baptist|3765 SC-90|Conway|SC|29526|(843) 347-0535
+n357113544|Union Church|33.9049|-78.6625|baptist|1009 Highway 57 N|Little River|SC|29566|(843) 399-0853|http://unionmissionarybaptist.weebly.com
+n357113548|United Baptist Church|33.8542|-78.8141|baptist|6920 Highway 90|Longs|SC|29568|(843) 254-1953|http://www.freemontmb.com
+n357116699|Bethlehem Church|33.9038|-78.9031|baptist|5201 Highway 905|Conway|SC|29526|(843) 365-3670
+n357116846|Buck Creek Church|33.9524|-78.7234|baptist|11483 SC-905|Longs|SC|29568|(843) 399-6387|http://www.buckcreekbaptistchurch.com/
+n357117201|Cherry Hill Baptist Church|33.9978|-78.8933|baptist|2020 Daisy Rd|Loris|SC|29569|(843) 756-2469|https://www.cherryhillconway.org
 n357117444|Durant Church|33.8863|-78.9609|||Conway|SC
 n357119548|New Home Church|33.9443|-78.9173|||Conway|SC
-n357119957|Pleasant Plains Church|33.9071|-78.6553|||Little River|SC
-n357120314|Saint Joseph Church|33.8429|-78.6880|||North Myrtle Beach|SC
-n357120681|Sharon Church|33.8560|-78.7936|||North Myrtle Beach|SC
-n357121407|Ebenezer Church|33.9368|-78.7339|||Longs|SC
-n357121412|Saint Stephens Church|33.8307|-78.6656|||North Myrtle Beach|SC
+n357119957|Pleasant Plains Church|33.9071|-78.6553|baptist|1260 State Hwy 57 N|Little River|SC|29566|(843) 399-4174|https://www.live-htc.com
+n357120314|Saint Joseph Church|33.8429|-78.6880|baptist|1005 Sandridge Rd|North Myrtle Beach|SC|29566|(843) 399-1100|http://www.stjosephmbchurch.org/contact-us.html
+n357120681|Sharon Church|33.8560|-78.7936|baptist|7610 Highway 90|North Myrtle Beach|SC|29568|(843) 399-2415
+n357121407|Ebenezer Church|33.9368|-78.7339|methodist|10796 SC-905|Longs|SC|29568|(704) 881-4154
+n357121412|Saint Stephens Church|33.8307|-78.6656|episcopal|801 11th Ave N|North Myrtle Beach|SC|29582|(843) 249-1169|http://www.ststephensnmb.com/
 n357121414|Open Door Church|33.8610|-78.6511|||Little River|SC
-n357121416|Mount Zion Church|33.8541|-78.6989|||North Myrtle Beach|SC
-n357121417|Wampee Baptist Church|33.8601|-78.7319|baptist|9530 Highway 90|Longs|SC|29568
-n357121688|Macedonia Church|33.8482|-78.6320|||Cherry Grove Beach|SC
+n357121416|Mount Zion Church|33.8541|-78.6989||Mt Zion Rd|North Myrtle Beach|SC|29566|(843) 399-3973
+n357121417|Wampee Baptist Church|33.8601|-78.7319|baptist|9530 Highway 90|Longs|SC|29568|(843) 399-4646|http://wampeechurchhouse.com/
+n357121688|Macedonia Church|33.8482|-78.6320|methodist|4652 Little River Neck Rd|Cherry Grove Beach|SC|29582|(843) 280-8255
 n357125248|Calvary Bible Church|33.6668|-78.9979|nondenom||Socastee|SC
 n357125250|Coastal Christian Center|33.8073|-78.7228|||Atlantic Beach|SC
-n357125257|Forestbrook Baptist Church|33.7112|-78.9757|baptist||Forestbrook|SC
-n357125261|Grand Strand Baptist Church|33.7489|-78.9561|baptist||Carolina Forest|SC
-n357125280|Myrtle Beach Bible Baptist Church|33.6895|-78.9039|baptist||Myrtle Beach|SC
-n357125285|Socastee Baptist Church|33.6849|-78.9716|baptist||Socastee|SC
+n357125257|Forestbrook Baptist Church|33.7112|-78.9757|baptist|2051 Forestbrook Rd|Forestbrook|SC|29588|(843) 236-2224|http://www.forestbrookchurch.com/
+n357125261|Grand Strand Baptist Church|33.7489|-78.9561|baptist|350 Hospitality Ln|Carolina Forest|SC|29579|(843) 236-2233|http://grandstrandbaptist.com/
+n357125280|Myrtle Beach Bible Baptist Church|33.6895|-78.9039|baptist|1220 9th Ave S|Myrtle Beach|SC|29577|(843) 448-7498|https://www.kjvchurches.com
+n357125285|Socastee Baptist Church|33.6849|-78.9716|baptist|3911 Socastee Blvd|Socastee|SC|29588|(843) 293-2040|http://www.churchangel.com/church/Socastee-Family-Worship-Center-220463.htm
 n357767207|Andrew Chapel|33.9302|-78.6092|||Carolina Shores|NC
-n357768320|Bethel Church|33.9315|-78.6063|||Carolina Shores|NC
-n357768650|Beulah Church|33.9336|-78.5924|||Carolina Shores|NC
+n357768320|Bethel Church|33.9315|-78.6063|baptist|1020 Hickman Rd NW|Carolina Shores|NC|28467|(910) 880-0135|http://www.bethelpbc.us/
+n357768650|Beulah Church|33.9336|-78.5924|baptist|670 Hickman Rd NW|Carolina Shores|NC|28467|(910) 287-3955|http://www.bbccalabash.com/
 n357776804|Lettis Grove Church|33.9871|-78.3589|||Shallotte|NC
 n357777111|Live Oak Church|33.9266|-78.6292|||Carolina Shores|SC
 n357780139|New Hope Church|33.8999|-78.4608|||Ocean Isle Beach|NC
-n357780761|Oak Grove Church|33.9638|-78.3258|||Shallotte|NC
+n357780761|Oak Grove Church|33.9638|-78.3258|baptist|1356 Holden Beach Rd SW|Shallotte|NC|28462|(910) 842-5121|http://www.oakgrovebaptist.com
 n357784242|Saint Andrew Church|33.8906|-78.5668|||Calabash|NC
-n357784747|Saint Marks Church|33.9537|-78.4029|||Shallotte|NC
-n357785655|Sharon Church|33.9436|-78.3030|||Holden Beach|NC
+n357784747|Saint Marks Church|33.9537|-78.4029||265 Bricklanding Rd SW|Shallotte|NC|28470
+n357785655|Sharon Church|33.9436|-78.3030|methodist|2030 Holden Beach Rd SW|Holden Beach|NC|28462|(910) 842-2929|http://www.sharonbythesea.com/
 n357798837|United Church|33.9985|-78.5247|||Shallotte|NC
 n357798839|Bethel Church|33.9580|-78.5052|||Shallotte|NC
 n357798843|Camp Church|33.9727|-78.3856|||Shallotte|NC
-n357798847|Shepherd Church|33.9610|-78.4942|||Shallotte|NC
-n357798848|Shallotte Church|33.9630|-78.3963|||Shallotte|NC
-n357798852|Mount Carmel Church|33.9274|-78.3844|||Shallotte|NC
-n357798854|Pleasant Hill Church|33.9455|-78.4083|||Shallotte|NC
+n357798847|Shepherd Church|33.9610|-78.4942||6720 Old Shallotte Rd NW|Shallotte|NC|28469|(910) 579-4681
+n357798848|Shallotte Church|33.9630|-78.3963||4486 Main St|Shallotte|NC|28470
+n357798852|Mount Carmel Church|33.9274|-78.3844||4278 Pigott Rd SW|Shallotte|NC|28470|(910) 754-4038
+n357798854|Pleasant Hill Church|33.9455|-78.4083|baptist|545 Brookhollow Dr|Shallotte|NC|28470|(910) 754-4822
 n357798855|Abundant Life Church|33.9468|-78.4144|||Shallotte|NC
 n357798859|Saint Brendan the Navigator, Roman Catholic Church|33.9559|-78.4316|catholic|5101 Ocean Highway West|Shallotte|NC|28470|(910) 754-8544|https://www.stbrendanshallotte.org/#!/
-n357798865|Calvary Church|33.9580|-78.3987|||Shallotte|NC
+n357798865|Calvary Church|33.9580|-78.3987|baptist|623 Village Rd|Shallotte|NC|28470|(910) 754-9425|http://www.calvarybcshallotte.org/
 n357798867|Midway Church|33.9830|-78.1742|||Oak Island|NC
 n357798873|Zion Hill Church|33.9688|-78.2267|||Varnamtown|NC
-n357798874|Boones Neck Church|33.9271|-78.3280|||Holden Beach|NC
-n357798876|Ocean View Church|33.9433|-78.2984|||Holden Beach|NC
-n357798877|New Life Church|33.9472|-78.2586|||Varnamtown|NC
-n357798879|Cedar Grove Church|33.9571|-78.2881|||Varnamtown|NC
+n357798874|Boones Neck Church|33.9271|-78.3280|baptist|2736 Boones Neck Rd SW|Holden Beach|NC|28462|(910) 842-5333|http://boonesneckbaptistchurch.placeweb.site
+n357798876|Ocean View Church|33.9433|-78.2984|pentecostal|1738 Stanbury Rd SW|Holden Beach|NC|28462|(910) 842-2750
+n357798877|New Life Church|33.9472|-78.2586|||Varnamtown|NC||(910) 842-3201|http://www.newlifecf.net/
+n357798879|Cedar Grove Church|33.9571|-78.2881|baptist|1229 Cedar Grove Rd SW|Varnamtown|NC|28462|(910) 842-6602|http://Cedargrovembc.org/
 n357798882|Stanley Road Church|33.9813|-78.2931|||Shallotte|NC
-n357798885|Mount Pisgah Church|33.9919|-78.3023|||Shallotte|NC
+n357798885|Mount Pisgah Church|33.9919|-78.3023|baptist|494 Mt Pisgah Rd SW|Shallotte|NC|28462|(910) 842-9292|http://mtpisgahbcnc.com/
 n357798887|Shallotte Chapel|33.9771|-78.3514|||Shallotte|NC
 n357798896|Midway Church|33.9355|-78.0622|||Southport|NC
-n357798906|Saint James Church|33.9221|-78.0164|||Southport|NC
-n357810546|Browns Chapel|33.9385|-78.0244|||Southport|NC
+n357798906|Saint James Church|33.9221|-78.0164|methodist|407 E West St|Southport|NC|28461|(910) 457-6857
+n357810546|Browns Chapel|33.9385|-78.0244|methodist|745 Jabbertown Rd|Southport|NC|28461|(910) 457-3717
 n357810559|Wesleyan Church|33.9691|-78.5931|methodist||Carolina Shores|NC
-n357810566|Village Point Church|33.9293|-78.3750|||Shallotte|NC
+n357810566|Village Point Church|33.9293|-78.3750|methodist|1392 Village Point Rd SW|Shallotte|NC|28470|(910) 754-3750|http://globalmethodist.org/
 n5167904342|St. Mark Coptic Orthodox Church|33.7590|-78.9210|orthodox|1400 Carolina Forest Boulevard|Myrtle Beach|SC|29579|(843) 903-1357|https://www.copticmyrtle.com/|Su 08:00-11:30; We 08:00-11:30; Sa 18:00-20:00
-n5368510392|Myrtle Beach Christian Church|33.7123|-78.9529||1226 Burcale Road|Forestbrook|SC|29579
-n5724123871|Celebration Presbyterian Church|33.7607|-78.8870|presbyterian||Myrtle Beach|SC
-n5724123872|Amazing Grace Lutheran Church|33.7601|-78.8926|lutheran||Myrtle Beach|SC
-n5769157252|NewSpring Church|33.7150|-78.9261|||Fantasy Harbour|SC
-w1103546708|Trinity United Methodist Church|33.8146|-78.6951|methodist||Crescent Beach|SC
-w1106985405|Dixon Chapel|33.9444|-78.2332|||Varnamtown|NC
-w1106985406|Gospel Church|33.9422|-78.2402|||Varnamtown|NC
-w1106985943|Union Chapel|33.9312|-78.3037|||Holden Beach|NC
+n5368510392|Myrtle Beach Christian Church|33.7123|-78.9529||1226 Burcale Road|Forestbrook|SC|29579|(843) 236-1121|http://myrtlebeachchristianchurch.com/
+n5724123871|Celebration Presbyterian Church|33.7607|-78.8870|presbyterian|2300 Carolina Forest Blvd|Myrtle Beach|SC|29579|(843) 903-0308|http://www.celebrationpresbyterianchurch.org/
+n5724123872|Amazing Grace Lutheran Church|33.7601|-78.8926|lutheran|2240 Carolina Forest Blvd|Myrtle Beach|SC|29579|(843) 236-9134|http://www.amazinggracelutheran.com/
+n5769157252|NewSpring Church|33.7150|-78.9261||3001 Waccamaw Blvd|Fantasy Harbour|SC|29579|(843) 492-2080|https://newspring.cc/locations/myrtle-beach
+o102450550179116|Grace Christian Fellowship|33.9069|-78.6578||1223 N SC-57|Little River|SC|29566|(843) 390-1900|https://subsplash.com/u/gracechristianfellowshiplittleriversc/give
+o10294123396289|Oak Island Evangelical Presbyterian Church|33.9190|-78.1454|presbyterian|1503 E Oak Island Dr|Oak Island|NC|28465|(910) 278-9741|http://www.oipres.org/
+o104638396365215|Saint Paul AMEC Little River SC|33.8707|-78.6275|episcopal|1175 Highway 17|Little River|SC|29566|(843) 249-3276|http://www.stpaulameclr.com/
+o104639528365752|Shoreline Baptist Church|33.9288|-78.0621|baptist|4198 Vanessa Dr|Southport|NC|28461|(910) 457-1909|http://www.shorelinech.org/
+o105072331446659|Abundant Living Church of God|33.9085|-78.8304|pentecostal|151 Kids Ln|Longs|SC|29568|(843) 254-1968|http://www.abundantlivingcog.com/
+o105757668024314|Lakeside Campground Church|33.6284|-78.9503|||Myrtle Beach|SC
+o109366114196832|Doxa Church|33.7463|-78.8461||5000 Claire Chapin Epps Dr|Myrtle Beach|SC|29577|(843) 742-3342|http://doxachurch.org/
+o111417879669127|CDD Global Church|33.7185|-78.9329||204 George Bishop Pkwy|Myrtle Beach|SC|29579
+o11149166296364|Lordsway Baptist Church|33.8416|-78.6852|baptist|201 Green Village Rd|Little River|SC|29566|(843) 390-5673|http://www.northstrand.org/
+o111978932547229|Cornerstone Church|33.7167|-78.9278||3237 Waccamaw Blvd|Myrtle Beach|SC|29579|(843) 236-6474|http://www.ccmblife.com/
+o113157082688734|Real Life Church|33.7758|-78.7927||9644 N Kings Hwy|Myrtle Beach|SC|29572|(843) 449-7700|http://www.pastorfrank.com/
+o114050327847618|Connection Church of the Nazarene|33.7420|-78.8393|nazarene|817 62nd Ave N|Myrtle Beach|SC|29572|(843) 957-0775|http://www.connectionchurchmb.org
+o115700995781759|Oceanview Christian Community Church|33.8029|-78.7162|nondenom|502 30th Ave S|Atlantic Beach|SC|29582|(843) 877-1609
+o116979328173111|Sun Coast Christian Church|33.7226|-78.8555||4319 Little River Rd|Myrtle Beach|SC|29577|(843) 444-0731|http://suncoastchristianchurch.com
+o119239314065727|Discover Church|33.6086|-78.9863||700 HWY 17 South Lorraine Plaza|Surfside Beach|SC|29575|(843) 232-1137|http://www.discoverchurchgs.com/
+o119739891980645|River of Life Baptist Church|33.8957|-78.5593|baptist|9220 Beach Dr|Calabash|NC|28467|(910) 575-6377
+o1204287878442|Barefoot Church|33.8256|-78.6782||701 Main St|North Myrtle Beach|SC|29582|(843) 280-1270|http://www.barefootchurch.com
+o120462563558338|New Life Church|33.6894|-78.9039||899 Hwy 15|Myrtle Beach|SC|29577|(843) 458-0683
+o121866566782106|Providence Primitive Baptist Church|33.9199|-78.8569|baptist|4549 Woodyard Bay Rd|Loris|SC|29569|(843) 360-9933
+o12203994374633|Thee Baptist Worship Center|33.8223|-78.9924|baptist|1137 Highway 90|Conway|SC|29526|(843) 347-6167|http://www.myrtlebeachchurches.com/
+o123112404818913|Rivers Edge Church|33.9923|-78.8608||2801 Red Bluff Rd|Loris|SC|29569|(828) 406-0712|http://www.TheRiversEdge.church/
+o123800935391378|Bible Fellowship Baptist Church|33.8756|-78.7000|baptist|462 Highway 57 S|Little River|SC|29566|(843) 399-0176|http://www.biblefellowshipbaptist.com
+o124782957225807|Ignite Myrtle Beach|33.7232|-78.8466||4808 N Kings Hwy|Myrtle Beach|SC|29577|(843) 449-0017|http://www.ignitemb.com
+o12517327303168|Glenns Bay Baptist Church|33.6183|-78.9908|baptist|1835 Glenns Bay Rd|Myrtle Beach|SC|29575|(843) 650-4481|http://glennsbaybaptist.org/
+o126790605909476|North Strand Community Church|33.8668|-78.7040|nondenom|2582 Mount Zion Rd|Little River|SC|29566|(843) 399-7729|https://northstrand.org
+o126853189030685|New Home First Baptist Church|33.9529|-78.9274|baptist|1685 Hwy 139|Conway|SC|29526|(843) 365-5094|https://www.newhomembc.org
+o128116868154749|Myrtle Beach Assembly of God|33.7216|-78.9447|pentecostal|481 Burcale Rd|Myrtle Beach|SC|29579|(843) 957-7332
+o131471963914829|Igreja Universal|33.6990|-78.8982||1360 US-501 Unit A & C|Myrtle Beach|SC|29577|(843) 424-4747|http://UniversalUSA.org/
+o132826899797861|First Apostolic Church|33.7110|-78.9768|pentecostal|2061 Forestbrook Rd|Myrtle Beach|SC|29588|(843) 236-1101|http://www.myrtlebeachresorts.com
+o133726717429391|New Covenant Church|33.6286|-78.9647||1918 US-17 BUS|Myrtle Beach|SC|29575|(843) 839-1899|http://twitter.com/newcovenantmb
+o135658373559098|First Baptist Church of Oak Island|33.9139|-78.1162|baptist|4608 E Oak Island Dr|Oak Island|NC|28465|(910) 278-9511|http://www.fbcoi.org/
+o135700627777621|Sonrise Baptist Church|33.9547|-78.0295|baptist|8375 River Rd SE|Southport|NC|28461|(910) 477-6161|http://sonriseibc.com/
+o137425712557043|Wampee United Methodist Church|33.8596|-78.7229|methodist|9911 SC-90|Little River|SC|29566|(843) 742-0335|http://wampeeumc.com
+o14012497679536|4 Pillars Church|33.6118|-78.9767||653 2nd Ave N|Surfside Beach|SC|29575||http://4pillarschurch.com/
+o140488671084719|Life Ministries|33.6985|-78.8930||1290 Dennison Ave|Myrtle Beach|SC|29577|(843) 902-9817
+o142033253357173|Iglesia De Cristo Rhema Ministerios Ebenezer|33.6835|-78.9931||4661 Socastee Blvd|Myrtle Beach|SC|29588|(469) 463-8494|http://www.iglesiadecristorhemasc.com/|||es
+o144174051240170|Miracle Center|33.8491|-78.7894||150 Monument Rd|Longs|SC|29568|(843) 399-3452
+o145806172191140|Brunswick Islands Baptist Church|33.9525|-78.3094|baptist|1672 Mt Pisgah Rd SW|Supply|NC|28462|(910) 842-8969|http://brunswickislandsbaptist.com/
+o146998750691151|New Beginnings Full Gospel Church|33.9773|-78.3954|pentecostal|5101 Bridgers Rd|Shallotte|NC|28470|(910) 754-2730
+o147283056034899|Frassati Chapel and Hub|33.7624|-78.9613|catholic|215a&b|Myrtle Beach|SC|29579|(843) 306-3025|https://www.frassatichurch.org/
+o148287171054644|Joseph B. Bethea United Methodist Church|33.7557|-78.9725|methodist|350 W Perry Rd|Myrtle Beach|SC|29579|(843) 236-1162|https://josephbbetheaumc.org/
+o149073654398779|North Palm Church Grand Strand|33.9193|-78.8505||5200 State Hwy 554|Loris|SC|29569|(843) 225-7884|https://northpalmgrandstrand.org/
+o149941820875886|Christ Coastal Church|33.9291|-78.0689||4130 Vanessa Dr|Southport|NC|28461|(910) 899-1831|http://www.christcoastalchurch.org/
+o151148189289557|Now Faith Church of Hope Ministries|33.6951|-78.8978||1118 3rd Ave S|Myrtle Beach|SC|29577|(843) 267-2952|http://www.nowfaithcohministries.com/
+o151581135174208|Freemont Missionary Baptist Church|33.9296|-78.7517|baptist|333 Freemont Rd|Longs|SC|29568|(843) 399-1536|http://www.freemontmb.com
+o152398062252422|Harbor Baptist Temple|33.6178|-78.9786|baptist|550 N Azalea Dr|Surfside Beach|SC|29575|(843) 238-5020|http://hbt.church/
+o152690031550826|Ocean View Missionary Baptist Church|33.9469|-78.5202|baptist|45 Headquarters Rd|Sunset Beach|NC|28468|(910) 575-4270
+o154050216177559|Liberty Tabernacle|33.9745|-78.3582||380 Gray Bridge Rd SW|Shallotte|NC|28470|(910) 754-2062
+o154916658953103|Rightway Christian Church|33.8586|-78.7380||2309 Water Tower Rd|Longs|SC|29568
+o158056773217360|Saint Peter Evangelical Lutheran Church|33.9538|-78.0571|lutheran|4843 Southport-Supply Rd SE|Southport|NC|28461|(910) 457-5604|https://splc-nc.org/
+o158316451003683|Christian Life Center|33.7218|-78.9338||124 B April Gray Ln|Myrtle Beach|SC|29579|(843) 236-7111|http://clcmyrtlebeach.org/
+o159484121140425|House Of Refuge Ministries|33.6843|-78.9902||4600 Socastee Blvd Unit b|Myrtle Beach|SC|29588|(843) 268-7432
+o160104700150645|Redemption Hill - Office|33.9172|-78.5800||9580 Ocean Hwy W|Calabash|NC|28467|(843) 585-0163|https://www.redemptionhillsc.org/
+o16294749738688|Father's Cup Ministries Church|33.8574|-78.7374||2357 Water Tower Rd|Longs|SC|29568|(843) 399-1798|https://fatherscupoverflow.org/
+o163049524368219|The King's House|33.6403|-78.9935||8601 Montague Ln|Myrtle Beach|SC|29588|(843) 796-8711|http://www.mykingshouse.com/
+o165463978103060|Forever Living Church|33.8624|-78.9366||3648 Crawford Ln|Conway|SC|29526|(843) 365-6404
+o168066126698544|Freedom Deliverance Center|33.9436|-78.7488|pentecostal|159 Pine Needle Dr|Longs|SC|29568|(843) 399-5851|https://www.local.com/business/details/longs-sc/freedom-deliverance-center...
+o168126954189167|The Father's House|33.6815|-78.9627||4513 US-17-Byp S|Myrtle Beach|SC|29577|(843) 293-1000|http://www.thefathershousemyrtlebeach.com/
+o168470800276557|St Luke Lutheran Church|33.9513|-78.4607|lutheran|5869 Ocean Hwy W|Ocean Isle Beach|NC|28469|(910) 579-0107|http://www.stlukeoib.org/
+o171075247846517|United Vision Church|33.9787|-78.3415|pentecostal|2408 Ai Clemmons Rd SW|Shallotte|NC|28470|(910) 755-7044|http://www.unitedvisionchurch.com/
+o171387892134090|Greater True Light Ministries SOP|33.7005|-78.9078||485 Robert M Grissom Pkwy|Myrtle Beach|SC|29577|(843) 946-9418
+o171661129006270|Grace Church|33.8974|-78.4863||7290 Beach Dr SW #8|Sunset Beach|NC|28469|(910) 410-9072|https://give.tithe.ly/
+o174856711520915|YWAM Myrtle Beach|33.7401|-78.8325||6410 Somerset Dr|Myrtle Beach|SC|29572|(843) 251-5708|http://www.ywammyrtlebeach.com/
+o175619911031981|Faith Community Chapel, Sunset Harbor|33.9526|-78.2099||2811 Sunset Harbor Rd SE|Bolivia|NC|28422
+o176405710397622|Surfside Christian Church|33.6161|-78.9804||340 Azalea Dr N|Surfside Beach|SC|29575|(843) 238-4779|http://www.surfsidechristianchurch.com/
+o177040342375656|First Baptist Church of Southport|33.9246|-78.0227|baptist|619 N Lord St|Southport|NC|28461|(910) 457-6522|http://www.firstbaptistchurchofsouthport.com/
+o177425418347126|Christian Church NMB|33.9696|-78.7392||1298 Highway 9 W|Longs|SC|29568|(843) 756-4360
+o177510154276004|Old Shallotte Baptist Church|33.9581|-78.5053|baptist|394 Longwood Rd NW|Ocean Isle Beach|NC|28469|(910) 579-2646
+o178232586353629|Greek Orthodox Church|33.6891|-78.9528|orthodox|3301 Highway 17 Byp S|Myrtle Beach|SC|29577|(843) 448-3773|http://www.stjohn-mb.org
+o17895344655820|Breath of Life Real Fresh Life|33.9418|-78.5380||8148 Ocean Hwy W|Sunset Beach|NC|28468|(910) 579-2828|http://www.breathnc.org/
+o179174208035304|Today's Harvest Church|33.8075|-78.7227||1100 33rd Ave S|North Myrtle Beach|SC|29582|(843) 272-5718|https://youtube.com/@todaysharvestchurch
+o180353508806455|Ocean View United Methodist Church|33.9093|-78.0804|methodist|8400 E Oak Island Dr|Oak Island|NC|28465|(910) 278-5973|https://www.youtube.com/@oceanviewunitedmethodistch9419
+o18192173864210|Kingston Baptist Church|33.8891|-78.9694|baptist|3260 SC-19|Conway|SC|29526|(843) 365-7127|http://kingstonbaptistchurch.net
+o182234323604359|Mt. Zion Full Gospel Church, Loris SC 29569|33.9792|-78.7691|pentecostal|765 Hemingway Rd|Loris|SC|29569
+o183006663532496|Temple of Light Ministry|33.8461|-78.7730||2460 Old Chesterfield Rd|Longs|SC|29568|(843) 424-7380
+o183864112184503|828 Church|33.9544|-78.0582||4811 Southport-Supply Rd SE|Southport|NC|28461||http://828church.com/
+o184252151592261|First Presbyterian Church of Myrtle Beach|33.7239|-78.8631|presbyterian|3810 Robert M Grissom Pkwy|Myrtle Beach|SC|29577|(843) 448-4496|http://www.myrtlebeachpresbyterianchurch.org
+o184461990992607|The Well by the Sea|33.7311|-78.9481||211 Forestbrook Rd|Myrtle Beach|SC|29579|(843) 236-8852|http://www.thewellbythesea.org/
+o185159843016522|Seaside Christian Fellowship Church|33.9318|-78.5005||519 Seaside Rd SW|Ocean Isle Beach|NC|28469|(910) 579-5918
+o185164796806960|First Brazilian Assembly of God|33.7176|-78.8629|pentecostal|621 36th Ave N|Myrtle Beach|SC|29577|(843) 626-6818|https://www.youtube.com/@fbaofgodchurch
+o186541060599875|Risen Christ Lutheran Church|33.7966|-78.7474|lutheran|10595 N Kings Hwy|Myrtle Beach|SC|29572|(843) 272-5845|http://risenchristmyrtlebeach.com/
+o18679833056759|Tabernaculo Church|33.7190|-78.9299||3325 Waccamaw Blvd|Myrtle Beach|SC|29579|(843) 385-0220
+o188339426909855|Doxa Church|33.6814|-78.9643||4514 US Highway 17 Bypass South|Myrtle Beach|SC|29588|(843) 409-9472|https://www.doxachurch.org/
+o188339926934374|Highest Praise Church|33.9865|-78.3592||19 Red Bug Rd SW|Shallotte|NC|28470|(910) 754-4809|https://myhpc.online/
+o191331897544517|Holy Orthodox Church|33.7546|-78.9708|orthodox||Myrtle Beach|SC
+o19647037060488|Myrtle Beach Bible Chapel|33.7229|-78.8819||2903 Church St|Myrtle Beach|SC|29577|(757) 650-8641|http://www.myrtlebeachbiblechapel.org/
+o196739624957429|Anchor Baptist Church|33.9023|-78.6199|baptist|3300 Highway 50|Little River|SC|29566|(843) 399-4466
+o196936218247518|Lakewood Campground Ministries|33.6324|-78.9468||5901 S Kings Hwy|Myrtle Beach|SC|29575|(843) 447-7393|http://lakewoodcampground.com
+o197236139520246|Seacoast Vineyard Church|33.7089|-78.8665|nondenom|504 27th Ave N|Myrtle Beach|SC|29577|(843) 445-9000|http://www.seacoastvineyard.com
+o199368230942102|Body of Christ Church|33.6304|-78.9648||1270 Surfside Industrial Park|Myrtle Beach|SC|29575|(843) 504-8432|http://www.bocchurch.org/
+o199871047131215|Surf Church MB|33.7458|-78.8361||904 65th Ave N|Myrtle Beach|SC|29572|(843) 421-4808|https://www.surfchurchmb.com/
+o200967944771279|Tabernacle Church|33.6175|-78.9786||530 Azalea Dr N|Surfside Beach|SC|29575|(843) 839-2510|http://www.tabernaclesc.org/
+o203094537691689|Building Hope Ministries|33.9868|-78.2931||1009 Hewett Rd SW|Supply|NC|28462|(910) 842-2711|http://www.bcstreetreach.org/p/contact-us.html
+o203147997391721|Olyphic Baptist Church|33.9888|-78.6602|baptist|19062 Seven Creeks Hwy|Tabor City|NC|28463|(910) 653-4750|http://www.obctc.net/
+o203704349954502|Calvary Chapel Myrtle Beach|33.7177|-78.9380|nondenom|316 Bush Dr|Myrtle Beach|SC|29579|(843) 903-3534|http://www.ccmyrtlebeach.com
+o204730570705231|Grace Anglican Parish|33.8416|-78.6851|episcopal|201 Green Village Rd|Little River|SC|29566|(843) 281-6921|http://www.graceanglicanparish.org/
+o206584229003819|Calabash Presbyterian Church|33.9027|-78.5451|presbyterian|8820 Old Georgetown Rd SW|Sunset Beach|NC|28468|(910) 579-7356|http://www.calabash.church
+o207311942809157|Beach City Church|33.6759|-78.9671||4924 Northgate Blvd|Myrtle Beach|SC|29588|(843) 310-5331
+o208468182275262|Living Hope Church|33.7169|-78.9274||3237 Waccamaw Blvd|Myrtle Beach|SC|29579|(843) 503-5008
+o209235402029517|Victory Independent Baptist Church|33.9411|-78.2511|baptist|516 Varnamtown Rd SW|Varnamtown|NC|28462|(910) 393-8312
+o209443190593356|True Way Holiness Church|33.9116|-78.6481|pentecostal|1527 SC-57|Little River|SC|29566|(843) 399-8232|http://twchurch.org/
+o210545030067112|Friendship Missionary Baptist Church|33.9242|-78.0247|baptist|620 Clarendon Ave|Southport|NC|28461|(910) 457-6535
+o210912137407941|Waccamaw Baptist Church|33.9037|-78.8434|baptist|7160 SC-905|Conway|SC|29526|(843) 369-1625
+o212224252984717|Salt Life Church|33.7924|-78.7666||10177 N Kings Hwy|Myrtle Beach|SC|29572|(843) 491-3094|http://saltlifechurchnmb.com/
+o212238638914898|Solid Rock Baptist Church|33.6077|-78.9853|baptist|675 Highway 17 S|Surfside Beach|SC|29575|(843) 238-2625|http://www.solidrockbaptist.com
+o215670419427974|The Bridge Church|33.9682|-78.3057||1180 Mt Pisgah Rd SW|Supply|NC|28462|(910) 842-8008|http://www.bridgenc.com/
+o217020726721389|St. Thomas|33.8406|-78.6455||1048 Sea Mountain Hwy|North Myrtle Beach|SC|29582
+o218884031236894|First Apostolic Church of Jesus Christ|33.9197|-78.0233|pentecostal|309 W West St|Southport|NC|28461|(910) 713-5845|http://fac-southportnc.org
+o219594621384163|Miracle Tabernacle of Prayer|33.6777|-78.9636||106 Tabernacle Dr|Myrtle Beach|SC|29577|(843) 293-8271|http://www.miracletabernaclecogic.com/
+o219965822621214|Sanctuary Life Church|33.7832|-78.7860|pentecostal|PO Box 70051|Myrtle Beach|SC|29572|(843) 902-3164|http://www.sanctuarypentecost.com/
+o220024379992152|Iglesia De Dios Puente De Salvacion - North Myrtle Beach|33.8067|-78.7225||1086 33rd Ave S|North Myrtle Beach|SC|29582|(843) 457-1431|https://yosoypuente.org/es|||es
+o221532534679814|Eastside World Outreach|33.9734|-78.3845||4755 Main St|Shallotte|NC|28470|(910) 754-7363
+o221739007496648|Southport Presbyterian Church|33.9290|-78.0089|presbyterian|1025 E Moore St|Southport|NC|28461|(910) 457-6811|http://www.southportpresbyterian.com/
+o224204316499724|Gathering Community Church|33.8147|-78.6988|nondenom|1504 Highway 17 S|North Myrtle Beach|SC|29582|(843) 828-3333
+o225713353165497|Pine Drive Reformed Church|33.6118|-78.9768|reformed||Surfside Beach|SC|29575|(843) 902-4887|http://www.pinedrivereformedchurch.com/
+o225922064113119|Iglesia Pentecostal "El Faro"|33.6800|-78.9654|pentecostal|4720 Highway 17 Byp S|Myrtle Beach|SC|29588|(843) 267-8501||||es
+o2269824778983|Forestbrook community Church|33.7156|-78.9960|nondenom|2576 Hunters Trl|Myrtle Beach|SC|29588|(843) 267-8377|http://www.forestbrookcommunitychurch.org
+o230549675501852|The Harvest Church|33.8001|-78.7302||4105 Poinsett St|North Myrtle Beach|SC|29582|(843) 399-8651
+o235415013830992|The Chapel at South Harbour|33.9234|-78.0620||4795 Fish Factory Rd|Southport|NC|28461||http://www.southharboursales.com/chapel.html
+o235466717462448|Aliento de Esperanza NC|33.9318|-78.5004||519 Seaside Rd SW|Ocean Isle Beach|NC|28469|(910) 664-3800|http://alientodeesperanzanc.com/
+o237176600197807|First Baptist Church of North Myrtle Beach|33.8294|-78.6766|baptist|204 Highway 17 N|North Myrtle Beach|SC|29582|(843) 249-4659|http://www.fbcnmb.com
+o237546089137432|Mercy Church|33.6766|-78.9650||5 US Highway 17|Myrtle Beach|SC|29577
+o240317874015038|Market Common Community Church|33.6249|-78.9711|nondenom|803 Howard Avenue|Myrtle Beach|SC|29577|(843) 691-9085|https://www.marketcommoncc.org/
+o244191721850446|Realms Of Revelation Ecclesia|33.6759|-78.9671||4924 Northgate Blvd|Myrtle Beach|SC|29588||https://rorecclesia.com/
+o244646495081696|Garden City Chapel & Retreat|33.5797|-78.9981||316 Dogwood Dr N|Murrells Inlet|SC|29576|(843) 651-2223|http://www.gardencitychapel.com/
+o247179089669078|Seaside United Methodist Church|33.9077|-78.4907|methodist|1300 Seaside Rd SW|Sunset Beach|NC|28468|(910) 579-5753|http://www.seasideumc.org/
+o248597016020611|Harvest Fellowship|33.9727|-78.3577||438 Gray Bridge Rd SW|Shallotte|NC|28470|(910) 754-6616
+o250929548935734|Grand Strand Church|33.7373|-78.9403||291 Ronald McNair Blvd|Myrtle Beach|SC|29579|(843) 467-1607|http://www.grandstrandchurch.org/
+o251185547401558|Andrew's Chapel Global Methodist Church|33.9304|-78.6091|methodist|1091 Hickman Rd NW|Calabash|NC|28420|(910) 209-6249|http://www.andrewsumc.com
+o251330666145654|Coastal Vineyard Church|33.9863|-78.3932|nondenom|3610 Express Dr|Shallotte|NC|28470|(910) 754-3511|http://www.coastalvineyard.org
+o254602811068981|Full Gospel Community Church|33.8554|-78.7714|pentecostal|8325 SC-90|Longs|SC|29568|(843) 399-9844|http://fullgospelcommunitychurch.com/
+o255075571068155|Spirit of Pentecost|33.9759|-78.3828|pentecostal|109 Shallotte Ave|Shallotte|NC|28470|(910) 620-3777
+o256688933584232|Myrtle Beach Word Of Faith Church|33.7829|-78.7852||9904 N Kings Hwy Ste F|Myrtle Beach|SC|29572|(843) 718-6755|http://www.mbwof.org
+o2590103891982|Church of the Messiah|33.7185|-78.8532||4221 N Kings Hwy|Myrtle Beach|SC|29577|(843) 999-0888|http://www.MessiahMyrtleBeach.org/
+o260741733395789|Mt Olive Ame Church|33.7001|-78.8812|methodist|1108 Carver St|Myrtle Beach|SC|29577|(843) 448-5541|http://www.mtoliveamechurch.org/
+o261386195561282|New Covenant Church|33.9682|-78.3056||1180 Mt Pisgah Rd SW|Supply|NC|28462|(910) 540-5103|https://www.newcovenantchurch.com/family/
+o262663677192549|Trinity Presbyterian Church|33.6174|-78.9959|presbyterian|2061 Glenns Bay Rd|Myrtle Beach|SC|29575|(843) 650-0313|http://www.trinitypresbychurch.com/
+o264999696214666|Wellspring Church|33.7298|-78.8667||1341 44th Ave N|Myrtle Beach|SC|29577|(843) 945-9058
+o265260894812871|Catch The Fire Church|33.7623|-78.9603||220 Ronnie Ct Unit 1|Myrtle Beach|SC|29579|(843) 561-9350|http://www.catchthefiremyrtlebeach.com/
+o26558397977839|Generations Church|33.9611|-78.0818||4019 Executive Park Blvd SE|St James|NC|28461|(910) 454-9302|https://linktr.ee/generationschurchnc
+o269800180815283|Journey Church of Myrtle Beach|33.6796|-78.9666||3690 Palmetto Pointe Blvd|Myrtle Beach|SC|29588|(843) 668-2945|http://www.journeychurchmb.com/
+o273440718801487|Word of Christ Fellowship|33.9794|-78.2670||1290 Stone Chimney Rd SW|Supply|NC|28462
+o275328539270899|Mt Carmel AME Church|33.9228|-78.0222|methodist|507 N Lord St|Southport|NC|28461|(910) 457-6582|http://mtcarmelame.com
+o277854072596010|Olive Branch House of Worship|33.6241|-78.9700||1504 US-17 BUS|Surfside Beach|SC|29575|(843) 839-3464|https://www.youtube.com/@OliveBranchHouseofWorship1123
+o280659488757615|Grace Life Fellowship|33.7352|-78.9481||4011 Belle Terre Blvd|Myrtle Beach|SC|29579|(704) 604-7868|http://www.gracelifemb.com/
+o28095754385620|You Are Loved Church|33.8669|-78.7041||2582 Mt Zion Rd|Little River|SC|29566|(843) 293-0630|https://youarelovedchurch.com/
+o2916101468669|Iglesia Refugio myrtle beach|33.7183|-78.9265||3158 Waccamaw Blvd|Myrtle Beach|SC|29579|(843) 222-6961|https://iglesiarefugiomb.com/radio|||es
+o2981241146613|First United Methodist Church, Myrtle Beach|33.7266|-78.8905|methodist||Myrtle Beach|SC|||http://www.cityofmyrtlebeach.com
+o31557090781193|Brunswick Christian Recovery Center|33.9695|-78.5930||1994 Ash Little River Rd NW|Ash|NC|28420|(910) 287-4357|http://www.bcrcrecovery.org
+o33051019555093|Beach Road Church|33.9425|-78.0610|baptist|4457 Flagship Ave SE|Southport|NC|28461|(910) 457-0300|http://beachroadchurch.com/
+o36363767007281|First Baptist Church of Myrtle Beach|33.8216|-78.6800|baptist|500 4th Ave S|North Myrtle Beach|SC|29582|(843) 448-3155
+o36369243079244|New Found Grace Baptist Church|33.9629|-78.3979|baptist|5285 Main St|Shallotte|NC|28470|(910) 279-6093
+o44284754561603|Abundant Life Fellowship Church, Carolina Forest|33.7629|-78.9611||215 Ronnie Ct|Myrtle Beach|SC|29579|(843) 450-5601
+o44957079340991|Light House Pentecostal Church|33.9512|-78.0576|pentecostal|4707 W Trace|Southport|NC|28461|(910) 454-0788
+o47599425433294|Rise Community Church|33.6811|-78.8941|nondenom|504 Yaupon Dr|Myrtle Beach|SC|29577|(843) 839-9217|https://risecc.org/
+o47785250857166|Greater Tabernacle Church|33.9651|-78.5142||683 Longwood Rd NW|Ocean Isle Beach|NC|28469|(910) 287-5775|http://greatertabernaclechurch.webs.com
+o47804457976433|Ocean Isle Beach Chapel|33.8889|-78.4382||4 W 3rd St|Ocean Isle Beach|NC|28469|(910) 575-4166|http://www.oceanislebeachchapel.com
+o5013894909756|Thrive Church|33.7109|-78.8808||1268 21st Ave N|Myrtle Beach|SC|29577
+o50558750089929|Embracing Christ Fellowship Church|33.9886|-78.3840||5051 Northside Dr|Shallotte|NC|28470|(910) 754-7779|http://www.embracingchristfc.com/
+o50964856791896|Coastal Life Community Church|33.6620|-78.9383|nondenom|803 Howard Ave|Myrtle Beach|SC|29577|(843) 691-9085|https://www.marketcommoncc.org/
+o51121092531902|Coastal Church|33.9774|-78.4010||5200 Bridgers Rd|Shallotte|NC|28470|(910) 556-9283|http://mycoastalchurch.com/
+o52763587559015|Living Faith Christian Center in Longs, SC|33.9356|-78.7513|||Longs|SC||(978) 990-5464
+o54206540381549|The Sanctuary At Good Hope|33.9361|-78.9666||6205 SC-65|Conway|SC|29526
+o55502589256710|Calvary Fellowship Church|33.7068|-78.9046||741 Commerce Pl|Myrtle Beach|SC|29577|(843) 779-6862|http://www.calvaryfc.org/
+o56774963580230|Chapel of the Cross|33.9188|-78.0177||203 E Moore St|Southport|NC|28461|(910) 457-5643
+o5725167994334|Ekklesia Christian Church|33.7880|-78.9926||2469 E Highway 501|Conway|SC|29526|(843) 443-7774|http://ekkchurch.com/
+o58083606664296|Christ Community Church|33.7184|-78.9265|nondenom|3164 Waccamaw Blvd|Myrtle Beach|SC|29579|(843) 274-4451|http://www.christcommunitychurchmb.com/
+o59644992426029|New Vision Pentecostal Free Will Baptist Church|33.9472|-78.3516|pentecostal|3090 High Meadows Dr SW|Shallotte|NC|28470|(910) 842-6565
+o62598193324764|Valorous Church|33.8380|-78.6901||2100 Fire Tower Rd|Little River|SC|29566|(843) 280-1270|http://valorouschurch.com/
+o62668339486029|Beach Assembly of God|33.9503|-78.4876|pentecostal|20 Bliss Rd NW|Ocean Isle Beach|NC|28469|(910) 579-9701|http://beachag.com/
+o638072245295|Bible Baptist Church|33.9232|-78.3144|baptist|2437 Seashore Rd SW|Supply|NC|28462|(910) 842-7822|https://youtube.com/@bible-baptist-church-supply-nc
+o63922481909708|New Ground Deliverance Center|33.8580|-78.9356|pentecostal|3410 Grahamville Rd|Conway|SC|29526|(843) 365-3522|http://www.shekiah.org
+o67746669087299|The Korean Methodist Church of Myrtle Beach|33.7236|-78.8779|methodist|3015 Church St|Myrtle Beach|SC|29577|(843) 626-9525|http://kmcmb.org/contact-us|||ko
+o68198312811991|River Of Life Baptist Church|33.9395|-78.5541|baptist|8620 Ocean Hwy W|Sunset Beach|NC|28468|(910) 287-6222|https://www.riveroflifebc.com/contact
+o68739410145053|New Beginnings Community Church|33.9837|-78.4174|nondenom|730 Whiteville Rd NW|Shallotte|NC|28470|(910) 754-2987|http://www.nbccshallotte.com/
+o6935161532166|South Strand Global Methodist Church|33.6385|-78.9954|methodist|3049 A Newcastle Loop|Myrtle Beach|SC|29588|(843) 650-3049|http://Southstrand.church/
+o70089904726316|CenterPoint Church of God|33.9460|-78.3126|pentecostal|1790 Oxpen Rd SW|Supply|NC|28462|(910) 842-7400|https://www.paypal.com/donate
+o70469834335743|Power House Church|33.8718|-78.7100|pentecostal|950 Highway 57 S|Little River|SC|29566|(843) 222-4206|http://www.powerhousenmb.com
+o73394945130318|First Missionary Baptist Church of Atlantic Beach|33.8064|-78.7179|baptist|2902 Hwy 17 S|Atlantic Beach|SC|29582|(843) 272-1800
+o73893473090127|Pier Giorgio Frassati Catholic Church|33.7585|-78.9275|catholic|1300 Carolina Forest Blvd|Myrtle Beach|SC|29579|(843) 306-3025|https://www.frassatichurch.org/
+o74446096767821|Little River Community Church|33.8615|-78.6507|nondenom|350 Highway 90 E|Little River|SC|29566|(843) 663-1382|http://www.northstrand.org
+o7883287506038|Sandy Grove Baptist Church|33.6990|-78.8822|baptist|1008 Carver St|Myrtle Beach|SC|29577|(843) 448-3281|https://www.youtube.com/@SandyGroveMBC
+o80639535883924|Ford Joseph|33.8813|-78.6931||216 SC-57|Little River|SC|29566|(843) 399-1356
+o81104689624991|Shield's Chapel FBH|33.6987|-78.8932||829 Canal St|Myrtle Beach|SC|29577|(843) 448-5040|https://www.fbhchurch.org/shieldschapel.html
+o81785505069984|Shallotte Church of Christ|33.9528|-78.4042|churchofchrist|304 Bricklanding Rd SW|Shallotte|NC|28470|(910) 754-8173
+o83454675720888|Mt. Zion Missionary Baptist Church|33.8613|-78.9334|baptist|3551 Grissett Rd|Conway|SC|29526|(843) 365-0100|http://www.hchsonline.org/
+o86186325621668|Revive Church|33.8388|-78.6453||1013 Sea Mountain Hwy|North Myrtle Beach|SC|29582|(843) 310-2046|http://www.revivenmb.com/
+o86310828822626|Hemingway Chapel|33.9780|-78.7699||823 Hemingway Rd|Loris|SC|29569|(843) 756-6941
+o86807786857716|Carolina Bays Church|33.8563|-78.6595||4360 Big Barn Dr|Little River|SC|29566|(843) 602-1635|https://www.carolinabays.net/
+o87105175927146|Assembleia de Deus Em Myrtle Beach - Ministério MIAMI|33.7184|-78.9328|pentecostal|204 George Bishop Pkwy A|Myrtle Beach|SC|29579|(843) 455-9398|http://admiamichurch.com/
+o89976697077709|Iglesia Bautista Libertad|33.6835|-78.9069|baptist|1274 Pridgen Rd|Myrtle Beach|SC|29577|(843) 781-1292||||es
+o9095977255300|Unity Worship Center|33.9244|-78.3107||2346 Seashore Rd SW|Supply|NC|28462|(910) 228-1418
+o91864930205061|Rushing Wind Fellowship (formerly Rusing Wind Ministry Myrtle Beach)|33.6865|-78.9612||3520 Macklen Rd|Myrtle Beach|SC|29588|(843) 293-4673|https://www.rwfcmb.org/
+o92042726400754|The Way Church|33.6371|-78.9889||8733 US Highway 17 Bypass South|Myrtle Beach|SC|29575||http://thewaychurchmb.com/
+o9248932446475|O D Pavilion Church|33.8184|-78.6726||91 S Ocean Blvd|North Myrtle Beach|SC|29597|(843) 273-0977|http://oceandrivepavilionchurch.com/
+o93332370386474|Shallotte Presbyterian OIB Beach Church|33.8834|-78.4501|presbyterian|Driftwood Beach Access|Ocean Isle Beach|NC|28469|(910) 754-6929|http://www.shallottechurch.org/services/services
+o94393477846165|Faith Wesleyan Church "Go Be the Church"|33.8523|-78.7026|methodist|10615 Highway 90|Little River|SC|29566|(843) 399-2273|http://www.faithchurchlr.org/
+o94996093014029|Greater Dimension Living Word Restoration Center|33.8549|-78.8093||7066 Highway 90|Longs|SC|29568|(843) 564-8548|http://www.greaterdimensions.net/
+o95296649307403|Waterbrook Community Church|33.8914|-78.6940|nondenom|86 Cloverleaf Dr|Longs|SC|29568|(843) 390-9222|http://www.waterbrookcommunitychurch.com
+o95507338105617|Forward Church|33.7352|-78.9480||4011 Belle Terre Blvd Unit A|Myrtle Beach|SC|29579|(843) 945-3308|http://www.forwardchurch.tv/
+o96616106374520|Bethel Baptist Church|33.9408|-78.0268|baptist|1628 N Howe St|Southport|NC|28461|(910) 294-7460|http://bethelbc.org
+o96946524994988|Sharon Baptist Church|33.8571|-78.7534|baptist|4217 Highway 90|Conway|SC|29526|(843) 399-3939
+o975959520404|The Lord's Chapel 62nd Ave N Myrtle Beach|33.7426|-78.8386||900 62nd Ave N|Myrtle Beach|SC|29572||http://www.thelordschapel.weebly.com/
+o99748724750157|Anglican Church-good Shepherd|33.7171|-78.8635|episcopal|700 35th Ave N|Myrtle Beach|SC|29577|(843) 874-0112|http://www.myrtlebeachanglican.com
+w1103546708|Trinity United Methodist Church|33.8146|-78.6951|methodist|706 14th Ave S|Crescent Beach|SC|29582|(843) 272-5236|http://www.trinitynmb.com/
+w1106985405|Dixon Chapel|33.9444|-78.2332||190 Varnamtown Rd SW|Varnamtown|NC|28462|(910) 620-7164
+w1106985406|Gospel Church|33.9422|-78.2402|baptist|330 Varnamtown Rd SW|Varnamtown|NC|28462|(910) 842-8033|http://www.churchfinder.com/churches/nc/supply/gospel-center
+w1106985943|Union Chapel|33.9312|-78.3037|pentecostal|2039 Boones Neck Rd SW|Holden Beach|NC|28462|(910) 842-4726|http://unionchapel.com
 w1176605223|Pleasant Grove Missionary Baptist Church|33.9345|-78.5700|baptist|8950 Ocean Highway West|Callabash|NC|28467|(910) 287-4141|https://pleasantgrovembc.org/
-w1178622794|Jinnys Branch Church|33.9185|-78.4085|||Ocean Isle Beach|NC|||||w
-w1265014028|Grand Strand Church of Christ|33.6187|-78.9985|churchofchrist||Surfside Beach|SC
+w1178622794|Jinnys Branch Church|33.9185|-78.4085|baptist|5256 Beach Dr SW|Ocean Isle Beach|NC|28470|(910) 754-6218|http://jenniesbranch.org/||w
+w1265014028|Grand Strand Church of Christ|33.6187|-78.9985|churchofchrist|2212 Glenns Bay Rd|Surfside Beach|SC|29575|(843) 424-1217|http://southstrandcr.com
 w1271862428|Ocean View Church|33.8982|-78.4764|||Sunset Beach|NC
-w1271863583|Pleasant View Church|33.9253|-78.4999|||Sunset Beach|NC
-w1283416137|Friendship Baptist Church|33.6834|-78.8964|baptist||Myrtle Beach|SC
-w1324726813|First Free Will Baptist Church|33.7463|-78.8344|baptist||Myrtle Beach|SC
-w1348540358|Church of Christ|33.7292|-78.8696|churchofchrist||Myrtle Beach|SC
-w1391588882|Saint James the Fisherman Episcopal Church|33.9695|-78.3897|episcopal|4941 Main Street|Shallotte|NC|28470
-w1392691503|Chapel by the Sea|33.8404|-78.6464|||Cherry Grove Beach|SC
-w1392741402|First Baptist Church|33.8259|-78.6843|baptist||North Myrtle Beach|SC
-w1392741434|Ocean Drive Church|33.8182|-78.6799|||Ocean Drive Beach|SC
-w1534977839|Shell Point Church|33.9438|-78.3486|||Shallotte|NC
-w261240554|Church of God|33.8093|-78.7177|pentecostal||Atlantic Beach|SC
-w292352747|Wellspring Church|33.6783|-78.9999|||Socastee|SC
-w350709838|Friendship Church|33.9955|-78.5794||2546 Ash Little River Road Northwest|Ash|NC|28420|(910) 287-4444
-w413048683|St. Philip's Episcopal Church|33.9188|-78.0174|episcopal||Southport|NC
-w413107217|Southport Baptist Church|33.9195|-78.0193|baptist||Southport|NC
-w413108367|Southport Trinity United Methodist Church|33.9203|-78.0177|methodist||Southport|NC
+w1271863583|Pleasant View Church|33.9253|-78.4999|baptist|690 Seaside Rd SW|Sunset Beach|NC|28468|(910) 579-5090|http://www.pleasantviewbc.com
+w1283416137|Friendship Baptist Church|33.6834|-78.8964|baptist|608 6th Ave S|Myrtle Beach|SC|29577|(843) 448-9867|http://www.friendshipbaptistmb.org
+w1324726813|First Free Will Baptist Church|33.7463|-78.8344|baptist|900 67th Ave N|Myrtle Beach|SC|29572|(843) 449-6711
+w1348540358|Church of Christ|33.7292|-78.8696|churchofchrist|4500 Wild Iris Dr|Myrtle Beach|SC|29577|(843) 448-8071|http://myrtlebeachchurchofchrist.org/
+w1391588882|Saint James the Fisherman Episcopal Church|33.9695|-78.3897|episcopal|4941 Main Street|Shallotte|NC|28470|(910) 754-9313|http://www.StJamesTheFisherman.net/
+w1392691503|Chapel by the Sea|33.8404|-78.6464|baptist|1051 Sea Mountain Hwy|Cherry Grove Beach|SC|29582|(843) 249-4733|http://www.thechapelbythesea.com/
+w1392741402|First Baptist Church|33.8259|-78.6843|baptist|200 Hwy 17 S|North Myrtle Beach|SC|29582|(843) 249-2448|http://www.fbcnmb.com/
+w1392741434|Ocean Drive Church|33.8182|-78.6799|presbyterian|410 6th Ave S|Ocean Drive Beach|SC|29582|(843) 249-2312|http://www.oceandrivechurch.org
+w1534977839|Shell Point Church|33.9438|-78.3486|baptist|3059 Shell Point Rd SW|Shallotte|NC|28470|(910) 754-8883
+w261240554|Church of God|33.8093|-78.7177|pentecostal|2706 Wiley Dr|Atlantic Beach|SC|29582|(843) 272-5939|http://www.covenantoflifechurch.com/
+w292352747|Wellspring Church|33.6783|-78.9999||5082 Lafon Ln|Socastee|SC|29588|(843) 294-9353|http://www.wellspringfellowshipchurch.com/
+w350709838|Friendship Church|33.9955|-78.5794|baptist|2546 Ash Little River Road Northwest|Ash|NC|28420|(910) 287-4444|http://www.friendshipbaptistmb.org
+w413048683|St. Philip's Episcopal Church|33.9188|-78.0174|episcopal|205 E Moore St|Southport|NC|28461|(910) 457-5643|http://www.stphilipschurch.org/
+w413107217|Southport Baptist Church|33.9195|-78.0193|baptist|200 N Howe St|Southport|NC|28461|(910) 457-6816|https://www.sbc.net/
+w413108367|Southport Trinity United Methodist Church|33.9203|-78.0177|methodist|209 E Nash St|Southport|NC|28461|(910) 457-6633|http://southporttrinityumc.com/
 w44761464|Pine Lakes Church|33.7232|-78.8466|||Myrtle Beach|SC
-w44973343|Saint John The Baptist Greek Orthodox Church|33.7245|-78.8765|orthodox|3301 33rd Avenue North Extension|Myrtle Beach|SC||(843) 448-3773|https://www.stjohn-mb.org/
+w44973343|Saint John The Baptist Greek Orthodox Church|33.7245|-78.8765|orthodox|3301 33rd Avenue North Extension|Myrtle Beach|SC|29577|(843) 448-3773|https://www.stjohn-mb.org/
 w475536367|Grace Church|33.9802|-78.3901|||Shallotte|NC
-w48928007|Wellspring Church|33.7216|-78.9296||3432 Waccamaw Boulevard|Myrtle Beach|SC|29579
-w48928564|Saint Nicholas Orthodox Church|33.6908|-78.8895|orthodox|404 Maple Street|Myrtle Beach|SC|||https://www.stnicholasmb.org/|Su 09:30
-w556341566|Sabbath Home Church|33.9308|-78.2678|||Varnamtown|NC
-w556341579|Holden Beach Chapel|33.9145|-78.2711||107 Rothschild Street|Holden Beach|NC|28462|(910) 842-5700
-w609042871|Palmetto Pointe Church|33.7102|-78.9337||2901 Fantasy Way|Myrtle Beach|SC|29579
-w609042876|Beach Church|33.7116|-78.9382|||Fantasy Harbour|SC
-w610036304|Chesterfield Missionary Baptist|33.8554|-78.7621|baptist|8591 Highway 90|Longs|SC|29568
-w610041569|Mount Vernon Baptist Church|33.9561|-78.8427|baptist|4350 Red Bluff Road|Loris|SC|29569
-w634301746|Hickory Grove Baptist Church|33.8740|-78.9764|baptist|2710 SC-905|Conway|SC|29526
+w48928007|Wellspring Church|33.7216|-78.9296||3432 Waccamaw Boulevard|Myrtle Beach|SC|29579|(843) 236-7267|http://www.wellspringchurch.tv/
+w48928564|Saint Nicholas Orthodox Church|33.6908|-78.8895|orthodox|404 Maple Street|Myrtle Beach|SC|29577|(843) 238-8636|https://www.stnicholasmb.org/|Su 09:30
+w556341566|Sabbath Home Church|33.9308|-78.2678|baptist|990 Sabbath Home Rd SW|Varnamtown|NC|28462|(910) 842-6733|https://youtube.com/@sabbathhomebaptistchurch2
+w556341579|Holden Beach Chapel|33.9145|-78.2711||107 Rothschild Street|Holden Beach|NC|28462|(910) 842-5700|http://holdenbeachchapel.org
+w609042871|Palmetto Pointe Church|33.7102|-78.9337|pentecostal|2901 Fantasy Way|Myrtle Beach|SC|29579|(843) 353-1600|https://www.tiktok.com/@palmettopointechurch
+w609042876|Beach Church|33.7116|-78.9382||2901 Fantasy Way|Fantasy Harbour|SC|29579|(843) 236-6201|http://www.christislove.org/
+w610036304|Chesterfield Missionary Baptist|33.8554|-78.7621|baptist|8591 Highway 90|Longs|SC|29568|(843) 399-6421|http://www.cmbc-sc.com/
+w610041569|Mount Vernon Baptist Church|33.9561|-78.8427|baptist|4350 Red Bluff Road|Loris|SC|29569|(843) 756-6221|http://ww.mtvernonbaptist.org/
+w634301746|Hickory Grove Baptist Church|33.8740|-78.9764|baptist|2710 SC-905|Conway|SC|29526|(843) 365-3938|https://www.hgbcconway.org/
 w637861259|St. Mary Missonary Baptist Church|33.7367|-78.9385|baptist|301 Ronald McNair Boulevard|Myrtle Beach|SC|29579|(843) 236-7757
-w637941288|Saint Paul Church|33.8710|-78.6277|methodist||Little River|SC|29566
+w637941288|Saint Paul Church|33.8710|-78.6277|methodist|1175 Highway 17|Little River|SC|29566|(843) 249-3276|http://www.stpaulameclr.com/
 w687661399|Surfside Presbyterian Church|33.6390|-78.9912|presbyterian|8732 Highway 17|Myrtle Beach|SC|29588|(843) 650-2020|https://surfsidepca.com/|Su 09:30
-w806247881|Beulah Baptist Church|33.9680|-78.8887|baptist||Loris|SC
-w807624974|Good Hope Church|33.9486|-78.9760||Privetts Road|Conway|SC|29526
-w850312235|Holy Bethel FBH Church|33.9411|-78.5426|pentecostal||Carolina Shores|NC
+w806247881|Beulah Baptist Church|33.9680|-78.8887|baptist|2651 SC-66|Loris|SC|29569|(843) 756-8850|http://beulahbaptistchurch12.placeweb.site/
+w807624974|Good Hope Church|33.9486|-78.9760|baptist|Privetts Road|Conway|SC|29526|(843) 365-6242|http://www.goodhopebaptistministries.com/
+w850312235|Holy Bethel FBH Church|33.9411|-78.5426|pentecostal|8290 Ocean Hwy W|Carolina Shores|NC|28468|(910) 287-4131
 w90378953|Generations Church|33.9483|-78.0502|nondenom|4874 Long Beach Rd SE|Southport|NC|28461
 w909398557|Our Lady Star of the Sea Catholic Church|33.8343|-78.6701|catholic|1100 8th Avenue North|North Myrtle Beach|SC|29582|(843) 249-2356|http://olssnmb.com/
-w945646241|Grace Christian Church|33.9541|-78.0534|||Southport|NC
-w945646333|Brunswick Church of Christ|33.9539|-78.0527|churchofchrist|4934 Southport Supply Rd SE|Southport|NC|28461
-w949170338|Saint James Church|33.9947|-78.1433|||Saint James|NC
-w983728106|Joy Assembly|33.9542|-78.0581|||Southport|NC
+w945646241|Grace Christian Church|33.9541|-78.0534||4928 Southport-Supply Rd SE|Southport|NC|28461|(910) 363-4759|https://youtube.com/channel/UCODDM3-ZlxugI-k4TlA5dCg
+w945646333|Brunswick Church of Christ|33.9539|-78.0527|churchofchrist|4934 Southport Supply Rd SE|Southport|NC|28461|(910) 454-0020|http://www.brunswickcoc.com/
+w949170338|Saint James Church|33.9947|-78.1433|baptist|2065 Midway Rd SE|Saint James|NC|28422|(910) 253-8060
+w983728106|Joy Assembly|33.9542|-78.0581|pentecostal|4811 Southport-Supply Rd SE|Southport|NC|28461|(910) 363-4491

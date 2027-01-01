@@ -1,6 +1,6 @@
-n1494455157|First Baptist Church|33.1796|-102.2771|baptist||Brownfield|TX
-n1494469936|Calvary Baptish Church|33.1778|-102.2789|||Brownfield|TX
-n1496654941|Shady Oaks Church of God|33.1796|-102.2759|pentecostal||Brownfield|TX|79316
+n1494455157|First Baptist Church|33.1796|-102.2771|baptist|219 W Main St|Brownfield|TX|79316|(806) 637-3575|http://www.fbcbrownfield.org
+n1494469936|Calvary Baptish Church|33.1778|-102.2789|baptist|402 W Broadway St #402|Brownfield|TX|79316|(806) 637-7511|http://calvarybrownfield.org/
+n1496654941|Shady Oaks Church of God|33.1796|-102.2759|pentecostal|110 W Hill St|Brownfield|TX|79316|(806) 637-0450
 n1496661840|First Christian Church|33.1817|-102.2541|disciples||Brownfield|TX
 n1496714969|Four Square Church|33.1850|-102.2746|||Brownfield|TX|79316
 n356731440|Challis Church|33.2687|-102.2446|||Brownfield|TX
@@ -9,93 +9,137 @@ n356733831|Emmanuel Church|33.9245|-102.3332|||Littlefield|TX
 n356736496|Hicks Chapel|33.9595|-102.9577||||TX
 n356736677|Hodges Church|33.6693|-102.2630|||Opdyke West|TX
 n356738479|Lakeview Church|33.3268|-102.0157|||New Home|TX
-n356818249|First Baptist Church|33.7238|-102.7584|baptist||Morton|TX
-n356818251|First Missionary Baptist Church|33.7241|-102.7590|baptist||Morton|TX
+n356818249|First Baptist Church|33.7238|-102.7584|baptist||Morton|TX||(806) 266-5325|http://www.abc-usa.org
+n356818251|First Missionary Baptist Church|33.7241|-102.7590|baptist|102 E Taylor Ave|Morton|TX|79346|(806) 266-5286|http://bmaamerica.org/
 n356818254|Church of Christ Eastside|33.7240|-102.7518|churchofchrist||Morton|TX
 n356832417|Assembly of God Church - Parkview|33.5887|-102.3896|pentecostal||Levelland|TX
 n356834057|New Covenant Assembly of God Church|33.9137|-102.3243|pentecostal||Littlefield|TX
-n356834061|First Baptist Church|33.9204|-102.3318|baptist||Littlefield|TX
-n356834066|New Jerusalem Baptist Church|33.9146|-102.3225|baptist||Littlefield|TX
-n356834190|Parkview Baptist Church|33.9320|-102.3452|baptist||Littlefield|TX
-n356834195|Church of Christ -- Crescent Park|33.9095|-102.3313|churchofchrist||Littlefield|TX
+n356834061|First Baptist Church|33.9204|-102.3318|baptist|400 E 6th St|Littlefield|TX|79339|(806) 385-4414|http://www.1stb.com/
+n356834066|New Jerusalem Baptist Church|33.9146|-102.3225|baptist|1100 E 12th St|Littlefield|TX|79339|(806) 385-6321
+n356834190|Parkview Baptist Church|33.9320|-102.3452|baptist|613 N Sunset Ave|Littlefield|TX|79339|(806) 385-5278|https://parkvieweufaula.com
+n356834195|Church of Christ -- Crescent Park|33.9095|-102.3313|churchofchrist|99 Crescent Dr|Littlefield|TX|79339|(806) 385-4710|http://www.crescentparkchurchofchrist.org/
 n356834200|Nazarene Church|33.9184|-102.3338|nazarene||Littlefield|TX
 n356834205|New Life Fellowship Church|33.9143|-102.3363|||Littlefield|TX
-n356843271|Bethel Baptist Church|33.1804|-102.2685|baptist||Brownfield|TX
+n356843271|Bethel Baptist Church|33.1804|-102.2685|baptist|806 E Hill St|Brownfield|TX|79316|(806) 215-3386|http://www.bethelbaptistbrownfield.com/
 n356843273|Faith Baptist Chapel Church|33.1812|-102.2880|baptist||Brownfield|TX
 n356843275|Fellowship Baptist Church|33.1845|-102.2794|baptist||Brownfield|TX
-n356843278|Immanuel Baptist Church|33.1831|-102.2655|baptist||Brownfield|TX
+n356843278|Immanuel Baptist Church|33.1831|-102.2655|baptist||Brownfield|TX||(806) 637-4942
 n356843282|Church of Christ|33.1770|-102.2766|churchofchrist||Brownfield|TX
 n356843284|Church of God|33.1731|-102.2543|pentecostal||Brownfield|TX
-n356843289|Brownfield United Pentecostal Church|33.1770|-102.2543|pentecostal||Brownfield|TX
+n356843289|Brownfield United Pentecostal Church|33.1770|-102.2543|pentecostal|1501 E Tate St|Brownfield|TX|79316|(806) 637-0379|https://beaconofhopeupc.org/
 n356843291|First Presbyterian Church|33.1781|-102.2649|presbyterian||Brownfield|TX
 n4787141251|Evans Chapel|33.7265|-102.7610|||Morton|TX
-n4787141260|First Assembly of God|33.7275|-102.7630|pentecostal|303 Northwest 3rd Street|Morton|TX|79346
+n4787141260|First Assembly of God|33.7275|-102.7630|pentecostal|303 Northwest 3rd Street|Morton|TX|79346|(806) 266-5263|http://www.mortonfirst.com/
 n4787141261|Church of Christ|33.7241|-102.7620|churchofchrist|Southwest 2nd Street|Morton|TX|79346
-r9425177|First Baptist Church|33.3413|-102.2079|baptist|301 West Morehead Street|Meadow|TX|79345
+o104401508994160|Morton Methodist Church|33.7252|-102.7630|methodist|411 W Washington Ave|Morton|TX|79346|(806) 266-8662|http://www.umc.org
+o110832874015707|First Presbyterian Church|33.9076|-102.3270|presbyterian|1910 Hall Ave|Littlefield|TX|79339|(806) 385-4554
+o110981213405744|Victory Worship Center|33.1769|-102.2820|pentecostal|614 W Tate St|Brownfield|TX|79316|(806) 451-0388|https://ag.org/church
+o116864974687852|Genesis Bapt Church|33.5878|-102.3856|baptist|1411 Houston St|Levelland|TX|79336|(806) 786-3412
+o127112805675767|Oasis Worship Center|33.7174|-102.7615||211 W Garfield Ave|Morton|TX|79346|(806) 266-0770
+o127268838739021|Primera Iglesia Bautista Brownfield|33.1805|-102.2805|baptist|5th Hl|Brownfield|TX|79316|||||es
+o127517584034829|The Healer's House Christian Church of Jesus Christ|33.5913|-102.3795||202 Avenue I|Levelland|TX|79336|(806) 777-2286
+o130967884908631|EPIC Student Ministries|33.9201|-102.3318||400 E 6th St|Littlefield|TX|79339|(806) 385-4414|http://twitter.com/Impact1stB
+o131247582206308|Follow Through Fellowship|33.9189|-102.3353||801 Xit Dr|Littlefield|TX|79339|(806) 385-4900|http://www.nonprofitfacts.com/TX/Follow-Thru-Ministries-Inc.html
+o133858071713434|Irvin Street First Baptist Church|33.9253|-102.3199|baptist|1411 Martin Luther King Blvd|Littlefield|TX|79339|(806) 385-6758|https://irvin-street-first-baptist-church.hub.biz
+o144866810308464|St. Martin Lutheran Church|33.9176|-102.3214|lutheran|1319 E Waylon Jennings Blvd|Littlefield|TX|79339
+o145244070566538|Littlefield Independent Baptist Church|33.9173|-102.3267|baptist|812 E Waylon Jennings Blvd|Littlefield|TX|79339|(806) 385-0007
+o151660782780204|New Mount Olive Baptist Church|33.9234|-102.3388|baptist|314 S Westside Ave|Littlefield|TX|79339|(806) 385-7591|https://new-mount-olive-baptist-church-tx-1.hub.biz
+o166753827485495|Temple of Adoration|33.9210|-102.3432||1210 W 6th St #1210|Littlefield|TX|79339|(806) 385-4473|https://www.chamberofcommerce.com/.../31165417-temple-of-adoration
+o175673285599229|Alive Plains Church|33.1922|-102.8180||502 TX-214|Plains|TX|78355|(806) 752-6040
+o176859940446402|First United Methodist Church|33.1781|-102.2637|methodist|1004 E Broadway St|Brownfield|TX|79316|(806) 637-4593|http://umc.org
+o178023212270193|Christian Life Church of Brownfield|33.1808|-102.2596||1302 Tahoka Rd|Brownfield|TX|79316|(806) 636-9731|https://www.christianlifelubbock.com
+o189539402803929|Templo Bautista Nueva Vision|33.1894|-102.8317|baptist|902 Avenue D|Plains|TX|79355|(806) 215-5173|https://templo-bautista-nueva-vision.hub.biz/|||es
+o195590543629331|Sunset Avenue Baptist Church|33.9339|-102.3452|baptist|800 N Sunset Ave|Littlefield|TX|79339|(806) 385-0919|http://www.sunsetavebaptistchurch.com
+o198524836638074|First United Methodist Church|33.9126|-102.3377|methodist|700 W 14th St|Littlefield|TX|79339|(806) 385-4466|http://Littlefieldmethodistchurch.com/
+o200209053580358|Hillside Church of Christ|33.1840|-102.8216|churchofchrist|1500 Copeland St|Plains|TX|79355|(806) 456-2552|http://www.church-of-christ.org/
+o202439423968850|Liberty Church|33.5922|-102.3707||302 1st St|Levelland|TX|79336
+o208019982627534|Abundant Harvest Community Church|33.1780|-102.2796|nondenom|402 W Main St|Brownfield|TX|79316|(806) 637-1300
+o220342675123797|Living Hope Foursquare Church|33.1849|-102.2743|pentecostal|601 Lubbock Rd|Brownfield|TX|79316|(806) 637-3488|http://foursquare.org
+o224168720763064|St. John Baptist Church of Littlefield|33.9145|-102.3261|baptist||Littlefield|TX||(806) 264-2060
+o229940354344027|St. Francis de Assisi, Catholic Church|33.4166|-102.1542|catholic||Ropesville|TX||(515) 223-4577|http://www.saintfrancischurch.org
+o230934186307325|Parsonage Church of Christ|33.9062|-102.3361|churchofchrist|100 E 23rd St|Littlefield|TX|79339|(806) 385-0185
+o233421981384004|St Phillips Church-Parish Hall|33.8149|-102.5571||3895 St Phillip Rd|Pep|TX|79353|(806) 933-4355
+o236077217151724|Fifth Street Baptist Church|33.5886|-102.3801|baptist|1009 5th St|Levelland|TX|79336|(806) 894-3712|http://www.fifthstreetnow.com
+o240333919514137|Oasis Church|33.5754|-102.3693||122 Clubview Dr|Levelland|TX|79336|(806) 598-1186|https://www.oasislevelland.com/
+o248986841814695|Littlefield Lutheran|33.9244|-102.3331|lutheran|409 W 3rd St|Littlefield|TX|79339
+o257243997407599|The Door Christian Fellowship Church|33.1798|-102.2615||1204 E Hill St|Brownfield|TX|79316|(505) 210-0827
+o260002513433823|Heritage Reformed Church|33.5043|-102.0189|reformed|818 Main St|Wolfforth|TX|79382|(806) 771-2700|https://youtube.com/@heritagereformedchurch
+o36915440613402|Holy Temple Church of God in Christ|33.5840|-102.3815|pentecostal|1112 9th St|Levelland|TX|79336|(806) 239-5872|http://holytemplelevelland.org/
+o3713761451221|Templo betal|33.1703|-102.2801||905 S 5th St|Brownfield|TX|79316||https://www.churchfinder.com/churches/tx/brownfield|||es
+o41591182505895|Bethlehem Baptist Church sr.|33.1293|-102.3220|baptist||Chireno|TX||(936) 362-2483
+o4374094663805|Iglesia De Fe|33.4556|-102.4826|baptist|900 S Terry Ave|Sundown|TX|79372|||||es
+o53022679568836|High Plains Cowboy Church|33.5656|-102.4473||W State Rd 300|Levelland|TX|79336|(970) 260-1632|http://www.highplainscowboychurch.com
+o68298178925717|Hosanna International Ministries|33.9235|-102.3296||302 Phelps Ave|Littlefield|TX|79339|(806) 485-0013|http://himlittlefield.weebly.com
+o68344239007079|Morton Church of Christ|33.7249|-102.7520|churchofchrist|701 E Taylor Ave|Morton|TX|79346|(806) 266-5501
+o8665014090681|The Worship Center|33.1623|-102.2887||1202 Seagraves Rd|Brownfield|TX|79316
+o9369312036164|3 Eleven Church|33.5757|-102.3709||311 Clubview Dr|Levelland|TX|79336|(806) 598-6869|https://www.3elevenchurch.org/donate
+o94473986133650|Highway Church of Christ Littlefield TX|33.9159|-102.3256|churchofchrist|1020 Hall Ave|Littlefield|TX|79339
+o96216769495190|Church Pews Limited|33.5912|-102.3791||201 Ave I|Levelland|TX|79336|(806) 894-1380
+r9425177|First Baptist Church|33.3413|-102.2079|baptist|301 West Morehead Street|Meadow|TX|79345|(806) 539-2350|http://www.fbcmeadow.org/
 r9425178|Meadow Church of Christ|33.3339|-102.2063|churchofchrist|1302 South Renfro Street|Meadow|TX|79345
-w1009733244|First Baptist Church|33.4588|-102.4866|baptist|302 East 7th Street|Sundown|TX|79372
-w1009733245|Sundown Church of Christ|33.4588|-102.4873|churchofchrist|208 East 7th Street|Sundown|TX|79372
-w1009778063|Fairview Baptist Church|33.5657|-102.4876|baptist|2008 North FM 303|Levelland|TX|79336
-w1009796287|First Baptist Church|33.5880|-102.1635|baptist|309 Grant Street|Smyer|TX|79367
-w1066279223|Brownfield Church of Christ|33.1836|-102.2738|churchofchrist|502 Lubbock Road|Brownfield|TX|79316
-w1066474568|Saint Anthony Catholic Church|33.1999|-102.2779|catholic|1902 Levelland Highway|Brownfield|TX|79316|(806) 637-6626
-w1067653070|Challis Baptist Church|33.2679|-102.2390|baptist|904 US Highway 82|Brownfield|TX|79316
-w1132630932|Trinity Church|33.9027|-102.3247||1000 East Marshall Howard Boulevard|Littlefield|TX|79339
+w1009733244|First Baptist Church|33.4588|-102.4866|baptist|302 East 7th Street|Sundown|TX|79372|(806) 229-2481|http://www.sundownfbc.com
+w1009733245|Sundown Church of Christ|33.4588|-102.4873|churchofchrist|208 East 7th Street|Sundown|TX|79372|(806) 229-2481|http://sundownchurch.com/
+w1009778063|Fairview Baptist Church|33.5657|-102.4876|baptist|2008 North FM 303|Levelland|TX|79336|(806) 894-4596|http://fairviewbc.org
+w1009796287|First Baptist Church|33.5880|-102.1635|baptist|309 Grant Street|Smyer|TX|79367|(806) 234-2281
+w1066279223|Brownfield Church of Christ|33.1836|-102.2738|churchofchrist|502 Lubbock Road|Brownfield|TX|79316|(806) 637-4597|https://www.facebook.com/profile.php
+w1066474568|Saint Anthony Catholic Church|33.1999|-102.2779|catholic|1902 Levelland Highway|Brownfield|TX|79316|(806) 637-6626|http://www.catholicfoundationlubbock.org/
+w1067653070|Challis Baptist Church|33.2679|-102.2390|baptist|904 US Highway 82|Brownfield|TX|79316|(806) 585-6631
+w1132630932|Trinity Church|33.9027|-102.3247||1000 East Marshall Howard Boulevard|Littlefield|TX|79339|(806) 385-5749|http://www.trinitylfd.com/
 w1207832185|County Line Baptist Church|33.8244|-102.0282|baptist|18117 North FM 179|Shallowater|TX|79363
 w1511151935|Sacred Heart Catholic Church|33.9195|-102.3452|catholic|1309 West 8th Street|Littlefield|TX|79339|(806) 385-6043
-w1511153685|Saint Ann Catholic Church|33.7254|-102.7504|catholic|103 Northeast 8th Street|Morton|TX|79346|(806) 266-8693
+w1511153685|Saint Ann Catholic Church|33.7254|-102.7504|catholic|103 Northeast 8th Street|Morton|TX|79346|(806) 266-8693|http://st-ann.org
 w1511170356|San Francisco de Asis Catholic Church|33.4162|-102.1509|catholic|305 Walnut Street|Ropesville|TX|79358|(806) 637-2344
 w361288555|Saint Philip Neri Catholic Church|33.8145|-102.5582|catholic|FM 303|Pep|TX|79353|(806) 894-2268|https://catholiclubbock.org/Pep.html
-w470455900|Church of Christ|33.5050|-102.0160|churchofchrist|715 5th Street|Wolfforth|TX|79382
+w470455900|Church of Christ|33.5050|-102.0160|churchofchrist|715 5th Street|Wolfforth|TX|79382|(806) 866-4578|http://www.church-of-christ.org/
 w470455921|First Baptist Church|33.5064|-102.0132|baptist|501 Main Street|Wolfforth|TX|79382
-w470459644|Ministerios Nueva Vida|33.5115|-102.0021||104 Park Road|Wolfforth|TX|79382
+w470459644|Ministerios Nueva Vida|33.5115|-102.0021||104 Park Road|Wolfforth|TX|79382|(806) 632-2584|http://mnvwolfforth.org/
 w470485764|New Life Baptist Church|33.5045|-102.0186|baptist|818 Main Street|Wolfforth|TX|79382
 w473676703|The Fellowship|33.5918|-102.0240||9415 4th Street|Lubbock|TX|79416
 w474528009|St. Francis of Assisi Catholic Church|33.4956|-102.0078|catholic|1401 Dowden Road|Wolfforth|TX|79382
-w477203889|Faith Free Will Baptist Church|33.5896|-102.0087|baptist|607 Inler Avenue|Lubbock|TX|79416
+w477203889|Faith Free Will Baptist Church|33.5896|-102.0087|baptist|607 Inler Avenue|Lubbock|TX|79416|(734) 635-7878|https://faithfwbchurchlubbock.com/
 w666398161|Ridgecrest Baptist Church|33.5826|-102.3479|baptist|801 Alamo Road|Levelland|TX|79336
-w666399878|South Plains Church|33.5872|-102.3440||1421 Cactus Drive|Levelland|TX|79336
-w666513432|United Pentecostal Church|33.5906|-102.3687|pentecostal|209 Avenue A|Levelland|TX|79336
+w666399878|South Plains Church|33.5872|-102.3440||1421 Cactus Drive|Levelland|TX|79336|(806) 894-9674|http://www.southplainschurch.com
+w666513432|United Pentecostal Church|33.5906|-102.3687|pentecostal|209 Avenue A|Levelland|TX|79336|(806) 568-0564|http://www.nlupc.com
 w666513436|Apostolic Assembly|33.5913|-102.3688|pentecostal|201 Avenue A|Levelland|TX|79336
-w667611094|Christ United Methodist Church|33.5752|-102.3681|methodist|1704 College Avenue|Levelland|TX|79336
-w667622653|Levelland First Assembly of God|33.5845|-102.3762|pentecostal|709 9th Street|Levelland|TX|79336
-w667984104|Bibles N Boots Cowboy Church|33.5894|-102.3017||127 South Barton Lane|Levelland|TX|79336
+w667611094|Christ United Methodist Church|33.5752|-102.3681|methodist|1704 College Avenue|Levelland|TX|79336|(806) 894-5644|https://www.christumcfw.org
+w667622653|Levelland First Assembly of God|33.5845|-102.3762|pentecostal|709 9th Street|Levelland|TX|79336|(806) 894-7357|http://www.levellandfirstassembly.com/
+w667984104|Bibles N Boots Cowboy Church|33.5894|-102.3017||127 South Barton Lane|Levelland|TX|79336|(806) 893-4197
 w667997944|First Church of the Nazarene|33.5718|-102.3787|nazarene|914 FM 300|Levelland|TX|79336
-w667997956|St. Paul Lutheran Church|33.5710|-102.3829|lutheran|1101 FM 300|Levelland|TX|79336
+w667997956|St. Paul Lutheran Church|33.5710|-102.3829|lutheran|1101 FM 300|Levelland|TX|79336|(806) 894-5407|https://www.facebook.com/pg/StPaulLevelland
 w667997960|St. Luke's Episcopal Church|33.5707|-102.3835|episcopal|1103 FM 300|Levelland|TX|79336
-w668004217|First Christian Church|33.5759|-102.3712|churchofchrist|311 Clubview Drive|Levelland|TX|79336
-w668011372|Hillside Christian Church - Levelland|33.5782|-102.3773||1407 Avenue H|Levelland|TX|79336
-w668373364|College Avenue Baptist Church|33.5962|-102.3672|baptist|213 North College Avenue|Levelland|TX|79336
-w668567946|Park Drive Baptist Church|33.5955|-102.3289|baptist|107 County Road|Levelland|TX|79336
-w668600714|Second Baptist Church|33.5881|-102.3624|baptist|301 Cherry Street|Levelland|TX|79336
-w669015898|Iglesia de Dios|33.5930|-102.3629||225 Oak Street|Levelland|TX|79336|||||es
+w668004217|First Christian Church|33.5759|-102.3712|churchofchrist|311 Clubview Drive|Levelland|TX|79336|(806) 894-3012|http://www.Fcclevelland.org/
+w668011372|Hillside Christian Church - Levelland|33.5782|-102.3773||1407 Avenue H|Levelland|TX|79336|(806) 457-4900|https://www.hillsideonline.com/levelland
+w668373364|College Avenue Baptist Church|33.5962|-102.3672|baptist|213 North College Avenue|Levelland|TX|79336|(806) 894-4550|http://cabctx.org/
+w668567946|Park Drive Baptist Church|33.5955|-102.3289|baptist|107 County Road|Levelland|TX|79336|(806) 894-3699|http://www.parkdrivechurch.ca
+w668600714|Second Baptist Church|33.5881|-102.3624|baptist|301 Cherry Street|Levelland|TX|79336|(806) 894-6149|http://www.sbclevelland.org/
+w669015898|Iglesia de Dios|33.5930|-102.3629||225 Oak Street|Levelland|TX|79336|(806) 518-4286||||es
 w669236156|Second Chance Community Church|33.5833|-102.3655|nondenom|908 Denver Avenue|Levelland|TX|79336
 w674346328|Saint Michael Catholic Church|33.5948|-102.3639|catholic|316 East Washington Street|Levelland|TX|79336|(806) 894-2268|https://stmichaellevelland.org/
-w674559791|Cactus Drive Church of Christ|33.5871|-102.3595|churchofchrist|501 Cactus Drive|Levelland|TX|79336
-w678564973|Morning Star Baptist Church|33.5969|-102.3745|baptist||Levelland|TX
-w678564981|Primera Iglesia Bautista|33.5922|-102.3708|baptist|301 1st Street|Levelland|TX|79336|||||es
-w678568207|Austin Street Church of Christ|33.5860|-102.3738|churchofchrist|510 Austin Street|Levelland|TX|79336
-w678568814|First Baptist Church|33.5879|-102.3720|baptist|500 Houston Street|Levelland|TX|79336
+w674559791|Cactus Drive Church of Christ|33.5871|-102.3595|churchofchrist|501 Cactus Drive|Levelland|TX|79336|(806) 894-3116|http://cactusdrive.org/
+w678564973|Morning Star Baptist Church|33.5969|-102.3745|baptist|540 W Monroe St|Levelland|TX|79336|(617) 298-0278
+w678564981|Primera Iglesia Bautista|33.5922|-102.3708|baptist|301 1st Street|Levelland|TX|79336|(806) 894-2637||||es
+w678568207|Austin Street Church of Christ|33.5860|-102.3738|churchofchrist|510 Austin Street|Levelland|TX|79336|(806) 894-4410
+w678568814|First Baptist Church|33.5879|-102.3720|baptist|500 Houston Street|Levelland|TX|79336|(806) 894-3143|https://my.simplegive.com/App/Giving/firs401159
 w678835755|Meadow First Assembly of God|33.3372|-102.2064|pentecostal||Meadow|TX
-w679165478|First Baptist Church|33.4105|-102.1540|baptist||Ropesville|TX
-w679165479|Church of Christ|33.4114|-102.1556|churchofchrist||Ropesville|TX
-w679165484|First United Methodist Church|33.4155|-102.1551|methodist|808 Arnett Avenue|Ropesville|TX|79358
+w679165478|First Baptist Church|33.4105|-102.1540|baptist|405 Hockley Main St|Ropesville|TX|79358|(806) 562-3911|https://www.fbcropes.org
+w679165479|Church of Christ|33.4114|-102.1556|churchofchrist|301 Main St|Ropesville|TX|79358|(806) 318-8837|http://ropesvillecoc.com/
+w679165484|First United Methodist Church|33.4155|-102.1551|methodist|808 Arnett Avenue|Ropesville|TX|79358|(806) 562-3881
 w679165493|Igelsia Bautista de Galilea|33.4184|-102.1521|baptist||Ropesville|TX||||||es
-w679165494|First Church of the Nazarene|33.4149|-102.1541|nazarene||Ropesville|TX
+w679165494|First Church of the Nazarene|33.4149|-102.1541|nazarene|810 Timmons St|Ropesville|TX|79358|(806) 562-3481
 w682337950|5th Street Church of Christ|33.5888|-102.3700|churchofchrist|209 5th Street|Levelland|TX|79336
-w686241899|Bethel Fellowship|33.5839|-102.3771||810 9th Street|Levelland|TX|79336
-w687886076|First United Methodist Church|33.5877|-102.3799|methodist|1011 Houston Street|Levelland|TX|79336
-w688258908|First Presbyterian Church|33.5856|-102.3824|presbyterian|1219 8th Street|Levelland|TX|79336
+w686241899|Bethel Fellowship|33.5839|-102.3771||810 9th Street|Levelland|TX|79336|(806) 897-1912
+w687886076|First United Methodist Church|33.5877|-102.3799|methodist|1011 Houston Street|Levelland|TX|79336|(806) 894-6159|https://www.levellandfirstmethodist.church/
+w688258908|First Presbyterian Church|33.5856|-102.3824|presbyterian|1219 8th Street|Levelland|TX|79336|(806) 894-3022|http://www.fpc-levelland.org/
 w711867291|Inspired Love Church|33.6049|-102.0085||8422 Dartmouth Street|Lubbock|TX|79416
-w711867292|West Texas Church at the Barn|33.6083|-102.0023||8322 County Road 6500|Lubbock|TX|79416
-w715597418|Plains First Baptist Church|33.1818|-102.8198|baptist|1400 Highway 214|Plains|TX|79355
+w711867292|West Texas Church at the Barn|33.6083|-102.0023||8322 County Road 6500|Lubbock|TX|79416|(806) 791-1307|http://www.westtexaschurch.com/
+w715597418|Plains First Baptist Church|33.1818|-102.8198|baptist|1400 Highway 214|Plains|TX|79355|(806) 456-3661|http://www.firstplains.com/
 w715599604|Sacred Heart Catholic Church|33.1882|-102.8201|catholic|1309 11th Street|Plains|TX|79355|(806) 456-7002
-w715631130|Plains United Methodist Church|33.1866|-102.8286|methodist|1201 Avenue G|Plains|TX|79355
-w715631155|Assembly of God Church|33.1871|-102.8251|pentecostal|1102 Avenue J|Plains|TX|79355
+w715631130|Plains United Methodist Church|33.1866|-102.8286|methodist|1201 Avenue G|Plains|TX|79355|(806) 456-3727
+w715631155|Assembly of God Church|33.1871|-102.8251|pentecostal|1102 Avenue J|Plains|TX|79355|(806) 456-8474|http://www.ag.org
 w735376941|Church of Christ|33.8116|-102.1642|churchofchrist|410 Lawrence Avenue|Anton|TX|79313
-w736276310|First Baptist Church|33.8112|-102.1624|baptist|401 Igoe Avenue|Anton|TX|79313
+w736276310|First Baptist Church|33.8112|-102.1624|baptist|401 Igoe Avenue|Anton|TX|79313|(806) 997-4081|http://Www.antonfbc.com/
 w736276312|First United Methodist Church|33.8107|-102.1616|methodist|308 Igoe Street|Anton|TX|79313
-w736276313|Saint Anthony of Padua Catholic Church|33.8112|-102.1654|catholic|400 West 4th Street|Anton|TX|79313|(806) 894-2268
+w736276313|Saint Anthony of Padua Catholic Church|33.8112|-102.1654|catholic|400 West 4th Street|Anton|TX|79313|(806) 894-2268|http://stanthonyanton.com/
 w736396646|First Baptist Church|33.7366|-102.3262|baptist|410 3rd Street|Whitharral|TX|79380
 w755543355|Living Water Fellowship|33.6033|-102.6140||315 North Taylor Street|Whiteface|TX|79379
 w755543373|First Baptist Church|33.6035|-102.6152|baptist|315 North Fillmore Street|Whiteface|TX|79379

@@ -7,9 +7,9 @@ n10838198658|Strike Valley’s Church of Christ|35.9138|-105.2495|churchofchrist
 n10838198733|Nuestra Senora de Rosario|35.3662|-105.2463|catholic|Co B27|Lagunita|NM
 n10838198826|Capilla de Santa Rita de Cascia Church|35.3928|-105.3181|||Bernal|NM
 n10838650944|Our Lady of Sorrows Mission|35.4591|-105.2810|catholic|87 CR B47A|Tecolote|NM|87701
-n10838650993|San Miguel Del Vado Parish|35.3646|-105.4509|||Ribera|NM
+n10838650993|San Miguel Del Vado Parish|35.3646|-105.4509||Sagebrush Way|Ribera|NM|87560
 n10838651935|New Life|35.3735|-105.4440|||Ribera|NM
-n12409787234|Iglesia Ciudad|35.6607|-105.9926||2884 Trades West Road|Santa Fe|NM|||https://ciudaddegracia.com|||es
+n12409787234|Iglesia Ciudad|35.6607|-105.9926||2884 Trades West Road|Santa Fe|NM|87507|(505) 479-7072|https://ciudaddegracia.com|||es
 n13107666668|Church of Christ|35.9916|-105.3701|churchofchrist||Cleveland|NM
 n13107666670|San Antonio Catholic Mission|35.9941|-105.3705|catholic|3208 New Mexico Highway 518|Cleveland|NM|87715
 n357578089|Our Lady of Guadalupe Church|35.7724|-105.2484|catholic||Sapello|NM
@@ -35,12 +35,11 @@ n357598876|Santo Niño Chapel|35.9529|-105.3761||Pacheco Village Road|Monte Apla
 n357598883|Santo Niño Church|35.5093|-105.2621||La Manga Trail|La Manga|NM
 n357600074|Villa San Pio X|35.8703|-105.4831|||Mora|NM
 n357602686|San Jose Church|35.8558|-105.4276||NM 105|Upper Rociada|NM
-n357605580|El Buen Pastor Church|36.0000|-105.9312|||Española|NM
 n357605586|El Santuario Church National Historic Landmark|35.9895|-105.9314|||Española|NM
-n357605600|Glorieta Baptist Church|35.5809|-105.7645|baptist||Glorieta|NM
+n357605600|Glorieta Baptist Church|35.5809|-105.7645|baptist|11 State Route 50|Glorieta|NM|87535|(505) 757-6161|http://glorietaconferencecenter.org
 n357605696|San Antonio de la Ladera Church|35.9908|-105.9371|||Española|NM
 n357605700|San Francisco de Assisi Church|35.8867|-105.9656||30 Bay Poe|Nambe Pueblo|NM
-n357605734|Santo Niño Church|35.9897|-105.9326|||Española|NM
+n357605734|Santo Niño Church|35.9897|-105.9326|catholic||Española|NM|87522|(505) 351-9961|http://www.chimayo.us/Points.html
 n357607230|Bible Baptist Church|35.5831|-105.7725|baptist||Glorieta|NM
 n357607276|New Life Assembly of God|35.3737|-105.4486|pentecostal||Ribera|NM
 n357607395|Mora Valley Community Baptist|35.9932|-105.3703|baptist||Mora|NM
@@ -49,23 +48,75 @@ n357613024|El Santuario de Chimayo Historic Site|35.9893|-105.9317|catholic||Esp
 n357613053|Charles Ilfeld Memorial Chapel Historic Site|35.5947|-105.2168|||Las Vegas|NM|87701
 n357622416|Sagrado Corazon Church|35.6902|-105.3555|||Las Vegas|NM
 n4265628192|Outdoor Chapel|35.9112|-105.8859|||Nambe Pueblo|NM
-n5098905749|Santa Fe Christian Fellowship Church|35.6550|-105.9890||2860 Cerrillos Road|Santa Fe|NM|87505
+n5098905749|Santa Fe Christian Fellowship Church|35.6550|-105.9890||2860 Cerrillos Road|Santa Fe|NM|87505|(505) 470-0234|https://www.santafecfc.com
 n6471459375|Our Lady of Sorrows Catholic Church|35.8261|-105.9040|catholic||Santa Fe|NM
 n6486848848|The Light at Mission Viejo|35.6253|-105.9991||4601 Mission Bend|Santa Fe|NM|87507|(505) 982-2080|https://tlmv.org
 n6522132903|Holcomb Chapel|35.5917|-105.7677|||Glorieta|NM
 n6611406039|Saint Elias the Prophet Greek Orthodox Church|35.5445|-105.8897|orthodox|46 Calle Electra|Eldorado|NM|87507|(505) 466-0015|https://steliasnm.org/
-n6654113394|Santuario de Chimayo|35.9891|-105.9319|catholic||Española|NM
+n6654113394|Santuario de Chimayo|35.9891|-105.9319|catholic|1445 NM-503|Española|NM|87522|(505) 351-4889|http://www.elsantuariodechimayo.us/
 n7091059667|Saint Gertrude the Great Catholic Church|35.9732|-105.3301|catholic|12 Country Road A033|Mora|NM|87732|(575) 387-2336|https://archdiosf.org
 n7100586995|San Jose Catholic Church|35.2013|-105.1424|catholic|1081 Iglesia Road|Anton Chico|NM|87711|(575) 427-1164
 n7755152879|Church of Our Lady of Refuge|35.6501|-105.2634|catholic||Los Vigiles|NM
-r14573992|Zia United Methodist Church|35.6271|-105.9998|methodist|3368 Governor Miles Road|Santa Fe|NM|87507
-r22056388|First United Presbyterian Church|35.5936|-105.2200|presbyterian|1000 Douglas Avenue|Las Vegas|NM|87701
+o101499608037516|East Drive Baptist Church|35.6207|-105.2101|baptist|2362 East Dr|Las Vegas|NM|87701|(505) 425-8409
+o106932452070524|Ascent Bible Church|35.6538|-105.9557|nondenom|2076 Galisteo St|Santa Fe|NM|87505|(505) 988-5540
+o117267878875547|Iglesia Hermosa Santa Fe|35.6868|-105.9632||1250 W Alameda St|Santa Fe|NM|87501|(505) 772-0737|http://iglesiahermosa.org/|||es
+o120501383074618|Calvary Chapel of Las Vegas|35.6175|-105.2231|nondenom|2310 7th St|Las Vegas|NM|87701|(505) 451-9937|http://calvarylv.com/
+o140797438175668|New Life Family Fellowship|35.6608|-105.9601||1612 Pacheco St|Santa Fe|NM|87505|(505) 982-8950|http://www.newlifesantafe.org
+o14525645134257|First Christian Church - Santa Fe|35.6788|-105.9394|disciples|645 Webber St|Santa Fe|NM|87505|(505) 983-3433|http://www.santafedisciples.org/
+o152425025587079|San Antonio Mission|35.6277|-105.2454||86 Old National Rd|Las Vegas|NM|87701
+o152720687895217|Rosario Chapel|35.6945|-105.9475|catholic|499 N Guadalupe St|Santa Fe|NM|87501|(505) 984-3203
+o155827907061915|Loretto Chapel|35.6838|-105.9451||316 Garfield St|Santa Fe|NM|87501|(505) 982-0092|http://www.lorettochapel.com/
+o159908978046543|Rociada Baptist Church|35.8461|-105.3933|baptist|PO Box 747|Rociada|NM|87742|(505) 617-1681
+o16652218133534|Westminster Presbyterian Church|35.6837|-105.9542|presbyterian|841 W Manhattan Ave|Santa Fe|NM|87501|(505) 983-8939|https://westminstersantafe.org/
+o166543761513803|Calvary Baptist Church|35.6026|-105.2160|baptist|300 Baca Ave|Las Vegas|NM|87701|(505) 426-9212|http://Calvarybaptistnm.com/
+o170288984973799|Mountain View Church of Christ|35.6156|-105.2125|churchofchrist|53 Mountain View Dr|Las Vegas|NM|87701|(505) 425-3038|http://mvcoc.online/
+o178351074017041|Quaker Meeting House|35.6814|-105.9279|quaker|630 Canyon Rd|Santa Fe|NM|87501|(505) 983-7241
+o179823291653192|First Baptist Church of Las Vegas|35.6163|-105.2152|baptist|201 Mountain View Dr|Las Vegas|NM|87701|(505) 398-0719|http://fbclasvegas.org/
+o181160492365424|Santa Fe First Church of the Nazarene|35.6735|-105.9487|nazarene|1044 Don Diego Ave|Santa Fe|NM|87505|(505) 983-8738
+o183797690978501|Catholic Church-Antioch At|35.6856|-105.9375|catholic|207 Old Santa Fe Trl|Santa Fe|NM|87501|(505) 983-9003|http://santafe.church
+o184529458801608|Everyday Center for Spiritual Living|35.6636|-105.9710||1519 5th St|Santa Fe|NM|87505|(505) 954-1438|http://www.everydaycsl.org
+o191224857332146|St Anthony’s Catholic Church|35.5752|-105.6961|catholic||Pecos|NM|||http://www.stanthonycatholic.org/
+o193542646349363|Bethel Pentecostal Tabernacle|35.5960|-105.2183|pentecostal|715 National Ave|Las Vegas|NM|87701|(505) 425-2607
+o19963639322263|Newsoul Ribera|35.3732|-105.4443||43 Co Rd B41E|Ribera|NM|87560|(575) 652-6830
+o201450758760106|Westside Community Church|35.5945|-105.2285|nondenom|2002 Hot Springs Blvd|Las Vegas|NM|87701
+o201853154965893|Iglesia Apostolica Pentecostes-Offical Page|35.6631|-105.9724|pentecostal|1549 6th St|Santa Fe|NM|87505|(505) 310-5250||||es
+o20265116540137|CIF Principe de Paz Church|35.6575|-105.9662||2113 Warner Cir|Santa Fe|NM|87505|(505) 637-5028|https://www.ifcprinceofpeace.org/
+o21457751344075|First Baptist Church|35.6622|-105.9370|baptist|1605 Old Pecos Trail|Santa Fe|NM|87505|(505) 983-9141|http://www.fbcsantafe.com/
+o219457726103841|Quaker House Santa Fe|35.6523|-105.9623|quaker|2098 Calle Ensenada|Santa Fe|NM|87505|(505) 471-2288
+o220576610983934|Oldest Church|35.6872|-105.9393|||Santa Fe|NM
+o226854261835404|Pecos Valley Cowboy Church|35.5730|-105.6869||199 NM-50|Pecos|NM|87552|(505) 757-0840|http://pecosvalleycowboychurch.org/
+o242625480449408|Un Encuentro con Jesus.|35.6713|-105.9625||1310 Monterey Dr A|Santa Fe|NM|87505|(505) 913-9848
+o243647392572598|MMDR Portadores de su Gloria|35.5678|-105.6873||Camino de Andrés Vigil|Pecos|NM|87552||https://www.youtube.com/channel/UCJ_e2aGVlCQV6QQfrEjaG5w
+o247108653192770|Barnabas Institute|35.6559|-105.9693|methodist|1925 Aspen Dr Ste 901a|Santa Fe|NM|87505|(505) 438-0437|https://barnabasinstitute.org
+o250883229086085|Santa Fe Seventh Day Adventist Church-English|35.6346|-105.9518|adventist|130 Rabbit Rd|Santa Fe|NM|87508|(505) 982-0939|http://www.santafeenglish22.adventistchurchconnect.org
+o251878435757667|Vineyard|35.6712|-105.9619|nondenom|1352 San Juan Dr|Santa Fe|NM|87505|(505) 424-0878|https://youtube.com/@thevineyardsantafe4436
+o256439395549708|Immanuel Lutheran Church|35.6727|-105.9389|lutheran|209 E Barcelona Rd|Santa Fe|NM|87505|(505) 983-7568|https://ilc-sfnm.360unite.com/welcome-2
+o257256007180133|People's Church of Santa Fe|35.6739|-105.9497||509 Camino De Los Marquez|Santa Fe|NM|87505|(505) 913-1775|http://www.peopleschurchofsantafe.com/
+o257419531852475|Heart Of David Worship Center|35.6215|-105.2196||333 Peggy Ln|Las Vegas|NM|87701|(505) 454-3886
+o258527772912710|Santa Fe College Church of Christ|35.6594|-105.9931|churchofchrist|1235 Siler Rd|Santa Fe|NM|87507|(505) 982-9986
+o266981576562482|Las Vegas Community Church|35.6019|-105.2137|nondenom|1022 2nd St|Las Vegas|NM|87701|(505) 429-4523
+o267341526943789|Immanuel Lutheran Church|35.6148|-105.2242|lutheran|2100 7th St|Las Vegas|NM|87701|(505) 425-6833|http://immanuellcms.org/
+o270260207075455|La Luz en Santa Fe|35.6245|-105.9985||4601 Mission Bnd|Santa Fe|NM|87507|(505) 231-4508|http://www.laluzsantafe.com/
+o273832738483214|Christ Church Santa Fe|35.6709|-105.9426||1213 Don Gaspar Ave|Santa Fe|NM|87505|(505) 982-8817|http://www.christchurchsantafe.org/
+o279802963926439|St. John's United Methodist Church|35.6715|-105.9364|methodist|1200 Old Pecos Trail|Santa Fe|NM|87505|(505) 982-5397|http://sjumcsantafe.org/
+o281370909114249|Strong Tower United Pentecostal Church|35.6527|-105.9936|pentecostal|3019 Cielo Ct|Santa Fe|NM|87507
+o30595533970467|Calvary Santa Fe|35.6599|-105.9904||1295 Clark Rd|Santa Fe|NM|87507|(505) 344-0880|http://calvarysantafe.org
+o40504715109921|Iglesia Cristiana Casa del Alfarero|35.6565|-105.9992||3201 Mercantile Ct Ste C|Santa Fe|NM|87507|(505) 690-0391||||es
+o43852416447840|Las Vegas Church of Christ|35.6276|-105.2270|churchofchrist|709 Dora Celeste Dr|Las Vegas|NM|87701|(316) 320-4321|http://jerryschristianjottings.blogspot.com/
+o56540058288160|Eldorado Community Church|35.5358|-105.8908|nondenom|b|Santa Fe|NM|87508|(505) 466-2495|http://eldoradochurch.org/
+o57111966592472|Kateri Tekakwitha Plaque|35.6866|-105.9366|||Santa Fe|NM|87501
+o67033808937052|Victory Life Church|35.5613|-105.2226||258 Frontage Rd 2137|Las Vegas|NM|87701|(505) 425-8847|http://Myvictorylife.com/
+o70370093013949|Christian Life Santa Fe|35.6523|-105.9527|episcopal|121 Siringo Rd|Santa Fe|NM|87505|(505) 984-1000|https://www.clsf.church/
+o80423523925018|Cornerstone Church|35.6158|-105.2252||2207 7th St|Las Vegas|NM|87701|(505) 454-9527|http://www.lvcornerstone.com/
+o84934520762488|NMHU Christian Challenge|35.5947|-105.2220|baptist|1102 National Ave|Las Vegas|NM|87701|(505) 718-2168|http://www.nmhuchallenge.com/
+r14573992|Zia United Methodist Church|35.6271|-105.9998|methodist|3368 Governor Miles Road|Santa Fe|NM|87507|(505) 471-0997|http://www.ziaumc.org/
+r22056388|First United Presbyterian Church|35.5936|-105.2200|presbyterian|1000 Douglas Avenue|Las Vegas|NM|87701|(505) 425-7763|https://lvpresbyterian.org/
 w1056061586|Stanley Union Church|35.1469|-105.9797|methodist|12 Kinsell Avenue West|Stanley|NM|87056|(505) 634-3757|https://stanleyunionchurch.org
 w1062584619|Sagrada Familia Catholic Church|35.4918|-105.6739|catholic||Rowe|NM
 w1096305145|San Isidro Catholic Church|35.8196|-105.2963|catholic||Manuelitas|NM
 w1096305156|San Geronimo Church|35.5801|-105.3956||County Road A17|San Geronimo|NM
 w1096305159|Ojitos Frios Church|35.5186|-105.3181|||Las Vegas|NM
-w1108404671|Our Lady of Guadalupe Catholic Church|35.2659|-105.3617|catholic|4 Our Lady of Guadalupe Road|Villanueva|NM|87583|(575) 421-2548
+w1108404671|Our Lady of Guadalupe Catholic Church|35.2659|-105.3617|catholic|4 Our Lady of Guadalupe Road|Villanueva|NM|87583|(575) 421-2548|https://joeystubes.com
 w1165240822|San Agustín Church|35.4573|-105.1473|catholic|858 County Road C24|Las Vegas|NM|87701
 w1165240823|Immaculate Conception Church|35.4421|-105.1204|catholic|1084 County Road C24|Las Vegas|NM|87701
 w1165240824|Cristo Rey Church|35.6458|-105.2700|||Las Vegas|NM
@@ -75,32 +126,32 @@ w1506996815|Santo Domingo Catholic Church|35.9604|-105.8972|catholic|1077 NM 503
 w1566714267|Las Vegas Bilingual Church|35.5940|-105.2277|adventist|244 Hot Springs Boulevard|Las Vegas|NM|87701|(505) 454-8101|https://lasvegasbilingualnm.adventistchurch.org/
 w1596748730|Nuestra Señora de los Desamparados|35.2756|-105.3115|catholic|18 El Cerrito Loop|Serafina|NM|87569
 w243866549|The Cathedral Basilica of Saint Francis of Assisi|35.6865|-105.9362|catholic|231 Cathedral Place|Santa Fe|NM|87501|(505) 982-5619|https://www.cbsfa.org/
-w259492990|St. Bede's|35.6618|-105.9554|episcopal|550 West San Mateo Road|Santa Fe|NM
-w318069396|Calvary|35.6629|-105.9794||2010 Rosina Street|Santa Fe|NM
-w461729157|San Miguel|35.6835|-105.9376|catholic|Old Santa Fe Trail|Santa Fe|NM|87501
+w259492990|St. Bede's|35.6618|-105.9554|episcopal|550 West San Mateo Road|Santa Fe|NM|87505|(505) 982-1133|https://mcusercontent.com/097a9f3a7cac6e1f35c75aacb/files/ae131876-6013-b715-4ab0-f5d760474a83/2027_Stewardship_Campaign_Underway.pdf
+w318069396|Calvary|35.6629|-105.9794|baptist|2010 Rosina Street|Santa Fe|NM|87505|(505) 983-9766|http://calvarybaptistsantafe.com/
+w461729157|San Miguel|35.6835|-105.9376|catholic|Old Santa Fe Trail|Santa Fe|NM|87501|(505) 983-3974|http://sanmiguelchapel.org
 w473190151|The Shrine of Our Lady of Guadalupe|35.6869|-105.9451|catholic|417 Agua Fria Street|Santa Fe|NM|87501|(505) 983-8368|http://www.ologsf.com/
-w475200903|Christ Lutheran Church|35.6562|-105.9400|lutheran|1701 Arroyo Chamiso|Santa Fe|NM|87505
-w478163588|United Church|35.6551|-105.9428||1804 Arroyo Chamiso|Santa Fe|NM
+w475200903|Christ Lutheran Church|35.6562|-105.9400|lutheran|1701 Arroyo Chamiso|Santa Fe|NM|87505|(505) 983-9461|http://www.clcsantafe.com
+w478163588|United Church|35.6551|-105.9428||1804 Arroyo Chamiso|Santa Fe|NM|87505|(505) 988-3295|http://unitedchurchofsantafe.org/
 w479737441|Saint John the Baptist Catholic Church|35.6646|-105.9769|catholic|1301 Osage Avenue|Santa Fe|NM|87505|(505) 983-5034|https://www.stjohnsantafe.weconnect.com/
-w479921441|Holy Trinity Orthodox Church|35.6703|-105.9392|orthodox|231 East Cordova Road|Santa Fe|NM|||https://www.holytrinitysantafe.org/contact
-w483793041|Harvest Baptist Church|35.6503|-105.9742|baptist|Yucca Street|Santa Fe|NM
-w484115759|Grace Community Church|35.6465|-105.9839|nondenom||Santa Fe|NM
-w485751047|Sagebrush Community Church|35.6367|-105.9998|nondenom|3405 Vereda Baja|Santa Fe|NM|87507
+w479921441|Holy Trinity Orthodox Church|35.6703|-105.9392|orthodox|231 East Cordova Road|Santa Fe|NM|87505|(505) 983-5826|https://www.holytrinitysantafe.org/contact
+w483793041|Harvest Baptist Church|35.6503|-105.9742|baptist|Yucca Street|Santa Fe|NM|87505|(505) 471-1434|http://harvestbaptistsf.com/
+w484115759|Grace Community Church|35.6465|-105.9839|nondenom|2247 Camino Carlos Rey|Santa Fe|NM|87507|(505) 471-0749|http://gracesantafe.com/
+w485751047|Sagebrush Community Church|35.6367|-105.9998|nondenom|3405 Vereda Baja|Santa Fe|NM|87507|(505) 922-9200|https://www.sagebrush.cc/
 w493748674|Cristo Rey Catholic Church|35.6788|-105.9176|catholic|1107 Cristo Rey Street|Santa Fe|NM|87501|(505) 983-8528|http://www.cristroreyparish.org
 w509314838|Cowboy Church|35.5657|-105.6788|||Pecos|NM|87552
-w524790693|Our Lady of Light|35.5494|-105.8261|catholic||Glorieta|NM
+w524790693|Our Lady of Light|35.5494|-105.8261|catholic|21 Sleeping Dog Rd|Glorieta|NM|87508
 w599109764|Unity Church|35.7082|-105.9669||1212 Unity Way|Santa Fe|NM|87501
 w682777304|Our Lady of Remedies Church|35.3954|-105.9471|catholic|5633 NM 41|Galisteo|NM|87540
 w682815871|Michael's Chapel|35.5738|-105.8580|||Santa Fe|NM
 w706062629|Nuestra Señora de Guadalupe|35.6768|-105.6930||State Highway 63|El Macho|NM
 w709801887|Templo Betel|35.6816|-105.9577|||Santa Fe|NM||||||es
-w709863373|St. Paul's Memorial Episcopal Church and Guild Hall|35.5963|-105.2186|episcopal|720 National Avenue|Las Vegas|NM|87701
-w709863374|First United Methodist Church|35.5959|-105.2183|methodist|715 National Avenue|Las Vegas|NM
+w709863373|St. Paul's Memorial Episcopal Church and Guild Hall|35.5963|-105.2186|episcopal|720 National Avenue|Las Vegas|NM|87701|(505) 425-8479|https://youtube.com/@st.paulspeacechurch3647
+w709863374|First United Methodist Church|35.5959|-105.2183|methodist|715 National Avenue|Las Vegas|NM|87701|(505) 425-7283|https://www.fumclvnm.org/
 w709863379|Immaculate Conception Catholic Church|35.5971|-105.2168|catholic|811 6th Street|Las Vegas|NM|87701|(505) 425-7791|https://archdiosf.org
-w725191463|Shrine of Our Lady Of Guadalupe|35.6871|-105.9453|catholic|417 Agua Fria Street|Santa Fe|NM||(505) 983-8868|http://www.ologsf.com/
-w725198844|The Protestant Episcopal Church of the Holy Faith of Saint Francis of Assisi|35.6870|-105.9333|episcopal|311 East Palace Avenue|Santa Fe|NM|87501
-w729362250|First Presbyterian Church|35.6900|-105.9403|presbyterian|208 Grant Avenue|Santa Fe|NM
-w729362282|Santa Fe Marcy Park Seventh-Day Adventist Church|35.6973|-105.9311|adventist||Santa Fe|NM
+w725191463|Shrine of Our Lady Of Guadalupe|35.6871|-105.9453|catholic|417 Agua Fria Street|Santa Fe|NM|87501|(505) 983-8868|http://www.ologsf.com/
+w725198844|The Protestant Episcopal Church of the Holy Faith of Saint Francis of Assisi|35.6870|-105.9333|episcopal|311 East Palace Avenue|Santa Fe|NM|87501|(505) 982-4447|http://www.holyfaithchurchsf.org/
+w729362250|First Presbyterian Church|35.6900|-105.9403|presbyterian|208 Grant Avenue|Santa Fe|NM|87501|(505) 982-8544|http://www.fpcsantafe.org/
+w729362282|Santa Fe Marcy Park Seventh-Day Adventist Church|35.6973|-105.9311|adventist|702 Bishops Lodge Rd|Santa Fe|NM|87501|(505) 982-8605|http://www.adventist.org/
 w757119876|Saint Anne Catholic Church|35.6819|-105.9611|catholic|511 Alicia Street|Santa Fe|NM|87501|(505) 983-4430|https://archdiosf.org
 w760445951|Saint Anthony of Padua Catholic Church|35.5828|-105.6762|catholic|11 Saint Anthony's Loop|Pecos|NM|87552|(505) 757-6345|https://archdiosf.org
 w830501159|First Baptist Church|35.5956|-105.2173|baptist|700 University Avenue|Las Vegas|NM|87701
@@ -108,4 +159,4 @@ w830502735|Our Lady of Sorrows Catholic Church|35.5921|-105.2293|catholic|403 Va
 w861254848|Sacred Heart Church|35.8967|-105.9891|catholic|8 Summer Road|Santa Fe|NM|87506||https://discovermass.com/church/sacred-heart-nambe-nm/|Su 08:30|w
 w946169067|United Church of Santa Fe|35.6549|-105.9431|ucc|1804 Arroyo Chamiso|Santa Fe|NM
 w963120699|Church of our Lady of Guadalupe|35.5939|-105.8633|catholic|46 Canada Village Road|Santa Fe|NM|87505
-w983632838|Pojoaque Bible Church|35.8983|-105.9872|nondenom|Nambe Road|Nambe Pueblo|NM
+w983632838|Pojoaque Bible Church|35.8983|-105.9872|nondenom|Nambe Road|Nambe Pueblo|NM|87506|(505) 455-7790|http://pojoaquebiblechurch.org

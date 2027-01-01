@@ -1,13 +1,13 @@
-n14184272040|Church of the Nazarene|41.4902|-90.4718|nazarene||Moline|IL
+n14184272040|Church of the Nazarene|41.4902|-90.4718|nazarene|4545 Avenue of the Cities|Moline|IL|61265|(309) 764-3667|http://nazarene.org/
 n2062577498|Trinity Lutheran Church|41.5459|-90.5894|lutheran|1122 West Central Park Avenue|Davenport|IA|52804|(563) 323-8001|https://trinitydavenport.org/|Sa 17:00; Su 08:00,10:45
-n2375399384|North Ridge Community Church|41.6263|-90.5619|nondenom||Eldridge|IA
+n2375399384|North Ridge Community Church|41.6263|-90.5619|nondenom|1700 Blackhawk Trail Rd|Eldridge|IA|52748|(563) 285-7819|http://www.northridgecc.com/
 n2505497886|Sacred Heart Catholic Church|41.9858|-90.9534|catholic||Oxford Junction|IA
 n2759397585|Moline Church of God|41.4987|-90.4626|pentecostal||East Moline|IL
 n3284417325|Saint Ambrose Catholic Church|41.4510|-90.5675|catholic|312 West 1st Street|Milan|IL|61264|(309) 787-4593|http://stambrosemilan.com/StAmbrose/
-n354095271|Beulah Church|41.3700|-90.4679|||Coal Valley|IL
+n354095271|Beulah Church|41.3700|-90.4679|presbyterian|9221 148th Ave|Coal Valley|IL|61273|(309) 787-5755|http://beulahpcusa.org/
 n354100368|Clover Chapel Church|41.2110|-90.2667|||Woodhull|IL
 n354102667|Ebenezer Community Church|41.5345|-90.1582|nondenom||Geneseo|IL
-n354105089|Peace Church|41.5422|-90.3317|||Le Claire|IL
+n354105089|Peace Church|41.5422|-90.3317|lutheran|20828 Friedens Rd|Le Claire|IL|61275|(309) 523-2295
 n354106967|Grace Church|41.3533|-90.2315|||Osco|IL
 n354130738|Pine Bluff Church|41.4045|-90.9749|||Muscatine|IL
 n354131037|Popes River Church|41.1348|-90.7788|||Seaton|IL
@@ -18,90 +18,90 @@ n354135288|Saint Johns Church|41.3139|-90.6279|||Preemption|IL
 n354140663|Sharon Church|41.6114|-90.0751|||Erie|IL
 n354142636|Union Church|41.2775|-90.9968|||Muscatine|IL
 n354148002|State Road Church|41.2939|-90.0409|||Kewanee|IL
-n354153280|Zion Lutheran Church|41.3886|-90.8196|lutheran||Edgington|IL
-n354156966|Sunbeam United Presbyterian Church|41.1264|-90.7310|presbyterian||Aledo|IL
-n354157655|York Church|41.9595|-90.0576|||Thomson|IL
-n354161749|Trinity Lutheran Church|41.4217|-90.4672|lutheran||Coal Valley|IL
+n354153280|Zion Lutheran Church|41.3886|-90.8196|lutheran|18121 134th Ave W|Edgington|IL|61284|(309) 795-1063|https://www.christchurchplano.org
+n354156966|Sunbeam United Presbyterian Church|41.1264|-90.7310|presbyterian|1865 40th Ave|Aledo|IL|61231|(309) 582-7380
+n354157655|York Church|41.9595|-90.0576|baptist|2058 Scenic Bluff Rd|Thomson|IL|61285|(815) 259-2629|http://www.abc-usa.org
+n354161749|Trinity Lutheran Church|41.4217|-90.4672|lutheran|2815 W 3rd St|Coal Valley|IL|61240|(309) 799-5650|http://trinitylutherancv.org/
 n354161800|Carbon Cliff United Methodist Church|41.4952|-90.3875|methodist||Carbon Cliff|IL
 n354161815|Faith Walk Christian Church|41.4914|-90.4087|nondenom||Carbon Cliff|IL
 n354161971|Foursquare Church|41.1678|-90.0423|pentecostal||Galva|IL
 n354161979|Grace United Methodist Church|41.1645|-90.0382|methodist||Galva|IL
 n354161988|Assembly of God Church|41.1642|-90.0373|pentecostal||Galva|IL
 n354162059|Memorial Baptist Church|41.4414|-90.5493|baptist||Milan|IL
-n354162069|Oak Ridge Bible Chapel|41.4243|-90.5687|||Oak Grove|IL
+n354162069|Oak Ridge Bible Chapel|41.4243|-90.5687||2716 1st St W|Oak Grove|IL|61264|(309) 755-4611|http://www.oakridgebiblechapel.com
 n354162077|Foursquare Church|41.4309|-90.5379|pentecostal||Milan|IL
 n354162088|Community Church|41.1998|-90.1148|nondenom||Bishop Hill|IL
 n354162269|Union Congregational Church|41.4964|-90.4664|ucc||Moline|IL
 n354162334|Temple Missionary Baptist Church|41.4681|-90.4716|baptist||Coal Valley|IL
-n354162349|Christ United Methodist Church|41.4936|-90.4448|methodist||East Moline|IL
-n354162376|Moline Church of God|41.4881|-90.4720|pentecostal||Moline|IL
+n354162349|Christ United Methodist Church|41.4936|-90.4448|methodist|3801 7th St|East Moline|IL|61244|(309) 755-2508|http://www.umc.org
+n354162376|Moline Church of God|41.4881|-90.4720|pentecostal|2325 46th St|Moline|IL|61265|(309) 292-5970|https://www.ag.org/
 n354168095|Holy Spirit Church|41.5145|-90.4221|||Silvis|IL
 n354168113|Church of the Nazarene|41.5092|-90.4118|nazarene||Silvis|IL
 n354168180|Community Christian Church|41.5003|-90.4810|||Moline|IL
-n354168186|Elim Covenant Church|41.5115|-90.4660|||East Moline|IL
+n354168186|Elim Covenant Church|41.5115|-90.4660|||East Moline|IL||(309) 764-6920|http://www.elimqc.org/
 n354168190|Calvary Baptist Church|41.5156|-90.4490|baptist||East Moline|IL
 n354168204|Open Bible Church|41.5147|-90.4502|nondenom||East Moline|IL
 n354168213|East Moline Church of God|41.5159|-90.4326|pentecostal||East Moline|IL
 n354168223|Primera Iglesia Bautista Hispana Church|41.5141|-90.4407|baptist||East Moline|IL||||||es
-n354168279|Galva Christian Church|41.1645|-90.0298|||Galva|IL
-n354168283|Calvary Lutheran Church|41.2028|-90.4368|lutheran||New Windsor|IL
-n354168288|Maranatha Chapel|41.1810|-90.3825|||Alpha|IL
-n354168299|First Baptist Church|41.2084|-90.7424|baptist||Aledo|IL
-n354168303|United Presbyterian Church|41.1798|-90.3168|presbyterian||Woodhull|IL
-n354168572|Prayer Faith Mission Church|41.5248|-90.4293|||East Moline|IL
+n354168279|Galva Christian Church|41.1645|-90.0298||926 SE 2nd St|Galva|IL|61434|(309) 932-3474
+n354168283|Calvary Lutheran Church|41.2028|-90.4368|lutheran|121 Meridian St|New Windsor|IL|61465|(309) 667-2415|https://calvarynewwindsor.org/
+n354168288|Maranatha Chapel|41.1810|-90.3825||2031 US Highway 150|Alpha|IL|61413|(309) 629-2127|http://maranathaalpha.org/
+n354168299|First Baptist Church|41.2084|-90.7424|baptist|800 NE 6th Ave|Aledo|IL|61231|(309) 582-7812|http://www.firstbaptistaledo.com/
+n354168303|United Presbyterian Church|41.1798|-90.3168|presbyterian|150 W 3rd Ave|Woodhull|IL|61490|(309) 334-2533|https://sites.google.com/site/ucw1969/
+n354168572|Prayer Faith Mission Church|41.5248|-90.4293|||East Moline|IL|61244|(309) 752-0772
 n354168576|Saint Marys Convent|41.5156|-90.4335|||East Moline|IL
-n354168600|Saint Patricks Catholic Church|41.4223|-90.7593|catholic||Edgington|IL
-n354168987|New Hope Church|41.5086|-90.5046|||Moline|IL
-n354170392|Augustana Lutheran Church|41.2922|-90.2967|lutheran||Andover|IL
-n354170400|Our Lady of Peace Catholic Church|41.3495|-90.3721|catholic||Orion|IL
+n354168600|Saint Patricks Catholic Church|41.4223|-90.7593|catholic|9619 140th St W|Edgington|IL|61284|(309) 798-2098|http://parishsites.org/StPatrickAndalusia/
+n354168987|New Hope Church|41.5086|-90.5046||2305 7th Ave|Moline|IL|61265|(309) 764-5685|http://www.newhopeqc.org/
+n354170392|Augustana Lutheran Church|41.2922|-90.2967|lutheran|628 6th St|Andover|IL|61233|(309) 521-8127
+n354170400|Our Lady of Peace Catholic Church|41.3495|-90.3721|catholic|1402 10th St|Orion|IL|61273|(309) 581-2923|http://maryourladyofpeace.org/
 n354170407|Osco Community Church|41.3461|-90.2805|nondenom||Osco|IL
-n354170419|New Life Assembly of God Church|41.1984|-90.7260|pentecostal||Aledo|IL
+n354170419|New Life Assembly of God Church|41.1984|-90.7260|pentecostal||Aledo|IL||(309) 582-2688|http://www.ag.org/
 n354170451|Baptist Temple|41.4828|-90.3423|baptist||Colona|IL
-n354170499|Saint Paul Lutheran Church|41.3542|-90.3735|lutheran||Orion|IL
-n354170517|Buffalo Prairie Presbyterian Church|41.3381|-90.8504|presbyterian||Muscatine|IL
-n354170540|Congregational Church|41.6054|-90.3348|ucc||Port Byron|IL
+n354170499|Saint Paul Lutheran Church|41.3542|-90.3735|lutheran|1001 9th St|Orion|IL|61273|(309) 526-8406|https://www.stpaulorion.org/
+n354170517|Buffalo Prairie Presbyterian Church|41.3381|-90.8504|presbyterian|20426 183rd Ave W|Muscatine|IL|61279|(309) 537-9947|http://www.buffaloprairiechurch.org
+n354170540|Congregational Church|41.6054|-90.3348|ucc|200 S High St|Port Byron|IL|61275|(309) 523-2318|http://www.crossfitportbyron.com
 n354170554|Church of the Cross|41.5556|-90.2985|||Le Claire|IL
 n354170579|Cleveland Assembly of God Church|41.5067|-90.3140|pentecostal||Cleveland|IL
 n354170634|Bethel Fellowship Assembly of God|41.5781|-90.3429|pentecostal||Rapids City|IL
-n354170643|Messiah Lutheran Church|41.6182|-90.3334|lutheran||Port Byron|IL
+n354170643|Messiah Lutheran Church|41.6182|-90.3334|lutheran|302 11th St|Port Byron|IL|61275|(309) 523-2421|http://www.messiahlutheranpb.com/
 n354175919|Jenny Lind Chapel|41.2916|-90.2989|||Andover|IL
 n354183963|Saint Anthonys Church|41.2659|-90.6071|||Matherville|IL
-n354194421|Faith Church|41.4992|-90.2310|||Geneseo|IL
-n354194731|Orion Church|41.3303|-90.3762|||Orion|IL
+n354194421|Faith Church|41.4992|-90.2310|baptist|10560 Wolf Rd|Geneseo|IL|61254|(309) 441-5162|http://www.fbcgeneseo.com
+n354194731|Orion Church|41.3303|-90.3762||12312 US-150|Orion|IL|61273|(309) 526-8908|http://www.orionchristianchurch.org/
 n354212523|Viola United Church|41.2036|-90.5951|||Viola|IL
-n354212529|Trinity Presbyterian Church|41.1992|-90.7508|presbyterian||Aledo|IL
-n354212538|Saint Johns Church|41.1997|-90.5900|||Viola|IL
-n354212559|Viola United Methodist Church|41.2023|-90.5849|methodist||Viola|IL
-n354212798|First Apostolic Church|41.2050|-90.5871|pentecostal||Viola|IL
+n354212529|Trinity Presbyterian Church|41.1992|-90.7508|presbyterian|309 SW 2nd Ave|Aledo|IL|61231|(309) 582-5324|http://www.trinitychurchaledo.org/
+n354212538|Saint Johns Church|41.1997|-90.5900|catholic|1101 21ST Ave|Viola|IL|61486|(309) 596-2950|http://www.cpomc.org
+n354212559|Viola United Methodist Church|41.2023|-90.5849|methodist|1407 18th Ave|Viola|IL|61486|(309) 596-2152
+n354212798|First Apostolic Church|41.2050|-90.5871|pentecostal||Viola|IL|61486|(309) 596-4193
 n354212817|Nazarene Church|41.1967|-90.7560|nazarene||Aledo|IL
-n354212824|Norwood Church|41.0889|-90.6285|||Aledo|IL
-n354212836|Saint Catherines Church|41.2041|-90.7488|||Aledo|IL
+n354212824|Norwood Church|41.0889|-90.6285|presbyterian|2396 15th Ave|Aledo|IL|61412|(309) 255-8017|http://alexisonline.com
+n354212836|Saint Catherines Church|41.2041|-90.7488|catholic|106 NE 4th St|Aledo|IL|61231|(309) 582-7500|http://www.cpomc.org/
 n354230910|Loraine United Methodist Church|41.5659|-90.0504|methodist||Geneseo|IL
 n354232091|Belmont Church|41.0492|-90.8043|||Bald Bluff|IL
-n354255150|Alpha United Methodist Church|41.1936|-90.3771|methodist||Alpha|IL
+n354255150|Alpha United Methodist Church|41.1936|-90.3771|methodist|211 Scandia St|Alpha|IL|61413|(309) 629-5161|http://www.alphaumc.org/
 n354255156|Atkinson United Church of Christ|41.4192|-90.0173|ucc||Atkinson|IL
 n354255184|Saint Johns Church|41.1761|-90.3118|||Woodhull|IL
-n354255213|Bethany Lutheran Church|41.1800|-90.3204|lutheran||Woodhull|IL
-n354255218|Saint Anthonys Catholic Church|41.4211|-90.0182|catholic||Atkinson|IL
+n354255213|Bethany Lutheran Church|41.1800|-90.3204|lutheran|380 W 3rd Ave|Woodhull|IL|61490|(309) 334-2144|https://bethanylutheran.tithelysetup7.com/
+n354255218|Saint Anthonys Catholic Church|41.4211|-90.0182|catholic|204 W Main St|Atkinson|IL|61235|(309) 936-7900|http://www.stanthonysatkinson.org/
 n354255224|United Church of Woodhull|41.1800|-90.3171|||Woodhull|IL
 n354259344|Aledo Gospel Center|41.2028|-90.7546|||Aledo|IL
-n354259349|First Methodist Church|41.2036|-90.7496|methodist||Aledo|IL
-n354260440|First Baptist Church|41.3020|-90.1929|baptist||Cambridge|IL
-n354260446|Cambridge Lutheran Church|41.3011|-90.1979|lutheran||Cambridge|IL
+n354259349|First Methodist Church|41.2036|-90.7496|methodist|301 N College Ave|Aledo|IL|61231|(309) 582-2169|https://www.myaledoumc.com/home
+n354260440|First Baptist Church|41.3020|-90.1929|baptist|100 W Court St|Cambridge|IL|61238|(309) 937-5441|http://www.firstb.org/
+n354260446|Cambridge Lutheran Church|41.3011|-90.1979|lutheran|319 W Court St|Cambridge|IL|61238|(309) 937-5798|http://cambridgelutheranil.org/
 n354260457|Trinity Baptist Church|41.1677|-90.0423|baptist||Galva|IL
-n354279155|Edgington Presbyterian Church|41.3881|-90.7646|presbyterian||Edgington|IL
-n354279181|Taylor Ridge United Methodist Church|41.3875|-90.6682|methodist||Rock Island|IL
-n354279219|Illinois City United Methodist Church|41.3959|-90.8993|methodist||Muscatine|IL
-n354279262|Coyne Center Baptist Church|41.4067|-90.5615|baptist||Oak Grove|IL
-n354279485|Andalusia Community Baptist Church|41.4425|-90.7168|baptist||Andalusia|IL
-n354279570|Newton Zion Reformed Church|41.7361|-90.1173|reformed||Clinton|IL
-n354279638|Erie Evangelical Free Church|41.6661|-90.0787|||Erie|IL
+n354279155|Edgington Presbyterian Church|41.3881|-90.7646|presbyterian|13228 140th St W|Edgington|IL|61284|(309) 795-1713|https://linktr.ee/edgingtonepc
+n354279181|Taylor Ridge United Methodist Church|41.3875|-90.6682|methodist|13310 70th St W|Rock Island|IL|61284|(309) 798-2032|http://www.umc.org
+n354279219|Illinois City United Methodist Church|41.3959|-90.8993|methodist|12507 238th St W|Muscatine|IL|61259|(309) 314-0116|http://www.umc.org
+n354279262|Coyne Center Baptist Church|41.4067|-90.5615|baptist|1619 Coyne Center Rd|Oak Grove|IL|61264|(309) 787-2105
+n354279485|Andalusia Community Baptist Church|41.4425|-90.7168|baptist|309 3rd St E|Andalusia|IL|61232|(309) 798-2857
+n354279570|Newton Zion Reformed Church|41.7361|-90.1173|reformed|10465 Frog Pond Rd|Clinton|IL|61250|(309) 659-2646|https://villageoferie.com
+n354279638|Erie Evangelical Free Church|41.6661|-90.0787||1409 16th Ave|Erie|IL|61250|(309) 659-7125|http://www.erieefree.com/
 n354297586|Calvary Church|41.5345|-90.5724|||Davenport|IA
 n354303804|Grace Church|41.5153|-90.6212|||Davenport|IA
-n354306153|Hope Church|41.7428|-90.7863|||Dixon|IA
-n354306523|Immaculate Conception Church|41.9667|-90.5328|catholic||Charlotte|IA
+n354306153|Hope Church|41.7428|-90.7863||300 Muscatine St|Dixon|IA|52745|(563) 843-2896
+n354306523|Immaculate Conception Church|41.9667|-90.5328|catholic|2883 145th St|Charlotte|IA|52731|(563) 677-2758
 n354313660|Our Saviors Church|41.8020|-90.7229|||Calamus|IA
-n354316858|Saint Anns Church|41.7289|-90.5785|||Long Grove|IA
+n354316858|Saint Anns Church|41.7289|-90.5785|catholic|16550 290th St|Long Grove|IA|52756|(563) 285-4596|http://www.stannslonggrove.org/
 n354317301|Saint John's Church|41.9022|-90.6799|||Welton|IA
 n354318497|Saint Patrick Church|41.7695|-90.8285|||Dixon|IA
 n354318659|Saint Patricks Church|41.8997|-90.4621|||Charlotte|IA
@@ -110,217 +110,429 @@ n354320071|Smithtown Church|41.9955|-90.8551|||Lost Nation|IA
 n354327584|Community Church|41.5036|-90.7738|nondenom||Blue Grass|IA
 n354327608|Grace Church|41.5156|-90.6771|||Davenport|IA
 n354327774|Cornerstone Church|41.8265|-90.5617|||De Witt|IA
-n354327856|Gateway Baptist Church|41.8381|-90.2242|baptist||Clinton|IA
-n354327883|First Congregational Church|41.8531|-90.1945|ucc||Clinton|IA
-n354327894|Calvary Baptist Church|41.8438|-90.2271|baptist||Clinton|IA
+n354327856|Gateway Baptist Church|41.8381|-90.2242|baptist|722 S 16th St|Clinton|IA|52732|(563) 242-7887|http://www.gatewaybaptistofclinton.com/
+n354327883|First Congregational Church|41.8531|-90.1945|ucc|700 N Bluff Blvd|Clinton|IA|52732|(563) 243-1299|https://www.ucc.org/church/first-congregational-church-of-clinton
+n354327894|Calvary Baptist Church|41.8438|-90.2271|baptist|1619 2nd Ave S|Clinton|IA|52732|(563) 243-2350|http://www.calvaryclinton.com
 n354327898|First Church of the Nazarene|41.8744|-90.2101|nazarene||Clinton|IA
 n354328345|House of Prayer Church|41.4598|-90.8068|||Blue Grass|IA
 n354328348|Independent Church|41.4603|-90.8110|||Blue Grass|IA
 n354330113|Ridgeview Church|41.5906|-90.6087|||Davenport|IA
 n354330283|Victory Baptist Church|41.5714|-90.5921|baptist||Davenport|IA
 n354330307|Calvary Temple Baptist Church|41.5695|-90.6099|baptist||Davenport|IA
-n354330322|Saint Mathews Lutheran Church|41.5614|-90.6037|lutheran||Davenport|IA
+n354330322|Saint Mathews Lutheran Church|41.5614|-90.6037|lutheran|1915 W Kimberly Rd|Davenport|IA|52806|(563) 391-2802
 n354330329|The Church of God of Prophecy|41.5739|-90.5899|pentecostal||Davenport|IA
 n354330689|Northside Church|41.5742|-90.5796|||Davenport|IA
-n354330708|Edwards Church|41.5575|-90.5421|||Bettendorf|IA
+n354330708|Edwards Church|41.5575|-90.5421|ucc|3420 Jersey Ridge Rd|Bettendorf|IA|52807|(563) 359-0331|http://www.edwards-ucc.org
 n354330717|Grace Evangelical Church|41.5773|-90.5601|||Davenport|IA
 n354330736|Saint Joseph Church|41.5336|-90.5726|||Davenport|IA
-n354330780|Faith Gospel Church|41.5092|-90.6232|||Rock Island|IA
+n354330780|Faith Gospel Church|41.5092|-90.6232||911 S Elsie Ave|Rock Island|IA|52802|(563) 324-3322|http://www.faithgospelchurch.com/
 n354334660|Saint Johns Church|41.9022|-90.6849|||Welton|IA
 n354383870|Saint Annes Catholic Church|41.9081|-90.5954|catholic||Welton|IA
 n354385115|Diamond Community Church|41.9155|-90.9212|nondenom||Toronto|IA
-n354385727|Peace Church of Christ United|41.7414|-90.9727|churchofchrist||Bennett|IA
+n354385727|Peace Church of Christ United|41.7414|-90.9727|churchofchrist|414 Maple St|Bennett|IA|52721|(563) 893-2565|http://www.peacechurchofchristunited.com
 n354385731|Saint Paul Lutheran Church|41.7414|-90.9715|lutheran||Bennett|IA
-n354386355|Trinity Lutheran Church|41.8611|-90.9271|lutheran||Lowden|IA
-n354386359|Zion United Church of Christ|41.8578|-90.9256|ucc||Lowden|IA
-n354390822|Grace Lutheran Church|41.8250|-90.5368|lutheran||De Witt|IA
-n354390832|Assumption Catholic Church|41.9667|-90.4690|catholic||Charlotte|IA
+n354386355|Trinity Lutheran Church|41.8611|-90.9271|lutheran|801 N Washington Ave|Lowden|IA|52255|(563) 941-5853|http://www.trinitylowden.org/
+n354386359|Zion United Church of Christ|41.8578|-90.9256|ucc|402 Main St|Lowden|IA|52255|(563) 941-7726|http://zionucclowden.org/
+n354390822|Grace Lutheran Church|41.8250|-90.5368|lutheran|415 10th St|De Witt|IA|52742|(563) 659-9153|http://www.gracedewitt.org/
+n354390832|Assumption Catholic Church|41.9667|-90.4690|catholic|147 Broadway St|Charlotte|IA|52731|(563) 677-2758|http://www.ourladyoftheassumptioncharlotte.org
 n354390850|Saint Marys Church|41.9633|-90.3300|||Goose Lake|IA
-n354390859|United Methodist Church|41.8275|-90.5337|methodist||De Witt|IA
-n354390864|Saint Joseph Church|41.8200|-90.5393|||De Witt|IA
-n354390876|First Baptist Church|41.8173|-90.5354|baptist||De Witt|IA
+n354390859|United Methodist Church|41.8275|-90.5337|methodist|222 12th St|De Witt|IA|52742|(563) 659-5624|https://www.dewittumc.org/
+n354390864|Saint Joseph Church|41.8200|-90.5393|catholic|417 6th Ave|De Witt|IA|52742|(563) 659-3514|https://www.stjosephdewitt.org/
+n354390876|First Baptist Church|41.8173|-90.5354|baptist|320 2nd St|De Witt|IA|52742|(563) 659-8404
 n354391126|Life Tabernacle Pentecostal Church|41.8432|-90.1905|pentecostal||Clinton|IA
 n354391130|Bethel African Methodist Episcopal Church|41.8426|-90.1904|methodist||Clinton|IA
 n354391173|Sunflower Spiritualist Church|41.8481|-90.2010|||Clinton|IA
-n354391213|Elvira Zion Church|41.8581|-90.3541|||Clinton|IA|||||w
+n354391213|Elvira Zion Church|41.8581|-90.3541|lutheran|2207 380th Ave|Clinton|IA|52732|(563) 522-2177|http://elvirazion.org/||w
 n354391227|Community Reformed Church|41.8520|-90.2132|reformed||Clinton|IA
 n354391241|Prince of Peace Catholic Church|41.8425|-90.1936|catholic||Clinton|IA
-n354391300|Wesley United Methodist Church|41.8242|-90.7560|methodist||Calamus|IA
-n354391319|Immanuel Lutheran Church|41.7842|-90.2624|lutheran||Camanche|IA
-n354391322|First Baptist Church|41.7818|-90.2566|baptist||Camanche|IA
-n354391329|Church of the Visitation|41.7946|-90.2627|||Camanche|IA
-n354391340|Saint Marks United Methodist Church|41.7827|-90.2545|methodist||Camanche|IA
+n354391300|Wesley United Methodist Church|41.8242|-90.7560|methodist|305 Grove St|Calamus|IA|52729|(563) 246-2314|http://www.umc.org
+n354391319|Immanuel Lutheran Church|41.7842|-90.2624|lutheran|1519 S Washington Blvd|Camanche|IA|52730|(563) 259-8249
+n354391322|First Baptist Church|41.7818|-90.2566|baptist|1000 3rd St|Camanche|IA|52730|(563) 259-1130|https://www.lighthousecamanche.org/
+n354391329|Church of the Visitation|41.7946|-90.2627|catholic|1028 Middle Rd|Camanche|IA|52730|(563) 259-1188|http://www.ParishesOnline.com/
+n354391340|Saint Marks United Methodist Church|41.7827|-90.2545|methodist|808 3rd St|Camanche|IA|52730|(563) 259-1064|http://www.stmarksumccamanche.com/
 n354393621|Bettendorf Christian Church|41.5606|-90.5115|||Bettendorf|IA
-n354393741|Our Lady of the River Church|41.6361|-90.3504|catholic||Le Claire|IA
-n354393764|McCausland Methodist Church|41.7449|-90.4467|methodist||McCausland|IA
+n354393741|Our Lady of the River Church|41.6361|-90.3504|catholic|28200 226th St Pl|Le Claire|IA|52753|(563) 289-5736|http://www.ourladyoftheriver.com
+n354393764|McCausland Methodist Church|41.7449|-90.4467|methodist|210 Hughes St|McCausland|IA|52756|(563) 225-6161|http://www.iaumc.org/
 n354397141|River Valley Community Church|41.5486|-90.5515|nondenom||Davenport|IA
 n354397361|Lamb of God Lutheran Mission|41.5700|-90.5832|lutheran||Davenport|IA
-n354397365|Seventh Day Adventist Church|41.5353|-90.5940|adventist||Davenport|IA
+n354397365|Seventh Day Adventist Church|41.5353|-90.5940|adventist|1518 N Fillmore St|Davenport|IA|52804|(563) 322-0940|http://www.adventist.org
 n354397368|All Seasons Baptist Church|41.5572|-90.4503|baptist||Panorama Park|IA
-n354397410|Faith United Church of Christ|41.5586|-90.5988|ucc||Davenport|IA
-n354397428|Christian Science Reading Room|41.5373|-90.5748|||Davenport|IA
+n354397410|Faith United Church of Christ|41.5586|-90.5988|ucc|1630 W 38th St|Davenport|IA|52806|(563) 391-5726|http://www.faithfirst2024.org/
 n354397445|Spiritualist Harmony Church|41.5264|-90.5965|||Davenport|IA
 n354397488|Quad Cities Vineyard Christian Church|41.5225|-90.5857|nondenom||Davenport|IA
 n354397517|Northpark Church of God|41.5417|-90.6190|pentecostal||Davenport|IA
-n354399132|New Life Baptist Church|41.5391|-90.6868|baptist||Davenport|IA
+n354399132|New Life Baptist Church|41.5391|-90.6868|baptist|7780 W Locust St|Davenport|IA|52804|(563) 381-4068|http://www.newlifeqc.com/
 n354399150|Word of Faith Tabernacle Church|41.5142|-90.6212|||Rock Island|IA
 n354399568|Open Door Baptist Church|41.4592|-90.8071|baptist||Blue Grass|IA
-n354399907|Ziegler Memorial Lutheran Church|41.4664|-90.8936|lutheran||Muscatine|IA
-n354399917|Sweetland United Methodist Church|41.4925|-90.9685|methodist||Muscatine|IA
+n354399907|Ziegler Memorial Lutheran Church|41.4664|-90.8936|lutheran|3455 New Era Rd|Muscatine|IA|52761|(563) 263-5356|https://neweralutheran.com
+n354399917|Sweetland United Methodist Church|41.4925|-90.9685|methodist|1709 Sweetland Rd|Muscatine|IA|52761|(563) 506-2842
 n354399932|Bible Missionary Church|41.8283|-90.2092|||Clinton|IA
 n354399938|First Church of the Nazarene|41.8945|-90.2082|nazarene||Clinton|IA
 n354399967|Lighthouse Christian Church|41.8499|-90.2307|||Clinton|IA
-n354399974|Saints Philip and James Catholic Church|41.8234|-90.6500|catholic||Grand Mound|IA
-n354399995|Bethlehem Lutheran Church|41.9639|-90.8176|lutheran||Lost Nation|IA
-n354399998|Sacred Heart Catholic Church|41.9670|-90.8190|catholic||Lost Nation|IA
-n354400001|Saint Pauls United Methodist Church|41.8239|-90.6432|methodist||Grand Mound|IA
-n354400009|Union Presbyterian Church|41.9631|-90.8185|presbyterian||Lost Nation|IA
-n354400015|Saint James Catholic Church|41.9049|-90.8640|catholic||Toronto|IA
-n354400023|Christian Free Lutheran Church|41.8368|-90.8379|lutheran||Wheatland|IA
-n354400036|Emmaus Road|41.8350|-90.5398|lutheran||De Witt|IA
-n354400059|DeWitt E-Free Church|41.8359|-90.5408||1921 Elmwood Road|DeWitt|IA|52742||https://dewittefc.org/
-n354400077|Ascension Lutheran Church|41.9656|-90.3820|lutheran||Goose Lake|IA
-n354400080|Gods Family Baptist Church|41.8215|-90.6454|baptist||Grand Mound|IA
+n354399974|Saints Philip and James Catholic Church|41.8234|-90.6500|catholic|606 Fulton St|Grand Mound|IA|52751|(563) 847-3423|http://www.ssphilipandjames.webs.com/
+n354399995|Bethlehem Lutheran Church|41.9639|-90.8176|lutheran|403 Pleasant St|Lost Nation|IA|52254|(563) 678-2301|https://bethlehemln.wordpress.com/
+n354399998|Sacred Heart Catholic Church|41.9670|-90.8190|catholic|903 Main St|Lost Nation|IA|52254|(563) 678-2200|http://www.lostnationiowa.org/Worship.html
+n354400001|Saint Pauls United Methodist Church|41.8239|-90.6432|methodist|911 Clinton St|Grand Mound|IA|52751|(563) 847-2101|https://st-pauls-united-methodist-church-ia-2.hub.biz/
+n354400009|Union Presbyterian Church|41.9631|-90.8185|presbyterian|401 Main St|Lost Nation|IA|52254|(563) 678-2305|http://www.pcusa.org
+n354400015|Saint James Catholic Church|41.9049|-90.8640|catholic|670 Mill St|Toronto|IA|52777|(563) 374-1761
+n354400023|Christian Free Lutheran Church|41.8368|-90.8379|lutheran|407 N Main St|Wheatland|IA|52777|(563) 374-1002|http://www.cflchurch.org/
+n354400036|Emmaus Road|41.8350|-90.5398|lutheran|1811 Elmwood Rd|De Witt|IA|52742|(563) 659-9444|http://emmausroadonline.org/
+n354400059|DeWitt E-Free Church|41.8359|-90.5408||1921 Elmwood Road|DeWitt|IA|52742|(563) 659-9859|https://dewittefc.org/
+n354400077|Ascension Lutheran Church|41.9656|-90.3820|lutheran|155 Obrian St|Goose Lake|IA|52750|(563) 577-2234|https://ascensionlutherangl.weebly.com/
+n354400080|Gods Family Baptist Church|41.8215|-90.6454|baptist|301 East St|Grand Mound|IA|52751|(319) 830-9839
 n354400105|First Church of Christ Scientist|41.8415|-90.1986|||Clinton|IA
 n354400113|Saint Johns Episcopal Church|41.8428|-90.1901|episcopal||Clinton|IA
-n354400124|Second Baptist Church|41.8492|-90.1951|baptist||Clinton|IA
+n354400124|Second Baptist Church|41.8492|-90.1951|baptist|438 4th Ave N|Clinton|IA|52732|(563) 243-6646
 n354400131|Saint Stephens Lutheran Church|41.8489|-90.1940|lutheran||Clinton|IA
 n354400161|Foursquare Gospel Church|41.8606|-90.1993|pentecostal||Clinton|IA
 n354400163|New Life Assembly of God Church|41.8325|-90.2393|pentecostal||Clinton|IA
 n354400171|First Spiritualist Church|41.8398|-90.1982|||Clinton|IA
-n354400994|Zion Lutheran Church|41.6764|-90.3412|lutheran||Princeton|IA
+n354400994|Zion Lutheran Church|41.6764|-90.3412|lutheran|204 U.S. Hwy 67|Princeton|IA|52768|(563) 289-5566
 n354400997|Princeton Presbyterian Church|41.6717|-90.3426|presbyterian||Princeton|IA
-n354401008|Calvary United Methodist Church|41.5884|-90.7741|methodist||Walcott|IA
-n354401119|Spirit of God Baptist Church|41.5170|-90.7838|baptist||Blue Grass|IA
-n354401146|Landmark Missionary Baptist Church|41.4645|-90.7274|baptist||Buffalo|IA
+n354401008|Calvary United Methodist Church|41.5884|-90.7741|methodist|100 E James St|Walcott|IA|52773|(563) 284-6213|http://walcottchurch.org/
+n354401119|Spirit of God Baptist Church|41.5170|-90.7838|baptist|14542 61st Ave|Blue Grass|IA|52726|(563) 381-4649|https://www.firstb.org
+n354401146|Landmark Missionary Baptist Church|41.4645|-90.7274|baptist|1210 Hacker St|Buffalo|IA|52728|(563) 326-3088
 n354401163|Buffalo Friends Church|41.4576|-90.7187|quaker||Buffalo|IA
 n354401212|Victory Life Church|41.5003|-90.7763|||Blue Grass|IA
-n4574214004|Little Cedar|41.0119|-90.7465|presbyterian|120 North Broadway Street|Little York|IL|61453
+n4574214004|Little Cedar|41.0119|-90.7465|presbyterian|120 North Broadway Street|Little York|IL|61453|(309) 729-5104|https://www.littlecedarchurch.com/
 n4574220822|United Methodist Church|41.0109|-90.7501|methodist|401 West Main Street|Little York|IL|61453
-n4819326243|Moline Chruch of Christ|41.4709|-90.4703|churchofchrist|4800 38th Avenue|Moline|IL|61265||https://www.molinechurchofchrist.org/
-n4849767710|First Congregational United|41.8268|-90.5245|ucc||De Witt|IA
-n4974003921|Milan Christian Church|41.4199|-90.5706|||Oak Grove|IL
+n4819326243|Moline Chruch of Christ|41.4709|-90.4703|churchofchrist|4800 38th Avenue|Moline|IL|61265|(309) 797-5433|https://www.molinechurchofchrist.org/
+n4849767710|First Congregational United|41.8268|-90.5245|ucc|520 E 11th St|De Witt|IA|52742|(563) 659-3166|http://www.uccdewitt.org/
+n4974003921|Milan Christian Church|41.4199|-90.5706||709 Hillcrest Rd|Oak Grove|IL|61264|(309) 787-6879|http://www.milanchristianchurch.com/
 n5315324666|Saint Pius X Parish|41.4797|-90.5667|catholic|2502 29th Avenue|Rock Island|IL|61201|(309) 793-7373|https://www.stpiusri.org/
 n5446712178|Saint Theresa Catholic Church|41.0637|-90.5559|catholic|117 North Main Street|Alexis|IL|61412|||Su 09:30
 n649843570|Victory Center Ministries|41.8362|-90.1961|||Clinton|IA
-n6583075323|Christian Community Fellowship|41.5062|-90.5126|||Moline|IL
+n6583075323|Christian Community Fellowship|41.5062|-90.5126||1702 6th Ave|Moline|IL|61265|(309) 762-2027|http://ccfmoline.com
 n7607080262|Saint Marys of the Angels Convent|41.5010|-90.5574|catholic||Rock Island|IL
-n8037301423|Ascension Chapel|41.5035|-90.5491|||Rock Island|IL
-n8065962387|Christ Episcopal Church|41.5053|-90.5113|episcopal||Moline|IL
-n8065962465|Sacred Heart Church|41.4961|-90.5183|catholic||Moline|IL
-n8066016560|First Congregational Church|41.5083|-90.5057|ucc||Moline|IL
-n8066639169|Tabernacle Baptist Church|41.4863|-90.5162|baptist||Moline|IL
+n8037301423|Ascension Chapel|41.5035|-90.5491||639 38th St|Rock Island|IL|61201|(309) 794-7000
+n8065962387|Christ Episcopal Church|41.5053|-90.5113|episcopal|1717 8th Ave|Moline|IL|61265|(309) 762-6022|http://www.christchurchmoline.net/
+n8065962465|Sacred Heart Church|41.4961|-90.5183|catholic|1307 17th Ave|Moline|IL|61265|(309) 762-2362|http://www.sacredheartmoline.org/
+n8066016560|First Congregational Church|41.5083|-90.5057|ucc|2201 7th Ave|Moline|IL|61265|(309) 762-0787|https://fccmoline.org/
+n8066639169|Tabernacle Baptist Church|41.4863|-90.5162|baptist|2601 15th St|Moline|IL|61265|(309) 764-7694|https://tbctr.churchcenter.com/
 n8176813588|Koning Chapel|41.5638|-90.5855|||Davenport|IA
-n8548952353|First Christian Church|41.1002|-90.9241|disciples||Keithsburg|IL
-n9124790596|Second Baptist Church|41.5049|-90.5854|baptist||Rock Island|IL
-n9127325880|Greater Antioch Church|41.5013|-90.5789|||Rock Island|IL
-n9694784622|Messiah Lutheran Church|41.0199|-90.4117|lutheran||Galesburg|IL
-r11012081|Saint Mark Evangelical Lutheran Church|41.5219|-90.6157|lutheran||Davenport|IA
-r11012125|Saint Johns United Methodist Church|41.5345|-90.5733|methodist||Davenport|IA
+n8548952353|First Christian Church|41.1002|-90.9241|disciples|2003 Main St|Keithsburg|IL|61442|(309) 374-2758
+n9124790596|Second Baptist Church|41.5049|-90.5854|baptist|919 6th Ave|Rock Island|IL|61201|(309) 788-0677|http://www.sbcri.org/
+n9127325880|Greater Antioch Church|41.5013|-90.5789|baptist|929 14th St|Rock Island|IL|61201|(309) 786-4238|http://www.woodriverbaptist.org
+n9694784622|Messiah Lutheran Church|41.0199|-90.4117|lutheran|2092 Knox Rd 150 E|Galesburg|IL|61401|(309) 344-2265|http://www.messiahhendersongrove.com
+o101076266999578|Calvary Evangelical Lutheran Church|41.4920|-90.4963|lutheran|2900 Avenue of the Cities|Moline|IL|61265|(309) 762-5423|http://calvary.org/
+o101920484005840|State Road Community Church|41.3023|-90.2699|nondenom|Route 81|Cambridge|IL|61238|(309) 525-4237
+o103132403944665|St. John's Catholic Church, Rapid City, Ill.|41.6792|-90.3194|catholic|11th St|Cordova|IL
+o104383583873350|Immanuel Lutheran Church|41.1186|-90.1644|lutheran|405 N Depot St|Altona|IL|61414|(309) 484-5251|https://www.immanuellutheranaltona.com/
+o107406646258411|Lifegate Baptist Church|41.4903|-90.4496|baptist||East Moline|IL||(309) 912-5581
+o108185250839034|Grace Family Church|41.5087|-90.6650||6317 W River Dr|Davenport|IA|52802|(563) 277-0030|https://link.content360.io/graceqc
+o10904347948320|The Worship Center|41.6001|-90.3439||316 N Cody Rd|Le Claire|IA|52753||http://theworshipcenterqc.com/
+o109044787608271|Sovereign Grace Church|41.5465|-90.6052||2635 Pacific St|Davenport|IA|52804|(563) 445-7605
+o110765109804523|First Lutheran Church|41.5049|-90.5191|lutheran|1230 5th Ave|Moline|IL|61265|(309) 764-3517|http://www.firstlutheranmoline.org
+o111999064197896|Cable Community Church|41.2838|-90.5074|nondenom|1498 303rd St|Sherrard|IL|61281|(309) 593-2685|https://cablechurch.wordpress.com/
+o11202822315737|Diocese of Davenport|41.5469|-90.5828|catholic|780 W Central Park Ave|Davenport|IA|52804|(563) 324-1911|http://www.davenportdiocese.org/
+o11344423286840|The Gathering Community Church of Joy|41.1954|-90.8814|nondenom|208 W Illinois St|Joy|IL|61260|(319) 768-8914
+o114074720583656|New Life Apostolic Church|41.4975|-90.4570|pentecostal|218 35th Ave|East Moline|IL|61244|(309) 431-2112|http://www.newlifeapostolicqc.org/
+o114247424258670|First Landmark Missionary Baptist|41.4818|-90.5845|baptist|957 29th Ave|Rock Island|IL|61201|(309) 788-8019|http://www.qcbaptist.com
+o114466502354514|Spring Valley Reformed Church|41.9047|-90.0372|reformed|10960 Spring Valley Rd|Fulton|IL|61252|(815) 772-3554|https://www.springvalleychurch.net/
+o11536673801914|Greenrock FWB Church|41.4685|-90.3590||918 2nd St|Colona|IL|61241|(309) 792-0864
+o115375247316689|Silver Creek Bible Church|41.8173|-90.5356|nondenom|320 2nd St|De Witt|IA|52742|(563) 659-1474|http://silvercreekbible.org/
+o115773366652527|Mt Sinai Fellowship|41.5683|-90.5860||4706 Northwest Blvd|Davenport|IA|52806|(563) 386-3492|http://www.mountsinaicogic.org/
+o116924643849972|Victory Baptist Church|41.4843|-90.4386|baptist|900 46th Ave|East Moline|IL|61244|(309) 796-1485|http://www.eastmolinechristianschool.org
+o118966336364998|Christ In Us Ministry|41.5047|-90.5133||712 16th St|Moline|IL|61265|(309) 203-8397
+o122687188720175|Cornerstone Wesleyan Nazarene Church|41.5353|-90.5913|nazarene|1501 N Marquette St|Davenport|IA|52804|(563) 293-0652|https://www.cornerstonewnc.org/
+o123382927632244|Davenport Yullin 열린 Gospel Church|41.5480|-90.5751||216 W Hayes St|Davenport|IA|52803|(563) 650-2378||||ko
+o124062765996163|Full Gospel Assembly Quad City - Illinois, U.S.A|41.4717|-90.5267|pentecostal|700 35th Ave Pl|Moline|IL|61265|(309) 644-0355|https://www.youtube.com/channel/UCmLBlbYc-2aNOyfk7GBUBJA
+o124948081704128|Evangelical Free Church|41.8599|-90.2098||1010 13th Ave N|Clinton|IA|52732|(563) 243-4164|http://www.clinton-efree.org
+o125703830515683|Grace Community Church|41.8510|-90.2137|nondenom|727 N 12th St|Clinton|IA|52732|(563) 243-5383|http://www.gracecomm.church/
+o125725809971818|Passion Church QC|41.5641|-90.5723||320 W Kimberly Rd #510|Davenport|IA|52806|(563) 293-6867|http://Passionqc.church/
+o125781548954650|Northside Baptist Church|41.5678|-90.5994|baptist|4601 N Division St|Davenport|IA|52806|(563) 386-1656|http://www.qcbaptist.com/
+o126504219328375|St. Mary Catholic Church Moline|41.5052|-90.5232|catholic|412 10th St|Moline|IL|61265|(309) 764-1562|http://www.stmarysmoline.com/
+o127156969950813|United Methodist Church|41.9847|-90.9549|methodist|218 2nd Ave N|Oxford Junction|IA|52323|(563) 826-2387|http://www.umc.org
+o127332424251444|Bane Gary|41.0192|-90.4105||2091 Knox Rd 150 E|Galesburg|IL|61401|(309) 343-0005
+o130868836931477|Grow Ministries, Inc.|41.3030|-90.1948||101 N East St|Cambridge|IL|61238|(309) 945-2676|https://www.qcgrow.org
+o131039801348974|Moline Missionary Church|41.4709|-90.5164||3910 13th St|Moline|IL|61265||http://www.molinemissionary.com
+o131335812678871|New Hope Lutheran Church Elca|41.8490|-90.1928|lutheran|401 N 4th St|Clinton|IA|52732|(563) 242-4670
+o131505524732609|New Beginnings Community Church|41.3181|-90.5070|nondenom|409 4th St|Sherrard|IL|61281|(309) 738-3913
+o134900831791268|Grace Lutheran Church|41.2527|-90.3876|lutheran|115 Main St|Opheim|IL|61468|(309) 629-9911|http://www.glcpa.org
+o136060226502527|Mercy Vineyard Church|41.4950|-90.5233|nondenom|1801 10th St|Moline|IL|61265|(309) 269-7408|http://www.findmercy.org/
+o138847651498882|Quad City Chinese Christian Church|41.5773|-90.5520||5520 Eastern Ave|Davenport|IA|52807|(563) 484-0382|http://www.qcccc.org/|||zh
+o143661371731917|House of Fire Ministries|41.4871|-90.5825||2365 11th St|Rock Island|IL|61201|(309) 732-1900|http://houseoffireministries.com
+o143709612412327|Lighthouse Baptist Church|41.4688|-90.5420|baptist|4309 Blackhawk Rd|Rock Island|IL|61201|(309) 788-4049|http://lighthousequadcities.com/
+o143771882072237|Destiny Baptist Church-Christ|41.5109|-90.5764|baptist|226 17th St #9|Rock Island|IL|61201|(309) 793-1642|https://www.ibsa.org/
+o145370923980505|Gloria Dei United Presbyterian|41.4696|-90.5827|presbyterian|4200 12th St|Rock Island|IL|61201|(309) 428-1226
+o147662684535709|Gaines Chapel AME Church|41.5307|-90.4256|methodist|311 19th St|East Moline|IL|61244|(309) 755-8708|https://www.ame-church.com/
+o149323466122804|House of the Lord Mission|41.5349|-90.5814||537 W 15th St|Davenport|IA|52803|(563) 324-7813
+o15053130680179|The House - A Local Church|41.5083|-90.5626||2623 5th Ave|Rock Island|IL|61201|(563) 265-2975|http://www.theHouseQC.com/
+o150839692183171|15th Avenue Christian Church|41.4958|-90.5495||3600 15th Ave|Rock Island|IL|61201|(309) 786-6925|http://www.15thavechristianchurch.org/
+o150967498153134|Hope City Church Clinton|41.8681|-90.1914||1000 19th Ave N|Clinton|IA|52732||http://hopecityclinton.com/
+o152756200751174|GOD's Harvest Community Church|41.5226|-90.5774|nondenom||Davenport|IA||(563) 200-5128|http://godsharvestchurch.com/
+o152845998611201|Victoria United Methodist Church|41.0329|-90.0981|methodist|102 Washington St|Victoria|IL|61485|(309) 879-2378|http://fumcvictoria.com/
+o154615536832888|Grace United Methodist Gen|41.4504|-90.1555|methodist|318|Geneseo|IL|61254
+o154929334054136|Iglesia del Nazareno Davenport|41.5306|-90.6246||1010 N Clark St|Davenport|IA|52804|(319) 621-6407||||es
+o156221515270882|Assembly of God Church|41.9838|-90.9503|pentecostal|302 E Broadway St|Oxford Junction|IA|52323|(563) 826-2471
+o157611752930984|Emerge|41.5533|-90.5131||1330 Spruce Hills Dr|Bettendorf|IA|52722|(563) 322-8691|http://www.emergeqc.com/
+o157815976802223|Bethany Baptist Church|41.1167|-90.1666|baptist|215 N Olin|Altona|IL|61414|(309) 484-2241|http://www.bethanyaltona.org/
+o158481261335242|Living Word Ministry Church of God|41.5116|-90.4665|pentecostal|5120 5th Ave|Moline|IL|61265|(309) 762-3546
+o158550436373275|Hillsdale United Methodist Church|41.6153|-90.1736|methodist|124 Butzer St|Hillsdale|IL|61257|(309) 658-2340|http://umc.org
+o159419278620168|Cambridge United Methodist Church|41.3040|-90.1937|methodist|120 W Exchange St|Cambridge|IL|61238|(309) 937-2018|http://cambridgeilmc.org/
+o161074428135268|First Bible Missionary Church|41.5236|-90.6113|baptist||Davenport|IA
+o161308418752959|First Baptist Church|41.3536|-90.3813|baptist|1101 4th St|Orion|IL|61273|(309) 526-8331|https://e21190b5.churchtrac.com/give
+o167759209375656|Focus On The Gospel|41.3140|-90.4488||1723 Knoxville Rd|Sherrard|IL|61281|(309) 593-4195|http://www.focusonthegospel.com/
+o167933129350519|Foursquare Church|41.4892|-90.4397|pentecostal|900 Avenue of the Cities|East Moline|IL|61244|(309) 796-0877|http://www.foursquare.org
+o171996421997032|Methodist Church|41.9573|-90.0996|methodist|1901 Illinois Route 84|Thomson|IL|61285|(815) 259-0212|http://www.thomsonfumc.org
+o172284331268981|Word Church|41.5143|-90.4528||356 16th Ave|East Moline|IL|61244|(309) 755-1523
+o172537106144539|Clover Chapel United Meth Chr|41.1155|-90.1638||110 N Depot St|Altona|IL|61414|(309) 484-5631
+o176224235651774|Bishop Hill Community Methodist Church|41.1999|-90.1156|methodist|505 E Main St|Bishop Hill|IL|61419|(309) 927-3557|http://en.wikipedia.org/wiki/index.html
+o176325785125183|Zion United Church of Christ|41.8310|-90.8348|ucc|311 E Jefferson St|Wheatland|IA|52777|(563) 941-5476
+o17754572748696|Cambridge Church of God|41.3082|-90.1919|pentecostal|504 N Prospect St|Cambridge|IL|61238|(309) 937-2696|http://www.churchofgod.org/
+o178112865505231|Christian Life Church|41.4437|-90.9955||2921 IA-22|Muscatine|IA|52761|(563) 380-8839|http://clcmuscatine.com/
+o17892885809711|Trinity Community Baptist Church|41.5107|-90.4763|baptist|4321 5th Ave|Moline|IL|61265|(309) 797-8793|http://www.trinitycbc.com/
+o181263117046366|Orion United Methodist Church|41.3528|-90.3806|methodist|407 12th Ave|Orion|IL|61273|(309) 526-8511|http://www.orionumc.org/
+o182424875503110|Hampton Grace United Methodist Church|41.5541|-90.4137|methodist|400 2nd Ave|Hampton|IL|61256|(309) 755-3816|http://www.umc.org/
+o183497594212591|Greater True Love Baptist MBC|41.8354|-90.2282|baptist|955 S 18th St|Clinton|IA|52732|(563) 244-6500
+o184017526804333|Church of Christ|41.3098|-90.1921|churchofchrist|106 W Upper St|Cambridge|IL|61238|(309) 937-2334
+o187156455150748|Faith Baptist Church|41.5041|-90.5197|baptist|520 12th St|Moline|IL|61265|(563) 570-1781|http://www.fbcmoline.com/
+o18730815233137|Gospel Community Rock Island|41.4838|-90.5828||2707 11th St|Rock Island|IL|61201|(309) 204-6220|http://rigospelcommunity.church/
+o188025302916470|Living Hope Community Church|41.5198|-90.6191|nondenom|2651 Telegraph Rd|Davenport|IA|52804|(563) 326-4673|http://livinghopeqc.com/
+o18982868717813|Community Outreach Worship Center|41.5143|-90.4509||440 16th Ave|East Moline|IL|61244|(309) 755-7783
+o191024960521897|Alpha Baptist Church|41.1917|-90.3802|baptist|101 W D St|Alpha|IL|61413|(309) 629-8181
+o192191465850216|Family Life Christian Church|41.8426|-90.1888||316 S 2nd St|Clinton|IA|52732|(563) 396-6880|http://Familylifeclinton.com/plan
+o192427350348854|First Baptist Church|41.1998|-90.8765|baptist|200 E Edwards St|Joy|IL|61260|(309) 584-4122|http://www.fbcofjoy.com
+o193091793927734|St Mary's Catholic Church|41.5577|-90.4078|catholic|708 State Street|Hampton|IL|61256|(309) 496-2414|https://sites.google.com/stjohnstmaryqc.org/new/home
+o194834304151475|LifeBridge Church|41.5304|-90.6490||1107 Wisconsin Ave|Davenport|IA|52804|(563) 322-2340|http://lifebridgeqc.com/
+o196634113095301|Community Fellowship Church|41.5165|-90.6984||10470 145th St|Davenport|IA|52804|(563) 381-1449
+o19709591249289|Church of Fire Mountain|41.4903|-90.4664||5010 22nd Ave|Moline|IL|61265|(309) 281-0384|http://mirecworld.org/
+o200202066767575|The Grove Community Church|41.1167|-90.1638|nondenom|212 N Depot St|Altona|IL|61414|(309) 484-5811|https://wearethegrove.church/
+o200628207811351|Bible Holiness Church|41.4856|-90.3973|pentecostal|2201 Colona Rd|East Moline|IL|61244|(309) 792-2361
+o201627123166099|Saint John the Baptist Catholic Church|41.5797|-90.3465|baptist|1416 3rd Ave|Rapids City|IL|61278|(309) 496-2414|https://sites.google.com/stjohnstmaryqc.org/new/home
+o202343006244901|Believers Baptist Church|41.4226|-90.4457|baptist|9717 US-150|Coal Valley|IL|61240|(309) 799-1180|http://www.believersbaptist.net/
+o20428898036896|Village Baptist Church|41.0652|-90.5698|baptist|2704 1st Ave|Alexis|IL|61412|(309) 482-3330|http://www.youtube.com/@VBCAlexis
+o205361234913892|Greater Praise Temple|41.4520|-90.5722||202 4th St W|Milan|IL|61264|(563) 676-5937|https://greaterpraise.church/
+o206208992286270|Second Missionary Baptist Church|41.8591|-90.2429|baptist|2409 13th Ave N|Clinton|IA|52732|(563) 243-6646
+o206281364036946|The Table|41.5336|-90.5953||1435 W 14th St|Davenport|IA|52804|(563) 275-6291|http://www.thetableqc.com/
+o206319457846390|York Community Congregational|41.9609|-90.0995|ucc|2301 IL-84|Thomson|IL|61285|(815) 259-2901|http://www.thomsonil.com/churches
+o207373187407750|First Evangelical Free Church of Moline|41.4780|-90.5291||3321 7th St|Moline|IL|61265|(309) 764-3381|http://www.firstfreemoline.net/
+o210035308059601|Covenant Reformed Fellowship|41.4828|-90.1068||23590 Grange Rd|Geneseo|IL|61254||https://covenantreformedfellowship.org/
+o210495010937973|Faith Center Church|41.7876|-90.2156||511 3rd Ave N|Albany|IL|61230|(563) 357-2459|https://victorycenter.com
+o212465973606747|River City Church Milan|41.4520|-90.5719||202 4th St W|Milan|IL|61264|(309) 764-5685|http://www.Myrcc.church/
+o212814035772294|First Baptist Church of Rock Island|41.4795|-90.5577|baptist|3020 30th St|Rock Island|IL|61201|(309) 786-2617|https://fbcrockisland.wixsite.com/website
+o214868896156370|St. Athanasius Russian Orthodox Church|41.5351|-90.5767|orthodox|228 W 15th St|Davenport|IA|52803|(563) 505-1016|http://qcorthodox.com/
+o215614053327515|St James Lutheran Church|41.4789|-90.5545|lutheran|3145 31st Ave|Rock Island|IL|61201|(309) 786-0503|http://www.stjamesri.org/
+o216171059583547|St. Mark's Lutheran Church|41.9856|-90.9567|lutheran|102 W Church St|Oxford Junction|IA|52323|(563) 826-2761|http://stmarksoj.wordpress.com/
+o217183570693331|St Boniface Church Church Hall|41.8744|-90.1809||2520 Pershing Blvd|Clinton|IA|52732|(563) 242-0902
+o22296834344243|Adventure Christian Community|41.5874|-90.6092||6509 Northwest Blvd|Davenport|IA|52806|(563) 391-6707|http://adventurecommunity.org/
+o223265214725022|Sunbeam United Presbyterian Church|41.2028|-90.5835|presbyterian|1865 40th Ave|Aledo|IL|61231|(309) 582-7380
+o223521289283448|Iglesia Evangelica Peniel|41.5042|-90.5159||1409 7th Ave|Moline|IL|61265|||||es
+o223922141307522|Greater Works Church|41.5121|-90.4730||402 46th St|Moline|IL|61265|(309) 592-8765
+o223939937629109|Iglesia Evangelica Luterana Cristo Rey|41.5201|-90.4263||1301 19th St|East Moline|IL|61244|(309) 755-4757|http://iglesialuteranacristorey.ctshost.org/|||es
+o224307665859527|Dan Nagle Walnut Grove Pioneer Village and Olde St. Ann's Church|41.7273|-90.5324||18817 290th St|Long Grove|IA|52756|(563) 328-3283|https://www.scottcountyiowa.com/conservation/pioneer-village/olde-st-anns-church
+o225405691326029|New Boston Assembly of God|41.1713|-90.9995|pentecostal|404 Good St|New Boston|IL|61272|(309) 587-8281
+o225545076790276|Connect Church of the Quad Cities|41.5575|-90.5336||3705 Fairhaven Rd|Davenport|IA|52807|(563) 655-6045
+o226385935968975|Christ Church of the Quad Cities|41.4781|-90.3610||403 3rd St|Colona|IL|61241|(309) 796-2990
+o226410595474282|Hope Outreach|41.1810|-90.3825||2031 US-150|Alpha|IL|61413|(309) 236-3650|http://maranathaalpha.org/
+o226451978106743|Salem Lutheran Church|41.4950|-90.5156|lutheran|1724 15th St|Moline|IL|61265|(309) 764-5614|http://www.salem-moline.org/
+o227352762400176|New Journey AME Church|41.5031|-90.5185|methodist|1222 7th Ave|Moline|IL|61265|(309) 762-8170
+o227524138010598|Harvest Bible Chapel Woodhull|41.1783|-90.3157||161 N Div St|Woodhull|IL|61490|(309) 334-2737|http://www.harvestwoodhull.org/
+o228706985090603|New Life Fellowship - East Moline Campus|41.5321|-90.4239||2015 2 W Ave|East Moline|IL|61244|(309) 762-7314
+o228770588826627|Our Savior Presbyterian Church|41.6342|-90.4333|presbyterian|22530 240th Ave|Le Claire|IA|52753|(563) 289-4959|http://www.oursaviorpresbyterian.com
+o229321614594944|St Johns Lutheran Church|41.5051|-90.5383|lutheran|4501 7th Ave|Rock Island|IL|61201|(309) 786-6333|https://www.saintjohnsri.com/
+o230242071857900|RFWBC|41.5305|-90.5075|baptist||Bettendorf|IA||(309) 207-9168
+o230427207428537|First Presbyterian Church|41.4868|-90.5260|presbyterian|777 25th Avenue Ct|Moline|IL|61265|(309) 755-1595
+o231673645902277|United Church of Oneida|41.0720|-90.2219||107 S Joy St|Oneida|IL|61467|(309) 483-8351|http://www.pcusa.org
+o233623434319107|First Baptist Church|41.6782|-90.3229|baptist|602 3rd Ave S|Cordova|IL|61242|(309) 654-2501|http://www.fbccordova.org/
+o233678820331635|First Paradise Baptist Church|41.5022|-90.5766|baptist|1520 9th Ave|Rock Island|IL|61201|(563) 517-8187
+o233844897713619|New Anthem|41.5663|-90.5418||4502 Jersey Ridge Rd|Davenport|IA|52807|(563) 359-7617|http://www.newanthem.com/
+o237722543864156|Preemption United Methodist Church|41.3130|-90.5694|methodist|2700 170th Ave|Sherrard|IL|61281|(309) 534-8115|https://the-united-methodist-church-il-3.hub.biz/
+o240144740794663|Zion Lutheran Church|41.0893|-90.4735|lutheran|406 South St|North Henderson|IL|61466|(309) 464-5154|http://zionlutheranil.org/
+o240968928561579|Faith Family Church|41.3377|-90.3793||12811 US Route 150|Orion|IL|61273|(309) 526-8038|http://ffcOrion.org/
+o241193820199307|Old Stone Church|41.4808|-90.8820||3507 180th St|Muscatine|IA|52761|(563) 299-8206
+o241274074600695|Immanuel Lutheran Church|41.4771|-90.5694|lutheran|3300 24th St|Rock Island|IL|61201|(309) 786-3391|http://immanuelri.org/
+o241519281703000|Westside Church of Christ|41.4889|-90.5861|churchofchrist|2211 9th St|Rock Island|IL|61201|(309) 903-1873|http://church-of-christ.org
+o242612443423531|Maranatha Revival Church|41.4829|-90.3469||204 Spring St|Colona|IL|61241|(309) 373-3893
+o244342762179264|Sharon Methodist Episcopal Church|41.9954|-90.8553|methodist||Lost Nation|IA
+o244349530354170|St Marys Rectory|41.9021|-90.1205||22033 Waller Rd|Fulton|IL|61252|(815) 589-3732
+o245366529909863|Calvary Harvest Church|41.5104|-90.5048||2321 5th Ave|Moline|IL|61265|(309) 797-2699|https://www.calvarygrace.ca
+o246886871137935|Community of Christ|41.5639|-90.5668||4221 N Brady St|Davenport|IA|52806|(816) 833-1000|http://cofchrist.org
+o247672522189019|Life Church QC|41.5150|-90.4409||842 16th Ave|East Moline|IL|61244|(309) 281-1123|http://www.lifechurchqc.com/
+o250551688062146|Iglesia San José Obrero, Moline IL|41.4976|-90.5185||1330 13th St|Moline|IL|61265|(309) 857-5949||||es
+o250652170840598|Metropolitan Community Church of the Quad Cities|41.5385|-90.6209|nondenom|2930 W Locust St|Davenport|IA|52804|(563) 324-8281|http://mccqc.com/
+o254208028043532|North Pine Church of God|41.5714|-90.6100|pentecostal|5015 N Pine St|Davenport|IA|52806|(563) 386-2262|https://linktr.ee/northpinecog
+o255374784669443|North Henderson United Methodist Church|41.0876|-90.4757|methodist||North Henderson|IL
+o257529026527053|Community of Christ Church|41.4973|-90.4699||1525 48th St Pl|Moline|IL|61265|(309) 314-2318|http://www.cofchrist.org/
+o25862614423743|Memorial Christian Church|41.4894|-90.5128||1624 Avenue of the Cities|Moline|IL|61265|(309) 757-1300
+o259067318473781|Presbyterian Church Manse|41.2041|-90.4419|presbyterian|204 N 4th Ave|Windsor|IL|61465|(309) 667-2756|http://www.pcusa.org/
+o261289636421333|Living Water Christian Center|41.4983|-90.5136||1401 16th St|Moline|IL|61265|(309) 524-4899|http://www.livingwaterccqc.org/
+o261488968268380|Rock Island Bible Church|41.5047|-90.5681|nondenom|710 23rd St|Rock Island|IL|61201|(309) 429-5605|http://ribible.org/
+o262436183806315|Augustana Lutheran Church|41.4744|-90.3641|lutheran|628 6th St|Colona|IL|61241|(309) 521-8127
+o262661296447222|Rio Presbyterian Church|41.1078|-90.3972|presbyterian|210 Center Ave|Rio|IL|61472|(309) 972-2596|http://www.pcusa.org/
+o265258786223436|Revelation Church|41.5321|-90.5052|||Bettendorf|IA|52722|(563) 320-4495|http://www.revelationchurchbettendorf.org/
+o266769115620019|Elim Spanish Assembly of God|41.5046|-90.5412|pentecostal|4300 7th Ave|Rock Island|IL|61201|(309) 788-2852|https://vimeo.com/70000193
+o266936814673056|All Saints Episcopal Church|41.4790|-90.5545|episcopal|3145 31st Ave|Rock Island|IL|61201|(309) 592-6400|http://www.allsaintsepiscopalqc.org/
+o270633549039769|St John's Catholic Church|41.5089|-90.5791|catholic|1416 3RD Ave|Rock Island|IL|61201|(309) 496-2414
+o271081803549850|Christ the King Chapel|41.5402|-90.5815|||Davenport|IA|52803||https://www.theknot.com/real-weddings/christ-the-king-chapel...
+o275562918728704|United Methodist Church|41.3309|-90.6714|methodist|313 Edgington St|Reynolds|IL|61279|(309) 372-8831|http://reynoldsmethodistchurch.org/
+o276381274728548|Ecumenical Fellowship (All Faith) Church|41.5300|-90.5815||1006 Western Ave|Davenport|IA|52803|(309) 236-7113
+o277979934992141|SonRise Bible Church|41.4193|-90.0172|nondenom|201 W 2nd St|Atkinson|IL|61235|(815) 408-0087|http://SonRiseBibleChurch.com/
+o280487021065918|Graceland Church QC|41.4520|-90.5721||637 17th Ave|East Moline|IL|61244
+o28265804709058|Holy Cross Lutheran Church|41.4930|-90.4795|lutheran|4107 21st Ave|Moline|IL|61265|(309) 764-9720|http://www.holycrossmoline-lcms.org
+o29354859328875|Northwest Teens Encounter Christ|41.4805|-90.4578||3209 60th St|Moline|IL|61265
+o29886982860242|Iglesia Cristiana Ministerio Casa de Dios Mision Moline|41.4961|-90.4807||1611 41st St|Moline|IL|61265|(309) 269-9882||||es
+o32100693368758|Grace Myanmar Christian Church|41.4893|-90.5128||1624 Avenue of the Cities|Moline|IL|61265||http://www.youtube.com/@GRACEMCCUSA
+o35049843902670|Eagle Summit Community Church|41.4830|-90.3472|nondenom|204 E Spring St|Colona|IL|61241|(309) 799-8442
+o38294833443298|Mighty Fortress Community Church|41.4932|-90.5537|nondenom|33rd St|Rock Island|IL|61201|(309) 269-2310|http://www.fortresschurch.net
+o40387691730493|First Baptist Church|41.4931|-90.4972|baptist|1901 29th St|Moline|IL|61265|(309) 762-4581|http://www.fbc-moline.org
+o43358320905380|Swedish Baptist Church|41.5266|-90.5645|baptist||Davenport|IA
+o45362503158948|Light Mission Pentecostal Church|41.5136|-90.4593|pentecostal|142 16th Ave|East Moline|IL|61244|(309) 230-5629|https://light-mission-pentecostal-church.business.site
+o46196707738117|New Birth of Victory Temple|41.4943|-90.5841||1001 18th Ave|Rock Island|IL|61201|(563) 639-6274|http://www.nbvtcogic10.net
+o47418553157076|First Lutheran Church|41.3226|-90.4899|lutheran|3117 175th Ave|Sherrard|IL|61281|(309) 593-2416
+o47600879264330|Eliza Community Church|41.2974|-90.9678|nondenom|1568 65th St|New Boston|IL|61272|(309) 537-3155
+o48730244813620|Church of Peace UCC|41.4998|-90.5813|ucc|1114 12th St|Rock Island|IL|61201|(309) 788-6357
+o50282749407480|Restoration Church QC|41.4697|-90.5192||4000 11th Street A|Moline|IL|61265||https://www.restorationqc.church/
+o50787119682873|Bridge Cities Church|41.5577|-90.4778||3487 Towne Pointe Dr|Bettendorf|IA|52722|(563) 355-0124|http://bridgecities.church/
+o52613689376759|Templo Alabanza|41.5034|-90.5338||613 3rd St|Moline|IL|61265|(309) 797-3808||||es
+o53856626142399|First Congregational Church United Church of Christ|41.4496|-90.1560|ucc|101 W Pearl St|Geneseo|IL|61254|(309) 944-3389|http://fccgeneseo.org/
+o55765871322575|Center Presbyterian Church, Seaton, IL|41.1043|-90.8010|presbyterian|305 5th St|Seaton|IL|61476|(309) 586-5581|http://centerpresbyterian.wixsite.com/seaton
+o57744431328401|St. Nicholas the Wonderworker Orthodox Church|41.5697|-90.6107|orthodox|4820 N Pine St|Davenport|IA|52806|(563) 306-0810|http://www.stnicholasqc.org/
+o61055513255322|Good News Center|41.5473|-90.6120||2627 Hickory Grove Rd|Davenport|IA|52804||http://www.goodnewscenterqc.com
+o61089820445730|Rock Church of the Quad Cities|41.5355|-90.5679||510 E 15th St|Davenport|IA|52803|(563) 386-7625|https://rockchurchqc.com/
+o61242714252932|Sacred City Church Gathering|41.5479|-90.5518||2816 Eastern Ave # 12|Davenport|IA|52803
+o64311161997441|Quad City Church Of Christ|41.4988|-90.5740|churchofchrist|1223 17th St|Rock Island|IL|61201|(309) 794-9906|http://www.quadcitychurchofchrist.org
+o65241001805606|House Of Yah CAC|41.5254|-90.5913||1201 W 6th St|Davenport|IA|52802|(563) 322-1640|http://cacofiowa.com/
+o65306613701159|Alexis United Presbyterian Church|41.0649|-90.5613|presbyterian|500 W Hunt Ave|Alexis|IL|61412|(309) 482-6183
+o67287885646734|Good Shepherd|41.4934|-90.5672||2324 18th Ave|Rock Island|IL|61201|(309) 788-4050|http://goodshepherdpres.org/
+o6748313432283|Lai Christian Church (LCC)|41.4965|-90.4273||1710 35th Ave|East Moline|IL|61244|(309) 207-1905
+o68245132676714|First Covenant Church|41.4798|-90.4791||3303 41st St|Moline|IL|61265|(309) 764-7526|http://www.firstcovenantmoline.com/
+o682476574237|Grace Evangelical Free Church|41.1996|-90.7429||606 SE 3rd St|Aledo|IL|61231|(309) 582-5200|http://elkaderefree.net/
+o69230828311189|New Hope Presbyterian Church|41.5372|-90.6365|presbyterian|4209 W Locust St|Davenport|IA|52804|(563) 386-5278|http://www.newhopedav.org/
+o69376180930376|North Henderson / Henderson UMC Parish|41.0252|-90.3556|methodist|100 W Washington St|Henderson|IL|61439||http://www.hendersonchurch.com/
+o69394640487764|Bethany Baptist Church|41.4725|-90.5277|baptist|700 35th Avenue Pl|Moline|IL|61265|(309) 764-3041|http://bethanymoline.com/
+o69729729137769|Trinity Presbyterian Church of Aledo - PCA|41.1817|-90.7536|presbyterian|780 State Hwy 94|Aledo|IL|61231|(309) 582-5324|https://trinitychurchaledo.com/
+o71103948240092|Community Fellowship Church|41.5036|-90.7745|baptist|701 S Oak Ln|Blue Grass|IA|52726|(563) 381-3866|http://www.communityfellowshipbluegrass.com/
+o72924821931970|Abundant Life Church|41.5693|-90.5852||4721 Northwest Blvd|Davenport|IA|52806|(563) 594-0603
+o74067293923360|The Refuge|41.4632|-90.5811|pentecostal|4801 11th St|Rock Island|IL|61201|(309) 786-3001|http://www.qcrefugechurch.com/
+o74876185505717|First Evangelical Lutheran Church|41.4952|-90.5727|lutheran|1600 20th St|Rock Island|IL|61201|(309) 788-9661|http://www.firstlutheranri.org/
+o7492224017783|Faith Chapel Church|41.2000|-90.8765||200 E Edwards St|Joy|IL|61260|(309) 584-4322
+o78098102171938|Gateway Bible Chapel|41.8743|-90.2101||2416 W Stockwell Ln|Clinton|IA|52732|(563) 447-0372|http://gatewaybiblechapel.org/
+o78484071287017|River Church Assembly Of God|41.8374|-90.1906|pentecostal|823 S 3rd St|Clinton|IA|52732|(563) 321-0818|http://www.riverchurchag.com
+o78911945946162|St. John's Lutheran Church - Bliedorn|41.8738|-90.7237|lutheran|2098 190th Ave|Grand Mound|IA|52751|(563) 246-2257|https://st-johns-lutheran-church-bliedorn-ia.hub.biz/
+o80478723088704|Grace Evangelical Free Church|41.5774|-90.5521||5520 Eastern Ave|Davenport|IA|52807|(563) 388-0740|http://www.graceefreedav.org/
+o81966633946919|Olivet Baptist Church|41.4905|-90.5818|baptist|1115 21st Ave|Rock Island|IL|61201|(309) 794-9621|http://www.woodriverbaptist.org
+o83035178406360|Levados Church Ministries|41.4918|-90.4924||3146 Avenue of the Cities|Moline|IL|61265|(612) 401-8037|https://youtube.com/@levadosministrieschurchtv636
+o84938432555450|Faith Lutheran Church|41.4961|-90.4807|lutheran|1611 41st St|Moline|IL|61265|(309) 762-2824|http://www.faithlcmc.org/
+o86795729878434|The CITY Church|41.5232|-90.5744||324 Brady St|Davenport|IA|52801|(563) 676-1096|http://cityqc.com/
+o87937329784611|St Patrick Catholic Church|41.4814|-90.3586|catholic|201 1st St|Colona|IL|61241|(309) 792-3854|http://www.divinemercyqc.com/
+o88538986420880|Iglesia Manantial de Vida|41.4876|-90.4788||2420 41st St|Moline|IL|61265|(309) 721-9432||||es
+o89139090016537|Hope Church|41.5412|-90.5066||1811 18th St|Bettendorf|IA|52722|(563) 355-2249|http://www.myhopechurch.com
+o9009840808745|Sacred City Church|41.5412|-90.5067||1811 18th St|Bettendorf|IA|52722|(563) 265-5197|http://www.sacredcitychurch.com/
+o90268100880372|River City Church|41.5084|-90.5043||2305 7th Ave|Moline|IL|61265|(309) 764-5685|https://myrcc.church/
+o90476641260948|United Community Church|41.2606|-90.6084|nondenom|329 5th Ave|Matherville|IL|61263
+o94331750292640|Fireside Christian Church|41.6930|-90.5451||507 Parkview Dr|Eldridge|IA|52748|(563) 223-9034|http://www.firesidecc.com/
+o94867366224759|Mt Zion Baptist Church|41.5258|-90.4262|baptist|1501 6th Ave|East Moline|IL|61244|(309) 755-1728|http://www.woodriverbaptist.org
+o94968691974633|Messias Temple Apostolic Faith Church Inc.|41.5344|-90.5711|pentecostal|308 E 14th St|Davenport|IA|52803|(563) 265-5196|http://mtafc.weebly.com/
+o96453599248849|Heritage Church|41.5129|-90.5125||1 Montgomery Ct|Moline|IL|61265|(309) 757-4790
+o98099199697579|Greater Praise Temple|41.5266|-90.5646||700 E 6th St|Davenport|IA|52803
+o99828320273304|Heartland District|41.5586|-90.5165||3625 Utica Ridge Rd #2|Bettendorf|IA|52722|(563) 424-5515
+r11012081|Saint Mark Evangelical Lutheran Church|41.5219|-90.6157|lutheran|2363 W 3rd St|Davenport|IA|52802|(563) 322-5318|http://www.stmarkcares.org/
+r11012125|Saint Johns United Methodist Church|41.5345|-90.5733|methodist|109 E 14th St|Davenport|IA|52803|(563) 324-5278|https://open.spotify.com/show/0zednAe605m7QL9cpptIIu
 r11013883|Davenport Seventh-day Adventist Church|41.5684|-90.6382|adventist|4444 West Kimberly Road|Davenport|IA|52806|(563) 391-3016|http://davenport22.adventistchurchconnect.org/
-r11599444|Christ Episcopal Church|41.8693|-90.1814|episcopal|2100 North 2nd Street|Clinton|IA|52732||https://christepiscopalclinton.org/
+r11599444|Christ Episcopal Church|41.8693|-90.1814|episcopal|2100 North 2nd Street|Clinton|IA|52732|(563) 242-5740|https://christepiscopalclinton.org/
 r11681086|Our Savior Lutheran Church and Preschool|41.5523|-90.4795|lutheran|3775 Middle Road|Bettendorf|IA|52722
-r12858978|Westside Assembly of God Church|41.5055|-90.6366|pentecostal||Rock Island|IA
-r12858980|Saint Johns Lutheran Church|41.4989|-90.4294|lutheran||Silvis|IL
+r12858978|Westside Assembly of God Church|41.5055|-90.6366|pentecostal|3908 W River Dr|Rock Island|IA|52802|(563) 322-7159|http://www.westsideag.org/
+r12858980|Saint Johns Lutheran Church|41.4989|-90.4294|lutheran|1450 30th Ave|Silvis|IL|61244|(309) 792-0755|http://www.stjohnsem.org/
 r12858981|Full Gospel Church of God|41.4965|-90.4275|pentecostal||Silvis|IL
-r21724709|Kingdom Life Community Church|41.8358|-90.0269|nondenom|11429 Ward Road|Morrison|IL|61270
+r21724709|Kingdom Life Community Church|41.8358|-90.0269|nondenom|11429 Ward Road|Morrison|IL|61270|(815) 772-4098|http://kingdomlife.global/
 w1011531727|Saint Ambrose Catholic Church|41.6531|-90.0820|catholic||Erie|IL
-w1011531728|Erie Baptist Church|41.6572|-90.0821|baptist||Erie|IL
-w1011531763|Erie United Methodist Church|41.6560|-90.0783|methodist||Erie|IL
-w1011972560|First United Methodist Church|41.8392|-90.1903|methodist||Clinton|IA
-w1016385391|Antioch Church|41.3158|-90.8010|baptist|1506 170th Avenue|Reynolds|IL|61279||https://www.reynoldsabc.org|Su 09:30-12:00
+w1011531728|Erie Baptist Church|41.6572|-90.0821|baptist|1102 8th Ave|Erie|IL|61250|(309) 230-3584|http://www.abc-usa.org
+w1011531763|Erie United Methodist Church|41.6560|-90.0783|methodist|811 8th St|Erie|IL|61250|(309) 659-2541|http://www.umc.org
+w1011972560|First United Methodist Church|41.8392|-90.1903|methodist|236 7th Ave S|Clinton|IA|52732|(563) 242-5868|https://www.clintonfirstmethodist.com/
+w1016385391|Antioch Church|41.3158|-90.8010|baptist|1506 170th Avenue|Reynolds|IL|61279|(309) 372-8262|https://www.reynoldsabc.org|Su 09:30-12:00
 w1158499879|Seventh Day Adventist Church|41.4748|-90.4632|adventist||Moline|IL
-w1177879575|Faith Fellowship Baptist Church|41.4427|-90.5774|baptist|660 West 10th Avenue|Milan|IL|61264
+w1177879575|Faith Fellowship Baptist Church|41.4427|-90.5774|baptist|660 West 10th Avenue|Milan|IL|61264|(563) 343-6701
 w1211374227|Saint Patrick Catholic Church|41.7931|-90.2062|catholic||Albany|IL
-w121556638|Grace Bible Fellowship|41.4774|-90.5097|nondenom||Moline|IL
+w121556638|Grace Bible Fellowship|41.4774|-90.5097|nondenom|1535 36th Ave|Moline|IL|61265|(309) 797-7001|http://www.gracebiblemoline.org/
 w1328856528|Pine Mills German Methodist Episcopal Church|41.4809|-90.8820|methodist|3507 180th Street|Muscatine|IA|52761||https://www.oldstonechurch.us/?page_id=6
-w1349086576|Elwood Methodist Church|41.9934|-90.7376|methodist|1838 127th Street|Maquoketa|IA
-w1382962709|That Church|41.8241|-90.2134|lutheran|2315 Wallace Street|Clinton|IA|52732||https://www.that-church.life/
-w1507504151|Saint Peters Church|41.4291|-90.2501|||Geneseo|IL
-w1507583051|Geneseo Evangelical Free Church|41.4659|-90.1431||North Chicago Street|Geneseo|IL
-w1522041479|Grace Baptist Church|41.4693|-90.4641|baptist||Coal Valley|IL
-w1544368912|Hope Church|41.5819|-90.4620||5019 Hopewell Avenue|Bettendorf|IA|52722
-w1545501332|Grace Korean Church Assembly of God|41.4923|-90.4676|pentecostal|4815 21st Avenue A|Moline|IL|61265|||||ko
-w1560048926|Saint Johns Church|41.4263|-90.2612|lutheran||Geneseo|IL
-w1582033098|Saint John Vianney Catholic Church|41.2963|-90.1985|catholic||Cambridge|IL
-w160505855|Saint Andrews Catholic Church|41.5142|-90.7697|catholic||Blue Grass|IA
-w191943839|Saint Mary's Catholic Church|41.5087|-90.5689|catholic||Rock Island|IL
-w202446716|Sacred Heart Catholic Church|41.5076|-90.5605|catholic|2810 5th Avenue|Rock Island|IL|61201
-w251555646|The Sanctuary|41.4765|-90.4101|||Carbon Cliff|IL
+w1349086576|Elwood Methodist Church|41.9934|-90.7376|methodist|1838 127th Street|Maquoketa|IA|52254|(563) 678-2727|http://umc.org
+w1382962709|That Church|41.8241|-90.2134|lutheran|2315 Wallace Street|Clinton|IA|52732|(563) 293-1754|https://www.that-church.life/
+w1507504151|Saint Peters Church|41.4291|-90.2501||19246 E 950th St|Geneseo|IL|61254|(309) 944-3978
+w1507583051|Geneseo Evangelical Free Church|41.4659|-90.1431||North Chicago Street|Geneseo|IL|61254|(309) 944-4667|http://www.gefc.org/
+w1522041479|Grace Baptist Church|41.4693|-90.4641|baptist|4417 53rd St|Coal Valley|IL|61265|(309) 736-7672|http://www.youtube.com/@gracebaptistqc
+w1544368912|Hope Church|41.5819|-90.4620||5019 Hopewell Avenue|Bettendorf|IA|52722|(563) 355-2249|http://www.myhopechurch.com/
+w1545501332|Grace Korean Church Assembly of God|41.4923|-90.4676|pentecostal|4815 21st Avenue A|Moline|IL|61265|(309) 764-3550|https://www.youtube.com/channel/UCvL11DdN0Mq_WeLOf1ThlKg|||ko
+w1560048926|Saint Johns Church|41.4263|-90.2612|lutheran|8948 N 1900th Ave|Geneseo|IL|61254|(309) 949-2516|https://www.stjohnsgeneseo.org/
+w1582033098|Saint John Vianney Catholic Church|41.2963|-90.1985|catholic|313 S West St|Cambridge|IL|61238|(309) 937-3304|http://www.threestjohns.com
+w160505855|Saint Andrews Catholic Church|41.5142|-90.7697|catholic|333 W Lotte St|Blue Grass|IA|52726|(563) 381-1363|http://standrewbluegrass.org/
+w191943839|Saint Mary's Catholic Church|41.5087|-90.5689|catholic|2208 4th Ave|Rock Island|IL|61201|(309) 788-3322|http://www.stmaryri.com/
+w202446716|Sacred Heart Catholic Church|41.5076|-90.5605|catholic|2810 5th Avenue|Rock Island|IL|61201|(309) 794-0660|http://www.sacredheartri.com/
+w251555646|The Sanctuary|41.4765|-90.4101||1501 John Deere Pkwy|Carbon Cliff|IL|61282|(309) 792-0414|https://www.thesanctuaryqc.com/
 w257027671|Community Bible Fellowship|41.2006|-90.7367|nondenom|1109 Southeast 3rd Street|Aledo|IL|61231|(309) 582-7406|http://www.cbfaledo.org/
-w272643439|Sante Anne Catholic Church|41.5135|-90.4482|catholic||East Moline|IL
-w282594653|Fairfield Church|41.6351|-90.2962|||Le Claire|IL
-w283861515|Bethel Church|41.6277|-90.2438|||Le Claire|IL
-w283861966|First United Methodist Church|41.6154|-90.3152|methodist||Port Byron|IL
-w301421413|Korean United Methodist Church|41.5318|-90.5013|methodist||Bettendorf|IA||||||ko
+w272643439|Sante Anne Catholic Church|41.5135|-90.4482|catholic|555 18th Ave|East Moline|IL|61244|(309) 755-5071|http://www.olgparish.com/
+w282594653|Fairfield Church|41.6351|-90.2962|methodist|23505 115th Ave N|Le Claire|IL|61275|(309) 507-3336|http://www.FairfieldUMC.org/
+w283861515|Bethel Church|41.6277|-90.2438|baptist|27308 108th Ave N|Le Claire|IL|61275|(309) 523-3352
+w283861966|First United Methodist Church|41.6154|-90.3152|methodist|9412 228th St N|Port Byron|IL|61275|(309) 848-4050|http://www.umc.org
+w301421413|Korean United Methodist Church|41.5318|-90.5013|methodist|2200 Central Ave|Bettendorf|IA|52722|(563) 359-4227|http://www.quadcities.com/|||ko
 w301422332|Bettendorf Church of the Nazarene|41.5321|-90.5053|nazarene||Bettendorf|IA
-w341905274|Pentecostal Church of God|41.5328|-90.5790|pentecostal||Davenport|IA
-w341907421|Mount Olive Church|41.5306|-90.5788|||Davenport|IA
-w342645850|Coram Deo Bible Church|41.5763|-90.5197|nondenom||Bettendorf|IA
-w342660179|Grace Lutheran Church|41.5412|-90.5584|lutheran||Davenport|IA
-w342664507|Bettendorf Apostolic Church|41.5294|-90.5007|pentecostal||Bettendorf|IA
+w341905274|Pentecostal Church of God|41.5328|-90.5790|pentecostal|1234 N Ripley St|Davenport|IA|52803|(563) 322-1234|https://www.hilltoplearningacademy.com/
+w341907421|Mount Olive Church|41.5306|-90.5788|pentecostal|1020 N Ripley St|Davenport|IA|52803|(563) 323-9882|https://mt-olive-church-of-god-in-christ-ia.hub.biz/
+w342645850|Coram Deo Bible Church|41.5763|-90.5197|nondenom|3800 E 53rd St|Bettendorf|IA|52807|(563) 359-5333|http://www.harvestdavenport.org
+w342660179|Grace Lutheran Church|41.5412|-90.5584|lutheran|1140 E High St|Davenport|IA|52803|(563) 322-0769|http://gracewelcomesyou.org/
+w342664507|Bettendorf Apostolic Church|41.5294|-90.5007|pentecostal|800 23rd St|Bettendorf|IA|52722|(563) 355-8257|https://onrealm.org/BettendorfApost/give/now
 w342666163|Saint John Vianney Church|41.5634|-90.4964|catholic|4097 18th Street|Bettendorf|IA|52722|(563) 332-7910|https://www.stjohnvianneybettendorf.org/
-w343141728|First Baptist Church|41.5519|-90.4811|baptist|3593 Middle Road|Bettendorf|IA|52722
-w343142630|Harmony Hills Baptist Church|41.5610|-90.5083|baptist||Bettendorf|IA
-w343603553|Riverside Church a Community of Hope|41.5741|-90.5781||415 West 53rd Street|Davenport|IA|52806|||Su 09:30
-w389312115|St. David's Anglican Church|41.6001|-90.9082|episcopal|801 5th Street|Durant|IA|52747||https://stdavidsdurant.info/
-w431065478|Countryside Christian Church|41.5585|-90.2894||3817 230th Street North|Port Byron|IL|61275||https://www.countrysidecc.org/
-w435653817|Saint Malachys Roman Catholic Church|41.4626|-90.1467|catholic|595 East Ogden Avenue|Geneseo|IL|61254||https://www.saintmalachy.org/
-w435978706|Bethel Christian Reformed Church|41.8726|-90.1538|reformed|1208 3rd Avenue|Fulton|IL|61252
-w437154700|First Christian Reformed Church|41.8631|-90.1610|reformed|801 15th Avenue|Fulton|IL|61252
-w437154701|First Reformed Church|41.8626|-90.1641|reformed|510 15th Avenue|Fulton|IL|61252
+w343141728|First Baptist Church|41.5519|-90.4811|baptist|3593 Middle Road|Bettendorf|IA|52722|(563) 355-6200|http://www.fbcbettendorf.org/
+w343142630|Harmony Hills Baptist Church|41.5610|-90.5083|baptist|1642 Tanglefoot Ln|Bettendorf|IA|52722|(563) 355-0980|http://www.hopebettendorf.com/
+w343603553|Riverside Church a Community of Hope|41.5741|-90.5781||415 West 53rd Street|Davenport|IA|52806|(563) 289-7712|http://onechurchqc.org/|Su 09:30
+w389312115|St. David's Anglican Church|41.6001|-90.9082|episcopal|801 5th Street|Durant|IA|52747|(309) 798-8376|https://stdavidsdurant.info/
+w431065478|Countryside Christian Church|41.5585|-90.2894||3817 230th Street North|Port Byron|IL|61275|(309) 523-2834|https://www.countrysidecc.org/
+w435653817|Saint Malachys Roman Catholic Church|41.4626|-90.1467|catholic|595 East Ogden Avenue|Geneseo|IL|61254|(309) 944-2250|https://www.saintmalachy.org/
+w435978706|Bethel Christian Reformed Church|41.8726|-90.1538|reformed|1208 3rd Avenue|Fulton|IL|61252|(815) 589-2501|https://www.youtube.com/@bethel-fultoncrc4570
+w437154700|First Christian Reformed Church|41.8631|-90.1610|reformed|801 15th Avenue|Fulton|IL|61252|(815) 589-3790|http://fultonfirstcrc.com/
+w437154701|First Reformed Church|41.8626|-90.1641|reformed|510 15th Avenue|Fulton|IL|61252|(815) 589-2203|https://firstrcafulton.org/
 w437154702|Fulton Assembly of God Church|41.8674|-90.1632|pentecostal|601 10th Avenue|Fulton|IL|61252
-w437154703|Fulton Presbyterian Church|41.8774|-90.1583|presbyterian|311 North 9th Street|Fulton|IL|61252
-w437154704|Gateway Faith Fellowship|41.8666|-90.1621||701 11th Avenue|Fulton|IL|61252
-w437154705|Immaculate Conception Church|41.8657|-90.1617|catholic|703 12th Avenue|Fulton|IL|61252
-w437154706|CrossView Church|41.8640|-90.1619||703 14th Avenue|Fulton|IL|61252||https://wearecrossview.com/
-w437231724|Jesus Christ Prince of Peace Catholic Church|41.8650|-90.2137|catholic|1105 Lametta Wynn Drive|Clinton|IA|52732
-w437268502|Clinton Church of Christ|41.8469|-90.2168|churchofchrist|210 North 13th Street|Clinton|IA|52732||https://clintonchurchofchrist.com/
-w457772875|Albany United Methodist Church|41.7868|-90.2190|methodist|502 1st Avenue|Albany|IL|61230||https://www.umcalbanyil.com
+w437154703|Fulton Presbyterian Church|41.8774|-90.1583|presbyterian|311 North 9th Street|Fulton|IL|61252|(815) 589-3580|http://www.fultonpreschurch.org/
+w437154704|Gateway Faith Fellowship|41.8666|-90.1621||701 11th Avenue|Fulton|IL|61252|(815) 589-4283|http://www.gatewayfaithfellowship.com
+w437154705|Immaculate Conception Church|41.8657|-90.1617|catholic|703 12th Avenue|Fulton|IL|61252|(815) 589-3542|http://www.icspchurches.org
+w437154706|CrossView Church|41.8640|-90.1619||703 14th Avenue|Fulton|IL|61252|(815) 589-3425|https://wearecrossview.com/
+w437231724|Jesus Christ Prince of Peace Catholic Church|41.8650|-90.2137|catholic|1105 Lametta Wynn Drive|Clinton|IA|52732|(563) 242-3311|http://www.jcpop.org/
+w437268502|Clinton Church of Christ|41.8469|-90.2168|churchofchrist|210 North 13th Street|Clinton|IA|52732|(563) 242-1806|https://clintonchurchofchrist.com/
+w457772875|Albany United Methodist Church|41.7868|-90.2190|methodist|502 1st Avenue|Albany|IL|61230|(309) 887-4781|https://www.umcalbanyil.com
 w464918501|Christ Apostolic Church|41.5254|-90.5913|pentecostal||Davenport|IA
 w48946984|Zion Evangelical Lutheran Church|41.8432|-90.1952|lutheran|439 3rd Avenue South|Clinton|IA|52732|(563) 242-7391|https://zionlutheranclinton.org/
-w539212696|First United Presbyterian Church|41.8415|-90.1939|presbyterian|400 5th Avenue South|Clinton|IA|52732||https://www.1upc.org/
-w544438798|Coal Valley Baptist;Coal Valley Baptist Church|41.4442|-90.4618|baptist||Coal Valley|IL
-w544438799|Saint Maria Goretti Catholic Church|41.4294|-90.4581|catholic||Coal Valley|IL
-w553137298|St. Anthony's Catholic Church|41.5241|-90.5751|catholic||Davenport|IA
-w577722381|Fenton United Methodist Church|41.7289|-90.0290|methodist|10019 Main Street|Fenton|IL|61251
-w586007293|Saint Peter Catholic Church|41.4586|-90.7222|catholic||Buffalo|IA
+w539212696|First United Presbyterian Church|41.8415|-90.1939|presbyterian|400 5th Avenue South|Clinton|IA|52732|(563) 243-1142|https://www.1upc.org/
+w544438798|Coal Valley Baptist;Coal Valley Baptist Church|41.4442|-90.4618|baptist|706 1st St|Coal Valley|IL|61240|(309) 799-7897|http://www.newhopecv.com/
+w544438799|Saint Maria Goretti Catholic Church|41.4294|-90.4581|catholic|220 E 22nd Ave|Coal Valley|IL|61240|(309) 799-3414|http://www.smgcv.org
+w553137298|St. Anthony's Catholic Church|41.5241|-90.5751|catholic|417 N Main St|Davenport|IA|52801|(563) 322-3303|http://www.stanthonysdavenportiowa.org/
+w577722381|Fenton United Methodist Church|41.7289|-90.0290|methodist|10019 Main Street|Fenton|IL|61251|(815) 858-6180|http://www.umc.org
+w586007293|Saint Peter Catholic Church|41.4586|-90.7222|catholic|406 4th St|Buffalo|IA|52728|(563) 381-2265
 w586007294|Calvary Lutheran Church|41.4589|-90.7216|lutheran||Buffalo|IA
-w589103998|Bettendorf Christian Church|41.5576|-90.4780|||Bettendorf|IA
-w592750955|Calvary Baptist Church|41.4821|-90.4586|baptist||Moline|IL
-w592750956|Christ the King Catholic Church|41.4810|-90.4588|catholic||Moline|IL
-w592750959|Assumption Greek Orthodox Church|41.4813|-90.4563|orthodox|4900 Kennedy Drive|East Moline|IL||(309) 792-2912|https://www.assumptionem.org/
+w589103998|Bettendorf Christian Church|41.5576|-90.4780||3487 Towne Pointe Dr|Bettendorf|IA|52722|(563) 355-0124|http://www.bettendorfchristian.org
+w592750955|Calvary Baptist Church|41.4821|-90.4586|baptist|3004 56th St|Moline|IL|61265|(309) 762-6578|http://sbc.net/
+w592750956|Christ the King Catholic Church|41.4810|-90.4588|catholic|3209 60th St|Moline|IL|61265|(309) 762-4634|http://www.christthekingmoline.org/
+w592750959|Assumption Greek Orthodox Church|41.4813|-90.4563|orthodox|4900 Kennedy Drive|East Moline|IL|61244|(309) 792-2912|https://www.assumptionem.org/
 w642038776|Saint John's Catholic Church|41.1674|-90.0393|catholic||Galva|IL
-w642038801|First Baptist Church of Galva|41.1682|-90.0468|baptist||Galva|IL
-w642038807|First Congregational Church|41.1682|-90.0455|ucc||Galva|IL
-w642038808|First United Methodist Church|41.1683|-90.0451|methodist||Galva|IL
-w642065899|Messiah Lutheran Church|41.1630|-90.0468|lutheran||Galva|IL
+w642038801|First Baptist Church of Galva|41.1682|-90.0468|baptist|211 NW 4th Ave|Galva|IL|61434|(309) 932-2713|https://give.tithe.ly/
+w642038807|First Congregational Church|41.1682|-90.0455|ucc|211 NW 3rd Ave|Galva|IL|61434|(309) 932-3733|http://www.ucc.org
+w642038808|First United Methodist Church|41.1683|-90.0451|methodist|214 NW 2nd Ave|Galva|IL|61434|(309) 932-2460
+w642065899|Messiah Lutheran Church|41.1630|-90.0468|lutheran|317 SW 3rd St|Galva|IL|61434|(309) 932-3346|https://www.messiahlutherangalva.com/
 w659998930|Clinton Seventh-day Adventist Church|41.8700|-90.1855|adventist|2035 North 5th Street|Clinton|IA|52732|(563) 242-1272|https://clintonia.adventistchurch.org/
 w659998933|First Baptist Church|41.8690|-90.1847|baptist|2020 North 3rd Street|Clinton|IA|52732|(563) 242-0811|http://clintonfbc.publishpath.com/
 w667784186|Journey Church|41.8600|-90.2098||1010 13th Avenue North|Clinton|IA|52732||https://www.journeyclinton.org/
-w667868050|Church of the Open Door|41.8602|-90.1989||816 13th Avenue North|Clinton|IA|52732||http://www.cotod.church/
-w667870639|Trinity United Methodist Church|41.8588|-90.2242|methodist||Clinton|IA
-w675740728|Third Missionary Baptist Church|41.5342|-90.5764|baptist||Davenport|IA
-w676065356|River of Life Church|41.5894|-90.4647||4855 Forest Grove Road|Bettendorf|IA|52722
-w676085599|Gospel Mission Temple of Davenport|41.5721|-90.6114||5074 North Pine Street|Davenport|IA|52806
+w667868050|Church of the Open Door|41.8602|-90.1989||816 13th Avenue North|Clinton|IA|52732|(563) 242-0968|http://www.cotod.church/
+w667870639|Trinity United Methodist Church|41.8588|-90.2242|methodist|1605 13th Ave N|Clinton|IA|52732|(563) 242-1439|http://umc.org/
+w675740728|Third Missionary Baptist Church|41.5342|-90.5764|baptist|222 W 14th St|Davenport|IA|52803|(563) 324-2919|http://thirdmissionarybaptistchurch1.placeweb.site
+w676065356|River of Life Church|41.5894|-90.4647||4855 Forest Grove Road|Bettendorf|IA|52722|(563) 332-9154|http://rolc.org
+w676085599|Gospel Mission Temple of Davenport|41.5721|-90.6114||5074 North Pine Street|Davenport|IA|52806|(563) 388-9081
 w676087445|Risen Christ Lutheran Church|41.5829|-90.5966|lutheran|6021 Northwest Boulevard|Davenport|IA|52806|(563) 386-2342|https://www.rclcqc.org/|Sa 17:30; Su 08:00,10:30
 w676684923|Sacred Heart Cathedral|41.5302|-90.5688|catholic|422 East 10th Street|Davenport|IA|52803|(563) 324-3257|https://www.shcdavenport.org/
-w679625377|Gloria Dei Lutheran Church|41.6033|-90.9145|lutheran||Durant|IA
-w679625649|Saint Pauls Episcopal Church|41.5985|-90.9127|episcopal||Durant|IA
-w680358373|First Church of the Nazarene|41.5306|-90.6248|nazarene||Davenport|IA
-w680358376|Berean Baptist Churc|41.5325|-90.6221|baptist||Davenport|IA
+w679625377|Gloria Dei Lutheran Church|41.6033|-90.9145|lutheran|606 4th Ave|Durant|IA|52747|(563) 785-4936|https://www.gloriadeiwichita.com
+w679625649|Saint Pauls Episcopal Church|41.5985|-90.9127|episcopal|206 6th Ave|Durant|IA|52747|(563) 785-6228|http://www.stpaulsdurant.org
+w680358373|First Church of the Nazarene|41.5306|-90.6248|nazarene|1010 N Clark St|Davenport|IA|52804|(563) 386-4688|http://www.nazarene.org/
+w680358376|Berean Baptist Churc|41.5325|-90.6221|baptist|3103 W 13th St|Davenport|IA|52804|(563) 386-4398|http://www.bereanbaptistdavenport.com/
 w680387419|Stockton Baptist Church|41.5906|-90.8597|baptist||Stockton|IA
-w696547867|First Church of the Nazarene|41.4803|-90.5468|nazarene|2921 38th Street|Rock Island|IL|61201
-w697569498|Park View Lutheran Church|41.6943|-90.5466|lutheran||Park View|IA
+w696547867|First Church of the Nazarene|41.4803|-90.5468|nazarene|2921 38th Street|Rock Island|IL|61201|(309) 786-8232|http://www.rinaz.com/
+w697569498|Park View Lutheran Church|41.6943|-90.5466|lutheran|14 Grove Rd|Park View|IA|52748|(563) 285-9035|https://youtube.com/@parkviewlutheranchurch6624
 w697569529|New Hope United Methodist Church|41.6931|-90.5450|methodist||Park View|IA
-w698707156|High Point Bible Chapel|41.5867|-90.6121|||Davenport|IA
-w698707959|First Bible Missionary Church|41.5862|-90.6104|||Davenport|IA
-w698708179|Friends Church|41.5927|-90.6042|quaker||Davenport|IA
+w698707156|High Point Bible Chapel|41.5867|-90.6121||2600 W 63rd St|Davenport|IA|52806|(563) 391-3122
+w698707959|First Bible Missionary Church|41.5862|-90.6104||6310 N Pine St|Davenport|IA|52806|(563) 326-4905
+w698708179|Friends Church|41.5927|-90.6042|quaker||Davenport|IA|52806|(563) 391-8077
 w698708554|Vietnamese Evangelical Church|41.5906|-90.6096|||Davenport|IA||||||vi
 w698975784|Living Church of Jesus Christ|41.6530|-90.5888|||Eldridge|IA
-w698976049|Eldridge United Methodist Church|41.6488|-90.5843|methodist||Eldridge|IA
-w698976673|Faith Lutheran Church|41.6552|-90.5896|lutheran||Eldridge|IA
-w698977717|Cornerstone Baptist Church|41.6542|-90.5740|baptist||Eldridge|IA
+w698976049|Eldridge United Methodist Church|41.6488|-90.5843|methodist|604 S 2nd St|Eldridge|IA|52748|(563) 285-4314|http://www.eldridgeumc.org/
+w698976673|Faith Lutheran Church|41.6552|-90.5896|lutheran|500 W Le Claire Rd|Eldridge|IA|52748|(563) 285-4501|http://faithlutheraneldridge.com/
+w698977717|Cornerstone Baptist Church|41.6542|-90.5740|baptist|775 E Le Claire Rd|Eldridge|IA|52748|(563) 285-8080|https://open.spotify.com/artist/7CUCZI45Dzn9n1wk3yN2mq
 w700241180|Homewood Evangelical Free Church|41.4796|-90.4581||3303 60th Street|Moline|IL|61265|(309) 797-2000|https://www.homewoodefc.org|Su 10:30
 w700442244|Lutheran East Side Mission|41.5277|-90.5612|lutheran|805 Tremont Avenue|Davenport|IA|52803|(563) 323-6812|https://lcmside.org/district-ministries/lutheran-east-side-mission/|Su 11:30
 w700558138|Immanuel Lutheran Church|41.5096|-90.6324|lutheran|3834 Rockingham Road|Davenport|IA|52802|(563) 324-6431|https://www.immanueldavenport.org/|Su 09:00
@@ -329,157 +541,157 @@ w700571039|Immanuel Lutheran Church|41.8259|-90.6481|lutheran|706 Smith Street|G
 w705287967|Immanuel Lutheran Church|41.9601|-90.4643|lutheran|235 1st Street|Charlotte|IA|52731|(563) 677-2756|http://www.immlutherancharlotte.org
 w705290801|St John Lutheran Church|41.8742|-90.1853|lutheran|416 Main Avenue|Clinton|IA|52732|(563) 242-5588|http://stjohn-clinton-ia.org|Su 07:45; 10:15
 w705882468|Trinity Lutheran Church|41.8416|-90.2012|lutheran|656 South 7th Street|Clinton|IA|52732|(563) 242-5328|https://www.trinitylutheranclinton.org/|Su 08:00
-w707191672|First Baptist Church|41.4481|-90.1381|baptist||Geneseo|IL
-w707227573|First Presbyterian Church|41.4509|-90.1543|presbyterian||Geneseo|IL
+w707191672|First Baptist Church|41.4481|-90.1381|baptist|15300 Ford Rd|Geneseo|IL|61254|(309) 944-3735|http://www.firstbaptistgeneseo.com/home.html
+w707227573|First Presbyterian Church|41.4509|-90.1543|presbyterian|133 E North St|Geneseo|IL|61254|(309) 944-5189
 w707228000|Concordia Lutheran Church|41.4502|-90.1535|lutheran||Geneseo|IL
-w707245106|First Lutheran Church|41.4475|-90.1551|lutheran|East Main Street|Geneseo|IL|61254
-w707248972|New Life Fellowship - Geneseo Campus|41.4607|-90.1696|||Geneseo|IL
-w707248973|Church of Christ|41.4617|-90.1691|churchofchrist||Geneseo|IL
-w707265911|Kingswood Church|41.4561|-90.1553|methodist|300 North State Street|Geneseo|IL|61254
-w707266380|Grace United Methodist Church|41.4568|-90.1567|methodist||Geneseo|IL
-w712661077|Trinity Episcopal Church|41.5065|-90.5738|episcopal||Rock Island|IL
-w742352126|Faith Lutheran Church|41.9812|-90.2529|lutheran|1364 Washington Street|Andover|IA|52701||https://flcandoveria.com/
-w745007888|All Saints Lutheran Church|41.5726|-90.5425|lutheran||Bettendorf|IA
-w745008195|Legacy Baptist Church|41.5700|-90.5407|baptist||Bettendorf|IA
+w707245106|First Lutheran Church|41.4475|-90.1551|lutheran|East Main Street|Geneseo|IL|61254|(309) 944-3196|http://www.firstgeneseo.org/
+w707248972|New Life Fellowship - Geneseo Campus|41.4607|-90.1696||807 W Elk St|Geneseo|IL|61254|(309) 762-7314|http://www.newlifeqca.org/geneseo
+w707248973|Church of Christ|41.4617|-90.1691|churchofchrist|13681 N 2150th Ave|Geneseo|IL|61254|(309) 944-3006|http://www.geneseochurchofchrist.com
+w707265911|Kingswood Church|41.4561|-90.1553|methodist|300 North State Street|Geneseo|IL|61254|(309) 944-2793|http://www.kingswoodgeneseo.org/
+w707266380|Grace United Methodist Church|41.4568|-90.1567|methodist|318 N Center St|Geneseo|IL|61254|(309) 944-4208|http://www.geneseograce.org/
+w712661077|Trinity Episcopal Church|41.5065|-90.5738|episcopal|1818 6th Ave|Rock Island|IL|61201|(309) 798-6854|http://trinityanglicanri.com/
+w742352126|Faith Lutheran Church|41.9812|-90.2529|lutheran|1364 Washington Street|Andover|IA|52701|(563) 682-7629|https://flcandoveria.com/
+w745007888|All Saints Lutheran Church|41.5726|-90.5425|lutheran|5002 Jersey Ridge Rd|Bettendorf|IA|52807|(563) 359-9516|http://www.allsaintsdavenport.org/
+w745008195|Legacy Baptist Church|41.5700|-90.5407|baptist|4823 Jersey Ridge Rd|Bettendorf|IA|52807|(563) 359-9494|http://www.gotolegacy.org/
 w745322217|Faith United Methodist Church|41.5421|-90.6243|methodist||Davenport|IA
-w755315689|Redeemer Evangelical Lutheran Church|41.5599|-90.5164|lutheran||Bettendorf|IA
-w755318820|Bettendorf Presbyterian Church|41.5427|-90.5164|presbyterian||Bettendorf|IA
-w755319247|Heritage Wesleyan Church|41.5485|-90.4957|methodist||Bettendorf|IA
-w755319421|Cross Point Church/Community of Joy Church|41.5536|-90.5132|||Bettendorf|IA
-w755319941|Saint Peters Episcopal Church|41.5472|-90.4997|episcopal||Bettendorf|IA
-w755320727|Christ Family Reformed Church|41.5680|-90.5164|reformed||Bettendorf|IA
-w755320934|First Assembly of God Church|41.5412|-90.5066|pentecostal||Bettendorf|IA
+w755315689|Redeemer Evangelical Lutheran Church|41.5599|-90.5164|lutheran|1107 Tanglefoot Ln|Bettendorf|IA|52722|(563) 355-8909|https://redeemerbett.org/
+w755318820|Bettendorf Presbyterian Church|41.5427|-90.5164|presbyterian|1200 Middle Rd|Bettendorf|IA|52722|(563) 355-6494|http://www.bettpres.org/
+w755319247|Heritage Wesleyan Church|41.5485|-90.4957|methodist|2700 Middle Rd|Bettendorf|IA|52722|(309) 788-2030|http://www.heritageqc.com
+w755319421|Cross Point Church/Community of Joy Church|41.5536|-90.5132||1330 Spruce Hills Dr|Bettendorf|IA|52722|(563) 322-8691|http://www.qccrosspoint.org
+w755319941|Saint Peters Episcopal Church|41.5472|-90.4997|episcopal|2400 Middle Rd|Bettendorf|IA|52722|(563) 355-4640|http://www.saintpetersbettendorf.org/
+w755320727|Christ Family Reformed Church|41.5680|-90.5164|reformed|4601 Utica Ridge Rd|Bettendorf|IA|52807|(563) 359-3765|https://www.youtube.com/@christsfamilychurch7533
+w755320934|First Assembly of God Church|41.5412|-90.5066|pentecostal|1811 18th St|Bettendorf|IA|52722|(563) 355-2249|http://www.bettag.org
 w757104570|Saint Andrews Church|41.5397|-90.5400|||Bettendorf|IA
 w757104593|First Church of Christ|41.5575|-90.5335|churchofchrist||Bettendorf|IA
-w757105550|Gethsemane Church|41.5536|-90.5403|||Bettendorf|IA
-w757106535|Northside Church of Christ|41.5532|-90.5276|churchofchrist||Bettendorf|IA
-w757998132|Progressive Church|41.5326|-90.5562|baptist||Davenport|IA
+w757105550|Gethsemane Church|41.5536|-90.5403|lutheran|2410 E 32nd St|Bettendorf|IA|52807|(563) 359-0144|http://www.gethsemanedavenport.org/
+w757106535|Northside Church of Christ|41.5532|-90.5276|churchofchrist|3143 E Kimberly Rd|Bettendorf|IA|52807|(901) 359-1987|http://www.davenportchurch.org/
+w757998132|Progressive Church|41.5326|-90.5562|baptist|1302 E 12th St|Davenport|IA|52803|(563) 322-0151|http://progressivebaptistqc.com/
 w758385703|Davenport Church of Christ|41.5352|-90.5911|churchofchrist||Davenport|IA
-w758386729|Bethel Church|41.5308|-90.5783|||Davenport|IA
-w758722911|First Christian Church|41.5354|-90.5676|disciples||Davenport|IA
-w758723472|First Presbyterian Church|41.5366|-90.5701|presbyterian||Davenport|IA
+w758386729|Bethel Church|41.5308|-90.5783|methodist|323 W 11th St|Davenport|IA|52803|(563) 322-6622
+w758722911|First Christian Church|41.5354|-90.5676|disciples|510 E 15th St|Davenport|IA|52803|(563) 322-0929|http://www.firstchristianchurchdavenport.org
+w758723472|First Presbyterian Church|41.5366|-90.5701|presbyterian|1702 Iowa St|Davenport|IA|52803|(563) 326-1691|http://www.fpcdavenport.org/
 w758723758|Pentecostal Apostolic Faith Church|41.5266|-90.5645|pentecostal||Davenport|IA
-w758724922|First Baptist Church|41.5344|-90.5722|baptist||Davenport|IA
-w758725179|Saint Pauls Church|41.5431|-90.5617|||Davenport|IA
-w758725381|Harvest Time Family Worship|41.5364|-90.5653|||Davenport|IA
-w758725812|Trinity Episcopal Cathedral|41.5313|-90.5750|presbyterian||Davenport|IA
-w758725861|Saint Paul Lutheran Church of Davenport|41.5413|-90.5748|lutheran||Davenport|IA
-w75948579|Saint Irenaeus Catholic Church|41.8781|-90.1773|catholic||Fulton|IA
-w759847423|Zion Lutheran Church|41.5281|-90.5915|lutheran||Davenport|IA
+w758724922|First Baptist Church|41.5344|-90.5722|baptist|1401 N Perry St|Davenport|IA|52803|(563) 323-2765|http://www.fbc-davenport.org/
+w758725179|Saint Pauls Church|41.5431|-90.5617|catholic|916 E Rusholme St|Davenport|IA|52803|(563) 322-7994|http://www.saintpaulcatholic.org/
+w758725381|Harvest Time Family Worship|41.5364|-90.5653|pentecostal|636 Kirkwood Blvd|Davenport|IA|52803|(563) 322-1575|https://harvest-time-family-worship-center.hub.biz/
+w758725812|Trinity Episcopal Cathedral|41.5313|-90.5750|presbyterian|121 W 12th St|Davenport|IA|52803|(563) 323-9989|https://qctrinity.org/
+w758725861|Saint Paul Lutheran Church of Davenport|41.5413|-90.5748|lutheran|2136 Brady St|Davenport|IA|52803|(563) 326-3547|https://www.stpaulqc.org/
+w75948579|Saint Irenaeus Catholic Church|41.8781|-90.1773|catholic|2811 N 2nd St|Fulton|IA|52732|(563) 242-3495
+w759847423|Zion Lutheran Church|41.5281|-90.5915|lutheran|1216 W 8th St|Davenport|IA|52802|(563) 322-3533|http://www.ziondavenport.org/
 w759848834|Saint Marys Church|41.5254|-90.5946|catholic||Davenport|IA|52802
-w759849126|Jerusalem Temple Apostolic Church|41.5226|-90.5959|pentecostal||Davenport|IA
-w759849203|Holy Family Church|41.5392|-90.5934|||Davenport|IA
-w759883549|College Avenue Presbyterian Church|41.1979|-90.7498|presbyterian||Aledo|IL
-w764516982|The Vietnamese American New Life Church|41.5378|-90.6489|||Davenport|IA||||||vi
+w759849126|Jerusalem Temple Apostolic Church|41.5226|-90.5959|pentecostal|1440 W 3rd St|Davenport|IA|52802|(563) 505-4459|http://www.jtac93.com/
+w759849203|Holy Family Church|41.5392|-90.5934|catholic|1315 W Pleasant St|Davenport|IA|52804|(563) 322-0901|https://www.youtube.com/@HolyFamilyCatholicChurch-w6v
+w759883549|College Avenue Presbyterian Church|41.1979|-90.7498|presbyterian|501 S College Ave|Aledo|IL|61231|(309) 582-2182|http://www.collegeavenuepresbyterianchurch.org/
+w764516982|The Vietnamese American New Life Church|41.5378|-90.6489|baptist|5127 W Locust St|Davenport|IA|52804|||||vi
 w767987208|Cause Church|41.8642|-90.1641||514 13th Avenue|Fulton|IL|61252|(563) 212-1428
 w768158007|Sycamore Reformed Baptist Church|41.5730|-90.3681|baptist|5323 180th Street North|East Moline|IL|61244|(309) 302-0005|https://sycamorebaptistchurch.com|Su 10:30, 17:00
-w777204356|Temple Baptist Church|41.5555|-90.5696|baptist||Davenport|IA
-w785414401|Trinity Lutheran Church|41.5704|-90.4342|lutheran||Panorama Park|IA
-w785419858|Pleasant View Baptist Church|41.5688|-90.4434|baptist||Panorama Park|IA
+w777204356|Temple Baptist Church|41.5555|-90.5696|baptist|3526 N Brady St|Davenport|IA|52806|(563) 386-0874|https://tbcqc.org/
+w785414401|Trinity Lutheran Church|41.5704|-90.4342|lutheran|18137 Criswell St|Panorama Park|IA|52722|(563) 332-5188|http://trinitylcpv.com/
+w785419858|Pleasant View Baptist Church|41.5688|-90.4434|baptist|6400 Crow Creek Rd|Panorama Park|IA|52722|(563) 332-5233|http://www.pleasantviewbett.com/
 w785660455|Little Wayside Chapel|41.6122|-90.3554|||Le Claire|IA
 w785965145|Our Lady of Lourdes Catholic Church|41.5277|-90.5114|catholic|1506 Brown Street|Bettendorf|IA|52722|(563) 359-0345|https://www.lourdescatholic.com/
 w785965148|Asbury United Methodist Church|41.5280|-90.5066|methodist|1801 Mississippi Boulevard|Bettendorf|IA|52722|(563) 355-5218|http://www.asbury-bett.org/
-w785965150|Riverview Church|41.5299|-90.5078|||Bettendorf|IA
-w785983481|Saint James Church|41.5327|-90.5081|||Bettendorf|IA
-w791101959|Hope Church|41.5979|-90.3521|||Le Claire|IA
+w785965150|Riverview Church|41.5299|-90.5078|baptist|820 18th St|Bettendorf|IA|52722|(309) 281-1855
+w785983481|Saint James Church|41.5327|-90.5081|lutheran|1705 Oak St|Bettendorf|IA|52722|(563) 355-4161|https://linktr.ee/stjamesbett
+w791101959|Hope Church|41.5979|-90.3521||709 Wisconsin St|Le Claire|IA|52753|(563) 289-4650|http://www.hopeforleclaire.com/
 w791117507|Riverside Foursquare Church|41.5998|-90.3439|pentecostal||Le Claire|IA
-w791132879|First Presbyterian Church|41.5962|-90.3586|presbyterian||Le Claire|IA
-w791132881|Le Claire Baptist Church|41.5974|-90.3604|baptist||Le Claire|IA
-w792578600|Saint Alphonsus Church|41.5141|-90.6170|||Rock Island|IA
+w791132879|First Presbyterian Church|41.5962|-90.3586|presbyterian|200 S 12th St|Le Claire|IA|52753|(563) 289-4371|http://fpcleclaire.org/
+w791132881|Le Claire Baptist Church|41.5974|-90.3604|baptist|1326 Wisconsin St|Le Claire|IA|52753|(563) 289-4191|http://www.leclairebaptist.org/
+w792578600|Saint Alphonsus Church|41.5141|-90.6170|catholic|2618 Boies Ave|Rock Island|IA|52802|(563) 322-0987|https://stcarloscloudqc.com/
 w792578602|Grace United Methodist Church|41.5197|-90.6196|methodist||Davenport|IA
-w792583378|Saint Albans Episcopal Church|41.5458|-90.6288|episcopal||Davenport|IA
-w792953830|Hillcrest Church|41.5087|-90.6652|||Rock Island|IA
+w792583378|Saint Albans Episcopal Church|41.5458|-90.6288|episcopal|3510 W Central Park Ave|Davenport|IA|52804|(563) 386-4087|https://www.stalbansdavenport.org/
+w792953830|Hillcrest Church|41.5087|-90.6652|baptist|6317 W River Dr|Rock Island|IA|52802|(563) 326-0945|http://www.hillcrestbaptistalgona.org
 w792973354|El Bethel Assembly of God Church|41.5694|-90.5854|pentecostal||Davenport|IA
-w792980199|Christ United Methodist Church|41.5632|-90.6119|methodist||Davenport|IA
-w793258501|Congregation Humility of Mary|41.5461|-90.5843|||Davenport|IA
-w793347435|Christian Center Church|41.5221|-90.6093|||Davenport|IA
-w793498751|Our Lady of Victory Church|41.5628|-90.6001|catholic||Davenport|IA
-w793498753|Sovereign Grace Church|41.5362|-90.6489|||Davenport|IA
+w792980199|Christ United Methodist Church|41.5632|-90.6119|methodist|2330 W 41st St|Davenport|IA|52806|(563) 391-5488|http://www.christchurchdavenport.org
+w793258501|Congregation Humility of Mary|41.5461|-90.5843||820 W Central Park Ave|Davenport|IA|52804|(563) 323-9466|https://www.chmiowa.org/
+w793347435|Christian Center Church|41.5221|-90.6093||2103 W 3rd St|Davenport|IA|52802|(563) 322-2959|https://christian-center-church-ia.hub.biz/
+w793498751|Our Lady of Victory Church|41.5628|-90.6001|catholic|4105 N Division St|Davenport|IA|52806|(563) 391-4245|https://www.youtube.com/@olvdavenport/streams
+w793498753|Sovereign Grace Church|41.5362|-90.6489|||Davenport|IA||(563) 445-7605|http://www.sovgraceopc.org
 w793498758|New Life Christian Church|41.5304|-90.6486|||Davenport|IA
-w794402268|Grandview Baptist Church|41.5648|-90.5810|baptist||Davenport|IA
+w794402268|Grandview Baptist Church|41.5648|-90.5810|baptist|4316 N Ripley St|Davenport|IA|52806|(563) 391-4308|https://grandviewqc.org/
 w794426833|Grace Brethren Church|41.5613|-90.6235|mennonite||Davenport|IA
-w794856944|Central Church of Christ|41.5704|-90.5889|churchofchrist||Davenport|IA
-w797112176|Crossroads Independent Baptist Church|41.6142|-90.5604|baptist||Eldridge|IA
-w797159862|Blue Grass Presbyterian Church|41.5157|-90.7692|presbyterian||Blue Grass|IA
+w794856944|Central Church of Christ|41.5704|-90.5889|churchofchrist|4900 Northwest Blvd|Davenport|IA|52806|(563) 386-2228|http://www.quadcitychurchofchrist.org/
+w797112176|Crossroads Independent Baptist Church|41.6142|-90.5604|baptist|21141 S Scott Park Rd|Eldridge|IA|52807|(563) 391-1717|http://www.crossroadsqc.org/
+w797159862|Blue Grass Presbyterian Church|41.5157|-90.7692|presbyterian|325 W Lotte St|Blue Grass|IA|52726|(563) 381-2660|http://www.bluegrasspres.org/
 w797162933|United Church|41.6343|-90.4333|||Bettendorf|IA
 w798549420|Long Grove Christian Church|41.6958|-90.5833|||Long Grove|IA
 w813633593|Saint Johns Catholic Church|41.5795|-90.3465|catholic||Rapids City|IL
-w838006936|Messiah Lutheran Church|41.2028|-90.7436|lutheran|509 Northeast 2nd Street|Aledo|IL|61231
-w840199041|Hamlet-Perryton Presbyterian Church|41.3145|-90.7353|presbyterian||Edgington|IL
-w842112952|Our Lady of Guadalupe Church|41.5014|-90.4070|catholic||Silvis|IL
-w842723605|St Aloysius Catholic Church|41.0265|-90.2788|catholic|220 North Depot Street|Wataga|IL|61448|+1-309-344-3161 x1188
+w838006936|Messiah Lutheran Church|41.2028|-90.7436|lutheran|509 Northeast 2nd Street|Aledo|IL|61231|(309) 582-5261|http://messiahaledo.org
+w840199041|Hamlet-Perryton Presbyterian Church|41.3145|-90.7353|presbyterian|1848 170th Ave|Edgington|IL|61279|(309) 372-8200|http://www.pcusa.org
+w842112952|Our Lady of Guadalupe Church|41.5014|-90.4070|catholic|800 17th St|Silvis|IL|61282|(309) 792-3867|http://ourladyofguadalupecatholicchurch14.placeweb.site
+w842723605|St Aloysius Catholic Church|41.0265|-90.2788|catholic|220 North Depot Street|Wataga|IL|61448|+1-309-344-3161 x1188|http://staloysiuschurch.com/
 w842723609|Wataga Congregational Church|41.0241|-90.2774|ucc|105 South Sparta Street|Wataga|IL|61488|(309) 375-6506
-w842723610|Faith Lutheran Church|41.0204|-90.2773|lutheran|405 South Sparta Street|Wataga|IL|61488|(309) 375-6509
-w845753217|Lyons United Methodist Church|41.8697|-90.1812|methodist|2118 North 2nd Street|Clinton|IA|52732
-w845753220|Community Congregational United Church|41.8719|-90.1818|ucc|244 23rd Avenue North|Clinton|IA|52732
-w858885795|Pathway Church|41.5000|-90.4753||4330 12th Avenue|Moline|IL|61265
-w875643141|Riverside United Methodist Church|41.5049|-90.5133|methodist||Moline|IL
-w929754551|Faith Evangelical Free Church|41.4570|-90.5100||6128 Airport Road|Moline|IL|61265
-w955371625|Vineyard Church of Davenport|41.5612|-90.6117|nondenom||Davenport|IA
+w842723610|Faith Lutheran Church|41.0204|-90.2773|lutheran|405 South Sparta Street|Wataga|IL|61488|(309) 375-6509|http://christchurchplano.org
+w845753217|Lyons United Methodist Church|41.8697|-90.1812|methodist|2118 North 2nd Street|Clinton|IA|52732|(815) 441-0906
+w845753220|Community Congregational United Church|41.8719|-90.1818|ucc|244 23rd Avenue North|Clinton|IA|52732|(563) 242-6397|http://www.ucc.org
+w858885795|Pathway Church|41.5000|-90.4753||4330 12th Avenue|Moline|IL|61265|(309) 326-3073|http://www.pathwayqca.church/
+w875643141|Riverside United Methodist Church|41.5049|-90.5133|methodist|712 16th St|Moline|IL|61265|(309) 764-6721|http://www.QCRiverside.com/
+w929754551|Faith Evangelical Free Church|41.4570|-90.5100||6128 Airport Road|Moline|IL|61265|(309) 762-5072|http://faithefcmoline.com
+w955371625|Vineyard Church of Davenport|41.5612|-90.6117|nondenom|2402 W Kimberly Rd|Davenport|IA|52806|(563) 322-3970|https://www.davenportvineyard.org/
 w955371627|New Testament Baptist Church|41.5667|-90.6057|baptist||Davenport|IA
-w955371632|Newcomb Memorial Church|41.5460|-90.6002|||Davenport|IA
-w955371633|Cross Point Baptist Church|41.5458|-90.6265|baptist|3400 West Central Park Ave|Davenport|IA||(563) 265-5035|https://crosspointdavenport.com
+w955371632|Newcomb Memorial Church|41.5460|-90.6002|presbyterian|2619 N Division St|Davenport|IA|52804|(563) 391-7308|http://www.newcombchurch.org/
+w955371633|Cross Point Baptist Church|41.5458|-90.6265|baptist|3400 West Central Park Ave|Davenport|IA|52804|(563) 265-5035|https://crosspointdavenport.com
 w955371634|West Park Church|41.5373|-90.6364|||Davenport|IA
-w955371635|Heritage Free Will Baptist Church|41.5360|-90.6681|baptist||Davenport|IA
-w955371638|Marantha Church of God|41.5089|-90.6316|pentecostal||Rock Island|IA
-w955371639|Christ Chapel|41.5095|-90.6260|||Rock Island|IA
-w955371642|Zion Church|41.5528|-90.3670|||Hampton|IL
-w955371643|Wildwood Baptist Church|41.5498|-90.3532|baptist|18717 Hubbard Road|East Moline|IL|61244
-w955371644|First Assembly of God Church|41.5323|-90.4239|pentecostal||East Moline|IL
+w955371635|Heritage Free Will Baptist Church|41.5360|-90.6681|baptist|1601 N Utah Ave|Davenport|IA|52804|(563) 386-0282
+w955371638|Marantha Church of God|41.5089|-90.6316|pentecostal|3815 Rockingham Rd|Rock Island|IA|52802|(563) 324-8696|https://www.churchofgod.org/
+w955371639|Christ Chapel|41.5095|-90.6260||3414 Rockingham Rd|Rock Island|IA|52802
+w955371642|Zion Church|41.5528|-90.3670|lutheran|17628 Hubbard Rd|Hampton|IL|61244|(309) 496-2186|http://www.zionem.com/
+w955371643|Wildwood Baptist Church|41.5498|-90.3532|baptist|18717 Hubbard Road|East Moline|IL|61244|(309) 496-9397
+w955371644|First Assembly of God Church|41.5323|-90.4239|pentecostal|319 12th St|East Moline|IL|61244|(309) 755-0593
 w955371645|Crossroads Church|41.5136|-90.4592|||East Moline|IL
-w955371646|Immanuel Lutheran Church|41.5142|-90.4508|lutheran||East Moline|IL
+w955371646|Immanuel Lutheran Church|41.5142|-90.4508|lutheran||East Moline|IL|61244|(309) 755-1018|http://www.immanuellutheranchurch.com
 w955371651|Saint Marys Catholic Church|41.5156|-90.4335|catholic||East Moline|IL
 w955371654|Grace United Methodist Church|41.5129|-90.4227|methodist||Silvis|IL
-w955371655|Silvis United Methodist Church|41.5095|-90.4108|methodist||Silvis|IL
-w955371657|Saint Marks Episcopal Church|41.5026|-90.4081|episcopal||Silvis|IL
-w955371658|First Baptist Church|41.5008|-90.4143|baptist||Silvis|IL
-w955371659|Crosstown Baptist Church|41.5016|-90.4237|baptist||Silvis|IL
-w955371664|First Presbyterian Church|41.5069|-90.4422|presbyterian||East Moline|IL
+w955371655|Silvis United Methodist Church|41.5095|-90.4108|methodist|1301 2nd Ave|Silvis|IL|61282|(309) 792-0977|http://umc.org
+w955371657|Saint Marks Episcopal Church|41.5026|-90.4081|episcopal|1550 7th Ave|Silvis|IL|61282|(309) 751-7797|https://stmarkssilvis.com/
+w955371658|First Baptist Church|41.5008|-90.4143|baptist|1101 10th Ave|Silvis|IL|61282|(309) 792-8810|http://www.fbcsilvis.com/
+w955371659|Crosstown Baptist Church|41.5016|-90.4237|baptist|801 3rd St|Silvis|IL|61282|(309) 792-3595|http://www.crosstownbaptistchurch.com/
+w955371664|First Presbyterian Church|41.5069|-90.4422|presbyterian|777 25th Ave|East Moline|IL|61244|(309) 755-1595|http://www.firstpresbyem.com/
 w955371666|First Christian Church|41.4962|-90.4458|disciples||East Moline|IL
-w955371667|First Baptist Church|41.4923|-90.4404|baptist||East Moline|IL
-w955371668|River City Church Latino|41.4892|-90.4396|||East Moline|IL
-w955371670|Grace Bible Missionary Church|41.5029|-90.4562|||East Moline|IL
-w955796849|Saint George Greek Orthodox Church|41.4782|-90.5583|orthodox|2930 31st Avenue|Rock Island|IL||(309) 786-8163|https://www.stgeorgeri.il.goarch.org/
-w955796857|Edgewood Baptist Church|41.4826|-90.5490|baptist||Rock Island|IL
-w955796860|Bethel Assembly of God|41.4718|-90.5489|pentecostal||Milan|IL
-w955796867|New Life Fellowship - Moline Campus|41.4890|-90.5049|||Moline|IL
-w955796879|Faith Walk World Outreach Center|41.4831|-90.4096|pentecostal|Avenue of the Cities|Silvis|IL
-w955796882|Calvary Church|41.4657|-90.4623|||Coal Valley|IL
-w955796885|Unity Church of Christianity|41.4667|-90.4651|||Coal Valley|IL
+w955371667|First Baptist Church|41.4923|-90.4404|baptist|4021 9th 1/2 St|East Moline|IL|61244|(309) 755-2409|http://fbcem.com
+w955371668|River City Church Latino|41.4892|-90.4396||900 Avenue of the Cities|East Moline|IL|61244|(309) 764-5685|http://www.myrcc.church/Latino
+w955371670|Grace Bible Missionary Church|41.5029|-90.4562||266 29th Ave|East Moline|IL|61244|(309) 429-1351
+w955796849|Saint George Greek Orthodox Church|41.4782|-90.5583|orthodox|2930 31st Avenue|Rock Island|IL|61201|(309) 786-8163|https://www.stgeorgeri.il.goarch.org/
+w955796857|Edgewood Baptist Church|41.4826|-90.5490|baptist|2704 38th St|Rock Island|IL|61201|(309) 786-7913|http://www.edgewoodbaptist.net
+w955796860|Bethel Assembly of God|41.4718|-90.5489|pentecostal|3535 38th Ave|Milan|IL|61201|(309) 793-5000|http://www.bethelqc.org/
+w955796867|New Life Fellowship - Moline Campus|41.4890|-90.5049||2345 19th St|Moline|IL|61265|(309) 762-7314|http://newlifeqca.org/missions
+w955796879|Faith Walk World Outreach Center|41.4831|-90.4096|pentecostal|Avenue of the Cities|Silvis|IL|61282|(309) 792-3922|http://www.fwwoc.org/
+w955796882|Calvary Church|41.4657|-90.4623||4700 53rd St|Coal Valley|IL|61265|(309) 762-4166|http://www.calvaryqc.org/
+w955796885|Unity Church of Christianity|41.4667|-90.4651||5102 47th Ave|Coal Valley|IL|61265|(309) 762-1066|http://www.unityqc.org
 w955796895|Saint Paul's Evangelical Lutheran Church|41.4937|-90.5355|lutheran||Moline|IL
-w955796897|Bethel Wesley United Methodist Church|41.5000|-90.5189|methodist||Moline|IL
-w955796901|Trinity Lutheran Church|41.4987|-90.5177|lutheran||Moline|IL
-w955796905|First United Presbyterian|41.5038|-90.5136|presbyterian||Moline|IL
-w955796906|Sacred City Church of Moline|41.4941|-90.5132|||Moline|IL
-w955807669|St Matthew Lutheran Church|41.4407|-90.5686|lutheran|12th Avenue West|Milan|IL|61264
+w955796897|Bethel Wesley United Methodist Church|41.5000|-90.5189|methodist|1201 13th St|Moline|IL|61265|(309) 764-0619|http://www.bethelwesley.org/
+w955796901|Trinity Lutheran Church|41.4987|-90.5177|lutheran|1330 13th St|Moline|IL|61265|(309) 762-3624|https://www.youtube.com/channel/UCt6TBD6L1y26sw-SA_n0HhA
+w955796905|First United Presbyterian|41.5038|-90.5136|presbyterian|801 16th St|Moline|IL|61265|(309) 762-6857|http://www.fupcmoline.org/
+w955796906|Sacred City Church of Moline|41.4941|-90.5132|disciples|1826 16th St|Moline|IL|61265|(309) 553-7475|http://scmoline.com/
+w955807669|St Matthew Lutheran Church|41.4407|-90.5686|lutheran|12th Avenue West|Milan|IL|61264|(309) 787-4295|http://www.stmatthewmilan.org/
 w955807670|Trinity Bible Missionary Church|41.4400|-90.5666||1st Street East|Milan|IL|61264
-w955807671|First Presbyterian Church|41.4351|-90.5688|presbyterian||Milan|IL
+w955807671|First Presbyterian Church|41.4351|-90.5688|presbyterian|1620 1st St W|Milan|IL|61264|(309) 787-4661|http://www.firstpresmilan.org/
 w955807674|New Apostolic Church|41.4294|-90.5937|pentecostal||Milan|IL
-w955807680|First Bible Missionary Church|41.4353|-90.4591|||Coal Valley|IL
-w955807681|First Presbyterian Church|41.4269|-90.4616|presbyterian||Coal Valley|IL
+w955807680|First Bible Missionary Church|41.4353|-90.4591||1611 1st St|Coal Valley|IL|61240|(309) 799-3764|http://firstbiblemissionarychurch.placeweb.site
+w955807681|First Presbyterian Church|41.4269|-90.4616|presbyterian|2431 1st St|Coal Valley|IL|61240|(309) 799-3511|http://cvpres.com/
 w955807683|First Freewill Baptist Church|41.4684|-90.3589|baptist||Colona|IL
 w955807685|Church of God|41.4731|-90.3646|pentecostal||Colona|IL
-w955807696|Grace Community Church of the Nazarene|41.4762|-90.3586|nazarene||Colona|IL
-w955807698|First Baptist Church|41.4790|-90.3585|baptist||Colona|IL
-w955807703|United Church|41.4890|-90.3234|||Cleveland|IL
-w955807704|United Church|41.4743|-90.3200|||Colona|IL
-w955904661|Hope UCC|41.4794|-90.4766|ucc||Moline|IL||||Su 10:00
-w955904720|Cornerstone Christian Fellowship|41.4832|-90.4674|||Moline|IL
-w955904721|Gospel Assembly Church|41.4845|-90.4649|pentecostal||Moline|IL
-w970172604|Faith Lutheran Church|41.8285|-90.7589|lutheran||Calamus|IA
+w955807696|Grace Community Church of the Nazarene|41.4762|-90.3586|nazarene|507 1st St|Colona|IL|61241|(309) 792-3489|http://www.nazarene.org
+w955807698|First Baptist Church|41.4790|-90.3585|baptist|305 1st St|Colona|IL|61241|(309) 865-2512|http://www.colonafbc.org/
+w955807703|United Church|41.4890|-90.3234|methodist|1709 Cleveland Rd|Cleveland|IL|61241|(309) 792-1661|http://www.colonaumc.org/
+w955807704|United Church|41.4743|-90.3200|methodist||Colona|IL|61241|(309) 787-1362|http://www.peopleneedjesus.org/
+w955904661|Hope UCC|41.4794|-90.4766|ucc|3324 41st St|Moline|IL|61265|(309) 762-1419|https://www.hopeuccqc.org/|Su 10:00
+w955904720|Cornerstone Christian Fellowship|41.4832|-90.4674||5106 28th Ave|Moline|IL|61265|(309) 797-9223
+w955904721|Gospel Assembly Church|41.4845|-90.4649|pentecostal|2700 53rd St|Moline|IL|61265|(309) 797-9509|http://www.gospelassemblyfree.com/gac/contact.html
+w970172604|Faith Lutheran Church|41.8285|-90.7589|lutheran|505 2nd St|Calamus|IA|52729|(563) 246-2558|http://www.clparish.org/
 w975247372|Light Mission Pentecostal|41.4516|-90.5691|pentecostal||Milan|IL
-w975247373|Trinity United Methodist|41.4519|-90.5706|methodist||Milan|IL
-w979807933|Heritage Church - Rock Island|41.4660|-90.5405|methodist|4801 44th Street|Rock Island|IL|61201
+w975247373|Trinity United Methodist|41.4519|-90.5706|methodist|300 2nd Ave W|Milan|IL|61264|(303) 839-1493|http://www.umc.org
+w979807933|Heritage Church - Rock Island|41.4660|-90.5405|methodist|4801 44th Street|Rock Island|IL|61201|(309) 788-2030|http://www.heritageqc.com
 w979921227|Immanuel Lutheran Church|41.8369|-90.1955|lutheran|819 South 5th Street|Clinton|IA|52732
-w979921231|Saint Paul Lutheran Church|41.8382|-90.1903|lutheran|715 South 3rd Street|Clinton|IA|52732||http://www.saintpaulclinton.org/
+w979921231|Saint Paul Lutheran Church|41.8382|-90.1903|lutheran|715 South 3rd Street|Clinton|IA|52732|(563) 242-4102|http://www.saintpaulclinton.org/
 w981008658|First Church of Christ, Scientist|41.5047|-90.5696|||Rock Island|IL
-w987412859|Grace City Church|41.5080|-90.5721|||Rock Island|IL
-w987412866|Two Rivers United Methodist Church|41.5074|-90.5738|methodist||Rock Island|IL
-w987412871|Word of Life Christ Center|41.5046|-90.5747|||Rock Island|IL
-w987412877|Calvary Chapel|41.5033|-90.5715|nondenom||Rock Island|IL
-w987412882|Broadway Presbyterian Church|41.5049|-90.5683|presbyterian||Rock Island|IL
-w987412903|Peoples Missionary Baptist|41.5064|-90.5675|baptist||Rock Island|IL
+w987412859|Grace City Church|41.5080|-90.5721||1925 5th Ave|Rock Island|IL|61201|(309) 558-0191|http://www.gracecitylive.net/
+w987412866|Two Rivers United Methodist Church|41.5074|-90.5738|methodist|1820 5th Ave|Rock Island|IL|61201|(309) 788-9384|http://www.tworiversumc.org/
+w987412871|Word of Life Christ Center|41.5046|-90.5747||1804 7th Ave|Rock Island|IL|61201|(309) 786-1100|http://www.wordoflifeqc.com/
+w987412877|Calvary Chapel|41.5033|-90.5715|nondenom|823 20th St|Rock Island|IL|61201|(309) 592-7697|http://www.ebenezerschurch.com
+w987412882|Broadway Presbyterian Church|41.5049|-90.5683|presbyterian|710 23rd St|Rock Island|IL|61201|(309) 786-2631|http://www.broadwayqc.org
+w987412903|Peoples Missionary Baptist|41.5064|-90.5675|baptist|553 23rd St|Rock Island|IL|61201|(309) 788-7697|https://www.sbc.net/
 w987423070|Derrick's Temple Church Of God In Christ|41.5040|-90.5881|pentecostal||Rock Island|IL
 w987715033|Agape Christian Fellowship|41.5035|-90.5663|||Rock Island|IL
-w987839153|South Park Presbyterian Church|41.4959|-90.5567|presbyterian||Rock Island|IL
-w998591304|Grace Fellowship Church of Davenport|41.5655|-90.6378|||Davenport|IA
+w987839153|South Park Presbyterian Church|41.4959|-90.5567|presbyterian|1501 30th St|Rock Island|IL|61201|(309) 786-6466
+w998591304|Grace Fellowship Church of Davenport|41.5655|-90.6378||4227 W Kimberly Rd|Davenport|IA|52806|(563) 323-5720|http://www.gracefellowshipqc.com/

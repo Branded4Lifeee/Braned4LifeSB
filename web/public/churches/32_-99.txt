@@ -1,13 +1,13 @@
 n1339543356|Chapel on the Bosque|32.2230|-98.1989|||Stephenville|TX
 n14318321701|Assembly of Yahweh 7th Day|32.2413|-98.9579||109 County Road 280|Cisco|TX|76471|(254) 643-1534|https://www.halleluyah.org/
 n356698637|Amity Church|32.0478|-98.8987|||Rising Star|TX
-n356699425|Ballew Springs Church|32.8504|-98.0145|||Cool|TX
-n356700050|Bethel Church|32.1043|-98.6412|||De Leon|TX
+n356699425|Ballew Springs Church|32.8504|-98.0145|baptist|Unnamed Road|Cool|TX|76088|(940) 328-0838|https://ballew-springs-baptist-church.hub.biz/
+n356700050|Bethel Church|32.1043|-98.6412||7051 Hwy 2247|De Leon|TX|76444
 n356701725|Cedar Point Church|32.2626|-98.0303|||Stephenville|TX
-n356701732|Cedar Springs Church|32.7544|-98.5226||||TX
+n356701732|Cedar Springs Church|32.7544|-98.5226|methodist|14964 US-180||TX|76475
 n356702516|Community Chapel|32.1099|-98.2234|||Dublin|TX
-n356705512|Fairview Church|32.7201|-98.1217|||Mineral Wells|TX
-n356706971|Green Creek Church|32.1651|-98.3164|||Dublin|TX
+n356705512|Fairview Church|32.7201|-98.1217|baptist|1062 Fairview Rd|Mineral Wells|TX|76067|(940) 325-3024|http://fairviewmw.com/
+n356706971|Green Creek Church|32.1651|-98.3164|methodist|3965 County Road 242|Dublin|TX|76446
 n356708042|Highland Church|32.1665|-98.4575|||De Leon|TX
 n356708072|Highway Church|32.6732|-98.0234|||Millsap|TX
 n356709908|Liberty Church|32.1521|-98.6070|||De Leon|TX
@@ -26,81 +26,220 @@ n356713526|Oak Dale Church|32.2854|-98.2478|||Stephenville|TX
 n356713597|Oak Grove Church|32.7829|-98.6545|||Breckenridge|TX
 n356713964|Oliver Springs Church|32.1961|-98.5821|||De Leon|TX
 n356718814|Pilot Knob Church|32.2618|-98.1134|||Stephenville|TX
-n356719015|Pleasant Hill Church|32.1368|-98.1361|||Stephenville|TX
+n356719015|Pleasant Hill Church|32.1368|-98.1361||200 County Road 504|Stephenville|TX|76401|(254) 485-5535|https://www.cfpleasanthill.org/welcome-to-calvary.html
 n356719028|Pleasant Home Church|32.0272|-98.4535|||Proctor|TX
-n356719106|Pony Creek Church|32.1688|-98.0339|||Stephenville|TX
+n356719106|Pony Creek Church|32.1688|-98.0339|baptist||Stephenville|TX|76433|(254) 968-8001|https://pony-creek-baptist-church.hub.biz/
 n356719302|Provident Church|32.1957|-98.1370|||Stephenville|TX
-n356719796|Rock Bluff Church|32.1360|-98.6442|||De Leon|TX
-n356719802|Rock Creek Church|32.9078|-98.0488|||Mineral Wells|TX
-n356720006|Rocky Point Church|32.2246|-98.1295|||Stephenville|TX
+n356719796|Rock Bluff Church|32.1360|-98.6442||1650 Cr 461 Gorman|De Leon|TX|76444
+n356719802|Rock Creek Church|32.9078|-98.0488|baptist|698 Rock Creek Rd|Mineral Wells|TX|76067|(940) 325-8468
+n356720006|Rocky Point Church|32.2246|-98.1295|baptist|3595 County Road 178|Stephenville|TX|76401|(254) 965-3582|http://www.rpbchurch.org/
 n356720349|Round Grove Church|32.1421|-98.4606|||De Leon|TX
-n356724264|Soda Springs Church|32.6810|-98.0531|||Millsap|TX
+n356724264|Soda Springs Church|32.6810|-98.0531|baptist|1801 Soda Springs Rd|Millsap|TX|76066|(940) 353-5106|http://sodaspringsbaptist.org/
 n356725457|Taylors Chapel|32.0032|-98.6751|||Comanche|TX
 n356726533|Union Hill Church|32.6904|-98.8126|||Breckenridge|TX
 n356727013|Ward Mountain Church|32.6646|-98.2648|||Santo|TX
 n356727761|Willow Pond Church|32.7418|-98.1264|||Mineral Wells|TX
 n356727925|Wolf Valley Church|32.0260|-98.9342|||Rising Star|TX
 n356821162|Bible Baptist Church|32.1071|-98.5503|baptist||De Leon|TX
-n356821168|First Baptist Church|32.1082|-98.5358|baptist|125 South Houston Street|De Leon|TX
+n356821168|First Baptist Church|32.1082|-98.5358|baptist|125 South Houston Street|De Leon|TX|76444|(254) 893-6593|http://www.fbcdeleon.org/
 n356821178|Northside Baptist Church|32.1146|-98.5325|baptist||De Leon|TX
 n356821184|Church of Christ|32.1168|-98.5325|churchofchrist||De Leon|TX
-n356821196|United Pentecostal Church|32.1165|-98.5339|pentecostal||De Leon|TX
-n356823558|Church of God|32.4706|-98.6696|pentecostal|513 Strawn Road|Ranger|TX|76470
-n356823560|Holy Trinity Episcopal Church|32.3947|-98.8179|episcopal||Eastland|TX
+n356821196|United Pentecostal Church|32.1165|-98.5339|pentecostal|125 E Manchaca Ave|De Leon|TX|76444|(254) 893-2795|http://www.upci.org
+n356823558|Church of God|32.4706|-98.6696|pentecostal|513 Strawn Road|Ranger|TX|76470|(254) 246-5176
+n356823560|Holy Trinity Episcopal Church|32.3947|-98.8179|episcopal|710 S Seaman St|Eastland|TX|76448|(254) 629-3637
 n356823564|The Pentecostals of Eastland|32.4029|-98.8257|pentecostal|206 North Dixie Street|Eastland|TX|76448|(254) 629-2410|https://www.thepoe.org/
-n356823567|First Presbyterian Church|32.3882|-98.9837|presbyterian||Cisco|TX
+n356823567|First Presbyterian Church|32.3882|-98.9837|presbyterian|500 W 6th St|Cisco|TX|76437|(254) 442-1109|http://www.firstprescos.org
 n356823570|Grace Fellowship Church|32.3896|-98.9767|||Cisco|TX
-n356823694|Bible Baptist Church|32.3826|-98.9770|baptist||Cisco|TX
-n356823696|East Cisco Baptist Church|32.3878|-98.9724|baptist||Cisco|TX
+n356823694|Bible Baptist Church|32.3826|-98.9770|baptist|1609 Avenue E|Cisco|TX|76437|(254) 442-3964|http://ourchurch.com
+n356823696|East Cisco Baptist Church|32.3878|-98.9724|baptist|506 E 11th St|Cisco|TX|76437|(254) 442-1679
 n356823699|First Baptist Church|32.3988|-98.8184|baptist|405 South Seaman Street|Eastland|TX|76448
-n356823701|Liberty Baptist Church|32.4032|-98.8279|baptist|207 North Oak Street|Eastland|TX|76448
+n356823701|Liberty Baptist Church|32.4032|-98.8279|baptist|207 North Oak Street|Eastland|TX|76448|(254) 595-0005|https://baptist-ministries.org/search.php
 n356823706|New Hope Baptist Church|32.2287|-98.7326|baptist||Gorman|TX
-n356823715|Saint Rita Catholic Church|32.4609|-98.6800|catholic|1109 Blackwell Road|Ranger|TX|76470
-n356823721|Church of Christ|32.4682|-98.6831|churchofchrist||Ranger|TX
-n356826022|Church of Christ Bible Chair|32.2175|-98.2130|churchofchrist||Stephenville|TX
-n356826032|Saint Lukes Episcopal Church|32.2186|-98.2148|episcopal||Stephenville|TX
-n356826034|Trinity Episcopal Church|32.0915|-98.3403|episcopal||Dublin|TX
+n356823715|Saint Rita Catholic Church|32.4609|-98.6800|catholic|1109 Blackwell Road|Ranger|TX|76470|(254) 647-3163|http://www.fwdioc.org
+n356823721|Church of Christ|32.4682|-98.6831|churchofchrist|203 Mesquite St|Ranger|TX|76470|(254) 647-3425|http://www.rangercoc.com
+n356826022|Church of Christ Bible Chair|32.2175|-98.2130|churchofchrist|1093 W Tarleton St|Stephenville|TX|76401|(254) 396-2091
+n356826032|Saint Lukes Episcopal Church|32.2186|-98.2148|episcopal|595 N McIlhaney St|Stephenville|TX|76401|(254) 968-6949|http://www.stlukesstephenville.org
+n356826034|Trinity Episcopal Church|32.0915|-98.3403|episcopal|459 N Patrick St|Dublin|TX|76446|(254) 445-4833|http://www.anglicanchurch.net/
 n356826039|Calvary United Pentecostal Church|32.0826|-98.3359|pentecostal||Dublin|TX
-n356826042|First Presbyterian Church|32.2220|-98.2307|presbyterian||Stephenville|TX
-n356826050|Grace Fellowship Church|32.2309|-98.1843||1907 East Washington Street|Stephenville|TX|||https://www.gfcstephenville.com|Su 11:00
+n356826042|First Presbyterian Church|32.2220|-98.2307|presbyterian|1302 N Harbin Dr|Stephenville|TX|76401|(254) 968-3770|http://www.fpcstephenville.org
+n356826050|Grace Fellowship Church|32.2309|-98.1843||1907 East Washington Street|Stephenville|TX|76401|(325) 518-5719|https://www.gfcstephenville.com|Su 11:00
 n356826222|Saint Marys Catholic Church|32.0876|-98.3403|catholic||Dublin|TX
-n356826351|Dublin First Assembly of God Church|32.0924|-98.3417|pentecostal||Dublin|TX
-n356826353|Community Baptist Church|32.0913|-98.3464|baptist||Dublin|TX
-n356832370|First Baptist Church|32.5196|-98.0462|baptist||Lipan|TX
-n356832387|Church of Christ|32.5182|-98.0478|churchofchrist||Lipan|TX
+n356826351|Dublin First Assembly of God Church|32.0924|-98.3417|pentecostal|512 N Park St|Dublin|TX|76446|(254) 445-3414|http://www.churchforthelostandfound.com
+n356826353|Community Baptist Church|32.0913|-98.3464|baptist|505 W Mesquite St|Dublin|TX|76446|(254) 445-4479
+n356832370|First Baptist Church|32.5196|-98.0462|baptist|214 N Kickapoo St|Lipan|TX|76462|(254) 646-2484|http://www.fbclipan.net/
+n356832387|Church of Christ|32.5182|-98.0478|churchofchrist|112 N Caddo St|Lipan|TX|76462|(254) 646-2297|http://www.church-of-christ.org
 n356835127|Sixth Street Church of Christ|32.8029|-98.1075|churchofchrist||Mineral Wells|TX
-n356835135|Church of God|32.7904|-98.1003|pentecostal||Mineral Wells|TX
+n356835135|Church of God|32.7904|-98.1003|pentecostal|2501 SE 14th Ave|Mineral Wells|TX|76067|(940) 325-3247|http://www.mwchurchofgod.com/
 n356835138|Church of God in Christ|32.8046|-98.1139|pentecostal||Mineral Wells|TX
-n356835143|First Church of the Nazarene|32.8012|-98.1075|nazarene||Mineral Wells|TX
-n356835166|Central United Methodist Church|32.8004|-98.1162|methodist||Mineral Wells|TX
+n356835143|First Church of the Nazarene|32.8012|-98.1075|nazarene|1005 SE 6th Ave|Mineral Wells|TX|76067|(940) 325-4247|http://www.nazarene.org/
+n356835166|Central United Methodist Church|32.8004|-98.1162|methodist|1007 SW 4th Ave|Mineral Wells|TX|76067|(940) 325-5437|http://centralmethodistmineralwells.org/
 n356835172|Pentecostal Church of God|32.8007|-98.1148|pentecostal||Mineral Wells|TX
-n356835222|Mount Olive African Methodist Episcopal Methodist Church|32.8046|-98.1109|methodist||Mineral Wells|TX
-n356835226|Assembly of God in Christ Holiness Church|32.8054|-98.1095|pentecostal||Mineral Wells|TX
-n356835230|Bethel Baptist Church|32.8046|-98.1112|baptist||Mineral Wells|TX
-n356835234|Lawn Terrace Baptist Church|32.7910|-98.1212|baptist||Mineral Wells|TX
+n356835222|Mount Olive African Methodist Episcopal Methodist Church|32.8046|-98.1109|methodist|331 SE 6th St|Mineral Wells|TX|76067|(940) 325-5214
+n356835226|Assembly of God in Christ Holiness Church|32.8054|-98.1095|pentecostal|600 SE 4th Ave|Mineral Wells|TX|76067|(940) 325-8422|http://www.christassemblyofgod.org/main
+n356835230|Bethel Baptist Church|32.8046|-98.1112|baptist|705 SE 2nd Ave|Mineral Wells|TX|76067|(940) 325-1972|http://calendly.com/isidro-peroneindustries
+n356835234|Lawn Terrace Baptist Church|32.7910|-98.1212|baptist|2100 SW 7th Ave|Mineral Wells|TX|76067|(940) 325-4171
 n356835243|Lone Camp Baptist Church|32.6793|-98.2784|baptist||Palo Pinto|TX
-n356835248|Mount Hermon Baptist Church|32.8054|-98.1095|baptist||Mineral Wells|TX
-n356835258|Trinity Baptist Church|32.8248|-98.0614|baptist||Mineral Wells|TX
+n356835248|Mount Hermon Baptist Church|32.8054|-98.1095|baptist|616 SE 4th Ave|Mineral Wells|TX|76067|(940) 325-5319
+n356835258|Trinity Baptist Church|32.8248|-98.0614|baptist|601 Country Club Pkwy|Mineral Wells|TX|76067|(940) 445-4322|https://www.gospellightmw.org/
 n356835263|West Side Baptist Church|32.7987|-98.1164|baptist||Mineral Wells|TX
-n356835276|North Oak Church of Christ|32.8155|-98.1132|churchofchrist||Mineral Wells|TX
-n356837847|Apostolic Lighthouse Church|32.7554|-98.8837|pentecostal||Breckenridge|TX
-n356837855|Bethany Baptist Church|32.7554|-98.9267|baptist||Breckenridge|TX
-n356837865|First Baptist Church|32.7535|-98.9048|baptist||Breckenridge|TX
+n356835276|North Oak Church of Christ|32.8155|-98.1132|churchofchrist|901 N Oak Ave|Mineral Wells|TX|76067|(940) 325-6274|http://northoakchurch.com
+n356837847|Apostolic Lighthouse Church|32.7554|-98.8837|pentecostal|1509 E Walker St|Breckenridge|TX|76424|(254) 212-8017|https://youtube.com/@lighthousechurchlcb
+n356837855|Bethany Baptist Church|32.7554|-98.9267|baptist|1911 W Walker St|Breckenridge|TX|76424|(254) 559-5083|http://www.bbcbreck.weebly.com/
+n356837865|First Baptist Church|32.7535|-98.9048|baptist|301 S Rose Ave|Breckenridge|TX|76424|(254) 559-2295|http://www.fbcbreck.org/
 n356837882|Trinity Baptist Church|32.7562|-98.8956|baptist||Breckenridge|TX
-n356837896|Church of Christ|32.7518|-98.9240|churchofchrist||Breckenridge|TX
+n356837896|Church of Christ|32.7518|-98.9240|churchofchrist|1701 W Elliott St|Breckenridge|TX|76424|(254) 559-2558|https://www.elliottstreetchurchofchrist.org
 n356837906|Church of God|32.7521|-98.8801|pentecostal||Breckenridge|TX
-n356837915|Saint Andrews Episcopal Church|32.7565|-98.8901|episcopal||Breckenridge|TX
-n356837926|First Presbyterian Church|32.7518|-98.9226|presbyterian||Breckenridge|TX
+n356837915|Saint Andrews Episcopal Church|32.7565|-98.8901|episcopal|200 N Easton St|Breckenridge|TX|76424|(254) 559-3172|http://www.saintandrewsbreckenridge.org/
+n356837926|First Presbyterian Church|32.7518|-98.9226|presbyterian|1601 W Elliott St|Breckenridge|TX|76424|(254) 559-2484|http://www.fpcbreckenridge.org/
 n356837936|Seventh Day Adventist Church|32.7523|-98.9276|adventist||Breckenridge|TX
-n356839578|Millsap United Methodist Church|32.7435|-98.0087|methodist||Millsap|TX
+n356839578|Millsap United Methodist Church|32.7435|-98.0087|methodist|402 S Lamar St|Millsap|TX|76066|(940) 682-4920|http://www.umc.org
 n356839707|Soda Springs Baptist Church|32.6810|-98.0534|baptist||Millsap|TX
 n5284884683|Life way church|32.9367|-98.2537|||Graford|TX
-w1018829038|Leon River Cowboy Church|32.4137|-98.7461||491 County Road 447|Eastland|TX|76448||https://www.leonrivercowboychurch.com/
+o100452604804129|Countryside Baptist Church|32.7543|-98.1245|baptist|2550 FM2256|Mineral Wells|TX|76067|(817) 597-1829|http://countrysidebaptistchurch2.placeweb.site/
+o101634027486091|The Way Fellowship|32.1191|-98.5341||1125 N Texas St|De Leon|TX|76444|(254) 893-3330
+o102781835729530|Victory Assembly Church|32.3890|-98.9772||208 E 8th St|Cisco|TX|76437|(325) 733-6676
+o106002605760733|Corinth Baptist|32.3955|-98.9052|baptist|302 County Road 154|Cisco|TX|76437|(254) 488-2421
+o109344516757119|Church by the Lake|32.5514|-98.2947||1460 FM 3137|Palo Pinto|TX|76484|(940) 659-2050|http://www.achurchbythelake.com/
+o109627243000826|Christian Fellowship Church|32.7564|-98.8917|pentecostal|810 E Elm St|Breckenridge|TX|76424|(254) 559-8436|http://www.faithstreet.com/church/christian-fellowship-church-breckenridge-tx
+o110037406014137|Salesville Baptist Church|32.9143|-98.0887|baptist|1581 Salesville Rd|Mineral Wells|TX|76067|(940) 325-6060
+o111073016081132|Necessity Baptist Church|32.6523|-98.7800|baptist|7150 County Road 144|Caddo|TX|76429|(254) 559-6775
+o113990438509681|New Destination Church Breckenridge|32.7570|-98.9087||210 N Smith St|Breckenridge|TX|76424|(325) 248-4849
+o115357104085776|First United Methodist Church|32.0956|-98.9676|methodist|307 W College St|Rising Star|TX|76471|(254) 641-0002|http://www.umc.org
+o117540273975628|Primera Iglesia Bautista Emmanuel Dublin, TX|32.0822|-98.3412|baptist|240 E ONeil St|Dublin|TX|76446|||||es
+o125084610064888|Truth Tabernacle|32.8244|-98.1012|pentecostal|1304 NE 23rd St|Mineral Wells|TX|76067|(940) 325-7312|http://truthtabernacleupc.org/
+o125989598903757|Lake Leon Baptist Church|32.3423|-98.6976|baptist|2601 FM2214|Eastland|TX|76448|(254) 271-9509|http://www.lakeleonchurch.com/
+o127483945114998|Fellowship of Christian Believers|32.9376|-98.2483||201 N Main St|Graford|TX|76449|(940) 664-2053|http://fca.org
+o128961308160307|FUMC Mineral Wells|32.8102|-98.1108||301 NE 1st St|Mineral Wells|TX|76067|(940) 325-4707|http://www.fumcmineralwells.org/
+o130538278259112|Cowboy Church Gatherin|32.9567|-98.5833||4343 FM 1287|Graham|TX|76450|(940) 456-5288|http://www.cowboygatherin.org/
+o130847820505959|Church View Place|32.8135|-98.1170||511 NW 6th St|Mineral Wells|TX|76067
+o130897401160761|Iglesia De Dios Tu Iglesia|32.0793|-98.3459||548 S Park St|Dublin|TX|76446|(254) 979-1269|https://www.churchofgod.org/|||es
+o133798388560378|Sandy Creek Community Church|32.3867|-98.9815|nondenom|303 W 8th St|Cisco|TX|76437|(254) 433-8547|https://give.tithe.ly/
+o133995489557333|Midpoint Chapel|32.7551|-98.0142|baptist|2312 S FM-113|Millsap|TX|76066
+o136078303652612|First United Methodist Church Of Ranger|32.4697|-98.6849|methodist|417 Elm St|Ranger|TX|76470|(254) 629-1022|http://fumcranger.wordpress.com
+o136543775896038|Clairette Baptist Church|32.0392|-98.1182|baptist|787 County Road 270|Hico|TX|76457|(254) 796-9900
+o137323722815835|Tarleton Wesley|32.2174|-98.2134||1140 W Tarleton St|Stephenville|TX|76401|(325) 977-0753|http://tarletonwesley.org/
+o140315418414586|Bride of Christ Church|32.2126|-98.6657||502 Ector St|Gorman|TX|76454
+o142181117997203|Old Gospel Church|32.3910|-98.9008|pentecostal|9142 Highway 6|Cisco|TX|76437|(254) 631-0900|https://oldgospelchurch.info/
+o144240484577036|The Old Gospel Church|32.3882|-98.9740||1000 Avenue A|Cisco|TX|76437|(254) 442-3700
+o146252680016068|St. Paul Methodist Church|32.7566|-98.8835|methodist|1504 E Elm St|Breckenridge|TX|76424|(254) 559-3685|http://www.saintpaulumc.org
+o14872146744961|Iglesia Bautista Catedral De Alabanza|32.2279|-98.2113|baptist|1290 N Race St|Stephenville|TX|76401|(254) 918-0182||||es
+o149600222450835|New River Fellowship Church-Mineral Wells|32.8000|-98.1082||1202 SE 6th Ave|Mineral Wells|TX|76067|(817) 341-7970|http://www.newriver.tv
+o149873520772137|Gordon Church of Christ|32.5462|-98.3630|churchofchrist|608 E Elm St|Gordon|TX|76453|(254) 693-8269|http://www.church-of-christ.org/
+o150666017982667|Oran Baptist Church|32.9616|-98.1607|baptist|604 Bailey St|Graford|TX|76449|(940) 664-3020
+o151523738111012|Sturdivant Church of Christ|32.7653|-98.0779|churchofchrist|155 W Sturdivant Rd|Mineral Wells|TX|76067|(940) 325-4876
+o152260272610385|Christ the King Covenant Church|32.8045|-98.1406||2316 Highway 180 W|Mineral Wells|TX|76067|(940) 328-1320
+o160393456004611|Kokomo Baptist Church|32.4060|-98.8260|baptist|101 FM 2526|Eastland|TX|76454|(254) 639-2514
+o162046758239308|Indian Creek Baptist Church|32.8028|-98.1753|baptist|104 Indian Creek Rd|Mineral Wells|TX|76067|(940) 325-8174|https://www.icbcmw.org/blog
+o163993064063916|First Baptist Church of Cisco|32.3868|-98.9801|baptist|202 W 9th St|Cisco|TX|76437|(254) 442-1160|http://fbcpoolville.org
+o168070362192199|Iglesia Templo Bautista|32.7969|-98.1165|baptist|501 SW 15th St|Mineral Wells|TX|76067|(940) 328-1542||||es
+o168291387723074|Iglesia (Apostólica) Jesucristo es Dios|32.2111|-98.1938||920 Old Hico Rd|Stephenville|TX|76401|(254) 977-3271|https://instagram.com/jced_stephenville|||es
+o168362847892435|LifeChurch|32.2203|-98.1872||810 FM 205|Stephenville|TX|76401||https://www.lifechurchstephenville.com/
+o168705846822140|Mt Olive Baptist Church|32.7504|-98.8966|baptist|518 S Dunnigan Ave|Breckenridge|TX|76424|(254) 559-2500|http://www.mountolivebaptist.org
+o171286852657468|Reorganized Church of Jesus|32.8192|-98.0592||230 Ross Rd|Mineral Wells|TX|76067|(940) 325-3808|http://www.cofchrist.org
+o175302599708682|HighRidge Church|32.7997|-98.1083||1202 SE 6th Ave|Mineral Wells|TX|76067|(940) 202-0820|http://highridgemw.com/
+o176626798181593|First United Methodist Church|32.7518|-98.9229|methodist|1510 W Elliott St|Breckenridge|TX|76424|(254) 559-2079
+o177901966545192|Church by the Lake|32.6699|-98.2934||1460 FM 3137|Palo Pinto|TX|76484|(940) 659-2050|http://www.achurchbythelake.com/
+o178984529794559|Stephenville Christian Reformed Church|32.1884|-98.2671|reformed|1120 County Road 351|Stephenville|TX|76401|(254) 965-6409|http://www.stephenvillecrc.org/
+o179353084188835|Lifechurch Stephenville|32.2278|-98.2142||811 W Oak St|Stephenville|TX|76401|(254) 968-5854|http://yourlifechurchstephenville.com
+o180253320683001|First Methodist Church|32.7552|-98.9069|methodist|419 W Walker St|Breckenridge|TX|76424|(254) 559-8208
+o180367249170169|Duffau Baptist Church|32.0808|-98.0238|baptist|351 County Road 546|Hico|TX|76457|(254) 485-4651|http://www.duffaubaptistchurch.com/
+o181051651170093|Church of the Nazarene|32.2277|-98.1762|nazarene|2522 N US Highway 377|Stephenville|TX|76401|(254) 965-5876|http://www.nazarene.org/
+o181199109363826|Morgan Mill United Methodist Church|32.3876|-98.1674|methodist|21508 N US 281|Stephenville|TX|76465|(254) 595-1503|http://www.morganmillmethodist.com/
+o181679723403455|Hughes Chapel CME Church|32.8050|-98.1137||611 SW 1st Ave|Mineral Wells|TX|76067|(682) 320-7166
+o187994175498179|Double N Cowboy Church|32.0907|-98.2759||7202 Hwy 6|Dublin|TX|76446|(254) 445-2400|http://www.doublencowboychurch.org/
+o188532071388358|Faith Baptist Church - Cisco, TX|32.3768|-98.9802|baptist|700 W 18th St|Cisco|TX|76437|(254) 442-3761|http://www.fbclafayette.org
+o192003595808440|Brazos Pointe Church|32.8033|-98.0889||800 SE 25th Ave|Mineral Wells|TX|76067||http://www.brazospointechurch.org/
+o194265776605876|Deleon Senior Citizens|32.1120|-98.5475||133 N Ball Park Loop|De Leon|TX|76444|(254) 893-6311|https://www.cityofdeleon.org/departments/senior-citizens-center-2
+o195502765910856|Dobbs Valley Baptist Church|32.6722|-98.1004|baptist|734 Dobbs Valley Rd|Mineral Wells|TX|76067|(940) 325-5175
+o197500199552052|Grace Baptist|32.3973|-98.8759|baptist|9902 Hwy 6|Cisco|TX|76437|(254) 629-8344
+o198261137612967|Palo Pinto United Methodist|32.6042|-98.2161|methodist|419 E OAK St|Santo|TX|76472|(940) 659-2625
+o200496615087020|Iglesia El Shaddai ICP|32.2306|-98.2478||3811 W Lingleville RD|Stephenville|TX|76401|(254) 485-5550||||es
+o202641192591463|Morgan Mill Baptist Church|32.3887|-98.1684|baptist|193 FM 1188|Stephenville|TX|76401|(254) 968-4800|http://morganmillbaptistchurch.blogspot.com
+o204279804590790|First Baptist Church|32.2121|-98.6748|baptist|218 Ross St|Gorman|TX|76454|(254) 734-2420
+o206320894448862|Live Oak Baptist Church|32.6104|-98.0944|baptist|580 Live Oak Rd|Santo|TX|76472|(254) 646-3153
+o208572335275301|Immanuel Baptist Church|32.7966|-98.1010|baptist|1413 SE 16th St|Mineral Wells|TX|76067|(940) 325-6352|http://www.ibcmw.org/
+o208696080310851|Kokomo Baptist Church|32.2823|-98.7050|baptist|101 Highway 2526|Gorman|TX|76454|(254) 639-2514
+o209048754473231|First Baptist Church of Gordon, TX|32.5468|-98.3672|baptist|212 Clay St|Gordon|TX|76453|(254) 693-5586|http://www.fbcgordon.org/
+o212247418882886|First Fruits Christian Fellowship|32.2095|-98.6783||325 Lexington|Gorman|TX|76454|(254) 734-3203|https://www.fcfgorman.com/
+o214785940097236|Selden Baptist Church|32.1440|-98.1056|baptist|4209 FM-913|Stephenville|TX|76401|(254) 965-4802|https://www.seldenbaptist.org/
+o216807745548417|Carbon Community Baptist Chruch|32.2677|-98.8240|baptist|515 E Anthracite St|Carbon|TX|76435|(254) 639-2560|http://www.finduslocal.com/.../texas/carbon/carbon-community-baptist-church
+o218328685986817|Patrick Street Church of Christ|32.0941|-98.3397|churchofchrist|630 N Patrick St|Dublin|TX|76446|(254) 445-2502|http://patrickstreetcofc.wordpress.com/
+o221697452628597|Northside Baptist Church|32.8255|-98.1094|baptist|503 NE 23rd St|Mineral Wells|TX|76067|(940) 325-6222|http://www.northsidebaptistmw.org/
+o222367840438628|First Baptist Church|32.0857|-98.3403|baptist|220 E Live Oak St|Dublin|TX|76446|(254) 445-2435|http://www.fbcdublin.net/
+o225267402844780|New Bethel CME Church|32.2275|-98.2059||861 N Miller Ave|Stephenville|TX|76401|(254) 435-0040|http://www.nbcmestephenville.com/
+o228455197882494|Patillo Baptist Church|32.5025|-98.1721|baptist|4791 FM-2803|Lipan|TX|76462|(940) 769-2968|http://www.PatilloBaptistChurch.org/
+o228760218836389|Assembly of God Church|32.0866|-98.5369|pentecostal|6360 TX-16|De Leon|TX|76444|(254) 893-5722|http://www.ag.org/
+o229949183461673|Westlake Chapel|32.8984|-98.5677||701 FM1148|Graham|TX|76450|(940) 549-2983
+o23245762065906|Redeemer Lutheran Church|32.3799|-98.9738|lutheran|1711 Conrad Hilton Blvd|Cisco|TX|76437|(254) 442-2090|https://www.redeemercisco.org/
+o233740828746290|Lingleville Baptist Church|32.2415|-98.3779|baptist|21543 FM 219|Dublin|TX|76446|(254) 434-8062|http://www.linglevillebaptist.org/
+o234369471535749|Cross Texas Cowboy Church|32.1034|-98.9644||803 N Main St|Rising Star|TX|76471|(360) 241-7956
+o236376394633311|Gordon United Methodist Church|32.5473|-98.3694|methodist|211 S Main St|Gordon|TX|76453|(254) 693-5352|http://GordonMethodist.org/
+o239379228024425|Victory Baptist Church|32.2412|-98.2210|baptist|745 FM-2303|Stephenville|TX|76401|(254) 965-3087|http://www.victorybaptiststephenville.com/
+o242167855325434|The First United Methodist Church of Strawn|32.5538|-98.4982|methodist|315 Central Ave|Strawn|TX|76475|(254) 672-5395|http://www.ctcumc.org
+o243483814207137|New Carbon Christ Center|32.2757|-98.8259||Corner of Avenue D and Anthracite|Carbon|TX|76435|(254) 631-9655
+o245448767417186|Church of Christ|32.0954|-98.9657|churchofchrist|104 S Miller St|Rising Star|TX|76471|(254) 643-6162|http://www.risingstarchurchofchrist.org/contact-us
+o24655821120799|Freedom Fellowship Eastland|32.4022|-98.8194||613 W Main St|Eastland|TX|76448||https://www.freedomfellowshipeastland.com/
+o247000712338254|Primera Baptist Church Eastland TX|32.3934|-98.8122|baptist|highway 6|Eastland|TX|76448|(325) 320-7308
+o247087027845800|Fair Haven Baptist Church|32.1052|-98.5346|baptist|408 E Ham Ave|De Leon|TX|76444|(254) 893-6829
+o249109902074846|Iglesia Apostolica de la Fe en Cristo Jesus|32.4021|-98.8398|pentecostal|103 N Oaklawn Ave|Eastland|TX|76448|(254) 334-8253|http://iafcj.org/|||es
+o253905013900486|Laurel St United Methodist Church|32.0775|-98.3356|methodist|503 Laurel St|Dublin|TX|76446|(254) 445-2760
+o259302335965355|Cowboy Church of Mineral Wells|32.8165|-98.0822||1300 Farm to Market Rd 1821|Mineral Wells|TX|76067|(940) 463-5262|http://www.cowboychurchofmineralwells.com/
+o260012054615649|Cross Timbers Baptist Church|32.2281|-98.2153|baptist|1400 N McCart St|Stephenville|TX|76401|(254) 965-2553|https://www.crosstimbersbaptist.com/
+o260350264276834|Liberty Baptist Church|32.7988|-98.1059|baptist|1308 SE 9th Ave|Mineral Wells|TX|76067|(940) 325-4229|http://www.libertybaptistgbc.org
+o263316394613437|Bluff Dale Baptist Church|32.3485|-98.0207|baptist|425 Glenn|Bluff Dale|TX|76433|(254) 728-3712|http://www.bluffdalebaptist.com/
+o264464027549044|The WoodBridge Church|32.4583|-98.6850||1398 Loop 254|Ranger|TX|76470|(254) 592-1080|http://www.thewoodbridgechurch.com/
+o268706813426988|Eleventh Avenue Church|32.8072|-98.1260||206 SW 11th Ave|Mineral Wells|TX|76067|(940) 325-5738|http://www.eleventhavenuechurch.com/
+o26998908531260|Millsap Church|32.7500|-98.0088||209 Locust Rd|Millsap|TX|76066|(682) 412-6805|http://www.fbcmillsap.com/
+o271176632517666|Gorman Church of Christ|32.2149|-98.6697|churchofchrist|419 Kent St|Gorman|TX|76454|(254) 734-2774|http://www.church-of-christ.org
+o271470851603807|Agape Way Family Church|32.1886|-98.2655||943 Co Rd 351|Stephenville|TX|76401|(254) 965-4826|https://www.agapeway.com
+o273588509536689|First United Methodist Church|32.1040|-98.5378|methodist|616 S Houston St|De Leon|TX|76444|(254) 893-6155|http://www.umc.org
+o274228984032830|The Church of Breckenridge|32.7517|-98.9281||405 Sunset Blvd|Breckenridge|TX|76424|(254) 559-9790|http://www.breckenridgetexas.com
+o275415853959526|Church of the Nazarene|32.3818|-98.9886|nazarene|1008 W 10th St|Cisco|TX|76437|(254) 442-2633|http://www.nazarene.org/
+o275489790502642|Huckabay Baptist Church|32.3386|-98.2931|baptist||Stephenville|TX|76401|(254) 968-8395|https://www.hisd.us
+o28049335199777|Soul Winners A O H Church of God|32.8234|-98.0489|pentecostal|900 Hood Rd|Mineral Wells|TX|76067|(817) 500-6855
+o281428069321075|Church of Christ|32.3368|-98.2951|churchofchrist|41416 FM 219|Stephenville|TX|76401|(254) 968-8773
+o2948277218541|Bethel Baptist Church|32.7480|-98.8983|baptist|804 James Ave|Breckenridge|TX|76424|(254) 559-2072|http://www.bethelbourbonnais.org
+o29931209233240|Phillips Chapel|32.8076|-98.1218||302 SW 8th Ave|Mineral Wells|TX|76067
+o30846842560259|Santo Church of Christ|32.6012|-98.2170|churchofchrist|171 Travis St|Santo|TX|76472
+o3474329363090|First Methodist Church|32.3864|-98.9827|methodist|405 W 8th St|Cisco|TX|76437|(254) 442-1334|http://ciscomethodist.org
+o36493249464197|Cornerstone Christian Education Ministries|32.4782|-98.8303||2126 Highway 112|Eastland|TX|76448|(562) 686-1848|https://give.tithe.ly/
+o37384522786167|First Baptist Church|32.0990|-98.9637|baptist|306 N Main St|Rising Star|TX|76471|(254) 643-4451|https://www.fbcrisingstar.org/
+o3754457978144|St Luke's Church|32.8139|-98.1178||600 NW 6th St|Mineral Wells|TX|76067|(940) 654-5096|http://www.stlukemw.com
+o41781494579104|Covenant Tabernacle Ministries|32.7607|-98.8848||360 F M Road 287|Breckenridge|TX|76424|(254) 212-8050|http://covenanttabernacle.org/
+o4239687727193|Stephenville Primitive Baptist Church|32.2281|-98.1870|baptist|1600 E Washington St|Stephenville|TX|76401|(254) 965-7386|http://stephenvillepbc.pbpage.org/
+o42750453760072|Green Acres Baptist Church|32.2309|-98.2478|baptist|3811 FM 8|Stephenville|TX|76401|(254) 968-3083|http://www.gabc.org
+o44512436109675|Cowboy Church of Erath County|32.2024|-98.1519||4945 U.S. Hwy 67|Stephenville|TX|76401|(254) 968-2210|http://cowboychurcherathcounty.com/
+o46302878891880|Stephenville Seventh Day Adventist Church|32.2143|-98.1951|adventist|801 Glen Rose Rd|Stephenville|TX|76401|(254) 485-3765|http://stephenville23.adventistchurchconnect.org/
+o51765095084219|CrossPoint Community Church|32.4706|-98.6775|nondenom|221 N Oak St|Ranger|TX|76470|(254) 631-8750|http://www.churchangel.com/church/Church-Of-God-Of-Prophecy-247862.htm
+o52808950395584|Mangum Baptist Church|32.3205|-98.8557|baptist|894 County Road 194|Eastland|TX|76448|(254) 629-2778
+o59392626723955|Trinity Life Church|32.2206|-98.2018||119 S Graham St|Stephenville|TX|76401|(254) 918-2144|http://www.tlcplainview.org
+o61128670696670|Cottonwood Church|32.0909|-98.2901||273 County Road 527|Dublin|TX|76446|(254) 445-2929|http://www.cottonwoodtx.com
+o63219573632243|Mineral Wells Church of Christ|32.7966|-98.1109|churchofchrist|300 SE 15th St|Mineral Wells|TX|76067|(940) 325-0879|http://texaco.com
+o67667672165894|Broken Bronc Cowboy Church|32.0354|-98.6932|pentecostal|1900 Farm to Market Rd 588|Comanche|TX|76442|(254) 842-7873
+o69044788036174|Harmony Baptist Church|32.4723|-98.8176|baptist|126 Co Rd 334|Eastland|TX|76448|(432) 664-1923|https://harmony-baptist-church-tx-3.hub.biz
+o72853414093150|Corinth Baptist Church Cisco TX|32.5386|-98.8703|baptist|302 County Road 154|Cisco|TX|76437|(254) 433-1397
+o72936864784900|Rose Ave Baptist Church|32.7623|-98.9055|baptist|702 N Rose Ave|Breckenridge|TX|76424|(817) 724-4047|http://Roseavebaptist.org/
+o73447978025581|First Christian Church|32.8140|-98.1150|disciples|302 NW 6th St|Mineral Wells|TX|76067|(940) 325-4277|http://www.fccmw.org/
+o75157129497275|St. Joe Baptist Church, De Leon Texas|32.1451|-98.5555|baptist|621 Highway 2921|De Leon|TX|76444|(254) 893-2739|http://stjoebaptistchurch.com/index.html
+o76905268158269|FBC Eastland|32.3986|-98.8184||405 S Seaman St|Eastland|TX|76448|(254) 629-3355|http://www.fbceastland.org/
+o83392761621030|First Baptist Church of Santo|32.6019|-98.2164|baptist|135 W Palo Pinto St|Santo|TX|76472|(940) 769-2241|http://www.fbcsanto.com/
+o86138428597078|Highland Avenue Congregational Methodist Church|32.0935|-98.3480|ucc|651 W Harris St|Dublin|TX|76446|(254) 445-1799
+o87483404860784|First Baptist Grace Place|32.2216|-98.2054|baptist|365 W Tarleton St|Stephenville|TX|76401|(254) 965-4022|https://www.fbcstephenville.org/ministries/grace-place
+o88981056469908|Calvary Baptist Church|32.8053|-98.1071|baptist|708 SE 5th St|Mineral Wells|TX|76067|(940) 328-1128|http://www.calvarybaptistcrowley.org
+o89836807598551|Calvary Baptist Church|32.2285|-98.2311|baptist|155 River N Blvd|Stephenville|TX|76401|(254) 968-8580|https://calvarybaptiststephenville.com/
+o91750683269424|Gunsight Baptist Church|32.6008|-98.8990|baptist|10674 US-183|Cisco|TX|76437|(254) 559-1620
+o92884295158970|First Baptist Church Strawn|32.5528|-98.4966|baptist|212 Houston Ave|Strawn|TX|76475|(254) 672-5679|http://www.fbcstrawntx.weebly.com/
+o93743511224239|Comyn Baptist Church|32.0763|-98.4697|baptist|800 Highway 1496|De Leon|TX|76444|(254) 734-5146
+o95551125304446|First United Methodist Church|32.0963|-98.3484|methodist|630 Highland Ave|Dublin|TX|76446|(254) 445-2157|http://www.umc.org
+o98200441929149|Calvary Baptist Church|32.3793|-98.9733|baptist|1801 Conrad Hilton Blvd|Cisco|TX|76437|(254) 442-2183|http://www.calvarycisco.com/
+o98291033499511|New Life Tabernacle|32.3789|-98.9767|pentecostal|307 W 17th St|Cisco|TX|76437||http://www.upci.org/
+o98996618801040|Lighthouse Community Church, Stephenville, Texas|32.2173|-98.2120|nondenom|1051 W Green St|Stephenville|TX|76401|(254) 413-1178|http://www.lighthousestephenville.com/
+w1018829038|Leon River Cowboy Church|32.4137|-98.7461||491 County Road 447|Eastland|TX|76448|(254) 653-2840|https://www.leonrivercowboychurch.com/
 w1027504539|Saint Mary Catholic Church|32.1497|-98.2960|catholic|12286 South US Highway 377|Dublin|TX|76446|(254) 454-0001|https://www.triparishtx.org/stmarydublin
-w1028372444|Graham Street Church of Christ|32.2220|-98.2034|churchofchrist|312 North Graham Street|Stephenville|TX|76401
-w1028372446|First Christian Church Stephenville|32.2208|-98.2059|disciples|450 West Tarleton Street|Stephenville|TX|76401
-w1149791188|Cisco Church of Christ|32.3756|-98.9842|churchofchrist|1701 Avenue N|Cisco|TX|76437
-w119034557|Harvey Baptist Church|32.2111|-98.2127|baptist||Stephenville|TX
+w1028372444|Graham Street Church of Christ|32.2220|-98.2034|churchofchrist|312 North Graham Street|Stephenville|TX|76401|(254) 965-4510|http://www.grahamstreetchurch.com/
+w1028372446|First Christian Church Stephenville|32.2208|-98.2059|disciples|450 West Tarleton Street|Stephenville|TX|76401|(254) 965-4878|http://www.fccsville.org/
+w1149791188|Cisco Church of Christ|32.3756|-98.9842|churchofchrist|1701 Avenue N|Cisco|TX|76437|(254) 442-1450|http://ciscochurchofchrist.org/
+w119034557|Harvey Baptist Church|32.2111|-98.2127|baptist|1375 Cage St|Stephenville|TX|76401|(254) 965-4368|http://www.harveybaptist.org/
 w1223431132|Lipan Cowboy Church|32.5184|-98.0498||205 West Lipan Drive|Lipan|TX|76462|(254) 396-3162||Su 10:00
 w1266708012|Desdemona Church of Christ|32.2702|-98.5513|churchofchrist|6129 FM 8|Desdemona|TX|76445
 w1350918989|Elk Ridge Baptist Church|32.1998|-98.2037|baptist|1515 South Alexander Road|Stephenville|TX|76401|(254) 485-4441|https://www.elkridgebaptist.org/
@@ -109,58 +248,58 @@ w1593574576|Our Lady of the Holy Rosary Catholic Church|32.3841|-98.9794|catholi
 w1597368695|Saint Francis Xavier Catholic Church|32.3943|-98.8145|catholic|800 South Halbryan Street|Eastland|TX|76448|(254) 647-3163|https://stritacatholicranger.org/
 w451683760|Old Church|32.3137|-98.1788|||Stephenville|TX
 w451935819|Faith Lutheran Church|32.2057|-98.2466|lutheran|3000 Senator Robert J. Glasgow Loop|Stephenville|TX|76401|(254) 968-2710|https://faithlutheranstephenville.com/
-w451945120|Westside Church of Christ|32.2308|-98.2404|churchofchrist|2485 West Lingleville Road|Stephenville|TX|76401
+w451945120|Westside Church of Christ|32.2308|-98.2404|churchofchrist|2485 West Lingleville Road|Stephenville|TX|76401|(254) 592-0019|http://www.westsidecofcstephenville.com/
 w457083431|Hillcrest Church of Christ|32.2192|-98.2389|churchofchrist|2535 Northwest Loop|Stephenville|TX|76401
 w457768843|Stephenville Church of 1900|32.2231|-98.1988|||Stephenville|TX
 w469647151|Saint Brendan Catholic Church|32.2136|-98.2158|catholic|1444 West Washington Street|Stephenville|TX|76401|(254) 965-5693|https://www.stbrendancc.org/
-w540272054|Washington Street Baptist Church|32.2187|-98.2069|baptist||Stephenville|TX
-w544442203|Cross Timbers Church of Christ|32.2023|-98.2100|churchofchrist||Stephenville|TX
+w540272054|Washington Street Baptist Church|32.2187|-98.2069|baptist|719 W Washington St|Stephenville|TX|76401|(254) 965-5398|http://www.wsbc-stephenville.org
+w544442203|Cross Timbers Church of Christ|32.2023|-98.2100|churchofchrist|1515 W Cedar St|Stephenville|TX|76401|(254) 968-6577
 w551534067|Church of Christ|32.0941|-98.3400|nondenom|630 North Patrick Street|Dublin|TX|76446|||Su 10:20, 17:00
 w593956724|Purvis Church|32.0035|-98.2741|||Dublin|TX
-w628482323|Valley Grove Baptist Church|32.2028|-98.1827|baptist|1731 South US Highway 281|Stephenville|TX|76401
-w628483170|First Baptist Church Stephenville|32.2203|-98.2053|baptist|334 West Green Street|Stephenville|TX|76401
-w628489483|First Methodist Church|32.2196|-98.2040|methodist||Stephenville|TX
-w628489494|Cornerstone|32.2126|-98.1918||950 Glen Rose Road|Stephenville|TX|||https://www.gfcstephenville.com
-w628495594|Green Creek Baptist Church|32.1554|-98.3015|baptist|1199 County Road 380|Dublin|TX|76446
-w628498168|Oakdale United Methodist Church|32.2177|-98.2384|methodist|2675 West Overhill Drive|Stephenville|TX|76401
-w630292923|Timber Ridge Church|32.2336|-98.2060||253 East Lingleville Road|Stephenville|TX|76401
+w628482323|Valley Grove Baptist Church|32.2028|-98.1827|baptist|1731 South US Highway 281|Stephenville|TX|76401|(254) 965-5195|http://www.valleygrove.net/
+w628483170|First Baptist Church Stephenville|32.2203|-98.2053|baptist|334 West Green Street|Stephenville|TX|76401|(254) 965-3187|http://www.fbcstephenville.org
+w628489483|First Methodist Church|32.2196|-98.2040|methodist|150 S Columbia St|Stephenville|TX|76401|(254) 965-5046|https://www.youtube.com/channel/UCZhLzHfEs1uxgWLSnX47jwA
+w628489494|Cornerstone|32.2126|-98.1918||950 Glen Rose Road|Stephenville|TX|76401|(254) 918-5433|https://www.gfcstephenville.com
+w628495594|Green Creek Baptist Church|32.1554|-98.3015|baptist|1199 County Road 380|Dublin|TX|76446|(254) 445-3566|http://www.greenscreekbc.com
+w628498168|Oakdale United Methodist Church|32.2177|-98.2384|methodist|2675 West Overhill Drive|Stephenville|TX|76401|(254) 968-8870|http://www.oakdaleum.org/
+w630292923|Timber Ridge Church|32.2336|-98.2060||253 East Lingleville Road|Stephenville|TX|76401|(254) 434-2507|http://www.timberridgechurch.com/
 w631200565|Graford Church of Christ|32.9348|-98.2624|churchofchrist|7091 State Highway 254|Graford|TX|76449
-w700007581|Possum Kingdom Lake Community Church|32.9089|-98.4372|nondenom|251 North FM 2353|Graford|TX|76449
-w700016823|St. Peter's By the Lake|32.8880|-98.4663||3128 Park Road 36|Graford|TX|76449
-w700033772|Possum Kingdom First Baptist Church|32.9153|-98.3985|baptist|13461 North State Highway 16|Graford|TX|76449
+w700007581|Possum Kingdom Lake Community Church|32.9089|-98.4372|nondenom|251 North FM 2353|Graford|TX|76449|(940) 779-2882|http://pkcommunitychurch.org/
+w700016823|St. Peter's By the Lake|32.8880|-98.4663||3128 Park Road 36|Graford|TX|76449|(940) 659-8166|http://www.stpetersbythelake.com/
+w700033772|Possum Kingdom First Baptist Church|32.9153|-98.3985|baptist|13461 North State Highway 16|Graford|TX|76449|(940) 779-2395|http://www.possumkingdomlake.com
 w700035409|Saint Francis of Assisi Catholic Church|32.9277|-98.3783|catholic|14965 North State Highway 16|Graford|TX|76449|(940) 325-4789
 w700037353|Abundant Life Church|32.9360|-98.2477||124 East Lee Avenue|Graford|TX|76449
-w700222281|Faith Fellowship Chapel|32.8107|-98.0987||108 Pasadena Boulevard|Mineral Wells|TX|76067
-w700226582|First United Methodist Church|32.8102|-98.1108|methodist|301 Northeast 1st Street|Mineral Wells|TX|76067
-w700228980|Well of Life Church|32.8083|-98.0883||2514 East US 180|Mineral Wells|TX|76067
-w700234984|Cornerstone Baptist Church|32.8033|-98.0885|baptist|800 Southeast 25th Avenue|Mineral Wells|TX|76067
-w700236049|Southside Church of Christ|32.7995|-98.0870|churchofchrist|1401 Southeast 25th Avenue|Mineral Wells|TX|76067
-w700236052|St. Mark Lutheran Church|32.8007|-98.0871|lutheran|1201 Southeast 25th Avenue|Mineral Wells|TX|76067
-w700260395|Seventh Day Adventist Church|32.8136|-98.0790|adventist|3710 Ram Boulevard|Mineral Wells|TX|76067
-w700260396|Cityview Community Church|32.8135|-98.0781|nondenom|3800 Ram Boulevard|Mineral Wells|TX|76067
+w700222281|Faith Fellowship Chapel|32.8107|-98.0987||108 Pasadena Boulevard|Mineral Wells|TX|76067|(940) 328-0277
+w700226582|First United Methodist Church|32.8102|-98.1108|methodist|301 Northeast 1st Street|Mineral Wells|TX|76067|(940) 325-4707
+w700228980|Well of Life Church|32.8083|-98.0883||2514 East US 180|Mineral Wells|TX|76067|(940) 325-0755|http://www.welloflife.org/
+w700234984|Cornerstone Baptist Church|32.8033|-98.0885|baptist|800 Southeast 25th Avenue|Mineral Wells|TX|76067|(940) 325-0023|http://eintro.us/cornerstonebaptistchurchminera
+w700236049|Southside Church of Christ|32.7995|-98.0870|churchofchrist|1401 Southeast 25th Avenue|Mineral Wells|TX|76067|(940) 325-1334|http://www.sscoc.cc
+w700236052|St. Mark Lutheran Church|32.8007|-98.0871|lutheran|1201 Southeast 25th Avenue|Mineral Wells|TX|76067|(940) 325-4282|http://www.stmarkmw.org/
+w700260395|Seventh Day Adventist Church|32.8136|-98.0790|adventist|3710 Ram Boulevard|Mineral Wells|TX|76067|(940) 325-8519|http://www.adventist.org/
+w700260396|Cityview Community Church|32.8135|-98.0781|nondenom|3800 Ram Boulevard|Mineral Wells|TX|76067|(940) 325-7696|https://www.cityviewmw.com/planyourvisit
 w700438580|Soul Winners Church of Christ|32.8233|-98.0487|churchofchrist|900 Hood Road|Mineral Wells|TX|76067
 w700442441|New Vision Assembly of God|32.8093|-98.0620|pentecostal|205 Factory Outlet Avenue|Mineral Wells|TX|76067
 w700447423|Palo Pinto United Methodist Church|32.7669|-98.2978|methodist|419 Oak Street|Palo Pinto|TX|76484
-w700447425|Palo Pinto First Baptist Church|32.7664|-98.2975|baptist|234 South 4th Avenue|Palo Pinto|TX|76484
-w700454494|River of Life Church|32.4009|-98.7983||1247 East Main Street|Eastland|TX|76448||https://www.eriveroflife.org/
-w700469695|First United Methodist Church of Eastland|32.4004|-98.8204|methodist|215 South Mulberry Street|Eastland|TX|76448
-w700586908|First Baptist Church|32.2682|-98.8283|baptist|209 Cannel Street|Carbon|TX|76435
-w700630381|Eastside Baptist Church|32.4688|-98.6677|baptist|311 4th Street|Ranger|TX|76470
-w700755731|First Baptist Church of Ranger|32.4727|-98.6832|baptist|409 Walnut Street|Ranger|TX|76470
+w700447425|Palo Pinto First Baptist Church|32.7664|-98.2975|baptist|234 South 4th Avenue|Palo Pinto|TX|76484|(940) 659-2875
+w700454494|River of Life Church|32.4009|-98.7983||1247 East Main Street|Eastland|TX|76448|(254) 629-1015|https://www.eriveroflife.org/
+w700469695|First United Methodist Church of Eastland|32.4004|-98.8204|methodist|215 South Mulberry Street|Eastland|TX|76448|(254) 629-1022|http://www.fumceastland.org
+w700586908|First Baptist Church|32.2682|-98.8283|baptist|209 Cannel Street|Carbon|TX|76435|(254) 639-2560|http://www.finduslocal.com/.../texas/carbon/carbon-community-baptist-church
+w700630381|Eastside Baptist Church|32.4688|-98.6677|baptist|311 4th Street|Ranger|TX|76470|(254) 647-1478|http://eastsidebaptistchurch.com/
+w700755731|First Baptist Church of Ranger|32.4727|-98.6832|baptist|409 Walnut Street|Ranger|TX|76470|(254) 647-3261
 w701439013|St. Barbara's Catholic Church|32.5044|-98.4162|catholic|200 County Road 107|Mingus|TX|76463
 w710306537|Holders Chapel United Methodist Church|32.8037|-98.0042|methodist|501 Holders Chapel Road|Weatherford|TX|76088|(817) 269-8415|https://www.ctcumc.org/churchdetail/625872
 w712094168|Our Lady of Lourdes Catholic Church|32.8094|-98.1159|catholic|108 Northwest 4th Avenue|Mineral Wells|TX|76067|(940) 325-4789|http://www.ollcatholicchurch.com/
-w712094472|First Presbyterian Church|32.8112|-98.1160|presbyterian||Mineral Wells|TX
-w712095538|First Baptist Church|32.8085|-98.1170|baptist|100 Southwest 4th Avenue|Mineral Wells|TX|76067
-w734231380|Daugherty Street Church of Christ|32.3999|-98.8222|churchofchrist|309 South Daugherty Avenue|Eastland|TX|76448||http://www.ds-coc.org/
-w734231397|First Christian Church|32.4004|-98.8193|disciples|215 South Lamar Street|Eastland|TX|76448
-w734231466|Bethel Baptist Church|32.4016|-98.8325|baptist||Eastland|TX
-w734232973|Mountain Top Church|32.3756|-98.9978|nondenom|1498 West Interstate 20|Cisco|TX|76437
+w712094472|First Presbyterian Church|32.8112|-98.1160|presbyterian|300 NW 4th Ave|Mineral Wells|TX|76067|(940) 325-5453|http://en.wikipedia.org/wiki/index.html
+w712095538|First Baptist Church|32.8085|-98.1170|baptist|100 Southwest 4th Avenue|Mineral Wells|TX|76067|(940) 325-2523|http://www.fbcmwtx.org/
+w734231380|Daugherty Street Church of Christ|32.3999|-98.8222|churchofchrist|309 South Daugherty Avenue|Eastland|TX|76448|(254) 629-1040|http://www.ds-coc.org/
+w734231397|First Christian Church|32.4004|-98.8193|disciples|215 South Lamar Street|Eastland|TX|76448|(254) 629-1436|https://disciples.org/congregations/claiming-their-names
+w734231466|Bethel Baptist Church|32.4016|-98.8325|baptist|1306 W Main St|Eastland|TX|76448|(254) 488-9151|http://bethelonline.org/
+w734232973|Mountain Top Church|32.3756|-98.9978|nondenom|1498 West Interstate 20|Cisco|TX|76437|(254) 442-3779|http://www.mymtc.org
 w734236428|Sacred Heart Of Jesus Catholic Church|32.7537|-98.9072|catholic|208 South Miller Street|Breckenridge|TX|76424|(254) 559-2860|https://www.shojcc.org/
-w734236443|First Christian Church|32.7543|-98.9022|disciples|101 East Williams Street|Breckenridge|TX|76424
-w734309860|Palo Pinto County Cowboy Church|32.6281|-98.1096||2731 FM 129|Santo|TX|76472
+w734236443|First Christian Church|32.7543|-98.9022|disciples|101 East Williams Street|Breckenridge|TX|76424|(254) 559-2744|http://disciples.org/congregation/listing/first-christian-church-852/claim
+w734309860|Palo Pinto County Cowboy Church|32.6281|-98.1096||2731 FM 129|Santo|TX|76472|(940) 769-1000|http://www.palopintocowboychurch.com/
 w759079055|Saint Boniface Catholic Church|32.6842|-98.4229|catholic||Palo Pinto|TX
-w805838043|Bluff Dale Methodist Church|32.3502|-98.0224|methodist|877 Church Street|Bluff Dale|TX|76433
-w805846424|Pleasant Valley Church|32.7463|-98.2177|||Palo Pinto|TX
+w805838043|Bluff Dale Methodist Church|32.3502|-98.0224|methodist|877 Church Street|Bluff Dale|TX|76433|(254) 728-3533|http://www.bluffdalemethodist.com/
+w805846424|Pleasant Valley Church|32.7463|-98.2177|baptist|3071 Pleasant Valley Rd|Palo Pinto|TX|76067|(940) 659-3843
 w805856798|Saint John Catholic Church|32.5461|-98.4976|catholic|126 Hickory Street|Strawn|TX|76475|(254) 647-3163|https://stritacatholicranger.org/
-w805856928|Trinity Baptist Church|32.5428|-98.4973|baptist|211 Willow Street|Strawn|TX|76475
+w805856928|Trinity Baptist Church|32.5428|-98.4973|baptist|211 Willow Street|Strawn|TX|76475|(254) 672-5835

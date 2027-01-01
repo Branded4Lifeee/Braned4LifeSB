@@ -1,112 +1,268 @@
-n10074186536|Christ Church Anglican|46.9705|-120.5704|episcopal||Ellensburg|WA
-n11019063970|Parker Heights Presbyterian Church|46.4661|-120.3747|presbyterian||Wapato|WA
-n11034820651|Stone Church|46.6631|-120.5222|||Selah|WA
-n11582976083|Englewood Christian Church|46.6065|-120.5665|||Yakima|WA
+n10074186536|Christ Church Anglican|46.9705|-120.5704|episcopal|2681 Umptanum Rd|Ellensburg|WA|98926|(509) 750-7354
+n11019063970|Parker Heights Presbyterian Church|46.4661|-120.3747|presbyterian|5451 Konnowac Pass Rd|Wapato|WA|98951|(509) 877-2582
+n11034820651|Stone Church|46.6631|-120.5222||497 N Wenas Rd|Selah|WA|98942|(509) 575-3720
+n11582976083|Englewood Christian Church|46.6065|-120.5665||511 N 44th Ave|Yakima|WA|98908|(509) 966-6550|http://Englewoodchristianchurch.com/
 n12732205567|Iglesia Monte De Sion|46.4242|-120.3158|||Buena|WA||||||es
-n13937501114|Liberty Bible Church|46.9967|-120.5462|nondenom||Ellensburg|WA
-n14161466608|Apostolic Faith Center|46.5690|-120.4764|pentecostal||Union Gap|WA
-n14161466623|Abundant Life|46.5903|-120.4885|||Yakima|WA
-n14161466624|Fairview Church|46.5907|-120.4885|||Yakima|WA
-n14161466626|Templo La Hermosa|46.5954|-120.4878|||Yakima|WA||||||es
+n13937501114|Liberty Bible Church|46.9967|-120.5462|nondenom|507 N Pine St|Ellensburg|WA|98926|(509) 955-6600|https://libertyellensburg.org/
+n14161466608|Apostolic Faith Center|46.5690|-120.4764|pentecostal|2321 S 18th St|Union Gap|WA|98903|(509) 573-3796|http://afcyakima.com/
+n14161466623|Abundant Life|46.5903|-120.4885|pentecostal|1014 S Fair Ave|Yakima|WA|98901|(509) 575-0073|https://www.youtube.com/@AbundantLifeYakima
+n14161466624|Fairview Church|46.5907|-120.4885|adventist|1010 S Fair Ave|Yakima|WA|98901|(509) 248-9292|https://www.yakimafairviewsda.org/
+n14161466626|Templo La Hermosa|46.5954|-120.4878|pentecostal|709 S Fair Ave|Yakima|WA|98901|(509) 452-5575|https://templo-la-hermosa-wa.hub.biz|||es
 n356540079|First Reformed Church|46.5773|-120.4037|reformed||Moxee|WA
-n356540663|Mount Hope Church|46.5946|-120.4984|||Yakima|WA
+n356540663|Mount Hope Church|46.5946|-120.4984|baptist|615 S 3rd St|Yakima|WA|98901|(509) 248-3245|http://mthopebaptistchurch1.placeweb.site
 n356541590|Yakima Indian Christian Mission|46.3518|-120.7248|||White Swan|WA
 n356545952|Nile Community Church|46.8107|-120.9209|nondenom||Tieton|WA
-n3821268966|Iglesia del Dios Vivo de Granger|46.3416|-120.1942|pentecostal||Granger|WA||||||es
+n3821268966|Iglesia del Dios Vivo de Granger|46.3416|-120.1942|pentecostal|110 E 1st St|Granger|WA|98932|(509) 830-3716||||es
 n5046860623|Young Life|46.9809|-120.5614|||Ellensburg|WA
-n6582391181|West Valley Foursquare Church|46.5993|-120.5859|pentecostal||Yakima|WA
+n6582391181|West Valley Foursquare Church|46.5993|-120.5859|pentecostal|5802 Summitview Ave #130|Yakima|WA|98908|(509) 972-3303|http://www.wvfc.church/
 n6583508816|Adoration Chapel|46.9993|-120.5431|catholic||Ellensburg|WA
-n6585182957|First Baptist Church|46.4483|-120.4333|baptist||Wapato|WA
-n6717365590|Faith Lutheran Church|46.3726|-120.3234|lutheran||Toppenish|WA
-n8678179044|Highland Community Church|46.6604|-120.7110|nondenom||Cowiche|WA
-r11797160|Saint Michaels Church|46.6034|-120.4994|||Yakima|WA
-r13790462|Holy Family Church|46.5938|-120.5820|||Yakima|WA
-r15570557|First United Methodist Church|46.9940|-120.5441|methodist||Ellensburg|WA
+n6585182957|First Baptist Church|46.4483|-120.4333|baptist|151 W Wapato Rd|Wapato|WA|98951|(509) 877-6373|http://firstbaptistchurchofwapato.com/home.html
+n6717365590|Faith Lutheran Church|46.3726|-120.3234|lutheran|61801 US-97|Toppenish|WA|98948|(509) 865-4681
+n8678179044|Highland Community Church|46.6604|-120.7110|nondenom|16000 Summitview Rd|Cowiche|WA|98923|(509) 945-6788|http://highland.church/
+o108598376790350|Pacific Northwest Church of God|46.5932|-120.6251|pentecostal|PO Box O|Yakima|WA|99336|(509) 396-3021
+o111001295815706|Bethel Church of the Nazarene|46.5783|-120.5227|nazarene|1103 W Mead Ave|Yakima|WA|98902|(509) 457-6162|https://www.yakimabethel.com/
+o11202452246861|Central Lutheran Church|46.5968|-120.5312|lutheran|1604 W Yakima Ave|Yakima|WA|98902|(509) 575-6490|http://www.clcyakima.org/
+o113508758281150|Sunnyside Christian Reform Church|46.3220|-120.0011||612 S 15th St|Sunnyside|WA|98944|(509) 837-2535
+o113790975320269|Ellensburg Presbyterian Church|46.9951|-120.5262|presbyterian|1307 E 3rd Ave|Ellensburg|WA|98926|(509) 925-3149|http://www.eburgpres.org/
+o113854829743826|Iglesia Cristiana|46.5901|-120.4900||1015 S 9th St|Yakima|WA|98901|(360) 843-6256||||es
+o114783600572932|Iglesia Apostolica de la Fe en Cristo Jesus en Yakima|46.5858|-120.5725|pentecostal|1020 S 48th Ave|Yakima|WA|98908|(509) 630-1983||||es
+o115197824832377|Toppenish Longhouse|46.3719|-120.3457||Robbins Rd|Toppenish|WA|98948
+o116234633274723|Iglesia Centro de Fe Yakima|46.5964|-120.5322|pentecostal|1705 W Chestnut Ave|Yakima|WA|98902|(509) 453-2858|http://Linktree.com/centrodefeyakima|||es
+o117230375556896|Amigos del Altisimo|46.6107|-120.5334||1802 Willow St|Yakima|WA|98902|(509) 388-1955
+o11772204698442|Iglesia Manantial de Vida|46.4434|-120.4197||104 E 6th St|Wapato|WA|98951|(509) 388-3273||||es
+o120506285548536|Templo Jerusalem|46.5904|-120.4885||1014 S Fair Ave|Yakima|WA|98901|(509) 575-0073|http://www.templojerusalen.cc|||es
+o121051151198524|Pilgrim Rest Baptist Church|46.5868|-120.4916|baptist|1302 S 8th St|Yakima|WA|98901|(253) 650-4823|http://pilgrimbckenner.org
+o121141855473086|Unity Spiritual Life Center|46.5938|-120.5173||401 S 8th Ave|Yakima|WA|98902|(509) 575-5551|http://UnityYakima.org/
+o122611002349779|Iglesia El Shaddai Yakima Wa|46.5967|-120.4945||515 S 6th St|Yakima|WA|98901|||||es
+o12298649357594|Iglesia Nueva Visión-New Vision Church|46.3285|-120.0254||575 W Yakima Valley Hwy|Sunnyside|WA|98944|(509) 391-7509||||es
+o126453285049614|St. Timothy's Episcopal Church|46.6049|-120.5639|episcopal|4105 Richey Rd|Yakima|WA|98908|(509) 966-7370|http://www.sttimothyyakima.org/
+o13261007560732|Changing Point Church|46.5793|-120.4894||903 Lindy Ln|Yakima|WA|98901|(509) 452-9653|http://www.changingpointe.com
+o134133101956421|Revival City Church|46.5792|-120.4896||903 Lindy Ln|Yakima|WA|98901|(509) 490-4069|http://www.rcyakima.org/
+o139252481882202|Church of Christ|46.6556|-120.5911|churchofchrist|140 Donelson Ln|Yakima|WA|98908
+o141353545989531|West Side Church|46.6011|-120.6003||6901 Summitview Ave|Yakima|WA|98908|(509) 965-2800|https://linktr.ee/WSCYakima
+o141958149367173|Calvary Chapel Toppenish|46.3687|-120.3146|nondenom|408 W 6th Ave|Toppenish|WA|98948|(509) 865-7972|http://www.cctoppenish.com/
+o142341460044880|Satus Shaker Church|46.3584|-120.2512|||Toppenish|WA
+o146231535873730|Peace of Christ|46.7311|-120.6971||201 E Second St|Naches|WA|98937|(509) 653-2527|https://www.nachespeaceofchrist.com/
+o147022128179680|Calvary Bible Church|46.3842|-120.3133|nondenom|105 Goldendale Ave|Toppenish|WA|98948|(509) 865-3456|http://cbcneenah.org
+o149591592309730|New Life Church|46.3253|-120.0103||321 S 8th St|Sunnyside|WA|98944|(509) 515-0944|http://www.nlife.church/
+o151279562184287|Presbyterian Church Wapato|46.4440|-120.4213|presbyterian|502 S Satus Ave|Wapato|WA|98951|(509) 877-2683|http://www.pcusa.org
+o151859988003078|Iglesia La Luz Del Mundo-Yakima, Washington.|46.5955|-120.5177||707 W Spruce St|Yakima|WA|98902|||||es
+o156179100757243|Tabernaculo De La Fe|46.5936|-120.4909||802 E Adams St|Yakima|WA|98901|(509) 966-2293
+o156217890031187|Together Church|46.6105|-120.5038||509 N 4th St|Yakima|WA|98901|(509) 248-2291|http://together.church
+o156293000301398|Selah Covenant Church|46.6714|-120.5370||560 McGonagle Rd|Selah|WA|98942|(509) 697-6116|http://selahcov.com/
+o158747248777526|Victory City Church|46.3235|-120.0155||327 E Edison Ave|Sunnyside|WA|98944|(509) 832-1017
+o159763371196268|Living Waters Ministry|46.3241|-120.0080||906 E Edison Ave|Sunnyside|WA|98944|(509) 502-4445
+o160657739567140|Church of Christ|46.5894|-120.4891|churchofchrist|910 La Salle St|Yakima|WA|98901|(509) 248-7985|http://church-of-christ.org/
+o162883706935630|Naches Bible Baptist Church|46.7311|-120.7022|baptist|27 W Second St|Naches|WA|98937|(509) 929-5025|https://nachesbiblebaptistchurch.wordpress.com
+o163471359957374|Granger Seventh Day Adventist Church|46.3437|-120.1934|adventist|200 Sunnyside Ave|Granger|WA|98932|(509) 854-1456
+o16349711218305|First Baptist Church|46.5608|-120.4782|baptist|2706 S 2nd St|Union Gap|WA|98903|(509) 453-1965|http://fbctyler.org
+o163511011644214|Vineyard Christian Fellowship of Yakima|46.6054|-120.5047|nondenom|221 E Martin Luther King Jr Blvd|Yakima|WA|98901|(509) 453-2343|http://www.yakimavineyard.com/
+o164338917142821|Independent Indian Shaker Church|46.3643|-120.7319||Signal Peak Rd|White Swan|WA|98952||https://www.bizapedia.com/wa/independent-indian-shaker-church-of...
+o165006731456980|Wellspring Christian Fellowship|46.9954|-120.5430||306 N Sprague St|Ellensburg|WA|98926|(509) 925-3322|http://www.ellensburgwellspring.com/
+o165010306290261|Iglesia Palabra de Vida - IPHC|46.3168|-120.0056||1108 E Lincoln Ave|Sunnyside|WA|98944|(509) 643-1397||||es
+o166101947638659|The Salvation Army Yakima Temple|46.6050|-120.5301|salvation|419 N 16th Ave|Yakima|WA|98902|(509) 457-0796|http://yakimatemple.salvationarmy.org/
+o167365164354804|The Potter's House Christian Center|46.5977|-120.5183||102 S 7th Ave|Yakima|WA|98902
+o168928296253987|Yakima Bible Baptist Church|46.5938|-120.5916|baptist|6201 Tieton Dr|Yakima|WA|98908|(509) 966-1912
+o172132741429385|Valley Life Church|46.5854|-120.5322||1709 W Nob Hill Blvd|Yakima|WA|98902|(509) 426-4440|http://www.valleylifeyakima.org/
+o173200117905517|House Of Grace Missionary Church|46.5922|-120.4927||901 S 7th St|Yakima|WA|98901|(509) 406-2245
+o175148147241817|Ahtanum Church of Christ|46.5581|-120.5677|churchofchrist|4361 Ahtanum Rd|Yakima|WA|98903|(509) 961-5111
+o178487413768162|Iglesia Pentecostal Cristo Vive|46.5982|-120.5229|pentecostal|2 S 10th Ave|Yakima|WA|98902|(509) 985-4257||||es
+o185833139687823|NLC Church|46.5925|-120.5549||3414 Tieton Dr|Yakima|WA|98902|(980) 329-8032|http://www.ourlifechurch.org/
+o186341298961076|Nile Community Church|46.8618|-120.9550|nondenom|60 Bedrock Ln|Naches|WA|98937|(509) 658-2904
+o187071194770344|Champions Centre Yakima|46.5788|-120.6370||1450 S 96th Ave|Yakima|WA|98908|(253) 475-6464|https://www.cc.church/yakima/
+o188700537092870|New Generation Family Worship Center|46.5581|-120.6275||8806 Ahtanum Rd|Yakima|WA|98903|(509) 965-5457|http://www.churchofgod.cc
+o191211834420987|Iglesia Apostolica Unida|46.5890|-120.4952|pentecostal|1111 S Naches Ave|Yakima|WA|98901|(509) 494-9601||||es
+o192015758234265|Topenish church|46.3788|-120.3256||507 S Juniper St|Toppenish|WA|98948|(509) 830-2137
+o192940672862146|Shepherd's Heart Church|46.5981|-120.5230||2 S 10th Ave|Yakima|WA|98902|(509) 494-0300|http://www.shepherdsheartchurch.com
+o193646862070016|Christ Lutheran Church|46.6034|-120.5840|lutheran|5606 W Lincoln Ave|Yakima|WA|98908|(509) 966-1720|http://christlutheranyakima.org/
+o19566407520658|Calvary Chapel Yakima|46.5855|-120.5618|nondenom|1021 S 40th Ave Ste 7|Yakima|WA|98908|(509) 249-1464|http://calvaryyakima.com
+o20000334241979|St. Peter Claver Catholic Church|46.4435|-120.4211|catholic|509 S Satus Ave|Wapato|WA|98951|(509) 877-2813|https://stpeterclaver.blogspot.com/
+o201839351286366|The Church of God - Yakima Valley|46.6511|-120.5310|pentecostal|216 S 1st St|Selah|WA|98942|(870) 615-9088
+o202136316421235|Mountainview Church|46.5992|-120.6038||7105 Alpine Way|Yakima|WA|98908|(509) 966-5422|https://www.mountainview.fm/
+o206015714339698|Wilbur Memorial United Methodist|46.3862|-120.7301|methodist|90 1st St|White Swan|WA|98952|(509) 874-2736|http://umc.org
+o209004633273134|Stone Church|46.6077|-120.5530||3303 Englewood Ave|Yakima|WA|98902|(509) 575-3720|http://www.stone.church/
+o20911257411457|Stone Church Lower Valley|46.4061|-120.2804||913 Vintage Valley Pkwy|Zillah|WA|98953
+o212035855321200|Resplandor del rey|46.3777|-120.2966|pentecostal|12 N J St|Toppenish|WA|98948|(509) 853-5926
+o212389320325814|New Hope Chapel|46.5682|-120.5142||2007 Cornell Ave|Yakima|WA|98903|(509) 452-1764|http://newhopeyakima.blogspot.com
+o21332452053583|Apostolic Assembly of Wapato|46.4441|-120.4184|pentecostal|501 S Simcoe Ave|Wapato|WA|98951|(509) 307-1150|http://dandb.com
+o213332402226590|Yakima Covenant Church|46.6013|-120.5896||6015 Summitview Ave|Yakima|WA|98908|(509) 966-1900|http://www.yakimacovenant.org/
+o216804626745747|Trinity Family Fellowship|46.5923|-120.5263||605 S 13th Ave|Yakima|WA|98902|(509) 248-9405|http://www.trinityyakima.com/
+o217003950767123|Iglesia Adventista del Séptimo Día|46.5887|-120.5437|adventist|904 S 26th Ave|Yakima|WA|98902|||||es
+o217700898420136|Faith Baptist Church|46.9891|-120.5447|baptist|401 S Ruby St|Ellensburg|WA|98926|(509) 933-2199|http://www.fbclafayette.org
+o220113068269463|Calvary Chapel Ellensburg|46.9835|-120.5412|nondenom|504 E Mountain View Ave|Ellensburg|WA|98926|(509) 968-5555|http://calvaryellensburg.com/
+o221100367107430|Iglesia Apostolica Minsterio de restauracion|46.6673|-120.5297|pentecostal|1061 Selah Loop Rd|Selah|WA|98942|(509) 859-4272||||es
+o221804535566041|Life Church|46.5523|-120.4752||3505 Main St|Union Gap|WA|98903|(509) 594-8299|http://www.ourlifechurch.org/
+o222560278189531|Living Water|46.3453|-120.1939||225 3rd Ave|Granger|WA|98932|(509) 854-1781|http://livingwater-granger.com/
+o222721636245022|Templo Bautista|46.5771|-120.4763|baptist|1808 E Mead Ave|Union Gap|WA|98903|(509) 792-0665|http://templobautistadeyakima.org/|||es
+o227902404597281|Calvary Baptist Church|46.5714|-120.5190|baptist|903 W Washington Ave|Yakima|WA|98903|(509) 452-9506|http://CalvaryBaptistYakima.org/
+o22802658391655|Tieton Presbyterian Church|46.7022|-120.7629|presbyterian|740 Franklin Rd|Tieton|WA|98947|(509) 673-4621
+o229022545187115|Church of the Nazarene|46.4459|-120.4227|nazarene|311 W 3rd St|Wapato|WA|98951|(509) 877-2332|https://church-of-the-nazarene-wa-22.hub.biz/
+o231187731724205|Apostolic Faith Church|46.5962|-120.5008|pentecostal|501 S 2nd St|Yakima|WA|98901|(509) 452-9981|https://www.apostolicfaith.org/
+o231770908818240|Resurrection Parish Zillah|46.4047|-120.2576||704 Schooley Rd|Zillah|WA|98953|(509) 829-5433|http://www.resurrectionparish.us
+o233310334315454|Sacred Road Ministries|46.4067|-120.4754||4711 Branch Rd|Wapato|WA|98951|(509) 930-5903|https://sacredroadministries.com/www
+o235320138138378|Swiftwater Church|46.9715|-120.6350||4931 Manastash Rd|Ellensburg|WA|98926|(509) 955-8655|http://www.Swiftwaterchurch.com/
+o235364750936586|Templo La Hermosa Gleed IPHC|46.6596|-120.6029|pentecostal|1800 Old Naches Hwy|Yakima|WA|98908|(509) 504-3663|https://tlhgleed.churchtrac.com/|||es
+o237097311035356|Simply Jesus Church|46.5996|-120.5610||3902 Summitview Ave|Yakima|WA|98902|(509) 307-7953|https://simplyjesuschurch.org/
+o237657999885293|Bethlehem Lutheran Church|46.5929|-120.5175|lutheran|801 Tieton Dr|Yakima|WA|98902|(509) 457-5822|https://www.blcyakima.org/
+o237812970989898|Iglesia En Movimiento|46.5964|-120.5242||102 S 11th Ave|Yakima|WA|98902|(509) 577-0889|https://iglesia-en-movimiento.hub.biz|||es
+o238120939103019|Great Commandments Ministry|46.7173|-120.7230||71 Dilley Rd|Tieton|WA|98947|(509) 673-2290|http://www.gcmacts.com
+o238336219144103|Iglesia Adventista del Séptimo Día|46.5562|-120.4803|adventist|3114 4th St|Union Gap|WA|98903|(509) 833-2391||||es
+o238408959491549|Ahtanum Mission Park|46.5315|-120.7599||17740 Ahtanum Rd|Yakima|WA|98903|(509) 966-0865|http://www.yakimadiocese.org
+o23952281762218|Spanish Assembly Of God Church|46.4471|-120.4255|pentecostal|500 W 2nd St|Wapato|WA|98951|(509) 877-3143
+o240182349649666|Cascade Valley - German Baptist Brethren Church|46.9282|-120.4755|mennonite|230 Tozer Rd|Ellensburg|WA|98926|(509) 925-9845|https://www.ogbbc.org
+o242676156647044|Yakima Seventh-day Adventist Church|46.6050|-120.5538|adventist|507 N 35th Ave|Yakima|WA|98902|(509) 452-2041|https://yakimasda.org/
+o244657530367240|East Valley Foursquare Church|46.6071|-120.4717|pentecostal|101 Butterfield Rd|Yakima|WA|98901|(509) 575-1490|https://linktr.ee/heightsfoursquarechurch
+o246469885452127|Iglesia Biblica Sinai|46.7027|-120.7563||404 Elm St|Tieton|WA|98947|(509) 895-7710|https://www.crosslink.info/projects/iglesiabiblicasinai/|||es
+o246896583109509|Saint Andrew's Presbyterian - Yakima PCA Church|46.6062|-120.5061|presbyterian|225 N 2nd St|Yakima|WA|98901|(509) 426-3211|https://saintandrewsyakima.org/
+o249539738367492|The Alliance - A Church For Yakima|46.5888|-120.5571||902 S 36th Ave|Yakima|WA|98902|(509) 966-9111|http://yakimachurch.org/
+o254452462308083|Tabernaculo De David|46.3312|-120.1080||100 W Outlook Rd|Outlook|WA|98938
+o255754047968678|Sunnyside PDC Church|46.3168|-120.0003||1510 E Lincoln Ave|Sunnyside|WA|98944|(800) 642-2112
+o261207635318623|Full Gospel Holiness Church|46.5654|-120.5099|pentecostal|2120 S 3rd Ave|Yakima|WA|98903|(509) 452-5263
+o263371938714880|West Valley Missionary Church|46.5825|-120.6563||11107 Wide Hollow Rd|Yakima|WA|98908|(509) 966-6322|http://www.westvalleymc.org/
+o269487828452880|Hope for the Nations Foursquare Church|46.3800|-120.3158|pentecostal|606 Washington Ave|Toppenish|WA|98948|(509) 865-5940|http://www.hope4nations.org/
+o270477671772676|Holy Redeemer Church|46.5731|-120.5070|catholic|1707 S 3rd Ave|Yakima|WA|98902|(509) 248-2241|http://www.holyredeemeryakima.org/
+o272039125111354|River Church of Moxee|46.5535|-120.3838||220 E Seattle Ave|Moxee|WA|98936|(509) 225-9108|http://riverchurchmoxee.com/
+o274627614082953|Buena First Baptist Church|46.4240|-120.3158|baptist|81 Cron Rd|Zillah|WA|98953|(509) 865-4992|http://www.abc-usa.org
+o277788537883095|Bible Believers Baptist Church|46.5537|-120.4763|baptist|3401 1st St|Union Gap|WA|98903|(509) 248-4739|http://www.biblebelievers.com
+o279537202409453|Centro Cristiano De Alabanza|46.3900|-120.3361||1031 E McDonald Rd|Toppenish|WA|98948|(509) 480-7007|https://ccda.churchcenter.com/home
+o28343590681253|Iglesia Cristiana Vida Abundante|46.3212|-120.0123||700 S 6th St|Sunnyside|WA|98944|||||es
+o28601584860119|Breakthrough Church|46.5547|-120.4954||1218 & 1220|Union Gap|WA|98903|(509) 453-6813
+o29389964731006|Trinity Church of the Nazarene|46.6073|-120.5470|nazarene|2805 Englewood Ave|Yakima|WA|98902|(509) 452-1255|http://www.trinitynazyakima.org/
+o32681148505390|Connections Church|46.6056|-120.5049||221 E Martin Luther King Jr Blvd|Yakima|WA|98901|(509) 457-6010|http://connectionstogod.com
+o34632516382490|Wiley Union Church|46.5551|-120.6486||2711 S Wiley Rd|Yakima|WA|98903|(509) 965-2376|https://www.wileyunionchurch.com/
+o36053335625171|Life Church - An Apostolic Church|46.6718|-120.5329|pentecostal|330 McGonagle Rd|Selah|WA|98942|(509) 350-2080|http://www.ourlifechurch.org
+o42251667003800|Sun Valley Church|46.5773|-120.4744||2002 E Mead Ave|Union Gap|WA|98903|(509) 965-6800|https://www.sunvalleychurch.org/
+o45183953923785|Grace Temple Ministries|46.6090|-120.5333||1801 Jerome Ave|Yakima|WA|98902|(509) 654-5964|http://gracetempleministries.com
+o46390887464037|Ellensburg Baptist Church|46.9968|-120.5462|baptist|506 N Pine St|Ellensburg|WA|98926|(509) 859-1712|https://ellensburgbaptist.com/
+o48524562951792|East Valley Church|46.5778|-120.4042||7203 E Mieras Rd|Yakima|WA|98901|(509) 452-6138
+o49014002245612|Redeemed City Church|46.6039|-120.5451||2701 W Lincoln Ave|Yakima|WA|98902|(509) 972-1895|http://www.redeemedcity.com/
+o49777259564661|Korean Presbyterian Church|46.6131|-120.5491|presbyterian|3001 Castlevale Rd|Yakima|WA|98902|(509) 575-4695|http://koreanpresbyterianchurch13.placeweb.site|||ko
+o50364163870994|One Life Family Worship|46.5925|-120.5549||3414 Tieton Dr|Yakima|WA|98902|(509) 248-2880|http://www.cotm.net
+o52536941098784|Victory Church of God In Christ|46.5899|-120.4947|pentecostal|1016 S 6th St|Yakima|WA|98901|(509) 576-0685|https://victory-church-of-god-in-christ-wa.hub.biz
+o53020576105745|Calvary Selah|46.6433|-120.5301||619 S 1st St|Selah|WA|98942|(509) 952-4994|http://www.calvaryselah.org/
+o55963678576891|Restoration Church|46.5964|-120.5322||1705 W Chestnut Ave|Yakima|WA|98902|(509) 452-2080|http://www.restorationyakima.com/
+o55990225447913|Renew Church|46.5673|-120.4744||2408 N Rudkin Rd|Yakima|WA|98903|(509) 406-9115|http://renuevo.carrd.co/
+o56894577432955|Spirit Alive Wesleyan Church|46.6123|-120.4520|methodist|3601 Mountainview Ave|Yakima|WA|98901|(509) 225-6750|http://spiritaliveyakima.org/
+o60417843991393|The River Church|46.5565|-120.3915||255 W Seattle Ave|Moxee|WA|98936|(509) 248-1684|http://theriverchurchmoxee.com
+o61323594909966|Wapato Bible Baptist|46.4418|-120.4345|baptist|211 Horschel Rd|Wapato|WA|98951|(509) 877-3315|http://wapatobiblebaptist.wordpress.com/
+o61771694632364|Calvary Mission|46.5873|-120.4943||1223 S 6th St|Yakima|WA|98901|(509) 248-0120
+o62580270354003|Hope Fellowship|46.3181|-120.6301||14531 Pumphouse Rd|White Swan|WA|98952|(509) 930-0346|http://www.sacredroadministries.com/www.
+o63137696627462|Life Church West Iglesia Vida|46.6009|-120.5985||6711 Summitview Ave|Yakima|WA|98908|(509) 966-1630|https://www.lifechurchyakima.com/about-us/|||es
+o65610329188972|Church on the Rock Wapato|46.4441|-120.4197||501 S Wapato Ave|Wapato|WA|98951|(509) 877-6127|https://church-on-the-rock-wa-3.hub.biz/
+o69682927643702|Bible Baptist Church|46.6910|-120.5470|baptist|20 Tibbling Rd|Selah|WA|98942|(509) 697-8895|http://www.selahbaptist.org
+o70421846329260|Wapato Spanish SDA Church|46.4434|-120.4187|adventist|512 S Simcoe Ave|Wapato|WA|98951|(509) 426-5890|http://wapatosda.org/
+o70465803247252|Selah Nazarene Church|46.6581|-120.5303|nazarene|401 N 1st St|Selah|WA|98942|(509) 697-4342
+o71231967553205|Tampico Community Church|46.5355|-120.8662|nondenom|23031 Lower Ahtanum Rd|Yakima|WA|98903|(509) 966-8223
+o71798148601412|Shiloh Christian Center|46.6005|-120.5201||112 N Pierce Ave|Yakima|WA|98902|(509) 248-4609|http://www.shilohhousingproject.com/
+o73881739862857|St. Mary Catholic Church|46.3823|-120.7335|catholic|360 Signal Peak Rd|White Swan|WA|98952|(509) 874-2436|http://www.stmaryhuntington.org
+o74308023605426|Terrace Heights Baptist Church|46.5932|-120.4463|baptist|619 S 41st St|Yakima|WA|98901|(509) 248-1684|http://www.terraceheightsbaptist.com/
+o7576970201600|Iglesia Cristiana Reformada De Toppenish|46.3842|-120.3128||105 Goldendale Ave|Toppenish|WA|98948|||||es
+o76976582062749|Ahtanum Pioneer Church|46.5579|-120.6223||8500 Ahtanum Rd|Yakima|WA|98903|(509) 965-0444|http://ahtanumpioneer.org/
+o77019106143482|Central Valley SDA Spanish Church|46.3801|-120.3382|adventist|62541 US Highway 97|Toppenish|WA|98948|(509) 537-9443|http://www.centralvalleyspanishsda.org/
+o77188172057212|Christian Worship Center|46.4085|-120.2731||204 Cheyne Rd|Zillah|WA|98953|(509) 829-6965|http://www.cwczillah.org/
+o78348299635709|Central Valley Church of God Wapato|46.4408|-120.4254|pentecostal|810 S Naches Ave|Wapato|WA|98951|(509) 759-9054|http://churchofgodwapato.com/
+o78535268379600|Living Faith Victory Center|46.5925|-120.5549||3414 W Tieton Dr|Yakima|WA|98902|(509) 575-5382|http://lfvc.church/
+o80287977037162|St. Aloysius Catholic Church|46.3808|-120.3072|catholic|213 N Beech St|Toppenish|WA|98948|(509) 865-4725|http://www.yakimadiocese.org/diocese-yakima-parishes/parishes/item/st-aloysius-parish
+o82107232181603|Changing Pointe Church|46.5765|-120.5574||1510 S 36th Ave|Yakima|WA|98902|(509) 452-9653|http://www.changingpointe.com/
+o82395793717703|New Jerusalem Baptist Church|46.5912|-120.4950|baptist|915 S Naches Ave|Yakima|WA|98901|(509) 453-8824|https://www.sbc.net/
+o83624638120902|Intersection Church (iChurch)|46.5523|-120.4750||3505 Main St|Union Gap|WA|98903|(509) 965-4816|http://yakimaintersectionchurch.com
+o85966432336523|Iglesia Centro De Restauracion|46.5971|-120.5734||14 N 48th Ave|Yakima|WA|98908|(509) 901-3298|http://yakimavision.com/|||es
+o87823665768739|Oldtown Gateway Assembly|46.5531|-120.4767|pentecostal|3412 1st St|Union Gap|WA|98903|(509) 453-0047|https://gateway-oldtown-assembly.hub.biz/
+o87964583050591|Terrace Heights Presbyterian Church|46.6067|-120.4430|presbyterian|4303 Maple Ct|Yakima|WA|98901|(509) 452-3861|http://www.terraceheightsepc.com/
+o88850116079360|Crosspoint Church|46.5587|-120.6133||7803 Ahtanum Rd|Yakima|WA|98903|(509) 966-3842|https://crosspointyak.church/
+o91122417573832|Emmanuel IPHC of Yakima|46.4439|-120.4216|pentecostal|502 S Satus Ave|Wapato|WA|98951||https://www.youtube.com/@Templo_Emanuel
+o92133456396513|Iglesia De Cristo Ebenezer Sunnyside Wa|46.3307|-120.0060||344 N 11th St|Sunnyside|WA|98944|(509) 430-5333||||es
+o93847346678727|Catholic Family & Child Services|46.5937|-120.5795|catholic|5301 Tieton Dr|Yakima|WA|98908|(509) 965-7100|http://www.cfcsyakima.org
+o95670366775540|Our Saviour's Evangelical Lutheran Church|46.3171|-120.0373|lutheran|1106 Taylor St|Sunnyside|WA|98944|(509) 837-4550|http://oselcsunnyside.org/
+o9717240029121|Church of Christ|46.9888|-120.5328|churchofchrist|408 S Maple St|Ellensburg|WA|98926|(509) 925-1822|http://www.ellensburgchurchofchrist.com/
+r11797160|Saint Michaels Church|46.6034|-120.4994|episcopal|5 S Naches Ave|Yakima|WA|98901|(509) 453-4881|https://spokanediocese.org/church/stmichaelsmission/
+r13790462|Holy Family Church|46.5938|-120.5820|catholic|5315 Tieton Dr|Yakima|WA|98908|(509) 966-0830|http://www.holyfamilyyakima.org/
+r15570557|First United Methodist Church|46.9940|-120.5441|methodist|210 N Ruby St|Ellensburg|WA|98926|(509) 962-9257|http://ellensburgumc.org/
 r17655845|Apostolic Assembly - Puerta de Cielo|46.3168|-120.0005|pentecostal||Sunnyside|WA
-r17657778|Sunnyside United Methodist Church|46.3242|-120.0081|methodist||Sunnyside|WA
-r18084399|St. Juan Diego Parish|46.6568|-120.7107|catholic||Cowiche|WA
-r18247099|Our Lady of Guadalupe Parish|46.3475|-120.1868|catholic||Granger|WA
+r17657778|Sunnyside United Methodist Church|46.3242|-120.0081|methodist|906 E Edison Ave|Sunnyside|WA|98944|(509) 837-4818|http://sunnyside-umc.org
+r18084399|St. Juan Diego Parish|46.6568|-120.7107|catholic|15800 Summitview Rd|Cowiche|WA|98923|(509) 678-4164
+r18247099|Our Lady of Guadalupe Parish|46.3475|-120.1868|catholic|606 E Ave|Granger|WA|98932|(509) 854-1558|http://www.yakimadiocese.org/html/index.cfm
 w1030184402|Iglesia de Cristo Maranatha|46.5855|-120.5198|||Yakima|WA||||||es
-w1030201376|Tieton Drive Bible Chapel|46.5933|-120.5667|mennonite||Yakima|WA
-w1030205345|Christian Life Center|46.6103|-120.5625|||Yakima|WA
-w1030478185|Summit View Church of Christ|46.5983|-120.6060|churchofchrist||Summitview|WA
-w1030478863|The Cross Church|46.5999|-120.6239||8700 Summitview Avenue|Yakima|WA
-w1030480435|Redeemer Lutheran Church|46.5937|-120.6442|lutheran|10203 Tieton Drive|Yakima|WA
+w1030201376|Tieton Drive Bible Chapel|46.5933|-120.5667|mennonite|4305 Tieton Dr|Yakima|WA|98908|(509) 966-6190|http://www.tietondrivebiblechapel.org/
+w1030205345|Christian Life Center|46.6103|-120.5625||716 N 40th Ave|Yakima|WA|98908|(509) 248-2015|http://myclc.life/
+w1030478185|Summit View Church of Christ|46.5983|-120.6060|churchofchrist|100 N 72nd Ave|Summitview|WA|98908|(509) 965-7336|http://www.summitviewchurch.net/
+w1030478863|The Cross Church|46.5999|-120.6239||8700 Summitview Avenue|Yakima|WA|98908|(509) 966-0180|https://www.facebook.com/groups/TheCrossChurch/
+w1030480435|Redeemer Lutheran Church|46.5937|-120.6442|lutheran|10203 Tieton Drive|Yakima|WA|98908|(509) 248-6919|http://www.redeemer-yakima.org/
 w1030512027|Saint Paul Cathedral|46.5960|-120.5254|catholic|15 South 12th Avenue|Yakima|WA|98902|(509) 575-3713|https://stpaulyakima.org/
-w1030520209|United Christian Church of Yakima|46.6017|-120.4443|||Yakima|WA
-w1030529477|Bethel Church|46.5967|-120.4945|||Yakima|WA
-w1030536534|Ahtanum Valley Assembly of God|46.5587|-120.6132|pentecostal|7803 Ahtanum Road|Yakima|WA|98903
-w1031390574|Iglesia del Valle|46.3769|-120.3052|||Toppenish|WA||||||es
-w1101801156|Community Alliance Church|46.5923|-120.7099|||Summitview|WA
-w1103975850|Wiley Heights Covenant Chruch|46.5506|-120.6757|||Ahtanum|WA
+w1030520209|United Christian Church of Yakima|46.6017|-120.4443||317 S 41st St|Yakima|WA|98901|(509) 248-6104|http://www.dexknows.com/INFO/5092486104
+w1030529477|Bethel Church|46.5967|-120.4945|episcopal|515 S 6th St|Yakima|WA|98901|(509) 248-4865|http://bethelame.org
+w1030536534|Ahtanum Valley Assembly of God|46.5587|-120.6132|pentecostal|7803 Ahtanum Road|Yakima|WA|98903|(509) 966-3842|http://www.avassembly.org
+w1031390574|Iglesia del Valle|46.3769|-120.3052||308 E Toppenish Ave|Toppenish|WA|98948|(509) 865-3239|http://www.iglesiadelvalle.org/|||es
+w1101801156|Community Alliance Church|46.5923|-120.7099||14890 Tieton Dr|Summitview|WA|98908|(509) 494-6284|https://www.communityalliancechurchyakima.com/
+w1103975850|Wiley Heights Covenant Chruch|46.5506|-120.6757||12504 Gilbert Rd|Ahtanum|WA|98903|(509) 966-2383|http://www.wileyheightscovenant.org/
 w1151680841|Ecumenical Church|46.9958|-120.5414|quaker|400 North Anderson Street|Ellensburg|WA
-w1304587947|St. John Church|46.7317|-120.6996|catholic|206 Moxee Avenue|Naches|WA
+w1304587947|St. John Church|46.7317|-120.6996|catholic|206 Moxee Avenue|Naches|WA|98937|(509) 653-2534|http://www.yakimadiocese.org/
 w1381035057|Inglesia Yehshua Esperanza Viva|46.9849|-120.4172||212 Main Street|Kittitas|WA|98934
-w1391247201|All Tribes Christian Life Center|46.4199|-120.4006|||Wapato|WA
+w1391247201|All Tribes Christian Life Center|46.4199|-120.4006|pentecostal|91 Progressive Rd|Wapato|WA|98951|(509) 877-3084
 w1421655797|Indian Shaker Church|46.3090|-120.1997|||Granger|WA
 w1498092254|Saint Joseph's Mission|46.5313|-120.7587|||Yakima|WA
-w207104784|Terrace Heights Assembly of God|46.6086|-120.4445|pentecostal|4101 Maple Avenue|Yakima|WA
+w207104784|Terrace Heights Assembly of God|46.6086|-120.4445|pentecostal|4101 Maple Avenue|Yakima|WA|98901|(509) 576-8819|http://ag.org/
 w264169116|Free Methodist Church|46.3168|-120.0056|methodist||Sunnyside|WA
 w264205187|Saint Joseph Church|46.3187|-120.0126|catholic|920 South 6th Street|Sunnyside|WA|98944|(509) 837-2243|http://www.saintjosephsunnyside.org/
-w264332059|Holy Trinity Episcopal Church|46.3236|-120.0155|episcopal||Sunnyside|WA
+w264332059|Holy Trinity Episcopal Church|46.3236|-120.0155|episcopal|Central Park|Sunnyside|WA|98944|(509) 837-4727
 w264394005|First Church of Christ|46.3252|-120.0018|churchofchrist||Sunnyside|WA
 w264467001|Sunnyside Church of Christ|46.3240|-120.0032|churchofchrist|1312 East Edison Avenue|Sunnyside|WA|98944||https://sunnysidechurchofchrist.com/
 w264485496|Iglesia de Cristo|46.3211|-120.0126|catholic||Sunnyside|WA||||||es
 w264485499|Sunnyside Grace Brethren Church|46.3222|-120.0113|mennonite|703 Franklin Avenue|Sunnyside|WA|98944|(509) 837-6096|https://www.sunnysidegrace.org/
 w264550617|Calvary Lutheran Church|46.3199|-120.0055|lutheran||Sunnyside|WA|98944|(509) 837-6771|http://www.calvarylcs.com/
-w264550619|Cornerstone Assembly of God|46.3314|-120.0153|pentecostal||Sunnyside|WA
+w264550619|Cornerstone Assembly of God|46.3314|-120.0153|pentecostal|400 North Ave|Sunnyside|WA|98944|(509) 830-3697|http://cornerstonechurchsunnysidewa.com/
 w264550621|Netherlands Reformed Congregation|46.3207|-120.0011|||Sunnyside|WA
 w264550626|Liberty Baptist Church|46.3256|-120.0416|baptist||Sunnyside|WA
 w264550627|Oasis Community Church|46.3307|-120.0057|nondenom||Sunnyside|WA
-w267361937|Mt Olive Lutheran Church|46.5936|-120.6129|lutheran||Summitview|WA
+w267361937|Mt Olive Lutheran Church|46.5936|-120.6129|lutheran|7809 Tieton Dr|Summitview|WA|98908|(509) 966-2190|https://www.MountOliveYakima.org/
 w267361938|Westside Baptist Church|46.6011|-120.6004|baptist|6901 Summitview Avenue|yakima|WA|98908
-w272706592|Saint Andrews Catholic Church|46.9894|-120.5302|catholic||Ellensburg|WA
-w273194102|Family Christian Center Assembly|46.9918|-120.5385|||Ellensburg|WA
+w272706592|Saint Andrews Catholic Church|46.9894|-120.5302|catholic|401 S Willow St|Ellensburg|WA|98926|(509) 962-9819|https://st-andrewsparish.org
+w273194102|Family Christian Center Assembly|46.9918|-120.5385||701 E Capitol Ave|Ellensburg|WA|98926|(509) 925-3310|http://www.eburgfcc.com/
 w325103070|First Baptist Church|46.3249|-120.0106|baptist|401 South 8th Street|Sunnyside|WA|98944|(509) 837-3084|https://fbcsunnyside.org/
 w378701472|Parkside Missionary Church|46.3402|-120.1949|||Granger|WA
 w378707824|Iglesia Roca de Salvacion|46.3416|-120.1962|pentecostal||Granger|WA||||||es
 w379959708|Grace Lutheran Church|46.4001|-120.2527|lutheran||Zillah|WA
-w379982651|Christ Episcopal Church|46.4035|-120.2629|episcopal||Zillah|WA
-w379982665|Zillah Community Church of 7th Day Adventists|46.4032|-120.2621|adventist||Zillah|WA
-w380003895|Zillah Faith Community Church|46.4105|-120.2478|nondenom|300 West Centennial Drive|Zillah|WA|98953
-w380003901|Catholic Church of the Resurrection|46.4090|-120.2558|catholic|704 Schooley Road|Zillah|WA|98953
-w380006878|First Baptist Church|46.4003|-120.2468|baptist||Zillah|WA
-w380006881|Valley Covenant Community Church|46.3992|-120.2524|nondenom||Zillah|WA
+w379982651|Christ Episcopal Church|46.4035|-120.2629|episcopal|400 2nd Ave|Zillah|WA|98953|(509) 829-3020|http://christchurchzillah.com/
+w379982665|Zillah Community Church of 7th Day Adventists|46.4032|-120.2621|adventist|202 5th St|Zillah|WA|98953|(509) 829-5561|https://www.zillahadventist.org/
+w380003895|Zillah Faith Community Church|46.4105|-120.2478|nondenom|300 West Centennial Drive|Zillah|WA|98953|(509) 829-6084|http://zillahfaithcommunity.org/
+w380003901|Catholic Church of the Resurrection|46.4090|-120.2558|catholic|704 Schooley Road|Zillah|WA|98953|(509) 314-6460|http://www.resurrectionparish.us/
+w380006878|First Baptist Church|46.4003|-120.2468|baptist|1504 2nd Ave|Zillah|WA|98953|(509) 829-6853|http://www.mountainviewzillah.com
+w380006881|Valley Covenant Community Church|46.3992|-120.2524|nondenom|115 Glen Dr|Zillah|WA|98953|(509) 949-6671|http://www.valleycovenant.net/
 w380006884|Zillah Nazarene Church|46.3987|-120.2457|nazarene|203 Miles Drive|Zillah|WA|98953|(509) 829-5338|https://www.zillahnazarene.org/|Su 10:00
 w380105218|Grace Brethren Church|46.3794|-120.3259|mennonite||Toppenish|WA
-w380149043|Church of God 7th Day|46.3797|-120.3081|pentecostal||Toppenish|WA
+w380149043|Church of God 7th Day|46.3797|-120.3081|pentecostal|120 N A St|Toppenish|WA|98948|(509) 865-2510|http://toppenishcog7.com/
 w380151510|United Methodist Church|46.3804|-120.3081|methodist||Toppenish|WA
 w380314005|Tree of Life Christian Center|46.7283|-120.6988|||Naches|WA
-w380314011|Church of the Nazarene|46.7305|-120.7006|nazarene|103 Naches Avenue|Naches|WA
-w380485801|Memorial Bible Church|46.6594|-120.5934|nondenom||Gleed|WA
+w380314011|Church of the Nazarene|46.7305|-120.7006|nazarene|103 Naches Avenue|Naches|WA|98937|(509) 653-2774|http://www.nazarene.org/
+w380485801|Memorial Bible Church|46.6594|-120.5934|nondenom|111 Old Stage Way|Gleed|WA|98908|(509) 966-6500|http://www.mbcyakima.com/
 w380489863|Living Springs Foursquare Church|46.6512|-120.6041|pentecostal||Gleed|WA
 w380527478|Lower Valley Indian Baptist Church|46.4030|-120.5437|baptist||Harrah|WA
-w380605241|Harrah Community Church|46.4049|-120.5402|nondenom||Harrah|WA
-w380607322|Harrah Grace Brethren Church|46.4090|-120.5434|mennonite||Harrah|WA
-w380607327|Harrah Assembly of God|46.4095|-120.5437|pentecostal||Harrah|WA
+w380605241|Harrah Community Church|46.4049|-120.5402|nondenom|7751 Branch Rd|Harrah|WA|98933|(509) 848-2401|http://harrahcommunitychurch.placeweb.site
+w380607322|Harrah Grace Brethren Church|46.4090|-120.5434|mennonite|3701 N Harrah Rd|Harrah|WA|98933|(509) 848-2609|https://www.sermonaudio.com/solo/hgbc/about
+w380607327|Harrah Assembly of God|46.4095|-120.5437|pentecostal|3681 Harrah Rd|Harrah|WA|98933|(509) 848-2600|http://www.HarrahAssembly.com/
 w380676935|White Swan Independent Shaker Church|46.3842|-120.6622|||White Swan|WA
-w444066687|Chestnut Street Baptist Church|46.9986|-120.5378|baptist|609 North Chestnut Street|Ellensburg|WA|98926
-w444791324|Harvent Community Church|46.6503|-120.5309|nondenom|302 South 1st Street|Selah|WA|98942
-w452157038|First Christian Church|46.9979|-120.5444|disciples||Ellensburg|WA||(509) 925-2644|https://www.fccellensburg.com/
+w444066687|Chestnut Street Baptist Church|46.9986|-120.5378|baptist|609 North Chestnut Street|Ellensburg|WA|98926|(509) 925-2424|http://www.csbcfamily.com/
+w444791324|Harvent Community Church|46.6503|-120.5309|nondenom|302 South 1st Street|Selah|WA|98942|(509) 697-8300|http://www.HarvestCommunityChurch.com/
+w452157038|First Christian Church|46.9979|-120.5444|disciples|600 N Ruby St|Ellensburg|WA|98926|(509) 925-2644|https://www.fccellensburg.com/
 w453373477|First Baptist Church|46.9954|-120.5428|baptist|306 North Sprague Street|Ellensburg|WA|98926
 w467627802|Prophet Elijah Antiochian Orthodox Mission|46.9913|-120.5574|orthodox|107 South Dennis Street|Ellensburg|WA|98926|(509) 933-2720|https://prophetelijah.net/
 w467628241|Holy Cross Orthodox Church|46.5865|-120.5151|orthodox|706 West Stewart Street|Yakima|WA|98902|(509) 575-0145|https://www.holycrossyakima.org/
-w503144868|Greater Faith Baptist Church|46.5927|-120.4949|baptist||Yakima|WA
-w509133175|Central|46.5906|-120.5092|||Yakima|WA
-w541248647|Church of Yakima: First Baptist Comunidad Cristiana|46.6037|-120.5216|baptist|1115 West Lincoln Avenue|Yakima|WA|98902||https://fbcyakima.org|Su 10:30
-w570169087|Yakima Foursquare Church|46.6090|-120.5638|other|700 40th Avenue|yakima|WA|98902
-w586748421|First Lutheran Church|46.9973|-120.5445|lutheran|512 North Ruby Street|Ellensburg|WA|98926|(509) 925-2844||Su 10:00|w
-w588232697|Ellensburg Foursquare Church|46.9842|-120.5333|pentecostal|906 East Mountain View Avenue|Ellensburg|WA|98926
-w588242391|New Life Assembly Church|46.9846|-120.4171|||Kittitas|WA
-w611028145|St Joseph's Catholic Church|46.6067|-120.5040|catholic||Yakima|WA
+w503144868|Greater Faith Baptist Church|46.5927|-120.4949|baptist|816 S 6th St|Yakima|WA|98901|(509) 452-4221
+w509133175|Central|46.5906|-120.5092|pentecostal|701 S 3rd Ave|Yakima|WA|98902|(509) 457-5144|http://www.centralagyakima.com/
+w541248647|Church of Yakima: First Baptist Comunidad Cristiana|46.6037|-120.5216|baptist|1115 West Lincoln Avenue|Yakima|WA|98902|(509) 248-4434|https://fbcyakima.org|Su 10:30
+w570169087|Yakima Foursquare Church|46.6090|-120.5638|other|700 40th Avenue|yakima|WA|98902|(509) 575-1490|http://www.yakimafoursquare.org/
+w586748421|First Lutheran Church|46.9973|-120.5445|lutheran|512 North Ruby Street|Ellensburg|WA|98926|(509) 925-2844|http://www.flc-eburg.org/|Su 10:00|w
+w588232697|Ellensburg Foursquare Church|46.9842|-120.5333|pentecostal|906 East Mountain View Avenue|Ellensburg|WA|98926|(509) 925-5000|http://www.ellensburgfoursquare.org/
+w588242391|New Life Assembly Church|46.9846|-120.4171||210 Main St|Kittitas|WA|98934|(509) 968-5124|http://newlifeassembly.net/
+w611028145|St Joseph's Catholic Church|46.6067|-120.5040|catholic|212 N 4th St|Yakima|WA|98901|(509) 248-1911|http://stjosephyakima.com/
 w625835130|Kittitas Community Church|46.9854|-120.4187|nondenom||Kittitas|WA
-w665716979|Grace of Christ Presbyterian Church|46.5986|-120.5194|presbyterian||Yakima|WA
-w701023404|Catholic Campus Ministry House|46.9993|-120.5431|catholic||Ellensburg|WA
-w739477275|Harvest Community Church|46.6557|-120.5277|nondenom|112 North Wenas Road|Selah|WA|98942
-w797743420|Selah United Methodist Church|46.6672|-120.5298|methodist||Selah|WA
-w829333403|All Nations Center|46.4477|-120.4600|adventist|3020 Ashue Road|Wapato|WA||(509) 877-0960|https://www.allnationscenter.org/|Sa 11:00
-w856208927|Holy Rosary Catholic Church|46.5551|-120.3816|catholic||Moxee|WA
+w665716979|Grace of Christ Presbyterian Church|46.5986|-120.5194|presbyterian|13 S 8th Ave|Yakima|WA|98902|(509) 248-7940|http://firstpresyakima.com
+w701023404|Catholic Campus Ministry House|46.9993|-120.5431|catholic|706 N Sprague St|Ellensburg|WA|98926|(509) 925-3043|http://www.yakimadiocese.org/
+w739477275|Harvest Community Church|46.6557|-120.5277|nondenom|112 North Wenas Road|Selah|WA|98942|(509) 697-8300|https://www.harvestchurch.com/
+w797743420|Selah United Methodist Church|46.6672|-120.5298|methodist|1061 Selah Loop Rd|Selah|WA|98942|(509) 697-7504|http://www.selahumc.org/
+w829333403|All Nations Center|46.4477|-120.4600|adventist|3020 Ashue Road|Wapato|WA|98951|(509) 877-0960|https://www.allnationscenter.org/|Sa 11:00
+w856208927|Holy Rosary Catholic Church|46.5551|-120.3816|catholic|201 N Iler St|Moxee|WA|98936|(509) 453-4061|http://www.holyrosarymoxee.org/
 w864888054|Our Lady of Lourdes Catholic Church|46.6566|-120.5447|catholic|1107 West Fremont Avenue|Selah|WA|98942|(509) 697-4633|https://www.ourladyoflourdes-selah.org/|Su 08:00,10:00,12:30, Sa 17:30, Mo-Fr 08:00
-w865169407|West Valley Church|46.5867|-120.6033|||Yakima|WA
-w867602732|Seventh Day Adventist Church|46.6716|-120.5152|adventist||Selah|WA
-w872722453|Yakima Valley Community Church|46.5866|-120.6143|nondenom||Summitview|WA
+w865169407|West Valley Church|46.5867|-120.6033||7109 W Nob Hill Blvd|Yakima|WA|98908|(509) 966-1550|http://www.westvalleychurch.com/
+w867602732|Seventh Day Adventist Church|46.6716|-120.5152|adventist|170 Harrison Rd|Selah|WA|98942|(509) 697-5116|https://www.selahsda.org/
+w872722453|Yakima Valley Community Church|46.5866|-120.6143|nondenom|7901 W Nob Hill Blvd|Summitview|WA|98908|(509) 965-5216|http://www.yvc.church/

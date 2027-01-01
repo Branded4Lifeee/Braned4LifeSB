@@ -1,25 +1,25 @@
-n1666309021|Midland Bible Church|32.0553|-102.1271|nondenom|5900 Whitman Drive|Midland|TX|79705
-n356818033|First Baptist Church|32.3201|-102.5443|baptist||Andrews|TX
-n356818036|Grace Baptist Church|32.3302|-102.5540|baptist||Andrews|TX
+n1666309021|Midland Bible Church|32.0553|-102.1271|nondenom|5900 Whitman Drive|Midland|TX|79705|(432) 684-9722|https://linktr.ee/MBCwelcomehome
+n356818033|First Baptist Church|32.3201|-102.5443|baptist|201 NE 2nd St|Andrews|TX|79714|(432) 523-9390|http://www.fbcandrews.org/
+n356818036|Grace Baptist Church|32.3302|-102.5540|baptist||Andrews|TX||(432) 523-4467
 n356818038|Primitive Baptist Church|32.3195|-102.5377|baptist||Andrews|TX
-n356818041|Andrews Church of Christ|32.3193|-102.5499|churchofchrist||Andrews|TX
-n356818044|Church of God|32.3209|-102.5371|pentecostal||Andrews|TX
+n356818041|Andrews Church of Christ|32.3193|-102.5499|churchofchrist|201 NW 2nd St|Andrews|TX|79714|(432) 523-3101|http://andrewschurch.org/
+n356818044|Church of God|32.3209|-102.5371|pentecostal||Andrews|TX||(432) 300-3032|http://thechurchofgod.org/
 n356818046|Saint Mathias Episcopal Church|32.3215|-102.5628|episcopal||Andrews|TX
-n356818048|Wesley United Methodist Church|32.3194|-102.5687|methodist||Andrews|TX
-n356818050|United Pentecostal Church|32.3143|-102.5475|pentecostal||Andrews|TX
+n356818048|Wesley United Methodist Church|32.3194|-102.5687|methodist|1601 NW Avenue F|Andrews|TX|79714|(432) 524-3885|http://umc.org
+n356818050|United Pentecostal Church|32.3143|-102.5475|pentecostal|410 SW 2nd St|Andrews|TX|79714|(432) 524-2767|https://www.upci.org/home
 n356825627|Church of Christ|32.7199|-102.6477|churchofchrist||Seminole|TX
 n356825795|Temple Baptist Church|32.7168|-102.6596|baptist||Seminole|TX
-n356825798|Trinity Baptist Church|32.7252|-102.6535|baptist||Seminole|TX
-n356836646|Saint Andrews Presbyterian Mission Church|32.0160|-102.0735|presbyterian||Midland|TX
+n356825798|Trinity Baptist Church|32.7252|-102.6535|baptist|500 NW 8th St|Seminole|TX|79360|(432) 758-3507|http://www.tbcnj.org
+n356836646|Saint Andrews Presbyterian Mission Church|32.0160|-102.0735|presbyterian|1708 N Fort Worth St|Midland|TX|79701|(432) 682-2351|http://stamidland.org
 n356836653|Country Chapel Church|32.0115|-102.2774|||Gardendale|TX
 n356836656|Ellis Chapel North Church|32.0443|-102.0954|||Midland|TX
 n356836660|Fellowship Community Church|32.0060|-102.1385|nondenom||Midland|TX
-n356836725|Kelview Heights Baptist Church|32.0196|-102.0821|baptist||Midland|TX
+n356836725|Kelview Heights Baptist Church|32.0196|-102.0821|baptist|402 W Scharbauer Dr|Midland|TX|79705|(432) 682-3842|http://www.kelview.com
 n356836733|Mount Carmel Baptist Church|32.0268|-102.0690|baptist||Midland|TX
 n356836737|New Life Missionary Baptist Chapel Church|32.0348|-102.0807|baptist||Midland|TX
-n356836742|Primera Iglesia Bautista Church|32.0033|-102.0640|baptist||Midland|TX||||||es
-n356836790|Church of Christ|32.0135|-102.0726|churchofchrist||Midland|TX
-n356836806|Nobles Street Church of Christ|32.0107|-102.0807|churchofchrist||Midland|TX
+n356836742|Primera Iglesia Bautista Church|32.0033|-102.0640|baptist|507 N Tyler St|Midland|TX|79701|(432) 661-2489|http://primeraiglesiabautista.placeweb.site|||es
+n356836790|Church of Christ|32.0135|-102.0726|churchofchrist|1511 N Fort Worth St|Midland|TX|79701|(432) 682-1553|http://nscocmidland.org/
+n356836806|Nobles Street Church of Christ|32.0107|-102.0807|churchofchrist|410 W Nobles Ave|Midland|TX|79701
 n356836831|Good Shepherd Evangelical Lutheran Church|32.0388|-102.1413|lutheran|3800 Bluebird Lane|Midland|TX|79707|(432) 694-4971|https://www.goodshepherdmidlandtx.org/
 n356836853|Bethel United Methodist Church|32.0004|-102.1296|methodist||Midland|TX
 n356836950|Saint Pauls Anglican Church|32.0068|-102.1151|episcopal||Midland|TX
@@ -29,79 +29,153 @@ n356837015|Genesis Baptist Church|32.0226|-102.0835|baptist||Midland|TX
 n356843796|El Calvario Assembly of God Church|32.9634|-102.8316|pentecostal||Denver City|TX
 n356843800|Bethel Baptist Church|32.9645|-102.8224|baptist||Denver City|TX
 n356843803|Faith Baptist Church|32.9595|-102.8294|baptist||Denver City|TX
-n356843806|Trinity Baptist Church|32.9668|-102.8355|baptist||Denver City|TX
-n356843814|Church of the Nazarene|32.9657|-102.8305|nazarene||Denver City|TX
-n4633485511|St Nicholas Episcopal Church|32.0317|-102.1402|episcopal|4000 West Loop 250 North|Midland|TX|79707
-r11572820|Our Lady of Lourdes Catholic Church|32.3318|-102.5485|catholic|201 Northeast Avenue K|Andrews|TX|79714
+n356843806|Trinity Baptist Church|32.9668|-102.8355|baptist|617 W 3rd St|Denver City|TX|79323|(806) 592-3003|http://www.tbcnj.com
+n356843814|Church of the Nazarene|32.9657|-102.8305|nazarene|206 N Ave B|Denver City|TX|79323|(806) 592-3038|http://mph.com
+n4633485511|St Nicholas Episcopal Church|32.0317|-102.1402|episcopal|4000 West Loop 250 North|Midland|TX|79707|(432) 694-8856|http://stnicksmt.org/
+o100531997690851|Andrews First Church of the Nazarene|32.3407|-102.5425|nazarene|490 NE 1400|Andrews|TX|79714|(432) 523-9329|http://www.nazarene.org/
+o108673984649332|Lighthouse Pentecostal Church|32.0009|-102.0568|pentecostal|200 N Lincoln St|Midland|TX|79701|(432) 684-7996
+o115133793770251|Means Methodist Church|32.3221|-102.5454|methodist|201 NE Ave B|Andrews|TX|79714|(432) 523-9852
+o115274199102603|Apostolic Worship Center|32.3086|-102.5454|pentecostal|200 SW Avenue E # I|Andrews|TX|79714|(432) 524-1178
+o117258042506062|Seagraves Apostolic Church|32.9424|-102.5644|pentecostal|319 Main Ave|Seagraves|TX|79359|(432) 210-6962
+o121893941400527|Abundant Life Church|32.3061|-102.5381||185 SE 1000|Andrews|TX|79714|(432) 524-2005|http://www.alcandrewstx.org/
+o130492465019006|Holy Cross Orthodox Church|32.0111|-102.0985|orthodox|1616 W Golf Course Rd|Midland|TX|79701|(432) 741-1040|https://podcasts.apple.com/us/podcast/holy-cross-orthodox-church-of-midland-tx/id1860701539
+o138369004719948|First Southern Baptist Church|32.0314|-102.3349|baptist|6849 E Goldenrod Dr|Gardendale|TX|79758|(432) 288-0675
+o144170051245170|Midland Lutheran Church Elca|32.0193|-102.1076|lutheran|2801 N Garfield St|Midland|TX|79705|(432) 694-1373|https://www.midlandlutheranchurch.org
+o144422894265901|River of Life Worship Center|32.3211|-102.5310||858 E Broadway St|Andrews|TX|79714|(432) 523-3130|http://riveroflifeworship.churchcenter.com/home
+o146674997974005|Gardendale Christian Fellowship Church|32.0312|-102.3795|churchofchrist|16941 N Hollyhock Ave|Gardendale|TX|79758|(432) 550-3215|http://www.gardendalechristianfellowship.org/
+o147434347893809|Northcrest Baptist Church|32.3333|-102.5571|baptist|1410 NW 5th St|Andrews|TX|79714|(432) 523-5270|http://northeastbaptistchurch.com
+o153231208369073|Jubilee For Jesus Ministry|32.3339|-102.5520||1311 N Main St|Andrews|TX|79714|(432) 523-2020|http://www.jubileo.org
+o153324445339642|Sendero|32.9363|-102.5696||402 Ave J|Seagraves|TX|79359|(806) 387-2287|http://www.ag.org
+o166288672919165|12th Street Church of Christ|32.9441|-102.5645|churchofchrist|501 12th St|Seagraves|TX|79359|(806) 546-2003|http://www.seagraveschurch.org/
+o168932855630566|Grace Baptist Church of Andrews|32.3246|-102.5435|baptist|507 NE 4th St|Andrews|TX|79714|(432) 523-4467|https://www.gracebaptistandrews.com/
+o169286205839811|First Baptist Church|32.9447|-102.5650|baptist|1205 Ave F|Seagraves|TX|79359|(806) 546-2440|http://www.fbcseagraves.org/
+o172154810139078|Bible Baptist Church|32.7203|-102.6538|baptist|203 NW 8th St|Seminole|TX|79360|(432) 209-2798|http://bbcseminole.com/
+o174031397541763|Mid-Cities Community Church|32.0265|-102.0830|nondenom|3001 N Big Spring St|Midland|TX|79705|(432) 685-7870|http://midcities.org
+o174152559559801|Apostolic church of Andrews Tx|32.3090|-102.5509|pentecostal|812 SW 6th St|Andrews|TX|79714
+o185707835132834|City Of Refuge Church The|32.3439|-102.5537||1876 N US 385|Andrews|TX|79714|(432) 523-3316
+o187500993264151|Iglesia de Dios 7mo Día - Risen Life COG7 - Midland TX|32.0036|-102.0700||404 E Louisiana Ave|Midland|TX|79701|(432) 889-4631|http://RisenLifeChurch.online/|||es
+o188129499094734|Ebenezer Missionary Baptist Church|32.0236|-102.0699|baptist|2400 N Tyler St|Midland|TX|79705|(432) 686-9923|http://ebenezerbaptist.org
+o188206041048466|Saint's Rest Reformed Church|32.0039|-102.1134|reformed|2900 Princeton Ave|Midland|TX|79701||http://www.saintsrest.org/
+o196375666828553|Wayside Church of God In Christ|32.0110|-102.0613|pentecostal|1611 Cherry Ln|Midland|TX|79701|(432) 682-9408|http://www.usachurches.org/church/wayside-church-of-god-in-christ.htm
+o196535334466918|First Assembly of God|32.9625|-102.8210|pentecostal|617 Santa Fe Dr|Denver City|TX|79323|(806) 592-8706|http://www.ag.org
+o209655126614511|The Garden Gathering of Midland|32.0264|-102.0676||1308 E Pecan Ave|Midland|TX|79705||http://tggom.org/
+o210497954398603|Mt Rose Baptist Church|32.0000|-102.0628|baptist|211 N Tyler St|Midland|TX|79701|(432) 682-4777|http://www.churchfinder.com/churches/tx/midland/mt-rose-bc
+o2123399211015|Iglesia Bautista En La Roca|32.9387|-102.5677|baptist|609 Avenue H|Seagraves|TX|79359|||||es
+o212912957707858|Friendship Baptist Church|32.6317|-102.0329|baptist|501 County Road 24|Lamesa|TX|79331|(806) 462-7403|http://www.friendshipbaptistchurch.net/
+o213082543144490|First Assembly of God|32.3184|-102.5590|pentecostal|302 NW 10th St|Andrews|TX|79714|(432) 523-2032|http://www.andrewsfirst.com/
+o216916773684969|First United Methodist Church|32.9431|-102.5658|methodist|607 11th St|Seagraves|TX|79359|(806) 546-2126|http://www.umc.org
+o224162045297002|SIB Denver City|32.9608|-102.8433|baptist|201 Newman Ave|Denver City|TX|79323|(806) 215-0393
+o22937533797268|Welch Baptist Church|32.9277|-102.1185|baptist||Welch|TX
+o234757988892592|Denver City AG|32.9640|-102.8237|pentecostal|602 E Broadway St|Denver City|TX|79323|(254) 485-4549
+o239151925170448|Redeemer Church|32.0105|-102.1157||2001 Culver Dr|Midland|TX|79705|(214) 536-2408|https://redeemermidland.org
+o244277106425561|First Assembly of God|32.9441|-102.5619|pentecostal|211 12th St|Seagraves|TX|79359|(806) 387-2261|https://tithe.ly/give
+o246309424113144|Church of the Nazarene|32.9433|-102.5727|nazarene|1108 11th St|Seagraves|TX|79359|(806) 546-2619|http://www.nazarene.org
+o249187099752651|Glory House Church|32.0169|-102.0892||2003 N A St|Midland|TX|79705|(888) 412-3155|https://gloryhouseinternationalchurch.org
+o25332077818175|New Life Church|32.3087|-102.5455||200 SW Avenue I|Andrews|TX|79714|(432) 349-6155
+o254007563422611|Colonial Bible Church|32.0671|-102.0862|nondenom|C|Midland|TX|79705|(432) 686-2612|https://www.colonialbiblechurch.org/contact
+o256117755360181|Mount Calvary Missionary Baptist|32.0295|-102.0788|baptist|303 E Shandon Ave|Midland|TX|79705|(432) 682-4931
+o259811327479246|Calvary Christian Fellowship|32.0026|-102.1131||1024 Andrews Hwy # E|Midland|TX|79701|(432) 967-3604|http://www.ccfmidland.com/
+o261511857965616|Centro Victoria Oficial 2022|32.0124|-102.0491||2218 Wolfcamp Cir|Midland|TX|79706
+o262841577747261|Denver City Methodist Church|32.9683|-102.8307|methodist|210 W 4th St|Denver City|TX|79323|(806) 592-2516|https://engage.suran.com/fumcdc/s/give/new-gift
+o267069471233687|Transformation Church|32.6560|-102.6469||124 County Road 320|Seminole|TX|79360|(432) 758-3316|https://m.youtube.com/@TCSeminole
+o278375106062876|Iglesia Emanuel|32.0107|-102.0597||1801 Garden Ln|Midland|TX|79701|||||es
+o281208625444708|Mt Olive Baptist Church|32.3313|-102.5453|baptist|1106 NE 4th St|Andrews|TX|79714|(432) 355-4315
+o29930958325181|United Faith Missionary Baptist Church|32.9502|-102.5708|baptist||Seagraves|TX
+o3255148906|Abundant Life Fellowship Church|32.9636|-102.8256|pentecostal|115 S Adams Ave|Denver City|TX|79323|(936) 404-8354
+o38455963034661|West Texas Cowboy Church|32.0531|-102.2907||12144 TX-158|Gardendale|TX|79758|(432) 488-8588|http://wtcchurch.org
+o39604879924612|This Generation Church|32.0237|-102.0842|pentecostal|409 W Pine Ave|Midland|TX|79705|(432) 685-3919|http://thisgenerationmidland.org/
+o4255657876892|Primera Iglesia Bautista de Andrews|32.3222|-102.5424|baptist|300 NE 4th St|Andrews|TX|79714|(626) 343-1700|http://pibrobstown.com|||es
+o46413438211657|Voz Que Clama En El Desierto|32.3047|-102.5517||1401 SW Mustang Dr|Andrews|TX|79714|(432) 955-8268|https://youtube.com/@andrewsvozqueclama
+o51256488822476|The Redeemed Christian Church of God, House of Prayer|32.0155|-102.0807|pentecostal|407 Liddon Ave|Midland|TX|79705|(432) 557-0889
+o56322554469466|Denver City church of Christ|32.9661|-102.8317|churchofchrist|219 N Ave C|Denver City|TX|79323|(806) 592-3545|http://denvercitycofc.org/
+o57367913262537|Aqui Se Reune La Iglesia De Cristo|32.0045|-102.0669||Homestead|Midland|TX|79701||http://www.Iglesiadecristolamesaroad.com/|||es
+o59954218099895|Oasis Church|32.3359|-102.5569||2535 NW Mustang Dr|Andrews|TX|79714|(432) 523-9349|https://linktr.ee/TheOasisEvents
+o66383019368979|Andrews Presbyterian Church|32.3193|-102.5563|presbyterian|305 NW 7th St|Andrews|TX|79714|(432) 523-2689|http://www.saintandy.org
+o67875376123515|Loop Baptist Church|32.9116|-102.4166|baptist|1465 FM303|Loop|TX|79342|(806) 487-6881
+o69200424042099|German Church of God|32.6961|-102.6576|pentecostal|203 Co Rd 304|Seminole|TX|79360|(432) 758-3788|http://www.thechurchofgod.cc/
+o7068374744975|House of Mercy|32.3413|-102.5526||1466 US-385|Andrews|TX|79714|(432) 524-7525|https://tithe.ly/give
+o7102552506242|Latter Rain Ministries|32.0302|-102.3276||7880 E Goldenrod Dr|Gardendale|TX|79761|(432) 335-9238|http://www.lrwcodessa.com/
+o7412889210394|Welch Church of Christ|32.9298|-102.1260|churchofchrist|104 Gum|Welch|TX|79377|(806) 489-7603
+o79632760219956|God's Way Country Church|32.8829|-102.8468|||Denver City|TX
+o82279447215203|New Creation Praise Center|32.8017|-102.6421||621 US-385|Seminole|TX|79360|(432) 209-8366|http://praisecenter.net/
+o82693188896241|First Baptist Church|32.9678|-102.8337|baptist|519 W 4th St|Denver City|TX|79323|(806) 592-3130|http://www.fbc-dc.com
+o83371790004129|Un Altar Para Jesucristo|32.7201|-102.5881||158 County Road 107|Seminole|TX|79360|(956) 212-8493
+o90211649220315|Community Church of Seminole|32.6931|-102.6740|nondenom|317 County Road 303|Seminole|TX|79360|(432) 955-0103|http://www.ccofseminole.org/
+o90856816769649|Fellowship Community Church|32.0383|-102.1480|nondenom|5206 N Midland Dr|Midland|TX|79707|(432) 699-6068|http://www.midlandalliance.church/
+o95065843989081|Iglesia De Cristo|32.0057|-102.1448||1501 Cherry Ln|Midland|TX|79701|(432) 570-8697|http://cherrylniglesiadecristo.com|||es
+o95822386969664|Primera Iglesia Bautista|32.9619|-102.8244|baptist|502 E Cedar St|Denver City|TX|79323|(806) 782-1519||||es
+o96747986836380|Kingdom's Gate Apostolic Center|32.3285|-102.5530|pentecostal|1005 NW 2nd St|Andrews|TX|79714|(817) 371-8882|https://www.kingdomsgateac.com/
+o99947405099420|FBCA Kids|32.3196|-102.5439||301 E Broadway St|Andrews|TX|79714|(432) 523-9390
+r11572820|Our Lady of Lourdes Catholic Church|32.3318|-102.5485|catholic|201 Northeast Avenue K|Andrews|TX|79714|(432) 523-4215|http://www.ollandrews.com/home.html
 r5163991|First Baptist Church|32.0006|-102.1003|baptist|2104 West Louisiana Avenue|Midland|TX|79701|(800) 782-6862|https://www.fbc-midland.org/
-r6114921|First United Methodist Church|32.0005|-102.0738|methodist||Midland|TX
+r6114921|First United Methodist Church|32.0005|-102.0738|methodist|300 N Main St|Midland|TX|79701|(432) 682-3701|http://www.firstmethodistmidland.com/
 r7000075|North "A" Church of Christ|32.0018|-102.0835|churchofchrist|505 San Angelo Street|Midland|TX|79701|(432) 682-8653|https://nachurch.org/
 w1012839494|Korean Baptist Church|32.0017|-102.1497|baptist||Midland|TX||||||ko
 w1190109142|Templo Ebenezer|32.9277|-102.1269|pentecostal|1002 Alamo Street|Welch|TX|79377|||||es
 w1460527488|Second Baptist Church|32.3175|-102.5553|baptist|107 Northwest 7th Street|Andrews|TX|79714|(432) 523-4869|http://sbcandrews.com/|Su 09:30,18:00
-w1464227468|Saint Paul Catholic Church|32.9438|-102.5680|catholic|805 12th Street|Seagraves|TX|79359|(432) 758-2371
-w1511019388|Saint William Catholic Church|32.9678|-102.8368|catholic|401 Mustang Drive|Denver City|TX|79323|(806) 592-3482
+w1464227468|Saint Paul Catholic Church|32.9438|-102.5680|catholic|805 12th Street|Seagraves|TX|79359|(432) 758-2371|https://st-pauls-catholic-church-tx-9.hub.biz
+w1511019388|Saint William Catholic Church|32.9678|-102.8368|catholic|401 Mustang Drive|Denver City|TX|79323|(806) 592-3482|http://www.catholiclubbock.org
 w174522685|Dollye Neal Chapel|32.0264|-102.1051|||Midland|TX
-w180298334|Stonegate Fellowship Church|32.0114|-102.1681|||Midland|TX
-w230255036|First Church of Christ, Scientist|32.0005|-102.0861|other||Midland|TX
-w398803082|The Orchard Church|32.0667|-102.0861|||Midland|TX
-w401282195|Centro Familar Cristano|32.0111|-102.0814||505 West Parker Avenue|Midland|TX|79701
-w405680533|Saint James Catholic Church|32.7210|-102.6566|catholic|1010 Hobbs Highway|Seminole|TX|79360|(432) 758-2371
-w445095734|Family Harvest|32.6560|-102.6469|||Seminole|TX
+w180298334|Stonegate Fellowship Church|32.0114|-102.1681||6000 W Wadley Ave|Midland|TX|79707|(432) 694-5100|http://www.stonegatefellowship.com/
+w230255036|First Church of Christ, Scientist|32.0005|-102.0861|other|1001 W Tennessee Ave|Midland|TX|79701|(432) 299-5269|https://www.christiansciencemidland.com
+w398803082|The Orchard Church|32.0667|-102.0861||6112 N TX-349|Midland|TX|79705|(432) 203-6040|https://linktr.ee/orchardmidland
+w401282195|Centro Familar Cristano|32.0111|-102.0814||505 West Parker Avenue|Midland|TX|79701|(432) 687-2539
+w405680533|Saint James Catholic Church|32.7210|-102.6566|catholic|1010 Hobbs Highway|Seminole|TX|79360|(432) 758-2371|http://stjamescatholicchurch.org/
+w445095734|Family Harvest|32.6560|-102.6469||124 County Road 320|Seminole|TX|79360|(432) 758-3316|http://www.fhcseminole.org
 w445614615|Bible Babtist Church|32.7182|-102.6421|||Seminole|TX
-w445630354|First United Methodist Church|32.7183|-102.6486|methodist||Seminole|TX
-w445633182|First United Presbyterian Church|32.7165|-102.6475|presbyterian||Seminole|TX
-w445640478|First Baptist Church|32.7183|-102.6468|baptist||Seminole|TX
-w445866074|Gospel Mission Church|32.7172|-102.6406|||Seminole|TX
+w445630354|First United Methodist Church|32.7183|-102.6486|methodist|304 SW Ave B|Seminole|TX|79360|(432) 758-3241|http://fumcseminoletx.org
+w445633182|First United Presbyterian Church|32.7165|-102.6475|presbyterian|301 SW 3rd St|Seminole|TX|79360|(432) 758-3708|http://www.fpcseminole.com/
+w445640478|First Baptist Church|32.7183|-102.6468|baptist|202 SW Ave B|Seminole|TX|79360|(432) 758-3291|http://www.fbcseminole.org
+w445866074|Gospel Mission Church|32.7172|-102.6406||200 SE 5th St|Seminole|TX|79360|(432) 758-6688|http://www.gmchurch.net/
 w446785184|Expand Youth|32.7032|-102.6437|||Seminole|TX
-w460187015|First Assembly of God|32.7109|-102.6459|pentecostal||Seminole|TX
-w460188552|Templo Nazeret|32.7109|-102.6553|catholic||Seminole|TX||||||es
+w460187015|First Assembly of God|32.7109|-102.6459|pentecostal|109 SW Ave G|Seminole|TX|79360|(432) 758-2124|http://www.ag.org
+w460188552|Templo Nazeret|32.7109|-102.6553|catholic|905 SW Ave G|Seminole|TX|79360|(432) 758-3390|https://bit.ly/2ximZRq|||es
 w460213033|Gospel Mission Church Activity Center|32.7165|-102.6405|||Seminole|TX
-w460354316|South Seminole Baptist Church|32.7136|-102.6474|baptist|211 Southwest 3rd Street|Seminole|TX|79360
+w460354316|South Seminole Baptist Church|32.7136|-102.6474|baptist|211 Southwest 3rd Street|Seminole|TX|79360|(432) 758-3203|https://www.southseminole.net/
 w460370358|Sommerfeld Mennonite Church|32.7164|-102.6593|mennonite|301 Southwest 13th Street|Seminole|TX|79360
 w460420105|Faith Christian Fellowship|32.7210|-102.6528|||Seminole|TX
 w460423039|5th Street Church of Christ|32.7223|-102.6504|churchofchrist|315 Northwest 5th Street|Seminole|TX
-w460969553|Mennonite Evangelical Church|32.7222|-102.6734|mennonite|405 Northwest 23rd Street|Seminole|TX|79360
-w460969571|West Side Church of Christ|32.7195|-102.6726|churchofchrist|201 Northwest 23rd Street|Seminole|TX|79360
+w460969553|Mennonite Evangelical Church|32.7222|-102.6734|mennonite|405 Northwest 23rd Street|Seminole|TX|79360|(432) 758-0059|http://www.mecseminole.org
+w460969571|West Side Church of Christ|32.7195|-102.6726|churchofchrist|201 Northwest 23rd Street|Seminole|TX|79360|(432) 758-2706|http://www.westsideseminole.com/
 w460992548|Day Spring Church|32.7221|-102.6637||1701 Hobbs Highway|Seminole|TX|79360
 w472403075|Golf Course Road Church Of Christ|32.0056|-102.1259|churchofchrist|3500 West Golf Course Road|Midland|TX|79703|(432) 694-8836|http://www.gcrcc.org/
 w472457802|Fairmont Park Church of Christ|32.0221|-102.1448|churchofchrist|3813 North Midland Drive|Midland|TX|79707|(432) 699-7064|https://fmpchurch.com
-w472458460|St. Stephen's Catholic Church|32.0073|-102.1436|catholic||Midland|TX
-w472461190|First Christian Church|32.0013|-102.0902|disciples||Midland|TX
-w472461898|Our Lady of Guadalupe Catholic Church|32.0099|-102.0645|catholic||Midland|TX
-w472462027|Iglesia De Cristo|32.0107|-102.0632|||Midland|TX||||||es
-w472462559|Holy Trinity Church of God and Christ|32.0134|-102.0641|pentecostal||Midland|TX
-w472462721|White's Chapel|32.0092|-102.0674|||Midland|TX
+w472458460|St. Stephen's Catholic Church|32.0073|-102.1436|catholic|4601 Neely Ave|Midland|TX|79707|(432) 520-7394|http://ststephensmidland.com/
+w472461190|First Christian Church|32.0013|-102.0902|disciples|1301 W Louisiana Ave|Midland|TX|79701|(432) 682-2541|http://www.fccmidland.org
+w472461898|Our Lady of Guadalupe Catholic Church|32.0099|-102.0645|catholic|1401 Garden Ln|Midland|TX|79701|(432) 682-2581|http://www.olgmidland.org/
+w472462027|Iglesia De Cristo|32.0107|-102.0632||1501 Cherry Ln|Midland|TX|79705|(432) 570-8697|http://cherrylniglesiadecristo.com|||es
+w472462559|Holy Trinity Church of God and Christ|32.0134|-102.0641|pentecostal|1301 E Cowden Ave|Midland|TX|79701|(432) 682-9271|https://holy-trinity-church-of-god-and-christ.hub.biz/
+w472462721|White's Chapel|32.0092|-102.0674||1106 Cherry Ln|Midland|TX|79701|(432) 570-8941
 w472469058|Community of Christ|32.0009|-102.1268|||Midland|TX
 w472630826|Mid-Cities Of Midland|32.0121|-102.1237||3309 Neely Avenue|Midland|TX|79707|(432) 694-4517|http://www.oursaviorsmidland.com/
 w472631658|Grace Lutheran Church|32.0076|-102.1159|lutheran|3000 West Golf Course Road|Midland|TX|79701|(432) 697-3221|https://gracelutheranmidland.org/
 w472631866|Christian Church of Midland|32.0152|-102.1141||2608 Neely Avenue|Midland|TX|79705|(432) 684-7681|https://www.ccofm.com/
 w472632713|Grace Presbyterian Church|32.0193|-102.1075|presbyterian|2801 North Garfield Street|Midland|TX|79705|(432) 684-6542|https://www.gracemidlandtx.org/
-w472679387|Holy Cross Lutheran Church|32.0452|-102.1148|lutheran||Midland|TX
-w472814683|Christ Church Anglican|32.0459|-102.1344|episcopal||Midland|TX
+w472679387|Holy Cross Lutheran Church|32.0452|-102.1148|lutheran|5110 N Garfield St|Midland|TX|79705|(432) 279-0771|http://www.holycrossmidland.org/
+w472814683|Christ Church Anglican|32.0459|-102.1344|episcopal|5501 N Midkiff Rd|Midland|TX|79705|(432) 683-9292|http://ccanglican.com/
 w473423683|True-Lite Christian Fellowship|32.0249|-102.0917||3001 North A Avenue|Midland|TX|79701|(432) 687-3077|http://truelite.org/
-w473423881|Primitive Baptist Church|32.0275|-102.0855|baptist||Midland|TX
-w473424625|First Assembly of God Church|32.0304|-102.0817|pentecostal||Midland|TX
-w473425008|Church of Christ|32.0330|-102.0762|churchofchrist||Midland|TX
+w473423881|Primitive Baptist Church|32.0275|-102.0855|baptist|411 W Shandon Ave|Midland|TX|79705|(325) 864-0387|http://midlandpbc.org/
+w473424625|First Assembly of God Church|32.0304|-102.0817|pentecostal|100 W Wadley Ave #5217|Midland|TX|79705|(432) 684-4613|http://midlandfirstag.com/
+w473425008|Church of Christ|32.0330|-102.0762|churchofchrist|3409 N Lamesa Rd|Midland|TX|79705|(432) 685-0885|http://www.church-of-christ.org
 w473427456|Hope Lutheran Church|32.0168|-102.0891|lutheran||Midland|TX
-w473431751|Antioch Baptist Church|32.0188|-102.0634|baptist||Midland|TX
-w473432575|New Jerusalem Baptist Church|32.0187|-102.0665|baptist||Midland|TX
-w473433417|Bellview Baptist Church|32.0153|-102.0783|baptist||Midland|TX
-w473433710|St. Mark's United Methodist Church|32.0152|-102.0771|methodist||Midland|TX
-w473433815|Main Street Church of Christ|32.0124|-102.0762|churchofchrist||Midland|TX
+w473431751|Antioch Baptist Church|32.0188|-102.0634|baptist|1400 E Golf Course Rd|Midland|TX|79701|(432) 683-3711|http://antioch-baptist-c.com/
+w473432575|New Jerusalem Baptist Church|32.0187|-102.0665|baptist|1801 N Carver St|Midland|TX|79705|(432) 682-9228|https://new-jerusalem-church-tx-2.hub.biz/
+w473433417|Bellview Baptist Church|32.0153|-102.0783|baptist|1710 N Big Spring St|Midland|TX|79701|(432) 682-9474|http://www.bbcmidland.com/
+w473433710|St. Mark's United Methodist Church|32.0152|-102.0771|methodist|1701 N Main St|Midland|TX|79701|(432) 683-3339|http://www.stmumc.com/
+w473433815|Main Street Church of Christ|32.0124|-102.0762|churchofchrist|101 W Parker Ave|Midland|TX|79701|(432) 570-1212|http://www.churches-of-christ.net/
 w473435738|Midland Soup Kitchen Ministries|32.0059|-102.0624|||Midland|TX
 w473441729|Providence Presbyterian Church|32.0038|-102.1136|presbyterian|2900 Princeton Avenue|Midland|TX|79701|(432) 520-5255|https://www.providencemidland.org/
 w476063685|Saint Paul's Anglican Church|32.0110|-102.0862|episcopal|1600 North A Avenue|Midland|TX|79705|(432) 235-0525|https://stpaulsanglicanchurch.net/
 w476097284|Fannin Terrace Baptist Church|32.0190|-102.1086|baptist|2800 Mogford Street|Midland|TX|79705|(432) 682-5272|https://www.fanninbaptist.org/
 w510594348|Sommerfeld Mennonite Church|32.6809|-102.6701|mennonite||Seminole|TX
 w543961418|Genesis Iglesia Cristiana|32.0218|-102.0852|||Midland|TX||||||es
-w546232902|Primera Iglesia Bautista|32.7236|-102.6414|catholic|407 Northeast 4th|Seminole|TX|79360|||||es
-w550012333|Whisper Jesus|32.0040|-102.1293|||Midland|TX
-w550696438|Westway Church Of Christ|32.0076|-102.1136|churchofchrist||Midland|TX
-w556302118|Faith Temple Church Of God|32.0152|-102.0719|pentecostal||Midland|TX
-w557627394|Atlas|32.7152|-102.6475|||Seminole|TX
-w577617483|Northwestern Baptist Church|32.0451|-102.1433|baptist||Midland|TX
+w546232902|Primera Iglesia Bautista|32.7236|-102.6414|catholic|407 Northeast 4th|Seminole|TX|79360|(432) 758-2236|http://www.churchfinder.com/churches/tx/seminole/primera-iglesia-bautista|||es
+w550012333|Whisper Jesus|32.0040|-102.1293||3600 Andrews Hwy|Midland|TX|79703|(432) 520-0357
+w550696438|Westway Church Of Christ|32.0076|-102.1136|churchofchrist|1701 Hughes St|Midland|TX|79701|(432) 889-6987
+w556302118|Faith Temple Church Of God|32.0152|-102.0719|pentecostal|1605 N Terrell St|Midland|TX|79701|(432) 684-5253|http://www.ftc-midland.org
+w557627394|Atlas|32.7152|-102.6475||209 SW Ave D|Seminole|TX|79360|(806) 332-8207|http://www.atlaschurchseminole.com/
+w577617483|Northwestern Baptist Church|32.0451|-102.1433|baptist|3901 Mockingbird Ln|Midland|TX|79707|(432) 689-0612|http://www.nwbcmidland.org/
 w594327568|Asemblea Apostalica de la fe Cristo Jesus|32.9428|-102.5639|||Seagraves|TX||||||es
-w633291737|Living Way Church|32.0205|-102.0836|||Midland|TX
+w633291737|Living Way Church|32.0205|-102.0836||415 Alta Ave|Midland|TX|79705|(432) 683-1750|http://www.lwfcmidland.org/
 w843581531|Maranatha Assembly of God Church|32.3411|-102.5459|pentecostal|1405 Northeast County Road 301|Andrews|TX|79714
-w843617706|Calvary Baptist Church|32.3290|-102.5444|baptist|901 Northeast 4th Place|Andrews|TX|79714
+w843617706|Calvary Baptist Church|32.3290|-102.5444|baptist|901 Northeast 4th Place|Andrews|TX|79714|(432) 523-3990|http://www.calvaryandrews.com/

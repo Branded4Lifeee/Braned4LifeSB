@@ -1,4 +1,4 @@
-n11269216830|First Baptist Church of Goodland|39.3472|-101.7115|baptist||Goodland|KS
+n11269216830|First Baptist Church of Goodland|39.3472|-101.7115|baptist|1121 Main St|Goodland|KS|67735|(785) 890-3450|http://www.fbcgoodland.com/
 n358624723|South Fork Church|39.9375|-101.6688|||Benkelman|KS
 n358624731|Saint Johns Church|39.9144|-101.2052|||Atwood|KS
 n358624741|Saint Cyril Church (Razed)|39.9442|-101.1096|||Atwood|KS
@@ -7,26 +7,58 @@ n358624891|Stevens Chapel|39.6631|-101.1510|||Atwood|KS
 n358624930|Prairie Gem Church|39.5547|-101.3527||||KS
 n358624941|Prairie Rose Church|39.5403|-101.1477|||Colby|KS
 n358624943|Wesley Chapel|39.5542|-101.0546|||Colby|KS
-n358639542|Colby United Methodist Church|39.3978|-101.0515|methodist||Colby|KS
-n358639544|First Baptist Church|39.3935|-101.0521|baptist||Colby|KS
+n358639542|Colby United Methodist Church|39.3978|-101.0515|methodist||Colby|KS||(785) 460-2761|http://www.colbyumc.org/
+n358639544|First Baptist Church|39.3935|-101.0521|baptist|615 W Webster St|Colby|KS|67701|(785) 462-2867|http://firstbaptistnorthadams.org
 n358639547|Landmark United Pentecostal Church|39.3964|-101.0546|pentecostal||Colby|KS
-n358639550|Sacred Heart Catholic Church|39.3983|-101.0568|catholic||Colby|KS
+n358639550|Sacred Heart Catholic Church|39.3983|-101.0568|catholic|585 N French Ave|Colby|KS|67701|(785) 462-2179|http://sacredheartcolby.com/
 n4790788066|Living Water Fellowship|39.7504|-101.5331|||Bird City|KS
-w1092059268|Calvary Gospel Church|39.3212|-101.7279|||Goodland|KS
-w1216231992|Saint Paul's Episcopal Church|39.3457|-101.7129|episcopal|121 West 13th Street|Goodland|KS|67735
-w1298621288|Sacred Heart Curch|39.8117|-101.0464|catholic|508 North Railroad Avenue|Atwood|KS|67730
+o104997898180608|Levant Community Church|39.3819|-101.1983|nondenom|205 1st St|Levant|KS|67743|(785) 586-2376
+o106030702265328|St. John Lutheran Church|39.7492|-101.5283|lutheran|405 Ketcham Ave|Bird City|KS|67731|(785) 772-7040
+o114931922563199|Bible Baptist Church|39.3552|-101.7106|baptist|424 Broadway Ave|Goodland|KS|67735|(785) 890-7368|http://www.biblebaptistgoodland.com/
+o116872012711589|Emmanuel Lutheran Church|39.3463|-101.7143|lutheran|222 W 13th St|Goodland|KS|67735|(785) 890-6161|http://www.elcgoodland.com/
+o123769770568632|Bethesda Lutheran Church|39.0909|-101.1517|lutheran|324 1st Pc|Winona|KS|67764|(785) 694-2405
+o13041057321224|Goodland United Methodist Church|39.3473|-101.7147|methodist|1116 Sherman Ave|Goodland|KS|67735|(785) 899-3631|http://goodlandumc.org/
+o138468471087454|Peace Lutheran Church|39.7756|-101.7957|lutheran|202 N College St|St Francis|KS|67756|(785) 332-2928|http://www.plcsaintfrancis.org
+o138910837942073|Promise Land Baptist Church|39.3428|-101.7135|baptist|225 W 16th St|Goodland|KS|67735|(785) 890-7944
+o139946401791709|Berean Church|39.3835|-101.0483||1000 S Franklin Ave|Colby|KS|67701|(785) 460-2763|http://www.colbyberean.com
+o14665087327843|Ascension Episcopal Church|39.3800|-101.0508|episcopal|1170 Wheat Ridge Rd|Colby|KS|67701|(785) 462-7198|https://www.episcopalchurch.org/parish/ascension-prairie-colby-ks
+o154172032941348|First Baptist Church of Colby|39.3990|-101.0282|baptist|1355 Lue Dr|Colby|KS|67701|(785) 462-2336|http://www.abc-usa.org
+o166036862551122|First Presbyterian Church|39.3972|-101.0510|presbyterian|515 W 4th St|Colby|KS|67701|(785) 462-6342|http://www.colbyfirstpres.org/
+o174773598976334|The Christian Church|39.7735|-101.8005||118 E Webster St|Saint Francis|KS|67756|(785) 332-2956|http://thechristianchurch.placeweb.site
+o185691808519748|Brewster Community Church|39.3636|-101.3738|nondenom|511 3rd St|Brewster|KS|67732|(785) 694-2813|http://brewsterchurch.com
+o200217734355985|Harvest Evangelical Free Church|39.3365|-101.7049||521 E US-24|Goodland|KS|67735|(785) 890-6423|http://www.harvestefreegoodland.com/
+o207324446851742|Wesleyan Community Church|39.7569|-101.5394|methodist|2812 US Highway 36|Bird City|KS|67731|(785) 734-2727
+o207657183231428|Colby Independent Baptist Church|39.3957|-101.0381|baptist|730 E 2nd St|Colby|KS|67701|(785) 465-7020
+o220832319610222|First Christian Church|39.3963|-101.0493|disciples|385 W 3rd St|Colby|KS|67701|(785) 460-2718|http://fcclife.me
+o221473479685967|Church of Christ|39.3553|-101.7073|churchofchrist|401 Caldwell Ave|Goodland|KS|67735|(785) 890-6185|http://www.church-of-christ.org
+o234585356462912|Grace Adventist Fellowship|39.3801|-101.0508|adventist|1170 Wheat Ridge Rd|Colby|KS|67701|(785) 443-2917
+o240622718860201|Nazarene Church|39.3563|-101.7072|nazarene|305 Caldwell Ave|Goodland|KS|67735|(785) 899-2080
+o246282830314904|Northwest Kansas Catholics|39.3459|-101.7150|catholic|307 W 13th St|Goodland|KS|67735|(785) 890-7205|http://www.nwkansascatholics.com/
+o255656059122766|Rawlins County Catholic Parishes|39.8103|-101.0465|catholic|508 N Railroad Ave|Atwood|KS|67730|(785) 626-3335
+o266645779926310|College Drive Assembly of God|39.3798|-101.0471|pentecostal|245 W College Dr|Colby|KS|67701|(785) 462-8234|http://www.collegedriveag.com
+o274802847594201|St Paul AME Church|39.1926|-101.6881|methodist|3074 N 33rd St|Lincoln|NE|68504
+o29422781903711|Salem Lutheran Church|39.8144|-101.8989|lutheran|1798 Rd 9|St Francis|KS|67756|(785) 332-3002|http://salemlutheranchurch.net
+o34377080489565|Wesleyan Church|39.3868|-101.0484|methodist|320 W Pine St|Colby|KS|67701|(785) 462-8391|http://www.visitcolby.com
+o4592645912475|Christian Church Disciples|39.8058|-101.0398||216 S 6th St|Atwood|KS|67730|(785) 626-3678|http://disciples.org/congregation/listing/first-christian-church-310/claim
+o54737817430232|Goodland Seventh-day Adventist Church|39.3473|-101.7261|adventist|1160 Cattle Trail Ave|Goodland|KS|67735|(785) 899-7522|https://www.adventist.org/
+o71268467891365|The Light of the World Goodland|39.3429|-101.7208||722 W 16th St|Goodland|KS|67735|(785) 899-5275|http://bereainternacional.com/
+o86050173146104|Celebration Community Church Colby|39.3688|-101.0530|nondenom|1923 S Range Ave|Colby|KS|67701|(785) 460-1973|http://celebratejesus.org/
+o87150870407461|First Baptist Church|39.7702|-101.8013|baptist|420 S Scott St|St Francis|KS|67756|(785) 332-3921|https://www.fbcstfran.net/
+w1092059268|Calvary Gospel Church|39.3212|-101.7279||6296 Highway 27|Goodland|KS|67735|(785) 890-3605|http://www.calvarygospel.church/
+w1216231992|Saint Paul's Episcopal Church|39.3457|-101.7129|episcopal|121 West 13th Street|Goodland|KS|67735|(785) 890-2115
+w1298621288|Sacred Heart Curch|39.8117|-101.0464|catholic|508 North Railroad Avenue|Atwood|KS|67730|(785) 626-3335|https://salinadiocese.org
 w1299890744|Atwood United Methodist Church|39.8089|-101.0418|methodist|200 North 4th Street|Atwood|KS|67730||https://www.greatplainsumc.org/churchdetail/310321
 w1354029640|First Christian Church|39.7734|-101.8003|disciples|118 East Webster Street|Saint Francis|KS|67756
-w1354944119|Saint Francis Community Church|39.7756|-101.8025|nondenom|204 North Quincy Street|Saint Francis|KS|67756
-w1355205010|United Methodist Church|39.7734|-101.8020|methodist|104 West Webster Street|Saint Francis|KS|67756
-w1556629494|Colby Lutheran Church|39.3985|-101.0366|lutheran||Colby|KS
-w170559895|United Methodist Church|39.0638|-101.2446|methodist||Winona|KS
-w538293385|Atwood Baptist Church|39.8038|-101.0431|baptist|301 Pearl Street|Atwood|KS|67730
+w1354944119|Saint Francis Community Church|39.7756|-101.8025|nondenom|204 North Quincy Street|Saint Francis|KS|67756|(785) 332-9322|https://www.sfccfamily.com/
+w1355205010|United Methodist Church|39.7734|-101.8020|methodist|104 West Webster Street|Saint Francis|KS|67756|(785) 332-2292|http://clicks.superpages.com/ct/clickThrough
+w1556629494|Colby Lutheran Church|39.3985|-101.0366|lutheran|855 E 5th St|Colby|KS|67701|(785) 462-3497|http://trinitycolby.org/
+w170559895|United Methodist Church|39.0638|-101.2446|methodist|501 Bellview Ave|Winona|KS|67764|(785) 846-7732|http://ostervillechurch.com
+w538293385|Atwood Baptist Church|39.8038|-101.0431|baptist|301 Pearl Street|Atwood|KS|67730|(785) 626-9573
 w611925113|First Christian Church|39.8058|-101.0402|disciples|216 South 6th Street|Atwood|KS|67730|||Su 10:40
 w655272465|United Methodist Church|39.7695|-101.8012|methodist|512 Scott Street|St. Francis|KS|67756
-w655272466|St Francis of Assisi Catholic Church|39.7680|-101.8057|catholic|625 River Street|St. Francis|KS|67756
-w728268351|Courts of Praise|39.7997|-101.0472|nondenom|812 South Railroad Avenue|Atwood|KS|67730|(785) 626-3981
-w740103234|Redeemer Lutheran Church|39.7998|-101.0464|lutheran|808 South 1st Street|Atwood|KS
+w655272466|St Francis of Assisi Catholic Church|39.7680|-101.8057|catholic|625 River Street|St. Francis|KS|67756|(785) 332-2680|http://stfranciscatholicchurch.org
+w728268351|Courts of Praise|39.7997|-101.0472|nondenom|812 South Railroad Avenue|Atwood|KS|67730|(785) 626-3981|http://courtsofpraise.org
+w740103234|Redeemer Lutheran Church|39.7998|-101.0464|lutheran|808 South 1st Street|Atwood|KS|67730|(785) 626-3178|http://www.rlcatwood.org/
 w740572541|Saints Cyril and Mehodius Historical Church|39.8062|-101.0432||306 State Street|Atwood|KS|67730
 w818555691|First Christian Church|39.3516|-101.7017|disciples|711 Arcade Avenue|Goodland|KS|67735|(785) 890-5233|http://www.goodlandfccdoc.org/
 w818946203|Pleasant Home Church|39.4248|-101.4846|||Brewster|KS

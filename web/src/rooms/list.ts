@@ -240,6 +240,7 @@ export const ROOM_PAGES: RoomPage[] = [
   riders('leftcard', msg('Left on the road'), msg('A hidden card that gathers stories'), 'tap card nfc hidden find geocache testimony qr sticker', 'M5 7h14v10H5z M8 11h4 M8 14h7 M16 4l1 3'),
   riders('stones', msg('Standing stones'), msg('Mark the spot where God did something'), 'memorial place location testimony joshua twelve stones remember voice', 'M8 21C5 14 6 5 12 3c6 2 7 11 4 18z M4 21h16'),
   riders('roadbible', msg('The road Bible'), msg('One real Bible, passed on, and a map that follows it'), 'traveling bible passed on rider map leather share', 'M6 4h11a1 1 0 0 1 1 1v14H8a2 2 0 0 1-2-2z M12 7v6 M9.5 9.5h5'),
+  riders('findchurch', msg('Church directory and map'), msg('Every church, by name, by place or A to Z, and the way there'), 'church finder map near me search name denomination directions navigation gps route a to z list add missing church', 'M12 2v6 M9.5 4.5h5 M5 21V12l7-4 7 4v9z M10 21v-5h4v5'),
   giveback('openbooks', msg('The open books'), msg('What came in, what went out, and the receipts'), 'money donations transparency receipts where does the money go fund', 'M4 5h7a2 2 0 0 1 1 1v14a2 2 0 0 0-1-1H4z M20 5h-7a2 2 0 0 0-1 1v14a2 2 0 0 1 1-1h7z'),
   giveback('sendbible', msg('Send a Bible'), msg('Put a printed one in someone’s hands'), 'give donate bible gift buy one round up inscription free need request card app present', 'M4 9h16v11H4z M3 6h18v3H3z M12 6v14 M12 6c-3-4-6-1-4 0 M12 6c3-4 6-1 4 0'),
   giveback('lendvoice', msg('Lend your voice'), msg('Read a chapter for those who cannot'), 'volunteer reader record audio bible read aloud blind', 'M12 15a3 3 0 0 0 3-3V7a3 3 0 0 0-6 0v5a3 3 0 0 0 3 3z M6 12a6 6 0 0 0 12 0 M12 18v3'),
@@ -381,7 +382,7 @@ export const WINGS: Record<Wing, { title: string; groups: [string, string[]][] }
     title: msg('Road groups'),
     groups: [
       [msg('On the road'), ['rideday', 'gothome', 'needhand']],
-      [msg('Find each other'), ['near']],
+      [msg('Find each other'), ['near', 'findchurch']],
       [msg('Do it together'), ['chain', 'adopt', 'sister']],
       [msg('Remember and serve'), ['remembered', 'marks']],
       [msg('On the bike'), ['pack', 'wayweather', 'ridelog', 'riderdown']],

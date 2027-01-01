@@ -1,23 +1,23 @@
-n12431392637|New Hope Baptist Church|36.1213|-96.3951|baptist||Westport|OK
-n12431393981|Freedom Hill Baptist Church|36.0207|-96.3875|baptist||Bristow|OK
-n12773535942|Calvary Baptist Church|36.1487|-96.2029|baptist|18807 West Wekiwa Road|Sand Springs|OK|74063|||Su 10:45
-n13289714524|Freedom Church|36.0097|-96.1098|||Sapulpa|OK
-n14173773811|Cross Pointe Assembly of God|36.0076|-96.1067|pentecostal||Sapulpa|OK
+n12431392637|New Hope Baptist Church|36.1213|-96.3951|baptist|2956 S Highway 48|Westport|OK|74044|(918) 865-4673|http://www.newhopemannford.com/
+n12431393981|Freedom Hill Baptist Church|36.0207|-96.3875|baptist|9914 State Hwy 48|Bristow|OK|74044|(918) 352-6015|http://Www.freedomhillbaptist.church/
+n12773535942|Calvary Baptist Church|36.1487|-96.2029|baptist|18807 West Wekiwa Road|Sand Springs|OK|74063|(918) 245-6549|http://calvarybaptist.org/|Su 10:45
+n13289714524|Freedom Church|36.0097|-96.1098||325 E Speer Ave|Sapulpa|OK|74066||http://fcs.church/
+n14173773811|Cross Pointe Assembly of God|36.0076|-96.1067|pentecostal|450 E Speer Ave|Sapulpa|OK|74066|(918) 224-3245|http://www.ag.org
 n3117732578|First Baptist Church|36.3359|-96.8038|baptist|6th Street|Pawnee|OK|74058|(918) 762-3669|https://www.pawneefbc.org/||w
-n357388400|Cedar Grove Church|36.1117|-96.2342|||Sand Springs|OK
+n357388400|Cedar Grove Church|36.1117|-96.2342||3672 Campbell Creek Rd|Sand Springs|OK|74063
 n357389092|Cimarron Valley Church|36.0778|-96.5842|||Oilton|OK
-n357389719|Council Valley Church|36.0728|-96.7834|||Cushing|OK
+n357389719|Council Valley Church|36.0728|-96.7834|baptist|19016 E 44th St|Cushing|OK|74085|(918) 225-2858
 n357390510|Diamond Valley Church|36.1170|-96.9442|||Stillwater|OK
 n357390813|Dripping Springs Church|36.0031|-96.2703|||Kellyville|OK
 n357391247|Eden Chapel|36.0142|-96.9981|||Stillwater|OK
-n357392996|Friendship Church|36.1186|-96.4047|||Westport|OK
+n357392996|Friendship Church|36.1186|-96.4047|nondenom|36830 OK-51|Westport|OK|74044|(918) 865-2643|https://friendshipcommunity.org
 n357393745|Grey Noret Church|36.9850|-96.9936|||Arkansas City|OK
 n357396700|Liberty Church|36.0023|-96.4058|||Bristow|OK
 n357396977|Little Cussetah Church|36.0220|-96.0775|||Sapulpa|OK
 n357397331|Longwood Church|36.7236|-96.9953|||Ponca City|OK
 n357397629|Manger Church|36.0375|-96.0121|||Jenks|OK
 n357400050|Oak Hill Church|36.0795|-96.1172|||Sand Springs|OK
-n357402637|Pretty Water Church|36.0431|-96.1539|||Sapulpa|OK
+n357402637|Pretty Water Church|36.0431|-96.1539||8331 S 145th West Ave|Sapulpa|OK|74066|(918) 224-9530
 n357403340|Rock Creek Church|36.0754|-96.2220|||Sand Springs|OK
 n357406100|Tanglewood Church|36.1481|-96.2031|||Sand Springs|OK
 n357407037|Union Home Church|36.1612|-96.9614|||Stillwater|OK
@@ -25,157 +25,350 @@ n357407196|Valley View Church|36.2301|-96.0022|||Turley|OK
 n357459745|Christian Church|36.5112|-96.1625|||Barnsdall|OK
 n357459749|Free Will Baptist Church|36.5581|-96.1583|baptist||Barnsdall|OK
 n357459752|United Methodist Church|36.5606|-96.1642|methodist||Barnsdall|OK
-n357459972|Oak Park Baptist Church|36.7751|-96.0008|baptist||Bartlesville|OK
-n357460880|First Assembly of God|36.3137|-96.4722|pentecostal||Cleveland|OK
-n357460885|First Baptist Church|36.3081|-96.4622|baptist||Cleveland|OK
-n357460888|First Christian Church|36.3090|-96.4653|disciples||Cleveland|OK
-n357460895|Grace Baptist Church|36.3101|-96.4800|baptist||Cleveland|OK
+n357459972|Oak Park Baptist Church|36.7751|-96.0008|baptist|1536 N Sunset Blvd|Bartlesville|OK|74003|(918) 336-0585
+n357460880|First Assembly of God|36.3137|-96.4722|pentecostal|508 W Miami Ave|Cleveland|OK|74020|(918) 358-3275|https://clevelandag.churchtrac.com/
+n357460885|First Baptist Church|36.3081|-96.4622|baptist||Cleveland|OK||(918) 358-2494|http://www.clevelandfbc.church/
+n357460888|First Christian Church|36.3090|-96.4653|disciples|100 S Division St|Cleveland|OK|74020|(918) 358-3268|http://www.fc3cleveland.com/
+n357460895|Grace Baptist Church|36.3101|-96.4800|baptist||Cleveland|OK||(918) 358-2405|http://gbcleveland.com/
 n357462015|First Church of God|36.1043|-96.0842|pentecostal||Sand Springs|OK
-n357462035|First Indian Baptist Church|36.1524|-96.0078|baptist||Tulsa|OK
-n357462050|Pentecostals of West Tulsa|36.1042|-96.0170|pentecostal||Tulsa|OK
-n357462092|Gilcrease Hills Baptist Church|36.1731|-96.0158|baptist||Tulsa|OK
+n357462035|First Indian Baptist Church|36.1524|-96.0078|baptist|24 S Rosedale Ave|Tulsa|OK|74127|(918) 592-0970
+n357462050|Pentecostals of West Tulsa|36.1042|-96.0170|pentecostal|2124 W 41st St|Tulsa|OK|74107|(918) 878-7111|http://www.pentecostalsofwesttulsa.org
+n357462092|Gilcrease Hills Baptist Church|36.1731|-96.0158|baptist|2001 W Newton St|Tulsa|OK|74127|(918) 583-6552|https://www.gilcreasehillsbaptist.org
 n357462099|Gleaner Missionary Church|36.0904|-96.0336|||Tulsa|OK
-n357462182|Guiding Light Tabernacle Church|36.1443|-96.0497|||Tulsa|OK
-n357462226|Hilldale Holiness Church|36.0701|-96.0417|pentecostal||Tulsa|OK
-n357462434|Life Tabernacle Pentecostal Church|36.0762|-96.0322|pentecostal||Tulsa|OK
-n357462500|Mount Olive Baptist Church|36.0845|-96.0378|baptist||Tulsa|OK
-n357462509|New Bethel Church of God in Christ|36.0840|-96.0361|pentecostal||Tulsa|OK
-n357462521|New Home Free Will Baptist Church|36.1195|-96.0656|baptist||Sand Springs|OK
+n357462182|Guiding Light Tabernacle Church|36.1443|-96.0497||1113 S 51st Ave W|Tulsa|OK|74127|(918) 583-8040
+n357462226|Hilldale Holiness Church|36.0701|-96.0417|pentecostal|6402 S 43rd West Ave|Tulsa|OK|74132|(918) 445-4689|http://hilldaleholinesschurch.com
+n357462434|Life Tabernacle Pentecostal Church|36.0762|-96.0322|pentecostal|3720 W 61st St S|Tulsa|OK|74132|(918) 445-1347|http://www.lifetab.net/
+n357462500|Mount Olive Baptist Church|36.0845|-96.0378|baptist|4017 W 55th Pl|Tulsa|OK|74107|(918) 446-8676|http://www.mountolivebaptist.org/
+n357462509|New Bethel Church of God in Christ|36.0840|-96.0361|pentecostal|3805 W 55th St|Tulsa|OK|74107|(918) 809-8958
+n357462521|New Home Free Will Baptist Church|36.1195|-96.0656|baptist|3110 S 65th Ave W|Sand Springs|OK|74107|(918) 446-8528|http://newhomefwb.com/
 n357462551|New Life Fellowship Westside Church|36.1029|-96.0453|||Tulsa|OK
-n357462586|Oakridge Baptist Church|36.0751|-96.0421|baptist||Tulsa|OK
-n357462591|Osage Hills Christian Church|36.1620|-96.0436|||Tulsa|OK
-n357462640|Red Fork Assembly of God Church|36.1012|-96.0328|pentecostal||Tulsa|OK
+n357462586|Oakridge Baptist Church|36.0751|-96.0421|baptist|6103 S 44th West Ave|Tulsa|OK|74132|(918) 446-3156|https://www.sbc.net/
+n357462591|Osage Hills Christian Church|36.1620|-96.0436||4500 W Edison St|Tulsa|OK|74127|(918) 583-9482|http://www.osagehills.com/
+n357462640|Red Fork Assembly of God Church|36.1012|-96.0328|pentecostal|3319 W 41st St S|Tulsa|OK|74107|(918) 446-4479|http://rfchurch.thechurchco.site/
 n357462799|Southwest Christian Chapel|36.1229|-96.0656|||Sand Springs|OK
 n357462836|Saint Catherine Catholic Church|36.0975|-96.0209|catholic|4532 South 25th Avenue West|Tulsa|OK|74107|(918) 446-8124|https://www.saintcatherinechurch.org/
-n357463067|Welcome Home Free Will Baptist Church|36.0740|-96.0631|baptist||Tulsa|OK
+n357463067|Welcome Home Free Will Baptist Church|36.0740|-96.0631|baptist|6224 S 63rd West Ave|Tulsa|OK|74131|(918) 446-7876
 n357463085|Western Hills Assembly of God Church|36.1126|-96.0608|pentecostal||Tulsa|OK
 n357463136|49th Street Hill Church|36.1598|-96.0478|||Tulsa|OK
-n357464573|Oilton Free Will Baptist|36.0867|-96.5836|baptist||Oilton|OK
-n357464936|Sweet Home Baptist Church|36.5753|-96.7023|baptist||Fairfax|OK
-n357464938|New Hope Christian Fellowship Church|36.5714|-96.7073|||Fairfax|OK
-n357464940|First United Methodist Church|36.5712|-96.7075|methodist||Fairfax|OK
+n357464573|Oilton Free Will Baptist|36.0867|-96.5836|baptist|108 N A Ave|Oilton|OK|74052|(918) 862-3591
+n357464936|Sweet Home Baptist Church|36.5753|-96.7023|baptist|401 N 1st St|Fairfax|OK|74637|(918) 642-3457|http://sweethomebaptistchurch.org
+n357464938|New Hope Christian Fellowship Church|36.5714|-96.7073||161 N 5th St|Fairfax|OK|74637|(918) 629-8722|http://newhopevv.com
+n357464940|First United Methodist Church|36.5712|-96.7075|methodist||Fairfax|OK|74637|(918) 642-5457|http://fumcshelbyville.wordpress.com
 n357464942|Church of Nazarene|36.5662|-96.7125|nazarene||Fairfax|OK
-n357464944|First Osage Baptist Church|36.5692|-96.7045|baptist||Fairfax|OK
+n357464944|First Osage Baptist Church|36.5692|-96.7045|baptist|236 S Main St|Fairfax|OK|74637|(918) 642-3253
 n357464946|Christian Church|36.5714|-96.7059|||Fairfax|OK
-n357465418|Church of Nazarene|36.4142|-96.3931|nazarene||Hominy|OK
+n357465418|Church of Nazarene|36.4142|-96.3931|nazarene|224 S Wood Ave|Hominy|OK|74035|(918) 885-4762|http://www.nazarene.org/
 n357465420|Faith Christian Fellowship Church|36.4153|-96.3947|||Hominy|OK
 n357465422|First Baptist Church|36.4145|-96.3942|baptist||Hominy|OK
 n357465425|First Presbyterian Church|36.4163|-96.3945|presbyterian||Hominy|OK
-n357465430|First United Methodist Church|36.4123|-96.3942|methodist||Hominy|OK
+n357465430|First United Methodist Church|36.4123|-96.3942|methodist|108 E 3rd St|Hominy|OK|74035|(918) 885-2314|http://www.umc.org/
 n357465432|New Life Church|36.4153|-96.3928|||Hominy|OK
-n357465434|Saint Josephs Catholic Church|36.4123|-96.3920|catholic||Hominy|OK
-n357470638|Catholic Rectory|36.6714|-96.3307|catholic||Pawhuska|OK
-n357470643|Emmanuel Church of God-Christ|36.6695|-96.3283|pentecostal||Pawhuska|OK
-n357470645|First Baptist Church|36.6601|-96.3370|baptist||Pawhuska|OK
-n357470647|First Christian Church|36.6666|-96.3350|disciples||Pawhuska|OK
-n357470652|First Presbyterian Church|36.6703|-96.3367|presbyterian||Pawhuska|OK
+n357465434|Saint Josephs Catholic Church|36.4123|-96.3920|catholic|413 S Pettit Ave|Hominy|OK|74035|(918) 358-2333
+n357470638|Catholic Rectory|36.6714|-96.3307|catholic|618 E 14th St|Pawhuska|OK|74056|(918) 287-3833|http://www.dioceseoftulsa.org
+n357470643|Emmanuel Church of God-Christ|36.6695|-96.3283|pentecostal|1101 Ruble Ave|Pawhuska|OK|74056|(918) 287-1117
+n357470645|First Baptist Church|36.6601|-96.3370|baptist|302 E 6th St|Pawhuska|OK|74056|(918) 287-3703|http://www.pawhuskafbc.org/
+n357470647|First Christian Church|36.6666|-96.3350|disciples|814 Prudom Ave|Pawhuska|OK|74056|(918) 287-3229|http://fcclife.me
+n357470652|First Presbyterian Church|36.6703|-96.3367|presbyterian|101 E 12th St|Pawhuska|OK|74056|(918) 287-4040|http://www.presbyteriandiscipleschurch.com/
 n357470657|Lighthouse Pentecostal Church|36.6659|-96.3376|pentecostal||Pawhuska|OK
 n357470662|Antioch Baptist Church|36.3339|-96.7992|baptist||Pawnee|OK
 n357470663|Christian Church Disciples|36.3365|-96.8037|||Pawnee|OK
-n357470666|First Christian Church|36.3342|-96.8036|disciples|900 6th Street|Pawnee|OK|74058
+n357470666|First Christian Church|36.3342|-96.8036|disciples|900 6th Street|Pawnee|OK|74058|(918) 762-3991
 n357470984|Church of Christ|36.1054|-96.1189|churchofchrist||Sand Springs|OK
-n357470993|First Christian Church|36.1423|-96.1099|disciples||Sand Springs|OK
-n357470998|First Presbyterian Church|36.1404|-96.1019|presbyterian||Sand Springs|OK
+n357470993|First Christian Church|36.1423|-96.1099|disciples|501 N Main St|Sand Springs|OK|74063|(918) 245-9625|http://disciples.org
+n357470998|First Presbyterian Church|36.1404|-96.1019|presbyterian|222 N Adams Rd|Sand Springs|OK|74063|(918) 245-1748|https://bit.ly/m/FPCSS
 n357471006|Heritage Baptist Church|36.1504|-96.1147|baptist||Sand Springs|OK
-n357471009|Mission Christian Church|36.1510|-96.1032|||Sand Springs|OK
-n357471011|Nazarene Church|36.1429|-96.1144|nazarene||Sand Springs|OK
-n357471014|Our Lady of Lake Catholic Church|36.1407|-96.1073|catholic||Sand Springs|OK
-n357471019|Prattwood Assembly of God|36.1051|-96.1286|pentecostal||Sand Springs|OK
-n357471027|Seventh Day Adventist Church|36.1448|-96.1142|adventist||Sand Springs|OK
-n357471031|Trinity Baptist Church|36.1070|-96.1208|baptist||Sand Springs|OK
+n357471009|Mission Christian Church|36.1510|-96.1032||400 E 12th St|Sand Springs|OK|74063|(918) 245-0156|http://missionchristian.com
+n357471011|Nazarene Church|36.1429|-96.1144|nazarene|516 N Cleveland Ave|Sand Springs|OK|74063|(918) 245-6232|http://www.ssnazarene.org/
+n357471014|Our Lady of Lake Catholic Church|36.1407|-96.1073|catholic|204 E 4th St|Sand Springs|OK|74063|(918) 245-5840|https://stpatrickok.wixsite.com/home
+n357471019|Prattwood Assembly of God|36.1051|-96.1286|pentecostal|401 W 41st St|Sand Springs|OK|74063|(918) 245-0297|http://prattwoodassembly.org
+n357471027|Seventh Day Adventist Church|36.1448|-96.1142|adventist|721 N Cleveland Ave|Sand Springs|OK|74063|(918) 245-1485|https://www.adventistdirectory.org
+n357471031|Trinity Baptist Church|36.1070|-96.1208|baptist|13 W 40th St|Sand Springs|OK|74063|(918) 245-3220|http://tbcnj.org
 n357471043|Calvary Baptist Church|36.0376|-96.1097|baptist||Sapulpa|OK
-n357471086|King Solomon Baptist Church|36.0059|-96.1206|baptist||Sapulpa|OK
-n357471095|North Heights Freewill Baptist Church|36.0100|-96.1103|baptist||Sapulpa|OK
+n357471086|King Solomon Baptist Church|36.0059|-96.1206|baptist|600 N Johannes St|Sapulpa|OK|74066|(918) 227-3207
+n357471095|North Heights Freewill Baptist Church|36.0100|-96.1103|baptist|925 N 8th St|Sapulpa|OK|74066|(918) 227-1349|http://northheightschurch.com/
 n357471098|Open Door Fellowship Church|36.0398|-96.1725|||Sapulpa|OK
-n357471110|Pentecostal Mission Church|36.0048|-96.1106|pentecostal||Sapulpa|OK
+n357471110|Pentecostal Mission Church|36.0048|-96.1106|pentecostal|501 N 8th St|Sapulpa|OK|74066|(918) 224-5081
 n357471127|Snowden Memorial Chapel|36.0018|-96.1225|||Sapulpa|OK
-n357471426|Lakeview Southern Baptist Church|36.3679|-96.0520|baptist||Skiatook|OK
+n357471426|Lakeview Southern Baptist Church|36.3679|-96.0520|baptist|5480 W C Rogers Blvd|Skiatook|OK|74070|(918) 396-0506|https://www.sbc.net/
 n357471976|Assembly of God Redfork|36.1015|-96.0342|pentecostal||Tulsa|OK
 n357472005|Believers Fellowship Church|36.1195|-96.0592|||Tulsa|OK
-n357472024|Berryhill Baptist Church|36.1062|-96.0614|baptist||Tulsa|OK
+n357472024|Berryhill Baptist Church|36.1062|-96.0614|baptist|6035 W 40th St|Tulsa|OK|74107|(918) 445-0923|http://BerryhillBaptist.com/
 n357472050|Bethel Baptist Temple|36.1006|-96.0428|baptist||Tulsa|OK
 n357472126|Life Church|36.0462|-96.0014|||Jenks|OK
 n357472329|Church of God of Prophesy|36.0937|-96.0167|pentecostal||Tulsa|OK
 n357472422|Colonial Christian Church|36.0465|-96.0133|||Jenks|OK
 n357472483|Cornerstone Church|36.1043|-96.0672|||Tulsa|OK
 n4460045525|Faith Tabernacle Church|36.0097|-96.1129|||Sapulpa|OK
-r20352859|Saint Bede's Episcopal Church|36.2242|-96.3537|episcopal|6960 West Old Keystone Road|Cleveland|OK|74020
+o102122387592984|Calvary Baptist Church|36.6722|-96.3308|baptist|620 E 15th St|Pawhuska|OK|74056|(918) 287-3804
+o102645350001949|EBC Tulsa|36.0932|-96.0197|baptist|4811 S 25th W Ave|Tulsa|OK|74107|(918) 951-0857
+o104950252752399|Victory Fellowship Church|36.2216|-96.1140|pentecostal|5025 N State Highway 97|Sand Springs|OK|74063|(918) 855-0217
+o105005581176871|Harvest Church|36.1430|-96.1394||1601 W 4th St|Sand Springs|OK|74063|(918) 245-0193|http://www.harvestchurchok.org/
+o10590101956312|Webb City Church|36.8042|-96.7083||24 Boston Ave|Webb City|OK|74652|(918) 765-2251|http://www.webbcitychurch.org
+o107297717431732|General Baptist Church|36.1385|-96.1172|baptist|201 N Franklin Ave|Sand Springs|OK|74063|(918) 245-1879
+o108834486764763|Glory Refuge Church|36.1549|-96.0518||5303 W 1st St S|Tulsa|OK|74127|(918) 378-9291|http://www.grconline.org/
+o109130816987072|Church Inside Out|36.1059|-96.0249||2821 W 40th St S|Tulsa|OK|74107|(918) 446-4445|http://www.churchinsideout.com/
+o111254842715487|Mountaintop Worship Center|36.1595|-96.0785||7709 W Cameron St|Tulsa|OK|74127|(918) 697-8263|http://www.mountaintopworship.org/
+o112317477315770|Ripley Community Church|36.0188|-96.9034|nondenom|101 Coyle Ave|Ripley|OK|74062|(918) 372-4017
+o11260485234189|Ribbon Of Blue Ministries|36.1533|-96.0079||1407 W Bowen Pl|Tulsa|OK|74127|(918) 584-4339
+o114452221730567|Pawnee First Assembly of God|36.3390|-96.8010|pentecostal|439 Illinois St|Pawnee|OK|74058|(918) 762-2783|http://www.ag.org/
+o115157778075928|Praise Center|36.0937|-96.0274||4748 S 31st W Ave|Tulsa|OK|74107|(918) 445-4999|https://pcfctulsa.com/
+o115964805092833|Pawhuska First Assembly of God|36.6663|-96.3763|pentecostal||Pawhuska|OK|||http://www.ag.org/
+o116142484134008|Lighthouse Church|36.0620|-96.0099||2219 N Lewis Pl|Tulsa|OK|74107|(918) 446-3662|http://www.tulsalighthousechurch.com
+o116803846083451|CrossPoint Church|36.0991|-96.1377||4600 S 129th W Ave|Sand Springs|OK|74063|(918) 245-2434|http://www.crosspoint.me/
+o120744223998749|North Heights Holiness Church|36.0149|-96.1161|pentecostal|1330 N 12th St|Sapulpa|OK|74066
+o120799236931317|God’s Garage|36.1160|-96.6974||200 E Chicago Ave|Yale|OK|74085|(918) 387-4000|http://YaleAssembly.org/
+o123104650280595|Wynona Assembly of God|36.5469|-96.3298|pentecostal||Wynona|OK|74084|(918) 846-2304|http://wynonaassemblyofgod.com/
+o123901873066499|The Stronghold Church|36.1054|-96.1288||401 W 41st St|Sand Springs|OK|74063||http://www.thestrongholdchurch.com/
+o125158770071885|Barnsdall Christian Church|36.5607|-96.1621|pentecostal|200 S 5th St|Barnsdall|OK|74002|(918) 331-8521|http://www.BarnsdallAssembly.com/
+o125886868785104|Gospel Chapel|36.1193|-96.9626||400 S Union Rd|Stillwater|OK|74075|(405) 372-4142|http://blogspot.com
+o132043849518555|Open Arms Fellowship|36.1485|-96.0604||6021 W 7th St|Tulsa|OK|74127|(918) 938-2844|http://openarmstoall.com/
+o13235319487050|True Baptist Church|36.1424|-96.1276|baptist|410 N Terrace Dr|Sand Springs|OK|74063|(918) 245-1979
+o133665051846771|Mannford Church of Christ|36.1228|-96.3587|churchofchrist|104 Farrow Dr|Mannford|OK|74044|(918) 865-4342|http://www.mannfordchurchofchrist.com/
+o133911064844095|Westport Baptist Church|36.2258|-96.3562|baptist|7020 W Old Keystone Rd|Cleveland|OK|74020|(918) 243-5497|http://westportbaptistchurch.com
+o135225403137886|New Beginnings Community Church|36.1505|-96.0078|nondenom|1401 Charles Page Blvd|Tulsa|OK|74127|(918) 392-9937
+o138508381946311|Kirkland Chapel|36.0627|-96.0561|||Sapulpa|OK|74131|(918) 446-4194|http://www.camploughridge.org
+o139963370317569|Bethany Holiness Church|36.0754|-96.1669|pentecostal|15508 W 61st St S|Sand Springs|OK|74063|(918) 241-3323|http://www.bethanyholinesschurch.com/
+o140876804880744|Park.plaza Church of Christ|36.0340|-96.0054|churchofchrist|E 106th St|Tulsa|OK
+o141156100094943|Hillspring Church|36.1031|-96.2104||8801 W 41st St|Sand Springs|OK|74063|(918) 446-9273|https://hillspring.tv
+o14302403459551|Wynona Baptist Church|36.5459|-96.3267|baptist|507 Antwine Ave|Wynona|OK|74084|(918) 846-2272
+o143544466601558|Truth Church of Pawhuska|36.6694|-96.3313||1122 Lynn Ave|Pawhuska|OK|74056|(918) 335-2422|http://www.truthchurch.cc/
+o145118781272241|Avant Baptist Church|36.4901|-96.0607|baptist|338 Broadway Ave|Avant|OK|74001|(918) 263-3325
+o145657410924373|Concord Community Baptist Church|36.2300|-96.0023|baptist|5204 N Osage Dr|Tulsa|OK|74126|(918) 425-0101
+o14654937489670|New Covenant Bible Church|36.1041|-96.0667|nondenom|6607 W 42nd St|Tulsa|OK|74107|(918) 938-3894|http://www.ncbctulsa.org
+o148232388102074|Harrison Memorial United Methodist Church|36.1549|-96.0648|methodist|15 S 65th West Ave|Tulsa|OK|74127|(918) 245-3144|http://umc.org
+o15255498101567|Faith Tabernacle Pentecostal Church of God|36.1024|-96.0440|pentecostal|4201 S 47th West Ave|Tulsa|OK|74107|(918) 245-7183|http://www.pcg.org
+o152981257421881|Assembly of God|36.5617|-96.7043|pentecostal|4316 State Highway 18|Fairfax|OK|74637|(918) 642-5500|http://www.ag.org
+o153154702775068|Garden Heights Freewill Baptist|36.1119|-96.1141|baptist|3415 Summit Blvd|Sand Springs|OK|74063|(918) 245-5572|https://www.facebook.com/profile.php
+o153581818291872|Family Worship Center of Skiatook|36.3761|-96.0364||4009 W Country Rd|Skiatook|OK|74070|(918) 578-5018|https://thefwcs.com/
+o153888664646041|Hominy First Assembly|36.4126|-96.3904|disciples|313 S She She Ave|Hominy|OK|74035|(918) 885-2710|http://fcclife.me/
+o154431921790775|Grace Family Worship|36.1195|-96.3541||334 Greenbrier Cir|Mannford|OK|74044|(918) 865-4788
+o154754886321587|New Life Tabernacle|36.1050|-96.1394|pentecostal|13107 W 41st St S|Sand Springs|OK|74063|(918) 245-5241|https://nltsandsprings.org/
+o155016983117098|Shepherd of the Hills Lutheran Church|36.3747|-96.0498|lutheran|724 N 52nd W Ave|Skiatook|OK|74070|(918) 895-2611|http://sothlc.org
+o155332701677773|Amazing Grace Holiness Church|36.1392|-96.1212|pentecostal|807 W 2nd St|Sand Springs|OK|74063|(918) 245-4777|https://amazing-grace-holiness-church.hub.biz
+o156166450571509|Tulsa Hills Church of the Nazarene|36.0454|-96.0006|nazarene|840 W 81st St S|Tulsa|OK|74132|(918) 445-1793|http://www.tulsahillschurch.org/
+o16182977559934|Church On The Move West|36.1039|-96.0754||7314 W 41st St|Tulsa|OK|74107|(918) 234-5656|https://churchonthemove.com
+o165119206642597|Church That Matters House Church|36.0891|-96.2069||5105 S 193rd West Ave|Sand Springs|OK|74063
+o166199894111889|Pawhuska Bible Church|36.6704|-96.3315|nondenom|1220 Lynn Ave|Pawhuska|OK|74056|(918) 287-3177|http://www.pawhuskabc.org/
+o166476854103299|Calvary Tabernacle|36.1273|-96.0021||2420 S Maybelle Ave|Tulsa|OK|74107|(918) 585-1001|http://caltab.org/
+o170861900977305|St Ann's Catholic Church|36.7771|-96.6622|catholic|536 S Gypsy|Shidler|OK|74652|(918) 793-8211|http://cathedraloftheosage.com
+o171334479308308|Kuki Worship Service|36.1549|-96.0650||15 S 65th W Ave|Tulsa|OK|74127|(918) 633-1292
+o171397501412487|Osage Indian Baptist Church|36.6803|-96.3206|baptist|1389 E 21st St|Pawhuska|OK|74056|(918) 287-2897
+o171942754901694|Canyon Road Baptist Church|36.0399|-96.0480|baptist|8550 S 49th West Ave|Tulsa|OK|74131|(918) 227-2700|https://www.canyonroadbaptistchurch.com/
+o172194495474423|Sacred Heart Catholic Church|36.3657|-96.0015|catholic|109 W 5th St|Skiatook|OK|74070|(918) 396-1179|http://dioceseoftulsa.org/
+o172371615588966|Calvary Baptist Church|36.0035|-96.1099|baptist|412 N 7th St|Sapulpa|OK|74066|(918) 224-1167|http://www.calvarybaptistchurchsapulpa.com
+o174081059306856|The Father's House|36.1052|-96.1503|baptist|4008 S 137th W Ave|Sand Springs|OK|74063|(918) 245-7875|http://www.fisherbaptistchurch.org/
+o174244001642343|Wayside Chapel|36.1877|-96.4585||367266 E 5700 Rd|Terlton|OK|74081
+o175123791711869|Church of the Nazarene|36.1263|-96.3579|nazarene|107 Greenwood Ave|Mannford|OK|74044|(918) 865-4788|http://www.nazarene.org
+o177762183740525|Cleveland Community Church|36.2321|-96.4631|nondenom|367055 E 5400 Rd|Cleveland|OK|74020|(918) 358-2959
+o179174851709868|Crossroads Church|36.0255|-96.0033||2525 W Main St|Jenks|OK|74037|(918) 299-9612|http://www.crossroadschurchjenks.com/
+o180403105378453|HG Church of Christ LiveStream|36.1512|-96.0430|churchofchrist|408 S 45th Ave W|Tulsa|OK|74127|(918) 582-4858|https://homegardenschurchofchrist.org/
+o181352462117959|Pawhuska Church of the Nazarene|36.6659|-96.3340|nazarene|407 E 8th St|Pawhuska|OK|74056|(760) 780-9465|https://www.zeffy.com/en-US/donation-form/giving-back-to-god-2
+o183954226770031|Apostolic Church of Jesus Christ|36.1446|-96.1178|pentecostal|614 N Franklin Ave|Sand Springs|OK|74063|(918) 697-2716
+o184911486395941|Shidler First Christian Church|36.7764|-96.6608||600 Cosden Ave|Shidler|OK|74652|(580) 382-1799
+o185364633911947|Oakhurst Baptist Church|36.0766|-96.0660|baptist|6503 W 60th St|Tulsa|OK|74107|(918) 446-3455|http://www.oakhurstbaptist.com
+o186098831032768|Solace Church Inc|36.1039|-96.0751||7314 W 41st St|Tulsa|OK|74107|(918) 447-9991|http://www.solacechurch.com
+o186668570353906|First Baptist Church|36.7786|-96.6624|baptist|448 S Gyspy St|Shidler|OK|74652|(918) 793-2272
+o18671484392520|Guts Church Skiatook|36.3687|-96.0008||107 Wc Rogers Blvd|Skiatook|OK|74070
+o187004926151003|1 Hope Community Church of Sand Springs, OK|36.1037|-96.1045|nondenom|680 E 41st St|Sand Springs|OK|74063|(918) 875-4192
+o187182540231462|Holy Ground Evangelistic Center|36.0762|-96.0538||5310 W 60th St|Tulsa|OK|74107|(918) 446-5594|http://tonyrogersministries.org
+o188224638688922|First Baptist Church Olive|36.0278|-96.4771|baptist|9372 S 433rd West Ave|Drumright|OK|74030|(918) 865-2004
+o188392957599995|River of Life Church|36.1488|-96.0608||458 S 61st West Ave|Tulsa|OK|74127||http://rivergatetulsa.org/
+o189956070539275|First Baptist Church|36.2278|-96.9268|baptist|120 W Main St|Glencoe|OK|74032|(580) 669-2286|http://www.garbc.org
+o193409091725155|Myanmar Adventist Fellowship|36.0012|-96.0309|adventist|11179 S 35th W Ave|Sapulpa|OK|74066||https://www.youtube.com/channel/UCEWcb_DHm3gV3nrck--deDQ
+o194109139010693|Mission of Love Church|36.0780|-96.0644||5802 S 64th W Ave|Tulsa|OK|74107|(918) 445-0616|http://www.missionlovechurch.com
+o194723354665532|Metropolitan Baptist Church|36.1896|-96.0078|baptist|1228 W Apache St|Tulsa|OK|74127|(918) 425-5402|http://www.youtube.com/user/metropolitanbc
+o196105009748372|Connection Church|36.1538|-96.0052||3 N Phoenix Ave|Tulsa|OK|74127|(918) 640-3159|https://connectionchurchtulsa.org/
+o196980000469962|Divine Inheritance Ministry Inc.|36.1538|-96.0051||3 N Phoenix Ave|Tulsa|OK|74127|(918) 599-0702
+o197591964849584|Restoration Church of Bowden|36.0627|-96.0893|baptist|8615 W 71st St|Tulsa|OK|74131|(918) 446-2611
+o197737355897698|The Door Church|36.0937|-96.0112||4747 S Union Ave|Tulsa|OK|74107|(405) 305-8550
+o197752669259445|Wekiwa Indian Baptist Church|36.1517|-96.1826|baptist|16940 W Wekiwa Rd|Sand Springs|OK|74063
+o200132944001056|Abba Compassionate Ministries|36.1317|-96.0074||1307 W 22nd St|Tulsa|OK|74107|(918) 949-6292|https://www.abbacenter.org/compassion-partners
+o201472721021101|Oilton First Baptist Church|36.0796|-96.5899|baptist|308 W Rogers St|Oilton|OK|74052|(918) 862-3196
+o203375292813621|Pawnee Indian Baptist Church|36.3425|-96.7907|baptist|253 Morris Rd|Pawnee|OK|74058
+o204660217455272|The Link|36.0937|-96.0255||2909 W 48th St|Tulsa|OK|74107|(918) 949-4286
+o205048255780572|First Baptist Church of Prue|36.2543|-96.2637|baptist|654 Lake Dr|Prue|OK|74060|(918) 242-3672|http://pruefbc.com/
+o207014067225315|Calvary Worship Center|36.4237|-96.3902||625 N Eastern Ave|Hominy|OK|74035|(918) 885-4561|http://www.calvaryworshipcenterok.com/
+o207208003033516|Ricky Edwards Ministries|36.3376|-96.8038||557 Harrison St|Pawnee|OK|74058|(918) 762-2000
+o208425462348976|FBC Hominy|36.4143|-96.3939||202 S Price Ave|Hominy|OK|74035|(918) 885-4880|http://www.fbchominy.com/
+o208974996064799|First United Methodist Church|36.1268|-96.3579|methodist|100 Greenwood Ave|Mannford|OK|74044|(918) 865-2310|http://mannfordfumc.org
+o209138113758096|Mannford Full Gospel Church|36.1299|-96.3807|pentecostal|2357 Old Hwy 48|Mannford|OK|74044|(918) 865-4346|https://mannford-full-gospel-church-non-denomination.hub.biz
+o211172173764264|Cleveland Disciples Fellowship|36.3112|-96.4774||1102 W Wichita Ave|Cleveland|OK|74020|(918) 399-7547|https://www.clevelanddisciplesfellowship.com/
+o212678639361695|Harvest Time Assembly's Live Stream|36.1409|-96.0830||1511 S 81st West Ave|Tulsa|OK|74127|(918) 245-5447|http://ag.org
+o214315549036263|Lakeview Christian Church|36.1266|-96.3603||155 Coonrod Dr|Mannford|OK|74044|(918) 865-4422
+o215541933204560|Church of Christ|36.3093|-96.4658|churchofchrist|209 W Delaware St|Cleveland|OK|74020|(918) 358-3952|http://www.clevelandcoc.com
+o216161232473302|Allen Free Will Baptist Church|36.0623|-96.1187|baptist|7001 S OK-97|Sapulpa|OK|74066|(918) 224-7744|http://www.allenchurch.com/
+o21719606683152|Life.Church Jenks|36.0458|-96.0021||890 W 81st St S|Tulsa|OK|74132|(539) 777-1000|http://www.life.church/jenks
+o217443942782203|Mark 8:34 Cowboy Roundup Church|36.0588|-96.1572||7130 S 145th West Ave.|Sapulpa|OK|74066
+o217941181164405|Shiloh Ministries Oilton|36.0836|-96.5875||202 W 1st St|Oilton|OK|74052|(918) 757-2528
+o219441404598062|Sacred Heart Catholic Church|36.5680|-96.7105|catholic|333 S 8th St|Fairfax|OK|74637|(918) 642-5053|http://www.catholic.org
+o219467264738089|Skiatook Church of Christ|36.3693|-96.0241|churchofchrist|1900 W Rogers Blvd|Skiatook|OK|74070|(918) 396-2647|http://www.skiatookchurchofchrist.org/home.html
+o221239575291017|Grace Missionary Baptist Church|36.1227|-96.0523|baptist|2750 S 53rd W Ave|Tulsa|OK|74107|(918) 585-2418
+o223786844082332|The Stone Church|36.1501|-96.0402||4225 W 5th St|Tulsa|OK|74127
+o224066073308410|Crossroads Community Bible Church|36.1152|-96.3522|nondenom|3411 S 321st St Ave|Mannford|OK|74044|(918) 865-7056
+o226421390304938|The Cross Church of Noble|36.5979|-96.3281||2919 156th Street|Noble|OK|73068|(405) 249-3505
+o229454803340724|Freedom Ministry|36.1342|-96.1215||314 Broad St|Sand Springs|OK|74063|(918) 951-5873
+o229516683206569|The Church of God|36.1494|-96.0497|pentecostal|468 S 51st W Ave|Tulsa|OK|74127|(918) 592-3208
+o229658899071452|Skiatook Church of God|36.3640|-96.0027|pentecostal|624 S Javine St|Skiatook|OK|74070|(918) 695-2587
+o231354309359668|Summitpark Full Gospel Church|36.0778|-96.0292|pentecostal|5835 S 33rd Ave W|Tulsa|OK|74107|(918) 446-1778|https://summit-park-full-gospel-church.hub.biz/
+o231911273353104|First Baptist Church|36.4892|-96.1373|baptist|Birch Lake Rd|Barnsdall|OK|74002|(918) 847-2421|http://fbcbarnsdall.com
+o231912538598166|The Path Baptist Church|36.0458|-96.1181|baptist|11280 W 81st St S|Sapulpa|OK|74066|(918) 804-2828
+o237432223758848|Carbondale Baptist Church|36.0936|-96.0255|baptist|2909 W 48th St|Tulsa|OK|74107|(918) 446-0407
+o237938559243505|Oak Grove Baptist Church|36.7670|-96.8578|baptist|103 Grandview Dr|Kaw City|OK|74641|(580) 269-2233|http://www.ogbc-kawcity.com/
+o238823562715591|New Beginning Baptist Church|36.0748|-96.1680|baptist|15600 W 61st St S|Sand Springs|OK|74063|(918) 245-6789
+o239433006216242|Community Church|36.1043|-96.0170|nondenom|2124 W 41st St S|Tulsa|OK|74107|(918) 878-7111|http://www.communityupc.com/
+o239573295433583|FWC of Pawnee|36.3153|-96.8135||2440 9th St|Pawnee|OK|74058|(918) 762-4572|https://www.reministries.org/
+o244563655690445|Pawhuska Life Church|36.6647|-96.3392||604 Kihekah Ave|Pawhuska|OK|74056|(918) 625-9568
+o249552253416109|City Church Pawhuska|36.6753|-96.3236||1225 Virginia Short St|Pawhuska|OK|74056|(918) 335-7777|http://citychurchok.com/pawhuska
+o249981328320927|First Apostolic Church|36.0345|-96.0846|pentecostal|9065 New Sapulpa Rd|Tulsa|OK|74131|(918) 446-4411|http://thefirstapostolicchurch.com
+o251597108608935|Emmanuel Church of Christ|36.3337|-96.7972|churchofchrist|114 Denver St|Pawnee|OK|74058|(918) 762-2980|http://www.church-of-christ.org/
+o252530576554847|The Truth at TBC|36.1424|-96.1276||410 N Terrace Dr|Sand Springs|OK|74063|(918) 850-3130
+o254345316057151|Hail Mary Inc|36.5675|-96.7119|catholic|305 Jesus Wins 1111 CR|Fairfax|OK|74637
+o254398930561583|Lynn Baptist Church|36.6551|-96.3224|baptist|314 Midland Ave|Pawhuska|OK|74056|(918) 287-3322
+o257035074176280|Skedee Assembly of God|36.3797|-96.7065|pentecostal|100 Market St NE|Skedee|OK|74058|(918) 767-2153
+o258204321055014|Church of Christ|36.2293|-96.9260|churchofchrist|301 N Perry Ave|Glencoe|OK|74032|(580) 669-2301|http://www.church-of-christ.org
+o259615632344470|Heartland Church Tulsa|36.0983|-96.0130||4506 S Vancouver Ave|Tulsa|OK|74107|(918) 447-4414|http://www.truthinfocus.org/radio/upcoming_events.html
+o262276778927815|Calvary Tabernacle Inc|36.0732|-96.0510||5118 W 63rd St|Tulsa|OK|74131|(918) 771-1105|http://calvaryt.m.webs.com/
+o263188552787869|Assembly of God Church|36.7567|-96.2632|pentecostal|26706 Us Highway 60|Pawhuska|OK|74056|(918) 287-2287|https://pawhuskafirstag.wixsite.com/pawhuska1stassembly
+o264693338119206|First Christian Church|36.5718|-96.7055|disciples|152 N 4th St|Fairfax|OK|74637|(918) 642-5219
+o265630949841957|Tulsa Hills Baptist Church|36.0375|-96.0120|baptist|8600 S Union Ave|Tulsa|OK|74132|(918) 299-5638|http://www.tulsahillsbaptistchurch.org
+o266578143464|Pawhuska Church of Christ|36.6653|-96.3364|churchofchrist|225 E 7th St|Pawhuska|OK|74056|(918) 287-1541|http://www.church-of-christ.org/
+o266826375316874|Restoration Church|36.1569|-96.0840||8120 Old North Rd|Sand Springs|OK|74063|(918) 245-6869|http://www.restorationcogopss.com/
+o266970390312555|Blackburn United Methodist Church|36.3720|-96.5948|methodist|501 N F St|Blackburn|OK|74058|(918) 538-2442
+o267029669745016|Keystone Hills Baptist Church|36.1644|-96.2267|baptist|161 New Prue Rd|Sand Springs|OK|74063|(918) 241-8140|http://www.keystonehills.com/
+o272525688043303|Cathedral of Love|36.0061|-96.1233||619 N Gray Ave|Sapulpa|OK|74066|(918) 227-1595|https://www.cathedraloflove.org
+o272876582899608|Lake Church|36.1242|-96.3939||35903 OK-51|Mannford|OK|74044|(918) 856-3022|http://lake-church.com
+o273278863120597|Cleveland First Church of the Nazarene Oklahoma|36.3110|-96.4632|nazarene|104 E Wichita Ave|Cleveland|OK|74020|(918) 358-2154|https://clevelandcotnok.org/
+o274697487197481|Western Heights Baptist Church|36.3104|-96.4766|baptist|200 N Gilbert Ave|Cleveland|OK|74020|(918) 358-2407
+o275210404862456|Village Congregation Services|36.0322|-96.0130||1825 W 91st St|Tulsa|OK|74132|(918) 299-4100|http://www.village-congregation.org
+o278375346534624|Lighthouse Church|36.1519|-96.0469||349 S 49th W Ave|Tulsa|OK|74127|(918) 581-3732
+o279381118828669|Lakeside Church of Christ|36.1451|-96.0944|churchofchrist|619 N Woodland Dr|Sand Springs|OK|74063|(918) 245-3516|http://churchofchristlakeside.com/
+o279878304596664|Midway Full Gospel Church|36.0728|-96.0820|pentecostal|6199 S 80th West Ave|Tulsa|OK|74131|(918) 446-2457
+o280245173000673|Riveted Church Skiatook|36.3676|-96.0481||14765 N 52nd W Ave|Skiatook|OK|74070|(918) 396-1112|http://www.rivetedchurch.com/
+o280421316475901|Legacy Church Tulsa|36.1006|-96.0425||4301 S 45th West Ave|Tulsa|OK|74107
+o28171623244337|Lighthouse Family Worship Center|36.5541|-96.1488||13749 OK-11|Barnsdall|OK|74002|(918) 847-2385|http://www.lfwc.us/
+o28654177859507|United Church Of God|36.1166|-96.1201|pentecostal|3210 S 113th West Ave|Sand Springs|OK|74063||https://www.ucg.org
+o290930914343|Our Lady of the Lake Parish|36.1250|-96.3548|catholic|404 Cimarron Dr|Mannford|OK|74044|(918) 814-8777|http://stpatricksandsprings.com/
+o29196366164360|Avant House of Prayer|36.4920|-96.0592||485 County Rd 2255|Avant|OK|74001|(918) 263-2955|http://AVANTHOP.ORG/
+o30904252753074|Rimrock Baptist Church|36.1054|-96.2672|baptist|24619 W 41st St S|Sand Springs|OK|74063|(918) 809-2091|http://rimrocktulsa.com/
+o31152046281409|First Baptist Church|36.5459|-96.1648|baptist|3885 Co Rd 2409|Barnsdall|OK|74002|(918) 847-2421
+o32413139701245|Primera Iglesia Bautista Hispana de Tulsa|36.0748|-96.0316|baptist|3426 W 61st St S|Tulsa|OK|74132|(918) 557-9750|http://www.pibhtulsa.webs.com|||es
+o35266197996146|Christian Life Outreach|36.7643|-96.8683||259 Hickory Dr|Kaw City|OK|74641|(580) 763-0304
+o41777776412998|Crossroads Community Church|36.1214|-96.5836|nondenom|52787 W|Jennings|OK|74038|(918) 399-5956|http://www.ccc-ok.net/
+o42051202035081|Hominy Friends Meeting|36.4121|-96.3886|quaker|510 Friends Rd|Hominy|OK|74035|(918) 885-2500|http://www.hominyfriends.org/
+o43553811745076|Faith Bible Church|36.1596|-96.0492|nondenom|4920 W Easton St|Tulsa|OK|74127|(918) 599-8275|http://www.tulsafaithbiblechurch.com
+o48048241547338|Pawhuska Church of God|36.6663|-96.3285|pentecostal|814 E 9th St|Pawhuska|OK|74056|(918) 287-7531
+o51236317410573|Amazing Grace Christian Center|36.0908|-96.0137||4929 S Waco Ave|Tulsa|OK|74107|(918) 587-7700|https://www.amggrace.org
+o52607751034085|Calvary Baptist Church|36.0079|-96.6779|baptist|6008 Sac and Fox Rd|Cushing|OK|74023|(918) 306-9377
+o52827659003793|West Tulsa Free Will Baptist Church|36.1289|-96.0032|baptist|930 W 23rd Pl|Tulsa|OK|74107|(918) 585-8094|http://wt.church/
+o54407593644838|Pawnee First United Methodist Church|36.3354|-96.8038|methodist|800 6th St|Pawnee|OK|74058|(918) 762-3997|https://pawneefumc.churchtrac.com/
+o54683365151078|United Methodist Church|36.7799|-96.6610|methodist|100 S W G Ward Ave|Shidler|OK|74652|(918) 793-2710|http://www.umc.org/
+o55472319172336|Fisher Pentecostal Assembly Of God Church|36.1350|-96.1666|pentecostal|15507 W 19th Pl|Sand Springs|OK|74063|(918) 245-1912|http://www.ag.org/
+o57753686840886|Reach Church|36.1545|-96.0847||1402 N 81st W Ave|Tulsa|OK|74063|(918) 245-0262|http://www.reachchurch.us/
+o57976777105231|Family Fellowship|36.1120|-96.0613|pentecostal|6105 W 36th St|Tulsa|OK|74107|(918) 446-4049|http://www.familyfellowship.church/
+o6046968739520|Gospel Lighthouse Church|36.2950|-96.4141||135 5th St|Osage|OK|74054|(918) 370-5580
+o61219118476962|King's Cross Presbyterian Church|36.0200|-96.0407|presbyterian|9999 S 49th West Ave|Sapulpa|OK|74066|(918) 248-6009|http://www.kingscrosspc.org/
+o64333484735054|HillSpring Kids|36.1082|-96.0910||8801 W 41st St|Sand Springs|OK|74063|(918) 446-9273|http://www.hillspring.tv/
+o66214005731278|Providence Orthodox Presbyterian Church|36.1038|-96.0666|presbyterian|6607 W 42nd St|Tulsa|OK|74107|(918) 704-0124|http://providencetulsa.org/
+o66695633120405|The Connecting Co.|36.0468|-96.0135||1737 W 81st St|Tulsa|OK|74132|(918) 551-6101|http://theconnecting.co/
+o68662263075104|Sapulpa Church of God - Frankoma Road|36.0409|-96.0984|pentecostal|8500 Frankoma Rd|Tulsa|OK|74066||http://sapulpachurchofgod.com/
+o74726540587375|Country Corner Community Church|36.2878|-96.0659|nondenom|9171 N 68th West Ave|Sperry|OK|74073|(918) 638-8524|https://www.paypal.com/us/home
+o76372537869938|First Apostolic Church of Tulsa|36.0678|-96.0301|pentecostal|6600 S 33rd West Ave|Tulsa|OK|74132|(918) 446-4411|http://Firstchurchtulsahills.com/
+o76816923334959|Higher Ground Believers Church|36.1478|-96.0429||45&Charles Page|Tulsa|OK
+o78632017411086|Osage Oaks Church of God|36.2892|-96.0085|pentecostal|9318 N Yukon|Sperry|OK|74073|(918) 288-6929
+o83243715498023|Iglesia Oeste Asamblea De Dios|36.0904|-96.0337|pentecostal|3615 W 51st St|Tulsa|OK|74107|(918) 446-2075|https://checkout.square.site/pay/dfdb5505-2acb-4b29-8758-f9e0244d3982|||es
+o83844941198287|Prue Assembly of God Church|36.2518|-96.2658|pentecostal|239 E Paudom Ave|Prue|OK|74060|(918) 242-3275|http://prueassembly.com/
+o8489603845371|Peco|36.1410|-96.1370|pentecostal|1520 S 129th Ave W|Sand Springs|OK|74063|(918) 246-7326|http://www.pipingenterprise.com
+o85744187135926|St. Andrew Lutheran Church, Sand Springs|36.1169|-96.1201|lutheran|6727 S. Sheridan Rd.|Tulsa|OK|74133|(918) 231-3231
+o87044314666244|Mehan Union Church|36.0441|-96.9439||8300 E 68th St|Stillwater|OK|74074|(405) 743-2097|http://Mehanchurch.org/
+o87713794880905|Pawnee Mission United Methodist|36.3407|-96.7992|methodist|315 3rd St|Pawnee|OK|74058|(918) 762-3393
+o88655019860996|Dove Ministry|36.0251|-96.0071||2833 W Main St|Jenks|OK|74037|(918) 296-0077
+o89317808319752|Yale Assembly|36.1172|-96.7087||777 Glory Rd|Yale|OK|74085|(918) 387-4000|https://give.tithe.ly/
+o94906556412034|Presbyterian-Methodist Fellowship Church|36.3089|-96.4603|methodist|310 E Delaware St|Cleveland|OK|74020|(918) 636-8607|http://fpccleveland.com/
+o95595998013632|Greater Cornerstone|36.0824|-96.0389||5610 S 41st West Ave|Tulsa|OK|74107|(918) 446-3145|http://www.greatercornerstonetulsa.org/
+o96185211997010|Habitation Church|36.2276|-96.0021|pentecostal|5044 N Osage Dr|Tulsa|OK|74126|(918) 727-6975
+o96705572765259|Oak Hill Church|36.1899|-96.4032||56900 State Hwy 48|Cleveland|OK|74081|(918) 951-8313
+o97043407220187|Newspring Family Church|36.0069|-96.0089||2907 W 108th Pl S|Jenks|OK|74037|(918) 299-9722|http://www.newspringchurch.com/
+o99049124569849|New Life Outreach Church|36.3480|-96.7928||302 Beck Dr|Pawnee|OK|74058|(918) 285-6691
+o99301203382941|New Life Ministries|36.0773|-96.5848||5930 S Highway 99|Oilton|OK|74052|(918) 729-0291|http://www.yellowpages.com/oilton-ok/mip/oilton-christ-fellowship-3943635
+o99504674932861|Peninsula Community Church|36.2048|-96.2865|nondenom|1088 S Peninsula Dr E|Cleveland|OK|74020|(918) 243-5507|https://pcchurch.churchtrac.com/
+o99765827148502|Town & Country Christian Church|36.1157|-96.7046||401 W Chicago Ave|Yale|OK|74085|(918) 387-2850
+r20352859|Saint Bede's Episcopal Church|36.2242|-96.3537|episcopal|6960 West Old Keystone Road|Cleveland|OK|74020|(918) 397-3683|http://stbedesok.com/
 w1033228629|Mount Olive Baptist Church|36.0008|-96.1236|baptist|130 North Gray Street|Sapulpa|OK|74066|(918) 227-4115|https://www.mounto.org/
-w1084526777|Trinity Baptist Church|36.1050|-96.0122|baptist||Tulsa|OK
-w1084526826|Garden City Baptist Church|36.1085|-96.0024|baptist||Tulsa|OK
-w1084533047|Christ Family Church|36.1004|-96.0113||4301 South Union Avenue West|Tulsa|OK|74107
+w1084526777|Trinity Baptist Church|36.1050|-96.0122|baptist|1703 W 41st St S|Tulsa|OK|74107|(918) 445-2416|http://tbctulsa.org/
+w1084526826|Garden City Baptist Church|36.1085|-96.0024|baptist|900 W 37th Pl|Tulsa|OK|74107|(918) 446-0158|http://gardencitybaptistchurch.com
+w1084533047|Christ Family Church|36.1004|-96.0113||4301 South Union Avenue West|Tulsa|OK|74107|(918) 740-9718|https://www.cfclife.online/
 w1084716264|Liberty Pentecostal Holiness Church|36.0983|-96.0131|pentecostal||Tulsa|OK
-w1084945462|Crossroads Full Gospel Tabernacle|36.0919|-96.0078|pentecostal||Tulsa|OK
-w1084945470|Church of Christ|36.0928|-96.0097|churchofchrist||Tulsa|OK
-w1084945943|Church of God|36.0969|-96.0096|pentecostal||Tulsa|OK
-w1084946097|Myanmar Christian Assembly|36.0949|-96.0113||4701 South Union Avenue West|Tulsa|OK|74107
+w1084945462|Crossroads Full Gospel Tabernacle|36.0919|-96.0078|pentecostal|1310 W 49th St|Tulsa|OK|74107|(918) 446-2098|http://www.crossroadscog.org/
+w1084945470|Church of Christ|36.0928|-96.0097|churchofchrist|1529 W 49th St|Tulsa|OK|74107|(918) 447-1130|http://www.contactmission.org/
+w1084945943|Church of God|36.0969|-96.0096|pentecostal|4605 S Tacoma Ave|Tulsa|OK|74107|(918) 446-0749
+w1084946097|Myanmar Christian Assembly|36.0949|-96.0113||4701 South Union Avenue West|Tulsa|OK|74107|(918) 808-8543
 w1084957249|Carbondale Assembly of God|36.0908|-96.0176|pentecostal|2135 West 51st Street South|Tulsa|OK|74107|(918) 446-0795|https://cagtulsa.com/
-w1085243453|Carbondale Church of Christ|36.0896|-96.0281|churchofchrist||Tulsa|OK
-w1085745643|Simple Church|36.0777|-96.0131||5900 South Union Avenue West|Tulsa|OK|74107||https://www.simplechurchtulsa.com/
-w1086305543|Southwest Baptist Church|36.0862|-96.0300|baptist|5304 South 33rd Avenue West|Tulsa|OK|74107
+w1085243453|Carbondale Church of Christ|36.0896|-96.0281|churchofchrist|3114 W 51st St S|Tulsa|OK|74107|(918) 446-9508
+w1085745643|Simple Church|36.0777|-96.0131||5900 South Union Avenue West|Tulsa|OK|74107|(918) 855-8748|https://www.simplechurchtulsa.com/
+w1086305543|Southwest Baptist Church|36.0862|-96.0300|baptist|5304 South 33rd Avenue West|Tulsa|OK|74107|(918) 446-7593|http://swbctulsa.net/
 w1086324487|Church of Christ|36.0759|-96.0300|churchofchrist|5940 South 33rd Avenue West|Tulsa|OK|74107
-w1093697623|Christ Gospel Church|36.1552|-96.0057||1203 West Archer Street North|Tulsa|OK|74127
+w1093697623|Christ Gospel Church|36.1552|-96.0057|pentecostal|1203 West Archer Street North|Tulsa|OK|74127|(918) 585-9634|http://cgctulsa.com/contact-us
 w1095719197|Parkhill Assembly of God Church|36.1578|-96.0074|pentecostal|1305 West Cameron Street North|Tulsa|OK|74127
 w1114806751|Epworth United Methodist Church|36.0930|-96.0200|methodist||Tulsa|OK
-w1118800432|Easton Heights Baptist Church|36.1592|-96.0252|baptist||Tulsa|OK
-w1119517712|Halestation Pentecostal Church|36.1545|-96.0297|pentecostal|3315 West 1st Street South|Tulsa|OK|74127
-w1120676446|Olivet Baptist Church|36.1571|-96.0645|baptist||Lefko Hill|OK
-w1124743363|Lake|36.1416|-96.0811|methodist|7750 West 14th Street|Tulsa|OK|74127
+w1118800432|Easton Heights Baptist Church|36.1592|-96.0252|baptist|2901 W Easton St|Tulsa|OK|74127|(918) 585-8787|http://eastonheights-tulsa.org/
+w1119517712|Halestation Pentecostal Church|36.1545|-96.0297|pentecostal|3315 West 1st Street South|Tulsa|OK|74127|(918) 582-4221
+w1120676446|Olivet Baptist Church|36.1571|-96.0645|baptist|155 N 65th West Ave|Lefko Hill|OK|74127|(918) 245-2241|http://www.olivetonline.com/
+w1124743363|Lake|36.1416|-96.0811|methodist|7750 West 14th Street|Tulsa|OK|74127|(918) 245-6944|https://lake-united-methodist-church-ok-1.hub.biz/
 w1124823149|Sand Springs Christian Fellowship Church|36.1398|-96.1144|||Sand Springs|OK
-w1172615440|New Life Christian Center|36.1478|-96.0526|||Tulsa|OK
-w1182776079|Saint Matthew's Episcopal Church|36.1450|-96.0900|episcopal|601 North Lake Drive|Sand Springs|OK|74063
-w1204311907|Jennings Assembly of God|36.1768|-96.5694|pentecostal||Jennings|OK||||Su 10:45,18:00; We 19:00
-w1204311916|Grace|36.1759|-96.5667|||Jennings|OK
-w1204311952|First Baptist Church of Jennings|36.1836|-96.5703|baptist||Jennings|OK
-w1252130205|Yale First Baptist|36.1148|-96.6972|baptist|202 East Boston Avenue|Yale|OK|74085
+w1172615440|New Life Christian Center|36.1478|-96.0526||5328 Charles Page Blvd|Tulsa|OK|74127|(918) 583-4522|http://newlifecc.com
+w1182776079|Saint Matthew's Episcopal Church|36.1450|-96.0900|episcopal|601 North Lake Drive|Sand Springs|OK|74063|(918) 246-7172|https://saintmatthews-sandsprings.org/
+w1204311907|Jennings Assembly of God|36.1768|-96.5694|pentecostal|119 S Main St|Jennings|OK|74038|(918) 399-3427|https://jenningsaog.wixsite.com/jennings-assembly|Su 10:45,18:00; We 19:00
+w1204311916|Grace|36.1759|-96.5667||278 Devine St|Jennings|OK|74038|(918) 757-2517
+w1204311952|First Baptist Church of Jennings|36.1836|-96.5703|baptist|609 N Main St|Jennings|OK|74038|(918) 757-2390|http://firstbaptistnorthadams.org
+w1252130205|Yale First Baptist|36.1148|-96.6972|baptist|202 East Boston Avenue|Yale|OK|74085|(918) 387-2235|https://www.garbc.org
 w1252130209|Yale Church of Christ|36.1169|-96.6881|churchofchrist|826 East Detroit Avenue|Yale|OK|74085
-w1278106102|Red Fork Baptist Church|36.1059|-96.0249|baptist||Tulsa|OK
-w1282340411|Terlton First Baptist Church|36.1895|-96.4908|baptist||Jennings|OK
+w1278106102|Red Fork Baptist Church|36.1059|-96.0249|baptist|2821 W 40th St S|Tulsa|OK|74107|(918) 446-4445|http://redforkbaptist.lifewaylink.com/
+w1282340411|Terlton First Baptist Church|36.1895|-96.4908|baptist|220 Oak Ave|Jennings|OK|74081|(918) 757-2345|http://www.terltonfbc.org/
 w1287542905|Advent Church|36.0729|-96.7664|||Cushing|OK
-w1298688173|Silver City Freewill Baptist Church|36.0900|-96.4931|baptist|44840 West 51st Street South|Jennings|OK|74038
-w1388818929|Church That Matters|36.1054|-96.1198||3 West 41st Street South|Sand Springs|OK|74063||https://www.churchthatmatters.com/
+w1298688173|Silver City Freewill Baptist Church|36.0900|-96.4931|baptist|44840 West 51st Street South|Jennings|OK|74038|(918) 865-4353
+w1388818929|Church That Matters|36.1054|-96.1198||3 West 41st Street South|Sand Springs|OK|74063|(918) 512-1486|https://www.churchthatmatters.com/
 w1465223704|First Baptist Church|36.2331|-96.5698|baptist||Jennings|OK||||Su 11:00
-w1473252094|Angus Church|36.1009|-96.1359|baptist||Sand Springs|OK|||https://www.anguschurch.com/|Su 10:30+; We 18:30-20:00
+w1473252094|Angus Church|36.1009|-96.1359|baptist|4401 S 129th W Ave|Sand Springs|OK|74063|(918) 245-0266|https://www.anguschurch.com/|Su 10:30+; We 18:30-20:00
 w1473252095|Salvation Army Corps Community Center|36.1003|-96.1355|salvation||Sand Springs|OK
-w1473264298|Sand Springs Church of Christ|36.1021|-96.1185|churchofchrist||Sand Springs|OK|||https://www.sandspringschurchofchrist.com/|Su 09:30,10:30,17:00; We 19:00
+w1473264298|Sand Springs Church of Christ|36.1021|-96.1185|churchofchrist|4301 S 113th W Ave|Sand Springs|OK|74063|(918) 245-3226|https://www.sandspringschurchofchrist.com/|Su 09:30,10:30,17:00; We 19:00
 w1473264310|Living Way Frewill Baptist Church|36.0963|-96.1199|baptist|4655 South 112th West Avenue|Sand Springs|OK|74063|||Su 09:45,10:45,17:00; We 19:00
-w1477325907|Landmark Tabernacle|36.0966|-96.1185||4700 South HW97|Sand Springs|OK|74063|(918) 245-9367||Su 10:00, 11:00, 18:00; We 19:00
-w1486986738|Refuge Apostolic Church|36.2616|-96.4284|pentecostal||Osage|OK
+w1477325907|Landmark Tabernacle|36.0966|-96.1185||4700 South HW97|Sand Springs|OK|74063|(918) 245-9367|http://landmarktabernacle.wordpress.com|Su 10:00, 11:00, 18:00; We 19:00
+w1486986738|Refuge Apostolic Church|36.2616|-96.4284|pentecostal|51940 US-64|Osage|OK|74020|(918) 706-9050|https://www.racok.org/
 w1486989866|Lake Area Free Will Baptist Church|36.2238|-96.3900|baptist||Westport|OK
-w1491029311|Saint Thomas Episcopal Church|36.6670|-96.3375|episcopal|817 Leahy Avenue|Pawhuska|OK|74056
-w1504275282|Delaware Church|36.2537|-96.1229|||Tulsa|OK
+w1491029311|Saint Thomas Episcopal Church|36.6670|-96.3375|episcopal|817 Leahy Avenue|Pawhuska|OK|74056|(918) 287-3513|http://www.episcopalchurch.org/parish/st-thomas-episcopal-church-pawhuska-ok
+w1504275282|Delaware Church|36.2537|-96.1229|baptist|6808 OK-97|Tulsa|OK|74063|(918) 520-4638|http://www.delawaremissionarybaptistchurch.com/
 w1517869509|Lone Chimney Church|36.2312|-96.7886|||Pawnee|OK
-w1545844309|Prepared Church|36.1501|-96.1154||415 West 11th Street|Sand Springs|OK
-w249726414|Skiatook First United Methodist Church|36.3588|-96.0008|methodist|1007 South Osage Street|Skiatook|OK|74070|(918) 396-2519||Su 10:30
-w250431179|Ascension Church|36.3682|-96.0125|||Skiatook|OK
+w1545844309|Prepared Church|36.1501|-96.1154||415 West 11th Street|Sand Springs|OK||(918) 808-5652|http://www.prepared.church/
+w249726414|Skiatook First United Methodist Church|36.3588|-96.0008|methodist|1007 South Osage Street|Skiatook|OK|74070|(918) 396-2519|http://www.fumcskiatook.com/|Su 10:30
+w250431179|Ascension Church|36.3682|-96.0125||741 W Rogers Blvd|Skiatook|OK|74070|(918) 396-4930
 w250431211|Skiatook Assembly of God|36.3692|-96.0241|pentecostal||Skiatook|OK
-w250431215|Free Will Baptist|36.3692|-96.0256|baptist||Skiatook|OK
-w253253729|Skiatook First Assembly of God|36.3546|-96.0024|pentecostal||Skiatook|OK
-w253360785|First Baptist Church|36.3622|-96.0128|baptist||Skiatook|OK
-w253888412|First Pentecostal Church|36.3674|-96.0059|pentecostal||Skiatook|OK
+w250431215|Free Will Baptist|36.3692|-96.0256|baptist|2053 W Rogers Blvd|Skiatook|OK|74070|(918) 396-3985|https://www.churchangel.com/church/Skiatook-Free-Will-Baptist-Church...
+w253253729|Skiatook First Assembly of God|36.3546|-96.0024|pentecostal|1500 S Osage Ave|Skiatook|OK|74070|(918) 396-1973|http://theassemblyatskiatook.org/
+w253360785|First Baptist Church|36.3622|-96.0128|baptist||Skiatook|OK||(918) 396-1565|http://www.fbcskiatook.com
+w253888412|First Pentecostal Church|36.3674|-96.0059|pentecostal|300 S Locust St|Skiatook|OK|74070|(918) 804-2763|https://cacskiatook.org/
 w308006953|Limestone Church|36.1106|-96.1455|||Sand Springs|OK
-w327314999|First Assembly of God|36.1413|-96.1162|pentecostal||Sand Springs|OK
-w374779608|Philadelphia Seventh Day Adventist Church|36.0018|-96.1192|adventist||Sapulpa|OK
-w468922873|First United Methodist Church|36.6650|-96.3373|methodist|621 Leahy Avenue|Pawhuska|OK|74056
-w495947077|Nogales Avenue Baptist Church|36.1522|-96.0032|baptist|102 South Nogales Avenue West|Tulsa|OK|74127
-w544878725|Sand Springs United Methodist Church|36.1406|-96.1099|methodist|319 North Main Street|Sand Springs|OK|74063||https://www.sandspringsumc.org/
-w544882683|Centennial Baptist Church|36.1339|-96.1137|baptist||Sand Springs|OK
-w545044293|Broadway Baptist Church|36.1488|-96.1019|baptist||Sand Springs|OK
-w598074418|Lakeside Baptist Church|36.1412|-96.3514|baptist||Westport|OK
-w627980768|Saint John Fisher Chapel|36.1501|-96.0402||4225 West 5th Street South|Tulsa|OK|74127
-w628371442|First Methodist|36.1190|-96.3512|methodist||Westport|OK
-w628371445|Mannford First Baptist|36.1188|-96.3526|baptist||Westport|OK
+w327314999|First Assembly of God|36.1413|-96.1162|pentecostal|401 N Grant Ave|Sand Springs|OK|74063|(918) 245-2256|http://sscog.org
+w374779608|Philadelphia Seventh Day Adventist Church|36.0018|-96.1192|adventist|206 N Hickory St|Sapulpa|OK|74066|(918) 347-9617|https://www.adventist.org/
+w468922873|First United Methodist Church|36.6650|-96.3373|methodist|621 Leahy Avenue|Pawhuska|OK|74056|(918) 287-2818|https://www.pawhuskamethodistchurch.com/
+w495947077|Nogales Avenue Baptist Church|36.1522|-96.0032|baptist|102 South Nogales Avenue West|Tulsa|OK|74127|(918) 582-4186
+w544878725|Sand Springs United Methodist Church|36.1406|-96.1099|methodist|319 North Main Street|Sand Springs|OK|74063|(918) 245-5955|https://www.sandspringsumc.org/
+w544882683|Centennial Baptist Church|36.1339|-96.1137|baptist|123 W Morrow Rd|Sand Springs|OK|74063|(918) 241-8322|https://www.centennialinsandsprings.org/
+w545044293|Broadway Baptist Church|36.1488|-96.1019|baptist|1000 N Adams Rd|Sand Springs|OK|74063|(918) 245-7513|http://www.broadwaybaptistchurch.com/
+w598074418|Lakeside Baptist Church|36.1412|-96.3514|baptist|1641 N Basin Rd|Westport|OK|74044|(918) 865-4460|https://lakesidemannford.com/
+w627980768|Saint John Fisher Chapel|36.1501|-96.0402||4225 West 5th Street South|Tulsa|OK|74127|(918) 599-9557|http://www.stjohnfisherchurch.com
+w628371442|First Methodist|36.1190|-96.3512|methodist|100 Greenwood Ave|Westport|OK|74044|(918) 865-2310|https://youtube.com/@fbcmannford
+w628371445|Mannford First Baptist|36.1188|-96.3526|baptist||Westport|OK|74044|(918) 865-4276|https://youtube.com/@fbcmannford
 w790176312|Glory Refuge Church|36.1318|-96.0054||2139 South Phoenix Avenue West|Tulsa|OK|74107
 w790623399|West Tulsa United Methodist Church|36.1349|-96.0054|methodist|1923 South Phoenix Avenue West|Tulsa|OK|74107|(918) 583-5125|https://www.wtumc.org/|Su 11:00
-w845444569|The Catholic Parish of the Most Precious Blood|36.1205|-96.0558|catholic|3029 South 57th Avenue West|Tulsa|OK||(918) 615-8404|https://mpbptulsa.com/
+w845444569|The Catholic Parish of the Most Precious Blood|36.1205|-96.0558|catholic|3029 South 57th Avenue West|Tulsa|OK|74107|(918) 615-8404|https://mpbptulsa.com/
 w85690192|New Life Pentecostal Church|36.0620|-96.0099|pentecostal||Jenks|OK
-w947289107|View Acres Baptist Church|36.1284|-96.0648|baptist||Sand Springs|OK
-w952460538|Southwest Church of the Nazarene|36.1318|-96.0073|nazarene||Tulsa|OK
-w953862555|Calvary Temple Assembly of God|36.1615|-96.0451|pentecostal||Tulsa|OK
-w954078365|Calvary Heights Temple Church|36.1607|-96.0177|||Tulsa|OK
-w954078368|Lawnwood Free Will Baptist Church|36.1617|-96.0386|baptist||Tulsa|OK
+w947289107|View Acres Baptist Church|36.1284|-96.0648|baptist|2327 S 65th Ave W|Sand Springs|OK|74107|(918) 446-5343|http://www.viewacresbaptist.church/
+w952460538|Southwest Church of the Nazarene|36.1318|-96.0073|nazarene|1307 W 22nd St|Tulsa|OK|74107|(918) 584-4635|https://www.abbacenter.org
+w953862555|Calvary Temple Assembly of God|36.1615|-96.0451|pentecostal|4701 W Edison St|Tulsa|OK|74127|(918) 587-9431|http://www.calvarytempletulsa.com/
+w954078365|Calvary Heights Temple Church|36.1607|-96.0177||2212 W Edison St|Tulsa|OK|74127|(918) 639-4538
+w954078368|Lawnwood Free Will Baptist Church|36.1617|-96.0386|baptist|4115 W Edison St|Tulsa|OK|74127|(918) 587-5856
 w954078380|Hope Center Church|36.1519|-96.0469|||Tulsa|OK||||Su 10:00;We 19:00
 w954078381|Grace United Methodist Church|36.1491|-96.0466|methodist|519 South 49th Avenue West|Tulsa|OK|74127|||Su 11:00
-w954078385|Zion Community Church|36.1474|-96.0536|baptist||Tulsa|OK|||https://www.zcctulsa.com/
-w981096615|Cognizant Church|36.1047|-96.0213||4050 Southwest Boulevard|Tulsa|OK|74107
-w984939478|Winnetka Heights Baptist Church|36.0927|-96.0040|baptist||Tulsa|OK
+w954078385|Zion Community Church|36.1474|-96.0536|baptist|5400 Charles Page Blvd|Tulsa|OK|74127|(918) 338-6330|https://www.zcctulsa.com/
+w981096615|Cognizant Church|36.1047|-96.0213||4050 Southwest Boulevard|Tulsa|OK|74107|(918) 932-8155|http://www.cognizantchurch.com/
+w984939478|Winnetka Heights Baptist Church|36.0927|-96.0040|baptist|1003 W 49th St|Tulsa|OK|74107|(918) 446-9604|http://www.winnetka-heights.com

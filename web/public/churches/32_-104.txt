@@ -1,50 +1,117 @@
 n1066370127|King's Gate Church|32.6970|-103.1333||300 East Marland Street|Hobbs|NM|88240|(575) 397-2164|https://kingsgatehobbs.com/
-n11070844236|First Presbyterian Church|32.9484|-103.3514|presbyterian||Lovington|NM
+n11070844236|First Presbyterian Church|32.9484|-103.3514|presbyterian|105 N 2nd St|Lovington|NM|88260|(575) 396-3312|http://www.fpcjackson.org
 n357569960|Aldersgate Church|32.7359|-103.1349|||Hobbs|NM
-n357570431|Bel Aire Church|32.7346|-103.1283|||Hobbs|NM
-n357570456|Belvue Church|32.7190|-103.1477|||Hobbs|NM
+n357570431|Bel Aire Church|32.7346|-103.1283|baptist|2911 N Dal Paso St|Hobbs|NM|88240|(575) 392-5009|http://belairebc.com
+n357570456|Belvue Church|32.7190|-103.1477|baptist|1701 N Coleman St|Hobbs|NM|88240|(575) 393-9026
 n357573492|Faith Chapel|32.6976|-103.1810|||Hobbs|NM
 n357575569|Jefferson Saint Church of Christ|32.7174|-103.1229|churchofchrist|1526 North Jefferson Street|Hobbs|NM|88240|(575) 393-8223|http://www.jeffersonstchurchofchrist.com/
-n357606832|Revolution Church of God|32.9448|-103.3534|pentecostal|401 South 4th Street|Lovington|NM|||https://www.rcog.website
-n357606834|Our Savior Lutheran Church|32.9426|-103.3601|lutheran||Lovington|NM
-n357606837|First Christian Church|32.9467|-103.3515|disciples||Lovington|NM
+n357606832|Revolution Church of God|32.9448|-103.3534|pentecostal|401 South 4th Street|Lovington|NM|88260|(575) 704-4243|https://www.rcog.website
+n357606834|Our Savior Lutheran Church|32.9426|-103.3601|lutheran|600 S 9th St|Lovington|NM|88260|(575) 396-4549
+n357606837|First Christian Church|32.9467|-103.3515|disciples|212 S 2nd St|Lovington|NM|88260|(575) 396-3095|http://fcclovington.com
 n357606847|Christian Center Church|32.7698|-103.1836||4024 West College Lane|Hobbs|NM|88240|(575) 392-5166|https://www.c3hobbs.com/
 n357606850|Taylor Street Church of Christ|32.7026|-103.1341|churchofchrist|216 East Taylor Street|Hobbs|NM|88240|(575) 393-0538|http://www.hobbschurch.com/
 n357606863|Hobbs Church of the Nazarene|32.7324|-103.1358|nazarene|2900 North Fowler Street|Hobbs|NM|88240|(575) 392-8059|http://www.hobbsnazarene.com/
 n357606915|First Christian Church of Hobbs|32.7047|-103.1392|disciples|305 West Alston Street|Hobbs|NM|88240|(575) 393-0291|http://fcchobbs.com/
-n357606927|Church of Christ|32.9484|-103.3520|churchofchrist||Lovington|NM
-n357606930|Church of the Nazarene|32.9458|-103.3497|nazarene||Lovington|NM
-n357607919|Hillcrest Baptist Church|32.9392|-103.3519|baptist||Lovington|NM|||https://hillcrestbaptistchurch.vivialsite.net/
+n357606927|Church of Christ|32.9484|-103.3520|churchofchrist|110 N 3rd St|Lovington|NM|88260|(575) 396-5359|http://www.church-of-christ.org
+n357606930|Church of the Nazarene|32.9458|-103.3497|nazarene|301 S 1st St|Lovington|NM|88260|(575) 396-4285|https://lovingtonnaz.org/
+n357607919|Hillcrest Baptist Church|32.9392|-103.3519|baptist|220 W Avenue I|Lovington|NM|88260|(575) 396-2524|https://hillcrestbaptistchurch.vivialsite.net/
 n357607924|Trinity Baptist Church|32.9457|-103.3569|baptist||Lovington|NM
 n357607961|Immanuel Baptist Church|32.6948|-103.1370|baptist|130 West Roxana Street|Hobbs|NM|88240|(575) 393-4273|http://www.ibchobbs.org/
 n357608441|The Salvation Army|32.6928|-103.1340|salvation|820 South Fowler Street|Hobbs|NM|88240|(575) 393-0620
 n357608626|First Baptist Church Hobbs|32.7035|-103.1330|baptist|301 East Snyder Street|Hobbs|NM|88240|(575) 393-7183|https://www.fbchobbs.org/
-n357608643|First Baptist Church|32.8190|-103.9777|baptist|||NM
+n357608643|First Baptist Church|32.8190|-103.9777|baptist|132990 Lovington Hwy||NM|88255
 n357608646|Primera Iglesia Bautista|32.9552|-103.3459|baptist||Lovington|NM||||||es
-n357608652|Victory Baptist Church|32.9571|-103.3535|baptist||Lovington|NM
-n357608699|Jackson Avenue Baptist Church|32.9540|-103.3593|baptist||Lovington|NM
+n357608652|Victory Baptist Church|32.9571|-103.3535|baptist|401 W Tyler Ave|Lovington|NM|88260|(575) 396-4932|http://www.victorybaptistlovington.com
+n357608699|Jackson Avenue Baptist Church|32.9540|-103.3593|baptist|837 W Jackson Ave|Lovington|NM|88260|(575) 396-4135
+o103264973688050|Emanuel Baptist Church|32.9448|-103.3545|baptist|417 W Ave C|Lovington|NM|88260|(575) 562-9010|http://ibelovington.com/
+o13242576081929|Little Zion Baptist Church|32.6958|-103.1240|baptist|521 S Jefferson St|Hobbs|NM|88240|(575) 393-3633
+o14006646427848|Jal Church of Christ|32.1128|-103.1918|churchofchrist|200 E Utah Ave|Jal|NM|88252|(575) 912-1456|http://www.church-of-christ.org/
+o144854042146559|Monument Baptist Church|32.6261|-103.2659|baptist|6801 NM-8|Hobbs|NM|88240|(575) 393-7639
+o149900606528732|El Bethel Church of God in Christ|32.6947|-103.1235|pentecostal|622 S Jefferson St|Hobbs|NM|88240|(575) 397-2969|http://www.churchofgod.cc
+o156648870357810|St Christopher's Church|32.7135|-103.1339||207 E Permian Dr|Hobbs|NM|88240|(575) 393-3237
+o159020324497135|Highland Baptist Church|32.7312|-103.1337|baptist|300 E Wolfcamp Dr|Hobbs|NM|88240|(575) 392-8226|http://hbchobbs.com/
+o162709528401521|Macedonia Holiness Temple Church|32.9512|-103.3406|pentecostal|600 E Jefferson Ave|Lovington|NM|88260|(575) 396-3868
+o165409833231634|Jal Assembly of God|32.1201|-103.1932|pentecostal|400 N 3rd St|Jal|NM|88252
+o168498204819066|Libreria Monte De Alabanza|32.7007|-103.1339||223 E Broadway St|Hobbs|NM|88240|(575) 391-8174
+o174474213362090|Freedom Church|32.7271|-103.1456||800 W Bender Blvd|Hobbs|NM|88240|(575) 492-9497|https://wearefreedom.church/links
+o17738961159069|Oneighty Hobbs|32.7697|-103.1885||4024 W College Ln|Hobbs|NM|88242
+o180755946151366|Pentecostal Temple Church of God in Christ|32.6901|-103.1199|pentecostal|1401 E Skelly St|Hobbs|NM|88240|(575) 393-6322
+o18252872886438|Ministerio Torre Fuerte|32.9397|-103.3487||902 Main St|Lovington|NM|88260|(575) 390-5577
+o183536404767772|St. Clare Catholic Church|32.3896|-103.1595|catholic||Eunice|NM
+o191102263489204|New Hope Center|32.7363|-103.1359||3300 N Fowler St|Hobbs|NM|88240|(575) 605-0456
+o199275379595028|Ministerio Pentecostal Vida Nueva|32.9329|-103.3510|pentecostal|1517 S 2nd St|Lovington|NM|88260|(505) 615-9606|https://www.google.com/search
+o202475723470439|Vista Pointe Baptist Church|32.7393|-103.1346|baptist|301 E Navajo Dr|Hobbs|NM|88240|(575) 392-6936|http://www.vpchobbs.com
+o21267824211384|Scharbauer Street Church of Christ|32.7081|-103.1410|churchofchrist|415 W Scharbauer St|Hobbs|NM|88240|(575) 397-4100|http://www.church-of-christ.org
+o218613631054742|Centro Cristiano Vino Nuevo para las Naciones|32.7065|-103.1366||605 N Turner St|Hobbs|NM|88240|(575) 631-1107
+o219939140754381|Bethel Assembly of God|32.7310|-103.1270|pentecostal|2714 N Dal Paso St|Hobbs|NM|88240|(575) 392-5011|https://www.hobbsbethel.com
+o222810457162303|First United Methodist Church|32.1157|-103.1961|methodist|309 W Wyoming Ave|Jal|NM|88252|(575) 395-2503|http://www.umc.org
+o230955241021009|The Rock Church of Lovington|32.9508|-103.3636||1215 W Jefferson Ave|Lovington|NM|88260|(575) 390-0227
+o231705366907083|Bethel Baptist Church|32.8380|-103.1285|baptist|12129 N Denver City Hwy|Hobbs|NM|88242|(575) 392-8468|http://www.bethelbaptistknowles.com/
+o234959603729098|St John Baptist Church|32.6914|-103.1247|baptist|1006 E Midwest St|Hobbs|NM|88240|(575) 393-8109|https://www.chamberofcommerce.com/.../4380192-st-john-baptist-church
+o238323102365930|First Baptist Church|32.1119|-103.1954|baptist|323 S Alameda St|Jal|NM|88252|(575) 395-2402
+o244408734765199|Templo Horeb|32.6975|-103.1294||615 E Byers St|Hobbs|NM|88240|(575) 393-9357||||es
+o244718340072812|Eunice Assembly of God|32.4355|-103.1352|pentecostal|900 E Texas Ave|Eunice|NM|88231|(575) 394-3002|http://www.ag.org
+o24511334424617|Fellowship Church|32.7622|-103.1820||5512 N Lovington Hwy|Hobbs|NM|88240|(575) 691-9243|http://www.theheightsfellowship.org/
+o249060506090019|Iglesia De Dios|32.6906|-103.1348||200 E Skelly St|Hobbs|NM|88240|(575) 631-4901||||es
+o249173617102168|First United Methodist Church|32.4376|-103.1620|methodist|1001 15th St|Eunice|NM|88231|(575) 394-2122
+o250991308656855|Impacto Cristiano|32.6937|-103.1377||721 S Shipp St|Hobbs|NM|88240|(575) 390-7000
+o253493728391641|Eternal Life Assembly of God|32.7017|-103.1389|pentecostal|119 N Linam St|Hobbs|NM|88240|(575) 393-1991|http://www.ag.org
+o255986706391645|Iglesia Bautista Filadelfia|32.7344|-103.1284|baptist|2911 N Dal Paso St|Hobbs|NM|88240|(575) 441-4233||||es
+o257525993533148|chooselife CHURCH|32.7080|-103.1264||700 N Dal Paso St|Hobbs|NM|88240|(575) 397-4604|http://chooselifehobbs.com/
+o258601975847392|Ebenezer Baptist Church|32.6914|-103.1216|baptist|1222 E Midwest St|Hobbs|NM|88240|(575) 393-4472|http://ebenezerbaptistchurch.net
+o259094876992238|Resonate Church|32.9605|-103.3487||1215 Main St|Lovington|NM|88260|(575) 396-7664
+o259791358115233|Templo Alabanza|32.6931|-103.1337||806 S Fowler St|Hobbs|NM|88240|(575) 318-1455|https://www.mapquest.com/.../business-hobbs/templo-alabanza-354893873|||es
+o262681813424863|First Baptist Church|32.4343|-103.1588|baptist|1211 Avenue G|Eunice|NM|88231|(575) 394-2568|http://www.fbceunice.org
+o264074456777720|Northgate Free Will Baptist|32.7824|-103.1454|baptist|7201 N Grimes St|Hobbs|NM|88242|(575) 397-2274
+o265482533971920|Lovington Seventh-Day Adventist Church|32.9438|-103.3542|adventist|409 W Avenue D|Lovington|NM|88260|(575) 396-7777|http://hobbs22.adventistchurchconnect.org
+o270184700799858|New Beginnings Church of Lovington|32.9323|-103.3475||1608 S Love St|Lovington|NM|88260|(575) 396-4296|http://www.nbclovington.org/
+o275866155880609|Newness of Life Ministries|32.7001|-103.1241||110 S Jefferson St|Hobbs|NM|88240|(585) 942-1918
+o276971732244395|Calvary Baptist Church|32.1056|-103.1927|baptist|112 El Paso Dr|Jal|NM|88252|(575) 395-2808|https://calvary-baptist-church-nm-5.hub.biz
+o279119904640373|Revival Center Church|32.9318|-103.3476||1600 S Love St|Lovington|NM|88260|(575) 704-9362
+o279677058758751|Jal Church of God|32.1145|-103.1955|pentecostal|121 S Alameda St|Jal|NM|88252|(505) 570-7155
+o38647061423033|Iglesia Bautista Betesda|32.7063|-103.1462|baptist|501 N Burk St|Hobbs|NM|88240|(575) 397-5983||||es
+o42204481488500|Vida Nueva Church - Hobbs, NM|32.7002|-103.1242||110 S Jefferson St|Hobbs|NM|88240
+o42415370790261|Centro de avivamiento Hobbs|32.7010|-103.1366||106 W Broadway St|Hobbs|NM|88240|(575) 408-3447|https://www.youtube.com/@centrodeavivamientohobbs
+o4860091317382|Worship Center|32.6937|-103.1314||719 S Houston St|Hobbs|NM|88240|(575) 318-9817
+o48880662145797|New Covenant United Methodist Church|32.7262|-103.1445|methodist|718 W Bender Blvd|Hobbs|NM|88240
+o49468722022529|First Spanish|32.7036|-103.1158||1624 E Bond St|Hobbs|NM|88240|(575) 397-3791
+o53151276306582|First United Methodist Church|32.7043|-103.1346|methodist|200 E Snyder St|Hobbs|NM|88240|(575) 397-7777
+o54662812580153|Refuge Church Lovington|32.9299|-103.3469||1815 S Love St|Lovington|NM|88260|(575) 390-7558
+o62753717199906|Crosswinds Lovington Baptist|32.9439|-103.3478|baptist|502 S Love St|Lovington|NM|88260|(575) 396-2062
+o62882441610119|El Shaddai ministries|32.7001|-103.1361||118 S Turner St|Hobbs|NM|88240|(575) 441-6117
+o7073769856940|R.O.C Church|32.7022|-103.1376||219 N Shipp St|Hobbs|NM|88240|(575) 704-7371
+o71812363461422|Iglesia Adventista del Séptimo día de Hobbs|32.6901|-103.1298|adventist|601 E Skelly St|Hobbs|NM|88240|(228) 365-3552||||es
+o74289520871665|New Creation Apostolic Center|32.7081|-103.1471|pentecostal|620 N Coleman St|Hobbs|NM|88240|(575) 964-1116
+o76702872886498|Faith Assembly of God Church|32.7552|-103.1613|pentecostal|2400 W Millen Dr|Hobbs|NM|88242|(575) 392-3077|https://www.youtube.com/@FaithHobbsNM
+o76919203550989|Lane Chapel Cme Church|32.6901|-103.1222||1201 E Skelly St|Hobbs|NM|88240|(575) 964-1038
+o78773458845442|Fellowship of Believers|32.7637|-103.1462||5609 N Grimes St|Hobbs|NM|88242|(575) 390-0727|http://ppay.co/fFWENHQTjXQ
+o80032240310248|Church of Christ|32.4367|-103.1607|churchofchrist|900 14th St|Eunice|NM|88231|(575) 394-2033|http://www.church-of-christ.org
+o90101840537|Iglesia Bautista Bethel|32.9296|-103.3533|baptist|308 W Ave R|Lovington|NM|88260|(575) 396-3025||||es
+o90820582888464|Pleasant Green Baptist Church|32.6915|-103.1325|baptist|912 S McKinley St|Hobbs|NM|88240|(575) 393-8065|https://pgmbchobbs.org/Church-History
+o93914566185818|New Life Fellowship Church|32.7572|-103.1436||707 W Church St|Hobbs|NM|88242|(575) 392-1541|https://new-life-fellowship-church-nm-1.hub.biz
+o99264338640350|New Hope Baptist Church|32.7458|-103.1369|baptist|100 W Comanche Dr|Hobbs|NM|88240|(575) 392-8224|http://newhopebaptistc.com/
 r18236049|Taylor Memorial Baptist Church|32.7174|-103.1157|baptist|1700 East Yeso Drive|Hobbs|NM|88240|(575) 397-7447|https://www.taylormemorial.com/
-w1033332995|Saint Cecilia Catholic Church|32.1084|-103.1962|catholic|501 South 5th Street|Jal|NM|88252|(575) 395-2431
+w1033332995|Saint Cecilia Catholic Church|32.1084|-103.1962|catholic|501 South 5th Street|Jal|NM|88252|(575) 395-2431|http://www.saintceciliacatholicschool.org
 w1033335430|Saint Thomas Aquinas Catholic Church|32.9614|-103.3606|catholic|1301 North 9th Street|Lovington|NM|88260|(575) 396-4206|https://stalovington.org/
-w1262763389|First Methodist Church of Lovington|32.9516|-103.3488|methodist|407 North Main Street|Lovington|NM|||http://lovingtonfirst.org
+w1262763389|First Methodist Church of Lovington|32.9516|-103.3488|methodist|407 North Main Street|Lovington|NM|88260|(575) 396-3687|http://lovingtonfirst.org
 w1328003001|Temple Baptist Church|32.7116|-103.1457|baptist|1113 North Grimes Street|Hobbs|NM|88240|(575) 397-1029|https://www.templehobbs.org/
 w1331554108|Crosswinds Community Church|32.7170|-103.1237|baptist|1701 North Jefferson Street|Hobbs|NM|88240|(575) 397-7661|https://www.crosswindshobbs.com/
-w1346409021|First Baptist Church|32.9485|-103.3508|baptist|121 North 1st Street|Lovington|NM|88260
+w1346409021|First Baptist Church|32.9485|-103.3508|baptist|121 North 1st Street|Lovington|NM|88260|(575) 396-3637|https://112d1e0.dcomhost.com/
 w1363463095|Cowboy Junction Church|32.8160|-103.2297||9924 North Catchings Road|Hobbs|NM|88242|(575) 631-8920|https://www.cowboyjunction.church/
 w421046361|Redeemer Church of Hobbs|32.7625|-103.1817||5512 North Lovington Highway|Hobbs|NM|88240||https://www.redeemerhobbs.org/
 w464022917|Hobbs First Assembly|32.7274|-103.1460|||Hobbs|NM
-w611929136|Door Christian Fellowship|32.7016|-103.1372||119 West Taylor Street|Hobbs|NM|88240
-w611943534|First Presbyterian Church|32.7098|-103.1359|presbyterian|920 North Turner Street|Hobbs|NM|88240
-w611948107|Inglesia la luz del Mundo|32.7094|-103.1365||901 North Turner Street|Hobbs|NM|88240
-w614000842|Our Lady of Guadalupe Parish|32.6916|-103.1292|catholic||Hobbs|NM
+w611929136|Door Christian Fellowship|32.7016|-103.1372||119 West Taylor Street|Hobbs|NM|88240|(575) 616-2226|http://www.TheDoorHobbs.com/
+w611943534|First Presbyterian Church|32.7098|-103.1359|presbyterian|920 North Turner Street|Hobbs|NM|88240|(575) 393-3941|http://fpchobbs.org/
+w611948107|Inglesia la luz del Mundo|32.7094|-103.1365||901 North Turner Street|Hobbs|NM|88240|(575) 942-2285
+w614000842|Our Lady of Guadalupe Parish|32.6916|-103.1292|catholic|914 S Selman St|Hobbs|NM|88240|(575) 393-4991|http://olgparishhobbs.com/
 w614156683|The Mission Bible Church|32.7394|-103.1346|nondenom|301 East Navajo Drive|Hobbs|NM|88240
-w614412535|Grace Lutheran Church|32.7163|-103.1350|lutheran|100 East Berry Drive|Hobbs|NM|88240
-w616838124|Grace Baptist Church|32.7286|-103.1236|baptist||Hobbs|NM
-w669056017|Trinity Lutheran Church|32.7262|-103.1445|lutheran||Hobbs|NM|88240|(575) 392-5407|http://tlchobbs.org/
-w669647993|Inglesia Ministerio Vida|32.9360|-103.3386|catholic|1210 East Avenue K|Lovington|NM
+w614412535|Grace Lutheran Church|32.7163|-103.1350|lutheran|100 East Berry Drive|Hobbs|NM|88240|(575) 393-4911|https://www.lcms.org
+w616838124|Grace Baptist Church|32.7286|-103.1236|baptist|2525 N Jefferson St|Hobbs|NM|88240|(575) 392-6016
+w669056017|Trinity Lutheran Church|32.7262|-103.1445|lutheran|718 W Bender Blvd|Hobbs|NM|88240|(575) 392-5407|http://tlchobbs.org/
+w669647993|Inglesia Ministerio Vida|32.9360|-103.3386|catholic|1210 East Avenue K|Lovington|NM|88260|(575) 704-2685|https://youtube.com/channel/UCXVG01WlgCJ5juj8JCEbRpQ
 w746598258|Saint Helena Catholic Church|32.7262|-103.1351|catholic|100 East Bender Boulevard|Hobbs|NM|88240|(575) 392-7551|https://www.sthelenaparish.org/
-w752189918|Choose Life|32.7083|-103.1136||8110 North Marland Boulevard|Hobbs|NM|88240
-w752282566|Christ Holy Temple|32.6983|-103.1130||2006 East White Street|Hobbs|NM|88240
-w752282570|Apostolic Assembly|32.7011|-103.1132|pentecostal|1924 East Oak Street|Hobbs|NM|88240
+w752189918|Choose Life|32.7083|-103.1136||8110 North Marland Boulevard|Hobbs|NM|88240|(575) 397-4604|http://chooselifehobbs.com
+w752282566|Christ Holy Temple|32.6983|-103.1130||2006 East White Street|Hobbs|NM|88240|(575) 397-6220|http://www.churchfinder.com/churches/nm/hobbs/christ-holy-temple
+w752282570|Apostolic Assembly|32.7011|-103.1132|pentecostal|1924 East Oak Street|Hobbs|NM|88240|(575) 393-3342|http://www.aaofcj.com/
 w752302465|First Christian Church|32.7047|-103.1391|disciples|305 West Alston Street|Hobbs|NM|88240
-w854329137|Príncipe de Paz Apostolic Assembly|32.9508|-103.3470|pentecostal|310 North Love Street|Lovington|NM
+w854329137|Príncipe de Paz Apostolic Assembly|32.9508|-103.3470|pentecostal|310 North Love Street|Lovington|NM|88260

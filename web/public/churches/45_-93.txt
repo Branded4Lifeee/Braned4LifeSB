@@ -1,108 +1,287 @@
-n1146637266|Saint Anne Catholic Church|45.1276|-92.6727|catholic||Somerset|WI
-n1267259828|St. Mary's Catholic Church|45.0522|-92.8097|catholic||Stillwater|MN
-n13326699739|First Lutheran Church|45.5315|-92.0309|lutheran||Cumberland|WI
-n13975770488|Chisago Lake Lutheran Church|45.3964|-92.8181|lutheran||Center City|MN|||https://www.chisagolakelutheran.org|Su 09:00; Tu 18:00
+n1146637266|Saint Anne Catholic Church|45.1276|-92.6727|catholic|141 Church Hill Road|Somerset|WI|54025|(715) 247-3310|https://www.stannesomerset.org/
+n1267259828|St. Mary's Catholic Church|45.0522|-92.8097|catholic|423 5th St S|Stillwater|MN|55082|(651) 439-1270|http://www.stmarystillwater.org
+n13326699739|First Lutheran Church|45.5315|-92.0309|lutheran|1180 8th Ave|Cumberland|WI|54829|(715) 822-4416|http://www.firstlutherancumberland.com/
+n13975770488|Chisago Lake Lutheran Church|45.3964|-92.8181|lutheran|1 Summit Ave|Center City|MN|55012|(651) 257-6300|https://www.chisagolakelutheran.org|Su 09:00; Tu 18:00
 n14173738878|St Croix Catholic Faith Formation|45.0502|-92.8052|catholic||Stillwater|MN
 n2328917353|House of Prayer Lutheran Church|45.0063|-92.9837|lutheran|6039 40th Street North|Oakdale|MN|55128|(651) 777-1607|https://www.houseofprayerlutheran.org/
-n2487394878|St Anthony Abbot Catholic Church|45.5176|-92.0148|catholic||Cumberland|WI
-n2488950918|St John Catholic Church|45.2463|-92.2731|catholic||Clear Lake|WI
-n2490516179|St. Patrick Catholic Church|45.0797|-92.4210|catholic||New Richmond|WI
-n2490518772|Assumption of the Blessed Virgin Mary Catholic Church|45.2473|-92.6980|catholic||Marine on Saint Croix|WI
+n2487394878|St Anthony Abbot Catholic Church|45.5176|-92.0148|catholic|925 St Anthony St|Cumberland|WI|54829|(715) 822-2948|http://www.actinfaith.net/
+n2488950918|St John Catholic Church|45.2463|-92.2731|catholic|811 4th St|Clear Lake|WI|54005|(715) 263-2032
+n2490516179|St. Patrick Catholic Church|45.0797|-92.4210|catholic|1880 County Road G|New Richmond|WI|54017|(715) 246-5596|http://ic-church.com
+n2490518772|Assumption of the Blessed Virgin Mary Catholic Church|45.2473|-92.6980|catholic|265 State Road 35|Marine on Saint Croix|WI|54020|(715) 247-3310|http://assumptionrichfield.org
 n2490555308|St. John the Baptist Catholic Church|45.0629|-92.1747|baptist||Glenwood City|WI
-n2491831767|Immaculate Conception Catholic Church|45.7724|-92.6767|catholic||Grantsburg|WI
-n2494559543|Immaculate Conception Catholic Church|45.1216|-92.5444|catholic||New Richmond|WI
-n2495726873|St. Ann Catholic Church|45.3930|-92.1439|catholic||Turtle Lake|WI
+n2491831767|Immaculate Conception Catholic Church|45.7724|-92.6767|catholic|411 WI-70|Grantsburg|WI|54840|(715) 327-8119
+n2494559543|Immaculate Conception Catholic Church|45.1216|-92.5444|catholic|151 S Washington Ave|New Richmond|WI|54017|(715) 246-4652|http://ic-church.com
+n2495726873|St. Ann Catholic Church|45.3930|-92.1439|catholic|320 Pine St S|Turtle Lake|WI|54889|(715) 986-4651|https://actinfaith.net
 n2495728313|St. John the Baptist Catholic Church|45.8761|-92.3663|baptist||Webster|WI
 n6636537369|Silver Lake United Methodist Church|45.0271|-92.9837|methodist|5399 Geneva Avenue North|Oakdale|MN|55128|(651) 773-9397|https://silverlakeunitedmethodist.org/
-n7102021891|St. Michael's Catholic Church|45.0512|-92.8063|catholic|611 3rd Street South|Stillwater|MN|55082|||Mo-Fr 17:30; Sa 17:30; Su 07:30,09:15,11:00
-n8331910909|Trinity Lutheran Church|45.3890|-92.8426|lutheran|13025 Newell Avenue|Lindstrom|MN|55045||https://www.trinitylindstrom.org/home
-r14919139|Eagle Brook Church|45.1058|-92.9984||2401 Buffalo Street|White Bear|MN|55110||https://www.eaglebrookchurch.com/location/white-bear-lake/
+n7102021891|St. Michael's Catholic Church|45.0512|-92.8063|catholic|611 3rd Street South|Stillwater|MN|55082|(651) 439-4400|https://stmichaelandstmarystillwater.org/|Mo-Fr 17:30; Sa 17:30; Su 07:30,09:15,11:00
+n8331910909|Trinity Lutheran Church|45.3890|-92.8426|lutheran|13025 Newell Avenue|Lindstrom|MN|55045|(651) 257-5129|https://www.trinitylindstrom.org/home
+o100279476989742|Trade Lake Baptist Church|45.6697|-92.5905|baptist|20750 Co Rd Z|Luck|WI|54837|(715) 327-8402|http://www.tradelakebaptist.org/
+o100630583192308|First Lutheran Church ELCA|45.1286|-92.5406|lutheran|258 N 3rd St|New Richmond|WI|54017
+o101332083180120|St Peters Lutheran Church|45.5983|-92.4917|lutheran|1614 270th Ave|Luck|WI|54853|(715) 472-8190|https://give.tithe.ly/
+o102433381524583|Laketown Lutheran Church|45.6055|-92.6103|lutheran|2738 220th St|Cushing|WI|54006|(715) 575-1371|http://solo.to/laketownlc
+o107735447181694|El Salem Christian Center|45.3533|-92.5196||1751 100th Ave|Dresser|WI|54009|(715) 749-6002|http://www.escc.church/
+o108191051515063|Burnett County Church of Christ|45.8752|-92.3660|churchofchrist|7425 W Birch St|Webster|WI|54893|(715) 866-7157|http://burnettcountycofc.com
+o11159160797540|New Hope Lutheran Church|45.7725|-92.6981|lutheran|685 WI-70|Grantsburg|WI|54840|(715) 463-5700|http://newhopelutheranchurch.org/
+o111744695077771|Country Music Star|45.4532|-92.4600|catholic|507 W Main St|Balsam Lake|WI|54810|(715) 405-2253|http://www.countrymusicstar.us/
+o112381864558388|Lord of the Lakes Lutheran Church|45.3163|-92.9333|lutheran|25402 Itasca Ave|Forest Lake|MN|55025|(651) 462-3535|http://www.lordofthelakes.org/
+o113060290280550|Willow River Christian Fellowship|45.1103|-92.5373||118 Homestead Dr|New Richmond|WI|54017|(715) 381-0266|https://willowriverfellowshipwi.adventistchurch.org/
+o116371042676929|Our Redeemer Lutheran Church|45.8850|-92.3654|lutheran|26681 Lakeland Ave N|Webster|WI|54893|(715) 866-7191
+o118065356274229|Calvary Covenant Church|45.7699|-92.5275|||Grantsburg|WI||(715) 689-2795
+o11822893437309|Atlas United Methodist Church|45.6354|-92.5933|methodist|2110 295th Ave|Luck|WI|54853|(715) 463-2624|http://www.grantsburgumc.org
+o118415330144705|Wolf Creek United Methodist Church|45.5585|-92.7234|methodist|2417 River Rd|St Croix Falls|WI|54024|(715) 483-9494
+o119554244679285|River Valley Christian Church|45.0349|-92.8848||5900 Lake Elmo Ave N|Lake Elmo|MN|55042|(651) 430-9950|http://www.rvcc.info
+o127179276645160|Gospel Mennonite Church|45.4499|-92.0205|mennonite|1681 6 1/2 St|Clinton|WI|54805|(715) 357-3321|https://www.almenamennonite.com
+o127834022722821|Church of Saint Charles|45.0199|-92.7801|catholic|409 3rd St N|Bayport|MN|55003|(651) 439-4511|http://stcharlesbayport.com/
+o128486297018912|Silver Creek Lutheran Church|45.3094|-92.0573|lutheran|483 7th Ave|Turtle Lake|WI|54004|(715) 243-9585
+o129046097303640|First Baptist Church Of Milltown|45.5281|-92.5041|baptist|216 Milltown Ave N|Milltown|WI|54858|(715) 825-3186|http://www.milltownbaptist.org/
+o130701648497491|Grace Evangelical Free Church|45.3352|-92.9995||26680 Faxton St|Wyoming|MN|55092|(651) 462-6677|http://www.gracewyoming.com
+o132835016007351|Grace Lutheran Church|45.3104|-92.5908|lutheran|2098 70th Ave|Osceola|WI|54020|(715) 755-3424|http://www.trinityosceola.com
+o132987338602905|Lakes Free Church|45.3772|-92.8429||29620 Olinda Trl|Lindstrom|MN|55045|(651) 257-2677|http://www.lakesfree.org/
+o133071427880382|Grace Church of Forest Lake|45.2682|-92.9778||432 11th Ave SE|Forest Lake|MN|55025|(651) 464-2784|http://gacfl.org/
+o133344208418391|River Of God Church|45.0101|-92.9956|pentecostal|2490 7th Ave E|North St Paul|MN|55109|(651) 770-7777|http://riverofgodchurch-mn.org/
+o133572801907674|Kost Evangelical Free Church|45.4896|-92.8698||37405 Kost Trail|North Branch|MN|55056|(651) 583-3281|http://www.kostchurch.org/
+o134411985600499|Living Water Fellowship|45.6795|-92.9776||915 W 8th St|Rush City|MN|55069|(320) 358-3818|http://www.rushcitymn.us/churches.shtml
+o135621493498127|St. John's Lutheran Church|45.0250|-92.8575|lutheran|5274 Stillwater Blvd|Lake Elmo|MN|55082|(651) 439-5408|http://www.stjohnsle.com
+o137732079021270|Peace Lutheran Church|45.3629|-92.6423|lutheran|2355 Clark Rd|Dresser|WI|54009|(715) 755-2515|http://plcdresser.org/
+o138567129037437|St John's Lutheran Church|45.6839|-92.9777|lutheran|980 W 4th St|Rush City|MN|55069|(320) 358-3623|http://www.stjohnsrushcity.org/
+o139047243838893|Siren United Methodist Church|45.7847|-92.3826|methodist|24005 1st Ave|Siren|WI|54872|(715) 349-2204|http://www.sirentel.net
+o142293537801432|New Life Community Church|45.3125|-92.3633|nondenom|119 Birch St W|Amery|WI|54001|(715) 268-6989|http://www.aboutnewlife.com/
+o145623309182068|Hay River FireHaven Community|45.2161|-92.1277||42 1 1/2 St|Vance Creek|WI|54005|(715) 263-2756|http://www.hayriverfirehaven.org/
+o146140258856891|Faith Lutheran Church|45.2881|-92.9801|lutheran|886 N Shore Dr|Forest Lake|MN|55025|(651) 464-3323|http://www.faithfl.org/
+o147213118007944|Church of the Sacred Heart|45.6838|-92.9679||354 W 4th St|Rush City|MN|55069|(320) 358-3199|http://sacredheartrcmn.org/
+o148271398211931|Pine City Evangelical Free Church|45.8159|-92.9707||625 Golf Ave SW|Pine City|MN|55063|(320) 629-2584|http://pcefc.com/
+o153626253644162|Central United Methodist|45.7803|-92.6406|methodist|12784 North Rd|Wood River|WI|54840|(715) 463-2081|http://centralunitedmethodist.org
+o154440958439115|Community Vineyard Church|45.0496|-92.9907|nondenom|2600 County Road E E|White Bear Lake|MN|55110|(651) 983-6563|http://www.communityvin.com
+o155654358933987|Main Street Church|45.5116|-92.9766||6500 Main St|North Branch|MN|55056|(651) 674-4090|http://mainstreetfamily.org/
+o156979490066285|Maranatha Assembly of God|45.3088|-92.9852|pentecostal|24799 Forest Blvd N|Wyoming|MN|55025|(651) 464-3131|http://www.realchurch.org/
+o159374508879227|willowbrook community church|45.2704|-92.9849|nondenom|840 Lake St S|Forest Lake|MN|55025|(651) 982-6361|http://www.willowbrookchurch.org
+o159992351255885|Zion Evangelical Lutheran Church|45.3952|-92.1447|lutheran|300 Martin Ave W|Turtle Lake|WI|54889|(715) 986-4927|https://www.lcms.org/
+o160877614058115|St Paul Lutheran Church|45.3322|-92.9878|lutheran|5879 Wyoming Trl|Wyoming|MN|55092|(651) 462-5212|http://www.sharingchristslove.org/
+o163826203579293|Minnesota Lisu Church of Jesus|45.2577|-92.9587||21288 Harrow Ave N|Forest Lake|MN|55025|(612) 516-9574|http://mnlisu.com/
+o164673611946636|Timberland Ringebu Free Lutheran Church|45.6693|-92.1039|lutheran|20805 Co Rd H|Roosevelt|WI|54813|(715) 468-2189|https://www.aflc.org/location/timberland-ringebu-free-lutheran-church/
+o166586064317386|Oakridge Community Church|45.0503|-92.8340|nondenom|610 County Road 5|Stillwater|MN|55082|(651) 439-4882|http://www.oakridgecommunity.org
+o166641324634533|Grace United Methodist Church|45.8782|-92.3658|methodist|26503 Muskey Ave N|Webster|WI|54893|(715) 866-8646
+o167604659122841|St Bridget of Sweden Catholic Church|45.3906|-92.8422|catholic|13060 Lake Blvd|Lindstrom|MN|55045|(651) 257-2474|http://www.stbridgetofsweden.org/
+o16882617765106|Lakeside Community Lutheran Church|45.9518|-92.1037|lutheran|28626 Co Rd H|Webster|WI|54893|(715) 635-7791|https://lakesidelutheranwi.com/
+o169845395084645|East Lincoln Alliance Church|45.3108|-92.3134||735 70th Ave|Amery|WI|54001|(715) 268-2350|http://eastlincolnalliance.com/
+o169960820781198|Yellow Lake Lutheran Church|45.9372|-92.3767|lutheran|7615 County Road U|Danbury|WI|54830|(715) 349-8281|http://yellowlakelutheranchurch.org/
+o174901550042452|Hope Evangelical Free Church|45.3447|-92.6683||933 248th St|Osceola|WI|54020|(715) 294-2112|http://www.hefc.org
+o176593073974578|Our Savior's Lutheran Church|45.0532|-92.8282|lutheran|1616 Olive St W|Stillwater|MN|55082|(651) 439-5704
+o177165337886809|Georgetown Church|45.4836|-92.3418|lutheran|877 190th Ave|Balsam Lake|WI|54810|(715) 857-5580|http://www.georgetownlutheran.net/
+o181629054808379|St Lukes United Methodist Church|45.6574|-92.4668|methodist|100 Linden St W|Frederic|WI|54837|(715) 327-4436|http://www.umc.org
+o181739532091998|Northern Lakes Church|45.5248|-92.0325|nondenom|825 8th Ave|Cumberland|WI|54829|(715) 822-5502|http://www.northernlakeschurch.com/
+o181883935654144|Johannesburg City SDA Church|45.1634|-92.5910|adventist|201 Commissioner St|Oneida|WI|54155
+o18190739974207|Zion Lutheran Church|45.6713|-92.5943|lutheran|11840 Co Rd Z|Trade Lake|WI|54837|(715) 327-8384
+o183410140456222|Christ Lutheran Church|45.4952|-92.1971|lutheran|1994 20th St|Comstock|WI|54826|(715) 822-3096|https://www.youtube.com/channel/UCfEXYSSLMeC9higwrSpVfSA
+o183985643808108|Holy Cross Lutheran Church (LCMC)|45.0563|-92.1623|lutheran|615 Maple St|Glenwood City|WI|54013|(715) 265-4411|http://www.gcholycross.org
+o184363897183813|Wyoming United Methodist Church|45.3363|-92.9956|methodist|5459 E Viking Blvd|Wyoming|MN|55092|(651) 462-5276|http://wyomingunitedmethodist.org/
+o186095727794550|Central United Methodist Church|45.7774|-92.6822|methodist|301 S Pine St|Grantsburg|WI|54840|(715) 463-2624|http://upperstcroixparish.org
+o188833854533573|St John's Catholic Church|45.8760|-92.3663|catholic|26455 Muskey Ave S|Webster|WI|54893|(715) 866-7321|http://stjohnscatholicchurch.com/
+o189975037985845|Bethel SDA Church|45.0062|-92.9836|adventist|6039 40th St N|Oakdale|MN|55128|(651) 239-4823
+o190070071155899|Moe Lutheran Church|45.2749|-92.2194|lutheran|451 30th St|Clear Lake|WI|54005|(715) 641-2680|http://www.cllutheran.org/
+o190581179714041|Hope Fellowship|45.1265|-92.6535||845 Plum Tree Ln|Somerset|WI|54025|(715) 247-2435
+o191185973143423|Cumberland First United Methodist Church|45.5308|-92.0350|methodist|1120 11th Ave|Cumberland|WI|54829|(715) 822-4293|http://www.umc.org
+o192733575347948|Living Waters Church SCF|45.4118|-92.6446||140 N Washington St|St Croix Falls|WI|54024|(906) 396-2481
+o192824589009886|The Sanctuary Church|45.0272|-92.9839||5399 Geneva Ave N|Oakdale|MN|55128|(651) 315-7732|http://www.thesanctuary.life/
+o1958946720735|St. John's Evangelical Lutheran Church|45.3980|-92.9801|lutheran|31075 Genesis Ave #9416|Stacy|MN|55079|(651) 462-5115
+o198780116950809|First United Methodist Church|45.3939|-92.8325|methodist|30828 Irene Ave|Lindstrom|MN|55045|(651) 257-4306|http://www.lindstrommethodist.org/
+o202031381055842|Trade River Evangelical Free Church|45.6529|-92.6711||20296 WI-87|Grantsburg|WI|54840|(715) 488-2296|http://www.traderiverefc.org
+o203064109895234|West Akers Lutheran Church|45.2010|-92.0274|lutheran|E1795 1440th Ave|Prairie Farm|WI|54762|(651) 808-3368
+o204982061548868|Zion Lutheran Church|45.8253|-92.9702|lutheran|410 Main St S|Pine City|MN|55063|(320) 629-3683|http://zionpinecity.org/
+o205912866104387|First Presbyterian Church|45.8254|-92.9710|presbyterian|405 Main St S|Pine City|MN|55063|(320) 629-3592|http://firstprespinecity.org/
+o206318586879694|St Paul Lutheran Church|45.5308|-92.0017|lutheran|743 22 1/2 Ave|Cumberland|WI|54829|(715) 822-8690|http://www.stpaulcumberland.com
+o207731630441255|St Ann|45.3995|-92.1448||300 Pine St N|Turtle Lake|WI|54889|(715) 822-2948|http://www.actinfaith.net/
+o209755535012134|Seventh-Day Adventist Church|45.0514|-92.8095|adventist|517 5th St S|Stillwater|WI|55082|(651) 439-7977|http://www.adventist.org
+o213038971623733|Journey North Church|45.8203|-92.9694||840 Main St S|Pine City|MN|55063|(320) 629-6111|http://iloveourchurch.com/
+o214280506298581|Rush City Baptist Church|45.6840|-92.9794|baptist|1080 W 4th St|Rush City|MN|55069|(320) 358-4014|http://www.rushcitychurch.org/
+o214439425315924|Elim Lutheran Church|45.3927|-92.2850|lutheran|1277 60th St|Amery|WI|54001|(715) 268-7799|http://elimlutheranchurchrange.org
+o214549488523662|Bethany Lutheran Church|45.7288|-92.6819|lutheran|22384 WI-48 WI-87|Anderson|WI|54840|(715) 463-5746|http://www.bethanylutherangrantsburg.org
+o214648917717610|First Lutheran Church|45.5708|-92.6487|lutheran|2385 250th Ave|Laketown|WI|54006|(715) 648-5323|https://www.cushingfirstlutheran.org
+o215481485806201|North Lakes Community Church|45.0292|-92.8564|nondenom|5525 Memorial Ave N|Stillwater|MN|55082|(651) 439-7733|http://www.northlakes.org
+o215540793860913|Bethany Evangelical Covenant Church|45.0427|-92.8406||6490 Stillwater Blvd N|Stillwater|MN|55082|(651) 439-9449|http://www.bethanychurch.co/
+o218082703815699|Bridge Of Grace Church|45.5056|-92.9695||6355 Elm St|North Branch|MN|55056|(651) 230-4698|http://www.bridgeofgrace.net
+o220497838922120|Living Word|45.1366|-92.2534||2746 WI-64|Forest|WI|54013|(715) 781-8247|http://www.livingwordchapel.com/
+o220986629565503|Church of St. Peter|45.0199|-92.9917|catholic|2600 Margaret St N|North St Paul|MN|55109|(651) 777-8304|http://churchofstpeternsp.org/
+o221653438452742|New Richmond United Methodist Church|45.1219|-92.5354|methodist|209 E 2nd St|New Richmond|WI|54017|(715) 246-2464|http://www.newrichmondwiumc.org/
+o223000688076407|Immanuel Lutheran Church|45.6581|-92.4701|lutheran|201 1st Ave S|Frederic|WI|54837|(715) 494-0408
+o22378765484751|Grace Lutheran Church of West Sweden|45.7044|-92.4954|lutheran|3446 County Rd W|Frederic|WI|54837|(715) 327-4340
+o22385747396444|Impact Church New Richmond|45.1056|-92.5399||410 Saint Croix Ave|New Richmond|WI|54017|(715) 961-9020|https://www.impactnewrichmond.com/
+o223969574644101|Crosswalk Community Church|45.6525|-92.4578|nondenom|505 Old Co Rd W|Frederic|WI|54837|(715) 327-8767|http://www.crosswalkcommunity.org/
+o225498501174735|Living Hope Christian Center|45.8169|-92.9903||11914 Fairway Rd SW|Pine City|MN|55063|(320) 629-6136|http://www.lhccpc.com/
+o226985720884544|Immanuel Lutheran Church|45.1658|-92.2023|lutheran|2980 210th Ave|Glenwood City|WI|54013|(715) 263-2249|http://www.immanuelforest.com/
+o227925218569353|Faith Baptist Church|45.4160|-92.9771|baptist|32341 Forest Blvd|Stacy|MN|55079|(651) 462-3736|http://www.faithbaptiststacy.org/
+o229986660127313|Little Falls Lutheran Church|45.2707|-92.4225|lutheran|1272 44th Ave|Amery|WI|54001|(715) 268-9409|http://www.littlefallschurch.net/
+o230080086011993|Woodbury Lutheran Church|45.0366|-92.9221|lutheran|9050 60th St N|Grant|MN|55082|(651) 739-5144
+o230466691925254|East Balsam Baptist Church|45.4707|-92.3821|baptist|1816 108th St|Balsam Lake|WI|54810|(715) 857-5411|http://eastbalsam.org/
+o232527939395214|Trinity Lutheran Church|45.5735|-92.1853|lutheran|2532 15th St|McKinley|WI|54829|(715) 822-3001|http://www.trinitylutheranchurchmckinley.org/
+o233716486187711|Christ Lutheran Church WELS|45.0216|-92.9963|lutheran|2475 17th Ave E|North St Paul|MN|55109|(651) 777-5771|http://christlutheran.us
+o234169443290440|CrossWinds Community Church|45.0810|-92.8368|nondenom|9125 Newgate Ave N|Stillwater|MN|55082|(651) 351-7676|http://www.crosswindscc.org/
+o23526052761063|Forest Hills Church|45.2616|-92.9686||1790 11th St SE|Forest Lake|MN|55025|(651) 464-5249|http://www.foresthillsumc.net
+o23706568441348|Living Branch Lutheran Church|45.5129|-92.9770|lutheran|6486 Elm St|North Branch|MN|55056|(651) 674-5576|http://www.livingbranch.org/
+o237081995263880|Cornerstone Baptist Church|45.0498|-92.9786|baptist|650 Wildwood Rd|Mahtomedi|MN|55115|(651) 470-3562|http://cbcwbl.org
+o238105885298497|Grace Community Church|45.3876|-92.1649|nondenom|760 Swede Ave|Beaver|WI|54889|(715) 986-4700|http://gracetl.org/
+o23873091322012|North Lakes Christian Church|45.0134|-92.9905||2585 7th Ave E|North St Paul|MN|55109|(651) 777-2356|http://www.northlakes.org/
+o241075039013351|Christ Lutheran Church|45.1255|-92.6803|lutheran|510 Germain St|Somerset|WI|54025|(715) 247-3341|http://www.somersetlutheran.org/
+o242593264751745|Majestic Pines Community Church|45.0666|-92.9571|nondenom|930 Mahtomedi Ave|Mahtomedi|MN|55115|(651) 653-4950|https://www.facebook.com/profile.php
+o243034766214543|Calvary Chapel Solid Rock|45.1286|-92.5406|nondenom|258 N 3rd St|New Richmond|WI|54017|(715) 246-0404|http://www.solidrockchurchnr.org
+o24581076275899|Osceola United Methodist Church|45.3220|-92.7063|methodist|306 River St|Osceola|WI|54020|(715) 755-2275|http://osceolaunitedmethodistchurch.weebly.com/
+o249094633100575|Hope Community Church|45.5321|-92.0360|nondenom|1788 Elm St|Cumberland|WI|54829|(715) 822-3586|https://www.hopecommunitychurch.life/
+o250056615917478|Hosanna Lutheran Church|45.2516|-92.9166|lutheran|9300 Scandia Trail N|Forest Lake|MN|55025|(651) 464-5502|http://www.hosannaforestlake.net/
+o250452537562973|Zion Evangelical Lutheran Church|45.3541|-92.8817|lutheran|28005 Old Towne Rd|Chisago City|MN|55013|(651) 257-2713|http://www.zionlcc.org
+o250868528154523|St. Matthew Lutheran Church|45.4151|-92.0337|lutheran|315 Clinton St S|Almena|WI|54805|(715) 357-3267|http://www.stmatthewlutheranchurch.org
+o254743687715714|Trinity Evangelical Lutheran Church|45.3173|-92.6976|lutheran|300 Seminole Ave|Osceola|WI|54020|(715) 294-2828|http://trinityosceola.com/
+o256340168776255|Lakeview Methodist Church|45.7833|-92.1538|methodist|23980 Co Rd X|Dewey|WI|54871|(715) 468-2783|http://lakeviewmethodistchurch.placeweb.site
+o257168431911058|Stillwater Christian Fellowship|45.0426|-92.8054||111 Orleans St E|Stillwater|MN|55082|(651) 439-1283|http://www.gospelpreach.com
+o261491374040547|First Baptist Church of New Richmond|45.1328|-92.5326|baptist|341 N Shore Dr|New Richmond|WI|54017|(715) 246-2700|http://www.fbcnr.com/
+o261843213359121|Immanuel Evangelical Lutheran Church|45.3303|-92.1735|lutheran|124 Church St|Clayton|WI|54004|(715) 986-2955
+o264341150649738|Jesuit Retreat House|45.0243|-92.9355||Demontreville Road|Lake Elmo|MN|55042|(651) 777-1311
+o267647367042206|Immaculate Conception Church Pine City|45.8239|-92.9736|catholic|555 8th St SW|Pine City|MN|55063|(320) 629-2935|http://www.iccpinecity.weconnect.com/
+o268563988497169|First Baptist Church|45.8837|-92.3655|baptist|7422 Kola St W|Webster|WI|54893|(715) 866-4111|http://Websterbaptist.org/
+o26891652543421|Calvary Covenant Church|45.7723|-92.5759||11530 WI-70|Wood River|WI|54840|(715) 689-2541|http://Calvarycovenantgrantsburg.org/
+o273309060039519|CedarBend Church|45.2634|-92.7408||2838 37th Ave.|Osceola|WI|54020||https://www.cedarbendchurch.com/
+o273647231211837|Our Redeemer Lutheran Church|45.8140|-92.9748|lutheran|825 Golf Ave SW|Pine City|MN|55063|(320) 629-2985|http://www.orlcpc.com/index.html
+o274110996838271|Trinity Lutheran Church|45.7721|-92.5188|lutheran|10394 State Road 70|Siren|WI|54872|(715) 689-2271|http://www.tlcfalun.com/
+o274918870200563|Clam Falls Lutheran Church|45.6942|-92.2935|lutheran|3376 65th St|Frederic|WI|54837|(715) 821-3183|http://www.taalc.org/
+o275583886930528|Clear Lake Seventh-Day Adventist Church|45.2381|-92.1716|adventist|76 20th Ave|Clear Lake|WI|54005|(715) 263-3034|http://www.clearlake22.adventistchurchconnect.org/
+o276307799004163|Chicken Coop Church|45.7935|-92.6073||12119 N Fork Dr|Grantsburg|WI|54840|(715) 566-1992|http://chickencoopchurch.com
+o283974893875|Elevate Church|45.0101|-92.9954||2490 7th Ave E|North St Paul|MN|55109|(651) 212-5258|https://myelevate.org/
+o29071759878376|Redeemer Lutheran Church|45.3038|-92.3624|lutheran|600 Keller Ave S|Amery|WI|54001|(715) 268-7283|http://www.redeemerlutheranchurch-amery.com/
+o3204380248125|Deronda Lutheran Church - NUIC Parish|45.3034|-92.4166|lutheran|1239 65th Ave|Lincoln|WI|54001|(715) 268-2098|http://www.derondachurch.net
+o34485238351515|St Paul Lutheran Church|45.0506|-92.8088|lutheran|609 5th St S|Stillwater|MN|55082|(651) 439-5970|http://www.stpaullc.org/
+o3686211340757|Crossroads Christian Church|45.9471|-92.1075||28509 County Road H|Webster|WI|54893|(715) 349-5000|https://crossroads-christian.church/
+o38391582952950|Trinity Lutheran Church|45.3313|-92.4860|lutheran|1578 85th Ave|Amery|WI|54001|(715) 268-9577|http://www.trinitylutheranchurchofamery.com/
+o39351851429325|Messiah Lutheran MN|45.2616|-92.9742|lutheran|807 MN-97|Forest Lake|MN|55025|(651) 464-6842|http://messiahlutheranmn.com/
+o39383726008504|Reeve Evangelical Free Church|45.2392|-92.1260||205 1 1/2 St|Vance Creek|WI|54005|(715) 263-2126|http://www.reevechurch.org/
+o41079108433967|Immanuel Lutheran Church|45.3037|-92.2350|lutheran|375 65th Ave|Clayton|WI|54004|(715) 948-2494|http://immanuellutheran.info/
+o42482797511109|The Bridge Bible Church|45.1248|-92.6614|nondenom|701 Rivard St|Somerset|WI|54025|(715) 247-4008|http://www.thebridgewired.com/
+o43323556638190|Minnesota Dhamma Vihara|45.4195|-92.8830||32500 Lofton Ave|Chisago City|MN|55013
+o4436023210487|United Methodist Church|45.0588|-92.1695|methodist|240 E Oak St|Glenwood City|WI|54013|(715) 265-7395|http://www.glenhillsparishumc.org/glenwood-city-umc.html
+o44412817517551|Pentecostals of New Richmond|45.1532|-92.5289|pentecostal|2024 WI-65|New Richmond|WI|54017|(715) 410-8266|http://PentecostalsofNR.org/
+o45235503303380|Maplewood church of Christ|45.0437|-92.8359|churchofchrist|2300 Orleans St W|Stillwater|MN|55082|(651) 358-7021
+o46623213527244|Church of St. Peter|45.2658|-92.9738|catholic|1250 S Shore Dr|Forest Lake|MN|55025|(651) 982-2200|http://www.stpeterfl.org/
+o47301430286432|Calvary Worship Center Church of God|45.0185|-92.9921|pentecostal|2567 14th Ave E|North St Paul|MN|55109|(651) 779-6955|http://cwccog.20m.com
+o48495569384358|Acquire Church|45.2987|-92.9739||24135 Greenway Rd|Forest Lake|MN|55025|(651) 964-0155
+o5090965915687|Augustana Lutheran Church|45.5297|-92.0222|lutheran|1025 2nd Ave|Cumberland|WI|54829|(715) 822-2890|http://www.augustanachurch.com/
+o51720531935710|Maranatha Chisago Lakes Campus|45.3750|-92.8845||10963 Lake Blvd|Chisago City|MN|55013|(651) 257-8605|https://realchurch.org/
+o51933031754783|St Francis Xavier Church|45.3148|-92.7532|catholic|25267 Redwing Ave|Shafer|MN|55074|(651) 465-7345|http://www.stjosephtaylorsfalls.org/
+o59509279912480|Church Of Christ|45.8208|-92.9721|churchofchrist|815 7th St SW|Pine City|MN|55063|(320) 629-1302|https://www.pcefc.com
+o59514087320891|St. Croix United Church|45.0189|-92.7796||309 3rd St N|Bayport|MN|55003|(651) 439-5667|http://www.stcroixunitedchurch.org/
+o5959434366896|Harris Covenant Church|45.5832|-92.9780||43680 Gates Ave|Harris|MN|55032|(651) 674-7565|http://harriscovenant.org/
+o64982389053275|Bethesda Lutheran Church|45.3682|-92.5590|lutheran|1947 110th Ave|Dresser|WI|54009|(715) 755-2562|http://www.bethesdalutheran.ws/
+o66614805296615|United Covenant Church|45.2570|-92.2699||348 5th St NW|Clear Lake|WI|54005|(715) 263-2665|http://www.unitedcovchurch.org/
+o67971658510974|St Patrick's Church|45.1216|-92.5444||151 S Washington Ave|New Richmond|WI|54017|(715) 246-4652|http://www.saintpatrickschurch.org
+o70205933171678|First Lutheran Church|45.5843|-92.9772|lutheran|6508 438th St|Harris|MN|55032|(651) 674-4971|http://www.firstlutheranchurchharris.org/
+o70480357193966|Frederic Seventh-day Adventist Church|45.6683|-92.4583|adventist|605 Benson Rd|Frederic|WI|54837|(715) 327-4956|https://fredericwi.adventistchurch.org/
+o71601965431347|Watermark Church|45.0438|-92.8129||523 Marsh St W|Stillwater|MN|55082|(651) 300-4825|http://stillwatermark.com/
+o72262430822668|Christ Lutheran Church|45.1989|-92.7723|lutheran|150 5th St|Marine on St Croix|MN|55047|(651) 433-3222|http://www.clcmarine.org/
+o72760464683007|CedarBend Church|45.3196|-92.7046||2838 37th Ave.|Osceola|WI|54020||https://www.cedarbendchurch.com/
+o7687647536625|Cumberland Baptist Church|45.5323|-92.0461|baptist|1225 WI-48|Cumberland|WI|54829|(715) 822-3520|http://www.cumberlandbaptistchurch.com
+o77377658687044|Lewis Methodist Church|45.7104|-92.3964|methodist|3482 115th St|Clam Falls|WI|54837|(715) 349-2204|http://lewismethodistchurch1.placeweb.site
+o78168831164123|Balsam Lutheran Church|45.3892|-92.3910|lutheran|1115 Mains Crossing Ave|Amery|WI|54001|(715) 268-9291|http://www.balsamlutheranchurch.org/
+o78389064791220|East Immanuel Lutheran Church|45.2391|-92.4071|lutheran|207 120th St|Amery|WI|54001|(715) 268-2143|http://www.eastimmanuel-lutheran.org/
+o80411713623481|Iglesia Evangélica el Shadai Nueva Esperanza|45.0187|-92.9886||2675 MN-36 E|St Paul|MN|55109|(651) 334-8571|http://www.elshadainm.org|||es
+o81622431350412|Bone Lake Lutheran Church|45.5762|-92.3873|lutheran|1101 255th Ave|Luck|WI|54853|(715) 472-2535|http://www.bonelakelutheran.org/
+o82505909028357|Pier 7|45.0581|-92.9478||900 Stillwater Rd|Mahtomedi|MN|55115|(651) 762-9131|https://saintandrews.org/children-youth-family/
+o85944827356656|Faith Lutheran Church|45.3294|-92.1721|lutheran|134 Prentice St S|Clayton|WI|54004|(715) 948-2867
+o86497665600812|St Thomas & John Episcopal Church|45.1286|-92.5421|episcopal|354 N 3rd St|New Richmond|WI|54017|(715) 246-6602|http://www.episcopalchurch.org/parish/st-thomas-st-johns-episcopal-church-new-richmond-wi
+o87301801500404|St Gregory the Great|45.5097|-92.9800|catholic|38725 Forest Blvd|North Branch|MN|55056|(651) 674-4056|http://www.stgregorynb.org
+o8967300044208|Restoration Church MN|45.6858|-92.9656||260 W 3rd St|Rush City|MN|55069|(320) 566-1124|http://restorationchurchmn.org/
+o89784294810516|Congregational Church UCC|45.3127|-92.3638|ucc|201 Harriman Ave N|Amery|WI|54001|(715) 268-7390|http://www.ameryucc.org/
+o91366250444783|North Church|45.0186|-92.9886||2675 MN-36|North St Paul|MN|55109|(651) 777-4044|http://www.northchurch-mn.org/
+o92164035704377|Prairieview Covenant Church|45.1662|-92.5297||1396 210th Ave|Star Prairie|WI|54017|(715) 246-0600|http://www.prairieviewcov.org/
+o92250081072984|Sunrise Bible Church|45.5470|-92.8621|nondenom|41300 2nd St|North Branch|MN|55056|(651) 674-4107
+o93076552622535|Hustletown Community Church|45.8601|-92.8819|nondenom|17945 Blue Jay Ln|Pine City|MN|55063|(320) 629-2677
+o98407234921498|Faith Family Church|45.0819|-92.2592||2692 154th Ave|Emerald|WI|54013|(715) 263-2700|http://www.willowriverparish.org/
+o99193441371513|Cornerstone Pentecostal Church|45.2985|-92.9732|pentecostal|24135 Greenway Rd|Forest Lake|MN|55025|(651) 964-0311|http://cornerstonechurchofmn.com/
+o99254443080121|Gateway House of Prayer Wisconsin|45.3545|-92.6296||223 E State St|Dresser|WI|54009|(715) 529-1804|http://www.ghopwi.org/
+r14919139|Eagle Brook Church|45.1058|-92.9984||2401 Buffalo Street|White Bear|MN|55110|(651) 429-9227|https://www.eaglebrookchurch.com/location/white-bear-lake/
 w1023145168|Journey Church|45.3072|-92.3605|baptist|131 Broadway Street East|Amery|WI|54001|(715) 268-2223|https://www.journeychurch.city|Su 09:00, 10:30 "LIFE Groups"
-w1067001969|Faith Fellowship|45.5688|-92.4892||State Highway 35|Luck|WI
+w1067001969|Faith Fellowship|45.5688|-92.4892||State Highway 35|Luck|WI|54853|(715) 472-2677|http://www.faithfellowshipchurch.com
 w1069417973|Hudson Adventist Church|45.0569|-92.7454|adventist|1349 27th Street|Hudson|WI|54016|(715) 377-7911|https://hudsonwi.adventistchurch.org/|Sa 11:00
-w1091704645|Family of Christ Lutheran Church|45.0566|-92.7427|lutheran|285 County Road E|Houlton|WI|54082
-w1106695726|Saint Mark's Evangelical Lutheran Church|45.0168|-92.9960|lutheran|2499 Helen Street North|North Saint Paul|MN|55109|(651) 777-7451||Su 09:30-10:30
+w1091704645|Family of Christ Lutheran Church|45.0566|-92.7427|lutheran|285 County Road E|Houlton|WI|54082|(715) 549-6140
+w1106695726|Saint Mark's Evangelical Lutheran Church|45.0168|-92.9960|lutheran|2499 Helen Street North|North Saint Paul|MN|55109|(651) 777-7451|http://www.stmarks-nsp.org/|Su 09:30-10:30
 w1123050853|St. Luke's Lutheran Church|45.1199|-92.5549|lutheran|365 West River Drive|New Richmond|WI|54017|(715) 246-4861|https://www.stlukesnr.org/home|Su 08:30, 10:00
 w1123050861|First Lutheran Church|45.1215|-92.5671|lutheran|218 County Road K|New Richmond|WI|54017|(715) 246-2133|https://www.firstdaynr.org/|Su 08:30,10:00; We 18:30-19:00
 w1124512291|Cornerstone Assembly of God|45.1077|-92.5358|pentecostal|1350 Heritage Drive|New Richmond|WI|54017|(715) 246-2284|https://www.cornerstonechurchnr.org/|Su 10:15
-w115751756|Immanuel Lutheran Church|45.4918|-92.7852|lutheran||Almelund|MN
-w1177258407|Church of Christ|45.0770|-92.5804|churchofchrist|1491 County Road A|New Richmond|WI|54017|||Su 10:00
-w1186042407|Luck Lutheran Church|45.5703|-92.4753|lutheran||Luck|WI
-w1186048320|West Denmark Lutheran Church|45.5667|-92.5090|lutheran||Luck|WI|||https://www.westdenmark.org/worship/|Su 10:00; Dec 24 15:30,22:30; easter 08:00
-w1220655873|Elim Lutheran Church|45.2528|-92.8060|lutheran|20971 Olinda Trail North|Scandia|MN|55073||https://www.elimscandia.org/
-w1228085126|St. Joseph Catholic Church|45.3295|-92.6947|catholic||Osceola|WI
-w1230787962|Redeemer Lutheran Church|45.0210|-92.6640|lutheran|1097 Scott Road|Burkhardt|WI|54016|||Su 09:00
-w1243548652|Trinity Lutheran Church|45.0513|-92.0366|lutheran|1039 Nordvelen Drive|Boyceville|WI|54725||https://www.trinityboyceville.com/
-w1243548674|Faith Evangelical Free Church|45.0528|-92.0363||90 East Street|Boyceville|WI|54725||https://www.boycevillefaithefreechurch.org/|Su 10:30
-w1247527609|Grace Church|45.3174|-92.6857|||Osceola|WI|||http://www.gracechurchosceola.com/
-w1253720234|First Presbyterian Church|45.0387|-92.8059|presbyterian||Stillwater|MN
-w1258023235|New Life Lutheran Church|45.1656|-92.9853|lutheran|6000 148th Street North|hugo|MN|55038
-w1259272127|Northbrook Church|45.5112|-92.9831|||North Branch|MN
-w126860201|South Shore Trinity Lutheran Church|45.0692|-92.9954|lutheran||White Bear Lake|MN
+w115751756|Immanuel Lutheran Church|45.4918|-92.7852|lutheran|37515 Park Trail|Almelund|MN|55012|(651) 583-2340|http://immanuelalmelund.com/
+w1177258407|Church of Christ|45.0770|-92.5804|churchofchrist|1491 County Road A|New Richmond|WI|54017|(715) 410-6300|http://cocnr.com/|Su 10:00
+w1186042407|Luck Lutheran Church|45.5703|-92.4753|lutheran|510 E Foster Ave|Luck|WI|54853|(715) 472-2605|http://www.lucklutheran.org/
+w1186048320|West Denmark Lutheran Church|45.5667|-92.5090|lutheran|2478 170th St|Luck|WI|54853|(715) 472-2383|https://www.westdenmark.org/worship/|Su 10:00; Dec 24 15:30,22:30; easter 08:00
+w1220655873|Elim Lutheran Church|45.2528|-92.8060|lutheran|20971 Olinda Trail North|Scandia|MN|55073|(651) 433-2723|https://www.elimscandia.org/
+w1228085126|St. Joseph Catholic Church|45.3295|-92.6947|catholic|255 10th Ave|Osceola|WI|54020|(715) 294-2243|http://www.osceolacatholic.org
+w1230787962|Redeemer Lutheran Church|45.0210|-92.6640|lutheran|1097 Scott Road|Burkhardt|WI|54016|(715) 386-7749|https://www.redeemerburkhardt.org/|Su 09:00
+w1243548652|Trinity Lutheran Church|45.0513|-92.0366|lutheran|1039 Nordvelen Drive|Boyceville|WI|54725|(715) 643-5045|https://www.trinityboyceville.com/
+w1243548674|Faith Evangelical Free Church|45.0528|-92.0363||90 East Street|Boyceville|WI|54725|(715) 513-9404|https://www.boycevillefaithefreechurch.org/|Su 10:30
+w1247527609|Grace Church|45.3174|-92.6857||722 Seminole Ave|Osceola|WI|54020|(715) 417-8594|http://www.gracechurchosceola.com/
+w1253720234|First Presbyterian Church|45.0387|-92.8059|presbyterian|6201 Osgood Ave N|Stillwater|MN|55082|(651) 439-4380|http://www.fpc-stillwater.org/
+w1258023235|New Life Lutheran Church|45.1656|-92.9853|lutheran|6000 148th Street North|hugo|MN|55038|(651) 429-1975|https://www.youtube.com/@newlifehugo/streams
+w1259272127|Northbrook Church|45.5112|-92.9831|||North Branch|MN||(651) 277-0100|http://www.NorthBrookOnline.org/
+w126860201|South Shore Trinity Lutheran Church|45.0692|-92.9954|lutheran|2480 S Shore Blvd|White Bear Lake|MN|55110|(651) 429-4293|http://www.sstwbl.org
 w1308061169|Grace Evangelical Lutheran Church|45.1382|-92.0902|lutheran|E1394 1260th Avenue|Boyceville|WI|54725|||Su 10:45
-w137491413|Parkview United Church of Christ|45.0541|-92.9966|ucc||Birchwood Village|MN
+w137491413|Parkview United Church of Christ|45.0541|-92.9966|ucc|3737 Bellaire Ave|Birchwood Village|MN|55110|(651) 429-3346|http://www.mnparkviewucc.org
 w1434480556|West Akers Lutheran Church|45.2039|-92.0693|lutheran||Prairie Farm|WI
 w1444642981|Rockpoint Church|45.0325|-92.8966||5825 Kelvin Avenue North|Lake Elmo|MN|55042|(651) 770-3172|https://rockpoint.church/|Su 09:00, 10:30
 w1451013628|Holy Trinity Orthodox Church|45.2845|-92.1348|orthodox|523 1st Street|Clayton|WI|54004|(715) 948-2203|https://htocclayton.org/|Su 09:30
-w1465158604|United Methodist Church|45.4006|-92.6548|methodist|290 West Government Street|Taylors Falls|MN|55084||https://www.taylorsfallsumc.com/aboutcontact
-w1465703836|United Methodist Church|45.4140|-92.6432|methodist|300 North Adams Street|St. Croix Falls|WI|54024||https://upperstcroixparish.org/
-w1466299927|First Lutheran Church|45.4059|-92.6615|lutheran|561 Chestnut Street|Taylors Falls|MN|55084||https://www.tflutheran.org/
+w1465158604|United Methodist Church|45.4006|-92.6548|methodist|290 West Government Street|Taylors Falls|MN|55084|(651) 465-1001|https://www.taylorsfallsumc.com/aboutcontact
+w1465703836|United Methodist Church|45.4140|-92.6432|methodist|300 North Adams Street|St. Croix Falls|WI|54024|(715) 483-9494|https://upperstcroixparish.org/
+w1466299927|First Lutheran Church|45.4059|-92.6615|lutheran|561 Chestnut Street|Taylors Falls|MN|55084|(651) 465-5265|https://www.tflutheran.org/
 w1468142067|St. Luke Catholic Church|45.0415|-92.0402|catholic|919 Center Street|Boyceville|WI|54725|(715) 643-3081|https://www.saintlukebv.org/|Sa 17:00, Th 10:00|w
 w1500093219|Salem Lutheran Church|45.0399|-92.8039|lutheran||Stillwater|MN
 w1501605683|Maranantha|45.3091|-92.9853||24799 Forest Boulevard|Wyoming|MN|55092
 w1545746744|Faith Community Church|45.1029|-92.5215|nondenom|1040 Paperjack Drive|New Richmond|WI|54017|(715) 529-2207|https://www.fccnr.org/|Jun-Aug Su 10:00; Sep-May Su 08:30,11:00
-w155531160|The Church of St. John the Baptist|45.1578|-92.9934|catholic||Hugo|MN
-w1561057974|Stillwater Evangelical Free|45.0601|-92.8621|||Stillwater|MN
-w1572112767|Our Lady of the Lakes Catholic Church|45.4526|-92.4607|catholic||Balsam Lake|WI
-w1573832960|RVFM Lighthouse Church|45.3943|-92.4899||1289 160th Street|St. Croix Falls|WI|54024||https://rvfmlighthouse.org/
-w1573843190|Faith Lutheran Church|45.4512|-92.4503|lutheran||Balsam Lake|WI
-w1575193200|United Methodist Church|45.4456|-92.4901|methodist|1606 165th Avenue|Centuria|WI||(715) 485-3363|https://www.umc.org/
+w155531160|The Church of St. John the Baptist|45.1578|-92.9934|catholic|14383 Forest Blvd N|Hugo|MN|55038|(651) 429-7937|http://www.stgens.org
+w1561057974|Stillwater Evangelical Free|45.0601|-92.8621||7671 Manning Ave N|Stillwater|MN|55082|(651) 439-0433|http://www.stillwaterefc.org
+w1572112767|Our Lady of the Lakes Catholic Church|45.4526|-92.4607|catholic|507 W Main St|Balsam Lake|WI|54810|(715) 405-2253|http://catholiclakescluster.org/
+w1573832960|RVFM Lighthouse Church|45.3943|-92.4899||1289 160th Street|St. Croix Falls|WI|54024|(715) 483-5378|https://rvfmlighthouse.org/
+w1573843190|Faith Lutheran Church|45.4512|-92.4503|lutheran|305 1st Ave E|Balsam Lake|WI|54810|(715) 485-3800|http://faithlutheranbl.org/
+w1575193200|United Methodist Church|45.4456|-92.4901|methodist|1606 165th Avenue|Centuria|WI|54824|(715) 485-3363|https://www.umc.org/
 w1575195117|Joy Lutheran Church|45.4498|-92.5506|lutheran|501 State Highway 35|Centuria|WI|54824|(715) 646-2357|https://www.joylutheranwi.org/
-w1576208382|First Presbyterian Church|45.4167|-92.6334|presbyterian|719 Nevada Street|Saint Croix Falls|WI|54024
-w1576946730|Eureka Baptist Church|45.5133|-92.6502|baptist||St. Croix Falls|WI
-w1580969819|Alliance Church|45.3928|-92.6383|||St. Croix Falls|WI
-w1581359986|Grace Baptist Church|45.0576|-92.8486|baptist||Stillwater|MN
-w1587210230|Apple River Community Church|45.3953|-92.3531|nondenom|942 US 8|Amery|WI
-w1589914434|Pilgrim Lutheran Church|45.6653|-92.4669|lutheran||Frederic|WI
+w1576208382|First Presbyterian Church|45.4167|-92.6334|presbyterian|719 Nevada Street|Saint Croix Falls|WI|54024|(715) 483-3550|http://firstpresbyterianscf.org/
+w1576946730|Eureka Baptist Church|45.5133|-92.6502|baptist|2393 210th Ave|St. Croix Falls|WI|54024|(715) 483-9464|http://www.eurekabapchurch.com/
+w1580969819|Alliance Church|45.3928|-92.6383||1259 WI-35|St. Croix Falls|WI|54024|(715) 483-1100|http://www.stcroixalliance.com/
+w1581359986|Grace Baptist Church|45.0576|-92.8486|baptist|12721 75th St N|Stillwater|MN|55082|(651) 430-3132|http://www.stillwaterbaptist.net/
+w1587210230|Apple River Community Church|45.3953|-92.3531|nondenom|942 US 8|Amery|WI|54001|(715) 268-2176|http://appleriverchurch.org/
+w1589914434|Pilgrim Lutheran Church|45.6653|-92.4669|lutheran|507 Wisconsin Ave|Frederic|WI|54837|(715) 327-8012|https://www.bplutheran.com
 w1590844544|St. John Lutheran Church|45.4518|-92.5512|lutheran||Centuria|WI
-w1590878274|New Life Christian Community Church|45.3570|-92.6374|nondenom||Dresser|WI
-w1591706008|Faith Lutheran Church|45.7759|-92.6932|lutheran||Grantsburg|WI
-w1591784740|First Baptist Chruch of Falun|45.7743|-92.5281|baptist||Trade Lake|WI
-w1594206955|First Lutheran Church|45.2458|-92.2791|lutheran||Clear Lake|WI
-w1596036194|Bethany Lutheran Church|45.1967|-92.5343|lutheran||Star Prairie|WI
-w1596104157|North Valley Lutheran Church|45.5265|-92.5668|lutheran|1988 220th Avenue|Centuria|WI|54824
-w172936895|Trinity Lutheran Church|45.0566|-92.8098|lutheran||Stillwater|MN
-w172936899|Episcopal Church of the Ascension|45.0572|-92.8098|episcopal|214 3rd Street North|Stillwater|MN|55082
+w1590878274|New Life Christian Community Church|45.3570|-92.6374|nondenom|201 WI-35|Dresser|WI|54009|(715) 706-1111|http://www.newlifechristiancommunity.org/
+w1591706008|Faith Lutheran Church|45.7759|-92.6932|lutheran|421 S Russell St|Grantsburg|WI|54840|(715) 463-5388|http://myfaithlutheran.org/
+w1591784740|First Baptist Chruch of Falun|45.7743|-92.5281|baptist|23661 Range Line Rd|Trade Lake|WI|54872|(715) 689-2125|https://www.bonfire.com/store/fbc-falun/
+w1594206955|First Lutheran Church|45.2458|-92.2791|lutheran|811 S Ave W|Clear Lake|WI|54005|(715) 263-2847|http://www.firstluthclearlake.com
+w1596036194|Bethany Lutheran Church|45.1967|-92.5343|lutheran|415 Bridge Ave|Star Prairie|WI|54026|(715) 248-3730|http://www.blcsp.org/
+w1596104157|North Valley Lutheran Church|45.5265|-92.5668|lutheran|1988 220th Avenue|Centuria|WI|54824|(715) 825-3559|https://tithe.ly/give_new/www/
+w172936895|Trinity Lutheran Church|45.0566|-92.8098|lutheran|115 4th St N|Stillwater|MN|55082|(651) 439-7400|http://www.trinitylc.org
+w172936899|Episcopal Church of the Ascension|45.0572|-92.8098|episcopal|214 3rd Street North|Stillwater|MN|55082|(651) 439-2609|http://www.aechurch.org/
 w270644195|First United Methodist Church|45.0545|-92.8185|methodist|813 Myrtle Street West|Stillwater|MN|55082|(651) 439-1880|https://fumcstillwater.com/
-w304344185|Sacred Heart of Jesus Catholic Church|45.4177|-92.0373|catholic||Almena|WI
+w304344185|Sacred Heart of Jesus Catholic Church|45.4177|-92.0373|catholic|114 Soo Ave W|Almena|WI|54805|(715) 822-2948|https://actinfaith.net
 w405563702|Crossing Point Church|45.0612|-92.7863|nondenom|70 Houlton School Circle|Houlton|WI|54082||https://www.crossingpointchurch.org/|Su 09:30
 w425750959|St. Dominic Catholic Church|45.6627|-92.4670|catholic||Frederic|WI
 w440090852|Sacred Hearts of Jesus & Mary Catholic Church|45.9518|-92.1039|catholic||Webb Lake|WI|||https://www.catholicdos.org/
-w482737773|Amery Free Lutheran Church|45.3025|-92.3945|lutheran||Amery|WI
-w482896440|Our Savior's Lutheran Church|45.3014|-92.3657|lutheran||Amery|WI
-w482907929|First Lutheran Church|45.3093|-92.3647|lutheran||Amery|WI
-w486446650|Church of St Joseph|45.4046|-92.6523|||Taylors Falls|MN
-w486448009|First Baptist Church|45.4075|-92.6571|baptist|661 West Street|Taylors Falls|MN|55084||http://www.firstbaptisttaylorsfalls.com/
-w491704609|Bethany Lutheran|45.7883|-92.3816|lutheran||Siren|WI
+w482737773|Amery Free Lutheran Church|45.3025|-92.3945|lutheran|647 113th St|Amery|WI|54001|(715) 268-9218
+w482896440|Our Savior's Lutheran Church|45.3014|-92.3657|lutheran|217 Deronda St|Amery|WI|54001|(715) 268-7290|http://www.oslcamery.org
+w482907929|First Lutheran Church|45.3093|-92.3647|lutheran|240 W Elm St|Amery|WI|54001|(715) 268-7135|http://www.flcamery.org/
+w486446650|Church of St Joseph|45.4046|-92.6523|catholic|490 Bench St|Taylors Falls|MN|55084|(651) 465-7345|http://stjosephtaylorsfalls.org
+w486448009|First Baptist Church|45.4075|-92.6571|baptist|661 West Street|Taylors Falls|MN|55084|(651) 465-6792|http://www.firstbaptisttaylorsfalls.com/
+w491704609|Bethany Lutheran|45.7883|-92.3816|lutheran|24096 1st Ave|Siren|WI|54872|(715) 349-5280|http://www.bplutheran.org/
 w491704610|Adventure Church|45.7779|-92.3822|||Siren|WI
-w491704611|Siren Covenant Church|45.7780|-92.3808|||Siren|WI
-w504411341|Redeemer Lutheran Church|45.4123|-92.6431|lutheran|200 North Adams Street|St. Croix Falls|WI|54024||https://www.unitedstateschurches.com/wisconsin/redeemer-lutheran-church-saint-croix-falls/240583
-w504501673|Shepherd of the Valley Lutheran Church|45.4092|-92.6388|lutheran|140 South Madison Street|St. Croix Falls|WI|54024||https://www.shepherdofthevalleyscf.org/home
-w508216172|Parkview United Methodist Church|45.3994|-92.1408|methodist|234 Maple Street North|Turtle Lake|WI|54889
-w550932745|Redeemer Lutheran Church|45.0552|-92.9935|lutheran||Birchwood Village|MN
+w491704611|Siren Covenant Church|45.7780|-92.3808||7686 Lofty Pines Dr|Siren|WI|54872|(715) 349-5601|https://sirencovenantchurch.com/
+w504411341|Redeemer Lutheran Church|45.4123|-92.6431|lutheran|200 North Adams Street|St. Croix Falls|WI|54024|(715) 483-3401|https://www.unitedstateschurches.com/wisconsin/redeemer-lutheran-church-saint-croix-falls/240583
+w504501673|Shepherd of the Valley Lutheran Church|45.4092|-92.6388|lutheran|140 South Madison Street|St. Croix Falls|WI|54024|(715) 483-1186|https://www.shepherdofthevalleyscf.org/home
+w508216172|Parkview United Methodist Church|45.3994|-92.1408|methodist|234 Maple Street North|Turtle Lake|WI|54889|(715) 986-2467|http://parkviewtl.com/
+w550932745|Redeemer Lutheran Church|45.0552|-92.9935|lutheran|3770 Bellaire Ave|Birchwood Village|MN|55110|(651) 429-5411|http://www.redeemerwhitebear.org/
 w550957689|Saint Anne's Chapel|45.0506|-92.9981|catholic|2445 County Road E East|White Bear Lake|MN|55110
-w658234733|Trinity Lutheran Church|45.5057|-92.9692|lutheran||North Branch|MN
+w658234733|Trinity Lutheran Church|45.5057|-92.9692|lutheran|38460 Lincoln Trail|North Branch|MN|55056|(651) 674-7047|http://www.trinitynorthbranch.org/
 w665140983|People's Congregational Church|45.0189|-92.7795|ucc||Bayport|MN||||Su 10:15
-w665151113|Bethlehem Lutheran Church|45.0203|-92.7818|lutheran||Bayport|MN
+w665151113|Bethlehem Lutheran Church|45.0203|-92.7818|lutheran|490 4th St N|Bayport|MN|55003|(651) 439-3450|http://www.bethlehemstar.org/
 w685112967|West Immanuel Lutheran Church|45.2735|-92.5310|lutheran|447 180th Street|Osceola|WI|54020|(715) 294-2936|https://www.westimmanuel.org/|Su 10:30
-w798621367|St. Joseph Catholic Church|45.3249|-92.3585|catholic||Amery|WI
-w799485275|Zion Lutheran Church|45.6116|-92.3647|lutheran||Frederic|WI
+w798621367|St. Joseph Catholic Church|45.3249|-92.3585|catholic|1050 Keller Ave N|Amery|WI|54001|(715) 268-7717|http://www.catholiclakescluster.org/
+w799485275|Zion Lutheran Church|45.6116|-92.3647|lutheran|997 280th Ave|Frederic|WI|54837|(715) 472-8660|http://www.zionlutheranbonelake.org/
 w800008293|First Lutheran of Arland|45.3244|-92.0138|lutheran||Arland|WI
 w802774181|Grace Baptist Church|45.0452|-92.0356|baptist|515 East Street|Boyceville|WI|54725|(715) 643-5011|https://graceboyceville.org|Su 10:00,11:00
 w802774883|Boycville United Methodist Church|45.0427|-92.0452|methodist|804 Saint John Street|Boyceville|WI|54725|(715) 901-0009|https://boycevilleumc.org/|Su 10:00
 w803512580|St. Andrew's Great Hall|45.0582|-92.9481|lutheran||Willernie|MN
 w803512582|St Andrew’s Lutheran Church Youth & Family|45.0592|-92.9488|lutheran||Mahtomedi|MN
-w803512583|St Andrew’s Lutheran Church Sanctuary|45.0597|-92.9477|lutheran||Mahtomedi|MN
-w844166747|Zion Lutheran Church|45.2454|-92.6969|lutheran||Marine on Saint Croix|WI
-w879482743|Christ Lutheran Church|45.0013|-92.8791|lutheran|11194 36th Street North|Lake Elmo|MN|55042
-w895925338|Osceola Community Church|45.3285|-92.6698|pentecostal||Osceola|WI
+w803512583|St Andrew’s Lutheran Church Sanctuary|45.0597|-92.9477|lutheran|900 Stillwater Rd|Mahtomedi|MN|55115|(651) 426-3261|http://www.saintandrews.org/
+w844166747|Zion Lutheran Church|45.2454|-92.6969|lutheran|252 State Road 35|Marine on Saint Croix|WI|54020|(715) 294-3489|http://www.zionosceola.com/
+w879482743|Christ Lutheran Church|45.0013|-92.8791|lutheran|11194 36th Street North|Lake Elmo|MN|55042|(651) 777-2881|http://www.clclakeelmo.org/
+w895925338|Osceola Community Church|45.3285|-92.6698|pentecostal|2492 Education Dr|Osceola|WI|54020|(715) 294-4332|https://www.occnow.org

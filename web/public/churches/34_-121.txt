@@ -1,104 +1,182 @@
-n12825446605|Portiuncula Blessed Sacrament Chapel|34.5943|-120.1367|catholic||Solvang|CA
-n1296875476|Lutheran Church of Our Savior|34.8681|-120.4193|lutheran||Orcutt|CA|||https://www.lcos.net/
-n1296875490|Heritage Evangelical Presbyterian|34.8675|-120.4193|presbyterian||Orcutt|CA
-n1803063780|Revival Tabernacle Church|34.8650|-120.4477|pentecostal||Orcutt|CA|||https://revivaltabernacle.net/
+n12825446605|Portiuncula Blessed Sacrament Chapel|34.5943|-120.1367|catholic|1760 Mission Dr|Solvang|CA|93463|(805) 688-4815|http://www.la-archdiocese.org
+n1296875476|Lutheran Church of Our Savior|34.8681|-120.4193|lutheran|4725 S Bradley Rd|Orcutt|CA|93455|(805) 937-1116|https://www.lcos.net/
+n1296875490|Heritage Evangelical Presbyterian|34.8675|-120.4193|presbyterian|4799 S Bradley Rd|Orcutt|CA|93455|(805) 723-9799|http://heritageepc.org/
+n1803063780|Revival Tabernacle Church|34.8650|-120.4477|pentecostal|105 S Broadway|Orcutt|CA|93455|(805) 937-6536|https://revivaltabernacle.net/
 n1803210837|Central Coast Church|34.8666|-120.4330||4890 Bethany Lane|Orcutt|CA|93455|(805) 264-0119|http://www.centralcoastchurch.org/
 n1803244389|Central Coast Misssionary Baptist Church|34.8649|-120.4295|baptist||Orcutt|CA|||https://www.ccmissionarybaptist.org
-n1803260394|Gloria Dei Lutheran Church|34.8765|-120.4356|lutheran||Orcutt|CA
-n1803278395|Star of Bethlehem Lutheran Church|34.8750|-120.4545|lutheran||Orcutt|CA|||https://www.starlutheran.org
-n1803300571|The Harbor|34.8833|-120.4267|||Orcutt|CA|||https://www.harbor316.org/
-n1803350501|Saint Andrew United Methodist Church|34.8873|-120.4201|methodist||Orcutt|CA|||https://www.standrewunitedmethodistchurch.org
-n1803479506|The Winepress|34.8902|-120.4225|pentecostal||Orcutt|CA
-n1803496910|First Baptist Church|34.9062|-120.4304|baptist||Santa Maria|CA|||https://www.fbcsantamaria.com/
-n1814816417|Cornerstone: A Church of the Nazarene|34.9398|-120.4196|nazarene||Santa Maria|CA|||https://cornerstonesm.org/
-n1820886077|Calvalry Chapel|34.9126|-120.4347|||Santa Maria|CA|||https://www.ccsantamaria.com/
-n1860564057|Santa Maria Apostolic Church|34.9571|-120.4478|pentecostal||Santa Maria|CA|||https://www.smapostolic.org
-n2171562393|Crucified Life Church|34.9567|-120.4364|||Santa Maria|CA|||https://www.crucifiedlifechurch.com
-n2171562395|New Hope Missionary Baptist Church|34.9551|-120.4411|baptist||Santa Maria|CA
+n1803260394|Gloria Dei Lutheran Church|34.8765|-120.4356|lutheran|4380 Orcutt Rd|Orcutt|CA|93455|(805) 937-3905|http://gloria-dei-elcasm.org/
+n1803278395|Star of Bethlehem Lutheran Church|34.8750|-120.4545|lutheran|4465 S Blosser Rd|Orcutt|CA|93455|(805) 937-0339|https://www.starlutheran.org
+n1803300571|The Harbor|34.8833|-120.4267||751 E Foster Rd|Orcutt|CA|93455|(805) 937-5703|https://www.harbor316.org/
+n1803350501|Saint Andrew United Methodist Church|34.8873|-120.4201|methodist|3945 S Bradley Rd|Orcutt|CA|93455|(805) 937-2470|https://www.standrewunitedmethodistchurch.org
+n1803479506|The Winepress|34.8902|-120.4225|pentecostal|896 Cambria Ave|Orcutt|CA|93455|(805) 937-0454|http://www.winepresssantamaria.org/
+n1803496910|First Baptist Church|34.9062|-120.4304|baptist|2970 Santa Maria Way|Santa Maria|CA|93455|(805) 937-8405|https://www.fbcsantamaria.com/
+n1814816417|Cornerstone: A Church of the Nazarene|34.9398|-120.4196|nazarene|1026 Sierra Madre Ave|Santa Maria|CA|93454|(805) 922-1919|https://cornerstonesm.org/
+n1820886077|Calvalry Chapel|34.9126|-120.4347|nondenom|2620 Santa Maria Way|Santa Maria|CA|93455|(805) 922-1822|https://www.ccsantamaria.com/
+n1860564057|Santa Maria Apostolic Church|34.9571|-120.4478|pentecostal|400 Mary Dr|Santa Maria|CA|93458|(805) 928-5993|https://www.smapostolic.org
+n2171562393|Crucified Life Church|34.9567|-120.4364||109 W Fesler St|Santa Maria|CA|93458|(805) 614-9292|https://www.crucifiedlifechurch.com
+n2171562395|New Hope Missionary Baptist Church|34.9551|-120.4411|baptist|416 W Mill St|Santa Maria|CA|93458|(805) 922-3119|http://www.newhopenews.net
 n2171639949|Victory Harvest Church of God in Christ|34.9594|-120.4450|pentecostal|619 North Railroad Avenue|Santa Maria|CA|93454|(805) 922-3042|http://www.victoryharvest-cogic.org/
 n2455003128|La Purisima Catholic Church Parish Hall|34.6343|-120.4596|catholic||Lompoc|CA
-n2804161582|Saint Mary's|34.6809|-120.4534|episcopal||Lompoc|CA|||https://www.stmaryslompoc.org/
-n358847975|Pacific Christian Center|34.8955|-120.4232|pentecostal||Santa Maria|CA|||https://www.pacificchristian.net/
+n2804161582|Saint Mary's|34.6809|-120.4534|episcopal|2800 Harris Grade Rd|Lompoc|CA|93436|(805) 733-4400|https://www.stmaryslompoc.org/
+n358847975|Pacific Christian Center|34.8955|-120.4232|pentecostal|3435 Santa Maria Way|Santa Maria|CA|93455|(805) 934-3491|https://www.pacificchristian.net/
 n358847997|Aurora Korean Baptist Church|34.9219|-120.4377|baptist||Santa Maria|CA||||||ko
-n358848001|Filipino Christian Church of Santa Maria|34.9519|-120.4410|||Santa Maria|CA
-n358848002|Church of Christ|34.9574|-120.4371|churchofchrist||Santa Maria|CA
+n358848001|Filipino Christian Church of Santa Maria|34.9519|-120.4410||410 W Church St|Santa Maria|CA|93458|(805) 928-3043|https://gcasbc.org/prayer-and-bible/feb-16
+n358848002|Church of Christ|34.9574|-120.4371|churchofchrist|416 N Lincoln St|Santa Maria|CA|93458|(805) 925-5544|http://www.santamariachurchofchrist.com/
 n358848004|Foster Road Church of Christ|34.8835|-120.4260|churchofchrist||Orcutt|CA|||https://www.fosterroadchurch.org
 n358848005|The Salvation Army|34.9496|-120.4312|salvation||Santa Maria|CA
-n358848006|Iglesia Ni Cristo Church of Christ|34.9552|-120.4324|other||Santa Maria|CA||||||es
+n358848006|Iglesia Ni Cristo Church of Christ|34.9552|-120.4324|other|214 N Vine St|Santa Maria|CA|93454|(805) 797-5804|http://www.church-of-christ.org|||es
 n358848012|Santa Maria Foursquare Church|34.9596|-120.4418|pentecostal|709 North Curryer Street|Santa Maria|CA|93454|(805) 922-8445|https://santamariafoursquare.com/
 n358848017|Faith Baptist Church|34.8908|-120.4224|baptist||Orcutt|CA
 n358848018|First Baptist Church|34.9566|-120.4329|baptist||Santa Maria|CA
-n358848021|La Iglesia universal del reino de Dios|34.9471|-120.4230|||Santa Maria|CA||||||es
-n358848024|First Church of God|34.9594|-120.4288|pentecostal||Santa Maria|CA
-n358848025|First United Methodist Church|34.9501|-120.4363|methodist||Santa Maria|CA
-n358848027|First Presbyterian Church|34.9497|-120.4377|presbyterian||Santa Maria|CA
+n358848021|La Iglesia universal del reino de Dios|34.9471|-120.4230||841 E Boone St|Santa Maria|CA|93454|(800) 581-4141|https://universalchurchusa.org/es|||es
+n358848024|First Church of God|34.9594|-120.4288|pentecostal|613 N Elizabeth St|Santa Maria|CA|93454|(805) 925-7933|http://churchofgodsm.com/
+n358848025|First United Methodist Church|34.9501|-120.4363|methodist|311 S Broadway|Santa Maria|CA|93454|(805) 925-9573|http://www.santamariafumc.net/
+n358848027|First Presbyterian Church|34.9497|-120.4377|presbyterian|200 W Cook St|Santa Maria|CA|93458|(805) 925-8739|http://www.first-pres.org
 n358848031|Grace Baptist Church|34.9608|-120.4368|baptist||Santa Maria|CA
 n358848032|Grace Lutheran Nursery School|34.9563|-120.4303|lutheran||Santa Maria|CA
-n358848033|Grace Lutheran Church|34.9567|-120.4304|lutheran||Santa Maria|CA
+n358848033|Grace Lutheran Church|34.9567|-120.4304|lutheran|423 E Fesler St|Santa Maria|CA|93454|(805) 925-3818|https://gracelutheransm.org/
 n358848039|Living Bread Church of God???|34.8840|-120.4295|pentecostal||Orcutt|CA
 n358848049|Orcutt Community Church of the Nazarene???|34.8842|-120.4295|nazarene||Orcutt|CA
-n358848053|Saint Mary of the Assumption Church|34.9517|-120.4305|||Santa Maria|CA
-n358848066|Seventh Day Adventist Church|34.9279|-120.4410|adventist||Santa Maria|CA
+n358848053|Saint Mary of the Assumption Church|34.9517|-120.4305|catholic|414 E Church St|Santa Maria|CA|93454|(805) 922-5826|http://stmary-sm.org/
+n358848066|Seventh Day Adventist Church|34.9279|-120.4410|adventist|1775 S Thornburg St|Santa Maria|CA|93458|(805) 925-7118|http://santamariasda.com/
 n358848076|Calvary Temple Church of God|34.9605|-120.4088|pentecostal||Santa Maria|CA
-n358848079|Christ United Methodist Church|34.9553|-120.4482|methodist||Santa Maria|CA|||https://www.smchristumc.org
+n358848079|Christ United Methodist Church|34.9553|-120.4482|methodist|219 Mary Dr|Santa Maria|CA|93458|(805) 925-3116|https://www.smchristumc.org
 n358848080|Covenant Grace Presbyterian Church|34.9532|-120.4136|presbyterian||Santa Maria|CA
 n358848086|First Southern Baptist Church|34.9567|-120.4519|baptist||Santa Maria|CA
 n358848088|Grace Brethren Church|34.9566|-120.4343|mennonite||Santa Maria|CA
-n358848090|House of Faith Church|34.8636|-120.4462|||Orcutt|CA
-n358848096|Iglesia Mount Zion|34.9567|-120.4411|||Santa Maria|CA||||||es
-n358848101|Orcutt Christian Church|34.8682|-120.4350|nondenom||Orcutt|CA|||https://www.orcuttchristian.org/
+n358848090|House of Faith Church|34.8636|-120.4462||225 S 1st St|Orcutt|CA|93455|(805) 937-7282|http://www.hofchurch.net/
+n358848096|Iglesia Mount Zion|34.9567|-120.4411|pentecostal|419 W Fesler St|Santa Maria|CA|93458|(805) 922-0700|http://www.montedezion.com|||es
+n358848101|Orcutt Christian Church|34.8682|-120.4350|nondenom|204 Patterson Rd|Orcutt|CA|93455|(805) 937-1641|https://www.orcuttchristian.org/
 n358848104|Orcutt Presbyterian Church|34.8690|-120.4222|presbyterian||Orcutt|CA|||https://www.orcuttpresbyterian.org
 n358848106|Orthodox Church of the Assumption|34.9527|-120.4237|orthodox||Santa Maria|CA
-n358848119|Pine Grove Baptist Church|34.8580|-120.4192|baptist||Orcutt|CA
-n358848131|Saint John Newman Church|34.9661|-120.4488|||Santa Maria|CA
-n358848132|Saint Louis de Montfort Church|34.8646|-120.4149|catholic||Orcutt|CA|||https://www.sldm.org/
+n358848119|Pine Grove Baptist Church|34.8580|-120.4192|baptist|5551 S Bradley Rd|Orcutt|CA|93455|(805) 937-4538|https://www.pinegrovebaptistchurchsm.org
+n358848131|Saint John Newman Church|34.9661|-120.4488|catholic|966 W Orchard St|Santa Maria|CA|93458|(805) 922-7099|http://www.sjnsantamaria.org/
+n358848132|Saint Louis de Montfort Church|34.8646|-120.4149|catholic|1190 E Clark Ave|Orcutt|CA|93455|(805) 937-4555|https://www.sldm.org/
 n358848135|The Gospel Church|34.9562|-120.4379|||Santa Maria|CA|||https://www.thegospelchurch.net/
 n358848139|Shekinah Glory Christian Fellowship Church|34.9449|-120.4468|||Santa Maria|CA
-n358848142|Unity Chapel of Light Church|34.8541|-120.4179|||Orcutt|CA|||https://www.unitysantamaria.net
-n358848144|Vineyard Christian Fellowship Church|34.9518|-120.4267|nondenom||Santa Maria|CA|||https://vineyardsmv.wordpress.com/
-n358848147|Abundant Life Fellowship Church|34.6453|-120.4724|||Lompoc|CA
-n358848161|First Apostolic Church|34.6531|-120.4669|pentecostal||Lompoc|CA
-n358848163|First Christian Church|34.6475|-120.4760|disciples||Lompoc|CA
-n358848165|First Presbyterian Church|34.6378|-120.4385|presbyterian||Lompoc|CA
+n358848142|Unity Chapel of Light Church|34.8541|-120.4179||1165 Stubblefield Rd|Orcutt|CA|93455|(805) 937-3025|https://www.unitysantamaria.net
+n358848144|Vineyard Christian Fellowship Church|34.9518|-120.4267|nondenom|200 S E Ave|Santa Maria|CA|93454|(805) 922-1015|https://vineyardsmv.wordpress.com/
+n358848147|Abundant Life Fellowship Church|34.6453|-120.4724|||Lompoc|CA||(805) 735-1017
+n358848161|First Apostolic Church|34.6531|-120.4669|pentecostal|921 N O St|Lompoc|CA|93436|(805) 736-8082|https://firstapostolicchurch.com/
+n358848163|First Christian Church|34.6475|-120.4760|disciples|1517 W College Ave #5000|Lompoc|CA|93436|(805) 736-9355|http://firstchristianlompoc.squarespace.com/
+n358848165|First Presbyterian Church|34.6378|-120.4385|presbyterian|1600 Berkeley Dr|Lompoc|CA|93436|(805) 736-6569|http://www.firstprescos.org
 n358848167|Iglesia Pueble de Dios|34.6441|-120.4696|||Lompoc|CA||||||es
-n358848190|Mission Hills Baptist Church|34.6948|-120.4369|baptist||Vandenberg Village|CA
-n358848192|North Avenue Baptist Church|34.6539|-120.4770|baptist||Lompoc|CA
-n358848193|Peace Lutheran Church|34.6382|-120.4694|lutheran||Lompoc|CA
-n358848196|Queen of Angels Catholic Church|34.6907|-120.4376|catholic||Vandenberg Village|CA
-n358848200|Apostolic Assembly of the Faith in Christ Jesus Church|34.6328|-120.4595|pentecostal||Lompoc|CA
-n358848206|Bethany Lutheran Church|34.6375|-120.4534|lutheran||Lompoc|CA
-n358848212|Calvary Chapel of Lompoc|34.6322|-120.4571|nondenom||Lompoc|CA
-n358848216|Church of Christ|34.6405|-120.4666|churchofchrist||Lompoc|CA
+n358848190|Mission Hills Baptist Church|34.6948|-120.4369|baptist|3625 Rucker Rd|Vandenberg Village|CA|93436|(805) 733-2127|http://www.hopeforlompoc.com/
+n358848192|North Avenue Baptist Church|34.6539|-120.4770|baptist|1523 W North Ave|Lompoc|CA|93436|(805) 736-7474|https://nabclompoc.org
+n358848193|Peace Lutheran Church|34.6382|-120.4694|lutheran|1000 W Ocean Ave|Lompoc|CA|93436|(805) 736-0250|http://www.peacelompoc.org/
+n358848196|Queen of Angels Catholic Church|34.6907|-120.4376|catholic|3495 Rucker Rd|Vandenberg Village|CA|93436|(805) 733-2735|https://queenofangelslompoc.org
+n358848200|Apostolic Assembly of the Faith in Christ Jesus Church|34.6328|-120.4595|pentecostal|437 S I St|Lompoc|CA|93436|(805) 740-0803
+n358848206|Bethany Lutheran Church|34.6375|-120.4534|lutheran|135 S E St|Lompoc|CA|93436|(805) 736-8615|http://www.bethanylompoc.org
+n358848212|Calvary Chapel of Lompoc|34.6322|-120.4571|nondenom||Lompoc|CA||(805) 735-1511|http://www.calvarychapellompoc.com/
+n358848216|Church of Christ|34.6405|-120.4666|churchofchrist|138 N O St|Lompoc|CA|93436|(805) 736-3517|http://www.lompocchurchofchrist.org/
 n358848217|Church of God of Prophecy|34.6444|-120.4502|pentecostal||Lompoc|CA
 n358848220|First Assembly of God Church|34.6414|-120.4607|pentecostal||Lompoc|CA
-n358848222|First Baptist Church|34.6372|-120.4602|baptist||Lompoc|CA
+n358848222|First Baptist Church|34.6372|-120.4602|baptist|220 W Cypress Ave|Lompoc|CA|93436|(805) 736-7110|https://fbclompoc.churchspring.org/
 n358848223|First Church of Christ Scientist|34.6369|-120.4577|||Lompoc|CA
-n358848224|First Southern Baptist Church|34.6505|-120.4457|baptist||Lompoc|CA
-n358848226|First United Methodist Church|34.6528|-120.4554|methodist||Lompoc|CA
-n358848227|Gospel Lighthouse United Pentecostal Church|34.6425|-120.4563|pentecostal||Lompoc|CA
-n358848228|Grace Temple Missionary Baptist Church|34.6372|-120.4582|baptist||Lompoc|CA
-n358848230|Iglesia Bautista Familia de Dios|34.6505|-120.4457|baptist||Lompoc|CA||||||es
-n358848234|La Purisima Catholic Church|34.6344|-120.4589|catholic||Lompoc|CA
-n358848235|Lompoc Foursquare Church|34.6392|-120.4518|pentecostal||Lompoc|CA
-n358848237|Lompoc Valley Baptist Church|34.6467|-120.4513|baptist||Lompoc|CA
+n358848224|First Southern Baptist Church|34.6505|-120.4457|baptist|1009 E Pine Ave|Lompoc|CA|93436|(805) 736-6531|https://www.gracebaptistlompoc.org
+n358848226|First United Methodist Church|34.6528|-120.4554|methodist|925 N F St|Lompoc|CA|93436|(805) 736-1271|http://lompocumc.org/
+n358848227|Gospel Lighthouse United Pentecostal Church|34.6425|-120.4563|pentecostal|200 E Chestnut Ave|Lompoc|CA|93436|(805) 736-9787|https://gospellighthouselpc.com
+n358848228|Grace Temple Missionary Baptist Church|34.6372|-120.4582|baptist|201 S H St|Lompoc|CA|93436|(805) 736-4645|http://www.churchfinder.com/.../lompoc/grace-temple-missionary-baptist-church
+n358848230|Iglesia Bautista Familia de Dios|34.6505|-120.4457|baptist||Lompoc|CA||(805) 740-1384|https://www.sbc.net/|||es
+n358848234|La Purisima Catholic Church|34.6344|-120.4589|catholic|213 W Olive Ave|Lompoc|CA|93436|(805) 735-3068|https://lapurisima.org
+n358848235|Lompoc Foursquare Church|34.6392|-120.4518|pentecostal|125 N C St|Lompoc|CA|93436|(805) 736-2772|http://lompocfoursquare.com/
+n358848237|Lompoc Valley Baptist Church|34.6467|-120.4513|baptist|700 E College Ave|Lompoc|CA|93436|(805) 735-7807|http://www.lompocvalleybaptist.net/
 n358848245|New Life Christian Center|34.6505|-120.4513|||Lompoc|CA
-n358848250|Riverview Church of God|34.6536|-120.4396|pentecostal||Lompoc|CA
-n358848252|Saint James Missionary Baptist Church|34.6416|-120.4591|baptist||Lompoc|CA
-n358848253|Saint Timothy Orthodox Church|34.6441|-120.4608|orthodox|403 North J Street|Lompoc|CA|93436||https://www.sttimothy.net/
+n358848250|Riverview Church of God|34.6536|-120.4396|pentecostal|1000 N Seventh St|Lompoc|CA|93436|(805) 735-1000|http://generationsunited.net/
+n358848252|Saint James Missionary Baptist Church|34.6416|-120.4591|baptist|222 N I St|Lompoc|CA|93436|(805) 735-3079|http://saint-james-missionary-baptist-church-lompoc-usa.placestars.com
+n358848253|Saint Timothy Orthodox Church|34.6441|-120.4608|orthodox|403 North J Street|Lompoc|CA|93436|(805) 736-6220|https://www.sttimothy.net/
 n358848272|Trinity Church of the Nazarene|34.6528|-120.4522|nazarene|500 East North Avenue|Lompoc|CA|93436|||Su 10:00-11:30
 n6381214292|Redeemer Church|34.9605|-120.4113|presbyterian|1501 East Alvin Avenue|Santa Maria|CA|93454|(805) 348-3101|https://discoveredeemer.com/|Su 11:00
+o104745865792637|Potters House Christian Fellowship Church|34.9217|-120.4366||2125 S Broadway Ste 104|Santa Maria|CA|93454|(805) 361-0060
+o108628749393887|El Salvador|34.9551|-120.4510||222 N Russell Ave|Santa Maria|CA|93458|(805) 922-4685|http://temploelsalvador.org
+o116673466960280|Centro Cristiano Pan De Vida|34.9138|-120.4344||2548 S Broadway|Santa Maria|CA|93454|(805) 346-1200|http://www.ccpdv.org/
+o117326546030751|Valley Christian Fellowship|34.6060|-120.0991||891 N Refugio Rd|Santa Ynez|CA|93460|(805) 688-5171|http://vcfconnect.org/
+o123004012614987|Gateway Foursquare Church|34.5965|-120.1381|pentecostal|1693 Mission Dr|Solvang|CA|93463|(805) 691-9113|http://www.gateway4square.com/
+o123324990679593|La Luz Del Mundo|34.6460|-120.4587||514 N I St|Lompoc|CA|93436|(956) 438-8899
+o128067760688998|Hope Community Church|34.9052|-120.4517|nondenom|3010 Skyway Dr # F|Santa Maria|CA|93455|(805) 922-2043|https://hopecommunity.cc
+o134669287664817|Berean Baptist Church|34.6657|-120.1184|baptist|2293 Alamo Pintado Ave|Los Olivos|CA|93441|(805) 693-5655
+o136298933912259|The Bridge Central Coast|34.9023|-120.4478||3130 Skyway Dr Ste 501|Santa Maria|CA|93455|(805) 862-2851|http://www.thebridgecentralcoast.com/
+o136392040722447|Santa Ynez Valley Presbyterian Church|34.6363|-120.1169|presbyterian|1825 Alamo Pintado Rd|Solvang|CA|93463|(805) 688-6323|http://www.syvpc.org/
+o137412607204889|Coast Valley Worship Center|34.9136|-120.4345||2548 S Broadway|Santa Maria|CA|93454|(805) 310-4468
+o146451463162918|Power of God Christian Center|34.9670|-120.4335||1503 N McClelland St|Santa Maria|CA|93454|(805) 619-8764|http://www.powerofgodchristiancenter.com/
+o153228205971339|Apostolic Church|34.9709|-120.5744|pentecostal|893 Pioneer St|Guadalupe|CA|93434|(805) 343-2526
+o15398429646770|Santa Maria Korean Presbyterian Church|34.9153|-120.4640|presbyterian|2430 A St|Santa Maria|CA|93455|(805) 332-0575|http://www.smkpc.org|||ko
+o155136828025483|St. Mary's, Santa Maria, California|34.9651|-120.4491|catholic||Santa Maria|CA
+o155417947414107|Landmark Missionary Baptist Church|34.6490|-120.4450|baptist|708 N Third St|Lompoc|CA|93436|(805) 735-2990|http://landmarkmissionarybaptistarizona.com
+o155425957365077|Crosspointe Baptist Church|34.9170|-120.4574|baptist|1265 W McCoy Ln|Santa Maria|CA|93455|(805) 400-4036|http://www.crosspointonline.com
+o160058802604954|Coastlands Church|34.6162|-120.1998||236 La Lata Dr|Buellton|CA|93427|(805) 688-3075|http://coastlands.cc/
+o160345663233731|Saint Louis de Montfort Church|34.9111|-120.4226|||Santa Maria|CA
+o162095362042837|Santa Ynez Mission Church|34.5948|-120.1393|||Solvang|CA
+o164288782894696|Base Chapel|34.7492|-120.5339||587 Summersill Ave #16200|Lompoc|CA|93437|(805) 606-5773|https://www.vandenberg.af.mil
+o166361693202572|Grace Baptist Church|34.9168|-120.4270|baptist|605 E McCoy Ln|Santa Maria|CA|93455|(805) 925-2671|https://www.gracesantamaria.org
+o168649165054365|Ranch Church|34.5990|-120.1693||800 E Highway 246|Solvang|CA|93463|(805) 697-5250|http://ranchchurch.com/
+o170570577807160|St Mark's In The Valley|34.6662|-120.1173||2901 Nojoqui Ave|Los Olivos|CA|93441|(805) 688-4454|http://www.smitv.org
+o170949982056457|The San Ramon Chapel|34.8476|-120.2412|catholic|Forest Rte 10N06|Santa Maria|CA|93454|(805) 878-3699|https://www.sanramonchapel.info/
+o175292402251809|Calvary Baptist Church|34.6954|-120.4700|baptist|3355 Constellation Rd|Lompoc|CA|93436|(805) 733-3545|http://calvarylompoc.org/
+o176425573953815|Josephite Fathers|34.8645|-120.4158||5075 Harp Rd|Santa Maria|CA|93455|(805) 937-4555
+o177343025538953|Church For Life|34.9025|-120.4486||3130 Skyway Dr Ste 604|Santa Maria|CA|93455|(805) 925-4820|http://churchforlife.com
+o178260293184461|Christian Science Church|34.6356|-120.1145||2466 Baseline Ave|Solvang|CA|93463|(805) 688-2984|http://www.christianscience.com
+o180410104120706|Iglesia Del Dios Vivo|34.9506|-120.4423||524 W Cypress St|Santa Maria|CA|93458|(805) 925-3953||||es
+o191745680686610|Iglesia Internacional Casa De Dios|34.9175|-120.4636||2360 A St|Santa Maria|CA|93455|(805) 347-7682|https://linktr.ee/iicddsantamaria|||es
+o195399277332316|Iglesia De Cristo Miel Costa Central|34.9540|-120.4426||522 W Chapel St|Santa Maria|CA|93458|(805) 878-4071||||es
+o205098245168790|New Beginnings Christian Fellowship|34.9136|-120.4344||2548 S Broadway|Santa Maria|CA|93455|(805) 668-0417|http://www.nbcfchurch.net/
+o2078693902229|Iglesia De Dios De La Profecia|34.6422|-120.4669||231 N O St|Lompoc|CA|93436|(805) 315-1901|http://cogop.org|||es
+o220798183635912|Red Oaks Baptist Church|34.8948|-120.4810|baptist|3600 Pinewood Rd|Santa Maria|CA|93455|(805) 351-2533|http://redoaksbaptistchurch.com/
+o221450145546114|Christian Science First Church Of Christ Scientist Solvang|34.5940|-120.1413||410 2nd St|Solvang|CA|93463|(805) 688-6115|http://www.christiansciencesantabarbara.com
+o222155257347569|New Hope Christian Church|34.6415|-120.4609||213 N J St|Lompoc|CA|93436|(805) 736-4115|http://www.newhopelompoc.com
+o224071007808283|Crossroads Community Church|34.6444|-120.4497|nondenom|412 N B St|Lompoc|CA|93436|(805) 736-2859|http://www.crossroadslompoc.com/
+o22454714582463|Redeemer Church|34.8833|-120.4267||751 E Foster Rd|Santa Maria|CA|93455|(805) 348-3101|http://discoveredeemer.com/
+o229324743611867|Strong Tower Pentecostal Church|34.9242|-120.4378|pentecostal|124 W Carmen Ln Ste F|Santa Maria|CA|93458|(805) 332-3336|http://www.youtube.com/@strongtowerpentecostalchurch
+o229859985923695|The Ranch Church ( Santa Ynez)|34.6651|-120.1110|||Los Olivos|CA|||https://ranchchurch.com
+o234413359631687|Whosoever Will Church|34.9519|-120.4417||500 W Church St|Santa Maria|CA|93458|(805) 349-8635
+o238551958916199|The Cornerstone Church of Lompoc|34.6442|-120.4574||408 N H St|Lompoc|CA|93436|(805) 743-4844|http://mission2win.com/
+o243644980127409|City Of Praise International Church|34.9541|-120.4426||522 W Chapel St|Santa Maria|CA|93458|(805) 598-9633|http://www.churchfinder.com/churches/ca/santa-maria/city-praise-assembly-god
+o244716497383931|Victory Outreach Lompoc|34.6506|-120.4597||209 W Pine Ave|Lompoc|CA|93436|(805) 737-9968|http://victoryoutreachlompoc.com
+o249752975643293|New Beginnings Foursquare CH|34.9158|-120.4579|pentecostal|1288 W McCoy Ln|Santa Maria|CA|93455|(805) 922-2946
+o254005365453208|Place of Grace Church|34.6510|-120.4513||816 N C St|Lompoc|CA|93436|(805) 736-9826|http://placeofgracechurch.net/
+o254625946520883|Iglesia Eben-Ezer Nueva Vida|34.6447|-120.4583||433 N H St #C|Lompoc|CA|93436|(805) 714-2960||||es
+o258536020615912|Crestwood Christian Fellowship|34.9169|-120.4572||1265 W McCoy Ln|Santa Maria|CA|93455|(805) 925-7500|https://crestwoodchristian.net/
+o263198069974533|Church For Life, Santa Maria|34.9412|-120.4278||624 E Camino Colegio|Santa Maria|CA|93454|(805) 925-4820|http://linktr.ee/churchforlife
+o269095018757084|Iglesia de Jesucristo Palabra Miel Santa Maria CA|34.9176|-120.4568||2320 Thompson Way|Santa Maria|CA|93455|||||es
+o269978317127505|Cottonwood Community Fellowship|34.7424|-120.2782|presbyterian|490 Main St|Los Alamos|CA|93440|(805) 344-1686|http://www.churchangel.com/church/Los-Alamos-Presbyterian-Church-399245.htm
+o270428233501726|St Paul Baptist Church|34.9507|-120.4530|baptist|1128 W Cypress St|Santa Maria|CA|93458|(805) 922-1590|https://spmbc.org/home
+o271078779386820|Iglesia de Cristo Presencia de Dios|34.6395|-120.4763||1509 W Ocean Way|Lompoc|CA|93436|(805) 736-6282||||es
+o274522695351668|Iglesia Bautista Del Sur Getsemani|34.9518|-120.4409|baptist|410 W Church St|Santa Maria|CA|93458|(805) 928-3043|http://montedezion.com|||es
+o27468880636402|Trinity Baptist Church Of The Santa Ynez Valley|34.5988|-120.1370|baptist|1693 Laurel Ave|Solvang|CA|93463|(805) 688-8750|http://www.trinitysyv.net/
+o274830943548279|Sisquoc Community Church|34.8656|-120.2925|nondenom|5077 Union Ave|Santa Maria|CA|93454|(805) 937-1426
+o276923107779138|Cali Life Church|34.9514|-120.4330||205 N Broadway|Santa Maria|CA|93454|(805) 354-0325
+o29298140131090|House of Prayer Apostolic Church|34.9587|-120.5827|pentecostal|153 Point Sal Dunes Way|Guadalupe|CA|93434|(805) 343-3197
+o29847278974106|Mercy Church|34.9130|-120.4546||2601 Skyway Dr|Santa Maria|CA|93455|(805) 543-2888|http://www.mercychurch.com/
+o3334149355323|Revive Central Coast|34.9301|-120.4352||1660 S Broadway|Santa Maria|CA|93454|(805) 825-0151
+o42020343039138|Everyday Church Of Lompoc|34.6567|-120.4595||1137 N H St Ste A|Lompoc|CA|93436
+o48107596041601|First Mexican Baptist Church|34.9506|-120.4512|baptist|1039 Barrett St|Santa Maria|CA|93458|(805) 310-1884|http://www.abc-usa.org
+o52397545669790|El-Sabaoth Church|34.6951|-120.4373||3625 Rucker Rd|Lompoc|CA|93436|(864) 505-7245|http://el-sabaoth.org/
+o62243835681656|Valley of the Flowers UCC|34.6951|-120.4706|ucc|3346 Constellation Rd|Lompoc|CA|93436|(805) 733-3333|http://www.ucclompoc.org/
+o64520476517015|Lighthouse Baptist Church|34.9204|-120.4576|baptist|1310 W Betteravia Rd|Santa Maria|CA|93455|(805) 714-7731|http://www.baptistlighthouse.org/
+o66511693533767|St. Macarius The Great Coptic Orthodox Church|34.8648|-120.4295|orthodox|598 E Clark Ave|Santa Maria|CA|93455|(669) 264-1662|http://santamariacoc.org
+o67681933832869|Living Water Foursquare Church|34.9591|-120.5742|pentecostal|177 Guadalupe St|Guadalupe|CA|93434|(805) 343-4084
+o6841536355564|Life Way Fellowship|34.9121|-120.4543|baptist|2627 Skyway Dr|Santa Maria|CA|93455|(805) 925-7875|http://LifeWayFC.com/
+o74509611748993|Lompoc Seventh-Day Adventist Church|34.6424|-120.4594|adventist|205 W Chestnut Ave|Lompoc|CA|93436|(805) 736-1905|https://www.adventistdirectory.org
+o75568922462768|Ballard Country Church|34.6360|-120.1143||2465 Baseline Ave|Solvang|CA|93463|(805) 688-6684|http://www.communitychurchsyv.org
+o79437379200550|St Anthony Catholic Church|34.7431|-120.2776|catholic|213 Helena St|Los Alamos|CA|93440|(805) 344-1604
+o83484434331891|Sacred Arrow Society Church|34.6349|-120.2972||6700 E Highway 246|Lompoc|CA|93436|(805) 237-1999
+o85901565676338|Element Christian Church|34.8951|-120.4378||3596 Skyway Dr|Santa Maria|CA|93455|(805) 310-4229|http://www.ourelement.org
+o86834533026171|Our Lady of Guadalupe Catholic Church|34.9714|-120.5680|catholic|1164 Obispo St|Guadalupe|CA|93434|(805) 343-2181|http://olg-guadalupe.org/
+o91420886382340|Cityview Community Church|34.6377|-120.4385|nondenom|1600 Berkeley Dr|Lompoc|CA|93436|(805) 736-6569|http://www.cityviewlompoc.com/
+o92224933825541|Victory Outreach|34.9516|-120.4475||213 S Oakley Ave|Santa Maria|CA|93458|(805) 922-1328|http://www.victoryoutreachsantamaria.com
+o97137480322561|Bethel Lutheran Church|34.9416|-120.4278|lutheran|624 E Camino Colegio|Santa Maria|CA|93454|(805) 922-6601|http://bethelsantamaria.org/
 w1047024803|First Baptist Church|34.6058|-120.1082|baptist||Santa Ynez|CA|||http://fbcsolvang.org/|Su 10:30
-w1214008693|Bethania Lutheran Church|34.5988|-120.1416|lutheran|Atterdag Road|Solvang|CA
+w1214008693|Bethania Lutheran Church|34.5988|-120.1416|lutheran|Atterdag Road|Solvang|CA|93463|(805) 688-4637|http://bethanialutheran.net/
 w1385296231|Grotto of Saint Joseph|34.5946|-120.1371|catholic||Solvang|CA
 w1453438037|Orthodox Church of the Annunciation|34.8930|-120.4234|orthodox|877 Francine Lane|Santa Maria|CA|93455|(805) 938-7877|https://odox.org/|Su 10:00
-w1504046842|Trinity Sanctuary|34.6530|-120.4522|nazarene||Lompoc|CA
-w197994540|Saint Peter's Episcopal Church|34.9496|-120.4371|episcopal||Santa Maria|CA
-w230736061|South Valley Community Church|34.8648|-120.4204|nondenom||Orcutt|CA
-w377631023|First Christian Church|34.9324|-120.4237|disciples||Santa Maria|CA
-w383225838|Coast Hills Baptist Church|34.8596|-120.4440|baptist||Orcutt|CA|||https://coasthillsbaptist.org/
-w388110177|Central Pacific Coast Hmong Alliance Church|34.6313|-120.4535||420 East Fir Avenue|Lompoc|CA
-w459639013|Guadalupe Community Church|34.9661|-120.5748|nondenom|4635 6th Street|Guadalupe|CA
-w552689263|Shepherd of the Valley|34.6348|-120.0809|lutheran||Santa Ynez|CA
+w1504046842|Trinity Sanctuary|34.6530|-120.4522|nazarene|500 E North Ave|Lompoc|CA|93436|(805) 736-6415|http://www.trinaz.com/
+w197994540|Saint Peter's Episcopal Church|34.9496|-120.4371|episcopal|402 S Lincoln St|Santa Maria|CA|93458|(805) 922-3575
+w230736061|South Valley Community Church|34.8648|-120.4204|nondenom|1054 E Clark Ave|Orcutt|CA|93455|(805) 934-1387|http://www.southvalleysm.com/
+w377631023|First Christian Church|34.9324|-120.4237|disciples|1550 S College Dr|Santa Maria|CA|93454|(805) 922-8479|http://www.fccsantamaria.org/
+w383225838|Coast Hills Baptist Church|34.8596|-120.4440|baptist|650 W Rice Ranch Rd|Orcutt|CA|93455|(805) 937-7291|https://coasthillsbaptist.org/
+w388110177|Central Pacific Coast Hmong Alliance Church|34.6313|-120.4535||420 East Fir Avenue|Lompoc|CA|93436|(805) 736-0300|http://www.cpchmongalliance.org
+w459639013|Guadalupe Community Church|34.9661|-120.5748|nondenom|4635 6th Street|Guadalupe|CA|93434|(805) 619-0755|http://www.guadcc.com/
+w552689263|Shepherd of the Valley|34.6348|-120.0809|lutheran|3550 Baseline Ave|Santa Ynez|CA|93460|(805) 688-8938|http://www.sotvsy.org/
 w684300993|Iglesia de La Purisima Concepción|34.6718|-120.4225|catholic|Purisima Road|Lompoc|CA|93436|||||es
-w696008257|Iglesia La Luz del Mundo|34.9506|-120.4423|other||Santa Maria|CA||||||es
-w819282912|Iglesia de Santa Inés|34.5949|-120.1367|catholic||Solvang|CA||||||es
+w696008257|Iglesia La Luz del Mundo|34.9506|-120.4423|other|524 W Cypress St|Santa Maria|CA|93458|(805) 928-4019|http://www.ustream.tv/channel/domiical-santa-maria-ca|||es
+w819282912|Iglesia de Santa Inés|34.5949|-120.1367|catholic|1760 Mission Dr|Solvang|CA|93463|(805) 688-4815|http://missionsantaines.org/|||es

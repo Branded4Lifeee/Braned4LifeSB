@@ -1,337 +1,980 @@
 n11178427952|St Paul Lutheran Church|43.3349|-83.3485|lutheran|6115 1st Street|Mayville|MI|48744|(989) 843-5851|https://stpaulmayville.com|Th 19:00; Su 09:00
 n11191629864|Our Lady Of Peace Parish|43.6066|-83.8984|catholic|607 East South Union Street|Bay City|MI|48706|(989) 892-6031|https://baycityourladyofpeace.com/|Su 08:30, Su 10:30, We 09:00, Fr 09:00, Sa 16:00
-n11351392361|Greater Ephesian Church of God|43.3716|-83.5681|pentecostal|890 Norman Street|Vassar|MI|48768||||w
-n11351479870|Charis New Testament Church|43.3731|-83.5845|||Vassar|MI
-n11351479875|First Presbyterian Church of Vassar|43.3724|-83.5851|presbyterian||Vassar|MI
-n11351479928|Vassar First United Methodist Church|43.3732|-83.5833|methodist||Vassar|MI
-n11630853766|Providence Church|43.5019|-83.3786|||Caro|MI
-n11630948736|Lighthouse Baptist Church|43.5071|-83.3869|baptist||Caro|MI
-n11649723304|St. Michael's Catholic Church|43.1614|-83.9895|catholic||New Lothrop|MI
-n11682334281|Resilient Hope Church|43.1186|-83.7186|methodist|2115 West Mount Morris Road|Mount Morris|MI|48458
-n11682334377|North End Baptist Church|43.1140|-83.7329|baptist|7360 Clio Road|Mount Morris|MI|48458
-n11804921647|Holy Cross Lutheran Church|43.0678|-83.8278|lutheran||Flushing|MI
-n11805031270|Flushing Presbyterian Church|43.0751|-83.8511|presbyterian||Flushing|MI
-n11805031315|Faith Baptist Church of Waterford|43.0774|-83.8537|baptist||Flushing|MI
-n11945715205|First Baptist Church|43.1246|-83.6905|baptist||Mount Morris|MI
-n11945762998|New Beginnings Missionary Church|43.1194|-83.6687|||Mount Morris|MI
-n12138702195|Bethel Baptist Church|43.0745|-83.7723|baptist||Flint|MI
-n12138718235|Trinity Assembly of God|43.1148|-83.7668|pentecostal||Flint|MI
-n12138749241|Refuge Temple Church of Flint|43.0758|-83.7689|||Flint|MI
-n12144418516|Tabernacle Baptist Church|43.4404|-83.9096|baptist|810 Cathay Street|Saginaw|MI
+n11351392361|Greater Ephesian Church of God|43.3716|-83.5681|pentecostal|890 Norman Street|Vassar|MI|48768|(810) 210-9838|||w
+n11351479870|Charis New Testament Church|43.3731|-83.5845||125 Division St|Vassar|MI|48768|(989) 823-3966|http://www.charisntc.org/
+n11351479875|First Presbyterian Church of Vassar|43.3724|-83.5851|presbyterian|250 W Huron Ave|Vassar|MI|48768|(989) 823-7671|http://www.vassarfpc.org/
+n11351479928|Vassar First United Methodist Church|43.3732|-83.5833|methodist|139 N Main St|Vassar|MI|48768|(989) 823-2131|http://www.vassarfirstumc.org
+n11630853766|Providence Church|43.5019|-83.3786||1230 E Caro Rd|Caro|MI|48723|(989) 912-9260|http://providencechurchcaro.wordpress.com
+n11630948736|Lighthouse Baptist Church|43.5071|-83.3869|baptist|1400 Cleaver Rd|Caro|MI|48723|(989) 672-3319|https://www.carolighthousebaptist.org/
+n11649723304|St. Michael's Catholic Church|43.1614|-83.9895|catholic|17994 Lincoln Rd|New Lothrop|MI|48460|(989) 845-7011|http://www.stmichaelsmaplegrove.org
+n11682334281|Resilient Hope Church|43.1186|-83.7186|methodist|2115 West Mount Morris Road|Mount Morris|MI|48458|(810) 687-2010|http://mtmorrisfreemethodistchurch.org
+n11682334377|North End Baptist Church|43.1140|-83.7329|baptist|7360 Clio Road|Mount Morris|MI|48458|(810) 687-2880|http://nebc.online/
+n11804921647|Holy Cross Lutheran Church|43.0678|-83.8278|lutheran|1209 Coutant St|Flushing|MI|48433|(810) 659-5926|http://www.holycrosslutheran.com/
+n11805031270|Flushing Presbyterian Church|43.0751|-83.8511|presbyterian|5010 N McKinley Rd|Flushing|MI|48433|(810) 659-5831|http://www.flushingpres.org/
+n11805031315|Faith Baptist Church of Waterford|43.0774|-83.8537|baptist|5105 N McKinley Rd|Flushing|MI|48433
+n11945715205|First Baptist Church|43.1246|-83.6905|baptist|800 Louisa St|Mount Morris|MI|48458|(810) 686-6767|http://firstbcmm.org/
+n11945762998|New Beginnings Missionary Church|43.1194|-83.6687||2232 E Mt Morris Rd|Mount Morris|MI|48458|(810) 349-9938|http://iamanewbeginning.com/
+n12138702195|Bethel Baptist Church|43.0745|-83.7723|baptist|4494 N Linden Rd|Flint|MI|48504|(810) 732-0140|http://www.abc-usa.org
+n12138718235|Trinity Assembly of God|43.1148|-83.7668|pentecostal|4363 W Mount Morris Rd|Flint|MI|48458|(810) 687-2800|http://www.trinitymm.com/
+n12138749241|Refuge Temple Church of Flint|43.0758|-83.7689||4400 W Carpenter Rd|Flint|MI|48504|(810) 720-9071|http://www.refugetempleflint.com/
+n12144418516|Tabernacle Baptist Church|43.4404|-83.9096|baptist|810 Cathay Street|Saginaw|MI|48601|(989) 753-5282|http://tabernacle.com
 n12144445494|Prince of Peace Church|43.4399|-83.9057||825 North 24th Street|Saginaw|MI
-n12144445541|Mount Nebo Baptist Church|43.4440|-83.9008|baptist|1111 North 29th Street|Saginaw|MI
-n12144478406|Bethel AME Church|43.4377|-83.9108|methodist|535 Cathay Street|Saginaw|MI
-n12144478503|Bethesda Baptist Church|43.4366|-83.9106|baptist|2511 Wadsworth Avenue|Saginaw|MI
-n12144478551|Saint Lukes Temple Church|43.4384|-83.8996||643 Irving Park Boulevard|Saginaw|MI
-n12144478576|Freewill Baptist Church|43.4380|-83.8999|baptist|615 Irving Park Place|Saginaw|MI
+n12144445541|Mount Nebo Baptist Church|43.4440|-83.9008|baptist|1111 North 29th Street|Saginaw|MI|48601|(989) 753-3983
+n12144478406|Bethel AME Church|43.4377|-83.9108|methodist|535 Cathay Street|Saginaw|MI|48601|(989) 755-7011|http://Bethel-saginaw.org/
+n12144478503|Bethesda Baptist Church|43.4366|-83.9106|baptist|2511 Wadsworth Avenue|Saginaw|MI|48601|(989) 753-4241|http://www.abc-usa.org
+n12144478551|Saint Lukes Temple Church|43.4384|-83.8996|pentecostal|643 Irving Park Boulevard|Saginaw|MI|48601|(989) 753-0801
+n12144478576|Freewill Baptist Church|43.4380|-83.8999|baptist|615 Irving Park Place|Saginaw|MI|48601|(989) 753-1713|https://greater-freewill-baptist-church.hub.biz/
 n12318998281|Akron Church of Christ|43.5673|-83.5171|churchofchrist|3555 School Street|Akron|MI
-n12318998339|Savior Grace Church|43.5665|-83.5180||4342 Beach Street|Akron|MI
-n12319088487|Fairgrove Presbyterian Church|43.5259|-83.5449|presbyterian||Fairgrove|MI
-n12441642997|Crossroads Temple Church of God|43.0174|-83.8135|pentecostal||Flushing|MI
-n12474358568|Faith Missionary Church|43.0243|-83.8136|||Flushing|MI
-n12474386038|Peace Presbyterian Church|43.0280|-83.8137|presbyterian||Flushing|MI
-n12474985167|United in Christ Lutheran Church|43.0021|-83.8049|lutheran||Swartz Creek|MI
-n12475039722|The Well Church|43.0024|-83.7936|||Flint|MI
+n12318998339|Savior Grace Church|43.5665|-83.5180|baptist|4342 Beach Street|Akron|MI|48701|(989) 670-3321|http://www.saviorsgracechurch.com/
+n12319088487|Fairgrove Presbyterian Church|43.5259|-83.5449|presbyterian|5040 Maple St|Fairgrove|MI|48733|(989) 693-6043|https://fairgrove-presbyterian-church.hub.biz/
+n12441642997|Crossroads Temple Church of God|43.0174|-83.8135|pentecostal|1073 N Elms Rd|Flushing|MI|48532|(810) 230-8060|http://crossroadstemplechurchgod.placeweb.site
+n12474358568|Faith Missionary Church|43.0243|-83.8136||1327 N Elms Rd|Flushing|MI|48532|(810) 732-8570|http://www.flintfaith.com/
+n12474386038|Peace Presbyterian Church|43.0280|-83.8137|presbyterian|1521 Elms Rd|Flushing|MI|48532|(810) 230-9544|http://www.PeacePresFlint.com/
+n12474985167|United in Christ Lutheran Church|43.0021|-83.8049|lutheran|6330 Corunna Rd|Swartz Creek|MI|48532|(810) 732-3730|http://uiclutheran.org
+n12475039722|The Well Church|43.0024|-83.7936||6020 Corunna Rd|Flint|MI|48532|(810) 655-5226|http://thewellmi.org/
 n12550135120|Reverside Community Church|43.5445|-83.0559|nondenom||Cass City|MI
-n12803498330|Antioch Reformed Baptist Church|43.0467|-83.1642|baptist|4594 Imlay City Road|Attica|MI|48412||https://antiochreformed.org/
+n12803498330|Antioch Reformed Baptist Church|43.0467|-83.1642|baptist|4594 Imlay City Road|Attica|MI|48412|(810) 724-7610|https://antiochreformed.org/
 n13099649565|Millington Christian Fellowship|43.2896|-83.5331||8210 State Road|Millington|MI|48746|||Su 09:30
 n13122138438|Our Savior Luthern Church|43.3285|-83.0898|lutheran|6770 West Marlette Road|Marlette|MI|48453|(989) 635-7994|https://oslmarlette.com/
-n13436671396|St Pancratius Catholic Church|43.5970|-83.1741|catholic||Cass City|MI
-n13436671397|Cass City Church of Nazarene|43.5975|-83.1735|nazarene||Cass City|MI
-n13436729906|Living Word Church of God|43.5987|-83.1736|pentecostal||Cass City|MI
-n13839063834|Judah Ministries|43.0611|-83.7870|||Flushing|MI
-n13860055680|The Rock Ministries|43.0847|-83.6938|||Flint|MI
-n14004779703|New Jerusalem Full Gospel Baptist Church|43.0764|-83.6929|pentecostal||Flint|MI
-n14063548501|Triumphant Temple of Praise Church|43.0457|-83.7517|||Flint|MI
-n14247228966|Joy Missionary Baptist Church|43.0749|-83.6951|baptist||Flint|MI
+n13436671396|St Pancratius Catholic Church|43.5970|-83.1741|catholic|4292 Seeger St|Cass City|MI|48726|(989) 665-1027|https://discovermass.com/church/st-pancratius-cass-city-mi
+n13436671397|Cass City Church of Nazarene|43.5975|-83.1735|nazarene|6538 3rd St|Cass City|MI|48726|(989) 872-2604|http://www.nazarene.org
+n13436729906|Living Word Church of God|43.5987|-83.1736|pentecostal|6536 Houghton St|Cass City|MI|48726|(989) 872-4637|http://www.lwwccog.com/
+n13839063834|Judah Ministries|43.0611|-83.7870|pentecostal|5380 W Pierson Rd|Flushing|MI|48433|(810) 733-6094
+n13860055680|The Rock Ministries|43.0847|-83.6938||5318 Saginaw St|Flint|MI|48505|(810) 787-1568
+n14004779703|New Jerusalem Full Gospel Baptist Church|43.0764|-83.6929|pentecostal|1035 E Carpenter Rd|Flint|MI|48505|(810) 787-8311|http://newjfgbc.org
+n14063548501|Triumphant Temple of Praise Church|43.0457|-83.7517||3497 Pasadena Ave|Flint|MI|48504|(810) 230-2338|http://WWW.TRIUMPHANTTEMPLEOFPRAISE.COM/
+n14247228966|Joy Missionary Baptist Church|43.0749|-83.6951|baptist|670 E Carpenter Rd|Flint|MI|48505|(810) 785-1418
 n14320328807|Saint Luke N.E.W. Life Center|43.0611|-83.7361|||Flint|MI
-n14390384062|Peoples Church|43.0196|-83.6960|||Flint|MI
-n1804669275|Brown City Missionary Church|43.2124|-83.0013|other||Brown City|MI
-n2106518585|The Salvation Army|43.4361|-83.9701|salvation||Saginaw|MI
+n14390384062|Peoples Church|43.0196|-83.6960||503 Garland St|Flint|MI|48503|(810) 767-4911|http://www.peopleschurchofflint.org/
+n1804669275|Brown City Missionary Church|43.2124|-83.0013|other|8935 E Burnside Rd|Brown City|MI|48416|(810) 346-4673|http://www.browncitymissionarychurch.com/
+n2106518585|The Salvation Army|43.4361|-83.9701|salvation|2030 N Carolina St|Saginaw|MI|48602|(989) 401-7881|http://SASaginaw.org/
 n2106518776|Greater Coleman Temple Church of God in Christ|43.4417|-83.9763|pentecostal||Saginaw|MI
-n2106520352|First Church of God of Saginaw|43.4339|-83.9676|pentecostal||Saginaw|MI
+n2106520352|First Church of God of Saginaw|43.4339|-83.9676|pentecostal|1834 N Charles St #4850|Saginaw|MI|48602|(989) 792-5681
 n2106521367|Ames United Methodist Church|43.4357|-83.9530|methodist||Saginaw|MI
 n2106522865|Christ's Image Community Church|43.4356|-83.9519|nondenom||Saginaw|MI
-n2106524342|Holy Mission Church of God in Christ|43.4251|-83.9531|pentecostal||Saginaw|MI
-n2106528049|Zion Evangelical Lutheran Church (ELCA)|43.4228|-83.9693|lutheran||Saginaw|MI
-n2851692990|Saint Michael's Church|43.0238|-83.6940|catholic||Flint|MI
+n2106524342|Holy Mission Church of God in Christ|43.4251|-83.9531|pentecostal|1214 N Michigan Ave|Saginaw|MI|48602|(989) 753-1911|http://www.holymissionministries.com
+n2106528049|Zion Evangelical Lutheran Church (ELCA)|43.4228|-83.9693|lutheran|1209 Hancock St|Saginaw|MI|48602|(989) 792-7713|http://myhome.myzionelca.org
+n2851692990|Saint Michael's Church|43.0238|-83.6940|catholic|609 E 5th Ave|Flint|MI|48503|(810) 238-2679|http://stmichaelflint.catholicweb.com
 n353914887|Assembly of God Church|43.2353|-83.9611|pentecostal||Burt|MI
 n353914897|Assumption Church|43.3084|-83.8939|||Saginaw|MI
 n353915687|Bearinger Church|43.0906|-83.2199|||Lapeer|MI
 n353916292|Bethel Chapel|43.2081|-83.6902|||Clio|MI
-n353916308|Bethel Church|43.2825|-83.0799|||Marlette|MI
+n353916308|Bethel Church|43.2825|-83.0799||8445 N Van Dyke Rd|Marlette|MI|48453|(989) 635-7181|http://www.BethelCMA.com/
 n353916319|Bethel Church|43.5384|-83.4638|||Caro|MI
 n353916334|Bethel Church|43.4250|-83.3163|||Caro|MI
 n353916336|Bethesda Bible Church|43.3939|-83.4427|nondenom||Caro|MI
-n353916409|Beulah Church|43.0681|-83.2274|||Lapeer|MI
+n353916409|Beulah Church|43.0681|-83.2274|nazarene|1247 N Five Lakes Rd|Lapeer|MI|48412|(810) 542-1466|http://www.beulahnazarene.org
 n353918961|Chandler Church|43.8922|-83.1377|||Elkton|MI
 n353919080|Chandler Church|43.9189|-83.1816|||Caseville|MI
 n353920004|Church of Jesus Christ|43.2172|-83.4091|||Otter Lake|MI
 n353920014|Church of the Nazarene|43.5825|-83.6639|nazarene||Bay City|MI
 n353921703|Cook Chapel|43.2325|-83.8769|||Burt|MI
 n353922514|Colwood Church|43.5970|-83.3519|||Caro|MI
-n353925919|Dayton Center Church|43.3675|-83.2786|||Mayville|MI
-n353928848|East Arbela Church|43.2375|-83.6008|||Millington|MI
+n353925919|Dayton Center Church|43.3675|-83.2786||3633 Phelps Lake Rd|Mayville|MI|48760|(989) 843-6351|http://www.daytoncenter.org/
+n353928848|East Arbela Church|43.2375|-83.6008|churchofchrist|6496 Arbela Rd|Millington|MI|48746|(989) 871-4411|http://www.church-of-christ.org
 n353928868|East Deerfield Church|43.2197|-83.2755|||North Branch|MI
 n353929552|Elkton Church|43.8467|-83.1805|||Elkton|MI
 n353929992|Erskine Church|43.7195|-83.1022|||Bad Axe|MI
 n353930494|Fairgrove Church|43.5206|-83.4844|||Fairgrove|MI
-n353931388|First Baptist Church|43.2350|-83.9361|baptist||Burt|MI
-n353932577|Fraser Church|43.6764|-83.0986|||Cass City|MI
+n353931388|First Baptist Church|43.2350|-83.9361|baptist|1200 W Burt Rd|Burt|MI|48457|(989) 770-4259|https://burtbaptistchurch.org
+n353932577|Fraser Church|43.6764|-83.0986||3006 Huron Line Rd|Cass City|MI|48726|(989) 553-1876|http://fraserchurch.org/
 n353932885|Full Gospel Church|43.2056|-83.9508|pentecostal||Burt|MI
-n353934691|Grace Church|43.5181|-83.5438|||Fairgrove|MI
+n353934691|Grace Church|43.5181|-83.5438|lutheran|1809 S Main St|Fairgrove|MI|48733|(989) 693-6322|https://gracefairgrove.org
 n353935052|Grant Church|43.7178|-83.1488|||Owendale|MI
-n353938004|Hayes Church|43.8879|-83.2615|||Caseville|MI
-n353939607|Holbrook Church|43.6497|-83.0183|||Ubly|MI
+n353938004|Hayes Church|43.8879|-83.2615|methodist|7001 W Filion Rd|Caseville|MI|48755|(989) 656-2151|http://www.hayeshandpiece.com
+n353939607|Holbrook Church|43.6497|-83.0183||8016 S Germania Rd|Ubly|MI|48726
 n353944633|Kawkawlin River Church|43.6325|-83.9133|||Bay City|MI
 n353944922|Kilmanagh United Methodist Church|43.7703|-83.3566|methodist|2015 Bay Port Rd|Bay Port|MI|48720
 n353945306|Koylton Church|43.3839|-83.1663|||Kingston|MI
-n353946605|Lamotte United Missionary Church|43.4434|-83.0877|||Kingston|MI
+n353946605|Lamotte United Missionary Church|43.4434|-83.0877||6445 Adams Rd|Kingston|MI|48453|(810) 272-0099|https://www.lamottemissionarychurch.org/index.html
 n353946633|Lamotte Church|43.4153|-83.0852|||Kingston|MI
 n353952907|Millville Church|43.0961|-83.3461|||Lapeer|MI
 n353953246|Montrose Church|43.1757|-83.8705|||Montrose|MI
-n353954793|Mount Zion Church|43.2385|-83.9518|||Burt|MI
+n353954793|Mount Zion Church|43.2385|-83.9518|baptist|12741 East Rd|Burt|MI|48417|(989) 770-4630|http://livingtruthcc.org
 n353955324|Nazarene Church|43.0497|-83.0877|nazarene||Imlay City|MI
 n353958040|North Goodland Church|43.1534|-83.0155|||Brown City|MI
-n353958921|Novesta Church|43.5540|-83.1711|||Cass City|MI
-n353958925|Novesta Church|43.5134|-83.1105|||Cass City|MI
+n353958921|Novesta Church|43.5540|-83.1711|churchofchrist|2896 N Cemetery Rd|Cass City|MI|48726|(989) 872-3658|http://www.novestachurch.org/
+n353958925|Novesta Church|43.5134|-83.1105||3444 Lamton Rd|Cass City|MI|48426|(989) 872-3658|http://www.novestachurch.org/
 n353960808|Pentecostal Church|43.0359|-83.0724|pentecostal||Imlay City|MI
-n353960958|Pigeon River Church|43.8017|-83.2636|||Pigeon|MI
-n353961026|Pinnebog Church|43.9250|-83.1044|||Kinde|MI
+n353960958|Pigeon River Church|43.8017|-83.2636|mennonite|7120 Geiger Rd|Pigeon|MI|48755|(989) 453-2081|http://Pigeonriverchurch.com/
+n353961026|Pinnebog Church|43.9250|-83.1044|methodist|4619 Pinnebog Rd|Kinde|MI|48445|(989) 738-5322
 n353962164|Rich Church|43.2664|-83.2605|||North Branch|MI
 n353962670|Riverside Church|43.5703|-83.2224|||Cass City|MI
-n353965640|Saint Columbkille Church|43.7050|-83.0991|||Bad Axe|MI
-n353966161|Saint Felix Church|43.9203|-83.1240|||Kinde|MI
+n353965640|Saint Columbkille Church|43.7050|-83.0991|catholic|3031 McAlpin Rd|Bad Axe|MI|48413|(989) 658-8824|http://goodshepherdubly.com
+n353966161|Saint Felix Church|43.9203|-83.1240||3515 Limerick Rd|Kinde|MI|48445|(989) 874-5833|http://www.saginaw.org
 n353967559|Saint Johns Church|43.9136|-83.3333|||Caseville|MI
-n353969222|Saint Lorenz Evangelical Lutheran Church|43.3300|-83.7558|lutheran||Frankenmuth|MI
-n353969470|Saint Maria Goretti Church|43.6578|-83.9133|||Bay City|MI
-n353969572|Saint Marys Church|43.1986|-83.1161|||North Branch|MI
+n353969222|Saint Lorenz Evangelical Lutheran Church|43.3300|-83.7558|lutheran|1030 W Tuscola St|Frankenmuth|MI|48734|(989) 652-6141|http://www.stlorenz.org
+n353969470|Saint Maria Goretti Church|43.6578|-83.9133|catholic|2872 N Euclid Ave|Bay City|MI|48706|(989) 684-1523|http://www.stmariagorettimi.tripod.com/stmariagoretti/
+n353969572|Saint Marys Church|43.1986|-83.1161|catholic|5622 Summers Rd|North Branch|MI|48461|(810) 688-3648|http://sspeterpaulnb.org
 n353969902|Saint Matthew Church|43.3800|-83.8364|||Saginaw|MI
 n353970049|Saint Michaels Church|43.4572|-83.1866|||Kingston|MI
 n353970324|Saint Roch Church|43.9523|-83.2665|catholic|6253 Main Street|Caseville|MI|48725|(989) 856-4933|https://www.ourladyofperpetualhelpparish.com/
-n353976361|Saint Peters Church|43.6145|-83.4322|lutheran||Unionville|MI
+n353976361|Saint Peters Church|43.6145|-83.4322|lutheran|5129 French Rd|Unionville|MI|48767|(989) 674-2922|http://www.stpeterelca.com
 n353976514|Saint Jude Church|43.5339|-83.5419|||Fairgrove|MI
-n353978374|Sutton Church|43.5536|-83.3497|||Caro|MI
+n353978374|Sutton Church|43.5536|-83.3497||2988 Colwood Rd|Caro|MI|48723|(989) 673-6695|http://www.umc.org
 n353978483|Sunshine Church|43.5978|-83.3133|||Gagetown|MI
 n353979646|First Presbyterian Church of Taymouth|43.2425|-83.8671|presbyterian|F12517 Morseville Road|Birch Run|MI|48415|(989) 624-9473|https://www.taymouthchurch.com/
 n353981590|United Missionary Church|43.1959|-83.0116|||Brown City|MI
+n353982108|Vassar Park Church|43.0000|-83.5741|||Flint|MI
 n353982152|Vassar Church|43.4514|-83.6008|||Vassar|MI
 n353982346|United Brethren Church|43.2270|-83.0183|mennonite||Brown City|MI
-n353984448|West Deerfield Church|43.2187|-83.3287|||Columbiaville|MI
-n353984523|West Forest Church|43.1947|-83.5694|||Otisville|MI
-n353987053|Wisner Church|43.6197|-83.5847|||Akron|MI
+n353984448|West Deerfield Church|43.2187|-83.3287|methodist|383 Otter Lake Rd|Columbiaville|MI|48435|(810) 793-2116|http://www.umc.org
+n353984523|West Forest Church|43.1947|-83.5694|methodist|7292 E Farrand Rd|Otisville|MI|48746|(989) 871-3456|http://www.umc.org
+n353987053|Wisner Church|43.6197|-83.5847|methodist|5375 Vassar Rd|Akron|MI|48701|(989) 691-5277|http://www.wisnerumc.com
 n353988504|Zion Church|43.3875|-83.0058|||Marlette|MI
 n353993292|Church of God|43.6600|-83.9344|pentecostal||Bay City|MI
-n353994997|West Vienna Church|43.1628|-83.7916|||Clio|MI
+n353994997|West Vienna Church|43.1628|-83.7916|methodist|5485 W Wilson Rd|Clio|MI|48420|(810) 686-7480|http://www.westviennaumc.com/
 n354025168|Standish Baptist Church|43.9825|-83.9634|baptist||Standish|MI
 n354042277|Victory Life Worship Center|43.5892|-83.9014|||Bay City|MI
 n354042281|Riverwalk Baptist Church|43.6189|-83.8858|baptist||Bay City|MI
-n354042285|North Euclid Church of God|43.6428|-83.9133|pentecostal||Bay City|MI
-n354042289|Cornerstone Baptist Church|43.6311|-83.9133|baptist||Bay City|MI
+n354042285|North Euclid Church of God|43.6428|-83.9133|pentecostal||Bay City|MI||(989) 684-9751
+n354042289|Cornerstone Baptist Church|43.6311|-83.9133|baptist|3687 N Euclid Ave|Bay City|MI|48706|(989) 686-9796|https://www.cbc-mi.com
 n354042301|Christian Life Center Ministries|43.5757|-83.8944|||Bay City|MI
-n354042379|Family of Christ Fellowship|43.6117|-83.8989|||Bay City|MI
-n354042396|Community of Christ|43.6025|-83.9217|||Bay City|MI
+n354042379|Family of Christ Fellowship|43.6117|-83.8989|catholic|1001 N Linn St|Bay City|MI|48706|(518) 369-5588|http://www.wcbohio.com/
+n354042396|Community of Christ|43.6025|-83.9217||3301 E Midland Rd|Bay City|MI|48706|(816) 833-1000|http://www.cofchrist.org
 n354042399|New Hope Baptist Church|43.6017|-83.9197|baptist||Bay City|MI
-n354042405|Peoples Baptist Church|43.6017|-83.9128|baptist||Bay City|MI
-n354042410|Wesleyan Church|43.6097|-83.9092|methodist||Bay City|MI
+n354042405|Peoples Baptist Church|43.6017|-83.9128|baptist|701 W Midland St|Bay City|MI|48706|(989) 684-7276|http://peoplesbaptistchurchbaycity.com/
+n354042410|Wesleyan Church|43.6097|-83.9092|methodist|506 W North Union St|Bay City|MI|48706|(989) 684-9387|http://www.baycitywesleyan.org
 n354042416|Christ United Methodist Church|43.6169|-83.9336|methodist||Bay City|MI
-n354042423|Seventh-Day Adventist Church|43.6192|-83.9339|adventist||Bay City|MI
-n354042451|First Pentecostal Church|43.6097|-83.9347|pentecostal||Bay City|MI
-n354042457|New Life Missionary Church|43.5928|-83.9283|||Bay City|MI
+n354042423|Seventh-Day Adventist Church|43.6192|-83.9339|adventist|4165 S 2 Mile Rd|Bay City|MI|48706|(989) 686-7440|https://baycitymi.adventistchurch.org
+n354042451|First Pentecostal Church|43.6097|-83.9347|pentecostal|2884 E North Union Rd|Bay City|MI|48706|(989) 686-6070|http://lifesjustbegun.org
+n354042457|New Life Missionary Church|43.5928|-83.9283|||Bay City|MI||(989) 686-5777|http://baycitynewlife.org/
 n354042462|Bay City River of Life Church|43.6022|-83.9550|||Bay City|MI
 n354048091|Grace Episcopal Church|43.9833|-83.9572|episcopal||Standish|MI
 n354048100|Light of Christ Lutheran Church|43.9667|-83.9606|lutheran||Standish|MI
-n354048105|Resurrection of the Lord Catholic Church|43.9825|-83.9661|catholic||Standish|MI
-n354048196|Standish Free Methodist Church|43.9883|-83.9586|methodist||Standish|MI
-n354048199|Standish Sold Rock Assembly Church|43.9828|-83.9425|||Standish|MI
-n354048204|Holy Cross Lutheran Church|43.9822|-83.9472|lutheran||Standish|MI
-n354048207|Community United Methodist Church|43.9811|-83.9581|methodist||Standish|MI
-n354048211|Faith Baptist Church|43.9836|-83.9872|baptist||Standish|MI
+n354048105|Resurrection of the Lord Catholic Church|43.9825|-83.9661|catholic|423 W Cedar St|Standish|MI|48658|(989) 846-9565|http://www.arenaccatholic.com
+n354048196|Standish Free Methodist Church|43.9883|-83.9586|methodist|495 N Forest St|Standish|MI|48658|(989) 846-9243
+n354048199|Standish Sold Rock Assembly Church|43.9828|-83.9425|pentecostal|3410 Pine River Rd|Standish|MI|48658|(989) 846-9734|http://www.faithalivestandish.com/
+n354048204|Holy Cross Lutheran Church|43.9822|-83.9472|lutheran|910 E Cedar St|Standish|MI|48658|(989) 846-4677
+n354048207|Community United Methodist Church|43.9811|-83.9581|methodist|201 S Forest St|Standish|MI|48658|(989) 846-6277|https://beaconoflightumc.churchtrac.com/give
+n354048211|Faith Baptist Church|43.9836|-83.9872|baptist|4544 M-61|Standish|MI|48658|(989) 846-6031|http://www.fbcstandish.com
 n4446678065|Faith Lutheran Church|43.6247|-83.9305|lutheran|3033 Wilder Road|Bay City|MI|48706|(989) 684-3430|http://www.faithabycity.org
-n4791949374|Colling Church of the Nazarene|43.6127|-83.4120|nazarene||Unionville|MI||||Su 11:00
-n5255802179|St Paul Lutheran Church|43.6505|-83.4667|lutheran|6356 Center Street|Unionville|MI|48767
-n5376105144|North Branch Wesleyan Church|43.2273|-83.2290|methodist||North Branch|MI
-n5413691344|Elba United Methodist Church|43.0376|-83.4404|methodist||Davison|MI
-n574278013|First Presbyterian Church|43.5977|-83.8822|presbyterian||Bay City|MI
+n4791949374|Colling Church of the Nazarene|43.6127|-83.4120|nazarene||Unionville|MI|48767|(989) 672-1036|http://www.collingnazarene.com/|Su 11:00
+n5255802179|St Paul Lutheran Church|43.6505|-83.4667|lutheran|6356 Center Street|Unionville|MI|48767|(989) 674-8681
+n5376105144|North Branch Wesleyan Church|43.2273|-83.2290|methodist|3164 N Branch Rd|North Branch|MI|48461|(810) 688-2380|http://www.nbwesleyan.org/
+n5413691344|Elba United Methodist Church|43.0376|-83.4404|methodist|154 S Elba Rd|Davison|MI|48446|(810) 664-5780|http://umc.org
+n574278013|First Presbyterian Church|43.5977|-83.8822|presbyterian|805 Center Ave|Bay City|MI|48708|(989) 892-1591|http://www.firstpresbaycity.org/
 n574278014|First Congregational United Church Of Christ|43.5964|-83.8813|ucc||Bay City|MI
 n574278868|Greater Bible Way Temple of The Apostolic Faith|43.5930|-83.8854|pentecostal||Bay City|MI
 n574279395|CornerStone Connection Congregation|43.5941|-83.8847|||Bay City|MI
-n574280430|Trinity Episcopal Church|43.5977|-83.8803|episcopal||Bay City|MI
-n574280712|Immanuel Lutheran Church|43.5924|-83.8771|lutheran||Bay City|MI
-n574280859|St. James Catholic Church|43.5892|-83.8843|catholic||Bay City|MI
-n574280923|St. George Byzantine Catholic Church|43.5904|-83.8822|catholic||Bay City|MI
-n669194243|St. Stephen's Church|43.4265|-83.9882|catholic||Saginaw|MI
-n671910864|Christ the Good Shepherd|43.4420|-83.9686|catholic||Saginaw|MI
-n672061091|Holy Family Church|43.4166|-83.9498|catholic||Saginaw|MI
+n574280430|Trinity Episcopal Church|43.5977|-83.8803|episcopal|815 N Grant St|Bay City|MI|48708|(989) 892-5813|http://www.trinityepiscopalbaycity.org/
+n574280712|Immanuel Lutheran Church|43.5924|-83.8771|lutheran|300 N Sheridan St|Bay City|MI|48708|(989) 893-4088|http://immanuelbaycity.com/
+n574280859|St. James Catholic Church|43.5892|-83.8843|catholic|710 Columbus Ave|Bay City|MI|48708|(989) 893-4693|http://allsaintsparishbaycity.org/
+n574280923|St. George Byzantine Catholic Church|43.5904|-83.8822|catholic|204 N Van Buren St|Bay City|MI|48708|(989) 892-0763|http://www.parma.org/
+n669194243|St. Stephen's Church|43.4265|-83.9882|catholic|1310 Malzahn St|Saginaw|MI|48602|(989) 799-2334|http://stdominicsaginaw.org/
+n671910864|Christ the Good Shepherd|43.4420|-83.9686|catholic|2445 N Charles St|Saginaw|MI|48602|(989) 793-0618|https://www.saginawctgs.org/
+n672061091|Holy Family Church|43.4166|-83.9498|catholic|1525 S Washington Ave|Saginaw|MI|48601|(989) 755-8020|https://holyfamilysaginaw.org
 n6724070502|Spirit of Promise Ministries|43.1775|-83.8933|nondenom|125 North Saginaw Street|Montrose|MI|48457|(810) 639-2745|https://spiritofpromise.net/
 n6724070503|Lamb of God Fellowship|43.1796|-83.8923|nondenom|214 North Saginaw Street|Montrose|MI|48457|(810) 639-5111|http://logf.org/
-n673031048|Bethlehem Lutheran Church (LCMS)|43.4443|-83.9527|lutheran||Saginaw|MI
+n673031048|Bethlehem Lutheran Church (LCMS)|43.4443|-83.9527|lutheran|808 Weiss St|Saginaw|MI|48602|(989) 755-1144|http://www.bethlehemsaginaw.org/
 n673054701|Saint Andrew's Church|43.4206|-83.9591|catholic||Saginaw|MI
-n673055012|St. John's Episcopal Church|43.4183|-83.9638|episcopal||Saginaw|MI
+n673055012|St. John's Episcopal Church|43.4183|-83.9638|episcopal|123 N Michigan Ave|Saginaw|MI|48602|(989) 793-9575|http://www.stjohns-saginaw.org/
 n673055481|Holy Cross Lutheran Church|43.4187|-83.9654|lutheran||Saginaw|MI
-n673058310|First Presbyterian Church|43.4187|-83.9665|presbyterian||Saginaw|MI
-n678829846|Zion Lutheran Church|43.5817|-83.9113|lutheran||Bay City|MI
-n7434470705|Beacon of Hope Church|43.3994|-83.9945|||Saginaw|MI
-n7951630506|St. Elizabeth Catholic Church|43.3269|-83.0917|catholic|6699 West Marlette Road|Marlette|MI|48453
-n9067200637|St Michael's Catholic Church in Holy Trinity Parish|43.8559|-83.9580|catholic|225 South Jennings Street|Pinconning|MI|48650
-r14347208|First Presbyterian Church|43.0134|-83.6890|presbyterian||Flint|MI
-r16363146|St. John Vianney Catholic Church|43.0201|-83.7218|catholic|2415 Bagley Street|Flint|MI|48504
-w1030195101|St. Agatha's Catholic Church|43.6559|-83.2478|catholic||Gagetown|MI
-w1034892596|River's Edge Church|43.9392|-83.2728|||Caseville|MI
-w1034892603|Calvary Baptist Church|43.9396|-83.2713|baptist||Caseville|MI
+n673058310|First Presbyterian Church|43.4187|-83.9665|presbyterian|121 S Harrison St|Saginaw|MI|48602|(989) 793-9890|http://www.firstchurchsaginaw.org/
+n678829846|Zion Lutheran Church|43.5817|-83.9113|lutheran|510 W Ivy Ave|Bay City|MI|48706|(989) 894-2611|http://www.zionbaycity.org/
+n7434470705|Beacon of Hope Church|43.3994|-83.9945||2109 W Michigan Ave|Saginaw|MI|48638|(989) 790-8088
+n7951630506|St. Elizabeth Catholic Church|43.3269|-83.0917|catholic|6699 West Marlette Road|Marlette|MI|48453|(989) 635-7581
+n9067200637|St Michael's Catholic Church in Holy Trinity Parish|43.8559|-83.9580|catholic|225 South Jennings Street|Pinconning|MI|48650|(989) 879-2141|http://www.stmichaelpinconning.org
+o100616043486566|St Johns Episcopal Church|43.2128|-83.4567|episcopal|5811 Forest Ave|Otter Lake|MI|48464|(810) 793-2640
+o100703942456574|Palestine Baptist Church|43.0984|-83.1531|baptist|2051 School St|Attica|MI|48412
+o100867038533332|Millington Baptist Church|43.2797|-83.5288|baptist|4727 Center St|Millington|MI|48746|(989) 871-3199|http://millingtonbaptist.com/
+o101223352952645|Faith Baptist Temple|43.0885|-83.6915|baptist|1073 Grand Blvd E|Flint|MI|48505|(810) 787-9136|http://www.churchfinder.com/churches/tx/flint/...faith...baptist-church
+o101270590227044|New Hope Ministries|43.4334|-83.9204|baptist|1721 Tuscola St|Saginaw|MI|48601|(989) 753-7600
+o102876893636879|Triumph Church - Flint Campus|43.0347|-83.6682||1657 Broadway Blvd|Flint|MI|48506|(313) 386-8044|http://www.Triumphch.org/
+o10455225434537|Faith Lutheran Church|43.3623|-83.8870|lutheran|4241 Williamson Rd|Bridgeport|MI|48722|(989) 777-2600|http://www.Faithlutheranbridgeport.org/
+o105283784789502|First Apostolic Church|43.0556|-83.0736|pentecostal|859 N Van Dyke Rd|Imlay City|MI|48444|(810) 423-6617|http://firstapostolichome.com/
+o105573127050199|Saginaw Valley United Pentecostal Church|43.3096|-83.8944|pentecostal|7877 Bell Rd|Birch Run|MI|48415|(989) 777-8700|http://www.svupc.com/
+o105687249704741|First Baptist Church|43.4947|-83.4095|baptist|1535 W Gilford Rd|Caro|MI|48723|(989) 673-3545|http://www.carofirstbaptist.org
+o105883044655180|Spiritual Episcopal Church|43.1022|-83.7110|episcopal|6577 Garden Dr|Mt Morris|MI|48458|(810) 686-9350|http://flintspiritual.com/
+o106014623651894|Greater Word Of God Ministries|43.0672|-83.7124||606 W Home Ave|Flint|MI|48505|(810) 394-0173|http://jtsocailmedia.com
+o106019770594866|Greater Williams Temple|43.4170|-83.9413||608 E Remington St|Saginaw|MI|48601|(989) 755-5291|http://www.yellowpages.net
+o106249770790338|Freedom Church East|43.4231|-83.9144|pentecostal|625 S 17th St|Saginaw|MI|48601|(989) 754-1689|https://www.yourfreedomchurch.org/
+o106955373789759|Colwood Church|43.5273|-83.3481||1840 Colwood Rd|Caro|MI|48723|(989) 673-3274|http://www.colwood.org/
+o107595378962957|Kingdom Living Church|43.0036|-83.7272||1013 Hughes Ave|Flint|MI|48503|(810) 584-0432|http://www.kingdomlivingchurch.info/
+o109455997107297|Kiesel Road Church of Christ|43.6148|-83.9276|churchofchrist|3200 Kiesel Rd|Bay City|MI|48706|(989) 402-1060|http://churches-of-christ.net/usa/mi_churches.html
+o109739947493631|Juddville United Methodist Church|43.0584|-83.9877|methodist|3907 N Durand Rd|Corunna|MI|48817|(810) 638-7498|http://www.umc.org/
+o110600643079829|Joy Tabernacle|43.0387|-83.7163||2505 N Chevrolet Ave|Flint|MI|48504|(810) 234-8790|https://www.chamberofcommerce.com/flint-mi/11809849-joy-tabernacle
+o110938524909090|Apostolic Life Church Bay City|43.6019|-83.9197|pentecostal|3360 E Midland Rd|Bay City|MI|48706|(989) 893-8301|http://www.ExploreALC.com/
+o111570713676380|Grace Church Of God In Chirst|43.4330|-83.9210|pentecostal|1714 Tuscola St|Saginaw|MI|48601|(989) 401-1488
+o111952661903282|Resurrection Reformed Church|43.0160|-83.7813|reformed|5225 Calkins Rd|Flint|MI|48532|(810) 732-4150
+o112564516012355|Glory House International Ministries|43.4601|-83.9588|nondenom|3660 Hermansau St|Saginaw|MI|48603|(989) 752-4769|http://ghiministries.com/
+o112696224085665|Mt. Olive Lutheran Church|43.6172|-83.8896|lutheran|602 Sidney St|Bay City|MI|48706|(989) 684-0484|https://www.mtolivelutheranbc.org/
+o112724738877772|Lapeer Seventh-day Adventist Church|43.0291|-83.3220|adventist|986 Turrill Rd|Lapeer|MI|48446|(810) 664-2060|https://www.lapeeradventist.org/
+o113188096198800|New Jerusalem Baptist Church|43.4267|-83.9135|baptist|420 S 17th St|Saginaw|MI|48601|(989) 753-1383|https://www.ttm.com
+o113319520209655|Greater Zion Missionary Baptist|43.0437|-83.7006|baptist|314 E McClellan St|Flint|MI|48505|(810) 785-5626
+o113684811101921|Rock Missionary Baptist Church|43.0890|-83.7086|baptist|1388 Louis Ave|Mt Morris Twp|MI|48505|(810) 787-8884|https://rock-missionary-baptist-church.hub.biz/
+o113911829412729|Agape Baptist Church - Flint, Michigan|43.0848|-83.7363|baptist|5353 Clio Rd|Flint|MI|48504|(810) 785-8091
+o114554700344528|Dexter Street Gospel Chapel|43.0348|-83.6408||3617 Dale Ave|Flint|MI|48506|(810) 742-3264
+o11467925408048|Grace Emmanuel Baptist Church|43.0093|-83.6435|baptist|3502 Lapeer Rd|Flint|MI|48503|(810) 743-3900|https://www.eventbrite.com/e/naked-and-unashamed-seminar-the-black-experience-tickets-1809744718169
+o114859257840083|Holy Trinity Missionary Baptist|43.0450|-83.7044|baptist|3208 Martin Luther King Ave|Flint|MI|48505|(810) 789-3310
+o115334695149743|Flint Driven Church|43.0008|-83.7263||2901 Brown St|Flint|MI|48503|(810) 869-0148
+o115387981144488|Immanuel Lutheran Church|43.7257|-83.4406|lutheran|800 E Bay St|Sebewaing|MI|48759|(989) 883-3050|http://www.ilcmi.org/
+o115989698211610|New Beginnings Church|43.5923|-83.8830||252 N Jackson St|Bay City|MI|48708|(989) 895-5280|http://newbeginningschurch.com/
+o116024041975874|Bethel Lutheran Church|43.5865|-83.8375|lutheran|749 N Pine Rd|Bay City|MI|48708|(989) 892-4252|http://bethellutheranbc.org/preschool/
+o116188885669577|Ministry of The Word At Unionville|43.6551|-83.4641||2926 Church St|Unionville|MI|48767|(989) 674-2632|http://www.ministryoftheword.net
+o116543828331857|Messiah Evangelical Lutheran Church|43.5973|-83.9006|lutheran|501 S Catherine St|Bay City|MI|48706|(989) 893-4444|http://www.messiahlutheranbc.com/
+o116992482087481|Outreach Church|43.0700|-83.6261||4271 Crosby Rd|Flint|MI|48506|(810) 736-5836|https://youtube.com/@outreachchurch-flint
+o117881794792762|Holy Hill Church Of God In Christ|43.0336|-83.6235|pentecostal|4323 Davison Rd|Burton|MI|48509|(810) 787-0711|http://hollyhillsbiblechurch.org/
+o118032696530188|Jachin Baptist Church|43.0403|-83.6457|baptist|2715 N Averill Ave|Flint|MI|48506|(810) 391-2296|https://jachinbaptistchurch.com
+o118526368897057|Hope Community Church|43.3429|-83.7377|nondenom|511 N Main St|Frankenmuth|MI|48734|(989) 652-8188|http://www.hopefrankenmuth.org/
+o119633136971669|St Alban's Episcopal Church|43.6015|-83.9059|episcopal|105 S Erie St|Bay City|MI|48706|(989) 892-4135|http://www.stalbans-baycity.org/
+o120130850953424|Calvary Chapel Fellowship|43.3442|-83.6453|nondenom|7501 Frankenmuth Rd|Vassar|MI|48768|(989) 297-0090|http://ccfvassar.com/
+o120835589491480|Point of Grace Ministries of Davison|43.0223|-83.5551||1086 N Irish Rd|Davison|MI|48423||http://pointofgrace.us
+o120883764575157|Bethel United Methodist Church|43.0284|-83.7307|methodist|1309 N Ballenger Hwy|Flint|MI|48504|(810) 407-6642|https://www.flintbethelumc.org/
+o121162251662802|St. Francis of Assisi Catholic Church|43.3888|-83.9492|catholic|3680 S Washington Rd|Saginaw|MI|48601|(989) 752-1971|https://stfrancissaginaw.org/
+o121221351079395|Save by Grace Ministries|43.0713|-83.7332||6602 Clio Rd|Flint|MI|48504|(810) 787-2470|http://www.savedbygracecm.com/
+o121532419016217|Lapeer Church of Christ|43.0738|-83.3158|churchofchrist|1680 N Lapeer Rd|Lapeer|MI|48446|(810) 664-1611|http://www.lapeercoc.com/
+o121730798401231|Father Son and Holy Spirit|43.0438|-83.6463||3233 Thom St|Flint|MI|48506|(810) 736-1860
+o122691723508084|New Testament Bethel Church|43.6165|-83.8780||1215 Leng St|Bay City|MI|48706
+o122835682886213|Faith Bible Baptist Church|43.0054|-83.4307|baptist|5388 Lippincott Rd|Lapeer|MI|48446|(810) 836-2539|http://www.fbbclapeer.com/
+o123224152631575|Transform Church Michigan|43.1220|-83.6946||12055 Saginaw St|Mt Morris|MI|48458|(810) 275-0406
+o123330979859917|Echoes of Faith Family Church|43.0372|-83.6725||1502 Jane Ave|Flint|MI|48506|(810) 238-0160|https://www.faithstreet.com/church/echoes-of-faith-flint-mi/giving
+o123789205922810|Crossroads Baptist Church|43.0513|-83.0750|baptist|6835 Weyer Rd|Imlay City|MI|48444|(810) 417-0265|http://cbcimlay.org/index.html
+o124218853667679|The Connexion Church|43.4705|-83.9763||4355 Bay Rd|Saginaw|MI|48603|(989) 401-9655|http://maketheconnexion.net
+o124713063496096|The Rising Christian Church|43.1892|-83.3314||473 W Barnes Lake Rd|Columbiaville|MI|48421|(810) 358-0108|http://www.therisingchristianchurch.com
+o12486786104907|St. Anne Church -Prince of Peace Parish|43.7384|-83.9643|catholic|315 W Center St|Linwood|MI|48634|(989) 697-4443|https://princeofpeaceparish.net/
+o124981484862917|Christ Lutheran Church|43.2467|-83.7922|lutheran|8101 Poellet St|Birch Run|MI|48415|(989) 624-9378|http://christlutheranbirchrun.com/
+o125348347314711|Resurrection Life Ministries Church|43.4052|-83.9358||2320 Sheridan Ave|Saginaw|MI|48601|(989) 754-9466
+o125439150701737|Vassar Baptist Church|43.3608|-83.6012|baptist|5880 Frankenmuth Rd|Vassar|MI|48768|(989) 823-8133|http://www.vassarbaptistchurch.org/
+o12630501612841|Emerge Church|43.0316|-83.7619||2101 Mill Rd|Flint|MI|48532|(810) 515-4137|http://www.echurch.us/
+o126759639920989|Riverdale Baptist Church|43.0155|-83.7788|baptist|5151 Calkins Rd|Flint|MI|48532|(810) 732-5151|https://rbcflint.org/
+o126893193274052|Cornerstone Community Church|43.0797|-83.8125|nondenom|5182 N Elms Rd|Flushing|MI|48433|(810) 659-7373|http://cornerstoneflushing.org/
+o127573508017821|New Life In Christ LCMS|43.2068|-83.2540||6007 Fish Lake Rd|North Branch|MI|48461|(810) 688-2747
+o127686029572127|Cathedral Of Faith Saginaw|43.4357|-83.9529|pentecostal||Saginaw|MI||(810) 955-4495
+o127747510890576|Word of Life Christian Church|43.8954|-83.9666||5481 N Huron Rd|Pinconning|MI|48650|(989) 879-2134|http://wlccpinconning.webs.com/
+o128772117568610|Saginaw Valley Church of the Nazarene|43.4781|-83.9525|nazarene|1815 Tittabawassee Rd|Saginaw|MI|48604|(989) 754-2000|http://www.svcnaz.org
+o128912556598749|Birch Run United Methodist Church|43.2461|-83.7941|methodist|12265 Church St|Birch Run|MI|48415|(989) 624-9340|http://www.birchrunumc.com
+o129115104065563|New Birth Church|43.0040|-83.7380||3918 Blackington Ave|Flint|MI|48532|(810) 424-3237
+o129264671672464|Freedom Temple Church of God in Christ|43.0462|-83.7147|pentecostal|723 W Pasadena Ave|Flint|MI|48504|(810) 787-2720
+o129537711191259|Otisville Church of Christ|43.2082|-83.5204|churchofchrist|13471 N State Rd|Otisville|MI|48463|(810) 631-6717
+o129705835016241|Spirit of Victory Outreach Ministries|43.0073|-83.7278|||Flint|MI
+o129744849676166|Impact Family Church|43.0614|-83.6847||1073 E Pierson Rd|Flint|MI|48505||http://www.impactfamchurch.org/
+o129998239519567|St. Vladimir Catholic Church|43.0464|-83.7504|catholic|3464 Pasadena Ave|Mt Morris Twp|MI|48504|(810) 938-6197
+o130100757202029|Great Lakes Baptist Church|43.5667|-83.4810|baptist|3409 Akron Rd|Akron|MI|48701|(989) 691-5454
+o130378370999420|Good News Assembly of God|43.2980|-83.0789|pentecostal|4011 S Van Dyke Rd|Marlette|MI|48453|(989) 635-3173|http://www.ag.org
+o131419115179927|United Methodist Church North Branch|43.2295|-83.1919|methodist|4165 Huron St|North Branch|MI|48461|(810) 688-2610|https://northbranchumc.org/
+o131547259190476|New Life Tabernacle Ministries|43.0806|-83.6579|pentecostal|5149 N Bray Rd|Genesee Twp|MI|48505|(810) 787-9757
+o131558236655352|Charity United Methodist Church|43.0562|-83.7338|methodist|4601 Clio Rd #1|Flint|MI|48504|(810) 789-2961|http://www.AWGM.us/
+o132439579720754|Shawn Baptist Church|43.0463|-83.6171|baptist|2493 N Genesee Rd|Burton|MI|48509|(810) 715-9113
+o13261301205818|Life Song Church|43.4166|-83.0369||5208 W Sanilac Rd|Snover|MI|48472|(989) 635-2255|http://www.life-song.org/
+o133323131637454|Saints of God Church|43.0625|-83.7108||528 W Pierson Rd|Flint|MI|48505|(810) 785-4690|http://www.saintsofgodchurch.com
+o133584913824081|Flushing Pointe Church-christ|43.0656|-83.8404||755 Chamberlain St|Flushing|MI|48433|(810) 659-8001|http://www.flushingpointecofc.weebly.com
+o13423901433212|Calvary Chapel Bay City|43.6166|-83.8775|nondenom|1301 Leng St|Bay City|MI|48706|(989) 894-2643|http://www.calvarychapelbaycity.com/
+o134845600688613|Refiner's Fire Ministries|43.4913|-83.3956||202 W Burnside St|Caro|MI|48723|(989) 670-4576
+o135220175893230|St Michael Byzantine Catholic Church|43.0401|-83.8141|catholic|2333 Elms Rd|Flushing|MI|48433|(810) 659-4887|http://www.stmichaelbyz.com
+o135968097007096|River of Life Assembly of God|43.3264|-83.6591|pentecostal|8959 Van Cleve Rd|Tuscola Twp|MI|48768|(989) 871-3219|https://www.rolamichigan.com/
+o136235149311024|Cass River Bible Church|43.3497|-83.4575|nondenom|2883 W Snover Rd|Mayville|MI|48744|(989) 280-7779|http://www.cassriverbiblechurch.org/
+o136508398894499|Valley Church Burton|43.0047|-83.6269||4201 Lippincott Blvd|Burton|MI|48519|(810) 742-2522|http://www.valleycb.org/
+o136630624278271|House Of Prayer Evangelistic Ministry|43.4051|-83.9461||2323 S Jefferson Ave|Saginaw|MI|48601|(989) 752-2922|http://www.churchfinder.com/churches/mi/saginaw/house-prayer-church
+o136931194656764|Gospel Temple Baptist Church|43.0577|-83.6923|baptist|735 Wager Ave|Flint|MI|48505|(810) 785-8191
+o137472647142714|House of Prayer Baptist Church|43.4005|-83.9544|baptist|701 Hess Ave|Saginaw|MI|48601|(989) 752-6437
+o137984221811201|Greater True Hope Christian Church|43.0264|-83.7323||2927 Raskob St|Flint|MI|48504|(810) 221-7982
+o138321115400911|Mission of Peace Church|43.1112|-83.6171||7190 N Genesee Rd|Genesee|MI|48437|(810) 407-7017|http://www.missionofpeacechurch.com/
+o139625910053735|Agape God's Love Church|43.0463|-83.6403||3641 Wyoming Ave|Flint|MI|48506|(810) 525-2256
+o139672894567119|Grace Chapel|43.4290|-83.9149||2202 Janes Ave|Saginaw|MI|48601|(989) 755-3212|http://www.directory.mennoniteusa.org/directory/congregationview.aspx
+o139721109395536|Bethel Church|43.0478|-83.6908|episcopal|773 E Gillespie Ave|Flint|MI|48505|(810) 785-7584|http://bethelameflint.org/
+o139759951267206|First Baptist Church of Bay City|43.5935|-83.8234|baptist|1145 W Center Rd|Essexville|MI|48732|(989) 893-3539|http://fbcbc.com/
+o140015373087646|New Life Christian Church|43.0054|-83.1684||4411 Newark Rd|Attica|MI|48412|(810) 724-2702|http://www.newlifechristian.net/
+o141212839908319|No Greater Faith Missionary Baptist Church|43.0722|-83.6910|baptist|778 E Holbrook Ave|Flint|MI|48505|(810) 780-4049
+o142190131206595|Lake Road Missionary Baptist Church|43.2081|-83.6798|baptist|2007 E Lake Rd|Thetford Twp|MI|48420|(810) 686-6230
+o142470368834572|Community Baptist Church|43.0524|-83.4981|baptist|3104 N Oak Rd|Richfield Twp|MI|48423|(810) 653-8797|https://cbcdavison.org/
+o143073014828479|Montrose Global Methodist Church|43.1758|-83.8908|methodist|158 E State St|Montrose|MI|48457|(810) 639-6925|https://youtube.com/@montroseglobalmethodistchurch
+o143922608386638|Shabbona Riverside Church|43.5446|-83.0551||4455 Decker Rd|Evergreen Twp|MI|48426|(810) 672-9929
+o14489221300929|Mayville United Methodist Church|43.3377|-83.3441|methodist|601 E Ohmer Rd|Mayville|MI|48744|(989) 843-6151|http://mayvilleumc.com
+o144993169023471|Victory Tabernacle Pentecostal|43.1761|-83.7120|pentecostal|1497 W Pine St|Vienna Twp|MI|48420|(810) 687-3970|http://www.cliovictorychurch.org
+o145554009579853|Quinn Chapel AME Church|43.0044|-83.6567|methodist|2101 Lippincott Blvd|Flint|MI|48503|(810) 238-5636|http://quinnchapelamechurchflint.org/
+o145560552099379|Acts2 Community Church|43.4253|-83.9884|nondenom|1206 Malzahn St|Saginaw|MI|48602||http://www.acts2c.com/
+o145597027430326|Greater Galilee Baptist Church|43.0555|-83.6873|baptist|4418 Industrial Ave|Flint|MI|48505|(810) 785-8299|http://ggbcmedia3.wix.com/ggbcmedia3
+o14586909705240|West Court Street Church of God|43.0071|-83.7280|pentecostal|2920 W Court St|Flint|MI|48503|(810) 238-2631|http://www.westcourtchurch.org/
+o146682193664235|Eliezer Church of Flint|43.0359|-83.6963||523 E Hamilton Ave|Flint|MI|48505|(810) 239-3221|http://www.theredeemed.net/
+o147193787957546|New Life Church|43.0785|-83.8423|pentecostal|8240 Carpenter Rd|Flushing|MI|48433|(810) 659-7830|http://flushingnewlife.com/
+o147296015136145|Damascus Holy Life Baptist Church|43.0688|-83.6949|baptist|637 E Russell Ave|Flint|MI|48505|(810) 787-1336|https://damascus-holy-life-bapt-church.hub.biz
+o147760811468316|Genesee Road Church of God|43.0719|-83.6164|pentecostal|4344 N Genesee Rd|Flint|MI|48506|(810) 736-8300|http://www.mygrcog.org/
+o14787523765435|Holy Hill Church of God In Christ|43.0582|-83.6904|pentecostal|802 E Baltimore Blvd|Flint|MI|48505|(810) 787-0711|http://holyhill.church/
+o148380808589545|Pineview Mennonite Church|43.3079|-83.5158|mennonite|4415 Swaffer Rd|Vassar|MI|48768|(989) 871-9827|http://www.pineviewmennonite.org/
+o148745886957126|World Outreach Center Davison|43.0420|-83.5585|pentecostal|2275 N Irish Rd|Davison|MI|48423|(810) 653-4470|https://subsplash.com/u/-H8ZBG7/give
+o148992228747334|Eagle's Nest Christian Ministries|43.1216|-83.6304||4181 E Mt Morris Rd|Mt Morris|MI|48458|(810) 640-3400|http://www.eaglesnestchurch.com
+o14934923552932|Flushing Bible Church|43.0630|-83.8558|nondenom|103 E Main St|Flushing|MI|48433|(810) 605-3030|http://www.flushingbiblechurch.com/
+o149550996931704|Michigan Avenue Mennonite Church|43.8302|-83.2654|mennonite|7004 E. Michigan Avenue|Pigeon|MI|48755|(989) 453-2451
+o149787672447703|Promise Eternal Life Church|43.0746|-83.6856||1058 E Bundy Ave|Flint|MI|48505|(810) 715-9533|https://www.youtube.com/channel/UC27_zFb2MF9z0gJFUKTfK7w
+o149913845376510|St Matthew's Anglican Church|43.0548|-83.3110|episcopal|220 W Nepessing St|Lapeer|MI|48446|(810) 667-8910|http://www.stmatthewslapeer.org/
+o150307266757488|Cass City United Methodist Church|43.6153|-83.1750|methodist|5100 N Cemetery Rd|Elkland Twp|MI|48726|(989) 872-3422
+o150319146483410|Place of Worship Church|43.4404|-83.8968|||Saginaw|MI||(989) 372-5801
+o150788301418530|Assembly of God|43.1754|-83.7397|pentecostal|305 New St|Clio|MI|48420|(810) 564-9484
+o151029838914905|First United Church of Christ|43.5827|-83.9058|ucc|1710 S Wenona Ave|Bay City|MI|48706|(989) 894-2430|http://www.ucc.org/
+o151766712222540|Holy Family Catholic Church|43.7061|-83.4543|catholic|8370 Unionville Rd|Sebewaing|MI|48759|(989) 872-3336|http://www.saginaw.org
+o152088529273602|Lewis Temple Church of God|43.3998|-83.9217|pentecostal|3300 Hess Ave|Saginaw|MI|48601|(989) 771-9608|http://www.LewisTempleChurch.org/
+o152368671268188|Church Without Walls Ministries|43.0688|-83.7138||6202 Dupont St|Flint|MI|48505|(810) 238-7000|http://www.churchwithoutwallsflint.org
+o153013241484403|The Salvation Army Flint Citadel|43.0157|-83.6931|salvation|211 W Kearsley St|Flint|MI|48502|(810) 232-2196|https://centralusa.salvationarmy.org/indiana
+o153103531704078|Emmanuel Church Flint|43.0591|-83.5805||6434 Richfield Rd|Flint|MI|48506|(810) 736-6111|https://www.weareemmanuel.life/
+o154081103926529|Clio Church of Christ|43.1758|-83.7398|churchofchrist|219 New St|Clio|MI|48420|(810) 686-2190|http://www.cliochurchofchrist.com
+o154154060921887|Mt. Olive Institutional Missionary Baptist Church|43.4442|-83.9262|baptist|1114 N 6th Ave|Saginaw|MI|48601|(989) 752-8064|http://www.mtoimbc.org/
+o1543420738331|Holy Ghost Church Ministries|43.0496|-83.6903|pentecostal|801 Addison St|Flint|MI|48505|(810) 789-9612|https://johnmorrison.us
+o154876182428141|The Secret Place Tabernacle|43.0062|-83.6789||1701 Harrison St|Flint|MI|48503|(810) 744-1400|https://www.chamberofcommerce.com/flint-mi/39945157-secret-place...
+o155318228265564|Emanuel Lutheran Church|43.0316|-83.8079|lutheran|6380 Beecher Rd|Flint|MI|48532|(810) 230-9313|http://www.emanuelflint.com/
+o157159001645501|Riverwalk Community Church|43.6188|-83.8853|nondenom|706 Joseph St|Bay City|MI|48706|(989) 894-1189|http://www.riverwalkcommunitychurch.org/
+o157302883585702|St Frances X Cabrini|43.3766|-83.5836|catholic|334 Division St|Vassar|MI|48768|(989) 823-2911|https://stfrancescabrinivassar.org/
+o157312236360070|Mt. Morris Community Church|43.1122|-83.6378|nondenom|7245 N Center Rd|Mt Morris|MI|48458|(810) 640-1770|http://mmccchurch.org/
+o157453260249345|Good Shepherd Lutheran Church|43.6006|-83.1638|lutheran|6820 Main St|Cass City|MI|48726|(989) 872-2770|http://goodshepherdcasscity.com/
+o157475989444847|Bible Truth Baptist Church - Marlette Church|43.2825|-83.0798|baptist|8445 S Van Dyke Rd|Burnside Twp|MI|48453|(864) 386-9718
+o158796992474119|Church of Christ North Central|43.0346|-83.6944|churchofchrist|2001 N Saginaw St|Flint|MI|48505|(810) 341-1700
+o158932060692414|Tuscola Community Church|43.3283|-83.6573|nondenom|8956 Church Dr|Vassar|MI|48768|(989) 871-3788|http://www.242community.com
+o159081977362922|Greater New Jerusalem Church of God in Christ|43.0383|-83.7412|pentecostal|3401 Emerson St|Flint|MI|48504|(734) 516-9791
+o159341117987350|Church of Christ|43.4618|-83.3863|churchofchrist|1690 Mertz Rd|Indianfields Twp|MI|48723|(517) 263-2912|http://carochurchofchrist.homestead.com/
+o160022591793591|Spiral|43.0577|-83.3377||2062 W Oregon St|Mayfield Twp|MI|48446|(810) 908-0402
+o160601328682478|Bible Baptist Church|43.8554|-83.9686|baptist|300 Arthur St|Pinconning|MI|48650|(989) 879-4165
+o161244795463907|Rosehill Missionary Baptist Church|43.4162|-83.9204|baptist|2403 E Remington St|Saginaw|MI|48601|(989) 755-1061
+o161262473825347|Crossway Christian Church|43.5859|-83.9112||603 W Pearl St|Bay City|MI|48706|(989) 684-7960|http://livethecross.org/
+o161968791590424|New Covenant Christian Center|43.4053|-83.8984||2395 S Outer Dr|Saginaw|MI|48601|(989) 752-8485|http://www.impactcenternccc.org/
+o162890612380497|Essexville Community Church|43.6136|-83.8403|nondenom|1001 Main St|Essexville|MI|48732|(989) 892-9892|http://www.essexvillecommunitychurch.org/
+o16329791596563|Due Season Family Life Center|43.0723|-83.7084||309 W Holbrook Ave|Flint|MI|48505||http://dueseason.org
+o163331396070011|Gospelway Fellowship|43.1277|-83.6924||1060 Harriet St|Genesee Twp|MI|48458|(810) 686-4500
+o164173367735961|Reaching the World Ministries International|43.0734|-83.7041||6815 Verdun St|Flint|MI|48505|(810) 407-8658|http://RTWMI.ORG/
+o165047601047695|Mt. Zion Missionary Baptist Church|43.0351|-83.7046|baptist|2109 Martin Luther King Ave|Flint|MI|48503|(810) 235-2515|http://WWW.MTZIONMBC.COM/
+o165198710503766|Saint Paul Lutheran Church|43.0259|-83.0711|lutheran|200 N Cedar St|Imlay City|MI|48444|(810) 724-1200|https://httpswwwstpaulslutheranic.org/contact
+o165217287637302|Mt. Zion Catholic Community|43.1232|-83.8495|catholic|8228 N McKinley Rd|Flushing|MI|48433|(810) 639-7175|http://www.youthtoyouthcatholic.com
+o165701380119915|The Redeemed Christian Church of God. Grace Sanctuary, Saginaw, Michigan|43.3943|-83.9579|pentecostal|3303 Bundy St|Saginaw|MI|48601|(810) 882-7519
+o165926350466469|Mt Pisgah|43.1009|-83.7342|baptist|6415 N Clio Rd|Mt Morris|MI|48458|(810) 687-2437|https://mount-pisgah-mi-5.hub.biz
+o166020791448921|St Luke Church|43.4333|-83.9281||1121 Tuscola St|Saginaw|MI|48607|(989) 755-0351|https://st-luke-cme-church-mi.hub.biz
+o166333577592403|Spnl Eby-Brown Company|43.6494|-83.9186||3125 Sherwood Ln|Bay City|MI|48706|(989) 684-1124|http://eby-brown.com
+o166800330718550|Mt Zion Church of God|43.4039|-83.9041|pentecostal|4421 Morris St|Saginaw|MI|48601|(989) 755-9051
+o167270209270581|Freedom In The Truth Ministries|43.1776|-83.7361||172 W Vienna Rd|Clio|MI|48420|(810) 836-5051
+o167354059054362|Evangelical Wesleyan Church|43.0983|-83.1517|methodist|2187 Vincent St|Attica|MI|48412|(810) 724-6925
+o16814269813533|Freedom Full Gospel Baptist|43.3892|-83.9317|pentecostal|2259 Williamson Rd|Saginaw|MI|48601|(989) 777-5240
+o168680174782842|Pentecostal Temple Apostolic|43.0397|-83.6682|pentecostal|1658 Delaware Ave|Flint|MI|48506|(810) 789-3407
+o16995050569715|Christian Assembly Church|43.6028|-83.9020|pentecostal|401 E Vermont St|Bay City|MI|48706|(989) 893-6010
+o170494386799135|St Joseph Parish|43.4422|-83.9266|catholic|936 N 6th Ave|Saginaw|MI|48601|(989) 755-7561|http://stjosephsaginaw.org/
+o170594808206019|Our Risen Lord Lutheran Church|43.0096|-83.6328|lutheran|4040 Lapeer Rd|Burton|MI|48509|(810) 742-3780|https://llcraftingboutique.square.site/shop/our-risen-lord-lutheran-church/4H7RCCWYNOXDYJCTCRI5VUJB
+o171103714552550|Victorious Believers Ministries|43.4231|-83.8926||624 S Outer Dr|Saginaw|MI|48601|(989) 755-7692|http://www.victoriousbelievers.com/
+o171222731541171|Mount Nebo Missionary Baptist Church|43.1279|-83.5788|baptist|8266 N Vassar Rd|Mt Morris|MI|48458|(810) 640-1400|http://mtnebohiddenite.com
+o171614713880453|Antioch Missionary Baptist Church|43.0543|-83.6850|baptist|1083 E Stewart Ave|Flint|MI|48505|(810) 789-2931|http://gcsdsecurityinministry.org
+o171803367998955|Richfield Church of the Nazarene|43.1198|-83.5594|nazarene|7524 E Mt Morris Rd|Otisville|MI|48463|(810) 653-6218
+o171880589425034|Montrose Wesleyan Church|43.1752|-83.9018|methodist|341 W State St|Montrose|MI|48457|(810) 639-6476|https://secure.wesleyan.org/district/great-lakes/churches
+o171923292531867|Richfield Reaching|43.0922|-83.5148||10090 E Coldwater Rd|Davison|MI|48423|(248) 417-1196|http://Richfieldisreaching.org/
+o17207646638724|St James Memorial Church of God In Christ|43.0749|-83.7311|pentecostal|2229 W Carpenter Rd|Flint|MI|48505|(810) 787-7752
+o172360358869523|Atherton United Methodist Church|43.0037|-83.6329|methodist|4010 Lippincott Blvd|Burton|MI|48519|(810) 742-5644|http://open-door-church.com/
+o1724500684709|Christ Lutheran Church|43.4518|-83.6995|lutheran|1928 S Reese Rd|Blumfield Twp|MI|48757|(989) 868-3281|https://www.clcreese.com/
+o174058342285422|Lapeer Free Methodist Church|43.0715|-83.3085|methodist|1621 N Saginaw St|Lapeer|MI|48446|(810) 664-3393|http://www.lapeerfm.org/
+o17434029573351|Gethsamene Missionary Baptist Church|43.6009|-83.8714|baptist|1200 N Johnson St|Bay City|MI|48708|(989) 893-3743|http://www.GMBCBAYCITY.com/
+o174450365759385|Messiah Missionary Baptist Church|43.3839|-83.9230|baptist|2615 Williamson Rd|Saginaw|MI|48601|(989) 777-2636|http://www.messiahsag.org/
+o174805425128326|Mt Hermon Baptist Church|43.5917|-83.8841|baptist|244 N Monroe St|Bay City|MI|48708|(989) 894-5199|http://gcsdsecurityinministry.org
+o174842968191838|Redeemer Lutheran Church|43.4048|-83.9134|lutheran|3827 Lamson St|Saginaw|MI|48601|(989) 753-2963
+o174923793129419|Amazing Grace Evangelistic Ministries Full Gospel Church|43.0890|-83.7221|pentecostal|5511 Mendelberger Dr|Flint|MI|48505|(810) 789-5005|http://www.gladtidingscogicflint.org/
+o175121943359312|Recovery Chapel & Activity Center|43.0109|-83.6935||718 Oak St|Flint|MI|48503|(810) 233-8810
+o175223376363442|Trinity Evangelical Lutheran Church|43.5690|-83.8936|lutheran|1010 33rd St|Bay City|MI|48708|(989) 892-5435|http://trinitybaycity.org/
+o175538206366397|River of Life Worship Center|43.0645|-83.6349||4090 N Center Rd|Flint|MI|48506|(810) 715-9662
+o176117063873393|Center of Attraction|43.3774|-83.9358||4375 S Washington Rd|Saginaw|MI|48601|(989) 777-1660|http://www.centerofattraction.org/
+o176281654753940|Fostoria United Methodist Church|43.2575|-83.3712|methodist|9115 Fostoria Rd|Watertown Twp|MI|48435|(989) 795-2389
+o178066639231119|Tabernacle of Praise|43.2812|-83.5009|pentecostal|4009 E Millington Rd|Millington|MI|48746|(989) 284-3903
+o179080608670656|St Francis de Sales Church|43.3656|-83.8934|catholic|3945 Williamson Rd|Saginaw|MI|48601|(989) 777-2091|http://www.stfrancisdesales-saginaw.org/
+o17928316353358|True Vine Baptist Church|43.4290|-83.9063|baptist|2930 Janes Ave|Buena Vista Twp|MI|48601|(989) 752-0751|https://true-vine-baptist-church-mi.hub.biz/
+o179300899409300|Bad Axe Church of the Nazarene|43.8028|-83.0412|nazarene|1200 S Thomas Rd|Colfax Twp|MI|48413|(517) 276-1161|http://www.nazarene.org/
+o179469225800536|Vertical Life Church|43.1734|-83.7348||500 S Mill St Ste 3|Clio|MI|48420|(810) 640-5906|https://youtube.com/@vertical.life.church
+o179872584690440|Trinity St James Lutheran Church|43.5223|-83.7734|lutheran|119 E Munger Rd|Munger|MI|48747|(989) 659-2506|https://www.tsjmunger.com/
+o179895444575222|Flint First Wesleyan Church|43.0342|-83.6374|methodist|3825 Davison Rd|Flint|MI|48506|(810) 742-8450|http://www.flintfirst.org/
+o180520795260315|House of Prayer Missionary Church|43.0743|-83.7264||1851 W Carpenter Rd|Flint|MI|48505|(810) 787-3931|http://www.houseofprayermbc.org/
+o182349672286877|St. Boniface Catholic Church (All Saints Parish)|43.5944|-83.8761|catholic|510 N Lincoln St|Bay City|MI|48708|(989) 893-1775|http://allsaintsparishbaycity.org
+o182542316355478|Colonial Hills Baptist Church|43.1185|-83.7881|baptist|5375 W Mount Morris Rd|Mt Morris|MI|48458|(810) 687-1570|http://www.chbc.thischurch.org
+o182832624828661|Christian Faith Union Church|43.1729|-83.8711||9453 Vienna Rd|Montrose|MI|48457|(810) 639-2300
+o183199605390013|Guiding Light Church of God In Christ|43.0820|-83.7059|pentecostal|G5230 Detroit St|Flint|MI|48505|(810) 789-4977|http://netministries.org/see/churches/ch29330
+o183400068636956|Lapeer Community Church|43.0344|-83.1656|nondenom|80 N Lake Pleasant Rd|Attica|MI|48412|(810) 724-8800|http://www.lapeercc.org/
+o184150965136169|New Birth Missionary Baptist Cathedral|43.3980|-83.9372|baptist|3121 Sheridan Ave|Saginaw|MI|48601|(989) 327-1760|https://newbirth.org
+o184227258372078|Marlette First Church|43.3249|-83.0797||3155 Main St|Marlette|MI|48453|(989) 635-2075|https://www.marlettefirstchurch.com/
+o184348643522786|St. Andrew's Presbyterian Church of Davison|43.0298|-83.5171|presbyterian|102 S Main St|Davison|MI|48423|(810) 653-6824|http://www.standrewsdavison.org/
+o184734302739110|New Life Assembly Of God|43.2081|-83.9913|pentecostal|14700 Lincoln Rd|Chesaning|MI|48616|(989) 845-7711|https://www.newlifegl.org
+o185306928687971|Westwood Heights Free Methodist Church|43.0594|-83.7487|methodist|3397 Windland Dr|Mt Morris Twp|MI|48504|(810) 789-7851
+o186187561650402|Mosaic Church of the Nazarene|43.1324|-83.6820|nazarene|8499 N Dort Hwy|Mt Morris|MI|48458|(810) 686-0332|https://m.youtube.com/channel/UCQr-olPYlnVbplKZoanlouA
+o186602235691526|New Beginnings Family Church|43.0590|-83.3104||1066 N Saginaw St|Lapeer|MI|48446|(810) 245-3622|http://www.lapeernewbeginnings.com/
+o186681812676468|Faith Evangelical Lutheran Church|43.4487|-83.9934|lutheran|4432 Mackinaw Rd|Saginaw|MI|48603|(989) 799-0162|http://www.faithlutheransaginaw.net/
+o186694039940785|Resurrection Lutheran Church|43.4221|-83.9931|lutheran|2110 Brockway St|Saginaw|MI|48602|(989) 792-7135
+o18699689296124|Narrow Path Christian Church BC|43.5985|-83.8716||921 N Johnson St|Bay City|MI|48708|(989) 948-3580|http://www.pastorstitch.com/
+o18702028453233|Otter Lake Seventh-day Adventist Church|43.2159|-83.4547|adventist|6497 11th St|Otter Lake|MI|48464|(810) 793-4772|https://otterlakemi.adventistchurch.org/
+o187409415113916|Good Shepherd Lutheran Church|43.0040|-83.5952|lutheran|5496 Lippincott Blvd|Burton|MI|48519|(810) 742-9499|http://goodshepherdlutheranchurch.com/
+o187422977639703|Faith United Methodist Church|43.0902|-83.7240|methodist|2266 W Coldwater Rd|Flint|MI|48505|(810) 785-6761|http://www.flintfaithumc.net/
+o187840145663561|Greater Emmanuel Temple Church|43.0826|-83.6897||1117 E Genesee Ave|Flint|MI|48505|(810) 789-4941|http://GETCFLINT.ORG/
+o187969042301963|Flushing United Methodist Church|43.0632|-83.8496|methodist|413 E Main St|Flushing|MI|48433|(810) 659-5172|http://www.flushingumc.org/
+o188875570966739|Chandler Presbyterian Church, Elkton|43.8932|-83.1263|presbyterian||Elkton|MI||(989) 874-4636
+o189440234043345|St James Lutheran Church|43.2295|-83.2285|lutheran|3169 N Branch Rd #8054|North Branch|MI|48461|(810) 688-2225|http://www.stjamesnorthbranch.com/
+o190349879450387|Ruth Street Church of God|43.0700|-83.7112|pentecostal|521 W Ruth Ave|Flint|MI|48505|(810) 785-2191
+o190355448689319|Christ Deliverence Center|43.3773|-83.8957||5584 Genesee Ave|Saginaw|MI|48601|(989) 777-0041
+o191083947922924|Community of Christ|43.3018|-83.0795||3909 S Van Dyke Rd|Marlette|MI|48453|(989) 635-7315|http://cofchrist.org
+o19194294115733|Living Waters Worship Center|43.0034|-83.7295||1002 Stocker Ave|Flint|MI|48503|(810) 767-4220
+o191957640140686|New Life Ministries|43.0674|-83.7337||4243 Clio Rd|Flint|MI|48504|(810) 785-5050
+o192419137322652|Fostoria Baptist Church|43.2616|-83.3715|baptist|8933 Fostoria Rd|Fostoria|MI|48435|(989) 795-2185|http://www.fostoriabaptist.org/
+o192837405762829|Flushing Community Church of the Nazarene|43.0604|-83.8713|nazarene|9500 W Pierson Rd|Flushing|MI|48433|(810) 732-0282|http://www.flushingcommunity.org
+o193639300949470|Made In His Image Church God|43.4077|-83.9554||623 Webber St|Saginaw|MI|48601|(989) 401-0120
+o194046058730408|World Outreach Campus Church|43.4419|-83.9771||2405 Bay St|Saginaw|MI|48602|(989) 752-7957|http://www.worldoutreachcampus.com/
+o194573755750255|King of Kings Lutheran Church|43.3211|-83.7422|lutheran|1019 Covenant Dr|Frankenmuth|MI|48734|(989) 262-8298|http://kingofkingswels.com/
+o194850700458839|Church of God|43.0075|-83.6638|pentecostal|1513 Kent St|Flint|MI|48503|(810) 234-8212
+o195392239946271|REACH Community Church|43.4525|-83.9663|nondenom|3111 Barnard Rd|Saginaw|MI|48603|(989) 401-9505|http://www.reachsaginaw.org/
+o195593639609860|Bread Of Life Harvest Church|43.4613|-83.9794||3726 Fortune Blvd|Saginaw|MI|48603|(989) 790-7933|https://www.breadoflifetm.com
+o196154859553816|Fremont Avenue United Methodist Church|43.5726|-83.8962|methodist|510 Fremont St|Bay City|MI|48708|(989) 892-1118|http://www.umc.org
+o196797609044864|Southeast Christian Church Apostolic Faith|43.0108|-83.6282|pentecostal|4171 Lapeer Rd|Burton|MI|48509|(810) 742-6920|http://southeastchristianchurch3.placeweb.site
+o196984566723469|Fairgrove United Methodist Church|43.5236|-83.5467|methodist|5116 Fairgrove Rd|Fairgrove|MI|48733|(989) 693-6564|http://www.umc.org
+o197667623017763|First Flint Seventh-day Adventist Church|43.0147|-83.7373|adventist|4285 Beecher Rd|Flint|MI|48532|(810) 732-1690|http://www.firstflintsda.org/
+o198815668239970|Integrity House of Worship|43.0451|-83.7328||3209 Clio Rd|Flint|MI|48504|(810) 234-8535
+o198881633113638|The River Church - Flushing|43.0774|-83.8543||5105 N McKinley Rd|Flushing|MI|48433|(248) 328-0490|http://theriverchurch.cc/
+o199160771713608|The Ezekiel Project|43.4207|-83.9583||405 Hayes St|Saginaw|MI|48602|(989) 755-1620|http://www.theezekielproject.com
+o199517683834165|Lapeer Assembly of God|43.0876|-83.2969|pentecostal|1280 Daley Rd|Lapeer|MI|48446|(810) 664-8089|http://www.lapeerag.org/
+o199939778730396|Grace Lutheran Church|43.3725|-83.5933|lutheran|885 Saginaw St|Vassar|MI|48768|(989) 823-8293|http://gracelutheran-hsv.org/
+o200193315538662|World Overcomers Church International|43.4561|-83.9790||3350 Carver Dr|Saginaw|MI|48603|(989) 249-1802|https://iwasborn2win.org
+o200383106917081|The Bridge Flint|43.0043|-83.7445||G3326 Corunna Rd|Flint|MI|48532|(810) 407-8699|http://www.stevendbentley.blogspot.com
+o200888024358691|East Flint Church of the Nazarene|43.0619|-83.5976|nazarene|3515 N Belsay Rd|Flint|MI|48506|(810) 736-5249|http://www.eastflint.org/
+o201034212587145|Bethany United Methodist Church|43.1787|-83.7279|methodist|353 E Vienna St|Clio|MI|48420|(810) 686-5151|https://www.cliobethany.org/
+o201393212236753|Old Bethel General Baptist Church|43.0852|-83.8086|baptist|5380 Bangor Ave|Flushing|MI|48433|(810) 332-5220
+o201545341768142|Silver Creek Church|43.2503|-83.7948||7971 Main St|Birch Run|MI|48415|(989) 996-1906|http://www.SilverCreek.church/
+o201562431618424|Ephesus Live|43.4367|-83.9150||2115 Wadsworth Ave|Saginaw|MI|48601|(989) 754-3112|http://www.esdac.org/
+o201564681417563|Abundant Life Community Church|43.0622|-83.7326|nondenom|5402 Clio Rd|Flint|MI|48504|(810) 239-6918
+o201677774841835|ReBirth Church|43.0838|-83.6966||1071 N Cornell Ave|Mt Morris Twp|MI|48505|(810) 410-4391
+o201871262113237|Sinner Saved|43.3355|-83.3529||6080 S Fulton St|Mayville|MI|48744|(989) 660-9403|http://www.sinnersaved.net/
+o202820191661842|Holbrook Avenue Church of God|43.0723|-83.6863|pentecostal|1034 E Holbrook Ave|Flint|MI|48505|(810) 785-9971|http://feed.voodoo.com
+o204370683064656|Family Worship Center Church|43.3832|-83.9496||1711 Banner Rd|Saginaw|MI|48601|(989) 921-7087|https://fwccflint.org
+o205078309413706|New Faith Temple Church|43.4254|-83.9153||2118 Burt St|Saginaw|MI|48601|(989) 752-3880|http://www.thefaithtemplechurch.com
+o205240274457846|Lighthouse Baptist Church|43.3887|-83.8764|baptist|4020 E Tatham Rd|Saginaw|MI|48601|(989) 252-8962
+o205614114681327|Bible Apostolic Church - Our Lord|43.0634|-83.6916|pentecostal|754 E Lyndon Ave|Flint|MI|48505|(810) 787-5016
+o205717324669992|CenterPoint Church|43.0122|-83.6325||1225 S Center Rd|Burton|MI|48509|(810) 743-0000|https://centerpointflint.com/
+o20607653862573|Otisville United Methodist Church|43.1664|-83.5265|methodist|200 W Main St|Otisville|MI|48463|(810) 631-2911
+o206113427078941|Attica Methodist Church|43.0334|-83.1629|methodist|27 Elk Lake Rd|Attica|MI|48412|(810) 724-0690|https://www.youtube.com/@atticamethodistchurch9773/videos
+o206186533350321|Lapeer Church of the Nazarene|43.0393|-83.3631|nazarene|3521 Fort Knox Dr|Lapeer|MI|48446|(810) 664-4481|http://www.lapeernaz.org/
+o206219753475816|Peoples Baptist Church|43.1599|-83.3402|baptist|721 Columbiaville Rd|Columbiaville|MI|48421|(810) 358-3767|https://m.youtube.com/@PeoplesBaptistChurch-ud1dr
+o206279420184698|Royal Priesthood Ministries Church|43.0396|-83.6585||2518 Delaware Ave|Flint|MI|48506|(810) 424-1503|http://rpministries.com
+o20645405591023|Blessing Center|43.4899|-83.3954|pentecostal|209 N State St|Caro|MI|48723|(989) 673-5414
+o206769902282328|The Redeemed Christian Church Of God- Grace Sanctuary|43.4938|-83.9781|pentecostal|3265 Kochville Rd|Saginaw|MI|48604|(810) 882-7519
+o206896693588625|Living Water Wesleyan Church|43.0916|-83.5593|methodist|7490 E Coldwater Rd|Davison|MI|48423|(810) 658-1408|http://www.wesleyan.org
+o20716181904415|Iglesia De Dios Pentecostal MI La Senda Antigua|43.0249|-83.0775|pentecostal|117 N Almont Ave|Imlay City|MI|48444|(248) 971-8795||||es
+o20764868040304|Never Ending Work Church|43.0182|-83.6420||3402 E Court St|Flint|MI|48506|(810) 322-7423|http://www.neverendingwork.org/
+o20870506174994|Living Word Family Worship Center|43.1190|-83.8083||6376 W Mount Morris Rd|Mt Morris|MI|48458|(810) 691-4372
+o209368040405130|Life360 Bay City Church|43.6098|-83.9092||506 W North Union St|Bangor Twp|MI|48706|(417) 447-9000|https://life360.org/bay-city/
+o209831917273373|Living Waters Chapel|43.4844|-83.4076||650 S Hooper St|Caro|MI|48723|(989) 673-2160|http://livingwaterschapel.org/
+o209983314574371|Calvary Bible Church|43.0376|-83.3212|nondenom|923 S Main St|Lapeer|MI|48446|(810) 664-2838|http://cbcl.org/
+o210968629969656|Faith Gospel Tabernacle|43.7206|-83.1026||3108 Rescue Rd|Bad Axe|MI|48413|(989) 269-6632|http://www.faithgospeltabernacle.com
+o212411920724555|Triumph Church - Burton Location|43.0004|-83.6346||2130 S Center Rd|Burton|MI|48519|(810) 744-4484|http://www.triumphch.org/
+o212915630886624|Blackwell AME Zion Church|43.0486|-83.7268|methodist|1902 Sonny Ave|Flint|MI|48504|(810) 785-0735|https://blackwell-ame-zion-church.hub.biz
+o213103521113605|First Baptist Church|43.2810|-83.5011|baptist|4009 Millington Rd|Millington|MI|48746|(989) 871-4149|http://www.abc-usa.org
+o213362918988097|Compassion Christian Center|43.0110|-83.6937||718 Oak St|Flint|MI|48503|(313) 757-1388
+o213471887342119|Grace Bible Church|43.0316|-83.6151|nondenom|Grace Bible Church|Burton|MI|48509|(810) 743-6222|https://gbcb.info/
+o213562116644929|New Christ Community Church|43.3942|-83.9587|nondenom|3302 Grant St|Saginaw|MI|48601|(989) 755-3357|http://businessfinder.mlive.com/new-christ-community-church-saginaw-mi.html
+o213695389104699|Central Baptist Church|43.0363|-83.6363|baptist|2211 N Center Rd|Flint|MI|48506|(810) 742-7060|http://www.flintcentral.com/
+o214343762057394|St. Paul's Lutheran Church|43.0522|-83.3414|lutheran|90 Millville Rd|Lapeer|MI|48446|(810) 664-6653|http://stpaul-lapeer.org/
+o214599242580584|Greater Solid Rock Ministry|43.4031|-83.9840|baptist|605 Meade St|Saginaw|MI|48602|(989) 791-7633|http://www.grsbaptist.org/
+o21511743203574|New Hope Baptist Church|43.0073|-83.0769|baptist|1970 S Almont Ave|Imlay City|MI|48444|(810) 358-6467|https://www.nhbimlay.com/
+o216580490812197|Woodside Bible Church|43.0404|-83.2651|nondenom|148 Maple Grove Rd|Lapeer|MI|48446|(810) 664-3895|https://woodsidebible.org
+o216642340188317|Crossroads Community of Christ|43.4063|-83.3832||3615 Mertz Rd|Caro|MI|48723|(989) 673-8634|http://www.cofchrist.org/
+o217622269181934|God's City of Refuge|43.0449|-83.7213|pentecostal|3202 Forest Hill Ave|Flint|MI|48504|(810) 341-1077
+o217738260906642|Vassar Seventh-day Adventist Church|43.3600|-83.6027|adventist|5920 Frankenmuth Rd|Tuscola Twp|MI|48768|(989) 823-8791|http://www.adventist.org/
+o21786579616776|Grace Church|43.6160|-83.9308||4267 S 2 Mile Rd|Bay City|MI|48706|(989) 684-1101
+o218560555801074|First Spiritual Church|43.6099|-83.9066||906 N Chilson St|Bay City|MI|48706|(989) 686-6300|https://firstspiritualchurchofbaycity.com/seminary-2/
+o218820259578320|The Verb Church|43.0722|-83.7086||317 W Holbrook Ave|Flint|MI|48505
+o219756748472832|Latvian Evangelical Lutheran|43.4157|-83.9824|lutheran|128 N Elm St|Saginaw|MI|48602|(989) 790-1785|http://www.elca.org
+o221042940941072|St John's Lutheran Church|43.3368|-83.7193|lutheran|1200 E Genesee St|Frankenmuth|MI|48734|(989) 652-6201|http://www.stjohnsfrankenmuth.org/
+o221357361471924|Awakening Ahayahs Elect Church|43.4014|-83.9138||3401 E Genesee Ave|Saginaw|MI|48601|(989) 714-3936
+o221770654873032|Prayer Room Ministries|43.3804|-83.9026||2611 King Rd|Saginaw|MI|48601|(989) 777-6707
+o221951614772447|St Mark Lutheran Church|43.0712|-83.6134|lutheran|5073 Daly Blvd|Flint|MI|48506|(810) 736-6680|http://www.stmarkflint.com/
+o222005229725684|New Israel Missionary Baptist Church|43.0467|-83.6942|baptist|3417 Saginaw St|Flint|MI|48505|(810) 516-0478
+o222150629902481|Hope Church|43.3275|-83.0798||3021 Main St|Marlette|MI|48453|(989) 715-1144|https://www.hopemarlette.org/sermons
+o222229538076649|St Joseph Catholic Church, Bay City MI|43.6010|-83.8790|catholic|1005 3rd St|Bay City|MI|48708|(989) 894-2701|http://Stjudethaddeus.org/
+o222566852943682|Fairhaven Seventh-day Adventist Church|43.0886|-83.7091|adventist|1379 Louis Ave|Flint|MI|48505|(810) 785-7161|http://www.fairhavensda.org/
+o223300498093959|Word of Faith International Ministries|43.4383|-83.9367||500 N Washington Ave|Saginaw|MI|48607|(989) 752-1675|http://wofim.com/
+o223904952107515|Good Shepherd Luthern Church|43.9148|-83.3180||Crescent Beach|Pigeon|MI|48755|(989) 856-4850
+o224164225405876|CrossLife Community Church|43.5942|-83.8835|nondenom|713 9th St|Bay City|MI|48708||http://www.crosslifebc.org/
+o224771701328352|Christ Fellowship Baptist Church|43.4435|-83.9330|baptist|818 N Washington Ave|Saginaw|MI|48601|(989) 754-4435|http://www.yellowpages.com/saginaw-mi/christ-fellowship-baptist-church
+o225118433911716|The Church In Drive|43.4948|-83.9941||6045 Mackinaw Rd|Saginaw|MI|48604|(989) 220-2017|http://www.churchindrive.com/
+o225583407913487|Mizpah Missionary Church|43.5981|-83.1700||4631 Van Dyke Rd|Cass City|MI|48726|(989) 325-0736|http://www.nonprofitfacts.com/MI/Mizpah-Missionary-Church.html
+o225608495354455|North Branch Cluster Parish|43.2281|-83.1911|catholic|6645 Washington St|North Branch|MI|48461|(810) 688-3797|http://sspeterpaulnb.org/
+o225894115122981|Calvary Worship Center|43.5983|-83.9041||405 S Dewitt St|Bay City|MI|48706|(989) 893-0531|https://www.chamberofcommerce.com/.../24817301-calvary-worship-center
+o226036898347693|The Nations Church|43.4235|-83.9101||608 S 20th St|Saginaw|MI|48601|(989) 754-7311|http://businessfinder.mlive.com/1378105
+o226406265168363|Lapeer Apostolic Church|43.1016|-83.3072|pentecostal|2500 N Lapeer Rd|Lapeer|MI|48446|(810) 667-3498|https://linktr.ee/lapeerapostolic
+o226409907415503|Holy Ground Baptist Church|43.1067|-83.6236|baptist|4381 E Stanley Rd|Genesee|MI|48437|(810) 240-2179|http://www.holygroundbaptistchurch.com
+o226844408054299|LifeLine Church|43.1475|-83.7340||9518 N Clio Rd|Clio|MI|48420|(810) 368-4580|http://www.cliolifeline.com/
+o227238288718797|Second Chance Baptist Church|43.0307|-83.7484|baptist|G3500 Flushing Rd|Flint|MI|48504|(810) 720-8118
+o227771734633502|Faith Deliverance Center|43.0411|-83.6752|pentecostal|2814 Lewis St|Flint|MI|48506|(810) 336-2041
+o227828209010262|Gracious Grace Missionary Baptist Church|43.0460|-83.7303|baptist|2213 W Pasadena Ave|Flint|MI|48504|(810) 515-1369
+o227851140921905|The Center for Discipleship|43.0905|-83.2198||3245 Daley Rd|Lapeer|MI|48446|(810) 214-0188|https://faithlife.com/the-center-for-discipleship/activity
+o227884871976327|Dedicated Believers Ministries|43.0668|-83.7993||4250 Marianne Dr|Flushing|MI|48433|(810) 744-4633|https://radio.securenetsystems.net/cwa/index.cfm
+o227981891628050|Trinity Methodist Church|43.0619|-83.3184|methodist|1310 N Main St|Lapeer|MI|48446|(810) 664-9941|http://trinitylapeer.org/
+o228045357114280|Pentecostal Tabernacle Church|43.0488|-83.6985|pentecostal|401 Carton St|Flint|MI|48505|(810) 625-8873|https://pentecostal-tabernacle-church.hub.biz/
+o228219161474729|Foss Avenue Baptist Church|43.0719|-83.6824|baptist|1159 E Foss Ave|Flint|MI|48505|(810) 787-9019|http://www.fossavenuebaptistchurch.com/
+o228961290753744|Mt Morris Christian Faith|43.1201|-83.6615||2451 E Mt Morris Rd|Mt Morris|MI|48458|(810) 686-1444
+o22953904602142|Church of Christ Deaf Congregation|43.0072|-83.7001|churchofchrist|1210 W Court St|Flint|MI|48503|(810) 694-1122
+o229569394263004|Mills Memorial Baptist Church|43.3344|-83.3539|baptist|6120 Fox St|Mayville|MI|48744|(989) 843-6433|https://millsmemorial.org/
+o229708935604257|Transforming Life Church|43.3986|-83.9574||3024 S Washington Ave|Saginaw|MI|48601|(989) 754-9573|http://transforminglcm.org
+o230125104708404|Watrousville United Methodist Church|43.4522|-83.5209|methodist|4446 W Caro Rd|Juniata Twp|MI|48723|(989) 673-3434|http://www.umc.org
+o230326184328093|Family Worship Center Church International|43.0537|-83.7608||3280 N Linden Rd|Flint|MI|48504|(810) 732-4837|http://www.fwccflint.org/
+o230828995967998|Living Nativity|43.4067|-83.7935||8220 E Holland Rd|Saginaw|MI|48601|(989) 754-0929|https://livingnativitytrost.com/
+o230985127137557|Evanglistic Temple Church|43.0340|-83.7260||1819 Welch Blvd|Flint|MI|48504
+o231090234401182|South Baptist Church|43.5657|-83.8947|baptist|800 Cass Ave|Bay City|MI|48708|(989) 893-3977|https://www.sbcbaycity.org
+o231097678178410|Marlette Baptist Church|43.3295|-83.0802|baptist|6469 Chard St|Marlette|MI|48453|(989) 635-2570
+o231125917900850|Greater Paradise Baptist Church|43.0673|-83.7474|baptist|4236 Beryl Rd|Flint|MI|48504|(810) 789-3360
+o231449673872634|Five Fold Ministry Christian Center|43.1188|-83.8544||8041 N McKinley Rd|Flushing|MI|48433|(810) 639-7475|http://www.five-foldministry.com/
+o231501538107373|First Union Baptist Church|43.0746|-83.7233|baptist|7004 Fleming Rd|Flint|MI|48504|(810) 787-2731
+o231746766039532|Otter Lake Church of the Nazarene|43.2093|-83.4671|nazarene|12351 Lake Rd|Otter Lake|MI|48464|(810) 793-6240|http://Otterlakechurch.churchcenter.com/giving
+o232567182435715|Radiant Church|43.6575|-83.9134||2820 N Euclid Ave|Bay City|MI|48706|(989) 414-1570|https://radiantbc.com/events
+o234458938681942|Calvert Park Community|43.0428|-83.6161||2341 N Genesee Rd|Burton|MI|48509|(810) 743-7777|http://calvertpark.com/
+o235039041199069|Spiritual Israel|43.0502|-83.7014||222 Edmund St|Flint|MI|48505|(810) 787-0245|https://siciasupreme.org/directory/flint
+o235970204948483|Imlay City Christian Reformed Church|43.0286|-83.0720|reformed|395 N Cedar St|Imlay City|MI|48444|(810) 724-4315|http://www.imlaycitycrc.org/
+o236773136680592|Reese United Methodist Church|43.4507|-83.6933|methodist|9859 Saginaw St|Reese|MI|48757|(989) 868-9957
+o236895464464234|Juniata Baptist Church|43.3479|-83.4623|baptist|5656 Washburn Rd|Vassar|MI|48768|(989) 823-7848|http://www.juniatabaptist.org/
+o237014758895265|Grace Baptist Church of Lapeer|43.0583|-83.3113|baptist|56 W Oregon St|Lapeer|MI|48446|(810) 245-1701
+o237865809163667|St Joseph Church|43.3410|-83.3564|catholic|315 W Ohmer Rd|Mayville|MI|48744|(989) 843-6565|http://www.saginaw.org
+o238169291095046|Emmanuel Church of Deliverance|43.4293|-83.9210|pentecostal|1709 Janes Ave|Saginaw|MI|48601|(989) 753-3003|https://emmanuel-church-of-deliverance-mi.hub.biz/
+o238614584827626|Kingdom Encounters Christian Church|43.0010|-83.7551||2035 Lambden Rd|Flint|MI|48532|(602) 405-6610
+o238624334807793|st lukes|43.0448|-83.7199||3115 Lawndale Ave|Flint|MI|48504||http://www.stlukenewlifecenter.com
+o238736238620153|Cass City Missionary Church|43.5992|-83.1945||4449 Koepfgen Rd|Cass City|MI|48726|(989) 872-2729|http://www.casscitymc.org/
+o239057839023295|Guiding Light Tabernacle|43.0581|-83.5895||6203 Richfield Rd|Flint|MI|48506|(810) 444-7812
+o23934573351563|St. Mary Mission|43.0391|-83.6649|catholic|2500 N Franklin Ave|Flint|MI|48506|(810) 232-4012|http://stmaryflint.catholicweb.com
+o240039948866396|United Impact Church|43.0674|-83.6944||6009 N Saginaw St|Flint|MI|48505|(810) 789-6445
+o240049462646070|Greater New Fellowship COGIC|43.4479|-83.9128|pentecostal|1421 Veterans Memorial Pkwy|Saginaw|MI|48601|(989) 755-5431|http://www.rhematemple.org
+o24023333874212|Montrose United Methodist Church|43.1765|-83.9132|methodist|12012 Vienna Rd|Montrose|MI|48457|(810) 639-6924|http://umc.org
+o240385307539181|Vermont Christian Church|43.0039|-83.6669||1201 Lippincott Blvd|Flint|MI|48503|(810) 235-1182
+o240461354790285|First United Methodist Church|43.1159|-83.9699|methodist|7495 Orchard St|New Lothrop|MI|48460|(810) 638-5702
+o24098658696728|First New Life Baptist Church|43.0659|-83.6962|baptist|605 E Gracelawn Ave|Flint|MI|48505|(810) 789-6563
+o241478739368236|Hopewell Church|43.0814|-83.5961||5162 N Belsay Rd|Flint|MI|48506|(810) 391-2917|http://www.hopewellchurch.online/
+o241909645941552|Living Word Ministry|43.0732|-83.7276||2001 W Carpenter Rd|Flint|MI|48505|(810) 787-2183|http://livingwordministryflint.org
+o242544478138745|Christian Love Faith Center|43.0269|-83.7382||3202 Flushing Rd|Flint|MI|48504|(810) 235-8401|http://www.christianlovefc.com
+o244070242498597|Verse by Verse Christian Center|43.0465|-83.7315||2318 W Pasadena Ave|Flint|MI|48504|(810) 785-0560
+o244428439084813|Harris Memorial Church Of God In Christ|43.0046|-83.6229|pentecostal|4317 Lippincott Blvd|Burton|MI|48519|(810) 743-5325|http://www.hmclive.org/
+o244756999256374|Harvest Baptist Church|43.5805|-83.9115|baptist|710 Salzburg Ave|Bay City|MI|48706|(989) 892-5066|https://www.instagram.com/harvestbaycity/
+o245215566002105|Grace Lutheran Church|43.5383|-83.5140|lutheran|1809 S Main St|Fairgrove|MI|48733|(989) 693-6322|http://www.gracefairgrove.org/
+o246335513090097|New Lothrop Church of the Nazarene|43.1135|-83.9670|nazarene|7406 S Saginaw St|New Lothrop|MI|48460|(810) 638-5688|http://www.nlnaz.com/
+o247358468949372|The Way, The Truth, and The Life Ministries|43.4890|-83.9299||825 Bridgeview S|Zilwaukee|MI|48604
+o249030398754924|Of Hope Church New City|43.0415|-83.7329||2731 Clio Rd|Flint|MI|48504|(810) 391-0644
+o249364545166751|Pinconning United Methodist Church|43.8551|-83.9716|methodist|314 Whyte St|Pinconning|MI|48650|(989) 879-3271|http://www.umc.org/
+o249516456322314|Our Savior Apostolic Missionary Church|43.0355|-83.6725|pentecostal|1502 Bennett Ave|Flint|MI|48506|(810) 230-4631
+o249984252741283|Caro Church of the Nazarene|43.4672|-83.4280|nazarene|1494 Purdy Rd|Caro|MI|48723|(989) 673-6175|http://nazarene.org/
+o249984838015381|Dominion Life Ministries Church Of God|43.5988|-83.9021|pentecostal|401 E Jenny St|Bay City|MI|48706|(989) 332-3465|https://www.dlmcog.org/
+o25073388524813|Lapeer Church of God|43.0587|-83.3013|pentecostal|459 E Oregon St|Lapeer|MI|48446|(810) 664-5399|http://www.lapeercog.com/
+o251322101661065|St Michaels Catholic Church|43.1202|-83.9707|catholic||New Lothrop|MI
+o251731084011042|Landmark Baptist Church|43.1844|-83.7355|baptist|701 Field Rd|Clio|MI|48420|(810) 564-0800|http://landmarkbaptistclio.org/
+o251910106074062|Higher Dimensions Ministries|43.0552|-83.7340||4501 Clio Rd|Flint|MI|48504|(810) 820-2440|http://www.netministries.org/see/churches/ch12350
+o251960859773101|Redeeming Love Christian Embassy|43.6079|-83.9460||South Entrance|Monitor Twp|MI|48706|(989) 686-9910|http://www.rlce.org/
+o252486795863990|Trinity Baptist Church|43.0666|-83.8126|baptist|4222 N Elms Rd|Flushing|MI|48433|(810) 659-9451|http://www.trinitybaptist.info/
+o252689037892985|New Creation Community Church|43.4905|-83.3970|nondenom|114 N Almer St|Caro|MI|48723|(989) 673-0506|http://www.newcreationcommunitychurch.org/
+o252857692975913|Wahjamega Country Church|43.4515|-83.4474||2551 Center Rd|Caro|MI|48723|(989) 670-5436|http://www.countryinnrestaurant.net
+o252973981224369|Master's House Deaf Church|43.0000|-83.7423|baptist|3242 Whitney Ave|Flint|MI|48532|(810) 275-0091|http://www.mastershandsdeafchurch.org/
+o254103868670414|Our Lady of Lebanon|43.0170|-83.7573|catholic|4133 Calkins Rd|Flint|MI|48532|(810) 732-2370|http://www.ololmi.org/
+o254187909178084|New Hope Church|43.2807|-83.7940||9885 Maple Rd|Birch Run|MI|48415|(810) 265-8890
+o254579538975160|Arbela United Methodist Church|43.2664|-83.6418|methodist|8496 Barnes Rd|Millington|MI|48746|(989) 653-0964|http://umc.org/
+o25496375158983|Westminster Presbyterian Church|43.6023|-83.9045|presbyterian|103 E Midland St|Bay City|MI|48706|(989) 686-1360|http://www.wpcbc.org/
+o255013971756047|New Beginnings Deliverance Ministries|43.4082|-83.9175|pentecostal|2602 E Genesee Ave|Saginaw|MI|48601|(517) 993-7055
+o255483411830539|North Flushing Baptist Church|43.1196|-83.8322|baptist|7500 W Mount Morris Rd|Flushing|MI|48433|(810) 639-9003|https://www.nfbaptist.org/
+o255493303751703|St Andrew's Episcopal Church|43.0337|-83.6699|episcopal|1922 Iowa Ave|Flint|MI|48506|(810) 238-4236|http://standrewsflint.org/
+o256208572121817|Living Faith Family Ministries|43.4345|-83.9548||1902 Stone St|Saginaw|MI|48602|(989) 341-1061|http://www.livingfaithfamilyministries.org/
+o256494373759807|Calvary United Methodist Church|43.0205|-83.7179|methodist|2111 Flushing Rd|Flint|MI|48504|(810) 238-7685|http://www.flintcalvary.org/
+o256808778161607|Church of Trinity Pentecostal|43.0079|-83.6764|pentecostal|421 E 12th St|Flint|MI|48503|(810) 235-2820
+o257051596705263|Lighthouse Spirit of God Church|43.0368|-83.6682||1657 Mabel Ave|Flint|MI|48506|(803) 577-1897
+o257284526500858|New Identity|43.3912|-83.9077||3480 Broadway St|Saginaw|MI|48601|(989) 399-9000|http://newidentityim.org/
+o2573781602165|Freedom Church West|43.4227|-83.9694||1209 Hancock St|Saginaw|MI|48602|(989) 270-1052|https://www.yourfreedomchurch.org/
+o257461195535844|Mount Sinai Missionary Baptist Church|43.0798|-83.6860|baptist|1215 E Downey Ave|Flint|MI|48505|(810) 787-0651|http://www.mtoimbc.org
+o257773420842018|First Presbyterian Church|43.3279|-83.0838|presbyterian|6590 W Marlette Rd|Marlette|MI|48453|(989) 635-3325|https://www.firstprescos.org
+o25782332694068|In His Presence Ministries|43.6085|-83.9465||4521 Monitor Rd|Monitor Twp|MI|48706|(989) 686-5704|http://www.ihpmbaycity.org/
+o258049996041396|Radiant Church of God|43.4355|-83.9519|pentecostal|708 W Genesee Ave|Saginaw|MI|48602|(866) 474-3663|http://radiantchurchofgod.org/
+o258300826524292|Christ Kingdom Ministries|43.3764|-83.8946||5638 Dixie Hwy|Saginaw|MI|48601|(989) 777-2950|http://christkingdomministries.com
+o258426676332819|New Zion Baptist Church|43.0311|-83.6951|baptist|1601 Chippewa St|Flint|MI|48503|(810) 235-2331|https://newzionmbcflint.org/
+o258499074885418|Burt United Methodist Church|43.2391|-83.9035|methodist|12799 Nichols Rd|Taymouth Twp|MI|48417|(989) 770-9948
+o258582494744331|North Star Missionary Baptist Church|43.0346|-83.6688|baptist|1657 Broadway Blvd|Flint|MI|48506|(810) 238-8665|http://northstarministries.org/
+o259301412376054|Candle Light Baptist Church|43.4118|-83.9222|baptist|3305 Ruckle St|Saginaw|MI|48601|(989) 754-1322|https://www.dandb.com/businessdirectory/candlelightbaptistchurch...
+o25950755558533|Movement Church|43.4081|-83.9176||2609 E Genesee Ave|Saginaw|MI|48601|(989) 280-0963
+o259595161052482|Genesee Valley Church|43.0011|-83.7550||2035 Lambden Rd|Flint|MI|48532|(810) 733-5208
+o259763728768856|New Beginnings Life Changing|43.4046|-83.9573||2312 S Washington Ave|Saginaw|MI|48601|(989) 755-3650|http://www.zipweb.com/
+o260197487485757|The Rising Christian Church|43.0575|-83.3106||655 N Saginaw St|Lapeer|MI|48446|(810) 969-4848|https://www.therisingchristianchurch.com/
+o260211057648162|Holy Apostolic Catholic Assyrian Church of the East - St. Shimun BarSabbai|43.0434|-83.6741|pentecostal|3112 Lewis St|Flint|MI|48506|(810) 233-4200|http://assyrianchurchflint.weebly.com/
+o261008591401136|St. Paul Lutheran Church|43.2793|-83.5369|lutheran|4941 Center St|Millington|MI|48746|(989) 871-4581|http://www.stpaul-millington.org
+o261179511794872|Mount Moriah Missionary Baptist Church|43.0470|-83.6961|baptist|601 E Pasadena Ave|Flint|MI|48505|(810) 407-8092
+o261885200809863|House of Prayer Cogic|43.0871|-83.6900|pentecostal|1116 E Humphrey Ave|Flint|MI|48505|(810) 789-3403|http://www.hopcogic.net/
+o262343305306994|Shay Lake Non-Denominational|43.3822|-83.2519|nondenom|4260 Shay Lake Rd|Dayton Twp|MI|48760|(989) 843-5501
+o262432684023252|Redeeming Grace Ministries|43.0734|-83.7041||6815 Verdun St|Flint|MI|48505|(810) 789-8930|https://redeeming-grace-ministries.hub.biz/
+o26300445584031|First Presbyterian Church|43.6021|-83.1743|presbyterian|6505 Church St|Cass City|MI|48726|(989) 872-5400|http://www.fpcjackson.org
+o263099469508687|Richfield Road Church|43.0587|-83.5872||6259 Richfield Rd|Flint|MI|48506|(810) 736-7890
+o263330046664019|Frankenmuth United Methodist Church|43.3380|-83.7340|methodist|346 E Vates St|Frankenmuth|MI|48734|(989) 652-6858|http://www.fmuthumc.org/
+o26432488701276|United Church of God|43.0889|-83.7556|pentecostal|4043 Coldwater Rd|Flint|MI|48504|(810) 789-9992
+o264572515807526|United In Christ UMC|43.1758|-83.6392|methodist|11394 N Center Rd|Clio|MI|48420|(810) 640-2280|https://unitedinchristumc.my.canva.site/
+o264582097133173|Trinity Episcopal Church|43.0647|-83.8406|episcopal|745 E Main St|Flushing|MI|48433|(810) 659-9716|http://episcopalchurchflushing.com
+o264918365764328|Miracle Center Christian Fellowship|43.4253|-83.9883||1206 Malzahn St|Saginaw|MI|48602|(989) 401-9006
+o265221593659252|Church of Christ South 17th|43.4250|-83.9134|churchofchrist|516 S 17th St|Saginaw|MI|48601|(989) 752-5051|http://www.s17thstcoc.homestead.com/
+o265405218428057|Community Church of God|43.1772|-83.7034|pentecostal|1215 W Vienna Rd|Clio|MI|48420|(810) 686-5370|http://www.cliocommunity.org/
+o265748427769474|Joshua's Way Ministries|43.3913|-83.9077||3480 Broadway St|Saginaw|MI|48601|(989) 777-6853
+o266090510433522|St Matthew's Lutheran Church|43.3793|-83.8366|lutheran|6065 King Rd|Bridgeport|MI|48722|(989) 777-5747|https://youtube.com/channel/UCrRMolIn71-cKqJvCshjoTQ
+o266298768256372|Kingston Wesleyan Church|43.4194|-83.1862|methodist|3248 Washington St|Kingston|MI|48741|(989) 683-2417|http://kingstonwesleyan.com/
+o266627062794834|Kingdom Life Ministries International|43.0047|-83.7168||2316 Corunna Rd|Flint|MI|48503|(810) 341-5564|https://www.reverbnation.com/venue/352913
+o267181286446890|FBC - The Grove|43.3456|-83.7474||565 Churchgrove Rd|Frankenmuth|MI|48734|(989) 652-3535|http://frankenmuthbible.com/
+o268125861821029|Salvation Army Bay City Corps Community Center|43.5930|-83.8876|salvation|401 10th St|Bay City|MI|48708|(989) 893-3041|https://centralusa.salvationarmy.org/baycity/
+o268733793745294|Calvary Community Church|43.3372|-83.8972|nondenom|2895 E Moore Rd|Saginaw|MI|48601|(989) 777-4190|http://Calvarycc.love/
+o26910251546985|Mt Sinai Lutheran Church|43.1720|-83.8792|lutheran|11356 Seymour Rd|Montrose|MI|48457|(810) 639-7015|http://mtsinailutheran.com/
+o269915082378390|El Shaddai Church|43.0168|-83.7545||1022 S Graham Rd|Flint|MI|48532|(810) 484-2910|http://www.escflint.com/
+o270605214370950|Young Adults, Word of God Speak|43.1558|-83.4039|pentecostal|4349 Lapeer St|Columbiaville|MI|48421|(810) 793-6303|https://www.youtube.com/@WOGSMedia
+o27062057857989|Columbiaville United Methodist Church|43.1557|-83.4103|methodist|4696 Pine St|Columbiaville|MI|48421|(810) 793-6363|http://columbiavilleumc.org/
+o270769241385007|Detroit Street Church of God|43.0847|-83.7062|pentecostal|G5328 Detroit St|Flint|MI|48505|(810) 785-8651|http://www.greaterharvestchurchofgod.com
+o271581200732883|Siad Head Start|43.4316|-83.9917||3427 Adams Ave|Saginaw|MI|48602|(989) 793-9025|http://www.peacesaginaw.org/
+o272027017104509|Goodland Community Church|43.0948|-83.0711|nondenom|2008 N Van Dyke Rd|Imlay City|MI|48444|(810) 724-1747|http://goodlandcc.org/
+o272557221130399|Pasadena Avenue Church Of God|43.0460|-83.7171|pentecostal|915 W Pasadena Ave|Flint|MI|48504|(810) 787-3546|http://www.churchofgod.cc
+o272670068474932|Solid Rock Church Inc.|43.0475|-83.6902||4601 Clio Rd|Flint|MI|48504|(810) 785-7081
+o273007746312609|Worship Temple|43.0423|-83.6543||2902 Leith St|Flint|MI|48506|(810) 410-4418|https://linktr.ee/worshiptemplechurch
+o273131447259547|Living Promise Free Methodist|43.1159|-83.8141|methodist|7457 N Elms Rd|Flushing|MI|48433|(810) 487-1066
+o273481755018992|Court Street United Methodist Church|43.0109|-83.6892|methodist|225 W Court St|Flint|MI|48502|(810) 235-4651|http://www.courtstreetflint.org/
+o27418499021715|State Street United Methodist Church|43.4374|-83.9928|methodist|3617 Mackinaw St|Saginaw|MI|48602|(989) 792-3931|http://www.saginawmethodist.org
+o274443798054564|Journey Ministries|43.0298|-83.5174||102 S Main St|Davison|MI|48423|(810) 652-6533|http://journeymin.org/
+o274526742657709|St Luke's Lutheran Church|43.3739|-83.5933|lutheran|916 W Huron Ave|Vassar|MI|48768|(989) 823-7923|https://www.youtube.com/@stlukesvassar
+o274858927541119|Galilean Baptist Church Sbc|43.0722|-83.7066|baptist|109 W Holbrook Ave|Flint|MI|48505|(810) 785-7171
+o274859852017182|Full Potential Ministry|43.0208|-83.0797||170 Weston St|Imlay City|MI|48444
+o275273445465245|Bountiful Love Ministries Church Of God In Christ|43.0471|-83.7499|pentecostal|3432 W Pasadena Ave|Flint|MI|48504|(810) 230-0671|http://www.bountifullove.com/
+o275580407126927|Saginaw Valley UPC|43.3427|-83.8503||6740 Dixie Hwy|Bridgeport|MI|48722|(989) 777-8700|http://www.svupc.com
+o276023114573834|Genesee Christian Community Church|43.0010|-83.7296|nondenom|1222 Stocker Ave|Flint|MI|48503
+o276380875809801|Clio Seventh-day Adventist Church|43.1478|-83.8136|adventist|6517 W Dodge Rd|Clio|MI|48420|(810) 547-1018|http://cliosda.org/
+o277023671839708|Higher Praise Outreach Ministry|43.4373|-83.9133||529 Athens St|Saginaw|MI|48601|(989) 755-3550
+o277801819521378|El Shaddai Ministries|43.0265|-83.6757||920 Walnut St|Flint|MI|48503|(810) 767-6029
+o277808555441162|Ss Casimir and George Church|43.4074|-83.9457|catholic|2122 S Jefferson Ave|Saginaw|MI|48601|(989) 752-6648|https://discovermass.com/church/st-casimir-saginaw-mi
+o27880293251660|Grace Baptist Church|43.4552|-83.9971|baptist|4619 Mackinaw Rd|Saginaw|MI|48603|(989) 793-2120|http://www.gracebaptistsaginaw.org/
+o279318417028162|Community Temple Church of God|43.4449|-83.9287|pentecostal|1140 N 4th Ave|Saginaw|MI|48601|(989) 753-4981
+o279750065741107|Caro Assembly of God|43.4559|-83.3858|pentecostal|1882 Mertz Rd|Caro|MI|48723|(989) 673-5414|http://www.caroassembly.org/
+o280331386184913|Gideon Christ Community Church|43.4309|-83.9308|nondenom|915 Federal Ave|Saginaw|MI|48607|(989) 759-9112
+o280336097235679|Faith Temple Ministries|43.4292|-83.9029||3089 Janes Ave|Saginaw|MI|48601|(989) 252-4043|http://www.faithtemplesaginaw.org/
+o280602397363441|Trinity Baptist Church|43.0216|-83.0762|baptist|295 S Almont Ave|Imlay City|MI|48444|(810) 724-8282|https://www.tbcic.com
+o280860547116459|Lakeville Community Free Methodist Church|43.1653|-83.4610|methodist|12506 Wilson Rd|Otisville|MI|48463|(810) 793-7124
+o28403599775867|Bible Baptist Church|43.2511|-83.8303|baptist|6205 Birch Run Rd|Birch Run|MI|48415|(989) 624-9553|https://www.biblebaptistchurchbirchrun.com/
+o28481861888599|New Jerusalem Gospel Baptist Church Inc|43.0752|-83.7177|baptist|1035 W Carpenter Rd|Flint|MI|48505|(810) 787-8311
+o28692854183327|Pilgrim Lutheran Church|43.6041|-83.8377|lutheran|1705 Nebobish Ave|Essexville|MI|48732|(989) 893-7224|http://www.pilgrimlutheranessexville.com/
+o29116600480668|Fountain-Grace Assembly of God|43.1191|-83.6626|pentecostal|2382 E Mt Morris Rd|Mt Morris|MI|48458|(810) 686-0509|http://fountainofgraceag.com/
+o29724296818032|St. Elizabeth of Hungary Catholic Church|43.4512|-83.7020|catholic|12835 E Washington Rd|Reese|MI|48757|(989) 868-4081|http://www.stelizabethreese.org/
+o30192749415516|Cornerstone Christian Center|43.3352|-83.8216||6674 Junction Rd|Bridgeport|MI|48722|(989) 652-3300|http://www.cornerstonecc.com/
+o30422970488860|Gethsemane Missionary Baptist Church|43.0874|-83.6842|baptist|1258 E Humphrey Ave|Genesee Twp|MI|48505|(810) 789-4131|http://www.gmbcflint.org
+o30550218073915|Aldersgate Church|43.4950|-83.9730|||Saginaw|MI||(989) 631-1151|http://www.aldersgate.church/
+o30985050831791|Millington Church of the Nazarene|43.2760|-83.5298|nazarene|8692 State Rd|Millington|MI|48746|(989) 871-3112|http://millnaz.com/
+o31228659345251|Calvary Chapel Fellowship|43.3697|-83.5880|nondenom|328 Prospect St|Vassar|MI|48768|(989) 823-3270|http://www.calvarychapelvassar.org
+o31377863276911|Life in Christ Ministries|43.3998|-83.9588||2915 S Washington Ave|Saginaw|MI|48601|(989) 401-4465|https://life-in-christ-ministries-pastor-dennis.hub.biz/
+o33849402329|Watertown Center Bible Church|43.2775|-83.4130|nondenom|1812 W Millington Rd|Millington|MI|48746|(989) 795-2709|https://watertown-center-missionary-church.hub.biz/
+o34111790742693|Genesee Independent Baptist Church|43.0760|-83.6164|baptist|4498 N Genesee Rd|Flint|MI|48506|(810) 736-9220|https://www.facebook.com/gibcflint
+o34135097381225|Cornerstone Christian Fellowship|43.0617|-83.3446||1149 Millville Rd|Lapeer|MI|48446|(810) 245-2668|http://cornerstoneoflapeer.com/
+o34752960857972|Cathedral of Faith Church|43.0691|-83.7152||6031 Dupont St|Flint|MI|48505|(810) 955-4495|http://cofaith.org
+o3486342054391|Grace Cathedral Community Church|43.0273|-83.6673|nondenom|1709 Nebraska Ave|Flint|MI|48506|(810) 243-2639|http://www.gc3flint.org/
+o35748542859497|New Beginnings Ministries|43.0308|-83.7823||5227 Beecher Rd|Flint|MI|48532|(810) 230-1916|http://nbmflint.org/
+o36257742577241|New Beginnings|43.0412|-83.6526||2930 Dakota Ave|Flint|MI|48506|(810) 250-2924
+o36635363220325|Corpus Christi Parish|43.5915|-83.9058|catholic|1000 S Wenona Ave|Bay City|MI|48706|(989) 893-4073|http://www.corpus-christi-parish.com/
+o3715081918277|Saginaw First Church of the Nazarene|43.4386|-83.9798|nazarene|3000 Davenport Ave|Saginaw|MI|48602|(989) 792-7081|http://www.nazarene.org
+o37776788510527|Shiloh Christian Ministries|43.0834|-83.5960||5224 N Belsay Rd|Flint|MI|48506|(810) 228-4013|http://www.joinshiloh.church
+o37879872970935|Church of Jesus Christ Apostolic|43.0509|-83.6542|pentecostal|2901 Richfield Rd|Flint|MI|48506|(810) 250-0368
+o38075325326090|St. John's Missionary Baptist Church|43.4458|-83.9269|baptist|1309 N 6th Ave|Saginaw|MI|48601|(989) 753-2188
+o38714596541445|Central Bay District|43.4615|-83.9694||3764 Fashion Square Blvd|Saginaw|MI|48603|(989) 793-8838|https://centralbay.michiganumc.org/
+o3911603225054|Hope United Methodist Church|43.0284|-83.7627|methodist|4467 Beecher Rd|Flint|MI|48532|(810) 732-4820|http://www.flinthope.com/
+o392392012939|Bay City 1st Nazarene|43.6131|-83.8999|nazarene|1103 N Henry St|Bay City|MI|48706|(989) 892-4911|http://www.nazarene.org/
+o39733453015463|Corinthian Baptist Church|43.4315|-83.9222|baptist|104 S 10th St|Saginaw|MI|48601|(989) 754-1820|http://www.cmbcsaginaw.org/
+o40136192525400|St Hedwig Catholic Church - Bay City MI|43.5863|-83.9095|catholic|1504 S Kiesel St|Bay City|MI|48706|(989) 893-1072|http://www.saginaw.org/
+o40397486432579|Woodside Church|43.0189|-83.6699||1509 E Court St|Flint|MI|48503|(810) 767-4911|http://www.woodsidechurch.net
+o41049950383934|Rich Bible Church|43.3083|-83.3071|nondenom|9494 Kelch Rd|Mayville|MI|48744|(989) 843-0644
+o41266245764275|Saint John's Lutheran Church|43.8542|-83.9816|lutheran||Linwood|MI
+o42082267779609|St Paul Baptist Church|43.4327|-83.9154|baptist|120 N 15th St|Saginaw|MI|48601|(989) 752-5023
+o42171425615187|Imlay City Church of Christ|43.0388|-83.0716|churchofchrist|670 N Van Dyke Rd|Imlay City|MI|48444|(810) 724-3306|http://www.church-of-christ.org
+o43873490680354|King of Glory Lutheran Church|43.0319|-83.7926|lutheran|6012 River Rd|Flushing|MI|48433|(810) 732-6990|http://kingofgloryflushing.com/
+o44210875253613|Crossway Assembly of God|43.4448|-83.6993|pentecostal|3230 Reese Rd|Reese|MI|48757|(989) 868-3232|http://www.caog.net
+o44328793218630|Gloria Dei Lutheran Church|43.4714|-83.9943|lutheran|5250 Mackinaw Rd|Saginaw|MI|48603|(989) 791-2000|http://www.gloria.church/
+o44366877765975|True Life Apostolic Church|43.4094|-83.9867|pentecostal|1703 Vermont St|Saginaw|MI|48602|(989) 792-3416
+o44994438142356|Akron Community Church of God|43.5702|-83.5146|pentecostal|3703 Main St|Akron|MI|48701|(989) 691-0014|http://www.churchofgod.cc
+o45443702001177|True Gospel Missionary Church|43.0863|-83.7097||5390 Fairhaven St|Flint|MI|48505|(810) 787-4000
+o45489563468200|GraceValley Church|43.4533|-83.9945|pentecostal|4570 Mackinaw Rd|Saginaw|MI|48603|(989) 799-9535|http://mygracevalley.com/
+o45775786729865|The HUB|43.0321|-83.5402||8428 Davison Rd|Davison|MI|48423|(810) 653-2484|http://www.davisonmc.org/
+o46221155382977|Full Gospel Holy Temple|43.4251|-83.9280|pentecostal|1200 E Genesee Ave|Saginaw|MI|48607|(989) 401-8244
+o46741602937631|Spiritual Israel Church 10|43.4312|-83.9274||120 S 5th Ave|Saginaw|MI|48607|(989) 755-4761|http://siciasupreme.org
+o47058087147750|Grace Lutheran Church|43.0038|-83.7201|lutheran|2526 Corunna Rd|Flint|MI|48503|(810) 238-9540|https://www.graceinflint.com/
+o47659738482850|Grace Tabernacle Missionary Baptist CH|43.0757|-83.7066|baptist|G1050 W Carpenter Rd|Flint|MI|48505|(810) 785-7577
+o47806808808870|Pleasant View Free Methodist Church|43.2838|-83.3167|methodist|8643 Lapeer Rd|Mayville|MI|48744|(989) 615-4499|http://www.pvfmc.org/
+o47846168442384|St George Beth El Church|43.0498|-83.7050||3801 Martin Luther King Ave|Flint|MI|48505|(810) 787-6831
+o4803031885054|Austin Avenue Baptist Church|43.0694|-83.6964|baptist|602 E Austin Ave|Flint|MI|48505|(810) 785-8164|https://austin-avenue-baptist-church.hub.biz
+o48089665300819|Messiah Lutheran Church|43.1817|-83.7289|lutheran|520 Butler St|Clio|MI|48420|(810) 686-0740|http://www.messiahclio.org/
+o48440390922935|Power of God Ministries|43.0852|-83.6973||1086 W Yale Ave|Flint|MI|48505|(810) 785-7077|https://the-power-of-god-ministries.hub.biz/
+o48461429726545|Vision Pointe Assembly of God|43.1506|-83.5221|pentecostal|9444 Dodge Rd|Otisville|MI|48463|(810) 631-4555|http://visionpointe.org/
+o48558542504693|Victory Baptist Church|43.0433|-83.6352|baptist|2378 N Center Rd|Burton|MI|48509|(810) 742-1030|http://gospel2socal.com
+o49546173409847|Bethlehem Temple Church|43.4079|-83.9181||3521 Webber St|Saginaw|MI|48601|(989) 755-8381|https://www.youtube.com/channel/UCENksbhvKKrXhOW-LGwpjAg
+o50881232514156|Crosspoint Chapel Of The Christian & Missionary Alliance Church|43.4525|-83.9666||3111 Barnard Rd|Saginaw|MI|48603|(989) 792-2622|http://www.crosspointchapel.net
+o5120285877772|LifeSpring Church|43.4390|-83.9923||3736 Mackinaw St|Saginaw|MI|48602|(989) 249-3880|https://www.LifeChurchMichigan.com/
+o51412060894465|David Johnson Ministries International|43.0059|-83.7234||1011 Hammond St|Flint|MI|48503|(810) 239-7433
+o51771172690075|Anchor Cove Outreach Church|43.4990|-83.3823||1116 E Caro Rd|Caro|MI|48723|(989) 672-2262|http://www.anchorcoveoutreachchurch.com
+o51863502712740|West Carpenter Road church of Christ|43.0750|-83.7302|churchofchrist|G2296 W Carpenter Rd|Flint|MI|48505|(810) 785-0481|https://westcarpentercoc.org/
+o52140628647875|Rising Star Missionary Baptist Church|43.0560|-83.7103|baptist|502 W Flint Park Blvd|Flint|MI|48505|(810) 789-1031
+o5311080772652|United Missionary Baptist Church|43.0706|-83.7332|baptist|6440 Clio Rd|Flint|MI|48504|(810) 787-4541|https://giv.li/89eud5
+o53159594695836|Bethlehem Baptist Church|43.3940|-83.9579|baptist|3309 Bundy St|Saginaw|MI|48601|(989) 752-5866|http://Www.BethlehembaptistchurchSaginaw.com/
+o53876490393964|Victorious Word Church|43.0187|-83.7513||3560 Beecher Rd|Flint|MI|48532|(810) 780-4171|http://www.victoriousword.org/
+o54653876246587|Youth Ministry of St. Michael's Richville|43.4081|-83.6790|lutheran|3455 S Van Buren Rd|Denmark Twp|MI|48757|(989) 868-4791|https://www.youtube.com/@saintmichaelrichville
+o5586792177076|Greater Bible Way Church of God in Christ|43.0436|-83.6704|pentecostal|1602 Montana Ave|Flint|MI|48506|(810) 218-0000|https://greater-bible-way-church-god.hub.biz
+o57247631554148|Canaan Baptist Church|43.0475|-83.6883|baptist|910 E Gillespie Ave|Flint|MI|48505|(810) 785-1781|http://www.canaanbaptistchurch.org
+o59906096680009|Rock of Asia Missionary Baptist Church|43.0740|-83.6862|baptist|1037 E York Ave|Flint|MI|48505|(810) 785-5930|https://www.britannica.com/science/flint-mineral
+o60217238843846|Bay City Evangelical Free Church|43.5958|-83.9177||604 S Woodbridge St|Bangor Twp|MI|48706|(989) 684-2881|http://www.evanfree.com/
+o60390193726176|Saginaw Wesleyan Church|43.4506|-83.9582|methodist|2125 Shattuck Rd|Saginaw|MI|48603|(989) 502-6948|http://saginawwesleyan.org/
+o60684546106363|Rhema Worship Cathedral|43.4205|-83.9194||1905 Annesley St|Saginaw|MI|48601|(989) 755-5555
+o60962153610425|Bridgeport Community Church|43.3605|-83.8795|nondenom|3821 State St|Bridgeport|MI|48722|(989) 777-1840|http://bridgeportcommunitychurch.org/
+o61091666841130|First Presbyterian Church of Lapeer|43.0535|-83.3152|presbyterian|433 N Calhoun St|Lapeer|MI|48446|(810) 664-8565|http://fpclapeer.org/
+o61229636919769|Mount Union Missionary Baptist Church|43.0350|-83.7340|baptist|3313 Begole St|Flint|MI|48504|(708) 743-9158
+o61653349437203|St. Paul's Episcopal Church|43.4331|-83.9322|episcopal|720 Tuscola St|Saginaw|MI|48607|(989) 755-3449
+o61817951447431|Life Launch|43.0286|-83.3338||1284 Turrill Rd|Lapeer|MI|48446|(810) 356-3626
+o62028584954699|Second Baptist Church|43.5807|-83.8473|baptist|1770 W Youngs Ditch Rd|Bay City|MI|48708|(989) 893-3937|http://www.secondbaptistbc.org/
+o62321834678166|The Potter's Touch|43.4466|-83.9266||1402 N 6th Ave|Saginaw|MI|48601|(989) 755-9406|http://tptministries.com/
+o62553776798844|Daniels Den Ministry|43.4363|-83.9081||2716 Wadsworth Ave|Saginaw|MI|48601|(989) 401-0181
+o62890702045556|First Baptist Church|43.2288|-83.1936|baptist|6701 Lincoln St|North Branch|MI|48461|(810) 688-3141|http://www.1stbaptistnb.org/
+o62895147865321|Holiness Missionary Church|43.3623|-83.5221|pentecostal|5250 Caine Rd|Vassar|MI|48768|(989) 823-0040
+o62949547427282|Clifford Baptist Church|43.3129|-83.1793|baptist|9527 Main St|Clifford|MI|48727|(989) 761-7107|http://clifford-baptist.org/
+o62978486773559|Apostolic Church Of Flint|43.0421|-83.7344|pentecostal|3044 W Dartmouth St|Flint|MI|48504|(810) 715-9225
+o6306845107597|Sheridan Road Baptist Church|43.3237|-83.9323|baptist|6911 Sheridan Rd|Saginaw|MI|48601|(989) 777-0550|http://www.sheridanrbc.com/
+o63298397690995|Country Christian Church|43.1947|-83.3146||5677 N Lapeer Rd|Deerfield Twp|MI|48461|(810) 793-7417|http://www.countrychristianchurch.com/
+o63331527290754|Millington United Methodist|43.2656|-83.5300|methodist|9020 State Rd|Millington|MI|48746|(989) 871-3489|http://www.millingtonumc.com/
+o6335624830181|Vassar Church of the Nazarene|43.3562|-83.4943|nazarene|3822 W Saginaw Rd|Vassar|MI|48768|(989) 823-8697|http://auburncn.org/
+o63490424830478|Zion Valley Baptist Church|43.4389|-83.9324|baptist|517 Carlisle St|Saginaw|MI|48607|(989) 753-8127|http://zmbcsaginaw.org/
+o63494566019643|Faith Christian Family Church|43.0451|-83.3606||3440 Davison Rd|Lapeer|MI|48446|(810) 667-0075|http://www.lapeerfamilychurch.com/
+o63544234889790|Measure of Faith Baptist Church|43.4077|-83.9077|baptist|4150 Fulton St|Saginaw|MI|48601
+o63579584560875|Hillside Discipleship Church|43.1473|-83.3112||4025 N Lapeer Rd|Lapeer|MI|48446|(810) 793-6492|http://www.hillsidedc.com/
+o64091906597768|Old Town Christian Outreach|43.4153|-83.9693||600 Gratiot Ave|Saginaw|MI|48602|(989) 249-8696|https://www.oldtown.online/
+o64188341843582|Friendship Missionary Baptist Church|43.0079|-83.7803|baptist|5176 W Court St|Flint|MI|48532|(810) 733-3484
+o64707757074470|The Renewed Faith Church|43.0466|-83.7468||3350 W Pasadena Ave|Flint|MI|48504|(810) 766-9582|http://www.renewedfaith.church/
+o64981031660730|St. John Paul II Center|43.4506|-83.9458|catholic|469 Shattuck Rd|Carrollton Twp|MI|48604|(989) 755-0828|http://stjohnpauliicc.org/
+o65338557328035|The Hope Barn|43.0929|-83.3624||3421 Bronson Lake Rd|Oregon Twp|MI|48446|(810) 338-9662
+o65681297383568|Our Lady Of Czestochowa|43.5672|-83.8839|catholic|2307 S Monroe St|Bay City|MI|48708|(989) 893-6421|http://www.saginaw.org
+o66139559088733|Metropolitan Baptist Church|43.0515|-83.6879|baptist|930 E Myrtle Ave|Flint|MI|48505|(810) 787-9731|https://www.themetrobt.com/
+o66157395860422|Faith Harvest Church|43.4326|-83.9606||1734 N Mason St|Saginaw|MI|48602|(989) 799-4200
+o66671724446480|Spring of Life Community Church|43.3355|-83.3527|nondenom|6080 Fulton St|Mayville|MI|48744|(989) 843-0194
+o67171415057505|Living Waters Church of God|43.4317|-83.9305|pentecostal|924 Lapeer Ave|Saginaw|MI|48607|(989) 753-9163
+o67464390168263|Hopevale Church - Bay City|43.6189|-83.9255||3201 Kiesel Rd|Bangor Twp|MI|48706|(989) 793-3122|https://msha.ke/hopevalechurch
+o6812043094344|Flushing Community Church|43.0600|-83.7770|nondenom|5103 W Pierson Rd|Flint|MI|48504|(810) 732-0282|http://www.flushingcommunity.org
+o68128076650706|Holy Rosary Catholic Church|43.0525|-83.6076|catholic|5191 Richfield Rd|Genesee Twp|MI|48506|(810) 736-4040|https://holyrosaryflint.com/
+o68326529063501|Presbyterian Church|43.4912|-83.3974|presbyterian|215 N Almer St|Caro|MI|48723|(989) 673-6630|http://www.carofirst.org/
+o68506347223490|Bethlehem Temple Church|43.0467|-83.7049||3401 Martin Luther King Ave|Flint|MI|48505|(810) 787-7814
+o68760993116703|Spirit of Life|43.9218|-83.9674||5614 S Huron Rd|Pinconning|MI|48650|(989) 751-7260
+o6884490480784|Calvary Presbyterian Church|43.0552|-83.5940|presbyterian|6100 Richfield Rd|Flint|MI|48506|(810) 736-4100|http://CalvaryFlint.com/
+o69034612890337|Messiah Lutheran Church, Saginaw|43.4748|-83.9450|lutheran|4640 N Michigan Ave|Saginaw|MI|48604|(989) 753-7281|http://www.messiahcarrollton.org/
+o69113133321507|Greater Deliverance Ministries|43.0256|-83.7182|pentecostal|1352 N Chevrolet Ave|Flint|MI|48504|(810) 766-1430
+o69588577754397|Calvary Life and Praise|43.0461|-83.6883||918 Spencer St|Flint|MI|48505|(810) 789-9111
+o69702637389722|Journey Ministry Offices|43.0180|-83.5116||500 S Dayton St|Davison|MI|48423|(810) 744-4640|http://www.journeymin.net
+o69844452013585|New Galilee Full Gospel Baptist Church|43.4444|-83.9198|pentecostal|1722 Sanford St|Saginaw|MI|48601|(989) 753-8786
+o69852495903148|St.luke Baptist Church|43.0171|-83.6787|baptist||Flint|MI||(810) 767-3377
+o70884732111860|Emmanuel Baptist Church|43.1728|-83.5244|baptist|500 North St|Otisville|MI|48463|(810) 631-6605|https://www.emmanuel-baptist-church.com
+o70902885724831|New Mount Calvary Baptist Church|43.3898|-83.9595|baptist|3610 Russell St|Saginaw|MI|48601|(989) 754-0801
+o72203148643147|Greater Love Ministries|43.4050|-83.9140||3829 Lamson St|Saginaw|MI|48601|(989) 752-5770|https://www.mapquest.com/us/michigan/business-saginaw/greater-love...
+o72218977817068|Greater Hope Church|43.0106|-83.5895||6150 Lapeer Rd|Burton|MI|48509|(810) 444-1074
+o72493899376457|New Friendship Missionary Baptist Church|43.3930|-83.9354|baptist|3404 Sheridan Ave|Saginaw|MI|48601|(989) 752-6942|https://new-friendship-baptist-church-mi.hub.biz
+o72870575973288|Opendoor Church of God and Christ|43.0499|-83.6448|pentecostal|3925 N Term St|Flint|MI|48506|(810) 780-4183
+o73580727738949|Heavenly Host Baptist Church|43.0423|-83.7300|baptist|2202 W Dartmouth St|Flint|MI|48504|(810) 767-6910
+o73993906629302|Flint City Church|43.0208|-83.6971||605 Garland St|Flint|MI|48503|(810) 288-6387|http://flintcitychurch.com
+o74187517069399|Pentecostal Compassion Church|43.0704|-83.6947|pentecostal|641 E Ruth Ave|Flint|MI|48505|(810) 785-9072
+o74324128496277|Wesleyan Church|43.8607|-83.9707|methodist|800 Horn St|Pinconning|MI|48650|(989) 879-2113|https://www.wesleyan.org/district/north-michigan/churches
+o75285014119624|Newer Dimensions Fellowship|43.4587|-83.9322||3430 Jefferson St|Carrollton|MI|48724|(989) 755-4111|http://www.cmalliance.org
+o75430298433754|St John's Lutheran Church|43.8442|-83.2756|lutheran|7369 Berne Rd|Pigeon|MI|48755|(989) 453-2202|http://www.stjohnspigeon.com
+o75814218971984|Bethel Chapel Assembly of God|43.2361|-83.6806|pentecostal|10011 Lewis Rd|Millington|MI|48746|(989) 871-4416|https://www.bethelchapelag.com/
+o75869642529547|Ellington Church of the Nazarene|43.5472|-83.3283|nazarene|2545 Lazelle Rd|Caro|MI|48723|(989) 673-3474|http://www.ellingtonnazarene.org/
+o75939164238819|Bentley Wesleyan Church|43.0106|-83.5896|methodist|6150 Lapeer Rd|Burton|MI|48509|(810) 743-0552|http://www.bentleychurch.com
+o76672750649049|Michigan Region Missionary Church|43.0213|-83.6089||1091 Creekwood Trl|Burton|MI|48509|(810) 742-7462|http://www.mcmichigan.org
+o76955144841450|Greater Holy Temple Church of God In Christ|43.0739|-83.6730|pentecostal|6702 N Dort Hwy|Flint|MI|48505|(810) 787-3960|http://www.youtube.com/@GreaterHolyTemple
+o77142984097758|Lighthouse Family Worship Center|43.5998|-83.9054||300 N Wenona St|Bay City|MI|48706|(989) 778-1215|http://www.lighthousefamilyworshipcenter.com/
+o77282965089316|United Missionary Baptist Church|43.4045|-83.9059|baptist|4290 Lamson St|Saginaw|MI|48601|(989) 753-3991|http://www.saintjamesmissionarybaptist.kk5.org
+o77557371731573|Church of God Seventh Day|43.4128|-83.9716|pentecostal|523 Stephens St|Saginaw|MI|48602|(989) 793-5817
+o77594182073430|Faith Bible Baptist|43.7808|-83.2976|baptist|1685 S Brown Rd|Pigeon|MI|48755|(989) 453-3267
+o78327530305399|Christ the King Catholic Church|43.0091|-83.6618|catholic|1811 Seymour Ave|Flint|MI|48503|(810) 233-0402|https://ctkcatholicflint.org/
+o79297622861566|Divine Shepherd Christian Community|43.9823|-83.9826||4335 W M-61|Standish|MI|48658|(989) 314-4030|https://dsccstandish.org
+o79558040377333|New Birth Missionary Baptist Church|43.4168|-83.9335|baptist|1418 S Warren Ave|Saginaw|MI|48601|(989) 755-6604
+o79748482967051|St Jude Thaddeus Catholic Church|43.6106|-83.8378|catholic|614 Pine St|Essexville|MI|48732|(989) 894-2701|http://www.stjudethaddeus.org/
+o80072619903749|New Beginnings Ministries Outreach|43.4005|-83.9549||701 Hess Ave|Saginaw|MI|48601
+o80439617296079|True Life Covenant|43.1838|-83.7454||3289 Field Rd|Clio|MI|48420|(989) 213-2075
+o80841647910424|Infant of Prague Catholic Church|43.5887|-83.8827|catholic|112 S Van Buren St|Bay City|MI|48708|(989) 892-5936|https://fsspx.today/
+o81053179591566|North Goodland Baptist Church|43.1265|-83.0714|baptist|3080 N Van Dyke Rd|Imlay City|MI|48444|(810) 724-0676|https://www.northgoodland.org/
+o81291269468554|First Congregational Church|43.0266|-83.0762|ucc|275 Bancroft St|Imlay City|MI|48444|(810) 724-6207|http://www.fccuccimlay.org/
+o82254137852970|Evergreen Missionary Baptist Church|43.0555|-83.7044|baptist|106 E Flint Park Blvd|Flint|MI|48505|(810) 785-8404
+o82685831874848|Salem Lutheran Church ELCA|43.0405|-83.7043|lutheran|2610 Martin Luther King Ave|Flint|MI|48505|(810) 235-0863
+o84513834759010|Second Chance Missionary Baptist Church|43.0532|-83.7176|baptist|1005 W Moore St|Flint|MI|48504|(810) 244-5510
+o84596029719398|St Luke's United Methodist Church|43.6056|-83.8476|methodist|206 Scheurmann St|Essexville|MI|48732|(989) 893-8031|http://www.stlukesumcmi.org/
+o84819516613959|Transforming Life Church of Saginaw|43.4291|-83.9358||523 Hayden St|Saginaw|MI|48607|(989) 755-3305|http://tlcsaginaw.org/
+o85004909483630|Millington Church of God|43.2647|-83.5328|pentecostal|4855 Barnes Rd|Millington|MI|48746|(989) 455-3007|https://www.mcogmi.org/
+o85061192627402|Abundant Life Church|43.4659|-83.9702||2782 McCarty Rd|Saginaw|MI|48603|(989) 341-1299|http://www.lifechurchhome.com
+o85214676365737|Anchor Cove Church|43.4094|-83.3792||201 E Sanilac Rd|Caro|MI|48723|(989) 670-4964|https://www.facebook.com/share/g/1DjV4ABaMs/
+o85486201151060|Faith Community Church|43.2054|-83.2496|nondenom|2596 E Burnside Rd|North Branch|MI|48461|(810) 688-4058|http://fccnb.org/
+o85685309767679|Promise Tabernacle Church|43.0753|-83.7152||815 W Carpenter Rd|Flint|MI|48505|(810) 787-7957|http://goldenleaf.org
+o86229804769676|New Covenant Christian Church|43.0847|-83.8087||5360 Bangor Ave|Flushing|MI|48433|(810) 449-5284
+o87042058665422|Ss. Francis and Clare Parish|43.2480|-83.7933|catholic|12157 Church St|Birch Run|MI|48415|(989) 624-9098|https://sites.google.com/view/ssfandc
+o883484277627|Shiloh Baptist Church|43.4636|-83.9228|baptist|295 Grant St|Carrollton Twp|MI|48604|(989) 752-1851|http://businessfinder.mlive.com/1395948
+o88543716881918|Living Hope Church|43.4253|-83.9883||1206 Malzahn St|Saginaw|MI|48602|(989) 790-0097|http://livinghopegreatlakesbay.com
+o88798213578231|Mt Carmel Baptist Church|43.4365|-83.9197|baptist|1801 Wadsworth Rd|Saginaw|MI|48601|(989) 754-0635|https://www.mtcarmel-bc.org
+o88802519840438|House of Prayer Baptist Church|43.3799|-83.9110|baptist|2233 King Rd|Saginaw|MI|48601|(989) 746-9020
+o89126110259440|Community Baptist Church|43.5998|-83.1692|baptist|4446 Ale St|Cass City|MI|48726|(989) 872-4088
+o89823666671067|Trinity Episcopal Church (Caro, Michigan)|43.4878|-83.3968|episcopal||Caro|MI|||http://en.wikipedia.org/wiki/Trinity_Episcopal_Church_(Caro,_Michigan)
+o8999000776257|Calvary Apostolic Tabernacle|43.0035|-83.7270|pentecostal|1013 Hughes Ave|Flint|MI|48503|(810) 235-9631
+o90482985677849|Rose of Sharon Cogic|43.4068|-83.9060|pentecostal|4302 Webber St|Saginaw|MI|48601|(989) 753-0101|https://www.freewebs.com/roseofsharoncogic
+o90615277656125|Caro United Methodist Church|43.4961|-83.4019|methodist|670 W Gilford Rd|Caro|MI|48723|(989) 673-2246|http://CaroUMC.org/
+o92050226760360|CHRIST FELLOWSHIP M.B.Church|43.0361|-83.7003||317 E Hamilton Ave|Flint|MI|48505|(810) 238-9605
+o92085128250665|Genesee United Methodist Church|43.1112|-83.6171|methodist|7190 N Genesee Rd|Genesee|MI|48437
+o92243052927066|First Baptist Church|43.5986|-83.1764|baptist|6420 Houghton St|Cass City|MI|48726|(989) 872-3155|http://www.fbcasscity.org/
+o92253214657854|Fellowship Baptist Church|43.2081|-83.7350|baptist|14046 N Saginaw Rd|Clio|MI|48420|(810) 686-7750
+o92442715932996|Living Word Church of God|43.0157|-83.8053|pentecostal|6325 Calkins Rd|Flint|MI|48532|(810) 877-0708|http://mylivingword.net/
+o93359764379677|Full Gospel Christian Church|43.0668|-83.7067|pentecostal|5901 Martin Luther King Ave|Flint|MI|48505|(810) 785-9851
+o93781813318631|Good Shepherd Church|43.4215|-83.9047||3020 Perkins St|Buena Vista Twp|MI|48601|(989) 753-8692
+o94467353554632|New Jerusalem Christian Church|43.5872|-83.8379||1526 W Ridge Rd|Bay City|MI|48708|(989) 892-1691|https://www.zeffy.com/en-US/donation-form/online-giving-platform-2
+o94496278082488|St. Catherine of Siena Parish Bay City|43.6089|-83.9340|catholic|2956 E North Union Rd|Bay City|MI|48706|(989) 684-1203|http://www.scsparish.com/
+o95214145043094|Christ Assembly|43.0773|-83.6789||1399 Holtslander Ave|Flint|MI|48505|(810) 785-2771|https://www.christassemblyofflint.org/
+o9585552976255|Bay Valley Christian Church|43.6247|-83.9502||2535 E Wilder Rd|Bay City|MI|48706|(989) 686-0900|https://linktr.ee/BayValleyCC
+o95919907181284|Gagetown Church of the Nazarene|43.6597|-83.2435|nazarene|6609 Lincoln St|Gagetown|MI|48735|(989) 918-3132|https://gagetownnazarene.org/
+o95960849472838|Christ Disciple Baptist Church|43.4319|-83.8987|baptist|3317 Lapeer Ave|Saginaw|MI|48601|(989) 754-2444
+o96004604759223|Agape Chapel Church|43.5827|-83.9060||1710 Wenona Ave|Bay City|MI|48706|(989) 482-4472
+o96235026422145|First Baptist Church of Bridgeport|43.3785|-83.9077|baptist|2400 King Rd|Saginaw|MI|48601|(989) 777-0210|https://www.firstbaptistofbridgeport.com/
+o96337028075376|Bride Of Christ Ministries|43.0348|-83.6407||3617 Dale Ave|Flint|MI|48506|(810) 620-1828
+o96674615395727|Greater Transformation Ministries|43.5577|-83.9498||6285 Westside Saginaw Rd|Frankenlust Twp|MI|48706|(989) 714-3105
+o96762690085580|Ninth Street Community Church|43.4443|-83.9226|nondenom|1118 N 9th St|Saginaw|MI|48601|(989) 752-7366|https://ninth-street-community-church.hub.biz/
+o96882840327252|Immanuel Lutheran Church|43.5577|-83.8783|lutheran|300 N Sheridan St|Bay City|MI|48708|(989) 893-4088|https://immanuelbaycity.com
+o97217833788105|Cornerstone Baptist Church|43.0293|-83.0464|baptist|7535 E Imlay City Rd|Imlay City|MI|48444|(810) 614-0436
+o98720772628197|Greater Works Christian Center|43.0000|-83.8105||2029 Elms Rd|Swartz Creek|MI|48473|(248) 807-9442|http://www.GreaterWorks.Church/
+o98873248170361|New Heart Mission Church|43.4011|-83.9880||1802 W Michigan Ave|Saginaw|MI|48602|(989) 792-4689|https://newheartmission.church/
+o99626811206507|Renaissance Baptist Church|43.4150|-83.9338|baptist|1535 S Warren Ave|Saginaw|MI|48601|(989) 752-1455
+o99922957979139|Mt. Olive Missionary Baptist Church|43.0082|-83.6771|baptist|424 Kennelworth Ave|Flint|MI|48503|(810) 234-8168|http://mtoliveflint.com
+r14347208|First Presbyterian Church|43.0134|-83.6890|presbyterian|746 S Saginaw St|Flint|MI|48502|(810) 234-8673|http://www.fpcf.org/
+r16363146|St. John Vianney Catholic Church|43.0201|-83.7218|catholic|2415 Bagley Street|Flint|MI|48504|(810) 235-1812|http://www.sjvkids.org/
+w1030195101|St. Agatha's Catholic Church|43.6559|-83.2478|catholic|4618 South St|Gagetown|MI|48735|(989) 665-1027
+w1034892596|River's Edge Church|43.9392|-83.2728||6750 Main St|Caseville|MI|48725|(989) 453-3435|http://www.theriversedgeonline.com/
+w1034892603|Calvary Baptist Church|43.9396|-83.2713|baptist|6718 Prospect St|Caseville|MI|48725|(989) 856-2145|http://www.cbcofcaseville.org/
 w1055106365|Deerfield Church of Christ|43.1471|-83.3118|churchofchrist||Lapeer|MI
-w1064393255|Saint Demetrios Church|43.4650|-83.9941|orthodox|4970 Mackinaw Road|Saginaw|MI||(989) 793-8822|https://www.stdemetriosmi.org/
-w1077812416|Columbiaville Baptist Church|43.1601|-83.3988|baptist||Columbiaville|MI
-w1107137896|Son's Life Missionary Church|43.7321|-83.4520|||Sebewaing|MI
-w1107629360|Trinity United Methodist Church|43.7345|-83.4457|methodist||Sebewaing|MI
-w1133620425|St Paul Lutheran Church|43.7583|-83.2693|lutheran||Owendale|MI
+w1064393255|Saint Demetrios Church|43.4650|-83.9941|orthodox|4970 Mackinaw Road|Saginaw|MI|48603|(989) 793-8822|https://www.stdemetriosmi.org/
+w1077812416|Columbiaville Baptist Church|43.1601|-83.3988|baptist|4200 Columbiaville Rd|Columbiaville|MI|48421|(810) 793-4120|http://columbiavillebaptist.org/
+w1107137896|Son's Life Missionary Church|43.7321|-83.4520||1 W Main St|Sebewaing|MI|48759|(989) 798-8810|https://www.youtube.com/@sonslifemissionarychurch3717
+w1107629360|Trinity United Methodist Church|43.7345|-83.4457|methodist|513 Washington St|Sebewaing|MI|48759|(989) 883-3350|https://sebewaingtrinityumc.weebly.com/
+w1133620425|St Paul Lutheran Church|43.7583|-83.2693|lutheran|7292 Kilmanagh Rd|Owendale|MI|48755|(989) 453-2271
 w1144067095|First church of the Brethren|43.0015|-83.7296|mennonite||Flint|MI
-w1156121487|St. Peters Lutheran Church|43.6837|-83.3592|lutheran||Owendale|MI
-w1160309630|St. Paul Lutheran Church|43.4852|-83.3989|lutheran||Caro|MI
+w1156121487|St. Peters Lutheran Church|43.6837|-83.3592|lutheran|9667 Bach Rd|Owendale|MI|48759|(989) 883-3548|https://st-peter-s-lutheran-church-mi-1.hub.biz/
+w1160309630|St. Paul Lutheran Church|43.4852|-83.3989|lutheran|503 S State St|Caro|MI|48723|(989) 673-4214|http://www.stpaulcaro.org/
 w1193647105|Good Shepherd Catholic Church|43.1838|-83.8918|catholic|400 North Saginaw Street|Montrose|MI|48457|(810) 639-7600|https://www.goodshepherdmontrose.org/
-w1203389778|New Community Baptist Church|43.0283|-83.7267|baptist||Flint|MI
-w1208414189|St. Mark Missionary Baptist Church|43.0435|-83.7130|baptist||Flint|MI
-w1208950441|Family Missionary Baptist Church|43.0395|-83.7132|baptist||Flint|MI
+w1203389778|New Community Baptist Church|43.0283|-83.7267|baptist|1375 Lavender Ave|Flint|MI|48504|(810) 767-6354
+w1208414189|St. Mark Missionary Baptist Church|43.0435|-83.7130|baptist|3020 Dupont St|Flint|MI|48504|(810) 234-6609|http://saintmarkmissionarybaptistchurch.placeweb.site
+w1208950441|Family Missionary Baptist Church|43.0395|-83.7132|baptist|2520 DuPont St|Flint|MI|48504|(810) 424-3922|http://www.familybaptistflint.org
 w1208950460|Faith Temple Apostolic Church|43.0425|-83.7131|pentecostal||Flint|MI
-w1226031631|First Trinity Missionary Baptist|43.0084|-83.6860|baptist|1226 Beach Street|Flint|MI|48502
+w1226031631|First Trinity Missionary Baptist|43.0084|-83.6860|baptist|1226 Beach Street|Flint|MI|48502|(810) 234-2653|https://linktr.ee/FirstTrinityFlint
 w1278927757|Sacred Heart Catholic Church|43.4883|-83.4061|catholic|910 West Frank Street|Caro|MI|48723|(989) 672-2104|https://www.cmstchristopher.org/
 w1285768974|Faith Temple Church of God in Christ|43.0662|-83.7232|pentecostal|5802 Fleming Road|Flint|MI|48505|(810) 789-9045|https://www.faithtempleflint.org/
 w1302133204|VisionPointe Church|43.1511|-83.5220|||Otisville|MI
-w1302133551|St. Francis Xavier Catholic Church|43.1699|-83.5197|catholic||Otisville|MI
-w1302591800|St. Timothy Lutheran Church|43.1648|-83.5161|lutheran||Otisville|MI
-w1327590149|Saints Charles & Helena Church|43.1759|-83.7303|catholic||Clio|MI
+w1302133551|St. Francis Xavier Catholic Church|43.1699|-83.5197|catholic|212 Center St|Otisville|MI|48463|(810) 631-6305|http://www.sfxotisville.org/
+w1302591800|St. Timothy Lutheran Church|43.1648|-83.5161|lutheran|450 Wilson Rd|Otisville|MI|48463|(810) 631-4730|http://www.sttimothyotisville.org/
+w1327590149|Saints Charles & Helena Church|43.1759|-83.7303|catholic|230 E Vienna St|Clio|MI|48420|(810) 686-9861|http://sscharlesandhelena.org/
 w1347705542|Bethany Mennonite Church|43.5170|-83.0306|mennonite||Sandusky|MI||||Su 10:00|w
-w1347905827|Mizpah Church|43.5489|-83.0950|other|4619 Van Dyke Road|Cass City|MI|48726
+w1347905827|Mizpah Church|43.5489|-83.0950|other|4619 Van Dyke Road|Cass City|MI|48726|(989) 325-0736|http://www.nonprofitfacts.com/MI/Mizpah-Missionary-Church.html
 w1362886120|Kochville United Methodist Church|43.4950|-83.9729|methodist||Saginaw|MI
-w1365111907|New Life Ministries|43.4298|-83.9250|||Saginaw|MI
-w1365111928|Faith Charity Pentacostal Gospel|43.4295|-83.9307|||Saginaw|MI
+w1365111907|New Life Ministries|43.4298|-83.9250||1401 Janes Ave|Saginaw|MI|48601|(989) 753-1151|https://linktr.ee/newlifebm
+w1365111928|Faith Charity Pentacostal Gospel|43.4295|-83.9307|pentecostal|907 Janes Ave|Saginaw|MI|48607|(989) 753-5473
 w1365111931|Trinity Church|43.4301|-83.9313|||Saginaw|MI
 w1365111952|Charismatic Renewal Center|43.4301|-83.9301|||Saginaw|MI
-w1374614221|Unionville Moravian Church|43.6536|-83.4592|||Unionville|MI
-w1388125479|City Church|43.1757|-83.7350|||Clio|MI
+w1374614221|Unionville Moravian Church|43.6536|-83.4592||2711 Cass St|Unionville|MI|48767|(989) 674-8686|http://unionvillemoravian.org
+w1388125479|City Church|43.1757|-83.7350||218 S Mill St|Clio|MI|48420|(810) 686-7740|http://www.citychurchclio.com/
 w1411831231|Bay Valley Christian Church|43.3533|-83.5812|nondenom|800 State Road|Vassar|MI|48768|(989) 823-8504|https://bayvalleycc.org/
-w1444374081|New Covenant Church|43.1976|-83.7715|methodist|13176 North Linden Road|Clio|MI|48420
+w1444374081|New Covenant Church|43.1976|-83.7715|methodist|13176 North Linden Road|Clio|MI|48420|(810) 686-6571|http://www.churchon75.com/
 w1454279070|Saint Nicholas Orthodox Church|43.0002|-83.6333|orthodox|2143 South Center Road|Burton|MI|48519|(810) 744-0070|https://www.saintnicholasburton.org/|Su 09:30
-w1454581431|St. Stanislaus Kostka Church|43.5804|-83.8809|catholic||Bay City|MI|||https://www.baycityolc.com/history-stanislaus.html
+w1454581431|St. Stanislaus Kostka Church|43.5804|-83.8809|catholic|1503 Kosciuszko Ave|Bay City|MI|48708|(989) 893-6421|https://www.baycityolc.com/history-stanislaus.html
 w1469662872|Cherith Mennonite Church|43.4571|-83.0821|mennonite|6285 Snover Road|Decker|MI|48426
-w1523413330|First Apostolic Church of Mt. Morris|43.1185|-83.6921|pentecostal||Mount Morris|MI
-w1523980191|St. Paul's Missionary Baptist Church|43.0895|-83.7182|baptist||Flint|MI
-w1524369585|Corunna Road Baptist Church|43.0012|-83.7982|baptist|6143 Corunna Road|Flint|MI
+w1523413330|First Apostolic Church of Mt. Morris|43.1185|-83.6921|pentecostal|11650 Church St|Mount Morris|MI|48458|(810) 638-4964|http://facmountmorris.org/
+w1523980191|St. Paul's Missionary Baptist Church|43.0895|-83.7182|baptist|2115 W Coldwater Rd|Flint|MI|48505|(810) 789-4382|http://stpaulbc.homestead.com/index.html
+w1524369585|Corunna Road Baptist Church|43.0012|-83.7982|baptist|6143 Corunna Road|Flint|MI|48532|(810) 732-1911|http://corunnaroadbaptistchurch.placeweb.site
 w1526033708|Grace Transformational Ministries|43.0750|-83.7520||3499 West Carpenter Road|Flint|MI
-w1529612700|Home Baptist Church|43.1326|-83.6952|baptist|8475 North Saginaw Street|Mount Morris|MI|48458
-w1530025314|The Cross Missionary Baptist Church|43.0890|-83.7362|baptist||Flint|MI
+w1529612700|Home Baptist Church|43.1326|-83.6952|baptist|8475 North Saginaw Street|Mount Morris|MI|48458|(810) 686-5290|http://www.homebaptistchurch.org/
+w1530025314|The Cross Missionary Baptist Church|43.0890|-83.7362|baptist|3063 W Coldwater Rd|Flint|MI|48458|(810) 785-1899|https://cross-missionary-baptist.hub.biz/
 w1530029612|Salvation Army LIFE Center|43.0900|-83.7124|salvation|1475 Coldwater Road|Flint|MI
-w1530531782|Upper Room Missionary Baptist Church|43.0674|-83.6944|baptist||Flint|MI
-w1530548132|Mt. Calvary Missionary Baptist Church|43.0583|-83.6945|baptist||Flint|MI
-w1531624342|Mt. Carmel Missionary Baptist Church|43.0612|-83.7244|baptist||Flint|MI
-w1534235207|St. Peter C.M.E. Church|43.0613|-83.6909|||Flint|MI||||Su 11:00
-w1534236097|Grace Deliverance Tabernacle|43.0613|-83.6915|pentecostal|759 East Pierson Road|Flint|MI||(810) 814-6098||Su 11:30
-w1534247603|Mt. Morris Church of Christ|43.1178|-83.6846|churchofchrist||Mount Morris|MI
-w1534562677|Higher Quality of Life Ministries Vision Center|43.0646|-83.6944||5601 North Saginaw Street|Flint|MI
-w1536485571|Kingdom First Church|43.0901|-83.7313|||Flint|MI
-w1536490392|Our Lady of Guadalupe Catholic Church|43.0902|-83.7259|catholic||Flint|MI
+w1530531782|Upper Room Missionary Baptist Church|43.0674|-83.6944|baptist|6009 N Saginaw St|Flint|MI|48505|(810) 789-6445
+w1530548132|Mt. Calvary Missionary Baptist Church|43.0583|-83.6945|baptist|4805 N Saginaw St|Flint|MI|48505|(810) 787-2563|https://www.mtcalvarymbcflint.org/
+w1531624342|Mt. Carmel Missionary Baptist Church|43.0612|-83.7244|baptist|1610 W Pierson Rd|Flint|MI|48504|(810) 785-4421|http://www.mtcarmelflint.org/
+w1534235207|St. Peter C.M.E. Church|43.0613|-83.6909||771 E Pierson Rd|Flint|MI|48505|(810) 785-6321||Su 11:00
+w1534236097|Grace Deliverance Tabernacle|43.0613|-83.6915|pentecostal|759 East Pierson Road|Flint|MI|48505|(810) 814-6098||Su 11:30
+w1534247603|Mt. Morris Church of Christ|43.1178|-83.6846|churchofchrist|1262 South St|Mount Morris|MI|48458|(810) 686-6360|http://mmcoc.org/
+w1534562677|Higher Quality of Life Ministries Vision Center|43.0646|-83.6944||5601 North Saginaw Street|Flint|MI|48505|(810) 789-8256
+w1536485571|Kingdom First Church|43.0901|-83.7313|pentecostal|2452 W Coldwater Rd|Flint|MI|48505|(810) 787-4440|http://KingdomFirst.church/
+w1536490392|Our Lady of Guadalupe Catholic Church|43.0902|-83.7259|catholic|2316 W Coldwater Rd|Flint|MI|48505|(810) 787-5701|http://ologflint.org/
 w1536493422|Glad Tidings Church Ministries|43.0901|-83.7242|||Flint|MI
-w1536495039|King Solomon Missionary Baptist Church|43.0903|-83.7221|baptist|2220 Coldwater Road|Flint|MI
+w1536495039|King Solomon Missionary Baptist Church|43.0903|-83.7221|baptist|2220 Coldwater Road|Flint|MI|48505|(810) 787-9791
 w1536499243|2nd Chance Church|43.0905|-83.7170|||Flint|MI||||Su 11:30
-w1545620340|Vernon Chapel|43.0661|-83.7136|||Flint|MI
-w1545620791|Everlasting Missionary Baptist Church|43.0562|-83.7132|baptist||Flint|MI
-w1547430303|Our Savior Lutheran Church|43.0742|-83.6948|lutheran||Flint|MI
-w1547873292|Eternal Life Ministries|43.0456|-83.7502|||Flint|MI
-w1554295587|Landmark Fellowship Church|43.0529|-83.6934|||Flint|MI
-w1560125576|Shiloh Missionary Baptist Church|43.0360|-83.6932|baptist||Flint|MI
-w1561923228|Unity Presbyterian Church|43.1219|-83.7324|presbyterian||Mount Morris|MI
-w1569378798|Prayer Garden Church of God in Christ|43.0502|-83.7231|pentecostal||Flint|MI
+w1545620340|Vernon Chapel|43.0661|-83.7136|methodist|5802 Dupont St|Flint|MI|48505|(810) 785-5721|http://vernonchapelflint.com/
+w1545620791|Everlasting Missionary Baptist Church|43.0562|-83.7132|baptist|4512 Dupont St|Flint|MI|48505|(810) 787-6931|https://www.mapquest.com/.../everlasting-missionary-baptist-6471034
+w1547430303|Our Savior Lutheran Church|43.0742|-83.6948|lutheran|6901 Saginaw St|Flint|MI|48505|(810) 789-1361
+w1547873292|Eternal Life Ministries|43.0456|-83.7502||3453 W Pasadena Ave|Flint|MI|48504|(810) 733-1772|http://www.eternallifeministries23.adventistchurchconnect.org
+w1554295587|Landmark Fellowship Church|43.0529|-83.6934||4060 N Saginaw St|Flint|MI|48505|(810) 895-2419
+w1560125576|Shiloh Missionary Baptist Church|43.0360|-83.6932|baptist|2120 N Saginaw St|Flint|MI|48505|(810) 785-6271|http://www.shilohmbcflint.org
+w1561923228|Unity Presbyterian Church|43.1219|-83.7324|presbyterian|8126 N Clio Rd|Mount Morris|MI|48458|(810) 686-0821|http://unitypc.org/
+w1569378798|Prayer Garden Church of God in Christ|43.0502|-83.7231|pentecostal|3918 Fleming Rd|Flint|MI|48504|(810) 785-9599|https://linktr.ee/prayergarden3918
 w309266884|Blessed Trinity Catholic Church|43.3308|-83.7260|catholic|958 East Tuscola Road|Frankenmuth|MI|48734|(989) 652-3259|http://www.blessedtrinityfrankenmuth.org/||w
-w357119615|St. Paul Lutheran Church|43.5630|-83.9427|lutheran||Bay City|MI
+w357119615|St. Paul Lutheran Church|43.5630|-83.9427|lutheran|6094 Westside Saginaw Rd|Bay City|MI|48706|(989) 686-7140|http://www.stpaulbaycity.org/
 w405941035|Cathedral of Mary of the Assumption|43.4259|-83.9366|catholic|615 Hoyt Avenue|Saginaw|MI|48607|(989) 752-8119|https://cathedralsaginaw.org/
-w473424526|Grace Episcopal Church|43.0518|-83.3166|episcopal|735 West Nepessing Street|Lapeer|MI|48446||https://gracechurchlapeer.weebly.com/
-w473424531|Immaculate Conception Church|43.0520|-83.3174|catholic|814 West Nepessing Street|Lapeer|MI|48446||https://www.lapeercatholic.org/
-w473662333|St Matthew Church|43.4772|-83.9241|catholic|511 West Cornell Street|Zilwaukee|MI|48604
+w473424526|Grace Episcopal Church|43.0518|-83.3166|episcopal|735 West Nepessing Street|Lapeer|MI|48446|(810) 664-2841|https://gracechurchlapeer.weebly.com/
+w473424531|Immaculate Conception Church|43.0520|-83.3174|catholic|814 West Nepessing Street|Lapeer|MI|48446|(810) 664-8594|https://www.lapeercatholic.org/
+w473662333|St Matthew Church|43.4772|-83.9241|catholic|511 West Cornell Street|Zilwaukee|MI|48604|(989) 755-7336|http://stmatthew.catholicweb.com
 w473662334|Old St Matthew Church|43.4774|-83.9233|catholic|511 West Cornell Street|Zilwaukee|MI|48604
-w473671141|St John Lutheran Church|43.4766|-83.9190|lutheran|318 South Franklin Street|Zilwaukee|MI|48604
-w477387773|Kingdom Life Ministries|43.4298|-83.9360||310 South Jefferson Avenue|Saginaw|MI|48607
-w477387786|New Covenant Christian Center|43.4292|-83.9358||523 Hayden Street|Saginaw|MI|48607
+w473671141|St John Lutheran Church|43.4766|-83.9190|lutheran|318 South Franklin Street|Zilwaukee|MI|48604|(989) 752-4450|http://www.stjohnlutheranchurch.org
+w477387773|Kingdom Life Ministries|43.4298|-83.9360||310 South Jefferson Avenue|Saginaw|MI|48607|(989) 799-0153
+w477387786|New Covenant Christian Center|43.4292|-83.9358||523 Hayden Street|Saginaw|MI|48607|(989) 752-8485|http://www.impactcenternccc.org
 w477544907|St. John Lutheran Church|43.4309|-83.9308|lutheran|915 Federal Avenue|Saginaw|MI|48607|(989) 754-0489|https://stjohnlutheranelcasaginaw.weebly.com/
-w477601665|First Congregational Church|43.4290|-83.9373|reformed|403 South Jefferson Avenue|Saginaw|MI|48607|(989) 754-6565
-w479417306|Warren Avenue Presbyterian Church|43.4279|-83.9342|presbyterian|510 South Warren Avenue|Saginaw|MI|48607|(989) 752-6474
+w477601665|First Congregational Church|43.4290|-83.9373|reformed|403 South Jefferson Avenue|Saginaw|MI|48607|(989) 754-6565|http://www.fcc-saginaw.org/
+w479417306|Warren Avenue Presbyterian Church|43.4279|-83.9342|presbyterian|510 South Warren Avenue|Saginaw|MI|48607|(989) 752-6474|http://warrenpa.net/
 w482303658|Holy Communion Gospel Center|43.4237|-83.9280|pentecostal|1245 East Genesee Avenue|Saginaw|MI|48607|(989) 752-3993
-w53436701|Saint Paul's Evangelical Lutheran Church (WELS)|43.4213|-83.9684|lutheran||Saginaw|MI|||||w
+w53436701|Saint Paul's Evangelical Lutheran Church (WELS)|43.4213|-83.9684|lutheran|1020 Court St|Saginaw|MI|48602|(989) 799-3271|http://www.stpls.org/||w
 w53610270|Saint John's Evangelical Lutheran Church (LCMS)|43.5371|-83.9873|lutheran||Bay City|MI
-w547344816|Fragrance of Christ Ministries|43.0641|-83.8514|||Flushing|MI|48433
-w547344837|St Robert Catholic Church|43.0651|-83.8532|catholic|310 North Cherry Street|Flushing|MI|48433
-w55056048|Michigan Avenue Baptist Church|43.4170|-83.9660|baptist|203 South Michigan Avenue|Saginaw|MI|48602
+w547344816|Fragrance of Christ Ministries|43.0641|-83.8514||123 N Beech St|Flushing|MI|48433|(810) 487-9789
+w547344837|St Robert Catholic Church|43.0651|-83.8532|catholic|310 North Cherry Street|Flushing|MI|48433|(810) 659-2501|http://www.srbcatholic.com/
+w55056048|Michigan Avenue Baptist Church|43.4170|-83.9660|baptist|203 South Michigan Avenue|Saginaw|MI|48602|(989) 793-8555|http://www.mabcsaginaw.org
 w578957902|First Baptist Church of Lapeer|43.0643|-83.3215|baptist|1212 Knollwood Drive|Lapeer|MI|48446|(810) 664-8814|https://firstbaptistlapeer.org/
-w607830159|Westside Baptist Church|43.0468|-83.7764|baptist||Flint|MI
-w607830162|Mayfair Bible Church|43.0591|-83.7869|nondenom||Flushing|MI
-w608988538|St. John's the Evangilist|43.0331|-83.5205|catholic|404 North Dayton Street|Davison|MI|48423||https://stjohndavison.org/
+w607830159|Westside Baptist Church|43.0468|-83.7764|baptist|5090 Pasadena Ave|Flint|MI|48433|(810) 733-2419|http://www.westside-church.com
+w607830162|Mayfair Bible Church|43.0591|-83.7869|nondenom|5339 W Pierson Rd|Flushing|MI|48433|(810) 733-7130|http://www.mayfairbible.org/
+w608988538|St. John's the Evangilist|43.0331|-83.5205|catholic|404 North Dayton Street|Davison|MI|48423|(810) 653-2377|https://stjohndavison.org/
 w611871873|Davison Free Methodist Church|43.0342|-83.5120|methodist|502 Church Street|Davison|MI|48423|(810) 653-6108|https://www.dfmchurch.org
 w613943309|Saint Elizabeth Catholic Church|43.3157|-83.0833|catholic||Marlette|MI
-w613964701|Church of Christ|43.0151|-83.5130|churchofchrist|10122 Lapeer Road|Davison|MI
-w619009615|First Baptist Church of Davison|43.0336|-83.5158|baptist|208 East 4th Street|Davison|MI|48423
+w613964701|Church of Christ|43.0151|-83.5130|churchofchrist|10122 Lapeer Road|Davison|MI|48423|(810) 412-4423|http://www.davisonchurchofchrist.com/
+w619009615|First Baptist Church of Davison|43.0336|-83.5158|baptist|208 East 4th Street|Davison|MI|48423|(810) 653-6550|http://www.fbcdavison.org/
 w619009619|Davison United Methodist Church|43.0332|-83.5164|methodist|207 East 3rd Street|Davison|MI|48423|(810) 653-5272|https://www.umc.org/en/find-a-church/church?id=52280|Su 12:00
 w632423821|Zion Evangelical Lutheran Church|43.4227|-83.9694|other||Saginaw|MI
-w636390334|Blessed Sacrament|43.0083|-83.5825|catholic||Flint|MI
-w651728087|Frankenmuth Bible Church|43.3339|-83.7385|nondenom|210 South Main Street|Frankenmuth|MI|48734
-w651815818|Saint Martin Lutheran Church|43.2655|-83.7365|lutheran|10995 Canada Road|Birch Run|MI|48415||https://www.stmartinbirchrun.org/
-w653980827|St. Dunstan's|43.0346|-83.4990|episcopal||Davison|MI
-w659180447|Trinity Lutheran Church|43.0350|-83.5269|lutheran||Davison|MI
-w666514152|St Paul's Episcopal Church|43.0139|-83.6884|episcopal||Flint|MI
+w636390334|Blessed Sacrament|43.0083|-83.5825|catholic|6340 Roberta St|Flint|MI|48509|(810) 742-3151|http://blessedsacramentburton.catholicweb.com
+w651728087|Frankenmuth Bible Church|43.3339|-83.7385|nondenom|210 South Main Street|Frankenmuth|MI|48734|(989) 652-3535|http://frankenmuthbible.com/
+w651815818|Saint Martin Lutheran Church|43.2655|-83.7365|lutheran|10995 Canada Road|Birch Run|MI|48415|(989) 624-9204|https://www.stmartinbirchrun.org/
+w653980827|St. Dunstan's|43.0346|-83.4990|episcopal|1523 N Oak Rd|Davison|MI|48423|(810) 653-2430|http://www.stdunstansdavison.org
+w659180447|Trinity Lutheran Church|43.0350|-83.5269|lutheran|706 W Flint St|Davison|MI|48423|(810) 658-3000|http://www.TrinityDavison.org/
+w666514152|St Paul's Episcopal Church|43.0139|-83.6884|episcopal|711 S Saginaw St|Flint|MI|48502|(810) 234-8637|https://stpaulschurchflint.com/giving/capital-campaign/
 w667932748|Restored Life Church|43.0426|-83.4372|||Davison|MI
-w670848324|Saint Matthew's Catholic Church|43.0130|-83.6910|catholic||Flint|MI||||Su 10:00; Su 15:00; Mo-Fr 12:10
-w678757790|St. John Missionary Baptist Church|43.0068|-83.6812|baptist||Flint|MI
-w682317589|Oregon United Methodist|43.1126|-83.4253|methodist||Columbiaville|MI
-w68523968|Peace Lutheran Church|43.4314|-83.9916|lutheran||Saginaw|MI
-w686774926|Riverside Tabernacle|43.0192|-83.6841|other||Flint|MI
+w670848324|Saint Matthew's Catholic Church|43.0130|-83.6910|catholic|701 Church St|Flint|MI|48502|(810) 232-0880|http://www.stmatthewflint.org/|Su 10:00; Su 15:00; Mo-Fr 12:10
+w678757790|St. John Missionary Baptist Church|43.0068|-83.6812|baptist|1525 S Saginaw St|Flint|MI|48503|(810) 767-2707|http://sjccflint.com/welcome
+w682317589|Oregon United Methodist|43.1126|-83.4253|methodist|2985 German Rd|Columbiaville|MI|48421|(810) 793-6828|http://www.umc.org
+w68523968|Peace Lutheran Church|43.4314|-83.9916|lutheran|3427 Adams Ave|Saginaw|MI|48602|(989) 793-9025|https://peacesaginaw.org
+w686774926|Riverside Tabernacle|43.0192|-83.6841|other|429 Nb Chavez Dr|Flint|MI|48503|(810) 234-6246|http://rtflint.org/
 w687266869|The Point|43.0111|-83.6938|||Flint|MI
-w704400566|Davison Missionary Church|43.0336|-83.5383|||Davison|MI
-w704433702|Friendship Free Will Baptist Church|43.0330|-83.5724|baptist||Davison|MI
-w704433703|Heritage United Church-Christ|43.0330|-83.5733|presbyterian||Davison|MI
+w704400566|Davison Missionary Church|43.0336|-83.5383||1481 N Gale Rd|Davison|MI|48423|(810) 653-2484|http://www.davisonmc.org/
+w704433702|Friendship Free Will Baptist Church|43.0330|-83.5724|baptist|7110 Davison Rd|Davison|MI|48423|(810) 412-4444|http://www.fshpdavison.com/
+w704433703|Heritage United Church-Christ|43.0330|-83.5733|presbyterian|7074 Davison Rd|Davison|MI|48423|(810) 653-1151|https://church-of-christ.org
 w704433734|Lighthouse Family Church|43.0169|-83.5666|||Davison|MI
-w704433750|Grace Presbyterian Church|43.0217|-83.5544|presbyterian||Davison|MI
+w704433750|Grace Presbyterian Church|43.0217|-83.5544|presbyterian|1084 N Irish Rd|Davison|MI|48423|(810) 265-1939
 w707984947|Davison Assembly of God|43.0134|-83.5378|pentecostal||Davison|MI
 w746470722|Our Savior Lutheran Church|43.8059|-83.0014|lutheran|123 West Irwin Street|Bad Axe|MI|48413
-w746470725|St. Paul's Episcopal Church|43.8022|-83.0022|episcopal|139 West Huron Avenue|Bad Axe|MI|48413
-w746470727|Free Methodist Church|43.8227|-83.0075|methodist|165 Pigeon Road|Bad Axe|MI|48413
-w746470728|First Baptist Church|43.8028|-83.0123|baptist|120 North Outer Drive|Bad Axe|MI|48413
+w746470725|St. Paul's Episcopal Church|43.8022|-83.0022|episcopal|139 West Huron Avenue|Bad Axe|MI|48413|(989) 269-7571
+w746470727|Free Methodist Church|43.8227|-83.0075|methodist|165 Pigeon Road|Bad Axe|MI|48413|(989) 269-8664|http://bafreemethodist.org
+w746470728|First Baptist Church|43.8028|-83.0123|baptist|120 North Outer Drive|Bad Axe|MI|48413|(989) 269-7519|https://www.youtube.com/@BadAxeFBC
 w746470730|Bad Axe Seventh-Day Adventist Church|43.8041|-83.0036|adventist|229 Willis Street|Bad Axe|MI|48413
 w746470731|Calvary Baptist Church|43.8022|-83.0204|baptist|886 South Van Dyke Road|Bad Axe|MI
-w755081317|Heritage Church|43.0293|-83.0730|||Imlay City|MI
-w755329658|Grace Community Christian Fellowship|43.0333|-83.6400|||Flint|MI|||https://grace247.org
-w755351069|Sacred Heart Church|43.0167|-83.0802|catholic|700 Maple Vista Street|Imlay City|MI|48444|(810) 724-1135
-w755641823|Macedonia Missionary Baptist Church|43.0879|-83.6950|baptist||Flint|MI
+w755081317|Heritage Church|43.0293|-83.0730||543 N Cedar St|Imlay City|MI|48444|(810) 721-7570|https://heritagechurch.com/
+w755329658|Grace Community Christian Fellowship|43.0333|-83.6400||3707 Davison Rd|Flint|MI|48506|(810) 600-4722|https://grace247.org
+w755351069|Sacred Heart Church|43.0167|-83.0802|catholic|700 Maple Vista Street|Imlay City|MI|48444|(810) 724-1135|http://www.sacredheart-stcornelius.org/
+w755641823|Macedonia Missionary Baptist Church|43.0879|-83.6950|baptist|G5443 Saginaw St|Flint|MI|48505|(810) 787-1561|http://macedoniaflint.org/
 w755642195|St. Mary Catholic Church|43.1129|-83.6938|catholic|11110 North Saginaw Road|Mount Morris|MI|48458|(810) 686-3920|https://stmarymountmorris.org/
-w755642216|First United Methodist Church|43.1191|-83.6922|methodist||Mount Morris|MI
-w768976294|New Heaven Church|43.0610|-83.7403|||Flint|MI
+w755642216|First United Methodist Church|43.1191|-83.6922|methodist|808 E Mt Morris St|Mount Morris|MI|48458|(810) 686-3870|http://www.umc.org
+w768976294|New Heaven Church|43.0610|-83.7403|baptist|3184 Pierson Rd|Flint|MI|48504|(810) 785-7339|https://businessfinder.mlive.com
 w768976541|Jackson Memorial Temple Church Of God In Christ Inc. The Historic Pilgrim Temple Church|43.0747|-83.7391|pentecostal|3155 West Carpenter Road|Flint|MI|48504|(810) 785-1050|https://jmtcogic.org/
-w768976542|Carpenter Rd. Apostolic Church|43.0759|-83.7543|pentecostal|G-4010 West Carpenter Road|Flint|MI
-w768976830|Reaching The World Ministries International|43.0598|-83.7554|||Flint|MI
-w769059471|Prine Run Church of Christ|43.1763|-83.7142|churchofchrist||Clio|MI
+w768976542|Carpenter Rd. Apostolic Church|43.0759|-83.7543|pentecostal|G-4010 West Carpenter Road|Flint|MI|48504|(810) 787-2790|http://www.refugetempleflint.com
+w768976830|Reaching The World Ministries International|43.0598|-83.7554||4063 W Pierson Rd|Flint|MI|48504|(810) 407-8658|http://RTWMI.ORG/
+w769059471|Prine Run Church of Christ|43.1763|-83.7142|churchofchrist|11549 N Saginaw Rd|Clio|MI|48420|(810) 441-4958|http://pinerunchurch.org/
 w775995981|Montrose Baptist Church|43.1756|-83.8855|baptist|300 East State Street|Montrose|MI|48457|(810) 639-6410|https://montrosebaptistchurch.com/
-w776275122|Assembly of God Church|43.4812|-83.4085|pentecostal||Caro|MI
-w809879338|The River Church|43.0441|-83.5579||2361 Irish Road|Davison|MI|48423|||Su 10:30
-w822310727|Saint Patrick's Church|43.3194|-83.1797|catholic|9851 Main Street|Clifford|MI|48727
+w776275122|Assembly of God Church|43.4812|-83.4085|pentecostal|1543 Van Geisen Rd|Caro|MI|48723|(989) 673-5414|http://caroassemblyofgod.org/
+w809879338|The River Church|43.0441|-83.5579||2361 Irish Road|Davison|MI|48423|(248) 328-0490|http://theriverchurch.cc/|Su 10:30
+w822310727|Saint Patrick's Church|43.3194|-83.1797|catholic|9851 Main Street|Clifford|MI|48727|(989) 761-7540|http://www.stedwardsclifford.com/
 w843717910|Gethsemane|43.4455|-83.9840|lutheran||Saginaw|MI
 w910395447|Prince of Peace Missionary Baptist Church|43.0218|-83.7123|baptist|1417 Stevenson Street|Flint|MI|48504|(810) 238-3076|https://www.princeofpeacembc.com
 w911687438|Bethel Assembly of God|43.0114|-83.5941|pentecostal||Flint|MI
-w914277550|Encounter Church|43.0106|-83.5898|||Flint|MI
-w914277552|Grace Harvest Church|43.0097|-83.5870|pentecostal||Flint|MI
+w914277550|Encounter Church|43.0106|-83.5898||6150 Lapeer Rd|Flint|MI|48509|(810) 743-0552|https://encounterchurch.org
+w914277552|Grace Harvest Church|43.0097|-83.5870|pentecostal|1350 S Packard Ave|Flint|MI|48509|(810) 743-5370
 w923757089|Fairhaven Church|43.7985|-83.3979|||Sebewaing|MI
 w954774979|Cross Lutheran|43.8257|-83.2722|lutheran|200 Ruppert Street|Pigeon|MI|48755
-w957366223|St. Francis Borgia|43.8303|-83.2774|catholic|25 Moeller Street|Pigeon|MI|48755
+w957366223|St. Francis Borgia|43.8303|-83.2774|catholic|25 Moeller Street|Pigeon|MI|48755|(989) 453-2151|http://www.saintfrancisborgia.org
 w957368459|Bluewater Thumb Youth-Christ|43.8302|-83.2741|||Pigeon|MI
-w957368489|Salem United Methodist Church|43.8310|-83.2673|methodist||Pigeon|MI
-w957368860|First United Methodist Church|43.8306|-83.2656|methodist||Pigeon|MI
-w962367251|Caseville Methodist Church|43.9449|-83.2737|methodist||Caseville|MI
-w962666439|New Life Ministries Church|43.8950|-83.0031|pentecostal||Kinde|MI
-w962666440|Filion Church of the Nazarene|43.8946|-83.0037|nazarene||Kinde|MI
-w962966519|Bay Port United Methodist Church|43.8499|-83.3711|methodist||Pigeon|MI
-w962974119|Bay Port Community of Christ|43.8485|-83.3775|churchofchrist||Pigeon|MI
-w963749410|St. John's Lutheran Church|43.7564|-83.3557|lutheran||Owendale|MI
+w957368489|Salem United Methodist Church|43.8310|-83.2673|methodist|23 Mabel St|Pigeon|MI|48755|(989) 453-2552|https://salemgmc.com/whats-new/
+w957368860|First United Methodist Church|43.8306|-83.2656|methodist|7102 E Michigan Ave|Pigeon|MI|48755|(989) 453-2475|https://pigeonfirstumc.org/
+w962367251|Caseville Methodist Church|43.9449|-83.2737|methodist|6490 Main St|Caseville|MI|48725|(989) 856-4009
+w962666439|New Life Ministries Church|43.8950|-83.0031|pentecostal|3478 N Van Dyke Rd|Kinde|MI|48413|(989) 269-2709|http://newlifeministriespentecostalchurch.synthasite.com
+w962666440|Filion Church of the Nazarene|43.8946|-83.0037|nazarene|3469 N Van Dyke Rd|Kinde|MI|48432|(989) 269-7839
+w962966519|Bay Port United Methodist Church|43.8499|-83.3711|methodist|836 N 2nd St|Pigeon|MI|48720|(989) 553-2161|http://www.bayportchamber.com/churches.htm
+w962974119|Bay Port Community of Christ|43.8485|-83.3775|churchofchrist|755 Orr St|Pigeon|MI|48720|(989) 656-7281|http://www.cofchrist.org
+w963749410|St. John's Lutheran Church|43.7564|-83.3557|lutheran|9456 Kilmanagh Rd|Owendale|MI|48759
 w963753317|Kilmanaugh United Methodist|43.7703|-83.3566|methodist||Owendale|MI
-w963997850|Community Wesleyan Church of Elkton|43.8175|-83.1865|methodist||Elkton|MI
+w963997850|Community Wesleyan Church of Elkton|43.8175|-83.1865|methodist|5171 Whalen St|Elkton|MI|48731|(989) 375-4530
 w963997866|Elkton United Methodist Church|43.8150|-83.1814|methodist||Elkton|MI
-w964024598|Elkton Missionary Church|43.8244|-83.1796|||Elkton|MI
+w964024598|Elkton Missionary Church|43.8244|-83.1796||220 Main St|Elkton|MI|48731|(989) 375-2597|https://elktonmc.com
 w964026515|Trinity Evangelical Lutheran|43.8214|-83.1786|lutheran||Elkton|MI
-w965737857|Owendale United Methodist Church|43.7292|-83.2699|methodist||Owendale|MI
-w966757007|Cornerstone Ministries|43.7993|-83.0001|pentecostal||Bad Axe|MI
+w965737857|Owendale United Methodist Church|43.7292|-83.2699|methodist|7370 Main St|Owendale|MI|48754|(989) 373-5001
+w966757007|Cornerstone Ministries|43.7993|-83.0001|pentecostal|262 S Port Crescent St|Bad Axe|MI|48413|(989) 269-7119
 w970170984|Evangel Life Assembly of God Church|43.7963|-83.0523|pentecostal||Bad Axe|MI

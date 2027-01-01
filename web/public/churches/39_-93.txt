@@ -1,7 +1,7 @@
 n13866923501|TimberLake Christian Church|39.3976|-92.4215|||Moberly|MO
-n13905505804|Cairo Baptist Church|39.5123|-92.4416|baptist||Cairo|MO
-n13905506107|Cairo Christian Church|39.5103|-92.4421|||Cairo|MO
-n13907302705|First Baptist Church|39.9013|-92.4799|baptist||La Plata|MO
+n13905505804|Cairo Baptist Church|39.5123|-92.4416|baptist|206 N Main St|Cairo|MO|65239|(660) 263-3960
+n13905506107|Cairo Christian Church|39.5103|-92.4421||104 Baker St|Cairo|MO|65239|(660) 263-3121
+n13907302705|First Baptist Church|39.9013|-92.4799|baptist|319 N Atterberry St|La Plata|MO|63530|(660) 239-4324|http://atlantafbc.com
 n358023034|Antioch Church|39.6981|-92.5813|||Bevier|MO
 n358023151|Asbury Church|39.3570|-92.8974|||Keytesville|MO
 n358023925|Bennett Church|39.4847|-92.8888|||Keytesville|MO
@@ -15,12 +15,12 @@ n358024417|Beulah Church|39.5475|-92.8660|||Marceline|MO
 n358024505|Big Spring Church|39.0340|-92.5488|||Rocheport|MO
 n358026817|Chapel Hill Church|39.6831|-92.4569|||Macon|MO
 n358026826|Chariton Church|39.2875|-92.7830|||Armstrong|MO
-n358026829|Chariton Ridge Church|39.9114|-92.6135|||Elmer|MO
+n358026829|Chariton Ridge Church|39.9114|-92.6135|baptist|19207 State Highway 3|Elmer|MO|63530|(660) 768-5615
 n358026997|Church of the Brethren|39.9025|-92.2363|mennonite||Novelty|MO
 n358027903|Concord Church|39.1114|-92.9730|||Marshall|MO
 n358027907|Concord Church|39.7117|-92.6282|||Callao|MO
 n358028063|Corinth Church|39.5342|-92.9324|||Keytesville|MO
-n358028305|Crossroads Church|39.7573|-92.4666|||Macon|MO
+n358028305|Crossroads Church|39.7573|-92.4666||1816 N Missouri St|Macon|MO|63552|(660) 385-4813|http://www.crossroadsmo.church/
 n358028387|Cumberland Chapel|39.5867|-92.6605|||Macon|MO
 n358029383|Elm Ridge Church|39.3614|-92.9291|||Keytesville|MO
 n358029507|Enon Church|39.8264|-92.5827|||Callao|MO
@@ -55,24 +55,24 @@ n358036792|Mount Salem Church|39.6225|-92.4860|||Jacksonville|MO
 n358036796|Mount Salem Church|39.8809|-92.3177|||Macon|MO
 n358036800|Mount Salem Church|39.9873|-92.0505|||Bethel|MO
 n358037135|Mount Zion Church|39.0921|-92.6763|||Fayette|MO
-n358037140|Mount Zion Church|39.5995|-92.8138|||Marceline|MO
+n358037140|Mount Zion Church|39.5995|-92.8138|methodist|34780 Highway D|Marceline|MO|65281|(660) 695-3287
 n358037155|Mount Zion Church|39.7825|-92.6496|||Callao|MO
 n358037161|Mount Zion Church|39.8170|-92.8005|||New Cambria|MO
 n358037414|Myers Chapel|39.2217|-92.5057|||Higbee|MO
 n358037599|Nester Chapel|39.9586|-92.9194|||Kirksville|MO
 n358037905|New Hope Church|39.2234|-92.5262|||Higbee|MO
-n358037907|New Hope Church|39.3483|-92.3286|||Renick|MO
-n358037977|New Providence Church|39.0078|-92.4016|||Columbia|MO
+n358037907|New Hope Church|39.3483|-92.3286||1046 Highway Y|Renick|MO|65243|(660) 263-6640|http://www.nhchurch.org
+n358037977|New Providence Church|39.0078|-92.4016|||Columbia|MO|65202||http://newprovidencechurch.placeweb.site
 n358038003|New Salem Church|39.6586|-92.5710|||Macon|MO
 n358038427|Oak Ridge Church|39.6736|-92.1571|||Shelbina|MO
 n358039150|Peden Chapel|39.6864|-92.8866|||Marceline|MO
 n358039382|Plainview Church|39.6461|-92.8596|||Marceline|MO
 n358039610|Pleasant Prairie Church|39.9213|-92.0530|||Bethel|MO
-n358039706|Pleasant Wood Church|39.4117|-92.7324|||Salisbury|MO
+n358039706|Pleasant Wood Church|39.4117|-92.7324|baptist|39548 Pleasant Woods Rd|Salisbury|MO|65281|(573) 219-0731
 n358039915|Prairie Valley Church|39.4534|-92.7896|||Salisbury|MO
 n358040767|Saint Francis Cabrini Church|39.4701|-92.0107|||Paris|MO
 n358040895|Saint Joseph Church|39.5956|-92.9927|||Marceline|MO
-n358041141|Saint Paul Church|39.1417|-92.9805|||Gilliam|MO
+n358041141|Saint Paul Church|39.1417|-92.9805|lutheran|37507 E|Gilliam|MO|65349
 n358041293|Salem Church|39.1214|-92.9635|||Gilliam|MO
 n358043814|Ten Mile Church|39.8084|-92.3438|||Macon|MO
 n358044223|Union Chapel|39.9199|-92.8244|||Kirksville|MO
@@ -90,13 +90,13 @@ n358046451|Mount Olive Church|39.4689|-92.5130|||Huntsville|MO
 n358046452|Mount Pleasant Church|39.5028|-92.1716|||Holliday|MO
 n358046455|Mount Zion Church|39.3884|-92.0523|||Paris|MO
 n358046458|New Hope Church|39.4618|-92.6160|||Clifton Hill|MO
-n358046459|Oak Grove Church|39.5631|-92.2091|||Madison|MO
-n358046470|Pleasant Green Church|39.5198|-92.2152|||Madison|MO
+n358046459|Oak Grove Church|39.5631|-92.2091|baptist||Madison|MO|65263|(660) 291-5164
+n358046470|Pleasant Green Church|39.5198|-92.2152|baptist|14576 Route K|Madison|MO|65263|(660) 291-4867
 n358046484|Pleasant Hill Church|39.4981|-92.4969|||Cairo|MO
 n358046504|Providence Church|39.3892|-92.5682|||Huntsville|MO
 n358046520|Salem Church|39.5373|-92.0029|||Paris|MO
 n358046521|Salem Church|39.5884|-92.3652|||Jacksonville|MO
-n358046529|Sweet Springs Church|39.3811|-92.5268|||Moberly|MO
+n358046529|Sweet Springs Church|39.3811|-92.5268|baptist|1027 County Road 2445|Moberly|MO|65259|(660) 277-3963|http://www.sweetspringsbaptist.com/
 n358046533|Union Chapel|39.5803|-92.6144|||Jacksonville|MO
 n358046534|Union Baptist Church|39.3898|-92.6163|baptist||Clifton Hill|MO
 n358046539|Appleman Church|39.2645|-92.1974|||Centralia|MO
@@ -104,7 +104,7 @@ n358046557|Bethlehem Church|39.2682|-92.0626|||Centralia|MO
 n358046632|Liberty Church|39.2192|-92.0107|||Centralia|MO
 n358046697|New Hope Church|39.1727|-92.0499|||Centralia|MO
 n358046715|Pleasant Grove Church|39.3020|-92.2530|||Sturgeon|MO
-n358046744|Salt River Church|39.1295|-92.0338|||Centralia|MO
+n358046744|Salt River Church|39.1295|-92.0338||14426 Audrain Rd 965|Centralia|MO|65285
 n358046943|Pleasant View Church|39.8709|-92.9849|||Brookfield|MO
 n358049209|Mennonite Church|39.9025|-92.2366|mennonite||Novelty|MO
 n358049255|Hagers Grove Church|39.8305|-92.2236|||Clarence|MO
@@ -115,56 +115,204 @@ n358051982|Church of God|39.6670|-92.2605|pentecostal||Clarence|MO
 n358052061|Eucebia Church|39.9781|-92.2613|||Novelty|MO
 n358052443|Saint Michael Church|39.8489|-92.1990|||Clarence|MO
 n358052489|Union Church|39.6631|-92.2607|||Clarence|MO
-n358054980|White Oak Church|39.8595|-92.7291|||New Cambria|MO
+n358054980|White Oak Church|39.8595|-92.7291|churchofchrist|23003 MO-149|New Cambria|MO|63539|(660) 486-3370|http://www.church-of-christ.org
 n358054987|Chariton Church|39.8531|-92.6360|||Callao|MO
 n358054989|Valley Chapel|39.8553|-92.6535|||Callao|MO
 n358057461|Mount Arnold Church|39.0132|-92.6239|||Rocheport|MO
 n358057597|Union Church|39.0592|-92.5629|||Rocheport|MO
-n358057608|Sharon Church|39.2750|-92.6349|||Armstrong|MO
+n358057608|Sharon Church|39.2750|-92.6349|nondenom|1741 State Route U|Armstrong|MO|65230|(660) 273-2316
 n358063974|Hickory Grove Church|39.0641|-92.1241|||Columbia|MO
 n358064388|Mount Hope Church|39.0217|-92.2313|||Columbia|MO
 n358064560|Oak Chapel|39.0066|-92.1258|||Columbia|MO
-n358064705|Pleasant Grove Church|39.0250|-92.0299|||Columbia|MO
+n358064705|Pleasant Grove Church|39.0250|-92.0299|methodist|3686 State Rd E|Columbia|MO|65231|(573) 387-4822|http://www.mypgumc.org/
 n358065303|Westminster Church|39.0342|-92.0335|||Columbia|MO
-w1021755140|Friendship Church|39.3131|-92.1589||2045 State Highway EE|Centralia|MO|65240||https://www.friendshipchristianchurch.org/
-w1104195296|First Assembly of God|39.4174|-92.4141|pentecostal||Moberly|MO
+o104035899188303|Hallsville United Methodist Church|39.0881|-92.2505|methodist|11700 N Route B|Hallsville|MO|65255|(573) 696-2578|https://hallsvilleumc.org
+o104310044418712|Jefferson Avenue United Methodist Church|39.4303|-92.4321|methodist|323 Jefferson Ave|Moberly|MO|65270|(660) 263-1745|http://www.jeffersonaveumc.com/
+o105224901740279|Bethel AME Church|39.7339|-92.4729|methodist|101 E 3rd St|Macon|MO|63552|(660) 385-7870|http://www.bethelamemacon.org/
+o107365590144499|Parkview Christian Church|39.1963|-92.1387||120 E Gano Chance Dr|Centralia|MO|65240|(573) 682-2494|http://www.parkviewcentralia.org/
+o111649662650475|New Beginnings Christian Center|39.2123|-92.1485||905 W Rodney Griffin St|Centralia|MO|65240|(573) 682-3814|http://www.newbeginningsmo.com
+o111658994848308|New Franklin United Methodist Church|39.0163|-92.7368|methodist|107 N Missouri St|New Franklin|MO|65274
+o119662137729205|Immanuel Lutheran Church|39.4229|-92.8029|lutheran|124 W 3rd St|Salisbury|MO|65281|(660) 388-5192
+o12206495291478|Bible Baptist Church|39.0187|-92.7449|baptist|4001 MO-5|New Franklin|MO|65274|(660) 848-2476|http://bbcnf.org/
+o123545015916856|Huntsville Christian Church|39.4402|-92.5427|methodist|105 E Elm St|Huntsville|MO|65259|(660) 277-4264|http://www.disciples.org/congregation/listing/huntsville-christian-church/claim
+o124734357827383|First Christian Church|39.4812|-92.0013|disciples|108 N Washington St|Paris|MO|65275|(660) 327-4440|https://disciples.org/congregations/claiming-their-names
+o125154141819586|Bethany Baptist Church|39.7127|-92.9474|baptist|305 E Howell Ave|Marceline|MO|64658|(660) 376-3377|https://bethanymarceline.com/
+o126131980376395|The Gathering Biker Church|39.4448|-92.4232||1101 E Highway 24|Moberly|MO|65270
+o12875121652486|Renick Community Church|39.3417|-92.4156|nondenom|301 Hubbard|Renick|MO|65243|(660) 346-6959
+o129725894948788|Faith Baptist Church|39.7357|-92.4714|baptist|57 S Rubey St|Macon|MO|63552|(660) 385-4133|http://www.faithbaptistmacon.com/
+o131891070623311|United Methodist Church|39.4354|-92.9378|methodist|200 N Ridge St|Keytesville|MO|65261|(660) 288-3260|http://www.umc.org
+o132008224654716|Seventh-day Adventist Church|39.2186|-92.1390|adventist|320 MO-22|Centralia|MO|65240|(573) 682-1322|http://www.adventist.org
+o133836190427499|Moberly First Church of God|39.4242|-92.4249|pentecostal|803 Union Ave|Moberly|MO|65270|(660) 263-3030|http://www.moberlyfcog.org/
+o134700638088663|Atlanta Christian Church|39.8965|-92.4819||218 S Williamson St|Atlanta|MO|63530|(660) 239-4332|https://sites.google.com/view/atlantachristianchurch63530/home
+o136721679394383|Faith Family Church|39.1521|-92.6904||710 N Church St|Fayette|MO|65248|(660) 248-2209|http://www.faith-family.org/
+o13907289083508|Campbell Chapel African Methodist Episcopal Church|39.2267|-92.8413|methodist|602 Commerce St|Glasgow|MO|65254||https://www.ame-church.com/
+o142396781860723|First Baptist Church|39.7507|-92.5641|baptist|411 N Macon St|Bevier|MO|63532|(660) 773-6799|https://www.bevierfirstbaptist.com
+o147383619642093|United Trinity Church|39.7589|-92.4516|pentecostal|31592 Lily St|Macon|MO|63552|(660) 385-6409|http://www.unitedtrinity.org/
+o148202205315986|Crosspoint Church|39.4326|-92.4315||401 Chandler St|Moberly|MO|65270|(660) 651-2910|https://goo.gl/maps/LDeKBZVrYMT2
+o149418650090637|Countryside Baptist Church|39.0846|-92.3399|baptist|11171 N Highway VV|Columbia|MO|65202|(573) 443-1076|http://countrysidebible.com
+o150092489296633|New Horizons Church of the Nazarene, Hallsville, MO|39.1135|-92.2269|nazarene|545 N Route B|Hallsville|MO|65255|(573) 696-2100
+o152762903371707|St Mary's Catholic Rectory|39.6919|-92.0363|catholic|307 E Chestnut St|Shelbina|MO|63468|(573) 588-4498|http://www.stmaryshelbina.org/
+o154299512847537|Open Arms Baptist Church|39.7347|-92.4744|baptist|202 Crescent Dr|Macon|MO|63552|(660) 385-3394|http://www.openarmsbaptist.com/
+o155106445706609|Sacred Heart Catholic Church|39.7491|-92.5644|catholic|301 N Macon St|Bevier|MO|63532|(660) 385-3792
+o155202336732437|Moberly Independent Holiness Church|39.4168|-92.4311|pentecostal|349 Woodland Ave|Moberly|MO|65270|(660) 263-2311|http://www.moberlyihc.com/
+o155435282965398|Gospel Tabernacle|39.4489|-92.4113||1399 US-24|Moberly|MO|65270|(660) 277-1027
+o163404122237611|Granville Christian Church|39.5622|-92.0955||20913 State Hwy J|Paris|MO|65275
+o164661647477551|First Baptist Church|39.0173|-92.7351|baptist|206 E Broadway St|New Franklin|MO|65274|(660) 848-2162|http://www.fbcnewfranklin.com
+o167922220617593|North Park Baptist Church|39.4292|-92.4315|baptist|401 Franklin Ave|Moberly|MO|65270|(660) 263-1003|http://www.mynpbc.org/
+o168725039789978|Church of Christ|39.2206|-92.1344|churchofchrist|731 Jefferson St|Centralia|MO|65240|(573) 682-5755|https://www.church-of-christ.org
+o168914473935551|Mt Airy Baptist Church|39.4433|-92.0972|baptist|21034 Monroe Road 870|Paris|MO|65275|(660) 327-4866
+o169809344450916|Central Christian Church|39.4174|-92.4407||201 S 4th St|Moberly|MO|65270|(660) 263-1561|http://www.cccmoberly.org/
+o170263287097351|Church of Christ|39.7132|-92.9490|churchofchrist|224 E Howell Ave|Marceline|MO|64658|(660) 376-2664
+o17533724973034|First Baptist Church|39.8080|-92.0408|baptist|207 E 2nd St|Shelbyville|MO|63469|(573) 633-2197|http://www.firstbaptistshelbyville.com
+o176003113535868|Shelbina United Methodist Church|39.6909|-92.0392|methodist|200 E Spruce St|Shelbina|MO|63468|(573) 588-7598|http://www.umc.org/
+o176705626994864|Apostolic Pentecostal Church|39.7324|-92.4667|pentecostal|505 Riggs St|Macon|MO|63552|(660) 395-5015
+o178420841944193|Linn Memorial United Methodist Church|39.1492|-92.6859|methodist|409 N Church St|Fayette|MO|65248|(660) 248-3157|https://www.linnumc.org/
+o180696924362026|Churches|39.8986|-92.4792||118 E Main St|Atlanta|MO|63530|(660) 239-4320|http://www.stmarkumc.org
+o182025304543663|Leonard Christian Church Leonard, MO|39.8964|-92.1824||172 W Highway 151|Leonard|MO|63451|(660) 762-4605
+o183254755487935|First Baptist Church|39.4230|-92.8004|baptist|118 E 3rd St|Salisbury|MO|65281|(660) 388-5784|https://firstbaptistathens.org
+o184508904087891|Friendship Christian Fellowship|39.0393|-92.7444||3413 MO-5|New Franklin|MO|65274|(660) 888-3692
+o184761904407968|Shelbina First Baptist Church|39.6931|-92.0416|baptist|125 W Chestnut St|Shelbina|MO|63468|(573) 588-7791|http://ShelbinaFBC.com/
+o187353674139622|Rocky Fork Fellowship|39.0952|-92.2490||12095 N Route B|Hallsville|MO|65255|(573) 696-3810|http://www.rff.church/
+o189765869121712|Immaculate Conception Church|39.7416|-92.4725|catholic|402 N Rollins St|Macon|MO|63552|(660) 385-3792|http://www.diojeffcity.org/parish/immaculate-conception-4/
+o190591208056940|Logan Street Church of Christ|39.4162|-92.4219|churchofchrist|1301 E Logan St|Moberly|MO|65270|(660) 263-7229|http://www.church-of-christ.org
+o194073515042532|Woodville Baptist Church|39.6253|-92.3316|baptist|37562 State Highway Y|Excello|MO|65247|(660) 775-2757
+o194123352014811|Callao Christian Church|39.7617|-92.6253||119 W E 2nd St|Callao|MO|63534|(660) 768-5402|http://www.callaochristianchurch.org/
+o198650572774135|St Mary's Catholic Church|39.2247|-92.8456|catholic|421 3rd St|Glasgow|MO|65254|(660) 338-2053
+o198903137007679|First Christian Church of Marceline|39.7140|-92.9527|disciples|116 W Gracia Ave|Marceline|MO|64658|(660) 376-2446|http://fccmarceline.org/
+o20012668444575|Zion Lutheran Church|39.3949|-92.4248|lutheran|1075 E Urbandale Dr|Moberly|MO|65270|(660) 263-3256
+o202109079719755|Sturgeon Christian Church|39.2333|-92.2832|baptist|200 W Patton St|Sturgeon|MO|65284|(573) 687-3863|https://www.sturgeon-baptist-church.org/
+o203094676129332|Northwood Baptist Church|39.0237|-92.3026|baptist|2345 E Northwood Dr|Columbia|MO|65202|(573) 214-0030|http://NorthwoodOnline.com/
+o204987933659863|Woodlandville United Methodist|39.0624|-92.4833|methodist|9801 Wilhite Rd|Harrisburg|MO|65279|(573) 698-1007|http://www.woodlandvilleumc.org
+o205263756605128|Southern Randolph Christian Chapel|39.3074|-92.5154||403 Bradley St|Higbee|MO|65257|(660) 456-7439|http://www.cmceonline.org
+o205957857113650|Heritage Baptist Church|39.4083|-92.4186|baptist|1422 E McKinsey St|Moberly|MO|65270|(660) 263-7121|http://www.hbcmoberly.org/
+o208563032336602|St Paul's Anglican Church|39.4210|-92.4447|episcopal|629 W Coates St|Moberly|MO|65270|(573) 639-2137|http://stpaulsmoberly.com/
+o209881824873370|Church Of God Holiness|39.1136|-92.2258|pentecostal|408 N Route B|Hallsville|MO|65255|(573) 696-2289|https://cobrt.com
+o210225015176202|Antioch Baptist Church|39.2131|-92.1232|baptist|1249 E MO-22|Centralia|MO|65240|(573) 356-6279|http://www.abccentralia.church/
+o210454559737251|First Christian Church|39.7512|-92.4616|disciples|806 E Briggs Dr|Macon|MO|63552|(660) 385-2813|http://www.maconfcc.org/
+o212276084425526|Redeemer Church Moberly|39.4191|-92.4401||112 N 4th St|Moberly|MO|65270
+o212287867228902|Lewis Chapel Community Church|39.2285|-92.8454|nondenom|201 Saline St|Glasgow|MO|65254
+o212349777412566|Centralia United Methodist Church|39.2018|-92.1286|methodist|715 Orchard St|Centralia|MO|65240|(573) 682-3434|http://www.centraliaumc.org/
+o215103490880841|Zion Lutheran Church|39.7524|-92.4366|lutheran|32405 Business Hwy 36E 3846|Macon|MO|63552|(660) 385-4433|https://www.zionmacon.org
+o216014013931156|Dripping Spring Christian Church|39.0869|-92.3741||2701 W Dripping Springs Rd|Columbia|MO|65202|(573) 442-8217|http://www.drippingspringcc.org/
+o216102689909937|Clifton Hill Community Church|39.4409|-92.6656|nondenom|469 Sears St|Clifton Hill|MO|65244|(660) 676-1490
+o218427253284741|First Church of the Nazarene|39.7101|-92.4641|nazarene|32838 US Highway 63|Macon|MO|63552|(660) 385-4414
+o219271421773251|Arrow Rock Federated Church|39.0705|-92.9478||516 High St|Arrow Rock|MO|65320
+o222151813831854|Myanmar Christian Fellowship Church|39.0846|-92.3398||11171 N Highway VV|Columbia|MO|65202|(573) 355-3160
+o222949080676799|Gospel Center Parsonage|39.7374|-92.4658||604 Vine St|Macon|MO|63552|(660) 385-4425
+o225926200291082|Clarence Nazarene Church|39.7437|-92.2628|nazarene|200 N Grand St|Clarence|MO|63437|(660) 699-2475|http://www.nazarene.org/
+o229533803471654|Mt Tabor Baptist Church|39.8893|-92.4231|baptist|32873 State Highway M|Atlanta|MO|63530|(660) 239-4235
+o234087740896497|First Baptist Church|39.2109|-92.1368|baptist|101 S Collier St|Centralia|MO|65240|(573) 682-2148|http://centraliafbc.org/
+o236418853510025|Christian Church|39.7825|-92.8889||20 Oak St|Bucklin|MO|64631|(660) 695-3656|http://fccbrookfield.org
+o237260151333672|Second Baptist Church|39.1455|-92.6795|baptist|309 E Hackberry St|Fayette|MO|65248|(660) 248-3308|http://sbcfayette.com/
+o239706833537036|Bethel Methodist Church|39.8790|-92.0222|methodist|309 N King St|Bethel|MO|63434|(660) 284-6633|http://bethelweb.com
+o241510260476424|Latter House Kingdom Ministries Inc|39.0017|-92.2819||4914 Prairieridge St|Columbia|MO|65202|(573) 474-5888|http://www.latterhousekingdomministries.org
+o245977229306075|First Christian Church|39.4203|-92.4335|disciples|300 E Coates St|Moberly|MO|65270|(660) 263-6790|https://bandrews28.wixsite.com/1st-christian
+o251608859324171|Crossroads Cathedral Assembly of God|39.2096|-92.1396|pentecostal|229 S Allen St|Centralia|MO|65240|(573) 682-5731|http://assemblyofgodchurch-centralia.com/
+o252038813768450|Glasgow Presbyterian Church|39.2267|-92.8433|presbyterian||Glasgow|MO
+o252358607686993|Kaseyville Baptist Church|39.6284|-92.6638|baptist|38761 State Highway 3|Callao|MO|63534|(660) 777-3561
+o252943156523368|Higbee Baptist Church|39.3037|-92.5132|baptist|109 N Randolph St|Higbee|MO|65257|(660) 456-7023|https://disciples.org/congregations/claiming-their-names
+o253073723735543|Madison Christian Church|39.4733|-92.2115|baptist|200 Broadway St|Madison|MO|65263|(660) 291-9225|http://www.madisonchristian.com
+o255270175848163|Destiny Worship Center|39.0018|-92.2819||4914 Prairieridge St|Columbia|MO|65202|(573) 474-5885|http://www.dwc-como.com/
+o255962044921471|The Pentecostal Church|39.3900|-92.4444|pentecostal|2197 Six Mile Ln|Moberly|MO|65270|(660) 263-3204|http://www.thepentecostalchurch.org/
+o256936971104529|Fire Revival Church|39.7304|-92.9442||210 Hayden St|Marceline|MO|64658|(660) 324-1597
+o257309195484743|New Life Chapel|39.7290|-92.4711||809 S Rollins St|Macon|MO|63552
+o258730197877137|Christian Church|39.4223|-92.8012||311 S Broadway|Salisbury|MO|65281|(660) 388-5704|http://disciples.org
+o258947732526940|First Baptist Church|39.4345|-92.9363|baptist|100 N Ash St|Keytesville|MO|65261|(660) 288-3816|https://mobaptist.org/about-us/church-finder
+o26072699518818|Second Baptist Church|39.4215|-92.4413|baptist|314 N 5th St|Moberly|MO|65270|(660) 263-6160|https://www.second.org
+o261033221217830|Macon United Methodist Church|39.7394|-92.4741|methodist|208 Pearl St|Macon|MO|63552|(660) 385-2156|https://www.maconumc.org/
+o261066859904586|Community of Christ Church|39.7491|-92.5627||200 E Gentry St|Bevier|MO|63532|(660) 773-6794|http://www.cofchrist.org
+o261177274846119|Bucklin Christian Church|39.7830|-92.8888||20 Oak St|Bucklin|MO|64631
+o26155064934528|St Joseph Catholic Church|39.4252|-92.8057|catholic|301 W Williams St|Salisbury|MO|65281|(660) 388-5590
+o262012328120528|Moberly Bible Methodist Church|39.4164|-92.4390|methodist|300 S Williams St|Moberly|MO|65270|(405) 205-6943
+o264902549772884|St Pius X Church|39.4175|-92.4394|catholic|209 S Williams St|Moberly|MO|65270|(660) 263-5243|https://stpiusxmo.org/
+o26766419134293|Presbyterian Church|39.4817|-92.0038|presbyterian|330 W Caldwell St|Paris|MO|65275|(660) 327-5789|http://www.parispresbyterianchurch.weebly.com
+o268087961111854|Clarence UMC Church|39.7401|-92.2612|methodist|301 S Center St|Clarence|MO|63437|(660) 699-3475|https://umcmission.org
+o268361128110318|Peace Evangelical Lutheran Church, Salisbury, Missouri|39.4195|-92.7989|lutheran|628 S Weber Ave|Salisbury|MO|65281|(660) 388-6592
+o269996091073688|Living Well of Christ|39.2121|-92.1478||Corner of Hwy 124 and Rt CC|Centralia|MO|65240|(573) 296-0056
+o271564333632893|St Patrick Rectory|39.7413|-92.2625|catholic|201 S Grand St|Clarence|MO|63437|(660) 699-3805
+o271623285152846|Liberty Baptist Church|39.0348|-92.2660|baptist|7461 N Brown Station Rd|Columbia|MO|65202|(573) 474-9392|https://libertybaptistcolumbia.org/
+o272011301887477|Paris United Methodist Church|39.4814|-92.0019|methodist|207 W Caldwell St|Paris|MO|65275|(660) 327-4326
+o274268690092758|Cornerstone Baptist Church|39.2224|-92.1390|baptist|815 N Hickman St|Centralia|MO|65240|(573) 567-0556|http://cbccentralia.com/
+o278507498846340|The United Church of New Cambria|39.7774|-92.7506||210 Bangor St|New Cambria|MO|63558|(660) 226-5580|https://www.ucc.org
+o278701600575018|Shepherd of the Hills Lutheran Church|39.1498|-92.6969|lutheran|402 Park Rd|Fayette|MO|65248|(660) 248-3486|https://shlcfayettemo.com/
+o280834023308801|MaconFBC|39.7400|-92.4691|baptist|302 N Rutherford St|Macon|MO|63552|(660) 385-3714|http://youtube.com/maconfbc
+o29972655599402|King James Baptist Church|39.4266|-92.4547|baptist|1315 Henry St|Moberly|MO|65270|(660) 263-0710|http://www.kingjamesbaptistchurch.com
+o30792984877243|Timber Lake Christian Church|39.3977|-92.4218||1624 Gratz-Brown St|Moberly|MO|65270|(660) 263-4168|http://www.tlcc.church/
+o31243964459590|Holliday Christian Church|39.4923|-92.1289||201 Main St|Holliday|MO|65258|(660) 266-3297|http://www.disciples.org/congregation/listing/holliday-christian-church/claim
+o3184716121842|Coates Street Presbyterian Church|39.4212|-92.4436|presbyterian|601 W Coates St|Moberly|MO|65270|(660) 263-4571
+o34534040627528|Cornerstone Church|39.7662|-92.4807||30046 Lake St|Macon|MO|63552
+o35450606787650|Mount Shiloh Baptist Church|39.5532|-92.5819|baptist|2170 County Road 1170|Huntsville|MO|65259|(660) 277-4563|http://crossroadsba.org
+o3672279597037|Clifton Hill Baptist Church|39.4408|-92.6669|baptist|313 Sears St|Clifton Hill|MO|65244|(660) 833-6783
+o37730449218404|Harrisburg Baptist Church|39.1416|-92.4587|baptist|340 E Sexton St|Harrisburg|MO|65256|(573) 875-0545|http://www.harrisburgbaptist.com/
+o38169346283420|Family Life Fellowship|39.4484|-92.4087||1614 US-24|Moberly|MO|65270|(660) 263-0488|http://www.flfministries.com/
+o38936380213724|Immanuel Baptist Church|39.4276|-92.4526|baptist|1201 Buchanan St|Moberly|MO|65270|(660) 263-4210|http://www.ibcmoberly.org/
+o41832565025814|Tulip Christian Church|39.3446|-92.1563|||Madison|MO|65240||https://www.facebook.com/TulipChristianChurchDoc/
+o42872932455235|Hallsville Baptist Church|39.1169|-92.2178|baptist|115 Elizabeth St|Hallsville|MO|65255|(573) 696-3621|https://hallsvillebaptist.com
+o46352403141939|First Christian Church of Centralia|39.2095|-92.1384|disciples|229 S Rollins St|Centralia|MO|65240|(573) 682-3215|http://www.fcc-centralia.org/
+o4817708576856|Crossroads community Church|39.2189|-92.1398|nondenom|420 W MO-22|Centralia|MO|65240|(573) 819-6491
+o50547737226025|Prairie Hill Christian Church|39.5193|-92.7389||38796 Highway|Salisbury|MO|65281|(660) 777-3488
+o52862758820351|First Baptist Church|39.4187|-92.4426|baptist|514 W Rollins St|Moberly|MO|65270|(660) 263-5351|https://linktr.ee/fbcmoberly
+o52951131960539|The Way|39.4388|-92.5435|baptist|301 S Main St|Huntsville|MO|65259|(660) 277-4687|http://www.huntsvillefirstbaptist.org
+o53265897282002|Carpenter Street Baptist Church|39.4131|-92.4310|baptist|501 E Carpenter St|Moberly|MO|65270|(660) 263-6201|http://carpenterstreet.church/
+o55126300099612|Rising Sun Baptist Church|39.0094|-92.0936|baptist|1901 State Rd. DD|Auxvasse|MO|65231|(573) 590-0256|http://risingsunbaptist.org/
+o56698255555657|Trinity United Methodist Church|39.4185|-92.4406|methodist|101 S 4th St|Moberly|MO|65270|(660) 263-6863|http://www.TrinityMoberly.org/
+o57019350246325|Hillside Baptist Church|39.1552|-92.6935|baptist|140 MO-240|Fayette|MO|65248|(660) 248-3263
+o58226206182016|Assembly of God|39.7224|-92.9394|pentecostal|1204 N Missouri Ave|Marceline|MO|64658|(660) 376-2145
+o62950418979216|Macon Church of God (Holiness)|39.7563|-92.4759|pentecostal|514 Covey Rise Ln|Macon|MO|63552|(660) 385-2417|http://www.cogh.net/
+o63032599591922|New Franklin UCC|39.0194|-92.7381|ucc|112 W Church St|New Franklin|MO|65274|(660) 848-2383|http://newfranklinucc.org/
+o63540370092969|Bynumville Christian Church|39.6174|-92.7765||15557 Highway 129|Salisbury|MO|65281
+o64472432998480|West Park United Methodist Church|39.4256|-92.4513|methodist|1101 Myra St|Moberly|MO|65270|(660) 263-6640
+o67444427683791|Clark Baptist Church|39.2803|-92.3442|baptist|101 N Morris St|Clark|MO|65243||http://clarkbaptistchurch.blogspot.com/
+o69413500555936|Macon County Ministries|39.7407|-92.4919||305 Sunset Hills Dr|Macon|MO|63552|(660) 395-3663
+o76499141941986|Park Lane Community Church|39.0880|-92.2506|nondenom|11700 N Route B|Hallsville|MO|65255||https://parklanecommunitychurch.com/
+o80988534127519|Church of God In Christ|39.4317|-92.5501|pentecostal|227 Howard St|Huntsville|MO|65259|(660) 277-3309|http://www.churchofgod.cc
+o82850053903397|Grace Baptist Church|39.4188|-92.4249|baptist|533 E Rollins St|Moberly|MO|65270|(660) 263-7571
+o84770940369175|Second Baptist Church|39.4414|-92.5437|baptist|100 S Oak St|Huntsville|MO|65259|(660) 277-4243|http://www.secondb.org
+o86426918840281|Glad Tidings Assembly of God|39.4301|-92.4610|pentecostal|1440 State Hwy JJ|Moberly|MO|65270|(660) 263-6378|http://www.ag.org
+o95659757710397|Holy Trinity Missionary Baptist Church|39.7289|-92.4702|baptist|807 S Rutherford St|Macon|MO|63552|(660) 385-3039
+o95874484805588|Marceline United Methodist Church|39.7169|-92.9493|methodist|321 N Kansas Ave|Marceline|MO|64658|(660) 376-2444|http://www.marcelineumc.com/
+o96385093111520|Grant Lovell AME Church|39.4219|-92.4416|methodist|501 W End Pl|Moberly|MO|65270|(660) 263-4778|https://local.yahoo.com/info-184615838-grant-chapel-ame-church-moberly
+o97361889436626|New Evangelical Church Anglican|39.0096|-92.3359|episcopal|333 E Clearview Dr|Columbia|MO|65202|(573) 442-4375|http://www.acna.org/admin_units/339
+o99118082719582|Macon Presbyterian Church|39.7411|-92.4731|presbyterian|321 N Rollins St|Macon|MO|63552|(660) 385-3711|http://www.fpcmacon.org
+w1021755140|Friendship Church|39.3131|-92.1589||2045 State Highway EE|Centralia|MO|65240|(573) 682-3393|https://www.friendshipchristianchurch.org/
+w1104195296|First Assembly of God|39.4174|-92.4141|pentecostal|120 W Outer Rd|Moberly|MO|65270|(660) 263-4361|http://www.moberlyfirstag.com
 w111409293|Fairview Church|39.2648|-92.4233|||Clark|MO
-w1193248657|Gateway to the High Country Cowboy Church|39.2771|-92.3545|baptist|20589 State Highway B|Clark|MO|65243||http://gtthccc.com/
+w1193248657|Gateway to the High Country Cowboy Church|39.2771|-92.3545|baptist|20589 State Highway B|Clark|MO|65243|(573) 808-6595|http://gtthccc.com/
 w1263345816|Switzer Chapel|39.8747|-92.9411|||Brookfield|MO
-w1350603928|Rocky Fork Primitive Baptist Church|39.0538|-92.3410|baptist|North Highway Vv|Hinton|MO
-w1363099431|Sulfur Springs Church|39.0054|-92.6176|||Rocheport|MO
-w1366670466|Red Rock Church|39.1063|-92.4016|||Harrisburg|MO
+w1350603928|Rocky Fork Primitive Baptist Church|39.0538|-92.3410|baptist|North Highway Vv|Hinton|MO|65202|(573) 340-9762
+w1363099431|Sulfur Springs Church|39.0054|-92.6176||1283 County Road 442|Rocheport|MO|65274|(660) 621-1671
+w1366670466|Red Rock Church|39.1063|-92.4016|methodist|4760 Squire Ct|Harrisburg|MO|65256|(573) 449-6745|http://www.gbgm-umc.org/red-rock
 w1366673759|Locust Grove Baptist Church|39.1704|-92.3188|baptist||Sturgeon|MO
 w1366675025|Union Cumberland Presbyterian Church|39.1717|-92.3462|presbyterian||Sturgeon|MO
 w1377785666|Perche Baptist Church|39.1991|-92.4231|baptist|20301 North Perche Church Road|Clark|MO|65243|(573) 808-1195|https://www.perchebaptistchurch.com/
-w1382624943|Grace Fellowship|39.0495|-92.6203||3184 MO-240|Fayette|MO|65248
+w1382624943|Grace Fellowship|39.0495|-92.6203||3184 MO-240|Fayette|MO|65248|(660) 248-1997|http://whitewaterag.org
 w1382624948|Clarks Chapel|39.0102|-92.7851|||Franklin|MO
 w1382628072|Smith Chapel|39.0897|-92.5187|||Harrisburg|MO
 w1382855270|Eldad Church|39.5378|-92.6189|||Clifton Hill|MO
 w1382855273|Bethlehem Church|39.7073|-92.3571|||Macon|MO
 w1382855275|Plainview Church|39.8530|-92.4028|||Macon|MO
 w1382855276|Mount Tabor Church|39.8971|-92.4331|||La Plata|MO
-w1382855279|Mount Zion Church|39.8575|-92.3367|||Macon|MO
-w1382855280|Clarence Christian Church|39.7482|-92.2555|nondenom|412 Old US Highway 36|Clarence|MO|63437|||Su 10:00; Th 19:00
+w1382855279|Mount Zion Church|39.8575|-92.3367|methodist|22552 Nicollet Rd|Macon|MO|63431||http://www.mtzioneastumc.org/
+w1382855280|Clarence Christian Church|39.7482|-92.2555|nondenom|412 Old US Highway 36|Clarence|MO|63437|(660) 699-2100|https://fcc-au.faithlifesites.com/|Su 10:00; Th 19:00
 w1385154701|Richland Church|39.1501|-92.8418|||Glasgow|MO
-w1409334738|Oakland Christian Church|39.0293|-92.2930||2929 East Oakland Church Road|Columbia|MO|65202
-w1446359352|Good Shepherd Church|39.1963|-92.1402|lutheran||Centralia|MO
-w1446359358|Holy Spirit Catholic Church|39.2078|-92.1384|catholic||Centralia|MO
-w1448466650|First Baptist Church|39.1465|-92.6846|baptist|101 West Davis Street|Fayette|MO|65248||https://fbcfayette.org/
-w1448504758|First Christian Church Disciples of Christ|39.1480|-92.6848|disciples|307 North Church Street|Fayette|MO|65248||https://www.facebook.com/firstchristianchurchfayettemo/
-w1448504775|Saint Paul United Methodist Church|39.1476|-92.6822|methodist|300 East Davis Street|Fayette|MO|65248||https://www.facebook.com/profile.php/?id=61581676709606
-w1448504779|Saint Mary's Episcopal Church|39.1460|-92.6847|episcopal|104 West Davis Street|Fayette|MO|65248||https://stmarysfayette.diowestmo.org/
-w1464550995|Sunnydale Seventh-Day Adventist Church|39.2433|-92.2125|adventist|6964 Audrain Rd. 9137|Centralia|MO|65240
-w1531741360|Calvary Chapel Baptist Church|39.9676|-92.9762|baptist|14831 MO-CC|New Boston|MO|63557|(660) 689-3266
-w1532416349|Pleasant Grove Church|39.8976|-92.8818|||Bucklin|MO||(660) 695-3818
+w1409334738|Oakland Christian Church|39.0293|-92.2930||2929 East Oakland Church Road|Columbia|MO|65202|(573) 474-6860|https://disciples.org/congregations/claiming-their-names
+w1446359352|Good Shepherd Church|39.1963|-92.1402|lutheran|120 W Gano Chance Dr|Centralia|MO|65240|(573) 682-3941|http://www.goodshepherdcentralia.org/
+w1446359358|Holy Spirit Catholic Church|39.2078|-92.1384|catholic|404 S Rollins St #1513|Centralia|MO|65240|(573) 682-2815|http://www.hsccatl.com/default.aspx
+w1448466650|First Baptist Church|39.1465|-92.6846|baptist|101 West Davis Street|Fayette|MO|65248|(660) 248-3144|https://fbcfayette.org/
+w1448504758|First Christian Church Disciples of Christ|39.1480|-92.6848|disciples|307 North Church Street|Fayette|MO|65248|(660) 248-3795|https://www.facebook.com/firstchristianchurchfayettemo/
+w1448504775|Saint Paul United Methodist Church|39.1476|-92.6822|methodist|300 East Davis Street|Fayette|MO|65248|(660) 248-2439|https://www.facebook.com/profile.php/?id=61581676709606
+w1448504779|Saint Mary's Episcopal Church|39.1460|-92.6847|episcopal|104 West Davis Street|Fayette|MO|65248|(573) 416-0475|https://stmarysfayette.diowestmo.org/
+w1464550995|Sunnydale Seventh-Day Adventist Church|39.2433|-92.2125|adventist|6964 Audrain Rd. 9137|Centralia|MO|65240|(573) 682-5313|http://sunnydale23.adventistchurchconnect.org/
+w1531741360|Calvary Chapel Baptist Church|39.9676|-92.9762|baptist|14831 MO-CC|New Boston|MO|63557|(660) 689-3266|http://www.cbcrew.com
+w1532416349|Pleasant Grove Church|39.8976|-92.8818|||Bucklin|MO|64631|(660) 695-3818
 w1532416351|North Swede Church|39.9052|-92.8571|||Bucklin|MO
 w1532416358|South Swedish Mission Covenant Church|39.8707|-92.8717|||Bucklin|MO
 w1532765786|Ethel Community Church|39.8952|-92.7386|nondenom|203 East Main Street|Ethel|MO|63539
 w1532765791|Ethel Christian Church|39.8946|-92.7412||107 West Main Street|Ethel|MO|63539|(660) 486-3323
-w1594378304|Armstrong Baptist Church|39.2711|-92.7014|baptist|100 West Seminary Street|Armstrong|MO|65230
-w515356971|Red Top Church|39.1196|-92.2419|||Hallsville|MO|65255
-w515356972|Church of Christ|39.1185|-92.2432|churchofchrist||Hallsville|MO|65255
-w515530240|Grandview Church|39.0452|-92.1667|||Columbia|MO
+w1594378304|Armstrong Baptist Church|39.2711|-92.7014|baptist|100 West Seminary Street|Armstrong|MO|65230|(660) 273-2227
+w515356971|Red Top Church|39.1196|-92.2419||14355 North St U|Hallsville|MO|65255|(573) 696-3214|http://redtopchurch.org
+w515356972|Church of Christ|39.1185|-92.2432|churchofchrist|5855 MO-124|Hallsville|MO|65255|(573) 682-4611|http://www.church-of-christ.org
+w515530240|Grandview Church|39.0452|-92.1667|baptist|8300 N Route Z|Columbia|MO|65240|(573) 696-3515|http://www.gbcmo.com/
 w583094586|Assembly of God Church|39.7815|-92.8912|pentecostal||Bucklin|MO
 w684458731|United Methodist Church|39.2262|-92.8437|methodist|401 Market Street|Glasgow|MO|65254|(660) 338-2780
 w773878288|Wyandotte Church|39.8136|-92.9321||32921 Mesa Road|Bucklin|MO|64631

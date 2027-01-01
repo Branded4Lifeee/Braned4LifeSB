@@ -1,42 +1,245 @@
-n12478768145|Central Lutheran Church|32.7626|-111.6706|lutheran||Arizona City|AZ
-n12478768162|Living Hope Community Church|32.7596|-111.6716|nondenom|13270 South Sunland Gin Road|Arizona City|AZ|85123
-n12842934280|Son Life Chapel|32.2500|-111.0293||2955 West Ironwood Hill Drive|Tucson|AZ|85745
-n3160580645|Trinity Southern Baptist|32.8844|-111.7394|baptist||Casa Grande|AZ
+n12478768145|Central Lutheran Church|32.7626|-111.6706|lutheran|12921 S Sunland Gin Rd|Arizona City|AZ|85123|(520) 466-5024|https://www.clcaz.net
+n12478768162|Living Hope Community Church|32.7596|-111.6716|nondenom|13270 South Sunland Gin Road|Arizona City|AZ|85123|(520) 466-7255
+n12842934280|Son Life Chapel|32.2500|-111.0293||2955 West Ironwood Hill Drive|Tucson|AZ|85745|(520) 743-9500|http://sonlifechapel.com/
+n3160580645|Trinity Southern Baptist|32.8844|-111.7394|baptist|1100 E Trinity Pl|Casa Grande|AZ|85122|(520) 836-2383|http://trinitycg.org/
 n359251037|Saint Agatha Mission|32.2215|-111.8176||||AZ
-n3789753055|Serenity Baptist Church|32.0821|-111.2973|baptist|||AZ
-n3814303236|Desert Son Community Church|32.3601|-111.0775|nondenom||Tucson|AZ
-n4320516783|St. Mark Catholic Church|32.4226|-111.0272|catholic||Oro Valley|AZ
+n3789753055|Serenity Baptist Church|32.0821|-111.2973|baptist|15501 W Ajo Hwy||AZ|85735|(520) 822-2026|http://SerenityBaptist.church/
+n3814303236|Desert Son Community Church|32.3601|-111.0775|nondenom|5250 W Cortaro Farms Rd|Tucson|AZ|85742|(520) 579-8291|http://www.desertson.org/
+n4320516783|St. Mark Catholic Church|32.4226|-111.0272|catholic|2727 W Tangerine Rd|Oro Valley|AZ|85742|(520) 469-7835|http://stmarkov.com/
 n5214536024|The monastery of St. Anthony in Arizona|32.9200|-111.2580|orthodox|4784 N Saint Joseph Way|Florence|AZ||(520) 868-3188|https://stanthonysmonastery.org/
-n5652471777|Casas Church|32.4035|-111.0181|||Oro Valley|AZ
+n5652471777|Casas Church|32.4035|-111.0181||10801 N La Cholla Blvd|Oro Valley|AZ|85742|(520) 297-7238|http://www.casaschurch.org/
 n7111196814|Cross Roads Church|32.9499|-111.7577|||Casa Grande|AZ
 n7749788559|St. Rita Church|32.7528|-111.5533||320 North Stuart Boulevard|Eloy|AZ|85131
-n7749888164|Church Of Christ|32.7602|-111.5547|churchofchrist|1023 North Main Street|Eloy|AZ|85131
-n7771221211|St. Helen's Catholic Church|32.7572|-111.5577|catholic|205 West 8th Street|Eloy|AZ|85131
+n7749888164|Church Of Christ|32.7602|-111.5547|churchofchrist|1023 North Main Street|Eloy|AZ|85131|(520) 466-9593|http://eloychurchofchrist.org/
+n7771221211|St. Helen's Catholic Church|32.7572|-111.5577|catholic|205 West 8th Street|Eloy|AZ|85131|(520) 466-7258|http://sthelenofthecross.org/
+o100543810864711|Bread of Life Assembly of God|32.4023|-111.1571|pentecostal|9000 W Avra Valley Rd|Marana|AZ|85653|(520) 682-3450|http://www.ag.org
+o104240295097805|Church Under Grace-Tucson AZ|32.1604|-111.0131||2125 W Sindle Pl|Tucson|AZ|85746|(520) 990-2630
+o110631731379010|Hope Community Church|32.4188|-111.0190|nondenom||Oro Valley|AZ||(520) 400-1483|http://www.hopetucson.com/
+o110746473951871|Calvary Chapel Coolidge|32.9888|-111.5375|nondenom|1290 W Vah Ki Inn Rd|Coolidge|AZ|85128|(480) 395-4247|http://www.calvarycoolidgechurch.com/
+o113526707046336|Capilla del Sol Christian Church|32.3742|-111.0349||3130 West Overton Road|Tucson|AZ|85742|(520) 742-4988|http://capilladelsol.org
+o115281904291667|Iglesia del Valle|32.7586|-111.5630||502 W 9th St|Eloy|AZ|85131|(480) 849-3129||||es
+o116350327265364|Ironwood Hills Church|32.2506|-111.0161||2245 W Ironwood Hill Dr|Tucson|AZ|85745
+o117447612585217|Pleasant View Baptist Church|32.1524|-111.0167|baptist|2310 W Canada St|Tucson|AZ|85746|(520) 578-2702|http://pvbctucson.com
+o120303293576374|Desert Valley Christian Fellowship|32.3019|-111.0294||2926 W Curtis Rd|Tucson|AZ|85705|(520) 730-1329|http://desertvalleytucson.com/
+o122613441613700|Most Holy Trinity Parish|32.2379|-111.0198|catholic|1300 N Greasewood Rd|Tucson|AZ|85745|(520) 884-9021|http://www.mostholytrinityparish.org/
+o12354556077256|Continental Baptist Church|32.3589|-111.0806|baptist|5441 W Cortaro Farms Rd|Tucson|AZ|85742|(520) 579-0659|http://www.continentalbaptist.org/
+o124478855583045|Alive In Christ Church Lutheran|32.4401|-111.0862|lutheran|5650 W Moore Rd|Marana|AZ|85658||http://aliveinchristmarana.360unite.com/home
+o128692903376912|Calvary Marana|32.4333|-111.2148||11745 Gladden Farms|Marana|AZ|85653|(520) 250-2120|http://www.calvarymarana.com/
+o131785650714060|Desert Stream Bible Church|32.1331|-111.0213|nondenom|2555 W Valencia Rd Bldg 1|Tucson|AZ|85746|(520) 883-1575
+o133538590224423|Family Life Church|32.8792|-111.7404||1015 E Florence Blvd|Casa Grande|AZ|85122|(520) 999-8199|http://www.myflc.online/
+o133759296652715|Calvary Christian Fellowship|32.2776|-111.0175||3850 N Commerce Dr|Tucson|AZ|85705|(520) 292-9661|http://www.calvarychristianfellowship.com/
+o138240854437792|First United Pentecostal Church|32.7586|-111.5532|pentecostal|904 N Myers Blvd|Eloy|AZ|85131|(520) 208-0833
+o139640793321995|Community of Hope Church|32.2501|-111.0339||3141 W Ironwood Hill Dr|Tucson|AZ|85745|(520) 743-7359
+o140665216168007|Living Hope Family Church Marana|32.3736|-111.1271||9190 N Coachline Blvd #130|Marana|AZ|85743|(520) 235-5989|https://www.marana.church/
+o140749448818992|Iglesia Pentecostal Del Dios De La Montaña|32.9836|-111.5182|pentecostal|680 N Main St|Coolidge|AZ|85128|(623) 297-0683||||es
+o141070224798349|GracePointe|32.1330|-111.0211||2555 W Valencia Rd|Tucson|AZ|85746|(520) 883-3281|http://www.gracepointetucson.org
+o143998818725491|Casa Grande Dental Care|32.8945|-111.7406||992 E Cottonwood Ln Ste 106|Casa Grande|AZ|85122
+o144111514008469|Harvest Family Church|32.9194|-111.7451||631 E Santa Cruz Rd|Casa Grande|AZ|85122|(520) 510-6231|http://www.harvestfamilychurch.us
+o145379637993146|Living Waters Community Church|32.8689|-111.7547|nondenom|211 E Date Ave|Casa Grande|AZ|85122|(843) 543-1069|https://www.facebook.com/profile.php
+o146851613227358|Church of Christ|32.9883|-111.5203|churchofchrist|340 W Vah Ki Inn Rd|Coolidge|AZ|85128|(602) 214-3186|http://Coolidgeazchurchofchrist.org/
+o147689512697719|Sanctuary Cove|32.3534|-111.1433||8001 N Scenic Dr|Tucson|AZ|85743|(520) 744-2375|http://www.sanctuarycove.org/
+o149295551882011|Coolidge Seventh-day Adventist Church|32.9819|-111.5195|adventist|268 W Lindbergh Ave|Coolidge|AZ|85128|(602) 405-4425
+o150008046007819|New Beginnings Church of the Nazarene|32.9058|-111.7496|nazarene|1915 N Casa Grande Ave|Casa Grande|AZ|85122|(520) 217-7458|http://nazarenecg.org/
+o150459073017663|Providence Reformed Baptist Church|32.9531|-111.6576|baptist|8426 W Woodruff Rd|Casa Grande|AZ|85194|(520) 477-7450|http://www.providencecasagrande.com/
+o151200141455884|Centro Evangelistico Cristiano De Tucson|32.2635|-111.0035||3138 N Freeway Industrial Loop|Tucson|AZ|85705|(520) 461-1727
+o153767159347530|Christ the King Episcopal Church|32.3378|-111.0268|episcopal|2800 W Ina Rd|Tucson|AZ|85741|(520) 297-2551|http://www.ctktucson.org/
+o154508796529487|Toltec Evangelical Methodist Church|32.7955|-111.6221|methodist|4210 W Francisco Dr|Eloy|AZ|85131|(520) 450-3358
+o155677883649899|The Road Church|32.3459|-111.0565||7651 N Oldfather Dr|Tucson|AZ|85741|(520) 572-9494|http://www.theroadchurch.com
+o156035513247102|Evangelist Temple Church|32.8913|-111.7635||640 W Ocotillo St|Casa Grande|AZ|85122|(520) 836-0868|http://getcogicaz.com
+o159822115772623|Coolidge Church of the Nazarene|32.9728|-111.5375|nazarene|1101 W Coolidge Ave|Coolidge|AZ|85128|(520) 723-7761|http://www.nazarene.org
+o160513993339430|Sonland Lutheran Church|32.8911|-111.7588|lutheran|432 W Ocotillo St|Casa Grande|AZ|85122|(520) 421-7107|https://SonlandLutheranAZ.org/
+o16120862552720|St. Peter's Episcopal Church|32.8872|-111.7439|episcopal|704 E McMurray Blvd|Casa Grande|AZ|85122|(520) 836-7693|http://www.stpetersepiscopalcg.org/
+o164225091523300|First Baptist Church|32.9817|-111.5216|baptist|395 W Lindbergh Ave|Coolidge|AZ|85128|(520) 723-3983|https://fbccoolidgeaz.org/index.php/about-us
+o164822195805271|Saint James the Apostle Roman Catholic Church|32.9754|-111.5224|catholic|401 W Wilson Ave|Coolidge|AZ|85128|(520) 723-3063|http://www.stjamescoolidge.org/
+o167058694373558|Desert Foothills Baptist Church|32.4000|-111.0318|baptist|10655 N Shannon Rd|Tucson|AZ|85742|(520) 877-2691|http://www.DFBCHURCH.ORG/
+o171772579036060|The Harvest|32.9768|-111.7559||3860 N Pinal Ave|Casa Grande|AZ|85122|(520) 431-5620
+o173228650300883|Midvale Park Seventh-day Adventist Church|32.1481|-111.0109|adventist|2071 W Drexel Rd|Tucson|AZ|85746|(915) 543-1345|http://www.midvaleparksda.org/
+o173876408093954|Church of Christ|32.9047|-111.7440|churchofchrist|805 E Racine Pl|Casa Grande|AZ|85122|(520) 836-6282|http://www.youtube.com/@casagrandechurchofchrist
+o17394176801338|The Springs Church|32.3743|-111.1258||7555 W Twin Peaks Rd #125|Marana|AZ|85743|(520) 389-8423|http://www.enterthesprings.com/
+o175025990046776|Grace Assembly of God|32.8738|-111.7562|pentecostal|200 S Florence St|Casa Grande|AZ|85122|(520) 836-6957|https://www.ag.org/
+o175376418462981|Sanctuary United Methodist Church|32.3463|-111.0785|methodist|7620 N Hartman Ln|Tucson|AZ|85743|(520) 365-1183
+o175686977097070|Canyon del Oro Assembly of God|32.3959|-111.0307|pentecostal|2950 W Lambert Ln|Tucson|AZ|85742|(520) 742-1168|http://cdoassemblyofgod.com/
+o17569779375604|Pinal County Cowboy Church|32.9742|-111.7626||18171 W Hopi Dr|Casa Grande|AZ|85122|(520) 560-2639|http://www.pinalcountycowboychurch.com/
+o176318085264103|Mike Keyes Ministries|32.2965|-111.0697||4900 N Desert Tortoise Pl|Tucson|AZ|85745
+o177297991362050|Holy Cross Church|32.3470|-111.0994||7730 N Cortaro Rd|Tucson|AZ|85743|(520) 222-9709|http://www.holycrosstucson.com/
+o178868277033777|Calvary Chapel|32.8799|-111.7724|nondenom|962 W Gila Bend Hwy|Casa Grande|AZ|85122|(520) 836-9676|http://calvarycg.org/
+o179962392482789|Thornydale Family Church|32.3976|-111.0479||10501 N Thornydale Rd|Tucson|AZ|85742|(520) 744-9419|http://www.thornydalechurch.org/
+o182320944154140|Faith Baptist Church|32.0496|-111.2709|baptist|11080 S Brandywine Ln|Tucson|AZ|85736|(520) 822-1057|https://www.faithbaptistchurch-robles.com
+o184886570922645|Adventistas de Marana|32.4501|-111.2092|adventist|13421 N Lon Adams Rd|Marana|AZ|85653|(520) 682-9958|http://maranaspanishaz.adventistchurch.org/
+o185534566927975|United Methodist Church of Casa Grande|32.8889|-111.7352|methodist|1428 N Pueblo Dr|Casa Grande|AZ|85122|(520) 836-8630|https://www.umccg.org/
+o185584589655709|Casa Grande Seventh-Day Adventist Church|32.9043|-111.7406|adventist|1867 N Trekell Rd|Casa Grande|AZ|85122|(520) 836-4995|http://gkn.com
+o188899336338481|Mountain View Baptist Church|32.3744|-111.0421|baptist|3500 W Overton Rd|Tucson|AZ|85742|(520) 744-9141|http://www.mvbctucson.org/
+o190749820672517|Stanfield Assembly of God|32.8798|-111.9600|pentecostal|36530 W AZ-84|Stanfield|AZ|85172
+o192013457344746|Landmark Missionary Baptist Church|32.9083|-111.7505|baptist|201 E Kortsen Rd|Casa Grande|AZ|85122|(520) 836-0095|http://www.landmarkmissionarybaptistarizona.com/
+o192145203164072|Tortolita Presbyterian Church|32.4014|-111.0464|presbyterian|10710 N Thornydale Rd|Tucson|AZ|85742|(520) 572-1210|http://www.tortolita.org/
+o192396092639925|Beacon of Hope|32.7632|-111.5589|pentecostal|230 W Battaglia Rd|Eloy|AZ|85131|(520) 466-7780|https://efa.churchtrac.com/
+o193184799270484|St Michael's Episcopal Church|32.9885|-111.5291|episcopal|800 W Vah Ki Inn Rd|Coolidge|AZ|85128|(520) 723-3845
+o193836509964781|Open Heavens Fellowship|32.2515|-111.0054||2445 N Coyote Dr Ste 101|Tucson|AZ|85745|(520) 297-5171|http://openheavensfellowship.com
+o194969942984911|Cornerstone Community Church|32.9588|-111.5502|nondenom|1814 W Martin Rd|Coolidge|AZ|85128
+o19996447532810|Hope International Ministry|32.9778|-111.5242||120 N Arizona Blvd|Coolidge|AZ|85128|(520) 233-6699|http://www.himtoday.com
+o201890001525214|Compass Christian Church|32.8911|-111.7483||1510 N Casa Grande Ave|Casa Grande|AZ|85122|(520) 836-8487|http://compassaz.church/
+o203720721595314|Templo La Hermosa|32.7515|-111.5613|pentecostal|328 W 2nd Pl|Eloy|AZ|85131|(520) 304-6620||||es
+o204908780618805|Tucson Mountain Baptist Church|32.1660|-111.0869|baptist|5757 W Ajo Hwy|Tucson|AZ|85735|(520) 523-7884|http://tucsonmountainchurch.org/
+o206403833723551|La Roca Comunidad Christiana|32.3247|-111.0443||3696 W Orange Grove Rd|Tucson|AZ|85741|(520) 292-9186|https://www.larocacc.com/tucson
+o20684202638038|Church of the Painted Hills|32.2357|-111.0368||3295 W Speedway Blvd|Tucson|AZ|85745|(520) 624-5715|http://cphucc.org/
+o207181989295942|Redeemer Lutheran Church|32.3670|-111.1318|lutheran|8845 N Silverbell Rd|Tucson|AZ|85743|(520) 572-8136|http://www.redeemertucson.com/
+o207456198213969|Indian Hills Community Church|32.9749|-111.7836|nondenom|20110 W Hopi Dr|Casa Grande|AZ|85122|(520) 421-2714|http://ihcc.org
+o207846545784497|Sandario Baptist Church|32.3313|-111.2193|baptist|6971 N Sandario Rd|Tucson|AZ|85743|(520) 682-7807|http://www.sandariobaptistchurch.com/
+o208660339937116|St Anthony's Catholic Church|32.8758|-111.7525|catholic|201 N Picacho St|Casa Grande|AZ|85122|(520) 836-0601|http://www.stanthonycg.org
+o209469436274283|The Gathering At Tucson|32.2756|-111.0103||2025 W Hwy Dr|Tucson|AZ|85705|(520) 531-8383|https://www.thegatheringtucson.church/
+o211675448982645|First Christian Church|32.9784|-111.5220|disciples|190 N 4th St|Coolidge|AZ|85128|(520) 723-7452|http://coolidgechristianchurch.org/
+o211722135101126|Covenant Church|32.8787|-111.7545||324 N Sacaton St|Casa Grande|AZ|85122|(520) 201-3738|http://covenantprescg.org/
+o212100134096163|Charity Tabernacle|32.1681|-111.0048||4503 S Mission Rd|Tucson|AZ|85746|(520) 882-5252|http://www.charitytabernacle.org/
+o212222651605889|Grace Baptist Church|32.8938|-111.7309|baptist|1319 E Cottonwood Ln|Casa Grande|AZ|85122|(520) 836-8409|https://www.sbc.net/
+o214972991250657|Comunidad Cristiana Bethel|32.8775|-111.7520||50707220B 400|Casa Grande|AZ|85122|(520) 371-6964
+o217282602416785|First Presbyterian Church|32.8951|-111.7438|presbyterian|702 E Cottonwood Ln|Casa Grande|AZ|85122|(520) 836-5981|http://www.firstpresbyteriancasagrande.com/
+o217623833751449|Sun & Shield Baptist Church|32.4020|-111.1550|baptist|8811 W Avra Valley Rd|Marana|AZ|85653|(520) 682-3423|http://sunandshield.org/
+o220731976665365|Enchanted Hills Baptist Church|32.1886|-111.0028|baptist|3020 S Mission Rd|Tucson|AZ|85713|(520) 792-4685|http://enchantedhills.org/
+o222481939712398|RCCG Chosen Generation|32.8790|-111.7544||Central Event Hall|Casa Grande|AZ|85122|(623) 296-9413|http://rccgchosengen.org/
+o223632081244888|House Of Prayer|32.1866|-111.0029||3100 S Mission Rd|Tucson|AZ|85713|(520) 623-2525
+o224704866824041|Eternal Living Word Church|32.1337|-111.0596||4440 W Valencia Rd|Tucson|AZ|85746|(520) 808-0259|http://www.telw.com
+o22486432373748|East Valley Apostolic Church|32.9870|-111.5251|pentecostal|1048 N Arizona Blvd|Coolidge|AZ|85128|(480) 673-8795|http://www.evac.church/
+o225390825385897|Cortaro Vista Community Church|32.3637|-111.0710|nondenom|8600 N Camino De Oeste|Marana|AZ|85742|(520) 360-6519|http://www.cortarovista.com
+o225629180848574|SanctuaryUMC|32.3453|-111.0799||7620 N Hartman Ln Ste 146|Tucson|AZ|85743|(520) 207-6453|http://www.thewelcomingchurch.com
+o226030324809497|Sun Valley Community Church|32.8766|-111.7542|nondenom|205 N Florence St|Casa Grande|AZ|85122|(520) 509-1249
+o227145788845367|Desert Oasis Church|32.9883|-111.5262|||Coolidge|AZ||(520) 510-5104
+o227520592366136|Faith Tabernacle Marana|32.4583|-111.2081|pentecostal|» 𝐒𝐮𝐧𝐝𝐚𝐲𝐬 - 11280 W Grier Rd|Marana|AZ|85653|(520) 399-8876|http://www.ftchurch.info/
+o228674311959274|Revelation Church|32.2754|-111.0103||2025 W Highway Dr|Tucson|AZ|85705|(520) 333-7459|http://revchurchtucson.com/
+o230494990220036|Drexel Heights Baptist Church|32.1430|-111.0276|baptist|2802 W Mossman Rd|Tucson|AZ|85746|(520) 883-7710|http://www.dhbctucson.org/
+o231782191074491|Asamblea Apostolica/ Apostolic Assembly/ Comunidad De Fe / Community Of Faith|32.8920|-111.7586|pentecostal|409 W Cholla St|Casa Grande|AZ|85122|(623) 206-3852||||es
+o231927224318294|Iglesia Gentil de Cristo|32.1604|-111.0131||2125 W Sindle Pl|Tucson|AZ|85746|(520) 908-0410|https://iglesiabajolagracia.com/|||es
+o235357629855980|NewLife Baptist Church|32.9498|-111.7575|baptist|3151 N Piper Ave|Casa Grande|AZ|85122|(520) 222-7293|http://newlifecasagrande.com/
+o237876928725858|Horizon Church Tucson|32.3455|-111.0788||7620 N Hartman Ln|Tucson|AZ|85743|(253) 347-5521|http://Www.horizonchurchtucson.org/
+o238960072834988|New Hope Baptist Church|32.8735|-111.7360|baptist|83 N Pueblo Dr|Casa Grande|AZ|85122|(520) 421-9175|https://www.kjvchurches.com/churches/united-states/arizona/casa-grande/new-hope-baptist-church-2
+o24055041910815|Casa Grande Baptist Church|32.9269|-111.7392|baptist|2492 N Trekell Rd|Casa Grande|AZ|85122|(520) 442-1550|http://casagrandebaptistchurch.com
+o241011022635462|Alive in Christ Church Lutheran of Marana|32.4092|-111.2801|lutheran|11285 W Grier Rd|Marana|AZ|85653|(520) 800-1517
+o241796174386883|First Assembly of God|32.9742|-111.5217|pentecostal|431 S 4th St|Coolidge|AZ|85128|(520) 723-3680|http://www.ag.org/
+o242581687755617|Living Word Baptist Church|32.4527|-111.2167|baptist|13526 N Sandario Rd|Marana|AZ|85653|(520) 934-1186|http://lwbcm.org/
+o243492223231932|Beautiful Savior Lutheran Church|32.3441|-111.0462|lutheran|7570 N Thornydale Rd|Tucson|AZ|85741|(520) 744-2665|http://www.beautifulsavior.net/
+o24416265999193|Victory Chapel of Casa Grande|32.8835|-111.7526||109 E 11th St|Casa Grande|AZ|85122|(520) 876-9933|http://victorychapelchurch.com/
+o244721026333470|Northside Fellowship Church|32.2909|-111.0230||2616 W Zinnia Ave|Tucson|AZ|85705|(520) 887-4499|http://northsidefellowship.org
+o246088710667531|Mount Zion Lutheran Church|32.1748|-111.0615|lutheran|4520 W Ajo Hwy|Tucson|AZ|85746|(520) 883-0627|http://mountzionelca.com/
+o246198529865643|Crossroads Church Of Casa Grande|32.9497|-111.7578||3151 N Piper Ave Ste 101|Casa Grande|AZ|85122|(520) 509-6731|http://crossroadscg.com
+o248081380352741|Iglesia Universal|32.8770|-111.7449||412 N Brown Ave|Casa Grande|AZ|85122|(602) 278-8850|https://universalchurchusa.org/es|||es
+o248586303039706|Lord of Grace Lutheran Church|32.3383|-111.1063|lutheran|7250 N Cortaro Rd|Tucson|AZ|85743|(520) 744-7400|http://lordofgrace.org/
+o248947528042463|Golden Harvest Cowboy Church|32.7615|-111.6716||13044 S Sunland Gin Rd|Arizona City|AZ|85123|(520) 466-7849
+o251377318036643|Zion City Santa Cruz|32.1764|-111.0023||1775 W Ajo Wy|Tucson|AZ|85746|(520) 293-6386
+o251954324925364|The Holy Way Presbyterian Church|32.1753|-111.0546|presbyterian|4040 S Bilbray Ave|Tucson|AZ|85746|(520) 965-2249|http://www.holywaytucson.org/
+o252473458245890|Reach Community Church|32.9765|-111.5178|nondenom|207 S Main St|Coolidge|AZ|85128|(520) 233-8689|https://reachcommunitychurch.churchcenter.com/
+o252774037142225|Zion City Oro Valley|32.4251|-111.0182||2350 W Tangerine Rd|Oro Valley|AZ|85742|(520) 293-6386
+o254191911752700|Light the Way Lutheran Church|32.3630|-111.1223|lutheran|8611 N Silverbell Rd|Tucson|AZ|85743|(520) 989-3071|http://www.ltwmarana.com/
+o256752314189454|Oasis All Tribes Assembly of God|32.1125|-111.0497|pentecostal|7651 S Gila Ave|Tucson|AZ|85746|(520) 883-7871|http://oasisag.com
+o258645143679399|Community Church Red Rock|32.5737|-111.3299|nondenom|33656 S Aguirre Ln|Red Rock|AZ|85145||http://communityredrock.com
+o259041079713999|Centro De Adoracion Profunda|32.9786|-111.5140||216 E Broadway Ave|Coolidge|AZ|85128|(520) 723-2599|http://www.netministries.org/see/churches/ch34004
+o259212132956048|First Baptist Church|32.7537|-111.6705|baptist|85123|Arizona City|AZ|85123|(520) 466-5458|http://www.fbcazcity.com/
+o259544500758474|Enduring Faith Fellowship|32.7539|-111.5537||107 E 5th St|Eloy|AZ|85131|(520) 350-7525
+o261584754666706|Our Lady of Fatima Parish|32.1640|-111.0081|catholic|1950 W Irvington Pl|Tucson|AZ|85746|(520) 883-1717|http://www.fatimaintucson.org/
+o263052136194345|Trinity Lutheran Church|32.8907|-111.7410|lutheran|1515 N Trekell Rd|Casa Grande|AZ|85122|(520) 836-2451|http://www.tlcscg.org/
+o26514602688570|House of Worship|32.3571|-111.1141||8275 N Silverbell Rd|Marana|AZ|85743|(520) 440-9157|http://www.howmaranatha.com/
+o266503574734976|Victory Worship Center|32.2934|-111.0222||2561 W Ruthrauff Rd|Tucson|AZ|85705|(520) 293-6386|https://espanol.vwcaz.org/
+o268690667340303|Westside Church of God|32.1965|-111.0067|pentecostal|1901 W King Ave|Tucson|AZ|85713|(520) 624-0572
+o268694978057216|TRIA Tucson|32.2199|-111.1321||604 N 6th Ave\n\n|Tucson|AZ|85705|(520) 333-5334|http://triatucson.org/
+o268906427311397|Family Restoration Community Church|32.2514|-111.0027|nondenom|2425 N Huachuca Dr|Tucson|AZ|85745|(520) 838-0228|http://frcctucson.org
+o269590469815362|ConnectionPointe Church|32.2862|-111.0032||4314 N Romero Rd|Tucson|AZ|85705|(520) 887-0465|http://tucsonconnect.com
+o270373244831564|Gates Pass Community Church|32.2343|-111.0075|nondenom|1895 W Speedway Blvd|Tucson|AZ|85745|(520) 622-2220|https://youtube.com/@gatespasscommunitychurch2075
+o270628277139080|Silverbell Grace Brethren Church|32.2399|-111.0069|mennonite|1477 N Silverbell Rd|Tucson|AZ|85745|(520) 792-1114
+o270978216837662|Iglesia Nueva Jerusalen, Tucson Az.|32.3821|-111.0122||9662 N La Cholla Blvd|Tucson|AZ|85742|||||es
+o272593585915244|Heaven's View Baptist Church|32.7628|-111.6912|baptist|12945 S San Simon Rd|Arizona City|AZ|85123|(520) 466-9602|http://www.heavensviewbaptist.com/index.php/contact-us
+o273008976535644|Fire On The Altar Church|32.9250|-111.7419||958 E Rodeo Rd #17|Casa Grande|AZ|85122|(520) 350-4107|https://www.fotacgchurch.org/
+o273219702421962|Northwest Baptist Church|32.3019|-111.0294|baptist|2926 W Curtis Rd|Tucson|AZ|85705|(520) 888-4677|http://www.northwestbaptistchurch.com
+o273289931488145|Village Church|32.5695|-111.3449||20854 E Homestead Dr|Red Rock|AZ|85145|(701) 770-3778|http://www.villagechurchaz.com/
+o274167300347673|New Life Covenant Church Assemblies of God|32.8785|-111.7435|pentecostal|815 E 6th St|Casa Grande|AZ|85122|(602) 865-9779
+o274185226252686|Avra Valley Community Church|32.3795|-111.3164|nondenom|16400 W Avra Valley Rd|Marana|AZ|85653|(520) 682-6188|http://www.avravalleychurch.org/
+o274364303907098|Redemption Church|32.9004|-111.7562||275 W Viola St|Casa Grande|AZ|85122|(520) 858-6398|https://www.redemptioncg.org/
+o27446587137090|Vision Church|32.3742|-111.1259||7555 W Twin Peaks Rd|Tucson|AZ|85743|(520) 572-5235|http://www.alivechurch.com
+o275934435144270|Tabernáculo de Fé Tucson|32.1424|-111.0293|pentecostal|6000 S Cardinal Ave|Tucson|AZ|85746|(520) 245-8172|http://ftchurch.org/
+o276465556717948|The Bridge Christian Church|32.3534|-111.0711||8150 N Sandy Desert Trl|Tucson|AZ|85741|(520) 579-5717|http://thebridgetucson.com/
+o277219203148171|Tucson Young Nak Church|32.3262|-111.0445||6570 N Thornydale Rd|Marana|AZ|85741|(520) 390-4447|http://tync.org
+o27756561992812|Victory Outreach Tucson City Church|32.1752|-111.0026||3999 S Mission Rd|Tucson|AZ|85746|(520) 623-7270|http://www.votucson.com/
+o278642272347225|Iglesia Apostolica de la Fe en Cristo Jesus City of Refuge|32.1335|-111.0509|pentecostal|4010 W Valencia Rd|Tucson|AZ|85746|(520) 870-2563|https://ciudadrefugio.churchcenter.com/home|||es
+o279584118650110|Emmanuel Grace Apostolic|32.2035|-111.0050|pentecostal|1850 W San Marcos Blvd|Tucson|AZ|85713|(520) 628-7641|https://www.greateremmanuelgrace.org/
+o280118172110592|Epicentro Apostolico|32.8779|-111.7388|pentecostal|1113 E 6th St|Casa Grande|AZ|85122|(602) 390-0277
+o28086872820266|Estrella Community Church|32.8251|-111.6025|nondenom|3005 W Madera Dr|Eloy|AZ|85131|(520) 466-7025|http://southwestyouth.net/teams/
+o281195316365694|Sonrise Baptist Church|32.1169|-111.0284|baptist|2861 W Pelston St|Tucson|AZ|85746|(520) 883-3355|http://www.sonrisebaptisttucson.org/
+o29032438853743|Sun Valley Community Church - Casa Grande campus|32.8957|-111.7249|nondenom|1376 E Cottonwood Ln|Casa Grande|AZ|85122||http://www.sunvalleycc.com/casa-grande
+o29819726068676|King's Tucson North|32.3444|-111.0976||7511 N Benet Dr|Tucson|AZ|85743
+o30314763787410|Christ Lutheran Church|32.9877|-111.5267|lutheran|615 W Vah Ki Inn Rd|Coolidge|AZ|85128|(520) 723-7428|http://www.christlutherancoolidge.com/
+o30318392252832|More Than Conquerors Ministries|32.8740|-111.7504||511 E 1st St|Casa Grande|AZ|85122||https://www.cgmtc.org/
+o31096749067620|St. Christopher Catholic Parish|32.4385|-111.2225|catholic|12101 W Moore Rd|Marana|AZ|85653|(520) 682-3035|https://stchristophermarana.org/
+o31448373472335|Spirit of Joy United Methodist Church|32.9768|-111.5215|methodist|392 W Roosevelt Ave|Coolidge|AZ|85128|(520) 723-3296|http://umc.org/
+o35436652244250|Ina Road Church of Christ|32.3363|-111.0192|churchofchrist|2425 W Ina Rd|Tucson|AZ|85741|(520) 742-9727|https://ina-road-church-of-christ-308916.churchcenter.com/services/service_types/1047386/plans/after/today/public
+o38759961108943|Midvale Christian Center|32.1307|-111.0040||6670 S Indian Agency Rd|Tucson|AZ|85746|(520) 889-1562
+o39716827911142|Mosaic Community Church|32.2223|-111.0247|nondenom|2700 W Broadway Blvd|Tucson|AZ|85745|(520) 884-8574|http://Www.MosaicCommunityChurch.net/
+o42690485937127|After The One Church|32.7595|-111.6582||13325 S Tacna Rd|Arizona City|AZ|85123|(520) 494-8292|https://www.aftertheone.church/
+o44018255432987|Faith Christian Fellowship of Tucson|32.2500|-111.0340||3141 W Ironwood Hill Dr|Tucson|AZ|85745|(520) 792-3238|http://www.fmtionline.com/
+o46764145876388|Foothills Community Church|32.3730|-111.0390|nondenom|3301 W Overton Rd|Tucson|AZ|85742|(520) 744-0555|https://www.flowcode.com/page/foothillscctucson0
+o48000596790890|Horizon Church|32.3248|-111.0441||3696 W Orange Grove Rd|Tucson|AZ|85741|(520) 297-2236|http://www.horizonchurchtucson.com
+o48372672884807|2nd Gentile Church of Christ|32.2525|-111.0042|churchofchrist|2500 N Coyote Dr Ste 101|Tucson|AZ|85745|(520) 727-9666
+o48941779283733|Passion Church|32.9077|-111.7482|pentecostal|501 E Kortsen Rd|Casa Grande|AZ|85122|(520) 836-2718|http://www.passionchurchaz.com/
+o5067970623549|Apostolic Church of Jesus Christ|32.1546|-111.0192|pentecostal|2441 W Dakota St|Tucson|AZ|85746|(520) 661-2281|http://www.dakotachurch.com
+o51686615710113|Christ Assembly Church|32.8929|-111.7585||431 W Saguaro St|Casa Grande|AZ|85122|(520) 705-8390
+o52059615768974|Spirit of Life Church|32.2424|-111.0018||1701 W El Rio Dr|Tucson|AZ|85745|(520) 505-6903|http://www.spiritoflifetucson.org/
+o56159727247677|Arizona City Evangelical Methodist Church|32.7498|-111.6551|methodist|14350 S Overfield Rd|Casa Grande|AZ|85123|(520) 705-1264|http://www.arizonacityemc.com/
+o57548029339836|Tohono O'odham Baptist Church|32.8214|-111.7639|baptist|18280 W Hanna St Rd|Casa Grande|AZ|85193
+o57898366883144|Rock Of Living Waters Church|32.7851|-111.5982||3505 N Hohokam Dr|Toltec|AZ|85131
+o60763644323858|Marana Church of Christ|32.4387|-111.2277|churchofchrist|12311 W Moore Rd|Marana|AZ|85653|(520) 248-2718
+o61733709709469|Community Christian Church|32.4537|-111.2164||13610 N Sandario Rd|Marana|AZ|85653|(520) 682-4201|http://www.maranadisciples.org
+o63368479543773|Casa Grande Seventh-day Adventist Church|32.8785|-111.7516|adventist|501 N Marshall St|Casa Grande|AZ|85122|(520) 836-4388|https://casagrandesda.com/
+o63377667863443|Mission Park Church|32.1776|-111.0121|baptist|2101 W Ajo Wy #5610|Tucson|AZ|85713|(520) 883-3786|http://missionparkbaptist.com
+o63973882877364|Grace Community Church|32.3836|-111.0144|nondenom|9755 N La Cholla Blvd|Tucson|AZ|85742|(520) 575-1444|http://mygrace.church/
+o68222675236867|Alive Church|32.3822|-111.0118||9662 N La Cholla Blvd|Tucson|AZ|85742|(520) 544-7638|https://alivechurch.com/
+o68940262739325|San Javier Church Tucson Az|32.1071|-111.0112|||Tucson|AZ
+o6943285199231|Desert Springs Baptist Church|32.3959|-111.0477|baptist|10425 N Thornydale Rd|Tucson|AZ|85742|(520) 579-7210|http://www.desertspringsbaptist.org/
+o6996238788518|Copper Mountain Assembly Of God|32.4244|-111.0183|pentecostal|2350 W Tangerine Rd|Oro Valley|AZ|85742|(520) 797-2582|http://www.climbthemountain.org
+o70118456953339|Apostolic Tabernacle|32.8933|-111.7588|pentecostal|432 W Saguaro St|Casa Grande|AZ|85122|(520) 836-8021|https://www.atcasagrande.com
+o70443703039587|Catalyst Church|32.8807|-111.7513||222 E 8th St|Casa Grande|AZ|85122|(775) 815-5858
+o71220630541644|First Baptist Church|32.8807|-111.7513|baptist|222 E 8th St|Casa Grande|AZ|85122|(520) 836-7760|http://fbctyler.org
+o73105798081633|Abiding in Christ Fellowship|32.3401|-111.0636||7335 N Camino de Oeste|Tucson|AZ|85741|(520) 331-0660|http://abiding-in-christ.org/
+o73508789019461|The Gate Church|32.4531|-111.2077||11279 W Grier Rd|Marana|AZ|85653|(520) 668-5675|http://www.thegatechurch.com
+o74206374860904|St. Michael's & All Angels Liberal Catholic Church|32.8989|-111.7464|catholic|545 E Palm Parke Blvd|Casa Grande|AZ|85122|(520) 836-8544|http://www.azlcci.org/st-michael.html
+o75617912129189|New Life Christian Center|32.9169|-111.5149||4338 E Bateman St|Coolidge|AZ|85128|(520) 705-2128|http://www.nlccrandolphaz.org/
+o76011083190257|New Hope Community Church|32.9712|-111.5179|nondenom|707 S Main St|Coolidge|AZ|85128|(520) 723-7512|http://www.newhopecoolidge.org/
+o77509243655357|Santa Cruz Lutheran Church|32.1283|-111.0281|lutheran|6809 S Cardinal Ave|Tucson|AZ|85746|(520) 883-2937|http://santacruzlutheran.org/
+o80356091731594|Calvary Assembly of God|32.1669|-111.0976|pentecostal|4540 S Tucson Estates Pkwy|Tucson|AZ|85735|(520) 883-7871|http://www.calvaryassemblytucson.org/
+o80886412752157|Gate Church|32.3386|-111.0540||4140 W Ina Rd|Marana|AZ|85741|(520) 668-5675|https://www.thegatechurch.com/media
+o81910663415335|Emanuel Baptist Church|32.8740|-111.7446|baptist|112 N Brown Ave|Casa Grande|AZ|85122|(520) 876-0238|https://www.youtube.com/channel/UCN5Rf2xY8JMTedrzgnEAL0Q
+o82841159501190|Iglesia del Nazareno Emanuel.|32.1487|-111.0184||5630 S Forrest Ave|Tucson|AZ|85746|(520) 332-3824|http://www.luzysaltuc.az.com/|||es
+o84697387263205|Iglesia De Dios Pentecostal M.I.|32.9638|-111.5244|pentecostal|1530 S Arizona Blvd|Coolidge|AZ|85128|(480) 255-5383||||es
+o85275872382576|Alive In Christ|32.3602|-111.0643||4600 W Cortaro Farms Rd|Tucson|AZ|85742|(520) 401-3989|http://aliveinchristmarana.org/
+o86098906235614|Tabernáculo Apostólico De Casa Grande|32.8522|-111.7580|pentecostal|17699 W Malone Pl|Casa Grande|AZ|85193|(480) 206-7438|http://www.atcasagrande.com/
+o88165101836241|Glorious Gospel Ministries of Arizona City|32.7615|-111.6714||13044 S Sunland Gin Rd|Arizona City|AZ|85123|(520) 251-0023
+o88946942400924|Beacon of Hope Ministries|32.8837|-111.9616||36680 W Cooper Dr|Stanfield|AZ|85172|(520) 483-1156|http://BOHministries.com/
+o89480674083307|Christ Kingdom Fellowship Church|32.2032|-111.0022||1724 W San Marcos Blvd|Tucson|AZ|85713|(520) 300-4417|http://www.christkingdomfellowship.org/
+o91612148774237|Fountains of Living Water Church|32.8751|-111.7492||518 E 2nd St|Casa Grande|AZ|85122|(520) 705-6750|http://www.folwchurch.org
+o92479607175386|First Baptist Church of Stanfield|32.8747|-111.9633|baptist|615 S Stanfield Rd|Stanfield|AZ|85172|(520) 637-4005|http://stanfieldbaptist.org/
+o93791936413128|Lifeway Baptist Church|32.3389|-111.0289|baptist|2850 W Ina Rd|Tucson|AZ|85741|(520) 579-8477|https://lifewaybaptist.church/
+o96366354751886|The Rock Church Casa Grande|32.8806|-111.7663||816 W Gila Bend Hwy|Casa Grande|AZ|85122||http://www.therockchurchcg.org/
+o96924058915814|Alive in Christ Church Lutheran|32.4519|-111.2065|lutheran|11285 W Grier Rd|Marana|AZ|85653|(520) 800-1517|http://aliveinchristmarana.org/
 w1001483398|Episcopal Church of the Apostles|32.4257|-111.0147|episcopal|12111 North la Cholla Boulevard;North La Cholla Boulevard|Oro Valley|AZ|85755|(520) 544-9660|https://www.ovapostles.org/||w
-w1009343975|Iglesia Del Nazareno|32.7551|-111.5594|||Eloy|AZ||||||es
-w1009357444|Mount Zion Church of Eloy|32.7493|-111.5569|||Eloy|AZ
+w1009343975|Iglesia Del Nazareno|32.7551|-111.5594||304 W Frontier St|Eloy|AZ|85131|(520) 481-2292||||es
+w1009357444|Mount Zion Church of Eloy|32.7493|-111.5569||98 N E St|Eloy|AZ|85131|(520) 560-5564|http://www.spiritandlifeworldministries.org
 w1009358911|Lece Church|32.7511|-111.5630|||Eloy|AZ
-w1010878748|First United Methodist Church|32.7552|-111.5487|methodist||Eloy|AZ
+w1010878748|First United Methodist Church|32.7552|-111.5487|methodist|605 N Santa Cruz Ave|Eloy|AZ|85131|(520) 466-3445|https://glendalefirst.org
 w1010879984|Church of The Valley|32.7587|-111.5629|||Eloy|AZ
 w1010880120|First Assembly of God|32.7634|-111.5589|pentecostal||Eloy|AZ
-w1010880412|Westside Church of God|32.7491|-111.5640|pentecostal||Eloy|AZ
-w1053417545|New Life Bible Fellowship|32.3608|-111.0695|nondenom|4900 West Cortaro Farms Road|Tucson|AZ|85742||https://newlifetucson.com/
+w1010880412|Westside Church of God|32.7491|-111.5640|pentecostal|501 W 1st St|Eloy|AZ|85131|(520) 466-7661
+w1053417545|New Life Bible Fellowship|32.3608|-111.0695|nondenom|4900 West Cortaro Farms Road|Tucson|AZ|85742|(520) 887-6447|https://newlifetucson.com/
 w1053532524|Abiding Savior Free Lutheran|32.1423|-111.0295|lutheran|6000 South Cardinal Avenue|Tucson|AZ|85746|(520) 908-3316
-w1053532620|Mission Valley Church of Christ|32.1415|-111.0317|churchofchrist|3022 West Bilby Road|Tucson|AZ|85746|(520) 485-3959
+w1053532620|Mission Valley Church of Christ|32.1415|-111.0317|churchofchrist|3022 West Bilby Road|Tucson|AZ|85746|(520) 485-3959|https://missionvalleychurchofchrist.com
 w1268735178|Spanish Church Of God|32.7532|-111.5527|pentecostal|115 East 4th Street|Eloy|AZ|85131
-w1330704389|Strong Tower Church|32.9043|-111.7406|||Casa Grande|AZ
-w1330802241|Grace Evangelical Lutheran Church|32.8743|-111.7088|lutheran|1805 East Sierra Parkway|Casa Grande|AZ|85122|||Su 09:00
-w1335125554|First Shiloh Baptist Church|32.8843|-111.7576|baptist|1121 North Pinal Avenue|Casa Grande|AZ
-w221556023|Mission San Xavier del Bac|32.1072|-111.0080|catholic|1950 West San Xavier Road|Tucson|AZ|||https://www.sanxaviermission.org/
-w293841720|Sun Valley Community Church|32.9095|-111.7562|nondenom||Casa Grande|AZ
-w404771749|Mountain View Christian Church|32.3157|-111.0226||2601 West Oracle Jaynes Station Road|Tucson|AZ|85741
-w468207364|Faith Church|32.3222|-111.0218|nondenom|2551 West Orange Grove Road|Tucson|AZ|85741
+w1330704389|Strong Tower Church|32.9043|-111.7406||1867 N Trekell Rd|Casa Grande|AZ|85122|(520) 510-6565|http://www.strongtowercg.com/
+w1330802241|Grace Evangelical Lutheran Church|32.8743|-111.7088|lutheran|1805 East Sierra Parkway|Casa Grande|AZ|85122|(520) 836-8911|http://www.gracebythecross.org/|Su 09:00
+w1335125554|First Shiloh Baptist Church|32.8843|-111.7576|baptist|1121 North Pinal Avenue|Casa Grande|AZ|85122|(480) 600-2616
+w221556023|Mission San Xavier del Bac|32.1072|-111.0080|catholic|1950 West San Xavier Road|Tucson|AZ|85746|(520) 294-2624|https://www.sanxaviermission.org/
+w293841720|Sun Valley Community Church|32.9095|-111.7562|nondenom|2016 N Pinal Ave #6|Casa Grande|AZ|85122|(480) 632-8920|https://www.sunvalleycc.com/casa-grande
+w404771749|Mountain View Christian Church|32.3157|-111.0226||2601 West Oracle Jaynes Station Road|Tucson|AZ|85741|(520) 245-4134|https://mtviewchristchurch.wixsite.com/tucsonchurch
+w468207364|Faith Church|32.3222|-111.0218|nondenom|2551 West Orange Grove Road|Tucson|AZ|85741|(520) 575-0094|http://www.faithtucson.org/
 w506257706|Jesus Died For U Ministries|32.9821|-111.5232||462 West Lindbergh Avenue|Coolidge|AZ|85128|(520) 840-4280|https://www.jesusdiedforuministries.org/|Su 10:00+, Su 18:00+; We 18:00+
-w506257800|Community Presbyterian Church|32.9783|-111.5194|presbyterian|179 North 3rd Street|Coolidge|AZ|85128
-w546483863|First Baptist Church|32.7131|-111.4992|baptist|6395 East Monitor Street|Picacho|AZ|85231
-w655760886|Crossroads Church|32.8810|-111.7000||2024 East Florence Boulevard|Casa Grande|AZ|85122
+w506257800|Community Presbyterian Church|32.9783|-111.5194|presbyterian|179 North 3rd Street|Coolidge|AZ|85128|(520) 723-5141|http://www.deserthopepresbyterian.org/
+w546483863|First Baptist Church|32.7131|-111.4992|baptist|6395 East Monitor Street|Picacho|AZ|85231|(520) 466-2977
+w655760886|Crossroads Church|32.8810|-111.7000||2024 East Florence Boulevard|Casa Grande|AZ|85122|(520) 509-6731|https://crossroadscg.ticketspice.com/thunderfest2026
 w679120807|Victory Baptist Church|32.8936|-111.7350|baptist|1225 East Cottonwood Lane|Casa Grande|AZ|85122|(520) 836-2903|https://victoryarizona.org/
-w761129257|Desert Sky Baptist Church|32.9078|-111.7698|baptist||Casa Grande|AZ
+w761129257|Desert Sky Baptist Church|32.9078|-111.7698|baptist|891 W Kortsen Rd|Casa Grande|AZ|85122|(520) 421-3377|http://desertskybaptist.org/
 w761144413|Faith Bible Church|32.8798|-111.8408|nondenom||Casa Grande|AZ
 w775174177|St. Peter Church|32.0837|-111.4875|catholic|||AZ
 w775174183|St. Augustine Church|32.7528|-111.7822|catholic||Casa Grande|AZ
@@ -45,6 +248,6 @@ w793072545|St. Georges Chapel|32.9200|-111.2614|orthodox||Florence|AZ
 w793072554|St. Demetrios' Chapel|32.9205|-111.2607|orthodox||Florence|AZ
 w793072557|St. Nicholas' Chapel|32.9213|-111.2613|orthodox||Florence|AZ
 w793072572|Prophet Elias' Chapel|32.9191|-111.2566|orthodox||Florence|AZ
-w972003349|First Southern Baptist Church|32.7548|-111.5568|baptist||Eloy|AZ
-w972003353|Centro Christiano Emanuel|32.7542|-111.5562|||Eloy|AZ
+w972003349|First Southern Baptist Church|32.7548|-111.5568|baptist|107 W 6th St|Eloy|AZ|85131|(520) 466-7460|https://www.fsbceloyaz.org/
+w972003353|Centro Christiano Emanuel|32.7542|-111.5562||105 W 5th St|Eloy|AZ|85131|(520) 466-4307
 w972003360|Victory Chapel|32.7536|-111.5551|||Eloy|AZ

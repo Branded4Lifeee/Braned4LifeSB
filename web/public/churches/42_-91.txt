@@ -1,210 +1,304 @@
 n1070938042|Rolling Hills Church|42.7360|-90.4784|||Platteville|WI
-n1070938113|Saint Paul's Evangelical Lutheran Church|42.7345|-90.4710|lutheran|200 Broadway Street|Platteville|WI|53818|(608) 349-6776
-n1070938124|Free Methodist Church|42.7346|-90.4724|methodist||Platteville|WI
-n1070938132|First Congregational United Church of Christ|42.7357|-90.4785|ucc||Platteville|WI
+n1070938113|Saint Paul's Evangelical Lutheran Church|42.7345|-90.4710|lutheran|200 Broadway Street|Platteville|WI|53818|(608) 349-6776|https://stpaulsplatteville.framer.website/
+n1070938124|Free Methodist Church|42.7346|-90.4724|methodist|350 E Furnace St|Platteville|WI|53818|(608) 348-4800|https://plattevillefmc.org/
+n1070938132|First Congregational United Church of Christ|42.7357|-90.4785|ucc|80 Market St|Platteville|WI|53818|(608) 348-6578|http://www.ucc.org
 n12001664269|Our Lady of Mississippi Abbey|42.4203|-90.5931|catholic||Dubuque|IA
-n14018708608|Potosi Community Bible Church|42.7146|-90.6884|nondenom||Tennyson|WI
-n14491438445|Lord of Love Lutheran Church|42.4211|-90.4381|lutheran||Galena|IL
-n1756197743|St Clement Catholic Church|42.5187|-90.9617|catholic||Epworth|IA
+n14018708608|Potosi Community Bible Church|42.7146|-90.6884|nondenom|5821 US-61|Tennyson|WI|53820|(608) 763-2881|http://www.potosicbc.com/
+n14491438445|Lord of Love Lutheran Church|42.4211|-90.4381|lutheran|219 Summit St|Galena|IL|61036|(779) 214-0113|http://www.lordoflovegalena.org/
+n1756197743|St Clement Catholic Church|42.5187|-90.9617|catholic|24287 New Vienna Rd|Epworth|IA|52045|(563) 876-5540
 n2397712590|Apostles Lutheran Church|42.7500|-90.4898|lutheran||Platteville|WI
-n2397712596|Trinity Episcopal Church|42.7360|-90.4799|episcopal||Platteville|WI
-n2403017020|Saint Charles Catholic Church|42.7122|-90.9838|catholic||Cassville|WI
-n2503421076|St. Francis of Assisi Catholic Church|42.6372|-90.8688|catholic||Rickardsville|IA
+n2397712596|Trinity Episcopal Church|42.7360|-90.4799|episcopal|210 Market St|Platteville|WI|53818|(608) 348-6402|http://Trinityparish.wordpress.com/
+n2403017020|Saint Charles Catholic Church|42.7122|-90.9838|catholic|605 E Dewey St|Cassville|WI|53806|(608) 725-5595|http://swwicatholicparishes.com
+n2503421076|St. Francis of Assisi Catholic Church|42.6372|-90.8688|catholic|468 Balltown Rd|Rickardsville|IA|52073|(563) 870-4041|http://sites.google.com
 n2505493820|Immaculate Conception Catholic Church|42.6803|-90.9558|catholic||Cassville|IA
-n2506680619|St Joseph Catholic Church|42.5835|-90.8828|catholic||Rickardsville|IA
+n2506680619|St Joseph Catholic Church|42.5835|-90.8828|catholic|20249 St Joseph's Dr|Rickardsville|IA|52039|(563) 552-2233|http://theworker.org
 n354095351|Grace Bible Church|42.3358|-90.1457|nondenom||Woodbine|IL
-n354110395|Holy Trinity Church|42.2479|-90.1751|||Hanover|IL
+n354110395|Holy Trinity Church|42.2479|-90.1751|lutheran|8393 S Derinda Rd|Hanover|IL|61028|(815) 598-3276|http://Trinitylutheranchurch.com/
 n354135351|Saint Johns Church|42.4317|-90.2607|||Guilford|IL
-n354135944|Saint John Church|42.2514|-90.1173|||Pleasant Valley|IL
+n354135944|Saint John Church|42.2514|-90.1173|lutheran|8315 S Massbach Rd|Pleasant Valley|IL|61028|(815) 598-3367|https://www.nwilchurches-elca.com
 n354145775|Saint Mathews Church|42.1756|-90.1490|||Savanna|IL
 n354223468|Assembly of God Church|42.0949|-90.1559|pentecostal||Savanna|IL
-n354223606|Oak Park Bible Church|42.0909|-90.1301|nondenom||Savanna|IL
-n354253607|Saint Paul Evangelical Lutheran Church|42.3164|-90.2282|lutheran||Elizabeth|IL
-n354253613|First United Methodist Church|42.3164|-90.2196|methodist||Elizabeth|IL
-n354253644|Church of Saint Mary|42.3200|-90.2224|||Elizabeth|IL
-n354267061|Wesley United Methodist Church|42.3511|-90.0057|methodist||Stockton|IL
-n354267130|Calvary United Methodist Church|42.3547|-90.0118|methodist||Stockton|IL
+n354223606|Oak Park Bible Church|42.0909|-90.1301|nondenom|115 Calumet St|Savanna|IL|61074|(815) 273-7855
+n354253607|Saint Paul Evangelical Lutheran Church|42.3164|-90.2282|lutheran|411 W Catlin St|Elizabeth|IL|61028|(815) 858-3334|http://stpaulelizabeth.org/
+n354253613|First United Methodist Church|42.3164|-90.2196|methodist|309 S Main St|Elizabeth|IL|61028|(815) 858-2224|http://www.elizabeth-il.org
+n354253644|Church of Saint Mary|42.3200|-90.2224|catholic|112 E Washington St|Elizabeth|IL|61028|(815) 858-3422|http://www.stmaryelizabethil.org/
+n354267061|Wesley United Methodist Church|42.3511|-90.0057|methodist|127 E Benton Ave|Stockton|IL|61085|(815) 947-2541
+n354267130|Calvary United Methodist Church|42.3547|-90.0118|methodist|315 W Maple Ave|Stockton|IL|61085|(815) 947-2414|https://give.tithe.ly/
 n354267193|Stockton Church of the Nazarene|42.3495|-90.0057|nazarene||Stockton|IL
 n354294980|Assumption Church|42.2967|-90.7395|||Bernard|IA
-n354300379|East Ironhills Church|42.1468|-90.7595|||Maquoketa|IA
+n354300379|East Ironhills Church|42.1468|-90.7595|nondenom|11755 150th St|Maquoketa|IA|52060|(563) 652-5244
 n354306003|Holy Family Catholic Church|42.3863|-90.8113|catholic||Peosta|IA
-n354311784|New Melleray Abbey|42.3900|-90.8090|||Peosta|IA
+n354311784|New Melleray Abbey|42.3900|-90.8090|catholic|6632 Melleray Cir|Peosta|IA|52068|(563) 588-2319|https://www.newmelleray.org
 n354315410|Reeds Chapel|42.4511|-90.7626|||Dubuque|IA
 n354316168|Rockdale Church|42.4700|-90.6804|||Dubuque|IA
 n354316894|Saint Aloysius Church|42.2281|-90.8051|||Bernard|IA
 n354317101|Order of the Sisters of Saint Francis|42.5339|-90.6673|catholic|3390 Windsor Avenue|Dubuque|IA|52001|(563) 583-9786|https://www.osfdbq.org/
-n354317516|Saint John's Lutheran Church|42.3543|-90.5266|lutheran|32101 370th Street|Bellevue|IA|52031
+n354317516|Saint John's Lutheran Church|42.3543|-90.5266|lutheran|32101 370th Street|Bellevue|IA|52031|(563) 773-2313|http://stjohnsandstpauls.org/
 n354317828|Saint Joseph Church|42.3814|-90.7382|||Dubuque|IA
-n354317832|Saint Joseph Church|42.0159|-90.4687|||Charlotte|IA
-n354317917|Saint Lawrence Catholic Church|42.2408|-90.6957|catholic||La Motte|IA
-n354318584|Saint Paul Church|42.6386|-90.8968|||Rickardsville|IA
+n354317832|Saint Joseph Church|42.0159|-90.4687||3218 110th St|Charlotte|IA|52069|(563) 689-4354
+n354317917|Saint Lawrence Catholic Church|42.2408|-90.6957|catholic|17434 Bellevue Cascade Rd|La Motte|IA|52079|(563) 652-6931|http://www.sacredheartparishmaquoketa.webs.com
+n354318584|Saint Paul Church|42.6386|-90.8968|lutheran|20994 Ridge Rd|Rickardsville|IA|52073
 n354319049|Saint Theresa Church|42.3300|-90.6620|||La Motte|IA
 n354319106|Saint Peter Catholic Church|42.2256|-90.9756|catholic||Cascade|IA
 n354319165|Salem Church|42.0706|-90.4354|||Preston|IA
 n354384965|Balltown Methodist Church|42.6367|-90.8668|methodist||Rickardsville|IA
-n354390278|Saint Johns Episcopal Church|42.5061|-90.6696|episcopal||Dubuque|IA
-n354390282|Saint Paul Lutheran Church|42.5118|-90.6687|lutheran||Dubuque|IA
-n354390288|Immanuel Congregational Church|42.5099|-90.6677|ucc||Dubuque|IA
+n354390278|Saint Johns Episcopal Church|42.5061|-90.6696|episcopal|1458 Locust St|Dubuque|IA|52001|(563) 556-0252|https://www.stjohnsdbq.org
+n354390282|Saint Paul Lutheran Church|42.5118|-90.6687|lutheran|2025 Jackson St|Dubuque|IA|52001|(563) 556-7636|https://stpauldbq.com/give/
+n354390288|Immanuel Congregational Church|42.5099|-90.6677|ucc|1795 Jackson St|Dubuque|IA|52001|(563) 582-5168
 n354390292|Nativity Catholic Church|42.5010|-90.6808|catholic|1001 Alta Vista Street|Dubuque|IA|52001|(563) 582-1839|https://nativitydbq.org
 n354390300|Dubuque Friends Worship Group|42.4750|-90.6557|||Dubuque|IA
-n354390306|Holy Ghost Catholic Church|42.5243|-90.6807|catholic||Dubuque|IA
+n354390306|Holy Ghost Catholic Church|42.5243|-90.6807|catholic|2981 Central Ave|Dubuque|IA|52001|(563) 556-1511|https://www.holyfamilydbq.org/early-childhood/our-centers
 n354390311|Holy Trinity Lutheran Church|42.4979|-90.6849|lutheran||Dubuque|IA
-n354390315|Word of Life Church|42.4871|-90.7418|||Asbury|IA
-n354390323|Saint Elias The Prophet Church|42.4961|-90.6882|orthodox|419 North Grandview Avenue|Dubuque|IA||(563) 583-5902|https://www.stelias.ia.goarch.org/
+n354390315|Word of Life Church|42.4871|-90.7418||4450 Dodge St|Asbury|IA|52003|(563) 556-2155
+n354390323|Saint Elias The Prophet Church|42.4961|-90.6882|orthodox|419 North Grandview Avenue|Dubuque|IA|52001|(563) 583-5902|https://www.stelias.ia.goarch.org/
 n354390326|Saint Thomas of Canterbury Church|42.4778|-90.6751|||Dubuque|IA
 n354390330|Grandview Heights Baptist Church|42.4792|-90.6693|baptist||Dubuque|IA
-n354390333|Saint Columbkilles Catholic Church|42.4862|-90.6757|catholic||Dubuque|IA
+n354390333|Saint Columbkilles Catholic Church|42.4862|-90.6757|catholic|1240 Rush St|Dubuque|IA|52003|(563) 583-9117|http://www.stcolumbkille.net
 n354390337|Our Redeemer Lutheran Church|42.5093|-90.7212|lutheran||Asbury|IA
-n354390340|First Baptist Church|42.5072|-90.7146|baptist||Dubuque|IA
-n354390344|Summit Congregational Church|42.5170|-90.7209|ucc||Asbury|IA
-n354390348|Dubuque Assembly of God Church|42.5018|-90.7389|pentecostal||Asbury|IA
-n354390351|Holy Trinity Catholic Church|42.5254|-90.6558|catholic||Dubuque|IA
-n354390354|Saint Joseph the Worker Catholic Church|42.4912|-90.6925|catholic||Dubuque|IA
-n354390357|Saint Anthony Catholic Church|42.5037|-90.6979|catholic||Dubuque|IA
+n354390340|First Baptist Church|42.5072|-90.7146|baptist|2143 Judson Dr|Dubuque|IA|52001|(563) 583-6289|http://www.fbcdbq.org/
+n354390344|Summit Congregational Church|42.5170|-90.7209|ucc||Asbury|IA||(563) 582-5661|http://www.summitucc.org/
+n354390348|Dubuque Assembly of God Church|42.5018|-90.7389|pentecostal|3939 Pennsylvania Ave|Asbury|IA|52002|(563) 582-0421|http://www.dubuqueag.com
+n354390351|Holy Trinity Catholic Church|42.5254|-90.6558|catholic|1701 Rhomberg Ave|Dubuque|IA|52001|(563) 558-3170
+n354390354|Saint Joseph the Worker Catholic Church|42.4912|-90.6925|catholic|2105 St Joseph St|Dubuque|IA|52001|(563) 582-1246|http://theworker.org/
+n354390357|Saint Anthony Catholic Church|42.5037|-90.6979|catholic|1870 St Ambrose St|Dubuque|IA|52001|(563) 588-0571|http://www.stanthony-dubuque.org/
 n354390485|Saint Patricks Catholic Church|42.2853|-90.8471|catholic||Bernard|IA
 n354390512|Saint Lawrence Catholic Church|42.2973|-90.6862|catholic||La Motte|IA
 n354390548|Third Presbyterian Church|42.5292|-90.6696|presbyterian||Dubuque|IA
 n354390556|United Community Ministries|42.4912|-90.7108|||Dubuque|IA
-n354390579|Christ the King Chapel|42.5037|-90.6815|||Dubuque|IA
-n354390612|SS. Peter & Paul Catholic Church|42.1636|-90.4749|catholic||Springbrook|IA
+n354390579|Christ the King Chapel|42.5037|-90.6815|catholic|1500 Alta Vista St|Dubuque|IA|52001|(563) 588-7100
+n354390612|SS. Peter & Paul Catholic Church|42.1636|-90.4749|catholic|105 E Main|Springbrook|IA|52075|(563) 872-3875|https://www.sjandspp.com/contact
 n354390653|Saint Johns Catholic Church|42.1514|-90.5921|catholic||Andrew|IA
 n354390659|Salem Lutheran Church|42.0703|-90.4329|lutheran||Preston|IA
-n354390669|Saint Donatus Catholic Church|42.3640|-90.5354|catholic||Saint Donatus|IA
-n354390676|Salem Lutheran Church|42.1534|-90.5885|lutheran||Andrew|IA
-n354390679|Presbyterian Church|42.1534|-90.5954|presbyterian||Andrew|IA
+n354390669|Saint Donatus Catholic Church|42.3640|-90.5354|catholic||Saint Donatus|IA|52031
+n354390676|Salem Lutheran Church|42.1534|-90.5885|lutheran|18 N Willough St|Andrew|IA|52030|(563) 672-3267
+n354390679|Presbyterian Church|42.1534|-90.5954|presbyterian|207 W Emmet St|Andrew|IA|52030|(563) 672-3318|http://www.pcusa.org
 n354390701|Baldwin Monmouth Methodist Church|42.0742|-90.8408|methodist||Baldwin|IA
-n354390703|Methodist Church|42.0498|-90.3942|methodist||Preston|IA
-n354390708|Saint Joseph Catholic Church|42.0475|-90.4030|catholic||Preston|IA
+n354390703|Methodist Church|42.0498|-90.3942|methodist|141 Stephens St|Preston|IA|52069|(563) 689-6438|http://www.umc.org/find-a-church/church/131164
+n354390708|Saint Joseph Catholic Church|42.0475|-90.4030|catholic|250 S Faith St|Preston|IA|52069|(563) 689-5161|http://stjosephprestonia.com/
 n354390725|Methodist Church|42.0470|-90.3135|methodist||Miles|IA
-n354390729|Presbyterian Church|42.0473|-90.3135|presbyterian||Miles|IA
-n354390743|Saint Johns Lutheran Church|42.0528|-90.3948|lutheran||Preston|IA
-n354390761|First Congregational Church|42.5025|-90.6690|ucc||Dubuque|IA
-n354390789|Saint Matthew Lutheran Church|42.5098|-90.6682|lutheran||Dubuque|IA|||||w
-n354390792|Saint Lukes United Methodist Church|42.5038|-90.6691|methodist||Dubuque|IA
+n354390729|Presbyterian Church|42.0473|-90.3135|presbyterian|33 Allen St|Miles|IA|52064|(563) 682-7523
+n354390743|Saint Johns Lutheran Church|42.0528|-90.3948|lutheran|204 N Anna St|Preston|IA|52069|(563) 689-6107|https://www.signupgenius.com/go/10C044EA9AB2AA2FBCE9-61688430-worship
+n354390761|First Congregational Church|42.5025|-90.6690|ucc|255 W 10th St|Dubuque|IA|52001|(563) 582-3648|http://1stcongucc.org/
+n354390789|Saint Matthew Lutheran Church|42.5098|-90.6682|lutheran|1780 White St|Dubuque|IA|52001|(563) 582-7477|http://www.stmatthewlutheranchurchdubuque.com||w
+n354390792|Saint Lukes United Methodist Church|42.5038|-90.6691|methodist|1199 Main St|Dubuque|IA|52001|(563) 582-4543|http://www.stlukesumcdbq.com/
 n354390806|Saint Patrick Church|42.5065|-90.6693|catholic|1425 Iowa Street|Dubuque|IA|52001|(563) 583-9749|http://straphaelcathedral.org/
 n354390808|First Presbyterian Church|42.5081|-90.6696|presbyterian||Dubuque|IA
 n354390815|Salvation Army Church|42.5033|-90.6676|salvation||Dubuque|IA
-n354390972|Faith Community Church|42.0607|-90.6713|nondenom||Maquoketa|IA
-n354390987|United Church of Christ|42.0695|-90.6637|ucc||Maquoketa|IA
-n354390991|First Lutheran Church|42.0695|-90.6632|lutheran||Maquoketa|IA
-n354391009|Sacred Heart Catholic Church|42.0672|-90.6736|catholic||Maquoketa|IA
+n354390972|Faith Community Church|42.0607|-90.6713|nondenom|511 W Summit St|Maquoketa|IA|52060|(563) 652-3373|http://www.faithcommunitymaq.org/
+n354390987|United Church of Christ|42.0695|-90.6637|ucc|206 E Platt St|Maquoketa|IA|52060|(563) 652-4296|http://maqucc.org/
+n354390991|First Lutheran Church|42.0695|-90.6632|lutheran|210 E Platt St|Maquoketa|IA|52060|(563) 652-6777|http://www.flmaq.org/
+n354391009|Sacred Heart Catholic Church|42.0672|-90.6736|catholic|200 S Vermont St|Maquoketa|IA|52060|(563) 652-6931|http://shparishmaq.com/
 n354391030|Assembly of God Church|42.0664|-90.6618|pentecostal||Maquoketa|IA
-n354391036|Saint Marks Episcopal Church|42.0664|-90.6676|episcopal||Maquoketa|IA
+n354391036|Saint Marks Episcopal Church|42.0664|-90.6676|episcopal|206 W Maple St|Maquoketa|IA|52060|(563) 652-4970
 n354391088|United Pentecostal Church|42.0665|-90.6676|pentecostal||Maquoketa|IA
-n354391928|Holy Cross Catholic Church|42.6010|-90.9973|catholic||Holy Cross|IA
+n354391928|Holy Cross Catholic Church|42.6010|-90.9973|catholic|875 Church St|Holy Cross|IA|52053|(563) 870-4041
 n354391981|Saint Francis Catholic Church|42.6027|-90.7825|catholic||Sherrill|IA
 n354392005|Sacred Heart Catholic Church|42.3334|-90.8729|catholic||Bernard|IA
-n354392019|Sherrill Methodist Church|42.6039|-90.7844|methodist||Sherrill|IA
-n354392023|Sherrill United Church of Christ|42.6039|-90.7844|ucc||Sherrill|IA
-n354392184|Church of the Nazarene|42.4953|-90.7046|nazarene||Dubuque|IA
-n354392191|Saint Catherines Catholic Church|42.4060|-90.5920|catholic||Dubuque|IA
-n354392251|Sacred Heart Chapel|42.5096|-90.6907|catholic||Dubuque|IA
+n354392019|Sherrill Methodist Church|42.6039|-90.7844|methodist|5501 S Mound Rd|Sherrill|IA|52073|(563) 552-1730|http://www.umc.org
+n354392023|Sherrill United Church of Christ|42.6039|-90.7844|ucc||Sherrill|IA||(563) 552-1108|http://www.church-of-christ.org
+n354392184|Church of the Nazarene|42.4953|-90.7046|nazarene|1195 Prysi St|Dubuque|IA|52001|(563) 583-3481|http://www.nazarene.org
+n354392191|Saint Catherines Catholic Church|42.4060|-90.5920|catholic|5213 Saint Catherine Rd|Dubuque|IA|52003|(563) 599-7511
+n354392251|Sacred Heart Chapel|42.5096|-90.6907|catholic|1550 Clarke Dr|Dubuque|IA|52001
 n354392287|Saint Johns Catholic Church|42.3900|-90.9269|catholic||Epworth|IA
 n354392296|Saint Josephs Catholic Church|42.5600|-90.7762|catholic||Asbury|IA
-n354392331|Saint Peter Lutheran Church|42.5113|-90.7176|lutheran||Dubuque|IA
+n354392331|Saint Peter Lutheran Church|42.5113|-90.7176|lutheran|3200 Asbury Rd|Dubuque|IA|52001|(563) 583-0860|http://www.stpeterdbq.org/
 n354392344|Ressurrection Catholic Church|42.5159|-90.7360|catholic||Asbury|IA
-n354400051|United Methodist Church|42.0034|-90.6054|methodist||Delmar|IA
-n354400054|Saint Patricks Church|42.0021|-90.6054|||Delmar|IA
-n5522969955|Edmund Evangelical Church|42.9671|-90.2623||US Highway 18|Edmund|WI|53535
-n9802258164|River City Church|42.4949|-90.6637|other|90 Main Street|Dubuque|IA|52001
-w1004423393|Holy Trinity Lutheran Church|42.4975|-90.6890|lutheran|1755 Delhi Street|Dubuque|IA|52001||https://htlcdbq.com/
+n354400051|United Methodist Church|42.0034|-90.6054|methodist||Delmar|IA|52037|(563) 574-4789
+n354400054|Saint Patricks Church|42.0021|-90.6054||309 Main St|Delmar|IA|52037|(563) 574-4611
+n5522969955|Edmund Evangelical Church|42.9671|-90.2623||US Highway 18|Edmund|WI|53535|(608) 623-2692
+n9802258164|River City Church|42.4949|-90.6637|other|90 Main Street|Dubuque|IA|52001|(563) 265-1451|http://rivercitydbq.org/
+o100028709849807|Livingston Free Methodist Church|42.9030|-90.4248|methodist|160 Fayette St|Livingston|WI|53554|(608) 943-6244|http://www.livingston-fmc.org/
+o103862919614585|Saint Thomas Catholic Church|42.6866|-90.7145|catholic|129 S Main St|Potosi|WI|53820|(608) 763-2671
+o104034976127077|Parish of the Hills|42.8614|-90.1845|methodist|400 Doty St|Mineral Point|WI|53565|(608) 987-2700|http://parishofthehills.org
+o110505707288632|Grace Bible Church of Woodbine|42.3432|-90.1507|nondenom|1904 S Vel Terra Rd|Elizabeth|IL|61028|(815) 858-3843|http://www.gbcwoodbine.org/
+o110928000967641|Bethlehem Evangelical|42.8452|-90.7094||354 S Madison St|Lancaster|WI|53813|(608) 723-4419|http://www.naccc.org
+o112719915102686|Cornerstone Church|42.3079|-90.9932||830 Nixon St|Cascade|IA|52033|(563) 296-6050|https://cornerstonecascade.churchtrac.com/
+o114637523290867|McDermott Tom Rev|42.0670|-90.6738||200 S Vermont St|Maquoketa|IA|52060|(563) 652-6931
+o115713544704667|Davies Memorial United Church of Christ|42.6917|-90.7109|ucc|134 N Main St|Potosi|WI|53820|(608) 763-2165|http://www.ucc.org
+o118044626895276|Mt Zion United Church of Christ|42.6895|-90.5833|ucc|3302 County Road O|Platteville|WI|53818|(608) 348-6578|http://www.ucc.org
+o120249301911185|New Hope Fellowship Church|42.0949|-90.1559||415 3rd St|Savanna|IL|61074|(815) 273-3251|https://ag.org
+o120461374694239|Wesley Methodist Church–east Dubuque, Il|42.3965|-90.2996|methodist|1 Wesley Way|East Dubuque|IL|61025|(563) 582-8875|http://www.grandviewdubuque.org
+o12096282217991|Greater Faith Church|42.4833|-90.7802||12805 Seippel Rd|Dubuque|IA|52002|(563) 582-9440|http://gtrfaithchurch.com/
+o127185571609436|Shepherd of the Hill Church|42.4002|-90.2086||536 E Schapville Rd|Scales Mound|IL|61075|(815) 845-2061|http://www.shepherdofhill.com/
+o138084655943834|Arbor Oaks Bible Chapel|42.5208|-90.7212||2843 John F Kennedy Rd|Dubuque|IA|52002|(563) 556-7686|https://www.youtube.com/@aobc
+o139842756085800|St Joseph Catholic Church|42.5772|-90.0246|catholic|5695 Main St|Gratiot|WI|53541|(608) 922-6456|https://stisidorewi.org/
+o146234393055192|Lutheran Church of Peace|42.7470|-90.4652|lutheran|1345 N Water St|Platteville|WI|53818|(608) 348-3166|http://www.lutheranchurchofpeace.org/
+o148315180808799|Church of Free Souls|42.5008|-90.6639||62 E 7th St|Dubuque|IA|52001||http://churchoffreesouls.org/
+o149219339037531|Presbyterian Church|42.8451|-90.7106|presbyterian|133 W Oak St|Lancaster|WI|53813|(608) 723-4441|http://www.lancasterpresbyterian.com
+o152202721751573|Apple River First Presbyterian Church|42.5289|-90.2316|presbyterian|210 W Baldwin St|Apple River|IL|61001|(815) 858-5410
+o153363078970230|Grand View Methodist Church|42.5275|-90.7308|methodist|3342 John Wesley Dr|Dubuque|IA|52002|(563) 582-8875|http://www.grandviewdubuque.org/
+o15833112204032|Evangelical Free Church of Gratiot|42.5758|-90.0245||5605 Main St|Gratiot|WI|53541|(608) 922-6444
+o1619316202168|Prairie Creek Church|42.0564|-90.6654||905 S Main St|Maquoketa|IA|52060|(563) 652-6834|https://www.prairiecreekchurch.com/
+o163417294189372|Great Adventure Church|42.5000|-90.7262||3500 Pennsylvania Ave|Dubuque|IA|52002||https://www.greatadventurechurch.org/
+o16480645383603|Wesley Methodist Church of East Dubuque|42.4936|-90.6393|methodist|1 Wesley Way|East Dubuque|IL|61025|(563) 582-8875|http://www.grandviewdubuque.org/wesley
+o164999056013741|Hope Lutheran Church|42.8653|-90.1773|lutheran|555 Commerce St|Mineral Point|WI|53565|(608) 987-3500|https://www.youtube.com/@tedweier8014/videos
+o165661665871866|New Life Church|42.4792|-90.6690||835 S Grandview Hts|Dubuque|IA|52003|(563) 556-5090|http://www.newlifedbq.com/
+o165838837957409|Sonrise Mennonite Church|42.4007|-90.8491|mennonite|7270 Sundown Rd|Peosta|IA|52068|(814) 549-0900
+o165883333943103|Mision Christiana - Iglesia de Cristo Elim|42.7484|-90.1194||103 E Platteville Ave|Belmont|WI|53510|(815) 821-1318||||es
+o16617673426301|Promised Land Ministries COGIC|42.5070|-90.6679|pentecostal|1684 Iowa St|Dubuque|IA|52001
+o170814424537860|St John the Baptist Parish|42.4435|-90.8508|baptist||Peosta|IA||(563) 583-6950
+o173258976424945|Tabernacle of Faith Apostolic Church|42.5162|-90.6617|pentecostal|801 Garfield Ave|Dubuque|IA|52001|(563) 587-9228|http://www.tabernacleoffaithdubuque.org/
+o17579489517783|Savanna Bible Church|42.0926|-90.1260|nondenom|1825 Michigan Ave|Savanna|IL|61074|(815) 273-7855|http://www.Savannabiblechurch.org/
+o176717622051870|Bible Baptist Food Distribution Center|42.5376|-90.6724|baptist|940 Walker St|Dubuque|IA|52001|(563) 258-8123|https://biblebaptistdbq.com/
+o179486540617217|New Covenant Assembly of God Church|42.4188|-90.4604|pentecostal|11800 W Red Gates Rd|Galena|IL|61036|(815) 777-1857
+o182867814497096|Grace Bible Church Mineral Point WI|42.8557|-90.2041|nondenom|1200 Betty Ln|Mineral Point|WI|53565|(608) 987-2777|http://graceisagift.com
+o190213132127283|Methodist Church-Wesley United|42.4701|-90.6123|methodist|550 W Heller Dr|East Dubuque|IL|61025|(815) 747-3880
+o191415541249811|Peniel Church|42.8299|-90.3322||1449 Peniel Rd|Mineral Point|WI|53565|(608) 574-4352|http://penielchurchlife.com/
+o192223339264643|Heavens Chapel|42.0811|-90.0422||14201 US-52|Mt Carroll|IL|61053|(815) 535-8898|https://www.heavenschapel.com/
+o194853879253636|Holy Family New Melleray|42.3832|-90.7958|catholic|16318 Holy Family Ln|Peosta|IA|52068|(563) 582-7392|http://stjosephkeywest.com/our-parishes/holy-family-new-melleray/
+o195543290168254|St Mary's Parish|42.8891|-90.9240|catholic|535 Congress St|Bloomington|WI|53804|(608) 994-2526|http://www.stjworkerparish.com/
+o196581892763380|St. Paul's Lutheran Church|42.2566|-90.2815|lutheran|235 Jefferson St|Hanover|IL|61041|(815) 591-9970|https://www.nwilchurches-elca.com
+o197486409489257|Livingston United Methodist Church|42.9021|-90.4327|methodist|415 W Woodward Ave|Livingston|WI|53554|(608) 943-6606|http://fb.me/LivingstonArthurStitzerUMC
+o203487085560298|Bethel United Methodist Church|42.8707|-90.0353|methodist|WI-39|Mineral Point|WI|53565|(608) 987-2700|https://parishofthehills.org/bethel-united-methodist-church/
+o204995786500400|Bridge Christian Church|42.5013|-90.6694||395 W 9th St|Dubuque|IA|52001|(563) 556-5083
+o207731669118889|St. Peter Lutheran Church|42.7166|-90.9906|lutheran|209 W Bluff St|Cassville|WI|53806|(608) 725-5201|http://www.saintpeters.org
+o213580151932251|United Presbyterian Church|42.2574|-90.2851|presbyterian|110 N Washington St|Hanover|IL|61041|(815) 591-3396|http://www.hanoverunited.presbychurch.org
+o215245170916225|Kingdom Ministries Church International|42.5059|-90.6710||1458 Locust St|Dubuque|IA|52001|(563) 655-4764|https://kmciiowa.com/
+o216671669827796|Galena Bible Church|42.4330|-90.4491|nondenom|11108 US-20|Galena|IL|61036|(815) 777-1456|http://www.galenabiblechurch.org/
+o218396087377198|Beginning Point Church|42.5716|-90.3873|nondenom|148 3rd Ave|Benton|WI|53803|(608) 759-2001|https://youtube.com/@pastorjeremyluttrell
+o220921261047451|New Hope|42.7615|-90.4548||677 Walnut Dell Rd|Platteville|WI|53818|(608) 348-9617|http://www.newhopeplatteville.com/
+o221031761126084|Westview Methodist Church|42.7405|-90.4865|methodist|770 W Madison St|Platteville|WI|53818|(608) 348-3310|http://westview-bigpatch-churches.com/
+o222434753830998|Willow Springs Bible Church|42.7484|-90.1193|nondenom|17518 WI-23 Trunk|Willow Springs|WI|53530|(608) 776-3325|http://www.iglesiadecristo.vpweb.com
+o222498317681641|Old Paths Baptist Church|42.4773|-90.7040|baptist|685 Duggan Dr|Dubuque|IA|52003|(563) 557-7261|http://www.oldpathsbc.org/
+o223483821367040|Faith Evangelical Lutheran Church, Elizabeth, IL|42.3164|-90.2304|lutheran|816 W Madison St|Elizabeth|IL|61028|(815) 858-2280|http://www.faithandoursavior.org/
+o224873722655547|Immaculate Conception Parish|42.5804|-90.6019|catholic|3685 County Road HHH|Kieler|WI|53812|(608) 568-7530|http://hgicchurches.org/
+o227367614524029|Trinity Evangelical Free Church|42.9827|-90.6581||1425 10th St|Fennimore|WI|53809|(608) 822-6255|http://www.trinity-efc.org/
+o2285890266255|St. Joseph Bellevue - Sts. Peter & Paul Springbrook|42.2595|-90.4270|catholic|405 Franklin St|Bellevue|IA|52031|(563) 872-3234|https://www.youtube.com/channel/UCstxBm6w98N-91ZEpgO62Mg
+o230617785995844|Mision Christiana - Iglesia de Cristo Elim|42.7335|-90.3332||103 E Platteville Ave|Belmont|WI|53510|(815) 821-1318||||es
+o232219472051938|Abundant Life Christian Center|42.9632|-90.1337||322 N Level St|Dodgeville|WI|53533|(608) 930-7757|https://abundantlife.church
+o23233336154997|Savanna Seventh-Day Adventist Church|42.0909|-90.1302|adventist|1605 Superior Ave|Savanna|IL|61074|(815) 273-1195|http://www.savannaadventist.org/
+o233665703377944|Holy Trinity Catholic Church|42.4755|-90.2526|catholic|302 Franklin St|Scales Mound|IL|61075|(815) 777-0134
+o238569484096382|Center Grove Methodist Church|42.4912|-90.7107|methodist|3140 Brunskill Rd|Dubuque|IA|52003|(563) 582-8875|https://www.iaumc.org/eventdetail/12885912
+o242605306339201|New South Church|42.4126|-90.4314||513 S Bench St|Galena|IL|61036||http://www.newsouthchurch.org/
+o245840116063131|Anchor Community Church|42.5083|-90.7587|nondenom|5630 Saratoga Rd|Asbury|IA|52002|(563) 223-8124|http://accalive.org/
+o247822353209772|Point Baptist Church|42.8606|-90.1978|baptist|949 Fountain St|Mineral Point|WI|53565|(608) 987-3727|http://www.pointbaptistchurch.com/
+o249132760619814|Holy Cross Catholic Stockton|42.4351|-90.4459|catholic|223 E Front Ave|Stockton|IL|61085
+o254087761045725|Fennimore United Methodist Church|42.9909|-90.6579|methodist|1450 2nd St|Fennimore|WI|53809|(608) 822-6797|http://www.fennimoreumc.org/
+o257773966511274|Plymouth Congregational United Church of Christ|42.9610|-90.1318|ucc|115 W Merrimac St|Dodgeville|WI|53533|(608) 935-5727|http://www.plymouthuccdodgeville.org/
+o259639056249129|Lancaster WI Community of Christ|42.8461|-90.7127||325 W Walnut St|Lancaster|WI|53813|(563) 581-7412|http://www.cofchrist.org/
+o267283060035389|Christ Church of Dubuque|42.5091|-90.7087||2728 Asbury Rd #325|Dubuque|IA|52001|(563) 582-5014|http://www.christchurchdubuque.com
+o27115417746847|St. Philomena Catholic Church|42.7347|-90.3363|catholic|338 Chestnut St|Belmont|WI|53510|(608) 776-4059|http://www.philomena.org/countries.asp
+o276139236322677|Pleasant View Church Belmont, WI|42.6829|-90.2896||12987 Pleasant View Rd|Belmont|WI|53510|(608) 762-5585|https://www.pleasantviewprimitivemethodist.com/
+o276708066049326|Hidden Valley Community Church|42.9640|-90.1125|nondenom|605 N Bennett Rd|Dodgeville|WI|53533|(608) 930-4822|http://hiddenv.com/
+o279137827676524|Hanover United Methodist Church|42.2574|-90.2843|methodist|110 Monroe St|Hanover|IL|61041|(815) 591-3714|http://www.umc.org
+o281299424106408|Calvary Baptist Church|42.7567|-90.4666|baptist|902 Golfview Dr|Platteville|WI|53818|(608) 284-8333|https://www.cbcplatteville.com/
+o281416853925871|Veritas Church Dubuque|42.4984|-90.6926||Blades Hall|Dubuque|IA|52001||http://veritasdubuque.com/
+o33271602238467|Crossroads Church Peosta|42.4466|-90.8399||7896 Burds Rd|Peosta|IA|52068|(563) 265-0163|http://www.crossroadspeosta.org/
+o3591459972197|Gracepoint Church|42.5287|-90.6685||3100 Windsor Ave|Dubuque|IA|52001|(563) 583-3929|http://www.gracepointdbq.org/
+o3604777965465|Lafayette County Christian Church|42.6614|-90.1253||11560 Center Hill Rd|Darlington|WI|53530|(608) 776-8200
+o4356904780608|Heartland Church of Christ|42.4916|-90.7179|churchofchrist|3430 Dodge St #1|Dubuque|IA|52003|(563) 599-3506
+o44860457450715|St. John the Evangelist Catholic Church|42.2558|-90.2760|catholic|103 Savanna Rd|Hanover|IL|61041|(815) 591-2258|http://www.rockforddiocese.org/parishes/parish-information/
+o49023476497456|Stitzer United Methodist Church|42.9252|-90.6228|methodist|11542 Kluckhohn St|Stitzer|WI|53825|(608) 822-6797|http://www.fennimoreumc.org/
+o51593500945142|New Life United Pentecostal Church|42.9584|-90.1306|pentecostal|210 S Iowa St|Dodgeville|WI|53533|(608) 935-1470|https://newlife-upci.church/
+o57281731602174|Hazel Green United Methodist Church|42.5321|-90.4355|methodist|1920 S Percival St|Hazel Green|WI|53811|(608) 854-2517|http://evansvilleumc.org/
+o70311750607980|Faith Fellowship Church|42.9647|-90.1373||412 W Spring St|Dodgeville|WI|53533|(608) 935-2655|https://www.dodgevilleffc.com/
+o75322191058345|Community Church|42.7206|-90.4896|nondenom|300 Pioneer Rd E|Platteville|WI|53818|(608) 348-7330|http://www.cefcplatteville.org/
+o81103005586983|St Catherine's Parish|42.4046|-90.5709||5213 Saint Catherine Rd|Bellevue|IA|52003|(563) 599-7511
+o82403233888910|Iglesia Ni Cristo|42.2950|-90.6248||419 Pine St|La Motte|IA|52054||http://www.maqucc.org/|||es
+o82507533126066|River Valley Community Church|42.7072|-90.9762|nondenom|1035 Jack Oak Rd|Cassville|WI|53806|(608) 725-5371
+o86810357162604|Hope Church|42.5393|-90.7188||11893 John F Kennedy Rd|Dubuque|IA|52001|(563) 556-7724|http://www.ehope.org/
+o86845226699659|Springbrook Amish Mennonite Church|42.1576|-90.5519|mennonite|14256 308th Ave|Bellevue|IA|52031|(563) 672-3300
+o90010252352516|FBC Darlington|42.6582|-90.1264|baptist|15691 Co Rd K|Darlington|WI|53530|(608) 776-3566|http://www.fbcdarlington.com/
+o91410470352475|Lord of Life Lutheran Church|42.5183|-90.7558|lutheran|2899 Hales Mill Rd|Asbury|IA|52002|(563) 582-7371|http://www.lordoflife.online/
+o98405648479054|Peace Lutheran Church|42.7345|-90.3339|lutheran|346 S Mound Ave|Belmont|WI|53510|(608) 762-5146
+w1004423393|Holy Trinity Lutheran Church|42.4975|-90.6890|lutheran|1755 Delhi Street|Dubuque|IA|52001|(563) 582-3228|https://htlcdbq.com/
 w1006848214|St. John the Baptist Catholic Church|42.4440|-90.8511|catholic||Peosta|IA
-w1028944315|Saint Joseph Catholic Church|42.4447|-90.6850|catholic||Dubuque|IA
+w1028944315|Saint Joseph Catholic Church|42.4447|-90.6850|catholic|10204 Key W Dr|Dubuque|IA|52003|(563) 582-7392|http://stjosephkeywest.com/
 w104110170|Saints Mary and Paul Catholic Church|42.8627|-90.1802|catholic|224 Davis Street|Mineral Point|WI|54565|(608) 987-3361|https://www.stmarysstpauls.org/
 w1067946716|Harvest Baptist Church|42.3485|-90.0065|baptist||Stockton|IL
 w1067946773|Church of the Nazarene|42.3497|-90.0057|nazarene||Stockton|IL
 w1079636027|First Presbyterian Church|42.0957|-90.1555|presbyterian|502 3rd Street|Savanna|IL|61074|(815) 273-2783|http://www.fpcsavanna.org/
-w1081054208|Christ Lutheran Church|42.3559|-90.0073|lutheran||Stockton|IL
+w1081054208|Christ Lutheran Church|42.3559|-90.0073|lutheran|600 N Main St|Stockton|IL|61085|(815) 947-2033|http://www.christlutheranstockton.com/
 w1160331309|Saint Augustine University Parish|42.7335|-90.4840|catholic|135 South Hickory Street|Platteville|WI|53818|(608) 642-2484|https://www.pioneercatholic.org/
-w1160736468|Rolling Hills Church|42.7394|-90.4986|||Platteville|WI
+w1160736468|Rolling Hills Church|42.7394|-90.4986||1585 W Main St|Platteville|WI|53818|(608) 331-0079|http://www.rollinghillschurch.com/
 w1160767087|First English Lutheran Church|42.7333|-90.4812|lutheran||Platteville|WI
-w1173745819|Green Island Congregational Church|42.1532|-90.3253|ucc|48888 Green Island Road|Miles|IA|52064
-w118119694|United Methodist Church|42.4162|-90.4301|methodist|125 South Bench Street|Galena|IL
-w118124261|Grace Episcopal Church|42.4173|-90.4299|episcopal||Galena|IL
-w118125214|Saint Michaels Roman Catholic Church|42.4153|-90.4305|catholic|South Bench Street|Galena|IL|61036||https://www.catholicgalena.com/|Su 08:00; Tu 17:00; Th 08:00
+w1173745819|Green Island Congregational Church|42.1532|-90.3253|ucc|48888 Green Island Road|Miles|IA|52064|(563) 682-7997
+w118119694|United Methodist Church|42.4162|-90.4301|methodist|125 South Bench Street|Galena|IL|61036|(815) 777-0192|http://www.galenaumc.org/
+w118124261|Grace Episcopal Church|42.4173|-90.4299|episcopal|107 S Prospect St|Galena|IL|61036|(815) 777-2590|http://www.gracegalena.org/
+w118125214|Saint Michaels Roman Catholic Church|42.4153|-90.4305|catholic|South Bench Street|Galena|IL|61036|(815) 777-2053|https://www.catholicgalena.com/|Su 08:00; Tu 17:00; Th 08:00
 w118125525|Westminster Presbyterian Church|42.4127|-90.4315|presbyterian|513 South Bench Street|Galena|IL|61036
-w118304455|Saint Marys Catholic Church|42.4195|-90.4287|catholic||Galena|IL
-w118306016|Saint Matthews Lutheran Church|42.4175|-90.4318|lutheran||Galena|IL
-w118307599|First Presbyterian Church|42.4171|-90.4286|presbyterian||Galena|IL
-w1221676732|Schapville Zion Presbyterian|42.3971|-90.2058|presbyterian||Woodbine|IL
+w118304455|Saint Marys Catholic Church|42.4195|-90.4287|catholic|406 Franklin St|Galena|IL|61036|(815) 777-0134|http://catholicgalena.com
+w118306016|Saint Matthews Lutheran Church|42.4175|-90.4318|lutheran|127 S High St|Galena|IL|61036|(815) 777-1134|http://stmat.net/
+w118307599|First Presbyterian Church|42.4171|-90.4286|presbyterian|106 N Bench St|Galena|IL|61036|(815) 777-0229|http://firstpresgalena.org/
+w1221676732|Schapville Zion Presbyterian|42.3971|-90.2058|presbyterian|635 E Schapville Rd|Woodbine|IL|61075|(815) 845-2272|http://www.schapvillezion.org/
 w1278040787|Old Rock Church|42.9051|-90.4676|methodist|Rock Church Road|Livingston|WI|53554
-w1290279929|Calvary Lutheran Church|42.0681|-90.1715|lutheran|714 Pearl Street|Sabula|IA|52070
+w1290279929|Calvary Lutheran Church|42.0681|-90.1715|lutheran|714 Pearl Street|Sabula|IA|52070|(563) 259-6159|https://calvarysabula.com/
 w1331226623|St. Mary Catholic Church|42.4934|-90.6424|catholic|170 Montgomery Avenue|East Dubuque|IL|61025|(815) 747-3221|https://www.stmaryedbq.org/
-w1370680202|Crossroads Community Church|42.4220|-90.4432|nondenom||Galena|IL
+w1370680202|Crossroads Community Church|42.4220|-90.4432|nondenom|900 Galena Square Dr|Galena|IL|61036|(815) 541-3977|https://www.crossroadscn.com/galena
 w1454286230|Athonite Saints Orthodox Hermitage|42.2298|-90.2481|orthodox|9624 South Lost Horizon Road|Hanover|IL|61041||https://www.athonitesaints.org/
 w1465783831|Epworth United Methodist Church|42.4449|-90.9315|methodist|102 East Main Street|Epworth|IA|52045|(563) 876-3193|https://www.eumc-ia.org/
 w1490259702|Community Evangelical Free Church|42.7204|-90.4898||300 Pioneer Road East|Platteville|WI|53818
-w1511796766|Saint Patrick Catholic Church|42.4439|-90.9316|catholic||Epworth|IA
-w1533993390|First Baptist Church|42.0694|-90.6753|baptist|804 West Platt Street|Maquoketa|IA|52060
-w1534627056|United Methodist Church of Maquoketa|42.0661|-90.6816|methodist|1019 Wesley Drive|Maquoketa|IA|52060
+w1511796766|Saint Patrick Catholic Church|42.4439|-90.9316|catholic|104 1st St SE|Epworth|IA|52045|(563) 876-5540|http://stelizabethpastorate.com/
+w1533993390|First Baptist Church|42.0694|-90.6753|baptist|804 West Platt Street|Maquoketa|IA|52060|(563) 652-2734|https://www.abc-usa.org
+w1534627056|United Methodist Church of Maquoketa|42.0661|-90.6816|methodist|1019 Wesley Drive|Maquoketa|IA|52060|(563) 652-4420|https://tithe.ly/give
 w229514174|Iglesia Hispania Evangelica|42.6812|-90.1170|catholic||Darlington|WI||||||es
 w232924224|Centenary United Methodist Church|42.5720|-90.2337|methodist|226 West Church Street|Shullsburg|WI|53586|(608) 965-3455|https://www.shullsburgumc.com/
-w233490000|Peace Lutheran|42.9676|-90.3328|lutheran||Cobb|WI
-w309784529|St Mary's Catholic Church|42.9831|-90.6548|catholic|960 Jefferson Street|Fennimore|WI|53809
-w325810006|Linden Methodist Church|42.9178|-90.2740|methodist|Main Street|Linden|WI|53553
+w233490000|Peace Lutheran|42.9676|-90.3328|lutheran|101 N Wilson St|Cobb|WI|53526|(608) 623-2421
+w309784529|St Mary's Catholic Church|42.9831|-90.6548|catholic|960 Jefferson Street|Fennimore|WI|53809|(608) 822-3520|http://queenofallsaints.net
+w325810006|Linden Methodist Church|42.9178|-90.2740|methodist|Main Street|Linden|WI|53553|(608) 987-2700|https://www.awfumc.org
 w329404957|Benton Red Church|42.5727|-90.3876|||Benton|WI
 w329405575|United Methodist Church|42.5717|-90.3843|methodist|172 West Main Street|Benton|WI|53803||||w
-w329405580|St. Patrick Catholic Church|42.5676|-90.3787|catholic|249 East Main Street|Benton|WI|53803
-w330197149|Dodgeville United Methodist Church|42.9624|-90.1297|methodist||Dodgeville|WI|||https://www.dodgevilleumc.org/
-w331009897|Benton Bible Church|42.5714|-90.3873|nondenom|148 3rd Avenue|Benton|WI|53803
+w329405580|St. Patrick Catholic Church|42.5676|-90.3787|catholic|249 East Main Street|Benton|WI|53803|(608) 759-2131|https://strosecubacity.weconnect.com/
+w330197149|Dodgeville United Methodist Church|42.9624|-90.1297|methodist|327 N Iowa St|Dodgeville|WI|53533|(608) 935-5451|https://www.dodgevilleumc.org/
+w331009897|Benton Bible Church|42.5714|-90.3873|nondenom|148 3rd Avenue|Benton|WI|53803|(608) 759-5551|https://www.bentonchristian.com/
 w331019447|Primitive Methodist Church of Leadmine|42.5800|-90.3426|methodist||Benton|WI
-w331209315|St. Francis De Sales Catholic Church|42.5367|-90.4358|catholic|1720 26th Street|Hazel Green|WI|53811
+w331209315|St. Francis De Sales Catholic Church|42.5367|-90.4358|catholic|1720 26th Street|Hazel Green|WI|53811|(608) 854-2392|http://www.madisondiocese.org
 w331317386|Nativity Blessed Virgin Mary Catholic Church|42.4887|-90.5330|catholic||Menominee|IL
-w331464998|Saint Josephs Church|42.5048|-90.0969|||Apple River|IL
-w331465175|Apple River United Methodist Church|42.5046|-90.0958|methodist||Apple River|IL
+w331464998|Saint Josephs Church|42.5048|-90.0969|catholic|105 W Webster St|Apple River|IL|61001|(815) 745-2312|https://www.rockforddiocese.org/parishes/parish-information/
+w331465175|Apple River United Methodist Church|42.5046|-90.0958|methodist|102 E Baldwin St|Apple River|IL|61001|(815) 594-2223|http://appleriver-umc.org/
 w331512874|First Presbyterian Church|42.4751|-90.2523|presbyterian|310 Provost Avenue|Scales Mound|IL|61075
-w331513685|Scales Mound United Methodist Church|42.4786|-90.2526|methodist|319 Mason Avenue|Scales Mound|IL|||http://www.scalesmoundumc.org/
+w331513685|Scales Mound United Methodist Church|42.4786|-90.2526|methodist|319 Mason Avenue|Scales Mound|IL|61075|(815) 845-2264|http://www.scalesmoundumc.org/
 w362852410|Platteville United Methodist Church|42.7453|-90.4844|methodist|1605 Lancaster Street|Platteville|WI|53818|(608) 348-9508|https://plattevilleumc.org/|Su 08:30,11:00
 w379984335|Grace Lutheran Church|42.9712|-90.1324|lutheran|1105 North Bequette Street|Dodgeville|WI|53533
-w379991165|St. Joseph's Catholic Church|42.9577|-90.1261|catholic|305 East Walnut Street|Dodgeville|WI|53533
+w379991165|St. Joseph's Catholic Church|42.9577|-90.1261|catholic|305 East Walnut Street|Dodgeville|WI|53533|(608) 930-3392|http://stjoedodge.org
 w381592015|Immaculate Conception Catholic Church|42.7198|-90.2297|catholic|20984 County Road O|Truman|WI|53530|(608) 762-5446
 w381592335|St. Mary's|42.6524|-90.2496|||Shullsburg|WI
 w400037006|Church of St. Michael|42.7434|-90.1626|catholic|17596 Ridge Street|Mineral Point|WI|53565|(608) 776-4059
-w400051063|Holy Cross Church|42.3501|-90.0047||223 East Front Avenue|Stockton|IL|61085||https://holycross.weconnect.com/
-w400534421|Westminster Presbyterian Church|42.4998|-90.6935|presbyterian||Dubuque|IA
-w401713658|United Methodist Church|42.6818|-90.1187|methodist|143 West Catherine|Darlington|WI|53530
+w400051063|Holy Cross Church|42.3501|-90.0047|catholic|223 East Front Avenue|Stockton|IL|61085|(815) 947-2545|https://holycross.weconnect.com/
+w400534421|Westminster Presbyterian Church|42.4998|-90.6935|presbyterian|2155 University Ave|Dubuque|IA|52001|(563) 583-1729|https://boxcast.tv/channel/q2nj838vjzkdmffgnlia
+w401713658|United Methodist Church|42.6818|-90.1187|methodist|143 West Catherine|Darlington|WI|53530|(608) 776-4114|http://www.darlingtonumc.com/
 w411086332|Simpson Chapel|42.9815|-90.0827||5265 County Highway YZ|Dodgeville|WI|53533
-w441368522|Whig United Methodist Church|42.7644|-90.5446|methodist|7158 Whig Road|Platteville|WI|53818|(608) 762-5157||Su 10:30
-w444349144|Holy Ghost Catholic Church|42.6275|-90.5952|catholic|305 West Main Street|Dickeyville|WI|53808
+w441368522|Whig United Methodist Church|42.7644|-90.5446|methodist|7158 Whig Road|Platteville|WI|53818|(608) 762-5157|http://www.plattevilleumc.org|Su 10:30
+w444349144|Holy Ghost Catholic Church|42.6275|-90.5952|catholic|305 West Main Street|Dickeyville|WI|53808|(608) 568-7519|http://www.madisondiocese.org
 w445827218|St. Nicholas Church|42.2918|-90.4875|||Bellevue|IA
 w454800323|Saint Raphael Cathedral|42.4951|-90.6672|catholic|231 Bluff Street|Dubuque|IA|52001|(563) 582-7646|https://cathedralstpats.org/
-w463355796|Immanuel United Church Of Christ|42.6798|-90.1144|ucc|339 East Louisa Street|Darlington|WI|53530
+w463355796|Immanuel United Church Of Christ|42.6798|-90.1144|ucc|339 East Louisa Street|Darlington|WI|53530|(608) 776-4110|https://immanuelucc.wixsite.com/darlington
 w466600793|Waldwick Community Church|42.8256|-90.0406|nondenom|238 County Road W|Hollandale|WI
-w468158219|St. Thomas Catholic Church|42.9720|-90.4324|catholic||Montfort|WI
-w478525188|St Rose Catholic Church|42.6099|-90.4368|catholic|519 West Rosevelt Road|Cuba City|WI|53807
-w478525197|Faith Lutheran Church|42.6056|-90.4281|lutheran|120 South Jefferson Street|Cuba City|WI|53807
-w478525198|United Methodist Church|42.6033|-90.4311|methodist|401 South Main Street|Cuba City|WI|53807
-w478618711|Lancaster Congregational Church|42.8467|-90.7099|ucc||Lancaster|WI
-w478618718|United Methodist Churchw|42.8468|-90.7080|methodist|216 South Monroe Street|Lancaster|WI|53813
-w478618723|St Clement Church|42.8472|-90.7124|catholic|135 South Washington Street|Lancaster|WI
-w478618748|Christ Lutheran Church|42.8463|-90.7021|lutheran|250 South Grant Street|Lancaster|WI|53813
-w478620076|Calvary Community Church|42.8368|-90.7245|nondenom|9175 Old Potosi Road|Lancaster|WI|53813
-w478950305|St Peter Lutheran Church|42.9823|-90.6471|lutheran|1075 Adams Street|Fennimore|WI|53809
+w468158219|St. Thomas Catholic Church|42.9720|-90.4324|catholic|104 E Park St|Montfort|WI|53569|(608) 943-6944|http://www.pastorate5.org/
+w478525188|St Rose Catholic Church|42.6099|-90.4368|catholic|519 West Rosevelt Road|Cuba City|WI|53807|(608) 744-2010|http://www.stdomparish.com/
+w478525197|Faith Lutheran Church|42.6056|-90.4281|lutheran|120 South Jefferson Street|Cuba City|WI|53807|(608) 744-8420|https://faithcubacity.org/
+w478525198|United Methodist Church|42.6033|-90.4311|methodist|401 South Main Street|Cuba City|WI|53807|(608) 744-2538|http://cubacityumc.org/
+w478618711|Lancaster Congregational Church|42.8467|-90.7099|ucc|100 W Cherry St|Lancaster|WI|53813|(608) 723-2267|http://www.lancasterpresbyterian.com
+w478618718|United Methodist Churchw|42.8468|-90.7080|methodist|216 South Monroe Street|Lancaster|WI|53813|(608) 723-4384|https://www.lancasterumc.org/
+w478618723|St Clement Church|42.8472|-90.7124|catholic|135 South Washington Street|Lancaster|WI|53813|(608) 723-4990|http://www.saintclementparish.com/
+w478618748|Christ Lutheran Church|42.8463|-90.7021|lutheran|250 South Grant Street|Lancaster|WI|53813|(608) 723-4092|http://www.christlutheranlancaster.com/default.asp
+w478620076|Calvary Community Church|42.8368|-90.7245|nondenom|9175 Old Potosi Road|Lancaster|WI|53813|(608) 723-4383
+w478950305|St Peter Lutheran Church|42.9823|-90.6471|lutheran|1075 Adams Street|Fennimore|WI|53809|(608) 822-6513|https://stpeterlutheranfennimore.org/
 w51482617|Saint Augustine Church|42.5337|-90.3339|catholic|26291 High Street|Shullsburg|WI|53586
 w548476742|Methodist Church|42.9729|-90.4304|methodist||Montfort|WI
 w568580768|Saint Pauls Episcopal Church|42.0925|-90.1533|episcopal|304 Washington Street|Savanna|IL|61074
-w568580772|Community United Church of Christ|42.0915|-90.1503|ucc|346 Chicago Avenue|Savanna|IL|61074
-w568580774|Saint John the Baptist Catholic Church|42.0914|-90.1510|catholic|318 Chicago Avenue|Savanna|IL|61074
-w568580778|Saint Peters Evangelical Lutheran Church|42.0928|-90.1541|lutheran|130 3rd Street|Savanna|IL|61074||https://www.stpetersavanna.com/
-w574579538|First United Methodist Church|42.0990|-90.1278|methodist|2100 Chicago Avenue|Savanna|IL|61074||http://www.firstumcsavanna.org/
-w576096338|Bethany Alliance Church|42.9818|-90.6531|other||Fennimore|WI
-w586307465|New Unity Church|42.0790|-90.1263||926 Viaduct Road|Savanna|IL|61074
-w586307467|Calvary Baptist Church|42.0794|-90.1267|baptist|916 Viaduct Road|Savanna|IL|61074
-w637572856|Saint Andrews Church|42.6908|-90.6816|catholic||Tennyson|WI
-w687400967|Dubuque Community Church|42.5045|-90.7249|nondenom||Asbury|IA
-w689992805|Grace Baptist Church|42.5157|-90.7305|baptist|3966 Asbury Road|Dubuque|IA|52002
-w692250588|Resurrection Catholic Church|42.5160|-90.7360|catholic|4300 Asbury Road|Dubuque|IA|52002
-w692369534|Holy Rosary Catholic Church|42.6832|-90.1173|catholic|118 East Harriet Street|Darlington|WI|53530
+w568580772|Community United Church of Christ|42.0915|-90.1503|ucc|346 Chicago Avenue|Savanna|IL|61074|(815) 273-3627|http://www.ucc.org
+w568580774|Saint John the Baptist Catholic Church|42.0914|-90.1510|catholic|318 Chicago Avenue|Savanna|IL|61074|(815) 273-3961|http://stjohnsavanna.org/
+w568580778|Saint Peters Evangelical Lutheran Church|42.0928|-90.1541|lutheran|130 3rd Street|Savanna|IL|61074|(815) 273-2816|https://www.stpetersavanna.com/
+w574579538|First United Methodist Church|42.0990|-90.1278|methodist|2100 Chicago Avenue|Savanna|IL|61074|(815) 273-2345|http://www.firstumcsavanna.org/
+w576096338|Bethany Alliance Church|42.9818|-90.6531|other|1155 Jackson St|Fennimore|WI|53809|(608) 822-6946|https://www.bethanyalliancechurch.org/
+w586307465|New Unity Church|42.0790|-90.1263||926 Viaduct Road|Savanna|IL|61074|(815) 273-7522
+w586307467|Calvary Baptist Church|42.0794|-90.1267|baptist|916 Viaduct Road|Savanna|IL|61074|(815) 273-2893|http://www.calvarybaptist.org
+w637572856|Saint Andrews Church|42.6908|-90.6816|catholic|101 Church St|Tennyson|WI|53820|(608) 763-2671|http://www.ss-andrew-thomas.org/
+w687400967|Dubuque Community Church|42.5045|-90.7249|nondenom|3490 Keystone Dr|Asbury|IA|52002|(563) 583-5979
+w689992805|Grace Baptist Church|42.5157|-90.7305|baptist|3966 Asbury Road|Dubuque|IA|52002|(563) 582-8490|http://www.gracebaptistchurchdbq.com
+w692250588|Resurrection Catholic Church|42.5160|-90.7360|catholic|4300 Asbury Road|Dubuque|IA|52002|(563) 556-7511|http://www.res-dbq.org/
+w692369534|Holy Rosary Catholic Church|42.6832|-90.1173|catholic|118 East Harriet Street|Darlington|WI|53530|(608) 776-4059|https://stisidorewi.org/
 w696181882|Grace Lutheran Church|42.6885|-90.1107|lutheran|1302 Clay Street|Darlington|WI|53530|(608) 776-4462|https://www.gracelutherandarlington.net/Grace-Lutheran/index.php
-w703153801|Dubuque Bible Church|42.5001|-90.7261|nondenom||Asbury|IA
+w703153801|Dubuque Bible Church|42.5001|-90.7261|nondenom|3500 Pennsylvania Ave|Asbury|IA|52002|(563) 583-4325|https://www.sites.google.com/a/dubuquebiblechurch.org/dubuque-bible-church-s
 w840311415|Saint John Lutheran Church|42.2561|-90.4249|lutheran|300 South 3rd Street|Bellevue|IA|52031|(563) 872-5849|https://saintjohnlutheran.net/||w
-w840384747|First Presbyterian Church|42.2591|-90.4267|presbyterian|305 Market Street|Bellevue|IA|52031
-w840684303|Saint Joseph's Catholic Church|42.2605|-90.4287|catholic|405 Franklin Street|Bellevue|IA|52031
-w882129674|St John's Lutheran Church|42.5057|-90.6661|lutheran|1276 White Street|Dubuque|IA|52001
-w951236673|St. Mary's Church|42.7372|-90.4785|catholic||Platteville|WI
-w98977118|Congregational United Church|42.8589|-90.1807|ucc||Mineral Point|WI
+w840384747|First Presbyterian Church|42.2591|-90.4267|presbyterian|305 Market Street|Bellevue|IA|52031|(563) 872-4853|https://www.fpcbellevueia.com/
+w840684303|Saint Joseph's Catholic Church|42.2605|-90.4287|catholic|405 Franklin Street|Bellevue|IA|52031|(563) 872-5938|https://www.stjosephparish.org
+w882129674|St John's Lutheran Church|42.5057|-90.6661|lutheran|1276 White Street|Dubuque|IA|52001|(563) 583-6572|https://st-john-s-lutheran-church-ia-13.hub.biz
+w951236673|St. Mary's Church|42.7372|-90.4785|catholic|130 W Cedar St|Platteville|WI|53818|(608) 496-1058|http://stmaryplatteville.org
+w98977118|Congregational United Church|42.8589|-90.1807|ucc|300 Maiden St|Mineral Point|WI|53565|(608) 987-2025|http://mineralpointucc.com/
 w99260535|Mineral Point United Methodist Church|42.8617|-90.1850|methodist||Mineral Point|WI
-w99260704|Faith Lutheran Church|42.8604|-90.1877|lutheran|400 Ridge Street|Mineral Point|WI|53565
-w99267430|Trinity Episcopal Church|42.8620|-90.1846|episcopal||Mineral Point|WI
-w99449881|Saint Matthew's Church|42.5742|-90.2306||344 North Judgement Street|Shullsburg|WI|53586|(608) 965-4518
-w995138626|Sacred Heart Church|42.5169|-90.6666|catholic|2215 Windsor Avenue|Dubuque|IA|52001
+w99260704|Faith Lutheran Church|42.8604|-90.1877|lutheran|400 Ridge Street|Mineral Point|WI|53565|(608) 987-4543|http://faithmineralpoint.org
+w99267430|Trinity Episcopal Church|42.8620|-90.1846|episcopal|409 High St|Mineral Point|WI|53565|(608) 987-3019|https://trinitymineralpoint.org/
+w99449881|Saint Matthew's Church|42.5742|-90.2306|catholic|344 North Judgement Street|Shullsburg|WI|53586|(608) 965-4518|https://stisidorewi.org/
+w995138626|Sacred Heart Church|42.5169|-90.6666|catholic|2215 Windsor Avenue|Dubuque|IA|52001|(563) 583-1709|http://holyspiritdbq.org

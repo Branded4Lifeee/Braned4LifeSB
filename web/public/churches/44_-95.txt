@@ -1,56 +1,218 @@
 n4489565294|Trinity Evangelical Lutheran Church|44.2726|-94.1913|lutheran||Nicollet|MN
 n4792340773|Zion Evangelical Lutheran Church|44.4175|-94.9210|lutheran|220 Zion Street|Morgan|MN|56266|(507) 249-3133
 n4862133567|Family Jubilee Shrine|44.3033|-94.7364|catholic|27762 County Road 27|Sleepy Eye|MN|56085
-n4875180919|Salem Lutheran Church|44.0479|-94.4148|lutheran|109 3rd Street Southeast|Madelia|MN|56062||https://locator.lcms.org/nchurches_frm/c_detail.asp?C537895|Su 09:00
-n6167573293|Faith Lutheran Church|44.8880|-94.3688|lutheran||Hutchinson|MN
-n9085155105|Grace Lutheran Church|44.7407|-94.3501|lutheran|8638 Plum Avenue|Brownton|MN||(320) 328-5533|https://www.gracebrownton.org/
+n4875180919|Salem Lutheran Church|44.0479|-94.4148|lutheran|109 3rd Street Southeast|Madelia|MN|56062|(507) 642-8414|https://locator.lcms.org/nchurches_frm/c_detail.asp?C537895|Su 09:00
+n6167573293|Faith Lutheran Church|44.8880|-94.3688|lutheran|335 Main St S|Hutchinson|MN|55350|(320) 587-2093|https://www.faithlc.com/
+n9085155105|Grace Lutheran Church|44.7407|-94.3501|lutheran|8638 Plum Avenue|Brownton|MN|55312|(320) 328-5533|https://www.gracebrownton.org/
 n9085175028|Brownton Congregational Church|44.7322|-94.3506|ucc|127 5th Street N|Brownton|MN|55312|(320) 583-2117
 n9085175029|Immanuel Lutheran Church|44.7323|-94.3480|lutheran|127 5th Street North|Brownton|MN|55312|(320) 583-2117
-w1001483385|Buffalo Creek Community Church|44.7698|-94.1548|nondenom|520 11th Street East|Glencoe|MN|55336|(320) 455-2898
+o104724293066710|Saint John's Lutheran Church|44.7759|-94.0409|lutheran|216 McLeod Ave N|Plato|MN|55370|(320) 238-2338|https://stjohnsplato.weebly.com/
+o105004855782109|United Church of Christ|44.5549|-94.2203|ucc|318 4th St|Gaylord|MN|55334|(507) 237-2595
+o107202175618630|Abundant Life Christian Church|44.0985|-94.2274||621 W Nathan St|Lake Crystal|MN|56055|(507) 530-5531
+o10720904664320|Immanuel Lutheran Church|44.6712|-94.2312|lutheran|8374 8th Ave|New Auburn|MN|55366|(320) 864-3561|http://www.immanuellutheranchurch.4t.com
+o107562755126470|Vineyard United Methodist Church|44.8783|-94.3949|methodist|1395 S Grade Rd SW|Hutchinson|MN|55350|(320) 587-2200|http://www.vineyardchurchhutchinson.org/
+o108904848065381|St. John's Lutheran Church|44.9068|-94.5445|lutheran|60929 110th St|Hutchinson|MN|55350|(320) 587-4853|http://sjlcms.org/
+o109497392304317|Immanuel Lutheran Church|44.5545|-94.2219|lutheran|312 5th St|Gaylord|MN|55334|(507) 237-2380|http://immanuelgaylord.org/
+o114087672074213|Fields of Grace MN|44.4547|-94.3026||34122 515th Ave|Lafayette|MN|56054|(507) 514-1022|http://fieldsofgracemn.com/
+o117050086468236|Grace Lutheran Church|44.8862|-94.3752|lutheran|430 5th Ave SW|Hutchinson|MN|55350|(320) 587-3051|http://www.gracelutheranhutch.org/
+o119072093724364|New Journey UCC|44.8878|-94.3694|ucc|31 4th Ave SW|Hutchinson|MN|55350|(320) 587-2125|http://www.newjourneyucc.org/
+o119604859808999|Bethel Lutheran Church|44.8851|-94.0490|lutheran|77 Lincoln Ave|Lester Prairie|MN|55354|(320) 395-2125|http://www.lpbethel.org/
+o121451293347008|Harvest Community Church|44.8861|-94.0392|nondenom|700 1st Ave N|Lester Prairie|MN|55354|(952) 292-6877|http://www.harvestefca.org/
+o121516106791356|St. John's Catholic Church|44.5519|-94.9875|catholic|331 W 3rd St|Morton|MN|56270|(507) 697-6120|http://www.dnu.org/parish/display.php3
+o123143837391299|Bethany Lutheran Church|44.4452|-94.9873|lutheran|27220 County Highway 13|Morgan|MN|56266|(507) 249-3737|https://www.bethanycr.org
+o124374304709583|Winthrop Covenant Church|44.5420|-94.3656||107 3rd St W|Winthrop|MN|55396|(507) 647-5777|http://www.wincov.org/
+o125559902833644|Saint John's Catholic Church|44.2284|-94.4353|catholic|18241 1st Ave|New Ulm|MN|56073|(507) 359-4244|http://www.stjohnssearles.catholicweb.com/
+o127542843863848|St Anastasia Catholic Church|44.8854|-94.3861|catholic|460 Lake St SW|Hutchinson|MN|55350|(320) 587-6507|http://www.stanastasia.net/
+o129811664645055|First Lutheran Church|44.4457|-94.3911|lutheran|1020 Lafayette Ave|Lafayette|MN|56054|(507) 228-8906|http://www.flcpittsburgh.org
+o130969421562708|River Ridge Evangelical Free Church|44.1666|-94.0465||354 Carol Ct|North Mankato|MN|56003|(507) 345-7451|http://www.riverridgekato.org/
+o138064129022430|Christ the King Lutheran Church|44.8774|-94.3874|lutheran|1040 S Grade Rd SW|Hutchinson|MN|55350|(320) 587-2776|http://www.ctkhutch.com/
+o139555828164702|East Sveadahl Lutheran Church|44.0476|-94.6602|lutheran|30247 710th Ave|Saint James|MN|56081|(507) 375-5470|http://www.augustanachurch.org
+o141224279799476|First Presbyterian Church of Mankato|44.1647|-94.0024|presbyterian|220 E Hickory St|Mankato|MN|56001|(507) 387-2160|http://www.fpcmankato.org/
+o141986526260308|Immanuel Lutheran Church|44.2543|-94.2759|lutheran|50490 478th St|Courtland|MN|56021|(507) 359-2505|https://www.immanuelcourtland.com/
+o142638907433659|Springfield UMC|44.2413|-94.9762|methodist|205 N Marshall Ave|Springfield|MN|56087|(507) 723-6698|https://umcspringfieldmn.com/contact-us
+o14396343912062|Cambria Presbyterian Church|44.2396|-94.3147|presbyterian|123 Ash St|New Ulm|MN|56073|(507) 947-3052|http://www.pcusa.org
+o146226644068271|Crossview Covenant Church|44.1854|-94.0504||2000 W Howard Dr|North Mankato|MN|56003|(507) 387-5606|http://www.crossviewcovenant.org/
+o14679706308526|St Peter Lutheran Church|44.8818|-94.0490|lutheran|77 2nd Ave S|Lester Prairie|MN|55354|(320) 395-2811|http://www.stpeterlutheranlp.com
+o147453771617645|Iglesia Misionera Pentecostal Alfa y Omega|44.0517|-94.4074|pentecostal|428 1st St NE|Madelia|MN|56062|(507) 382-3846||||es
+o150776045185424|Centenary United Methodist Church|44.1626|-94.0047|methodist|501 S 2nd St|Mankato|MN|56001|(507) 225-6370|http://www.mankatocentenary.org/
+o151398385249608|Immanuel Lutheran Church|44.5367|-94.5267|lutheran|1380 1st Ave|Gibbon|MN|55335|(507) 834-6105|http://www.youtube.com/@ImmanuelGibbon
+o152146466258948|Saint Paul's Church|44.2747|-94.1922|catholic|411 5th St|Nicollet|MN|56074|(507) 232-3857
+o152553644499385|St John's Evangelical Lutheran Church|44.7312|-94.0816|lutheran|4505 80th St|Glencoe|MN|55336|(320) 864-3093|https://www.stjohnsglencoe.org/
+o152755227450888|Iglesia Misionera Pentecostes|44.0516|-94.4088|pentecostal|428 1st St NE|Madelia|MN|56062|(507) 642-3471||||es
+o153593034860472|Hutchinson Evangelical Free Church|44.8944|-94.3890||1020 Highway 7 W|Hutchinson|MN|55350|(320) 234-5979|https://www.hutchefree.org/
+o154100657568448|Augustana Lutheran Church|44.5294|-94.5316|lutheran|730 Cedar Ave|Gibbon|MN|55335|(507) 834-6830|http://www.lutheran.uchicago.edu
+o154405118574579|St Paul's Lutheran Church|44.7428|-94.7089|lutheran|500 Cedar Ave E|Hector|MN|55342|(320) 848-2325|http://www.stpaulshector.com/
+o154643925903024|Peace Lutheran Church|44.6012|-94.0685|lutheran|514 Freedom Dr|Arlington|MN|55307|(507) 964-2959|http://peacearlington.org/
+o155037397667306|First Presbyterian Church|44.1058|-94.2157|presbyterian|302 E Prince St|Lake Crystal|MN|56055|(507) 726-2877|http://awelcomingchurch.org
+o156324036507051|Trunorth International Church|44.1631|-94.0105||600 S Riverfront Dr Ste 300|Mankato|MN|56001|(507) 769-0501|https://www.trunorth.church
+o156787554785952|Bethel Church Madelia|44.0465|-94.4243||501 4th St SW|Madelia|MN|56062|(507) 642-8162
+o157357984667055|Norwegian Grove Lutheran Church|44.4586|-94.2005|lutheran|33879 MN-22|Gaylord|MN|55334|(507) 237-2089|http://www.lutheransonline.com/servlet/lo_ProcServ/dbpage
+o159033117738436|St Matthews Lutheran Church|44.6521|-94.4576|lutheran|2402 County Road 7|Stewart|MN|55385|(320) 562-2647|https://www.stmatthews-fernando.com
+o159183582681449|Cross of Calvary Lutheran Church|44.7685|-94.9938|lutheran|1103 Chestnut Ave|Olivia|MN|56277|(320) 523-1574|https://www.crossofcalvary.net/
+o159518776294705|St Francis Catholic Church|44.5447|-94.3708|catholic|510 Brown St N|Winthrop|MN|55396|(507) 647-5334|http://www.allsaintsafc.org
+o16054346546394|La Salle Lutheran Church|44.0714|-94.5723|lutheran|100 2nd Ave S|La Salle|MN|56056|(507) 995-6396|https://www.youtube.com/channel/UCLCwQNg0fTPWnCCaY3Ae6PQ
+o161919636707771|Our Saviour's Lutheran Church|44.5238|-94.7187|lutheran|406 1st St SE|Fairfax|MN|55332|(507) 426-7540|http://www.fairfaxlutheranparish.com/
+o163705093578718|Hutchinson SDA Church|44.9024|-94.3689|adventist|820 Main St N|Hutchinson|MN|55350|(320) 587-6054|https://hutchinsonmn.adventistchurch.org/
+o166995386717214|Faith Lutheran Church|44.0476|-94.4178|lutheran|306 Abbot Ave SW|Madelia|MN|56062|(507) 642-8500|http://www.faithlutheranmadelia.org/
+o168494226424488|Shepherd's Fold Baptist Church|44.8867|-94.3805|baptist|705 5th Ave SW|Hutchinson|MN|55350|(320) 234-3794|http://www.shepherdsfoldbc.org/
+o168723302149909|Arlington United Methodist Church|44.6085|-94.0809|methodist|303 W Alden St|Arlington|MN|55307|(507) 964-2288|http://www.arlingtonunitedmethodist.org
+o170688338303301|St Peter's Episcopal Church|44.3109|-94.4582|episcopal|125 S Broadway St|New Ulm|MN|56073|(507) 354-3241|http://www.episcopalchurch.org/parish/st-peters-episcopal-church-new-ulm-mn
+o170782411136425|The Potter's House of Prayer|44.1833|-94.0077||1124 N River Dr|North Mankato|MN|56003|(507) 388-7771
+o172339402347679|St Mary's Catholic Rectory|44.6118|-94.0849|catholic|504 7th Ave NW|Arlington|MN|55307|(507) 964-5413
+o172764581991086|Crow River Area Youth For Christ|44.8945|-94.3891||1020 Highway 7 W Ste 39|Hutchinson|MN|55350|(320) 587-4111|http://www.yfcminnesota.com/ministries/crow_river_youth_for_christ
+o173380917005224|Berean Baptist Church|44.7754|-94.1520|baptist|727 16th St E|Glencoe|MN|55336|(320) 864-6113|http://www.glencoebereanbaptist.org
+o173875881585378|St Paul's Lutheran Church|44.7213|-94.4794|lutheran|300 Croyden St|Stewart|MN|55385|(320) 562-2352
+o174885458643406|St. George Catholic Church|44.3891|-94.5327|catholic|63105 Fort Rd|New Ulm|MN|56073|(507) 228-8298|http://churchofstgeorge.com
+o178361008617137|St. Wilibroard's Catholic Church|44.5331|-94.5284|catholic|1032 Ash Ave|Gibbon|MN|55335|(507) 834-6461|http://www.allsaintsafc.org
+o179282726229806|St John's Episcopal Church|44.1613|-94.0043|episcopal|302 Warren St|Mankato|MN|56001|(507) 388-1969|https://stjohnsmankatomn.com/
+o180036590309137|Diocese of New Ulm Catholic Pastoral Center|44.3107|-94.4794|catholic|1421 6th N St|New Ulm|MN|56073|(507) 359-2966|http://dnu.org/
+o181263709016935|River of Life Christian Church|44.9644|-94.0480||170 Main Ave W|Winsted|MN|55395|(320) 485-9011|http://www.rolchurch.org/
+o184050791205613|Zion Ev Lutheran Church|44.7382|-94.6219|lutheran|228 5th St NW|Buffalo Lake|MN|55314|(320) 833-2024|http://www.zionlutheranbl.com/
+o18543512535127|St Gregory's Catholic Church|44.4463|-94.3965|catholic|440 6th St|Lafayette|MN|56054|(507) 228-8298|http://www.stgregoryslafayette.com
+o187098698013002|Albion Lutheran Church|44.1147|-94.6796|lutheran|10454 250th Ave|St James|MN|56081|(507) 375-5044
+o187240924204443|Bethlehem United Methodist Church|44.8831|-94.3795|methodist|665 Miller Ave SW|Hutchinson|MN|55350|(320) 587-3312|http://growatbethlehem.church/
+o191450823530222|Madelia First Presbyterian|44.0507|-94.4148|presbyterian||Madelia|MN||(507) 642-8105
+o194139435810521|Our Savior's Lutheran Church|44.9017|-94.3574|lutheran|800 Bluff St NE|Hutchinson|MN|55350|(320) 587-3318|http://www.oslhutch.com/
+o194845234827889|Faith United Church|44.5432|-94.3628||202 4th St E|Winthrop|MN|55396|(507) 647-2393
+o195173570247682|Emanuel Lutheran and St. John Lutheran Churches - Fairfax, MN|44.5293|-94.7186|lutheran|107 Lincoln Ave E|Fairfax|MN|55332|(507) 426-7007|http://www.emanuelstjohn.com/
+o195277480682978|Zion Lutheran Church|44.1499|-94.4953|lutheran|211 Summit Ave|Hanska|MN|56041|(507) 439-6201|http://www.prairielandlutheran.org/
+o19590498348078|Zion Ev. Lutheran Church|44.5444|-94.3727|lutheran|608 Highland Dr W|Winthrop|MN|55396|(507) 647-5582|http://www.zionwinthrop.com/
+o198057525239769|Grace Baptist Church|44.1883|-94.0007|baptist|600 Lind St|Mankato|MN|56001|(507) 388-9355|https://www.gbcmankato.org/
+o202668020628052|Our Savior's Lutheran Church|44.7636|-94.8930|lutheran|510 E Dogwood Ave|Bird Island|MN|55310|(320) 365-3996|http://www.oursaviorsbirdisland.org/
+o20266862253616|St Aloysius|44.7742|-94.9913|catholic|302 S 10th St|Olivia|MN|56277|(320) 523-2030|https://st-aloysius.hub.biz/
+o205230208935896|Courtland Lutheran Church|44.2680|-94.3378|lutheran|101 1st St|Courtland|MN|56021|(507) 420-5020|https://courtlandzion.org/
+o205687585844983|Holy Family Catholic Church|44.9033|-94.2027|catholic|700 Main St W|Silver Lake|MN|55381|(320) 327-2356|http://holyfamilysilverlake.org
+o205859142208600|New Life Community Church|44.7438|-94.7098|nondenom|450 Birch Ave E|Hector|MN|55342|(320) 848-2121|https://youtube.com/@nlcchector
+o206581330866636|Emanuel Lutheran Church|44.5767|-94.6697|lutheran|68364 County Road 27|Fairfax|MN|55332|(507) 426-7819|http://emanuellutheranchurch.org
+o206826120773977|Messiah Lutheran Church|44.1739|-94.0344|lutheran|1706 Lee Blvd|North Mankato|MN|56003|(507) 387-5537|http://www.messiahnorthmankato.com/
+o207122167276696|Christ Our Redeemer Evangelical Lutheran Church|44.1451|-94.0468|lutheran|823 Birch Ave|Mankato|MN|56001|(507) 388-7103|https://corchurch.com
+o207975633268837|CrossPoint Church|44.8860|-94.3952||1215 Roberts Rd SW|Hutchinson|MN|55350|(320) 587-2668|https://cphutch.church/
+o209028025512914|Trinity Lutheran Church|44.0506|-94.4231|lutheran|406 W Main St|Madelia|MN|56062|(507) 642-8301|http://www.trinitymadelia.com/
+o209788554445230|Apostolic Assembly Church|44.2968|-94.7245|pentecostal|120 2nd Ave SW|Sleepy Eye|MN|56085|(507) 794-5343
+o20993896881828|Holy Family Catholic Church|44.1085|-94.2214|catholic|211 N Hunt St|Lake Crystal|MN|56055|(507) 388-3766|http://www.sjwhf.org/
+o213120833750382|Church of Japanese Martyrs|44.2218|-94.8037|catholic|30881 Co Rd 24|Sleepy Eye|MN|56085|(507) 794-6974
+o214537693429543|New Hope Lutheran Church|44.1084|-94.9044|lutheran|204 Court St N|Comfrey|MN|56019|(507) 877-2316
+o216039618464668|United Methodist Church|44.4131|-94.9205|methodist|111 3rd St E|Morgan|MN|56266|(507) 249-3181|http://www.akeleyumc.org
+o21864877454134|United Methodist Church|44.7427|-94.7173|methodist|300 2nd St W|Hector|MN|55342|(320) 848-2666|http://www.umc.org
+o218928831986403|Grace Bible Church|44.9022|-94.1982|nondenom|300 Cleveland St|Silver Lake|MN|55381|(320) 327-2352|http://silverlakechurch.org/
+o2233064400197|Ministerios El Cordero De Dios|44.8767|-94.3949||1398 S Grade Rd SW|Hutchinson|MN|55350|(507) 779-2989|http://ministerioselcorderodedios.org/|||es
+o225775124050451|Peace Evangelical Lutheran Church|44.5443|-94.3701|lutheran|413 5th St W|Winthrop|MN|55396|(507) 647-5374|https://youtube.com/@plchurch55396
+o228093219896968|The Salvation Army|44.1625|-94.0103|salvation|700 S Riverfront Dr|Mankato|MN|56001||http://www.salvationarmyusa.org
+o22814534021983|American Lutheran Church|44.5612|-94.2273|lutheran|911 8th St|Gaylord|MN|55334|(507) 237-2428|http://www.alcgaylord.com/
+o228388156083589|Norseland Lutheran Church|44.4067|-94.1053|lutheran|37777 State Highway 22|St Peter|MN|56082|(507) 246-5312|https://www.norselandparish.com/
+o228971356111489|St Paul's Lutheran Church|44.6768|-94.0042|lutheran|240 Cleveland Ave|Green Isle|MN|55338|(507) 326-3451|http://stpaulsgi.webs.com
+o231448657775414|St John Lutheran Church|44.5570|-94.0409|lutheran|38597 MN-19|Arlington|MN|55307|(507) 964-2400|https://stjohnsarlingtonmn.org/
+o23192688319385|Trinity Lutheran Church|44.4825|-94.1304|lutheran|32234 431st Ave|Gaylord|MN|55334|(320) 247-0618
+o232453529823379|St. Peter's Lutheran Church|44.6009|-94.5553|lutheran|63924 240th St|Gibbon|MN|55335|(507) 834-6676|http://www.splcgibbon.org/
+o234749168414492|St John's Lutheran Church|44.6062|-94.2544|lutheran|23677 491st Ave|Gaylord|MN|55334|(507) 237-2782|http://stjohnslutheranchurch154.placeweb.site
+o235153559458635|Bethlehem Lutheran Church|44.1606|-94.0078|lutheran|720 S 2nd St|Mankato|MN|56001|(507) 388-2925|http://blcmankato.org/
+o237062809629319|Immanuel Lutheran Church Hutchinson, MN|44.9197|-94.4599|lutheran|20882 Walden Ave|Hutchinson|MN|55350|(320) 587-4857|http://immanuelhutch.com/
+o237759353742934|St Matthews Lutheran Church|44.6463|-94.3191|lutheran|16104 20th St|Brownton|MN|55312|(320) 328-5773
+o238283280108207|Reformation Presbyterian Church|44.1701|-94.0522|presbyterian|1500 Edgewood Blvd|North Mankato|MN|56003|(507) 737-7797|http://reformationmankato.com/
+o241694361108889|Church of Christ|44.0500|-94.4067|churchofchrist|513 1st St SE|Madelia|MN|56062|(507) 642-3459|http://www.church-of-christ.org
+o24628144552106|Neighbors in Christ - Winthrop & Gibbon, MN ELCA|44.5421|-94.3612|lutheran|213 Hennepin St N|Winthrop|MN|55396|(507) 647-5750|http://firstlutheranchurch-winthrop.webs.com/
+o247955407190927|Belgrade Avenue United Methodist Church|44.1697|-94.0163|methodist|325 Sherman St|North Mankato|MN|56003|(507) 625-3759|http://www.baumc.org/
+o248578319199688|Saint Mark Mankato|44.1565|-94.0247||502 W 7th St|Mankato|MN|56001|(507) 205-2345|https://www.saintmarkmankato.com/
+o248678773785982|Zion Lutheran Church|44.5543|-94.9891|lutheran|500 N Valley Dr|Morton|MN|56270|(507) 697-6138|http://www.zion-wels.org/
+o248954938600915|Middleground Ministry|44.1485|-94.0276||119 Gwyn Ave|Mankato|MN|56001|(507) 388-8457|http://middlegroundministry.placeweb.site
+o249399992601636|St John's Lutheran Church|44.5941|-94.3957|lutheran|24481 561st Ave|Winthrop|MN|55396|(507) 647-2165
+o252289032057848|Lake Hanska Lutheran Church|44.1304|-94.5279|lutheran|17923 115th St|Hanska|MN|56041|(507) 439-6948|http://www.prairielandlutheran.org
+o2560594555850|Bird Island United Methodist|44.7652|-94.8967|methodist|300 S 8th St|Bird Island|MN|55310|(320) 523-2052
+o256340355563700|St Johns Lutheran Church|44.2418|-94.9842|lutheran|224 N Mary Ave|Springfield|MN|56087|(507) 723-5397|http://www.sjlcspringfieldmn.org/
+o258519139246079|St John the Baptist Catholic Church|44.1608|-94.0057|baptist|632 S Broad St|Mankato|MN|56001|(507) 625-3131|http://www.stjohnscatholicchurch.com/
+o268631926600213|Saint Brendan Church|44.6783|-94.0029||221 McGrann St|Green Isle|MN|55338
+o268834498557816|Palmyra Community Bible Church|44.6734|-94.7917|nondenom|44031 Co Rd 4|Hector|MN|55342|(320) 848-2438|https://tithe.ly/give
+o270935695536672|Zion Lutheran Church|44.6087|-94.0906|lutheran||Arlington|MN|55307|(507) 964-5454|http://www.zionarlington.org/
+o273827566889107|Zion Lutheran Church|44.1080|-94.2166|lutheran|211 E Robinson St|Lake Crystal|MN|56055|(507) 726-2849|http://zionluthlakecrystal.org/
+o27494380529213|First United Methodist Church|44.1067|-94.2164|methodist|101 S Crystal St|Lake Crystal|MN|56055|(507) 726-2183|http://firstchurchcl.org
+o275456670775299|Cosmos Peace Lutheran Church|44.9380|-94.7003|lutheran|140 Saturn St N|Cosmos|MN|56228|(320) 877-7500
+o275807494157483|St. Paul's Evangelical Lutheran Church|44.8871|-94.0406|lutheran|124 Maple St N|Lester Prairie|MN|55354|(320) 395-2573|http://www.stpaullp.org/
+o276701304208165|Our Saviour's Lutheran Church|44.1407|-94.3301|lutheran|20674 484th Ave|Lake Crystal|MN|56055|(507) 947-3443|http://www.oslcanby.org
+o277065036252219|St Paul's Lutheran Church|44.6104|-94.0781|lutheran|101 W Chandler St|Arlington|MN|55307|(507) 964-2731|http://www.stpaularlington.com
+o277302104648701|First Baptist Church|44.0472|-94.1667|baptist|108 Franklin St|Garden City|MN|56034|(507) 546-3230|http://en.wikipedia.org/wiki/First_Baptist_Church_(Garden_City,_Minnesota)
+o279759392359752|Riverside Church|44.8945|-94.4181||20924 Highway 7 W|Hutchinson|MN|55350|(320) 587-2074|https://www.riversidehutch.org/
+o281232170919373|Creekside Community Church|44.6128|-94.0753|nondenom|114 Shamrock Dr|Arlington|MN|55307|(507) 964-2872|http://www.creeksidechurchcma.org/
+o28553400127914|Central Lutheran Church|44.5181|-94.8057|lutheran|64268 430th St|Franklin|MN|55333|(507) 557-8311|http://www.centralmpls.org
+o36779396261851|Faith Presbyterian Church|44.9033|-94.1963|presbyterian|108 Main St W|Silver Lake|MN|55381|(320) 327-2452|http://www.faithpresbyterianchurchofsilverlake.org/
+o37109729455662|First Evangelical Lutheran Church|44.7437|-94.7218|lutheran|220 5th St W|Hector|MN|55342|(320) 848-2845|http://www.firstlutheranhector.org/
+o42663761366554|Peace Lutheran Church|44.1789|-94.0524|lutheran|2090 Commerce Dr|North Mankato|MN|56003|(507) 385-1386|http://www.peacemankato.com/
+o42931391199830|St Paul's Catholic Church|44.1116|-94.9063|catholic|209 Field St N|Comfrey|MN|56019|(507) 877-2361|http://www.dnu.org/parish/display.php3
+o43851268331613|St Andrew's Church|44.5281|-94.7198||17 1st St SE|Fairfax|MN|55332|(507) 426-7069|http://allsaintsafc.org
+o439298981879|New Beginnings Church|44.2950|-94.4395||324 20th S St|New Ulm|MN|56073|(507) 215-2005|https://ag.org/Beliefs/Statement-of-Fundamental-Truths
+o4677911357305|Hutchinson Church Of God|44.8818|-94.3749|pentecostal|800 Grove St SW|Hutchinson|MN|55350|(320) 894-1137|http://www.hutchinsonchurchofgod.org
+o52026911049812|River of Hope Lutheran ELCA|44.8776|-94.3746|lutheran|1005 MN-15|Hutchinson|MN|55350|(320) 587-4414|http://www.riverofhopehutchinson.org/
+o52426067826011|St. Michael's Catholic Church|44.5555|-94.2217|catholic|411 Court Ave|Gaylord|MN|55334|(507) 237-2851
+o52881427135152|St Mary's Catholic Church|44.0515|-94.4117|catholic|19 Crosby Ave NE|Madelia|MN|56062|(507) 642-3064|https://stmaryvicksburg.weebly.com
+o53450683198330|The River Church Hutchinson|44.9115|-94.3660||18358 203rd St|Hutchinson|MN|55350|(320) 587-4673|http://riverhutchinson.com/
+o53964129363436|Trinity Lutheran Church|44.1041|-94.2184|lutheran|342 S Main St|Lake Crystal|MN|56055|(507) 726-2739|http://www.trinitylakecrystal.com
+o57392585141572|Swedlanda Lutheran Church|44.6581|-94.7721|lutheran|73950 CR-16|Hector|MN|55342|(320) 848-2490
+o57995041879282|United Lutheran Church|44.9411|-94.8797|lutheran|811 Lakeview St|Lake Lillian|MN|56253|(320) 664-7008|http://llunitedlutheran.weebly.com/
+o60675837610423|Calvary Lutheran Church|44.0993|-94.0693|lutheran|19216 Rapidan Ave|Mankato|MN|56001|(507) 278-3317|http://CalvaryRapidan.org/
+o66002990952655|First Baptist Church|44.1042|-94.2108|baptist|312 S Oakland St|Lake Crystal|MN|56055|(507) 726-2529|http://fbclcmn.org/
+o67272178487531|St Luke's Lutheran Church|44.5297|-94.8854|lutheran|110 E 2nd Ave|Franklin|MN|55333|(507) 557-2430|http://stlukeschurch.net
+o67421555102912|Word Of Life Lutheran Church|44.1238|-94.0075|lutheran|20013 Stoltzman Rd|Mankato|MN|56001|(507) 387-3857|http://wordoflifemankato.com
+o70266072402545|Oak Heights Covenant Church|44.8771|-94.3952||1398 S Grade Rd SW|Hutchinson|MN|55350|(320) 587-8483|http://www.oakheights.org/
+o732620023443|St Mary's|44.7662|-94.8992|catholic|210 S 10th St|Bird Island|MN|55310|(320) 365-3593|http://www.stmarysschoolbirdisland.com/
+o73659126077924|St Paul's Lutheran Church|44.5528|-94.2228|lutheran|513 Main Ave|Gaylord|MN|55334|(507) 237-5148
+o76690839159148|Bernadotte Church|44.4550|-94.3020||34122 515th Avenue|Lafayette|MN|56054|(507) 228-8380|http://www.fields-of-grace.org
+o80854265932079|Zion Lutheran Church|44.2394|-94.9787|lutheran|122 W Central St|Springfield|MN|56087|(507) 723-5609|http://trinityroselle.com
+o82936998006183|Gaylord Assembly of God|44.5595|-94.1958|pentecostal|26958 MN-5|Gaylord|MN|55334|(630) 418-5635|http://ag.org/
+o82970449702211|St Paul Lutheran Church|44.2423|-94.9745|lutheran|303 N Cass Ave|Springfield|MN|56087|(507) 723-5880|https://stpaulspringfield.org/
+o83779300423373|United Methodist Church|44.5244|-94.7193|methodist|401 1st St SE|Fairfax|MN|55332|(507) 426-7329|http://www.umc.org
+o83996743971657|Zion Lutheran Church|44.8564|-94.4348|lutheran|16496 Vale Ave|Hutchinson|MN|55350|(320) 587-8973|http://www.zionhutchinson.com
+o84406089882250|Lighthouse Assembly of God|44.7679|-94.0577|pentecostal|10478 Bell Ave|Plato|MN|55370|(320) 238-2181|http://lighthousechurch.one/
+o84437534531416|Zion Evangelical Lutheran Church - Brighton Township MN|44.3663|-94.3520|lutheran|40308 541st Ave|New Ulm|MN|56073|(507) 420-5020|https://www.courtlandzion.org/
+o84924164890835|Apostolic Christian Church|44.5498|-94.3634|pentecostal|1006 N Carver St|Winthrop|MN|55396|(507) 647-5810|http://www.apostolicchristian.org
+o89402651109060|First Baptist Church|44.3061|-94.4640|baptist|315 S Payne St|New Ulm|MN|56073|(507) 354-3323|http://www.firstbaptistnewulm.org/
+o89411840368745|Trinity Lutheran Church|44.8676|-94.6709|lutheran|88320 CR-22|Hector|MN|55342||http://www.trinitywallstreet.org/
+o96285625384756|St John Lutheran Church|44.0039|-94.0653|lutheran|137 S Houk St|Good Thunder|MN|56037|(507) 278-0093|https://www.stjohngoodthunder.org/
+o98471126871895|Grace Community Church|44.7764|-94.9886|nondenom|815 E Lincoln Ave Box 96|Olivia|MN|56277|(320) 523-2711|http://www.roswellgrace.com
+o9902101407086|Zion United Methodist Church|44.7385|-94.6185|methodist|306 2nd St NW|Buffalo Lake|MN|55314|(320) 833-5356|https://www.minnesotaumc.org/churchdetail/887787
+w1001483385|Buffalo Creek Community Church|44.7698|-94.1548|nondenom|520 11th Street East|Glencoe|MN|55336|(320) 455-2898|http://bcglencoe.org/
 w1019594400|First Congregational Church|44.7734|-94.1554|ucc|1400 Elliott Avenue North|Glencoe|MN|55336|(320) 864-3855|https://www.firstcongochurch.org/|Su 09:15
-w1019594921|Christ Lutheran Church|44.7785|-94.1473|lutheran|1820 Knight Avenue North|Glencoe|MN|55336||https://www.christluth.com/|Su 09:00
+w1019594921|Christ Lutheran Church|44.7785|-94.1473|lutheran|1820 Knight Avenue North|Glencoe|MN|55336|(320) 864-4549|https://www.christluth.com/|Su 09:00
 w1108104245|St. John's Church|44.8107|-94.2947||13372 Nature Avenue|Hutchinson|MN|55350|(320) 587-5104|https://stjohnscccc.org/
-w1116106595|New Creation World Outreach Church|44.1832|-94.0082|nondenom|1124 North River Drive|North Mankato|MN|56003
-w1116120131|Holy Rosary Catholic Church|44.1725|-94.0158|catholic|525 Grant Avenue|North Mankato|MN|56003
-w1137983202|Church of Saint Pius X|44.7697|-94.1473|catholic|1014 Knight Avenue North|Glencoe|MN|55336
+w1116106595|New Creation World Outreach Church|44.1832|-94.0082|nondenom|1124 North River Drive|North Mankato|MN|56003|(507) 388-7771|https://linktr.ee/ncwoc
+w1116120131|Holy Rosary Catholic Church|44.1725|-94.0158|catholic|525 Grant Avenue|North Mankato|MN|56003|(507) 387-6501|http://www.holyrosarynorthmankato.com/
+w1137983202|Church of Saint Pius X|44.7697|-94.1473|catholic|1014 Knight Avenue North|Glencoe|MN|55336|(320) 864-6116|http://stpiusxglencoe.org
 w1160942383|St. John Lutheran Church|44.0503|-94.8376|lutheran||Darfur|MN
-w1227810092|Hunter's Ridge Community Church|44.8798|-94.3965|nondenom||Hutchinson|MN
-w1264383488|St. Paul's United Church of Christ|44.7739|-94.0361|ucc||Plato|MN|||https://www.platochurch.com/
-w1309105086|Saint Raphael Catholic Church|44.2413|-94.9777|catholic||Springfield|MN
+w1227810092|Hunter's Ridge Community Church|44.8798|-94.3965|nondenom|850 School Rd SW|Hutchinson|MN|55350|(320) 587-8374|http://www.huntersridgecommunitychurch.org
+w1264383488|St. Paul's United Church of Christ|44.7739|-94.0361|ucc|308 1st St NE|Plato|MN|55370|(320) 238-2206|https://www.platochurch.com/
+w1309105086|Saint Raphael Catholic Church|44.2413|-94.9777|catholic|112 W Van Dusen St|Springfield|MN|56087|(507) 723-4141|http://www.straphaelmn.org
 w1348412440|Friedens United Church of Christ|44.7987|-94.0098|ucc||Plato|MN|||https://www.facebook.com/friedensuccnya/
-w1499057846|First Congregational United Church of Christ|44.1437|-94.0099|ucc||Mankato|MN
-w231884825|St. Paul's Evangelical Lutheran Church|44.1759|-94.0095|lutheran|304 Monroe Avenue|North Mankato|MN|56003
+w1499057846|First Congregational United Church of Christ|44.1437|-94.0099|ucc|150 Stadium Ct|Mankato|MN|56001|(507) 387-6592|http://www.mankatoucc.org/
+w231884825|St. Paul's Evangelical Lutheran Church|44.1759|-94.0095|lutheran|304 Monroe Avenue|North Mankato|MN|56003|(507) 345-7049|http://www.stpaulsnorthmankato.com/
 w353327088|Scandian Grove Lutheran Church|44.4173|-94.1250|lutheran|42869 County Road 52|Saint Peter|MN|56082|(507) 246-5195|https://www.scandiangrovelutheranchurch.org/
-w404323775|Church of the Holy Trinity|44.9650|-94.0472|catholic||Winsted|MN
-w404323776|Saint John's Lutheran Church|44.9681|-94.0472|lutheran||Winsted|MN
+w404323775|Church of the Holy Trinity|44.9650|-94.0472|catholic|150 1st St North|Winsted|MN|55395|(320) 485-2182|http://staugustine-holytrinity.org
+w404323776|Saint John's Lutheran Church|44.9681|-94.0472|lutheran|410 1st St North (Winsted)|Winsted|MN|55395|(320) 485-2522|http://www.stjohnswinsted.com/
 w455598791|Saint John's Evangelical Lutheran Church|44.3049|-94.4566|lutheran|627 South Washington Street|New Ulm|MN|56073|(507) 354-6744|https://www.stjohnsnewulm.com/
 w455598799|Redeemer Lutheran Church|44.3053|-94.4542|lutheran|700 South Broadway|New Ulm|MN|56073|(507) 233-3470|https://www.redeemernewulm.net/
-w456148353|Oakwood United Methodist Church|44.3049|-94.4800|methodist|1630 Oakwood Avenue|New Ulm|MN|56073|(507) 354-3731
+w456148353|Oakwood United Methodist Church|44.3049|-94.4800|methodist|1630 Oakwood Avenue|New Ulm|MN|56073|(507) 354-3731|https://shorturl.at/PT4hw
 w456285214|Christ the King Lutheran Church|44.3234|-94.4839|lutheran|1515 North Garden Street|New Ulm|MN|56073|(507) 354-4672|https://christtheking-newulm.org/
 w456468631|First United Methodist Church|44.3127|-94.4610|methodist|1 North Broadway|New Ulm|MN|56073|(507) 354-3358|https://www.firstumcnewulm.org/
 w458386288|Faith Lutheran Church|44.3129|-94.4624|lutheran|26 North State Street|New Ulm|MN|56073|(507) 354-4534
 w458386289|River Valley Church|44.3126|-94.4641||100 North Washington Street|New Ulm|MN|56073|(507) 354-5317|https://sites.google.com/site/rivervallychurchofnewulm/Home
 w458388948|St. Paul's Lutheran Church|44.3141|-94.4648|lutheran|201 North State Street|New Ulm|MN|56073|(507) 354-3641|https://splnewulm.org/
 w458396008|Cathedral of the Holy Trinity|44.3180|-94.4684|catholic|605 North State Street|New Ulm|MN|56073|(507) 354-4158|https://www.holycrossafc.org/cathedral-of-the-holy-trinity.html
-w459469740|Saint Mary's Catholic Church|44.3037|-94.7235|catholic|636 1st Avenue North|Sleepy Eye|MN|56085|(507) 794-4171
+w459469740|Saint Mary's Catholic Church|44.3037|-94.7235|catholic|636 1st Avenue North|Sleepy Eye|MN|56085|(507) 794-4171|http://www.divinemercyafc.org/
 w459471851|Shrine|44.3033|-94.7364|catholic||Sleepy Eye|MN|||https://schoenstattmn.com/aboutShrine.html|Su-Sa 06:30-20:30
 w459478892|Trinity Lutheran Church|44.2898|-94.7253|lutheran|217 Brackenridge Street SW|Sleepy Eye|MN|56085|(507) 794-5051|https://www.trinitysleepyeye.org/
-w459684100|Saint John's Lutheran Church|44.2960|-94.7202|lutheran|56085 Walnut Street SE|Sleepy Eye|MN||(507) 794-6200|https://www.stjohnsse.com/site/default.asp?sec_id=140005500
+w459684100|Saint John's Lutheran Church|44.2960|-94.7202|lutheran|56085 Walnut Street SE|Sleepy Eye|MN|56085|(507) 794-6200|https://www.stjohnsse.com/site/default.asp?sec_id=140005500
 w459684102|Faith United Methodist Church|44.2945|-94.7225|methodist|321 1st Avenue South|Sleepy Eye|MN|56085|(507) 794-6565|https://faithmethodistsleepyeye.org/
 w460419275|Grace Evangelical Lutheran Church|44.2908|-94.7280|lutheran|710 4th Avenue SW|Sleepy Eye|MN|56085|(507) 794-7793
 w460421447|Calvary Baptist Church|44.2954|-94.7276|baptist|220 4th Avenue SW|Sleepy Eye|MN|56085|(507) 794-6048|https://www.calvary-answers.org/
 w460872373|New Hope Community Church|44.2970|-94.7299|nondenom|Main Street West|Sleepy Eye|MN|56085|(507) 794-5222
-w462673106|Saint Matthew's Lutheran Church|44.3517|-94.8415|lutheran|124 Knudsen Street|Evan|MN|56266|(507) 794-2456
-w463354489|Chapel of the Christ|44.3046|-94.4721|lutheran|Waldheim Circle|New Ulm|MN|56085||https://mlc-wels.edu/history/chapel-of-the-christ/
-w478980249|Grace Community Church|44.3164|-94.4626|nondenom||New Ulm|MN
-w503399611|St Joseph's Catholic Church|44.0057|-94.0703|catholic|130 North Ewing Street|Good Thunder|MN
-w556095883|Our Savior's Lutheran Church|44.2976|-94.4491|lutheran|1400 South State Street|New Ulm|MN|56073|(507) 233-4430
+w462673106|Saint Matthew's Lutheran Church|44.3517|-94.8415|lutheran|124 Knudsen Street|Evan|MN|56266|(507) 794-2456|http://www.elca.org
+w463354489|Chapel of the Christ|44.3046|-94.4721|lutheran|Waldheim Circle|New Ulm|MN|56085|(507) 354-8221|https://mlc-wels.edu/history/chapel-of-the-christ/
+w478980249|Grace Community Church|44.3164|-94.4626|nondenom||New Ulm|MN||(507) 354-0123|http://www.gracemn.org/
+w503399611|St Joseph's Catholic Church|44.0057|-94.0703|catholic|130 North Ewing Street|Good Thunder|MN|56037|(507) 278-3180|http://catholicweb.org
+w556095883|Our Savior's Lutheran Church|44.2976|-94.4491|lutheran|1400 South State Street|New Ulm|MN|56073|(507) 233-4430|http://www.oursaviorsnewulm.org/
 w559878793|St Mary's Catholic Church|44.3089|-94.4543|catholic|417 South Minnesota Street|New Ulm|MN|56073|(507) 233-9500|https://holycrossafc.org/
 w559878799|United Church of Christ|44.3104|-94.4555|ucc|301 South Minnesota Street|New Ulm|MN|56073|(507) 354-4242
-w634445855|St. Joseph the Worker Catholic Church|44.1559|-94.0235|catholic|423 West 7th Street|Mankato|MN|56001||https://sjwhf.org/
-w658657312|Peace Lutheran|44.8875|-94.3713|lutheran||Hutchinson|MN
+w634445855|St. Joseph the Worker Catholic Church|44.1559|-94.0235|catholic|423 West 7th Street|Mankato|MN|56001|(507) 388-3766|https://sjwhf.org/
+w658657312|Peace Lutheran|44.8875|-94.3713|lutheran|400 Franklin St SW|Hutchinson|MN|55350|(320) 587-3031|http://plchutch.org/
 w664297301|Faith United Methodist Church|44.7752|-94.9899|methodist|202 9th Street South|Olivia|MN|56277||https://www.minnesotaumc.org/churchdetail/887801
-w664297302|Zion Evangelical Lutheran Church|44.7715|-94.9921|lutheran|509 South 11th Street|Olivia|MN|56277||http://zionolivia.net/
+w664297302|Zion Evangelical Lutheran Church|44.7715|-94.9921|lutheran|509 South 11th Street|Olivia|MN|56277|(320) 523-2026|http://zionolivia.net/
 w852539719|Good Shepherd Lutheran Church|44.7737|-94.1646|lutheran|1407 Cedar Avenue North|Glencoe|MN|55336|(320) 864-6157|https://www.gslcglencoe.org/|Su 09:00
 w864755018|Crossroads Church|44.8859|-94.3952|||Hutchinson|MN
-w988893643|First Lutheran Church|44.7729|-94.1499|lutheran|925 13th Street East|Glencoe|MN|55336||https://firstglencoe.org/church/
+w988893643|First Lutheran Church|44.7729|-94.1499|lutheran|925 13th Street East|Glencoe|MN|55336|(320) 864-5522|https://firstglencoe.org/church/

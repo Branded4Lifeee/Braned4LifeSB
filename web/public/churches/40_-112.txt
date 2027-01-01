@@ -1,206 +1,438 @@
-n10136165881|Iglesia Universal|40.6975|-111.9468|||West Valley City|UT||||||es
-n10812527698|River Community Church|40.5615|-111.9227|nondenom||South Jordan|UT||(385) 240-4500|https://riverutah.church|Su 10:00
-n10822820507|Iglesia de Dios Centro de Restauracion|40.7170|-111.9512|||West Valley City|UT||||||es
+n10136165881|Iglesia Universal|40.6975|-111.9468||2196 W 3500 S C1|West Valley City|UT|84119|(385) 419-7157|https://universalchurchusa.org/es|||es
+n10812527698|River Community Church|40.5615|-111.9227|nondenom|1098 S Jordan Pkwy W 103 - 104|South Jordan|UT|84095|(385) 240-4500|https://riverutah.church|Su 10:00
+n10822820507|Iglesia de Dios Centro de Restauracion|40.7170|-111.9512||2500 Decker Lake Blvd #3|West Valley City|UT|84119|(801) 696-4009||||es
 n11867946540|Rey De Reyes - Iglesia Christiana Pentecostes|40.6812|-111.9410|pentecostal|4136 South Carriage Square|Taylorsville|UT|84129|(801) 759-2036||Su 12:00; Su 14:30||es
 n11868048094|Oasis Vineyard Church|40.6809|-111.9400|nondenom|1750 West 4160 South|Taylorsville|UT|84129|(801) 972-0420|https://www.oasisvineyard.org/|Su 10:00
 n11948524017|Iglesia Cristiana Torre Fuerte|40.6606|-111.9400|baptist|1750 West 5000 South|Taylorsville|UT|84123|(801) 915-8191||Su 11:30||es
 n12167176407|Iglesia de Jesucristo Kearns|40.6537|-111.9894||4090 West 5415 South|Kearns|UT|84118||https://iglesiadejesucristokearns.com/|Mo 19:00; Su 13:00||es
-n12497860822|Calvary Mountain View Church|40.3742|-111.7896|||American Fork|UT
+n12497860822|Calvary Mountain View Church|40.3742|-111.7896||340 E State St|American Fork|UT|84003|(801) 756-1446|https://subspla.sh/yft43jz
 n12989985061|First Congregational Church|40.7329|-111.8207|ucc|1710 South Foothill Drive|Salt Lake City|UT|84108|(801) 487-1357|https://www.firstcongregationalslc.org/|Su 10:30
 n13125543956|Rescue Mission of Salt Lake|40.7590|-111.9020||463 South 400 West|Salt Lake City|UT|84101||https://rescuesaltlake.org/rescue-mission-of-salt-lake-mens-facility-and-homeless-service-center/
-n13691684241|Sacred Light of Christ Church|40.7513|-111.8735||823 South 600 East|Salt Lake City|UT
+n13691684241|Sacred Light of Christ Church|40.7513|-111.8735||823 South 600 East|Salt Lake City|UT|84102|(801) 595-0052|https://www.youtube.com/channel/UCoja76dMnrajnCnPJbTLpWw
 n13819250127|South Mountain Community Church|40.3815|-111.8369|nondenom|520 South 850 East|Lehi|UT|84043|(385) 352-7987|https://www.smccutah.org/lehi|Su 09:45,11:15
-n356676458|Alta Canyon Baptist Church|40.5481|-111.8631|baptist||White City|UT
-n356676506|First Baptist Church|40.6569|-111.9972|baptist||Kearns|UT
-n356676524|Hilltop United Methodist Church|40.5591|-111.8630|methodist||White City|UT
+n356676458|Alta Canyon Baptist Church|40.5481|-111.8631|baptist|11194 S 1000 E|White City|UT|84094|(801) 572-0747|https://altacanyonchurch.org
+n356676506|First Baptist Church|40.6569|-111.9972|baptist|4445 W 5175 S|Kearns|UT|84118|(385) 282-3763|http://first-baptist-community-church.e-zekielcms.com/
+n356676524|Hilltop United Methodist Church|40.5591|-111.8630|methodist|985 E 10600 S|White City|UT|84094|(801) 571-5777|http://www.hilltopumchurch.org/
 n356676527|Hope Chapel Foursquare Gospel Church|40.6680|-111.9555|pentecostal||Taylorsville|UT
 n356676540|Jordan Valley Baptist Church|40.6127|-111.9680|baptist||West Jordan|UT
 n356676551|New Life Christian Center|40.7052|-111.8919|||South Salt Lake|UT
 n356676585|Southside Church of Christ|40.7008|-111.8386|churchofchrist||Millcreek|UT
 n356676587|Trinity Baptist Church|40.5872|-111.9449|baptist||West Jordan|UT
-n356682197|Anchor Baptist Church|40.6488|-111.8385|baptist||Holladay|UT
+n356682197|Anchor Baptist Church|40.6488|-111.8385|baptist|1880 E 5600 S|Holladay|UT|84121|(801) 272-9405|http://www.anchorbaptistslc.org/
 n356682201|Atonement United Methodist Church|40.7609|-111.9165|methodist||Salt Lake City|UT
 n356682204|Bethel Baptist Church|40.7274|-111.8522|baptist||Salt Lake City|UT
-n356682214|Central Church of the Nazarene|40.7516|-111.9230|nazarene||Salt Lake City|UT
-n356682234|Ebenezer Church of God in Christ|40.7513|-111.8830|pentecostal|820 South 300 East|Salt Lake City|UT|84111||https://ebenezerchurch.weebly.com/
+n356682214|Central Church of the Nazarene|40.7516|-111.9230|nazarene|1076 Indiana Ave|Salt Lake City|UT|84104|(801) 328-0768|http://www.slccn.com/
+n356682234|Ebenezer Church of God in Christ|40.7513|-111.8830|pentecostal|820 South 300 East|Salt Lake City|UT|84111|(801) 835-3200|https://ebenezerchurch.weebly.com/
 n356682237|Evangelical Free Church|40.6697|-111.7974|||Holladay|UT
-n356682242|First Baptist Church|40.8689|-111.8769|baptist|1915 South Orchard Drive|Bountiful|UT|84010||https://www.fbcbountiful.com/
+n356682242|First Baptist Church|40.8689|-111.8769|baptist|1915 South Orchard Drive|Bountiful|UT|84010|(801) 295-6631|https://www.fbcbountiful.com/
 n356682248|First Church of the Nazerene|40.7252|-111.8335|||Millcreek|UT
 n356682257|Gilead Baptist Church|40.7591|-111.9277|baptist||Salt Lake City|UT
-n356682266|Holladay United Church of Christ|40.6716|-111.8169|ucc||Holladay|UT
+n356682266|Holladay United Church of Christ|40.6716|-111.8169|ucc|2631 E Murray Holladay Rd|Holladay|UT|84117|(801) 277-2631|https://www.creationjustice.org/
 n356682270|Utah Somang Church|40.6491|-111.8560||1240 East 5600 South|Murray|UT|84121|(801) 261-2558|https://www.utahsomangchurch.org|Su 11:00; We 19:00
 n356682281|Korean Church of Utah|40.7544|-111.8816|||Salt Lake City|UT||||||ko
 n356682284|Latin American Assembly of God Church|40.7702|-111.9208|pentecostal||Salt Lake City|UT
-n356682292|Mount Olympus Presbyterian Church|40.6869|-111.8010|presbyterian||Holladay|UT
-n356682300|Our Saviour Lutheran Church|40.6868|-111.8189|lutheran||Holladay|UT
+n356682292|Mount Olympus Presbyterian Church|40.6869|-111.8010|presbyterian|3280 E 3900 S|Holladay|UT|84124|(801) 277-2674|http://www.mountolympuschurch.com/
+n356682300|Our Saviour Lutheran Church|40.6868|-111.8189|lutheran|2500 E 3900 S|Holladay|UT|84124|(801) 278-1412|http://oslcslc.org/
 n356682303|Provo United Pentecostal Church|40.2125|-111.6716|pentecostal||Provo|UT
-n356682322|Salt Lake Christian Center|40.6798|-111.8718|||Murray|UT
-n356683260|Abundant Life Assembly of God Church|40.8497|-111.9113|pentecostal||North Salt Lake|UT
+n356682322|Salt Lake Christian Center|40.6798|-111.8718||4300 S 700 E|Murray|UT|84107|(801) 268-2178|https://www.saltlakechristiancenter.org/
+n356683260|Abundant Life Assembly of God Church|40.8497|-111.9113|pentecostal|410 N Main St|North Salt Lake|UT|84054|(801) 292-8617|http://www.abundantlifeutah.com/
 n356683343|First Baptist Chapel|40.0429|-111.7326|baptist||Payson|UT
 n356683385|Heber Valley Bible Church|40.4852|-111.4049|nondenom||Heber City|UT
 n356683397|Mountain Valley Baptist Chapel|40.5068|-111.4145|baptist||Heber City|UT
-n356683413|Park City Baptist Church|40.6611|-111.5113|baptist||Park City|UT
-n356684375|Cottonwood Presbyterian Church|40.6398|-111.8482|presbyterian||Cottonwood Heights|UT
+n356683413|Park City Baptist Church|40.6611|-111.5113|baptist||Park City|UT||(435) 649-0407|http://parkcitybaptist.org
+n356684375|Cottonwood Presbyterian Church|40.6398|-111.8482|presbyterian|1580 Vine St|Cottonwood Heights|UT|84121|(801) 278-4619|http://www.cottonwoodpres.org
 n356684974|Faith Independent Baptist Church|40.3736|-111.7991|baptist||American Fork|UT
 n356685589|Potters House Christian Fellowship Church|40.6877|-111.9039|||South Salt Lake|UT
-n356685604|Salt Lake City Chinese Christian Church|40.6869|-111.8358|||Holladay|UT||||||zh
+n356685604|Salt Lake City Chinese Christian Church|40.6869|-111.8358||1910 E 3900 S|Holladay|UT|84124|(801) 278-4723|http://www.slcccc.org|||zh
 n356685778|Church of the Living Dead|40.7105|-111.8903|||South Salt Lake|UT
-n356685781|Discovery Christian Community Church|40.6435|-111.8650|nondenom||Murray|UT
+n356685781|Discovery Christian Community Church|40.6435|-111.8650|nondenom|5929 S 900 E|Murray|UT|84121|(801) 266-3600|http://www.discoverychristian.org/
 n356685782|Faith Christian Fellowship|40.6954|-111.8242|||Holladay|UT
 n356685790|House of Aaron|40.6372|-111.9295|other||Midvale|UT
-n356685801|Korean Presbyterian Church of Salt Lake City|40.7252|-111.8327|presbyterian||Millcreek|UT||||||ko
-n430992887|Shepherd of the Mountains Lutheran Church|40.6898|-111.5453|lutheran||Snyderville|UT
-n436117105|Heber Valley Baptist Church|40.5244|-111.4091|baptist||Heber City|UT
+n356685801|Korean Presbyterian Church of Salt Lake City|40.7252|-111.8327|presbyterian|2018 E 2100 S|Millcreek|UT|84109|(801) 803-1645|http://www.korchurchslc.org|||ko
+n430992887|Shepherd of the Mountains Lutheran Church|40.6898|-111.5453|lutheran|4051 Highway 224|Snyderville|UT|84098|(435) 649-2233|http://www.shepherdofthemountains.org/
+n436117105|Heber Valley Baptist Church|40.5244|-111.4091|baptist|1400 N Highway 40|Heber City|UT|84032|(435) 654-3531|http://heberworshipcenter.org
 n4635794383|Lake hill memorial worship wall|40.5672|-111.8875|||Sandy|UT
 n6328251526|Maranatha Christian Church|40.2344|-111.6584|||Provo|UT
-n6331789111|The Rock|40.2328|-111.6632|||Provo|UT
-n6569219254|Freedom Ind. Baptist Church|40.6539|-111.8996|baptist|301 West 5400 South|Murray|UT|84107
-n6853031740|Saint Anna Greek Orthodox Church|40.6049|-111.8072|orthodox|3015 East Creek Road|Cottonwood Heights|UT|84093||https://stannagocutah.org/
+n6331789111|The Rock|40.2328|-111.6632||244 W 100 S|Provo|UT|84601|(801) 655-0054|http://www.experiencetherock.com
+n6569219254|Freedom Ind. Baptist Church|40.6539|-111.8996|baptist|301 West 5400 South|Murray|UT|84107|(801) 263-7835|http://www.freedombaptistslc.com/index.php/contact
+n6853031740|Saint Anna Greek Orthodox Church|40.6049|-111.8072|orthodox|3015 East Creek Road|Cottonwood Heights|UT|84093|(385) 313-9358|https://stannagocutah.org/
 n7928632810|Obra de Salt Lake City|40.7472|-111.9115|||Salt Lake City|UT
-n9180923961|Free Weslayan Church of Tonga in Utah|40.7418|-111.8893|||Salt Lake City|UT
+n9180923961|Free Weslayan Church of Tonga in Utah|40.7418|-111.8893|methodist|57 E 1300 S|Salt Lake City|UT|84115|(801) 359-4244|https://www.groupon.com/.../free-wesleyan-church-of-tonga-in-utah
 n951077470|Faith Community Church|40.3615|-111.9759|nondenom||Saratoga Springs|UT
 n9578163460|The Rising|40.5568|-111.8994|||Sandy|UT
-n9958078021|The Well|40.5787|-111.8700||800 East 9400 South|Sandy|UT|84094|||Su 09:15, 11:00, 12:45
-w1020192321|The Bridge Community|40.9177|-111.8973|nondenom|1284 West 75 North|Centerville|UT|84014||https://www.thebridgeutah.org|Su 08:15,10:00,11:45
-w1061388496|La Iglesia Apostolica de la Fe en Jesucristo|40.2336|-111.6871|pentecostal||Provo|UT||||||es
+n9958078021|The Well|40.5787|-111.8700||800 East 9400 South|Sandy|UT|84094|(385) 695-5420|http://thewellslc.com|Su 09:15, 11:00, 12:45
+o100203218916517|Greenhouse Community Church|40.3985|-111.9197|nondenom|1950 N Hillcrest Rd Drive|Saratoga Springs|UT|84045|(801) 341-9032|http://www.greenhouseutah.com/
+o101666365867458|West Jordan Seventh-day Adventist Church|40.5874|-111.9470|adventist|2125 W 9000 S|West Jordan|UT|84088|(801) 566-7100|http://wjsda.org/
+o101721142133636|Mouth of the Truth Inc|40.6708|-111.5062||2550 Lucky John Dr|Park City|UT|84060|(435) 649-5009
+o103948788711065|Iglesia Cristiana Avivamiento|40.6666|-111.9888||4095 W 4715 S|Kearns|UT|84118|(801) 980-7339||||es
+o106803974177402|The Mission Church|40.5517|-111.9485||10988 S 2200 W|South Jordan|UT|84095|(801) 996-4235|http://www.themissionutah.com/
+o107329123496436|South Valley Community Church|40.5977|-111.9011|nondenom|8446 Harrison St|Midvale|UT|84047|(801) 568-5134|http://www.southvalleycommunitychurch.org/
+o109677982900957|The Rising|40.5247|-111.8986||12411 S 265 W|Draper|UT|84020|(801) 613-9406|http://www.therisingutah.com
+o110289484112761|IGLESIA El SHADDAI Lehi|40.3972|-111.8471||121 E State St Ste D|Lehi|UT|84043|(801) 472-6321|https://ministeriointernacionalelshaddai.wordpress.com/|||es
+o110554358832954|Movement Church West Valley|40.6673|-111.9671||3193 W 4700 S|Taylorsville|UT|84118||http://mymovementchurch.com/
+o112751867639133|El Buen Samaritano|40.7439|-111.9386|pentecostal|1151 S Redwood Rd|Salt Lake City|UT|84104|(801) 688-6397
+o113142060561449|Wasatch Front Baptist Church|40.7259|-111.8953|baptist|140 W 2100 S|Salt Lake City|UT|84115|(801) 953-1644|http://www.wasatchfrontbaptistchurch.com/
+o114719849190837|First Baptist Church of Provo|40.2582|-111.6770|baptist|1144 W Columbia Ln|Provo|UT|84604|(385) 204-5513|http://fbcprovo.org/
+o116239300410150|Kamas Bible Church|40.6481|-111.2828|nondenom|280 N 100 W|Kamas|UT|84036|(435) 783-2226|http://www.kamasbible.org/
+o117946623172042|Iglesia de Dios septimo dia SLC Ut.|40.6865|-111.9069||2 N Main St|Tooele|UT|84074|(801) 835-1688||||es
+o118756911137145|Liberty Faith Ministries|40.2341|-111.6631||250 W Center St Ste 340|Provo|UT|84601|(801) 850-7801
+o120757257276472|Provo Utah Rock Canyon Temple|40.2637|-111.6398||2200 Temple Hill Dr|Provo|UT|84604|(801) 375-5775|https://www.reddit.com/user/TempleVideosdotCOM
+o122071918095835|Iglesia De Dios Templo Beraca|40.2215|-111.6406||930 S State St|Provo|UT|84606|(801) 607-1576|https://tithe.ly/give|||es
+o122580976714107|An Siopa Cat Bán|40.1660|-111.5949||49 S 860 E St|Springville|UT|84663|(801) 687-6616
+o122655959917436|Salt Lake City Temple Square Mission|40.7707|-111.8929||50 N West Temple|Salt Lake City|UT|84103|(801) 240-2011|https://www.templesquare.com/
+o123269817406741|White Memorial Community Chapel|40.7774|-111.8883||350 N State St|Salt Lake City|UT|84114
+o124443771862595|Casa de oracion|40.7162|-111.9441||1946 Parkway Blvd|West Valley City|UT|84119|(385) 436-6423|http://www.casadeoracionslc.org/
+o1257615950082|Christ Rising in the Valley for Nations|40.6989|-111.8828||3336 S 300 E|Salt Lake City|UT|84115|(801) 647-5659
+o126073418443600|Iglesia De Dios De La Profecia|40.7144|-111.9024||433 W Lawndale Dr|Salt Lake City|UT|84115|(801) 915-1220|https://www.youtube.com/channel/UC1fSiUXXMj2CINNYLj9YVDw|||es
+o128088756731730|Christian Life Church|40.0202|-111.7645||1498 S 1700 W|Payson|UT|84651|(801) 465-3838|http://christianlifeutah.com/
+o131555395460729|MVF Church Heber|40.5110|-111.4259||271 N 600 W|Heber City|UT|84032|(435) 654-3775|http://www.mvfchurch.com/
+o132146671667679|Wasatch Christian Church|40.7379|-111.8893||1453 S Major St|Salt Lake City|UT|84115|(801) 940-3736|http://www.wccslc.org
+o132510676991366|Mosaic Church - Vineyard|40.2987|-111.7344|nondenom|115 N Geneva Rd Ste 201|Vineyard|UT|84058
+o133256104897621|Alpine Bible Church|40.3955|-111.8444|nondenom|310 E State St|Lehi|UT|84043|(801) 341-8789|https://alpinebible.com/
+o137748325780288|Oquirrh Mountain Utah Temple|40.5512|-111.9874||11022 4000 W|South Jordan|UT|84009|(801) 878-3800|http://LDSTempleNews.com/
+o139063852661373|Iglesia Cristiana Presencia Del Espiritu Santo|40.7610|-111.8841||231 E 400 S Ste B50|Salt Lake City|UT|84111|(385) 518-0194|http://www.presenciadelespiritusanto.com/|||es
+o139351044260154|Christian Congregation in the United States - Salt Lake City|40.6876|-111.8818||339 E 3900 S|Salt Lake City|UT|84107
+o139963013957785|Iglesia Cristiana Dara|40.7127|-111.9402||2688 S Redwood Rd Ste A & B|West Valley City|UT|84119|(801) 548-7043||||es
+o140112405358243|Salt + Light Church|40.5434|-111.9321||1437 W 11400 S|South Jordan|UT|84095|(801) 784-0377|https://www.saltandlightutah.com/
+o140892147502691|The Rock Church West|40.6523|-111.9573||5445 S 2700 W|Taylorsville|UT|84129|(801) 965-8809|http://experiencetherock.com
+o140988166246894|Living Waters Christian Fellowship|40.7201|-111.9231||2355 S 1070 W|West Valley City|UT|84119|(801) 532-4506|http://www.livingwaterschristianfellowship.com
+o141063572433237|Iglesia Alcance Victoria|40.6100|-111.9132||817 W Center St|Midvale|UT|84047|(801) 280-0781|http://www.nonprofitfacts.com/UT/Alcance-Victoria.html|||es
+o142020838777328|Good News Salt Lake Church|40.7873|-111.9463||140 E 4800 S|Salt Lake City|UT|84107|(801) 252-5049|http://www.goodnewsslc.org/
+o142065609223158|Voice of Jesus Church for all Nations|40.6098|-111.8724||7762 S 700 E|Midvale|UT|84047|(801) 860-7911|https://voiceofjesuschurchforallnations.com/
+o142506476071072|Pentecostals of Salt Lake|40.7402|-111.9266|pentecostal|1235 W California Ave|Salt Lake City|UT|84104|(801) 355-1323|http://www.saltlakepentecostals.org/
+o143227033459985|Kingdom Glory Church|40.7171|-111.9529||2500 S Decker Lake Blvd|West Valley City|UT|84119|(801) 574-3078|http://kingdomglorychurch.org/
+o144343396358103|New Hope Calvary Chapel|40.4054|-111.8589|nondenom|580 W State St Unit A|Lehi|UT|84043|(801) 318-6322|http://nhccchurch.com/
+o145440456489498|Saratoga Springs Utah Temple|40.3443|-111.9326||987 S Ensign Dr|Saratoga Springs|UT|84045|(801) 341-1860|https://www.reddit.com/user/TempleVideosdotCOM
+o145541129048607|Christian Science Church, Park City UT|40.6458|-111.4973||605 Main St|Park City|UT|84060||http://www.christianscienceparkcity.com/
+o147553296731087|Talateu Maae Kahau Tongan United Methodist Church|40.2476|-111.6988|methodist|1044 N Geneva Rd|Provo|UT|84601|(801) 377-2150
+o147948612012693|AAFCJ Taylorsville|40.7121|-111.9405||2698 S Redwood Rd Ste D|West Valley City|UT|84119|(801) 688-1724
+o14971580890062|Formation Church|40.6281|-111.8651||6775 S 900 E|Midvale|UT|84047|(385) 212-4269|http://formationslc.com/
+o151058489453032|Summit 419 Church|40.9160|-111.3980||23 S Main St|Coalville|UT|84017
+o152732909657829|Door of Hope|40.1834|-111.6259||1190 N Spring Creek Pl Ste C2|Springville|UT|84663|(801) 358-1459|http://doorofhopeutah.com/
+o152832930320281|Iglesia Cristiana Obra de Utah|40.6004|-111.9506||2295 Sugar Factory Rd|West Jordan|UT|84088|(801) 548-5853|https://www.youtube.com/channel/UC6jb6c2Nw5Y3uwvCb02_bNQ|||es
+o153169974858914|Episcopal Diocese of Utah|40.7680|-111.8851|episcopal|75 S 200 E|Salt Lake City|UT|84111|(801) 322-4131|http://www.episcopal-ut.org/
+o154251312850076|Iglesia Palabra Viva Orem|40.3195|-111.7256||1228 W 1200 N|Orem|UT|84057|(801) 420-6479|https://youtube.com/@palabravivaorem-eu4hh|||es
+o154285122075261|South Mountain Community Church|40.4934|-111.8839|nondenom|14216 S Bangerter Pkwy|Draper|UT|84020|(801) 501-7711|http://www.smccutah.org/draper
+o157915834280606|Siasi Tonga Hou'eiki SLC|40.7537|-111.8755||540 E 700 S|Salt Lake City|UT|84102|(385) 242-7644
+o159207038089759|Good News Salt Lake Church|40.6668|-111.8871||140 E 4800 S|Murray|UT|84107|(801) 252-5049|http://www.goodnewsslc.org/
+o159785079788439|Salt Lake City First Church of the Nazarene|40.6937|-111.9539|nazarene|3620 S 2400 W|West Valley City|UT|84119|(801) 904-3429|http://mymovementchurch.com
+o160478514741418|Iglesia Mision Cristiana El Renuevo|40.6729|-111.9682||4490 S 3200 W|West Valley City|UT|84119|(832) 339-5170||||es
+o160727869213881|Iglesia Bautista Fundamental El Ancla|40.6653|-111.8846|baptist|4900 S Wasatch St|Murray|UT|84107|(801) 574-0634|https://www.facebook.com/iglesia.bautista.98096|||es
+o161311967181718|Calvary Chapel New Life|40.5120|-111.4678|nondenom|210 E Main St|Midway|UT|84049|(435) 990-3380|http://www.calvarychapelnewlife.com/
+o162246089795080|Bountiful Utah Temple|40.8830|-111.8467||640 Bountiful Blvd|Bountiful|UT|84010|(801) 296-2100|https://ldstemplenews.com/category/bountiful-utah-temple/
+o163421865036418|MSBN Utah|40.5737|-111.8743||615 E Sego Lily Dr|Sandy|UT|84070|(470) 775-7553|http://www.semeadores.com/
+o164676262312790|Iglesia De Dios Pentecostal|40.2404|-111.6849|pentecostal|1497 W 500 N|Provo|UT|84601|(801) 427-6595|http://www.laresurreccion.org|||es
+o165419002542895|Iglesia De Dios De La Profecia Templo Elohim|40.6683|-111.9628|pentecostal|2964 W 4700 S #115|West Valley City|UT|84119|(801) 403-6018||||es
+o166605521985027|New Creation Church|40.5937|-111.9052||8700 Sandy Pkwy|Sandy|UT|84070|(801) 272-2207|https://newcreationslc.churchcenter.com/registrations/events/2145151
+o169343767721965|Capital Church - Park City|40.7261|-111.5380|nondenom|1400 Bitner Rd|Park City|UT|84098|(435) 631-9877|http://calvarychapelparkcity.com
+o169852040072651|Iglesia Pentecostal Monte Sinai|40.3193|-111.7253|pentecostal|1222 W 1200 N|Orem|UT|84057|(801) 687-4859||||es
+o169883523043619|Esperanza de Vida Iglesia Cristiana|40.6056|-111.8815||300 E 8000 S|Sandy|UT|84070|(801) 518-8252||||es
+o169885816246612|Iglesia Mision Cristiana Restauracion|40.2836|-111.6905||728 S State St|Orem|UT|84058|(385) 539-9626||||es
+o170067449746342|Community of Grace Presbyterian Church|40.5909|-111.8334|presbyterian|2015 E Newcastle Dr|Sandy|UT|84093|(801) 943-4043|https://linktr.ee/cogpc
+o17122649271463|Awaken City Church|40.4625|-111.9495||15856 S Rockwell Park Cove|Herriman|UT|84065|(801) 810-4551|https://linktr.ee/awakenslc
+o172924988705467|Iglesia info.|40.7645|-111.8915||222 S Main St|Salt Lake City|UT|84101|(801) 503-9056|http://www.presenciadelespiritusanto.com/|||es
+o174057198462767|Alpha Omega Urdu Church|40.7821|-111.9249||1175 W 600 N|Salt Lake City|UT|84116|(801) 529-4578
+o17673644889029|First Congragational Church|40.7154|-111.8136||2150|Salt Lake City|UT|84109
+o17678024090095|Church of God SLC|40.7072|-111.8949|pentecostal|125 2950 S|South Salt Lake|UT|84115|(801) 935-4458|http://saltlakecity.cogwa.org
+o178836053077654|Iglesia Cristiana Dios Proveera|40.7014|-111.8908||3190 S Main St|Salt Lake City|UT|84115|(801) 969-2569||||es
+o179084363790452|The Church of the Sacred Circle|40.6895|-111.9739||3464 W 3800 S|West Valley City|UT|84119|(801) 477-7862|http://www.sacredcirclechurch.com/
+o180719337803709|Adventure Church|40.5274|-111.9012|pentecostal|352 W 12300 S|Draper|UT|84020|(801) 816-9135|http://www.adventurehome.org
+o181456191388185|Iglesia RUACH de DIOS|40.6977|-111.9769||3455 3600 W|West Valley City|UT|84119|(801) 637-7386||||es
+o18264066678874|Salt Lake Samoan Assembly Of God|40.6576|-111.9875|pentecostal|5130 S 4000 W|Kearns|UT|84118|(385) 299-2092
+o182881930559899|Brazilian Church Assembly of God|40.6782|-111.8719|pentecostal|4300 S 700 E|Millcreek|UT|84107|(435) 228-6163|https://www.saltlakechristiancenter.org/
+o18461858137101|Westlake Community Church|40.2875|-111.8759|nondenom|4109 Captains St|Saratoga Springs|UT|84045|(801) 573-6437|http://www.westlakecommunitychurch.com/
+o187242483595091|Christ Fellowship Utah|40.3635|-111.7346||344 E Center St|Pleasant Grove|UT|84062|(801) 709-1735|https://forms.gle/eSViwFujtT5bmbjM7
+o187502424495133|Christ United Methodist Church|40.7001|-111.8224|methodist|2375 E 3300 S|Salt Lake City|UT|84109|(801) 486-5473|http://christumcutah.org/
+o188621656113281|Utah Valley Church|40.1122|-111.6553||165 N Main St|Spanish Fork|UT|84660|(385) 220-2624|http://www.utahvalley.church/
+o188748743565179|Casa de Oracion Provo|40.2682|-111.6815||1597 S State St|Orem|UT|84097
+o188866990468916|Iglesia Cristiana Pentecostes Caminando En Victoria|40.1572|-111.6483|pentecostal|2052 W 700 S|Springville|UT|84663|(801) 473-8430|https://youtube.com/@iglesiacaminandoenvictoria|||es
+o189763753752013|Mid-Valley Church of Christ|40.5935|-111.8859|churchofchrist|8698 Center St|Sandy|UT|84070|(801) 304-7009|http://midvalley.churchofchrist.info/
+o191860128150953|Love HQ|40.7059|-111.8935||3007 S West Temple|Salt Lake City|UT|84115
+o192309877640727|Grace City Church|40.7214|-111.9006||335 W Bugatti Dr|South Salt Lake|UT|84115|(385) 232-3565|http://www.gracecityslc.com
+o193635904346568|Casa de Gracia Church|40.6743|-111.9184||960 W Levoy Dr #170|Taylorsville|UT|84123|(385) 887-1917
+o193894779005354|Timpanogos Baptist Church|40.3877|-111.8501|baptist|55 W Main St|Lehi|UT|84043|(801) 221-7937|http://www.timpchurch.org/
+o194101915510802|K2 the Church|40.6409|-111.8387||1881 E Vine St|Murray|UT|84121|(801) 486-2240|http://www.k2thechurch.com/
+o194438830675059|Iglesia Unida Misionera Pentecostal|40.6577|-111.9573|pentecostal|2654 W Builders Dr|Taylorsville|UT|84129|(385) 285-9139||||es
+o195816544632866|Iglesia De Jesucristo, Palabra Miel|40.7184|-111.9180||Salt Lake|South Salt Lake|UT|84119|||||es
+o196964451238976|Creekside Christian Fellowship|40.7258|-111.5380||1400 Bitner Rd|Park City|UT|84098|(435) 658-4687|http://www.creeksideparkcity.com/
+o199161889692234|Ministerio Iglesia El Buen Pastor|40.6968|-111.9600||2802 W 3500 S|West Valley City|UT|84119|(801) 508-4129|https://www.facebook.com/MinisterioelbuenpastorUtah|||es
+o199185750302615|St John The Baptist Catholic Church|40.5367|-111.8811|baptist|300 E 11800 S|Draper|UT|84020|(801) 984-7101|http://www.sjb-parish.org/
+o19974352863507|Art City Church|40.1614|-111.6033||385 S 400 E|Springville|UT|84663|(385) 204-1840|http://artcity.church/
+o200822487699457|Life Church Utah|40.6682|-111.9822||3818 W 4700 S|Salt Lake City|UT|84129|(801) 968-3715|https://linktr.ee/lifechurchutah
+o200947153351337|High Pointe Non-Denominational Christian Church|40.4998|-111.4194|nondenom|345 W 600 S Ste 150|Heber|UT|84032|(435) 513-5299|http://hputah.org
+o201176238008261|4J Ranch|40.8408|-111.4175||1635 Big Canyon Ln|Coalville|UT|84017
+o201374800365610|Laumalie Ma'oni'oni Free|40.7138|-111.9358||1577 W Crystal Ave|West Valley City|UT|84119|(801) 419-0179|http://www.yellowpages.com/west-valley-city-ut/mip/laumalie-maonioni-free...
+o201665610223826|Apostolic Church Of Orem|40.2756|-111.6874|pentecostal|327 E 1200 S Ste 4|Orem|UT|84058|(801) 885-0210|https://www.oremapostolicchurch.com
+o201738690983299|The Fellowship - Sandy|40.5739|-111.8742||615 E Sego Lily Dr|Sandy|UT|84070|(801) 572-0211|http://www.tf-sandy.org
+o202755952439520|Berean Bible Church|40.5947|-111.8889|nondenom|8630 S 60 E|Sandy|UT|84070|(801) 255-6035|https://bereanbibleutah.org
+o205508179407958|St Marks Lutheran Church|40.2834|-111.6663|lutheran|464 W 3700 N|Provo|UT|84604|(801) 225-5777|http://www.stmarksprovo.com
+o205584174662384|Good News Lutheran Church - Lehi, Utah|40.4290|-111.8327|lutheran|3281 N 1120 E|Lehi|UT|84043|(801) 889-7942|http://www.goodnewslehi.com/
+o205912068066078|Korean Presbyterian Church of Utah|40.7274|-111.9382|presbyterian|1945 S Redwood Rd|Salt Lake City|UT|84104|(801) 322-0222|http://www.kpcutah.com|||ko
+o205925261693908|IGLESIA BIBLICA CRISTIANA - IBC Utah|40.7222|-111.9394||2250 S Redwood Rd|West Valley City|UT|84119|||||es
+o208000287798716|St. Xenia Orthodox Church|40.0255|-111.7669|orthodox|1173 S 1950 W|Payson|UT|84651|(919) 815-3276
+o209565120297778|Beacon Bible Church|40.5928|-111.9005|nondenom|8739 S Harrison St|Sandy|UT|84070|(801) 568-9515
+o210714452986182|To-Ae-Ofa United Methodist Church|40.6588|-111.9916|methodist|5071 Steele St|Kearns|UT|84118|(801) 965-0598|http://www.umc.org
+o210982429562659|Alpine Tabernacle|40.3764|-111.7954||110 E Main St|American Fork|UT|84003|(801) 763-2014|http://alpinetabernacle.placeweb.site
+o211264223747360|Orem Utah Temple|40.2708|-111.7199||1471 S Geneva Rd|Orem|UT|84058|(801) 762-6720|https://www.twitch.tv/templevideos
+o211643323554541|Iglesia Fuente de Vida|40.7222|-111.9394||2250 S Redwood Rd Suite #8|West Valley City|UT|84119|(385) 258-3686||||es
+o213049163692854|Awaken Church|40.5529|-111.9013||322 W 11000 S|South Jordan|UT|84095|(858) 300-2581
+o215308987793259|Grace Bible Church|40.1633|-111.6103|nondenom|239 S Main St|Springville|UT|84663|(801) 491-8440|http://www.gbcutah.org/
+o217136968711861|Iglesia Misionera El Olivar Utah|40.6100|-111.9133||817 W Center St|Midvale|UT|84047|(914) 346-9785||||es
+o217745885808162|Grace Community Bible Church|40.5409|-111.8536|nondenom|11592 S 1300 E|Sandy|UT|84094|(801) 572-1011|http://www.mygrace.us/
+o218029206198757|Lagoinha Salt Lake City Church|40.6650|-111.8997||4894 S Commerce Dr C|Murray|UT|84107
+o219204275282388|Eighth Ward Church Building|40.7581|-111.8829||500 S 300 E|Salt Lake City|UT|84111|(801) 420-0483|https://www.google.com/maps/place/270+E+500+S,+Salt+Lake+City,+UT+84111/@40.758163,-111.8829117,17z/data=!3m1!4b1!4m6!3m5!1s0x8752f514f27666d3:0xeca9db4ff26d641a!8m2!3d40.758163!4d-111.8829117!16s%2Fg
+o220284218567225|Provo Church of Christ|40.2385|-111.6592|churchofchrist|363 N University Ave #102|Provo|UT|84601|(385) 349-7210|https://www.provochurchofchrist.org/
+o22312153580598|Genesis Project- Provo|40.2224|-111.6553||875 S 170 E|Provo|UT|84606|(801) 755-7051|http://www.genesisprovo.com/
+o223778992068099|Salt Lake Christian Church|40.7565|-111.8741||580 S 600 E|Salt Lake City|UT|84102|(757) 403-8894|https://saltlakechristianchurch.com/contact
+o226240140987760|The Cathedral of the Madeline|40.7692|-111.8880|catholic||Salt Lake City|UT
+o226264876927960|Emanuel Church|40.6968|-111.9410||1808 W 3500 S|West Valley City|UT|84119|(385) 420-4978
+o226678081728535|Salt Lake City church of Christ|40.7691|-111.8887|churchofchrist|747 Eagle Gate Tower|Salt Lake City|UT|84111|(605) 484-7393
+o227656139683922|Great Harvest Family Church|40.5070|-111.9044|||Sandy|UT|||http://ghfc-utah.com/
+o229521185029345|Faith Baptist Church of Utah Valley|40.1199|-111.6420|baptist|730 E 800 N|Spanish Fork|UT|84660|(801) 798-9470|http://www.fbcutah.com/
+o230524032229814|Casa De OraciÓN Payson / Iglesia Cristiana.|40.0455|-111.7516||1086 170 N|Payson|UT|84651|(385) 246-3927|https://www.youtube.com/@casadeoracionpayson|||es
+o230555405266515|Spanish Fork Emmanuel Seventh-Day Adventist Church|40.1118|-111.6550|adventist|149 N Main St|Spanish Fork|UT|84660|(801) 243-4760|https://www.adventistdirectory.org
+o230956919679589|Jordan River Utah Temple|40.5663|-111.9311||10200 S Temple Dr|South Jordan|UT|84095|(801) 254-3003|https://www.reddit.com/user/TempleVideosdotCOM
+o234706123793529|Jesus is the Rock Ministries International|40.6782|-111.8719||Christian Center Bldg|Millcreek|UT|84107|(385) 368-2653
+o238077187627729|South Mountain Community Church|40.5344|-111.9876|nondenom|11938 4000 W|Riverton|UT|84096|(801) 501-7711|http://smccutah.org/southjordan
+o238427727594941|The Potter's House Christian Center|40.7176|-111.9529||2500 Decker Lake Blvd #20|West Valley City|UT|84119|(801) 781-7275|http://www.thepottershousewestvalley.com/
+o239344260157419|Calvary Salt Lake|40.6778|-111.9042||460 W Century Dr|Salt Lake City|UT|84123|(801) 264-9999|http://www.CalvarySLC.org/
+o243231310099863|Salt City Sanctuary|40.6996|-111.8865||150 E 3300 S|South Salt Lake|UT|84115|(385) 536-7120|http://www.saltcitysanctuary.org/
+o243668848363294|Crosspoint Presbyterian Church|40.7519|-111.5921|presbyterian|4199 Kilby Rd|Park City|UT|84098|(435) 565-1236
+o247690660915763|City Church|40.5790|-111.8699||802 E 9400 S|Sandy|UT|84094|(801) 748-4757|https://citychurchutah.com
+o249278299673939|Mountain City Church|40.7216|-111.9435||1930 W 2300 S|West Valley City|UT|84119|(801) 804-6625|https://www.mountaincitychurch.org/check-out-pages/vamos-a-belen
+o250039520577245|Vida Nueva|40.7058|-111.8935||3007 S West Temple|South Salt Lake|UT|84115|(801) 467-1252|https://www.bizapedia.com/ut/ministerios-vida-nueva-internacional.html
+o250671797989668|San Francis Catholic Church|40.3044|-111.6982|catholic||Orem|UT
+o250984721368963|Courageous Church|40.6666|-111.8358||1945 E Murray Holladay Rd|Holladay|UT|84117|(801) 923-4954
+o250991453411544|Vida Real Utah|40.7219|-111.9435||1930 W 2300 S|West Valley City|UT|84119|(801) 879-9970
+o251890006624511|Draper Utah Temple|40.4957|-111.8405||14065 S Canyon Vista Ln|Draper|UT|84020|(801) 576-4240|https://www.reddit.com/user/TempleVideosdotCOM
+o255466836052492|The Rock Church|40.5401|-111.8720||11630 S 700 E|Draper|UT|84020|(801) 900-4545|http://www.experiencetherock.com/
+o256085627006219|Iglesia Monte de Sion|40.7160|-111.9333||2531 Chatham St|West Valley City|UT|84119|(801) 657-6152||||es
+o256184705500573|Canyon View Church|40.0438|-111.7335||96 West Utah Avenue|Payson|UT|84651|(801) 918-5347|https://canyonviewchurchutah.com
+o257233470121267|Sandy Ridge Church|40.5571|-111.8397||1829 Dimple Dell Rd|Sandy|UT|84092|(801) 572-0044|https://sandyridgechurch.org/
+o257686667763587|Alpine North Family History Center - Utah|40.4651|-111.7577||1125 E Alpine Blvd|Alpine|UT|84004|(801) 492-4908|https://www.familysearch.org/wiki/en/Alpine_Utah_North_Family_History_Center
+o257698441085333|Victory Chapel Kearns|40.6513|-111.9840||3898 W 5535 S Ste 4|Taylorsville|UT|84129|(801) 897-1004
+o258734060223422|Victory Outreach Salt Lake City Church|40.7029|-111.8877||3125 S State St|South Salt Lake|UT|84115|(385) 299-2906|https://www.voslc.com/
+o259222064312445|Liberty Church SLC|40.6875|-111.9048||3855 S 500 W P|South Salt Lake|UT|84115|(801) 973-0088|https://libertychurchslc.org/
+o25954558968790|Heber Valley Utah Temple|40.5068|-111.3907||1400 E Center St|Heber City|UT|84032||https://www.twitch.tv/templevideos
+o26087216011440|South Valley Baptist Church|40.5219|-111.9732|baptist|3443 W 12600 S|Riverton|UT|84065|(801) 446-6828|https://www.sbc.net/
+o264293326496425|Church of Tonga|40.7662|-111.9172||906 W Euclid Ave|Salt Lake City|UT|84104|(801) 531-6869
+o264805860330809|Iglesia de Cristo Mahanaim Ut Ministerios Ebenezer|40.7087|-111.9393||2852 S Redwood Rd|West Valley City|UT|84119|(801) 499-1560||||es
+o26587923421513|Sandy Apostolic Church|40.5803|-111.8732|pentecostal|3898 West 5536 South \nSuite 4|Sandy|UT|84129|(801) 809-9856
+o265897104464958|Skaggs Catholic Center|40.5358|-111.8815|catholic|300 E 11800 S|Draper|UT|84020|(801) 984-7650|http://sjbelementary.org
+o267255179349197|New Life Center UPC|40.6209|-111.9572|pentecostal|7185 S 2700 W|West Jordan|UT|84084|(801) 968-8125|http://www.newlifecenterupc.com/
+o268204411005349|Church Office Building|40.7712|-111.8894||50 E North Temple St|Salt Lake City|UT|84150|(801) 240-1000|http://en.wikipedia.org/wiki/index.html
+o268297638001530|Iglesia de Dios del Septimo Dia Casa de Oracion|40.7209|-111.9304||1346 2320 S|West Valley City|UT|84119|(801) 837-9288||||es
+o269368518819731|Living Stone Fellowship|40.6869|-111.8364||1910 E 3900 S|Salt Lake City|UT|84124|(801) 278-4723|https://livingstoneslc.org/
+o269827695415866|Lehi Utah Temple|40.4387|-111.8513||3950 N Center St|Lehi|UT|84043||https://ldstemplenews.com/
+o27046403755082|Project Jericho|40.7053|-111.8937||3007 S West Temple Ste L|South Salt Lake|UT|84115|(385) 321-5386
+o271770966028584|Winners Chapel International Utah|40.3875|-111.8490||Brighton Bank|Draper|UT|84020|(385) 283-7766
+o273031963001455|Iglesia Cristiana Nuevo Pacto Orem UT|40.2650|-111.6816||1752 S State St|Orem|UT|84058|(801) 874-6491||||es
+o273724085427364|The Pentecostals of the Valley|40.6867|-111.9070|pentecostal|545 W 3900 S C|Millcreek|UT|84123|(810) 970-4681|http://www.thepentecostalsofthevalley.com/
+o275037280107329|Iglesia El Rey de Gloria|40.7244|-111.9796|pentecostal|3700 W 2150 S|West Valley City|UT|84120|(801) 694-5178||||es
+o27676152076230|Iglesia Bautista Maranatha|40.7476|-111.8800|baptist|986 S 400 E|Salt Lake City|UT|84111|(304) 476-0325||||es
+o278039791343457|K2 The Church|40.6618|-111.9042||5049 S Murray Blvd|Murray|UT|84123|(801) 486-2240|http://www.k2thechurch.com/
+o27843390016238|Provo Tabernacle|40.2326|-111.6592||50 S University Ave|Provo|UT|84601|(801) 836-1570|http://www.provotabernacle.org
+o279745344084355|The Front Church|40.4791|-111.9129||759 W Honda Park Dr|Bluffdale|UT|84065|(801) 432-0570|https://www.thefrontchurch.com/
+o28499154832158|Victory Life Church|40.6729|-111.9679||4490 S 3200 W|West Valley City|UT|84119|(801) 747-9256|https://www.youtube.com/channel/UCygjJzZRip6Iu4U1fQPpR6Q/playlists
+o31221487407255|MVF Church Kamas|40.6403|-111.2856||228 W 200 S #2c|Kamas|UT|84036|(435) 654-3775|http://www.mvfchurch.com/
+o31838420894735|Iglesia Adventista Salt Lake, Utah|40.6115|-111.9475|adventist|7681 S 2200 W|West Jordan|UT|84084||http://www.unaluzenelcamino.com/|||es
+o32140857229843|Independent Baptist Church|40.4852|-111.4047|baptist|1811 S Highway 40|Heber|UT|84032|(435) 654-3280|https://www.kjvchurches.com/churches/united-states/utah/heber-city/independent-baptist-church-13
+o34457349040327|Centro Cristiano Maranatha|40.7517|-111.9130||755 W 800 S|Salt Lake City|UT|84104|(801) 746-1293
+o36092196380322|King's Cross Church|40.9796|-111.9025||22 S 650 W|Farmington|UT|84025
+o36675256357960|Bridge Church|40.5871|-111.9018||9066 S 300 W|Sandy|UT|84070|(385) 474-9885|https://www.youtube.com/@BRIDGEChurchutah
+o37374575553097|K2 The Church|40.7249|-111.8965||5049 S Murray Blvd|Salt Lake City|UT|84123|(801) 486-2240|http://www.k2thechurch.com
+o39470146597875|Courageous Church|40.7247|-111.8138||2139 S Foothill Dr|Salt Lake City|UT|84109|(801) 923-4954|https://courageouschurch.com/
+o39722957777873|Grace Lutheran Church|40.8980|-111.8792|lutheran|835 N Main St|Bountiful|UT|84010|(801) 298-5268|http://gracelutheranutah.org/
+o40076361074594|Full Armor Bible Center|40.7092|-111.8919||2850 S Main St|South Salt Lake|UT|84115
+o4058900546964|Gospel Hope Church|40.5356|-111.9575||11869 S 2700 W|Riverton|UT|84065|(801) 254-2147|http://www.gospelhoperiverton.com/
+o41400191340434|Salt Lake Chin Baptist Church|40.5934|-111.9783|baptist|3671 W Old Bingham Hwy|West Jordan|UT|84088||https://slcbaptist.wixsite.com/slcbc
+o41687572968395|Iglesia Cristiana Eben-Ezer|40.7049|-111.8933|pentecostal|3007 S W Temple St L|South Salt Lake|UT|84115|(801) 577-7294||||es
+o43425794473147|Aspen Grove Bible Church|40.1090|-111.6320|nondenom|1332 E Center St|Spanish Fork|UT|84660|(385) 472-5956|http://aspengrovebible.com/
+o44201539642046|Come Unto Christ|40.7697|-111.8905||15 E South Temple St|Salt Lake City|UT|84150|(888) 537-6600
+o45257189176324|Utah Christian Fellowship|40.6010|-111.9873||4037 Nike Dr|West Jordan|UT|84088|(801) 792-5977|http://www.utahchristianfellowship.com/
+o46880461103952|Utah Myanmar Grace Church|40.6997|-111.8682||800 E 3300 S|Salt Lake City|UT|84106|(801) 300-7690|https://www.facebook.com/utahmyanmargracechurch
+o47832945443407|Cultivate Community Church|40.5427|-111.9381|nondenom|11477 S Redwood Rd|South Jordan|UT|84095|(903) 407-8511|https://linktr.ee/cultivateutah.church
+o47987365383902|Payson Utah Temple|40.0197|-111.7495||1494 S 930 W|Payson|UT|84651|(801) 754-4949|http://www.taushaschumann.com/
+o48479960151833|Freedom Worship Center|40.6505|-111.9435||5536 S 1900 W|Taylorsville|UT|84129|(801) 683-7311|http://www.fwcslc.org/
+o51023768651563|First Baptist Church|40.6888|-111.9580|baptist|3831 S Constitution Blvd|West Valley City|UT|84119|(801) 969-4101
+o52128957036664|Hope Church Utah|40.6066|-111.8549||7984 S 1300 E|Sandy|UT|84094|(801) 953-9561|http://hopechurchutah.com/
+o52248578444675|Lone Peak Bible Church|40.4144|-111.7885|nondenom|5422 W 10030 N|Highland|UT|84003|(801) 784-0038|http://www.lonepeak.church/
+o55708683819152|Park City Baptist Church|40.6276|-111.4380|baptist|1364 W Stillwater Dr|Heber|UT|84032|(435) 649-0407|http://parkcitybaptist.org
+o56786430583100|Hidden Valley Presbyterian Church|40.5177|-111.8529|presbyterian|12883 S 1300 E|Draper|UT|84020|(801) 553-7144|https://www.cornercanyonchurch.org
+o57489372520059|Poseer La Tierra|40.7268|-111.9919||4220 W 2100 S|Salt Lake City|UT|84120|(385) 900-3521|https://youtube.com/@poseerlatierraoficial
+o57595140055261|Mosaic Church|40.2340|-111.6607||106 W Center St|Provo|UT|84601||https://mosaicprovo.com/
+o5963880916107|Alta Canyon Baptist Church|40.5748|-111.8728|baptist|9710 S 700 E|Sandy|UT|84070|(801) 572-0747|https://altacanyonchurch.com/
+o6007583773108|Mountain Life Church|40.7401|-111.5004||7375 Silver Creek Rd|Park City|UT|84098|(435) 647-5855|https://linktr.ee/MtnLifeChurch
+o60276827172035|Nueva Jerusalén Iglesia Adventista del Séptimo Día, Ut|40.6537|-111.9888|adventist|4090 W 5415 S|Kearns|UT|84118|(801) 965-1537|https://www.youtube.com/channel/UCsxwxS832BwL-H9dxHEi5vQ/channels|||es
+o6411305879264|St. Matthew's Lutheran Church, Taylorsville, UT|40.6577|-111.9571|lutheran|5200 S 2700 W|Taylorsville|UT|84129|(801) 965-8484|http://www.stmatthewsut.org/
+o66936467859320|Copper Hills Church|40.4856|-111.9983||4557 W Patriot Ridge Dr|Herriman|UT|84096|(803) 730-2756|https://www.copperhills.church/contact
+o68109834549957|Holy Trinity Lutheran Church|40.5105|-111.9373|lutheran|13249 S Redwood Rd|Riverton|UT|84065|(801) 651-2300|http://www.holytrinityut.org/
+o694612445581|Iglesia Emanuel Asamblea De Dios|40.2196|-111.6549|pentecostal|1078 S 250 E|Provo|UT|84601|(361) 944-0591|http://www.emanuelutah.com/|||es
+o70489131472379|Indian Christian Fellowship|40.6781|-111.8720||4300 S 700 E|Millcreek|UT|84107
+o72207162800031|Iglesia Bautista Sola Gracia|40.5357|-111.9576|baptist|11869 S 2700 W|Riverton|UT|84065|(619) 213-3881|http://ibsolagracia.com|||es
+o72387094275484|Quaker Meeting|40.6671|-111.8867|quaker|171 E 4800 S|Murray|UT|84107|(801) 281-3518|http://quakermeeting.placeweb.site
+o76441707912059|Iglesia Cristiana El Refugio De La Oveja|40.6737|-111.8869||158 E 4500 S|Murray|UT|84107|(801) 810-6039||||es
+o78901563608445|Iglesia San Pedro San Pablo|40.6932|-111.9764||3560 W 3650 S|West Valley City|UT|84119|(801) 414-7663|https://www.icatholic.org/article/la-parroquia-de-san-pedro-y-san-pablo...|||es
+o79165391243777|Manavu Chapel|40.2420|-111.6520||400 E 600 N|Provo|UT|84606
+o79862721240398|Orchard Hills Bible Church|40.0166|-111.7448|nondenom|1612 UT-198|Payson|UT|84651|(801) 609-4107|http://orchardhillsbiblechurch.com/
+o80264672838834|Taylorsville Utah Temple|40.6669|-111.9547||2603 W 4700 S|Taylorsville|UT|84129|(385) 855-7550|https://www.reddit.com/user/TempleVideosdotCOM
+o80483420448064|Utah St Mary Ethiopian Orthodox Tewahedo Church|40.8589|-111.9122|orthodox|965 N Main St|North Salt Lake|UT|84054|(801) 928-3811|https://www.stmaryutah-eotc.org/
+o82199733555669|Rev Church Slc|40.7742|-111.9064||510 W 200 N|Salt Lake City|UT|84116||http://revchurchslc.org
+o82698738959978|Trinity United Methodist Church|40.6531|-111.9936|methodist|4290 W 5415 S|Salt Lake City|UT|84118|(801) 968-6891|http://www.trinityumckearns.org
+o83203994480833|Iglesia Alfa Y Omega|40.1833|-111.6233||691 W Spring Creek Pl #100|Springville|UT|84663|(801) 921-2052||||es
+o83759425207537|Summit Adventure Church|40.5811|-111.9089||636 W 9400 S|Sandy|UT|84070|(801) 878-4823
+o86527609728680|Saint Francis Catholic Church|40.2363|-111.6672|catholic||Provo|UT|||http://www.oremstfrancis.org/
+o87392958891251|Worldwide Gospel Church|40.7760|-111.9159||862 W 300 N|Salt Lake City|UT|84116|(801) 596-0776
+o885680659603|The Way Church|40.2277|-111.6589||456 S University Ave|Provo|UT|84601|(801) 669-3377|https://www.thewayprovo.org/home
+o8980384772630|Assembléia de Deus Ministério do Belém - Salt Lake City|40.6843|-111.8665|pentecostal|4020 S 900 E|Millcreek|UT|84124|(954) 798-8329|http://www.adbelem.org/
+o92582714331032|Iglesia Bautista Sola Gracia|40.6092|-111.9420|baptist|1861 W 7800 S|West Jordan|UT|84088|(801) 889-9645|http://ibsolagracia.com|||es
+o93202536430719|Evangelical Free Church of Salt Lake City|40.6318|-111.8038||6515 S Lion Ln|Holladay|UT|84121|(801) 943-0091|http://slcevfree.org/
+o93332105091902|유타제일장로교회|40.6555|-111.8769||494 E 5300 S|Murray|UT|84107|(801) 618-8088||||ko
+o95614389596278|The Redeemed Christian Church of God, House of His Glory|40.6673|-111.8972|pentecostal|213 W 4800 S|Murray|UT|84107|(801) 889-1751|http://rccg.org/
+o95808728816814|Crossroads Church|40.5582|-111.8857||166 E 10600 S|Sandy|UT|84070|(801) 572-1208|http://www.jesusandlife.com/contact
+o96401308131650|Potters house Lehi|40.3936|-111.8396||628 E State St Ste 6|Lehi|UT|84043|(385) 955-7429|https://www.pottershouselehi.com/
+o96482976450725|Freedom Church|40.2305|-111.6461||255 S 700 E|Provo|UT|84606|(805) 459-9739|http://www.freedomprovo.org
+o98110726256914|Apologia Church Utah|40.5556|-111.9393|baptist|10778 S Redwood Rd|South Jordan|UT|84095|(385) 645-4185|http://www.apologiautah.com/
+w1020192321|The Bridge Community|40.9177|-111.8973|nondenom|1284 West 75 North|Centerville|UT|84014|(801) 941-0656|https://www.thebridgeutah.org|Su 08:15,10:00,11:45
+w1061388496|La Iglesia Apostolica de la Fe en Jesucristo|40.2336|-111.6871|pentecostal|1591 W Center St|Provo|UT|84601|(801) 319-7771||||es
 w1075436998|Hope Unlimited Community Church|40.6547|-111.9895|nondenom|4115 West Sams Boulevard|Kearns|UT|84118|(801) 455-7972|https://www.hopeunlimitedslc.org/|Su 11:00
 w1085445351|Risen Life Church|40.6866|-111.8131|baptist|2780 East 3900 South|Holladay|UT|84124|(801) 277-9412|https://www.risenlifeutah.org/|Su 10:30
 w1115302625|The Salvation Army Salt Lake City|40.7595|-111.9173|salvation|438 South 900 West|Salt Lake City|UT|84104|(801) 988-4204|https://saltlakecity.salvationarmy.org/|Su 11:00
-w1116882810|Christ Lutheran Church|40.6486|-111.8847|lutheran|240 East 5600 South|Murray|UT|84107
-w1116893236|Murray Baptist Church|40.6458|-111.8870|baptist|184 East 5770 South|Murray|UT|84107
+w1116882810|Christ Lutheran Church|40.6486|-111.8847|lutheran|240 East 5600 South|Murray|UT|84107|(801) 266-8714|http://murraylutheran.org/
+w1116893236|Murray Baptist Church|40.6458|-111.8870|baptist|184 East 5770 South|Murray|UT|84107|(801) 266-1551|http://murraybaptistchurch.com/
 w1121188410|Miracle Rock Church|40.7669|-111.9175||915 West 100 South|Salt Lake City|UT|84104
-w1122701353|The Mountain|40.6050|-111.8813|nondenom|300 East 8000 South|Midvale|UT|84070
+w1122701353|The Mountain|40.6050|-111.8813|nondenom|300 East 8000 South|Midvale|UT|84070|(801) 561-5911|https://linktr.ee/Themountainchurch
 w1123384965|Saint Anna Greek Orthodox Church|40.5843|-111.8524|orthodox|9201 South 1300 East|Sandy|UT|84094|(385) 342-0927|https://www.stannautah.org/
-w1126630004|Cross of Christ Lutheran Church|40.8702|-111.8786|lutheran|1840 South 75 East|Bountiful|UT|84010
+w1126630004|Cross of Christ Lutheran Church|40.8702|-111.8786|lutheran|1840 South 75 East|Bountiful|UT|84010|(801) 295-7677|http://www.crossofchristutah.com/
 w1133900164|Carmel of the Immaculate Heart of Mary Convent|40.6476|-111.8132|catholic|5714 South Holladay Boulevard|Salt Lake City|UT|84121|(801) 277-6075|https://www.CarmelSLC.org
 w118675621|Saint Andrew Catholic Church|40.5360|-111.9760|catholic|11835 South 3600 West|Riverton|UT|84065|(801) 253-6020|https://www.standrewut.org/
 w1270456047|American Fork Presbyterian Church|40.3782|-111.7964|presbyterian|75 North 100 East|American Fork|UT|84003|(385) 219-7096|https://www.americanforkpres.org
-w1313885163|Iglesia Cristiana Pentecostes Luz Y Verdad|40.6522|-111.9864|pentecostal|5445 South 4015 West|Taylorsville|UT|84129|||||es
+w1313885163|Iglesia Cristiana Pentecostes Luz Y Verdad|40.6522|-111.9864|pentecostal|5445 South 4015 West|Taylorsville|UT|84129|(801) 403-8053||||es
 w1420664103|Saint Francis Xavier Catholic Church|40.6558|-111.9979|catholic|4501 West 5215 South|Kearns|UT|84118|(801) 968-2123|https://www.sfxkearns.org/
-w1426756550|Murray Park Church of Christ|40.6553|-111.8771|churchofchrist|494 East 5300 South|Murray|UT|84107
+w1426756550|Murray Park Church of Christ|40.6553|-111.8771|churchofchrist|494 East 5300 South|Murray|UT|84107|(801) 293-7000|http://www.murrayparkchurchofchrist.org/
 w1549143199|Springville Community Presbyterian Church|40.1632|-111.6065|presbyterian|245 South 200 East Street|Springville|UT|84663|(801) 489-4390|https://www.springvillechurch.org/
-w156724786|Miracle Rock Church|40.7723|-111.9175||131 North 900 West|Salt Lake City|UT|84116
-w156733742|Heritage Baptist Church|40.7792|-111.9342|baptist|1502 West Walnut Drive|Salt Lake City|UT|84116
-w165469602|Mountain Vista United Methodist Church|40.5893|-111.9670|methodist|8891 South 3200 West|West Jordan|UT|84088
-w165469608|Hope Lutheran Church|40.5881|-111.9633|lutheran|2930 West 9000 South|West Jordan|UT|84088
-w197952178|Wasatch Presbyterian Church|40.7342|-111.8429|presbyterian||Salt Lake City|UT
+w156724786|Miracle Rock Church|40.7723|-111.9175||131 North 900 West|Salt Lake City|UT|84116||http://miraclerockchurch.org
+w156733742|Heritage Baptist Church|40.7792|-111.9342|baptist|1502 West Walnut Drive|Salt Lake City|UT|84116|(801) 533-8913|http://heritagebaptistchurchslc.com/
+w165469602|Mountain Vista United Methodist Church|40.5893|-111.9670|methodist|8891 South 3200 West|West Jordan|UT|84088|(801) 280-4148|http://mtnvistaumc.org/
+w165469608|Hope Lutheran Church|40.5881|-111.9633|lutheran|2930 West 9000 South|West Jordan|UT|84088|(801) 569-1111|http://westjordanlutherans.org/
+w197952178|Wasatch Presbyterian Church|40.7342|-111.8429|presbyterian|1626 S 1700 E|Salt Lake City|UT|84108|(801) 487-7576|http://www.wpcslc.org/
 w224554405|Holy Trinity Cathedral|40.7631|-111.8991|orthodox|279 South 300 West|Salt Lake City|UT|84101|(801) 328-9681|https://gocslc.org/holy-trinity-cathedral/|Su 10:00
 w227672352|Presbytery of Utah|40.7690|-111.8707||5 South 700 East|Salt Lake City|UT|84102
 w227736851|Our Lady of Lourdes Catholic Church|40.7545|-111.8602|catholic|670 South 1100 East|Salt Lake City|UT|84102|(801) 322-3330|https://www.lourdes-slc.org/|Mo-Fr 09:00; Sa 17:00; Su 09:00,11:00,12:30, Su[1] 15:30
-w237839757|Iglesia Ni Christo|40.7444|-111.8658||1140 South 900 East|Salt Lake City|UT|84105|||||es
-w237879554|Park City Community Church|40.6957|-111.5463|nondenom||Snyderville|UT
-w238249446|Japanese Church of Christ|40.7674|-111.8990|churchofchrist||Salt Lake City|UT
+w237839757|Iglesia Ni Christo|40.7444|-111.8658||1140 South 900 East|Salt Lake City|UT|84105|(385) 867-8144|http://church-of-christ.org/|||es
+w237879554|Park City Community Church|40.6957|-111.5463|nondenom|4501 UT-224|Snyderville|UT|84098|(435) 649-8131|https://linktr.ee/parkcitychurch
+w238249446|Japanese Church of Christ|40.7674|-111.8990|churchofchrist|268 100 S|Salt Lake City|UT|84101|(801) 363-3251|http://www.jccslc.net
 w239029331|Blessed Sacrament Catholic Church|40.5736|-111.8429|catholic|1700 East 9800 South|Sandy|UT|84092|(801) 571-5517|https://www.blessedsacramentsandy.parishesonline.com/||w
-w239072665|Slavic Evangelical Baptist Church|40.6395|-111.8325|baptist||Cottonwood Heights|UT
-w239073056|Southeast Christian Church|40.6410|-111.8385||1881 East Vine Street|Murray|UT|84121
-w240735887|Cross Tower Church of Christ|40.6247|-111.9668|churchofchrist|6979 South 3200 West|West Jordan|UT|84084
+w239072665|Slavic Evangelical Baptist Church|40.6395|-111.8325|baptist|2065 E 6200 S|Cottonwood Heights|UT|84121|(801) 556-0288|http://slavicevangelicalbaptistchurch.placeweb.site
+w239073056|Southeast Christian Church|40.6410|-111.8385||1881 East Vine Street|Murray|UT|84121|(801) 272-5256|http://www.southeast.cc
+w240735887|Cross Tower Church of Christ|40.6247|-111.9668|churchofchrist|6979 South 3200 West|West Jordan|UT|84084|(801) 964-8947|https://www.ctcc.church/en-espanol-1
 w241519015|Saint Mary of the Assumption Catholic Church|40.6820|-111.5370|catholic|1505 West White Pine Canyon Road|Park City|UT|84060|(435) 649-9676|https://www.stmarysparkcity.com
-w242541058|Saint Lukes Episcopal Church|40.6443|-111.4972|episcopal|525 Park Avenue|Park City|UT
+w242541058|Saint Lukes Episcopal Church|40.6443|-111.4972|episcopal|525 Park Avenue|Park City|UT|84060|(435) 649-4900|http://www.stlukespc.org
 w242541080|Saint Mary's Old Town Chapel|40.6400|-111.4949|catholic|121 Park Avenue|Park City|UT|84060|(435) 649-9676|https://www.stmarysparkcity.com/
-w291856514|Central Seventh-Day Adventist Church|40.7589|-111.8686|adventist||Salt Lake City|UT|||https://centralsda.com
+w291856514|Central Seventh-Day Adventist Church|40.7589|-111.8686|adventist|460 S 800 E|Salt Lake City|UT|84102|(801) 834-1669|https://centralsda.com
 w308859815|Harvest Bible Fellowship|40.2402|-111.6849|nondenom|1497 West 500 North|Provo|UT|84601
-w308859816|Saint Marys Episcopal Church|40.2368|-111.6598|episcopal||Provo|UT
-w308859817|Seventh Day Adventist Church|40.2305|-111.6461|adventist||Provo|UT
+w308859816|Saint Marys Episcopal Church|40.2368|-111.6598|episcopal|50 W 200 N|Provo|UT|84601|(801) 373-3090|http://www.stmarysprovo.org/
+w308859817|Seventh Day Adventist Church|40.2305|-111.6461|adventist|255 S 700 E|Provo|UT|84606|(801) 377-3788|https://www.adventistdirectory.org
 w321416306|Saint Joseph the Worker Catholic Church|40.6168|-111.9382|catholic|7405 South Redwood Road|West Jordan|UT|84084|(801) 255-8902|https://www.sjtwchurch.org/
 w322701054|Berean Baptist Church|40.5947|-111.8889|baptist|8630 South 60 East|Sandy|UT|84070|||Su 09:30, 10:45, 18:00;We 19:00
-w345700536|Fort Douglas Post Chapel|40.7665|-111.8349||120 South Fort Douglas Boulevard|Salt Lake City|UT|84113
-w355472745|Landmark Apostolic Church|40.6857|-111.9396|pentecostal|3950 South Redwood Road|West Valley City|UT|84123||https://landmarkslc.com/
+w345700536|Fort Douglas Post Chapel|40.7665|-111.8349||120 South Fort Douglas Boulevard|Salt Lake City|UT|84113|(801) 587-2980|http://www.universityguesthouse.com/Weddings
+w355472745|Landmark Apostolic Church|40.6857|-111.9396|pentecostal|3950 South Redwood Road|West Valley City|UT|84123|(801) 972-1415|https://landmarkslc.com/
 w357807162|Saints Peter & Paul Catholic Church|40.6933|-111.9762|catholic|3560 West 3650 South|West Valley City|UT|84119|(801) 966-5111|https://www.saintspeterpaulslc.com/
-w357807165|Sonrise Baptist Church|40.6954|-111.9969|baptist||West Valley City|UT
-w357807168|St. Stephens Episcopal Church|40.6701|-111.9670|episcopal|4615 South 3200 West|West Valley City|UT|84119
-w357807240|Tongan United Methodist Church|40.7137|-111.9356|methodist|1577 West Crystal Avenue|West Valley City|UT|84119
+w357807165|Sonrise Baptist Church|40.6954|-111.9969|baptist|3550 S 4400 W|West Valley City|UT|84120|(801) 966-1242|http://www.sonrisebc.org
+w357807168|St. Stephens Episcopal Church|40.6701|-111.9670|episcopal|4615 South 3200 West|West Valley City|UT|84119|(801) 968-2731|http://www.ststephenswvc.org/
+w357807240|Tongan United Methodist Church|40.7137|-111.9356|methodist|1577 West Crystal Avenue|West Valley City|UT|84119|(801) 972-1090|http://tonganunitedmethodist.placeweb.site
 w357807242|Valley Christian Church|40.6730|-111.9682||4490 South 3200 West|West Valley City|UT|84119
 w357807243|Valley Christian School|40.6684|-111.9822|||West Valley City|UT
-w357807244|West Vale Presbyterian Church|40.6943|-111.9971|presbyterian||West Valley City|UT
+w357807244|West Vale Presbyterian Church|40.6943|-111.9971|presbyterian|3610 S 4400 W|West Valley City|UT|84120|(801) 968-7992|http://www.westvalepresbyterian.org/
 w358564377|Canyons Church|40.6248|-111.8432|baptist|1700 East Fort Union Boulevard|Cottonwood Heights|UT|84121|(801) 943-2241|https://canyonschurch.com/|We 19:00; Su 11:00
 w358564378|Saint James Episcopal Church|40.6151|-111.8595|episcopal|7486 South Union Park Avenue|Midvale|UT|84047|(801) 566-1311|https://www.stjamesutah.com/|Su 08:00,10:00
 w35934418|Flourishing Grace Church|40.8935|-111.8719|baptist|390 North 400 East|Bountiful|UT|84010|(801) 292-1661|https://www.flourishinggrace.org/
 w35934634|Bountiful Community Church|40.8906|-111.8715|ucc|150 North 400 East|Bountiful|UT|84010|(801) 295-9439|https://www.bountifulcommunitychurch.org/
-w366530117|First Apostolic|40.7154|-111.9378|pentecostal|1680 West Stratford Avenue|West Valley City|UT|84119
+w366530117|First Apostolic|40.7154|-111.9378|pentecostal|1680 West Stratford Avenue|West Valley City|UT|84119|(801) 661-9528|http://www.firstapostolicchurchslc.org/
 w36798211|Saint Olaf Catholic Church|40.8711|-111.8741|catholic|1793 Orchard Drive|Bountiful|UT|84010|(801) 295-3621|https://stolafut.org
-w36805969|Episcopal Church of the Rescurrection|40.9051|-111.8784|episcopal|1131 South Main Street|Centerville|UT|84014||https://ecor.org/|Su 10:00
-w368540306|Granger Christian Church, Disciples of Christ|40.6826|-111.9681|disciples|3232 West 4100 South|West Valley City|UT|84119
-w388557207|Pentecostals of Salt Lake|40.7712|-111.9409|pentecostal|1755 West North Temple|Salt Lake City|UT|84116|(801) 917-7067
-w389130844|Free Church of Tonga|40.7740|-111.9136|other|776 West 200 North|Salt Lake City|UT
+w36805969|Episcopal Church of the Rescurrection|40.9051|-111.8784|episcopal|1131 South Main Street|Centerville|UT|84014|(801) 295-1360|https://ecor.org/|Su 10:00
+w368540306|Granger Christian Church, Disciples of Christ|40.6826|-111.9681|disciples|3232 West 4100 South|West Valley City|UT|84119|(801) 968-3301|https://gccwired.com
+w388557207|Pentecostals of Salt Lake|40.7712|-111.9409|pentecostal|1755 West North Temple|Salt Lake City|UT|84116|(801) 917-7067|https://www.saltlakepentecostals.net
+w389130844|Free Church of Tonga|40.7740|-111.9136|other|776 West 200 North|Salt Lake City|UT|84116|(801) 532-5577
 w391779040|Gospel Light Church|40.7820|-111.9251|baptist|1175 West 600 North|Salt Lake City|UT|84116|(801) 363-6094|https://www.gospellightchurch.com/|Su 10:00
 w415593525|Missio Dei|40.7741|-111.9061|nondenom|510 West 200 North|Salt Lake City|UT|84116|(801) 906-0117|https://www.missioslc.com/|Su 10:00
 w420817460|West Valley Seventh Day Adventist Church|40.6816|-111.9833|adventist|3855 West 4100 South|West Valley City|UT|84120
-w441275047|Our Lady of Guadalupe Catholic Church|40.7756|-111.9116|catholic|715 West 300 North|Salt Lake City|UT|84116|(801) 364-2019
+w441275047|Our Lady of Guadalupe Catholic Church|40.7756|-111.9116|catholic|715 West 300 North|Salt Lake City|UT|84116|(801) 364-2019|http://parishesonline.com
 w455579366|Mount Tabor Lutheran Church|40.7654|-111.8706|lutheran|175 South 700 East|Salt Lake City|UT|84102|(801) 328-0521|https://mttaborslc.org/|Su 10:30
 w455581284|Saint Paul's Episcopal Church|40.7633|-111.8651|episcopal|261 South 900 East|Salt Lake City|UT|84102|(801) 322-5869|https://www.stpauls-slc.org/|Su 09:30, 11:00
-w463015173|Lifestone Church|40.5218|-111.9731||3443 West 12600 South|Riverton|UT|84065
-w463710969|Grace Baptist Church|40.2915|-111.7246|baptist||Vineyard|UT
-w465904588|Hope Baptist Church|40.0419|-111.7326|baptist||Payson|UT
-w465911651|San Andres Catholic Church|40.0448|-111.7281|catholic|315 East 100 North Street|Payson|UT|84651|(801) 465-4782
+w463015173|Lifestone Church|40.5218|-111.9731||3443 West 12600 South|Riverton|UT|84065|(801) 839-5420|http://www.lifestonechurch.net
+w463710969|Grace Baptist Church|40.2915|-111.7246|baptist|300 S 1200 W|Vineyard|UT|84058|(801) 226-2070|http://www.graceoforem.com
+w465904588|Hope Baptist Church|40.0419|-111.7326|baptist|160 S Main St|Payson|UT|84651|(513) 693-1166|https://www.hopeforutah.org/
+w465911651|San Andres Catholic Church|40.0448|-111.7281|catholic|315 East 100 North Street|Payson|UT|84651|(801) 465-4782|http://utsanandres.org/
 w466188203|The Cathedral of the Madeleine|40.7699|-111.8817|catholic|309 East South Temple|Salt Lake City|UT|84111|(801) 328-8941|https://www.utcotm.org/|Su 08:30,11:00,15:00,18:00; Mo-Fr 08:00, 17:15; Sa 08:00,17:00,19:00
 w466197095|First Presbyterian Church|40.7697|-111.8803|presbyterian|12 North C Street|Salt Lake City|UT|84103|(801) 363-3889|https://www.fpcslc.org/
 w468753904|Saint Francis of Assisi Catholic Church|40.3074|-111.6941|catholic|65 East 500 North|Orem|UT|84057|(801) 221-0750|https://www.oremstfrancis.org/
-w471862691|Saint Patrick Catholic Church|40.7610|-111.9212|catholic|1040 West 400 South|Salt Lake City|UT|84104|(801) 596-7233
+w471862691|Saint Patrick Catholic Church|40.7610|-111.9212|catholic|1040 West 400 South|Salt Lake City|UT|84104|(801) 596-7233|http://www.parishesonline.com/find/st-patrick-church-84104
 w471866634|First Baptist Church of Salt Lake City|40.7526|-111.8529|baptist|777 South 1300 East|Salt Lake City|UT|84102|(801) 582-4921|https://www.firstbaptist-slc.org/|Su 11:00
 w471875495|Saint John's Anglican Church|40.6216|-111.8448|episcopal|7136 South 1700 East|Cottonwood Heights|UT|84121|(385) 393-4659|https://sjutah.org/|Su 10:00
 w471885198|Grace Lutheran Church|40.5740|-111.8402|lutheran||White City|UT
-w471891904|Good Shepherd Lutheran Church|40.5955|-111.8716|lutheran|8575 South 700 East|Sandy|UT|84070
+w471891904|Good Shepherd Lutheran Church|40.5955|-111.8716|lutheran|8575 South 700 East|Sandy|UT|84070|(801) 255-8181|http://www.goodshepherdutah.com/
 w473144876|Calvary Baptist Church|40.7453|-111.8893|baptist|1090 South State Street|Salt Lake City|UT|84111|(801) 355-1025|https://calvaryslc.com/
 w473853400|Saint Ann Catholic Church|40.7249|-111.8775|catholic|450 East 2100 South|South Salt Lake|UT|84115|(801) 487-1000|https://www.stannslc.org/|Mo-Sa 09:00, Th 19:00, Sa 17:00; Su 10:00,12:30,17:30||es
 w474427811|Christian Life Center|40.7924|-111.9402|||Salt Lake City|UT|||||w
 w475960188|Our Lady of the Snows Center Station Church|40.5904|-111.6369|catholic|10189 East Little Cottonwood Road|Alta|UT|84092|(801) 571-5517|https://blessedsacramentsandy.org/
 w477774550|Prophet Elias Greek Orthodox Church|40.6538|-111.8335|orthodox|5335 South Highland Drive|Holladay|UT|84117|(801) 277-2693|https://gocslc.org/prophet-elias-church/
 w478864588|Orem Community Church|40.2993|-111.6856|nondenom|130 North 400 East|Orem|UT|84097
-w482517543|CenterPoint Church|40.2690|-111.7122||1550 Sandhill Road|Orem|UT|84058
+w482517543|CenterPoint Church|40.2690|-111.7122||1550 Sandhill Road|Orem|UT|84058|(801) 225-3038|http://www.centerpointutah.org/
 w508850309|Capital Church|40.7538|-111.8617|pentecostal|1010 East 700 South|Salt Lake City|UT|84102|(801) 366-4222|https://www.capitalchurch.com/|Sa 18:45; Su 09:15,11:00
 w524856330|Redeemer Lutheran Church|40.7158|-111.8350|lutheran|1955 East Stratford Avenue|Salt Lake City|UT|84106
 w529328903|Zion Evangelical Lutheran Church|40.7459|-111.8314|lutheran|1070 South Foothill Drive|Salt Lake City|UT|84108|(801) 582-2321|https://www.zelc.org/|Su 10:00
-w530652067|St. Luke's Episcopal Church|40.6983|-111.5427|episcopal||Snyderville|UT
-w532103384|Utah Campus Community Church|40.7252|-111.8412|nondenom|1724 East 2100 South|Salt Lake City|UT|84106
+w530652067|St. Luke's Episcopal Church|40.6983|-111.5427|episcopal|4595 Silver Springs Dr|Snyderville|UT|84098|(435) 649-4900|http://www.stlukesparkcity.org/
+w532103384|Utah Campus Community Church|40.7252|-111.8412|nondenom|1724 East 2100 South|Salt Lake City|UT|84106|(801) 467-4337|http://www.inallthingspray.org/biblepathway&id=17
 w548449664|Saint Vincent de Paul Catholic Church|40.6614|-111.8535|catholic|1375 East Spring Lane|Salt Lake City|UT|84117|(801) 272-9216|https://saintvincentdepaul.us.com/
 w549491515|Saint Therese of the Child Jesus Catholic Church|40.6088|-111.9083|catholic|624 West Lennox Street|Midvale|UT|84047|(801) 255-3721|http://www.littlethereseofmidvale.com
 w551153856|Saint Thomas More Catholic Church|40.6048|-111.8075|catholic|3015 East Creek Road|Cottonwood Heights|UT|84093|(801) 942-5285|https://stmutah.org/
 w553400711|All Saints Episcopal Church|40.7331|-111.8208|episcopal|1710 South Foothill Drive|Salt Lake City|UT|84108|(801) 581-0380|https://www.allsaintsslc.org/|Su 08:00; Su 10:30; Su 14:00
 w553403690|Saint Ambrose Catholic Church|40.7275|-111.8244|catholic|2315 East Redondo Avenue|Salt Lake City|UT|84108|(801) 485-5610|https://www.stambrosecatholicchurch.org/
 w553686313|Second Church of Christ Scientist|40.7436|-111.8286|other|1175 South Foothill Drive|Salt Lake City|UT|84108
-w554454894|Wasatch Hills Seventh Day Adventist Church|40.7248|-111.8136|adventist|2139 South Foothill Drive|Salt Lake City|UT|84109
+w554454894|Wasatch Hills Seventh Day Adventist Church|40.7248|-111.8136|adventist|2139 South Foothill Drive|Salt Lake City|UT|84109|(801) 484-4331|http://www.wasatchhills.org/
 w560442688|Provo Community Congressional United Church of Christ|40.2361|-111.6590|ucc|175 North University Avenue|Provo|UT|84601|(801) 375-9115|http://provocommunityucc.org/
-w560444501|Calvary City on A Hill|40.2354|-111.6566|nondenom|105 East 100 North|Provo|UT|84601|||Su 11:00-13:00
+w560444501|Calvary City on A Hill|40.2354|-111.6566|nondenom|105 East 100 North|Provo|UT|84601|(801) 756-7770|http://www.cityonahillut.org/|Su 11:00-13:00
 w573002149|Saint Catherine of Siena Catholic Newman Center|40.7656|-111.8528|catholic|170 South University Street|Salt Lake City|UT|84102|(801) 359-6066|https://stcatherineslc.org|Mo-Fr 18:00; Sa 17:00; Su 08:30,10:45,18:30
-w583037176|Midvalley Bible Church|40.4975|-111.9570|nondenom|13975 South 2700 West|Bluffdale|UT|84065
+w583037176|Midvalley Bible Church|40.4975|-111.9570|nondenom|13975 South 2700 West|Bluffdale|UT|84065|(801) 302-3100|http://www.midvalleybible.org
 w584265797|Gospel Grace Church|40.7414|-111.8719|baptist|662 East 1300 South|Salt Lake City|UT|84105|(801) 508-4610|https://www.gospelgrace.com/|Su 08:45,11:15
 w584266268|Centenary United Methodist Church|40.7325|-111.8772|methodist|1740 South 500 East|Salt Lake City|UT|84105|(801) 485-9831|https://umc-centenary.com/|Su 09:30
 w587795225|Life In Christ Christian Reformed Church|40.7501|-111.8678|reformed|801 East 900 South|Salt Lake City|UT|84105|(801) 359-4243|https://www.lifeinchristcrc.org/
-w588563688|Saint Johns Lutheran Church|40.7467|-111.8771|lutheran|1030 South 500 East|Salt Lake City|UT|84105
+w588563688|Saint Johns Lutheran Church|40.7467|-111.8771|lutheran|1030 South 500 East|Salt Lake City|UT|84105|(385) 234-1931|https://stjohnslutheranslc.org/
 w588564171|Sacred Heart Catholic Church|40.7493|-111.8858|catholic|174 East 900 South|Salt Lake City|UT|84111|(801) 363-8632|https://dioslc.org/sacred-heart-catholic-church
 w593160559|Korean Presbyterian Church of Utah|40.7538|-111.8790|presbyterian|707 South 400 East|Salt Lake City|UT|84111|||||ko
 w593162453|Trinity African Methodist Episcopal|40.7565|-111.8838|methodist|239 East 600 South|Salt Lake City|UT|84111|(801) 531-7374|https://www.histtrinityame.org/|Su 11:00
 w595951339|Saints Peter and Paul Orthodox Christian Church|40.7614|-111.8821|orthodox|355 South 300 East|Salt Lake City|UT|84111|(801) 532-5456|https://sppoc.org/|Tu 05:45-07:30; Th 09:00-11:45; Fr 09:00-11:45; Sa 18:00-19:45; Su 10:00-11:45|w
 w595951428|First United Methodist Church|40.7647|-111.8850|methodist|203 South 200 East|Salt Lake City|UT|84111|(801) 328-8726|https://www.fumcslc.org/|Su 11:15
 w595952116|Cathedral Church of Saint Mark|40.7677|-111.8842|episcopal|231 East 100 South|Salt Lake City|UT|84111|(801) 322-3400|https://stmarksutah.org/|Su 10:30; Mo,Th,Fr 12:10
-w603905779|Jordan Valley Church|40.5934|-111.9783||3671 West Old Bingham Highway|West Jordan|UT|84088
-w610381185|Millcreek Baptist Church|40.6746|-111.8481|baptist|1515 East 4500 South|Millcreek|UT|84117
-w616844762|Faith Temple Pentecostal Church|40.7364|-111.8931|pentecostal|1510 South Richards Street|Salt Lake City|UT|84115
+w603905779|Jordan Valley Church|40.5934|-111.9783||3671 West Old Bingham Highway|West Jordan|UT|84088|(801) 280-6778|http://www.jordanvalleychurch.org/
+w610381185|Millcreek Baptist Church|40.6746|-111.8481|baptist|1515 East 4500 South|Millcreek|UT|84117|(801) 278-5683|https://www.sbc.net/
+w616844762|Faith Temple Pentecostal Church|40.7364|-111.8931|pentecostal|1510 South Richards Street|Salt Lake City|UT|84115|(801) 486-5970|http://faithtemplechurch.com
 w616845253|CityLight Church|40.7396|-111.8916|baptist|1380 South Main Street|Salt Lake City|UT|84115|(801) 969-4101|https://citylightslc.church/|Su 10:45
 w662267646|St. George Russian Orthodox Church|40.6279|-111.9296|orthodox|6790 South 1300 West|West Jordan|UT|84084|(801) 259-8481|https://www.stgeorgeslc.org/index_e.html|Sa 18:00-18:45; Su 09:30-11:15
 w662268379|St Archangel Michael Serbian Orthodox Church|40.7348|-111.9195|orthodox|1606 South 1000 West|Salt Lake City|UT|84104
 w684187443|Unity Baptist Church|40.7914|-111.9243|baptist|1170 West 1000 North|Salt Lake City|UT|84116|(801) 595-0049|https://unitybaptistchurchslc.com/|Su 10:45
-w700241877|Provo Bible Church|40.2181|-111.6835|nondenom|1449 West 1150 South|Provo|UT|84601|(801) 373-8272||Su 09:30|w
+w700241877|Provo Bible Church|40.2181|-111.6835|nondenom|1449 West 1150 South|Provo|UT|84601|(801) 373-8272|http://www.provobible.com/|Su 09:30|w
 w733135950|Valley Christian Church|40.6522|-111.9573||5445 South 2700 West|Taylorsville|UT|84129
 w735342883|Baptist Community Bible Church|40.6480|-111.2826|baptist||Kamas|UT
 w737457523|Saint Peter Catholic Church|40.3897|-111.7819|catholic|634 North 600 East|American Fork|UT|84003|(801) 756-7771|https://stpeteraf.org/
 w740585697|Our Lady of Perpetual Help Catholic Church|40.6530|-111.9950|catholic|4360 West 5415 South|Kearns|UT|84118|(801) 968-8981|https://vietnamcatholicslc.org/
 w740878123|Saint Jude Maronite Catholic Church|40.6653|-111.8847|catholic|4893 South Wasatch Street|Murray|UT|84107|(801) 268-2820
-w764540135|Esperanza Viva|40.7403|-111.9266|baptist|1325 West California Avenue|Salt Lake City|UT|84104
+w764540135|Esperanza Viva|40.7403|-111.9266|baptist|1325 West California Avenue|Salt Lake City|UT|84104|(801) 441-8469
 w766107241|Provo High School Seminary|40.2521|-111.7137||1325 North Lakeshore Drive|Provo|UT|84601||||w
-w772933051|Lifeline Community|40.6019|-111.9970||4431 West Lifeline Lane|West Jordan|UT|84088||https://www.lifelinecommunity.com/|Su 09:00,11:00
-w782859365|Cornerstone Evangelical Free Church|40.6097|-111.9108|other|7762 South Main Street|Midvale|UT|84047
+w772933051|Lifeline Community|40.6019|-111.9970||4431 West Lifeline Lane|West Jordan|UT|84088|(801) 280-8111|https://www.lifelinecommunity.com/|Su 09:00,11:00
+w782859365|Cornerstone Evangelical Free Church|40.6097|-111.9108|other|7762 South Main Street|Midvale|UT|84047|(801) 568-0954|http://www.cornerstoneefcslc.org
 w792613143|Community of Christ|40.6923|-111.8145|other|2747 East Craig Drive|Millcreek|UT|84109|(801) 278-7464|https://cofchristslc.org/
-w808197810|Echo Church|40.9784|-111.4414|||Coalville|UT
-w81048286|Fellowship Bible Church|40.3439|-111.7238|nondenom||Lindon|UT
+w808197810|Echo Church|40.9784|-111.4414||Temple Lane|Coalville|UT|84024|(801) 389-0611
+w81048286|Fellowship Bible Church|40.3439|-111.7238|nondenom|375 N State St|Lindon|UT|84042|(801) 785-8122|http://fbclindon.org/
 w89526589|Grace Baptist Church|40.8980|-111.8793|baptist|835 North Main Street|Bountiful|UT|84010
-w89526668|Redeeming Life Church|40.8969|-111.8720|baptist|696 N 400 E|Bountiful|UT|84010
-w928543580|First Baptist Church|40.3636|-111.7347|baptist|344 East Center Street|Pleasant Grove|UT|84062
-w958598376|Mount Calvary Family Worship Center|40.7045|-111.9683||3050 South 3200 West|West Valley City|UT|84119
+w89526668|Redeeming Life Church|40.8969|-111.8720|baptist|696 N 400 E|Bountiful|UT|84010|(801) 292-8095|https://www.sbc.net
+w928543580|First Baptist Church|40.3636|-111.7347|baptist|344 East Center Street|Pleasant Grove|UT|84062|(801) 787-9077|http://www.fbcopg.com
+w958598376|Mount Calvary Family Worship Center|40.7045|-111.9683||3050 South 3200 West|West Valley City|UT|84119|(801) 679-0466|http://www.mtcalvaryfwc.com/
 w959862924|Saint Martin de Porres Catholic Church|40.6624|-111.9494|catholic|4914 South 2200 West|Taylorsville|UT|84129|(801) 968-2369|https://www.stmartincatholicchurch.com/
-w960893409|Intermountain Baptist Church|40.6660|-111.9437|baptist|4770 South 1950 West|Taylorsville|UT|84129
+w960893409|Intermountain Baptist Church|40.6660|-111.9437|baptist|4770 South 1950 West|Taylorsville|UT|84129|(801) 969-1593|http://www.intermountainbaptist.org/
 w960894068|Prince of Peace Lutheran Church|40.6691|-111.9328|lutheran|1441 West Tamarack Road|Taylorsville|UT|84123
 w962034679|Sikh Temple of Utah|40.6627|-111.9381||4897 South Redwood Road|Taylorsville|UT|84123
 w974170885|Saint Pauls Lutheran Church|40.6589|-111.9916|lutheran|5071 South Steele Street|Kearns|UT|84118
-w984505106|New Jerusalem|40.6105|-111.9093|ucc|667 West Center Street|Midvale|UT|84047|||Su 10:30
+w984505106|New Jerusalem|40.6105|-111.9093|ucc|667 West Center Street|Midvale|UT|84047|(801) 566-3208|https://www.ucc.org/church/midvale-efks-new-jerusalem-ucc|Su 10:30
 w985228304|Saint Lawrence Catholic Church|40.5074|-111.4150|catholic|5 South 100 West|Heber City|UT|84032|(435) 654-4035|https://www.stmarysparkcity.com/stl

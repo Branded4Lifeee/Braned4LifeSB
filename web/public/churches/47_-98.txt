@@ -7,9 +7,9 @@ n357752718|Bethel Church|47.8842|-97.7959|||Larimore|ND
 n357754341|Elm Grove Church|47.9767|-97.7429|||Larimore|ND
 n357754558|Evanger Church|47.8621|-97.1753|||Grand Forks|ND
 n357755193|Goose River Church|47.6355|-97.5593|||Hatton|ND
-n357755593|Herby Church|47.0211|-97.0690|||Fargo|ND
+n357755593|Herby Church|47.0211|-97.0690|lutheran|16205 27th St SE|Fargo|ND|58005|(701) 484-5239|https://www.cityofargusville.com
 n357755817|Hofva Church|47.4275|-97.9318|||Finley|ND
-n357755844|Holmes Church|47.7019|-97.2826|||Grand Forks|ND
+n357755844|Holmes Church|47.7019|-97.2826|methodist|2102 2nd Ave NE|Grand Forks|ND|58275|(701) 847-2720|http://umc.org
 n357756561|Lion Church|47.8886|-97.9257|||Petersburg|ND
 n357756625|Logan Church|47.7958|-97.9262|||Aneta|ND
 n357756797|Lund Church|47.2989|-97.9182|||Cooperstown|ND
@@ -20,33 +20,115 @@ n357757983|Perry Church|47.4330|-97.5159|||Mayville|ND
 n357758153|Pleasant View Church|47.8322|-97.4312|||Emerado|ND
 n357759579|Saint Petri Church|47.4411|-97.8040|||Finley|ND
 n357762575|Trinity Church|47.4408|-97.3895|||Mayville|ND
-n357762774|Walle Church|47.7805|-97.0234|||Grand Forks|ND
+n357762774|Walle Church|47.7805|-97.0234|lutheran|746 9th St NE|Grand Forks|ND|58278|(701) 599-2382|https://www.giftofgracegf.org/visit
 n357762814|Washington Church|47.7580|-97.4526|||Northwood|ND
 n357762817|Washington Prairie Church|47.7003|-97.4095|||Hatton|ND
 n357762890|West Union Church|47.7150|-97.7968|||Aneta|ND
-n5693594647|Family of God|47.9171|-97.0132|lutheran|327 5th Avenue Southeast|East Grand Forks|MN|56721
-n6441588737|Sacred Heart Catholic Church|47.9280|-97.0231|catholic||Grand Forks|MN
-n6463021142|Mendenhall Presbyterian Church|47.9348|-97.0273|presbyterian||Grand Forks|MN
+n5693594647|Family of God|47.9171|-97.0132|lutheran|327 5th Avenue Southeast|East Grand Forks|MN|56721|(218) 773-1433|https://lightsigns.org/
+n6441588737|Sacred Heart Catholic Church|47.9280|-97.0231|catholic|200 3rd St NW|Grand Forks|MN|56721|(218) 773-0877|http://www.sacredheartegf.net/
+n6463021142|Mendenhall Presbyterian Church|47.9348|-97.0273|presbyterian|528 10th St NW|Grand Forks|MN|56721|(218) 773-2469|http://www.mendenhallpresbyterian.org/
+o104036184626258|Living Faith Free Lutheran Church|47.9081|-97.6187|lutheran|400 E 4th St|Larimore|ND|58251|(701) 343-6292|https://www.youtube.com/@LivingFaithFreeLutheran
+o104508665419051|Our Savior's Lutheran Church|47.9060|-97.6272|lutheran|302 Booth Ave|Larimore|ND|58251|(701) 343-2861|https://www.oslclarimore.org/
+o106389821887855|Bygland Lutheran Church|47.9306|-97.0173|lutheran|24616 425th Ave SW|East Grand Forks|MN|56721|(218) 893-4243|http://www.byglandlutheran.org
+o10862983483328|St Jude's Catholic Church|47.7737|-97.1078|catholic|329 Broadway St|Thompson|ND|58278|(701) 599-2574|http://www.olphsj.org/
+o112416318806379|Hillsboro United Parish Church|47.4051|-97.0635||121 1st Ave NW|Hillsboro|ND|58045|(701) 636-5246
+o114283539557482|US Full Gospel Mission|47.9314|-97.0818|pentecostal|1301 Stanford Rd|Grand Forks|ND|58203|(701) 885-9193|http://www.usfgmgfndusa.org/
+o11729942154412|Wittenberg Lutheran Chapel|47.9244|-97.0736|lutheran|3120 5th Ave N|Grand Forks|ND|58203|(701) 772-3992|http://www.wittenbergchapel.com/
+o117370076298938|New Beginnings Christian Center|47.9174|-97.3703||200 Main St|Emerado|ND|58228|(701) 347-7112
+o128757089794452|Gran Lutheran Church|47.4810|-97.2583|lutheran|476 154th Ave NE|Mayville|ND|58257|(701) 786-2562|http://www.mayvillegranlutheran.org
+o129128081945790|Our Lady of Perpetual Help Catholic Church|47.6729|-97.1069|catholic|421 Sanborn St|Reynolds|ND|58275|(701) 847-3096|https://olphsj.org
+o133426526862079|United Lutheran Church|47.9189|-97.0306|lutheran|324 Chestnut St|Grand Forks|ND|58201|(701) 775-4279|http://www.unitedgf.org/
+o134653411655378|Valley Christian Church|47.8817|-97.0367|pentecostal|3920 Cherry St|Grand Forks|ND|58201|(701) 746-7327|http://www.vccaog.com/
+o141725641873639|Bible Baptist Church|47.9319|-97.1232|baptist|6367 Gateway Dr|Grand Forks|ND|58203|(701) 746-7516|http://www.bbcgf.org
+o148005026870161|Lutheran Rural Parish|47.9104|-97.6271|lutheran|716 Booth Ave|Larimore|ND|58251|(701) 343-2369|http://www.lutheranruralparish.com/
+o151065763358305|Legacy Reformed Baptist Church|47.9133|-97.0096|baptist|538 Rhinehart Dr SE|East Grand Forks|MN|56721|(701) 330-1723|https://www.LegacyRBC.org/
+o158256965538914|Cottonwood Community Church|47.9208|-97.0279|nondenom|308 S 5th St|Grand Forks|ND|58201|(701) 772-4126|http://www.cottonwoodcommunity.org/
+o160272764760121|Calvary Lutheran Church|47.9071|-97.0378|lutheran|1405 S 9th St|Grand Forks|ND|58201|(701) 772-4897|http://www.calvarygf.org/
+o161156656178790|Assembly of God Church|47.5164|-97.8357|pentecostal|302 Lincoln Ave N|Finley|ND|58230|(701) 524-1124|http://www.ag.org
+o161274983030572|First Presbyterian Church|47.8674|-97.0429|presbyterian|5555 S Washington St|Grand Forks|ND|58201|(701) 775-5545|http://www.churchontheedge.net/
+o162447830174561|St. Matthew's Lutheran Church|47.7743|-97.0989|lutheran|701 Broadway St|Thompson|ND|58278|(701) 599-2081|http://www.stmatthewslutheranchurch.org/
+o164713979653939|Church of Christ|47.9087|-97.0414|churchofchrist|1027 13th Ave S|Grand Forks|ND|58201|(701) 775-9408
+o16487677731462|Faith Presbyterian Church|47.9024|-97.0480|presbyterian|1726 S Washington St Ste 80|Grand Forks|ND|58201|(701) 732-0511|http://faithpresbyteriangf.org/
+o169730310383811|Gran Lutheran Church|47.4692|-97.2188|lutheran|15603 Co Hwy 13|Mayville|ND|58257|(701) 786-3202
+o173344756937646|St Mary's Catholic Church|47.9200|-97.0292|catholic|216 Belmont Rd|Grand Forks|ND|58201|(701) 775-9318|http://www.stmarysgfnd.com/
+o178771820707822|St. Augustine Anglican Church|47.9174|-97.3683|episcopal|201 Seebart St|Emerado|ND|58228|(210) 868-0118|https://staugustine-nd.com/
+o183432562068682|Finley Lutheran Church|47.5144|-97.8357|lutheran|102 Lincoln Ave N|Finley|ND|58230|(701) 524-2369
+o183790820821015|Immanuel Lutheran Church|47.9035|-97.0366|lutheran|1710 Cherry St|Grand Forks|ND|58201|(701) 775-7125|https://www.immanuelgf.org/
+o191222986449880|Iglesia Apostolica Cristiana|47.9186|-97.0286|pentecostal|321 Belmont Rd|Grand Forks|ND|58201|(956) 298-1224||||es
+o194157397333092|Trinity Free Lutheran Church|47.8864|-97.0311|lutheran|3426 Chestnut St|Grand Forks|ND|58201|(701) 772-1218|http://trinityfreelutheran.org/
+o194977539440326|Prairie Fire Church|47.9390|-97.0120||514 Gateway Dr NE|East Grand Forks|MN|56721||https://www.prairiefirechurch.com/
+o195013132174235|University Lutheran Church|47.9225|-97.0577|lutheran|2122 University Ave|Grand Forks|ND|58203|(701) 775-4745|https://app.easytithe.com/App/Giving/givetoulc
+o202568635334241|Reynolds Lutheran|47.6742|-97.1062|lutheran|503 6th Ave|Reynolds|ND|58275|(701) 847-2245
+o203150524876190|St Mark's Lutheran Church|47.8962|-97.0367|lutheran|715 24th Ave S|Grand Forks|ND|58201|(701) 772-4807|http://www.stmarksgf.org/
+o204430019526390|Sundahl Lutheran Church|47.6773|-97.9880|lutheran|304 3rd St S|Aneta|ND|58212|(701) 326-4177|http://sundahlchurch.blogspot.com
+o206008395212357|Harvest Baptist Church|47.4031|-97.0622|baptist|15 W Caledonia Ave|Hillsboro|ND|58045|(701) 430-1717|http://hbchillsboro.com/
+o207709090776283|Trinity Lutheran Church|47.6006|-97.8972|lutheran|205 McKinley St|Sharon|ND|58277|(701) 524-1949|https://www.abnamro.com
+o210245183860138|HOPE Church|47.9028|-97.0497||1601 17th Ave S|Grand Forks|ND|58201|(701) 772-1884|http://www.gfhope.org/
+o210483157686161|Faith Evangelical Free Church|47.8971|-97.0483||1400 24th Ave S|Grand Forks|ND|58201|(701) 772-3452|http://www.faithfree.com/
+o213841535123231|Ny Stavanger Church AFLC|47.6057|-97.1011||720 Neill St|Buxton|ND|58218|(701) 847-2133|http://www.buxtonnd.com
+o215214808920732|Faith Community Church|47.9107|-97.0513|nondenom|1106 S 17th St|Grand Forks|ND|58201|(701) 335-2442|http://www.faithcommunitygf.com/
+o21758413702716|Grand Forks Air Force Base Catholic Community|47.9554|-97.3730|catholic|1699 J St # 5820|Grand Forks Air Force Base|ND|58205|(701) 747-5673
+o21789153139394|Ebenezer Church|47.7332|-97.5712||220 N Doheny St|Northwood|ND|58267|(701) 587-6105|http://ebenezerflc.org/
+o217944738156230|The Light of The World - Grand Forks North Dakota|47.9015|-97.0445||1907 S Washington St|Grand Forks|ND|58201|(408) 726-8970|https://lldmgrandforks.com
+o219004696589399|St John Lutheran Church|47.6388|-97.4579|lutheran|420 7th St|Hatton|ND|58240|(701) 543-3226|http://www.hattonstjohn.com/
+o220507360093983|valley free lutheran church|47.4967|-97.3675|lutheran|807 Jahr Ave|Portland|ND|58274|(701) 788-2754|http://www.mayvilleportland.com/
+o220956689570008|Central Valley Parish|47.6040|-97.0998|lutheran|222 Pottle Ave|Buxton|ND|58218|(701) 847-2209|http://www.centralvalleyparish.com/
+o225785054640012|Calvary Community Church of God|47.9011|-97.0445|pentecostal|1917 S Washington St|Grand Forks|ND|58201|(701) 772-5108|http://biblelineministries.org/
+o232065609393887|Arthur United Methodist Church|47.1037|-97.2162|methodist|155 3rd Ave|Arthur|ND|58006|(701) 967-8559|http://www.arthurumc.org/
+o234268627753958|St. Paul's Episcopal Church|47.9211|-97.0276|episcopal|319 S 5th St|Grand Forks|ND|58201|(701) 775-7955|http://www.stpaulsgrandforks.org/
+o23526056844002|Living Word Family Church|47.9337|-97.1058||5200 Gateway Dr|Grand Forks|ND|58203|(701) 746-6111|http://www.lwfamilychurch.com/
+o23964294074411|Sharon Lutheran Church|47.9030|-97.0565|lutheran|1720 S 20th St|Grand Forks|ND|58201|(701) 772-3122|http://www.sharonlutheran.org/
+o242079403184986|New Life Foursquare Church|47.9186|-97.0330|pentecostal|321 Cottonwood St|Grand Forks|ND|58201|(701) 746-8154|http://newlifegf.org/
+o243195124005575|Calvary United Pentecostal Church|47.9134|-97.0415|pentecostal|813 S 11th St|Grand Forks|ND|58201|(701) 772-3147|http://www.gfapostolics.org/
+o247731198436544|Renew Church of the Nazarene - Larimore|47.9071|-97.6180|nazarene|501 E 3rd St|Larimore|ND|58251|(913) 938-2217|http://www.renew-naz.com/
+o252003509571180|Redeemer Lutheran Church|47.9277|-97.0555|lutheran|815 N 20th St|Grand Forks|ND|58203|(701) 772-0706
+o254249013737447|Freedom Church|47.9253|-97.0309||308 Demers Ave|Grand Forks|ND|58201|(701) 772-3117|http://hellofreedomchurch.com/
+o263807899652228|Zion United Methodist Church|47.8962|-97.0412|methodist|1001 24th Ave S|Grand Forks|ND|58201|(701) 772-1893|http://www.zion-umc.org/
+o263911940658713|Holy Family Catholic Church|47.9037|-97.0419|catholic|1018 18th Ave S|Grand Forks|ND|58201|(701) 746-1454|http://holyfamilygf.org/
+o264605670295798|St. Michael's Catholic Church|47.9267|-97.0395|catholic|524 5th Ave N|Grand Forks|ND|58203|(701) 772-2624|http://stmichaelschurchgf.com/
+o268823957046716|Augustana Lutheran Church|47.9252|-97.0369|lutheran|520 University Ave|Grand Forks|ND|58203|(701) 775-3187|http://www.augustanachurchgf.org/
+o269027964442200|Grace Baptist Church|47.8972|-97.0366|baptist|700 24th Ave S|Grand Forks|ND|58201|(701) 775-0648|http://www.gracebaptistgf.org/
+o276776558182694|East Walle Lutheran Church|47.7758|-97.1065|lutheran||Thompson|ND|||http://www.eastwalle.com/
+o277881185090999|Riverside Evangelical Free Church|47.4992|-97.3451||814 Main St W|Mayville|ND|58257|(701) 786-4181|http://www.riversideefc.com/sermons.htm
+o279555934186193|Salvation Empowerment Sanctuary|47.8903|-97.0584|pentecostal|2150 32nd Ave S|Grand Forks|ND|58201|(701) 885-1267
+o29031549375396|Northwood Evangelical Lutheran Church|47.7353|-97.5703|lutheran|307 2nd Ave|Northwood|ND|58267|(701) 587-5381|http://www.northwoodwashington.org/
+o32153842904837|Our Savior's Lutheran Church 'Elca|47.9240|-97.0488|lutheran|1515 5th Ave N|East Grand Forks|MN|58203|(218) 773-8449
+o36180064424267|St Stephen's Catholic Church|47.9048|-97.6283|catholic|311 W Front St|Larimore|ND|58251|(701) 343-2316|http://ss-cc.org/
+o36876649059308|Northwood Community Bible Church|47.7319|-97.5668|nondenom|404 N Main St|Northwood|ND|58267|(701) 587-5642|https://www.northwoodcommunitybiblechurch.com/
+o45281791520965|GO Church|47.8954|-97.0873||2587 S 42nd St|Grand Forks|ND|58201|(701) 213-9536|http://www.gospeloutreachnd.org/
+o5333798282675|St Agnes Catholic Church|47.1884|-97.2159|catholic|102 1st St E|Hunter|ND|58048|(701) 874-2226
+o57708839370105|Gospel Outreach Ministries|47.9185|-97.0285||321 Belmont Rd|Grand Forks|ND|58201|(701) 775-3567|http://gospeloutreachnd.org
+o61040228312139|Thrive Community Church|47.9035|-97.0472|nondenom|1720 S Washington St|Grand Forks|ND|58201|(701) 757-4747|http://www.seeyouatthrive.org/
+o6311994027827|St Andrew Lutheran Church|47.9969|-97.8659|lutheran|407 Baker Ave|Niagara|ND|58266|(701) 397-5713|http://www.standrewniagara.org/
+o66430262401503|Our Lady of Peace Catholic Church|47.4965|-97.3136|catholic|846 5th St SE|Mayville|ND|58257|(701) 788-3234|http://olpstagnes.org/
+o68675609171440|Bruflat Lutheran Church-The Elca|47.4981|-97.3772|lutheran|1023 Parke Ave|Portland|ND|58274|(701) 786-2931|http://www.portlandlutheranparish.com
+o73213899143870|Immanuel Lutheran Parsonage|47.6044|-97.0996|lutheran|613 Ives St|Buxton|ND|58218|(701) 847-2210
+o73461209650842|Emerado Presbyterian Church|47.9170|-97.3705|presbyterian|208 Main St|Emerado|ND|58228|(701) 594-8568
+o80569688346607|Aurdal Lutheran Church|47.5034|-97.3748|lutheran|300 Broadway Ave|Portland|ND|58274|(701) 788-3618|http://aurdallutheran.com/
+o82720597736750|St Thomas Aquinas Newman Center|47.9239|-97.0705|catholic|410 Cambridge St|Grand Forks|ND|58203|(701) 402-3806|http://www.undcatholic.org
+o87298882025485|Grand Forks Seventh-day Adventist Church|47.8855|-97.0363|adventist|3610 Cherry St|Grand Forks|ND|58201|(701) 775-5936|https://www.adventistdirectory.org
+o90162147587852|Harvest Baptist Church|47.9046|-97.6159|baptist|701 E Front St|Larimore|ND|58251|(701) 343-2122|https://www.larimorehbc.org/
+o98252901119708|Christ the King Free Lutheran Church|47.9451|-97.0235|lutheran|1913 3rd Ave NW|East Grand Forks|MN|56721|(218) 773-2357|https://www.christthekingaflc.org
 w1301271243|Aneta Community Church|47.6782|-97.9879|nondenom|204 3rd Street South|Aneta|ND|58212
 w1301281757|Sacred Heart Church|47.6818|-97.9855|catholic|307 1st Street|Aneta|ND|58212
 w242751764|Stordahl Church|47.2826|-97.3472|||Galesburg|ND
-w287077937|St. Rose of Lima|47.3982|-97.0563|catholic||Hillsboro|ND
-w287078239|Our Savior's Lutheran Church|47.4039|-97.0577|lutheran|204 East Caledonia Avenue|Hillsboro|ND|58045
-w287141217|St. John Lutheran Church|47.4055|-97.0644|lutheran|204 2nd Avenue Northwest|Hillsboro|ND|58045
-w287634447|Ebenezer Lutheran Brethren|47.5012|-97.3231|lutheran|3rd Avenue Northeast|Mayville|ND|58257
-w287634448|First American Lutheran|47.5030|-97.3242|lutheran|3rd Avenue Northeast|Mayville|ND|58257
-w287634450|Mayville Lutheran Church|47.5006|-97.3223|lutheran|3rd Avenue Southeast|Mayville|ND|58257
+w287077937|St. Rose of Lima|47.3982|-97.0563|catholic|503 3rd St SE|Hillsboro|ND|58045|(701) 636-4541|https://strosehillsboro.com
+w287078239|Our Savior's Lutheran Church|47.4039|-97.0577|lutheran|204 East Caledonia Avenue|Hillsboro|ND|58045|(701) 636-5701|http://www.oslchillsboro.com/
+w287141217|St. John Lutheran Church|47.4055|-97.0644|lutheran|204 2nd Avenue Northwest|Hillsboro|ND|58045|(701) 636-4692|https://stjohnhillsboro.wordpress.com/
+w287634447|Ebenezer Lutheran Brethren|47.5012|-97.3231|lutheran|3rd Avenue Northeast|Mayville|ND|58257|(701) 788-2251|https://ebenezerlbc.com/
+w287634448|First American Lutheran|47.5030|-97.3242|lutheran|3rd Avenue Northeast|Mayville|ND|58257|(701) 788-2096|http://www.christforus.org
+w287634450|Mayville Lutheran Church|47.5006|-97.3223|lutheran|3rd Avenue Southeast|Mayville|ND|58257|(701) 786-3202|http://www.mayvillegranlutheranchurch.com/
 w374995155|Wesley United Methodist Church|47.9237|-97.0504|methodist||Grand Forks|ND
 w498682535|Sheyenne Valley Church|47.4857|-97.9646|||Finley|ND
 w498708522|Beaver Creek Church|47.6153|-97.6756|||Finley|ND
 w503644830|Highland Church|47.5483|-97.0061|||Buxton|ND
 w504118907|Ostervold Church|47.5588|-97.8149|||Finley|ND
-w607747363|Cornerstone Baptist Church|47.8976|-97.0798|baptist||Grand Forks|ND
-w627605652|Bethel Lutheran Church|47.9043|-97.0517|lutheran|1616 South 17th Street|Grand Forks|ND|58201
+w607747363|Cornerstone Baptist Church|47.8976|-97.0798|baptist|2297 S 36th St|Grand Forks|ND|58201|(701) 746-5551|http://www.ndcornerstonebaptist.com/
+w627605652|Bethel Lutheran Church|47.9043|-97.0517|lutheran|1616 South 17th Street|Grand Forks|ND|58201|(701) 772-5790|https://secure.myvanco.com/L-ZEXF/home
 w682165165|Ness Church|47.4209|-97.9958|||Cooperstown|ND
 w683773937|Redeeming Love Community Church|47.9125|-97.0097|nondenom||Grand Forks|MN
-w687426176|River Heights Lutheran Church|47.9488|-97.0333|lutheran||Grand Forks|MN
-w687580464|First Lutheran Church|47.9293|-97.0221|lutheran||East Grand Forks|MN
-w688647314|Our Savior's Lutheran Church|47.9408|-97.0270|lutheran||Grand Forks|MN
-w744137931|Prairie Rose Chapel|47.9511|-97.3779|||Emerado|ND
+w687426176|River Heights Lutheran Church|47.9488|-97.0333|lutheran|2214 10th Ave NW|Grand Forks|MN|56721|(218) 773-1744|http://riverheightslutheranchurch.com/
+w687580464|First Lutheran Church|47.9293|-97.0221|lutheran|203 5th Ave NW|East Grand Forks|MN|56721|(218) 773-0181|http://www.flcpittsburgh.org
+w688647314|Our Savior's Lutheran Church|47.9408|-97.0270|lutheran|1515 5th Ave NW|Grand Forks|MN|56721|(218) 773-8449|http://www.oslcegf.org/
+w744137931|Prairie Rose Chapel|47.9511|-97.3779||345 Tuskegee Airmen Blvd|Emerado|ND|58205|(701) 747-5673|http://www.grandforks.af.mil/
 w951248757|Ascension Church|47.9324|-97.3658|||Emerado|ND

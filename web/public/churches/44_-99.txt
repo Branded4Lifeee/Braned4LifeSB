@@ -1,6 +1,6 @@
 n13808866066|Redeemer Evangelical Lutheran Church|44.8973|-98.1046|lutheran||Doland|SD
 n357081087|Bethel Church|44.5300|-98.2551|||Huron|SD
-n357081089|Bethel Church|44.5666|-98.0590|||Huron|SD
+n357081089|Bethel Church|44.5666|-98.0590||19453 408th Ave|Huron|SD|57386|(605) 352-7424|http://www.bethelmbchurch.org/
 n357081108|Bethlehem Church|44.1844|-98.1501|||Huron|SD
 n357081115|Beulah Church|44.6054|-98.8068|||Miller|SD
 n357081118|Bible Church|44.3413|-98.2075|nondenom||Huron|SD
@@ -8,7 +8,7 @@ n357081471|Carlton Community Church|44.7658|-98.9340|nondenom||Miller|SD
 n357082273|Emmanuel Church|44.7041|-98.1201|||Huron|SD
 n357083721|Hutterthal Church|44.6311|-98.0884|||Huron|SD
 n357085626|Pearl Church|44.2005|-98.0543|||Huron|SD
-n357085848|Pleasant Valley Church|44.2622|-98.9826|||Miller|SD
+n357085848|Pleasant Valley Church|44.2622|-98.9826||21562 360th Ave|Miller|SD|57362|(605) 853-3925|https://pvcmiller.org/
 n357086779|Saint Johns Church|44.7210|-98.6469|||Tulare|SD
 n357086934|Saint Michael Church|44.7678|-98.9884|||Miller|SD
 n357088093|Sunbeam Church|44.6786|-98.8659|||Miller|SD
@@ -22,21 +22,74 @@ n357097860|Spring Valley Colony Church|44.0361|-98.8862|||Gann Valley|SD
 n357098442|Wheaton Church|44.7655|-98.7876|||Redfield|SD
 n357098872|Harmony Church|44.1233|-98.7518|||Wessington Springs|SD
 n357098913|Templeton Church|44.0658|-98.7084|||Wessington Springs|SD
-n357100894|United Church of Christ|44.0828|-98.5745|ucc||Wessington Springs|SD
+n357100894|United Church of Christ|44.0828|-98.5745|ucc|310 College Ave N|Wessington Springs|SD|57382|(605) 539-9467|http://www.ucc.org
 n357100896|Zion Lutheran Church|44.0833|-98.5690|lutheran||Wessington Springs|SD
-n357100898|United Methodist Church|44.0797|-98.5726|methodist||Wessington Springs|SD
+n357100898|United Methodist Church|44.0797|-98.5726|methodist|110 Main St W # 199|Wessington Springs|SD|57382|(605) 539-1006|http://www.umc.org
 n357100901|Free Methodist Church|44.0849|-98.5738|methodist||Wessington Springs|SD
-n357100903|Our Savior's Lutheran Church|44.0814|-98.5618|lutheran|210 Dunham Avenue North|Wessington Springs|SD|57382
-n357100906|Saint Joseph's Catholic Church|44.0842|-98.5690|catholic||Wessington Springs|SD
-n357100908|Immanuel Baptist Church|44.0823|-98.5713|baptist||Wessington Springs|SD
-n7195709269|Spirit of Faith Lutheran-Methodist Church|44.0543|-98.2731|methodist||Woonsocket|SD
+n357100903|Our Savior's Lutheran Church|44.0814|-98.5618|lutheran|210 Dunham Avenue North|Wessington Springs|SD|57382|(605) 539-9632|http://www.oursaviorsws.org/
+n357100906|Saint Joseph's Catholic Church|44.0842|-98.5690|catholic|507 Barrett Ave N|Wessington Springs|SD|57382|(605) 796-4666|http://www.ctlon.org/
+n357100908|Immanuel Baptist Church|44.0823|-98.5713|baptist|401 Dakota Ave N|Wessington Springs|SD|57382|(605) 539-1240|https://www.springsbaptist.org/
+n7195709269|Spirit of Faith Lutheran-Methodist Church|44.0543|-98.2731|methodist|206 W 7th St|Woonsocket|SD|57385|(605) 796-4664|http://sofwoonsocket.com/
 n9930225416|Mt Calvary Lutheran Church|44.3588|-98.2136|lutheran||Huron|SD
+o10277822674209|Seventh Day Adventist Church|44.7375|-98.8252|adventist|18298 368th Ave|Tulare|SD|57476|(605) 472-1837|http://www.adventist.org
+o10758072725154|Freedom Church Assemblies of God|44.8772|-98.5181|pentecostal|525 N Main St|Redfield|SD|57469|(605) 350-6688|https://www.freedomchurch.online/
+o109539325847134|Calvary Baptist Church|44.3412|-98.2075|baptist|350 21st St SE|Huron|SD|57350|(605) 352-0799|http://calvarybaptistsd.com/
+o113775331308264|Pastorate of the Transfiguration|44.5193|-98.9800|catholic|709 E 4th St|Miller|SD|57362|(605) 853-2735|http://www.stannmiller.com/
+o130642266336648|Holy Trinity Catholic Parish|44.3423|-98.2212|catholic|425 21st St SW|Huron|SD|57350|(605) 352-2203|http://www.holytrinityhuron.org/
+o146893634071925|Grace Episcopal Church|44.3475|-98.2210|episcopal|1617 McClellan Dr|Huron|SD|57350|(605) 352-3096|http://www.grace-episcopal-huron.org/
+o149877758324512|Redfield Methodist Church|44.8678|-98.5205|methodist|1326 W 1st St|Redfield|SD|57469|(605) 472-0770
+o152985387044099|Bethany Lutheran Church|44.0541|-98.2729|lutheran|202 W 7th St|Woonsocket|SD|57385|(605) 796-4429
+o154102914867169|Hitchcock Methodist Church|44.6332|-98.4107|methodist||Hitchcock|SD|57348|(605) 266-2135
+o159926685085968|Huron Open Bible Church|44.3568|-98.2078|nondenom|855 Utah Ave SE|Huron|SD|57350|(605) 352-1827|http://huronobc.org/
+o160216093770328|The Sanctuary United Pentecostal Church|44.3579|-98.2194|pentecostal|290 7th St SW|Huron|SD|57350|(605) 956-7078|http://Sanctuaryofhuron.com/
+o169474781165986|James River Church|44.3610|-98.2149||17 5th St SW|Huron|SD|57350|(605) 352-9590|http://jamesriverchurch.com/
+o169662137095271|Iglesia Nueva Jerusalem|44.3700|-98.2123|pentecostal|110 4th St NE|Huron|SD|57350||https://m.youtube.com/channel/UCFv-wnrL0FOOlJKHHk9cgKA|||es
+o172930517870987|Our Savior's Lutheran Church|44.3425|-98.2189|lutheran|2040 Ohio Ave SW|Huron|SD|57350|(605) 352-2614|http://www.oslhuron.org/
+o190667966526318|Living Hope Alliance Church|44.3455|-98.2049||1779 Frank Ave SE|Huron|SD|57350|(605) 352-9676|http://www.livinghopehuron.com/
+o191089674813803|Grace Episcopal Church (Huron, South Dakota)|44.3619|-98.2128|episcopal||Huron|SD|||http://en.wikipedia.org/wiki/index.html
+o197586044516738|Riverview United Methodist Church|44.3476|-98.2030|methodist|1640 Simmons Ave SE|Huron|SD|57350|(605) 352-6227|https://www.huronriverviewumc.org/
+o207684250043459|St John's Lutheran Church|44.4140|-98.4753|lutheran|241 Commercial Ave NW|Wolsey|SD|57384|(605) 883-4972
+o210473217888755|Messiah Lutheran Church|44.8806|-98.5166|lutheran|225 E 1st St|Redfield|SD|57469|(605) 472-0730|http://lutheran-churches.cmac.ws
+o212785554967806|Huron First Assembly Of God|44.3558|-98.2337|pentecostal|920 Lincoln Ave SW|Huron|SD|57350|(605) 352-4896
+o213652539291053|First Congregational UCC|44.8759|-98.5158|ucc|125 E 7th Ave|Redfield|SD|57469|(605) 472-1590|https://uccredfield.com/
+o213808920957114|United Methodist Church|44.5222|-98.9815|methodist|610 E 4th Ave|Miller|SD|57362|(605) 853-3656|https://millermethodistchurch.weebly.com
+o214914178491345|Freedom Church|44.5188|-98.9713||1123 E 3rd St|Miller|SD|57362|(605) 626-1015|https://www.freedomchurch.online/
+o216785960524022|First Presbyterian Church|44.4514|-98.6985|presbyterian|135 Harmon St E|Wessington|SD|57381|(605) 458-2304|http://www.pcusa.org
+o221413008852937|Wisconsin Avenue Church of Christ|44.3488|-98.2156|churchofchrist|1508 Wisconsin Ave SW|Huron|SD|57350|(605) 352-6848|http://huronchurch.com/
+o228798189551903|Tabernacle of Praise Huron SD United Pentecostal Church|44.3414|-98.2277|pentecostal|800 21st St SW|Huron|SD|57350|(605) 554-0369
+o230062380015405|Pastorate of the Transfiguration-St Bernard|44.8771|-98.5142|catholic|217 E 6th Ave|Redfield|SD|57469|(605) 472-1482
+o236966966446976|First Baptist Church|44.5254|-98.9884|baptist|902 N Broadway|Miller|SD|57362|(605) 853-3989|http://www.firstb.org
+o23756560206382|Church of the Nazarene|44.5249|-98.9903|nazarene|215 W 9th St|Miller|SD|57362|(605) 853-3444|http://www.nazarene.org
+o239022871368611|Calvary Bible Church|44.8965|-98.1050|nondenom|310 SD-37|Doland|SD|57436|(605) 635-6909
+o242685436680333|United Parish of Alpena|44.1805|-98.3680||628 4th St S|Alpena|SD|57312
+o242731010484551|Restoration Church Office Location|44.3633|-98.2136||33 3rd St SE Ste 202|Huron|SD|57350|(605) 461-0734|http://www.restorationchurchfamily.com/
+o243328636118127|Huron Church of Nazarene|44.3376|-98.2164|nazarene|2347 Wisconsin Ave SW|Huron|SD|57350|(605) 352-8111|http://www.nazarene.org
+o255629469010809|First Congregational Church Huron SD|44.3606|-98.2152|ucc|505 California Ave SW|Huron|SD|57350|(605) 352-5251|http://www.ucc.org
+o256122092889734|First Baptist Church of Wolsey SD|44.4078|-98.4716|baptist|425 Catalpa Ave SE|Wolsey|SD|57384|(605) 883-4613
+o26038450315528|First Presbyterian Church|44.3605|-98.2139|presbyterian|510 Dakota Ave S|Huron|SD|57350|(605) 352-8789|http://www.fpchuron.com/
+o26893980410797|American Lutheran Church|44.3623|-98.2111|lutheran|155 4th St SE|Huron|SD|57350|(605) 352-8514|http://alc-huron.org/
+o271143151198966|Frankfort United Methodist Church|44.8776|-98.3056|methodist|409 Jefferson Ave|Frankfort|SD|57440|(605) 635-6308|http://www.umc.org
+o27182595821674|Presbyterian Church|44.4068|-98.4739|presbyterian|521 Maple Ave|Wolsey|SD|57384|(605) 883-4477|http://www.pcusa.org/
+o28049612297971|New Beginnings Worship Center|44.5186|-98.9711||1123 E 3rd St|Miller|SD|57362|(605) 853-2558|https://www.sdag.org
+o35151371588901|Bethesda Church|44.3487|-98.2044||1530 Frank Ave SE|Huron|SD|57350|(605) 353-1403|http://www.bethesdahuron.com/
+o4202757661237|Tulare United Church|44.7373|-98.5077||205 Ohio St|Tulare|SD|57476|(605) 596-4156|http://www.tulareunitedchurch.com
+o5263223173221|First Presbyterian Church|44.5191|-98.9906|presbyterian|321 W 1st Ave|Miller|SD|57362|(605) 853-3386|https://www.youtube.com/@FPCMiller/streams
+o55243549210964|Hope Lutheran Church|44.3475|-98.2049|lutheran|1667 Frank Ave SE|Huron|SD|57350|(605) 554-1002|https://hopelutheranhuron.org/
+o62270386526644|Wesleyan Church|44.3488|-98.2062|methodist|478 15th St SE|Huron|SD|57350|(605) 352-3210
+o62873876284893|First Baptist Church|44.3500|-98.2205|baptist|1420 McClellan Dr|Huron|SD|57350|(605) 352-8862|http://www.firstbaptisthuron.org/
+o65033439817650|Bonilla Presbyterian Church|44.5818|-98.4991|presbyterian|19358 Peterson Ave|Hitchcock|SD|57348|(605) 266-2838
+o66989256258271|Trinity Lutheran Church|44.5232|-98.9874|lutheran|707 E 1st Ave|Miller|SD|57362|(605) 853-2446|http://www.trinitylutheranchurch.com
+o68002202285378|Prairie Bible Church|44.6314|-98.0885|nondenom|40655 SD Hwy 28|Carpenter|SD|57322|(605) 352-1946|https://www.prairiebiblechurch.org
+o71988674880839|Redfield Wesleyan Church|44.8642|-98.5208|methodist|38519 174th St|Redfield|SD|57469|(605) 302-1001|http://www.redfieldwesleyan.church/
+o75737445876708|Huron Christian Church|44.3466|-98.2051|adventist|1667 Frank Ave SE|Huron|SD|57350|(605) 352-4815|http://huronchristianchurch.com
+o81178839624165|St Lawrence Community Church|44.5171|-98.9505|nondenom|815 3rd St NW|St Lawrence|SD|57373|(605) 853-3753|http://www.stlawcommchurch.com
+o89384341208166|Our Saviour's Lutheran Church|44.8654|-98.5172|lutheran|1514 E 1st St|Redfield|SD|57469|(605) 472-2640|https://www.oslredfieldsd.com/
 w1311844423|Rose Hill Church|44.2982|-98.7722|||Wessington|SD
-w1360203439|Mount Olivet Church|44.3594|-98.2338|||Huron|SD
-w1360203450|First Karen Baptist Union Church|44.3558|-98.2337|baptist||Huron|SD
-w1360203452|Huron Baptist Church|44.3558|-98.2354|baptist||Huron|SD
-w1372713240|Zion Lutheran Church|44.0766|-98.5677|lutheran||Wessington Springs|SD
+w1360203439|Mount Olivet Church|44.3594|-98.2338||638 Lincoln Ave SW|Huron|SD|57350|(605) 352-2293|https://www.mtolivetchurchhuron.com/
+w1360203450|First Karen Baptist Union Church|44.3558|-98.2337|baptist|920 Lincoln Ave SW|Huron|SD|57350
+w1360203452|Huron Baptist Church|44.3558|-98.2354|baptist|955 Lincoln Ave SW|Huron|SD|57350|(605) 352-5310
+w1372713240|Zion Lutheran Church|44.0766|-98.5677|lutheran|312 Barrett Ave S|Wessington Springs|SD|57382|(605) 539-1297
 w1482700969|Church|44.8759|-98.5156|||Redfield|SD
 w191736905|St. Mary's Church|44.8967|-98.7283|||Redfield|SD
-w538408359|Huron First United Methodist Church|44.3354|-98.2123|methodist||Huron|SD
+w538408359|Huron First United Methodist Church|44.3354|-98.2123|methodist|2660 Dakota Ave S|Huron|SD|57350|(605) 352-8604|http://www.faithalivehuron.org/
 w770894001|Saint Wilfrid Parish|44.0556|-98.2792|catholic||Woonsocket|SD

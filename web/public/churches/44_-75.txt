@@ -1,63 +1,134 @@
 n335019093|North Country Community Church|44.6695|-74.9714|nondenom||Potsdam|NY
 n357553852|Church of Our Lady of Fatima|44.9187|-74.3682|||Constable|NY
-n357553856|Church of the Ascension|44.3451|-74.3246|||Lake Clear|NY
-n357565091|Holy Ghost Parish Center|44.2182|-74.4563|catholic||Tupper Lake|NY
+n357553856|Church of the Ascension|44.3451|-74.3246||80 County Route 46|Lake Clear|NY|12983|(828) 707-3218|http://saranacascension.org/
+n357565091|Holy Ghost Parish Center|44.2182|-74.4563|catholic|40 Marion St|Tupper Lake|NY|12986|(518) 359-3405|https://holy-ghost-academy.hub.biz
 n357565167|Holy Name Church|44.3028|-74.4835|||Tupper Lake|NY
-n357568455|Lake Clear Church|44.3626|-74.2465|||Lake Clear|NY
+n357568455|Lake Clear Church|44.3626|-74.2465|presbyterian|6193 NY-30|Lake Clear|NY|12945
 n357576925|Pilgrim Holiness Church|44.4487|-74.0865|pentecostal||Bloomingdale|NY
-n357585141|Saint Johns Church|44.3623|-74.2529|||Lake Clear|NY
+n357585141|Saint Johns Church|44.3623|-74.2529||6148 State Route 30|Lake Clear|NY|12945|(518) 891-2286|http://www.stbernards.church
 n357585425|Saint Josephs Church|44.7334|-74.1727|||Malone|NY
 n357586345|Saint Marys Church|44.7403|-74.2910|||Malone|NY
 n357587900|Sand Hill Church|44.7659|-74.5710|||Moira|NY
 n357597129|White Church|44.8448|-74.1813|||Malone|NY
-n357603755|Louisville Landing Church|44.9384|-74.9594|||Massena|NY
-n357604232|Saint Patrick Church|44.5542|-74.9327|||Colton|NY
-n357640121|Episcopal Church of Saint Luke the Beloved Physician|44.3273|-74.1293|episcopal||Saranac Lake|NY
-n357640126|Saint Bernard Roman Catholic Church|44.3253|-74.1292|catholic||Saranac Lake|NY
-n357641617|Emmanuel Congregational Church|44.9302|-74.8946|ucc||Massena|NY
-n357641633|Advent Christian Church|44.9358|-74.8942|||Massena|NY
+n357603755|Louisville Landing Church|44.9384|-74.9594||3 Martin St|Massena|NY|13662
+n357604232|Saint Patrick Church|44.5542|-74.9327|catholic||Colton|NY||(315) 262-2871|http://stmarystpatrick.net/
+n357640121|Episcopal Church of Saint Luke the Beloved Physician|44.3273|-74.1293|episcopal|136 Main St|Saranac Lake|NY|12983|(518) 891-3605|https://stlukesadk.org/
+n357640126|Saint Bernard Roman Catholic Church|44.3253|-74.1292|catholic|27 St Bernard St|Saranac Lake|NY|12983|(518) 891-4616|http://www.stbernards.church/
+n357641617|Emmanuel Congregational Church|44.9302|-74.8946|ucc|39 W Orvis St|Massena|NY|13662|(315) 769-8523|http://www.uccmassena.org
+n357641633|Advent Christian Church|44.9358|-74.8942||41 N Main St|Massena|NY|13662|(315) 769-6697|https://www.nccbellingham.com
 n357641642|Saint Joseph Roman Catholic Church|44.9322|-74.8735|catholic||Massena|NY
-n357641646|Saint Mary's And Saint Joseph's Church|44.9378|-74.8897|||Massena|NY
+n357641646|Saint Mary's And Saint Joseph's Church|44.9378|-74.8897|catholic|105 Cornell Ave|Massena|NY|13662|(315) 764-0239|http://massenacatholics.com
 n357641649|Pine Grove Chapel|44.9403|-74.8914|||Massena|NY
 n357641666|Massena Baptist Church|44.9267|-74.9081|baptist||Massena|NY
-n357642266|First Congregational Church|44.8489|-74.2872|ucc||Malone|NY
-n357642270|Saint Mark's Episcopal Church|44.8503|-74.2906|episcopal||Malone|NY
-n357642273|Centenary United Methodist Church|44.8492|-74.2958|methodist||Malone|NY
-n357642274|Notre Dame Church|44.8500|-74.2869|||Malone|NY
+n357642266|First Congregational Church|44.8489|-74.2872|ucc|2 Clay St|Malone|NY|12953|(518) 483-3950|http://www.malonefirstcongregationalchurch.com/
+n357642270|Saint Mark's Episcopal Church|44.8503|-74.2906|episcopal|34 Elm St|Malone|NY|12953|(518) 521-3303
+n357642273|Centenary United Methodist Church|44.8492|-74.2958|methodist|345 W Main St|Malone|NY|12953|(518) 483-4980
+n357642274|Notre Dame Church|44.8500|-74.2869|catholic|11 Church St|Malone|NY|12953|(518) 483-4074|http://malonecatholic.com
 n357642277|Saint Joseph's Roman Catholic Church|44.8483|-74.2994|catholic||Malone|NY
 n357642293|Saint John De Bosco Roman Catholic Church|44.8533|-74.2978|catholic||Malone|NY
-n357649377|Saint Philip's Episcopal Church|44.7483|-74.9931|episcopal||Norwood|NY
-n357649380|Saint Andrew's Roman Catholic Church|44.7494|-74.9953|catholic||Norwood|NY
-n357649525|Saint Patrick's Roman Catholic Church|44.9259|-74.0814|catholic||Chateaugay|NY
+n357649377|Saint Philip's Episcopal Church|44.7483|-74.9931|episcopal|42 S Main St|Norwood|NY|13668|(315) 353-8833|http://www.stphilipsdurham.org
+n357649380|Saint Andrew's Roman Catholic Church|44.7494|-74.9953|catholic|4 Park Ave|Norwood|NY|13668|(315) 384-4242|http://www.covraymond.rcdony.org/
+n357649525|Saint Patrick's Roman Catholic Church|44.9259|-74.0814|catholic|132 W Main St|Chateaugay|NY|12920|(518) 497-6673|http://www.churchfinder.com/churches/ny/chateaugay/st-patrick
 n357649531|First Methodist Church of Chateaugay|44.9251|-74.0784|methodist||Chateaugay|NY
 n357649534|First Presbyterian Church|44.9264|-74.0758|presbyterian||Chateaugay|NY
-n366078770|Knapps Station Community Church|44.7695|-74.9349|nondenom||Norwood|NY
+n366078770|Knapps Station Community Church|44.7695|-74.9349|nondenom|3035 Co Rd 47|Norwood|NY|13668|(315) 353-5093|http://www.knappsstation.org
 n390667712|Neighborhood Church and Meeting House|44.7133|-74.9869|||Potsdam|NY
-n427677176|New Testament Church|44.9252|-74.9117|||Massena|NY
-n518273331|Norfolk Weslyan Church|44.8012|-74.9910|||Norfolk|NY
-n8780303060|Tupper Lake Christian Center|44.2425|-74.4818||102 Main Street|Tupper Lake|NY|12986
-w1027245939|First Presbyterian Church|44.3259|-74.1287|presbyterian||Saranac Lake|NY
-w112435423|St. Mary's Church|44.6730|-74.9783|catholic||Potsdam|NY
+n427677176|New Testament Church|44.9252|-74.9117||265 Andrews St|Massena|NY|13662|(315) 769-9951|http://www.ntcmassena.com/
+n518273331|Norfolk Weslyan Church|44.8012|-74.9910|methodist|33 W Main St|Norfolk|NY|13667|(315) 384-6112|https://norfolkwesleyanchurch.weebly.com/
+n8780303060|Tupper Lake Christian Center|44.2425|-74.4818||102 Main Street|Tupper Lake|NY|12986|(518) 359-7889
+o10579788084658|Burke Methodist Church|44.9047|-74.1697|methodist|1027 W Main St|Burke|NY|12917|(518) 483-1407|http://umc.org
+o113518317505631|St Augustine's Church|44.8418|-74.3997||2472 State Route 11|North Bangor|NY|12966|(518) 483-6674|http://www.stmarysbrushton.org
+o116181927186994|Holy Cross • St Mary’s • St Ann’s • St Augustine’s|44.8326|-74.5065||1347 Washington St|Brushton|NY|12916|(518) 529-7433|http://www.HCSMSASA.org/
+o123578948506571|Pilgrim Holiness Church|44.9228|-74.9660|pentecostal|14847 NY-37|Massena|NY|13662|(315) 769-2129|http://pilgrimholinesschurch.org/massena.htm
+o126793238266193|First United Methodist Church|44.7997|-74.9875|methodist|9 W Main St|Norfolk|NY|13667|(315) 384-4572
+o126887590430394|Shiloh Baptist Church|44.8378|-74.2973|baptist|217 Webster St|Malone|NY|12953|(518) 483-0404
+o130238783248940|City On A Hill Christian|44.8460|-74.2969||60 Webster St|Malone|NY|12953|(518) 481-5007
+o14006567900842|Mohawk Nation Longhouse|44.9796|-74.7074||211 NY-37|Hogansburg|NY|13655
+o144855635854424|First Baptist Church of Malone|44.8477|-74.2971|baptist|48 Harrison Pl #4TREET|Malone|NY|12953|(518) 483-0585|http://www.abc-usa.org
+o144949583142706|Brushton United Methodist Church|44.8303|-74.5147|methodist|3 Pearl St|Brushton|NY|12916|(518) 529-7533
+o145576062804888|Fatima Centre|44.9914|-74.3068||17000 State Route 30|Constable|NY|12926|(518) 483-7626|http://www.fatima.org
+o150537360226338|West Bangor Seventh-day Adventist Church|44.8060|-74.4288|adventist|2213 State Route 11B|North Bangor|NY|12966|(518) 483-1284
+o153599446689425|Saint Paul's Church Bloomingdale New York|44.4043|-74.0847||1640 State Route 3|Bloomingdale|NY|12913|(518) 891-0144
+o154373305532656|Duane Methodist Episcopal Church|44.6644|-74.2811|methodist||Duane Center|NY
+o159453556638027|United Methodist Church|44.8051|-74.7746|methodist|2 S Church St|Brasher|NY|13613|(315) 389-5217|http://www.umc.org/
+o162076066100916|Brandon Center Wesleyan Church|44.7738|-74.4122|methodist|121 Townhouse Rd|Brandon|NY|12966|(518) 353-1530
+o162503318989186|First Baptist Church|44.6728|-74.9818|baptist|24 Leroy St|Potsdam|NY|13676|(315) 265-5464|http://fbcpotsdam.org
+o164454131322391|New Beginnings Church|44.8488|-74.3070||227 W Main St|Malone|NY|12953|(518) 481-8515
+o166568708880600|New Life Christian Fellowship|44.8038|-74.9816||30 N Main St|Norfolk|NY|13667|(315) 384-2020|http://newlifecf.org/
+o176142178745298|Adirondack Alliance Church|44.3264|-74.1404||72 Canaras Ave|Saranac Lake|NY|12983|(518) 891-1383|http://adkalliance.org/
+o189563154192029|St Francis of Assisi Church|44.9299|-74.2928|catholic|5 Poplar St|Constable|NY|12926|(518) 483-0486|http://ccfcatholics.com/
+o193644133778469|Colton Wesleyan Chruch|44.5547|-74.9413|methodist|4852 State Highway 56|Colton|NY|13625|(315) 262-2618|http://coltonwesleyan.org
+o194218886961098|New Covenant Church|44.8654|-74.3200||5360 State Route 37|Malone|NY|12953|(518) 483-4722|http://www.nccmalone.com/
+o198232455210773|St. Andre's Outreach Center|44.8509|-74.2844|catholic|12 Homestead Park|Malone|NY|12953|(518) 483-1300|http://www.standres.org/
+o198754882114149|United Methodist Church|44.7516|-74.9960|methodist|10 Prospect St|Norwood|NY|13668|(315) 353-8893|http://www.umc.org
+o205385177668569|Calvary Apostolic Church|44.9382|-74.9592|pentecostal|3 Martin Rd|Louisville|NY|13662|(315) 816-8795|https://upci.org/oneness-pentecostalism/
+o205494843465987|Saranac Lake Church|44.3257|-74.1307||44 St Bernard St|Saranac Lake|NY|12983|(518) 891-6130|https://saranaclakeny.adventistchurch.org/
+o206729963622775|Colton Community Church|44.9744|-74.6635|nondenom|11 Church Street|Hogansburg|NY|13625|(315) 261-4288|https://worship-ccc.com/
+o207243221771117|Chapel Island|44.2332|-74.4657|||Tupper Lake|NY|||http://www.chapelisland.org/
+o212740154714218|Norwood Free Methodist Church|44.7386|-74.9895|methodist|12 Dry Bridge Rd|Norwood|NY|13668|(315) 353-2831|https://www.norwoodfmc.com
+o216079541809201|Mountain View Community Protestant Church|44.7019|-74.1391||7 Church Rd|Owls Head|NY|12969
+o219492045309513|Free Methodist Church|44.6724|-74.5532|methodist|1491 NY-458|St Regis Falls|NY|12980|(518) 856-9242|https://www.stregisfallsffmc.com/
+o22484086177463|Northside Community Church|44.9358|-74.8942|nondenom|41 N Main St|Massena|NY|13662|(315) 769-6697
+o226291681843659|Owls Head United Methodist Church|44.7341|-74.1719|methodist|7 Ragged Lk Rd|Bellmont|NY|12969
+o228904361448254|Sandhill Community Church|44.7659|-74.5710|nondenom|1471 County Route 5|Dickinson|NY|12916|(518) 353-1530
+o230943112506836|St. John's Episcopal Church|44.4404|-74.2469|episcopal|Easy St|Paul Smiths|NY|12970
+o23663359456585|St George's Church|44.9004|-74.1690|episcopal|1019 W Main St|Burke|NY|12917|(518) 497-6673|http://www.stgeorges.mb.ca
+o238775448739674|North Country Lutherans|44.3260|-74.1289|lutheran|136 Main St|Saranac Lake|NY|12983|(518) 354-9999|http://www.northcountrylutherans.org/
+o241865163765909|ST. Thomas Church|44.2240|-74.4446||8 Brentwood St|Tupper Lake|NY|12986|(518) 359-8786|http://www.episcopalchurch.org/parish/st-thomas-episcopal-church-tupper-lake-ny
+o257610047490446|Anchor Baptist Church|44.6692|-74.9715|baptist|9 Gilmore St|Potsdam|NY|13676|(315) 316-2136|http://abcpotsdam.org/
+o258288159965874|First Christian Church|44.8312|-74.5142|disciples|45 Delancy Ave|Brushton|NY|12916|(518) 529-7454|http://www.fcc-online.org
+o275262411751152|St. Patrick's Church|44.8041|-74.7757|catholic|836 State Highway 11C|Brasher Falls|NY|13613|(315) 389-5401|https://www.rcdony.org/st-lawrence-deanery/brasher-falls-st-patrick-s-church.html
+o275468140999892|North Country Church of Jesus|44.7385|-74.9896|||Norwood|NY
+o27643282745527|Victory Baptist Church|44.7915|-74.7903|baptist|601 NY-11C|Winthrop|NY|13697|(315) 389-5558|https://m.youtube.com/channel/UC_ftLRXAOAkHlsoknitRb_w
+o27801695451486|Zion Episcopal Church|44.5538|-74.9391|episcopal|91 Main St|Colton|NY|13625|(315) 262-3106|https://zionchurchcolton.org/
+o278313455344949|Christian Fellowship Center|44.6685|-74.9828||41 Main St|Potsdam|NY|13676|(315) 262-0222|http://cfconline.org/
+o2831737860451|Bloomingdale Pilgrim Holiness Church|44.4106|-74.0888|pentecostal|14 Oregon Plains Rd|Bloomingdale|NY|12913|(518) 891-0597|http://pilgrimholinesschurch.org/bloomingdale.htm
+o29034215233403|Nazarene Church|44.4460|-74.0703|nazarene|8065 State Route 3|Vermontville|NY|12989|(518) 891-0859|http://www.vermontvillecommunitychurch.com/
+o31812910945563|Casey Fork Cumberland Presbyterian Church|44.6803|-74.2917|presbyterian|9217 Glasgow Rd|Mt Hermon|KY|42157
+o37006129489638|Living Hope Church|44.8533|-74.2977||57 Rennie St|Malone|NY|12953|(315) 705-7050|http://lhcmalone.com/
+o437012422739|Calvary Baptist Church|44.9494|-74.8481|baptist|6096 NY-37B|Massena|NY|13662|(315) 764-1684|http://calvaryes.org/
+o63249699726139|Mohawk Assembly of God|44.9743|-74.6629|pentecostal|Mohawk Nation|Hogansburg|NY|13655|(518) 358-2456|http://mohawknation.org
+o65585165561318|Pilgrim Holiness Church|44.8299|-74.5167|pentecostal|1233 Washington St|Brushton|NY|12916|(518) 529-6563
+o66033197111688|Lawrenceville Baptist Chapel|44.7730|-74.6531|baptist|1086 County Rd 54|Lawrence|NY|12967|(864) 247-4753
+o67793488474554|Christ's Church of Hope|44.6191|-74.8027||65 Page Rd|Parishville|NY|13672|(315) 212-7228
+o6919478785553|Childwold Memorial Presbyterian Church|44.2847|-74.6688|presbyterian|104 Bancroft Rd|Childwold|NY|12922|(315) 351-2802|http://childwoldpres.org/
+o69970572425164|First Baptist Church|44.6272|-74.8155|baptist|1742 NY-72|Parishville|NY|13676|(315) 265-3157|http://fbcparishville.org/
+o75435123317060|Grace Bible Fellowship|44.7503|-74.9930|nondenom|14 Mechanic St|Norwood|NY|13668|(315) 353-5054|http://www.gbfnorwood.org/
+o76351973304187|St. Mary's of the Fort|44.9906|-74.4897||3 Burns-Holden Rd|Fort Covington|NY|12937|(518) 358-2500|http://www.ccfcatholics.com/
+o78098786588471|Church of the Visitation|44.7997|-74.9905||3 Morris St|Norfolk|NY|13667|(315) 384-4242|http://covraymond.rcdony.org
+o79972489772707|Dickinson Center Baptist Church|44.7136|-74.5503|baptist|34 Church St|Dickinson Center|NY|12930|(518) 317-7023
+o8111591940512|CFC Moira|44.8232|-74.5407||958 State Route 11|Moira|NY|12957|(315) 262-0222|https://live.cfconline.org/moira/
+o85285693571783|Church of the Nazarene|44.6472|-74.9653|nazarene|11 NY-72|Potsdam|NY|13676|(315) 265-2198|http://www.nazarene.org
+o87687703054997|St Alphonsus Church|44.2213|-74.4657|catholic|48 Wawbeek Ave|Tupper Lake|NY|12986|(518) 359-3405|https://tupperlakecatholics.org/
+o89839849574700|Adirondack Community Church|44.2124|-74.9897|nondenom|918 Co Rd 60|Clifton|NY|13666|(315) 848-2503
+o9211359798305|Malone Wesleyan Church|44.8440|-74.3006|methodist|76 Finney Blvd|Malone|NY|12953|(518) 483-9170|http://malonewesleyan.com/
+o92847721885791|Grace United Methodist Church|44.9534|-74.7961|methodist|45 NY-37C|Massena|NY|13662|(315) 769-5618|http://www.umc.org
+o93550793450393|High Peaks Church|44.3102|-74.1132||97 Will Rogers Dr|Saranac Lake|NY|12983|(518) 891-3255|http://www.highpeakschurch.org/
+o93715651852498|Tupper Lake Baptist Chapel|44.2245|-74.4653|baptist|55 Lake St|Tupper Lake|NY|12986|(518) 359-3402
+o96275914591559|United Community Church|44.2222|-74.4647|nondenom|25 High St Apt 1|Tupper Lake|NY|12986|(518) 359-9810|https://www.presbyteryofnny.org/churches/
+o99868357435129|Lawrence Christian Fellowship|44.8074|-74.6696||88 County Route 52|North Lawrence|NY|12967|(315) 389-5367
+w1027245939|First Presbyterian Church|44.3259|-74.1287|presbyterian|57 Church St|Saranac Lake|NY|12983|(518) 891-3401
+w112435423|St. Mary's Church|44.6730|-74.9783|catholic|20 Lawrence Ave|Potsdam|NY|13676|(315) 265-9680|https://stmarystpatrick.net/
 w124652582|Our Lady of Grace Church|44.9992|-74.9908|catholic|8 College Street|Ingleside|NY
 w124652767|Trinity United Church|44.9974|-74.9918|||Ingleside|NY
 w124652793|St. Matthew's Presbyterian Church|44.9985|-74.9925|presbyterian||Ingleside|NY
 w156877428|St. Ann's|44.6778|-74.5454|catholic||Hopkinton|NY
-w324786770|First United Methodist Church|44.3261|-74.1289|methodist|63 Church Street|Saranac Lake|NY|12983
-w506140986|Church of Christ|44.9262|-74.8752|churchofchrist|16 Stephenville Street|Massena|NY|13662
-w54355964|Potsdam Presbytarian Church|44.6702|-74.9807|presbyterian||Potsdam|NY
+w324786770|First United Methodist Church|44.3261|-74.1289|methodist|63 Church Street|Saranac Lake|NY|12983|(518) 891-3473|https://www.fumcsaranaclake.org/
+w506140986|Church of Christ|44.9262|-74.8752|churchofchrist|16 Stephenville Street|Massena|NY|13662|(315) 769-5867|http://www.church-of-christ.org
+w54355964|Potsdam Presbytarian Church|44.6702|-74.9807|presbyterian|42 Elm St|Potsdam|NY|13676|(315) 265-9434
 w54582632|Christian Fellowship Center Potsdam|44.6683|-74.9827||41 Main Street|Potsdam|NY|13676|||Su 10:00
-w54669631|New Hope Community Church|44.6718|-74.9728|nondenom|33 Grant Street|Potsdam|NY|13676
-w54672805|United Methodist Church|44.6690|-74.9848|methodist|26 Main Street|Potsdam|NY|13676
+w54669631|New Hope Community Church|44.6718|-74.9728|nondenom|33 Grant Street|Potsdam|NY|13676|(315) 265-7094|http://www.newhopepotsdam.org/
+w54672805|United Methodist Church|44.6690|-74.9848|methodist|26 Main Street|Potsdam|NY|13676|(315) 265-7474|http://www.potsdamumc.org/
 w55333860|First Church of Christ Science|44.6701|-74.9828|other||Potsdam|NY
-w56236365|Emmanuel Baptist Church|44.6877|-74.9776|baptist|63 May Road|Potsdam|NY|13676
-w58867640|Trinity Episcopal Church|44.6673|-74.9880|episcopal||Potsdam|NY
-w681865341|Massena Baptist Chuch|44.9266|-74.9082|baptist|5 Dover Street|Massena|NY|13662
-w682470222|Central Baptist Church|44.9189|-74.8990|baptist|21 Columbia Road|Massena|NY|13662
-w682716848|Church of the Sacred Heart|44.9262|-74.8918|||Massena|NY
-w682716866|First United Methodist Church|44.9265|-74.8910|methodist|189 Main Street|Massena|NY|13662
+w56236365|Emmanuel Baptist Church|44.6877|-74.9776|baptist|63 May Road|Potsdam|NY|13676|(315) 265-5340|https://youtube.com/@ebcpotsdam
+w58867640|Trinity Episcopal Church|44.6673|-74.9880|episcopal|8 Maple St|Potsdam|NY|13676|(315) 265-5754
+w681865341|Massena Baptist Chuch|44.9266|-74.9082|baptist|5 Dover Street|Massena|NY|13662|(315) 769-0898|http://www.massenabaptistchurch.com/
+w682470222|Central Baptist Church|44.9189|-74.8990|baptist|21 Columbia Road|Massena|NY|13662|(315) 952-0110
+w682716848|Church of the Sacred Heart|44.9262|-74.8918|catholic|212 Main St|Massena|NY|13662|(315) 769-2469|http://massenacatholics.com
+w682716866|First United Methodist Church|44.9265|-74.8910|methodist|189 Main Street|Massena|NY|13662|(315) 769-8036|http://www.massenafumc.com
 w810083956|Saint Patrick's|44.9728|-74.6686||393 Church Street|Hogansburg|NY|13655
-w810123644|Saint Helens Church|44.7470|-74.2266|||Malone|NY
-w810144093|Saranac Lake Baptist Church|44.3402|-74.1415|baptist|460 Broadway|Saranac Lake|NY|12983
+w810123644|Saint Helens Church|44.7470|-74.2266|catholic|753 Co Hwy 41|Malone|NY|12953|(518) 483-5111|http://sainthelenschurch.com
+w810144093|Saranac Lake Baptist Church|44.3402|-74.1415|baptist|460 Broadway|Saranac Lake|NY|12983|(518) 891-5473|http://saranaclakebc.com/
 w812693926|Saint Olympia Orthodox Church|44.7516|-74.9939|orthodox|34 North Main Street|Norwood|NY|13668|(607) 427-3286|https://www.saintolympiaorthodoxchurch.org/|Su 10:00
-w812977432|Saint John's Episcopal Church|44.9285|-74.8914|episcopal|139 Main Street|Massena|NY|13662
-w813440469|First Congregational Church|44.6908|-74.7042|ucc|9 Church Street|Nicholville|NY|12965
+w812977432|Saint John's Episcopal Church|44.9285|-74.8914|episcopal|139 Main Street|Massena|NY|13662|(315) 769-5203|http://www.stjohnsmassena.org
+w813440469|First Congregational Church|44.6908|-74.7042|ucc|9 Church Street|Nicholville|NY|12965|(315) 322-8816|https://www.ucc.org

@@ -1,20 +1,32 @@
 n358832794|Bethel Chapel Community Church|37.3647|-118.3934|nondenom||Bishop|CA
 n358832807|Church of Christ|37.3648|-118.3971|churchofchrist||Bishop|CA
-n358832814|First Presbyterian Church|37.3652|-118.3955|presbyterian||Bishop|CA
-n358832816|First Southern Baptist Church|37.3706|-118.3964|baptist||Bishop|CA
-n358832819|Foursquare Gospel Church|37.3649|-118.3934|pentecostal||Bishop|CA
-n358832822|Grace Lutheran Church|37.3663|-118.3984|lutheran||Bishop|CA
-n358832828|Neighborhood Assembly of God Church|37.3591|-118.3909|pentecostal||Bishop|CA
+n358832814|First Presbyterian Church|37.3652|-118.3955|presbyterian|585 N Main St|Bishop|CA|93514|(760) 872-2261|http://www.firstpresbishop.org
+n358832816|First Southern Baptist Church|37.3706|-118.3964|baptist|251 Sierra St|Bishop|CA|93514|(760) 873-6022|http://www.JesusReviveUs.com/
+n358832819|Foursquare Gospel Church|37.3649|-118.3934|pentecostal|528 Central St|Bishop|CA|93514|(760) 872-1294|http://www.oasisofgrace.com/1.html
+n358832822|Grace Lutheran Church|37.3663|-118.3984|lutheran|711 N Fowler St|Bishop|CA|93514|(760) 872-9791|https://www.lcms.org/
+n358832828|Neighborhood Assembly of God Church|37.3591|-118.3909|pentecostal|315 E South St|Bishop|CA|93514|(760) 872-8051|http://www.neighborhoodag.com/
 n358832832|Our Saviour Lutheran Church|37.3608|-118.3923|lutheran||Bishop|CA
 n358832836|Saint Timothys Episcopal Church|37.3664|-118.3997|episcopal||Bishop|CA
 n358832846|Big Pine Community United Methodist Church|37.1663|-118.2934|methodist||Big Pine|CA
-w42188155|Mammoth Lakes Lutheran Church|37.6404|-118.9662|lutheran|379 Old Mammoth Road|Mammoth Lakes|CA||(760) 934-4051|http://www.mammothlakeslutheranchurch.org/
-w42193349|St. Joseph's Church|37.6290|-118.9774|catholic|58 Ranch Road|Mammoth Lakes City|CA|93546
-w42196401|Church on the Mountain|37.5663|-118.7420|||Crowley Lake|CA
-w595696423|First United Methodist Church|37.3626|-118.3985|methodist||Bishop|CA
-w599167108|Our Lady of Perpetual Help Catholic Church|37.3700|-118.4032|catholic||Bishop|CA
-w616812200|Bishop Creek Community Church|37.3663|-118.3995|other|700 Hobson Street|Bishop|CA|93514||https://bishopcreek.org/|Su 11:00
-w785125365|Valley Presbyterian Church|37.3610|-118.4324|presbyterian|2912 West Line Street|Bishop|CA
-w832060056|Calvary Baptist Church|37.3609|-118.4112|baptist||Bishop|CA
-w832060059|Church of the Nazarene|37.3608|-118.4066|nazarene||Bishop|CA
-w832422750|Seventh Day Adventist Church|37.3670|-118.4021|adventist||Bishop|CA
+o123045715332070|Oasis of Grace Foursquare|37.3608|-118.3913|pentecostal|528 Central Ave|Bishop|CA|93514|(760) 872-1294|http://www.oasisofgrace.com/1.html
+o17213432290570|Upper Cathedral Lake|37.6362|-118.9872|||Mammoth Lakes|CA
+o172459797653740|Calvary Chapel Bishop|37.3610|-118.3954|nondenom|125 S Main St|Bishop|CA|93514|(760) 872-4225|http://www.youtube.com/@ChurchOnMainBishop
+o176112482391832|Big Pine Pentecostal Community Church|37.1658|-118.2894|pentecostal|128 S Main St|Big Pine|CA|93513|(760) 938-2464
+o187774959877632|Church of Grundy|37.3645|-118.3887||512 N 2nd St|Bishop|CA|93514|(781) 690-8204
+o204442250625298|Church Of Religious Science|37.3617|-118.3945||129 E Line St|Bishop|CA|93514|(760) 873-4195
+o242055143066673|Mammoth Lighthouse Church|37.6384|-118.9668||546 Old Mammoth Rd|Mammoth Lakes|CA|93546|(760) 934-6523|http://www.mammothlighthouse.com/
+o246450866714095|Green Church|37.6187|-118.8230|||Mammoth Lakes|CA
+o39688319789886|Grace In Mammoth|37.6415|-118.9647|nondenom|217 Sierra Manor Rd|Mammoth Lakes|CA|93546|(760) 914-1868|http://graceinmammoth.org/
+o40457644708540|The Salvation Army Bishop Corps|37.3618|-118.4008|salvation|621 W Line St #106|Bishop|CA|93514|(760) 872-2124|http://www.salvationarmyusa.org
+o80164488102652|St. Timothy's Anglican Church|37.3608|-118.3922|episcopal|162 Sneden St|Bishop|CA|93514|(760) 920-0486|http://www.sttimothysbishop.com/
+o98492584135193|First Baptist Church|37.1634|-118.2929|baptist|293 Chestnut St|Big Pine|CA|93513|(760) 938-1153|http://www.firstbaptistbpk.com/
+w42188155|Mammoth Lakes Lutheran Church|37.6404|-118.9662|lutheran|379 Old Mammoth Road|Mammoth Lakes|CA|93546|(760) 934-4051|http://www.mammothlakeslutheranchurch.org/
+w42193349|St. Joseph's Church|37.6290|-118.9774|catholic|58 Ranch Road|Mammoth Lakes City|CA|93546|(760) 934-6276|http://www.mammothcatholicchurch.org/
+w42196401|Church on the Mountain|37.5663|-118.7420||384 S Landing Rd|Crowley Lake|CA|93546|(760) 935-4272|http://www.churchonthemountain.org/
+w595696423|First United Methodist Church|37.3626|-118.3985|methodist|205 N Fowler St|Bishop|CA|93514|(760) 872-7701|http://www.bishopumc.org/
+w599167108|Our Lady of Perpetual Help Catholic Church|37.3700|-118.4032|catholic|849 Home St|Bishop|CA|93514|(760) 872-7231|http://olphbishop.com/
+w616812200|Bishop Creek Community Church|37.3663|-118.3995|other|700 Hobson Street|Bishop|CA|93514|(760) 872-7188|https://bishopcreek.org/|Su 11:00
+w785125365|Valley Presbyterian Church|37.3610|-118.4324|presbyterian|2912 West Line Street|Bishop|CA|93514|(760) 873-8960|https://www.valleypresbyterian.org
+w832060056|Calvary Baptist Church|37.3609|-118.4112|baptist|1100 W Line St|Bishop|CA|93514|(760) 872-8136|http://www.cbcbishop.org/
+w832060059|Church of the Nazarene|37.3608|-118.4066|nazarene|900 W Line St|Bishop|CA|93514|(760) 873-3735|http://www.nazarene.org
+w832422750|Seventh Day Adventist Church|37.3670|-118.4021|adventist|720 Home St|Bishop|CA|93514|(760) 872-7191|https://bishopca.adventistchurch.org/

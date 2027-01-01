@@ -1,10 +1,10 @@
-n10871880247|North Haven Baptist Church|44.1288|-68.8740|baptist|18 Mullins Lane|North Haven|ME|04853
-n11179500294|Bible Baptist Church|44.5384|-68.2950|baptist||Hancock|ME
+n10871880247|North Haven Baptist Church|44.1288|-68.8740|baptist|18 Mullins Lane|North Haven|ME|04853|(207) 867-0919
+n11179500294|Bible Baptist Church|44.5384|-68.2950|baptist|986 US-1|Hancock|ME|04640|(207) 422-0133|http://www.biblebaptistchurch-hancock.com/
 n12015950732|Church of Christ|44.5367|-68.3454|churchofchrist||Lamoine|ME
-n12994595136|The Rock Church of Old Town|44.9365|-68.6465|nondenom|240 Main Street|Old Town|ME|04468||https://www.experiencetherock.church/|Su 08:00, 09:30, 11:00
+n12994595136|The Rock Church of Old Town|44.9365|-68.6465|nondenom|240 Main Street|Old Town|ME|04468|(207) 942-9977|https://www.experiencetherock.church/|Su 08:00, 09:30, 11:00
 n13148289903|Woodhaven Chapel|44.2885|-68.6200|||Sedgwick|ME
-n13148318413|North Sedgwick Baptist Church|44.3406|-68.5899|baptist||Sedgwick|ME
-n1843439567|St. Francis by the Sea|44.4308|-68.6286|episcopal||Blue Hill|ME
+n13148318413|North Sedgwick Baptist Church|44.3406|-68.5899|baptist|155 N Sedgwick Rd|Sedgwick|ME|04676|(207) 359-4401|http://www.abc-usa.org
+n1843439567|St. Francis by the Sea|44.4308|-68.6286|episcopal|330 Hinckley Ridge Rd|Blue Hill|ME|04614|(207) 374-5200|http://stfrancisbluehill.org/
 n358219317|East Bucksport Church|44.6320|-68.7100|||Bucksport|ME
 n358219602|Federated Church|44.3990|-68.3320|||Trenton|ME
 n358219747|Ford Chapel|44.4817|-68.9942|||Searsport|ME
@@ -12,163 +12,255 @@ n358222487|Number Three Chapel|44.2954|-68.6470|||Sedgwick|ME
 n358222820|Penobscot Church|44.4087|-68.6984|||Castine|ME
 n358223512|Rockbound Chapel|44.2887|-68.6189|||Sedgwick|ME
 n358225212|Tremont Church|44.2526|-68.3539|||Tremont|ME
-n358225213|Tremont Church|44.2967|-68.4022|||Southwest Harbor|ME
+n358225213|Tremont Church|44.2967|-68.4022|baptist|1285 Tremont Rd|Southwest Harbor|ME|04674|(207) 460-9225|http://tremontbaptistchurch.org/
 n358225336|Union Church|44.5104|-68.1660|||Sullivan|ME
 n358225605|West Winterport Church|44.6240|-68.9689|||Monroe|ME
-n358226268|Beth Eden Church|44.2348|-68.5322|||Brooklin|ME
+n358226268|Beth Eden Church|44.2348|-68.5322|||Brooklin|ME|04616
 n358226326|Full Gospel Church|44.5562|-68.4314|pentecostal||Ellsworth|ME
 n358226337|Cornerstone Church|44.2605|-68.3874|||Tremont|ME
 n358226525|Saint James Church|44.3492|-68.3011|||Northeast Harbor|ME
-n358226531|Saint Marys by the Sea Church|44.2888|-68.2852|||Northeast Harbor|ME
+n358226531|Saint Marys by the Sea Church|44.2888|-68.2852|episcopal|20 S Shore Rd|Northeast Harbor|ME|04662|(207) 276-5588
 n358226538|Community Church|44.4898|-68.1250|nondenom||Sorrento|ME
 n358226541|Sorrento Community Church|44.4904|-68.1686|nondenom||Sorrento|ME
 n358226560|Union Church|44.2936|-68.2478|||Northeast Harbor|ME
-n358226563|Saint Judes Church|44.2938|-68.2470|||Northeast Harbor|ME
+n358226563|Saint Judes Church|44.2938|-68.2470|episcopal|277 Peabody Dr|Northeast Harbor|ME|04675|(207) 276-5588
 n358226602|Eccemoccin Church|44.2959|-68.6481|||Sedgwick|ME
 n358226616|Saint Andrews Church|44.3021|-68.4031|||Southwest Harbor|ME
 n358231303|Advent Christian Fellowship Church|44.2237|-68.6784|||Deer Isle|ME
 n358231336|Bethany Chapel|44.4342|-68.7956|||Castine|ME
-n358231342|Blue Hill Congregational Church|44.4114|-68.5915|ucc||Blue Hill|ME
+n358231342|Blue Hill Congregational Church|44.4114|-68.5915|ucc|22 Tenney Hill|Blue Hill|ME|04614|(207) 374-2891|http://bluehillcongregational.org/
 n358231363|Christian Ridge Church of God|44.5398|-68.4384|pentecostal||Ellsworth|ME
 n358231364|Church of Christ|44.5309|-68.2600|churchofchrist||Hancock|ME
-n358231394|Eastbrook Baptist Church|44.6773|-68.2659|baptist||Eastbrook|ME
-n358231398|Eden Baptist Church|44.4309|-68.2883|baptist||Bar Harbor|ME
-n358231406|Ellsworth United Methodist Church|44.5409|-68.4221|methodist||Ellsworth|ME
-n358231412|Emmanuel Baptist Church|44.5444|-68.4237|baptist||Ellsworth|ME
-n358231415|Family Bible Church|44.5168|-68.3942|nondenom||Ellsworth|ME
-n358231420|First Baptist Church of Blue Hill|44.4158|-68.5881|baptist||Blue Hill|ME
+n358231394|Eastbrook Baptist Church|44.6773|-68.2659|baptist|924 Eastbrook Rd|Eastbrook|ME|04634|(207) 584-2035
+n358231398|Eden Baptist Church|44.4309|-68.2883|baptist|155 Old Bar Harbor Rd|Bar Harbor|ME|04609|(207) 667-2336|http://edenbaptistmaine.org/
+n358231406|Ellsworth United Methodist Church|44.5409|-68.4221|methodist|21 Hancock St|Ellsworth|ME|04605|(207) 667-5966|https://www.ellsworthumc.org/
+n358231412|Emmanuel Baptist Church|44.5444|-68.4237|baptist|50 School St|Ellsworth|ME|04605|(207) 667-8706|http://ellsworthemmanuelbaptistchurch.org/
+n358231415|Family Bible Church|44.5168|-68.3942|nondenom|460 High St|Ellsworth|ME|04605|(207) 667-9586|http://www.familybiblechurch.com
+n358231420|First Baptist Church of Blue Hill|44.4158|-68.5881|baptist|53 Pleasant St|Blue Hill|ME|04614|(207) 374-5093|http://firstbaptistchurchbluehill.org/
 n358231422|First Church of Christ Scientist|44.5359|-68.4168|||Ellsworth|ME
 n358231424|First Light Assembly of God Church|44.3220|-68.2064|pentecostal||Northeast Harbor|ME
 n358231426|Fountain of Life Foursquare Church|44.4304|-68.2911|pentecostal||Bar Harbor|ME
-n358231427|Franklin Baptist Church|44.5865|-68.2306|baptist||Franklin|ME
-n358231432|Franklin United Methodist Church|44.5881|-68.2339|methodist||Franklin|ME|||||w
-n358231437|Galilean Gospel Temple|44.1604|-68.6589|||Stonington|ME
+n358231427|Franklin Baptist Church|44.5865|-68.2306|baptist|4 Main St|Franklin|ME|04634|(207) 565-8836
+n358231432|Franklin United Methodist Church|44.5881|-68.2339|methodist|24 Main St|Franklin|ME|04634|(207) 825-3602|||w
+n358231437|Galilean Gospel Temple|44.1604|-68.6589|||Stonington|ME||(207) 367-2905
 n358231442|Gouldsboro United Methodist Church|44.4795|-68.0425|methodist||Steuben|ME
-n358231465|Lamoine Baptist Church|44.4787|-68.3442|baptist||Lamoine|ME
+n358231465|Lamoine Baptist Church|44.4787|-68.3442|baptist|24 Lamoine Beach Rd|Lamoine|ME|04605|(207) 667-9006|http://www.lamoinebaptistchurch.com/
 n358231497|North Sullivan United Methodist Church|44.5376|-68.2403|methodist||Hancock|ME
-n358231508|Otis Baptist Church|44.7120|-68.4564|baptist||Otis|ME
+n358231508|Otis Baptist Church|44.7120|-68.4564|baptist|9 Church Ln|Otis|ME|04605|(207) 537-3200
 n358231513|Our Lady of the Lake Chapel|44.6701|-68.5356|catholic||Otis|ME
-n358231531|Prospect Harbor United Methodist Church|44.4076|-68.0272|methodist||Gouldsboro|ME
-n358231542|Saint Dunstans Episcopal Church|44.5467|-68.4265|episcopal|134 State Street|Ellsworth|ME|04605
+n358231531|Prospect Harbor United Methodist Church|44.4076|-68.0272|methodist|57 Main St|Gouldsboro|ME|04669|(207) 963-5556|http://phumchurch.com/
+n358231542|Saint Dunstans Episcopal Church|44.5467|-68.4265|episcopal|134 State Street|Ellsworth|ME|04605|(207) 667-5495|https://episcopalmaine.org/event/2605
 n358231620|Stonington Methodist Church|44.1565|-68.6625|methodist||Stonington|ME
-n358231623|Sullivan Harbor Church|44.5229|-68.2042|||Sullivan|ME
+n358231623|Sullivan Harbor Church|44.5229|-68.2042|baptist|34 Harbor View Dr|Sullivan|ME|04664|(207) 669-5234|https://www.sullivanharborbaptistchurch.com/
 n358231627|Surry United Methodist Church|44.4957|-68.5026|methodist||Surry|ME
 n358231636|Town Hill Federated Church|44.3985|-68.3328||985 Crooked Road|Bar Harbor|ME|04609
 n358231641|Trenton Baptist Church|44.4520|-68.3670|baptist||Trenton|ME
-n358231652|Union Congregational Church of Ellsworth Falls|44.5634|-68.4392|ucc||Ellsworth|ME
-n358231657|United Baptist Church|44.5407|-68.4214|baptist||Ellsworth|ME
-n358231666|West Gouldsboro Union Church|44.4654|-68.0942|||Sorrento|ME
+n358231652|Union Congregational Church of Ellsworth Falls|44.5634|-68.4392|ucc|2 Falls Ct|Ellsworth|ME|04605|(207) 667-7972|http://www.ucc.org/
+n358231657|United Baptist Church|44.5407|-68.4214|baptist|28 Hancock St|Ellsworth|ME|04605|(207) 667-8051|https://ubcellsworth.org/
+n358231666|West Gouldsboro Union Church|44.4654|-68.0942||132 S Gouldsboro Rd|Sorrento|ME|04607||http://en.wikipedia.org/wiki/index.html
 n358234677|Bangor Advent Christian Church|44.8594|-68.8250||2141 Broadway|Bangor|ME|04401
 n358234687|First Assembly of God|44.8442|-68.8151|pentecostal|614 Finson Road|Bangor|ME|04401|(207) 947-1029
-n358234688|Crosspoint Church of Bangor|44.8451|-68.8016|baptist|1476 Broadway|Bangor|ME|04401||https://crosspointbangor.com/
-n358234709|Bradley Baptist Church|44.9209|-68.6267|baptist||Bradley|ME
-n358234786|East Holden Community Church|44.7376|-68.6289|nondenom||Holden|ME
-n358234789|East Orrington Congregational Church|44.7351|-68.7689|ucc||Bangor|ME
-n358234810|Faith Baptist Church|44.8901|-68.6909|baptist||Orono|ME
+n358234688|Crosspoint Church of Bangor|44.8451|-68.8016|baptist|1476 Broadway|Bangor|ME|04401|(207) 947-6576|https://crosspointbangor.com/
+n358234709|Bradley Baptist Church|44.9209|-68.6267|baptist|79 Highland Ave|Bradley|ME|04411|(207) 631-7441|https://bradleychurch1.wixsite.com/mysite
+n358234786|East Holden Community Church|44.7376|-68.6289|nondenom|6 Bloods Hill Rd|Holden|ME|04429|(207) 843-0870|http://www.graceforme.com
+n358234789|East Orrington Congregational Church|44.7351|-68.7689|ucc|38 Johnson Mill Rd|Bangor|ME|04474|(207) 825-3404|http://www.eoccme.com/
+n358234810|Faith Baptist Church|44.8901|-68.6909|baptist|160 Forest Ave|Orono|ME|04473|(207) 866-5749|http://www.faithbaptistorono.org/
 n358234818|First Congregational Church|44.7456|-68.8361|ucc||Hampden|ME
-n358234835|Glad Tidings Church|44.8340|-68.7878||1033 Broadway|Bangor|ME|04401|(207) 947-0324
+n358234835|Glad Tidings Church|44.8340|-68.7878||1033 Broadway|Bangor|ME|04401|(207) 947-0324|https://www.gladtidingschurch.online/
 n358234837|Glenburn Evangelical Church|44.9089|-68.8464|||Glenburn|ME
-n358234850|Hampden Highlands United Methodist Church|44.7323|-68.8453|methodist||Hampden|ME
-n358234858|Hermon Baptist Church|44.8089|-68.9096|baptist||Hermon|ME
-n358234869|Holden Congregational Church|44.7531|-68.6789|ucc|9 Rider Bluff Road|Holden|ME|04429
-n358234906|Levant Village Baptist Church|44.8701|-68.9361|baptist||Levant|ME
-n358234941|Neallys Corner Methodist Church|44.6984|-68.9467|methodist||Newburgh|ME
+n358234850|Hampden Highlands United Methodist Church|44.7323|-68.8453|methodist|44 Kennebec Rd|Hampden|ME|04444|(207) 862-4195|http://www.hampdenhighlands.org/
+n358234858|Hermon Baptist Church|44.8089|-68.9096|baptist|2496 US-2|Hermon|ME|04401|(207) 848-5749|https://www.hermonbaptistchurch.org/
+n358234869|Holden Congregational Church|44.7531|-68.6789|ucc|9 Rider Bluff Road|Holden|ME|04429|(207) 920-2090|http://www.dhparish.org/holden/
+n358234906|Levant Village Baptist Church|44.8701|-68.9361|baptist|3531 Union St|Levant|ME|04456|(207) 884-7857|http://www.harvestchapellevant.com/
+n358234941|Neallys Corner Methodist Church|44.6984|-68.9467|methodist|1260 Kennebec Rd|Newburgh|ME|04444|(207) 223-4772
 n358234943|New Beginnings Church|44.9173|-68.6392|||Bradley|ME
-n358234951|North Brewer-Eddington Methodist Church|44.8201|-68.6973|methodist||Eddington|ME
-n358234954|Rock Church Bangor|44.8290|-68.8143|||Bangor|ME
+n358234951|North Brewer-Eddington Methodist Church|44.8201|-68.6973|methodist|31 Main Rd|Eddington|ME|04428|(207) 989-4715
+n358234954|Rock Church Bangor|44.8290|-68.8143||1195 Ohio St|Bangor|ME|04401|(207) 942-9977|https://rockmaine.com/
 n358234969|Our Lady of Wisdom Catholic Church|44.8935|-68.6732|catholic|83 College Avenue|Orono|ME|04473|(207) 866-2155
 n358234983|Penobscot Valley Church of Christ|44.9987|-68.8856|churchofchrist||Hudson|ME
-n358234990|Pilgrim Orthodox Presbyterian Church|44.8178|-68.7506|presbyterian|375 Mount Hope Avenue|Bangor|ME|04401|(207) 942-8054
+n358234990|Pilgrim Orthodox Presbyterian Church|44.8178|-68.7506|presbyterian|375 Mount Hope Avenue|Bangor|ME|04401|(207) 942-8054|http://pilgrimopc.org/contact/
 n358234997|Community of Christ|44.7842|-68.7316|||Bangor|ME
-n358235045|Stillwater Federated Church|44.9102|-68.6873|||Orono|ME
-n358235068|Veazie Congregational Church|44.8362|-68.7086|ucc||Veazie|ME
+n358235045|Stillwater Federated Church|44.9102|-68.6873||335 Bennoch Rd|Orono|ME|04489|(207) 827-3530|https://stillwaterfederatedchurch.wordpress.com
+n358235068|Veazie Congregational Church|44.8362|-68.7086|ucc|1404 State St|Veazie|ME|04401|(207) 942-5023|http://www.vzchurch.com/
 n3771327331|First Church of Christ Scientist|44.8312|-68.7857||939 Broadway|Bangor|ME|04401|(207) 947-7421
-n3771340318|River City Wesleyan Church|44.8088|-68.7720|methodist|146 Center Street|Bangor|ME|04401|(207) 990-1711
-n5226544553|Ellingwood's Corner United Methodist Church|44.6764|-68.9200|methodist|796 Lebanon Road|Winterport|ME|04496
+n3771340318|River City Wesleyan Church|44.8088|-68.7720|methodist|146 Center Street|Bangor|ME|04401|(207) 990-1711|http://www.theriverbangor.com/
+n5226544553|Ellingwood's Corner United Methodist Church|44.6764|-68.9200|methodist|796 Lebanon Road|Winterport|ME|04496|(207) 223-2240|http://www.neumc.org/churches/detail/387
 n7176389312|Church of the Redeemer|44.4738|-68.1881|episcopal|60 Bay View Avenue|Sorrento|ME|04677|||Jul-Aug Su 10:00
-n7289609558|Elm Street Congregational Church|44.5731|-68.7922|ucc|60 Franklin Street|Bucksport|ME|04416
+n7289609558|Elm Street Congregational Church|44.5731|-68.7922|ucc|60 Franklin Street|Bucksport|ME|04416|(207) 469-3333|https://elmstcongo.church/
 n7289610614|Evangelical Baptist Church|44.5727|-68.7932|baptist|18 Evangel Way|Bucksport|ME|04416
-n7290144155|Cornerstone Bible Baptist Church|44.4975|-68.8580|baptist|113 Church Street|Stockton Springs|ME|04981
-n7365560408|East Eddington Community Church|44.7924|-68.5838|nondenom|1410 Main Road|Eddington|ME|04428
-n9156555155|Advent Christian Fellowship|44.1978|-68.5813|adventist|1155 Sunshine Road|Deer Isle|ME|04627
-r18629480|Newman Center|44.8937|-68.6733||83 College Avenue|Orono|ME|04473
-w104214912|Redeemer Lutheran Church|44.8193|-68.7700|lutheran|540 Essex Street|Bangor|ME|04401|(207) 945-3166
+n7290144155|Cornerstone Bible Baptist Church|44.4975|-68.8580|baptist|113 Church Street|Stockton Springs|ME|04981|(207) 446-8333|http://www.cbbcstockton.org/
+n7365560408|East Eddington Community Church|44.7924|-68.5838|nondenom|1410 Main Road|Eddington|ME|04428|(207) 843-5283|https://www.eeccmaine.com/
+n9156555155|Advent Christian Fellowship|44.1978|-68.5813|adventist|1155 Sunshine Road|Deer Isle|ME|04627|(207) 348-2620|http://www.sunshineacchurch.com/
+o100497994373601|Beacon of Hope Church of God|44.8390|-68.8288|pentecostal|1612 Ohio St|Bangor|ME|04401|(207) 945-0224|http://www.beaconofhopecog.com/
+o106765779207464|Brooksville United Methodist Church|44.3418|-68.7380|methodist|713 Coastal Rd|Brooksville|ME|04617|(207) 469-7850|https://www.neumc.org/churchdetail/555922
+o10758523975292|Lighthouse Bible Church|44.4622|-68.9438|nondenom|86 Prospect St|Searsport|ME|04974|(207) 548-6285|http://www.lbcsearsport.com/
+o109203432075211|Bangor Church of the Nazarene|44.8250|-68.8253|nazarene|1465 Union St|Bangor|ME|04401|(207) 942-7216|http://www.bangornaz.org
+o109494868385033|Harrison D. Barret Memorial Spiritualist Church|44.8304|-68.7502||663 Stillwater Ave|Bangor|ME|04401|(207) 573-1187
+o116040570502390|Winterport Baptist Church|44.6550|-68.8609|baptist|100 Coles Corner Rd|Winterport|ME|04496|(575) 420-9221|http://www.winterportbaptist.org
+o118697876318601|Calvary Chapel Central Maine|44.7559|-68.7907|nondenom|154 River Rd|Orrington|ME|04474|(207) 991-9555|http://www.cccentralmaine.org/
+o118876207930585|First Baptist Church of Bangor|44.8055|-68.7710|baptist|56 Center St|Bangor|ME|04401|(207) 945-9694|http://fbcbangor.org
+o12271435072459|Belfast United Methodist Church|44.4364|-68.9971|methodist|23 Mill Ln|Belfast|ME|04915|(207) 338-5575|http://www.belfastumc.org
+o126074471760319|OBBC Vinalhaven|44.0724|-68.7911||20 Fellowship Dr|Vinalhaven|ME|04863|(207) 863-9944|https://www.obbc-vinalhaven.org/
+o129472856082287|Frankfort Congregational Church|44.6076|-68.8738|ucc|42 S Main Rd|Frankfort|ME|04438|(207) 223-9978|http://www.ucc.org/
+o13115637564490|Imago Dei Anglican Church|44.8053|-68.7712|episcopal|56 Center St|Bangor|ME|04401|(207) 907-2294|http://www.idachurch.com
+o138738551251065|Momentum Student Ministries|44.8291|-68.8143||1195 Ohio St|Bangor|ME|04401|(207) 942-9977|http://trcbangor.com
+o141056838147909|Crossroads Church|44.5447|-68.3680||27 Church Ln|Hancock|ME|04640|(207) 610-7836|https://www.crossroadschurch.me/
+o143134940887442|Deer Isle Sunset Congregational Church|44.2207|-68.6766|ucc|57 Church St|Deer Isle|ME|04627|(207) 348-6602|http://www.deerislesunsetchurch.org/
+o144306724521718|Congregational Church of Sandy Point|44.5360|-68.8613|ucc|698 US-1|Stockton Springs|ME|04981|(207) 567-3073|http://www.sandypointcongregationalchurch.org
+o145791046644081|Faith Community Fellowship|44.5079|-68.3910||24 Standard Lane|Trenton|ME|04605|(207) 669-2182|http://www.faithcommunityfellowship.com/
+o152561548767640|MeetingPlace|44.8721|-68.8499||2844 Broadway|Glenburn|ME|04401|(207) 717-6482
+o156374556047298|GCI CC: Great Cranberry Island Congregational Church|44.2459|-68.2623|ucc|The Great Cranberry Is Hist'l Soc|Cranberry Isles|ME|04625|(207) 530-0535
+o15769765608567|Somesville Union Meeting House|44.3604|-68.3359||1134 Main St|Mt Desert|ME|04660|(207) 244-9260|http://www.sumhucc.org/
+o158379074370229|Schoodic Friends Meeting - Quaker|44.3931|-68.0872|quaker|316 Main St|Winter Harbor|ME|04693|(207) 963-2040
+o163014688985571|Orland United Methodist Church|44.5735|-68.7448|methodist|24 Narramissic Dr|Orland|ME|04472|(207) 469-3714|https://www.neumc.org/churchdetail/555926
+o163146418789093|Grace Church Bangor|44.8431|-68.7997||1404 Broadway|Bangor|ME|04401|(207) 945-5577|http://alcrevival.com
+o163302414685676|St Vincent De Paul|44.5760|-68.8009||158 Franklin St|Bucksport|ME|04416|(207) 469-7144|http://stellamarisme.org
+o16952838772974|South Penobscot Baptist Church|44.4502|-68.7030|baptist|235 Southern Bay Rd|Penobscot|ME|04476|(207) 669-4206
+o170723468573425|West Brooksville Congregational Church|44.3950|-68.7571|ucc|1597 Coastal Rd|Brooksville|ME|04617|(207) 326-8283|http://maineucc.org
+o171764865704513|Community of Christ|44.5540|-68.4299||283 State St|Ellsworth|ME|04605|(207) 667-4556|https://ellsworthcommunityofchrist.com/
+o178585911398982|Bucksport United Methodist Church|44.5771|-68.8036|methodist|3 River Rd|Bucksport|ME|04416|(207) 469-3622|https://www.paypal.com/ncp/payment/YR338B7K8ZTR4
+o180840589301348|Hope Lutheran Church|44.7440|-68.8338|lutheran|41 Canoe Club Rd|Hampden|ME|04444|(207) 990-5900|http://hopebangor.org/
+o183828040555564|Grace United Methodist Church, Bangor|44.8006|-68.7758|methodist|193 Union St|Bangor|ME|04401|(207) 942-8320
+o185101918008714|Stonington Church of the Nazarene|44.1609|-68.6809|nazarene|58 S Burnt Cove Rd|Stonington|ME|04681|(207) 367-2271|http://www.nazarene.org
+o189568184936802|United Baptist Church of Ellsworth|44.5166|-68.3942|baptist|460 High St|Ellsworth|ME|04605|(207) 667-8051|http://ubcellsworth.org/
+o196877030250035|First Baptist Church (Sedgwick, Maine)|44.3044|-68.6144|baptist||Sedgwick|ME
+o200297724673678|New Beginnings Church|44.7943|-68.8404||1606 Hammond St|Bangor|ME|04401|(207) 945-4051|http://www.newbeginningsbangor.org/
+o202862559007833|Free Baptist Church of Great Pond|44.9372|-68.2806|baptist||Aurora|ME
+o202901960369873|South Blue Hill Baptist Church|44.3508|-68.5517|baptist|495 Falls Bridge Rd|Blue Hill|ME|04614
+o203001864656330|Christ Church of Faith|44.9729|-68.6915||2274 Bennoch Rd|Old Town|ME|04468|(207) 944-9814
+o203476805949329|The Pines Church|44.7907|-68.8094||268 Odlin Rd|Bangor|ME|04401||http://thepineschurch.com/
+o207060888591974|Coastal Family Church|44.6375|-68.8456||136 Main St|Winterport|ME|04976|(207) 322-2590
+o2081245760831|Cornerstone Apostolic Church|44.6837|-68.8452|pentecostal|1428 N Main St|Winterport|ME|04496|(207) 322-3746|https://anchor.fm/cacwinterport
+o211096424001091|River of Hope Church of the Nazarene|44.5739|-68.7987|nazarene|3 River Rd|Bucksport|ME|04416|(207) 367-2271
+o211624459588195|Calvary Church Hampden|44.7744|-68.8131|||Hampden|ME||(207) 478-5693|https://calvarychurchhampden.com/
+o213931799641598|Amherst & Aurora Congregational Church - UCC|44.8336|-68.3614|ucc|604 Airline Rd|Amherst|ME|04605
+o214771202884307|First Light Assembly of God|44.3985|-68.3329|pentecostal|985 Crooked Rd|Bar Harbor|ME|04609|(207) 288-8990|http://www.oklord.com
+o220548949757082|Little River Church|44.3986|-68.9880||259 Northport Ave|Belfast|ME|04915|(207) 338-1006|http://www.littleriverchurch.net/
+o22252362692941|Bucksport Bible Church|44.5727|-68.7932|nondenom|16 Central St|Bucksport|ME|04416|(207) 469-7121|http://www.bucksportbible.com/
+o223158572492858|Maine District UPCI|44.9721|-68.6918||2246 Bennoch Rd|Old Town|ME|04468|(207) 394-4010|http://mainedistrictupc.com/
+o237854771099310|Hampden Congregational Church|44.7465|-68.8361|ucc|101 Main Rd N|Hampden|ME|04444|(207) 862-5248|http://www.hccmaine.org
+o239964008121088|First Pentecostal Church Of Brewer|44.7828|-68.7503|pentecostal|14 Parkway S|Brewer|ME|04412|(207) 989-3585|http://fpcandme.com/
+o241727146256603|Christ Chapel Maine|44.7911|-68.8076||60 Swett Rd|Carmel|ME|04419||http://Christchapelme.org/
+o241786193499490|Safe Harbor Church|44.4741|-68.8872||318 E Main St|Searsport|ME|04974|(207) 517-0170|http://ccsafeharbor.com
+o243916994441032|Lighthouse Church of God|44.7299|-68.8272|pentecostal|696 River Rd|Orrington|ME|04474|(207) 825-9001|http://www.lighthousechurchme.org/
+o244227127992248|Discover Church|44.7541|-68.8237||270 Main Rd N|Hampden|ME|04444|(207) 862-4010|https://discoverchurchmaine.com/
+o244820793745128|Connection Church|44.5323|-68.4006||25 Eastward Ln Ste 10|Ellsworth|ME|04605|(207) 610-4311|http://www.connection-church.me/index.html
+o247798890856644|Eggemoggin Baptist Church|44.2968|-68.6418|baptist|334 Reach Rd|Sedgwick|ME|04676|(207) 359-8399|http://www.eggemogginbaptist.org/
+o247946058913729|Maine Coast Baptist Church|44.5928|-68.5088|baptist|867 Bangor Rd|Ellsworth|ME|04605|(207) 667-7071|http://www.mainecoastbaptistchurch.com/
+o248289801630991|Union Church|44.0497|-68.8237||East Main St|Vinalhaven|ME|04863|(207) 863-5006|http://www.unionchurchvh.org/
+o248490913374534|Swan's Island Church of God|44.1798|-68.4155|pentecostal|77 Rose Hill Rd|Swans Island|ME|04685|(207) 526-4499
+o251812999791152|St Matthews Church|44.7446|-68.8411||35 Western Ave|Hampden|ME|04444|(207) 862-3517
+o251946072161330|Swan's Island Baptist Church|44.1722|-68.4135|baptist|434 Atlantic Rd|Swans Island|ME|04685|(207) 526-4347
+o255665942985423|Union Church of Northeast Harbor|44.2944|-68.2915||21 Summit Rd|Northeast Harbor|ME|04662|(207) 276-5521|http://en.wikipedia.org/wiki/index.html
+o260370060289090|Connection Church of Franklin, Maine|44.5913|-68.2134||132 Blackswoods Rd|Franklin|ME|04634||http://www.connection-church.me/
+o26428423098519|Church of Life and Praise|44.5566|-68.4316||321 State St|Ellsworth|ME|04605|(207) 667-4308|http://churchoflifeandpraise.com/
+o265364242281457|Calvary Chapel Deer Isle|44.2659|-68.6729|nondenom|652 N Deer Isle Rd|Deer Isle|ME|04627|(207) 367-2349|http://calvarychapeldeerisle.org/
+o272712093393546|Calvary Chapel Downeast|44.4806|-68.3676|nondenom|513 Bar Harbor Rd|Trenton|ME|04605|(207) 667-6702|http://www.ccdowneast.org/
+o2739725592841|Orrington Center Church|44.7186|-68.7881||468 Dow Rd|Orrington|ME|04474|(207) 825-3492|http://www.orringtoncenterchurch.net
+o281073364596824|Seal Harbor Congregational Church|44.2936|-68.2483|ucc||Bar Harbor|ME||(207) 276-3810
+o29653547518101|Deeper Worship Center|44.7994|-68.7538||391 N Main St|Brewer|ME|04412|(207) 570-7370|http://www.deeperworshipcenter.net/
+o35730381136371|The Steadfast Church|44.8391|-68.7441||194 Hampden Rd|Carmel|ME|04419||http://www.facebook.com/thesteadfastchurch
+o36946116006342|Clifton United Baptist Church|44.8169|-68.5131|baptist|742 Airline Rd|Clifton|ME|04428|(207) 843-5441|https://cliftonmainebaptist.org/
+o3780278527907|Swan's Island Christian Church|44.1449|-68.4360||190 Minturn Rd|Swans Island|ME|04685
+o4417940698918|House 27:4|44.8308|-68.7486||663 Stillwater Ave|Bangor|ME|04401|(207) 745-8150|https://www.house274.com/
+o44229186713253|St. Brendan the Navigator Episcopal Church|44.2644|-68.6736|episcopal|627 N Deer Isle Rd|Deer Isle|ME|04627|(207) 348-6240|https://stbrendans-me.org/
+o47522064839537|Hudson Baptist Church|44.9990|-68.8852|baptist|2328 Hudson Rd|Hudson|ME|04449|(207) 327-1433
+o48626585931347|Twin City Baptist Church|44.8025|-68.7429|baptist|559 N Main St|Brewer|ME|04412|(207) 989-6852|http://www.tcbcbrewer.com/
+o50509967080425|The Rock Church Orono|44.9061|-68.6911||6 Stillwater Ave|Orono|ME|04473|(207) 942-9977|http://trcbangor.com/orono
+o52194827934361|The Ashville Church|44.4900|-68.1250||149 Ashville Rd|Sullivan|ME|04664|(207) 217-9992|http://www.ashvillecc.weebly.com/
+o55949703284725|Seventh Day Adventist Church|44.5393|-68.4352|adventist|8 Friendship Wy|Ellsworth|ME|04605|(207) 664-0829|https://ellsworthme.adventistchurch.org/
+o59336739450239|Illuminate Church|44.7960|-68.7654||35 Church St|Brewer|ME|04412|(207) 401-8973|http://www.illuminatemaine.org/
+o60167818995145|Stockton Springs Community Church|44.4909|-68.8575|nondenom|20 Church St|Stockton Springs|ME|04981|(207) 567-7722|http://www.stocktonspringschurch.com/
+o63851648553725|First United Methodist Church of Bangor|44.8249|-68.7694|methodist|703 Essex St|Bangor|ME|04401|(207) 945-9567|http://www.fumcbangor.org/
+o67847188354455|Christ Church Anglican|44.5719|-68.7956|episcopal|86 Main St Lower Level|Bucksport|ME|04416|(207) 745-2946|https://www.christchurchmaine.com/
+o76684433530894|Searsport Congregational Methodist Church|44.4586|-68.9245|ucc|43 E Main St|Searsport|ME|04974|(207) 548-2239|http://sears.com
+o80399908324|Blue Hill Christian Fellowship|44.4665|-68.6359||1157 Pleasant St|Blue Hill|ME|04614|(207) 669-5471|https://bluehillchristianfellowship.org/
+o81810588663541|New Life Apostolic Church|44.9364|-68.6967|pentecostal|1136 Bennoch Rd|Old Town|ME|04468|(207) 827-4554|http://www.newlifemaine.com/
+o81907864779831|Second Congregational Church|44.7683|-68.7830|ucc|607 S Main St|Brewer|ME|04412|(207) 989-7930|http://brewer4cchurch.org/
+o83644755489066|Dedham Congregational Church|44.6921|-68.6586|ucc|209 Mill Rd|Dedham|ME|04429|(207) 843-7646|http://www.dhparish.org/dedham
+o84932007346563|Christ the Savior Orthodox Church|44.7768|-68.7787|orthodox|425 S Main St|Brewer|ME|04412|(207) 478-3088|https://orthodoxmaine.org/
+o90717987678263|St. Mary & St. Jude Parish Center|44.2917|-68.2877||5 Kimball Rd|Mt Desert|ME|04662|(207) 276-5588|http://www.maryjude.org/
+o93367463845192|New Hope Church|44.9102|-68.6872||335 Bennoch Rd|Old Town|ME|04489|(207) 814-8823|https://www.youtube.com/@newhopechurchbgr/streams
+o94111243353694|The Mansion Church|44.8067|-68.7715||96 Center St|Bangor|ME|04401|(207) 249-9154|http://www.themansionchurch.org/contact-us.php
+o95781560386865|CityReach Ellsworth|44.5416|-68.4189||27 High St|Ellsworth|ME|04605|(207) 412-0660|http://ellsworth.cityreachnetwork.org
+r18629480|Newman Center|44.8937|-68.6733|catholic|83 College Avenue|Orono|ME|04473|(207) 866-2155|http://www.newmancenter.com
+w104214912|Redeemer Lutheran Church|44.8193|-68.7700|lutheran|540 Essex Street|Bangor|ME|04401|(207) 945-3166|https://www.youtube.com/channel/UCfwy22JKBd_fH0fnMIPaEVw/
 w1080942055|Union Congregational Church|44.0738|-68.6340|ucc|41 Church Road|Isle Au Haut|ME|04645
 w1159707641|West Hampden Baptist Church|44.7525|-68.8914|baptist|574 Western Avenue|Hampden|ME|04444|(207) 862-6070|https://westhampdenbaptistchurch.net/
 w1164995065|Church|44.8030|-68.7752||57 Court Street|Bangor|ME|04401
-w1165033859|Bangor Church of Christ|44.8065|-68.7890|churchofchrist|516 Union Street|Bangor|ME|04401
-w1165075798|Saint Mary Catholic Church|44.8173|-68.8018|catholic|768 Ohio Street|Bangor|ME|04401|(207) 217-6740
-w1174312846|Saint Patricks Episcopal Church|44.7973|-68.7602|episcopal|21 Holyoke Street|Brewer|ME|04412
-w1174316387|First Congregational Church of Brewer|44.7960|-68.7655|ucc|35 Church Street|Brewer|ME|04412
-w1174316388|First United Methodist Church|44.7939|-68.7664|methodist|40 South Main Street|Brewer|ME|04412
-w1174317618|Calvary Baptist Church|44.7954|-68.7604|baptist|61 State Street|Brewer|ME|04412
+w1165033859|Bangor Church of Christ|44.8065|-68.7890|churchofchrist|516 Union Street|Bangor|ME|04401|(207) 942-4176|http://bangorchurchofchrist.com/
+w1165075798|Saint Mary Catholic Church|44.8173|-68.8018|catholic|768 Ohio Street|Bangor|ME|04401|(207) 217-6740|http://www.stpaultheapostleparish.org
+w1174312846|Saint Patricks Episcopal Church|44.7973|-68.7602|episcopal|21 Holyoke Street|Brewer|ME|04412|(207) 989-1308|http://www.stpatsbrewer.org/
+w1174316387|First Congregational Church of Brewer|44.7960|-68.7655|ucc|35 Church Street|Brewer|ME|04412|(207) 989-7350|http://www.firstcongregationalbrewer.org
+w1174316388|First United Methodist Church|44.7939|-68.7664|methodist|40 South Main Street|Brewer|ME|04412|(207) 989-7310
+w1174317618|Calvary Baptist Church|44.7954|-68.7604|baptist|61 State Street|Brewer|ME|04412|(207) 989-3912|http://www.cbcbrewer.org/
 w1174860041|United Methodist Church|44.9215|-68.6738|methodist|726 Stillwater Avenue|Old Town|ME|04468|(207) 827-3559|https://www.facebook.com/oldtownunitedmethodistchurch/|Su 10:30
-w1230444833|Trinity Episcoal Church|44.3854|-68.8029|episcopal|150 Perkins Street|Castine|ME|04421
-w1230444834|Our Lady of Holy Hope Catholic Church|44.3848|-68.8035|catholic|137 Perkins Street|Castine|ME|04421|(207) 469-3322
+w1230444833|Trinity Episcoal Church|44.3854|-68.8029|episcopal|150 Perkins Street|Castine|ME|04421|(207) 326-4180|https://trinitycastine.org/
+w1230444834|Our Lady of Holy Hope Catholic Church|44.3848|-68.8035|catholic|137 Perkins Street|Castine|ME|04421|(207) 469-3322|https://www.parishesonline.com/find/stella-maris-parish
 w1255426249|Fellowship Gym|44.7946|-68.7619|baptist|11 Family Center Lane|Bangor|ME|04412
 w1255426250|Fellowship Hall|44.7943|-68.7616|baptist|12 Family Center Lane|Brewer|ME|04412
-w1306212107|Sandy Point Congregational Church|44.5121|-68.8144|ucc||Sandy Point|ME
+w1306212107|Sandy Point Congregational Church|44.5121|-68.8144|ucc||Sandy Point|ME||(207) 567-3073|http://www.sandypointcongregationalchurch.org
 w1306243180|Saint Gabriel Catholic Church|44.6313|-68.8554|catholic|435 South Main Street|Winterport|ME|04496|(207) 217-6740
-w1361168036|Apostolic Lighthouse Church|44.8002|-68.7888|pentecostal|517 Hammond Street|Bangor|ME|04401
-w1396432908|First United Methodist Church|44.7311|-68.8258|methodist|14 Center Drive|Orrington|ME|04474
-w1409557618|Second Baptist Church of Islesboro|44.2900|-68.9083|baptist|108 Main Road|Islesboro|ME|04848
+w1361168036|Apostolic Lighthouse Church|44.8002|-68.7888|pentecostal|517 Hammond Street|Bangor|ME|04401|(207) 942-2517|http://apostoliclighthouse.net
+w1396432908|First United Methodist Church|44.7311|-68.8258|methodist|14 Center Drive|Orrington|ME|04474|(207) 825-4414|http://athensfirstumc.org
+w1409557618|Second Baptist Church of Islesboro|44.2900|-68.9083|baptist|108 Main Road|Islesboro|ME|04848|(207) 734-2278
 w1409641131|Saint Mary of the Isles Catholic Church|44.2748|-68.9112|catholic|Pendleton Point Road|Islesboro|ME|04848|(207) 236-4785
 w1409641132|Christ Church Dark Harbor|44.2571|-68.9125|nondenom|105 Christ Church Road|Islesboro|ME|04848
-w1450158600|Saint Thomas Anglican Church|44.5759|-68.4696|episcopal|373 Bangor Road|Ellsworth|ME|04605
+w1450158600|Saint Thomas Anglican Church|44.5759|-68.4696|episcopal|373 Bangor Road|Ellsworth|ME|04605|(207) 667-2001|http://www.stthomasanglican.net/
 w1511177070|Our Lady of the Lake Church|44.6681|-68.5350|catholic|5 Finnegan Drive|Dedham|ME|04429|(207) 667-2342
 w1520222341|Saint Vincent de Paul Catholic Church|44.5731|-68.7925|catholic|60 Franklin Street|Bucksport|ME|04416|(207) 469-3322
 w1520222416|Saint Mary Star of the Sea Catholic Church|44.1563|-68.6598|catholic|8 Granite Street|Stonington|ME|04681|(207) 469-3322
 w1520223368|Saint Ann Catholic Church|44.9191|-68.6285|catholic|84 Main Street|Bradley|ME|04411|(207) 827-4000
-w1575914694|Chruch of the Redeemer|44.4739|-68.1880|episcopal||Sorrento|ME
-w180074347|Bar Harbor Congregational Church|44.3874|-68.2062|ucc|29 Mount Desert Street|Bar Harbor|ME|04609
-w192395508|Saint Joseph Catholic Church|44.8023|-68.7446|catholic|531 North Main Street|Brewer|ME|04412|(207) 217-6740
-w192836756|Saint John Catholic Church|44.8037|-68.7610|catholic|217 York Street|Bangor|ME|04401|(207) 942-6941
-w216136846|Church of the Open Door|44.7541|-68.8237||270 Main Road North|Hampden|ME|04444
+w1575914694|Chruch of the Redeemer|44.4739|-68.1880|episcopal|60 Bay View Ave|Sorrento|ME|04677|(207) 422-3955|https://www.sorrentovia.org/church-of-the-redeemer
+w180074347|Bar Harbor Congregational Church|44.3874|-68.2062|ucc|29 Mount Desert Street|Bar Harbor|ME|04609|(207) 288-3280|https://us02web.zoom.us/j/820079433
+w192395508|Saint Joseph Catholic Church|44.8023|-68.7446|catholic|531 North Main Street|Brewer|ME|04412|(207) 217-6740|http://stjosephscatholicchurchrectory.placeweb.site
+w192836756|Saint John Catholic Church|44.8037|-68.7610|catholic|217 York Street|Bangor|ME|04401|(207) 942-6941|https://stpaulbangor.me
+w216136846|Church of the Open Door|44.7541|-68.8237||270 Main Road North|Hampden|ME|04444|(207) 862-4010|http://www.lifeatopendoor.com
 w222035323|Union Street Brick Church|44.7987|-68.7734||126 Union Street|Bangor|ME|04401
 w238413423|First Congregational Church of Ellsworth|44.5431|-68.4247|ucc|2 Church Street|Ellsworth|ME|04605|(207) 667-8321|http://www.fccellsworth.org/
-w414024085|Southwest Harbor Congregational Church|44.2810|-68.3257|ucc|315 Main Street|Southwest Harbor|ME|04679
+w414024085|Southwest Harbor Congregational Church|44.2810|-68.3257|ucc|315 Main Street|Southwest Harbor|ME|04679|(207) 244-4300|http://www.swhcc.com/
 w414691521|Backside Redemption Church|44.2634|-68.3936||735 Tremont Road|Seal Cove|ME|04674
 w414716502|Tremont Congregational Church|44.2529|-68.3541|ucc|171 Tremont Road|Seal Cove|ME|04674
-w425441899|Birch Harbor Baptist Church|44.3896|-68.0411|baptist|470 Main Street|Birch Harbor|ME
+w425441899|Birch Harbor Baptist Church|44.3896|-68.0411|baptist|470 Main Street|Birch Harbor|ME|04613|(207) 963-9126|http://www.birchharbor.org/
 w426309266|Acadia Friends Meeting House|44.2919|-68.2881|quaker|1 Kimball Road|Bar Harbor|ME|04609
-w456635738|All Souls Congregational Church|44.8025|-68.7677|ucc|10 Broadway|Bangor|ME|04401
-w456635751|Saint John's Episcopal Church|44.8052|-68.7690|episcopal|225 French Street|Bangor|ME|04401|(207) 947-0156
-w458061036|Messiah Baptist Church|44.8179|-68.8054|baptist|985 Union Street|Bangor|ME|04401|(207) 947-7950
-w469211622|Kenduskeag Union Church|44.9190|-68.9331|||Kenduskeag|ME
-w483506398|Saint Saviour's Episcopal Church|44.3872|-68.2070|episcopal|41 Mount Desert Street|Bar Harbor|ME|04609
+w456635738|All Souls Congregational Church|44.8025|-68.7677|ucc|10 Broadway|Bangor|ME|04401|(207) 942-7354|http://www.allsoulsbangor.com/
+w456635751|Saint John's Episcopal Church|44.8052|-68.7690|episcopal|225 French Street|Bangor|ME|04401|(207) 947-0156|http://www.stjohnsbangor.org/
+w458061036|Messiah Baptist Church|44.8179|-68.8054|baptist|985 Union Street|Bangor|ME|04401|(207) 947-7950|https://www.bigwebpages.com
+w469211622|Kenduskeag Union Church|44.9190|-68.9331||826 Kenduskeag Levant Rd|Kenduskeag|ME|04450|(207) 884-6403|http://kenduskeagchurch.org/
+w483506398|Saint Saviour's Episcopal Church|44.3872|-68.2070|episcopal|41 Mount Desert Street|Bar Harbor|ME|04609|(207) 288-4215|http://www.stsaviours.me/
 w522594871|Old Town Christian Fellowship|44.9345|-68.6443||64 Water Street|Old Town|ME|04468|(207) 827-9234|https://www.oldtowncf.com/|We 18:30; Su 10:00
 w522594906|Saint James Episcopal Church|44.9345|-68.6460|episcopal|132 Center Street|Old Town|ME|04468|(207) 827-5013|https://stjamesoldtown.org/|Su 10:00
-w524428962|Holy Family Catholic Church|44.9302|-68.6453|catholic|425 Main Street|Old Town|ME|04468|(207) 827-4000
-w525681010|United Baptist Church|44.9351|-68.6497|baptist|86 Middle Street|Old Town|ME|04468
+w524428962|Holy Family Catholic Church|44.9302|-68.6453|catholic|425 Main Street|Old Town|ME|04468|(207) 827-4000|https://resurrectionofthelord.org/online-giving
+w525681010|United Baptist Church|44.9351|-68.6497|baptist|86 Middle Street|Old Town|ME|04468|(207) 827-2024|http://www.ubcOldtown.org/
 w530897350|Saunders Memorial Church|44.2866|-68.6999|||Brooksville|ME
-w544816089|St Andrew Lutheran Church|44.5273|-68.3892|lutheran|175 Downeast Highway|Ellsworth|ME|04605
-w544882724|Ellsworth Church of the Nazarene|44.5175|-68.3967|nazarene|445 High Street|Ellsworth|ME|04605
+w544816089|St Andrew Lutheran Church|44.5273|-68.3892|lutheran|175 Downeast Highway|Ellsworth|ME|04605|(207) 667-7641|http://www.standrewme.org/
+w544882724|Ellsworth Church of the Nazarene|44.5175|-68.3967|nazarene|445 High Street|Ellsworth|ME|04605|(207) 667-6785|http://ellsworthnazarene.org/
 w549055095|First Congregational Church|44.9468|-68.6451|ucc|124 Main Road|Milford|ME|04461
-w549610403|Ellsworth Assembly of God|44.5180|-68.4035|pentecostal|131 Beechland Road|Ellsworth|ME|04605|(207) 667-8998|||w
-w560752597|Union Church of Vinalhaven|44.0485|-68.8304||25 East Main Street|Vinalhaven|ME|04863
-w589950748|Orono United Methodist Church|44.8842|-68.6705|methodist|36 Oak Street|Orono|ME|04473
-w608149022|Saint Matthew Catholic Church|44.7458|-68.8446|catholic|70 Western Avenue|Hampden|ME|04444|(207) 217-6740
-w637633231|Columbia Street Baptist Church|44.8005|-68.7730|baptist|63 Columbia Street|Bangor|ME|04401
-w637633239|Hammond Street Congregational Church|44.8010|-68.7742|ucc|28 High Street|Bangor|ME|04401|(207) 942-4381
-w697877463|Island Lighthouse Church|44.3884|-68.3325||1184 State Highway 102|Trenton|ME||(207) 288-3048|http://www.islandlighthousechurch.com/
-w717905669|Trinitarian Congregational Parish of Castine|44.3891|-68.7999|ucc|68 Main Street|Castine|ME|04421
+w549610403|Ellsworth Assembly of God|44.5180|-68.4035|pentecostal|131 Beechland Road|Ellsworth|ME|04605|(207) 667-8998|http://www.ellsworthassembly.org/||w
+w560752597|Union Church of Vinalhaven|44.0485|-68.8304||25 East Main Street|Vinalhaven|ME|04863|(207) 863-2598|http://unionchurchvh.com
+w589950748|Orono United Methodist Church|44.8842|-68.6705|methodist|36 Oak Street|Orono|ME|04473|(207) 866-4605|https://www.oronoumc.org/
+w608149022|Saint Matthew Catholic Church|44.7458|-68.8446|catholic|70 Western Avenue|Hampden|ME|04444|(207) 217-6740|http://www.stmatthewsbedford.org
+w637633231|Columbia Street Baptist Church|44.8005|-68.7730|baptist|63 Columbia Street|Bangor|ME|04401|(207) 945-6616|http://www.csbcbangor.org/
+w637633239|Hammond Street Congregational Church|44.8010|-68.7742|ucc|28 High Street|Bangor|ME|04401|(207) 942-4381|http://hammondstreetchurch.org/
+w697877463|Island Lighthouse Church|44.3884|-68.3325||1184 State Highway 102|Trenton|ME|04609|(207) 288-3048|http://www.islandlighthousechurch.com/
+w717905669|Trinitarian Congregational Parish of Castine|44.3891|-68.7999|ucc|68 Main Street|Castine|ME|04421|(207) 326-9486|http://www.tcpoc.org/
 w744777538|Manset Union Church|44.2659|-68.3097||192 Seawall Road|Southwest Harbor|ME|04679
-w787136756|Saint Teresa Catholic Church|44.7766|-68.7788|catholic|425 South Main Street|Brewer|ME|04412|(207) 217-6740
-w795466898|North Bucksport Methodist Church|44.6495|-68.8240|methodist||Winterport|ME
-w813675835|Holy Redeemer Catholic Church|44.3862|-68.2081|catholic|56 Mount Desert Street|Bar Harbor|ME|04609|(207) 288-3535|||w
-w813677511|First Baptist Church of Bar Harbor|44.3846|-68.2071|baptist|46 Ledgelawn Avenue|Bar Harbor|ME|04609
+w787136756|Saint Teresa Catholic Church|44.7766|-68.7788|catholic|425 South Main Street|Brewer|ME|04412|(207) 217-6740|http://stpaulbangor.me
+w795466898|North Bucksport Methodist Church|44.6495|-68.8240|methodist|1147 River Rd|Winterport|ME|04416|(207) 469-3622|http://nbumcmaine.wordpress.com/
+w813675835|Holy Redeemer Catholic Church|44.3862|-68.2081|catholic|56 Mount Desert Street|Bar Harbor|ME|04609|(207) 288-3535|http://hc-catholics.org/mass-times/||w
+w813677511|First Baptist Church of Bar Harbor|44.3846|-68.2071|baptist|46 Ledgelawn Avenue|Bar Harbor|ME|04609|(207) 288-3563|http://www.fbcbarharbor.com/
 w813745093|Our Lady Star of the Sea Catholic Church|44.2617|-68.2315|catholic|98 Main Street|Islesford|ME|04646|(207) 288-3535
 w813745171|Islesford Congregational Church|44.2621|-68.2360|ucc|44 Main Street|Islesford|ME|04646
-w813955083|Penobscot United Methodist Church|44.4638|-68.7100|methodist|14 Southern Bay Road|Penobscot|ME|04476||https://www.penobscotumc.org/
-w814276580|Church of Our Father Episcopal Church|44.4208|-68.2500|episcopal|91 Bar Harbor Road|Bar Harbor|ME|04609
+w813955083|Penobscot United Methodist Church|44.4638|-68.7100|methodist|14 Southern Bay Road|Penobscot|ME|04476|(207) 326-9488|https://www.penobscotumc.org/
+w814276580|Church of Our Father Episcopal Church|44.4208|-68.2500|episcopal|91 Bar Harbor Road|Bar Harbor|ME|04609|(207) 288-4849|http://churchofourfather.org
 w814760366|Olsen Memorial Church|44.2400|-68.3438||176 Harbor Drive|Bass Harbor|ME|04653
 w815071528|Saint Peter Catholic Church|44.2690|-68.3136|catholic|5 Ocean House Road|Manset|ME|04768|(207) 288-3535
-w815241676|Saint Johns Episcopal Church|44.2813|-68.3197|episcopal|29 High Road|Southwest Harbor|ME|04679
+w815241676|Saint Johns Episcopal Church|44.2813|-68.3197|episcopal|29 High Road|Southwest Harbor|ME|04679|(207) 244-3229|http://weblogger.com/
 w815695896|Saint Ignatius of Loyola Catholic Church|44.2942|-68.2935|catholic|8 Lookout Way|Northeast Harbor|ME|04662|(207) 288-3535
-w815773327|Saint Joseph Catholic Church|44.5428|-68.4193|catholic|231 Main Street|Ellsworth|ME|04605|(207) 667-2342
+w815773327|Saint Joseph Catholic Church|44.5428|-68.4193|catholic|231 Main Street|Ellsworth|ME|04605|(207) 667-2342|http://www.stjosephellsworth.org
 w870908144|First Baptist Churc|44.4675|-68.3205|baptist||Lamoine|ME
 w871402848|Thomas School of Dance|44.8006|-68.7757||193 Union Street|Bangor|ME|04401|(207) 945-3457|http://thomasschoolofdance.com/|Mo-Th 16:00-19:30, Sa 09:00-14:00
 w871405641|Saint George Greek Orthodox Church|44.7975|-68.7776|orthodox|90 Sanford Street|Bangor|ME|04401|(207) 945-9588|https://www.stgeorge.me.goarch.org/
-w876348386|Church of Universal Fellowship|44.8811|-68.6734||84 Main Street|Orono|ME|04473
+w876348386|Church of Universal Fellowship|44.8811|-68.6734||84 Main Street|Orono|ME|04473|(207) 866-3655
 w878958882|Saint Ann Catholic Church|44.9427|-68.6522|catholic|6 Down Street|Indian Island|ME|04468|(207) 454-0680
-w891350453|First Baptist Church Brooklin|44.2673|-68.5689|baptist|18 Bay Road|Brooklin|ME
+w891350453|First Baptist Church Brooklin|44.2673|-68.5689|baptist|18 Bay Road|Brooklin|ME|04616|(207) 359-8895

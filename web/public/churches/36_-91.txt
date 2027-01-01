@@ -1,17 +1,17 @@
 n1570005530|Marmaduke First Baptist Church|36.1890|-90.3827|baptist|304 North 1st Street|Marmaduke|AR|72443|(870) 597-2725|http://www.mfbcfamily.com/
 n1570019418|Marmaduke General Baptist Church|36.1847|-90.3852|baptist||Marmaduke|AR
-n2104358209|Hillcrest Church of Christ|36.0666|-90.5826|churchofchrist||Paragould|AR
-n2884317564|First Baptist|36.7613|-90.4104|baptist||Poplar Bluff|MO
+n2104358209|Hillcrest Church of Christ|36.0666|-90.5826|churchofchrist|7208 W Kingshighway|Paragould|AR|72450|(870) 239-9468|http://www.hillcrestcofc.com/
+n2884317564|First Baptist|36.7613|-90.4104|baptist|551 N Westwood Blvd|Poplar Bluff|MO|63901|(573) 785-1431|http://www.fbcpb.org/
 n358023485|Bark Camp Church|36.2478|-90.0870|||Kennett|MO
-n358023728|Bay Springs Church|36.7448|-90.5281|||Poplar Bluff|MO
+n358023728|Bay Springs Church|36.7448|-90.5281|baptist|6722 Co Rd 450|Poplar Bluff|MO|63901
 n358024188|Bethel Church|36.5148|-90.7654|||Success|MO
 n358024190|Bethel Church|36.6656|-90.5193|||Poplar Bluff|MO
 n358024404|Bethlehem Temple Church|36.7309|-90.3157|||Poplar Bluff|MO
-n358024567|Black Creek Church|36.7417|-90.4548|||Poplar Bluff|MO
+n358024567|Black Creek Church|36.7417|-90.4548|baptist|549 County Road 467|Poplar Bluff|MO|63901|(573) 776-7808
 n358024604|Black River Church|36.6909|-90.2820|||Poplar Bluff|MO
 n358024892|Bone Camp Church|36.1053|-90.2490|||Cardwell|MO
-n358025268|Brown Church|36.9801|-90.1009|||Puxico|MO
-n358025308|Browns Chapel|36.6617|-90.2434|||Poplar Bluff|MO
+n358025268|Brown Church|36.9801|-90.1009|baptist|25084 County Road 275|Puxico|MO|63960|(573) 222-6334
+n358025308|Browns Chapel|36.6617|-90.2434|||Poplar Bluff|MO|63932
 n358025447|Bucoda Church|36.0912|-90.2190|||Senath|MO
 n358025524|Buncomb Church|36.5067|-90.5848|||Naylor|MO
 n358025874|Calvary Church|36.6106|-90.2882|||Qulin|MO
@@ -25,30 +25,30 @@ n358028591|Depoyster Church|36.7256|-90.1776|||Fisk|MO
 n358028942|Duck Creek Church|36.9403|-90.1301|||Puxico|MO
 n358029269|El Bethel Church|36.5306|-90.4526|||Neelyville|MO
 n358029462|Emmanuel Missionary Church|36.7259|-90.3832|||Poplar Bluff|MO
-n358030608|Friendship Church|36.2992|-90.0148|||Kennett|MO
-n358030609|Friendship Church|36.5456|-90.4079|||Neelyville|MO
+n358030608|Friendship Church|36.2992|-90.0148|baptist|21225 State Hwy EE|Kennett|MO|63857|(573) 888-2100|http://www.friendshipbaptistkennett.com/
+n358030609|Friendship Church|36.5456|-90.4079|baptist|2324 Co Rd 248|Neelyville|MO|63954|(573) 989-4021
 n358030886|Giles Church|36.7289|-90.3157|||Poplar Bluff|MO
 n358031851|Harkeys Chapel|36.1117|-90.1154|||Senath|MO
 n358032289|Hemphill Church|36.2162|-90.0148|||Kennett|MO
-n358032745|Hobbs Chapel|36.8378|-90.1993|||Fisk|MO
+n358032745|Hobbs Chapel|36.8378|-90.1993||15243 Co Rd 495|Fisk|MO|63936|(573) 380-5711|https://www.moumethodist.org/churchdetail/1717534
 n358032788|Hollis Church|36.9167|-90.0404|||Dexter|MO
 n358032873|Hopkins Chapel|36.5359|-90.0487|||Campbell|MO
 n358033128|Independence Church|36.5317|-90.5362|||Neelyville|MO
 n358033586|Johnson Chapel|36.1687|-90.1220|||Senath|MO
 n358033594|Johnson Island Church|36.1887|-90.0515|||Kennett|MO
 n358034040|Landreth Church|36.7339|-90.2751|||Poplar Bluff|MO
-n358034253|Liberty Church|36.6764|-90.3348|||Poplar Bluff|MO
+n358034253|Liberty Church|36.6764|-90.3348|baptist|6255 Highway 53|Poplar Bluff|MO|63901|(573) 712-3557
 n358034539|Little Brown Church|36.4037|-90.0676|||Holcomb|MO
-n358034541|Little Brown Church|36.7220|-90.3793|||Poplar Bluff|MO
+n358034541|Little Brown Church|36.7220|-90.3793||2128 County Road 608|Poplar Bluff|MO|63901|(573) 776-4765
 n358034560|Little Dump Church|36.7192|-90.2462|||Poplar Bluff|MO
 n358034598|Little Vine Church|36.6889|-90.2284|||Poplar Bluff|MO
 n358034712|Lone Oak Church|36.6078|-90.0156|||Malden|MO
 n358034716|Lone Prairie Church|36.5451|-90.2296|||Qulin|MO
 n358034736|Lone Star Church|36.7226|-90.3965|||Poplar Bluff|MO
-n358034919|Lulu Church|36.0729|-90.1769|||Hornersville|MO
+n358034919|Lulu Church|36.0729|-90.1769|baptist|5804 Co Rd 643|Hornersville|MO|63876|(573) 738-2070
 n358034940|Lynne Oak Church|36.4667|-90.0129|||Clarkton|MO
 n358035106|Maple Grove Church|36.3676|-90.0509|||Holcomb|MO
-n358036090|Morning Star Church|36.7306|-90.3337|||Poplar Bluff|MO
+n358036090|Morning Star Church|36.7306|-90.3337|baptist|19 County Road 613|Poplar Bluff|MO|63932|(573) 785-5622
 n358036550|Mount Olive Church|36.9501|-90.0601|||Puxico|MO
 n358036812|Mount Sinai Church|36.7076|-90.4334|||Poplar Bluff|MO
 n358037828|New Hope Church|36.5376|-90.7473|||Success|MO
@@ -59,7 +59,7 @@ n358039283|Phillips Church|36.0281|-90.0431|||Hornersville|MO
 n358039434|Pleasant Grove Church|36.6495|-90.4834|||Poplar Bluff|MO
 n358039488|Pleasant Hill Church|36.7192|-90.2223|||Poplar Bluff|MO
 n358039652|Pleasant Valley Church|36.3495|-90.0368|||Holcomb|MO
-n358039658|Pleasant Valley Church|36.9187|-90.2101|||Puxico|MO
+n358039658|Pleasant Valley Church|36.9187|-90.2101|baptist|20848 County Road 297|Puxico|MO|63960|(573) 222-3833|http://pleasantvalleybaptist.org
 n358039745|Pool Church|36.2815|-90.0662|||Kennett|MO
 n358040014|Providence Church|36.8948|-90.1337|||Puxico|MO
 n358040279|Ripley Chapel|36.5845|-90.8235|||Doniphan|MO
@@ -73,23 +73,23 @@ n358042491|Spring Hill Church|36.6731|-90.6998|||Poplar Bluff|MO
 n358042706|Stillcamp Church|36.6003|-90.3946|||Poplar Bluff|MO
 n358043736|Tabernacle of Charity Church|36.7278|-90.3165|||Poplar Bluff|MO
 n358044092|Trinity Missionary Church|36.6470|-90.4201|||Poplar Bluff|MO
-n358044182|Twin Springs Church|36.7303|-90.4815|||Poplar Bluff|MO
-n358044512|Varney River Church|36.3137|-90.0501|||Kennett|MO
+n358044182|Twin Springs Church|36.7303|-90.4815|baptist|1459 Highway M|Poplar Bluff|MO|63901|(573) 785-5700
+n358044512|Varney River Church|36.3137|-90.0501|baptist|22250 County Road 411|Kennett|MO|63857|(573) 888-2123
 n358045351|Webb Church|36.6309|-90.2009|||Qulin|MO
 n358045420|West Point Church|36.5889|-90.7715|||Doniphan|MO
 n358045460|West Union Church|36.9934|-90.0593|||Puxico|MO
 n358045630|Whitaker Church|36.4641|-90.1218|||Saint Francis|MO
-n358047214|Friendship Church|36.6356|-90.5654|||Naylor|MO
+n358047214|Friendship Church|36.6356|-90.5654|baptist|3395 Highway V|Naylor|MO|63945|(573) 989-6555
 n358047355|Barks Church|36.5603|-90.4490|||Neelyville|MO
 n358047421|Providence Church|36.2151|-90.1107|||Kennett|MO
 n358047487|Bethany Church|36.6153|-90.0679|||Bernie|MO
-n358051677|Second Baptist Church|36.7584|-90.3954|baptist||Poplar Bluff|MO
-n358051679|Sacred Heart Church|36.7581|-90.4004|catholic||Poplar Bluff|MO
+n358051677|Second Baptist Church|36.7584|-90.3954|baptist|503 W Pine St|Poplar Bluff|MO|63901|(573) 785-3336|http://www.secondbaptistpb.com/
+n358051679|Sacred Heart Church|36.7581|-90.4004|catholic|825 Vine St|Poplar Bluff|MO|63901|(573) 727-9948|http://www.dioscg.org/
 n358051682|Mount Olive Church|36.7559|-90.3865|||Poplar Bluff|MO
 n358051685|First Baptist Church|36.7653|-90.3962|baptist||Poplar Bluff|MO
 n358051713|Cravens Chapel|36.7348|-90.4271|||Poplar Bluff|MO
 n358051870|Antioch Church|36.5945|-90.6720|||Naylor|MO
-n358052046|Egypt Church|36.9495|-90.1876|||Puxico|MO
+n358052046|Egypt Church|36.9495|-90.1876|nondenom|4982 County Road 280|Puxico|MO|63960|(573) 957-8318|http://dknottsdavaknottsd.wix.com/-egypt-church
 n358052494|West Mount Pleasant Church|36.9206|-90.0012|||Bloomfield|MO
 n358055567|Providence Church|36.7484|-90.3162|||Poplar Bluff|MO
 n358056389|Friendship Church|36.5545|-90.5115|||Neelyville|MO
@@ -104,9 +104,9 @@ n358056531|Bethlehem Church|36.5714|-90.8240|||Doniphan|MO
 n358060228|New Hope Church|36.1126|-90.2318|||Senath|MO
 n358060273|Nesbit Church|36.1120|-90.1157|||Senath|MO
 n358060327|Gibson Church|36.4281|-90.0318|||Holcomb|MO
-n358060619|Lone Oak Church|36.6387|-90.2473|||Qulin|MO
+n358060619|Lone Oak Church|36.6387|-90.2473|baptist|12104 Highway 51|Qulin|MO|63932|(918) 616-6201
 n358060706|Lone Hill Church|36.7006|-90.5379|||Poplar Bluff|MO
-n358062948|Agee Church|36.8203|-90.4282|||Poplar Bluff|MO
+n358062948|Agee Church|36.8203|-90.4282||38 Co Rd 525|Poplar Bluff|MO|63901|(573) 778-5529|http://www.ageefellowship.com/
 n358062950|Agee Church|36.8262|-90.4429|||Poplar Bluff|MO
 n358063034|Harmony Church|36.9384|-90.6960|||Ellsinore|MO
 n358063075|Bellview Church|36.7247|-90.7603|||Doniphan|MO
@@ -118,13 +118,13 @@ n358063751|Evangelistic Center Church|36.9842|-90.7726|||Ellsinore|MO
 n358063873|Good Hope Church|36.7992|-90.8754|||Grandin|MO
 n358063874|Good Hope Church|36.8070|-90.5276|||Poplar Bluff|MO
 n358063923|Hamtown Church|36.8723|-90.3332|||Poplar Bluff|MO
-n358064177|Little Brushy Church|36.9059|-90.2998|||Poplar Bluff|MO
+n358064177|Little Brushy Church|36.9059|-90.2998||8348 Missouri T|Poplar Bluff|MO|63966|(573) 222-7920
 n358064265|Macedonia Church|36.7775|-90.8624|||Grandin|MO
 n358064372|Mount Carmel Church|36.8959|-90.7971|||Ellsinore|MO
 n358064465|Mount Zion Church|36.9192|-90.4073|||Poplar Bluff|MO
 n358064498|New Bethany Church|36.8087|-90.3279|||Poplar Bluff|MO
 n358064509|New Home Church|36.5492|-90.8862|||Doniphan|MO
-n358064513|New Home Church|36.7656|-90.3346|||Poplar Bluff|MO
+n358064513|New Home Church|36.7656|-90.3346|baptist|1864 Highway AA|Poplar Bluff|MO|63901|(573) 686-2874|http://newhomepb.com/
 n358064530|New Hope Church|36.8673|-90.7346|||Ellsinore|MO
 n358064565|Oak Grove Church|36.6603|-90.7928|||Doniphan|MO
 n358064569|Oak Grove Church|36.8006|-90.4501|||Poplar Bluff|MO
@@ -136,7 +136,7 @@ n358064998|Shiloh Church|36.7909|-90.7996|||Grandin|MO
 n358065041|Smith Chapel|36.8873|-90.7707|||Ellsinore|MO
 n358065052|Snyder Ditch Church|36.7989|-90.2623|||Poplar Bluff|MO
 n358065123|Taskee Church|36.9959|-90.4515|||Williamsville|MO
-n358065146|Township Line Church|36.7578|-90.4646|||Poplar Bluff|MO
+n358065146|Township Line Church|36.7578|-90.4646|||Poplar Bluff|MO|63901|(573) 718-4000
 n358065776|Bethel Chapel|36.8556|-90.6176|||Poplar Bluff|MO
 n358065778|Garrettville Church|36.8498|-90.5018|||Poplar Bluff|MO
 n358065782|Cane Creek Church|36.8131|-90.5248|||Poplar Bluff|MO
@@ -150,10 +150,10 @@ n358065852|Wilson Church|36.6395|-90.9229|||Doniphan|MO
 n358065858|Church of God|36.7245|-90.8162|pentecostal||Doniphan|MO
 n358065861|Bethany Church|36.6526|-90.7604|||Doniphan|MO
 n358065917|Mount Pleasant Church|36.6570|-90.8379|||Doniphan|MO
-n358066322|Green Forest Church|36.7668|-90.4656|||Poplar Bluff|MO
+n358066322|Green Forest Church|36.7668|-90.4656|churchofchrist|2535 Township Line Rd|Poplar Bluff|MO|63901|(573) 785-1007|http://greenforestchurchofchrist.org/
 n358966995|Austin Church|36.3813|-90.1203|||Piggott|AR
 n358967749|Bethlehem Church|36.2874|-90.4395|||Lafe|AR
-n358967830|Big T Church|36.4265|-90.6401|||Corning|AR
+n358967830|Big T Church|36.4265|-90.6401|pentecostal|402 County Road 135|Corning|AR|72422|(870) 351-9097|http://www.bigtchurch.com/
 n358967944|Blue Cane Chapel|36.2165|-90.2129|||Rector|AR
 n358968139|Boydsville Church|36.3351|-90.4101|||McDougal|AR
 n358968193|Brazil Church|36.4681|-90.6759|||Success|AR
@@ -164,7 +164,7 @@ n358968559|Cache Valley Church|36.4345|-90.3457|||McDougal|AR
 n358968592|Calls Church|36.3424|-90.1567|||Piggott|AR
 n358969670|Commisary Church|36.1076|-90.6434|||Paragould|AR
 n358970512|Ebenezer Church|36.2853|-90.3643|||Rector|AR
-n358970605|Elmont Church|36.4417|-90.7971|||Success|AR
+n358970605|Elmont Church|36.4417|-90.7971|pentecostal|1215 Elmont Rd|Success|AR|72444|(573) 996-6472
 n358970676|Eveland Chapel|36.2331|-90.7943|||Delaplaine|AR
 n358970696|Evening Star Church|36.1817|-90.7004|||Delaplaine|AR
 n358970715|Evergreen Church|36.0570|-90.8876|||Walnut Ridge|AR
@@ -174,7 +174,7 @@ n358971676|Gravel Hill Church|36.4651|-90.1926|||Saint Francis|AR
 n358972123|Happy Home Church|36.3920|-90.4696|||McDougal|AR
 n358972184|Harmony Church|36.3756|-90.2662|||Piggott|AR
 n358972708|Hill Church|36.4517|-90.1758|||Saint Francis|AR
-n358972783|Hitts Church|36.4185|-90.1859|||Piggott|AR
+n358972783|Hitts Church|36.4185|-90.1859|||Piggott|AR||(870) 598-2595|http://www.hittschapelchurch.com/
 n358972878|Holly Grove Church|36.1109|-90.3954|||Paragould|AR
 n358972880|Holly Island Church|36.2598|-90.1345|||Kennett|AR
 n358973459|Independent Church|36.3917|-90.4923|||Corning|AR
@@ -186,12 +186,12 @@ n358974408|Liberty Hill Church|36.3267|-90.3182|||Rector|AR
 n358975466|Mill Town Church|36.1712|-90.2493|||Senath|AR
 n358975821|Mount Hebron Church|36.1567|-90.3551|||Marmaduke|AR
 n358976401|Mount Zion Church|36.4398|-90.2004|||Piggott|AR
-n358976416|Mountain Home Church|36.0987|-90.5953|||Paragould|AR
+n358976416|Mountain Home Church|36.0987|-90.5953|churchofchrist|293-579 Mountain Home Rd|Paragould|AR|72450
 n358976611|New Covenant Church|36.0851|-90.8507|||Walnut Ridge|AR
 n358976670|New Home Church|36.3903|-90.4248|||McDougal|AR
 n358976676|New Home Church|36.4387|-90.5507|||Corning|AR
 n358976678|New Home Church|36.4456|-90.8390|||Maynard|AR
-n358976792|New Hope Church|36.4289|-90.2787|||Pollard|AR
+n358976792|New Hope Church|36.4289|-90.2787|baptist|7600 Highway 62|Pollard|AR|72456|(870) 544-2364
 n358976853|New Light Church|36.3759|-90.3273|||Pollard|AR
 n358977332|Oak Grove Church|36.0165|-90.8704|||Walnut Ridge|AR
 n358977591|Old Liberty Church|36.1437|-90.4483|||Oak Grove Heights|AR
@@ -212,66 +212,66 @@ n358982842|Walls Chapel|36.0520|-90.3676|||Cardwell|AR
 n358982914|Walnut Grove Church|36.3717|-90.5287|||Corning|AR
 n358982932|Walnut Hill Church|36.4776|-90.3187|||Pollard|AR
 n358982975|Wanderers Home Church|36.4383|-90.2324|||Pollard|AR
-n358983441|White Oak Church|36.0870|-90.9285|||Walnut Ridge|AR
+n358983441|White Oak Church|36.0870|-90.9285|baptist|190 Lawrence Rd 612|Walnut Ridge|AR|72476|(870) 886-2891
 n358983444|White Oak Church|36.1862|-90.2493|||Rector|AR
 n358983493|White Valley Church|36.4034|-90.5079|||Corning|AR
 n358983997|Wrights Chapel|36.3805|-90.2168|||Piggott|AR
-n358989973|First Baptist Church|36.2645|-90.9715|baptist||Pocahontas|AR
+n358989973|First Baptist Church|36.2645|-90.9715|baptist|511 W Church St|Pocahontas|AR|72455|(870) 892-3758|http://www.fbcpocahontas.com/
 n358993306|Church of Christ|36.2992|-90.5254|churchofchrist||Knobel|AR
-n358997721|All Saints Episcopal Church|36.0537|-90.4984|episcopal||Paragould|AR
+n358997721|All Saints Episcopal Church|36.0537|-90.4984|episcopal|305 S 10th St|Paragould|AR|72450|(870) 236-2367
 n358997732|Beech Grove Methodist Church|36.1642|-90.6224|methodist||Paragould|AR
-n358997734|Big Creek Baptist Church|36.2223|-90.5348|baptist||Lafe|AR
+n358997734|Big Creek Baptist Church|36.2223|-90.5348|baptist||Lafe|AR|72436|(870) 236-3295
 n358997737|Brighton Baptist Church|36.0676|-90.3557|baptist||Cardwell|AR
-n358997745|Calvary Baptist Church|36.0677|-90.4811|baptist||Paragould|AR
+n358997745|Calvary Baptist Church|36.0677|-90.4811|baptist|401 Bard Rd|Paragould|AR|72450|(870) 239-8447|http://www.inallthingspray.org/biblepathway&id=17
 n358997770|Church of Jesus Christ|36.0528|-90.4751|||Paragould|AR
 n358997787|Cotton Belt Missionary Baptist Church|36.0962|-90.4559|baptist||Paragould|AR
-n358997801|Delaplaine Baptist Church|36.2338|-90.7241|baptist||Delaplaine|AR
-n358997826|East Side Baptist Church|36.0570|-90.4793|baptist||Paragould|AR
+n358997801|Delaplaine Baptist Church|36.2338|-90.7241|baptist|354 Toler St|Delaplaine|AR|72425
+n358997826|East Side Baptist Church|36.0570|-90.4793|baptist|529 E Court St|Paragould|AR|72450|(870) 236-6255|http://www.connect2eastside.com/
 n358997852|First Assembly of God Church|36.0634|-90.4940|pentecostal||Paragould|AR
 n358997868|First Christian Church|36.0542|-90.4907|disciples||Paragould|AR
 n358997875|First General Baptist Church|36.0520|-90.4843|baptist||Paragould|AR
-n358997877|First Presbyterian Church|36.0528|-90.4973|presbyterian||Paragould|AR
-n358997879|First United Methodist Church|36.0542|-90.4940|methodist||Paragould|AR
+n358997877|First Presbyterian Church|36.0528|-90.4973|presbyterian|307 S 7th St|Paragould|AR|72450|(870) 236-6989|http://fpcparagould.org/
+n358997879|First United Methodist Church|36.0542|-90.4940|methodist|404 W Main St|Paragould|AR|72450|(870) 239-8541|https://www.fumcparagould.org/
 n358997888|Gainesville Cumberland Presbyterian Church|36.1662|-90.5115|presbyterian||Lafe|AR
 n358997893|Gainesville United Methodist Church|36.1626|-90.5132|methodist||Oak Grove Heights|AR
 n358997897|Griffin Memorial United Methodist Church|36.0559|-90.4793|methodist||Paragould|AR
-n358997909|Immanuel Baptist Church|36.0478|-90.4934|baptist||Paragould|AR
-n358997918|Lafe Baptist Church|36.2081|-90.5132|baptist||Lafe|AR
-n358997933|Lake Street Baptist Church|36.0578|-90.4720|baptist||Paragould|AR
-n358997937|Light Baptist Church|36.0701|-90.7521|baptist||Jonesboro|AR
-n358997957|Center Hill Baptist Church|36.0601|-90.5434|baptist||Paragould|AR
+n358997909|Immanuel Baptist Church|36.0478|-90.4934|baptist|607 W Mueller|Paragould|AR|72450|(870) 236-3270|http://www.ibcmarshall.com
+n358997918|Lafe Baptist Church|36.2081|-90.5132|baptist||Lafe|AR||(870) 586-0288
+n358997933|Lake Street Baptist Church|36.0578|-90.4720|baptist|1012 E Lake St|Paragould|AR|72450|(870) 239-5861
+n358997937|Light Baptist Church|36.0701|-90.7521|baptist|17161 US-412|Jonesboro|AR|72476
+n358997957|Center Hill Baptist Church|36.0601|-90.5434|baptist|4211 W Kingshighway|Paragould|AR|72450|(870) 476-0039
 n358997962|Church of God|36.0565|-90.5032|pentecostal||Paragould|AR
 n358997973|First Pentecostal Church|36.0567|-90.5309|pentecostal||Paragould|AR
-n358998020|Redeemer Lutheran Church|36.0537|-90.4993|lutheran||Paragould|AR
-n358998022|Revival Center Pentecostal Church|36.0562|-90.4720|pentecostal||Paragould|AR
+n358998020|Redeemer Lutheran Church|36.0537|-90.4993|lutheran|829 W Kingshighway|Paragould|AR|72450|(870) 236-2162|http://lcms.org/
+n358998022|Revival Center Pentecostal Church|36.0562|-90.4720|pentecostal|1108 E Court St|Paragould|AR|72450|(870) 802-9666|http://www.upci.org
 n358998029|Saint Marks United Methodist Church|36.0720|-90.4796|methodist||Paragould|AR
-n358998036|Seventh and Mueller Church of Christ|36.0470|-90.4951|churchofchrist||Paragould|AR
+n358998036|Seventh and Mueller Church of Christ|36.0470|-90.4951|churchofchrist|1000 S 7th St|Paragould|AR|72450|(870) 236-6105|https://7thandmueller.com/
 n358998044|Stanford Baptist Church|36.0970|-90.6576|baptist||Paragould|AR
-n358998054|Third Avenue Baptist Church|36.0515|-90.4837|baptist||Paragould|AR
-n358998061|True Holiness Church of God|36.0515|-90.4812|pentecostal||Paragould|AR
-n358998063|Unity Baptist Church|36.0973|-90.4876|baptist||Paragould|AR
-n358998074|West View Baptist Church|36.0635|-90.4949|baptist||Paragould|AR
+n358998054|Third Avenue Baptist Church|36.0515|-90.4837|baptist|608 S 3rd Ave|Paragould|AR|72450|(870) 239-4737|http://biblebaptistparagould.com/
+n358998061|True Holiness Church of God|36.0515|-90.4812|pentecostal|421 E Locust St|Paragould|AR|72450|(870) 212-7345
+n358998063|Unity Baptist Church|36.0973|-90.4876|baptist|303 W Unity Rd|Paragould|AR|72450|(870) 236-1126|https://youtube.com/@unitybaptistchurchparagouldark
+n358998074|West View Baptist Church|36.0635|-90.4949|baptist|701 W Morgan St|Paragould|AR|72450|(870) 236-7195|http://www.mywestview.com/
 n359006275|Biggers Church of Christ|36.3342|-90.8057|churchofchrist||Biggers|AR
 n359006285|Brakebill Church of Christ|36.4590|-90.9604|churchofchrist||Maynard|AR
-n359006296|First United Methodist Church|36.2637|-90.9710|methodist||Pocahontas|AR
+n359006296|First United Methodist Church|36.2637|-90.9710|methodist|400 N Thomasville St|Pocahontas|AR|72455|(870) 892-3327|http://pocahontasmethodist.com/
 n359006334|Mount Pleasant Church|36.4793|-90.8209|||Success|AR
 n359006371|Stokes Church of Christ|36.3559|-90.9332|churchofchrist||Pocahontas|AR
 n359011535|Old Bethel Methodist Church|36.0128|-90.6585|methodist||Jonesboro|AR
 n359011792|Columbia Jarrett Baptist Church|36.4023|-90.9593|baptist||Maynard|AR
 n359011845|Croft Church of Christ|36.0890|-90.6512|churchofchrist||Paragould|AR
-n359011939|Eight Mile Baptist Church|36.0092|-90.4420|baptist||Paragould|AR
+n359011939|Eight Mile Baptist Church|36.0092|-90.4420|baptist|2990 Highway 135 S|Paragould|AR|72450|(870) 236-1982
 n359011949|Epsaba Baptist Church|36.1626|-90.5657|baptist||Oak Grove Heights|AR
 n359011975|Fairview Baptist Church|36.0839|-90.5644|baptist||Paragould|AR
 n359012001|Five Oaks Methodist Church|36.2148|-90.3115|methodist||Rector|AR
 n359012076|Glaze Creek Church of Christ|36.4792|-90.8832|churchofchrist||Maynard|AR
 n359012192|Harveys Chapel United Methodist Church|36.2129|-90.3915|methodist||Marmaduke|AR
 n359012222|Hillside Church of Christ|36.3690|-90.9232|churchofchrist||Maynard|AR
-n359012250|Hopewell Missionary Baptist Church|36.2520|-90.3565|baptist||Rector|AR
+n359012250|Hopewell Missionary Baptist Church|36.2520|-90.3565|baptist|53 Greene Rd 409 N|Rector|AR|72461|(870) 919-9124
 n359012291|Hurricane United Methodist Church|36.1778|-90.4487|methodist||Marmaduke|AR
-n359012315|Main Street Church of Christ|36.0662|-90.9529|churchofchrist||Walnut Ridge|AR
-n359012645|Mount Zion Church|36.0220|-90.6845|||Jonesboro|AR
+n359012315|Main Street Church of Christ|36.0662|-90.9529|churchofchrist|319 E Main St|Walnut Ridge|AR|72476|(870) 886-9604|http://www.mainstcofc.blogspot.com
+n359012645|Mount Zion Church|36.0220|-90.6845|baptist|3625 Ar 141 Hwy S|Jonesboro|AR|72450|(870) 573-6932|https://mtzionar.com/contact-us
 n359012776|Nutts Chapel Baptist Church|36.1295|-90.4020|baptist||Marmaduke|AR
-n359012804|Oak Grove Heights Baptist Church|36.1148|-90.5098|baptist||Oak Grove Heights|AR
+n359012804|Oak Grove Heights Baptist Church|36.1148|-90.5098|baptist|59 Church Rd|Oak Grove Heights|AR|72450|(870) 586-9128|http://oakgroveheightsbaptistchurch.weebly.com
 n359012872|Overby Church|36.3837|-90.9015|||Maynard|AR
 n359012966|Pine Knot Church|36.0289|-90.5984|||Paragould|AR
 n359013158|Pruitt Church|36.1028|-90.7440|||O'Kean|AR
@@ -279,15 +279,15 @@ n359013161|Pruitts Chapel|36.0379|-90.5211|||Paragould|AR
 n359013225|Reece Ridge Church of Christ|36.3823|-90.7854|churchofchrist||Reyno|AR
 n359013279|Robbs Chapel Baptist Church|36.0373|-90.4037|baptist||Paragould|AR
 n359013464|Scatter Creek Methodist Church|36.2034|-90.5557|methodist||Lafe|AR
-n359013523|Shannon Baptist Church|36.2384|-90.9585|baptist||Pocahontas|AR
-n359013572|Shiloh United Methodist Church|36.0674|-90.5637|methodist||Paragould|AR
+n359013523|Shannon Baptist Church|36.2384|-90.9585|baptist||Pocahontas|AR||(870) 892-5729|https://youtube.com/@shannonbaptistchurch
+n359013572|Shiloh United Methodist Church|36.0674|-90.5637|methodist|5811 W Kings Hwy|Paragould|AR|72450|(870) 236-7461
 n359013590|Siloam Church|36.4537|-90.9035|||Maynard|AR
 n359013619|Skaggs Church of Christ|36.2231|-90.8985|churchofchrist||Pocahontas|AR
 n359013672|Stanford United Methodist Church|36.0984|-90.6945|methodist||Jonesboro|AR
 n359013712|Supply Church of Christ|36.4528|-90.8465|churchofchrist||Maynard|AR
 n359013767|Tokio Missionary Baptist Church|36.2087|-90.3573|baptist||Marmaduke|AR
 n359013934|Village Baptist Church|36.0242|-90.4868|baptist||Paragould|AR
-n359013989|Warrens Chapel United Methodist Church|36.0607|-90.6524|methodist||Paragould|AR
+n359013989|Warrens Chapel United Methodist Church|36.0607|-90.6524|methodist|859 Highway 168 N|Paragould|AR|72450|(870) 335-5090
 n359013995|Washington Church of Christ|36.3840|-90.8754|churchofchrist||Maynard|AR
 n359014221|Middlebrook United Methodist Church|36.4612|-90.9257|methodist||Maynard|AR
 n359020918|Ebenezer Church|36.2890|-90.3643|||Rector|AR
@@ -302,55 +302,337 @@ n359021229|New Friendship Baptist Church|36.1409|-90.4736|baptist||Oak Grove Hei
 n359021237|Rock Hill Baptist Church|36.0301|-90.5218|baptist||Paragould|AR
 n359021238|Shiloh Church|36.4048|-90.6621|||Corning|AR
 n359021240|Union Home Church|36.2728|-90.1761|||Kennett|AR
-n359021247|Saint Johns Evangelical Lutheran Church|36.2076|-90.5134|lutheran||Lafe|AR
+n359021247|Saint Johns Evangelical Lutheran Church|36.2076|-90.5134|lutheran|11530 AR-135|Lafe|AR|72436|(870) 586-0319|http://www.stjohnslafe.org
 n5640541194|The Cowboy Church|36.1861|-90.3840||114 2nd S Street|Marmaduke|AR|72443
 n5965248872|Saint Cecilia’s Catholic Church|36.2508|-90.0553|catholic|1226 College Avenue|Kennett|MO|63857|(573) 388-1951|https://stceciliakennett.com
-n6946041677|Saint John's African Methodist Episcopal Church|36.2452|-90.0600|methodist|324 West Commercial Street|Kennett|MO|63857
-n747964409|Palace of Praise Church|36.7715|-90.4296|||Poplar Bluff|MO
+n6946041677|Saint John's African Methodist Episcopal Church|36.2452|-90.0600|methodist|324 West Commercial Street|Kennett|MO|63857|(573) 888-2508|https://stjohnamekennett.org/about
+n747964409|Palace of Praise Church|36.7715|-90.4296||1400 Herschel Bess Blvd|Poplar Bluff|MO|63901|(573) 785-4232|http://www.palaceofpraise.com/
+o101502969599721|Elnora Free Will Baptist Church|36.0857|-90.9400|baptist|6983 Highway 67|Walnut Ridge|AR|72476||http://elnorafwb.org/
+o102140997096742|Calvary Full Gospel Church|36.0505|-90.2869|pentecostal|529 Oak St|Cardwell|MO|63829|(573) 717-9906|https://www.facebook.com/profile.php
+o102518959752049|Little Brick Church Senath, Missouri|36.1344|-90.1637||409 W Commercial St|Senath|MO|63876|(573) 344-7150
+o102898119142853|First United Pentecostal Church of Piggott, Arkansas|36.3820|-90.1809|pentecostal|826 E Main St|Piggott|AR|72454|(573) 344-4235|http://www.upci.org
+o103962301103568|Puxico United Methodist Church|36.9496|-90.1577|methodist|301 E Richardson Ave|Puxico|MO|63960|(573) 222-3444
+o105856750330766|First Christian Church|36.6218|-90.8226|disciples|401 Cherry St|Doniphan|MO|63935|(573) 996-3697|https://www.fcclexky.com
+o10614912224001|Fisk Church of Christ|36.7841|-90.2078|churchofchrist|501 5th St|Fisk|MO|63940|(573) 614-0510
+o107090956522510|Corning First General Baptist|36.4145|-90.5853|baptist|1000 Ada St|Corning|AR|72422|(870) 857-3687
+o107364560706525|Paragould Baptist Chruch|36.0962|-90.4585|baptist|894 Greene 845 Rd|Paragould|AR|72450|(870) 450-9562
+o107429656457613|The Apostolic Church|36.0247|-90.5248|pentecostal|3008 Linwood Dr|Paragould|AR|72450|(870) 476-6768
+o108866193123421|Pleasant Valley Baptist Church|36.0459|-90.6222|baptist|3202 Greene 707 Rd|Paragould|AR|72450|(870) 236-5889|http://www.pleasantvalleybaptist.com/
+o109242857158204|Sovereign Grace Reformed Church|36.6184|-90.8207|reformed|506 Pine St|Doniphan|MO|63935|(636) 344-0175|http://www.gracedoniphan.org/
+o109943128401750|First Apostolic Church - Corning AR|36.4179|-90.5848|pentecostal|610 Kenmore St|Corning|AR|72422|(870) 323-8025|http://www.faccorning.com/
+o109992768037146|First Assembly of God|36.4993|-90.0737|pentecostal|505 Allen Rd|Campbell|MO|63933|(573) 246-2503|https://www.clarksville1ag.net
+o110539111955633|Northpoint Nazarene Church|36.8050|-90.4589|nazarene|4168 NE Outer Rd|Poplar Bluff|MO|63901|(573) 686-2201
+o110860746792497|The Church of God|36.2783|-90.9834|pentecostal|2128 N Park St|Pocahontas|AR|72455
+o11166940135793|Life Tabernacle|36.0733|-90.9461||1102 NE 2nd St|Walnut Ridge|AR|72476|(870) 530-2432|https://lifetabernacle.churchtrac.com/connect
+o112879001869346|Christian Family Fellowship|36.9499|-90.1586||210 E Richardson Ave|Puxico|MO|63960|(573) 222-6300|https://www.paypal.com/cgi-bin/webscr
+o115496173559705|New Life Fellowship Church|36.0887|-90.4746||2515 Rector Rd|Paragould|AR|72450
+o116689452562960|Dudley Church of Christ|36.7883|-90.0933|churchofchrist|11764 Center St|Dudley|MO|63936|(573) 614-4112|http://www.church-of-christ.org
+o116938337619377|Rector First General Baptist Church|36.2592|-90.2824|baptist|834 E 9th St|Rector|AR|72461|(870) 595-4626|http://www.fgbcrector.org/
+o117266255373587|First General Baptist Church|36.2440|-90.0302|baptist|805 Pruitt St|Kennett|MO|63857|(573) 888-4592
+o118264521630910|Skaggs Church of Christ|36.2478|-90.9597|churchofchrist|1803 Redbud St|Pocahontas|AR|72455|(870) 892-3053|http://www.church-of-christ.org
+o118942695428955|Light Church Of Christ|36.0397|-90.7972|churchofchrist|3871 Greene Road 305|Bono|AR|72416|(870) 886-2062|http://church-of-christ.org
+o119733267149955|Pleasant Hill Missionary Baptist Church|36.7635|-90.3973|baptist|913 Garfield St|Poplar Bluff|MO|63901|(573) 785-6715
+o121107053153085|Pocahontas Seventh-Day Adventist Church|36.2798|-90.9504|adventist|2461 U.S. Hwy 67|Pocahontas|AR|72455|(870) 892-8092|http://pocahontas22.adventistchurchconnect.org/
+o121264167753466|Rector Life Change Community Church|36.2559|-90.2912|nondenom|1206 S Phillips St|Rector|AR|72461|(870) 631-1031
+o124219472391719|Reynolds Park Baptist Church|36.0739|-90.5273|baptist|1400 N 30th St|Paragould|AR|72450|(870) 565-5160|http://www.reynoldsbaptist.com/
+o124740267631413|Westside Church of Christ|36.2336|-90.0640|churchofchrist|703 W Harrison St|Kennett|MO|63857|(870) 650-1648
+o12512157766500|Cross Points Baptist Church, Paragould|36.0614|-90.4853|baptist|8315 Highway 412 W|Paragould|AR|72450||http://crosspoints.church/
+o125372208198877|Episcopal Church of the Holy Cross|36.7600|-90.3935|episcopal|420 N Main St|Poplar Bluff|MO|63901|(573) 785-1098|http://holycrosspb.org/
+o126123980335174|Living Word Baptist Church|36.7368|-90.4651|baptist|456 Township Line Rd|Poplar Bluff|MO|63901|(573) 686-6119|http://www.livingwordbc.com/
+o126511608412016|Oak Grove Heights Church of Christ|36.1214|-90.5187|churchofchrist|435 Sunset Dr|Oak Grove Heights|AR|72450
+o126536839459672|Walnut Corner General Baptist Church|36.0418|-90.7742|baptist|2415 AR-228|Bono|AR|72416|(870) 476-1838
+o127851753800410|Poplar Bluff Seventh-day Adventist Church|36.7624|-90.4304|adventist|2509 Roxie Rd|Poplar Bluff|MO|63901|(573) 785-1226|http://poplarbluffmo.adventistchurch.org/
+o130065857274249|Osborn Church|36.5812|-90.2121||739 County Road 221|Qulin|MO|63961
+o132237323979751|Fagus General Baptist Church|36.5050|-90.2674|baptist|21739 MO-51|Qulin|MO|63961|(573) 328-4774
+o133090093710547|Naylor Missionary Baptist Church|36.5755|-90.6039|baptist|100 Broad St|Naylor|MO|63953|(573) 399-2801
+o134132975090536|Grandin Global Methodist Church|36.8302|-90.8239|methodist|308 5th St|Grandin|MO|63943|(573) 660-3527
+o134500820403943|Beechgrove Baptist Church|36.1755|-90.6189|baptist|9167 Highway 141 N|Beech Grove|AR|72412|(870) 586-9418
+o134588483670652|New Life Apostolic Tabernacle of Poplar Bluff|36.7437|-90.3986|pentecostal|603 W Victor St|Poplar Bluff|MO|63901|(630) 965-9951
+o135093111008330|The Bluff Church|36.8336|-90.4927||7082 Highway 67 N|Poplar Bluff|MO|63901|(573) 712-0902|http://www.thebluff.church/
+o135266020762806|Pentecostal Church of Jesus Christian|36.0584|-90.9668|pentecostal|818 NE 2nd St|Hoxie|AR|72433|(870) 886-5850|https://www.churchangel.com/church/Pentecostal-Church-Of-Jesus-Christ...
+o136072318657201|First Baptist Church|36.3836|-90.1942|baptist|480 W Main St|Piggott|AR|72454|(870) 598-2890|http://piggottfbc.org
+o140149488159596|Church of Living Water|36.0518|-90.4891|||Paragould|AR||(870) 476-4594
+o140265155126553|Center Hill Baptist Church|36.6622|-90.6155|baptist||Fairdealing|MO
+o140288089757963|Coon Island Pentecostal Church|36.5526|-90.4076|pentecostal|528 Mo-H|Neelyville|MO|63954||https://cipc.church/
+o140350076070133|Hope International|36.2370|-90.0755||1708 Saint Francis St|Kennett|MO|63857|(573) 888-8966|https://hope-international.us/connect
+o141181338275869|LIFE Paragould|36.0242|-90.5275||3017 McDaniel Rd|Paragould|AR|72450|(870) 236-4522|https://lifeparagould.org
+o143243294858111|Black River Bible Baptist Church|36.9700|-90.5485|baptist|East St|Williamsville|MO|63901|(573) 208-5946
+o143814841437533|South Poplar Bluff General Baptist Church|36.7422|-90.4023|baptist|817 Arthur St|Poplar Bluff|MO|63901|(573) 785-3510
+o14513253265767|Old Reyno Freewill Baptist Church|36.3621|-90.7531|baptist|102 Traffic St|Reyno|AR|72462|(870) 769-2269
+o146534776506066|Crosspointe Family Church|36.4876|-90.0651|baptist|976 MO-53|Campbell|MO|63933
+o147732443793839|Calvary Baptist|36.4049|-90.5924|baptist|812 10th St|Corning|AR|72422|(870) 857-6553|https://www.calvarycorning.org
+o148371442220009|Sadler Chapel Church|36.8225|-90.0057||15025 County Road 468|Dexter|MO|63841|(573) 624-5261
+o148426143550633|Pleasant Grove Church|36.7086|-90.0713||13798 E. St. Hwy. H|Dexter|MO|63841|(573) 624-3059
+o149804670925065|First Assembly of God Church|36.2588|-90.9844|pentecostal|605 S Park St|Pocahontas|AR|72455|(870) 892-0700
+o149859974296491|True Believers Missionary Baptist Church|36.7594|-90.3865|baptist|510 N C St|Poplar Bluff|MO|63901|(573) 686-1839
+o150153197439343|Living Water Baptist Church of Kennett|36.2269|-90.0472|baptist|901 South Bypass Suite C102A|Kennett|MO|63857|(573) 344-5711
+o151803017490151|First Methodist Church of Piggott|36.3840|-90.1924|methodist|188 N 3rd Ave|Piggott|AR|72454|(870) 598-3202|http://1stchurchpiggott.org
+o152647540966026|New Life Christian Church United|36.7579|-90.3928||301 N Main St|Poplar Bluff|MO|63901|(573) 785-3635|https://www.ucc.org/
+o154942640418845|First General Baptist Church|36.3771|-90.1865|baptist|679 S Taylor Ave|Piggott|AR|72454|(870) 598-3621|http://www.piggottgrace.org
+o155216913044445|Ellsinore Global Methodist Church|36.9346|-90.7448|methodist|16 E North Ave|Ellsinore|MO|63937
+o158440453974840|Campbell General Baptist Church|36.5014|-90.0811|baptist|MO-53|Campbell|MO|63933|(573) 246-3494
+o158893836457135|1st Assemblies of God|36.7814|-90.2088|pentecostal|206 Mckinley Ave|Fisk|MO|63940|(573) 967-3634
+o160183031140757|Doug Compton MInistries|36.1050|-90.3304||7074 Highway 139|Paragould|AR|72450|(479) 462-1641|http://www.dougcompton.com
+o162721820203272|Morgan Corner Pentecostal Church|36.6628|-90.5384|pentecostal|85 County Road 355|Harviell|MO|63945|(573) 989-3474
+o16353382750576|First Freewill Baptist Church|36.4118|-90.5812|baptist|106 W 4th St|Corning|AR|72422|(870) 631-1260
+o163551986162975|Calvary Community Church|36.7437|-90.3930|nondenom|213 E Victor St|Poplar Bluff|MO|63901|(573) 686-2263|http://www.calvarybaptistchurch.com
+o16403345054213|Common Ground Church|36.2327|-90.0554||508 Kennett St|Kennett|MO|63857
+o165418442759180|Paragould Missionary Baptist|36.0815|-90.5082|baptist|1616 Fairview Rd|Paragould|AR|72450|(870) 240-8139
+o167481739819353|Dudley Church of God|36.7885|-90.0938|pentecostal|10282 South St|Dudley|MO|63936|(573) 241-0959
+o168387609657112|Peoples Faith Tabernacle|36.0380|-90.9767|pentecostal|1202 Sullens Rd|Hoxie|AR|72433|(870) 450-0447|https://www.faithstreet.com/church/faith-tabernacle-united-pentecostal...
+o168534856886796|Walcott Church of Christ|36.0450|-90.6732|churchofchrist|1642 Ar 141 Hwy S|Paragould|AR|72450|(901) 238-7080
+o173611951541413|Success Church of Christ|36.4532|-90.7220|churchofchrist|405 Polk St|Success|AR|72470
+o175340178473315|Lake Wappapello United Methodist Church|36.9949|-90.2895|methodist||Wappapello|MO||(573) 222-8012|http://www.umc.org/find-a-church/church/70666
+o175539791049598|Sharum Free Will Baptist Church|36.2231|-90.8504|baptist|7326 Highway 304 E|Delaplaine|AR|72425|(870) 892-8215
+o175643125110697|Abundant Life Christian Center|36.7760|-90.3913||1924 Bradley St|Poplar Bluff|MO|63901|(573) 785-7886
+o177017286706106|New Covenant Fellowship|36.7659|-90.4479||3396 Kanell Blvd|Poplar Bluff|MO|63901|(573) 785-5466|http://www.newcovenantpb.org/
+o177508309446159|New Covenant Church of Paragould|36.0687|-90.5199||909 Reynolds Rd|Paragould|AR|72450|(870) 239-5393|https://ncwcparagould.com
+o177776263019033|Shepherd's Fold Church|36.5325|-90.5383||1961 Co Rd 272|Neelyville|MO|63954||http://www.shepherdsfoldchurch.org/
+o177784862881274|Third Street Baptist Church|36.2347|-90.0440|baptist|1101 E 3rd St|Kennett|MO|63857|(573) 888-2820
+o178588939086842|Church of Christ Slicer St|36.2346|-90.0541|churchofchrist|310 Slicer St|Kennett|MO|63857|(573) 888-5974|https://slicerstreetchurchofchrist.com/
+o179388998192981|First Baptist Church Family Life Center|36.2270|-90.0724|baptist|1090 Southwest Dr|Kennett|MO|63857|(573) 888-4689|http://www.blackriverbaptist.org
+o17971883702134|Emmanuel Baptist Church|36.6176|-90.8182|baptist|704 E Locust St|Doniphan|MO|63935|(573) 996-2816|http://www.ebcdoniphan.com/
+o17974873049777|Christ United Methodist Church|36.0523|-90.4241|methodist|4536 US 412 Hwy E|Paragould|AR|72450|(870) 236-9420|http://www.fumcjonesboro.org
+o179805960911095|Wings Of Mercy Church|36.7875|-90.0951||10247 Stone St|Dudley|MO|63936||https://wingsofmercychurch.com/
+o180314235825337|Iglesia Bautista Ebenezer|36.2421|-90.0618|baptist|609 N Everett St|Kennett|MO|63857|||||es
+o180491191387336|Calvary Apostolic Church|36.2600|-90.0281|pentecostal|2112 Northaven Dr|Kennett|MO|63857|(573) 717-1444
+o180704030632757|East Carter Grace Baptist Church|36.9336|-90.7471|baptist||Ellsinore|MO
+o181827892861090|Maynard United Methodist Church Maynard, AR 72444|36.4180|-90.9005|methodist|52 Boyer Dr|Maynard|AR|72444
+o183208636087494|First Church of God|36.7310|-90.4432|pentecostal|3482 S Westwood Blvd|Poplar Bluff|MO|63901|(573) 785-5378|http://www.pbfirst.church/
+o184166509409208|Emmanuel House of Praise Church|36.7554|-90.4020||844 Cedar St|Poplar Bluff|MO|63901|(877) 362-6853|https://cash.me/$Ehopch
+o185885663553972|Ely Baptist Church|36.2508|-90.0360|baptist|1215 Church St|Kennett|MO|63857|(573) 888-3664|http://www.EBCKennett.com/
+o185900392533448|Grace Christian Fellowship|36.7255|-90.4424||3200 Warrior Ln|Poplar Bluff|MO|63901|(573) 778-3633|http://www.gcfpb.com/
+o186624729457459|New Life Christian Center|36.2603|-90.2863||704 S Hickman St|Rector|AR|72461|(870) 598-4012|http://newliferector.com/
+o186779577907032|St. Francis Baptist Church|36.4562|-90.1429|baptist|355 S Church St|St Francis|AR|72464|(870) 598-2107
+o187858616133535|Pocahontasfumc|36.2639|-90.9708||400 Thomasville St|Pocahontas|AR|72455|(870) 892-3327|http://www.pocahontasmethodist.com/
+o188911113499110|Success First Baptist Church|36.4540|-90.7237|baptist|506 Lesser St|Success|AR|72470|(870) 276-5042
+o190128031437708|Bluff City Apostolic Worship Center|36.7514|-90.3896|pentecostal|200 Walnut St|Poplar Bluff|MO|63901|(573) 785-7631|http://www.bluffcityawc.com/
+o190564751261811|Black River Missionary Baptist Church|36.5968|-90.2557|baptist|13148 MO-53|Qulin|MO|63961
+o19092713343236|Campbell Church of Christ|36.4950|-90.0750|churchofchrist|300 N Main St|Campbell|MO|63933|(572) 217-1053|http://www.church-of-christ.org/
+o192005141489050|Bible Baptist Church of Poplar Bluff|36.7506|-90.3891|baptist|549 S C St|Poplar Bluff|MO|63901|(573) 776-3734
+o192035470758016|Gethsemane Baptist Church|36.0637|-90.9532|baptist|200 SE 6th St|Walnut Ridge|AR|72476|(870) 886-3846|http://www.gethsemanebible.com/
+o192602459801259|Calvary Chapel Kennett|36.2509|-90.0407|nondenom|1401 Ely St|Kennett|MO|63857|(573) 888-9811|https://tithe.ly/give_new/www/
+o194272982566611|Greater Vision Worship Center|36.9500|-90.1558||202 N Bedford St|Puxico|MO|63960|(573) 222-3260|http://www.greatervisionpuxico.com/
+o19537336185775|Grace United General Baptist Church|36.0738|-90.5021|baptist|1410 Ar 135 Hwy N|Paragould|AR|72450|(870) 239-8184|http://www.graceunitedgbc.com/
+o195752399185266|Highland Drive Church of Christ|36.7704|-90.4153|churchofchrist|1601 Highland Dr|Poplar Bluff|MO|63901|(573) 785-2679|http://www.highlanddrivechurchofchrist.com/
+o196007526878948|Heartland Christian Family Church|36.7400|-90.4241||3025 S Westwood Blvd|Poplar Bluff|MO|63901|(573) 776-6200|http://www.cffinetwork.com/
+o196817730432571|Lighthouse Church|36.2328|-90.0412||500 Billington St|Kennett|MO|63857|(573) 888-9659
+o19746608800710|Cardwell First Baptist Church|36.0480|-90.2921|baptist|114 Pool St|Cardwell|MO|63829|(573) 654-2144
+o198354749947268|Greene County Baptist Associates|36.0307|-90.5211|baptist|2501 Linwood Dr|Paragould|AR|72450|(870) 236-3213|http://www.greenecountyba.com
+o200670328135978|Brown's Chapel Baptist Church|36.0850|-90.5473|baptist|3800 S Rockingchair Rd|Paragould|AR|72450|(870) 236-2086
+o201062774180765|First Christian Church|36.7722|-90.4021|disciples|1601 N Main St|Poplar Bluff|MO|63901|(573) 785-6466|http://www.firstchristianpb.org/
+o2020220258502|First United Pentecostal Ch|36.2460|-90.9604|pentecostal|1918 Dogwood St|Pocahontas|AR|72455|(870) 892-4059|http://www.upci.org
+o202241800104326|New Bethel Assembly of God|36.0653|-90.5579|pentecostal|5418 W Kingshighway|Paragould|AR|72450|(870) 240-0574
+o202252022664230|West Side Church|36.7866|-90.4218||2807 Channon Dr|Poplar Bluff|MO|63901|(573) 785-1805|http://westsidepb.org/
+o203226190673328|St. Benedict Catholic Church|36.6192|-90.8185|catholic|306 Kegler St|Doniphan|MO|63935|(573) 351-1107|https://www.stbenedictdoniphan.com
+o206281771787045|First Baptist Church|36.4059|-90.5847|baptist|701 W 3rd St|Corning|AR|72422|(870) 857-3790|http://www.corningfbc.com/
+o206355174963488|Refuge Church Grandin|36.8309|-90.8263||605 5th Street|Grandin|MO|63943|(573) 870-0592
+o208497056334039|Westwood Baptist Church|36.7992|-90.4444|baptist|419 Proctor Drive|Poplar Bluff|MO|63901|(573) 686-1260|http://www.wbcpb.com
+o209105304852566|First United Methodist Church|36.2392|-90.0554|methodist|300 College Ave|Kennett|MO|63857|(573) 888-5391|http://1stumckennett.org
+o211457139671929|The Apostolics of Campbell|36.4921|-90.0636|pentecostal|18429 US Highway 62|Campbell|MO|63933|(573) 931-4445
+o211606603634469|Antioch Missionary Baptist Church|36.2669|-90.2925|baptist|101 E 1st St|Rector|AR|72461
+o212276381826131|O'Kean Free Will Baptist Church|36.1677|-90.8163|baptist|13 E 2nd St|Okean|AR|72449|(870) 759-2890
+o212350375808353|Fellowship Baptist Church|36.6521|-90.5204|baptist||Harviell|MO||(573) 712-6874|https://www.youtube.com/channel/UCakWYjbx_Wj40TOiqtMtMzA
+o214498017710956|First Freewill Baptist Church|36.0566|-90.5034|baptist|1311 W Court St|Paragould|AR|72450|(870) 239-4066
+o214708224301559|Mount Calvary Power House Church|36.7717|-90.3688|pentecostal|1875 Speedway Dr|Poplar Bluff|MO|63901|(573) 686-7844|http://ronwebbministries.com/
+o215079636726382|Solid Rock Church|36.2467|-90.0275||3000 Harris St|Kennett|MO|63857|(573) 888-0330|https://give.tithe.ly/
+o215399175600402|Ellsinore First Assembly of God|36.9367|-90.7426|pentecostal|20 N Pine St|Ellsinore|MO|63937|(573) 322-5656|http://ellsinorefirstassembly.com/
+o216675560020594|Oasis Church|36.4546|-90.1425||186 N Church St|St Francis|AR|72464|(870) 598-1110|https://www.joinmychurch.com/churches/United-States/Arkansas/Saint-Francis/1/
+o218867813267150|Fellowship General Baptist Church|36.7976|-90.4503|baptist|3581 N Westwood Blvd|Poplar Bluff|MO|63901|(573) 785-6981|http://fellowshipgbchurch.com/
+o21956857674666|First Church Of God Doniphan, Mo|36.6184|-90.8204|pentecostal|506 Pine St|Doniphan|MO|63935|(573) 996-2999
+o219590103367391|Newhome Missionary Baptist Church|36.7485|-90.3161|baptist|1093 Co Rd 620|Broseley|MO|63932|(573) 727-9459
+o220429855465633|True Life Worship Center|36.0597|-90.4683||508 N 14th Ave|Paragould|AR|72450|(870) 476-0822
+o222115604854060|Gateway Pentecostal Church|36.8436|-90.5920|pentecostal|14448 Hwy PP|Poplar Bluff|MO|63901||http://gatewaypentecostalchurch.com/
+o223169120881523|Little Brushy Missionary Baptist Church|36.7860|-90.4287|baptist|8346 Highway T|Poplar Bluff|MO|63966
+o224464906677626|Compassion church|36.2324|-90.0679||500 Franklin Blvd|Kennett|MO|63857||https://compassionkennett.cc/
+o224723189981852|First Assembly of God|36.0756|-90.9769|pentecostal|1800 W Main St|Walnut Ridge|AR|72476|(870) 886-7459|https://www.ag.org/
+o225591315285903|First Baptist Church|36.6193|-90.8238|baptist|308 Walnut St|Doniphan|MO|63935|(573) 996-2910|http://www.fbcdoniphan.org/
+o226974379519747|Shady Grove Baptist Church|36.3856|-90.1477|baptist|11354 Highway 62|Piggott|AR|72454|(870) 598-2001|https://www.youtube.com/@ShadyGrovePiggott
+o227784007251551|Living Word Tabernacle|36.4450|-90.0317||Co Rd 321|Gibson|MO|63847|(573) 792-3787|http://livingwordtabernacle.com/
+o229575833211538|Grace United Methodist Church|36.7383|-90.4041|methodist|1006 Delano St|Poplar Bluff|MO|63901|(573) 785-7514|http://umc.org/
+o230611821658642|Puxico First Baptist Church|36.9504|-90.1609|baptist|125 S Turnbaugh St|Puxico|MO|63960|(573) 222-3947|http://www.fbcpuxico.com/
+o230742411121397|PUPC|36.2671|-90.9845||1003 N Park St|Pocahontas|AR|72455
+o230860716901049|Faith Fellowship|36.0485|-90.5482||1004 S Rockingchair Rd|Paragould|AR|72450|(870) 335-8625|https://faithfellowship.mypixieset.com/
+o231203257373923|Rombauer General Baptist Church|36.8443|-90.2816|baptist|119 Erb St|Poplar Bluff|MO|63901|(573) 990-7403
+o231610881305042|New Covenant Christian Church|36.4200|-90.8976||12860 AR-115|Maynard|AR|72444|(870) 647-3487
+o233879735607020|Abundant Life Church PCG|36.0522|-90.4593||2102 E Kings Hwy|Paragould|AR|72450|(870) 834-6666|http://alcparagould.church/
+o234646387626072|Mount Zion Missionary Baptist Church|36.7427|-90.4065|baptist|1600 S 11th St|Poplar Bluff|MO|63901|(573) 785-1792|https://mtzionpb.com/contact-us
+o235355602336714|First Baptist Church|36.9345|-90.7485|baptist|3 N Cane St|Ellsinore|MO|63937|(573) 322-5602|http://www.fbcellsinore.weebly.com
+o235906159411103|Abiding Peace Church|36.2322|-90.0679||500 Franklin Blvd|Kennett|MO|63857|(573) 888-3725
+o236896234132246|Bethel Chapel|36.8249|-90.5682||HWY PP|Poplar Bluff|MO|63901
+o236933875851379|Stanford Baptist Church|36.0983|-90.6944|baptist|1344 Greene 203 County|Beech Grove|AR|72412|(870) 573-6742
+o237891401556566|Living Waters Worship Center|36.2932|-90.9959||387 Country Club Rd|Pocahontas|AR|72455||http://www.nonprofitfacts.com/AR/Living-Waters-Worship-Center-Inc.html
+o238179420401316|Oak Hill Gen Baptist Church|36.0012|-90.8968|baptist|652 Highway 63|Walnut Ridge|AR|72476|(870) 886-1549
+o238388131380505|National Church Residences|36.6240|-90.8291||807 Summitt Ter|Doniphan|MO|63935|(573) 996-2701|https://www.nationalchurchresidences.org
+o240357687515563|Ellsinore General Baptist Church|36.9349|-90.7459|baptist|12 E Broadway|Ellsinore|MO|63937|(573) 322-9404|http://ellsinore.com
+o241609339570078|First Assembly of God|36.1293|-90.1628|pentecostal|601 State St|Senath|MO|63876|(573) 738-2109
+o241646033349943|Pentecostal Holiness Church|36.7401|-90.4003|pentecostal|2110 Cross St|Poplar Bluff|MO|63901|(573) 686-1517|http://nciphc.com
+o24224283589892|Elm Grove General Baptist Church|36.6024|-90.5209|baptist|Naylor Mo|Naylor|MO|63953
+o242271964099204|Elnora Freewill Baptist Church|36.1720|-90.9594|baptist|6983 U.S. Hwy 67|Pocahontas|AR|72455|(870) 892-7513
+o242408181762978|Ridge City Church|36.0538|-90.4769||700 E Main St|Paragould|AR|72450||https://ridgecitychurch.org/
+o242491562194981|Cornerstone Tabernacle UPC|36.7993|-90.4476||3516 N Westwood Blvd|Poplar Bluff|MO|63901|(573) 785-2028|http://Www.cornerstonetab.com/
+o243629771531521|Holcomb Assembly of God Church|36.4062|-90.0260|pentecostal|205 Washington St|Holcomb|MO|63852|(573) 344-1120
+o243915017664643|Abundant Life Assembly of God Church|36.2368|-90.0807|pentecostal|1902 St Francis St|Kennett|MO|63857|(573) 888-1533|http://www.ag.org
+o24413634134066|Church of God of Prophecy|36.7441|-90.4068|pentecostal|1411 S 11th St|Poplar Bluff|MO|63901|(573) 686-8939|http://www.cogop.org/
+o244310504742050|The Journey|36.7626|-90.3957|methodist|500 N Main St|Poplar Bluff|MO|63901|(573) 785-1439|http://fumcpb.org/
+o244380688420669|First United Methodist Church|36.0679|-90.9586|methodist|214 SW 2nd St|Walnut Ridge|AR|72476|(870) 886-3141|http://www.umc.org/
+o244385473374461|Open Arms Babist Church|36.2647|-90.2880||519 E 3rd St|Rector|AR|72461|(501) 858-8104
+o244438658416065|The Bridge Kennett|36.2033|-90.0812||14763 Josephine Dr|Kennett|MO|63857|(573) 559-2832|http://thebridgekennett.org
+o244983665352144|Church of Christ|36.1629|-90.5130|churchofchrist|165 Greene 155 County|Paragould|AR|72450|(870) 476-0312|http://www.church-of-christ.org
+o245518784285732|New Life Baptist Church|36.9363|-90.2714|baptist|HC 1|Wappapello|MO|63966|(573) 222-7088
+o245857146549841|Newton Street Church of Christ|36.0717|-90.4796|churchofchrist|412 Newton St|Paragould|AR|72450|(870) 236-6339|http://church-of-christ.org
+o246171080559538|Twin Oaks Baptist Church|36.8485|-90.4988|baptist|8100 NE Outer Rd|Poplar Bluff|MO|63901|(573) 785-6504
+o247152250257036|Zion Lutheran Church, Poplar Bluff|36.7610|-90.3947|lutheran|450 N Main St|Poplar Bluff|MO|63901|(573) 785-3936|https://www.zionpb.org/
+o247297624502668|Senath Full Gospel Church|36.1294|-90.1637|pentecostal|102 Hope St|Senath|MO|63876|(573) 738-2135
+o24881245208089|First Presbyterian Church|36.7579|-90.3928|presbyterian|301 N Main St|Poplar Bluff|MO|63901|(573) 785-4410|http://pcusa.org/
+o248867604626574|First Baptist Church|36.4993|-90.0765|baptist|815 Allen Rd|Campbell|MO|63933|(573) 246-2862|http://www.firstb.org
+o250595920882218|Cowboy Church|36.3004|-90.9684||38 Sherman Trail|Pocahontas|AR|72455|(870) 586-8078
+o250997899495442|Hilltop Kids at Liberty Hill|36.8266|-90.0492||12760 County Road 466|Dexter|MO|63841|(573) 568-3488|http://libertyhill.church/
+o251463211784835|Grandview Free Will Baptist|36.4441|-90.8223|baptist|921 Grandview Rd|Maynard|AR|72444|(870) 810-8071
+o252069711861004|Pleasant Valley Church|36.9755|-90.1160|||Puxico|MO|||http://pleasantvalleybaptist.org/
+o25266928767315|Emanuel Baptist Church|36.3883|-90.1810|baptist|829 North St|Piggott|AR|72454|(870) 598-5128|http://www.eblovesyou.com
+o253708964824878|Faith Tabernacle Church|36.0590|-90.9676||810 NE Front St|Hoxie|AR|72433|(870) 703-3960|http://myfaithtabernacle.com
+o255113880499707|Harvest Baptist Church NEA|36.0123|-90.5305|baptist|4100 Linwood Dr|Paragould|AR|72450|(870) 236-6255|http://www.harvestnea.church/
+o255565193494715|Living Word Fellowship|36.4118|-90.5936||1600 W Main St|Corning|AR|72422|(870) 857-9090|https://living-word-fellowship-ar.hub.biz
+o256026856083751|St Andrew Lutheran Church Elca|36.7871|-90.4296|lutheran|2750 N Westwood Blvd|Poplar Bluff|MO|63901|(573) 686-6248|https://standrewlu.org
+o257607742819874|First General Baptist Church|36.9503|-90.1509|baptist|191 Cemetery Rd|Puxico|MO|63960|(573) 222-6030|https://www.youtube.com/channel/UC0zfLxRoIzqP_H-GlK5E3fw
+o258145331369450|Lakeland Church of Wappapello, MO|36.9907|-90.2798||15433 Wayne Rt. D|Wappapello|MO|63966
+o258627615102565|Grace Baptist Church|36.0814|-90.5232|baptist|2904 Fairview Rd|Paragould|AR|72450|(573) 620-4675|https://gracebaptistchurchparagould.com/
+o259116763233376|First Presbyterian Church|36.2378|-90.0567|presbyterian|222 N Main St|Kennett|MO|63857|(573) 888-9410|http://www.kennettfpc.org/
+o260395596886850|New Life Family Church|36.3134|-90.5235||39 Clay 240 Rd|Knobel|AR|72435|(870) 215-3773
+o261412019819870|First Christian Church|36.3852|-90.1940|disciples|210 N 5th Ave|Piggott|AR|72454|(870) 598-2484|http://roseburgfcc.org
+o262239830021790|Harmony Southern Baptist|36.4301|-90.2538|baptist|8212 US-62|Pollard|AR|72456|(870) 544-2806|https://www.sbc.net/
+o262987268140117|Northwest Church|36.0822|-90.5067||1605 Fairview Rd|Paragould|AR|72450|(870) 239-9885
+o264030181766528|Family Worship Center|36.7330|-90.3925||1217 MO-53|Poplar Bluff|MO|63901|(573) 785-0909
+o264031303871151|First United Methodist Church|36.2648|-90.2934|methodist|116 W 3rd St|Rector|AR|72461|(870) 595-2552|http://firstunitedmethodistoftrenton.com/
+o2644810789221|Cobblestone Christian|36.7681|-90.4190||1221 Sterling Dr|Poplar Bluff|MO|63901|(573) 820-1022|http://www.cobblestonechristian.com/
+o265744372074407|First Church of God|36.0505|-90.4938|pentecostal|628 W Locust St|Paragould|AR|72450|(870) 236-6112
+o267171867309725|West Point Church|36.6179|-90.8239||252 Ripley Route E|Doniphan|MO|63935|(573) 996-2350|http://www.westpointupc.com/
+o267372899639406|Village Creek Church of Christ|36.0101|-90.5392|churchofchrist|390 Greene 721 Rd|Paragould|AR|72450|(870) 239-9373|https://www.villagecreekchurchofchrist.com/
+o26777738607712|Commissary Church of Christ|36.0993|-90.6155|churchofchrist|1909 Greene 609 Rd|Paragould|AR|72450|(870) 239-3583|http://www.church-of-christ.org
+o270495606581901|Oglesville General Baptist Church|36.5696|-90.3183|baptist|4511 Highway N|Qulin|MO|63961|(573) 328-4158
+o271370648487647|LifeLine Church|36.7345|-90.2462||5272 MO-51|Fisk|MO|63940|(573) 429-4401|http://www.thelifelinechurch.org/
+o274789567455569|Central Baptist Church -Paragould|36.0714|-90.4922|baptist||Paragould|AR|72450|(870) 240-5288|http://www.churchfinder.com/churches/ar/paragould
+o275535182346341|True Gospel Church|36.7428|-90.3865||1710 Saxon St|Poplar Bluff|MO|63901|(573) 686-3107
+o277940943290381|Cornerstone Southern Baptist Church|36.1695|-90.6008|baptist|6076 Ar 34 Hwy W|Paragould|AR|72450|(870) 586-0204|https://www.opendi.us/paragould-ar/5702424.html
+o281253669641166|Rector First Baptist Church|36.2650|-90.2916|baptist|218 S Stewart St|Rector|AR|72461|(870) 595-3668|http://www.rectorfirst.org/
+o281283084819241|First Baptist Church|36.1361|-90.1594|baptist|205 N Main St|Senath|MO|63876|(573) 738-2819
+o29955407116575|The Church of God|36.0609|-90.9581|pentecostal|440 SE Kentucky Ave|Walnut Ridge|AR|72476|(870) 637-2368|http://www.churchofgodark.com/
+o30106917916850|Fairview Baptist Church Poplar Bluff, MO|36.7318|-90.4112|baptist|1102 International|Poplar Bluff|MO|63901|(573) 785-2576
+o31284408053008|Freedom Church NE Arkansas|36.1512|-90.9566||4144 Highway 67 N|Walnut Ridge|AR|72476|(870) 892-7750|http://www.fcnea.org/
+o3184532036515|Doniphan Seventh-Day Adventist Church|36.6203|-90.8307|adventist|403 1st St|Doniphan|MO|63935|(573) 996-2979|https://doniphanmo.adventistchurch.org/
+o31981211610725|Twin Rivers General Baptist Church|36.7195|-90.2447|baptist|6300 Highway 51|Fisk|MO|63940|(573) 967-3502
+o36574226953526|Lively Stone Church of God|36.7616|-90.3938|pentecostal|522 W Relief St|Poplar Bluff|MO|63901|(573) 686-3943
+o37226125287615|Senath First United Methodist|36.1366|-90.1589|methodist|209 N Main St|Senath|MO|63876|(573) 738-2336
+o39323171963943|Westwood Baptist Church - Poplar Bluff, Missouri|36.7570|-90.3933|baptist|419 Proctor Drive|Poplar Bluff|MO|63901|(573) 686-1260|http://www.wbcpb.com/
+o39760481922052|Thousand Hills Cowboy Church|36.7791|-90.2151||875 Highway 51|Fisk|MO|63940
+o41377852592170|CoGoP Pocahontas|36.2920|-90.9706||3128 AR-115 N|Pocahontas|AR|72455|(870) 378-2903
+o42991257742186|Grace Missionary Baptist Church|36.4062|-90.5892|baptist|800 SW 5th St|Corning|AR|72422|(870) 723-8704
+o44656901533903|Assembly of God|36.4155|-90.5848|pentecostal|404 Kenmore St|Corning|AR|72422|(870) 857-3167
+o47923065204396|Senath Church of Christ|36.1340|-90.1569|churchofchrist|202 E Commercial St|Senath|MO|63876|(573) 738-2834|http://www.senathchurchofChrist.org/
+o48802272073825|Hendrickson Chapel Church|36.9044|-90.4687||776 Co Rd 501|Williamsville|MO|63967|(573) 998-2100
+o52894870809819|Peace Tabernacle Apostolic Church|36.0816|-90.5232|pentecostal|2904 Fairview Rd|Paragould|AR|72450|(870) 236-9331
+o53452594952608|Johnson’s Chapel|36.2666|-90.1253||Highway 412|Senath|MO||(573) 344-1405
+o54100339997520|Knobel Church of Christ|36.3197|-90.5997|churchofchrist|595 3rd St|Knobel|AR|72435
+o54479867139764|Center Hill Church of Christ|36.0584|-90.5514|churchofchrist|4904 Walcott Rd|Paragould|AR|72450|(870) 239-8032|http://www.centerhillchurchofchrist.com/
+o55215715429652|Maynard Church of Christ|36.4291|-90.8998|churchofchrist|13493 AR-115|Maynard|AR|72444|(870) 647-2503|http://www.maynardchurchofchrist.com
+o55878762038647|New Life Temple Ministries|36.0535|-90.4710||385-439 S 12th Ave|Paragould|AR|72450|(870) 239-2066
+o5612281286691|Hope Family Church|36.0516|-90.9758||202 SW Broad St|Hoxie|AR|72433|(479) 387-6740
+o56291211439945|Paragould Church of God|36.0741|-90.4916|pentecostal|1404 Highway 49B|Paragould|AR|72450|(870) 236-3238|http://www.paragouldchurchofgod.com/
+o58205940417838|Stoddard County Cowboy Church|36.9463|-90.1872||22790 Co Rd 295|Puxico|MO|63960
+o58464407078530|Brown Chapel AME Church|36.7580|-90.3941|methodist|417 Oak St|Poplar Bluff|MO|63901|(573) 785-4801
+o630483038003|Christ Gospel Church|36.2253|-90.0697|pentecostal|1215 Highway VV S Byp|Kennett|MO|63857|(573) 888-1946|http://www.cgckennett.com/
+o63854181689457|Faith Tabernacle Church|36.7560|-90.4002||209 S 8th St|Poplar Bluff|MO|63901|(573) 785-5376|https://faithhalifax.org
+o64357156738642|Northside Baptist Church Study|36.2458|-90.0600|baptist|908 N Vandeventer St|Kennett|MO|63857|(573) 888-6037|http://northsideneosho.com
+o64801685181014|Loving Jesus Ministries|36.7323|-90.3919||2663 Thomas St|Poplar Bluff|MO|63901|(573) 727-9005|http://lovingjesusministries.net
+o64935051980100|Cross Way Church|36.2522|-90.0300|pentecostal|1840 Independence Cir|Kennett|MO|63857
+o6511500762718|Faith Baptist Church|36.1248|-90.1600|baptist|701 S Main St|Senath|MO|63876|(573) 738-2044|http://sonsofthundr.com
+o6542377553766|Grace and Truth Fellowship|36.8082|-90.3275|baptist|1147-1169 Missouri T|Poplar Bluff|MO|63901|(573) 776-0115|http://graceandtruthpb.org/
+o65831284691140|Oak Grove Baptist Church|36.3505|-90.9950|baptist|3715 AR-251|Pocahontas|AR|72455|(765) 490-6504
+o68929209812274|United Free Will Baptist Church|36.0815|-90.9582|baptist|624 Pocahontas Rd|Walnut Ridge|AR|72476|(870) 759-1509|http://www.yellowpages.com/walnut-ridge-ar/united-freewill-baptist-church
+o69238392089291|Greater Community Temple COGIC|36.2482|-90.0373|pentecostal|1120 Crawford St|Kennett|MO|63857|(573) 888-7680
+o69545592238652|Tenth Street Missionary Baptist|36.0537|-90.4992|baptist|304 S 10th St|Paragould|AR|72450|(870) 239-8671
+o69745664315241|Southside Assembly of God|36.7384|-90.3951|pentecostal|404 W Midland St|Poplar Bluff|MO|63901|(573) 785-8740|http://www.southsideagchurch.org
+o69948869507988|PocahontasPCG|36.2636|-90.9841||701 N Park St|Pocahontas|AR|72455|(870) 892-9764|http://www.pcg.org
+o70065048731364|Walcott Baptist Church|36.0424|-90.6710|baptist|1912 AR-141|Paragould|AR|72474|(870) 573-6314|http://walcottbaptistchurch.weebly.com/
+o70319058409967|Pentecostal Church Of Jesus Christ|36.0539|-90.4820|pentecostal|409 E Garland St|Paragould|AR|72450|(870) 450-5536
+o70942598045761|Grand Avenue Baptist Church|36.7631|-90.3917|baptist|822 N Grand Ave|Poplar Bluff|MO|63901|(573) 785-6283
+o74426163774025|Eastern Orthodox Chapel|36.7565|-90.3958|orthodox|502 Vine St|Poplar Bluff|MO|63901||https://www.orthodox-cape.org/
+o75485648515199|Naylor Pentecostal Church|36.5758|-90.6071|pentecostal|N Front St|Naylor|MO|63945|(573) 399-2785
+o77112098125395|United Methodist Church of Doniphan|36.6211|-90.8232|methodist|305 Plum St|Doniphan|MO|63935|(573) 996-2607|http://www.umc.org
+o77723252706198|New Life Cathedral|36.0457|-90.9795||809 SW Broad St|Hoxie|AR|72433|(870) 886-3299|http://newlifecathedral.com
+o78305146788258|Free Street Church of Christ|36.0700|-90.9642|churchofchrist|610 W Free St|Walnut Ridge|AR|72476|(870) 886-2868
+o78319972539419|First Presbyterian Church|36.0704|-90.9569|presbyterian|300 W Walnut St|Walnut Ridge|AR|72476|(870) 886-2379|http://fpcwalnutridge.org/about-us/
+o80809685849305|The Crossing Church|36.0560|-90.4858||101 S Pruett St|Paragould|AR|72450|(501) 503-2012|https://crossingparagould.com
+o80990778076482|Township Line Landmark Missionary Baptist Church|36.7357|-90.4656|baptist|367 Township Line Rd|Poplar Bluff|MO|63901|(573) 718-4000
+o81528226979507|Encounter Ministries|36.2621|-90.9709||201 N Van Bibber St|Pocahontas|AR|72455
+o8469738800302|Star Church|36.7813|-90.2089||206 Mc Kinley Ave|Fisk|MO|63940|(573) 772-0967
+o8492103170861|Redeemer Lutheran Church|36.2333|-90.0645|lutheran|402 Jones St|Kennett|MO|63857|(573) 888-4638|http://www.redeemer-changinglives.com
+o84935283181892|House of Prayer|36.4111|-90.5846||803 W Main St|Corning|AR|72422|(870) 857-3439|http://www.corninghouseofprayer.com/
+o86694808762927|Relentless Student Ministry|36.8336|-90.4929||7082 Highway 67 N|Poplar Bluff|MO|63901||http://www.thebluffchurch.com/The_Bluff/Relentless.html
+o86842323932247|First United Methodist Church|36.4071|-90.5839|methodist|600 Pine St|Corning|AR|72422|(870) 857-6813|https://secure.myvanco.com/L-YZYZ
+o87608365403285|Pruett's Chapel United Methodist Church|36.0382|-90.5212|methodist|2600 Pruetts Chapel Rd|Paragould|AR|72450|(870) 239-4462|http://umc.org
+o87703712722834|Higher Trails Cowboy Church|36.0114|-90.6819||9728 W AR-358|Paragould|AR|72450|(870) 212-1335
+o87871965324204|New Haven Baptist Church|36.0488|-90.5206|baptist|2610 Barnhill Rd|Paragould|AR|72450|(870) 240-8475|http://www.newhavenbc.org/
+o89220004218324|Pocahontas Missionary Baptist Church|36.2808|-90.9918|baptist|2719 N Thomasville St #90|Pocahontas|AR|72455|(870) 892-8631
+o90484482828116|Witt's Chapel Baptist Church|36.4180|-90.8978|baptist|12730 AR-115|Maynard|AR|72444|(870) 647-2555
+o90810778044680|Westside church of Christ|36.3896|-90.2023|churchofchrist|760 N 12th Ave|Piggott|AR|72454|(870) 598-3250|http://piggottcoc.wordpress.com/
+o91018632860312|Transformed Church of God|36.0274|-90.5445|pentecostal|4300 Finch Rd|Paragould|AR|72450|(870) 565-8937|https://transformedlifechurch.com/
+o92582713188952|First General Baptist Church|36.7744|-90.4015|baptist|1801 N Main St|Poplar Bluff|MO|63901|(573) 785-5261|http://garbc.org
+o93189837856762|Great Harvest Church|36.2467|-90.9433||1902 Industrial Dr|Pocahontas|AR|72455|(870) 892-1800
+o93242938136459|The Bluff Church|36.7865|-90.4313|pentecostal|2781 N Westwood Blvd|Poplar Bluff|MO|63901|(573) 712-0902|https://thebluff.church
+o94091608885984|Sunnyvale General Baptist Church|36.5760|-90.0302|baptist|40273 State Highway MM|Malden|MO|63863|(573) 990-7253|http://www.sunnyvalegbc.com
+o94169879671240|New Life Fellowship Church Campbell, Mo.|36.4893|-90.0712||713 S Locust St|Campbell|MO|63933|(573) 246-2113
+o94514375525690|Rosewood Baptist Church|36.0568|-90.5307|baptist|3305 Garden Ln|Paragould|AR|72450|(870) 239-2324|https://rosewood-baptist-church-ar.hub.biz/
+o9588453487001|Fisk Presbyterian Church|36.7811|-90.2061|presbyterian|412 3rd St|Fisk|MO|63940|(573) 967-3297|http://pcusa.org/
+o95981536950698|Trinity Fellowship Church|36.2698|-90.9656|||Pocahontas|AR|72455
+o98267299817967|Memorial Baptist Church|36.7371|-90.3981|baptist|503 MO-53|Poplar Bluff|MO|63901|(573) 785-2513|https://www.youtube.com/@mbcpb
+o98516384389170|First Assembly Of God|36.2328|-90.0553|pentecostal|508 Kennett St|Kennett|MO|63857|(573) 888-2766|http://www.kennettfirstag.org
+o98544014278352|Trinity Community Church|36.0441|-90.2737|nondenom|3875 US-412|Cardwell|MO|63829|(870) 995-5102
 w1028541243|Saint Joseph the Worker Catholic Church|36.4081|-90.5951|catholic|1415 Harb Street|Corning|AR|72422|(870) 892-3319
 w1028556512|Saint John the Baptist Catholic Church|36.3381|-90.9097|catholic|4650 Engelberg Road|Engelberg|AR|72455|(870) 892-3319
-w1030224846|Saint Mary Catholic Church|36.0584|-90.4878|catholic|300 North 2nd Street|Paragould|AR|72450|(870) 236-2568
-w1030257146|Saint Paul Catholic Church|36.2618|-90.9749|catholic|1002 Convent Street|Pocahontas|AR|72455|(870) 892-3319
-w1030570989|Immaculate Heart of Mary Catholic Church|36.0680|-90.9617|catholic|320 West Free Street|Walnut Ridge|AR|72476|(870) 886-2119
-w1224450297|Finch Baptist Church|36.0118|-90.6241|baptist|3797 Greene 715 Road|Paragould|AR|72450
+w1030224846|Saint Mary Catholic Church|36.0584|-90.4878|catholic|300 North 2nd Street|Paragould|AR|72450|(870) 236-2568|http://www.stmaryparagould.org/
+w1030257146|Saint Paul Catholic Church|36.2618|-90.9749|catholic|1002 Convent Street|Pocahontas|AR|72455|(870) 892-3319|http://www.saintpaulcatholicchurchpocahontas.com/
+w1030570989|Immaculate Heart of Mary Catholic Church|36.0680|-90.9617|catholic|320 West Free Street|Walnut Ridge|AR|72476|(870) 886-2119|https://www.dolr.org/parishes/immaculate-heart-mary-church-walnut-ridge
+w1224450297|Finch Baptist Church|36.0118|-90.6241|baptist|3797 Greene 715 Road|Paragould|AR|72450||http://www.finchbaptist.com/
 w1228249973|Alexander Baptist Church|36.1033|-90.3298|baptist||Cardwell|AR
 w1228568546|Union Church|36.1438|-90.4165|||Marmaduke|AR
 w1232098914|Purcel Church|36.2594|-90.3916|||Marmaduke|AR
-w1232100563|Ramers Chapel United Methodist Church|36.2345|-90.4427|methodist||Lafe|AR
+w1232100563|Ramers Chapel United Methodist Church|36.2345|-90.4427|methodist|222 Gr 402 Rd|Lafe|AR|72436
 w1232212699|New Home Missionary Baptist Church|36.2168|-90.4277|baptist||Marmaduke|AR
-w1234014184|Providence Baptist Church|36.2014|-90.4719|baptist||Lafe|AR
+w1234014184|Providence Baptist Church|36.2014|-90.4719|baptist|109 Greene 410 County|Lafe|AR|72443|(870) 783-2247
 w1236330699|Campground United Methodist Church|36.1230|-90.5473|methodist||Oak Grove Heights|AR
 w1251591504|State Line Church|36.5022|-90.5386|||Neelyville|MO
 w1267107778|Providence Church|36.7512|-90.3336|||Poplar Bluff|MO
-w1272642442|First Free Will Baptist Church|36.0742|-90.9592|baptist||Walnut Ridge|AR
+w1272642442|First Free Will Baptist Church|36.0742|-90.9592|baptist|Lawrence Rd. 520|Walnut Ridge|AR|72433|(870) 886-6715
 w1298281440|White Oak Grove Church|36.6770|-90.0465|||Bernie|MO
 w1300569489|Cummings Chapel|36.4029|-90.2934|||Pollard|AR
-w1301447761|Pleasant Grove Church|36.7241|-90.0315|||Dexter|MO
+w1301447761|Pleasant Grove Church|36.7241|-90.0315||6471 Co Rd 667|Dexter|MO|63841|(573) 624-3059|http://pleasantgrovechurch.org
 w1301448294|Bridge Church|36.7243|-90.0465|||Dexter|MO
-w1307245039|Corinth Church|36.8814|-90.1431|||Puxico|MO
+w1307245039|Corinth Church|36.8814|-90.1431|baptist|18301 CR-420B|Puxico|MO|63960|(573) 776-3086
 w1318818177|Beechwell Church|36.5510|-90.1014|||Campbell|MO
 w1319183077|Sunny Vale Church|36.5759|-90.0300|||Malden|MO
 w1322063520|Antioch Church|36.0749|-90.2845|||Cardwell|MO
-w1323357217|Forest Grove Church|36.0177|-90.2981|||Cardwell|MO
-w1336497786|Pyburn Street Church of Christ|36.2629|-90.9714|churchofchrist||Pocahontas|AR
-w1367615194|First Baptist Church|36.0571|-90.4890|baptist||Paragould|AR
+w1323357217|Forest Grove Church|36.0177|-90.2981||2585 State Hwy F|Cardwell|MO|63829|(573) 654-2132
+w1336497786|Pyburn Street Church of Christ|36.2629|-90.9714|churchofchrist|405 W Pyburn St|Pocahontas|AR|72455|(870) 892-5596|http://Pyburnstreetchurchofchrist.org/
+w1367615194|First Baptist Church|36.0571|-90.4890|baptist|120 N 3rd St|Paragould|AR|72450|(870) 236-8584|http://www.fbcparagould.com/
 w1367615248|Walnut Street Church of Christ|36.0593|-90.4877|churchofchrist||Paragould|AR
-w1383521403|Southside Community Church|36.0245|-90.5168|baptist||Paragould|AR
-w1420690808|Hoxie Church of Christ|36.0479|-90.9777|churchofchrist||Hoxie|AR
+w1383521403|Southside Community Church|36.0245|-90.5168|baptist|2211 Jones Rd|Paragould|AR|72450|(870) 239-2271|http://www.southside-church.com/
+w1420690808|Hoxie Church of Christ|36.0479|-90.9777|churchofchrist|603 SW Broad St|Hoxie|AR|72433|(870) 886-2246|http://www.church-of-christ.org
 w1463498776|First Christian Church|36.2388|-90.0578|disciples|105 West Washington Street|Kennett|MO|63857|(573) 888-2703|https://www.kennettchristianchurch.org/
-w1463498782|Emerson Street Church of God|36.2422|-90.0650|pentecostal|601 Emerson Street|Kennett|MO|63857
-w1476238440|First Baptist Church of Hoxie|36.0513|-90.9760|baptist||Hoxie|AR
-w1476238447|Hoxie United Methodist Church|36.0504|-90.9767|methodist||Hoxie|AR
-w1490909367|Browns Chapel Baptist Church|36.0162|-90.5506|baptist||Paragould|AR
-w1491052572|Hornersville Baptist Church|36.0411|-90.1122|baptist||Hornersville|MO
+w1463498782|Emerson Street Church of God|36.2422|-90.0650|pentecostal|601 Emerson Street|Kennett|MO|63857|(573) 888-3885
+w1476238440|First Baptist Church of Hoxie|36.0513|-90.9760|baptist|200 SW Lindsey|Hoxie|AR|72433|(870) 886-2360|https://firsthopehoxie.org/
+w1476238447|Hoxie United Methodist Church|36.0504|-90.9767|methodist|318 SW Broad St|Hoxie|AR|72433|(870) 886-2510|http://www.umc.org
+w1490909367|Browns Chapel Baptist Church|36.0162|-90.5506|baptist|3800 S. Rockingchair Rd.|Paragould|AR|72450|(870) 236-2086
+w1491052572|Hornersville Baptist Church|36.0411|-90.1122|baptist|404 Prairie St|Hornersville|MO|63855|(573) 737-2611|https://www.hornersvillebaptistchurch.com
 w1539562831|Blooming Grove Church|36.3147|-90.2920|||Rector|AR
-w1557408959|Midland Church|36.7428|-90.3919||110 West Victor Street|Poplar Bluff|MO|63901
+w1557408959|Midland Church|36.7428|-90.3919||110 West Victor Street|Poplar Bluff|MO|63901|(573) 686-2414|http://www.midlandchurch.org/
 w1559876186|North Side Church|36.7929|-90.4317|||Poplar Bluff|MO
-w1559876312|Temple Church|36.7852|-90.4176|||Poplar Bluff|MO
-w1561741395|Kennett First Baptist Church|36.2369|-90.0593|baptist||Kennett|MO
+w1559876312|Temple Church|36.7852|-90.4176|baptist|1813 Barron Rd|Poplar Bluff|MO|63901|(573) 785-1250|https://www.tbcpb.com/
+w1561741395|Kennett First Baptist Church|36.2369|-90.0593|baptist|300 Saint Francis St|Kennett|MO|63857|(573) 888-4689|http://www.fbckennett.com/
 w499940191|Star Church|36.8420|-90.2308|||Fisk|MO
 w591254103|Marmaduke Methodist Church|36.1871|-90.3846|methodist||Marmaduke|AR||||Mo-Su 09:00-21:00
 w591254104|Marmaduke Methodist church annex|36.1872|-90.3845|methodist|East Franklin Street|Marmaduke|AR|72443
-w591304861|Marmaduke Church of Christ|36.1896|-90.3846|churchofchrist||Marmaduke|AR
-w958740287|Greater Vision Church|36.0569|-90.4792||529 East Court Street|Paragould|AR|72450
+w591304861|Marmaduke Church of Christ|36.1896|-90.3846|churchofchrist|308 N 3rd St|Marmaduke|AR|72443|(870) 926-8758|http://unioncentralchurchofchrist.com/
+w958740287|Greater Vision Church|36.0569|-90.4792||529 East Court Street|Paragould|AR|72450|(870) 236-6948|http://www.mygvparagould.com/
 w997497280|Liberty Hill Church|36.8761|-90.0462|||Dexter|MO

@@ -1,9 +1,9 @@
 n13701829738|Mt. Moriah Mennonite Church|40.5421|-92.0084|mennonite|27537 State Route N|Arbela|MO|63432|(660) 349-2005
 n354294599|Alpine Log Church|40.9697|-92.2949|||Agency|IA
-n354295916|Bethel Church|40.7978|-92.1493|||Keosauqua|IA
+n354295916|Bethel Church|40.7978|-92.1493||16682 Bethel Rock Ave|Keosauqua|IA|52551|(641) 777-3054
 n354296033|Bethlehem Church|40.9217|-92.2735|||Eldon|IA
-n354300213|Dunnville Church|40.8261|-92.3791|||Floris|IA
-n354301876|Fairview Church|40.7814|-92.6949|||Unionville|IA
+n354300213|Dunnville Church|40.8261|-92.3791|baptist|15356 Nuthatch Ave|Floris|IA|52537|(641) 459-3301
+n354301876|Fairview Church|40.7814|-92.6949|mennonite|18140 Co Rd T61|Unionville|IA|52594|(641) 452-6439|http://fairviewchurchofthebrethren.com/
 n354305805|Hilltown Church|40.5995|-92.7035|||Moulton|IA
 n354306269|Hopewell Church|40.8993|-92.5589|||Ottumwa|IA
 n354307054|Locust Grove Church|40.7839|-92.3510|||Bloomfield|IA
@@ -22,85 +22,85 @@ n354319333|Savannah Church|40.6247|-92.4527|||Bloomfield|IA
 n354319699|Sharon Chapel|40.6958|-92.7916|||Centerville|IA
 n354319790|Sherman Chapel|40.8777|-92.4497|||Ottumwa|IA
 n354322239|Union Chapel|40.9136|-92.6396|||Blakesburg|IA
-n354326605|Zion Church|40.8563|-92.0659|||Birmingham|IA
-n354359852|Lebanon Church|40.7267|-92.0821|||Keosauqua|IA
-n354359868|United Methodist Church|40.8401|-92.0866|methodist||Keosauqua|IA
+n354326605|Zion Church|40.8563|-92.0659|nondenom|15918 Highway 16|Birmingham|IA|52551|(641) 936-4416
+n354359852|Lebanon Church|40.7267|-92.0821|methodist|21918 Route V64|Keosauqua|IA|52565|(319) 397-2272|http://www.umc.org
+n354359868|United Methodist Church|40.8401|-92.0866|methodist||Keosauqua|IA||(641) 936-4361|http://www.umc.org/
 n354359872|United Methodist Church|40.6456|-92.0682|methodist||Cantril|IA
-n354359915|United Methodist Church|40.8728|-92.1536|methodist||Eldon|IA
+n354359915|United Methodist Church|40.8728|-92.1536|methodist|11425 118th Rd|Eldon|IA|52588|(641) 936-4667|http://www.umc.org
 n354359944|Mount Sterling United Methodist Church|40.6738|-92.1623|methodist||Milton|IA
-n354360023|Faith United Methodist Church|40.9570|-92.0493|methodist||Libertyville|IA
+n354360023|Faith United Methodist Church|40.9570|-92.0493|methodist|304 E Maple Ave|Libertyville|IA|52567|(641) 693-3341|https://www.iaumc.org/peopledetail/474874
 n354360359|Cantril Christian Church|40.6455|-92.0701|||Cantril|IA
-n354360733|Batavia United Methodist Church|40.9953|-92.1676|methodist||Batavia|IA
-n354360744|Calvary Baptist Church|40.9990|-92.1652|baptist||Batavia|IA
+n354360733|Batavia United Methodist Church|40.9953|-92.1676|methodist|806 3rd St|Batavia|IA|52533|(641) 662-2944|http://www.umc.org
+n354360744|Calvary Baptist Church|40.9990|-92.1652|baptist|100 Washington St|Batavia|IA|52533|(641) 662-2406
 n354362128|United Methodist Church|40.7248|-92.5602|methodist||Bloomfield|IA
 n354362133|Monterey Christian Church|40.6509|-92.5874|||Moulton|IA
-n354362138|Stiles Christian Church|40.6347|-92.3505|||Bloomfield|IA
-n354362284|First Baptist Church|40.7556|-92.4041|baptist||Bloomfield|IA
-n354362289|Church of the Open Bible|40.7489|-92.4113|||Bloomfield|IA
+n354362138|Stiles Christian Church|40.6347|-92.3505||28286 Peach Ave|Bloomfield|IA|52537|(641) 675-3456
+n354362284|First Baptist Church|40.7556|-92.4041|baptist|401 E Crestview Cir|Bloomfield|IA|52537|(641) 664-2240|http://www.bloomfieldfirstbaptist.com/
+n354362289|Church of the Open Bible|40.7489|-92.4113||206 E Chestnut St|Bloomfield|IA|52537|(641) 664-3210|http://www.nazarene.org
 n354362293|Christian Church|40.7525|-92.4180|||Bloomfield|IA
 n354362313|Tabernacle Baptist Church|40.7520|-92.4224|baptist||Bloomfield|IA
-n354362322|United Methodist Church|40.7552|-92.4110|methodist||Bloomfield|IA
-n354362367|United Methodist Church|40.7984|-92.4816|methodist||Drakesville|IA
-n354362370|Floris Baptist Church|40.8651|-92.3332|baptist||Floris|IA
+n354362322|United Methodist Church|40.7552|-92.4110|methodist|401 E North St|Bloomfield|IA|52537|(641) 664-3206|https://www.bloomfieldmethodistchurch.org/
+n354362367|United Methodist Church|40.7984|-92.4816|methodist|210 N Madison St|Drakesville|IA|52552|(641) 722-3210|http://www.umc.org
+n354362370|Floris Baptist Church|40.8651|-92.3332|baptist|502 S Allen St|Floris|IA|52560|(641) 459-3840|https://floris-baptist-church-ia-5.hub.biz/
 n354362380|Apostolic Christian Church|40.6972|-92.2728|pentecostal||Pulaski|IA
 n354362384|Pulaski United Methodist Church|40.6968|-92.2727|methodist||Pulaski|IA
 n354362400|Mennonite Church|40.6966|-92.2727|mennonite||Pulaski|IA
 n354362428|Church of the Nazarene|40.7525|-92.4146|nazarene||Bloomfield|IA
 n354362701|Centerville Church|40.7515|-92.8861|adventist|20124 North Golfview Road|Centerville|IA|52544|(641) 856-5597|https://centervilleia.adventistchurch.org/
-n354362705|Solid Rock Church of God|40.7333|-92.8738|pentecostal||Centerville|IA
+n354362705|Solid Rock Church of God|40.7333|-92.8738|pentecostal||Centerville|IA||(641) 856-8308
 n354362720|Holiness Church of God|40.6870|-92.6741|pentecostal||Moulton|IA
-n354362725|Christian Church|40.6850|-92.6785|||Moulton|IA
-n354362745|Methodist Church|40.6850|-92.6755|methodist||Moulton|IA
+n354362725|Christian Church|40.6850|-92.6785||103 N Vine St|Moulton|IA|52572|(641) 642-3905
+n354362745|Methodist Church|40.6850|-92.6755|methodist|201 E 4th St|Moulton|IA|52572|(641) 642-3681
 n354362750|Moulton Baptist Church|40.6850|-92.6807|baptist||Moulton|IA
-n354362818|Church of the Nazarene|40.8884|-92.8274|nazarene||Moravia|IA
-n354362832|Grace United Methodist Church|40.8926|-92.8143|methodist||Moravia|IA
-n354362878|Unionville Baptist Church|40.8184|-92.6954|baptist||Unionville|IA
+n354362818|Church of the Nazarene|40.8884|-92.8274|nazarene|405 Myra Ln|Moravia|IA|52571|(641) 724-3649|http://www.lighthousenaz.org/
+n354362832|Grace United Methodist Church|40.8926|-92.8143|methodist|101 E North St|Moravia|IA|52571|(641) 724-3707
+n354362878|Unionville Baptist Church|40.8184|-92.6954|baptist|100 E Union St|Unionville|IA|52594|(641) 208-0061|http://unionvillebaptistchurch.com/
 n354363061|East Pleasant Church of Christ|40.6309|-92.9247|churchofchrist||Cincinnati|IA
 n354363070|Faith United Parish|40.6309|-92.9248|||Cincinnati|IA
 n354363094|Grace Brethren Church|40.7808|-92.7420|mennonite||Unionville|IA
-n354363450|Centerville Assembly of God Church|40.7320|-92.8619|pentecostal||Centerville|IA
-n354363455|Church of Christ|40.7400|-92.8721|churchofchrist||Centerville|IA
+n354363450|Centerville Assembly of God Church|40.7320|-92.8619|pentecostal|1020 E Maple St|Centerville|IA|52544|(641) 437-4673|https://www.centervilleassembly.org
+n354363455|Church of Christ|40.7400|-92.8721|churchofchrist|311 E Franklin St|Centerville|IA|52544|(641) 856-3916|http://www.church-of-christ.org
 n354363459|Church of Nazarene|40.7292|-92.8710|nazarene||Centerville|IA
-n354363463|First Evangelical Lutheran Church|40.7264|-92.8710|lutheran||Centerville|IA
-n354363468|Apostolic Pentecostal Church|40.7370|-92.8877|pentecostal||Centerville|IA
+n354363463|First Evangelical Lutheran Church|40.7264|-92.8710|lutheran|410 E Sheridan Ave|Centerville|IA|52544|(641) 856-3937|http://www.firstlutherancenterville.org/
+n354363468|Apostolic Pentecostal Church|40.7370|-92.8877|pentecostal|1307 W Washington St|Centerville|IA|52544|(641) 856-8248|http://Centervilleapc.com/
 n354363474|Evangelical Covenant Church|40.7203|-92.8702|||Centerville|IA
 n354363479|Open Bible Church|40.7347|-92.8816|nondenom||Centerville|IA
-n354363483|First Baptist Church|40.7347|-92.8791|baptist||Centerville|IA
+n354363483|First Baptist Church|40.7347|-92.8791|baptist|603 W State St|Centerville|IA|52544|(641) 856-2420|https://centervillefbc.com/
 n354363492|Peoples Baptist Church|40.7353|-92.8655|baptist||Centerville|IA
-n354363496|Drake Avenue Christian Church|40.7308|-92.8721|||Centerville|IA
-n354363501|Saint Marys Catholic Church|40.7272|-92.8680|catholic||Centerville|IA
+n354363496|Drake Avenue Christian Church|40.7308|-92.8721||303 Drake Ave|Centerville|IA|52544|(641) 856-8061|http://centervillechristian.org
+n354363501|Saint Marys Catholic Church|40.7272|-92.8680|catholic|838 S 18th St|Centerville|IA|52544|(641) 437-1984|http://stmarycenterville.org/
 n354363511|Epiphany Episcopal Church|40.7283|-92.8739|episcopal||Centerville|IA
-n354363515|First United Methodist Church|40.7356|-92.8744|methodist||Centerville|IA
-n354363520|First Presbyterian Church|40.7328|-92.8744|presbyterian||Centerville|IA
-n354363570|Second Baptist Church|40.7300|-92.8680|baptist||Centerville|IA
-n354363581|Grace Tabernacle Baptist Church|40.7431|-92.8780|baptist||Centerville|IA
+n354363515|First United Methodist Church|40.7356|-92.8744|methodist|410 N Main St|Centerville|IA|52544|(641) 856-3213|https://centerville.churchtrac.com/
+n354363520|First Presbyterian Church|40.7328|-92.8744|presbyterian|102 N Main St|Centerville|IA|52544|(641) 856-3565|http://www.centervillepresbyterian.org/
+n354363570|Second Baptist Church|40.7300|-92.8680|baptist|401 Drake Ave|Centerville|IA|52544|(641) 856-3455|http://en.wikipedia.org/wiki/index.html
+n354363581|Grace Tabernacle Baptist Church|40.7431|-92.8780|baptist|914 N Park Ave|Centerville|IA|52544|(641) 856-2797|http://www.gtbc.us/
 n354363746|Dale Baptist Church|40.7311|-92.8846|baptist||Centerville|IA
 n354363752|Centerville Gospel Chapel|40.7270|-92.8755|||Centerville|IA
-n354363757|Centerville Baptist Fellowship|40.7390|-92.8672|baptist||Centerville|IA
-n354369013|Blakesburg Methodist Church|40.9620|-92.6344|methodist||Blakesburg|IA
+n354363757|Centerville Baptist Fellowship|40.7390|-92.8672|baptist||Centerville|IA||(641) 208-7267
+n354369013|Blakesburg Methodist Church|40.9620|-92.6344|methodist|203 W Oak St|Blakesburg|IA|52536|(641) 938-2737
 n354369019|Blakesburg Christian Church|40.9626|-92.6347|||Blakesburg|IA
-n354369100|Assembly of God Church|40.9147|-92.2180|pentecostal||Eldon|IA
-n354369124|Eldon United Methodist Church|40.9200|-92.2252|methodist||Eldon|IA
+n354369100|Assembly of God Church|40.9147|-92.2180|pentecostal|102 1st St|Eldon|IA|52554||http://www.ag.org/
+n354369124|Eldon United Methodist Church|40.9200|-92.2252|methodist|611 E Elm St|Eldon|IA|52554|(641) 652-3207|https://www.gsparish.us/main/eldon
 n354369130|Christian Church|40.9187|-92.2229|||Eldon|IA
 n354369157|Eldon First Baptist Church|40.9189|-92.2213|baptist||Eldon|IA
-n354369163|Living Hope Bible Church|40.9197|-92.2235|nondenom||Eldon|IA
+n354369163|Living Hope Bible Church|40.9197|-92.2235|nondenom||Eldon|IA||(641) 652-3420|http://www.livinghopebc.net/
 n358023053|Antioch Church|40.3967|-92.2366|||Memphis|MO
 n358023422|Bald Knob Church|40.2375|-92.7760|||Novinger|MO
 n358023773|Bear Creek Church|40.2418|-92.6259|||Kirksville|MO
 n358023827|Bee Ridge Church|40.0812|-92.0624|||Knox City|MO
-n358024308|Bethel Church|40.2806|-92.4619|||Kirksville|MO
+n358024308|Bethel Church|40.2806|-92.4619|nondenom|30918 State Hwy T|Kirksville|MO|63501|(660) 349-9894|https://tithe.ly/give
 n358024311|Bethel Church|40.3467|-92.1366|||Rutledge|MO
 n358024312|Bethel Church|40.4761|-92.6024|||Glenwood|MO
 n358025377|Brushy Church|40.4175|-92.4346|||Downing|MO
 n358026976|Christian Home Church|40.3992|-92.9552|||Unionville|MO
 n358027858|Community Church|40.0964|-92.6771|nondenom||Kirksville|MO
 n358028388|Cumberland Church|40.4550|-92.3382|||Downing|MO
-n358029116|East Center Church|40.2395|-92.4880|||Kirksville|MO
+n358029116|East Center Church|40.2395|-92.4880|nondenom|19577 Sperry Way|Kirksville|MO|63501
 n358029991|Fairview Church|40.1238|-92.9426|||Milan|MO
-n358030459|Fort Madison Church|40.3098|-92.5232|||Greentop|MO
+n358030459|Fort Madison Church|40.3098|-92.5232||27640 Fort Madison Way|Greentop|MO|63546
 n358031864|Harmony Church|40.0528|-92.1360|||Novelty|MO
 n358031869|Harmony Grove Church|40.2970|-92.0293|||Rutledge|MO
-n358032163|Hazel Creek Church|40.3398|-92.6113|||Greentop|MO
+n358032163|Hazel Creek Church|40.3398|-92.6113|baptist|22972 Getaway Rd|Greentop|MO|63546|(660) 988-7532|https://hazelcreekpbc.org/
 n358032171|Hazel Creek Union Church|40.3056|-92.6430|||Kirksville|MO
 n358032183|Hazel Green Church|40.2411|-92.4266|||Kirksville|MO
 n358033103|Illinois Bend Church|40.0536|-92.5866|||La Plata|MO
@@ -126,7 +126,7 @@ n358040190|Rehobeth Church|40.4909|-92.8408|||Unionville|MO
 n358040684|Sabbath Home Church|40.2000|-92.4169|||Kirksville|MO
 n358040805|Saint John Church|40.4492|-92.4988|||Queen City|MO
 n358043086|Stringtown Church|40.5303|-92.9330|||Unionville|MO
-n358044089|Trinity Church|40.3200|-92.4985|||Kirksville|MO
+n358044089|Trinity Church|40.3200|-92.4985|methodist|11612 Trinity Way|Kirksville|MO|63546||http://www.trinitywallstreet.org
 n358044174|Twin Church|40.2037|-92.0513|||Knox City|MO
 n358044371|Union Temple Church|40.1100|-92.7368|||Kirksville|MO
 n358046020|Wilsontown Church|40.0659|-92.3852|||Gibbs|MO
@@ -142,57 +142,140 @@ n358056086|Fabius Church|40.5217|-92.4355|||Downing|MO
 n358056092|Darby Church|40.5820|-92.4424|||Lancaster|MO
 n358056094|Pleasant Grove Church|40.5795|-92.4007|||Downing|MO
 n358056096|Valley View Church|40.5078|-92.5957|||Glenwood|MO
-n4633051465|Hamilton Street Baptist Church|40.1833|-92.5901|baptist|802 West Hamilton Street|Kirksville|MO|63501
+n4633051465|Hamilton Street Baptist Church|40.1833|-92.5901|baptist|802 West Hamilton Street|Kirksville|MO|63501|(660) 665-4633|https://www.hamiltonstreet.org/
+o101204340551240|Kirksville Seventh-Day Adventist Church|40.2048|-92.5845|adventist|1301 N Elson St|Kirksville|MO|63501|(660) 332-7902|https://kirksvillemo.adventistchurch.org/
+o102189941443503|Glenwood Assembly of God|40.5186|-92.5723|pentecostal|State Hwy 202 &|Glenwood|MO|63541|(660) 216-7740
+o105435849620574|Mystic Breakthrough Church|40.7829|-92.9442||410 N 1st St|Mystic|IA|52574|(641) 647-2677
+o110419755014663|Grant Street Church of Christ|40.4762|-92.9988|churchofchrist|1318 Grant St|Unionville|MO|63565|(816) 916-6731
+o111861587216549|West Chariton Fellowship|40.2308|-92.7083||110 S Frankford Ave|Novinger|MO|63559|(660) 488-5700|https://www.cityofnovinger.com
+o11466165284656|Hickory Grove Community Church|40.9406|-92.4085|nondenom|3929 Highway 63|Ottumwa|IA|52501|(641) 683-3391|http://www.hickorygrovecc.org/
+o123801356407273|First Christian Church of Green City|40.2685|-92.9530|disciples|203 S Lincoln St|Green City|MO|63545|(660) 874-5107
+o123952412308618|Good Shepherd Lutheran Church|40.7623|-92.4202|lutheran|19419 Lilac Ave|Bloomfield|IA|52537|(641) 664-3242
+o124666483877602|Grace Bible Baptist Church|40.2607|-92.8790|baptist|415 Lincoln St|Greencastle|MO|63544|(660) 874-4261
+o126332172238995|Kirksville Church of Christ|40.1952|-92.5574|churchofchrist|110 Pfeiffer Ave|Kirksville|MO|63501|(660) 627-4003|http://www.kirksvillechurchofchrist.com
+o130366277801783|Green City First Baptist Church|40.2689|-92.9533|baptist|102 N Lincoln St|Green City|MO|63545|(660) 874-4002
+o131017305470662|Glenwood Full Gospel|40.5201|-92.5731|pentecostal|404 Main St|Glenwood|MO|63541
+o132832319012454|Catholic Newman Center|40.1894|-92.5778|catholic|709 S Davis St|Kirksville|MO|63501|(660) 665-4357|http://newmantruman.org/
+o136828158620256|United Pentecostal Church|40.2143|-92.5678|pentecostal|1506 E Northtown Rd|Kirksville|MO|63501|(660) 665-9240|http://www.upci.org
+o136958562119040|Hartford Baptist Church|40.4746|-92.8813|baptist|Deerwood Trl|Unionville|MO|63565
+o139129797967933|Landmark Pentecostal Church Kirksville|40.2167|-92.5727|pentecostal|2302 N Lincoln St|Kirksville|MO|63501|(660) 988-6249|http://linktr.ee/lpckirksville
+o141581233772071|Rehoboth Baptist Church|40.1945|-92.5575|baptist|100 Pfeiffer Ave #683|Kirksville|MO|63501|(660) 665-7577|http://www.rbchurch.net/
+o141883506628394|Lighthouse of Love|40.1457|-92.3699||23524 Cypress Ln|Brashear|MO|63533|(660) 323-5298|http://lighthouseoflife.com
+o144657493144587|Cornerstone Church|40.2083|-92.5833||1702 N Elson St|Kirksville|MO|63501|(660) 956-4480|http://www.kvcornerstonechurch.com/
+o144857817741670|True Community Fellowship|40.2044|-92.5836||1225 N Franklin St|Kirksville|MO|63501|(660) 960-0660|http://truecommunitykv.org/
+o145903082147675|Faith United Methodist Church|40.1969|-92.5668|methodist|1602 E Illinois St|Kirksville|MO|63501|(660) 665-7800|http://www.faithumc-kirksville.org/
+o148532375284408|Bloomfield Christian Church|40.7525|-92.4178||107 N Davis St|Bloomfield|IA|52537|(641) 664-2181|http://www.bloomfieldccdoc.org/
+o149659869084594|Christ's Church|40.9793|-92.4035||12627 River Rd|Ottumwa|IA|52501|(641) 684-8709|http://www.thechurchforyou.org/
+o149836998411777|Des Moines River Primitive|40.8805|-92.2988||11434 Floris Rd|Floris|IA|52560|(641) 459-3433
+o150030174520065|Scotland County Larger Parish|40.4603|-92.1681||202 N Adams St|Memphis|MO|63555|(660) 465-2658
+o152358504536603|Greentop United Methodist Church|40.3470|-92.5688|methodist|101 Walnut St|Greentop|MO|63546
+o153199475615859|Light of Life Church Moravia, IA|40.8950|-92.8142||411 N William St|Moravia|IA|52571|(641) 226-8244
+o157059630695839|Mt. Ararat Baptist Church|40.7397|-92.7684|baptist|27209 IA-2|Moulton|IA|52572
+o16023849948435|New Hope Methodist Church|40.1074|-92.5440|methodist|400 1st Millard St|Millard|MO|63501|(660) 626-6117
+o161894600548467|Illinois Bend Community Church|40.0246|-92.4914|nondenom|Box 224|La Plata|MO|63549|(660) 349-0052
+o162443197551221|Unionville United Methodist Church|40.8188|-92.6932|methodist|Hwy J3T|Unionville|IA|52594|(641) 856-4443
+o168694136544242|Queen City Christian Church|40.4067|-92.5663||409 N Main St|Queen City|MO|63561|(660) 766-2428|http://disciples.org/congregation/listing/missouri-city-christian-church/claim
+o171635695768171|Green City Presbyterian Church|40.2688|-92.9526|presbyterian|1 N East St|Green City|MO|63545|(660) 265-3307|http://www.pcusa.org
+o177610147717756|La Plata United Methodist Church|40.0254|-92.4915|methodist|214 N Gex St|La Plata|MO|63549|(660) 332-4508
+o180461284459890|Cross Family Ministry|40.3470|-92.5685|||Greentop|MO||(660) 349-9894
+o184144336483532|Cincinnati Community Church|40.6291|-92.9247|nondenom|200 S Liberty St|Cincinnati|IA|52549|(641) 895-7839
+o186768094215496|Hazel Creek Freewill Baptist Church|40.2935|-92.6493|baptist|13558 State Highway B|Kirksville|MO|63501|(660) 488-6714|http://www.hazelcreekchurch.com
+o18713080496053|First Baptist Church of La Plata, Missouri|40.0254|-92.4927|baptist|224 N Owensby St|La Plata|MO|63549|(660) 332-4552|http://laplatafbc.org
+o188651447752276|Park Hill Presbyterian Church|40.4469|-92.1094|presbyterian|30 Del Mar Cir|Aurora|CO|80011|(303) 356-3092|https://www.youtube.com/channel/UCGtcdhuZWliixD3q70ZFFBQ
+o190962228073890|Faith United Methodist Church of Centerville|40.7168|-92.8700|methodist||Centerville|IA
+o192243924836386|Pickwick Church Of Christ|40.9981|-92.4381|churchofchrist|1026 W Williams St|Ottumwa|IA|52501|(641) 682-5574
+o196602233137230|Mark Baptist Church|40.6598|-92.5229|baptist|16011 276th St|Bloomfield|IA|52537|(641) 929-3233|http://www.markbaptistchurch.com
+o202383161004777|Kirksville First Assembly of God|40.1747|-92.5809|pentecostal|2401 S High St|Kirksville|MO|63501|(660) 665-9905|https://kirksvillefirst.org/
+o203836758912476|Knox City Assembly of God|40.1454|-92.0122|pentecostal|Thomas St|Knox City|MO|63446|(660) 349-9472
+o216594064416161|Pleasant Valley Baptist Church|40.6971|-92.2991|baptist|28158 IA-2|Bloomfield|IA|52537|(641) 675-3635|http://pvbconline.net/
+o217693427861034|St Mary's Catholic Church|40.4771|-92.9969|catholic|1118 Main St|Unionville|MO|63565|(660) 947-2599|http://www.stmary-unionville.org/
+o238957755118343|St Paul Lutheran Church|40.4679|-92.1719|lutheran|716 N Clay St|Memphis|MO|63555|(660) 465-2669|http://stpaullutheranchurchannapolis.org
+o24251250421788|Cornerstone Mennonite Church|40.4475|-92.2941|mennonite|20000 County Road 655|Memphis|MO|63555|(660) 883-5780|https://midatlanticmennonitefellowship.snappages.site/
+o246296375586199|St Rose Catholic Church|40.2375|-92.7047|catholic|911 Rombauer Ave|Novinger|MO|63559|(660) 488-6680|https://www.miparish.org
+o248485784570044|Kirksville Baptist Division|40.1694|-92.5697|baptist|1300 Country Club Dr|Kirksville|MO|63501|(660) 627-3802
+o248672356588589|Centerville Faith Church|40.6987|-92.8693||23851 IA-5|Centerville|IA|52544|(660) 651-9964|http://www.centervillefaithchurch.com/
+o255876370325659|Bethlehem Cowboy Church Floris, Iowa|40.8699|-92.2398||30830 Silver Trl|Floris|IA|52560|(641) 242-0440
+o259499004683811|The Dale Church|40.7688|-92.8581||18994 Highway 5|Centerville|IA|52544
+o266146271179665|Gospel Lighthouse of Batavia|40.9931|-92.1675||301 Collins St|Batavia|IA|52533|(641) 662-2860
+o26764763792073|Edina United Methodist Church|40.1664|-92.1729|methodist|200 Main St|Edina|MO|63537|(660) 397-2322|http://www.umc.org
+o269131527642801|Lake Road Church of Christ|40.9904|-92.4483|churchofchrist|813 Lake Rd|Ottumwa|IA|52501|(641) 682-1013|https://churchofchristottumwa.org/directions.asp
+o270408646266512|St Joseph Church & Rectory|40.1715|-92.1732|catholic|509 Main St|Edina|MO|63537|(660) 397-2183
+o27678448739320|United Methodist Church|40.6308|-92.9224|methodist|202 E Pleasant|Cincinnati|IA|52549|(641) 856-4443
+o276809326222920|East Center Community Church|40.1798|-92.6057|nondenom||Kirksville|MO
+o280081419473772|Lake Road Chapel|40.2125|-92.6106||22963 Potter Trl|Kirksville|MO|63501|(660) 627-7617
+o28489074803295|Omaha Baptist Church|40.5322|-92.8020|baptist|40056 Petty Mill Trl|Unionville|MO|63565|(660) 933-4904
+o36340109675405|Assembly of God Church|40.1676|-92.1633|pentecostal|1105 E Lafayette|Edina|MO|63537|(660) 397-3197|https://www.youtube.com/@edinaassembly
+o38075176143304|Grace Pointe Church of the Nazarene|40.7409|-92.4370|nazarene|20444 IA-2|Bloomfield|IA|52537|(641) 664-2585|http://www.gpnazbloomfield.com/
+o38815937705855|Agency United Methodist Church|40.9956|-92.3055|methodist|119 N College St|Agency|IA|52530|(641) 937-5216|https://www.gsparish.us/agency
+o46429957525186|Novinger Baptist Church|40.2295|-92.7049|baptist|408 Front St|Novinger|MO|63559|(660) 216-0956
+o49733170455873|Sugar Creek Community Church|40.0941|-92.5907|nondenom|Highway 3 South|Kirksville|MO|63501
+o49757927814911|Pickwick Community Church|40.9975|-92.4401|nondenom|1210 W Williams St|Ottumwa|IA|52501|(641) 684-7051
+o50936663227568|First Liberty Full Gospel Church|40.1905|-92.5699|pentecostal|1302 E Fillmore St|Kirksville|MO|63501|(660) 626-6117|http://www.yellowpages.com/kirksville-mo/mip/first-liberty-full-gospel...
+o51614932751214|Life Church of Kirksville|40.2110|-92.5840||112 W Potter Ave|Kirksville|MO|63501|(660) 665-2323|http://lifechurchkv.org/
+o56269768115418|Faith Baptist Church|40.1781|-92.5771|baptist|2010 S Halliburton St|Kirksville|MO|63501|(660) 665-1622|https://www.youtube.com/@faithbaptistchurch-kirksvillem
+o60842521212286|Lutheran Campus Center|40.1850|-92.5788|lutheran|1307 S Florence St|Kirksville|MO|63501|(660) 665-5772|http://lsf.truman.edu
+o63654587574811|Countryside Christian Church|40.1514|-92.6044||23153 State Rte H|Kirksville|MO|63501|(660) 627-4261|https://www.youtube.com/@countrysidekv
+o65788893071908|Richland Baptist Church|40.4965|-92.2742|baptist|12227 State Route B|Memphis|MO|63555
+o67073795832810|Iconium Community Church|40.8920|-92.9570|nondenom|17352 Highway J18|Moravia|IA|52571|(641) 431-0052
+o71514619603684|The Bridge Church|40.7425|-92.8664||1005 N 18th St|Centerville|IA|52544||http://www.thebridgechurch.cc/
+o72273223109622|Community Presbyterian Church|40.0248|-92.4929|presbyterian|210 N Owensby St|La Plata|MO|63549|(660) 332-4455|http://www.communitypresbyterian.com
+o74302532248592|The Salvation Army Kirksville|40.2013|-92.5937|salvation|1004 W Gardner St|Kirksville|MO|63501|(660) 665-7885|http://salvationarmykirksville.org/
+o78682927651077|Brashear Community Bible Church|40.1467|-92.3802|nondenom|307 S Church St|Brashear|MO|63533|(660) 323-5305
+o80422361191103|Christ Family Church|40.1992|-92.5724||531 N Baltimore St|Kirksville|MO|63501|(660) 665-2252|http://www.cfckvmo.com
+o90105365971455|Church of God Holiness|40.2072|-92.5845|pentecostal|1601 N Elson St|Kirksville|MO|63501|(660) 665-2324|http://thechurchofgod.org/
+o93388694066927|New Hope Evangelical Church|40.1995|-92.5479||620 Steer Creek Way|Kirksville|MO|63501|(660) 665-4945|https://www.theevangelicalchurch.org/churches
+o94211881447756|Family Harvest Church|40.9939|-92.3166||8104 73rd St|Agency|IA|52530|(641) 937-9673|https://drive.google.com/drive/folders/0BzwRth147PsIZ1BSZkwxMlJvem8
+o96809719206173|Edina Christian Church|40.1673|-92.1652|||Edina|MO
 w1000335885|First Baptist Church Winigan|40.0440|-92.9024|baptist|33425 Main Street|Winigan|MO|63566|(660) 247-3085|https://www.fbcwinigan.com/
 w1225528244|Des Moines River Primitive Baptist Church|40.9463|-92.2035|baptist|4220 Washington Road|Eldon|IA|52554
-w1238346801|Agency Community Church|40.9956|-92.3054|nondenom|119 North College Street|Agency|IA|52530|||Su 09:30-10:35
+w1238346801|Agency Community Church|40.9956|-92.3054|nondenom|119 North College Street|Agency|IA|52530|(641) 937-5216|https://agencyiowa.church/|Su 09:30-10:35
 w1238942695|Mars Hill Church|40.8995|-92.3575||1011 100th Avenue|Bloomfield|IA|52537
-w1240500506|Miller Chapel|40.9374|-92.3425|||Ottumwa|IA
-w1312678549|Lighthouse of Faith|40.4577|-92.2003|nondenom||Memphis|MO||||Su 10:30-12:30|w
+w1240500506|Miller Chapel|40.9374|-92.3425||9521 Miller Chapel Rd|Ottumwa|IA|52501|(641) 455-8464
+w1312678549|Lighthouse of Faith|40.4577|-92.2003|nondenom|17927 US Highway 136|Memphis|MO|63555|(660) 465-2017|http://www.lofmemphis.org/|Su 10:30-12:30|w
 w1314473739|Schuyler County Church of Faith|40.5227|-92.5373|||Lancaster|MO
-w1340144781|Crossing Church|40.1666|-92.5760|||Kirksville|MO
+w1340144781|Crossing Church|40.1666|-92.5760||810 E Shepherd Ave|Kirksville|MO|63501|(217) 203-6443
 w1369879231|Dover Baptist Church|40.4476|-92.2949|baptist||Memphis|MO
 w1385132787|Union Baker Church|40.0798|-92.9779|||Milan|MO
 w1418822103|United Methodist Church|40.6737|-92.1628|methodist||Milton|IA
 w1420296086|Milton Christian Church|40.6732|-92.1592||East Oak Street|Milton|IA|52570|(641) 656-4647|||w
 w1459439663|Hickory Grove Church|40.4655|-92.0280|||Memphis|MO
-w1479957683|First Christian Church|40.1950|-92.5806|disciples||Kirksville|MO
-w1561728503|First Church of God|40.1691|-92.5772|pentecostal||Kirksville|MO||||Su 10:30-12:00
-w1565069601|Word Alive Family Church|40.3611|-92.5638|||Greentop|MO||(660) 949-2615
-w459732789|Trinity Evangelical Lutheran Church|40.9997|-92.4471|lutheran|295 Shaul Avenue|Ottumwa|IA|52501
+w1479957683|First Christian Church|40.1950|-92.5806|disciples|100 N High St|Kirksville|MO|63501|(660) 665-4636
+w1561728503|First Church of God|40.1691|-92.5772|pentecostal|2900 S Halliburton St|Kirksville|MO|63501|(660) 665-3100||Su 10:30-12:00
+w1565069601|Word Alive Family Church|40.3611|-92.5638||25791 N Main St|Greentop|MO|63546|(660) 949-2615|http://www.word-a-live.org
+w459732789|Trinity Evangelical Lutheran Church|40.9997|-92.4471|lutheran|295 Shaul Avenue|Ottumwa|IA|52501|(641) 684-7279|http://www.trinitylutheranottumwa.com/
 w464676774|Ottumwa Church of the Brethren|40.9974|-92.4400|mennonite|1212 West Williams Street|Ottumwa|IA|52501
-w464676785|Iglesia Evangelica Belen Assembly of God|40.9981|-92.4381|pentecostal|1026 West Williams Street|Ottumwa|IA|52501|||||es
-w464676788|Ottumwa Bible Baptist Church|40.9982|-92.4358|baptist|944 West Williams Street|Ottumwa|IA|52501
-w471671513|Way of Peace Ministries|40.9975|-92.4292||429 South Milner Street|Ottumwa|IA|52501
-w473482362|Zion Church|40.9439|-92.4616||15714 Copperhead Road|Ottumwa|IA|52501
-w481467141|Ottumwa Baptist Temple|40.9979|-92.4268|baptist|238 West Williams Street|Ottumwa|IA|52501
-w483148844|Jesus is the Answer Fellowship|40.9928|-92.4176||1005 South Weller Street|Ottumwa|IA|52501
-w581425136|First Christian Church|40.4559|-92.1702|disciples||Memphis|MO
-w581426416|Methodist Chruch|40.4602|-92.1732|methodist||Memphis|MO
-w581426417|Saint John's Catholic Church|40.4657|-92.1724|catholic||Memphis|MO
-w581429320|First Baptist Church of Memphis|40.4704|-92.1807|baptist||Memphis|MO
-w581429329|Ignite Ministries|40.4587|-92.1691|nondenom||Memphis|MO
-w581429338|Presbyterian Church of Memphis|40.4587|-92.1726|presbyterian||Memphis|MO
+w464676785|Iglesia Evangelica Belen Assembly of God|40.9981|-92.4381|pentecostal|1026 West Williams Street|Ottumwa|IA|52501|(641) 680-1519||||es
+w464676788|Ottumwa Bible Baptist Church|40.9982|-92.4358|baptist|944 West Williams Street|Ottumwa|IA|52501|(641) 682-9609|http://www.bibleofottumwa.com
+w471671513|Way of Peace Ministries|40.9975|-92.4292||429 South Milner Street|Ottumwa|IA|52501|(641) 682-1126
+w473482362|Zion Church|40.9439|-92.4616|pentecostal|15714 Copperhead Road|Ottumwa|IA|52501|(641) 684-6218|http://zionchurchottumwa.com/
+w481467141|Ottumwa Baptist Temple|40.9979|-92.4268|baptist|238 West Williams Street|Ottumwa|IA|52501|(641) 682-4836|https://ottumwabaptisttemple.org
+w483148844|Jesus is the Answer Fellowship|40.9928|-92.4176||1005 South Weller Street|Ottumwa|IA|52501|(641) 682-8735|https://jesus-is-the-answer-fellowship.hub.biz/
+w581425136|First Christian Church|40.4559|-92.1702|disciples|320 S Main St|Memphis|MO|63555|(660) 465-7751|https://www.memphisdemocrat.com
+w581426416|Methodist Chruch|40.4602|-92.1732|methodist|220 W Jefferson St|Memphis|MO|63555|(660) 465-8935
+w581426417|Saint John's Catholic Church|40.4657|-92.1724|catholic|State Hwy 15|Memphis|MO|63555|(660) 465-7130
+w581429320|First Baptist Church of Memphis|40.4704|-92.1807|baptist|910 Weaver Ave|Memphis|MO|63555|(660) 465-2060|http://www.firstbaptistmemphis.com/
+w581429329|Ignite Ministries|40.4587|-92.1691|nondenom|135 S Main St|Memphis|MO|63555||https://calendar.google.com/calendar/embed
+w581429338|Presbyterian Church of Memphis|40.4587|-92.1726|presbyterian|201 W Madison St|Memphis|MO|63555|(660) 465-7777|http://www.communitypresbyterian.com
 w581434723|Pentecostal Church of Memphis|40.4584|-92.1678|pentecostal||Memphis|MO
 w581436741|Downing Christian Church|40.4830|-92.3650|||Downing|MO||||Su 09:30-10:30 "Sunday School"; Su 10:30-12:00
 w581436744|Downing United Methodist Church|40.4885|-92.3693|methodist||Downing|MO
-w581436749|First Baptist Church of Downing|40.4897|-92.3731|baptist||Downing|MO||||Su 09:30-12:30; We 19:00-20:00
+w581436749|First Baptist Church of Downing|40.4897|-92.3731|baptist|118 S Cemetery St|Downing|MO|63536|(660) 988-0706||Su 09:30-12:30; We 19:00-20:00
 w642345226|Grace Fellowship Church|40.1842|-92.5919||1501 South Baird Street|Kirksville|MO|63501
-w642365795|First Presbyterian Church|40.1937|-92.5806|presbyterian||Kirksville|MO
-w642365827|Kirksville First United Methodist Church|40.1945|-92.5805|methodist|300 East Washington Street|Kirksville|MO
-w642365829|First Baptist Church of Kirksville|40.1949|-92.5817|baptist|207 East Washington Street|Kirksville|MO
-w642365834|Trinity Episcopal Church|40.1953|-92.5797|episcopal||Kirksville|MO
-w642365836|Mary Immaculate Church|40.1945|-92.5762|catholic||Kirksville|MO
-w642444097|Grace Community Bible Church|40.2146|-92.5670|nondenom||Kirksville|MO
+w642365795|First Presbyterian Church|40.1937|-92.5806|presbyterian|201 S High St|Kirksville|MO|63501|(660) 665-4473|http://www.presbykv.org/
+w642365827|Kirksville First United Methodist Church|40.1945|-92.5805|methodist|300 East Washington Street|Kirksville|MO|63501|(660) 665-7712|http://www.kvumc.org/
+w642365829|First Baptist Church of Kirksville|40.1949|-92.5817|baptist|207 East Washington Street|Kirksville|MO|63501|(660) 665-6477|http://firstbaptistkirksville.com/
+w642365834|Trinity Episcopal Church|40.1953|-92.5797|episcopal|124 N Mulanix St|Kirksville|MO|63501|(660) 665-6155|https://www.youtube.com/channel/UCohSwbnUCua-HmPNqndJmiA
+w642365836|Mary Immaculate Church|40.1945|-92.5762|catholic|716 E Washington St|Kirksville|MO|63501|(660) 665-2466|https://miparish.org/mass-times
+w642444097|Grace Community Bible Church|40.2146|-92.5670|nondenom|1501 E Northtown Rd|Kirksville|MO|63501|(660) 665-1615|https://www.gracekirksville.com/
 w642444100|First Church of the Nazarene of Kirksville|40.2165|-92.5727|nazarene||Kirksville|MO
-w642494403|Central Church of Christ|40.1780|-92.5771|churchofchrist||Kirksville|MO
-w642514072|Rehoboth Alliance Church|40.1992|-92.5725|||Kirksville|MO
+w642494403|Central Church of Christ|40.1780|-92.5771|churchofchrist|2010 S Halliburton St|Kirksville|MO|63501|(660) 665-2225|http://ccckirksville.com/
+w642514072|Rehoboth Alliance Church|40.1992|-92.5725||531 N Baltimore St|Kirksville|MO|63501
 w642514103|Hazel Creek Free Will Baptist Church|40.2064|-92.5891|baptist||Kirksville|MO
-w642788265|Southside Baptist Church|40.2050|-92.5932|baptist||Kirksville|MO
+w642788265|Southside Baptist Church|40.2050|-92.5932|baptist|1010 W Burton St|Kirksville|MO|63501|(660) 665-0050|http://ssbckv.org
 w643573175|Faith Evangelical Lutheran Church of Kirksville|40.1794|-92.5725|lutheran||Kirksville|MO
-w844113859|Lancaster Baptist Church|40.5218|-92.5267|baptist||Lancaster|MO
-w844120861|Lancaster Christian Church|40.5226|-92.5290|||Lancaster|MO
-w844120862|United Methodist Church|40.5221|-92.5301|methodist||Lancaster|MO
+w844113859|Lancaster Baptist Church|40.5218|-92.5267|baptist|111 S Green St|Lancaster|MO|63548|(660) 216-1101|https://www.lancasterbaptist.org
+w844120861|Lancaster Christian Church|40.5226|-92.5290||212 W Washington St|Lancaster|MO|63548|(660) 457-3598|http://www.lancasterchristianchurch.com/
+w844120862|United Methodist Church|40.5221|-92.5301|methodist|301 W Washington St|Lancaster|MO|63548|(660) 457-3911|https://www.moumethodist.org/churchdetail/1717050
 w864023913|New Hope|40.6483|-92.8382|||Exline|IA
 w864023921|Zoar|40.6095|-92.7960|||Exline|IA
 w864894710|Apostolic Christian Church|40.7624|-92.4179|pentecostal||Bloomfield|IA

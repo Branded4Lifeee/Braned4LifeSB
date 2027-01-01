@@ -1,21 +1,21 @@
-n10556852750|Prince of Peace Lutheran Church|42.0625|-79.9795|lutheran|9263 Lake Pleasant Road|Erie|PA|16509
+n10556852750|Prince of Peace Lutheran Church|42.0625|-79.9795|lutheran|9263 Lake Pleasant Road|Erie|PA|16509|(814) 825-4770|https://popmn.org/worship/changing-church
 n12521778876|Saint Peter's Lutheran Church|42.2261|-79.8341|lutheran|1500 Freeport Road|North East|PA|16428
 n13014159335|Episcopal Chapel|42.2070|-79.4637|episcopal||Chautauqua|NY
-n357554345|Clymer Hill Church|42.0531|-79.6114|||Clymer|NY
-n357557953|Edwards Chapel|42.0859|-79.6595|||French Creek|NY
+n357554345|Clymer Hill Church|42.0531|-79.6114|reformed|8441 Ravlin Hill Rd|Clymer|NY|14724|(716) 355-8854|http://www.whatisyourcompass.org
+n357557953|Edwards Chapel|42.0859|-79.6595|methodist|9227 Cherry Hill Rd|French Creek|NY|14724|(716) 355-9955|https://www.edwardschapel.org
 n357558140|Elm Flats Church|42.3098|-79.4928|||Westfield|NY
 n357560840|Gage Chapel|42.5003|-79.1053|||Forestville|NY
 n357565601|Howard Hill Church|42.3042|-79.4589|||Westfield|NY
 n357572636|Mount Zion Church|42.5917|-79.0811|||Lake Erie Beach|NY
-n357574090|North Harmony Church|42.1692|-79.5006|||Chautauqua|NY
+n357574090|North Harmony Church|42.1692|-79.5006|methodist|6814 Stedman-Sherman Rd|Chautauqua|NY|14781|(716) 789-4034
 n357574775|Oak Hill Church|42.0448|-79.0753|||Jamestown|NY
-n357575452|Open Meadows Church|42.1412|-79.4617|||Chautauqua|NY
-n357575785|Our Lady of Mount Carmel Church|42.5909|-79.0184|catholic||Brant|NY
-n357577514|Pleasant Valley Church|42.2817|-79.3162|||Village of Sinclairville|NY
+n357575452|Open Meadows Church|42.1412|-79.4617||3173 Open Meadows Rd|Chautauqua|NY|14710||http://www.churchfinder.com/churches/ny/ashville/open-meadows
+n357575785|Our Lady of Mount Carmel Church|42.5909|-79.0184|catholic|10708 Brant Angola Rd|Brant|NY|14081|(716) 549-2418|http://parishofourlady.org
+n357577514|Pleasant Valley Church|42.2817|-79.3162||6470 S Stockton-Cassadaga Rd|Village of Sinclairville|NY|14782
 n357577517|Pleasant Valley Church|42.5451|-79.0386|||Brant|NY
-n357583798|Saint Anthonys Church|42.5934|-79.0906|||Lake Erie Beach|NY
+n357583798|Saint Anthonys Church|42.5934|-79.0906|catholic|421 Commercial St|Lake Erie Beach|NY|14061|(716) 780-7020|http://stanthonysfarnham.org
 n357584194|Saint Columbans Retreat House|42.7026|-79.0061|||Highland-on-the-Lake|NY
-n357584676|Saint Hyacinth Chapel|42.5026|-79.3005|catholic||Dunkirk|NY
+n357584676|Saint Hyacinth Chapel|42.5026|-79.3005|catholic||Dunkirk|NY|||http://www.blessedmaryangeladunkirkny.org/
 n357590321|South Ripley Church|42.1956|-79.7056|||North East|NY
 n357597023|Wheeler Hill Church|42.0264|-79.0800|||Jamestown|NY
 n357638495|Fredonia Baptist Church|42.4508|-79.3332|baptist||Fredonia|NY
@@ -23,169 +23,281 @@ n357638507|Free Methodist Church|42.4416|-79.3320|methodist||Fredonia|NY
 n357638520|Saint Joseph's Roman Catholic Church|42.4433|-79.3244|catholic||Fredonia|NY
 n357638533|Saint Joseph's Roman Catholic Mission|42.4214|-79.3083|catholic||Fredonia|NY
 n357638878|Saint Paul Lutheran Church|42.4838|-79.3360|lutheran||Dunkirk|NY
-n357638885|Saint John The Baptist Church|42.4833|-79.3356|baptist||Dunkirk|NY
-n357638890|First United Presbyterian Church|42.4825|-79.3358|presbyterian||Dunkirk|NY
+n357638885|Saint John The Baptist Church|42.4833|-79.3356|baptist|16 W 4th St|Dunkirk|NY|14048|(716) 366-1979|http://stjohnbaptistchurch.org/
+n357638890|First United Presbyterian Church|42.4825|-79.3358|presbyterian|19 W 4th St|Dunkirk|NY|14048|(716) 366-2421
 n357638931|Bible Truth Hall|42.4789|-79.3361|||Dunkirk|NY
-n357638955|First United Methodist Church|42.4794|-79.3322|methodist||Dunkirk|NY
+n357638955|First United Methodist Church|42.4794|-79.3322|methodist|601 Washington Ave|Dunkirk|NY|14048|(716) 366-2230|http://www.lasbuenasnuevas.com
 n357638964|Grace Evangelical Church|42.4761|-79.3336|||Dunkirk|NY
-n357638967|Saint Hedwig's Roman Catholic Church|42.4830|-79.3143|catholic||Dunkirk|NY|||https://www.blessedmaryangeladunkirkny.org/
-n357638978|First Baptist Church|42.4703|-79.3331|baptist||Dunkirk|NY
+n357638967|Saint Hedwig's Roman Catholic Church|42.4830|-79.3143|catholic|324 Townsend St|Dunkirk|NY|14048|(716) 366-4480|https://www.blessedmaryangeladunkirkny.org/
+n357638978|First Baptist Church|42.4703|-79.3331|baptist|876 Central Ave|Dunkirk|NY|14048|(716) 366-6634|http://www.dunkirkbaptist.org/
 n357640580|First Congregational Church|42.0976|-79.2382|ucc||Jamestown|NY
-n357640587|Triumphant Life Church|42.0970|-79.2344|methodist||Jamestown|NY
-n357640589|First Lutheran Church|42.0974|-79.2324|lutheran||Jamestown|NY
-n357640596|First Covenant Church|42.0991|-79.2392|||Jamestown|NY
-n357640599|First Presbyterian Church|42.0991|-79.2388|presbyterian|509 Prendergast Avenue|Jamestown|NY|14701||https://www.firstpresjamestown.com
-n357640607|Free Methodist Church|42.1015|-79.2347|methodist||Jamestown|NY
-n357640610|Emmanuel Baptist Church|42.1111|-79.2434|baptist||Jamestown|NY
-n357640613|N Main Street Church of God|42.1125|-79.2410|pentecostal|1213 North Main Street|Jamestown|NY|14701
+n357640587|Triumphant Life Church|42.0970|-79.2344|methodist|10 Foote Ave|Jamestown|NY|14701|(716) 708-5021|http://www.triumphantlifechurch.com
+n357640589|First Lutheran Church|42.0974|-79.2324|lutheran|120 Chandler St|Jamestown|NY|14701|(716) 664-4601|http://www.flcjny.org/
+n357640596|First Covenant Church|42.0991|-79.2392||520 Spring St #5393|Jamestown|NY|14701|(716) 483-9825|http://www.firstcov.church/
+n357640599|First Presbyterian Church|42.0991|-79.2388|presbyterian|509 Prendergast Avenue|Jamestown|NY|14701|(716) 487-1984|https://www.firstpresjamestown.com
+n357640607|Free Methodist Church|42.1015|-79.2347|methodist|515 E 7th St|Jamestown|NY|14701|(716) 484-1542|http://www.joyfmc.org/
+n357640610|Emmanuel Baptist Church|42.1111|-79.2434|baptist|53 23rd St|Jamestown|NY|14701|(716) 487-9860|http://www.youtube.com/user/EmmanuelBaptist14701
+n357640613|N Main Street Church of God|42.1125|-79.2410|pentecostal|1213 North Main Street|Jamestown|NY|14701|(716) 484-7305
 n357640616|Saint Joseph's Roman Catholic Church|42.1103|-79.2414|catholic||Jamestown|NY
-n357640621|Christ First United Methodist Church|42.1103|-79.2371|methodist||Jamestown|NY
+n357640621|Christ First United Methodist Church|42.1103|-79.2371|methodist|663 Lakeview Ave|Jamestown|NY|14701|(716) 664-5803|http://www.christfirstjamestown.org
 n357640625|Grace United Methodist Church|42.1055|-79.2416|methodist||Jamestown|NY
-n357640631|First Church of God|42.1071|-79.2251|pentecostal||Jamestown|NY
-n357640648|Pilgrim Memorial United Church of Christ|42.0888|-79.2405|churchofchrist||Jamestown|NY
-n357640651|Calvary Assembly of God Church|42.0910|-79.2369|pentecostal||Jamestown|NY
-n357640659|Zion Tabernacle Church|42.0923|-79.2334|||Jamestown|NY
+n357640631|First Church of God|42.1071|-79.2251|pentecostal|291 Falconer St|Jamestown|NY|14701|(716) 487-9885|http://firstchurchofgod50.placeweb.site/
+n357640648|Pilgrim Memorial United Church of Christ|42.0888|-79.2405|churchofchrist|70 McKinley Ave|Jamestown|NY|14701|(716) 483-9665|http://www.pilgrimmemorialucc.org/
+n357640651|Calvary Assembly of God Church|42.0910|-79.2369|pentecostal|116 S Main St|Jamestown|NY|14701|(716) 664-7039|http://www.ncagonline.com/
+n357640659|Zion Tabernacle Church|42.0923|-79.2334||142 Foote Ave|Jamestown|NY|14701|(716) 664-6129
 n357640666|Weakland Chapel|42.0871|-79.2297|||Jamestown|NY
-n357640668|Kidder Memorial United Methodist Church|42.0822|-79.2345|methodist||Jamestown|NY
-n357640673|Bethel Full Gospel Assembly Church|42.1117|-79.2350|pentecostal||Jamestown|NY
+n357640668|Kidder Memorial United Methodist Church|42.0822|-79.2345|methodist|385 S Main St|Jamestown|NY|14701|(716) 488-1680|http://www.kidderchurch.com/
+n357640673|Bethel Full Gospel Assembly Church|42.1117|-79.2350|pentecostal|17 Arlington Ave|Jamestown|NY|14701|(716) 665-4688|http://www.ncajamestown.com/
 n357640678|Buffalo St United Methodist Church|42.1081|-79.2231|methodist||Jamestown|NY
 n357640681|Grace Chapel Church|42.1087|-79.2240|||Jamestown|NY
 n357640684|Our Lady of Loreto Roman Catholic Church|42.1142|-79.2014|catholic||Falconer|NY
 n357640691|Falconer First Wesleyan Church|42.1178|-79.2028|methodist||Falconer|NY
-n357640694|Bethlehem Lutheran Church|42.1167|-79.2017|lutheran||Falconer|NY
-n357640697|Falconer United Methodist Church|42.1200|-79.2004|methodist||Falconer|NY
-n357640700|First Baptist Church|42.1181|-79.2003|baptist||Falconer|NY
+n357640694|Bethlehem Lutheran Church|42.1167|-79.2017|lutheran|20 N Phetteplace St|Falconer|NY|14733|(716) 665-2102|http://www.bethlehem-lutheran.net
+n357640697|Falconer United Methodist Church|42.1200|-79.2004|methodist|201 N Work St|Falconer|NY|14733|(716) 665-2008|http://www.umc.org
+n357640700|First Baptist Church|42.1181|-79.2003|baptist|37 W Falconer St|Falconer|NY|14733|(716) 665-3103|http://www.firstb.org
 n357640705|Elmwood Avenue Methodist Church|42.1164|-79.1936|methodist||Falconer|NY
 n357640717|Frewsburg Methodist Church|42.0544|-79.1594|methodist||Frewsburg|NY
-n357640720|First Baptist Church|42.0537|-79.1594|baptist||Frewsburg|NY
-n357640726|Calvary Baptist Church|42.0986|-79.2563|baptist||Jamestown|NY
-n357640728|Seventh Day Adventist Church|42.0925|-79.2653|adventist||Jamestown|NY
-n357640731|Bethel Lutheran Church|42.0940|-79.2572|lutheran||Jamestown|NY|||https://sites.google.com/site/bethellutheranchurchjamestown
-n357640734|Healing Word Ministries Church|42.0938|-79.2584|presbyterian||Jamestown|NY
-n357640737|Christian and Missionary Alliance Church|42.0932|-79.2583|||Jamestown|NY
+n357640720|First Baptist Church|42.0537|-79.1594|baptist|17 E Main St|Frewsburg|NY|14738|(716) 720-6776|http://fbcfrewsburg.com/
+n357640726|Calvary Baptist Church|42.0986|-79.2563|baptist|200 Fairmount Ave|Jamestown|NY|14701|(716) 664-6791|http://www.cbcrew.com
+n357640728|Seventh Day Adventist Church|42.0925|-79.2653|adventist|130 McDaniel Ave|Jamestown|NY|14701|(716) 484-2065|https://jamestownny.adventistchurch.org/
+n357640731|Bethel Lutheran Church|42.0940|-79.2572|lutheran|904 W 3rd St|Jamestown|NY|14701|(716) 661-9050|https://sites.google.com/site/bethellutheranchurchjamestown
+n357640734|Healing Word Ministries Church|42.0938|-79.2584|presbyterian|1006 W 3rd St|Jamestown|NY|14701|(716) 483-3687|http://www.healingwordministriescog.com/
+n357640737|Christian and Missionary Alliance Church|42.0932|-79.2583||1011 W 3rd St|Jamestown|NY|14701|(716) 488-3015|http://www.jamestowncmachurch.org/
 n357640739|New Apostolic Church|42.0918|-79.2556|pentecostal||Jamestown|NY
-n357640742|Hillcrest Baptist Church|42.0873|-79.2596|baptist||Jamestown|NY
+n357640742|Hillcrest Baptist Church|42.0873|-79.2596|baptist|40 Hallock St|Jamestown|NY|14701|(716) 483-3331|http://www.hillcrestjamestown.com/
 n357640744|Church of the Nazarene|42.0863|-79.2601|nazarene||Jamestown|NY
 n357640746|Brooklyn Heights United Methodist Church|42.0867|-79.2513|methodist||Jamestown|NY
-n357640749|Zion Covenant Church|42.0975|-79.2704|||Jamestown|NY
+n357640749|Zion Covenant Church|42.0975|-79.2704||520 Fairmount Ave|Jamestown|NY|14701|(716) 488-9310|http://www.zioncov.org/
 n357640754|Wesleyan Methodist Church|42.0950|-79.3772|methodist||Ashville|NY
-n357640757|Ashville Methodist Church|42.0947|-79.3747|methodist||Ashville|NY
-n357640761|Busti Federated Church|42.0364|-79.2833|||Busti|NY
+n357640757|Ashville Methodist Church|42.0947|-79.3747|methodist|2180 N Maple St|Ashville|NY|14710|(716) 763-9747|http://ashvilleumc.org/
+n357640761|Busti Federated Church|42.0364|-79.2833||875 Mill Rd|Busti|NY|14701|(716) 664-1586
 n357640767|Busti Church of God|42.0403|-79.2847|pentecostal||Busti|NY
-n357640835|Lakeside Bible Chapel|42.1619|-79.3915|||Bemus Point|NY|14712
+n357640835|Lakeside Bible Chapel|42.1619|-79.3915||98 Lakeside Dr|Bemus Point|NY|14712|(716) 386-7397|http://www.lbchapel.org
 n357641301|Community Church|42.1078|-79.2814|nondenom||Celoron|NY
-n357641316|Lakewood Methodist Episcopal Church|42.1023|-79.3180|methodist||Lakewood|NY
-n357643705|Sherman First Baptist Church|42.1608|-79.5967|baptist|113 Church Street|Sherman|NY|14781||https://shermanfbc.org/
-n357643708|Sherman Community Church|42.1601|-79.5967|nondenom||Sherman|NY
-n357643711|Saint Isaac Jogues Church|42.1604|-79.5954|||Sherman|NY
-n357645011|Community Bible Church|42.2564|-79.5075|nondenom||Mayville|NY||(716) 753-7833
+n357641316|Lakewood Methodist Episcopal Church|42.1023|-79.3180|methodist|164 Shadyside Ave|Lakewood|NY|14750|(716) 763-9345|http://umc.org
+n357643705|Sherman First Baptist Church|42.1608|-79.5967|baptist|113 Church Street|Sherman|NY|14781|(716) 761-6709|https://shermanfbc.org/
+n357643708|Sherman Community Church|42.1601|-79.5967|nondenom|107 Church St|Sherman|NY|14781|(716) 761-6591
+n357643711|Saint Isaac Jogues Church|42.1604|-79.5954|catholic|119 Miller St|Sherman|NY|14781|(716) 761-6433|http://www.sij.org
+n357645011|Community Bible Church|42.2564|-79.5075|nondenom|41 N Erie St|Mayville|NY|14757|(716) 753-7833|http://www.maycbc.com/
 n357645013|First Baptist Church|42.2527|-79.5035|baptist|59 South Erie Street|Mayville|NY|14757|(716) 753-2842|https://www.fbcmayville.com/
-n357645016|Maranatha Baptist Church|42.2558|-79.5089|baptist||Mayville|NY||(716) 753-7826
-n357645021|Mayville United Methodist Church|42.2519|-79.5025|methodist||Mayville|NY||(716) 753-7532|https://www.mayvilleumc.com/
-n357645023|Saint Mark Lutheran Church|42.2503|-79.4969|lutheran||Mayville|NY||(716) 753-2261
+n357645016|Maranatha Baptist Church|42.2558|-79.5089|baptist|43 Academy St|Mayville|NY|14757|(716) 753-7826|http://www.mbcmayville.org
+n357645021|Mayville United Methodist Church|42.2519|-79.5025|methodist|81 S Erie St|Mayville|NY|14757|(716) 753-7532|https://www.mayvilleumc.com/
+n357645023|Saint Mark Lutheran Church|42.2503|-79.4969|lutheran|20 E Marvin St|Mayville|NY|14757|(716) 753-2261
 n357645029|Saint Paul's Episcopal Church|42.2511|-79.5014|episcopal||Mayville|NY||(716) 753-2172|https://www.stpaulsmayville.org/
-n357645033|First Baptist Church|42.2564|-79.7017|baptist||Ripley|NY
-n357645035|First Presbyterian Church|42.2664|-79.7108|presbyterian||Ripley|NY
+n357645033|First Baptist Church|42.2564|-79.7017|baptist|9869 East Side Hill Rd|Ripley|NY|14775|(716) 736-3800|http://www.fbcrny.org/
+n357645035|First Presbyterian Church|42.2664|-79.7108|presbyterian|20 W Main St|Ripley|NY|14775|(716) 736-3042|http://first-pres.org
 n357645041|Still Waters Mennonite Church|42.2689|-79.7044|catholic|66 East Main Street|Ripley|NY|14775|(716) 252-6515
 n357645053|Saint Peter's Episcopal Church|42.3223|-79.5771|episcopal||Westfield|NY
-n357645056|First Presbyterian Church|42.3208|-79.5772|presbyterian|49 South Portage Street|Westfield|NY|14787
-n357645061|First Baptist Church|42.3222|-79.5742|baptist||Westfield|NY
+n357645056|First Presbyterian Church|42.3208|-79.5772|presbyterian|49 South Portage Street|Westfield|NY|14787|(716) 326-2643|http://www.steeplesinthepark.com/
+n357645061|First Baptist Church|42.3222|-79.5742|baptist|19 Union St|Westfield|NY|14787|(716) 326-3910|http://www.fbcwestfield.com/
 n357645063|Assembly of God Church|42.3244|-79.5772|pentecostal||Westfield|NY
 n357645067|Italian Christian Church|42.3250|-79.5786|||Westfield|NY
 n357646690|Swedish Lutheran Church|42.3892|-79.4356|lutheran||Brocton|NY
-n357646696|First Congregational Church|42.3772|-79.4703|ucc||Portland|NY
-n357646707|Brocton Baptist Church|42.3886|-79.4425|baptist||Brocton|NY
+n357646696|First Congregational Church|42.3772|-79.4703|ucc|8649 Church St|Portland|NY|14769|(716) 792-4433|http://portlandcongregationalchurch.org/
+n357646707|Brocton Baptist Church|42.3886|-79.4425|baptist|33 W Main St|Brocton|NY|14716|(716) 792-4572
 n357646711|Brocton Free Methodist Church|42.3792|-79.4406|methodist||Brocton|NY
-n357646713|Lake Erie Baptist Church|42.4158|-79.4406|baptist||Brocton|NY
-n357646716|Seventh Day Adventist Church|42.3978|-79.4183|adventist||Brocton|NY
+n357646713|Lake Erie Baptist Church|42.4158|-79.4406|baptist|9500 Lake Ave|Brocton|NY|14716|(716) 792-6575
+n357646716|Seventh Day Adventist Church|42.3978|-79.4183|adventist||Brocton|NY|14716|(716) 792-9426|http://adventistchurchconnect.org/
 n357646719|Saint Patrick's Roman Catholic Church|42.3886|-79.4456|catholic||Brocton|NY
-n357646796|Christ Chapel Wesleyan Church|42.5489|-79.1606|methodist||Silver Creek|NY
-n357646801|First Baptist Church|42.5431|-79.1667|baptist||Silver Creek|NY
-n357646806|First United Church|42.5436|-79.1672|||Silver Creek|NY
-n357646815|Silver Creek Assembly of God Church|42.5469|-79.1528|pentecostal||Silver Creek|NY
-n357646819|Saint Alban's Episcopal Church|42.5461|-79.1672|episcopal||Silver Creek|NY
-n357646821|Trinity Lutheran Church|42.5478|-79.1644|lutheran||Silver Creek|NY
+n357646796|Christ Chapel Wesleyan Church|42.5489|-79.1606|methodist|60 Buffalo St|Silver Creek|NY|14136|(716) 934-3725|http://www.christchapelwesleyan.com/
+n357646801|First Baptist Church|42.5431|-79.1667|baptist|32 Main St|Silver Creek|NY|14136|(716) 934-7320|http://www.fbcsilvercreek.com/
+n357646806|First United Church|42.5436|-79.1672|presbyterian|35 Park Pl|Silver Creek|NY|14136|(716) 934-2018|http://www.fupc.org/
+n357646815|Silver Creek Assembly of God Church|42.5469|-79.1528|pentecostal|1385 Route 20|Silver Creek|NY|14136|(716) 934-4782|http://www.silvercreekassemblyofgod.weebly.com/
+n357646819|Saint Alban's Episcopal Church|42.5461|-79.1672|episcopal|4 Lake Ave|Silver Creek|NY|14136|(716) 934-3991
+n357646821|Trinity Lutheran Church|42.5478|-79.1644|lutheran|15 Porter Ave|Silver Creek|NY|14136|(716) 934-2002|http://www.trinitylutheranchurch.com
 n357646824|Zion Lutheran Church|42.5475|-79.1642|lutheran||Silver Creek|NY
-n357646826|Stockton Community Church|42.3175|-79.3569|nondenom||Stockton|NY
-n357646829|Park United Methodist Church|42.2558|-79.2692|methodist||Village of Sinclairville|NY
-n357646832|Sinclairville Baptist Church|42.2651|-79.2581|baptist||Village of Sinclairville|NY
-n357646834|Cassadaga Community Baptist Church|42.3436|-79.3103|baptist||Stockton|NY
+n357646826|Stockton Community Church|42.3175|-79.3569|nondenom|4554 Railroad Ave W|Stockton|NY|14784|(716) 595-3176
+n357646829|Park United Methodist Church|42.2558|-79.2692|methodist|49 Sinclair Dr|Village of Sinclairville|NY|14782|(716) 962-2265|http://www.parkumc.org/
+n357646832|Sinclairville Baptist Church|42.2651|-79.2581|baptist|11 Park St|Village of Sinclairville|NY|14782|(716) 962-8252
+n357646834|Cassadaga Community Baptist Church|42.3436|-79.3103|baptist|25 Maple Ave|Stockton|NY|14718|(716) 595-2453|http://cassadagacommunitybaptistchurch.org
 n357646837|Immaculate Conception Roman Catholic Church|42.3483|-79.3100|catholic||Stockton|NY
-n357646845|Open Door Baptist Church|42.3122|-79.2944|baptist||Stockton|NY
-n357646959|Forestville Baptist Church|42.4675|-79.1767|baptist||Forestville|NY
-n357646961|Forestville United Methodist Church|42.4672|-79.1775|methodist||Forestville|NY
-n357646963|Cherry Creek Leon United Methodist Church|42.2956|-79.0997|methodist||Leon|NY
+n357646845|Open Door Baptist Church|42.3122|-79.2944|baptist|3576 Luce Rd|Stockton|NY|14718|(716) 595-2535|http://www.atract.org/OpenDoor/ODBC.htm
+n357646959|Forestville Baptist Church|42.4675|-79.1767|baptist|5 Prospect St|Forestville|NY|14062|(716) 965-4819|http://www.forestville.org/
+n357646961|Forestville United Methodist Church|42.4672|-79.1775|methodist|3 Park St|Forestville|NY|14062|(716) 965-2506|http://www.newfanemethodist.com
+n357646963|Cherry Creek Leon United Methodist Church|42.2956|-79.0997|methodist|6813 Main St|Leon|NY|14723|(716) 296-5213|http://www.umc.org
 n357649575|Apostolic House of Prayer|42.4858|-79.3317|pentecostal||Dunkirk|NY
 n357649578|Friendship Baptist Church|42.4864|-79.3342|baptist||Dunkirk|NY
 n357649581|Good Hope Baptist Church|42.4852|-79.3368|baptist||Dunkirk|NY
-n357649583|Grace Evangelical Lutheran Church|42.4792|-79.3353|lutheran||Dunkirk|NY
+n357649583|Grace Evangelical Lutheran Church|42.4792|-79.3353|lutheran|601 Eagle St|Dunkirk|NY|14048|(716) 366-5518
 n357649587|Iglesia Asambleas De Dios|42.4867|-79.3358|pentecostal||Dunkirk|NY||||||es
-n4635582612|Ellington Community Church|42.2173|-79.1098|nondenom||Ellington|NY
+n4635582612|Ellington Community Church|42.2173|-79.1098|nondenom|5009 Thornton Rd|Ellington|NY|14732|(716) 287-2655
 n4635582622|Ellington United Methodist|42.2168|-79.1105|methodist||Ellington|NY
-n4835075958|Trinity Episcopal Church|42.4409|-79.3315|episcopal||Fredonia|NY
-n4858169706|St. John Lutheran Church|42.6549|-79.0360|lutheran|962 Gold Street|Angola|NY
-n6409639168|Ellery Baptist|42.1818|-79.3468|baptist||Bemus Point|NY
+n4835075958|Trinity Episcopal Church|42.4409|-79.3315|episcopal|11 Day St|Fredonia|NY|14063|(716) 679-7901|http://www.trinitychurchwny.org/
+n4858169706|St. John Lutheran Church|42.6549|-79.0360|lutheran|962 Gold Street|Angola|NY|14006|(716) 549-2144|https://stjohnangola.org/
+n6409639168|Ellery Baptist|42.1818|-79.3468|baptist|4487 Dutch Hollow Rd|Bemus Point|NY|14712|(716) 386-5666|https://www.ellerybaptistchurch.org/
 n7527823259|North Harbor Baptist Church|42.1910|-79.9145|baptist|8800 Buffalo Road|Harborcreek|PA|16421
-n7566376689|Harborcreek First Presbyterian Church|42.1694|-79.9517|presbyterian|6724 Buffalo Road|Harborcreek|PA|16421
-n7600953534|Harborcreek Baptist Church|42.1485|-79.9946|baptist|4719 Buffalo Road|Erie|PA|16510
-n7613952798|Phillipsville United Methodist Church|42.0384|-79.8830|methodist|11469 Phillipsville Road|Wattsburg|PA|16442
-n7881633364|Grace Bible Church|42.1178|-79.9714|nondenom|5200 Yale Drive|Erie|PA|16510
+n7566376689|Harborcreek First Presbyterian Church|42.1694|-79.9517|presbyterian|6724 Buffalo Road|Harborcreek|PA|16421|(814) 899-1031|http://hcpresbyterian.org/
+n7600953534|Harborcreek Baptist Church|42.1485|-79.9946|baptist|4719 Buffalo Road|Erie|PA|16510|(814) 899-3711|http://harborcreekbaptist.com
+n7613952798|Phillipsville United Methodist Church|42.0384|-79.8830|methodist|11469 Phillipsville Road|Wattsburg|PA|16442|(814) 739-2921|http://www.umc.org
+n7881633364|Grace Bible Church|42.1178|-79.9714|nondenom|5200 Yale Drive|Erie|PA|16510|(814) 898-8800
 n7963636249|East Erie Assembly of God|42.1396|-79.9887|pentecostal|2653 Saltsman Road|Erie|PA|16510
-n7964362001|Faith Reformed Church|42.1356|-79.9894|reformed|2953 Saltsman Road|Erie|PA|16510
-n8077980797|North East Alliance Church|42.2169|-79.8293|other|81 East Main Street|North East|PA|16428
-n8078156339|Park United Methodist Church|42.2171|-79.8337|methodist|30 North Lake Street|North East|PA|16428
-n8078340441|First Presbyterian Church|42.2153|-79.8356|presbyterian|25 West Main Street|North East|PA|16428
-n8078500864|First Baptist Church|42.2147|-79.8354|baptist|43 South Lake Street|North East|PA|16428
-n8085765844|The Smith Chapel|42.1198|-79.9798||4701 College Drive|Erie|PA|16563
+n7964362001|Faith Reformed Church|42.1356|-79.9894|reformed|2953 Saltsman Road|Erie|PA|16510|(814) 566-7742|http://www.frcerie.info/
+n8077980797|North East Alliance Church|42.2169|-79.8293|other|81 East Main Street|North East|PA|16428|(814) 725-4447|http://www.thenortheastcma.org/
+n8078156339|Park United Methodist Church|42.2171|-79.8337|methodist|30 North Lake Street|North East|PA|16428|(814) 725-4105|http://www.pumcne.org/
+n8078340441|First Presbyterian Church|42.2153|-79.8356|presbyterian|25 West Main Street|North East|PA|16428|(814) 725-8641|http://www.fpcne.org/
+n8078500864|First Baptist Church|42.2147|-79.8354|baptist|43 South Lake Street|North East|PA|16428|(814) 725-4698|http://fbnechurch.org/
+n8085765844|The Smith Chapel|42.1198|-79.9798||4701 College Drive|Erie|PA|16563|(814) 898-6609|http://behrend.orgsync.com/org/centerforservice/smithchapel
 n8184743205|State Line United Methodist Church|42.2431|-79.7620|methodist|12591 East Main Street|North East|NY|16428
-n8184928447|Saint Gregory Catholic Church|42.2126|-79.8369|catholic|50 South Pearl Street|North East|PA|16428
-n8184980750|Episcopal Church of Holy Cross|42.2150|-79.8374|episcopal|51 West Main Street|North East|PA|16428
-n8187686103|Lakeshore Free Methodist Church|42.2159|-79.8313|methodist|38 East Street|North East|PA|16428
-n8361466641|South Harborcreek United Methodist Church|42.1505|-79.9254|methodist|7929 McGill Road|Harborcreek|PA|16421
-n8394340746|Faith Lutheran Church|42.1727|-79.9945|lutheran|5414 East Lake Road|Erie|PA|16511
-n8402346320|Praise Cathedral Church of God|42.1924|-79.8364|pentecostal|5335 Station Road|North East|PA|16428
-n8402596263|Lake View Mennonite Church|42.1839|-79.8313|mennonite|10995 Smith Road|North East|PA|16428
-n8403374088|Saint Boniface Catholic Church|42.0666|-79.9708|catholic|9367 Wattsburg Road|Erie|PA|16509
+n8184928447|Saint Gregory Catholic Church|42.2126|-79.8369|catholic|50 South Pearl Street|North East|PA|16428|(814) 725-9691|http://www.stgregoryparish.info/
+n8184980750|Episcopal Church of Holy Cross|42.2150|-79.8374|episcopal|51 West Main Street|North East|PA|16428|(814) 725-4679
+n8187686103|Lakeshore Free Methodist Church|42.2159|-79.8313|methodist|38 East Street|North East|PA|16428|(814) 725-8805|http://www.freemethodistchurch.org/
+n8361466641|South Harborcreek United Methodist Church|42.1505|-79.9254|methodist|7929 McGill Road|Harborcreek|PA|16421|(814) 899-5962|http://www.southharborcreekumc.org/
+n8394340746|Faith Lutheran Church|42.1727|-79.9945|lutheran|5414 East Lake Road|Erie|PA|16511|(814) 899-9653|http://www.faithlutheranerie.com/
+n8402346320|Praise Cathedral Church of God|42.1924|-79.8364|pentecostal|5335 Station Road|North East|PA|16428|(814) 725-8767|https://www.lvcog.com/
+n8402596263|Lake View Mennonite Church|42.1839|-79.8313|mennonite|10995 Smith Road|North East|PA|16428|(814) 725-4636|http://www.facinfo.com
+n8403374088|Saint Boniface Catholic Church|42.0666|-79.9708|catholic|9367 Wattsburg Road|Erie|PA|16509|(814) 825-4439|http://www.stbonifaceparisherie.org/
 n8533089779|West Greene Community Church|42.0185|-79.9381|nondenom|11081 West Greene Road|Waterford|PA|16441
-n8537770079|Our Lady of Mercy Church|42.1787|-79.9532|catholic|837 Bartlett Road|Harborcreek|PA|16421
+n8537770079|Our Lady of Mercy Church|42.1787|-79.9532|catholic|837 Bartlett Road|Harborcreek|PA|16421|(814) 899-5342|http://www.ourladyofmercychurch.org/
 n8537928834|Calvary Christian Center|42.1751|-79.9506||1061 Bartlett Road|Harborcreek|PA|16421
-n8537988311|Immanuel United Methodist Church|42.2192|-79.8320|methodist|22 East Division Street|North East|PA|16428
-n8761187236|Saint Paul's Lutheran Church|42.2114|-79.8379|lutheran|30 Clinton Street|North East|PA|16428
-n8795319370|Lighthouse Christian Fellowship|42.3251|-79.5788||20 Washington Street|Westfield|NY|14787
-n9532777451|Lowville United Methodist Church|42.0249|-79.8222|methodist|13427 PA-8|Wattsburg|PA|16442
-n9532917320|Lowville Seventh-Day Adventist Church|42.0250|-79.8225|adventist|13421 PA-8|Wattsburg|PA|16442
-w1181054684|St Peters Episcopal Church|42.3221|-79.5768|episcopal|12 Elm Street|Westfield|NY|14787
-w1355284641|Immanuel Lutheran Church|42.0986|-79.2323|lutheran||Jamestown|NY
+n8537988311|Immanuel United Methodist Church|42.2192|-79.8320|methodist|22 East Division Street|North East|PA|16428||https://www.immanuelglenrock.org
+n8761187236|Saint Paul's Lutheran Church|42.2114|-79.8379|lutheran|30 Clinton Street|North East|PA|16428|(814) 725-4395|https://www.lcms.org/
+n8795319370|Lighthouse Christian Fellowship|42.3251|-79.5788||20 Washington Street|Westfield|NY|14787|(716) 326-7600|https://lcfwestfield.org
+n9532777451|Lowville United Methodist Church|42.0249|-79.8222|methodist|13427 PA-8|Wattsburg|PA|16442|(814) 739-2598|http://lowvillelwc.org/
+n9532917320|Lowville Seventh-Day Adventist Church|42.0250|-79.8225|adventist|13421 PA-8|Wattsburg|PA|16442|(814) 739-2360|https://lowvillepa.adventistchurch.org
+o100260633742495|Victory Family Church|42.2715|-79.7022||9858 W Main St|Ripley|NY|14775|(716) 338-3199
+o101134072933446|Victory Baptist Church|42.4607|-79.2887|baptist|10659 S Roberts Rd|Fredonia|NY|14063|(716) 672-6809|http://thevictorybaptistchurch.com
+o101673726957298|Living Faith Bible Church|42.2400|-79.4959|nondenom|65 W Lake Rd|Mayville|NY|14757|(716) 753-6820|https://store.mylaunchpadshop.com/livingfaithbiblechurch/
+o108578950983689|Christ Lutheran Church|42.1233|-79.3068|lutheran|3010 NY-430|Ellery|NY|14712|(716) 487-1889
+o110586890594655|Iglesia Pentecostal Dios Con Nosotros, Inc.|42.4839|-79.3278|pentecostal|19 Ruggles St|Dunkirk|NY|14048|(860) 834-8940||||es
+o112268571825370|Fredonia Presbyterian Church|42.4509|-79.3329|presbyterian|219 Central Ave|Fredonia|NY|14063|(716) 679-1501|http://fredoniapres.org/
+o113873890211193|First Congregation United Church|42.6407|-79.0283||132 N Main St|Angola|NY|14006|(716) 549-2115|http://www.christchurchangola.com/
+o121713144340543|Peace Wesleyan Church|42.1183|-79.2020|methodist|126 W James St|Falconer|NY|14733|(716) 665-3440|http://peacewesleyan.com/
+o122736133747616|Gospel Church|42.4361|-79.3149||45 Lakeview Ave|Fredonia|NY|14063|(716) 401-3066|http://gospelchurch.co/
+o128091156152984|Countryside Baptist Church|42.4560|-79.0039|baptist|12035 Main St|Perrysburg|NY|14129|(716) 992-2091|http://www.countrysidebaptistchurch.org/
+o129661735003616|Fellowship Bible Baptist Church|42.0019|-79.8084|baptist|14425 Church St|Wattsburg|PA|16442|(814) 739-2042
+o130283772636500|Lily Dale Healing Temple Spiritualist Church|42.3530|-79.3227||Fox Cottage Path|Pomfret|NY|14752|(716) 595-3971|http://lilydalespiritualistchurchnsac.com/
+o13264898911783|West Portland Baptist Church|42.3528|-79.5196|baptist|7081 E Route 20|Westfield|NY|14787|(716) 326-3417|http://www.westportlandbaptistchurch.com/
+o133278356298624|Bethel Baptist Church|42.0900|-79.2754|baptist|200 Hunt Rd|Jamestown|NY|14701|(716) 484-9221|http://www.betheljtn.org/
+o134713973793227|North Clymer United Methodist|42.0690|-79.5758|methodist|7795 NY-474|Clymer|NY|14767|(716) 355-6388|http://www.unyumc.org
+o134747965655385|Clarks Corners Community Church|42.1229|-79.0975|nondenom|1 Gospel Ln|Poland|NY|14747|(716) 267-3122|http://www.clarkscornerscommunitychurch.org/
+o135007798023143|Iglesia De Dios Primitiva|42.0960|-79.2378||216 E 2nd St|Jamestown|NY|14701|||||es
+o135505564574121|Niobe Baptist Church|42.0108|-79.4497|baptist|255 Church St|Panama|NY|14767|(716) 782-3650|http://www.niobebaptist.org/
+o137036665280457|Revolutionary Life Church|42.0968|-79.2425||314 Cherry St|Jamestown|NY|14701|(716) 664-1101
+o139484643525896|Trinity Church|42.0646|-79.1434||1230 Wigren Rd|Frewsburg|NY|14738|(716) 569-2615|http://www.trinityfrewsburg.com/
+o139628401431442|North Coast Christian Fellowship|42.1177|-79.8303||10941 Station Rd|North East|PA|16428|(814) 397-3219|http://nccfbiblechurch.com/
+o141691769985073|St Paul Lutheran Church|42.4503|-79.3448|lutheran|334 Temple St|Fredonia|NY|14063|(716) 672-6731|http://www.stpaulfredonia.org
+o148280066945058|Wesleyan Church|42.4165|-79.1297|methodist|9603 Prospect Rd|Forestville|NY|14062|(716) 965-4306|http://www.wnydistrict.com/churches/forestville-forestville-wesleyan-church
+o148752457936836|Family Church|42.0751|-79.2661||3130 Garfield Rd|Jamestown|NY|14701|(716) 487-1712|http://www.fcjamestown.org/
+o150437104044808|Chautauqua Baptist House|42.2075|-79.4640|baptist|35 Clark|Chautauqua|NY|14722|(716) 357-3671|http://baptisthousechq.org/
+o150631890982371|Iglesia Movimiento Pentecostes Arca De Salvacion Inc|42.0975|-79.2333|pentecostal|123 Chandler St|Jamestown|NY|14701|||||es
+o158896954743624|C3 Church|42.1751|-79.9508||1061 Bartlett Rd|Harborcreek|PA|16421|(814) 899-5683|https://c3erie.church/
+o163374012341980|Bemus Point United Methodist Church|42.1716|-79.3788|methodist|4954 Bemus Point-Ellery Rd|Bemus Point|NY|14712|(716) 386-3401|https://bemuspointmc.com/
+o168859805649002|Trucker's Chapel|42.1411|-79.9248||4050 Depot Rd|Erie|PA|16510|(814) 899-2026
+o172782580476413|The Rock Church|42.0976|-79.3275||35 W Fairmount Ave|Lakewood|NY|14750|(716) 338-7801|http://www.therockcc.church/
+o173070755906674|Realife Church|42.0988|-79.2326||556 E 2nd St|Jamestown|NY|14701|(716) 483-2113|http://realifejtown.com/
+o177154390074648|United Methodist Church of Ripley|42.2648|-79.7150|methodist|74 W Main St|Ripley|NY|14775|(716) 736-3092|https://ripley.umcchurches.org
+o18037702910098|Ivory Baptist Church|42.0700|-79.0965|baptist|633 Ivory Rd|Carroll|NY|14738|(716) 569-6405
+o183934989530323|Park United Methodist Church|42.3437|-79.3104|methodist|25 Maple Ave|Cassadaga|NY|14718|(716) 962-2265
+o185782861223396|Ida A Vanderbeck Chapel And Fellowship Hall|42.2115|-79.4691||36 Pratt Ave|Mayville|NY|14757
+o191815697363367|Harvest Chapel Free Methodist Church|42.4510|-79.3492|methodist|39 Matteson St|Fredonia|NY|14063|(716) 679-0987|http://www.harvestchapelfmc.com/
+o194538039991986|Harborcreek Community Church|42.1907|-79.9145|nondenom|8800 Buffalo Rd|Harborcreek|PA|16421|(814) 898-2122|http://www.harborcreekcc.org/
+o194623132014712|Panama Baptist Church|42.0762|-79.4837|baptist|21 North St|Panama|NY|14767|(716) 782-3035|http://www.panamabaptist.org/
+o196753397375468|Blackwell Chapel AME Zion Church|42.1002|-79.2398|methodist|610 Spring St|Jamestown|NY|14701|(716) 484-3361|http://blackwellchapelamechurch.placeweb.site
+o197304361784318|Clymer Methodist Church|42.0215|-79.6301|methodist|573 Clymer-Sherman Rd|Clymer|NY|14724|(716) 355-8880
+o199502881611551|Open Door #3 COGIC|42.4866|-79.3393|pentecostal|59 Lake Shore Dr W|Dunkirk|NY|14048|(716) 363-1102
+o20178526127024|New Beginnings Baptist Church|42.1579|-79.1002|baptist|638 NY-394|Kennedy|NY|14747|(716) 267-0021
+o209270492468592|St Timothy Lutheran Church|42.1436|-79.3635|lutheran|3748 Route 430|Bemus Point|NY|14712|(716) 386-7280
+o210379917777070|New Apostolic Church|42.4652|-79.3379|pentecostal|44 Lafayette Ave|Dunkirk|NY|14048|(716) 704-2750|http://www.nac-usa.org/
+o213343354728961|Jesus is all we need|42.6270|-79.0690||540 Monroe Ave|Angola|NY|14006|(716) 359-5361
+o213373475156763|Angola Wesleyan Church|42.6316|-79.0621|methodist|636 Herr Rd|Angola|NY|14006|(716) 432-3489|http://www.angolawesleyan.org/
+o217914864110831|Impact CF|42.0982|-79.2708||520 Fairmount Ave|Ellicott|NY|14701|(716) 969-0117|http://www.ImpactCF.club/
+o219519372684586|Wright Memorial Presbyterian Church|42.5758|-79.0585|presbyterian|1215 Route 438|Irving|NY|14081|(716) 549-0659
+o220965010342331|First Baptist Church|42.4412|-79.3315|baptist|19 Church St|Fredonia|NY|14063|(716) 679-9966|http://www.abc-usa.org
+o221168285049464|Conewango Baptist Church|42.2382|-79.0284|baptist|5443 NY-241|Conewango|NY|14726|(716) 287-3746|http://www.conewangobaptistchurch.org
+o221429775680473|Fentonville Community Church|42.0534|-79.1614|nondenom|109 Old Fentonville Rd|Frewsburg|NY|14738|(716) 397-7079
+o222242966576078|Lake Shore Community Chapel|42.4264|-79.3562|baptist|4552 W Main Rd|Fredonia|NY|14063|(716) 679-4252
+o225470275890843|The Redeemed of The Lord Church|42.1952|-79.7053||10008 NE Sherman Rd|Ripley|NY|14775|(716) 581-2997
+o225838047590346|Lighthouse Baptist Church|42.0864|-79.2144|baptist|381 Camp St|Jamestown|NY|14701|(716) 664-2645|http://www.lighthousebaptistchurch.weebly.com/
+o225975770082766|Fluvanna Community Church|42.1204|-79.2811|nondenom|3363 Fluvanna Ave|Jamestown|NY|14701|(716) 484-0553|http://fluvannacc.com/
+o226827971537366|Koinonia Christian Fellowship|42.0380|-79.0607||5 Frew Run Rd|Frewsburg|NY|14738|(716) 569-5943|https://www.kcfellowship.org
+o227859355307497|Cassadaga Park Church|42.3471|-79.3287|||Cassadaga|NY
+o230078131804379|Living Waters Open Bible Church|42.0405|-79.2845|nondenom|946 Southwestern Dr # 284A|Jamestown|NY|14701|(716) 664-6789
+o23216208942501|Faith Baptist Church|42.4867|-79.3327|baptist|32 E 2nd St|Dunkirk|NY|14048|(716) 650-0175
+o232823104206615|Chautauqua Catholic Community|42.2079|-79.4652|catholic|20 Palestine Ave|Chautauqua|NY|14722|(716) 237-7105|http://www.chautauquacatholics.org/
+o237363549848914|Orchard Beach Assembly|42.2263|-79.8235||2025 Orchard Beach Rd|North East|PA|16428|(814) 725-3435|http://www.orchardbeach.church/
+o239179592488832|Independent Baptist Church|42.5657|-79.1142|baptist|483 Mechanic St|Irving|NY|14081|(716) 934-6809
+o239471652886196|Lakewood Baptist Church|42.0994|-79.3413|baptist|150 Erie St|Lakewood|NY|14750|(716) 763-9621|http://lakewoodbaptistny.com/
+o239930272945040|New Beginnings Fellowship|42.1304|-79.6882||9680 NY-430|Mina|NY|14781
+o244912381245562|St. John's UCC Church|42.4763|-79.3337|ucc|733 Central Ave|Dunkirk|NY|14048|(716) 366-0710|http://www.ucc.org
+o246482751442274|Iglesia Getsemani|42.4869|-79.3360||115 Central Ave|Dunkirk|NY|14048|(716) 366-5943|http://www.churchfinder.com/churches/ny/dunkirk/iglesia-getsemani|||es
+o247890677094256|Kiantone Congregational Church|42.0256|-79.2005|ucc|646 Kiantone Rd|Jamestown|NY|14701|(716) 569-2210|http://www.kiantoneny.org/
+o249483183478113|Hall of Christ, Chautauqua, New York|42.2056|-79.4637|||Chautauqua|NY|||https://www.cardcow.com/90081/hall-christ-chautauqua-institution...
+o25129240700560|Christ Our Hope|42.0755|-79.6978||1762 French Creek Mina Rd|Clymer|NY|14724|(716) 355-8891
+o253908506526426|His Way Assembly Of God|42.6528|-79.0346|pentecostal|8545 N Main St|Angola|NY|14006|(716) 549-1727
+o256925297140942|UU Fellowship of Chautauqua|42.2104|-79.4664||6 Bliss Ave|Chautauqua|NY|14722|(716) 357-9315|http://uufchautauqua.org
+o258358095145983|Kennedy First United Methodist Church|42.1584|-79.1012|methodist|3594 Church St|Kennedy|NY|14747|(716) 267-2645|https://www.youtube.com/@Kennedy1stUMC
+o258604595236749|Cherry Creek Assembly of God|42.3042|-79.0932|pentecostal|7066 N Main St|Cherry Creek|NY|14723|(719) 296-1035|http://www.infuse-hope.org/
+o261693988943773|St. Paul's Episcopal Church|42.6392|-79.0409|episcopal|930 Lake St|Evans|NY|14006|(716) 549-0063|https://saint-pauls-episcopal-ch.hub.biz/
+o267469381680604|Abundant Life Seventh Day Adventist Church|42.1614|-79.5949|adventist|118 Miller St|Sherman|NY|14781|(716) 761-6025
+o268960425338813|Compass Ministries|42.0534|-79.6109|||Clymer|NY|||http://www.whatisyourcompass.org/
+o270369306161259|Church of the Living Spirit|42.3528|-79.3249||11 Cleveland Ave|Pomfret|NY|14752|(716) 595-8188|http://www.churchofthelivingspirit.org/
+o273202982937069|Greenfield Baptist Church|42.1322|-79.8640|baptist|9028 Williams Rd|North East|PA|16428|(814) 725-4160|http://www.greenfieldbaptistchurch.com/
+o27406140036629|Wattsburg United Methodist Church|42.0049|-79.8001|methodist|9904 Jamestown Rd|Wattsburg|PA|16442|(814) 739-2158|http://www.umc.org
+o278412000781399|Levant Wesleyan Church|42.1361|-79.1712|methodist|1670 Lindquist Dr|Falconer|NY|14733|(716) 708-6215|http://Www.levantwny.com/
+o280319687535465|Lake Pleasant United Methodist Church|42.0121|-79.9040|methodist|11700 Lake Pleasant Rd|Greene Twp|PA|16438
+o32065537008579|The First Church of Evans|42.6831|-79.0133||7431 Erie Rd|Evans|NY|14047|(716) 947-5419|http://thefirstchurchofevans.com/
+o35906264857917|Findley Lake Church|42.1230|-79.7310||2862 N Rd|Mina|NY|14736|(716) 769-7532|http://findleylakechurch.org/
+o38481212958833|Chautauqua United Church of Christ Society|42.2086|-79.4648|ucc|6 Bowman Ave|Chautauqua|NY|14722|(716) 357-5491|http://www.cuccs.org/
+o39951252456716|Holy Trinity Lutheran Church|42.0795|-79.2439|lutheran|825 Forest Ave|Jamestown|NY|14701|(716) 488-4235|http://www.holytrinitylutheranchurch.com
+o47547770370372|Hurlbut Memorial Community United Methodist Church|42.2102|-79.4678|methodist|21 Scott Ave|Chautauqua|NY|14722|(716) 357-4045|http://hurlbutchurch.org/
+o48029621335873|City of Light Spiritualist Church|42.3534|-79.3239||10 Buffalo St|Pomfret|NY|14752|(716) 200-3283|http://www.cityoflightspiritualistchurch.com/
+o54575281777020|Hope Rising Church|42.3880|-79.4412||9 Highland Ave|Brocton|NY|14716|(716) 792-9458|https://give.tithe.ly/
+o61226646273148|Emmanuel Temple Church|42.1056|-79.2415||1015 N Main St|Jamestown|NY|14701|(716) 484-2773|https://emmanuel-temple-church-ny.hub.biz/
+o64838296045989|Pillar Of Fire Fellowship|42.4850|-79.3490||221 Lake Shore Dr W|Dunkirk|NY|14048|(716) 680-2083|http://www.pillaroffirefellowship.com/
+o71206484389168|Zion Lutheran Church|42.0573|-79.1583|lutheran|45 Falconer St|Carroll|NY|14738|(716) 569-5495
+o7321247133312|Soul Seeking Community Church|42.2110|-79.8379|nondenom|23 Clinton St|North East|PA|16428|(814) 882-0464
+o75565747102689|Chapel of the Good Shepherd|42.2058|-79.4637||25 South Ave|Chautauqua|NY|14722||http://chautauquaepiscopalchapel.org
+o75987526285347|Our Lady of Victory|42.0543|-79.1590|catholic|6 Institute St|Carroll|NY|14738|(716) 569-4725
+o78320364430834|United Methodist House - Chautauqua Institution|42.2082|-79.4655|methodist|14 Pratt Ave|Chautauqua|NY|14722|(716) 357-2055|http://umhouse.com/
+o82539646446462|Charlotte Center Methodist Church|42.3027|-79.2376|methodist|6942 Charlotte Center Rd|Sinclairville|NY|14782|(716) 962-5459
+o8270861809072|Kabob Gospel Tabernacle|42.2802|-79.3165||6387 S Stockton-Cassadaga Rd|Sinclairville|NY|14782|(716) 962-3884
+o85985686535117|Laona United Methodist Church|42.4216|-79.3092|methodist|9636 Wilson Rd|Pomfret|NY|14063|(716) 672-2497|http://www.umc.org/
+o8641535182897|Panama Methodist Church|42.0748|-79.4802|methodist|22 East Main St|Panama|NY|14767|(716) 782-4031|http://www.panamamethodist.org/
+o88547034688580|New Hope Church|42.0825|-79.2590||80 City View Ave|Jamestown|NY|14701|(716) 665-4855|http://newhopechurchjamestown.com/
+o8937871057638|Hilltop Baptist Church|42.6584|-79.0328|baptist|985 Church Rd|Angola|NY|14006|(716) 780-7314|https://hilltop-baptist.com/
+o89483098804986|Christ Community Church|42.4355|-79.3494|nondenom|219 Berry Rd|Fredonia|NY|14063|(716) 673-1661|http://christcommunityfredonia.com/
+o90542011290718|Christian Community Church|42.2377|-79.4442|nondenom|5446 E Lake Rd|Chautauqua|NY|14728|(716) 753-7376
+o91514534485114|Church Metodist|42.3660|-79.0530||11 3rd St|South Dayton|NY|14138|(716) 988-5575
+o91882175850336|Abbe Reformed Church|42.0228|-79.6301|reformed|595 Clymer-Sherman Rd|Clymer|NY|14724|(716) 355-6336|http://www.abbe.church/
+o92081744607516|Tri-Church Parish|42.3890|-79.4398||41 East Main St|Brocton|NY|14716|(716) 792-4533|https://www.trichurchparish.com/
+o92971873495770|Family Church South Dayton|42.3610|-79.0503||213 Pine St|South Dayton|NY|14138|(716) 988-0155|http://www.fccattco.org/
+o9312211331701|Gloria Dei Lutheran Church|42.0972|-79.3278|lutheran|35 W Fairmount Ave|Lakewood|NY|14750|(716) 763-8979|http://gloriadeilutheranchurchlakewoodny.org
+o95839297132631|Fentonville Community Church|42.0019|-79.1385|nondenom|109 Old Fentonville Rd|Frewsburg|NY|14738|(716) 397-7079
+o97794542289513|Baha'i Faith|42.0979|-79.2337||512 E 2nd St|Jamestown|NY|14701|(716) 484-2506|https://focc.squarespace.com/
+o98078090833481|Christian Missionary Alliance|42.2540|-79.4378||5821 Meadows Rd|Chautauqua|NY|14728|(716) 753-2488|http://www.cmalliance.org
+o9866910135436|Renovation|42.0677|-79.2094||1633 Martin Rd|Jamestown|NY|14701|(716) 488-2706
+w1181054684|St Peters Episcopal Church|42.3221|-79.5768|episcopal|12 Elm Street|Westfield|NY|14787|(716) 326-2064|http://www.stpeterswestfield.org/
+w1355284641|Immanuel Lutheran Church|42.0986|-79.2323|lutheran|556 E 2nd St|Jamestown|NY|14701|(716) 664-7104|http://lutheransonline.com/IMMANUELJAMESTOWN
 w1533051664|Saint Anthony Catholic Church|42.4398|-79.3232|catholic|42 Orchard Street|Fredonia|NY|14063|(716) 366-2233|https://www.thelordsvineyard3.com/
-w333509156|Assembly of God Church|42.4413|-79.3302|pentecostal|8 White Street|Fredonia|NY|14063
-w359361529|First United Methodist Church|42.4405|-79.3332|methodist|25 Church Street|Fredonia|NY|14063
-w359362881|Family Church|42.4407|-79.3329||19 Church Street|Fredonia|NY|14063
-w584828658|Saint Lukes Episcopal Church|42.0976|-79.2413|episcopal|404 North Main Street|Jamestown|NY|14701||https://stlukesjamestown.org/
+w333509156|Assembly of God Church|42.4413|-79.3302|pentecostal|8 White Street|Fredonia|NY|14063|(716) 679-9536|http://www.fredonia.edu
+w359361529|First United Methodist Church|42.4405|-79.3332|methodist|25 Church Street|Fredonia|NY|14063|(716) 679-1513|https://fredoniafirst.churchtrac.com/
+w359362881|Family Church|42.4407|-79.3329||19 Church Street|Fredonia|NY|14063|(716) 672-8100|http://www.fcfredonia.org
+w584828658|Saint Lukes Episcopal Church|42.0976|-79.2413|episcopal|404 North Main Street|Jamestown|NY|14701|(716) 483-6405|https://stlukesjamestown.org/
 w674567237|St. Elia Albanian Orthodox Church|42.0901|-79.2505|orthodox|103 Palmer Street|Jamestown|NY|14702|(716) 483-5836|http://www.stelia.org|"check website for service times"
 w768962592|Jamestown Church of the Nazarene|42.0838|-79.2714|nazarene|405 Howard Avenue|Jamestown|NY|14701|(716) 484-5922|https://www.jamestowncotn.com/|Su 10:45
-w820006459|Saint Matthias Catholic Church|42.0756|-79.6976|catholic|1750 French Creek Mina Road|Clymer|NY|14724|(716) 326-2816
+w820006459|Saint Matthias Catholic Church|42.0756|-79.6976|catholic|1750 French Creek Mina Road|Clymer|NY|14724|(716) 326-2816|http://stmatthiascatholicchurch1.placeweb.site/
 w820047741|First United Methodist Church|42.3242|-79.5757|methodist|46 Clinton Street|Westfield|NY|14787|(716) 326-3243|https://www.westfieldnyumc.org/
-w820048148|Saint Dominic Catholic Church|42.3225|-79.5747|catholic|17 Union Street|Westfield|NY|14787|(716) 326-2816
-w820048804|Lakeshore Assembly of God|42.3301|-79.5642|pentecostal|252 East Main Street|Westfield|NY|14787
+w820048148|Saint Dominic Catholic Church|42.3225|-79.5747|catholic|17 Union Street|Westfield|NY|14787|(716) 326-2816|http://www.stdominicrcc.org/
+w820048804|Lakeshore Assembly of God|42.3301|-79.5642|pentecostal|252 East Main Street|Westfield|NY|14787|(716) 326-3317
 w820065303|Our Lady of Lourdes Roman Catholic Church|42.1580|-79.3910|catholic|41 Main Street|Bemus Point|NY|14712|(716) 386-2400|https://www.stmaryoflourdesrcparish.org/
 w820067336|Gerry Methodist Church|42.1926|-79.2499|methodist|4441 NY-60|Gerry|NY|14740|(716) 985-4447|https://www.gerrymethodistchurch.com
 w820068814|Saint Mary of Lourdes Catholic Church|42.2553|-79.5041|catholic|22 East Chautauqua Street|Mayville|NY|14757|(716) 326-2816|https://www.cfofcc.net
 w820075567|Ross Mills Church of God|42.1667|-79.2196|pentecostal|3843 Ross Mills Road|Falconer|NY|14733|(607) 745-7239|https://rossmillschurch.com
-w820081181|Our Lady of Mount Carmel Catholic Church|42.5448|-79.1709|catholic|135 Central Avenue|Silver Creek|NY||(716) 366-2233|https://www.thelordsvineyard3.com/
+w820081181|Our Lady of Mount Carmel Catholic Church|42.5448|-79.1709|catholic|135 Central Avenue|Silver Creek|NY|14136|(716) 366-2233|https://www.thelordsvineyard3.com/
 w820091561|Saint Elizabeth Ann Seton Catholic Church|42.4845|-79.3328|catholic|318 Washington Avenue|Dunkirk|NY|14048|(716) 366-2233|https://www.thelordsvineyard3.com/
 w820098150|Saint Hyacinth Catholic Church|42.4914|-79.3196|catholic|295 Lake Shore Drive East|Dunkirk|NY|14048|(716) 366-2233|https://www.thelordsvineyard3.com/
-w820099670|Holy Trinity Catholic Church|42.4638|-79.3330|catholic|1032 Central Avenue|Dunkirk|NY|14048|(716) 366-2233
-w820252491|Koinonia Christian Fellowship|42.0615|-79.2142||1427 Peck Settlement Road|Jamestown|NY|14701
-w820254323|Frewsburg Alliance Church|42.0584|-79.1574||60 Falconer Street|Frewsburg|NY|14738
+w820099670|Holy Trinity Catholic Church|42.4638|-79.3330|catholic|1032 Central Avenue|Dunkirk|NY|14048|(716) 366-2233|http://holytrinitydunkirk.org
+w820252491|Koinonia Christian Fellowship|42.0615|-79.2142||1427 Peck Settlement Road|Jamestown|NY|14701|(716) 720-5726|http://www.KCFellowship.org/
+w820254323|Frewsburg Alliance Church|42.0584|-79.1574||60 Falconer Street|Frewsburg|NY|14738|(716) 569-6376|http://www.frewsburgalliance.com/
 w820254350|Zion Methodist Church|42.0574|-79.1585|methodist|47 Falconer Street|Frewsburg|NY|14738
-w820256462|Busti Church of God|42.0419|-79.2767|pentecostal|996 Forest Avenue Extension|Jamestown|NY|14701||https://busticog.org/||w
+w820256462|Busti Church of God|42.0419|-79.2767|pentecostal|996 Forest Avenue Extension|Jamestown|NY|14701|(716) 487-1636|https://busticog.org/||w
 w820256895|Sacred Heart Catholic Church|42.0979|-79.2981|catholic|380 East Fairmount Avenue|Lakewood|NY|14750|(716) 487-0125|https://cniffamily.org/
 w820278839|Saint John Catholic Church|42.1082|-79.2254|catholic|282 Newton Avenue|Jamestown|NY|14701|(716) 487-0125|https://cniffamily.org/
 w820284019|Saint Nicholas Greek Orthodox Church|42.0919|-79.2488|orthodox|15 Francis Street|Jamestown|NY|14701|(716) 483-0022|https://www.stnicholasjamestown.org/|Su 10:00
 w820284316|Saints Peter and Paul Catholic Church|42.0986|-79.2429|catholic|512 Cherry Street|Jamestown|NY|14701|(716) 487-0125
 w820285045|Saint James Catholic Church|42.0920|-79.2354|catholic|27 Allen Street|Jamestown|NY|14701|(716) 487-0125|https://cniffamily.org/
-w820444580|South Dayton Free Methodist Church|42.3625|-79.0535|methodist|327 Pine Street|South Dayton|NY|14138|(716) 988-5977
-w832773797|Most Precious Blood Catholic Church|42.6374|-79.0368|catholic|20 Prospect Street|Angola|NY|14006||https://lakeshorecatholicfc.org/
+w820444580|South Dayton Free Methodist Church|42.3625|-79.0535|methodist|327 Pine Street|South Dayton|NY|14138|(716) 988-5977|http://Crossingsatsouthdayton.com/
+w832773797|Most Precious Blood Catholic Church|42.6374|-79.0368|catholic|20 Prospect Street|Angola|NY|14006|(716) 780-7020|https://lakeshorecatholicfc.org/
 w832776808|Cattaraugus Wesleyan Indian Chapel|42.5418|-79.0124|methodist|12724 Route 438|Irving|NY|14081
-w832778005|Good Shepherd Church|42.5713|-79.1045||12114 Route 438;Route 438 Extension|Irving|NY|14081
-w832778715|Wright Church|42.5442|-79.0216||12672 Route 438|Irving|NY|14081
+w832778005|Good Shepherd Church|42.5713|-79.1045||12114 Route 438;Route 438 Extension|Irving|NY|14081|(716) 934-3328
+w832778715|Wright Church|42.5442|-79.0216|presbyterian|12672 Route 438|Irving|NY|14081|(716) 549-0659

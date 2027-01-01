@@ -1,67 +1,190 @@
-n14337341701|Grace Baptist Church|40.5524|-122.3536|baptist|3782 Churn Creek Road|Redding|CA|||https://graceredding.org
+n14337341701|Grace Baptist Church|40.5524|-122.3536|baptist|3782 Churn Creek Road|Redding|CA|96002|(530) 222-2128|https://graceredding.org
 n358818679|Church of Jesus Christ|40.5717|-122.3914|||Redding|CA
 n358819122|Calvary Temple|40.1749|-122.2406|||Red Bluff|CA
 n358819125|Church of God|40.1790|-122.2494|pentecostal||Red Bluff|CA
-n358819134|First Baptist Church|40.1762|-122.2370|baptist||Red Bluff|CA
+n358819134|First Baptist Church|40.1762|-122.2370|baptist|501 Pine St|Red Bluff|CA|96080|(530) 527-4361|https://www.firstbaptistchurchredbluff.com
 n358819138|First Christian Church|40.1782|-122.2392|disciples||Red Bluff|CA
 n358819141|First Church of Christ Scientist|40.1777|-122.2422|||Red Bluff|CA
-n358819147|First Presbyterian Church|40.1785|-122.2381|presbyterian||Red Bluff|CA
-n358819191|Saint Pauls Lutheran Church|40.1746|-122.2356|lutheran||Red Bluff|CA
-n358819194|Saint Peters Episcopal Church|40.1749|-122.2356|episcopal||Red Bluff|CA
-n358851022|Weaverville Church of the Nazarene|40.7307|-122.9425|nazarene|21 Paulson Street|Weaverville|CA
-n4248061084|Trinity Congregational Church|40.7303|-122.9393|ucc||Weaverville|CA
-n5113998923|Community Baptist Church|40.6901|-122.4030|baptist||Shasta Lake|CA
-w1054030255|Word of Life|40.6355|-122.2408|nondenom|11958 Deschutes Road|Bella Vista|CA
-w1054030271|Crossroads Baptist Church|40.6401|-122.2384|baptist||Bella Vista|CA|||https://crossroadsbellavista.org/
-w1070108003|Holy Trinity Lutheran Church|40.7143|-122.9259|lutheran||Weaverville|CA
-w1164330030|Palo Cedro Seventh-day Adventist Church|40.5540|-122.2166|adventist|22585 Silverlode Lane|Palo Cedro|CA
+n358819147|First Presbyterian Church|40.1785|-122.2381|presbyterian|838 Jefferson St|Red Bluff|CA|96080|(530) 527-0372|http://pcrb.net/
+n358819191|Saint Pauls Lutheran Church|40.1746|-122.2356|lutheran|455 Jefferson St|Red Bluff|CA|96080|(530) 527-3414|http://www.lutheranchurch-redbluff.org/
+n358819194|Saint Peters Episcopal Church|40.1749|-122.2356|episcopal|510 Jefferson St|Red Bluff|CA|96080|(530) 527-5205|http://www.saintpetersredbluff.org/
+n358851022|Weaverville Church of the Nazarene|40.7307|-122.9425|nazarene|21 Paulson Street|Weaverville|CA|96093|(530) 623-6154|http://Www.Nazarenes.Net/
+n4248061084|Trinity Congregational Church|40.7303|-122.9393|ucc|735 Main St|Weaverville|CA|96093|(530) 623-3101|http://www.tccweaverville.org/
+n5113998923|Community Baptist Church|40.6901|-122.4030|baptist|13834 Lake Blvd|Shasta Lake|CA|96019|(530) 275-3300|http://www.churchonthemountain.com/
+o107515440609854|Cone Community United Methodist Church|40.1192|-122.1189|methodist|11220 State Highway 99E|Los Molinos|CA|96055|(530) 527-2329|http://www.umc.org
+o110672422482808|Living Word Fellowship|40.4875|-122.3562||6968 Banigan Rd|Anderson|CA|96007|(530) 365-0826|http://livingwordfellowship.net
+o111672405943682|Tehama Assembly of God|40.0264|-122.1228|pentecostal|295 D St|Tehama|CA|96090|(530) 526-6148|http://tehamaassemblyofgod.wordpress.com/
+o111707942843741|Redding Nazarene Church|40.5748|-122.3620|nazarene|2225 Bechelli Ln|Redding|CA|96002|(530) 223-0454|http://www.reddingfirst.org
+o111749318051906|Pathway Church|40.5481|-122.3561||777 Loma Vista Dr|Redding|CA|96002|(530) 221-5683|https://pathwaychurch.life/
+o112492688134502|Abundant Life Fellowship|40.1612|-122.2528||21080 Luther Rd|Red Bluff|CA|96080|(530) 528-2499|http://www.alfchurch.org/
+o11929341346033|Twin View Church|40.6176|-122.3721||621 Twin View Blvd|Redding|CA|96003|(530) 241-0551|http://twinviewag.org
+o120184532559511|Cornerstone Community Church|40.5691|-122.3385|nondenom|2615 Victor Ave|Redding|CA|96002|(530) 222-8440|http://www.cccogic.org
+o124964748012367|Word of Life|40.5478|-122.3036||20276 Skypark Dr|Redding|CA|96002|(530) 222-2087|http://www.visitwol.com/
+o126479055073858|First Mien Church|40.6250|-122.4041||1281 Lake Blvd|Redding|CA|96003|(530) 319-3175
+o126828231213860|Walnut Grove Christian Center|40.1894|-122.2112||435 Roundup Ave|Red Bluff|CA|96080|(530) 527-9065
+o126830715195897|First Church of God|40.1610|-122.2366|pentecostal|750 Luther Rd|Red Bluff|CA|96080|(530) 527-5717|http://www.redbluff.com/
+o127251528436857|Cornerstone Church of God|40.1883|-122.1859|pentecostal|13585 State Highway 36 E|Red Bluff|CA|96080|(530) 527-9210|https://www.churchofgod.org/
+o128912859608469|Cow Creek Community Church|40.5830|-122.2403|nondenom|10168 Deschutes Rd|Palo Cedro|CA|96073|(530) 547-5483|http://www.cowcreekchurch.com/
+o129334683546025|Zion Christian Ministries|40.1785|-122.2371||836 Washington St|Red Bluff|CA|96080|(530) 529-1836|https://www.zionchristianministriesredbluff.org/
+o130342990180393|New Testament Christian Church|40.5638|-122.3332||2050 Hartnell Ave|Redding|CA|96002|(520) 223-3017|https://www.myntcc.org/reddingca
+o131177877172361|Assembly of God|40.3895|-122.2963|pentecostal|20404 Gas Point Rd|Cottonwood|CA|96022|(530) 347-3313|https://www.cottonwoodag.org/
+o140985716809373|Christian Harvest Church of The Way|40.2785|-122.3734||128 Vallee Hi Ln. Mena Arkansas|Cottonwood|CA|96022
+o142052097501017|Lighthouse Christian Church|40.6794|-122.3692||1712 Locust Ave|Shasta Lake|CA|96019|(530) 275-4822|http://www.lighthouseslc.org/
+o146395900434064|Redding Community Bible Church|40.5908|-122.3573|nondenom|1195 Hilltop Dr|Redding|CA|96003|(530) 355-8841
+o148946881618708|Grace Community Fellowship|40.1899|-122.2048||598 Roundup Ave|Red Bluff|CA|96080|(530) 527-4203|https://www.gcfrb.com/
+o149520568114149|First United Methodist Church|40.1676|-122.2531|methodist|525 David Ave|Red Bluff|CA|96080|(530) 527-5754|http://www.cnumc.org/
+o149552212873982|Child Evangelism Fellowship|40.6104|-122.3681||11093 Rhyolite Dr Ste 1|Redding|CA|96003|(530) 247-0254|http://www.cefonline.com
+o151872985747795|Living Truth Church|40.5691|-122.3451||2631 Reservoir Ln|Redding|CA|96002|(530) 605-3456|http://www.ltcredding.com/
+o153209327155895|Crossroads Church|40.4534|-122.2966||2300 Ferry St|Anderson|CA|96007|(530) 365-9188|http://www.crossroadsanderson.com/
+o154676260926665|Redding Christian Fellowship|40.5757|-122.3376||2157 Victor Ave|Redding|CA|96002|(530) 222-3425|http://www.rcfellowship.org/
+o154863924588945|Ministerio Casa de Israel Internacional|40.5631|-122.3466||1313 Hartnell Ave D|Redding|CA|96002|(530) 526-8569|https://ministeriocasadeisraelintl.org/
+o155221927831336|Anderson Full Gospel Church|40.4331|-122.2837|pentecostal|4998 S Barney Rd|Anderson|CA|96007|(707) 367-9970
+o15790155405328|First Baptist Church|40.7259|-122.9319|baptist|1261 Main St|Weaverville|CA|96093|(530) 623-4191|https://www.fbcweaverville.org/
+o160958640274352|Out Of The Box Ministries|40.1858|-122.1881||22812 Antelope Blvd|Red Bluff|CA|96080|(530) 227-0863
+o166656584819751|The Church Without Walls|40.1759|-122.2400||715 Jackson St|Red Bluff|CA|96080|(530) 777-0116|http://thechurchwithoutwalls.us/
+o172097887050960|Canyon Community Church|40.8874|-122.3824|nondenom|18291 Antler School Rd|Lakehead|CA|96051|(530) 238-8863|http://vmchurches.org/page/canyon-community-church-2/
+o173298410706869|New Generation Worship Center|40.5653|-122.3902||3422 Railroad Ave|Redding|CA|96001|(530) 941-4664|http://Www.facebookcom/Ngwccogic
+o178596894746547|Iglesia LSA Red Bluff|40.1676|-122.2531|pentecostal|525 David Ave|Red Bluff|CA|96080|(530) 209-3629||||es
+o181677528455697|Ono-Igo Community Church|40.4980|-122.5446|nondenom|6287 Placer Rd|Igo|CA|96047|(530) 396-2277|http://www.onoigo.church/
+o182118450908810|St James Lutheran Church|40.5705|-122.3260|lutheran|2500 Shasta View Dr|Redding|CA|96002|(530) 221-6474|http://www.stjamesca.org/
+o182227800112749|Mercy Place|40.1903|-122.2055||598 Roundup Ave|Red Bluff|CA|96080|(530) 736-2812
+o182239086804556|Red Bluff Seventh-day Adventist Church|40.1633|-122.2382|adventist|720 S Jackson St|Red Bluff|CA|96080|(530) 527-3733|https://redbluffca.adventistchurch.org/
+o183613360783795|Pentecostal Church of God|40.1576|-122.2279|pentecostal|380 Kimball Rd|Red Bluff|CA|96080|(530) 527-6346|http://www.pcg.org
+o188453558787367|Lake CA Community Church|40.3729|-122.2111|nondenom|19951 Freshwater Dr|Cottonwood|CA|96022|(530) 347-6970|https://lakecaliforniacommunitychurch.weebly.com/contact.html
+o189602775416988|Shasta Lake Bible Fellowship|40.6851|-122.3456|nondenom|19200 Fellowship Way|Redding|CA|96003|(530) 275-1300|http://shastalakebiblefellowship.com/
+o192879148326605|Los Molinos Community United Methodist Church|40.0233|-122.0967|methodist|25204 Josephine St|Los Molinos|CA|96055|(530) 384-2656|http://www.evansvilleumc.org
+o194305423800059|Bowman Community Church|40.3443|-122.3543|nondenom|18335 Bowman Rd|Cottonwood|CA|96022|(530) 347-6130|http://www.bowmanchurch.org/
+o195316513610623|Grace Church|40.4521|-122.2675||21132 Ronald St|Anderson|CA|96007|(530) 815-5468
+o197324841631296|Neighborhood Church of Anderson & Cottonwood|40.4249|-122.2838||4684 Rhonda Rd|Anderson|CA|96007|(530) 365-3331|http://www.neighborhoodac.org/
+o197874238178772|LifePoint Missionary Baptist Church|40.5894|-122.4046|baptist|1929 8th St|Redding|CA|96001|(530) 941-1194|http://www.LifePointMBC.com/
+o20039832043123|North Valley Baptist Church|40.5643|-122.3160|baptist|2960 Hartnell Ave|Redding|CA|96002|(530) 221-4871|http://www.nvbc.org/
+o203153093888394|Valley Christian Center|40.4496|-122.2974||2831 Freeman St|Anderson|CA|96007|(530) 365-8159|http://www.valleychristiancenter.net/
+o203417441248936|Trinity Landmark Mbc|40.1622|-122.2584||20920 Hampton Rhodes Dr|Red Bluff|CA|96080|(530) 528-8668
+o203747595484285|Anderson Seventh-day Adventist Church|40.4549|-122.2871|adventist|2769 Balls Ferry Rd|Anderson|CA|96007|(530) 365-3965|http://andersonadventist.org/
+o212731369840460|God's Church of Anderson CA|40.4641|-122.3166||19836 Loop St|Anderson|CA|96007|(530) 917-0892
+o214020471919555|Church on the Rock|40.4557|-122.2867|pentecostal|2779 Balls Ferry Rd|Anderson|CA|96007|(530) 365-7355|http://www.churchontherock.com
+o214943566590886|Lily of the Valley Revival Center|40.6802|-122.3659||4440 Shasta Dam Blvd|Shasta Lake|CA|96019
+o216445009017950|Grace Presbyterian Church|40.5377|-122.3326|presbyterian|2095 El Verano St|Redding|CA|96002|(530) 227-3630|https://graceredding.com/
+o217892578480199|Creekside Church|40.3843|-122.2806|baptist|3320 Brush St|Cottonwood|CA|96022|(530) 347-3691|http://www.creeksidechurch.life/
+o222400937794942|Cottonwood Bible Baptist Church|40.4037|-122.2367|baptist|4133 Balls Ferry Rd|Cottonwood|CA|96022|(530) 347-5054|https://www.kjvchurches.com
+o222412412941965|Hope Center|40.5709|-122.3445||1465 E Cypress Ave|Redding|CA|96002|(530) 222-8525|http://www.hopecenterredding.com/
+o222641019765608|Faith Community Church|40.5305|-122.3789|nondenom|2570 S Bonnyview Rd|Redding|CA|96001|(530) 246-4517
+o232930410203090|Valley Christian Family|40.5363|-122.3114||3180 Rancho Rd|Redding|CA|96002|(530) 221-0107|https://www.vcfamily.org/
+o236946556519108|Church of Christ|40.1791|-122.2526|churchofchrist|1605 Park Ave|Red Bluff|CA|96080|(530) 529-3063|https://redbluffcofc.com
+o237126410505105|Lewiston Community Church|40.7032|-122.8108|nondenom|80 Viola Ln|Lewiston|CA|96052|(530) 238-5856|http://www.lewistoncommunitychurch.org
+o241258227546873|The Journey Church|40.4475|-122.3006||2864 Silver St|Anderson|CA|96007|(530) 209-5814|http://www.journey4square.org/
+o243370023411929|Jesus Name Apostolic Church|40.4911|-122.2897|pentecostal|20651 Fig Tree Ln|Redding|CA|96002|(530) 365-9661
+o246611313488087|Mountain Chapel Assembly of God|40.7210|-122.9247|pentecostal|60 Oak Ridge Rd|Weaverville|CA|96093|(530) 623-3933|http://mountainchapelca.com/
+o248081717117796|Harvest Church|40.5747|-122.3767||2420 Athens Ave|Redding|CA|96001|(530) 215-1513|https://youtube.com/@harvestchurchredding
+o249125605317317|Sabbath Community Christian|40.1633|-122.2375||705 S Jackson St|Red Bluff|CA|96080|(530) 529-1890|http://www.sabbathcommunitychristian.com
+o249655627036228|Trinity United Methodist Church|40.4478|-122.3020|methodist|1821 Ferry St|Anderson|CA|96007|(530) 365-7386|http://www.trinityanderson.com/
+o249662792917044|Iglesia de Cristo Emanuel|40.6318|-122.4048||1761 Lake Blvd|Redding|CA|96003|(530) 360-2183||||es
+o251386222485087|Calvary Bible Church|40.5707|-122.2429|nondenom|21895 St Francis Way|Palo Cedro|CA|96073|(530) 547-4400|https://www.calvarybiblepc.org/
+o252332236451680|The Connection Hisway Church|40.1745|-122.2386||601 Monroe St|Red Bluff|CA|96080|(530) 727-9033
+o255350400587439|Light House Church|40.5884|-122.3942||1090 California St #96001|Redding|CA|96001|(530) 355-4938|https://www.lighthousechurchministry.org/
+o256134432531919|Spirit and Truth Fellowship|40.5691|-122.3383||2615 Victor Ave|Redding|CA|96002||http://www.spiritandtruth.church/
+o257415331752002|Vineyard City Church|40.5859|-122.4134|nondenom|2828 Eureka Way|Redding|CA|96001|(530) 223-0919|https://www.reddingvineyard.com/
+o260306938220124|Oak Run Bible Church|40.6838|-122.0307|nondenom|13595 Althea Way|Oak Run|CA|96069|(530) 472-1745|http://oakrunchurch.org/
+o261460078883445|Bridgeway Community Church|40.1663|-122.2529|nondenom|345 David Ave|Red Bluff|CA|96080|(530) 527-0543|http://bridgewayrb.org/
+o264096347097306|Second Baptist Church|40.5703|-122.3402|baptist|2560 Bunker St|Redding|CA|96002|(530) 222-4041|https://www.secondbaptistriverside.org
+o265148581540780|Happy Valley Baptist Church|40.4441|-122.4072|baptist|5417 Happy Valley Rd|Anderson|CA|96007|(530) 357-2911
+o265229039929458|Anderson Trinity Community Church|40.4477|-122.3020|nondenom|1821 Ferry St|Anderson|CA|96007
+o265719884298423|Gospel Training Community|40.6171|-122.3724||621 Twin View Blvd|Redding|CA|96003||http://www.gospeltrainingcommunity.org/
+o268313896456582|Redding Reformed Fellowship|40.4636|-122.2834||3291 Rupert Rd|Anderson|CA|96007|(530) 275-6188|http://www.reddingreformed.org/
+o270565091159996|Liberty Hill Christian Church|40.4148|-122.2824||4145 Rhonda Rd|Anderson|CA|96022|(530) 378-2085|https://www.libertyhill.org
+o273378075464246|French Gulch Community Church|40.6942|-122.6387|nondenom|French Glch|French Gulch|CA|96033|(530) 359-2086|http://www.villagemissions.org/
+o276379375742002|Calvary Chapel Red Bluff|40.1533|-122.2579|nondenom|12375 Paskenta Rd|Red Bluff|CA|96080|(530) 527-8219|http://www.calvaryrb.com/
+o277368238275242|New Day|40.5388|-122.3888||5221 Cedars Rd|Redding|CA|96001|(530) 244-2847|http://newdayfoursquare.com
+o277949588901888|New Hope Church|40.5730|-122.3863||1127 Parkview Ave|Redding|CA|96001|(916) 389-3970|http://www.newhopechurchredding.com/
+o279527656539917|Anderson Community Church|40.4537|-122.2807|nondenom|2364 Balls Ferry Rd|Anderson|CA|96007|(530) 440-3745
+o279684165717050|Risen King Community Church|40.6466|-122.3517|nondenom|6100 Oasis Rd|Redding|CA|96003|(530) 244-2300|http://www.risenking.org/
+o280886954094418|Mt Calvary Lutheran Church - Anderson Campus|40.4357|-122.2926|lutheran|1590 Spruce St|Anderson|CA|96007|(530) 365-1202|https://www.mtcalvaryministries.org
+o28712156977649|Greater Purpose Church|40.6805|-122.3713||4174 Ashby Ct|Shasta Lake|CA|96019|(530) 691-4477
+o28827354919882|The Journey Church|40.5691|-122.3386||2864 Silver Street|Redding|CA|96007|(530) 221-8383
+o2893252198485|Gerber Bible Fellowship|40.0568|-122.1494|nondenom|301 Samson Ave|Gerber|CA|96035|(530) 737-5203
+o3027843518859|Trinity Center Community Church|40.9847|-122.7060|nondenom|50 Mary Ave|Trinity Center|CA|96091|(530) 266-3415
+o32872844722093|Shasta Community Church|40.5914|-122.4875|nondenom|Red Bluff Rd|Shasta|CA|96087|(530) 241-4614|http://www.shastacommunity.church/
+o3971956591248|Heritage Baptist Church|40.4526|-122.3085|baptist|3496 Silver St|Anderson|CA|96007|(530) 365-5544|https://youtube.com/@heritagebaptistandersonca
+o40770328044240|El Camino United Methodist Church|40.0392|-122.1715|methodist|8345 CA-99 W|Gerber|CA|96035|(530) 385-2314
+o42314685228019|Mill Creek Baptist Church|40.0473|-122.0997|baptist|25145 Taft St|Los Molinos|CA|96055|(530) 384-1564|https://www.losmolinosbaptist.org/
+o43372539136147|Stones and Streams|40.5650|-122.3331||2911 Churn Ct|Redding|CA|96002|(440) 223-3164|http://www.stonesandstreams.org/
+o45163245285905|LifeGate Ministries|40.5912|-122.3562||1139 Hilltop Dr|Redding|CA|96003|(530) 852-7942
+o48763172448852|Hope Baptist Church|40.5479|-122.3532|baptist|4080 Churn Creek Rd|Redding|CA|96002|(530) 222-5231|https://www.hopetoledo.org
+o50428901606894|Gateway Baptist Church|40.1671|-122.2689|baptist|12830 Glasgow Dr|Red Bluff|CA|96080|(530) 527-2964
+o50820167155785|Palo Cedro Community Church|40.5604|-122.2380|nondenom|9387 Deschutes Rd|Palo Cedro|CA|96073|(530) 547-3271|http://palocedrochurch.com
+o53982679145701|New Hope Church|40.5650|-122.3144||2951 Goodwater Ave|Redding|CA|96002|(530) 560-1701|http://www.newhopechurchredding.com/
+o56716166876949|St. Andrew Orthodox Christian Church|40.4526|-122.3071|orthodox|1865 Diamond St|Anderson|CA|96007|(530) 378-4092|http://www.standrewfoolforchrist.org/
+o61016974972285|City Church|40.5385|-122.3882||5221 Cedars Rd|Redding|CA|96001|(530) 247-1850|http://citychurchredding.org/
+o6123547620208|St. Luke's Anglican Church|40.5816|-122.3538|episcopal|1750 Canby Rd|Redding|CA|96002|(530) 223-0513
+o61509541670341|Anderson Church of Christ|40.4695|-122.2968|churchofchrist|3434 North St|Anderson|CA|96007|(530) 365-1200|http://www.andersonchurchofchrist.net/
+o6274163496470|Catholic Church-St Augustine|40.5615|-122.2413|catholic|905 E Front St|Farmersville|CA|93223|(541) 798-5823|http://dioceseofbaker.org/PARISH_PAGES/merrill.htm
+o63352562512051|Gateway Community Church|40.6564|-122.3957|nondenom|12681 Newtown Rd|Redding|CA|96003|(530) 275-2243|http://www.gateway-community.org
+o64512974338010|Saint Mark's Missionary Baptist Church|40.5879|-122.3201|baptist|2702 Old Alturas Rd|Redding|CA|96003|(530) 209-7120
+o65465208213900|Iglesia Cristiana El Buen Pastor|40.5306|-122.3791||2570 S Bonnyview Rd|Redding|CA|96001|(530) 722-5398||||es
+o66879096213904|Sunrise Bible Fellowship|40.1774|-122.2422|nondenom|956 Jackson St|Red Bluff|CA|96080|(530) 526-2524|http://www.sunrisebiblefellowship.org/
+o68752340395132|Anderson-Cottonwood Christian Assistance|40.4505|-122.3001||2979 E Center St|Anderson|CA|96007|(530) 365-4220
+o69002941236349|New Life Church of God|40.5951|-122.3113|pentecostal|10582 Old Oregon Trl|Redding|CA|96003|(530) 223-1946|http://nlcredding.org/
+o70323551150904|Christian Life Ministries|40.0152|-122.3834||17577 Stagecoach Rd|Corning|CA|96021|(530) 736-6509
+o75878989776422|Rancho Tehama Community Church|40.0153|-122.3990|nondenom|17207 Stagecoach Rd|Corning|CA|96080|(530) 585-2526
+o7812709398039|The North State Pentecostals|40.1568|-122.2391|pentecostal|1500 S Jackson St|Red Bluff|CA|96080|(530) 727-9499|http://northstatepentecostals.churchcenter.com/
+o78726118724672|The Outpost Church|40.7352|-122.9394||101 Court St|Weaverville|CA|96093||http://theoutpostchurch.cc/
+o79341650912695|The Potter's House Church Redding|40.5731|-122.3747||157 Locust St|Redding|CA|96001|(530) 276-1414
+o81225449157228|Red Bluff Bible Church|40.1780|-122.2395|nondenom|926 Madison St|Red Bluff|CA|96080|(530) 527-4688|http://www.redbluffbiblechurch.com/
+o82652669036342|Faith Assembly|40.5383|-122.3020||8595 Airport Rd|Redding|CA|96002|(530) 221-4075|http://www.faith-assembly.net
+o84139570941647|Grace Fellowship Foursquare|40.3948|-122.2894|pentecostal|3658 Rhonda Rd|Cottonwood|CA|96022|(530) 347-4850|http://gracefellowshipcw.com/
+o94190919106262|Calvary Chapel|40.6779|-122.3713|nondenom|4136 La Mesa Ave|Shasta Lake|CA|96019|(530) 275-3135
+o94757778172600|Westside Church of Redding|40.5396|-122.4737||8780 Swasey Dr|Redding|CA|96001|(530) 241-1450|http://WestsideChurchRedding.org/
+w1054030255|Word of Life|40.6355|-122.2408|nondenom|11958 Deschutes Road|Bella Vista|CA|96008|(530) 549-5660|http://www.visitwol.com
+w1054030271|Crossroads Baptist Church|40.6401|-122.2384|baptist|12105 Dry Creek Rd|Bella Vista|CA|96008|(530) 549-3300|https://crossroadsbellavista.org/
+w1070108003|Holy Trinity Lutheran Church|40.7143|-122.9259|lutheran|2150 Main St|Weaverville|CA|96093|(530) 623-3311|http://www.holytrinitylutheranchurch.com/
+w1164330030|Palo Cedro Seventh-day Adventist Church|40.5540|-122.2166|adventist|22585 Silverlode Lane|Palo Cedro|CA|96073|(530) 547-4777|https://palocedroca.adventistchurch.org/
 w1179828330|The Connection Church|40.4552|-122.4030|||Redding|CA
-w1185064273|Family Celebration Center|40.6262|-122.4069|pentecostal|3220 Keswick Dam Road|Redding|CA||(530) 245-0821|https://www.familycelebrationcenter.org/
+w1185064273|Family Celebration Center|40.6262|-122.4069|pentecostal|3220 Keswick Dam Road|Redding|CA|96003|(530) 245-0821|https://www.familycelebrationcenter.org/
 w1360387105|Saint Gilbert Catholic Church|40.7024|-122.8033|catholic|121 Lewiston Road|Lewiston|CA|96052|(530) 623-4383
 w1408895356|Sacred Heart Catholic Church|40.1757|-122.2339|catholic|515 Main Street|Red Bluff|CA|96080|(530) 527-2209|https://www.sacredheartredbluff.org/
 w1543135318|Saint Anne Catholic Church|40.3870|-122.2806|catholic||Cottonwood|CA|96022|(530) 365-8573
 w1544891155|Saint Patrick Catholic Church|40.7345|-122.9390|catholic|102 Church Street|Weaverville|CA|96093|(530) 623-4383|https://trinitycountycatholic.com/
 w238795493|First United Methodist Church of Redding|40.5819|-122.3866|methodist|1825 East Street|Redding|CA|96001|(530) 243-2403|https://reddingumc.org/
-w253422053|Alabaster House|40.6104|-122.3567|||Redding|CA
-w267606286|Shasta Baptist Church|40.5192|-122.3828|baptist|6600 Westside Road|Redding|CA|96001
+w253422053|Alabaster House|40.6104|-122.3567||933 College View Dr|Redding|CA|96003||http://bethelredding.com/ministries/prayer-house
+w267606286|Shasta Baptist Church|40.5192|-122.3828|baptist|6600 Westside Road|Redding|CA|96001|(530) 246-3494|http://shastabaptistchurch.com/
 w446306273|Pentecostal Church of God|40.6773|-122.3573|pentecostal||Shasta Lake|CA
-w453364832|Trinity Alliance Church|40.6258|-122.2911|other|20639 CA-299|Redding|CA|96003
-w458330405|Pilgrim Congregational Church|40.5837|-122.4128|ucc|2850 Foothill Boulevard|Redding|CA|96001
-w458637681|First Baptist Church|40.6817|-122.3649|baptist|1501 McConnel Avenue|Shasta Lake|CA|96019
+w453364832|Trinity Alliance Church|40.6258|-122.2911|other|20639 CA-299|Redding|CA|96003|(530) 549-3266|http://www.trinityalliance.org/
+w458330405|Pilgrim Congregational Church|40.5837|-122.4128|ucc|2850 Foothill Boulevard|Redding|CA|96001|(530) 243-1928|http://pilgrimchurchredding.org/
+w458637681|First Baptist Church|40.6817|-122.3649|baptist|1501 McConnel Avenue|Shasta Lake|CA|96019|(530) 275-2263|http://www.firstb.org/
 w459027800|Bethel Redding|40.6098|-122.3585||933 College View Drive|Redding|CA|96003|(530) 246-6000|https://bethelredding.com/||w
-w464252314|Shasta Lake United Methodist Church|40.6817|-122.3669|methodist||Shasta Lake|CA
+w464252314|Shasta Lake United Methodist Church|40.6817|-122.3669|methodist|1509 Hardenbrook Ave|Shasta Lake|CA|96019|(530) 962-0022|http://www.shastalakecommunityumc.org/
 w464523362|Central Valley Assembly of God|40.6793|-122.3692|pentecostal||Shasta Lake|CA
-w465348378|Mountain Gate Community Church|40.7376|-122.3170|nondenom||Shasta Lake|CA
+w465348378|Mountain Gate Community Church|40.7376|-122.3170|nondenom|15481 Wonderland Blvd|Shasta Lake|CA|96003|(530) 275-3331
 w465838510|Christian Life Center|40.5933|-122.3595||710 Browning Street|redding|CA|96003|(530) 223-2641|https://www.clcredding.org/
-w465844559|Trinity Lutheran Church|40.5731|-122.3588|lutheran||Redding|CA
-w469358245|First Church of Christ|40.5835|-122.3954|other||Redding|CA
-w469810356|Deer Creek Church of Christ|40.6750|-122.3625|churchofchrist|2060 Deer Creek Road|Shasta Lake|CA|96019
-w487921231|First Christian Church|40.5752|-122.4182|disciples|3588 Placer Street|Redding|CA|96001
-w506051838|Little Country Church|40.5972|-122.3528||873 Canby Road|Redding|CA|96003
+w465844559|Trinity Lutheran Church|40.5731|-122.3588|lutheran|2440 Hilltop Dr|Redding|CA|96002|(530) 221-6686|http://www.reddingtlc.org/
+w469358245|First Church of Christ|40.5835|-122.3954|other|1451 Court St|Redding|CA|96001|(530) 241-1541
+w469810356|Deer Creek Church of Christ|40.6750|-122.3625|churchofchrist|2060 Deer Creek Road|Shasta Lake|CA|96019|(530) 275-1152|http://mydeercreekchurch.com/
+w487921231|First Christian Church|40.5752|-122.4182|disciples|3588 Placer Street|Redding|CA|96001|(530) 242-1589|http://www.fccredding.org/
+w506051838|Little Country Church|40.5972|-122.3528||873 Canby Road|Redding|CA|96003|(530) 222-4092|http://www.littlecountrychurch.org
 w507853540|First Methodist Church|40.1756|-122.2420|methodist||Red Bluff|CA
-w510034456|Hillside Church|40.6172|-122.3723|||Redding|CA
+w510034456|Hillside Church|40.6172|-122.3723||621 Twin View Blvd|Redding|CA|96003|(530) 241-0551|http://www.aplace2belong.org/
 w511582123|First Baptist Church|40.5858|-122.4000|baptist|1959 Eureka Way|Redding|CA|96001|(530) 243-5356|https://www.reddingfbc.net/
 w512795514|Redding Seventh-day Adventist Church|40.5861|-122.4134|adventist|2828 Eureka Way|Redding|CA|96001|(530) 243-1461|https://www.reddingadventist.org/
-w519946736|First Presbyterian Church|40.5787|-122.4021|other||Redding|CA
+w519946736|First Presbyterian Church|40.5787|-122.4021|other|2315 Placer St|Redding|CA|96001|(530) 243-4847|http://firstpresbyterianreddingca.org/
 w543801788|Foursquare Church|40.5884|-122.3943|pentecostal|1090 California Street|Redding|CA|96001
 w548368881|Church of Christ|40.6181|-122.3352|nondenom|1970 Collyer Drive|Redding|CA|96003|(530) 244-3352|http://www.reddingchurchofchrist.com|Su 11:00, 18:00
 w551913325|Saint Herman's Chapel|40.3470|-122.9000|orthodox|||CA
-w556968221|Saint Michael Catholic Church|40.6845|-122.3866|catholic|3440 Shasta Dam Boulevard|Shasta Lake|CA|96019|(530) 243-3463
+w556968221|Saint Michael Catholic Church|40.6845|-122.3866|catholic|3440 Shasta Dam Boulevard|Shasta Lake|CA|96019|(530) 243-3463|http://www.stjosephredding.org/st-michael-s-mission.html
 w564547095|The Stirring|40.5745|-122.3541||2250 Churn Creek Road|Redding|CA|96002||https://www.thestirring.org/
-w616466657|Mt Calvary Lutheran Church|40.5502|-122.3299|lutheran|3961 Alta Mesa Drive|Redding|CA|96002
-w618737278|Church of Christ|40.5566|-122.3306|churchofchrist|3504 Alta Mesa Drive|Redding|CA|96002
-w636246884|Beacon Missionary Baptist Church|40.5643|-122.3308|baptist|2170 Hartnell Avenue|Redding|CA|96002
+w616466657|Mt Calvary Lutheran Church|40.5502|-122.3299|lutheran|3961 Alta Mesa Drive|Redding|CA|96002|(530) 221-2480|https://www.mtcalvaryministries.org/
+w618737278|Church of Christ|40.5566|-122.3306|churchofchrist|3504 Alta Mesa Drive|Redding|CA|96002|(530) 221-5393|http://www.altamesachurchofchrist.org/
+w636246884|Beacon Missionary Baptist Church|40.5643|-122.3308|baptist|2170 Hartnell Avenue|Redding|CA|96002|(530) 221-7621|http://beaconmbc.com
 w707998234|Gospel Church|40.1745|-122.2387|||Red Bluff|CA
-w707998241|Church of the Nazarene|40.1758|-122.2438|nazarene||Red Bluff|CA
-w762564639|Iglesia Nueva Vida|40.1368|-122.2097|||Red Bluff|CA||||||es
+w707998241|Church of the Nazarene|40.1758|-122.2438|nazarene|900 Johnson St|Red Bluff|CA|96080|(530) 527-3361|https://www.rbnazarene.com/
+w762564639|Iglesia Nueva Vida|40.1368|-122.2097||11841 State Hwy 99w|Red Bluff|CA|96080|(530) 330-0575||||es
 w766832942|High Point Assembly|40.1603|-122.2337|pentecostal|625 Luther Road|Red Bluff|CA|96080|(530) 527-0445|https://www.highpointassembly.org/
-w766840636|First Southern Baptist|40.1568|-122.2328|baptist||Red Bluff|CA|||https://www.southernbaptistchurchredbluff.com/
+w766840636|First Southern Baptist|40.1568|-122.2328|baptist|585 Kimball Rd|Red Bluff|CA|96080|(530) 527-5083|https://www.southernbaptistchurchredbluff.com/
 w772092242|Iglesia De Christo Emmanuel|40.6318|-122.4046|||Redding|CA||||||es
-w773820991|St. George Greek Orthodox Church|40.5825|-122.3919|orthodox|1509 Yuba Street|Redding|CA|96001||https://www.stgeorgeredding.com/||w
+w773820991|St. George Greek Orthodox Church|40.5825|-122.3919|orthodox|1509 Yuba Street|Redding|CA|96001|(530) 241-1575|https://www.stgeorgeredding.com/||w
 w775218582|Saint Joseph Catholic Church|40.5760|-122.4043|catholic|2040 Walnut Avenue|Redding|CA|96001|(530) 243-3463|https://www.stjosephredding.org/
 w775221702|Berean Bible Church|40.5825|-122.3869|nondenom|1725 East Street|Redding|CA|96001
 w776163895|CrossPointe Community Church|40.5643|-122.3160|nondenom|2960 Hartnell Avenue|Redding|CA|96002||https://cpccredding.org/
 w776168153|Our Lady of Mercy Catholic Church|40.5697|-122.3261|catholic|2600 Shasta View Drive|Redding|CA|96002|(530) 222-3424|https://www.olmredding.net/
 w777266779|All Saints' Episcopal Church|40.5975|-122.4011|episcopal|2150 Benton Drive|Redding|CA|96093|(530) 243-1000|https://www.episcopalchurchredding.org/
-w896439867|Millville Community Baptist Church|40.5403|-122.1785|baptist||Millville|CA|96062|(530) 547-3860|https://millvillecommbaptistchurch.com/
+w896439867|Millville Community Baptist Church|40.5403|-122.1785|baptist|23625 Millville Way|Millville|CA|96062|(530) 547-3860|https://millvillecommbaptistchurch.com/
 w990587220|Sacred Heart Catholic Church|40.4634|-122.2887|catholic|3141 Saint Stephens Drive|Anderson|CA|96007|(530) 365-8573|https://www.sacredheartparish.com/

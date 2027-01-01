@@ -1,18 +1,18 @@
-n1068752838|United Methodist Church|39.6895|-96.7491|methodist||Waterville|KS
-n1068752839|St. Mark's Lutheran Church|39.6939|-96.7497|lutheran||Waterville|KS
-n1103338027|Mt. Calvary|39.8474|-96.6363|lutheran||Marysville|KS
+n1068752838|United Methodist Church|39.6895|-96.7491|methodist|103 E Main St|Waterville|KS|66548|(785) 363-2467|http://www.umc.org
+n1068752839|St. Mark's Lutheran Church|39.6939|-96.7497|lutheran|204 N Nebraska Ave St|Waterville|KS|66548|(785) 363-2182
+n1103338027|Mt. Calvary|39.8474|-96.6363|lutheran|1710 Jenkins St|Marysville|KS|66508|(785) 562-2046|https://mtcsecretary.wixsite.com/mtcalvarymville
 n12208410701|Calvary Baptist Church|39.0303|-96.8355|baptist|405 West 8th Street|Junction City|KS|66441|(785) 238-5290|https://calvarybaptistjc.org|Su 10:00-12:00, 18:00-19:00; We 19:00-20:00
-n12208469301|Harvest Baptist Church|39.1762|-96.6026|baptist||Manhattan|KS|66502|||Su 09:00-12:00
+n12208469301|Harvest Baptist Church|39.1762|-96.6026|baptist|2615 Farm Bureau Rd|Manhattan|KS|66502|(785) 539-8174|https://harvestbaptistchurchmhk.org/|Su 09:00-12:00
 n1300332334|The Salvation Army Worship Center|39.1795|-96.5607|salvation|308 Poyntz Avenue|Manhattan|KS|66502
-n13783074308|Northridge Sabetha Church|39.8352|-96.0739|||Seneca|KS
+n13783074308|Northridge Sabetha Church|39.8352|-96.0739||1401 Community Dr|Seneca|KS|66538|(785) 284-3060|http://www.northridgenetwork.org/
 n2169330741|Ogden Friendship House of Hope|39.1161|-96.7096|methodist||Ogden|KS
-n2169578108|First Baptist Church|39.0291|-96.8317|baptist||Junction City|KS
-n2169711987|Pentecostal Church|39.0270|-96.8331|pentecostal||Junction City|KS
+n2169578108|First Baptist Church|39.0291|-96.8317|baptist|624 N Jefferson St|Junction City|KS|66441|(785) 238-3016|https://www.fbcjcks1.org/
+n2169711987|Pentecostal Church|39.0270|-96.8331|pentecostal|239 W 5th St|Junction City|KS|66441|(785) 238-1595|https://www.mygrace.life
 n2209421886|Korean Eunkang Church|39.1132|-96.7075|presbyterian|227 Eleventh Street|Ogden|KS|66517|||||ko
 n2612250792|Westmoreland United Methodist Church|39.3928|-96.4150|methodist|109 Main Street|Westmoreland|KS|66549||https://www.westyumc.org/
-n2917836247|Immanuel Lutheran Church|39.9335|-96.7687|lutheran|570 3rd Road|Bremen|KS|66412||https://immanuelbremen.org/|Su 10:15
+n2917836247|Immanuel Lutheran Church|39.9335|-96.7687|lutheran|570 3rd Road|Bremen|KS|66412|(785) 337-2472|https://immanuelbremen.org/|Su 10:15
 n358626277|Richland Center Church|39.9581|-96.4078|||Summerfield|KS
-n358626336|Friedens Church|39.9931|-96.0528|||Du Bois|KS
+n358626336|Friedens Church|39.9931|-96.0528|ucc|3045 State Highway 63|Du Bois|KS|66408|(785) 858-4433|https://friedenschurch.wixsite.com/friedens/visit_us
 n358626516|Trinity Church|39.7986|-96.7892|||Marysville|KS
 n358626551|Mission Covenant Church|39.7994|-96.3150|||Axtell|KS
 n358626553|Salem Church|39.7989|-96.3356|||Beattie|KS
@@ -22,116 +22,236 @@ n358629974|Bethany Church|39.2708|-96.9797|||Bala|KS
 n358630045|Mount Olive Church|39.3694|-96.0167|||Emmett|KS
 n358630123|Hillside Church|39.2222|-96.9117|||Milford|KS
 n358640441|Wesleyan Church|39.0142|-96.8356|methodist||Junction City|KS
-n3838527702|Saint Gregory the Great Catholic Church|39.8424|-96.6414|catholic||Marysville|KS
+n3838527702|Saint Gregory the Great Catholic Church|39.8424|-96.6414|catholic|207 N 14th St|Marysville|KS|66508|(785) 562-3302|http://www.stgregorychurch.org/
 n9740633961|Manhattan Reformed Presbyterian Church|39.1819|-96.5623|reformed|301 North 4th Street|Manhattan|KS|66502|(785) 789-4310|https://manhattanreformed.org/|Su 09:45
-n9908547866|Assumption Chapel|39.1920|-96.0607|||Saint Marys|KS
-r2377936|First Christian Church|39.0094|-96.8556|disciples||Junction City|KS
+n9908547866|Assumption Chapel|39.1920|-96.0607|catholic|200 E Mission St|Saint Marys|KS|66536
+o103500676447582|Faith Tabernacle Apostolic Church|39.0178|-96.8483|pentecostal|1010 Burke Dr|Junction City|KS|66441|(785) 238-2988|http://www.faith-tabernacle-jc.com
+o108720037682830|Louisville Community Church|39.2515|-96.3083|nondenom|602 Buchanan St|Louisville|KS|66547|(785) 410-4324
+o110060333424717|Community Outreach Ministries|39.0249|-96.8288||117 E 3rd St|Junction City|KS|66441|(785) 341-6025|http://tallen033198.wix.com/communityoutreach
+o110079541291195|Zion United Church of Christ|39.0189|-96.8636|ucc|1811 McFarland Rd|Junction City|KS|66441|(785) 238-5732|http://www.zionuccjc.org/
+o111400530896158|St Malachy's Church|39.8606|-96.4220|catholic|1008 Main St|Beattie|KS|66406|(785) 353-2492|https://www.stgregorychurch.org/st-malachy-s
+o11304775834991|First Presbyterian Church|39.7064|-96.4189|presbyterian|508 N Kansas Ave|Frankfort|KS|66427|(785) 292-9147|http://firstpresbyterianfrankfort.org
+o116812101184397|Flint Hills Cowboy Church|39.2671|-96.4731||9237 Buffalo Run Rd|Westmoreland|KS|66549|(785) 844-0859
+o118649350400098|Calvary Chapel Manhattan|39.1566|-96.6341|nondenom|4060 Fort Riley Blvd|Manhattan|KS|66502|(785) 537-0090|http://www.calvarychapel.com/
+o126923084343197|Beattie United Methodist Church|39.8622|-96.4182|methodist|412 Whiting St|Beattie|KS|66406|(785) 353-2373|http://umc.org
+o127226152995414|New Life Christianity|39.1666|-96.6043||709 Canyon Dr|Manhattan|KS|66502|(785) 473-1237
+o127677587643868|Temple of Peace Christian Center|39.1829|-96.5886||330 Sunset Ave|Manhattan|KS|66502|(785) 473-7009
+o129495115392569|Church of God In Christ|39.0358|-96.8405|pentecostal|638 W 13th St|Junction City|KS|66441|(785) 238-4932
+o131082674291841|Korean United Methodist Church|39.0327|-96.8272|methodist|1003 N Franklin St|Junction City|KS|66441|(785) 762-4344||||ko
+o141613072502807|The Pentecostals of Manhattan|39.1700|-96.5974|pentecostal|530 Richards Dr|Manhattan|KS|66502|(316) 755-8767|http://Www.pomchurch.life/
+o142221569267730|New Hope Church|39.1883|-96.6106||1125 Garden Way Ste 110|Manhattan|KS|66502|(785) 537-2389|http://newhopeks.org/
+o144575715852474|Second Missionary Baptist Church|39.0324|-96.8413|baptist|701 W 10th St|Junction City|KS|66441|(785) 238-7434|http://www.2mbjc.com/
+o152107620836938|Redeemed Christian Church of God - Divine Glory Center|39.1899|-96.6050|pentecostal|2601 Anderson Ave #101|Manhattan|KS|66502|(201) 920-5273|http://www.rccgdgc.org/
+o153354023986063|Alma United Methodist Church|39.0161|-96.2897|methodist|627 Missouri Ave|Alma|KS|66401|(785) 379-6336|https://www.almaumcks.org/
+o156303169751649|Manhattan Presbyterian Church - PCA|39.1797|-96.5648|presbyterian|530 Poyntz Ave|Manhattan|KS|66502|(785) 274-9098|http://manhattanpres.com/
+o160817950337287|Agape Family Church|39.1752|-96.5605||Hilton Garden Inn|Manhattan|KS|66502|(785) 539-3570|http://www.agapefamily.org/
+o16111186425895|Morris Hill Chapel|39.0944|-96.8038||5313 Leonard Ave|Fort Riley|KS|66442
+o163144424164814|Belvue United Methodist Church|39.2180|-96.1766|methodist|502 Anderson Ave|Belvue|KS|66407|(785) 456-9228|http://umc.org/
+o167009960394979|Peace United Church of Christ|39.0142|-96.2868|ucc|401 Grand Ave|Alma|KS|66401|(785) 765-3818|http://www.peaceuccalma.org/
+o167029620787105|Kapaun Chapel|39.1074|-96.8165||7086 Normandy Dr|Fort Riley|KS|66442||https://www.riley.army.mil/News/...7086-kapaun-chapel-spiritual-fitness-center
+o168152695380635|Ogden Friendship House UMC|39.1171|-96.7091|methodist|106 N Elm St|Ogden|KS|66517|(785) 539-1791|http://umc.org/
+o169392006114157|Church of Our Saviour United|39.0414|-96.8596||1735 Thompson Dr|Junction City|KS|66441|(785) 762-5590
+o171107232727962|St. Francis Xavier Catholic Church|39.0249|-96.8297|catholic|218 N Washington St|Junction City|KS|66441|(785) 238-2998|http://www.saintxparish.org/
+o173407696088622|Annunciation Catholic Church|39.7053|-96.4153|catholic|213 E 5th St|Frankfort|KS|66427|(785) 292-4462|http://annunciationfrankfort.org
+o176060168217796|New Church of the Living God|39.0149|-96.8527||1315 W Ash St|Junction City|KS|66441|(785) 238-3955|http://www.ncotlg.org/
+o176242211431173|Vineyard Community Church|39.8435|-96.6083|nondenom|1164 Pony Express Hwy|Marysville|KS|66508|(785) 562-2001
+o178727274689727|The Village Organic Church Network|39.1914|-96.6071||1125 Westport Dr|Manhattan|KS|66502|(785) 341-2136|https://www.thevillageocn.com
+o181391844591053|New Hope Evangelical Presbyterian Church|39.6841|-96.6557|presbyterian|302 E 4th St|Blue Rapids|KS|66411|(785) 363-7088|http://www.newhopebluerapids.com/
+o192100769591977|St Vincent De Paul Catholic Church|39.4898|-96.1660|catholic|308 E 3rd St|Onaga|KS|66521|(785) 889-4896|http://threecatholicparish.com/
+o19389947387349|JC Naz|39.0102|-96.8321||1025 S Washington St|Junction City|KS|66441
+o194341747747975|Iglesia Hispana Maranata|39.0328|-96.8317||1012 N Jefferson St|Junction City|KS|66441|(785) 375-1833||||es
+o195436329568959|Manhattan Free Methodist Church|39.1792|-96.5764|methodist|1231 Poyntz Ave|Manhattan|KS|66502|(785) 776-4029|https://manhattanfreemethodistchurch.org/
+o196424444761918|Paxico/McFarland United Methodist Church|39.0682|-96.1690|methodist|305 Newbury Ave|Paxico|KS|66526|(785) 379-6336|https://tinyurl.com/PaxicoUMC
+o196573214820755|Old Stone Church|39.0795|-96.0429||15189 Old Stone Church Rd|Maple Hill|KS|66507
+o196733447429203|New Testament Christian Church|39.0354|-96.8330||233 W 13th St|Junction City|KS|66441|(785) 762-6037|https://www.myntcc.org/junctioncityks
+o198962159646149|Trinity Lutheran Church|39.0667|-96.1661|lutheran|322 Main St|Paxico|KS|66526|(785) 765-3755|http://www.tlcmcfarland.com/default.asp
+o199047328920587|St Pauls Lutheran Church Lcms|39.5262|-96.2215|lutheran|21185 Duluth Rd|Onaga|KS|66521|(785) 889-4481|http://www.stpaullutheranchurch-school.com
+o200924087100050|St. Mary's Catholic Church|39.8857|-96.0987|catholic|Main St|Seneca|KS|66538|(785) 336-3174|http://stmstb.org/
+o205187786275556|Marysville Berean Church|39.8484|-96.6311||2221 North St|Marysville|KS|66508|(785) 629-8000
+o209049579281463|St. Bede Parish, Kelly, Kansas|39.7393|-96.0019||7344 Drought St|Seneca|KS|66538|(785) 336-3189|https://threecatholicparish.com/
+o209443533164020|St. Monica and St. Elizabeth Church|39.6758|-96.6549|catholic|1007 East Ave|Blue Rapids|KS|66411|(785) 363-7911
+o209731858732620|Countryside Church|39.3143|-96.9818||2189 Broughton Rd|Clay Center|KS|67432|(785) 485-2214
+o214838938602448|Zeandale Community Church|39.1949|-96.6017|nondenom|2610 Claflin Rd|Manhattan|KS|66502|(785) 539-1458|http://www.zeandalecc.org/
+o215035162064408|Church of Christ JCKS|39.0474|-96.8159|churchofchrist|540 Grant Ave|Junction City|KS|66441|(785) 492-2041|http://churchofchristjcks.org/
+o218440694768971|Remnant Nation|39.1780|-96.5632||1641 Anderson Ave|Manhattan|KS|66502|(785) 226-5909|http://www.remnantmhk.com/
+o218887404117026|New Hope Baptist Church|39.8408|-96.0926|baptist|882 US Highway 36|Seneca|KS|66538|(785) 336-6251|http://newhopebaptistseneca.squarespace.com/bad-company-corrupts-good-morals
+o219051065772220|United Methodist Church|39.8706|-96.2574|methodist|505 Prairie St|Axtell|KS|66403|(785) 736-2769|http://www.umc.org/
+o225622512088357|Life Connection Baptist Church|39.1232|-96.6985|baptist|2845 Greenwood Dr #9690|Manhattan|KS|66503|(785) 370-5578|https://www.sbc.net/
+o226007517274799|The Well|39.1786|-96.5617||121 S 4th St|Manhattan|KS|66502|(785) 236-9874|http://www.thewellwc.church
+o227711776982884|Memorial Presbyterian Church|39.8424|-96.6455|presbyterian|200 N 10th St|Marysville|KS|66508|(785) 292-9147|http://www.oregontrailmin.org/
+o23124974053827|Evangelical United Church of Christ|39.8406|-96.6459|ucc|205 S 10th St|Marysville|KS|66508|(785) 562-2947|http://www.euccmarysville.com/
+o231470799574680|Winifred Baptist Church|39.7702|-96.4822|baptist|110 W 2nd Ave|Frankfort|KS|66427|(785) 799-3340|http://www.winifredbaptist.com/
+o231553914673345|St Michael's Catholic Church|39.8748|-96.2563|catholic|504 6th St|Axtell|KS|66403|(785) 736-2220|http://stmichaels-school.org
+o232228789868095|Crossroads Baptist Church|39.3029|-96.8306|baptist|424 N Main St|Riley|KS|66531|(785) 293-2370|http://cbcriley.com/
+o236911069064809|Westside Tabernacle|39.0528|-96.8113||908 Grant Ave|Junction City|KS|66441|(785) 375-6046|https://westsidetabernacle.org/
+o237905498156855|The Church of Pentecost USA Inc.|39.0329|-96.8292|pentecostal|1015 N Washington St|Junction City|KS|66441|(202) 855-2025
+o238205288119223|Flint Hills Church|39.0290|-96.8352||337 W 7th St|Junction City|KS|66441|(785) 762-3292|http://www.flinthillschurch.org
+o238227119541947|Marysville Methodist Church|39.8492|-96.6395|methodist|1500 North St|Marysville|KS|66508|(785) 562-2621|http://www.umc.org
+o240511484992980|Corning Trinity United Methodist|39.6561|-96.0324|methodist|Pacific St|Corning|KS|66417|(785) 857-3967
+o241478565674137|Ogden Bible Church|39.1150|-96.7073|nondenom|302 S Elm St|Ogden|KS|66517|(785) 410-1990
+o241523991669245|Saints Peter and Paul Catholic Church|39.8379|-96.0621|catholic|411 Pioneer St|Seneca|KS|66538|(785) 336-2128|http://www.saintspeterandpaul-seneca.com/
+o245097746639292|Manhattan Friends Meeting|39.1898|-96.5761|quaker|1221 Thurston St|Manhattan|KS|66502|(785) 539-2046
+o246590249804103|Frankfort United Methodist Church|39.7050|-96.4190|methodist|410 N Kansas Ave|Frankfort|KS|66427|(785) 292-4838
+o24832086524039|Acies|39.1921|-96.0598|catholic|200 E Mission St|St Marys|KS|66536|(785) 437-2471|http://www.sspxacies.org/
+o249354118143338|Junction City Seventh-day Adventist Church|39.0323|-96.8370|adventist|439 W 10th St|Junction City|KS|66441|(785) 238-2562|https://www.adventistdirectory.org
+o252917486088786|Christ the Redeemer Church|39.1692|-96.6477||610 S Scenic Dr|Manhattan|KS|66503|(785) 537-4741|http://ctrchurch-mhk.org/
+o253125534325598|Laclede Baptist Church|39.3471|-96.2215|baptist|11920 Onaga Rd|Wamego|KS|66547
+o253296113235265|Great Rock Church of God of Prophecy|39.6928|-96.7479|pentecostal|136 E Commercial St|Waterville|KS|66548|(785) 406-0157|http://COGOP.org/
+o254626665574464|Manhattan Community of Christ|39.1875|-96.5619||401 Vattier St|Manhattan|KS|66502|(808) 457-9525|http://www.cofchrist.org/
+o25485282399940|The Forge House Church|39.1865|-96.5959||701 Elling Dr|Manhattan|KS|66502||http://www.theforgemhk.com/
+o256879682423920|United Methodist Church|39.6846|-96.6604|methodist|105 W 4th St|Blue Rapids|KS|66411|(785) 363-7669|http://www.umc.org
+o256898062841366|Living Word International Ministries|39.0110|-96.8614||1704 St Marys Rd|Junction City|KS|66441|(785) 238-6128|http://www.lwim.org
+o257351902288496|Presby Place|39.1813|-96.5689||801 Leavenworth St|Manhattan|KS|66502|(785) 537-0518|http://www.firstpresmanhattan.com/
+o260971967965651|Victory Baptist Church|39.8478|-96.6346|baptist|714 N 19th St|Marysville|KS|66508|(785) 562-3440|http://victoryinmarysville.org/
+o261967213900134|Mosaic Church|39.1785|-96.5615||121 S. 4th St.|Manhattan|KS|66502|(785) 422-6920|https://mosaicmhk.com
+o262385582452140|Junction Full Gospel Church|39.0352|-96.8275|pentecostal|1219 N Franklin St|Junction City|KS|66441|(785) 762-3031|http://www.fmcusa.org
+o264864040157818|Junction City Baptist Church|39.0197|-96.8239|baptist|310 Hammons Dr|Junction City|KS|66441|(785) 223-2565|http://www.junctioncitybaptist.org/
+o264865790312740|Centralia Community Church|39.7250|-96.1310|nondenom|418 Main St|Centralia|KS|66415
+o265514792927354|Korean Church of Manhattan|39.1845|-96.5948||511 Westview Dr|Manhattan|KS|66502|(732) 832-1064|http://www.holyhouse.org/kcmanhattan|||ko
+o268263751450485|Church of Deliverance|39.0384|-96.8316|pentecostal|1516 N Jefferson St|Junction City|KS|66441|(785) 238-4787|https://church-of-deliverance-ks.hub.biz/
+o274027736069933|Maple Hill Community Congregational Church|39.0849|-96.0257|ucc|104 4th St|Maple Hill|KS|66507|(785) 256-4277
+o274616102159731|Ward Chapel AME Church|39.0402|-96.8313|methodist|1711 N Jefferson St|Junction City|KS|66441|(785) 238-4528|http://www.wardchapelamechurch.com
+o278883467769542|Christian Disciples Fellowship Church|39.1817|-96.5623||301 N 4th St|Manhattan|KS|66502|(785) 587-8507
+o279018930607313|Zion Lutheran Parish Hall|39.8861|-96.8732|lutheran|S|Hanover|KS|66945|(785) 337-2651|http://www.zionstmarks.org
+o29322211723280|St John's Church|39.8926|-96.8729||114 S Church St|Hanover|KS|66945|(785) 337-2289|http://www.stjohnshanover.com
+o32947697401470|Bethel AME Church|39.1751|-96.5621|methodist|401 Yuma St|Manhattan|KS|66502|(785) 539-5897|http://www.bethelmanhattan.homestead.com
+o34284180152304|First Christian Church|39.8430|-96.6471|disciples|209 N 9th St|Marysville|KS|66508|(785) 562-3382|https://disciples.org
+o35362589315741|Lighthouse Fellowship Church of God|39.0296|-96.8391|pentecostal|702 N Webster St|Junction City|KS|66441|(785) 238-4696
+o40341207169477|Junction City Church of Christ|39.0344|-96.8331|churchofchrist|1125 N Adams St|Junction City|KS|66441|(785) 307-7559|https://go.thryv.com/site/churchofchrist
+o40461179105803|Sacred Heart Church Basement|39.8445|-96.1862|catholic|357 3rd St|Baileyville|KS|66404|(785) 336-3338|http://www.shbaileyville.com/
+o40596394717104|Main Post Chapel|39.0668|-96.7849||6 Barry Ave|Fort Riley|KS|66442|(785) 239-6597|https://www.riley.army.mil/News/Fact-Sheets/Article/478404/st-marys-chapel
+o40776415571447|National Church Residence|39.1765|-96.5627||420 Colorado St|Manhattan|KS|66502
+o41505279865895|Fellowship Baptist Church|39.4905|-96.1659|baptist|313 E 4th St|Onaga|KS|66521|(785) 889-4840|http://www.fbconaga.org/
+o45636265659874|Crestview Christian Church|39.2458|-96.5976||4761 Tuttle Creek Blvd|Manhattan|KS|66502|(785) 776-3798|http://www.crestviewchristian.org
+o48342646446302|St Gregorys Church|39.8401|-96.6404||208 S 14th St|Marysville|KS|66508|(785) 562-2989|https://www.stgregorychurch.org
+o5049854191011|IDDP MI Iglesia Casa de Restauracion|39.0470|-96.8163||448 Grant Ave|Junction City|KS|66441|(787) 356-4205|http://www.casaderestauracionjc.com/|||es
+o52654514858496|Milford Church|39.1755|-96.9134||101 Barry St|Milford|KS|66514|(785) 463-5403|http://www.firstccmnh.org/
+o57738957767463|St. Patrick's Catholic Church|39.1179|-96.7122|catholic|303 16th St|Ogden|KS|66517|(785) 565-5090|https://sevendolors.com/
+o66624516819040|Manhattan Church of Christ|39.1970|-96.6025|churchofchrist|2510 Dickens Ave|Manhattan|KS|66502|(785) 539-6581|https://youtube.com/@manhattanchurchofchrist1866
+o66662918911388|Ogden Bible Church|39.0358|-96.8273|nondenom|204 E 13th St|Junction City|KS|66441|(785) 776-3278
+o67285938949405|Pilgrim Baptist Church|39.1751|-96.5699|baptist|831 Yuma St|Manhattan|KS|66502|(785) 776-1098|http://pilgrimbaptistchurch.com
+o7470200826459|St John Lutheran Church|39.0115|-96.2922|lutheran|218 W 2nd St|Alma|KS|66401|(785) 765-3632|http://stjohnalma.org/
+o76718031901411|New Hope Lutheran Church|39.4896|-96.1717|lutheran|219 Lucien St|Onaga|KS|66521|(785) 889-4175|http://www.newhopelutheran.com/
+o7674272397079|Immanuel Faith Comm Church|39.1736|-96.2231||25043 Wells Creek Rd|Belvue|KS|66407|(785) 456-9739|http://www.wellscreekchurch.org/
+o80324896806547|New Hope Church|39.8409|-96.6126||1137 Pony Express Hwy|Marysville|KS|66508|(785) 562-3088|http://mynewhope.life/
+o81238471737742|Church of Christ|39.8406|-96.6393|churchofchrist|200 S 15th St|Marysville|KS|66508|(785) 562-3157|http://www.churches-of-christ.net
+o81284990101205|First Baptist Church|39.8415|-96.6384|baptist|1600 Center St|Marysville|KS|66508|(785) 562-2176|http://www.abc-usa.org
+o81720421262884|Lutheran Campus Ministry|39.1945|-96.5861|lutheran|1810 Todd Rd|Manhattan|KS|66502|(785) 539-4451|http://www.ksulcm.org/
+o82874045722699|Christ the Redeemer Church|39.1958|-96.5034||9050 US-24|Manhattan|KS|66502|(785) 256-0240|http://ctrchurch-mhk.org/
+o84265437355341|The Church Of Swole|39.1811|-96.5670||215 N Juliette Ave|Manhattan|KS|66502|(785) 317-6791|https://untappd.com/v/the-church-of-swole/1528536
+o87491642870817|Seneca United Methodist Church|39.8341|-96.0656|methodist|706 Main St|Seneca|KS|66538|(785) 336-2940|http://umc.org/
+o89062162072282|First Baptist Church|39.6802|-96.6579|baptist|701 Lincoln St|Blue Rapids|KS|66411|(785) 363-7547|http://www.abc-usa.org
+o9189919243690|Bluemont Church|39.1934|-96.5905||2000 Claflin Rd|Manhattan|KS|66502|(785) 706-1766|http://www.bluemont.church/
+o93869093269207|Outdoor Chapel|39.0661|-96.7935|||Fort Riley|KS|66442
+o9445152834104|Walsburg Lutheran Church|39.3924|-96.8125|lutheran|12351 Union Rd|Leonardville|KS|66449|(785) 293-5367|https://walsburglutheranchurch.org/
+o98186542287547|St Columbkille Church|39.4999|-96.4046|catholic|13305 KS-16|Westmoreland|KS|66549|(785) 396-4539
+r2377936|First Christian Church|39.0094|-96.8556|disciples|1429 St Marys Rd|Junction City|KS|66441|(785) 238-4253|http://www.fccjcks.com/
 w1008746082|St. Mary Magdalene Orthodox Christian Chapel|39.1729|-96.5709|orthodox|913 Riley Lane|Manhattan|KS|66502|(785) 539-3440|http://orthodoxkansas.org/StMaryMagdalene_new.html|Sa 17:00-17:45; Su 10:00-11:45
-w1011879561|United Methodist Church|39.3002|-96.8248|methodist|110 East Ash Street|Riley|KS|66531
+w1011879561|United Methodist Church|39.3002|-96.8248|methodist|110 East Ash Street|Riley|KS|66531|(785) 485-2234|http://www.umc.org
 w1011879579|Riley Presbyterian Church|39.2991|-96.8249|presbyterian|114 North Broadway Street|Riley|KS|66531
-w1012195062|Keats United Methodist Church|39.2244|-96.7092|methodist|3193 Keats Avenue|Manhattan|KS|66503
+w1012195062|Keats United Methodist Church|39.2244|-96.7092|methodist|3193 Keats Avenue|Manhattan|KS|66503|(785) 539-0182|http://umc.org
 w1012538542|Faith Church|39.0249|-96.8499|||Junction City|KS
 w1026524437|Leonardville United Methodist Church|39.3651|-96.8558|methodist|110 Colorado Street|Leonardville|KS|66449|||Su 11:00
 w1052865163|Ebenezer Church|39.3800|-96.9981|||Green|KS
-w1052865168|Saint Peter Church|39.6104|-96.8925|||Barnes|KS
+w1052865168|Saint Peter Church|39.6104|-96.8925|lutheran|2647 3rd Rd|Barnes|KS|66933|(785) 747-2407|https://stpeterlcms.weebly.com/
 w1052865171|Fancy Creek Church|39.5523|-96.8852||21181 Ober Road|Randolph|KS|66554
 w1052865172|Peach Grove Church|39.5376|-96.8107|||Randolph|KS
-w1052865173|Swede Creek Church|39.5366|-96.7181|||Randolph|KS
-w1052866831|Alida Upland Cooperative Parish|39.0746|-96.9727|||Junction City|KS
-w1059695609|Crestview Christian Church|39.2019|-96.5025|nondenom||Green Valley|KS
+w1052865173|Swede Creek Church|39.5366|-96.7181||20363 7600 Rd W|Randolph|KS|66554
+w1052866831|Alida Upland Cooperative Parish|39.0746|-96.9727||2243 3300 Ave|Junction City|KS|66441|(785) 238-8271|https://alidauplandchurch.churchtrac.com/
+w1059695609|Crestview Christian Church|39.2019|-96.5025|nondenom|3940 Excel Rd|Green Valley|KS|66502|(785) 776-3798|http://www.crestviewchristian.org/
 w1069072492|First Presbyterian Church|39.2037|-96.3068|presbyterian|601 Elm Street|Wamego|KS|66547|(785) 456-2556|https://www.firstpresbyterianchurchinwamego.com/|Su 10:15
 w1069099952|Saint Luke's Episcopal Church|39.2049|-96.3047|episcopal|700 Lincoln Avenue|Wamego|KS|66547|(785) 456-9310|https://www.stlukeswamego.org/|Su 09:30
 w1073463449|Wamego Church of God|39.2035|-96.3123|pentecostal|601 Chestnut Street|Wamego|KS|66547|(785) 456-6505|https://wamego-church-of-god.business.site/|Su 11:00; We 19:00
-w1081038225|St. Marys United Methodist Church|39.1962|-96.0713|methodist||Saint Marys|KS
+w1081038225|St. Marys United Methodist Church|39.1962|-96.0713|methodist|211 N 7th St|Saint Marys|KS|66536||https://www.greatplainsumc.org/churchdetail/310022
 w1083622023|Immaculata Roman Catholic Church|39.1993|-96.0625|catholic|701 North 2nd Street|Saint Marys|KS|66536|(785) 437-2471|https://www.anewimmaculata.org/|Su 06:30,08:30,11:00,18:30
 w1099944350|Mount Calvary Lutheran Church|39.2185|-96.3080|lutheran|17535 Say Road|Wamego|KS|66547|(785) 456-2444|https://mtcalvarylutheranchurch.org/|Su 08:00, 10:30; Sa 17:00
 w1104250821|First Baptist Church|39.2036|-96.3187|baptist|1911 Grandview Drive|Wamego|KS|66547|(785) 456-7396|http://www.fbcwamego.org/|Su 10:00
-w1128286784|Alert Covenant Church|39.4378|-96.9102||15820 Green-Randolph Road|Leonardville|KS|66449
-w1157960715|Sacred Heart Catholic Church|39.0850|-96.1745|catholic||Newbury|KS
-w1158069160|New Life Baptist Church|39.2224|-96.3188|baptist|17065 Neff Road|Wamego|KS|66547||https://www.newlifewamego.com/|Su 10:45
-w1166285500|Tru Church|39.2015|-96.4415|methodist|11780 Legacy Place|Saint George|KS|66535||https://tru.church/|Su 10:00
+w1128286784|Alert Covenant Church|39.4378|-96.9102||15820 Green-Randolph Road|Leonardville|KS|66449|(785) 944-3416|http://alertcovenant.church/
+w1157960715|Sacred Heart Catholic Church|39.0850|-96.1745|catholic|22298 Newbury Rd|Newbury|KS|66526|(785) 636-5578|http://www.sacredheartpaxico.com
+w1158069160|New Life Baptist Church|39.2224|-96.3188|baptist|17065 Neff Road|Wamego|KS|66547|(785) 456-7342|https://www.newlifewamego.com/|Su 10:45
+w1166285500|Tru Church|39.2015|-96.4415|methodist|11780 Legacy Place|Saint George|KS|66535|(785) 471-7057|https://tru.church/|Su 10:00
 w1182610016|Saint Josephs Church|39.0516|-96.6412|||Manhattan|KS
-w1205055442|St John Vianney Church|39.0742|-96.0323|catholic|14611 Waterman Crossing Road|Maple Hill|KS|66507
+w1205055442|St John Vianney Church|39.0742|-96.0323|catholic|14611 Waterman Crossing Road|Maple Hill|KS|66507|(785) 256-4727|http://www.fsspmaplehill.com
 w1273247096|Wells Creek Church|39.1737|-96.2231|||Wamego|KS
 w1288592860|Saint Patricks Church|39.6028|-96.1449|||Neuchatel|KS
-w136812199|Westview Community Church|39.1677|-96.6123|methodist|615 Gillespie Drive|Manhattan|KS|66502
+w136812199|Westview Community Church|39.1677|-96.6123|methodist|615 Gillespie Drive|Manhattan|KS|66502|(785) 537-7173|http://www.westviewcommunity.com/
 w1371270560|Holy Cross Catholic Church|39.3044|-96.0570|catholic||Emmett|KS
-w1388147713|Episcopal Church of the Covenant|39.0258|-96.8338|episcopal|314 North Adams Street|Junction City|KS|66441
-w139745257|Seventh Day Adventist Church|39.1848|-96.5652|adventist|600 Laramie Street|Manhattan|KS|66502
-w139745425|Mennonite Meetinghouse|39.1838|-96.5718|mennonite|1000 Fremont Street|Manhattan|KS|66502
+w1388147713|Episcopal Church of the Covenant|39.0258|-96.8338|episcopal|314 North Adams Street|Junction City|KS|66441|(785) 238-2897|http://episcopaljc.com/
+w139745257|Seventh Day Adventist Church|39.1848|-96.5652|adventist|600 Laramie Street|Manhattan|KS|66502|(785) 776-5533|https://www.adventistdirectory.org/viewentity.aspx
+w139745425|Mennonite Meetinghouse|39.1838|-96.5718|mennonite|1000 Fremont Street|Manhattan|KS|66502|(785) 539-4079|http://www.manhattanmennonitechurch.org/
 w1427224081|Westmoreland Christian Church|39.3943|-96.4134||304 Armer Street|Westmoreland|KS|66549
 w1489589032|St.Bedes Catholic Church|39.7393|-96.0017|catholic||Seneca|KS
 w1491866329|Saint Mark's Episcopal Church|39.6815|-96.6575|episcopal|600 Lincoln Street|Blue Rapids|KS|66411
-w1491968619|Saint Paul's Episcopal Church|39.8438|-96.6459|episcopal|309 North 10th Street|Marysville|KS|66508
-w162600932|Rock Hills Church|39.1782|-96.6047||2610 South Seth Child Road|Manhattan|KS|66502|||Su 09:00, 10:30, 12:00
-w164393317|First Southern Baptist Church|39.0303|-96.8533|baptist||Junction City|KS
-w173997915|United Methodist Church|39.1974|-96.5990|methodist|1609 College Avenue|Manhattan|KS|66502
-w178114983|Highland Baptist Church|39.0095|-96.8542|baptist|1407 Saint Mary's Road|Junction City|KS|66441
-w202173310|First Presbyterian Church|39.0269|-96.8304|presbyterian||Junction City|KS
-w202173319|Junction City First Unided Methodist Church|39.0307|-96.8318|methodist||Junction City|KS
-w204200945|Olsburg Lutheran Church|39.4287|-96.6159|lutheran||Olsburg|KS
-w206618217|St Marys Bible Baptist Church|39.1972|-96.0695|baptist||Saint Marys|KS
+w1491968619|Saint Paul's Episcopal Church|39.8438|-96.6459|episcopal|309 North 10th Street|Marysville|KS|66508|(785) 562-5182
+w162600932|Rock Hills Church|39.1782|-96.6047||2610 South Seth Child Road|Manhattan|KS|66502|(785) 775-0012|https://myrockhillschurch.com/|Su 09:00, 10:30, 12:00
+w164393317|First Southern Baptist Church|39.0303|-96.8533|baptist|1220 W 8th St|Junction City|KS|66441|(785) 762-4404|https://www.sbc.net
+w173997915|United Methodist Church|39.1974|-96.5990|methodist|1609 College Avenue|Manhattan|KS|66502|(785) 539-4191|https://caumc.church/
+w178114983|Highland Baptist Church|39.0095|-96.8542|baptist|1407 Saint Mary's Road|Junction City|KS|66441|(785) 762-2686|http://www.highlandjcks.org/
+w202173310|First Presbyterian Church|39.0269|-96.8304|presbyterian|113 W 5th St|Junction City|KS|66441|(785) 238-1191|https://www.fpcjc.com/
+w202173319|Junction City First Unided Methodist Church|39.0307|-96.8318|methodist|804 N Jefferson St|Junction City|KS|66441|(785) 238-2156|http://www.jc1stumc.com/
+w204200945|Olsburg Lutheran Church|39.4287|-96.6159|lutheran|104 N First St|Olsburg|KS|66520|(785) 468-3500|http://olsburglutheran.org/
+w206618217|St Marys Bible Baptist Church|39.1972|-96.0695|baptist|601 W Durink St|Saint Marys|KS|66536|(785) 771-2382|https://www.bbccoffeyville.com
 w209115751|Immaculate Conception Catholic Church|39.1918|-96.0660|catholic|208 West Bertrand Avenue|Saint Marys|KS|66536|(785) 437-2408|https://www.immaculateconceptionstmarys.com/|Su 10:30; Tu 08:00; Th 18:30; Fr 06:15; Sa 17:00; Sep-May Fr[1] 12:15
 w222943933|Unity Church of Manhattan|39.1906|-96.5861||1021 Denison Avenue|Manhattan|KS|66502
-w228333706|Presbyterian Church|39.6807|-96.6617|presbyterian||Blue Rapids|KS
+w228333706|Presbyterian Church|39.6807|-96.6617|presbyterian|609 Genesee St|Blue Rapids|KS|66411|(785) 363-7142|http://unitedpresbyterian.com
 w238103053|Carnahan Creek Church|39.3367|-96.6260|||Manhattan|KS
 w257727792|Olsburg United Methodist Church|39.4294|-96.6147|methodist||Olsburg|KS
 w257727797|Randolph United Methodist Church|39.4322|-96.7612|methodist||Randolph|KS
 w283545398|Zeandale Community Church|39.1606|-96.4263|nondenom|800 Tabor Valley Road|Manhattan|KS|66502
-w284485074|Saint Joseph|39.2946|-96.4401|catholic||Manhattan|KS
+w284485074|Saint Joseph|39.2946|-96.4401|catholic|8965 Flush Rd|Manhattan|KS|66535|(785) 494-8234
 w294118732|Trinity Lutheran Church|39.0536|-96.2389|lutheran|322 Main Street|McFarland|KS|66501
 w331957422|Trinity Baptist Church|39.2111|-96.3275|baptist|16655 West Highway 24|Wamego|KS|66547|(785) 456-8513|https://www.trinitybaptist-wamego.org/
-w362490382|Grace Baptist Church|39.1960|-96.6095|baptist|2901 Dickens Avenue|Manhattan|KS|66502||https://www.gracebchurch.org/|Su 08:00,09:20,11:00
-w362490387|University Christian Church Auditorium|39.1937|-96.6088|||Manhattan|KS
+w362490382|Grace Baptist Church|39.1960|-96.6095|baptist|2901 Dickens Avenue|Manhattan|KS|66502|(785) 776-0424|https://www.gracebchurch.org/|Su 08:00,09:20,11:00
+w362490387|University Christian Church Auditorium|39.1937|-96.6088||2800 Claflin Rd|Manhattan|KS|66502|(785) 776-5440|http://www.university.church/
 w362490389|University Christian Church Chapel|39.1936|-96.6080||2800 Claflin Road|Manhattan|KS|66502
 w380350545|Evangelical United Church of God|39.8406|-96.6459|pentecostal||Marysville|KS
-w380533605|Marysville Christian Fellowship|39.8407|-96.6125|||Marysville|KS
-w395022671|Bucks Grove Church|39.4639|-96.0153|||Havensville|KS
-w446200374|Victory Chapel|39.0667|-96.8287||2560 Trooper Drive|Fort Riley|KS|66442
-w489161389|Saint Thomas More Catholic Church|39.2045|-96.6099|catholic|2900 Kimball Avenue|Manhattan|KS|66502||https://stmmanhattan.com/
+w380533605|Marysville Christian Fellowship|39.8407|-96.6125||1137 Pony Express Hwy|Marysville|KS|66508|(785) 562-3088|http://marysvillefellowship.com
+w395022671|Bucks Grove Church|39.4639|-96.0153||836 KS-16|Havensville|KS|66540
+w446200374|Victory Chapel|39.0667|-96.8287||2560 Trooper Drive|Fort Riley|KS|66442|(785) 239-0834|http://victorychapel6.placeweb.site
+w489161389|Saint Thomas More Catholic Church|39.2045|-96.6099|catholic|2900 Kimball Avenue|Manhattan|KS|66502|(785) 776-5151|https://stmmanhattan.com/
 w558963839|Green United Methodist Church|39.4324|-96.9975|methodist||Green|KS
-w560839176|Faith Baptist Church|39.1598|-96.6432|baptist|1001 South Scenic Drive|Manhattan|KS|66503
-w568399856|Christ Lutheran Church|39.2144|-96.5117|lutheran|4592 Green Valley Road|Manhattan|KS|66502
+w560839176|Faith Baptist Church|39.1598|-96.6432|baptist|1001 South Scenic Drive|Manhattan|KS|66503|(785) 539-3363|http://fbcmanhattan.org/
+w568399856|Christ Lutheran Church|39.2144|-96.5117|lutheran|4592 Green Valley Road|Manhattan|KS|66502|(785) 776-2227|http://www.christlutheranmanhattan.org/
 w568895369|Fairview Church|39.3355|-96.8303||12380 Fairview Church Road|Riley|KS|66531
 w569770943|Saint Bernard Catholic Church|39.2185|-96.3050|catholic|17665 Old Post Road|Wamego|KS|66547|(785) 456-7869|https://www.saintbernardwamego.com/|Su 07:00, 10:45; Mo-Fr 08:00; Sa 08:00, 17:00
-w594398284|Legacy Community Church|39.0313|-96.7842|nondenom||Grandview Plaza|KS
+w594398284|Legacy Community Church|39.0313|-96.7842|nondenom|528 E Flint Hills Blvd|Grandview Plaza|KS|66441|(785) 238-1645|http://www.legacychurch.net/
 w599512563|Calvary Tabernacle|39.1557|-96.5395||2740 Pillsbury Drive|Manhattan|KS|66502
-w612147839|First Baptist Church|39.2063|-96.5736|baptist|2121 Bluehills Road|Manhattan|KS|66502
+w612147839|First Baptist Church|39.2063|-96.5736|baptist|2121 Bluehills Road|Manhattan|KS|66502|(785) 539-8691|http://www.fbcmanhattan.com
 w613057097|Prairie View Community Church|39.0525|-96.2381|nondenom|208 Main Street|McFarland|KS|66501
-w613057098|Mill Creek Baptist Church|39.0524|-96.2372|baptist|201 Main Street|McFarland|KS|66501
+w613057098|Mill Creek Baptist Church|39.0524|-96.2372|baptist|201 Main Street|McFarland|KS|66501|(785) 765-2512|http://www.millcreekbaptist.com
 w613460241|Maple Hill Church|39.0795|-96.0429||15189 Old Stone Church Road|Maple Hill|KS|66507
-w617723687|Peace Lutheran Church|39.2043|-96.6014|lutheran|2500 Kimball Avenue|Manhattan|KS|66502
-w620743853|Trinity Presbyterian Church|39.1913|-96.5968|presbyterian|1110 College Avenue|Manhattan|KS|66502
-w622267209|Lighthouse Baptist Church|39.1929|-96.4209|baptist|308 Lincoln Avenue|St. George|KS|66535
-w622267211|St. George United Methodist Church|39.1921|-96.4201|methodist|303 Grant Avenue|St. George|KS|66535
+w617723687|Peace Lutheran Church|39.2043|-96.6014|lutheran|2500 Kimball Avenue|Manhattan|KS|66502|(785) 539-7371|http://www.peacemhk.org/
+w620743853|Trinity Presbyterian Church|39.1913|-96.5968|presbyterian|1110 College Avenue|Manhattan|KS|66502|(785) 539-3921|https://www.pcusa.org
+w622267209|Lighthouse Baptist Church|39.1929|-96.4209|baptist|308 Lincoln Avenue|St. George|KS|66535|(785) 494-2450|http://www.lighthousesbc.org/
+w622267211|St. George United Methodist Church|39.1921|-96.4201|methodist|303 Grant Avenue|St. George|KS|66535|(785) 494-2314|http://www.umc.org
 w624040661|Wamego Family Worship Center|39.2112|-96.3328|pentecostal|16445 Cameron Circle|Wamego|KS|66847|(785) 456-9646|https://wamegofamilyworshipcenter.org/|Su 10:30
 w639167671|St. Luke's|39.1829|-96.5884|lutheran|330 Sunset Avenue|Manhattan|KS|66502
-w63943948|First Lutheran Church|39.1799|-96.5713|lutheran|928 Poyntz Avenue|Manhattan|KS|66502
-w63943960|Seven Dolors Catholic Church|39.1777|-96.5664|catholic||Manhattan|KS
+w63943948|First Lutheran Church|39.1799|-96.5713|lutheran|928 Poyntz Avenue|Manhattan|KS|66502|(785) 537-8532|http://www.flcmhk.org/
+w63943960|Seven Dolors Catholic Church|39.1777|-96.5664|catholic|No Mail here|Manhattan|KS|66502|(785) 565-5000|https://sevendolors.com/parish-life/knights-of-columbus
 w63943965|Methodist Education Center|39.1802|-96.5654|methodist|121 North 6th Street|Manhattan|KS|66502
-w63943970|First Congregational United Church of Christ|39.1798|-96.5671|ucc|700 Poyntz Avenue|Manhattan|KS|66502||https://www.uccmanhattan.org/
-w63943976|Saint Paul's Episcopal Church|39.1789|-96.5656|episcopal|601 Poyntz Avenue|Manhattan|KS|66502
-w63943979|Vintage Faith Church|39.1828|-96.5648||530 Osage Street|Manhattan|KS|66502||https://vintagefaithchurch.cc/
-w63943987|First United Methodist Church|39.1798|-96.5654|methodist|612 Poyntz Avenue|Manhattan|KS|66502
-w63943988|First Presbyterian Church|39.1812|-96.5689|presbyterian|801 Leavenworth Street|Manhattan|KS|66502
+w63943970|First Congregational United Church of Christ|39.1798|-96.5671|ucc|700 Poyntz Avenue|Manhattan|KS|66502|(785) 537-7006|https://www.uccmanhattan.org/
+w63943976|Saint Paul's Episcopal Church|39.1789|-96.5656|episcopal|601 Poyntz Avenue|Manhattan|KS|66502|(785) 776-9427|https://www.stpaulsmanhattan.org/
+w63943979|Vintage Faith Church|39.1828|-96.5648||530 Osage Street|Manhattan|KS|66502|(785) 320-6387|https://vintagefaithchurch.cc/
+w63943987|First United Methodist Church|39.1798|-96.5654|methodist|612 Poyntz Avenue|Manhattan|KS|66502|(785) 776-8821|http://www.fumcmanhattan.com/
+w63943988|First Presbyterian Church|39.1812|-96.5689|presbyterian|801 Leavenworth Street|Manhattan|KS|66502|(785) 537-0518|http://www.firstpresmanhattan.com/
 w63944004|First United Methodist Harris Activity Center|39.1797|-96.5648|methodist|530 Poyntz Avenue|Manhattan|KS|66502
 w651303555|Hope Lutheran Church|39.1946|-96.5124|lutheran|3560 Dempsey Road|Manhattan|KS|66502
-w65596929|Manhattan Church of the Nazarene|39.2028|-96.6131|nazarene|3031 Kimball Avenue|Manhattan|KS|66502||https://www.manhattannaz.org/
+w65596929|Manhattan Church of the Nazarene|39.2028|-96.6131|nazarene|3031 Kimball Avenue|Manhattan|KS|66502|(785) 539-2851|https://www.manhattannaz.org/
 w65596930|First Assembly of God|39.2100|-96.6184|pentecostal|2310 Candlewood Drive|Manhattan|KS|66503
-w65596939|College Heights Baptist|39.1893|-96.5988|baptist||Manhattan|KS|||https://www.collegeheightsbaptist.org/
-w66223085|Faith Evangelical Free Church|39.2287|-96.5829|other|1921 Barnes Road|Manhattan|KS|66502
-w666394586|Sedalia Church|39.2619|-96.6833|||Manhattan|KS
-w67145697|Living Word Church|39.1822|-96.6054||2711 Amherst Avenue|Manhattan|KS|66502
-w677068811|Trinity Lutheran Church|39.9582|-96.8358|lutheran||Hanover|KS
-w677069071|Bethlehem Evangelical Lutheran Church|39.9869|-96.7496|lutheran|401 Arrowhead Road|Bremen|KS|66412
-w76256289|Manhattan Baptist Church|39.2094|-96.5629|baptist|510 Tuttle Street|Manhattan|KS|66502
-w76256290|Blue Valley Memorial United Methodist Church|39.2105|-96.5723|methodist|835 Church Avenue|Manhattan|KS|66502
-w81004255|Vineyard Community Church|39.2092|-96.5568|other|2400 Casement Road|Manhattan|KS|66502
-w81004351|Fellowship Temple|39.2088|-96.5531|pentecostal|201 Knoxberry Drive|Manhattan|KS|66502
+w65596939|College Heights Baptist|39.1893|-96.5988|baptist|2320 Anderson Ave|Manhattan|KS|66502|(785) 537-7744|https://www.collegeheightsbaptist.org/
+w66223085|Faith Evangelical Free Church|39.2287|-96.5829|other|1921 Barnes Road|Manhattan|KS|66502|(785) 776-2086|http://www.faithmanhattan.org
+w666394586|Sedalia Church|39.2619|-96.6833|nondenom|6040 N 52nd St|Manhattan|KS|66503|(785) 537-7847
+w67145697|Living Word Church|39.1822|-96.6054||2711 Amherst Avenue|Manhattan|KS|66502|(785) 776-0940|http://www.livingword-church.org/
+w677068811|Trinity Lutheran Church|39.9582|-96.8358|lutheran|2942 27th Rd|Hanover|KS|66945|(785) 337-2665|http://www.trinitylutheranhanoverks.org/
+w677069071|Bethlehem Evangelical Lutheran Church|39.9869|-96.7496|lutheran|401 Arrowhead Road|Bremen|KS|66412|(785) 767-4241|https://bethlehembremen.org/
+w76256289|Manhattan Baptist Church|39.2094|-96.5629|baptist|510 Tuttle Street|Manhattan|KS|66502|(785) 776-9069|http://www.manhattanbaptistchurch.com/
+w76256290|Blue Valley Memorial United Methodist Church|39.2105|-96.5723|methodist|835 Church Avenue|Manhattan|KS|66502|(785) 320-6084|http://bluevalleyumc.com/
+w81004255|Vineyard Community Church|39.2092|-96.5568|other|2400 Casement Road|Manhattan|KS|66502|(785) 539-0542|http://www.manhattanvineyard.com/
+w81004351|Fellowship Temple|39.2088|-96.5531|pentecostal|201 Knoxberry Drive|Manhattan|KS|66502|(785) 539-5732|http://www.yellowpages.com/manhattan-ks/mip/fellowship-temple-6134071
 w900603049|Beecher Bible and Rifle Church|39.1439|-96.3458|||Wabaunsee|KS
-w914635512|First Christian Church|39.2123|-96.6482|disciples||Manhattan|KS
+w914635512|First Christian Church|39.2123|-96.6482|disciples|3001 Grand Mere Pkwy|Manhattan|KS|66503|(785) 776-8790|http://www.fccmanhattan.org/
 w933715950|Wamego United Methodist Church|39.2039|-96.3046|methodist|600 Lincoln Avenue|Wamego|KS|66547|(785) 456-7495|https://www.wamegoumc.org/|Su 08:30, 11:00
-w953112445|Saint Luke's Lutheran Church|39.1969|-96.6527|lutheran||Manhattan|KS||(785) 539-2604
+w953112445|Saint Luke's Lutheran Church|39.1969|-96.6527|lutheran|4801 Anderson Ave|Manhattan|KS|66503|(785) 539-2604|http://www.stlukesmanhattan.org/
 w98278323|St. Isidore's Catholic Student Center|39.1863|-96.5861|catholic|711 Denison Avenue|Manhattan|KS|66502||https://stisidores.com
 w988064797|Cross Point Community Church|39.2105|-96.3029|nondenom|612 US 24|Wamego|KS|66547|(785) 556-4017|https://crosspointwamego.com/|Su 10:00
-w995062377|Seven Dolors Catholic Parish|39.1770|-96.5682|catholic|731 Pierre Street|Manhattan|KS|66502
+w995062377|Seven Dolors Catholic Parish|39.1770|-96.5682|catholic|731 Pierre Street|Manhattan|KS|66502|(785) 565-5000|https://sevendolors.com

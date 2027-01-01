@@ -1,17 +1,17 @@
 n1025609954|Gardenview Mennonite Church|38.0872|-97.5136|mennonite||Hesston|KS
-n10883019513|Grace Baptist Temple|38.8269|-97.6054|baptist||Salina|KS
-n10901419107|New Community Christian Church|38.8121|-97.5997|||Salina|KS
-n10904626719|Salina Bible Church|38.8050|-97.6043|nondenom||Salina|KS
-n1278551993|West Zion Mennonite Church|38.2026|-97.5137|mennonite||Moundridge|KS
-n13898698518|Our Lady of Guadalupe Catholic Church|38.0202|-97.9341|catholic|612 South Maple Street|South Hutchinson|KS|||https://olghutch.com/
-n13904717503|Saltcity Cowboy Church|38.0382|-97.9392||810 North Main Street|Hutchinson|KS
-n14026718859|Crosspoint Church|38.0872|-97.9022||1410 East 30th Avenue|Hutchinson|KS|||https://crosspointchurch.com/locations/Hutchinson?id=1
+n10883019513|Grace Baptist Temple|38.8269|-97.6054|baptist|400 E Crawford St|Salina|KS|67401|(785) 823-8134|http://www.gracebaptisttemple.homestead.com
+n10901419107|New Community Christian Church|38.8121|-97.5997||530 E Cloud St|Salina|KS|67401|(785) 823-2214|http://www.newcommunitycc.org/
+n10904626719|Salina Bible Church|38.8050|-97.6043|nondenom|2100 Quincy St|Salina|KS|67401|(785) 823-9138|http://faithsalina.com/
+n1278551993|West Zion Mennonite Church|38.2026|-97.5137|mennonite|101 S Washington Ave|Moundridge|KS|67107|(620) 345-8143|http://www.westzionmc.org/
+n13898698518|Our Lady of Guadalupe Catholic Church|38.0202|-97.9341|catholic|612 South Maple Street|South Hutchinson|KS|67505|(620) 662-6443|https://olghutch.com/
+n13904717503|Saltcity Cowboy Church|38.0382|-97.9392||810 North Main Street|Hutchinson|KS|67505|(620) 899-9688|http://www.saltcitycowboy.church/
+n14026718859|Crosspoint Church|38.0872|-97.9022||1410 East 30th Avenue|Hutchinson|KS|67502|(620) 663-4164|https://crosspointchurch.com/locations/Hutchinson?id=1
 n14046016569|St. Phillips Roman Catholic Church|38.6882|-97.0781|catholic||Hope|KS
-n14075205362|Christ the Victor Church|38.0500|-97.9246||328 East Avenue B|Hutchinson|KS|||https://www.ctvchurch.org
-n1652165455|Galva Christian Church|38.3875|-97.5419|||Galva|KS
-n1747692971|First Mennonite Church|38.3627|-97.6491|mennonite||McPherson|KS
-n2193698326|Saint Michael's Church|38.9726|-97.0173|||Chapman|KS
-n2833567254|Crossroad's Church|38.8339|-97.6235|mennonite|1125 West South Street|Salina|KS|67401
+n14075205362|Christ the Victor Church|38.0500|-97.9246||328 East Avenue B|Hutchinson|KS|67501|(620) 560-4440|https://www.ctvchurch.org
+n1652165455|Galva Christian Church|38.3875|-97.5419|nondenom|400 Northview Rd|Galva|KS|67443|(620) 654-3753|https://give.tithe.ly/
+n1747692971|First Mennonite Church|38.3627|-97.6491|mennonite|1161 E A Ave|McPherson|KS|67460|(620) 241-4040|https://firstmennonitechurchmcpherson.org/find-us/
+n2193698326|Saint Michael's Church|38.9726|-97.0173|catholic|210 E 6th St|Chapman|KS|67431|(785) 922-6509|http://www.smchapmanparish.org/
+n2833567254|Crossroad's Church|38.8339|-97.6235|mennonite|1125 West South Street|Salina|KS|67401|(785) 823-0101|http://www.crossroads-bic.org/
 n3103168171|Suncrest Mennonite Church|38.3693|-97.5384|mennonite||Galva|KS
 n358630482|Willowdale Church|38.9803|-97.3156|||Abilene|KS
 n358630491|Pleasant Hill Church|38.8886|-97.0761|||Enterprise|KS
@@ -19,140 +19,384 @@ n358630492|Baptist Church|38.9008|-97.0747|baptist||Enterprise|KS
 n358630494|Bethlehem Church|38.9017|-97.0731|||Enterprise|KS
 n358630563|Mulberry Church|38.8567|-97.9473|||Glendale|KS
 n358630649|Saint Pauls Church|38.7547|-97.4931|||Salina|KS
-n358630656|Mount Pleasant Church|38.7906|-97.3164|||Salina|KS
+n358630656|Mount Pleasant Church|38.7906|-97.3164||1344 Daisy Rd|Salina|KS|67410|(785) 479-2241
 n358630660|Grace and Truth Gospel Chapel|38.7981|-97.2986|||Abilene|KS
-n358630662|New Basel Church|38.7550|-97.1914|||Abilene|KS
-n358630665|Ebenezer Church|38.7658|-97.1684|||Abilene|KS
+n358630662|New Basel Church|38.7550|-97.1914||1075 1100 Ave|Abilene|KS|67410|(785) 479-5501|https://app.rightnowmedia.org/join/newbaselchurch
+n358630665|Ebenezer Church|38.7658|-97.1684|baptist|1179 Jeep Rd|Abilene|KS|67410|(785) 479-2238|http://www.ebenezerbaptist.net/
 n358630671|Rural Center Church|38.7989|-97.2231|||Abilene|KS
-n358630925|Freemount Church|38.5383|-97.7778|||Marquette|KS
+n358630925|Freemount Church|38.5383|-97.7778|lutheran|2511 8th Ave|Marquette|KS|67456|(785) 227-3154|http://freemountlutheranchurch.org/index.html
 n358631015|Elm Springs Church|38.5697|-97.3350|||Durham|KS
 n358631016|Friedenstal Church|38.5664|-97.3156|||Durham|KS
 n358631018|Morningstar Church|38.5664|-97.2616|||Durham|KS
 n358631035|Saint Pauls Church|38.6088|-97.0387|||Hope|KS
-n358631119|United Center Mennonite Church|38.4064|-97.4827|mennonite||Canton|KS
-n358631209|Monitor Church|38.3331|-97.8164|||Groveland|KS
+n358631119|United Center Mennonite Church|38.4064|-97.4827|mennonite|2396 Mohawk Rd|Canton|KS|67443|(620) 654-3319
+n358631209|Monitor Church|38.3331|-97.8164||1098 6th Ave|Groveland|KS|67460|(620) 834-2278|https://www.joinmychurch.com/churches/Monitor-Church-of-the-Brethren-Mcpherson-Kansas-United-States/275765
 n358631212|West Liberty Church|38.2906|-97.8520|||Inman|KS
 n358631216|Zion Church|38.2600|-97.8125|||Inman|KS
-n358631237|Emmanuel Church|38.2893|-97.5268|||Moundridge|KS
-n358631243|Spring Valley Church|38.3336|-97.3909|||Canton|KS
+n358631237|Emmanuel Church|38.2893|-97.5268|baptist|2161 Comanche Rd|Moundridge|KS|67443|(620) 345-8321|https://give.tithe.ly/
+n358631243|Spring Valley Church|38.3336|-97.3909|mennonite|2896 Frontier Rd|Canton|KS|67428|(620) 217-9228|https://www.youtube.com/channel/UCEYDWlENVb8YoUoHVunvz2g
 n358631246|Lone Tree Church|38.2837|-97.4999|pentecostal||Moundridge|KS
-n358631251|Immanuel Church|38.2758|-97.4456|||Goessel|KS
+n358631251|Immanuel Church|38.2758|-97.4456|lutheran|703 26th Ave|Goessel|KS|67428|(620) 628-4801|http://www.immanuellutherancanton.com/
 n358631264|Alexanderfeld Church of God in Christ|38.3343|-97.2241|pentecostal|1806 Holly|Hillsboro|KS|67063
 n358631279|Our Lady of Perpetual Help Church|38.2906|-97.1134|catholic||Marion|KS
 n358631693|Zoar Church|38.2036|-97.7937|||Inman|KS
 n358631701|Hoffnungsay Church|38.1806|-97.6848|||Buhler|KS
-n358631711|Eden Church|38.2325|-97.5931|||Moundridge|KS
+n358631711|Eden Church|38.2325|-97.5931|mennonite|401 18th Ave|Moundridge|KS|67107|(620) 345-8320|http://www.edenmennonite.org/
 n358631715|Hopefield Church|38.2100|-97.5873|||Moundridge|KS
 n358631733|Meridian Church|38.1743|-97.3909|||Hesston|KS
-n358631740|Tabour Church|38.2030|-97.3188|mennonite||Goessel|KS
-n358631743|Highland Trinity United Church of Christ|38.1440|-97.3532|ucc||Hesston|KS
+n358631740|Tabour Church|38.2030|-97.3188|mennonite|891 Chisholm Trail Rd|Goessel|KS|67114|(620) 367-2318|http://www.tabormennonite.org/
+n358631743|Highland Trinity United Church of Christ|38.1440|-97.3532|ucc|8322 N Anderson Rd|Hesston|KS|67114|(316) 444-0319|https://www.highlandtrinitychurch.com/
 n358631752|Steinrich Church|38.2464|-97.0420|||Florence|KS
-n358631980|Bethany Church|38.0581|-97.8114|||Hutchinson|KS
+n358631980|Bethany Church|38.0581|-97.8114|nazarene|408 N Kent Rd|Hutchinson|KS|67501|(620) 662-1581|http://www.hutchbethany.com
 n358631987|Mennonite Church|38.1224|-97.5174|mennonite||Hesston|KS
 n358632002|Pennsylvania Mennonite Church|38.1147|-97.3900|mennonite||Hesston|KS
 n358632010|East Emmett Church|38.1166|-97.3734|||Newton|KS
-n358632052|Grace Hill Church|38.0297|-97.1800|mennonite||Elbing|KS
+n358632052|Grace Hill Church|38.0297|-97.1800|mennonite|10218 SE 12th St|Elbing|KS|67154|(316) 799-2238|http://www.gracehillmc.org
 n358632055|Fairplay Church|38.1017|-97.0792|||Peabody|KS
 n358638472|Alexanderwohl Church|38.2620|-97.3342|mennonite||Goessel|KS
 n358638479|Whitewater Center Church|38.1003|-97.0059|||Peabody|KS
 n358638841|Advent Church|38.2895|-97.1685|||Hillsboro|KS
-n358642645|Groveland Christian Church|38.2928|-97.7270|||Groveland|KS
-n358642681|Bethany Lutheran Church|38.5770|-97.6756|lutheran||Lindsborg|KS
-n358642686|First Baptist Church|38.5736|-97.6775|baptist||Lindsborg|KS
-n358642695|McPherson Free Methodist Church|38.3595|-97.6687|methodist||McPherson|KS
-n358642704|Covenant Mission Church|38.3770|-97.6659|||McPherson|KS
-n358642726|Cornerstone Bible Church|38.3674|-97.6685|nondenom|224 South Maple Street|McPherson|KS|67460
-n358642729|First Methodist Church|38.3692|-97.6470|methodist||McPherson|KS
-n358642736|Seventh Day Adventist|38.3681|-97.6700|adventist|200 South Walnut Street|McPherson|KS|67460
-n358642741|Trinity Lutheran Church|38.3700|-97.6645|lutheran|119 North Elm Street|McPherson|KS|67460
-n358642747|First Mennonite Church|38.0014|-97.5114|mennonite||Halstead|KS
-n358642754|Halstead United Methodist Church|38.0003|-97.5078|methodist||Halstead|KS
-n358642760|Sacred Heart Catholic Church|38.0008|-97.5092|catholic||Halstead|KS
+n358642645|Groveland Christian Church|38.2928|-97.7270|||Groveland|KS|67546|(620) 654-3514|http://www.disciples.org/congregation/listing/groveland-christian-church/claim
+n358642681|Bethany Lutheran Church|38.5770|-97.6756|lutheran|320 N Main St|Lindsborg|KS|67456|(785) 227-2167|http://www.BLCLindsborg.org/
+n358642686|First Baptist Church|38.5736|-97.6775|baptist|110 N Washington St # B|Lindsborg|KS|67456|(785) 227-3826
+n358642695|McPherson Free Methodist Church|38.3595|-97.6687|methodist|1010 S Maple St|McPherson|KS|67460|(620) 241-7176|http://www.macfmc.org/
+n358642704|Covenant Mission Church|38.3770|-97.6659||811 N Ash St|McPherson|KS|67460
+n358642726|Cornerstone Bible Church|38.3674|-97.6685|nondenom|224 South Maple Street|McPherson|KS|67460|(620) 504-5150|http://www.cbcmac.org/
+n358642729|First Methodist Church|38.3692|-97.6470|methodist|1200 E Kansas Ave|McPherson|KS|67460|(620) 241-3626|https://www.mcphersonfirst.org/
+n358642736|Seventh Day Adventist|38.3681|-97.6700|adventist|200 South Walnut Street|McPherson|KS|67460|(785) 212-0012|https://mcphersonks.adventistchurch.org/
+n358642741|Trinity Lutheran Church|38.3700|-97.6645|lutheran|119 North Elm Street|McPherson|KS|67460|(620) 241-0424
+n358642747|First Mennonite Church|38.0014|-97.5114|mennonite|427 W 4th St|Halstead|KS|67056|(316) 835-2282|https://www.youtube.com/@WorshipServices-j8j
+n358642754|Halstead United Methodist Church|38.0003|-97.5078|methodist|511 Chestnut St|Halstead|KS|67056|(316) 835-2334|http://halsteadumc.com/
+n358642760|Sacred Heart Catholic Church|38.0008|-97.5092|catholic|419 Poplar St|Halstead|KS|67056|(316) 830-2818|http://www.sacredhearthalstead.com/
 n358642771|First Presbyterian Church|38.0020|-97.5056|presbyterian||Halstead|KS
-n358642797|Abilene Brethren In Christ Church|38.9216|-97.2136|mennonite||Abilene|KS
+n358642797|Abilene Brethren In Christ Church|38.9216|-97.2136|mennonite|1005 N Buckeye Ave|Abilene|KS|67410|(785) 263-1289|http://abilenebic.com/
 n358642802|Emmanuel Evangelical Church|38.9197|-97.2125|||Abilene|KS
-n358642804|First Baptist Church|38.9197|-97.2145|baptist||Abilene|KS
-n358642806|First Christian Church|38.9214|-97.2142|disciples||Abilene|KS
+n358642804|First Baptist Church|38.9197|-97.2145|baptist|501 N Spruce St|Abilene|KS|67410|(785) 263-1190|https://www.facebook.com/firstbaptistchurchabilenekansas
+n358642806|First Christian Church|38.9214|-97.2142|disciples|121 NE 6th St|Abilene|KS|67410|(785) 263-1844|http://www.abilenefcc.com/
 n358642809|First Church of Christ Scientist|38.9192|-97.2163|||Abilene|KS
 n358642814|Gospel Tabernacle|38.9206|-97.2125|||Abilene|KS
 n358642819|Mount Zion Baptist Church|38.9256|-97.2181|baptist||Abilene|KS
-n358642821|Saint Andrews Roman Catholic Church|38.9127|-97.2144|catholic||Abilene|KS
+n358642821|Saint Andrews Roman Catholic Church|38.9127|-97.2144|catholic|311 S Buckeye Ave|Abilene|KS|67410|(785) 263-1570
 n358642826|Seventh Day Adventist Church|38.9169|-97.2275|adventist||Abilene|KS
-n358642828|Trinity Lutheran Church|38.9181|-97.2168|lutheran||Abilene|KS
+n358642828|Trinity Lutheran Church|38.9181|-97.2168|lutheran|320 N Cedar St|Abilene|KS|67410|(785) 263-2225|https://www.tlcabilene.org/
 n358642830|United Brethren Church|38.9139|-97.2120|mennonite||Abilene|KS
 n358642833|Wesleyan Methodist Church|38.9181|-97.2125|methodist||Abilene|KS
-n358642834|Faith Lutheran Church|38.9325|-97.2145|lutheran||Abilene|KS
-n358642836|First United Methodist Church|38.9206|-97.2161|methodist||Abilene|KS
+n358642834|Faith Lutheran Church|38.9325|-97.2145|lutheran|1600 N Buckeye Ave|Abilene|KS|67410|(785) 263-1842|http://www.faithlutheranabilene.org/
+n358642836|First United Methodist Church|38.9206|-97.2161|methodist|601 N Cedar St|Abilene|KS|67410|(785) 263-2623|http://abilenefirstumc.org/
 n358642839|Grace United Church of Christ|38.9230|-97.2136|ucc||Abilene|KS
-n4596571956|Church of Christ|38.3618|-97.6583|churchofchrist|700 East Avenue A|McPherson|KS|67460
-n5173097461|Mitchell United Methodist Chapel|38.1145|-97.9772|methodist||Hutchinson|KS
-n518252697|Bethel Church|38.0729|-97.3420|mennonite||North Newton|KS
-n528013915|St Mary's Catholic Church|38.0525|-97.3446|catholic||Newton|KS
-n7178373914|Newton Nazarene Church|38.0540|-97.3446|nazarene||Newton|KS
-r9505004|First Baptist Church|38.8226|-97.5959|baptist|843 Lewis Avenue|Salina|KS|67401
-w1003275643|First United Methodist Church|38.0514|-97.3455|methodist||Newton|KS
-w1003560222|First Mennonite Church|38.0422|-97.3396|mennonite||Newton|KS
-w1003563399|New Life Assembly of God|38.0352|-97.3407|pentecostal||Newton|KS
-w1007422452|Hutchinson Gospel Chapel|38.0759|-97.9599|nondenom|2005 Hendricks Street|Hutchinson|KS|67501||https://www.hutchgospelchapel.org/|Su 11:15
+n4596571956|Church of Christ|38.3618|-97.6583|churchofchrist|700 East Avenue A|McPherson|KS|67460|(620) 241-0088|http://mcphersoncoc.org/
+n5173097461|Mitchell United Methodist Chapel|38.1145|-97.9772|methodist|5512 Pennington Rd|Hutchinson|KS|67502|(620) 662-4537
+n518252697|Bethel Church|38.0729|-97.3420|mennonite|2600 College Ave|North Newton|KS|67117|(316) 283-3667|http://bethelcollegemennonitechurch.org/
+n528013915|St Mary's Catholic Church|38.0525|-97.3446|catholic|106 E 8th St|Newton|KS|67114|(316) 282-0459|https://stmarynewton.org/
+n7178373914|Newton Nazarene Church|38.0540|-97.3446|nazarene|1000 N Main St|Newton|KS|67114|(316) 283-4270|http://www.newtonnazarene.com/
+o100004133122310|Marquette United Methodist Church|38.5538|-97.8382|methodist|404 W 2nd St|Marquette|KS|67464|(785) 546-2337|http://www.facebook.com/MarquetteUMC
+o100076927249290|Harvest Church|38.1403|-97.4243||200 N Ridge Rd|Hesston|KS|67062
+o101037413029536|Bible Baptist Church|38.0513|-97.9417|baptist|500 W Avenue A|Hutchinson|KS|67501|(620) 665-6238|https://www.bbccoffeyville.com
+o101379997284733|Revolution Free Methodist Church|38.3683|-97.6868|methodist|1337 W Kansas Ave|McPherson|KS|67460|(620) 747-9940|http://revolutionfmc.com/
+o101839433055706|The Station|38.5732|-97.6779||102 S Washington St|Lindsborg|KS|67456|(785) 227-2447|http://lindsborgcov.org/
+o10221743373595|Crossroads Christian Church|38.1007|-97.9404||4310 N Monroe St|Hutchinson|KS|67502|(620) 663-9597|http://startlifeover.org/
+o102767658104495|Burnett Center for Religion and Performing Arts|38.5795|-97.6742|||Lindsborg|KS|67456|(785) 227-3380|http://www.bethanylb.edu/
+o102903108464168|The Gathering Church|38.0483|-97.3447||522 N Main St|Newton|KS|67114|(316) 227-0990|http://yourgathering.church/
+o105091861939340|First Christian Church|38.0429|-97.3445|disciples|102 E 1st St|Newton|KS|67114|(316) 283-0327|http://fccnewtonks.weebly.com/
+o105402225114869|Solid Rock Bible Church|38.0288|-97.9373|nondenom|15 N Poplar St|South Hutchinson|KS|67505|(620) 899-1963|http://solidrockbible.org/
+o105996448781772|Chapman Church of the Nazarene|38.9712|-97.0238|nazarene|317 W 5th St|Chapman|KS|67431|(785) 236-8785|http://www.chapmannaz.org/
+o106146552906791|Parkview Mennonite Brethren Church|38.3463|-97.2043|mennonite|610 S Main St|Hillsboro|KS|67063|(620) 947-2338|https://www.parkviewmb.com/
+o107763441004966|St Bridget Catholic Church|38.5802|-97.6782|catholic|206 W Swensson Ave|Lindsborg|KS|67456|(785) 227-3588
+o109462025221054|Garden Community Church|38.1225|-97.5185|nondenom|6520 N Halstead Rd|Moundridge|KS|67107|(620) 327-4413|http://gardencommunitychurch.org/
+o109954993942401|Second Baptist Church|38.0433|-97.3641|baptist|1124 W 1st St|Newton|KS|67114|(316) 283-4627
+o110645636689654|Apostolic Faith Tabernacle|38.0720|-97.9055|pentecostal|1319 E 17th Ave|Hutchinson|KS|67501|(620) 663-8833|http://www.afthutch.com
+o113074257524982|Grace Bible Church|38.3703|-97.6659|nondenom|122 E Marlin St|McPherson|KS|67460|(620) 241-3898|http://gbcmcpherson.org/
+o113329320986384|Faith Community Bible Church|38.0259|-97.6731|nondenom|219 N Harvey Ave|Burrton|KS|67020|(620) 463-2682|http://fcbcburrton.com/
+o113397011079650|New Resurrection Church|38.0558|-97.9105||1001 E 3rd Ave|Hutchinson|KS|67501|(620) 888-5097
+o118411749203454|Village Bible Church|38.8173|-97.6248|nondenom|1301 Osage Ave|Salina|KS|67401|(785) 827-8132|http://www.villagebible.net/
+o119200552034390|Church of God & Christ|38.2033|-97.4090|pentecostal|2796 Arrowhead Rd|Moundridge|KS|67107|(620) 345-2488
+o119452833762083|First Covenant Church|38.7990|-97.5626||2625 E Magnolia Rd|Salina|KS|67401|(785) 823-3792|http://www.fccsalina.com/
+o121015622716790|First Mennonite Church|38.0770|-97.9089|mennonite|52 Rambler Rd|Hutchinson|KS|67502|(620) 662-9385|http://www.hutchfmc.org/
+o122105349179038|Falun Lutheran Church|38.6712|-97.7579|lutheran|317 E 3rd St|Falun|KS|67442|(785) 668-2522|http://www.fslc.net
+o123486169945711|Valley United Methodist Church|38.3492|-97.0199|methodist|300 Santa Fe St|Marion|KS|66861|(620) 382-3142|http://www.marionvalleyumc.net
+o12366072025770|Gracepoint|38.1727|-97.1078||802 N Vine St|Peabody|KS|66866|(620) 877-7282|http://www.gracepointpeabody.org/
+o125582144236535|Alexanderfeld Mennonite Church|38.3344|-97.2239|mennonite|1806 Holly|Hillsboro|KS|67063|(620) 947-3250
+o126589512478258|Wheatland Baptist Church|38.3680|-97.6843|baptist|1139 McKinley St|McPherson|KS|67460|(620) 241-7100|http://www.wheatlandbaptist.com
+o126810809685971|First Baptist Church|38.3855|-97.4286|baptist|100 S 4th St|Canton|KS|67428|(620) 628-4883|http://fbctyler.org
+o1274263871455|Liberty Baptist Church|38.0375|-97.3730|baptist|613 S Meridian Rd|Newton|KS|67114|(316) 283-7445|http://newtonlbc.org
+o12748622874591|United Methodist Church|38.9191|-97.3709|methodist|111 N Walnut St|Solomon|KS|67480|(785) 655-2140|http://www.umc.org
+o128527809979425|The Canton Community Church|38.3868|-97.4299|nondenom|304 Allen St|Canton|KS|67428|(620) 628-4413
+o129596970529896|Good News Christian Fellowship Church|38.3452|-97.0085||310 S Coble St|Marion|KS|66861|(620) 382-3582
+o133051865040741|Buhler Mennonite Brethren Church|38.1382|-97.7729|mennonite|415 N West St|Buhler|KS|67522|(620) 543-2784|http://www.buhlermbchurch.org/
+o135062255617119|Assaria Lutheran Church|38.6819|-97.6050|lutheran|124 W 1st St|Assaria|KS|67416|(785) 667-2031|http://assarialutheranchurch.org
+o135399944573550|Macedonia Missionary Baptist Church|38.0605|-97.9102|baptist|1015 E 7th Ave|Hutchinson|KS|67501|(620) 663-3504
+o135901166247062|First Congregational Church|38.0934|-97.9214|ucc|3410 N Plum St|Hutchinson|KS|67502|(620) 662-5693|http://www.firstcongregationalhutch.org/
+o137163126236778|Temple Baptist Church|38.0559|-97.9177|baptist|631 E 3rd Ave|Hutchinson|KS|67501|(620) 663-4633|http://templebaptisthutch.org/
+o137264378020453|St Peter's United Church of Christ|38.2327|-97.7725|ucc|111 N Pine St|Inman|KS|67546|(620) 585-2627|http://stpetersuccinmanks.com/
+o138077767632415|Burrton Community Church|38.0284|-97.6705|nondenom|429 Reno Ave|Burrton|KS|67020|(402) 679-1231|http://burrtonkansas.com/churches.htm
+o139218824071084|Full Gospel Church|38.0435|-97.9235|pentecostal|412 E Ave G|Hutchinson|KS|67501|(620) 200-3450|https://www.fullgospelfellowshipchurch.com/
+o140922846605385|Outside The Walls Church|38.0567|-97.3528||431 W 12th St|Newton|KS|67114|(620) 951-4341|http://outsidethewallsministries.com/
+o140949090562100|Living Word International Ministries|38.8116|-97.6217||915 Smith Ave|Salina|KS|67401|(785) 827-4776|http://www.lwimsalina.org/
+o142286478418345|Crossroads Assembly Of God|38.3288|-97.6667|pentecostal|1064 14th Ave|McPherson|KS|67460|(620) 241-8641|http://www.crossroadsmac.org
+o142685283132231|The Father's House|38.0753|-97.9005||1505 E 20th Ave|Hutchinson|KS|67502|(620) 662-0645|http://www.fathershouse.net/
+o142976989984963|Chapman United Methodist Church|38.9711|-97.0211|methodist|426 Sheeran Ave|Chapman|KS|67431|(785) 922-6563|http://www.umc.org
+o143424738907477|First Southern Baptist Church|38.7972|-97.5935|baptist|2401 S Ohio St|Salina|KS|67401|(785) 823-6828|http://www.fsbcsalina.com/
+o143713858034880|Hall's Chapel AME Church|38.0554|-97.3329|methodist|711 E 11th St|Newton|KS|67114|(316) 283-8219
+o143958396576865|LifeHouse Church|38.9165|-97.2178||420 NW 2nd St|Abilene|KS|67410|(785) 200-3906|http://www.lifehouse-church.com/
+o147114922297402|Hillcrest Community Church|38.0565|-97.3530|nondenom|431 W 12th St|Newton|KS|67114|(316) 283-5035
+o147837403923454|Iglesia Cuadrangular Nueva Esperanza|38.8298|-97.5935||1111 Elmhurst Blvd|Salina|KS|67401|(785) 502-2552||||es
+o149838484658372|Victorious Life Church|38.0638|-97.9072||1200 E 10th Ave|Hutchinson|KS|67501|(620) 665-7947|http://www.vlcministries.net/
+o149853746218984|First Congregational United Church of Christ|38.3674|-97.6686|ucc|224 S Maple St|McPherson|KS|67460|(620) 241-0809|http://www.ucc.org
+o150650998942356|Peabody Christian Church|38.1674|-97.1058|||Peabody|KS|66866|(620) 983-2465|http://peabodyks.com
+o151289812083759|Koerner Heights Church|38.0458|-97.3717||320 N Meridian Rd|Newton|KS|67114|(316) 283-5696|http://koernerheights.org/
+o152029277240865|First Church Of God|38.0493|-97.3663|pentecostal|620 Fairview Ave|Newton|KS|67114|(316) 283-1944|http://www.fcoghutch.com
+o152299707492314|Journey at South Hutch|38.0177|-97.9357||808 S Poplar St|South Hutchinson|KS|67505|(620) 663-4244|http://journeymennonite.org
+o153203537230046|United Methodist Brookville|38.7734|-97.8680|methodist|114 W Anderson St|Brookville|KS|67425|(785) 225-6875|http://archives.umc.org/Directory/ChurchDetails.asp
+o155060238399597|Morning Star Mennonite Church|38.5663|-97.2618|mennonite|3403 Falcon|Tampa|KS|67483
+o155389763443387|Calvary Chapel|38.0689|-97.9353|nondenom|1400 N Adams St|Hutchinson|KS|67501|(620) 899-6392|http://www.calvarychapelhutchinson.org/
+o156512384831902|Cornerstone Community Church|38.8430|-97.5942|nondenom|1045 E Ash St|Salina|KS|67401|(785) 825-0091
+o158373910694413|Newton Church of the Brethren|38.0486|-97.3678|mennonite|520 Columbus Ave|Newton|KS|67114|(316) 283-0354|http://www.brethren.org
+o158571474431422|Buhler United Methodist Church|38.1367|-97.7704|methodist|220 N Main St|Buhler|KS|67522|(620) 543-6761
+o158773079123512|Trinity Heights United Methodist Church|38.0568|-97.3657|methodist|1200 N Boyd Ave|Newton|KS|67114|(316) 283-6410|http://www.trinityheightsumc.org/
+o160220926308564|Mt Olivet Worship Center|38.0729|-97.9089||18 17th Crestview|Hutchinson|KS|67502|(620) 663-9236|http://mtolivetworshipcenter.placeweb.site
+o161000342293085|Burrton Mennonite Church|38.0278|-97.6704|mennonite|411 N Reno Ave|Burrton|KS|67020|(620) 463-3415|http://www.burrton.ks.us.mennonite.net
+o161708150805612|Belmont Boulevard Christian Church|38.7954|-97.6064||2508 Belmont Blvd|Salina|KS|67401|(785) 827-4882|http://disciples.org/congregation/listing/belmont-boulevard-christian-church/claim
+o161771862619839|First Missionary Church|38.0578|-97.3584||1300 Berry Ave|Newton|KS|67114|(316) 283-7729|http://fmcnewton.org/
+o162697884579146|City Church|38.3631|-97.6739||601 S Gildersleeve St|McPherson|KS|67460
+o164102979894669|St. John Nepomucene Catholic Church|38.4711|-97.0390|catholic|275th|Marion|KS|66861|(620) 382-3369|http://www.frkapaun.org/st+john.html
+o164153945155007|Central Baptist Church|38.8297|-97.5769|baptist|2026 Starlight Dr|Salina|KS|67401|(785) 827-5999|http://cbcsalina.org/
+o164982385098864|Buhler Mennonite Church|38.1331|-97.7730|mennonite|220 W Ave B|Buhler|KS|67522|(620) 543-2733|http://www.buhlerchurch.com/
+o165325069776551|Hoffnungsau Mennonite Church|38.1804|-97.6848|mennonite|43 13th Ave|Inman|KS|67546|(620) 585-6733|http://hoffchurch.com/
+o165931753161861|Temple Church|38.6609|-97.3900||9657 S Amos Rd|Gypsum|KS|67448|(785) 422-6720|https://www.youtube.com/@TempleChurch-KS
+o167203529831202|Salem United Methodist Church|38.0426|-97.3460|methodist|115 Old Main St|Newton|KS|67114|(316) 283-3620|https://www.sumc-newton.org/
+o167309223574743|People's Bible Baptist Church|38.0570|-97.3310|baptist|1219 N Logan St|Newton|KS|67114|(316) 284-2222
+o168539540807665|Legacy Bible Church|38.0884|-97.8877|nondenom|Central Christian School|Hutchinson|KS|67502|(620) 314-9879|http://legacyhutch.org/
+o169535965976885|Christ Tabernacle United Pentecostal Church|38.0464|-97.3424|pentecostal|210 E 4th St|Newton|KS|67114|(316) 836-2222|https://christtab.org/giving
+o170412798827520|The Ark Church Salina|38.8082|-97.5954||2020 S Ohio St|Salina|KS|67401|(785) 577-8103|http://www.thearksalina.com/
+o171884831878240|Harmony Christian Church|38.4047|-97.6091||1713 Mohawk Rd|McPherson|KS|67460|(620) 654-3223|http://harmony-christian.org
+o172402324805397|First Christian Church|38.0583|-97.9305|disciples|15 E 5th Ave|Hutchinson|KS|67501|(620) 662-6622|http://www.fcctopeka.org/
+o174969071434634|Elim Lutheran Church|38.5567|-97.8353|lutheran|403 N Lincoln St|Marquette|KS|67464|(785) 546-2244|http://www.elimmarquette.org/
+o175032824587330|Trinity United Methodist Church|38.7898|-97.5965|methodist|901 E Neal Ave|Salina|KS|67401|(785) 825-5270|https://www.triumc.org/
+o175400374956633|Goessel Church Live Worship|38.2460|-97.3511||109 S Church St|Goessel|KS|67053|(620) 367-2446|http://www.goesselchurch.org/
+o175730280174870|Emmanuel Church|38.9287|-97.2242||1300 N Vine St|Abilene|KS|67410|(785) 263-3342|http://www.eumcabilene.org
+o177429138159371|Columbus Avenue Church of Christ|38.0432|-97.3682|churchofchrist|101 Columbus Ave|Newton|KS|67114|(316) 727-3148|http://church-of-christ.org/
+o17809477475059|Church of New Wine|38.0719|-97.9055||1319 E 17th Ave|Hutchinson|KS|67501|(316) 807-4011|https://churchofnewwine.org/give
+o178222276005671|New Life Church of Nazarene|38.0411|-97.9278|nazarene|200 E Campbell St|Hutchinson|KS|67501|(620) 669-8483|http://www.NewLifeHutch.org/
+o178833427982911|Crestview Bible Church|38.0813|-97.8866|nondenom|2401 N Halstead St|Hutchinson|KS|67502|(620) 662-0376|http://crestviewhutch.org/
+o179653665367570|Community Bible Church|38.9306|-97.2175|nondenom|1400 N Cedar St|Abilene|KS|67410|(785) 263-4025|http://www.cbcabilene.org/
+o180112130090856|Living Hope Salina Bible Methodist Church|38.8428|-97.6210|methodist|1021 W Ash St|Salina|KS|67401|(785) 493-2918
+o180799539582604|Riverside Baptist Church|38.0765|-97.9502|baptist|1100 W 21st Ave|Hutchinson|KS|67502|(620) 662-4126|http://www.rbchutch.com/
+o182137723672762|New Creation Fellowship|38.0403|-97.3401||221 Muse St|Newton|KS|67114|(316) 283-1363|http://www.newcreationnewton.com/index.html
+o18355173641076|Fe Viva Iglesia del Nazareno|38.0618|-97.9541||820 N Lincoln St|Hutchinson|KS|67501|(620) 663-1816||||es
+o183960843506114|Emmanuel Baptist Church|38.3497|-97.0237|baptist|229 Walnut St|Marion|KS|66861|(620) 382-2447|http://emmanuel-baptist-church.com
+o185446170451917|Second Missionary Baptist Church|38.0642|-97.9196|baptist|1008 N Ford St|Hutchinson|KS|67501|(620) 662-3053|https://secondbaptisthutch.wordpress.com
+o185903329911555|First Presbyterian Church|38.0520|-97.9278|presbyterian|201 E Sherman St|Hutchinson|KS|67501|(620) 665-5549|http://fpchutch.org/
+o186829452091035|Mentor United Methodist Church|38.7397|-97.6033|methodist|616 E Mentor Rd|Assaria|KS|67416|(785) 667-4081
+o187108587866843|Calvary Apostolic Church|38.8203|-97.6289|pentecostal|1440 W Republic Ave|Salina|KS|67401|(785) 827-1549|http://upci.org
+o187336212663319|Christ the King Lutheran Church|38.7971|-97.6103|lutheran|111 W Magnolia Rd|Salina|KS|67401|(785) 827-7492|http://www.ctksalina.org/
+o188528747502401|Freedom Chapel|38.3289|-97.6670||1064 14th Ave|McPherson|KS|67460|(620) 480-6100|http://FreedomChapel.org/
+o191016936394062|Faith Mennonite Church|38.0673|-97.3550|mennonite|2100 N Anderson Ave|Newton|KS|67114|(316) 283-6370|http://www.faithmenno.org/
+o191409458370472|The Church Of God Of The Firstborn|38.0362|-97.3365|pentecostal|720 S Kansas Ave|Newton|KS|67114|(316) 542-4414|http://thechurchofgodofthefirstborn.net
+o192320413931249|Ebenfeld Mennonite Brethren Church|38.2896|-97.1690|mennonite|1498 Kanza|Hillsboro|KS|67063|(620) 947-3871|https://linktr.ee/Ebenfeld
+o192772078889923|MPNaz|38.3879|-97.6670|nazarene|1455 N Main St|McPherson|KS|67460|(620) 241-2675|http://www.mpnaz.org/
+o194876466109211|Bethel AME Church|38.0560|-97.9105|methodist|1001 E 3rd Ave|Hutchinson|KS|67501|(620) 662-7180|https://www.ame-church.com
+o19584167033970|Halstead Life Church|38.0039|-97.5062||225 Main St|Halstead|KS|67056|(316) 333-4253|https://halsteadlife.church/links/
+o196661155576364|Holy Cross Catholic Church|38.0832|-97.9209|catholic|2631 Independence Rd|Hutchinson|KS|67502|(620) 665-5163|http://holycross-hutch.com/
+o196886886494274|Alden United Methodist Church|38.1151|-97.9672|methodist|301 Pioneer St|Alden|KS|67512|(785) 307-0679
+o199554553750944|Grace Crossing|38.2030|-97.5201||111 W Cole St|Moundridge|KS|67107|(620) 345-3636|http://www.gracecrossing.tv/
+o200427875459586|Life in Christ Transformation Church|38.0647|-97.9546||1049 N Lincoln St|Hutchinson|KS|67501|(620) 474-2871|http://www.transforminchrist.com/
+o201404819763689|Our Savior Lutheran Church|38.3449|-97.0124|lutheran|320 S Cedar St|Marion|KS|66861|(620) 382-2432|https://www.oursaviourlutheranchurchmarionoaks.org
+o201779663361564|Trinity United Methodist Church|38.5709|-97.6762|methodist|224 S Main St|Lindsborg|KS|67456|(785) 227-3326|http://www.trinityumclindsborg.org/
+o202106307348673|Higher Praise Church|38.8336|-97.5919||1220 Greeley Ave|Salina|KS|67401|(785) 819-3301|http://www.salinahigherpraise.com/
+o20309336792061|Soul Winner's Mission Church|38.0598|-97.9246||334 E 6th Ave|Hutchinson|KS|67501|(620) 200-9174
+o20362095858277|United Methodist Church|38.1685|-97.1058|methodist|403 N Sycamore St|Peabody|KS|66866|(620) 983-2154|http://www.peabodyumc.org
+o206174605163780|St Patrick Catholic Church|38.7017|-97.4288|catholic|Spring St|Gypsum|KS|67448
+o206368391319769|First Baptist Church|38.4880|-97.2255|baptist|725 Abilene Ave|Durham|KS|67438|(620) 732-3683|http://fbcdurhamks.com/
+o207137871733537|South Hutchinson United Methodist Church|38.0223|-97.9359|methodist|206 E Ave E|South Hutchinson|KS|67505|(620) 662-1898|http://southhutchumc.org/
+o20775783089956|First Baptist Church|38.0490|-97.3472|baptist|200 W 6th St|Newton|KS|67114|(316) 283-3610|http://www.livingalegacy.church/
+o207772975228110|First Baptist Church of Gypsum|38.7023|-97.4288|baptist|807 Spring St|Gypsum|KS|67448|(785) 536-4355|http://firstb.org
+o208218782459168|New Faith Fellowship Church|38.3615|-97.6463||1200 E A Ave|McPherson|KS|67460
+o209197700756103|Berean Baptist Church|38.0461|-97.9005|baptist|1620 Center St|Hutchinson|KS|67501|(620) 663-5156|http://berean-baptist-church-hutchinson.org/
+o21045781820079|Holy Family Parish|38.3530|-97.0130|catholic|415 N Cedar St|Marion|KS|66861|(620) 382-3369|http://www.cdowk.org
+o214066466976223|Inman Mennonite Church|38.2296|-97.7717|mennonite|304 S Pine St|Inman|KS|67546|(620) 585-6550|https://www.inmanmennonite.com/
+o214068138641553|Calvary Full Gospel of Abilene|38.9233|-97.2201|pentecostal|812 N Walnut St|Abilene|KS|67410|(785) 819-2643
+o21757022646456|Cedar Grove Church|38.0506|-97.3447||1275 West Kendall Road|Newton|KS|49854|(906) 341-3435
+o218144458680873|Cornerstone Baptist Church|38.0709|-97.9093|baptist|1028 E 16th Ave|Hutchinson|KS|67501|(620) 663-6612|http://emporia.cornerstone-baptist.us
+o218820826182142|Walton United Methodist Church|38.1172|-97.2569|methodist|201 Blaine St|Walton|KS|67151|(620) 837-4101
+o219334113239031|Enterprise Seventh-Day Adventist Church|38.8990|-97.1205|adventist|601 S Bridge St|Enterprise|KS|67441|(785) 571-9192|https://gsxtra24.wixsite.com/enterprise-sda
+o220069314262703|Lighthouse Bible Church|38.1444|-97.7736|nondenom|825 N Wall St|Buhler|KS|67522
+o220408449163980|First Church of God|38.0610|-97.9372|pentecostal|704 N Jefferson St|Hutchinson|KS|67501|(620) 662-6689|http://www.fcoghutch.com/
+o22249147837945|Ray Avenue Baptist Church|38.7885|-97.6048|baptist|2801 Ray Ave|Salina|KS|67401|(785) 825-4220|http://www.rayavenuebaptist.com/
+o223874873476835|First Christian Church|38.0218|-97.6717|disciples|201 S Burrton Ave|Burrton|KS|67020|(620) 463-3010|http://www.fccburrton.com/
+o226166129477474|Zion Lutheran Church|38.0647|-97.9336|lutheran|1017 N Washington St|Hutchinson|KS|67501|(620) 663-3513|http://www.zionhutch.org/
+o226427780406271|Lift Church Of God In Christ|38.8345|-97.6281|pentecostal|1385 Armory Rd|Salina|KS|67401|(785) 735-7307|http://www.liftcogic.com/
+o226540128147732|First United Church of Christ|38.0464|-97.3424|ucc|210 E 4th St|Newton|KS|67114|(316) 283-1536|http://www.ucc.org/
+o226597531979244|First Southern Baptist Church|38.0791|-97.9076|baptist|1201 E 23rd Ave|Hutchinson|KS|67502|(620) 663-4425|https://www.sbc.net/
+o226776617611670|Enterprise United Methodist Church|38.9024|-97.1198|methodist|210 S High St|Enterprise|KS|67441|(785) 263-8733|http://www.enterpriseumc.org
+o226850683611161|Community Church of God|38.0472|-97.3714|pentecostal|400 N Meridian Rd|Newton|KS|67114|(316) 283-1830|http://www.churchofgod.cc
+o228086130203420|St Luke Evangelical Church|38.0490|-97.3318||808 E 6th St|Newton|KS|67114|(316) 283-2191|http://www.stlukeevangelicalchurch.org/
+o230924081128595|Aulne Church|38.2759|-97.0769||1404 Pawnee Rd|Marion|KS|66861|(620) 381-4648|http://www.aulnechurch.com/
+o233418726150033|First United Methodist Church|38.0533|-97.9292|methodist|101 E 1st Ave|Hutchinson|KS|67501|(620) 662-2386|http://www.fumhutch.org/
+o234437766575414|Immanuel Baptist Church|38.0602|-97.3555|baptist|1515 N Anderson Ave|Newton|KS|67114|(316) 283-6200|http://www.ibcnewton.org/
+o23467186018834|New Trail Fellowship Cowboy Church|38.9465|-97.1756||1157 2400 Ave|Abilene|KS|67410|(785) 200-4748|http://newtrailfellowship.com/
+o235648858277461|Hoministry Fellowship Church|38.1283|-97.9083||1201 E 69th Ave|Hutchinson|KS|67502|(620) 663-9236
+o237169167832249|Faith Free Will Baptist Church|38.8103|-97.6187|baptist|611 Willis Ave|Salina|KS|67401|(785) 825-2228|http://www.faithfreewbc.com/
+o238386159279910|Iglesia Aliento De Vida BIC|38.8128|-97.6239||1100 W Cloud St|Salina|KS|67401|(785) 577-2224||||es
+o240373090613767|Medora Community Bible Church|38.1466|-97.8492|nondenom|8311 Medora Rd|Hutchinson|KS|67502|(620) 543-2514|http://www.medorabible.org/
+o240948535735533|New Covenant Presbyterian Church|38.0823|-97.9169|presbyterian|700 E 25th Ave|Hutchinson|KS|67502|(620) 662-3399|http://www.newcovenantpc.net/
+o241318703944670|Salina Church of Christ|38.8686|-97.6114|churchofchrist|1646 N 9th St|Salina|KS|67401|(785) 827-2957|http://www.salinachurchofchrist.com
+o241853207671434|Valley Community Church|38.5566|-97.8337|nondenom|404 N Washington St #243|Marquette|KS|67464|(507) 358-4209|http://www.valleycommunitychurch.com
+o241995095810631|Countryside Covenant Church|38.3906|-97.6536||940 E Northview Ave|McPherson|KS|67460|(620) 241-4499|http://www.csidecov.com/
+o243973577521208|YWAM Cross Wind|38.1406|-97.4088||8036 N Hoover Rd|Hesston|KS|67062|(620) 327-2700|http://www.ywamcrosswind.org/
+o24410490226825|Calvary Baptist Church|38.3615|-97.6464|baptist|1200 E A Ave|McPherson|KS|67460|(620) 241-4316|https://www.sbc.net/
+o244315035827549|Salemsborg Lutheran Church|38.6961|-97.6835|lutheran|3831 W Salemsborg Rd|Lindsborg|KS|67456|(785) 668-2522|http://www.fslc.net/
+o24521235886681|Smoky Valley Baptist Church|38.5849|-97.6709|baptist|780 N Kansas St|Lindsborg|KS|67456|(785) 212-1727|http://www.smokyvalleybaptistchurch.com/
+o246695484914088|First Baptist Church|38.1686|-97.1081|baptist|402 N Vine St|Peabody|KS|66866|(620) 983-2879|http://fbctyler.org/
+o254435907355517|New Life Foursquare McPherson|38.3771|-97.6658|pentecostal|811 N Ash St|McPherson|KS|67460|(620) 241-7771|https://www.newlifemcpherson.com/timelocation
+o254663918175042|Salina Mennonite Church|38.8418|-97.6163|mennonite|600 State St|Salina|KS|67401|(785) 825-2663|http://www.salinamennonite.org/
+o255050476198326|First Presbyterian Church|38.9306|-97.2175|presbyterian|1400 N Cedar St|Abilene|KS|67410|(785) 263-3480|http://fpcabilene.org
+o25571187664549|Lone Tree Mennonite Church|38.2837|-97.4998|mennonite|758 23rd Ave|Galva|KS|67443|(620) 345-8594
+o257099353314856|Zoar Mennonite Brethren Church|38.2287|-97.7704|mennonite|400 S Walnut St|Inman|KS|67546|(620) 585-6999|http://www.zoarmb.org/
+o257576576229819|Catholic Rectory|38.9181|-97.3819|catholic|3599 Field Rd|Solomon|KS|67480|(785) 655-2221|http://www.salinadiocese.org/parishes/parishdetails.asp
+o257579065435509|Golden Plains Free Methodist Church|38.1159|-97.3466|methodist|224 NW 60th St|Newton|KS|67114|(316) 283-6584|https://sites.google.com/d/1P9L7FUI1d-eGkuMHFOPMvImujTFcvrPn/p/1BSv4I8jStNAi8jAmJBgWdwNi-snzXXvV/edit
+o258127700655306|Faith United Methodist Church|38.0875|-97.9133|methodist|820 E 30th Ave|Hutchinson|KS|67502|(620) 663-2676|http://www.hutchfaithumc.org/
+o261079595054277|Living Hope FWB Church|38.0584|-97.9156||735 E 5th Ave|Hutchinson|KS|67501|(620) 474-0823
+o26151509287184|Landmark Apostolic Church|38.8264|-97.6318|pentecostal|725 Commanche Ave|Salina|KS|67401|(785) 826-6806|http://www.apostolicsofsalina.com
+o263214544439526|Maranatha Church|38.0216|-97.9834||3115 Blanchard Ave SW|Hutchinson|KS|67501|(620) 662-6523|http://www.maranathachurch.us/
+o264751818840943|The First Baptist Church of Lindsborg|38.5804|-97.6619|baptist|1101 E Swensson St|Lindsborg|KS|67456|(785) 227-2360|http://fbctyler.org
+o266508975202511|Faith Word Fellowship|38.8586|-97.6126||1019 N 9th St|Salina|KS|67401|(785) 823-7434|http://faithwordfellowship.org
+o266837973257659|Park Place Christian Church|38.0819|-97.9353||2600 N Adams St|Hutchinson|KS|67502|(620) 662-6665|http://www.parkplacechristianchurch.org/
+o267269006810725|La Miel Covenant Church|38.8120|-97.6213||905 W Cloud St|Salina|KS|67401|(785) 342-0538|http://iglesialamiel.com/
+o267934219661284|Hutchinson Wesleyan Church|38.0641|-97.9417|methodist|528 W 10th Ave|Hutchinson|KS|67501|(620) 664-5229|http://www.1to1church.org/
+o268586347109579|Andover Lutheran Church - Windom, KS - ELCA|38.3038|-97.9040|lutheran|115 Dakota Rd|Windom|KS|67491
+o27037540549210|Meridian Baptist Church|38.0504|-97.3653|baptist|1130 W Broadway St|Newton|KS|67114|(316) 283-6380|http://www.mbcnewton.org/
+o270462401465230|Belmont Boulevard Church of the Nazarene|38.7923|-97.6112|nazarene|2632 Highland Ave|Salina|KS|67401|(785) 827-9900|http://www.belmontnaz.com
+o271279337290345|Christ the Lord Community Church|38.9145|-97.6132|nondenom|210 W Shipton Rd|Salina|KS|67401|(785) 452-9963|https://www.ctlccsalina.com/
+o27328156122576|First Mennonite Church|38.1964|-97.5193|mennonite|719 S Christian Ave|Moundridge|KS|67107|(620) 345-2546|http://www.fmccmoundridge.org/
+o275907109453885|St Mark Lutheran Church|38.7984|-97.5938|lutheran|2349 S Ohio St|Salina|KS|67401|(785) 825-7455|http://www.stmarksalina.org/
+o277752905193390|First Church of the Nazarene|38.8157|-97.5933|nazarene|1425 S Ohio St|Salina|KS|67401|(785) 823-6331|http://www.sfnaz.com/
+o279090506648624|First Baptist Church|38.3701|-97.6588|baptist|600 E Marlin St|McPherson|KS|67460|(620) 241-6400|http://www.fbcmcpherson.com
+o279397370831650|Countryside Baptist Church|38.0856|-97.9486|baptist|819 W 30th Ave|Hutchinson|KS|67502|(620) 662-4048|http://www.cbchutch.com/
+o279431128869657|RiverPoint KIDZ|38.0508|-97.3447||722 N Main St|Newton|KS|67114|(316) 804-4920|http://www.riverpointc.com/
+o280628996124803|First Pentecostal Church|38.0119|-97.9412|pentecostal|1403 S Main St|South Hutchinson|KS|67505|(620) 663-2202|http://www.fpchutch.com
+o280655949153930|Presbyterian Church|38.9191|-97.3730|presbyterian|109 N Poplar St|Solomon|KS|67480|(785) 655-3839|http://www.pcusa.org
+o28894565357992|Tenth Avenue United Methodist Church|38.0640|-97.9376|methodist|300 W 10th Ave|Hutchinson|KS|67501|(620) 663-3991|http://www.umc.org
+o29163970931270|All Nations Church|38.0509|-97.3488||225 W 7th St|Newton|KS|67114
+o29515529925170|Salina Seventh-Day Adventist Church|38.8557|-97.6145|adventist|834 N Eleventh St|Salina|KS|67401|(785) 825-0012|http://Salinasda.org/
+o30588242851766|CrossPoint Salina|38.8130|-97.6239||1100 W Cloud St|Salina|KS|67401|(785) 829-1620|http://www.crosspointnow.net
+o32018491592522|New Legacy Church|38.3828|-97.6626||1215 N Grimes St|McPherson|KS|67460|(620) 718-2067|http://newlegacychurch.com/
+o32484328582329|Grace Bible Church|38.0901|-97.9072|nondenom|1221 E 33rd Ave|Hutchinson|KS|67502|(620) 663-4740|http://www.gbchutch.com/
+o32875918670790|Zone 33 Ministries|38.0052|-97.5062||Main St Main St|Halstead|KS|67056|(316) 616-5329
+o33597175240254|First Baptist Church|38.0619|-97.9312|baptist|800 N Main St|Hutchinson|KS|67501|(620) 662-4771|http://fbchutch.org/
+o34893985588697|Salvation Army Citadel|38.0612|-97.9294|salvation|700 N Walnut St|Hutchinson|KS|67501|(620) 663-3353|http://www.salvationarmyusa.org
+o36813139461975|First Christian Church|38.8279|-97.5597|disciples|2727 E Crawford St|Salina|KS|67401|(785) 825-8296|http://salinadisciples.com/
+o38999673904736|Marion Christian Church|38.3496|-97.0162|presbyterian|140 Elm St|Marion|KS|66861|(620) 382-3122|http://www.marionchristianchurch.com/
+o40220889309538|New Jerusalem Missionary Baptist Church|38.8457|-97.6116|baptist|321 N 8th St|Salina|KS|67401|(785) 820-9100|http://njmbcsalina.com/
+o41039918349606|Moundridge Evangelical Free Church|38.2025|-97.5259||515 W Cole St|Moundridge|KS|67107|(620) 345-7577|http://www.moundridgeevfree.com
+o41958191233314|All Nations Pentecostal Church|38.0452|-97.3713|pentecostal|216 N Meridian Rd|Newton|KS|67114|(316) 283-0709
+o4266579604497|Presbytery of Northern Kansas|38.8357|-97.6119||308 S 8th St|Salina|KS|67401|(785) 825-1654|http://www.pnks.org/
+o43717382883864|FaithFront|38.3495|-97.1981|||Hillsboro|KS|67063|(620) 382-6546
+o45335994993669|Hutchinson Seventh-day Adventist Church|38.0671|-97.9129|adventist|1302 N Severance St|Hutchinson|KS|67501|(620) 662-8741|https://www.hutchsda.org/
+o48760957579401|Grace Baptist Church|38.9695|-97.0190|baptist|117 E 3rd St|Chapman|KS|67431|(785) 717-5323|https://gracebaptistchapman.churchspring.org/
+o51680257950362|First Church of the Nazarene|38.0993|-97.9397|nazarene|4290 N Monroe St|Hutchinson|KS|67502|(620) 662-1283|http://www.hutchfirstnaz.org
+o51858656276197|Good Soil Ministries|38.8402|-97.6101||119 W Iron Ave|Salina|KS|67401|(785) 643-3142|https://goodsoilministries.org
+o52158962677009|Emanuel Lutheran Church|38.0879|-97.9286|lutheran|140 E 30th Ave|Hutchinson|KS|67502|(620) 662-8622|http://www.emanuel-hutchinson.org/
+o52213171092169|Our Lady of Guadalupe Catholic Church|38.0381|-97.3520|catholic|421 S Ash St|Newton|KS|67114|(316) 283-3499|http://olgnewton.com/
+o52314409327275|King's Hiway Baptist Church|38.3888|-97.6670|baptist|1491 N Main St|McPherson|KS|67460|(620) 241-7731|http://www.kingshiwaybaptist.com
+o53359389291645|St Elizabeth Ann Seton|38.7914|-97.5960|catholic|1000 Burr Oak Ln|Salina|KS|67401|(785) 825-5282|http://stesalina.org/
+o56141401997522|United Methodist Church|38.2013|-97.5189|methodist|226 S Christian Ave|Moundridge|KS|67107|(620) 345-2124|https://moundridgeumc.com/
+o57371626984711|Our Redeemer Lutheran Church|38.0660|-97.9237|lutheran|407 E 12th Ave|Hutchinson|KS|67501|(620) 662-5642|http://www.orlhutch.org/
+o58429742847438|New Gottland Covenant Church|38.4499|-97.6114||1700 Pawnee Rd|McPherson|KS|67460|(620) 654-3690|http://www.newgottlandcc.org/
+o59334259898182|Iglesia Menonita Casa Betania|38.0417|-97.3399||510 SE 2nd St|Newton|KS|67114|(316) 644-5800||||es
+o59725524395722|Peace Lutheran Church|38.8790|-97.5072|lutheran|212 1st St|New Cambria|KS|63558
+o60636356577042|Morning Star Missionary Baptist Church|38.3690|-97.6461|baptist|1300 E Kansas Ave|McPherson|KS|67460|(620) 241-3550
+o60714826963369|Hope Church|38.0721|-97.9322||1701 N Main St|Hutchinson|KS|67502|(620) 663-2177|http://www.hopekansas.church/
+o6131260233048|Union Valley Bible Church|38.0866|-97.8858|nondenom|1916 E 30th Ave|Hutchinson|KS|67502|(620) 663-9000|http://www.unionvalleybiblechurch.com/
+o6227867029409|Kingdom Life Ministries|38.1297|-97.4279||505 S Ridge Rd|Hesston|KS|67062|(620) 327-2101|http://www.HesstonKLM.org/
+o64118342058263|Redeemer Lutheran Church|38.7985|-97.5995|lutheran|743 E Magnolia Rd|Salina|KS|67401|(785) 827-8195|http://www.redeemer-elca.org/
+o64785622563317|St. Paul Lutheran Church|38.1674|-97.1051|lutheran|213 E Division Ave|Peabody|KS|66866|(620) 983-2639
+o67745594626671|Grace Christian Church|38.0500|-97.9227||426 E Avenue B|Hutchinson|KS|67501
+o68993800938892|Trinity United Methodist Church|38.0713|-97.9310|methodist|1602 N Main St|Hutchinson|KS|67501|(620) 665-5547|http://www.trinityhutch.org/
+o71293355661022|Grace Lutheran Church|38.3761|-97.6573|lutheran|800 E 1st St|McPherson|KS|67460|(620) 241-1627|http://www.macgracelutheran.org
+o71338734821609|United Church of Culver|38.9717|-97.7606||401 Main St|Culver|KS|67484|(785) 488-5158
+o74069485036935|First Church of God|38.8226|-97.5899|pentecostal|1311 Meyer Dr|Salina|KS|67401|(785) 827-3120|http://firstchurchofgodsalina.wordpress.com/
+o75597538170530|Gods Will I Am Ministries of Church of New Wine|38.0630|-97.9270||228 E 9th Ave|Hutchinson|KS|67501|(316) 734-6996|http://Churchofnewwine.com/
+o78275020554646|Restoration Church Salina|38.8403|-97.6081||124 E Iron Ave|Salina|KS|67401||http://www.restorationsalina.com/
+o80094176448837|Roxbury United Parish|38.5498|-97.4285||108 South St|Roxbury|KS|67476|(785) 254-7373
+o81219902751160|Lutheran Church Scherer Memorial|38.9712|-97.0237|lutheran|317 W 5th St|Chapman|KS|67431|(785) 922-6272
+o84013427253086|Praise Chapel|38.0394|-97.9316||1010 S Main St|Hutchinson|KS|67501|(620) 665-6116
+o86044383528146|New Life Christian Church|38.0861|-97.9586||2930 Hendricks St|Hutchinson|KS|67502|(620) 665-5091|http://www.newlifechristianchurch.com
+o86127234488980|Iglesia Bautista La Gran Comisión|38.0493|-97.9409|baptist|421 W Ave B|Hutchinson|KS|67501|(224) 245-2629||||es
+o86451122264224|Salina Kansas, Community of Christ|38.8268|-97.6147||703 S 11th St|Salina|KS|67401|(785) 827-4683|http://www.cofchrist.org
+o86503294554566|New Hope Baptist Church|38.0570|-97.8479|baptist|4815 E 4th Ave|Hutchinson|KS|67501|(620) 662-1616|http://www.twitter.com/newhopehutch
+o87997331269416|First Presbyterian Church|38.3867|-97.6661|presbyterian|1400 N Main St|McPherson|KS|67460|(620) 241-1819|http://www.fpcmcpherson.org/
+o91399671819984|Grand Staff Ministries|38.1340|-97.7749||406 W A Ave|Buhler|KS|67522
+o95418501801964|The Zone|38.0495|-97.9143||805 E Avenue B|Hutchinson|KS|67501|(620) 665-3720
+o95697157770593|El Calvario Iglesia del Nazareno|38.0345|-97.3400||914 Washington Rd|Newton|KS|67114|(316) 283-8123||||es
+o97027266932207|Newton Seventh-Day Adventist Church|38.0442|-97.3386|adventist|202 N Walnut St|Newton|KS|67114
+o97249770463792|New Hope Evangelical Church|38.3959|-97.6607||501 Wickersham Dr|McPherson|KS|67460|(620) 245-0303|http://www.newhopemcpherson.com/
+o97748933999647|Hutchinson Friends Church|38.0687|-97.9073|quaker|1200 E 14th Ave|Hutchinson|KS|67501|(620) 665-6955|http://friendschurch.org
+o98506936844810|Eastwood Church of Christ|38.0817|-97.9218|churchofchrist|2500 N Plum St|Hutchinson|KS|67502|(620) 662-3923|http://eastwoodcofc.com/
+o99965055429145|Community Church of the Brethren|38.0709|-97.9130|mennonite|1600 N Severance St|Hutchinson|KS|67501|(620) 665-6098|http://www.brethren.org/church/45028-Community.html
+r9505004|First Baptist Church|38.8226|-97.5959|baptist|843 Lewis Avenue|Salina|KS|67401|(785) 825-4643|http://www.firstbaptistchurchsalina.com
+w1003275643|First United Methodist Church|38.0514|-97.3455|methodist|801 N Main St|Newton|KS|67114|(316) 283-2150|http://www.firstchurchnewton.org/
+w1003560222|First Mennonite Church|38.0422|-97.3396|mennonite|429 E 1st St|Newton|KS|67114|(316) 283-0273|http://www.firstmennonitenewton.org/
+w1003563399|New Life Assembly of God|38.0352|-97.3407|pentecostal|818 Washington Rd|Newton|KS|67114|(316) 283-2782
+w1007422452|Hutchinson Gospel Chapel|38.0759|-97.9599|nondenom|2005 Hendricks Street|Hutchinson|KS|67501|(620) 200-7127|https://www.hutchgospelchapel.org/|Su 11:15
 w1052866829|Saint Patricks Church|38.9806|-97.0070|||Chapman|KS
-w1073399612|Bethel Mennonite Church|38.2112|-97.7748|mennonite||Inman|KS
+w1073399612|Bethel Mennonite Church|38.2112|-97.7748|mennonite|256 8th Ave|Inman|KS|67546|(620) 585-6964|http://bethelinman.org/
 w1132558431|Catlin Church|38.2252|-97.1337|||Peabody|KS
-w1148069070|First Christian Church|38.3689|-97.6692|disciples||McPherson|KS
-w1173243138|Faith Baptist Church|38.8116|-97.6018|baptist|639 Max Avenue|Salina|KS|67401
-w1177592053|Hesston United Methodist Church|38.1453|-97.4264|methodist||Hesston|KS
-w1177592054|Whitestone Mennonite Church|38.1458|-97.4299|mennonite||Hesston|KS
-w1177592055|Hesston Mennonite Church|38.1343|-97.4320|mennonite||Hesston|KS
-w1190575787|Revolution Church|38.8295|-97.6256|mennonite|624 South Broadway Boulevard|Salina|KS|67401|(785) 825-4488|||w
-w1201210270|Heartland Worship Center|38.8399|-97.6118|pentecostal|118 South 8th Street|Salina|KS|67401
-w126866781|Hillsboro United Methodist Church|38.3476|-97.1936|methodist||Hillsboro|KS
-w1282530892|Shalom Mennonite Church|38.0432|-97.3315|mennonite||Newton|KS
-w1282632012|Hesston MB Church|38.1381|-97.4392|mennonite||Hesston|KS
-w1317322326|Grace Community Church|38.0247|-97.3539|nondenom||Newton|KS
-w1317477501|Newton Christian Church|38.0250|-97.3438|||Newton|KS
-w1318487644|Saint Matthew's Episcopal Church|38.0663|-97.3490|episcopal|2001 Windsor Drive|Newton|KS|67114
-w1318488828|First Presbyterian Church|38.0522|-97.3671|presbyterian||Newton|KS
-w1428407000|Rosebank Church|38.6243|-97.0774|||Hope|KS
-w1428827684|Strassburg Church|38.3992|-97.0776|||Marion|KS
-w1446401585|Covenant Church|38.5730|-97.6782|||Lindsborg|KS
-w1490796227|Eastmoor United Methodist Church|38.3480|-97.0058|methodist||Marion|KS
-w1491844353|Saint John's Episcopal Church|38.9203|-97.2137|episcopal|519 North Buckeye Avenue|Abilene|KS|67410
-w1492288693|Grace Episcopal Church|38.0761|-97.9326|episcopal|2 Hyde Park Drive|Hutchinson|KS|67502
+w1148069070|First Christian Church|38.3689|-97.6692|disciples|101 S Walnut St|McPherson|KS|67460|(620) 241-1390|https://www.fccmac.com/
+w1173243138|Faith Baptist Church|38.8116|-97.6018|baptist|639 Max Avenue|Salina|KS|67401|(785) 337-9377|http://www.faithofandover.org
+w1177592053|Hesston United Methodist Church|38.1453|-97.4264|methodist|606 N Ridge Rd|Hesston|KS|67062|(620) 327-4305|http://hesstonumc.org/
+w1177592054|Whitestone Mennonite Church|38.1458|-97.4299|mennonite|629 Crescent Dr|Hesston|KS|67062|(620) 327-4123|http://www.whitestonemc.com/
+w1177592055|Hesston Mennonite Church|38.1343|-97.4320|mennonite|309 S Main St|Hesston|KS|67062|(620) 327-4885|http://www.hesstonmc.org/
+w1190575787|Revolution Church|38.8295|-97.6256|mennonite|624 South Broadway Boulevard|Salina|KS|67401|(785) 825-4488|http://www.revo.church/||w
+w1201210270|Heartland Worship Center|38.8399|-97.6118|pentecostal|118 South 8th Street|Salina|KS|67401|(785) 823-2801|http://www.hwcsalina.org/
+w126866781|Hillsboro United Methodist Church|38.3476|-97.1936|methodist|905 E D St|Hillsboro|KS|67063|(620) 947-5643|http://www.umc.org/
+w1282530892|Shalom Mennonite Church|38.0432|-97.3315|mennonite|800 E 1st St|Newton|KS|67114|(316) 283-7395|http://www.shalomnewton.org
+w1282632012|Hesston MB Church|38.1381|-97.4392|mennonite|610 W Randall St|Hesston|KS|67062|(620) 327-2847|https://www.hesstonmb.church
+w1317322326|Grace Community Church|38.0247|-97.3539|nondenom|1600 S Anderson Rd|Newton|KS|67114|(316) 283-2554|http://gccnewton.com/
+w1317477501|Newton Christian Church|38.0250|-97.3438||210 Southport Dr|Newton|KS|67114|(316) 283-5998|http://www.newtoncc.church/
+w1318487644|Saint Matthew's Episcopal Church|38.0663|-97.3490|episcopal|2001 Windsor Drive|Newton|KS|67114|(316) 283-3310|http://www.stmatthewsnewton.org/
+w1318488828|First Presbyterian Church|38.0522|-97.3671|presbyterian|900 Columbus Ave|Newton|KS|67114|(316) 283-0504|http://firstpresnewton.org/
+w1428407000|Rosebank Church|38.6243|-97.0774||1701 200 Ave|Hope|KS|67475
+w1428827684|Strassburg Church|38.3992|-97.0776|baptist|2249 Pawnee Rd|Marion|KS|66861|(620) 381-4456|http://www.strassburgbaptistchurch.com/
+w1446401585|Covenant Church|38.5730|-97.6782||102 S Washington St|Lindsborg|KS|67456|(785) 227-2447|http://www.lindsborgcov.org/
+w1490796227|Eastmoor United Methodist Church|38.3480|-97.0058|methodist|105 Eastmoor Dr|Marion|KS|66861|(620) 382-3121|http://www.eastmoorumc.org/
+w1491844353|Saint John's Episcopal Church|38.9203|-97.2137|episcopal|519 North Buckeye Avenue|Abilene|KS|67410|(785) 263-3592|http://www.stjohnsabileneks.org/
+w1492288693|Grace Episcopal Church|38.0761|-97.9326|episcopal|2 Hyde Park Drive|Hutchinson|KS|67502|(620) 662-8024|http://www.gracechurchhutch.org/
 w1513841562|First Church of Christ, Scientist|38.0688|-97.9315|other|14 East 14th Avenue|Hutchinson|KS
-w1515049865|Westside Baptist Church|38.0665|-97.9395|baptist|400 West 12th Avenue|Hutchinson|KS||(620) 662-6262|https://www.wbchutch.com/
-w1593549644|New Gottland Church|38.4390|-97.6110|||New Gottland|KS
+w1515049865|Westside Baptist Church|38.0665|-97.9395|baptist|400 West 12th Avenue|Hutchinson|KS|67501|(620) 662-6262|https://www.wbchutch.com/
+w1593549644|New Gottland Church|38.4390|-97.6110|lutheran|1822 17th Ave|New Gottland|KS|67460|(620) 654-3421|https://newgottlandlutheran.wordpress.com/
 w209463899|Place of Meditation|38.9119|-97.2131|||Abilene|KS
-w469560109|Journey Mennonite Church|38.3720|-97.6652|mennonite|201 East Euclid Street|McPherson|KS|67460
-w540055476|Emmanuel Foursquare Church|38.8133|-97.5907|pentecostal|1325 East Cloud Street|Salina|KS|67401
+w469560109|Journey Mennonite Church|38.3720|-97.6652|mennonite|201 East Euclid Street|McPherson|KS|67460|(620) 504-6444|http://journeymennonite.org/
+w540055476|Emmanuel Foursquare Church|38.8133|-97.5907|pentecostal|1325 East Cloud Street|Salina|KS|67401|(785) 825-1943|http://www.efcsalina.com
 w543987697|St Joseph Catholic Church|38.3902|-97.6595|catholic||McPherson|KS
-w553857784|Messiah Lutheran Church|38.5783|-97.6725|lutheran||Lindsborg|KS
-w555936280|St. Teresa's|38.0581|-97.9280|catholic||Hutchinson|KS||(620) 665-5163|https://saintteresahutchinson.com/
+w553857784|Messiah Lutheran Church|38.5783|-97.6725|lutheran|402 N 1st St|Lindsborg|KS|67456|(785) 227-3977|http://www.melclindsborg.org
+w555936280|St. Teresa's|38.0581|-97.9280|catholic|211 E 5th Ave|Hutchinson|KS|67501|(620) 665-5163|https://saintteresahutchinson.com/
 w585824191|Historic Church|38.3477|-97.2003|mennonite||Hillsboro|KS
-w585957922|Church of the Brethren|38.3713|-97.6443|mennonite||McPherson|KS
+w585957922|Church of the Brethren|38.3713|-97.6443|mennonite|200 N Carrie St|McPherson|KS|67460|(620) 241-1109|https://macbrethren.org/
 w643161847|All Saints Orthodox Christian Church|38.7871|-97.6370|orthodox|2818 Scanlan Avenue|Salina|KS|67401|(785) 823-3735|https://www.salinaorthodox.com/
-w659052815|Saintm Anne's Epicopal Church|38.3670|-97.6675|episcopal|105 West Sutherland Street|McPherson|KS|67460
+w659052815|Saintm Anne's Epicopal Church|38.3670|-97.6675|episcopal|105 West Sutherland Street|McPherson|KS|67460|(620) 241-0298|http://stannesmac.org
 w681533901|Holy Transfiguration Orthodox Christian Church|38.3544|-97.2030|orthodox|116 North Washington Street|Hillsboro|KS|67063|(620) 947-4030|https://holytransfigurationhillsboro.org/|We 18:30-19:15; Sa 18:30-19:45; Su 10:00-11:45
 w684702946|Sacred Heart Roman Catholic Cathedral|38.8411|-97.6121|catholic|118 North 9th Street|Salina|KS|67401|(785) 823-7221|https://shcathedral.com/
-w684708595|University United Methodist Church|38.8147|-97.6090|methodist||Salina|KS
-w684874909|First Presbyterian Church|38.8355|-97.6120|presbyterian||Salina|KS
-w684874910|Saint John's Lutheran Church|38.8354|-97.6108|lutheran||Salina|KS|||https://www.sjlchurch.com/
-w684874918|Christ Cathedral|38.8394|-97.6121|episcopal|138 South 8th Street|Salina|KS|67401
-w684874938|Immanuel Lutheran Church|38.8363|-97.6100|lutheran||Salina|KS|||https://immanuelsalina.org/
-w684888451|First Methodist Church|38.8411|-97.6111|methodist||Salina|KS
-w684927142|Sunrise Presbyterian Church|38.8194|-97.5978|presbyterian||Salina|KS
-w685008485|Grand Avenue United Methodist Church|38.8530|-97.6117|methodist||Salina|KS
-w685022649|Trinity Lutheran Church|38.8269|-97.6132|lutheran||Salina|KS
-w685022657|Salina Baptist Church|38.8305|-97.6161|baptist||Salina|KS
-w685022658|Saint Mary's Catholic Church|38.8121|-97.6066|catholic||Salina|KS
-w685023905|Church of the Cross|38.8142|-97.6192|methodist||Salina|KS
-w685023908|Saint John's Missionary Baptist Church|38.8376|-97.6231|baptist||Salina|KS
-w685039004|Salina Heights Christian Church|38.8128|-97.5984|||Salina|KS
-w760590683|CrossWay Bible Church|38.0449|-97.1289|nondenom||Elbing|KS
-w760593712|Zion Menonite Church|38.0569|-97.1271|mennonite||Elbing|KS
-w765520130|East Side United Methodist Church|38.0505|-97.3194|methodist||Newton|KS
-w804126055|Grace Community Church|38.3605|-97.1981|nondenom||Hillsboro|KS
-w804126065|HIllsboro MB Church|38.3506|-97.1913|mennonite||Hillsboro|KS
+w684708595|University United Methodist Church|38.8147|-97.6090|methodist|1509 S Santa Fe Ave|Salina|KS|67401|(785) 825-9505|http://theuumc.org/
+w684874909|First Presbyterian Church|38.8355|-97.6120|presbyterian|308 S 8th St|Salina|KS|67401|(785) 825-0226|http://www.fpcsalina.org/
+w684874910|Saint John's Lutheran Church|38.8354|-97.6108|lutheran|302 S 7th St|Salina|KS|67401|(785) 825-5081|https://www.sjlchurch.com/
+w684874918|Christ Cathedral|38.8394|-97.6121|episcopal|138 South 8th Street|Salina|KS|67401|(785) 827-4440|http://www.christcathedralsalina.org/
+w684874938|Immanuel Lutheran Church|38.8363|-97.6100|lutheran|255 S 7th St|Salina|KS|67401|(785) 825-4750|https://immanuelsalina.org/
+w684888451|First Methodist Church|38.8411|-97.6111|methodist|122 N 8th St|Salina|KS|67401|(785) 825-0228|http://www.salinafirst.com/
+w684927142|Sunrise Presbyterian Church|38.8194|-97.5978|presbyterian|825 E Beloit Ave|Salina|KS|67401|(785) 823-6344|http://sunrisepresbyterian.com/
+w685008485|Grand Avenue United Methodist Church|38.8530|-97.6117|methodist|304 W Grand Ave|Salina|KS|67401|(785) 823-6272|http://umc.org
+w685022649|Trinity Lutheran Church|38.8269|-97.6132|lutheran|702 S 9th St|Salina|KS|67401|(785) 823-7151|http://www.trinitysalina.org/
+w685022657|Salina Baptist Church|38.8305|-97.6161|baptist|703 S Eleventh St|Salina|KS|67401|(785) 262-9945|https://www.salinabible.org
+w685022658|Saint Mary's Catholic Church|38.8121|-97.6066|catholic|230 E Cloud St|Salina|KS|67401|(785) 827-5575|https://stmsalina.org/
+w685023905|Church of the Cross|38.8142|-97.6192|methodist|1600 Rush St|Salina|KS|67401|(785) 825-5170|http://www.coc-salina.org/
+w685023908|Saint John's Missionary Baptist Church|38.8376|-97.6231|baptist|215 S Chicago St|Salina|KS|67401|(785) 827-7082|http://www.stjohnsmbc.com/
+w685039004|Salina Heights Christian Church|38.8128|-97.5984||801 E Cloud St|Salina|KS|67401|(785) 823-7050|http://www.salinaheights.com
+w760590683|CrossWay Bible Church|38.0449|-97.1289|nondenom|15716 NW 150th St|Elbing|KS|67114|(316) 799-2053|http://www.crosswaybibleks.org
+w760593712|Zion Menonite Church|38.0569|-97.1271|mennonite|525 N Main St|Elbing|KS|67041|(316) 799-2071|http://www.zionmenno.org/
+w765520130|East Side United Methodist Church|38.0505|-97.3194|methodist|1520 E Broadway St|Newton|KS|67114|(316) 283-6446|http://www.umc.org
+w804126055|Grace Community Church|38.3605|-97.1981|nondenom|613 N Adams St|Hillsboro|KS|67063|(620) 947-0202|http://gcfhillsboro.com/
+w804126065|HIllsboro MB Church|38.3506|-97.1913|mennonite|300 Prairie Pointe|Hillsboro|KS|67063|(620) 947-3144|http://www.hillsboromb.com/
 w804126081|Park View Church|38.3464|-97.2043|||Hillsboro|KS
-w911194393|1st Mennonite Church|38.3527|-97.2057|mennonite||Hillsboro|KS
-w911194408|Cottonwood Valley Baptist Church|38.3494|-97.2053|baptist||Hillsboro|KS
-w911707615|Zion Luteran Church|38.3538|-97.2016|lutheran||Hillsboro|KS
-w911707635|Trinity Church|38.3511|-97.2119|mennonite||Hillsboro|KS
+w911194393|1st Mennonite Church|38.3527|-97.2057|mennonite|102 S Ash St|Hillsboro|KS|67063|(620) 947-5662|http://mennoniteusa.org
+w911194408|Cottonwood Valley Baptist Church|38.3494|-97.2053|baptist|315 S Main St|Hillsboro|KS|67063|(620) 266-8422
+w911707615|Zion Luteran Church|38.3538|-97.2016|lutheran|106 N Lincoln St|Hillsboro|KS|67063|(620) 947-3522|http://www.zionnewton.com
+w911707635|Trinity Church|38.3511|-97.2119|mennonite|211 Elm St|Hillsboro|KS|67063|(620) 947-3824|https://www.trinitymennonitehillsboroks.com/bulletins

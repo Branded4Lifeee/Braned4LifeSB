@@ -1,47 +1,91 @@
-n2547853944|St. Mary's Catholic Church|45.4683|-98.4813|catholic||Aberdeen|SD
-n2547853945|North Highland United Methodist Church|45.4807|-98.4783|methodist|620 15th Avenue NE|Aberdeen|SD|57401||https://northhighlandumc.org/
-n2552021998|Trinity Lutheran Church & School|45.4550|-98.4740|lutheran|915 S Dakota Street|Aberdeen|SD|57401||https://trinityaberdeen.org/
-n2555153115|Good Shepherd Lutheran Church|45.4804|-98.4752|lutheran|1429 North Dakota Street|Aberdeen|SD|57401||https://goodshepherdaberdeen.org/
-n2556757122|Aberdeen First Assembly of God|45.4897|-98.5089|pentecostal||Aberdeen|SD
-n2559420552|Saint Paul's Lutheran Church|45.4584|-98.4920|lutheran|214 SW 7th Avenue|Aberdeen|SD|57401||https://stpaulsaberdeen.org/
-n2562424614|First United Methodist Church|45.4598|-98.4870|methodist||Aberdeen|SD
-n2569209341|First Reformed Church|45.4558|-98.4749|reformed|818 9th Avenue SE|Aberdeen|SD|57401
+n2547853944|St. Mary's Catholic Church|45.4683|-98.4813|catholic|409 2nd Ave NE|Aberdeen|SD|57401|(605) 229-4422|https://www.blessedsacramentparishes.org/
+n2547853945|North Highland United Methodist Church|45.4807|-98.4783|methodist|620 15th Avenue NE|Aberdeen|SD|57401|(605) 226-1279|https://northhighlandumc.org/
+n2552021998|Trinity Lutheran Church & School|45.4550|-98.4740|lutheran|915 S Dakota Street|Aberdeen|SD|57401|(605) 225-6081|https://trinityaberdeen.org/
+n2555153115|Good Shepherd Lutheran Church|45.4804|-98.4752|lutheran|1429 North Dakota Street|Aberdeen|SD|57401|(605) 229-0846|https://goodshepherdaberdeen.org/
+n2556757122|Aberdeen First Assembly of God|45.4897|-98.5089|pentecostal|1424 24th Ave NW|Aberdeen|SD|57401|(605) 225-5322|http://afa.church/
+n2559420552|Saint Paul's Lutheran Church|45.4584|-98.4920|lutheran|214 SW 7th Avenue|Aberdeen|SD|57401|(605) 225-1847|https://stpaulsaberdeen.org/
+n2562424614|First United Methodist Church|45.4598|-98.4870|methodist|503 S Jay St #8|Aberdeen|SD|57401|(605) 225-6033|http://aberdeenfaithchurch.blogspot.com/
+n2569209341|First Reformed Church|45.4558|-98.4749|reformed|818 9th Avenue SE|Aberdeen|SD|57401|(605) 824-8108
 n2569254871|Seventh Day Adventist Church|45.4530|-98.4750|adventist|825 12th Avenue SE|Aberdeen|SD|57401||https://www.adventist.org/
-n2577653385|Saint Elizabeth Ann Seton Catholic Church|45.4527|-98.1011|catholic|107 East 7th Avenue|Groton|SD|57445|(605) 397-8448
+n2577653385|Saint Elizabeth Ann Seton Catholic Church|45.4527|-98.1011|catholic|107 East 7th Avenue|Groton|SD|57445|(605) 397-8448|http://www.grotonseas.com/
 n2577767583|Emmanuel Lutheran Church|45.4555|-98.1007|lutheran|1006 North 2nd Street|Groton|SD|57445|(605) 397-2354|https://www.grotonsdchurches.com/emmanuel/
 n2577769931|Saint John's Lutheran Church|45.4489|-98.1005|lutheran|308 North 2nd Street|Groton|SD|57445|(605) 397-2386|https://lutheransonline.com/
-n2577773363|Christian & Missionary Alliance Church|45.4527|-98.0992|other|706 North Main Street|Groton|SD|57445
-n2577773382|United Methodist Church|45.4544|-98.1021|methodist|906 North 1st Street|Groton|SD|57445|(605) 397-8270
+n2577773363|Christian & Missionary Alliance Church|45.4527|-98.0992|other|706 North Main Street|Groton|SD|57445|(605) 824-4620|http://www.grotonalliance.org/
+n2577773382|United Methodist Church|45.4544|-98.1021|methodist|906 North 1st Street|Groton|SD|57445|(605) 397-8270|https://calendar.churchart.com/calendar/2330523
 n357080777|Apostolic Church|45.9233|-98.3940|pentecostal||Ellendale|SD
 n357080847|Aurland Church|45.7705|-98.4151|||Frederick|SD
 n357081066|Bethany Church|45.2150|-98.3804|||Brentford|SD
 n357085619|Peace Lutheran Church|45.8792|-98.2908|lutheran||Hecla|SD
 n357087223|Scatterwood Church|45.2305|-98.7407|||Aberdeen|SD
-n357088389|Trinity Church|45.2303|-98.6568|||Northville|SD
+n357088389|Trinity Church|45.2303|-98.6568|lutheran|14908 377th Ave|Northville|SD|57460|(605) 887-3112|http://www.trinity57460.blogspot.com/
 n357095851|Saint Johns Lutheran Church|45.3597|-98.6193|lutheran||Aberdeen|SD
-n357095854|Scandinavian Lutheran Church|45.3576|-98.3302|lutheran||Stratford|SD
+n357095854|Scandinavian Lutheran Church|45.3576|-98.3302|lutheran|13993 395th Ave|Stratford|SD|57401|(605) 229-4587|https://give.tithe.ly/
 n357095920|Seventh Day Adventist Church|45.4597|-98.4826|adventist||Aberdeen|SD
-n357097981|Augustana Church|45.5994|-98.0007|||Claremont|SD
+n357097981|Augustana Church|45.5994|-98.0007|lutheran||Claremont|SD|57432
 n357098128|Finnish Church|45.8789|-98.4140|||Frederick|SD
 n357752353|Aurdal Church|45.9403|-98.7090|||Ellendale|ND
 n357754471|Episcopal Church|45.9511|-98.2512|episcopal||Hecla|ND
 n357754717|Finnish Church|45.9366|-98.2982|||Hecla|ND
-r3365087|Saint Thomas Aquinas Newman Center|45.4489|-98.4831|catholic|310 15th Avenue SE|Aberdeen|SD|57401||https://nsunewman.com/
+o106609077220133|Northern Plains Baptist Church|45.4482|-98.4340|baptist|1604 Melgaard Rd S|Aberdeen|SD|57401|(605) 229-1193|http://www.northernplainsbaptist.com/
+o110185605575671|St Mark's Episcopal Church|45.4801|-98.4820|episcopal|1410 N Kline St|Aberdeen|SD|57401|(605) 225-0474|https://www.stmarks-upland.org
+o114839426820290|Zion Christian Fellowship|45.4565|-98.4541||824 S Roosevelt St|Aberdeen|SD|57401|(605) 226-2172|http://zionchristianfellowship.com/
+o125717777886061|Sovereign Grace Church|45.4802|-98.4818|baptist|1410 Kline St N|Aberdeen|SD|57401|(605) 725-0555|http://www.sgaberdeen.org
+o127939558398566|Trinity Episcopal Church|45.4483|-98.0973|episcopal|298 N 3rd St|Groton|SD|57445
+o137200592968550|St John's Lutheran Church LCMC|45.8821|-98.1486|lutheran|511 Main St|Hecla|SD|57446|(605) 994-2355
+o153040847615510|First Church Of The Nazarene|45.4455|-98.4554|nazarene|1720 S Roosevelt St|Aberdeen|SD|57401|(605) 225-7384|http://thecornerinaberdeen.org
+o174314820704435|Calvary Chapel Community Church|45.4688|-98.4865|nondenom|302 N Lincoln St #7|Aberdeen|SD|57401|(605) 225-2377|http://www.calvarychapel.com
+o178686348120787|Brentford Congregational United Church of Christ|45.1592|-98.3241|ucc|310 Mc Caughey Ave|Brentford|SD|57429||https://www.ucc.org/
+o186442146644834|Presentation Sisters-House|45.4833|-98.4910||224 15th Ave NW|Aberdeen|SD|57401|(605) 229-5290|http://www.presentationsisters.org
+o191584818399707|Aberdeen Alliance Church|45.4528|-98.4544||1106 S Roosevelt St|Aberdeen|SD|57401|(605) 225-9724|https://www.aberdeenalliance.org
+o193690600836823|Sacred Heart Parish|45.4625|-98.4805|catholic|502 2nd Ave SE|Aberdeen|SD|57401|(605) 225-7065|https://www.blessedsacramentparishes.org/
+o194208116957287|First Presbyterian Church|45.4613|-98.4825|presbyterian|318 S Kline St|Aberdeen|SD|57401|(605) 225-6753|http://www.firstpresbyterianchurchaberdeen.com/
+o196442600090617|St Paul's Lutheran Church|45.8294|-98.5060|lutheran|3rd Ave|Frederick|SD|57441|(605) 329-2055
+o197271460549661|Congregational Church|45.4474|-98.1032|ucc|201 N Broadway St|Columbia|SD|57433|(605) 396-2412
+o199186896223400|St. Paul's Lutheran Church - Ferney, SD|45.3278|-98.0985|lutheran|301 S 2nd Ave|Groton|SD|57439|(605) 395-6420|http://stpaulferney.com/
+o199497921116992|Arise Church|45.4456|-98.4553||1720 S Roosevelt St|Aberdeen|SD|57401|(605) 622-0412|https://arisechurchsd.org/
+o205320746208102|Tu Palabra es la Verdad|45.4667|-98.4804||506 1st Ave NE Ste 1|Aberdeen|SD|57401|(605) 216-9797
+o205510641349307|Trinity Lutheran Church|45.7616|-98.2128|lutheran|203 Pine St #7|Houghton|SD|57449|(605) 885-6368|https://www.lcms.org
+o210035320590649|St. Johns Lutheran Church Rural Aberdeen|45.3589|-98.6082|lutheran|37900 140th St|Aberdeen|SD|57401|(605) 228-4032
+o229898090324000|St Johns Lutheran Church|45.6118|-98.3127|lutheran|23 N James St|Columbia|SD|57433|(605) 396-2349
+o244992117233344|Our Savior Lutheran Church|45.4725|-98.4835|lutheran|624 N Jay St #15|Aberdeen|SD|57401|(605) 225-7106|http://www.oursaviorlutheranchurchaberdeen.com/
+o254728995015708|Holy Cross Lutheran Church|45.4765|-98.5109|lutheran|1020 Convention Ctr Dr|Aberdeen|SD|57401|(605) 226-0092|http://www.holycrosslutheranchurch.com
+o26415237851505|Calvary Baptist Church|45.4733|-98.4963|baptist|515 8th Ave NW|Aberdeen|SD|57401|(605) 225-1866|http://www.experiencecalvary.org
+o271995947130756|United Methodist Church Hecla|45.8824|-98.1515|methodist|321 Main St|Hecla|SD|57446|(605) 994-2335
+o272706480210033|Family Worship Center|45.4699|-98.4965||435 5th Ave NW|Aberdeen|SD|57401|(605) 225-5444|http://fwcaberdeen.com/
+o280213409699735|Assembly of God-First|45.4832|-98.5103|pentecostal|Highway 281|Aberdeen|SD|57401|(605) 225-5322|http://www.1cause.org
+o28771178276945|Christian Worship Hour|45.4595|-98.4634||1623 6th Ave SE|Aberdeen|SD|57401|(605) 725-2770|http://www.cwh.org/
+o4339834525051|Cresbard Methodist Church|45.1688|-98.9468|methodist|304 Bryant Ave|Cresbard|SD|57435|(605) 324-3665|http://www.umc.org
+o46400341469279|St Paul Lutheran Church|45.7208|-98.9391|lutheran|730 Sherman St|Leola|SD|57456|(605) 439-3531|http://www.lcms.org
+o50228948972338|Abiding Love Fellowship|45.4780|-98.4761||1204 N Penn St #5|Aberdeen|SD|57401|(605) 252-2894|http://alffaithfulandtrue.com/
+o53349391717948|Aldersgate Church|45.4594|-98.4869||502 S Lincoln St|Aberdeen|SD|57401|(605) 225-5680|http://www.AldersgateSD.org/
+o58161989210094|Northern Plains Deliverance Ministry|45.4629|-98.4877|pentecostal|201 S Main St|Aberdeen|SD|57401|(605) 290-2433|https://northplaindel.com/
+o59388817367296|Fairview Baptist Church|45.4885|-98.4736|baptist|901 24th Ave NE|Aberdeen|SD|57401|(605) 226-4956|http://publishpath.com
+o64039579344979|The Refuge Church of Aberdeen|45.4730|-98.4681||1302 8th Ave NE|Aberdeen|SD|57401|(605) 225-6090|http://ourrefuge.church/
+o7168830836308|Aberdeen Wesleyan Church|45.4749|-98.4631|methodist|1701 8th Ave NE|Aberdeen|SD|57401|(605) 225-2873|http://aberdeenwesleyan.org
+o74134008211932|New Life Fellowship|45.4729|-98.4990||619 8th Ave NW|Aberdeen|SD|57401|(605) 262-2002|http://www.newlifeaberdeen.org/
+o7703033834397|Journey Church|45.4566|-98.4959||804 S 5th St Unit C|Aberdeen|SD|57401|(605) 262-0514|http://www.thejourneyaberdeen.com/
+o80821382827385|Freedom Church|45.4698|-98.4137||516 Production St #200|Aberdeen|SD|57401|(605) 725-0777|http://www.freedomchurch.online/
+o85223959323660|Immanuel Bible Church|45.4706|-98.4908|nondenom|424 N 2nd St #14|Aberdeen|SD|57401|(605) 225-0555|http://www.ibc-aberdeen.org/
+o87855226619780|Aberdeen Christian Fellowship|45.4639|-98.4842||214 1st Ave SE|Aberdeen|SD|57401|(605) 226-2331|http://www.aberdeenchristianfellowship.com
+o92077639562604|Prince of Peace Lutheran Church|45.8816|-98.1451|lutheran|702 Pine St|Hecla|SD|57446|(605) 994-2145
+o93419983363020|Northwestern Community Church|45.1552|-98.5026|nondenom|223 4th Ave|Mellette|SD|57461|(605) 887-3148
+o96972001837592|Our Lady of Perpetual Help Leola|45.7228|-98.9361|catholic|1000 Main St|Leola|SD|57456|(605) 439-3251|https://www.ourladyleola.org/
+r3365087|Saint Thomas Aquinas Newman Center|45.4489|-98.4831|catholic|310 15th Avenue SE|Aberdeen|SD|57401|(605) 229-1011|https://nsunewman.com/
 w1076106601|Zion Lutheran Church|45.4458|-98.4886|lutheran|1732 South Main Street|Aberdeen|SD|57401|(605) 225-6755|https://zionlutheranaberdeen.org/
-w1205948161|Richland Church|45.3310|-98.8277||36781 142nd Street|Mina|SD|57451||http://www.richlandchurch.org/
-w1211636286|Bethlehem Lutheran Church|45.4640|-98.4623|lutheran|Milwaukee Avenue Southeast|Aberdeen|SD|57401
+w1205948161|Richland Church|45.3310|-98.8277||36781 142nd Street|Mina|SD|57451|(605) 225-7004|http://www.richlandchurch.org/
+w1211636286|Bethlehem Lutheran Church|45.4640|-98.4623|lutheran|Milwaukee Avenue Southeast|Aberdeen|SD|57401|(605) 225-9740|http://www.bethlehemaberdeen.org/
 w1251767617|St. Paul Lutheran Church|45.3183|-98.3031|lutheran||Stratford|SD
 w1395881435|First Congregational Church|45.0503|-98.0966|ucc||Turton|SD
-w1395881445|Ste. Joseph's Catholic Church|45.0469|-98.0964|catholic||Turton|SD
+w1395881445|Ste. Joseph's Catholic Church|45.0469|-98.0964|catholic||Turton|SD|57477|(605) 897-6653
 w251713825|First Presbyterian Church|45.4488|-98.0991|presbyterian|300 North Main Street|Groton|SD|57445|(605) 397-8323|https://www.grotonsdchurches.com/
-w506135940|Zion Lutheran Church|45.9998|-98.5263|lutheran||Ellendale|ND
-w515659022|Old Apostolic Lutheran Church|45.4609|-98.5068|pentecostal|1223 4th Avenue Southwest|Aberdeen|SD|57401||https://www.oldapostoliclutheranchurch.org/aberdeen
-w562501090|Saint John's Lutheran Church|45.3249|-98.4923|lutheran|110 East Main Street|Warner|SD|57479|||Su 08:00
-w563091706|Plymouth Congregational UCC|45.4445|-98.4942|ucc|401 West Melgaard Road|Aberdeen|SD|57401|||Su 10:00
-w563125853|Church of Christ|45.4447|-98.4862|churchofchrist|1801 South Lincoln Street|Aberdeen|SD|57401
+w506135940|Zion Lutheran Church|45.9998|-98.5263|lutheran|121 2nd St S|Ellendale|ND|58436|(701) 349-4147|http://www.zionlutheranellendale.com
+w515659022|Old Apostolic Lutheran Church|45.4609|-98.5068|pentecostal|1223 4th Avenue Southwest|Aberdeen|SD|57401|(605) 226-3279|https://www.oldapostoliclutheranchurch.org/aberdeen
+w562501090|Saint John's Lutheran Church|45.3249|-98.4923|lutheran|110 East Main Street|Warner|SD|57479|(605) 229-0428|http://www.stjohnlutheranwarner.com|Su 08:00
+w563091706|Plymouth Congregational UCC|45.4445|-98.4942|ucc|401 West Melgaard Road|Aberdeen|SD|57401|(605) 225-2557|https://plymouthaberdeen.com/|Su 10:00
+w563125853|Church of Christ|45.4447|-98.4862|churchofchrist|1801 South Lincoln Street|Aberdeen|SD|57401|(605) 225-3621|http://www.aberdeenchurchofchrist.net/
 w588226313|First Baptist Church|45.4437|-98.4656|baptist|1500 East Melgaard Road|Aberdeen|SD|57401||https://fbcaberdeen.com/
 w626482960|Northwestern united methodist church|45.1552|-98.5026|methodist|223 4th Avenue|Mellette|SD|57461
 w627197068|The Corner in Aberdeen|45.4455|-98.4554||1720 South Roosevelt Street|Aberdeen|SD|57401
 w864224685|United Methodist Church|45.1695|-98.9466|methodist||Cresbard|SD
-w864224745|Concordia Lutheran Church|45.1698|-98.9502|lutheran||Cresbard|SD
+w864224745|Concordia Lutheran Church|45.1698|-98.9502|lutheran|307 Swift Ave|Cresbard|SD|57435|(605) 324-3318
 w899276738|Sacred Heart|45.6499|-98.4985|catholic||Westport|SD

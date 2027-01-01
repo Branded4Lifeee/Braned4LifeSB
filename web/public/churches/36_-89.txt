@@ -1,18 +1,18 @@
-n12034021150|First Christian Church|36.6112|-88.3033|disciples||Murray|KY
-n12034021165|Murray First United Methodist Church|36.6095|-88.3033|methodist||Murray|KY
-n12034021172|First Baptist Church of Murray|36.6091|-88.3018|baptist||Murray|KY
-n12034021174|Greater Hope Missionary Baptist|36.5961|-88.3022|baptist||Murray|KY
-n12034021288|Eastwood Baptist Church|36.6157|-88.2782|baptist||Murray|KY
-n12034051817|Memorial Baptist Church|36.6109|-88.3117|baptist||Murray|KY
+n12034021150|First Christian Church|36.6112|-88.3033|disciples|111 N 5th St|Murray|KY|42071|(270) 753-3824|http://www.fccmurray.com
+n12034021165|Murray First United Methodist Church|36.6095|-88.3033|methodist|503 Maple St|Murray|KY|42071|(270) 753-3812|http://www.murrayfirst.org/
+n12034021172|First Baptist Church of Murray|36.6091|-88.3018|baptist|203 S 4th St|Murray|KY|42071|(270) 753-1854|http://fbcmurray.org/
+n12034021174|Greater Hope Missionary Baptist|36.5961|-88.3022|baptist|711 River Rd|Murray|KY|42071|(270) 873-2459|https://greaterhopeministries.com
+n12034021288|Eastwood Baptist Church|36.6157|-88.2782|baptist|2191 State Route 94 E|Murray|KY|42071|(270) 753-1834|http://www.ebcmurray.org
+n12034051817|Memorial Baptist Church|36.6109|-88.3117|baptist|906 Main St|Murray|KY|42071|(270) 753-3182|https://www.mbcmurray.org/
 n12034051821|Immanuel Lutheran Church|36.6093|-88.3224|lutheran|100 South 15th Street|Murray|KY|42071|(270) 753-6712|https://www.immanuel.faith/|Su 10:30
 n12034051824|First Presbyterian Church|36.6090|-88.3248|presbyterian|1601 Main Street|Murray|KY|42071|(270) 753-6460|https://fpcmurray.com/|Su 10:45
 n12034051825|St John's Episcopal Church|36.6092|-88.3277|episcopal|1620 Main Street|Murray|KY|42071|(270) 753-6908|https://stjohnsmurray.org/
-n12034051830|Westside Baptist Church|36.6026|-88.3529|baptist||Murray|KY
-n13387607892|Farmington Baptist Church|36.6704|-88.5247|baptist|293 Hawkshaw Street|Farmington|KY||(270) 345-2214
-n13433380596|Clark Street Baptist Church|36.0046|-88.4249|baptist||Huntingdon|TN
-n13510707325|The Gathering|36.1326|-88.9884|||Rutherford|TN
+n12034051830|Westside Baptist Church|36.6026|-88.3529|baptist|207 Robertson Rd S|Murray|KY|42071|(270) 753-8240|https://youtube.com/@westsidemurray
+n13387607892|Farmington Baptist Church|36.6704|-88.5247|baptist|293 Hawkshaw Street|Farmington|KY|42040|(270) 345-2214|http://farmingtonbc.org/
+n13433380596|Clark Street Baptist Church|36.0046|-88.4249|baptist|167 5th Ave|Huntingdon|TN|38344|(731) 986-3170|https://clark-street-baptist-church-tn.hub.biz/
+n13510707325|The Gathering|36.1326|-88.9884||441 N Trenton St|Rutherford|TN|38369|(731) 676-2188|https://linktr.ee/thegatheringrutherford
 n13639393204|Cole Memorial Chapel|36.1379|-88.5168|||McKenzie|TN
-n13640743444|Pentecostal Tabernacle|36.5726|-88.8090|pentecostal||Water Valley|KY|||https://www.facebook.com/WaterValleyPentecostalTabernacle
+n13640743444|Pentecostal Tabernacle|36.5726|-88.8090|pentecostal|16235 US-45|Water Valley|KY|42085|(270) 705-6735|https://www.facebook.com/WaterValleyPentecostalTabernacle
 n14120667034|Church of Christ|36.1668|-88.8041|churchofchrist|2610 North Meridian Street|Greenfield|TN|38230|(731) 235-2341|http://www.greenfieldchurchofchrist.com/
 n14120667217|First Baptist Church|36.1785|-88.8118|baptist|3127 North Meridian Street|Greenfield|TN|38230|(731) 235-3365|http://www.fbcgreenfield.org/
 n14246407201|Christ Lutheran Church|36.2632|-88.3370|lutheran|3235 US-79|Paris|TN|38242|(731) 642-6620|https://christlutheranparis.org/|Su 09:00-14:00
@@ -20,11 +20,11 @@ n2439647080|Sharpe church of Christ|36.9678|-88.4568|nondenom||Paducah|KY
 n3080855170|First United Methodist Church|36.8383|-88.3741|methodist||Benton|KY
 n356775799|Siloam Church|36.3312|-88.6934|||Dresden|TN
 n356777230|Spring Hill Church|36.0051|-88.5014|||Huntingdon|TN
-n356777276|Springville Church|36.2676|-88.1295|||Big Sandy|TN
-n356778912|Temple Church|36.3026|-88.2937|||Paris|TN
-n356779721|Trinity Church|36.3052|-88.2935|||Paris|TN
-n356780218|Union Church|36.2320|-88.5087|||Henry|TN
-n356780265|Union Grove Church|36.4348|-88.3367|||Puryear|TN
+n356777276|Springville Church|36.2676|-88.1295|churchofchrist|2740 Poplar Grove Rd|Big Sandy|TN|38256|(731) 414-6999|http://springvillecofc.com/
+n356778912|Temple Church|36.3026|-88.2937|baptist|619 N Wilson St|Paris|TN|38242|(731) 642-2161
+n356779721|Trinity Church|36.3052|-88.2935|methodist|409 N Wilson St|Paris|TN|38242|(731) 642-3427
+n356780218|Union Church|36.2320|-88.5087|baptist|4399 Verdell Store Rd|Henry|TN|38201
+n356780265|Union Grove Church|36.4348|-88.3367|baptist|45 Gore Rd|Puryear|TN|38251||http://www.uniongrovebaptistchurch.net/
 n356780267|Union Hall Church|36.4431|-88.5045|||Murray|TN
 n356780383|Unity Church|36.3858|-88.6703|||Dresden|TN
 n356781434|Walnut Fork Church|36.4045|-88.4673|||Murray|TN
@@ -42,7 +42,7 @@ n356788795|Blood River Church|36.4759|-88.2025|||Murray|TN
 n356788829|Blooming Grove Church|36.3834|-88.6117|||Dresden|TN
 n356788920|Blue Spring Church|36.5342|-88.0006|||Murray|TN
 n356792225|Cane Creek Church|36.3153|-88.9737|||Martin|TN
-n356793527|Cedar Hill Church|36.3756|-88.4731|||Paris|TN
+n356793527|Cedar Hill Church|36.3756|-88.4731|baptist|395 Cedar St|Paris|TN|38224||http://cedarhillbaptist.net/
 n356793911|Chapel Hill Church|36.3545|-88.3074|||Paris|TN
 n356794508|Christian Chapel|36.2262|-88.5512|||Gleason|TN
 n356795345|Coldwater Church|36.1859|-88.5114|||McKenzie|TN
@@ -51,15 +51,15 @@ n356798359|Dickson Grove Church|36.1367|-88.3634|||Henry|TN
 n356799402|Earls Church|36.1376|-88.7684|||Greenfield|TN
 n356799603|Eastview Church|36.0160|-88.0833|||Camden|TN
 n356800103|El Bethel Church|36.2270|-88.5539|||Gleason|TN
-n356800720|Enon Baptist Church|36.0982|-88.5425|baptist||McKenzie|TN
+n356800720|Enon Baptist Church|36.0982|-88.5425|baptist|13025 US-79|McKenzie|TN|38201|(731) 352-3577|http://www.freewebs.com/enonbaptist
 n356801045|Everett Chapel|36.1408|-88.5810|||McKenzie|TN
 n356801087|Evergreen Church|36.2633|-88.1518|||Big Sandy|TN
 n356801314|Fairview Baptist Church|36.0763|-88.4642|baptist||McKenzie|TN
 n356802636|Flatwoods Church|36.1253|-88.0309|||Camden|TN
-n356803973|Freemans Chapel|36.3020|-88.8728|||Martin|TN
+n356803973|Freemans Chapel|36.3020|-88.8728||3120 Stella Ruth Rd|Martin|TN|38237
 n356804188|Friendship Church|36.2839|-88.4670|||Paris|TN
-n356804200|Friendship Church|36.3678|-88.1892|||Paris|TN
-n356804852|Gearins Chapel|36.2028|-88.7492|||Greenfield|TN
+n356804200|Friendship Church|36.3678|-88.1892||1385 Friendship Rd|Paris|TN|38222|(731) 707-0668
+n356804852|Gearins Chapel|36.2028|-88.7492||2930 Greenfield Hwy 54|Greenfield|TN|38230|(731) 235-2072
 n356805560|Good Springs Church|36.4745|-88.7109|||South Fulton|TN
 n356806887|Griers Chapel|36.0320|-88.9631|||Trenton|TN
 n356806939|Griffins Chapel|36.0798|-88.8601|||Bradford|TN
@@ -69,20 +69,20 @@ n356808886|Harmony Church|36.3728|-88.9723|||Union City|TN
 n356809581|Hatler Chapel|36.3842|-88.7298|||Martin|TN
 n356810838|Hico Church|36.4212|-88.4248|||Puryear|TN
 n356811076|Hill Chapel|36.3153|-88.0142|||Big Sandy|TN
-n356811339|Hodges Chapel|36.3603|-88.5703|||Dresden|TN
+n356811339|Hodges Chapel|36.3603|-88.5703|baptist|7630 Highway 190|Dresden|TN|38241|(731) 364-6075|http://www.inallthingspray.org/biblepathway&id=17
 n356813382|Johnson Chapel|36.3170|-88.4034|||Paris|TN
 n356813437|Johnson Grove Baptist Church|36.4450|-88.8912|baptist||South Fulton|TN
 n356813458|Jolley Springs Church|36.3062|-88.5834|||Gleason|TN
 n356815697|Lawrence Chapel|36.1581|-88.9231|||Rutherford|TN
-n356816113|Lebanon Church|36.3070|-88.2284|||Paris|TN
-n356816118|Lebanon Church|36.3234|-88.6442|||Dresden|TN
+n356816113|Lebanon Church|36.3070|-88.2284|methodist|2125 County Home Rd|Paris|TN|38242|(731) 642-7596|http://memphis-umc.net
+n356816118|Lebanon Church|36.3234|-88.6442|churchofchrist|211 Lebanon Church Rd|Dresden|TN|38225|(731) 364-2575
 n356816576|Liberty Baptist Church|36.2298|-88.7067|baptist||Dresden|TN
-n356816613|Liberty Hill Baptist Church|36.1031|-88.5870|baptist||McKenzie|TN
+n356816613|Liberty Hill Baptist Church|36.1031|-88.5870|baptist|2825 Hinkledale Rd|McKenzie|TN|38201||https://libertyhillbc.org
 n356817033|Little Rock Church|36.2413|-88.2823|||Paris|TN
 n356817316|Locust Grove Church|36.0945|-88.8251|||Bradford|TN
 n356817916|Luterton Church|36.1931|-88.0400|||Big Sandy|TN
 n356818124|Macedonia Church|36.2465|-88.7712|||Sharon|TN
-n356818183|Macks Grove Church|36.3670|-88.6134|||Dresden|TN
+n356818183|Macks Grove Church|36.3670|-88.6134|baptist|4580 TN-89|Dresden|TN|38225|(731) 822-7721|https://mgbc-dresden.com/
 n356818338|Manleys Chapel|36.2123|-88.2406|||Paris|TN
 n356818404|Manteys Chapel|36.2351|-88.2237|||Paris|TN
 n356818472|Maplewood Church|36.2867|-88.3284|||Paris|TN
@@ -90,457 +90,835 @@ n356818929|Matheny Grove Church|36.3796|-88.6477|||Dresden|TN
 n356819452|McDavid Grove Church|36.2378|-88.1364|||Big Sandy|TN
 n356819652|McLain Chapel|36.3181|-88.7392|||Dresden|TN
 n356820006|Meridian Church|36.1311|-88.7150|||Greenfield|TN
-n356820390|Milton Grove Church|36.2956|-88.4070|||Paris|TN
-n356820453|Missionary Grove Baptist Church|36.0214|-88.0606|baptist||Camden|TN
+n356820390|Milton Grove Church|36.2956|-88.4070||4540 TN-54|Paris|TN|38242|(731) 644-0383
+n356820453|Missionary Grove Baptist Church|36.0214|-88.0606|baptist|165 Missionary Grove Church Rd|Camden|TN|38320|(731) 584-9465|http://www.missionarygrove.com/
 n356821047|Morris Chapel|36.0265|-88.0642|||Camden|TN
 n356821398|Mount Carmel Church|36.0608|-88.2019|||Bruceton|TN
 n356821588|Mount Herman Church|36.1994|-88.7553|||Greenfield|TN
 n356821752|Mount Moriah Church|36.0126|-88.3889|||Huntingdon|TN
 n356821761|Mount Moriah Church|36.4845|-88.7878|||South Fulton|TN
 n356821874|Mount Olive Church|36.1851|-88.7437|||Greenfield|TN
-n356822059|Mount Pisgah Church|36.0168|-88.7929|||Bradford|TN
+n356822059|Mount Pisgah Church|36.0168|-88.7929|baptist|87 Mt Pisgah Rd|Bradford|TN|38316|(731) 742-3879
 n356822143|Mount Pleasant Church|36.0387|-88.3439|||Hollow Rock|TN
-n356822148|Mount Pleasant Church|36.0706|-88.7409|||Bradford|TN
-n356822258|Mount Sinai Church|36.4745|-88.2325|||Murray|TN
+n356822148|Mount Pleasant Church|36.0706|-88.7409|baptist|405 Trezevant Hwy|Bradford|TN|38316|(731) 742-3503
+n356822258|Mount Sinai Church|36.4745|-88.2325|baptist|3670 Clayton Town Rd|Murray|TN|38222|(731) 247-3196
 n356822439|Mount Vernon Church|36.2406|-88.8690|||Sharon|TN
 n356822443|Mount Vernon Church|36.4634|-88.6173|||Murray|TN
-n356822652|Mount Zion Baptist Church|36.1779|-88.0198|baptist||Big Sandy|TN
+n356822652|Mount Zion Baptist Church|36.1779|-88.0198|baptist||Big Sandy|TN||(440) 232-2645|http://www.cityseekr.com/cleveland/practical-information/poi-mount-zion-baptist-church-673966.html
 n356822656|Mount Zion Church|36.1953|-88.6556|||Gleason|TN
 n356822670|Mount Zion Church|36.3715|-88.0420|||Murray|TN
 n356822677|Mount Zion Church|36.4261|-88.2312|||Murray|TN
 n356823159|Nelson Creek Church|36.3323|-88.2664|||Paris|TN
 n356823303|New Bethel Church|36.2287|-88.4653|||Henry|TN
-n356823308|New Bethel Baptist Church|36.3626|-88.3175|baptist||Paris|TN
-n356823320|New Bethlehem Church|36.0711|-88.9446|||Dyer|TN
+n356823308|New Bethel Baptist Church|36.3626|-88.3175|baptist|2785 Old Paris Murray Rd|Paris|TN|38242
+n356823320|New Bethlehem Church|36.0711|-88.9446|baptist|161 New Bethlehem Rd|Dyer|TN|38330|(731) 692-2030|http://www.newbethlehembaptistchurch.com/
 n356823388|New Crossroads Church|36.0426|-88.3770|||Huntingdon|TN
-n356823489|New Home Church|36.2934|-88.9167|||Martin|TN
-n356823617|New Hope Baptist Church|36.0948|-88.9734|baptist||Dyer|TN
+n356823489|New Home Church|36.2934|-88.9167|baptist|8403 New Home Rd|Martin|TN|38237|(731) 588-2860|http://www.newhomebaptistchurch.com/
+n356823617|New Hope Baptist Church|36.0948|-88.9734|baptist|132 New Hope Rd|Dyer|TN|38330|(731) 665-7107|http://www.mynewhope.net
 n356823629|New Hope Church|36.2551|-88.5695|||Gleason|TN
-n356823633|New Hope Baptist Church|36.2652|-88.2740|baptist||Paris|TN
+n356823633|New Hope Baptist Church|36.2652|-88.2740|baptist|1380 Clifty Rd|Paris|TN|38242|(731) 644-1088|http://Newhopebaptistparistn.sermon.net/
 n356823639|New Hope Church|36.3012|-88.0742|||Big Sandy|TN
 n356823650|New Hope Baptist Church|36.4378|-88.7801|baptist||South Fulton|TN
 n356823693|New Liberty Church|36.4614|-88.1089|||Murray|TN
-n356823771|New Prospect Church|36.1185|-88.6889|||Greenfield|TN
-n356823827|New Salem Church|36.2680|-88.7754|||Sharon|TN
+n356823771|New Prospect Church|36.1185|-88.6889|baptist|910 New Prospect Rd|Greenfield|TN|38230|(731) 235-3393
+n356823827|New Salem Church|36.2680|-88.7754|presbyterian|2721 Sharon Rd|Sharon|TN|38255
 n356823843|New Salem Church|36.4803|-88.6239|||Murray|TN
 n356823895|New Valley Church|36.1893|-88.5778|||Gleason|TN
-n356824267|North Fork Church|36.4651|-88.4628|||Murray|TN
+n356824267|North Fork Church|36.4651|-88.4628|baptist|1355 Jones Mill Crossland Rd|Murray|TN|38251|(731) 247-5911|http://www.northforkbaptist.com
 n356824342|Northside Church|36.3110|-88.3171|||Paris|TN
-n356824368|Northwestern Church|36.3723|-88.9306|||Martin|TN
-n356824653|Oak Grove Church|36.2565|-88.7453|||Dresden|TN
+n356824368|Northwestern Church|36.3723|-88.9306||1581 TN-431|Martin|TN|38237
+n356824653|Oak Grove Church|36.2565|-88.7453|baptist|1011 Oak Grove Rd|Dresden|TN|38225|(731) 364-5082|http://www.oakgrovedresden.org
 n356824664|Oak Grove Church|36.3087|-88.8634|||Martin|TN
-n356824673|Oak Grove Church|36.4864|-88.4041|||Murray|TN
+n356824673|Oak Grove Church|36.4864|-88.4041|baptist|5525 Jones Mill Crossland Rd|Murray|TN|38251|(731) 498-8910|http://oakgrovebaptistchurch.bloodriverassoc.org
 n356824679|Oak Grove Baptist Church|36.5024|-88.7562|baptist||Fulton|KY
 n356824810|Oak Hill Church|36.1392|-88.9456|||Rutherford|TN
 n356824817|Oak Hill Church|36.3660|-88.7664|||Martin|TN
 n356825099|Old Bethel Baptist Church|36.4809|-88.5895|baptist||Murray|TN
-n356825316|Old Salem Church|36.3734|-88.8283|||Martin|TN
+n356825316|Old Salem Church|36.3734|-88.8283|baptist|1150 Old Salem Rd|Martin|TN|38237|(731) 699-0507
 n356825378|Olive Branch Church|36.3284|-88.5025|||Paris|TN
 n356826455|Pentecostal Church|36.1919|-88.1833|pentecostal||Big Sandy|TN
 n356826865|Pilgrim Church|36.2958|-88.3125|||Paris|TN
-n356827386|Pleasant Green Church|36.0373|-88.7028|||Atwood|TN
-n356827455|Pleasant Grove Baptist Church|36.0901|-88.6906|baptist||Trezevant|TN
+n356827386|Pleasant Green Church|36.0373|-88.7028||720 Idlewild Hollyleaf Rd|Atwood|TN|38220
+n356827455|Pleasant Grove Baptist Church|36.0901|-88.6906|baptist|Mitchell Rd|Trezevant|TN|38230
 n356827458|Pleasant Grove Church|36.1245|-88.3645|||Henry|TN
-n356827566|Pleasant Hill Church|36.2745|-88.8523|||Martin|TN
+n356827566|Pleasant Hill Church|36.2745|-88.8523|baptist|562 Old Troy Rd|Martin|TN|38237|(731) 587-5939|http://lifewaylink.com/PLEASANTHILL
 n356827581|Pleasant Hill Church|36.3448|-88.6479|||Dresden|TN
-n356827779|Pleasant View Church|36.4722|-88.7218|||South Fulton|TN
-n356827822|Point Pleasant Church|36.4260|-88.1224|||Murray|TN
+n356827779|Pleasant View Church|36.4722|-88.7218||7133 Highway 118|South Fulton|TN|38237
+n356827822|Point Pleasant Church|36.4260|-88.1224|baptist|13700 Highway 79 N|Murray|TN|38222|(731) 642-6947|https://www.ptpleasantchurch.com/
 n356827965|Poplar Grove Church|36.0580|-88.9379|||Dyer|TN
-n356827971|Poplar Grove Church|36.2646|-88.1493|||Big Sandy|TN
+n356827971|Poplar Grove Church|36.2646|-88.1493||1495 Poplar Grove Rd|Big Sandy|TN|38256
 n356828424|Pratt Church|36.0162|-88.7498|||Milan|TN
-n356828682|Prospect Baptist Church|36.0342|-88.2759|baptist||Hollow Rock|TN
-n356829125|Ramble Creek Baptist Church|36.2041|-88.0786|baptist||Big Sandy|TN
+n356828682|Prospect Baptist Church|36.0342|-88.2759|baptist|15 Main St|Hollow Rock|TN|38342|(731) 586-2815|http://www.prospectbaptist.com
+n356829125|Ramble Creek Baptist Church|36.2041|-88.0786|baptist|70 Ramble Creek Cemetery Loop|Big Sandy|TN|38221|(731) 593-3936|http://ramblecreekbaptistchurch.placeweb.site
 n356829632|Republican Grove Missionary Baptist Church|36.0240|-88.6539|baptist||Trezevant|TN
 n356831222|Rushing Church|36.1273|-88.1495|||Camden|TN
 n356831228|Rushings Creek Baptist Church|36.1438|-88.1100|baptist||Camden|TN
-n356831476|Saint Johns Church|36.0626|-88.5701|||Trezevant|TN
-n356831757|Salem Church|36.0261|-88.9077|||Trenton|TN
+n356831476|Saint Johns Church|36.0626|-88.5701|baptist|115 St John Church Rd|Trezevant|TN|38201|(731) 352-0112|https://giv.li/pubzwk
+n356831757|Salem Church|36.0261|-88.9077|baptist|199 Neal Kinsey Rd|Trenton|TN|38382|(731) 855-2520|http://mysalemfamily.com/
 n356831781|Salem Church|36.1376|-88.5662|||McKenzie|TN
 n356831790|Salem Church|36.1834|-88.4745|||Henry|TN
-n356832053|Sandhill Church|36.2196|-88.6608|||Gleason|TN
+n356832053|Sandhill Church|36.2196|-88.6608|baptist||Gleason|TN
 n356832071|Sandy Branch Church|36.4312|-88.7645|||South Fulton|TN
 n356832414|Seminary Church|36.1317|-88.6619|||Gleason|TN
 n356832560|Shady Grove Primitive Baptist Church|36.1298|-88.1075|baptist||Camden|TN
 n356832563|Shady Grove Church|36.3401|-88.7723|||Martin|TN
-n356832573|Shady Grove Church|36.4388|-88.9935|||Union City|TN
-n356839558|Shiloh Church|36.0766|-88.7817|||Bradford|TN
+n356832573|Shady Grove Church|36.4388|-88.9935|methodist|5098 Virgin Rd|Union City|TN|38261
+n356839558|Shiloh Church|36.0766|-88.7817|baptist|36 Shiloh Rd|Bradford|TN|38316|(731) 742-2503
 n356839563|Shiloh Church|36.1807|-88.2992|||Paris|TN
-n356839809|Springhill Baptist Church|36.2430|-88.3270|baptist||Paris|TN
-n356839835|Springville Church|36.2731|-88.1514|||Big Sandy|TN
-n356839979|Sulphur Well Academy Church|36.3623|-88.1692|||Paris|TN
+n356839809|Springhill Baptist Church|36.2430|-88.3270|baptist|1301 Spring Hill Rd|Paris|TN|38242|(731) 642-0681|http://www.springhillchurch.net
+n356839835|Springville Church|36.2731|-88.1514|baptist|10415 Elkhorn Rd|Big Sandy|TN|38256|(731) 593-3864|http://www.springvillebaptistchurch.org/
+n356839979|Sulphur Well Academy Church|36.3623|-88.1692|churchofchrist|1760 Oak Grove Rd S|Paris|TN|38256|(731) 644-0419|http://www.sulphurwellchurch.com
 n356840184|Thompson Creek Church|36.2978|-88.5384|||Gleason|TN
 n356840395|Union Academy Baptist Church|36.0356|-88.5253|baptist||McLemoresville|TN
 n356840400|Union Chapel|36.4639|-88.5756|||Murray|TN
 n356840411|Union Church|36.0203|-88.9115|||Trenton|TN
-n356840505|Union Grove Church|36.1598|-88.5817|||McKenzie|TN
-n356841393|Walnut Grove Church|36.1738|-88.9612|||Kenton|TN
+n356840505|Union Grove Church|36.1598|-88.5817|baptist|1185 Union Church Rd|McKenzie|TN|38201|(731) 352-1375
+n356841393|Walnut Grove Church|36.1738|-88.9612|baptist|3 Walnut Grove Church Rd|Kenton|TN|38233|(731) 665-7328|http://www.walnutgrovebaptist.com
 n356842331|Zion Hill Church|36.4603|-88.5503|||Murray|TN
-n356842374|Adams Chapel|36.3098|-88.7737|||Martin|TN
+n356842374|Adams Chapel|36.3098|-88.7737|baptist|228 Adams Chapel Rd|Martin|TN|38225|(731) 364-5707|http://www.adamschapel.org/
 n356842420|Alamo Church|36.2626|-88.9670|||Kenton|TN
-n356842589|Antioch Church|36.1053|-88.8742|||Bradford|TN
-n356842605|Antioch Church|36.3764|-88.1200|||Murray|TN
-n356842723|Baker Chapel|36.1723|-88.1161|||Big Sandy|TN
-n356842962|Beech Grove Church|36.0286|-88.9885|||Dyer|TN
+n356842589|Antioch Church|36.1053|-88.8742|methodist|85 Antioch Rd|Bradford|TN|38316
+n356842605|Antioch Church|36.3764|-88.1200|methodist|3116 W Antioch Rd|Murray|TN|38256|(731) 644-1814|http://www.umc.org
+n356842723|Baker Chapel|36.1723|-88.1161||1923 Bakers Chapel Church Rd|Big Sandy|TN|38221
+n356842962|Beech Grove Church|36.0286|-88.9885|baptist|233 Old Dyersburg Rd|Dyer|TN|38330|(731) 665-7687
 n356842968|Beech Grove Church|36.2528|-88.9470|||Kenton|TN
-n356843003|Beech Springs Church|36.1792|-88.6314|||Gleason|TN
-n356843008|Belews Church|36.0402|-88.7407|||Bradford|TN
+n356843003|Beech Springs Church|36.1792|-88.6314|baptist|2696 Brawners Levee Rd|Gleason|TN|38229|(731) 648-5017|http://beechspringsbaptist.org
+n356843008|Belews Church|36.0402|-88.7407||174 Belews Chapel Rd|Bradford|TN|38316|(731) 742-2771
 n356843080|Bethany Church|36.4343|-88.5086|||Murray|TN
-n356843173|Bethel Baptist Church|36.1734|-88.7778|baptist||Greenfield|TN
+n356843173|Bethel Baptist Church|36.1734|-88.7778|baptist|659 Shafter Rd|Greenfield|TN|38230|(731) 235-2582|http://www.bbcgreenfield.org/
 n356843188|Bethel Baptist Church|36.3092|-88.8912|baptist||Martin|TN
-n356843238|Bethlehem Church|36.1727|-88.3915|||Henry|TN
+n356843238|Bethlehem Church|36.1727|-88.3915|baptist|4125 Macedonia Rd|Henry|TN|38231||http://bethlehemofbonham.net/
 n356843240|Bethlehem Church|36.1806|-88.8598|||Greenfield|TN
-n356843290|Bible Union Church|36.3502|-88.7680|||Martin|TN
-n356843343|Birds Creek Church|36.3705|-88.3658|||Paris|TN
-n356843385|Blooming Grove Church|36.1201|-88.5998|||McKenzie|TN
+n356843290|Bible Union Church|36.3502|-88.7680|baptist|2852 Bible Union Rd|Martin|TN|38237|(731) 587-4571
+n356843343|Birds Creek Church|36.3705|-88.3658|baptist|2245 Whitlock Rd|Paris|TN|38242|(731) 642-1417|https://birds-creek-baptist-church.hub.biz/
+n356843385|Blooming Grove Church|36.1201|-88.5998|methodist|1498 Blooming Grove Rd|McKenzie|TN|38201|(731) 415-0476|http://freewebs.com/bloominggroveunitedmethodistchurch
 n356843815|Calvary Missionary Church|36.1395|-88.9278|||Rutherford|TN
 n356844183|Chalk Hill Baptist Church|36.0644|-88.0493|baptist||Camden|TN
-n356844207|Chapel Hill Church|36.1092|-88.3729|||Henry|TN
+n356844207|Chapel Hill Church|36.1092|-88.3729|methodist|95 Futrell Rd|Henry|TN|38344
 n356844232|Chestnut Grove Church|36.4964|-88.3184|||Hazel|TN
 n356844238|Chestnut Hill Church|36.0640|-88.8573|||Bradford|TN
-n356844250|China Grove Church|36.1387|-88.9112|||Rutherford|TN
-n356844431|Concord Baptist Church|36.1017|-88.6142|baptist||McKenzie|TN
-n356844505|Corinth Church|36.2425|-88.8079|||Sharon|TN
-n356844546|Cowells Chapel|36.0395|-88.1152|||Camden|TN
+n356844250|China Grove Church|36.1387|-88.9112|baptist|1 China Grove Rd|Rutherford|TN|38233|(731) 665-6273
+n356844431|Concord Baptist Church|36.1017|-88.6142|baptist|40 Diamond Dr|McKenzie|TN|38201|(731) 352-7395
+n356844505|Corinth Church|36.2425|-88.8079|baptist|327 Corinth Rd|Sharon|TN|38255|(731) 456-2364
+n356844546|Cowells Chapel|36.0395|-88.1152|methodist|1681 Natchez Trace Rd|Camden|TN|38320|(731) 584-8815|http://www.umc.org
 n356844640|Cypress Creek Church|36.3417|-88.9353|||Martin|TN
-n356844659|Davidson Chapel|36.0119|-88.8527|||Trenton|TN
-n356844685|Davis Memorial Church|36.2609|-88.7048|||Dresden|TN
+n356844659|Davidson Chapel|36.0119|-88.8527|presbyterian|534-598 Christmasville Rd|Trenton|TN|38382
+n356844685|Davis Memorial Church|36.2609|-88.7048|baptist|728 Davis Memorial Rd|Dresden|TN|38225|(731) 332-0530
 n356845290|Lebanon Church|36.4737|-88.3559|||Puryear|TN
-n356845308|Liberty Church|36.1173|-88.4434|||McKenzie|TN
-n356845327|Long Rock Church|36.0484|-88.4012|||Huntingdon|TN
+n356845308|Liberty Church|36.1173|-88.4434||5585 Hilliard Rd|McKenzie|TN|38201|(731) 352-1464
+n356845327|Long Rock Church|36.0484|-88.4012|methodist||Huntingdon|TN
 n356845556|New Hope Church|36.1147|-88.6225|||McKenzie|TN
 n356845558|New Hope Church|36.1290|-88.2410|||Camden|TN
-n356845608|Oak Hill Church|36.3463|-88.4004|||Paris|TN
+n356845608|Oak Hill Church|36.3463|-88.4004||5275 TN-69|Paris|TN|38242|(731) 363-5018
 n356845700|Pleasant Grove Primitive Baptist Church|36.1187|-88.4620|baptist||McKenzie|TN
-n356845889|Saint Pauls Church|36.0298|-88.4420|||Huntingdon|TN
+n356845889|Saint Pauls Church|36.0298|-88.4420|baptist|725 St Paul Church Rd|Huntingdon|TN|38344|(731) 986-0364
 n356849238|Saint Mary Church|36.4945|-88.0292|||Murray|TN
-n356854219|Liberty Methodist Church|36.0983|-88.1077|methodist||Camden|TN
+n356854219|Liberty Methodist Church|36.0983|-88.1077|methodist|3135 Highway 69A|Camden|TN|38320|(731) 584-2501|http://www.umc.org
 n356856433|Community of Christ|36.4072|-88.3624|||Puryear|TN
 n356856578|Mount Pleasant Church|36.4879|-88.2490|||Murray|TN
 n356856633|New Hope Church|36.1920|-88.2539|||Paris|TN
 n356856733|Old Foundry Hill Church|36.4092|-88.3550|||Puryear|TN
-n356856803|Pleasant Hill Church|36.1792|-88.1925|||Camden|TN
+n356856803|Pleasant Hill Church|36.1792|-88.1925|methodist|150 Little Benton Rd|Camden|TN|38236
 n356856906|Union Grove Church|36.2171|-88.3086|||Paris|TN
 n356867245|Bethel Baptist Church|36.0370|-88.4481|baptist||Huntingdon|TN
 n356867413|New Hope Baptist Church|36.1123|-88.4953|baptist||McKenzie|TN
-n356867693|Macedonia Baptist Church|36.2203|-88.9834|baptist||Kenton|TN
-n356867697|McConnell Baptist Church|36.4223|-88.8484|baptist||South Fulton|TN
-n356871508|Bradford First Baptist Church|36.0751|-88.8095|baptist||Bradford|TN
+n356867693|Macedonia Baptist Church|36.2203|-88.9834|baptist|5209 Macedonia Rd|Kenton|TN|38233|(731) 749-0012
+n356867697|McConnell Baptist Church|36.4223|-88.8484|baptist|9363 McConnell Rd|South Fulton|TN|38237|(731) 479-1236
+n356871508|Bradford First Baptist Church|36.0751|-88.8095|baptist|126 Church St|Bradford|TN|38316|(731) 742-3343
 n356871641|Davis Chapel|36.0451|-88.8517|||Bradford|TN
-n356871687|Church of Christ|36.0834|-88.7614|churchofchrist||Bradford|TN
+n356871687|Church of Christ|36.0834|-88.7614|churchofchrist|6 Skullbone Rd|Bradford|TN|38316|(731) 742-2394
 n356871689|Harmony Primitive Baptist Church|36.0273|-88.7715|baptist||Bradford|TN
-n356871713|Idlewild Baptist Church|36.0295|-88.8045|baptist||Bradford|TN
-n356871721|Laneview Baptist Church|36.0231|-88.8992|baptist||Trenton|TN
+n356871713|Idlewild Baptist Church|36.0295|-88.8045|baptist|48 Idlewild Hollyleaf Rd|Bradford|TN|38316|(314) 775-5896|https://www.gbalife.org/idlewild.html
+n356871721|Laneview Baptist Church|36.0231|-88.8992|baptist|46 Laneview-Concord Rd|Trenton|TN|38382|(731) 855-1550|http://www.gbalife.org/laneview-baptist-church-tren
 n356871845|Olivers Chapel|36.0380|-88.8204|||Bradford|TN
 n356871927|Vaughns Grove Church of Christ|36.0020|-88.8556|churchofchrist||Trenton|TN
 n356871992|Bible Union Church of Christ|36.4264|-88.6973|churchofchrist||Martin|TN
-n356872034|Calvary Missionary Baptist Church|36.4198|-88.7164|baptist||Martin|TN
-n356872073|Dresden First Baptist Church|36.2836|-88.7158|baptist||Dresden|TN
+n356872034|Calvary Missionary Baptist Church|36.4198|-88.7164|baptist|432 Old SR 118|Martin|TN|38225|(731) 648-5700
+n356872073|Dresden First Baptist Church|36.2836|-88.7158|baptist|490 Morrow St|Dresden|TN|38225|(731) 364-2212|http://www.dresdenfbc.org/
 n356872091|Eastside Baptist Church|36.3440|-88.8370|baptist||Martin|TN
-n356872111|First Presbyterian Church|36.1556|-88.8023|presbyterian||Greenfield|TN
-n356872117|Fuller Street Baptist Church|36.2946|-88.7091|baptist||Dresden|TN
-n356872125|Gleason First Baptist Church|36.2123|-88.6098|baptist||Gleason|TN
+n356872111|First Presbyterian Church|36.1556|-88.8023|presbyterian|100 Melrose St|Greenfield|TN|38230|(731) 235-2259|http://presbyterianchurchgreenfieldtn.org/
+n356872117|Fuller Street Baptist Church|36.2946|-88.7091|baptist|310 N Fuller St|Dresden|TN|38225|(731) 364-2064|https://fuller-street-baptist-church.hub.biz
+n356872125|Gleason First Baptist Church|36.2123|-88.6098|baptist|301 S Cedar St|Gleason|TN|38229|(731) 648-5601|http://firstdallas.org/
 n356872136|Greenfield First Baptist Church|36.1548|-88.8012|baptist||Greenfield|TN
-n356872142|Greenfield United Methodist Church|36.1537|-88.8028|methodist||Greenfield|TN
+n356872142|Greenfield United Methodist Church|36.1537|-88.8028|methodist|105 Church St|Greenfield|TN|38230|(731) 678-0180|http://www.greenfieldumc.org
 n356872154|Hatlers Camp Ground Methodist Church|36.3948|-88.7882|methodist||Martin|TN
 n356872203|Liberty Apostolic Pentecostsal Church|36.2298|-88.6998|pentecostal||Dresden|TN
 n356872214|Liberty Methodist Church|36.2126|-88.7092|methodist||Gleason|TN
-n356872238|Martin Church of Christ|36.3441|-88.8534|churchofchrist||Martin|TN
+n356872238|Martin Church of Christ|36.3441|-88.8534|churchofchrist|233 Oxford St|Martin|TN|38237|(731) 587-2203|http://www.martinchurchofchrist.org/
 n356872268|Moores Chapel Baptist Church|36.1484|-88.8037|baptist||Greenfield|TN
-n356872345|Palmersville Missionary Baptist Church|36.4053|-88.5864|baptist||Murray|TN
+n356872345|Palmersville Missionary Baptist Church|36.4053|-88.5864|baptist|6363 Palmersville Highway 89|Murray|TN|38241|(731) 822-3732|http://www.palmersvillebaptist.com/
 n356872348|Palmersville Primitive Baptist Church|36.4023|-88.5859|baptist||Murray|TN
 n356872361|Pisgah Methodist Church|36.3796|-88.7175|methodist||Martin|TN
 n356872409|Ruthville Baptist Church|36.4390|-88.7964|baptist||South Fulton|TN
-n356872451|Sidonia Baptist Church|36.2442|-88.9092|baptist||Sharon|TN
-n356872501|Tumbling Creek Baptist Church|36.2414|-88.5434|baptist||Gleason|TN
+n356872451|Sidonia Baptist Church|36.2442|-88.9092|baptist|3281 Sidonia Rd|Sharon|TN|38255|(731) 973-2450
+n356872501|Tumbling Creek Baptist Church|36.2414|-88.5434|baptist|2529 Tumbling Creek Rd|Gleason|TN|38229|(731) 648-9271|https://www.bethelu.edu/local-christian-churches
 n356872536|West Union Baptist Church|36.2926|-88.6500|baptist||Dresden|TN
-n356883088|Mixie Baptist Church|36.1364|-88.3317|baptist||Henry|TN
+n356883088|Mixie Baptist Church|36.1364|-88.3317|baptist|25860 State Route 77|Henry|TN|38342
 n356883234|Walnut Grove Church|36.4583|-88.8373|||South Fulton|TN
 n356883238|Zion Church|36.0400|-88.5292|||McLemoresville|TN
 n356883254|Bethlehem Church|36.0603|-88.3503|||Hollow Rock|TN
-n356891601|Crossroads Baptist Church|36.0006|-88.1478|baptist||Camden|TN
-n356891614|Lick Creek Methodist Church|36.3220|-88.0209|methodist||Big Sandy|TN
-n356891620|Mount Lebannon Baptist Church|36.0464|-88.0995|baptist||Camden|TN
+n356891601|Crossroads Baptist Church|36.0006|-88.1478|baptist|55 Crossroads Church Rd|Camden|TN|38320|(731) 584-7665|http://www.crmbchurch.org
+n356891614|Lick Creek Methodist Church|36.3220|-88.0209|methodist|7431 Lick Creek Rd|Big Sandy|TN|38221
+n356891620|Mount Lebannon Baptist Church|36.0464|-88.0995|baptist|71 Mt Lebanon Ln|Camden|TN|38320
 n356891631|Pleasant Hill Methodist Church|36.1333|-88.1677|methodist||Camden|TN
-n356891635|Prospect Baptist Church|36.1006|-88.1675|baptist||Camden|TN
-n356891642|Sandy Point Church|36.0467|-88.1666|||Camden|TN
-n356891851|Buchanan Baptist Church|36.4356|-88.2053|baptist||Murray|TN
-n356891853|Central Point Baptist Church|36.2953|-88.4042|baptist||Paris|TN
-n356891855|Cottage Grove Baptist Church|36.3770|-88.4784|baptist||Paris|TN
-n356891863|Mansfield Baptist Church|36.1773|-88.2845|baptist||Paris|TN
-n356891868|Puryear First Baptist Church|36.4459|-88.3317|baptist||Puryear|TN
-n356891905|Ephesus Baptist Church|36.1303|-88.2907|baptist||Hollow Rock|TN
+n356891635|Prospect Baptist Church|36.1006|-88.1675|baptist|1050 Prospect Rd|Camden|TN|38320
+n356891642|Sandy Point Church|36.0467|-88.1666|baptist|4170 Highway|Camden|TN|38320|(731) 584-0795|https://sandypoint-gb.org/index.html
+n356891851|Buchanan Baptist Church|36.4356|-88.2053|baptist|6680 Buchanan Rd|Murray|TN|38222|(731) 363-0863
+n356891853|Central Point Baptist Church|36.2953|-88.4042|baptist|4385 Highway 54|Paris|TN|38242|(731) 644-3568
+n356891855|Cottage Grove Baptist Church|36.3770|-88.4784|baptist|6860 Church St|Paris|TN|38224|(731) 782-3496|http://www.wdbaptassoc.com/
+n356891863|Mansfield Baptist Church|36.1773|-88.2845|baptist|2465 Mansfield Rd|Paris|TN|38236|(731) 644-7120|http://www.mansfieldbaptistchurch.com
+n356891868|Puryear First Baptist Church|36.4459|-88.3317|baptist|10060 US-641|Puryear|TN|38251|(731) 247-3782|http://www.puryearbaptist.org/
+n356891905|Ephesus Baptist Church|36.1303|-88.2907|baptist|2945 Ephesus Church Rd|Hollow Rock|TN|38342
 n356893677|Church of Christ|36.0917|-88.2690|churchofchrist||Hollow Rock|TN
 n356893693|Marlborough United Baptist Church|36.0938|-88.2694|baptist||Hollow Rock|TN
-n356893697|McKenzie Church of Christ|36.1328|-88.5031|churchofchrist||McKenzie|TN
+n356893697|McKenzie Church of Christ|36.1328|-88.5031|churchofchrist|16300 Highland Dr|McKenzie|TN|38201|(731) 352-2106|http://mckenziecoc.com/
 n356893701|McKenzie Primitive Baptist Church|36.1381|-88.5206|baptist||McKenzie|TN
 n356895078|Faxon Church|36.2542|-88.0036|||Big Sandy|TN
 n358579714|Almo Church|36.6917|-88.2889|||Murray|KY
-n358579891|Antioch Church|36.6331|-88.5013|||Murray|KY
-n358579913|Antioch Church|36.8487|-88.9670|||Bardwell|KY
-n358580622|Baltimore Church|36.6759|-88.8170|||Wingo|KY
+n358579891|Antioch Church|36.6331|-88.5013|churchofchrist|1261 Antioch Church Rd|Murray|KY|42040|(270) 345-3151|http://doyoucountfaith.wordpress.com/
+n358579913|Antioch Church|36.8487|-88.9670|baptist|3986 KY-1372|Bardwell|KY|42023
+n358580622|Baltimore Church|36.6759|-88.8170|||Wingo|KY||(270) 376-2191
 n358580853|Bayou de Chien Church|36.5789|-88.7801|||Water Valley|KY
 n358581529|Bethel Church|36.5266|-88.7492|||Water Valley|KY
-n358581534|Bethel Church|36.6431|-88.2723|||Murray|KY
-n358581537|Bethel Church|36.7284|-88.5687|||Mayfield|KY
-n358581547|Bethel Church|36.9318|-88.7963|||Paducah|KY
-n358581550|Bethel Church|36.9337|-88.2781|||Benton|KY
-n358581711|Bethlehem Church|36.5459|-88.7342|||Water Valley|KY
+n358581534|Bethel Church|36.6431|-88.2723|methodist|1267 Bethel Rd|Murray|KY|42071
+n358581537|Bethel Church|36.7284|-88.5687|churchofchrist|3939 KY-464|Mayfield|KY|42066|(270) 345-3169
+n358581547|Bethel Church|36.9318|-88.7963|pentecostal|200 Bethel Church Rd|Paducah|KY|42069|(270) 674-5942
+n358581550|Bethel Church|36.9337|-88.2781|baptist|2603 Tatumsville Hwy|Benton|KY|42044|(270) 362-8228|http://bethelbaptistchurch.bloodriverassoc.org
+n358581711|Bethlehem Church|36.5459|-88.7342||5772 KY-94|Water Valley|KY|42085|(270) 562-2085
 n358581715|Bethlehem Church|36.6565|-88.5505|||Mayfield|KY
 n358581723|Bethlehem Church|36.9779|-88.4100|||Calvert City|KY
 n358582310|Blood River Church|36.5890|-88.0942|||Murray|KY
 n358582477|Boaz Chapel|36.5036|-88.8350|||Fulton|KY
-n358582908|Brooks Chapel|36.7359|-88.2675|||Hardin|KY
-n358582913|Brooks Church|36.5137|-88.9712|||Fulton|KY
+n358582908|Brooks Chapel|36.7359|-88.2675|nondenom|4211 Brooks Chapel Rd|Hardin|KY|42036||http://www.facebook.com/brookschapel
+n358582913|Brooks Church|36.5137|-88.9712|baptist|230 Brooks Chapel Rd|Fulton|KY|42041|(270) 472-0585|https://brooks-chapel-baptist-church.hub.biz
 n358583420|Burnett Chapel|36.6120|-88.5459|||Murray|KY
-n358583612|Calvary Church|36.6798|-88.7495|||Wingo|KY
+n358583612|Calvary Church|36.6798|-88.7495||98 Calvary Church Rd|Wingo|KY|42066|(270) 376-5525|https://calvary-cumberland-presbyterian-church.hub.biz/
 n358584548|Center Ridge Church|36.6523|-88.0892|||Murray|KY
 n358584562|Central Church|36.8314|-88.9256|||Bardwell|KY
 n358584688|Chapel Hill Church|36.7219|-88.5423|||Mayfield|KY
-n358584794|Cherry Corner Church|36.5809|-88.2239|||Murray|KY
+n358584794|Cherry Corner Church|36.5809|-88.2239|baptist|850 Cherry Corner Rd|Murray|KY|42071|(270) 837-1000|https://sites.google.com/view/cherrycornerbaptistmky/home
 n358584998|Church Grove Church|36.8306|-88.3509|||Benton|KY
-n358585396|Coles Campground Church|36.6682|-88.3314|||Murray|KY
-n358586916|Dexter Hardin Church|36.7498|-88.2980|||Hardin|KY
-n358587105|Dooms Chapel|36.8797|-88.4962|||Benton|KY
-n358587939|Elm Grove Church|36.6495|-88.2125|||Murray|KY
-n358588025|Emmanuel Church|36.6231|-88.3262|||Murray|KY
+n358585396|Coles Campground Church|36.6682|-88.3314|methodist|1449 Coles Campground Rd|Murray|KY|42071|(270) 759-1410
+n358586916|Dexter Hardin Church|36.7498|-88.2980|methodist|5161 Radio Rd|Hardin|KY|42036|(270) 437-4700|http://www.umc.org
+n358587105|Dooms Chapel|36.8797|-88.4962||2738 Dooms Chapel Rd|Benton|KY|42082
+n358587939|Elm Grove Church|36.6495|-88.2125|baptist|6483 State Route 94 E|Murray|KY|42071|(270) 753-7321|http://www.elmgrovemurray.org/
+n358588025|Emmanuel Church|36.6231|-88.3262|baptist|1614 KY-121 North|Murray|KY|42071|(270) 753-3292
 n358588032|Emmanuel Church|36.7589|-88.5998|||Mayfield|KY
 n358588045|Emmaus Church|36.8198|-88.8539|||Mayfield|KY
-n358588086|Enon Church|36.6371|-88.6782|||Wingo|KY
-n358588620|Ferguson Spring Church|36.7711|-88.1727|||Murray|KY
-n358588886|Flint Church|36.6953|-88.3061|||Murray|KY
+n358588086|Enon Church|36.6371|-88.6782|baptist|2567 KY-339|Wingo|KY|42066|(270) 328-8766|http://www.enonbaptistchurch.org/
+n358588620|Ferguson Spring Church|36.7711|-88.1727|baptist|64 Ferguson Rd|Murray|KY|42025|(270) 354-6714
+n358588886|Flint Church|36.6953|-88.3061|baptist|1350 Flint Rd|Murray|KY|42071|(270) 752-3303|http://Flintbaptist.church/
 n358589391|Friendship Church|36.6915|-88.1557|||Murray|KY
-n358590115|Good Shepherd Church|36.5809|-88.2383|||Murray|KY
-n358590199|Goshen Church|36.6407|-88.3952|||Murray|KY
-n358590571|Green Plains Church|36.5303|-88.3023|||Murray|KY
-n358591198|Hamlet Church|36.8532|-88.2848|||Benton|KY
-n358591356|Hardmoney Church|36.9429|-88.5840|||Paducah|KY
-n358592148|Hickory Grove Church|36.7126|-88.3331|||Murray|KY
-n358592932|Hopewell Church|36.7807|-88.6114|||Mayfield|KY
+n358590115|Good Shepherd Church|36.5809|-88.2383|methodist|84 Cherry Corner Rd|Murray|KY|42071|(270) 759-9468|http://www.umc.org
+n358590199|Goshen Church|36.6407|-88.3952|methodist|4726 State Route 121 N|Murray|KY|42071|(270) 759-9892|https://secure.myvanco.com/L-ZP04/campaign/C-159KT
+n358590571|Green Plains Church|36.5303|-88.3023|churchofchrist|3980 Murray Paris Rd|Murray|KY|42049|(270) 492-8206|http://www.greenplainchurchofchrist.org/
+n358591198|Hamlet Church|36.8532|-88.2848|baptist|3923 Eggners Ferry Rd|Benton|KY|42025|(270) 354-6967
+n358591356|Hardmoney Church|36.9429|-88.5840|baptist|5351 KY-1684|Paducah|KY|42027|(270) 554-5148
+n358592148|Hickory Grove Church|36.7126|-88.3331||1131 Hickory Grove Rd|Murray|KY|42020
+n358592932|Hopewell Church|36.7807|-88.6114|baptist|1916 Hopewell Rd|Mayfield|KY|42066|(270) 247-7714
 n358592936|Hopewell Church|36.7887|-88.9592|||Arlington|KY
 n358593108|Houser Grove Church|36.9534|-88.6439|||Paducah|KY
-n358593808|Jackson Chapel|36.6278|-88.8445|||Water Valley|KY
-n358595028|Knob Creek Church|36.5027|-88.6635|||Fulton|KY
-n358595216|Lakeview Church|36.9730|-88.3362|||Calvert City|KY
-n358595525|Lebanon Church|36.6416|-88.6323|||Mayfield|KY
-n358595554|Ledbetter Church|36.7184|-88.1462|||Murray|KY
-n358595844|Liberty Church|36.7039|-88.1595|||Murray|KY
-n358595864|Liberty Church|36.8945|-88.6826|||Paducah|KY
-n358596083|Little Bethel Church|36.6123|-88.7042|||Wingo|KY
-n358596303|Little Obion Church|36.6584|-88.7764|||Wingo|KY
-n358596472|Locust Grove Church|36.5552|-88.2826|||Murray|KY
+n358593808|Jackson Chapel|36.6278|-88.8445|nondenom|51 Jackson Chapel Rd|Water Valley|KY|42088|(270) 727-2899
+n358595028|Knob Creek Church|36.5027|-88.6635|churchofchrist|2932 Rogers Marshall Rd|Fulton|KY|42041
+n358595216|Lakeview Church|36.9730|-88.3362|baptist|2877 Lakeview Church Rd|Calvert City|KY|42025|(270) 395-4789
+n358595525|Lebanon Church|36.6416|-88.6323|churchofchrist|27 State Route 339 E|Mayfield|KY|42066|(270) 328-8559|http://lebanoncofc.org/
+n358595554|Ledbetter Church|36.7184|-88.1462||125 Ledbetter Rd|Murray|KY|42071
+n358595844|Liberty Church|36.7039|-88.1595|presbyterian|150 Liberty Rd|Murray|KY|42071|(270) 978-0818|https://libertycpchurch.wixsite.com/libertycumberlandpre
+n358595864|Liberty Church|36.8945|-88.6826|baptist|7581 State Route 1241|Paducah|KY|42051|(270) 248-7700|https://podcasts.apple.com/us/podcast/sunday-morning-sermons/id1829589832
+n358596083|Little Bethel Church|36.6123|-88.7042||1356 Little Bethel Church Rd|Wingo|KY|42088|(270) 376-2341
+n358596303|Little Obion Church|36.6584|-88.7764|baptist|8970 State Route 339 W|Wingo|KY|42088|(270) 376-2166|http://littleobionbaptist.bravehost.com
+n358596472|Locust Grove Church|36.5552|-88.2826|baptist|1871 Locust Grove Rd|Murray|KY|42071|(270) 753-9550|http://www.locustgrovemurray.org/
 n358596481|Locust Grove Church|36.7137|-88.3909|||Murray|KY
 n358596596|Lone Valley Church|36.9970|-88.3556|||Calvert City|KY
 n358597053|Macedonia Church|36.5106|-88.1931|||Murray|KY
-n358597065|Macedonia Church|36.7238|-88.7128|||Mayfield|KY
-n358597288|Maple Hill Church|36.9223|-88.4025|||Benton|KY
-n358597298|Maple Spring Church|36.8459|-88.2123|||Benton|KY
+n358597065|Macedonia Church|36.7238|-88.7128|churchofchrist|2602 Old Dublin Rd|Mayfield|KY|42066|(270) 623-8230|http://msop.org/
+n358597288|Maple Hill Church|36.9223|-88.4025|churchofchrist|3960 Scale Rd|Benton|KY|42025|(270) 527-2744|http://www.maplehillchurchofchrist.blog/
+n358597298|Maple Spring Church|36.8459|-88.2123|methodist|9643 US Highway 68 E|Benton|KY|42025|(270) 293-2782|http://www.maplespring.org/
 n358597496|Martin Chapel|36.5817|-88.3287|||Murray|KY
 n358597567|Mason Chapel|36.5145|-88.3012|||Hazel|KY
-n358597693|Mayfield Creek Church|36.8878|-88.9197|||Bardwell|KY
+n358597693|Mayfield Creek Church|36.8878|-88.9197|baptist|1197 County Road 1016|Bardwell|KY|42023|(270) 642-2630|http://mayfieldcreekbaptistchurch.com
 n358597834|McClure Chapel|36.6587|-88.8195|||Wingo|KY
 n358598031|McKendree Church|36.8057|-88.5274|||Mayfield|KY
 n358598551|Miller Church|36.7653|-88.5523|||Mayfield|KY
-n358598968|Morris Valley Church|36.8787|-88.9723|||Bardwell|KY
-n358599092|Mount Carmel Church|36.5481|-88.9245|||Fulton|KY
-n358599103|Mount Carmel Church|36.8908|-88.2519|||Benton|KY
+n358598968|Morris Valley Church|36.8787|-88.9723||5 KY-1935|Bardwell|KY|42023|(270) 493-6432|http://www.riverwoodschurch.com/
+n358599092|Mount Carmel Church|36.5481|-88.9245|baptist|6878 State Route 94 E|Fulton|KY|42041|(270) 472-0965
+n358599103|Mount Carmel Church|36.8908|-88.2519|methodist|1950 Big Bear Hwy|Benton|KY|42025|(270) 703-7016|http://www.mtcarmelunitedmethodist.org/
 n358599228|Mount Hebron Church|36.7059|-88.4750|||Murray|KY
-n358599345|Mount Moriah Church|36.6495|-88.9297|||Clinton|KY
-n358599352|Mount Moriah Church|36.9863|-88.4305|||Paducah|KY
-n358599396|Mount Olive Church|36.7195|-88.7595|||Mayfield|KY
+n358599345|Mount Moriah Church|36.6495|-88.9297|baptist||Clinton|KY|42031|(270) 254-0743
+n358599352|Mount Moriah Church|36.9863|-88.4305|baptist|1251 Mt Moriah Rd|Paducah|KY|42025|(270) 366-2555|http://www.mtmoriahpbc-ky.org/
+n358599396|Mount Olive Church|36.7195|-88.7595|methodist|3148 State Route 1748 W|Mayfield|KY|42066|(270) 623-6608
 n358599400|Mount Olive Church|36.7395|-88.4742|||Murray|KY
-n358599483|Mount Pisgah Church|36.8844|-88.6087|||Paducah|KY
+n358599483|Mount Pisgah Church|36.8844|-88.6087||9323 Hopewell Rd|Paducah|KY|42027||https://sites.google.com/site/mountpisgahmissionarybaptist/
 n358599527|Mount Pleasant Church|36.5220|-88.4648|||Murray|KY
 n358599531|Mount Pleasant Church|36.5762|-88.7112|||Wingo|KY
-n358599534|Mount Pleasant Church|36.6714|-88.8972|||Clinton|KY
+n358599534|Mount Pleasant Church|36.6714|-88.8972|methodist|1738 State Hwy 1708|Clinton|KY|42031
 n358599787|Mount Veron Church|36.6320|-88.9684|||Clinton|KY
 n358599824|Mount Zion Church|36.5758|-88.8488|||Water Valley|KY
 n358600225|Neece Chapel|36.9581|-88.5142|||Paducah|KY
-n358600305|New Bethel Church|36.6339|-88.8712|||Water Valley|KY
-n358600315|New Bethel Church|36.8184|-88.4048|||Benton|KY
-n358600476|New Home Church|36.7652|-88.4955|||Mayfield|KY
+n358600305|New Bethel Church|36.6339|-88.8712|||Water Valley|KY|||http://newbethelchurch.com/index.php/aboutus/eccannondistrict
+n358600315|New Bethel Church|36.8184|-88.4048|baptist|4045 Mayfield Hwy|Benton|KY|42025|(270) 527-3787|http://newbethelbenton.com/
+n358600476|New Home Church|36.7652|-88.4955|baptist|600 KY-564|Mayfield|KY|42066|(270) 345-2508
 n358600490|New Hope Church|36.5801|-88.2450|||Murray|KY
 n358600494|New Hope Church|36.6117|-88.9373|||Clinton|KY
-n358600507|New Hope Church|36.7928|-88.7026|||Mayfield|KY
+n358600507|New Hope Church|36.7928|-88.7026|baptist|1028 New Hope Church Rd|Mayfield|KY|42066|(270) 623-8077
 n358600518|New Hope Church|36.9427|-88.4059|||Benton|KY
-n358600522|New Hope Church|36.9870|-88.7464|||Paducah|KY
+n358600522|New Hope Church|36.9870|-88.7464|presbyterian|7680 New Hope Church Rd|Paducah|KY|42001|(270) 556-3533|http://newhopepaducah.com/
 n358600578|New Liberty Church|36.6620|-88.6839|||Wingo|KY
-n358600585|New Liberty Church|36.7358|-88.5164|||Mayfield|KY
-n358600612|New Mount Carmel Church|36.5237|-88.1161|||Murray|KY
-n358600720|New Zion Church|36.7867|-88.3742|||Benton|KY
-n358600934|North Marshall Church|36.9584|-88.3670|||Benton|KY
+n358600585|New Liberty Church|36.7358|-88.5164|baptist|3016 Golo Rd|Mayfield|KY|42066|(270) 345-3101
+n358600612|New Mount Carmel Church|36.5237|-88.1161|baptist|91 Cypress Trail|Murray|KY|42076|(270) 436-2379
+n358600720|New Zion Church|36.7867|-88.3742|baptist|2796 Wadesboro Rd S|Benton|KY|42025|(270) 437-4654|http://www.newzionbaptist.com/
+n358600934|North Marshall Church|36.9584|-88.3670|churchofchrist|3290 Palma Rd|Benton|KY|42029|(270) 527-8733|http://www.churches-of-christ.net/usa/ky_churches.html
 n358600944|North Pleasant Grove Church|36.6540|-88.3520|||Murray|KY
-n358600982|Northside Church|36.6881|-88.2973|||Murray|KY
-n358601112|Oak Grove Church|36.7492|-88.3700|||Murray|KY
-n358601117|Oak Grove Church|36.7513|-88.6868|||Mayfield|KY
-n358601140|Oak Grove Church|36.9959|-88.5659|||Reidland|KY
-n358601282|Oak Valley Church|36.9103|-88.3706|||Benton|KY
-n358601313|Oakland Church|36.9759|-88.4756|||Paducah|KY
-n358601315|Oakland Church|36.9793|-88.4791|||Reidland|KY
+n358600982|Northside Church|36.6881|-88.2973|baptist|884 Radio Rd|Murray|KY|42020|(270) 759-9861|http://www.northsidebaptistalmo.org/
+n358601112|Oak Grove Church|36.7492|-88.3700|presbyterian|2674 Magness Rd|Murray|KY|42025|(270) 437-4606
+n358601117|Oak Grove Church|36.7513|-88.6868|baptist|935 Oak Grove Church Rd|Mayfield|KY|42066|(270) 247-6230|http://advancingwithus.com
+n358601140|Oak Grove Church|36.9959|-88.5659|baptist|2945 Oaks Rd|Reidland|KY|42003|(270) 508-2558|http://oakgrovepaducah.com/
+n358601282|Oak Valley Church|36.9103|-88.3706|churchofchrist|289 Oak Valley Rd|Benton|KY|42025|(270) 527-1918|http://www.church-of-christ.org
+n358601313|Oakland Church|36.9759|-88.4756|methodist|8863 US-68 W|Paducah|KY|42029|(270) 898-2467|http://www.umc.org
+n358601315|Oakland Church|36.9793|-88.4791|presbyterian|9104 US-68|Reidland|KY|42029|(270) 898-2630
 n358601375|Obion Church|36.6753|-88.7587|||Wingo|KY
 n358601382|Obion Church|36.7634|-88.9676|||Arlington|KY
-n358601638|Old Salem Church|36.5919|-88.2600|||Murray|KY
+n358601638|Old Salem Church|36.5919|-88.2600|baptist|2447 Old Salem Rd|Murray|KY|42071|(270) 205-1684
 n358601907|Owen Chapel|36.7239|-88.3600|||Murray|KY
 n358601943|Owens Chapel|36.9289|-88.7937|||Paducah|KY
 n358602020|Palestine Church|36.5167|-88.9345|||Fulton|KY
-n358602023|Palestine Church|36.7357|-88.1780|||Murray|KY
+n358602023|Palestine Church|36.7357|-88.1780||2356 Palestine Church Rd|Murray|KY|42036|(270) 474-2347
 n358602031|Palestine Church|36.9144|-88.8315|||Paducah|KY
-n358603253|Pleasant Grove Church|36.8077|-88.4175|||Benton|KY
-n358603257|Pleasant Grove Church|36.8242|-88.6112|||Mayfield|KY
-n358603260|Pleasant Grove Church|36.8410|-88.7183|||Mayfield|KY
-n358603477|Pleasant Hope Church|36.8603|-88.2250|||Benton|KY
-n358603590|Pleasant Valley Church|36.6245|-88.2178|||Murray|KY
+n358603253|Pleasant Grove Church|36.8077|-88.4175|methodist|16 Wadesboro Rd S|Benton|KY|42025|(832) 480-4304|https://www.youtube.com/@PleasantGroveChurchKentucky
+n358603257|Pleasant Grove Church|36.8242|-88.6112|methodist|5098 Hopewell Rd|Mayfield|KY|42066|(270) 658-3632|http://umc.org
+n358603260|Pleasant Grove Church|36.8410|-88.7183|baptist|2994 State Route 945|Mayfield|KY|42051|(270) 705-3213
+n358603477|Pleasant Hope Church|36.8603|-88.2250|baptist|1185 Barge Island Rd|Benton|KY|42025|(270) 354-8151
+n358603590|Pleasant Valley Church|36.6245|-88.2178||2420 Pottertown Rd|Murray|KY|42071
 n358603593|Pleasant Valley Church|36.6975|-88.8691|||Clinton|KY
 n358603653|Pleasant View Church|36.5681|-88.7514|||Water Valley|KY
-n358603929|Poplar Springs Church|36.6148|-88.1631|||Murray|KY
+n358603929|Poplar Springs Church|36.6148|-88.1631|baptist|749 Poplar Springs Dr|Murray|KY|42071|(270) 436-2564|http://www.psbcmky.com/
 n358604142|Poyners Chapel|36.6192|-88.6695|||Wingo|KY
 n358604299|Providence Church|36.5303|-88.4259|||Murray|KY
 n358604359|Pryor Chapel|36.7909|-88.5487|||Mayfield|KY
-n358604865|Rhodes Chapel|36.5409|-88.5889|||Murray|KY
+n358604865|Rhodes Chapel|36.5409|-88.5889|baptist|1807 KY-1382|Murray|KY|42079|(270) 382-2783|http://www.rhodeschapelbaptistchurch.com/
 n358605265|Rock Springs Church|36.5776|-88.9259|||Fulton|KY
-n358605684|Rozzell Church|36.7225|-88.7337|||Mayfield|KY
-n358605795|Russell Chapel|36.6617|-88.1345|||Murray|KY
-n358606417|Saint Peters of the Lakes Church|36.9828|-88.2970|||Grand Rivers|KY
-n358606570|Salem Church|36.6038|-88.4431|||Murray|KY
+n358605684|Rozzell Church|36.7225|-88.7337||1258 Rozzell Church Rd|Mayfield|KY|42066|(270) 623-6866|https://rozzell-chapel-church.hub.biz
+n358605795|Russell Chapel|36.6617|-88.1345|||Murray|KY|42071|(270) 436-2077
+n358606417|Saint Peters of the Lakes Church|36.9828|-88.2970||47 Black River Rd|Grand Rivers|KY|42044|(270) 362-8301|http://www.stpetersofthelakes.com/
+n358606570|Salem Church|36.6038|-88.4431|baptist|1034 Browns Grove Rd|Murray|KY|42071|(270) 435-4576|http://salembaptist226.wixsite.com/website
 n358606573|Salem Church|36.6823|-88.8695|||Clinton|KY
 n358606592|Salem Church|36.8917|-88.6264|||Paducah|KY
 n358606793|Sand Hill Church|36.8542|-88.4966|||Benton|KY
-n358607067|Scotts Grove Baptist Church|36.6436|-88.3092|baptist||Murray|KY|||https://scottsgrove.org/|Su 11:00
+n358607067|Scotts Grove Baptist Church|36.6436|-88.3092|baptist||Murray|KY|42071|(270) 293-2647|https://scottsgrove.org/|Su 11:00
 n358607195|Shady Grove Church|36.6645|-88.7045|||Wingo|KY
-n358607203|Shady Grove Church|36.9539|-88.9326|||Bardwell|KY
-n358607271|Sharon Church|36.6781|-88.6314|||Mayfield|KY
+n358607203|Shady Grove Church|36.9539|-88.9326||2251 Blandville Rd|Bardwell|KY|42087|(270) 445-1680
+n358607271|Sharon Church|36.6781|-88.6314|baptist|3586 State Route 303|Mayfield|KY|42066|(270) 247-8331
 n358607370|Shelton Chapel|36.8559|-88.6206|||Mayfield|KY
-n358607418|Shiloh Church|36.7232|-88.9271|||Clinton|KY
+n358607418|Shiloh Church|36.7232|-88.9271||647 Shiloh Church Rd|Clinton|KY|42031|(270) 653-3241
 n358607425|Shiloh Church|36.8123|-88.9535|||Arlington|KY
-n358607725|Sinking Spring Church|36.5809|-88.3973|||Murray|KY
+n358607725|Sinking Spring Church|36.5809|-88.3973|baptist|4185 Wiswell Rd W|Murray|KY|42071|(270) 753-3289
 n358608142|Soldier Creek Church|36.7899|-88.4291|||Benton|KY
-n358608181|South Pleasant Grove Church|36.5207|-88.3799|methodist|5671 Crossland Road|Hazel|KY|42049
+n358608181|South Pleasant Grove Church|36.5207|-88.3799|methodist|5671 Crossland Road|Hazel|KY|42049|(270) 492-8357|http://www.umc.org
 n358608251|Spencer Chapel|36.7793|-88.5777|||Mayfield|KY
-n358608268|Spring Creek Church|36.8838|-88.5752|||Paducah|KY
-n358608269|Spring Creek Church|36.6902|-88.3522|||Murray|KY
+n358608268|Spring Creek Church|36.8838|-88.5752|churchofchrist|970 State Route 1684|Paducah|KY|42051|(270) 658-3381|http://www.SpringCreekCofC.com/
+n358608269|Spring Creek Church|36.6902|-88.3522|baptist|995 Spring Rd|Murray|KY|42020|(270) 527-9790|http://www.springcreekbaptistchurch.org/
 n358608451|Story Chapel|36.5114|-88.4853|||Murray|KY
 n358608457|Straight Church|36.6942|-88.7067|||Mayfield|KY
-n358608484|Sugar Creek Church|36.6730|-88.1653|||Murray|KY
+n358608484|Sugar Creek Church|36.6730|-88.1653|baptist|1888 Faxon Rd|Murray|KY|42071|(270) 436-2492|http://www.sugarcreekmurray.org
 n358608530|Sulphur Springs Church|36.5526|-88.1567|||Murray|KY
-n358608718|Temple Hill Church|36.6842|-88.2523|||Murray|KY
+n358608718|Temple Hill Church|36.6842|-88.2523|||Murray|KY|42036
 n358608904|Trace Creek Church|36.8105|-88.5663|||Mayfield|KY
 n358608939|Trinity Chapel|36.6573|-88.9923|||Clinton|KY
-n358608941|Trinity Church|36.5056|-88.8634|||Fulton|KY
-n358608942|Trinity Church|36.8042|-88.6462|||Mayfield|KY
+n358608941|Trinity Church|36.5056|-88.8634|episcopal|1100 Vine St|Fulton|KY|42041|(270) 472-3541
+n358608942|Trinity Church|36.8042|-88.6462|methodist|841 State Route 1241|Mayfield|KY|42066|(303) 839-1493|http://www.umc.org
 n358609099|Union Cumberland Church|36.5381|-88.9631|||Fulton|KY
 n358609100|Union Grove Church|36.6462|-88.3562|||Murray|KY
-n358609114|Union Hill church of Christ|36.7709|-88.3192|other||Hardin|KY
-n358609122|Union Ridge Churches|36.7930|-88.1667|||Murray|KY
-n358609143|Unity Church|36.7720|-88.2061|||Murray|KY
-n358609255|Vanzora Church|36.8246|-88.4572|||Benton|KY
+n358609114|Union Hill church of Christ|36.7709|-88.3192|other|882 Union Hill Rd|Hardin|KY|42025|(270) 437-4451|https://www.unionhillcoc.com/
+n358609122|Union Ridge Churches|36.7930|-88.1667|methodist|1013 Union Ridge Rd|Murray|KY|42025|(270) 994-1055|http://www.unionridge.worthyofpraise.org/
+n358609143|Unity Church|36.7720|-88.2061||1165 E Unity Church Rd|Murray|KY|42048|(270) 227-0654|https://www.youtube.com/@unitychurchhardinky5215
+n358609255|Vanzora Church|36.8246|-88.4572|baptist||Benton|KY|42025||https://www.vanzorabaptistchurch.com/
 n358609461|Watchman Church|36.7637|-88.5942|||Mayfield|KY
 n358609561|Wesley Church|36.5892|-88.8792|||Fulton|KY
-n358609571|West Fork Church|36.6400|-88.4034|||Murray|KY
-n358609766|Wice Church|36.9462|-88.6664|||Paducah|KY
-n358609838|Williams Chapel|36.5881|-88.4517|||Murray|KY
-n358610156|Zions Cause Church|36.9428|-88.3617|||Benton|KY
-n358610157|Zoar Church|36.8853|-88.8349|||Paducah|KY
-n53713521|Shady Grove Church|36.3887|-88.2581|||Paris|TN
+n358609571|West Fork Church|36.6400|-88.4034||5179 State Route 121 N|Murray|KY|42071|(270) 578-0115|http://www.westforkbaptist.com/
+n358609766|Wice Church|36.9462|-88.6664|baptist|7745 Wice Church Rd|Paducah|KY|42027
+n358609838|Williams Chapel|36.5881|-88.4517||7793 State Route 94 W|Murray|KY|42071|(270) 435-4175|http://www.church-of-christ.org
+n358610156|Zions Cause Church|36.9428|-88.3617|baptist|1532 US Highway 68 W|Benton|KY|42025|(270) 527-9696|http://www.zionscause.org/
+n358610157|Zoar Church|36.8853|-88.8349|baptist|11578 US-62|Paducah|KY|42035|(270) 642-2620
+n53713521|Shady Grove Church|36.3887|-88.2581|baptist|4880 Shady Grove Rd|Paris|TN|38242|(731) 644-7104
 n7563597114|Church of the Nazarene|36.5051|-88.8824|nazarene||Fulton|KY
-n7809213357|Greater Antioch Missionary|36.5063|-88.8737|||Fulton|KY
-n7809231518|Bells Chapel Christian Methodist Episcopal Church|36.5119|-88.8754|methodist||Fulton|KY
-n7953502010|Parkway Church of Christ|36.5147|-88.8975|churchofchrist||Fulton|KY
+n7809213357|Greater Antioch Missionary|36.5063|-88.8737|baptist|500 Mears St|Fulton|KY|42041|(270) 472-2371
+n7809231518|Bells Chapel Christian Methodist Episcopal Church|36.5119|-88.8754|methodist||Fulton|KY|42041
+n7953502010|Parkway Church of Christ|36.5147|-88.8975|churchofchrist|1301 Middle Rd|Fulton|KY|42041|(270) 472-3494
+o100452854541667|His House Ministries|36.7117|-88.6306||1250 KY-303|Mayfield|KY|42066|(270) 247-7772|http://www.hishouse.tv/
+o100888447498528|Huntingdon First Pentecostal Church|36.0046|-88.4130|pentecostal|20555 Main St E|Huntingdon|TN|38344|(731) 986-9650|http://www.upci.org
+o102375285444409|Christian Community Church|36.5919|-88.3242|nondenom|1201 S 16th St|Murray|KY|42071|(270) 759-4404|http://murrayccc.com/
+o105043361816589|Elva Baptist Church|36.9320|-88.4814|baptist|2539 Oak Level-Elva Rd|Symsonia|KY|42082|(270) 851-3235|http://elvabaptistchurch.blogspot.com/
+o105296725314172|Kentucky Lake Mission|36.9288|-88.2233||5570 Moors Camp Hwy|Gilbertsville|KY|42044|(270) 362-8333
+o105386337072473|Galilee General Baptist Church|36.0289|-88.2420|baptist||Bruceton|TN||(731) 415-7199
+o105551990912601|Shady Grove Church of God|36.9757|-88.5119|pentecostal|1070 Powers Rd|Paducah|KY|42003|(270) 898-2664
+o105985208992441|Holy Cross Catholic Church|36.3063|-88.3023|catholic|1210 E Wood St|Paris|TN|38242|(731) 642-4681|http://www.holycrossparis.org/
+o106208475692741|St Jerome Church|36.7513|-88.6452|||Mayfield|KY||(270) 623-8181
+o106465049932602|Compassion Church Paris|36.2873|-88.3094||1055 Mineral Wells Ave #13|Paris|TN|38242||https://www.compassionchurch.cc/
+o107206276029105|Puryear House|36.4327|-88.3329|baptist|9125 US-641|Puryear|TN|38251|(731) 247-3760|http://puryearbaptist.org
+o107590846105416|Long Heights Baptist Church|36.1392|-88.4837|baptist|260 Old Paris Rd|McKenzie|TN|38201|(731) 352-2372|http://lhbcmckenzie.com/
+o107619687419455|Dublin Baptist Church|36.7232|-88.8102|baptist|432 Dublin Hill Rd|Fancy Farm|KY|42039|(270) 623-8442
+o107705141420391|Christ Chapel|36.8585|-88.2133|episcopal|818 Co Rd 1484|Benton|KY|42025|(270) 703-4298
+o108271732515162|Calvary Christian Fellowship|36.3359|-88.4429||6830 Jones Bend Rd|Cottage Grove|TN|38224|(731) 782-3319|http://www.calvarymennonitechurch.org/index.html
+o108604335415985|New Beginnings Assembly of God|36.1354|-88.5218|pentecostal|321 W Magnolia Ave|McKenzie|TN|38201|(731) 393-9559
+o109755129853205|Folsomdale Church of Christ|36.8879|-88.6770|churchofchrist|6998 KY-1241|Hickory|KY|42027|(270) 554-9833
+o109836246528743|Dexter Baptist Church|36.7414|-88.2924|baptist|76 Church St|Dexter|KY|42036|(270) 437-4333
+o111128619384675|The Solid Rock Baptist Church|36.9297|-88.3385|baptist|3223 US Highway 641 N|Benton|KY|42025|(270) 527-2957|http://www.sermonaudio.com/srbcaudio
+o11237242769639|United Methodist Church|36.4455|-88.3355|methodist|114 W Chestnut St|Puryear|TN|38251|(731) 247-5455|http://puryearumc.org
+o113875709437941|Beulah Land Cowboy Church|36.3771|-88.8704||993 Haygood Rd|Martin|TN|38237|(731) 587-8300
+o114022548737011|Gardner Methodist Church|36.3636|-88.8937|methodist|2334 Old Gardner Rd|Martin|TN|38237|(731) 587-9693
+o114554298138784|Sedalia Baptist Church|36.7232|-88.6378|baptist|5572 State Route 94 E|Sedalia|KY|42079|(270) 328-8523|http://www.sedaliabaptist.org/
+o114775906284582|First Presbyterian Church|36.0017|-88.4252|presbyterian|19835 E Main St|Huntingdon|TN|38344|(731) 986-5642|http://www.huntingdonfirstpres.org/
+o115660304302685|Refreshing Church Martin|36.3417|-88.8511||501 S Lindell St|Martin|TN|38237|(731) 599-2610|http://rcmartin.org/
+o117099263966257|Maplewood Baptist Church|36.2766|-88.3505|baptist|8700 Highway 218 Byp|Paris|TN|38242|(731) 642-2022|http://www.maplewoodbaptist.com/
+o118324779008128|The Healing Place|36.7509|-88.6386||401 Jeffrey St|Mayfield|KY|42066|(270) 247-4246|http://thehealingplacemayfield.org
+o11856425575833|Camden Church of Christ|36.0355|-88.1216|churchofchrist|1285 US-70-Byp|Camden|TN|38320|(731) 584-7374|http://www.camdencoc.com/
+o119217440474896|The Way Church-Hardin, KY|36.7917|-88.3198||320 Liberty School Rd|Benton|KY|42025|(270) 226-2442
+o120071121066648|Martin's Chapel|36.5817|-88.3287||1619 Martin Chapel Rd|Murray|KY|42071|(270) 753-5809
+o120330180655341|House of the Lord|36.1098|-88.1187||3815 Hwy 641 N|Camden|TN|38320
+o121757722482660|Crutchfield Baptist Church|36.5768|-88.9293|baptist|2360 KY-924|Fulton|KY|42041|(270) 472-6312
+o122218069281404|Southside Church of Christ|36.2777|-88.7087|churchofchrist|8596 TN-22|Dresden|TN|38225|(731) 364-2415|http://southside-churchofchrist.com
+o123070839537243|Riverwoods Church|36.8588|-88.3506||1001 Main St|Benton|KY|42025|(270) 252-7325|http://www.riverwoodschurch.com/
+o123158147628809|Valley's Community Church|36.0460|-88.1711|nondenom|187 Jumping Jack Ln|Camden|TN|38320
+o123493024524570|Oak Level Missionary Baptist Church|36.8858|-88.4833|baptist|6747 Wadesboro Rd N|Symsonia|KY|42082
+o124882223953805|Second Christian Church|36.7395|-88.6300||512 E Water St|Mayfield|KY|42066|(270) 247-1445|http://www.disciples.org/congregation/listing/second-christian-church-4/claim
+o124899339659969|New Testament Baptist Church|36.8353|-88.2439|baptist|472 Nelson Ln|Benton|KY|42025|(270) 354-5005|http://www.ntbc.us
+o124995298558102|Calvary Community Church|36.7007|-88.6330|nondenom|2029 KY-303|Mayfield|KY|42066|(270) 247-5682|http://www.umc.org
+o127045370020553|Briensburg Baptist Church|36.9013|-88.3327|baptist|891 Briensburg Rd|Benton|KY|42025|(270) 527-3757|http://www.briensburgbaptist.org/
+o127284578034064|Bethel Baptist Church|36.1616|-88.5197|baptist|25755 Highway 22|McKenzie|TN|38201|(731) 352-7140
+o128513631057808|Church of the Living God|36.3008|-88.3324||116 S Porter St|Paris|TN|38242|(731) 407-4690
+o128906357377262|Smith Temple Cumberland Church|36.7388|-88.6333||318 S 5th St|Mayfield|KY|42066|(270) 247-9643|http://www.cumberland.org/hfcpc/cpca/SmithTempleMayfieldKY.htm
+o129151669848142|Twin Lakes Worship Center|36.9376|-88.3245||4166 US-641|Benton|KY|42025|(270) 210-0568|https://twinlakesworshipcenter.com/
+o129307835466948|Calvary Christian Fellowship Tenant|36.3279|-88.4396||6235 Jones Bend Rd|Paris|TN|38242|(731) 782-3929|http://calvarychristianfh.com
+o130985628191776|Midway Grace Church|36.5574|-88.3224||3720 State Hwy 2547|Murray|KY|42071||https://podcasts.apple.com/us/podcast/sermons-from-pastor-darrell-young/id1838301362
+o131751358198872|Puryear Christian Life Church|36.4455|-88.3356||114 W Chestnut St|Puryear|TN|38251||https://www.facebook.com/PuryearChristianLifeChurch
+o131838488896897|Church of Christ in Cuba, Kentucky, USA|36.7209|-88.6278|churchofchrist|51 Cuba School Rd|Mayfield|KY|42066|(270) 382-2838|http://www.cubacoc.com/
+o132131101821978|Hollow Rock Church of Christ|36.0409|-88.2653|churchofchrist|950 High St|Hollow Rock|TN|38342|(731) 586-2129|http://www.church-of-christ.org/
+o13351112569472|First Baptist Church|36.2355|-88.8266|baptist|5516 S Hwy Ave|Sharon|TN|38255|(731) 456-2326|http://fbctyler.org/
+o134850391343020|Walnut Grove Baptist Church|36.4563|-88.0016|baptist|700 Walnut Grove Rd|Dover|TN|37058|(931) 232-7500|http://www.walnutgrovebaptistchurch.org
+o135565892289814|Independence Community Church|36.7061|-88.2487|nondenom|1098 Independence Rd|Dexter|KY|42036|(270) 709-0570
+o135656978288677|First United Methodist Church|36.0405|-88.2411|methodist|148 Pine St N|Bruceton|TN|38317|(731) 586-4247|http://umc.org/
+o138070300491557|First United Methodist Church|36.3005|-88.3253|methodist|101 E Blythe St|Paris|TN|38242|(731) 642-4764|http://www.parisfumc-tn.org/
+o138709145938299|Hickory Baptist Church|36.8217|-88.6473|baptist|2062 KY-1241|Hickory|KY|42051|(270) 206-8686
+o1391845430980|Pleasant Ridge Missionary Baptist Church|36.0366|-88.1920|baptist|5750 US-70|Camden|TN|38320
+o139711220391657|Gleason Church of Christ|36.2142|-88.6129|churchofchrist|302 W Main St|Gleason|TN|38229|(731) 358-9212
+o140658825852445|Oak Level United Methodist Church|36.8683|-88.4662|methodist|5088 Wadesboro Rd N|Benton|KY|42025|(270) 293-8688|http://oaklevel.worthyofpraise.org
+o140895819155187|Bethel Church of Christ|36.3244|-88.8884|churchofchrist|511 Mt Pelia Rd|Martin|TN|38237|(731) 587-5053|http://www.bethelchurchofchrist.com/
+o141401465027698|Eastside Church of Christ|36.0697|-88.0914|churchofchrist|109 Rowsey St A|Camden|TN|38320|(731) 584-0804|http://www.church-of-christ.org
+o142245591459457|Primera Iglesia Bautista Hispana|36.7507|-88.6390|baptist|401 Jeffery St|Mayfield|KY|42066|(270) 804-0200|https://www.facebook.com/share/1HpfyhXuar/|||es
+o142487765374887|Burnetts Chapel Methodist Church|36.7154|-88.6220|methodist|20 Burnetts Chapel Rd|Mayfield|KY|42079|(270) 328-8234|https://burnetts-chapel-united-methodist-church.hub.biz/
+o142555573194366|The New Jennyridge Pentecostal Church|36.7293|-88.1348|pentecostal|2604 Highland Rd|Murray|KY|42071
+o1425619676131|Fremont Baptist Mission Church|36.9623|-88.6085|baptist|8425 Old Mayfield Rd|Boaz|KY|42027|(270) 534-1007|http://www.churchfinder.com/churches/ky/boaz/freemont-baptist-mission-church
+o142887085382224|St. John Missionary Baptist Church|36.6144|-88.2995|baptist|122 Spruce St|Murray|KY|42071|(270) 753-2258|https://st-john-events-2026.vividpage1.chatgpt.site/
+o145927509975420|Faith General Baptist Church|36.0170|-88.0843|baptist|1530 Birdsong Rd|Camden|TN|38320
+o146360098466624|Oak Level Church of Christ|36.8631|-88.4619|churchofchrist|4695 Wadesboro Rd N|Benton|KY|42025|(270) 527-8241|http://www.rchurch.com/Oak-Level-Church-Of-Christ-117631.html
+o146570864215180|First Presbyterian Church|36.7418|-88.6389|presbyterian|303 W Broadway|Mayfield|KY|42066|(270) 247-4554|http://first-pres.org
+o146681699958065|Camden First Assembly|36.0462|-88.1424|pentecostal|2800 Highway 70 W|Camden|TN|38320|(731) 584-5236|http://www.camdenfirstassembly.com/
+o149543991928401|The Shepherd's Field Church|36.3179|-88.8538||500 Fowler Rd|Martin|TN|38237|(731) 587-3531|http://tsfmartin.org/
+o149886338733973|Cuba Baptist Church|36.5847|-88.6302|baptist|303 KY-83|Mayfield|KY|42066|(270) 382-2884|http://www.cubabaptist.org
+o150364461769737|Pryorsburg Baptist Church|36.6913|-88.7162|baptist|5936 US-45|Mayfield|KY|42066|(270) 376-5704|https://www.groupon.com/biz/mayfield-ky/pryorsburg-market
+o150564657184946|Grace Baptist Church|36.0714|-88.1009|baptist|226 Washington Ave|Camden|TN|38320|(731) 584-6990|http://gbctn.net/
+o150741236206362|Church In Paris|36.2865|-88.3285||1222 Old Grove St|Paris|TN|38242|(731) 642-2778|http://www.youtube.com/CIPTVOutreach
+o152102041090106|Gleason Cumberland Presbyterian Church|36.2156|-88.5915|presbyterian|171 Smyth Ln|Gleason|TN|38229|(731) 648-5343|https://gleason-cumberland-presbyterian-church.hub.biz/
+o152289500825513|Unity Missionary Baptist Church Mayfield, Ky|36.7153|-88.6215|baptist|5152 State Route 384|Mayfield|KY|42066|(270) 623-8890|http://www.unitybaptistmayfield.com/
+o156207415590437|Trace Creek Baptist Church|36.8688|-88.6648|baptist||Hickory|KY||(270) 559-6957
+o156474249412344|Coldwater Baptist Church|36.6697|-88.5256|baptist|8400 State Route 121 N|Farmington|KY|42040|(270) 489-2878|http://coldwaterbaptistchurch.bloodriverassoc.org
+o157071397115698|Lee Street Church of Christ|36.7476|-88.6423|churchofchrist|620 W Lee St|Mayfield|KY|42066|(270) 247-0653|http://www.church-of-christ.org
+o157380560263404|St Mary's Church|36.0586|-88.1098|catholic|220 W Main St|Camden|TN|38320|(731) 584-6459|http://stmaryscamden.org/
+o157853925088010|True Vine Deliverance Temple|36.2004|-88.4070|pentecostal|9221 US-79|Henry|TN|38231|(931) 221-9650
+o157903292258341|Johnson's Tabernacle Church|36.1565|-88.7940||404 Garland St|Greenfield|TN|38230|(731) 235-0506
+o158202491793364|Moores Chapel Baptist Church|36.1379|-88.7688|baptist|920 Moores Chapel Rd|Greenfield|TN|38230|(731) 621-9142
+o159857356377598|Impact Church|36.7700|-88.4028||337 Flat Rd|Benton|KY|42025|(270) 767-7708
+o159916381672356|Central Church|36.8475|-88.2403||8081 US-68|Benton|KY|42025|(270) 252-0330|http://www.centralchurchbentonky.org/
+o160765522465620|Freedom Fellowship COGOP|36.3023|-88.2938||623 N Wilson St|Paris|TN|38242|(731) 571-5577|http://freedomfellowship1.weebly.com/
+o160807908284926|First United Pentecostal Church|36.7007|-88.6359|pentecostal|186 W Tucker Rd|Mayfield|KY|42066|(270) 247-8914|http://www.upci.org
+o161731995444477|Hardin Baptist Church|36.7701|-88.3131|baptist|6867 US-641|Benton|KY|42048|(270) 437-4868|http://hardinbaptist.org
+o161871103549782|St. Paul Community Church|36.6401|-88.7346|nondenom|97 S Saint Paul St|Wingo|KY|42088|(270) 978-1707|https://www.bizapedia.com/us/st-paul-united-methodist-church-inc.html
+o163547683386399|Landmark United Pentecostal Church|36.2302|-88.0793|pentecostal|117 Lincoln St|Big Sandy|TN|38221|(731) 336-5119
+o16482599926559|Greater Deliverance Ministries|36.5027|-88.8672|pentecostal|101 Jackson St|Fulton|KY|42041|(270) 472-0014
+o164984311516326|Lynnville Baptist Church|36.5608|-88.5651|baptist|3855 KY-94|Sedalia|KY|42079|(270) 382-3151|https://www.chamberofcommerce.com/.../2194582-lynnville-baptist-church
+o165181752718632|Jolley Springs Baptist Church|36.2956|-88.5541|baptist|4438 TN-190|Gleason|TN|38229|(731) 364-5909
+o165857659193829|Calvary Temple Pcg|36.5715|-88.3160||2685 US Highway 641 S|Murray|KY|42071|(270) 753-7389|https://www.ctcmurray.org/untitled/new-to-calvary-temple-church
+o166601484819591|Cumberland Presbyterian Church|36.3428|-88.8462|presbyterian|312 Main St|Martin|TN|38237|(731) 587-3222|http://www.facebook.com/MCPChurch
+o16708712016358|Pilot Oak Baptist Church|36.5463|-88.7275|baptist|5378 KY-94|Water Valley|KY|42085|(270) 376-5728|https://www.facebook.com/pobc2014/
+o167274583147848|Dresden Pentecostal Church|36.2864|-88.6994|pentecostal|581 Highway 118|Dresden|TN|38225|(731) 364-2689|http://www.upci.org
+o168606458831895|Hope Church Clinton|36.6702|-88.9930||206 James H Phillips Dr|Clinton|KY|42031
+o169011299506428|Pleasant Hill Church of Christ|36.0045|-88.8430|churchofchrist|480 Laneview-Concord Rd|Trenton|TN|38382|(731) 613-1642
+o169539816987958|Faith In Christ Ministries|36.0193|-88.4376||14170 Paris St|Huntingdon|TN|38344|(731) 986-5865|http://ficm.us
+o170344834185099|Sharpe Missionary Baptist Church|36.9716|-88.4578|baptist|9181 Scale Rd|Benton|KY|42025|(270) 898-7360|http://sharpebaptist.org/
+o170671657467632|Cumberland Presbyterian Church|36.0758|-88.8127|presbyterian|117 US-45 S|Bradford|TN|38316|(731) 742-3397
+o171589751698954|Harmony Missionary Baptist Church|36.1175|-88.1231|baptist|4395 Hwy 641 N|Camden|TN|38320|(731) 584-3480|http://grace-abounding.com/
+o172101808450453|Wingo Cumberland Presbyterian Church|36.6425|-88.7401|presbyterian|334 Lebanon St|Wingo|KY|42088|(270) 376-2868|https://wingooldcpchurch.org/contact-us
+o172157606160295|Sparks Street Church of Christ|36.2979|-88.3283|churchofchrist|109 Sparks St|Paris|TN|38242|(731) 642-2521|http://www.church-of-christ.org
+o172541221164208|Iglesia Bautista El Manantial|36.6145|-88.1641|baptist|749 Poplar Springs Dr|Murray|KY|42071|(270) 227-2586||||es
+o173068088886005|Nazarene Church Parsonage|36.4869|-88.8793|nazarene|105 Brentwood Ln|South Fulton|TN|38257|(731) 479-3105|http://www.nazarene.org
+o173199827506209|Dexter Church of Christ|36.7386|-88.2941|churchofchrist|157 Walnut St|Dexter|KY|42036|(270) 437-3871|https://www.youtube.com/channel/UCwR7j-2ZbCwVVlppbQuaDMA
+o173919751154220|Eastview Baptist Church|36.0210|-88.3988|baptist|4700 Veterans Dr N|Huntingdon|TN|38344|(731) 986-3168|http://eastviewbaptist.org/
+o174392263162026|Hardin Church of Christ|36.7640|-88.2944|churchofchrist|156 Watkins St|Hardin|KY|42048|(270) 437-4413
+o175204175946139|East Marshall Baptist Church|36.9315|-88.2377|baptist|6324 Moors Camp Hwy|Gilbertsville|KY|42044|(270) 362-9079|http://eastmarshallbaptistchurch.com/
+o176333430667038|Riverwoods Church|36.6187|-88.3118||915 Arcadia Cir|Murray|KY|42071||http://riverwoodschurch.com/
+o177681337345183|New Beginnings Community Church|36.9670|-88.6786|nondenom|7258 Contest Rd|Paducah|KY|42001|(270) 349-4497
+o177719608501848|Manna Ministry|36.4521|-88.9851||4001 Ken Tenn Rd|Union City|TN|38261|(731) 599-9800
+o179816135571995|St Matthew By the Lake Lutheran|36.9359|-88.3276|lutheran|3966 US Highway 641 N|Benton|KY|42025|(270) 527-1856|http://stmatthewbythelake.org/
+o180766892557760|Beech Grove Missionary Baptist Church|36.0817|-88.8102|baptist|261 W Front St|Bradford|TN|38316|(731) 742-2309
+o181223236568686|Trezevant Church of Christ Preachers Residence|36.0090|-88.6149|churchofchrist|90 Skyline Dr|Trezevant|TN|38258|(731) 669-3441
+o181619027545280|Twin City Community Church|36.0380|-88.2365|nondenom|31041 Broad St|Bruceton|TN|38317|(731) 415-0258|http://www.twincitycommunitychurch.org/
+o183283656002229|Walton Grove CPCA|36.2039|-88.4227||100 Radford Lake Rd|Henry|TN|38231|(731) 243-4031
+o183441073238309|Faith Christian Fellowship Church|36.0343|-88.1180||1525 Highway 641 S|Camden|TN|38320|(731) 441-2550|http://www.fcf.org
+o183572797954107|GracePoint United Pentecostal Church|36.1366|-88.5201|pentecostal|843 Stonewall St N|McKenzie|TN|38201||https://youtube.com/@GracePointMcKenzie
+o184111994770906|Gardner Church of Christ|36.3579|-88.8964|churchofchrist|440 TN-431|Martin|TN|38237|(731) 587-3534
+o185390840613870|Cottage Grove Church of Christ|36.3764|-88.4784|churchofchrist|6830 Church St|Cottage Grove|TN|38224|(731) 782-3426|http://www.church-of-christ.org
+o185887891342187|Overflow Church|36.1184|-88.5220||14800 Highland Dr|McKenzie|TN|38201|(731) 393-9522|http://Overflowchurchonline.com/
+o186901268021038|Walnut St Baptist Church Parsonage|36.9108|-88.3596|baptist|2215 Foust Sledd Rd|Benton|KY|42025|(270) 527-1576
+o187038036848212|Unity Cumberland Presbyterian Church|36.8284|-88.3702|presbyterian|1530 Church Grove Rd|Benton|KY|42025
+o188458574620627|Greater Mt. Nebo Missionary Baptist Church|36.0402|-88.2672|baptist|371 Holcomb St|Hollow Rock|TN|38342
+o189919968199712|New Harmony Baptist Church|36.8908|-88.4431|baptist|4817 Symsonia Hwy|Benton|KY|42025|(270) 527-3811|http://www.newharmonybaptist.net/contact-us
+o190615815671448|Tennessee Valley Community Church|36.3176|-88.3261|nondenom|1188 N Market St|Paris|TN|38242|(731) 641-8822
+o19138363646484|Spence Chapel United Methodist|36.7794|-88.5777|methodist|1003 Spence Chapel Rd|Mayfield|KY|42066|(270) 247-7471
+o191548614414690|Trinity New Hope Christian Church|36.7419|-88.6476||943 W Broadway|Mayfield|KY|42066|(270) 247-0295|http://www.yellowpages.com/mayfield.../trinity-new-hope-christian-church...
+o191847704015460|Redeemer Community Church|36.5945|-88.3333|nondenom|1714 Plainview Dr|Murray|KY|42071|(240) 298-9583|http://redeemermurray.com/
+o192892473353413|Eva Baptist Church Eva Tennessee|36.0646|-88.0034|baptist|5732|Eva|TN|38333|(731) 441-6165|http://evabaptist.org/
+o193984238033297|Open Door Church|36.0652|-88.1195||100 Cottonwood St|Camden|TN|38320|(731) 213-9005
+o19423096315159|McCabe United Methodist Church|36.3541|-88.8390|methodist|675 Hyndsver Rd|Martin|TN|38237|(731) 587-5952|https://www.memphis-umc.net
+o194290561814594|New Vision Ministries|36.7515|-88.6428||853 N 13th St|Mayfield|KY|42066|(270) 970-4952
+o195786634249227|Good Springs Cumberland Presbyterian Church|36.5059|-88.8838|presbyterian|500 3rd St|Fulton|KY|42041|(270) 472-1476
+o196674436433847|Eastwood Church of Christ|36.3019|-88.3146|churchofchrist|800 E Wood St|Paris|TN|38242|(731) 642-2861|http://www.ewcofc.com/
+o199156551854285|The Church of Jesus Christ|36.1483|-88.6236||3191 Highway 124|Greenfield|TN|38230|(731) 694-5116|http://www.thechurchofjesuschrist-pillowville.com/
+o199170632879905|Clark's River Baptist|36.9051|-88.5239|baptist|10926 State Route 131|Symsonia|KY|42082|(270) 851-3787|https://www.youtube.com/@ClarksRiverBaptistChurch
+o199474422291955|West Broadway Baptist Church|36.7371|-88.6709|baptist|1518 W Broadway|Mayfield|KY|42066|(270) 247-3950
+o200570182717737|First United Methodist Church|36.0130|-88.4313|methodist|201 Asbury Cir|Huntingdon|TN|38344|(731) 986-2251|http://www.umc.org
+o200768340254875|Paris Church of God in Christ|36.3101|-88.3197|pentecostal|501 White St|Paris|TN|38242|(731) 642-4100
+o20098530023543|Olivers Chapel C P Church|36.0335|-88.8204||91 Olivers Chapel Rd|Bradford|TN|38316|(731) 742-4530
+o201488902132681|Wingo Church of Christ|36.6431|-88.7392|churchofchrist|9765 US-45|Wingo|KY|42088|(270) 376-5355|http://www.church-of-christ.org
+o20330697331785|Pilot Oak Church of Christ|36.5467|-88.7206|churchofchrist|5000 KY-94|Water Valley|KY|42085|(270) 970-7440
+o20342794753060|Hope Church|36.6571|-88.9922||75 Circle Rd|Clinton|KY|42031||https://hopechurchclinton.org/
+o203518970985315|Trace Creek Baptist Church|36.8118|-88.5969|baptist|3577 KY-131|Mayfield|KY|42066|(270) 658-3304|http://www.tracecreek.org/
+o203670518901206|Unity Missionary Baptist Church|36.7318|-88.7837|baptist|5152 KY-384|Mayfield|KY|42066|(270) 623-8890|http://www.unitybaptistmayfield.com/
+o204384977686948|Calvary Baptist Church|36.9571|-88.3019|baptist|6026 US Highway 641 N|Gilbertsville|KY|42044|(270) 362-6016|https://calvarybaptistkylake.org/
+o204874765182501|Bethel Fellowship Church|36.6914|-88.1793||9950 State Route 94 E|Murray|KY|42071|(270) 293-0286|http://bethelfellowshipchurch.com
+o205272690647609|Allen Temple CME Church Paris Tennessee|36.2968|-88.3285||87 Warren St|Paris|TN|38242|(615) 593-0468
+o20529390831152|West Murray Church of Christ|36.5955|-88.3333|churchofchrist|1001 Doran Rd|Murray|KY|42071|(270) 753-3800|http://www.church-of-christ.org/
+o205447674485633|Compass Church Of Murray|36.6262|-88.3484|pentecostal|1945 KY-121|Murray|KY|42071|(270) 753-7262
+o206725084730582|Sedalia Baptist Church|36.6419|-88.6051|baptist|5572 State Route 97|Sedalia|KY|42079|(270) 328-8523|http://www.sedaliabaptist.org
+o207385968211365|West Carroll Unity Baptist Church|36.0120|-88.6237|baptist|110 Front St|Trezevant|TN|38258|(731) 669-3703|http://www.gbalife.org/west-carroll-unity.html
+o208540629050076|New Providence Church of Christ|36.5293|-88.2376|churchofchrist|60 Christian Ln|Hazel|KY|42049|(270) 492-8707|http://www.church-of-christ.org
+o209976615126905|Mt Haven Missionary Baptist|36.7750|-88.4891|baptist|9087 KY-58|Mayfield|KY|42066|(270) 345-2909|http://www.fairviewbaptist.com
+o210014994137808|Grace Baptist Church|36.2413|-88.2823|baptist|1780 Reynoldsburg Rd|Paris|TN|38242|(731) 333-4248
+o210414832431814|Community Fellowship Baptist Church|36.8567|-88.6708|baptist|90 State Route 408 W|Hickory|KY|42051|(270) 856-4463|http://www.cfbc.tv/
+o211573398634730|Church of God of Prophecy|36.2336|-88.0901|pentecostal|13865 TN-69A|Big Sandy|TN|38221|(731) 593-5326|http://www.cogop.org
+o211773600190290|Greater Works Kingdom Ministries|36.0718|-88.8142||110 Western Ave|Bradford|TN|38316|(731) 742-3233
+o212011767877740|Mt Olivet Baptist Church|36.8840|-88.7734|baptist|5321 KY-339|Hickory|KY|42061|(270) 674-5513|http://www.orgsites.com/ky/mountolivetbaptistchurch
+o212105127955240|Abundant Life Assembly Of God|36.2338|-88.8265|pentecostal|113 E Main St|Sharon|TN|38255|(731) 456-2036
+o212434250074565|Mercy Road Church|36.7539|-88.6382||114 Kings Dr|Mayfield|KY|42066||https://www.youtube.com/@MercyRoadChurch
+o212509162961082|First Missionary Baptist Church|36.8566|-88.3509|baptist|100 W 13th St|Benton|KY|42025|(270) 527-7615|http://www.firstmissionary.net/
+o213246847149914|World Missions & Evangelism|36.9106|-88.3278||1335 US Highway 68 E|Benton|KY|42025|(270) 527-9445|http://worldmissionsevangelism.com
+o213666040707719|South Fulton United Methodist Church|36.4944|-88.8687|methodist|205 Orchard Dr|South Fulton|TN|38257|(731) 479-1774|https://silentken.wixsite.com/southfultonumc
+o214182620507138|Independent Church of Big Sandy|36.2354|-88.0871|churchofchrist|95 Main St|Big Sandy|TN|38221
+o216208754293451|Camden First United Methodist Church|36.0590|-88.0961|methodist|104 N Church Ave|Camden|TN|38320|(731) 584-6081|http://camdentnfumc.org/
+o216211000284973|Pryorsburg Community Fellowship|36.6794|-88.7279||7059 US-45|Mayfield|KY|42066|(270) 376-2530
+o216358722685679|Bridge of Hope Church Assemblies of God|36.2754|-88.2873|pentecostal|1575 Hwy 641 S|Paris|TN|38242|(731) 407-9137|http://www.bridgeofhopeparis.org/
+o21649141885878|McRae's Chapel Outdoorsman Baptist Church|36.2154|-88.0734|baptist|1555 Sulphur Creek Rd|Big Sandy|TN|38221|(731) 697-3563
+o216619130435223|Natchez Trace Road Church Of Christ|36.0413|-88.1149|churchofchrist|1550 Natchez Trace Rd|Camden|TN|38320|(731) 279-0333|http://thegospelpreacher.weebly.com
+o216684627058519|Kirksey Baptist church|36.6984|-88.4011|baptist|301 Backusburg Rd|Kirksey|KY|42054|(270) 489-2412|http://kirkseybaptistchurch1.placeweb.site
+o217107369707663|Hickory Amish Mennonite Church|36.8164|-88.7296|mennonite|342 Nance Rd|Mayfield|KY|42066
+o217196985975240|Dresden First United Methodist|36.2911|-88.7068|methodist|105 S Church St|Dresden|TN|38225|(731) 364-2419|http://www.umc.org/
+o217236450523304|Benton Church Of The Nazarene|36.8500|-88.3494|nazarene|641 E 17th St|Benton|KY|42025|(270) 345-2075|https://findachurch.nazarene.org
+o218124727429070|Mt Zion Baptist Church|36.3005|-88.3367|baptist|401 Irvine St|Paris|TN|38242|(731) 924-5144|https://mt-zion-baptist-church-tn-11.hub.biz/
+o219027437166873|Skyhawk Catholic Campus Ministry Newman Center|36.3368|-88.8618|catholic|114 Hannings Ln|Martin|TN|38237|(731) 587-9777|https://www.skyhawkcatholic.org/
+o219098932765654|Corinth United Methodist|36.9076|-88.8889|methodist|7680 US-62|Cunningham|KY|42035|(270) 642-2258|http://umc.org
+o221731647864133|Pottsville Church of Christ|36.8520|-88.7294|churchofchrist|4044 KY-945|Hickory|KY|42051|(270) 856-3399|http://pottsvillechurchofchrist.com/
+o222598978015625|United Pentecostal Church|36.2534|-88.3034|pentecostal|2210 Highway 77|Paris|TN|38242|(731) 642-4670|http://www.upci.org
+o224721952872389|Church of the Nazarene|36.0632|-88.0998|nazarene|153 Washington Ave|Camden|TN|38320|(731) 584-4194|http://www.nazarene.org/
+o224947253718835|Liberty Worship Center|36.5012|-88.8728||Forestdale Ave|South Fulton|TN|38257|(270) 627-3130|http://www.ichaplains.com/
+o225511414100165|West Wood Pentecostal Church|36.3020|-88.3503|pentecostal|1900 W Wood St|Paris|TN|38242|(731) 642-9448
+o225539811108012|Grace Baptist Church|36.7366|-88.6240|baptist|1000 Backusburg Rd|Mayfield|KY|42066|(270) 247-7419|https://baptist-ministries.org
+o225637168608481|Briensburg United Methodist Church|36.9022|-88.3225|methodist|1966 US-68|Benton|KY|42025|(270) 527-8758|http://www.briensburg.org/
+o225798023784561|Purpose Church|36.5998|-88.3147||601 S 12th St|Murray|KY|42071||https://liinks.co/purposechurch
+o226328054890669|New Life Church|36.5906|-88.4388||37 Browns Grove Rd|Murray|KY|42071|(270) 753-1620
+o226424107990175|Russwood Baptist Church|36.3964|-88.1133|baptist|4480 E Antioch Rd|Springville|TN|38256|(731) 644-0318|https://www.rbcsws.com/
+o227404050580631|Hazel Baptist Church|36.5012|-88.3258|baptist|301 Gilbert St E|Hazel|KY|42049|(270) 492-8664|http://hazelbaptistchurch1.placeweb.site
+o227976564104286|Kentucky Lake Cowboy Church|36.9308|-88.3372||88 Chilton Ln|Benton|KY|42025|(270) 527-3869|https://www.kentuckylakecowboychurch.com/
+o228044301878555|Christian Fellowship Church|36.9091|-88.3264||1343 E US-68|Benton|KY|42025|(270) 527-8369|http://www.christianfellowship.org/
+o229126473852606|Racer Campus Ministry|36.6124|-88.3161||1403 Olive St|Murray|KY|42071|(254) 396-2091|http://racercampusministry.com/
+o229318213904197|Grace Church of the Nazarene|36.4580|-88.8615|nazarene|4036 US Hwy 45 E|South Fulton|TN|38257|(803) 983-6807|http://www.nazarene.org/
+o229953374932423|Symsonia Baptist Church|36.9271|-88.5303|baptist|680 State Route 348 W|Symsonia|KY|42082|(270) 851-3527|http://www.symsoniabaptist.org/
+o230185486421113|Faith Fellowship Community Church|36.5242|-88.8712|nondenom|905 Kentucky Ave|Fulton|KY|42041|(270) 376-2377
+o230721532325191|Murray Christian Fellowship|36.6169|-88.3235||1508 Chestnut St|Murray|KY|42071|(270) 753-7356|http://www.mcfhouse.org/
+o230869654203122|Big Sandy First Baptist Church|36.2314|-88.0868|baptist|13510 Highway 69A|Big Sandy|TN|38221|(731) 593-3957|http://www.bigsandyfbc.com/
+o231093163511652|New Birth Kingdom Church|36.0579|-88.9380||275 TN-185|Dyer|TN|38330|(731) 692-4628
+o233609723953867|Palma United Methodist Church|36.9590|-88.3748|methodist|2816 US-68|Benton|KY|42025|(270) 527-5894|https://palma-united-methodist-church.hub.biz/
+o234354888265097|Johnson Temple Methodist Church|36.1299|-88.5302|methodist|915 Walnut Ave W|McKenzie|TN|38201|(731) 352-3130
+o234608478450784|Kirksey United Methodist Church|36.6944|-88.3960|methodist|3665 Kirksey Rd|Murray|KY|42054|(270) 489-2910|http://www.umc.org/
+o235439243623782|Central Baptist Church|36.3186|-88.8615|baptist|801 Harrison Rd|Martin|TN|38237|(731) 587-5311|http://www.cbcmartin.org/
+o235630229319912|Johnson Grove Baptist Church|36.3555|-88.8490|baptist|8135 Chapel Hill Rd|Martin|TN|38257|(731) 479-3551
+o235871253331291|Rushings Chapel Pentecostal Church|36.1271|-88.1495|pentecostal|3895 Liberty Rd|Camden|TN|38320|(731) 584-3655|https://rushingschapelpc.com/
+o236249695285400|Grace Covenant Church|36.7253|-88.6404||346 Central Ave|Mayfield|KY|42066
+o236268058175466|Bell City Baptist Church|36.5406|-88.5044|baptist|15340 State Route 97|Farmington|KY|42040|(270) 382-2488
+o236301440675255|Yahweh Baptist Church|36.7612|-88.5862|baptist|3050 State Route 58 E|Mayfield|KY|42066
+o237012672960640|Church Of God Prophecy|36.0103|-88.4145|pentecostal|268 High St|Huntingdon|TN|38344|(731) 535-3366|https://www.huntingdoncogop.com/
+o239306743466633|Abundant Life Worship Center|36.9974|-88.3557||511 KY-95|Calvert City|KY|42029|(270) 395-8231
+o239758121026291|Dyer United Pentecostal Church|36.0608|-88.9887|pentecostal|662 S Main St|Dyer|TN|38330|(731) 434-9259|http://www.upci.org
+o239992417239484|Brooks Chapel Ministries & Brooks Chapel Kingdom Harvest|36.4951|-88.8721||509 Forestdale Ave|South Fulton|TN|38257|(731) 944-7030
+o240224746391856|The People Place|36.4874|-88.8746||728 Broadway St|South Fulton|TN|38257|(731) 479-1539|https://www.thepeopleplaceag.org/
+o240276599021143|Christ Fellowship Particular Baptist Chapel|36.3021|-88.3241|baptist|107 N Brewer St|Paris|TN|38242|(678) 663-7748|http://christfellowshippbc.com/
+o240881383440809|La Iglesia de Dios|36.7332|-88.6411||803 S 10th St|Mayfield|KY|42066|(270) 356-6312||||es
+o240905242749825|Second Baptist Church|36.6541|-88.9920|baptist|1563 US Highway 51 S|Clinton|KY|42031|(270) 653-4491|http://secondbaptistuc.com
+o240926187168188|Milburn United Methodist Church|36.7969|-88.9003|methodist|KY-80|Arlington|KY|42070|(270) 694-3931
+o242351347481479|Paris Community Bible Church|36.2873|-88.2813|nondenom|810 Grant St|Paris|TN|38242|(731) 642-2047
+o244718493157197|Iglesia Juan 3:16 Mayfield, KY|36.7312|-88.6418|pentecostal|909 S 10th St|Mayfield|KY|42066|(914) 565-9848||||es
+o244771679490433|Paris First Church|36.2765|-88.2769||4220 TN-218|Paris|TN|38242|(731) 407-7779|http://nazarene.org
+o245523877237020|Huntingdon Christian Fellowship|36.0175|-88.3756|baptist|22860 E Main St|Huntingdon|TN|38344|(731) 986-2895|https://huntingdon-christian-fellowship-church-the.hub.biz/
+o246520744124687|Twin Oaks Church of Christ|36.0208|-88.3712|churchofchrist|23150 E Main St|Huntingdon|TN|38344|(731) 986-4979|http://www.church-of-christ.org
+o246603893569928|Day Star Church|36.1888|-88.8141||3526 Highway 45 N|Greenfield|TN|38230|(731) 678-0101|http://missionusa.org
+o247091539928640|Natchez Trace Baptist Church|36.0494|-88.1081|baptist|278 Natchez Trace Rd|Camden|TN|38320|(731) 584-7711
+o247564354611926|First United Methodist Church|36.6656|-88.9941|methodist|210 S Washington St|Clinton|KY|42031|(270) 653-3241|http://www.umc.org
+o248103057588209|Briensburg Church of Christ|36.9031|-88.3244|churchofchrist|2349 Benton-Briensburg Rd|Benton|KY|42025|(270) 527-8691|http://www.briensburgcofc.com/about-us
+o248651912803946|Dexter Pentecostal Church|36.7414|-88.2941|pentecostal|130 Church St|Dexter|KY|42036|(270) 437-3336|https://www.dexterpentecostal.wixsite.com/worship
+o24882943244696|Liberty Church of Christ|36.2126|-88.7091|churchofchrist|2235 Liberty Rd|Gleason|TN|38229|(731) 235-2509|http://www.gleasononline.com/gleason_area_churches.htm
+o249728442071476|Keely Mill Baptist Church|36.0634|-88.9929|baptist|204 Madison St|Dyer|TN|38330|(731) 234-1938
+o249756965274262|Hickory Baptist|36.7941|-88.6446|baptist|218 Union Cir|Mayfield|KY|42066|(270) 247-7337
+o249765602725805|Life Tabernacle|36.6309|-88.2717||407 Bethel Rd|Murray|KY|42071|(270) 227-8607
+o250161650146657|The Persuader New Hope Baptist Church|36.9350|-88.3861|baptist|1661 Griggstown Rd|Calvert City|KY|42029|(270) 527-3864
+o250566587120987|Fairview Baptist Church|36.7397|-88.6432|baptist|S 12th St|Mayfield|KY|42066|(270) 247-4636
+o251168086590522|Paris Church of God of Prophecy|36.2763|-88.2746|pentecostal|4088 Highway 218 Byp|Paris|TN|38242|(731) 407-4210|http://www.cogop.org
+o25147922172246|New Home Baptist Church|36.2812|-88.9178|baptist|275 Newsom Rd|Martin|TN|38237|(731) 588-2860
+o253154551956435|First Assembly of God Church|36.6791|-88.9956|pentecostal|286 US Highway 51 N|Clinton|KY|42031|(270) 653-4432|http://www.ag.org
+o254284315250189|First Presbyterian Church|36.3013|-88.3263|presbyterian|105 S Market St|Paris|TN|38242|(731) 642-2962|http://www.firstpresparis.com/
+o254337837757082|Brock's Chapel Family Fellowship|36.1831|-88.8270||1290 Brocks Chapel Rd|Greenfield|TN|38230|(731) 235-3243
+o254492695237552|Chickasaw Drive Church of Christ|36.0203|-88.4148|churchofchrist|502 Chickasaw Dr|Huntingdon|TN|38344|(731) 986-0313|http://www.church-of-christ.org
+o254833602635255|Palestine United Methodist Church|36.2588|-88.4033|methodist|4059 Palestine Rd|Paris|TN|38242|(731) 415-7811
+o254956505312526|Sutton Lane Church of Christ|36.7320|-88.6681|churchofchrist|461 S Sutton Ln|Mayfield|KY|42066|(270) 247-4229|https://www.youtube.com/@suttonlanechurchofchrist6177
+o255998988775391|Missionary Grove Baptist Church|36.0500|-88.0950|baptist|165 Missionary Grove Church Rd|Camden|TN|38320
+o256600439928216|Friendly Church Of God In Christ|36.1298|-88.5286|pentecostal|833 Walnut Ave W|McKenzie|TN|38201|(731) 352-0996
+o256939182036627|Pleasant Valley Missionary Baptist Church|36.8542|-88.4108|baptist|860 Pleasant Valley Rd|Benton|KY|42025|(270) 703-7369|http://www.churchfinder.com/.../pleasant-valley-missionary-baptist-church
+o25714949843653|Harmony Mennonite Church|36.5900|-88.4700|mennonite|83 Honeybee Ln|Murray|KY|42071|(270) 435-4094
+o257815003104449|Chăn cao cấp 9|36.6408|-88.4029|baptist|5179 State Route 121 N|Murray|KY|42071|(270) 578-0115
+o258058510266175|River Of Grace Church|36.8578|-88.3519|pentecostal|107 W 11th St|Benton|KY|42025|(270) 252-6055
+o259520906711024|Northside Church of Christ|36.7520|-88.6435|churchofchrist|711 Housman St|Mayfield|KY|42066|(270) 247-5634|https://www.northsideky.church/
+o259935996802421|Cumberland Presbyterian Church|36.4814|-88.8672|presbyterian|1159 Parker Rd|South Fulton|TN|38257|(731) 479-9922|http://fultoncpchurch.com/
+o259984654053234|Hollow Rock Primitive Baptist Church|36.0387|-88.2493|baptist|30339 Broad St|Bruceton|TN|38317|(731) 441-6364
+o260405653221126|Life Church of Jesus Christ|36.0510|-88.8452||190 John Martin Rd|Bradford|TN|38316|(731) 697-2790
+o260697435589746|Johnson Chapel United Methodist Church|36.3012|-88.3138|methodist|Briarpatch Lake Rd|Paris|TN|38242
+o260832323420877|Henry United Methodist Church|36.2026|-88.4185|methodist|60 Atlantic Ave|Henry|TN|38231|(731) 243-7214
+o261164327119973|Beulah Baptist Church|36.7678|-88.8694|baptist|501 Courtney Rd|Fancy Farm|KY|42039|(270) 623-8493|http://beulahbaptistky.com/
+o261230980117413|Iglesia Bautista Hispana FARO|36.2865|-88.3229|baptist|1160 Tyson Ave|Paris|TN|38242|(731) 243-5272||||es
+o262217903567153|Murray Seventh-Day Adventist Church|36.6031|-88.3216|adventist|1408 Sycamore St|Murray|KY|42071|(270) 753-8442|https://murrayky.adventistchurch.org/
+o262276316569048|Check Mart|36.8853|-88.5469||9082 State Route 131|Symsonia|KY|42082|(270) 851-8667
+o262279089808429|St James Ame Church|36.7377|-88.6372|methodist|419 S 8th St|Mayfield|KY|42066|(270) 247-0644|http://www.stjamesamechurch.com
+o262749759561711|Dyer CME Church|36.0702|-88.9938||181 N Royal St|Dyer|TN|38330|(731) 483-2075
+o263283917909568|House of Prayer Pentecostal Church|36.5135|-88.9713|pentecostal|230 Brooks Chapel Rd|Fulton|KY|42041|(270) 804-1982|http://www.houseofprayerfulton.com/
+o263324681927885|Mt Pelia Baptist Church|36.3157|-88.9500|baptist|136 Littrell Rd|Martin|TN|38237|(731) 587-9676|https://mt-pelia-baptist-church.hub.biz
+o2643330712623|Crutchfield Methodist Church|36.5785|-88.9378|methodist|206 Depot St|Fulton|KY|42041
+o26439243127674|Opportunity Church|36.6238|-88.3232||1051 N 16th St|Murray|KY|42071
+o265754440855235|Open Doors Community Church|36.3238|-88.2686|nondenom|130 Hidden Acres Rd|Paris|TN|38242|(731) 642-0636|http://opendoorscommunitychurch.com/
+o267356547025629|Northside Baptist Church|36.7486|-88.6417|baptist|611 W Lockridge St|Mayfield|KY|42066|(270) 247-4861|http://northsidefamily.org/
+o268304869447037|New Providence Baptist Church|36.5288|-88.2348|baptist|90 Providence Ln|Hazel|KY|42049|(270) 492-8573
+o27020889927397|Paris Community of Christ|36.3011|-88.2990||1404 Lone Oak Rd|Paris|TN|38242|(731) 644-1648|http://cofchrist.org
+o27077691219620|Hazel United Methodist Church|36.5046|-88.3259|methodist|Old Main St|Hazel|KY|42049
+o271860823674900|Tennessee Valley Community Chr|36.2886|-88.3123|nondenom|1025 Mineral Wells Ave|Paris|TN|38242|(731) 642-9393|http://www.tvcc.us
+o272412151776210|The Church of Jesus Christ|36.1506|-88.6925||3191 Highway 124|Greenfield|TN|38230|(731) 694-5116|http://www.thechurchofjesuschrist-pillowville.com/
+o273090241999978|First United Pentecostal Church|36.3285|-88.8836|pentecostal|219 Crawford Dr|Martin|TN|38237|(731) 587-2905
+o274594844320963|Gospel Mission Worship Center|36.9923|-88.5121||6905 Benton Rd|Paducah|KY|42003|(270) 898-3613|http://www.gospelmissionworship.com/
+o274597895545476|New Concord Church of Christ|36.5502|-88.1559|churchofchrist|121 Artesian Dr|New Concord|KY|42076|(270) 436-5635|http://www.newconcordcofc.org/
+o275036510862507|Mt Ararat Missionary Baptist Church|36.0135|-88.6284|baptist|5125 Main St W|Trezevant|TN|38258|(731) 924-2201|http://www.mtararat.org
+o275873976253752|FMTOG Church|36.7386|-88.6585||1326 Wilson Ave|Mayfield|KY|42066|(270) 356-5035|http://fmtogchurch.org
+o276128861131473|Newman Catholic Center|36.6149|-88.3165|catholic|220 N 13th St|Murray|KY|42071|(270) 767-6651|https://www.catholicracers.org/
+o276247865537978|St Luke Missionary Baptist Church|36.1533|-88.7917|baptist|543 E Main St|Greenfield|TN|38230|(731) 235-9009
+o276575105317130|Paris Seventh-day Adventist Church|36.3348|-88.3281|adventist|2335 Highway 641 N|Paris|TN|38242|(731) 642-2252|http://paristn.adventistchurch.org/
+o280101388165036|Broadway Missionary Baptist Church|36.3839|-88.8552|baptist|192 Haygood Rd|Martin|TN|38237|(731) 587-9228|http://www.broadwaybaptistchurch.org
+o280772465393910|Northside Church of Christ|36.0030|-88.9459|churchofchrist|644 N College St|Trenton|TN|38382|(731) 487-2490|http://www.church-of-christ.org
+o280967518092097|Three Crosses Church|36.8361|-88.3737||845 US Hwy. 641 Spur|Benton|KY|42025|(270) 527-3990|http://www.threecrossesbenton.com/
+o281126197452338|Lighthouse Ministries|36.4285|-88.3324|||Puryear|TN|38251|(731) 363-8275
+o28331805639412|First Baptist Church|36.6645|-88.9910|baptist|320 Mayfield Rd|Clinton|KY|42031|(270) 653-4304|https://give.tithe.ly/
+o28585753889440|Iglesia Cristo Viene|36.7463|-88.6484||960 Dowdy St|Mayfield|KY|42066|(270) 970-9411||||es
+o30011531395555|Berea Baptist Church|36.0188|-88.9607|baptist|99 Dyer Hwy|Trenton|TN|38382|(731) 855-4110|http://www.bbctrenton.org/
+o30133489815090|Concord Missionary Baptist|36.0138|-88.4284|baptist|3275 Westport Rd|Huntingdon|TN|38344||http://cmbchuntingdon.org/
+o3181068809226|Hope Harbor Church|36.6214|-88.2689||2771 KY-94|Murray|KY|42071|(270) 753-6695|https://www.hhc.life/
+o32585397875320|Progressive Missionary Baptist Church|36.3512|-88.8504|baptist|100 Palace St|Martin|TN|38237|(731) 281-4260|https://www.dandb.com/businessdirectory/progressivemissionary...
+o34963913236241|Ruthville Missionary Baptist Church|36.4277|-88.7507|baptist|Vaughn Rd|Martin|TN|38237
+o35169418649003|Eastside Baptist Church|36.0664|-88.0842|baptist|255 Stigall St|Camden|TN|38320|(731) 441-0156
+o37307237021462|Pleasant View Baptist Church|36.2281|-88.8224|baptist|226 Chestnut St|Sharon|TN|38255|(731) 456-3051|https://pleasant-view-baptist.hub.biz
+o37641482991166|St. Catherine of Alexandria Parish|36.5979|-88.5938|catholic|4100 W. 107th Street|Oak Lawn|IL|60453|(708) 425-2850|http://parish.scaoaklawn.org/
+o39008672195358|Gleason First United Methodist Church|36.2113|-88.6121|methodist|102 Church St|Gleason|TN|38229|(731) 648-5525|https://fumcplano.org
+o39187933797253|Melber Baptist Church|36.9457|-88.7275|baptist|2672 State Route 1820|Melber|KY|42069|(270) 856-3539
+o39533716437599|Camden First United Pentecostal Church|36.0562|-88.1048|pentecostal|126 Vicksburg Ave|Camden|TN|38320|(731) 584-6958|http://www.Camden1stUPC.com/
+o39756490587733|First Christian Church|36.3012|-88.3253|disciples|101 S Poplar St|Paris|TN|38242|(731) 642-3181|http://www.firstchristianparis.org/
+o40565321074101|Kentucky Lake Road Church of Christ|36.4134|-88.1350|churchofchrist|12470 Austin Peay Memorial Hwy|Buchanan|TN|38222|(731) 363-5897
+o40607379361835|Coldwater church of Christ|36.6521|-88.4596|churchofchrist|8467 KY-121 N|Murray|KY|42071|(270) 489-2219|http://www.coldwaterchurchofchrist.org/
+o41199510858926|First Baptist Church|36.0642|-88.1124|baptist|269 Post Oak Ave|Camden|TN|38320|(731) 584-6061|http://camdenfbc.org
+o42514689436713|The Light House|36.3181|-88.2750||2375 Lakeway Cir|Paris|TN|38242|(731) 644-0083
+o43390603100778|First United Methodist Church|36.5040|-88.8782|methodist|200 Carr St|Fulton|KY|42041|(270) 472-3514|http://fultonfirstumc.org/
+o44906537805534|Melber Church of Christ|36.9426|-88.7251|churchofchrist|11602 State Route 339 N|Melber|KY|42069|(270) 856-3299|https://sites.google.com/view/melber-church-of-christ/home
+o45286706411425|Springhill Baptist Church|36.7366|-88.9723|baptist|4051 Spg Hl Rd|Clinton|KY|42031|(270) 376-2144
+o45869827678297|River Of Life Church Of God|36.2732|-88.7137|pentecostal|6495 Green Field Hwy 54|Dresden|TN|38225|(731) 335-5278
+o47232629535097|Cumberland Presbyterian Church|36.0578|-88.1115|presbyterian|239 W Main St|Camden|TN|38320|(731) 584-7598|http://camdencpchurch.com/
+o48466718142850|Pryorsburg Independent Church|36.6889|-88.7216||6291 US-45|Mayfield|KY|42066|(270) 376-5457
+o48566465266764|Journey Church|36.6421|-88.3224||2314 Brinn Rd|Murray|KY|42071|(270) 761-4403|https://www.youtube.com/@JourneyCalloway
+o48836088014220|New Beginning Ministries|36.1607|-88.0846||8125 TN-69A|Big Sandy|TN|38221|(731) 584-0900|http://nbm-thechurch4u.org/
+o49019532050395|Aurora Baptist Church|36.7790|-88.1602|baptist|30 Union Ridge Rd|Benton|KY|42025|(270) 354-8080|https://www.myvbs.org/aurorabaptistky
+o4926914072708|Thompson Creek Baptist Church|36.2936|-88.5138|baptist|10600 TN-54|Paris|TN|38242|(731) 393-9020|https://youtube.com/@thompsoncreekbaptistchurch
+o50052868634168|Open Door Baptist Church|36.6589|-88.6330|baptist|4901 State Route 303|Mayfield|KY|42066|(317) 891-5130
+o50086388377457|Macedonia Primitive Baptist Church|36.3322|-88.8564|baptist|138 W Peach St|Martin|TN|38237|(731) 514-8594|http://www.martinpbc.org/
+o52006868518932|Dyer First Assembly of God|36.0611|-88.9848|pentecostal|184 Poplar Grove Rd|Dyer|TN|38330|(731) 692-3511|http://dyerfirstassembly.churchcenter.com/
+o52017533079642|New Life Baptist Church|36.1947|-88.4183|baptist|7362 Henry Mansfield Rd|Henry|TN|38231|(731) 243-2525|http://www.newlifehenry.com/
+o52858051295272|Abundant Life Christian Center|36.0413|-88.2696||215 Holcomb St|Hollow Rock|TN|38342|(731) 586-4337|https://www.alcc.org
+o53141468248053|Mt Zion Church|36.0000|-88.3746||120 Mt Zion Church Rd|Huntingdon|TN|38344|(731) 986-9364
+o53240436984661|Enon Baptist Church Wingo Ky|36.6314|-88.7355|baptist||Wingo|KY
+o53328596698476|First Church of the Nazarene|36.7413|-88.6526|nazarene|1200 W Broadway|Mayfield|KY|42066|(270) 247-7328|http://www.mayfieldnazarene.com/
+o54675898459857|Crossroads Church|36.7308|-88.5981||95 Hillmount Dr|Mayfield|KY|42066|(270) 251-9909
+o55605016750388|Sanctuary Church of God|36.8541|-88.2780|pentecostal|4315 Eggners Ferry Rd|Benton|KY|42025|(270) 703-7986|http://churchofgod.org/
+o55670803538747|Grace Episcopal Church|36.3015|-88.3253|episcopal|103 S Poplar St|Paris|TN|38242|(731) 642-1721|http://www.gracechurchparistn.org/
+o58313425865810|Hazel Baptist Church Family Life Center|36.6099|-88.3014|baptist|101 S 3rd St|Murray|KY|42071|(270) 492-8564
+o58469396683621|Trinity Presbyterian Church|36.3375|-88.8610|presbyterian|145 Hannings Ln|Martin|TN|38237|(731) 587-9718|http://www.trinitypresbmartin.org/
+o59523857065760|Quinn Chapel AME Church|36.3044|-88.3235|methodist|218 Church St|Paris|TN|38242|(731) 642-8445|http://www.rchurch.com/Quinn-Chapel-Ame-Church-182604.html
+o60185633102017|Hatler's Chapel church of Christ|36.3841|-88.7297|churchofchrist|5005 Hyndsver Rd|Martin|TN|38237|(731) 799-3104|http://HatlersChapel.churchofChrist.info/
+o60723752497008|Mount Pleasant Mennonite Church|36.5489|-88.7071|mennonite|2345 Almus Rd|Wingo|KY|42088|(270) 376-5828
+o61908857324170|Church Of God Of Prophecy|36.0231|-88.0643|pentecostal|3085 US-70|Camden|TN|38320|(731) 571-1648
+o63244338107323|Green Valley Baptist Church|36.6720|-88.9984|baptist|406 N Blair St|Clinton|KY|42031|(270) 653-4645
+o63541099027062|Wesley Church|36.6087|-88.9044||5421 State Route 1529 East|Fulton|KY|42041
+o64058340964949|Henry Pentecostal Apostolic Church of God|36.2083|-88.4119|pentecostal|170 Replogle Rd|Henry|TN|38231|(731) 243-4280|http://www.tpcmemphis.org
+o64914194756092|New Life Community Church|36.8786|-88.9721|nondenom|5 KY-1935|Bardwell|KY|42023|(270) 217-1091
+o65021425107018|Beulah Missionary Baptist Church|36.2751|-88.6805|baptist|7721 TN-22|Dresden|TN|38225||https://beulahmissionarybaptistchurch.com/
+o66569924630511|Christ Reformed Presbyterian Church|36.2830|-88.3245|presbyterian|1630 US-79|Paris|TN|38242|(731) 782-3119|http://www.sermonaudio.com/christreformpres
+o68185806089636|Olive Missionary Baptist Church|36.8003|-88.2602|baptist|4611 Olive Hamlet Rd|Hardin|KY|42048|(270) 354-9034|http://olivebaptist.org/
+o68891382906691|Bethlehem Baptist Church|36.9078|-88.8933|baptist|Parking lot|Bardwell|KY|42035|(270) 642-2320|http://bethlehembaptistky.com/
+o6966085770116|Springhill baptist Clinton, ky|36.7310|-88.9727|baptist||Clinton|KY
+o71361117299938|Mc Kendree Community Church|36.8057|-88.5277|nondenom|1700 KY-301|Mayfield|KY|42066|(270) 247-5394|https://gravescountyclusterofunitedmethodistchurches.yolasite.com
+o73695084188668|Camden Seventh-day Adventist Church|36.0499|-88.0956|adventist|114 Natchez Trace Rd|Camden|TN|38320|(731) 584-9400|http://camden27.adventistchurchconnect.org/
+o75292265609916|Jesus Saves Independent Missionary Baptist Church|36.3943|-88.1829|baptist|65 Johnson Ln|Buchanan|TN|38222
+o75606575596419|Mason's Chapel United Methodist Church|36.5145|-88.3014|methodist||Hazel|KY|42049|(270) 492-6154
+o75652638431622|Cooper's Chapel Church|36.0969|-88.6546||2709 TN-190|McKenzie|TN|38201
+o76996648806408|Lakeside Christian Fellowship|36.3432|-88.3292||2920 Highway 641 N|Paris|TN|38242|(731) 642-3445|http://www.lakesidechristians.org/
+o77130035875977|Dresden Church of Christ|36.2836|-88.6986|churchofchrist|501 Evergreen St|Dresden|TN|38225|(731) 364-3622|http://www.martinchurchofchrist.org
+o77413453080919|Progressive Baptist Church|36.3145|-88.3423|baptist|1040 Rison St|Paris|TN|38242|(731) 642-1844|http://www.yellowpages.com/paris-tn/progressive-baptist-church
+o78270965222491|Community Chapel Church|36.9339|-88.4169||886 Salyer Creek Rd|Benton|KY|42025|(619) 405-6498
+o78924400531830|Mt. Pleasant Methodist Church|36.2892|-88.6475|methodist|217 Chicken Rd|Dresden|TN|38225
+o79345325442905|Allen Chapel AME Church|36.3068|-88.3359|methodist|413 Jones St|Paris|TN|38242|(731) 642-8531
+o80871689582228|First Baptist Mayfield|36.7404|-88.6363|baptist|118 W South St|Mayfield|KY|42066|(270) 247-2992|http://www.fbcmayfield.com/
+o81859734005353|First United Methodist Church|36.7418|-88.6589|methodist|1322 W Broadway|Mayfield|KY|42066|(270) 247-5678|http://www.mayfieldfirst.com/
+o82644389321064|Lovelaceville Missionary Baptist Church|36.9709|-88.8302|baptist|253 N Broadway|Lovelaceville|KY|42060|(270) 876-7277
+o83068568673039|New Harmony Missionary Baptist Church|36.8575|-88.3509|baptist||Benton|KY||(270) 527-3811|http://www.newharmonybaptist.net
+o8396816129601|Word of Deliverance Ministries|36.1335|-88.9878|pentecostal|441 N Trenton St|Rutherford|TN|38369|(731) 665-6685
+o85817929103490|Purchase District of the United Methodist Church|36.7720|-88.4381|methodist|2285 Jack Treas Rd|Kirksey|KY|42054|(270) 527-8282|http://www.memphis-umc.net/purchase
+o86030924233108|New Harmony Baptist Church|36.2600|-88.1880|baptist|7050 State Hwy 69 S|Paris|TN|38242|(731) 593-5276
+o86542203755081|Gann Church|36.0092|-88.7376||531 Gann Rd|Milan|TN|38358|(731) 742-2789|https://gann-community-church.hub.biz
+o87611399869972|Family Church of Christ|36.9301|-88.3431|churchofchrist|300 Carroll Rd|Benton|KY|42025|(270) 210-9882
+o89081487021491|Chief Cornerstone Baptist Church|36.7215|-88.5423|baptist|5772 State Route 464|Mayfield|KY|42066|(270) 345-2238|https://www.chiefcornerstonemayfield.org/
+o89364164333412|Faith Baptist Church|36.5807|-88.2464|baptist|4672 State Route 121 S|Murray|KY|42071|(270) 345-1869|http://faithmurray.org/
+o89686757915202|Farmington Church of Christ|36.6707|-88.5273|churchofchrist|145 Hawkshaw St|Farmington|KY|42040|(270) 345-2690|http://www.farmingtonchurch.org
+o89911811263840|First United Methodist Church|36.2323|-88.8271|methodist|104 Mill St|Sharon|TN|38255|(731) 456-2132|http://www.umc.org
+o92193442821567|The Church of the Living God Temple 347 CWFF|36.3078|-88.3156||719 Gwen St|Paris|TN|38242|(731) 407-9099
+o93539377540776|Greater Enon Missionary Baptist Church|36.1295|-88.5194|baptist|313 E Walnut Ave|McKenzie|TN|38201|(731) 352-2184|http://www.enonbaptist.webs.com
+o9379457424542|New Victory Baptist Church|36.1602|-88.9979|baptist|57 TN-5|Rutherford|TN|38369|(731) 665-7511
+o94396063079447|First Assembly of God Church|36.1422|-88.4920|pentecostal|1179 Paris Pike|Mc Kenzie|TN|38201|(731) 352-5212|http://www.ag.org
+o9488439013470|Mount Olive Baptist Church|36.5016|-88.8694|baptist|116 Roach St|South Fulton|TN|38257|(731) 479-2714|https://mount-olive-baptist-church-tn-1.hub.biz
+o94942329816819|New Life Baptist Church|36.4772|-88.8721|baptist|1320 Broadway St|South Fulton|TN|38257|(731) 613-8213
+o95150237727254|Tennessee River Baptist Church|36.0544|-88.1177|baptist|1210 Hwy 70 W|Camden|TN|38320|(731) 584-2849|http://trbccamdentn.org/
+o95433974414575|First Assembly of God Church|36.7412|-88.6694|pentecostal|111 Sutton Ln N|Mayfield|KY|42066|(270) 247-5677|https://www.mlag.org/
+o9629320793400|Cloras Chapel Cumberland Presbyterian Church|36.0715|-88.9974|presbyterian|498 N Main St|Dyer|TN|38330|(731) 692-4440|http://www.cumberlandchurch.com
+o97795337831165|Cypress Creek Baptist Church|36.3601|-88.9426|baptist|200 Shadtown Rd|Martin|TN|38237|(731) 587-6339
+o99143776297206|Bayou de Chine Cumberland Presbyterian Church|36.5781|-88.7803|presbyterian|2 Kingston Rd|Water Valley|KY|42085|(270) 366-4883
+o99370824517470|Apostolic Faith Tabernacle|36.0732|-88.9671|pentecostal|27 New Bethlehem Rd|Dyer|TN|38330|(731) 589-2130
+o9937936391845|Ralston Baptist Church|36.3270|-88.7963|baptist|640 Lackey Rd|Martin|TN|38237|(731) 571-1375|https://ralstonbaptist.org/
+o99848704424182|Puryear Church of Christ|36.4454|-88.3333|churchofchrist|90 W Chestnut St|Puryear|TN|38251|(731) 247-5360|http://www.church-of-christ.org
+o99874213592526|Bryant Ford Baptist Church|36.9637|-88.4938|baptist||Paducah|KY
+o99934877077686|Grace Life Church|36.7535|-88.6402||915 Paducah Rd|Mayfield|KY|42066|(270) 252-4548|http://www.mygracelife.church/
 w1011257813|St. Mark's Anglican Church|36.8478|-88.3682|episcopal||Benton|KY
-w1011257815|Walnut Street Baptist Church|36.8498|-88.3562|baptist||Benton|KY
+w1011257815|Walnut Street Baptist Church|36.8498|-88.3562|baptist|1605 Walnut St|Benton|KY|42025|(270) 527-1576|http://walnutstreet.org
 w1011257816|Benton First United Methodist Church|36.8361|-88.3734|methodist||Benton|KY
-w1011257817|First Missionary Baptist Church|36.8338|-88.3736|baptist||Benton|KY
-w1011257818|First Christian Church|36.8367|-88.3498|disciples||Benton|KY
-w1011257821|Walnut Grove Church of Christ|36.8277|-88.3179|churchofchrist||Benton|KY
+w1011257817|First Missionary Baptist Church|36.8338|-88.3736|baptist|1280 Riley Rd|Benton|KY|42025|(270) 527-7615|http://www.firstmissionary.net/
+w1011257818|First Christian Church|36.8367|-88.3498|disciples|2515 Main St|Benton|KY|42025|(270) 527-8560|http://www.fccdcbentonky.org/
+w1011257821|Walnut Grove Church of Christ|36.8277|-88.3179|churchofchrist|85 Walnut Grove Rd|Benton|KY|42025|(270) 527-1271|http://www.walnutgrovechurchofchrist.org/
 w1023327944|Oaks Church of God|36.9657|-88.5454|pentecostal|4830 Oaks Road|Paducah|KY|42003|(270) 994-5216|https://m.facebook.com/Oaks-Church-of-God-110788392348016/
-w1064201156|Miles Chapel Christian Methodist Episcopal Church|36.3473|-88.8500|methodist||Martin|TN
-w1064203476|First United Methodist Church|36.3426|-88.8477|methodist||Martin|TN
+w1064201156|Miles Chapel Christian Methodist Episcopal Church|36.3473|-88.8500|methodist|104 Jackson St|Martin|TN|38237
+w1064203476|First United Methodist Church|36.3426|-88.8477|methodist|225 Main St|Martin|TN|38237|(731) 587-2689|https://linktr.ee/martinfumc
 w1066621603|South Fulton Baptist Church|36.4711|-88.8669|baptist||South Fulton|TN
-w1085794884|Hebron Church|36.0417|-88.3206|||Hollow Rock|TN
+w1085794884|Hebron Church|36.0417|-88.3206||415 Hebron Church Rd|Hollow Rock|TN|38317
 w1086541085|Obion Chapel|36.3768|-88.8706|||Martin|TN
-w1105936012|Saint Charles Catholic Church|36.8544|-88.8675|catholic|6922 KY 408|Bardwell|KY|42023|(270) 642-2586
-w1106447264|Saint Edward Catholic Church|36.5082|-88.8787|catholic|504 Edding Street|Fulton|KY|42041|(270) 472-2742
-w1106449257|Saint Joseph Catholic Church|36.7413|-88.6440|catholic||Mayfield|KY||(270) 247-2843|https://www.stjosephmayfield.com/
+w1105936012|Saint Charles Catholic Church|36.8544|-88.8675|catholic|6922 KY 408|Bardwell|KY|42023|(270) 642-2586|http://www.stcharlescatholicchurch.weebly.com/
+w1106447264|Saint Edward Catholic Church|36.5082|-88.8787|catholic|504 Edding Street|Fulton|KY|42041|(270) 472-2742|http://www.tri-parish.us/pictures.htm
+w1106449257|Saint Joseph Catholic Church|36.7413|-88.6440|catholic|702 W Broadway|Mayfield|KY|42066|(270) 247-2843|https://www.stjosephmayfield.com/
 w1106451999|Saint Leo Catholic Church|36.6158|-88.3159|catholic|401 North 12th Street|Murray|KY|42071|(270) 753-3876|https://stleoky.org/|Su 08:00, 11:00; Sa 16:00, 17:30
 w1106454582|Saint Henry Catholic Church|36.7778|-88.1552|catholic|16097 US 68|Hardin|KY|42048|(270) 474-8058|https://sainthenryparish.net/
-w1108396267|Saint Jude Catholic Church|36.6650|-88.9916|catholic|308 Mayfield Road|Clinton|KY|42031|(270) 653-6869
+w1108396267|Saint Jude Catholic Church|36.6650|-88.9916|catholic|308 Mayfield Road|Clinton|KY|42031|(270) 653-6869|https://Tri-Parish.us
 w1109901796|The Church of God|36.5020|-88.8759|pentecostal||Fulton|TN
 w1110564115|Saint Jerome Catholic Church|36.7995|-88.7908|catholic|20 KY 339|Fancy Farm|KY|42039|(270) 623-8181|https://www.stjeromefancyfarm.com/
 w1110565157|Saint Dennis Catholic Church|36.7523|-88.8368|catholic|2758 KY 1748|Fancy Farm|KY|42039|(270) 642-2586
-w1171012574|Salem Church|36.1214|-88.9263|||Rutherford|TN
+w1171012574|Salem Church|36.1214|-88.9263|methodist|351 Bradford Hwy|Rutherford|TN|38369|(731) 665-7608|http://www.umc.org
 w1171014944|Caledonia Church|36.1660|-88.5075|||McKenzie|TN
 w1198644973|Cedar Grove Church of Christ|36.1555|-88.0425|churchofchrist||Camden|TN
 w1213625727|Pleasant Ridge Church|36.2640|-88.0530|||Big Sandy|TN
-w1213767822|Mount Carmel Congregational Methodist Church|36.2868|-88.0372|methodist||Big Sandy|TN
+w1213767822|Mount Carmel Congregational Methodist Church|36.2868|-88.0372|methodist|277 Wynn Ferry Rd|Big Sandy|TN|38221|(731) 593-1387
 w1263056427|New Bethel Church|36.2776|-88.2376|||Paris|TN
-w1265528588|Wingo Baptist Church|36.6416|-88.7347|baptist||Wingo|KY
+w1265528588|Wingo Baptist Church|36.6416|-88.7347|baptist|6001 KY-339|Wingo|KY|42088|(270) 376-2362|https://wingo-baptist-church.hub.biz/
 w1265572325|Saint James Church|36.6898|-88.7080|||Mayfield|KY
 w1299077639|Glendale Road Church of Christ|36.5945|-88.3136|churchofchrist|1101 Glendale Road|Murray|KY|42071|(270) 753-3714|https://www.glendaleroadchurch.org/
-w1299610525|Grace Baptist Church|36.6002|-88.3102|baptist||Murray|KY
-w1301336038|Henry Church of Christ|36.2044|-88.4211|churchofchrist|60 West Main Street|Henry|TN|38231
-w1310598414|Jones Chapel|36.3313|-88.2648|||Paris|TN
-w1342431584|Spring Creek Church|36.2056|-88.2157|||Paris|TN
-w1347365148|Shiloh Church|36.1175|-88.4609|||McKenzie|TN
+w1299610525|Grace Baptist Church|36.6002|-88.3102|baptist|617 S 9th St|Murray|KY|42071|(270) 753-7599
+w1301336038|Henry Church of Christ|36.2044|-88.4211|churchofchrist|60 West Main Street|Henry|TN|38231|(731) 243-4751|http://www.church-of-christ.org
+w1310598414|Jones Chapel|36.3313|-88.2648||2277-2303 India Rd|Paris|TN|38242
+w1342431584|Spring Creek Church|36.2056|-88.2157|baptist|255 Manleyville Rd|Paris|TN|38256|(731) 363-6419
+w1347365148|Shiloh Church|36.1175|-88.4609|presbyterian|2864 TN-423|McKenzie|TN|38201|(731) 225-6714
 w1375848102|Bethesda Church|36.2802|-88.2479|||Paris|TN
-w1431411975|Cedar Grove Church|36.1104|-88.1936|||Camden|TN
-w1431532745|First Methodist Church of Dyer|36.0680|-88.9943|methodist|189 North Main Street|Dyer|TN|38330
+w1431411975|Cedar Grove Church|36.1104|-88.1936||1800 Cedar Grove Church Rd|Camden|TN|38320|(731) 441-0442
+w1431532745|First Methodist Church of Dyer|36.0680|-88.9943|methodist|189 North Main Street|Dyer|TN|38330|(731) 692-3327|http://www.dyerfirstumc.org/
 w1436380872|Fairdealing Church of Christ|36.8475|-88.2402|churchofchrist||Benton|KY
 w1436828868|New Concord Church|36.9312|-88.7556|||Paducah|KY
 w1442191610|Rutherford Cumberland Presbyterian Church|36.1285|-88.9866|presbyterian||Rutherford|TN
-w1442203237|First Presbyterian Church|36.1329|-88.5203|presbyterian||McKenzie|TN
-w1442203239|McKenzie First Baptist Church|36.1333|-88.5203|baptist||McKenzie|TN
-w1442203246|McKenzie First United Methodist Church|36.1337|-88.5215|methodist||McKenzie|TN
-w1442209243|Henry Baptist Church|36.2027|-88.4185|baptist|60 Atlantic Avenue|Henry|TN|38231
-w1444020531|First Baptist Church of Dyer|36.0663|-88.9960|baptist|198 West College Street|Dyer|TN|38330
+w1442203237|First Presbyterian Church|36.1329|-88.5203|presbyterian|591 Stonewall St N|McKenzie|TN|38201|(731) 352-3640|http://www.pcusa.org
+w1442203239|McKenzie First Baptist Church|36.1333|-88.5203|baptist|619 Stonewall St N|McKenzie|TN|38201|(731) 352-5391|http://fbcmckenzie.com/
+w1442203246|McKenzie First United Methodist Church|36.1337|-88.5215|methodist|16 N McTyeire St|McKenzie|TN|38201|(731) 352-2456|http://www.umc.org
+w1442209243|Henry Baptist Church|36.2027|-88.4185|baptist|60 Atlantic Avenue|Henry|TN|38231|(731) 243-4852|http://www.henrybaptistchurch.org/
+w1444020531|First Baptist Church of Dyer|36.0663|-88.9960|baptist|198 West College Street|Dyer|TN|38330|(731) 692-2549|http://fbcdyer.org/
 w1444020553|First Presbyterian Church of Dyer|36.0681|-88.9918|presbyterian||Dyer|TN
-w1444020556|Dyer Cumberland Presbyterian Church|36.0686|-88.9909|presbyterian|East College Street|Dyer|TN|38330
-w1444020565|Dyer Church of God|36.0681|-88.9929|pentecostal||Dyer|TN|38330
-w1444020591|Dyer Church of Christ|36.0634|-88.9930|churchofchrist||Dyer|TN
-w1444385681|Trezevant First Baptist Church|36.0118|-88.6205|baptist||Trezevant|TN
+w1444020556|Dyer Cumberland Presbyterian Church|36.0686|-88.9909|presbyterian|East College Street|Dyer|TN|38330|(731) 692-2594|https://dyercpchurch.wixsite.com/dyer-cp-church1
+w1444020565|Dyer Church of God|36.0681|-88.9929|pentecostal|122 N Royal St|Dyer|TN|38330|(731) 692-2844|https://dyer-church-of-god.hub.biz/
+w1444020591|Dyer Church of Christ|36.0634|-88.9930|churchofchrist||Dyer|TN||(731) 692-2621|http://www.church-of-christ.org/
+w1444385681|Trezevant First Baptist Church|36.0118|-88.6205|baptist|60 Church St|Trezevant|TN|38258||http://fbctyler.org/
 w1444385682|Trezevant United Methodist Church|36.0120|-88.6205|methodist||Trezevant|TN
 w1444385684|Cumberland Presbyterian Church|36.0123|-88.6204|presbyterian||Trezevant|TN
-w1444385685|Trezevant Church of Christ|36.0128|-88.6203|churchofchrist||Trezevant|TN
+w1444385685|Trezevant Church of Christ|36.0128|-88.6203|churchofchrist|114 Church St|Trezevant|TN|38258|(731) 669-3448|http://trezevantchurchofchrist.org/
 w1446793889|Stanleys Chapel|36.3745|-88.9836|||Union City|TN
-w1450076984|McKenzie Cumberland Presbyterian Church|36.1380|-88.4958|presbyterian||McKenzie|TN
-w1472494347|Rutherford First Baptist Church|36.1271|-88.9878|baptist||Rutherford|TN
+w1450076984|McKenzie Cumberland Presbyterian Church|36.1380|-88.4958|presbyterian|16835 Highland Dr|McKenzie|TN|38201|(731) 352-2440|https://mckenziecpc.start.page/
+w1472494347|Rutherford First Baptist Church|36.1271|-88.9878|baptist|301 W Main St|Rutherford|TN|38369|(731) 665-6159|http://fbcrutherford.org/
 w1472494407|Rutherford United Methodist Church|36.1284|-88.9880|methodist||Rutherford|TN
 w1472494413|Tri-City Church of Christ|36.1258|-88.9909|churchofchrist||Rutherford|TN
-w1472494417|Rutherford Church of Christ|36.1252|-88.9996|churchofchrist||Rutherford|TN
-w1472494425|Badgett Chapel|36.1222|-88.9843|||Rutherford|TN
+w1472494417|Rutherford Church of Christ|36.1252|-88.9996|churchofchrist|729 McKnight St|Rutherford|TN|38369|(731) 665-6125|http://www.church-of-christ.org
+w1472494425|Badgett Chapel|36.1222|-88.9843||322 SE Front St|Rutherford|TN|38369|(731) 655-7307
 w1472503482|First Assembly of God|36.1325|-88.9867|pentecostal||Rutherford|TN
 w1473966014|Travis Chapel|36.2614|-88.7586|||Dresden|TN
 w1473977738|Bible Baptist Church|36.2334|-88.8258|baptist||Sharon|TN
-w1473977766|Sharon Church of Christ|36.2338|-88.8266|churchofchrist||Sharon|TN
-w1473977778|Shanon Cumberland Presbyterian Church|36.2341|-88.8269|presbyterian||Sharon|TN
-w1479454421|Sunny Slope Church of Christ|36.9954|-88.6216|churchofchrist||Paducah|KY
+w1473977766|Sharon Church of Christ|36.2338|-88.8266|churchofchrist|151 W Main St|Sharon|TN|38255|(731) 456-2218|http://www.church-of-christ.org
+w1473977778|Shanon Cumberland Presbyterian Church|36.2341|-88.8269|presbyterian|5414 S Hwy Ave|Sharon|TN|38255|(731) 819-5814
+w1479454421|Sunny Slope Church of Christ|36.9954|-88.6216|churchofchrist|6670 Old Mayfield Rd|Paducah|KY|42003|(770) 548-3547|http://www.sunnyslopechurchofchrist.org/services
 w1479840566|Fairview Baptist Church|36.0712|-88.9934|baptist|264 Parkview Drive|Dyer|TN|38330
-w1479840585|Holy New Beginnings Ministries|36.0716|-88.9976||498 North Main Street|Dyer|TN|38330
+w1479840585|Holy New Beginnings Ministries|36.0716|-88.9976||498 North Main Street|Dyer|TN|38330|(731) 420-9954
 w1487365592|Water Valley Missionary Baptist Church|36.5668|-88.8118|baptist||Water Valley|KY
-w1487365593|New Beginnings Ministries|36.5662|-88.8115|||Water Valley|KY
+w1487365593|New Beginnings Ministries|36.5662|-88.8115||6540 State Rte 2422|Water Valley|KY|42085|(270) 355-2299
 w1490039994|New Hope Church|36.4245|-88.6643|||Martin|TN
-w1490821137|First Assembly of God Church|36.1526|-88.7996|pentecostal||Greenfield|TN
-w1496076129|Faxon Baptist Church|36.2553|-88.0017|baptist||Big Sandy|TN
-w1511794807|Mount Zion Church|36.0936|-88.8873|||Bradford|TN
+w1490821137|First Assembly of God Church|36.1526|-88.7996|pentecostal|202 S Front St|Greenfield|TN|38230|(731) 235-3040|http://www.greenfieldconnect.com/
+w1496076129|Faxon Baptist Church|36.2553|-88.0017|baptist|132 Pine Grove Rd|Big Sandy|TN|38221|(731) 593-0788|http://faxonbaptistchurch.placeweb.site
+w1511794807|Mount Zion Church|36.0936|-88.8873||30 Mt Zion Rd 261|Bradford|TN|38316|(731) 665-7157|https://www.youtube.com/channel/UC3vKA9I1pEly-uWcsZczOTw
 w1545570106|Chapel Hill Church|36.4464|-88.9074|||South Fulton|TN
-w1573751384|Grace Baptist Church|36.1355|-88.5293|baptist||McKenzie|TN
-w249575076|Benton Church of Christ|36.8167|-88.3477|other||Benton|KY
+w1573751384|Grace Baptist Church|36.1355|-88.5293|baptist|747 W Magnolia Ave|McKenzie|TN|38201|(731) 415-3657|http://www.gracebaptistmckenzie.com
+w249575076|Benton Church of Christ|36.8167|-88.3477|other|3091 Main St|Benton|KY|42025|(270) 527-3585|http://bentonchurchofchrist.com/
 w356328475|Saint John the Evangelist Catholic Church|36.9658|-88.6728|catholic|6705 Old US Hwy 45 South|Paducah|KY|42003|(270) 554-3810|https://stjohnspaducah.com/||w
-w406505857|Paris First Baptist Church|36.3038|-88.3248|baptist||Paris|TN
-w414152773|Wingo Chapel Church|36.0474|-88.5903||55 Wingo Circle|Trezevant|TN|38258
-w557912084|Seven Oaks Church of Christ|36.7122|-88.6215|churchofchrist||Mayfield|KY
-w557912087|High Point Baptist Church|36.7291|-88.6375|baptist||Mayfield|KY
+w406505857|Paris First Baptist Church|36.3038|-88.3248|baptist|313 N Poplar St|Paris|TN|38242|(731) 642-5074|http://linktr.ee/fbcparis
+w414152773|Wingo Chapel Church|36.0474|-88.5903|baptist|55 Wingo Circle|Trezevant|TN|38258
+w557912084|Seven Oaks Church of Christ|36.7122|-88.6215|churchofchrist|290 State Route 97|Mayfield|KY|42066|(270) 247-5201|http://www.sevenoakschurchofchrist.com/
+w557912087|High Point Baptist Church|36.7291|-88.6375|baptist|220 W Farthing St|Mayfield|KY|42066|(270) 247-3106|http://hpbchapel.org/
 w557912095|Mayfield Creek Baptist Church|36.9063|-88.9345|baptist||Bardwell|KY
-w583832387|First Assembly of God|36.3332|-88.8721|pentecostal||Martin|TN
-w590597601|First Baptist Church|36.3428|-88.8531|baptist||Martin|TN
-w591078378|St. Jude the Apostle Catholic Church|36.3362|-88.8609|catholic||Martin|TN
-w599481930|Public Wells Baptist Church|36.3049|-88.8084|baptist||Martin|TN
-w681025678|Berea Church of Christ|36.3260|-88.9975|nondenom|621 South Central High Road|Rives|TN|||https://bereacoc.org/|Su 10:00,17:00; We 19:00
-w756027190|Dresden Cumberland Presbytarian Church|36.2912|-88.7077|presbyterian||Dresden|TN
-w779904466|Post Oak Methodist Church|36.0732|-88.1380|methodist||Camden|TN
-w783296947|University Church of Christ|36.6249|-88.3158|churchofchrist|801 North 12th Street|Murray|KY|||https://www.universitychurchmurray.com/
-w796327092|Fairview Baptist Church|36.2829|-88.3051|baptist||Paris|TN
-w876075179|New Life Family Worship Center|36.5153|-88.8892|||Fulton|KY
-w877372195|Smith Street Church of Christ|36.4967|-88.8737|churchofchrist||South Fulton|TN
-w911127658|First Baptist Church Fulton|36.5034|-88.8789|baptist||Fulton|KY
-w928715045|Jacksonville Freewill Baptist Church|36.5006|-88.8794|baptist|202 College Street|South Fulton|TN|38257
-w928715046|St. Paul A.M.E. Church|36.5002|-88.8805|methodist||Fulton|TN
-w928722086|First Christian Church|36.5032|-88.8781|disciples||Fulton|KY
-w985803991|United Church the Living God|36.5111|-88.8721|||Fulton|KY
+w583832387|First Assembly of God|36.3332|-88.8721|pentecostal|201 Mt Pelia Rd|Martin|TN|38237|(731) 587-6349|http://www.martinfirstassembly.org/
+w590597601|First Baptist Church|36.3428|-88.8531|baptist|123 University St|Martin|TN|38237|(731) 587-9555|http://www.fbcmartin.org/
+w591078378|St. Jude the Apostle Catholic Church|36.3362|-88.8609|catholic|435 Moody Ave|Martin|TN|38237|(731) 587-9777|http://www.stjudemartin.org
+w599481930|Public Wells Baptist Church|36.3049|-88.8084|baptist|790 Public Wells Rd|Martin|TN|38237|(731) 588-0401
+w681025678|Berea Church of Christ|36.3260|-88.9975|nondenom|621 South Central High Road|Rives|TN|38253|(731) 599-5037|https://bereacoc.org/|Su 10:00,17:00; We 19:00
+w756027190|Dresden Cumberland Presbytarian Church|36.2912|-88.7077|presbyterian|121 S Wilson St|Dresden|TN|38225
+w779904466|Post Oak Methodist Church|36.0732|-88.1380|methodist|1610 Post Oak Rd|Camden|TN|38320|(901) 584-2501|http://www.umc.org
+w783296947|University Church of Christ|36.6249|-88.3158|churchofchrist|801 North 12th Street|Murray|KY|42071|(270) 753-1881|https://www.universitychurchmurray.com/
+w796327092|Fairview Baptist Church|36.2829|-88.3051|baptist|114 Memorial Dr|Paris|TN|38242|(731) 642-2191|http://www.fairviewbcfamily.com
+w876075179|New Life Family Worship Center|36.5153|-88.8892||301 Nolan Ave|Fulton|KY|42041|(270) 472-2726|http://www.brandnewlife.org
+w877372195|Smith Street Church of Christ|36.4967|-88.8737|churchofchrist|411 E Smith St|South Fulton|TN|38257|(731) 479-2761|http://www.church-of-christ.org
+w911127658|First Baptist Church Fulton|36.5034|-88.8789|baptist|115 2nd St|Fulton|KY|42041|(270) 472-1663|http://www.fbcfulton.org/
+w928715045|Jacksonville Freewill Baptist Church|36.5006|-88.8794|baptist|202 College Street|South Fulton|TN|38257|(731) 479-0580
+w928715046|St. Paul A.M.E. Church|36.5002|-88.8805|methodist|213 College St|Fulton|TN|38257|(731) 479-0287
+w928722086|First Christian Church|36.5032|-88.8781|disciples|108 Carr St|Fulton|KY|42041|(270) 472-1498
+w985803991|United Church the Living God|36.5111|-88.8721||609 M.L.K. Jr Dr|Fulton|KY|42041|(270) 472-0058|https://www.chamberofcommerce.com/fulton-ky/45582937-united-church...

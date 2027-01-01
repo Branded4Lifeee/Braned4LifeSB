@@ -1,5 +1,5 @@
 n3367140357|Shiloh M.B. Church|33.9426|-90.7633|baptist||Shelby|MS
-n3367140359|St. Andrew M.B. Church|33.9459|-90.7637|baptist||Shelby|MS
+n3367140359|St. Andrew M.B. Church|33.9459|-90.7637|baptist||Shelby|MS||(662) 398-7533
 n3367140369|Community Chapel Church|33.9485|-90.7641|||Shelby|MS
 n3367140376|Zion Grove M.B. Church|33.9511|-90.7584|||Shelby|MS
 n357923890|Annie York Church|33.1293|-90.2604|||Tchula|MS
@@ -27,7 +27,7 @@ n357925491|Bethlehem Church Number 1|33.4173|-90.7118|||Indianola|MS
 n357925494|Bethlehem Church Number 2|33.3891|-90.7174|||Indianola|MS
 n357925499|Bethlehem Number 1 Church|33.5654|-90.7951|||Shaw|MS
 n357925504|Bethlehem Number 2 Church|33.5729|-90.7965|||Shaw|MS
-n357925569|Beulah Church|33.0899|-90.0918|||Lexington|MS
+n357925569|Beulah Church|33.0899|-90.0918|baptist|6910 Hebron Rd|Lexington|MS|39095|(662) 834-0560
 n357925580|Beulah Church|33.3215|-90.5465|||Inverness|MS
 n357925593|Beulah Grove Church|33.1601|-90.0159|||Lexington|MS
 n357925679|Big Morning Star Church|33.3654|-90.7023|||Indianola|MS
@@ -48,7 +48,7 @@ n357927627|Central Church|33.2321|-90.6870|||Isola|MS
 n357927824|Chesterfield Church|33.6751|-90.8412|||Cleveland|MS
 n357927829|Chestnut Ridge Church|33.0265|-90.1084|||Lexington|MS
 n357927993|Christian Union Church|33.8268|-90.5079|||Drew|MS
-n357928000|Christian Valley Church|33.0537|-90.4840|||Silver City|MS
+n357928000|Christian Valley Church|33.0537|-90.4840||3147 Richland Rd|Silver City|MS|39166|(662) 836-5723
 n357928092|Church of God|33.2871|-90.4323|pentecostal||Morgan City|MS
 n357928103|Church of God|33.5182|-90.7331|pentecostal||Indianola|MS
 n357928106|Church of God|33.7193|-90.4093|pentecostal||Schlater|MS
@@ -58,13 +58,13 @@ n357928413|Clover Hill Church|33.8551|-90.4379|||Drew|MS
 n357928469|Cold Lake Church|33.2104|-90.6076|||Isola|MS
 n357928472|Cold Lake Church|33.2173|-90.6590|||Isola|MS
 n357928852|Corinth Baptist Church|33.9484|-90.0048|baptist||Charleston|MS
-n357928987|Cowart Church|33.9865|-90.1790|||Charleston|MS
+n357928987|Cowart Church|33.9865|-90.1790|baptist|20185 MS Highway 32 Central|Charleston|MS|38921
 n357929185|Cypress Grove Church|33.2748|-90.4126|||Belzoni|MS
 n357929189|Cypress Grove Church|33.5548|-90.1231|||Greenwood|MS
 n357929230|Damascus Church|33.7040|-90.8282|||Cleveland|MS
 n357929270|Darlove Church|33.2315|-90.7790|||Hollandale|MS
 n357929310|Davis Chapel|33.7690|-90.6762|||Cleveland|MS
-n357929347|Daybreak Chapel|33.1887|-90.5204|||Belzoni|MS
+n357929347|Daybreak Chapel|33.1887|-90.5204|||Belzoni|MS||(662) 247-2114|https://daybreak-chapel-church.hub.biz/
 n357929806|Duncan Chapel|33.5298|-90.5537|||Sunflower|MS
 n357929956|East Money Church|33.6323|-90.1589|||Greenwood|MS
 n357929962|East Mount Olive Church|33.7968|-90.4576|||Drew|MS
@@ -100,33 +100,33 @@ n357932195|Green Grove Church|33.6676|-90.5987|||Doddsville|MS
 n357932257|Greengrove Church|33.6018|-90.8079|||Shaw|MS
 n357932743|Half Mile Church|33.5635|-90.4004|||Greenwood|MS
 n357932941|Harmony Baptist Church|33.3286|-90.1047|baptist||Greenwood|MS
-n357933221|Hebron Church|33.0668|-90.7704|||Anguilla|MS
+n357933221|Hebron Church|33.0668|-90.7704||138 Coleho Road|Anguilla|MS|38748
 n357933223|Hebron Church|33.0675|-90.1364|||Lexington|MS
 n357933365|Hervey Chapel|33.4760|-90.5140|||Moorhead|MS
 n357933437|Hickory Springs Church|33.0474|-90.0609|||Lexington|MS
 n357933656|Holiness Church|33.1235|-90.6159|pentecostal||Silver City|MS
 n357933749|Holly Grove Church|33.2868|-90.0901|||Greenwood|MS
 n357933752|Holly Grove Church|33.3529|-90.6243|||Inverness|MS
-n357933753|Holly Grove Church|33.4168|-90.8120|||Leland|MS
+n357933753|Holly Grove Church|33.4168|-90.8120||440 D O Baker Rd|Leland|MS|38756|(662) 686-2060|http://www.buzzfile.com/business/Holly-Grove-Church-662-686-2060
 n357933757|Holly Grove Church|33.4196|-90.1751|||Sidon|MS
-n357933759|Holly Grove Church|33.5359|-90.7476|||Shaw|MS
+n357933759|Holly Grove Church|33.5359|-90.7476|baptist|667 Fairview Rd|Shaw|MS|38751|(662) 887-3321
 n357933762|Holly Grove Church|33.9962|-90.1531|||Charleston|MS
 n357933813|Holmes Chapel|33.6212|-90.3776|||Schlater|MS
 n357933817|Holmes Chapel|33.7834|-90.4687|||Drew|MS
 n357933854|Holy God Church|33.7576|-90.3284|||Glendora|MS
 n357934001|Hopewell Church|33.7879|-90.3554|||Glendora|MS
 n357934212|I John Church|33.6475|-90.4747|||Doddsville|MS
-n357934219|Immaculate Conception Church|33.1682|-90.8357|catholic||Hollandale|MS
-n357934285|Interstate Church|33.6313|-90.6987|||Shaw|MS
+n357934219|Immaculate Conception Church|33.1682|-90.8357|catholic|2614 MS-12|Hollandale|MS|38748
+n357934285|Interstate Church|33.6313|-90.6987|baptist|948 Sandpit Rd|Shaw|MS|38773|(662) 754-6360
 n357934396|Jacob Chapel|33.6159|-90.5470|||Doddsville|MS
 n357934401|Jacobs Chapel|33.7826|-90.3184|||Glendora|MS
 n357934477|Jeremiah Church|33.4612|-90.2715|||Greenwood|MS
 n357934512|Jerusalem Church|33.2571|-90.3120|||Cruger|MS
 n357934514|Jerusalem Church|33.8509|-90.3251|||Glendora|MS
-n357934518|Jerusalem Church|33.8648|-90.7273|||Mound Bayou|MS
+n357934518|Jerusalem Church|33.8648|-90.7273|baptist|4967 Old Hwy 61|Mound Bayou|MS|38762|(662) 741-2900
 n357934632|Johnson Chapel|33.8121|-90.4948|||Drew|MS
 n357934732|Jones Chapel|33.1227|-90.3832|||Silver City|MS
-n357934734|Jones Chapel|33.4809|-90.1513|||Greenwood|MS
+n357934734|Jones Chapel|33.4809|-90.1513|baptist||Greenwood|MS|38930|(662) 453-0788|https://jones-chapel-1-baptist-church.hub.biz/
 n357934739|Jones Chapel|33.7990|-90.2234|||Glendora|MS
 n357934753|Jones Grove Church|33.8079|-90.2723|||Glendora|MS
 n357934783|Jordan Grove Church|33.6315|-90.9895|||Benoit|MS
@@ -138,7 +138,7 @@ n357934981|King Solomon Church|33.5643|-90.5976|||Sunflower|MS
 n357934985|Kings Chapel|33.9184|-90.2756|||Webb|MS
 n357935174|Lampton Chapel|33.8365|-90.7368|||Merigold|MS
 n357935178|Lanes Chapel|33.6754|-90.2409|||Greenwood|MS
-n357935264|Lebanon Church|33.1860|-90.0512|||Lexington|MS
+n357935264|Lebanon Church|33.1860|-90.0512|baptist|23040 MS-17|Lexington|MS|39095|(662) 834-9057|https://www.mapquest.com/us/mississippi/business-lexington/lebanon...
 n357935505|Bread of Life Restoration Ministries|33.2398|-90.5434|pentecostal|6551 Isola Road|Isola|MS|38754|(662) 515-5267|https://www.blrministries.org/
 n357935658|Little Hubbard Church|33.9709|-90.0906|||Charleston|MS
 n357935670|Little Morning Star Church|33.3179|-90.7043|||Indianola|MS
@@ -172,14 +172,14 @@ n357937158|Mercy Seat Church|33.9665|-90.9165|||Gunnison|MS
 n357937171|Merry Grove Church|33.7657|-90.4240|||Drew|MS
 n357937336|Missionary Church|33.7871|-90.5918|||Drew|MS
 n357937480|Morgan Chapel|33.4037|-90.3762|||Morgan City|MS
-n357937538|Morning Star Church|33.3648|-90.9320|||Leland|MS
+n357937538|Morning Star Church|33.3648|-90.9320|baptist|3224 VFW Rd|Leland|MS|38756|(662) 686-7873
 n357937541|Morning Star Church|33.4346|-90.9634|||Greenville|MS
 n357937544|Morning Star Church|33.7373|-90.4379|||Ruleville|MS
 n357937553|Morning Star Church|33.7965|-90.4137|||Drew|MS
-n357937556|Morning Star Church|33.9028|-90.2233|||Glendora|MS
+n357937556|Morning Star Church|33.9028|-90.2233|pentecostal|1016 Morning Star Dr|Glendora|MS|38921|(662) 303-3149
 n357937561|Morning Star Church|33.9304|-90.9207|||Gunnison|MS
 n357937564|Morning Star Church|33.9521|-90.7209|||Shelby|MS
-n357937621|Morrison Chapel Baptist Church|33.7626|-90.7787|baptist||Cleveland|MS
+n357937621|Morrison Chapel Baptist Church|33.7626|-90.7787|baptist|116 Morrison Chapel Rd|Cleveland|MS|38732|(662) 843-2828|https://www.morrisonchapelbc.com/
 n357937774|Mount Airy Church|33.3118|-90.5201|||Inverness|MS
 n357937810|Mount Araint Church|33.4476|-90.1068|||Greenwood|MS
 n357937830|Mount Ararat Church|33.4279|-90.9301|||Leland|MS
@@ -189,7 +189,7 @@ n357937881|Mount Avery Church|33.2698|-90.8098|||Arcola|MS
 n357937961|Mount Calvary Church|33.5182|-90.7376|||Indianola|MS
 n357937966|Mount Calvary Church|33.6512|-90.6590|||Cleveland|MS
 n357937975|Mount Calvery Church|33.8626|-90.2458|||Glendora|MS
-n357938034|Mount Carmel Church|33.3137|-90.8959|||Arcola|MS
+n357938034|Mount Carmel Church|33.3137|-90.8959||2602 Old Hwy 61|Arcola|MS|38756|(662) 686-7002
 n357938047|Mount Carmel Church|33.9854|-90.3765|||Sumner|MS
 n357938076|Mount Center Church|33.3282|-90.5851|||Inverness|MS
 n357938137|Mount Elm Church|33.4371|-90.8248|||Leland|MS
@@ -208,8 +208,8 @@ n357938519|Mount Moriah Church|33.4115|-90.7490|||Indianola|MS
 n357938526|Mount Moriah Church|33.8554|-90.5359|||Drew|MS
 n357938529|Mount Moriah Church|33.8821|-90.2759|||Glendora|MS
 n357938768|Mount Olive Church|33.1310|-90.7998|||Hollandale|MS
-n357938773|Mount Olive Church|33.2290|-90.1065|||Tchula|MS
-n357938782|Mount Olive Church|33.3654|-90.0322|||Greenwood|MS
+n357938773|Mount Olive Church|33.2290|-90.1065||8 Mt Olive Church Rd|Tchula|MS|39095|(662) 834-2323
+n357938782|Mount Olive Church|33.3654|-90.0322|baptist|68 County Road 158|Greenwood|MS|38923|(662) 453-8989|http://www.inallthingspray.org/biblepathway&id=17
 n357938795|Mount Olive Church|33.4765|-90.7945|||Leland|MS
 n357938806|Mount Olive Church|33.5634|-90.6581|||Indianola|MS
 n357938808|Mount Olive Church|33.6540|-90.3631|||Schlater|MS
@@ -217,7 +217,7 @@ n357938816|Mount Olive Church|33.7476|-90.8748|||Pace|MS
 n357938818|Mount Olive Church|33.8937|-90.8465|||Winstonville|MS
 n357938880|Mount Olive Hale Church|33.5618|-90.7351|||Shaw|MS
 n357938939|Mount Pilgrim Church|33.7332|-90.8332|||Cleveland|MS
-n357939090|Mount Pleasant Church|33.3327|-90.0113|||Greenwood|MS
+n357939090|Mount Pleasant Church|33.3327|-90.0113|baptist|22063 MS Highway 17|Greenwood|MS|38923|(662) 834-0818
 n357939092|Mount Pleasant Church|33.3566|-90.4646|||Morgan City|MS
 n357939095|Mount Pleasant Church|33.4165|-90.7815|||Leland|MS
 n357939148|Mount Rosies Church|33.1790|-90.2640|||Tchula|MS
@@ -282,8 +282,8 @@ n357941359|Oak Grove Church|33.0466|-90.2176|||Eden|MS
 n357941368|Oak Grove Church|33.3221|-90.6184|||Inverness|MS
 n357941379|Oak Grove Church|33.5184|-90.6945|||Indianola|MS
 n357941381|Oak Grove Church|33.5890|-90.0265|||Greenwood|MS
-n357941385|Oak Grove Church|33.6112|-90.6234|||Doddsville|MS
-n357941807|Old Morning Star Church|33.3737|-90.9104|||Leland|MS
+n357941385|Oak Grove Church|33.6112|-90.6234||725 MS-442|Doddsville|MS|38773
+n357941807|Old Morning Star Church|33.3737|-90.9104|baptist||Leland|MS|38756||https://www.dandb.com/businessdirectory/oldmorningstarbaptist...
 n357941815|Old Mount Olive Church|33.8979|-90.8443|||Winstonville|MS
 n357941938|Old Whitestone Church|33.4932|-90.8379|||Leland|MS
 n357942076|Pace Church|33.8054|-90.8323|||Pace|MS
@@ -302,7 +302,7 @@ n357942816|Pilgrim Green Church|33.6037|-90.7451|||Shaw|MS
 n357942866|Pilgrim Rest Church|33.2502|-90.6696|||Isola|MS
 n357942868|Pilgrim Rest Church|33.2526|-90.5015|||Belzoni|MS
 n357942872|Pilgrim Rest Church|33.4893|-90.6506|||Indianola|MS
-n357942874|Pilgrim Rest Church|33.5726|-90.6590|||Indianola|MS
+n357942874|Pilgrim Rest Church|33.5726|-90.6590|pentecostal|201 Charlie Ellis Rd|Indianola|MS|38751|(662) 466-1840
 n357942884|Pilgrim Rest Church|33.8068|-90.7573|||Renova|MS
 n357942887|Pilgrim Rest Church|33.9007|-90.6112|||Mound Bayou|MS
 n357942889|Pilgrim Rest Church|33.9154|-90.1795|||Glendora|MS
@@ -314,7 +314,7 @@ n357943417|Pleasant Green Church|33.4754|-90.6429|||Indianola|MS
 n357943422|Pleasant Green Church|33.8423|-90.6354|||Merigold|MS
 n357943428|Pleasant Green Church|33.8796|-90.7820|||Winstonville|MS
 n357943574|Pleasant Grove Church|33.1848|-90.7701|||Hollandale|MS
-n357943581|Pleasant Grove Church|33.5412|-90.6704|||Indianola|MS
+n357943581|Pleasant Grove Church|33.5412|-90.6704|baptist|30 Stephen-Lyon Rd|Indianola|MS|38751
 n357943587|Pleasant Grove Church|33.5879|-90.9762|||Benoit|MS
 n357943591|Pleasant Grove Church|33.6274|-90.7561|||Shaw|MS
 n357943593|Hayward Chapel|33.7057|-90.1487|||Greenwood|MS
@@ -335,8 +335,8 @@ n357944255|Popular Springs Church|33.0371|-90.1726|||Lexington|MS
 n357944267|Portwood Church|33.5896|-90.1873|||Greenwood|MS
 n357944307|Powell Chapel|33.8529|-90.3479|||Glendora|MS
 n357944405|Promised Land Church|33.0840|-90.2995|||Eden|MS
-n357944576|Providence Church|33.7865|-90.6698|||Cleveland|MS
-n357944736|Quofaloma Church|33.1107|-90.3451|||Tchula|MS
+n357944576|Providence Church|33.7865|-90.6698|baptist|263 Zumbro Rd|Cleveland|MS|38732|(662) 375-4499|http://www.pbc1.net
+n357944736|Quofaloma Church|33.1107|-90.3451||2398 Quofaloma Rd|Tchula|MS|39169|(662) 235-4044
 n357944918|Refuge Chapel|33.1196|-90.3556|||Silver City|MS
 n357944976|Rice Chapel|33.6676|-90.9898|||Benoit|MS
 n357945038|Rising Star Church|33.8573|-90.8495|||Pace|MS
@@ -350,7 +350,7 @@ n357945475|Rose Hill Church|33.4454|-90.8843|||Leland|MS
 n357945477|Rose Hill Church|33.7958|-90.7235|||Renova|MS
 n357945506|Rosehill Church|33.1987|-90.8643|||Hollandale|MS
 n357945527|Rosenwald Church|33.7882|-90.0281|||Greenwood|MS
-n357945599|Roundaway Church|33.5876|-90.6056|||Sunflower|MS
+n357945599|Roundaway Church|33.5876|-90.6056|baptist|776 Steiner Rd|Sunflower|MS|38736|(662) 887-6019
 n357945731|Ryall Chapel|33.7746|-90.2806|||Glendora|MS
 n357945766|Saint Andes Church|33.8193|-90.3026|||Glendora|MS
 n357945769|Saint Andrew Church|33.9412|-90.1731|||Charleston|MS
@@ -379,7 +379,7 @@ n357946157|Saint Marks Church|33.6271|-90.4123|||Schlater|MS
 n357946218|Saint Marys Church|33.3357|-90.8801|||Leland|MS
 n357946222|Saint Marys Church|33.3471|-90.9101|||Leland|MS
 n357946233|Saint Mathews Church|33.4098|-90.6773|||Indianola|MS
-n357946247|Saint Matthew Church|33.3982|-90.8482|||Leland|MS
+n357946247|Saint Matthew Church|33.3982|-90.8482|baptist|364 Tribbett Rd|Leland|MS|38756|(662) 686-9060
 n357946363|Saint Paul Church|33.3212|-90.7982|||Leland|MS
 n357946367|Saint Paul Church|33.4429|-90.2359|||Greenwood|MS
 n357946376|Saint Paul Church|33.6604|-90.7965|||Shaw|MS
@@ -388,7 +388,7 @@ n357946463|Saint Pauls Church|33.6046|-90.2862|||Greenwood|MS
 n357946525|Saint Peter Church|33.5437|-90.6709|||Indianola|MS
 n357946540|Saint Peter Church|33.7911|-90.0372|||Greenwood|MS
 n357946547|Saint Peter Church|33.8257|-90.3373|||Glendora|MS
-n357946585|Saint Peters Church|33.5435|-90.5715|||Sunflower|MS
+n357946585|Saint Peters Church|33.5435|-90.5715|baptist|432 Sunflower Rd|Sunflower|MS|38778
 n357946633|Saints Rest Church|33.4707|-90.7393|||Indianola|MS
 n357946776|Sanctified Church|33.6723|-90.3468|||Schlater|MS
 n357946853|Sandy Bayou Church|33.8968|-90.3595|||Webb|MS
@@ -405,7 +405,7 @@ n357947515|Shiloh Church|33.6995|-90.0475|||Greenwood|MS
 n357947520|Shiloh Church|33.9887|-90.9290|||Gunnison|MS
 n357947576|Shipmans Chapel|33.7855|-90.7385|||Renova|MS
 n357947604|Short Jerusalem Church|33.1248|-90.6929|||Hollandale|MS
-n357947738|Silver Star Church|33.9757|-90.4676|||Tutwiler|MS
+n357947738|Silver Star Church|33.9757|-90.4676|||Tutwiler|MS||(662) 902-0054|http://www.silverstarchurch.org/
 n357947745|Persimmon Grove Church|33.8625|-90.2740|||Glendora|MS
 n357947987|Smith Chapel|33.7562|-90.3551|||Glendora|MS
 n357948076|Soloman Chapel Church|33.7751|-90.1745|||Greenwood|MS
@@ -415,8 +415,8 @@ n357948455|Spring Hill Church|33.9232|-90.6762|||Mound Bayou|MS
 n357948545|Spring Valley Church|33.3143|-90.2673|||Cruger|MS
 n357948626|Springhill Church|33.0690|-90.0212|||Lexington|MS
 n357948744|Steal Chapel|33.2787|-90.0498|||Greenwood|MS
-n357948827|Stonefield Church|33.8571|-90.0359|||Grenada|MS
-n357948849|Straight Bayou Church|33.0582|-90.6632|||Louise|MS
+n357948827|Stonefield Church|33.8571|-90.0359|pentecostal|3180 Cascilla Rd|Grenada|MS|38940
+n357948849|Straight Bayou Church|33.0582|-90.6632|baptist|157 Church St|Louise|MS|38721|(217) 254-0034
 n357948871|Strangers Home Church|33.1568|-90.9537|||Hollandale|MS
 n357948876|Strangers Home Church|33.2707|-90.6998|||Isola|MS
 n357948894|Strangers Rest Church|33.6207|-90.9894|||Benoit|MS
@@ -442,7 +442,7 @@ n357949799|Tomes Chapel|33.2337|-90.2765|||Tchula|MS
 n357949844|Travelers Rest Church|33.4962|-90.5206|||Moorhead|MS
 n357949858|Tredwell Grove Church|33.0768|-90.1893|||Tchula|MS
 n357949860|Tree of Life Church|33.9123|-90.9734|||Gunnison|MS
-n357949886|Trinity Church|33.0996|-90.1870|||Tchula|MS
+n357949886|Trinity Church|33.0996|-90.1870||3514 Queenie M Johnson Rd|Tchula|MS|39095|(662) 834-4330|https://www.facebook.com/
 n357949922|True Light Church|33.7257|-90.6159|||Ruleville|MS
 n357949935|Truevine Church|33.4998|-90.2887|||Itta Bena|MS
 n357949937|Truevine Church|33.6523|-90.4179|||Schlater|MS
@@ -472,7 +472,7 @@ n357950833|Wander Home Church|33.8798|-90.6837|||Mound Bayou|MS
 n357950929|Watson Chapel|33.1904|-90.4023|||Belzoni|MS
 n357950952|Waxhaw Church|33.9148|-90.9748|||Gunnison|MS
 n357951143|West Drew Church|33.8157|-90.5520|||Drew|MS
-n357951152|West Grove Church|33.0400|-90.0707|||Lexington|MS
+n357951152|West Grove Church|33.0400|-90.0707||472 West Grove Road|Lexington|MS|39095|(662) 834-4308
 n357951371|White Rock Church|33.3016|-90.4280|||Morgan City|MS
 n357951380|White Star Church|33.7037|-90.6673|||Cleveland|MS
 n357951399|Whitehead Church|33.8405|-90.2968|||Glendora|MS
@@ -491,99 +491,99 @@ n357952178|Zion Traveler Church|33.2107|-90.5556|||Isola|MS
 n357952187|Zion Watch Church|33.6785|-90.2951|||Schlater|MS
 n357962554|Samuels Chapel|33.6879|-90.0651|||Greenwood|MS
 n357965142|Calvary Baptist Church|33.5196|-90.1656|baptist||Greenwood|MS
-n357965145|Church of God|33.5057|-90.1465|pentecostal||Greenwood|MS
-n357965147|Church of God of Prophecy|33.5162|-90.1556|pentecostal||Greenwood|MS
-n357965155|Christ Temple Apostolic Faith Church|33.4959|-90.3303|pentecostal||Itta Bena|MS
+n357965145|Church of God|33.5057|-90.1465|pentecostal|1102 Sgt. John Pittman Drive|Greenwood|MS|38930|(662) 453-6141|https://www.tiktok.com/@greenwoodcog
+n357965147|Church of God of Prophecy|33.5162|-90.1556|pentecostal|207 3rd Ave N|Greenwood|MS|38930||http://churchofgodofprophecy194.placeweb.site
+n357965155|Christ Temple Apostolic Faith Church|33.4959|-90.3303|pentecostal|223 Morris St|Itta Bena|MS|38941|(662) 254-6134|http://christtemplechurch.net
 n357965158|Eastgate Baptist Church|33.5087|-90.1373|baptist||Greenwood|MS
-n357965167|First Baptist Church|33.4923|-90.3204|baptist||Itta Bena|MS
-n357965172|First Christian Church|33.5185|-90.1887|disciples||Greenwood|MS
+n357965167|First Baptist Church|33.4923|-90.3204|baptist|301 Main St|Itta Bena|MS|38941|(662) 254-7224|http://www.garbc.org
+n357965172|First Christian Church|33.5185|-90.1887|disciples||Greenwood|MS||(662) 453-5963|http://www.fcc-online.org
 n357965178|First Methodist Church|33.4935|-90.3201|methodist||Itta Bena|MS
 n357965192|Free Will Baptist Church|33.5034|-90.1544|baptist||Greenwood|MS
-n357965199|Friendship Missionary Baptist Church|33.5126|-90.1770|baptist||Greenwood|MS
+n357965199|Friendship Missionary Baptist Church|33.5126|-90.1770|baptist|220 Noel St|Greenwood|MS|38930|(662) 453-7720|https://friendship-missionary-baptist-church-ms-5.hub.biz/
 n357965212|Goodhope Baptist Church|33.5123|-90.2073|baptist||Greenwood|MS
 n357965216|Grace Church|33.5051|-90.1931|||Greenwood|MS
-n357965226|Greenwood Church|33.5235|-90.1529|||Greenwood|MS
+n357965226|Greenwood Church|33.5235|-90.1529|baptist|2314 Grenada Blvd|Greenwood|MS|38930||http://www.greenwoodpbc.org/
 n357965269|Immanuel Baptist Church|33.5057|-90.1456|baptist||Greenwood|MS
 n357965275|Irving Memorial Chapel|33.5215|-90.1587|||Greenwood|MS
 n357965277|Itta Bena-Morgan City Presbyterian Church|33.4969|-90.3201|presbyterian||Itta Bena|MS
-n357965286|Jerusalem Church of God in Christ|33.5112|-90.1634|pentecostal||Greenwood|MS
+n357965286|Jerusalem Church of God in Christ|33.5112|-90.1634|pentecostal|922 Broad St|Greenwood|MS|38930|(662) 453-4264
 n357965289|Jonas Chapel|33.8084|-90.2379|||Glendora|MS
 n357965294|Jones Chapel|33.6501|-90.4454|||Doddsville|MS
-n357965300|Jones Chapel Missionary Baptist Church|33.5138|-90.1693|baptist||Greenwood|MS
-n357965311|Locust Grove Baptist Church|33.5115|-90.1598|baptist||Greenwood|MS
+n357965300|Jones Chapel Missionary Baptist Church|33.5138|-90.1693|baptist|509 E McLaurin St|Greenwood|MS|38930|(662) 453-5977|https://www.yellowpagesgoesgreen.org/Greenwood-MS/Jones
+n357965311|Locust Grove Baptist Church|33.5115|-90.1598|baptist|1209 Broad St|Greenwood|MS|38930|(662) 453-0425|http://www.locustgrove.com
 n357965321|Midway Church|33.3829|-90.3570|||Morgan City|MS
-n357965324|Morgan City Baptist Church|33.3793|-90.3498|baptist||Morgan City|MS
-n357965327|Morning Star Church|33.5182|-90.1190|||Greenwood|MS
+n357965324|Morgan City Baptist Church|33.3793|-90.3498|baptist|111 2nd Ave|Morgan City|MS|38946|(662) 254-7701|https://www.fbcmc.org
+n357965327|Morning Star Church|33.5182|-90.1190||10269 County Road 520|Greenwood|MS|38930||https://www.morningstarministries.org
 n357965333|Mount Zion Church|33.5190|-90.1143|||Greenwood|MS
-n357965336|New Bethel Baptist Church|33.4969|-90.3304|baptist||Itta Bena|MS
-n357965343|North Greenwood Baptist Church|33.5297|-90.1887|baptist||Greenwood|MS
+n357965336|New Bethel Baptist Church|33.4969|-90.3304|baptist|500 Freedom St|Itta Bena|MS|38941|(662) 254-7102|http://www.bethelministries.org/
+n357965343|North Greenwood Baptist Church|33.5297|-90.1887|baptist|615 Grand Blvd|Greenwood|MS|38930|(662) 453-2801|http://www.ngbc.com/
 n357965347|O Dell Church|33.4246|-90.1540|||Greenwood|MS
 n357965363|Phillipstown Baptist Church|33.3948|-90.2695|baptist||Sidon|MS
 n357965374|Pleasant Grove Church|33.4371|-90.3729|||Morgan City|MS
 n357965378|Pleasant Plain Church|33.5193|-90.1187|||Greenwood|MS
-n357965382|Providence Baptist Church|33.5115|-90.1701|baptist||Greenwood|MS
-n357965400|Saint Francis of Assisi Catholic Church|33.5106|-90.1472|catholic||Greenwood|MS||(662) 453-0623|http://sfgw.org
-n357965407|Saint Johns United Methodist Church|33.5340|-90.1912|methodist||Greenwood|MS
-n357965410|Saint Luke Church of God in Christ|33.5123|-90.1718|pentecostal||Greenwood|MS
-n357965418|Saint Mary Missionary Baptist Church|33.4962|-90.3245|baptist||Itta Bena|MS
+n357965382|Providence Baptist Church|33.5115|-90.1701|baptist|412 Broad St|Greenwood|MS|38930|(662) 451-5751|http://www.pbc1.net
+n357965400|Saint Francis of Assisi Catholic Church|33.5106|-90.1472|catholic|2613 Highway 82 E|Greenwood|MS|38930|(662) 453-0623|http://sfgw.org
+n357965407|Saint Johns United Methodist Church|33.5340|-90.1912|methodist|1001 Grand Blvd|Greenwood|MS|38930|(662) 453-7522|http://www.stjohnsgreenwood.com
+n357965410|Saint Luke Church of God in Christ|33.5123|-90.1718|pentecostal|535 Ave H|Greenwood|MS|38930|(662) 453-7666|https://www.givelify.com/donate/st-luke-church-of-god-in-christ-greenwood-ms-2j7wy5NTg2NzY=/donation/amount
+n357965418|Saint Mary Missionary Baptist Church|33.4962|-90.3245|baptist|203 Roosevelt St|Itta Bena|MS|38941|(662) 254-7608
 n357965425|Saint Rest Church of God in Christ|33.4937|-90.3298|pentecostal||Itta Bena|MS
 n357965429|Schlater Baptist Church|33.6405|-90.3448|baptist||Schlater|MS
 n357965446|Swiftown Church of God in Christ|33.3053|-90.4247|pentecostal||Morgan City|MS
 n357965474|Yazoo Church|33.4932|-90.2531|||Greenwood|MS
-n357965477|Bethlehem Church|33.2218|-90.2329|||Tchula|MS
-n357965487|Cruger Baptist Church|33.3215|-90.2401|baptist||Cruger|MS
+n357965477|Bethlehem Church|33.2218|-90.2329|baptist|3115 Old Highway 49|Tchula|MS|39169|(662) 235-0507
+n357965487|Cruger Baptist Church|33.3215|-90.2401|baptist|14538 Main St|Cruger|MS|38924|(662) 453-0009
 n357965501|East Jones Chapel|33.1210|-90.1340|||Lexington|MS
-n357965511|Epworth Church|33.1079|-90.0523|||Lexington|MS
+n357965511|Epworth Church|33.1079|-90.0523||319 Yazoo St|Lexington|MS|39095|(662) 834-0054
 n357965539|Horseshoe Chapel|33.2129|-90.2790|||Tchula|MS
 n357965544|Horseshoe Church|33.2465|-90.2937|||Tchula|MS
 n357965577|Oregon Church|33.1401|-90.1123|||Lexington|MS
 n357965582|Pine Grove Church|33.2348|-90.0412|||Lexington|MS
 n357965597|Sweethome Church|33.0871|-90.0545|||Lexington|MS
 n357966575|Black Hawk Church|33.3321|-90.0237|||Greenwood|MS
-n357966619|Malmaison Church|33.5453|-90.0136|||Greenwood|MS
+n357966619|Malmaison Church|33.5453|-90.0136|baptist|2379 Co Rd 130|Greenwood|MS|38917|(662) 455-0098|http://malmaisonbaptist.org
 n357966636|Mitchell Springs Church|33.5710|-90.0640|||Greenwood|MS
 n357966645|Mount Pera Church|33.3190|-90.0781|||Greenwood|MS
 n357966652|Oklahoma Church|33.3123|-90.0906|||Greenwood|MS
 n357966684|Union Grove Church|33.6554|-90.0795|||Greenwood|MS
 n357966719|Gooden Lake Church|33.1379|-90.5981|||Silver City|MS
 n357966764|Rose Hill Church|33.0404|-90.4648|||Silver City|MS
-n357966784|Shiloh-Deovolente Church|33.2285|-90.4523|||Belzoni|MS
+n357966784|Shiloh-Deovolente Church|33.2285|-90.4523|||Belzoni|MS|||https://shiloh.church/
 n357970096|Blaine Baptist Church|33.6084|-90.5243|baptist||Doddsville|MS
 n357970124|Church of Christ|33.7294|-90.6158|churchofchrist||Ruleville|MS
 n357970130|Church of God|33.8476|-90.4954|pentecostal||Drew|MS
-n357970137|Dockery Baptist Church|33.7287|-90.6159|baptist||Ruleville|MS
-n357970216|Inverness United Methodist Church|33.3560|-90.5901|methodist||Inverness|MS
+n357970137|Dockery Baptist Church|33.7287|-90.6159|baptist||Ruleville|MS|38732|(662) 843-8513
+n357970216|Inverness United Methodist Church|33.3560|-90.5901|methodist|805 5th St|Inverness|MS|38753|(662) 265-5270|http://invernessumc.org
 n357970234|Linn Baptist Church|33.6637|-90.6173|baptist||Doddsville|MS
 n357970244|Mallalieu United Methodist Church|33.7307|-90.6151|methodist||Ruleville|MS
 n357970275|Mount Galilee Church|33.7179|-90.5393|||Ruleville|MS
-n357970309|New Jerusalem Church|33.7287|-90.5440|||Ruleville|MS
+n357970309|New Jerusalem Church|33.7287|-90.5440|baptist|639 Sanders Ln|Ruleville|MS|38771|(662) 756-2684
 n357970316|Linn Methodist Church|33.6604|-90.6198|methodist||Doddsville|MS
 n357970322|Nora Smith Church|33.8487|-90.5865|||Drew|MS
 n357970328|Old Jerusalem Church|33.6615|-90.5212|||Doddsville|MS
-n357970391|Ruleville United Methodist Church|33.7251|-90.5504|methodist||Ruleville|MS
+n357970391|Ruleville United Methodist Church|33.7251|-90.5504|methodist|100 S Chester Ave|Ruleville|MS|38771|(662) 756-4922|http://www.churchfinder.com/churches/ms/ruleville/first-umc-ruleville
 n357970420|Second Baptist Church|33.4473|-90.6601|baptist||Indianola|MS
 n357970438|Sunrise Church|33.4251|-90.5856|||Indianola|MS
 n357970460|Union Grove Church|33.5643|-90.5248|||Sunflower|MS
-n357970917|Adams Arbor Church of God Prophecy|33.9454|-90.0738|pentecostal||Charleston|MS
+n357970917|Adams Arbor Church of God Prophecy|33.9454|-90.0738|pentecostal|10710 MS-35|Charleston|MS|38921|(662) 647-3268
 n357970927|Bible Way Church|33.9076|-90.1812|||Glendora|MS
 n357970933|Brooklyn Church|33.9565|-90.3470|||Webb|MS
-n357970935|Cascilla Church|33.8540|-90.0045|||Grenada|MS
+n357970935|Cascilla Church|33.8540|-90.0045|baptist|577 Whitten Rd Cascilla 38920|Grenada|MS|38920|(662) 647-5376
 n357970967|Friendship Temple Church|33.9365|-90.3459|||Webb|MS
 n357970972|Jerusalem Church|33.9132|-90.0676|||Charleston|MS
 n357970977|Mount Levy Church|33.9021|-90.2509|||Glendora|MS
 n357970981|Providence Church|33.9665|-90.0131|||Charleston|MS
 n357971000|Saint Marks Church|33.8465|-90.1631|||Glendora|MS
 n357971011|Sumner Church of God|33.9721|-90.3709|pentecostal||Sumner|MS
-n357971021|Webb Baptist Church|33.9457|-90.3462|baptist||Webb|MS
+n357971021|Webb Baptist Church|33.9457|-90.3462|baptist|118 W Main St|Webb|MS|38966|(662) 809-7575|http://www.webbchurch.org/
 n357971410|Saint Paul Church|33.0065|-90.8454|||Anguilla|MS
 n357971539|Canyon Hill Church|33.0976|-90.9954|||Greenville|MS
 n357971721|King Solomon Church|33.2704|-90.8673|||Arcola|MS
 n357971726|Lakeview Baptist Church|33.4021|-90.8829|baptist||Leland|MS
 n357971766|Mount Koram Church|33.4443|-90.9654|||Greenville|MS
 n357971800|New Morning Star Church|33.3643|-90.9265|||Leland|MS
-n357971816|New Zion Baptist Church|33.4004|-90.9018|baptist||Leland|MS
-n357971843|Parkview Baptist Church|33.4046|-90.8879|baptist||Leland|MS
-n357971903|Saint Johns Episcopal Mission|33.4010|-90.9073|episcopal||Leland|MS
+n357971816|New Zion Baptist Church|33.4004|-90.9018|baptist|420 S Broad St|Leland|MS|38756|(662) 686-4084|http://www.newzion-baptistchurch.org/
+n357971843|Parkview Baptist Church|33.4046|-90.8879|baptist|714 7th St|Leland|MS|38756|(662) 686-0307|https://zion-progressive-baptist-church.hub.biz/
+n357971903|Saint Johns Episcopal Mission|33.4010|-90.9073|episcopal|405 California Ave|Leland|MS|38756|(662) 686-4260|https://www.stjohnsleland.com/
 n357971917|Saint Matthews Church|33.3660|-90.8968|||Leland|MS
 n357971991|Zion Traveler Church|33.0929|-90.9982|||Greenville|MS
 n357973148|New Hope Church|33.8348|-90.8898|||Pace|MS
@@ -595,120 +595,374 @@ n357980482|Second Baptist Church|33.9643|-90.4718|baptist||Tutwiler|MS
 n357993577|Assembly of God Church|33.4498|-90.6593|pentecostal||Indianola|MS
 n357993579|Blaine Methodist Church|33.6168|-90.5223|methodist||Doddsville|MS
 n357993585|Church of the Immaculate Conception|33.4510|-90.6459|||Indianola|MS
-n357993603|Inverness Baptist Church|33.3548|-90.5893|baptist||Inverness|MS
+n357993603|Inverness Baptist Church|33.3548|-90.5893|baptist|703 4th St|Inverness|MS|38753|(662) 265-5851|http://www.abc-usa.org
 n357993628|Rome Baptist Church|33.9604|-90.4801|baptist||Tutwiler|MS
 n357993631|Rome United Methodist Church|33.9598|-90.4801|methodist||Tutwiler|MS
-n357993635|Saint Stephens Episcopal Church|33.4565|-90.6481|episcopal||Indianola|MS
+n357993635|Saint Stephens Episcopal Church|33.4565|-90.6481|episcopal|205 E Gresham St|Indianola|MS|38751|(662) 887-4365|http://www.ststephensindianola.org/
 n357995348|First Independent Methodist Church|33.7473|-90.7287|methodist||Cleveland|MS
-n357995349|First Presbyterian Church|33.7487|-90.7387|presbyterian||Cleveland|MS
-n357995367|Saint Peters Rock Missionary Baptist Church|33.7401|-90.7190|baptist||Cleveland|MS
+n357995349|First Presbyterian Church|33.7487|-90.7387|presbyterian|1100 W Highway 8|Cleveland|MS|38732|(662) 843-4239|http://www.firstpresbyteriancleveland.com
+n357995367|Saint Peters Rock Missionary Baptist Church|33.7401|-90.7190|baptist|302 Ruby St|Cleveland|MS|38732|(662) 843-5276|http://stpetersrock.org
 n357998179|Bell Grove Baptist Church|33.4443|-90.6481|baptist||Indianola|MS
 n357998182|Bryants African Methodist Episcopal Church|33.4490|-90.6501|methodist||Indianola|MS
 n357998185|Church of Christ|33.4451|-90.6487|churchofchrist||Indianola|MS
-n357998199|Raspberry Memorial Methodist Episcopal Church|33.4454|-90.6481|methodist||Indianola|MS
-r21385903|Yale Street Baptist Church|33.7326|-90.7340|baptist|1215 Yale Street|Cleveland|MS|38732
-w1017426798|Saint James Catholic Church|33.4033|-90.8956|catholic|312 East 3rd Street|Leland|MS|38756|(662) 686-7352
-w1017492897|All Saints Catholic Church|33.1787|-90.4872|catholic||Belzoni|MS||(662) 247-1408
+n357998199|Raspberry Memorial Methodist Episcopal Church|33.4454|-90.6481|methodist|511 Roosevelt St|Indianola|MS|38751|(662) 887-2182
+o100512917438598|Frierson Chapel Missionary Baptist Church|33.9646|-90.3766|baptist|5463 Jenkins Rd|Tutwiler|MS|38963|(662) 645-1560|http://friersonchapel.faithweb.com/
+o101075465703822|Beulah Community Church|33.7923|-90.9795|nondenom|220 Railroad Ave|Beulah|MS|38726|(662) 759-0268|https://truthcc.org
+o101082428576497|Temple of Praise International Ministries|33.7260|-90.7173|pentecostal|1300 S Davis Ave|Cleveland|MS|38732|(662) 843-8671
+o10180879635235|Greater Belzoni Chapel Baptist Church|33.1763|-90.4916|baptist|202 South St|Belzoni|MS|39038|(662) 247-2382|http://www.belzoni.com
+o102673580471273|Redeem Church of God In Christ|33.1840|-90.4907|pentecostal|202 E First St|Belzoni|MS|39038|(662) 247-2405
+o103289529951666|Spirit of Life Ministries|33.1125|-90.0579||301 Spring St|Lexington|MS|39095
+o103830274177717|East Percy Street Christian Church|33.5105|-90.1742||100 E Percy St|Greenwood|MS|38930|(662) 453-0763|http://www.disciples.org/congregation/listing/east-percy-street-christian-church/claim
+o104691062633360|New Jerusalem MB Church|33.4671|-90.6683||1003 Airport Rd|Indianola|MS|38751|(662) 887-1960|http://newjerusalem24.adventistchurchconnect.org
+o105172210774792|Light Ministries|33.5214|-90.1586||2103 Grenada Blvd|Greenwood|MS|38930|(662) 453-0011|https://light-ministries.hub.biz
+o106437319329707|Lexington First Methodist|33.1151|-90.0535|methodist|108 Tchula St|Lexington|MS|39095|(662) 450-3282|http://umc.org
+o107852737241298|West Grove M B Church|33.0309|-90.1501|baptist|472 Oak Grove Rd|Lexington|MS|39095|(662) 207-0445
+o107959105770050|Mt Moriah Missionary Baptist Church|33.1574|-90.0461|baptist|5834 Highway 17|Lexington|MS|39095|(662) 472-9707
+o110644489943477|Sunflower United Methodist Church|33.5477|-90.5385|methodist|510 Sunflower Rd|Sunflower|MS|38778|(662) 569-3444
+o112044124244678|Big Mt Zion Church|33.0716|-90.3236|||Tchula|MS
+o112245377563469|First Baptist Church|33.1144|-90.0536|baptist|200 Tchula St|Lexington|MS|39095|(662) 834-3502|http://FirstBaptistLexingtonMS.org/
+o113987618066319|Cruger First Apostolic|33.3189|-90.2330|pentecostal|99 Blanchard St|Cruger|MS|38924|(951) 237-3168
+o114193344727373|Drew Church of Christ|33.8094|-90.5264|churchofchrist|118 S Union St|Drew|MS|38737|(662) 745-2294|http://www.church-of-christ.org
+o115206108471972|De Cell United Methodist|33.5146|-90.1601|methodist|312 Green Ave|Greenwood|MS|38930|(662) 453-7692|http://umc.org
+o116143462044343|Greater New Jerusalem Church of God|33.4391|-90.6513|pentecostal|1111 Garrard Ave|Indianola|MS|38751|(662) 887-1398|http://www.gnjcogic.com/
+o117425053889048|Bright Star M.B. Church|33.8411|-90.7248||201 N Dr Martin Luther King Jr St|Merigold|MS|38759|(662) 748-2771|http://www.bstarofmerigold.org
+o119883717626683|Church Street Church of Christ|33.1857|-90.4879|churchofchrist|709 Fisk Ave|Belzoni|MS|39038|(662) 247-1381|http://www.church-of-christ.org
+o120150190980549|Big Morning Star MB Church|33.4445|-90.6483||510 Chandler St|Indianola|MS|38751|(662) 887-5002
+o120669898038352|Shaw Baptist Church|33.6031|-90.7738|baptist||Shaw|MS
+o121460920510167|First Baptist Church|33.1802|-90.4861|baptist|302 Pecan St|Belzoni|MS|39038|(662) 247-1696|http://www.garbc.org
+o122056083847955|Belzoni First Seventh-Day Adventist Church|33.1878|-90.4896|adventist|813 Doctor M.L.K. Jr Dr|Belzoni|MS|39038|(662) 836-6738|https://firstms.adventistchurch.org
+o122071620327456|Pentecostal Church of God In Christ|33.5193|-90.1657|pentecostal|901 McLean St|Greenwood|MS|38930|(662) 453-9653|http://www.pcg.org
+o122346332043059|Mt Tabor Baptist Church|33.6077|-90.7679|baptist|200 Scott St|Shaw|MS|38773|(662) 754-2668
+o123260770364940|Baptist Grove Church|33.5461|-90.5357|baptist|408 N Cliff Finch Ave|Sunflower|MS|38778|(662) 569-2210|http://baptistgrovechurch.org
+o125554945081676|Lily of the Valley Church of God in Christ, Doddsville, MS|33.6567|-90.5239|pentecostal|3069 Highway 49|Doddsville|MS|38736|(662) 756-2720|http://WWW.LOTVCOGIC.COM/
+o127072764054612|Radical for Christ Ministries; Pastor & Founder Edward H. Hill|33.7309|-90.7193||1306 S Chrisman Ave|Cleveland|MS|38732|(662) 721-2037
+o127713883155338|Wanders Home M B Church|33.8797|-90.6962||325 E Mound Bayou Rd|Mound Bayou|MS|38762|(662) 741-2120
+o128722293479973|St James A M E Church Leland|33.4006|-90.9034||102 Church St|Leland|MS|38756||https://www.ame-church.com/
+o128989096120796|Hyman Chapel MB Church|33.4059|-90.2097||101 Smiths Alley|Sidon|MS|38954|(662) 455-9969
+o129101103912700|The Upon This Rock Church of Greenwood Jonathan W. Hopkins, Pastor|33.5153|-90.1671||600 Elm St|Greenwood|MS|38930|(662) 475-6811
+o130401426579517|Tabernacle M.B. Church|33.5008|-90.3372|baptist|1600 CR-138|Itta Bena|MS|38941
+o131757567448555|Beulah Grove M B Church|33.4990|-90.3358|baptist||Itta Bena|MS|38941
+o13207162894375|New St John Missionary Baptist Church|33.5015|-90.3304|baptist|45288 Sunflower Rd|Itta Bena|MS|38941
+o13287384536873|Living Faith Full Gospel Baptist Church|33.7489|-90.7172|pentecostal|410 1st St|Cleveland|MS|38732||http://livingfaithfgbc.com/Who-We-Are
+o133371691893932|New Hope Missionary Baptist|33.3476|-90.5964|baptist|406 Chandler St|Inverness|MS|38753|(662) 265-5570|http://www.newhopembc.net
+o133856509413856|Sweet Canaan Church of God & Christ|33.2919|-90.0821|pentecostal|1946 Bell Bottom Rd|Lexington|MS|39095|(662) 834-2244|http://www.churchofgod.cc
+o133967877522626|Pickens Baptist Church|33.5192|-90.1676|baptist|2412 Yazoo Ave|Greenwood|MS|38930|(662) 468-2189
+o135755155085698|First United Baptist Church- Moorhead|33.4522|-90.5015|baptist|506 Martin Luther King St|Moorhead|MS|38761|(662) 246-5584
+o137117161207195|Living Faith House Church Fellowship|33.4407|-90.7189||Somewhere in….|Indianola|MS|38751||http://msmusicman.com/
+o138877573176012|Merigold Baptist Church|33.8374|-90.7284|baptist|201 Front St|Merigold|MS|38759|(662) 748-2465|http://www.firstcathedral.org
+o139068180209032|Abundant Life Church|33.5163|-90.2002||1606 Leflore Ave|Greenwood|MS|38930|(662) 299-7292|http://www.abundantlifepcg.com/
+o140516416703972|Bolivar Church of Christ|33.7437|-90.7278|churchofchrist|501 S Court St|Cleveland|MS|38732|(662) 719-0106|http://bolivarcoc.com/
+o14063184775007|Drew Apostolic Faith Church|33.8067|-90.5295|pentecostal|219 S Main St|Drew|MS|38737|(662) 745-2444
+o143913556216212|Guiding Light COGIC|33.1114|-90.0551|pentecostal|302 Mulberry St|Lexington|MS|39095|(662) 834-3105|http://guiding-light-cogic-the.hub.biz/
+o147654722208719|Greater Macedonia Church Of God In Christ|33.4261|-90.1661|pentecostal|138 County Road 13|Sidon|MS|38954|(662) 458-7232
+o148088364527961|Grayson Chapel M.B. Church|33.8299|-90.2931||122 Bridges Ave|Glendora|MS|38928|(662) 457-7031|http://Graysonchapel.my-free.website/
+o149247378237939|Greater Bethel Apostolic Temple|33.5152|-90.1722|pentecostal|300 Ave H|Greenwood|MS|38930
+o152312548278336|Cleveland First Seventh-day Adventist Church|33.7410|-90.7186|adventist|405 S Chrisman Ave|Cleveland|MS|38732|(662) 846-6844|http://Clevelandfirstms.adventistchurch.org/
+o152699605547584|First Baptist Church|33.6381|-90.3485|baptist||Schlater|MS
+o153543363735697|Union Grove Baptist Church|33.4523|-90.5054|baptist|101 Martin Luther King Jr Blvd|Moorhead|MS|38761|(662) 246-0087
+o1535817237343|Natha's Ministries Word of God Church|33.4666|-90.6249||305 Martin Luther King Dr|Indianola|MS|38751|(662) 207-3020
+o154246846956335|Morning Star M.B. Church|33.5190|-90.1094||4307 Browning Road Ext|Greenwood|MS|38930|(662) 453-3533|https://www.morningstarministries.org/
+o154815716039768|New Morning Star COGIC|33.7468|-90.7050|pentecostal|101 Eastover Dr|Cleveland|MS|38732|(662) 843-8693|http://www.newmorningstarcogic.com/
+o155061900388723|Walk of Faith Covenant Church|33.8787|-90.7277||116 Edwards Ave|Mound Bayou|MS|38762|(662) 641-0119|http://www.moundbayouchurch.com/
+o155539600942012|Greenwood Restoration Church|33.5175|-90.1726||813 Carrollton Ave|Greenwood|MS|38930|(662) 455-1598|http://www.trcgreenwood.org
+o155566193295644|Mitchell Temple Church of God|33.4395|-90.6459|pentecostal|1108 3rd Ave|Indianola|MS|38751|(662) 887-1513|https://www.wordoflifecogic.net
+o15586746375353|Victory Heights Baptist Church|33.7277|-90.6033|baptist|4253 Highway 8|Cleveland|MS|38732|(662) 843-6645|http://victoryheightsbaptist.org
+o158697726628975|Parker's Chapel AME Church|33.6078|-90.7697|methodist|406 Velma Bartley Ave|Shaw|MS
+o164123264907949|William Chapel Missionary Baptist Church|33.7332|-90.5456|baptist|915 Byron St|Ruleville|MS|38771|(662) 756-2413
+o164674783329764|Samuel Chapel United Methodist Church|33.4956|-90.3273|methodist|208 Lincoln St|Itta Bena|MS|38941|(662) 254-9870|http://samuelchapelunitedmethodist.placeweb.site
+o165003352796499|New Bethel MB Church|33.1672|-90.8569||314 W South St|Hollandale|MS|38748|(662) 827-2200
+o168617306967715|Upper Room Fellowship Ministries|33.1867|-90.4957||16418 US Highway 49|Belzoni|MS|39038|(662) 247-0700|http://upperroomfellowshipministries.placeweb.site
+o17008537095486|Lake Chapel M.b Church|33.3826|-90.5923|||Inverness|MS
+o170517235129339|Iglesia Maravilloso Salvador, SBC, Cleveland, MS/Wonderful Savior Church|33.7901|-90.7188||3939 Highway 61 N|Cleveland|MS|38732|(662) 647-7021||||es
+o171402733651314|New Holy Trinity Church|33.6572|-90.5253|pentecostal|124 W Pond St|Doddsville|MS|38736
+o17245471876944|Church of our Lord and Savior|33.4393|-90.6565||1020 Kinlock Rd|Indianola|MS|38751|(662) 887-4363
+o173487150204148|St Peter Rock MB Church|33.3176|-90.2333|baptist|10 Skinner St|Cruger|MS|38924|(662) 670-4019
+o173928292135961|Old St Phillip MB Church|33.7356|-90.7209||902 Aloe Ave|Cleveland|MS|38732|(662) 846-6007
+o174281972110762|Little Zion Missionary Baptist Church|33.6227|-90.2042|baptist|63530 County Road 518 \nGreenwood|Greenwood|MS|38930|(901) 570-3784
+o175452426904221|Victorious Faith Ministries COGIC|33.4977|-90.3475|pentecostal||Itta Bena|MS|38941|(662) 704-5111
+o175783286508048|Center CME Church|33.4454|-90.6510||306 Roosevelt St|Indianola|MS|38751|(662) 887-2063|http://www.indianolachamber.com/
+o176189078001906|Word of Deliverance Christain Love Center|33.7477|-90.7396|pentecostal|1210 W Sunflower Rd|Cleveland|MS|38732|(662) 843-1919
+o176860036911482|St. Mark Church Of God In Christ|33.8730|-90.7309|pentecostal|403 Jerome St|Mound Bayou|MS|38762|(662) 741-3339
+o17699618393044|St Peter's Missionary Baptist|33.7917|-90.8540|baptist|520 Hayden Ave|Cleveland|MS|38764|(662) 723-6116
+o178669868165687|Higher Heights M.B. Church|33.4537|-90.5086||299 Pershing St|Moorhead|MS|38761|(662) 246-0003|http://www.tributes.com/obituary/show/Byron-Wright-103733300
+o178783217232148|Persimmon Grove Church|33.5301|-90.1993|||Greenwood|MS|||http://www.yellowpages.com/sunflower-ms/persimmon-grove-church
+o179610731629078|First Baptist Church Belzoni|33.1852|-90.4895|baptist||Belzoni|MS
+o180008906173418|Newport Mb Church|33.1161|-90.0649||2028 Newport Rd|Lexington|MS|39095|(662) 834-9092
+o182586789173098|Bible Way Assembly Church|33.7881|-90.9814||150 Highway 1 S|Rosedale|MS|38769|(662) 759-3703
+o183604256079321|First United Methodist Church|33.1760|-90.4872|methodist|202 Castleman St|Belzoni|MS|39038|(662) 247-3612|http://www.umc.org
+o189475523110561|New Hope COGIC|33.4488|-90.6610|pentecostal|600 Forrest St|Indianola|MS|38751
+o189522361018876|Rash Temple|33.5476|-90.5367||510 N Martin Luther King Jr Ave|Sunflower|MS|38778|(662) 569-3358
+o191072728929161|South Side M B Church|33.1072|-90.0550||311 4th St|Lexington|MS|39095|(662) 834-2834
+o192959486347323|Tchula Presbyterian Church|33.1813|-90.2202|presbyterian|800 Main St|Tchula|MS|39169|(662) 235-5400|http://nonslipbathrug.com
+o193457530275497|Helm Chapel Cme Church|33.4959|-90.0302||59 County Road 272|Carrollton|MS|38917|(662) 237-6994
+o193967503246506|Christians Standing Up|33.6032|-90.7743||100 W Peeler Ave|Shaw|MS|38773|(662) 754-4467
+o196413653204946|Word of Faith Fellowship, Inc.|33.1821|-90.4891||518 N Hayden St|Belzoni|MS|39038|(662) 247-1250|http://wordoffaithfellowship.placeweb.site
+o196803798804627|Iglesia Comunidad Hispana, Leland, MS|33.4019|-90.8989||103 S Broad St|Leland|MS|38756|(662) 647-7021|https://websta.me/location/1019601906|||es
+o19802761432878|Boyle United Methodist Church|33.7038|-90.7285|methodist|241 T M Jones Hwy|Boyle|MS|38730
+o19867207619501|Christ Temple|33.7419|-90.7121||800 South St|Cleveland|MS|38732|(662) 641-2094|https://www.ctafc860.org
+o198698066789816|New St Phillip MB Church|33.7400|-90.7181|baptist|515 Ruby St|Cleveland|MS|38732|(662) 545-4688
+o200008760875700|Eastwood Baptist Church|33.4614|-90.6397|baptist|549 Dorsett Dr|Indianola|MS|38751|(662) 887-4404|http://www.eastwoodbaptistchurch.com
+o201364372789122|Rose Hill Baptist Church|33.1830|-90.2229|baptist|805 Highway 12 # 979|Tchula|MS|39169|(662) 235-5313
+o203082529528045|Bethel A M E Church|33.8840|-90.7282|episcopal|305 N Edwards Ave|Mound Bayou|MS|38762|(662) 741-2864|http://bethelmoundbayou.tripod.com
+o203228874674017|Calvary Baptist Church|33.5114|-90.1290|baptist|4644 Billy Stone Rd|Greenwood|MS|38930|(662) 453-7864
+o203395683653462|Greater St Matthews Church|33.0493|-90.0103||12525 MS-17|Lexington|MS|39095|(769) 487-6295
+o203814473122809|White Star Baptist Church|33.1817|-90.4918|baptist|609 George Lee St|Belzoni|MS|39038|(662) 247-1482|https://white-star-baptist-church.hub.biz/
+o204727782053736|Unity MB Church|33.4286|-90.8820||185 Napanee Rd #9403|Leland|MS|38756|(662) 686-5600|https://www.unitychristianacademy.org
+o206108589734382|Mt Hebron MB Baptist Church|33.3946|-90.8425|baptist|814 Patterson Rd|Leland|MS|38756|(662) 686-4514
+o206427143641470|Mcclain Chapel M.b. Church|33.4981|-90.3268|||Itta Bena|MS
+o206847696389354|Freedom Church|33.6133|-90.0173||630 County Road 73|Carrollton|MS|38917|(662) 458-1615
+o209226215447520|Monument of Grace Church, Inc|33.5056|-90.1459||707 Brentwood Ave|Greenwood|MS|38930|(662) 436-6697|https://www.chamberofcommerce.com/.../3996400-monument-of-grace
+o209291157471736|Promiseland Church|33.0811|-90.3085||1521 J Chambers Rd|Tchula|MS|39169|(662) 235-4229
+o210631283799701|New Saint James Missionary Baptist Church|33.7324|-90.7191|baptist|1206 S Chrisman Ave|Cleveland|MS|38732|(662) 843-0735|https://www.local.com/.../cleveland-ms/new-st-james-mb-baptist-church-14712859
+o210948500724977|Greater Harvest Worship Center|33.4757|-90.2067||US-49E|Greenwood|MS|38930|(662) 455-6747
+o212213739634309|Sweet Home Missionary Baptist Church|33.0869|-90.0550|baptist|11808 Ebenezer Rd|Lexington|MS|39095|(662) 450-4042
+o21309284858025|Goodwill Baptist Church|33.1703|-90.5019|baptist|112 Truman St|Belzoni|MS|39038|(662) 247-1616|https://goodwill-baptist-church-ms.hub.biz/
+o213473102660324|United Rock of Ages MBC|33.5955|-90.7762||703 Issaquena St|Shaw|MS|38773|(662) 754-2039
+o214651303725497|Mcclain Missionary Baptist Church|33.4648|-90.3020|baptist||Itta Bena|MS
+o215058998282846|McKinney Chapel Baptist Church|33.5192|-90.1746|baptist|224 Short St|Greenwood|MS|38930|(662) 453-4639|https://mckinney-chapel-baptist-church.hub.biz
+o215821665563818|Pleasant Green Church|33.5202|-90.5815|||Indianola|MS
+o216366142542128|Greater Solomon Chapel AME|33.7397|-90.7185|methodist|516 Ruby St|Cleveland|MS|38732|(662) 846-0804
+o216581532797556|Countywide Outreach Ministry|33.4500|-90.6594||304 Johnson Ave|Indianola|MS|38751|(662) 887-3909
+o216919878986395|Macedonia MB Church|33.9469|-90.7601|baptist|1007 E Hearn Ave|Shelby|MS|38774|(662) 398-5640
+o218383646237158|New Jerusalem Church of God In Christ|33.1111|-90.2738|pentecostal|3910 Epps Rd|Tchula|MS|39169|(662) 235-0240|http://www.newjerusalemcogic.org
+o219142491819182|Mount Olive M. B. Church|33.8796|-90.7270|baptist|102 E M.L.K. Jr Dr|Mound Bayou|MS|38762|(662) 741-2869|http://www.churchangel.com/church/Mount-Olive-Missionary-Baptist-Church...
+o219258524591089|Shady Grove Missionary Baptist Church|33.3503|-90.5927|baptist|400 Inverness Rd|Inverness|MS|38753|(662) 265-5400|http://www.yellowpages.com/inverness-ms/shady-grove-missionary-baptist-church
+o219414580865619|New Bethel Baptist|33.7327|-90.6957|baptist|1046 White St|Cleveland|MS|38732|(662) 846-1768|http://emmanuelbaptistws.com
+o220130630337686|Sunflower Baptist Church, Sunflower, Miss.|33.5467|-90.5392|baptist|309 Sunflower Ave|Sunflower|MS|38778|(662) 569-3342|http://sbc-ix.faithlifesites.com/
+o220377596613461|Victory Heights Baptist Church|33.7458|-90.6850|baptist|4253 Highway 8|Cleveland|MS|38732|(662) 843-6645
+o221424780864619|Mt Zion Heathman MB Church|33.4542|-90.6470|baptist|273 Heathman Ave|Indianola|MS|38751|(662) 887-2490
+o221835055568545|Christian Lighthouse M.B Church|33.5874|-90.7713||990 Highway 61 N|Shaw|MS|38773||https://instagram.com/christianlighthouse_church
+o22257307675978|First Apostolic Pentecostal Church|33.5070|-90.1461|pentecostal|605 Brentwood Ave|Greenwood|MS|38930|(662) 455-8037|https://fapcgreenwood.weebly.com/
+o224925532990863|Hayward Chapel M.B Church|33.5100|-90.1404||2906 Highway 82 E|Greenwood|MS|38930
+o226181117763110|Paducah Wells Church Of God|33.9482|-90.1705|pentecostal|2818 Tippo Rd|Charleston|MS|38921|(662) 647-5270
+o22814679188309|Passages from the Bible|33.1795|-90.8645||806 Coolidge St|Hollandale|MS|38748|(662) 695-1266|http://thecitycompany.com/passages-from-the-bible.html
+o228969811068670|Phillips Chapel Church|33.7246|-90.7177||1304 S Davis Ave|Cleveland|MS|38732|(662) 846-0167|https://www.dandb.com/businessdirectory/phillipschapelchurch...
+o231455366765696|Living Faith Cathedral|33.5185|-90.1887||700 W Washington St|Greenwood|MS|38930|(662) 453-0031|http://www.livingfaithgms.org/
+o232017101703538|Oak Grove Baptist Church|33.3693|-90.5920|baptist|56 Compress Rd|Inverness|MS|38753|(662) 265-6127|http://www.oakgrovebaptist.com
+o233365168538238|Steadfast Ministries|33.4900|-90.3438|pentecostal|4001 County Road 514|Itta Bena|MS|38941
+o233936131251607|Franklin Power House|33.0332|-90.0012||11135 MS-17|Lexington|MS|39095
+o234846309354267|Pleasant Springs Baptist Church|33.4112|-90.8962|baptist|108 George Holloway Jr Dr|Leland|MS|38756|(662) 686-0075|https://www.chamberofcommerce.com/leland-ms/3904811-pleasant...
+o235382174137851|Mount Calvary Missionary Baptist Church|33.1858|-90.2217|baptist|46 First St|Tchula|MS|39169|(662) 235-4907
+o235636118589442|St Peters Rock Baptist Church|33.9499|-90.7596|baptist|1102 Montgomery St|Shelby|MS|38774|(662) 398-7417
+o235927960753870|New Zion Baptist Church|33.5173|-90.1734|baptist|726 Carrollton Ave|Greenwood|MS|38930|(662) 453-6663|http://newzion-baptistchurch.org
+o237168846560279|Calvary Baptist Church|33.7467|-90.7449|baptist|205 Bishop Rd|Cleveland|MS|38732|(662) 846-6184|http://www.calvarybaptistcleveland.org/
+o237904515256273|West Drew Baptist Church|33.8201|-90.5599|baptist|139 Lombardy Rd|Drew|MS|38737|(662) 745-2409
+o23834574200819|New Mt Ararat MB Church|33.4237|-90.9189|baptist|4611 Old Leland Rd|Leland|MS|38776|(662) 686-7526
+o23891582599260|Gordon Chapel Missionary Baptist Church|33.2396|-90.0930|baptist|8512 Rosebank Mt Olive Rd|Lexington|MS|39095|(662) 834-4560
+o23897794640894|Community Chapel Assembly of God|33.9485|-90.7642|pentecostal|1205 Lauderdale St|Shelby|MS|38774|(662) 398-7944|http://www.ag.org
+o23956511689304|Mallalieu United Methodist Church|33.7305|-90.5481|methodist|601 Delmar Ave|Ruleville|MS|38771|(662) 756-2644|http://umc.org
+o239880587458576|City of Refuge Ministries|33.5197|-90.1772||313 Lamar St|Greenwood|MS|38930|(662) 453-5050|http://letsgotothecity.org/
+o240805967705196|St James Temple of Deliverance COGIC|33.3195|-90.2296|pentecostal|100 Holly Grove-Meeks Rd|Cruger|MS|38924|(662) 455-9300
+o240959109952271|Lighthouse Church of God in Christ|33.6059|-90.5351|pentecostal|35 W Bush Holeman Rd|Doddsville|MS|38778|(662) 569-2265|http://www.churchofgod.cc
+o242058205624646|Spangle Banner MB Church|33.5992|-90.7763||400 White Oak St|Shaw|MS|38773|(662) 754-3209|http://www.spanglebanner.com
+o242269211683870|Moorhead United Methodist Church|33.4461|-90.5057|methodist|603 Olive St|Moorhead|MS|38761|(662) 246-5469
+o242577269053083|St. Mark Missionary Baptist Church|33.9863|-90.1384|baptist|4861 Hwy 32|Charleston|MS|38921|(662) 647-5329
+o243243072374302|Beth El Pentecostal Church|33.1124|-90.0581|pentecostal|301 Spring St|Lexington|MS|39095|(662) 582-5677
+o244405714908132|First Presbyterian Church|33.1804|-90.4877|presbyterian|201 Pecan St|Belzoni|MS|39038|(662) 247-3326|https://www.sermonaudio.com/broadcasters/fpcbelzoni
+o244648892275072|New Providence M.B. Church|33.5425|-90.5351||305 E Quiver St|Sunflower|MS|38778
+o246120190426228|Pleasant Valley MB Church|33.1733|-90.8542||500 Church St|Hollandale|MS|38748
+o248406239202782|Bible Fellowship Cleveland|33.7423|-90.7333|nondenom|201 S 5th Ave|Cleveland|MS|38732|(662) 222-0321|http://www.biblefellowshipcleveland.org/
+o248894602175164|Mt. Pleasant Baptist Church|33.4515|-90.6642|baptist||Indianola|MS||(662) 887-1471
+o249219168623450|Greater New Kingdom Cleveland|33.7290|-90.7187||608 Glassco St|Cleveland|MS|38732|(662) 545-4983
+o249861174159124|New Beginning Restoration Ministry|33.4498|-90.6518||214 Front St Ext suite a|Indianola|MS|38751
+o250955918846376|Pilgrim Rest Church|33.7409|-90.7208|baptist|202 China St|Cleveland|MS|38732|(662) 843-0399|https://pilgrim-rest-church-ms-1.hub.biz
+o252163457289365|New Beginning Baptist Church Shaw|33.5522|-90.8037|baptist|300 Highway 61|Shaw|MS|38773|(662) 719-1540
+o252222600577544|Cleveland First Church of the Nazarene|33.7332|-90.7717|nazarene|700 Yale St|Cleveland|MS|38732|(662) 843-5974|http://www.clevelandfirstnaz.org/
+o25454688028537|Saint Gabriel Mission|33.8793|-90.7331||501 Martin Luther King St|Mound Bayou|MS|38762|(662) 741-2439
+o255310429589252|Endtime Encounter Ministry|33.4588|-90.6260||1265 Highway 82 E|Indianola|MS|38751|(662) 887-3196
+o257497407400601|Lolla Boyd Parish Youth Center|33.5192|-90.1810||309 Main St|Greenwood|MS|38930|(662) 453-4705|http://www.firstpresgwd.org
+o259171465546946|Word Impact Worship Assembly|33.7358|-90.7192||1010 S Chrisman Ave|Cleveland|MS|38732|(662) 402-7310
+o25943074199920|E.C. Pitchford Ministries|33.1154|-90.0417||Global Outreach|Lexington|MS
+o259627986642807|Indianola PCA|33.4557|-90.6510|presbyterian|311 Catchings Ave|Indianola|MS|38751|(662) 887-1975|http://www.Indianolapca.org/
+o259715018666151|Quinn Chapel AME Church|33.1157|-90.0463|methodist|419 Dr Martin L King Jr Dr|Lexington|MS|39095|(662) 834-2109
+o260059576825259|St James Baptist Church|33.4193|-90.6334|baptist|1126 Highway 49 S|Indianola|MS|38751|(662) 887-4965
+o261794371423277|New St John Christian Church|33.5150|-90.1574||2011 Basket St|Greenwood|MS|38930|(662) 453-5683
+o262312721084896|Leflore Baptist Church|33.6937|-90.0534|baptist|1438 Highway 7 S|Holcomb|MS|38940|(662) 453-4101|http://leflorebaptistchurch.weebly.com
+o263232562059026|New Hope Missionary Baptist|33.1841|-90.4904|baptist|605 Cain Ave|Belzoni|MS|39038|(662) 247-4377|http://newhopemissionarybaptist.weebly.com
+o264154781636902|St Paul's Church of God In Christ|33.1023|-90.0534|pentecostal|17214 Highway 17|Lexington|MS|39095|(662) 834-3561|http://www.stpaulthemotherchurch.org/
+o265371394702339|Church Of Christ Of Ruleville|33.7289|-90.5477|churchofchrist|426 Delmar Ave|Ruleville|MS|38771|(662) 756-2573|http://www.church-of-christ.org
+o266011928164340|Lampton Street Church of Christ|33.8759|-90.7277|churchofchrist|202 S Edwards Ave|Mound Bayou|MS|38762|(662) 741-2985|https://www.bizapedia.com/ms/lampton-street-church-of-christ-inc.html
+o266537289215473|New Jerusalem Baptist Church|33.7549|-90.7238|baptist|619 Ferguson Ave|Cleveland|MS|38732|(662) 843-0121
+o267054963712882|Asia Baptist Church|33.1168|-90.0572|baptist|224 Church St|Lexington|MS|39095|(662) 834-4032
+o267109490626620|Baptist Town aka Butta Town|33.5191|-90.1730|baptist|305 Young St|Greenwood|MS|38930
+o267277207420217|Mount Olive M.B. Church|33.7460|-90.7125|baptist|202 N Jones Ave|Cleveland|MS|38732|(662) 843-0575
+o267399463198580|Steel Chapel Church|33.2590|-90.0290||28880 Highway 17|Lexington|MS|39095|(662) 834-4497
+o268891302572699|Merigold Methodist Church|33.8369|-90.7277|methodist|206 S Church St|Merigold|MS|38759|(662) 748-2416|https://www.facebook.com/mswtngmc
+o271140229681318|Indianola Christian Church|33.4452|-90.6492||704 Roosevelt St|Indianola|MS|38751||https://www.indianolachurch.org
+o272360847708378|Mount Zion MB Church|33.5588|-90.8132|baptist|3149 Highway 450|Shaw|MS|38773
+o272414488525218|Mt Moriah MB Church|33.4355|-90.6470|baptist|1303 4th Ave|Indianola|MS|38751|(662) 887-3644|https://mt-moriah-mb-church.hub.biz/
+o272618479204256|New Life St. Paul COGIC|33.1706|-90.4990|pentecostal|15275 US Highway 49|Belzoni|MS|39038|(662) 247-1443|http://www.nlspcogic.org
+o274014969183655|Covenant Presbyterian Church|33.7486|-90.7463|presbyterian|110 Bishop Rd|Cleveland|MS|38732|(662) 843-9598|http://www.covenantcleveland.com/
+o275086550795596|Pleasant Valley First Baptist Church|33.3492|-90.5921|baptist|909 Oak St|Inverness|MS|38753|(662) 265-5227|http://garbc.org
+o27621541070306|Calvary Chapel at Parchman, The Great Commission Baptists-SBC|33.9204|-90.5647|baptist|36 Ward Ct|Drew|MS|38737|(662) 647-7021
+o276319192014474|Christian Fellowship Church Of God In Christ|33.4471|-90.6507|pentecostal|330 Church Ave|Indianola|MS|38751|(662) 445-2134
+o276367250376301|Mount Arria Missionary Baptist Church|33.5566|-90.6586|baptist|93 Charlie Ellis Rd|Indianola|MS|38751|(662) 887-4444
+o276845456125889|New Beginnings M.B. Church|33.5997|-90.7650|baptist|300 US-61|Shaw|MS|38773|(662) 719-1540
+o276981793830453|First Presbyterian Church|33.1167|-90.0534|presbyterian|103 Church St|Lexington|MS|39095|(662) 834-2702|http://www.pcanet.org
+o278004928056511|New Green Grove Church of Faith|33.5215|-90.1380||4053 Browning Rd Ext|Greenwood|MS|38930|(662) 453-0403
+o279970070193579|New Pillow Chapel M. B. Church|33.5030|-90.1546||31 Meadowbrook Rd|Greenwood|MS|38930
+o281171099824696|St Mary's Episcopal Church|33.1171|-90.0536|episcopal|400 Tchula St|Lexington|MS|39095|(662) 834-2973|http://www.episcopalri.org
+o281297396423267|Friendship M B Church|33.4306|-90.6592||2110 Kinlock Rd|Indianola|MS|38751|(662) 887-2099|http://www.yellowpages.com/indianola-ms/mip/friendship-missionary-baptist...
+o28954043256688|Greenwood Bible Fellowship Church|33.5084|-90.1992|nondenom|Frontage Rd|Greenwood|MS|38930|(662) 455-8292
+o29033290245255|First Baptist Church Sumner|33.9708|-90.3670|baptist|400 Cassidy St|Sumner|MS|38957|(662) 375-8817|http://fbcsumner.sermon.net/
+o31738756035579|Little Zion Missionary Baptist Church|33.5731|-90.2097|baptist|58458 County Road 518|Greenwood|MS|38930
+o32459825131620|The Salvation Army - Greenwood - Command|33.5139|-90.1531|salvation|214 MS-7|Greenwood|MS|38930|(662) 455-9679|http://salvationarmyalm.org/greenwood
+o33736304739198|Baptist Student Union|33.7435|-90.7327|baptist|903 S Court St|Cleveland|MS|38732|(662) 843-2507|http://bsudsu.org
+o33932008397131|Eastside Baptist Church|33.1818|-90.4776|baptist|808 Virginia St|Belzoni|MS|39038|(662) 247-3844
+o34001663956846|Skene Baptist Church|33.7041|-90.7935|baptist|2174 MS-446|Boyle|MS|38730|(662) 843-4613|https://skene-baptist-church.hub.biz
+o36690839248875|Providence M.B. Church|33.5090|-90.1300||3400 Highway 82 E|Greenwood|MS|38930|(662) 453-3002|https://www.providencembchurch.com/
+o38326530009606|First United Baptist Church|33.4378|-90.6450|baptist|718 Coolidge St|Indianola|MS|38751|(662) 887-5699|https://www.fubc.org
+o40101337818951|Salvation Army Corps Greenwood|33.5192|-90.1676|salvation|209 Stone Ave|Greenwood|MS|38930|(662) 455-6090|http://www.salvationarmyusa.org
+o41366992675357|Jerusalem Temple Church Of God In Christ, Inc.|33.4044|-90.8999|pentecostal||Leland|MS||(662) 771-1765
+o42812068467127|Pilgrim Rest Missionary Baptist Church|33.6027|-90.8498|baptist|2297 MS-448|Shaw|MS|38773|(662) 754-4040
+o42818450963295|Evans United Methodist Church|33.1879|-90.4864|methodist|812 Central Ave|Belzoni|MS|39038|(662) 247-1904|http://www.umc.org
+o42897706267705|Grace Point Church|33.5189|-90.1799||401 George St|Greenwood|MS|38930||http://gracepointgreenwood.org/
+o43392355083537|Valley Hill Baptist Church|33.5096|-90.0815|baptist|10137 US-82|Greenwood|MS|38930|(662) 455-2261
+o4548397453323|St Paul Baptist Church|33.7415|-90.7193|baptist|401 Church Ave|Cleveland|MS|38732|(662) 843-4958|https://www.dandb.com/businessdirectory/stpaulmissionarychurch...
+o46330348499369|Locust Grove Baptist Church|33.5107|-90.1167|baptist|3951 Highway 82 E|Greenwood|MS|38930|(662) 453-0425
+o47538024854314|House of Prayer For All People Church Intl|33.7456|-90.6816||4296 MS-8|Cleveland|MS|38732|(662) 846-4111|http://houseofprayerfap.weebly.com/contact.html
+o50671692259560|Holiness Pentecostal Church of Christ|33.1800|-90.2206|churchofchrist|15213 Martin Luther King Dr|Tchula|MS|39169|(662) 235-5944|http://www.nonprofitfacts.com/MS/Holiness-Penecostal-Church-Of-Christ.html
+o50870974014993|Christ Baptist Church|33.5211|-90.1970|baptist|1008 W Claiborne Ave|Greenwood|MS|38930|(662) 455-6181|https://christ-baptist-church-ms.hub.biz/
+o52225654289594|Mt Sinai Missionary Baptist|33.1001|-90.0627|baptist|Highway 17 S|Lexington|MS|39095|(662) 834-4541
+o52294941625576|New Mt Zion|33.7364|-90.5436||801 Stansel Dr|Ruleville|MS|38771|(662) 756-0085
+o52987223758256|Jesus Is The Way SDA Church|33.4443|-90.6509|adventist|600 Church Ave|Indianola|MS|38751|(662) 887-1962|http://jesusistheway22.adventistchurchconnect.org
+o53980180084328|Christ Temple Apostolic Faith Church of Itta Bena|33.4969|-90.3201|pentecostal|211 Schley St|Itta Bena|MS|38941|(662) 392-1105
+o54486605896597|Moorhead Baptist Church|33.4543|-90.5131|baptist|801 Birch Street Ext|Moorhead|MS|38761|(662) 246-5424|http://www.moorheadbaptistchurch.com
+o59125914008036|Full Gospel Apostolic Church|33.4512|-90.6734|pentecostal|802 Westside Ave|Indianola|MS|38751|(662) 887-5651
+o59585203496167|Pilgrim Rest Missionary Baptist Church|33.5144|-90.1844|baptist|705 Henderson St|Greenwood|MS|38930|(662) 453-0750
+o5969026868560|Hill View Baptist Church|33.5203|-90.1807|baptist|23919 Highway 430 S|Greenwood|MS|38930|(662) 453-6218|https://hvbc.church/
+o61745963249655|Church of Jesus|33.7108|-90.7979||1445 Shaw-Skene Rd A|Boyle|MS|38730|(662) 846-0950
+o62398735391006|Apostolic Faith Church|33.7421|-90.7214|pentecostal|304 Pearl Ave|Cleveland|MS|38732|(662) 843-6380|http://www.apostolicfaith.org
+o63825147257436|Bishop John I. Taylor-New Hope Church|33.7316|-90.5415||606 Bishop Smith Carter Ave|Ruleville|MS|38771|(662) 588-0612|http://Twitter.com/
+o65383704583884|Newer New Hope Missionary Baptist Church|33.8371|-90.7273|baptist||Merigold|MS
+o70588582478816|Delta Revival Center|33.4702|-90.6415||704 N Sunflower Ave Ext|Indianola|MS|38751|(662) 303-8810|http://www.deltarevivalcenter.com/
+o7087701680537|Emmanuel Baptist Church|33.3944|-90.9920|baptist|3600 Glendale Rd|Greenville|MS|38703|(662) 335-3296|http://ebcgreenville.com/
+o73144441847456|Spangle Banner MB Church|33.7369|-90.7259||510 S Leflore Ave|Cleveland|MS|38732|(662) 719-4875
+o7368903940999|Church of Christ|33.5035|-90.1930|churchofchrist|907 Sycamore Ave|Greenwood|MS|38930|(662) 455-9516|http://www.sycamorestreetcoc.org/
+o74397950661142|Pleasant Green Missionary Baptist Church Mound Bayou|33.8802|-90.7688|baptist|460 W Mound Bayou Rd|Mound Bayou|MS|38762
+o75116725801775|St Paul MB Church of Cameta, MS|33.0007|-90.9148||4100 Cameta Rd|Rolling Fork|MS|39159||http://www.stpmbc.org/
+o76145513197598|Minter City United Methodist Church|33.7488|-90.2995|methodist|2072 Co Rd 26 #600|Minter City|MS|38944
+o76183884753811|Pleasant Green Missionary Baptist|33.4493|-90.4985|baptist|806 E Southern Ave|Moorhead|MS|38761|(662) 246-5163
+o76466710947818|Little Mount Zion Missionary Baptist Church|33.0939|-90.4939|baptist|119 Front St|Silver City|MS|39166|(662) 247-3030
+o76755168672036|Goodhope MB Church|33.1109|-90.2906||548 Head Start Rd|Tchula|MS|39169|(662) 235-5552|https://www.chamberofcommerce.com/tchula-ms/3897599-good-hope-mb...
+o78961031654640|Westminster Presbyterian Church|33.5366|-90.1785|presbyterian|804 E Park Ave|Greenwood|MS|38930|(662) 453-7608|http://www.wpcgreenwood.org/
+o79040908510750|Mt. Pilgrim MB Church Cleveland, MS|33.7220|-90.7243|baptist|104 Mullins Rd|Cleveland|MS|38732|(662) 843-9553|https://pilgrimalive.org
+o79093667898478|Church of the Advent|33.9699|-90.3696|||Sumner|MS||(662) 375-8848|http://www.episcopalchurch.org/parish/episcopal-church-advent-sumner-ms
+o79414453621301|Crosstown Fellowship Church|33.7441|-90.7172||222 North St|Cleveland|MS|38732
+o79531243866196|Pleasant Green M.B. Church|33.1776|-90.8622||509 Martin Luther King Dr|Hollandale|MS|38748
+o82183608439570|Word of Faith MB Church|33.5164|-90.1556||203 3rd Ave N|Greenwood|MS|38930|(662) 455-5759
+o83476573278444|Crossway Ministries|33.5264|-90.3095||51600 US-82|Itta Bena|MS|38941||http://www.crosswayministries.org/
+o85265382870907|Union Grove Missionary Baptist|33.4679|-90.6407|baptist|261 French Rd|Indianola|MS|38751|(662) 887-2127|http://www.thegrovewr.org/
+o85984438217500|Cleveland Church of God Men’s Fellowship|33.7464|-90.6962|pentecostal|4101 Highway 8|Cleveland|MS|38732|(662) 719-2209|http://www.churchofgod.org/
+o86624605355906|St. Thomas Episcopal Church|33.1761|-90.4863|episcopal|210 Castleman St|Belzoni|MS|39038||http://www.episcopalchurch.org/parish/st-thomas-episcopal-church-belzoni-ms
+o88722041495016|The Body of Christ Fellowship Church|33.5303|-90.1980|||Greenwood|MS||(662) 453-4095
+o89787723376481|Weeping Mary MB Church|33.2659|-90.5928||115 First St|Isola|MS|38754|(662) 962-2257|https://www.chamberofcommerce.com/.../4029955-weeping-mary-mb-church
+o95114280463536|Good Samaritan Ecumenical Church|33.1803|-90.2192|||Tchula|MS
+o96686935748873|New Mt. Hebron MB Church|33.1339|-90.4605|baptist|1962 Twelve Mile Bayou Rd|Yazoo City|MS|39194
+o99360171365796|Greenwood Shiloh Seventh-Day Adventist Church|33.5112|-90.1716|adventist|625 Ave H|Greenwood|MS|38930|(662) 453-7979|http://www.ShilohGreenwood.com/
+r21385903|Yale Street Baptist Church|33.7326|-90.7340|baptist|1215 Yale Street|Cleveland|MS|38732|(662) 843-4490|http://yale.edu
+w1017426798|Saint James Catholic Church|33.4033|-90.8956|catholic|312 East 3rd Street|Leland|MS|38756|(662) 686-7352|http://stjamescatholicchurch.org
+w1017492897|All Saints Catholic Church|33.1787|-90.4872|catholic|200 Bowles St|Belzoni|MS|39038|(662) 247-1408|http://allsaintscatholicchurch.placeweb.site
 w1018169806|Immaculate Conception Catholic Church|33.4692|-90.6420|catholic|702 North Sunflower Avenue|Indianola|MS|38751|(662) 887-4659
 w1018170388|Saint Thomas Catholic Church|33.1137|-90.0548|catholic|200 Boulevard Street|Lexington|MS|39095|(662) 453-0623
-w1020158231|Saint Francis of Assisi Catholic Church|33.6000|-90.7706|catholic|301 Dean Boulevard|Shaw|MS|38773|(662) 754-5561
+w1020158231|Saint Francis of Assisi Catholic Church|33.6000|-90.7706|catholic|301 Dean Boulevard|Shaw|MS|38773|(662) 754-5561|http://stfrancisassisicatholicchurch.placeweb.site
 w1074812966|Saint Peters Church|33.5014|-90.9949|||Greenville|MS
-w1077019031|Ruleville Baptist Church|33.7298|-90.5490|baptist|North Ruby Avenue|Ruleville|MS
+w1077019031|Ruleville Baptist Church|33.7298|-90.5490|baptist|North Ruby Avenue|Ruleville|MS|38771|(662) 756-0490|http://rulevillebaptistchurch.placeweb.site
 w1080142547|Chapel Bell|33.3529|-90.2266|||Cruger|MS
 w1080142591|Pine Bluff Church|33.3517|-90.1565|||Greenwood|MS
 w1080142594|Valley View Church|33.3233|-90.1473|||Cruger|MS
 w1084088112|Shiloh Church|33.0922|-90.5025|||Silver City|MS
 w1084089034|Calvary Church|33.1674|-90.4650|||Belzoni|MS
 w1084089092|Holly Grove Church|33.1813|-90.4275|||Belzoni|MS
-w1084089230|Greengrove Baptist Church|33.1842|-90.4886|baptist||Belzoni|MS
+w1084089230|Greengrove Baptist Church|33.1842|-90.4886|baptist|603 Church St|Belzoni|MS|39038|(662) 247-1218|https://green-grove-baptist-church-ms-1.hub.biz/
 w1090655872|Hitt Chapel|33.8971|-90.4164|||Webb|MS
-w1090912580|Mount Pleasant Church|33.7632|-90.9678|||Beulah|MS
+w1090912580|Mount Pleasant Church|33.7632|-90.9678||267 Mound City Rd|Beulah|MS|38726
 w1091651056|Shady Grove Church|33.4093|-90.0137|||Greenwood|MS
-w1109154787|Bell Grove Missionary Baptist Church|33.4345|-90.6409|baptist|1301 B B King Road|Indianola|MS|38751
-w1110392123|Indianola Church of Christ|33.4577|-90.6557|churchofchrist|504 Grand Avenue|Indianola|MS|38751
-w1110552569|Christ United Methodist Church|33.4604|-90.6459|methodist|221 Elaine Street|Indianola|MS|38751
-w1110595618|Indianola First Methodist Church|33.4510|-90.6490|methodist|205 2nd Street|Indianola|MS|38751|||Su 09:00,11:00
+w1109154787|Bell Grove Missionary Baptist Church|33.4345|-90.6409|baptist|1301 B B King Road|Indianola|MS|38751|(662) 887-2206|https://www.dandb.com/businessdirectory/bellgrovebaptistchurch...
+w1110392123|Indianola Church of Christ|33.4577|-90.6557|churchofchrist|504 Grand Avenue|Indianola|MS|38751|(662) 303-7530|http://www.church-of-christ.org
+w1110552569|Christ United Methodist Church|33.4604|-90.6459|methodist|221 Elaine Street|Indianola|MS|38751|(662) 887-2067|http://www.umc.org
+w1110595618|Indianola First Methodist Church|33.4510|-90.6490|methodist|205 2nd Street|Indianola|MS|38751|(662) 887-4446|https://indianolafirst.church/serve|Su 09:00,11:00
 w1111551554|First Baptist Church Youth Building|33.4530|-90.6501|baptist||Indianola|MS
-w1111551556|First Baptist Church|33.4534|-90.6503|baptist|202 Catchings Avenue|Indianola|MS|38751
-w1111590115|Mount Beulah Baptist Church|33.4472|-90.6508|baptist||Indianola|MS
-w1139611570|First Baptist Church|33.8820|-90.7293|baptist|301 West Main Avenue North|Mound Bayou|MS|38762
-w1154360515|Saint Luke Church of God in Christ|33.4544|-90.5031|pentecostal||Moorhead|MS
-w1159892198|Glendale Church|33.3981|-90.9636|||Greenville|MS
+w1111551556|First Baptist Church|33.4534|-90.6503|baptist|202 Catchings Avenue|Indianola|MS|38751|(662) 887-2241|https://linktr.ee/fbcindianola
+w1111590115|Mount Beulah Baptist Church|33.4472|-90.6508|baptist|310 Church Ave|Indianola|MS|38751|(662) 887-3554|https://mount-beulah-baptist-church-ms.hub.biz/
+w1139611570|First Baptist Church|33.8820|-90.7293|baptist|301 West Main Avenue North|Mound Bayou|MS|38762|(662) 741-2469|http://garbc.org
+w1154360515|Saint Luke Church of God in Christ|33.4544|-90.5031|pentecostal|307 E Sunflower St|Moorhead|MS|38761|(662) 246-8655|http://www.stlukecogic.org/
+w1159892198|Glendale Church|33.3981|-90.9636|baptist|284 St Christopher Rd|Greenville|MS|38756|(662) 332-7525
 w1184564892|Sweet Canyon Church|33.3359|-90.2794|||Cruger|MS
 w1184565046|Mount Zion Church|33.3924|-90.3099|||Morgan City|MS
-w1184565074|Payne Chapel Church|33.4410|-90.3037|||Greenwood|MS
+w1184565074|Payne Chapel Church|33.4410|-90.3037||32830 Co Rd 167|Greenwood|MS|38941|(662) 254-9650
 w1184565962|Salem Church|33.5586|-90.2372|||Greenwood|MS
 w1258749817|Riverside Baptist Church|33.6530|-90.2097|baptist||Greenwood|MS
-w1268486979|Church of Christ|33.7534|-90.7439|churchofchrist|212 Ronaldman Road|Cleveland|MS|38732|(662) 843-5073
+w1268486979|Church of Christ|33.7534|-90.7439|churchofchrist|212 Ronaldman Road|Cleveland|MS|38732|(662) 843-5073|http://www.clevelandcofc.org/
 w1268491354|Renovate Church|33.7512|-90.7134|baptist|522 Third Street|Cleveland|MS|38732||https://renovatecleveland.org|Su 10:30
-w1268822379|Calvary Episcopal Church|33.7436|-90.7271|episcopal||Cleveland|MS
-w1269091075|Vernon Memorial Apostolic Church|33.7423|-90.7147|pentecostal||Cleveland|MS
+w1268822379|Calvary Episcopal Church|33.7436|-90.7271|episcopal|107 S Victoria Ave|Cleveland|MS|38732|(662) 843-5964|http://www.calvaryclevelandms.org/
+w1269091075|Vernon Memorial Apostolic Church|33.7423|-90.7147|pentecostal|120 S Andrews Ave|Cleveland|MS|38732|(662) 843-4103|http://www.vernonapostolicministries.org/
 w1269091076|Rock of Faith Church|33.7414|-90.7148|||Cleveland|MS
-w1274289570|Leland United Methodist Church|33.4044|-90.8980|methodist||Leland|MS
+w1274289570|Leland United Methodist Church|33.4044|-90.8980|methodist|202 N Broad St|Leland|MS|38756|(662) 686-2366|http://lelandmc.org/
 w1280824182|New Zion Community Baptist Church|33.8016|-90.5297|baptist||Drew|MS
-w1281405106|New Jerusalem - Church Of God In Christ|33.8105|-90.5274|pentecostal||Drew|MS
-w1281405112|Holly Grove Baptist Church|33.8103|-90.5264|baptist||Drew|MS
-w1281418036|Christian Union Church|33.8155|-90.5272|||Drew|MS
-w1281452344|Drew Methodist Church|33.8100|-90.5298|methodist||Drew|MS
-w1281452351|Drew Baptist Church|33.8091|-90.5300|baptist||Drew|MS
-w1282831377|Holmes Chapel Full Gospel Baptist Church|33.7819|-90.5347|pentecostal||Drew|MS
+w1281405106|New Jerusalem - Church Of God In Christ|33.8105|-90.5274|pentecostal|121 Wilson Ave|Drew|MS|38737|(662) 745-6594
+w1281405112|Holly Grove Baptist Church|33.8103|-90.5264|baptist|165 Central Ave|Drew|MS|38737|(662) 745-2937|http://www.hollygrovedrew.com/
+w1281418036|Christian Union Church|33.8155|-90.5272||293 N Main St|Drew|MS|38737|(662) 745-0400|http://hope4indianola.com/
+w1281452344|Drew Methodist Church|33.8100|-90.5298|methodist|105 W Shaw Ave|Drew|MS|38737|(662) 745-8397|http://www.portjervisny.com/
+w1281452351|Drew Baptist Church|33.8091|-90.5300|baptist|139 S Church St|Drew|MS|38737|(662) 745-8744
+w1282831377|Holmes Chapel Full Gospel Baptist Church|33.7819|-90.5347|pentecostal|3973 Highway 49|Drew|MS|38737|(662) 745-9966
 w1282849771|Pilgrim Rest Church|33.7677|-90.5389|||Drew|MS
 w1283188348|New Jerusalem Church|33.8779|-90.5748|||Drew|MS
 w1329408050|Thornton Church|33.0870|-90.3294|methodist||Eden|MS
-w1335808009|First United Methodist Church|33.5194|-90.1844|methodist||Greenwood|MS
+w1335808009|First United Methodist Church|33.5194|-90.1844|methodist|310 W Washington St|Greenwood|MS|38930|(662) 453-2822|http://www.fumcgwdms.com/
 w1360186678|Hollandale Church of Christ|33.1814|-90.8697|churchofchrist||Hollandale|MS
-w1372274741|Strangers Home Baptist Church|33.5115|-90.1776|baptist||Greenwood|MS
+w1372274741|Strangers Home Baptist Church|33.5115|-90.1776|baptist|314 W Taft St|Greenwood|MS|38930|(662) 453-7610
 w1459341495|Hollandale Baptist Church|33.1699|-90.8540|baptist||Hollandale|MS
-w1459341497|New Hope Baptist Church|33.1661|-90.8568|baptist||Hollandale|MS
-w1459345403|First Baptist Church|33.1786|-90.8631|baptist||Hollandale|MS
+w1459341497|New Hope Baptist Church|33.1661|-90.8568|baptist|212 West Ave S|Hollandale|MS|38748|(662) 827-5293|https://new-hope-baptist-church-ms-1.hub.biz/
+w1459345403|First Baptist Church|33.1786|-90.8631|baptist|710 Hoover St|Hollandale|MS|38748|(662) 827-2758|http://garbc.org
 w1459345409|New Foundation Baptist Church|33.1792|-90.8594|baptist||Hollandale|MS
-w1459345412|Hollandale United Methodist Church|33.1693|-90.8532|methodist||Hollandale|MS
-w1459347751|Rose Hill M.B. Church|33.1801|-90.8568|baptist||Hollandale|MS|||||w
-w1473410084|Saint Peters Baptist Church|33.4084|-90.8962|baptist||Leland|MS
-w1476358303|First Baptist Church|33.5189|-90.1868|baptist||Greenwood|MS
-w1476358305|Immaculate Heart of Mary Catholic Church|33.5183|-90.1867|catholic|511 West Washington Street|Greenwood|MS|38930|(662) 453-3980
-w1476359131|Episcopal Church of the Nativity|33.5182|-90.1822|episcopal||Greenwood|MS
-w1476359134|First Presbyterian Church|33.5195|-90.1815|presbyterian||Greenwood|MS
-w1476359438|Wesley United Methodist Church|33.5141|-90.1809|methodist||Greenwood|MS
-w1476359439|Turner Chapel African Methodist Episcopal Church|33.5152|-90.1783|methodist||Greenwood|MS
-w1476359440|Jennings Temple Christian Methodist Episcopal Church|33.5146|-90.1735|methodist||Greenwood|MS
-w1476359441|Union Grove Baptist Church|33.5128|-90.1682|baptist||Greenwood|MS
+w1459345412|Hollandale United Methodist Church|33.1693|-90.8532|methodist|110 E Washington St|Hollandale|MS|38748|(662) 827-2918|http://umc.org/
+w1459347751|Rose Hill M.B. Church|33.1801|-90.8568|baptist|107 Mercer Ave|Hollandale|MS|38748|(662) 827-2220|||w
+w1473410084|Saint Peters Baptist Church|33.4084|-90.8962|baptist|807 N Broad St|Leland|MS|38756|(662) 771-5060
+w1476358303|First Baptist Church|33.5189|-90.1868|baptist|500 W Washington St|Greenwood|MS|38930|(662) 453-3075|http://fbcgreenwood.org/
+w1476358305|Immaculate Heart of Mary Catholic Church|33.5183|-90.1867|catholic|511 West Washington Street|Greenwood|MS|38930|(662) 453-3980|https://www.immaculateheartofmarycatholicchurch.com/
+w1476359131|Episcopal Church of the Nativity|33.5182|-90.1822|episcopal|400 Howard St|Greenwood|MS|38930|(662) 453-7786|https://nativitygreenwood.squarespace.com/
+w1476359134|First Presbyterian Church|33.5195|-90.1815|presbyterian|300 Main St|Greenwood|MS|38930|(662) 453-4680|https://firstgreenwood.net/
+w1476359438|Wesley United Methodist Church|33.5141|-90.1809|methodist|800 Howard St|Greenwood|MS|38930|(662) 453-3477|http://umc.org/
+w1476359439|Turner Chapel African Methodist Episcopal Church|33.5152|-90.1783|methodist|717 Walthall St|Greenwood|MS|38930|(662) 455-4745|http://turnerchapelamegreenwoodms.org/
+w1476359440|Jennings Temple Christian Methodist Episcopal Church|33.5146|-90.1735|methodist|314 Ave G|Greenwood|MS|38930|(662) 374-5111
+w1476359441|Union Grove Baptist Church|33.5128|-90.1682|baptist|615 STT Charles St|Greenwood|MS|38930|(662) 453-8891|http://www.uniongrovebaptist.com
 w1476359442|New Foundation Missionary Baptist Church|33.5120|-90.1689|baptist||Greenwood|MS
 w1513867550|New Hope Church|33.4022|-90.0330|||Greenwood|MS
-w1560004239|Ebenezer Baptist Church|33.4085|-90.8937|baptist||Leland|MS
-w1560004244|Pilgrim Home Baptist Church|33.4097|-90.8911|baptist||Leland|MS
-w1560004247|Leland Presbyterian Church|33.4020|-90.9008|presbyterian||Leland|MS
+w1560004239|Ebenezer Baptist Church|33.4085|-90.8937|baptist|203 Martin Luther King Jr Dr|Leland|MS|38756|(662) 686-4744|http://ebenezerbaptistchurch.net
+w1560004244|Pilgrim Home Baptist Church|33.4097|-90.8911|baptist|301 James Trimm Dr|Leland|MS|38756|(662) 686-2219|https://pilgrim-home-baptist-church-ms.hub.biz/
+w1560004247|Leland Presbyterian Church|33.4020|-90.9008|presbyterian|201 Willeroy St|Leland|MS|38756|(662) 686-7644
 w1560009362|Saint James African Methodist Episcopal Church|33.4002|-90.9021|methodist||Leland|MS
-w1560009364|First Baptist Church|33.4024|-90.8997|baptist||Leland|MS
-w1560009366|Beulah Grove Baptist Church|33.4083|-90.8916|baptist||Leland|MS
-w1578842209|Old Bethel Church|33.9061|-90.2611|||Webb|MS
+w1560009364|First Baptist Church|33.4024|-90.8997|baptist|103 S Broad St|Leland|MS|38756|(662) 686-7357|https://fbcleland.churchtrac.com/
+w1560009366|Beulah Grove Baptist Church|33.4083|-90.8916|baptist|404 James Trimm Dr|Leland|MS|38756|(662) 686-9632|http://beulahgroveleland.com/
+w1578842209|Old Bethel Church|33.9061|-90.2611|baptist|753 Sharkey Rd|Webb|MS|38921|(662) 375-8973
 w1578842238|Saint Luke Church|33.9121|-90.1857|||Glendora|MS
-w1579748960|Gracen Chapel|33.8304|-90.2923|||Glendora|MS|38928
-w1596042642|Strangers Home Church|33.2617|-90.5939|||Isola|MS
-w1596149012|St Luke Church of God In Christ|33.2583|-90.5934|pentecostal|310 West Edna Avenue|Isola|MS|38754
-w1596155971|First Baptist Church Parsonage|33.2635|-90.5946|baptist|202 North Collins Avenue|Isola|MS|38754
-w234453799|North Park Church|33.5299|-90.2075|||Greenwood|MS
-w235322055|Immanuel Baptist Church|33.5306|-90.1989|baptist||Greenwood|MS
-w260869722|First Church of the Nazarene|33.7335|-90.7299|nazarene||Cleveland|MS
+w1579748960|Gracen Chapel|33.8304|-90.2923||16 Gibson Ave|Glendora|MS|38928
+w1596042642|Strangers Home Church|33.2617|-90.5939||405 Julia St|Isola|MS|38754|(662) 962-2160
+w1596149012|St Luke Church of God In Christ|33.2583|-90.5934|pentecostal|310 West Edna Avenue|Isola|MS|38754|(662) 962-2905
+w1596155971|First Baptist Church Parsonage|33.2635|-90.5946|baptist|202 North Collins Avenue|Isola|MS|38754|(662) 962-6522|http://www.fbcia.org
+w234453799|North Park Church|33.5299|-90.2075||705 Yalobusha St|Greenwood|MS|38930|(662) 453-4111|http://northparkchurch.com
+w235322055|Immanuel Baptist Church|33.5306|-90.1989|baptist|916 Medallion Dr|Greenwood|MS|38930|(662) 453-8242|https://www.ibcgreenwood.org/
+w260869722|First Church of the Nazarene|33.7335|-90.7299|nazarene|700 Yale St|Cleveland|MS|38732|(662) 843-5974|http://www.engagemagazine.com
 w261584242|First United Methodist Church|33.7445|-90.7260|methodist|318 South Court Street|Cleveland|MS|38732|(662) 843-3414|http://www.fumc-cleveland.org/
 w293788666|North Greenwood Baptist Church "The RocK"|33.5295|-90.1894|baptist||Greenwood|MS
 w297363106|New Miracle Deliverance Church|33.5177|-90.1637|pentecostal||Greenwood|MS
 w297371387|Pillow Chapel|33.5325|-90.2404|||Greenwood|MS
 w297569376|Cross Way Ministries|33.5264|-90.3095|||Itta Bena|MS
-w302664733|West President Church of Christ|33.5234|-90.1972|churchofchrist|1002 West President Avenue|Greenwood|MS
-w304534475|United Baptist Church|33.7336|-90.7095|baptist||Cleveland|MS
-w306023837|Travelers Rest MB Church|33.4656|-90.2041|||Greenwood|MS
-w306588290|Lincoln Garden Church|33.7328|-90.7052||1002 White Street|Cleveland|MS|38732
+w302664733|West President Church of Christ|33.5234|-90.1972|churchofchrist|1002 West President Avenue|Greenwood|MS|38930|(662) 453-4555|https://www.churchofchristgwdms.com/
+w304534475|United Baptist Church|33.7336|-90.7095|baptist|1101 S Doctor M.L.K. Jr Dr|Cleveland|MS|38732|(662) 843-3120|https://united-baptist-church-ms.hub.biz/
+w306023837|Travelers Rest MB Church|33.4656|-90.2041|baptist|301 Rising Sun Cir|Greenwood|MS|38930|(662) 455-1487|https://travelers-rest-church.hub.biz/
+w306588290|Lincoln Garden Church|33.7328|-90.7052|churchofchrist|1002 White Street|Cleveland|MS|38732|(662) 846-0272|http://www.church-of-christ.org
 w306588293|White Star Church|33.7327|-90.7046||946 White Street|Cleveland|MS|38732
 w306908583|Greatest MT Pleasant MB Church|33.4616|-90.2040|||Greenwood|MS
-w470112988|Our Lady of Victories Catholic Church|33.7449|-90.7441|catholic||Cleveland|MS||(662) 846-6273|https://www.olvcleveland.com/
+w470112988|Our Lady of Victories Catholic Church|33.7449|-90.7441|catholic|215 Bishop Rd|Cleveland|MS|38732|(662) 846-6273|https://www.olvcleveland.com/
 w488945280|Mount Zion Church|33.5990|-90.3256|||Schlater|MS
-w489143343|St. Luke United Methodist Church|33.7374|-90.7412|methodist|1227 Deering Street|Cleveland|MS|38732
-w490166031|Immanuel Baptist Church|33.7413|-90.7393|baptist|1300 Lamar Street|Cleveland|MS|38732
-w494769457|First Assembly of God|33.7325|-90.7403|pentecostal|1321 Yale Street|Cleveland|MS|38732
-w514576224|New Life Church|33.7814|-90.7178||3817 Highway 61|Cleveland|MS|38732
-w514587161|First Baptist Church of Boyle|33.7054|-90.7280|baptist||Boyle|MS
-w706090118|First Baptist Church|33.7449|-90.7257|baptist||Cleveland|MS
+w489143343|St. Luke United Methodist Church|33.7374|-90.7412|methodist|1227 Deering Street|Cleveland|MS|38732|(662) 843-2306|http://www.stlukecleveland.com/
+w490166031|Immanuel Baptist Church|33.7413|-90.7393|baptist|1300 Lamar Street|Cleveland|MS|38732|(662) 843-3507|http://www.ibcmarshall.com/
+w494769457|First Assembly of God|33.7325|-90.7403|pentecostal|1321 Yale Street|Cleveland|MS|38732|(662) 843-2169|http://1agclevelandms.church/
+w514576224|New Life Church|33.7814|-90.7178||3817 Highway 61|Cleveland|MS|38732|(662) 846-1119|http://newlifechurchinc.com/
+w514587161|First Baptist Church of Boyle|33.7054|-90.7280|baptist|208 N Brooks Ave|Boyle|MS|38730|(662) 843-4405|http://www.firstboyle.org
+w706090118|First Baptist Church|33.7449|-90.7257|baptist|101 N Bolivar Ave|Cleveland|MS|38732|(662) 843-2701|http://www.underthesteeple.com/
 w828278645|First Presbyterian Church|33.4558|-90.6510|presbyterian|311 Catchings Avenue|Indianola|MS|38751
 w969276914|Saint Mary Catholic Church|33.9514|-90.7632|catholic||Shelby|MS||(662) 398-7964
 w992349838|Saint Benedict the Moor Catholic Church|33.4469|-90.6502|catholic|403 Church Street|Indianola|MS|38751|(662) 887-4659

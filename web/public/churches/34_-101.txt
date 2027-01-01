@@ -4,37 +4,74 @@ n356737859|Kelley Church|34.8201|-100.0621|||Dodson|TX
 n356739419|Lonnie Church|34.5870|-100.1701|||Childress|TX
 n356740198|Martin Church|34.9723|-100.9693|||Clarendon|TX
 n356744439|Ring Church|34.9659|-100.5046|||Hedley|TX
-n356818222|Bible Baptist Church|34.4267|-100.2137|baptist||Childress|TX
-n356818225|New Hope Baptist Church|34.4273|-100.1976|baptist||Childress|TX
-n356818227|Parkview Baptist Church|34.4287|-100.2046|baptist||Childress|TX
+n356818222|Bible Baptist Church|34.4267|-100.2137|baptist|801 Avenue C NW|Childress|TX|79201|(940) 937-2068
+n356818225|New Hope Baptist Church|34.4273|-100.1976|baptist|601 Avenue I NE|Childress|TX|79201|(940) 937-3447|http://www.newhopebc.org
+n356818227|Parkview Baptist Church|34.4287|-100.2046|baptist|208 Ave H NW|Childress|TX|79201|(940) 937-3005|http://ParkviewBaptistChildress.org/
 n356818229|Saint John Baptist Church|34.4267|-100.1993|baptist||Childress|TX
 n356818231|Holy Angels Catholic Church|34.4209|-100.2107|catholic||Childress|TX
-n356818236|Fairview United Pentecostal Church|34.4356|-100.2226|pentecostal||Childress|TX
-n356821068|Faith Baptist Church|34.8634|-100.2132|baptist||Wellington|TX
-n356821071|First Baptist Church|34.8492|-100.2121|baptist||Wellington|TX
+n356818236|Fairview United Pentecostal Church|34.4356|-100.2226|pentecostal|1801 Ave H NW|Childress|TX|79201|(940) 481-0340|http://www.upci.org
+n356821068|Faith Baptist Church|34.8634|-100.2132|baptist|101 East Ave|Wellington|TX|79095|(806) 447-5802|http://www.faithbaptistchurchfw.com
+n356821071|First Baptist Church|34.8492|-100.2121|baptist|1106 15th St|Wellington|TX|79095|(806) 447-5353|http://www.wellingtonbaptist.org/
 n356821074|Fundamental Baptist Church|34.8562|-100.2204|baptist||Wellington|TX
 n356827748|Mount Pleasant Baptist Church|34.7198|-100.5251|baptist||Memphis|TX
-n356827750|New Mount Zion Baptist Church|34.7195|-100.5251|baptist||Memphis|TX
-n356827752|Travis Baptist Church|34.7314|-100.5460|baptist||Memphis|TX
-n356827758|Church of Christ|34.7403|-100.5521|churchofchrist||Memphis|TX
+n356827750|New Mount Zion Baptist Church|34.7195|-100.5251|baptist|718 Violet St|Memphis|TX|79245|(806) 259-2535
+n356827752|Travis Baptist Church|34.7314|-100.5460|baptist|708 N 13th St|Memphis|TX|79245|(806) 204-0832|https://www.instagram.com/tbcofmemphistx
+n356827758|Church of Christ|34.7403|-100.5521|churchofchrist|1625 N 18th St|Memphis|TX|79245|(806) 259-2546|http://www.church-of-christ.org/
 n356827760|Church Westside Fellowship|34.7287|-100.5521|||Memphis|TX
-w1083321502|Calvary Baptist Church|34.9352|-100.8826|baptist|620 East 2nd Street|Clarendon|TX|79226||http://calvary-baptist-online.net/
-w1133526860|First United Methodist Church of Paducah|34.0132|-100.3034|methodist|904 10th Street|Paducah|TX|79248
+o100280761647970|Central Christian Church|34.4237|-100.2045||310 2nd St NE|Childress|TX|79201|(940) 937-3792|http://www.disciples.org
+o11124232836|First Baptist Church|34.0098|-100.8223|baptist|1401 Main St|Matador|TX|79244|(806) 347-2345|http://firstbaptistnorthadams.org
+o113434734391440|The Table Church|34.0134|-100.3017||819 Richards St|Paducah|TX|79248|(806) 683-5912|http://www.thetablechurchpaducah.com/
+o120679885000796|Bethel Family Fellowship|34.4255|-100.2072||402 3rd St NW|Childress|TX|79201|(940) 585-9103
+o127854364469971|First Baptist Church Paducah, Texas|34.0139|-100.3048|baptist|820 11th St|Paducah|TX|79248|(806) 492-3266
+o129823806437866|First United Methodist Church|34.8547|-100.2164|methodist|901 Bowie St|Wellington|TX|79095|(806) 447-2377|http://www.umc.org
+o137555688970562|Faith Fellowship|34.0154|-100.8237||902 Bundy St|Matador|TX|79244|(806) 347-2767|http://www.faithfellowshipmatador.com/
+o152498439592831|Assocparsonage Church of Christ|34.4376|-100.2290|churchofchrist|2100 Denfield Ln|Childress|TX|79201|(940) 937-3950|https://childresschurchofchrist.com
+o181270341677866|Calvary Baptist Church|34.8554|-100.2205|baptist|809 Floydada St|Wellington|TX|79095|(806) 447-2903|http://www.cbcwellington.org/
+o190294478351453|First Baptist Church|34.7244|-100.5398|baptist|121 S 8th St|Memphis|TX|79245|(806) 259-3533|http://fbcmemphistx.org/
+o190927035973494|Antioch Baptist Church|34.0203|-100.2981|baptist|203 6th St|Paducah|TX|79248|(806) 269-0724|https://christopherdpatter.wixsite.com/antiochbaptist
+o202781620944676|First Assembly of God|34.7314|-100.5433|pentecostal|622 N 11th St|Memphis|TX|79245|(806) 259-3267|https://www.firstassembly.org
+o218084469959938|Trinity Worship Center|34.4120|-100.2108||209 Ave J SE|Childress|TX|79201|(940) 937-3590
+o220394550135445|Centro De Milagros Penicostal|34.4200|-100.1988||811 Avenue B NE|Childress|TX|79201|(940) 937-2121
+o220741284612781|Wellington, TX Church of the Nazarene|34.8536|-100.2150|nazarene|1000 Amarillo St|Wellington|TX|79095|(806) 447-2010|https://wellnaz.org/
+o221248886688152|Victory Temple FGC|34.8610|-100.2098||300 Corsicana St|Wellington|TX|79095|(806) 447-2273
+o221684355860636|Nazarene Parsonage|34.7668|-100.0172|nazarene|459 E Main St|Dodson|TX|79230|(806) 493-4562|http://www.nazarene.org
+o223151643801432|First Christian Church|34.0113|-100.3128|disciples|1901 Zula St|Paducah|TX|79248|(806) 492-3164|https://disciples.org/congregations/claiming-their-names
+o225481934966189|Trinity Fellowship Church|34.8514|-100.2070||1301 Fort Worth St|Wellington|TX|79095|(806) 208-4522|https://trinity-fellowship-church-of-we.hub.biz/
+o227360449275083|Church Of The Nazarene|34.9351|-100.8836|nazarene|211 Hawley St|Clarendon|TX|79226|(806) 277-9400
+o231477819874712|First Baptist Church|34.4247|-100.2081|baptist|300 Ave C NW|Childress|TX|79201|(940) 937-2594|http://fbcgraham.com
+o233625890082865|First United Methodist Church|34.7258|-100.5398|methodist|121 N 8th St|Memphis|TX|79245|(806) 259-3619|http://www.fumcgraham.org
+o235292629571129|Arena of Life Clarendon Cowboy Church|34.9376|-100.8886||314 W 4th St|Clarendon|TX|79226|(806) 822-0701
+o242673936012735|First Church of God In Christ|34.4267|-100.1956|pentecostal|711 Avenue I NE|Childress|TX|79201|(940) 937-6621
+o259202895149025|Missionary Baptist Church|34.0103|-100.3094|baptist|N 15th St|Paducah|TX|79248|(806) 492-3261
+o268319797143274|First United Methodist Church|34.9366|-100.8919|methodist|420 S Jefferson St|Clarendon|TX|79226|(806) 874-3667
+o272609020112766|GARZA Ministries Outreach|34.7257|-100.5402||121 N 8th St|Memphis|TX|79245|(901) 527-8362|http://www.firstchurchmemphis.org/
+o33046900969959|Saint John the Baptist Episcopal Church|34.9383|-100.8917|episcopal|301 Parks St|Clarendon|TX|79226|(806) 874-2231
+o33621161580211|Red Marble Ministries|34.7251|-100.5418||999 W Main St|Memphis|TX|79245|(806) 290-8884|http://www.rmmchurch.com
+o49281924401354|Bowie St Church of Christ|34.8515|-100.2165|churchofchrist|1209 Bowie St|Wellington|TX|79095|(806) 447-2206|http://www.church-of-christ.org/
+o53498529781115|Matador Methodist Church|34.0132|-100.8241|methodist|902 Dundee St|Matador|TX|79244|(806) 347-2727
+o60006524668527|First United Methodist Church|34.4244|-100.2042|methodist|201 Ave B NE|Childress|TX|79201|(940) 937-2511|http://www.childressmethodists.church/
+o83060814298629|First Christian Church|34.8570|-100.2223|disciples|700 Haskell St|Wellington|TX|79095|(806) 447-5529|http://www.fcc-online.org
+o8478258058292|United Pentecostal Church|34.7305|-100.5411|pentecostal|519 1/2 N 9th St|Memphis|TX|79245|(903) 915-0038|http://www.upci.org/
+o88572743326247|Templo Emmanuel Pentecostal Church|34.8529|-100.2118|pentecostal|1106 Arlington St|Wellington|TX|79095|(806) 447-2034|http://tepc-of-god.org|||es
+o93577213878671|Turkey Church of Christ|34.3949|-100.8961|churchofchrist|501 Bell Ave|Turkey|TX|79261|(806) 423-1025|http://turkeychurchofchrist.com/
+o97965628010984|Community Fellowship Church|34.9335|-100.9078||4491 FM 2162|Clarendon|TX|79226|(806) 874-0963|http://Communityfellowshipclarendon.org/
+w1083321502|Calvary Baptist Church|34.9352|-100.8826|baptist|620 East 2nd Street|Clarendon|TX|79226|(806) 874-3156|http://calvary-baptist-online.net/
+w1133526860|First United Methodist Church of Paducah|34.0132|-100.3034|methodist|904 10th Street|Paducah|TX|79248|(806) 492-3321|http://www.umc.org/
 w1149115102|Saint Elizabeth Catholic Church|34.0071|-100.2938|catholic|1520 South 2nd Street|Paducah|TX|79248|(806) 983-5878
 w1237361916|Estelline First Baptist Church|34.5457|-100.4425|baptist|911 Harper Street|Estelline|TX|79233
 w1384278923|Church of Christ|34.2262|-100.9918|churchofchrist|102 Leonard Street|Flomot|TX|79234||https://www.cofcnet.com/congregation/flomot-church-christ|Su 10:30, We 19:30
 w1414749089|Holy Angel Catholic Church|34.4218|-100.2141|catholic|308 Avenue B Southwest|Childress|TX|79201|(940) 937-3946|https://holyangelchildresstx.com/
 w1415079523|Sacred Heart Catholic Church|34.7269|-100.5337|catholic|213 3rd Street|Memphis|TX|79245|(806) 259-2178|https://sacredheartmemphistx.com/
 w1415723878|Our Mother of Mercy Catholic Church|34.8523|-100.2201|catholic|1108 Floydada Street|Wellington|TX|79095|(806) 216-1054|https://motherofmercywellingtontx.com/
-w1464889314|Carey Baptist Church|34.4716|-100.3269|baptist|7394 Loop 328|Childress|TX|79201
-w1464910619|First Assembly of God Church|34.4380|-100.2250|pentecostal|2020 Avenue I Northwest|Childress|TX|79201
-w1464910622|Calvary Baptist Church|34.4366|-100.2202|baptist|1606 Avenue I Northwest|Childress|TX|79201
-w1464993331|Childress Church of Christ|34.4193|-100.2081|churchofchrist|210 2nd Street Southeast|Childress|TX|79201
+w1464889314|Carey Baptist Church|34.4716|-100.3269|baptist|7394 Loop 328|Childress|TX|79201|(940) 937-2126|https://www.carey1st.org/
+w1464910619|First Assembly of God Church|34.4380|-100.2250|pentecostal|2020 Avenue I Northwest|Childress|TX|79201|(940) 937-2976|https://ag.org/church
+w1464910622|Calvary Baptist Church|34.4366|-100.2202|baptist|1606 Avenue I Northwest|Childress|TX|79201|(940) 937-2726|http://www.calvarybaptist.org
+w1464993331|Childress Church of Christ|34.4193|-100.2081|churchofchrist|210 2nd Street Southeast|Childress|TX|79201|(940) 553-0443
 w721039695|First Baptist Church|34.3945|-100.8979|baptist|3rd Street|Turkey|TX
-w721039725|First United Methodist Church|34.3931|-100.8911|methodist|Main Street|Turkey|TX
+w721039725|First United Methodist Church|34.3931|-100.8911|methodist|Main Street|Turkey|TX|79261|(806) 423-1232
 w721039754|Saint Elizabeth Ann Seton Catholic Church|34.3942|-100.8886|catholic|902 Alexander Street|Turkey|TX|79261|(806) 823-2548
 w749296533|Matador Church of Christ|34.0118|-100.8256|churchofchrist||Matador|TX
 w751275518|Our Lady of Guadalupe Catholic Church|34.0177|-100.8241|catholic|701 Bundy Street|Matador|TX|79244|(806) 271-4451
-w816051654|First Baptist Church|34.9427|-100.9014|baptist|300 Bugbee Avenue|Clarendon|TX|79226
-w816053702|First Assembly of God|34.9326|-100.8806|pentecostal|301 South Orpe Street|Clarendon|TX|79226
+w816051654|First Baptist Church|34.9427|-100.9014|baptist|300 Bugbee Avenue|Clarendon|TX|79226|(806) 874-3833|http://fbctyler.org/
+w816053702|First Assembly of God|34.9326|-100.8806|pentecostal|301 South Orpe Street|Clarendon|TX|79226|(806) 874-9090|https://clarendon-first-assembly-of-god-506751.churchcenter.com/giving
 w852931473|Saint Mary Catholic Church|34.9315|-100.8865|catholic|604 Montgomery Street|Clarendon|TX|79226|(806) 874-3910|https://stmaryclarendon.org/

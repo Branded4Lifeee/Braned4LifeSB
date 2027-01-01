@@ -11,8 +11,8 @@ n357757582|Norway Church|47.6866|-98.1819|||McVille|ND
 n357757824|Our Savior Church|47.7986|-98.0759|||McVille|ND
 n357759151|Saint Johns Church|47.4067|-98.8834|||Carrington|ND
 n357759347|Saint Marys Church|47.1780|-98.0615|||Hannaford|ND
-n357759721|Saron Church|47.3558|-98.0812|||Cooperstown|ND
-n357761977|Sheyenne Church|47.7467|-98.3001|||McVille|ND
+n357759721|Saron Church|47.3558|-98.0812||11571 County Road 22|Cooperstown|ND|58425|(701) 789-7406|http://www.saronchurch.com
+n357761977|Sheyenne Church|47.7467|-98.3001|lutheran|10651 23rd St NE|McVille|ND|58361|(701) 296-4500|https://morningstarparish.net/Sheyenne-Lutheran-Church
 n357762009|Sibley Trail Church|47.2264|-98.0751|||Hannaford|ND
 n357762014|Sigdal Church|47.7594|-98.5037|||Tolna|ND
 n357762671|Union Church|47.3261|-98.1126|||Hannaford|ND
@@ -22,6 +22,27 @@ n357763203|Zion Church|47.3703|-98.0754|||Cooperstown|ND
 n357763208|Zion Church|47.4717|-98.3359|||Binford|ND
 n357763209|Zion Church|47.6158|-98.4587|||Binford|ND
 n357763214|Zion Church|47.8025|-98.1162|||McVille|ND
+o111967498778351|Zion Lutheran Church|47.4444|-98.1221|lutheran|101 10th St SE|Cooperstown|ND|58425|(701) 797-3137|http://www.zionlb.com
+o118464006958055|American Lutheran Church|47.8280|-98.4402|lutheran|218 Main St N|Tolna|ND|58380|(701) 262-4714|http://www.morningstarparish.com
+o121663533772170|Kensal United Methodist Church|47.3013|-98.7349|methodist|421 2nd Ave|Kensal|ND|58455|(701) 320-1477
+o122922034052004|St George Catholic Church|47.4483|-98.1252|catholic|809 8th St NW|Cooperstown|ND|58425|(701) 797-2648|http://fargodiocese.org/parishpriestresults.aspx
+o15464172842901|Faith Lutheran Church|47.3135|-98.1880|lutheran|301 Bridge Ave|Hannaford|ND|58448|(701) 769-2387
+o154987527109467|St. John's Catholic Church|47.3017|-98.7317|catholic|407 Pleasant St|Kensal|ND|58455|(701) 652-2519
+o155406448413224|Red Willow Ministries|47.6495|-98.3689||1651 Jacob Dr|Binford|ND|58416|(701) 676-2681|https://www.redwillowministries.com/rentals
+o161017431726883|Bethany Free Lutheran Church|47.5630|-98.3458|lutheran|410 Sullivan St|Binford|ND|58416|(701) 676-2670|https://www.aflc.org/location/bethany-lutheran-church-3
+o163541783619519|St Lawrence Catholic Church|47.5436|-98.2371|catholic|111 Dewey St|Jessie|ND|58452|(701) 797-2624|http://fargodiocese.org
+o178990151358977|St Boniface Catholic Church|47.1729|-98.4622|catholic|302 1st Ave N|Wimbledon|ND|58492|(701) 435-2310|https://www.fargodiocese.org/wimbledon-stboniface
+o192415105879096|McVille Lutheran Church|47.7670|-98.1783|lutheran|112 Vail Ave|McVille|ND|58254|(701) 322-4952|http://www.tricountyministry.org/
+o200105272946748|New Life Fellowship|47.8115|-98.5871||2750 93rd Ave NE|Tolna|ND|58380|(701) 262-4470|http://www.newlifefellowshipnd.com/
+o220361999149306|St Paul Lutheran Church|47.1733|-98.4629|lutheran|307 Gibson St|Wimbledon|ND|58492|(701) 435-2873|http://www.stpaulw.org
+o240475371868492|St Margaret Mary Catholic Church|47.0616|-98.8284|catholic|410 Main St|Buchanan|ND|58420|(701) 252-0119
+o250002734805255|Prairie Faith Church|47.4555|-98.5690||224 Clark St|Glenfield|ND|58443|(701) 785-2219|http://www.prairiefaith.org/
+o252122735495477|St Michael Catholic Church|47.9838|-98.8717|catholic|136 1st St|St Michael|ND|58370|(701) 766-4151
+o278405695032169|Bdecan Church|47.9061|-98.7845|||Tokio|ND||(701) 294-2283
+o39263490937704|Trinity Lutheran Church|47.4455|-98.1201|lutheran|1104 Roberts Ave NE|Cooperstown|ND|58425|(701) 797-3611|http://www.tlccooperstown.com/about
+o44768408863638|Cornerstone Community Church|47.4459|-98.1233|nondenom|901 Roberts Ave NE|Cooperstown|ND|58425|(701) 797-2482|http://www.cornercc.org/
+o53890460995555|Trinity Lutheran Church|47.5646|-98.3435|lutheran|607 Whinery St|Binford|ND|58416|(701) 676-2761|http://tricountyministry.org
+o74220080479997|Warwick Lutheran Church|47.8571|-98.7092|lutheran|427 Main St|Warwick|ND|58381|(701) 294-2471|https://stpaulwarwick.org
 w498682465|Ottawa Church|47.6027|-98.1133|||Cooperstown|ND
 w498682562|Ringsaker Church|47.5344|-98.0284|||Cooperstown|ND
-w808083176|Bdecan Presbyterian Church|47.9052|-98.8254|presbyterian||St. Michael|ND||||Su 11:00 open "worship", Su 11:15 open "sunday school"
+w808083176|Bdecan Presbyterian Church|47.9052|-98.8254|presbyterian||St. Michael|ND||(701) 294-2283||Su 11:00 open "worship", Su 11:15 open "sunday school"

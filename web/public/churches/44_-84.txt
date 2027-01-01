@@ -1,21 +1,21 @@
 n353914894|Assembly of God Church|44.0253|-83.9069|pentecostal||Standish|MI
-n353915773|Beaver Lake Community Church|44.9440|-83.7665|nondenom||Rust|MI
-n353917846|Calvary Church|44.5903|-83.4075|||Mikado|MI
+n353915773|Beaver Lake Community Church|44.9440|-83.7665|nondenom|9007 M 65 S|Rust|MI|49753|(989) 379-4123|http://www.BeaverLakeChurch.org/
+n353917846|Calvary Church|44.5903|-83.4075|baptist|2902 Co Hwy F-30|Mikado|MI|48745|(989) 736-8345
 n353925784|Delano Church|44.1064|-83.6255|||Au Gres|MI
 n353938632|Hemlock Road Church|44.2784|-83.6439|||Sand Lake|MI
-n353947948|Lott Church|44.5353|-83.7008|||Goodar|MI
+n353947948|Lott Church|44.5353|-83.7008|baptist|4257 S State Rd|Goodar|MI|48737|(989) 735-3771|https://www.lottbaptistchurch.org/
 n353948299|Logan Church|44.2764|-83.9528|||Prescott|MI
 n353951976|Melita Church|44.1131|-83.9872|||Skidway Lake|MI
 n353961562|Prescott Church|44.2786|-83.9222|||Prescott|MI
 n353962675|Riverside Church|44.1136|-83.6613|||Au Gres|MI
 n353970247|Saint Paul Church|44.9645|-83.6291|||Alpena|MI
-n353970566|Saint Pius X Church|44.3885|-83.8059|catholic|3901 M 65|Hale|MI|48739|(989) 728-2278
+n353970566|Saint Pius X Church|44.3885|-83.8059|catholic|3901 M 65|Hale|MI|48739|(989) 728-2278|http://www.dioceseofgaylord.org
 n353971234|Salem Church|44.9175|-83.6286|||Alpena|MI
 n353976426|Spratt Church|44.9728|-83.7611|||Hillman|MI
-n353977948|Haynes Community Church|44.7511|-83.3433|nondenom||Alcona|MI
+n353977948|Haynes Community Church|44.7511|-83.3433|nondenom|4505 Shaw Rd|Alcona|MI|48740|(989) 724-6665
 n353980434|Tonkey Road Church|44.0847|-83.6658|||Au Gres|MI
 n353980703|Trinity Church|44.9211|-83.5055|||Ossineke|MI
-n353985703|Wilber Church|44.3756|-83.5128|||Wilber|MI
+n353985703|Wilber Church|44.3756|-83.5128|methodist|3278 Sherman Rd|Wilber|MI|48730|(989) 362-7860|http://www.umc.org
 n353988227|Trinity Church|44.6833|-83.6105|||Lincoln|MI
 n353988240|Reorganized Church|44.5917|-83.3966|||Mikado|MI
 n353988248|Church of God|44.6603|-83.4022|pentecostal||Lincoln|MI
@@ -23,80 +23,107 @@ n353988258|Saint Andrews Church|44.6778|-83.2908|||Harrisville|MI
 n353988281|Saint Raphael Church|44.5912|-83.4215|catholic|2531 East Mikado Road|Mikado|MI|48745|(989) 724-6713
 n353988287|Saint Francis Church|44.5328|-83.6978|||Goodar|MI
 n353988304|Our Savior Church|44.5614|-83.7261|||Goodar|MI
-n353988311|Sacred Heart Church|44.4350|-83.3286|catholic||Oscoda|MI
-n353988316|Huron Church|44.4645|-83.3305|||Oscoda|MI
-n353988327|Saint Johns Church|44.4158|-83.3258|||Oscoda|MI
+n353988311|Sacred Heart Church|44.4350|-83.3286|catholic|5300 US-23|Oscoda|MI|48750|(989) 739-9511|http://sacredheartoscoda.org
+n353988316|Huron Church|44.4645|-83.3305|baptist|6319 Seminole St|Oscoda|MI|48750|(989) 739-8826|http://www.huronbaptistchurch.org
+n353988327|Saint Johns Church|44.4158|-83.3258|episcopal|223 E Mill St|Oscoda|MI|48750|(989) 739-7785|https://www.hopestjohnsparish.com
 n353988424|Zion Church|44.2772|-83.9839|||Prescott|MI
 n353993700|Community Church|44.9317|-83.5558|nondenom||Alpena|MI
 n353996914|Roadside Chapel|44.4414|-83.8047|||Hale|MI
 n353996973|Reno Church|44.2911|-83.7836|||Whittemore|MI
-n354032060|Spruce Presbyterian Church|44.8361|-83.4658|presbyterian||Lost Lake Woods|MI
-n354032064|Spruce Lutheran Church|44.8436|-83.4761|lutheran||Ossineke|MI
+n354032060|Spruce Presbyterian Church|44.8361|-83.4658|presbyterian|6230 Gillard Rd|Lost Lake Woods|MI|48762|(989) 471-5464|https://spruce-presbyterian-church.hub.biz/
+n354032064|Spruce Lutheran Church|44.8436|-83.4761|lutheran|1246 E Spruce Rd|Ossineke|MI|48762|(989) 471-5013|http://sprucelutheranchurch1.placeweb.site
 n354036620|Maple Grove Brethren in Christ Church|44.9869|-83.9375|mennonite||Rust|MI
-n354037152|Good News Ministries Lutheran Church|44.1876|-83.8025|lutheran||Whittemore|MI
-n354037191|Whittemore United Methodist Church|44.2292|-83.7981|methodist||Whittemore|MI
+n354037152|Good News Ministries Lutheran Church|44.1876|-83.8025|lutheran|3107 S M 65|Whittemore|MI|48770|(989) 756-2159
+n354037191|Whittemore United Methodist Church|44.2292|-83.7981|methodist|110 North St|Whittemore|MI|48770|(989) 756-2831|http://whittemoreumc.org/event/craft-bazaar-and-bake-sale
 n354037197|Saint James Catholic Church|44.2333|-83.8008|catholic||Whittemore|MI
 n354037252|Apostolic Church of East Tawas|44.2785|-83.4988|pentecostal||East Tawas|MI
 n354037268|Tawas City Seventh-day Adventist Church|44.2675|-83.5208|adventist|327 Whittemore Street|Tawas City|MI|48763|(989) 362-5661|https://tawascity22.adventistchurchconnect.org/
 n354037309|Hope Lutheran Church|44.4200|-83.3336|lutheran||Oscoda|MI
-n354037313|Grace Community Evangelical Presbyterian Church|44.4545|-83.3542|presbyterian||Oscoda|MI|||https://www.graceoscoda.org/||w
-n354037325|Whittemore Baptist Church|44.2361|-83.8028|baptist||Whittemore|MI
-n354037341|Church of Christ|44.4466|-83.3325|churchofchrist||Oscoda|MI
+n354037313|Grace Community Evangelical Presbyterian Church|44.4545|-83.3542|presbyterian|6012 N Skeel Ave|Oscoda|MI|48750|(989) 739-3424|https://www.graceoscoda.org/||w
+n354037325|Whittemore Baptist Church|44.2361|-83.8028|baptist|210 N Bullock St|Whittemore|MI|48770|(989) 756-3382|http://www.whittemorebaptist.com/
+n354037341|Church of Christ|44.4466|-83.3325|churchofchrist|5726 Cedar Lake Rd|Oscoda|MI|48750|(989) 739-8481
 n354037348|Charity Baptist Church|44.4533|-83.7058|baptist||Hale|MI
-n354037459|Alabaster Bible Church|44.1917|-83.5569|nondenom||Alabaster|MI
-n354037480|Emanuel Lutheran Church|44.2731|-83.5194|lutheran||Tawas City|MI
-n354038592|East Tawas Assembly of God Church|44.2836|-83.4881|pentecostal||East Tawas|MI
-n354038598|Church of the Nazarene|44.2811|-83.4806|nazarene||East Tawas|MI
-n354038603|Christ Church Episcopal|44.2808|-83.4925|episcopal||East Tawas|MI
-n354038607|Living Waters Christian Church|44.2881|-83.4939|||East Tawas|MI
-n354038617|Grace Evangelical Lutheran Church|44.2833|-83.4903|lutheran||East Tawas|MI
+n354037459|Alabaster Bible Church|44.1917|-83.5569|nondenom|3006 Benson Rd|Alabaster|MI|48763|(989) 254-1590|http://www.alabasterbible.org/
+n354037480|Emanuel Lutheran Church|44.2731|-83.5194|lutheran|300 N St W|Tawas City|MI|48763|(989) 362-5614|http://www.emanueltawas.com/
+n354038592|East Tawas Assembly of God Church|44.2836|-83.4881|pentecostal|311 E Lincoln St|East Tawas|MI|48730|(989) 362-5742|http://www.etawasag.org
+n354038598|Church of the Nazarene|44.2811|-83.4806|nazarene|811 E Bay St|East Tawas|MI|48730|(989) 362-2955|http://www.nazarene.org
+n354038603|Christ Church Episcopal|44.2808|-83.4925|episcopal|202 W Westover St|East Tawas|MI|48730|(989) 362-3531|https://www.ourchurch.com/create-free-church-website
+n354038607|Living Waters Christian Church|44.2881|-83.4939||725 Newman St|East Tawas|MI|48730||http://www.lwcciosco.org
+n354038617|Grace Evangelical Lutheran Church|44.2833|-83.4903|lutheran|401 Main St|East Tawas|MI|48730|(989) 362-5371|http://www.gracestpaulelca.org/
 n354038625|Pentecostal Lighthouse Church|44.4540|-83.3505|pentecostal||Oscoda|MI
-n354038650|Huron Shores Church of the Nazarene|44.4106|-83.3322|nazarene||Au Sable|MI
+n354038650|Huron Shores Church of the Nazarene|44.4106|-83.3322|nazarene|343 2nd St N|Au Sable|MI|48750|(989) 739-7355|http://oscoda.nazarene.me
 n354038653|Emmanuel Episcopal Church|44.4200|-83.3336|episcopal||Oscoda|MI
-n354038657|Oscoda United Methodist Church|44.4197|-83.3317|methodist||Oscoda|MI
-n354038661|Oscoda Assembly of God Church|44.4411|-83.3309|pentecostal||Oscoda|MI
-n354038664|Oscoda Baptist Church|44.4418|-83.3309|baptist||Oscoda|MI
-n354038677|Tawas Area Presbyterian Church|44.2936|-83.4356|presbyterian||East Tawas|MI
-n354038688|Holy Family Catholic Church|44.2825|-83.4972|catholic||East Tawas|MI
-n354038693|Lake Huron Community Church|44.2825|-83.4956|nondenom||East Tawas|MI
-n354038713|Saint Paul's Lutheran Church|44.3736|-83.8039|lutheran||Hale|MI
+n354038657|Oscoda United Methodist Church|44.4197|-83.3317|methodist|120 W Dwight Ave|Oscoda|MI|48750|(989) 739-8591|https://www.facebook.com/share/14p9iFCziV2/
+n354038661|Oscoda Assembly of God Church|44.4411|-83.3309|pentecostal|5581 Huron Rd|Oscoda|MI|48750|(989) 739-5406|http://www.ag.org
+n354038664|Oscoda Baptist Church|44.4418|-83.3309|baptist|5589 US-23|Oscoda|MI|48750|(989) 739-5441|http://www.oscodabaptist.com/
+n354038677|Tawas Area Presbyterian Church|44.2936|-83.4356|presbyterian|2095 E US-23|East Tawas|MI|48730|(989) 362-2371|https://www.tawaspresby.org/
+n354038688|Holy Family Catholic Church|44.2825|-83.4972|catholic|516 W Lincoln St|East Tawas|MI|48730|(989) 362-3162|http://www.dioceseofgaylord.org/inside/parishes-69/parish_220.html
+n354038693|Lake Huron Community Church|44.2825|-83.4956|nondenom|402 W Lincoln St|East Tawas|MI|48730|(989) 362-6851
+n354038713|Saint Paul's Lutheran Church|44.3736|-83.8039|lutheran|407 S Washington St|Hale|MI|48739|(989) 728-4082|http://www.stplutheranhale.com/
 n354038721|Harvest Tabernacle Assembly Church|44.3839|-83.8044|||Hale|MI
 n354039182|Church of the Holy Fire|44.2200|-83.9250|||Prescott|MI
-n354039196|Judson Baptist Church|44.1911|-83.9361|baptist||Prescott|MI
-n354039553|Westminster Presbyterian Church|44.6575|-83.2931|presbyterian||Harrisville|MI
+n354039196|Judson Baptist Church|44.1911|-83.9361|baptist||Prescott|MI||(989) 873-3322|http://judsonbaptist.com
+n354039553|Westminster Presbyterian Church|44.6575|-83.2931|presbyterian|201 N 2nd St|Harrisville|MI|48740|(989) 724-6734|http://www.westminster-pres.org/
 n354039560|Mission Lutheran Church|44.6553|-83.2975|lutheran||Harrisville|MI
-n354039564|Saint Anne's Church|44.6558|-83.2958|||Harrisville|MI
+n354039564|Saint Anne's Church|44.6558|-83.2958||116 S State St|Harrisville|MI|48740|(989) 724-5318|http://sta-str.org
 n354039568|Faith Lutheran Church|44.6564|-83.3875|lutheran||Lincoln|MI
-n354039572|Harrisville United Methodist Church|44.6586|-83.2950|methodist||Harrisville|MI
-n354039592|First Baptist Church|44.6844|-83.4097|baptist||Lincoln|MI
-n354039616|United Methodist Church|44.6850|-83.4114|methodist||Lincoln|MI
-n354039690|New Life Lutheran Church|44.7453|-83.5258|lutheran||Lost Lake Woods|MI
+n354039572|Harrisville United Methodist Church|44.6586|-83.2950|methodist|217 N State St|Harrisville|MI|48740|(989) 724-5450|https://www.paypal.com/donate/
+n354039592|First Baptist Church|44.6844|-83.4097|baptist|202 E Main St|Lincoln|MI|48742|(989) 736-8796|http://www.abc-usa.org
+n354039616|United Methodist Church|44.6850|-83.4114|methodist|101 E Main St|Lincoln|MI|48742|(989) 335-4282|https://www.paypal.com/donate/
+n354039690|New Life Lutheran Church|44.7453|-83.5258|lutheran|25 Kirche in the Woods|Lost Lake Woods|MI|48762|(989) 736-7816|http://newlifealcona.org/
 n354039819|Greenbush Community Baptist Church|44.5597|-83.3292|baptist||Greenbush|MI
-n354039823|Wilber United Methodist Church|44.5608|-83.7300|methodist||Goodar|MI
+n354039823|Wilber United Methodist Church|44.5608|-83.7300|methodist|3170 State St M65|Goodar|MI|48737|(989) 387-3925
 n354039833|Sunnyside United Methodist Church|44.7117|-83.8083|methodist||Mio|MI
-n354039837|Saint Gabriel's Church|44.8172|-83.3031|||Alcona|MI
+n354039837|Saint Gabriel's Church|44.8172|-83.3031||5570 N Lake Shore Dr|Alcona|MI|48721|(989) 471-2225
 n354045119|Hubbard Lake Baptist Church|44.8833|-83.5872|baptist||Alpena|MI
 n354045303|Thunder Bay Baptist Church|44.9339|-83.5261|baptist||Alpena|MI
-n354047957|County Line Wesleyan Church|44.1617|-83.9078|methodist||Prescott|MI
+n354047957|County Line Wesleyan Church|44.1617|-83.9078|methodist|2670 N Hull Rd|Prescott|MI|48766|(989) 873-5769
 n354047963|First Presbyterian Church|44.1422|-83.9278|presbyterian||Prescott|MI
 n354047976|Trinity United Methodist Church|44.1125|-83.8092|methodist||Twining|MI
 n354048021|Saint Paul Lutheran Church|44.0490|-83.6663|lutheran|1264 South Tonkey Road|AuGres|MI|48703|(989) 876-7415|http://www.stpaulaugres.org/
 n354048024|United Methodist Church|44.0537|-83.6602|methodist||Au Gres|MI
-n354048046|Saint Mark Catholic Church|44.0447|-83.6956|catholic||Au Gres|MI
-n354048051|Full Gospel Lighthouse Church|44.0506|-83.7033|pentecostal||Au Gres|MI
-n354048059|Saint Johns Lutheran Church|44.0492|-83.6953|lutheran||Au Gres|MI
+n354048046|Saint Mark Catholic Church|44.0447|-83.6956|catholic|415 S Court St|Au Gres|MI|48703|(989) 876-7925|http://www.saginaw.org/
+n354048051|Full Gospel Lighthouse Church|44.0506|-83.7033|pentecostal|428 W Michigan Ave|Au Gres|MI|48703|(989) 876-7369
+n354048059|Saint Johns Lutheran Church|44.0492|-83.6953|lutheran|206 N Court St|Au Gres|MI|48703|(989) 876-8910|https://www.stjohnaugres.org
 n354048078|Renaissance Fellowship Church|44.1425|-83.7894|||Turner|MI
 n354048087|Au Gres United Methodist Church|44.0486|-83.6736|methodist|3210 East Huron Road|AuGres|MI|48703|(989) 876-7104|https://sjhsys.org/
-w1023793334|Hope Lutheran Church|44.9041|-83.5585|lutheran|5462 Nicholson Hill Road|Hubbard Lake|MI|49747
-w1257536666|Ossineke United Methodist Church|44.8866|-83.4308|methodist|13095 US 23 South|Ossineke|MI||(989) 471-2334
+o113846140286596|Hale Methodist Church|44.1421|-83.7900|methodist|201 W Main St|Hale|MI|48739|(989) 728-9522
+o12024233466334|Our Saviour's Lutheran Church|44.5472|-83.7196|lutheran|3639 State Rd|Glennie|MI|48737|(989) 735-2710|http://www.scottvillelutheran.com
+o129152354517717|Community of Christ|44.1159|-83.8065||320 N State Rd|Twining|MI|48766|(989) 867-4335|http://cofchrist.org
+o136797620329952|Glennie Seventh-day Adventist Church|44.5607|-83.7219|adventist|4874 F 30|Glennie|MI|48737|(989) 735-2064|http://adventist.org/
+o142492556197366|Bible Believers Baptist Church|44.2783|-83.6438|baptist|21 S Chambers Rd|Tawas City|MI|48763|(989) 362-2256|http://www.hemlockroadbaptist.com/index.html
+o158543646618078|House of Faith Church|44.2831|-83.4836||214 Adams St|East Tawas|MI|48730|(989) 820-1401|https://www.youtube.com/@TheTruthDigest
+o162746733748556|Zion Lutheran Church|44.2691|-83.5256|lutheran|720 2nd St|Tawas City|MI|48763|(989) 362-5712|http://www.ziontawas.com/
+o17099844391874|Family Heritage Baptist Church|44.6561|-83.3515|baptist|4260 E M-72|Harrisville|MI|48740|(989) 335-8282|https://www.youtube.com/@TheChurchFHBC
+o17669611058021|Trinity Lutheran Church|44.4428|-83.3305|lutheran|5625 US-23|Oscoda|MI|48750|(989) 739-9292|http://www.trinityoscoda.org/
+o191212677853557|Community of Christ|44.2664|-83.5222||429 Mathews St|Tawas City|MI|48763|(816) 833-1000|http://www.cofchrist.org
+o205469612764950|Ossineke First Assembly of God|44.9020|-83.4425|pentecostal|12011 US-23 S|Ossineke|MI|49766|(989) 354-2955|http://www.ossinekefirstassembly.org/
+o210878899769561|New Hope Church|44.3003|-83.4307||686 Aulerich Rd|East Tawas|MI|48730|(989) 984-5400|http://nhchurch.cc/
+o231575118976313|Harbor Church|44.2837|-83.4882||311 E Lincoln St|East Tawas|MI|48730|(989) 362-5742|https://givebutter.com/onemore
+o234369322592510|Tawas Methodist Church|44.2791|-83.5213|methodist|20 M-55|Tawas City|MI|48763|(989) 362-4288|https://www.tawasmc.org/
+o235001098060738|Greenbush Community Baptist Church|44.5870|-83.3183|baptist|2430 State St|Greenbush|MI|48738|(989) 724-5264|http://greenbushcommunitybaptistchurch.placeweb.site
+o238817832795741|Sivo Richard Rev|44.1132|-83.8107||410 W Main St|Twining|MI|48766|(989) 867-4451
+o24170163534012|Spratt United Methodist Church|44.9683|-83.7550|methodist|7440 M-65 S|Lachine|MI|49753|(989) 379-3022|https://www.youtube.com/channel/UCEXRcSMIs1ohs9crI_m0f3Q
+o251134879813148|Revive Church|44.0472|-83.6851||263 S Main St|Au Gres|MI|48703
+o271704609365940|St Anne Church|44.6558|-83.2980||110 S State St|Harrisville|MI|48740|(989) 724-6713|http://www.dioceseofgaylord.org/inside/parishes-69/parish_144.html
+o276482777957808|Mills Township Church of Christ|44.1907|-83.9514|churchofchrist|4292 Greenwood Rd|Prescott|MI|48756||http://millstownshipchurchofchrist.com/
+o39773445527240|Harvest Community Church|44.9236|-83.4358|nondenom|10555 US-23|Sanborn Twp|MI|49766|(513) 836-0310|https://www.harvestcommunitychurchne.org/about
+o53440457001080|Hope Anglican Church|44.4202|-83.3323|episcopal|219 W River Rd|Oscoda|MI|48750|(989) 569-3955|https://www.hopechapel.me/
+o57390448425556|Twining Baptist Church|44.1128|-83.8057|baptist|222 W Main St|Twining|MI|48766|(989) 867-4451
+o70834252984348|Bible Believers Baptist Church of Tawas City|44.2715|-83.6440|baptist||Tawas City|MI||(989) 305-6009|https://www.sermonaudio.com/source_detail.asp
+o75574260620794|First Baptist Church|44.2688|-83.5214|baptist|401 2nd St|Tawas City|MI|48763|(989) 362-8422|https://www.firstbaptistchurchinamerica.org
+o79388343272763|St. Andrews Episcopal Church|44.6362|-83.3072|episcopal|745 S Huron Rd|Harrisville|MI|48740|(989) 724-5160|http://www.standrewschurchharrisville.org
+o8710365233270|Anchor Baptist Church|44.4283|-83.3307|baptist||Oscoda|MI||(989) 305-1431
+w1023793334|Hope Lutheran Church|44.9041|-83.5585|lutheran|5462 Nicholson Hill Road|Hubbard Lake|MI|49747|(989) 727-3206|https://hopehubbardlake.com/
+w1257536666|Ossineke United Methodist Church|44.8866|-83.4308|methodist|13095 US 23 South|Ossineke|MI|49766|(989) 471-2334|https://www.paypal.com/donate/
 w1257536836|Good Shepherd Lutheran Church|44.8981|-83.4391|lutheran|12365 US 23 South|Ossineke|MI|49766|(989) 471-5428|https://michigandistrict.org/church/good-shepherd-lutheran-church/
-w1258374213|Northland Baptist Church|44.9475|-83.4455|baptist||Ossineke|MI
+w1258374213|Northland Baptist Church|44.9475|-83.4455|baptist|8916 US-23|Ossineke|MI|49766|(989) 471-2448
 w1260644471|Saint Catherine Church|44.9036|-83.4900|catholic|2188 West Nicholson Hill Road|Ossineke|MI|49766|(989) 471-5121|https://resurrectionacgr.org/
 w1262992721|Under His Wings Christian Church|44.9683|-83.5465||7493 Indian Reserve Road|Alpena|MI|49707|(989) 727-3271
-w1263089568|Saint Paul Lutheran Church|44.9021|-83.5859|lutheran|6891 Nicholson Hill Road|Hubbard Lake|MI|49747|(989) 727-2496
-w1263089700|Saint Matthew Church|44.9730|-83.6284|||Alpena|MI
-w1289007980|Fresh Start Fellowship|44.4539|-83.3534||4171 Forest Street|Oscoda|MI|48750
+w1263089568|Saint Paul Lutheran Church|44.9021|-83.5859|lutheran|6891 Nicholson Hill Road|Hubbard Lake|MI|49747|(989) 727-2496|http://www.stpaulhubbardlake.org/
+w1263089700|Saint Matthew Church|44.9730|-83.6284|lutheran|7109 Wolf Creek Rd|Alpena|MI|49744|(989) 727-2769|http://www.stmattnow.org
+w1289007980|Fresh Start Fellowship|44.4539|-83.3534||4171 Forest Street|Oscoda|MI|48750|(989) 569-1281
 w259243810|West Side Chapel|44.7375|-83.9465|||Fairview|MI|||http://www.campbarakel.org/tour/tour.asp?place=wschapel
-w474087916|Trinity Evangelical Lutheran Church|44.6822|-83.4083|lutheran||Lincoln|MI
+w474087916|Trinity Evangelical Lutheran Church|44.6822|-83.4083|lutheran|301 Church St|Lincoln|MI|48742|(989) 736-6701|https://www.facebook.com/Trinity%20Lutheran%20Lincoln
 w927973438|Hale Methodist Church|44.3777|-83.8069|methodist|201 West Main Street|Hale|MI|48739|(989) 728-9522|https://www.facebook.com/HaleMethodistChurch/|Su 10:00
 w927977359|Hale Baptist Church|44.3822|-83.8068|baptist|327 North Washington Street|Hale|MI|48739|(989) 728-3821|https://www.halebaptistchurch.com/

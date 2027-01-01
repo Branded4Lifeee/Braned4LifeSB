@@ -1,55 +1,123 @@
-n12353206301|Edgewater Christian|42.4316|-123.2899|||Grants Pass|OR
-n14229670110|Wolf Creek Alliance Community Church|42.6961|-123.3966|nondenom|130 Main Street|Wolf Creek|OR|97497
-n2037618834|North Valley Assembly of God|42.5717|-123.3708|pentecostal||Grants Pass|OR
-n2050844855|Ruch Community Bible Church|42.2349|-123.0432|nondenom||Medford|OR
-n2309065817|Parkway Christian|42.4376|-123.3061|||Grants Pass|OR
-n2309095089|First Baptist Church|42.2819|-123.6138|baptist||Cave Junction|OR
-n2309095091|Immanuel United Methodist|42.1647|-123.6480|methodist||Cave Junction|OR
+n12353206301|Edgewater Christian|42.4316|-123.2899||101 Assembly Cir|Grants Pass|OR|97526|(541) 474-7172|http://www.edgewaterfellowship.org/
+n14229670110|Wolf Creek Alliance Community Church|42.6961|-123.3966|nondenom|130 Main Street|Wolf Creek|OR|97497|(541) 866-2652|http://Www.wolfcreekchurch.org/
+n2037618834|North Valley Assembly of God|42.5717|-123.3708|pentecostal|I-5|Grants Pass|OR|97526|(541) 476-5737|http://northvalleyassembly.com/
+n2050844855|Ruch Community Bible Church|42.2349|-123.0432|nondenom|190 Upper Applegate Rd|Medford|OR|97530|(541) 899-1570|https://www.RuchCommunityBibleChurch.org/
+n2309065817|Parkway Christian|42.4376|-123.3061|pentecostal|229 NE Beacon Dr|Grants Pass|OR|97526|(541) 479-2639|http://www.parkwaycc.com/
+n2309095089|First Baptist Church|42.2819|-123.6138|baptist|18285 Redwood Hwy|Cave Junction|OR|97538|(541) 597-4169|http://www.firstb.org
+n2309095091|Immanuel United Methodist|42.1647|-123.6480|methodist|200 W Watkins St|Cave Junction|OR|97523|(541) 592-3876
 n2309095207|Saint Matthias Episcopal Church|42.1718|-123.6463|episcopal|25904 Redwood Highway|Cave Junction|OR|97523|(541) 592-2006
 n2325027513|Grace Bible Church|42.4577|-123.3122|nondenom|1555 Northeast 10th Street|Grants Pass|OR|97526|(540) 476-5316|https://gracebiblechurchgp.org/
 n2325027728|Blessed Hope|42.3841|-123.4788|||Grants Pass|OR
 n2348610258|Friends in Christ|42.4225|-123.3158|||Grants Pass|OR
 n2366154328|Christian Center|42.4321|-123.1628|||Rogue River|OR
-n2417346095|Redwood Christian Center|42.4113|-123.4248|||Grants Pass|OR
-n2417346596|Faith Lutheran|42.4301|-123.1793|lutheran||Rogue River|OR
+n2417346095|Redwood Christian Center|42.4113|-123.4248||4995 Redwood Ave|Grants Pass|OR|97527|(541) 474-0778|http://www.redwoodchristian.org/
+n2417346596|Faith Lutheran|42.4301|-123.1793|lutheran|8582 Rogue River Hwy|Rogue River|OR|97527|(541) 582-0457|http://www.faithrogueriver.org
 n2452430283|Abundant Life Spiritual Center|42.4396|-123.3174||598 Northeast E Street|Grants Pass|OR|97526|(541) 295-5903|https://abundantlifespiritualcenter.org/
 n2735668176|Newman United Methodist Church|42.4429|-123.3243|methodist|132 Northeast B Street|Grants Pass|OR|97526|(541) 479-5369|https://newmanumc.net/
 n2939958334|Rogue valley community|42.4398|-123.1712|||Rogue River|OR
 n3268179025|Grants Pass Seventh-day Adventist Church|42.4539|-123.3184|adventist|1360 Northeast 9th Street|Grants Pass|OR|97526|(541) 476-6313|https://www.grantspasschurch.com/
-n357280745|Foots Creek Chapel|42.3929|-123.1412|||Rogue River|OR
+n357280745|Foots Creek Chapel|42.3929|-123.1412||913 Foots Creek Rd|Rogue River|OR|97525|(541) 582-2524|http://footscreekchapel.org/
 n357365404|Riddle First Church of God|42.9528|-123.3614|pentecostal||Riddle|OR
 n357365418|Open Bible Christian Center|42.9558|-123.3592||694 4th Avenue|Riddle|OR|97469|(541) 874-2080|http://www.riddleopenbible.com/
 n4514669793|Williams Seventh-day Adventist Church|42.2165|-123.2740|adventist||Grants Pass|OR
-n4984071426|Valley Evangelical Free Church|42.1770|-123.6397|||Cave Junction|OR
+n4984071426|Valley Evangelical Free Church|42.1770|-123.6397||498 Laurel Rd|Cave Junction|OR|97523|(541) 415-4189
 n5104438396|Calvary Lutheran Church|42.4423|-123.3130|lutheran|909 Northeast A Street|Grants Pass|OR|97526|(541) 479-2577|https://calvarylutherangp.org/
-n5797651164|St. Innocent of Irkutsk Orthodox Church|42.4216|-123.1590|orthodox|4922 North River Road|Rogue River|OR|97537|(541) 582-2128
+n5797651164|St. Innocent of Irkutsk Orthodox Church|42.4216|-123.1590|orthodox|4922 North River Road|Rogue River|OR|97537|(541) 582-2128|http://stinnocentorthodoxchurch.org/
 n7868913890|Murphy Chapel|42.3473|-123.3326|||Grants Pass|OR
-w1049451636|St. Luke's Episcopal Church|42.4424|-123.3277|episcopal||Grants Pass|OR|||||w
+o100913437756503|Joy Church Grants Pass|42.4415|-123.3245||420 NE 7th St|Grants Pass|OR|97526|(541) 507-4150|http://www.joygrantspass.com/
+o101515864655579|Hugo Community Church|42.5847|-123.4020|nondenom|6501 Hugo Rd|Grants Pass|OR|97526|(541) 450-1796|https://hugocommunitychurch.faithlifesites.com
+o10439808319213|First Baptist Church of Riddle|42.9499|-123.3651|baptist|143 Main St|Riddle|OR|97469|(541) 874-2838|https://firstbaptistathens.org
+o105837121375616|Vineyard Christian Fellowship|42.5434|-123.3830|nondenom|275 Potts Way|Grants Pass|OR|97526|(541) 479-9649|http://www.vcfgrapevine.com/
+o106252379295426|North Valley Seventh-day Adventist Church|42.5127|-123.4191|adventist|101 Acorn St|Merlin|OR|97532|(541) 471-0153|http://www.adventist.org
+o107506865753439|Apostolic Faith Church|42.4416|-123.3311|pentecostal|422 NW F St|Grants Pass|OR|97526|(541) 476-5143|https://www.afcgrantspass.com/
+o114371966202277|Williams Community Bible Church|42.2173|-123.2742|nondenom|228 E Fork Rd|Williams|OR|97544|(541) 846-6465|http://williamschurch.com/
+o119498367088644|Tri City Church of Christ|42.9720|-123.3315|churchofchrist|180 SW Briggs Dr|Myrtle Creek|OR|97457|(541) 863-6657|http://tricitychurchofchrist.org/
+o119982912197483|Calvary Crossroads Church|42.4306|-123.3113||1051 SE M St|Grants Pass|OR|97526|(541) 479-4334|http://www.calvarycrossroads.org/
+o124555005002542|Merlin Community Baptist Church|42.5162|-123.4288|baptist|361 Galice Rd|Merlin|OR|97532|(541) 476-3901|https://merlinchurch.org/
+o124944975325745|Hope Alive|42.4196|-123.3340||1629 Williams Hwy|Grants Pass|OR|97527|(541) 916-6224|http://www.realhope4u.com/
+o13062389681579|Bridgeview Community Church|42.1252|-123.5788|nondenom|5181 Holland Loop Rd|Cave Junction|OR|97523|(541) 592-3923|http://www.bridgeviewcc.org/
+o135336437854611|Grants Pass Community Church|42.5551|-123.4051|nondenom|3191 Russell Rd|Grants Pass|OR|97526|(541) 474-6430|https://grantspasscommunitychurch.org
+o137719209008593|Upper Applegate Church|42.1279|-123.0730||9062 Applegate Rd|Jacksonville|OR|97530|(458) 488-0570
+o139407181254758|Wilderville Community Church|42.3349|-123.5756|nondenom|7970 Old Redwood Hwy|Wilderville|OR|97543|(541) 660-0661|http://www.wildervillecommunitychurch.org/
+o141050865070267|Azalea-Glen Christian Center|42.7832|-123.2768||1868 Azalea-Glen Rd|Azalea|OR|97410|(541) 837-3731|http://agchurchlife.com/
+o141151419517470|Provolt Community Church|42.2936|-123.2417|nondenom|13480 Williams Hwy|Grants Pass|OR|97527|(541) 846-6680|http://www.cityseekr.com/grants-pass/entertainment-venues/poi-provolt-community-center-832315.html
+o149747983659597|Gateway Seventh-day Adventist Church|42.3819|-123.3354|adventist|4335 Williams Hwy|Grants Pass|OR|97527|(541) 476-5182|https://gatewayor.adventistchurch.org/
+o152948337337472|Hope In Rogue River|42.4388|-123.1680||515 Broadway St|Rogue River|OR|97537|(541) 582-3283|http://hopeinrogueriver.com/
+o156545251760694|Simchat Torah Assembly|42.4389|-123.3305||305 SW H St|Grants Pass|OR|97526|(541) 441-0159|http://SimchatTorahAssembly.org/
+o166015826356875|First Christian Church|42.4391|-123.3305|disciples|305 SW H St|Grants Pass|OR|97526|(541) 476-4386
+o17554207350266|Lampman Road Baptist Church|42.4278|-123.0432|baptist|100 Lampman Rd|Gold Hill|OR|97525|(541) 855-9948|http://www.lampmanbc.org/
+o176819209020538|Tri City Baptist Church|42.9782|-123.3240|baptist|158 Crest Dr|Myrtle Creek|OR|97457|(541) 863-4742|http://tricitybaptistchurch.net/
+o186045414955564|Fountain of Life Assembly of God|42.1615|-123.6439|pentecostal|451 S Junction Ave|Cave Junction|OR|97523|(541) 592-3956|https://www.youtube.com/channel/UCy7Gq0o2l181PSP3MyxtFsw/
+o191923012038978|NLPC~New Life Pentecostal Church|42.4161|-123.3758|pentecostal|1983 Willow Ln|Grants Pass|OR|97527|(541) 479-3074|https://www.newlifepentecostal.church/
+o203227990869691|Faith Orthodox Presbyterian Church|42.5575|-123.3834|presbyterian|280 Red Mountain Dr|Grants Pass|OR|97526|(541) 479-7863|http://faithgp.org
+o203534497938336|Redwood Country Church|42.4226|-123.3591||1640 Redwood Ave|Grants Pass|OR|97527|(541) 862-1389|https://redwoodcountrychurch.com/
+o204804522560507|Glendale Assembly of God|42.7372|-123.4293|pentecostal|511 Willis Ave|Glendale|OR|97442|(541) 832-2243
+o205847409031679|Calvary Chapel of Rogue River|42.4330|-123.1628|nondenom||Rogue River|OR|||http://calvarychapelrr.org/
+o211497488962489|St. Paul's Lutheran Church|42.4476|-123.3235|lutheran|865 NW 5th St|Grants Pass|OR|97526|(541) 476-2565|http://stpaulsgp.com/
+o216176923282418|Tri City Presbyterian Church|42.9951|-123.3057|presbyterian|355 Meadow Ln|Myrtle Creek|OR|97457|(541) 863-4363
+o221837467854459|Takilma Bible Church|42.0385|-123.6289|nondenom|10343 Takilma Rd|Cave Junction|OR|97523|(541) 592-2517|http://www.takilmabiblechurch.org/
+o226482109846155|River Valley Church|42.4306|-123.1735||8925 Rogue River Hwy|Grants Pass|OR|97527|(541) 476-7761|https://www.rivervalleycc.org/
+o228969794926006|Lion's Gate Church|42.4547|-123.3221||1465 NE 6th St|Grants Pass|OR|97526|(541) 390-5151|https://www.lionsgatechurch.org
+o231231029256387|Gold Valley Fellowship|42.4316|-123.0521||828 2nd Ave|Gold Hill|OR|97525|(541) 855-8927|http://www.gvfchurch.org
+o233629098650720|Center for Online Evangelism|42.4172|-123.3383||1867 Williams Hwy Suite 255|Grants Pass|OR|97527|(541) 236-4960|http://www.centerforonlineevangelism.org/
+o250934605261596|Evans Valley Bible Church|42.5352|-123.1604|nondenom|7924 E Evans Creek Rd|Rogue River|OR|97537|(541) 582-3698
+o254848994266819|Community Bible Church|42.1694|-123.6449|nondenom|113 Caves Ave|Cave Junction|OR|97523|(541) 592-3896|http://www.communitybible.com
+o25489977107488|Liberty Pentecostals|42.4192|-123.3095|pentecostal|1474 Fruitdale Dr|Grants Pass|OR|97527|(541) 291-2327|http://www.liberty4gp.com/
+o257272464957568|Church of Christ|42.4557|-123.1697|churchofchrist|1775 E Evans Creek Rd|Rogue River|OR|97537|(541) 582-1501|http://www.church-of-christ.org
+o260808775902144|First Church of Christ, Scientist|42.4451|-123.3123||845 NE 10th St|Grants Pass|OR|97526|(541) 474-5841|http://www.christiansciencegp.com/
+o261586662893218|Faith Baptist Church|42.3958|-123.3465|baptist|3405 Williams Hwy|Grants Pass|OR|97527|(541) 479-8721|http://www.fbcgrantspass.com/
+o262999726163257|Jerome Prairie Bible Church|42.4068|-123.4332|nondenom|2564 Walnut Ave|Grants Pass|OR|97527|(541) 476-4857|http://www.jpbible.com/
+o267751211687409|Savage Street Church of Christ|42.4516|-123.3195|churchofchrist|220 NE Savage St|Grants Pass|OR|97526|(541) 476-3100|http://GrantsPassChurchOfChrist.com/
+o276917107999573|Cave Junction Seventh Day Adventist Church|42.1587|-123.6403|adventist|265 S Old Stage Rd|Cave Junction|OR|97523|(541) 592-3218|http://www.adventist.org/
+o280474153498704|River Valley Church - Redwood Campus|42.4117|-123.4111||2193 Midway Ave|Grants Pass|OR|97527|(541) 476-1502|http://www.rivervalleycc.org
+o30740983739008|River Of Life Foursquare Church|42.4385|-123.3334|pentecostal|450 SW J St|Grants Pass|OR|97526|(541) 479-9704|http://rivers-of-life.com
+o34356537729498|Rogue Valley Baptist Church|42.4369|-123.3310|baptist|244 SW K St|Grants Pass|OR|97526|(541) 479-7177|https://www.facebook.com/rvbcgp
+o36020512511907|Canyonville Church of Christ|42.9240|-123.2823|churchofchrist|551 SW 5th St|Canyonville|OR|97417|(541) 839-4977|http://www.church-of-christ.org
+o39826175298844|Family Church-South Umpqua Campus|42.9870|-123.3285|||Myrtle Creek|OR
+o43633462371000|Faith Orthodox Presbyterian Church|42.4148|-123.3316|presbyterian|2033 Harbeck Rd|Grants Pass|OR|97527|(541) 479-7863|http://www.FaithGP.org/
+o52385377641615|Grace Baptist Church|42.4870|-123.1664|baptist|4233 E Evans Creek Rd|Rogue River|OR|97537|(541) 582-2290|http://www.gracebaptistrogueriver.com/
+o5634386757803|Wonder Bible Chapel|42.3631|-123.5396||11911 Redwood Hwy|Wilderville|OR|97543|(541) 471-1911
+o57575562152400|Pleasant Valley Cowboy Church|42.5656|-123.1729||2683 Pleasant Creek Rd|Rogue River|OR|97537|(541) 973-3262|https://www.rodgercoale.com/mission-values
+o60156984278857|River Valley Church|42.4228|-123.3494||1040 Redwood Ave|Grants Pass|OR|97527|(541) 476-7761|http://rivervalleychurch.co/
+o62936657248890|Hillside Christian Full Gospel Church|42.9280|-123.2749|pentecostal|350 SE 3rd St|Canyonville|OR|97417|(541) 839-4677|http://www.hillsidecc.com
+o65200877823778|Third Watch Ministries|42.4053|-123.3928||3000 Campus View Dr|Grants Pass|OR|97527|(541) 472-9293
+o70892581800937|Rogue River Assembly of God|42.4388|-123.1736|pentecostal|270 W Evans Creek Rd|Rogue River|OR|97537|(541) 582-0563|http://rogueriverassemblyofgod.com/
+o72623381969785|Dayspring Baptist Church|42.4429|-123.3106|baptist|1036 NE A St|Grants Pass|OR|97526|(541) 476-4547|http://www.dayspringbaptistchurch.org
+o72924380497065|Jubilation Fellowship|42.3520|-123.3309||6155 Williams Hwy|Grants Pass|OR|97527|(541) 862-2529|https://jubilationfellowship.org/
+o74486510278904|New Song Christian Fellowship|42.4476|-123.3219||111 NE Evelyn Ave|Grants Pass|OR|97526|(541) 218-4682|http://newsonggp.com/
+o74630087483989|Bethany Presbyterian Church|42.4456|-123.3254|presbyterian|741 NW 4th St|Grants Pass|OR|97526|(541) 476-3684|http://bethanypresgp.org/
+o75729095040488|Our Savior Lutheran Church|42.4410|-123.2785|lutheran|230 Buysman Way|Grants Pass|OR|97526|(541) 816-4060|https://RogueLutherans.org/
+o7624050404375|First Baptist Church|42.4415|-123.3252|baptist|405 NE 6th St|Grants Pass|OR|97526|(541) 476-1412|http://abc-usa.org
+o84323292898754|United Methodist Church of Wilderville|42.3813|-123.4897|methodist|7970 Redwood Hwy|Wilderville|OR|97543|(541) 479-1644|https://www.umoi.org/eventdetail/12243230
+o84896850798599|LifeLink Church|42.4068|-123.3492||2600 New Hope Rd|Grants Pass|OR|97527|(541) 916-8214|https://lifelinkchurchgp.com/
+o88661594020361|The Country Church - Exit 86|42.7832|-123.2753||1868 Azalea-Glen Rd|Azalea|OR|97410
+o90248390847172|Azalea Community Church|42.8000|-123.2495|nondenom|362 Upper Cow Creek Rd|Azalea|OR|97410|(541) 837-3325|http://www.azaleacommunitychurch.com/
+w1049451636|St. Luke's Episcopal Church|42.4424|-123.3277|episcopal|224 NW D St|Grants Pass|OR|97526|(541) 476-2493|http://www.stlukesgrantspass.org/||w
 w1059403613|Canyonville United Methodist Church|42.9271|-123.2803|methodist||Canyonville|OR
-w1059440743|Canyonville Seventh-day Adventist Church|42.9321|-123.2847|adventist||Canyonville|OR
-w1069136697|Encounter Church|42.9306|-123.2800|||Canyonville|OR
+w1059440743|Canyonville Seventh-day Adventist Church|42.9321|-123.2847|adventist|714 NW Frontage Rd|Canyonville|OR|97417|(541) 839-6190|http://canyonville22.adventistchurchconnect.org/about
+w1069136697|Encounter Church|42.9306|-123.2800||301 N Main St|Canyonville|OR|97417|(541) 839-4220|http://encounterhim.weebly.com
 w1069136701|Canyon Creek Christian Fellowship|42.9274|-123.2836||510 Geary Street|Canyonville|OR|97417
 w1111272001|Milo Academy Seventh-day Adventist Church|42.9346|-123.0355|adventist||Canyonville|OR
 w1164729565|Saint Anne Catholic Church|42.4495|-123.3119|catholic|1131 Northeast 10th Street|Grants Pass|OR|97526|(541) 476-2240|https://www.stannegp.com/
-w1195557709|Pursuit Church of the Nazarene|42.4156|-123.3455|nazarene|922 West Harbeck Road|Grants Pass|OR|97527
-w1292712883|Calvary Chapel Grants Pass|42.4138|-123.3331|nondenom||Grants Pass|OR||(541) 476-6827|https://calvarygp.com/
+w1195557709|Pursuit Church of the Nazarene|42.4156|-123.3455|nazarene|922 West Harbeck Road|Grants Pass|OR|97527|(541) 476-7100|http://www.pursuitnazarene.org/
+w1292712883|Calvary Chapel Grants Pass|42.4138|-123.3331|nondenom|269 W Harbeck Rd|Grants Pass|OR|97527|(541) 476-6827|https://calvarygp.com/
 w1296806502|Myrtle Creek Church of God|42.9781|-123.3269|pentecostal||Tri City|OR
-w1425482204|Applegate Community Church|42.2578|-123.1681|nondenom|18960 North Applegate Road|Medford|OR
+w1425482204|Applegate Community Church|42.2578|-123.1681|nondenom|18960 North Applegate Road|Medford|OR|97527|(541) 846-6100|http://www.applegatechurch.org/
 w1465142270|Crossroads Christian Fellowship|42.9731|-123.1688|other||Canyonville|OR||||Su 10:00-12:00; We 19:00-21:00|w
-w1570586077|Illinois Valley Praise Center|42.1322|-123.6639|nondenom|28569 Redwood Highway|Cave Junction|OR|97523
+w1570586077|Illinois Valley Praise Center|42.1322|-123.6639|nondenom|28569 Redwood Highway|Cave Junction|OR|97523|(541) 592-2822|http://www.ivpraisecenter.com/
 w180913001|Saint Rita Retreat Center|42.4244|-123.0142|catholic|10800 Blackwell Road|Central Point|OR|97502|(541) 855-1333|https://www.stritaretreat.org/
-w194575322|Applegate Christian Fellowship|42.2389|-123.0401|||Medford|OR
+w194575322|Applegate Christian Fellowship|42.2389|-123.0401||7590 OR-238|Medford|OR|97530|(541) 899-8732|http://www.applegatefellowship.org/
 w316465091|Rogue River Seventh Day Adventist|42.4177|-123.1557|adventist||Rogue River|OR
 w419589796|Shan Creek Community Church|42.4637|-123.5012|nondenom|6101 Riverbanks Road|Grants Pass|OR|97527|(541) 476-4983|http://shancreek.com/
 w421132578|College Heights Baptist Church|42.4176|-123.3673|baptist|1832 Dowell Road|Grants Pass|OR|97527|(541) 479-6943|https://www.siskiyoubaptist.org/
 w440444120|Bible Baptist Church|42.4336|-123.0488|baptist||Gold Hill|OR
-w440447220|Harvest Time Fellowship|42.4314|-123.0477|||Gold Hill|OR
-w440447223|Gold Hill United Methodist Church|42.4325|-123.0482|methodist||Gold Hill|OR
-w440448425|Gold Hill Christian Center|42.4340|-123.0532|||Gold Hill|OR
+w440447220|Harvest Time Fellowship|42.4314|-123.0477||345 2nd Ave|Gold Hill|OR|97525|(541) 855-1011|https://www.youtube.com/@harvesttimefellowshipchurc6372
+w440447223|Gold Hill United Methodist Church|42.4325|-123.0482|methodist|396 6th Ave|Gold Hill|OR|97525|(541) 855-5465|http://www.goldhillunitedmethodistchurch.com/
+w440448425|Gold Hill Christian Center|42.4340|-123.0532|pentecostal|775 5th Ave|Gold Hill|OR|97525|(541) 855-7331|https://goldhillchristiancenter.com/sermons
 w509121889|Good Shepherd Lutheran Church|42.1698|-123.6331|lutheran|150 Lewis Court|Cave Junction|OR|97523|(541) 592-2290|http://goodshepherd.website/
 w799503353|Our Lady of the River Catholic Church|42.4110|-123.1446|catholic|3625 North River Road|Gold Hill|OR|97525|(541) 582-1373
-w808611538|Saint Patrick of the Forest Catholic Church|42.1690|-123.6503|catholic|407 West River Street|Cave Junction|OR|97523|(541) 592-3658
+w808611538|Saint Patrick of the Forest Catholic Church|42.1690|-123.6503|catholic|407 West River Street|Cave Junction|OR|97523|(541) 592-3658|http://www.archdpdx.org/
 w922009338|Holy Family Catholic Church|42.7324|-123.4249|catholic|243 Marshall Street|Glendale|OR|97442|(541) 863-3271
-w922409215|Olivet Community Church|42.7367|-123.4258|presbyterian|268 Pacific Avenue|Glendale|OR|97442
+w922409215|Olivet Community Church|42.7367|-123.4258|presbyterian|268 Pacific Avenue|Glendale|OR|97442|(541) 315-5732|http://www.olivetcommunitychurch.com/
 w922409219|Glendale Baptist Church|42.7361|-123.4254|baptist|173 1st Street|Glendale|OR|97442||https://glendalebaptistchurch.org/
-w922409222|Glendale Valley Christian Fellowship|42.7359|-123.4222||178 Glendale Town Road|Glendale|OR|97442
+w922409222|Glendale Valley Christian Fellowship|42.7359|-123.4222||178 Glendale Town Road|Glendale|OR|97442|(541) 832-2695

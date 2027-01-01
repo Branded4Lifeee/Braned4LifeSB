@@ -1,6 +1,6 @@
-n11221282605|Sedalia Tabernacle Church|38.6749|-93.2636|pentecostal|23299 State Highway B|Sedalia|MO|65301
-n14024876090|Friendship Baptist Church|38.8232|-93.9160|baptist||Warrensburg|MO
-n14064291480|Holy Cross Church|38.9804|-93.4951|lutheran||Emma|MO
+n11221282605|Sedalia Tabernacle Church|38.6749|-93.2636|pentecostal|23299 State Highway B|Sedalia|MO|65301|(660) 851-0821|http://sedaliatabernacle.org/
+n14024876090|Friendship Baptist Church|38.8232|-93.9160|baptist|929 NW 375th Rd|Warrensburg|MO|64040|(816) 405-6247
+n14064291480|Holy Cross Church|38.9804|-93.4951|lutheran|504 N Elm St|Emma|MO|65327|(660) 463-7869|http://holycrossemma.org/
 n14148785490|Climax Springs Presbyterian Church|38.1043|-93.0497|presbyterian|227 Simpson Drive|Climax Springs|MO|65324|(573) 347-3510
 n14148785555|Climax Springs Assembly of God|38.1020|-93.0509|pentecostal|State Hwy DD|Climax Springs|MO|65324|(573) 347-2992
 n14148813630|Calvary Baptist Church|38.0962|-93.0513|baptist|14376 SW State Rte 7|Climax Springs|MO|65324
@@ -11,8 +11,8 @@ n358023767|Bear Creek Chapel|38.2817|-93.9019|||Montrose|MO
 n358023770|Bear Creek Church|38.6220|-93.9687|||Holden|MO
 n358023985|Berea Church|38.9020|-93.0408|||Blackwater|MO
 n358024235|Bethel Church|38.1089|-93.1621|||Cross Timbers|MO
-n358024260|Pleasant Bethel Church|38.6995|-93.6502|||Warrensburg|MO
-n358024265|Bethel Church|38.7942|-93.2755|||Sedalia|MO
+n358024260|Pleasant Bethel Church|38.6995|-93.6502|baptist|406 SE 521st Rd|Warrensburg|MO|64093|(660) 747-2580
+n358024265|Bethel Church|38.7942|-93.2755|methodist|22150 Smelser Rd|Sedalia|MO|65334|(660) 620-5780|http://www.usachurches.org/church/bethel-united-methodist-church-hughesville.htm
 n358024371|Bethlehem Church|38.3199|-93.7264|||Clinton|MO
 n358024374|Bethlehem Church|38.4222|-93.1130|||Cole Camp|MO
 n358024383|Bethlehem Church|38.6314|-93.0044|||Otterville|MO
@@ -22,62 +22,62 @@ n358024656|Blackwater Station Church|38.8406|-93.9536|||Warrensburg|MO
 n358025117|Brethren Church|38.2811|-93.8338|mennonite||Deepwater|MO
 n358025374|Brushy Chapel|38.2577|-93.1356|||Warsaw|MO
 n358025911|Camp Branch Church|38.6733|-93.3588|||Sedalia|MO
-n358026463|Cedar Grove Church|38.2311|-93.4469|||Warsaw|MO
+n358026463|Cedar Grove Church|38.2311|-93.4469|baptist|31766 Cedar Grove Ave|Warsaw|MO|65355|(660) 438-5675|http://www.cedargrovebc.net/
 n358026467|Cedar Grove Church|38.9361|-93.7930|||Warrensburg|MO
 n358027247|Clear Creek Church|38.3802|-93.4490|baptist||Leesville|MO
 n358028061|Corinth Church|38.5147|-93.8491|||Chilhowee|MO
 n358028121|County Line Church|38.8391|-93.4606|||La Monte|MO
 n358029033|Dunkard Church|38.8200|-93.5488|||Knob Noster|MO
-n358029278|Eldorado Church|38.6452|-93.5089|||Windsor|MO
+n358029278|Eldorado Church|38.6452|-93.5089|methodist|10504 Eldorado Rd|Windsor|MO|65332|(660) 647-2481|http://www.umc.org/find-a-church/church/71168
 n358029779|Evening Shade Church|38.1692|-93.2630|||Warsaw|MO
 n358029888|Fair Oak Church|38.8561|-93.6822|||Warrensburg|MO
 n358029893|Fairfield Church|38.1542|-93.3908|||Warsaw|MO
 n358029982|Fairview Church|38.0014|-93.1330|||Cross Timbers|MO
-n358030296|Flat Creek Church|38.6300|-93.1335|||Sedalia|MO
+n358030296|Flat Creek Church|38.6300|-93.1335|baptist|30501 Carpenter Rd|Sedalia|MO|65301|(660) 343-5725
 n358030551|Fredonia Church|38.2520|-93.2877|||Warsaw|MO
 n358031013|Good Hope Church|38.3195|-93.6380|||Leesville|MO
-n358031027|Goodwill Chapel|38.6682|-93.2051|methodist||Sedalia|MO
+n358031027|Goodwill Chapel|38.6682|-93.2051|methodist|26400 Goodwill Chapel Rd|Sedalia|MO|65301|(660) 827-0690|http://www.netministries.org/see/churches.exe/ch03469
 n358031859|Harmony Church|38.0131|-93.0296|||Macks Creek|MO
-n358031861|Harmony Church|38.6422|-93.7013|||Warrensburg|MO
+n358031861|Harmony Church|38.6422|-93.7013|baptist|805 SE 251st Rd|Warrensburg|MO|64761|(660) 653-4297|https://sites.google.com/site/harmonybaptistleeton
 n358031934|Hartwell Church|38.4431|-93.9316|||Urich|MO
 n358032041|Haydens Grove Church|38.4338|-93.5122|||Windsor|MO
-n358032261|Heaths Creek Church|38.9459|-93.0919||11195 Saline J Highway|Nelson|MO|65347
+n358032261|Heaths Creek Church|38.9459|-93.0919|baptist|11195 Saline J Highway|Nelson|MO|65347
 n358032413|Hickory Chapel|38.3592|-93.4933|||Leesville|MO
 n358032446|Hickory Grove Church|38.5249|-93.7107|||Leeton|MO
 n358032476|Hickory Point Church|38.6536|-93.4760|||Green Ridge|MO
 n358032610|High Point Church|38.6025|-93.6019|||Windsor|MO
 n358032857|Hopewell Church|38.0820|-93.4860|||Warsaw|MO
-n358032859|Hopewell Church|38.8150|-93.1666|||Sedalia|MO
+n358032859|Hopewell Church|38.8150|-93.1666|baptist|17948 State Hwy EE|Sedalia|MO|65334|(660) 827-1561|http://www.hopewellbaptistchurch.org
 n358032868|Hopewell-Cumberland Church|38.3384|-93.9727|||Montrose|MO
 n358032957|Houts Chapel|38.6945|-93.8044|||Warrensburg|MO
 n358033408|Jacoby Chapel|38.8395|-93.8455|||Warrensburg|MO
-n358034009|Lake Creek Church|38.6095|-93.0819|||Sedalia|MO
+n358034009|Lake Creek Church|38.6095|-93.0819|methodist|33074 Lake Creek Rd|Sedalia|MO|65350|(660) 343-3604|https://lake-creek-united-methodist-church.hub.biz
 n358034032|Lamine Church|38.8042|-93.0488|||Sedalia|MO
 n358034309|Lick Creek Church|38.2389|-93.0441|||Laurie|MO
 n358034544|Little Buffalo Church|38.2830|-93.0153|||Gravois Mills|MO
 n358034785|Long Branch Church|38.9303|-93.8405|||Warrensburg|MO
 n358035487|McKee Chapel|38.6400|-93.3144|||Sedalia|MO
-n358035488|McKendree Church|38.9222|-93.9980|||Lake Lafayette|MO
+n358035488|McKendree Church|38.9222|-93.9980||563 McKendree Rd|Lake Lafayette|MO|64076
 n358035685|Milers Chapel|38.8953|-93.1099|||Sedalia|MO
 n358036222|Mount Calvary Church|38.3536|-93.0035|||Stover|MO
 n358036316|Mount Gilead Church|38.4036|-93.6299|||Calhoun|MO
 n358036333|Mount Herman Church|38.7747|-93.2202|||Sedalia|MO
 n358036620|Mount Olivet Church|38.4422|-93.2771|||Cole Camp|MO
 n358037111|Mount Zion Church|38.6861|-93.7158|||Warrensburg|MO
-n358037121|Mount Zion Church|38.8292|-93.6830|||Warrensburg|MO
-n358037125|Mount Zion Church|38.8914|-93.4980|||Concordia|MO
-n358037688|New Bethel Church|38.6195|-93.2669|||Sedalia|MO
+n358037121|Mount Zion Church|38.8292|-93.6830|baptist|313 State Hwy V|Warrensburg|MO|64093
+n358037125|Mount Zion Church|38.8914|-93.4980||951 NE State Hwy Nn|Concordia|MO|65351
+n358037688|New Bethel Church|38.6195|-93.2669|methodist|31480 Highway 65|Sedalia|MO|65301|(660) 343-5440
 n358038364|Oak Grove Church|38.4053|-93.5952|||Calhoun|MO
 n358038509|Old Baptist Church|38.0554|-93.2810|baptist||Cross Timbers|MO
-n358038654|Olive Branch Church|38.7728|-93.1316|||Sedalia|MO
-n358039006|Parks Chapel|38.2961|-93.5716|||Leesville|MO
+n358038654|Olive Branch Church|38.7728|-93.1316|baptist|20657 State Hwy O|Sedalia|MO|65301|(660) 827-4529
+n358039006|Parks Chapel|38.2961|-93.5716|baptist|1023 SE 450th Rd|Leesville|MO|64735|(660) 477-3694
 n358039503|Pleasant Hill Church|38.6342|-93.1813|||Sedalia|MO
 n358039506|Pleasant Hill Church|38.6828|-93.5827|||Warrensburg|MO
 n358039648|Pleasant Union Church|38.3967|-93.0471|||Stover|MO
-n358039665|Pleasant Valley Church|38.6447|-93.8235|||Warrensburg|MO
+n358039665|Pleasant Valley Church|38.6447|-93.8235|baptist|816 SW 401st Rd|Warrensburg|MO|64733|(660) 678-3463
 n358039932|Prairie View Church|38.6756|-93.4149|||Green Ridge|MO
 n358040018|Providence Church|38.7384|-93.0721|||Sedalia|MO
-n358040107|Range Line Church|38.9209|-93.2744|||Houstonia|MO
+n358040107|Range Line Church|38.9209|-93.2744|presbyterian|11026 Range Line Rd|Houstonia|MO|65333|(660) 568-3543|https://tricountyministries.weebly.com/range-line.html
 n358040867|Saint Johns Church|38.8039|-93.9163|||Warrensburg|MO
 n358041337|Sanctified Church|38.5236|-93.6785|||Leeton|MO
 n358041605|Shady Grove Church|38.2961|-93.4963|||Leesville|MO
@@ -85,24 +85,24 @@ n358041669|Shawnee Bend Church|38.2550|-93.4083|||Warsaw|MO
 n358041833|Shiloh Church|38.6103|-93.7741|||Warrensburg|MO
 n358042483|Spring Fork Church|38.5895|-93.2135|||Sedalia|MO
 n358042488|Spring Grove Church|38.3195|-93.4180|||Warsaw|MO
-n358043801|Tebo Church|38.3559|-93.5633|||Leesville|MO
+n358043801|Tebo Church|38.3559|-93.5633|||Leesville|MO||(660) 477-3482|http://www.churchfinder.com
 n358044073|Trinity Chapel|38.3157|-93.0254|||Stover|MO
 n358044141|Turkey Creek Chapel|38.2220|-93.2855|||Warsaw|MO
 n358044238|Union Church|38.4267|-93.2330|||Cole Camp|MO
 n358044244|Union Church|38.8586|-93.0713|||Sedalia|MO
 n358044972|Wallace Chapel|38.9617|-93.7777|||Warrensburg|MO
-n358046109|Woods Chapel|38.8881|-93.9694|||Lake Lafayette|MO
+n358046109|Woods Chapel|38.8881|-93.9694||813 NW Highway 131|Lake Lafayette|MO|64076|(816) 797-4931|https://woodschapelodessa.church/
 n358046239|Yeager Church|38.2650|-93.2038|||Warsaw|MO
 n358046378|Zion Hill Church|38.9339|-93.6624|||Concordia|MO
 n358046869|Blackwater Church|38.8908|-93.4660|||Concordia|MO
 n358046892|Immanuel Church|38.8281|-93.5813|||Warrensburg|MO
 n358046896|Liberty Church|38.5439|-93.5858|||Windsor|MO
-n358046909|Memorial Church|38.8706|-93.0894|||Sedalia|MO
-n358046914|Mount Pleasant Church|38.3434|-93.3263|||Lincoln|MO
+n358046909|Memorial Church|38.8706|-93.0894|baptist|13998 State Hwy Z|Sedalia|MO|65347|(660) 827-3699|https://memorialbaptist.com
+n358046914|Mount Pleasant Church|38.3434|-93.3263||23758 Mount Pleasant Ave|Lincoln|MO|65355|(660) 547-2201
 n358046928|Oak Grove Church|38.9272|-93.7155|||Warrensburg|MO
 n358046931|Oak Hill Church|38.7064|-93.6208|||Warrensburg|MO
 n358046940|Pleasant Valley Church|38.2078|-93.7994|||Deepwater|MO
-n358046956|Rock Springs Bible Church|38.7750|-93.9991|nondenom||Holden|MO
+n358046956|Rock Springs Bible Church|38.7750|-93.9991|nondenom|1336 NW 50th Rd|Holden|MO|64040
 n358046962|Stones Chapel|38.3242|-93.9680|||Montrose|MO
 n358046965|Sunnyside Church|38.3714|-93.4252|||Lincoln|MO
 n358046979|Wiseman Church|38.0920|-93.0905|||Cross Timbers|MO
@@ -114,9 +114,9 @@ n358054891|Freedom Church|38.1123|-93.4666|||Warsaw|MO
 n358055947|Pearson Branch Church|38.1298|-93.0041|||Greenview|MO
 n358055952|Shady Grove Church|38.1525|-93.0927|||Warsaw|MO
 n358055953|New Hope Church|38.1534|-93.0988|||Warsaw|MO
-n358055954|Cable Ridge Church of Christ|38.1864|-93.0741|churchofchrist|26 State Rte FF|Edwards|MO|65326
-n358055965|Edmonson Church|38.2914|-93.2063|||Warsaw|MO
-n358055966|Mount Hulda Church|38.3606|-93.1794|||Cole Camp|MO
+n358055954|Cable Ridge Church of Christ|38.1864|-93.0741|churchofchrist|26 State Rte FF|Edwards|MO|65326|(660) 619-8703
+n358055965|Edmonson Church|38.2914|-93.2063|baptist|27109 Highway H|Warsaw|MO|65338|(660) 776-2075|http://edmonsonbaptist.org/
+n358055966|Mount Hulda Church|38.3606|-93.1794|lutheran|22303 Mt Hulda Ave|Cole Camp|MO|65325|(660) 668-9981
 n358055970|Victory in God Chapel|38.2872|-93.2871|||Warsaw|MO
 n358062405|Mount Zion Baptist Church|38.2172|-93.6397|baptist||Brownington|MO
 n358062407|Mount Zion United Methodist Church|38.2181|-93.6385|methodist||Brownington|MO
@@ -128,100 +128,282 @@ n358067718|High Hill Church|38.1064|-93.6930|||Lowry City|MO
 n358067895|Kidds Chapel|38.1078|-93.8294|||Lowry City|MO
 n358067954|Landecker Church|38.1375|-93.6674|||Lowry City|MO
 n358068291|Mount Zion Church|38.0517|-93.9324|||Rockville|MO
-n358068474|Park Grove Church|38.1900|-93.6852|||Lowry City|MO
-n358069069|Valley Center Church|38.1850|-93.7594|||Lowry City|MO
+n358068474|Park Grove Church|38.1900|-93.6852|||Lowry City|MO|64763|(206) 972-3613|http://www.parkgrovechristianchurch.com/
+n358069069|Valley Center Church|38.1850|-93.7594|ucc|930 NE 1126 Rd|Lowry City|MO|64740|(417) 644-7390|http://www.ucc.org
 n358070304|Shady Grove Church|38.1200|-93.5891|||Lowry City|MO
 n358070313|Goshen Church|38.0628|-93.5171|||Warsaw|MO
-n358070323|First Assembly of God Church|38.0761|-93.7024|pentecostal||Osceola|MO
+n358070323|First Assembly of God Church|38.0761|-93.7024|pentecostal|3845 Old Hwy 13|Osceola|MO|64776|(417) 646-2254|http://www.osceolafirstag.org/
 n358071018|Bear Creek Church|38.0631|-93.6048|||Osceola|MO
 n358071026|Pleasant Mound Church|38.0848|-93.6899|||Osceola|MO
 n358083362|Wright Creek Church|38.1745|-93.5977|||Lowry City|MO
-n3893962261|First United Methodist Church|38.6825|-93.2490|methodist||Sedalia|MO
-n3897094402|New Hope Baptist Church|38.6968|-93.2197|baptist||Sedalia|MO
+n3893962261|First United Methodist Church|38.6825|-93.2490|methodist|1701 W 32nd St|Sedalia|MO|65301|(660) 827-2993|http://firstsayyes.com/
+n3897094402|New Hope Baptist Church|38.6968|-93.2197|baptist|664 E 16th St|Sedalia|MO|65301|(660) 826-6277|http://newhopesedalia.com/
 n5455174321|Christian Witness Center|38.2523|-93.2329||29752 Aloha Drive|Edwards|MO|63526
 n9916124597|Sawmill Chapel|38.0983|-93.5705|||Osceola|MO
-r9964049|First Christian Church|38.7662|-93.7397|disciples||Warrensburg|MO
-w1074981977|Immanuel Church|38.4503|-93.3710|||Lincoln|MO
+o100441527333990|Faith Fellowship Sedalia|38.6856|-93.2446||2903 Aaron Ave|Sedalia|MO|65301|(660) 851-4144|http://faithfellowshipsedalia.org/
+o104774293701358|Gospel Light Fellowship|38.3471|-93.3303||19996 McDaniel Rd|Warsaw|MO|65338|(660) 547-3425
+o110995671845629|St Ann's Catholic Church|38.2497|-93.3990|catholic|30455 W Dam Access Rd|Warsaw|MO|65355|(660) 438-3844|http://www.stannwarsawmo.org/
+o111598099988927|La Senda Antigua, Sedalia MO|38.7096|-93.2233|pentecostal|101 S Washington Ave|Sedalia|MO|65301||http://www.lsaaustin.org/
+o112852905215493|Bethany Baptist Church|38.7162|-93.2405|baptist|500 N Park Ave|Sedalia|MO|65301|(660) 826-8743|http://bethanybaptistsedalia.org/
+o113329019985647|Grace Fellowship|38.7000|-93.2182||723 E 13th St|Sedalia|MO|65301|(660) 851-0257|https://sedaliagracefellowship.churchcenter.com/giving
+o114238953534198|Calvary Baptist Church|38.6977|-93.2396|baptist|1015 W 16th St|Sedalia|MO|65301|(660) 826-5011|http://www.cbcsedalia.org/
+o11514158102104|Victory Christian Center|38.4096|-93.7454||52 NE 300th Rd|Clinton|MO|64735|(660) 885-6449|http://vccclintonmo.com
+o116653600571457|First Baptist Church of Sweet Springs|38.9635|-93.4162|baptist|104 Main St|Sweet Springs|MO|65351|(660) 596-6414|https://fbcsweetsprings.churchcenter.com/giving/
+o118677692476652|Clinton Christian Fellowship Church|38.4350|-93.7552||474 NW 51st Rd|Clinton|MO|64735|(660) 885-4415
+o11892035270041|Crosspoint Baptist Church|38.7650|-93.5653|baptist|801 Deerbrook Dr Ste B|Knob Noster|MO|65336||http://crosspointkn.org/
+o119571546942568|St. Paul's Episcopal Church - Clinton, Missouri|38.3663|-93.7436|episcopal|1837 E Ohio St|Clinton|MO|64735||https://stpaulsepiscopal.diowestmo.org/
+o119951890704345|First Christian Church (Sweet Springs, Missouri)|38.9628|-93.4192|disciples||Sweet Springs|MO||(660) 335-4124|http://www.disciples.org/congregation/listing/first-christian-church-562/claim
+o120590746926024|Fristoe Cowboy Church|38.1171|-93.2775||23201 Highway CC|Warsaw|MO|65355|(660) 221-8566
+o125887285778146|Straight Up Ministries|38.3794|-93.7583||905 N Price Ln|Clinton|MO|64735|(660) 383-1331
+o126293277379009|First Baptist Church|38.0435|-93.7018|baptist|555 Walnut St|Osceola|MO|64776|(417) 646-2204|http://osceolafirstbc.com/
+o12652427508918|LCMS-Rural & Small Town Mission|38.9875|-93.5681||205 S Main St|Concordia|MO|64020|(660) 463-9400|http://www.lcms.org/rstm
+o12715680365891|Sedalia SDA Church|38.6954|-93.1429|adventist|29525 US-50|Sedalia|MO|65301|(660) 826-8951|http://Sedaliamo.adventistchurch.org/
+o128216714372177|United Methodist Church|38.2420|-93.3803|methodist|154 W Washington St|Warsaw|MO|65355|(660) 438-6261|https://youtube.com/@firstchurchwarsaw
+o129623514713346|FBC Annex|38.7432|-93.7339||1302 S Maguire St|Warrensburg|MO|64093||https://fbcwburg.org/
+o130310523579041|Deep Waters Church International|38.7525|-93.7271||800 S Mitchell St|Warrensburg|MO|64093|(660) 429-1541|http://www.pcg.org
+o135374832327943|Rolling Meadows Christian Church|38.9943|-93.9182||10406 Odessa Cemetery Rd|Odessa|MO|64076|(816) 661-7397|https://rmccsaints.com/
+o137860721157214|New Life Church: Concordia|38.9943|-93.5759||401 Redbud St|Concordia|MO|64020|(816) 690-3514|http://www.nlckc.com/concordia
+o138108820416639|Holy Cross Lutheran Church|38.9630|-93.4143|lutheran|506 S Elm St|Sweet Springs|MO|65351|(660) 463-7869|http://holycrosslutheran-emma-mo.com
+o143819109459811|Antioch Baptist Church|38.5530|-93.3362|baptist|35865 State Rte E|Green Ridge|MO|65332
+o14473378879587|Real Life Church|38.6904|-93.2296|pentecostal|110 W 24th St|Sedalia|MO|65301|(660) 826-5330|http://www.rlcsedalia.com
+o145113974983773|La Monte Baptist Church SBC|38.7655|-93.4221|baptist|1005 Midland St|La Monte|MO|65337|(660) 347-5412
+o146873452908477|Olive Hill Amish Mennonite Church|38.7717|-93.1419|mennonite|Olive Branch Rd|Sedalia|MO|65301|(660) 827-3495
+o147471866448413|Warsaw Christian Church|38.2404|-93.3788||320 State St|Warsaw|MO|65355|(660) 438-5312|https://warsawchristian.church/
+o147948801421588|Norris Methodist Church|38.5192|-93.8957|methodist|1093 NW Highway O|Blairstown|MO|64726|(660) 498-3426
+o148785787743177|Faith Lutheran Church|38.7603|-93.5617|lutheran|507 S Washington Ave|Knob Noster|MO|65336|(660) 563-5973|https://www.lcms.org/
+o149604090219443|Holden United Methodist Church|38.7096|-93.9821|methodist|605 E 10th St|Holden|MO|64040|(816) 732-4718|http://www.holdenumc.org/
+o149901058421422|Church of the Nazarene|38.2421|-93.3676|nazarene|712 Elm Dr|Warsaw|MO|65355|(660) 438-7450|http://www.nazarene.org
+o154347228082397|New Life Fellowship|38.7156|-93.9902|baptist|400 S Main St|Holden|MO|64040||https://www.nlfhmo.org
+o156400100365802|Agape Christian Fellowship|38.9792|-93.5694||911 S Gordon St|Concordia|MO|64020|(660) 463-8065
+o158833906234583|Community of Christ|38.3685|-93.7539|churchofchrist|108 Pawnee St|Clinton|MO|64735|(660) 885-8273|http://www.cofchrist.org
+o160721430001891|Holy Cross Lutheran Church|38.5118|-93.1338|lutheran|11357 Lake Creek Ave|Cole Camp|MO|65325|(660) 668-3664|http://www.holycrosslutheranchurchcolecamp.weebly.com/
+o163876941406327|Colony Baptist Church|38.2363|-93.1499|baptist|30740 Elk Dr|Edwards|MO|65326|(573) 345-3513
+o164995856926254|Charity Christian Revival Center|38.7610|-93.5326||1110 NE 55|Knob Noster|MO|65336|(660) 460-0222|https://charity.churchcenter.com/pages/home
+o165700887826813|First Baptist Church of Houstonia|38.9057|-93.3632|baptist||Houstonia|MO||(660) 568-3423
+o170133286780939|Dial A Devotion|38.9847|-93.5685||401 S Main St|Concordia|MO|64020|(660) 463-7595|http://www.dialadevotion.com
+o170833910338777|First Christian Church|38.7166|-93.9897|disciples|301 S Main St|Holden|MO|64040|(816) 699-6711|http://www.first-christian-church.org/
+o170914079174312|JC Cowboy Church|38.7812|-93.7921||124 NW 251 Rd|Warrensburg|MO|64093|(660) 909-1936|https://rockingjccowboychu.wixsite.com/jc-cowboy-church
+o173046194604284|Otterville Presbyterian Church|38.6997|-93.0022|presbyterian||Otterville|MO|65348|(660) 366-4280
+o175197250902599|St. John United Church of Christ|38.9775|-93.4949|ucc|208 N Elm St|Emma|MO|64020
+o180063988513096|Hopewell Baptist Church|38.0470|-93.7022|baptist|40380 Shiloh Ave|Osceola|MO|65355
+o1803615836991|St Catherines Catholic Church|38.0427|-93.7023|catholic|584 Walnut St|Osceola|MO|64776|(660) 885-4523
+o180468061368316|HOPE of Lake Lafayette|38.9487|-93.9560||Lafayette County|Lake Lafayette|MO|64076|(816) 699-0100|http://www.HOPEofLakeLafayette.com/
+o180751454018208|First Baptist Church|38.1392|-93.7299|baptist|500 S Griswold St|Lowry City|MO|64763|(417) 644-2942|http://www.firstlowrycity.com/
+o181938886663965|Encounter Church|38.7225|-93.2424||1201 North William Parkhurst Dr|Sedalia|MO|65301|(660) 827-0020|https://www.encounterchurch.ag/
+o184108797631747|Lyric House Church|38.7179|-93.9907||123 W 2nd St|Holden|MO|64040|(816) 405-7967|https://www.thelyrichousechurch.com/
+o186914361248600|Primera Iglesia Bautista|38.7054|-93.2148|baptist|600 S Summit Ave|Sedalia|MO|65301|(660) 826-0621|https://primer-iglesia-bautista-hispana.hub.biz|||es
+o187908114101160|Living Waters Assembly of God|38.7037|-93.2543|pentecostal|909 S State Fair Blvd|Sedalia|MO|65301|(660) 826-9236|https://ag.org/church
+o189040304453478|New Salem Baptist Church|38.9588|-93.2098|baptist|25328 116th Trl|Marshall|MO|65340|(660) 879-4470|http://newsalembaptistchurchmarshall.com/
+o189595540767650|Burns Chapel|38.7128|-93.2253||207 E Pettis St|Sedalia|MO|65301|(660) 826-8614
+o189744738993718|Holden FBC|38.7136|-93.9909|baptist|601 S Market St|Holden|MO|64040|(816) 732-4222|http://holdenfbc.org/
+o189841172677902|First Christian Church|38.7104|-93.2507|disciples|200 S Limit Ave|Sedalia|MO|65301|(660) 826-5300|http://first4god.com/
+o191595745779165|Life Ministries|38.3667|-93.7753|||Clinton|MO|||http://www.lifeministries.church/
+o19240451306192|Souls Harbor Worship Center|38.3099|-93.5456||11521 E Hwy 7|Tightwad|MO|64735|(660) 477-0144
+o194126338306430|Church of the Brethren|38.7443|-93.7262|mennonite|702 E Hale Lake Rd|Warrensburg|MO|64093|(660) 747-6216|http://warrensburgcob.com/
+o194888083967363|Enon Baptist Church|38.8490|-93.9899|baptist|541 NW|Holden|MO|64040|(816) 732-4561|http://enonchurch316.wixsite.com/joinus
+o197215788075378|Catholic Church|38.3640|-93.7706|catholic|400 E Wilson St|Clinton|MO|64735|(660) 885-5791
+o197383446835969|Tabernacle Church Ozark|38.4976|-93.1824||27497 Highway Jj|Cole Camp|MO|65325|(660) 668-3996
+o198490976498453|Olive Branch Baptist Church-Sedalia|38.7026|-93.2509|baptist|20657 Highway O|Sedalia|MO|65301|(660) 827-4714
+o200798456050754|New Life United Pentecostal Church|38.7085|-93.7341|pentecostal|354 S Division|Warrensburg|MO|64093|(660) 429-2256|http://www.upci.org/
+o201489918470356|Saint Peter and Paul Catholic Church|38.4603|-93.2202|catholic|15042 Chat Ave|Cole Camp|MO|65325|(660) 668-3952|https://cole-camp-mo.opendi.us/428310.html
+o202575715805014|Parkway Freewill Baptist Church|38.7120|-93.2409|baptist|124 S Park Ave|Sedalia|MO|65301|(660) 827-1832|http://parkwayfreewillbaptistchurchse.godaddysites.com/
+o202864509001711|The Back Room|38.3637|-93.7715|methodist|601 S 4th St|Clinton|MO|64735|(660) 885-5597|http://www.clintonmethodist.com/
+o204332668832785|Emmet Avenue Baptist Church|38.7138|-93.2064|baptist|400 E Walnut St|Sedalia|MO|65301|(660) 624-4866
+o207173032335063|Climax Springs Family Worship Center|38.1033|-93.0231||12607 N State Highway 7|Climax Springs|MO|65324|(573) 260-3998
+o210808429497890|Concordia United Methodist Church|38.9798|-93.5674|methodist|902 S Orange St|Concordia|MO|64020|(816) 616-4015
+o211904812616236|Mt. Zion Apostolic Temple|38.7684|-93.5544|pentecostal|207 E Allen St|Knob Noster|MO|65336|(660) 429-9008
+o212794598225592|Kingdom Life Church|38.6895|-93.2341||507 W 24th St|Sedalia|MO|65301|(660) 826-3739|http://www.kingdom-life-church.com/
+o213572591337603|Good Hope Baptist Church|38.3181|-93.6103|baptist|806 SE Highway 7|Clinton|MO|64735|(660) 477-3508|http://www.goodhopebaptistchurch.com
+o213696430433161|Calhoun Baptist Church|38.4647|-93.6254|baptist|301 NE Hwy V|Calhoun|MO|65323|(660) 694-3630|http://www.calhounbaptist.org/
+o215083922098735|Warsaw Community of Christ|38.2506|-93.3717||130 Lillie Ln|Warsaw|MO|65355|(660) 473-1624|http://warsawcofchrist.org
+o217470009282953|Bethel Family Church|38.7068|-93.2273||120 E 5th St|Sedalia|MO|65301|(660) 829-0919|http://bfcsedalia.org/
+o217642456814899|Faith Baptist Church|38.1033|-93.0232|baptist|12607 N State Highway 7|Climax Springs|MO|65324|(573) 347-2404|https://faithniles.com
+o2197927396604|Church of Christ|38.7004|-93.2399|churchofchrist|1333 S Stewart Ave|Sedalia|MO|65301|(660) 826-1762|http://church-of-christ.org
+o21986207100348|Community of Christ|38.7156|-93.9885||401 S Pine St|Holden|MO|64040|(816) 833-1000|http://www.cofchrist.org
+o2199573192363|Abundant Harvest Worship Center|38.6853|-93.2220||2825 S Ingram Ave|Sedalia|MO|65301|(660) 827-5153
+o22056496394107|Calvary Baptist Church|38.7495|-93.5572|baptist|1600 S State St|Knob Noster|MO|65336|(660) 563-2379|https://cbckn.org
+o22084228454256|Save Our World Ministries|38.3800|-93.7748||922 N Main St|Clinton|MO|64735|(660) 885-4730
+o22341760320621|Assembly of God Church|38.9692|-93.4125|pentecostal|301 James St|Sweet Springs|MO|65351|(660) 335-4737|http://www.ag.org
+o223999868309172|Concordia Baptist Church|38.9900|-93.5737|baptist|406 W 1st St|Concordia|MO|64020|(660) 463-7292|http://fbcdecatur.com/
+o225101626483888|St Paul's Lutheran Church|38.9847|-93.5685|lutheran|401 S Main St|Concordia|MO|64020|(660) 463-2291|http://www.stpaulsconcordia.org/
+o225659980108498|The Summit Church|38.3801|-93.7562|pentecostal|1004 E Sedalia Ave|Clinton|MO|64735||http://www.thesummitclinton.com/
+o225985506440394|High Point Baptist Church|38.6046|-93.7178|baptist|793 SE 1000th Rd|Leeton|MO|64761|(660) 647-2218|http://highpointbaptist.church/ministries
+o230283194486838|Warsaw Bible Church|38.2549|-93.4083|nondenom|16155 Waggoner Rd|Warsaw|MO|65355|(660) 438-9539|http://www.warsawbiblechurch.org/
+o230924700615901|Wards Memorial Baptist Church|38.7135|-93.2278|baptist|412 N Osage Ave|Sedalia|MO|65301|(660) 826-5366|https://wards-memorial-baptist-church.hub.biz
+o231200313842760|Harris Baptist Church|38.8247|-93.6903|baptist||Warrensburg|MO
+o233105161010417|Faith Baptist Church|38.6902|-93.2226|baptist|2331 S Ingram Ave|Sedalia|MO|65301|(660) 827-1394|http://www.faithbaptistsedalia.org/
+o233368116901848|New Horizon Presbyterian Church|38.9747|-93.9524|presbyterian|4266 Highway 131|Odessa|MO|64076|(816) 427-2512|http://www.newhorizonchurchodessa.org/
+o234768557983302|Lincoln and Hickory Chapel United Methodist Church|38.3912|-93.3387|methodist|217 W Main St|Lincoln|MO|65338|(660) 547-2223|http://lincolnhickory.weebly.com/
+o236169848598416|First Baptist Church|38.6328|-93.0326|baptist|4012 Black Jack Rd|Otterville|MO|65348|(660) 366-4772|http://www.fbcotterville.com
+o240432834466812|Faith Assembly of God|38.9944|-93.5760|pentecostal|401 Redbud Rd|Concordia|MO|64020|(660) 463-2754|http://www.103271.agchurches.org
+o240861585375173|Assembly of God Church|38.2413|-93.3682|pentecostal|703 Elm Dr|Warsaw|MO|65355|(660) 438-6244|http://www.warsawag.com/
+o242314611408966|Countryside Church of the Nazarene|38.8568|-93.8912|nazarene|614 NW M Hwy|Centerview|MO|64019|(660) 747-3207|https://www.countrysidenaz.com/
+o24234021045283|Encounter Church|38.7696|-93.7233||607 Burkarth Rd|Warrensburg|MO|64093|(660) 827-0020
+o243449715956086|CrossFire Cowboy Church|38.9641|-93.4180||324 S Miller St|Sweet Springs|MO|65351|(660) 221-5714
+o243878927620363|Northeast Baptist Church|38.3734|-93.7661|baptist|619 E Lincoln St|Clinton|MO|64735|(660) 885-5277|http://www.nebchurch.org/
+o245089930039606|Lighthouse Family Church- Climax Springs, MO|38.0978|-93.0618||15521 MO-7|Climax Springs|MO|65324|(417) 322-3175
+o245569044454242|Calvary Chapel Truman Lake|38.3627|-93.6478|nondenom|586 E Highway 7|Clinton|MO|64735||http://cctrumanlake.com/
+o246544583075589|Green Ridge Baptist Church|38.6230|-93.4098|baptist|301 N Main St|Green Ridge|MO|65332
+o247122878753835|Crossroads Church of the Nazarene|38.2512|-93.7835|nazarene|1003 Carriage Dr|Deepwater|MO|64740|(660) 696-2205|https://churchesinusa.com/church/crossroads_church-nazarene_parsonage/120461591303406
+o248567801243136|Warren Street Methodist Episcopal Church|38.7619|-93.7447|methodist||Warrensburg|MO
+o248818616547160|Victory Church|38.3654|-93.7513|pentecostal|1506 E Ohio St|Clinton|MO|64735|(660) 885-8116|http://victorychurch660.com/
+o250566427095880|Immaculate Conception Catholic Church|38.2603|-93.9831|catholic|606 Kansas Ave|Montrose|MO|64770|(660) 693-4651|http://www.diocese-kcsj.org
+o252283423378152|Church of the Nazarene|38.3603|-93.7635|nazarene|907 S 8th St|Clinton|MO|64735|(228) 327-6209|http://www.nazarene.org/
+o253148975614851|Maplewood Church|38.7046|-93.1234||25396 Highway O|Sedalia|MO|65301|(660) 827-0532|http://www.maplewood-church.com/
+o253482146020806|Deepwater Presbyterian Church|38.2610|-93.7754|presbyterian|411 C St|Deepwater|MO|64740||https://www.pcusa.org/congregations/4260/
+o253685081660325|Christian Church|38.3669|-93.7544||1201 E Ohio St|Clinton|MO|64735|(660) 885-4384|https://www.venmo.com/u/ClintonChristianChurch
+o254575782050847|Mt. Moriah Church|38.4734|-93.6903||803 NE Highway AC|Calhoun|MO|65323|(660) 525-2626|http://www.reverbnation.com/theglorysingers4
+o255009026556201|Poplar Baptist Church|38.3124|-93.3385|baptist|25668 Poplar Church Ave|Warsaw|MO|65355|(660) 438-3050
+o255015653829987|Covenant Church of Holden|38.8183|-93.9929||298 131 Hwy|Holden|MO|64040|(816) 850-3920|https://covenantchurchholden.com/about/time-and-locations/
+o255544418156555|True Vine Fellowship COGIC|38.7159|-93.2291|pentecostal|600 W.T. Morris Ave|Sedalia|MO|65301|(660) 826-2924|http://www.tvfellowship.co/
+o255713475753286|Kingdom of God Christian Center|38.7661|-93.7394||123 E Gay St|Warrensburg|MO|64093|(660) 441-3620|http://www.kogchristiancenter.com
+o256690596535013|Heartland Church|38.8680|-93.5441||777 NE State Hwy 23|Knob Noster|MO|65336|(660) 563-3810|http://www.heartlandchurchknobnoster.com/
+o258401148470459|First Presbyterian Church|38.7147|-93.9898|presbyterian|501 S Main St|Holden|MO|64040
+o25854282052434|New Life Baptist Church|38.3773|-93.7723|baptist|701 N 3rd St|Clinton|MO|64735|(816) 258-1399|http://nlbc-clinton.com/
+o259961810780564|Community of Christ|38.7540|-93.7276|churchofchrist|700 S Mitchell St|Warrensburg|MO|64093|(660) 747-3835|http://www.cofchrist.org
+o260414786115428|Crossroads Church of God|38.7024|-93.1995|pentecostal|Madison Ave|Sedalia|MO|65301|(660) 619-7530
+o260949278829665|First United Methodist Church of Ionia|38.5053|-93.3234|methodist|5th & Main St|Ionia|MO|65335|(660) 668-3051|http://www.ioniaumc.org/
+o261472614387581|Bethel United Church of Christ|38.9815|-93.5696|ucc|710 S Gordon St|Concordia|MO|64020|(660) 463-7500|http://www.ucc.org
+o263966055486523|Brauersville Immanuel/Pyrmont Trinity Lutheran Church|38.4677|-93.1203|lutheran|31247 Highway Ad|Cole Camp|MO|65325|(660) 668-3585|http://immanueltrinitychurches.webs.com/
+o267821933993742|Evening Shade Mennonite Church|38.1960|-93.3329|mennonite|33949 Yoder Ave|Warsaw|MO|65355|(660) 438-3924
+o269004253767387|St Paul's Lutheran Church|38.4571|-93.2040|lutheran|205 W Jefferson St|Cole Camp|MO|65325|(660) 668-3537|http://www.stpauls.me/
+o270070362739290|Worship House|38.7067|-93.2193||701 E 5th St|Sedalia|MO|65301|(660) 287-7911|http://worshiphouse.org/
+o27034601331278|Lowry City Church of God Holiness|38.1382|-93.7212|pentecostal|605 E 5th St|Lowry City|MO|64763|(417) 644-2614
+o27181997728546|Life Naz Warrensburg|38.7464|-93.7305|nazarene|603 E Hale Lake Rd|Warrensburg|MO|64093|(660) 747-8949|http://www.wburgnaz.com/
+o276089693156084|The Church of Living Water|38.3321|-93.3412||24498 Highway 65|Warsaw|MO|65355|(660) 223-1789|http://theclw.org/
+o279773490593622|Knob Noster United Methodist Church|38.7641|-93.5560|methodist|106 E Wimer St|Knob Noster|MO|65336|(660) 563-2724|https://www.knobnosterumc.org/
+o31910279639311|Base Chapel|38.7366|-93.5744||100 Gray Ln|Whiteman Air Force Base|MO|65305|(660) 687-3652|https://sites.google.com/view/whiteman-spirit-chapel/home
+o36116397163359|First Baptist Church Of Leeton|38.5834|-93.6934|baptist|100 N Wall St|Leeton|MO|64761|(660) 653-4363|http://www.fbcleeton.org/
+o37448898902286|Iglesia Pentecostal Ebenezer|38.6964|-93.2274|pentecostal|1701 S Lamine Ave|Sedalia|MO|65301|||||es
+o40503581871142|Unity of the Lakes|38.1574|-93.2968||34948 US-65|Warsaw|MO|65355|(660) 438-6235|http://www.unity.org
+o41259077725862|Cornerstone Baptist Church|38.7003|-93.3220|baptist|19856 Highway Y|Sedalia|MO|65301|(660) 827-4833|http://www.cornerstonesedalia.com/
+o42432769759776|Liberty Life Center|38.6884|-93.2465||1501 Driftwood Dr|Sedalia|MO|65301|(660) 281-7404|http://www.libertylifesedalia.org/
+o43615846602207|Bible Baptist Church|38.3666|-93.7608|baptist|903 E Ohio St|Clinton|MO|64735|(660) 885-8762|http://www.bbcbismarck.o-f.com
+o47764830128303|Lifepointe Church|38.7068|-93.2639|baptist|2921 W Broadway Blvd|Sedalia|MO|65301|(660) 851-0680|https://lifepointe.ws
+o48504536344990|First Church Of The Sith Order|38.7577|-93.5574||705 S State St|Knob Noster|MO|65336
+o48624262297905|River Church|38.2705|-93.3682||28863 Commercial Ave|Warsaw|MO|65355|(660) 438-5749|https://www.rcwarsaw.org/
+o49479279260241|Discover Church of Sedalia|38.6698|-93.2671||23000 State Hwy B|Sedalia|MO|65301|(660) 826-8712
+o50162508320774|Celebration Center|38.6830|-93.2492||1701 W 32nd St|Sedalia|MO|65301|(660) 827-2993|http://firstsayyes.com
+o50779900933007|Pillar Church Warrensburg|38.7633|-93.7419||130 W Pine St|Warrensburg|MO|64093|(816) 743-1641|https://www.youtube.com/@pillarchurchwarrensburg
+o50849341258618|Word of Life Evangelical Christian Church|38.6756|-93.2407||3851 S Park Ave|Sedalia|MO|65301|(660) 281-7206|http://www.wolsedalia.com/
+o52355220802242|forward community church|38.7261|-93.9946|nondenom|298 SW State Highway 131|Holden|MO|64064|(816) 732-4281|http://www.forwardcommunitychurch.org
+o53040941740080|Valor Church|38.7650|-93.5567||103 W McPherson St|Knob Noster|MO|65336|(660) 687-0070|http://www.valorchurch.net/
+o53139459743045|Lakeside Chapel|38.3152|-93.4410||25923 Macks Camp Ave|Warsaw|MO|65355|(660) 438-2619|https://www.facebook.com/Lakside.Chapel/
+o53948083845251|Chilhowee Baptist Church|38.5887|-93.8540|baptist|101 N|Chilhowee|MO|64733|(660) 678-2701|http://www.chilhoweebaptist.org/
+o5450900484385|Christ Church Sedalia|38.7028|-93.1966|baptist|2500 E Broadway Blvd|Sedalia|MO|65301|(660) 888-4588|https://christchurchsedalia.com/
+o55260108911618|Bethel Baptist Church|38.6994|-93.7345|baptist|416 MO-13|Warrensburg|MO|64093|(660) 747-2173|https://bbcwarrensburg.church/
+o5646092990438|Freedom Tabernacle Full Gospel|38.0514|-93.6926|pentecostal|460 Truman Rd|Osceola|MO|64776|(417) 321-1714
+o56903322411780|Cedar Grove Christian Church|38.7752|-93.7972||1195 NW 271st Rd|Warrensburg|MO|64071|(660) 584-6218
+o57648294688964|Church on the MOVE|38.6858|-93.2293||2805 S Ohio Ave|Sedalia|MO|65301|(660) 826-4556|http://www.upcchurchonthemove.com/
+o57724280959778|St Patrick Catholic Church|38.7129|-93.9924|catholic|703 S Olive St|Holden|MO|64040|(816) 540-4563|https://www.stpatrickholden.org
+o58134742907320|Quarles Baptist Church|38.4721|-93.7543|baptist|785 N Highway 13|Clinton|MO|64735|(660) 351-3192
+o5843639750460|Faith Lutheran Church|38.2450|-93.3612|lutheran|1201 Dogwood|Warsaw|MO|65355|(660) 438-6948|http://www.faithwarsaw.com/
+o59643935581023|Trinity Lutheran Church|38.3663|-93.7329|lutheran|1267 E Hwy 7|Clinton|MO|64735|(660) 885-4728|http://www.trinityclintonmo.com/
+o61330598841681|Osceola Community Church|38.0452|-93.7053|nondenom||Osceola|MO|64776|(417) 646-8694|https://osceolacc.org/
+o65468184696083|Immanuel Lutheran Church|38.9634|-93.4168|lutheran|110 Main St|Sweet Springs|MO|65351|(660) 335-4141|https://www.immanuelsweetsprings.com/about-us
+o65489686833678|La Monte United Methodist Church|38.7776|-93.4239|methodist|400 N Main St|La Monte|MO|65337|(660) 347-5557|http://www.umc.org/
+o65853422029419|Leeton United Methodist Church|38.5840|-93.6934|methodist|120 N Wall St|Leeton|MO|64761|(660) 653-4545
+o67818243054513|Faith Chapel|38.4561|-93.1999||1002 S Fowler St|Cole Camp|MO|65325|(660) 530-7476
+o69251364814266|Grover Park Baptist Church|38.7656|-93.7255|baptist|409 N Mitchell St|Warrensburg|MO|64093|(660) 747-7196|http://www.groverparkbaptistchurch.org
+o75116913077874|Eagle Creek Church|38.7837|-93.8163||386 NW 145th Rd|Warrensburg|MO|64093
+o77208871042234|Methodist Taylor Chapel|38.7129|-93.2257|methodist|400 N Lamine Ave|Sedalia|MO|65301|(660) 826-1980|https://www.taylorchapel.org
+o78274965683552|Mt Calvary Apostolic Church|38.7705|-93.7106|pentecostal|606 N Ridgeview Dr|Warrensburg|MO|64093|(660) 422-6861
+o78622866615915|New Hope Baptist Church|38.7094|-93.9736|baptist|1188 MO-58|Holden|MO|64040|(816) 732-4046|http://newhopeholden.com/
+o81261903259364|Grace Baptist Church|38.6808|-93.2231|baptist|3304 S Ingram Ave|Sedalia|MO|65301|(660) 826-2918|http://www.gbc-sedalia.org
+o81870187930271|Trinity Lutheran Church|38.4588|-93.2025|lutheran|104 E Butterfield Trail|Cole Camp|MO|65325|(660) 668-2364|http://trinitycolecamp.org/
+o8224889474486|Mt Moriah Mssnry Baptist Ch|38.7675|-93.5509|baptist|400 E Lucas St|Knob Noster|MO|65336|(660) 563-2094
+o85827163355349|Green Ridge Presbyterian Church|38.6178|-93.4090|presbyterian|Main Street|Green Ridge|MO|65332||http://www.pcusa.org/
+o89527851434353|Catholic Campus|38.7605|-93.7398|catholic|307 S Holden St|Warrensburg|MO|64093|(660) 747-6997|http://www.ucmcatholic.com/
+o89628902377690|His House of Worship KN|38.7647|-93.5546||105 S Jackson Ave|Knob Noster|MO|65336|(660) 624-9369
+o89781072546700|Redemption Point|38.3624|-93.7777||115 W Henry St|Clinton|MO|64735|(660) 386-0690|http://www.rp.church/
+o90896775074289|Church of Hope Centerview|38.7803|-93.8554||580 NW 105th Rd|Centerview|MO|64019|(816) 527-3059|http://churchofhope.biz/
+o93485511568728|Iglesia Pentecostal Nueva Generación|38.6979|-93.2335|pentecostal|500 W 16th St|Sedalia|MO|65301|(660) 340-6331||||es
+o93509561478992|La Monte Christian Church|38.7668|-93.4277||902 S Oak St|La Monte|MO|65337|(660) 347-5400|https://www.youtube.com/@lamontechristianchurch6534/streams
+o94655984053277|Abundant Life Christian Center|38.4562|-93.2767||15423 Centerline Ave|Cole Camp|MO|65325|(660) 525-1939|http://abundantlifecolecamp.com/
+o94773650863216|First Baptist Church|38.2626|-93.7761|baptist|500 A St|Deepwater|MO|64740|(660) 696-2483|http://www.abc-usa.org
+o96658000310071|First Baptist Church|38.7426|-93.8440|baptist|310 S Walnut St|Centerview|MO|64019|(660) 656-3518|https://www.youtube.com/channel/UC1QiXQkg1qXwbB9WNPDQV8Q/videos
+r9964049|First Christian Church|38.7662|-93.7397|disciples|101 E Gay St|Warrensburg|MO|64093|(660) 747-6815|http://www.fccwburg.com/
+w1074981977|Immanuel Church|38.4503|-93.3710|lutheran|17500 North Lincoln Rd|Lincoln|MO|65338
 w1085730111|Christ Church|38.9814|-93.3273|||Sweet Springs|MO
-w1214591947|Life Point|38.9887|-93.9533||707 South 1st Street|Odessa|MO|64076||https://www.lifepointodessa.com/
-w1224875200|Saint Matthews Church|38.9332|-93.6305|lutheran||Concordia|MO
+w1214591947|Life Point|38.9887|-93.9533||707 South 1st Street|Odessa|MO|64076|(816) 230-7273|https://www.lifepointodessa.com/
+w1224875200|Saint Matthews Church|38.9332|-93.6305|lutheran|2069 State Hwy KK|Concordia|MO|64020|(660) 463-2717|http://www.lutheranfilm.org
 w1294624902|Teays Chapel|38.2184|-93.8755|||Deepwater|MO
-w1296443088|First Christian Church of Windsor|38.5333|-93.5237|disciples|211 West Benton Street|Windsor|MO|65360
-w1296443105|Windsor United Methodist Church|38.5312|-93.5242|methodist|216 South Main Street|Windsor|MO|65360||https://www.umc.org/en/find-a-church/church/?id=71256
-w1296443139|Grace Community Church|38.5337|-93.5214|baptist|110 West Florence Street|Windsor|MO|65360||http://gracecommunitychurch-windsor.com/
+w1296443088|First Christian Church of Windsor|38.5333|-93.5237|disciples|211 West Benton Street|Windsor|MO|65360|(660) 647-3433|http://www.disciples.org/congregations/claiming-their-names/
+w1296443105|Windsor United Methodist Church|38.5312|-93.5242|methodist|216 South Main Street|Windsor|MO|65360|(660) 647-2441|https://www.umc.org/en/find-a-church/church/?id=71256
+w1296443139|Grace Community Church|38.5337|-93.5214|baptist|110 West Florence Street|Windsor|MO|65360|(660) 647-3230|http://gracecommunitychurch-windsor.com/
 w1296443147|First Baptist Church in Windsor|38.5311|-93.5259|baptist|308 South Tebo Street|Windsor|MO|65360||https://www.fbcwindsor.org/
-w1296467040|Saint Barthomew Catholic Church|38.5292|-93.5179|catholic||Windsor|MO
-w1296696877|Calvary Baptist Church|38.5374|-93.5144|baptist||Windsor|MO|||https://www.windsorcalvarybaptist.org/
+w1296467040|Saint Barthomew Catholic Church|38.5292|-93.5179|catholic|504 E Benton St|Windsor|MO|65360|(660) 885-4523
+w1296696877|Calvary Baptist Church|38.5374|-93.5144|baptist|508 N Main St|Windsor|MO|65360|(660) 647-3371|https://www.windsorcalvarybaptist.org/
 w1328739967|New Home Church|38.1788|-93.3247|||Warsaw|MO
-w1344863885|Shawnee Mound Church|38.5250|-93.7659|||Leeton|MO
+w1344863885|Shawnee Mound Church|38.5250|-93.7659||72 NW 1150 Rd|Leeton|MO|64733|(660) 885-3709
 w1368598100|迦南楼|38.2516|-93.2328|||Warsaw|MO||||||zh
-w1374189951|Houstonia Community Church|38.8993|-93.3607|nondenom||Houstonia|MO
+w1374189951|Houstonia Community Church|38.8993|-93.3607|nondenom|W 2nd St & N High St|Houstonia|MO|65333|(660) 747-0701
 w1374189952|Houstonia Baptist Church|38.9014|-93.3597|baptist||Houstonia|MO
 w1374191586|Hughesville Baptist Church|38.8397|-93.2948|baptist||Hughesville|MO
 w1382802972|Mount Moriah Church|38.7760|-93.0034|||Sedalia|MO
-w1382849321|St. Johns Church|38.4983|-93.2501|||Cole Camp|MO
+w1382849321|St. Johns Church|38.4983|-93.2501|lutheran|24295 Cheese Creek Rd|Cole Camp|MO|65325|(605) 695-8043|https://stjohnslutheranchurchcolecamp.weebly.com/
 w1382849323|Harmony Church|38.4465|-93.4644|||Windsor|MO
 w1382849325|Mount Olivet Church|38.4119|-93.5472|||Leesville|MO
-w1382849328|Zion Church|38.3834|-93.3390|||Lincoln|MO
+w1382849328|Zion Church|38.3834|-93.3390|lutheran|21011 Rotermund Ave|Lincoln|MO|65338|(660) 547-2259
 w1382849336|Drakes Chapel|38.4480|-93.7017|||Calhoun|MO
-w1382855265|Mount Tabor Church|38.9398|-93.8811|||Odessa|MO
+w1382855265|Mount Tabor Church|38.9398|-93.8811|methodist|12507 Mount Tabor Rd|Odessa|MO|64076|(816) 661-1930|http://mttaborumchurch.org/
 w1391034777|Green Ridge Church|38.0398|-93.0380|||Macks Creek|MO
-w1455054584|Parkview Christian Church|38.6970|-93.2108|||Sedalia|MO
-w1472521883|First Christian Church|38.9977|-93.9551|disciples|224 West Dryden Street|Odessa|MO|64076||http://odessafcc.com/
-w1472521895|Odessa First United Methodist Church|38.9976|-93.9526|methodist|301 South 1st Street|Odessa|MO|64076||https://www.facebook.com/profile.php/?id=61584510816269
+w1455054584|Parkview Christian Church|38.6970|-93.2108||1405 E 16th St|Sedalia|MO|65301|(660) 826-3624|http://www.parkviewsedalia.com/
+w1472521883|First Christian Church|38.9977|-93.9551|disciples|224 West Dryden Street|Odessa|MO|64076|(816) 633-7726|http://odessafcc.com/
+w1472521895|Odessa First United Methodist Church|38.9976|-93.9526|methodist|301 South 1st Street|Odessa|MO|64076|(816) 230-4926|https://www.facebook.com/profile.php/?id=61584510816269
 w1472523694|Second Baptist Church|38.9988|-93.9492|baptist||Odessa|MO
-w1472565849|Saint George Catholic Church|38.9888|-93.9554|catholic|716 South 3rd Street|Odessa|MO|64076||https://stgeorgeodessamo.org/
+w1472565849|Saint George Catholic Church|38.9888|-93.9554|catholic|716 South 3rd Street|Odessa|MO|64076|(816) 230-4127|https://stgeorgeodessamo.org/
 w1472879108|Community of Christ|38.9923|-93.9531||515 South 1st Street|Odessa|MO|64076||https://cofchrist.org/groupfinder/group-detail/164046/
-w1476354503|Bethlehem Church|38.6249|-93.2461|||Sedalia|MO
+w1476354503|Bethlehem Church|38.6249|-93.2461|baptist|31015 Wingate Rd|Sedalia|MO|65301|(660) 287-1862|https://www.sedaliabbc.org/
 w1513658537|Episcopal Chapel|38.0927|-93.5658|episcopal||Osceola|MO
 w1513658538|Restoration Chapel|38.0911|-93.5667|||Osceola|MO
 w1513658541|Community of Christ Chapel|38.0926|-93.5649|||Osceola|MO
-w238907893|First Baptist Church|38.3925|-93.3350|baptist||Lincoln|MO
+w238907893|First Baptist Church|38.3925|-93.3350|baptist|121 Locust St|Lincoln|MO|65338|(660) 547-3781
 w375591771|First Baptist Church|38.9847|-93.9544|baptist|100 State Highway OO|Odessa|MO|64076|(816) 633-5535|https://www.fbcodessa.org/
 w548628526|Iconium Church|38.1034|-93.5444|||Warsaw|MO
 w548628529|Piercing Arrow Chapel|38.1017|-93.5632|||Osceola|MO
-w549535212|Sacred Heart Catholic Church|38.7086|-93.2317|catholic|421 West 3rd Street|Sedalia|MO|65301
-w549535747|Saint Patrick Catholic Church|38.7079|-93.2243|catholic|415 East 4th Street|Sedalia|MO|65301
-w573269650|Wesley United Methodist Church|38.7052|-93.2431|methodist||Sedalia|MO
-w573304117|Katy Park Baptist Church|38.6902|-93.2381|baptist|901 West 24th Street|Sedalia|MO|65301
+w549535212|Sacred Heart Catholic Church|38.7086|-93.2317|catholic|421 West 3rd Street|Sedalia|MO|65301|(660) 827-2311|http://catholicsedalia.org/index_files/Page316.htm
+w549535747|Saint Patrick Catholic Church|38.7079|-93.2243|catholic|415 East 4th Street|Sedalia|MO|65301|(660) 826-2062
+w573269650|Wesley United Methodist Church|38.7052|-93.2431|methodist|1322 W Broadway Blvd|Sedalia|MO|65301|(660) 826-4502|https://www.youtube.com/@WesleyofSedaliaUMC
+w573304117|Katy Park Baptist Church|38.6902|-93.2381|baptist|901 West 24th Street|Sedalia|MO|65301|(660) 826-7497|http://www.katyparkbaptistchurch.org/
 w573304119|Antioch Fellowship Church|38.6894|-93.2342||507 West 24th Street|Sedalia|MO|65301
 w573361268|First Church of Christ Scientist|38.7058|-93.2275|||Sedalia|MO
-w573361288|Calvary Episcopal Church|38.7044|-93.2282|episcopal||Sedalia|MO
-w573361290|First Baptist Church|38.7055|-93.2268|baptist||Sedalia|MO
+w573361288|Calvary Episcopal Church|38.7044|-93.2282|episcopal|713 S Ohio Ave|Sedalia|MO|65301|(660) 826-4873|http://www.calvarye.org/
+w573361290|First Baptist Church|38.7055|-93.2268|baptist|200 E 6th St|Sedalia|MO|65301|(660) 826-2160|http://www.fbcsedalia.org/
 w573370945|Broadway Presbyterian Church|38.7037|-93.2301|presbyterian||Sedalia|MO
-w573370959|Saint Paul's Lutheran Church|38.7044|-93.2258|lutheran||Sedalia|MO
-w573466543|Immanuel United Church of Christ|38.7081|-93.2324|churchofchrist|418 West 4th Street|Sedalia|MO|65301
-w574238096|Broadway Baptist Church|38.7036|-93.2009|baptist||Sedalia|MO
-w574278175|East Sedalia Baptist Church|38.7067|-93.2154|baptist|1019 East 5th Street|Sedalia|MO|65301
-w574278178|Epworth Methodist Episcopal Church|38.7033|-93.2137|methodist|1124 East Broadway Boulevard|Sedalia|MO|65301
-w574314232|Our Savior Lutheran Church|38.7130|-93.2745|lutheran||Sedalia|MO
-w574598681|Christ & Trinity Lutheran Church|38.6831|-93.2563|lutheran||Sedalia|MO
-w577830229|First Baptist Church|38.3697|-93.7738|baptist||Clinton|MO
-w577996939|First Presbyterian Church|38.3705|-93.7729|presbyterian||Clinton|MO
+w573370959|Saint Paul's Lutheran Church|38.7044|-93.2258|lutheran|311 E Broadway Blvd|Sedalia|MO|65301|(660) 826-1164|http://www.sedaliasaintpauls.org/
+w573466543|Immanuel United Church of Christ|38.7081|-93.2324|churchofchrist|418 West 4th Street|Sedalia|MO|65301|(660) 826-3553|https://tithe.ly/give
+w574238096|Broadway Baptist Church|38.7036|-93.2009|baptist|2119 E Broadway Blvd|Sedalia|MO|65301|(660) 826-1557|http://www.broadwaybaptistsedalia.org/
+w574278175|East Sedalia Baptist Church|38.7067|-93.2154|baptist|1019 East 5th Street|Sedalia|MO|65301|(660) 826-3887|http://esbchurch.com/
+w574278178|Epworth Methodist Episcopal Church|38.7033|-93.2137|methodist|1124 East Broadway Boulevard|Sedalia|MO|65301|(660) 826-1302|http://umc.org
+w574314232|Our Savior Lutheran Church|38.7130|-93.2745|lutheran|3700 W Broadway Blvd|Sedalia|MO|65301|(660) 827-0226|http://sedaliaoursavior.org
+w574598681|Christ & Trinity Lutheran Church|38.6831|-93.2563|lutheran|2101 W 32nd St|Sedalia|MO|65301|(660) 826-8764|http://www.christandtrinitylutheran.com/
+w577830229|First Baptist Church|38.3697|-93.7738|baptist|209 E Jefferson St|Clinton|MO|64735|(660) 885-2211|http://firstbaptistclinton.church/
+w577996939|First Presbyterian Church|38.3705|-93.7729|presbyterian|220 E Franklin St|Clinton|MO|64735|(660) 885-5181|http://www.fpcclintonmo.net/
 w577996943|Clinton United Methodist Church|38.3636|-93.7716|methodist||Clinton|MO
-w577996947|Holy Rosary Parish|38.3634|-93.7698|catholic||Clinton|MO
-w577996953|Golden Valley Christian Church|38.3633|-93.7732|||Clinton|MO
-w577996955|Allen Street Baptist Church|38.3631|-93.7789|baptist||Clinton|MO
+w577996947|Holy Rosary Parish|38.3634|-93.7698|catholic|610 S 4th St|Clinton|MO|64735|(660) 885-4523|https://holyrosaryclinton.com/
+w577996953|Golden Valley Christian Church|38.3633|-93.7732||611 S 3rd St|Clinton|MO|64735|(660) 890-0252|http://www.goldenvalleycc.org/
+w577996955|Allen Street Baptist Church|38.3631|-93.7789|baptist|210 W Allen St|Clinton|MO|64735|(660) 885-2127|http://www.allenstreetclinton.com/
 w578257945|New Beginning Baptist Church|38.3669|-93.7837|baptist||Clinton|MO
 w579035584|Clinton Christian Church|38.3670|-93.7548|disciples||Clinton|MO
-w581069961|First Baptist Church|38.7021|-93.0027|baptist||Otterville|MO
-w648354231|Smithton Baptist Church|38.6815|-93.0949|baptist||Smithton|MO
-w648354233|First United Methodist Church of Smithton|38.6811|-93.0949|methodist||Smithton|MO
-w654397063|First Baptist Church|38.7653|-93.5558|baptist||Knob Noster|MO
-w718030737|First Presbyterian Church of Warrensburg|38.7646|-93.7383|presbyterian||Warrensburg|MO
-w718060957|Warrensburg Cumberland Presbyterian Church|38.7619|-93.7379|presbyterian||Warrensburg|MO
+w581069961|First Baptist Church|38.7021|-93.0027|baptist|101 Union Ave|Otterville|MO|65348|(660) 366-4772|http://www.fbcotterville.com/
+w648354231|Smithton Baptist Church|38.6815|-93.0949|baptist|206 S Walnut Ave|Smithton|MO|65350|(660) 343-5556
+w648354233|First United Methodist Church of Smithton|38.6811|-93.0949|methodist|300 Walnut Ave|Smithton|MO|65350|(660) 343-5560|http://www.umc.org/
+w654397063|First Baptist Church|38.7653|-93.5558|baptist|110 E McPherson St|Knob Noster|MO|65336|(660) 563-3071|http://www.cbckn.org
+w718030737|First Presbyterian Church of Warrensburg|38.7646|-93.7383|presbyterian|210 N College Ave|Warrensburg|MO|64093|(660) 747-5731|https://www.fpcwbg.org/
+w718060957|Warrensburg Cumberland Presbyterian Church|38.7619|-93.7379|presbyterian|201 Grover St|Warrensburg|MO|64093|(660) 747-3021|http://www.cumberland.org
 w718080029|First Church of the Nazarene|38.7463|-93.7305|nazarene||Warrensburg|MO
-w718085741|Scared Heart Parish|38.7589|-93.7115|catholic||Warrensburg|MO
-w718194356|Christ Episcopal Church of Warrensburg|38.7655|-93.7382|episcopal||Warrensburg|MO
-w718194360|First United Methodist Church|38.7662|-93.7383|methodist||Warrensburg|MO
-w718213940|Shiloh Baptist Church|38.7647|-93.7506|baptist||Warrensburg|MO
-w718500064|Jesus Saves Pentecostal Church|38.7640|-93.7476|pentecostal||Warrensburg|MO
-w718787052|Warrensburg Church of Christ|38.7530|-93.7367|churchofchrist||Warrensburg|MO|||https://cofcwsbg.org/
-w718809670|Valor Church|38.7604|-93.7387|||Warrensburg|MO|||https://valorwarrensburg.com/
-w719075628|First Baptist Church|38.7439|-93.7349|baptist||Warrensburg|MO
-w719496663|Bethlehem Lutheran Church|38.7691|-93.7346|lutheran||Warrensburg|MO
-w719506329|Northside Christian Church|38.7659|-93.7116|||Warrensburg|MO
-w723028893|First Christian Church|38.7648|-93.5582|disciples||Knob Noster|MO
+w718085741|Scared Heart Parish|38.7589|-93.7115|catholic|300 S Ridgeview Dr|Warrensburg|MO|64093|(660) 747-6154|http://www.sacredheartwarrensburg.org
+w718194356|Christ Episcopal Church of Warrensburg|38.7655|-93.7382|episcopal|136 E Gay St|Warrensburg|MO|64093|(660) 429-1133|http://christepiscopalwarrensburg.org/
+w718194360|First United Methodist Church|38.7662|-93.7383|methodist|141 E Gay St|Warrensburg|MO|64093|(660) 747-8158|https://umcburg.org/
+w718213940|Shiloh Baptist Church|38.7647|-93.7506|baptist|212 N Main St|Warrensburg|MO|64093|(660) 747-5685|https://www.paypal.com/cgi-bin/webscr
+w718500064|Jesus Saves Pentecostal Church|38.7640|-93.7476|pentecostal|400 W Culton St|Warrensburg|MO|64093|(660) 747-5369|http://jesussavespc.org/
+w718787052|Warrensburg Church of Christ|38.7530|-93.7367|churchofchrist|722 S Maguire St|Warrensburg|MO|64093|(660) 747-5519|https://cofcwsbg.org/
+w718809670|Valor Church|38.7604|-93.7387|||Warrensburg|MO||(816) 875-0249|https://valorwarrensburg.com/
+w719075628|First Baptist Church|38.7439|-93.7349|baptist|1302 S Maguire St|Warrensburg|MO|64093|(660) 747-9186|http://www.fbcwburg.org/
+w719496663|Bethlehem Lutheran Church|38.7691|-93.7346|lutheran|607 N Maguire St|Warrensburg|MO|64093|(660) 747-6742|http://www.blchurch.com/
+w719506329|Northside Christian Church|38.7659|-93.7116||500 N Ridgeview Dr|Warrensburg|MO|64093|(660) 747-8632|https://nccburg.my.canva.site/
+w723028893|First Christian Church|38.7648|-93.5582|disciples|101 S Monroe Ave|Knob Noster|MO|65336|(660) 563-2827|http://www.knobnosterfcc.com
 w80645519|Catholic Chapel|38.0904|-93.5651|catholic||Osceola|MO
 w908248988|Lone Star Chapel|38.0930|-93.5761|||Osceola|MO
 w928260775|Northside Assembly|38.7177|-93.9913|||Holden|MO

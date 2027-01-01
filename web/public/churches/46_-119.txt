@@ -1,30 +1,72 @@
 n13681246243|Skyrocket Church|46.2994|-118.3129||202 East 2nd Street|Prescott|WA|99348|(509) 849-2308|https://skyrocketchurch.com/|Su, Tu-Th 09:00-14:00
 n1530133610|New Joy Foursquare Church|46.0679|-118.3367|pentecostal|3 South Colville Street|Walla Walla|WA|99362||http://www.newjoychurch.org/#/home
 n4727281172|Eastgate Seventh-day Adventist Church|46.0732|-118.2846|adventist|380 North Tausick Way|Walla Walla|WA|99362||https://www.eastgatesda.org
-r1926625|Walla Walla University Church|46.0464|-118.3920|adventist||College Place|WA
+o107581525352093|Christ Community Fellowship|46.0300|-118.3823||3170 Peppers Bridge Rd|Walla Walla|WA|99362|(509) 525-6230|http://www.ccfww.org/
+o10893513368669|Destiny Empowerment Church Walla Walla Wa|46.0766|-118.3094||416 Wellington Ave|Walla Walla|WA|99362|(509) 522-0619|https://www.destinyempowermentchurch.org
+o120746620203336|College Place Presbyterian Church|46.0543|-118.3836|presbyterian|325 NE Damson Ave|College Place|WA|99324|(509) 529-3210|http://www.cppc.us/
+o127465480595227|Amazing Grace Church of the Nazarene|46.0678|-118.3238|nazarene|717 E Alder St|Walla Walla|WA|99362|(509) 525-9493|http://www.agnaz1909.com/
+o138137526418648|Walla Walla City Church|46.0463|-118.3246||2133 Howard St|Walla Walla|WA|99362|(509) 525-9540|http://wallawallaadventist.org/
+o138873911332502|Good Neighbor Church Walla Walla|46.0625|-118.3375||343 S 3rd Ave|Walla Walla|WA|99362|(509) 301-9070|https://www.goodneighboradventist.org/
+o138945217002024|Waitsburg Chapel|46.2704|-118.1584||320 W 2nd St|Waitsburg|WA|99361|(509) 337-6235|http://www.pcg.org/
+o152000964489888|Trinity Lutheran Church|46.0695|-118.3123|lutheran|109 S Roosevelt St|Walla Walla|WA|99362|(509) 525-2493|http://tlcwallawalla.weebly.com/
+o152125412839321|Walla Walla Alliance Church|46.0601|-118.3254||902 S Howard St|Walla Walla|WA|99362|(509) 529-5400
+o160307088859611|Church of God (Seventh Day)|46.0237|-118.3465|pentecostal|3382 Braden Rd|Walla Walla|WA|99362|(509) 525-2252|http://www.w2cog7.org/
+o165704306895729|Iglesia Adventista del Séptimo Día|46.0474|-118.3775|adventist|255 SE Larch Ave|College Place|WA|99324|(509) 529-1011|http://www.collegeplacespanishsda.org/|||es
+o167722282132101|Trinity Walla Walla|46.0464|-118.3233||595 Abbott Rd|Walla Walla|WA|99362|(509) 525-3032|http://www.trinitywallawalla.org/
+o171223112825852|Walla Walla Northside Seventh-day Adventist Church|46.0711|-118.3567|adventist|1103 Dell Ave|Walla Walla|WA|99362|(509) 529-8251|http://wwnorthsidesda.org/
+o181112461540707|Church of Christ|46.0684|-118.3047|churchofchrist|1556 Hobson St|Walla Walla|WA|99362|(509) 525-1980
+o188758996750596|Central Christian Church|46.0680|-118.3342||66 S Palouse St|Walla Walla|WA|99362|(509) 525-1950|http://disciples.org/congregation/listing/central-christian-church-91/claim
+o193899862275898|Village Church Youth Center|46.0425|-118.3903||Bade and|College Place|WA|99324|(509) 525-7553|http://bluemttv.com
+o196910488239730|Crazy Love Church|46.0689|-118.3343||29 S Palouse St|Walla Walla|WA|99362|(509) 525-2516|http://www.crazylovechurch.com
+o198510365499669|Saint Silouan Orthodox Church|46.0650|-118.3249|orthodox|603 Newell St|Walla Walla|WA|99362|(509) 529-4035|https://saintsilouan.org/
+o200414186851765|Walla Walla Presbyterian Church|46.0641|-118.3351|presbyterian|325 S 1st Ave|Walla Walla|WA|99362|(509) 525-1093|http://www.wwpc.org/
+o203554059342705|First Assembly of God|46.0490|-118.3138|pentecostal|1919 Fern Ave|Walla Walla|WA|99362|(509) 525-2743|http://www.firstassemblyww.com/
+o212855732943297|Bethany Baptist Church|46.6626|-118.8579|baptist|338 E Borah St|Connell|WA|99326|(509) 234-2920|http://bethanybaptistconnell.org/
+o216459611740867|Assumption Church|46.0668|-118.2904|catholic|2098 E Alder St|Walla Walla|WA|99362|(509) 525-8163|http://wallawallacatholicparishes.org
+o223854342680323|The Refuge Church of Walla Walla|46.0679|-118.3371||1a S Colville St|Walla Walla|WA|99362|(509) 529-7756|http://refugechurchww.com/
+o226765810155863|Grace Church|46.0646|-118.3396||116 S 3rd Ave|Walla Walla|WA|99362|(509) 876-0000|http://www.graceww.org/about-us/
+o228026205480522|Stateline Seventh-day Adventist Church|46.0006|-118.3911|adventist|53730 Stateline Rd|Milton-Freewater|OR|97862|(541) 558-3817|https://state-line-seventh-day-adventist-church.hub.biz
+o230140290617354|Trinity Church|46.1948|-118.9905|baptist|62 Florence Ct|Burbank|WA|99323|(509) 547-0437|http://trinityburbank.com/
+o231478702778115|Heritage Baptist Church|46.0509|-118.3355|baptist|1337 S 3rd Ave|Walla Walla|WA|99362|(509) 730-4126|http://www.hbcwallawalla.org/
+o234582870853303|Pioneer United Methodist Church|46.0657|-118.3348|methodist|209 E Birch St|Walla Walla|WA|99362|(509) 525-1870|http://www.pioneerww.org/
+o239557639039371|Mission Church|46.0762|-118.3099||405 Wellington Ave|Walla Walla|WA|99362|(509) 542-7907|http://www.missionchurchww.org/
+o248682003596884|IAFCJ Connell|46.6622|-118.8548||600 E Adams St|Connell|WA|99326
+o253538907352748|Grace United Community Church|46.6602|-118.8585|nondenom|104 S Burke Ave|Connell|WA|99326|(509) 234-3461
+o270167492728971|Moment Church|46.0619|-118.3025||1520 Pleasant St|Walla Walla|WA|99362|(509) 525-0733|http://www.momentww.church/
+o279542166165705|Christ Lutheran Church|46.0513|-118.3299|lutheran|1420 S 2nd Ave|Walla Walla|WA|99362|(509) 525-2243|http://www.christwallawalla.org/
+o35678610733939|Walla Walla Spanish SDA Church|46.0573|-118.3355|adventist|801 S 3rd Ave|Walla Walla|WA|99362|(509) 301-3085|https://www.wallawallaspanishsda.org
+o41352997524910|Eastgate Missionary Baptist Church|46.0761|-118.3064|baptist|1937 Portland Ave|Walla Walla|WA|99362|(509) 240-2889
+o4400760946931|First Congregational Church|46.0679|-118.3332|ucc|73 S Palouse St|Walla Walla|WA|99362|(509) 525-8753|http://fccwallawalla.org/
+o44733244105465|New Beginnings Chapel|46.0624|-118.3508||822 W Main St|Walla Walla|WA|99362|(509) 309-0958|http://www.nbcww.us/
+o66333159170886|First Christian Church|46.1406|-118.1512|disciples|66 Actor St|Dixie|WA|99329|(509) 522-5494|http://www.sos.wa.gov/
+o70671203502813|The Father's House|46.0695|-118.3414||304 N 2nd Ave|Walla Walla|WA|99362|(509) 529-6704
+o83152761153167|Berean Baptist Church|46.0609|-118.3433|baptist|316 S 7th Ave|Walla Walla|WA|99362|(509) 876-2058|http://www.bereanbaptistww.com/
+o87781420537480|Emmanuel Lutheran Church|46.0656|-118.3237|lutheran|628 Lincoln St|Walla Walla|WA|99362|(509) 525-6872|http://www.wallawallalutheran.com/
+o94055040672192|Walla Walla Valley Cowboy|46.0548|-118.3412||906 Chase St|Walla Walla|WA|99362|(509) 525-2485|https://www.wallawallavalleycowboychurch.com/contact
+r1926625|Walla Walla University Church|46.0464|-118.3920|adventist|212 SW 4th St|College Place|WA|99324|(509) 527-2800|http://wwu.church/
 r3988057|Connell United Methodist Church|46.6601|-118.8583|methodist|104 South Burke Avenue|Connell|WA
-w1008269310|Assembly of God Church|46.9729|-118.6187|pentecostal||Lind|WA
+w1008269310|Assembly of God Church|46.9729|-118.6187|pentecostal|219 W 3rd St|Lind|WA|99341|(509) 677-3549|http://www.ag.org/
 w1008269311|Lind Community Church|46.9745|-118.6138|nondenom|114 East 5th Street|Lind|WA|99341|(509) 750-5672|https://www.facebook.com/people/Lind-Community-Church-LCC/61559100457833/
-w1059928533|First Baptist Church|46.6656|-118.8571|baptist|664 North Columbia Avenue|Connell|WA
-w1059928537|New Life Church|46.6641|-118.8604||420 North Columbia Avenue|Connell|WA
-w1059944236|Apostolic Christian Cente|46.6625|-118.8541|pentecostal|600 East Adams Street|Connell|WA
-w1059944239|Church of the Nazarene|46.6608|-118.8548|nazarene|500 East Franklin Street|Connell|WA
-w1060655573|Gideon Lutheran Church|46.6594|-118.8590|lutheran|213 South Burke Avenue|Connell|WA
-w1060655577|St. Vincent Catholic Church|46.6593|-118.8555|catholic|220 South Dayton Avenue|Connell|WA
-w1061111683|Calvary Chapel Connell|46.6547|-118.8697|nondenom|750 West Fir Street|Connell|WA
+w1059928533|First Baptist Church|46.6656|-118.8571|baptist|664 North Columbia Avenue|Connell|WA|99326|(509) 234-2131|https://connellfirstbaptist.com/
+w1059928537|New Life Church|46.6641|-118.8604||420 North Columbia Avenue|Connell|WA|99326|(509) 760-7338
+w1059944236|Apostolic Christian Cente|46.6625|-118.8541|pentecostal|600 East Adams Street|Connell|WA|99326
+w1059944239|Church of the Nazarene|46.6608|-118.8548|nazarene|500 East Franklin Street|Connell|WA|99326|(509) 234-9111|http://cnazwa.com/
+w1060655573|Gideon Lutheran Church|46.6594|-118.8590|lutheran|213 South Burke Avenue|Connell|WA|99326|(509) 234-3191
+w1060655577|St. Vincent Catholic Church|46.6593|-118.8555|catholic|220 South Dayton Avenue|Connell|WA|99326|(509) 234-2262|https://stvincentconnell.org/
+w1061111683|Calvary Chapel Connell|46.6547|-118.8697|nondenom|750 West Fir Street|Connell|WA|99326|(509) 579-8141|https://www.calvarychapelconnell.com/
 w1214360181|Walla Walla Valley Cowboy Church|46.0493|-118.5054|||Walla Walla|WA
 w1280669955|Abundant Life Ministries|46.2711|-118.1536|||Waitsburg|WA
-w1297419592|Washtucna Community Church|46.7522|-118.3108|presbyterian|705 E Booth Ave|Washtucna|WA|99371
+w1297419592|Washtucna Community Church|46.7522|-118.3108|presbyterian|705 E Booth Ave|Washtucna|WA|99371|(509) 308-5698|http://washtucnachurch.org/
 w1332749097|Benge Community Church|46.9100|-118.1012|nondenom||LaCrosse|WA
-w139204188|The Village Church of Seventh-Day Adventists|46.0391|-118.3791|adventist||College Place|WA
-w1577296674|Blue Mountain Baptist Church|46.0672|-118.4055|baptist|3009 Heritage Road|Walla Walla|WA
+w139204188|The Village Church of Seventh-Day Adventists|46.0391|-118.3791|adventist|715 SE 12th St|College Place|WA|99324|(509) 525-0882|https://www.villageadventist.org/
+w1577296674|Blue Mountain Baptist Church|46.0672|-118.4055|baptist|3009 Heritage Road|Walla Walla|WA|99362|(509) 527-0691|http://www.bluemountainbaptist.org/
 w339009536|Grace United Methodist Church|46.0617|-118.3025|methodist|1520 Pleasant Street|Walla Walla|WA|99362
-w379472268|Presbyterian Church|46.2672|-118.1552|presbyterian||Waitsburg|WA
-w379472286|First Christian Church|46.2663|-118.1552|disciples||Waitsburg|WA
-w379677496|Touchet Church|46.0384|-118.6751|||Touchet|WA
-w536008520|St. Paul's Episcopal Church|46.0652|-118.3329|episcopal|323 Catherine Street|Walla Walla|WA|99362
+w379472268|Presbyterian Church|46.2672|-118.1552|presbyterian|504 Main St|Waitsburg|WA|99361|(509) 337-6589|http://pcusa.org
+w379472286|First Christian Church|46.2663|-118.1552|disciples|604 Main St|Waitsburg|WA|99361|(509) 337-8898|https://waitsburgchristianchurch.churchtrac.com/
+w379677496|Touchet Church|46.0384|-118.6751|baptist|176 Balm St|Touchet|WA|99360|(509) 394-2450|http://touchetchurch.blogspot.com
+w536008520|St. Paul's Episcopal Church|46.0652|-118.3329|episcopal|323 Catherine Street|Walla Walla|WA|99362|(509) 529-1083|http://www.stpaulsww.org/
 w536088909|Blue Mountain Community Church|46.0590|-118.3075|nondenom|928 Sturm Avenue|Walla Walla|WA|99362|(509) 529-1212|https://www.bluemountainchurch.com/walla-walla|Su 10:00
-w537776514|LIFE Church|46.0568|-118.3447|||Walla Walla|WA
+w537776514|LIFE Church|46.0568|-118.3447||611 S 9th Ave|Walla Walla|WA|99362|(509) 526-3450|https://lifechurchww.cls.co/
 w569870267|First Church-Christ-Scientist|46.0535|-118.3255|nondenom||Walla Walla|WA
-w633647582|St. Patrick Church|46.0633|-118.3440|catholic||Walla Walla|WA
-w633651025|St. Francis Church|46.0622|-118.3491|catholic||Walla Walla|WA
+w633647582|St. Patrick Church|46.0633|-118.3440|catholic|408 W Alder St|Walla Walla|WA|99362|(509) 525-3310|https://www.parishesonline.com/organization/st-francis-st-patrick-assumption
+w633651025|St. Francis Church|46.0622|-118.3491|catholic|722 W Alder St|Walla Walla|WA|99362|(509) 525-3310|http://wallawallacatholicparishes.org

@@ -1,12 +1,12 @@
-n11394652850|Trinity Lutheran Church|42.8084|-82.7631|lutheran||Richmond|MI
-n12813472294|Grace Bible Church|42.8300|-82.5006|nondenom|1600 Vine Street|Saint Clair|MI|48079||https://www.gracebiblechurchsc.org/
+n11394652850|Trinity Lutheran Church|42.8084|-82.7631|lutheran|35110 Division Rd|Richmond|MI|48062|(586) 727-7270|http://www.tlcrichmond.org/
+n12813472294|Grace Bible Church|42.8300|-82.5006|nondenom|1600 Vine Street|Saint Clair|MI|48079|(810) 329-4301|https://www.gracebiblechurchsc.org/
 n13568272982|Woodside Bible Church|42.6143|-82.5380|nondenom|419 Michigan Street|Algonac|MI|48001|(810) 671-2960|https://woodsidebible.org/
 n13570557365|St. Paul's Anglican Church|42.9981|-82.4143|episcopal|210 Michigan Avenue|Village of Point Edward|MI||||Su 10:00
 n2203984033|Sacred Heart Church|42.6579|-82.5033|catholic|466 John Street|Port Lambton|MI||(519) 627-2013|https://klrcfp.com/|Su 08:45; Tu 19:00|w
 n2285899014|Kensington Church Clinton Township Campus|42.6281|-82.8572|nondenom|25000 Hall Road|Clinton Township|MI|48038|(586) 200-0390|https://kensingtonchurch.org/campus/clinton-township/
-n2467282251|St. Paul's Lutheran Church|42.7445|-82.6318|lutheran||New Baltimore|MI
+n2467282251|St. Paul's Lutheran Church|42.7445|-82.6318|lutheran|5322 Palms Rd|New Baltimore|MI|48064|(810) 765-4808|https://secure.myvanco.com/YM5K/home
 n255337652|Descent of the Holy Ghost Church|42.3122|-82.9932|orthodox||Windsor|MI
-n2637470495|St. Isaac Jogues|42.4847|-82.9031|catholic||Saint Clair Shores|MI
+n2637470495|St. Isaac Jogues|42.4847|-82.9031|catholic|21125 Madison St|Saint Clair Shores|MI|48081|(586) 778-3411|http://www.saintisaacjogues.com
 n353913960|All Saints Church|42.8878|-82.7677|||Memphis|MI
 n353930484|Fairchild Chapel|42.6653|-82.8583|||New baltimore|MI
 n353933175|First Baptist Church|42.5250|-82.9388|baptist||Fraser|MI
@@ -14,41 +14,41 @@ n353942138|Independent Church|42.7700|-82.8549|||Richmond|MI
 n353945339|Maple Grove Church|42.6778|-82.8521|||Chesterfield Charter Township|MI
 n353947442|Little Zion Church|42.7620|-82.9616|||Washington Charter Township|MI
 n353952148|Meade Church|42.7134|-82.8696|||Macomb Township|MI
-n353965285|St. Pio of Pietrelcina Catholic Church|42.5228|-82.9299|catholic||Fraser|MI
+n353965285|St. Pio of Pietrelcina Catholic Church|42.5228|-82.9299|catholic|18720 13 E 13 Mile Rd|Fraser|MI|48066|(586) 777-9116|https://stpioparish.org/
 n353966066|Saint Francis Church|42.7253|-82.7966|||New Haven|MI
 n353968005|Saint Joseph Novitiate|42.7761|-82.8505|||Richmond|MI
 n353968178|Saint Lucy Catholic Church|42.4622|-82.8841|catholic|23401 Jefferson Avenue|Saint Clair Shores|MI|48080|(586) 771-8300|https://stlucychurch.com/
-n353969591|Saint Mary Church|42.8445|-82.8741|||Armada|MI
+n353969591|Saint Mary Church|42.8445|-82.8741|catholic|24040 Armada Ridge Rd|Armada|MI|48005|(586) 784-5966|http://stmarymysticalrose.org/
 n353970633|Saint Peters Church|42.6861|-82.9513|||Macomb Township|MI
-n353970674|Saint Peters Church|42.7475|-82.8571|||New Haven|MI
-n353993870|Faith Freewill Baptist Church|42.7707|-82.9621|baptist||Washington Charter Township|MI
+n353970674|Saint Peters Church|42.7475|-82.8571|lutheran|60980 Omo Rd|New Haven|MI|48048|(586) 749-5260
+n353993870|Faith Freewill Baptist Church|42.7707|-82.9621|baptist|64395 Romeo Plank Rd|Washington Charter Township|MI|48096|(810) 845-7367|https://give.tithe.ly/
 n354001602|Sparlingville Wesleyan Church|42.9661|-82.5319|methodist||Port Huron|MI
 n354001614|New Hope All Nation Apostolic Holiness Church|42.9825|-82.5935|pentecostal||Port Huron|MI
-n354001624|Wadhams Baptist Church|42.9878|-82.5430|baptist||Port Huron|MI
-n354002079|Columbus Church|42.8648|-82.6377|||Richmond|MI
+n354001624|Wadhams Baptist Church|42.9878|-82.5430|baptist|5461 Lapeer Rd|Port Huron|MI|48074|(810) 982-4253|http://wadhamsbaptist.com/
+n354002079|Columbus Church|42.8648|-82.6377|baptist|1258 Palms Rd|Richmond|MI|48063|(810) 367-3094|http://www.columbusBC.com/
 n354002271|Blue Water Free Methodist Church|42.9359|-82.4844|methodist||Port Huron|MI
-n354002334|Shiloh Church|42.9481|-82.4569|||Port Huron|MI
+n354002334|Shiloh Church|42.9481|-82.4569|baptist|2801 Nern St|Port Huron|MI|48060|(810) 985-7775|http://smbcmesa.org/
 n354002347|United Christian Fellowship Church|42.9367|-82.4816|||Port Huron|MI
 n354002355|All Saints Episcopal Church|42.9231|-82.4805|episcopal||Port Huron|MI
-n354002423|Almont Society of the New Church|42.9379|-82.9750|||Almont|MI
+n354002423|Almont Society of the New Church|42.9379|-82.9750||1513 Cameron Rd|Almont|MI|48002|(810) 798-8487|https://almontnewchurchassembly.org/
 n354002482|All Saints Church|42.6831|-82.6480|||New Baltimore|MI
 n354002538|Baptist Mission|42.6836|-82.6627|baptist||New Baltimore|MI
-n354002873|Saint Mark Church|42.5720|-82.5788|||Algonac|MI
-n354002963|Mount Pleasant Church|42.9467|-82.6510|||Port Huron|MI
-n354003307|West Berlin Church|42.9206|-82.9558|||Almont|MI
+n354002873|Saint Mark Church|42.5720|-82.5788|catholic|4190 Green Dr|Algonac|MI|48028|(810) 748-3828|http://www.stmarkonline.net
+n354002963|Mount Pleasant Church|42.9467|-82.6510|nondenom|1530 Emerson Rd|Port Huron|MI|48027|(810) 325-1343|http://www.mpbchurch.com/
+n354003307|West Berlin Church|42.9206|-82.9558|methodist|905 Holmes Rd|Almont|MI|48002|(810) 395-2409
 n354003459|All Faiths Church|42.9764|-82.5938|||Port Huron|MI
 n354003546|Salem Church|42.7573|-82.5271|||Marine City|MI
 n354003577|Saint Phillip Church|42.8920|-82.7099|||Memphis|MI
-n354003584|Saint Peters Church|42.7025|-82.6291|||New Baltimore|MI
+n354003584|Saint Peters Church|42.7025|-82.6291|lutheran|6745 Palms Rd|New Baltimore|MI|48023|(810) 765-8161|https://www.youtube.com/@stpeterfairhaven
 n354013797|Holy City of New Jerusalem Church|42.3870|-82.9498|||Grosse Pointe Park|MI
-n354014118|Cross of Glory Evangelical Lutheran Church|42.4430|-82.9463|lutheran||Harper Woods|MI
+n354014118|Cross of Glory Evangelical Lutheran Church|42.4430|-82.9463|lutheran|16661 E State Fair St|Harper Woods|MI|48205|(313) 839-5787
 n354021729|Exousia United Methodist Church|42.4345|-82.9934|methodist||Eastpointe|MI
 n354022973|Grosse Pointe United Church|42.4070|-82.9094|||Grosse Pointe Farms|MI
 n354023227|First Bethany United Church of Christ|42.4642|-82.9128|ucc||Grosse Pointe Woods|MI
-n354023359|Bethesda Community Church|42.4627|-82.9647|nondenom||Eastpointe|MI
+n354023359|Bethesda Community Church|42.4627|-82.9647|nondenom|22308 Linwood Ave|Eastpointe|MI|48021|(586) 771-4971|http://www.churchfinder.com/churches/mi/eastpointe/bethesda-community-church
 n354025423|Saint Angela Church|42.4814|-82.9242|||Roseville|MI
 n354025560|Saint Donald Church|42.5090|-82.9560|||Roseville|MI
-n354025812|Roseville Church of Christ|42.4950|-82.9408|churchofchrist||Roseville|MI
+n354025812|Roseville Church of Christ|42.4950|-82.9408|churchofchrist|17415 E 11 Mile Rd|Roseville|MI|48066|(586) 771-5311
 n354028194|Order of the Cannons Regular of the Holy Cross|42.4277|-82.9818|catholic|13800 Gratiot Avenue|Detroit|MI|||https://cruzios.org/
 n5255110312|United Congrational Church of Christ of Armada|42.8422|-82.8843|churchofchrist||Armada|MI
 n5991148132|Cantrell Chapel|42.3751|-82.9869||10400 Mack Avenue|Detroit|MI
@@ -59,91 +59,506 @@ n6003445254|Pure Holiness Church|42.3641|-82.9852|pentecostal|9908 Kercheval Str
 n6681553216|The Woods Church Chesterfield|42.6992|-82.7641||54205 Washington Street|New Baltimore|MI||(586) 771-4821|https://www.thewoodschurch.org/chesterfield
 n6990569885|Bethesda Church|42.5656|-82.9840||14000 Metropolitan Parkway|Sterling Heights|MI|48312|(586) 264-2300|https://yourbcc.org/
 n9647600239|New Heart Ministries - Detroit|42.4331|-82.9786||14140 Gratiot Avenue|Detroit|MI||(313) 433-6479
+o100233240104199|Hillside Wesleyan Church|42.9978|-82.5294|methodist|5114 N River Rd|Clyde Twp|MI|48049|(810) 985-9614|http://www.LifeontheHillside.com/
+o101335070212219|St. Ronald Catholic Church|42.5546|-82.9398|catholic|17701 15 Mile Rd|Clinton Twp|MI|48035|(586) 792-1190|http://www.stronald.com/
+o101529029018790|First Presbyterian Church of Mount Clemens|42.5981|-82.8845|presbyterian|168 Cass Ave|Mt Clemens|MI|48043|(586) 465-0461|http://www.mtclemensfirstpresbyterianchurch.com/
+o102712350511345|Pilgrim Lutheran Church|42.9152|-82.4794|lutheran|1023 Michigan Ave|Marysville|MI|48040|(810) 364-7081|http://www.pilgrimchurchofmarysville.org/
+o102720959514342|Metro Central Church of Christ|42.3954|-82.9486|churchofchrist|4455 Barham St|Detroit|MI|48224|(313) 640-9970|http://www.church-of-christ.org
+o103185779648221|Church of Christ North Warren|42.5216|-82.9808|churchofchrist|14150 E 13 Mile Rd|Warren|MI|48088|(586) 775-8360|http://www.northwarrencoc.org
+o103940343007514|Columbus Bible Church|42.8493|-82.6381|nondenom|1770 Palms Rd|Columbus|MI|48063|(586) 727-0870|http://www.columbusbiblechurch.net/
+o105878436810616|Gateway Church|42.9212|-82.4934||1234 6th St|Marysville|MI|48040|(810) 364-4540|https://www.gatewaymv.org/
+o106215572073209|County Park Bible Church|42.9825|-82.6624|nondenom|8433 County Park Dr|Goodells|MI|48027|(810) 325-1549
+o106322424760218|Redeeming Love Church|42.4386|-82.9689||18750 Sawyer St|Detroit|MI|48228|(313) 633-0188
+o106327037166356|Christian New Life|42.3818|-82.9842||4120 Fairview St|Detroit|MI|48214|(313) 822-9916
+o107271411792123|New Life Ministries Worldwide|42.4422|-82.9308||19678 Lochmoor St|Harper Woods|MI|48225|(313) 401-2991|http://www.nlmw.org/
+o109555519112752|Christian Trinity Church|42.4583|-82.9328||21770 Kelly Rd|Eastpointe|MI|48021|(586) 778-2760|http://www.christiantrinitychurch.com/
+o109673340511917|Rivers-Life International Ministries|42.4276|-82.9651||17124 Hayes St|Detroit|MI|48205|(313) 469-1242|http://riversoflifeintl2010.org/text/11433.html
+o110788722439999|St Gabriel's Episcopal Church|42.4725|-82.9589|episcopal|15717 Stephens Dr|Eastpointe|MI|48021|(586) 775-4450
+o111302634003607|Calvary Chapel|42.5089|-82.9567|nondenom|16116 E 12 Mile Rd|Roseville|MI|48066|(586) 615-0838|http://calvarychapelmacomb.com
+o111819405497642|Riverhills Church Detroit|42.4706|-82.9845|pentecostal|13700 Stephens Rd|Warren|MI|48089|(586) 445-2525|http://riverhills.tv/
+o112634826008406|Martin Road Gospel Chapel|42.5029|-82.9106||20505 Martin Rd|St Clair Shores|MI|48081|(586) 771-7630|http://martinroadgospelchapel.com
+o112674469968321|Armada Church of the Nazarene|42.8442|-82.8824|nazarene|23155 E Main St|Armada|MI|48005|(586) 784-5000
+o113896642243029|The River Church|42.3692|-82.9452||703 Newport St|Detroit|MI|48215|(313) 823-9712
+o114868279209815|Gideon Baptist Church|42.4717|-82.9823|baptist|13899 Stephens Rd|Warren|MI|48089|(586) 772-3230|https://goo.gl/maps/3W6obxDPyqsJ4Vra6
+o11492870691874|Grace Bible Church|42.5145|-82.9870|nondenom|13630 Common Rd|Warren|MI|48088|(586) 778-5032|http://www.rightlydividing.org/
+o115053908422782|Kadosh Ekklesia Church of God in Christ|42.5176|-82.9875|pentecostal|30200 Schoenherr Rd|Warren|MI|48088|(586) 879-6071|http://www.kecogic.org/
+o116435270945377|Praise City Worship Center|42.3802|-82.9996||4844 McClellan St|Detroit|MI|48214|(313) 571-3411|http://www.worshipwithme.org/
+o116463716673926|Beaconsfield Baptist Church|42.4603|-82.9247|baptist|21801 Beaconsfield Ave|Eastpointe|MI|48021|(586) 879-0390|https://www.hopebeaconsfield.co.uk
+o119565745899805|Community Church of Richmond|42.8281|-82.7379|nondenom|37419 Peggy Ln|Richmond|MI|48062|(907) 978-1134
+o120070680950698|Salt Mine Church|42.4263|-82.9860||13432 E McNichols Rd|Detroit|MI|48205|(313) 332-0481|http://www.SALTMINE.church/
+o120249597428132|The Prevailing Word Christian Center|42.4807|-82.9411||25125 Blair St|Roseville|MI|48066|(586) 771-2975|http://www.theprevailingwordchristiancenter.com/
+o12160578140252|St. Clair Church of Christ|42.8231|-82.4927|churchofchrist|802 Cass St|St Clair|MI|48079|(810) 329-2720|https://stclair.churchofchrist.info/
+o122146792882063|Free Methodist Church|42.8973|-82.7753|methodist|34343 Bordman Rd|Memphis|MI|48041|(810) 392-2241|http://www.memphisfmc.org
+o122354768072158|Our Saviour Lutheran Church|42.9729|-82.4264|lutheran|1029 6th St|Port Huron|MI|48060|(810) 982-1240|http://www.oursaviourlutheran.com/
+o122956070791706|Bethany Bible Chapel|42.5152|-82.9887||30033 Schoenherr Rd|Warren|MI|48088|(586) 751-7845|http://www.bbcmi.org/index.html
+o123323788443486|Rehoboth International Ministries|42.4255|-82.9318||20500 Moross Rd|Detroit|MI|48224|(586) 925-4600|http://RehobothInternational.org/
+o123894057517361|Stephen Temple COGIC|42.5867|-82.8778|pentecostal|68 Kibbee St|Mt Clemens|MI|48043|(586) 465-1441|http://www.stephentemple.com/
+o124100246790403|Knox Presbyterian church|42.5731|-82.8538|presbyterian|25700 Crocker Blvd|Harrison Township|MI|48045|(586) 469-8500|http://www.knoxpca.org
+o125032097663709|Unity East Church|42.5706|-82.8835||23057 N Nunneley Rd|Clinton Twp|MI|48036|(586) 783-1546|http://www.unityeast.org/
+o125333487347981|The Cornerstone Michigan|42.5985|-82.8778||Vicant Building|Mt Clemens|MI|48043|(586) 765-5392|http://www.thecornerstonemichigan.com/
+o126743944365047|Only Believe Outreach Ministry|42.9691|-82.4334||1020 Chestnut St|Port Huron|MI|48060|(810) 824-3748
+o127081327608055|Trinity United Methodist Church|42.5177|-82.9326|methodist|18303 Common Rd|Roseville|MI|48066|(586) 776-8828|http://www.rosevilletrinity.org/
+o127375182853426|Victory Baptist Church|42.9067|-82.4800|baptist|1550 Michigan Ave|Marysville|MI|48040|(810) 334-9181|http://gracemont.com
+o127955601887670|First United Church of Christ|42.8062|-82.7544|ucc|68651 S Forest Ave|Richmond|MI|48062|(586) 727-3155|http://firstuccrichmond.yolasite.com/
+o128091269295977|Bethel Baptist Church|42.4844|-82.9463|baptist|25601 Gratiot Ave|Roseville|MI|48066|(586) 771-0371|http://bethelroseville.com
+o128437993566140|Blue Water Christian Church|42.9692|-82.4392||1331 Chestnut St|Port Huron|MI|48060|(810) 984-3774|http://www.bluewaterchristian.org/
+o12855915295370|Faith Free Will Baptist|42.7707|-82.9640|baptist|64395 Romeo Plank Rd|Ray Twp|MI|48096|(810) 845-7367|https://give.tithe.ly/
+o128650885451852|Living Word Fellowship Church|42.7437|-82.8259||60170 New Haven Rd|Lenox Twp|MI|48048|(586) 749-3945|http://www.lwfchurch.net/
+o131597902434676|Shrine of Jesus The Divine Mercy|42.5451|-82.9199|catholic|33826 Beaconsfield St|Clinton Twp|MI|48035|(586) 777-8591|http://sjdivinemercy.org/
+o132991676944769|Bethel Church of the Nazarene|42.6797|-82.8744|nazarene|51850 North Ave|Macomb|MI|48042|(586) 598-8555|http://www.bethelmacomb.com/
+o133451287747349|St Paul Lutheran Church|42.6102|-82.9724|lutheran|42640 Hayes Rd|Clinton Twp|MI|48038|(586) 247-4645|http://www.saintpaullutheran.com/
+o133916609197993|Truth in the Word Church|42.5087|-82.9790||14205 E 12 Mile Rd|Warren|MI|48088|(313) 433-2222|http://www.shop.com/wordofgracechurch
+o133941222406920|Our Lady of Guadalupe Hispanic Ministry|42.9424|-82.4607|catholic|3110 Goulden St|Port Huron|MI|48060|(810) 985-5212|http://www.glacierpointe.com
+o135565446800470|Blue Water Free Methodist Church|42.9619|-82.5238|methodist|1963 Allen Rd|Kimball Twp|MI|48074|(810) 982-5312|http://bluewaterfreemethodistchurch.placeweb.site/
+o135748394482728|The Room Church -Loving and friendly place|42.4917|-82.9359||18000 Glendale St|Roseville|MI|48066|(586) 859-7000|http://www.theroomchurch.com/
+o135859610939143|Stevan Decanski Serbian Orthodox Church and Hall|42.4943|-82.9781|orthodox|14235 E 11 Mile Rd|Warren|MI|48088|(586) 773-1940|https://www.decanski.org/
+o136016330236985|Faith Baptist Church|42.5535|-82.9094|baptist|34950 Little Mack Ave|Clinton Twp|MI|48035|(586) 775-1760|http://www.fbcclintontwp.org/
+o137440578196897|Community of Christ|42.8105|-82.7747||33961 Armada Ridge Rd|Richmond|MI|48062|(586) 727-2186|http://www.cofchrist.org/
+o137736666767069|Fr. Welch Parish Hall|42.6000|-82.8781|catholic|95 Market St|Mt Clemens|MI|48043|(586) 468-5120|http://stpetermtclemens.weconnect.com
+o138060685118|St John's Lutheran Church|42.7592|-82.8821|lutheran|62657 North Ave|Ray Twp|MI|48096|(586) 749-5286|https://www.stjohnray.com
+o1381034801635|Speak The Word Faith Hour Ministries|42.4564|-82.9357||Green Door Entrance|Eastpointe|MI|48021|(313) 739-9466
+o138523815919282|Celebration Church of Detroit|42.3880|-82.9689||12601 E Canfield St|Detroit|MI|48215|(888) 797-3857|http://www.celebrationCOD.org/
+o138566964118935|Holy Innocents and St. Barnabas Church|42.4879|-82.9532|catholic|26100 Ridgemont St|Roseville|MI|48066|(586) 777-7543|https://www.hisbparish.us
+o139212906960795|Cross Point International Church - LCMS|42.5544|-82.9434||17345 15 Mile Rd|Clinton Twp|MI|48035|(586) 477-0234|https://crosspointchurchmi.com/
+o139749722165889|Cross Waves Church|42.6572|-82.8282||49449 Monte Rd|Chesterfield Twp|MI|48047|(586) 337-4653|http://crosswaveschurch.com
+o140114008808226|Bethel Temple Church|42.6787|-82.7372||51028 Base St|New Baltimore|MI|48047|(586) 725-2041|https://bethel-temple-md.hub.biz
+o140634407834813|Hope Community Baptist Church|42.6068|-82.9732|baptist|42259 Hayes Rd|Sterling Heights|MI|48313|(586) 247-2002|http://www.hope4macomb.com/
+o140641039659119|St. Andrew Lutheran Church|42.9201|-82.7613|lutheran|775 Kinney Rd|Riley Twp|MI|48041|(810) 392-2392|http://www.standrewmemphis.com/
+o141081249554763|Harvest Outreach Church|42.8082|-82.7550||68834 S Main St Ste 3|Richmond|MI|48062|(586) 945-8583|https://gcr.org
+o141350457314668|ReThink Church|42.6804|-82.7505|||New Baltimore|MI|||http://www.rethinkchurch.net/
+o142632633304819|Eastside Community Church- Eastpointe|42.4631|-82.9283|nondenom|22312 Kelly Rd|Eastpointe|MI|48021|(313) 657-1100|http://www.eastsidecommunitychurch.com/
+o142957219388345|First Evangelical Lutheran Church|42.6230|-82.5304|lutheran|1625 Washington St|Algonac|MI|48001|(586) 725-4161
+o142986473581818|Heritage Church|42.6226|-82.9962||44625 Schoenherr Rd|Sterling Heights|MI|48313|(586) 997-9490|http://heritagechurch.com/
+o145278302134033|St Sharbel Maronite Catholic Church|42.5262|-82.9907|catholic|31601 Schoenherr Rd|Warren|MI|48088|(586) 826-9688|http://stsharbelwarren.com
+o14635289582360|Second Greater Peace Missionary Baptist Church|42.4166|-82.9528|baptist|10617 Whittier Ave|Detroit|MI|48224|(313) 925-7717
+o146640723305917|Hmong American Baptist Church|42.5103|-82.9514|baptist|16831 E 12 Mile Rd|Roseville|MI|48066|(586) 944-1757|http://hmongabc.org/
+o146739345484772|St. Faustina Catholic Church|42.5086|-82.9813|catholic|14025 E 12 Mile Rd|Warren|MI|48088|(586) 772-2720|https://stfaustinawarren.org/
+o149383770407086|St. Sharbel Church|42.6189|-82.9723|catholic|43888 Hayes Rd|Clinton Twp|MI|48038|(586) 630-0002|http://www.stsharbelmichigan.com/
+o151011788125888|St John's Lutheran Church|42.6802|-82.7378|lutheran|51161 Maria St|New Baltimore|MI|48047|(586) 725-6801|http://stjohnsnewbaltimore.org/
+o151726857041744|Redeeming Love Ministries|42.3825|-82.9951||4900 Hurlbut St|Detroit|MI|48214|(313) 583-9696
+o151962535393045|Omo Zion United Methodist Church|42.7629|-82.8535|methodist|29 Mile Rd at|Lenox Twp|MI|48050|(313) 671-8974
+o152099620511956|Full Gospel Church of God|42.9651|-82.4390|pentecostal|1340 Division St|Port Huron|MI|48060|(810) 314-0162
+o152502780892061|Pentecostal Church of Jesus Christ|42.4643|-82.9545|pentecostal|16226 E 9 Mile Rd|Eastpointe|MI|48021|(586) 772-2336|https://www.pcjcmi.com/
+o153249887828602|Access Church Of God In Christ|42.4895|-82.9860|pentecostal|26510 Schoenherr Rd|Warren|MI|48089|(313) 582-1610
+o153361308034074|The Shores Church|42.4794|-82.9042||24905 Manhattan St|St Clair Shores|MI|48080|(586) 772-9050|http://www.theshoreschurch.org/
+o153759658762890|Path Of Mercy Pentecostal Church|42.9443|-82.4512|pentecostal|3404 24th St|Port Huron|MI|48060|(810) 336-3928
+o154053124361497|ARMI Ministries|42.4030|-82.9178||4351 Marseilles St|Detroit|MI|48224||http://www.armiministries.com/
+o154487608150706|Clinton Valley Assembly of God|42.5457|-82.9055|pentecostal|33857 S Gratiot Ave|Clinton Twp|MI|48035|(586) 791-3910|http://clintonvalleychurch.com/
+o154845888890433|Cross Point Church|42.6209|-82.8783||44000 North Ave|Clinton Twp|MI|48036|(586) 463-5541|http://www.crosspointhome.org/
+o155532129573254|First United Methodist Church of St Clair Shores|42.4698|-82.8957|methodist|24036 Greater Mack Ave|Saint Clair Shores|MI|48080|(586) 772-6010
+o155661440290612|Community of Christ|42.4544|-82.9275||19160 Toepfer Dr|Eastpointe|MI|48021|(586) 771-4420|http://www.cofchrist.org
+o157124262816433|New Life Christian Church|42.5270|-82.8888||31700 Couchez St|St Clair Shores|MI|48082|(586) 296-7100|http://www.ThisIsNewLife.com/
+o157221729699198|Pastor Leroy Robbins and New Life in Christ CLG|42.6060|-82.8758||42 Moser Pl|Mt Clemens|MI|48043|(586) 322-5197
+o157334930381958|Lord of the Harvest Christian Fellowship|42.4563|-82.9862||21601 Schoenherr Rd|Warren|MI|48089|(586) 498-8869|https://www.lhcfwarren.com/
+o157510804264089|Lakeside Assembly of God|42.6352|-82.9946|pentecostal|46155 Schoenherr Rd|Shelby Twp|MI|48315|(586) 726-1120|http://www.lakesideag.org/
+o157577657124017|Church of the Living God|42.6044|-82.8657||42448 Colchester St|Clinton Twp|MI|48036|(586) 463-6670|http://cotlgnet.org
+o15799429703348|Great Commission Church PH MI|42.9460|-82.4536||2524 Vanness St|Port Huron|MI|48060|(810) 966-0644|https://www.chamberofcommerce.com/port-huron-mi/10828307-great...
+o158741824818906|Revolution 313 Nazarene Church|42.3613|-82.9358|nazarene|213 Marlborough St|Detroit|MI|48215|(269) 568-6689|http://www.revolution313.com
+o15900310352108|St Luke AME Church|42.4822|-82.9382|methodist|17805 Oakdale St|Roseville|MI|48066|(586) 445-8350
+o159331487080895|Parousia Healing Ministries|42.3874|-82.9926||5201 French Rd|Detroit|MI|48213|(313) 598-5427
+o159533001478222|New Hope Full Gospel Church|42.6900|-82.7278|pentecostal|51820 County Line Rd|New Baltimore|MI|48047|(586) 725-3115
+o160155360721425|Lakeside Community Church|42.5354|-82.8673|nondenom|33701 Jefferson Ave|St Clair Shores|MI|48082|(586) 293-2070|https://linktr.ee/lakesidechurchmi
+o160899876461800|Congregational United Church of Christ|42.8423|-82.8843|ucc|73966 Fulton St|Armada|MI|48005|(586) 784-5901|http://www.armadacongregational.com
+o160999884874267|Rain Fire Ministries Int'l|42.9445|-82.4592||3003 Moak St|Port Huron|MI|48060|(810) 510-0736|http://www.rainfireministries.org
+o16135433242497|Wow Church and Life Center|42.4353|-82.9796||14111 7 Mile Rd E|Detroit|MI|48205|(586) 334-0033|http://www.wowchurchdetroit.org/
+o161959651852541|First Congregational Church UCC of St. Clair|42.8249|-82.4880|ucc|300 Adams St|St Clair|MI|48079|(810) 329-4142|https://www.ucc.org/
+o162366405657770|New Life Assembly of God|42.5098|-82.9476|pentecostal|16975 E 12 Mile Rd|Roseville|MI|48066|(586) 771-0308|http://www.newlifeassemblyroseville.org/
+o162764327527631|St. Francis-St. Maximilian|42.7598|-82.8782|catholic|62811 New Haven Rd|Ray Twp|MI|48096|(586) 598-3314|http://www.stfrancis-stmaximilian.com
+o164165437151422|Day By Day Christian Center Inc|42.4003|-82.9448||15798 E Warren Ave|Detroit|MI|48224|(313) 884-2702
+o164339049892748|Christ The King Lutheran|42.6739|-82.8079|lutheran|29920 23 Mile Rd|Chesterfield|MI|48047|(586) 598-3363|https://www.believeinchrist.us
+o164713078144181|St Pio|42.5028|-82.9313||18430 Utica Rd|Roseville|MI|48066|(586) 777-7958|http://st-pio.com
+o164951888069461|Trinity Episcopal Church|42.5171|-82.8787|episcopal|30205 Jefferson Ave|St Clair Shores|MI|48082|(586) 294-0740|http://www.trinityscsmi.org/
+o166747360413054|Cross Waves Church|42.4904|-82.9630||15390 Petrie St|Roseville|MI|48066|(586) 337-4653|http://crosswaveschurch.com
+o16686662945837|New Beginnings Apostolic Church|42.9616|-82.5543|pentecostal|5801 Griswold Rd|Kimball Twp|MI|48074|(810) 204-9930|https://www.newbeginningsac.com/
+o167279236568815|Breathe Of Life Christian Church|42.4508|-82.9521||16435 E 8 Mile Rd|Eastpointe|MI|48021|(586) 771-1671
+o1679379548550|East Lake Baptist Church|42.3689|-82.9598|baptist|12400 E Jefferson Ave|Detroit|MI|48215|(313) 821-9348|http://www.historiceastlake.org/
+o168298797753890|First United Methodist Church|42.8133|-82.7588|methodist|69495 N Main St|Richmond|MI|48062|(586) 727-2622|http://www.richmond1stumc.org/
+o169658660369005|Erin Presbyterian Church|42.5173|-82.9226|presbyterian|30000 Gratiot Ave|Roseville|MI|48066|(586) 777-9200|http://www.erinchurch.org
+o169687866555479|Church of the Covenant|42.6744|-82.8737||23401 23 Mile Rd|Macomb|MI|48042|(586) 948-2440|http://www.covenantmacomb.org/
+o170059294805898|First Baptist Church|42.9867|-82.6658|baptist|2925 Goodells Rd|Goodells|MI|48027|(810) 325-1263|http://www.youtube.com/@FirstBaptistGoodells
+o172407976448135|St Mary Catholic Church|42.8272|-82.4903|catholic|415 N 6th St|St Clair|MI|48079|(810) 329-2255|http://www.stmarystclair.com/
+o173105900283961|Marysville United Methodist Church|42.9123|-82.4876|methodist|721 W Huron Blvd|Marysville|MI|48040|(810) 364-7391|http://www.umcmarysville.com/
+o173118425528032|St. John's United Church of Christ - Marine City|42.7260|-82.4912|ucc|527 N William St|Marine City|MI|48039|(810) 765-5371|http://stjohnsmarinecity.org/
+o173430282939485|St. Basil the Great Catholic Church|42.4675|-82.9354|catholic|22851 Lexington Ave|Eastpointe|MI|48021|(586) 777-5610|https://www.stbasileastpointe.com/donate/
+o173635577592931|Life In Christ Fellowship|42.8768|-82.5585||950 Wadhams Rd|St Clair|MI|48079|(810) 367-4248|http://www.licfchurch.com/
+o174264778446963|Gods Universal House of Prayer|42.3975|-82.9537||15001 E Warren Ave|Detroit|MI|48224|(313) 457-7431
+o174709431876021|St James United Church of Christ|42.7527|-82.6725|ucc|9008 Meisner Rd|Casco|MI|48064|(586) 727-1623|http://www.ourstjameschurch.org/
+o175588930933317|Waltham General Baptist Church|42.4519|-82.9951|baptist|21038 Waltham Rd|Warren|MI|48089|(586) 772-6710|http://waltham.vpweb.com
+o17669414471633|South Macomb Church of Christ|42.5135|-82.9302|churchofchrist|18551 Eastland St|Roseville|MI|48066|(734) 269-6348|https://www.southmacombchurchofchrist.org
+o176918937381549|San Francesco Catholic Church|42.5693|-82.8860|catholic|22870 S Nunneley Rd|Clinton Twp|MI|48035|(586) 792-5346|http://www.parishesonline.com/scripts/hostedsites/Org.asp
+o17718264975046|God's Oasis|42.5067|-82.9425||17350 Wellington Ave|Roseville|MI|48066|(586) 218-8800|http://GOMinistriesInternational.org/
+o177234278043871|Christ Center Community Church|42.6903|-82.7491|nondenom|52571 Washington St|New Baltimore|MI|48047|(313) 293-0746|http://www.c4today.org/
+o177240974134680|Christ Lutheran Church|42.6864|-82.7186|lutheran|50750 Walpole St|New Baltimore|MI|48047|(586) 725-1431|http://Christlutherannewbaltimore.com/
+o177722487321311|Grace Episcopal Church|42.5936|-82.8795|episcopal|115 S Main St|Mt Clemens|MI|48043|(586) 465-4573|http://gracechurchmtclemens.org/
+o177921696348138|Tried Stone MBC|42.6100|-82.8691|baptist|23512 Henry B Joy Blvd|Clinton Twp|MI|48036|(586) 463-9430|http://triedstonembc.com/
+o17813134675235|Rock of Ages Church of God in Christ|42.4026|-82.9942|pentecostal|9804 Conner St|Detroit|MI|48213|(313) 526-0482
+o179322213866169|Holy Redeemer Lutheran Church|42.9942|-82.5034|lutheran|4475 W Water St|Port Huron|MI|48060|(810) 982-7632|https://www.youtube.com/@holyredeemerph
+o179758263568929|Faith Community Church|42.4872|-82.9163|nondenom|19800 Frazho St|St Clair Shores|MI|48081|(586) 774-9606
+o179854163581588|New Galilee Baptist Church|42.4092|-82.9962|baptist|11241 Gunston St|Detroit|MI|48213|(313) 521-1248|https://ngmbcdetroit.org/
+o180083606975334|Genesis Center|42.4719|-82.9278||23801 Kelly Rd|Eastpointe|MI|48021|(313) 469-6075|http://gencen.org/
+o180271312370315|The Merciful Love of Jesus Family|42.8870|-82.7670|catholic||Richmond|MI||(586) 727-5215|https://youtu.be/oOScyaVa0Q4
+o180322085739333|Neopolitan Spiritual Church|42.3717|-82.9951||9201 Mack Ave|Detroit|MI|48214|(313) 921-4783
+o181688877603580|Jubilee City Church|42.3866|-82.9737||4733 Conner St|Detroit|MI|48215|(313) 822-5823|https://jubileecity.org
+o18174033637587|St. Peter's Lutheran Church|42.8245|-82.4909|lutheran|123 S 7th St|St Clair|MI|48079|(810) 329-2174|http://Stpeterstclair.org/
+o181939395014774|St Paul's Lutheran Church|42.4633|-82.8999|lutheran|22915 Greater Mack Ave|St Clair Shores|MI|48080|(586) 777-0215|http://stpaulsmi.com
+o182653438611151|Christian Life Church|42.6455|-82.8577||24877 21 Mile Rd|Macomb|MI|48042|(586) 598-2580|http://www.onlineclc.com/
+o182762579034043|Grace Episcopal Church|42.9714|-82.4266|episcopal|1213 6th St|Port Huron|MI|48060|(810) 985-9539|http://www.graceporthuron.net/
+o184495831264639|In His Grace Community Church|42.9921|-82.6889|nondenom|8950 Lapeer Rd|Kenockee Twp|MI|48006|(866) 535-1928|http://WWW.inhisgracecc.org/
+o185133376354304|St Louis Catholic Parish|42.5855|-82.8650|catholic|24415 Crocker Blvd|Clinton Twp|MI|48036|(586) 468-8734|http://www.stlouisclintontownship.com/
+o185507965342126|Conquerors Church|42.5502|-82.9055||34375 Southbound Gratiot Ave|Clinton Twp|MI|48035|(586) 372-6045|http://www.conquerorschurch.org/
+o185657804206630|Metropolitan Baptist Church|42.9484|-82.4516|baptist|2949 24th St|Port Huron|MI|48060|(810) 292-2997|https://www.dandb.com/businessdirectory/metropolitanbaptistchurch...
+o186380217184133|Westhaven Baptist Church|42.9960|-82.4870|baptist|4070 W Water St|Port Huron|MI|48060|(810) 982-7331|http://www.westhavenbaptistchurch.net
+o186882109591196|Lighthouse Baptist Church|42.6217|-82.5378|baptist|949 Fruit St|Algonac|MI|48001|(810) 794-2134
+o186966223066315|Pearly Gate Missionary Baptist Church|42.3901|-82.9626|baptist|13213 E Canfield St|Detroit|MI|48215|(313) 823-2062|http://www.pearlygatebaptistchurch.com/
+o187320543947720|St Josephs catholic Church|42.8529|-82.8360|catholic|28049 School Section Rd|Richmond|MI|48062|(586) 784-9511
+o187607405064615|New Beginnings Community Church|42.4247|-82.9457|nondenom|11433 Beaconsfield St|Detroit|MI|48224|(313) 372-1500|http://nbccdetroit.org/
+o189368020797331|New Vision Cathedral Church|42.6849|-82.8181||52824 Muirfield Dr|Chesterfield Twp|MI|48051|(586) 231-0472|http://newvisioncathedral.com
+o190070046678473|Holy Trinity Catholic Community|42.9803|-82.4621|catholic|325 32nd St|Port Huron|MI|48060|(810) 984-2689|http://www.holytrinityph.org/
+o190537659810948|Bethel Baptist Church|42.4762|-82.9066|baptist|24600 Little Mack Ave|St Clair Shores|MI|48080|(586) 772-2520|https://bethelbaptistscs.org/
+o190551016993768|Power and Praise Deliverance Ministry International|42.4562|-82.9894|pentecostal|13304 Toepfer Rd|Warren|MI|48089|(586) 859-5375
+o191451288624625|Christ Liberty Ministry|42.4353|-82.9754||14305 E 7 Mile Rd|Detroit|MI|48205|(313) 521-2751|http://www.pottytraininglessthan2weeks.com
+o191703815536581|Crosspointe Christian Church|42.4503|-82.9028||21336 Mack Ave|Grosse Pointe Woods|MI|48236|(313) 881-3343|http://www.crosspointechristianchurch.org
+o191736391971605|Faith Baptist Church|42.7310|-82.9598|baptist|59024 Romeo Plank Rd|Ray Twp|MI|48096|(586) 600-7888|https://faithbc.info
+o191774885155338|First Congregational Church (Richmond, Michigan)|42.8136|-82.7604|ucc||Richmond|MI|||http://en.wikipedia.org/wiki/First_Congregational_Church_(Richmond,_Michigan)
+o192207066347998|Vinson Chapel AME Church|42.5476|-82.8892|methodist|22435 Quinn Rd|Clinton Twp|MI|48035|(586) 792-2130
+o192373093558750|New Love Temple|42.3655|-82.9560||728 Conner St|Detroit|MI|48215|(313) 516-1238
+o192377862650831|St. Christopher Catholic Church|42.9156|-82.4807|catholic|1000 Michigan Ave|Marysville|MI|48040|(810) 364-4100|http://www.stchrismi.org/
+o192534972519036|Kingdom Living Ministries|42.4257|-82.9844||13509 Gratiot Ave|Detroit|MI|48205|(313) 576-7497|http://www.klmdg.com/detroit-mi.html
+o192559706078000|The River Church Kimball|42.9609|-82.5544||5801 Griswold Rd|Kimball|MI|48074|(810) 987-3650|https://river.life
+o193888523056646|Covenant Missions|42.5061|-82.9345||28491 Utica Rd|Roseville|MI|48066|(586) 776-9235|http://www.covenantmissions.com/
+o194223057622902|Bridge The Gap Ministries|42.4780|-82.9561||24800 Phlox Ave|Eastpointe|MI|48021|(586) 871-2139|https://www.bridgethegapministries.net/home
+o194293754654483|Clinton Revival Center|42.6143|-82.8845||43350 Elizabeth Rd|Clinton Twp|MI|48036|(586) 468-1621|http://www.clintonrevivalcenter.com/
+o195312581101368|Hope United Church of Christ|42.5546|-82.9518|ucc|35127 Garfield Rd|Clinton Twp|MI|48035|(586) 296-8760|http://www.hopeuccmi.com/
+o195613178767700|Immanuel Lutheran Church|42.8278|-82.4934|lutheran|415 N 9th St|St Clair|MI|48079|(810) 329-7174|https://immanuelsc.churchcenter.com/home
+o196508676216987|Richmond Church of God|42.8110|-82.7224|pentecostal|10397 Gratiot Ave|Columbus|MI|48063|(586) 727-4289|https://bit.ly/34mFiRB
+o197060036742314|Bethany Lutheran Church|42.4058|-82.9485|lutheran|11475 Outer Dr E|Detroit|MI|48224|(313) 885-7721|http://www.bethanydetroit.Org/
+o200093298424324|City View Missionary Baptist Church|42.3785|-82.9539|baptist|2222 Coplin St|Detroit|MI|48215|(586) 765-4809|http://www.cityviewchurcheast.com/
+o200220929267660|St. Margaret of Scotland|42.5258|-82.9025|catholic|21201 E 13 Mile Rd|St Clair Shores|MI|48082|(586) 293-2240|https://www.stmargaret-scsmi.org/
+o201914310189710|St Martin Lutheran Church|42.9694|-82.4294|lutheran|805 Chestnut St|Port Huron|MI|48060|(810) 982-9261|http://www.stmartinlutheran.net/
+o20195288641364|Faith Harvest Church Rca|42.5174|-82.9875||30200 Schoenherr Rd|Warren|MI|48088|(586) 771-6720|https://faithharvestchurchrca.org
+o202643392472464|St. Peter's Lutheran Church|42.7951|-82.7368|lutheran|67055 Gratiot Ave|Richmond|MI|48062|(586) 727-9693|https://stpetersrichmond.org/
+o204300701779378|Central Baptist Church|42.5864|-82.9143|baptist|38900 Moravian Dr|Clinton Twp|MI|48036|(586) 465-2828|http://www.centralbiblechurch.net/
+o204457448050868|Trinity Lutheran Church|42.9675|-82.4329|lutheran|1517 10th St|Port Huron|MI|48060|(810) 984-2993|http://www.tlc1517.org/
+o204644974604424|Dominion Church|42.6638|-82.8412||49540 Gratiot Ave|Chesterfield Twp|MI|48051|(586) 430-1039
+o204814856908452|Antioch Baptist Church|42.4988|-82.9477|baptist|27550 Groveland St|Roseville|MI|48066|(586) 771-4440
+o205880819276138|Greater New Life|42.4834|-82.9412||25397 Blair St|Roseville|MI|48066|(586) 533-2317
+o205923687500878|St. Margaret Mary Catholic Church|42.3863|-82.9892|catholic|5095 Lemay St|Detroit|MI|48213
+o206297026745190|Immaculate Conception Church|42.6916|-82.6884|catholic|9764 Dixie Hwy|Ira Twp|MI|48023|(586) 725-3051|http://www.iccatholic.org/
+o20716644783168|Interfaith Community Church|42.9498|-82.4435|nondenom|1640 Cleveland Ave|Port Huron|MI|48060|(810) 985-5555
+o207449343331074|Greater Mount Zion Baptist Church|42.4084|-82.9534|baptist|15600 Evanston St|Detroit|MI|48224|(313) 839-9842|http://www.ucfhs.org
+o207964193507972|Faith Covenant Fellowship|42.4545|-82.9356||17901 Collinson Ave|Eastpointe|MI|48021|(586) 498-9101
+o208088717048639|Lemay Church of Christ|42.3702|-82.9778|churchofchrist|2500 Lemay St|Detroit|MI|48214|(313) 823-5616|http://church-of-christ.org
+o208326076153435|Fellowship Baptist Church|42.7567|-82.4830|baptist|5200 Park Dr|East China|MI|48054|(810) 765-5300|http://ecfellowship.com/
+o208361548662701|Memphis Global Methodist Church|42.8982|-82.7709|methodist|81265 Church St|Memphis|MI|48041|(810) 392-2294|http://www.firstchurchmemphis.org/
+o208654401847452|Apostolic Baptist Church|42.3846|-82.9470|pentecostal||Detroit|MI|48215|(313) 331-2099
+o208675357446986|Sturges Memorial Congregational Church|42.9372|-82.4558|ucc|2729 Ravenswood Rd|Port Huron|MI|48060|(810) 364-7192|http://Sturgesmemorial.org/
+o208952401123089|The Salvation Army Port Huron Corps Community Center|42.9711|-82.4478|salvation|2000 Court St|Port Huron|MI|48060|(810) 984-2679|http://www.porthuronsa.org/
+o209813783546141|St. Mary Queen of Creation Catholic Church|42.6789|-82.7367|catholic|50931 Maria St|New Baltimore|MI|48047|(586) 725-2441|http://www.smqoc.com/
+o210179134881506|Inward Man Christian Center|42.4104|-82.9455||16241 Harper Ave|Detroit|MI|48224|(313) 942-9426|http://www.inwardmanchristiancenter.com/
+o210692625123705|Grace United Methodist Church|42.6618|-82.7691|methodist|49655 Jefferson Ave|Chesterfield Twp|MI|48047|(586) 725-1054|http://www.graceumcnb.org/
+o211136014391667|God's Christian Church|42.6105|-82.8937||273 N Groesbeck Hwy|Mt Clemens|MI|48043|(586) 421-5870
+o213361448226095|First Congregational Church|42.9720|-82.4282|ucc|723 Court St|Port Huron|MI|48060||http://fcph.org
+o2136953234115|Jerusalem Temple of Worship|42.4725|-82.9453||17125 Stephens Dr|Eastpointe|MI|48021|(586) 552-8665
+o213776455147216|The King"s Wine Cellar|42.7236|-82.5094||na|Marine City|MI|48042
+o214348809386564|Redeemed World Wide Ministries|42.4125|-82.9275||17500 Chandler Park Dr|Detroit|MI|48224|(313) 469-7082
+o214700932798804|St Paul of Tarsus Church|42.6012|-82.9313|catholic|41300 Romeo Plank Rd|Clinton Twp|MI|48038|(586) 228-1210|http://spotcatholic.org/
+o214872792336767|Agios Athanasios Greek Orthodox Church|42.4993|-82.9418|orthodox|17359 Roseville Blvd|Roseville|MI|48066|(586) 883-3784|http://www.agiosathanasios.org
+o215468965419605|St. John Vianney Catholic Church|42.6927|-82.9968|catholic|54045 Schoenherr Rd|Shelby Twp|MI|48315|(586) 781-6525|http://www.sjvshelby.org/
+o215758993937588|Rehoboth International Ministries|42.5281|-82.9891||31731 Schoenherr Rd|Warren|MI|48088|(586) 944-2008
+o216559303676284|Light of Christ Lutheran Church|42.9361|-82.4833|lutheran|4053 Ravenswood Rd|Marysville|MI|48040|(810) 334-6756|http://www.LightofChristMarysville.org/
+o216588096975953|All People Church of Love & God|42.3911|-82.9598||14101 E Canfield St|Detroit|MI|48215|(313) 331-1056|https://all-people-church-of-love-god.hub.biz
+o21853592439452|Better Life Church|42.4725|-82.9200||19300 Stephens Dr|Eastpointe|MI|48021|(586) 359-2154|http://www.betterlife1.org/
+o219209976285637|Immanuel United Methodist Church|42.4707|-82.9546|methodist|23715 Gratiot Ave|Eastpointe|MI|48021|(586) 776-7750|https://linktr.ee/iumceastpointe
+o219244528396966|Hope Lutheran Church|42.9824|-82.6651|lutheran|2792 Goodells Rd|Wales Twp|MI|48027|(810) 325-1169|http://www.hopegoodells-lcms.org/contact-us.html
+o219963258478694|Followers of Christ|42.4447|-82.9631||15411 Fairmount Dr|Detroit|MI|48205|(313) 371-3909
+o220076407057413|First Baptist Church|42.6887|-82.7451|baptist|52260 Washington St|New Baltimore|MI|48047|(586) 725-9951|http://www.firstbaptistnb.com
+o220164211034729|Christ Community Church|42.4836|-82.9271|nondenom|25410 Kelly Rd|Roseville|MI|48066|(586) 776-5452|https://www.youtube.com/@C3Roseville
+o220200820906666|Algonac Restoration Branch Church|42.6184|-82.5364||818 Market St|Algonac|MI|48001|(810) 794-5534
+o221116174556704|St. Brendan Church, Detroit, MI|42.4248|-82.9457||11433 Beaconsfield St|Detroit|MI|48224
+o221924520643168|New Image Church|42.3640|-82.9759||1286 Meadowbrook St|Detroit|MI|48214
+o222010580501017|Metropolitan Church of the Nazarene|42.4883|-82.9248|nazarene|18945 Frazho Rd|Roseville|MI|48066|(586) 778-5010|https://flow.page/metronaz
+o222441921329575|Over Comers Community Church|42.5061|-82.9343|nondenom|28491 Utica Rd|Roseville|MI|48066|(313) 850-7792
+o223806482942539|Spirit of Love Church|42.3888|-82.9398||15635 Mack Ave|Detroit|MI|48224|(313) 742-7928|http://WWW.spiritoflovechurch.org/
+o224036608146428|Grace Ministry Center|42.9826|-82.5127||4731 Lapeer Rd Ste D|Kimball|MI|48074|(810) 937-5028|http://www.graceministrycenter.org
+o224069040421189|St Joseph Church|42.9697|-82.4277|catholic|1331 7th St|Port Huron|MI|48060|(810) 984-2689|https://www.porthuronsjo.com
+o224302612266954|Faith Missionary Baptist Church|42.5886|-82.8512|baptist|39401 Townhall St|Harrison Twp|MI|48045|(586) 808-9031|http://faithmbmi.org/
+o224489336141748|Evangel Christian Church|42.5061|-82.9346||28491 Utica Rd|Roseville|MI|48066|(586) 773-6568|http://www.evangel-churches.com
+o224630610112146|Bethlehem Lutheran Church|42.5661|-82.8397|lutheran|37000 Union Lake Rd|Harrison Township|MI|48045|(586) 791-3030
+o225009232306718|Church of Christ Northeast|42.4650|-82.9617|churchofchrist|15537 E 9 Mile Rd|Eastpointe|MI|48021|(586) 777-5470|http://www.necofchrist.org
+o225860839556596|St. John the Evangelist Catholic Church|42.9411|-82.9460|catholic||Allenton|MI|||https://st-john-the-evangelist-catholic-church-mi-3.hub.biz/
+o22623081946212|Salvation Army Church|42.5936|-82.8815|salvation|55 Church St|Mt Clemens|MI|48043|(586) 469-6712|https://centralusa.salvationarmy.org/mtclemens/contact-us/
+o226516625266141|Christ Missionary Baptist Church|42.4564|-82.9356|baptist|21439 Kelly Rd|Eastpointe|MI|48021|(586) 443-5144|https://christ-missionary-baptist-church-mi.hub.biz/
+o227028131306953|Deeper Life Ministries|42.5044|-82.9331||28329 Utica Rd|Roseville|MI|48066|(586) 552-4412|http://www.rosscollette.com
+o229273805474698|Greater New Hope Missionary Baptist Church|42.7299|-82.8043|baptist|58527 Delanie St|New Haven|MI|48048|(586) 749-3813|http://www.greaternewhopenh.org/
+o230268046770664|Macomb Baptist Church|42.6292|-82.8656|baptist|23970 Hall Rd|Clinton Township|MI|48036|(586) 463-5061|https://www.macombbaptist.org
+o230369239168765|Kingdom Life Ministries|42.4200|-82.9638||11426 Kelly Rd|Detroit|MI|48224|(313) 333-5043|http://www.kingdomlifeministry.net/
+o230711362411103|Gateway Church|42.6526|-82.8480||25978 S Knollwood Dr|Chesterfield Twp|MI|48051|(586) 987-1864
+o23115091058476|Oasis International Church|42.4550|-82.9664||14873 Collinson Ave|Eastpointe|MI|48021|(586) 778-7956
+o231229340056271|St. Mary's Malankara Syrian Orthodox Church|42.4641|-82.9834|orthodox|13781 E 9 Mile Rd|Warren|MI|48089|(586) 604-9085
+o231364569686170|New Purpose International Church|42.3803|-82.9583||13031 Charlevoix St|Detroit|MI|48215|(313) 331-2386
+o231903077773761|Fresh Start Community Church|42.5623|-82.8962|nondenom|35981 S Gratiot Ave|Clinton Twp|MI|48035|(586) 615-5551
+o232966373203591|St. John the Evangelist Allenton Parish|42.9203|-82.9460|catholic|883 Capac Rd|Allenton|MI|48002|(810) 669-1029|http://stjohnallenton.com/
+o233465737459776|Port Huron First United Methodist Church|42.9759|-82.4304|methodist|828 Lapeer Ave|Port Huron|MI|48060|(810) 985-8107
+o2347526518556|St Gertrude's Church|42.5039|-82.8822||28855 Jefferson Ave|St Clair Shores|MI|48081|(586) 777-9120
+o236837012838540|Assembly of God Church|42.9833|-82.4346|pentecostal|835 River St|Port Huron|MI|48060|(810) 982-8503|https://phaog.org/
+o237411171728392|St. Philomena Church|42.4031|-82.9175||4281 Marseilles St|Detroit|MI|48224|(313) 882-4300|http://stphilomenadetroit.org/
+o237554857066544|Port Huron Baptist Church|42.9715|-82.4412|baptist|1501 Court St|Port Huron|MI|48060|(810) 985-5991|http://www.porthuronbaptist.com
+o237825155154457|Woodside Bible Church|42.6730|-82.8394|nondenom|26950 23 Mile Rd|Chesterfield Twp|MI|48051|(586) 598-5830|http://woodsidebible.org/chesterfield
+o238321384612900|Strictly Word Ministries|42.5097|-82.9483||16951 E 12 Mile Rd|Roseville|MI|48066
+o238501509384014|St. Augustine Parish|42.8022|-82.7490|catholic|68035 S Main St|Richmond|MI|48062|(586) 727-5215|http://www.staugustinecatholicparish.org/
+o238590200448664|Victory Church|42.6111|-82.9719||42850 Hayes Rd|Clinton Twp|MI|48038|(586) 286-1070|http://victoryag.net
+o238655762625336|St. Luke Lutheran Church Clinton Twp.|42.5685|-82.9029|lutheran|21400 S Nunneley Rd|Clinton Twp|MI|48035|(586) 791-1150|http://www.stlukemi.org/
+o238786642730162|Temple Baptist Church|42.5022|-82.9583|baptist|15975 Martin Rd|Roseville|MI|48066|(586) 773-6090|http://tbcofroseville.org/
+o239083371409980|Lamb United Methodist Church|42.9352|-82.7083|methodist|1209 Cove Rd|Wales Twp|MI|48027|(810) 392-2294
+o239359653634852|Love Life Family Christian Center|42.4578|-82.9426||17363 Toepfer Dr|Eastpointe|MI|48021|(586) 775-5683|http://lovelifefamilycc.com/
+o240158836064786|Christian Church For All Nations|42.5088|-82.9793||14205 E 12 Mile Rd|Warren|MI|48088|(586) 778-5130|https://www.thechurchforallnations.org/
+o241276351349027|Crossroads Community Church|42.7985|-82.5122|nondenom|3631 King Rd|China Twp|MI|48054|(810) 329-5221|http://crossroadscco.com/
+o242577459535673|House Refuge Deliverance|42.4566|-82.9794|pentecostal|14010 Toepfer Rd|Warren|MI|48089|(586) 778-0146|https://local.yahoo.com/info-66371818-houserefuge-deliverance-warren
+o243078353116755|Heart of Jesus Prayer Center|42.5250|-82.9016||21151 E 13 Mile Rd|St Clair Shores|MI|48082|(586) 415-0709
+o244135170885565|Living Water Fellowship|42.9817|-82.5131||4731 Lapeer Rd|Kimball|MI|48074|(810) 388-1100|http://visitlivingwater.com
+o244768955022411|Armada Methodist Church|42.8440|-82.8820|methodist|23200 E Main St|Armada|MI|48005|(586) 784-5201|http://www.armadamethodist.org/
+o246329719160772|True Testimonial of Jesus|42.4725|-82.9589||15717 Stephens Rd|Eastpointe|MI|48021|(586) 443-4999|https://www.ttjchurch.org/
+o246446881247219|Calvary Bible Chapel|42.6343|-82.8743||45690 North Ave|Macomb|MI|48042|(586) 992-1976|https://www.calvarybiblechapel.us/contact-us/
+o246887621929941|Grace Community Church|42.8039|-82.7538|nondenom|36015 Friday St|Richmond|MI|48062|(586) 727-8755|https://linktr.ee/migracechurch
+o247815796740002|St Spyridon Greek Orthodox Church|42.4720|-82.8955|orthodox|24301 Greater Mack Ave|St Clair Shores|MI|48080|(586) 773-9750|http://www.saint-spyridongoc.com/
+o247867361768416|Life Of Purpose Church|42.5488|-82.8598||34641 Jefferson Ave|Mount Clemens|MI|48045|(586) 381-4852|http://www.lifeofpurposechurch.com
+o247972801904932|Fresh Start Ministries|42.5081|-82.9553||16330 12 Mile Rd|Roseville|MI|48066|(586) 445-0009|http://freshstartmin.org/
+o248223255479632|First Congregational Church|42.7324|-82.8060|ucc|58801 Main St|New Haven|MI|48048|(586) 749-9857|http://newhavencc.weebly.com/
+o248327249277885|Winners Circle Church|42.5882|-82.8833||258 Southbound Gratiot Ave|Mt Clemens|MI|48043|(586) 948-9352|https://form.jotform.com/253116388087059
+o248561186954120|Life Church|42.5170|-82.9432|pentecostal|17465 Common Rd|Roseville|MI|48066|(586) 264-4723|http://apostolicfaithtab.org/
+o249212362351547|St Paul's Episcopal Church|42.5996|-82.5450|episcopal|208 Orchid Blvd|Harsens Island|MI|48028|(810) 748-9700|https://www.episcopalchurch.org
+o249795365000867|Everlasting Word Church of God In Christ - EWCC|42.4643|-82.9129|pentecostal|22707 Harmon St|St Clair Shores|MI|48080|(586) 443-5760|https://www.youtube.com/channel/UC3Lwy-rxivhEC_t2Lu3C-rw
+o249996410413101|The Worship Center|42.5914|-82.8811||176 S Main St #3|Mt Clemens|MI|48043|(586) 329-4818|http://www.worshipcentered.org/
+o250369975412997|Calvary Missionary Baptist|42.5986|-82.8808|baptist|67 Southbound Gratiot Ave|Mt Clemens|MI|48043|(586) 469-7589|http://www.calvarymbcmichigan.org
+o250489667668741|Northside Church|42.6739|-82.8515||25600 23 Mile Rd|Chesterfield Twp|MI|48051|(586) 949-7251|http://www.northsidechurch.org/
+o250499503837808|Spirit of Excellence|42.3723|-82.9376||750 Alter Rd|Detroit|MI|48215|(313) 331-3450|http://www.soechurch.com
+o2516521061818|Great Lakes Bible Church|42.5492|-82.9509|nondenom|34385 Garfield Rd|Fraser|MI|48026|(586) 698-7944|http://greatlakesbible.org/
+o251875868733976|New Covenant Church of God|42.9717|-82.4312|pentecostal|903 Court St|Port Huron|MI|48060|(810) 300-2433
+o252050781938350|LAM Christian Church|42.5262|-82.9903||31601 Schoenherr Rd|Warren|MI|48088|(586) 276-0007|http://linktr.ee/Lamchurch
+o252135677606153|Martin Evers MBC|42.4184|-82.9570|baptist|11111 Whittier Ave|Detroit|MI|48224|(313) 423-6939|http://www.martineversmbc.org/
+o25236689483508|Ascension Lutheran Church|42.6742|-82.8737|lutheran|23401 23 Mile Rd|Macomb|MI|48042|(586) 569-9895|http://ascensionmacomb.com/
+o252403696828672|Rushing Mighty Wind Church of God in Christ|42.3844|-82.9914|pentecostal||Detroit|MI|48214|(313) 267-1070
+o253806507984614|Evangel Church of God and Christ|42.3768|-82.9526|pentecostal|13318 Kercheval Ave|Detroit|MI|48215|(313) 332-0414|https://www.chamberofcommerce.com/detroit-mi/24374855-evangel...
+o254405735668259|Bethel Lutheran Church|42.4880|-82.9069|lutheran|26400 Little Mack Ave|St Clair Shores|MI|48081|(586) 778-0021|https://bethelscs.wixsite.com/home
+o254893128100202|The Woods Church of the Nazarene St. Clair Shores Campus|42.5218|-82.9788|nazarene|14300 E 13 Mile Rd|Warren|MI|48088|(586) 771-4821|http://www.thewoodschurch.org
+o255796702289812|Fountain Worship Center|42.3968|-82.9618||14225 Frankfort St|Detroit|MI|48213|(313) 752-2181|http://www.fountainworshipcenter.com/
+o257953064546613|Church of Our Saviour Abba|42.3915|-82.9696||12730 E Warren Ave|Detroit|MI|48215|(313) 822-2755
+o258482151501378|Children's Holy Cross|42.5849|-82.8645||24455 Crocker Blvd|Clinton Township|MI|48036|(586) 463-7130|http://hccsnet.org
+o259762259329713|True Light Baptist Church|42.4698|-82.8960|baptist|24036 Greater Mack Ave|St Clair Shores|MI|48080|(586) 859-7517|http://tlbaptist.org
+o260091587957858|Spirit of Christ Ministries|42.4649|-82.9514||16451 E 9 Mile Rd|Eastpointe|MI|48021|(586) 777-1465
+o260182714685558|Bethlehem Temple Apostolic|42.5479|-82.8871|pentecostal|22645 Quinn Rd|Clinton Twp|MI|48035|(586) 791-4530|http://www.bethlehemtemple.org/
+o260900202517614|Rock Church International|42.4159|-82.9503||10330 Whittier St|Detroit|MI|48224|(313) 881-3470|https://youtube.com/@WeareRockChurch
+o262220272241126|Journey Church MTC|42.5975|-82.8792||15 N Walnut St #301|Mt Clemens|MI|48043|(586) 477-0757|https://www.journeychurchmtc.org
+o262511834491581|Zion Temple Church In Jesus|42.6029|-82.8679||216 Court St|Mt Clemens|MI|48043|(586) 954-0177|https://zion-temple-church-in-jesus.hub.biz/
+o262610666588942|New Wineskins Ministry - Roseville Mi.|42.5235|-82.9562||16204 E 13 Mile Rd|Roseville|MI|48066|(586) 441-5523|http://www.nwsmchurch.com/
+o262896729788579|Greater Faith Ministries|42.9636|-82.4342||1929 11th St|Port Huron|MI|48060|(810) 824-4362
+o263289462484577|Kolping Park and Chapel|42.6500|-82.8211||47275 Sugarbush Rd|Chesterfield Twp|MI|48047|(586) 949-0400|http://www.chesterfieldhistoricalsociety.org/
+o264457614000530|Christian Liberty Community Church|42.3691|-82.9918|nondenom|3126 McClellan Ave|Detroit|MI|48214|(313) 821-8131
+o266645129057250|Bethany Baptist Church|42.5537|-82.9195|baptist|19700 15 Mile Rd|Clinton Twp|MI|48035|(586) 791-1190|https://connect2bethany.org/
+o267254631081523|True Church Ministries|42.4389|-82.9850||19500 Schoenherr St|Detroit|MI|48205|(313) 245-6984|http://www.truechurchmin.org
+o271753673283014|St. Peter Church|42.6858|-82.9524|||Macomb|MI|48042|(586) 677-1283|http://www.splcs.com
+o272162704108343|St Martin's Lutheran Church|42.7191|-82.4949|lutheran|156 S William St|Marine City|MI|48039|(810) 765-5242|http://stmartinsmarinecity.com/
+o272295788957652|Heritage Presbyterian Church|42.4633|-82.8865|presbyterian|23415 Jefferson Ave|Saint Clair Shores|MI|48080|(586) 779-0730|http://heritagechurch.net
+o272605940675167|Strive Church|42.5053|-82.9344||20937 John R Rd|Hazel Park|MI|48030|(313) 752-2024|http://www.strivechurch.org/
+o272675944770849|Immanuel Lutheran Church|42.3980|-82.9701|lutheran|13031 Chandler Park Dr|Detroit|MI|48213|(313) 821-2380|http://www.ilclighthouse.org
+o272864259344414|Life of Purpose Christian Church|42.4804|-82.9039||20880 E 10 Mile Rd|St Clair Shores|MI|48080|(586) 381-4852|https://lifeofpurposechurch.com/
+o273103046005465|Seed Church-Detroit|42.4987|-82.9473||27550 Groveland St|Roseville|MI|48066||http://Seedchurch313.com/
+o273225918370288|Community Baptist Church|42.5370|-82.8839|baptist|33000 Harper Ave|Saint Clair Shores|MI|48082|(586) 293-3731|http://communitybaptistscs.org
+o273992098872098|Way Worship Center|42.4173|-82.9158||18812 Chandler Park Dr|Detroit|MI|48236|(313) 492-8046|http://thewcm.org/
+o274771854142407|Faith Baptist Church|42.4895|-82.9862|baptist|26510 Schoenherr Rd|Warren|MI|48089|(586) 775-1760|http://faithbaptistwarren.org
+o275033681458409|KC3 Church|42.4799|-82.9205||19148 E 10 Mile Rd|Eastpointe|MI|48021|(586) 843-6593|http://www.Kingdom3C.org/
+o275466545325526|Calvary Baptist Church|42.8497|-82.8848|baptist|74940 Fulton St|Armada|MI|48005|(586) 784-9050|http://www.calvarybaptistchurch.com
+o276114746100919|Hosanna Church of God in Christ|42.3912|-82.9635|pentecostal|4708 Drexel St|Detroit|MI|48215|(313) 823-2872
+o276407897833201|St. Joseph's Catholic Church|42.7200|-82.9627|catholic|57575 Romeo Plank Rd|Ray Twp|MI|48096|(586) 677-9511|https://stjosephs-priory.com/en
+o276786275106577|Reformation Fellowship Network of Churches, Inc.|42.3692|-82.9452||703 Newport St|Detroit|MI|48215|(313) 452-1963|http://www.reformationfellowshipdetroit.org/
+o277815704986214|Greater New Southern Missionary Baptist Church|42.3627|-82.9539|baptist|514 Conner St|Detroit|MI|48215
+o278286841815274|City of Refuge Church|42.4434|-82.9471||16661 E State Fair Ave|Detroit|MI|48205|(313) 469-0102|http://www.cityofrefugechurch.net/
+o278664853902833|Living Hope Church|42.4717|-82.9052||24010 Harper Ave|St Clair Shores|MI|48080|(313) 920-0335|http://www.livinghopeharbor.org/
+o278946771388486|Faith United Methodist Church|42.7130|-82.8697|methodist|56370 Fairchild Rd|Macomb|MI|48042|(586) 749-3147|https://faith-united-methodist-church-mi-1.hub.biz/
+o279550543748665|First Presbyterian Church|42.9727|-82.4297|presbyterian|811 Wall St #5322|Port Huron|MI|48060|(810) 985-6191|http://www.fpcporthuron.org
+o279570857616853|Empowering Disciples Church|42.4836|-82.9332||18250 Church St|Roseville|MI|48066|(586) 773-2358|http://www.empoweringdc.org/
+o279571231680061|Community Of Faith Church|42.4023|-82.9409||16225 E Warren Ave|Detroit|MI|48224
+o279594280127807|Beams Of Heaven Life Church|42.4248|-82.9903||13038 E McNichols Rd|Detroit|MI|48205|(313) 372-8122
+o279817144504718|New Greater Life International Ministries|42.5477|-82.8880||22547 Quinn Rd|Clinton Twp|MI|48035|(586) 792-8381
+o280816338181182|St Therese of Lisieux Parish|42.6494|-82.9947|catholic|48115 Schoenherr Rd|Shelby Twp|MI|48315|(586) 254-4433|https://stol.church/
+o28095044288986|Our Lady of Mt Carmel|42.9938|-82.7643|catholic|10817 Brandon Rd|Emmett|MI|48022|(810) 384-6446
+o281437999389058|Bethany Lutheran Church|42.5392|-82.9217|lutheran|19310 E 14 Mile Rd|Roseville|MI|48066|(586) 294-1090|https://bethany-lutheran-church-mi-5.hub.biz/
+o28309766290463|St Mark Lutheran Church|42.4940|-82.9418|lutheran|26830 W Park St|Roseville|MI|48066|(586) 775-3919|http://stmarklutheranroseville.org/
+o3009183908196|Port Huron Church of Christ|42.9750|-82.4444|churchofchrist|756 17th St|Port Huron|MI|48060|(810) 982-0691|http://www.porthuronchurchofchrist.org/
+o30094571036208|Mount Sinai AOH Church Of God|42.4348|-82.9870|pentecostal|13420 Seven Mile E|Detroit|MI|48205
+o30556331210848|Saved By Grace Christian|42.4024|-82.9405||16225 E Warren Ave|Detroit|MI|48224|(313) 882-8255|http://www.savedbygracecm.com/
+o31750283304953|True Worship Church Detroit|42.3979|-82.9697||13031 Chandler Park Dr|Detroit|MI|48213|(248) 399-5950|http://www.wearetrueworship.com/
+o32320601120247|Blessed Hope Baptist Church Allenton, Michigan|42.9436|-82.8872|baptist|1635 Berville Rd|Allenton|MI|48002|(586) 784-5854
+o33722092758192|Rock Community Assembly of God|42.6748|-82.7879|pentecostal|31950 23 Mile Rd|Chesterfield Twp|MI|48047|(586) 789-7185
+o34118569522935|Christ United Methodist Church|42.4008|-82.9433|methodist|15932 E Warren Ave|Detroit|MI|48224|(313) 882-8547|http://umc.org
+o34545378691383|Turner Chapel Christian Methodist Episcopal Church|42.5916|-82.8778|methodist|125 Clinton River Dr|Mt Clemens|MI|48043|(586) 463-2760|https://www.joinmychurch.org/churches/Turner-Chapel-Mt-Clemens-Michigan-United-States/320313
+o3522783999712|First Congregational Church|42.6795|-82.7380|ucc|36223 Alfred St|New Baltimore|MI|48047|(586) 725-0909|http://www.1stcongregationalchurch.org/
+o35343749521984|Starville Church|42.6826|-82.5888||7436 Starville Rd|Cottrellville Twp|MI|48039|(810) 765-5560|http://www.starvillechurch.com
+o36098134639467|Macomb Baptist Transformers|42.6719|-82.9379|baptist|18600 23 Mile Rd|Macomb|MI|48044|(586) 463-5061|http://www.macombbaptist.org/
+o36117960866998|True Church Of God Of The Apostolic Faith|42.5929|-82.8816|pentecostal|39 Southbound Gratiot Ave|Mount Clemens|MI|48043|(313) 936-3954
+o37776113313675|Triumph Church - Eastland Campus|42.4487|-82.9266||19801 Vernier Rd|Harper Woods|MI|48225|(313) 386-8044|http://www.Triumphch.org/
+o37999686730768|Word Encounter Church|42.3824|-82.9952||4900 Hurlbut St|Detroit|MI|48214|(313) 308-1128|http://www.wordencounter.church/
+o40163674848652|Grace Ministry Center|42.9543|-82.5057||1661 Range Rd|Smiths Creek|MI|48074|(810) 388-1000|http://www.graceministrycenter.com
+o40290642783659|St John the Apostle Anglican Church|42.6017|-82.9357|episcopal|18401 Canal Rd|Clinton Twp|MI|48038|(586) 263-9249|http://www.stjohnapostle.org/
+o41759752948426|Empowered Kingdom Life Ministries|42.4104|-82.9450||16300 Harper Ave|Detroit|MI|48224|(734) 365-4042
+o42533024887661|Life Christian Church|42.6831|-82.6482||7487 Swan Creek Rd|Fair Haven|MI|48023|(586) 716-1166|http://www.lifechristian.com
+o43482387371755|Greater Morning Star|42.5892|-82.8789||87 Robertson St|Mt Clemens|MI|48043|(586) 463-0451|http://gmsmbc.com/
+o44233069670785|Cornerstone Baptist Church|42.5112|-82.9450|baptist|17017 East 12 Mile Rd|Roseville|MI|48066|(586) 445-8910|http://cbcroseville.org/
+o45022434699318|All Nations Lutheran Church|42.5545|-82.9434|lutheran|17345 15 Mile Rd|Clinton Twp|MI|48035|(586) 636-5688|http://allnationslutheranchurch.org/
+o47028715164914|CrossWay Church|42.5984|-82.8781||24010 Harper Ave|St Clair Shores|MI|48080|(586) 876-6745|http://livinghopeharbor.org/
+o47121143138848|Restoration By Christ Ministries|42.4875|-82.9483||16675 Frazho Rd|Roseville|MI|48066|(586) 359-2157|http://www.rbcmchurch.org/
+o47753270060537|Watermark Church|42.6994|-82.7645||54205 Washington St|Chesterfield Twp|MI|48047|(586) 210-8331|http://www.watermarkchurchmi.com/
+o48889426621889|Worship Church|42.4635|-82.9620||15501 James Couzens Fwy|Detroit|MI|48238|(833) 463-9233
+o50536210449108|Mt Zion Church of Christ|42.6328|-82.9606|churchofchrist||Macomb|MI
+o50907710995266|Glorious Grace Covenant Ministries|42.4349|-82.9760||14270 Seven Mile E|Detroit|MI|48205|(313) 799-3332
+o51318947933250|Grace Baptist Church|42.5018|-82.9416|baptist|17376 Martin Rd|Roseville|MI|48066|(586) 822-6310|http://www.gracebaptistroseville.com/
+o528698286058|Rhema International Church|42.4491|-82.9425||20531 Kelly Rd|Harper Woods|MI|48225|(313) 245-9055|http://www.rhemainternational.church/
+o53333833691715|Redeemer Lutheran Church|42.5148|-82.8797|lutheran|30003 Jefferson Ave|St Clair Shores|MI|48082|(586) 294-0640|http://www.redeemerlutheranchurch.org
+o53814688512351|All Nation Redemption Center|42.9997|-82.4438||2030 Church St|Port Huron|MI|48060|(810) 984-4504|https://twitter.com/AN_COGIC
+o54442091270932|St Germaine's|42.5017|-82.9087|catholic|28301 Little Mack Ave|St Clair Shores|MI|48081|(586) 771-1750|http://www.stgermaine.org
+o54679172635795|Victory City Center|42.4791|-82.9578||15800 E 10 Mile Rd|Eastpointe|MI|48021|(586) 343-3177
+o54875178347631|St. Isidore Church|42.6726|-82.9428|catholic|18201 23 Mile Rd|Macomb|MI|48042|(586) 286-1700|https://stisidore.church/
+o56055035230979|Lighthouse Church|42.5276|-82.9684|||Fraser|MI
+o56380161528003|Good Shepherd Catholic Church|42.3605|-82.9845|catholic|1265 Parkview St|Detroit|MI|48214|(313) 822-1262|http://www.goodshepherddet.com
+o59191469555095|Sparlingville Baptist Church|42.9644|-82.5322|baptist|5230 Griswold Rd|Kimball Twp|MI|48074|(810) 982-3821|http://www.sparlingvillebaptist.com/
+o59226074351596|St Catherine Catholic Church|42.6197|-82.5336|catholic|1103 Washington St|Algonac|MI|48001|(810) 794-3301|http://www.ourladyontheriver.net
+o59909623050690|Church of Christ|42.6028|-82.8662|churchofchrist|260 N Broadway St|Mt Clemens|MI|48043|(586) 463-6931|https://www.instagram.com/260NBCOC
+o61303787945740|Bethlehem Lutheran Church|42.5150|-82.9262|lutheran|29675 Gratiot Ave|Roseville|MI|48066|(586) 777-9128|https://www.lcms.org/
+o61539382140932|Bridges|42.9723|-82.4236||1101 4th St|Port Huron|MI|48060|(810) 841-0775|http://www.reachingacross.com/
+o6156455781010|Beth Eden Missionary Baprist Church|42.4135|-82.9923||12057 Gratiot Ave|Detroit|MI|48205|(313) 371-5111
+o6222973280261|St John Baptist Church|42.9160|-82.6202|baptist|460 Mayer Rd|Kimball Twp|MI|48074|(586) 226-9829|http://stjohnsmithcreek.com/
+o66207075377685|Detroit Hope Center|42.4282|-82.9572||17220 Kelly Rd|Detroit|MI|48224|(313) 643-8216|http://www.detroithopecenter.com/
+o66721116647075|St Paul AME Port Huron Church|42.9495|-82.4527|methodist|2912 25th St|Port Huron|MI|48060|(810) 987-1384|https://st-paul-ame-church-mi.hub.biz/
+o67220845582139|Lake Shore Presbyterian Church|42.4978|-82.8879|presbyterian|27801 Jefferson Ave|St Clair Shores|MI|48081|(586) 777-8533|http://lakeshorechurch.com/
+o67885516510440|Smiths Creek Bible Church|42.9110|-82.6034|nondenom|249 Henry St|Smiths Creek|MI|48074|(810) 367-6200
+o67948011638237|Church of Everlasting Life|42.5590|-82.9644||35851 Utica Rd|Clinton Twp|MI|48035|(586) 365-9934
+o68175349471107|Riverside Fellowship|42.5745|-82.9701||37838 Hayes Rd|Clinton Twp|MI|48038|(586) 286-7524|http://www.riversidefellowship.org/
+o71849640289788|Brookside Christian Fellowship|42.6637|-82.8412||49532 Gratiot Ave|Chesterfield|MI|48051|(586) 948-0830
+o72793458770733|Freedom Missionary Baptist Church|42.3787|-82.9529|baptist|2228 Lakeview St|Detroit|MI|48215|(313) 824-9009|http://freedommbc.weebly.com/
+o7360612562239|Vip church|42.3913|-82.9819||5575 Conner St Ste 202|Detroit|MI|48213|(313) 740-4408
+o73878802889163|Chippewa Valley Church of God|42.6013|-82.9329|pentecostal|41411 Romeo Plank Rd|Clinton Twp|MI|48038|(586) 286-2582
+o75379369790320|Kingdom Authority Ministries|42.9763|-82.4386||1302 Lapeer Ave|Port Huron|MI|48060|(810) 479-9103|http://www.kingdomauthorityph.org/
+o75623737242844|St. John's United Church of Christ|42.9734|-82.4281|ucc|710 Pine St|Port Huron|MI|48060|(810) 984-5031|http://www.stjohnsph.org/
+o7722583319767|Dove of Hope Christian Union|42.4793|-82.9692||14908 E 10 Mile Rd|Warren|MI|48089|(586) 871-2616|http://www.doveofhopecccu.org/
+o78094257319963|Macomb Christian Church|42.6564|-82.9913||13845 22 Mile Rd|Shelby Twp|MI|48315|(586) 247-4314|http://macombcc.org/
+o80090773512851|The Station Wesleyan Church|42.9827|-82.5170|methodist|4819 Lapeer Rd|Kimball Twp|MI|48074|(810) 357-3237
+o80094590572382|King of Kings Lutheran Church|42.6453|-82.9930|lutheran|47500 Schoenherr Rd|Shelby Twp|MI|48315|(586) 566-8660|http://www.koklc.org/
+o81185732519432|Good Shepherd United Methodist Church|42.5284|-82.8924|methodist|31601 Harper Ave|Saint Clair Shores|MI|48082|(586) 294-4080|http://www.scsgoodshepherd.org
+o81487764683453|Triumphant Cross Lutheran Church|42.5243|-82.8893|lutheran|22310 E 13 Mile Rd|St Clair Shores|MI|48082|(586) 293-1148|http://tricross.weebly.com/contact.html
+o83374519603421|Christian Lighthouse Church|42.5940|-82.8822||57 Church St|Mt Clemens|MI|48043|(586) 421-5901|http://www.christianlighthousechurch.org/
+o83695713257171|Griswold Street Baptist Church|42.9670|-82.4369|baptist|1232 Griswold St|Port Huron|MI|48060|(810) 984-1539|http://www.griswoldstreet.com/
+o83774404136546|Grounds For Belief Community Church|42.5022|-82.9077|nondenom|28400 Little Mack Ave|St Clair Shores|MI|48081|(586) 541-8332|http://www.groundsforbelief.org/
+o84177825058650|Good Shepherd Lutheran Church|42.6747|-82.7962|lutheran|31100 23 Mile Rd|Chesterfield Twp|MI|48047|(586) 949-9440|https://goodshepherdchesterfield.church/
+o84523942673252|St. Clair Baptist Church|42.8252|-82.4910|baptist|115 N 6th St|St Clair|MI|48079|(810) 363-9317|http://stclairchurch.org/
+o84573050094789|St. Thecla|42.5689|-82.9096||20762 S Nunneley Rd|Clinton Township|MI|48035|(586) 791-3930|http://www.stthecla.com
+o85354332144651|Trinity Lutheran Church|42.5833|-82.8672|lutheran|38900 Harper Ave|Clinton Twp|MI|48036|(586) 463-2921|http://www.trinityct.org/
+o85501240568270|Zion Cathedral of Praise Church|42.9445|-82.4592||3003 Moak St|Port Huron|MI|48060|(810) 982-8144|http://zioncathedralofpraisechurch.placeweb.site
+o85546967184124|All God's People Church|42.4838|-82.9240||25295 Chippendale St|Roseville|MI|48066
+o85672231536757|Peace Lutheran Church|42.3999|-82.9462|lutheran|15700 E Warren Ave|Detroit|MI|48224|(313) 882-0254|https://sites.google.com/view/peacedetroit/home
+o86297768941004|New Life North Church|42.9664|-82.5229||2070 Allen Rd|Kimball Twp|MI|48074|(810) 966-9100|http://www.newlifenorth.org
+o86843647727058|Bethlehem Temple Church|42.7313|-82.8052||58660 Delanie St|New Haven|MI|48048|(586) 749-9104|https://www.chamberofcommerce.com/.../4037109-bethlehem-temple-church
+o89350198210466|Living Hope of the Bay Lutheran Church|42.6704|-82.8403|lutheran|26950 23 Mile Rd|Chesterfield Twp|MI|48051|(586) 948-1034|http://www.livinghopeofthebay.org
+o89669043196434|American Lutheran Church|42.5849|-82.8983|lutheran|38795 Mulberry St|Clinton Twp|MI|48036|(586) 463-2664|https://tithe.ly/give
+o89802518368081|First Baptist Church|42.4641|-82.9513|baptist|16428 E 9 Mile Rd|Eastpointe|MI|48021|(586) 771-2027|http://fbcofeastpointe.org/
+o91570286643597|Immanuel Grace AME Church|42.3621|-82.9537|methodist|490 Conner St|Detroit|MI|48215|(313) 922-4906|http://immanuelgraceame.weebly.com/
+o91574324262811|Unity Church Of Urban Ministerial Inc|42.3898|-82.9819||5555 Conner St|Detroit|MI|48213|(313) 922-0999|http://www.unityurbanministerialschool.org
+o9438882266774|King's Highway Missionary Church|42.4232|-82.9946||12626 E McNichols Rd|Detroit|MI|48205|(313) 839-5618
+o94739333431497|Holy Family|42.8878|-82.7680|catholic|79780 Main St|Memphis|MI|48041|(810) 392-2056|http://www.holyfamily-online.org
+o95194756037631|Marysville Assembly of God Church|42.9207|-82.4939|pentecostal|1245 6th St|Marysville|MI|48040|(810) 364-6164|http://www.marysvilleag.com/
+o95353298108622|St Matthew United Church|42.7992|-82.6362||8052 Chapin St|Casco|MI|48064|(810) 329-8844|http://www.ucc.org
+o96198615768488|First United Methodist Church|42.8270|-82.4876|methodist|415 N 3rd St|St Clair|MI|48079|(810) 329-7186|http://www.stclairumc.org/welcome
+o97497884306577|Bethel Christian Church|42.4912|-82.9915||13200 E 11 Mile Rd|Warren|MI|48089|(586) 754-5525|http://www.bethelchristian-mi.org/
+o97611968118460|Overcomers Community Church|42.5239|-82.9340|nondenom|18150 E 13 Mile Rd|Roseville|MI|48066|(586) 359-2574|https://overcomers-community-church.hub.biz/
+o98122475561622|Covenant Christian Center International|42.6048|-82.8770||91 Welts St|Mt Clemens|MI|48043|(586) 944-8829|http://www.rupaid4.com
+o98973777872028|Kingdom Empowerment Ministries|42.9960|-82.4869||4070 W Water St|Port Huron|MI|48060|(810) 662-3630|http://WWW.KINGDOMEMPOWER.ORG/
+o9919074427486|Christ Gospel Tabernacle|42.5187|-82.8986||30500 Harper Ave|St Clair Shores|MI|48082|(586) 294-3769|https://gtcogicselma.org
+o99440956971484|Gifts of Christ Ministry|42.4387|-82.9748||14550 Gratiot Ave|Detroit|MI|48205|(313) 999-3661
+o99989766295482|Holy Family Episcopal Church Blue Water|42.8252|-82.4906|episcopal|115 N 6th St|St Clair|MI|48079|(810) 329-3821|http://www.holyfamilybwe.org/
 r13578499|Christ Church Grosse Pointe|42.3917|-82.9012|episcopal|61 Grosse Pointe Boulevard|Grosse Pointe Farms|MI|48236|(313) 885-4841|https://www.christchurchgp.org/
-r13667439|Zion United Church of Christ|42.5999|-82.8774|ucc||Mount Clemens|MI
-r13767485|St. Michael's Episcopal Church|42.4394|-82.9057|episcopal|20475 Sunningdale Park|Grosse Pointe Woods|MI|48236
-w1014170304|Grosse Pointe Memorial Church|42.3868|-82.8994|presbyterian|16 Lake Shore Road|Grosse Pointe Farms|MI|48236
-w1014923499|St Joan|42.4532|-82.9029|catholic||Grosse Pointe Woods|MI
-w1017253392|Detroit Worship Center|42.3875|-82.9509||14625 Mack Avenue|Detroit|MI|48215
+r13667439|Zion United Church of Christ|42.5999|-82.8774|ucc|68 New St|Mount Clemens|MI|48043|(586) 463-0069|http://www.zionuccmtclemens.com/
+r13767485|St. Michael's Episcopal Church|42.4394|-82.9057|episcopal|20475 Sunningdale Park|Grosse Pointe Woods|MI|48236|(313) 884-4820|http://www.stmichaelsgpw.org/
+w1014170304|Grosse Pointe Memorial Church|42.3868|-82.8994|presbyterian|16 Lake Shore Road|Grosse Pointe Farms|MI|48236|(313) 882-5330|http://www.gpmchurch.org/
+w1014923499|St Joan|42.4532|-82.9029|catholic|21620 Greater Mack Ave|Grosse Pointe Woods|MI|48080|(586) 775-9512|http://www.stjoan.net/
+w1017253392|Detroit Worship Center|42.3875|-82.9509||14625 Mack Avenue|Detroit|MI|48215|(313) 469-6279|http://www.dwo.org
 w1017354756|First Church of Christ, Scientist|42.4106|-82.9081|other|282 Chalfonte Avenue|Grosse Pointe Farms|MI|48236
-w1017354757|St. Paul Evangelical Lutheran Church|42.4062|-82.9096|lutheran|375 Lothrop Road|Grosse Pointe Farms|MI|48236
-w1017354759|Grosse Pointe Congregational Church|42.4068|-82.9090|ucc|240 Chalfonte Avenue|Detroit|MI|48236
+w1017354757|St. Paul Evangelical Lutheran Church|42.4062|-82.9096|lutheran|375 Lothrop Road|Grosse Pointe Farms|MI|48236|(313) 881-6670|http://www.stpaulgp.org/
+w1017354759|Grosse Pointe Congregational Church|42.4068|-82.9090|ucc|240 Chalfonte Avenue|Detroit|MI|48236|(888) 770-1322|http://www.whosoeverministry.org/
 w1017372139|Saint Paul Catholic Church|42.3945|-82.8919|catholic|157 Lakeshore Drive|Grosse Pointe Farms|MI|48236|(313) 885-8855|https://www.stpaulonthelake.org/
-w1018290293|Saint James Lutheran Church|42.3954|-82.9043|lutheran|170 McMillan Road|Grosse Pointe Farms|MI|48236
+w1018290293|Saint James Lutheran Church|42.3954|-82.9043|lutheran|170 McMillan Road|Grosse Pointe Farms|MI|48236|(313) 884-0511|https://www.youtube.com/@saintjamesonline4587
 w1018290294|Grosse Pointe United Methodist Church|42.4102|-82.8952|methodist|211 Moross Road|Grosse Pointe Farms|MI|48236|(313) 886-2363|https://www.gpumc.org/
-w1018292300|Saint Clare of Montefalco Catholic Church|42.3914|-82.9292|catholic|1401 Whittier Road|Grosse Pointe Park|MI|48230
-w1018305866|Mount Calvary Lutheran Church|42.4273|-82.9747|lutheran|17100 Chalmers Street|Detroit|MI|48205
+w1018292300|Saint Clare of Montefalco Catholic Church|42.3914|-82.9292|catholic|1401 Whittier Road|Grosse Pointe Park|MI|48230|(313) 647-5000|https://m.youtube.com/@StClareM/videos
+w1018305866|Mount Calvary Lutheran Church|42.4273|-82.9747|lutheran|17100 Chalmers Street|Detroit|MI|48205|(313) 527-3366
 w1018307828|House of Life Church|42.3852|-82.9608||13101 Mack Avenue|Detroit|MI|48215
-w1022439217|Cornelius First Seventh-Day|42.6029|-82.8808||127 North Avenue|Mount Clemens|MI|48043
-w1022446419|Mt Olivet Higher Praise|42.6002|-82.8822||34 Grand Avenue|Mount Clemens|MI|48043
+w1022439217|Cornelius First Seventh-Day|42.6029|-82.8808|adventist|127 North Avenue|Mount Clemens|MI|48043|(586) 468-4984|http://www.adventist.org
+w1022446419|Mt Olivet Higher Praise|42.6002|-82.8822||34 Grand Avenue|Mount Clemens|MI|48043|(586) 765-1332
 w1024254972|Faith Church|42.3734|-82.9422||897 Philip Street|Detroit|MI|48215
 w1024261397|Touching Lives for Jesus Ministries Church|42.3844|-82.9473|baptist|2913 Ashland Street|Detroit|MI|48215
 w1024269177|Saint Ambrose Catholic Church|42.3764|-82.9391|catholic|15020 Hampton Street|Grosse Pointe Park|MI|48230|(313) 822-2814|https://www.stambrosechurch.net/
-w1026412686|Peace & Goodwill Baptist Church|42.4271|-82.9244|baptist|20955 Bournemouth Street|Harper Woods|MI|48225
+w1026412686|Peace & Goodwill Baptist Church|42.4271|-82.9244|baptist|20955 Bournemouth Street|Harper Woods|MI|48225|(313) 885-8489|http://www.peaceandgoodwill.org
 w1026821492|Our Lady Queen of Martyrs Church|42.5385|-82.9545|catholic|16414 East 14 Mile Road|Fraser|MI|48026|(586) 200-2266|https://olqmfraser.org/|Su 08:00-09:00, 10:30-11:30
-w1027135674|Browns Chapel MIssionary Baptist Church|42.3920|-82.9675|baptist|12920 East Warren Avenue|Detroit|MI|48215
-w1027135678|Bibleway Deliverance Evangelistic Center|42.3947|-82.9618|pentecostal|14001 East Warren Avenue|Detroit|MI|48215
-w1028777270|Christ the King Lutheran Church|42.4378|-82.9071|lutheran|20338 Mack Avenue|Grosse Pointe Woods|MI|48236
+w1027135674|Browns Chapel MIssionary Baptist Church|42.3920|-82.9675|baptist|12920 East Warren Avenue|Detroit|MI|48215|(313) 331-2510
+w1027135678|Bibleway Deliverance Evangelistic Center|42.3947|-82.9618|pentecostal|14001 East Warren Avenue|Detroit|MI|48215|(313) 823-0200|https://bibleway-deliverance-evangelistic-center.hub.biz/
+w1028777270|Christ the King Lutheran Church|42.4378|-82.9071|lutheran|20338 Mack Avenue|Grosse Pointe Woods|MI|48236|(313) 884-5090
 w1028777835|Grace Community Church|42.4240|-82.9262|nondenom|21001 Moross Road|Detroit|MI|48236|(313) 882-3000|https://gracewired.com/
-w1028777836|Salem Memorial Church|42.4223|-82.9250|lutheran|21230 Moross Road|Detroit|MI|48236
+w1028777836|Salem Memorial Church|42.4223|-82.9250|lutheran|21230 Moross Road|Detroit|MI|48236|(313) 881-9210|http://loverisinglutheranchurch.com/
 w1030831245|Fellowship Chapel|42.5382|-82.9960||12875 East 14 Mile Road|Sterling Heights|MI|48312|(586) 264-4692|https://www.fellowshipchapel.net/|Su 10:30-11:30
-w1034023081|Grosse Pointe Woods Presbyterian Church|42.4312|-82.9083|presbyterian|19950 Mack Avenue|Grosse Pointe Woods|MI|48236
+w1034023081|Grosse Pointe Woods Presbyterian Church|42.4312|-82.9083|presbyterian|19950 Mack Avenue|Grosse Pointe Woods|MI|48236|(313) 886-4301|http://www.gpwpres.org/
 w1034201661|Our Lady Star of the Sea Church|42.4243|-82.8895|catholic|467 Fairford Road|Grosse Pointe Woods|MI|48236
-w1035844330|First English Evangelical Lutheran Church|42.4396|-82.8882|lutheran|800 Vernier Road|Grosse Pointe Woods|MI|48236
-w1035859354|Conventional Baptist Church|42.3613|-82.9990|baptist|2255 Seminole Street|Detroit|MI|48214
+w1035844330|First English Evangelical Lutheran Church|42.4396|-82.8882|lutheran|800 Vernier Road|Grosse Pointe Woods|MI|48236|(313) 884-5040|http://www.feelc.org/
+w1035859354|Conventional Baptist Church|42.3613|-82.9990|baptist|2255 Seminole Street|Detroit|MI|48214|(313) 922-4010|http://www.conventionalmbc.com/
 w1038062144|Grosse Pointe Baptist Church|42.4504|-82.9028|baptist||Grosse Pointe Woods|MI
 w1042791371|Resurrection Lutheran Church|42.4491|-82.9428|lutheran|20531 Kelly Road|Detroit|MI|48225
 w1049461202|Solid Rock Assembly of God|42.4349|-82.9759|pentecostal|14270 East 7 Mile Road|Detroit|MI|48205
 w1049811796|Second Chapel Hill Missionary Baptist Church East|42.4340|-82.9796|baptist|14142 Fordham Street|Detroit|MI|48205
-w1050879482|Greater St. Paul Baptist Church|42.4476|-82.9702|baptist|15325 Gratiot Avenue|Detroit|MI
-w1050879484|Shiloh Chapel Church of God|42.4458|-82.9697|pentecostal|14841 Eastburn Street|Detroit|MI|48205
-w1118988596|New Christ Temple Church of God in Christ|42.4134|-82.9652|pentecostal|10001 Hayes Street|Detroit|MI|48213
-w1118988597|Glory To God Christian Church|42.4172|-82.9647||11122 Hayes Street|Detroit|MI|48213
-w1121011155|Silver Star Baptist Church|42.4073|-82.9824|baptist|12520 Chelsea Avenue|Detroit|MI|48213
-w1121011174|The Fountain of Truth Christian Center|42.4113|-82.9695|||Harper Woods|MI
-w1121011187|Impact Church|42.4069|-82.9767|||Grosse Pointe Park|MI
+w1050879482|Greater St. Paul Baptist Church|42.4476|-82.9702|baptist|15325 Gratiot Avenue|Detroit|MI|48205|(313) 839-4000|https://greaterstpaul.org/
+w1050879484|Shiloh Chapel Church of God|42.4458|-82.9697|pentecostal|14841 Eastburn Street|Detroit|MI|48205|(313) 527-5400
+w1118988596|New Christ Temple Church of God in Christ|42.4134|-82.9652|pentecostal|10001 Hayes Street|Detroit|MI|48213|(313) 521-5426|http://www.newchristtemplechurch.com/
+w1118988597|Glory To God Christian Church|42.4172|-82.9647||11122 Hayes Street|Detroit|MI|48213|(313) 473-8647
+w1121011155|Silver Star Baptist Church|42.4073|-82.9824|baptist|12520 Chelsea Avenue|Detroit|MI|48213|(313) 372-6625|http://silverstarbaptistchurch.org
+w1121011174|The Fountain of Truth Christian Center|42.4113|-82.9695||9801 Chalmers St|Harper Woods|MI|48213|(313) 839-5200|http://www.seethefountain.com
+w1121011187|Impact Church|42.4069|-82.9767||12844 Elmdale St|Grosse Pointe Park|MI|48213|(313) 372-3055|http://www.ichurchdetroit.com/
 w1121034272|Hill of Calvary Missionary Baptist Church|42.3865|-82.9898|baptist|5095 Lemay Street|Detroit|MI|48213
 w1153634014|Miracle Tabernacle Church of God in Christ|42.4464|-82.9852|pentecostal|20210 Schoenherr Street|Detroit|MI|48205|(313) 371-3640|https://mt2detcogic.org/
-w1153939826|Lockett Memorial Church of God in Christ|42.4466|-82.9761|pentecostal|20247 Regent Drive|Detroit|MI|48205
-w1153939829|Second Sweet Home Missionary Baptist Church|42.4303|-82.9407|baptist|19130 Beaconsfield Street|Detroit|MI|48224
-w1160756851|Zion Hill Baptist Church of East Detroit|42.4199|-82.9842|baptist|12017 Dickerson Street|Detroit|MI|48205
-w1160756856|New Greater Hill Mt. Zion Missionary Baptist Church|42.4227|-82.9628|baptist|12545 Kelly Road|Detroit|MI|48205
-w1160756896|Rising Star Ministry|42.4197|-82.9605||11525 Whittier Street|Detroit|MI|48205
-w1160756902|Agape Love Christian Center|42.4183|-82.9646||11250 Hayes Street|Detroit|MI|48213
-w1160758243|Rushing Mighty Wind Church of God|42.4349|-82.9732|pentecostal|14510 East 7 Mile Road|Detroit|MI|48205
-w1160764417|Mount Hope United Methodist Church|42.4353|-82.9626|methodist|15400 East 7 Mile Road|Detroit|MI|48205
+w1153939826|Lockett Memorial Church of God in Christ|42.4466|-82.9761|pentecostal|20247 Regent Drive|Detroit|MI|48205|(313) 839-8770
+w1153939829|Second Sweet Home Missionary Baptist Church|42.4303|-82.9407|baptist|19130 Beaconsfield Street|Detroit|MI|48224|(313) 371-6609|http://www.secondsweethome.org/
+w1160756851|Zion Hill Baptist Church of East Detroit|42.4199|-82.9842|baptist|12017 Dickerson Street|Detroit|MI|48205|(313) 372-3987
+w1160756856|New Greater Hill Mt. Zion Missionary Baptist Church|42.4227|-82.9628|baptist|12545 Kelly Road|Detroit|MI|48205|(313) 521-2100|https://new-greater-zion-hill-mbc.hub.biz
+w1160756896|Rising Star Ministry|42.4197|-82.9605|baptist|11525 Whittier Street|Detroit|MI|48205|(313) 371-7312|http://www.risingstardetroit.org/
+w1160756902|Agape Love Christian Center|42.4183|-82.9646||11250 Hayes Street|Detroit|MI|48213|(313) 526-7110
+w1160758243|Rushing Mighty Wind Church of God|42.4349|-82.9732|pentecostal|14510 East 7 Mile Road|Detroit|MI|48205|(313) 521-5528
+w1160764417|Mount Hope United Methodist Church|42.4353|-82.9626|methodist|15400 East 7 Mile Road|Detroit|MI|48205|(313) 371-8540|http://michiganumc.org
 w1160764419|The Rising Saints in God Church|42.4353|-82.9635||15300 East 7 Mile Road|Detroit|MI|48205
 w1160764424|Saint Jude Catholic Church|42.4361|-82.9564|catholic|15889 East 7 Mile Road|Detroit|MI|48205|(313) 527-0380|https://stjudedetroit.org/
 w1161554462|New Strength Ministries|42.4114|-82.9924|baptist|11930 Wilfred Street|Detroit|MI|48213
-w1161554466|Alpha and Omega Church of God in Christ|42.4122|-82.9891|pentecostal|12209 Glenfield Avenue|Detroit|MI|48213
-w1161554467|True Deliverance Ministries|42.4136|-82.9924|pentecostal|12057 Gratiot Avenue|Detroit|MI|48213
-w1161563988|Second Canaan Missionary Baptist Church|42.4092|-82.9649|baptist|9435 Hayes Street|Detroit|MI|48213
-w1161563990|New Greater Love Baptist Church|42.4118|-82.9650|baptist|9835 Hayes Street|Detroit|MI|48213
-w1161564008|Refuge Temple Cathedral of His Glory Church of God in Christ|42.4164|-82.9922|pentecostal|12227 Findlay Street|Detroit|MI|48205
-w1161564010|Jesus Tabernacle Ministries|42.4162|-82.9722||11001 Chalmers Street|Detroit|MI|48213
-w1161564011|Lord of Lords Baptist Church|42.4077|-82.9667|baptist|9341 Chalmers Street|Detroit|MI|48213
-w1161576081|Faith Clinic Church of God in Christ|42.4012|-82.9823|pentecostal|12260 Camden Avenue|Detroit|MI|48213
-w1161576083|New Faith Restoration Ministries International|42.3989|-82.9849||11941 Harper Avenue|Detroit|MI|48213
+w1161554466|Alpha and Omega Church of God in Christ|42.4122|-82.9891|pentecostal|12209 Glenfield Avenue|Detroit|MI|48213|(313) 526-3648|https://alpha-omega-church-of-god-in-christ.hub.biz/
+w1161554467|True Deliverance Ministries|42.4136|-82.9924|pentecostal|12057 Gratiot Avenue|Detroit|MI|48213|(313) 245-8030
+w1161563988|Second Canaan Missionary Baptist Church|42.4092|-82.9649|baptist|9435 Hayes Street|Detroit|MI|48213|(313) 372-1501|http://www.secondcanaan.com
+w1161563990|New Greater Love Baptist Church|42.4118|-82.9650|baptist|9835 Hayes Street|Detroit|MI|48213|(313) 372-7703|http://www.nonprofitfacts.com/MI/New-Greater-Love-Baptist-Church.html
+w1161564008|Refuge Temple Cathedral of His Glory Church of God in Christ|42.4164|-82.9922|pentecostal|12227 Findlay Street|Detroit|MI|48205|(313) 571-3610|http://www.RefugeTempleDetroit.com/
+w1161564010|Jesus Tabernacle Ministries|42.4162|-82.9722|pentecostal|11001 Chalmers Street|Detroit|MI|48213|(313) 372-3110
+w1161564011|Lord of Lords Baptist Church|42.4077|-82.9667|baptist|9341 Chalmers Street|Detroit|MI|48213|(586) 994-5038|http://www.lolcc.org/
+w1161576081|Faith Clinic Church of God in Christ|42.4012|-82.9823|pentecostal|12260 Camden Avenue|Detroit|MI|48213|(313) 372-3429|https://www.youtube.com/channel/UCiDK67P2zEeQQcsG0w2uuFw
+w1161576083|New Faith Restoration Ministries International|42.3989|-82.9849||11941 Harper Avenue|Detroit|MI|48213|(313) 728-3232
 w1161576089|New Creation Christian Center|42.4086|-82.9531||15600 Evanston Street|Detroit|MI|48224
-w1161576091|St. Matthew Catholic Church|42.4117|-82.9426|catholic|6021 Whittier Street|Detroit|MI|48224
-w1161576106|Calvin East United Presbyterian Church|42.4145|-82.9357|presbyterian|6125 Cadieux Road|Detroit|MI|48224
-w1161576107|Bethany Christian Church|42.4127|-82.9348||5901 Cadieux Road|Detroit|MI|48224
+w1161576091|St. Matthew Catholic Church|42.4117|-82.9426|catholic|6021 Whittier Street|Detroit|MI|48224|(313) 884-4470|http://www.stmatthewdetroit.com/
+w1161576106|Calvin East United Presbyterian Church|42.4145|-82.9357|presbyterian|6125 Cadieux Road|Detroit|MI|48224|(313) 885-4184|http://www.pcusa.org
+w1161576107|Bethany Christian Church|42.4127|-82.9348||5901 Cadieux Road|Detroit|MI|48224|(313) 885-0909|http://michigandisciples.org/.../detroit_bethany_christian_church
 w1161576108|The Way of Holiness Church of God in Christ|42.4121|-82.9295|pentecostal|17330 Chandler Park Drive|Detroit|MI|48224
-w1161576109|True Rock Church|42.4125|-82.9276||17500 Chandler Park Drive|Detroit|MI|48224
-w1161577441|Greater Future Missionary Baptist Church|42.4228|-82.9412|baptist|10766 Morang Drive|Detroit|MI|48224
+w1161576109|True Rock Church|42.4125|-82.9276||17500 Chandler Park Drive|Detroit|MI|48224|(313) 466-3022|http://truerockchurch.org/
+w1161577441|Greater Future Missionary Baptist Church|42.4228|-82.9412|baptist|10766 Morang Drive|Detroit|MI|48224|(313) 372-1880|https://www.churchfinder.com/churches/mi/detroit/greater-future-missionary...
 w1161577446|Second Mile Center of Detroit|42.4300|-82.9588||18391 Morang Drive|Detroit|MI|48205
-w1161578994|Greater Old Landmark Missionary Baptist Church|42.3931|-82.9483|baptist|4289 Lakepointe Street|Detroit|MI|48224
-w1161578995|Blessed Community Baptist Church|42.3994|-82.9470|baptist|15624 East Warren Avenue|Detroit|MI|48224
-w1161578999|Pentecostal Temple Church|42.4009|-82.9434|pentecostal|15932 East Warren Avenue|Detroit|MI|48224
-w1161586659|Victory Fellowship Community Church|42.3967|-82.9618|nondenom||Grosse Pointe Park|MI
-w1161586662|5point7 Community Church|42.3980|-82.9582|baptist|14531 Frankfort Street|Detroit|MI|48215
+w1161578994|Greater Old Landmark Missionary Baptist Church|42.3931|-82.9483|baptist|4289 Lakepointe Street|Detroit|MI|48224|(313) 885-2442|https://greater-old-landmark-missionary-baptist.hub.biz/
+w1161578995|Blessed Community Baptist Church|42.3994|-82.9470|baptist|15624 East Warren Avenue|Detroit|MI|48224|(313) 417-1956|http://www.blessedfyi.wordpress.com/
+w1161578999|Pentecostal Temple Church|42.4009|-82.9434|pentecostal|15932 East Warren Avenue|Detroit|MI|48224|(313) 824-8437|http://Linktr.ee/GPTChurch
+w1161586659|Victory Fellowship Community Church|42.3967|-82.9618|nondenom|14225 Frankfort St|Grosse Pointe Park|MI|48213|(313) 886-3541|https://victory-fellowship-baptist-church.hub.biz/
+w1161586662|5point7 Community Church|42.3980|-82.9582|baptist|14531 Frankfort Street|Detroit|MI|48215|(586) 217-8826|http://5point7.org/
 w1161605061|Saint Raymond-Our Lady of Good Counsel Catholic Church|42.4453|-82.9910|catholic|20103 Joann Street|Detroit|MI|48205|(313) 527-0525|https://straymondolgc.org/
 w1161606263|Temple of Faith Missionary Baptist Church|42.4385|-82.9690|baptist|14843 Coram Street|Detroit|MI|48205
-w1163068819|Rhema Church|42.4039|-82.9289||4719 Cadieux Road|Detroit|MI|48224
+w1163068819|Rhema Church|42.4039|-82.9289||4719 Cadieux Road|Detroit|MI|48224|(313) 881-5352|http://www.rhemachurchotlg.org/
 w1163130927|Greater True Vine Missionary Baptist Church|42.3715|-82.9948|baptist|9200 Mack Avenue|Detroit|MI|48214
-w1165101290|Christian Union Missionary Baptist Church|42.4363|-82.9758|baptist|14361 Maddelein Street|Detroit|MI|48205
+w1165101290|Christian Union Missionary Baptist Church|42.4363|-82.9758|baptist|14361 Maddelein Street|Detroit|MI|48205|(313) 839-9402|https://givify.com/
 w1173962093|New Life Ministry of Detroit Baptist Church|42.3784|-82.9494|baptist|2101 Lakewood Street|Detroit|MI|48215
-w1178794772|Walk in the Spirit Church of God in Christ|42.4209|-82.9617|pentecostal|11648 Whittier Street|Detroit|MI|48205
+w1178794772|Walk in the Spirit Church of God in Christ|42.4209|-82.9617|pentecostal|11648 Whittier Street|Detroit|MI|48205|(313) 371-4007|http://witscogic.org/
 w117879873|River City Vineyard|42.9757|-82.3977|nondenom||Sarnia|MI
 w117879940|Central United Church|42.9748|-82.4032|||Sarnia|MI
 w117879943|All Saints Anglican Church|42.9758|-82.4038|episcopal||Sarnia|MI
@@ -151,14 +566,14 @@ w117880107|Central Baptist Church|42.9776|-82.3925|baptist||Sarnia|MI
 w117880152|St. Andrew's Presbysterian Church|42.9755|-82.4065|presbyterian||Sarnia|MI
 w117895039|St. Joseph's Catholic Church|42.9642|-82.4004|catholic||Sarnia|MI
 w1179824041|Church of Jesus Christ Our Lord|42.3888|-82.9741||4850 Conner Street|Detroit|MI|48215
-w1181224748|God's Grace Outreach Ministries Church|42.4246|-82.9917||12915 East McNichols Road|Detroit|MI|48205
+w1181224748|God's Grace Outreach Ministries Church|42.4246|-82.9917||12915 East McNichols Road|Detroit|MI|48205|(313) 372-7224|https://www.opendi.us/detroit/3207869.html
 w1183700482|Church of Our Savior|42.3913|-82.9695||12730 East Warren Avenue|Detroit|MI|48215
-w1183744772|Greater Golden Gate Missionary Baptist Church|42.3954|-82.9486|baptist|4455 Barham Street|Detroit|MI|48224
-w1193627858|Shelby Bible Church|42.6486|-82.9757|nondenom|47905 Hayes Road|Macomb Township|MI|48315
+w1183744772|Greater Golden Gate Missionary Baptist Church|42.3954|-82.9486|baptist|4455 Barham Street|Detroit|MI|48224|(313) 509-2264|http://www.goldengatembc.org
+w1193627858|Shelby Bible Church|42.6486|-82.9757|nondenom|47905 Hayes Road|Macomb Township|MI|48315|(586) 566-3825|http://www.shelbybc.org
 w1271021529|Joy Community Church|42.5575|-82.9645|nondenom|35531 Utica Road|Clinton Township|MI|48035|(586) 792-5251|https://joycommunity.net/|Su 10:30-11:30
-w1271021533|Cross Lutheran Church|42.5588|-82.9649|lutheran|35851 Utica Road|Clinton Township|MI|48035||http://www.crosslutheran.org/|Su 09:30-10:30
-w1271220839|Saint Mary and Pope Kyrillos VI|42.5301|-82.9547|orthodox|31741 Cyril Avenue|Fraser|MI|48026
-w1272338771|New Life Ambassadors For Christian|42.5350|-82.9500|nondenom|32500 Utica Road|Fraser|MI|48026|(586) 296-3811||Su 10:15-11:15
+w1271021533|Cross Lutheran Church|42.5588|-82.9649|lutheran|35851 Utica Road|Clinton Township|MI|48035|(586) 791-6640|http://www.crosslutheran.org/|Su 09:30-10:30
+w1271220839|Saint Mary and Pope Kyrillos VI|42.5301|-82.9547|orthodox|31741 Cyril Avenue|Fraser|MI|48026|(586) 489-6362|http://Smpkfraser.org/
+w1272338771|New Life Ambassadors For Christian|42.5350|-82.9500|nondenom|32500 Utica Road|Fraser|MI|48026|(586) 296-3811|http://www.nlafccc.thischurch.org|Su 10:15-11:15
 w1272529002|Light of the World Christian Church|42.4387|-82.9748||14550 Gratiot Avenue|Detroit|MI|48205
 w1272529008|Bible Standard Church of God|42.4390|-82.9755|pentecostal|14601 Gratiot Avenue|Detroit|MI|48205
 w1277856733|Saint Hubert Catholic Church|42.5819|-82.8160|catholic|38775 Prentiss Street|Harrison Township|MI|48045|(586) 463-5877|https://www.sthubertchurch.com/
@@ -172,124 +587,125 @@ w139585968|Saint Simeon Stylites Melkite Catholic Church|42.3310|-82.9333|cathol
 w1447851602|First Baptist Church|42.8888|-82.4397|baptist|351 Albert Street|Corunna|MI
 w1456987531|Christ Church Fraser|42.5492|-82.9510|methodist|34385 Garfield Road|Fraser|MI|48026|(586) 293-5340|https://www.christchurchfraser.com/
 w1460296799|New Life Baptist Church|42.5247|-82.9394|baptist|17301 East 13 Mile Road|Fraser|MI|48026|(586) 293-6522|https://www.newlifebaptist.church/|Su 10:30-11:30
-w1461892996|Saint John Church|42.5393|-82.9556|lutheran||Fraser|MI||(586) 293-0333|https://www.stjohnfraser.org/Church
+w1461892996|Saint John Church|42.5393|-82.9556|lutheran|16339 E 14 Mile Rd|Fraser|MI|48026|(586) 293-0333|https://www.stjohnfraser.org/Church
 w1479468870|Algonac Baptist Church|42.6187|-82.5339|baptist|1003 Washington Street|Algonac|MI|48001|(810) 794-7321|https://algonacbaptist.org/|We 19:00-20:30, Su 08:45-12:30
 w1479468876|Trinity United Methodist Church|42.6212|-82.5309|methodist|424 Smith Street|Algonac|MI|48001|(810) 794-4379|https://algonactrinity.com|We 09:00-12:00, Fr 09:00-14:00, Su 08:30-11:00
 w1481423997|Church Of Christ|42.6221|-82.5285|churchofchrist|1601 Saint Clair River Drive|Algonac|MI|48001|(810) 794-3622|https://www.algonaccoc.org/
 w290581975|Parkway Pentecostal Church|42.8816|-82.4539|pentecostal|551 Murray Drive|Corunna|MI
 w293485384|St. John Vianney Catholic Church|42.3380|-82.9408|catholic||Grosse Pointe Park|MI
-w293776689|Community Christian Fellowship Ministries|42.4074|-82.9941|||Hamtramck|MI
-w314048191|Assumption Grotto Catholic Church|42.4279|-82.9814|catholic|13770 Gratiot Avenue|Detroit|MI|48205
-w314048195|Total Christian Life Ministries|42.4266|-82.9841||13560 East McNichols Road|Detroit|MI|48205||https://www.tlcministries.org/
-w390473270|Saint Dorothy Catholic Church|42.4857|-82.9991|catholic|12255 Frazho Road|Warren|MI|48089||https://www.ourladyqueenoffamilies.net/
-w391970464|Hope Community Church|42.3728|-82.9434|nondenom|14456 East Jefferson Avenue|Detroit|MI|48215
-w391970467|Miracle of Faith Covenant Church|42.4571|-82.9609||15570 Toepfer Drive|Eastpointe|MI|48021
+w293776689|Community Christian Fellowship Ministries|42.4074|-82.9941||8131 Outer Dr E|Hamtramck|MI|48213|(313) 245-2925|http://CommunityChristianFellowship.net/
+w314048191|Assumption Grotto Catholic Church|42.4279|-82.9814|catholic|13770 Gratiot Avenue|Detroit|MI|48205|(313) 372-0762|http://assumptiongrotto.com/
+w314048195|Total Christian Life Ministries|42.4266|-82.9841||13560 East McNichols Road|Detroit|MI|48205|(855) 485-2674|https://www.tlcministries.org/
+w390473270|Saint Dorothy Catholic Church|42.4857|-82.9991|catholic|12255 Frazho Road|Warren|MI|48089|(586) 754-3232|https://www.ourladyqueenoffamilies.net/
+w391970464|Hope Community Church|42.3728|-82.9434|nondenom|14456 East Jefferson Avenue|Detroit|MI|48215|(313) 823-8002|http://www.hopedetroit.org/
+w391970467|Miracle of Faith Covenant Church|42.4571|-82.9609|pentecostal|15570 Toepfer Drive|Eastpointe|MI|48021|(734) 772-4077|http://www.netministries.org
 w391970469|Saint Veronica Church|42.4565|-82.9586|catholic|21440 Universal Avenue|Eastpointe|MI|48021|(586) 777-0331|https://stveronica.weconnect.com/
-w396813105|Zion Progress Missionary Baptist Church|42.3529|-82.9979|baptist|7835 East Lafayette Street|Detroit|MI|48214
-w397505083|Jefferson Avenue Presbyterian Church|42.3553|-82.9898|presbyterian|8625 East Jefferson Avenue|Detroit|MI|48214
-w397513397|Celestial Tabernacle Baptist Church|42.3603|-82.9868|baptist|9201 Agnes Street|Detroit|MI|48214
+w396813105|Zion Progress Missionary Baptist Church|42.3529|-82.9979|baptist|7835 East Lafayette Street|Detroit|MI|48214|(313) 331-8244|https://sites.google.com/view/zionprogress/home
+w397505083|Jefferson Avenue Presbyterian Church|42.3553|-82.9898|presbyterian|8625 East Jefferson Avenue|Detroit|MI|48214|(313) 822-3456|http://www.japc.org/
+w397513397|Celestial Tabernacle Baptist Church|42.3603|-82.9868|baptist|9201 Agnes Street|Detroit|MI|48214|(313) 823-2122|http://businessfinder.mlive.com/1307676
 w397513520|Greater Shield of Faith Baptist Church|42.3587|-82.9894|baptist|1330 Crane Street|Detroit|MI|48214
 w397515795|Cathedral Conference Center|42.3631|-82.9796|pentecostal|10325 East Jefferson Avenue|Detroit|MI|48214
-w397515847|New Mount Vernon Baptist Church|42.3599|-82.9736|baptist||Detroit|MI
-w399290002|Tennessee Missionary Baptist Church|42.3615|-82.9929|baptist|2100 Fischer Street|Detroit|MI
-w399290003|Allen Temple Christian Methodist Episcopal Church|42.3633|-82.9883|episcopal||Detroit|MI
+w397515847|New Mount Vernon Baptist Church|42.3599|-82.9736|baptist|521 Meadowbrook St|Detroit|MI|48214|(313) 331-6146
+w399290002|Tennessee Missionary Baptist Church|42.3615|-82.9929|baptist|2100 Fischer Street|Detroit|MI|48214|(313) 823-4850|https://tenn2100.updates.church/
+w399290003|Allen Temple Christian Methodist Episcopal Church|42.3633|-82.9883|episcopal|9245 Kercheval St|Detroit|MI|48214|(313) 822-0725
 w399291522|Temple of God Deliverance Church|42.3651|-82.9940|pentecostal|2600 Crane Street|Detroit|MI|48214
-w399291542|New Canaan Baptist Church|42.3663|-82.9929|baptist||Detroit|MI
-w399291599|Iroquois Avenue Christ Lutheran Church|42.3622|-82.9980|lutheran|2411 Iroquois Street|Detroit|MI|48214
+w399291542|New Canaan Baptist Church|42.3663|-82.9929|baptist|8946 Charlevoix St|Detroit|MI|48214|(313) 821-0070|http://www.newcanaandetroit.com/
+w399291599|Iroquois Avenue Christ Lutheran Church|42.3622|-82.9980|lutheran|2411 Iroquois Street|Detroit|MI|48214|(313) 921-2667|https://www.iroquoischristlutheran.org/
 w400270675|Christian Liberty Baptist Church|42.3691|-82.9917|baptist|3126 McClellan Street|Detroit|MI|48214
 w400277114|Flame of Fire House of Prayer Ministries|42.3652|-82.9843||2116 Cadillac Boulevard|Detroit|MI|48214
 w400277800|Pure in Heart Baptist Church|42.3690|-82.9950|baptist|3411 Holcomb Street|Detroit|MI|48214
-w405711432|New Christian Missionary Baptist Church|42.3687|-82.9748|baptist|11025 Kercheval Street|Detroit|MI
+w405711432|New Christian Missionary Baptist Church|42.3687|-82.9748|baptist|11025 Kercheval Street|Detroit|MI|48214|(313) 824-4024
 w405711436|St. Stephens Missionary Baptist Church|42.3700|-82.9775|baptist|East Vernor Highway|Detroit|MI|48214
 w405711446|True Light Baptist Church|42.3714|-82.9746|baptist|2504 Beniteau Street|Detroit|MI
-w405712820|Church of Our Faith Missionary Baptist Church|42.3719|-82.9758|baptist|2561 Beniteau Street|Detroit|MI|48214
-w405721750|Saint Maron Cathedral|42.3692|-82.9714|catholic||Grosse Pointe Park|MI
+w405712820|Church of Our Faith Missionary Baptist Church|42.3719|-82.9758|baptist|2561 Beniteau Street|Detroit|MI|48214|(313) 821-3627
+w405721750|Saint Maron Cathedral|42.3692|-82.9714|catholic|11466 Kercheval Ave|Grosse Pointe Park|MI|48214|(313) 824-0196|https://www.saintmarondetroit.org/
 w405723145|Spiritual Israel Church and Its Army|42.3644|-82.9869|other|9375 Amity Street|Detroit|MI|48214
-w408061905|Revelation Church of Holiness|42.3695|-82.9993|pentecostal|3623 Fischer Street|Detroit|MI
-w408490460|Willis Temple Church of God in Christ|42.3704|-82.9989|pentecostal|3729 Crane Street|Detroit|MI|48214
-w409130502|Open Door Church of God in Christ|42.4350|-82.9979|lutheran|12411 East 7 Mile Road|Detroit|MI||(313) 526-3460|http://www.odcdet.org/
+w408061905|Revelation Church of Holiness|42.3695|-82.9993|pentecostal|3623 Fischer Street|Detroit|MI|48214|(313) 923-2530|https://revelation-church-of-holiness.hub.biz
+w408490460|Willis Temple Church of God in Christ|42.3704|-82.9989|pentecostal|3729 Crane Street|Detroit|MI|48214|(313) 923-6978
+w409130500|Good Hope Missionary Baptist Church of Detroit|42.4348|-83.0000|baptist|12051 Seven Mile E|Eastpointe|MI|48205|(313) 526-1505
+w409130502|Open Door Church of God in Christ|42.4350|-82.9979|lutheran|12411 East 7 Mile Road|Detroit|MI|48205|(313) 526-3460|http://www.odcdet.org/
 w409130503|New Beginnings Baptist Church|42.4345|-82.9977|baptist||Eastpointe|MI
-w409621828|Christian Faith Tabernacle Church|42.3787|-82.9985||9300 East Forest Avenue|Detroit|MI|48214
-w409621877|Detroit Mount Neby Missionary Church|42.3796|-82.9974||9611 East Forest Avenue|Detroit|MI|48214
+w409621828|Christian Faith Tabernacle Church|42.3787|-82.9985||9300 East Forest Avenue|Detroit|MI|48214|(313) 797-3502|https://cftabernacle.com/
+w409621877|Detroit Mount Neby Missionary Church|42.3796|-82.9974||9611 East Forest Avenue|Detroit|MI|48214|(313) 925-0918
 w409623296|Setfree International Ministries|42.3844|-82.9994|baptist|5300 Pennsylvania Street|Detroit|MI|48213
-w409624632|Burns Seventh Day Adventist Church|42.3831|-82.9966|adventist|10125 East Warren Avenue|Detroit|MI|48214
-w409624665|Christian Light Missionary Baptist Church|42.3799|-82.9954|baptist|9956 East Forest Avenue|Detroit|MI|48214
-w409625481|New Zion Missionary Baptist Church|42.3788|-82.9926|baptist|10203 East Canfield Street|Detroit|MI|48214
-w410106510|Ross Bible Church|42.9933|-82.4680|nondenom||Port Huron|MI
-w410106511|Saint Pauls Church|42.9958|-82.4792|||Port Huron|MI
+w409624632|Burns Seventh Day Adventist Church|42.3831|-82.9966|adventist|10125 East Warren Avenue|Detroit|MI|48214|(313) 924-5535|http://theburnschurch.org/
+w409624665|Christian Light Missionary Baptist Church|42.3799|-82.9954|baptist|9956 East Forest Avenue|Detroit|MI|48214|(313) 921-0158|https://www.dandb.com/businessdirectory/christianlightbaptist...
+w409625481|New Zion Missionary Baptist Church|42.3788|-82.9926|baptist|10203 East Canfield Street|Detroit|MI|48214|(313) 925-8207|http://www.newmtzionchurch.com
+w410106510|Ross Bible Church|42.9933|-82.4680|nondenom|2865 Maywood Dr|Port Huron|MI|48060|(810) 985-5982|http://www.rosschurch.org/
+w410106511|Saint Pauls Church|42.9958|-82.4792|lutheran|3790 W Water St|Port Huron|MI|48060|(810) 982-9853|http://www.stpaullutheranph.com/
 w410106515|West Haven Church|42.9960|-82.4870|||Port Huron|MI
-w411821524|Missionary Baptist Church|42.3714|-82.9888|baptist|3090 Cadillac Boulevard|Detroit|MI|48214
-w411821582|New Mt. Moriah Church|42.3729|-82.9907||3523 Cadillac Boulevard|Detroit|MI|48214
-w411821622|Saunders Memorial AME Church|42.3730|-82.9916|methodist|3542 Pennsylvania Street|Detroit|MI|48214
+w411821524|Missionary Baptist Church|42.3714|-82.9888|baptist|3090 Cadillac Boulevard|Detroit|MI|48214|(313) 329-8814|http://www.newwelcomebaptistchurch.com/
+w411821582|New Mt. Moriah Church|42.3729|-82.9907||3523 Cadillac Boulevard|Detroit|MI|48214|(313) 579-9470|https://mt-moriah-christian-center.hub.biz/
+w411821622|Saunders Memorial AME Church|42.3730|-82.9916|methodist|3542 Pennsylvania Street|Detroit|MI|48214|(313) 804-2171|https://www.saundersdetroit.com/
 w411828915|Coggins Memorial Christian Methodist Episcopal Church|42.3824|-82.9951|methodist|4900 Hurlbut Street|Detroit|MI|48214
-w412518900|Mack Ave Community Church|42.3764|-82.9863|nondenom|3735 Harding Street|Detroit|MI|48214
-w412522422|New Rising Star Missionary Baptist Church|42.3763|-82.9855|baptist|10609 Mack Avenue|Detroit|MI|48214
+w412518900|Mack Ave Community Church|42.3764|-82.9863|nondenom|3735 Harding Street|Detroit|MI|48214|(313) 444-0036|https://www.mackave.com/
+w412522422|New Rising Star Missionary Baptist Church|42.3763|-82.9855|baptist|10609 Mack Avenue|Detroit|MI|48214|(313) 822-4100
 w412522490|Highest Praise Church of God in Christ|42.3763|-82.9841|pentecostal|10720 Mack Avenue|Detroit|MI|48214
 w412526622|Christ Cornerstone Missionary Baptist Church|42.3775|-82.9827|baptist|10905 Mack Avenue|Detroit|MI|48214
-w412526624|Apostolic Way Church of God|42.3727|-82.9775|pentecostal||Grosse Pointe Park|MI
+w412526624|Apostolic Way Church of God|42.3727|-82.9775|pentecostal|11000 Charlevoix St|Grosse Pointe Park|MI|48214|(313) 331-1901
 w414488911|Saint Bernard of Clairvaux Roman Catholic Church|42.3783|-82.9813|catholic|11031 Mack Avenue|Detroit|MI|48214
-w414491399|Siloam Missionary Baptist Church|42.3760|-82.9777|baptist|3400 Beniteau Street|Detroit|MI|48214
-w415139757|Faith Temple Baptist Church|42.3846|-82.9902|baptist|10700 East Warren Avenue|Detroit|MI|48214
+w414491399|Siloam Missionary Baptist Church|42.3760|-82.9777|baptist|3400 Beniteau Street|Detroit|MI|48214|(313) 727-5333
+w415139757|Faith Temple Baptist Church|42.3846|-82.9902|baptist|10700 East Warren Avenue|Detroit|MI|48214|(313) 921-0991
 w415140381|Apostle Paul Missionary Baptist Church|42.3824|-82.9836|baptist||Grosse Pointe Park|MI
-w415872360|Trinity Memorial Missionary Baptist Church|42.3892|-82.9911|baptist|10870 Shoemaker Street|Detroit|MI|48213
+w415872360|Trinity Memorial Missionary Baptist Church|42.3892|-82.9911|baptist|10870 Shoemaker Street|Detroit|MI|48213|(313) 925-1180|http://trinitymemorial.org
 w415873656|New Welcome Missionary Baptist Church|42.3873|-82.9928|pentecostal|5201 French Road|Detroit|MI|48213
-w415875275|Sardis Missionary Baptist Church|42.3839|-82.9933|baptist|10405 East Warren Avenue|Detroit|MI|48214
+w415875275|Sardis Missionary Baptist Church|42.3839|-82.9933|baptist|10405 East Warren Avenue|Detroit|MI|48214|(313) 579-6859|https://king-of-kings-missionary-baptist-church.hub.biz/
 w417957796|Safe Hope Church of God in Christ|42.3665|-82.9582|pentecostal|847 Tennessee Street|Detroit|MI|48215
-w424191415|Original Primitive Baptist Church|42.3734|-82.9410|baptist|937 Manistique Street|Detroit|MI|48215
-w424191416|Saint John's Congregational Church|42.3782|-82.9484|ucc|14320 Kercheval Street|Detroit|MI|48215
+w424191415|Original Primitive Baptist Church|42.3734|-82.9410|baptist|937 Manistique Street|Detroit|MI|48215|(313) 331-4560
+w424191416|Saint John's Congregational Church|42.3782|-82.9484|ucc|14320 Kercheval Street|Detroit|MI|48215|(313) 823-8323
 w424199394|Abundant Faith Cathedral|42.3798|-82.9444||14710 Kercheval Street|Detroit|MI|48215
-w436928192|Jordan Missionary Baptist Church|42.3692|-82.9452|baptist|703 Newport Street|Detroit|MI|48215
-w436933000|Precious Faith Church of God in Christ|42.3779|-82.9625|pentecostal|2642 Anderdon Street|Detroit|MI|48215
-w438022625|Saint Paul AME Church|42.3846|-82.9453|methodist|1385 Wayburn Street|Detroit|MI|48215
-w438025993|First Christian Reformed Church|42.3865|-82.9443|reformed|1444 Maryland Street|Detroit|MI|48230
+w436928192|Jordan Missionary Baptist Church|42.3692|-82.9452|baptist|703 Newport Street|Detroit|MI|48215|(313) 823-9712|http://www.myjordanmbc.org
+w436933000|Precious Faith Church of God in Christ|42.3779|-82.9625|pentecostal|2642 Anderdon Street|Detroit|MI|48215|(313) 458-7286
+w438022625|Saint Paul AME Church|42.3846|-82.9453|methodist|1385 Wayburn Street|Detroit|MI|48215|(313) 466-3183
+w438025993|First Christian Reformed Church|42.3865|-82.9443|reformed|1444 Maryland Street|Detroit|MI|48230|(313) 824-3511|http://www.firstcrcdetroit.org/
 w440927947|Bethania Romanian Pentecostal Church|42.3074|-82.9695|pentecostal||Windsor|MI
 w440927955|St. Michael's Byzantine Catholic Church|42.3018|-82.9961|catholic||Windsor|MI
 w449410915|Cedar Grove Missionary Baptist Church|42.4357|-82.9674|baptist|15035 East 7 Mile Road|Detroit|MI|48205
-w454368718|Greater Saint Stephen Missionary Baptist Church|42.3854|-82.9620|baptist|3952 Dickerson Street|Detroit|MI|48215
-w454368806|Hicks Memorial Church of God in Christ|42.3842|-82.9647|pentecostal|12747 Mack Avenue|Detroit|MI|48215
-w454373078|Redeem Church of God in Christ|42.3862|-82.9573|pentecostal|3835 Eastlawn Street|Detroit|MI|48215
-w454373240|Canfield Church of God|42.3891|-82.9659|pentecostal|12905 East Canfield Street|Detroit|MI|48215
+w454368718|Greater Saint Stephen Missionary Baptist Church|42.3854|-82.9620|baptist|3952 Dickerson Street|Detroit|MI|48215|(313) 822-8330
+w454368806|Hicks Memorial Church of God in Christ|42.3842|-82.9647|pentecostal|12747 Mack Avenue|Detroit|MI|48215|(313) 823-5195
+w454373078|Redeem Church of God in Christ|42.3862|-82.9573|pentecostal|3835 Eastlawn Street|Detroit|MI|48215|(313) 824-0004
+w454373240|Canfield Church of God|42.3891|-82.9659|pentecostal|12905 East Canfield Street|Detroit|MI|48215|(313) 823-4468
 w455411062|North Central Windsor Catholic Family of Parishes|42.3052|-82.9845|catholic|1947 Meldrum Road|Windsor|MI
 w455841981|St. Theresa Church|42.3095|-82.9677|catholic|1991 Norman Road|Windsor|MI
 w455843219|Sts. Cyril and Methodius|42.3124|-82.9914|catholic|1532 Alexis Road|Windsor|MI
 w459681312|Our Lady of Guadeloupe|42.3265|-82.9766|catholic||Windsor|MI
 w461479302|Saint John the Baptist Anglican Church|42.6057|-82.5182|episcopal|123 Tecumseh Road|Algonac|MI
-w465935970|Charity Lutheran Church|42.4283|-82.9573|lutheran||Harper Woods|MI
+w465935970|Charity Lutheran Church|42.4283|-82.9573|lutheran|17220 Kelly Rd|Harper Woods|MI|48224|(313) 527-4337|https://www.charitylutherandetroit.org
 w467581115|St. Fancis of Assisi|42.3056|-82.9981|||Windsor|MI
-w468587173|Lakeside Bible Chapel|42.5896|-82.9731||39939 Hayes Road|Sterling Heights|MI|48313
+w468587173|Lakeside Bible Chapel|42.5896|-82.9731||39939 Hayes Road|Sterling Heights|MI|48313|(586) 247-5226|http://www.lbchapel.org/
 w468616653|Church of Christ|42.6110|-82.9930|churchofchrist|13505 Schoenherr Road|Sterling Heights|MI|48313|(586) 731-2290|https://uticachurchofchrist.com/
-w474141963|Living Faith Lutheran Church|42.7159|-82.5009|lutheran||Marine City|MI
-w494105644|Mt. Pleasant Church|42.4227|-82.9260|baptist|21150 Moross Road|Detroit|MI|48236
+w474141963|Living Faith Lutheran Church|42.7159|-82.5009|lutheran|310 S Parker St|Marine City|MI|48039|(810) 765-8440|http://LivingFaithLC.org/
+w494105644|Mt. Pleasant Church|42.4227|-82.9260|baptist|21150 Moross Road|Detroit|MI|48236|(313) 884-6648|http://www.mtpleasantch.org/
 w520798109|Revival Harvest Church|42.3068|-82.9751|||Windsor|MI
 w520798151|Peace Lutheran Church|42.3066|-82.9742|lutheran||Windsor|MI
 w528560714|St. George's Romanian Orthodox Church|42.3018|-82.9986|orthodox||Windsor|MI
 w528560994|Turner Road Bible Chapel|42.3020|-82.9953|||Windsor|MI
-w543612917|Saint Johns Catholic Church|42.9204|-82.9471|catholic|883 Capac Road|Allenton|MI
-w543728108|Our Savior Lutheran Church (LCMS)|42.8433|-82.8936|lutheran||Armada|MI
-w544005895|First United Methodist Church|42.5975|-82.8812|methodist|57 South Gratiot Avenue|Mount Clemens|MI|48043
-w545796461|Saint Peter Church|42.6002|-82.8783||95 Market Street|Mount Clemens|MI|48043
-w547227412|St Michael's Catholic Church|42.5941|-82.9730|catholic||Clinton Township|MI
-w547790898|Faith Christian Center|42.6378|-82.8553||46000 North Gratiot Avenue|Chesterfield|MI|48051||https://www.myfaithchristiancenter.com/
-w559608182|First Baptist Church of Memphis|42.8945|-82.7694|baptist|Benton Street|Memphis|MI|48041
-w574119099|The Rock Church|42.7142|-82.7288|||New Baltimore|MI
-w587317653|Temple of I Am|42.3860|-82.9688||4380 Conner Street|Detroit|MI|48215
-w58758790|Jamison Temple Baptist Church|42.3830|-82.9667|baptist|12530 Mack Avenue|Detroit|MI|48215
+w543612917|Saint Johns Catholic Church|42.9204|-82.9471|catholic|883 Capac Road|Allenton|MI|48002|(810) 395-2301|http://fmsaints.com
+w543728108|Our Savior Lutheran Church (LCMS)|42.8433|-82.8936|lutheran|22511 W Main St|Armada|MI|48005|(586) 784-9088|http://www.oslc-armada.org
+w544005895|First United Methodist Church|42.5975|-82.8812|methodist|57 South Gratiot Avenue|Mount Clemens|MI|48043|(586) 468-6464|http://www.MountClemensUMC.org/
+w545796461|Saint Peter Church|42.6002|-82.8783|catholic|95 Market Street|Mount Clemens|MI|48043|(586) 468-4578|https://stpetermtclemens.com/
+w547227412|St Michael's Catholic Church|42.5941|-82.9730|catholic|40501 Hayes Rd|Clinton Township|MI|48313|(586) 247-0020|http://stmichaelcc.org/
+w547790898|Faith Christian Center|42.6378|-82.8553||46000 North Gratiot Avenue|Chesterfield|MI|48051|(586) 783-5915|https://www.myfaithchristiancenter.com/
+w559608182|First Baptist Church of Memphis|42.8945|-82.7694|baptist|Benton Street|Memphis|MI|48041|(586) 894-3596
+w574119099|The Rock Church|42.7142|-82.7288||6135 County Line Rd|New Baltimore|MI|48023|(586) 716-1267|http://www.rockchurchnow.com/
+w587317653|Temple of I Am|42.3860|-82.9688||4380 Conner Street|Detroit|MI|48215|(313) 824-8689|https://temple-of-i-am.hub.biz
+w58758790|Jamison Temple Baptist Church|42.3830|-82.9667|baptist|12530 Mack Avenue|Detroit|MI|48215|(313) 821-5958|http://www.jamisontemple.com/
 w594715232|Evident Church|42.6830|-82.8272|other|52101 Gratiot Avenue|Chesterfield|MI|48051|(586) 330-9859|https://evidentchurch.com/
-w610865724|Martin Evans Baptist Church|42.4068|-82.9967|baptist|11025 Gratiot Avenue|Detroit|MI|48213
-w611600231|Philippians Church of God In Christ|42.4355|-82.9725|pentecostal||Eastpointe|MI
+w610865724|Martin Evans Baptist Church|42.4068|-82.9967|baptist|11025 Gratiot Avenue|Detroit|MI|48213|(313) 526-0328|https://martin-evans-baptist-church-mi.hub.biz
+w611600231|Philippians Church of God In Christ|42.4355|-82.9725|pentecostal|14607 7 Mile Rd E|Eastpointe|MI|48205
 w612301787|Open Door Church of God in Christ of Detroit|42.4351|-82.9686|pentecostal||Harper Woods|MI
-w612301793|Fresh Start Community Christian Church|42.4350|-82.9692||14860 East 7 Mile Road|Detroit|MI
-w624872392|Assumption Greek Orthodox Church|42.4518|-82.8906|orthodox|21800 Marter Road|Saint Clair Shores|MI||(586) 779-6111|https://www.goassumption.org/
-w632224391|East Side Church of Christ|42.3559|-82.9976|churchofchrist||Detroit|MI
-w634991745|Samaritan Missionary Baptist Church|42.3702|-82.9974|baptist|8806 Mack Avenue|Detroit|MI
-w635737680|Mt. Nebo Missionary Baptist Church|42.3708|-82.9962|baptist|8944 Mack Avenue|Detroit|MI
+w612301793|Fresh Start Community Christian Church|42.4350|-82.9692||14860 East 7 Mile Road|Detroit|MI|48205|(586) 445-0009|http://freshstartmin.org
+w624872392|Assumption Greek Orthodox Church|42.4518|-82.8906|orthodox|21800 Marter Road|Saint Clair Shores|MI|48080|(586) 779-6111|https://www.goassumption.org/
+w632224391|East Side Church of Christ|42.3559|-82.9976|churchofchrist|1511 Van Dyke St|Detroit|MI|48214|(313) 640-9970|http://churches-of-christ.net/usa/mi_churches.html
+w634991745|Samaritan Missionary Baptist Church|42.3702|-82.9974|baptist|8806 Mack Avenue|Detroit|MI|48214|(313) 571-9797|https://linktr.ee/smbcdetroit
+w635737680|Mt. Nebo Missionary Baptist Church|42.3708|-82.9962|baptist|8944 Mack Avenue|Detroit|MI|48214|(313) 571-0041|http://mtnebohiddenite.com
 w653416101|St. Rose|42.3298|-82.9535|catholic||Windsor|MI
 w653770099|St. Vladimir Ukrainian Orthodox Cathedral|42.3020|-82.9974|orthodox||Windsor|MI
-w700615641|Warren Woods Baptist|42.5089|-82.9785|baptist||Warren|MI
+w700615641|Warren Woods Baptist|42.5089|-82.9785|baptist|14251 E 12 Mile Rd|Warren|MI|48088|(586) 772-4171|https://www.youtube.com/channel/UCFEv-AJ6M5N3MyxHPHnDZ3g
 w710527016|Life in Christ Church|42.9625|-82.5444|||Port Huron|MI
-w710583141|Community Independent Baptist Church|42.9527|-82.5418|baptist||Port Huron|MI
+w710583141|Community Independent Baptist Church|42.9527|-82.5418|baptist|1620 Wadhams Rd|Port Huron|MI|48074|(810) 367-4256|http://www.cbcsmithscreek.com/
 w711880573|Our Lady of Mercy Catholic Church|42.9792|-82.4030|catholic||Sarnia|MI
-w740101902|The Tabernacle|42.5089|-82.9794|||Warren|MI
+w740101902|The Tabernacle|42.5089|-82.9794||14205 E 12 Mile Rd|Warren|MI|48088|(248) 709-3088|https://us02web.zoom.us/j/84014389847
 w750961647|Queen of Peace Roman Catholic Church|42.9914|-82.3916|catholic||Sarnia|MI
 w750962597|Point Edward Presbyterian Church|42.9981|-82.4127|presbyterian|306 Michigan Avenue|Point Edward|MI||(519) 344-2536||Su 09:30
 w751061155|Lighthouse Community Church|42.9830|-82.3976|nondenom||Sarnia|MI
@@ -314,15 +730,15 @@ w754412106|Corunna United Church|42.8890|-82.4523|||Corunna|MI
 w754412114|Christ Anglican Church|42.8889|-82.4540|episcopal||Corunna|MI
 w754415131|Courtwright United Church|42.8195|-82.4711|||Courtright|MI
 w754415132|St. Stephen's Anglican Church|42.8186|-82.4712|episcopal||Courtright|MI
-w754421094|Community Wesleyan Church|42.9142|-82.4875|methodist||Corunna|MI
+w754421094|Community Wesleyan Church|42.9142|-82.4875|methodist|2415 Gratiot Blvd|Corunna|MI|48040|(810) 388-1347|http://bicassociates.com
 w771767405|Saint Malachy Catholic Church|42.5388|-82.9824|catholic|14115 East 14 Mile Road|Sterling Heights|MI|48312|(586) 264-1220|https://saintmalachychurch.org/|Sa 17:00-18:00; Su 07:30-08:30, 09:30-10:30, 11:30-12:30
 w771769050|Elim Restoration Center|42.5384|-82.9922||13325 East 14 Mile Road|Sterling Heights|MI|48312|(586) 713-7031|https://www.elimrestoration.com/|Su 10:30-11:30
 w783470100|Phillippine International Baptist Church|42.3147|-82.9834|baptist||Windsor|MI
 w783471014|Windsor Chinese Alliance Church|42.3173|-82.9803|||Windsor|MI||||||zh
-w810349522|Warren Hmong Alliance Church|42.5186|-82.9745|||Fraser|MI
+w810349522|Warren Hmong Alliance Church|42.5186|-82.9745||30301 Gloede Dr|Fraser|MI|48088|(586) 772-2211
 w813990238|Christ Lutheran Church|42.5332|-82.9879|lutheran|32300 Schoenherr Road|Warren|MI|48088|(586) 293-0700|https://www.christlutheranchurchwarren.org/
-w836786628|Gospel Chapel|42.4104|-82.9455||16241 Harper Avenue|Detroit|MI|48224
-w836801117|Metropolitan Community Tabernacle|42.4243|-82.9464||11435 Morang Drive|Detroit|MI|48224
-w863108915|Holy Cross Catholic Church|42.7133|-82.4947|catholic||Marine City|MI
-w899159258|Kimball Calvary Gospel Church|42.9487|-82.5630|||Port Huron|MI
-w900745099|Community of Christ Wadhams Grove|42.9843|-82.5203|||Port Huron|MI
+w836786628|Gospel Chapel|42.4104|-82.9455||16241 Harper Avenue|Detroit|MI|48224|(248) 761-5204
+w836801117|Metropolitan Community Tabernacle|42.4243|-82.9464||11435 Morang Drive|Detroit|MI|48224|(313) 526-8121
+w863108915|Holy Cross Catholic Church|42.7133|-82.4947|catholic|610 S Water St|Marine City|MI|48039|(810) 765-3568|http://ourladyontheriver.net/
+w899159258|Kimball Calvary Gospel Church|42.9487|-82.5630||1521 Ditty Rd|Port Huron|MI|48074|(810) 367-7655
+w900745099|Community of Christ Wadhams Grove|42.9843|-82.5203||4920 Lapeer Rd|Port Huron|MI|48074|(810) 982-8870|http://cofchrist.org

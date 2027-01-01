@@ -5,13 +5,16 @@ n357960569|Larslan Mennonite Brethren Church|48.5775|-106.2072|mennonite|||MT
 n357960591|Bethel Lutheran Church of Grain|48.3995|-106.2603|lutheran|||MT
 n357960663|Fort Peck Chapel|48.0078|-106.4492|||Nashua|MT
 n357960670|First Baptist Church of Opheim|48.8572|-106.4098|baptist||Opheim|MT
-n357960673|First Lutheran Church|48.8588|-106.4086|lutheran||Opheim|MT
+n357960673|First Lutheran Church|48.8588|-106.4086|lutheran|208 Roanwood St N|Opheim|MT|59250|(406) 762-3320|http://www.flcpittsburgh.org
 n357960676|United Methodist Church|48.8575|-106.4064|methodist||Opheim|MT
+o123398586174724|Glasgow Assembly of God|48.2074|-106.6400|pentecostal|1220 10th St N|Glasgow|MT|59230|(406) 228-9554|http://www.glasgowag.org/
+o67214995388682|Pahin Wakpa Baptist Mission|48.0580|-106.0358|baptist|84 Moccasin Ave|Frazer|MT|59225
+o68125397995810|Connection|48.1983|-106.6369|pentecostal|640 2nd Ave N|Glasgow|MT|59230|(406) 696-1560|http://www.glasgowag.org/
 w1419448678|Holy Family Catholic Church|48.8478|-106.2477|catholic|116 1st Avenue|Glentana|MT|59240|(406) 228-9800
 w171309080|Saint Raphael Catholic Church|48.1982|-106.6322|catholic|412 3rd Avenue North|Glasgow|MT|59230|(406) 228-9800|https://www.straphaelparish.net/
 w171578942|Glasgow Evangelical Church|48.2042|-106.6158||152 Aberdeen Street|Glasgow|MT|59230|(406) 228-2755|https://www.glasgowec.church
-w173544408|First United Methodist Church|48.1967|-106.6346|methodist|500 1st Avenue North|Glasgow|MT|59230|(406) 228-2362
-w174018954|First Congregational Church|48.1985|-106.6368|ucc|640 2nd Avenue North|Glasgow|MT|59230|(406) 228-8557
+w173544408|First United Methodist Church|48.1967|-106.6346|methodist|500 1st Avenue North|Glasgow|MT|59230|(406) 228-2362|http://www.umc.org
+w174018954|First Congregational Church|48.1985|-106.6368|ucc|640 2nd Avenue North|Glasgow|MT|59230|(406) 228-8557|http://firstchurchburlington.org
 w340768943|Seventh Day Adventist Church|48.2085|-106.6400|adventist||Glasgow|MT
 w340768948|Church of Christ|48.2091|-106.6402|churchofchrist||Glasgow|MT
 w341009683|Church of the Nazarene|48.1971|-106.6361|nazarene||Glasgow|MT
@@ -19,9 +22,9 @@ w341048601|Saint Joseph Catholic Church|48.0577|-106.0418|catholic|331 Moccasin|
 w663309980|First Lutheran Church|48.1979|-106.6370|lutheran|641 2nd Avenue North|Glasgow|MT|59230|(406) 228-4862|https://www.flcglasgow.org/
 w732746797|Galpin Church|48.0726|-106.4700|||Nashua|MT
 w733095968|Joy Fellowship|48.1955|-106.6264|||Glasgow|MT
-w744226179|Faith Lutheran Church - Missouri Synod|48.2041|-106.6393|lutheran|909 8th Avenue North|Glasgow|MT||(406) 228-8550
-w750620565|Our Redeemer Lutheran Church|48.1344|-106.3551|lutheran|115 Mabel Street|Nashua|MT
-w761829790|First Baptist Church|48.1931|-106.6415|baptist||Glasgow|MT||(406) 228-2762
+w744226179|Faith Lutheran Church - Missouri Synod|48.2041|-106.6393|lutheran|909 8th Avenue North|Glasgow|MT|59230|(406) 228-8550|http://firstlutheranspiritlake.org
+w750620565|Our Redeemer Lutheran Church|48.1344|-106.3551|lutheran|115 Mabel Street|Nashua|MT|59248|(406) 746-3269
+w761829790|First Baptist Church|48.1931|-106.6415|baptist|400 7th St S|Glasgow|MT|59230|(406) 228-2762|https://www.firstb.org
 w761838051|Saint Matthew's Episcopal Church|48.1933|-106.6389|episcopal|539 3rd Avenue South|Glasgow|MT
-w764857692|Calvary Baptist Church|48.1993|-106.6253|baptist|5 5th Avenue North|Glasgow|MT|||https://www.glasgowcbc.org|Su 11:00
+w764857692|Calvary Baptist Church|48.1993|-106.6253|baptist|5 5th Avenue North|Glasgow|MT|59230|(406) 228-8370|https://www.glasgowcbc.org|Su 11:00
 w814419770|Queen of Angels Catholic Church|48.1361|-106.3587|catholic|206 Hobart Street|Nashua|MT|59248|(406) 228-9800

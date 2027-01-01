@@ -1,172 +1,318 @@
 n10055013469|Meditation Chapel|43.3132|-91.8052|||Decorah|IA
-n14005856497|Neighborhood City Church|43.8060|-91.2471||525 7th Street South|La Crosse|WI|54601||https://citychurchlax.com/
-n14005856498|Our Savior's Lutheran Church|43.8064|-91.2485|lutheran|612 Division Street|La Crosse|WI|54601||https://www.oursaviorslutheranchurch.net/
-n1623040873|Coon Valley Lutheran Church|43.7027|-91.0052|lutheran|1005 Central Avenue|Coon Valley|WI|54623|(608) 452-3772
+n14005856497|Neighborhood City Church|43.8060|-91.2471||525 7th Street South|La Crosse|WI|54601|(608) 782-4494|https://citychurchlax.com/
+n14005856498|Our Savior's Lutheran Church|43.8064|-91.2485|lutheran|612 Division Street|La Crosse|WI|54601|(608) 782-3468|https://www.oursaviorslutheranchurch.net/
+n1623040873|Coon Valley Lutheran Church|43.7027|-91.0052|lutheran|1005 Central Avenue|Coon Valley|WI|54623|(608) 452-3772|http://www.coonvalleylutheranchurch.org/
 n1623040874|Saint Mary's Catholic Church|43.7022|-91.0085|catholic|900 Central Avenue|Coon Valley|WI|54623|(608) 452-3841|https://www.stmarycv.org/
-n2398931792|St Gabriels Catholic Church|43.0584|-91.1461|catholic||Prairie du Chien|WI
-n2398931793|St Johns Catholic Church|43.0442|-91.1445|catholic||Prairie du Chien|WI
-n2404320357|Shrine of Our Lady of Guadalupe|43.7548|-91.1794|catholic||Shelby|WI|||https://guadalupeshrine.org/
-n2442961636|St Wenceslaus Catholic Church|43.1593|-91.0225|catholic||Eastman|WI
+n2398931792|St Gabriels Catholic Church|43.0584|-91.1461|catholic|506 N Beaumont Rd|Prairie du Chien|WI|53821|(608) 326-2404|http://www.dioceseoflacrosse.com
+n2398931793|St Johns Catholic Church|43.0442|-91.1445|catholic|710 S Wacouta Ave|Prairie du Chien|WI|53821|(608) 326-6511|http://www.prairiecatholic.org
+n2404320357|Shrine of Our Lady of Guadalupe|43.7548|-91.1794|catholic|5250 Justin Rd|Shelby|WI|54601|(877) 799-4059|https://guadalupeshrine.org/
+n2442961636|St Wenceslaus Catholic Church|43.1593|-91.0225|catholic|57975 Baer CT|Eastman|WI|54626|(608) 874-4151|https://st-wenceslaus-catholic-church-rectory.hub.biz
 n2504515535|St. John Nepomucene Catholic Church|43.1445|-91.9312|catholic||Fort Atkinson|IA
 n2505468987|St Mary Catholic Church|43.0183|-91.1828|catholic||McGregor|IA
 n3081124682|St Olaf Catholic Church|43.5216|-91.7670|catholic||Mabel|MN
-n3104851143|St Peter's Catholic Church|43.7609|-91.3447|catholic||Hokah|MN
-n349414852|Halfway Creek Lutheran Church|43.9677|-91.2060|lutheran||Holmen|WI
-n354295798|Bethany Church|43.0628|-91.7624|||West Union|IA
-n354296050|Bethlehem Church|43.1972|-91.5407|||Waukon|IA
-n354296095|Big Canoe Church|43.4214|-91.6699|||Decorah|IA
+n3104851143|St Peter's Catholic Church|43.7609|-91.3447|catholic||Hokah|MN||(507) 864-2257|https://rootrivercatholics.com/contact-us
+n349414852|Halfway Creek Lutheran Church|43.9677|-91.2060|lutheran|W6016 County Rd W|Holmen|WI|54636|(608) 526-3701|https://www.halfwaycreek.org/
+n354295798|Bethany Church|43.0628|-91.7624|lutheran|29746 Iris Rd|West Union|IA|52161|(715) 505-2228|http://bethanychurchonline.com/
+n354296050|Bethlehem Church|43.1972|-91.5407|presbyterian|430 Bethlehem Dr|Waukon|IA|52162|(563) 864-3840|http://bethlehempc.org
+n354296095|Big Canoe Church|43.4214|-91.6699|lutheran|1381 Big Canoe Rd|Decorah|IA|52101|(563) 546-7974|http://www.bchlutheran.org/
 n354298055|Center Church|43.2887|-91.3356|||Waukon|IA
 n354299968|Douglas Church|43.0078|-91.8707|||West Union|IA
 n354300432|East Paint Creek Church|43.2394|-91.2788|||Waterville|IA
-n354302218|First Lutheran Church|43.0778|-91.7688|lutheran||Ossian|IA
+n354302218|First Lutheran Church|43.0778|-91.7688|lutheran|30696 Juniper Rd|Ossian|IA|52161|(563) 532-9261|http://www.firstlutherandecorah.org
 n354303478|Gethsemane Chapel|43.3615|-91.2461|||Lansing|IA
-n354303591|Glenwood Church|43.2833|-91.6338|||Decorah|IA
-n354305007|Hauge Church|43.3920|-91.7739|||Decorah|IA
-n354305657|Highland Church|43.4895|-91.6704|||Spring Grove|IA
-n354306414|Immaculate Conception Catholic Church|43.2712|-91.1350|catholic||Lynxville|IA
-n354309658|Madison Church|43.3133|-91.9247|||Ridgeway|IA
+n354303591|Glenwood Church|43.2833|-91.6338|lutheran|1197 Old Stage Rd|Decorah|IA|52101|(563) 382-2747|http://www.elca.org
+n354305007|Hauge Church|43.3920|-91.7739|lutheran|3147 Middle Hesper Rd|Decorah|IA|52101|(563) 382-3240|http://www.haugelutherandecorah.com
+n354305657|Highland Church|43.4895|-91.6704|lutheran|3824 Highlandville Rd|Spring Grove|IA|52101|(563) 735-5974|https://www.bchlutheran.org/
+n354306414|Immaculate Conception Catholic Church|43.2712|-91.1350|catholic|1416 Great River Rd|Lynxville|IA|52151|(563) 538-4171|http://www.immaculateconceptionchurch.com
+n354309658|Madison Church|43.3133|-91.9247|lutheran|2658 Madison Rd|Ridgeway|IA|52165|(563) 737-2584|http://madisonlutheranchurchcemetery.com
 n354312566|Norwegian Methodist Church|43.2358|-91.7435|methodist||Decorah|IA
-n354313058|Old East Paint Creek Church|43.2645|-91.2702|||Waterville|IA
-n354313177|Old West Paint Creek Church|43.2547|-91.3599|||Waukon|IA
+n354313058|Old East Paint Creek Church|43.2645|-91.2702|lutheran|1799 Elon Dr|Waterville|IA|52170|(563) 535-7625|http://www.paintcreeklutherans.com/
+n354313177|Old West Paint Creek Church|43.2547|-91.3599|lutheran|1306 Maud Rd|Waukon|IA|52172|(563) 535-7733|http://www.paintcreeklutherans.com
 n354313199|Old Stone Church|43.0816|-91.3301|||Monona|IA
 n354313443|Orleans Church|43.3711|-91.9793|||Cresco|IA
-n354313491|Our Lady of Seven Dolors Catholic Church|43.1204|-91.8655|catholic||Fort Atkinson|IA
+n354313491|Our Lady of Seven Dolors Catholic Church|43.1204|-91.8655|catholic|MAILING/OFFICE Address:|Fort Atkinson|IA|52132|(563) 562-3045
 n354314509|Saint Clements Church|43.1875|-91.9635|||Spillville|IA
-n354316847|Saint Anthony of Padua Church|43.0996|-91.8936|||Saint Lucas|IA
+n354316847|Saint Anthony of Padua Church|43.0996|-91.8936|catholic|1120 Little Church Rd|Saint Lucas|IA|52144
 n354316908|Saint Agnes Church|43.4571|-91.9633|||Burr Oak|IA
 n354317315|Saint John's Lutheran Church|43.4218|-91.7216|lutheran||Decorah|IA
-n354317615|Saint Johns Church|43.4936|-91.3872|||Eitzen|IA
+n354317615|Saint Johns Church|43.4936|-91.3872|ucc|2952 Wheatland Rd|Eitzen|IA|52160|(563) 544-4343|http://www.ucc.org
 n354317661|Saint Johns Church|43.3133|-91.5913|||Waukon|IA
 n354318299|Saint Marys Catholic Church|43.3697|-91.5249|catholic||Waukon|IA
 n354318302|Saint Marys Church|43.3319|-91.4244|||Waukon|IA
-n354319011|Saint Pius Church|43.1673|-91.2804|||Waterville|IA
-n354319260|Salem Church|43.2261|-91.5863|||Waukon|IA
-n354320628|Springfield Church|43.2228|-91.8115|||Decorah|IA
+n354319011|Saint Pius Church|43.1673|-91.2804||699 State Forest Rd|Waterville|IA|52146|(563) 535-7143
+n354319260|Salem Church|43.2261|-91.5863|ucc|1097 Pole Line Rd|Waukon|IA|52172|(563) 568-3062|http://www.ucc.org
+n354320628|Springfield Church|43.2228|-91.8115|lutheran|1969 Middle Calmar Rd|Decorah|IA|52101|(563) 562-3633
 n354320649|Springwater Church|43.3789|-91.7430|||Decorah|IA
-n354320831|Stavanger Church|43.1043|-91.7816|||Ossian|IA
-n354323368|Washington Prairie Church|43.2379|-91.7382|||Decorah|IA
-n354323607|Waterloo Ridge Church|43.4856|-91.6006|||Wilmington|IA
+n354320831|Stavanger Church|43.1043|-91.7816|lutheran|Stavanger Cemetery|Ossian|IA|52161|(563) 532-9635
+n354323368|Washington Prairie Church|43.2379|-91.7382|lutheran|1725 Washington Prairie Rd|Decorah|IA|52101|(563) 382-3247|http://www.washingtonprairielutheran.org/
+n354323607|Waterloo Ridge Church|43.4856|-91.6006||169 Dorchester Dr|Wilmington|IA|52140|(563) 492-3806
 n354323891|West Paint Creek Church|43.2607|-91.3593|||Waukon|IA
-n354326636|Zalmona Church|43.2403|-91.5529|||Waukon|IA
+n354326636|Zalmona Church|43.2403|-91.5529|presbyterian|371 Highway 9|Waukon|IA|52172|(563) 568-3875|http://www.pcusa.org
 n354335696|Canoe Church|43.3530|-91.7356|||Decorah|IA
-n354335702|Canoe Ridge Church|43.3541|-91.6574|||Decorah|IA
-n354343525|Saint Peters Catholic Church|43.0020|-91.6531|catholic||Clermont|IA
+n354335702|Canoe Ridge Church|43.3541|-91.6574|lutheran|1316 Canoe Ridge Rd|Decorah|IA|52101|(563) 382-5456|http://canoeridgelutheranchurch.placeweb.site
+n354343525|Saint Peters Catholic Church|43.0020|-91.6531|catholic|608 Larrabee St|Clermont|IA|52135|(563) 423-7293|http://www.stjosephtheworkercluster.com/
 n354343635|Saint Peters Lutheran Church|43.0500|-91.8360|lutheran||West Union|IA
 n354343753|Church of the Saviour Episcopal|43.0029|-91.6538|episcopal||Clermont|IA
-n354344465|Saint Francis De Sales Catholic Church|43.1427|-91.7573|catholic||Ossian|IA
-n354344479|Saint Wenceslaus Catholic Church|43.2059|-91.9540|catholic||Spillville|IA
-n354344531|Zion Lutheran Church|43.1133|-91.6780|lutheran||Castalia|IA
+n354344465|Saint Francis De Sales Catholic Church|43.1427|-91.7573|catholic|418 E Main St|Ossian|IA|52161|(563) 532-9366|http://www.desales.pvt.k12.ia.us
+n354344479|Saint Wenceslaus Catholic Church|43.2059|-91.9540|catholic||Spillville|IA||(563) 562-3637|http://stwenceslauscatholicchurch6.placeweb.site/
+n354344531|Zion Lutheran Church|43.1133|-91.6780|lutheran|117 W Greene St|Castalia|IA|52133|(563) 567-8188
 n354344542|Saint John Nepomucene Catholic Church|43.1432|-91.9327|catholic||Fort Atkinson|IA
-n354344614|Burr Oak United Methodist Church|43.4564|-91.8674|methodist||Burr Oak|IA
-n354344618|Burr Oak Lutheran Church|43.4574|-91.8646|lutheran||Burr Oak|IA
-n354344654|Frankville Community United Presbyterian Church|43.1894|-91.6171|presbyterian||Postville|IA
+n354344614|Burr Oak United Methodist Church|43.4564|-91.8674|methodist|3597 237th Ave|Burr Oak|IA|52101|(563) 735-5445|http://www.umc.org
+n354344618|Burr Oak Lutheran Church|43.4574|-91.8646|lutheran|2358 360th St|Burr Oak|IA|52101|(563) 735-5431|https://www.bohlutheran.org/contact
+n354344654|Frankville Community United Presbyterian Church|43.1894|-91.6171|presbyterian|1130 Frankville Rd|Postville|IA|52162
 n354344697|Friends Church|43.4866|-91.7715|quaker||Mabel|IA
-n354344703|Hesper Lutheran Church|43.4866|-91.7715|lutheran||Mabel|IA
+n354344703|Hesper Lutheran Church|43.4866|-91.7715|lutheran|3794 188th Ave|Mabel|IA|52101|(563) 735-5925|http://www.bohlutheran.org/
 n354344720|Grace Fellowship Church|43.2919|-91.7710|||Decorah|IA
-n354344727|Good Shepherd Lutheran Church|43.3069|-91.8043|lutheran||Decorah|IA
-n354344733|Decorah Lutheran Church|43.3022|-91.7874|lutheran||Decorah|IA
-n354344750|Congregational United Church of Christ|43.3022|-91.7880|ucc||Decorah|IA
-n354344767|First Lutheran Church|43.3025|-91.7924|lutheran||Decorah|IA
-n354344773|Saint Benedicts Catholic Church|43.3031|-91.7887|catholic||Decorah|IA
-n354344779|United Methodist Church|43.3026|-91.7886|methodist||Decorah|IA
-n354344785|Grace Episcopal Church|43.3025|-91.7913|episcopal||Decorah|IA
+n354344727|Good Shepherd Lutheran Church|43.3069|-91.8043|lutheran|701 Iowa Ave|Decorah|IA|52101|(563) 382-3963|https://goodshepherddecorah.org/
+n354344733|Decorah Lutheran Church|43.3022|-91.7874|lutheran|309 Winnebago St|Decorah|IA|52101|(563) 382-3601|http://decorahlutheran.org/
+n354344750|Congregational United Church of Christ|43.3022|-91.7880|ucc|209 W Broadway St|Decorah|IA|52101|(563) 382-2661|http://www.decorahucc.org/
+n354344767|First Lutheran Church|43.3025|-91.7924|lutheran|604 W Broadway St|Decorah|IA|52101|(563) 382-2638|http://www.firstlutherandecorah.org/
+n354344773|Saint Benedicts Catholic Church|43.3031|-91.7887|catholic|307 W Main St|Decorah|IA|52101|(563) 382-9631|http://stbenedictcc.com/
+n354344779|United Methodist Church|43.3026|-91.7886|methodist|302 W Broadway St|Decorah|IA|52101|(563) 382-3835|http://www.umc.org
+n354344785|Grace Episcopal Church|43.3025|-91.7913|episcopal|506 W Broadway St|Decorah|IA|52101|(563) 382-3320|http://Graceepiscopaldecorah.org/
 n354347755|McGregor United Methodist Church|43.0228|-91.1794|methodist||McGregor|IA
-n354347810|Saint Paul Church|43.0187|-91.1826|||McGregor|IA
-n354347833|First Congregational United Church|43.0208|-91.1794|ucc||McGregor|IA
+n354347810|Saint Paul Church|43.0187|-91.1826|lutheran|630 Main St|McGregor|IA|52157|(563) 873-3341
+n354347833|First Congregational United Church|43.0208|-91.1794|ucc|429 Main St|McGregor|IA|52157|(563) 873-3794|http://www.fccmcgregor.org/
 n354347844|Giard United Methodist Church|43.0050|-91.2901|methodist||Farmersburg|IA
-n354347849|Saint Patricks Catholic Church|43.0494|-91.3858|catholic||Monona|IA
-n354347853|Saint Paul Lutheran Church|43.0497|-91.3879|lutheran||Monona|IA
-n354347863|Garden City United Methodist Church|43.0480|-91.3896|methodist||Monona|IA
+n354347849|Saint Patricks Catholic Church|43.0494|-91.3858|catholic|405 S East St|Monona|IA|52159|(563) 539-4442|http://www.synodofthecovenant.org
+n354347853|Saint Paul Lutheran Church|43.0497|-91.3879|lutheran|401 S Egbert St|Monona|IA|52159|(563) 539-2230|https://stpaulmonona.org/
+n354347863|Garden City United Methodist Church|43.0480|-91.3896|methodist|702 S Main St|Monona|IA|52159|(563) 539-2988|http://www.umc.org
 n354348294|Luana Lutheran Church|43.0619|-91.4546|lutheran||Luana|IA
 n354350871|Calmar Community United Methodist Church|43.1828|-91.8668|methodist||Calmar|IA
-n354350977|Trinity Lutheran Church|43.1819|-91.8679|lutheran||Calmar|IA
-n354350987|Calmar Lutheran Church|43.1830|-91.8590|lutheran||Calmar|IA
-n354350991|Saint Aloysius Catholic Church|43.1801|-91.8646|catholic||Calmar|IA
-n354352191|Saint Pauls Methodist Church|43.2714|-91.4774|methodist||Waukon|IA
-n354352197|Seventh Day Adventist Church|43.2700|-91.4846|adventist||Waukon|IA
-n354352204|Calvary Baptist Church|43.2778|-91.4835|baptist||Waukon|IA
-n354352282|First Baptist Church|43.2714|-91.4751|baptist||Waukon|IA
+n354350977|Trinity Lutheran Church|43.1819|-91.8679|lutheran|306 W Clark St|Calmar|IA|52132|(563) 562-3202|https://kingofgraceiowa.com/
+n354350987|Calmar Lutheran Church|43.1830|-91.8590|lutheran|200 N East St|Calmar|IA|52132|(563) 562-3633|https://sites.google.com/calmarlutheranchurch.org/calmarlutheranchurch
+n354350991|Saint Aloysius Catholic Church|43.1801|-91.8646|catholic|304 Maryville St|Calmar|IA|52132|(563) 562-3045|https://cfosparishes.org/st-aloysius
+n354352191|Saint Pauls Methodist Church|43.2714|-91.4774|methodist|25 2nd Ave NW|Waukon|IA|52172|(563) 568-3678|http://www.umc.org
+n354352197|Seventh Day Adventist Church|43.2700|-91.4846|adventist|706 1st Ave NW|Waukon|IA|52172|(563) 568-3815|http://Waukon22.adventistchurchconnect.org/
+n354352204|Calvary Baptist Church|43.2778|-91.4835|baptist||Waukon|IA||(563) 568-6016|http://Calvarybaptistwaukon.com/
+n354352282|First Baptist Church|43.2714|-91.4751|baptist|201 Allamakee St|Waukon|IA|52172|(563) 568-2225|http://www.firstbaptistchurchwaukon.com/
 n354352327|Forest Mills United Methodist Church|43.0847|-91.5681|methodist||Postville|IA
-n354352403|Presbyterian Church|43.0855|-91.5710|presbyterian||Postville|IA
+n354352403|Presbyterian Church|43.0855|-91.5710|presbyterian|106 S Reynolds St|Postville|IA|52162|(563) 864-3736|http://www.cpcpostville.com/
 n354352480|Waterville Lutheran Church|43.2105|-91.2976|lutheran||Waterville|IA
-n354352537|Our Savior Lutheran Church|43.3626|-91.2205|lutheran||Lansing|IA
-n4551310411|Trinity Lutheran Church|43.8445|-91.2421|lutheran|1010 Sill Street|La Crosse|WI|54603
-n4881113448|Ossian Lutheran|43.1415|-91.7714|lutheran|305 Jessie Street|Ossian|IA|52161
-n5341726976|Bells Coulee Church|43.9817|-91.0170|lutheran|N7289 County Highway E|Bangor|WI|54614
-n6067778132|St. Patrick's Catholic Church|43.7197|-91.9736|catholic|200 Ridgeview Lane South|Lanesboro|MN|55949|||May-Oct Sa unknown "evening"
-n821353994|St. Peter Evangelical Church|43.0500|-91.1441|||Prairie du Chien|WI
-n9771008063|Bethlehem Lutheran Church|43.7197|-91.9752|lutheran|200 Kenilworth Avenue South|Lanesboro|MN|55949||https://staronthehill.com/|Su 10:00
-w1089986449|Saint Bridgets Catholic Church|43.3852|-91.8994|catholic||Burr Oak|IA
-w1090879362|Peace Lutheran Church|43.2970|-91.9921|lutheran||Ridgeway|IA
+n354352537|Our Savior Lutheran Church|43.3626|-91.2205|lutheran|480 Diagonal St|Lansing|IA|52151|(563) 538-4664|http://www.LansingLutherans.org/
+n4551310411|Trinity Lutheran Church|43.8445|-91.2421|lutheran|1010 Sill Street|La Crosse|WI|54603|(608) 782-6200|http://www.trinitylutheranlax.org/
+n4881113448|Ossian Lutheran|43.1415|-91.7714|lutheran|305 Jessie Street|Ossian|IA|52161|(563) 532-9285|https://www.facebook.com/ossianlutheran/
+n5341726976|Bells Coulee Church|43.9817|-91.0170|lutheran|N7289 County Highway E|Bangor|WI|54614|(608) 486-4415
+n6067778132|St. Patrick's Catholic Church|43.7197|-91.9736|catholic|200 Ridgeview Lane South|Lanesboro|MN|55949|(507) 867-3922|http://chatfieldonline.com/stmarys|May-Oct Sa unknown "evening"
+n821353994|St. Peter Evangelical Church|43.0500|-91.1441|lutheran||Prairie du Chien|WI|53821|(608) 326-6411|http://www.stpeterpdc.org/
+n9771008063|Bethlehem Lutheran Church|43.7197|-91.9752|lutheran|200 Kenilworth Avenue South|Lanesboro|MN|55949|(507) 467-3344|https://staronthehill.com/|Su 10:00
+o100391507313065|St Pauls UCC & ELCA|43.9860|-91.8689|ucc|100 N Fremont St|Lewiston|MN|55952|(507) 523-2643|https://into.church/GiveStPauls
+o101049661006301|Zion Lutheran Church|43.5047|-91.4641|lutheran|307 Iowa Ave S|Eitzen|MN|55931|(507) 495-3158|http://www.zionwinthrop.com/default.asp
+o101983338133775|Grace Church|43.9122|-91.5549||Co Rd 12|Dakota|MN|55943|(414) 943-4461|http://www.glcpa.org/
+o102777622950733|Christian Life Center|43.3024|-91.7411||2513 River Rd|Decorah|IA|52101|(563) 382-8711|https://www.clcag.us
+o104153440071926|Saint Rose of Lima Catholic Church|43.9800|-91.8685|catholic||Lewiston|MN|55952|(507) 523-2428|http://www.st-rose.org/
+o105542155161047|Assumption Catholic Church|43.5311|-91.9324|catholic|207 Canton Ave W|Canton|MN|55922|(507) 743-8320|http://www.dow.org/
+o106962344728155|Maria Angelorum Chapel|43.8039|-91.2438||701 Fransician Way|La Crosse|WI|54601||https://www.fspa.org/content/chapel
+o112345150675713|Stone Ridge Community Church|43.2919|-91.7710|nondenom|1111 Montgomery St|Decorah|IA|52101|(563) 382-4825|http://www.stoneridgecc.com/
+o115056099813349|Middle Coon Valley Lutheran|43.6653|-91.0725|lutheran|WI-162|Chaseburg|WI|54621|(608) 483-2454|http://www.mcvlc.org/
+o119116912075609|St. John's United Church of Christ|43.8049|-91.2401|ucc|630 West Ave S|La Crosse|WI|54601|(608) 784-3314|http://stjohnslacrosse.com/
+o121010243249950|Bethany Evangelical Free Church|43.7610|-91.5647||301 S Ellsworth St|Houston|MN|55943|(507) 896-3321|http://www.bethanyefchoustonmn.org/
+o121386089369868|Immanuel Lutheran Church|43.8405|-91.2456|lutheran|1201 Avon St|La Crosse|WI|54603|(608) 784-5712|http://www.immanuellutheranoflacrosse.org
+o123551799932693|St Patrick's Catholic Church Onalaska Wi|43.9564|-91.2572|catholic|1031 S Main St|Holmen|WI|54636|(608) 783-5535|http://www.stpatsonalaska.com/
+o126521935773480|De Soto Lutheran Church|43.4318|-91.1935|lutheran|815 Main St|De Soto|WI|54624|(608) 648-3569|http://www.desotowi.com/web%20pages/DeSoto_Lutheran_Church.htm
+o12841577588942|New Hope Methodist Church|43.4724|-91.1379|methodist|E2290 WI-82|Wheatland|WI|54624|(608) 648-2644|https://driftlessministry.org/
+o129521759798452|Hope Evangelical Free Church|43.8972|-91.0802||134 Hamilton St E|West Salem|WI|54669|(608) 786-3100|https://www.hopewestsalem.org/
+o130376031566325|The United Methodist Church of Eastman|43.1663|-91.0167|methodist|110 S Main St|Eastman|WI|54626|(608) 326-8321
+o134110261902114|Money Creek United Methodist Church|43.8221|-91.6128|methodist|18008 Summer Dr|Houston|MN|55943|(507) 896-2390|http://umc.org
+o134113555697798|Bridge Of Life Lutheran Church|43.9678|-91.2650|lutheran|500 N Holmen Dr|Holmen|WI|54636|(608) 317-5433
+o135566191494931|Grace Fellowship Church|43.8229|-91.6082||18008 Summer Dr|Houston|MN|55943
+o136257388005378|United Methodist Church|43.6370|-91.4967|methodist|308 N Kingston St|Caledonia|MN|55921|(507) 725-2815|http://www.umc.org
+o136305636552925|First Presbyterian Church|43.9745|-91.9549|presbyterian|145 Center St S|Utica|MN|55979|(507) 288-5405|http://www.fpchurchuticamn.org/
+o136506282169610|Our Savior's Lutheran Church|43.9004|-91.0809|lutheran|359 Leonard St N|West Salem|WI|54669|(608) 786-0030|http://www.oursaviorswestsalem.org
+o138568828996284|Lenora Methodist Episcopal Church|43.5738|-91.8800|methodist||Canton|MN
+o14052932061621|Holy Family Parish|43.0437|-91.1447||710 S Wacouta Ave|Prairie du Chien|WI|53821|(608) 326-6511|http://holyfamilyparish.org
+o141299475416822|Houston Baptist Church|43.7620|-91.5672|baptist|202 S Sherman St|Houston|MN|55943|(507) 896-3430|http://www.bgcworld.org/
+o145004734501352|Northside Community Church|43.8416|-91.2467|nondenom|1300 Caledonia St|La Crosse|WI|54603|(608) 618-9009|http://www.northsidecommunity.org/
+o145388291800837|Stoddard Community Methodist Church|43.6637|-91.2129|methodist|900 Broadway St|Stoddard|WI|54658|(608) 457-2706|http://stoddardcommunitymethodistchurch.com/
+o148474430709276|St John's Lutheran Church|43.8346|-91.0848|lutheran|W3565 County Road M|La Crosse|WI|54601|(608) 786-1742|http://stjohnswels.org/
+o153498815325864|Our Redeemer Lutheran Church|43.7907|-91.2240|lutheran|2135 Weston St|La Crosse|WI|54601|(608) 788-0242|http://orlc-lacrosse.org
+o156273522422656|St Luke's United Methodist Church|43.8386|-91.2464|methodist|1022 Caledonia St|La Crosse|WI|54603|(608) 782-6421
+o160044838149916|New Life Christian Church|43.2621|-91.4729||12 7th Ave SE|Waukon|IA|52101|(563) 568-3576
+o162287444833096|Crossway Church La Crosse - Home|43.8347|-91.2352||1407 Saint Andrew St|La Crosse|WI|54603|(608) 519-2744|https://crosswaylacrosse.org
+o163689542179999|Crossroads Ministries|43.8790|-91.2328||426 2nd Ave S|Onalaska|WI|54650|(608) 780-5230
+o1651912076376|St. Peter's Christian Community Church|43.4946|-91.2904|nondenom|1950 Walnut St|New Albin|IA|52160|(563) 544-4449
+o165519945806108|Lower Coon Valley Lutheran Church|43.6623|-91.1398|lutheran||Stoddard|WI|54658|(608) 483-2384
+o168647777746408|Olivet Lutheran Church|43.8575|-91.2589|lutheran|2100 Bainbridge St|La Crosse|WI|54603|(608) 783-1484|http://www.olivetlacrosse.com/
+o169785782813692|Horizon Christian Fellowship|43.8262|-91.2529||85 Milwaukee St|La Crosse|WI|54603|(608) 782-0896|http://www.horizonlacrosse.org/
+o170681306342700|Iron Ridge Church|43.2639|-91.4875||512 9th St SW|Waukon|IA|52172||http://www.ironridgechurch.com/
+o171149529068957|Grace Lutheran Church|43.7846|-91.8329|lutheran|365 Park St|Peterson|MN|55962|(507) 875-2218|http://www.unitedlutheranparish.com/
+o172275695672437|Bad Axe Lutheran Church|43.4310|-91.2051|lutheran||De Soto|WI|||http://badaxechurch.com
+o172508142792430|St. Paul's Lutheran Church, ELCA|43.8070|-91.2399|lutheran|420 West Ave S|La Crosse|WI|54601|(608) 784-2304|http://www.stpaulslacrosse.org/
+o174322455424775|Zion Evangelical Church|43.6951|-91.2799||201 N 7th St|Brownsville|MN|55919|(507) 482-6643|http://zionevangelicalchurch.org/
+o178715530252241|Whalan Lutheran Church Parish Hall|43.7311|-91.9264|lutheran|516 New St|Lanesboro|MN|55949|(507) 467-2398|http://elstadlutheranchurch.org/
+o180746141830111|La Crosse Seventh-Day Adventist Church|43.8188|-91.2233|adventist|2117 La Crosse St|La Crosse|WI|54601|(608) 782-4038|http://www.adventist.org
+o184082902120937|First Baptist Church Of La Crosse|43.8119|-91.2385|baptist|1209 Main St|La Crosse|WI|54601|(608) 782-6553|http://firstbaptistlacrosse.org
+o184390664141480|Faith Lutheran Church|43.8118|-91.2353|lutheran|1407 Main St|La Crosse|WI|54601|(608) 782-3696|http://www.faithonmain.com/
+o184855626818936|Cross of Christ Lutheran Church|43.7617|-91.5624|lutheran|204 S Chase St|Houston|MN|55943|(507) 896-3102|http://crossofchristhouston.org/
+o186252076051545|Lewiston Church of the Brethren - Minnesota|43.9696|-91.8389|mennonite|25335 CR-25|Lewiston|MN|55952|(507) 523-3117
+o188514767735839|Faith Baptist Church|43.7712|-91.2138|baptist|3615 28th St S|La Crosse|WI|54601|(608) 788-1165|http://www.faithlax.org/
+o190273826894335|Center Baptist Church|43.2887|-91.3356|baptist|1555 Trout Rd|Lansing|IA|52151|(563) 535-2000|http://centerbaptistchurch.com
+o192833193226944|West Salem Baptist Church|43.8935|-91.0795|baptist|341 Mill St S|West Salem|WI|54669|(608) 786-3333|http://westsalembaptist.org/
+o194288544192092|Garness Trinity Lutheran Church|43.5444|-91.8103|lutheran|42081 130th St|Mabel|MN|55954|(507) 493-5905|http://www.garnesstrinity.org/
+o195346596300582|Looney Valley Lutheran Church|43.8181|-91.5216|lutheran|2040 Looney Valley Rd|Houston|MN|55943|(507) 896-3412
+o196915783645847|Grace Lutheran Church|43.0341|-91.1308|lutheran|1515 S 15th St|Prairie du Chien|WI|53821|(608) 326-4899|http://www.gracepdc.net/
+o198091022305389|Faith Evangelical Free Church|43.0481|-91.1307||1110 E Cass St|Prairie du Chien|WI|53821|(608) 326-6959|http://www.faithchurchpdc.org/
+o198251155585474|Destiny Life Church|43.8060|-91.7549||409 S Elm St|Rushford|MN|55971|(507) 864-2223|http://destinyrushford.com/
+o198536428965482|Christ Covenant Church PCA|43.8585|-91.2035||3630 Co Rd B|La Crosse|WI|54601|(608) 782-7833|http://www.ccc-pca.org/
+o202011521339063|First Congregational Church|43.8119|-91.2185|ucc|2503 Main St|La Crosse|WI|54601|(608) 784-8137|https://linktr.ee/firstconglax
+o20252314358524|Prairie Du Chien United Methodist Church|43.0443|-91.1382|methodist|625 S Dousman St|Prairie du Chien|WI|53821|(608) 326-8321|http://www.umc.org
+o210309292012536|Calvary Evangelical Free Church, Spring Grove|43.5562|-91.6588||20482 MN-44|Spring Grove|MN|55974|(507) 498-5386|https://www.calvaryefreesg.com/
+o210919986851587|La Crescent Evangelical Free Church|43.8258|-91.3268||1675 County Rd 6|La Crescent|MN|55947|(507) 895-3733|https://www.lacrescentfree.org/
+o211457869947560|Old East Paint Creek Lutheran Church|43.2644|-91.3031|lutheran||Waterville|IA|||http://www.paintcreeklutherans.com/
+o21446842089643|Presbyterian Church of West Salem|43.8973|-91.0921|presbyterian|625 W Franklin St|West Salem|WI|54669|(608) 786-0910|http://www.presbyterianchurchwestsalem.com
+o219040127009872|Mt Calvary Lutheran Church|43.7967|-91.2318|lutheran|1602 Park Ave|La Crosse|WI|54601|(608) 784-5324|http://mtcalvarylacrosse.org/
+o219828897263598|St Pius Cherry Mound Church|43.1677|-91.2721||699 State Forest Rd|Harpers Ferry|IA|52146|(563) 535-7143
+o220613368001124|Grace Evangelical Lutheran Church|43.7834|-91.2174|lutheran|2720 26th St S|La Crosse|WI|54601|(608) 788-6262|http://www.gracelacrosse.org/
+o220681848070323|La Crosse Community Church of the Nazarene|43.8501|-91.2399|nazarene|1831 George St|La Crosse|WI|54603|(608) 781-2332|http://www.laxnazarene.com/
+o220771283958441|Messiah Lutheran Church|43.8396|-91.3125|lutheran|825 Jonathan Ln|La Crescent|MN|55947|(507) 895-5673|http://www.messiahlacrescent.org/
+o225043712808628|Cornerstone Community Church|43.8127|-91.2492|nondenom|130 5th Ave N|La Crosse|WI|54601|(608) 784-0160|http://www.cornerstonelacrosse.org/
+o225667759083010|Prairie du Chien SDA|43.0399|-91.1378|adventist|927 S Dousman St|Prairie du Chien|WI|53821|(608) 326-2772|http://prairieduchienwi.adventistchurch.org/
+o226194415455184|La Crosse Area Synod of the ELCA|43.7915|-91.2409|lutheran|2301 South Ave|La Crosse|WI|54601|(608) 788-5000|https://www.bonfire.com/store/la-crosse-area-synod-swag/
+o227492481331881|Three Rivers Fellowship Church|43.7749|-91.2225||3400 Losey Blvd S|La Crosse|WI|54601|(608) 788-0221|http://lacrossechurch.com
+o229277085279323|Calvary Apostolic Church|43.8429|-91.2427|pentecostal|1353 Charles St|La Crosse|WI|54603|(608) 399-9120|http://caclacrosse.org/
+o231792708885659|Christ Community Church|43.4971|-91.2866|nondenom|188 Plum St|New Albin|IA|52160|(563) 544-4401|http://ccfree.org/
+o231906063700984|King of Grace Lutheran Church|43.2765|-91.4876|lutheran|635 9th St NW|Waukon|IA|52172|(563) 568-3167|https://kingofgraceiowa.com/
+o233122429978678|Saint Lukes Catholic Church|43.0644|-91.9305|catholic|173 E Main St|St Lucas|IA|52166|(563) 778-2400|http://christourhopecluster.com
+o234137301585343|Apostolic Life Church|43.9339|-91.2535|pentecostal|3005 WI-35|Onalaska|WI|54650|(608) 783-4818|http://www.lifeinonalaska.org
+o234882544062586|Stone Church|43.7425|-91.5591||Minnesota 76|Houston|MN|55943|(507) 896-3104|http://www.crossofchristhouston.org
+o234956589843186|Bridges United Methodist Church|43.8107|-91.2520|methodist|310 4th St S|La Crosse|WI|54601|(608) 782-3018|http://faithumclax.com/
+o235672802400959|New Amsterdam Presbyterian Church|43.9844|-91.3162|presbyterian|John St|Holmen|WI|54636|(608) 526-3992
+o245577149222923|North West Prairie Lutheran Church|43.4663|-91.0127|lutheran|E4794 WI-82|Sterling|WI|54665|(608) 648-2233
+o2495398540774|Bethel Lutheran Church|43.8513|-91.2372|lutheran|1931 Loomis St|La Crosse|WI|54603|(608) 781-0129|http://www.bethellax.org/
+o249550095255580|Mabel First Lutheran Church|43.5217|-91.7721|lutheran|202 N Oak St|Mabel|MN|55954|(507) 493-5293|http://www.mabelfirst.org/
+o250955578378564|Holy Cross Church|43.9126|-91.3588||180 Washington St|Dakota|MN|55925|(507) 643-6163
+o252130893462508|Gift of Grace Lutheran Church|43.9654|-91.2674|lutheran|642 Western Ave|Holmen|WI|54636|(608) 668-1587|http://www.giftofgracelc.org/
+o25269604625976|St Matthew's Lutheran Church|43.6658|-91.2194|lutheran|303 N Main St|Stoddard|WI|54658|(608) 457-2700|http://www.stmatthews-wels.com
+o253673912617158|Three Rivers Fellowship Church|43.8446|-91.2393||1452 George St|La Crosse|WI|54603|(608) 788-0221|http://www.threeriversfellowship.com
+o256273431586381|St Mark's Lutheran Church|43.8126|-91.7525|lutheran|104 E North St|Rushford|MN|55971|(507) 864-7111|http://www.stmarkslutheran.com
+o257621608841157|Maple Grove Venue|43.8135|-91.2514||323 State St|La Crosse|WI|54601|(608) 612-0404
+o260925926051108|st.john's Lutheran Church|43.6396|-91.4963|lutheran|650 N Kingston St|Caledonia|MN|55921|(507) 725-3228|https://www.stjohnscal.org
+o26339911435029|Good Shepherd Lutheran Church|43.9518|-91.2508|lutheran|1500 Sand Lake Road|Holmen|WI|54636|(608) 526-4829|http://gsholmen.org/
+o265081752272595|Immanuel Lutheran Church|43.8181|-91.3888|lutheran|4810 County 25|La Crescent|MN|55947|(507) 895-6740|https://immanuellutheranchurch.com
+o266303585775729|Coulee Life Church|43.9291|-91.2394||N5761 County Rd SN|Onalaska|WI|54650|(608) 783-4770|http://www.couleelife.church/
+o267185385872140|Henrytown Lutheran Church|43.5942|-91.9273|lutheran|36190 County 18|Canton|MN|55939|(507) 886-2425|http://fillmorecountyjournal.com/henrytown-lutheran-rejoices-on-dedication-sunday
+o269204853684962|Holy Family Of The Bluffs|43.2576|-91.4257|catholic|648 Main St|Lansing|IA|52151|(563) 538-4171|https://www.holyfamilyofthebluffs.org/
+o273057903645407|Wilmington Lutheran Church - MN|43.5386|-91.5424|lutheran|21068 Church Rd|Spring Grove|MN|55974|(507) 725-3123
+o276332607075364|Bread of Life Church|43.6349|-91.4851||1211 E Main St|Caledonia|MN|55921|(507) 724-3424
+o276621078935554|Hokah United Methodist Church|43.7580|-91.3507|methodist|148 Main St|Hokah|MN|55941|(507) 894-4501
+o277891466104924|Trinity + First|43.8098|-91.7530||110 S Mill St|Rushford|MN|55971|(507) 864-7211|https://www.trinityandfirst.org/
+o280637767961369|Emmanuel Episcopal Church|43.8083|-91.7566|episcopal|217 W Jessie St|Rushford|MN|55971|(507) 864-2164|http://rushfordepiscopal.wordpress.com/
+o28283591316549|Saint John's Lutheran Church|43.8825|-91.7397|lutheran||Rushford|MN|55952|(507) 864-7693
+o28796319160610|English Lutheran Church|43.8104|-91.2336|lutheran|1509 King St|La Crosse|WI|54601|(608) 784-9335|http://www.englishlutheran.org/
+o3336221864029|Bluffs Community Church|43.8337|-91.2355|nondenom|1501 St Andrew St St|La Crosse|WI|54601|(608) 475-5096|http://www.bluffs.church/
+o33941084022322|The Rowan Tree Church|43.7600|-91.5789||16501 County 13|Houston|MN|55943|(507) 896-3339|http://www.therowantreechurch.org/
+o40875321957320|New Beginnings Christian Fellowship|43.8126|-91.2493||122 5th Ave N|La Crosse|WI|54601|(608) 782-8030|http://www.nbcflax.org/
+o44681961055634|St Luke's Church|43.5009|-91.4649||23995 MN-76|Eitzen|MN|55931|(507) 495-3356|http://stlukeseitzen.org/
+o45985611990944|Apostolic Lighthouse Church|43.0359|-91.1381|pentecostal|1300 S Marquette Rd|Prairie du Chien|WI|53821
+o4622594480622|North Prairie Lutheran Church - ELCA|43.8252|-91.9312|lutheran|35957 MN-16|Lanesboro|MN|55949|(507) 405-4708|http://www.unitedlutheranparish.com/
+o47117097024436|Canton-Scotland Presbyterian Church (USA)|43.5316|-91.9306|presbyterian|104 Fillmore Ave W|Canton|MN|55922|(507) 743-2260
+o4829157018357|St Luke's United Church of Christ|43.5098|-91.4660|ucc|126 W Main St|Eitzen|MN|55931|(507) 495-3129|http://www.ucc.org
+o49405809359006|Bad Axe Church - Viroqua, Wisconsin|43.4971|-91.0394|lutheran|S5755B County Road N|Viroqua|WI|54665|(608) 689-2757|https://www.badaxechurch.com/
+o49512654881544|Freeman Lutheran Church|43.3950|-91.0435|lutheran|58942 Co Rd B|Freeman|WI|54628|(608) 648-2785|https://freeman-lutheran-church.hub.biz
+o49626440125874|La Crosse Christian Church|43.8058|-91.2323||535 16th St S|La Crosse|WI|54601|(608) 782-3888|http://www.lacrossechristianchurch.com
+o54335670513972|Root River Community Church|43.8141|-91.7480|nondenom|503 Nannestad Ln|Rushford|MN|55971|(507) 864-7074|http://www.rootriver.org/
+o54856059059519|Saint Peters Church Hamburg|43.6989|-91.1278||S803 County Rd K|Hamburg|WI|54658|(608) 483-2503
+o57187765196018|Faith United Methodist Church|43.7950|-91.2287|methodist|1818 Redfield St|La Crosse|WI|54601|(608) 782-2526|http://www.faithumclax.com/
+o57593528906752|Zion Lutheran Church|43.7586|-91.3541|lutheran|310 Ash St|Hokah|MN|55941|(507) 894-4850
+o5867008126035|Living Word Christian Church|43.7839|-91.2257||2015 Ward Ave|La Crosse|WI|54601|(608) 787-5922|http://www.lwcclax.com/
+o59427751912524|Zion Lutheran Church|43.5593|-91.0408|lutheran|E4250 State Highway 56|Viroqua|WI|54665|(608) 689-2722|https://zionchurchviroqua.org/
+o61402840344527|La Crescent United Methodist Church|43.8356|-91.3070|methodist|520 N Elm St|La Crescent|MN|55947|(507) 895-2373|https://lacrescentumc.org/
+o62890483906911|CEF of Western Wisconsin|43.8333|-91.2470||601 St Andrew St|La Crosse|WI|54603|(608) 433-8353|http://www.cefofwesternwisconsin.org/
+o64240111955073|Prince of Peace Lutheran Church|43.8296|-91.3131|lutheran|21 N Hill St|La Crescent|MN|55947|(507) 895-4440|http://www.princeofpeacelacrescent.org/
+o645854315797|Ridgeway Witoka Methodist Church|43.9120|-91.5585|methodist|36070 Co Hwy 12|Houston|MN|55987|(507) 643-6091
+o66475803752858|Community Church of Hokah|43.7578|-91.3519|nondenom|204 Main St|Hokah|MN|55941|(507) 894-4466|http://communitychurchofhokah.com/
+o67450814129|Elstad Church|43.6588|-91.8968||37784 Dogwood Rd|Lanesboro|MN|55949|(507) 467-3318|https://www.elstadlutheranchurch.org/contact_info.htm
+o67765384327429|Forest Mills United Methodist|43.1530|-91.4515|methodist|595 Forest Mills Rd|Postville|IA|52162|(563) 864-3624
+o70781878168280|St Elizabeth Ann Seton Catholic Church|43.8120|-91.2494|catholic|515 Main St|La Crosse|WI|54601|(608) 526-4424
+o71565851149074|Temple Baptist Church|43.8588|-91.2375|baptist|1326 N Salem Rd|La Crosse|WI|54603|(608) 781-2878|http://www.tbclacrosse.com/
+o72281957545344|Church of the Holy Comforter|43.6941|-91.2771|||Brownsville|MN|55919
+o7835250758482|Faith Lutheran Church|43.0514|-91.4115|lutheran|19999 Pleasant Ridge Rd|Monona|IA|52159|(563) 539-8888
+o78381988049171|First Presbyterian Church Of La Crosse|43.8093|-91.2384|presbyterian|233 West Ave S|La Crosse|WI|54601|(608) 784-4248|https://firstpreslax.org/
+o79351041806643|Immaculate Conception Wexford|43.3262|-91.1610|catholic|1814 Great River Rd|Lansing|IA|52151|(563) 538-4171|http://www.icwexford.org/
+o80135042550619|Portland Prairie Methodist Episcopal Church|43.5258|-91.4911|methodist||Caledonia|MN
+o81636196500028|river of life|43.8685|-91.2068||1214 County Road PH|Onalaska|WI|54650|(608) 782-2780|http://www.goriver.org
+o81637062048070|Good Shepherd Lutheran Church|43.7733|-91.2167|lutheran|4141 Mormon Coulee Rd|La Crosse|WI|54601|(608) 788-0450|http://gslacrosse.org/
+o82046339323776|Holy Trinity Episcopal Church|43.0493|-91.1435|episcopal|220 S Michigan St|Prairie du Chien|WI|53821|(608) 326-6085|http://www.episcopalchurch.org/parish/holy-trinity-episcopal-church-prairie-du-chien-wi
+o83968451268831|Immanuel Lutheran Church|43.6340|-91.4934|lutheran|419 E Grove St|Caledonia|MN|55921|(507) 725-3123|http://www.immanuelcaledonia.org/
+o84652065264913|St Patrick Parish|43.6951|-91.2793||604 Adams St|Brownsville|MN|55919|(507) 482-6818|https://stpatrickschurchbrownsvillemn.org/
+o86539549272631|Cornerstone Foursquare Church|43.0140|-91.0831|pentecostal|38398 US Highway 18|Prairie du Chien|WI|53821|(608) 326-4875|http://www.thatchurchonthehill.com/
+o8770527535533|Cedar Valley Lutheran Church|43.9474|-91.5697|lutheran|27076 Cedar Church Rd|Winona|MN|55987|(507) 454-5561|http://www.cedarvalleylutheran.com/
+o88097511048706|Church of Christ Fellowship Center|43.8135|-91.2270|churchofchrist|1918 Campbell Rd|La Crosse|WI|54601|(608) 793-1803|http://www.church-of-christ.org
+o89717551063048|Bible Baptist Church|43.0652|-91.1352|baptist|1110 N Marquette Rd|Prairie du Chien|WI|53821|(608) 326-8559|https://www.biblebaptistpdc.com/
+o90101666587580|Orleans Lutheran Church|43.3667|-91.9888|lutheran|2969 Co Rd W14|Cresco|IA|52136|(563) 737-2705
+o91110518329070|Riverside United Methodist Church|43.9134|-91.3603|methodist|660 Main St|Dakota|MN|55925|(507) 895-2373
+o93083984296706|Mater Redemptoris House of Formation|43.7697|-91.2211||3730 East Ave S|La Crosse|WI|54601|(608) 788-4530|http://materredemptoris.blogspot.com
+w1089986449|Saint Bridgets Catholic Church|43.3852|-91.8994|catholic|3094 253rd Ave|Burr Oak|IA|52165|(563) 382-3293
+w1090879362|Peace Lutheran Church|43.2970|-91.9921|lutheran|745 County St|Ridgeway|IA|52165|(563) 737-2340|http://plcmccook.org/
 w1118687331|The Chapel at First Free|43.9121|-91.2454|other|1960 State Highway 35|Onalaska|WI|54650
 w1125233844|First evangelical Lutheran Church|43.8295|-91.3072|lutheran|414 Main Street|La Crescent|MN|55947|(507) 895-4775|http://www.keepchristfirst.com/default.asp?sec_id=180013327
 w1139070586|Onalaska Church of Christ|43.8884|-91.2163|churchofchrist|1415 Well Street|Onalaska|WI|54650|(608) 783-4794|https://www.go2occ.org/|Su 10:00
-w1147749073|Faith Lutheran Church|43.6161|-91.6605|lutheran||Black Hammer|MN
+w1147749073|Faith Lutheran Church|43.6161|-91.6605|lutheran|16013 Houston County Rd 4|Black Hammer|MN|55974|(507) 498-5154|https://blackhammersecreta.wixsite.com/faithlutheran
 w1154385254|St. Mark's Church|43.8849|-91.2262|lutheran|112 9th Avenue North|Onalaska|WI|54650|(608) 457-2131
-w1252638314|Scheie Church|43.5877|-91.7899||43117 160th Street|Mabel|MN|55954
+w1252638314|Scheie Church|43.5877|-91.7899||43117 160th Street|Mabel|MN|55954|(507) 493-5680|https://www.joinmychurch.com/churches/Scheie-Lutheran-Church-Mabel-Minnesota-United-States/143499
 w1263829521|Scotland Church|43.6123|-91.9953|||Harmony|MN
 w1275384394|St. Joseph Ridge Parish|43.7869|-91.0361|catholic|W2601 State Highway 33|la Crosse|WI|54601|(608) 788-1646|https://www.saintjosephridgeparish.com/
 w1392501171|Decorah Covenant Church|43.3035|-91.7861||115 Washington Street|Decorah|IA|52101|(563) 382-1342|https://www.decorahcovenant.org/
-w1450749562|Saint Elias Orthodox Church|43.8352|-91.2493|orthodox|716 Copeland Avenue|La Crosse|WI|||https://www.stelias-lacrosse.org/
+w1450749562|Saint Elias Orthodox Church|43.8352|-91.2493|orthodox|716 Copeland Avenue|La Crosse|WI|54603|(608) 782-8641|https://www.stelias-lacrosse.org/
 w160289912|Horizon La Crosse Christian Fellowship|43.8336|-91.2468|||La Crosse|WI
 w173528375|Center for Faith and Life|43.3129|-91.8053|lutheran||Decorah|IA
 w217558439|Cathedral of Saint Joseph the Workman Catholic Church|43.8112|-91.2487|catholic|530 Main Street|La Crosse|WI|54601|(608) 782-0322|https://cathedralsjworkman.org/
-w219728060|HIghland Prairie Church|43.7198|-91.7860|methodist||Peterson|MN
-w243356818|Diocese of La Crosse|43.7703|-91.2219|||La Crosse|WI|||http://dioceseoflacrosse.com
-w258834753|Christ Is Lord Free Lutheran Church|43.8725|-91.2032|lutheran|1269 County Road PH|Onalaska|WI|54650||https://www.christislordchurch.org/|Su 09:00,11:00
+w219728060|HIghland Prairie Church|43.7198|-91.7860|methodist|43267 Bowl Dr|Peterson|MN|55962|(507) 864-2731|http://www.highlandprairielutheranchurch.org
+w243356818|Diocese of La Crosse|43.7703|-91.2219|catholic|3710 East Ave S|La Crosse|WI|54601|(608) 788-7700|http://dioceseoflacrosse.com
+w258834753|Christ Is Lord Free Lutheran Church|43.8725|-91.2032|lutheran|1269 County Road PH|Onalaska|WI|54650|(608) 781-5821|https://www.christislordchurch.org/|Su 09:00,11:00
 w264407568|St. Patrick's Catholic Church|43.8847|-91.2229|catholic|1031 Main Street|Onalaska|WI|54650|(608) 783-5535|https://www.stpatsonalaska.com/
 w264407716|St. Paul's Lutheran Church|43.8846|-91.2195|lutheran|1201 Main Street|Onalaska|WI|54650|(608) 783-2552|https://www.stpaulsonalaska.org/
-w267568314|San Damiano Chapel|43.8033|-91.2427|catholic||La Crosse|WI
+w267568314|San Damiano Chapel|43.8033|-91.2427|catholic|900 Viterbo Dr|La Crosse|WI|54601|(608) 796-3000|http://www.viterbo.edu/campus-ministry/mass-and-chapel-schedule-san-damiano-chapel
 w267570278|Mary of the Angels Chapel|43.8041|-91.2441|catholic||La Crosse|WI
-w414023630|St. Leo the Great Catholic Church|43.9044|-91.0836|catholic||West Salem|WI
-w414024895|Evangelical Lutheran Church of West Salem|43.9013|-91.0872|lutheran|500 Park Street|West Salem|WI|54669||https://www.christlutheranwestsalem.com
-w414528309|St. Elizabeth Ann Seton Catholic Church|43.9695|-91.2614|catholic||Holmen|WI
-w414733021|Holmen Lutheran Church|43.9672|-91.2582|lutheran|228 Morris Street|Holmen|WI|54636
+w414023630|St. Leo the Great Catholic Church|43.9044|-91.0836|catholic|210 W Hamlin St|West Salem|WI|54669|(608) 786-0610|http://westsalembangorcatholic.org/
+w414024895|Evangelical Lutheran Church of West Salem|43.9013|-91.0872|lutheran|500 Park Street|West Salem|WI|54669|(608) 467-5817|https://www.christlutheranwestsalem.com
+w414528309|St. Elizabeth Ann Seton Catholic Church|43.9695|-91.2614|catholic|515 N Main St|Holmen|WI|54636|(608) 526-4424|http://www.seasholmen.org/
+w414733021|Holmen Lutheran Church|43.9672|-91.2582|lutheran|228 Morris Street|Holmen|WI|54636|(608) 526-3621|https://www.holmenluth.org/
 w414734090|Holmen Baptist Church|43.9707|-91.2886|baptist|W7656 McHugh Court West|Holman|WI|54636|(608) 526-3085|https://holmenbaptist.com/
-w433278633|St. Josephs|43.8109|-91.7535|catholic||Rushford|MN
-w433278634|Rushford Lutheran Church|43.8101|-91.7538|lutheran||Rushford|MN
+w433278633|St. Josephs|43.8109|-91.7535|catholic|111 N Mill St|Rushford|MN|55971|(507) 864-2257|http://home.catholicweb.com/stspetermaryjoseph/index.cfm
+w433278634|Rushford Lutheran Church|43.8101|-91.7538|lutheran|101 S Mill St|Rushford|MN|55971|(507) 864-7152|https://www.rushfordlutheranchurch.org/
 w439623552|Shrine of Our Lady of Guadalupe Church|43.7510|-91.1808|catholic||Shelby|WI
-w441126028|St. Peter's Lutheran Church|43.6525|-91.1004|lutheran||Chaseburg|WI
-w443096519|Saint James the Less Catholic Church|43.8394|-91.2464|catholic|1032 Caledonia Street|La Crosse|WI|54603||https://www.saintjameslax.com/
-w468754023|Journey Lutheran Church|43.9371|-91.2416|lutheran|2703 Sand Lake Road|Onalaska|WI|54650|(608) 783-1892
+w441126028|St. Peter's Lutheran Church|43.6525|-91.1004|lutheran|131 S Main St|Chaseburg|WI|54621|(608) 483-2503|http://www.Instagram.com/WELSStPeters
+w443096519|Saint James the Less Catholic Church|43.8394|-91.2464|catholic|1032 Caledonia Street|La Crosse|WI|54603|(608) 782-0011|https://www.saintjameslax.com/
+w468754023|Journey Lutheran Church|43.9371|-91.2416|lutheran|2703 Sand Lake Road|Onalaska|WI|54650|(608) 783-1892|http://www.journeylutheran.org/
 w478303036|St. John's Lutheran Church|43.9046|-91.4357|lutheran||Nodine|MN
-w496837272|St. Charles Borromeo Catholic Church|43.5733|-91.2253|catholic|705 Walnut Street|Genoa|WI|54632
-w499747006|St. Luke|43.0661|-91.9303|catholic|215 East Main Street|St. Lucas|IA|52166
-w528572098|St. John's Lutheran Church|43.9865|-91.8670|lutheran||Lewiston|MN
-w547275685|Saint Luke Lutheran Church|43.9802|-91.4950|lutheran||Pickwick|MN
-w576096339|Hmong Faith Alliance Church|43.8155|-91.2243|other|2122 Campbell Road|Lacrosse|WI|54601
-w592739263|Connect Church|43.8751|-91.1757|nondenom|3340 South Kinney Coulee Road|Onalaska|WI|54650
-w617648684|First Church of Christ|43.8085|-91.2463|churchofchrist||La Crosse|WI
-w618282959|Wesley United Methodist Church|43.8103|-91.2457|methodist||La Crosse|WI
-w618282969|Christ Episcopal Church|43.8120|-91.2445|episcopal||La Crosse|WI
+w496837272|St. Charles Borromeo Catholic Church|43.5733|-91.2253|catholic|705 Walnut Street|Genoa|WI|54632|(608) 689-2642
+w499747006|St. Luke|43.0661|-91.9303|catholic|215 East Main Street|St. Lucas|IA|52166|(563) 778-2400|http://christourhopecluster.com
+w528572098|St. John's Lutheran Church|43.9865|-91.8670|lutheran|180 Williams St|Lewiston|MN|55952|(507) 523-2280|http://www.lewistonlutherans.org
+w547275685|Saint Luke Lutheran Church|43.9802|-91.4950|lutheran|24799 Trout St|Pickwick|MN|55987|(507) 454-1380|http://www.stlukespickwick.org
+w576096339|Hmong Faith Alliance Church|43.8155|-91.2243|other|2122 Campbell Road|Lacrosse|WI|54601|(608) 784-8711|http://cmalliance.org/
+w592739263|Connect Church|43.8751|-91.1757|nondenom|3340 South Kinney Coulee Road|Onalaska|WI|54650|(608) 781-3910|http://www.connectchurchonalaska.com/
+w617648684|First Church of Christ|43.8085|-91.2463|churchofchrist|724 Cass St|La Crosse|WI|54601|(608) 784-4667|http://www.church-of-christ.org
+w618282959|Wesley United Methodist Church|43.8103|-91.2457|methodist|721 King St|La Crosse|WI|54601|(608) 782-3018|http://wesleyumc-lacrosse.org
+w618282969|Christ Episcopal Church|43.8120|-91.2445|episcopal|111 9th St N|La Crosse|WI|54601|(608) 784-0697|http://www.ceclax.org/
 w619174732|Legacy Church|43.8683|-91.2070|pentecostal|1214 County Road PH|Onalaska|WI|54650||https://www.mylegacy.church/
-w619176095|Coulee Rock Community Church|43.8640|-91.2064|nondenom|3059 Medco Court|La Crosse|WI|54601
+w619176095|Coulee Rock Community Church|43.8640|-91.2064|nondenom|3059 Medco Court|La Crosse|WI|54601|(608) 291-6262|http://www.couleerock.com/
 w620626625|First Lutheran Church|43.8829|-91.2313|lutheran|410 Main Street|Onalaska|WI|54650|(608) 783-2236|https://www.firstlutheranonalaska.org/|We 18:15, Su 08:00,10:30
-w631945622|Mary, Mother of the Church Catholic Parish|43.7902|-91.2262|catholic||La Crosse|WI
-w635698162|Bethany Evangelical Free Church|43.8587|-91.1993|||Medary|WI
-w654814485|Blessed Sacrament Catholic Church|43.8112|-91.2196|catholic||La Crosse|WI
-w676573504|North Presbyterian Church|43.8593|-91.2380|presbyterian||Onalaska|WI|||https://npclax.org/
-w688446244|Saint Josephs Catholic Church|43.4944|-91.2860|catholic||New Albin|IA
-w688446605|Grace United Methodist Church|43.4947|-91.2875|methodist||New Albin|IA
-w688620671|Saint Patrick Catholic Church|43.2682|-91.4793|catholic||Waukon|IA
-w688620867|First Presbyterian Church|43.2690|-91.4790|presbyterian||Waukon|IA
-w688620870|Saint Johns Lutheran Church|43.2688|-91.4818|lutheran||Waukon|IA
-w688621721|Zion United Church of Christ|43.2707|-91.4728|ucc||Waukon|IA
+w631945622|Mary, Mother of the Church Catholic Parish|43.7902|-91.2262|catholic|2006 Weston St|La Crosse|WI|54601|(608) 788-5483|https://www.mmoclacrosse.org/
+w635698162|Bethany Evangelical Free Church|43.8587|-91.1993||3936 Co Rd B|Medary|WI|54601|(608) 781-2466|http://www.bfreechurch.org
+w654814485|Blessed Sacrament Catholic Church|43.8112|-91.2196|catholic|130 Losey Blvd S|La Crosse|WI|54601|(608) 782-2953|http://www.bsplacrosse.org/
+w676573504|North Presbyterian Church|43.8593|-91.2380|presbyterian|1327 N Salem Rd|Onalaska|WI|54603|(608) 781-5690|https://npclax.org/
+w688446244|Saint Josephs Catholic Church|43.4944|-91.2860|catholic|154 3rd St NE|New Albin|IA|52160|(563) 538-4171|http://holyfamilyofthebluffs.org/holy-family-of-the-bluffs/
+w688446605|Grace United Methodist Church|43.4947|-91.2875|methodist|138 2nd St SE|New Albin|IA|52160|(563) 544-4972|http://www.mygracefamily.org
+w688620671|Saint Patrick Catholic Church|43.2682|-91.4793|catholic|109 2nd St SW|Waukon|IA|52172|(563) 568-3671|http://www.stpatrickwaukon.weconnect.com
+w688620867|First Presbyterian Church|43.2690|-91.4790|presbyterian||Waukon|IA|52172|(563) 568-2981|http://www.firstpreswaukon.com/
+w688620870|Saint Johns Lutheran Church|43.2688|-91.4818|lutheran|8 5th St SW|Waukon|IA|52172|(563) 568-3623|http://www.stjohnswaukon.net
+w688621721|Zion United Church of Christ|43.2707|-91.4728|ucc|113 1st St NE|Waukon|IA|52172|(563) 568-3598|http://www.ucc.org
 w690706698|St. Ann-St. Joseph Catholic Church|43.2026|-91.1493|catholic||Harpers Ferry|IA
-w691511907|United Methodist Church|43.3611|-91.2203|methodist|490 Center Street|Lansing|IA|52151
+w691511907|United Methodist Church|43.3611|-91.2203|methodist|490 Center Street|Lansing|IA|52151|(563) 538-4352|http://www.umc.org
 w691512878|Holy Family of the Bluffs|43.3621|-91.2233||648 Main Street|Lansing|IA|52151||https://www.holyfamilyofthebluffs.org/
-w693359737|Roncalli Catholic Newman Center|43.8127|-91.2297|catholic||La Crosse|WI
-w696157930|Saint Pauls Lutheran Church|43.0822|-91.5677|lutheran||Postville|IA
-w696158459|Saint Bridgets Catholic Church|43.0859|-91.5697|catholic||Postville|IA
+w693359737|Roncalli Catholic Newman Center|43.8127|-91.2297|catholic|1732 State St|La Crosse|WI|54601|(608) 860-6001|http://www.uwlax.edu/newman
+w696157930|Saint Pauls Lutheran Church|43.0822|-91.5677|lutheran|116 E Military Rd|Postville|IA|52162|(563) 864-7643|http://www.stpaulpostville.com/
+w696158459|Saint Bridgets Catholic Church|43.0859|-91.5697|catholic|135 W Williams St|Postville|IA|52162|(563) 539-4442|http://trinitycluster.weconnect.com
 w701398958|Rivers Harvest Church|43.8920|-91.2247|nondenom|1001 Quincy Street|Onalaska|WI|54650|(608) 781-8778|https://www.riversharvest.org/|We 18:00, Su 10:00
 w701400078|Shepherd of the Hills Lutheran Church|43.8947|-91.2189|lutheran|1215 Redwood Street|Onalaska|WI|54650|(608) 783-0330|https://www.sothonalaska.org/|Sa 18:00, Su 08:00,10:30
 w701401898|Onalaska United Methodist Church|43.8848|-91.2322|methodist|212 4th Avenue North|Onalaska|WI|54650|(608) 783-3380|https://onalaskaumc.org/|Su 08:30,11:00
-w701430196|First Free Church|43.9122|-91.2421|other|125 Mason Street|Onalaska|WI|54650
+w701430196|First Free Church|43.9122|-91.2421|other|125 Mason Street|Onalaska|WI|54650|(608) 782-6022|http://www.firstfree.org/
 w718432327|Mount Hope Church|43.4383|-91.4232|||Eitzen|IA
 w722510641|Saint Mary Catholic Church|43.4713|-91.5115|catholic||Eitzen|IA
-w738588481|Holy Trinity Catholic Church|43.7970|-91.2368|catholic||La Crosse|WI
-w817572531|Trinity United Church of Christ|43.7661|-91.1486|ucc||Shelby|WI
-w819251482|Prince of Peace Lutheran Church of West Salem|43.8980|-91.1187|lutheran||West Salem|WI
-w850146467|St Mary's Catholic Church|43.6316|-91.4937|catholic||Caledonia|MN
-w859417735|Trinity Luterhan Church|43.5613|-91.6343|lutheran||Spring Grove|MN
+w738588481|Holy Trinity Catholic Church|43.7970|-91.2368|catholic|1333 13th St S|La Crosse|WI|54601|(608) 782-2028|https://htparishlax.com/
+w817572531|Trinity United Church of Christ|43.7661|-91.1486|ucc|W4888 Harvest Ln|Shelby|WI|54601|(608) 452-4710
+w819251482|Prince of Peace Lutheran Church of West Salem|43.8980|-91.1187|lutheran|1901 Church Rd E|West Salem|WI|54669|(608) 786-3938|http://www.wspop.org/
+w850146467|St Mary's Catholic Church|43.6316|-91.4937|catholic|513 S Pine St|Caledonia|MN|55921|(507) 725-3804|https://www.churchofstmary.net
+w859417735|Trinity Luterhan Church|43.5613|-91.6343|lutheran|203 E Main St|Spring Grove|MN|55974|(507) 498-5291|http://www.trinitysg.org/
 w971830321|East Paint Creek Lutheran Church|43.2394|-91.2788|lutheran||Waterville|IA

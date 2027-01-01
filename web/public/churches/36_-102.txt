@@ -3,54 +3,89 @@ n13141335529|Hardesty Church|36.6164|-101.1946|||Hardesty|OK
 n13158778008|Voctory Center Church|36.7140|-101.4890|||Guymon|OK
 n356746797|Spurlock Chapel|36.1406|-101.8810|||Sunray|TX
 n356754430|Olso Church|36.4309|-101.5307|||Texhoma|TX
-n356827474|Fellowship Baptist Church|36.1861|-101.1985|baptist||Spearman|TX
-n356827476|First Baptist Church|36.1963|-101.1918|baptist||Spearman|TX
+n356827474|Fellowship Baptist Church|36.1861|-101.1985|baptist|1102 Archer St|Spearman|TX|79081|(806) 663-0293|http://www.fellowshipbaptistchurch.com
+n356827476|First Baptist Church|36.1963|-101.1918|baptist|123 S Bernice St|Spearman|TX|79081|(806) 659-5557|http://fbcspearman.org/
 n356827481|First Baptist Church Primera Mission Bautista|36.1914|-101.1860|baptist||Spearman|TX||||||es
 n356827485|Faith Lutheran Church|36.1862|-101.1916|lutheran||Spearman|TX
 n357463181|Methodist Church|36.9511|-101.0696|methodist||Tyrone|OK
+o103073925948983|Iglesia de Dios Manantial de Vida|36.6765|-101.4660||401 S Pracht Ave|Guymon|OK|73942|(580) 461-0788|http://www.mdvguymon.org/|||es
+o106437026525084|Oslo Lutheran Church|36.4308|-101.5310|lutheran|8605 Co Rd F|Gruver|TX|79040|(806) 339-7646
+o108109977452712|Centenary United Methodist Church|36.5950|-101.6333|methodist|199 N Main|Goodwell|OK|73939|(580) 349-3460|http://www.umc.org
+o109389796062370|Tyrone Baptist Church|36.9571|-101.0695|baptist|401 N Florence St|Tyrone|OK|73951|(580) 854-6543
+o109560294731145|Iglesia Pentecostal Unida UPCI Guymon|36.6824|-101.4820|pentecostal|416 Main St|Guymon|OK|73942||http://Iglesiapentecostalunidaupciguymon.wordpress.com/|||es
+o152630222647056|Oslo Lutheran Church|36.2411|-101.5317|lutheran|8605 Cr. Rd. F|Gruver|TX|79040|(806) 339-7646
+o165898391545466|Sunray Church of Christ|36.0182|-101.8234|churchofchrist|608 S Ave N|Sunray|TX|79086|(806) 948-4443|http://www.sunraycofc.org/
+o166349448623318|Iglesia nazareno ministerio cristiano pentecostes|36.6857|-101.4844|pentecostal|802 N Roosevelt St|Guymon|OK|73942|(580) 651-1465||||es
+o172971798854115|First United Methodist Church|36.0184|-101.8260|methodist|610 Ave L|Sunray|TX|79086|(806) 948-4387|http://www.umc.org
+o175755276788528|Church of Christ Waka, Tx|36.2811|-101.0457|churchofchrist|300 Rogers Ave|Waka|TX|79093|(806) 886-4208
+o181291959359457|Connection Church|36.6985|-101.4772|pentecostal|1901 N Lelia St|Guymon|OK|73942|(580) 338-5515|http://www.connection4square.com/
+o181370399375002|Texhoma United Methodist Church|36.5050|-101.7850|methodist||Texhoma|OK|73949|(580) 423-7231|https://www.youtube.com/channel/UCNrqNrGIe8KF8eXHpmuENag
+o195992744713674|Baptist Mission House|36.2634|-101.4037|baptist|304 E Broadway St|Gruver|TX|79040|(806) 733-5099
+o196146320988600|Iglesia Apostolica de la Fe en Cristo Jesus|36.1861|-101.1918|pentecostal|1101 S Bernice St|Spearman|TX|79081|(214) 809-2393|http://www.iafcj.org/|||es
+o213093206184297|The 3 And The 30|36.6766|-101.4855||US-54|Guymon|OK|73942|(806) 231-7275
+o216645716837065|Hillcrest Southern Baptist Church|36.9984|-101.8902|baptist|1102 Morton St|Elkhart|KS|67950|(620) 697-2289|http://www.elkharthillcrest.com/
+o225931601500323|Hooker Church of Christ|36.8643|-101.2112|churchofchrist|401 Madison Ave|Hooker|OK|73945|(580) 652-2220|http://hookerchurchofchrist.org/
+o229047074364677|First Baptist Church|36.0598|-101.4783|baptist|300 5th St|Morse|TX|79062|(806) 733-2757
+o231053508359332|United Methodist Church|36.2631|-101.4014|methodist|506 E Broadway St|Gruver|TX|79040|(806) 733-2651
+o240361610996139|First Christian Church|36.2625|-101.4064|disciples|510 King Ave|Gruver|TX|79040|(806) 733-2672|https://disciples.org/congregations/claiming-their-names
+o241531131151338|Spearman First Assembly of God Church|36.2025|-101.1919|pentecostal|401 N Bernice St|Spearman|TX|79081|(806) 659-2295
+o254881543377514|First Baptist Church|36.7020|-101.4766|baptist|2201 N Lelia St|Guymon|OK|73942|(580) 338-8595|http://fbcguymon.org/about-us/
+o257280547814089|Gospel of Grace Church|36.8633|-101.2112||102 Texas St|Hooker|OK|73945|(580) 652-2290
+o263333466147396|Cowboy Covenant Church|36.2703|-101.4275||115 N Cliff Ave|Gruver|TX|79040|(817) 559-2228
+o28349061371400|Sunray BC|36.0217|-101.8220|baptist|313 Ave O|Sunray|TX|79086|(806) 948-5602|http://sunraybc.com/
+o28602158409692|St Joan of Arc Catholic Rectory|36.9995|-101.9026|catholic|723 Baca Ave|Elkhart|KS|67950|(620) 697-4622
+o3913848755422|First Christian Church of Texhoma|36.5041|-101.7848|disciples|120 S 3rd St|Texhoma|OK|73949|(580) 423-7277|http://www.fcctexhoma.org/
+o59826738048722|First Baptist Church|36.8630|-101.2081|baptist|603 Panhandle St|Hooker|OK|73945|(580) 652-2119|http://www.fbchookerok.org
+o63828986767397|St Paul Lutheran Church|36.5087|-101.7831|lutheran|416 N 2nd St|Texhoma|OK|73949|(580) 423-7353|https://st-paul-lutheran-church-ok.hub.biz
+o67947623076808|First Baptist Church|36.2633|-101.4028|baptist|402 E Broadway St|Gruver|TX|79040|(806) 733-2411|http://www.fbcgruver.com/
+o73054616858609|Iglesia Cristiana Bethel|36.6762|-101.4812||301 S Main St|Guymon|OK|73942|(580) 338-6529||||es
+o73133998435943|Iglesia Bautista Nueva Jerusalén|36.0269|-101.9976|baptist|200 Lollis Dr|Dumas|TX|79029|(806) 220-8159||||es
+o75866717262406|Iglesia Evangélica Ministerio Cristiano Pentecostés|36.6834|-101.4760|pentecostal|507 N May St|Guymon|OK|73942|||||es
+o80606463250499|Christ Lutheran Church|36.9991|-101.9025|lutheran|813 Baca Ave|Elkhart|KS|67950|(620) 697-2284|http://elkhartlutheranchurch.blogspot.com
+o92452616516822|Sunray First Assembly of God|36.0164|-101.8230|pentecostal|805 Avenue N|Sunray|TX|79086|(806) 948-4290|http://www.ag.org/
 w1131031215|Bible Baptist Church|36.0226|-101.8214|baptist|200 Avenue P|Sunray|TX|79086|(806) 948-4345
 w1256172383|Our Lady of Guadalupe Catholic Church|36.0539|-101.9960|catholic|501 Center Drive|Cactus|TX|79013|(806) 966-5984|https://olgcactustx.com/
 w1350417724|Christ the King Catholic Church|36.0127|-101.8243|catholic|927 Main Street|Sunray|TX|79086|(806) 935-5002|https://christthekingsunraytx.com/
 w1415678921|Sacred Heart Catholic Church|36.1887|-101.1997|catholic|901 Roland Street|Spearman|TX|79081|(806) 659-2166|https://sacredheartspearman.com/
-w1490978219|Saint Stephen's Episcopal Church|36.6971|-101.4775|episcopal|1803 North Lelia Street|Guymon|OK|73642
+w1490978219|Saint Stephen's Episcopal Church|36.6971|-101.4775|episcopal|1803 North Lelia Street|Guymon|OK|73642|(580) 338-8747|http://www.ststephensepiscopal.com
 w320445623|Eva House of Prayer|36.7963|-101.9083|||Elkhart|OK
 w320464916|Church of God|36.7193|-101.8175|pentecostal||Texhoma|OK
-w334932326|Saint Peter the Apostle Catholic Church|36.6901|-101.4835|catholic||Guymon|OK||(580) 338-7212|https://www.panhandlecatholic.org/
-w334937827|Grace Southern Baptist Church|36.6875|-101.4825|baptist||Guymon|OK
-w334937830|First Christian Church|36.6863|-101.4832|disciples||Guymon|OK
+w334932326|Saint Peter the Apostle Catholic Church|36.6901|-101.4835|catholic|1220 N Quinn St|Guymon|OK|73942|(580) 338-7212|https://www.panhandlecatholic.org/
+w334937827|Grace Southern Baptist Church|36.6875|-101.4825|baptist|115 NW 10th St|Guymon|OK|73942|(580) 338-2159|https://www.sbc.net/
+w334937830|First Christian Church|36.6863|-101.4832|disciples|802 N Quinn St|Guymon|OK|73942|(580) 338-6603|https://tithe.ly/give
 w334938466|Living Word Fellowship Church|36.6860|-101.4845|||Guymon|OK
-w339643068|Church of Christ|36.6823|-101.4862|churchofchrist||Guymon|OK
-w339643070|Primera Iglesia Bautista Hispana|36.6844|-101.4848|baptist||Guymon|OK||||||es
-w339643072|First Presbyterian Church|36.6854|-101.4848|presbyterian||Guymon|OK
-w340209662|Victory Memorial United Methodist Church|36.6838|-101.4836|methodist||Guymon|OK
+w339643068|Church of Christ|36.6823|-101.4862|churchofchrist|404 N Academy St|Guymon|OK|73942|(580) 338-6110|http://church-of-christ.org
+w339643070|Primera Iglesia Bautista Hispana|36.6844|-101.4848|baptist|601 N Academy St|Guymon|OK|73942|(580) 338-2252|http://midfirst.com|||es
+w339643072|First Presbyterian Church|36.6854|-101.4848|presbyterian|310 NW 7th St|Guymon|OK|73942|(580) 338-6222|http://www.fpcguymon.com/
+w340209662|Victory Memorial United Methodist Church|36.6838|-101.4836|methodist|523 N Roosevelt St|Guymon|OK|73942|(580) 338-6501|http://victorymemorial.org/
 w340209665|First Mexican Baptist Church|36.6762|-101.4812|baptist||Guymon|OK
-w340210489|Guymon Foursquare Church (Lifeway Christian Center)|36.6847|-101.4825|pentecostal||Guymon|OK
+w340210489|Guymon Foursquare Church (Lifeway Christian Center)|36.6847|-101.4825|pentecostal|621 N Quinn St|Guymon|OK|73942|(580) 338-3904
 w346937345|Church of God First|36.6820|-101.4660|pentecostal||Guymon|OK
 w346938277|Baptist Misson Center Church|36.6831|-101.4750|baptist||Guymon|OK
 w346955481|First Pentecostal Holiness Church|36.6884|-101.4800|pentecostal||Guymon|OK
-w346955483|Tabernacle Baptist Bible Fellowship International Church|36.6856|-101.4802|baptist||Guymon|OK
-w346955486|Trinity Evangelical Missouri Synod Lutheran Church|36.6901|-101.4794|lutheran||Guymon|OK
+w346955483|Tabernacle Baptist Bible Fellowship International Church|36.6856|-101.4802|baptist|709 N Ellison St|Guymon|OK|73942|(580) 338-1718|http://tabernacle-baptist-church.us
+w346955486|Trinity Evangelical Missouri Synod Lutheran Church|36.6901|-101.4794|lutheran|1212 N Crumley St|Guymon|OK|73942|(580) 338-3820|https://www.trinitylutheranchurch.com
 w346955489|Panhandle Baptist Association|36.6894|-101.4793|baptist||Guymon|OK
-w346955490|New Life Christian Center|36.6860|-101.4820|||Guymon|OK
-w354897250|First Assembly of God Church|36.6898|-101.4729|pentecostal||Guymon|OK
-w354904530|Sunset Lane Baptist Church|36.6939|-101.4917|baptist||Guymon|OK
-w354922741|Free Will Baptist Church|36.6973|-101.4897|baptist||Guymon|OK
+w346955490|New Life Christian Center|36.6860|-101.4820||405 N Main St|Guymon|OK|73942|(580) 338-1308|http://newlifechristiancenter.church/
+w354897250|First Assembly of God Church|36.6898|-101.4729|pentecostal|804 NE 12th St|Guymon|OK|73942|(580) 338-3723|http://ag.org
+w354904530|Sunset Lane Baptist Church|36.6939|-101.4917|baptist|1515 N Sunset Ln|Guymon|OK|73942|(580) 338-6667|http://www.sunsetlanebaptistguymon.org/
+w354922741|Free Will Baptist Church|36.6973|-101.4897|baptist||Guymon|OK|73942|(580) 338-3161|http://nfwbc.sermon.net/
 w354924450|Calvary Baptist Church|36.6734|-101.4756|baptist||Guymon|OK
-w354926426|Guymon Seventh-day Adventist Church|36.6958|-101.4751|adventist||Guymon|OK
+w354926426|Guymon Seventh-day Adventist Church|36.6958|-101.4751|adventist|1710 N East St|Guymon|OK|73942|(405) 758-0840|http://www.adventist.org
 w354927008|Panhandle Bible Center|36.6977|-101.4771|||Guymon|OK
-w354927508|Guymon Church of the Nazarene|36.7031|-101.4929|nazarene||Guymon|OK
+w354927508|Guymon Church of the Nazarene|36.7031|-101.4929|nazarene|2214 N Sunset Ln|Guymon|OK|73942|(580) 338-3553|http://www.guymonnazarene.org/
 w357560029|Morning Star United Methodist Church|36.8723|-101.5752|methodist||Guymon|OK
 w357853789|Straight Christian Church|36.8764|-101.4515|||Hooker|OK
-w425442589|First Christian Church|36.8620|-101.2158|disciples||Hooker|OK
+w425442589|First Christian Church|36.8620|-101.2158|disciples|Johns St|Hooker|OK|73945|(580) 652-2629|https://disciples.org/congregations/claiming-their-names
 w425442623|Church of the Nazarene|36.8610|-101.2148|nazarene||Hooker|OK
 w426143151|Range Church|36.5297|-101.0975|||Hardesty|OK
 w426907963|Gideon Assembly Camp|36.6320|-101.0038|||Hardesty|OK
 w426915406|Bethel Church|36.5427|-101.0263|||Hardesty|OK
-w624035177|Sunray Baptist Church|36.0207|-101.8275|baptist||Sunray|TX
-w825865023|First Christian Church|36.1976|-101.1917|disciples||Spearman|TX
-w825904418|Church of Christ Spearman|36.1966|-101.1931|churchofchrist||Spearman|TX
-w825904419|First United Methodist Church Spearman|36.1936|-101.1932|methodist||Spearman|TX
+w624035177|Sunray Baptist Church|36.0207|-101.8275|baptist|313 W 4th St|Sunray|TX|79086|(806) 948-5602
+w825865023|First Christian Church|36.1976|-101.1917|disciples|29 S Bernice St|Spearman|TX|79081|(806) 659-2036|https://www.firstchristianchurch.org
+w825904418|Church of Christ Spearman|36.1966|-101.1931|churchofchrist|121 Haney St|Spearman|TX|79081|(806) 659-3244|http://sjcoc.com
+w825904419|First United Methodist Church Spearman|36.1936|-101.1932|methodist|407 Haney St|Spearman|TX|79081|(806) 659-5503|http://www.SpearmanCornerstone.com/
 w912961627|Goodwell Bible Chair Development Board|36.5913|-101.6363|baptist||Goodwell|OK
-w912961628|Baptist Student Center|36.5939|-101.6355|baptist||Goodwell|OK
+w912961628|Baptist Student Center|36.5939|-101.6355|baptist|203 College Ave|Goodwell|OK|73939|(580) 349-2755|http://www.tnbaptist.org
 w912961631|Methodist Student Center|36.5959|-101.6390|methodist||Goodwell|OK
 w940454671|Christ the Redeemer Catholic Church|36.2691|-101.4035|catholic|202 TX15|Gruver|TX|79040|(806) 659-2166|https://cristoredentorgruvertx.com/|||es

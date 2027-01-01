@@ -1,64 +1,185 @@
-n12594436528|Zion Lutheran Wayside Church|44.2493|-87.9502|lutheran||Morrison|WI
-n12998076763|Corpus Christi Catholic Parish|44.8299|-87.3959|catholic|811 West Juniper Street|Sturgeon Bay|WI|54235||https://ccparish.net/
-n2667706159|Lakeside Community Church|44.5874|-87.4497|baptist|E6295 County Road K|Algoma|WI|54201
+n12594436528|Zion Lutheran Wayside Church|44.2493|-87.9502|lutheran|8378 County Highway W|Morrison|WI|54126|(920) 864-2468|http://www.zionwayside.org
+n12998076763|Corpus Christi Catholic Parish|44.8299|-87.3959|catholic|811 West Juniper Street|Sturgeon Bay|WI|54235|(920) 743-4716|https://ccparish.net/
+n2667706159|Lakeside Community Church|44.5874|-87.4497|baptist|E6295 County Road K|Algoma|WI|54201|(920) 487-3906|http://www.Lakeside-Church.com/
 n3714552682|Shrine to St. Anthony|44.5324|-87.9050|||Green Bay|WI
 n5058292419|The National Shrine of Our Lady of Good Help|44.5903|-87.7736|catholic|4047 Chapel Drive|New Franken|WI|54229|(920) 866-2571|https://www.shrineofourladyofgoodhelp.com/
-n6146300638|Saint Anne's|44.1974|-87.7198|catholic||Francis Creek|WI
-n6451173431|Saint Phillips Roman Catholic Church|44.4991|-87.9830|catholic||Green Bay|WI
-w1089922846|Harvest Community Church|44.5444|-87.6943|nondenom||Luxemburg|WI
-w1091555450|Holy Trinity|44.5528|-87.6177|||Casco|WI
-w1214351122|Our Lady of Good Help Chapel|44.5907|-87.7736|catholic||Dyckesville|WI|||https://championshrine.org/
-w1214426315|St. Joseph Catholic Church|44.5887|-87.7986|catholic||Dyckesville|WI|||https://www.threecatholicchurches.com/
-w1214428594|St. Louis Catholic Church|44.6409|-87.7620|catholic||Dyckesville|WI
-w1324354829|St. Joseph's Catholic Church|44.2254|-87.8022|catholic|522 Tower Avenue|Kellnersville|WI|54215
+n6146300638|Saint Anne's|44.1974|-87.7198|catholic|202 S Packer Dr|Francis Creek|WI|54220|(920) 682-1454|https://www.hcsaparish.com/stanne
+n6451173431|Saint Phillips Roman Catholic Church|44.4991|-87.9830|catholic|312 Victoria St|Green Bay|WI|54302|(920) 468-7848|http://www.stphilipgb.org/
+o104056702338756|Sturgeon Bay Moravian Church|44.8326|-87.3714||323 S 5th Ave|Sturgeon Bay|WI|54235|(920) 743-6218|http://www.sbmoravian.org/
+o10416526276986|My Church|44.8917|-87.8838|pentecostal|648 Brazeau Ave|Oconto|WI|54153|(920) 737-8345|https://mychurchoconto.com/contact
+o104941071918269|Holy Nativity Church|44.9809|-87.1949||3434 Co Rd V|Jacksonport|WI|54209
+o10697227921160|Earnest of Inheritance Church|44.5059|-87.9864||1583 Main St|Green Bay|WI|54302|(920) 396-4771
+o110019727870909|Good Shepherd Lutheran Church|44.1637|-87.5841|lutheran|3234 Mishicot Rd|Two Rivers|WI|54241|(920) 793-1716|http://www.goodshepherdlcms.com/
+o113666026011831|Crossroads Community Church|44.0892|-87.6575|nondenom|935 S 8th St Ste 105|Manitowoc|WI|54220|(920) 663-2960|https://www.crossroadscc.church/
+o115373365108138|First Baptist Church|44.8419|-87.3773|baptist|610 N 5th Ave|Sturgeon Bay|WI|54235|(920) 743-5058|http://www.sturgeon-bay.com/
+o118375817184063|First Presbyterian Church|44.0973|-87.6580|presbyterian|502 N 8th St|Manitowoc|WI|54220|(920) 682-4688|http://mcmunited.com/
+o119086945105071|St. Peter Lutheran Church|44.4122|-87.6235|lutheran|N2441 St Peters Rd|Kewaunee|WI|54216|(920) 863-2090
+o119218577706346|Grace Congregational United Church of Christ|44.1598|-87.5567|ucc|2801 Garfield St|Two Rivers|WI|54241|(920) 553-1222|http://www.graceucc.org
+o120162355989547|City Tabernacle|44.1489|-87.5675||1701 E Park St|Two Rivers|WI|54241|(920) 860-2001|http://www.citytabernaclechurch.org/
+o127309120890|Jazzercise|44.2383|-87.6291||510 Woodlawn Dr|Mishicot|WI|54228|(920) 775-9305|http://jazzercise.com
+o129019637062861|St Paul's Evangelical Lutheran Church|44.6095|-87.4384|lutheran|406 4th St|Algoma|WI|54201|(920) 487-5712|http://stpaulsalgoma.org/
+o129904424652271|Bay View Lutheran Church|44.8294|-87.3908|lutheran|340 W Maple St|Sturgeon Bay|WI|54235|(920) 743-4705|http://www.bvlc.org
+o131286789726858|Melnik Presbyterian Church|44.2468|-87.7458|presbyterian|12320 Melnik Rd|Whitelaw|WI|54247|(920) 755-4201|https://www.pcusa.org
+o131913802709886|Zion United Methodist Church|44.2392|-87.6383|methodist|421 Jackson St|Mishicot|WI|54228|(920) 755-0264|https://www.umc.org/en/find-a-church/church/
+o135929844038060|Door Bible Baptist Church|44.7334|-87.6840|baptist|10659 County Rd N|Brussels|WI|54204|(920) 825-1380|http://www.doorbiblebaptist.com
+o136571785341141|Meadowbrook Church|44.5276|-87.7046||415 Robin Ln|Luxemburg|WI|54217|(920) 434-1800|http://www.mbclife.church/
+o139665569937310|Rockwood Lutheran Church, Manitowoc, WI. WELS|44.1679|-87.7057|lutheran|5850 County Road R|Two Rivers|WI|54241|(920) 682-9400
+o139849007205381|Crossroads Community Church|44.0713|-87.7447|nondenom|6751 Calumet Ave Suite 100|Manitowoc|WI|54220|(920) 663-2960|https://www.crossroadscc.church/
+o140001188409538|Crossroads Church|44.8562|-87.3472||3887 Old Highway Rd|Sturgeon Bay|WI|54235|(920) 818-1320|http://crossroadschurchsbay.com/
+o140904753787544|Holy Cross Catholic Church|44.2336|-87.6395|catholic|423 S Main St|Mishicot|WI|54228|(920) 755-2550|https://www.hcsaparish.com
+o142811448727111|Good News Bible Church|44.4701|-87.9838|nondenom|1996 Commercial Way|Green Bay|WI|54311|(920) 343-6234|http://www.GoodNewsBC.com/
+o147177373385496|First Presbyterian Church|44.8949|-87.8684|presbyterian|133 Jackson St|Oconto|WI|54153|(920) 835-3922|https://fpcoconto.org/
+o153349181133390|Pentecostal Lighthouse|44.8932|-87.8706|pentecostal|821 Superior Ave|Oconto|WI|54153|(920) 834-5510
+o156422675662339|Church of Christ Food Distribution Center|44.1089|-87.6690|churchofchrist|1109 N 17th St|Manitowoc|WI|54220|(920) 682-7481|http://manitowoc.churchofchrist.info/
+o162861703305124|Connection Church|44.1163|-87.7035||1455 N Rapids Rd|Manitowoc|WI|54220|(920) 684-8845|http://myconnection.church/
+o163171961713143|Youth Collective|44.8349|-87.3536||1715 Michigan St|Sturgeon Bay|WI|54235
+o165646297424769|Family Worship Center|44.8350|-87.3536||1715 Michigan St|Sturgeon Bay|WI|54235|(920) 320-9333|http://fwcdoorcounty.com/
+o166652955079647|Christ the King Holy Nativity Episcopal Church|44.8353|-87.3735|episcopal|512 Michigan St|Sturgeon Bay|WI|54235|(920) 743-3286
+o16922813179987|Lakeshore Church|44.1136|-87.6531||411 Reed Ave|Manitowoc|WI|54220|(920) 682-6311|https://www.lakeshoreumc.com/
+o171600485682574|Cornerstone Alliance Church|44.1568|-87.5687||2500 Washington St Unit 2RIVERS|Two Rivers|WI|54241|(920) 553-3307|https://cstonealliance.org
+o172158331132547|St Mary's Glenmore Stark|44.3726|-87.9484|catholic|5832 Big Apple Rd|De Pere|WI|54115|(920) 864-7641|https://denmarkareacatholic.com/st-mary-glenmore-stark
+o172375161120262|St John's Lutheran Church|44.5956|-87.5033|lutheran|E5221 Church Rd|Algoma|WI|54201|(920) 487-2335|http://www.stjohnsalgoma.org/
+o175630281272830|First Methodist Church|44.8372|-87.3752|methodist|510 Kentucky St|Sturgeon Bay|WI|54235
+o179814909850086|Calvary Chapel of Manitowoc|44.0850|-87.6610|nondenom|1208 S 10th St|Manitowoc|WI|54220|(920) 682-6163
+o186341385511261|Peace UCC, Manitowoc|44.1084|-87.6945|ucc|3613 Waldo Blvd|Manitowoc|WI|54220|(920) 682-6121|http://mcmunited.com/
+o186778555364457|Holynameofmarymaplewood|44.7299|-87.3977|catholic|7491 County Rd H|Sturgeon Bay|WI|54235|(920) 856-6440|http://holynameofmary.church/
+o18823854429071|Fairhaven Baptist Church|44.8743|-87.8921|baptist|5584 Fairhaven Ln|Oconto|WI|54153|(920) 834-3927|http://fairhavenbaptist.org
+o188517954791895|Morrison Zion Lutheran Church|44.2904|-87.9797|lutheran|7395 County Road W|Morrison|WI|54126|(920) 864-2348|http://www.mzluth.org
+o188531183786560|Wequiock Presbyterian Church|44.5898|-87.8686|presbyterian|4014 Wequiock Rd|Green Bay|WI|54311|(920) 866-9330|https://pcusa.org/congregations/9482
+o190338255044200|Jacksonport United Methodist Church|44.9721|-87.1915|methodist|6103-6159 N Cave Point Dr|Sturgeon Bay|WI|54235|(920) 743-3241|http://jacksonportmethodist.org/
+o192136893136701|St Agnes Episcopal Church|44.6057|-87.4378|episcopal|806 4th St|Algoma|WI|54201|(920) 487-2015|http://stagnesepiscopalchurch.org/
+o194734438074081|Abundant Life Church|44.1415|-87.5770||1969 Roosevelt Ave|Two Rivers|WI|54241|(920) 793-1576|http://abundant-life.church/
+o195461551673387|Sturgeon Bay Community Church|44.8426|-87.3642|nondenom|515 N 12th Ave|Sturgeon Bay|WI|54235|(920) 746-9587|http://www.sbcommunitychurch.com
+o195906428653576|New Life Christian Church|44.0845|-87.6646||1221 S 13th St|Manitowoc|WI|54220|(920) 686-2008|https://www.churchangel.com/directory/listing/manitowoc-seventh-day-adventist-church
+o197864318304710|SS Cyril and Methodius Faith Community Chapel|44.4439|-87.8240||3077 S County Rd T|Eaton|WI|54311|(920) 883-8469|http://www.sscmchapel.org/
+o198147191254775|Iglesia apostolica vida abundante|44.0845|-87.6647|pentecostal|1221 S 13th St|Manitowoc|WI|54220|(920) 860-6140||||es
+o199649159729381|Sturgeon Bay United Methodist Church|44.8354|-87.3694|methodist|836 Michigan St|Sturgeon Bay|WI|54235|(920) 743-3241|http://sturgeonbayumc.org/
+o204120133851890|West Kewaunee United Methodist Church|44.4399|-87.6335|methodist|N3207 Church Rd|Kewaunee|WI|54216|(920) 388-3028
+o207659280727608|Remnant Church|44.5320|-87.9161||2418 Leon Bond Dr|Green Bay|WI|54311|(833) 211-4340|http://www.RemnantGB.com/
+o209160663233036|St Thomas the Apostle Catholic Church|44.0013|-87.7931|catholic|8100 Brunner Rd|Newton|WI|53063|(920) 726-4228|http://www.stthomasnewton.org/
+o211213056800798|St Hedwigs|44.4292|-87.6022||Krok Rd|Kewaunee|WI|54216|(920) 388-3134
+o213075451409605|Community Congregational Church|44.4550|-87.5064|ucc|502 Center St|Kewaunee|WI|54216|(920) 388-2719|http://www.Kewauneeccc.org/
+o214869353407955|Celebration Church|44.5146|-87.9091||3475 Humboldt Rd|Green Bay|WI|54311|(920) 468-1122|http://www.celebrationchurch.tv/
+o216353776461812|Calvary Lutheran Church ELCA|44.1515|-87.5699|lutheran|1921 Adams St|Two Rivers|WI|54241|(920) 793-3917|http://www.calvarytworivers.org/
+o218300231969879|Renew Church|44.1637|-87.5615||1029 33rd St|Two Rivers|WI|54241|(920) 794-1674
+o218587191255628|St. Francis and St. Mary-Brussels|44.7488|-87.6218|catholic|9716 Cemetery Rd|Brussels|WI|54204|(920) 825-7555|http://brusselscatholicchurch.com/default.aspx
+o219606707024280|Hope United Church of Christ|44.8346|-87.3651|ucc|141 S 12th Ave|Sturgeon Bay|WI|54235|(920) 743-2701|http://www.hopechurchdc.org/
+o220144904003758|St. John Lutheran Church|44.3021|-87.7055|lutheran|16904 County Road Q|Mishicot|WI|54228|(920) 776-1308
+o22259622302755|St Joseph's Catholic Church|44.8369|-87.3744|catholic|110 N 5th Ave|Sturgeon Bay|WI|54235|(920) 743-2062
+o224972904324603|St John Evangelical Lutheran Church|44.2708|-87.8067|lutheran|14333 S Maribel Rd|Maribel|WI|54227|(920) 863-2851|http://stjohnmaribel.com/
+o227432695639140|Trinity Lutheran Church|44.0367|-87.8206|lutheran|11303 Wehausen Rd|Manitowoc|WI|54220|(920) 758-7500|http://www.trinityliberty.org/
+o229010184498871|Berean Fellowship|44.0929|-87.6663||1402 Clark St|Manitowoc|WI|54220|(920) 682-4716|http://bereanfellowship.net/
+o232725476651746|Trinity Alliance Church|44.1371|-87.6736||3121 Nagle Ave|Manitowoc|WI|54220|(920) 682-1522|https://www.youtube.com/@TrinityAllianceChurch-mg7ls
+o236337522891986|Good Ground Ministry|44.5059|-87.9865||1583 Main St|Green Bay|WI|54302|(920) 480-9196
+o238197452564783|St. John Evangelical Lutheran Church|44.9091|-87.2749|lutheran|4911 N Brauer Rd|Sturgeon Bay|WI|54235|(920) 743-5343|http://www.stjohnvalmy.com
+o24117911454708|Door Bible Baptist Church|44.7497|-87.5424|baptist|1607 S Stevenson Pier Rd|Sturgeon Bay|WI|54235|(920) 825-1380|http://doorbiblebaptist.com
+o241182017645772|Prince of Peace Catholic Community|44.4522|-87.9109|catholic|3425 Willow Rd|Green Bay|WI|54311|(920) 468-5718|https://www.popgb.org/
+o246403709609012|Freedom By The Word|44.8916|-87.8683||622 Madison St|Oconto|WI|54153|(920) 834-3081|https://www.freedombytheword.net
+o248480806817368|Maritime Baptist Church|44.0818|-87.7075|baptist|1415 S Rapids Rd|Manitowoc|WI|54220|(920) 769-5026
+o249142188814818|Salem Ebenezer Reformed Church|44.0087|-87.7406|reformed|6524 County Rd C|Newton|WI|54220|(920) 726-4940|https://www.sermonaudio.com/webcasts/salem/
+o250173767798891|First Lutheran|44.0981|-87.6573|lutheran|521 N 8th St|Manitowoc|WI|54220|(920) 682-7742|http://www.flcmanitowoc.org/
+o251193002709093|Grace Lutheran Church|44.1278|-87.7104|lutheran|2426 N Rapids Rd|Manitowoc|WI|54220|(920) 682-7377|http://gracelutheran-church.com/
+o252959755172019|New Beginnings Community Church-Manitowoc|44.0909|-87.6595|nondenom|901 Quay St|Manitowoc|WI|54220|(920) 946-8601|http://www.mynbcchurch.org
+o255219497537465|Iglesia Ministerio El Rey Jesus|44.5220|-87.9874||1526 N Irwin Ave|Green Bay|WI|54302|(920) 784-5024||||es
+o260337471365216|Iglesia Casa de Vida|44.5084|-87.9904||1464 Main St|Green Bay|WI|54302|(920) 200-2288||||es
+o260394538747998|St. Isidore the Farmer Catholic Church|44.3214|-87.6304|catholic|18424 Tisch Mills Rd|Denmark|WI|54208|(920) 776-1555|http://restisidorethefarmerparish.weebly.com
+o260569316195883|St James Church|44.3286|-87.7920||18228 County Road R|Denmark|WI|54208|(920) 863-2585|http://www.circle-of-faith.org/
+o260659954120181|Our Savior Evangelical Lutheran Church|44.1651|-87.5798|lutheran|2140 34th St|Two Rivers|WI|54241|(920) 793-1521|https://www.wels.org/
+o264578445470629|Tanum Forest Evangelical Lutheran Church|44.7265|-87.3777|lutheran|6102 Co Rd OO|Clay Banks|WI|54235|(920) 743-2009|https://www.tanumforest.org/
+o264782097473027|Elevation Church|44.4859|-87.9388||850 Kepler Dr|Green Bay|WI|54311|(920) 412-9902|http://elevationchurchwisconsin.com
+o268226014895514|Sturgeon Bay Seventh-Day Adventist Church|44.8606|-87.3788|adventist|6121 Gordon Rd|Sturgeon Bay|WI|54235|(920) 743-9511|https://sturgeonbaywi.adventistchurch.org/
+o268811324204217|Berean Baptist Church|44.1271|-87.6401|baptist|2101 Johnston Dr|Manitowoc|WI|54220|(920) 973-5553|http://lbcracine.org
+o271442035893593|Christ of the Bay Lutheran Church|44.5092|-87.9316|lutheran|450 Laverne Dr|Green Bay|WI|54311|(920) 468-4246|http://www.cotbchurch.com/
+o275701955283197|Centro Cristiano de Alabanza Manitowoc|44.0945|-87.6733|pentecostal|633 S 20th St|Manitowoc|WI|54220|(631) 960-5499|https://centrocristiano.com.co/
+o276841713378983|Faith Chapel|44.4866|-87.9430||800 High Meadow Ct|Green Bay|WI|54311|(920) 468-4480|http://www.faithchapelgb.org/
+o276988995292459|RoseThorn Community Church|44.0881|-87.6618|nondenom|1015 S 11th St|Manitowoc|WI|54220|(920) 485-9989|http://www.rosethornchurch.net/
+o281102212914597|Messiah Lutheran Church|44.4654|-87.9233|lutheran|3186 Eaton Rd|Green Bay|WI|54311|(920) 465-6013|http://www.messiahgb.org/
+o28739215927678|Iglesia Pentecostal Unida Latinoamericana|44.5128|-87.9659|pentecostal|2247 University Ave|Green Bay|WI|54302|(920) 461-1662|https://www.ipul.us|||es
+o31150887304435|Calvery Assembly Of God Church|44.5955|-87.4464|pentecostal|916 Feld St|Algoma|WI|54201|(920) 487-3186|http://www.ag.org
+o34040968027003|Friends Community Church|44.8290|-87.3889|nondenom|204 W Maple St|Sturgeon Bay|WI|54235|(920) 743-2714|http://Friendschurchdoorcounty.com/
+o34619421830168|Searcher for the Lost|44.0042|-87.9239||300 S 2nd Ave|Saint Nazianz|WI|54232|(920) 881-4009|http://www.hrmonline.org/mother-of-god
+o39032443684405|Hope Christian Fellowship|44.4417|-87.0895||15490 US Highway 20A|Wauseon|OH|43567|(419) 579-6838|http://hopechristianfellowshipchurch.com/
+o39174630748539|Saint Marks Episcopal Church|44.8883|-87.8643|episcopal||Oconto|WI|54153
+o39282136620378|St. Peter the Fisherman Catholic Parish|44.1633|-87.5816|catholic|3201 Mishicot Rd|Two Rivers|WI|54241|(920) 793-4531|http://www.spfcp.org/
+o39902221227473|Immanuel Lutheran Church|44.1071|-87.6596|lutheran|916 Pine St|Manitowoc|WI|54220|(920) 684-3404|http://www.ilutheran.org/
+o41223407787050|Redeemer Lutheran Church|44.1121|-87.6691|lutheran|1712 Menasha Ave|Manitowoc|WI|54220|(920) 684-3989|http://www.redeemermanty.com/
+o43098790886149|Saint Peter's Lutheran Church in Door County|44.6902|-87.4840|lutheran|316 W Main St|Forestville|WI|54213|(920) 856-6420|https://doorcounty.church/
+o47373813226737|Cornerstone Community Church|44.0939|-87.6821|nondenom|2711 Wollmer St|Manitowoc|WI|54220|(920) 682-1581|http://cornerstonemanitowoc.com/
+o49604878194774|St Peter & Paul Catholic Church|44.8934|-87.2865|catholic|4767 E Dunn Rd|Sturgeon Bay|WI|54235|(920) 743-4842|https://sspeterpaulsb.org/
+o50132767419635|Lakeshore Baptist Church|44.4554|-87.5272|baptist|925 Marquette Dr|Kewaunee|WI|54216|(920) 304-0614|http://lbckewaunee.org/
+o52028422626172|Salem Lutheran Church|44.8323|-87.4805|lutheran|3339 CR-MM|Sturgeon Bay|WI|54235|(920) 743-6683|http://salemlutheranchurch.net
+o52254163226007|Hope Community Church|44.1516|-87.6632|nondenom|4408 County Rd B|Manitowoc|WI|54220|(920) 686-1200|http://www.hccalive.com/
+o5505047161783|St Peter Lutheran Church|44.0685|-87.9925|lutheran|2501 Collins Rd|Chilton|WI|53014|(920) 772-4434|https://www.splwega.net
+o57353558724415|St. Peter & St. Hubert Parish|44.8301|-87.3977||E3085 County Road X|Sturgeon Bay|WI|54205|(920) 837-2852|http://www.stpeterandsthubert.com/
+o57445869610745|Faith Alive Fellowship|44.8204|-87.3867||55 W Walnut St|Sturgeon Bay|WI|54235|(920) 818-0880|http://faithalivefellowship.org/contact
+o60781131076897|Oconto Gospel Chapel|44.8882|-87.8722||251 Michigan Ave|Oconto|WI|54153|(920) 835-2330|http://ocontogospelchapel.com/
+o63259166912716|Iglesia Evangélica Palabra Viva|44.4957|-87.9908||1614 Cass St|Green Bay|WI|54302|(920) 492-1425||||es
+o63724935961158|New Hope Presbyterian Church|44.5027|-87.9624|presbyterian|2401 Deckner Ave|Green Bay|WI|54302|(920) 468-8565|https://newhopegreenbay.churchcenter.com/calendar
+o65915526699946|Mannafest Church|44.5123|-87.9843||1545 University Ave|Green Bay|WI|54302|(920) 435-5080|http://www.mannafestchurch.com/
+o67120967056485|St James Episcopal Church|44.0969|-87.6579|episcopal|434 N 8th St|Manitowoc|WI|54220|(920) 684-8256|http://www.mysjec.com/
+o69766325624792|Holy Name of Mary Catholic Church|44.7477|-87.4718|catholic|7491 County Road H|Sturgeon Bay|WI|54235|(920) 856-6440|http://holynameofmary.church/
+o75233601509598|Iglesia Cristiana Pentecostes Resplandor de Gloria Green Bay WI|44.4727|-87.9995|pentecostal|1541 Bellevue St|Green Bay|WI|54311|||||es
+o78722289947272|Country Bible Church|44.5556|-87.6597|nondenom|E2179 State Highway 54|Casco|WI|54205|(920) 837-2594|http://www.countrybiblechurch.com/
+o79813134203072|Saint Hubert's Catholic Church|44.6755|-87.6142|catholic|Co Rd X|Casco|WI|54205|(920) 837-2852|http://stpeterandsthubert.org
+o86853469635645|Rev Dr David O. Leistra|44.8354|-87.3695|||Sturgeon Bay|WI
+o89076076546611|Bay Evangelical Covenant Church|44.5293|-87.9367||2280 Nicolet Dr|Green Bay|WI|54311|(920) 468-1833|http://www.baycov.org/
+o96829712223287|Emanuel's Lutheran Church|44.7191|-87.5475|lutheran|8612 Co Rd D|Brussels|WI|54213|(520) 404-5757
+o96836875621119|White Star Church|44.7913|-87.6405||2481 County Rd N|Brussels|WI|54204||http://sites.google.com/view/white-star-church
+o98042149665104|Hainesville Church|44.8614|-87.4577||3944 CR-M|Sturgeon Bay|WI|54235|(920) 743-9806|http://www.hainesvillelc.com/
+w1089922846|Harvest Community Church|44.5444|-87.6943|nondenom|E1479 Rockledge Rd|Luxemburg|WI|54217|(920) 845-1463|http://www.harvestcclux.org/
+w1091555450|Holy Trinity|44.5528|-87.6177||510 Church Ave|Casco|WI|54205|(920) 837-7531|https://holytrinitycasco.com/contact-us
+w1214351122|Our Lady of Good Help Chapel|44.5907|-87.7736|catholic|4047 Chapel Dr|Dyckesville|WI|54229|(920) 866-2571|https://championshrine.org/
+w1214426315|St. Joseph Catholic Church|44.5887|-87.7986|catholic|5996 CR-K|Dyckesville|WI|54229|(920) 863-6113|https://www.threecatholicchurches.com/
+w1214428594|St. Louis Catholic Church|44.6409|-87.7620|catholic|N8726 County Line Rd|Dyckesville|WI|54217|(920) 866-2410|http://www.stlouisdyckesville.com/
+w1324354829|St. Joseph's Catholic Church|44.2254|-87.8022|catholic|522 Tower Avenue|Kellnersville|WI|54215|(920) 732-3770|http://circleoffaith.org
 w1414708492|Faith Lutheran Church|44.0633|-87.8883|lutheran|225 Roosevelt Street|Valders|WI|54245|(920) 775-4141|https://www.faithlutheranchurchvalders.org
 w1417971642|St. Michael's Church|44.1452|-87.8262|catholic|110 West Menasha Avenue|Whitelaw|WI|54247|(920) 732-3901|https://stmarystmichael.com
 w1419060015|Grace Lutheran Church|44.0641|-87.8821|lutheran|109 Lincoln Street|Valders|WI|54245
 w1421070879|St Mary's Catholic Church|44.0949|-87.8619|catholic|15 South County Road J|Cato|WI|54230|(920) 775-4365
 w1422922251|St. Paul Lutheran Church|44.0679|-87.6603|lutheran|2601 South 10th Street|Manitowoc|WI|54220|(920) 682-2228|https://stpaulmanitowoc.org
-w1423592183|Open Bible Baptist Church|44.0740|-87.6658|baptist|2021 South 14th Street|Manitowoc|WI|54220||https://openbbc.com
+w1423592183|Open Bible Baptist Church|44.0740|-87.6658|baptist|2021 South 14th Street|Manitowoc|WI|54220|(920) 682-8535|https://openbbc.com
 w1426509395|Iglesia Fuego y Esperanza|44.0972|-87.6996|pentecostal|4105 Broadway Street|Manitowoc|WI|54220|||||es
 w1427012432|St. Francis of Assisi|44.0870|-87.6750|catholic|2109 Marshall Street|Manitowoc|WI|54220|(920) 684-3718|https://www.sfamanitowoc.org
 w1428427561|Community Life Church|44.0944|-87.6732||633 South 20th Street|Manitowoc|WI|54220|(920) 682-1581|http://www.clcmanitowoc.com
-w1474801038|Grace Lutheran Church|44.5338|-87.5020|lutheran|5789 WI-42|Kewaunee|WI|54216|(920) 388-4688||Su 09:00|w
+w1474801038|Grace Lutheran Church|44.5338|-87.5020|lutheran|5789 WI-42|Kewaunee|WI|54216|(920) 388-4688|http://gracelutheranchurchelca6.placeweb.site|Su 09:00|w
 w1478692413|St. Mary Catholic Church|44.6118|-87.4331|catholic|214 Church Street|Algoma|WI|54201|(920) 487-5005|https://smsalgoma.com
 w1553957724|St. Peter's Lutheran Church|44.2408|-87.6403|lutheran|325 Randolph Street|Mishicot|WI|54228|(920) 755-4555|https://www.mishicot-stpeter.org
-w1556365074|Algoma United Methodist Church|44.6058|-87.4510|methodist|804 Parker Avenue|Algoma|WI|54201|(920) 487-2727
+w1556365074|Algoma United Methodist Church|44.6058|-87.4510|methodist|804 Parker Avenue|Algoma|WI|54201|(920) 487-2727|http://www.umc.org
 w1558140545|Immanuel Evangelical Lutheran Church|44.4528|-87.5098|lutheran|1012 Wisconsin Avenue|Kewaunee|WI|54216|(920) 388-2592|https://immanuellutherankewaunee.org
 w1559387155|St Gregory Nazianzens Church|44.0055|-87.9267|catholic|212 Church Street|Saint Nazianz|WI|54232|(920) 773-2511|http://www.stgregsparish.com/
-w230958475|Christ Community Lutheran Church|44.4691|-87.9466|lutheran||Bellevue|WI
+w230958475|Christ Community Lutheran Church|44.4691|-87.9466|lutheran|1742 Servant Way|Bellevue|WI|54311|(920) 469-5585|http://www.christcommunityelca.org/
 w313770233|Faith Church|44.0718|-87.6995||2201 South 42nd Street|Manitowoc|WI|54220|(920) 684-7208|https://www.faithchurchmanitowoc.org
-w371045313|St. John Lutheran Church|44.5532|-87.6989|lutheran|700 Heritage Road|Luxemburg|WI||(920) 845-5250
-w371045321|St. Mary's Catholic Church|44.5313|-87.7034|catholic|1412 Main Street|Luxemburg|WI|54217|(920) 845-2056
+w371045313|St. John Lutheran Church|44.5532|-87.6989|lutheran|700 Heritage Road|Luxemburg|WI|54217|(920) 845-5250|http://www.stjohnlux.com/
+w371045321|St. Mary's Catholic Church|44.5313|-87.7034|catholic|1412 Main Street|Luxemburg|WI|54217|(920) 845-2056|http://www.stmarysluxemburg.org
 w471988770|St. Joseph's Catholic Church|44.4437|-87.7274|catholic|E 860 State Highway 29|Luxemburg|WI|54217
-w471996584|Holy Rosary Church|44.4578|-87.5063|catholic|521 Juneau Street|Kewaunee|WI|54216
-w543826839|Peace United Methodist Church|44.4895|-87.9850|methodist||Green Bay|WI
+w471996584|Holy Rosary Church|44.4578|-87.5063|catholic|521 Juneau Street|Kewaunee|WI|54216|(920) 388-2285|http://gbdioc.org/
+w543826839|Peace United Methodist Church|44.4895|-87.9850|methodist|919 Schwartz St|Green Bay|WI|54302|(920) 468-5414|http://gbpeace.org/
 w544639795|Central Church Main Building|44.4899|-87.9811|||Green Bay|WI
-w544639796|Central Church Side Building|44.4896|-87.9807|||Green Bay|WI
-w562364131|St Peter & Paul Church Catholic Church|44.5128|-87.9906|catholic||Green Bay|WI
+w544639796|Central Church Side Building|44.4896|-87.9807||831 Schoen St|Green Bay|WI|54302|(920) 465-0455|http://www.centralchurchgb.com
+w562364131|St Peter & Paul Church Catholic Church|44.5128|-87.9906|catholic|701 N Baird St|Green Bay|WI|54302
 w583311330|Holy Cross Church|44.1599|-87.5565|||Two Rivers|WI
 w592837994|St John - St James Lutheran Church|44.1531|-87.9493|lutheran|219 Manitowoc Street|Reedsville|WI|54230|(920) 764-4568|https://stjohnstjames.360unite.com
-w667880156|Spring Lake Church|44.4504|-87.9723|||Bellevue|WI
+w667880156|Spring Lake Church|44.4504|-87.9723||2240 Klondike Rd|Bellevue|WI|54311|(920) 983-9090|http://www.springlakechurch.org/
 w667955173|Bayside Christian Fellowship|44.5146|-87.9091||3475 Humboldt Road|Green Bay|WI|54311
-w667979089|Saint Kilian Catholic Church|44.5351|-87.8306|catholic||New Franken|WI|||https://www.threecatholicchurches.com/
-w678313291|Victory Tabernacle Church of Christ|44.4639|-87.9790|churchofchrist||Bellevue|WI
-w689024344|Our Savior Lutheran Church|44.5018|-87.9789|lutheran||Green Bay|WI
-w689532040|St. Bernard Catholic Church|44.4937|-87.9726|catholic||Green Bay|WI
-w689560888|Atonement Lutheran Church|44.5018|-87.9687|lutheran||Green Bay|WI
+w667979089|Saint Kilian Catholic Church|44.5351|-87.8306|catholic|2508 St Kilian Rd|New Franken|WI|54229|(920) 863-6113|https://www.threecatholicchurches.com/
+w678313291|Victory Tabernacle Church of Christ|44.4639|-87.9790|churchofchrist|2088 Allouez Ave|Bellevue|WI|54311|(920) 469-7729|http://www.victoryworshipgb.com
+w689024344|Our Savior Lutheran Church|44.5018|-87.9789|lutheran|120 S Henry St|Green Bay|WI|54302|(920) 468-4065|http://www.oslc-gb.org/
+w689532040|St. Bernard Catholic Church|44.4937|-87.9726|catholic|2040 Hillside Ln|Green Bay|WI|54302|(920) 468-4811|http://www.stbernardgb.org
+w689560888|Atonement Lutheran Church|44.5018|-87.9687|lutheran|2132 Deckner Ave|Green Bay|WI|54302|(920) 468-0713|http://www.atonementlutheran.church/
 w692032213|St Matthew Orthodox Church|44.4902|-87.9658|orthodox|607 Ravenwood Drive|Green Bay|WI|54302|(920) 455-0744|https://www.smocgb.com/|Su 09:30
-w692036045|St. Thomas the Apostle Catholic Church|44.5009|-87.7844|catholic||New Franken|WI|||https://www.threecatholicchurches.com/
+w692036045|St. Thomas the Apostle Catholic Church|44.5009|-87.7844|catholic|5930 Humboldt Rd|New Franken|WI|54217|(920) 863-6113|https://www.threecatholicchurches.com/
 w692252037|Emanuel Lutheran Church|44.4434|-87.7911|lutheran||Green Bay|WI
-w692317644|Christ Lutheran Church|44.3457|-87.8177|lutheran|503 Grand Avenue|Denmark|WI|||https://www.christindenmark.com
+w692317644|Christ Lutheran Church|44.3457|-87.8177|lutheran|503 Grand Avenue|Denmark|WI|54208|(920) 863-2090|https://www.christindenmark.com
 w692317835|Zion United Methodist Church|44.3453|-87.8246|methodist|231 Chicago Street|Denmark|WI|54208|(920) 863-2727|https://www.umczion.org
-w692318033|Our Savior's Lutheran Church|44.3438|-87.8229|lutheran|435 Wisconsin Avenue|Denmark|WI|54208||https://www.oursaviorsdenmark.org
+w692318033|Our Savior's Lutheran Church|44.3438|-87.8229|lutheran|435 Wisconsin Avenue|Denmark|WI|54208|(920) 241-3931|https://www.oursaviorsdenmark.org
 w692320130|Holy Trinity Catholic Church|44.3327|-87.8871|catholic||Denmark|WI
 w692320722|All Saints Catholic Church|44.3484|-87.8351|catholic|145 Saint Claude Street|Denmark|WI|54208|(920) 863-5256|https://www.denmarkareacatholic.com
 w692321527|Immanuel Lutheran Church Shirley|44.3573|-87.9521|lutheran||Morrison|WI
-w692869962|Holy Cross Catholic Church|44.5532|-87.8911|catholic|3009 Bay Settlement Road|Green Bay|WI|54311|||We-Fr 08:00, Sa 16:00, Su 08:00, Su 10:00
-w696464987|Octonto Methodist Church|44.8894|-87.8576|methodist||Oconto|WI
-w696465738|Zion Lutheran|44.9007|-87.8692|lutheran|1700 Superior Avenue|Oconto|WI|54153
-w696470241|First Church of Christ, Scientist|44.8900|-87.8776|other|423 Chicago Street|Oconto|WI|54153
-w696470345|First American Lutheran Church|44.8920|-87.8711|lutheran|511 Madison Street|Oconto|WI|54153
-w701142934|St. Therese Parish|44.3996|-87.6848|catholic||Kewaunee|WI
-w860408097|Saint Joseph Church|44.8912|-87.8660|catholic|716 Madison Street|Oconto|WI|54153
+w692869962|Holy Cross Catholic Church|44.5532|-87.8911|catholic|3009 Bay Settlement Road|Green Bay|WI|54311|(920) 468-0595|http://www.holycrossgb.org/|We-Fr 08:00, Sa 16:00, Su 08:00, Su 10:00
+w696464987|Octonto Methodist Church|44.8894|-87.8576|methodist|641 Washington St|Oconto|WI|54153|(920) 834-2955|http://www.oumc-ofumc.org
+w696465738|Zion Lutheran|44.9007|-87.8692|lutheran|1700 Superior Avenue|Oconto|WI|54153|(920) 834-5037|http://www.zionoconto.org/
+w696470241|First Church of Christ, Scientist|44.8900|-87.8776|other|423 Chicago Street|Oconto|WI|54153|(920) 834-5304|http://pdfhost.focus.nps.gov/docs/NRHP/Text/74000111.pdf
+w696470345|First American Lutheran Church|44.8920|-87.8711|lutheran|511 Madison Street|Oconto|WI|54153|(920) 834-2460|http://www.firstamericanlutheran.org/
+w701142934|St. Therese Parish|44.3996|-87.6848|catholic|N2085 Co Rd AB|Kewaunee|WI|54208|(920) 863-8747|https://www.stthereseonline.com/
+w860408097|Saint Joseph Church|44.8912|-87.8660|catholic|716 Madison Street|Oconto|WI|54153|(920) 835-5900|https://holytrinityoconto.org/bulletins-1
 w874246557|St John's Lutheran Church|44.1489|-87.5676|lutheran|1707 East Park Street|Two Rivers|WI|54241

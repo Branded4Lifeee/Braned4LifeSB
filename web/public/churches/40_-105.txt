@@ -1,77 +1,224 @@
-n10604643166|Carr Community Church|40.8951|-104.8789|nondenom|9433 Gray Avenue|Carr|CO|80612|||Su 10:30
-n11519125953|Calvary Chapel Windsor|40.4782|-104.8967|nondenom|129 Walnut St.|Windsor|CO||(970) 576-1472|https://calvarywindsor.org/|Su 09:00-13:00; We 18:00-21:00
+n10604643166|Carr Community Church|40.8951|-104.8789|nondenom|9433 Gray Avenue|Carr|CO|80612|(970) 897-2748|http://www.carrcommunity.org/|Su 10:30
+n11519125953|Calvary Chapel Windsor|40.4782|-104.8967|nondenom|129 Walnut St.|Windsor|CO|80550|(970) 576-1472|https://calvarywindsor.org/|Su 09:00-13:00; We 18:00-21:00
 n11803583516|The Refuge Indoor Skatepark|40.4325|-104.6958||134 11th Avenue|Greeley|CO|80631
-n11803917263|New Hope Church|40.4657|-104.7099|||Greeley|CO
+n11803917263|New Hope Church|40.4657|-104.7099||1900 AA St|Greeley|CO|80631|(970) 352-8735|http://www.newhopegreeley.tv
 n12602223589|Iglesia El Shaddai|40.4244|-104.7108||2009 9th Street|Greeley|CO|80631|||||es
 n14101762272|Clearwater Church|40.5216|-104.9764|||Timnath|CO|||https://clearwaterchurch.com/
 n358907212|Zion Church|40.8858|-104.0201|||Grover|CO
 n358915769|Osgood Church|40.5244|-104.2697|||Greeley|CO
 n6331620494|Ragtown Church|40.5313|-104.7099|||Eaton|CO
-n6399653698|First United Methodist|40.0825|-104.8114|methodist||Fort Lupton|CO
-n6444231625|Crossroads Church of Fort Lupton|40.0808|-104.8051||1115 1st Street|Fort Lupton|CO|80621||https://crossroadsabc.com/fl/|Su 09:30,Su 11:00
+n6399653698|First United Methodist|40.0825|-104.8114|methodist|306 Park Ave|Fort Lupton|CO|80621|(303) 857-2257|http://www.fumc-fortlupton.org/
+n6444231625|Crossroads Church of Fort Lupton|40.0808|-104.8051||1115 1st Street|Fort Lupton|CO|80621|(303) 452-5332|https://crossroadsabc.com/fl/|Su 09:30,Su 11:00
 n7618794986|Foundations Church|40.4786|-104.9166|||Windsor|CO
-n9125223702|Trinity Spanish Assembly of God|40.4273|-104.7117|pentecostal||Greeley|CO|||https://www.trinityspanishassembly.com/
-n9125976397|Hope Baptist Church|40.4089|-104.9959|baptist|5688 McWhinney Boulevard|Loveland|CO|80538||https://www.hopebaptistcolorado.org|Su 09:00, 10:30, 18:00
+n9125223702|Trinity Spanish Assembly of God|40.4273|-104.7117|pentecostal|601 21st Ave|Greeley|CO|80631|(970) 939-5665|https://www.trinityspanishassembly.com/
+n9125976397|Hope Baptist Church|40.4089|-104.9959|baptist|5688 McWhinney Boulevard|Loveland|CO|80538|(970) 292-8866|https://www.hopebaptistcolorado.org|Su 09:00, 10:30, 18:00
 n9125976399|Citipointe Church|40.4127|-104.9968||5657 McWhinney Boulevard|Loveland|CO||(970) 775-2172|https://citipointechurch.com
-n9359469104|Faith United Church of Windsor|40.4790|-104.9135|||Windsor|CO
-r11191818|Outpost Calvary Chapel|40.0910|-104.8102|nondenom|1190 Denver Avenue|Fort Lupton|CO|80621
-w1002847905|Abundant Life Tabernacle|40.3862|-104.9919|||Loveland|CO|||https://www.altonline.org/
-w1004150979|Salt Church|40.4004|-104.7554||2376 47th Avenue|Greeley|CO|80634||https://www.saltchurchgreeley.org/
-w1051185121|Summitview Community Church|40.3781|-104.6906|nondenom|801 37th Street|Evans|CO
+n9359469104|Faith United Church of Windsor|40.4790|-104.9135||1020 Walnut St|Windsor|CO|80550|(970) 686-7307|http://www.ucc.org
+o102705529411618|Living Stone Church|40.6347|-104.7600||526 Cave Ave|Pierce|CO|80650|(970) 834-8165|https://give.tithe.ly/
+o105734784306200|Lutheran Episcopal Campus Ministry at University of Northern Colorado|40.4090|-104.6962|episcopal|1844 11th Ave|Greeley|CO|80631|(970) 573-6020|http://www.lecmgreeley.org/
+o106617492413231|Bethel Baptist Church|40.4004|-104.7069|baptist|2307 17th Ave|Greeley|CO|80631|(970) 352-7373|http://www.bethelgreeley.com/
+o106974708075765|Zeal City Church|40.4905|-104.9811||6402 S Co Rd 5|Fort Collins|CO|80528|(833) 269-9321|http://zealcity.church/
+o108471044888375|unity in christ|40.4289|-104.7042||1501 5th St|Greeley|CO|80631|(970) 373-6538
+o109282328777162|Windsor Baptist Church|40.4719|-104.8828|baptist|664 Academy Ct|Windsor|CO|80550|(970) 686-5000|http://www.wbcwindsor.com/
+o110092774525730|Gilcrest Baptist Church|40.2839|-104.7775|baptist|802 Birch St|Gilcrest|CO|80623|(970) 737-2207|https://gilcrestbaptistchurch.com/
+o110940520532843|Calvary Chapel of Greeley|40.3935|-104.7239|nondenom|2602 W 27th St|Greeley|CO|80634|(970) 330-1717|http://www.calvarychapelgreeley.org/
+o112634686514515|Evangelical Free Church|40.4723|-104.9156||700 Pine Dr|Windsor|CO|80550|(970) 686-5471|http://www.efcwindsor.org
+o117055932037562|Iglesia De Jesucristo Palabra Miel|40.4042|-104.6903||719 21st St|Greeley|CO|80631|(970) 373-7214||||es
+o117951729812032|1st Street Church|40.0809|-104.8051||1115 1st St|Fort Lupton|CO|80621|(720) 538-5857|https://1ststreetchurch.com
+o121432416364308|First United Methodist Church|40.4783|-104.9046|methodist|503 Walnut St|Windsor|CO|80550|(970) 686-2368|http://www.firstumcwindsor.com/
+o121488963967884|Briggsdale Baptist Church|40.6345|-104.3255|baptist|423 Main St|Briggsdale|CO|80611|(970) 656-3880|http://briggsdale.church/
+o121950684135623|First Baptist Church of Keenesburg|40.1111|-104.5210|baptist|100 Market St|Keenesburg|CO|80643|(720) 480-6428|http://fbca.church/
+o125330001431291|Faith Lutheran Church|40.5373|-104.7154|lutheran|36980 County Road 37|Eaton|CO|80615|(970) 454-2808|http://faitheaton.com
+o125822054860970|The Adventure SDA Church|40.4058|-104.7463|adventist|4100 W 20th St|Greeley|CO|80634|(970) 301-4550|http://www.theadventure.org/
+o126361282308767|Rejoice Lutheran Church|40.0090|-104.9903|lutheran|3413 Lowell Ln|Erie|CO|80516|(303) 828-3953|https://rejoicelutheran.church/
+o127228120943422|Mosaic Church|40.3808|-104.7164||3451 23rd Ave|Evans|CO|80620|(970) 339-0089|https://linktr.ee/greeleymosaic
+o128541505188504|Christ Community Church of Roggen, Colorado|40.1625|-104.3757|nondenom|11120 CR-73|Roggen|CO|80652|(303) 849-5561|http://roggenchurchcc.com/
+o131526117590468|Summit Baptist Church|40.2315|-104.0705|baptist|401 2nd Ave|Wiggins|CO|80654|(970) 483-7496|http://sbcwiggins.org/
+o133288383238870|Tri Town Baptist Church|40.1072|-104.9374|baptist|420 Johnson St|Frederick|CO|80530|(303) 833-2826|http://www.tritownbaptist.com/
+o13381098307885|Traverse Christian Church|40.4684|-104.8884||1010 Automation Dr|Windsor|CO|80550|(970) 460-4635|http://traversechristian.com/
+o135954853261505|Country Gospel Cowboy Church|40.3350|-104.9110||25 S Denver Ave|Johnstown|CO|80534|(970) 324-1981|http://countrygospelcowboychurch.com/
+o142626542893957|Timberline Windsor|40.4388|-104.8914||360 Crossroads Blvd|Windsor|CO|80550|(970) 686-8479|http://www.timberlinechurch.org/
+o146160991081748|LifeBridge Christian Church Student Building|40.0996|-104.9330||403 Maple St|Frederick|CO|80530
+o147827945863845|Wiggins Cowboy Church in Orchard|40.3339|-104.1178||1725 4th St|Orchard|CO|80649
+o150176343089067|VCF of Greeley|40.4217|-104.7790||6101 W 10th St|Greeley|CO|80634|(970) 351-8300|http://www.vcfofgreeley.org/
+o151066069081865|Grace Reformed Church|40.4156|-104.6949|reformed|1501 10th Ave|Greeley|CO|80631|(970) 336-9927|http://reformedgreeley.org/
+o151198901441587|Trinity Episcopal Church|40.4062|-104.7413|episcopal|3800 W 20th St|Greeley|CO|80634|(970) 330-1877|http://www.trinitygreeley.org/
+o151475362199510|St John Lutheran Church|40.2091|-104.8222|lutheran|314 Byers Ave|Platteville|CO|80651
+o152595959545165|Purpose Church|40.1454|-104.9243||9993 County Road 15|Firestone|CO|80504|(303) 651-1640|http://www.purpose.church/
+o153810911938958|One Hope Church|40.3976|-104.6927||2436 9th Ave|Greeley|CO|80631|(970) 352-7001|http://www.onehopegreeley.org/
+o153880846536625|Weldon Valley Presbyterian Church|40.3502|-104.0627|presbyterian|24159 1st St|Weldona|CO|80653|(720) 271-6733|http://www.weldonvalleypresbyterian.org/
+o154430309754044|Lasalle First Presbyterian Church|40.3506|-104.7053|presbyterian|51 Church Ct|La Salle|CO|80645|(970) 284-7810|http://www.lasallepresbyterian.org/
+o15507298282621|First Christian Church|40.4181|-104.7153|disciples|2230 13th St|Greeley|CO|80631|(970) 352-1292|http://www.fccgreeley.com/
+o156116219344119|Christ Community Church|40.4162|-104.7003|nondenom|1301 15th St|Greeley|CO|80631|(970) 353-1159|http://www.cccgreeley.org/
+o157688665383888|The Rock Church of Greeley|40.4218|-104.7249||1020 28th Ave|Greeley|CO|80634
+o159572830799628|Windsor Elm Haven Seventh-Day Adventist Church|40.4889|-104.9262|adventist|33660 Co Rd 15|Windsor|CO|80550||http://windsorsda.org/
+o160801902538523|Carbon Valley Church Of Christ|40.0973|-104.9318|churchofchrist|600 5th St|Frederick|CO|80530|(720) 438-5430|https://carbonvalley.church
+o162980475310079|Rinn United Methodist Church|40.1319|-104.9837|methodist|3783 Bella Rosa Pkwy|Frederick|CO|80504|(303) 776-1578|http://www.rinnumc.org/
+o165564260059965|Harvest Time Tabernacle|40.3850|-104.6961||3040 11th Ave|Evans|CO|80620|(970) 356-9251|http://harvesttime.net
+o166847027687466|Windsor community church|40.4718|-104.8876|nondenom|700 Automation Dr|Windsor|CO|80550|(970) 674-5018|http://www.windsorchurch.org
+o167284827766495|Church of St. Albert|40.4223|-104.6852|catholic|430 10th St|Greeley|CO|80631|(970) 356-0654|http://www.thelccusa.org
+o16875640137204|City Lights Church|40.4302|-104.7957||7251 W 4th St|Greeley|CO|80634|(970) 616-4892|https://citylights.church/
+o169080044498044|Faith Bible Baptist Church|40.4310|-104.7347|baptist|320 35th Ave|Greeley|CO|80634|(970) 353-7635|http://www.fbbc-greeley.com/
+o169261604864154|The Hope Centered Church|40.3359|-104.9108||420 Charlotte St|Johnstown|CO|80534|(970) 397-6580|https://thehopecenterjohnstown.churchfoyer.com
+o170545580809604|Ministerios Ebenezer Greeley Colorado|40.4230|-104.7294||3011 W 10th St #113|Greeley|CO|80634|(970) 691-0241|https://youtube.com/@ministeriosebenezergreeley3756
+o173348813012655|Mercy Church|40.4268|-104.6935||919 7th St|Greeley|CO|80631|(970) 673-0947|http://wearemercy.church/
+o173711162533952|Love Thy Neighbor Community Church|40.3305|-104.8249|nondenom|12257 CO-60|Milliken|CO|80543|(970) 534-8904|http://Lovethyneighborcc.church/
+o174346989377516|Cornerstone Community Church|40.4175|-104.6934|nondenom|1321 9th Ave|Greeley|CO|80631|(970) 352-3030|http://www.csgreeley.org/
+o177217326849225|Crossroads Church Of Greeley|40.4215|-104.6951||1091 10th Ave|Greeley|CO|80631|(970) 673-7033|https://www.crossroadsgreeley.com
+o180795862493782|Calvary Chapel Carbon Valley|40.0885|-104.9399|nondenom||Frederick|CO||(720) 201-3337|http://www.calvarycarbonvalley.church/
+o18104859536334|Iglesia Adventista Del Séptimo Dia|40.4067|-104.6689|adventist|675 E 20th St|Greeley|CO|80631|(970) 347-9402|http://greeleyhispanic22.adventistchurchconnect.org/|||es
+o181854388183462|First United Methodist Church|40.4061|-104.7413|methodist|3800 W 20th St|Greeley|CO|80634|(970) 353-5522|http://www.greeleymethodist.org/
+o184342364227494|Our Savior's Lutheran Church|40.4108|-104.7119|lutheran|1800 21st Ave|Greeley|CO|80631|(970) 352-4816|http://www.greeleylutheran.org/
+o185843958974228|Lasalle Community Church|40.3479|-104.6964|nondenom|102 S Walnut St|La Salle|CO|80645|(970) 284-7814|https://lasallecommunitychurch.com
+o186559562905156|Highland Hills Free Will Baptist Church|40.4042|-104.7747|baptist|2101 Fairway Ln|Greeley|CO|80634|(970) 330-3374|http://www.HighlandHillsChurch.org/
+o1908124463658|Windsor Church of Christ|40.4772|-104.8972|churchofchrist|102 Elm St #5242|Windsor|CO|80550|(970) 686-0131|http://windsorchurchofchrist.com/
+o190927957720565|Iglesia De Dios E C. Gilcrest Colorado|40.2794|-104.7823||302 Starbird Ave|Gilcrest|CO|80623|(720) 309-5911|https://linktr.ee/idec.colorado|||es
+o193316456589697|First United Methodist Church|40.2163|-104.8228|methodist|316 Elizabeth Ave|Platteville|CO|80651|(970) 614-8686|http://www.plattevilleumc.com/
+o194033857466512|Faith Tabernacle|40.3933|-104.7931||7001 W 28th St|Greeley|CO|80634|(970) 330-9780|https://centerpointflint.com
+o196317109088398|Northern Colorado Cowboy Church|40.4829|-104.7011||33131 US-85|Lucerne|CO|80646|(970) 214-4649|http://www.n3c.tv
+o197075180290556|Our Lady of the Valley Windsor Colorado|40.4660|-104.9090|catholic|1250 7th St|Windsor|CO|80550|(970) 686-5084|http://www.ourladyofthevalley.net/
+o197657053824219|First Congregational Church of Eaton/Ault|40.5277|-104.7157|ucc|325 2nd St|Eaton|CO|80615|(970) 454-2481|http://www.eatoncc.org
+o199266751415951|Hebrew House|40.4238|-104.7024||1410 9th St|Greeley|CO|80631|(970) 673-8741|http://WWW.HEBREWHOUSE.COM/
+o204544338563631|Fellowship Church|40.4003|-104.7555||2376 47th Ave|Greeley|CO|80634|(970) 339-4011|http://fellowshipgreeley.org
+o204831424139608|Greeley Baptist Church|40.4237|-104.7020|baptist|1400 9th St|Greeley|CO|80631|(970) 353-1778|http://www.greeleybaptist.com/
+o205661754479977|Redeemer Lutheran Church|40.4297|-104.7972|lutheran|7263 W 4th St|Greeley|CO|80634|(970) 673-8658|https://www.redeemerconnect.com
+o208618492034867|Calvary Ministries|40.4225|-104.7090||1002 19th Ave|Greeley|CO|80631|(970) 502-5482|https://www.calvaryministriesofgreeley.com/
+o210993311850280|St Alban's Episcopal Church|40.4783|-104.9058|episcopal|311 6th St|Windsor|CO|80550|(970) 686-9658|https://www.stalbanswindsor.com/
+o212254737722189|Fourway Baptist Church|40.1452|-104.6777|baptist|9966 County Road 41|Fort Lupton|CO|80621|(303) 536-4649|https://vimeo.com/fourwaybaptist
+o212745580647276|Journey Christian Church|40.3862|-104.7578||4754 31st St|Greeley|CO|80634|(970) 304-9567|http://www.journeychristian.org/
+o214422057571836|Saint Patrick|40.4246|-104.6946||803 10th Ave|Greeley|CO|80631|(970) 346-8812|https://youtube.com/saintpats
+o215407233360546|Real Church|40.3986|-104.6853||2400 5th Ave|Greeley|CO|80631|(970) 405-6405|http://www.realchurchgreeley.com/
+o217738462313474|The Anchor Church|40.4297|-104.7971||7263 W 4th St|Greeley|CO|80634|(970) 313-0867|http://Anchored.church/
+o217858629179795|First Baptist Church of Eaton|40.5273|-104.7142|baptist|228 2nd St|Eaton|CO|80615|(970) 454-2116|http://www.eatonbaptist.com/
+o218795379019692|Mosaic Church|40.4246|-104.6904||800 8th Ave|Greeley|CO|80631||http://www.mosaicwinelounge.com
+o219500830055533|Platteville Baptist Church|40.2073|-104.8223|baptist|311 Salisbury Ave|Platteville|CO|80651|(970) 785-2932|http://www.plattevillebaptist.org
+o22051486404744|Fuente de Vida|40.3308|-104.8567||98 S Harriett Ave|Milliken|CO|80543|(970) 405-0026
+o22328394095859|Fusion Ministries International & Fusion International Church|40.4172|-104.6916||815 14th St|Greeley|CO|80631|(970) 888-3206|http://fusiongreeley.org/
+o225043689274644|Victory Outreach Church Of Greeley|40.3938|-104.6949||2626 11th Ave Ste B|Greeley|CO|80631|(970) 351-6544|https://vogreeley.org
+o225954565694495|Abundant Life Church|40.2040|-104.9713||4380 State Highway 66|Mead|CO|80504|(970) 535-0311|https://www.alcbrownwood.org
+o227084360871675|High Plains Baptist Church|40.3304|-104.8553|baptist|1101 Broad St|Milliken|CO|80543|(970) 227-9465|http://www.highplains.org
+o228221284490869|Open Fields Church|40.4959|-104.7560||34059 County Road 33|Greeley|CO|80631|(970) 352-5640
+o230446830654096|First Church of the Nazarene|40.4150|-104.7196|nazarene|2515 W 16th St|Greeley|CO|80634|(970) 353-0944|http://www.nazarene.org/
+o237676142930983|23rd Avenue Church|40.3933|-104.7175||2332 W 27th St|Greeley|CO|80634|(970) 352-0163|http://23church.org/
+o239827980152908|Greeley Seventh-day Adventist Church|40.4224|-104.7111|adventist|1002 21st Ave|Greeley|CO|80631|(970) 353-1661|http://www.greeleysda.org/
+o239886527257298|River of Life Community Church|40.0871|-104.9365|nondenom|421 7th St|Dacono|CO|80514|(303) 854-8038|http://www.stirthewaters.com/
+o243171100313752|Templo Bethel|40.4519|-104.7220||2813 w 13th st|Greeley|CO|80634|(786) 519-6111|http://iglesiatemplobethel.org/|||es
+o251713672907262|Destiny Church|40.0770|-104.8159||307 S Fulton Ave|Fort Lupton|CO|80621|(303) 857-2397|http://YourDestinyChurch.org/
+o253176210318414|Zoe's Christ Community Church|40.4224|-104.6894|nondenom|710 10th St|Greeley|CO|80631|(970) 846-8316
+o255159572724929|Destination Ministries|40.0787|-104.8069||203 S Harrison Ave|Fort Lupton|CO|80621|(720) 585-6244
+o25546409178281|1ra Iglesia Apostolica, Greeley Colorado|40.4243|-104.7046|pentecostal|1523 9th St|Greeley|CO|80631|(970) 405-1826|http://www.greeleyiafcj.com|||es
+o26006372871726|Bethel Centro Christiano|40.0844|-104.8120||513 Park Ave|Fort Lupton|CO|80621|(303) 857-2099
+o260745748586690|Healing Way Ministry|40.4145|-104.6914||1535 8th Ave|Greeley|CO|80631|(970) 534-8662|http://www.healingwayministry.com
+o261426653033975|Mt Calvary Lutheran Church|40.0719|-104.8116|lutheran|650 S Park Ave|Fort Lupton|CO|80621|(303) 857-6827|http://www.mtcalvaryluth.org/
+o26453752442148|Calvary Severance|40.4951|-104.8672||1800 Avery Plaza St|Severance|CO|80550|(903) 714-5751|http://www.calvaryseverance.org/
+o266272043520709|Gateway Bible Fellowship|40.0870|-104.9723|nondenom|800 Bryan Court|Dacono|CO|80514|(303) 420-5810|http://GatewayBibleFellowship.org/
+o267565316048592|Church of God of Prophecy|40.4341|-104.7211|pentecostal|110 N 25th Ave Ct|Greeley|CO|80631|(970) 590-5991|http://www.cogop.org
+o267677521582712|New Life Community Church|40.4270|-104.7551|nondenom|630 47th Ave|Greeley|CO|80634|(970) 353-6181
+o269865312616782|Peace Community Church of the Brethren|40.4889|-104.9262|mennonite|33660 Weld County Rd 15|Windsor|CO|80550|(970) 686-2454
+o271890930791746|Connections Christian Church|40.3265|-104.9420||3349 Roosevelt Pkwy|Johnstown|CO|80534|(970) 644-6800|https://registrations.planningcenteronline.com/signups/2755870
+o27197090051215|Upper Room Ministries|40.4231|-104.7081||919 18th Ave|Greeley|CO|80631|(970) 330-6082|http://www.upperroomministriescog.org/
+o27197208710623|Kersey Community Church|40.3808|-104.5648|nondenom|26221 Co Rd 53|Kersey|CO|80644|(970) 353-3969|https://www.kerseycc.org/
+o274117757617533|First Lutheran Church|40.5856|-104.7359|lutheran|402 Graefe Ave|Ault|CO|80610|(970) 834-1500
+o275745631632471|Kiowa Creek Community Church|40.0732|-104.2316|nondenom|43741 Highway 52|Roggen|CO|80652|(970) 381-9913
+o275920742947612|Lighthouse Community Church|40.3482|-104.7088|nondenom|307 S 3rd St|La Salle|CO|80645|(970) 284-5544|http://www.LasalleLighthouse.com/
+o278273705371044|Casa de Oracion|40.4028|-104.7310||3251 W 22nd St|Greeley|CO|80634|(970) 302-3144|https://www.casadeoracioncolorado.com/
+o279317157175709|Iglesia Fraternidad De Fe|40.4138|-104.7297||3000 W 16th St|Greeley|CO|80634|(970) 815-6921|http://www.fraternidadgreeley.com/|||es
+o281061828009664|Rein Star Ranch Ministries|40.6343|-104.3289||200 Main St|Briggsdale|CO|80611|(970) 656-3459
+o2862115405080|First United Methodist Church|40.6362|-104.7568|methodist|429 3rd St|Pierce|CO|80650|(970) 834-1475|https://piercemethodist.org/
+o30077961131282|Windsor Vineyard Church|40.4773|-104.9249|nondenom|1450 Westwood Dr|Windsor|CO|80550|(970) 852-0701|http://www.windsorvineyard.church/
+o30453611503975|Lighthouse Mission|40.3639|-104.7464||4800 Hill-N-Park Dr|Greeley|CO|80634|(970) 506-9335|http://www.lighthousemission.com
+o36501122592354|Immanuel Lutheran Church|40.4087|-104.7022|lutheran|1865 14th Ave|Greeley|CO|80631|(970) 352-3003|http://immanuelgreeley.org/
+o39198652640253|Redemption Church of Greeley|40.4058|-104.7463||4100 W 20th St|Greeley|CO|80634|(970) 690-4921|http://Redemptiongreeley.org/
+o39802425731474|Two Rivers Fellowship Church|40.3978|-104.7151||2424 23rd Ave|Greeley|CO|80634|(970) 351-6622|https://tworiversfellowship.org
+o41776607859889|River Church|40.4099|-104.9978||1750 Foxtrail Dr b|Loveland|CO|80538|(970) 612-8292|https://www.riverchurch.org/
+o43289146027954|Cbamerica|40.1591|-104.9847|baptist|3686 Stagecoach Rd|Longmont|CO|80504|(303) 827-3583|https://cbamerica.org
+o48102763822124|Frontier Church - Carbon Valley|40.0875|-104.9328||Located within the New Horizons Church|Dacono|CO|80514|(720) 418-8400|http://www.frontierchurchcv.org/
+o50349862161652|Timnath Presbyterian Church|40.5307|-104.9822|presbyterian|4020 Main St|Timnath|CO|80547|(970) 493-8996|http://www.timnathpres.org/
+o51047902026187|Prospect Community Church|40.0730|-104.4260|nondenom|33374 CO-52|Keenesburg|CO|80643|(303) 732-3761|https://tinyurl.com/ProspectChurch
+o53486927920525|North Gate Community Church|40.5824|-104.7296|nondenom|244 E 1st St|Ault|CO|80610|(970) 396-7862
+o54584665205569|Celebration Congregation|40.4081|-104.7713||1833 56th Ave|Greeley|CO|80634|(970) 584-7543|http://celebrationcongregation.com/
+o54995588933971|Cornerstone Baptist Church|40.4661|-104.8928|baptist|1200 Cornerstone Dr|Windsor|CO|80550|(970) 686-7214|http://windsorcornerstone.org/Youth.shtml
+o57846169558178|Christ The Rock Community Church|40.5211|-104.9762|nondenom|4750 Signal Tree Dr|Timnath|CO|80547|(970) 550-2900|https://www.christcenter.cc
+o65053551949127|West Greeley Baptist Church|40.4029|-104.7308|baptist|3251 W 22nd St|Greeley|CO|80634|(970) 330-0786|http://www.westgreeleybaptist.org
+o66804752316241|Destiny Christian Center|40.4218|-104.6946||1019 10th Ave|Greeley|CO|80631|(970) 351-0211|http://www.godsdestinyamerica.com/
+o6997049744692|Atlas Church|40.4141|-104.6897||709 16th St|Greeley|CO|80631||https://whatisatlas.com
+o71922790749609|Redeemed Community Church|40.4248|-104.7287|nondenom|809 30th Ave|Greeley|CO|80634|(970) 356-0180|http://redeemedcommunitychurch.org/
+o73076997495795|CrossView Church|40.4434|-104.9334||2015 Covered Bridge Pkwy|Windsor|CO|80550|(909) 747-2244|http://www.mycrossview.church/
+o75984143341889|Storyline Christian Church|40.3360|-104.9512|||Johnstown|CO|||https://storylinecc.com/
+o76384551312527|Grace Bible Fellowship|40.0009|-104.7625|nondenom|15559 County Rd 2|Brighton|CO|80603|(303) 659-6487|http://WeAreGrace.com/
+o77610133123852|Abundant Life Church|40.1601|-104.9882||3561 Stagecoach Rd N|Longmont|CO|80504|(720) 952-5044|http://alcfirestone.church/
+o78906224808787|St. Brigit Episcopal Church|40.1025|-104.9380|episcopal|110 Johnson St|Frederick|CO|80530|(720) 208-0280|https://stbrigit.org/
+o79057500258071|Elim|40.3874|-104.7288||3080 W 29th St|Greeley|CO|80631|(720) 277-8719|https://www.elim.org.sv/
+o80705303717382|Living Hope Community Church|40.5811|-104.7328|nondenom|204 A St|Ault|CO|80610|(970) 454-7474|http://www.findtruehope.com/
+o80886363945477|Shepherd of the Valley Lutheran Church|40.3511|-104.7116|lutheran|225 S 6th St|La Salle|CO|80645|(970) 284-5101
+o85051012592421|LaVina Greeley|40.4220|-104.6931|nondenom|1015 9th Ave|Greeley|CO|80631|(970) 352-5577|http://lavinagreeley.org/
+o85216933150151|green faith ministry|40.7010|-104.7820||623 Lincoln Ave|Nunn|CO|80648|(307) 221-2180|http://www.greenfaithministry.com/blog
+o91741213932374|Grace Fellowship Bible Presbyterian Church|40.4818|-104.9153|presbyterian|1100 Main St|Windsor|CO|80550|(970) 420-6733|http://gracefellowshipbpc.org/
+o92517596707885|Mile High Church|40.0047|-104.7222||201 Bonanza Blvd|Lochbuie|CO|80603|(303) 641-6673|http://www.milehigh.church/
+o94388593652146|Revival House Fellowship|40.1550|-104.9353||6201 Booth Dr|Firestone|CO|80504||https://www.Revivalhouse.church/
+o94613901576254|Church of All Nations|40.4271|-104.7551||630 47th Ave|Greeley|CO|80634|(303) 829-3860
+o96919789948344|Freedom and Joy Christian Center|40.4100|-104.9968||5616 McWhinney Blvd|Loveland|CO|80538|(970) 988-9616
+o99411917231754|Bethel Lutheran Church|40.4787|-104.9019|lutheran|328 Walnut St|Windsor|CO|80550|(970) 686-2863|http://www.blcwindsor.org/
+o99915144264971|Fort Lupton Seventh-day Adventist Church|40.0879|-104.7913|adventist|900 Northrup Ave|Fort Lupton|CO|80621|(303) 857-2311|http://fortlupton22.adventistchurchconnect.org/
+o99963377299314|Eaton Foursquare Church|40.5303|-104.7170|pentecostal|401 Park Ave|Eaton|CO|80615|(970) 454-2908
+r11191818|Outpost Calvary Chapel|40.0910|-104.8102|nondenom|1190 Denver Avenue|Fort Lupton|CO|80621|(720) 515-7729|http://www.outpostcc.org/
+w1002847905|Abundant Life Tabernacle|40.3862|-104.9919||5450 River Ranch Pkwy|Loveland|CO|80534|(970) 660-9696|https://www.altonline.org/
+w1004150979|Salt Church|40.4004|-104.7554||2376 47th Avenue|Greeley|CO|80634|(970) 339-4011|https://www.saltchurchgreeley.org/
+w1051185121|Summitview Community Church|40.3781|-104.6906|nondenom|801 37th Street|Evans|CO|80620|(970) 356-4777|http://www.summitviewcommunity.org
 w1059750633|Shepherd of the Hills Lutheran Church and Preschool|40.4226|-104.7475|lutheran|950 43rd Avenue|Greeley|CO|80634|||Su 09:30-10:30
-w1060001967|Sherwood Park Baptist Church|40.4151|-104.7329|baptist|3333 West 16th Street|Greeley|CO|80634|(970) 356-3365
+w1060001967|Sherwood Park Baptist Church|40.4151|-104.7329|baptist|3333 West 16th Street|Greeley|CO|80634|(970) 356-3365|http://www.spbcgreeley.com/
 w1060001968|Gloria Christi Lutheran Church|40.4176|-104.7305|lutheran|1322 31st Avenue|Greeley|CO|80634|(970) 353-2554|https://gloriachristi.org/
-w1060001969|Templo Beth "El Hogar Para Todos"|40.4185|-104.7258||2813 13th Street|Greeley|CO|80634|||||es
+w1060001969|Templo Beth "El Hogar Para Todos"|40.4185|-104.7258||2813 13th Street|Greeley|CO|80634|(970) 371-7290|http://iglesiatemplobethel.org/|||es
 w1060001970|First Assembly of God Church|40.4140|-104.7298|pentecostal|3000 West 16th Street|Greeley|CO|80634|(970) 352-2600|https://greeleyfirst.org/
-w1105585804|Dayspring Christian Church|40.4737|-104.9795|||Windsor|CO
+w1105585804|Dayspring Christian Church|40.4737|-104.9795||8005 Highland Meadows Pkwy|Windsor|CO|80528|(970) 225-0401|http://www.dayspringchristianchurch.com/
 w1123069629|Grover Community Church|40.8667|-104.2290|nondenom||Grover|CO
-w1123069640|Friendship Alliance Church|40.8690|-104.2264|||Grover|CO
+w1123069640|Friendship Alliance Church|40.8690|-104.2264||305 Cheyenne Ave|Grover|CO|80729|(970) 895-3203|http://www.myfachurch.org/
 w1131079135|Evangelical Free Church of Eaton|40.5294|-104.7281||1325 3rd Street|Eaton|CO|80615|(970) 454-3411|https://efcofeaton.org/|Su 09:00
 w1190314946|Sacred Heart Catholic Church|40.1019|-104.3378|catholic|38044 County Road 16|Roggen|CO|80652|(303) 849-5313|https://www.thesacredheartchurch.org/
-w1260408820|House of Hope & Refuge|40.4519|-104.7221|||Greeley|CO
-w1274290881|Saint Dimitrie the New Orthodox Church|40.0885|-104.9941|orthodox|6060 Puritan Lane|Frederick|CO|80516||https://sfdimitrie.org/
+w1260408820|House of Hope & Refuge|40.4519|-104.7221||1527 N 25th Avenue Ct|Greeley|CO|80631|(970) 978-0812
+w1274290881|Saint Dimitrie the New Orthodox Church|40.0885|-104.9941|orthodox|6060 Puritan Lane|Frederick|CO|80516|(440) 668-0010|https://sfdimitrie.org/
 w1415826815|Guardian Angels Catholic Church|40.2327|-104.9990|catholic|109 3rd Street|Mead|CO|80542|(970) 535-0721|https://meadangels.org/
 w1421458939|Our Lady of Peace Catholic Church|40.4317|-104.7010|catholic|1311 3rd Street|Greeley|CO|80631|(970) 353-1747|https://ourladyofpeacegreeley.org/
 w1421459653|Saint Peter Catholic Church|40.4200|-104.6932|catholic|915 12th Street|Greeley|CO|80631|(970) 352-1060|https://www.stpetergreeley.org/
 w1421468598|Saint William Catholic Church|40.0894|-104.8161|catholic|1025 Fulton Avenue|Fort Lupton|CO|80621|(303) 857-6642|https://www.saintwilliamchurch.org/
 w1433172916|Briggsdale Union Congregational Church|40.6336|-104.3265|ucc||Greeley|CO
-w1456946619|St. Paul's Congregational Church|40.4120|-104.7499|ucc||Greeley|CO
-w1457637916|Westview Church of Christ|40.4074|-104.7471|churchofchrist||Greeley|CO
-w1458120199|St. John's United Church of Christ|40.4078|-104.7410|ucc||Greeley|CO
-w1548471592|Family of Christ Presbyterian Church|40.3985|-104.7345|presbyterian|2410 35th Avenue|Greeley|CO|80634
-w1578368844|Mountain View Evangelical Free Church|40.3930|-104.7804|other|6253 28th Street|Greeley|CO|80634||http://greeleychurch.com/
-w1578368852|Grace Church|40.4055|-104.7817|baptist||Greeley|CO
-w1578785214|Westside Baptist Church|40.4285|-104.7800|baptist||Greeley|CO
-w1590596824|Milliken Presbyterian Church|40.3286|-104.8658|presbyterian||Milliken|CO
+w1456946619|St. Paul's Congregational Church|40.4120|-104.7499|ucc|1525 43rd Ave|Greeley|CO|80634|(970) 353-5500|http://stpaulsgreeley.com/
+w1457637916|Westview Church of Christ|40.4074|-104.7471|churchofchrist|4151 W 20th St|Greeley|CO|80634|(970) 330-3716|http://westviewcoc.org/
+w1458120199|St. John's United Church of Christ|40.4078|-104.7410|ucc|3815 W 20th St|Greeley|CO|80634|(970) 330-8657|http://www.stjohnsgreeley.org/
+w1548471592|Family of Christ Presbyterian Church|40.3985|-104.7345|presbyterian|2410 35th Avenue|Greeley|CO|80634|(970) 330-0301|http://www.focgreeley.org/
+w1578368844|Mountain View Evangelical Free Church|40.3930|-104.7804|other|6253 28th Street|Greeley|CO|80634|(970) 330-1830|http://greeleychurch.com/
+w1578368852|Grace Church|40.4055|-104.7817|baptist|6400 W 20th St|Greeley|CO|80634|(970) 330-1340|http://www.gracegreeley.org/
+w1578785214|Westside Baptist Church|40.4285|-104.7800|baptist|6260 W 4th St|Greeley|CO|80634|(970) 346-8610|http://wbcgreeley.org/
+w1590596824|Milliken Presbyterian Church|40.3286|-104.8658|presbyterian|201 S Olive Ave|Milliken|CO|80543|(970) 587-2378|http://www.millikenpres.org/
 w192318636|Prairie Winds Foursquare Church|40.2317|-104.0728|pentecostal||Wiggins|CO
-w192347019|Wiggins Community Church|40.2261|-104.0736|nondenom||Wiggins|CO
+w192347019|Wiggins Community Church|40.2261|-104.0736|nondenom|423 Dickson St|Wiggins|CO|80654|(720) 419-1087|http://www.wigginscommunitychurch.com/
 w192366920|Our Lady of Lourdes Catholic Mission|40.2251|-104.0741|catholic|506 Main Street|Wiggins|CO|80654|(970) 867-2885|https://www.sthelenachurch.org/
-w206042190|Faith Lutheran Church of Johnstown|40.3363|-104.9607|lutheran|3999 Highway 60|Johnstown|CO|80534
-w206196535|Cornerstone Evangelical Free Church|40.3351|-104.9502|other||Johnstown|CO
-w206222525|Grace Community Church|40.3361|-104.9327|nondenom|2033 West South 1st Street|Johnstown|CO|80534
+w206042190|Faith Lutheran Church of Johnstown|40.3363|-104.9607|lutheran|3999 Highway 60|Johnstown|CO|80534|(970) 587-6460|http://faithjohnstown.org/
+w206196535|Cornerstone Evangelical Free Church|40.3351|-104.9502|other|35 Carlson Blvd|Johnstown|CO|80534|(970) 587-5088|https://linktr.ee/CornerstoneEFC
+w206222525|Grace Community Church|40.3361|-104.9327|nondenom|2033 West South 1st Street|Johnstown|CO|80534|(970) 587-9599|http://www.GCCJohnstown.com/
 w274466882|Johnson's Corner Chapel|40.3638|-104.9834||6501 East County Road 16|Johnstown|CO|80534||http://johnsonscornerchapel.com
-w320611885|Generations Church|40.4034|-104.7390||3600 West 22nd Street|Greeley|CO|80634
+w320611885|Generations Church|40.4034|-104.7390||3600 West 22nd Street|Greeley|CO|80634|(970) 330-3600|http://wearegenerations.church/
 w337474574|Resurrection Fellowship Church|40.4346|-104.9803||6502 Crossroads Boulevard|Loveland|CO|80538|(970) 667-5479|http://www.rez.church/
 w338008940|Severance Community Church|40.5237|-104.8507|nondenom|336 1st Street|Severance|CO|80546|||Su 10:00
-w377570582|Saint James Orthodox Christian Church|40.5517|-104.9980|orthodox|2610 Southeast Frontage Road|Fort Collins|CO|80525||https://www.stjfc.org/
+w377570582|Saint James Orthodox Christian Church|40.5517|-104.9980|orthodox|2610 Southeast Frontage Road|Fort Collins|CO|80525|(970) 221-4180|https://www.stjfc.org/
 w417759687|Grace Lutheran Church|40.0709|-104.6390|lutheran|400 Cherry Street|Hudson|CO|80642|(303) 536-4734|http://www.gracehudsonlcms.org/
 w417759718|First Baptist Church of Hudson|40.0737|-104.6388|baptist|610 Cherry Street|Hudson|CO|80642|(303) 536-4645|http://www.1stbaptisthudson.org/
 w417759733|James Memorial United Methodist Church|40.0720|-104.6402|methodist|506 Beech Street|Hudson|CO|80642||http://www.jamesmemorialumc.org/
 w418196269|Community United Methodist Church|40.1069|-104.5202|methodist|195 Main Street|Keenesburg|CO|80643|(303) 732-4319|https://www.cumckeenesburg.org/
 w418196272|Holy Family Catholic Church|40.1079|-104.5183|catholic|100 Ash Street|Keenesburg|CO|80643|(303) 849-5313|https://thesacredheartchurch.org/?page_id=4168
-w418199530|Church of Christ|40.1102|-104.5208|churchofchrist||Keenesburg|CO|80643
+w418199530|Church of Christ|40.1102|-104.5208|churchofchrist|10 N Market St|Keenesburg|CO|80643|(970) 278-7803
 w439917430|United Methodist Church of Johnstown|40.3340|-104.9188|methodist||Johnstown|CO
 w439917433|Saint John the Baptist Catholic Church|40.3315|-104.9179|catholic|1000 Country Acres Drive|Johnstown|CO|80534|(970) 587-2879|https://www.sjbjohnstown.org/
 w486463534|Christian Assembly|40.0299|-104.9617|mennonite||Broomfield|CO
-w670432709|Journey Church at Windsor|40.5102|-104.9058|baptist|8075 County Road 72|Windsor|CO|||https://www.journeychurchatwindsor.org/
+w670432709|Journey Church at Windsor|40.5102|-104.9058|baptist|8075 County Road 72|Windsor|CO|80550|(970) 686-2096|https://www.journeychurchatwindsor.org/
 w751211986|Saint Mary Catholic Church|40.4022|-104.7152|catholic|2222 23rd Avenue|Greeley|CO|80631|(970) 352-1724|https://www.stmarygreeley.org/
 w753732117|Saint Nicholas Catholic Church|40.2152|-104.8267|catholic|520 Marion Avenue|Platteville|CO|80651|(970) 587-2879|https://www.stnicholasplatteville.org/
 w753760098|Saint Mary Catholic Church|40.5859|-104.7287|catholic|267 East 4th Street|Ault|CO|80610|(970) 834-1609|https://www.stmarysault.com/
 w753770387|Saint Theresa Catholic Church|40.0984|-104.9344|catholic|502 Walnut Street|Frederick|CO|80530|(303) 833-2966|https://www.sttheresafred.org/
 w753796463|Our Lady of Grace Catholic Mission|40.0289|-104.8348|catholic|1956 Grace Avenue|Wattenburg|CO|80621|(303) 857-6642|https://www.saintwilliamchurch.org/
-w814000000|LIFE Fellowship of Frederick|40.0989|-104.9386||451 Oak Street|Frederick|CO|80530|(303) 304-1159|||w
-w814006487|Rocky Mountain Christian Church|40.1088|-104.9457||5860 Majestic Street|Frederick|CO|80504
+w814000000|LIFE Fellowship of Frederick|40.0989|-104.9386||451 Oak Street|Frederick|CO|80530|(303) 304-1159|http://www.lifefrederick.org/||w
+w814006487|Rocky Mountain Christian Church|40.1088|-104.9457||5860 Majestic Street|Frederick|CO|80504|(303) 652-2211|http://rocky.church/
 w814042708|Carbon Valley Lutheran Church|40.1587|-104.9438|lutheran|10916 Cimarron Street|Firestone|CO|80504|(720) 745-8590|https://www.carbonchurch.com/|Su 09:00
-w814321357|New Horizons Christian Church|40.0873|-104.9331||701 Carbondale Drive|Dacono|CO|80514
-w814321366|River of Life Baptist Church|40.0873|-104.9365|baptist|421 7th Street|Dacono|CO|80514
+w814321357|New Horizons Christian Church|40.0873|-104.9331||701 Carbondale Drive|Dacono|CO|80514|(303) 833-3013|http://www.nhcc.life/
+w814321366|River of Life Baptist Church|40.0873|-104.9365|baptist|421 7th Street|Dacono|CO|80514|(303) 833-5614
 w870670547|Trinity Lutheran Church and School|40.3893|-104.7343|lutheran|3000 35th Avenue|Greeley|CO|80634|(970) 330-2485|http://www.tlsgreeley.org/contact/

@@ -1,34 +1,34 @@
 n12210078701|Columbus Mennonite Church|40.0327|-83.0151|mennonite|35 Oakland Park Avenue|Upper Arlington|OH|43214|(614) 784-9002|https://www.columbusmennonite.org/|Su 09:30-12:00
-n13287429869|Irwin Global Methodist Church|40.1233|-83.4909|methodist||Woodstock|OH|||https://irwinchurch.org/|Su 09:00
-n13287429870|Raymond Global Methodist Church|40.3331|-83.4649|methodist|21535 Main Street|Raymond|OH|43067||https://raymondmethodist.org/|Su 10:45
+n13287429869|Irwin Global Methodist Church|40.1233|-83.4909|methodist|24277 State Route 161|Woodstock|OH|43029|(937) 639-1987|https://irwinchurch.org/|Su 09:00
+n13287429870|Raymond Global Methodist Church|40.3331|-83.4649|methodist|21535 Main Street|Raymond|OH|43067|(937) 821-5651|https://raymondmethodist.org/|Su 10:45
 n13621165145|Hayden Baptist Church / Hilliard OH|40.0600|-83.1797|baptist|6729 Hayden Run Road|Columbus|OH|43026|(614) 876-4885|https://www.haydenenterprisebaptistchurch.com/
 n13891018104|Bluffton Community|40.8999|-83.8848||601 North Main Street|Bluffton|OH|45817||https://blufftoncommunity.com/
 n357387014|Auglaize Church|40.6806|-83.9374|||Harrod|OH
 n357388144|Bethany Church|40.8184|-83.3799|||Kirby|OH
 n357388505|Bethesda Church|40.8920|-83.8222|||Bluffton|OH
 n357388528|Bethlehem Church|40.3962|-83.2816|||Richwood|OH
-n357390257|Calvary Church|40.3473|-83.3844|||Marysville|OH
+n357390257|Calvary Church|40.3473|-83.3844|baptist|17376 State Route 347|Marysville|OH|43040|(740) 464-8835|https://www.marysvillecbc.com/
 n357391693|Church of Christ|40.9878|-83.4521|churchofchrist||Vanlue|OH
 n357394428|Enterprise Church|40.1070|-83.5810|||Mechanicsburg|OH
 n357394512|Evangelical Church|40.5162|-83.2424|||Green Camp|OH
 n357394893|Fairview Church|40.6903|-83.6930|||Kenton|OH
 n357395259|Foraker Church|40.6753|-83.7294|||McGuffey|OH
 n357396593|Grace Chapel|40.4781|-83.4113|||Marion|OH
-n357396636|Grafton Church|40.0801|-83.9369|||Saint Paris|OH
+n357396636|Grafton Church|40.0801|-83.9369||2968 Dialton Rd|Saint Paris|OH|43072|(937) 663-6045|https://www.graftonchurchstparis.org/
 n357397939|Heidelberg Church|40.7359|-83.9936|||Lima|OH
 n357398127|Hickory Grove Church|40.0998|-83.5663|||Mechanicsburg|OH
-n357398952|Hopewell Church|40.4131|-83.7441|||Bellefontaine|OH
+n357398952|Hopewell Church|40.4131|-83.7441||3746 US-68|Bellefontaine|OH|43311|(937) 539-6351|http://www.hopewell-church.org/
 n357398961|Hopewell Church|40.6867|-83.4974|||Kenton|OH
-n357399307|Immaculate Conception Church|40.2284|-83.5596|catholic||North Lewisburg|OH
+n357399307|Immaculate Conception Church|40.2284|-83.5596|catholic|N Lewisburg|North Lewisburg|OH|43060
 n357399700|Jerusalem Church|40.8484|-83.8038|||Ada|OH
 n357399984|Kenton Church|40.6434|-83.5196|||Kenton|OH
 n357400760|Liberty Chapel|40.8487|-83.8622|||Bluffton|OH
-n357401882|Marlboro Church|40.3667|-83.0310|||Delaware|OH
+n357401882|Marlboro Church|40.3667|-83.0310|baptist|5270 Horseshoe Rd|Delaware|OH|43015|(419) 947-6832
 n357403453|Mount Olive Church|40.5167|-83.2810|||Marion|OH
-n357403548|Mount Tabor Church|40.2290|-83.6938|||West Liberty|OH
+n357403548|Mount Tabor Church|40.2290|-83.6938|methodist||West Liberty|OH
 n357403647|Mount Zion Church|40.5995|-83.7583|||Roundhead|OH
 n357403657|Mount Zion Church|40.8631|-83.5997|||Mount Blanchard|OH
-n357403713|Muchinippi Church|40.4392|-83.9452|||Lakeview|OH
+n357403713|Muchinippi Church|40.4392|-83.9452||12306 State Route 274 W|Lakeview|OH|43333
 n357403981|New Salem Church|40.3760|-83.6434|||Zanesfield|OH
 n357403996|New Zion Church|40.8470|-83.4921|||Wharton|OH
 n357404394|Oak Grove Church|40.0662|-83.5416|||Mechanicsburg|OH
@@ -38,225 +38,662 @@ n357404898|Open Door Chapel|40.4064|-83.9744|||Jackson Center|OH
 n357404998|Otterbein Church|40.5840|-83.5045|||Mount Victory|OH
 n357405028|Our Lady of Bethlehem Convent|40.0540|-83.0355|catholic||Worthington|OH
 n357406013|Pleasant Home Church|40.8920|-83.0563|||Bucyrus|OH
-n357407945|Rum Creek Church|40.3906|-83.9858|||Jackson Center|OH
+n357407945|Rum Creek Church|40.3906|-83.9858|methodist|3693 County Road 34 N|Jackson Center|OH|43343|(937) 596-6919
 n357409157|Saint Johns Church|40.5278|-83.0388|||Marion|OH
-n357409172|Saint Johns Church|40.7467|-83.6916|||Blanchard|OH
-n357410450|Saint Pauls Church|40.7555|-83.8618|||Ada|OH
+n357409172|Saint Johns Church|40.7467|-83.6916|lutheran|5015 Co Rd 115|Blanchard|OH|45835|(419) 759-2833|http://www.stjohndefiance.com
+n357410450|Saint Pauls Church|40.7555|-83.8618|ucc|4443 Township Road 25|Ada|OH|45810|(419) 634-5104
 n357410456|Saint Pauls Church|40.9468|-83.4863|||Vanlue|OH
 n357411089|Salem Church|40.6428|-83.5008|||Kenton|OH
 n357411216|Salem Church|40.7445|-83.3991|||Marseilles|OH
-n357411651|Scioto Valley Church|40.2337|-83.1432|||Delaware|OH
+n357411651|Scioto Valley Church|40.2337|-83.1432||5447 Riverside Dr|Delaware|OH|43015|(740) 881-5867|http://www.svcuc.org
 n357412132|Shiloh Church|40.4934|-83.2316|||Green Camp|OH
 n357412137|Shiloh Church|40.7887|-83.4474|||Kirby|OH
-n357413020|Springdale Church|40.2823|-83.2708|||Ostrander|OH
+n357413020|Springdale Church|40.2823|-83.2708|baptist|18881 Springdale Rd|Ostrander|OH|43040|(937) 644-1018|http://springdalebaptistchurch.org/
 n357413379|Stony Ridge Church|40.9784|-83.4394|||Vanlue|OH
-n357413554|Sugar Grove Church|40.7767|-83.7855|||Ada|OH
-n357414474|Timothy Church|40.5828|-83.0482|||Marion|OH
-n357415404|Union Chapel|40.2464|-83.6294|||North Lewisburg|OH
+n357413554|Sugar Grove Church|40.7767|-83.7855||4945 State Route 81|Ada|OH|45810|(419) 634-6303|http://www.sugargroveumc.org
+n357414474|Timothy Church|40.5828|-83.0482|lutheran|3004 Marion-Mt Gilead Rd|Marion|OH|43302|(740) 389-2410|http://tlcmarion.com
+n357415404|Union Chapel|40.2464|-83.6294|nondenom|9490 County Road 41|North Lewisburg|OH|43357|(937) 747-3694|http://www.unionchapelwestliberty.org
 n357415478|Union Church|40.9487|-83.5130|||Vanlue|OH
 n357416644|Wesley Chapel|40.0198|-83.0988|||Upper Arlington|OH
 n357416695|West Creek Church|40.5920|-83.5672|||Kenton|OH
 n357417046|Westland Church|40.2912|-83.6574|||Valley Hi|OH
 n357427165|Bowlusville United Methodist Church|40.0262|-83.7949|methodist||Tremont City|OH
-n357442282|Church of Christ|40.8353|-83.2816|churchofchrist||Upper Sandusky|OH
-n357442318|Trinity United Church of Christ|40.8309|-83.2819|ucc||Upper Sandusky|OH
-n357442327|Wildwood Chapel|40.8476|-83.2546|||Upper Sandusky|OH
-n357442333|Wyandot Mission Church|40.8362|-83.2783|||Upper Sandusky|OH
+n357442282|Church of Christ|40.8353|-83.2816|churchofchrist|514 N Sandusky Ave|Upper Sandusky|OH|43351|(419) 294-3402|http://www.uppersanduskyoh.com
+n357442318|Trinity United Church of Christ|40.8309|-83.2819|ucc|300 N Sandusky Ave|Upper Sandusky|OH|43351|(419) 294-4244|http://www.ucc.org
+n357442327|Wildwood Chapel|40.8476|-83.2546||7296 Township Hwy 51|Upper Sandusky|OH|43351|(419) 294-4610|http://wildwoodchapelchurch.org/
+n357442333|Wyandot Mission Church|40.8362|-83.2783|||Upper Sandusky|OH|43351|(419) 294-2867|http://WELLNESSFORUM.COM/
 n357444629|Ark of the Covenant Church|40.6498|-83.6135|||Kenton|OH
 n357444641|Calvary Baptist Church|40.6512|-83.6160|baptist||Kenton|OH
 n357444648|Calvary Tabernacle|40.6489|-83.6172|||Kenton|OH
-n357444653|Community Christian Fellowship Church|40.6381|-83.6066|||Kenton|OH
+n357444653|Community Christian Fellowship Church|40.6381|-83.6066||809 S Detroit St|Kenton|OH|43326
 n357444667|Deeper Life Church of Christ|40.6420|-83.6138|churchofchrist||Kenton|OH
 n357444686|House of Prayer Pentecostal Church of God|40.6503|-83.6135|pentecostal||Kenton|OH
 n357444695|Kenton Baptist Temple|40.6489|-83.6069|baptist||Kenton|OH
-n357444730|Trinity United Presbyterian Church|40.6481|-83.6108|presbyterian||Kenton|OH
-n357444763|Our Lady of Lourdes Catholic Church|40.2390|-83.3850|catholic||Marysville|OH
+n357444730|Trinity United Presbyterian Church|40.6481|-83.6108|presbyterian|301 W Columbus St|Kenton|OH|43326|(419) 673-2173|http://www.kentontrinity.org
+n357444763|Our Lady of Lourdes Catholic Church|40.2390|-83.3850|catholic|1033 W 5th St|Marysville|OH|43040|(937) 644-6020|http://www.olol.cc
 n357449637|Salem Church|40.9801|-83.7349|||Findlay|OH
 n357449741|Thompson Chapel|40.3912|-83.1941|||Radnor|OH
 n357449767|Union Chapel|40.8184|-83.5569|||Forest|OH
 n357449892|York Street Church|40.7377|-83.4195|||Marseilles|OH
-n357451565|Calvary Bible Church|40.0409|-83.0191|nondenom||Upper Arlington|OH
-n357451570|Saint James Episcopal Church|40.0325|-83.0077|episcopal||Columbus|OH
+n357451565|Calvary Bible Church|40.0409|-83.0191|nondenom|3865 N High St|Upper Arlington|OH|43214|(614) 262-2006|http://cbcohio.org/
+n357451570|Saint James Episcopal Church|40.0325|-83.0077|episcopal|3400 Calumet St|Columbus|OH|43214|(614) 262-2360|http://stjamescolumbus.org
 n357451612|Church of the Sparkling Unicorn|40.0115|-83.0021|methodist||Columbus|OH
-n357458433|Christ Missionary Baptist Church|40.6061|-83.1221|baptist||Marion|OH
+n357458433|Christ Missionary Baptist Church|40.6061|-83.1221|baptist|394 Fairview St|Marion|OH|43302|(740) 751-4820|http://christmbc.org/
 n357458441|Community United Methodist Church|40.5603|-83.0824|methodist||Marion|OH
 n357458447|Deliverance Temple Church of Christ|40.6042|-83.1280|churchofchrist||Marion|OH
-n357458452|Emmanuel Baptist Church|40.6053|-83.1296|baptist||Marion|OH
-n357458463|Emmanuel Lutheran Church|40.5853|-83.1305|lutheran||Marion|OH
-n357458474|Fairpark Baptist Church|40.6062|-83.1144|baptist||Marion|OH
-n357458486|First Church of the Brethren|40.5884|-83.1082|mennonite||Marion|OH
+n357458452|Emmanuel Baptist Church|40.6053|-83.1296|baptist|135 Fairview St|Marion|OH|43302|(740) 383-6311|https://www.portlandseniorhousing.com
+n357458463|Emmanuel Lutheran Church|40.5853|-83.1305|lutheran|241 S Prospect St|Marion|OH|43302|(740) 383-2184|http://www.EmanuelLutheran.net/
+n357458474|Fairpark Baptist Church|40.6062|-83.1144|baptist|940 Bermuda Dr|Marion|OH|43302|(740) 383-5333|http://www.abc-usa.org
+n357458486|First Church of the Brethren|40.5884|-83.1082|mennonite|860 E Church St|Marion|OH|43302|(740) 387-2362
 n357458505|First Wesleyan Church|40.5856|-83.1471|methodist||Marion|OH
 n357458519|Forest Lawn Presbyterian Church|40.5898|-83.1071|presbyterian||Marion|OH
-n357458529|Greater Saint Paul Church of God in Christ|40.6009|-83.1285|pentecostal||Marion|OH
+n357458529|Greater Saint Paul Church of God in Christ|40.6009|-83.1285|pentecostal|699 N State St|Marion|OH|43302|(740) 341-9768
 n357458555|International Pentecostal Church of Christ|40.5814|-83.1427|pentecostal||Marion|OH
-n357458564|Kings Temple Apostolic Church|40.5906|-83.1449|pentecostal||Marion|OH
-n357458578|Lighthouse of Prayer Church|40.6026|-83.1296|||Marion|OH
+n357458564|Kings Temple Apostolic Church|40.5906|-83.1449|pentecostal|267 Senate St|Marion|OH|43302|(740) 383-1293
+n357458578|Lighthouse of Prayer Church|40.6026|-83.1296||788 N Main St|Marion|OH|43302|(614) 387-1507
 n357458584|Maranatha Bible Baptist Church|40.5848|-83.1274|baptist||Marion|OH
-n357458596|Marion Christian Center|40.5603|-83.0844|||Marion|OH
-n357458618|Oak Knoll Baptist Chapel|40.5603|-83.1482|baptist||Marion|OH
-n357458622|Prospect Street United Methodist Church|40.5864|-83.1307|methodist||Marion|OH
-n357458977|Rosewood United Methodist Church|40.2195|-83.9599|methodist||Quincy|OH
-n357458981|Roundhead United Methodist Church|40.5601|-83.8372|methodist||Roundhead|OH
-n357458984|Auburn Avenue Baptist Church|40.3606|-83.7574|baptist||Bellefontaine|OH
-n357459008|First Friends Church|40.3620|-83.7722|quaker||Bellefontaine|OH
-n357459025|Grace Chapel Church|40.2573|-83.7488|||West Liberty|OH
+n357458596|Marion Christian Center|40.5603|-83.0844||1550 Richland Rd|Marion|OH|43302|(740) 389-2910|https://twitter.com/MCCMedia1
+n357458618|Oak Knoll Baptist Chapel|40.5603|-83.1482|baptist|1007 Van Atta Ave|Marion|OH|43302|(740) 382-6917
+n357458622|Prospect Street United Methodist Church|40.5864|-83.1307|methodist|185 S Prospect St|Marion|OH|43302|(740) 382-6069|http://www.prospectstreetumc.com/
+n357458977|Rosewood United Methodist Church|40.2195|-83.9599|methodist|6543 Rosewood-Quincy Rd|Quincy|OH|43070|(937) 362-2121|http://rosewoodumc.org
+n357458981|Roundhead United Methodist Church|40.5601|-83.8372|methodist|2254 OH-385|Roundhead|OH|45896|(419) 303-4776
+n357458984|Auburn Avenue Baptist Church|40.3606|-83.7574|baptist|216 E Auburn Ave|Bellefontaine|OH|43311|(937) 592-5536|http://www.usachurches.org/church/auburn-avenue-baptist-church.htm
+n357459008|First Friends Church|40.3620|-83.7722|quaker|808 W Columbus Ave|Bellefontaine|OH|43311|(937) 592-9641|http://firstfriends.org/
+n357459025|Grace Chapel Church|40.2573|-83.7488||500 Linden St|West Liberty|OH|43357|(937) 465-3736|https://gracechapelwl.org/
 n357459038|Logansville Community Church|40.3462|-83.9285|nondenom||De Graff|OH
-n357459058|Saint Patricks Catholic Church|40.3567|-83.7555|catholic||Bellefontaine|OH
-n357459063|West Liberty United Methodist Church|40.2546|-83.7575|methodist||West Liberty|OH
+n357459058|Saint Patricks Catholic Church|40.3567|-83.7555|catholic|316 E Patterson Ave|Bellefontaine|OH|43311|(937) 592-1656|http://www.stpatrickthompson.org
+n357459063|West Liberty United Methodist Church|40.2546|-83.7575|methodist|202 Newell St|West Liberty|OH|43357|(937) 465-3732
 n357459558|Emmanuel Church|40.7895|-83.2073|||Upper Sandusky|OH
-n357460296|Saint Johns Church|40.0801|-83.1564|lutheran||Dublin|OH
+n357460296|Saint Johns Church|40.0801|-83.1564|lutheran|6135 Rings Rd|Dublin|OH|43016|(614) 889-2284|http://www.stjohndublin.org/
 n357460366|Troy Chapel|40.3645|-83.0742|||Delaware|OH
-n357464578|Bethesda Apostolic Church|40.1067|-83.7494|pentecostal||Urbana|OH
+n357464578|Bethesda Apostolic Church|40.1067|-83.7494|pentecostal|301 E Market St|Urbana|OH|43078|(937) 653-3212|https://bethesda-apostolic-church-oh.hub.biz/
 n357464594|Free Methodist Church|40.1109|-83.7397|methodist||Urbana|OH
-n357464597|Grace Baptist Church|40.1231|-83.7491|baptist||Urbana|OH
-n357464602|Kennard Church of the Nazarene|40.1923|-83.6822|nazarene||Urbana|OH
-n357464609|Kingscreek Baptist Church|40.1617|-83.7259|baptist||Urbana|OH
-n357464613|Kingscreek United Methodist Church|40.1653|-83.7255|methodist||Urbana|OH
-n357464616|Messiah Lutheran Church|40.1092|-83.7538|lutheran||Urbana|OH
+n357464597|Grace Baptist Church|40.1231|-83.7491|baptist||Urbana|OH||(937) 652-1681|http://choosegrace.net/
+n357464602|Kennard Church of the Nazarene|40.1923|-83.6822|nazarene|Champaign County|Urbana|OH|43009|(937) 653-8190|http://kennardnaz.org/
+n357464609|Kingscreek Baptist Church|40.1617|-83.7259|baptist|1250 Kennard-Kingscreek Rd|Urbana|OH|43078|(937) 652-3707|http://www.kingscreekbaptist.com/
+n357464613|Kingscreek United Methodist Church|40.1653|-83.7255|methodist|1362 Kennard-Kingscreek Rd|Urbana|OH|43078|(937) 408-5063|http://umc.org
+n357464616|Messiah Lutheran Church|40.1092|-83.7538|lutheran||Urbana|OH||(937) 653-4110|http://www.messiahurbana.info/
 n357464617|Northside Church of God|40.1208|-83.7391|pentecostal||Urbana|OH
-n357464620|Saint Mary Catholic Church|40.1123|-83.7494|catholic||Urbana|OH
-n357464623|Saint Paul African Methodist Episcopal Church|40.1062|-83.7491|methodist||Urbana|OH
-n357464624|Terre Haute United Methodist Church|40.0512|-83.8799|methodist||Tremont City|OH
-n357464626|Urbana Friends Church|40.1102|-83.7636|quaker||Urbana|OH
-n357464632|Westville United Methodist Church|40.1109|-83.8377|methodist||Urbana|OH
+n357464620|Saint Mary Catholic Church|40.1123|-83.7494|catholic|228 Washington Ave|Urbana|OH|43078|(937) 653-1375|https://www.queenofangelsfamily.com/
+n357464623|Saint Paul African Methodist Episcopal Church|40.1062|-83.7491|methodist|316 E Market St|Urbana|OH|43078|(937) 653-5384|http://www.cityseekr.com/columbus/practical-information/poi-st-paul-ame-church-822323.html
+n357464624|Terre Haute United Methodist Church|40.0512|-83.8799|methodist|5899 High St|Tremont City|OH|43078|(937) 788-2207|http://www.umc.org/
+n357464626|Urbana Friends Church|40.1102|-83.7636|quaker|204 N Rohrer St|Urbana|OH|43078|(937) 653-4172|https://urbanafriendschurch.org/
+n357464632|Westville United Methodist Church|40.1109|-83.8377|methodist||Urbana|OH|43078|(937) 653-6283|http://westvilleumc.com
 n357464660|Mount Zion United Methodist Church|40.7759|-83.0555|methodist||Bucyrus|OH
 n357464662|Oceola United Methodist Church|40.8439|-83.0932|methodist||Nevada|OH
-n357466045|Hilliard Freewill Baptist Church|40.0251|-83.1416|baptist||Hilliard|OH
-n357466049|Hilliard Mill Run Nazarene Church|40.0276|-83.1399|nazarene||Hilliard|OH
-n357466051|Hilliard Presbyterian Church|40.0267|-83.1385|presbyterian||Hilliard|OH
-n357466067|Saint Brendan the Navigator Catholic Church|40.0535|-83.1075|catholic|4475 Dublin Road|Hilliard|OH|43026|||Mo,We 17:30; Tu,Th,Fr 06:30,08:00; Sa 08:00,17:30; Su 07:15,08:45,10:45,17:30
-n357466131|Asbury United Methodist Church|40.3053|-83.0696|methodist||Delaware|OH
+n357466045|Hilliard Freewill Baptist Church|40.0251|-83.1416|baptist|4755 Jeannette Rd|Hilliard|OH|43026|(614) 512-2761
+n357466049|Hilliard Mill Run Nazarene Church|40.0276|-83.1399|nazarene|3669 Leap Rd|Hilliard|OH|43026|(614) 876-4933|http://www.hilliardnaz.org/
+n357466051|Hilliard Presbyterian Church|40.0267|-83.1385|presbyterian|3600 Leap Rd|Hilliard|OH|43026|(614) 876-7121|http://hilliardohpres.org/
+n357466067|Saint Brendan the Navigator Catholic Church|40.0535|-83.1075|catholic|4475 Dublin Road|Hilliard|OH|43026|(614) 876-1272|http://www.stbrendans.net/|Mo,We 17:30; Tu,Th,Fr 06:30,08:00; Sa 08:00,17:30; Su 07:15,08:45,10:45,17:30
+n357466131|Asbury United Methodist Church|40.3053|-83.0696|methodist|55 W Lincoln Ave|Delaware|OH|43015|(740) 363-3611|http://asburyohio.org/
 n357466135|Delaware Church|40.3022|-83.0671|adventist|104 North Sandusky Street|Delaware|OH|43015|(740) 369-3115|https://delawareoh.adventistchurch.org/
-n357466146|Saint Mary Catholic Church|40.2981|-83.0646|catholic||Delaware|OH
-n357466159|Zion United Church of Christ|40.3015|-83.0696|ucc||Delaware|OH
+n357466146|Saint Mary Catholic Church|40.2981|-83.0646|catholic|82 E William St|Delaware|OH|43015|(740) 363-4641|http://www.delawarestmary.org/
+n357466159|Zion United Church of Christ|40.3015|-83.0696|ucc|51 W Central Ave|Delaware|OH|43015|(740) 362-6691
 n357466162|First Baptist Church|40.3021|-83.0697|baptist||Delaware|OH
 n357466185|Delaware Church of Hope|40.2946|-83.0554|||Delaware|OH
 n357466197|Calvary Assembly of God Church|40.2893|-83.0658|pentecostal||Delaware|OH
 n357466206|Gray Chapel|40.2965|-83.0667|||Delaware|OH
-n357466220|Victory Seventh Day Adventist Church|40.2931|-83.0738|adventist||Delaware|OH
-n357466223|Zion African Methodist Episcopal Church|40.2942|-83.0719|methodist||Delaware|OH
+n357466220|Victory Seventh Day Adventist Church|40.2931|-83.0738|adventist|200 S Liberty St|Delaware|OH|43015|(740) 363-1764|https://victory.seventhdayadventist.church/
+n357466223|Zion African Methodist Episcopal Church|40.2942|-83.0719|methodist|140 S Washington St|Delaware|OH|43015|(740) 363-1810
 n357466237|Bellpoint United Methodist Church|40.2459|-83.1514|methodist||Delaware|OH
 n357466240|Powell Community Church|40.1701|-83.1055|nondenom||Powell|OH
 n357466247|Hyatt United Methodist Church|40.2162|-83.0852|methodist||Delaware|OH
 n357466251|Community Church|40.3012|-83.0930|nondenom||Delaware|OH
 n357466317|Bethel Church|40.4126|-83.5099|||West Mansfield|OH
-n357466343|Concord United Methodist Church|40.1571|-83.8424|methodist||Urbana|OH
-n357466369|Gretna Church|40.3437|-83.8430|||Bellefontaine|OH
-n357466386|Jenkins Chapel|40.1553|-83.6083|||Woodstock|OH
+n357466343|Concord United Methodist Church|40.1571|-83.8424|methodist|2963 N State Route 560|Urbana|OH|43078|(937) 653-7393|http://umc.org
+n357466369|Gretna Church|40.3437|-83.8430|mennonite|1564 Township Road 46 S|Bellefontaine|OH|43311|(937) 592-0186|https://gretnabrethren.com
+n357466386|Jenkins Chapel|40.1553|-83.6083|nondenom|7016 Urbana Woodstock Rd|Woodstock|OH|43009|(937) 653-4277|http://www.jenkinschapel.org
 n357466417|McKees Creek Church|40.2931|-83.7605|||West Liberty|OH
-n357466436|Mount Carmel Church|40.2030|-83.6682|||Urbana|OH
+n357466436|Mount Carmel Church|40.2030|-83.6682|quaker|3470 Kennard-Kingscreek Rd|Urbana|OH|43009|(937) 652-3252|http://www.mtcarmelfriends.com/
 n357466439|Mount Tabor Church|40.3920|-83.9058|||Bellefontaine|OH
-n357466447|Myrtle Tree Church|40.1206|-83.8942|||Saint Paris|OH
-n357466453|Oak Grove Mennonite Church|40.2186|-83.7141|mennonite|1525 Mennonite Church Road|West Liberty|OH
-n357466467|Philadelphia Church|40.2855|-83.8392|||De Graff|OH
-n357466550|South Union Church|40.2732|-83.7632|||West Liberty|OH
-n357466556|Stony Creek Church|40.3151|-83.8552|||De Graff|OH
-n357469665|First Presbyterian Church|40.1098|-83.7535|presbyterian||Urbana|OH
+n357466447|Myrtle Tree Church|40.1206|-83.8942|baptist|7020 US-36|Saint Paris|OH|43072|(937) 653-4012|http://firstb.org
+n357466453|Oak Grove Mennonite Church|40.2186|-83.7141|mennonite|1525 Mennonite Church Road|West Liberty|OH|43357|(937) 465-4749|http://www.oakgrovemennonite.org/
+n357466467|Philadelphia Church|40.2855|-83.8392|lutheran|5506 Co Rd 201|De Graff|OH|43311
+n357466550|South Union Church|40.2732|-83.7632|mennonite|56 OH-508|West Liberty|OH|43357|(937) 465-6085|http://southunionchurch.org
+n357466556|Stony Creek Church|40.3151|-83.8552||3570 County Rd 31 S|De Graff|OH|43311|(937) 585-5056
+n357469665|First Presbyterian Church|40.1098|-83.7535|presbyterian|116 W Court St|Urbana|OH|43078|(937) 653-4225|https://fpcu.church/
 n357469682|Swedenborgian Church|40.1051|-83.7533|||Urbana|OH
-n357469941|Plain City Presbyterian Church|40.1076|-83.2646|presbyterian||Plain City|OH
+n357469941|Plain City Presbyterian Church|40.1076|-83.2646|presbyterian|231 E Main St|Plain City|OH|43064|(614) 873-5011|http://www.plaincitypresby.org/
 n357469951|Sacred Heart Catholic Church|40.1037|-83.2666|catholic||Plain City|OH
 n357473897|Big Darby Baptist Church|40.0430|-83.2635|baptist|6921 Plain City Georgesville Road|Plain City|OH|43064|(614) 873-5128|http://www.bigdarbybaptist.com/
-n357474877|New Hampshire Church of the Nazarene|40.5562|-83.9513|nazarene||Waynesfield|OH
-n357474881|New Hampshire Methodist Church|40.5570|-83.9524|methodist||Waynesfield|OH
+n357474877|New Hampshire Church of the Nazarene|40.5562|-83.9513|nazarene|276 N Main St|Waynesfield|OH|45870|(419) 568-2185|http://www.nazarene.org
+n357474881|New Hampshire Methodist Church|40.5570|-83.9524|methodist|114 E Market St|Waynesfield|OH|45870|(419) 568-6535|http://newhampshirecommunity.org/
 n357475460|Church of Our Savior|40.0709|-83.5544|||Mechanicsburg|OH
-n357475463|Mechanicsburg Baptist Church|40.0712|-83.5577|baptist||Mechanicsburg|OH
-n357475470|Mechanicsburg United Methodist Church|40.0734|-83.5569|methodist||Mechanicsburg|OH
-n357475472|Saint Michael Catholic Church|40.0723|-83.5583|catholic||Mechanicsburg|OH
+n357475463|Mechanicsburg Baptist Church|40.0712|-83.5577|baptist|112 W Sandusky St|Mechanicsburg|OH|43044|(937) 834-2802|https://youtube.com/@mechanicsburgbaptistchurch2349
+n357475470|Mechanicsburg United Methodist Church|40.0734|-83.5569|methodist|42 N Main St|Mechanicsburg|OH|43044|(937) 834-2410|https://www.mechanicsburgumc.org/
+n357475472|Saint Michael Catholic Church|40.0723|-83.5583|catholic|40 Walnut St|Mechanicsburg|OH|43044|(937) 834-2413|http://champaigncatholics.org/
 n357475479|Second Baptist Church|40.0726|-83.5549|baptist||Mechanicsburg|OH
-n357476785|First Baptist Church|40.8034|-83.5145|baptist||Forest|OH
+n357476785|First Baptist Church|40.8034|-83.5145|baptist|206 N Martin St|Forest|OH|45843|(419) 273-2810|http://www.fbckenton.org
 n357476885|Faith Christian Fellowship Church|40.9529|-83.3833|||Carey|OH
-n357476905|Beech Grove Church|40.9045|-83.4205|||Wharton|OH
+n357476905|Beech Grove Church|40.9045|-83.4205|methodist||Wharton|OH|43316|(419) 458-5385|http://www.wesleyan.org/
 n357477006|Likens Church|40.6303|-83.0730|||Marion|OH
-n357477029|Ridge Chapel|40.9848|-83.4496|||Vanlue|OH
-n357477046|Salem Church of God|40.6081|-83.2780|pentecostal||New Bloomington|OH
-n357477058|Trinity Evangelical Lutheran Church|40.4987|-83.1319|lutheran||Marion|OH
-n357477110|Salem United Church of Christ|40.5876|-83.1255|ucc||Marion|OH
+n357477029|Ridge Chapel|40.9848|-83.4496|nazarene|370 State Highway 568|Vanlue|OH|43316|(419) 387-7227
+n357477046|Salem Church of God|40.6081|-83.2780|pentecostal||New Bloomington|OH||(740) 499-4114|http://www.salemchurchofgod.cggc.org
+n357477058|Trinity Evangelical Lutheran Church|40.4987|-83.1319|lutheran|4535 Smeltzer Rd|Marion|OH|43302|(740) 389-1714|http://trinitylutheranchurch.com
+n357477110|Salem United Church of Christ|40.5876|-83.1255|ucc|930 Harding Memorial Pkwy|Marion|OH|43302|(740) 382-4537|http://www.firstuccmarion.org/
 n357479702|Meeker United Methodist Church|40.6426|-83.3080|methodist||Marion|OH
 n357479729|Duenquat Lutheran Church|40.9284|-83.1307|lutheran||Sycamore|OH
-n357480720|Bethel Presbyterian Church|40.0634|-83.0669|presbyterian||Dublin|OH
-n357480723|Bethel International United Methodist Church|40.0640|-83.0520|methodist|1220 Bethel Road|Columbus|OH|43220
+n357480720|Bethel Presbyterian Church|40.0634|-83.0669|presbyterian|1735 Bethel Rd|Dublin|OH|43220|(614) 451-4975|http://www.BethelAtReed.com/
+n357480723|Bethel International United Methodist Church|40.0640|-83.0520|methodist|1220 Bethel Road|Columbus|OH|43220|(614) 451-2085|http://www.mybethel.org/
 n357480943|Indian Springs Church of Christ|40.0528|-83.0005|churchofchrist||Worthington|OH
 n357481056|Olentangy Christian Reformed Church|40.0723|-83.0316|reformed||Riverlea|OH
 n357494048|Church of the Nazarene|40.6417|-83.6138|nazarene||Kenton|OH
-n357494052|First Baptist Church|40.6492|-83.6069|baptist||Kenton|OH
+n357494052|First Baptist Church|40.6492|-83.6069|baptist||Kenton|OH||(419) 675-9501|http://www.fbckenton.org
 n357494056|First Presbyterian Church|40.6481|-83.6108|presbyterian||Kenton|OH
 n357494073|Wesleyan Methodist Church|40.6503|-83.6135|methodist||Kenton|OH
 n357494392|Eleventh Hour Tabernacle United Pentecostal Church|40.6503|-83.5255|pentecostal||Kenton|OH
-n357494404|Our Saviors Lutheran Church|40.6548|-83.5994|lutheran||Kenton|OH
-n357494828|First Reformed United Church of Christ|40.6481|-83.6110|ucc||Kenton|OH
-n357495691|Mount Pleasant Church|40.1842|-83.9830|||Saint Paris|OH
+n357494404|Our Saviors Lutheran Church|40.6548|-83.5994|lutheran|725 E Eliza St|Kenton|OH|43326|(419) 679-1110|http://oursaviorskenton.org/
+n357494828|First Reformed United Church of Christ|40.6481|-83.6110|ucc|313 W Columbus St|Kenton|OH|43326|(419) 673-2225|http://www.ucc.org
+n357495691|Mount Pleasant Church|40.1842|-83.9830|baptist|4023 State Route 235 N|Saint Paris|OH|43072|(937) 663-5672|http://www.mpbc.homestead.com
 n357507201|Glad Tidings Assembly of God Church|40.2373|-83.3677|pentecostal||Marysville|OH
 n357507564|Plain City United Methodist Church|40.1092|-83.2680|methodist||Plain City|OH
-n357507822|Saint Joseph Roman Catholic Church|40.1037|-83.2669|catholic||Plain City|OH
+n357507822|Saint Joseph Roman Catholic Church|40.1037|-83.2669|catholic|140 West Ave|Plain City|OH|43064|(614) 873-8850
 n357507877|First English Evangelical Lutheran Church|40.2364|-83.3705|lutheran||Marysville|OH
 n357514989|Our Lady of Consolation Friary|40.9505|-83.3870|catholic||Carey|OH
-n357519839|Covenant Lutheran Church|40.1285|-83.9606|lutheran||Saint Paris|OH
-n357519840|First Baptist Church|40.1275|-83.9608|baptist||Saint Paris|OH
-n357519841|First Church of God|40.1264|-83.9583|pentecostal||Saint Paris|OH
+n357519839|Covenant Lutheran Church|40.1285|-83.9606|lutheran|103 S Church St|Saint Paris|OH|43072|(937) 663-4695|https://www.covenant-lutheran.org/
+n357519840|First Baptist Church|40.1275|-83.9608|baptist|138 W Plum St|Saint Paris|OH|43072|(937) 663-4335|http://www.fbcstparis.com/
+n357519841|First Church of God|40.1264|-83.9583|pentecostal||Saint Paris|OH||(937) 663-4441
 n357532504|Capitol City Church|40.0517|-83.0544|||Dublin|OH
-n357532521|Linworth Road Community Church|40.0742|-83.0430|nondenom||Riverlea|OH
+n357532521|Linworth Road Community Church|40.0742|-83.0430|nondenom|5400 Linworth Rd|Riverlea|OH|43235|(614) 442-5722|http://www.linworthroadchurch.com/
 n357532523|Lifepoint Church of the Nazarene|40.0333|-83.1042|nazarene||Dublin|OH
 n357532524|Northwest Evangelical Christian Church|40.0333|-83.1042|||Dublin|OH
-n357532526|Northwest Church of the Nazarene|40.0761|-83.0398|nazarene||Riverlea|OH
-n357532696|Ohio Family Church|40.0528|-83.0006|||Worthington|OH
+n357532526|Northwest Church of the Nazarene|40.0761|-83.0398|nazarene|5707 Olentangy River Rd|Riverlea|OH|43235|(614) 451-4412|http://www.northwestchurch.org/
+n357532696|Ohio Family Church|40.0528|-83.0006||4303 Indianola Ave|Worthington|OH|43214|(614) 262-0138
 n357532945|Logan Baptist Church|40.2537|-83.7558|baptist||West Liberty|OH
 n3659241205|Faith Community Church|40.0852|-83.1480|nondenom||Dublin|OH
-n371236463|Northwest Bible Church|40.0322|-83.1899|nondenom|6639 Scioto Darby Creek Road|Hilliard|OH|43026
-n4633608292|Amlin United Methodist Church|40.0755|-83.1850|methodist||Dublin|OH
-n5368498715|Grace Brethren Church|40.3313|-83.0809|mennonite||Delaware|OH
+n371236463|Northwest Bible Church|40.0322|-83.1899|nondenom|6639 Scioto Darby Creek Road|Hilliard|OH|43026|(614) 876-7882|https://nwbible.org/
+n4633608292|Amlin United Methodist Church|40.0755|-83.1850|methodist|5441 Cosgray Rd|Dublin|OH|43016|(614) 771-1904|https://www.amlinumc.org
+n5368498715|Grace Brethren Church|40.3313|-83.0809|mennonite|375 Hills-Miller Rd|Delaware|OH|43015|(740) 363-3613|http://www.delawaregrace.org/
 n5434491534|Full Gospel Lighthouse Church|40.2994|-83.0538|pentecostal||Delaware|OH
-n5434506229|Pleasant Hill Baptist Church|40.2926|-83.0559|baptist||Delaware|OH
-n5434571389|Delaware Christian Church|40.3039|-83.1126|||Delaware|OH
-n5468490205|St Paul's Lutheran Church|40.4584|-83.0789|lutheran||Waldo|OH
-n5468490206|Waldo United Methodist Church|40.4583|-83.0774|methodist||Waldo|OH
-n5543807396|Vineyard Columbus - Sawmill Campus|40.1080|-83.1011|nondenom|4140 Tuller Road|Dublin|OH|43017
-n691460151|Grant Church|40.7099|-83.5682|||Kenton|OH
-n6967722232|Champion Church|40.0296|-83.1145|||Hilliard|OH
-n7125914004|Adventure Church|40.2156|-83.0343|||Delaware|OH
+n5434506229|Pleasant Hill Baptist Church|40.2926|-83.0559|baptist|230 Hayes St|Delaware|OH|43015|(740) 363-5295|http://pleasanthillfwbchurch.com/
+n5434571389|Delaware Christian Church|40.3039|-83.1126||2280 W William St|Delaware|OH|43015|(740) 369-2929|http://dccwired.org/
+n5468490205|St Paul's Lutheran Church|40.4584|-83.0789|lutheran|135 W Main St|Waldo|OH|43356|(740) 726-2770|https://stpaulswaldo.com/
+n5468490206|Waldo United Methodist Church|40.4583|-83.0774|methodist|141 S Marion St|Waldo|OH|43356|(740) 726-2777|http://www.umc.org
+n5543807396|Vineyard Columbus - Sawmill Campus|40.1080|-83.1011|nondenom|4140 Tuller Road|Dublin|OH|43017|(614) 890-0000|http://www.vineyardcolumbus.org
+n691460151|Grant Church|40.7099|-83.5682|methodist|7484 State Route 53|Kenton|OH|45843|(419) 957-7806
+n6967722232|Champion Church|40.0296|-83.1145||3706 Fishinger Blvd|Hilliard|OH|43026|(614) 771-6777|http://Www.championhilliard.com/
+n7125914004|Adventure Church|40.2156|-83.0343|||Delaware|OH||(614) 641-0630|http://www.adventure.church/
 n8947603607|Saint Brendan's Catholic School|40.0532|-83.1080|catholic||Dublin|OH
-r14032987|First Lutheran Church|40.3630|-83.7618|lutheran||Bellefontaine|OH
-r6306332|Northwest Christian Church|40.0243|-83.0479|||Upper Arlington|OH
-r6621169|Lord of Life Lutheran Church|40.0911|-83.0561|lutheran|2480 West Dublin Granville Road|Columbus|OH|43235
-r7809355|Saint Stephen's Episcopal Church|40.0041|-83.0097|episcopal||Columbus|OH
-r7935011|Overbrook Presbyterian Church|40.0464|-83.0215|presbyterian||Worthington|OH
-r8055014|Saint Michael Catholic Church|40.0778|-83.0180|catholic||Riverlea|OH
-w1004059460|Marysville Nazarene Church|40.2512|-83.3722|nazarene||Marysville|OH
-w1024967421|Goshen Church|40.3288|-83.6624|||Zanesfield|OH
+o101132258157130|New Horizons Baptist Church|40.2587|-83.4410|baptist|17939 Paver Barnes Rd|Marysville|OH|43040|(937) 644-1776|http://www.mynhbc.net/
+o102189342163234|Old Paths Baptist Church|40.8634|-83.0009|baptist|4402 OH-19|Bucyrus|OH|44820|(419) 617-1113|https://www.oldpathsbaptistoh.com/
+o102520979375293|The Refinery Church|40.0334|-83.1043||3915 Dublin Rd|Columbus|OH|43221|(614) 771-7742|https://www.refineryohio.com/
+o1043162865491|St Joseph Catholic Church|40.1133|-83.2798|catholic|670 W Main St|Plain City|OH|43064|(614) 873-8850|http://www.stjosephpc.org/
+o104667064014339|New Destiny Marysville|40.2336|-83.3640||309 S Oak St|Marysville|OH|43040|(937) 209-3021|http://www.newdestinymarysville.com/
+o105147274477119|New Life Foursquare Church|40.2460|-83.3931|pentecostal|654 Raymond Rd|Marysville|OH|43040|(937) 644-4347|http://www.newlifemarysville.org/
+o10556807175544|Marysville Missionary Baptist Church|40.2636|-83.3373|baptist|15395 County Home Rd|Marysville|OH|43040|(937) 243-5512
+o105823403433930|Church of the Nazarene|40.1295|-83.9611|nazarene|213 W Lynn St|Saint Paris|OH|43072|(937) 663-4343|http://www.nazarene.org
+o106368592926530|Concord United Methodist Church|40.1027|-83.7544|methodist|531 S Walnut St|Urbana|OH|43078|(937) 653-7393
+o106390612431296|The Ark Church|40.0850|-83.1479||5762 Wilcox Rd|Dublin|OH|43016|(614) 791-1495|https://www.arkchurchdublin.com/
+o106463841692268|Urbana Church Of Christ|40.1104|-83.7526|churchofchrist|300 N Main St|Urbana|OH|43078|(937) 652-1800|http://www.church-of-christ.org
+o106952366823355|HOPE Family Church|40.5884|-83.1261||197 E Center St|Marion|OH|43302|(740) 914-5052|https://hopefamilychurch.churchcenter.com/registrations/signups/3891907
+o107374372809011|Bellefontaine Apostolic Temple|40.3675|-83.7675|pentecostal|500 Lawrence St|Bellefontaine|OH|43311|(937) 585-4452|http://bellefontaineapostolictemple.com/
+o108172968515776|Christ Our King Church|40.3809|-83.7452||1325 Co Rd 9|Bellefontaine|OH|43311|(937) 599-4464|http://www.christourkingforever.com
+o108555964661754|Christian Life Church|40.1068|-83.2663||221 S Chillicothe St|Plain City|OH|43064|(614) 873-2722|http://christianlifechurch-plaincity.org/
+o108567977030729|Fellowship Baptist Church|40.2234|-83.5564|baptist|27 N Sycamore St|North Lewisburg|OH|43060|(937) 484-5221|http://fellowshipbaptistkjv.net
+o109308983982608|Kenton Full Gospel|40.6491|-83.6069|pentecostal|129 N Wayne St|Kenton|OH|43326|(419) 675-6223|http://www.kentonfullgospel.org
+o109388605772450|RPCOG|40.4669|-83.8933||430 S Orchard Island Dr|Russells Point|OH|43348|(937) 843-3297|http://www.russellspointchurchofgod.com/
+o1105864536940|Agape International Cathedral|40.2945|-83.0766||85 Eaton St|Delaware|OH|43015|(740) 363-1689|https://www.youtube.com/@agapeic
+o11077816450222|De Graff United Methodist Church|40.3115|-83.9158|methodist|118 N Main St|Degraff|OH|43318|(937) 585-5511|http://www.degraffumc.org
+o110870657469650|Lifepoint Church - Plain City|40.0150|-83.3054||6240 Lucas Rd|Plain City|OH|43064|(614) 840-0333|https://www.lifepointohio.com/
+o11113434394761|Vanlue Christ United Methodist Church|40.9754|-83.4802|methodist|121 E Main St|Vanlue|OH|45890|(419) 387-7039|http://www.myfamily.com/group/vanluechrist
+o111952729498268|Liberty Family Center|40.8272|-83.2831||102 S 7th St|Upper Sandusky|OH|43351|(419) 310-5165|https://www.focusgoldcard.com/a/cookies.php
+o113028976125861|Valleyview Evangelical Friends Church|40.3010|-83.0931|quaker|868 W William St|Delaware|OH|43015|(740) 369-7208|http://www.valleyviewfriendschurch.org/
+o114515484036903|Christ United Methodist Church, Lakeview Ohio|40.4982|-83.9267|methodist|Brown St|Lakeview|OH|43331
+o114573717534563|Lewis Center Free Will Baptist Church|40.1978|-83.0121|baptist|1329 Church St|Lewis Center|OH|43035|(567) 876-9164|https://www.lcfwbc.com/
+o116108630262731|Faith Baptist Church|40.6663|-83.6021|baptist|402 E Frst Rd|Kenton|OH|43326|(419) 675-6174|https://faithkenton.com/
+o116113272657779|Columbus Bible Church|40.1581|-83.0085|nondenom|8931 Whitney Dr|Lewis Center|OH|43035|(740) 201-8983|http://www.columbusbiblechurch.org/
+o116545189143237|Emmanuel Baptist Church|40.2335|-83.3638|baptist|309 S Oak St|Marysville|OH|43040|(937) 644-0168|http://www.emmanuelbaptistchurchmarysville.org
+o117095945902209|Encounter Church|40.1312|-83.1997||8110 Corporate Blvd|Plain City|OH|43064|(614) 689-8889|https://www.youtube.com/@encountercolumbus
+o117256095010888|Word of Life Christian Center|40.5932|-83.1420||580 Silver St|Marion|OH|43302|(740) 375-5425|http://www.marionwolcc.org/
+o117867030075477|Crossover International Church|40.0625|-83.0007||4770 Indianola Ave|Columbus|OH|43229|(614) 668-7627|http://www.crossoverchurches.org/
+o118627282772614|Believers Church of New Beginnings|40.7134|-83.8461||204 North St|Alger|OH|45812|(419) 757-7044
+o119034134738258|Bethel Family Life Center|40.9369|-83.8254||201 W Washington St|Mt Cory|OH|45868
+o119947556101667|Bluffton Trinity Church|40.8925|-83.8425||2022 OH-103|Bluffton|OH|45817|(419) 673-3210|http://www.bluffton-ohio.com
+o120005784284215|Riversong Worship Center|40.2116|-83.5756||8267 OH-245|North Lewisburg|OH|43060|(937) 747-2202|https://riversongworshipcenter.org/
+o120037014918048|New Hope Baptist Church|40.5987|-83.1513|baptist|603 Euclid Ave|Marion|OH|43302
+o12013788975874|Liberty Baptist Church|40.8059|-83.8238|baptist|2955 CR-20|Ada|OH|45810|(419) 634-0486|http://www.libertybaptistada.com/
+o120264886061952|Riverside Bible Church|40.0690|-83.0379|nondenom|5330 Olentangy River Rd|Columbus|OH|43235|(614) 451-0603|http://www.riversidebiblechurch.org
+o121025702684644|Connect Church|40.2818|-83.0752||162 Belle Ave|Delaware|OH|43015|(740) 369-4943|http://connect-church.org/
+o121370641538903|Grace Church Lake Campus|40.4913|-83.9283||500 N Main St|Lakeview|OH|43331|(937) 210-5145|https://linktr.ee/lakecampus
+o122354889122825|The Shepherd's Fellowship|40.5577|-83.1430||1647 Marion-Marysville Rd|Marion|OH|43302|(740) 382-3500|http://www.tsflife.com/
+o122392216490079|Christ International Church|40.0246|-83.0035|||Columbus|OH|43202|(614) 268-1148
+o123056062274163|Terra Nova Community Church|40.2857|-83.0684|nondenom|425 S Sandusky St Ste 3|Delaware|OH|43015|(740) 815-4588|http://www.terranovacc.com
+o123279058104326|Middletown Church of God|40.1908|-83.6207|pentecostal|6205 E State RT 296|Cable|OH|43009|(937) 652-2464|http://truthtobefound.org/
+o123503014540893|White Oaks Road Freewill Baptist Church|40.5535|-83.1489|baptist|1859 White Oaks Rd|Marion|OH|43302|(740) 383-2095|http://whiteoaksroadfreewillchurch1.placeweb.site
+o123599342600208|Living Hope Church|40.2434|-83.3472||16701 Square Dr|Marysville|OH|43040|(937) 738-7114|http://www.livinghopemarysville.com/
+o124116070149172|Pure Faith Church|40.5991|-83.1165||592 Tyler St|Marion|OH|43302||http://purefaithchurch.com
+o124222326314403|Korean Church of Columbus|40.1034|-83.0652||2825 Snouffer Rd|Columbus|OH|43235|(614) 764-8960|http://www.kccem.com|||ko
+o124917606323964|New Dover United Methodist Church|40.2478|-83.3010|methodist|16637 Church St|Marysville|OH|43040|(937) 642-2480|http://www.newdovermethodist.org/
+o125263206165011|Grace United Methodist Church|40.7896|-83.6420|methodist|200 N Walnut St|Dunkirk|OH|45836|(419) 759-3191|http://www.mygracefamily.org/
+o125289351687989|Community Christian Center|40.8384|-83.2360||10657 Township Hwy 122|Upper Sandusky|OH|43351|(419) 294-5151|http://www.uppersanduskyccc.org/
+o12590506055484|Wesley Chapel Church|40.0846|-83.7258||1809 Short Cut Rd|Urbana|OH|43078|(937) 484-3870|http://wesleychapelchurch.org
+o12628144300873|Ministerio De Dios El Shaddai|40.5900|-83.1069||908 E Center St|Marion|OH|43302|(614) 586-3791||||es
+o126627925759933|Berean Baptist Church|40.5491|-83.1132|baptist|131 Marion Cardington Rd E|Marion|OH|43302|(740) 389-2308|https://bereanmarion.org
+o126756668431385|Stratford Methodist Episcopal Church|40.2562|-83.0638|methodist||Delaware|OH
+o126974553939093|Indian Run United Methodist Church|40.1296|-83.1621|methodist|6305 Brand Rd|Dublin|OH|43016|(614) 889-7728|http://www.indianrun.org/
+o126985858274984|Linworth Baptist Church|40.0915|-83.0490|baptist|6200 Linworth Rd|Worthington|OH|43085|(614) 844-4477|http://www.linworthbaptist.org/
+o127177896170487|Monroe Community Church|40.2986|-83.6581|nondenom|6458 County Rd 29|Zanesfield|OH|43360|(937) 592-4807
+o130389914931668|State Street Community Church|40.6037|-83.1285|nondenom|821 N State St|Marion|OH|43302|(740) 383-3397
+o131422465702391|Cornerstone Church of Christ in Christian Union|40.1280|-83.2702|churchofchrist|8280 Rickard Rd|Plain City|OH|43064|(614) 873-8639|http://www.cornerstone3cu.org/
+o131579142704058|Calvary Southern Baptist Church|40.0792|-83.5542|baptist|205 Sceva Ave|Mechanicsburg|OH|43044|(937) 652-4020|http://www.calvarysbc.com/
+o133648329279605|Vista Community Church|40.0801|-83.1219|nondenom|5626 Frantz Rd|Dublin|OH|43017|(614) 718-2294|http://www.vistacommunitychurch.org/
+o13372997737649|Two Rivers UMC|40.1596|-83.0878|methodist|478 W Olentangy St|Powell|OH|43065|(740) 363-2719|http://www.tworiversumc.com/
+o134695809222058|River of Life Christian Center|40.1116|-83.7352||775 Washington Ave|Urbana|OH|43078|(937) 653-6754|http://www.theriveronline.org/give/
+o134947846319367|Faith Life Church|40.1522|-83.0737||284 S Liberty St|Powell|OH|43065|(740) 964-7405
+o135352054252022|Heritage Oaks Full Gospel Church|40.7894|-83.6140|pentecostal|14010 Co Rd 30|Dunkirk|OH|45836|(419) 236-9048|https://heritageoaksfullgospelchurch.com/
+o135575310384352|Resurrection Evangelical Lutheran Church|40.0232|-83.1595|lutheran|3500 Main St|Hilliard|OH|43026|(614) 876-7926|http://www.relc.org/
+o136073243509814|ICH Iglesia Cristiana Hispana|40.0037|-83.1461||5150 Roberts Rd|Columbus|OH|43026|(614) 616-4647|http://ichcolumbus.org/|||es
+o13698152443022|Rawson New Creation Church of God|40.9549|-83.7854|pentecostal|125 S Main St|Rawson|OH|45881|(937) 407-0856
+o138109631287763|Unity Church of Delaware|40.2358|-83.0436||4277 Columbus Pike|Delaware|OH|43015|(740) 363-7800|http://unitydelawareohio.org/
+o138415115570700|Iglesia Nueva Esperanza|40.2894|-83.0658|adventist|74 Wootring St|Delaware|OH|43015|(240) 460-1758||||es
+o138436162319712|Grace Point Community Church|40.2270|-83.0062|nondenom|2393 Peachblow Rd|Lewis Center|OH|43035|(740) 548-7718|http://www.gracepoint.cc/
+o138438614314402|Peace Community UCC|40.5083|-83.0629|ucc|4061 Columbus Sandusky Rd S|Marion|OH|43302|(740) 726-2808|http://www.peacecommunityucc.org
+o138649321676191|Iglesia Adventista Dublin|40.1314|-83.0908|adventist|3883 Summit View Rd|Dublin|OH|43016|||||es
+o139361192814258|Mutual Grace United Methodist Church|40.0799|-83.6416|methodist|5744 E State Route 29|Urbana|OH|43078
+o139486571006193|Faith Fellowship Church|40.1190|-83.7483||236 Bloomfield Ave|Urbana|OH|43078|(937) 653-5058|http://www.faithfellowshipchurch.com
+o139574959656579|church of new beginnings|40.7804|-83.5244||174 E Main St|Patterson|OH|45843|(419) 273-3099
+o140316169660048|Shiloh Chapel Evangelical Friends Church|40.2403|-83.3450|quaker|16435 Square Dr|Marysville|OH|43040|(937) 644-8442|http://www.shilohchapel.com/
+o140853201649480|Kenton Church of the Nazarene|40.6468|-83.5908|nazarene|113 Jacob Parrot Rd|Kenton|OH|43326|(419) 673-5265|http://knaz.churchcenter.com/
+o141840997681782|Grant Fellowship Church|40.8048|-83.5137||7484 State Route 53|Forest|OH|45843|(419) 957-7806
+o14262438398348|Genesis Church|40.5745|-83.1507||921 Woodrow Ave|Marion|OH|43302|(740) 212-2002|https://www.GENESIS.cc/
+o142703181399189|Christian Community Church|40.0742|-83.0381|nondenom|5586 Olentangy River Rd|Columbus|OH|43235|(614) 538-1050|https://linktr.ee/ccchurchcolumbus
+o142732139049794|Lifepoint Church|40.3087|-83.0953||800 W Central Ave|Delaware|OH|43015|(614) 840-0333|http://lifepointohio.com/
+o143041337570528|콜럼버스 한인침례교회 Korean Baptist Church Of Columbus|40.0612|-83.0926|baptist|3750 Henderson Rd|Columbus|OH|43220|(614) 316-5711|https://koreanbaptistchurchcolumbus.org|||ko
+o143106583025906|Bellpoint Community Church|40.2459|-83.1517|nondenom|4771 State Route 257 S|Delaware|OH|43015|(740) 369-5956|https://www.globalmethodist.org/
+o144213162163762|Milford Center United Methodist Church|40.1780|-83.4331|methodist|55 E State St|Milford Center|OH|43045|(937) 349-3741|https://www.facebook.com/MILFORDCENTERUMC/
+o146335550087942|New Beginnings Church|40.2911|-83.0230||2163 State Route 37 E|Delaware|OH|43015|(740) 363-2092|http://www.delawarenewbeginnings.com/
+o146937213819562|Heritage Baptist Church|40.8353|-83.2827|baptist|519 N 7th St|Upper Sandusky|OH|43351|(567) 232-2395|http://www.heritagebaptist.us/
+o147456322565818|Capitol Area South District|40.0965|-83.0186||32 Wesley Blvd Ste 100|Worthington|OH|43085|(614) 222-0600|https://www.westohioumc.org/olentangyriver
+o14800132468103|Jubilee Gang Ministries|40.0078|-83.7329||3495 Willow Rd|Springfield|OH|45502|(937) 629-0652|http://WWW.JUBILEEGANG.COM/
+o148498092242233|United Methodist Church|40.1265|-83.9616|methodist|208 W Walnut St|St Paris|OH|43072|(937) 663-4818|http://www.umc.org/
+o14850065354035|Haven Fellowship Church|40.0891|-83.2633||7730 Converse Huff Rd|Plain City|OH|43064|(614) 873-8647|http://havenfellowshipchurch.org/
+o148613366895669|Global Community Church|40.0140|-83.0100|nondenom|42 E Tompkins St|Columbus|OH|43202|(614) 602-2687|http://gccohio.org/
+o149492281481865|Fellowship Baptist Church|40.0950|-83.1727|baptist|6720 Shier Rings Rd|Dublin|OH|43016|(614) 792-7775|http://www.fbcdublin.org/
+o149800427830752|Newhope Youth|40.6600|-83.6200|||Kenton|OH|43326|(419) 679-8342|http://kentonnewhope.com/
+o151796114038470|Be Church|40.5872|-83.1263||193 E Church St|Marion|OH|43302|(740) 382-9507|http://www.be-church.com/
+o152267354457805|Compassion Christian Church|40.2924|-83.0881||41 Firestone Dr|Delaware|OH|43015|(614) 671-4281|http://www.compassiondelaware.org/
+o152403022882035|New Apostolic Church|40.0622|-83.0186|pentecostal|23 US-23|Columbus|OH|43214|(614) 396-6095|http://www.nac-usa.org
+o153113563903232|Grand Prairie Baptist Church|40.6868|-83.1535|baptist|4893 Marion-Upper Sandusky Rd|Marion|OH|43302|(740) 465-3535|http://grandprairiebaptistchurch.com/ContactUs.aspx
+o153488969435811|Nuvo Church|40.1073|-83.1310||6780 Coffman Rd|Dublin|OH|43017|(614) 407-5259|http://NuvoChurch.org/
+o15402057991376|Redeemer Covenant Church|40.8889|-83.6609||400 Powell Dr|Arlington|OH|45814|(419) 615-3747|https://redeemercovenant.church/
+o154494611398957|Lewis Center Vineyard Church|40.2156|-83.0344|nondenom|5542 Columbus Pike|Lewis Center|OH|43035||http://www.lcvineyard.org/
+o154826937057369|Outreach Christian Center|40.2901|-83.0717||77 London Rd|Delaware|OH|43015|(740) 362-2808|http://occdeloh.org/
+o155125919357795|Beacon Life Ministries|40.8942|-83.8911||125 N Main St|Bluffton|OH|45817|(419) 326-2612|http://www.beaconlifeministries.org
+o155299909245069|Lighthouse Mennonite Fellowship|40.1423|-83.3376|mennonite|9505 Unionville Rd|Plain City|OH|43064|(614) 873-4502|https://www.youtube.com/channel/UCNthFokPtNRzzNcKFStTEgw
+o155832821528180|River Church in a Barn|40.3239|-83.0189||2419 US Highway 42 N|Delaware|OH|43015|(740) 362-7100|http://www.RiverBarn.org/
+o156346679633545|St. Elizabeth Catholic Church|40.0872|-83.1850|catholic|Sharon Woods Blvd|Dublin|OH|43229
+o156526475789218|Fulton Creek Evangelical Friends Church|40.3952|-83.2683|quaker|10950 Fulton Creek Rd|Richwood|OH|43344|(740) 943-2047|http://fultoncreekfriendschurch.com/
+o156559019502642|Spirit Of Love Ministries|40.1059|-83.0638||7260 Smoky Row Rd|Columbus|OH|43235||http://www.spiritoflove.church
+o156663173778595|Lifepoint Church - Marion|40.5887|-83.1305|adventist|162 W Center St|Marion|OH|43302|(614) 840-0333|http://lifepointohio.com/
+o15774389088395|Family Life Church|40.5458|-83.1152||2209 Marion-Waldo Rd|Marion|OH|43302|(740) 387-7778|http://www.yourfamilylife.org/
+o158560214155538|Sycamore United Church of Christ|40.9470|-83.1697|ucc|300 S Sycamore Ave|Sycamore|OH|44882|(419) 927-9707|http://www.sycamoreucc.net
+o159730082939842|Church of God of Prophecy|40.6058|-83.1272|pentecostal|935 Bryant St|Marion|OH|43302|(740) 223-2886|http://www.cogop.org/
+o160054910735940|Mount Cory United Methodist Church|40.9370|-83.8259|methodist|300 N Main St|Mt Cory|OH|45868|(419) 477-5415
+o1604310243225|Radiant Life Church|40.1090|-83.1715||7100 Post Rd|Dublin|OH|43016|(614) 889-8364|http://radiant.family/
+o160453680633138|Mount Zion Missionary Baptist Church|40.6001|-83.1188|baptist|475 E Fairground St|Marion|OH|43302|(740) 387-6970|http://www.mountzionbaptistchurch.net/map
+o160958175777866|The Church of Pentecost Columbus Westside Assembly|40.0967|-83.1295|pentecostal|500 Metro Pl N|Dublin|OH|43017|(614) 500-2138|http://copcolumbuswest.org/
+o16147584277427|St Paul's Lutheran Church|40.4507|-83.1879|lutheran|200 E Water St|Prospect|OH|43342|(740) 494-2885|http://www.stpaulprospect.webs.com/
+o161730073224593|Martin Luther Lutheran Church|40.8114|-83.0741|lutheran|2984 Knauss Rd|Bucyrus|OH|44820|(419) 562-5115
+o161834829350326|St Paris Community Church Of The Nazarene|40.1768|-83.9838|nazarene|3560 N State RT 235|St Paris|OH|43072|(937) 663-4011|http://nazarene.org/
+o162168928167112|Calvary Bible Baptist Church|40.6515|-83.0981|baptist|1419 Linn Hipsher Rd|Marion|OH|43302|(740) 382-4173
+o16244331322497|Newson Missionary Church|40.0428|-83.9456||9310 Cowpath Rd|St Paris|OH|43072|(937) 964-1594|https://nmclife.org/
+o163368987140187|Mayes Community Temple Church|40.5856|-83.1474||801 Bennett St|Marion|OH|43302|(740) 382-3773|https://www.mychurchevents.com/calendar/74021103/month
+o164164063427453|Life Community Church|40.0330|-83.1348|nondenom|4400 Cemetery Rd|Hilliard|OH|43026|(614) 527-9661|http://www.lifecommunity.com
+o165460180495279|Cornerstone Christian Fellowship|40.0348|-83.1584||4066 Main St|Hilliard|OH|43026|(614) 777-5008|https://tithely.app.link/cornerstone-christian-fellowship
+o16598987436468|Christian Life Church|40.3211|-83.1288||3180 State Rte 37 W|Delaware|OH|43015|(740) 363-5072|http://www.clcdelaware.com/
+o166248069601504|Marion Enterprise Baptist Church|40.6198|-83.1330|baptist|130 Orton St|Marion|OH|43302|(740) 382-1500|https://marionenterprisebaptist.com/
+o166339406484979|First Apostolic Church|40.1024|-83.1767|pentecostal|6477 Eiterman Rd|Dublin|OH|43016|(614) 766-5964|http://www.dublinohiochurch.com/
+o16750286125451|Prospect Methodist Church|40.4519|-83.1890|methodist|203 N Elm St|Prospect|OH|43342|(740) 494-2611|http://prospectmc.org/
+o167958293134279|Holy Name Church|40.0080|-83.0056||154 E Patterson Ave|Columbus|OH|43202|(614) 262-0390|http://www.holynamercc.info/default.htm
+o168370770852013|Saint Andrew Christian Church|40.1229|-83.0696||1985 Swansford Dr|Dublin|OH|43016|(614) 889-0758|http://saintandrewdoc.org/
+o168520690164431|Union Baptist Church|40.4831|-83.3857|baptist|16623 OH-739|Richwood|OH|43344|(740) 943-2278|http://www.unionbaptistwsnc.org/
+o168543592611322|Contrast Church - Upper Arlington|40.0413|-83.0510||4065 Kenny Rd|Upper Arlington|OH|43220|(614) 259-8002|http://www.contrast.church
+o169074981722364|Hi Point Church of Christ|40.3699|-83.7280|churchofchrist|1815 OH-540|Bellefontaine|OH|43311|(937) 592-1976|http://www.hipointcoc.wix.com/hipointcoc
+o170004867580623|Hope Church|40.0881|-83.3120||10040 Lafayette-Plain City Rd|Plain City|OH|43064|(614) 547-3334|http://myhopechurch.co/
+o170228419793921|Light of the World Christian Fellowship|40.0311|-83.1447||4801 Cemetery Rd|Hilliard|OH|43026|(614) 743-8586|http://WWW.lotwcf.org/
+o17050941980760|Community United Calvary|40.4229|-83.3034||273 Race St|Richwood|OH|43344|(740) 943-2590|https://community-united-calvary-oh.hub.biz/
+o171110816770635|Byhalia Friends Church|40.4561|-83.4572|quaker|31654 OH-31|West Mansfield|OH|43358|(937) 982-3561|http://www.byhalia.net/community/byhaliafriends.php
+o171418195337316|Father's House Church|40.2963|-83.0849||420 Park Ave|Delaware|OH|43015|(614) 450-2309|http://www.fhic.org/
+o171493221031919|Silver Creek Church|40.5768|-83.6864||17314 Co Rd 115|Kenton|OH|43326|(419) 674-4460
+o171673572219918|Parkview Assembly of God|40.9552|-83.3971|pentecostal|777 W Findlay St|Carey|OH|43316|(419) 396-7171|http://www.ag.org
+o172354056270854|Iglesia Bíblica del Señor Jesucristo|40.0409|-83.0195||3865 N High St|Columbus|OH|43214|(614) 670-6898||||es
+o173560175192757|Vanlue Community Church|40.9757|-83.4811|nondenom|101 E Main St|Vanlue|OH|45890
+o175008137019727|Galilee Lutheran Church|40.4650|-83.8899|lutheran|301 Lincoln Blvd|Russells Point|OH|43348|(937) 843-3906|http://www.galileeatindianlake.com/
+o175386180733503|Grace Baptist Church|40.5595|-83.1410|baptist|1560 Marion-Marysville Rd|Marion|OH|43302|(740) 387-9012|http://www.gracebaptistmarion.church/
+o176163506591845|Heritage Christian Union Church|40.7627|-83.4524||15738 OH-37|Forest|OH|45843|(419) 273-2089|http://www.heritagecuchurch.com/
+o17616445953576|Grace Brethren Church of Columbus|40.1006|-83.0105|mennonite|6675 Worthington Galena Rd|Worthington|OH|43085|(614) 888-7733|http://www.gracebrethren.org/
+o176183661277800|Iglesia Shalom Columbus|40.0637|-83.0852||2425 Bethel Rd|Columbus|OH|43220|(614) 736-7361||||es
+o177183687404440|Iglesia Hispana De Columbus|40.0250|-83.1178||3500 Mill Run Dr|Hilliard|OH|43026|(614) 641-5247|http://www.iglesiadecolumbus.com/|||es
+o178422290284870|Victory Center Church of God|40.6007|-83.0989|pentecostal|1190 E Fairground Rd|Marion|OH|43302|(740) 387-5722|http://www.victorycentercog.com/
+o179245753840685|Vineyard Christian Fellowship|40.3627|-83.7236|nondenom|624 Township Rd 55|Bellefontaine|OH|43311|(937) 593-0981|http://vineyardcf.org/
+o179384632424497|Agora Church|40.1312|-83.0905||3883 Summit View Rd|Dublin|OH|43016||https://www.agorachurch.org
+o17958592331521|Millerstown Church|40.1573|-83.9210||2431 N Heck Hill Rd|St Paris|OH|43072|(937) 405-8130|https://gofund.me/76f26ae1
+o18003596302579|Renewed Strength Church|40.1100|-83.8412||4194 W US Highway 36|Urbana|OH|43078|(937) 653-4772|http://rschurch.org/
+o180079647983174|Crosswood Methodist Church|40.5605|-83.0847|methodist|1551 Richland Rd|Marion|OH|43302|(740) 389-1210|http://www.crosswoodumc.org/
+o180485474058446|Common Ground Church|40.3532|-83.7572||613 Hamilton St|Bellefontaine|OH|43311||http://www.cgchurch.net/
+o180771112641556|Community Christian Fellowship|40.4506|-83.1873||209 E Water St|Prospect|OH|43342|(740) 494-2222|http://www.prospectccf.com
+o181311863972087|Lifepoint Church - Worthington|40.0973|-83.0154|baptist|6530 Worthington Galena Rd|Worthington|OH|43085|(614) 840-0333|https://www.lifepointohio.com/locations/worthington
+o181374345253193|Christian Assembly Church|40.2493|-83.3734||1003 N Maple St|Marysville|OH|43040|(937) 644-0221
+o182017037969248|Willow Brook at Delaware Run|40.3029|-83.0984||100 Delaware Crossing W|Delaware|OH|43015|(740) 201-5640|https://willow-brook.org/contact/willow-brook-at-delaware-run/
+o182977218166897|MTOI Urbana|40.1511|-83.7361||2815 Clark Rd|Urbana|OH|43078|(937) 772-9009|http://www.mtoi.org/
+o183710654115810|New Harvest Church|40.4485|-83.0759||6989 Waldo-Delaware Rd|Waldo|OH|43356|(740) 206-9636|http://newharvest.church/
+o184278130840758|Rock Church Of Marysville|40.2345|-83.3608||212 Chestnut St|Marysville|OH|43040|(937) 738-7689|http://www.agapemarysville.org/
+o184471271724860|Chroma Columbus|40.0852|-83.1480||5762 Wilcox Rd|Dublin|OH|43016|(614) 653-8085|https://gofund.me/67aa357f6
+o184797623761565|Bellefontaine Seventh Day Adventist|40.3810|-83.7810|adventist|1910 County Road 130|Bellefontaine|OH|43311|(937) 592-2861|http://bellefontaine22.adventistchurchconnect.org/
+o185558722693952|Grace Ame Church|40.3587|-83.7597|methodist|233 S Main St|Bellefontaine|OH|43311|(937) 593-5017
+o185783406722548|Guide Church - North Campus|40.0505|-83.1332|baptist|4770 Britton Pkwy|Hilliard|OH|43026|(614) 451-4500|https://www.guidechurch.com
+o186613894201028|City Campus Church|40.0015|-83.0044||140 E 16th Ave|Columbus|OH|43201|(614) 407-4222
+o186708676683996|It's A Rainbow World|40.2533|-83.7584||215 W Columbus St|West Liberty|OH|43357|(937) 465-6836|http://pcusa.org
+o188722157591546|Blue Ocean Faith Columbus|40.0512|-83.0208||7 W Henderson Rd|Columbus|OH|43214|(614) 725-8827|https://taplink.cc/blueoceancolumbus
+o190466593549880|Berachah Church|40.3341|-83.0735||2440 US Highway 23 N|Delaware|OH|43015|(740) 990-0606|http://placeofblessing.org/
+o191148295405364|Agape Hilliard|40.0286|-83.1852||3912 Alton Darby Creek Rd|Hilliard|OH|43026|(614) 771-9206|http://www.agapehilliard.org/
+o191170352183160|Shield of Faith Church|40.5953|-83.1205||404 N Greenwood St|Marion|OH|43302|(740) 375-6373
+o191551195977883|amity enterprise baptist church|40.0653|-83.2517|baptist|8336 Plain City Georgesville Rd NE|Plain City|OH|43064|(614) 873-8091
+o191795419208122|Christ Temple Church|40.3605|-83.7700||616 W Chillicothe Ave|Bellefontaine|OH|43311|(937) 592-4471|http://christtemplechurch.net
+o192012337972492|Shining Light Baptist Church|40.5871|-83.1236|baptist|294 Mt Vernon Ave|Marion|OH|43302|(740) 361-3916|http://www.slbcmarion.org/
+o192161951946379|First Baptist Church|40.2294|-83.3617|baptist|645 Chestnut St|Marysville|OH|43040|(937) 642-2581|http://fbcmarysville.weebly.com/
+o192634888203391|Magnetic Springs|40.3440|-83.2954||12629 OH-347|Marysville|OH|43040|(937) 348-2835|http://www.westohioumc.org
+o193196629836970|Degraff Free Will Baptist Church|40.3121|-83.9170|baptist|100 E Miami St|Degraff|OH|43318|(937) 585-4463|http://www.degrafffreewillbaptist.com
+o193227184907431|Bridgeport church|40.7447|-83.5998||14734 Township Rd 60 f|Forest|OH|45843
+o194417561196473|Tree of Life Ministries|40.0571|-83.0777||5000 Arlington Centre Blvd|Columbus|OH|43220|(614) 586-1924|http://www.tolcs.org/location.html
+o194669025348149|Sky Farm Chapel|40.2006|-83.2207||13003 Bell Rd|Marysville|OH|43040|(740) 369-4952|http://www.davidredding.net/
+o196030588826550|First Church Of Christ, Scientist|40.0301|-83.0157||3989 N High St|Columbus|OH|43214|(614) 263-1944|http://www.christiansciencecolumbus.com
+o196622461096567|True Faith Church of God|40.6002|-83.1161|pentecostal|599 E Fairground St|Marion|OH|43302|(740) 382-8208
+o196757225746828|New Beginning Fellowship|40.1108|-83.7394||630 E Ward St|Urbana|OH|43078|(937) 653-7042
+o196884201246795|Lighthouse Tabernacle|40.0403|-83.8334||5202 Valley Pike|Urbana|OH|43078|(937) 788-2050|http://www.lighthousetabernacle.com
+o196909131001093|Nevada Community Church|40.8206|-83.1311|nondenom|317 N Main St|Nevada|OH|44849|(740) 482-2830
+o197495272419116|The Promise Church|40.1578|-83.0093||9012 Cotter St|Lewis Center|OH|43035|(740) 549-1716|https://www.thepromisechurch.net
+o197516063027065|New Covenant Church Ohio|40.0509|-83.0493||5965 Westerville Rd|Westerville|OH|43081|(614) 216-6726|http://www.newcovenantohio.org/
+o197760912950962|Open Bible Baptist church|40.5646|-83.1590|baptist|1531 Bellefontaine Ave|Marion|OH|43302|(740) 360-5092
+o198434161126386|The Gathering Church|40.2407|-83.3732||333 N Maple St|Marysville|OH|43040|(937) 993-0710|http://thegathering.online/
+o198731840214009|Rock City Church Hilliard|40.0407|-83.1342||4311 Anson Dr|Hilliard|OH|43026|(614) 859-9064|https://rockcitychurch.tv
+o198776959561690|Fugate Edward Rev|40.5831|-83.3807||617 N Section St|La Rue|OH|43332|(740) 499-3024
+o199709726913793|Bellefontaine Church of Christ|40.3807|-83.7566|churchofchrist|109 Township Rd 217|Bellefontaine|OH|43311|(937) 593-2938
+o200164287212518|Allen Center Baptist Church|40.2436|-83.4785|baptist|17124 Allen Center Rd|Marysville|OH|43040|(937) 642-4163
+o200565502510677|Discover Christian Church|40.0952|-83.0940||2900 Martin Rd #1448|Dublin|OH|43017|(614) 889-1572|http://www.discovercc.org/
+o200676273670495|The Well|40.2511|-83.3722||1126 N Maple St|Marysville|OH|43040||http://thewellnaz.org/
+o200894193970857|Huntsville Presbyterian Church|40.4408|-83.8042|presbyterian|6490 Fruit St|Huntsville|OH|43324|(937) 686-2131|http://www.huntsvillepresbyterianchurch.com/
+o20329059654309|Journey Community Church|40.3071|-83.0909|nondenom|652 W Central Ave|Delaware|OH|43015|(740) 358-0176|http://www.journeydelaware.org/
+o203426588783748|Hilliard Ohio Lutheran Church|40.0005|-83.2017|lutheran|2494 Walker Rd|Hilliard|OH|43026|(614) 873-5081|https://www.abundantlifehilliard.org
+o204214309231519|Veritas Community Church|40.0320|-83.1436|nondenom|4772 Cemetery Rd|Hilliard|OH|43026|(614) 233-1658|https://veritascolumbus.com/
+o205121175490278|Access Church|40.1376|-83.0864||8450 Sawmill Rd|Powell|OH|43065|(614) 602-6174|https://www.accesschurchonline.org
+o205123374262207|Trinity United Church of Christ|40.9938|-83.2571|ucc|8919 OH-53|McCutchenville|OH|44844|(419) 981-5808|http://www.ucc.org
+o206916051678143|Grace Chapel CU Church|40.4900|-83.9939||9491 Santa Fe Line Rd|Wapakoneta|OH|45895|(937) 843-4904
+o206963941385168|Iglesia Puerta de Bendición|40.0247|-83.0033||382 E Weber Rd|Columbus|OH|43202|||||es
+o207129988609542|Heart City Church|40.1088|-83.1006||4150 Tuller Rd|Dublin|OH|43017|(530) 949-0931|https://linktr.ee/heartcitychurchdublin
+o208138698114233|Kenton Church of Christ|40.6613|-83.6060|churchofchrist|10882 OH-53|Kenton|OH|43326|(419) 673-9280|http://www.church-of-christ.org
+o208758400740691|Scioto Valley Christian Church|40.1279|-83.1221||7855 Dublin Rd|Dublin|OH|43017|(614) 718-9744|http://www.valleychristianchurch.org
+o211561049894961|Vertical Church|40.0526|-83.0544||1290 Old Henderson Rd|Columbus|OH|43220|(614) 477-7600|https://www.verticalchurch.life/
+o211577859605032|Shalom Ministries|40.7393|-83.9369||144 N Phillips Rd|Harrod|OH|45854|(419) 649-7715|http://www.openwordministries.com/
+o211868706319577|Kirkpatrick Church of Christ|40.6916|-83.0076|churchofchrist|5154 Columbus-Sandusky Rd N|Marion|OH|43302|(419) 845-2580|http://kirkpatrickchurchofchrist.com/
+o211993128425129|Heartland Baptist Church|40.2297|-83.3022|baptist|13680 Hinton Mill Rd|Marysville|OH|43040|(937) 644-3278|http://www.heartlandbaptist.church/
+o212539422243444|Global Gospel Church|40.2530|-83.0677||410 Bunty Station Rd|Delaware|OH|43015|(740) 368-9142
+o214255147625746|Liberty Baptist Church|40.0292|-83.1318|baptist|3700 Lacon Rd|Hilliard|OH|43026|(614) 594-8140|http://lbchilliard.com/
+o215249502464738|Grace Orthodox Presbyterian Church|40.0676|-83.0460|presbyterian|5099 Postlewaite Rd|Columbus|OH|43235|(614) 451-7610|http://www.gracepres.org
+o215267298093734|Wayside Chapel|40.7968|-83.0048||2341 Kerstetter Rd|Bucyrus|OH|44820|(419) 562-2812|http://www.waysidechapelbucyrus.com/
+o216216129360119|Woodstock church|40.1739|-83.5289||202 W Bennett St|Woodstock|OH|43084|(937) 869-5004
+o216819306008738|Spirit of Love Ministries|40.1796|-83.0136||7500 Green Meadows Dr #3101|Lewis Center|OH|43035|(614) 356-7116|http://www.spiritoflove.church/
+o217976006646831|St.George Marianist Chapel, Indian Lake Ohio|40.4954|-83.8643||9636 Lakeshore Dr E|Huntsville|OH|43324|(937) 842-4902|https://www.marianist.com
+o218282680564888|Life Link Community Church|40.5853|-83.1376|nondenom|248 Olney Ave|Marion|OH|43302|(740) 387-6822|http://www.lifelinkcc.org/
+o220567085042578|Shepherd of Peace Lutheran Church|40.1691|-83.0804|lutheran|520 Village Park Dr|Powell|OH|43065|(614) 786-7226|http://www.shepherdofpeace.org/
+o222068054782127|New Hampshire Community Church|40.5562|-83.9517|nondenom|98 E Market St|New Hampshire|OH|45870|(419) 568-6535|http://newhampshirecommunity.org/
+o222772900995113|New Hope Fellowship|40.6490|-83.6068||129 N Wayne St|Kenton|OH|43326|(419) 674-4977|https://www.kentonnewhope.com
+o223213631106891|United Church of Christ|40.2545|-83.7582|ucc|212 W Newell St|West Liberty|OH|43357|(937) 465-2761|http://wlucc.org/
+o224443798411780|Prospect Baptist Church|40.4524|-83.1893|baptist|213 N Elm St|Prospect|OH|43342|(740) 494-2549|http://www.prospectbaptist.com
+o225242176491480|The Temple of St. Paris|40.1263|-83.9584||122 E Walnut St|St Paris|OH|43072|(937) 492-7456|http://www.templeministries.net/
+o225993796507725|Christ the King Worship Center|40.3704|-83.0743||4701 US Highway 23 N|Delaware|OH|43015|(740) 369-2329|http://www.christthekingworshipcenter.com
+o226106898330377|Old Union Church of Christ|40.2898|-83.4049|churchofchrist|19980 Raymond Rd|Marysville|OH|43040|(937) 642-2180|https://www.oldunionchurchofchrist.org/
+o226337140656245|Living Hope Church Columbus|40.1593|-83.0827||70 Village Pointe Dr|Powell|OH|43065|(937) 738-7114|http://www.lhcolumbus.com/
+o227112475182778|Marysville Grace|40.2754|-83.3743||17240 Amrine-Wood Rd|Marysville|OH|43040|(937) 642-4733|http://www.marysvillegrace.org/
+o227703761737261|Christian Assembly Church|40.2895|-83.3508||19730 Wolford-Maskill Rd|Marysville|OH|43040|(937) 642-6666
+o227922723150626|United Pentecostal Church|40.5820|-83.1311|pentecostal|208 Bellefontaine Ave|Marion|OH|43302|(740) 382-4070|http://www.upci.org
+o228290091695210|St Paul Lutheran Church & Early Childhood Center|40.1156|-83.3916|lutheran|7960 State Route 38|Milford Center|OH|43045|(937) 349-2405|http://stpaulchuckery.church/
+o229036678358978|Carmel Christian Center|40.0870|-83.3267||9986 Amish Pike|Plain City|OH|43064|(614) 873-4544
+o229956308917509|Vision Del Reino|40.5882|-83.1385||465 W Center St|Marion|OH|43302|(740) 244-7296
+o230295747820569|Great Commission Churches|40.1030|-83.0183||6797 N High St Ste 319|Worthington|OH|43085|(614) 840-9900|http://www.gccweb.org
+o230381675089697|Quest Church|40.2716|-83.7627||110 South St|West Liberty|OH|43357|(937) 465-0141|http://www.questcc.church/
+o230660185843123|Grace Baptist Church|40.3219|-83.1377|baptist|3744 State Route 37 W|Delaware|OH|43015|(740) 369-3813|http://www.gbcdeloh.com/
+o231283006057422|Beautiful Savior Lutheran Church|40.1968|-83.1060|lutheran|3924 Home Rd|Powell|OH|43065|(740) 938-4248|https://www.bslcoh.org/
+o231292177961409|Wake Up The World Ministries|40.3663|-83.7474||600 E Brown Ave|Bellefontaine|OH|43311|(937) 592-0717|https://wakeuptheworld.org/
+o231464816332344|Urbana Grace Church|40.1089|-83.7233||191 Community Dr|Urbana|OH|43078|(937) 408-0295|https://www.urbanagrace.org/
+o232012559043748|Victory in the Cross|40.7902|-83.6503||449 W Patterson St|Dunkirk|OH|45836|(419) 231-1982|http://www.victoryinthecross.org/
+o232041364613107|Morral United Methodist|40.6880|-83.2153|methodist|206 W Neff St|Morral|OH|43337|(740) 465-5795
+o232634411478876|Hillcrest Baptist Church|40.3390|-83.7618|baptist|1505 S Main St|Bellefontaine|OH|43311|(937) 593-2851|http://www.hillcrestbellefontaine.com/
+o232749988459163|St. John AME Church|40.1205|-83.0095|methodist|7700 Crosswoods Dr|Columbus|OH|43235|(614) 888-0894|http://www.stjohnameccol.org/
+o234960949769961|Living Light Apostolic|40.2709|-83.4412|pentecostal|18838 Paver Barnes Rd|Marysville|OH|43040|(937) 309-0140|http://livinglightapostolic.com/
+o234993749810627|Rushsylvania Church|40.4598|-83.6659||170 Mill St E|Rushsylvania|OH|43347|(937) 468-2674|http://www.rushchurch.com/
+o235118003880150|Mt. Zion Community Church|40.7758|-83.0555|nondenom|1192 Mt Zion Rd|Bucyrus|OH|44820|(419) 562-4913|http://www.bucyrusmtzioncc.org/
+o235359450494258|Christian Lighthouse Church|40.5949|-83.1240||291 E Mark St|Marion|OH|43302|(740) 360-9845
+o235527998473884|Ostrander Presbyterian Church|40.2658|-83.2148|presbyterian|117 W North St|Ostrander|OH|43061|(740) 666-1226
+o236407161241780|West Ohio Conference of The United Methodist Church|40.0965|-83.0187|methodist|32 Wesley Blvd|Worthington|OH|43085|(614) 844-6200|http://www.westohioumc.org/
+o237802110178303|Grace Ev. Lutheran Church|40.6466|-83.5950|lutheran|40 Washington Blvd|Kenton|OH|43326|(419) 674-4916|http://www.graceomro.com
+o238567782997229|West Mansfield Church of Christ|40.4000|-83.5441|churchofchrist|243 S Main St|West Mansfield|OH|43358|(937) 539-1976
+o238656990869673|Press Church - Powell Campus|40.1636|-83.0874||8794 Big Bear Ave|Powell|OH|43065|(614) 467-0479|https://presschurch.tv
+o23919863709542|Life Net Christian Fellowship|40.1263|-83.7474||142 Dellinger Rd|Urbana|OH|43078|(937) 652-1303|http://lifenetfellowship.org
+o239668509584727|Christian Church in Ohio|40.3443|-83.2541||10335 Maple Dell Rd|Marysville|OH|43040|(614) 433-0343|https://www.ccinoh.com
+o241897810788286|Chapel Hill Church Of God|40.1238|-83.6727|pentecostal|1155 N Ludlow Rd|Urbana|OH|43078|(937) 653-4211
+o242278165591522|Rosedale Network of Churches|40.0794|-83.4563|mennonite|9910 Rosedale Milford Center Rd|Irwin|OH|43029|(740) 857-1234|http://www.rosedalenetwork.org/
+o242487140203822|Damascus Friends Church|40.0753|-83.0262|quaker|28857 Walnut|Columbus|OH|43085|(330) 537-2144|https://dfcnow.org/cr
+o242927768293410|North Broadway United Methodist Church|40.0319|-83.0141|methodist|48 E N Broadway St|Columbus|OH|43214|(614) 268-8626|https://linktr.ee/Northbroadwayumc
+o243044758917118|The Bridge 3CU Church|40.2215|-83.5522||245 E Townsend St|North Lewisburg|OH|43060|(937) 645-5820|http://thebridge3cu.church/
+o24364697619592|Lifepoint Church|40.1838|-83.0226||7404 Graphics Way|Lewis Center|OH|43035|(614) 840-0333|http://lifepointohio.com/
+o243655300443324|Cable United Methodist Church|40.1705|-83.6309|methodist|5779 Fillmore St|Cable|OH|43009|(937) 653-5059|http://cableumc.weebly.com/
+o244433745008831|Presbytery of Scioto Valley|40.0462|-83.0208||4131 N High St|Columbus|OH|43214|(614) 847-0565|http://psvonline.org/
+o24501969414550|Kirkpatrick Liberty Methodist Church|40.6953|-83.0065|methodist|5406 Columbus Sandusky Rd N|Marion|OH|43302
+o245756606506295|Journey Community Church|40.1070|-83.2905|nondenom|11100 Lafayette Plain City Rd|Plain City|OH|43064|(614) 873-4513|http://www.discoverjourneycc.com/
+o24587660152150|Forest Church Of God|40.8017|-83.5131|pentecostal|109 W Lima St|Forest|OH|45843|(419) 310-5420|https://www.forestcog.com/
+o246536270512470|Rushsylvania United Methodist Church|40.4624|-83.6731|methodist|152 Rush St|Rushsylvania|OH|43347|(567) 674-3889|http://www.rushsylvaniaumc.org
+o246595867632695|The Temple of Quincy|40.3002|-83.9683||201 Main St|Quincy|OH|43343||http://www.templeministries.net/
+o247725505275499|Oakland United Methodist Church|40.5736|-83.1444|methodist|835 Bellefontaine Ave|Marion|OH|43302|(740) 383-3088|http://umc.org/
+o247753677857645|United Methodist Church|40.4213|-83.8862|methodist|8088 Co Rd 54 #0134|Lewistown|OH|43333|(937) 686-8355|http://ltumc.com/
+o247922059514233|NW Kids|40.0327|-83.1894||6639 Scioto Darby Rd|Hilliard|OH|43026|(614) 876-7882|http://nwbible.org/kids
+o248537325702049|Holy Cross Orthodox Church|40.1099|-83.0052|orthodox|330 E Wilson Bridge Rd|Worthington|OH|43085|(614) 738-5948|http://signofthecross.church
+o249380177053364|Bellefontaine Open Bible|40.3588|-83.7521||516 Eastern Ave|Bellefontaine|OH|43311|(937) 844-6721|http://openbible.org
+o250915665911430|Belle Center UPC|40.5057|-83.7515||202 Walnut St|Belle Center|OH|43310|(937) 464-2695|http://www.bellecenterupc.com/
+o252183691914864|New Hope Delaware|40.2893|-83.0658||74 Wootring St|Delaware|OH|43015|(740) 272-1961|http://www.newhopedelaware.org/
+o252438837768854|Hope Presbyterian Church|40.0081|-83.0285|presbyterian|2201 Fred Taylor Dr|Columbus|OH|43210|(614) 526-4194|http://hopechurchcolumbus.org/
+o252873041230110|Oasis Ministries|40.4526|-83.4565||20529 Treaty Line Rd|West Mansfield|OH|43358|(937) 982-9277|http://oasisministrieschurch.com
+o253308601711468|Faith Lighthouse Pentecostal Church|40.6867|-83.4973|pentecostal|19923 OH-67|Kenton|OH|43326
+o253796861508945|Radnor United Church of Christ|40.3838|-83.1508|ucc|4407 OH-203|Radnor|OH|43066|(740) 595-3507|http://www.church-of-christ.org
+o254782239931695|Darby Grace Brethren Church|40.1115|-83.2906|mennonite|11672 Lafayette Plain City Rd|Plain City|OH|43064|(614) 504-6800|http://www.darbygrace.org/index.html
+o254855702150883|Mount Cory Church of Faith|40.9370|-83.8238||300 N Main St|Mt Cory|OH|45868|(419) 859-3779
+o25494400673971|Bethany Baptist|40.2684|-83.2273|baptist|9265 Marysville Rd|Ostrander|OH|43015|(614) 207-7618
+o255028647372146|El Shaddi Community Church of God|40.1511|-83.7361|pentecostal|2815 Clark Rd|Urbana|OH|43078|(937) 652-4054
+o255393981711648|New City Fellowship|40.5769|-83.1458||675 Uncapher Ave|Marion|OH|43302|(740) 207-2349|http://newcitymarion.com/
+o256393645180961|Faith Tabernacle Church|40.0941|-83.7004||2730 OH-29|Urbana|OH|43078|(937) 653-3247|http://www.ftcurbana.com/
+o256549845894515|Great Commission International Church|40.0643|-83.0691||1900 Bethel Rd|Columbus|OH|43220|(740) 881-2929
+o256562035941570|Kenton Alliance Church|40.6440|-83.5872||15436 State Route 309|Kenton|OH|43326|(419) 674-4510|http://www.cmalliance.org
+o256618326948849|Jerusalem Second Baptist Church|40.0952|-83.7578|baptist|1036 S High St|Urbana|OH|43078|(937) 653-8171|http://www.j2bc.com
+o257004104293660|Just North UCC|40.0569|-83.0730|ucc|2040 Henderson Rd|Columbus|OH|43220|(614) 451-1835|http://www.justnorthucc.org/
+o257148175377551|Indian Lake Community Church|40.4705|-83.8907|nondenom|121 N Orchard Island Rd|Russells Point|OH|43348|(937) 843-5636|http://indianlakecommunitychurch.org/
+o257503353080874|Summit on 16th United Methodist Church|40.0016|-83.0060|methodist|82 E 16th Ave|Columbus|OH|43201
+o258140540142883|United Bethel Mennonite Church|40.1087|-83.2870|mennonite|11342 Lafayette Plain City Rd|Plain City|OH|43064|(614) 873-5112|http://unitedbethel.com
+o258403789857944|Movement Church @ YMCA|40.0428|-83.1811||4515 Cosgray Rd|Hilliard|OH|43026|(614) 219-9182|http://movementcolumbus.com
+o258529091830357|West Berlin Presbyterian Church|40.2562|-83.0087|presbyterian|2911 Berlin Station Rd|Delaware|OH|43015|(740) 362-5305|http://westberlinpc.info/
+o259716693566592|New City Presbyterian Church|40.0353|-83.1583|presbyterian|4087 Main St|Hilliard|OH|43026|(614) 742-7885|http://www.newcityhilliard.org
+o259957011970983|Watkins Community Church|40.2118|-83.2470|nondenom|10837 Watkins Rd|Marysville|OH|43040|(937) 402-2338
+o260114515261667|Only Believe Mnstries Chrstian|40.6380|-83.6065||809 S Detroit St|Kenton|OH|43326|(419) 675-0027|http://www.obmcckenton.org
+o261607857655330|Church on Detroit|40.3540|-83.7626||534 Detroit St S|Bellefontaine|OH|43311|(937) 935-8818|http://churchondetroit.com/
+o262423990194988|Our Lady of Lourdes Catholic Church Marysville|40.2354|-83.3667|catholic|1033 West|Marysville|OH|43040|(937) 644-6020|http://olol.cc/
+o263367239020447|Marysville Christian Church|40.2492|-83.3535||17000 Waldo Rd|Marysville|OH|43040|(937) 642-9838|http://www.marysvillechristian.org/
+o263465563174297|Solid Rock Baptist Church|40.3633|-83.7886|baptist|1470 W Sandusky Ave|Bellefontaine|OH|43311|(937) 844-1400|http://www.solidrockbaptistchurch.info
+o264324458008695|Haven Community Church|40.2532|-83.4313|nondenom|20350 Northwest Pkwy|Marysville|OH|43040|(937) 471-5859|http://www.havencommunitychurch.org/
+o264762509672093|First Assembly of God|40.3208|-83.7598|pentecostal|2833 US-68 S|Bellefontaine|OH|43311|(937) 593-4778|http://bellefontainefirstfamily.org/
+o264956421821583|Marion Wesleyan Methodist Church|40.6155|-83.0810|methodist|1828 Marion-Williamsport Rd E|Marion|OH|43302|(740) 382-2007|http://www.mwmchurch.com
+o265234023752395|The Church of Pentecost Columbus West|40.0970|-83.0043|pentecostal|6465 Proprietors Rd|Worthington|OH|43085|(909) 327-8170
+o265810951849207|Marysville Free Will Baptist Church|40.2392|-83.3559|baptist|280 N Cherry St|Marysville|OH|43040|(937) 644-9645|https://marysvillefwbchurch.wixsite.com/marysvillefwbchurch
+o266048441998526|Patterson United Methodist Church|40.7811|-83.5273|methodist|204 W Main St|Patterson|OH|45843|(419) 273-2189
+o266161475794658|Pentecostal Believers in Christ|40.5937|-83.1300|pentecostal|347 N Main St|Marion|OH|43302
+o267345173332658|Rise Christian Church|40.5416|-83.1362||2434 Smeltzer Rd|Marion|OH|43302|(740) 725-1333|https://www.facebook.com/risechurchohio
+o267981452295957|Apostolic Sanctuary|40.0307|-83.8817|pentecostal|6976 Terre Haute Rd|Urbana|OH|43078|(937) 215-7022
+o268647201071963|True Word Tabernacle|40.8941|-83.8898||104 E Elm St|Bluffton|OH|45817|(419) 358-1460|http://www.church.re/company-true-word-tabernacle-in-bluffton-oh-141729
+o269046920921247|Ibada ya Kiswahili Columbus|40.0744|-83.0176||35 E Stanton Ave|Columbus|OH|43214|(614) 500-3873
+o270542144875842|Church of Our Saviour|40.0709|-83.5546||56 S Main St|Mechanicsburg|OH|43044|(937) 653-3497|http://www.nmvec.org/
+o271456940732958|Christian Church In Ohio|40.1183|-83.0066||355 E Campus View Blvd Ste 110|Columbus|OH|43235|(614) 433-0343|http://www.ccinoh.org
+o273781710644255|House of Faith Worship Center|40.2410|-83.3458||16509 Square Dr|Marysville|OH|43040|(937) 407-1647|http://houseoffaithworshipcenter.com/
+o274422664594480|North Greenfield United Methodist Church|40.3784|-83.5897|methodist|9609 Co Rd 2|West Mansfield|OH|43358|(937) 355-6091|http://umc.org
+o274756972516780|Newstart Community Church|40.1597|-83.0715|nondenom|168 E Olentangy St|Powell|OH|43065|(614) 785-9908|http://newstart4u.org
+o274884094150304|Quest Community Church|40.4686|-83.8694|nondenom|8081 State Route 366|Russells Point|OH|43348|(937) 810-0808|https://www.questindianlake.com/
+o275450378729087|Berean Bible Church|40.1209|-83.1205|nondenom|7541 Dublin Rd|Dublin|OH|43017|(614) 889-5911|http://www.bereandublin.com/
+o275494105676168|North Community Lutheran Church|40.0629|-83.0163|lutheran|114 Morse Rd|Columbus|OH|43214|(614) 888-1955|http://www.northcommunity.org
+o275729701952669|Kenny Fishinger|40.0241|-83.0443||1130 Fishinger Rd|Columbus|OH|43221|(614) 451-4886|http://www.fandk.org/contact-us
+o276043111305762|Fountain Of Eternal Life Ministries|40.5980|-83.1116||750 Kentucky Ave|Marion|OH|43302|(740) 870-6617
+o276984844470374|Trinity Chapel Church of Christ|40.1783|-83.4380|churchofchrist|77 W Center St|Milford Center|OH|43045|(937) 349-3281|http://www.trinitychapel3cu.org/
+o278679179918496|Heritage Bible Church|40.6146|-83.1288|nondenom|193 Marion-Williamsport Rd E|Marion|OH|43302|(740) 382-6248|http://www.shapinglives.org
+o279215124519069|Berea Baptist Church|40.6417|-83.6140|baptist|316 Park Ave|Kenton|OH|43326|(937) 594-0548
+o279998490040192|Hilliard Christian Assembly|40.0380|-83.1447||4751 Northwest Pkwy|Hilliard|OH|43026|(614) 315-2255|http://www.hilliardca.org/
+o28310607424073|Scioto Ridge United Methodist Church|40.0482|-83.1050|methodist|4343 Dublin Rd|Hilliard|OH|43026|(614) 876-4343|http://www.srumc.org/
+o28836144006773|All Souls Reformed Church|40.5299|-83.2110|reformed|228 Main St|Green Camp|OH|43322|(740) 528-2092|https://open.spotify.com/show/033g1kmWgi72gHcwCrEZXm
+o2906947640193|Marion Bible Fellowship|40.5794|-83.1063|nondenom|590 Forest Lawn Dr|Marion|OH|43302|(740) 883-3839|http://www.marionbible.com/
+o29102919466496|Eastside Church of Christ|40.2825|-83.0344|churchofchrist|1375 Curve Rd|Delaware|OH|43015|(740) 815-8825|http://www.church-of-christ.org
+o32568491978213|Trinity New Hope|40.9596|-83.7856|methodist|208 N Main St|Rawson|OH|45881|(419) 306-0233|https://www.youtube.com/@TrinityNewHopeChurch
+o34179729417873|True Life Church|40.5944|-83.1279||374 N Main St|Marion|OH|43302|(740) 751-5565|http://www.truelifemarion.com
+o34211689365319|Heart City Church|40.0761|-83.1563||5400 Avery Rd|Dublin|OH|43016||https://www.heartcity.church
+o35556541592239|Highpoint Nazarene Church|40.2787|-83.0609|nazarene|795 Pollock Rd|Delaware|OH|43015|(740) 363-1754|http://www.highpointnaz.org/
+o35820433296865|Vineyard Church of Marysville|40.2384|-83.3815|nondenom|913 W 5th St|Marysville|OH|43040|(937) 642-1009|http://www.vineyardmarysville.org
+o36081231519168|Liberty Baptist Church|40.5876|-83.1252|baptist|232 E Church St|Marion|OH|43302|(740) 223-3330|http://libertybaptistmarionohio.org/
+o36412572233203|Bethesda Fellowship|40.0935|-83.3094||5260 Converse Huff Rd|Plain City|OH|43064|(614) 873-3173
+o37868178566505|Marion Seventh-day Adventist Church|40.5798|-83.1350|adventist|540 Windsor St|Marion|OH|43302|(740) 383-9800|http://www.marionadventist.church/
+o3800631129448|Hi-Point|40.3470|-83.7667||311 County Road 11|Bellefontaine|OH|43311|(937) 935-5752|https://www.paypal.com/cgi-bin/webscr
+o38039010958543|Jubilee Mennonite Church|40.3638|-83.7726|mennonite|820 W Sandusky Ave|Bellefontaine|OH|43311|(937) 592-8101|http://www.jubileemennonite.com/
+o38456721419481|Sacred Heart Church|40.1260|-83.9585|catholic|121 E Walnut St|Saint Paris|OH|43072|(937) 663-0399|http://champaigncatholics.org
+o38807307189475|Lakeside Hope|40.5207|-83.8896||11630 Township Road 93|Lakeview|OH|43331||http://www.hope4lakeside.com/
+o39108880803153|Christ United Methodist|40.4806|-83.9237|methodist|110 Brown St|Lakeview|OH|43331|(937) 843-3029
+o39702306413080|Logos Christian Ministries|40.5986|-83.1491||582 Lee St|Marion|OH|43302|(740) 223-1515|http://www.LOGOSCHRISTIANMINISTRIES.COM/
+o40342443361968|Abundant Life Assembly of God|40.6447|-83.5947|pentecostal|1010 E Franklin St|Kenton|OH|43326|(419) 675-3120|http://www.alagkenton.com/
+o4132335694557|East Liberty Church of Christ|40.3301|-83.5836|churchofchrist|9504 Foundry Rd|East Liberty|OH|43319|(937) 666-6771|http://www.church-of-christ.org
+o42723041919667|New Covenant Fellowship|40.5913|-83.1273||224 N State St|Marion|OH|43302|(740) 375-0229|http://newcovenantchurchmarionohio.webstarts.com
+o43576052220033|First Christian Church|40.1160|-83.7531|disciples|113 Orange St|Urbana|OH|43078|(937) 653-5144|http://www.urbanafcc.org/
+o4369386989994|Calvary Baptist Church|40.3750|-83.7521|baptist|1140 Rush Ave|Bellefontaine|OH|43311|(937) 599-4775|http://www.calvarybellefontaine.org/
+o4492245083352|New Destiny Bellefontaine|40.3457|-83.7618||1126 S Main St|Bellefontaine|OH|43311|(937) 209-1479|http://newdestinymarysville.com/bellefontaine
+o45772175192289|Only Believe|40.1006|-83.7546||701 S Walnut St|Urbana|OH|43078||http://urbanachurch.com/
+o47342820410|Columbus Bible Chapel|40.2162|-83.0851||6000 Liberty Rd N|Powell|OH|43065|(614) 763-0560|http://www.columbusbiblechapel.org
+o47543941793796|North Lewisburg Methodist Church|40.2230|-83.5544|methodist|124 E Maple St|North Lewisburg|OH|43060|(937) 747-2191|http://www.nlumcoh.org/
+o48130679076972|Powell United Methodist Church|40.1565|-83.0526|methodist|825 E Olentangy St|Powell|OH|43065|(614) 847-3703|http://www.powellumc.org/
+o4814397568712|Mill Creek Baptist Church|40.2666|-83.2167|baptist|59 N 4th St|Ostrander|OH|43061|(740) 567-6787|https://www.millcreekbaptistohio.org/
+o48181175901618|Faith Hope Love House of Prayer|40.0662|-83.0460||4983 Postlewaite Rd|Columbus|OH|43235|(614) 589-5345|http://www.fhlhop.com/
+o4922896422553|Delaware Bible Church|40.2806|-83.0708|nondenom|45 Belle Ave|Delaware|OH|43015|(740) 369-3557|http://www.delawarebible.org/
+o50211932009065|Central Baptist Church|40.5341|-83.1037|baptist|2816 Marion-Waldo Rd|Marion|OH|43302|(740) 389-4108|http://cbmarion.org/
+o50222221183279|Freewill Baptist Church|40.1732|-83.5311|baptist|332 W Bennett St|Woodstock|OH|43084|(937) 826-3253|http://woodstockfwb.com
+o50988000635374|Stantontown Advent Christian Church|40.1565|-83.2682||527 County Road 24|Marengo|OH|43334
+o51547962971612|Church on Como|40.0282|-83.0141||29 E Como Ave|Columbus|OH|43202|(614) 600-6980|http://www.churchoncomo.com/
+o51711639596288|New Hope Church of Urbana|40.1167|-83.7587||531 Hagenbuch St|Urbana|OH|43078|(937) 484-5826|http://newhopechurchofurbana.placeweb.site
+o51763521047361|MPC Kids|40.0634|-83.0849||2425 Bethel Rd|Columbus|OH|43220|(614) 451-8745|http://meadowpark.org/
+o5221160065294|Iglesia Amor Cristiano|40.0783|-83.1726||6700 Rings Rd|Dublin|OH|43016|(614) 761-3580|http://directoryofministries.northwestchapel.org/hispanic.htm|||es
+o52322943895847|Shiloh Mennonite Church|40.0471|-83.3879|mennonite|7521 Woods and West Ave|London|OH|43140|(740) 857-1244|http://www.shilohmc.org/
+o54378266362179|Second Baptist Church|40.2932|-83.0755|baptist|55 Ross St|Delaware|OH|43015|(740) 362-4893|http://the2nd.com
+o54842090488678|Dublin Presbyterian Church|40.1220|-83.1457|presbyterian|5775 Dublinshire Dr|Dublin|OH|43017|(614) 793-8694|http://www.dublinpresbyterian.org/
+o55971100439415|Northwest Chapel|40.0786|-83.1731||6700 Rings Rd|Dublin|OH|43016|(614) 761-0363|https://linktr.ee/northwestchapel
+o56206800783922|Iglesia El Shaddai Kenton|40.6492|-83.6106||127 N Market St|Kenton|OH|43326|(567) 674-5089||||es
+o56515711429123|Alger First United Methodist Church|40.7108|-83.8437|methodist|101 Montville St|Alger|OH|45812|(419) 757-3771|https://sites.google.com/view/firstmethodistchurchalger/home
+o57521250866179|BGC Student Ministries|40.3295|-83.7615||2220 S Main St|Bellefontaine|OH|43311||https://bellefontainegrace.org/
+o57611682801494|Church of the Real Messiah|40.0090|-83.0008||340 E Oakland Ave|Columbus|OH|43202
+o58138888949820|Bible Baptist Church|40.2326|-83.3631|baptist|404 S Oak St|Marysville|OH|43040|(937) 642-6400|http://www.bbcmarysville.com
+o58586698176908|Richwood Church of Christ|40.4312|-83.2587|churchofchrist|29063 Sivey Rd|Richwood|OH|43344|(740) 943-3643|http://www.richwood.church/
+o58966801972532|Marion First Free Will Baptist Church|40.5620|-83.1601|baptist|1449 Crissinger Rd|Marion|OH|43302|(740) 382-0462
+o59653334389172|GRACEPOINT Sanctuary|40.1326|-83.0951||3950 Summit View Rd|Dublin|OH|43016|(614) 437-2033
+o59662697437168|Greater Ohio District|40.0948|-83.1525||5930 Wilcox Pl|Dublin|OH|43016|(614) 718-9031|http://www.gowesleyan.org/
+o607947284438|DelCo Alliance Church|40.2855|-83.0686||425 S Sandusky St #3|Delaware|OH|43015|(317) 385-3432|https://www.delcoalliance.org/
+o62271968716188|Christ Love Fellowship - Tamil Church|40.1162|-83.1330||7195 Coffman Rd|Dublin|OH|43017|(614) 817-2139|http://www.clfcolumbus.com/
+o63073276960418|Grace Church Lake Campus|40.4372|-83.9048||Northside Entrance (Sundays Only|Lewistown|OH|43333|(937) 210-5145|https://linktr.ee/lakecampus
+o63164624716988|Eastside Mission Church|40.3072|-83.0555||32 Joy Ave|Delaware|OH|43015|(740) 369-0057|http://www.EastsideMissionChurch.com/
+o64112785017818|Harvest Church-The Living God|40.5906|-83.1449||200 Senate St|Marion|OH|43302|(740) 382-1987
+o64596728903036|Lakeview Missionary Church|40.4873|-83.9240||255 N Oak St|Lakeview|OH|43331|(937) 843-2980|http://www.ecdistrict.org
+o65852093324011|Columbus Catholic Women's Conference|40.0545|-83.0735|catholic|1985 Henderson Rd # 180|Upper Arlington|OH|43220||http://www.columbuscatholicwomen.com
+o66156420386192|Gethsemane Evangelical Lutheran Church|40.5872|-83.1255|lutheran|219 E Church St|Marion|OH|43302|(740) 375-0599|http://gethsemanemarion.church/
+o67348141911381|Connection Christian Church|40.0393|-83.1558||4300 Avery Rd|Hilliard|OH|43026|(614) 876-6136|https://www.youtube.com/@connectionchristianchurch614
+o6767631515675|Delaware City Vineyard|40.3075|-83.0891|nondenom|32 Troy Rd|Delaware|OH|43015|(740) 362-6383|http://www.DelawareCityVineyard.org/
+o69019327157362|Millcreek Church of Christ|40.3541|-83.5143|churchofchrist|24956 Lunda Rd|Raymond|OH|43067|(937) 246-2705|https://youtube.com/@millcreekchurchraymond5364
+o69115666803667|Delaware God’s Missionary Church|40.3097|-83.0648||380 N Union St|Delaware|OH|43015
+o69184480178653|Marseilles Presbyterian Church|40.7000|-83.3923|presbyterian|20197 Broadway St|Upper Sandusky|OH|43351
+o69408051124754|Chroma Columbus|40.1082|-83.0811||7400 Safelite Way|Columbus|OH|43235||https://gofund.me/67aa357f6
+o69472748735445|Radnor Baptist Church|40.3860|-83.1465|baptist|4050 Radnor Rd|Radnor|OH|43066|(740) 595-3462|http://www.radnorbaptistchurch.com
+o69476407471546|Indian Lake Baptist Church|40.4844|-83.9278|baptist|330 W Lake St|Lakeview|OH|43331|(937) 842-5977|http://www.indianlakeoh.com/
+o69670907013092|Iglesia de Cristo de Columbus|40.0240|-83.0442||1130 Fishinger Rd|Columbus|OH|43221|(614) 554-4282||||es
+o70297343001692|Richland Road Church of Christ|40.5749|-83.0978|churchofchrist|535 Richland Rd|Marion|OH|43302|(740) 389-1017|https://linktr.ee/richlandroadcofc
+o70869054587962|Young Timothy Christian Fellowship|40.0164|-83.0041||283 E Duncan St|Columbus|OH|43202|(614) 306-9918|http://www.ytcf.org/
+o71726836876515|Richwood Church|40.4239|-83.3204||13235 OH-47|Richwood|OH|43344|(706) 594-1052
+o72283581300482|De Graff Methodist|40.3212|-83.9199|methodist|1839 County Road 24 S|Degraff|OH|43318|(937) 585-4060|http://www.degraffumc.org/contact.html
+o72633425720835|Columbus Center For Spiritual Living|40.0912|-83.0554||2436 W Granville Rd|Columbus|OH|43235|(614) 216-0340|http://www.spirituallivingcolumbus.org
+o72947270711210|Ada Family Center|40.7704|-83.8223||111 Central Ave|Ada|OH|45810|(419) 235-7307|http://afc4jc.com/
+o73015113435566|Living Water Apostolic Church|40.6336|-83.6100|pentecostal|14241 Harris St|Kenton|OH|43326|(419) 673-1358|http://kentonlivingwater.com/DEFAULT.ASPX
+o73136630396427|Victory In Truth Ministries|40.7204|-83.0514||485 OH-4|Bucyrus|OH|44820|(419) 563-9565
+o73555537367972|Bellefontaine FUMC|40.3630|-83.7600|methodist|201 N Main St|Bellefontaine|OH|43311|(937) 592-9651|http://www.bellefontainefirstumc.org/
+o77804719760411|Community Bible Church, Arlington, OH|40.9132|-83.6506|nondenom|22022 State Route 68|Arlington|OH|45814|(419) 365-5765|http://www.cbcforu.com/
+o78357776045015|Alger Assembly of God|40.7178|-83.8419|pentecostal|7050 State Route 235|Alger|OH|45812|(419) 757-4501|http://www.AlgerAG.com/
+o80502201059779|Grace Harvest Community Church|40.5891|-83.1311|nondenom|127 N Prospect St # 206|Marion|OH|43302|(740) 223-7000|https://grace-harvest-community-church.hub.biz
+o80780314708284|Winners Christian Ministry|40.0970|-83.0043||6465 Proprietors Rd|Worthington|OH|43085|(614) 843-0959|http://www.voiceofwinners.org
+o83103209820018|Columbus Indian Church|40.0663|-83.0466||4983 Postlewaite Rd|Columbus|OH|43235|(614) 357-4817|http://columbusindianchurch.org/
+o83643095831471|Victory Seventh-Day Adventist Church|40.1565|-83.0176|adventist|9191 Columbus Pike|Lewis Center|OH|43035|(740) 363-1764|https://victory.seventhdayadventist.church/
+o83927088938627|Church of Christ In Christian|40.3483|-83.7922|churchofchrist|1669 County Road 11|Bellefontaine|OH|43311|(937) 599-5718|http://www.bellefontainechurch.com/
+o84034603703928|First Church of God|40.3715|-83.7360|pentecostal|1000 E Brown Ave|Bellefontaine|OH|43311|(937) 592-2546|http://www.bfcog.org/
+o86370372697998|Northside Baptist Church|40.1692|-83.0757|baptist|8901 Liberty Rd N|Powell|OH|43065||http://northsidecolumbus.church/
+o88109919625131|United Church of Christ In Christian|40.1234|-83.7493|ucc|1115 N Main St|Urbana|OH|43078|(937) 653-5817|http://www.urbanacccu.org/
+o88549142533106|Episcopal Holy Trinity Church|40.3621|-83.7563|episcopal|240 E Sandusky Ave|Bellefontaine|OH|43311|(937) 592-9686
+o89569759086334|Delaware Church of Christ|40.3210|-83.1265|churchofchrist|71 OH-203|Delaware|OH|43015|(740) 363-1757|http://www.delawarechurch.org/
+o90022817167350|Ostrander United Methodist Church|40.2661|-83.2158|methodist|166 W North St|Ostrander|OH|43061|(740) 666-7205|https://www.ostranderumc.org
+o90284368899250|Harvest Time Chapel|40.9733|-83.4736|pentecostal|21162 Township Road 171|Vanlue|OH|45890|(419) 387-7347
+o90610623476752|Somersville Evangelical Friends Church|40.3993|-83.4122|quaker|27522 OH-31|Raymond|OH|43344
+o91179986372306|Luso Brazilian Seventh-day Adventist Church|40.0801|-83.1219|adventist|5626 Frantz Rd|Dublin|OH|43017|(614) 698-9978
+o91213693080825|University Baptist Church|40.0063|-83.0103|baptist|50 W Lane Ave|Columbus|OH|43201|(614) 294-6333|http://www.ubccolumbus.org/
+o91683563475559|First Community Church|40.0302|-83.1054|nondenom|3777 Dublin Rd|Columbus|OH|43221|(614) 488-0681|http://fcchurch.com/k-5
+o92683938857124|MarionNaz|40.5867|-83.1330||233 W Church St|Marion|OH|43302|(740) 383-6022|https://www.marionnaz.org/
+o9327271656994|Warrensburg United Methodist Church|40.3059|-83.1679|methodist|1025 State Route 257 S|Delaware|OH|43015|(740) 369-6044|http://gbcdeloh.com
+o94023812219435|Journey Church Columbus|40.1136|-83.1920||8500 Memorial Dr|Plain City|OH|43064|(614) 561-7599|http://journeychurchcolumbus.org/
+o94024266294593|Church of the Redeemer|40.1313|-83.0906||3883 Summit View Rd|Dublin|OH|43016|(614) 766-5030|http://www.redeemermoravian.org/
+o94264318215020|Good News Church|40.1594|-83.0881||478 W Olentangy St|Powell|OH|43065|(937) 243-5447|http://www.goodnewsfamily.org/
+o94683940177927|Lewis Center United Methodist Church|40.2004|-83.0151|methodist|1081 Lewis Center Rd|Lewis Center|OH|43035|(740) 548-5549|http://www.lewiscenterumc.org/
+o948695625709|First Assembly of God|40.7902|-83.6507|pentecostal|457 W Patterson St|Dunkirk|OH|45836|(419) 759-2223|http://www.ag.org/
+o95040371551753|Pandora Missionary Church|40.9505|-83.9703||300 Rocket Ridge|Pandora|OH|45877|(419) 384-3154|http://www.pandoramc.org/
+o95438999175978|Emanuel United Church of Christ|40.7895|-83.2073|ucc|Emanuel Cemetery|Upper Sandusky|OH|43351|(419) 294-4144|http://www.themudchurch.com/
+o96554868119539|Gospel Fellowship Church|40.9506|-83.7791||5924 County Road 37|Rawson|OH|45881|(419) 963-4613|http://gospelfellowship.org
+o96587520628698|Pleasant Hill Primitive Baptist Church|40.1154|-83.7643|baptist|615 N Oakland St|Urbana|OH|43078|(937) 653-6912
+o97261000728143|Centerpoint Church|40.1754|-83.0119||7750 Green Meadows Dr Ste B|Lewis Center|OH|43035|(740) 548-5190|http://www.cpchurch.com
+o97900585100092|Middleburg Community Church|40.2906|-83.5832|nondenom|11824 OH-287|East Liberty|OH|43336|(937) 666-2844|http://www.middleburgmc.com/
+o99621852789462|Gathering Place Christian|40.5825|-83.0951||1300 Mt Vernon Ave|Marion|OH|43302|(740) 341-2999|http://mytgp.org/
+r14032987|First Lutheran Church|40.3630|-83.7618|lutheran|208 W Sandusky Ave|Bellefontaine|OH|43311|(937) 592-7699|http://www.flcbellefontaine.org/
+r6306332|Northwest Christian Church|40.0243|-83.0479||1340 Fishinger Rd|Upper Arlington|OH|43221|(614) 457-6290|http://www.northwestchristian.org/
+r6621169|Lord of Life Lutheran Church|40.0911|-83.0561|lutheran|2480 West Dublin Granville Road|Columbus|OH|43235|(614) 889-2292|http://www.acceptingall.com/
+r7809355|Saint Stephen's Episcopal Church|40.0041|-83.0097|episcopal|30 W Woodruff Ave|Columbus|OH|43210|(614) 294-3749|https://www.youtube.com/@saintstephensepiscopalchur7829/streams
+r7935011|Overbrook Presbyterian Church|40.0464|-83.0215|presbyterian|4131 N High St|Worthington|OH|43214|(614) 261-1040|http://www.overbrookchurch.org/
+r8055014|Saint Michael Catholic Church|40.0778|-83.0180|catholic|5750 N High St|Riverlea|OH|43085|(614) 885-7814|https://www.saintmichael-cd.org/
+w1004059460|Marysville Nazarene Church|40.2512|-83.3722|nazarene|1126 N Maple St|Marysville|OH|43040|(937) 642-5496|http://www.marysvillenazarene.org
+w1024967421|Goshen Church|40.3288|-83.6624|quaker|5527 County Road 153|Zanesfield|OH|43360|(937) 592-4933
 w1041571094|Middleburg United Methodist Church|40.2906|-83.5831|methodist||North Lewisburg|OH
-w1044778649|Grace Bretheren of Powell|40.1893|-83.0803|||Powell|OH
+w1044778649|Grace Bretheren of Powell|40.1893|-83.0803||7600 Liberty Rd N|Powell|OH|43065|(740) 881-6200|https://gracepowellchurch.com/
 w1052860037|Church of Christ|40.2382|-83.3816|churchofchrist||Marysville|OH
-w1052861623|Allen Chapel African Methodist Episcopal Church|40.2381|-83.3703|methodist|260 West 4th Street|Marysville|OH|43040
+w1052861623|Allen Chapel African Methodist Episcopal Church|40.2381|-83.3703|methodist|260 West 4th Street|Marysville|OH|43040|(937) 644-9208|http://unioncountylaw.net
 w1095590500|Quickstep Pentecostal Church of God|40.6598|-83.8414|pentecostal||Alger|OH
 w1174904580|St. Gregory of Nyssa Orthodox Church|40.0088|-83.0011|orthodox|2219 Summit Street|Columbus|OH|43201|(614) 261-6006|https://stgregs.info/|Su 09:30
-w1195431823|Fellowship Lutheran Church|40.1151|-83.0894|lutheran|7350 Sawmill Road|Columbus|OH|43235
-w1198820436|Glen Echo United Presbyterian Church|40.0188|-83.0061|presbyterian||Columbus|OH
+w1195431823|Fellowship Lutheran Church|40.1151|-83.0894|lutheran|7350 Sawmill Road|Columbus|OH|43235|(614) 889-0113|http://flccolumbus.com/
+w1198820436|Glen Echo United Presbyterian Church|40.0188|-83.0061|presbyterian|220 Cliffside Dr|Columbus|OH|43202|(614) 262-4866|http://www.usachurches.org/church/glen-echo-united-presbyterian-church.htm
 w1229503582|Buckeye Gospel Barn|40.2985|-83.9740|||Quincy|OH
-w1229503583|Quincy United Methodist Church|40.2994|-83.9696|methodist||Quincy|OH
-w1275862143|St Patrick's Episcopal Church|40.1138|-83.1551|episcopal|7121 Muirfield Drive|Dublin|OH|43017
-w129082788|Urbana Naz|40.0989|-83.7144|||Urbana|OH
+w1229503583|Quincy United Methodist Church|40.2994|-83.9696|methodist|111 South St|Quincy|OH|43343|(937) 585-5114|https://www.quincyohiogmc.org/
+w1275862143|St Patrick's Episcopal Church|40.1138|-83.1551|episcopal|7121 Muirfield Drive|Dublin|OH|43017|(614) 766-2664|https://pats-dublin.org/
+w129082788|Urbana Naz|40.0989|-83.7144|nazarene|1999 OH-29|Urbana|OH|43078|(937) 653-6000|http://urbananazarene.org/templates/System/details.asp
 w129082792|Urbana Free Will Baptist Church|40.1066|-83.7191|baptist||Urbana|OH
 w1312741627|58 Partners Foundation Church|40.0555|-83.1009||4500 Dublin Rd|Columbus|OH|43221
-w1317130734|McGuffey Church of Christ|40.6937|-83.7841|churchofchrist|203 Columbus Street|McGuffey|OH|45812|(419) 757-5021
-w1348066062|Cypress Church, Dublin Campus|40.1151|-83.1599|methodist|7055 Avery Road|Dublin|OH|43017
-w1378995627|Harrod Christian Church -|40.7050|-83.9208|nondenom|273 South Main Street|Harrod|OH|||https://www.harrodchristianchurch.com|Su 09:30,10:30; We 18:00,18:30
+w1317130734|McGuffey Church of Christ|40.6937|-83.7841|churchofchrist|203 Columbus Street|McGuffey|OH|45812|(419) 757-5021|http://www.mcguffeychurch.com/
+w1348066062|Cypress Church, Dublin Campus|40.1151|-83.1599|methodist|7055 Avery Road|Dublin|OH|43017|(614) 878-8192|https://cypresschurch.tv/dublin-campus-location
+w1378995627|Harrod Christian Church -|40.7050|-83.9208|nondenom|273 South Main Street|Harrod|OH|45850|(419) 648-2330|https://www.harrodchristianchurch.com|Su 09:30,10:30; We 18:00,18:30
 w1452438834|Ballpoint Community Church|40.2458|-83.1515|methodist|4771 State Route 257|Delaware|OH|43015
 w1463876342|Saint Pius Catholic Church|40.9500|-83.1752|catholic||Sycamore|OH
-w1466130478|Redemption Bible Church|40.3655|-83.7924|nondenom|169 County Road 32|Bellefontaine|OH|43311
+w1466130478|Redemption Bible Church|40.3655|-83.7924|nondenom|169 County Road 32|Bellefontaine|OH|43311|(937) 441-5996|http://www.RBCbellefontaine.com/
 w1472879580|North Apostolic Tabernacle|40.0248|-83.0034|pentecostal||Columbus|OH
 w1472882455|Saint Anns Church|40.0290|-83.0015|||Columbus|OH
-w1473919567|La Rue Baptist Church|40.5789|-83.3848|baptist|217 North High Street|La Rue|OH|43332||https://laruebaptist.org/|Su 09:30 "sunday school", Su 10:30 "worship", Su 12:30 "fellowship lunch", Su 13:30 "worship"|w
+w1473919567|La Rue Baptist Church|40.5789|-83.3848|baptist|217 North High Street|La Rue|OH|43332|(740) 499-2979|https://laruebaptist.org/|Su 09:30 "sunday school", Su 10:30 "worship", Su 12:30 "fellowship lunch", Su 13:30 "worship"|w
 w1473925256|La Rue United Methodist Church|40.5785|-83.3839|methodist|166 North High Street|La Rue|OH|43332|(740) 499-3201|https://www.larueumc.org/|Su 10:30
 w1476044393|Capital City Church Assembly Of God|40.0389|-83.0173|pentecostal||Upper Arlington|OH
 w1476266386|Memorial Spiritualist Church|40.5735|-83.1443|||Marion|OH
-w1492600767|Essex United Methodist Church|40.4819|-83.3144|methodist||Richwood|OH
-w1495184776|Cornerstone Alliance Church|40.5499|-83.1458|||Marion|OH
-w1537709899|Zanesfield Community Chapel|40.3388|-83.6785|||Zanesfield|OH
-w1562282255|First English Lutheran Church|40.2281|-83.3708|lutheran||Marysville|OH
+w1492600767|Essex United Methodist Church|40.4819|-83.3144|methodist|32710 State Route 37|Richwood|OH|43344
+w1495184776|Cornerstone Alliance Church|40.5499|-83.1458||2010 Marion-Marysville Rd|Marion|OH|43302|(740) 387-3565|http://cornerstonemarion.org/
+w1537709899|Zanesfield Community Chapel|40.3388|-83.6785|methodist|2880 Main St|Zanesfield|OH|43360|(937) 592-6047|http://www.zanesfieldumc.org/
+w1562282255|First English Lutheran Church|40.2281|-83.3708|lutheran|687 London Ave|Marysville|OH|43040|(937) 642-8571|http://www.firstenglishlutheranchurch.org/
 w1573718704|Our Lady of Consolation Offices|40.9509|-83.3875|catholic|317 Clay Street|Carey|OH|43316
 w1582663237|Wesley Chapel|40.2193|-83.8174|||West Liberty|OH
-w160899046|Bethel Mennonite Church|40.2558|-83.7509|mennonite||West Liberty|OH
-w160899062|First Church of God|40.2551|-83.7518|pentecostal||West Liberty|OH
-w161310800|Newman Center|40.0065|-83.0111|catholic||Columbus|OH
+w160899046|Bethel Mennonite Church|40.2558|-83.7509|mennonite|416 Washington St|West Liberty|OH|43357|(937) 465-4587|http://bethelchurchwl.org/
+w160899062|First Church of God|40.2551|-83.7518|pentecostal|315 Liberty St|West Liberty|OH|43357|(937) 465-5600
+w161310800|Newman Center|40.0065|-83.0111|catholic|64 W Lane Ave|Columbus|OH|43201|(614) 291-4674|http://www.buckeyecatholic.com
 w170959956|First Mennonite Church|40.8938|-83.8928|mennonite|101 South Jackson Street|Bluffton|OH|45817|(419) 358-5766|https://fmcbluffton.org/|Su 10:30-11:30
 w170959957|Saint Mary's Catholic Church|40.8965|-83.8932|catholic|160 North Spring Street|Bluffton|OH|45817|(419) 358-8631|https://stmarysbluffton.org/|Sa 16:00-17:00; Su 10:00-11:00
 w171076323|Saint John's United Church of Christ|40.8931|-83.8950|ucc|223 West College Avenue|Bluffton|OH|45817|(419) 358-5641|https://blufftonstjohns.wordpress.com/|Jun Su[1]-Aug Mo[1] Su 10:00; Sep Su[1]-May Mo[1] Su 10:30
@@ -265,197 +702,197 @@ w172181168|Bluffton First United Methodist Church|40.8941|-83.8923|methodist|116
 w172181173|Bluffton Presbyterian Church|40.8935|-83.8911|presbyterian|112 North Main Street|Bluffton|OH|45817|(419) 358-5806|http://www.blufftonpc.org/index.html|Su 09:00-10:00; Su 10:15-11:15
 w174316430|Ebenezer Mennonite Church|40.8923|-83.9378|mennonite|8905 Columbus Grove-Bluffton Road|Bluffton|OH|45817|(419) 358-8588|https://www.ebenezermennonite.org/|Su 10:15-11:15
 w231705583|Eagle Creek Church|40.9358|-83.6235|||Findlay|OH
-w233544389|Meadow Park Church of God|40.0636|-83.0850|pentecostal||Dublin|OH
-w236164292|First Christian Church|40.3627|-83.7569|disciples||Bellefontaine|OH
+w233544389|Meadow Park Church of God|40.0636|-83.0850|pentecostal|2425 Bethel Rd|Dublin|OH|43220|(305) 930-1111|https://renuevochurches.com/
+w236164292|First Christian Church|40.3627|-83.7569|disciples|215 E Sandusky Ave|Bellefontaine|OH|43311|(937) 592-8656|http://bellefontainefcc.org/
 w236164345|First United Methodist Church|40.3631|-83.7601|methodist||Bellefontaine|OH
 w243722521|Saint John’s Church|40.1891|-83.3517|||Marysville|OH
-w249304279|Our Lady of Guadalupe Catholic Church|40.0101|-83.0061|catholic|154 East Patterson Avenue|Columbus|OH|43202
-w266535078|West Mansfield United Methodist Church|40.4020|-83.5432|methodist||West Mansfield|OH
-w266535096|West Mansfield Baptist Church|40.4040|-83.5477|baptist||West Mansfield|OH
-w266776647|Huntsville United Methodist Church|40.4422|-83.8042|methodist||Huntsville|OH
-w266784509|Belle Center United Methodist Church|40.5064|-83.7507|methodist||Belle Center|OH
+w249304279|Our Lady of Guadalupe Catholic Church|40.0101|-83.0061|catholic|154 East Patterson Avenue|Columbus|OH|43202|(614) 784-9732
+w266535078|West Mansfield United Methodist Church|40.4020|-83.5432|methodist|212 E Center St|West Mansfield|OH|43358|(937) 355-2401
+w266535096|West Mansfield Baptist Church|40.4040|-83.5477|baptist|283 N Dean St|West Mansfield|OH|43358|(937) 355-5451|http://www.abc-usa.org
+w266776647|Huntsville United Methodist Church|40.4422|-83.8042|methodist|6611 Fruit St|Huntsville|OH|43324|(937) 686-7101|http://cornerstonehuntsville.com/
+w266784509|Belle Center United Methodist Church|40.5064|-83.7507|methodist|202 E Main St|Belle Center|OH|43310|(937) 464-2987|http://bellecentercornerstone.org/
 w266784513|Belle Center Church of Christ|40.5053|-83.7501|churchofchrist||Belle Center|OH
-w266784538|Reform Presbyterian Church|40.5076|-83.7494|presbyterian||Belle Center|OH
+w266784538|Reform Presbyterian Church|40.5076|-83.7494|presbyterian|201 Buckeye St E|Belle Center|OH|43310|(937) 464-6851|http://bcrpchurch.org
 w268162093|Saint Mary of the Woods Catholic Church|40.4676|-83.8909|catholic||Russells Point|OH
-w274188747|Saint Pauls Church|40.8852|-83.7004|||Jenera|OH
-w287620401|Our Lady of Consolation Catholic Church|40.9508|-83.3870|catholic|315 Clay Street|Carey|OH|43316
-w291394829|Good Hope Lutheran Church|40.8901|-83.6516|lutheran||Arlington|OH
-w291395964|Arlington United Methodist Church|40.8955|-83.6515|methodist||Arlington|OH
-w292388528|Mount Blanchard United Methodist Church|40.8977|-83.5563|methodist||Mount Blanchard|OH
-w304169304|Forest United Methodist Church|40.8004|-83.5110|methodist||Forest|OH
-w312174561|Mount Blanchard Nazarene Church|40.8963|-83.5565|nazarene||Mount Blanchard|OH
-w315562893|Agape Christian Church|40.1061|-83.2680||241 Maple Street|Plain City|OH|43064||https://agape.cc/
-w32058376|Upper Arlington Lutheran Church at Mill Run|40.0248|-83.1173|lutheran||Hilliard|OH
-w347763626|Saint Johns Church|40.9496|-83.9384|mennonite||Pandora|OH
-w354142949|English Chapel|40.7672|-83.8284|||Ada|OH|45810||||w
+w274188747|Saint Pauls Church|40.8852|-83.7004|lutheran|9340 Township Rd 32|Jenera|OH|45841|(419) 326-3535|http://www.stpaullutheranjenera.org/
+w287620401|Our Lady of Consolation Catholic Church|40.9508|-83.3870|catholic|315 Clay Street|Carey|OH|43316|(419) 396-7107|https://www.olcshrine.com/
+w291394829|Good Hope Lutheran Church|40.8901|-83.6516|lutheran|300 S Main St|Arlington|OH|45814|(419) 365-5582|http://www.goodhopelutheran.org/
+w291395964|Arlington United Methodist Church|40.8955|-83.6515|methodist|230 N Main St|Arlington|OH|45814|(419) 365-7004|http://www.arlingtonohumc.org/
+w292388528|Mount Blanchard United Methodist Church|40.8977|-83.5563|methodist|204 S Main St|Mount Blanchard|OH|45867|(419) 694-3245|https://secure.myvanco.com/L-Z6CR
+w304169304|Forest United Methodist Church|40.8004|-83.5110|methodist|111 E Dixon St|Forest|OH|45843|(419) 273-3148|http://umc.org
+w312174561|Mount Blanchard Nazarene Church|40.8963|-83.5565|nazarene|308 S Main St|Mount Blanchard|OH|45867|(419) 694-1406|http://mymbnaz.org/
+w315562893|Agape Christian Church|40.1061|-83.2680||241 Maple Street|Plain City|OH|43064|(614) 923-2012|https://agape.cc/
+w32058376|Upper Arlington Lutheran Church at Mill Run|40.0248|-83.1173|lutheran|3500 Mill Run Dr|Hilliard|OH|43026|(614) 451-3736|http://ualc.org
+w347763626|Saint Johns Church|40.9496|-83.9384|mennonite|15988 Road 4|Pandora|OH|45877|(419) 384-3680|http://stjohnmennonite.org
+w354142949|English Chapel|40.7672|-83.8284||402 W College Ave|Ada|OH|45810||||w
 w358441486|Pandora United Methodist Church|40.9489|-83.9609|methodist|108 East Washington Street|Pandora|OH
 w361095393|First Baptist Church|40.1116|-83.7517|baptist||Urbana|OH
-w361100119|Urbana United Methodist Church|40.1101|-83.7531|methodist||Urbana|OH
-w361100598|Epiphany Episcopal Church|40.1082|-83.7495|episcopal||Urbana|OH
-w363520916|Bible Fellowship Church|40.9070|-83.6527|nondenom||Arlington|OH
+w361100119|Urbana United Methodist Church|40.1101|-83.7531|methodist|238 N Main St|Urbana|OH|43078|(937) 653-3741|http://www.urbanaumc.com/
+w361100598|Epiphany Episcopal Church|40.1082|-83.7495|episcopal|230 Scioto St|Urbana|OH|43078|(937) 653-3497|http://nmvec.org/
+w363520916|Bible Fellowship Church|40.9070|-83.6527|nondenom|11906 W Fellowship Dr|Arlington|OH|45814|(419) 365-5276|http://bfcarlington.info/
 w364438243|Community Bible Church|40.8478|-83.6518|nondenom||Arlington|OH
-w364439476|Walnut Grove United Methodist Church|40.7180|-83.6244|methodist||Blanchard|OH
-w364443245|Church of Christ|40.2636|-83.3757|churchofchrist||Marysville|OH
-w372424925|Marseilles United Methodist Church|40.7000|-83.3923|methodist||Marseilles|OH
-w389315147|Grace Mennonite Church|40.9478|-83.9569|mennonite||Pandora|OH
+w364439476|Walnut Grove United Methodist Church|40.7180|-83.6244|methodist|13502 Township Road 80|Blanchard|OH|43326|(419) 675-1368|http://www.walnutgrovemethodist.org/
+w364443245|Church of Christ|40.2636|-83.3757|churchofchrist|18077 OH-31|Marysville|OH|43040|(937) 642-9747|http://marysvillecoc.com/
+w372424925|Marseilles United Methodist Church|40.7000|-83.3923|methodist|20260 Broadway St|Marseilles|OH|43351|(740) 499-3712|https://www.upperriverministries.com/marseilles-umc.html
+w389315147|Grace Mennonite Church|40.9478|-83.9569|mennonite|502 E Main St|Pandora|OH|45877|(419) 384-3038|http://www.gracepandora.org/
 w391281718|Grace United Methodist Church|40.2983|-83.0497|methodist||Delaware|OH
 w409910139|Maysville United Methodist Church|40.7245|-83.8803|methodist|1250 South Hardin Road|Harrod|OH|45850|(419) 648-5856||Su 09:00
 w409954786|Auglaize United Baptist Church|40.7321|-83.8800|baptist|11890 Harding Highway|Lima|OH|45850
 w410148385|Mount Zion Baptist Church|40.6521|-83.9182|baptist|6195 Hay Road|Harrod|OH|45850|||Su 10:30-11:30
-w410378471|Westminster United Church of Christ|40.6944|-83.9767|ucc|6845 Faulkner Road|Harrod|OH|45850|(419) 648-3987
+w410378471|Westminster United Church of Christ|40.6944|-83.9767|ucc|6845 Faulkner Road|Harrod|OH|45850|(419) 648-3987|http://www.ucc.org
 w410378472|Westminster United Methodist Church|40.6935|-83.9788|methodist|6650 Faulkner Road|Harrod|OH|45850|(419) 648-8151|https://www.westminsterumc.org/|Su 10:30
-w410958857|Auglaize Bible Church|40.7059|-83.9371|nondenom|2525 South Phillips Road|Harrod|OH|45850|(419) 648-3771
-w412982285|Harrod United Methodist Church|40.7080|-83.9194|methodist|101 South Oak Street|Harrod|OH|45850|(419) 648-2915
-w419933001|St. Brigid of Kildare Church|40.1180|-83.1584|catholic|7575 Avery Road|Dublin|OH|43017||||w
+w410958857|Auglaize Bible Church|40.7059|-83.9371|nondenom|2525 South Phillips Road|Harrod|OH|45850|(419) 648-3771|http://www.auglaizebiblechurch.org/
+w412982285|Harrod United Methodist Church|40.7080|-83.9194|methodist|101 South Oak Street|Harrod|OH|45850|(419) 648-2915|http://www.harrodmethodist.org/
+w419933001|St. Brigid of Kildare Church|40.1180|-83.1584|catholic|7575 Avery Road|Dublin|OH|43017|(614) 761-3734|https://l.instagram.com/||w
 w421645734|High Street Church|40.7465|-83.8991|||Lafayette|OH
-w426509098|Linworth United Methodist Church|40.0989|-83.0806|methodist|7070 Bent Tree Boulevard|Columbus|OH|43235
+w426509098|Linworth United Methodist Church|40.0989|-83.0806|methodist|7070 Bent Tree Boulevard|Columbus|OH|43235|(614) 336-8485|https://linworthumc.org/
 w427119541|North Columbus Baptist Church|40.1051|-83.0878|baptist|3728 Snouffer Road|Columbus|OH|43235|(614) 764-7374|https://www.myncbc.com/
-w430444300|Church of Christ|40.0241|-83.0441|churchofchrist||Upper Arlington|OH
-w431465088|Christ Lutheran Church|40.9531|-83.3834|lutheran||Carey|OH
+w430444300|Church of Christ|40.0241|-83.0441|churchofchrist|1130 Fishinger Rd|Upper Arlington|OH|43221|(614) 451-4886|https://fishinger.church/
+w431465088|Christ Lutheran Church|40.9531|-83.3834|lutheran|116 W Findlay St|Carey|OH|43316|(419) 396-7636|https://www.christcarey.org/
 w431466074|Memorial United Methodist Church|40.9518|-83.3800|methodist||Carey|OH
-w431468224|Grace United Methodist Church|40.9517|-83.3793|methodist||Carey|OH
-w431485414|Crawford United Methodist Church|40.9202|-83.3470|methodist||Crawford|OH
-w432822542|First Church of Christ|40.7679|-83.8230|churchofchrist||Ada|OH
-w432940411|First Presbyterian Church|40.7692|-83.8236|presbyterian||Ada|OH
-w433176677|Grace Gospel Church|40.7730|-83.8250|||Ada|OH
-w433176689|First Methodist Church|40.7726|-83.8237|methodist||Ada|OH
-w434929760|Saint Marks Lutheran Church|40.7696|-83.8219|lutheran||Ada|OH
-w434944844|Our Lady of Lourdes Roman Catholic Church|40.7726|-83.8199|catholic||Ada|OH
-w434944906|First Baptist Church|40.7726|-83.8221|baptist||Ada|OH
+w431468224|Grace United Methodist Church|40.9517|-83.3793|methodist|301 E Findlay St|Carey|OH|43316|(419) 396-6670|http://www.umc.org
+w431485414|Crawford United Methodist Church|40.9202|-83.3470|methodist|4992 State Highway 199|Crawford|OH|43316|(419) 957-7806
+w432822542|First Church of Christ|40.7679|-83.8230|churchofchrist|316 S Main St|Ada|OH|45810|(419) 731-3458|http://www.disciples.org/congregation/listing/ada-church-of-christ/claim
+w432940411|First Presbyterian Church|40.7692|-83.8236|presbyterian|201 S Main St|Ada|OH|45810|(419) 634-5661|http://www.adafirstpres.org/
+w433176677|Grace Gospel Church|40.7730|-83.8250||321 N Gilbert St|Ada|OH|45810|(419) 634-2554|http://www.adagracegospelchurch.org/
+w433176689|First Methodist Church|40.7726|-83.8237|methodist|301 N Main St|Ada|OH|45810|(419) 634-4626|http://adaumc.org
+w434929760|Saint Marks Lutheran Church|40.7696|-83.8219|lutheran|125 S Johnson St|Ada|OH|45810|(419) 634-8956|http://www.lutheransonline.com/servlet/lo_ProcServ/dbpage=page&gid=20052053926529690201111555&pg=20052053926535684201111555&fid=20052054705583152901111555
+w434944844|Our Lady of Lourdes Roman Catholic Church|40.7726|-83.8199|catholic|300 E Highland Ave|Ada|OH|45810|(419) 675-1162|http://OLICCatholic.org/
+w434944906|First Baptist Church|40.7726|-83.8221|baptist||Ada|OH||(419) 634-8041|http://www.abc-usa.org
 w444837659|Highlands Presbyterian Church|40.1074|-83.0656|presbyterian|6909 Smoky Row Road|Columbus|OH|43235|(614) 764-2134|https://www.highlands-presbyterian.org/
 w444837662|St. Peter Parish|40.1061|-83.0655|catholic|6899 Smoky Row Road|Columbus|OH|43235|(614) 889-2221|https://stpetercolumbus.com/
-w449448524|Smoky Row Brethren Church|40.1058|-83.0638|mennonite|7260 Smoky Row Road|Columbus|OH|43235
-w459895159|Saint Marks Episcopal Church|40.0129|-83.0692|episcopal||Upper Arlington|OH
-w463022793|William Street United Methodist Church|40.2993|-83.0691|methodist||Delaware|OH
-w463023747|Saint Marks Evangelical Lutheran Church|40.2985|-83.0664|lutheran||Delaware|OH
-w463116218|First Presbyterian Church|40.3000|-83.0707|presbyterian||Delaware|OH
+w449448524|Smoky Row Brethren Church|40.1058|-83.0638|mennonite|7260 Smoky Row Road|Columbus|OH|43235|(614) 889-5224|http://www.smokyrow.org/
+w459895159|Saint Marks Episcopal Church|40.0129|-83.0692|episcopal|2151 Tremont Ctr|Upper Arlington|OH|43221|(614) 486-9452|http://www.saintmarkscolumbus.org/
+w463022793|William Street United Methodist Church|40.2993|-83.0691|methodist|28 W William St|Delaware|OH|43015|(740) 363-4741|http://www.williamstreetumc.org/
+w463023747|Saint Marks Evangelical Lutheran Church|40.2985|-83.0664|lutheran|28 E William St|Delaware|OH|43015|(740) 362-6771|http://stmarksdelaware.com/
+w463116218|First Presbyterian Church|40.3000|-83.0707|presbyterian|73 W Winter St|Delaware|OH|43015|(740) 363-1205|http://delfpc.org/contact/
 w463116219|Saint Peters Episcopal Church|40.2999|-83.0702|episcopal||Delaware|OH
-w464197574|Worthington United Methodist Church|40.0858|-83.0177|methodist||Worthington|OH
-w465803829|Cornerstone Global Methodist Church|40.2349|-83.3688|methodist||Marysville|OH|||https://ourcornerstone.org/
-w465803831|First Congregational Church|40.2356|-83.3681|ucc||Marysville|OH
-w466806379|New California Presbyterian Church|40.1566|-83.2375|presbyterian||Plain City|OH
-w468564629|Saint Marys Catholic Church|40.8151|-83.4197|catholic||Kirby|OH
+w464197574|Worthington United Methodist Church|40.0858|-83.0177|methodist|600 N High St|Worthington|OH|43085|(614) 885-5365|http://www.worthingtonumc.com/
+w465803829|Cornerstone Global Methodist Church|40.2349|-83.3688|methodist|207 S Court St|Marysville|OH|43040|(937) 642-4712|https://ourcornerstone.org/
+w465803831|First Congregational Church|40.2356|-83.3681|ucc|124 W 6th St|Marysville|OH|43040|(937) 642-1611|http://www.firstcongregationaluccmarysville.com/
+w466806379|New California Presbyterian Church|40.1566|-83.2375|presbyterian|10089 Industrial Pkwy|Plain City|OH|43040|(614) 873-4178|http://www.newcallychurch.org/
+w468564629|Saint Marys Catholic Church|40.8151|-83.4197|catholic|159 N Main St|Kirby|OH|43330
 w468565875|Bethel Church|40.8213|-83.2227|||Upper Sandusky|OH
 w468565911|Union Church|40.8911|-83.2372|||Upper Sandusky|OH
-w472861365|Zion Christian Fellowship|40.1457|-83.0868|||Powell|OH
-w473176745|New Hope Church|40.1582|-83.1093|||Powell|OH
+w472861365|Zion Christian Fellowship|40.1457|-83.0868||10405 Sawmill Rd|Powell|OH|43065|(614) 793-8900|https://zionequip.com/
+w473176745|New Hope Church|40.1582|-83.1093||4739 Powell Rd|Powell|OH|43065|(614) 766-5445|https://www.youtube.com/@NewHopePowell
 w477789794|First United Presbyterian Church|40.2541|-83.8703|presbyterian||De Graff|OH
-w480865533|All Saints Lutheran Church|40.1025|-83.0164|lutheran||Worthington|OH
-w481135286|Jerome United Methodist Church|40.1679|-83.1766|methodist||Jerome|OH
-w481307957|High Street Baptist Church|40.1142|-83.0175|baptist||Worthington|OH
-w481521622|Worthington Presbyterian Church|40.0896|-83.0192|presbyterian||Worthington|OH
-w481533472|Worthington Seventh-day Adventist Church|40.0880|-83.0060|adventist||Worthington|OH
-w482553237|St. Joan of Arc|40.1394|-83.0738|catholic||Powell|OH
-w483769593|Dublin-Powell Church of Christ|40.1580|-83.1368|churchofchrist||Shawnee Hills|OH
-w504246188|Raymond Church|40.3302|-83.4711|||Marysville|OH
-w520804590|Advent Evangelical Lutheran Church|40.0332|-83.0504|lutheran||Upper Arlington|OH
-w527179532|Indianola Presbyterian Church|40.0032|-83.0052|presbyterian||Columbus|OH
-w528233451|Riddgeway First Church of God|40.5145|-83.5720|pentecostal||Ridgeway|OH
+w480865533|All Saints Lutheran Church|40.1025|-83.0164|lutheran|6770 N High St|Worthington|OH|43085|(614) 885-0112|http://www.saintsonhigh.org/
+w481135286|Jerome United Methodist Church|40.1679|-83.1766|methodist|10531 Jerome Rd|Jerome|OH|43064|(614) 873-8851|http://www.jeromechurch.org/
+w481307957|High Street Baptist Church|40.1142|-83.0175|baptist|7399 N High St|Worthington|OH|43235|(614) 888-5121|http://highstreetbaptistchurch.com/
+w481521622|Worthington Presbyterian Church|40.0896|-83.0192|presbyterian|773 N High St|Worthington|OH|43085|(614) 885-5355|http://www.worthingtonpresbyterian.com
+w481533472|Worthington Seventh-day Adventist Church|40.0880|-83.0060|adventist|385 E Dublin Granville Rd|Worthington|OH|43085|(614) 885-7812|http://www.worthingtonsda.org/
+w482553237|St. Joan of Arc|40.1394|-83.0738|catholic|10700 Liberty Rd S|Powell|OH|43065|(614) 761-0905|https://spsjoa.org/
+w483769593|Dublin-Powell Church of Christ|40.1580|-83.1368|churchofchrist|9321 Hillcrest Dr|Shawnee Hills|OH|43065|(614) 761-3810|http://youtube.com/@dublinpowellchurch
+w504246188|Raymond Church|40.3302|-83.4711|churchofchrist|23062 Bear Swamp Rd|Marysville|OH|43067|(937) 246-5316|http://www.raymond3cu.org/
+w520804590|Advent Evangelical Lutheran Church|40.0332|-83.0504|lutheran|3660 Kenny Rd|Upper Arlington|OH|43220|(614) 451-3639|http://adventelc.org/
+w527179532|Indianola Presbyterian Church|40.0032|-83.0052|presbyterian|1970 Waldeck Ave|Columbus|OH|43201|(614) 294-3796|http://www.indianolapres.org/
+w528233451|Riddgeway First Church of God|40.5145|-83.5720|pentecostal|141 Oak St|Ridgeway|OH|43345|(937) 363-3691|http://www.rfcog.com
 w528233459|Ridgeway United M|40.5159|-83.5702|||Ridgeway|OH
 w528233461|Ridgeway Church of Christ|40.5117|-83.5733|churchofchrist||Ridgeway|OH
-w531147230|Sharon Church|40.0723|-83.2677|||Plain City|OH
+w531147230|Sharon Church|40.0723|-83.2677|mennonite|7675 Amity Pike|Plain City|OH|43064|(614) 873-8290|http://sharonmennonite.org/
 w534682225|New Richland Baptist Church|40.4854|-83.7714|baptist||Belle Center|OH
-w538611501|Dublin Community Church|40.0989|-83.1159|nondenom||Dublin|OH
-w542993956|Magnetic Springs United Methodist Church|40.3530|-83.2613|methodist||Magnetic Springs|OH
-w542993958|Old Stone Church|40.3214|-83.1665|presbyterian||Delaware|OH
-w543397036|First United Methodist Church|40.4254|-83.2980|methodist|18 South Fulton Street|Richwood|OH|43344
-w543397037|First Baptist Church|40.4271|-83.2952|baptist|101 East Ottawa Street|Richwood|OH|43344||https://www.firstbaptistrichwood.org/|Su 10:40
-w544228724|Bible Believers Fellowship|40.0875|-83.0113|baptist||Worthington|OH
-w544229326|Saint Johns Episcopal Church|40.0885|-83.0173|episcopal||Worthington|OH
+w538611501|Dublin Community Church|40.0989|-83.1159|nondenom|81 W Bridge St|Dublin|OH|43017|(614) 889-1026|http://www.dccucc.com/
+w542993956|Magnetic Springs United Methodist Church|40.3530|-83.2613|methodist|113 Olive St|Magnetic Springs|OH|43036|(937) 348-2855
+w542993958|Old Stone Church|40.3214|-83.1665|presbyterian|41 Hodges Rd|Delaware|OH|43015|(740) 369-3548|http://oldstone.org/
+w543397036|First United Methodist Church|40.4254|-83.2980|methodist|18 South Fulton Street|Richwood|OH|43344|(740) 943-3111|http://www.umc.org
+w543397037|First Baptist Church|40.4271|-83.2952|baptist|101 East Ottawa Street|Richwood|OH|43344|(740) 943-3025|https://www.firstbaptistrichwood.org/|Su 10:40
+w544228724|Bible Believers Fellowship|40.0875|-83.0113|baptist|682 Plymouth St #3760|Worthington|OH|43085|(614) 374-8313|http://www.worshipandpraisefellowshipmpgt.org/
+w544229326|Saint Johns Episcopal Church|40.0885|-83.0173|episcopal|700 N High St|Worthington|OH|43085|(614) 846-5180|http://www.instagram.com/stjohnsworthington/
 w544336518|Saint Johns Church|40.9941|-83.0603|||Lykens|OH
-w544561927|Community of Christ - Worthington Congregation|40.0802|-83.0160|||Riverlea|OH
-w545348475|Indianola Church of Christ|40.0068|-83.0032|churchofchrist||Columbus|OH
-w545568147|Maynard Avenue United Methodist Church|40.0114|-83.0021|methodist|2350 Indianola Avenue|Columbus|OH|43202
+w544561927|Community of Christ - Worthington Congregation|40.0802|-83.0160||110 Park Blvd|Riverlea|OH|43085|(614) 885-8912|http://www.cofchrist.org/
+w545348475|Indianola Church of Christ|40.0068|-83.0032|churchofchrist|2141 Indianola Ave|Columbus|OH|43201|(614) 299-5800|https://www.theindianolachurch.com/
+w545568147|Maynard Avenue United Methodist Church|40.0114|-83.0021|methodist|2350 Indianola Avenue|Columbus|OH|43202|(614) 263-5145|http://www.maynardav.org
 w546133464|Central Vineyard Church|40.0118|-83.0090|nondenom|55 East Blake Avenue|Columbus|OH|43202|(614) 327-5778|https://www.centralvineyard.com/|Su 10:00-11:30
-w546378089|Immaculate Conception Catholic Church|40.0320|-83.0046|catholic||Columbus|OH
-w546696900|Global Community United Methodist Church|40.0139|-83.0101|methodist||Columbus|OH
-w546700598|Covenant Baptist Church|40.0622|-83.0745|baptist||Dublin|OH
-w548627263|St. Andrew Church|40.0395|-83.0675|||Upper Arlington|OH
+w546378089|Immaculate Conception Catholic Church|40.0320|-83.0046|catholic|414 E N Broadway St|Columbus|OH|43214|(614) 267-9241|https://x.com/ICParishCbus
+w546696900|Global Community United Methodist Church|40.0139|-83.0101|methodist|42 E Tompkins St|Columbus|OH|43202|(614) 262-7382|http://www.umc.org
+w546700598|Covenant Baptist Church|40.0622|-83.0745|baptist|5100 Dierker Rd|Dublin|OH|43220|(614) 451-0040|http://covenant-baptist.org/
+w548627263|St. Andrew Church|40.0395|-83.0675|catholic|1899 McCoy Rd|Upper Arlington|OH|43220|(614) 451-4290|http://www.standrewparish.cc/
 w549315841|Apex Church|40.5799|-83.1053||1001 Mt Vernon Avenue|Marion|OH|43302|(740) 396-8338|https://apexlife.org/
 w549330736|Dayspring Wesleyan Church|40.5808|-83.0649|methodist|2431 Marion-Mt Gilead Road|Marion|OH|43302|(740) 389-3684|https://www.dayspringwesleyan.org/
-w549330745|CenterPoint Church|40.5809|-83.0672||2303 Marion-Mt Gilead Road|Marion|OH|43302|(740) 389-5936|https://www.lifeinmarion.com/
+w549330745|CenterPoint Church|40.5809|-83.0672|pentecostal|2303 Marion-Mt Gilead Road|Marion|OH|43302|(740) 389-5936|https://www.lifeinmarion.com/
 w550954490|Marion Allegheny Wesleyan Methodist Church|40.5876|-83.1141|methodist||Marion|OH
 w550954500|Wesley United Methodist Church|40.5853|-83.1376|methodist||Marion|OH
 w550954527|First Wesleyan Methodist Church|40.5932|-83.1421|methodist||Marion|OH
-w550954549|Fite Memorial Baptist Church|40.5808|-83.1439|baptist||Marion|OH
+w550954549|Fite Memorial Baptist Church|40.5808|-83.1439|baptist|497 Davids St|Marion|OH|43302|(740) 382-1538|http://Fitememorialbaptist.org/
 w550954555|First Church of God|40.5743|-83.1507|pentecostal||Marion|OH
-w552401875|Gethsemane Lutheran Church|40.0743|-83.0176|lutheran||Riverlea|OH
-w554444517|Liberty Church|40.1947|-83.0547|||Powell|OH
-w555859154|Maple Grove United Methodist Church|40.0512|-83.0208|methodist||Columbus|OH|43214
-w555859227|Our Lady of Peace Catholic Church|40.0542|-83.0193|catholic||Worthington|OH
-w555859296|Third Church of Christ Scientist|40.0431|-83.0195|||Upper Arlington|OH
-w555899303|Saint Timothy Roman Catholic Church|40.0341|-83.0455|catholic||Upper Arlington|OH
+w552401875|Gethsemane Lutheran Church|40.0743|-83.0176|lutheran|35 E Stanton Ave|Riverlea|OH|43214|(614) 885-4319|http://www.gethsemane.org/
+w554444517|Liberty Church|40.1947|-83.0547||7080 Olentangy River Rd|Powell|OH|43015|(740) 548-6075|http://www.libertybarnchurch.com/
+w555859154|Maple Grove United Methodist Church|40.0512|-83.0208|methodist|7 W Henderson Rd|Columbus|OH|43214|(614) 262-1163|https://maplegroveumc.org/
+w555859227|Our Lady of Peace Catholic Church|40.0542|-83.0193|catholic|20 E Dominion Blvd|Worthington|OH|43214|(614) 263-8824|https://www.olp-parish.org/
+w555859296|Third Church of Christ Scientist|40.0431|-83.0195||3989 N High St|Upper Arlington|OH|43214|(614) 263-1944|http://www.christiansciencecolumbus.com
+w555899303|Saint Timothy Roman Catholic Church|40.0341|-83.0455|catholic|1088 Thomas Ln|Upper Arlington|OH|43220|(614) 451-2671|http://www.sttimothyparish.net
 w559163282|Kensington Church of the Nazarene|40.5844|-83.0981|nazarene|369 Kensington Place|Marion|OH|43302|(740) 386-2220
 w559492826|MVA Church of Christ|40.5802|-83.1083|churchofchrist|947 Mt Vernon Avenue|Marion|OH|43302|(740) 387-3799|https://www.marionchurch.net/
 w559855320|Central Christian Church|40.5852|-83.1206||421 Mount Vernon Avenue|Marion|OH|43302|(740) 387-5120|http://www.marionccc-disciples.org
 w561690377|Korean Presbyterian Church of Columbus|40.1449|-83.0009|presbyterian|9480 South Old State Road|Lewis Center|OH||||||ko
-w562522203|Crossway Vineyard Church|40.1098|-83.7647|nondenom|129 North Oakland Street|Urbana|OH|43078
-w562706038|Worthington Christian Church|40.1312|-83.0187||8145 High Street|Columbus|OH|43235
+w562522203|Crossway Vineyard Church|40.1098|-83.7647|nondenom|129 North Oakland Street|Urbana|OH|43078|(937) 505-0563
+w562706038|Worthington Christian Church|40.1312|-83.0187||8145 High Street|Columbus|OH|43235|(614) 885-8389|https://worthingtoncc.org/
 w563526666|Scarlet City Church|40.0629|-83.0162||114 Morse Road|Columbus|OH|43214|(614) 601-6084|https://www.scarletcitychurch.org/
 w563526676|Beechwold Christian Church|40.0626|-83.0119||280 Morse Road|Columbus|OH|43214|(614) 888-1734|https://www.beechwoldchristian.org/
 w563526749|Jesus Is Lord Outreach Center|40.0621|-83.0186|||Riverlea|OH
 w563526761|Holy Cross Lutheran Church for the Deaf|40.0623|-83.0096|lutheran||Worthington|OH
-w563526784|North Baptist Church|40.0726|-83.0167|baptist||Riverlea|OH
-w569505987|North Columbus Friends Meeting|40.0027|-83.0028|quaker|1954 Indianola Avenue|Columbus|OH||||Su 10:30
+w563526784|North Baptist Church|40.0726|-83.0167|baptist|76 Charleston Ave|Riverlea|OH|43214|(614) 888-4506|https://www.facebook.com/NorthBaptistMinistry
+w569505987|North Columbus Friends Meeting|40.0027|-83.0028|quaker|1954 Indianola Avenue|Columbus|OH|43201|(330) 472-3513|http://www.churchincolumbus.com/|Su 10:30
 w574119263|Northwest Presbyterian Church|40.1080|-83.1627|presbyterian|6400 Post Road|Dublin|OH|43016|(614) 799-2300|https://www.npcdublin.org/|Su 10:30
-w574222106|Mountview Baptist Church|40.0299|-83.0727|baptist||Upper Arlington|OH
+w574222106|Mountview Baptist Church|40.0299|-83.0727|baptist|2140 Fishinger Rd|Upper Arlington|OH|43221|(614) 451-8888|http://www.mountview.org/
 w574759029|Grace Fellowship|40.0412|-83.0512|||Upper Arlington|OH
-w574759031|Northwest United Methodist Church|40.0588|-83.1000|methodist||Dublin|OH
-w574759055|Upper Arlington Lutheran Church|40.0363|-83.0788|lutheran||Upper Arlington|OH
-w574759067|Covenant Presbyterian Church|40.0235|-83.0685|presbyterian||Upper Arlington|OH
-w574759076|Riverside Global Methodist Church|40.0191|-83.0855|methodist|2701 Zollinger Road|Columbus|OH|43221|||Su 09:00,10:30
+w574759031|Northwest United Methodist Church|40.0588|-83.1000|methodist|5200 Riverside Dr|Dublin|OH|43220|(614) 451-2825|http://www.nwumc.com/
+w574759055|Upper Arlington Lutheran Church|40.0363|-83.0788|lutheran|2300 Lytham Rd|Upper Arlington|OH|43220|(614) 451-3736|https://ualc.org
+w574759067|Covenant Presbyterian Church|40.0235|-83.0685|presbyterian|2070 Ridgecliff Rd|Upper Arlington|OH|43221|(614) 451-6677|https://bit.ly/m/CovenantPresbyterianOH
+w574759076|Riverside Global Methodist Church|40.0191|-83.0855|methodist|2701 Zollinger Road|Columbus|OH|43221|(614) 486-5201||Su 09:00,10:30
 w575042417|Saint Agatha Catholic Church|40.0123|-83.0611|catholic|1860 Northam Road|Columbus|OH|43221|(614) 488-6149|https://st-agatha.org/|Su 08:30-09:30,11:00-12:00 open "Mass"; Mo,Tu,Th 08:00-09:00 open "Mass"; We 08:30-09:30 open "Mass"; Sa 17:00-18:00 open "Mass"; Sa 16:00 open "Confession"
-w581727251|First Alliance Church|40.0614|-83.0921|||Dublin|OH
-w591656188|Dublin Baptist Church|40.1165|-83.1329|baptist|7195 Coffman Road|Dublin|OH|43017
-w609826803|Prince of Peace|40.1221|-83.1380|lutheran||Dublin|OH
-w616338712|First United Methodist Church|40.6502|-83.6076|methodist||Kenton|OH
+w581727251|First Alliance Church|40.0614|-83.0921||3750 Henderson Rd|Dublin|OH|43220|(614) 457-4550|http://Www.firstalliancecolumbus.org/
+w591656188|Dublin Baptist Church|40.1165|-83.1329|baptist|7195 Coffman Road|Dublin|OH|43017|(614) 889-2307|http://www.dublinbaptist.com/
+w609826803|Prince of Peace|40.1221|-83.1380|lutheran|5475 Brand Rd|Dublin|OH|43017|(614) 766-6377|http://princeofpeacedublin.org/
+w616338712|First United Methodist Church|40.6502|-83.6076|methodist|234 N Main St|Kenton|OH|43326|(419) 673-3205|http://www.kentonfirst.org/
 w616339200|Central Church of Christ|40.6509|-83.5971|churchofchrist||Kenton|OH
 w617507649|First Church of God|40.3130|-83.0749|pentecostal||Delaware|OH|||https://delawarechurchofgod.org/
-w631355585|Vineyard at Tuttle Crossing|40.0761|-83.1563|nondenom|5400 Avery Road|Dublin|OH|43016
+w631355585|Vineyard at Tuttle Crossing|40.0761|-83.1563|nondenom|5400 Avery Road|Dublin|OH|43016|(614) 876-0523|http://www.vineyardtc.org
 w633119700|East Liberty Community Church|40.3333|-83.5834|nondenom|3045 N Main St|East Liberty|OH|43319|||Su 11:00
-w634504389|Cavlary Baptist Church|40.3284|-83.0996|baptist||Delaware|OH
+w634504389|Cavlary Baptist Church|40.3284|-83.0996|baptist|1450 Troy Rd|Delaware|OH|43015|(740) 369-1188|http://www.calbapdel.org/
 w635696457|Saint Joseph Church|40.8767|-83.3569|||Crawford|OH
 w635706299|American Church|40.8114|-83.0742|||Nevada|OH
 w635746087|Union Church|40.8777|-83.1894|||Upper Sandusky|OH
 w635747565|First Lutheran Church|40.8361|-83.2808|lutheran||Upper Sandusky|OH
 w635747566|First Church of God|40.8353|-83.2827|pentecostal||Upper Sandusky|OH
 w635783905|Salem Church|40.8407|-83.1924|||Upper Sandusky|OH
-w635797197|Mount Zion Church|40.9481|-83.2279|||Sycamore|OH
+w635797197|Mount Zion Church|40.9481|-83.2279|||Sycamore|OH|44882
 w635797490|North Salem Church|40.8758|-83.3470|||Crawford|OH
 w635804936|Mount Pleasant Church of God|40.5185|-83.4388|pentecostal||Mount Victory|OH
 w635807241|Pleasant Hill Methodist Church|40.6241|-83.8417|methodist||Roundhead|OH
-w636040822|Riley Creek Church|40.9929|-83.9976|||Ottawa|OH
-w636116513|First Presbyterian Church|40.2368|-83.3686|presbyterian||Marysville|OH
-w636132673|Trinity Evangelical United Methodist Church|40.8294|-83.2547|methodist||Upper Sandusky|OH
-w637043666|Hilliard Church of Christ|40.0397|-83.1558|churchofchrist||Hilliard|OH
+w636040822|Riley Creek Church|40.9929|-83.9976|methodist|7102 Road M|Ottawa|OH|45875|(419) 384-3905|http://greaterleipsicparishumc.org
+w636116513|First Presbyterian Church|40.2368|-83.3686|presbyterian|210 W 5th St|Marysville|OH|43040|(937) 642-5651|http://www.fpcmarysville.com/
+w636132673|Trinity Evangelical United Methodist Church|40.8294|-83.2547|methodist|108 Malabar Dr|Upper Sandusky|OH|43351|(419) 294-1535|http://www.mytrinity.us/
+w637043666|Hilliard Church of Christ|40.0397|-83.1558|churchofchrist|4300 Avery Rd|Hilliard|OH|43026|(614) 876-6136|http://www.hcchrist.org
 w637399860|First Church of Christ Scientist|40.5872|-83.1235|||Marion|OH
 w637399990|Calvary United Methodist Church|40.5871|-83.1255|methodist||Marion|OH
-w637399992|Trinity Baptist Church|40.5862|-83.1283|baptist||Marion|OH
-w637399993|First Presbyterian Church|40.5875|-83.1308|presbyterian||Marion|OH
-w637399994|First Church of the Nazarene|40.5870|-83.1308|nazarene||Marion|OH
+w637399992|Trinity Baptist Church|40.5862|-83.1283|baptist|220 S Main St|Marion|OH|43302|(740) 387-6527|http://www.TBCmarion.org/
+w637399993|First Presbyterian Church|40.5875|-83.1308|presbyterian|143 S Prospect St|Marion|OH|43302|(740) 382-9545|http://1presby.org/
+w637399994|First Church of the Nazarene|40.5870|-83.1308|nazarene|233 W Church St|Marion|OH|43302|(740) 383-6021|https://www.homeroadnaz.org
 w637400087|Mark Street Second Wesleyan Church|40.5948|-83.1241|methodist||Marion|OH
 w637400088|Quinn Chapel American Methodist Church|40.5958|-83.1259|methodist||Marion|OH
 w637596106|Saint Pauls Episcopal Church|40.5885|-83.1262|episcopal||Marion|OH
-w637596116|Epworth United Methodist Church|40.5885|-83.1250|methodist||Marion|OH
+w637596116|Epworth United Methodist Church|40.5885|-83.1250|methodist|249 E Center St|Marion|OH|43302|(740) 387-8344|http://www.epworthumc.org/
 w637597575|First United Methodist Church|40.5857|-83.1306|methodist||Marion|OH
-w637598893|First United Church of Christ|40.5838|-83.1297|ucc||Marion|OH
-w637599574|Saint Mary Catholic Church|40.5919|-83.1296|catholic||Marion|OH
+w637598893|First United Church of Christ|40.5838|-83.1297|ucc|326 S Prospect St|Marion|OH|43302|(740) 382-4537|http://www.firstuccmarion.org
+w637599574|Saint Mary Catholic Church|40.5919|-83.1296|catholic|251 N Main St|Marion|OH|43302|(740) 382-2118|http://marionstmary.org/
 w637599771|Greenwood United Methodist Church|40.5953|-83.1204|methodist||Marion|OH
-w637599809|Good Faith Baptist Church|40.5954|-83.1129|baptist||Marion|OH
+w637599809|Good Faith Baptist Church|40.5954|-83.1129|baptist|706 E Mark St|Marion|OH|43302|(740) 382-0511
 w637600019|Church of Christ in Christian Union|40.6036|-83.1285|churchofchrist||Marion|OH
 w637601643|Home Missionary Holiness Church|40.5936|-83.1492|pentecostal||Marion|OH
-w637601647|Lee Street Presbyterian Church|40.5961|-83.1500|presbyterian||Marion|OH
+w637601647|Lee Street Presbyterian Church|40.5961|-83.1500|presbyterian|455 Lee St|Marion|OH|43302|(740) 914-4470|http://faithfamilyjesus.com/churchprofile.php
 w637601648|House of Prayer Church|40.5986|-83.1491|||Marion|OH
-w637603354|Harpster United Methodist Church|40.7380|-83.2539|methodist||Harpster|OH
+w637603354|Harpster United Methodist Church|40.7380|-83.2539|methodist|17508 Cherokee St|Harpster|OH|43323|(740) 496-2551|http://www.umc.org/
 w637603475|Big Oak Church|40.8323|-83.4770|||Wharton|OH
 w637633926|De Graff Baptist Church|40.3119|-83.9143|baptist||De Graff|OH
-w637922144|First United Presbyterian Church|40.3618|-83.7602|presbyterian||Bellefontaine|OH
-w637940514|John Stewart United Methodist Church|40.8264|-83.2826|methodist||Upper Sandusky|OH
-w637940515|First Presbyterian Church|40.8259|-83.2827|presbyterian||Upper Sandusky|OH
-w637941277|Apostolic Gospel Church|40.8298|-83.2794|pentecostal||Upper Sandusky|OH
-w637941597|First Baptist Church|40.8407|-83.2903|baptist||Upper Sandusky|OH
-w658027082|Mt. Victory United Methodist Church|40.5347|-83.5216|methodist||Mount Victory|OH
-w658268554|Mt. Victory Church of Christ|40.5358|-83.5217|churchofchrist||Mount Victory|OH||||Su 10:30
+w637922144|First United Presbyterian Church|40.3618|-83.7602|presbyterian|117 N Main St|Bellefontaine|OH|43311|(937) 592-6611|http://www.bellefontainepres.com/
+w637940514|John Stewart United Methodist Church|40.8264|-83.2826|methodist|130 W Johnson St|Upper Sandusky|OH|43351|(419) 294-2867|http://www.johnstewartumc.com/
+w637940515|First Presbyterian Church|40.8259|-83.2827|presbyterian|129 W Johnson St|Upper Sandusky|OH|43351|(419) 294-1548|http://www.firstpresupper.org/
+w637941277|Apostolic Gospel Church|40.8298|-83.2794|pentecostal|221 N 5th St|Upper Sandusky|OH|43351|(419) 294-3110|https://www.myAGC.faith/
+w637941597|First Baptist Church|40.8407|-83.2903|baptist|590 Houpt Dr|Upper Sandusky|OH|43351|(419) 294-2552|http://www.theprogressortimes.com/
+w658027082|Mt. Victory United Methodist Church|40.5347|-83.5216|methodist|115 N Main St|Mount Victory|OH|43340|(937) 354-2801|http://mtvictorybank.com
+w658268554|Mt. Victory Church of Christ|40.5358|-83.5217|churchofchrist|150 N Main St|Mount Victory|OH|43340|(419) 674-3914||Su 10:30
 w700619726|Lafayette Missionary Baptist Church|40.7675|-83.9507|baptist|8230 Anspach Road|Harrod|OH|45850|(419) 649-5245
 w700722122|County Line Church of Brethren|40.8017|-83.8807|mennonite|4227 North Hardin Road|Harrod|OH|45850|(419) 649-5364|http://countylinecob.com/
 w703361594|Espyville Community Baptist|40.6005|-83.2559|baptist||Big Island|OH
@@ -468,45 +905,45 @@ w715176494|Beaverdam Church of Christ|40.8327|-83.9709|presbyterian|308 East Mai
 w717645085|Tri-County Family Assembly of God|40.9018|-83.8813|pentecostal|835 North Main Street|Bluffton|OH|45817|(419) 358-1382
 w717709547|Bluffton Baptist Church|40.8898|-83.8796|baptist||Bluffton|OH
 w731608650|First Missionary Church|40.8973|-83.8911||247 North Lawn Avenue|Bluffton|OH|45817|(419) 358-7751
-w741082979|Riley Creek Church|40.8490|-83.7859|||Ada|OH
-w741089916|Bethel Church|40.8344|-83.8044|||Ada|OH
-w741093350|Williamstown First Brethren Church|40.8305|-83.6510|mennonite||Dunkirk|OH
-w741128889|Pleasant View Church|40.9514|-83.8745|||Bluffton|OH
+w741082979|Riley Creek Church|40.8490|-83.7859|baptist|4950 Orange Township Rd 27|Ada|OH|45817|(419) 326-6361|http://www.rileycreekbc.com/
+w741089916|Bethel Church|40.8344|-83.8044|churchofchrist|4014 County Road 304|Ada|OH|45810|(419) 326-8552|http://www.BethelAda.church/
+w741093350|Williamstown First Brethren Church|40.8305|-83.6510|mennonite|23225 US-68|Dunkirk|OH|45897|(419) 365-5750|http://williamstownfirstbrethren.placeweb.site/
+w741128889|Pleasant View Church|40.9514|-83.8745||300 Twp Rd 37|Bluffton|OH|45817|(419) 859-3779
 w745168764|Atonement Lutheran Church|40.0572|-83.0631|lutheran||Dublin|OH
-w753576164|Church of God|40.9647|-83.4065|pentecostal||Carey|OH
+w753576164|Church of God|40.9647|-83.4065|pentecostal|1888 CH 96|Carey|OH|43316|(419) 396-7517|http://www.lighthousepcg.org/
 w754403951|Trinity Evangelical Lutheran Church|40.9014|-83.7267|lutheran||Jenera|OH
 w757215490|Liberty Chapel|40.7851|-83.9621||7590 Sandusky Road|Lima|OH|45801
-w758772546|Waynesfield United Methodist Church|40.6004|-83.9741|methodist||Waynesfield|OH
-w758773025|Waynesfield Baptist Church|40.6076|-83.9740|baptist||Waynesfield|OH
+w758772546|Waynesfield United Methodist Church|40.6004|-83.9741|methodist|124 E Wapakoneta St|Waynesfield|OH|45896|(419) 568-4221|https://waynesfieldumc.org/
+w758773025|Waynesfield Baptist Church|40.6076|-83.9740|baptist|512 N Westminster St|Waynesfield|OH|45896|(419) 568-5911|http://www.netministries.org/see/churches.exe/ch03704
 w758943480|Trinity United Methodist Church|40.8272|-83.2833|methodist||Upper Sandusky|OH
-w758944559|Saint Paul Lutheran Church|40.8282|-83.2852|lutheran||Upper Sandusky|OH
-w758944560|Saint Peters Catholic Church|40.8300|-83.2843|catholic||Upper Sandusky|OH
+w758944559|Saint Paul Lutheran Church|40.8282|-83.2852|lutheran|120 N 8th St|Upper Sandusky|OH|43351|(419) 294-2831|http://www.stpaulupper.org/
+w758944560|Saint Peters Catholic Church|40.8300|-83.2843|catholic|225 N 8th St|Upper Sandusky|OH|43351|(419) 294-1268|http://www.theprogressortimes.com/
 w764509612|Eagle Creek Church|40.8343|-83.7045|||Dunkirk|OH
-w765599715|Blanchard River Church|40.7824|-83.5815|||Patterson|OH
+w765599715|Blanchard River Church|40.7824|-83.5815|churchofchrist|15745 State Route 81|Patterson|OH|45836|(419) 273-3294|http://briverchurch.com/
 w766536021|Church of God|40.8060|-83.8238|pentecostal||Ada|OH
 w766612133|First Presbyterian Church|40.8005|-83.5095|presbyterian||Forest|OH
-w766734258|Church of the Nazarene|40.8154|-83.2840|nazarene||Upper Sandusky|OH
-w768841645|Nevada Lutheran Church|40.8147|-83.1311|lutheran||Nevada|OH
+w766734258|Church of the Nazarene|40.8154|-83.2840|nazarene|845 Marseilles Ave|Upper Sandusky|OH|43351|(419) 294-3007|http://www.nazarene.org
+w768841645|Nevada Lutheran Church|40.8147|-83.1311|lutheran|301 S Main St|Nevada|OH|44849|(740) 482-2300|http://careychiro.com
 w768843389|Nevada United Methodist Church|40.8205|-83.1311|methodist||Nevada|OH
-w827889362|All Shepherds Lutheran Church|40.1980|-83.0294|lutheran|6580 Columbus Pike|Lewis Center|OH|43035||http://www.allshepherds.org/
-w84079385|Hilliard United Methodist Church|40.0287|-83.1619|methodist||Hilliard|OH
-w85234786|Hilliard United Methodist Warehouse 839 Church|40.0272|-83.1620|methodist||Hilliard|OH
-w855676491|Maranatha Community Fellowship|40.0151|-83.3053|||Plain City|OH||||Su 09:30,11:00
-w871915740|Clinton Heights Lutheran Church|40.0302|-83.0150|lutheran||Upper Arlington|OH
-w890179608|Rosedale Free Will Baptist Church|40.0767|-83.4538|baptist||Mechanicsburg|OH
-w902507355|First Regular Baptist Church|40.3607|-83.7577|baptist||Bellefontaine|OH
-w902830788|Epworth United Methodist Church|40.6413|-83.6093|methodist||Kenton|OH
+w827889362|All Shepherds Lutheran Church|40.1980|-83.0294|lutheran|6580 Columbus Pike|Lewis Center|OH|43035|(740) 548-0115|http://www.allshepherds.org/
+w84079385|Hilliard United Methodist Church|40.0287|-83.1619|methodist|5445 Scioto Darby Rd|Hilliard|OH|43026|(614) 876-2403|http://www.hilliardumc.org/
+w85234786|Hilliard United Methodist Warehouse 839 Church|40.0272|-83.1620|methodist|3691 Main St|Hilliard|OH|43026|(614) 210-3054|http://www.warehouse839.org
+w855676491|Maranatha Community Fellowship|40.0151|-83.3053||6240 Lucas Pike|Plain City|OH|43064|(614) 879-7418|http://maranathacf.org|Su 09:30,11:00
+w871915740|Clinton Heights Lutheran Church|40.0302|-83.0150|lutheran|15 Clinton Heights Ave|Upper Arlington|OH|43202|(614) 267-4991|http://www.clintonheights.net
+w890179608|Rosedale Free Will Baptist Church|40.0767|-83.4538|baptist|9700 Rosedale-Milford Center Rd|Mechanicsburg|OH|43029|(740) 857-3333|http://www.rosedalefwb.org
+w902507355|First Regular Baptist Church|40.3607|-83.7577|baptist|200 E Columbus Ave|Bellefontaine|OH|43311|(937) 592-1561|http://www.fbcnewcarlisle.org
+w902830788|Epworth United Methodist Church|40.6413|-83.6093|methodist|457 S Detroit St|Kenton|OH|43326|(419) 673-6232|http://umc.org
 w902830789|Foursquare Gospel Church|40.6416|-83.6075|pentecostal||Kenton|OH
 w902836072|Immaculate Conception Church|40.6506|-83.6059|catholic|215 East North Street|Kenton|OH|43326|(419) 675-1162|https://www.immaculateconceptionkenton.org/
-w902836075|Saint Johns United Church of Christ|40.6497|-83.6062|ucc||Kenton|OH
-w902836079|First Christian Church|40.6516|-83.6075|disciples||Kenton|OH
+w902836075|Saint Johns United Church of Christ|40.6497|-83.6062|ucc|211 E Carrol St|Kenton|OH|43326|(419) 673-7278|http://www.stjohnskenton.org
+w902836079|First Christian Church|40.6516|-83.6075|disciples|340 N Main St|Kenton|OH|43326|(419) 673-1197|http://firstchristianchurch.com
 w902838268|Cornerstone Christian Fellowship Church|40.6492|-83.6108|||Kenton|OH
-w902838491|Payne Chapel African Methodist Episcopal Church|40.6536|-83.6105|methodist||Kenton|OH
-w921074701|Trinity Lutheran Church|40.2349|-83.3642|lutheran||Marysville|OH
+w902838491|Payne Chapel African Methodist Episcopal Church|40.6536|-83.6105|methodist|437 N Market St|Kenton|OH|43326|(419) 674-4280
+w921074701|Trinity Lutheran Church|40.2349|-83.3642|lutheran|311 E 6th St|Marysville|OH|43040|(937) 642-1616|http://www.trinitymarysville.org
 w921074703|Evangelical Friends Church;Our Lady of Lourdes Roman Catholic Church|40.2336|-83.3638|catholic||Marysville|OH
-w922349659|Wharton United Methodist Church|40.8618|-83.4604|methodist||Wharton|OH
-w922350169|Wharton Church of God|40.8607|-83.4626|pentecostal||Wharton|OH
+w922349659|Wharton United Methodist Church|40.8618|-83.4604|methodist|208 Sandusky St E|Wharton|OH|43359|(419) 768-2681
+w922350169|Wharton Church of God|40.8607|-83.4626|pentecostal|108 S Cass St|Wharton|OH|43359|(419) 458-2261|http://Whartoncog.com/
 w924506312|First Church of God|40.6546|-83.6186|pentecostal||Kenton|OH
 w969817286|Grace Baptist Church|40.8212|-83.2899|baptist||Upper Sandusky|OH
 w973367627|Eureka Church|40.7452|-83.5155|||Patterson|OH
-w978283292|Jacob's Well|40.1693|-83.2226|pentecostal|US 42|Plain City|OH|43064
+w978283292|Jacob's Well|40.1693|-83.2226|pentecostal|US 42|Plain City|OH|43064|(614) 873-3632

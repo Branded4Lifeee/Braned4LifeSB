@@ -1,17 +1,22 @@
 n10921791747|The Potter’s House|36.9068|-111.4800|||Page|AZ
-n13960756547|Tuba City Church of Christ|36.1286|-111.2311|churchofchrist||Tuba City|AZ
+n13960756547|Tuba City Church of Christ|36.1286|-111.2311|churchofchrist|133 Peshlaki Ave|Tuba City|AZ|86045||http://www.tubacitychurchofchrist.com/
+o206990504050174|Faith Bible Chapel|36.9043|-111.4699||551 San Francisco Rd|Page|AZ|86040|(928) 645-3012|http://www.faithbiblechapelpage.com
+o211476946954424|Victory Babtist Church|36.1206|-111.2363|baptist|524 Sand Dune Dr|Tuba City|AZ|86045||http://victorybaptistoftuba.org/
+o219348794941139|St Jude Catholic Church|36.1310|-111.2433|catholic|100 Aspen Dr|Tuba City|AZ|86045|(928) 283-5391|http://www.stjudetubacity.org/
+o225352181404079|Tuba City Church of God Holiness|36.1203|-111.2364|pentecostal||Tuba City|AZ
+o4260288039283|Navajo Fellowship Baptist Church|36.9048|-111.4712|baptist|111 Elk Rd|Page|AZ|86040|(928) 645-0236|https://navajofellowship.wixsite.com/mysite
 r16107027|First Baptist Church|36.9145|-111.4536|baptist|213 South Lake Powell Boulevard|Page|AZ|86040|(928) 645-3353|https://www.firstbaptistchurchpageaz.com/|Su 10:30-12:00
-r16111582|Lake Powell Church of the Nazarene|36.9144|-111.4529|nazarene|255 South Lake Powell Boulevard|Page|AZ|86040|(928) 645-2195||Su 10:00; Su 18:00
+r16111582|Lake Powell Church of the Nazarene|36.9144|-111.4529|nazarene|255 South Lake Powell Boulevard|Page|AZ|86040|(928) 645-2195|http://nazarene.org/|Su 10:00; Su 18:00
 r16111583|First Assembly of God|36.9137|-111.4522|pentecostal|263 South Lake Powell Boulevard|Page|AZ|86040|(269) 838-8421|https://pagefirstassembly.org/|Su 18:30|w
-r16111586|Immaculate Heart of Mary Catholic Church|36.9101|-111.4584|catholic|455 South Lake Powell Boulevard|Page|AZ|86040||https://dioceseofgallup.org/parishes/arizona-parishes/page-immaculate-heart-of-mary/|Sa 17:00; Su 10:00
-w1031882327|First Presbyterian Church|36.1329|-111.2395|presbyterian|Main Street|Tuba City|AZ
+r16111586|Immaculate Heart of Mary Catholic Church|36.9101|-111.4584|catholic|455 South Lake Powell Boulevard|Page|AZ|86040|(928) 645-2301|https://dioceseofgallup.org/parishes/arizona-parishes/page-immaculate-heart-of-mary/|Sa 17:00; Su 10:00
+w1031882327|First Presbyterian Church|36.1329|-111.2395|presbyterian|Main Street|Tuba City|AZ|86045|(928) 283-5527
 w1338233449|Hidden Springs Bible Church|36.1894|-111.3948|nondenom||Tuba City|AZ
-w1434626191|Tuba City Assembly|36.1253|-111.2294|||Tuba City|AZ
-w1434626193|First Southern Baptist Church|36.1244|-111.2291|baptist||Tuba City|AZ
-w1434891303|First Baptist Church of Tuba City|36.1212|-111.2452|baptist||Tuba City|AZ
+w1434626191|Tuba City Assembly|36.1253|-111.2294|pentecostal|331 Peshlakai Ave|Tuba City|AZ|86045|(928) 283-4396|https://www.tubacityassembly.org/
+w1434626193|First Southern Baptist Church|36.1244|-111.2291|baptist|339 Peshlakai Ave|Tuba City|AZ|86045|(928) 401-7212
+w1434891303|First Baptist Church of Tuba City|36.1212|-111.2452|baptist|3 Bradley St|Tuba City|AZ|86045|(928) 283-4636
 w1434953802|Tuba City Potter's House|36.1402|-111.2284||Peshlakai Avenue|Tuba City|AZ|86045
 w1447461813|Cedar Ridge Bodaway Church|36.3749|-111.5755||||AZ
 w317151070|Page All Nations Seventh-day Adventist Church|36.9111|-111.4550|adventist|413 S Lake Powell Blvd|Page|AZ|86040
 w597430592|St. David's Episcopal Church|36.9113|-111.4542|episcopal|421 S Lake Powell Blvd|Page|AZ|86040|(928) 645-4965|https://www.stdavidspage.org/|Su 10:00
-w597430595|Shepherd of the Desert Lutheran Church|36.9114|-111.4536|lutheran|331 S Lake Powell Blvd|Page|AZ|86040
+w597430595|Shepherd of the Desert Lutheran Church|36.9114|-111.4536|lutheran|331 S Lake Powell Blvd|Page|AZ|86040|(928) 645-0078|http://www.pageazlutherans.org/
 w597430597|Page Community United Methodist Church|36.9130|-111.4520|methodist|291 South Lake Powell Boulevard|Page|AZ|86040|(928) 645-2881|https://pagecommunityumc.org/|Su 11:30

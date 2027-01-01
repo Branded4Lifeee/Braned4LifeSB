@@ -1,156 +1,496 @@
 n10538425312|Emmaus Reformed Baptist Church|33.7434|-116.9550|baptist|26089 Girard Street|Hemet|CA|92544||http://emmausrbc.com|Su 09:00-02:00
-n10681924615|Palm Desert Community Presbyterian Church|33.7050|-116.3971|presbyterian||Palm Desert|CA
-n10681924616|St. Margaret's Episcopal Church|33.7034|-116.3978|episcopal||Palm Desert|CA
-n10685041554|Calvary Chapel Ramona|33.0401|-116.8753|nondenom|114 14th Street|Ramona|CA|92065
+n10681924615|Palm Desert Community Presbyterian Church|33.7050|-116.3971|presbyterian|47321 CA-74|Palm Desert|CA|92260|(760) 346-8195|http://www.pdpresby.org/
+n10681924616|St. Margaret's Episcopal Church|33.7034|-116.3978|episcopal|47535 Highway 74|Palm Desert|CA|92260|(760) 346-2697|http://www.stmargarets.org/
+n10685041554|Calvary Chapel Ramona|33.0401|-116.8753|nondenom|114 14th Street|Ramona|CA|92065|(760) 789-6031|http://www.ccramona.com/
 n12347749381|Saint Elizabeth of Hungary Catholic Church|33.9617|-116.4980|catholic|66700 Pierson Boulevard|Desert Hot Springs|CA|92240|(760) 329-8794|https://stelizabethdhs.org/
-n12423549403|Calvary Chapel Beaumont|33.9607|-116.9545|nondenom|1780 Orchard Heights Avenue|Beaumont|CA||(951) 769-7610|https://www.ccbeaumont.org/
-n12461582928|Desert Chapel|33.8126|-116.5277|||Palm Springs|CA
+n12423549403|Calvary Chapel Beaumont|33.9607|-116.9545|nondenom|1780 Orchard Heights Avenue|Beaumont|CA|92223|(951) 769-7610|https://www.ccbeaumont.org/
+n12461582928|Desert Chapel|33.8126|-116.5277||630 S Sunrise Way|Palm Springs|CA|92264|(760) 327-2772|http://www.desertchapel.org/
 n1293999232|Family Heritage Church|33.7228|-116.2869||78998 Miles Avenue|La Quinta|CA|92253
-n13669875316|Church at the Red Door|33.6907|-116.2682|nondenom||La Quinta|CA|||https://crd.church|Su 08:30; Su 10:30 "Childcare provided"|w
-n1967554706|Glory to God ministries|33.7899|-116.4860|||Cathedral City|CA
-n358843338|Cabazon Community Church|33.9128|-116.7870|nondenom||Cabazon|CA
-n358843382|Apostolic Assembly of the Faith in Jesus Church|33.9256|-116.8850|pentecostal||Banning|CA
+n13669875316|Church at the Red Door|33.6907|-116.2682|nondenom|49234 Jefferson St|La Quinta|CA|92201|(760) 848-4280|https://crd.church|Su 08:30; Su 10:30 "Childcare provided"|w
+n1967554706|Glory to God ministries|33.7899|-116.4860||67399 E Palm Canyon Dr|Cathedral City|CA|92234|(760) 321-5222|http://www.GloryToGod.org/
+n358843338|Cabazon Community Church|33.9128|-116.7870|nondenom|50390 Carmen Ave|Cabazon|CA|92230|(951) 849-2994|https://www.cabazonfellowship.com/
+n358843382|Apostolic Assembly of the Faith in Jesus Church|33.9256|-116.8850|pentecostal|80 N 8th St|Banning|CA|92220|(831) 588-0637
 n358843385|Banning Foursquare Church|33.9272|-116.8875|pentecostal||Banning|CA
-n358843388|Banning United Methodist Church|33.9263|-116.8794|methodist||Banning|CA
-n358843390|Beaumont Foursquare Church|33.9317|-116.9836|pentecostal||Beaumont|CA
-n358843392|Beaumont Presbyterian Church|33.9314|-116.9784|presbyterian||Beaumont|CA
-n358843395|Beaumont Seventh Day Adventist Church|33.9450|-116.9721|adventist||Beaumont|CA
+n358843388|Banning United Methodist Church|33.9263|-116.8794|methodist|235 N 2nd St|Banning|CA|92220|(951) 849-3413|https://banningumc.org
+n358843390|Beaumont Foursquare Church|33.9317|-116.9836|pentecostal||Beaumont|CA|92223|(888) 635-4234|http://foursquare.org/
+n358843392|Beaumont Presbyterian Church|33.9314|-116.9784|presbyterian|702 Euclid Ave|Beaumont|CA|92223|(951) 845-1506|http://beaumontpresbyterianchurch.com/
+n358843395|Beaumont Seventh Day Adventist Church|33.9450|-116.9721|adventist|1343 Palm Ave|Beaumont|CA|92223|(951) 845-2366|https://www.beaumontsdachurch.com/
 n358843402|Calvary Baptist Church of Beaumont|33.9425|-116.9770|baptist||Beaumont|CA
 n358843403|Calvary Chapel of the Pass|33.9306|-116.8805|nondenom||Banning|CA
 n358843405|Canaan Spanish Assembly of God Church|33.9292|-116.8678|pentecostal||Banning|CA
 n358843414|Cherry Valley Baptist Church|33.9538|-116.9780|baptist||Beaumont|CA
-n358843416|Calvary Chapel Sweet Hills|33.9292|-116.9097|nondenom|West Nicolet Street|Banning|CA|92220||https://ccsweethills.org/
-n358843420|Church of the Nazarene|33.9303|-116.8850|nazarene||Banning|CA
-n358843428|First Assembly of God Church|33.9389|-116.9770|pentecostal||Beaumont|CA
+n358843416|Calvary Chapel Sweet Hills|33.9292|-116.9097|nondenom|West Nicolet Street|Banning|CA|92220|(951) 922-4519|https://ccsweethills.org/
+n358843420|Church of the Nazarene|33.9303|-116.8850|nazarene|500 N 8th St|Banning|CA|92220|(951) 849-5618|http://www.nazarene.org
+n358843428|First Assembly of God Church|33.9389|-116.9770|pentecostal|1166 Beaumont Ave|Beaumont|CA|92223|(951) 845-2716|https://www.bfaog.com/
 n358843430|First Assembly of God Church|33.9331|-116.9353|pentecostal||Beaumont|CA
-n358843431|First Baptist Church|33.9345|-116.9792|baptist||Beaumont|CA
-n358843434|First Christian Church|33.9311|-116.9820|disciples||Beaumont|CA
+n358843431|First Baptist Church|33.9345|-116.9792|baptist|901 Euclid Ave|Beaumont|CA|92223|(951) 845-4317|http://firstbaptistbeaumont.org/
+n358843434|First Christian Church|33.9311|-116.9820|disciples|701 Egan Ave|Beaumont|CA|92223|(951) 845-4211|https://www.disciples.org/find-congregation
 n358843435|First Christian Church|33.9303|-116.9097|disciples||Banning|CA
-n358843437|First Missionary Baptist Church|33.9286|-116.8617|baptist||Banning|CA
-n358843438|Fellowship Church|33.9482|-116.9741|baptist|650 Oak Valley Parkway|Beaumont|CA|92223|||Su 10:30-12:00
+n358843437|First Missionary Baptist Church|33.9286|-116.8617|baptist|332 N Allen St|Banning|CA|92220|(951) 849-8113|http://www.fmbcbanning.org/
+n358843438|Fellowship Church|33.9482|-116.9741|baptist|650 Oak Valley Parkway|Beaumont|CA|92223|(951) 845-2693|https://fellowshipbeaumont.org/history|Su 10:30-12:00
 n358843440|First Southern Baptist Church|33.9295|-116.9053|baptist||Banning|CA
-n358843441|Fountain of Life Church of God in Christ|33.9270|-116.8600|pentecostal||Banning|CA
+n358843441|Fountain of Life Church of God in Christ|33.9270|-116.8600|pentecostal|1518 E Williams St|Banning|CA|92220|(951) 849-1517
 n358843502|Missionary Baptist Church of Beaumont|33.9328|-116.9706|baptist||Beaumont|CA
 n358843503|Morongo Moravian Church|33.9558|-116.8281||11440 Potrero Road|Banning|CA|92220|(951) 849-3067|https://www.moravianwest.org/locations.php?Category=California
 n358843507|New Covenant Fellowship Church|33.9260|-116.8763|||Banning|CA
-n358843510|Our Saviors Lutheran Church|33.9267|-116.8911|lutheran||Banning|CA
+n358843510|Our Saviors Lutheran Church|33.9267|-116.8911|lutheran|1320 W Williams St|Banning|CA|92220|(951) 849-3343|https://www.youtube.com/@oursaviorslutheranbanningca/streams
 n358843514|Pentecostal Church of God|33.9322|-116.9048|pentecostal||Banning|CA
 n358843515|Precious Blood Catholic Church|33.9303|-116.8769|catholic||Banning|CA
 n358843522|Saint Agnes Episcopal Church|33.9271|-116.8794|episcopal||Banning|CA
-n358843525|Saint Stephens Episcopal Church|33.9322|-116.9797|episcopal||Beaumont|CA
-n358843529|San Gorgonio Catholic Church|33.9411|-116.9714|catholic||Beaumont|CA
+n358843525|Saint Stephens Episcopal Church|33.9322|-116.9797|episcopal|225 E 8th St|Beaumont|CA|92223|(951) 845-1358|http://www.ststephensbeaumont.org/
+n358843529|San Gorgonio Catholic Church|33.9411|-116.9714|catholic|1234 Palm Ave|Beaumont|CA|92223|(951) 845-2849|http://www.saintkateriparish.org/en
 n358843534|The Potters House Christian Fellowship Church|33.9328|-116.9725|||Beaumont|CA
 n358843605|Central Church of Christ|33.7861|-116.9631|churchofchrist||San Jacinto|CA
-n358843713|Saint Theresas Roman Catholic Church|33.8164|-116.5161|catholic||Palm Springs|CA
-n358843714|Thousand Palms Community Church|33.8214|-116.3878|nondenom||Thousand Palms|CA
+n358843713|Saint Theresas Roman Catholic Church|33.8164|-116.5161|catholic|2800 E Ramon Rd|Palm Springs|CA|92264|(760) 323-2669|http://sttheresaps.com/
+n358843714|Thousand Palms Community Church|33.8214|-116.3878|nondenom|31280 Sierra Del Sol|Thousand Palms|CA|92276|(760) 343-1444|http://www.desertchristiancommunitychurch.com/
 n358843887|Calvary Baptist Church|33.7342|-116.9761|baptist||Hemet|CA
 n358843888|Church of Christ|33.7436|-116.9736|churchofchrist||Hemet|CA
-n358843894|First Assembly of God Church|33.7445|-116.9709|pentecostal||Hemet|CA
-n358843895|First Christian Church|33.7442|-116.9697|disciples||Hemet|CA
-n358843897|Episcopal Church of the Good Shepherd|33.7447|-116.9697|episcopal||Hemet|CA
+n358843894|First Assembly of God Church|33.7445|-116.9709|pentecostal|200 S Harvard St|Hemet|CA|92543|(951) 658-5260|http://www.ag.org/
+n358843895|First Christian Church|33.7442|-116.9697|disciples|200 E Acacia E Ave|Hemet|CA|92543|(951) 658-2533|https://firstchristianchurchhemet.wordpress.com/
+n358843897|Episcopal Church of the Good Shepherd|33.7447|-116.9697|episcopal|308 E Acacia Ave|Hemet|CA|92543|(951) 929-1152|http://goodshepherdhemet.org/
 n358843898|First Baptist Church|33.7428|-116.9550|baptist||Hemet|CA
 n358843899|First Church of Religious Science|33.7299|-116.9550|||East Hemet|CA
-n358843901|Fountain of Life Church of God|33.7372|-116.9570|pentecostal||Hemet|CA
-n358843910|Hemet United Methodist Church|33.7386|-116.9672|methodist||Hemet|CA
+n358843901|Fountain of Life Church of God|33.7372|-116.9570|pentecostal|26448 Olive Dr|Hemet|CA|92544|(951) 658-8610|https://www.atthewellcog.com/
+n358843910|Hemet United Methodist Church|33.7386|-116.9672|methodist|530 S Buena Vista St|Hemet|CA|92543|(951) 658-4448|http://www.hemetumc.org/
 n358843912|Hemet Valley Christian Church|33.7434|-116.9664|||Hemet|CA
 n358843916|Maranatha Fellowship Church|33.7417|-116.9242|||East Hemet|CA
-n358843920|Seventh Day Adventist Church|33.7292|-116.9550|adventist||East Hemet|CA
+n358843920|Seventh Day Adventist Church|33.7292|-116.9550|adventist|27025 Girard St|East Hemet|CA|92544|(951) 929-2632|https://www.hemetsda.org/
 n358843923|Valley Evangelical Free Church|33.7272|-116.9892|||Hemet|CA
 n358843932|Church of the Nazarene|33.7489|-116.9664|nazarene||Hemet|CA
 n358843934|First Church of Christ Scientist|33.7439|-116.9636|||Hemet|CA
-n358843936|First Presbyterian Church|33.7456|-116.9675|presbyterian||Hemet|CA
+n358843936|First Presbyterian Church|33.7456|-116.9675|presbyterian|515 E Kimball Ave|Hemet|CA|92543|(951) 658-7153|http://hemetpresbyterian.org
 n358843954|Saint Johns Lutheran Church|33.7422|-116.9459|lutheran||East Hemet|CA
-n358843963|Unity Valley Church|33.7489|-116.9675|||Hemet|CA
-n358843972|Christ of the Desert Newman Center|33.7286|-116.3847|||Palm Desert|CA
-n358843976|First Baptist Church|33.7330|-116.3123|baptist||Bermuda Dunes|CA
+n358843963|Unity Valley Church|33.7489|-116.9675||140 N Buena Vista St|Hemet|CA|92543|(951) 658-4290
+n358843972|Christ of the Desert Newman Center|33.7286|-116.3847|catholic|73441 Fred Waring Dr #4|Palm Desert|CA|92260|(760) 346-0089|http://www.sacredheartpalmdesert.com
+n358843976|First Baptist Church|33.7330|-116.3123|baptist|43400 Warner Trail|Bermuda Dunes|CA|92211|(760) 345-8505|http://www.journeypd.com/
 n358843992|Second Missionary Baptist Church|33.7325|-116.2598|baptist||Indio|CA
 n358844000|Church of Christ of Indio|33.7156|-116.2231|churchofchrist||Indio|CA
-n358844006|Cornerstone Church of Indio|33.7164|-116.2242|||Indio|CA
+n358844006|Cornerstone Church of Indio|33.7164|-116.2242|churchofchrist|45745 Deglet Noor St|Indio|CA|92201|(760) 347-4991|http://www.indiochurchofchrist.com
 n358844012|First African Methodist Episcopal Church|33.7114|-116.2306|methodist||Indio|CA
 n358844014|First Church of the Nazarene|33.7034|-116.2339|nazarene||Indio|CA
 n358844015|Victory Outreach Church|33.7192|-116.2333|nondenom|82025 Bliss Avenue|Indio|CA||(760) 398-3777|https://voindio.church/
-n358844018|Hope Lutheran Church|33.7170|-116.3733|lutheran||Palm Desert|CA
+n358844018|Hope Lutheran Church|33.7170|-116.3733|lutheran|45900 Portola Ave|Palm Desert|CA|92260|(760) 346-1273|http://www.hopepd.org/
 n358844019|Iglesia del Valle|33.7122|-116.2081|||Indio|CA||||||es
 n358844021|Independent Evangelical Church|33.7309|-116.2167|||Indio|CA
-n358844022|Indio Christian Center|33.7172|-116.2172|||Indio|CA
+n358844022|Indio Christian Center|33.7172|-116.2172|pentecostal|45130 Smurr St|Indio|CA|92201|(760) 469-9480|http://www.imzcogic.org
 n358844038|Mount Zion Church of God in Christ|33.7114|-116.2320|pentecostal||Indio|CA
-n358844041|Our Lady of Perpetual Help Roman Catholic Church|33.7197|-116.2242|catholic||Indio|CA
+n358844041|Our Lady of Perpetual Help Roman Catholic Church|33.7197|-116.2242|catholic|45118 Park St|Indio|CA|92201|(760) 347-3507|http://www.olphindio.org
 n358844048|People of Harvest Fellowship Church|33.7320|-116.2167|||Indio|CA
-n358844051|Religious Science Church of the Desert|33.7109|-116.3731|||Palm Desert|CA
-n358844055|Saint George Orthodox Church|33.7186|-116.3717|orthodox|74109 Larrea Street|Palm Desert|CA||(760) 568-9901|https://stgeorgepd.org/
-n358844060|Trinity Baptist Church|33.7247|-116.2335|baptist|44550 Monroe Street|Indio|CA
-n358844064|Church of Christ|33.7197|-116.2225|churchofchrist||Indio|CA
-n358844069|First United Methodist Church|33.7181|-116.2239|methodist||Indio|CA
+n358844051|Religious Science Church of the Desert|33.7109|-116.3731|||Palm Desert|CA||(760) 346-4649|http://www.cslpalmdesert.org
+n358844055|Saint George Orthodox Church|33.7186|-116.3717|orthodox|74109 Larrea Street|Palm Desert|CA|92260|(760) 568-9901|https://stgeorgepd.org/
+n358844060|Trinity Baptist Church|33.7247|-116.2335|baptist|44550 Monroe Street|Indio|CA|92201|(760) 347-0604|https://ourtrinityfamily.com/
+n358844064|Church of Christ|33.7197|-116.2225|churchofchrist||Indio|CA||(760) 342-1859|http://indiochurchofchrist.com/
+n358844069|First United Methodist Church|33.7181|-116.2239|methodist|45501 Deglet Noor St|Indio|CA|92201|(760) 347-1046|http://www.indioumc.com
 n358844070|Grace Baptist Church|33.7211|-116.2211|baptist||Indio|CA
-n358844082|Saint Johns Episcopal Church|33.7189|-116.2239|episcopal||Indio|CA
+n358844082|Saint Johns Episcopal Church|33.7189|-116.2239|episcopal|45319 Deglet Noor St|Indio|CA|92201|(760) 347-3265|http://www.stjohnsindio.org
 n358844509|Pauma Mission|33.3334|-116.9859|||Pauma|CA
-n358844557|Borrego Lutheran Church|33.2648|-116.3831|lutheran||Borrego Springs|CA
-n358844572|Community United Methodist Church|33.2513|-116.3794|methodist||Borrego Springs|CA
-n358844580|First Baptist Church|33.2631|-116.3803|baptist||Borrego Springs|CA
+n358844557|Borrego Lutheran Church|33.2648|-116.3831|lutheran||Borrego Springs|CA||(619) 303-8817|http://borregolutheranchurch.com/
+n358844572|Community United Methodist Church|33.2513|-116.3794|methodist|633 Diamond Bar Lane|Borrego Springs|CA|92004|(760) 767-5596|https://www.borregospringscommunityumc.org/
+n358844580|First Baptist Church|33.2631|-116.3803|baptist|615 Cahuilla Rd|Borrego Springs|CA|92004|(760) 767-5453|https://www.sbc.net/
 n358844609|Saint Francis Chapel|33.2859|-116.6367|||Warner Springs|CA
 n358844616|Seventh Day Adventist Church|33.2512|-116.3788|adventist||Borrego Springs|CA
 n358844963|Calvary Chapel|33.0439|-116.8634|nondenom||Ramona|CA
 n358844966|First Church of Christ Scientist|33.0455|-116.8604|||Ramona|CA
-n358844968|First Congregational Church|33.0428|-116.8645|ucc||Ramona|CA
+n358844968|First Congregational Church|33.0428|-116.8645|ucc|404 8th St|Ramona|CA|92065|(760) 789-3348|http://www.fccramona.org/
 n358844979|HillsideChurch|33.0779|-116.5997||2517 C Street|Julian|CA|92036||http://JulianChurch.org/
-n358844987|Lutheran Church of Ramona|33.0373|-116.8736|lutheran||Ramona|CA
-n358844991|Neighborhood Baptist Church|33.0253|-116.8561|baptist||Ramona|CA
+n358844987|Lutheran Church of Ramona|33.0373|-116.8736|lutheran|1142 D St|Ramona|CA|92065|(760) 870-4708|https://churchinramona.org/
+n358844991|Neighborhood Baptist Church|33.0253|-116.8561|baptist|838 Hanson Ln|Ramona|CA|92065|(760) 789-2732|http://www.ramonasbc.org/
 n358844997|Ramona First Baptist Church|33.0414|-116.8664|baptist||Ramona|CA
 n358845005|San Vincente Community Church|33.0084|-116.7914|nondenom||San Diego Country Estates|CA
-n358845117|New Life Assembly Church|33.0314|-116.8831|||Ramona|CA
-n358859637|Truth Christian Academy;Truth Tabernacle of Hemet|33.7495|-116.8887|pentecostal|25637 1st Street|Hemet|CA|92544||https://hemetchurch.org
-n358860513|Ramona United Methodist Church|33.0114|-116.9086|methodist||Ramona|CA
-n5432515958|Bible Baptist Church of Cathedral City|33.8470|-116.4755|baptist||Palm Springs|CA||(760) 636-2857|https://www.biblebaptistcc.com/
-n5899108067|Valle Vista Baptist Church|33.7481|-116.8860|baptist||Valle Vista|CA
-n6222259021|Ramona Bilingual Adventist Church|33.0462|-116.8602|adventist||Ramona|CA
-r1506001|Sacred Heart Catholic Church|33.7302|-116.3654|catholic||Palm Desert|CA
-r2172109|Pentecostal Church of Philadelphia|33.6930|-116.1893|pentecostal||Coachella|CA
+n358845117|New Life Assembly Church|33.0314|-116.8831|pentecostal|424 Ramona St|Ramona|CA|92065|(760) 789-1522|http://www.ag.org/
+n358859637|Truth Christian Academy;Truth Tabernacle of Hemet|33.7495|-116.8887|pentecostal|25637 1st Street|Hemet|CA|92544|(951) 927-1888|https://hemetchurch.org
+n358860513|Ramona United Methodist Church|33.0114|-116.9086|methodist|3394 Chapel Ln|Ramona|CA|92065|(760) 789-7106|http://www.ramonaumc.org/
+n5432515958|Bible Baptist Church of Cathedral City|33.8470|-116.4755|baptist|27620 Landau Blvd|Palm Springs|CA|92234|(760) 636-2857|https://www.biblebaptistcc.com/
+n5899108067|Valle Vista Baptist Church|33.7481|-116.8860|baptist|44394 Florida Ave|Valle Vista|CA|92544|(951) 927-1292|http://acehardware.com
+n6222259021|Ramona Bilingual Adventist Church|33.0462|-116.8602|adventist|310 5th St|Ramona|CA|92065|(760) 789-3478|https://ramonabilingualca.adventistchurch.org/
+o10033589394599|HP Church|33.7719|-116.9632||1604 S Santa Fe Ave|San Jacinto|CA|92583|(951) 299-4093
+o102639755978043|First Southern Baptist Church|33.8443|-116.5319|baptist|1111 E Vista Chino|Palm Springs|CA|92262|(760) 327-7800|http://FSBCPS.COM/
+o103075711330091|Sky Valley Chapel|33.9003|-116.3634||Force Hall|Desert Hot Springs|CA|92241|(760) 660-4516|https://www.svmin.com/
+o103669665724376|Light of Hope Community Church|33.7479|-116.9339|nondenom|3580 E Florida Ave|Hemet|CA|92544|(951) 923-2587|http://www.lohcc.com/
+o104445073921592|Fuente de Vida Christian Center|33.6640|-116.1839|pentecostal|52883 Calle Avila|Coachella|CA|92236|(760) 398-2550
+o104738203179742|The Light of the World, Church. Palm Springs CA.|33.8659|-116.5460||3989 N Indian Canyon Dr|Palm Springs|CA|92262|(760) 587-8170|http://tlotw.org/
+o104820292780769|Fellowship Hall|33.7150|-116.3735||45940 Portola Ave|Palm Desert|CA|92260|(877) 446-2959|http://www.aainthedesert.org
+o105226085543254|Queen Angels Catholic Church|33.7477|-116.7098|catholic|54525 N Circle Dr|Idyllwild-Pine Cove|CA|92549|(951) 659-2708|http://www.parishesonline.com/find/queen-of-angels-church-92549
+o107559146259047|St. George El Mozahem Coptic Orthodox Church|33.7852|-116.9618|orthodox|210 S Estudillo Ave|San Jacinto|CA|92583|(850) 895-1653|http://stgeorgecoc.org/
+o107794477645262|Ramona Potter's House Christain Fellowship Church|33.0429|-116.8664||850 Main St|Ramona|CA|92065|(619) 213-8921|http://www.searchinquire.com
+o107811512282081|Center For Spiritual Living Beaumont|33.9326|-116.9727||802 Maple Ave|Beaumont|CA|92223|(951) 845-6328|http://www.cslbeaumont.org/
+o109115432346298|JPL Church|33.7647|-116.3922||39001 Monterey Ave|Rancho Mirage|CA|92270|(760) 346-7474|https://jplchurch.jesusnation.org/
+o109210026387645|Church of God|33.7294|-116.2126|pentecostal|83235 Ave 44|Indio|CA|92201|(760) 347-3731|http://www.churchofgod.org
+o109657524427067|San luis rey Iglesia catolica|33.9685|-116.5009|catholic||Desert Hot Springs|CA|||http://www.yellowpages.com/cathedral-city-ca/san-luis-rey-church|||es
+o110828944003146|Iglesia Palabra De Vida|33.7146|-116.4008|||Palm Desert|CA||(760) 641-7762|http://allevents.in/palm%20desert/2016-06-01|||es
+o111568587211446|Iglesia De Dios 7mo día Autónoma|33.7599|-116.9583||2525 S San Jacinto Ave Unit 12|San Jacinto|CA|92583|(310) 897-8054||||es
+o112494561700353|Bible Fellowship Church|33.7319|-116.9471|nondenom|26835 Columbia St|Hemet|CA|92544|(951) 652-8558|http://www.bfchemet.org/
+o113373414452652|Freedom Church|33.9129|-116.7872||50131 Aloma Dr|Cabazon|CA|92230|(951) 845-7775|https://www.freedomchurchbeaumontca.org/
+o113767191074503|The Potter's House Christian Fellowship Ministries|33.7195|-116.2206||45300 Oasis St|Indio|CA|92201|(760) 296-2976|https://www.yellowpagesgoesgreen.org/Indio-CA/Potters
+o113918408372809|New Creation Christian Church|33.6811|-116.1789|||Coachella|CA|||https://www.NewCreationC.com
+o114387209619132|Cross Community Church|33.7211|-116.2210|nondenom|45015 Oasis St|Indio|CA|92201|(760) 519-4444|http://www.churchfinder.com/churches/ca/indio/cross-community-church
+o114517112567341|San Vicente Community Church|33.0068|-116.8235|nondenom|16009 Oakley Rd|Ramona|CA|92065|(760) 789-3597
+o115354284931262|United Methodist Church of Desert Hot Springs|33.9613|-116.4972|methodist|66735 Pierson Blvd|Desert Hot Springs|CA|92240|(760) 329-5528|http://www.umc.org/
+o116459733110782|La Luz Del Mundo Church|33.8657|-116.5461||3989 N Indian Canyon Dr|Palm Springs|CA|92262|(760) 864-9030|https://start.cortera.com/.../k8j6qsl2l/iglesia-la-luz-del-mundo
+o117047430830664|Saint Michael and Gabriel Romanian Orthodox Church|33.8142|-116.4971|orthodox|590 S Vella Rd|Palm Springs|CA|92264|(760) 325-5388|https://psorthodoxro.org/
+o117149170470484|Destiny West|33.7810|-116.4633||36850 Pickfair St|Cathedral City|CA|92234|(760) 863-0700|http://destiny.online/
+o118689925674623|Lily of the Valley Worship Center|33.9571|-116.5051||66290 Estrella Ave|Desert Hot Springs|CA|92240|(760) 894-3139|http://www.lilyofthevalleyworshipcenter.org/
+o119270414173829|Spirit Filled Church Of the Valley|33.7123|-116.2079|pentecostal|46351 Calhoun St|Indio|CA|92201|(760) 343-6682|https://poplme.co/hash/xlSiSLqi/4/s
+o121478457984908|National Shrine of Saint Anthony of Padua, Pila, Laguna|33.8351|-116.4937|catholic||Palm Springs|CA
+o122945238307598|Send The Fire Ministries|33.6788|-116.1746||1604 7th St|Coachella|CA|92236|(760) 391-5801
+o125480951324035|iglesia de Dios el Calvario|33.7854|-116.9590||210 S San Jacinto Ave|San Jacinto|CA|92583|(951) 537-0398||||es
+o126249599574232|Ministerios El Alfarero De Restauracion Familiar|33.9328|-116.9625||1350 E 8th St|Beaumont|CA|92223|(951) 807-1045|https://www.youtube.com/channel/UCxM_5c2-QdhTSYENam3AB8w
+o1265172157836|Valley assembly of God|33.8127|-116.4662|pentecostal|32500 Cathedral Canyon Dr|Cathedral City|CA|92234|(760) 328-6894|http://www.valleyassemblyofgod.org
+o128308762502690|United Church of the Desert|33.7348|-116.3122||43250 Warner Trail|Palm Desert|CA|92211|(760) 844-2430
+o128536205141062|Fountain of Living Water Christian Church|33.7243|-116.2192||82-855 Market St Bldg I|Indio|CA|92201|(760) 775-1877|http://www.folwindio.com/
+o128643700793269|New Beginnings Church of San Jacinto|33.7437|-116.9729||203 W Acacia Ave|Hemet|CA|92543|(909) 915-4849|http://www.nbcsanjacinto.com/
+o12905771927856|The Hot Church|33.7643|-116.9711||1000 N State St Ste 104|Hemet|CA|92543|(951) 599-8202|http://www.thehotchurch.com
+o129267973566634|Templo Monte Horeb|33.0426|-116.8686||969 Main St|Ramona|CA|92065|(442) 240-1445||||es
+o132088135308661|Cross Road 243 Christian Fellowship|33.7063|-116.7270|nondenom|29375 US Highway 243|Mountain Center|CA|92561|(951) 659-0097
+o132299251916666|Familiar.Iglesia|33.7247|-116.2332||44550 Monroe St|Indio|CA|92201|(760) 989-6145|https://linktr.ee/Familiar.Iglesia|||es
+o132479219023239|Trinity Lutheran Church|33.7461|-116.9459|lutheran|191 Columbia St|Hemet|CA|92544|(951) 658-5013|http://www.trinityhemet.org/
+o132862566977611|Iglesia manantial asambleas de dios|33.9099|-116.5505|pentecostal|19024 Ruppert St|Palm Springs|CA|92262|(760) 702-8717||||es
+o133366986667277|All Peoples Presbyterian Church|33.8004|-116.4574|presbyterian|34116 Date Palm Dr Ste 7|Cathedral City|CA|92234|(760) 832-8403|https://www.allpeoplespc.org/
+o133630604200283|Eden Church|33.7463|-116.9714||152 S State St|Hemet|CA|92543|(951) 216-4544
+o134795917860781|Sanctuary Church|33.9589|-116.9901||1040 Claiborne West Ave|Beaumont|CA|92223|(951) 750-0130
+o135309147940263|First Pentecostal Church of the Coachella Valley|33.9445|-116.5233|pentecostal|65241 San Jacinto Ln|Desert Hot Springs|CA|92240|(760) 329-0552|http://www.upci.org
+o136176056193873|Calvary Chapel Indio|33.7230|-116.2073|nondenom|44919 Golf Center Pkwy #10|Indio|CA|92201|(760) 775-7005|http://CalvaryChapelIndio.com/
+o136481908683589|New Creation Church|33.9418|-116.9764||1252 Beaumont Ave|Beaumont|CA|92223||https://newcreationchurch-sj.org
+o136997328880736|Iglesia de Dios de la profecia desert hot springs oficial|33.9641|-116.5017|adventist|11625 Palm Dr|Desert Hot Springs|CA|92240|(760) 541-3607|http://www.adventist.org/|||es
+o139237900514608|Victory in Christ Indio|33.7296|-116.2122||83-232 Ave 44|Indio|CA|92201|(442) 381-7890
+o139246649418542|Hub City Church|33.9222|-116.9545||1491 E 2nd St|Beaumont|CA|92223|(951) 644-9665|https://linktr.ee/hubcitychurch.live
+o139525133701033|St Mary Magdalene Coptic Orthodox Church|33.7607|-116.3096|orthodox|77670 Enfield Ln|Palm Desert|CA|92211|(760) 600-0611|http://mystmarymagdalene.org
+o140033671006553|University Baptist Church|33.7289|-116.3962|baptist|72700 Fred Waring Dr|Palm Desert|CA|92260|(760) 346-3038|https://ubcpd.weebly.com
+o14057979715015|Citizens Church|33.9551|-116.9807||200 Cougar Way|Beaumont|CA|92223||https://www.citizenschurch.org
+o141165107919719|United Methodist Church of Palm Springs|33.8294|-116.5295|methodist|1555 E Alejo Rd|Palm Springs|CA|92262|(760) 327-5931|http://umcps.org/
+o141554639160373|Templo Victoria Desert Hot Springs|33.9046|-116.4750||19990 Mountain View Rd|Desert Hot Springs|CA|92241|(760) 324-1471|http://Templovictoria.com/|||es
+o142258800059404|Kyriakos Christian Center|33.7114|-116.2299||82230 Date Ave|Indio|CA|92201|(760) 342-2620
+o143181344435257|Desert Springs Church|33.7337|-116.3919||43435 Monterey Ave|Palm Desert|CA|92260|(760) 568-3646|https://desertspringsfamily.org/
+o143740920184749|Church Beyond Walls|33.9255|-116.9938||871 W Fourth St Ste E|Beaumont|CA|92223|(951) 234-7941|https://churchbeyond.org/contact
+o146206475344472|Cathedral City Apostolic Church|33.8010|-116.4561|pentecostal|69099 Dinah Shore Dr|Cathedral City|CA|92234|(760) 321-2077|https://linktr.ee/cathedralcityapostolicchurch
+o147227623296180|St Andrew Community Presbyterian Church|33.7059|-116.2332|presbyterian|47192 Monroe St|Indio|CA|92201|(760) 347-5344|http://www.StAndrewIndio.org/
+o147600541885254|Community Church By the Sea|33.4070|-116.0378|nondenom|228 Desert Shores Dr|Thermal|CA|92274|(760) 395-5415
+o151672287545686|412 Church|33.7790|-116.9884||1450 W 7th St|San Jacinto|CA|92582|(951) 654-1401|https://412church.org/
+o151705830890073|Northgate Community Church|33.8298|-116.4577|nondenom|30010 Date Palm Dr|Cathedral City|CA|92234|(760) 328-8300|http://www.ngcclife.com/
+o153046427476169|St Louis Catholic Church|33.7774|-116.4643|catholic|68633 C St|Cathedral City|CA|92234|(760) 328-2398|http://www.stlouischurchcathedralcity.org
+o154632586995433|Canaan Assembly Of God|33.9215|-116.8678|pentecostal|422 S Hargrave St|Banning|CA|92220|(951) 922-2315|http://www.canaanchurchbanning.org/
+o155506132837610|Peace Lutheran Church|33.7588|-116.3710|lutheran|74200 Country Club Dr|Palm Desert|CA|92260|(760) 776-7100|http://peacechurchLCMS.org/
+o156636527973230|Palm Springs Church of the Nazarene|33.8083|-116.4670|nazarene|33055 Cathedral Canyon Dr|Cathedral City|CA|92234|(760) 321-2414|http://www.psnaz.com
+o157596654540462|House of Jubilee Apostolic Church|33.7899|-116.9717|pentecostal|201 N State St|San Jacinto|CA|92583|(951) 654-6778
+o157781000564312|Family of Love Church|33.8405|-116.5100||1301 Montalvo Way|Palm Springs|CA|92262|(760) 778-5700
+o158354610130626|The Oasis Church|33.7609|-116.3122||77530 Enfield Ln|Palm Desert|CA|92211|(760) 772-7931|http://www.oasischurch.net
+o158595518117986|Mountain View Community Church|33.0613|-116.8727|nondenom|1191 Meadowlark Way|Ramona|CA|92065|(760) 789-0866|http://www.mvccramona.org/
+o158991291654751|Now Faith Deliverance International Center|33.7554|-116.9577|pentecostal|540 N San Jacinto St|Hemet|CA|92543|(951) 467-5031
+o159543749663812|Power Of The Gospel Church|33.7088|-116.2402||81695 Highway 111|Indio|CA|92201||https://www.PowerOfTheGospelChurch.com/
+o160194489991151|Valley Community Church|33.7733|-116.9982|nondenom|1430 S Kirby St|San Jacinto|CA|92582|(951) 654-3981|http://www.valleyepc.org
+o160294411629553|First Unified Church of Brotherhood|33.7946|-116.9640||485 Idyllwild Dr|San Jacinto|CA|92583|(619) 933-0171
+o162339353843387|Iglesia Vision Eterna|33.7886|-116.4664||35688 Cathedral Canyon Dr #101|Cathedral City|CA|92234|(760) 620-2867||||es
+o163416997809810|Apostolic Church of Indio|33.7098|-116.2107|pentecostal|46601 Vargas Rd|Indio|CA|92201|(760) 342-4199|https://linktr.ee/apostolicchurchofindio
+o163842827331659|Church of St Paul In the Desert|33.8351|-116.5479||125 W El Alameda|Palm Springs|CA|92262|(760) 320-7488|https://stpauldesert.church/
+o164602654932607|ChurchForFamily|33.9690|-116.9770||10478 Beaumont Ave|Beaumont|CA|92223|(909) 838-4882|http://churchforfamily.com
+o165399085481513|The Grace Oasis|33.9321|-116.9861||635 Veile Ave|Beaumont|CA|92223|(951) 797-0565
+o166219304437441|Casa De Dios Antorcha Encendida|33.7089|-116.2422||46780 Clinton St|Indio|CA|92201|(760) 454-8160||||es
+o167412139392824|Hemet Spanish SDA Church|33.7488|-116.9902|adventist|1707 W Latham Ave|Hemet|CA|92545|(951) 488-1450|http://hemetspanish22.adventistchurchconnect.org
+o168301617998081|St Francis Episcopal Church|33.2956|-116.9692|episcopal|16608 Highway 76|Pauma Valley|CA|92061|(760) 742-1738|http://www.stfrancispaumavalley.org/
+o168411981411490|Iglesia de Cristo, Yo Soy|33.7285|-116.3745||73979 Fred Waring Dr|Palm Desert|CA|92260|(760) 600-4856|https://youtu.be/pZoAUX7CYyE|||es
+o168475686549348|Iglesia La Roca|33.7623|-116.9586||2367 S San Jacinto Ave|San Jacinto|CA|92583|(661) 972-3521|http://www.miroca.org/|||es
+o169585218339588|LifeHouse Church Coachella|33.7080|-116.2084||46923 Calhoun St|Indio|CA|92201|(661) 392-0700|https://lifehousecv.churchcenter.com/giving
+o170559403611023|Latin Assembly of God|33.6811|-116.1788|pentecostal|1491 3rd St|Coachella|CA|92236|(760) 398-5228|http://www.ag.org
+o172343435116205|Banning Lec|33.9301|-116.9101||523 Morongo Ave|Banning|CA|92220|(951) 922-9398|http://maprofessionalpainting.com
+o172922798359118|River of Life Bilingual Worship Center|33.7290|-116.2225||82631 Ave 44|Indio|CA|92201|(760) 574-1770
+o173463095866480|Ramona Valley Presbyterian Church|33.0491|-116.8608|presbyterian|434 Aqua Ln|Ramona|CA|92065|(760) 787-1570|http://ramonavalleypca.com/
+o173892092502845|Iglesia Fuente del Desierto MIEPI|33.9613|-116.5009||66523 Pierson Blvd|Desert Hot Springs|CA|92240|(760) 285-4121|https://iglesiafuentedeldesierto.com/|||es
+o174573485803930|Mount Calvary Holy Church Palm Desert|33.7802|-116.3478|pentecostal|75430 Gerald Ford Dr|Palm Desert|CA|92211|(760) 698-8604|http://www.mountcalvarypalmdesert.com/
+o175063697399693|Prophetic Glory Ministries San Jacinto|33.7873|-116.9505|||San Jacinto|CA||(951) 392-2023|http://www.propheticgloryministries.com/contact
+o175369966946617|Family Worship Center|33.7147|-116.1645|pentecostal|85901 Vista Del Norte|Coachella|CA|92236|(760) 574-0583|https://youtube.com/@fwccv
+o176616983433382|Grace Bible Church Banning|33.9287|-116.8770|nondenom|375 N San Gorgonio Ave|Banning|CA|92220|(951) 285-1878|http://gbcbanning.org/
+o17784027234071|Iglesia Cristiana Armonia Y Gracia|33.7343|-116.9765||825 S Gilbert St|Hemet|CA|92543||http://www.armoniaygracia.com/|||es
+o180108646218098|Mount Cavalry Holy Church|33.7368|-116.2614||Ave 43|Indio|CA|92201|(760) 972-4652|http://mountcalvarypalmdesert.com
+o18035633889046|Ohav Shalom Messianic Congregation|33.7881|-116.4661||35688 Cathedral Canyon Dr|Cathedral City|CA|92234|(760) 668-5966
+o182877205330627|Saint Cecilia Catholic Community|33.8319|-116.5167|catholic|555 N Commercial Rd #1|Palm Springs|CA|92262|(760) 778-8950|https://ecumenical-catholic-communion.org/
+o185256246113317|Victory Outreach|33.7508|-116.9692||305 E Devonshire Ave|Hemet|CA|92543|(951) 392-3177|https://vohemet.org/
+o185451364311124|First Southern Baptist Church|33.7765|-116.4666|baptist|37450 Cathedral Canyon Dr|Cathedral City|CA|92234|(760) 328-2253|http://fsbcps.com/
+o18550185680548|Grace Baptist Church|33.7067|-116.2932|baptist|47110 Washington St|La Quinta|CA|92253|(760) 851-8769|http://www.gbclaquinta.com
+o186249567417878|Victory Christian Center|33.7996|-116.4043||34500 Bob Hope Dr|Rancho Mirage|CA|92270|(760) 328-3313
+o188350972874454|Iglesia Monte de los Olivos|33.7184|-116.2137||83155 Indio Blvd|Indio|CA|92201|(760) 972-5215||||es
+o193467722661698|River of Hope|33.8305|-116.5512||332 W Alejo Rd|Palm Springs|CA|92262|(760) 790-4673|http://riverofhopeps.org/
+o194107709529607|Calvary Chapel Julian|33.0920|-116.6358|nondenom|3731 Wynola Rd|Julian|CA|92036|(760) 703-6007|http://www.ccjulian.com/
+o196175123011800|The Rezz CEC|33.7456|-116.9669||515 E Kimball Ave|Hemet|CA|92543|(951) 660-6381
+o196355961749620|Redeemer Bible Church|33.7228|-116.2870|nondenom|78998 Miles Ave|La Quinta|CA|92253|(760) 345-0355|https://redeemercv.com/
+o196498496842295|Community Presbyterian Church|33.7719|-116.4642|presbyterian|38088 Chuperosa Ln|Cathedral City|CA|92234|(760) 328-2734|http://churchinthecove.org
+o196754499325867|Cornerstone Church|33.7435|-116.9550|baptist|26089 Girard St|Hemet|CA|92544|(951) 658-7133|http://cornerstonehemet.org/
+o197502333430320|Iglesia De Jesucristo Palabra Miel Beaumont|33.9307|-116.9721||685 Palm Ave|Beaumont|CA|92223|(951) 488-7762||||es
+o198607660698386|Iglesia El Calvario|33.7723|-116.9967||1480 N Kirby St|Hemet|CA|92545|(951) 314-3733|http://calvario7.com/|||es
+o19967629201512|Calvary Chapel Hemet|33.7841|-116.9610|nondenom|295 W Main St|San Jacinto|CA|92583|(951) 654-2748
+o199844599491069|Body of Christ Church|33.5886|-116.2327||62950 Monroe St|Thermal|CA|92274|(760) 399-1333|http://bodyofchristchurch.com
+o202711400201306|Oasis Valley Church|33.7490|-116.9555||155 N Girard St|Hemet|CA|92544|(951) 925-8300
+o202885068696650|St Anthony's Episcopal Church|33.9045|-116.4751|episcopal|19990 Mountain View Rd|Desert Hot Springs|CA|92241|(760) 329-2755|http://www.stanthonydhs.org/
+o204077982564434|Sunrise Church|33.9321|-116.9214||4024 W Wilson St|Banning|CA|92220|(951) 845-9400|http://www.sunrisechurch.org/east-valley
+o206131551489307|Our Savior's Lutheran Church|33.8162|-116.5360|lutheran|1020 E Ramon Rd|Palm Springs|CA|92264|(760) 327-5611|http://www.oursaviors.org/
+o206362906710029|Iglesia Misionera Emanuel|33.9336|-116.8668||906 N Almond Way|Banning|CA|92220|(951) 846-3140|https://glesia-misionera-emanuel.hub.biz|||es
+o206574815197119|Legacy of Faith Tabernacle|33.9307|-116.9726||80 N 8th St|Banning|CA|92220|(951) 849-4492|https://msha.ke/theloft
+o207328906116252|The Door Christian Fellowship|33.7419|-116.3553||42-240 Green Way|Palm Desert|CA|92211|(760) 567-1985|https://www.thedoorpd.org
+o208153947202818|The History of the Church 2018 to 2025|33.8144|-116.4972||590 S Vella Rd|Palm Springs|CA|92264||http://www.bisericapalmsprings.com/
+o208593211605790|Palm Springs Korean Church 팜스프링스 한인 감리교회(박성일 목사)|33.8170|-116.3430|methodist|75580 Ramon Rd|Thousand Palms|CA|92276|(760) 641-0440|http://www.pspkmc.org|||ko
+o209873963694582|Iglesia Nueva Vida San Jacinto|33.7841|-116.9614|nondenom|311 W Main St|San Jacinto|CA|92583|(951) 665-3396||||es
+o210173298550853|IEPDE - Iglesia El Poder Del Evangelio|33.7095|-116.2396||81695 Highway 111|Indio|CA|92201||http://www.IEPDE.com/|||es
+o210724957956481|Iglesia Cristiana Abrigo de Dios|33.9239|-116.5019||17013 Palm Dr|Desert Hot Springs|CA|92240|(760) 288-5712||||es
+o210829295665338|Grace Chapel|33.6978|-116.2522||48395 Madison St|Indio|CA|92201|(760) 775-9054|http://www.gcindio.org/
+o21103030396863|Champion Life Church|33.7490|-116.2740||79733 Country Club Dr|Indio|CA|92203|(760) 835-3700|http://championlifechurch.com/
+o211608815590127|Iglesia de Jesucristo Palabra Miel|33.7182|-116.2131|||Indio|CA|92201|(951) 609-4243||||es
+o211988942039802|Borrego Springs Community United Methodist Church|33.2366|-116.3681|methodist|633 Church Ln|Borrego Springs|CA|92004|(760) 767-5596|http://borregoumc.com
+o212243034269980|Spirit Of Joy Lutheran Church|33.0357|-116.8804|lutheran|1735 Main St|Ramona|CA|92065|(760) 788-7456|http://sojchurch.com
+o212349847868140|Hemet Christian Assembly|33.7487|-116.9659||161 N Thompson St|Hemet|CA|92543|(951) 652-5273|http://www.hemetchristianassembly.com
+o212601060420288|Living Hope Christian|33.5558|-116.6719||56630 CA-371|Anza|CA|92539|(951) 763-1111|http://livinghopeanza.com/
+o21272846763623|Iglesia de Dios Pentecostal Voz de Jubilo|33.7784|-116.9588|pentecostal|781 CA-79|San Jacinto|CA|92583|(951) 487-9207||||es
+o21309463115993|Faith Tabernacle Church|33.7804|-116.9667||495 W 7th St|San Jacinto|CA|92583|(951) 654-7700|https://popup.doublegood.com/s/ea06uq70
+o214504022739697|Wiefels & Son Chapel|33.8133|-116.4971||630 Vella Rd|Palm Springs|CA|92264|(760) 831-4170|http://www.desertoasischapel.org/
+o214768000999349|Church Unlimited|33.7186|-116.2423||45520 Clinton St|Indio|CA|92201|(760) 775-3100|http://churchunlimited.tv/
+o214854686452778|Venture Church|33.9474|-116.9638||1310 Oak Valley Pkwy|Beaumont|CA|92223|(951) 845-1300|http://www.venturelife.org/
+o217411820371441|Passion Church at Palm Springs|33.8021|-116.5102||1696 S El Cielo Rd|Palm Springs|CA|92264|(270) 558-8555|http://worshipwithpassion.com/
+o219217671376075|Iglesia Bautista Independiente|33.7841|-116.9610|baptist|295 W Main St|San Jacinto|CA|92583|(951) 593-9867|https://iglesiabautistasj.com/|||es
+o219227561987689|Grace Lutheran Church|33.9320|-116.8879|lutheran|1000 W Wilson St|Banning|CA|92220|(951) 849-3232|https://www.youtube.com/@GLC-Banning-CA/videos
+o219565412786824|Iglesia Centro Cristiano Nuevo Pacto|33.7954|-116.9733||950 N Ramona Blvd #8|San Jacinto|CA|92582|(951) 654-3400|http://www.ivai.us|||es
+o220926012259352|Oasis Apostolic Church|33.4664|-116.0991|pentecostal|80500 Harrison St|Thermal|CA|92274||https://linktr.ee/oasisapostolic
+o221784130086177|Church of ACTS|33.7620|-116.9586|episcopal|2385 S San Jacinto Ave|San Jacinto|CA|92583|(951) 658-5098|http://www.c-acts.org/contacts.html
+o222365512262004|New Life Chapel|33.7840|-116.9614||311 W Main St|San Jacinto|CA|92583|(951) 654-6118|http://www.newlifechapel.com
+o22257957023523|Fountain of Mercy Church|33.9471|-116.4950||66850 Two Bunch Palms Trail|Desert Hot Springs|CA|92240|(760) 413-4502
+o22258269320658|TheChurch.co|33.7088|-116.2402||81695 US Highway 111|Indio|CA|92201||https://www.TheChurch.co/
+o222841182991439|Iglesia Bethel Casa de Dios|33.7301|-116.2164||43907 Jackson St|Indio|CA|92201|(760) 899-4114||||es
+o222950679305114|Iglesia Lugar de Gracia|33.7209|-116.2218||82665 Miles Ave|Indio|CA|92201|(760) 899-3039|https://youtube.com/@iglesialugardegracia|||es
+o223600595303095|Church of Christ|33.9474|-116.9698|churchofchrist|960 Oak Valley Pkwy|Beaumont|CA|92223|(951) 845-1404|https://www.beaumontchurchofchrist.org/contactus.php
+o223650934829854|First Baptist Church|33.8633|-116.5537|baptist|588 Rosa Parks Rd|Palm Springs|CA|92262|(760) 325-2650
+o223698021691151|C3 Church|33.7807|-116.3492||75400 Gerald Ford Dr|Palm Desert|CA|92211|(760) 340-1537
+o224414418758073|Grace Landmark Missionary Baptist Church|33.6707|-116.9472|baptist|40905 Cactus Valley Rd|Hemet|CA|92544|(951) 652-7470|http://users.adelphia.net/danlk
+o226684080992541|Templo Victoria|33.7982|-116.4538||69220 Victoria Dr|Cathedral City|CA|92234|(760) 324-1471|http://www.TemploVictoria.com/|||es
+o227051322139407|Holy Spirit Catholic Church|33.7398|-116.9197|catholic|26488 Soboba St S|Hemet|CA|92544|(951) 927-0444
+o227935450233479|Hosanna City Church|33.7882|-116.4664||35688 Cathedral Canyon Dr|Cathedral City|CA|92234|(760) 327-1451|http://hosannacitychurch.org/
+o22824223125465|Iglesia Bautista Getsemaní|33.0455|-116.8605|baptist|511 D St|Ramona|CA|92065|(760) 877-5282||||es
+o231540947738620|Bethel Centro Cristiano De Sanidad|33.7440|-116.9703||200 E Acacia Ave|Hemet|CA|92543|(951) 929-9940|http://bethel-ca.org/
+o231683991322372|Christian Center|33.2443|-116.3757||675 Weather Vane Dr|Borrego Springs|CA|92004|(760) 767-7447|http://www.ccborrego.com/
+o232035044666965|First Baptist Church|33.7077|-116.2260|baptist|82490 Doctor Carreon Blvd|Indio|CA|92201|(760) 342-6299|http://Firstbaptistindio.org/
+o232170943664088|Living Word|33.7776|-116.9720||1022 S State St|San Jacinto|CA|92583|(951) 634-8378|http://www.thewordchurch.info/
+o232243300929770|Vineyard Church of God in Christ|33.7438|-116.9731|pentecostal|203 W Acacia Ave|Hemet|CA|92543|(951) 392-5802|http://vineyardcogichemet.com/
+o232465069097742|The Garden Fellowship|33.7684|-116.2708||38633 Jefferson St|Indio|CA|92203|(760) 360-0686|http://www.thegardenfellowship.com/
+o232917140276416|The Light of the World Church|33.7719|-116.9634||1604 S Santa Fe Ave #401|San Jacinto|CA|92583|(951) 923-2587|http://www.lohcc.com/
+o233792381196675|St. John the Baptist Catholic Church at Santa Ysabel Indian Mission|33.1307|-116.6779|baptist|23013 CA-79|Santa Ysabel|CA|92070|(760) 419-5381|http://symission.org/
+o235917963293555|LightHouse Fellowship|33.9258|-116.4066|||Desert Hot Springs|CA||(760) 272-5593|http://linktr.ee/lhfellowship
+o238112289032711|The Potter's House|33.6735|-116.1814||51616 Cesar Chavez St|Coachella|CA|92236||https://www.pottershouseindio.com/
+o239147526697478|C3 Church|33.7486|-116.2739||79733 Country Club Dr|Bermuda Dunes|CA|92203
+o241628801437714|Las Palmas Community Church|33.7012|-116.2341|nondenom|47783 Monroe St|Indio|CA|92201|(760) 347-0051|http://www.laspalmascc.org/
+o242513115155179|New Beginnings Church of San Jacinto|33.7836|-116.9464||796 E Main St|San Jacinto|CA|92583|(951) 492-6969
+o242631648814962|Hemet Center for Spiritual Living|33.7297|-116.9550||40450 Stetson Ave|Hemet|CA|92544|(951) 658-5157|http://www.cslhemet.org/
+o242721502189295|Reconciled Christian Fellowship|33.7728|-116.9596||1520 S San Jacinto Ave #2|San Jacinto|CA|92583|(951) 537-9537|http://www.reconciledchurch.com
+o242867141571663|Rebirth Temple of Faith|33.8388|-116.5069||1243 N Gene Autry Trail #115|Palm Springs|CA|92262|(760) 322-8777|http://rebirthtempleoffaith.org
+o243514182530288|New Life Open Bible Church|33.7749|-116.9583|nondenom|1331 S San Jacinto Ave|San Jacinto|CA|92583|(951) 654-8868|https://newlifeopenbiblechurch.org/
+o243921817215108|Iglesia de Cristo Miel DHS|33.9629|-116.5106||11711 West Dr|Desert Hot Springs|CA|92240|(760) 771-7411|http://IglesiaDeCristoMielDHS.org/|||es
+o244028869116260|El Shaddai Bilingual Church|33.7777|-116.9506||610 E Shaver St|San Jacinto|CA|92583|(951) 350-0897|https://linktr.ee/elshaddaisj
+o24448795011271|West Valley Bible Church|33.7419|-116.9714|nondenom|400 S State St|Hemet|CA|92543|(951) 766-8445|http://westvalleybc.org
+o245282998171896|San Jacinto Assembly of God|33.7873|-116.9615|pentecostal|300 W 1st St|San Jacinto|CA|92583|(951) 654-0886|https://www.sjag.org/
+o247266155071439|Covenant Church Live|33.9612|-116.5117||65909 Pierson Blvd|Desert Hot Springs|CA|92240|(760) 833-2800|http://www.covenantchurchlivedhs.org/
+o248756636607812|Iglesia Tercer Cielo|33.7190|-116.2335||82025 Bliss Ave|Indio|CA|92201|(760) 342-5600|https://iglesia-tercer-cielo.hub.biz|||es
+o248952672719989|The End Time Church and World Outreach|33.9474|-116.9638||1310 Oak Valley Pkwy|Beaumont|CA|92223|(951) 286-8278|http://endtimechurch2000.org/
+o249356010524166|Dhs Rock of Salvation Youth|33.9605|-116.5283||12155 Little Morongo Rd|Desert Hot Springs|CA|92240|(661) 201-2471
+o251388022734561|Living Waters Christian Ministries|33.7836|-116.9659||468 W Main St|San Jacinto|CA|92583|(951) 654-7746
+o251872594874956|Victory Life Church|33.9302|-116.8851||500 N 8th St|Banning|CA|92220|(909) 663-4337
+o251957683558861|Aguanga Christian Fellowship|33.4803|-116.9112||44300 Sage Rd|Aguanga|CA|92536|(951) 767-9596|http://www.acfchurch.org/
+o253096351441068|Grace Church|33.9215|-116.4842||17400 Bubbling Wells Rd|Desert Hot Springs|CA|92241|(760) 251-2416|http://www.gracedhs.org/
+o253173476940392|Berean Bible Church|33.0455|-116.8605|nondenom|511 D St|Ramona|CA|92065|(760) 789-4781|http://bereanbiblechurch11.placeweb.site
+o255171288476104|Victory Tabernacle|33.9322|-116.9050||2562 W Wilson St|Banning|CA|92220
+o256622815454476|Shepherd's House|33.7852|-116.9664||167 De Anza Dr|San Jacinto|CA|92583|(951) 654-2074|http://www.shepherds-house.org/
+o256888851619059|St. Joseph's Catholic Church|33.7792|-116.9151|catholic|23600 Soboba Rd|San Jacinto|CA|92583|(951) 654-2086|http://sbdiocese.org/parishes/parish.cfm
+o257601242861607|North Coast Church Ramona|33.0266|-116.8692||1401 Hanson Ln|Ramona|CA|92065|(760) 724-6700|https://northcoastchurchramona.com/
+o258128975541856|Sky Valley Christian Conference Center|33.9123|-116.4019||18805 Driscoll Rd|Desert Hot Springs|CA|92241|(760) 288-2880|https://www.dandb.com/businessdirectory/skyvalleychristian...
+o258773075043022|Coachella Valley Christian Church|33.6846|-116.2162||50100 Jackson St|Coachella|CA|92236|(760) 347-1229|https://www.cvchristianchurch.org/
+o258936721081124|Christ The King Church, Ramona|33.0447|-116.8646|episcopal|729 Main St|Ramona|CA|92065|(858) 621-0644|https://ctksd.org
+o259824230441881|Saint Francis of Assisi Catholic Church|33.6537|-116.3181|catholic|54320 Avenida Montezuma|La Quinta|CA|92253|(760) 564-2069
+o260134956683257|Living Word Hemet|33.7460|-116.9634||189 S Santa Fe St|Hemet|CA|92543|(951) 925-4670|https://linktr.ee/lwhemet
+o261228129154001|Church Of The Resurrection|33.7774|-116.9722||1030 S State St|San Jacinto|CA|92583|(951) 487-2992|https://resurrectionfairport.org
+o261281205520458|Iglesia Bautista Rios De Agua|33.7489|-116.9901|baptist|1707 W Latham Ave|Hemet|CA|92545|(951) 652-0811|http://www.hemetadventist.org/|||es
+o261995205867824|Iglesia Adventista|33.7236|-116.2421|adventist|44800 Clinton St|Indio|CA|92201|(442) 305-9746|http://indiospanishca.adventistchurch.org/|||es
+o262416949889557|Compassion Spirit & Truth Church|33.7645|-116.9727||1025 N State St|Hemet|CA|92543|(951) 723-0953
+o263515948179997|Lighthouse Christian Church|33.7759|-116.9723||1122 S State St|San Jacinto|CA|92583|(951) 292-0117|http://lighthousesj.church/
+o26512807166360|Church Of God- Banning|33.9280|-116.9402|pentecostal|5771 Joshua Palmer Way|Banning|CA|92220
+o265163141655376|North Coast Church Pauma Valley|33.3051|-116.9765||32077 Community Church Dr|Pauma Valley|CA|92061|(760) 724-6700|https://www.northcoastchurch.com/locations/pauma-valley-campus/
+o265325008081536|The Father's House Revival|33.8388|-116.5066||1243 N Gene Autry Trl|Palm Springs|CA|92262|(760) 416-5802|https://www.youtube.com/channel/UCghX0tP3Ovy_Nz9f1yh6WgQ
+o265641504336041|The Door Christian Fellowship|33.9544|-116.4928||66970 Hacienda Ave|Desert Hot Springs|CA|92240|(760) 251-8688
+o265923775946534|Iglesia de Cristo Juan 14:6|33.7187|-116.2425|||Indio|CA||(760) 218-2642||||es
+o266161445909710|First Community Baptist Church|33.9625|-116.5054|baptist|66272 First St|Desert Hot Springs|CA|92240|(760) 329-5335|http://www.abc-usa.org/
+o266608298477922|Valley Christian Assembly|33.7286|-116.3742||73979 Fred Waring Dr|Palm Desert|CA|92260|(760) 346-8843|http://www.vcachurch.com/
+o267243292040486|Iglesia Cuatro Doce|33.7795|-116.9881||1450 W 7th St|San Jacinto|CA|92582|(951) 692-0606|https://www.youtube.com/@Iglesia412.|||es
+o267454161076073|Calvary Christian Center|33.8017|-116.4663||68550 Dinah Shore Dr|Cathedral City|CA|92234|(760) 656-3525|http://www.rchurch.com/Calvary-Christian-Center-205336.html
+o267623277445523|Korean Pilgrim Church of Palm Springs|33.7994|-116.4043||72105 Vía Vail|Rancho Mirage|CA|92270|(206) 707-3913|http://kpcps.org/|||ko
+o268814577739673|Monterey Shore Church of Christ|33.7958|-116.3752|churchofchrist|73850 Dinah Shore Dr|Palm Desert|CA|92211|(760) 565-3197|https://www.mschurchofchrist.com/
+o268874952536663|Morongo Faith Chapel Christian|33.9472|-116.8477||11190 Hathaway Canyon Rd|Banning|CA|92220|(951) 922-1269|http://www.morongofaithchapel.org/
+o269465537063662|Iglesia de Cristo Ebenezer|33.7750|-116.9584||1331 S San Jacinto Ave|San Jacinto|CA|92582|(951) 775-0220||||es
+o269633042583498|All Souls Church - MCCCV|33.8147|-116.4732||32150 Candlewood Dr|Cathedral City|CA|92234|(760) 512-1700|http://www.mcccv.net/
+o270070665526033|Sandals Church Banning|33.9295|-116.9056||2637 W Nicolet St|Banning|CA|92220|(951) 637-8800|https://sandalschurch.com/banningnext/
+o271123215547779|California Baptist University|33.7571|-116.3855|baptist||Palm Desert|CA|||http://www.calbaptist.edu/
+o271343050733684|LifePoint Church|33.9305|-116.8774||565 N San Gorgonio Ave|Banning|CA|92220|(951) 849-2601|http://www.lpchurch.org/
+o271412832913244|Iglesia Hosanna San Jacinto|33.7835|-116.9658||468 W Main St|San Jacinto|CA|92583|(951) 392-1552||||es
+o273397064862442|Iglesia Nueva Esperanza of the C&MA|33.8127|-116.4661||32500 Cathedral Canyon Dr|Cathedral City|CA|92234|(760) 567-8063||||es
+o274244137747477|Ridgeview Church|33.2229|-116.9774||28094 N Lake Wohlford Rd|Valley Center|CA|92082|(760) 651-2111|http://www.ridgeviewchurch.org/
+o275342871809618|New Beginnings Church|33.7651|-116.9728||1075 N State St|Hemet|CA|92543|(951) 658-5258|http://www.yellowpages.com/hemet-ca/new-beginnings-church
+o27547263793229|El Buen Samaritano|33.7780|-116.9577|||San Jacinto|CA|92583|(951) 206-4253
+o27588657556619|St Raphael Antiochian Orthodox|33.8157|-116.3897|orthodox|72910 Haskell Rd|Thousand Palms|CA|92276|(760) 408-6116|http://www.srocps.org
+o276460919218471|Central Church of Christ|33.7388|-116.9588|churchofchrist|575 S San Jacinto St|Hemet|CA|92543|(951) 925-7317|http://hemetchurchofchrist.com/
+o277152327733533|House Of Destiny Deliverance Center Church|33.7635|-116.9425|pentecostal|1134 Park Ave|San Jacinto|CA|92583|(951) 488-9002
+o278942108982037|Abundant Life Church Indio|33.7191|-116.2336||82025 Bliss Ave|Indio|CA|92201|(760) 775-5959|http://www.youtube.com/alcindio
+o279097570811914|Grace Chapel|33.7527|-116.9673||362 N Buena Vista St|Hemet|CA|92543|(951) 658-2551|http://foursquare.org
+o280054530812826|Christ Lutheran Church|33.9613|-116.5352|lutheran|64565 Pierson Blvd|Desert Hot Springs|CA|92240|(760) 329-9292|http://www.dhschristlutheran.org
+o280949112406691|La Quinta Christian Fellowship|33.6796|-116.2933||50800 Calle Paloma|La Quinta|CA|92253|(760) 564-9195|https://www.lqcfchurch.org/
+o281171900468134|Noah's Ark Christian Church|33.7198|-116.2223||45231 King St|Indio|CA|92201|(760) 775-6104
+o28387877486473|Iglesia Roca de Salvación|33.9300|-116.8851||500 N 8th St|Banning|CA|92220|(951) 280-9980||||es
+o29216898154807|Iglesia Sin Paredes|33.4986|-116.1129|||Thermal|CA||||||es
+o29748353172193|Luke 418 Church Inc.|33.7709|-116.9546||1695 S San Jacinto Ave Ste P|San Jacinto|CA|92583|(951) 654-6504|https://www.luke418church.org
+o29780121650283|San Jacinto United Methodist Church|33.7854|-116.9590|methodist|210 S San Jacinto Ave|San Jacinto|CA|92583|(951) 654-2307|http://umc.org/
+o29867306884690|Hillside Church|33.0780|-116.5998||2517 C St|Julian|CA|92036|(760) 765-3691|http://www.hccjulian.org/
+o30943941262433|St Anthony's Catholic Church|33.7810|-116.9635|catholic|630 S Santa Fe Ave|San Jacinto|CA|92583|(951) 654-7911|http://stanthony92583.wix.com/stanthonysj
+o31007199358514|Warner Springs Community Church|33.2745|-116.6431|nondenom|30951 Highway 79|Warner Springs|CA|92086|(760) 752-5041|https://fieldofhope.live/
+o31929230885818|Bloom in the Desert Ministries UCC Office|33.8178|-116.5101|ucc|400 El Cielo Rd|Palm Springs|CA|92262|(760) 327-3802
+o3476553029859|Anza Valley Christian Fellowship|33.5549|-116.6981||55180 CA-371|Anza|CA|92539|(951) 763-4307|http://avchristianfellowship.org/
+o34948099954028|Church of Second Chances|33.7995|-116.4044||72-105 Via Vail|Rancho Mirage|CA|92270||http://www.church2ndchances.com/
+o35792264581193|Practical Christianity|33.7486|-116.9675||133 N Buena Vista St #3|Hemet|CA|92543|(951) 658-5777
+o3646748775559|Desert Cities Church of Christ|33.7383|-116.3043|churchofchrist|42695 Washington St|Palm Desert|CA|92211|(714) 931-5464|https://youtube.com/@DesertCitiesChurch
+o37041426780939|Living Water Church of the Desert|33.8102|-116.4924||5000 E Calle San Raphael|Palm Springs|CA|92264|(760) 218-2449|http://www.livingwaterps.org/
+o37464972442699|Higher Praise Church|33.7719|-116.9636||1604 S Santa Fe Ave|San Jacinto|CA|92583|(951) 330-4691|http://higher-praise-church.com/
+o38095379930511|Palm Springs Seventh-day Adventist Church|33.8138|-116.5276|adventist|620 S Sunrise Way|Palm Springs|CA|92264|(760) 327-5112|https://www.instagram.com/palmspringssda/
+o38870512073162|Church of Christ|33.8090|-116.4974|churchofchrist|966 S Vella Rd|Palm Springs|CA|92264|(760) 459-3278|http://www.palmspringschurchofchrist.com/
+o39199818198400|Iglesia Lirio de los Valles|33.0398|-116.8835||1710 Montecito Rd|Ramona|CA|92065|(760) 594-6255||||es
+o40133555824185|Family Restoration Church|33.7506|-116.9741||247 N Alessandro St|Hemet|CA|92543|(951) 260-3966|http://www.rotana.com/centrohotels
+o41234598016238|Southwest Community Church|33.7219|-116.3831|nondenom|73446 Highway 111|Palm Desert|CA|92260|(760) 776-8006
+o42420631562617|Vaso Nuevo San Luis Rey: Cathedral City|33.7774|-116.4643||68633 C St|Cathedral City|CA|92234|(760) 886-4917
+o42529059527070|The Door Christian Fellowship Cathedral City|33.8127|-116.4661|||Cathedral City|CA||(760) 548-8488
+o44923436340919|Impact Beaumont Church|33.9299|-116.9750||550 E 6th St|Beaumont|CA|92223|(909) 641-2335|http://impactbeaumont.com/
+o44934750125745|Rincon Faith Chapel-On The Hill|33.2783|-116.9487||31 Mazzetti Ln|Valley Center|CA|92082|(760) 975-2712
+o45128843225703|Calvary Foursquare Church|33.7460|-116.9632|pentecostal|189 S Santa Fe St|Hemet|CA|92543|(951) 658-7217
+o46078125373404|Calvary Church of God Christ|33.9256|-116.8612|pentecostal|1415 E Ramsey St|Banning|CA|92220|(951) 849-7211|http://www.calvarychapel.com/
+o46829701182875|Church of Religious Science|33.8525|-116.5234||2100 E Racquet Club Rd|Palm Springs|CA|92262|(760) 323-5447|https://cslps.org/about-center-for-spiritual-living
+o47306949972380|Old West Ministries|33.9113|-116.3873||73080 19th Ave|Desert Hot Springs|CA|92241|(760) 329-0189|http://www.oldwestministries.com/
+o4767340497069|Kolnonia Life Ministries|33.7915|-116.4587||35325 Date Palm Dr|Cathedral City|CA|92234|(760) 832-6218
+o47764485754828|Lifehouse Church Coachella|33.7794|-116.3568||36927 Cook St|Palm Desert|CA|92211|(661) 392-0700|https://lifehousechurch.com
+o47853809203814|House of Grace Christian Fellowship|33.7481|-116.9297||4000 E Florida Ave|Hemet|CA|92544|(951) 652-2500
+o49504570729170|The POD Church|33.8230|-116.5374||997 E Tahquitz Canyon Way|Palm Springs|CA|92264|(760) 464-4522|http://www.thepodchurch.com/
+o49674580968557|Iglesia Cristiana Casa De Luz|33.9306|-116.8809||572 N 4th St|Banning|CA|92220|(951) 282-7012|https://www.cdluz.org|||es
+o49878148034502|Iglesia Una Viña en el Desierto|33.7199|-116.2168||45234 Fargo St|Indio|CA|92201|||||es
+o50562350898641|Upon This Rock Church|33.7214|-116.2030||82-970 Requa Avenue|Indio|CA|92201|(760) 548-8398|http://www.uponthisrockchurch.org/
+o50777166993318|Bread Bol Church 1|33.7484|-116.9274||4170 E Florida Ave|Hemet|CA|92544|(951) 282-3334|http://www.breadinternational.org
+o50999776729148|From The Lord Ministries|33.7711|-116.9688||1650 S Juanita St|San Jacinto|CA|92583|(951) 654-5599
+o54264065778270|Mt Sinai Church Palm Springs|33.9086|-116.5872||61595 Garnet Ave|North Palm Springs|CA|92258|(760) 636-6061
+o54887792133853|Iglesia Cristiana Evangelica Templo de Milagros|33.7735|-116.9733||711 W Esplanade Ave|San Jacinto|CA|92582|(951) 385-7963|https://youtube.com/@TemplodeMilagrosSanJacinto|||es
+o54953057318247|Community United Methodist Church of Julian|33.0787|-116.6189|methodist|2898 Highway 78|Julian|CA|92036|(760) 765-0114
+o552709009902|St John's Lutheran Church|33.7383|-116.3043|lutheran|42695 Washington St|Palm Desert|CA|92211|(760) 345-2122|https://www.youtube.com/@StJohnsPalmDesert/streams
+o55596425550222|West Shores Baptist Church|33.3735|-116.0163|baptist|3383 Seaview Ave|Thermal|CA|92274|(760) 395-1003|http://www.wsbcsaltonsea.com/
+o56378488396114|Saint Clare of Assisi Catholic Church|33.7435|-116.3007|catholic|78175 42nd Ave|Indio|CA|92203|(442) 599-5837|http://www.SaintClareCC.org/
+o56457190381855|Iglesia Cristiana Evangelio de Paz|33.7289|-116.2179||44105 Jackson St #112|Indio|CA|92201|(760) 989-8837|http://www.evangeliodepaz.com/|||es
+o56696281182919|Living Word Hemet|33.7783|-116.4638||189 S Santa Fe St|Hemet|CA|92543|(951) 925-4670|https://linktr.ee/lwhemet
+o57851759421454|Agape Covenant Outreach Ministries|33.7642|-116.9708||1000 N State St Ste 104|Hemet|CA|92543|(619) 862-7064
+o57943489207535|Our Lady of Soledad Catholic Church|33.6642|-116.1813|catholic|52980 Cesar Chavez St|Coachella|CA|92236|(760) 398-5577|https://www.sbdcatholics.org/
+o58050041846320|The New Vine Alliance Church|33.7590|-116.9918||2010 W Menlo Ave|Hemet|CA|92545|(951) 777-8123|http://www.nvachurch.org/
+o58088023954199|Love of Christ Community Church|33.7327|-116.2601|nondenom|43640 Burr St|Indio|CA|92201|(760) 777-2825|http://www.loveofchristcommunitychurch.com/
+o58436216021593|Valley Missionary Program|33.6657|-116.1763|catholic|52565 Oasis Palm Ave|Coachella|CA|92236|(760) 398-9277
+o58832897944477|Shepherd of the Valley Lutheran Church|33.5593|-116.6804|lutheran|56095 Pena Rd|Anza|CA|92539|(951) 708-8415|https://sites.google.com/site/lutheranchurchanza
+o5960604355145|Mountain View Church|33.7525|-116.2543||80-814 Sun City Blvd|Indio|CA|92203|(760) 567-4409
+o60735971206412|Living Word In the Desert DHS Campus|33.9548|-116.5104||12901 West Dr|Desert Hot Springs|CA|92240|(760) 347-0386
+o60959319343368|Iglesia ni Cristo - Locale of Palm Springs|33.8089|-116.4972||966 Vella Rd|Palm Springs|CA|92264|(661) 586-0398|http://incmedia.org|||es
+o61038555703564|Apostolic Assembly of Faith|33.0412|-116.8662|pentecostal|421 9th St|Ramona|CA|92065|(760) 787-9861
+o61506357931879|Quiet Times Ministries|33.7488|-116.2740||79733 Country Club Dr Ste 100F|Bermuda Dunes|CA|92203|(760) 772-2357|http://www.quiettime.org
+o61695631431133|Calvary Chapel Hemet|33.7427|-116.9251|nondenom|26121 Hemet St|Hemet|CA|92544|(951) 927-6117|https://cchemet.org/
+o62738754212123|St John Christian Community Church|33.9272|-116.9856|nondenom|419 Olive Ave|Beaumont|CA|92223|(951) 769-7742
+o63365102026405|New Horizon Church|33.7953|-116.9732||950 N Ramona Blvd|San Jacinto|CA|92582|(951) 452-9067|http://www.nhcoh.biz/
+o63445499804467|First Baptist Church of San Jacinto|33.7760|-116.9472|baptist|841 E Evans St|San Jacinto|CA|92583|(951) 765-7212|http://www.fbcsj.com/
+o66013587131973|Palm Desert Church of Christ|33.7435|-116.3012|churchofchrist|78135 42nd Ave|Indio|CA|92203|(760) 360-6595
+o66066247467031|Lemurian Fellowship|33.0093|-116.9380||17201 CA-67|Ramona|CA|92065|(760) 789-1420|https://www.lemurianfellowship.org/
+o66767171556809|Highland Springs Fellowship|33.9329|-116.9350||5297 W Wilson St|Banning|CA|92220|(951) 845-1366
+o6716128479674|Calvary Landmark|33.6745|-116.1797||51541 Tripoli Way|Coachella|CA|92236|(760) 398-1833|http://coachellachurch.com/
+o674340257597|California Baptist University|33.7675|-116.2834|baptist||Palm Desert|CA|||http://www.calbaptist.edu/
+o67438754139314|Freedom House|33.7606|-116.9581||2505 S San Jacinto Ave|San Jacinto|CA|92583|(951) 292-0992|http://www.freedomhousesj.church/
+o67781521255378|The Bridge CC|33.8114|-116.4584||32611 Date Palm Dr|Cathedral City|CA|92234|(760) 324-8281|http://www.thebridgecc.com/
+o67915039139413|The Well Community Church|33.7390|-116.3534|nondenom|42575 Melanie Pl|Palm Desert|CA|92211|(317) 244-3974|http://www.wellcommunitychurch.com/
+o70317012404753|New Life Church Coachella|33.6746|-116.1830||84947 Bagdad Ave|Coachella|CA|92236|(760) 296-1113|https://www.newlifecoachella.net/
+o70414473604823|Living Way Christian Fellowship|33.7488|-116.9803||144 N Palm Ave|Hemet|CA|92543|(951) 293-4265|http://www.youtube.com/@JesseCuaron
+o73340094541873|Faith World Church|33.7498|-116.9773||630 W Latham Ave|Hemet|CA|92543|(951) 658-8831|https://www.faithworld.church
+o73388095156826|Base Church|33.7306|-116.2439||43877 Pacific Ave|Indio|CA|92201||http://www.basechurch.com/
+o73919265699704|Trinity Lutheran Church|33.7223|-116.2421|lutheran|81500 Miles Ave|Indio|CA|92201|(760) 347-3971|http://trinityindio.org/
+o73996334418535|Second Missionary Baptist Church|33.7176|-116.2148|baptist|45590 Grace St Ste 5|Indio|CA|92201|(760) 347-3853|http://secondbaptistindio.org/
+o74504558226338|Saint Garabed Armenian Apostolic Church of the Desert|33.7655|-116.3916|pentecostal|38905 Monterey Ave|Rancho Mirage|CA|92270|(760) 773-2155|https://www.saintgarabed.org/
+o75381502436706|Living Word In The Desert|33.7223|-116.2410||81586 Miles Ave|Indio|CA|92201|(760) 347-0386|http://livingworditd.com/
+o76082682115130|Wallace Memorial Baptist Church|33.7290|-116.2226|baptist|82631 Avenue 44|Indio|CA|92201|(760) 347-7713
+o76523031985738|Iglesia Universal|33.7780|-116.9577||769 S San Jacinto Ave Unit L|San Jacinto|CA|92583|(800) 581-4141|https://universalchurchusa.org/es/|||es
+o76828751052148|Llamada Final Beaumont|33.9311|-116.9820||701 Egan Ave|Beaumont|CA|92223|(951) 550-1213|http://llamadafinalbeaumont.com/
+o77375934218272|Church 212|33.7795|-116.3567||36927 Cook St|Palm Desert|CA|92211|(760) 773-3212|http://church212.com/
+o77801564152667|Primera Iglesia Bautista|33.6671|-116.1802|baptist|85246 Valley Rd|Coachella|CA|92236|(760) 398-6541|http://bilingualbaptist.org|||es
+o77892725002496|Iglesia Evangelica Independiente Emmanuel|33.7307|-116.2165||43827 Jackson St|Indio|CA|92201|(760) 347-8119|https://www.youtube.com/channel/UCPsER-rXo8QVZ8FV6hafgsQ|||es
+o78968835837890|Christ Is Salvation Church|33.6400|-116.1407||56301 Market St|Thermal|CA|92274|(760) 399-1260|http://christissalvation.org/
+o79263624564126|IDD Fraternidad Cristiana|33.7173|-116.2135||83151 Requa Ave|Indio|CA|92201|(760) 342-0692
+o79463056066776|Iglesia Fuente de Agua Viva|33.5740|-116.0763||91140 6th St|Mecca|CA|92254|(951) 283-2893||||es
+o80721838503903|Mission Hills Covenant Church|33.7994|-116.4043||72105 Vía Vail|Rancho Mirage|CA|92270|(760) 771-9888|http://www.missionhillscov.com/
+o80930476173729|Palm Desert Oasis SDA Church|33.7588|-116.3709|adventist|74200 Country Club Dr|Palm Desert|CA|92211|(760) 568-0809|https://www.palmdesertoasis.com/
+o81752707603635|Hope in the Valley Baptist Church|33.7722|-116.9966|baptist|1480 N Kirby St|Hemet|CA|92545|(951) 487-8830|https://www.sbc.net/
+o82203117340017|Apostolic Church|33.6747|-116.1829|pentecostal|84947 Bagdad Ave|Coachella|CA|92236|(760) 398-5226|http://www.apostolicassembly.org/
+o83051992459516|Thrive Church|33.9322|-116.9053||2562 W Wilson St|Banning|CA|92220|(951) 849-3331|https://youtube.com/@thrivechurchbanning
+o83618841904577|Soboba Kut-Poki lighthouse|33.7785|-116.9152||23669 Soboba Rd|San Jacinto|CA|92583|(951) 663-7695
+o84754469020393|Faith Builders Family Church|33.9249|-116.8780||55 S 1st St|Banning|CA|92220|(951) 849-5665|http://www.faithbuilders.life/
+o85628891415991|Sacred Heart Church Palm Desert, Ca. 92203|33.7423|-116.2697|catholic||Indio|CA|||https://www.yellowpages.com/bermuda-dunes-ca/sacred-heart-catholic-church
+o85745052001057|Ajalon Baptist Church|33.8666|-116.5512|baptist|433 W Tramview Rd|Palm Springs|CA|92262|(760) 325-0313|http://AjalonBaptistChurch.org/
+o86295403673992|Crossroads Baptist Church|33.7413|-116.9600|baptist|433 S San Jacinto St|Hemet|CA|92543|(951) 658-1111|https://linktr.ee/crossroadsbaptist
+o86592458587429|Breath of Life International Ministries|33.7389|-116.3535||42575 Melanie Pl Ste K|Palm Desert|CA|92211
+o87339940173679|A Touch From Above LSM|33.0052|-116.9548||16145 Highway 67|Ramona|CA|92065|(760) 315-1967|http://atouchfromabove.org/
+o87644703669057|Freedom Church|33.9391|-116.9767||1166 Beaumont Ave|Beaumont|CA|92223
+o88417115794250|Iglesia de Dios|33.9279|-116.9401||5771 Joshua Palmer Wy|Banning|CA|92220|(951) 444-4660||||es
+o88456748535197|Cornerstone Bible Church of the Valley|33.7631|-116.3065|nondenom|39312 Leopard St b|Palm Desert|CA|92211|(760) 601-0526|https://www.cornerstonebiblechurch.online/
+o89375732171926|Shadow Rock Church|33.7096|-116.2821||46760 Commerce Ct|La Quinta|CA|92253|(760) 771-0101|http://shadowrockchurch.com/
+o89700087798735|Pilgrim Congregational Church|33.7440|-116.9306|ucc|41861 Acacia E Ave|Hemet|CA|92544|(951) 658-3914|http://www.pilgrimucchemet.org
+o90493366207206|Shield of Faith Pentecostal Church|33.7179|-116.2145|pentecostal|45570 Grace St|Indio|CA|92201|(760) 698-2719|http://www.shieldoffaithpc.com/
+o9283238089492|Saint Kateri Tekakwitha|33.9291|-116.8787|catholic|157 W Nicolet St|Banning|CA|92220|(951) 849-2434|http://www.kateri-tekakwitha.org
+o93663894492535|The Light Of The World Church: Coachella California|33.6748|-116.1803||85086 Bagdad Ave|Coachella|CA|92236
+o94508213013851|First AME Church|33.7328|-116.2324|methodist|43601 Saguaro St|Indio|CA|92201|(760) 342-9077|http://www.firstameindio.com/index.html
+o95129460460257|Abundant Life Fellowship|33.9328|-116.9626||1350 E 8th St|Beaumont|CA|92223|(951) 769-2055|http://alfm.org
+o95237199270771|Banning Seventh-Day Adventist|33.9294|-116.9027|adventist|2369 W Nicolet St|Banning|CA|92220|(951) 849-2030|http://www.adventist.org
+o96010320523709|Jesus is Lord Church Palm Springs|33.7863|-116.4594||36101 Date Palm Dr|Cathedral City|CA|92234|(858) 353-4737|http://www.jilusa.com/
+o97968478152087|Grace & Mercy Apostolic Christian Center|33.7767|-116.9729|pentecostal|1122 S State St|San Jacinto|CA|92583|(951) 654-4514|http://www.graceandmercyapostolic.com
+r1506001|Sacred Heart Catholic Church|33.7302|-116.3654|catholic|43775 Deep Canyon Rd|Palm Desert|CA|92260|(760) 346-6502|http://www.sacredheartpalmdesert.com/
+r2172109|Pentecostal Church of Philadelphia|33.6930|-116.1893|pentecostal|84542 49th Ave|Coachella|CA|92236|(760) 398-2204
 r2519235|New Seasons Church|33.7021|-116.1967|baptist||Indio|CA
-r8035783|Sanctuary of Our Lady of Guadalupe|33.5739|-116.0692|catholic||Mecca|CA|||https://www.sbdiocese.org/parishes/parish.cfm?id=17331
-w1002483920|St. Francis of Assisi Catholic Community|33.7065|-116.2955|catholic|47225 Washington Street|La Quinta|CA|92253
-w1081267320|Desert Cities Baptist Church|33.7139|-116.4005|baptist||Palm Desert|CA
+r8035783|Sanctuary of Our Lady of Guadalupe|33.5739|-116.0692|catholic|65-100 Dale Kiler Rd|Mecca|CA|92254|(760) 396-2717|https://www.sbdiocese.org/parishes/parish.cfm?id=17331
+w1002483920|St. Francis of Assisi Catholic Community|33.7065|-116.2955|catholic|47225 Washington Street|La Quinta|CA|92253|(760) 564-1255|http://www.stfrancislq.com/
+w1081267320|Desert Cities Baptist Church|33.7139|-116.4005|baptist|45825 Tierra del Oro|Palm Desert|CA|92260|(760) 346-7788|http://www.desertcitiesbaptist.org/
 w1110630144|Grace Community Church|33.0307|-116.8651|nondenom|1234 Barger Place|Ramona|CA|92065|(760) 789-0562|https://gccramona.com/
-w1110630147|Saint Marys in the Valley Episcopal Church|33.0333|-116.8657|episcopal||Ramona|CA||(760) 789-0890|https://stmarysinthevalley.org/
-w1119726415|Valley Gospel Chapel|33.4935|-116.6519||Chapman Road|Anza|CA
-w1136271342|St. Barnabus Episcopal Church|33.2504|-116.3771|episcopal||Borrego Springs|CA
-w1136271344|Saint Richard Catholic Church|33.2516|-116.3798|catholic|611 Church Lane|Borrego Springs|CA|92004|(760) 767-5701
-w115412412|Calvary Chapel|33.5519|-116.6989|nondenom||Anza|CA
-w115421116|Sacred Heart Catholic Church|33.5554|-116.6799|catholic||Anza|CA
-w1246718362|The Spring|33.9685|-116.5010||66511 8th Street|Desert Hot Springs|CA|92240
+w1110630147|Saint Marys in the Valley Episcopal Church|33.0333|-116.8657|episcopal|1010 12th St|Ramona|CA|92065|(760) 789-0890|https://stmarysinthevalley.org/
+w1119726415|Valley Gospel Chapel|33.4935|-116.6519||Chapman Road|Anza|CA|92539|(951) 763-4622|http://www.valleygospelchapel.org
+w1136271342|St. Barnabus Episcopal Church|33.2504|-116.3771|episcopal|2680 Country Club Rd|Borrego Springs|CA|92004|(760) 767-4038|http://stbarnabasborregosprings.com/
+w1136271344|Saint Richard Catholic Church|33.2516|-116.3798|catholic|611 Church Lane|Borrego Springs|CA|92004|(760) 767-5701|http://www.strichardborrego.com
+w115412412|Calvary Chapel|33.5519|-116.6989|nondenom|55125 CA-371|Anza|CA|92539|(951) 763-2233|http://www.calvarychapel.com/
+w115421116|Sacred Heart Catholic Church|33.5554|-116.6799|catholic|56250 US Highway 371|Anza|CA|92539|(951) 763-5636|http://www.sbdiocese.org/parishes/parish.cfm
+w1246718362|The Spring|33.9685|-116.5010||66511 8th Street|Desert Hot Springs|CA|92240|(760) 329-5076|http://www.thespring.church/
 w1276197844|Christ the King Catholic Mission Church|33.4053|-116.0401|catholic|3811 Del Mar Drive|Desert Shores|CA|92274|(760) 767-5701|https://www.strichardborrego.com/ctk-mission
-w1276575780|Mountain Avenue Baptist Church|33.9375|-116.9212|baptist|1325 Mountain Avenue|Banning|CA|92220
-w1452553692|Rincon United Native Lighthouse|33.2773|-116.9532|||Funner|CA
+w1276575780|Mountain Avenue Baptist Church|33.9375|-116.9212|baptist|1325 Mountain Avenue|Banning|CA|92220|(951) 849-1877|http://MABConline.com/
+w1452553692|Rincon United Native Lighthouse|33.2773|-116.9532||Mazzetti Ln|Funner|CA|92082
 w1452553693|St. Bartholomew Mission|33.2775|-116.9524|catholic||Funner|CA
-w1454343035|Connectivity of All Nations|33.2127|-116.9639|||San Pasqual|CA
+w1454343035|Connectivity of All Nations|33.2127|-116.9639||17083 Grace Ln|San Pasqual|CA|92082||http://theconnectivitychurch.com/
 w1471483383|Santa Ysabel Chapel|33.1309|-116.6779|catholic||Julian|CA
-w1584386729|Dwelling Place Family Church|33.7280|-116.9532|||East Hemet|CA
-w1597362278|Our Lady of the Valley Catholic Church|33.7357|-116.9709|catholic||Hemet|CA
-w161972998|Centro Libre Cristiano|33.6858|-116.2126|pentecostal|83246 Avenue 50|Indio|CA|92201
-w199148464|Shiloh Christian Ministries|33.7440|-116.7132|||Idyllwild|CA
-w214560026|Immaculate Heart of Mary Catholic Church|33.0442|-116.8609|catholic|537 East Street|Ramona|CA|92065|(760) 789-0583
-w311488535|St. Mary's Mission|33.9600|-116.8245|catholic|11231 Mission Road|Banning|CA|92220||http://www.kateri-tekakwitha.org/
-w316804573|Our Lady of Solitude Church|33.8301|-116.5477|catholic||Palm Springs|CA
-w316893576|Our Lady of Guadalupe|33.8209|-116.5414|catholic||Palm Springs|CA
+w1584386729|Dwelling Place Family Church|33.7280|-116.9532||27100 Girard St|East Hemet|CA|92544|(951) 658-0717|http://www.dpcitychurch.com/
+w1597362278|Our Lady of the Valley Catholic Church|33.7357|-116.9709|catholic|780 S State St|Hemet|CA|92543|(951) 929-6131|https://www.olvhemet.org/
+w161972998|Centro Libre Cristiano|33.6858|-116.2126|pentecostal|83246 Avenue 50|Indio|CA|92201|(760) 342-6034|https://secure.subsplash.com/ui/access/7TBTM4
+w199148464|Shiloh Christian Ministries|33.7440|-116.7132||54295 Village Center Dr|Idyllwild|CA|92549|(951) 659-2416|http://www.shilohcm.org/
+w214560026|Immaculate Heart of Mary Catholic Church|33.0442|-116.8609|catholic|537 East Street|Ramona|CA|92065|(760) 789-0583|http://ihmramona.org/
+w311488535|St. Mary's Mission|33.9600|-116.8245|catholic|11231 Mission Road|Banning|CA|92220|(951) 849-6170|http://www.kateri-tekakwitha.org/
+w316804573|Our Lady of Solitude Church|33.8301|-116.5477|catholic|151 W Alejo Rd|Palm Springs|CA|92262|(760) 325-3816|http://www.olsps.net/
+w316893576|Our Lady of Guadalupe|33.8209|-116.5414|catholic|204 S Calle El Segundo|Palm Springs|CA|92262|(760) 325-5809|http://www.olgps.net/
 w328364987|Family Bible Church|33.9455|-116.4748|nondenom|14200 Mountain View Road|Desert Hot Springs|CA|92240|(760) 329-3645|http://www.familybiblechurchdhs.org/
-w364592397|Idyllwild Bible Church|33.7483|-116.7130|nondenom||Idyllwild|CA
+w364592397|Idyllwild Bible Church|33.7483|-116.7130|nondenom|54400 Pine Crest Ave|Idyllwild|CA|92549|(951) 659-4775|http://idyllwildbiblechurch.org/
 w368144323|Community Christian Church|33.7300|-116.9313|||East Hemet|CA
-w372655999|Idyllwild Community Church|33.7469|-116.7118|presbyterian||Idyllwild|CA|92549
-w374316680|Wellspring Church|33.7276|-116.3068||44-175 Washington Street|Indian Wells|CA|92210||https://thewellspring.church/
-w383223436|Grace Community Church|33.9721|-116.9777|nondenom||Beaumont|CA
-w386885910|Anza First Southern Baptist Church|33.5537|-116.6390|baptist||Anza|CA
+w372655999|Idyllwild Community Church|33.7469|-116.7118|presbyterian|54400 N Circle Dr|Idyllwild|CA|92549|(951) 659-2935|http://www.icpchurch.net
+w374316680|Wellspring Church|33.7276|-116.3068||44-175 Washington Street|Indian Wells|CA|92210|(760) 200-2000|https://thewellspring.church/
+w383223436|Grace Community Church|33.9721|-116.9777|nondenom|10257 Beaumont Ave|Beaumont|CA|92223|(951) 499-5558|http://www.gracecv.com/
+w386885910|Anza First Southern Baptist Church|33.5537|-116.6390|baptist|39200 Rolling Hills Rd|Anza|CA|92539|(951) 763-4937|http://www.anzabaptistchurch.com/
 w436448720|Chapel|33.3536|-116.5693|||Warner Springs|CA
-w480761701|Christian Science Reading Room|33.8206|-116.5471|||Palm Springs|CA|||||w
-w480772726|First Church of Christ Scientist|33.8101|-116.5422|||Palm Springs|CA
-w480772731|Palm Springs Presbyterian Church|33.8098|-116.5394|presbyterian||Palm Springs|CA
-w486684762|Valley Church|33.7521|-116.9155|other||East Hemet|CA
-w488547331|Praise Tabernacle Comm. Church|33.9291|-116.8933|||Banning|CA
-w492474566|Valle Vista Assembly of God|33.7483|-116.8710|pentecostal|45252 CA-74|Valle Vista|CA|92544
+w480772726|First Church of Christ Scientist|33.8101|-116.5422||605 S Riverside Dr|Palm Springs|CA|92264|(760) 325-2421|https://www.christiansciencepalmsprings.org
+w480772731|Palm Springs Presbyterian Church|33.8098|-116.5394|presbyterian|815 S Camino Real|Palm Springs|CA|92264|(760) 320-2769
+w486684762|Valley Church|33.7521|-116.9155|other|341 N Lake St|East Hemet|CA|92544|(951) 927-2182|http://www.valleyefchurch.com/
+w488547331|Praise Tabernacle Comm. Church|33.9291|-116.8933|nondenom|1525 W Nicolet St|Banning|CA|92220|(951) 849-3491|https://praise-tabernacle-community-church.hub.biz/
+w492474566|Valle Vista Assembly of God|33.7483|-116.8710|pentecostal|45252 CA-74|Valle Vista|CA|92544|(951) 927-6868|http://www.vallevistaag.com
 w530053724|4:12 Church|33.7789|-116.9880|||San Jacinto|CA
-w542650241|Main Street La Roca|33.0438|-116.8662||809 Main Street|Ramona|CA|92065
+w542650241|Main Street La Roca|33.0438|-116.8662||809 Main Street|Ramona|CA|92065|(760) 585-8610|http://www.foursquare.org/
 w551705068|Calvary Chapel Mountain Center|33.7059|-116.7271|nondenom||Mountain Center|CA
-w555789567|Community of Christ|33.7845|-116.9475|||San Jacinto|CA
+w555789567|Community of Christ|33.7845|-116.9475||719 E Main St|San Jacinto|CA|92583|(951) 654-4011|http://www.cofchrist.org
 w561226725|Hope Vineyard Christian Fellowship Church|33.0322|-116.8849|nondenom||Ramona|CA
-w561226726|First Christian Church of Ramona|33.0325|-116.8846|disciples|2005 Main Street|Ramona|CA|92065
-w670349381|St. Hugh's Episcopal Church|33.7520|-116.7055|episcopal|25525 Tahquitz Drive|Idyllwild|CA|92549
-w677590908|Calvary Chapel Valle Vista|33.7432|-116.8923|nondenom||Valle Vista|CA
-w759307574|Saint Elizabeth of Hungary Catholic Church|33.0774|-116.6023|catholic|2814 B Street|Julian|CA|92036|(760) 765-0627
+w561226726|First Christian Church of Ramona|33.0325|-116.8846|disciples|2005 Main Street|Ramona|CA|92065|(760) 789-2371|http://www.fccoframona.org/
+w670349381|St. Hugh's Episcopal Church|33.7520|-116.7055|episcopal|25525 Tahquitz Drive|Idyllwild|CA|92549|(951) 659-4471|http://www.sthughsidyllwild.org/
+w677590908|Calvary Chapel Valle Vista|33.7432|-116.8923|nondenom|26084 Fairview Ave|Valle Vista|CA|92544|(951) 927-6880|http://www.ccvallevista.com/
+w759307574|Saint Elizabeth of Hungary Catholic Church|33.0774|-116.6023|catholic|2814 B Street|Julian|CA|92036|(760) 765-0627|http://www.stelizabethjulian.org

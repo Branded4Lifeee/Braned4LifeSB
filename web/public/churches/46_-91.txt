@@ -1,65 +1,81 @@
 n2488907834|St. Francis Catholic Church|46.8563|-90.7870|catholic||Red Cliff|WI
-n2491847114|St. Mary of the Seven Dolors Catholic Church|46.4483|-90.1858|catholic||Hurley|WI
+n2491847114|St. Mary of the Seven Dolors Catholic Church|46.4483|-90.1858|catholic|404 Iron St|Hurley|WI|54534|(715) 561-2606|https://www.stmaryshurley.org/
 n2494597105|St. Anne Catholic Church|46.4293|-90.9074|catholic||Sanborn|WI
 n353997151|Peterson Chapel|46.5861|-90.3780|||Saxon|MI
 n353998863|Immanuel Church|46.6009|-90.3226|lutheran||Kimball|MI
 n354012691|Living Water Missionary Church|46.4558|-90.1631|||Ironwood|MI
 n354012703|Lighthouse Faith Center|46.4572|-90.1588||777 East Ayer Street|Ironwood|MI|49938|(906) 932-4848|https://lfcironwood.org/
-n354012707|Zion Evangelical Lutheran Church|46.4647|-90.1722|lutheran||Ironwood|MI
-n354012711|Saint Paul Lutheran Church|46.4569|-90.1622|lutheran||Ironwood|MI
-n354012725|Assembly of God Church|46.4639|-90.1397|pentecostal||Ironwood|MI
-n354012729|Wesley United Methodist Church|46.4553|-90.1625|methodist||Ironwood|MI
-n354012739|Woodland Church|46.4686|-90.1611|||Ironwood|MI
-n354012743|Trinity Lutheran Church|46.4672|-90.1558|lutheran||Ironwood|MI
+n354012707|Zion Evangelical Lutheran Church|46.4647|-90.1722|lutheran|100 W Midland Ave|Ironwood|MI|49938|(906) 932-1320|http://www.nglsynod.org
+n354012711|Saint Paul Lutheran Church|46.4569|-90.1622|lutheran|111 S Curry St|Ironwood|MI|49938|(906) 932-0601|http://stpaullutheranchurchironwoodmi.godaddysites.com/
+n354012725|Assembly of God Church|46.4639|-90.1397|pentecostal|2100 E Cloverland Dr|Ironwood|MI|49938|(906) 932-1575|http://www.ag.org
+n354012729|Wesley United Methodist Church|46.4553|-90.1625|methodist|500 E McLeod Ave|Ironwood|MI|49938|(906) 932-3900|http://wesleyumcironwood.org/
+n354012739|Woodland Church|46.4686|-90.1611||N10234 Curry Rd|Ironwood|MI|49938|(906) 932-1102|http://www.woodlandcc.org/
+n354012743|Trinity Lutheran Church|46.4672|-90.1558|lutheran|E5104 E Margaret St|Ironwood|MI|49938|(906) 932-3022|http://www.trinityironwood.org
 n354013167|Keepers of the Faith Church|46.4783|-90.0522|||Bessemer|MI
 n354013170|Cornerstone Christian Church|46.4722|-90.0114|||Bessemer|MI
-n354013213|Our Redeemer Lutheran Church|46.4814|-90.0003|lutheran||Bessemer|MI
+n354013213|Our Redeemer Lutheran Church|46.4814|-90.0003|lutheran|E8223 Sanders Rd|Bessemer|MI|49911|(906) 663-4318|https://youtube.com/@pastorhopfensperger
 n354013258|Living Water Missionary Church|46.4744|-90.0839|||Bessemer|MI
-n354013266|Sharon Lutheran Church|46.4786|-90.0519|lutheran||Bessemer|MI
-n4538684095|United Methodist Church|46.1690|-90.0643|methodist||Mercer|WI
-n4538711029|Faith Lutheran Church|46.1701|-90.0643|lutheran||Mercer|WI
+n354013266|Sharon Lutheran Church|46.4786|-90.0519|lutheran|100 E Sellar St|Bessemer|MI|49911|(906) 667-0891|https://www.psalmshared.org/
+n4538684095|United Methodist Church|46.1690|-90.0643|methodist|2679 Margaret St|Mercer|WI|54547|(715) 476-2740|http://mercerumc.org/
+n4538711029|Faith Lutheran Church|46.1701|-90.0643|lutheran|2701 Kichaks Landing|Mercer|WI|54547|(715) 476-2626|http://www.lcms.org
+o111195858499037|Havenwood Baptist Church|46.4488|-90.1864|baptist|501 Copper St|Hurley|WI|54534|(715) 561-9921|http://www.havenwoodbaptist.org
+o111465443375486|United Methodist Churches of Washburn & Grand View|46.6733|-90.8946|methodist|326 Washington Ave|Washburn|WI|54891|(715) 373-2696|http://www.umc.org
+o111583405708842|Presbyterian Church|46.4487|-90.1846|presbyterian|204 4th Ave S|Hurley|WI|54534|(715) 561-3588|http://www.pcusa.org
+o112484387847121|Celebration Fellowship|46.5942|-90.8725||310 Stuntz Ave|Ashland|WI|54806|(715) 682-2502|https://soberbythesea.com
+o141710528051350|Catalyst Baptist Church|46.4550|-90.1681|baptist|222 E Aurora St|Ironwood|MI|49938|(906) 201-4082|https://catalystbaptist.org
+o142379720525090|Moland Lutheran Church ELCA|46.4138|-90.9908|lutheran|27795 County Hwy E|Mason|WI|54856|(715) 765-4540
+o153932125442728|St. Paul Lutheran Church Hurley|46.4523|-90.1818|lutheran|309 2nd Ave N|Hurley|WI|54534|(715) 561-3242|http://www.northwoodswels.org/
+o202235247161834|Calvary Tabernacle Church of Ashland|46.5682|-90.8635|pentecostal|301 Binsfield Rd|Ashland|WI|54806|(715) 682-6022|https://youtube.com/@calvarytabernacleofashland
+o218991155189580|Trinity Lutheran Church|46.1416|-90.5837|lutheran|76372 Lenz Rd|Glidden|WI|54527|(715) 264-3961|https://www.lcms.org/
+o232568184035875|St John Lutheran Church|46.5207|-90.1633|lutheran|E5071 Airport Rd|Ironwood|MI|49938|(906) 932-3790|http://www.nglsynod.org
+o246873928279118|Ashland Seventh-day Adventist Church|46.5826|-90.8904|adventist|622 10th Ave W|Ashland|WI|54806|(715) 682-5877|https://ashlandwi.adventistchurch.org/
+o262051075151595|Saint Andrew's Episcopal Church|46.5875|-90.8896|episcopal|620 3rd St W|Ashland|WI|54806|(715) 682-5067|http://www.episcopalchurch.org/parish/st-andrews-episcopal-church-ashland-wi
+o270842904465076|Glidden Assembly of God|46.1353|-90.5847|pentecostal|123 Zach St|Glidden|WI|54527|(715) 264-3700|http://gliddenag.com/
+o278412259146614|St Paul's Lutheran Church|46.0162|-90.4934|lutheran|301 W Main St|Butternut|WI|54514|(715) 769-3731|http://stpaulannarbor.org
+o92060086932756|Ashland Church of Christ|46.5864|-90.8751|churchofchrist|905 3rd Ave E|Ashland|WI|54806|(715) 682-0566
+o94952490605597|Trinity Evangelical Lutheran Church|46.5849|-90.8842|lutheran|701 Vaughn Ave|Ashland|WI|54806|(414) 775-9021|http://ashlandtrinitylutheran.org/
 w1467724366|Saint Sebastian Church|46.4822|-90.0493|||Bessemer|MI
-w356858507|Bethesda Lutheran Church|46.8095|-90.8227|lutheran|109 South 6th Street|Bayfield|WI|54814
+w356858507|Bethesda Lutheran Church|46.8095|-90.8227|lutheran|109 South 6th Street|Bayfield|WI|54814|(715) 779-5611|https://www.bethesdalutheranbayfield.com/blank-page
 w360182403|Church of the Nazarene|46.1672|-90.0675|nazarene|5246 US 51|Mercer|WI|54547||https://nazarene.org/
-w360245223|Zion Evangelical Lutheran Church|46.1560|-90.0457|lutheran||Mercer|WI
-w360264573|Apostolic Lutheran Church|46.4520|-90.1731|lutheran||Ironwood|MI
-w360373833|Range Community Bible Church|46.4431|-90.1852|nondenom|610 US 51 South|Hurley|WI|54534||https://rangebible.org/
-w360905860|Cornerstone Church|46.4725|-90.0027||N10344 East Mill Street|Ramsay|MI|49959||https://www.cornerstoneup.com/
+w360245223|Zion Evangelical Lutheran Church|46.1560|-90.0457|lutheran|4947 US-51|Mercer|WI|54547|(715) 776-0313
+w360264573|Apostolic Lutheran Church|46.4520|-90.1731|lutheran|326 W Aurora St|Ironwood|MI|49938|(906) 932-3465|https://www.alcironwood.org
+w360373833|Range Community Bible Church|46.4431|-90.1852|nondenom|610 US 51 South|Hurley|WI|54534|(715) 561-4355|https://rangebible.org/
+w360905860|Cornerstone Church|46.4725|-90.0027||N10344 East Mill Street|Ramsay|MI|49959|(906) 663-4700|https://www.cornerstoneup.com/
 w362811830|St. Isaac Jogues and Companions Catholic Church|46.1640|-90.0633|catholic|5214 Lakeview Avenue|Mercer|WI|54547|(715) 476-2697
-w417746308|Bessemer Christ Community Seventh-Day Adventist Church|46.4845|-90.0434|adventist||Bessemer|MI
+w417746308|Bessemer Christ Community Seventh-Day Adventist Church|46.4845|-90.0434|adventist|507 E Cinnebar St|Bessemer|MI|49911|(906) 663-6959|https://bessemerchristcommunitymi.adventistchurch.org/
 w432577310|St. Joseph Catholic Church|46.7825|-90.7873|catholic|266 Big Bay Road|La Pointe|WI|54850||https://www.catholicdos.org/st-joseph-lapointe
-w510326875|Congregational United Church of Christ|46.3262|-90.6623|ucc|117 South West Street|Mellen|WI|53546
-w510553432|Faith Baptist Church|46.8108|-90.8219|baptist|10 South 6th Street|Bayfield|WI|54814
+w510326875|Congregational United Church of Christ|46.3262|-90.6623|ucc|117 South West Street|Mellen|WI|53546|(715) 274-2203|http://www.ucc.org
+w510553432|Faith Baptist Church|46.8108|-90.8219|baptist|10 South 6th Street|Bayfield|WI|54814|(715) 779-5855|http://www.faithbayfield.com/
 w515673451|Old Apostolic Lutheran Church|46.4410|-90.8490|lutheran|63669 State Hwy 112|Ashland|WI|54806||https://www.oldapostoliclutheranchurch.org/marengo
-w526613534|Our Lady of Peace Catholic Church|46.4568|-90.1647|catholic||Ironwood|MI
+w526613534|Our Lady of Peace Catholic Church|46.4568|-90.1647|catholic|108 S Marquette St|Ironwood|MI|49938|(906) 932-0174|http://www.olopmi.org/
 w526614217|Transfiguration Episcopal Church|46.4565|-90.1653|episcopal||Ironwood|MI
-w526614219|Salem Lutheran Church|46.4560|-90.1654|lutheran||Ironwood|MI
+w526614219|Salem Lutheran Church|46.4560|-90.1654|lutheran|333 E Aurora St|Ironwood|MI|49938|(906) 932-1510|http://www.salemlutheranironwood.com/
 w526812726|First Presbyterian Church|46.4554|-90.1666|presbyterian||Ironwood|MI
-w643183908|Good Shepherd Lutheran Church|46.5812|-90.8781|lutheran|311 13th Street West|Ashland|WI|54806||https://www.goodshepherdashland.com/
-w643236113|Zion Lutheran Church|46.5779|-90.8884|lutheran||Ashland|WI
+w643183908|Good Shepherd Lutheran Church|46.5812|-90.8781|lutheran|311 13th Street West|Ashland|WI|54806|(715) 682-4510|https://www.goodshepherdashland.com/
+w643236113|Zion Lutheran Church|46.5779|-90.8884|lutheran|1111 11th Ave W|Ashland|WI|54806|(715) 682-6075|https://zionashland.org/
 w650458844|Lighthouse Baptist Church|46.5870|-90.8795|baptist|701 Ellis Avenue|Ashland|WI|54806
-w670800328|Immaculate Conception Catholic Church|46.0133|-90.4970|catholic||Butternut|WI
+w670800328|Immaculate Conception Catholic Church|46.0133|-90.4970|catholic|410 W Michigan St|Butternut|WI|54514|(715) 769-3644|http://icbutternut.weebly.com/
 w670812319|St. John's United Church of Christ|46.7759|-90.7838|ucc|706 Main Street|La Pointe|WI|54850|(715) 747-3945|https://stjohnsmadelineisland.org/
-w671298614|Most Precious Blood Catholic Church|46.1389|-90.5736|catholic||Glidden|WI
-w671340491|Most Holy Rosary Catholic Church|46.3285|-90.6607|catholic||Mellen|WI
-w671340674|Immanuel Lutheran Church|46.3263|-90.6635|lutheran||Mellen|WI
+w671298614|Most Precious Blood Catholic Church|46.1389|-90.5736|catholic|256 E 2nd St|Glidden|WI|54527|(715) 264-3471|http://www.thecatholicdirectory.com/directory.cfm
+w671340491|Most Holy Rosary Catholic Church|46.3285|-90.6607|catholic|203 N Main St|Mellen|WI|54546|(715) 274-3701|https://www.parishesonline.com/find/most-holy-rosary-st-anthony-st-anne-most-precious-blood
+w671340674|Immanuel Lutheran Church|46.3263|-90.6635|lutheran|101 Thomas St|Mellen|WI|54546|(715) 274-2751|http://diedforme.com
 w671340857|The Rock of Mellen|46.3229|-90.6581|||Mellen|WI
 w671342734|Ashland Mennonite Church|46.4074|-90.7672|mennonite||Marengo|WI
 w671342745|St. Anthony Catholic Church|46.3888|-90.7341|catholic|39221 State Highway 13|Highbridge|WI|54846
-w671344172|Sanborn United Methodist Church|46.4390|-90.9081|methodist||Sanborn|WI
+w671344172|Sanborn United Methodist Church|46.4390|-90.9081|methodist|42745 County Hwy E|Sanborn|WI|54806|(715) 278-3955
 w671350365|St. Mary Catholic Church|46.6087|-90.6982|catholic|69529 Old Odanah Road|Ashland|WI|54806||https://www.ourladyashland.faith/odanah
-w671372537|Saron Evangelical Church|46.5839|-90.8906|lutheran|519 9th Avenue West|Ashland|WI|54806
-w671373405|Presbyterian-Congregational Church|46.5888|-90.8872|ucc|214 Vaughn Avenue|Ashland|WI|54806
-w671373412|Ashland First United Methodist Church|46.5881|-90.8891|methodist|601 3rd Street West|Ashland|WI|54806
-w671373527|Harbor Lights Baptist Church of Ashland|46.5842|-90.8884|baptist||Ashland|WI
-w671374300|Our Lady of the Lake Catholic Church|46.5935|-90.8824|catholic||Ashland|WI
+w671372537|Saron Evangelical Church|46.5839|-90.8906|lutheran|519 9th Avenue West|Ashland|WI|54806|(715) 682-2376|https://www.saronlutheranashland.org/
+w671373405|Presbyterian-Congregational Church|46.5888|-90.8872|ucc|214 Vaughn Avenue|Ashland|WI|54806||http://upcchurch.org/
+w671373412|Ashland First United Methodist Church|46.5881|-90.8891|methodist|601 3rd Street West|Ashland|WI|54806|(715) 682-2401|http://fumcshelbyville.wordpress.com
+w671373527|Harbor Lights Baptist Church of Ashland|46.5842|-90.8884|baptist|600 Macarthur Ave|Ashland|WI|54806|(715) 682-7770|http://www.hlbcashland.com/
+w671374300|Our Lady of the Lake Catholic Church|46.5935|-90.8824|catholic|201 Lake Shore Dr E|Ashland|WI|54806|(715) 682-7620
 w671925565|Birch Lake Church|46.3560|-90.9662||54055 Four Corners Store Road|Mason|WI|54856
-w672113354|Grace Bible Fellowship|46.6386|-90.9234|nondenom|73605 State Highway 13|Washburn|WI|54891
-w672120407|Messiah Lutheran Church|46.6746|-90.8965|lutheran|231 West 5th Street|Washburn|WI|54891
-w672120520|St. Louis Catholic Church|46.6764|-90.8954|catholic|707 North Washington Avenue|Washburn|WI|54891
-w672123880|C3 Church|46.6842|-90.9176|pentecostal|1451 County Highway C|Washburn|WI|54891||https://www.c3ag.net/
-w672148072|Christ Episcopal Church of Chequamegon Bay|46.8130|-90.8188|episcopal|125 North 3rd Street|Bayfield|WI|54814||https://christchurchbayfield.org/
-w672148175|Holy Family Catholic Church|46.8146|-90.8143|catholic|232 North 1st Street|Bayfield|WI|54814
-w672148544|Bayfield Presbyterian Church|46.8121|-90.8188|presbyterian|27 North 3rd Street|Bayfield|WI|54814
-w917830908|Summit Church|46.5729|-90.8721|baptist|400 Salem Drive|Ashland|WI|54806||https://www.summitchurchashland.org/
+w672113354|Grace Bible Fellowship|46.6386|-90.9234|nondenom|73605 State Highway 13|Washburn|WI|54891|(715) 373-1175|http://gracewashburn.com/
+w672120407|Messiah Lutheran Church|46.6746|-90.8965|lutheran|231 West 5th Street|Washburn|WI|54891|(715) 373-5378|http://messiahofwashburn.com/
+w672120520|St. Louis Catholic Church|46.6764|-90.8954|catholic|707 North Washington Avenue|Washburn|WI|54891|(715) 373-2676|http://stlouiswashburn.parishesonline.com
+w672123880|C3 Church|46.6842|-90.9176|pentecostal|1451 County Highway C|Washburn|WI|54891|(715) 373-2939|https://www.c3ag.net/
+w672148072|Christ Episcopal Church of Chequamegon Bay|46.8130|-90.8188|episcopal|125 North 3rd Street|Bayfield|WI|54814|(715) 779-3401|https://christchurchbayfield.org/
+w672148175|Holy Family Catholic Church|46.8146|-90.8143|catholic|232 North 1st Street|Bayfield|WI|54814|(715) 779-3316|https://parishesonline.com
+w672148544|Bayfield Presbyterian Church|46.8121|-90.8188|presbyterian|27 North 3rd Street|Bayfield|WI|54814|(715) 779-5490|http://www.bayfieldpresbyterian.com/
+w917830908|Summit Church|46.5729|-90.8721|baptist|400 Salem Drive|Ashland|WI|54806|(715) 682-3934|https://www.summitchurchashland.org/
 w966858719|St. Ann Catholic Church|46.4908|-90.4147|catholic||Saxon|WI

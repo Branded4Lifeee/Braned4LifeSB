@@ -1,37 +1,67 @@
-n1926220499|Millinocket Baptist Church|45.6586|-68.7090|baptist||Millinocket|ME
+n1926220499|Millinocket Baptist Church|45.6586|-68.7090|baptist|297 Penobscot Ave|Millinocket|ME|04462|(207) 723-6681
 n358211756|Bethel Church|45.6039|-68.5409|||Medway|ME
 n358212976|Cardville Church|45.0709|-68.5950|||Greenbush|ME
 n358226009|Christian and Missionary Alliance Church|45.3759|-68.2897|||Lee|ME
 n358230561|Benedicts Parish Church|45.8093|-68.4151|||Sherman|ME
-n358230575|Calvary Baptist Church|45.8953|-68.4248|baptist||Stacyville|ME
-n358234708|Bradford Baptist Church|45.0684|-68.9370|baptist||Bradford|ME
+n358230575|Calvary Baptist Church|45.8953|-68.4248|baptist||Stacyville|ME||(207) 365-4479|http://www.calvarybaptist.org
+n358234708|Bradford Baptist Church|45.0684|-68.9370|baptist|461 Main Rd|Bradford|ME|04410|(207) 327-1110|http://bradfordbaptistchurch.com/
 n358234746|Church of the Nazarene|45.3670|-68.5011|nazarene||Lincoln|ME
-n358234763|Congregational Church|45.3642|-68.5020|ucc||Lincoln|ME
-n358234820|First Congregational Church|45.6585|-68.7130|ucc||Millinocket|ME
-n358234873|Howland Baptist Church|45.2434|-68.6563|baptist||Howland|ME
+n358234763|Congregational Church|45.3642|-68.5020|ucc|19 School St|Lincoln|ME|04457|(207) 794-6613|http://www.lincolncongochurch.org/
+n358234820|First Congregational Church|45.6585|-68.7130|ucc|274 Katahdin Ave|Millinocket|ME|04462|(207) 723-5591|https://millinocket.areaconnect.com/churches.htm
+n358234873|Howland Baptist Church|45.2434|-68.6563|baptist|5 Penobscot Ave|Howland|ME|04448|(207) 732-3170|http://www.howlandbaptist.org/
 n358234876|Howland United Methodist Church|45.2370|-68.6606|methodist||Howland|ME
-n358234908|Lincoln Methodist Church|45.3655|-68.5030|methodist||Lincoln|ME
-n358234918|Mattawamkeag Church of God|45.5145|-68.3550|pentecostal|284 Main Street|Mattawamkeag|ME|04459|||Su 10:00
+n358234908|Lincoln Methodist Church|45.3655|-68.5030|methodist|8 Lee Rd|Lincoln|ME|04457|(207) 447-8903|http://www.lincolnumc.org/
+n358234918|Mattawamkeag Church of God|45.5145|-68.3550|pentecostal|284 Main Street|Mattawamkeag|ME|04459|(207) 736-7676||Su 10:00
 n358234972|Passadumkeag Baptist Church|45.1864|-68.6106|baptist||Passadumkeag|ME
 n358234977|Patten United Methodist Church|45.9951|-68.4217|methodist||Patten|ME
 n358234988|Pentecostal Church of God|45.3642|-68.5061|pentecostal||Lincoln|ME
 n358235012|Saint Leos Church|45.2406|-68.6511|||Howland|ME
 n358235038|Springfield Community Chapel|45.4003|-68.1345|||Springfield|ME
-n358235040|Springfield Congregational Church|45.3959|-68.1375|ucc||Springfield|ME
-n358235059|United Pentecostal Church|45.0531|-68.5856|pentecostal||Greenbush|ME
+n358235040|Springfield Congregational Church|45.3959|-68.1375|ucc|969 Lee Rd|Springfield|ME|04487|(207) 738-2155|http://www.congregationisrael.org/
+n358235059|United Pentecostal Church|45.0531|-68.5856|pentecostal|148 Cards Ridge Rd|Greenbush|ME|04418|(207) 827-7763
 n358235090|Church of God|45.2403|-68.6497|pentecostal||Howland|ME
+o110077909350916|Tri Town Baptist Church|45.6285|-68.5812|baptist|8 Cone St|East Millinocket|ME|04430|(207) 598-7674|https://www.youtube.com/channel/UCv7SeZwuOG4h0Ay_fJvoKbg
+o122938244227531|Full Gospel Tabernacle|45.3636|-68.5053|pentecostal|14 Fleming St|Lincoln|ME|04457|(207) 794-5060|https://www.youtube.com/@TheFullGospelTabernacle
+o149755411894699|Lincoln Center Church of God|45.3930|-68.4936|pentecostal|497 Main St|Lincoln|ME|04457|(207) 746-7287
+o150072277278531|Impact Youth Ministries|45.3578|-68.5428||124 River Rd|Lincoln|ME|04457|(207) 794-6181
+o15784650629798|First Congregational Church of East Millinocket|45.6275|-68.5734|ucc|11 Maple St|East Millinocket|ME|04430|(207) 746-5575|http://firstcongregationalchristian.org
+o159336998978798|First Baptist Church of East Millinocket|45.6242|-68.5666|baptist|2 Oak St|East Millinocket|ME|04430|(207) 746-5185|http://www.forkatahdin.org/
+o175018746088990|Lincoln Christian Fellowship|45.3426|-68.5644||689 W Broadway|Lincoln|ME|04457|(207) 794-4679|http://lincolnchristianfellowship.org/
+o195783411812399|Milo Apostolic Lighthouse Church|45.2407|-68.9844|pentecostal|9 Kennedy Ln|Milo|ME|04463|(844) 680-0052|http://www.miloapostoliclighthousechurch.com/
+o199396321687710|Chester Baptist Church|45.4298|-68.4717|baptist|2 S Chester Rd|Chester|ME|04457|(207) 447-5516|http://lincolnbaptist.com
+o206169352755446|Mattawamkeag Bible Baptist Church|45.5145|-68.3550|baptist|206 Main St|Mattawamkeag|ME|04459|(207) 736-4791
+o206487731032237|Lincoln Center Baptist Church|45.3947|-68.4930|baptist|523 Main St|Lincoln|ME|04457
+o214956884001686|Calvary Temple Assembly of God|45.6300|-68.5643|pentecostal|2 Orchard St|East Millinocket|ME|04430|(207) 746-5274|http://www.calvarytempleeastmill.com/
+o222219144219092|Glad Tidings Church of God|45.6143|-68.5497|pentecostal|2181 ME-11|Medway|ME|04460|(207) 794-5690
+o230103927740975|Park Street United Methodist Church|45.2543|-68.9863|methodist|15 Park St|Milo|ME|04463|(207) 943-2609
+o234292534775081|Zion Pentecostal Church|45.5503|-68.3777|pentecostal|249 Medway Rd|Mattawamkeag|ME|04459|(207) 736-7655|http://zionpentecostalmaine.org
+o248219450483780|Olamon Faith Bible Church|45.1203|-68.6098|nondenom|126 Military Rd|Greenbush|ME|04418|(207) 826-2224|https://faithbible.church
+o248542725686717|Millinocket Church of the Nazarene|45.6584|-68.6998|nazarene|134 Forest Ave|Millinocket|ME|04462|(207) 723-4533|http://www.millinocketnazarene.com/
+o258942847614229|Lee Baptist Church|45.3607|-68.2757|baptist|2870 Lee Rd|Lee|ME|04455|(207) 738-2747|https://www.leebaptistchurch.com/
+o272348035797608|Washburn Memorial Church|45.8729|-68.3851||3 Church St|Sherman|ME|04776|(207) 365-4664|https://www.maineucc.org
+o276911567650582|The Mission|45.3636|-68.5021||9 School St|Lincoln|ME|04457|(207) 723-1522|http://themissionfellowship.com/
+o31226747775844|St. Thomas' Episcopal Church|45.4838|-68.3778|episcopal|14 Main St|Winn|ME|04495|(207) 736-2010
+o37526029305068|Lincoln Seventh-day Adventist Church|45.3597|-68.5449|adventist|158 River Rd|Lincoln|ME|04457|(207) 794-3361|http://www.lincolnsda.org/
+o43978971969578|Bible Baptist Church|45.3660|-68.5044|baptist|53 Fleming St|Lincoln|ME|04457|(207) 794-6650|http://www.biblebaptistchurchoflincoln.blogspot.com
+o55346831117915|Faith Baptist Church|45.6588|-68.6843|baptist|244 Massachusetts Ave|Millinocket|ME|04462|(207) 723-5580|http://www.fbcmillinocket.org/
+o55930726617487|Monarda Calvary Baptist Church|45.7827|-68.3204|baptist|1301 Silver Ridge Rd|Silver Ridge|ME|04776|(207) 267-0677
+o78543734173905|Katahdin Family Worship|45.6538|-68.7082||100 Aroostook Ave|Millinocket|ME|04462|(207) 723-6223|https://www.youtube.com/@KatahdinFamilyWorship
+o85539694266584|Enfield Baptist Church|45.2500|-68.5791|baptist||Enfield|ME
+o87280132520413|Healing Stream Ministry|45.4828|-68.3734||32 Route 168|Winn|ME|04495|(207) 447-5516
+o891228512062|Congregational Church of Medway|45.6055|-68.5275|ucc||Medway|ME
+o94699319541440|Living Hope Church of the Nazarene|45.6292|-68.5649|nazarene|3 Palm St|East Millinocket|ME|04430|(207) 746-3760|http://nazarene.org
 w1020902389|Saint Paul Catholic Church|45.9965|-68.4508|catholic|34 Katahdin Street|Patten|ME|04765|(207) 532-2871
-w353322766|Saint Martin of Tours Catholic Church|45.6597|-68.7113|catholic|19 Colby Street|Millinocket|ME|04462|(207) 746-3333
-w353331050|Saint Andrew's Episcopal Church|45.6566|-68.7105|episcopal|40 Highland Avenue|Millinocket|ME|04462
-w355133803|Saint Peter Catholic Church|45.6332|-68.5752|catholic|58 Cedar Street|East Millinocket|ME|04430|(207) 746-3333
-w388355486|Saint Benedict Catholic Church|45.8033|-68.4120|catholic|1073 Benedicta Road|Benedicta|ME|04733|(207) 365-4294
+w353322766|Saint Martin of Tours Catholic Church|45.6597|-68.7113|catholic|19 Colby Street|Millinocket|ME|04462|(207) 746-3333|http://www.parishesonline.com/scripts/hostedsites/Org.asp
+w353331050|Saint Andrew's Episcopal Church|45.6566|-68.7105|episcopal|40 Highland Avenue|Millinocket|ME|04462|(207) 723-5893|http://standrewsmillinocket.org/
+w355133803|Saint Peter Catholic Church|45.6332|-68.5752|catholic|58 Cedar Street|East Millinocket|ME|04430|(207) 746-3333|https://portlanddiocese.org/content/christ-divine-mercy
+w388355486|Saint Benedict Catholic Church|45.8033|-68.4120|catholic|1073 Benedicta Road|Benedicta|ME|04733|(207) 365-4294|http://www.katahdincatholics.org
 w389095804|Mattawamkeag United Methodist Church|45.5171|-68.3527|methodist|14 Depot Street|Mattawamkeag|ME|04459
-w441963928|Stetson Memorial United Methodist Church|45.9949|-68.4470|methodist|7 Houlton Street|Patten|ME|04765
-w466735845|Alton United Methodist Church|45.0368|-68.7303|methodist|3494 Bennoch Road|Old Town|ME|04468
+w441963928|Stetson Memorial United Methodist Church|45.9949|-68.4470|methodist|7 Houlton Street|Patten|ME|04765|(207) 528-2277|http://www.neumc.org/churches/detail/417
+w466735845|Alton United Methodist Church|45.0368|-68.7303|methodist|3494 Bennoch Road|Old Town|ME|04468|(207) 394-2794
 w468495502|Saint Leo the Great Catholic Church|45.2405|-68.6622|catholic|16 River Road|Howland|ME|04448|(207) 732-3495
 w627275556|Surety of Sinners Orthodox Mission|45.6027|-68.0566|orthodox|53 Andrews Road|Drew|ME
-w633716784|United Baptist Church|45.2541|-68.9857|baptist|8 Pleasant Street|Milo|ME|04463
-w873317101|Maranatha Baptist Church|45.3605|-68.5464|baptist|176 River Road|Lincoln|ME|04457
+w633716784|United Baptist Church|45.2541|-68.9857|baptist|8 Pleasant Street|Milo|ME|04463|(207) 943-5500|https://ubcmilo.us/
+w873317101|Maranatha Baptist Church|45.3605|-68.5464|baptist|176 River Road|Lincoln|ME|04457|(207) 794-3338|http://www.churchangel.com/church/Maranatha-Riverside-Church-114714.htm
 w873317146|Community Evangelical Temple|45.3577|-68.5428||124 River Road|Lincoln|ME|04457
 w873317692|Saint Mary of Lourdes Catholic Church|45.3690|-68.5036|catholic|142 Main Street|Lincoln|ME|04457|(207) 794-6333
 w886771113|Saints Francis Xavier and Paul the Apostle Catholic Church|45.2400|-68.9826|catholic|128 Riverside Street|Milo|ME|04463|(207) 924-7104

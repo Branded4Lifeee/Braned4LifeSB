@@ -1,115 +1,405 @@
-n10000676566|Waialae-Kahala Church|21.2785|-157.7896|||Honolulu|HI
-n10314392310|Ierusalema Pomaikai Church|21.0992|-157.0398|||Kaunakakai|HI
+n10000676566|Waialae-Kahala Church|21.2785|-157.7896||1178 21st Ave|Honolulu|HI|96816|(808) 737-6611|http://www.waialae.org
+n10314392310|Ierusalema Pomaikai Church|21.0992|-157.0398||191 Likelike Ave|Kaunakakai|HI|96748|(808) 553-5376
 n10314392311|Molokai Church of God Parsonage|21.0977|-157.0371|pentecostal||Kaunakakai|HI
 n13108181564|Pearlside Church|21.3915|-157.9524||98-771 Oihana Place|Aiea|HI|96701|(808) 484-0061|https://pearlside.org/|Fr 07:00; Sa 07:30,09:15,11:15,18:00
 n13411703129|Formation Church|21.3030|-157.8541||705 S King Street|Honolulu|HI|96813||https://www.formationhawaii.org/|Su 09:00
 n13429683147|Streams of LIfe|21.3084|-157.8106||2752 Woodlawn Drive|Honolulu|HI|96822|(808) 428-0121|https://streamsoflife.org/|Su 09:30
 n13639435701|Ohana Baptist Church|21.3455|-157.8966|baptist|2879 Paa Street|Aiea|HI|96819|(808) 837-7653|https://www.ohana.church/|Su 08:30-12:00; Su 17:45-19:30; We 18:45-20:15
 n13973902601|Ko'olau Baptist Church|21.4041|-157.8066|baptist|45-633 Keneke Street|Kaneohe|HI|96744|(808) 233-2900|http://koolaubc.org
-n14132395281|St John By The Sea|21.4583|-157.8330|||Kaneohe|HI
+n14132395281|St John By The Sea|21.4583|-157.8330|episcopal|47-74 Lihikai Dr|Kaneohe|HI|96744|(917) 854-0147|http://www.hookanohall.com/
 n14132495090|Calvary Kaneohe|21.4586|-157.8384|||Kaneohe|HI
 n14288036241|Wellspring Covenant Church|21.3731|-157.9139||99-860 Iwaena Street|Aiea|HI|96701|(808) 484-8880|https://wellspringhawaii.org/
-n2069263901|Anchor Church|21.4008|-157.8127|||Kaneohe|HI
+n2069263901|Anchor Church|21.4008|-157.8127||45-815 Pookela St|Kaneohe|HI|96744|(808) 235-5814|https://linktr.ee/anchorchurchfam
 n4168478043|Saint Pius X Roman Catholic Church|21.3113|-157.8093|catholic|2821 Lowrey Avenue|Honolulu|HI|96822|(808) 312-3168|https://stpiusxmanoa.com/
-n4571419530|Moanalua Gardens Missionary Church|21.3495|-157.8897|||Aiea|HI
+n4571419530|Moanalua Gardens Missionary Church|21.3495|-157.8897||1401 Mahiole St|Aiea|HI|96819|(808) 839-4002|http://mgmchawaii.com/
 n4641274831|Central Union Church Windward|21.4222|-157.7491|ucc|38 Kaneohe Bay Drive|Kailua|HI|96734|(808) 254-3802|https://centralunionchurch.org/windward/|Su 10:00
-n4742640323|Metro Christian Church|21.3219|-157.8779||419 Waiakamilo Road|Honolulu|HI|96817
-n7708001547|Kai Point Baptist Church|21.2779|-157.7056|baptist|7192 Kalaniana'ole Highway|Honolulu|HI|96825||https://www.kaipoint.church/
-n8652550519|Saint Ann's Church|21.4219|-157.8053|catholic||Kaneohe|HI
+n4742640323|Metro Christian Church|21.3219|-157.8779||419 Waiakamilo Road|Honolulu|HI|96817|(808) 312-1648|http://www.metrochristianchurch.com/
+n7708001547|Kai Point Baptist Church|21.2779|-157.7056|baptist|7192 Kalaniana'ole Highway|Honolulu|HI|96825|(808) 457-5222|https://www.kaipoint.church/
+n8652550519|Saint Ann's Church|21.4219|-157.8053|catholic|46-129 Haiku Rd|Kaneohe|HI|96744|(808) 247-3092|http://www.saintannhawaii.org/
 n8743906895|OLANUI!|21.3216|-157.8622|other|620 Waipa Lane|Honolulu|HI|96817|(808) 782-5329|https://olanui.com/|Su 10:45
-n9288999799|Good Shepherd Church|21.3253|-157.8584|||Honolulu|HI
-n9854411676|Kailua Community Church|21.3983|-157.7466|nondenom||Kailua|HI
+n9288999799|Good Shepherd Church|21.3253|-157.8584|lutheran|638 N Kuakini St|Honolulu|HI|96817|(808) 523-2927|https://www.jesus4hawaii.com
+n9854411676|Kailua Community Church|21.3983|-157.7466|nondenom|459 Keaniani St Apt B|Kailua|HI|96734|(808) 261-1991|http://www.kailuacommunitychurch.com
+o103348737302010|Makiki Plaza|21.3064|-157.8411||1561 Pensacola St|Honolulu|HI|96822|(808) 521-6858|http://www.makikichristian.org
+o10381452937561|Hauula Makai Chapel|21.6057|-157.9035|||Hauula|HI
+o10390435526547|United In Jesus Christ Ministries|21.3277|-157.8820||514 Mokauea St|Honolulu|HI|96819
+o104185897989248|IFCC Revive Ministry|21.3445|-157.9165||3375 Salt Lake Blvd|Honolulu|HI|96818
+o104500066594640|Windward Samoan CCCS|21.3456|-157.7354||41-665 Kumuhau St|Waimanalo|HI|96795|(808) 259-9522|https://www.ucc.org/church/windward-samoan-ccc
+o104896809090273|Ocean Crystal Chapel|21.2823|-157.8368||2005 Kalia Rd|Honolulu|HI|96815|(808) 922-4130|http://www.hiltonhawaiianvillage.com/weddings/ceremony_and_recep
+o104986502498737|The Vine|21.3025|-157.8605||547 Halekauwila St|Honolulu|HI|96813|(808) 532-1111|http://www.thevinehawaii.org/
+o105099066657205|St Christopher's Episcopal Church|21.3992|-157.7408|episcopal|93 N Kainalu Dr|Kailua|HI|96734|(808) 262-8176|http://www.stchristopherkailua.org/
+o106051412528189|Catholic Diocese|21.3457|-157.8607|catholic|1614 Monte St|Honolulu|HI|96819|(808) 845-0828|http://www.catholichawaii.org
+o106448401126488|Kailua Assembly of God|21.4108|-157.7563|pentecostal|669 Iliaina St|Kailua|HI|96734|(808) 254-3736|http://www.kagchurch.org/
+o107724585673523|The Mighty Warriors Ministry|21.2819|-157.8270||2222 Aloha Dr Apt 403|Honolulu|HI|96815|(602) 377-7212|https://www.themightywarriorsministry.com/
+o107832047270241|Religious Society of Friends|21.3071|-157.8180|quaker|2426 Oahu Ave|Honolulu|HI|96822|(808) 988-2714|http://www.hawaiiquaker.org
+o110574623374940|Independent Baptist Church|21.3220|-157.8597|baptist|1616 Liliha St|Honolulu|HI|96817|(808) 282-2831|http://ibchonolulu.org/
+o111014491104535|Kapahulu Bible Church|21.2705|-157.8107|nondenom|3224 Kaunaoa St|Honolulu|HI|96815|(808) 734-3727|http://www.kapahulubible.org/
+o113079224643415|Honolulu Worship Center, Clgi|21.3267|-157.8801||524 Kalihi St|Honolulu|HI|96819|(808) 744-5510|https://www.clgihwc.org
+o113291404526425|First Christian Church of Honolulu|21.3046|-157.8396|disciples|1516 Kewalo St|Honolulu|HI|96822|(808) 521-3500|https://kaleidoscopehonolulu.com/
+o113695299644886|Hawaii Primarrie Church|21.2827|-157.8093||3259 Lincoln Ave|Honolulu|HI|96816|(808) 922-8881|http://www.bridaldreamhawaii.com/primarrie.html
+o114680334063351|Kailua Baptist Church|21.3876|-157.7510|baptist|1080 Kailua Rd|Kailua|HI|96734|(808) 262-6938|https://www.kailuabaptist.org
+o115298099261350|elevate church HI|21.2940|-157.8452||1347 Kapiolani Blvd Ste 408|Honolulu|HI|96814|(808) 953-0032|http://www.elevateHI.org/
+o116112632904951|Immanuel Korean Baptist Church|21.2969|-157.8352|baptist|1640 S King St|Honolulu|HI|96826|(808) 941-1116|http://www.hawaiikaichurch.org|||ko
+o116542463793607|Iglesia Ni Cristo - Locale of Waikiki|21.2746|-157.8122||3410 Campbell Ave|Honolulu|HI|96815|||||es
+o116965245932944|Korean Christian Church|21.3244|-157.8568||1832 Liliha St|Honolulu|HI|96817|(808) 536-3538|http://hikcc.org/|||ko
+o117094845775822|Su Gran Alabanza|21.3202|-157.8665||701 N King St|Honolulu|HI|96817|(808) 843-8082|https://sugranalabanza.org
+o117170493967947|Voyager Church Hawaii|21.3185|-157.8438||2301 Pauoa Rd|Honolulu|HI|96813|(808) 988-3235|http://www.voyagerchurchhawaii.org/
+o118277003479775|Bread of life church|21.3648|-157.8445|||Honolulu|HI|96819|(808) 888-0974|https://www.ucc.org/church/bread-of-life-ucc
+o118468970758094|C4 Christ Centered Community Church|21.2776|-157.7857|nondenom|4211 Waialae Ave|Honolulu|HI|96816|(808) 735-4370|http://c4.church/
+o118902266608040|The Refuge Church Koolauloa|21.6149|-157.9171||54-230 Kamehameha Hwy|Hauula|HI|96717|(808) 781-2514|http://therefugechurchkoolauloa.com/
+o12023844970576|New Hope Kailua|21.4023|-157.7414|adventist|160 Mookua St|Kailua|HI|96734|(808) 235-0044|https://www.newhopekailua.org/
+o121034301091850|Ke Alaula Oka Malamalama|21.3021|-157.8544||910 Cooke St|Honolulu|HI|96813|(808) 597-8110|http://www.hoomana.org
+o122735006708486|Saint Mark Coptic Orthodox Church|21.3341|-157.8569|orthodox|1052 Ilima Dr|Honolulu|HI|96817|(808) 595-4499|https://www.stmarkhi.org/
+o124122709673266|Agape Christian Fellowship|21.3906|-157.9781||96-173 Waiawa Rd|Pearl City|HI|96782|(808) 284-8070|http://www.AgapeHI.org/
+o125072117436814|Hawaiian Pentecostal Full|21.3349|-157.8765|pentecostal|1159 Gulick Ave|Honolulu|HI|96819|(808) 841-8451
+o12550469289357|Immanuel Christian Church|21.3941|-157.7363||145 S Kainalu Dr|Kailua|HI|96734|(808) 230-1359|http://icchawaii.org/
+o126544198600790|All Saints Anglican Church|21.2975|-157.8324|episcopal|1775 S Beretania St.|Honolulu|HI|96826|(808) 277-4429|https://allsaintshonolulu.com/
+o127177439041317|Mililani Memorial Park - Mauka Chapel|21.4416|-157.9867||Mililani Cemetery Rd|Ewa|HI|96797
+o129829052227526|Keolumana United Methodist Church|21.3710|-157.7348|methodist|1425 Keolu Dr|Kailua|HI|96734|(808) 262-7979|http://www.keolumanaumc.com/
+o129872704378004|Huikala Baptist Church|21.2936|-157.8480|baptist|1216 Waimanu St|Honolulu|HI|96814|(808) 800-3524|http://huikala.church/
+o130009564160087|Fort DeRussy Army Chapel|21.2830|-157.8323|||Honolulu|HI|96815|(808) 836-4599
+o130446985274778|Light of the World Ministries Ohana|21.3432|-157.8959||970 Ahua St #2|Honolulu|HI|96819|(808) 833-3100|https://lightoftheworldminohana.org/
+o130612547080514|Church Of Christ of the Redeemed of the Lord|21.3529|-157.8630|churchofchrist|2203 Kula Kolea Dr|Honolulu|HI|96819|(808) 845-7780|http://www.church-of-christ.org
+o131813455403906|Momilani Christian Church|21.4087|-157.9599||715 Hoomoana St|Pearl City|HI|96782|(808) 349-7034|http://www.mililanichristianchurch.org/index.php
+o132722509108723|Unity Church Of Hawaii|21.2687|-157.8125||3608 Diamond Head Cir|Honolulu|HI|96815|(808) 735-4436|http://www.unityhawaii.org/
+o13274437132513|Prince Of Peace Lutheran Church-Waikiki|21.2721|-157.8211|lutheran|150 Kapahulu Ave Ste 208|Honolulu|HI|96815|(808) 922-6011|http://www.princeofpeacewaikiki.com
+o134025080793087|King's Chapel Molokai|21.0872|-157.0183||Kamehameha V Hwy & Oki Pl|Kaunakakai|HI|96748|(808) 553-5540|http://www.kcmolokai.com
+o13416570490143|New Hope Community Church HNL|21.2794|-157.7561|nondenom|801 W Hind Dr|Honolulu|HI|96821|(808) 638-4742
+o134669236675540|International Church of Oahu|21.3375|-157.8371||20 Dowsett Ave|Honolulu|HI|96817|(808) 595-6352|http://www.intchurch.com/
+o135342183103431|Rock Church Oahu|21.3153|-157.8703||735 Iwilei Rd|Honolulu|HI|96817|(808) 439-9681|http://sdrock.com/Oahu
+o13639677976628|St. Elizabeth's Episcopal Church|21.3210|-157.8663|episcopal|720 N King St|Honolulu|HI|96817|(808) 845-2112|http://www.stelizabeth720.org/
+o136398173473968|Community of Christ|21.3402|-157.8792||2319 Rose St|Honolulu|HI|96819|(816) 833-1000|http://www.cofchrist.org
+o137053313159857|Samoan Kalihi Full Gospel|21.3415|-157.8800|pentecostal|2412 Rose St|Honolulu|HI|96819
+o137850999902521|Faith Hope and Love Christian|21.3280|-157.8723||938 Waiakamilo Rd|Honolulu|HI|96817|(808) 843-2599
+o138309222285934|Lanakila Church|21.2745|-157.8062||3518 Maunalei Ave|Honolulu|HI|96816|(808) 737-0993|http://lanakilachurch.org/honolulu-branch.asp
+o138418753217782|Salt Lake Methodist Church|21.3688|-157.8999|methodist||Honolulu|HI
+o138957102808893|Pentecostal Faith Assembly|21.3278|-157.8820|pentecostal|514 Mokauea St|Honolulu|HI|96819|(808) 845-5415
+o139761013223850|Saint Stephen Diocesan Center|21.3655|-157.7783|catholic|6301 Pali Hwy|Kaneohe|HI|96744|(808) 203-6700
+o140090981041897|Epiphany Episcopal Church|21.2820|-157.8020|episcopal|1041 10th Ave|Honolulu|HI|96816|(808) 734-5706|http://Epiphanyepiscopalchurch.com/
+o140250552276306|Hope Chapel Lifespring|21.2793|-157.7740||4680 Kalanianaole Hwy|Honolulu|HI|96821|(808) 946-3700|http://www.hopechapellifespring.org
+o140314361260949|Ohana Life Church|21.3402|-157.9323||3950 Paine Cir|Honolulu|HI|96818||http://ohanavida.com/contact-us/
+o141098788578548|Blue Pearl Korean Methodist Church|21.2973|-157.8405|methodist|905 Keeaumoku St|Honolulu|HI|96814|(808) 321-2053||||ko
+o141762566055160|Ignite Hawaii|21.3741|-157.9135|baptist|99-900 Iwaena St|Aiea|HI|96701|(808) 381-6534|http://www.ignitehi.org/
+o142581235587677|Manna Church|21.3834|-157.9407||91-5431 Kapolei Pkwy #600|Kapolei|HI|96707|(808) 862-6776|http://hawaii.manna.church
+o143931969208128|St Stephen Catholic Church|21.3334|-157.8416|catholic|2747 Pali Hwy|Honolulu|HI|96817|(808) 595-3105|https://ssccpali.com/
+o144376636488963|Catholic Diocese|21.2856|-157.8052|catholic|1124 7th Ave|Honolulu|HI|96816|(808) 732-5565|http://www.saintpatrickhawaii.org
+o144544431603499|The Wave Christian Fellowship|21.3774|-157.7295||1020 Keolu Dr|Kailua|HI|96734|(808) 262-8497|http://thewavecf.org/
+o145863679468255|Prayer Center of the Pacific|21.3935|-157.9720||941 Kamehameha Hwy #202|Pearl City|HI|96782|(808) 456-7729
+o146521329503006|Full Gospel Church of Honolulu|21.2978|-157.8364|pentecostal|1541 Young St|Honolulu|HI|96826|(808) 466-5333|https://FGHON.COM/
+o14721567804850|All People Mission Church|21.3214|-157.8621||620 Waipa Ln|Honolulu|HI|96817|(808) 845-2111
+o147786486236455|Grace Episcopal Church|21.1638|-157.0520|episcopal|2210 Farrington Ave|Hoolehua|HI|96729|(808) 567-6420|http://gracechurchmolokai.com/
+o149044872035340|Community Church of Honolulu|21.3266|-157.8464|nondenom|2345 Nuuanu Ave|Honolulu|HI|96817|(808) 751-3570|http://www.cchonolulu.org/
+o151664182646286|Hauula Church of Christ|21.6203|-157.9154|churchofchrist|54-024 Ahinalu Pl|Hauula|HI|96717|(808) 293-9606|http://www.church-of-christ.org
+o153192145815162|Asia Mission Baptist Church|21.3014|-157.8440|baptist|1149 S Beretania St. STE 200|Honolulu|HI|96814|(808) 593-2332
+o153736933712453|Daijingu Temple of Hawaii|21.3352|-157.8375||61 Puiwa Rd|Honolulu|HI|96817|(808) 595-3102|https://daijingu-temple-of-hawaii.hub.biz/
+o153768834976742|Life Church Kailua|21.4049|-157.7442||355 N Kainalu Dr|Kailua|HI|96734|(808) 263-0010|http://www.lifechurchhi.org
+o154133625578958|Bible Baptist Church of Molokai|21.1881|-157.2456|baptist||Maunaloa|HI
+o15440924911899|Aldersgate United Methodist Church|21.3197|-157.8626|methodist|1352 Liliha St|Honolulu|HI|96817|(808) 536-5175|http://www.umc.org
+o155557930517390|St. Roch Catholic Church|21.6730|-157.9428|catholic|56-350 Kamehameha Hwy|Kahuku|HI|96731|(808) 293-5026|http://www.catholichawaii.org
+o156300982774035|Mystical Rose Oratory|21.2894|-157.8063||3140 Waialae Ave|Honolulu|HI|96816|(808) 735-4774|http://www.mysticalrosebulletin.com/
+o160031206789735|Maluhia Baptist Church|21.3962|-157.7411|baptist|300 Kuulei Rd|Kailua|HI|96734|(808) 445-4807|http://maluhiabc.org/
+o160827139698270|Calvary Chapel Windward|21.4235|-157.7487|nondenom|25 Kaneohe Bay Dr #250|Kailua|HI|96734|(808) 254-5546|http://calvarychapelwindward.com
+o161768692014916|Apostolic Faith Church|21.3382|-157.8830|pentecostal|1043 Middle St|Honolulu|HI|96819|(808) 847-5902|http://jesuscomingsoon.org
+o16200210927663|Evangelical Christian Church|21.2751|-157.7924||957 20th Ave|Honolulu|HI|96816|(808) 734-6341|https://www.evangelicalchristianchurchhawaii.com/
+o16502932460010|First Tongan United Methodist Church|21.3490|-157.7279|methodist|41-510 Flamingo St|Waimanalo|HI|96795|(808) 744-6482|http://firsttonganumc.yolasite.com
+o166005360510615|Word Of Life Christian Center|21.3032|-157.8588||544 Queen St|Honolulu|HI|96813|(808) 528-4044|https://wolhawaii.com/
+o166052979970936|Maunaloa Bible Baptist Church|21.1313|-157.2100|baptist|2 Maunaloa Rd|Maunaloa|HI|96770|(808) 658-1285
+o16660175072972|One Love Ministries|21.2986|-157.8606||670 Auahi St|Honolulu|HI|96813|(808) 955-9335|http://www.onelove.org
+o166715381670228|Island Family Christian Church|21.3446|-157.9163||3375 Salt Lake Blvd|Honolulu|HI|96818|(808) 422-7811|http://islandfamily.org
+o169668882950540|Kailua Church of the Nazarene|21.4025|-157.7492|nazarene|536 Oneawa St|Kailua|HI|96734|(808) 262-4400|http://kailuachurch.com/
+o170106888053374|CALLED Church|21.3455|-157.8995||2825 Ala Ilima St|Honolulu|HI|96818|(808) 630-1338|https://calledchurch.org/
+o170113101416907|Perfect Liberty Hawaii|21.3260|-157.8480||2258 Nuuanu Ave|Honolulu|HI|96817|(808) 537-3237|http://lisarosehawaii.com
+o170580857239386|Thrive Church Hawaii|21.4190|-157.8060||Sundays at Regal Cinemas Windward Mall|Kaneohe|HI|96744|(808) 261-5975|http://www.nhww.org/
+o170632427512622|Wesley United Methodist Church|21.2807|-157.7875|methodist|1350 Hunakai St|Honolulu|HI|96816|(808) 737-3444|https://wesleyumchawaii.org
+o170924700235911|Central Samoan Assembly God|21.3654|-157.8442||3544 Kalihi St|Honolulu|HI|96819|(808) 888-0960|http://www.ag.org
+o171041084908239|North Windward Baptist Church|21.6028|-157.9052|baptist|53-075 Halai St|Hauula|HI|96717|(808) 691-0486|http://www.nwbchawaii.org
+o171196612176704|Bethany Romanian Church|21.2991|-157.8604||670 Auahi St Unit A-5|Honolulu|HI|96813|(773) 491-4842|http://www.bethanyrch.com/
+o171441530367130|First Southern Baptist Church of Pearl Harbor|21.3408|-157.9138|baptist|3121 Arizona Rd|Honolulu|HI|96818|(808) 423-1320|http://www.fsbcph.com/
+o172117320089072|Church Of Christ|21.3579|-157.8568|churchofchrist|1024 Valley View Dr|Honolulu|HI|96819|(808) 753-1414
+o173632866517916|Manoa Valley Church|21.3105|-157.8106||2728 Huapala St|Honolulu|HI|96822|(808) 988-3271|http://manoavalleychurch.org
+o17498973097383|Inspire Church Honolulu|21.2702|-157.7962||631 18th Ave|Honolulu|HI|96816|(808) 677-8844|https://inspirechurch.live/honolulu
+o175379455305037|Lum Sai Ho Tong|21.3153|-157.8600||1315 River St|Honolulu|HI|96817|(808) 536-6590|https://www.lumsaihotonghawaii.com
+o177752744108042|St. Joachim RC Church|21.5886|-157.8889|catholic|53-543 Kamehameha Hwy|Hauula|HI|96717|(808) 293-5026|https://www.sjoachim.org/schedule
+o177827506912150|Kalihi Moanalua Church|21.3389|-157.8798||1313 Kamehameha IV Rd|Honolulu|HI|96819|(808) 841-0579|http://www.honolulupd.org
+o181305865391666|Fountains of the Living Water|21.3415|-157.8799||2412 Rose St|Honolulu|HI|96819|(808) 393-9284
+o181728017219306|Gedatsu Church of Hawaii|21.2850|-157.7233||6095 Summer St|Honolulu|HI|96821|(808) 396-0363|https://gedatsu-usa.org/church-locations
+o181862920853135|The Episcopal Church|21.4591|-157.8332|episcopal|47-074 Lihikai Dr|Kāne‘ohe|HI|96744|(808) 239-7198|https://www.episcopalhawaii.org/our-churches.html
+o181884147769571|Tensho Kotai Jingu Kyo|21.3227|-157.8677||888 N King St|Honolulu|HI|96817|(808) 841-7162
+o182184727580659|Nelles Chapel|21.3405|-157.9588||9th St|Hickam AFB|HI|96818|(808) 449-6562|https://www.cnic.navy.mil/.../om/religious_programs/chapels.html
+o182524660674725|Iglesia La Luz Del Mundo Oahu, Hawaii, USA|21.3852|-157.9505||203 S Kamehameha Hwy|Wahiawa|HI|96786|(702) 372-7321||||es
+o183149433388617|New Life Praise Team|21.3444|-157.9306||4867 Bougainville Dr|Honolulu|HI|96818|(808) 623-4300|http://www.newlifeupci.com/
+o183367399836639|Church of Christ at Kailua|21.4020|-157.7437|churchofchrist|400 Maluniu Ave|Kailua|HI|96734|(808) 262-5227|http://churchofchristkailua.org/
+o18348948854951|Honolulu Assembly of God|21.2791|-157.7990|pentecostal|1007 Koko Head Ave|Honolulu|HI|96816|(808) 737-5789|https://www.honoluluag.org/
+o184186000006856|Molokai Seventh-day Adventist Church|21.1111|-157.0535|adventist|1400 Mauna Loa Hwy|Kaunakakai|HI|96748|(808) 553-5235|https://molokaihi.adventistchurch.org/
+o189442968154308|Enchanted Lake Baptist Church|21.3770|-157.7525|baptist|1465 Ulupii St|Kailua|HI|96734|(808) 225-8892|http://elbc.weebly.com
+o193068840417815|Honolulu Japanese Seventh-day Adventist Church|21.3100|-157.8173|adventist|2655 Manoa Rd|Honolulu|HI|96822|(808) 988-4343|http://honolulujsda.org/
+o193145682000800|Full Gospel Temple|21.3427|-157.8763|pentecostal|2464 N School St|Honolulu|HI|96819|(808) 847-6106|https://www.chamberofcommerce.com/.../32618278-full-gospel-temple
+o193260074236273|Honolulu Korean Seventh-Day Adventist Church|21.2933|-157.8281|adventist|2142 Algaroba St|Honolulu|HI|96826|(808) 955-3339|https://www.adventistdirectory.org|||ko
+o194253163641322|Christ Church Uniting Disciples & Presbyterians|21.3823|-157.7554|presbyterian|1300 Kailua Rd|Kailua|HI|96734|(808) 262-6911|http://www.ccukailua.org/
+o194982743589845|Foursquare Zion Breed church|21.3094|-157.8612|pentecostal|3375 Salt Lake Blvd|Honolulu|HI|96818|(808) 763-9047
+o197836828355391|Kaumakapili Church|21.3217|-157.8666||766 N King St|Honolulu|HI|96817|(808) 845-0908|http://www.kaumakapilichurch.org/
+o198237540903579|Hawaii Full Gospel Church|21.2939|-157.8259|pentecostal|2334 S King St Ste 205|Honolulu|HI|96826|(808) 475-7333|https://www.hawaiifgc.org/
+o199408441350164|Lutheran Campus Ministry|21.3007|-157.8214|lutheran|1918 University Ave|Honolulu|HI|96822|(808) 941-4040|http://lutherancentral.com
+o20085292403933|Trinity Missionary Baptist Church|21.3397|-157.9333|baptist|3950 Paine Cir|Honolulu|HI|96818|(808) 422-8622|http://www.tmbchawaii.org/
+o200872769982060|Honolulu Diamond Head Seventh-day Adventist Church|21.2739|-157.7958|adventist|828 18th Ave|Honolulu|HI|96816|(808) 737-1234|http://www.adventist.org
+o202832385027366|Grace Bible Church Central|21.3621|-157.8494|nondenom|3351 Kalihi St|Honolulu|HI|96819|(808) 284-8865|http://www.higracecentral.org/
+o203636438035396|Kakaako Christian Fellowship - MCSA|21.2972|-157.8477||634 Pensacola St|Honolulu|HI|96814||http://kcfhawaii.org
+o203752259117257|Our Redeemer Lutheran Church|21.2957|-157.8214|lutheran|1404 University Ave|Honolulu|HI|96822|(808) 946-4223|http://www.ourredeemerlutheran.us/
+o203872805076239|Revival Christian Fellowship|21.4000|-157.7402||186 Makawao St|Kailua|HI|96734|(808) 262-8497|http://www.thewavercf.com
+o203880404939204|Agape Mission Baptist Church|21.2929|-157.8010|baptist|1635A Palolo Ave|Honolulu|HI|96816|(808) 735-0011|http://www.agapembc.com/
+o203892148530657|Trinity Samoan Assembly of God Church|21.3374|-157.8991|pentecostal|2831 Awaawaloa St|Honolulu|HI|96819
+o20400050609020|International Bible Baptist Church|21.3560|-157.9249|baptist|4211 Keaka Dr|Honolulu|HI|96818|(808) 428-4857|http://internationalchurch.us
+o204182910481803|Community of Christ|21.4077|-157.7815||45-119 Kaneohe Bay Dr|Kaneohe|HI|96744|(816) 833-1000|http://www.cofchrist.org
+o204903866795101|Community Church of Christ|21.3911|-157.9932|churchofchrist|94-289 Kahualena St|Waipahu|HI|96797|(808) 942-8900|https://www.facebook.com/communitychurchofchrist.org
+o207128867461170|Heavenly City Christian Church|21.3118|-157.8594||1183 Bethel St|Honolulu|HI|96817|(808) 521-2300
+o207466209693250|Collective - Young Adults Ministry|21.3282|-157.8886||2223 Hoonee Pl|Honolulu|HI|96819||https://enewhope.org/start-here/ministries/youth-young-adults/
+o209170387761315|Kealaokamamalama Church|21.3096|-157.8412||1207 Prospect St|Honolulu|HI|96822|(808) 533-3201
+o210928356562391|The Way of Salvation Church|21.3329|-157.8740||1718 Beckley St|Honolulu|HI|96819|(808) 744-4425|https://local.yahoo.com/info-26330825-way-of-salvation-church-honolulu
+o212344679727413|Church of Christ at Pearl Harbor|21.3406|-157.9368|churchofchrist|515 Main St|Honolulu|HI|96818|(808) 422-7033|http://pearlharborohana.church/
+o213043386535989|Innovative Concepts|21.2949|-157.8550||1030 Auahi St|Honolulu|HI|96814|(808) 944-4669|http://www.ichawaii.com
+o215275749761705|First Baptist Church|21.3479|-157.7312|baptist|41-568 Flamingo St|Waimanalo|HI|96795|(808) 259-7057|https://www.sbc.net/
+o216332848876042|Blessed Sacrament Church|21.3192|-157.8475|catholic|2124 Pauoa Rd|Honolulu|HI|96813|(808) 531-6980|http://blessedsacramentpauoa.org/
+o217181343165634|Kaunakakai Baptist Church|21.0885|-157.0189|baptist|135 Kamehameha 5th Hwy |Kaunakakai|HI|96748|(808) 553-5671|https://www.sbc.net/
+o217271105134177|Bluewater Mission|21.2962|-157.7547||1114 Mona St|Honolulu|HI|96821|(808) 744-2312|http://www.bluewatermission.org/
+o218652449443351|Apostolic Faith Church|21.2890|-157.8035|pentecostal|1361 Palolo Ave|Honolulu|HI|96816|(808) 847-5902|http://www.jesuscomingsoon.org
+o219326480887834|Hawaii China Mission Church|21.3314|-157.8837||2200 Kamehameha Hwy 101 (Office|Honolulu|HI|96819|(808) 664-0373
+o219506589532867|Iglesia Cristiana Hispana Sinai|21.4002|-157.9478||98-1022 Komo Mai Dr|Aiea|HI|96701|(808) 779-6005||||es
+o219576192360844|Gospel of Salvation|21.3301|-157.8691||1350 Halona St|Honolulu|HI|96817|(808) 841-4122|https://gospel-of-salvation.hub.biz
+o21993925835316|Windward Baptist Church|21.4575|-157.8390|baptist|47-528 Kamehameha Hwy # A|Honolulu|HI|96744|(808) 239-6917|https://podfollow.com/1655581579
+o220155441849431|New Life Christian Church Honolulu|21.3416|-157.8687||1888 Owawa St|Honolulu|HI|96819|(808) 674-2115
+o221624306919118|Waikiki Beach Church|21.2812|-157.8374|catholic|75J7 And F2|Honolulu|HI|96815|(808) 923-3137|https://www.waikikibeachchaplaincy.org
+o221853385129204|St. Damien of Molokai Church and Parish|21.0910|-157.0200|catholic|115 Ala Malama Ave|Kaunakakai|HI|96748|(808) 553-5220|http://damienchurchmolokai.org/index.php
+o222101352407240|Samoa-Tokelau Church|21.3221|-157.8653||1128 Banyan St|Honolulu|HI|96817|(808) 845-3152|http://hwic.adventistfaith.org/
+o223394917855623|Hawaii Christian Church|21.3505|-157.8612||2434 Nalanieha St|Honolulu|HI|96819|(808) 398-0534|https://www.ag.org
+o223675902859804|The Episcopal Diocese of Hawai'i|21.3098|-157.8574|episcopal|229 Queen Emma Square|Honolulu|HI|96813|(808) 536-7776|http://www.episcopalhawaii.org
+o224608634183053|St Matthew's Episcopal Church|21.3393|-157.7023|episcopal|41-054 Ehukai St|Waimanalo|HI|96795|(808) 259-8664|https://www.stmatthewswaimanalo.org/
+o224699281942100|New Life ICF|21.2875|-157.7986||1419 10th Ave|Honolulu|HI|96816|(808) 738-0359
+o224769306507288|PMCC 4th Watch - Salt Lake, Oahu|21.3644|-157.9280|pentecostal||Honolulu|HI||(808) 845-2240|http://pmcc4w.org/
+o226267498446300|Hau'ula Kahuku Church|21.6122|-157.9121|ucc|Hau'ula beach park Sunday|Hauula|HI|96717|(808) 379-9646|https://www.ucc.org/church/hauula-congregational-church-ucc
+o227049920984416|Ka Makua Mau Loa Church|21.3293|-157.8804||632 Mokauea St|Honolulu|HI|96819|(808) 845-2897|https://www.churchhonolulu.com
+o227779079991732|Kahaluu United Methodist Church|21.4582|-157.8449|methodist|47-253 Waihee Rd|Kaneohe|HI|96744|(808) 239-9049|http://www.kahaluuumc.com
+o228013705219947|Bishop Memorial Church|21.3391|-157.8576||1887 Makuakane St|Honolulu|HI|96817|(808) 842-8204|http://apps.ksbe.edu/bmc/
+o228756852723062|Trinity Presbyterian Church|21.3750|-157.7644|presbyterian|875 Auloa Rd|Kailua|HI|96734|(808) 262-8587|http://www.trinitychurchkailua.org/
+o229263266475835|Leeward Community Church|21.4157|-157.9619|nondenom|1860 Komo Mai Dr|Pearl City|HI|96782|(808) 456-1340|http://leewardcommunitychurch.org/
+o22931541807865|Free Church of Tonga|21.3555|-157.8581||2920 Emmeline Pl|Honolulu|HI|96819|(808) 842-3600|https://yelp.com/biz/free-church-of-tonga-honolulu
+o231002816670108|Catholic Diocese Sunday Masses 7 00 8 30 11 00Am & 6 00Pm|21.4005|-157.7391|catholic|148 Makawao St Ste A|Kailua|HI|96734|(808) 266-2222
+o232066107756117|Iglesia Ni Cristo|21.3580|-157.8570||1021 Valley View Dr|Honolulu|HI|96819|(808) 847-1766|http://iglesianicristo.ws|||es
+o232998583228567|하와이중앙장로교회|21.3245|-157.8006||3516 Pilikino St|Honolulu|HI|96822|(808) 988-9206|http://www.hawaiicpc.org/|||ko
+o233433477239151|Honolulu Fil-Am|21.3209|-157.8439||2322 Kanealii Ave|Honolulu|HI|96813|(808) 398-5446|http://honolulufilamhi.adventistchurch.org
+o23457274926410|Jesus Faith Deliverance Church|21.3231|-157.8682|pentecostal|925 N King St #2|Honolulu|HI|96817|(808) 847-4208
+o235187934527153|Saint Philomena Catholic Church|21.3463|-157.9141|catholic|3300 Ala Laulani St|Honolulu|HI|96818|(808) 839-1876|http://www.stphilomenahawaii.org
+o23535533412607|St John Lutheran Church|21.3885|-157.7497|lutheran|1004 Kailua Rd|Kailua|HI|96734|(808) 261-5787|http://www.stjohnkailua.org/
+o236475285844243|Honolulu Church of Christ|21.3067|-157.8346|churchofchrist|1732 Ke’eaumoku St|Honolulu|HI|96822|(808) 536-7952|http://www.cofchrist.org
+o237589805303212|Tenrikyo Pearl Church|21.2910|-157.7971||1634 10th Ave|Honolulu|HI|96816|(808) 734-1449|http://tenrikyopearl.org/
+o239075968340567|First Assembly of God Metro|21.3122|-157.8604|pentecostal|1190 Nuuanu Ave|Honolulu|HI|96817|(808) 836-2300|https://www.firstaog.com/campus/metro/
+o239656835652482|New Hope Hawaii Kai|21.2840|-157.6959||511 Lunalilo Home Rd|Honolulu|HI|96825|(808) 396-7092|http://www.newhopehk.org/
+o240091837979554|Wahiawa Door of Faith|21.5073|-157.9977||2111 California Ave|Wahiawa|HI|96786|(808) 621-0061
+o241335626100361|Oahu Spanish Seventh-day Adventist church|21.3057|-157.8439|adventist|1438 Pensacola St|Honolulu|HI|96822|(808) 595-7591|http://honolulumakiki.househunt.com
+o241553737416745|Pearl Harbor Memorial Chapel|21.3495|-157.9444||1600 Frederick St|Pearl Harbor|HI|96818|(808) 473-3971|https://www.cnic.navy.mil/regions/cnrh/om/religious_programs/chapels.html
+o244103492287994|Holy Theotokos of Iveron Russian Orthodox Church|21.2990|-157.8558|orthodox|845 Queen St Ste 101|Honolulu|HI|96813|(808) 256-9482|http://www.orthodoxhawaii.org
+o245294940258249|Ka Mauna o 'Oliveta Church|21.4903|-157.8536||48-148 Waikane Valley Rd|Kaneohe|HI|96744|(808) 294-3002|http://kamaunaoolivetachurch.org/
+o246657058909302|Konko Mission of Honolulu|21.3233|-157.8580||1728 Liliha St|Honolulu|HI|96817|(808) 533-7173|https://konko-honolulu-church.konkoko1.chatgpt.site/
+o248467556665114|Hi Vibe Tribe Community Sanctuary|21.3011|-157.7901||2197 10th Ave|Honolulu|HI|96816
+o248973204682443|Joyful Community Church|21.3282|-157.6948|nondenom|41-133 Huli St|Waimanalo|HI|96795|(808) 259-9156
+o249184002384300|Foursquare Zion Breed church|21.3445|-157.9165|pentecostal|3375 Salt Lake Blvd|Honolulu|HI|96818|(808) 763-9047
+o249847671274656|Marianist Center of Hawaii|21.2901|-157.8080|catholic|3140 Waialae Ave|Honolulu|HI|96816|(808) 738-5887|http://www.marianistbilac.wordpress.com/
+o250189635787071|Hawaii Chinese Baptist Church|21.3177|-157.8648|baptist|477 N King St|Honolulu|HI|96817|(808) 531-6222|http://www.gohcbc.org|||zh
+o251512154319520|Oahu Baptist Network|21.3409|-157.9103|baptist|3121 Arizona Rd|Honolulu|HI|96818|(808) 422-1199|http://www.oahubaptist.net
+o251882817284690|Catholic Roman Diocese of Honolulu: Chancery Office|21.3089|-157.8261|catholic|1184 Bishop St|Honolulu|HI|96813|(808) 585-3300
+o252177730910281|Calvary Assembly of God Church|21.3271|-157.8640|pentecostal|961 'Io Ln|Honolulu|HI|96817|(808) 841-4059|https://www.youtube.com/@CalvaryAssemblyHawaii
+o252274774199560|Hamama Community Church|21.4590|-157.8439|nondenom|47-171 Waihee Rd|Kaneohe|HI|96744|(808) 343-4214|http://www.hamamachurch.org/
+o254662026119260|Hawaii Conference of Seventh-day Adventists|21.3334|-157.8426|adventist|2728 HI-61|Honolulu|HI|96817|(808) 595-7591|http://www.HawaiiSDA.com/
+o257832761837667|New Hope Manoa|21.3029|-157.8172||2445 Kaala St|Honolulu|HI|96822|(808) 842-4242|http://newhopemanoa.tv/
+o258804104449099|True Jesus Church|21.2954|-157.8276||1111 Kemole Ln A|Honolulu|HI|96826|(808) 957-0257
+o260451577265771|Hope Chapel Waikiki|21.2753|-157.8201||310 Paoakalani Ave #203|Honolulu|HI|96815|(808) 926-5544|http://www.hopechapelwaikiki.org/
+o262243314467623|Ka Hale Hoano Hou O Ke Akua Church|21.3409|-157.8687||1760 Nalani St|Honolulu|HI|96819|(808) 845-2812|http://www.kahalehoano.com/
+o263027293551096|Molokai Baptist Church|21.1636|-157.0703|baptist|495 Puupeelua Ave|Hoolehua|HI|96729|(808) 567-6464|http://www.molokaibaptist.com/
+o26343560080342|Roman Catholic Graveyard|21.3299|-157.8774|catholic|1742 Ashford St|Honolulu|HI|96819
+o264658608679675|Calvary Chapel Downtown|21.3124|-157.8577|nondenom|1300 Pali Hwy Suite 208|Honolulu|HI|96813|(808) 520-1399|http://www.calvarychapel.com
+o264740402699032|Full Gospel Church of Oahu|21.2915|-157.8387|pentecostal|1680 Kapiolani Blvd f9|Honolulu|HI|96814|(808) 725-1355|http://hfgc.org
+o268052189528144|Izumo Taishakyo Mission of Hawaii|21.3157|-157.8610||215 N Kukui St|Honolulu|HI|96817|(808) 538-7778|https://www.izumotaishahawaii.com/ja
+o268753946918194|God's Grace Christian Church Hawaii|21.3246|-157.8742||1316 Kaumualii St|Honolulu|HI|96817|(808) 237-0055|http://www.godsgracehawaii.com/
+o269355815042016|Honolulu Cosmopolitan UCC|21.3262|-157.8666|ucc|1106 Halona St|Honolulu|HI|96817|(808) 845-1518|http://www.hcucc.org/honolulu-cosmopolitan-ucc
+o269803816034901|Saint Anthony Kalihi Parish|21.3304|-157.8823|catholic|640 Puuhale Rd|Honolulu|HI|96819|(808) 842-3172|https://saintanthonykalihi.com/
+o270415552716384|VIVE Church Honolulu|21.2982|-157.8526||949 Kapiolani Blvd|Honolulu|HI|96814|(408) 988-8797|http://www.vivechurch.org
+o270712008098066|Waialae Baptist Church|21.2762|-157.7904|baptist|1047 21st Ave|Honolulu|HI|96816|(808) 732-5561|https://waialaebaptist.org/
+o270788849351883|First Assembly of God East Honolulu|21.2748|-157.7049|pentecostal|189 Lunalilo Home Rd|Honolulu|HI|96825|(808) 836-4441|https://www.firstaog.com/campus/east/
+o271655157080186|Honolulu Church of God|21.2913|-157.8255|pentecostal|822 Coolidge St|Honolulu|HI|96826|(808) 949-4995|http://www.churchhonolulu.com/
+o272430514623952|Aloha Ke Akua Chapel|21.4593|-157.8383||47-507 Kamehameha Hwy|Kaneohe|HI|96744|(808) 239-9797|http://www.worldaloha.com
+o272594397694763|Hope Chapel Pearl West|21.4162|-157.9985||94-1091 Oli Loop|Waipahu|HI|96797|(808) 255-3081|http://www.pearlwesthawaii.org/events/96
+o273314889660087|Holy Theotokos of Iveron Orthodox Church|21.4017|-157.7421|orthodox|201 N Kainalu Dr|Kailua|HI|96734|(808) 589-2484|http://www.orthodoxhawaii.org
+o277904246286826|SNI Hawaii Jisso Center|21.4364|-157.8299||47-451 Hui Aeko Pl|Honolulu|HI|96744|(808) 239-8833
+o279482202922077|Submarine Memorial Chapel|21.3550|-157.9418||708 Oakley Rd||HI|96860
+o27993242548490|Aina Haina Church of God|21.2961|-157.7549|pentecostal|1114 Mona St|Honolulu|HI|96821|(808) 373-1640|http://www.ainahainabaptist.org
+o28123868715890|Saint Patricks Church|21.3009|-157.7946|catholic|2117 Palolo Ave|Honolulu|HI|96816|(808) 735-0117|https://www.saintpatrickhawaii.org/pages/StPatrickSchool808/Church
+o28199470165180|Good Samaritan Episcopal Church|21.2929|-157.7956|episcopal|1801 10th Ave|Honolulu|HI|96816|(808) 735-5944|http://www.goodsamaritanhawaii.org
+o2820783428998|Holy Family Catholic Church|21.3380|-157.9304|catholic|830 Main St|Honolulu|HI|96818|(808) 422-1135|http://holyfamilyhonolulu.org/
+o28430532249270|Waiola Worship Center|21.3914|-157.7964||45-416 Kamehameha Hwy|Kaneohe|HI|96744|(808) 263-3230
+o32185136123770|Reality Honolulu|21.3117|-157.8566||1302 Queen Emma St|Honolulu|HI|96813|(808) 772-3471|http://www.realityhonolulu.com/
+o32955110260951|Moanalua Community Church|21.3437|-157.9297|nondenom|4867 Bougainville Dr|Honolulu|HI|96818|(808) 422-9663
+o34975676815286|St. John's Catholic Church- Mililani|21.4784|-157.9887|catholic||Mililani Town|HI
+o36017605437040|Bayview Chapel Assembly of God|21.4204|-157.7911|pentecostal|45-134 Lilipuna Pl B|Kaneohe|HI|96744|(808) 247-4030|http://bayviewchapelag.org/
+o3610159925776|Community Lutheran Church|21.3546|-157.9304|lutheran|4429 Malaai St #101|Honolulu|HI|96818|(808) 422-4180|https://www.communityhawaii.com/
+o37441685597486|Methodist Church of Samoa|21.3475|-157.9141|methodist|3273 Ala Laulani St|Honolulu|HI|96818|(808) 834-0411
+o37679680448962|Mauga Olive Samoan AG Church|21.3431|-157.8958||970 Ahua St|Honolulu|HI|96819
+o38370052977955|St Mark Lutheran Church|21.4076|-157.7991|lutheran|45-725 Kamehameha Hwy|Kaneohe|HI|96744|(808) 247-4565|http://www.StMarkHawaii.org/
+o3854895245148|River Church of the Islands|21.2903|-157.8394||410 Atkinson Dr|Honolulu|HI|96814|(808) 260-9547|http://www.riverchurchoftheislands.org/
+o39051464751505|Tenrikyo Hawaii Dendocho|21.3363|-157.8400||2920 Pali Hwy|Honolulu|HI|96817|(808) 595-6523|http://www.tenrikyohawaii.org/
+o39857138163995|Samoan Congregational Christian Church of Honolulu|21.3233|-157.8609|ucc|616 N School St|Honolulu|HI|96817|(808) 537-1311|http://www.ucc.org
+o40174732683893|Cedar Assembly of God|21.3215|-157.8623|pentecostal|620 Waipa Ln|Honolulu|HI|96817|(808) 379-0257|http://Cedaraog.com/
+o41056719872695|Mountain View Community Church|21.4083|-157.8036|nondenom|45-828 Anoi Rd|Kaneohe|HI|96744|(808) 236-4144|http://www.mvcchawaii.org/
+o45542499871803|The Ark Christian Church|21.4170|-157.8042||46-144 Kahuhipa St|Kaneohe|HI|96744|(808) 235-7877|http://TheArkCC.com/
+o4572416809190|Nuuanu Congregational Church|21.3317|-157.8423|ucc|2651 HI-61|Honolulu|HI|96817|(808) 595-3935|http://nuuanu.org/
+o45792937394372|Risen Christ Faith Assembly Church|21.3211|-157.8718|pentecostal|1007 Dillingham Blvd|Honolulu|HI|96817||https://www.oocities.org/risenchristfaithassembly/activity.html
+o48946730471402|Tenrikyo North Honolulu Church|21.2908|-157.8039||3205 Ahinahina Pl|Honolulu|HI|96816|(808) 282-9326
+o50410144189307|Destiny Christian Church|21.3959|-157.9750||1000 Kamehameha Hwy|Pearl City|HI|96782|(808) 783-3919|https://linktr.ee/dcchawaii
+o50629840082944|Honolulu Slavic Church|21.3421|-157.9362||511 Main St|Honolulu|HI|96818|(808) 294-5156|http://www.honoluluslavicchurch.com/
+o5094096857770|Kailua United Methodist Church|21.3866|-157.7514|methodist|1110 Kailua Rd|Kailua|HI|96734|(808) 261-6238|http://www.kailuaumc.org/
+o53058503201957|Hanalani Chapel|21.3320|-157.8945||2685 N Nimitz Hwy|Honolulu|HI|96819
+o54278513964487|Faith Bible Baptist Church|21.3544|-157.9303|baptist|4429 Malaai St|Honolulu|HI|96818|(808) 396-1990|http://fcfhawaii.org
+o55087338839058|Encounter Church|21.3099|-157.8371||422 Waialae Ave #1030|Honolulu|HI|96822||http://www.encounterhawaii.org/
+o55808104051482|Legacy Christian Church|21.3774|-157.7295||1020 Keolu Dr|Kailua|HI|96734|(808) 773-7799|http://legacychristian808.wixsite.com/mysite
+o57287714265343|Pearlside Church|21.3076|-157.8596||1040 Richards St #105|Honolulu|HI|96813|(808) 484-0061|http://therockhawaii.com
+o57322888843704|Unity Windward|21.4182|-157.8028||46-005 Kawa St Ste 303|Kaneohe|HI|96744|(515) 782-9612|https://unitywindward.org
+o58612420377259|Auwaiolimu Congregational Church|21.3165|-157.8432|ucc|403 Auwaiolimu St|Honolulu|HI|96813
+o59665375540643|Kalihi Baptist Church|21.3418|-157.8687|baptist|1888 Owawa St|Honolulu|HI|96819|(808) 845-4584|http://www.kalihibaptistchurch.org/
+o60004264027593|Honolulu Bible Fellowship|21.3408|-157.9137|nondenom|3121 Arizona Rd|Honolulu|HI|96818|(808) 302-6026|http://www.honolulubiblefellowship.org/
+o60447584820811|Upper Room Assembly of God|21.3999|-157.9765|pentecostal|1158 Hoola Pl|Pearl City|HI|96782|(808) 228-0531
+o61760532213358|Windward Missionary Church|21.4052|-157.7875|baptist|45-227 Iole St|Kaneohe|HI|96744|(808) 620-7587|http://www.wmchawaii.com/
+o6281488946841|The Ranch Calvary Chapel|21.3365|-157.7184|nondenom|41-539 Makakalo St|Waimanalo|HI|96795|(808) 476-8237|https://www.theranchchurch.com/
+o64117228667609|Parker United Methodist Church|21.4137|-157.7962|methodist|45-211 Waikalua Rd|Kaneohe|HI|96744|(808) 247-3250|http://Parkerhawaii.org/
+o65001579473124|Marshallese New Life Church|21.3230|-157.8681||925 N King St|Honolulu|HI|96817|(808) 318-0922
+o66031064020676|Chinese Lutheran Church of Honolulu|21.3225|-157.8592|lutheran|1640 Liliha St 2nd floor|Honolulu|HI|96817|(808) 550-8261|http://www.clch.org/|||zh
+o66637611349447|New Hope Oahu|21.3271|-157.8886||290 Sand Island Access Rd|Honolulu|HI|96819|(808) 842-4242|https://newhopeoahu.infellowship.com/GroupSearch/show
+o66815139199796|Reunion Hawaii Church|21.3912|-157.7966||45-416 Kamehameha Hwy|Kaneohe|HI|96744|(808) 235-1044|http://www.reunionhawaii.com/
+o67007092392640|Kailua Pentecostal Church|21.3914|-157.7311|pentecostal|298 Kakahiaka St|Kailua|HI|96734|(808) 261-9685|https://kailua-pentecostal-church.hub.biz/
+o67405401046461|Solid Rock Fellowship Assembly|21.3377|-157.8765||1485 Linapuni St # A|Honolulu|HI|96819|(808) 843-2530|http://www.ag.org
+o67425256105054|Holy Trinity Church|21.2833|-157.7292|catholic|5919 Kalanianaole Hwy|Honolulu|HI|96821|(808) 396-0551|https://holytrinitychurchhi.org/
+o67524643332818|One In Christ Asian Church|21.2819|-157.8028||1042 10th Ave|Honolulu|HI|96816|(808) 232-5046
+o67911240069320|Our Lady of Mount Carmel Church|21.4949|-157.8517|catholic|48-422 Kamehameha Hwy|Kaneohe|HI|96744|(808) 239-9269|http://www.olmc1.org
+o70276416535006|Waimanalo Seventh-day Adventist Church|21.3459|-157.7230|adventist|41-592 Poalima St|Waimanalo|HI|96795|(808) 259-5021|https://www.adventistdirectory.org
+o71697915488067|Hawaii First Samoan Assembly|21.3238|-157.8647|pentecostal|1420 Palama St|Honolulu|HI|96817|(808) 847-6335|http://ag.org
+o71821610662645|Waikiki Beach Gathering|21.2671|-157.8219||2729 Kalākaua Ave|Honolulu|HI|96815|(808) 465-0472|https://linktr.ee/waikikibeachgathering
+o72145320265556|Immanuel Christian Church|21.3913|-157.7965||45-416 Kamehameha Hwy|Kaneohe|HI|96744|(808) 247-0222|http://www.icchawaii.org/
+o72284175653929|First Samoan Full Gospel Pentecostal Church|21.3497|-157.9238|pentecostal|3814 Salt Lake Blvd|Honolulu|HI|96818|(808) 488-8843|http://www.churchomania.com/church/142679715849547/First
+o72867883586961|Pacific Islanders United Methodist Church|21.3016|-157.7952|methodist|2106 Palolo Ave|Honolulu|HI|96816|(808) 626-7434|http://umc.org
+o76172171835968|Emmanuel Episcopal Church|21.3836|-157.7316|episcopal|780 Keolu Dr|Kailua|HI|96734|(808) 262-4548|https://www.paypal.com/ncp/payment/MGVMV3HSEVLY8
+o77090226110005|Calvary by the Sea Lutheran Church|21.2784|-157.7493|lutheran|5339 Kalanianaʻole Hwy|Honolulu|HI|96821|(808) 377-5477|https://lnk.bio/calvarybythesea
+o77933987568680|Unified...|21.2874|-157.7984||1419 10th Ave|Honolulu|HI|96816|(808) 734-2655|http://unifiedhawaii.org
+o79316924990318|Hawaii Cedar Church|21.3410|-157.8753||1545 Kamehameha IV Rd|Honolulu|HI|96819|(808) 842-0101|http://ag.org
+o79324997914820|New Hope Town Ministry Center|21.3093|-157.8105||2851 East Manoa Rd Ste 1-204|Honolulu|HI|96822|(808) 888-0250
+o80023955922403|Hare Krishna Temple|21.3301|-157.8467||51 Coelho Way|Honolulu|HI|96817|(808) 595-4913|http://iskconhawaii.com
+o8025015908853|Hope Chapel Pearlview|21.3883|-157.9451||98-940 Moanalua Rd|Aiea|HI|96701|(808) 456-9079|http://www.hopepearlview.com/
+o81449801080176|Honolulu Church of Light|21.3579|-157.8542||3075 Kalihi St #101|Honolulu|HI|96819|(808) 843-1235|http://www.kirael.com/
+o82150690436088|Honolulu Christian Church|21.3031|-157.8204||2207 Oahu Ave|Honolulu|HI|96822|(808) 973-4345|http://www.honoluluchristian.org/
+o82187633636160|Kaneohe Seventh-day Adventist Church|21.3926|-157.8002|adventist|45-566 Mahinui Rd|Kaneohe|HI|96744|(808) 247-4345|https://www.adventistdirectory.org
+o8268409244056|Calvary Episcopal Church|21.4031|-157.7975|episcopal|45-435 Aumoku St|Kaneohe|HI|96744|(808) 247-2733|http://www.calvarykaneohe.org/
+o8425350239660|Greater Mount Zion Holiness Church|21.5986|-157.8980|pentecostal|53-776 Kamehameha Hwy|Hauula|HI|96717|(808) 293-2261|http://netministries.org/see/churches.exe/ch28208
+o84422436386921|Good News Hawaii Church|21.3006|-157.8393||98-445 Ponohana Loop|Honolulu|HI|96701|(213) 313-4075
+o84725189427439|Valley of The Temples|21.2686|-157.8101||3210 Collins St|Honolulu|HI|96815|(808) 772-2903|http://www.valleyofthetemples.com
+o87784004019405|Inspire Kailua|21.3839|-157.7539||1230 Kailua Rd|Kailua|HI|96734|(808) 677-8844|http://inspirechurch.live/kailua
+o88297324737622|Paradise Korean Church in Hawaii|21.3044|-157.8367||1552 Keeaumoku St|Honolulu|HI|96822|(808) 524-6050||||ko
+o89002432248575|Grace Bible Church Honolulu|21.2819|-157.7995|nondenom|1136 12th Ave Ste 230|Honolulu|HI|96816|(808) 531-4224|http://www.gracehonolulu.org
+o89444943953578|Hawaii Kai United Church of Christ|21.2939|-157.7099|ucc|6650 Hawaii Kai Dr #102|Honolulu|HI|96825|(808) 395-3408|http://www.HawaiiKaiUCC.org/
+o91177798032715|Catholic Diocese|21.3473|-157.7153|catholic|41-1323 Kalanianaole Hwy|Waimanalo|HI|96795|(808) 259-7188|http://www.catholichawaii.org
+o92420812686475|Kailua Missionary Baptist Church|21.4030|-157.7399|baptist|205 N Kalāheo Ave|Kailua|HI|96734|(808) 261-6825|http://www.patskailua.com
+o92759772349034|Plumeria Garden Chapel|21.3309|-157.8945||Nimitz Hwy|ホノルル|HI|96819
+o93527928347580|Victory Aiea|21.3846|-157.9479||98-064 Kamehameha Hwy|Aiea|HI|96701||https://www.youtube.com/@victoryaiea/streams
+o93854899957317|Korean Eden Presbyterian Church|21.2842|-157.8068|presbyterian|1053 6th Ave|Honolulu|HI|96816|(808) 739-1004|http://hawaiiedenchurch.org|||ko
+o95729975264227|Honolulu Bible Church|21.2966|-157.7988|nondenom|1844 Palolo Ave|Honolulu|HI|96816|(808) 737-0204|http://www.honolulubiblechurch.org/
+o98067263675056|Jesus Is Lord Church|21.3314|-157.8836||2200 Kamehameha Hwy|Honolulu|HI|96819|(808) 762-7980|https://www.jilusa.com/locations-west-usa
+o98071835980045|Christ United Methodist Church|21.3054|-157.8350|methodist|1639 Ke’eaumoku St A|Honolulu|HI|96822|(808) 536-7244
+o99181170545838|Daybreak Church|21.3841|-157.7538||1230 Kailua Rd|Kailua|HI|96734|(808) 261-7971|http://www.daybreakhawaii.church/
 r16182545|Our Lady Of Good Council|21.4055|-157.9649|catholic|1525 Waimano Home Road|Pearl City|HI|96782|(808) 455-3012|https://olgcchurch.org/
-w1016761153|Hawaii Kai Church|21.2780|-157.7030|baptist||East Honolulu|HI
+w1016761153|Hawaii Kai Church|21.2780|-157.7030|baptist|265 Lunalilo Home Rd|East Honolulu|HI|96825|(808) 395-0272|http://hawaiikaicommunitychurch.com/index.html
 w1077387940|Mountain View Community Church|21.3741|-157.9010|nondenom|99-1324 Koaha Place|Aiea|HI|96701||https://www.mvcchawaii.org/
-w1086866828|Saint Elizabeth Catholic Church|21.3765|-157.9298|catholic||Aiea|HI|||https://stelizabethaiea.com/
+w1086866828|Saint Elizabeth Catholic Church|21.3765|-157.9298|catholic|99-0312 Moanalua Rd|Aiea|HI|96701|(808) 487-2414|https://stelizabethaiea.com/
 w1086868216|Our Savior Lutheran Church|21.3827|-157.9369|lutheran|98-1098 Moanalua Road|Aiea|HI|96701|(808) 488-3654|https://oursaviorhawaii.com/
 w1087104402|St. Timothy's Episcopal Church|21.3873|-157.9454|episcopal|98-939 Moanalua Road|Aiea|HI|90701|(808) 488-5747|https://www.sttimothysaiea.org/|Su 09:00
 w1196923855|Trinity United Methodist Church|21.4108|-157.9638|methodist|1716 Komo Mai Drive|Pearl City|HI|96782|(808) 455-9855|https://trinitychurchhawaii.org/
-w1197185003|Oceanview Bible Chapel|21.4115|-157.9629||1096 Maiha Circle|Pearl City|HI|96782||https://oceanviewbiblechapel.org/
+w1197185003|Oceanview Bible Chapel|21.4115|-157.9629||1096 Maiha Circle|Pearl City|HI|96782|(808) 455-7833|https://oceanviewbiblechapel.org/
 w1198547455|First Baptist Church Pearl City|21.4000|-157.9624|baptist|1445 Hoolaulea Street|Pearl City|HI|96782|(808) 455-2011|https://fbcpearlcity.org/|Su 08:00,10:45
 w1200041920|Kahikuonalani Church|21.3960|-157.9659||757 Hoomalu Street|Pearl City|HI|96782|(808) 455-7724|https://www.ucc.org/
-w1204590593|St. Alban's Chapel|21.2848|-157.8233|episcopal||Honolulu|HI
+w1204590593|St. Alban's Chapel|21.2848|-157.8233|episcopal|563 Kamoku St|Honolulu|HI|96826|(808) 949-5355
 w1209179300|Joy of Christ Lutheran Church|21.3930|-157.9666|lutheran|784 Kamehameha Highway|Pearl City|HI|96782|(808) 455-1138|https://www.joyofchristhawaii.org/
-w1218351430|Waikokeola Congregational Church|21.2765|-157.7844|ucc||East Honolulu|HI
+w1218351430|Waikokeola Congregational Church|21.2765|-157.7844|ucc|4705 Kilauea Ave|East Honolulu|HI|96816|(808) 737-0541
 w1228987532|Palisades Baptist Church|21.4244|-157.9556|baptist|2251 Auhuhu Street|Pearl City|HI|96782|(808) 456-7288|https://www.pbchawaii.org/
-w1228987568|Palisades Community Chapel|21.4239|-157.9561||2360 Amoomoo Street|Pearl City|HI|96782|(808) 456-3133|https://www.palisadesaog.org/
-w1231613218|Iglesia Ni Cristo|21.3922|-157.9664||765 Kamehameha Highway|Pearl City|HI|96782|||Th 19:15-22:00; Sa 16:00-20:00||es
+w1228987568|Palisades Community Chapel|21.4239|-157.9561|pentecostal|2360 Amoomoo Street|Pearl City|HI|96782|(808) 456-3133|https://www.palisadesaog.org/
+w1231613218|Iglesia Ni Cristo|21.3922|-157.9664||765 Kamehameha Highway|Pearl City|HI|96782|(808) 453-0030|http://iglesianicristo.net/|Th 19:15-22:00; Sa 16:00-20:00||es
 w1239819748|Antioch Baptist Church of Hawaii|21.3874|-157.9471|baptist|98-612 Moanalua Loop|Aiea|HI|96701|(808) 488-7552|http://hiantioch.org/
 w1242137999|Bethany Assembly of God|21.3816|-157.9367|pentecostal|98-1125 Moanalua Road|Aiea|HI|96701|(808) 488-3231|https://www.bethanyaghawaii.org/
 w1243385398|Aiea Seventh-Day Adventist Church|21.3808|-157.9342|adventist|99-005 Moanalua Road|Aiea|HI|96701|(808) 488-9855|https://aieasdachurch.org/
 w1245770458|Aiea United Methodist Church|21.3773|-157.9316|methodist|99-101 Laulima Street|Aiea|HI|96701|(808) 488-5354|https://www.aieaumc.org/|Su 10:00
-w1263628450|Aiea Heights Church|21.3847|-157.9273||99-400 Aiea Heights Drive|Aiea|HI|96701|(808) 488-6825|https://www.aieaheights.com/
-w1277752352|Toho No Hikari|21.3432|-157.8317|||Honolulu|HI
+w1263628450|Aiea Heights Church|21.3847|-157.9273|baptist|99-400 Aiea Heights Drive|Aiea|HI|96701|(808) 488-6825|https://www.aieaheights.com/
+w1277752352|Toho No Hikari|21.3432|-157.8317||3510 Nuuanu Pali Dr|Honolulu|HI|96817|(808) 595-6344|http://www.moahawaii.org
 w1282722611|Life Christian Church|21.3738|-157.9211||99-611 Ulune Street|Aiea|HI|96701|(808) 201-4482|https://lifechristianhawaii.org/
-w1283423800|Church of the Nazarene|21.0984|-157.0407|nazarene||Kaunakakai|HI
+w1283423800|Church of the Nazarene|21.0984|-157.0407|nazarene|25 Elua Pl|Kaunakakai|HI|96748|(808) 250-5001|http://MolokaiNaz.org/
 w1283423814|Kalaiakamanu Hou Church|21.0974|-157.0365|||Kaunakakai|HI
-w1285240215|Resurrection of the Lord Catholic Church|21.4104|-157.9938|catholic|94-1260 Lumikula Street|Waipahu|HI|96797||https://resurrectionhawaii.org/
-w1297772935|Waipio Community Baptist Church|21.4158|-157.9940|baptist||Pearl City|HI||(808) 672-5678|https://waipiobaptist.com/
+w1285240215|Resurrection of the Lord Catholic Church|21.4104|-157.9938|catholic|94-1260 Lumikula Street|Waipahu|HI|96797|(808) 676-4700|https://resurrectionhawaii.org/
+w1297772935|Waipio Community Baptist Church|21.4158|-157.9940|baptist|94-1210 Waipio Uka St|Pearl City|HI|96797|(808) 672-5678|https://waipiobaptist.com/
 w1303613856|Grace Fellowship Hawaii|21.4205|-157.9951||94-1323 Waipio Uka Street|Waipahu|HI|96797|(808) 671-6700|https://www.gracefellowshiphawaii.org/
-w1327650672|Tenrikyo Honolulu Ko Church|21.3245|-157.8523||349 Judd Street|Honolulu|HI|96817
-w1327650673|Saint Luke's Episcopal|21.3230|-157.8508|episcopal|45 Judd Street|Honolulu|HI|96817
+w1327650672|Tenrikyo Honolulu Ko Church|21.3245|-157.8523|nazarene|349 Judd Street|Honolulu|HI|96817|(808) 531-5251|http://www.hfnaz.org/
+w1327650673|Saint Luke's Episcopal|21.3230|-157.8508|episcopal|45 Judd Street|Honolulu|HI|96817|(808) 533-3481|http://www.stlukeshawaii.org/
 w1353523049|Kilohana United Methodist Church|21.2828|-157.7330|methodist|5829 Mahimahi Street|Honolulu|HI|96821|(808) 373-3373|https://www.kilohanaumc.org/
-w1355093189|Kaimuki Christian Church|21.2807|-157.7985|||Honolulu|HI|||https://kaimukichristian.org/
-w1357118473|Tenrikyo Honolulu Church|21.2957|-157.8316||1902 South King Street|Honolulu|HI|96826
-w1361006960|Sacred Heart Church|21.3016|-157.8310|catholic|1701 Wilder Avenue|Honolulu|HI|96822
+w1355093189|Kaimuki Christian Church|21.2807|-157.7985||1117 Koko Head Ave|Honolulu|HI|96816|(808) 735-1771|https://kaimukichristian.org/
+w1357118473|Tenrikyo Honolulu Church|21.2957|-157.8316||1902 South King Street|Honolulu|HI|96826|(808) 269-6989|http://www.theriverhonolulu.com/
+w1361006960|Sacred Heart Church|21.3016|-157.8310|catholic|1701 Wilder Avenue|Honolulu|HI|96822|(808) 973-2211|http://www.sacredhearthnl.org/
 w1382655951|International Japanese Christian Church|21.3006|-157.8423||1252 Young Street|Honolulu|HI|96814|(808) 591-8877|https://ijcchawaii.org/
-w1390958866|St. Mark's Episcopal Church|21.2773|-157.8141|episcopal||Honolulu|HI
-w1419882288|United Church of Christ|21.3256|-157.8538|ucc||Honolulu|HI
-w142219242|Kawaiaha'o Church|21.3043|-157.8578||957 Punchbowl Street|Honolulu|HI|96813
+w1390958866|St. Mark's Episcopal Church|21.2773|-157.8141|episcopal|539 Kapahulu Ave|Honolulu|HI|96815|(808) 732-2333|http://www.stmarkshonolulu.org/
+w1419882288|United Church of Christ|21.3256|-157.8538|ucc|467 N Judd St|Honolulu|HI|96817|(808) 536-8418|http://www.uccjudd.org/
+w142219242|Kawaiaha'o Church|21.3043|-157.8578||957 Punchbowl Street|Honolulu|HI|96813|(808) 469-3000|http://www.kawaiahaochurch.com/
 w148280604|Calvary Chapel|21.4131|-157.9990|nondenom|94-1044 Waipio Uka Street|Waipahu|HI|96797|(808) 678-3994|https://calvarychapelpearlharbor.com/
-w1510435562|Nu'uanu Baptist Church|21.3218|-157.8515|baptist|2010 Nuuanu Avenue|Honolulu|HI|96817
-w1523327941|St. John Vianney Church|21.3802|-157.7292|catholic|920 Keolu Drive|Kailua|HI|96734
-w1532186350|Calvary United Pentecostal Church|21.3594|-157.8984|pentecostal|1215 Ala Aolani Street|Honolulu|HI|96819
-w1533179194|Grace Chapel|21.3622|-157.9101||1850 Bougainvillea Loop|Honolulu|HI|96818
-w300730922|Waikiki Baptist Church|21.2850|-157.8316|baptist|424 Kuamoo Street|Honolulu|HI|96815||http://www.waikikibaptist.com/
-w302700831|Saints Peter and Paul Church|21.2938|-157.8395|catholic|800 Kaheka Street|Honolulu|HI|96814||https://sspeterpaulhawaii.org/
-w303106550|Grace Community Church|21.2917|-157.8316|nondenom|768 McCully Street|Honolulu|HI
-w305088795|St Andrew's Cathedral|21.3100|-157.8574||229 Queen Emma Street|Honolulu|HI|96813
+w1510435562|Nu'uanu Baptist Church|21.3218|-157.8515|baptist|2010 Nuuanu Avenue|Honolulu|HI|96817|(808) 537-3334|http://www.nuuanubaptist.org/
+w1523327941|St. John Vianney Church|21.3802|-157.7292|catholic|920 Keolu Drive|Kailua|HI|96734|(808) 262-8317|http://www.saintjohnvianneyhawaii.org/
+w1532186350|Calvary United Pentecostal Church|21.3594|-157.8984|pentecostal|1215 Ala Aolani Street|Honolulu|HI|96819|(808) 839-2656|http://www.upci.org/
+w1533179194|Grace Chapel|21.3622|-157.9101||1850 Bougainvillea Loop|Honolulu|HI|96818|(808) 833-6831|https://home.army.mil/hawaii/index.php/garrison/irst
+w300730922|Waikiki Baptist Church|21.2850|-157.8316|baptist|424 Kuamoo Street|Honolulu|HI|96815|(808) 955-3525|http://www.waikikibaptist.com/
+w302700831|Saints Peter and Paul Church|21.2938|-157.8395|catholic|800 Kaheka Street|Honolulu|HI|96814|(808) 941-0675|https://sspeterpaulhawaii.org/
+w303106550|Grace Community Church|21.2917|-157.8316|nondenom|768 McCully Street|Honolulu|HI|96826|(808) 947-4719|http://www.gracecommunitychurch.org
+w305088795|St Andrew's Cathedral|21.3100|-157.8574|catholic|229 Queen Emma Street|Honolulu|HI|96813|(808) 524-2822|http://www.cathedralhawaii.org/
 w308855935|Olivet Baptist Church|21.2974|-157.8325|baptist|1775 South Beretania Street|Honolulu|HI|96826
 w309011761|St. Augustine By the Sea Catholic Church|21.2737|-157.8232|catholic|130 Ohua Avenue|Honolulu|HI|96815|(808) 923-7024|https://staugustinebythesea.com/||w
 w311046306|Grace Chapel of Honolulu|21.2774|-157.7513||5275 Kalaniana'ole Highway|Honolulu|HI
 w345162669|Chapel|21.2689|-157.8015|||Honolulu|HI
-w356169768|Tenrikyo Taiheiyo Church|21.2927|-157.8300|||Honolulu|HI
-w38523461|Newman Center|21.3021|-157.8136|catholic||Honolulu|HI
-w398928779|St Anthony of Padua|21.4005|-157.7380|catholic||Kailua|HI|||||w
+w356169768|Tenrikyo Taiheiyo Church|21.2927|-157.8300||844 Wiliwili St|Honolulu|HI|96826|(808) 949-1610
+w38523461|Newman Center|21.3021|-157.8136|catholic|1941 East-West Rd|Honolulu|HI|96822|(808) 988-6222|http://www.newmanhawaii.org/
+w398928779|St Anthony of Padua|21.4005|-157.7380|catholic|148 Makawao St|Kailua|HI|96734|(808) 266-2222|https://stanthonykailua.org/||w
 w430143958|Cathedral Basilica of Our Lady of Peace|21.3107|-157.8596|catholic|1184 Bishop Street|Honolulu|HI|96813|(808) 536-7036|https://honolulucathedral.org/
 w437385810|Saint Clement's Church|21.3034|-157.8347|episcopal|1515 Wilder Avenue|Honolulu|HI|96822||||w
 w437387592|Saints Constantine and Helen Greek Orthodox Cathedral of the Pacific|21.3058|-157.8473|orthodox|930 Lunalilo Street|Honolulu|HI|96822|(808) 521-7220|https://www.schgoc.hi.goarch.org/|Su 09:30-11:15
-w442977869|Church of the Crossroads|21.2938|-157.8216|||Honolulu|HI
-w452622385|Harris United Methodist Church|21.3145|-157.8572|methodist||Honolulu|HI
-w453467889|University Avenue Baptist Church|21.3039|-157.8186|baptist||Honolulu|HI
-w455365816|Door of Faith Church|21.3007|-157.8444|pentecostal||Honolulu|HI||||Su 10:00
-w455365820|First Chinese Church of Christ|21.3013|-157.8469|churchofchrist||Honolulu|HI||||||zh
+w442977869|Church of the Crossroads|21.2938|-157.8216||1212 University Ave|Honolulu|HI|96826|(808) 949-2220|http://churchofthecrossroadshawaii.org/
+w452622385|Harris United Methodist Church|21.3145|-157.8572|methodist|20 S Vineyard Blvd|Honolulu|HI|96813|(808) 536-9602|http://www.harrisumc.org/
+w453467889|University Avenue Baptist Church|21.3039|-157.8186|baptist|2305 University Ave|Honolulu|HI|96822|(808) 947-5008|http://www.universityavenuebaptist.org
+w455365816|Door of Faith Church|21.3007|-157.8444|pentecostal|1161 Young St|Honolulu|HI|96814|(808) 597-1378|http://www.dooroffaithhawaii.com/|Su 10:00
+w455365820|First Chinese Church of Christ|21.3013|-157.8469|churchofchrist|1054 S King St|Honolulu|HI|96814|(808) 593-9046|http://www.firstchinese.org/|||zh
 w468516830|Chapel at The Willows|21.2909|-157.8239|||Honolulu|HI
-w468542862|St Mary's Episcopal Church|21.2948|-157.8287|episcopal||Honolulu|HI
-w468548374|True Jesus Mission|21.2980|-157.8354||1107 Punahou Street|Honolulu|HI|96826
-w468548377|Central Union Church|21.2992|-157.8333|||Honolulu|HI
-w468548378|First Church-Christ Scientist|21.3024|-157.8335|||Honolulu|HI
-w471999784|Lutheran Church of Honolulu|21.3042|-157.8317|lutheran|1730 Punahou Street|Honolulu|HI
+w468542862|St Mary's Episcopal Church|21.2948|-157.8287|episcopal|2062 S King St|Honolulu|HI|96826|(808) 949-4655|http://stmaryshawaii.org/
+w468548374|True Jesus Mission|21.2980|-157.8354||1107 Punahou Street|Honolulu|HI|96826|(808) 942-5280
+w468548377|Central Union Church|21.2992|-157.8333||1660 S Beretania St.|Honolulu|HI|96826|(808) 941-0957|https://www.youtube.com/@centralunionchurchhawaii/streams
+w468548378|First Church-Christ Scientist|21.3024|-157.8335||1508 Punahou St|Honolulu|HI|96822|(808) 949-8403|http://www.christiansciencehonolulu.org
+w471999784|Lutheran Church of Honolulu|21.3042|-157.8317|lutheran|1730 Punahou Street|Honolulu|HI|96822|(808) 941-2566|http://www.lchwelcome.org/
 w472036879|Atherton Chapel|21.2993|-157.8341|ucc||Honolulu|HI
-w481720963|Saint Peter's Episcopal Church|21.3109|-157.8564|episcopal|1317 Queen Emma Street|Honolulu|HI|96813
-w487233732|Kam Nam United Methodist Church|21.2937|-157.8365|methodist|1650 Kalākaua Avenue|Honolulu|HI|96826
-w487541406|First United Methodist Church|21.3034|-157.8473|methodist||Honolulu|HI
-w487541413|First Baptist Church|21.3033|-157.8444|baptist||Honolulu|HI
-w488191282|First Presbyterian Church|21.3080|-157.8339|presbyterian|1822 Keeaumoku Street|Honolulu|HI|96822
-w488812700|Hawaii Pacific Baptist Convention|21.3011|-157.8216|baptist||Honolulu|HI
-w488812707|Pawa'a Community Church|21.3013|-157.8217|nondenom||Honolulu|HI
-w488812712|International Baptist Centre|21.3011|-157.8213|baptist||Honolulu|HI
+w481720963|Saint Peter's Episcopal Church|21.3109|-157.8564|episcopal|1317 Queen Emma Street|Honolulu|HI|96813|(808) 533-1943|http://www.stpetershonolulu.org/
+w487233732|Kam Nam United Methodist Church|21.2937|-157.8365|methodist|1650 Kalākaua Avenue|Honolulu|HI|96826|(808) 956-1004|http://kamnam.org
+w487541406|First United Methodist Church|21.3034|-157.8473|methodist|1020 S Beretania St.|Honolulu|HI|96814|(808) 522-9555|http://firstumchonolulu.org/
+w487541413|First Baptist Church|21.3033|-157.8444|baptist|1313 Pensacola St|Honolulu|HI|96814|(808) 521-4708|http://www.fbc-honolulu.org
+w488191282|First Presbyterian Church|21.3080|-157.8339|presbyterian|1822 Keeaumoku Street|Honolulu|HI|96822|(808) 532-1111|http://www.fpchawaii.org
+w488812700|Hawaii Pacific Baptist Convention|21.3011|-157.8216|baptist|2042 Vancouver Dr|Honolulu|HI|96822|(808) 946-9581|http://www.hpbaptist.net/index.php/ministries/womens-ministry
+w488812707|Pawa'a Community Church|21.3013|-157.8217|nondenom|2009 Oahu Ave A|Honolulu|HI|96822|(808) 330-5877|http://www.pawaa.org
+w488812712|International Baptist Centre|21.3011|-157.8213|baptist|2042 Vancouver Dr|Honolulu|HI|96822|(808) 356-8336|http://www.bcmoahu.org/
 w488812722|United Methodist Campus Minisrty|21.3008|-157.8214|methodist||Honolulu|HI
-w488819560|Korean Presbyterian Church of Honolulu|21.2995|-157.8260|presbyterian|2122 Metcalf Street|Honolulu|HI|96822||http://hawaiichurch.org/|||ko
-w489210283|Central Baptist Church|21.3088|-157.8367|baptist||Honolulu|HI
-w490734893|His Highest Praise Honolulu|21.2950|-157.8510|||Honolulu|HI
-w493780434|Lamb of God Church|21.2884|-157.8278|||Honolulu|HI
+w488819560|Korean Presbyterian Church of Honolulu|21.2995|-157.8260|presbyterian|2122 Metcalf Street|Honolulu|HI|96822|(808) 947-5252|http://hawaiichurch.org/|||ko
+w489210283|Central Baptist Church|21.3088|-157.8367|baptist|1217 Nehoa St|Honolulu|HI|96822|(808) 538-6833|http://www.cbchi.org/
+w490734893|His Highest Praise Honolulu|21.2950|-157.8510||423 Kamakee St|Honolulu|HI|96814|(808) 447-9269|http://www.harborhawaii.org/
+w493780434|Lamb of God Church|21.2884|-157.8278||612 Isenberg St|Honolulu|HI|96826|(808) 941-1811
 w494894378|Kalihi Union Church|21.3356|-157.8801||2214 North King Street|Honolulu|HI|96819|(808) 841-7022|https://kalihiunion.org/
-w496673784|Honolulu Chinese Alliance Church|21.2944|-157.8253||1110 Isenberg Street|Honolulu|HI|96826||http://www.hcac.net/|||zh
-w517063563|Holy Nativity Episcopal Church|21.2788|-157.7524|episcopal||East Honolulu|HI
+w496673784|Honolulu Chinese Alliance Church|21.2944|-157.8253||1110 Isenberg Street|Honolulu|HI|96826|(808) 949-7431|http://www.hcac.net/|||zh
+w517063563|Holy Nativity Episcopal Church|21.2788|-157.7524|episcopal|5286 Kalanianaʻole Hwy|East Honolulu|HI|96821|(808) 373-2131|http://www.holynativityschool.org/
 w544831726|Kahuku United Methodist Church|21.6751|-157.9447|methodist|56-449 Kamehameha Highway|Kahuku|HI|96731|(808) 293-5036|https://www.umc.org/en/find-a-church/church?id=001Um00000PFBEWIA5
 w591365449|St. Catalina Seaside Chapel|21.3125|-157.6627|||East Honolulu|HI
-w645966561|First Assembly of God|21.3657|-157.9026|pentecostal|3400 Moanalua Road|Honolulu|HI|96819
+w645966561|First Assembly of God|21.3657|-157.9026|pentecostal|3400 Moanalua Road|Honolulu|HI|96819|(808) 836-2300|https://www.firstaog.com/
 w766784892|Co-Cathedral of Saint Theresa of the Child Jesus|21.3242|-157.8612|catholic|712 North School Street|Honolulu|HI|96817|(808) 521-1700|https://www.cocathedral.org/
 w840704193|Central Seventh Day Adventist Church|21.3258|-157.8466|adventist|2313 Nuuanu Avenue|Honolulu|HI|96817|(808) 524-1352|https://www.honcentralsda.org/
-w858330699|King’s Chapel|21.2830|-157.7355||5470 Kalaniana’ole Highway|Honolulu|HI|96821
+w858330699|King’s Chapel|21.2830|-157.7355||5470 Kalaniana’ole Highway|Honolulu|HI|96821|(808) 466-3273|http://www.kcoahu.com
 w923220421|Calvary Chapel|21.3998|-157.9473|nondenom|98-1016 Komo Mai Drive|Aiea|HI|96701|(808) 524-0844|https://calvarychapelhonolulu.com/|We 18:00; Su 08:30,10:45,17:00
 w923270837|Newtown Church of God|21.4001|-157.9478|pentecostal|98-1022 Komo Mai Drive|Aiea|HI|96701|(808) 488-1952|https://www.hawaiicog.org/
 w938640817|Pearl City Community Church|21.3921|-157.9705|nondenom|933 Lehua Avenue|Pearl City|HI|96782|(808) 455-4148|https://www.pearlcitycommunitychurch.org

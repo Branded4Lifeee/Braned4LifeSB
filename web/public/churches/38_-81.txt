@@ -37,7 +37,7 @@ n356516605|Elizabeth Chapel|38.5990|-80.6798|||Sutton|WV
 n356516606|Elizabeth Chapel|38.6943|-80.7837|||Gassaway|WV
 n356516620|Elk River Church|38.6073|-80.8668|||Sutton|WV
 n356516634|Ellis Grove Church|38.9340|-80.7137|||Sand Fork|WV
-n356516655|Enon Church|38.3065|-80.9037|||Summersville|WV
+n356516655|Enon Church|38.3065|-80.9037||137 McClung Branch Rd|Summersville|WV|26651
 n356516676|Eureka Church|38.5693|-80.8707|||Sutton|WV
 n356516695|Fair Haven Church|38.8329|-80.4384|||Weston|WV
 n356516716|Fairview Church|38.7340|-80.8215|||Gassaway|WV
@@ -45,10 +45,10 @@ n356516720|Fairview Church|38.8984|-80.1134|||Elkins|WV
 n356516753|Falls Run Church|38.7782|-80.5234|||Flatwoods|WV
 n356516844|Finster Chapel|38.9304|-80.6023|||Burnsville|WV
 n356516862|Flat Fork Missionary Baptist Church|38.5084|-80.9370|baptist||Clay|WV
-n356517017|Frame Chapel|38.6504|-80.7335|||Sutton|WV
+n356517017|Frame Chapel|38.6504|-80.7335||2664 Herold Rd|Sutton|WV|26601
 n356517056|Frozen Chapel|38.7487|-80.9984|||Rosedale|WV
 n356517207|Granny Creek Church|38.6765|-80.7134|||Sutton|WV
-n356517306|Groves Creek Church|38.5390|-80.9315|||Sutton|WV
+n356517306|Groves Creek Church|38.5390|-80.9315||337 Groves Rd|Sutton|WV|25063||http://grovescreekchurch.placeweb.site
 n356517363|Hampton Church|38.9404|-80.2429|||Buckhannon|WV
 n356517398|Harmany Church|38.8437|-80.1306|||Elkins|WV
 n356517490|Heading Chapel|38.8451|-80.4495|||Weston|WV
@@ -61,11 +61,11 @@ n356517826|Jackson Memorial Church|38.5765|-80.6529|||Sutton|WV
 n356517871|Jerusha Church|38.6965|-80.8204|||Gassaway|WV
 n356517933|Kanawha Chapel Church|38.8084|-80.3568|||Buckhannon|WV
 n356517938|Kanawha Run Church|38.8348|-80.3114|||Buckhannon|WV
-n356517982|Keslers Memorial Church|38.1468|-80.9682|||Fayetteville|WV
+n356517982|Keslers Memorial Church|38.1468|-80.9682||3286 Sunday Rd|Fayetteville|WV|25854
 n356518032|Knawl Creek Church|38.8290|-80.5029|||Burnsville|WV
 n356518088|Laurel Mountain Church|38.5007|-80.4190|||Webster Springs|WV
 n356518090|Laurel Park Church|38.8729|-80.2537|||Buckhannon|WV
-n356518121|Leading Creek Church|38.9998|-80.8215|||Glenville|WV
+n356518121|Leading Creek Church|38.9998|-80.8215|baptist|4396 Alice Rd|Glenville|WV|26342|(304) 462-4005
 n356518126|Lebanon Church|38.9465|-80.3320|||Buckhannon|WV
 n356518255|Little Creek Union Church|38.3926|-80.7754|||Craigsville|WV
 n356518269|Little Otter Church|38.7095|-80.7629|||Gassaway|WV
@@ -74,21 +74,21 @@ n356518326|Long Run Church|38.8012|-80.6173|||Burnsville|WV
 n356518350|Louisa Jane Church|38.9789|-80.4259|||Weston|WV
 n356518692|McCoy Church|38.5584|-80.3536|||Webster Springs|WV
 n356518701|McCutcheon Church|38.8118|-80.4373|||Weston|WV
-n356518928|Miller Church|38.1121|-80.8801|||Summersville|WV
-n356518947|Minnie Belle Baptist Church|38.0271|-80.8743|baptist||Rainelle|WV
-n356519042|Morrison Church|38.6995|-80.6220|||Flatwoods|WV
+n356518928|Miller Church|38.1121|-80.8801||551 Co Rte 41/1|Summersville|WV|26680
+n356518947|Minnie Belle Baptist Church|38.0271|-80.8743|baptist|1487 Corliss Rd|Rainelle|WV|25962
+n356519042|Morrison Church|38.6995|-80.6220|methodist|4913 Airport Rd|Flatwoods|WV|26601|(304) 921-4211
 n356519084|Mount Carmel Church|38.9127|-80.1912|||Buckhannon|WV
 n356519097|Mount Gilead Church|38.1628|-80.8606|||Summersville|WV
-n356519100|Mount Harmony Church|38.7526|-80.5609|||Flatwoods|WV
+n356519100|Mount Harmony Church|38.7526|-80.5609|methodist|58 River Hill Rd|Flatwoods|WV|26627
 n356519114|Mount Hope Church|38.8501|-80.5026|||Burnsville|WV
 n356519145|Mount Nebo Church|38.7201|-80.5145|||Flatwoods|WV
 n356519146|Mount Nebo Church|38.9918|-80.0809|||Elkins|WV
 n356519177|Mount Olive Church|38.9290|-80.3573|||Buckhannon|WV
 n356519203|Mount Pisgah Church|38.9423|-80.9220|||Glenville|WV
 n356519234|Mount Rupert Church|38.9808|-80.1793|||Buckhannon|WV
-n356519262|Mount Union Church|38.9007|-80.1334|||Buckhannon|WV
+n356519262|Mount Union Church|38.9007|-80.1334||3809 Kedron Rd|Buckhannon|WV|26201
 n356519307|Mount Zion Church|38.7873|-80.2754|||Buckhannon|WV
-n356519424|Nay Chapel|38.9260|-80.1205|||Buckhannon|WV
+n356519424|Nay Chapel|38.9260|-80.1205|||Buckhannon|WV|26201
 n356519464|New Antioch Baptist Church|38.4284|-80.9373|baptist||Summersville|WV
 n356519477|New Hope Church|38.5060|-80.8033|||Sutton|WV
 n356519541|O'Brion Church|38.5859|-80.9718|||Sutton|WV
@@ -100,7 +100,7 @@ n356519759|Panther Lick Church|38.6715|-80.3942|||Webster Springs|WV
 n356519960|Pierson United Methodist Church|38.2750|-80.9328|methodist||Summersville|WV
 n356520178|Pleasant Dale Missionary Baptist Church|38.4532|-80.9684|baptist||Clay|WV
 n356520180|Pleasant Dale Church|38.7442|-80.7413|||Sutton|WV
-n356520184|Pleasant Dale Church|38.7576|-80.2562|||Buckhannon|WV
+n356520184|Pleasant Dale Church|38.7576|-80.2562|nondenom|2855 Selbyville Rd|Buckhannon|WV|26234
 n356520188|Pleasant Dale Church|38.9382|-80.2590|||Buckhannon|WV
 n356520222|Pleasant Hill Church|38.6607|-80.2579|||Webster Springs|WV
 n356520225|Pleasant Hill Church|38.7634|-80.5229|||Flatwoods|WV
@@ -119,16 +119,16 @@ n356521125|Saint Bridgets Church|38.9318|-80.5573|||Weston|WV
 n356521229|Salem Church|38.2854|-80.9715|||Summersville|WV
 n356521234|Salem Church|38.7820|-80.3131|||Buckhannon|WV
 n356521275|Sand Lick Church|38.5584|-80.3537|||Webster Springs|WV
-n356521279|Sand Run Church|38.9562|-80.1392|||Buckhannon|WV
+n356521279|Sand Run Church|38.9562|-80.1392|baptist|2272 Vegan Rd|Buckhannon|WV|26201|(304) 642-1524|http://www.abc-usa.org
 n356521404|Shady Grove Church|38.1546|-80.9793|||Fayetteville|WV
 n356521549|Simpson Chapel|38.8909|-80.4090|||Weston|WV
 n356521733|Snow Hill Church|38.1362|-80.7595|||Quinwood|WV
 n356521820|Spruce Fork Church|38.6123|-80.6512|||Sutton|WV
 n356521821|Spruce Fork Church|38.9837|-80.2968|||Buckhannon|WV
-n356521826|Spruce Grove Church|38.6209|-80.8437|||Gassaway|WV
+n356521826|Spruce Grove Church|38.6209|-80.8437|nondenom||Gassaway|WV
 n356521934|Stone Run Church|38.7282|-80.6165|||Flatwoods|WV
 n356521951|Stouts Mills Church|38.8695|-80.7440|||Sand Fork|WV
-n356521983|Stump Chapel|38.6043|-80.7054|||Sutton|WV
+n356521983|Stump Chapel|38.6043|-80.7054||5331 Old Turnpike Rd|Sutton|WV|26601|(304) 765-2646
 n356522032|Sunrise Church|38.7157|-80.6809|||Flatwoods|WV
 n356522082|Tallmansville Church|38.9018|-80.1645|||Buckhannon|WV
 n356522096|Taylor Chapel|38.8497|-80.4148|||Weston|WV
@@ -148,7 +148,7 @@ n356522570|Waterloo Church|38.8568|-80.2784|||Buckhannon|WV
 n356522647|Wesley Chapel|38.9762|-80.8984|||Glenville|WV
 n356522875|Wilson Chapel|38.8195|-80.3365|||Buckhannon|WV
 n356523118|Advent Church|38.0607|-80.7284|||Quinwood|WV
-n356523124|Alderson Church|38.3268|-80.6734|||Craigsville|WV
+n356523124|Alderson Church|38.3268|-80.6734|baptist|1206 Alderson Church Rd|Craigsville|WV|26205|(681) 716-1136|https://aldersonchurch.com/
 n356523166|Band of Hope Church|38.0301|-80.3917|||Falling Spring|WV
 n356523187|Beaver Creek Church|38.1226|-80.0859|||Marlinton|WV
 n356523189|Beaver Run Church|38.4346|-80.4142|||Webster Springs|WV
@@ -157,7 +157,7 @@ n356523241|Beulah Church|38.0937|-80.3490|||Falling Spring|WV
 n356523251|Big Springs Linwood Presbyterian Church|38.4171|-80.0403|presbyterian||Snowshoe|WV
 n356523260|Blacks Chapel|38.3646|-80.6151|||Camden on Gauley|WV
 n356523304|Bridge Church|38.1171|-80.7181|||Quinwood|WV
-n356523384|Calvin Chapel|38.3340|-80.7209|||Craigsville|WV
+n356523384|Calvin Chapel|38.3340|-80.7209||95 Co Rte 15/2|Craigsville|WV|26651
 n356523385|Calvin Church|38.3357|-80.7366|||Craigsville|WV
 n356523423|Central Union Church|38.2560|-80.0670|||Marlinton|WV
 n356523432|Chestnut Grove Church|38.0601|-80.7376|||Quinwood|WV
@@ -173,7 +173,7 @@ n356523725|Halo Church|38.4432|-80.5401|||Cowen|WV
 n356523805|Hill Top United Methodist Church|38.1065|-80.7284|methodist||Quinwood|WV
 n356523932|Little Glade Church|38.3826|-80.5762|||Camden on Gauley|WV
 n356523933|Little Laurel Church|38.2044|-80.5586|||Richwood|WV
-n356523942|Little Union Church|38.3359|-80.7154|||Craigsville|WV
+n356523942|Little Union Church|38.3359|-80.7154|baptist|13898 Webster Rd|Craigsville|WV|26660|(304) 742-3034|http://littleunionbaptistchurch2.placeweb.site
 n356523946|Locust Grove Church|38.3143|-80.6251|||Craigsville|WV
 n356523963|Macedonia Church|38.2184|-80.6130|||Richwood|WV
 n356523983|Marvin United Methodist Church|38.1626|-80.1670|methodist||Hillsboro|WV
@@ -187,21 +187,21 @@ n356524092|Mount Olivet United Methodist Church|38.0684|-80.2897|methodist||Hill
 n356524097|Mount Pleasant Church|38.0137|-80.4879|||Falling Spring|WV
 n356524098|Mount Pleasant Church|38.2813|-80.0739|||Marlinton|WV
 n356524109|Mount Zion United Methodist Church|38.0946|-80.2770|methodist||Hillsboro|WV
-n356524112|Mount Zion Church|38.2232|-80.6881|||Craigsville|WV
+n356524112|Mount Zion Church|38.2232|-80.6881||11312 Canvas Nettie Rd|Craigsville|WV|26681|(304) 846-4237
 n356524128|Mount Zion Church|38.3059|-80.6293|||Craigsville|WV
 n356524171|Mountain Church|38.1192|-80.6757|||Quinwood|WV
 n356524199|Namo Chapel|38.1576|-80.5840|||Richwood|WV
 n356524220|New Ellis Chapel|38.0529|-80.3834|||Falling Spring|WV
 n356524222|New Hope Church|38.2240|-80.6181|||Richwood|WV
-n356524231|New Prospect Church|38.1665|-80.6870|||Quinwood|WV
+n356524231|New Prospect Church|38.1665|-80.6870||159 New Prospect Rd|Quinwood|WV|26676
 n356524251|Oak Grove Church|38.5937|-80.0181|||Valley Head|WV
 n356524268|Old Droop Church|38.0634|-80.2468|||Hillsboro|WV
 n356524300|Pleasant Chapel|38.7443|-80.0459|||Mill Creek|WV
-n356524301|Pleasant Grove Church|38.4837|-80.3667|||Webster Springs|WV
+n356524301|Pleasant Grove Church|38.4837|-80.3667||222 Bergoo Rd|Webster Springs|WV|26288
 n356524306|Pleasant Ridge Church|38.4296|-80.4862|||Webster Springs|WV
 n356524371|Rome Church|38.0415|-80.7256|||Quinwood|WV
 n356524527|Valley Chapel|38.6818|-80.0020|||Huttonsville|WV
-n356524542|Ward Road Church|38.2768|-80.7168|||Craigsville|WV
+n356524542|Ward Road Church|38.2768|-80.7168|baptist|4140 Ward Rd|Craigsville|WV|26681|(304) 872-0755
 n356524576|Wilson Chapel|38.2676|-80.0747|||Marlinton|WV
 n356524585|Woods-Poage Chapel|38.3098|-80.0098|||Marlinton|WV
 n356524595|Zions Rest Church|38.3370|-80.6833|||Craigsville|WV
@@ -210,50 +210,50 @@ n356525821|Rockcamp Church|38.0743|-80.3767|||Falling Spring|WV
 n356525906|First Baptist Church of Trout|38.0168|-80.4684|baptist||Falling Spring|WV
 n356532493|Alton United Brethren Church|38.8195|-80.2192|mennonite||Buckhannon|WV
 n356532520|Central Methodist Church|38.9918|-80.2270|methodist||Buckhannon|WV
-n356532530|Church of God|38.9998|-80.2237|pentecostal||Buckhannon|WV
-n356532542|First Baptist Church|38.9901|-80.2248|baptist||Buckhannon|WV
-n356532547|First United Methodist Church|38.9907|-80.2251|methodist||Buckhannon|WV
-n356532552|French Creek Presbyterian Church|38.8862|-80.2976|presbyterian||Buckhannon|WV
+n356532530|Church of God|38.9998|-80.2237|pentecostal|16 Thurman Ave|Buckhannon|WV|26201|(304) 472-2029
+n356532542|First Baptist Church|38.9901|-80.2248|baptist|42 Hart Ave|Buckhannon|WV|26201|(304) 472-4789|http://firstbaptistbuckhannon.net/
+n356532547|First United Methodist Church|38.9907|-80.2251|methodist|52 S Florida St|Buckhannon|WV|26201|(304) 472-9494|http://www.firstchurchum.com/
+n356532552|French Creek Presbyterian Church|38.8862|-80.2976|presbyterian||Buckhannon|WV|26201||http://en.wikipedia.org/wiki/index.html
 n356532559|Goshen Church|38.7123|-80.3065|||Webster Springs|WV
 n356532618|Pentecostal Church of God|38.9843|-80.2181|pentecostal||Buckhannon|WV
-n356532630|Sago Baptist Church|38.9134|-80.2315|baptist||Buckhannon|WV
-n356532637|Seventh Day Adventist Church|38.9947|-80.2716|adventist||Buckhannon|WV
-n356532645|South Buckhannon Mission Church|38.9823|-80.2193|||Buckhannon|WV|||https://www.buckhannonmission.com/
-n356532653|Tennerton Methodist Church|38.9692|-80.2314|methodist||Buckhannon|WV
+n356532630|Sago Baptist Church|38.9134|-80.2315|baptist||Buckhannon|WV|26201
+n356532637|Seventh Day Adventist Church|38.9947|-80.2716|adventist|1122 Brushy Fork Rd|Buckhannon|WV|26201|(304) 472-0962|https://buckhannonwv.adventistchurch.org/
+n356532645|South Buckhannon Mission Church|38.9823|-80.2193||1 River Ave|Buckhannon|WV|26201|(304) 472-3413|https://www.buckhannonmission.com/
+n356532653|Tennerton Methodist Church|38.9692|-80.2314|methodist|126 Tallmansville Rd|Buckhannon|WV|26201|(304) 472-1064|http://www.tennertonumc.org/
 n356532663|West Buckhannon Methodist Church|38.9982|-80.2420|methodist||Buckhannon|WV
 n356533053|Talbott Methodist Episcopal Church|38.9676|-80.0254|methodist||Elkins|WV
 n356535248|Maggie Hoover Memorial Methodist Episcopal Church South|38.8293|-80.6676|methodist||Burnsville|WV
 n356535266|Keeners Ridge Community Church|38.5632|-80.8948|nondenom||Sutton|WV
 n356535269|Loyd Chapel Methodist Episcopal Church|38.7382|-80.7032|methodist||Flatwoods|WV
 n356535745|Mace United Methodist Church|38.4537|-80.0317|methodist||Snowshoe|WV
-n356535813|First Baptist Church|38.1954|-80.0236|baptist||Marlinton|WV
-n356535825|Huntersville Presbyterian Church|38.1901|-80.0178|presbyterian||Marlinton|WV
+n356535813|First Baptist Church|38.1954|-80.0236|baptist|5837 Huntersville Rd|Marlinton|WV|24954|(304) 799-4099
+n356535825|Huntersville Presbyterian Church|38.1901|-80.0178|presbyterian|6350 Huntersville Rd|Marlinton|WV|24954
 n356535826|Huntersville United Methodist Church|38.1886|-80.0174|methodist||Marlinton|WV
-n356535835|Marlinton United Methodist Church|38.2207|-80.0920|methodist||Marlinton|WV
+n356535835|Marlinton United Methodist Church|38.2207|-80.0920|methodist|806 6th Ave|Marlinton|WV|24954|(304) 799-4055
 n356535875|Seebert United Methodist Church|38.1273|-80.1781|methodist||Hillsboro|WV
-n356536779|Birch River Baptist Church|38.4968|-80.7565|baptist||Sutton|WV
-n356536785|Calvary Baptist Church|38.2679|-80.8454|baptist||Summersville|WV
-n356536789|Church of God|38.3009|-80.9415|pentecostal||Summersville|WV
-n356536790|Church of the Nazarene|38.2779|-80.8537|nazarene||Summersville|WV
-n356536806|Emmanuel Baptist Church|38.2776|-80.8415|baptist||Summersville|WV
+n356536779|Birch River Baptist Church|38.4968|-80.7565|baptist||Sutton|WV|26610||http://birchriverbaptistchurch.placeweb.site
+n356536785|Calvary Baptist Church|38.2679|-80.8454|baptist||Summersville|WV|||http://www.calvarybaptist.org/
+n356536789|Church of God|38.3009|-80.9415|pentecostal|12 Roost Ln|Summersville|WV|26651
+n356536790|Church of the Nazarene|38.2779|-80.8537|nazarene|15 McKees Creek Rd|Summersville|WV|26651|(304) 619-1996|https://summersvillecotn.wixsite.com/thebridge
+n356536806|Emmanuel Baptist Church|38.2776|-80.8415|baptist|800 Luna Dr|Summersville|WV|26651|(304) 872-4732|https://ebcs.churchtrac.com/
 n356536816|Gilboa United Methodist Church|38.3047|-80.9368|methodist||Summersville|WV
-n356536819|Memorial United Methodist Church|38.2841|-80.8457|methodist||Summersville|WV
+n356536819|Memorial United Methodist Church|38.2841|-80.8457|methodist|1317 W Webster Rd|Summersville|WV|26651|(304) 872-3221|http://memorialwvumc.org/
 n356536830|Saint Martins Church|38.2757|-80.8561|||Summersville|WV
-n356536831|Southern Baptist Fellowship Church|38.2707|-80.8443|baptist||Summersville|WV
-n356536841|Summersville Pentecostal Holiness Church|38.2765|-80.8420|pentecostal||Summersville|WV
+n356536831|Southern Baptist Fellowship Church|38.2707|-80.8443|baptist||Summersville|WV||(304) 872-5334|https://www.sbc.net/
+n356536841|Summersville Pentecostal Holiness Church|38.2765|-80.8420|pentecostal|104 Reynolds St|Summersville|WV|26651
 n356536856|Blacks Chapel|38.2190|-80.8487|||Summersville|WV
 n356536914|New Testament Baptist Church|38.1909|-80.6871|baptist||Craigsville|WV
 n356536918|Nile Chapel|38.3040|-80.7348|||Craigsville|WV
 n356536928|Pleasant Hill United Methodist Church|38.1423|-80.8555|methodist||Summersville|WV
-n356536934|Summersville Church of God|38.2829|-80.8520|pentecostal||Summersville|WV
+n356536934|Summersville Church of God|38.2829|-80.8520|pentecostal|307 Broad St|Summersville|WV|26651|(304) 872-4469|https://www.mynbwc.com
 n356536944|Church of God|38.2159|-80.5548|pentecostal||Richwood|WV
-n356536945|First Baptist Church of Richwood|38.2256|-80.5341|baptist||Richwood|WV
-n356536947|First Church of God|38.2236|-80.5324|pentecostal||Richwood|WV
-n356536948|First United Methodist Church|38.2256|-80.5334|methodist||Richwood|WV
+n356536945|First Baptist Church of Richwood|38.2256|-80.5341|baptist|9 W Walnut St|Richwood|WV|26261|(304) 844-8113|http://richwoodfirstbaptist.org
+n356536947|First Church of God|38.2236|-80.5324|pentecostal|15 School St|Richwood|WV|26261|(304) 651-2183
+n356536948|First United Methodist Church|38.2256|-80.5334|methodist|50 W Main St|Richwood|WV|26261|(304) 846-6496
 n356536953|LaFrank United Methodist Church|38.2190|-80.5584|methodist||Richwood|WV
-n356536960|Richwood Christian Church|38.2226|-80.5343|||Richwood|WV
-n356536962|Cherry River Southern Baptist Church|38.2263|-80.5293|baptist||Richwood|WV
-n356536965|Riverside Baptist Church|38.2179|-80.5534|baptist||Richwood|WV
+n356536960|Richwood Christian Church|38.2226|-80.5343||44 Bfg St|Richwood|WV|26261|(304) 846-6744
+n356536962|Cherry River Southern Baptist Church|38.2263|-80.5293|baptist|64 E Main St|Richwood|WV|26261|(304) 846-0288|http://cherryriversbcwv.org/
+n356536965|Riverside Baptist Church|38.2179|-80.5534|baptist||Richwood|WV||(304) 846-6406|http://riversidebaptistchurchwv.org
 n356536991|Hallsburg Baptist Church|38.6218|-80.9965|baptist||Rosedale|WV
 n356537026|Big Union Baptist Church|38.4845|-80.8251|baptist||Sutton|WV
 n356537040|Enoch Baptist Church|38.4229|-80.9334|baptist||Summersville|WV
@@ -261,6 +261,89 @@ n356537062|Widen Baptist Church|38.4659|-80.8595|baptist||Summersville|WV
 n356539422|Horizons Church (Buckhannon Campus)|38.9652|-80.2379|||Buckhannon|WV
 n7763498372|Steer Creek Church Of Christ|38.8139|-80.9811|churchofchrist||Stumptown|WV
 n950009004|Ireland United Methodist Church|38.8150|-80.4627|methodist||Weston|WV
+o109912860040169|Christian Fellowship Church|38.9629|-80.2305||56 Fellowship Wy|Buckhannon|WV|26201|(304) 472-9042|http://www.christianfellowshipchurchwv.com/
+o109991693580815|Flatwoods Baptist Church|38.7173|-80.6590|baptist|43 Cedar St|Flatwoods|WV|26621|(304) 765-5568|https://www.flatwoodsmbc.com
+o112541866972650|Fincastle Presbyterian Church|38.8226|-80.1562|presbyterian|108 Back Street|Fincastle|VA|24090|(540) 473-2042|http://www.fincastlepresbyterian.org/
+o112735619088033|Church of the Good Shepherd Summersville|38.2749|-80.8576|episcopal|221 McKees Creek Rd|Summersville|WV|26651|(304) 575-5385|https://goodshepherdsummersville.com/
+o113531595258568|Pentecostal Church of Jesus Christ|38.2680|-80.8039|pentecostal|Corner of Rt|Summersville|WV|26651|(304) 573-3414
+o11366023861909|Wesley Chapel United Methodist Church, Hillsboro, WV|38.1373|-80.2103|methodist|7665 Seneca Trail|Hillsboro|WV|24946||http://www.wesleychapelUMC.com/
+o114028395507204|Copen Independent Baptist Church|38.8364|-80.7259|baptist|4457 Copen Rd|Burnsville|WV|26615
+o117146010050718|Beall's Mill Church|38.9694|-80.5930||Copley Rd|Weston|WV|26452|(304) 269-2432|http://westonwalkersvillewvumc.org/bealls-mills/
+o118849386975183|Full Gospel Church|38.4837|-80.8951|pentecostal|125 Island Ave|Buckhannon|WV|26201
+o119751025464108|Episcopal Church of the Transfiguration|38.9903|-80.2297|episcopal|65 S Kanawha St|Buckhannon|WV|26201|(304) 472-4418|http://www.wvdiocese.org
+o124254912161054|Little Birch Baptist Church|38.5721|-80.7000|baptist|7915 Old Turnpike Rd|Little Birch|WV|26629|(304) 765-0127
+o125091106080792|Georgetown Community Church|38.9618|-80.3851|nondenom|665 Little Skin Creek Rd|Horner|WV|26452|(304) 452-8833|http://www.etkm.org/
+o125752919231054|First Baptist Church of Quinwood|38.0581|-80.7042|baptist|115 2nd Ave|Quinwood|WV|25981|(304) 438-7479
+o127706571623632|Cornerstone Community Church|38.9625|-80.2393|nondenom|73 Crescent Ave|Buckhannon|WV|26201|(304) 472-7754|https://cccbuckhannon.com/
+o127707292109891|First Missionary Baptist Church|38.3708|-80.5882|baptist|40 Robin Dr|Camden on Gauley|WV|26208|(304) 847-7588
+o129655287942436|Independent Word Of Life Church|38.9629|-80.2429|pentecostal|South Road 1381|Buckhannon|WV|26201|(304) 472-7257|http://Www.churchangel.com/
+o131777977198005|Engel Chapel Community Church|38.6650|-80.7835|nondenom|40 Vine St|Gassaway|WV|26624
+o133207300860485|Buckhannon Church of the Nazarene|38.9948|-80.1973|nazarene|192 Zicks Rd|Buckhannon|WV|26201|(304) 472-3910
+o133385223811074|Cornerstone Covenant Church|38.4051|-80.5264||6075 Webster Rd|Cowen|WV|26206|(304) 226-5565|http://www.cornerstonecovenant.com/
+o138110942357899|Faith Tabernacle PCOG|38.9784|-80.2799||Brushy Fork Rd|Buckhannon|WV|26201|(304) 472-0922|http://Fmsfo.org/
+o139148597827911|The Church of God|38.3114|-80.8242|pentecostal|74 Armstrong Rd|Summersville|WV|26651|(304) 872-4047|http://ChurchofGodSummersvilleWV.com/
+o139311110208351|Anchor Ministries|38.9382|-80.8312|baptist|403 N Lewis St|Glenville|WV|26351|(304) 462-8348|http://www.facebook.com/glenvilleanchor
+o13938986531938|Heaters Community Church|38.7583|-80.6474|nondenom|3806 Gauley Turnpike|Heaters|WV|26627
+o140211224309123|Hope Baptist Church|38.6368|-80.8520|baptist|7243 Elk River Rd|Frametown|WV|26623|(304) 364-5017
+o140480386200736|Grace Church|38.3304|-80.7440||11930 W Webster Rd|Summersville|WV|26651
+o146311236102242|Wayside Southern Baptist Church|38.9960|-80.2611|baptist|Brushy Fork Rd|Buckhannon|WV|26201|(304) 472-7412|http://www.waysidebaptist.com/
+o146957030898446|Mid State Church of God|38.6593|-80.7575|pentecostal|19 Beall Dr|Gassaway|WV|26624|(304) 618-1288|http://www.midstatecog.faithweb.com/
+o148037636798052|Beaver Freewill Baptist Church|38.3333|-80.6791|baptist|905 Alderson Church Rd|Summersville|WV|26651
+o152092076326885|St Lukes United Methodist Church|38.3313|-80.6539|methodist|18001 W Webster Rd|Craigsville|WV|26205|(304) 742-3463|http://www.stlukescraigsville.com/
+o168529421203685|French Creek United Methodist Church|38.8860|-80.2975|methodist|34 Slab Camp Rd|French Creek|WV|26218
+o176948164771313|Cowen First Baptist Church|38.4094|-80.5558|baptist|7010 Webster Rd|Cowen|WV|26206|(304) 618-4125|http://www.cowenfirstbaptistchurch.org/
+o179163181801847|Grace Baptist Church|38.2254|-80.0916|baptist|512 3rd Ave|Marlinton|WV|24954|(304) 799-7178|http://graceindependentbaptist.org
+o182704764621453|Redeeming Grace Baptist Church|38.4792|-80.4129|baptist|47 S Main St|Webster Springs|WV|26288|(304) 847-2200
+o185713087298890|Shiloh Church of God|38.4744|-80.4104|pentecostal|312 McGraw Ave|Webster Springs|WV|26288|(304) 847-5096|https://www.churchofgod.org/
+o192029310967789|Allegheny Wesleyan Methodist Church|38.9815|-80.2297|methodist|10 Academy St|Buckhannon|WV|26201|(304) 472-6841
+o192542481669658|Mountain Marketplace Mission|38.4383|-80.4362||95 Gauley River Rd|Webster Springs|WV|26288|(304) 847-7409|http://mountainmarketplacemission.placeweb.site
+o202199170489938|Orient Hill Baptist Church|38.0279|-80.7257|baptist|Ridgeview Ln|Charmco|WV|25958|(304) 438-5247
+o203883379017487|Burnsville United Methodist Charge|38.8577|-80.6578|methodist|204 Fulton St|Burnsville|WV|26335|(304) 835-2508
+o205582628034875|Church Of The Living God|38.9364|-80.2218||25 Canadice Dr|Buckhannon|WV|26201
+o213289659386801|Randy Brown Memorial Chapel|38.9440|-80.2551||sago road and|Buckhannon|WV|26201
+o221525024188270|United Pentecostal Church|38.4789|-80.4168|pentecostal|100 Webster Rd|Webster Springs|WV|26288|(304) 847-2167|http://www.frontiernet.net/~wsupc/
+o221768839306774|Powells Mtn. Baptist Church|38.4005|-80.8032|baptist|Powell Church Road|Summersville|WV||(304) 678-8773
+o22317403494660|Buckhannon Alliance Church|38.9770|-80.2066||438 Phillips Dairy Rd|Buckhannon|WV|26201|(304) 472-6499|http://buckhannonalliancechurch.org
+o234709659858177|Temple Bapist Church|38.3269|-80.6531|baptist|277 Craigsville Rd|Craigsville|WV|26205
+o234778069211012|Word of Life Fellowship Church|38.5719|-80.4181||Route 20|Webster Springs|WV|26217|(304) 847-5176
+o235504828614882|Liberty Union Mission Church|38.3297|-80.6495||75 Woodbine Rd|Craigsville|WV|26205
+o236477597883263|Shiloh Fellowship|38.6551|-80.7440||535 Herold Rd|Gassaway|WV|26601|(304) 689-0000
+o2414229129359|Refuge Baptist Church|38.1515|-80.9643|baptist|3738 Sunday Rd|Hico|WV|25854|(304) 619-3324
+o242870052246923|Sutton Baptist Church|38.6641|-80.7063|baptist|506 Main St|Sutton|WV|26601|(304) 765-5442|http://suttonbaptistchurch.org/
+o246211136805008|Full Gospel Church|38.9947|-80.2107|pentecostal|121 Utopia Ln|Buckhannon|WV|26201
+o249669386277115|Elk River Community Church|38.6621|-80.7945|nondenom|1608 Elk River Rd|Gassaway|WV|26624
+o250591746539746|Restoration Fellowship Church|38.2238|-80.8455||1185 Old Mount Nebo Rd|Mt Nebo|WV|26679|(304) 872-7001|http://www.restorationfellowshipchurchwv.com
+o252071279528830|New Discovery Baptist Church|38.6883|-80.6752|baptist|111 Old Womans Run|Sutton|WV|26601|(304) 517-5392|http://www.newdiscoverybaptistchurch.org/
+o2522299485506|Buck Hill Full-Gospel Pentecostal Church|38.3824|-80.1027|pentecostal|2139 Buck Hill Rd|Gerrardstown|WV|25420|(681) 900-3748|https://give.tithe.ly/
+o252753458322453|Victory Apostolic|38.6876|-80.6713|pentecostal|231 Airport Rd|Sutton|WV|26601|(304) 765-5540
+o254773658794111|Glade Creek Missionary Baptist Church|38.3182|-80.7986|baptist|7 Circle Dr|Summersville|WV|26651|(304) 663-0966|http://www.sermonaudio.com/gladecreekbaptist
+o255842691066259|Webster Springs First Baptist Church|38.4776|-80.4121|baptist|120 Church St|Webster Springs|WV|26288|(304) 847-5427|https://www.firstbaptistchurchinamerica.org
+o258400177955243|Lookout Baptist Church|38.0680|-80.9765|baptist|29862 Midland Trl|Lookout|WV|25868|(304) 574-2446|https://youtube.com/@lookoutbaptistchurch
+o264377294399861|Nope chapel|38.3040|-80.7347||3132 Nile Rd|Summersville|WV|26651|(304) 846-6888
+o264695498164781|Grace Gospel Church|38.3712|-80.8197||564 Hookersville Road|Summersville|WV|26651|(304) 618-4322
+o273201593857182|Royal Chapel Tipton Church|38.2585|-80.9890||9843 Summersville Lake Rd|Summersville|WV|26651
+o277978168729303|New Community Church|38.9933|-80.2279|nondenom|13 S Florida St|Buckhannon|WV|26201|(304) 472-8778|http://www.newcommunitywv.com
+o281466677963292|Marlinton Seventh-Day Adventist Church|38.2070|-80.1079|adventist|16741 Seneca Trail|Marlinton|WV|24924|(304) 799-6570|https://www.marlintonsda.org/
+o28723023109176|Charity Baptist Church|38.1990|-80.8474|baptist|7 Starlite Rd|Mt Nebo|WV|26679||http://www.charitymtnebo.org/
+o39146767100585|Grace Fellowship Church|38.9303|-80.6026||2336 Indian Fork Rd|Orlando|WV|26412|(304) 452-9959|http://www.camochristians.com
+o46548003945682|Craigsville Church of the Nazarene|38.3290|-80.6493|nazarene||Craigsville|WV|26205|(304) 742-3597|http://www.nazarene.org
+o48803263103893|First Southern Baptist Church|38.6641|-80.7286|baptist|285 Herold Rd|Sutton|WV|26601|(304) 765-7623
+o50201781598775|Craigsville Church of God|38.3146|-80.6552|pentecostal|1136 Craigsville Rd|Craigsville|WV|26205|(304) 742-3733
+o53843400953348|Woodbine Baptist Church|38.2748|-80.8355|baptist|114 Woodbine Rd|Summersville|WV|26651|(304) 651-1636
+o58940494615281|Independent Baptist Church of Cleveland|38.6976|-80.3927|baptist|106 Mount Zion Road|Cleveland|WV|26215|(304) 493-6622|http://kjvchurches.com
+o61519559390424|Christian Fellowship Church|38.3038|-80.7450||2497 Nile Rd|Summersville|WV|26651|(304) 651-4339
+o61820100109320|Faith Baptist Church|38.9783|-80.2144|baptist|345 Little Sand Run Rd|Buckhannon|WV|26201|(681) 533-6555
+o62755282511724|Cottle First Church of God|38.3417|-80.6308|pentecostal|19599 Webster Rd|Craigsville|WV|26205|(304) 614-9831|https://www.cottlefirstchurch.com/
+o67060615470008|First Baptist Church of Huntersville, West Virginia|38.1802|-80.0014|baptist||Huntersville|WV||(304) 799-4099
+o76554995203803|Liberty Baptist Church|38.2195|-80.5496|baptist|155 Riverside Dr|Richwood|WV|26261|(304) 846-6183|http://libertybaptist.us
+o76845448254923|New Beginnings Worship Center|38.2829|-80.8520||307 Broad St|Summersville|WV|26651|(304) 872-4469|http://www.mynbwc.com/
+o79443226211314|Mountain State Baptist Church|38.2960|-80.8283|baptist|807 W Webster Rd|Summersville|WV|26651|(304) 872-6552|http://www.mountainstatebaptist.com
+o83247604580415|Mt Olive United Methodist Chr|38.9928|-80.2310|methodist|13 N Locust St|Buckhannon|WV|26201|(304) 472-0810
+o92273350924214|Pleasant Green Methodist Episcopal Church|38.1418|-80.1899|methodist|443 Seebert Rd|Hillsboro|WV|24946
+o92800122867628|Trinity United Methodist Church|38.4107|-80.5562|methodist|Railroad Ave W|Cowen|WV|26206|(303) 839-1493|http://Cowen-trinityumc.org/
+o9321726909699|New Vision Praise and Worship Center|38.2260|-80.0907|pentecostal|215 5th St|Marlinton|WV|24954
+o9830198024171|Summersville Seventh-day Adventist Church|38.3147|-80.8136|adventist|70 Friends R Fun Dr|Summersville|WV|26651|(304) 872-6958
+o98569126971544|Souls Harbor Apostolic Church|38.7132|-80.6576|pentecostal|148 Gauley Turnpike|Flatwoods|WV|26601|(304) 765-3749|http://shac.1church4u.com/
 w1006851802|Mount Ovis Primitive Baptist Church|38.4358|-80.9249|baptist||Summersville|WV
 w1007512414|Union Chapel|38.8187|-80.6940|||Burnsville|WV
 w1024004900|Holy Family Catholic Church|38.2216|-80.5326|catholic|4 Maple Street|Richwood|WV|26261|(304) 846-2873
@@ -271,19 +354,19 @@ w1064127144|Steer Run Missionary Baptist Church|38.8430|-80.9222|baptist||Norman
 w1064127146|Old German Community Church|38.7831|-80.8164|nondenom||Sutton|WV
 w1077856918|Polemic Run Church|38.5472|-80.7602|||Sutton|WV
 w1089884260|Mount Pisgah Church|38.8467|-80.9937|||Stumptown|WV
-w1090877520|Mount Herman Church|38.9921|-80.1970|||Buckhannon|WV
-w1090879318|Reger Chapel|38.9843|-80.2781|||Buckhannon|WV
+w1090877520|Mount Herman Church|38.9921|-80.1970||29 Iron Wood Dr|Buckhannon|WV|26201
+w1090879318|Reger Chapel|38.9843|-80.2781||1952 Brushy Fork Rd|Buckhannon|WV|26201|(304) 613-0232
 w1090879423|Point Pleasant Church|38.9192|-80.3246|||Buckhannon|WV
 w1090880058|Rock Cave Baptist Church|38.8355|-80.3416|baptist||Buckhannon|WV
 w1091711476|Tioga United Methodist Church|38.4204|-80.6584|methodist||Craigsville|WV
-w1149304918|Oak Grove Presbyterian|38.1357|-80.2130|presbyterian||Hillsboro|WV
+w1149304918|Oak Grove Presbyterian|38.1357|-80.2130|presbyterian|219 Seneca Trl|Hillsboro|WV|24946|(304) 653-4119
 w1153400030|Mount Olive Church|38.9235|-80.2655|||Buckhannon|WV
 w1190256065|Apostolic Holiness Mission|38.9859|-80.2176|pentecostal||Buckhannon|WV
 w1197858482|Hickory Grove United Methodist Church|38.1815|-80.8125|methodist||Summersville|WV
-w1197858645|Gilgal United Methodist Church|38.1895|-80.8356|methodist||Summersville|WV
+w1197858645|Gilgal United Methodist Church|38.1895|-80.8356|methodist|Song Convention Rd|Summersville|WV|26679|(304) 872-2634
 w1197858820|Fowler Knob Church|38.1991|-80.8472|||Summersville|WV
-w1197859993|Jordan Chapel|38.2570|-80.7823|||Summersville|WV
-w1197860257|Olive Branch Church|38.2212|-80.6857|||Craigsville|WV
+w1197859993|Jordan Chapel|38.2570|-80.7823|methodist|68 Groves Rd|Summersville|WV|26662|(304) 376-5259|https://jordanchapelumc.weebly.com/
+w1197860257|Olive Branch Church|38.2212|-80.6857|baptist|41 Olive Branch Cir|Craigsville|WV|26681
 w1197860431|Spruce Grove United Methodist Church|38.1538|-80.7867|methodist||Summersville|WV
 w1197861040|Chestnut Flat Church|38.2899|-80.6690|||Craigsville|WV
 w1197862767|Dixon Chapel United Methodist Church|38.1780|-80.7864|methodist||Summersville|WV
@@ -301,7 +384,7 @@ w1204004369|Muddlety United Methodist Church|38.3712|-80.8197|methodist||Summers
 w1204004462|Mount Vernon Church|38.3368|-80.7848|||Summersville|WV
 w1204018232|Mount Olive Church|38.5536|-80.8304|||Sutton|WV
 w1237073876|Saint Bernards Church|38.9931|-80.5928|||Weston|WV
-w1288487611|Summersville Presbyterian Church|38.2821|-80.8544|presbyterian||Summersville|WV
+w1288487611|Summersville Presbyterian Church|38.2821|-80.8544|presbyterian|427 Water St|Summersville|WV|26651|(304) 872-2371|http://www.summersvillepresbyterianchurch.weebly.com/
 w1300622135|Simpson Church|38.7056|-80.8589|||Gassaway|WV
 w1413951543|Restoration Revival Center|38.2178|-80.6149|||Richwood|WV
 w1413951575|First Bptist Church of Richwood|38.2256|-80.5341|baptist||Richwood|WV
@@ -315,69 +398,69 @@ w255977139|Hinkle Chapel|38.3082|-80.6580|||Craigsville|WV
 w256259384|Penile Church|38.1434|-80.7184|||Quinwood|WV
 w256322660|Lighthouse Apostolic Church|38.3286|-80.6528|pentecostal||Craigsville|WV
 w291487583|Point Mountain Church|38.5233|-80.3093|||Webster Springs|WV
-w390953872|Chapel Hill United Methodist Church|38.9903|-80.2301|methodist||Buckhannon|WV
-w390953873|Church of Christ|38.9926|-80.2267|churchofchrist||Buckhannon|WV
-w390953875|First Presbyterian Church|38.9931|-80.2319|presbyterian||Buckhannon|WV
+w390953872|Chapel Hill United Methodist Church|38.9903|-80.2301|methodist|88 S Kanawha St|Buckhannon|WV|26201|(304) 472-6904|http://www.chapelhillum.com/
+w390953873|Church of Christ|38.9926|-80.2267|churchofchrist|25 Madison St|Buckhannon|WV|26201|(304) 560-0993|https://www.focuspress.org/
+w390953875|First Presbyterian Church|38.9931|-80.2319|presbyterian|5 N Locust St|Buckhannon|WV|26201|(304) 472-3151|http://buckhannonpresby.org/index.html
 w390953876|First United Brethren Church|38.9935|-80.2280|mennonite||Buckhannon|WV
 w390953877|Holy Rosary Catholic Church|38.9922|-80.2351|catholic|35 Franklin Street|Buckhannon|WV|26201|(304) 472-3414|http://holyrosarywv.org/
 w391124870|North Central Episcopal Church|38.9911|-80.2295|episcopal||Buckhannon|WV
-w399369188|Summersville Baptist Church|38.2810|-80.8544|baptist||Summersville|WV
-w413729978|Sutton Methodist Church|38.6647|-80.7104|methodist|Main Street|Sutton|WV|26601
-w413748239|The Pulse|38.6707|-80.7753||Elk Street|Gassaway|WV|26624
-w435971919|Gassaway Methodist Church|38.6742|-80.7731|methodist|7th Street|Gassaway|WV|26624
-w435971920|Davis Memorial Presbyterian Church|38.6747|-80.7713|presbyterian|Birch Street|Gassaway|WV|26624
+w399369188|Summersville Baptist Church|38.2810|-80.8544|baptist|422 Main St|Summersville|WV|26651|(304) 872-1361|http://www.summersvillebaptist.org/
+w413729978|Sutton Methodist Church|38.6647|-80.7104|methodist|Main Street|Sutton|WV|26601|(304) 765-5590|http://www.hugedomains.com/domain_profile.cfm
+w413748239|The Pulse|38.6707|-80.7753||Elk Street|Gassaway|WV|26624|(304) 364-4164|http://www.thepulsewv.com/
+w435971919|Gassaway Methodist Church|38.6742|-80.7731|methodist|7th Street|Gassaway|WV|26624|(304) 364-5418
+w435971920|Davis Memorial Presbyterian Church|38.6747|-80.7713|presbyterian|Birch Street|Gassaway|WV|26624|(304) 364-5869|https://sites.google.com/site/braxtondmpc/
 w435971921|Saint Thomas Catholic Church|38.6721|-80.7728|catholic|624 Kanawha Street|Gassaway|WV|26624|(304) 364-5895|http://stthomasgassaway.org/
-w435971929|Gassaway Church of Christ|38.6763|-80.7720|churchofchrist||Gassaway|WV
+w435971929|Gassaway Church of Christ|38.6763|-80.7720|churchofchrist|742 Elk St|Gassaway|WV|26624|(304) 364-8077|http://www.church-of-christ.org
 w438036535|Flatwoods Methodist Church|38.7233|-80.6516|methodist|Church Street|Flatwoods|WV|26621
-w556219693|Edray United Methodist Church|38.2702|-80.0920|methodist|21780 Seneca Trail|Marlinton|WV|24954
+w556219693|Edray United Methodist Church|38.2702|-80.0920|methodist|21780 Seneca Trail|Marlinton|WV|24954|(304) 303-3302
 w556246118|Hamlin United Methodist Church|38.2624|-80.1120|methodist|3771 Jerico Road|Marlinton|WV|24954
 w556246119|Stony Creek Presbyterian Church|38.2620|-80.1114|presbyterian|3756 Jerico Road|Marlinton|WV|24954
 w641869118|Phillips Church|38.9154|-80.0035|||Coalton|WV
 w642117044|Slatyfork Methodist Church|38.4114|-80.1239|methodist||Snowshoe|WV
 w642491080|Elkwater Church|38.6362|-80.0079|||Huttonsville|WV
-w689786810|Gassaway Baptist Church|38.6598|-80.7551|baptist||Gassaway|WV
-w712675775|Saint Johns Episcopal Church|38.2212|-80.0929|episcopal|415 9th Street|Marlinton|WV|24954
-w721160948|Richmond Chapel|38.1956|-80.9894|||Summersville|WV
+w689786810|Gassaway Baptist Church|38.6598|-80.7551|baptist|56 Beall Dr|Gassaway|WV|26624|(304) 364-8843|http://www.gassawaybaptist.com/
+w712675775|Saint Johns Episcopal Church|38.2212|-80.0929|episcopal|415 9th Street|Marlinton|WV|24954|(304) 799-2395|http://www.episcopalchurch.org/parish/st-johns-episcopal-church-marlinton-wv
+w721160948|Richmond Chapel|38.1956|-80.9894||1681 Richmond Chapel Rd|Summersville|WV|25938||http://richmondchapelchurch.com/
 w724413786|Zoar Church|38.2347|-80.9391|||Summersville|WV
 w746776154|Webster Springs First United Methodist Church|38.4775|-80.4120|methodist|120 Church Street|Webster Springs|WV
 w755422292|Hills Chapel|38.0935|-80.3019|||Hillsboro|WV
 w755422605|Emmanuel Church|38.1423|-80.2879|||Hillsboro|WV
 w762706396|Saint Anne Catholic Church|38.4762|-80.4115|catholic|160 Mc Graw Avenue|Webster Springs|WV|26288|(304) 847-5512
 w774642002|Mount Olive Methodist Episcopal Church|38.7804|-80.1327|methodist||Elkins|WV
-w802239683|Beulah Church|38.3677|-80.8197|||Summersville|WV
+w802239683|Beulah Church|38.3677|-80.8197|baptist|210 Scenic Hwy|Summersville|WV|26651|(304) 663-9403
 w825605482|Advent Church|38.1650|-80.1468||12004 Seneca Trail|Hillsboro|WV|24946
 w827960375|Swago Church|38.2001|-80.1358||154 Spruce Flat Road|Marlinton|WV|24954
-w829775651|Saint John The Evangelist Catholic Church|38.2850|-80.8414|catholic|1704 Webster Road|Summersville|WV|26651|(304) 872-2554
+w829775651|Saint John The Evangelist Catholic Church|38.2850|-80.8414|catholic|1704 Webster Road|Summersville|WV|26651|(304) 872-2554|http://www.divineword.org/about_us/districts/st_john_the_evangelist_summersville_w_va.aspx
 w829925407|White Church|38.2878|-80.1639|||Marlinton|WV
 w829925430|Woodrow Church of the Nazarene|38.2814|-80.1577|nazarene|9 East Woodrow Branch Road|Marlinton|WV|24954
 w832055048|West Union Church|38.2704|-80.1406||2878 Woodrow Road|Marlinton|WV|24954
 w842046362|Glenville Church of Christ|38.9323|-80.8369|churchofchrist||Glenville|WV
-w842046438|First Baptist Church of Glenville|38.9327|-80.8366|baptist|217 East Main Street|Glenville|WV|26351
+w842046438|First Baptist Church of Glenville|38.9327|-80.8366|baptist|217 East Main Street|Glenville|WV|26351|(304) 462-7015|https://give.tithe.ly/
 w842472264|Glenville Community Church|38.9369|-80.8352|nondenom||Glenville|WV
-w843361189|Good Shepherd Catholic Church|38.9410|-80.8271|catholic|701 Mineral Road|Glenville|WV|26351
+w843361189|Good Shepherd Catholic Church|38.9410|-80.8271|catholic|701 Mineral Road|Glenville|WV|26351|(304) 462-7130|https://m.facebook.com/glenvilleshepherd
 w843370113|Trinity United Methodist Church|38.9336|-80.8368|methodist|112 East Main Street|Glenville|WV|26351
 w843772830|St. Mark's Episcopal Church|38.9439|-80.8502|episcopal|52 Academy Drive|Glenville|WV|26351
-w843772840|Glenville Presbyterian Church|38.9473|-80.8482|presbyterian|1172 West Main Street|Glenville|WV|26351
-w844112110|Camden Flats Baptist Church|38.9360|-80.8454|baptist|510 Kanawha Street|Glenville|WV|26351
-w848552323|Glenville Seventh Day Adventist Church|38.9588|-80.8077|adventist||Glenville|WV
+w843772840|Glenville Presbyterian Church|38.9473|-80.8482|presbyterian|1172 West Main Street|Glenville|WV|26351|(304) 462-7239
+w844112110|Camden Flats Baptist Church|38.9360|-80.8454|baptist|510 Kanawha Street|Glenville|WV|26351|(304) 462-5200|https://app.autobooks.co/pay/camden-flats-baptist-church
+w848552323|Glenville Seventh Day Adventist Church|38.9588|-80.8077|adventist|2667 US-33|Glenville|WV|26351|(304) 462-4647|https://glenvillewv.adventistchurch.org/
 w848552357|Newfound Freedom Baptist Church|38.9583|-80.7840|baptist||Glenville|WV
 w848552363|Stewart Creek Church|38.9578|-80.7833|||Glenville|WV
 w848552520|Otterbein Church|38.9298|-80.7913|||Glenville|WV
 w854777282|Hiney Church|38.9677|-80.7415||843 Hiney Hill Road|Linn|WV|26351
-w858347728|First Baptist Church of Burnsville|38.8605|-80.6653|baptist||Burnsville|WV
+w858347728|First Baptist Church of Burnsville|38.8605|-80.6653|baptist|431 Burnsville Rd|Burnsville|WV|26335|(304) 853-2883
 w858347743|Little Kanawha Independent Church|38.8702|-80.6766|nondenom||Burnsville|WV
 w866732905|Baldwin Church|38.9693|-80.7555|||Glenville|WV
 w909830308|Dawson Baptist Church|38.9151|-80.8670|baptist||Glenville|WV
 w912517007|Upper Ellis Church|38.9633|-80.7230|||Sand Fork|WV
-w912517219|Sand Fork Baptist Church|38.9124|-80.7496|baptist||Sand Fork|WV
+w912517219|Sand Fork Baptist Church|38.9124|-80.7496|baptist|Gilmer St|Sand Fork|WV|26430|(304) 462-5393
 w916486250|Duskcamp Church|38.8813|-80.7713|||Sand Fork|WV
 w918863477|Rhodes Chapel|38.8700|-80.8259|||Glenville|WV
 w919538572|Mount Carmel Baptist Church|38.8173|-80.8916|baptist||Normantown|WV
-w931637015|Horizons Church|38.9373|-80.8183|||Glenville|WV
-w932110979|Sugar Creek Church|38.6574|-80.8029|||Gassaway|WV
+w931637015|Horizons Church|38.9373|-80.8183||75 Fairground Rd|Glenville|WV|26351|(304) 804-2108|https://www.horizonschurch.net/
+w932110979|Sugar Creek Church|38.6574|-80.8029|baptist|2409 Elk River Rd|Gassaway|WV|26624|(304) 364-9007|http://sugarcreekbaptistchurch1.placeweb.site
 w936141033|Job's Temple|38.9321|-80.9616|||Glenville|WV
-w936141036|Kanawha Drive Church|38.9538|-80.9037|||Glenville|WV
+w936141036|Kanawha Drive Church|38.9538|-80.9037|baptist|4737 WV-5|Glenville|WV|26351
 w940045900|Crooked Run Community Church|38.8994|-80.8732|nondenom||Glenville|WV
 w960849100|Shiloh Church|38.8998|-80.8917|||Glenville|WV
-w979317269|Marlinton Presbyterian Church|38.2236|-80.0950|presbyterian||Marlinton|WV
+w979317269|Marlinton Presbyterian Church|38.2236|-80.0950|presbyterian|815 2nd Ave|Marlinton|WV|24954|(304) 799-6145|http://www.pcusa.org/
 w993992253|Straight Fork Church|38.8359|-80.3918|||Buckhannon|WV

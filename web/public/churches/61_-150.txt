@@ -1,29 +1,240 @@
-n13012599598|Chapel of Our Lady of Providence|61.1891|-149.8195|catholic|3200 Providence Drive|Anchorage|AK|99508|(907) 212-2990
+n13012599598|Chapel of Our Lady of Providence|61.1891|-149.8195|catholic|3200 Providence Drive|Anchorage|AK|99508|(907) 212-2990|https://www.providence.org/locations/ak/alaska-medical-center/chapel-and-spiritual-care
 n13015913704|Blessed Theodore Romzha Ruthenian Catholic Mission|61.5894|-149.4187|catholic|1201 East Bogard Road|Wasilla|AK|99654
 n13746758846|Iglesia Mision de Dios|61.1815|-149.8413|||Anchorage|AK||(907) 646-7836||||es
-n13902814005|St. Mary's Episcopal Church|61.1800|-149.8391|episcopal||Anchorage|AK
-n14232685013|Mat-Su Evangelical Covenant Church|61.5855|-149.3188||5201 East Mayflower Lane|Wasilla|AK|99654
-n3833423804|King of Kings Evangelical Lutheran Church|61.5974|-149.4502|lutheran||Wasilla|AK|99654
+n13902814005|St. Mary's Episcopal Church|61.1800|-149.8391|episcopal|2222 E Tudor Rd|Anchorage|AK|99507|(907) 563-3341|http://www.GodsView.org/
+n14232685013|Mat-Su Evangelical Covenant Church|61.5855|-149.3188||5201 East Mayflower Lane|Wasilla|AK|99654|(907) 373-2322|http://www.matsucovenant.org/
+n3833423804|King of Kings Evangelical Lutheran Church|61.5974|-149.4502|lutheran|1601 N Lucille St|Wasilla|AK|99654|(907) 376-7771|http://kingofkingswasilla.com/
+o100799603200728|Immanuel Baptist Church|61.1594|-149.8645|baptist|6748 Old Seward Hwy|Anchorage|AK|99518|(907) 344-3112|http://www.ibcalaska.org/
+o100851183455467|ChangePoint MatSu|61.6213|-149.4358||615 E Strathclyde Ln|Wasilla|AK|99654|(907) 646-4821|https://changepointalaska.com/matsu
+o101129806905358|Faith Encounter Church (MCA FE)|61.1101|-149.7459||12230 Hillside Dr|Anchorage|AK|99507|(907) 330-2109|https://www.mcaonline.org/locations-service-times
+o101390586996508|Alaska Church of God|61.1906|-149.8570|pentecostal|1348 Bennington Dr|Anchorage|AK|99508|(907) 272-4847|http://akcog.com/
+o101492043596442|Iglesia cristiana Rios de Gloria Rivers of Glory Church|61.1814|-149.8486||4317 Macinnes St|Anchorage|AK|99508|(907) 903-6814||||es
+o102232394767651|Palmer Highway Church of God|61.6073|-149.1076|pentecostal|349 E Arctic Ave|Palmer|AK|99645|(907) 745-4213|http://www.palmerhighwaychurchofgod.com
+o103028317073727|Meadow Lakes Baptist Church|61.5893|-149.6313|baptist|765 Pittman Rd|Wasilla|AK|99654|(907) 232-5477|http://meadowlakesbaptist.com/
+o104102310289465|God's Greater Holy Temple|61.1064|-149.8598||12601 Old Seward Hwy|Anchorage|AK|99515|(907) 561-8129|http://godsgreaterholytemple.placeweb.site
+o104458035754386|Grace Bible Church|61.5638|-149.2793|nondenom|6901 E Blue Lupine Dr|Palmer|AK|99645|(907) 315-6578|https://www.gracebibleak.com/
+o106751482173784|Midnight Sun Chapel|61.2403|-149.8552||7137 Fighter Dr|Anchorage|AK|99506|(907) 552-5762
+o107402839896166|King's Way Ministry Center|61.3134|-149.5397||10336 E Eagle River Loop Rd|Eagle River|AK|99577|(907) 694-4070|http://www.kingswayministrycenter.org
+o108634368082344|First Presbyterian Church|61.2123|-149.8945|presbyterian|616 W 10th Ave|Anchorage|AK|99501|(907) 272-6411|http://firstpresanchorage.org/
+o109869749386499|Refuge City Church|61.2125|-149.8858||204 W 10th Ave|Anchorage|AK|99501
+o110089527371485|Delta Presbyterian Faith Lutheran Church|61.2033|-149.8446|lutheran||Anchorage|AK||(907) 895-4322|https://dpflc.org/
+o111680239690164|Mountain View Community Church|61.2245|-149.8005|nondenom|4301 Mountain View Dr A|Anchorage|AK|99508|(907) 279-1244|http://bgcalaska.org
+o11190092508607|Church on the Rock Wasilla|61.5849|-149.5403||3571 W Machen Rd|Wasilla|AK|99623|(907) 373-7910|http://churchak.org/
+o112047918554696|Church of the Nazarene|61.3207|-149.5739|nazarene|11050 Cross Dr|Eagle River|AK|99577|(907) 694-9423|http://www.ernaz.org/
+o11213256064738|Pioneer Christian Fellowship|61.5704|-149.3796||2700 E Broadview Ave|Wasilla|AK|99654|(907) 373-3615
+o112399256158937|First Native Baptist Church|61.2193|-149.8686|baptist|802 E 3rd Ave|Anchorage|AK|99501|(907) 272-5547|http://www.tcotnalaska.org
+o113540741675547|Arctic Warrior Chapel|61.2533|-149.6979||3 Headquarters Loop|Anchorage|AK|99505|(907) 552-5762
+o115367424561981|Lazy Mountain Bible Church|61.6115|-149.0489|nondenom|16005 E Shawn Dr|Palmer|AK|99645|(907) 745-2611|http://www.lzymtn.com/
+o117757586075892|Northstar Missionary Baptist Church|61.3142|-149.5738|baptist|10333 VFW Rd|Eagle River|AK|99577|(907) 240-3780
+o119513118572531|Sanctuary of Anchorage|61.2068|-149.8077||1565 Bragaw St|Anchorage|AK|99508|(907) 267-9113
+o120026251638620|AK Bridge of Hope Apostolic Center|61.4066|-149.4505|pentecostal|20640 Chapel Dr|Chugiak|AK|99567|(907) 688-2242|http://www.akbridgeofhope.com/
+o120190669704292|Community of Christ - Mat-Su Valley|61.6032|-149.1163||415 S Bailey St|Palmer|AK|99645|(907) 671-6217|https://www.cofchrist-gpnw.org/alaska.html
+o120872464999270|First Church of Christ, Scientist|61.5872|-149.5543||4101 Wesseling Cir|Wasilla|AK|99623|(907) 373-6470|http://www.christianscience.com/
+o121352017831203|Free Methodist Church|61.2173|-149.7943|methodist|4607 E 6th Ave|Anchorage|AK|99508|(907) 333-6085|http://www.anchoragefreemethodist.com
+o123680190964616|Trailside Church|61.1371|-149.7860||Abbott Road|Anchorage|AK|99507|(907) 349-1924|http://www.trailsidecommunitychurch.org
+o124006273766838|Christ Temple Apostolic|61.2079|-149.8857|pentecostal||Anchorage|AK||(907) 338-0454|https://www.paypal.com/donate/
+o12904606141757|Grace Alliance Church of Anchorage|61.1440|-149.8887||514 W Dimond Blvd|Anchorage|AK|99515
+o136512808744285|Church of God of Prophecy South Anchorage|61.2270|-149.8004|pentecostal|403 N Hoyt St|Anchorage|AK|99508|(907) 279-5958|http://Cogop.org/
+o137349225341360|Anchorage Grace Church|61.1081|-149.8187||12407 Pintail St|Anchorage|AK|99516|(907) 345-3741|http://anchoragegrace.org/
+o140154433432291|RCCG Christ-Centered Mission|61.1840|-149.8671||4007 Old Seward Hwy Ste 700|Anchorage|AK|99503|(301) 395-0990|http://www.christcenteredmission.org/
+o141145372531887|The Ark of Hope Filipino Christian Church|61.1749|-149.8915||Inter Plaza Mall|Anchorage|AK|99518|(907) 310-4774|http://www.aohfcc.org/
+o142383819738833|King's Alaska|61.5718|-149.3654||3301 E Parks Hwy|Wasilla|AK|99654|(907) 205-5050|https://wasilla.kingsalaska.com/
+o142748488243267|Anchorage Onnuri Church|61.1769|-149.8678||4801 Old Seward Hwy #100|Anchorage|AK|99503|(907) 569-9191|http://vision.onnuri.org/anc
+o142900601125638|New Testament Christian Church|61.2139|-149.7350||7800 Old Harbor Ave|Anchorage|AK|99504|(907) 404-8956|http://www.myntcc.org/anchorageak
+o144176347772659|Open Door Baptist Church of Anchorage|61.1814|-149.8486|baptist|4317 MacInnes Street|Anchorage|AK|99508|(907) 744-0517|http://opendooranchorage.org/
+o146513728429197|Radiant Church Mat-Su Valley|61.5887|-149.1671||1150 N France Rd|Palmer|AK|99645|(907) 687-4204|http://radiantchurchmatsu.org/
+o146543426093892|Family Life Church Alaska|61.5770|-149.4845||1300 W Lake Lucille Dr|Wasilla|AK|99654||https://linktr.ee/familylifechurchalaska
+o146738960499579|Church on the Rock|61.6109|-149.1245||619 Scott Rd|Palmer|AK|99645|(907) 373-7910|https://churchak.org/campus-palmer
+o149718339704458|Anchorage Free Life Church|61.1111|-149.8613||12101 Industry Way|Anchorage|AK|99515|(907) 563-2332
+o150475496868075|Covenant Bible Church|61.6084|-149.1178|nondenom|234 W Beaver Ave|Palmer|AK|99645|(907) 745-7600|http://www.covenantbiblechurch.com/
+o150851162288571|Christ Church Episcopal|61.1235|-149.7865|episcopal|5101 O'Malley Rd|Anchorage|AK|99507|(907) 345-7914|http://Christchurchanchorage.org/
+o151268392236946|Embassy Christian Center Alaska|61.3128|-149.5229||19253 2nd St|Eagle River|AK|99577|(907) 406-5398|https://www.embassychristiancenterak.com/
+o151535692728261|Changepoint Church|61.1333|-149.8357||2511 Sentry Dr|Anchorage|AK|99507|(907) 344-7780|http://www.changepointalaska.com
+o151920344802365|Abundant Life Ministries|61.2221|-149.7284||8138 Peck Ave|Anchorage|AK|99504|(907) 338-2374|http://www.abundantlifeak.net
+o152774429355609|Church of God of Prophecy South Anchorage|61.1380|-149.9448|pentecostal|3541 W Dimond Blvd|Anchorage|AK|99502|(907) 227-1746|http://Cogop.org/
+o152937571652411|Heavenly Favor Ministries|61.1831|-149.8840||4141 B St STE 207|Anchorage|AK|99502|(907) 230-6940
+o15299871350698|Radiant Church - Anchorage|61.1618|-149.8549||6511 Brayton Dr|Anchorage|AK|99507|(907) 244-9333|http://radiantanchorage.com
+o153405419695687|Calvary Community Church of God In Christ|61.1930|-149.7789|pentecostal|3012 Boniface Pkwy|Anchorage|AK|99504|(907) 337-0417
+o153738394095593|Christ Episcopal Church|61.1477|-149.8656|episcopal|929 E 81st Ave Ste 103|Anchorage|AK|99518|(907) 345-7914|https://www.christchurchanchorage.org
+o154908096337120|Anchorage Samoan Assembly of God|61.2257|-149.8092|pentecostal|3831 Richmond Ave|Anchorage|AK|99508|(907) 272-0644|http://ag.org
+o155284257804880|Iglesia Cristiana Pentecostes Movimiento Misionero Mundial|61.1838|-149.8961|pentecostal|700 W 41st Ave Ste 103|Anchorage|AK|99503|(907) 885-9363||||es
+o156378005622724|Mid Valley Christian Center|61.5715|-149.3300||1100 S Hay St|Wasilla|AK|99654|(907) 376-6445
+o158572706810318|Anchorage Church of Christ|61.2091|-149.8298|churchofchrist|2700 DeBarr Rd|Anchorage|AK|99508|(907) 272-7584|https://www.anccoc.org/
+o158645307816225|Christ Community Church|61.1300|-149.9204|nondenom|2222 W 100th Ave|Anchorage|AK|99515|(907) 349-4246|http://www.c3ak.com/
+o159399151433981|Northern Lights Baptist Church|61.2096|-149.8623|baptist|3800 W 80th Ave|Anchorage|AK|99502|(907) 248-4222|http://nlbcalaska.net
+o159664311497436|Fountain Of Christian Love Church|61.2100|-149.8918||1220 E St|Anchorage|AK|99501|(907) 250-5511|http://www.foclcministries.org/
+o160221120194327|Archdiocese of Anchorage-Juneau|61.2201|-149.8790|catholic|225 Cordova St|Anchorage|AK|99501|(907) 297-7700|http://aoaj.org/
+o160906031198967|앵커리지 제일 한인 장로교회 First Korean Presbyterian Church|61.1901|-149.9170|presbyterian|3300 Wyoming Dr|Anchorage|AK|99517|(907) 276-1082|http://fkpcak.org/|||ko
+o163619783119762|Voice of Christ JCCAK|61.2095|-149.8622||1120 E 13th Ave|Anchorage|AK|99501|(907) 538-9753
+o166232515178856|Good Shepherd Lutheran Church|61.5855|-149.4364|lutheran|501 E Bogard Rd|Wasilla|AK|99654|(907) 376-3522|http://www.goodshepluth.org/
+o167008896944780|Signet Ring Vocational Center|61.1986|-149.9058||2400 Spenard Rd|Anchorage|AK|99503|(907) 565-7777|https://signetringvocational.org/
+o168227080451420|Present Hope Church|61.3036|-149.4996||383 Industrial Way|Anchorage|AK|99501|(478) 397-7522|https://presenthope4u.com/
+o170908804100201|Spirit Life Fellowship|61.1514|-149.8593||1200 E 76th Ave #1212|Anchorage|AK|99518|(907) 522-9452|http://www.spiritlifeministry.net/
+o171056851436796|Journey Church AK|61.6149|-149.3270||3060 N Lazy Eight Ct|Wasilla|AK|99654|(704) 798-9090
+o171185557555441|Korean Baptist Church|61.2000|-149.7843|baptist|5144 E 22nd Ave|Anchorage|AK|99508|(907) 248-0691|https://www.akchurch.net|||ko
+o172859369157570|First Church of God Anchorage|61.1814|-149.8487|pentecostal|4317 Macinnes St|Anchorage|AK|99508|(907) 562-2431|http://www.1stchurch-anc.org
+o173879164258689|Northridge Church|61.2081|-149.7429||7440 Creekside Center Drive|Anchorage|AK|99504||https://northridgeak.churchcenter.com/registrations/events/3926680
+o174947570073418|Palmer Christian Church|61.6099|-149.1264||12850 Scott Rd|Palmer|AK|99645|(907) 745-7330|http://Palmerchristianchurch.org/
+o183572644967251|Island Revival|61.2126|-149.7499||1005 Ermine St|Anchorage|AK|99504|(907) 330-2108|http://islandrevival.org/
+o184050454471156|North Star Assembly|61.1925|-149.7791||3102 Boniface Pkwy|Anchorage|AK|99504|(907) 276-1768|http://ag.org
+o184116072122095|The Crossing Alaska|61.4038|-149.4695||22208 Birchwood Loop Rd|Chugiak|AK|99567|(907) 688-3222|http://www.crossingak.org/
+o18485161816636|Pioneer Peak Baptist Church|61.5334|-149.0388|baptist|4355 S Old Glenn Hwy|Palmer|AK|99645|(907) 745-7307|http://pioneerpeakbaptist.org/
+o188056028143796|St. Mark Lutheran Church (ELCA)|61.1915|-149.8388|lutheran|3230 Lake Otis Pkwy|Anchorage|AK|99508|(907) 276-6231|http://www.stmarkalaska.com/
+o188105195610466|Saint Alexis Chapel - Anchorage, Alaska|61.1738|-149.8609|||Anchorage|AK||(907) 830-0114
+o189486729200774|Hope of the City Church - Alaska|61.1956|-149.8796||207 E Northern Lights Blvd #125|Anchorage|AK|99503|(907) 727-3903|http://www.hotcc.org/alaska
+o190366761450321|First Samoan Congregational|61.1594|-149.8356|ucc|2563 E 68th Ave|Anchorage|AK|99507|(907) 522-2268
+o191191595402335|Apostolic Worship Center|61.5751|-149.6453|pentecostal|7700 Buttercup Dr|Wasilla|AK|99623|(907) 357-4818|http://AWCWasilla.org/
+o191264411962666|St. Christopher's Episcopal Church|61.2202|-149.7456|episcopal|7208 Duben Ave|Anchorage|AK|99504|(907) 333-5010|http://www.episcopalchurch.org/parish/st-christophers-episcopal-church-anchorage-ak
+o192516165419717|United Protestant Presbyterian Church|61.5983|-149.1081|presbyterian|713 S Denali St|Palmer|AK|99645|(907) 745-3822|http://www.palmerlogchurch.org/
+o192541913452512|Word of Faith Assembly|61.6013|-149.3573||3701 E Bogard Rd|Wasilla|AK|99654|(907) 373-3601|https://rumble.com/c/c-2934990
+o194313882505128|Chinese Gospel Church Anchorage|61.1413|-149.9547||4025 W 88th Ave|Anchorage|AK|99502|(907) 243-4375|https://www.alaskanazarene.org|||zh
+o194885763608968|Trailhead Wesleyan Church|61.5935|-149.2702|methodist|1320 N Double B St|Palmer|AK|99645|(907) 746-3447|http://www.trailheadak.org/
+o199861875988553|Mountain Coast Vineyard|61.1336|-149.8357|nondenom|2511 Sentry Dr|Anchorage|AK|99507|(907) 891-1156|http://mountaincoast.org/
+o202791693877664|Faith Bible Fellowship Church|61.5455|-149.8047|nondenom|14225 Kluane Dr|Wasilla|AK|99623|(907) 892-8545
+o204572148338555|Chugach Covenant Church|61.2175|-149.7220||525 Cherry St|Anchorage|AK|99504|(907) 764-3123|http://www.c3anchorage.org/
+o20524312353767|Christian Love Center|61.5797|-149.4352||600 E Railroad Ave|Wasilla|AK|99654|(907) 373-3601
+o205252280633564|Wasilla Lake Church of the Nazarene|61.5809|-149.3995|nazarene|2001 E Palmer-Wasilla Hwy|Wasilla|AK|99654|(907) 376-5439|http://www.wasillalakechurch.org/
+o205407239963524|Voice of Christ Full Gospel|61.2244|-149.8043|pentecostal|4101 Mountain View Dr|Anchorage|AK|99508|(907) 222-1890
+o206287935629563|Unity Spiritual Center of Anchorage|61.1589|-149.8579||1300 E 68th Ave|Anchorage|AK|99518|(907) 346-2824|https://www.patreon.com/UnityANC
+o206896048408643|Christian Church of Anchorage|61.1228|-149.8350||10800 Lake Otis Pkwy|Anchorage|AK|99516|(907) 522-6020|http://www.christianchurchofanchorage.com/
+o209080668570200|St David's Episcopal Church|61.6045|-149.4142|episcopal|2301 Wasilla-Fishhook Rd|Wasilla|AK|99654|(907) 373-0625|http://stdavidak.org/
+o209334430287281|Farm Loop Christian Center|61.6489|-149.1429||5900 Farm Loop Rd|Palmer|AK|99645|(907) 745-4851|http://farmloop.org/
+o209638721340904|Anchorage Second Mile Church|61.2081|-149.7332||Off Muldoon Road|Anchorage|AK|99504
+o209745131815014|Church of the Covenant|61.6032|-149.1164|baptist|415 S Bailey St|Palmer|AK|99645|(907) 746-2907
+o210781791325803|Center of Hope Cogic|61.2203|-149.8049|pentecostal|300 Klevin St|Anchorage|AK|99508|(907) 337-5841|http://centerofhopecogic.org/
+o212826408145482|Alaska Oriental Mission Church|61.1565|-149.8544||7093 Brayton Dr|Anchorage|AK|99507|(907) 561-1303|https://www.kcmusa.org/bbs/board.php
+o213488187213203|King's Eagle River|61.1923|-149.7353||7801 E 32nd Ave|Anchorage|AK|99504|(907) 622-5464|https://www.youtube.com/@kingsanchorage
+o214465870587104|Broken Mercy Fellowship|61.1888|-149.7400||3512 Robin St|Anchorage|AK|99504|(907) 338-5673
+o215253398775673|Mat-Su Christian Center|61.5828|-149.5730||270 N Suzanna St|Wasilla|AK|99654|(907) 357-0781|https://youtube.com/@Mat-Su_Christian_Center_AK
+o217416080358783|Centro Cristiano De Adoracion|61.1094|-149.8077||12310 Lorraine St|Anchorage|AK|99516|(907) 830-1630|https://www.instagram.com/ccaakchurch/
+o217635319435893|First Samoan United Methodist|61.2262|-149.7968|methodist|4501 Mountain View Dr|Anchorage|AK|99508|(907) 243-3080|http://firstsamoanumcak.com
+o219791449019253|Willow Creek Church|61.7751|-149.7214||10688 Willow Fishhook Rd|Willow|AK|99688|(907) 414-3510
+o220162606863961|Alaska Conference of Seventh-day Adventists|61.1226|-149.7681|adventist|6100 O'Malley Rd|Anchorage|AK|99507|(907) 346-1004|http://www.alaskaconference.org/
+o221261945435185|Grace and Peace Full Gospel Church|61.1545|-149.8350|pentecostal|7300 Lake Otis Pkwy|Anchorage|AK|99507|(907) 644-5618
+o221639115585763|Jesus Is Lord Church Of God|61.2198|-149.8583|pentecostal|1313 E 3rd Ave|Anchorage|AK|99501|(907) 306-3150
+o222265640173874|Great Land Christian Church - The Valley|61.6136|-149.4456||141 E Seldon Rd|Wasilla|AK|99654|(907) 406-0674|https://www.glccalaska.org/
+o224452417105101|Presbytery of Yukon|61.2123|-149.8947||616 W 10th Ave|Anchorage|AK|99501|(907) 276-0914|https://www.yukonpres.org/
+o227494786796593|St Juvenaly Orthodox Church Wasilla|61.5991|-149.5011|orthodox|962 S Hyer Rd|Wasilla|AK|99654|(907) 707-8252|http://stjuvenalywasilla.org/
+o2297801477186|Unite Church|61.1372|-149.8329||2626 Abbott Rd|Anchorage|AK|99507|(907) 349-9641|https://www.unitechurchak.org
+o230646564332844|Wasilla Community Church of God|61.5761|-149.3586|pentecostal|701 S Seward Meridian Pkwy|Wasilla|AK|99654|(907) 376-1565|http://www.wasillachurch.org/
+o231049423100981|Gateway Christian Fellowship|61.5999|-149.2190||E|Palmer|AK|99645|(907) 745-9001|https://linktr.ee/gcfak
+o237509998694616|Cliffside Community Chapel|61.1109|-149.8285||12130 Woodway Cir|Anchorage|AK|99516|(907) 345-9980|http://www.cliffside.org/
+o238681776897239|New Beginnings Faith AOG|61.2218|-149.7350|pentecostal|230 Muldoon Rd|Anchorage|AK|99504|(907) 248-5643|http://ag.org
+o240519217546249|Christ First United Methodist Church|61.5511|-149.5317|methodist|2635 S Old Knik Rd|Wasilla|AK|99654|(907) 376-3109|http://www.christfirstumc.com
+o241527739276029|Iglesia Pentecostal Misionera|61.1688|-149.8685|pentecostal|5700 Old Seward Hwy #104|Anchorage|AK|99518|(907) 258-3886||||es
+o24368873327724|Wasilla Samoan Assembly of God|61.5729|-149.4456|pentecostal|990 S Check St Unit C|Wasilla|AK|99654|(907) 376-5732|http://www.ag.org/
+o249097391451150|Redeemer United Reformed Church|61.0995|-149.8523|reformed|1612 Oceanview Dr|Anchorage|AK|99515|(475) 325-1517|http://www.akredeemer.org/
+o249143861530861|New day christian center|61.1795|-149.8898||4400 Business Park Blvd b22|Anchorage|AK|99503|(907) 350-4188
+o249621009222955|First United Pentecostal Church|61.3480|-149.5480|pentecostal|14121 Old Glenn Hwy|Eagle River|AK|99577|(907) 696-1111|http://www.upci.org/
+o249787418588919|Iglesia La Casa del Alfarero|61.1680|-149.8808||155 E Potter Dr|Anchorage|AK|99518|(337) 322-9172||||es
+o250057973644247|First Presbyterian Church of Wasilla|61.5886|-149.4156|presbyterian|1375 E Bogard Rd|Wasilla|AK|99654|(907) 376-5053|http://firstpreswasilla.org/
+o250405879726207|St. Andrew's Anglican Church of Anchorage|61.1913|-149.8389|episcopal|3230 Lake Otis Pkwy|Anchorage|AK|99508|(907) 868-2555|http://standrewsak.com/
+o250517145394342|Sunny Knik Chapel|61.4556|-149.7383||10774 S Knik-Goose Bay Rd|Wasilla|AK|99623|(907) 376-8777
+o251221005783090|Arctic Grace Bible Church Anchorage|61.1815|-149.7872|nondenom|70 Driftwood Ave|Anchorage|AK|99504|(907) 301-3900
+o253311807572110|Life Spring Bible Church|61.2090|-149.7944|nondenom|4600 Debarr Rd Ste 301|Anchorage|AK|99508|(907) 222-0850
+o255361684049505|Sanctuary Bible Church|61.5747|-149.6627|nondenom|8436 Swan Cir|Wasilla|AK|99623|(907) 982-6474
+o255801671056604|The Great Land Christian Church|61.1898|-149.8337||2400 W Campus Dr|Anchorage|AK|99508|(907) 375-8930|http://www.glccalaska.org/
+o257184210380192|Resurrection Chapel|61.1218|-149.7502||10980 Hillside Dr|Anchorage|AK|99507
+o259427923276036|Glad Tidings Full Gospel|61.5985|-149.4824|pentecostal|1700 N Lucus Rd|Wasilla|AK|99654|(907) 376-2302
+o259782610000491|Alaska Baptist Resource Network|61.1229|-149.8485|baptist|1750 O'Malley Rd|Anchorage|AK|99507|(907) 344-9627|http://www.alaskabrn.com/
+o260137996486489|St Nicholas of Myra Byzantine Catholic Church|61.5882|-149.4171|catholic|1201 E Bogard Rd|Wasilla|AK|99654|(907) 277-6731
+o261131376399465|Big Lake Baptist Church|61.5749|-149.7249|baptist|10864 W Parks Hwy|Houston|AK|99652|(907) 892-6646|http://www.biglakebaptist.com/
+o261431470805474|Northgate Alaska Church|61.6136|-149.3484||2991 Tait Dr|Wasilla|AK|99654|(907) 864-6701|http://www.northgatealaska.com/
+o261876338822493|Bethel Chapel|61.2257|-149.8119||239 Price St|Anchorage|AK|99508|(907) 274-1324|http://www.BethelChapel.org/
+o265185604334091|Church of Christ Spring Brook|61.3355|-149.5541|churchofchrist|12733 Spring Brook Dr|Anchorage|AK|99577|(907) 694-9186|https://springbrookcoc.com/
+o267346402264146|Soldier's Chapel JBER|61.2533|-149.6978||3 Headquarters Loop|Anchorage|AK|99505|(907) 384-1461|https://www.archdioceseofanchorage.org/locations/jber-soldiers-chapel
+o267429731560750|Response Church|61.2174|-149.8722||630 E 5th Ave|Anchorage|AK|99501|(213) 290-4711|http://www.responsechurch.org/
+o269068644864559|River in the Desert Community Church|61.2065|-149.7321|nondenom|1560 Abbas Cir|Anchorage|AK|99504|(907) 227-8683
+o269870871632676|The Church of God-Anchorage|61.1955|-149.8794|pentecostal|207 E Northern Lights Blvd #100|Anchorage|AK|99503|(907) 947-7916|http://tcogalaska.org/
+o270103793504219|Lighthouse Christian Fellowship|61.2300|-149.8710||629 Hollywood Dr|Anchorage|AK|99501|(907) 272-2252|http://LCFAlaska.org/
+o272097813701498|Valley Reformation Church|61.5569|-149.4019||1887 E Fairview Loop|Wasilla|AK|99654|(907) 841-1021|https://valleyfellowshipak.com/
+o273021572891766|Good News Anchorage Church|61.1987|-149.9023||1020 W Fireweed Ln|Anchorage|AK|99503|(907) 258-9987
+o273263988408989|Iglesia De Dios Betel|61.2088|-149.8641||1009 E 14th Ave|Anchorage|AK|99501|(907) 272-2811|http://www.betelalaska.com/|||es
+o274466328699033|Church of Christ At Wasilla|61.6024|-149.3531|churchofchrist|2061 N Merciful Cir|Wasilla|AK|99654|(907) 373-5773|http://www.alaskavalleychurch.com
+o274702724086128|RCCG Anchor Of Nations|61.1083|-149.8625||1120 Huffman Rd #3|Anchorage|AK|99515|(907) 519-2446|https://anchorofnations.org/
+o274843344316363|St Therese, Patroness of Alaska Mission|61.1507|-149.9365||7653 Cranberry St|Anchorage|AK|99502
+o275321865822983|Mca Church North Campus|61.2122|-149.7496|||Anchorage|AK
+o277024197167349|Upper Room Fellowship Assemblies of God|61.1821|-149.9126|pentecostal|4263 Minnesota Dr|Anchorage|AK|99503|(907) 230-7330
+o277873095913676|Heritage Chapel|61.2451|-149.8167||9431 Luke Ave|Anchorage|AK|99506|(907) 552-5762
+o279222884691817|Dominion Ministries Church of God in Christ|61.1063|-149.8602|pentecostal|12601 Old Seward Hwy|Anchorage|AK|99515|(907) 770-7853|http://dominionministries.org
+o30266439763765|The Love of Jesus Ministry|61.1964|-149.8824||2607 A St|Anchorage|AK|99503
+o34330670948273|Yahweh Worship Center|61.3282|-149.5647||17034 N Eagle River Loop Rd|Anchorage|AK|99577|(907) 694-0400|http://www.ywcak.org/
+o36315690277712|Cornerstone Church|61.1263|-149.8532||10431 Brayton Dr|Anchorage|AK|99507|(907) 349-8442|http://www.akcornerstone.org/
+o3736656026612|First Samoan Apostolic Church of Anchorage|61.1914|-149.9350|pentecostal|3201 Turnagain St|Anchorage|AK|99517|(623) 889-1871|https://youtube.com/@FirstSamoanApostolicChurchofAn
+o40034974403260|Wasilla Christian Church|61.5578|-149.4820||2201 S Knik Goose Bay Rd|Wasilla|AK|99654|(907) 376-5576|http://www.wasillachristianchurch.org
+o40812170534958|Bereka Church|61.1585|-149.8574||1320 E 68th Ave|Anchorage|AK|99518|(907) 349-1422
+o41072753545989|Independent Baptist Church|61.5570|-149.7903|baptist|Big Lake Rd|Wasilla|AK|99654|(907) 892-7327|http://www.ibcbolingbrook.org
+o42191619829503|Victory Baptist Church|61.1802|-149.8324|baptist|2520 E Tudor Rd|Anchorage|AK|99507|(907) 868-7654|http://www.victorybaptist.us
+o4324316682042|Palmer Bible Church|61.6016|-149.1170|nondenom|203 W Dogwood Ave|Palmer|AK|99645|(907) 745-6033|http://www.fccalaska.com
+o43866228477941|Asian Bible Church|61.1075|-149.8179|nondenom|12407 Pintail St|Anchorage|AK|99516|(907) 929-6030|http://www.abc-ak.org/
+o44300663497902|Agape Fellowship|61.6145|-149.2992||6000 Bear Cub Ct|Wasilla|AK|99654|(907) 723-1787|http://agapefellowshipak.com/
+o44337039490872|Palmer United Methodist Church|61.6027|-149.1149|methodist|432 S Alaska St|Palmer|AK|99645|(907) 745-3109|http://www.palmerumc.com/
+o44617575196101|Clear Water Church|61.1227|-149.7805||10821 Totem Rd|Anchorage|AK|99516|(907) 727-1382|http://www.clearwater.church/
+o45135208262151|Valley Bible Church|61.6025|-149.2422|nondenom|1959 N Stringfield Rd|Palmer|AK|99645|(907) 863-3024|http://valleybibleak.org/
+o46571077043765|New Beginnings Ministries, Inc.|61.5987|-149.2252||1738 N Chet Cir|Palmer|AK|99645|(907) 745-6261|http://www.youtube.com/user/NewBeginningsAK
+o47569761988148|Divine Harvest|61.1979|-149.8779||320 E Fireweed Ln|Anchorage|AK|99503|(907) 770-1232|http://www.divineharvestcwc.org
+o48920530893543|White Fields Church|61.5843|-149.3290||4800 E Palmer-Wasilla Hwy|Wasilla|AK|99654|(907) 376-3784|https://whitefieldsalaska.com/
+o49658827006107|Alaska Revival Center A.R.C|61.1804|-149.8744||500 E Tudor Rd|Anchorage|AK|99503|(907) 333-2468|https://www.alaskarevivalcenter.com/
+o50142811017626|Revival Community Church|61.1839|-149.8963|nondenom|700 W 41st Ave Ste 101|Anchorage|AK|99503|(907) 575-6402
+o51134787694324|North Bear Street Baptist Church|61.6147|-149.2988|baptist|6000 E Bear Cub Ct|Wasilla|AK|99654|(907) 373-2164
+o51770374578964|Victory Christian Center|61.1668|-149.8658||907 E Dowling Rd|Anchorage|AK|99518|(907) 562-6222|http://victorychristiancenterak.com/
+o53830881291228|West Valley Church of the Nazarene|61.5697|-149.6938|nazarene|1300 S Ridgecrest Rd|Wasilla|AK|99654|(907) 892-0573
+o55238635722076|Bible Baptist Church|61.3971|-149.4622|baptist|19535 Old Glenn Hwy|Chugiak|AK|99567|(907) 688-9477|http://www.biblebaptistchugiak.org/
+o55389640304082|Grace Orthodox Presbyterian Church|61.5954|-149.3786|presbyterian|2851 E Bogard Rd|Wasilla|AK|99654|(907) 373-1536|http://www.AlaskaOPC.org/
+o57489732722623|House Of Judah Christian Worship Center|61.1434|-149.8933||750 W Dimond Blvd #201|Anchorage|AK|99515|(907) 563-6300|http://www.houseofjudahak.org/
+o60450034340393|Matanuska Assembly of God|61.6071|-149.1283|pentecostal|865 W Auklet Ave|Palmer|AK|99645|(907) 745-2540|http://www.matanuskaag.org/
+o63966152796396|Anchorage Wesleyan Nazarene Church|61.2215|-149.7255|nazarene|239 Zappa Pl|Anchorage|AK|99504|(907) 333-6625
+o65455697526777|Bethel Missionary Baptist Church|61.1441|-149.8888|baptist|514 W Dimond Blvd|Anchorage|AK|99515|(907) 344-3110|http://www.shiloh2000.com
+o67091029192617|Spokenword Fellowship|61.1440|-149.8210||8435 Rosalind St|Anchorage|AK|99507|(907) 522-6092|http://spokenwordfellowship.org
+o68127284497833|Lamb of God Lutheran Church|61.5929|-149.5108|lutheran|1221 N Church Rd|Wasilla|AK|99654|(907) 357-8077|http://www.loglcms.org/
+o68215127796502|Congregational Christian Church of American Samoa In Alaska|61.2243|-149.8074|ucc|3929 Mountain View Dr|Anchorage|AK|99508|(907) 279-0581
+o68631692862457|Zion Worship Center|61.2110|-149.7308||1251 Muldoon Rd Ste 154|Anchorage|AK|99504|(907) 830-5176|http://zionworshipcenter.org/
+o74767817298975|Kaleo Church|61.1363|-149.9156||1920 W Dimond Blvd K|Anchorage|AK|99515|(907) 312-2000|http://www.kaleoalaska.org/
+o7598121958272|Until That Day Church|61.3151|-149.5754||10440 W Frontage Rd|Anchorage|AK|99577|(907) 696-6062
+o76560209692647|Fairview Loop Baptist Church|61.5265|-149.5247|baptist|3118 W Fairview Loop|Wasilla|AK|99654|(907) 373-7729|http://fairviewloopbaptist.com/
+o76848098859609|New Song Covenant Church|61.1461|-149.8615||8225 Spring St|Anchorage|AK|99518|(907) 223-2101|http://www.newsongcovak.weebly.com
+o77023648713482|Crosspoint Community Church|61.1364|-149.9157|nondenom|1920 W Dimond Blvd|Anchorage|AK|99515|(907) 868-5147|http://www.crosspointcommunity.com
+o80058315714124|Lily of the Valley Ministry|61.1971|-149.8706||606 E Fireweed Ln|Anchorage|AK|99503
+o81553257578594|Korean Open Door Presbyterian Church|61.1460|-149.8610|presbyterian|8200 Briarwood St|Anchorage|AK|99518|(907) 344-6446|http://www.mscskopc.com|||ko
+o81939006149007|Prince of Peace Mennonite Church|61.1214|-149.7483|mennonite|10980 Hillside Dr|Anchorage|AK|99507|(907) 346-2909|http://www.popmc.org
+o82905377059786|Rise Chapel|61.5783|-149.4407||591 S Knik Goose Bay Rd|Wasilla|AK|99654|(907) 373-2484|http://www.risechapel.com
+o83917697345393|Pioneer Baptist Church of Wasilla|61.6106|-149.6386|baptist|2692 N Theodore Dr|Wasilla|AK|99623|(907) 203-3407|http://www.pbcwasilla.org/
+o84186044788000|Anchorage Korean Full Gospel Church|61.1378|-149.8495|pentecostal|1781 Academy Dr|Anchorage|AK|99507|(907) 344-0045|http://anchoragekoreanfullgospel.placeweb.site|||ko
+o85910018709705|Iglesia ni Cristo [Alaska] - South Anchorage (rented hall)|61.1465|-149.8613||8225 Spring St|Anchorage|AK|99518|(907) 344-7625||||es
+o86239273676916|Trinity Lutheran Church|61.5997|-149.1900|lutheran|10355 E Palmer-Wasilla Hwy|Palmer|AK|99645|(907) 745-0726|http://www.trinitylutheranak.org
+o8878948217814|Peace Lutheran Church|61.3247|-149.5442|lutheran|11555 Birch Hills Dr|Eagle River|AK|99577|(907) 694-3456|http://www.peacechurchak.com/
+o89128136780182|God's Family Church|61.1814|-149.8486||4317 MacInnes Street|Anchorage|AK|99508|(907) 717-9080|http://www.godsfamilyalaska.org/
+o89670181622884|Eagle River Presbyterian Church|61.3369|-149.5647|presbyterian|12836 Old Glenn Hwy|Eagle River|AK|99577|(907) 694-5753|http://www.erpresbyterian.org
+o9043719119444|Aurora Baptist Church|61.1482|-149.9500|baptist|3800 W 80th Ave|Anchorage|AK|99502|(907) 248-4222
+o92845876931118|Valley View Baptist Church|61.3174|-149.5370|baptist|10750 Sun Beau Dr|Eagle River|AK|99577|(907) 694-7736
+o94281454651195|Harvest Christian Fellowship|61.3276|-149.5628|pentecostal|17108 Hanson Dr|Anchorage|AK|99577|(907) 694-9395|http://www.hcfak.com/
+o94341265663180|Palmer House of Prayer|61.6068|-149.1143||105 E Arctic Ave|Palmer|AK|99645|(907) 727-3442
+o94698390280372|Hilltop Assembly Of God|61.6448|-149.8657|pentecostal|19777 Parks Hwy|Houston|AK|99654|(907) 892-6225|https://www.youtube.com/channel/UCuR5oVX6bNXsk8EL7xyn3AQ
+o95018256800392|UBC|61.1814|-149.8261||4313 Wright St|Anchorage|AK|99508|(907) 562-2685|http://www.ubcanchorage.com/
+o97830224675111|New Chance Church|61.2071|-149.8876||3300 Wyoming Dr|Anchorage|AK|99517|(907) 538-5208|https://linktr.ee/new_chance_church
+o97900806197963|Beautiful Savior Lutheran Church|61.1475|-149.8927|lutheran|8100 Arctic Blvd|Anchorage|AK|99518|(907) 522-3899|http://www.bslc.org/
+o99061119377856|Wildwood Bible Church|61.3277|-149.5677|nondenom|16832 Hanson Dr|Eagle River|AK|99577|(907) 694-2089|http://www.wildwoodak.org/
+o99689235433008|SonRise Community Church|61.2263|-149.8086|nondenom|300 N Bragaw St|Anchorage|AK|99508|(907) 279-4316|http://sonrisecommunity.church/
 r20307369|Jewel Lake Parish|61.1527|-149.9504|nondenom|3833 Strawberry Road|Anchorage|AK|99502|(907) 243-2146|http://jewellakeparish.org/
 r20307371|Saint Benedict Catholic Church|61.1470|-149.9529|catholic|8110 Jewel Lake Road|Anchorage|AK|99502|(907) 243-2195|https://www.stbenedictsak.com/
-r21101294|Hillside O'Malley Seventh-day Adventist Church|61.1226|-149.7703|adventist||Anchorage|AK|99507|(907) 346-3244|https://www.omalleysda.com/
-w1000908798|Praise Temple|61.2310|-149.8744|nondenom||Anchorage|AK|99501|(907) 258-9682|https://www.instagram.com/praisetemplealaska/
-w1028268054|Creekside Church|61.5579|-149.4821|nondenom|2201 South Knik-Goose Bay Road|Wasilla|AK|99654||https://creeksideak.com/
-w1036189354|First Baptist Church|61.5897|-149.4142|baptist||Wasilla|AK
-w1036719590|Heritage Baptist Church|61.6137|-149.3518|baptist||Wasilla|AK
-w1037823008|Word of Life Church|61.5821|-149.4900|||Wasilla|AK
+r21101294|Hillside O'Malley Seventh-day Adventist Church|61.1226|-149.7703|adventist|6000 O'Malley Rd|Anchorage|AK|99507|(907) 346-3244|https://www.omalleysda.com/
+w1000908798|Praise Temple|61.2310|-149.8744|nondenom|855 E Loop Rd|Anchorage|AK|99501|(907) 258-9682|https://www.instagram.com/praisetemplealaska/
+w1028268054|Creekside Church|61.5579|-149.4821|nondenom|2201 South Knik-Goose Bay Road|Wasilla|AK|99654|(907) 376-5576|https://creeksideak.com/
+w1036189354|First Baptist Church|61.5897|-149.4142|baptist|900 N Leatherleaf Loop|Wasilla|AK|99654|(907) 376-4668|http://fbcwasilla.com
+w1036719590|Heritage Baptist Church|61.6137|-149.3518|baptist|4001 E Darrington Village Ave|Wasilla|AK|99654|(907) 354-2942
+w1037823008|Word of Life Church|61.5821|-149.4900||1531 W Nicola Ave|Wasilla|AK|99654|(907) 357-9673|https://www.wordoflifeak.com/
 w1052521696|Radiant Church|61.6503|-149.2542|||Palmer|AK
-w1084938073|Chugiak Baptist Church|61.4081|-149.4341|baptist||Peter's Creek|AK|99567|(907) 688-3442|https://www.chugiakbaptistalaska.org/
+w1084938073|Chugiak Baptist Church|61.4081|-149.4341|baptist|24007 Ski Rd|Peter's Creek|AK|99567|(907) 688-3442|https://www.chugiakbaptistalaska.org/
 w1187860027|Emmanual Evangelical Church|61.6485|-149.4603|||Wasilla|AK
 w1212370373|Assembly of God|61.1777|-149.8765|pentecostal|4739 Denali Street|Anchorage|AK|99508|(907) 231-7238
 w1212627862|EastGate United Pentecostal Church|61.2200|-149.8243|pentecostal|3001 Mountain View Drive|Anchorage|AK|99501|(907) 278-2008|http://eastgateupci.info|Su 14:00-17:00; We 19:00-21:00
 w1282592734|Alaska Laestadian Lutheran Church|61.5550|-149.4216|lutheran||Wasilla|AK
 w1312137720|The Church of the Nations|61.2133|-149.8681|nondenom||Anchorage|AK|99501||http://www.tcotnalaska.org/
-w1312346895|Seed of Faith "Sinapi"|61.2307|-149.8725|pentecostal|East Loop Road|Anchorage|AK|99501|(907) 332-3542
+w1312346895|Seed of Faith "Sinapi"|61.2307|-149.8725|pentecostal|East Loop Road|Anchorage|AK|99501|(907) 332-3542|http://ag.org
 w1312346896|Iglesia ni Cristo|61.2105|-149.7619|other|L2 Debarr Road|Anchorage|AK|99504|(907) 229-0873|https://directory.iglesianicristo.net/districts/alaska|||es
-w1312346897|Grace & Peace Full Gospel Church|61.1776|-149.8715|nondenom||Anchorage|AK|99503|(907) 770-3881|http://www.akgraceandpeace.com/
+w1312346897|Grace & Peace Full Gospel Church|61.1776|-149.8715|nondenom|4750 Gambell St|Anchorage|AK|99503|(907) 770-3881|http://www.akgraceandpeace.com/
 w1312346898|Good Samaritan Church of Jesus Christ|61.1898|-149.8985|nondenom|3400 Arctic Boulevard|Anchorage|AK|99503|(907) 884-8452|https://m.facebook.com/farnorthgsc.alaska/
-w131386861|Mountain City Church|61.1960|-149.7601|baptist||Anchorage|AK|99504|(907) 333-6535|https://mountaincity.church/
+w131386861|Mountain City Church|61.1960|-149.7601|baptist|6401 E Northern Lights Blvd|Anchorage|AK|99504|(907) 333-6535|https://mountaincity.church/
 w1321723839|El Shaddai Assembly of God|61.2109|-149.8728|pentecostal|611 E 12th Ave|Anchorage|AK|99501|(907) 677-3630
 w1321723840|Samoan in Alaska Community Center|61.1780|-149.8717||4700 Gambell Street|Anchorage|AK|99503|(907) 343-9826
 w1321723841|Wings of Love Ministry|61.2234|-149.7351||110 Muldoon Road|Anchorage|AK|99504|(907) 290-9744
@@ -31,157 +242,157 @@ w1329372973|Agape Victory Church|61.2082|-149.8684||1413 Hyder Street|Anchorage|
 w1332727186|Alaska Stigma Presbyterian Church|61.1526|-149.8654|presbyterian||Anchorage|AK||(907) 230-0096|https://www.akspc.org/main/main.html
 w135149709|Baxter Road Bible Church|61.1877|-149.7645|nondenom|941 E Dowling Rd|Anchorage|AK|99504|(907) 562-3238|https://www.abcanchorage.org/
 w1416011043|Our Lady of the Lake Catholic Church|61.5343|-149.8248|catholic|4275 South Oscar Anderson Road|Big Lake|AK|99652|(907) 892-6492|https://www.facebook.com/OLOLBiglakeak/
-w181379138|Change Point|61.1606|-149.9047|nondenom||Anchorage|AK|99518|(907) 646-4800|https://changepointalaska.com/
+w181379138|Change Point|61.1606|-149.9047|nondenom|6689 Changepoint Dr|Anchorage|AK|99518|(907) 646-4800|https://changepointalaska.com/
 w212703190|Cathedral of the Holy Family|61.2173|-149.8980|catholic|800 West Fifth Avenue|Anchorage|AK|99501|(907) 276-3455|https://holyfamilyalaska.org/
 w256645891|Gloria Dei Lutheran Church|61.1441|-149.9507|lutheran|8427 Jewel Lake Road|Anchorage|AK|99502|(907) 243-2301|https://gdlcanc.org/
 w285248755|First Baptist Church|61.2125|-149.9047|baptist|1100 West 10th Avenue|Anchorage|AK|99501|(907) 279-8481|http://www.firstbaptistanchorage.org/
 w304754957|Our Redeemer Lutheran Church|61.3873|-149.4869|lutheran|18444 Old Glenn Highway|Chugiak|AK|99567|(907) 688-2157|https://www.orlc-ak.org/
-w351463869|Independent Baptist Church of Anchorage|61.1597|-149.8482|baptist||Anchorage|AK|99507|(907) 562-3004|https://ibca-alaska.org/
-w352426727|Shiloh Missionary Baptist Church|61.6022|-149.1160|baptist||Palmer|AK
+w351463869|Independent Baptist Church of Anchorage|61.1597|-149.8482|baptist|1801 E 68th Ave|Anchorage|AK|99507|(907) 562-3004|https://ibca-alaska.org/
+w352426727|Shiloh Missionary Baptist Church|61.6022|-149.1160|baptist|505 S Bailey St|Palmer|AK|99645|(907) 745-5532|http://abcnbc-ak.org/Church/Details/5
 w352427026|Family Christian Center|61.6017|-149.1170||203 West Dogwood Avenue|City Of Palmer|AK
-w352624353|Tree of Life Church|61.5975|-149.1120||268 East Fireweed Avenue|Palmer|AK|99645||https://www.treeoflifepalmer.com/
+w352624353|Tree of Life Church|61.5975|-149.1120||268 East Fireweed Avenue|Palmer|AK|99645|(907) 746-5321|https://www.treeoflifepalmer.com/
 w352889562|St. John United Methodist Church|61.1239|-149.8482|methodist|1801 O'Malley Road|Anchorage|AK|99507|(907) 344-3025|https://stjohnanchorage.org/
-w389568887|Settlers Bay Community Church|61.5179|-149.6235|nondenom||Wasilla|AK
-w432173195|Kingdom Life Chuch|61.1309|-149.9041|nondenom||Anchorage|AK|99515|(907) 349-5433|https://anchoragecitychurch.org/
-w487850719|All Saints Episcopal Church|61.2149|-149.8930|episcopal||Anchorage|AK|99501|(907) 279-3924|http://www.allsaintsalaska.org/
+w389568887|Settlers Bay Community Church|61.5179|-149.6235|nondenom|6865 W Dewlap Cir|Wasilla|AK|99654|(907) 373-2293|https://sbccwasilla.com
+w432173195|Kingdom Life Chuch|61.1309|-149.9041|nondenom|1301 W 100th Ave|Anchorage|AK|99515|(907) 349-5433|https://anchoragecitychurch.org/
+w487850719|All Saints Episcopal Church|61.2149|-149.8930|episcopal|545 W 8th Ave|Anchorage|AK|99501|(907) 279-3924|http://www.allsaintsalaska.org/
 w488349612|First United Methodist Church|61.2139|-149.8967|methodist|W 9th Ave|Anchorage|AK|99501|(907) 272-2112|https://www.firstumcanchorage.org/
-w490202313|Shepard of The Hills|61.1155|-149.8052|lutheran||Anchorage|AK|99507|(907) 345-6129
+w490202313|Shepard of The Hills|61.1155|-149.8052|lutheran|11600 Elmore Rd|Anchorage|AK|99507|(907) 345-6129|http://shepherdak.com/
 w495673191|Saint Elizabeth Ann Seton Catholic Church|61.1093|-149.8275|catholic|2901 Huffman Road|Anchorage|AK|99516|(907) 345-4466|https://www.akseas.net/
-w495792130|Life Church|61.1096|-149.8105|nondenom||Anchorage|AK|99507|(907) 345-3749|https://www.lifechurch.site/
+w495792130|Life Church|61.1096|-149.8105|nondenom|12245 Jerome St|Anchorage|AK|99507|(907) 345-3749|https://www.lifechurch.site/
 w495794450|Chapel of the Cross Nazarene|61.1102|-149.7459|methodist|12230 Hillside Dr|Anchorage|AK|99507|(907) 345-4553|https://www.chapelnaz.org/
-w495796383|Korean United Methodist Church|61.1351|-149.8013|methodist||Anchorage|AK|99507|(907) 346-2886|https://www.umc.org/en/find-a-church/church?id=75734|||ko
+w495796383|Korean United Methodist Church|61.1351|-149.8013|methodist|9440 Carlson Rd|Anchorage|AK|99507|(907) 346-2886|https://www.umc.org/en/find-a-church/church?id=75734|||ko
 w495800679|St. Tikhon of Moscow Orthodox Church|61.0817|-149.8239|orthodox|15396 Old Seward Highway|Anchorage|AK|99516|(907) 240-1888|https://www.sainttikhon.org/|Sa 17:00-17:45; Su 09:00-10:45|w
-w495874354|Rabbit Creek Community Church|61.0838|-149.8179|baptist||Anchorage|AK|99516|(907) 345-7830|https://www.rabbitcreekchurch.net/
-w495875876|Trinity Presbyterian Church|61.1095|-149.8083|presbyterian||Anchorage|AK|99507|(907) 345-4823|https://www.trinityalaska.org/
-w496005534|Amazing Grace Lutheran Church|61.1223|-149.8032|lutheran||Anchorage|AK|99507|(907) 344-4317|https://www.amazinggracelutheranchurch.org/
+w495874354|Rabbit Creek Community Church|61.0838|-149.8179|baptist|3401 Rabbit Creek Rd|Anchorage|AK|99516|(907) 345-7830|https://www.rabbitcreekchurch.net/
+w495875876|Trinity Presbyterian Church|61.1095|-149.8083|presbyterian|12310 Lorraine St|Anchorage|AK|99507|(907) 345-4823|https://www.trinityalaska.org/
+w496005534|Amazing Grace Lutheran Church|61.1223|-149.8032|lutheran|10955 Elmore Rd|Anchorage|AK|99507|(907) 344-4317|https://www.amazinggracelutheranchurch.org/
 w496016903|Holy Transfiguration Greek Orthodox Church|61.1219|-149.8290|orthodox|2800 O'Malley Rd|Anchorage|AK|99507|(907) 344-0190|https://transfiguration.ak.goarch.org/
 w496594706|Salvation Army Korean Corp|61.0940|-149.8428|nondenom|2100 De Armoun Road|Anchorage|AK|99515|(907) 349-9080|https://anchoragekorean.salvationarmy.org/|||ko
-w496598404|New Grace Christian Church|61.1227|-149.7807|nondenom||Anchorage|AK|99507|(907) 868-1715|https://www.facebook.com/newgracechristian.org/
+w496598404|New Grace Christian Church|61.1227|-149.7807|nondenom|10821 Totem Rd|Anchorage|AK|99507|(907) 868-1715|https://www.facebook.com/newgracechristian.org/
 w496598460|Ridgeline Church|61.1235|-149.7865|nondenom|5075 O'Malley Rd|Anchorage|AK|99507|(907) 202-4476|https://www.ridgelinechurch.org/|Su 09:30-10:45
-w496598462|Hillside Baptist Church|61.1224|-149.7849|baptist||Anchorage|AK|99507|(907) 346-3050|https://hbc-ak.org/
+w496598462|Hillside Baptist Church|61.1224|-149.7849|baptist|5200 O'Malley Rd|Anchorage|AK|99507|(907) 346-3050|https://hbc-ak.org/
 w496609210|Christ Our Savior Lutheran Church|61.0994|-149.8522|lutheran|1612 Oceanview Drive|Anchorage|AK|99515|(501) 335-2849|https://coslc.ws/
 w496653633|Chapel by the Sea|61.0871|-149.8366|nondenom|14730 Turnagain Bluff Way|Anchorage|AK|99515|(907) 345-4424|https://chapelbythesea.com/
-w496905181|South Anchorage Assembly|61.1103|-149.8499|nondenom||Anchorage|AK|99507|(907) 345-4387|https://www.saachurch.org
+w496905181|South Anchorage Assembly|61.1103|-149.8499|nondenom|12101 Brayton Dr|Anchorage|AK|99507|(907) 345-4387|https://www.saachurch.org
 w497072690|Anchorage Family Church|61.1385|-149.8518|other|9101 Brayton Dr|Anchorage|AK|99507|(907) 301-4421|https://www.facebook.com/p/Anchorage-Family-Church-100076265793364/
 w510323441|Bible Baptist Church|61.6309|-149.8153|baptist||Houston|AK
 w524010377|Faith Lutheran Church|61.1733|-149.8391|lutheran|Lake Otis Pkwy|Anchorage|AK|99507|(907) 563-3499|https://www.faithalaska.com/
-w539546338|First Assembly of God|61.2074|-149.8881|methodist||Anchorage|AK|99501|(907) 276-1115|https://anchoragefirst.com/
+w539546338|First Assembly of God|61.2074|-149.8881|methodist|144 W 15th Ave|Anchorage|AK|99501|(907) 276-1115|https://anchoragefirst.com/
 w544839929|Saint Michael Catholic Church|61.5974|-149.1067|catholic|432 East Fireweed Avenue|Palmer|AK|99645|(907) 745-3229|http://st-mikesparish.org/
 w550319091|Saint Patrick Catholic Church|61.2013|-149.7326|catholic|2111 Muldoon Road|Anchorage|AK|99504|(907) 337-1538|https://st.patsak.org/
 w551913334|Saint Andrew Kim Korean Catholic Church|61.1553|-149.8359|catholic|7206 Lake Otis Parkway|Anchorage|AK|99507|(907) 333-5307|https://www.alaskakcc.com/|||ko
 w551913340|Blessed Sacrament Monastery|61.1561|-149.8330|catholic||Anchorage|AK|99507|(907) 344-3330|https://blessedsacramentmonastery.org/
 w568814323|Palmer Seventh-day Adventist Church|61.5716|-149.1466|adventist|2238 South Inner Springer Loop Road|Palmer|AK|99645|(907) 745-2260|http://www.palmersdachurch.org/
 w592832703|St. Innocent Orthodox Cathedral|61.2182|-149.7546|orthodox|401 Turpin Street|Anchorage|AK|99504|(907) 333-9723|https://www.sicanc.org/|Sa 18:00-18:45; Su 09:00-10:45|w
-w592895354|St. Nicholas Orthodox Church|61.4608|-149.3617|orthodox||Eklunta|AK|99567|(907) 688-6026|https://oca.org/parishes/oca-ak-eklsnc|Sa 17:00-17:45; Su 09:00-10:45|w
-w614559733|Palmer Pentecostal Church|61.6180|-149.1175|pentecostal||Palmer|AK
-w626057569|Immanuel Baptist Church|61.5737|-149.2550|baptist|7540 East Cottrell-Campus Drive|Palmer|AK|99645|(907) 745-0610
-w627305993|First Church of Christ Scientists|61.2089|-149.9030|other||Anchorage|AK|99501|(907) 373-6470|https://www.christianscienceanchorage.org/
-w627306171|Alaska District Church of the Nazarene|61.2100|-149.8923|nazarene||Anchorage|AK|99501|(907) 344-9454|https://alaskanazarene.org/
-w627306669|First Covenant Church|61.2109|-149.8870|||Anchorage|AK|99501|(907) 277-3322|https://www.anchoragefirstcovenant.com/
+w592895354|St. Nicholas Orthodox Church|61.4608|-149.3617|orthodox|Eklutna Village Rd|Eklunta|AK|99567|(907) 688-6026|https://oca.org/parishes/oca-ak-eklsnc|Sa 17:00-17:45; Su 09:00-10:45|w
+w614559733|Palmer Pentecostal Church|61.6180|-149.1175|pentecostal|235 Albrecht Ave|Palmer|AK|99645|(907) 745-8859|http://www.upci.org
+w626057569|Immanuel Baptist Church|61.5737|-149.2550|baptist|7540 East Cottrell-Campus Drive|Palmer|AK|99645|(907) 745-0610|http://ibcpalmer.org/
+w627305993|First Church of Christ Scientists|61.2089|-149.9030|other|1347 L St|Anchorage|AK|99501|(907) 373-6470|https://www.christianscienceanchorage.org/
+w627306171|Alaska District Church of the Nazarene|61.2100|-149.8923|nazarene|1220 E St|Anchorage|AK|99501|(907) 344-9454|https://alaskanazarene.org/
+w627306669|First Covenant Church|61.2109|-149.8870||1145 C St|Anchorage|AK|99501|(907) 277-3322|https://www.anchoragefirstcovenant.com/
 w627306915|Central Lutheran Church|61.2082|-149.8800|lutheran|1420 Cordova St|Anchorage|AK|99501|(907) 277-1622|https://www.centluth.org/
-w627308194|Anchorage Northside Seventh-day Adventist Church|61.2124|-149.8857|adventist|204 W 10th Ave|Anchorage|AK|99501|(907) 278-6278
+w627308194|Anchorage Northside Seventh-day Adventist Church|61.2124|-149.8857|adventist|204 W 10th Ave|Anchorage|AK|99501|(907) 278-6278|http://www.anchoragenorthside.net/
 w627308285|Greater Friendship Baptist Church|61.2099|-149.8664|baptist|E 13th Ave|Anchorage|AK|99501|(907) 272-4346|https://greaterfriendshipbaptist.org/
 w627700068|Faith Christian Community|61.1823|-149.9444|baptist|Wisconsin St|Anchorage|AK|99517|(907) 243-1777|https://www.faithak.com/
-w627701328|True North Church|61.2192|-149.7348|baptist||Anchorage|AK|99504|(907) 310-5334|https://www.truenorthalaska.com/legacy
-w627701330|Shiloh Baptist Church|61.2022|-149.8669|baptist||Anchorage|AK|99501|(907) 276-6673
+w627701328|True North Church|61.2192|-149.7348|baptist|382 Muldoon Rd|Anchorage|AK|99504|(907) 310-5334|https://www.truenorthalaska.com/legacy
+w627701330|Shiloh Baptist Church|61.2022|-149.8669|baptist|855 E 20th Ave|Anchorage|AK|99501|(907) 276-6673|https://www.shilohmbcalaska.org/
 w636713133|Wasilla SDA Church|61.6032|-149.4500|adventist|2101 North Lucille Street|Wasilla|AK|99654|(907) 373-2152|https://www.wasillaministries.org/
-w658555935|Lutheran Church of Hope|61.1961|-149.9196|lutheran||Anchorage|AK|99517|(907) 279-7714|https://www.hopeak.org/
+w658555935|Lutheran Church of Hope|61.1961|-149.9196|lutheran|1847 W Northern Lights Blvd|Anchorage|AK|99517|(907) 279-7714|https://www.hopeak.org/
 w674540354|Saint Anthony Catholic Church|61.2138|-149.8034|catholic|825 Klevin Street|Anchorage|AK|99508|(907) 333-5544|https://stanthonyak.org/
-w682016831|First Congregational Church of Anchorage|61.1948|-149.8339|ucc||Anchorage|AK|99508|(907) 272-8363|https://www.fccak.org/
+w682016831|First Congregational Church of Anchorage|61.1948|-149.8339|ucc|2610 E Northern Lights Blvd|Anchorage|AK|99508|(907) 272-8363|https://www.fccak.org/
 w683981208|Calvary Church|61.1480|-149.9498|other|3800 West 80th Avenue|Anchorage|AK|99502|(907) 243-8984|https://www.calvaryak.church/|Su 10:30; We 18:00
 w688217410|St. Herman Antiochian Orthodox Church|61.6616|-149.3336|orthodox|6988 En Dove Road|Wasilla|AK|99654|(907) 373-5254|https://www.sainthermanwasilla.org/|Sa 18:00-18:45; Su 10:00-11:45|w
 w688218519|St. Juvenaly and His Companion Orthodox Mission|61.5729|-149.2981|orthodox|962 South Hyer Road|Wasilla|AK|99567|(907) 444-8545|https://stjuvenalywasilla.org/|Sa 17:00-17:45; Su 09:00-10:45
 w688228765|St. John Orthodox Cathedral|61.3609|-149.5300|orthodox|18936 Monastery Drive|Chugiak|AK|99577|(907) 696-2002|https://stjohnalaska.org/|Sa 19:15-20:00; Su 10:00-11:45
-w726005931|Muldoon Community Assembly|61.2103|-149.7493|methodist||Anchorage|AK|99504|(907) 337-9495|https://www.mcaonline.org/
-w726005932|New Hope Baptist Church|61.2266|-149.8118|baptist||Anchorage|AK|99508|(907) 272-9315|https://www.newhopebaptistchurchak.org/
+w726005931|Muldoon Community Assembly|61.2103|-149.7493|methodist|7041 DeBarr Rd|Anchorage|AK|99504|(907) 337-9495|https://www.mcaonline.org/
+w726005932|New Hope Baptist Church|61.2266|-149.8118|baptist|333 Price St|Anchorage|AK|99508|(907) 272-9315|https://www.newhopebaptistchurchak.org/
 w726005933|Church of the Nazarene|61.1415|-149.9547|methodist|4025 Jewel Lake Road|Anchorage|AK|99502|(907) 243-2344|http://jlcn.org/
 w726005934|First Christian Methodist Church|61.1876|-149.8512|episcopal|MacInnes Street|Anchorage|AK|99508|(907) 563-7044|https://www.firstcmechurch.com/
 w76096546|Saint Nicholas of Myra Byzantine Catholic Church|61.2008|-149.8984|catholic|2200 Arctic Boulevard|Anchorage|AK|99503|(907) 277-6731|https://www.ak-byz-cath.org/
 w763465582|Anchorage Lutheran Church|61.2081|-149.9093|lutheran|1420 N St|Anchorage|AK|99501|(907) 272-5323|https://anchoragelutheran.org/
-w763984356|Anchorage Native Assembly|61.2114|-149.8665|nondenom||Anchorage|AK|99501|(907) 276-1781|https://www.nativeassembly.com/
+w763984356|Anchorage Native Assembly|61.2114|-149.8665|nondenom|916 E 11th Ave|Anchorage|AK|99501|(907) 276-1781|https://www.nativeassembly.com/
 w764264503|South Anchorage Baptist Church|61.1298|-149.9209|baptist|2222 West 100th Avenue|Anchorage|AK|99515|(907) 272-3699
-w764464061|King's Chapel|61.5990|-149.4495|||Wasilla|AK|99654
+w764464061|King's Chapel|61.5990|-149.4495||1701 N Lucille St|Wasilla|AK|99654
 w765555799|Eagle River Baptist Church|61.1371|-149.9470|baptist|3616 W Dimond Blvd|Anchorage|AK|99502|(907) 243-2349|https://www.eagleriverbaptistchurch.com/
 w768393091|Leake Temple AME Zion Church|61.2273|-149.8015|methodist||Anchorage|AK|99508|(907) 272-9216|https://www.leaketempleamez.com/
-w772511624|First Christian Church of Anchorage|61.1932|-149.8599|disciples|3031 Latouche Street|Anchorage|AK|99504
-w772521248|Anchor Park United Methodist Church|61.2012|-149.8377|methodist|2300 Oak Dr|Anchorage|AK||(907) 277-0152|https://www.anchorpark.org/
-w772545432|Anchorage Bible Fellowship|61.1541|-149.8052|nondenom||Anchorage|AK|99507|(907) 522-9077|http://anchoragebiblefellowship.org/
+w772511624|First Christian Church of Anchorage|61.1932|-149.8599|disciples|3031 Latouche Street|Anchorage|AK|99504|(907) 272-0615|http://www.fccanchorage.org/
+w772521248|Anchor Park United Methodist Church|61.2012|-149.8377|methodist|2300 Oak Dr|Anchorage|AK|99508|(907) 277-0152|https://www.anchorpark.org/
+w772545432|Anchorage Bible Fellowship|61.1541|-149.8052|nondenom|7348 Elmore Rd|Anchorage|AK|99507|(907) 522-9077|http://anchoragebiblefellowship.org/
 w772561608|Sand Lake Baptist Church|61.1540|-149.9528|baptist|7434 Jewel Lake Road|Anchorage|AK|99502|(907) 243-2168|http://sandlakebaptist.com/
 w772561621|Anchorage Korean Seventh-day Adventist Church|61.1891|-149.8921|adventist|540 W 34th Ave|Anchorage|AK|99503|(907) 868-3310|https://anchoragekoreanak.adventistchurch.org/|||ko
-w778072894|Holy Cross Parish Archdiocese of Anchorage|61.1532|-149.8335|catholic||Anchorage|AK|99507|(907) 349-8388|https://www.holycrossalaska.net/
+w778072894|Holy Cross Parish Archdiocese of Anchorage|61.1532|-149.8335|catholic|2627 Lore Rd|Anchorage|AK|99507|(907) 349-8388|https://www.holycrossalaska.net/
 w778079464|Faith Presbyterian Church|61.1658|-149.8426|presbyterian|2150 East Dowling Road|Anchorage|AK|99507|(907) 345-2011|https://www.faithanchorage.org/
 w778719030|Awaken Church|61.1724|-149.8629|methodist|5295 Juneau Street|Anchorage|AK|99518|(907) 346-7103|https://www.awakenalaska.com/
-w778939833|Sunset Hills Baptist Church|61.1106|-149.8652|baptist||Anchorage|AK|99515|(907) 345-2500|https://www.sunsethills.org/
+w778939833|Sunset Hills Baptist Church|61.1106|-149.8652|baptist|12130 Old Seward Hwy|Anchorage|AK|99515|(907) 345-2500|https://www.sunsethills.org/
 w778973577|Dimond Blvd Gospel Church|61.1431|-149.8964|baptist|900 W Dimond Blvd|Anchorage|AK|99515|(907) 344-1283|https://www.dimondbaptistak.org/
-w779727669|Echo Church|61.2312|-149.8777|baptist||Anchorage|AK|99501|(907) 201-0530|https://www.echoalaska.org/
-w779731208|Filipino-American Baptist Church|61.1958|-149.8601|baptist||Anchorage|AK|99508|(907) 258-5156
+w779727669|Echo Church|61.2312|-149.8777|baptist|401 E Manor Ave|Anchorage|AK|99501|(907) 201-0530|https://www.echoalaska.org/
+w779731208|Filipino-American Baptist Church|61.1958|-149.8601|baptist|1200 E 27th Ave|Anchorage|AK|99508|(907) 258-5156|http://www.fabcak.com
 w779980437|Trinity Christian Reformed Church|61.2058|-149.8244|other|3000 E 16th Ave|Anchorage|AK|99508|(907) 272-8431|https://www.trinitycrcalaska.com/
-w779980605|Manai Fou Assembly of God|61.2059|-149.8327|methodist||Anchorage|AK|99508|(907) 301-1593|https://www.facebook.com/ManaiFouAOG
-w779981985|Grandview Baptist Church|61.2092|-149.8183|baptist||Anchorage|AK|99508|(907) 276-6027|https://www.gbcak.org/
-w779982209|Crossroads Assembly of God|61.2092|-149.8088|nondenom||Anchorage|AK|99508|(907) 278-4567|https://www.crossroadsassemblyofgod.org/
-w779982222|Victory Worship Center / Agape Victory Church|61.2093|-149.8106|nondenom||Anchorage|AK|99508|(907) 338-7729|https://agapealaska.squarespace.com/
-w779982234|Iglesia ni Cristo|61.2080|-149.8072|other||Anchorage|AK|99508|(907) 317-9492|https://directory.iglesianicristo.net/districts/alaska|||es
+w779980605|Manai Fou Assembly of God|61.2059|-149.8327|methodist|2600 E 16th Ave|Anchorage|AK|99508|(907) 301-1593|https://www.facebook.com/ManaiFouAOG
+w779981985|Grandview Baptist Church|61.2092|-149.8183|baptist|1300 Columbine St|Anchorage|AK|99508|(907) 276-6027|https://www.gbcak.org/
+w779982209|Crossroads Assembly of God|61.2092|-149.8088|nondenom|3824 DeBarr Rd|Anchorage|AK|99508|(907) 278-4567|https://www.crossroadsassemblyofgod.org/
+w779982222|Victory Worship Center / Agape Victory Church|61.2093|-149.8106|nondenom|3740 DeBarr Rd|Anchorage|AK|99508|(907) 338-7729|https://agapealaska.squarespace.com/
+w779982234|Iglesia ni Cristo|61.2080|-149.8072|other|1441 Bragaw St|Anchorage|AK|99508|(907) 317-9492|https://directory.iglesianicristo.net/districts/alaska|||es
 w779984832|North Anchorage Church of God|61.2052|-149.8075|nondenom|1711 Bragaw St|Anchorage|AK|99508|(907) 333-5279|https://www.northanchoragechurch.com/
-w781009914|Christian House of Prayer|61.1450|-149.8121|nondenom||Anchorage|AK|99507|(907) 344-4292|https://www.facebook.com/p/Christian-House-of-Prayer-AK-100082992147797/
+w781009914|Christian House of Prayer|61.1450|-149.8121|nondenom|3721 E 84th Ave|Anchorage|AK|99507|(907) 344-4292|https://www.facebook.com/p/Christian-House-of-Prayer-AK-100082992147797/
 w781946423|Greater Friendly Temple Church of God in Christ|61.2094|-149.7630|methodist|DeBarr Rd|Anchorage|AK|99504|(907) 337-7732|https://www.greaterfriendlytempleak.com/
 w781949416|Immanuel Presbyterian Church|61.1995|-149.7766|presbyterian|2311 Pembroke Street|Anchorage|AK|99504|(907) 333-5253|http://ipcanchorage.com/
-w782127106|East Anchorage United Methodist|61.2058|-149.7503|methodist||Anchorage|AK|99504|(907) 333-5050|https://alaskaumc.org/
-w782129040|Church of the Nazarene|61.2030|-149.7342|nazarene||Anchorage|AK|99504|(907) 333-5459|https://www.hillcrestnaz.com/
+w782127106|East Anchorage United Methodist|61.2058|-149.7503|methodist|1660 Patterson St|Anchorage|AK|99504|(907) 333-5050|https://alaskaumc.org/
+w782129040|Church of the Nazarene|61.2030|-149.7342|nazarene|2000 Muldoon Rd|Anchorage|AK|99504|(907) 333-5459|https://www.hillcrestnaz.com/
 w782136387|Zion Lutheran Church|61.2011|-149.7793|lutheran|2100 Boniface Parkway|Anchorage|AK|99504|(907) 338-3838|http://www.zionanchorage.org/
-w782247070|Aurora Baptist Church|61.2179|-149.8060|baptist||Anchorage|AK|99508|(907) 248-4222|https://abcofalaska.com/
+w782247070|Aurora Baptist Church|61.2179|-149.8060|baptist|4001 E 5th Ave|Anchorage|AK|99508|(907) 248-4222|https://abcofalaska.com/
 w782249337|Alaska Yearly Meeting of Friends Churches|61.2172|-149.7942|quaker|4607 E 6th Ave|Anchorage|AK|99508|(907) 442-3906|http://www.akyearlymeeting.org/
 w782252064|Arise and Shine|61.2235|-149.7794|pentecostal|5484 Taku Drive|Anchorage|AK||(907) 222-3809
-w783990748|Second Mile Seventh-day Adventist Church / New Anointing Ministry|61.2202|-149.7455|adventist||Anchorage|AK|99504|(907) 770-1030|https://thesecondmileak.adventistchurch.org/
+w783990748|Second Mile Seventh-day Adventist Church / New Anointing Ministry|61.2202|-149.7455|adventist|7208 Duben Ave|Anchorage|AK|99504|(907) 770-1030|https://thesecondmileak.adventistchurch.org/
 w783992610|Maranatha Baptist Church|61.2172|-149.7361|baptist|7747 East 6th Avenue|Anchorage|AK|99504|(907) 338-2321|https://www.maranathabaptist-anchorage.org/
-w783992622|Iglesia Cristiana Rios de Gloria|61.2159|-149.7342|pentecostal||Anchorage|AK|99504|(907) 903-6814|https://www.iglesiacristianariosdegloria.com/|||es
+w783992622|Iglesia Cristiana Rios de Gloria|61.2159|-149.7342|pentecostal|700 Muldoon Rd|Anchorage|AK|99504|(907) 903-6814|https://www.iglesiacristianariosdegloria.com/|||es
 w785115727|House of Prayer|61.1887|-149.7398|nondenom|E 84th Ave|Anchorage|AK|99504|(907) 344-4292|https://www.facebook.com/houseofprayer94/
-w785117811|Scenic Park Bible Church|61.1845|-149.7472|nondenom||Anchorage|AK
-w785141620|Church of Christ|61.1920|-149.7814|methodist||Anchorage|AK|99508|(907) 350-8358
-w785151540|University Baptist Church|61.1813|-149.8262|baptist||Anchorage|AK|99508|(907) 615-1394|https://www.ubcanc.com
-w785184575|Alaska Samoan Seventh-day Adventist Church|61.1797|-149.8539|adventist||Anchorage|AK||(907) 947-2960|https://samoanak.adventistchurch.org/
+w785117811|Scenic Park Bible Church|61.1845|-149.7472|nondenom|7145 Madelynne Dr|Anchorage|AK|99504|(907) 333-1414|http://www.spbcalaska.com/
+w785141620|Church of Christ|61.1920|-149.7814|methodist|3124 Rose St|Anchorage|AK|99508|(907) 350-8358|http://www.alaska.net/
+w785151540|University Baptist Church|61.1813|-149.8262|baptist|4313 Wright St|Anchorage|AK|99508|(907) 615-1394|https://www.ubcanc.com
+w785184575|Alaska Samoan Seventh-day Adventist Church|61.1797|-149.8539|adventist|4520 Shelikof St|Anchorage|AK|99507|(907) 947-2960|https://samoanak.adventistchurch.org/
 w788688785|Maranatha Full Gospel Fellowship|61.1379|-149.9451|nondenom||Anchorage|AK|99502|(907) 243-2118|https://www.akmaranatha.com/
 w791443491|Alliance Bible Church|61.1669|-149.8647|nondenom|941 East Dowling Road|Anchorage|AK|99518|(907) 562-3238|https://www.abcanchorage.org/|Su 10:15
-w791503824|South Anchorage Church of Christ|61.1500|-149.8950|methodist||Anchorage|AK|99518|(907) 344-3931|https://www.soanchoragechurchofchrist.org/
-w794841762|Cook Inlet Church of Christ|61.1390|-149.9299|nondenom||Anchorage|AK|99502|(907) 243-7757|https://www.facebook.com/profile.php?id=108162535892710
+w791503824|South Anchorage Church of Christ|61.1500|-149.8950|methodist|7800 Stanley Dr|Anchorage|AK|99518|(907) 344-3931|https://www.soanchoragechurchofchrist.org/
+w794841762|Cook Inlet Church of Christ|61.1390|-149.9299|nondenom|9020 Arlene St|Anchorage|AK|99502|(907) 243-7757|https://www.facebook.com/profile.php?id=108162535892710
 w794844175|Filipino Bible Church|61.1586|-149.9413|nondenom|3340 raspberry|Anchorage|AK|99502|(907) 278-3122|https://www.filipinobible.org/
 w800808721|Our Lady of Guadalupe Cathedral|61.1849|-149.9441|catholic|3900 Wisconsin Street|Anchorage|AK|99517|(907) 248-2000|https://olgak.org/
 w800815402|Christ Seekers Ministry|61.1848|-149.9253|nondenom|3944 Spenard Road|Anchorage|AK|99517|(907) 764-3944|https://www.facebook.com/csministry/
-w800832976|First Mission Baptist Church|61.1526|-149.9851|baptist||Anchorage|AK|99502|(907) 243-6774
-w806586295|Antioch Church of God In Christ|61.2104|-149.8625|pentecostal||Anchorage|AK|99501|(907) 274-5461|https://www.facebook.com/pages/category/Religious-Organization/New-Antioch-Church-Of-God-In-Christ-Alaska-106649460977625/
-w808578261|Northern Light Tabernacle|61.3894|-149.5260||18720 Birchwood Loop Road|Birchwood|AK||(907) 351-2329|http://northernlighttabernacle.org/
-w808582723|Eagle River Grace|61.3810|-149.5340|nondenom||Birchwood|AK||(907) 688-4010|https://www.ergrace.org/
-w810598084|Community Covenant Church|61.3206|-149.5810|nondenom||Eagle River|AK|99577|(907) 696-5229|http://communitycovenant.net/
+w800832976|First Mission Baptist Church|61.1526|-149.9851|baptist|5614 Cobbler Dr|Anchorage|AK|99502|(907) 243-6774|http://firstmissionarybaptistchurch.net/
+w806586295|Antioch Church of God In Christ|61.2104|-149.8625|pentecostal|1211 Karluk St|Anchorage|AK|99501|(907) 274-5461|https://www.facebook.com/pages/category/Religious-Organization/New-Antioch-Church-Of-God-In-Christ-Alaska-106649460977625/
+w808578261|Northern Light Tabernacle|61.3894|-149.5260||18720 Birchwood Loop Road|Birchwood|AK|99567|(907) 351-2329|http://northernlighttabernacle.org/
+w808582723|Eagle River Grace|61.3810|-149.5340|nondenom|17850 Birchtree St|Birchwood|AK|99567|(907) 688-4010|https://www.ergrace.org/
+w810598084|Community Covenant Church|61.3206|-149.5810|nondenom|16123 Artillery Rd|Eagle River|AK|99577|(907) 696-5229|http://communitycovenant.net/
 w810598086|Eagle River Missionary Baptist Church|61.3211|-149.5831|baptist|Lesmer Cir|Eagle River|AK|99577|(907) 694-6142|https://www.ermbcak.com/
-w810598097|Saint Andrew Catholic Church|61.3166|-149.5796|catholic||Eagle River|AK|99577|(907) 694-2170|https://aksaintandrews.org/
-w810828147|Joy Lutheran Church|61.3116|-149.5372|lutheran||Eagle River|AK|99577|(907) 694-9601|https://www.joy-lutheran.com/
+w810598097|Saint Andrew Catholic Church|61.3166|-149.5796|catholic|16300 Domain Ln|Eagle River|AK|99577|(907) 694-2170|https://aksaintandrews.org/
+w810828147|Joy Lutheran Church|61.3116|-149.5372|lutheran|10111 E Eagle River Loop Rd|Eagle River|AK|99577|(907) 694-9601|https://www.joy-lutheran.com/
 w810828148|Eagle River Baptist Church|61.3110|-149.5383|baptist|10021 Eagle River Loop Road|Eagle River|AK|99577|(941) 462-9585|https://www.eagleriverbaptistchurch.com/
-w810828300|Riverside Community Church|61.3135|-149.5379|nondenom||Eagle River|AK|99577|(907) 694-3251|http://www.riversidecommunity.net
-w810829260|Slyline Family Fellowship|61.3236|-149.5414|nondenom||Eagle River|AK|99577|(907) 694-4663|https://skylinefamily.com/
+w810828300|Riverside Community Church|61.3135|-149.5379|nondenom|10301 E Eagle River Loop Rd|Eagle River|AK|99577|(907) 694-3251|http://www.riversidecommunity.net
+w810829260|Slyline Family Fellowship|61.3236|-149.5414|nondenom|18239 N Eagle River Loop Rd|Eagle River|AK|99577|(907) 694-4663|https://skylinefamily.com/
 w810832126|Holy Spirit Episcopal Church|61.3270|-149.5546|episcopal|N Eagle River Loop Rd|Eagle River|AK|99577|(907) 694-8201|https://www.holyspiriteagleriver.org/
 w810893064|Eagle River Seventh-day Adventist Church|61.3114|-149.5657|adventist||Eagle River|AK|99577|(907) 694-5821|https://eaglerivervalley22.adventistchurchconnect.org/
 w810893800|Community Christian Church|61.3250|-149.5584|nondenom||Eagle River|AK|99577|(907) 694-2260
-w810895914|First Baptist Church of Eagle River|61.3214|-149.5686|baptist||Anchorage|AK||(907) 694-2292|https://www.fbcer.org/
-w810895999|Alliance Christian Fellowship|61.3208|-149.5721|nondenom||Eagle River|AK|99577|(907) 694-7741|https://acfak.org/
-w814312454|United Methodist Church of Chugiak|61.3691|-149.5122|methodist||Chugiak|AK|99567|(907) 205-4430|https://umcchugiak.org
+w810895914|First Baptist Church of Eagle River|61.3214|-149.5686|baptist|11149 Old Eagle River Rd|Anchorage|AK|99577|(907) 694-2292|https://www.fbcer.org/
+w810895999|Alliance Christian Fellowship|61.3208|-149.5721|nondenom|16620 Brooks Loop|Eagle River|AK|99577|(907) 694-7741|https://acfak.org/
+w814312454|United Methodist Church of Chugiak|61.3691|-149.5122|methodist|16430 Old Glenn Hwy|Chugiak|AK|99567|(907) 205-4430|https://umcchugiak.org
 w827416508|La Luz Del Mundo|61.1979|-149.8818|other||Anchorage|AK|99503|(979) 481-1108|https://www.facebook.com/lldmalaska/
 w828879452|Calvary Community Church|61.1930|-149.7791|nondenom||Anchorage|AK||(907) 243-8984|https://www.calvaryak.church/
-w828879455|Radiant Church|61.1925|-149.7792|nondenom||Anchorage|AK||(907) 600-3036|https://www.radiantanchorage.org/
+w828879455|Radiant Church|61.1925|-149.7792|nondenom|3102 Boniface Pkwy|Anchorage|AK|99504|(907) 600-3036|https://www.radiantanchorage.org/
 w832674683|Cavalry Bible Baptist Church of Anchorage|61.1747|-149.8913|baptist|941 West International Airport Road|Anchorage|AK|99503|(907) 677-1441|https://www.churches.independentbaptist.com/church/united-states/alaska/anchorage/calvary-bible-baptist-church-of-anchorage/
-w832702113|Turnagain United Methodist Church|61.1949|-149.9458|methodist||Anchorage|AK|99517|(907) 243-3963|https://www.turnagainumc.org/
-w892499326|Anchorage Moravian Church|61.1732|-149.8946|other||Anchorage|AK|99518|(907) 868-1095|https://www.facebook.com/groups/anchorage-moravian-church-797353277747514/
-w949717117|St. John Lutheran Church|61.5985|-149.1067|lutheran|440 East Elmwood Avenue|Palmer|AK
+w832702113|Turnagain United Methodist Church|61.1949|-149.9458|methodist|3300 W Northern Lights Blvd|Anchorage|AK|99517|(907) 243-3963|https://www.turnagainumc.org/
+w892499326|Anchorage Moravian Church|61.1732|-149.8946|other|624 W International Airport Rd|Anchorage|AK|99518|(907) 868-1095|https://www.facebook.com/groups/anchorage-moravian-church-797353277747514/
+w949717117|St. John Lutheran Church|61.5985|-149.1067|lutheran|440 East Elmwood Avenue|Palmer|AK|99645|(907) 745-3338|http://www.stjohnpalmer.org/
 w952482362|Revelation Baptist Church|61.1733|-149.8721|baptist||Anchorage|AK|99518|(907) 231-9345|https://www.kjvchurches.com/churches/united-states/alaska/anchorage/revelation-baptist-church-anchorage-ak/
 w954404530|Manna Baptist Church|61.6002|-149.1983|baptist|10151 East Palmer-Wasilla Highway|Palmer|AK|99645|(907) 745-3898|https://mannabaptist.com/|We 19:00; Su 11:00; Su 17:30
 w954419819|Real Life Church|61.6004|-149.1815||10697 East Palmer-Wasilla Highway|Palmer|AK|99645|(907) 745-5673|https://reallifeak.org/|Su 10:30
-w955219945|Valley Baptist Church|61.5973|-149.2711|baptist||Palmer|AK
-w956995189|Valley Church of Christ|61.5720|-149.4249|churchofchrist||Wasilla|AK
+w955219945|Valley Baptist Church|61.5973|-149.2711|baptist|1600 N Double B St|Palmer|AK|99645|(907) 745-4719|http://www.vbtak.org/
+w956995189|Valley Church of Christ|61.5720|-149.4249|churchofchrist|1125 Majestic View Cir|Wasilla|AK|99654|(907) 354-3011|http://www.akvcoc.com/
 w966356089|Sacred Heart Catholic Church|61.5894|-149.4191|catholic|1201 East Bogard Road|Wasilla|AK|99654|(907) 376-5087|http://www.sacredheartwasilla.org/
-w969615412|Wasilla Bible Church|61.5828|-149.4941|nondenom||Wasilla|AK
+w969615412|Wasilla Bible Church|61.5828|-149.4941|nondenom|1651 W Nicola Ave|Wasilla|AK|99654|(907) 376-2176|http://www.wasillabible.org/
 w971210092|Palmer Family Church of the Nazarene|61.6013|-149.1473|nazarene|1951 Hemmer Road|Palmer|AK|99645|(907) 746-0252|https://palmernaz.org/|Su 10:30
-w971880630|St. Bartholomew's Episcopal Church|61.6092|-149.1139|episcopal||Palmer|AK
+w971880630|St. Bartholomew's Episcopal Church|61.6092|-149.1139|episcopal|323 N Alaska St|Palmer|AK|99645|(907) 745-3526|https://www.zeffy.com/en-US/donation-form/offering-and-giving
 w973130071|Alaska Korean Christian Reformed Church|61.1740|-149.8955|reformed|709 W International Airport Rd|Anchorage|AK|99503|(907) 561-8668|https://www.crcna.org/churches/7803|||ko
-w973617094|First Baptist Church of Palmer|61.5858|-149.1379|baptist|1150 East Helen Drive|Palmer|AK|99645
-w975474355|Palmer Church of God|61.5772|-149.1446|pentecostal|2900 S Margaret Drive|Palmer|AK|99645||https://palmerchurchofgod.org/
-w982353584|River of Life Lutheran Church|61.4126|-149.4465|lutheran||Peter's Creek|AK|99567|(907) 688-6677|https://www.riveroflifeak.com/
-w982353589|Peter's Creek Baptist Church|61.4128|-149.4414|baptist||Peter's Creek|AK|99567|(907) 688-6816|https://www.facebook.com/PetersCreekBaptistAlaska/
+w973617094|First Baptist Church of Palmer|61.5858|-149.1379|baptist|1150 East Helen Drive|Palmer|AK|99645|(907) 745-4483|https://fbcpalmer.com/
+w975474355|Palmer Church of God|61.5772|-149.1446|pentecostal|2900 S Margaret Drive|Palmer|AK|99645|(907) 745-3022|https://palmerchurchofgod.org/
+w982353584|River of Life Lutheran Church|61.4126|-149.4465|lutheran|21301 Voyles Blvd|Peter's Creek|AK|99567|(907) 688-6677|https://www.riveroflifeak.com/
+w982353589|Peter's Creek Baptist Church|61.4128|-149.4414|baptist|21308 Old Glenn Hwy|Peter's Creek|AK|99567|(907) 688-6816|https://www.facebook.com/PetersCreekBaptistAlaska/
 w996142065|Old Apostolic Lutheran Church|61.5973|-149.2143|lutheran|4 East Terry Street|Palmer|AK|99645|(907) 746-4322|https://www.oldapostoliclutheranchurch.org/palmer|Su 11:00

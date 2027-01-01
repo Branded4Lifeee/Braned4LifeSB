@@ -1,27 +1,27 @@
 n11299736270|Maple Fork Baptist Church|37.8712|-81.2309|baptist|1288 Maple Fork Road|Mount Hope|WV|25880||https://mapleforkbaptist.org/
-n12290779969|Solid Rock Worship Center|37.9910|-81.1415|||Oak Hill|WV
-n12325167332|Father's House|37.2846|-81.2492||1860 Coal Heritage Road|Bluefield|WV|24701
+n12290779969|Solid Rock Worship Center|37.9910|-81.1415||500 Highlawn Park Ave|Oak Hill|WV|25901|(304) 465-7600|http://solidrockoakhill.com/
+n12325167332|Father's House|37.2846|-81.2492||1860 Coal Heritage Road|Bluefield|WV|24701|(304) 800-4712|https://fathershouse.online/
 n12365811634|church of Christ|37.1228|-81.4979|churchofchrist||Tazewell|VA
-n12458790638|Yost Chapel|37.1293|-81.6215|||Tazewell|VA
-n12474083339|baptist valley assembly of god|37.1092|-81.6828|pentecostal||Pounding Mill|VA
+n12458790638|Yost Chapel|37.1293|-81.6215|baptist|4511 Baptist Valley Rd|Tazewell|VA|24630|(276) 970-3195
+n12474083339|baptist valley assembly of god|37.1092|-81.6828|pentecostal|1009 Baptist Valley Rd|Pounding Mill|VA|24609|(276) 964-4205
 n12484506707|Amonate Free Will Baptist Church|37.1848|-81.6468|baptist||Tazewell|VA
-n12488987587|Bandy Assembly of God|37.1368|-81.6989|pentecostal||Richlands|VA
+n12488987587|Bandy Assembly of God|37.1368|-81.6989|pentecostal|3337 Bandy Rd|Richlands|VA|24602|(276) 963-9804
 n12488987820|Bandy Community Freewill Baptist Church|37.1359|-81.6978|baptist||Pounding Mill|VA
-n12549117331|Calvary Bapist Church|37.0923|-81.7432|||Cedar Bluff|VA
-n12588357682|Worship Hymn Church|37.0870|-81.7599|||Cedar Bluff|VA
-n12819565989|Bethel Assembly|37.0886|-81.8053|||Richlands|VA
+n12549117331|Calvary Bapist Church|37.0923|-81.7432|baptist|138 Johnson Ave|Cedar Bluff|VA|24609|(276) 964-9907
+n12588357682|Worship Hymn Church|37.0870|-81.7599||Indian Creek Rd|Cedar Bluff|VA|24609||http://www.yellowpages.com/cedar-bluff-va/churches
+n12819565989|Bethel Assembly|37.0886|-81.8053||201 Rimmer St|Richlands|VA|24641|(276) 963-0112
 n1289226870|Faith Baptist Church|37.8352|-81.2013|baptist|480 Prosperity Road|Prosperity|WV|25990|(304) 255-4180|http://wvfaith.com||w
-n12994817526|Gethsemane Baptist Family Life Center|37.0922|-81.8184|baptist||Richlands|VA
-n13039236240|Harvest Outreach Ministry|37.1045|-81.7964|||Richlands|VA
-n13123698348|Bible Way Church|37.0901|-81.8566|||Raven|VA
+n12994817526|Gethsemane Baptist Family Life Center|37.0922|-81.8184|baptist|2902 Clinch St|Richlands|VA|24641|(276) 963-7415|https://www.sbc.net/
+n13039236240|Harvest Outreach Ministry|37.1045|-81.7964||800 Big Creek Rd|Richlands|VA|24641|(276) 964-7492|http://www.harvestoutreachministry.org
+n13123698348|Bible Way Church|37.0901|-81.8566||200 Raven Rd|Raven|VA|24639|(276) 964-2335
 n13369704763|Trinity Assembly of God Cedar Bluff|37.0905|-81.7525|pentecostal|503 Indian Creek Road|Cedar Bluff|VA|24609|(276) 345-4471|https://www.trinityagcedarbluff.com/
 n13585365937|Cliffield Church of Christ|37.1035|-81.6403|churchofchrist||Pounding Mill|VA
-n14144296514|First Baptist Church|37.1268|-81.5233|baptist||Tazewell|VA
+n14144296514|First Baptist Church|37.1268|-81.5233|baptist|353 Carline Ave|Tazewell|VA|24651|(304) 952-4878
 n14181086065|Harvey Chapel United Methodist Church|37.9910|-81.1110|methodist||Oak Hill|WV
 n2639216228|Oceana First Church of God|37.6919|-81.6301|pentecostal|1099 Cook Parkway|Oceana|WV|24870
-n2639220606|Oceana Church of God|37.6919|-81.6318|pentecostal|1197 Cook Parkway|Oceana|WV|24870
-n2639220609|First Baptist Church|37.6940|-81.6346|baptist|Cook Parkway|Oceana|WV|24870
-n2639220620|Oceana United Methodist Church|37.6974|-81.6354|methodist|Cook Parkway|Oceana|WV|24870
+n2639220606|Oceana Church of God|37.6919|-81.6318|pentecostal|1197 Cook Parkway|Oceana|WV|24870|(304) 682-4651|http://www.oceanacog.org/
+n2639220609|First Baptist Church|37.6940|-81.6346|baptist|Cook Parkway|Oceana|WV|24870|(304) 682-8528|http://www.fbcnm.com
+n2639220620|Oceana United Methodist Church|37.6974|-81.6354|methodist|Cook Parkway|Oceana|WV|24870|(304) 682-6783|http://umc.org
 n356514901|Pilgrim Rest Church|37.2815|-81.8318|||Raysal|VA
 n356515024|Akers Church|37.7421|-81.3398|||Lester|WV
 n356515162|Bailey Chapel|37.4534|-81.3279|||Crumpler|WV
@@ -33,7 +33,7 @@ n356515307|Bee Branch Church|37.3426|-81.8623|||Bradshaw|WV
 n356515501|Big Cub Church|37.6596|-81.7373|||Oceana|WV
 n356515587|Bluestone View Church|37.5790|-81.0037|||Hinton|WV
 n356515645|Boyds Church|37.3373|-81.4107|||Anawalt|WV
-n356515661|Breckenridge Missionary Baptist Church|37.7715|-81.4051|baptist|437 Breckenridge Road|Beckley|WV||(304) 934-7842|http://www.breckenridgembc.org/
+n356515661|Breckenridge Missionary Baptist Church|37.7715|-81.4051|baptist|437 Breckenridge Road|Beckley|WV|25817|(304) 934-7842|http://www.breckenridgembc.org/
 n356515662|Brenton Church|37.6268|-81.6193|||Brenton|WV
 n356515669|Brewster Chapel|37.5554|-81.6234|||Brenton|WV
 n356515674|Bright Prospect Church|37.7571|-81.6323|||Kopperston|WV
@@ -45,39 +45,39 @@ n356516034|Chestnut Ridge Church|37.6018|-81.1637|||Beckley|WV
 n356516070|Clark Gap Church|37.4623|-81.3032|||Crumpler|WV
 n356516076|Clay Chapel|37.8290|-81.3890|||Beckley|WV
 n356516078|Clay Church|37.3165|-81.4734|||Pageton|WV
-n356516093|Clear Fork Valley Church|37.6604|-81.6587|||Oceana|WV
-n356516124|Coal Marsh Church|37.7828|-81.3461|||Beckley|WV
+n356516093|Clear Fork Valley Church|37.6604|-81.6587||2481 Clear Fork Rd|Oceana|WV|24822|(304) 682-4057
+n356516124|Coal Marsh Church|37.7828|-81.3461|baptist|274 Logan Turnpike|Beckley|WV|25844|(304) 934-5455
 n356516161|Community Church|37.4446|-81.5107|nondenom||Kimball|WV
 n356516162|Community Church|37.6348|-81.8118|nondenom||Gilbert|WV
-n356516163|Community Church|37.7287|-81.1759|nondenom||Beckley|WV
-n356516193|Cooks Chapel|37.4379|-81.1998|||Lashmeet|WV
-n356516196|Cool Ridge Church|37.6721|-81.0990|||Shady Spring|WV
+n356516163|Community Church|37.7287|-81.1759|nondenom|128 Tilden Church Rd|Beckley|WV|25813|(304) 253-2487
+n356516193|Cooks Chapel|37.4379|-81.1998||1555 Beeson Rd|Lashmeet|WV|24733
+n356516196|Cool Ridge Church|37.6721|-81.0990|baptist|1195 Flat Top Rd|Shady Spring|WV|25918|(304) 763-5151|http://coolridgecommunitychurch.org/
 n356516201|Coon Fork Church|37.6282|-81.5262|||Pineville|WV
 n356516209|Cooper Church|37.6009|-81.5690|||Pineville|WV
-n356516242|Cove Creek Church|37.7929|-81.4265|||Beckley|WV
+n356516242|Cove Creek Church|37.7929|-81.4265|nondenom|451 Cove Creek Rd|Beckley|WV|25180|(304) 934-0503
 n356516262|Crane Creek Church|37.3962|-81.3082|||Crumpler|WV
 n356516315|Curtis Church|37.7962|-81.6290|||Kopperston|WV
 n356516321|Cyclone Church|37.7290|-81.7101|||Oceana|WV
-n356516366|Davy Branch Church|37.7987|-81.9415|||Neibert|WV
+n356516366|Davy Branch Church|37.7987|-81.9415||204 Shallow Brook Rd|Neibert|WV|25632
 n356516590|Egeria Church|37.5493|-81.2004|||Beckley|WV
 n356516608|Elizabeth Church|37.9654|-81.6643|||Sylvester|WV
 n356516623|Elkhorn Church|37.4290|-81.5223|||Kimball|WV
 n356516637|Ellison Church|37.5665|-81.0373|||Beckley|WV
 n356516643|Emanuel Church|37.7279|-81.8404|||Mallory|WV
 n356516648|Endwell Church|37.2265|-81.5929|||Berwind|WV
-n356516709|Fairview Church|37.9754|-81.2865|||Kincaid|WV
+n356516709|Fairview Church|37.9754|-81.2865|methodist|8487 Milburn Rd|Kincaid|WV|25917
 n356516759|Farley Hill Church|37.6798|-81.2526|||Sophia|WV
 n356516861|Flat Branch Church|37.8229|-81.4390|||Beckley|WV
 n356517037|Freewill Church|37.3590|-81.3398|||Bramwell|WV
 n356517042|Friendly Church|37.7443|-81.2138|||Crab Orchard|WV
 n356517046|Friendship Church|37.6434|-81.4495|||Mullens|WV
 n356517070|Galilee Church|37.8009|-81.8971|||Neibert|WV
-n356517096|Garrett Family Chapel|37.9749|-81.9826|baptist||Chapmanville|WV
-n356517098|Garrett Fork Church|37.9662|-81.9504|||Chapmanville|WV
-n356517102|Gentry Church|37.9554|-81.1170|||Oak Hill|WV
+n356517096|Garrett Family Chapel|37.9749|-81.9826|baptist|780 Garretts Fork Rd|Chapmanville|WV|25508|(304) 855-2070
+n356517098|Garrett Fork Church|37.9662|-81.9504||2798 Garrett Fork Rd|Chapmanville|WV|25508
+n356517102|Gentry Church|37.9554|-81.1170|baptist|1205 Meadow Fork School Rd|Oak Hill|WV|25901||https://www.gmbcwv.org/
 n356517117|Glade Creek Church|37.6551|-81.0795|||Shady Spring|WV
 n356517151|Good Hope Church|37.5921|-81.2101|||Beckley|WV
-n356517184|Grace Chapel|37.8154|-81.2187|||Beckley|WV
+n356517184|Grace Chapel|37.8154|-81.2187||918 Dry Hill Rd|Beckley|WV|25801
 n356517258|Greenbrier Fork Church|37.4687|-81.9204|||Iaeger|WV
 n356517316|Guyandotte Church|37.5090|-81.3732|||Bud|WV
 n356517399|Harmon Branch Church|37.3734|-81.5070|||Gary|WV
@@ -86,7 +86,7 @@ n356517580|High Knob Church|37.4318|-81.8171|||Iaeger|WV
 n356517632|Hill Top Church|37.7315|-81.2314|||Crab Orchard|WV
 n356517675|Holiness Church|37.3354|-81.3115|pentecostal||Bramwell|WV
 n356517722|Horse Creek Church|37.8854|-81.4768|||Whitesville|WV
-n356517955|Kegley Church|37.3951|-81.1434|||Princeton|WV
+n356517955|Kegley Church|37.3951|-81.1434|baptist|693 Kegley School Rd|Princeton|WV|24731|(304) 425-6776
 n356517985|Keyrock Church|37.6359|-81.5165|||Pineville|WV
 n356517993|Kimball Church|37.4204|-81.4879|||Kimball|WV
 n356518040|Kopperston Church|37.7309|-81.5907|||Kopperston|WV
@@ -102,8 +102,8 @@ n356518271|Little Rock Church|37.9012|-81.0262|||Beckley|WV
 n356518275|Little Valley Church|37.8451|-81.2390|||Prosperity|WV
 n356518276|Little Vine Church|37.4457|-81.6901|||Roderfield|WV
 n356518278|Little Zion Church|37.4659|-81.9296|||Iaeger|WV
-n356518313|Long Branch Church|37.9150|-81.2673|||Pax|WV
-n356518547|Maple Valley Church|37.8734|-81.2220|||Bradley|WV
+n356518313|Long Branch Church|37.9150|-81.2673||2365 Paint Creek Rd|Pax|WV|25880|(304) 877-9282|http://umc.org
+n356518547|Maple Valley Church|37.8734|-81.2220|baptist|1026 Maple Fork Rd|Bradley|WV|25880|(304) 424-5269
 n356518610|Mary Branch Church|37.4082|-81.2273|||Matoaka|WV
 n356518612|Mary Jane Memorial Church|37.6532|-81.0065|||Hinton|WV
 n356518617|Masks Chapel|37.4196|-81.4809|||Kimball|WV
@@ -112,28 +112,28 @@ n356518773|Meadow Fork Church|37.9612|-81.1404|||Oak Hill|WV
 n356518775|Meadow Fork Church|37.9684|-81.8843|||Madison|WV
 n356518817|Memorial Church|37.5784|-81.1748|||Beckley|WV
 n356518880|Midway Church|37.2963|-81.3042|||Yards|WV
-n356518897|Mill Creek Church|37.9420|-81.9476|||Mitchell Heights|WV
-n356518970|Monahill Church|37.8170|-81.9932|||Monaville|WV
+n356518897|Mill Creek Church|37.9420|-81.9476|pentecostal|2391 Mill Creek Rd|Mitchell Heights|WV|25508|(304) 752-4881|http://www.millcreekcog.com/
+n356518970|Monahill Church|37.8170|-81.9932||44 Laurelwood Ln|Monaville|WV|25601|(304) 752-2713
 n356519051|Mossy Church|37.9718|-81.2559|||Oak Hill|WV
 n356519056|Mount Airy Church|37.3654|-81.6412|||Welch|WV
 n356519095|Mount Ebenezer Church|37.4193|-81.4187|||Northfork|WV
 n356519098|Mount Grove Church|37.3876|-81.2459|||Matoaka|WV
-n356519133|Mount Mission Church|37.9293|-81.9043|||Mitchell Heights|WV
+n356519133|Mount Mission Church|37.9293|-81.9043||45 Rock Gdn Ln|Mitchell Heights|WV|25121
 n356519158|Mount Olive Church|37.3711|-81.8255|||Bradshaw|WV
 n356519163|Mount Olive Church|37.6657|-81.1968|||Beckley|WV
-n356519164|Mount Olive Church|37.7782|-81.8173|||Amherstdale|WV
+n356519164|Mount Olive Church|37.7782|-81.8173|baptist|383 Evening Shade Ln|Amherstdale|WV|25607|(681) 352-5003
 n356519200|Mount Pisgah Church|37.5309|-81.2570|||Mullens|WV
 n356519240|Mount Sinai Church|37.3512|-81.2929|||Bramwell|WV
 n356519293|Mount Zion Church|37.9362|-81.9621|||Mitchell Heights|WV
 n356519339|Mountain Home Church|37.3787|-81.8326|||Bradshaw|WV
-n356519355|Mountain Valley Church|37.5939|-81.1938|||Beckley|WV
+n356519355|Mountain Valley Church|37.5939|-81.1938|baptist|2822 Odd Rd|Beckley|WV|25902|(304) 787-4321
 n356519412|Myrtle Valley Church|37.4823|-81.6976|||Big Sandy|WV
 n356519475|New Hope Church|37.8098|-81.4648|||Beckley|WV
-n356519489|New Prospect Church|37.8448|-81.2632|||Beckley|WV
-n356519549|Oak Grove Church|37.7734|-81.2412|||Beckley|WV
+n356519489|New Prospect Church|37.8448|-81.2632|||Beckley|WV|25801|(304) 890-3517
+n356519549|Oak Grove Church|37.7734|-81.2412||273 Oak Grove Rd|Beckley|WV|25801|(304) 252-7565|http://www.oakgrovewv.org/
 n356519633|Old Country Church|37.6496|-81.2357|||Beckley|WV
 n356519668|Old State Road Church|37.4621|-81.1607|||Lashmeet|WV
-n356519866|Perry Memorial United Methodist Church|37.7108|-81.0969|methodist||Shady Spring|WV
+n356519866|Perry Memorial United Methodist Church|37.7108|-81.0969|methodist|100 Perry Ln|Shady Spring|WV|25918|(304) 763-2599|https://perrymemorialumc.org/
 n356519989|Pilgrim Rest Church|37.7259|-81.8373|||Mallory|WV
 n356520009|Pine Grove Church|37.3096|-81.8307|||Bradshaw|WV
 n356520096|Pinegrove Church|37.7048|-81.4743|||Glen Fork|WV
@@ -144,11 +144,11 @@ n356520648|Rhoda Ann Memorial Church|37.6273|-81.0195|||Hinton|WV
 n356520663|Rich Creek Church|37.4421|-81.1212|||Princeton|WV
 n356520735|Riverview Church|37.6278|-81.8697|||Gilbert|WV
 n356520991|Roseville Church|37.9248|-81.2634|||Pax|WV
-n356521065|Russell Church|37.6990|-81.5332|||Glen Fork|WV
-n356521149|Saint Johns Church|37.5968|-81.3770|||Mullens|WV
+n356521065|Russell Church|37.6990|-81.5332||3978 Poplar Gap Rd|Glen Fork|WV|25845
+n356521149|Saint Johns Church|37.5968|-81.3770|catholic|13 Terry St|Mullens|WV|25882|(304) 294-8128
 n356521224|Salem Church|37.6415|-81.0673|||Beckley|WV
 n356521227|Salem Church|37.9962|-81.0945|||Oak Hill|WV
-n356521401|Shady Grove Church|37.6754|-81.1015|||Shady Spring|WV
+n356521401|Shady Grove Church|37.6754|-81.1015||1146 E Whitby Rd|Shady Spring|WV|25918
 n356521402|Shady Grove Church|37.7812|-81.2679|||Beckley|WV
 n356521472|Shields Memorial Church|37.5334|-81.6423|||Davy|WV
 n356521474|Shiloh Church|37.4293|-81.5515|||Welch|WV
@@ -156,7 +156,7 @@ n356521591|Slab Fork Church|37.5990|-81.3862|||Mullens|WV
 n356521770|Spanishburg Church|37.4529|-81.1059|||Princeton|WV
 n356521823|Spruce Grove Church|37.5176|-81.3012|||Mullens|WV
 n356521830|Spruce Laurel Church|37.9323|-81.7701|||Madison|WV
-n356521878|Stanaford Road Church|37.8062|-81.1637|||Warden|WV
+n356521878|Stanaford Road Church|37.8062|-81.1637|baptist|575 Stanaford Rd|Warden|WV|25801|(304) 763-6362
 n356521889|Star Church|37.7996|-81.4145|||Beckley|WV
 n356521912|Stevens Chapel|37.9304|-81.8973|||Mitchell Heights|WV
 n356521952|Stovall Ridge Church|37.4868|-81.1304|||Princeton|WV
@@ -177,11 +177,11 @@ n356522717|Wharton Church|37.9190|-81.6815|||Madison|WV
 n356522906|Wolf Pen Church|37.5276|-81.5937|||Pineville|WV
 n356523020|Yolyn Church|37.8241|-81.8784|||Neibert|WV
 n356523377|Calfee Church|37.2940|-81.1659|||Bluefield|WV
-n356523660|Golden Gate Church|37.3554|-81.0948|||Princeton|WV
+n356523660|Golden Gate Church|37.3554|-81.0948||596 Mt Horeb Rd|Princeton|WV|24739
 n356523662|Good Hope Church|37.3704|-81.2240|||Montcalm|WV
-n356523706|Greenview United Methodist Church|37.3102|-81.1411|methodist||Bluefield|WV
+n356523706|Greenview United Methodist Church|37.3102|-81.1411|methodist|600 Blue Prince Rd|Bluefield|WV|24701|(304) 325-6393
 n356523857|Johnson Chapel|37.3576|-81.1384|||Princeton|WV
-n356523860|Johnston Chapel|37.3662|-81.0234|||Princeton|WV
+n356523860|Johnston Chapel|37.3662|-81.0234|baptist|984 Halls Ridge Rd|Princeton|WV|24739|(304) 425-6315|http://www.johnstonchapel.org/
 n356524188|Mowles Chapel|37.2793|-81.2269|||Bluefield|WV
 n356524250|Oak Grove Chapel|37.3005|-81.2361|||Bluefield|WV
 n356524305|Pleasant Ridge Chapel|37.3054|-81.1912|||Bluefield|WV
@@ -190,143 +190,143 @@ n356524397|Sandlick Church|37.3531|-81.1926|||New Hope|WV
 n356524438|Smith Chapel|37.3298|-81.1845|||New Hope|WV
 n356524522|Union Church|37.3362|-81.0398|||Princeton|WV
 n356525138|North Welch Church|37.4706|-81.5419|||Welch|WV
-n356525544|Packs Branch Baptist Church|37.9059|-81.2270|baptist||Pax|WV
-n356525603|Calvary Baptist Church|37.9854|-81.1362|baptist||Oak Hill|WV
-n356525607|First Baptist Church|37.8959|-81.1620|baptist||Mount Hope|WV
-n356525609|First Brethren Church|37.9743|-81.1470|mennonite||Oak Hill|WV
+n356525544|Packs Branch Baptist Church|37.9059|-81.2270|baptist|2343 Packs Branch Rd|Pax|WV|25880|(304) 877-3506|http://pbbc-online.org/
+n356525603|Calvary Baptist Church|37.9854|-81.1362|baptist|1424 Main St E|Oak Hill|WV|25901|(304) 469-3890|http://calvaryes.org/
+n356525607|First Baptist Church|37.8959|-81.1620|baptist|205 S Fayette Ave|Mount Hope|WV|25880|(304) 877-5422
+n356525609|First Brethren Church|37.9743|-81.1470|mennonite|142-154 Church St|Oak Hill|WV|25901|(304) 469-6153|http://www.firstbrethrenchurchoakhill.com
 n356525611|First Presbyterian Church|37.9751|-81.1479|presbyterian||Oak Hill|WV
-n356525614|Gospel Tabernacle|37.9848|-81.1393|||Oak Hill|WV
-n356525616|Kilsyth Baptist Church|37.8893|-81.1732|baptist||Mount Hope|WV
-n356525620|Mount Hope Baptist Church|37.8951|-81.1643|baptist||Mount Hope|WV
-n356525621|Mount Hope Presbyterian Church|37.8946|-81.1649|presbyterian||Mount Hope|WV
-n356525625|Oak Hill Christian Church|37.9748|-81.1537|||Oak Hill|WV
-n356525626|Oak Hill United Methodist Church|37.9742|-81.1444|methodist||Oak Hill|WV
-n356525628|Saint Andrew Episcopal Church|37.9751|-81.1520|episcopal||Oak Hill|WV
+n356525614|Gospel Tabernacle|37.9848|-81.1393||Byrnside St|Oak Hill|WV|25901|(304) 469-3532
+n356525616|Kilsyth Baptist Church|37.8893|-81.1732|baptist||Mount Hope|WV|25880|(304) 877-5827
+n356525620|Mount Hope Baptist Church|37.8951|-81.1643|baptist|406 Main St|Mount Hope|WV|25880|(304) 877-2174|http://www.abc-usa.org
+n356525621|Mount Hope Presbyterian Church|37.8946|-81.1649|presbyterian|412 Main St|Mount Hope|WV|25880|(304) 877-2131|http://webbsofbeckley.com
+n356525625|Oak Hill Christian Church|37.9748|-81.1537|churchofchrist|611 Jones Ave|Oak Hill|WV|25901|(304) 574-1542|http://church-of-christ.org/
+n356525626|Oak Hill United Methodist Church|37.9742|-81.1444|methodist|250 Main St E|Oak Hill|WV|25901|(304) 469-4126|http://oakhillwvumc.org/
+n356525628|Saint Andrew Episcopal Church|37.9751|-81.1520|episcopal|345 Kelly Ave|Oak Hill|WV|25901|(304) 469-3223|https://www.wvdiocese.org/
 n356526916|Bethel African Methodist Episcopal Church|37.2655|-81.2219|methodist||Bluefield|WV
-n356526920|Bland Street Methodist Church|37.2557|-81.2123|methodist||Bluefield|WV
-n356526949|Calvary Baptist Church|37.2615|-81.2401|baptist||Bluefield|WV
+n356526920|Bland Street Methodist Church|37.2557|-81.2123|methodist|2620 Bland Rd|Bluefield|WV|24701|(304) 325-9184|https://bland-street-united-methodist-church.business.site
+n356526949|Calvary Baptist Church|37.2615|-81.2401|baptist|1415 Highland Ave|Bluefield|WV|24701|(304) 952-8061|http://calvarybc.org
 n356526968|Church of Christ|37.2603|-81.2199|churchofchrist||Bluefield|WV
 n356526969|Church of Christ|37.2627|-81.2550|churchofchrist||Bluefield|WV
 n356526972|Church of God|37.2726|-81.2220|pentecostal||Bluefield|WV
 n356526974|Church of God|37.2589|-81.2202|pentecostal||Bluefield|WV
-n356526982|Fellowship Community Church|37.3698|-81.0716|nondenom||Princeton|WV
+n356526982|Fellowship Community Church|37.3698|-81.0716|nondenom||Princeton|WV|24740
 n356526984|Church of the Nazarene|37.2598|-81.2479|nazarene||Bluefield|WV
-n356526991|College Baptist Church|37.2561|-81.2195|baptist||Bluefield|WV
+n356526991|College Baptist Church|37.2561|-81.2195|baptist|1908 Jefferson St|Bluefield|WV|24701|(304) 327-5440|http://www.collegeavenuewv.com/
 n356527000|East End Baptist Church|37.2740|-81.2104|baptist||Bluefield|WV
 n356527001|Edwards Memorial Presbyterian Church|37.2710|-81.2273|presbyterian||Bluefield|WV
 n356527008|Emmanuel Baptist Church|37.2689|-81.2298|baptist||Bluefield|WV
-n356527016|First Baptist Church|37.2510|-81.2332|baptist||Bluefield|WV
-n356527019|First Christian Church|37.2571|-81.2161|disciples||Bluefield|WV
+n356527016|First Baptist Church|37.2510|-81.2332|baptist|1325 Augusta St|Bluefield|WV|24701|(304) 327-2495|http://www.firstbaptistbluefield.com/
+n356527019|First Christian Church|37.2571|-81.2161|disciples|2200 Bland Rd|Bluefield|WV|24701|(304) 327-5633|http://www.bluefieldfcc.com/
 n356527022|First Church of God|37.3708|-81.0918|pentecostal||Princeton|WV
-n356527071|John Stewart Memorial Methodist Church|37.2663|-81.2211|methodist||Bluefield|WV
+n356527071|John Stewart Memorial Methodist Church|37.2663|-81.2211|methodist|Jones St|Bluefield|WV|24701|(304) 327-5076|http://www.umc.org
 n356527109|Melrose Presbyterian Church|37.3890|-81.0543|presbyterian||Princeton|WV
 n356527129|Mount Olive Baptist Church|37.2746|-81.2165|baptist||Bluefield|WV
 n356527134|Mountain Creek Missionary Baptist Church|37.5437|-81.0526|baptist||Beckley|WV
-n356527143|New Hope Church|37.3389|-81.1666|||New Hope|WV
+n356527143|New Hope Church|37.3389|-81.1666|methodist|4225 New Hope Rd|New Hope|WV|24739|(304) 425-9268|http://www.umc.org
 n356527178|Princeton Presbyterian Church|37.3698|-81.0956|presbyterian||Princeton|WV
 n356527181|Raleigh Street Methodist Church|37.2690|-81.2234|methodist||Bluefield|WV
 n356527183|Refuge Church of Christ|37.2703|-81.2270|churchofchrist||Bluefield|WV
 n356527196|Salvation Army Chapel|37.2690|-81.2207|salvation||Bluefield|WV
 n356527201|Sandlick United Methodist Church|37.3387|-81.2223|methodist||Bluefield|WV
 n356527211|South Bluefield Christian Church|37.2673|-81.2184|||Bluefield|WV
-n356527227|Trinity United Methodist Church|37.2554|-81.2204|methodist||Bluefield|WV
+n356527227|Trinity United Methodist Church|37.2554|-81.2204|methodist|401 College Ave|Bluefield|WV|24701|(304) 327-7448|http://trinitybluefield.com/
 n356527229|Union Baptist Church|37.2651|-81.2237|baptist||Bluefield|WV
-n356527230|Union Church|37.2935|-81.1512|||Bluefield|WV
+n356527230|Union Church|37.2935|-81.1512||322 Eagles Mountain Rd|Bluefield|WV|24701
 n356527238|Websters Methodist Temple|37.3712|-81.1054|methodist||Princeton|WV
 n356527240|Wesleyan Methodist Church|37.2593|-81.2493|methodist||Bluefield|WV
-n356527242|Westminster Presbyterian Church|37.2548|-81.2190|presbyterian||Bluefield|WV
-n356527594|Ceres Baptist Church|37.3065|-81.1476|baptist||Bluefield|WV
-n356527595|Cumberland Heights Baptist Church|37.2613|-81.1897|baptist||Bluefield|WV
+n356527242|Westminster Presbyterian Church|37.2548|-81.2190|presbyterian|2005 Washington St|Bluefield|WV|24701|(304) 325-9121|http://www.wpcbluefield.com/
+n356527594|Ceres Baptist Church|37.3065|-81.1476|baptist|3747 Maple Acres Rd|Bluefield|WV|24701|(304) 327-9782|https://www.wvcsb.org/churches/ceres-baptist-church
+n356527595|Cumberland Heights Baptist Church|37.2613|-81.1897|baptist|3811 E Cumberland Rd|Bluefield|WV|24701|(304) 325-9255|http://www.chbconline.com/
 n356527597|First Pentecostal Holiness Church|37.2545|-81.2322|pentecostal||Bluefield|WV
 n356531620|Church of Christ|37.4357|-81.5823|churchofchrist||Welch|WV
 n356531621|Church of God|37.4415|-81.5993|pentecostal||Welch|WV
-n356531627|Court Street Methodist Church|37.4365|-81.5804|methodist||Welch|WV
+n356531627|Court Street Methodist Church|37.4365|-81.5804|methodist|270 Court St|Welch|WV|24801|(304) 436-4330|https://www.whartonfumc.org
 n356531634|First Baptist Church|37.4265|-81.5068|baptist||Kimball|WV
-n356531656|Mount Nebo Baptist Church|37.4268|-81.5093|baptist||Kimball|WV
-n356531667|Saint James Baptist Church|37.4351|-81.5824|baptist||Welch|WV
+n356531656|Mount Nebo Baptist Church|37.4268|-81.5093|baptist|24 Chestnut St|Kimball|WV|24801
+n356531667|Saint James Baptist Church|37.4351|-81.5824|baptist|135 Court St|Welch|WV|24801|(304) 436-4613
 n356531686|West Welch Church of God|37.4232|-81.5898|pentecostal||Welch|WV
 n356531728|Grace Episcopal Church|37.4032|-81.4643|episcopal||Keystone|WV
 n356531754|Keystone Methodist Episcopal Church|37.4136|-81.4511|methodist||Keystone|WV
 n356531765|Memorial Presbyterian Church|37.4169|-81.4445|presbyterian||Keystone|WV
-n356531772|Northfork Baptist Church|37.4144|-81.4330|baptist||Northfork|WV
+n356531772|Northfork Baptist Church|37.4144|-81.4330|baptist|123 Barker St|Northfork|WV|24868|(304) 862-2411|https://tithe.ly/give_new/www/
 n356531775|Northfork Presbyterian Church|37.4144|-81.4319|presbyterian||Northfork|WV
-n356537067|Campus Church of God|37.7243|-81.7173|pentecostal||Oceana|WV
+n356537067|Campus Church of God|37.7243|-81.7173|pentecostal|91 Paynter Br|Oceana|WV|24827|(304) 583-9499|https://www.churchofgod.org/
 n356537071|Crany Baptist Church|37.7404|-81.5359|baptist||Kopperston|WV
 n356537092|Lacoma Baptist Church|37.7423|-81.6826|baptist||Oceana|WV
 n356537097|Pierpoint Freewill Baptist Church|37.6273|-81.3914|baptist||Mullens|WV
-n356537100|Saulsville Baptist Church|37.6384|-81.4565|baptist||Mullens|WV
+n356537100|Saulsville Baptist Church|37.6384|-81.4565|baptist||Mullens|WV|25882|(304) 294-8040
 n356537104|Allen Junction Church of God|37.5935|-81.3474|pentecostal||Mullens|WV
 n356537108|Bethel African Methodist Episcopal Church|37.5809|-81.3882|methodist||Mullens|WV
 n356537110|Bud-Alpoca Methodist Church|37.5379|-81.3795|methodist||Bud|WV
 n356537111|Covel Missionary Baptist Church|37.4909|-81.3209|baptist||Bud|WV
 n356537114|First Baptist Church|37.5787|-81.3893|baptist||Mullens|WV
-n356537118|Highland Avenue Baptist Church|37.5830|-81.3823|baptist||Mullens|WV
-n356537127|Otsego Bible Chapel|37.6116|-81.3744|||Mullens|WV
+n356537118|Highland Avenue Baptist Church|37.5830|-81.3823|baptist||Mullens|WV||(304) 993-2297
+n356537127|Otsego Bible Chapel|37.6116|-81.3744||62 Brookside Dr|Mullens|WV|25882|(304) 294-8776
 n356537236|Spencer United Methodist Church|37.9632|-81.8535|methodist||Madison|WV
 n356537247|Van United Methodist Church|37.9718|-81.7051|methodist||Madison|WV
 n356537954|Apostolic Faith Church|37.8379|-81.9640|pentecostal||Stollings|WV
 n356537956|Aracoma Baptist Church|37.8590|-81.9915|baptist||Aracoma|WV
 n356537972|Church of Christ|37.8380|-81.9635|churchofchrist||Stollings|WV
 n356537973|Church of God|37.8647|-81.9872|pentecostal||West Logan|WV
-n356537976|Church of the Nazarene|37.8496|-81.9928|nazarene|410 Dingess Street|Logan|WV|25601
-n356537986|Ebenezer Baptist Church|37.8473|-81.9882|baptist||Logan|WV
+n356537976|Church of the Nazarene|37.8496|-81.9928|nazarene|410 Dingess Street|Logan|WV|25601|(304) 752-6778|http://www.logannaz.org/
+n356537986|Ebenezer Baptist Church|37.8473|-81.9882|baptist|126 Charles St|Logan|WV|25601|(304) 752-3440|https://ebenezer-missionary-baptist-church-wv.hub.biz/
 n356537988|Faith Independent Baptist Church|37.8448|-81.9832|baptist||Logan|WV
-n356537989|First Baptist Church|37.8465|-81.9901|baptist||Logan|WV
+n356537989|First Baptist Church|37.8465|-81.9901|baptist|423 Main St|Logan|WV|25601|(304) 752-4071|http://www.loganfirstbaptist.com/
 n356537990|First Christian Church|37.8464|-81.9897|disciples||Logan|WV
 n356537991|First Church of God|37.8454|-81.9872|pentecostal||Logan|WV
-n356537992|First Presbyterian Church|37.8441|-81.9843|presbyterian||Logan|WV
+n356537992|First Presbyterian Church|37.8441|-81.9843|presbyterian|622 Stratton St|Logan|WV|25601|(304) 752-6232|http://www.fpclogan.org/
 n356537993|Free Methodist Church|37.8745|-81.9826|methodist||Peach Creek|WV
-n356537999|Holy Trinity Episcopal Church|37.8444|-81.9852|episcopal||Logan|WV
-n356538021|Nighbert Memorial United Methodist Church|37.8484|-81.9926|methodist||Logan|WV
-n356538053|West Logan Baptist Church|37.8677|-81.9862|baptist||West Logan|WV
+n356537999|Holy Trinity Episcopal Church|37.8444|-81.9852|episcopal|604 Stratton St|Logan|WV|25601|(304) 785-9803|http://holytrinitywillows.com
+n356538021|Nighbert Memorial United Methodist Church|37.8484|-81.9926|methodist||Logan|WV|25601|(304) 752-7931|http://loganwvmethodist.org/
+n356538053|West Logan Baptist Church|37.8677|-81.9862|baptist|804 Ninth St|West Logan|WV|25601|(304) 752-3208|http://www.westloganchurch.com/
 n356538065|Advent Christian Church|37.7768|-81.1768|||Beckley|WV
-n356538084|Beckley Regular Baptist Church|37.7790|-81.1723|baptist||Beckley|WV
-n356538085|Beckley United Pentecostal Church|37.7676|-81.1623|pentecostal||Beckley|WV
-n356538099|Calloway Heights Community Church|37.7943|-81.1820|nondenom||Sprague|WV
-n356538100|Calvary Baptist Church|37.7709|-81.2079|baptist||Mabscott|WV
-n356538104|Central Baptist Church|37.7693|-81.1712|baptist||Beckley|WV
-n356538108|Church of God|37.7845|-81.1790|pentecostal||Beckley|WV
+n356538084|Beckley Regular Baptist Church|37.7790|-81.1723|baptist|707 Johnstown Rd|Beckley|WV|25801|(304) 252-9020|http://www.beckleybaptist.org/
+n356538085|Beckley United Pentecostal Church|37.7676|-81.1623|pentecostal|2230 S Kanawha St|Beckley|WV|25801|(304) 586-2408|http://www.upci.org
+n356538099|Calloway Heights Community Church|37.7943|-81.1820|nondenom|107 Cherry St|Sprague|WV|25801|(304) 283-9534|https://fbcbeckley.org/
+n356538100|Calvary Baptist Church|37.7709|-81.2079|baptist|102 Spruce St|Mabscott|WV|25871
+n356538104|Central Baptist Church|37.7693|-81.1712|baptist|197 Brooks St|Beckley|WV|25801|(304) 253-9462|https://centralbcs.org
+n356538108|Church of God|37.7845|-81.1790|pentecostal|1104 Scott Ave|Beckley|WV|25801
 n356538111|Church of God in Christ|37.7668|-81.1765|pentecostal||Beckley|WV
-n356538133|East Beckley Seventh Day Adventist Church|37.7729|-81.1707|adventist||Beckley|WV
-n356538134|Ebenezer Baptist Church|37.7748|-81.1870|baptist||Beckley|WV
+n356538133|East Beckley Seventh Day Adventist Church|37.7729|-81.1707|adventist||Beckley|WV|25801|(304) 252-1336|http://www.bbuffalohispanic22.adventistchurchconnect.org
+n356538134|Ebenezer Baptist Church|37.7748|-81.1870|baptist||Beckley|WV||(304) 252-4881|http://www.ebenezerbaptistchurch.net
 n356538140|First Assembly of God Church|37.7797|-81.1926|pentecostal||Beckley|WV
-n356538142|First Baptist Church|37.7037|-81.0990|baptist||Shady Spring|WV
+n356538142|First Baptist Church|37.7037|-81.0990|baptist|152 Flat Top Rd|Shady Spring|WV|25918|(304) 763-4738|http://fbcss.com/
 n356538144|First Baptist Church of Harper Heights|37.7998|-81.2451|baptist||Beckley|WV
-n356538145|First Baptist Church of North Beckley|37.7918|-81.1884|baptist||Sprague|WV
-n356538147|First Christian Church|37.7784|-81.1890|disciples||Beckley|WV
+n356538145|First Baptist Church of North Beckley|37.7918|-81.1884|baptist|110 Ellis St|Sprague|WV|25801|(304) 252-0586|http://beckleyfirstbaptist.org
+n356538147|First Christian Church|37.7784|-81.1890|disciples|103 Wickham Ave|Beckley|WV|25801|(304) 253-6114
 n356538148|First Church of God|37.7718|-81.1957|pentecostal||Beckley|WV
-n356538149|First Church of the Nazarene|37.7782|-81.1748|nazarene||Beckley|WV
-n356538155|Free and Independent Holiness Church|37.7815|-81.1798|pentecostal||Beckley|WV
+n356538149|First Church of the Nazarene|37.7782|-81.1748|nazarene|607 Johnstown Rd|Beckley|WV|25801|(304) 253-1928|http://www.beckleyfirstnaz.com/
+n356538155|Free and Independent Holiness Church|37.7815|-81.1798|pentecostal|106 7th St|Beckley|WV|25801|(304) 252-9549
 n356538156|Friendly Chapel Church|37.7621|-81.1712|||Beckley|WV
 n356538163|Good Samaritan Church of God in Christ|37.7687|-81.1804|pentecostal||Beckley|WV
 n356538166|Harper Heights Missionary Baptist Church|37.8068|-81.2417|baptist||Beckley|WV
 n356538172|Hill Crest Regular Baptist Church|37.7765|-81.2048|baptist||Beckley|WV
 n356538173|Holiness Church|37.7726|-81.1659|pentecostal||Beckley|WV
-n356538174|Holiness Church of Jesus|37.7657|-81.1793|pentecostal||Beckley|WV
-n356538191|Jones Memorial Baptist Church|37.7766|-81.1646|baptist||Beckley|WV
+n356538174|Holiness Church of Jesus|37.7657|-81.1793|pentecostal|127 Ringleben St|Beckley|WV|25801|(304) 253-0762
+n356538191|Jones Memorial Baptist Church|37.7766|-81.1646|baptist|401 Allen Ave|Beckley|WV|25801|(304) 255-0851|http://jmbcwv.homestead.com
 n356538218|Mabscott Fundamental Christian Church|37.7657|-81.2084|||Mabscott|WV
-n356538219|Mabscott Holiness Church|37.7754|-81.2134|pentecostal||Mabscott|WV
+n356538219|Mabscott Holiness Church|37.7754|-81.2134|pentecostal|127 Vision St|Mabscott|WV|25801|(304) 252-9684|http://www.mhcwv.com/
 n356538226|Maxwell Hill Baptist Church|37.8035|-81.2023|baptist|301 Teel Road|Beckley|WV|25801|(304) 253-0366|http://maxwellhillbaptist.com/
-n356538229|Memorial Baptist Church|37.7715|-81.1732|baptist||Beckley|WV
-n356538235|Mount Tabor Baptist Church|37.7946|-81.2318|baptist||Beckley|WV
+n356538229|Memorial Baptist Church|37.7715|-81.1732|baptist|1405 S Kanawha St|Beckley|WV|25801|(304) 255-1575|http://www.mbcbeckley.com/
+n356538235|Mount Tabor Baptist Church|37.7946|-81.2318|baptist|262 Mt Tabor Rd|Beckley|WV|25801|(304) 252-3271|http://collegefinderhub.com
 n356538242|New Covenant Holiness Church|37.7698|-81.1804|pentecostal||Beckley|WV
-n356538244|New Hope Baptist Church|37.7726|-81.1693|baptist||Beckley|WV
-n356538246|New Saint Matthew African Methodist Episcopal Church|37.7665|-81.1757|methodist||Beckley|WV
+n356538244|New Hope Baptist Church|37.7726|-81.1693|baptist|305 Worley Rd|Beckley|WV|25801|(304) 252-6694|https://www.nhbc-wv.org
+n356538246|New Saint Matthew African Methodist Episcopal Church|37.7665|-81.1757|methodist|103 Mills Ave|Beckley|WV|25801|(304) 252-1002|https://www.ame-church.com/
 n356538250|Open Bible Baptist Church|37.7896|-81.1682|baptist||Beckley|WV
 n356538257|Pentecostal Church of Christ|37.7704|-81.1790|churchofchrist||Beckley|WV
-n356538290|Saint Luke Church of God Apostollic|37.7682|-81.1815|pentecostal||Beckley|WV
-n356538291|Saint Marys United Methodist Church|37.7701|-81.1657|methodist||Beckley|WV
-n356538295|Saint Paul Baptist Temple|37.7684|-81.1765|baptist||Beckley|WV
-n356538297|Saint Stephens Episcopal Church|37.7746|-81.1970|episcopal||Beckley|WV
+n356538290|Saint Luke Church of God Apostollic|37.7682|-81.1815|pentecostal||Beckley|WV|25801||https://www.stlukecoga.com/
+n356538291|Saint Marys United Methodist Church|37.7701|-81.1657|methodist|2014 S Kanawha St|Beckley|WV|25801|(304) 255-5065
+n356538295|Saint Paul Baptist Temple|37.7684|-81.1765|baptist|129 Rice St|Beckley|WV|25801|(304) 252-7579|https://locations.commercebank.com/locations/branch/il/columbia/995-columbia-centre
+n356538297|Saint Stephens Episcopal Church|37.7746|-81.1970|episcopal|200 Virginia St|Beckley|WV|25801|(304) 253-9672|http://www.episcopalcafe.com/support_the_cafe/
 n356538305|Second Baptist Church|37.7648|-81.1776|baptist||Beckley|WV
 n356538307|Seventh Day Adventist Church|37.7790|-81.1754|adventist||Beckley|WV
-n356538331|Stanaford Missionary Baptist Church|37.8165|-81.1515|baptist||Stanaford|WV
+n356538331|Stanaford Missionary Baptist Church|37.8165|-81.1515|baptist|123 Hoist Rd|Stanaford|WV|25927|(304) 253-2525|http://smbcwv.org/
 n356538353|United Church of Christ|37.7654|-81.1737|ucc||Beckley|WV
 n356538356|Vry Freewill Baptist Church|37.6532|-81.3148|baptist||Rhodell|WV
-n356538358|Welcome Baptist Church|37.7832|-81.1790|baptist||Beckley|WV
+n356538358|Welcome Baptist Church|37.7832|-81.1790|baptist|206 8th St|Beckley|WV|25801|(304) 252-5818|https://ndama5501.wixsite.com/website/book-online
 n356538363|Wickline Memorial Wesleyan Church|37.7712|-81.1615|methodist||Beckley|WV
 n356559838|Antioch Church|37.2321|-81.9310|||Oakwood|VA
-n356560048|Bee Run Church|37.3174|-81.9804|||Grundy|VA
+n356560048|Bee Run Church|37.3174|-81.9804|baptist|8361 Slate Creek Rd|Grundy|VA|24614
 n356560129|Bethany Church|37.2430|-81.9080|||Oakwood|VA
 n356560467|Brown Church|37.1914|-81.5245|||Tazewell|VA
 n356560928|Cole Chapel|37.2240|-81.8701|||Richlands|VA
@@ -334,9 +334,9 @@ n356560929|Cole Church|37.2335|-81.8196|||Richlands|VA
 n356561183|Davis Chapel|37.0687|-81.8155|||Richlands|VA
 n356561807|Fuller Chapel|37.1021|-81.9707|||Honaker|VA
 n356561846|Gardner Church|37.0243|-81.9304|||Honaker|VA
-n356562339|Hill Creek Church|37.1029|-81.8248|||Richlands|VA
+n356562339|Hill Creek Church|37.1029|-81.8248|baptist|676 Hill Creek Rd|Richlands|VA|24641|(276) 963-4919
 n356562450|Horton Ridge Church|37.0962|-81.8873|||Raven|VA
-n356562566|Ivy Spring Church|37.0748|-81.8898|||Raven|VA
+n356562566|Ivy Spring Church|37.0748|-81.8898||8406 Swords Creek Rd|Raven|VA|24649|(276) 443-3032
 n356562593|Jacksons Chapel|37.0412|-81.9790|||Honaker|VA
 n356562657|Jewell Camp Chapel|37.2393|-81.8393|||Richlands|VA
 n356562658|Jewell Chapel|37.2201|-81.7821|||Richlands|VA
@@ -354,23 +354,23 @@ n356563932|New Garden Church|37.0131|-81.9657|||Honaker|VA
 n356564053|North Side Church|37.3609|-81.9810|||Grundy|VA
 n356564116|Oak Grove Church|37.2779|-81.8112|||Raysal|VA
 n356564540|Pine Creek Church|37.0768|-81.9079|||Raven|VA
-n356565106|Road Ridge Church|37.1176|-81.8820|||Raven|VA
+n356565106|Road Ridge Church|37.1176|-81.8820|pentecostal||Raven|VA|24639|(276) 963-9145
 n356565108|Road Ridge Church|37.0977|-81.8683|||Raven|VA
 n356565640|Salem Church|37.1504|-81.6552|||Tazewell|VA
 n356566122|Smith Church|37.1804|-81.8265|||Richlands|VA
 n356567281|Wesleyan Church|37.0354|-81.9123|methodist||Honaker|VA
 n356570789|Bundys Chapel|37.0748|-81.6151|||Tazewell|VA
-n356570985|Central Church|37.1187|-81.0079|||Bland|VA
+n356570985|Central Church|37.1187|-81.0079|methodist|22 Point Pleasant Rd|Bland|VA|24315|(276) 688-4521|http://www.holston.org/churches/central-umc-bland-bland-va
 n356571016|Chestnut Grove Church|37.1543|-81.3529|||Gratton|VA
 n356571082|Clear Fork Church|37.2204|-81.1690|||Bluefield|VA
 n356571178|Concord Church|37.1307|-81.4332|||Gratton|VA
 n356571439|Dry Fork Church|37.2662|-81.0920|||Rocky Gap|VA
-n356571494|Ebenezer United Methodist Church|37.2229|-81.3354|methodist||Bluefield|VA
+n356571494|Ebenezer United Methodist Church|37.2229|-81.3354|methodist||Bluefield|VA|24605|(276) 322-3253
 n356571496|Ebenezer Church|37.2412|-81.4584|||Abbs Valley|VA
 n356571931|Gospel Hall|37.2369|-81.2660|||Bluefield|VA
 n356571935|Gospel Mission|37.2390|-81.3412|||Bluefield|VA
 n356571937|Gospel Tabernacle|37.1190|-81.4989|||Tazewell|VA
-n356572035|Green Valley Church|37.1462|-81.2451|||Bluefield|VA
+n356572035|Green Valley Church|37.1462|-81.2451|nondenom||Bluefield|VA||(276) 688-2394
 n356572051|Greens Chapel|37.0157|-81.7329|||Claypool Hill|VA
 n356572152|Harmon Church|37.2282|-81.4370|||Abbs Valley|VA
 n356572817|Laurel Fork Church|37.2407|-81.1776|||Bluefield|VA
@@ -381,17 +381,17 @@ n356573548|Mount View Church|37.0240|-81.0784|||Wytheville|VA
 n356573568|Mount Zion Church|37.1821|-81.4307|||Springville|VA
 n356573619|Mountain View Church|37.1162|-81.4998|||Tazewell|VA
 n356573775|North Holston Church|37.0215|-81.3376|||Bluefield|VA
-n356573929|Parkview Church|37.2365|-81.2877|||Bluefield|VA
+n356573929|Parkview Church|37.2365|-81.2877|baptist|101 Hockman Pike|Bluefield|VA|24605|(276) 326-1886|http://www.parkviewbaptistva.com/
 n356574105|Pleasant Hill Church|37.0670|-81.5558|||Tazewell|VA
 n356574506|Saint Lukes Church|37.0076|-81.0990|||Wytheville|VA
 n356574558|Salem Church|37.1623|-81.0359|||Bluefield|VA
 n356574721|Sharon Church|37.0164|-81.3491|||Bluefield|VA
-n356574925|Springville Church|37.1994|-81.3920|||Springville|VA
+n356574925|Springville Church|37.1994|-81.3920||163 Camden Dr|Springville|VA|24630||http://www.springvillechristianchurch.com/
 n356575031|Strader Church|37.0471|-81.0648|||Wytheville|VA
 n356575170|The Brick Church|37.0262|-81.0373|||Wytheville|VA
 n356575231|Thompson Valley Church|37.0807|-81.5296|||Tazewell|VA
 n356575327|Tynes Chapel|37.2796|-81.0360|||Bluefield|VA
-n356575371|Valley Gospel Mission|37.2437|-81.4540|||Abbs Valley|VA
+n356575371|Valley Gospel Mission|37.2437|-81.4540|pentecostal|135 Sherri St|Abbs Valley|VA|24605|(276) 988-7203
 n356575536|Wesley Chapel|37.0104|-81.5458|||Tazewell|VA
 n356575562|West End Church|37.1168|-81.6582|||Pounding Mill|VA|||||w
 n356575644|Williams Chapel|37.2571|-81.0137|||Bluefield|VA
@@ -403,58 +403,422 @@ n356584835|Loggy Bottom Church|37.2448|-81.8996|||Oakwood|VA
 n356584912|Gents Church|37.0548|-81.9832|||Honaker|VA
 n356584944|Lynn Spring Church|37.1084|-81.9398|||Raven|VA
 n356584985|Valley View Church|37.0282|-81.9675|||Honaker|VA
-n356584992|Apostolic Church of Jesus Christ|37.0855|-81.8118|pentecostal||Richlands|VA
+n356584992|Apostolic Church of Jesus Christ|37.0855|-81.8118|pentecostal|200 Cliff St|Richlands|VA|24641|(276) 964-2658
 n356584996|Bandy Assembly of God Church|37.1344|-81.6980|pentecostal||Pounding Mill|VA
 n356585007|Bethel United Methodist Church|37.2557|-81.2709|methodist||Bluefield|VA
 n356585019|Church of God|37.2548|-81.2723|pentecostal||Bluefield|VA
 n356585027|Dick Creek Church|37.1686|-81.5997|||Tazewell|VA
-n356585035|Fincastle Baptist Church|37.1257|-81.4937|baptist||Tazewell|VA
-n356585037|First Assembly of God Church|37.0891|-81.7890|pentecostal||Richlands|VA
-n356585041|First Methodist Church|37.2512|-81.2712|methodist||Bluefield|VA
-n356585043|First United Methodist Church|37.0965|-81.7969|methodist||Richlands|VA
-n356585049|Graham Christian Church|37.2521|-81.2832|||Bluefield|VA
-n356585054|Graham Presbyterian Church|37.2521|-81.2709|presbyterian||Bluefield|VA
+n356585035|Fincastle Baptist Church|37.1257|-81.4937|baptist|1780 E Fincastle Tpke|Tazewell|VA|24651|(276) 988-4346
+n356585037|First Assembly of God Church|37.0891|-81.7890|pentecostal|151 Flat Top Rd|Richlands|VA|24641|(276) 596-9035|https://tithe.ly/give
+n356585041|First Methodist Church|37.2512|-81.2712|methodist|200 S College Ave|Bluefield|VA|24605|(276) 326-1466|https://www.bluefieldfumc.org/home
+n356585043|First United Methodist Church|37.0965|-81.7969|methodist|402 Suffolk Ave|Richlands|VA|24641|(276) 964-4311|http://www.richlandsfmc.org/
+n356585049|Graham Christian Church|37.2521|-81.2832||1101 Virginia Ave|Bluefield|VA|24605|(276) 326-1212|http://disciples.org/congregation/listing/graham-christian-church/claim
+n356585054|Graham Presbyterian Church|37.2521|-81.2709|presbyterian|140 S College Ave|Bluefield|VA|24605|(276) 322-5775|https://www.fincastlepresbyterian.org
 n356585066|Holiness Gospel Tabernacle|37.2510|-81.2807|pentecostal||Bluefield|VA
 n356585074|Jewell Ridge Presbyterian Church|37.1853|-81.7882|presbyterian||Richlands|VA
 n356585082|Laymen Chapel Methodist Protestant Church|37.0904|-81.8079|methodist||Richlands|VA
-n356585102|Memorial Baptist Church|37.2535|-81.2673|baptist||Bluefield|VA
+n356585102|Memorial Baptist Church|37.2535|-81.2673|baptist|401 Virginia Ave|Bluefield|VA|24605|(276) 326-1430|https://www.mbcblfd.net
 n356585112|New Light Holiness Church|37.0970|-81.8084|pentecostal||Richlands|VA
 n356585120|Pentecostal Holiness Church|37.0963|-81.8084|pentecostal||Richlands|VA
 n356585146|First Christian Church in Richlands|37.0945|-81.7993|disciples|1502 2nd Street|Richlands|VA|24641|(276) 964-9055|https://fccrichlandsva.org|Su 11:00|w
-n356585151|Richlands Presbyterian Church|37.0938|-81.7965|presbyterian||Richlands|VA
+n356585151|Richlands Presbyterian Church|37.0938|-81.7965|presbyterian|200 Lee St|Richlands|VA|24641|(276) 964-9465|https://richlandspresbyterianchurch.org/
 n356585163|Saint Marys Episcopal Church|37.2512|-81.2732|episcopal||Bluefield|VA
 n356585167|Sheffys Chapel|37.2177|-81.4582|||Abbs Valley|VA
-n356585188|Tabernacle Baptist Church|37.2557|-81.2695|baptist||Bluefield|VA
-n356585192|Tazewell Christian Church|37.1169|-81.5189|||Tazewell|VA
-n356585207|Virginia Avenue United Methodist Church|37.2487|-81.2943|methodist||Bluefield|VA
+n356585188|Tabernacle Baptist Church|37.2557|-81.2695|baptist|113 Wilson St|Bluefield|VA|24605|(276) 326-3414|http://tbckingsport.weebly.com
+n356585192|Tazewell Christian Church|37.1169|-81.5189|episcopal|211 N Central Ave|Tazewell|VA|24651|(276) 988-2889|http://www.tazewellcountycor.org
+n356585207|Virginia Avenue United Methodist Church|37.2487|-81.2943|methodist|1901 Virginia Ave|Bluefield|VA|24605|(276) 326-3700|http://www.umc.org
 n356605290|Rural Retreat Baptist Church|37.4978|-81.4603|baptist||Pineville|WV
-n3996502957|Glorious Church-God in Christian|37.8949|-81.1646|||Mount Hope|WV
+n3996502957|Glorious Church-God in Christian|37.8949|-81.1646|pentecostal|421 Main St|Mount Hope|WV|25880|(304) 877-5341|http://thegloriouscogic.org
 n4424315980|Clear Fork Advent Christian Church|37.6286|-81.6801|other|5764 Clear Fork Rd.|Clear Fork|WV|24822
-n529139506|Destiny Outreach Ministries|37.1872|-81.4175|||Springville|VA
+n529139506|Destiny Outreach Ministries|37.1872|-81.4175||106 Ireson Rd|Springville|VA|24630|(276) 326-3624|http://www.domtoday.com/
 n5326396449|Pentecostal Revival Center|37.3696|-81.0706|pentecostal||Princeton|WV
-n5326412127|Church of Christ|37.3613|-81.1261|churchofchrist||Princeton|WV
+n5326412127|Church of Christ|37.3613|-81.1261|churchofchrist|311 New Hope Rd|Princeton|WV|24740|(304) 425-5002|http://church-of-christ.org
 n5388005140|Harbor Light|37.6919|-81.6268||Cook Parkway|Oceana|WV|24870
 n5388005141|The Promise Land Church|37.6919|-81.6267||Cook Parkway|Oceana|WV|24870
 n5388005142|Oceana Church of Christ|37.6919|-81.6260|churchofchrist|879 Cook Parkway|Oceana|WV|24870
-n5388005143|Delilah United Methodist Church|37.6926|-81.6255|methodist|107 Weaver Street|Oceana|WV|24870
-n5388005144|Oceana Freewill Baptist Church|37.6915|-81.6333|baptist|Monroe Street|Oceana|WV|24870
+n5388005143|Delilah United Methodist Church|37.6926|-81.6255|methodist|107 Weaver Street|Oceana|WV|24870|(304) 682-8105
+n5388005144|Oceana Freewill Baptist Church|37.6915|-81.6333|baptist|Monroe Street|Oceana|WV|24870|(304) 682-5026|http://www.staffordfamilyfuneralhome.com/
 n5791365311|Gilbert Creek Church|37.5922|-81.9103|||Gilbert|WV
-n6008091637|Ghent Church Of God|37.6233|-81.1127|pentecostal||Beckley|WV
+n6008091637|Ghent Church Of God|37.6233|-81.1127|pentecostal|137 Center St Ext|Beckley|WV|25843|(304) 673-5988|http://www.ghentchurch.com/
 n8812623821|Harvey Methodist Church|37.9364|-81.1363|methodist||Harvey|WV
-n8954718730|I Heart Church|37.8521|-81.1884||294 Crossroads Drive|Mount Hope|WV|25880
+n8954718730|I Heart Church|37.8521|-81.1884||294 Crossroads Drive|Mount Hope|WV|25880|(304) 252-5550|http://www.iheartchurch.online/
 n9422744914|New Beginnings Christian Church|37.3394|-81.7362||Bartley Store Bottom Road|Bartley|WV
 n9422744915|Bartley Fellowship Church of God|37.3388|-81.7358|pentecostal|Bartley Store Bottom Road|Bartley|WV
 n9423684778|Jesus Church of Bartley|37.3376|-81.7511|||Bartley|WV
-n9945803041|Church of God|37.2539|-81.2812|pentecostal||Bluefield|VA
+n9945803041|Church of God|37.2539|-81.2812|pentecostal|104 Highland Ave|Bluefield|VA|24605|(276) 326-1356|https://www.churchofgod.org/
+o100995893424219|New Life Church|37.6692|-81.5758||7776 Appalachin Highway|Jesse|WV|24849|(304) 682-5830|http://www.newlifewv.com
+o102032055356641|Oakwood Full Gospel Church|37.1775|-81.9465|pentecostal|5978 Riverside Dr|Raven|VA|24639|(276) 498-7222|https://anchor.fm/jt-harman
+o108659739434501|First Baptist Church of Whitesville|37.9741|-81.5274|baptist|1026 Raleigh St|Whitesville|WV|25209|(304) 854-2549|http://www.firstb.org
+o109301982731155|White Oak Missionary Baptist Church|37.6955|-81.0811|baptist|688 Hinton Rd|White Oak|WV|25989
+o10993134185695|Gospel Chapel|37.7311|-81.1320||1134 C and O Dam Rd|Daniels|WV|25832|(304) 255-0007
+o110001229829149|Victory Baptist Church|37.3649|-81.0902|baptist|703 Maple St|Princeton|WV|24740|(304) 427-7549
+o110797314084399|Covenant Reformed Baptist Church|37.2593|-81.2497|baptist|2403 Bluefield Ave|Bluefield|WV|24701|(276) 322-1671|http://www.crbcbluefield.net/
+o112778619302868|Pine Grove Church Of Christ|37.3043|-81.8454|churchofchrist|1218 Buckeye Hollow Rd|Jolo|WV|24850||http://pinegrovechurch.org/
+o112893890037402|Church of God of Prophecy in North Tazewell|37.0691|-81.7453|pentecostal|115 Broadway St|North Tazewell|VA|24630|(276) 210-4255
+o113616366022074|Lutheran Church|37.0924|-81.3361|lutheran|7645 Burkes Garden Rd|Tazewell|VA|24651|(276) 472-2225
+o114024992897298|Clearview Methodist Church|37.0945|-81.8319|methodist||Richlands|VA|24612|(276) 964-9717|https://www.holston.org/church/2692889
+o115171843648221|Providence Bible Church|37.8113|-81.2253|nondenom|655 Dry Hill Rd|Beckley|WV|25801|(304) 712-9878|https://www.youtube.com/@pbcbeckley/streams
+o116650455390825|First Christian Church|37.3704|-81.0937|disciples|805 Straley Ave|Princeton|WV|24740|(304) 425-2369|http://princetondisciples.org/
+o118253514279714|Reclamation church|37.4321|-81.5825||151 Virginia Ave|Welch|WV|24801|(724) 840-9303|http://ReclamationWelch.com/
+o118342441624487|Weyanoke Church of God|37.4432|-81.2858|pentecostal|Lamar Road|Weyanoke|WV|24736|(304) 467-7412
+o119289964185432|Greater Life Pentecostal Church|37.8376|-81.9597|pentecostal|64 Charleston St|Logan|WV|25601
+o119319171958997|Rich Creek Baptist Church|37.4361|-81.1090|baptist|7690 Beckley Rd|Spanishburg|WV|25922|(304) 487-2167|http://richcreekbaptistchurch.com/
+o119548751722055|Hope Center Community Church|37.2747|-81.3799|nondenom|7680 Abbs Valley Rd|Bluefield|VA|24605|(276) 945-9292
+o120209004739954|Green Branch Church|37.7436|-81.8740||129 Main St|Man|WV|25635|(304) 583-6611
+o120562675784445|Raven Assembly of God|37.0884|-81.8511|pentecostal|814 Raven Rd|Raven|VA|24639|(276) 964-5333|https://tithe.ly/give
+o12087205923858|Mallory Church of God|37.7302|-81.8400|pentecostal|1990 Huff Creek Pkwy|Davin|WV|25634|(304) 583-9810|https://mallorychurchofgod.org/
+o121222666541206|House of the Lord Jesus|37.2343|-81.6066||3759 Rocket Boys Dr|Squire|WV|24884
+o121965203701956|Deliverance Temple Church|37.2877|-81.2526|pentecostal|1998 Coal Heritage Rd|Bluefield|WV|24701|(304) 325-7200|http://deliverancetemplechurch.wordpress.com/
+o122600331509689|Redeeming Grace Church|37.3675|-81.0753||100 Oliver Ave|Princeton|WV|24740|(304) 920-6192|http://www.redeemingrace.com/
+o123548806752935|Doran Wesleyan Church|37.0887|-81.8405|methodist|359 Kirby Rd|Raven|VA|24639||http://www.doranwesleyan.worthyofpraise.org/
+o123870643227706|St John United Holy Church|37.7700|-81.1803||318 Westmoreland St|Beckley|WV|25801|(304) 252-3661
+o124149951451414|Freedom Ministries|37.0695|-81.7613||227 Wellness Dr|Cedar Bluff|VA|24609|(276) 963-2092|http://gettingtoknowhim.com/
+o124793412970009|Mt Vernon Church of Lanark|37.8260|-81.1572||141 New Guinea Ave|Beckley|WV|25801|(304) 252-9937
+o126352212006097|Oakey Grove Missionary Baptist Church|37.3450|-81.0914|baptist||Clayton|NC||(504) 655-6320
+o12718875123499|Gracepointe Fellowship Church|37.7965|-81.2623||3674 Harper Rd|Beckley|WV|25851|(681) 207-3062
+o127545387876923|Sophia Church of God|37.7085|-81.2573|pentecostal|202 Basham St|Sophia|WV|25921
+o127774430211241|Hope Ministries Outreach|37.6680|-81.1245||1230 Blue Jay 6 Rd|Cool Ridge|WV|25825|(260) 410-5171|http://www.hopeministriesoutreach.org
+o129914616703757|Pure In Heart Ministries|37.1642|-81.5050||1767 Lake Witten Rd|North Tazewell|VA|24630|(276) 970-1121
+o130235980213277|Cales Chapel|37.6790|-81.2104|pentecostal|114 Lynwinn Rd|Coal City|WV|25823|(304) 683-5258
+o130288896762423|Church of God|37.8687|-81.1934|pentecostal|220 Maple Ln|Bradley|WV|25818|(304) 575-7563|https://www.churchofgod.org/
+o130537451977266|Sunbeam Chapel|37.8908|-81.9917||17 Counts Dr|Logan|WV|25601
+o131019460836867|Berwind Pentecostal Christian Church|37.2985|-81.6733|pentecostal|3363 Rift Berwind Rd|War|WV|24815|(304) 875-2375
+o133569154576394|True Light Christian Church|37.8923|-81.1689||732 Main St|Mount Hope|WV|25880|(304) 877-6200
+o134163637385019|Ceres Ministry Center|37.0500|-81.2700||116 Shewey Valley Rd|Bland|VA|24315|(540) 239-6512
+o135391185210690|Pines Creek Missionary Baptist Church|37.6224|-81.2293|baptist|Odd Rd.|Josephine|WV|25857|(304) 890-9898|http://www.pinescreek.com/
+o136530620920479|Christian Acres|37.3027|-81.2785||1351 Evangelism Rd|Bluefield|WV|24701|(304) 589-6296|http://ChristianAcres.camp/
+o136792865751874|Greater New Jerusalem Holiness Temple|37.7277|-81.2793|pentecostal|158 Loggins St|Glen White|WV|25849|(304) 252-4185
+o137021375021737|The Gospel Lighthouse|37.8758|-81.5148||8461 Coal River Rd|Naoma|WV|25140|(304) 854-7496
+o137744693702511|The Bridge Baptist Church|37.4170|-81.2447|baptist|10 Barger St|Matoaka|WV|24736|(304) 467-8994
+o138482962015871|Beaver First Baptist Church|37.7475|-81.1368|baptist|251 Oxley Cir|Beaver|WV|25813|(304) 255-9204
+o138522606444687|First Baptist Church|37.0156|-81.9751|baptist|New Garden Rd|Honaker|VA|24260|(276) 873-5187
+o138782370111301|Spirit & Truth Ministries - Oak Hill, WV|37.9737|-81.1465||100 Main St W|Oak Hill|WV|25901|(304) 465-8911
+o138964712170006|Logan Grace Outreach Seventh-Day Adventist Church|37.9182|-81.9733|adventist|5664 Old Logan Rd|Logan|WV|25601|(304) 752-7308|https://loganwv.adventistchurch.org/
+o140158331252662|Unity Church- Mabscott, WV|37.6447|-81.3016||102 State St|Beckley|WV|25801||https://unitychurch.churchcenter.com/home
+o14208455897829|Lighthouse Independent Baptist|37.7389|-81.0914|baptist|650 Grandview Rd|Daniels|WV|25832|(304) 763-9134|https://lighthousebaptistwv.com
+o142690030166187|Clear Fork Baptist Church Bastian, Va|37.1686|-81.3201|baptist|5977 Clearfork Rd|Bastian|VA|24314
+o142752648886316|Honeaker Church of Christ|37.0163|-81.9564|churchofchrist|45 Clark Dr|Honaker|VA|24260|(276) 873-4888|http://www.church-of-christ.org
+o142986662344216|New Covenant Church of Princeton|37.3688|-81.0869||202 Princeton Ave|Princeton|WV|24740|(304) 920-1922|http://www.nccprinceton.com/
+o143050224929649|Carlisle First Church of God|37.9609|-81.1802|pentecostal||Scarbro|WV
+o145379454983999|Lester Church of God|37.7331|-81.3060|pentecostal|260 2nd Ave|Lester|WV|25865|(304) 934-7722
+o146945219012700|Cunard Baptist Church|37.9980|-81.0393|baptist|1730 Cunard Rd|Fayetteville|WV|25840|(304) 574-3038
+o147332116233417|Trinity Presbyterian Church|37.1207|-81.4992|presbyterian|108 Hill St|Tazewell|VA|24651|(276) 988-9541|http://www.thebiblealone.com
+o14948384657828|Bluewell United Methodist Church|37.3075|-81.2568|methodist|228 Warden Ave|Bluefield|WV|24701|(304) 589-5378|http://www.umc.org/find-a-church/church/17236
+o151027518625468|Pentecostal Freedom Church|37.9523|-81.4263|pentecostal|7496 Clear Fork Rd|Colcord|WV|25048|(304) 854-1990
+o151596126767448|Family Worship Center|37.3245|-81.8232|pentecostal|12645 Marshall Hwy|Jolo|WV|24850|(304) 967-7457
+o151944771512832|Minden Missionary Baptist Church|37.9765|-81.1116|baptist|22 Minden Church Rd|Oak Hill|WV|25901|(304) 640-2308
+o152068023720796|Upland Baptist Church|37.3888|-81.4214|baptist|9 Chapel Rd|Fanrock|WV|24834|(304) 862-3528
+o152912621070228|Welch Church of God Maitland Circle, Welch WV|37.4723|-81.5425|pentecostal||Welch|WV
+o153142888097656|Lester First Church of God|37.7391|-81.3050|pentecostal||Lester|WV||(304) 252-4726|http://www.lesterfirstchurchofgod.co.nr/
+o153143983486961|Justice Christian Church|37.8922|-81.9920||210 2nd Ave|Logan|WV|25601|(304) 752-7208
+o154461464554984|Mid-Way Christian Church|37.2585|-81.1921||3014 Big Laurel Hwy|Bluefield|WV|24701|(304) 327-6697|http://www.mid-waychurch.com/
+o154906583599406|Horsepen Southern Baptist Church|37.6351|-81.9242|baptist|30 HC 72|Gilbert|WV|25621|(304) 664-8407|http://hpsbc.com
+o155003986483590|Life Church|37.0671|-81.7587||Claypool Hill Mall|Pounding Mill|VA|24609||http://lifechurchswva.com/
+o1552826838913|East River Church|37.2352|-81.3134||197 Business Rd|Bluefield|VA|24605|(276) 326-1846|http://www.eastriverchurch.com/
+o155581150598154|Bramwell Presbyterian Church|37.3244|-81.3117|presbyterian|Main St|Bramwell|WV|24715|(304) 248-8085|http://www.visitmercercounty.com
+o155655687451027|New Hope Assembly of God|37.7916|-81.9884|pentecostal|5323 Jerry W Hwy|Logan|WV|25601|(304) 946-4020|https://www.facebook.com/profile.php
+o158276343056991|Switzer Church of God|37.8012|-81.9838|pentecostal|14 Indian Springs Rd|Logan|WV|25647|(304) 946-2699
+o158613645420140|Legacy Church|37.7462|-81.1253||159 Granby Cir|Beaver|WV|25813||https://legacychurchwv.com
+o158617770066802|Beckley Praise Church|37.7887|-81.1846||250 Elm St|Beckley|WV|25801|(304) 573-4009|http://beckleypraisechurch.com
+o159745727200248|Teel Apostolic Church|37.7954|-81.1825|pentecostal|219 Front St|Beckley|WV|25801|(304) 253-9713|http://teelapostolic.com/
+o160306343113373|Mullensville Church of God in Jesus Name|37.5795|-81.5534|pentecostal|739 R D Bailey Hwy|Pineville|WV|24874
+o161191769357|Falls Mills Christian Church|37.2750|-81.3140||14836 Mud Fork Rd|Falls Mills|VA|24613|(276) 322-3100
+o161725213227438|Long Point Missionary Baptist Church|37.3448|-81.4438|baptist|217 Spencer Bottom Rd|Anawalt|WV|24801|(304) 320-5340|http://longpointmbc.org/
+o162161594992139|Living Water Church International|37.7711|-81.1615||125 Bero Ave|Beckley|WV|25801|(304) 923-1606
+o16277850968532|Mount Calvary Baptist Church|37.8218|-81.2153|baptist|1154 Dry Hill Rd|Beckley|WV|25801|(304) 252-3227|https://mountcalvaryondryhill.weebly.com/
+o163110658941112|Tazewell Family Worship Center|37.1388|-81.4928||240 Faith St|North Tazewell|VA|24630|(276) 988-9890|http://www.accelerantfaith.org/
+o163485865753467|Glen Fork Church of God|37.6885|-81.5220|pentecostal|RR 1 Box 70|Glen Fork|WV|25845|(304) 682-4740
+o163501607654962|Freedom Ministries|37.7422|-81.0903||808 Grandview Rd|Daniels|WV|25832|(681) 238-5710|https://www.freedomchurchwv.org/
+o163516969668775|Green Valley Community Church|37.1767|-81.1424|nondenom|Grapefield Road|Bastian|VA|24314|(276) 688-2394
+o164223508144720|Tazewell church of Christ|37.1436|-81.4859|churchofchrist|1520 Fincastle Turnpike|North Tazewell|VA|24651|(276) 780-2130|http://tazewell.churchofchrist.info/
+o165458164996264|Mullens Pentecostal Holiness Church|37.5728|-81.3935|pentecostal|1000-1011 Guyandotte Ave|Mullens|WV|25882|(304) 294-4595
+o167855882695281|Hollywood Missionary Baptist Church|37.7555|-81.2137|baptist|155 Luray St|Beckley|WV|25873|(304) 255-0733
+o16819714271918|Pineville Church of the Nazarene|37.5983|-81.5326|nazarene|State Hwy 10|Pineville|WV|24874|(304) 732-7418
+o168254836674496|Summerlee Wesleyan Church|37.9983|-81.1662|methodist|1880 Summerlee Rd|Oak Hill|WV|25901|(304) 469-7614
+o17289803860557|Jones Ave Church of God|37.9745|-81.1539|pentecostal|420 Jones Ave|Oak Hill|WV|25901|(304) 465-5401
+o173714070758980|Anchored In Truth Ministries|37.9278|-81.9805||24 Lazy River Rd|Pecks Mill|WV|25547|(304) 687-4274|http://chrissymarieministries.com/
+o174194888601563|City On A Hill|37.7396|-81.2348||1297 Robert C Byrd Dr|Crab Orchard|WV|25827|(304) 222-9553|http://cityonahillwv.com/
+o174356157350725|Bland Community Church|37.0762|-81.1701|nondenom|5120-5166 US-52|Bland|VA|24315
+o175140348796943|Glen White Church of God|37.7300|-81.2821|pentecostal|568 Carver Cir|Glen White|WV|25849|(304) 252-4872|https://www.glenwhitechurchofgod.com
+o177813325802644|New Covenant Fellowship|37.1373|-81.4864|pentecostal|468 Dial Ln|North Tazewell|VA|24630|(276) 979-4502|https://merchlink.com/collections/new-covenant-fellowship-church-of-god
+o177868542458222|Grandview Christian Church - GCC|37.7983|-81.0377||Table Rock Road|Beaver|WV|25813|(304) 763-3916|http://www.gccwv.com/
+o178839467479249|Calvary Assembly Of God|37.7941|-81.2061|pentecostal|319 Sunset Dr|Beckley|WV|25801|(304) 252-0717|https://www.outoftheboxchurch.com
+o179262056136721|Boissevain Baptist Church|37.2823|-81.3808|baptist|594 Boissevain Rd|Bluefield|VA|24605|(276) 945-2170|http://boissevain-baptist-church.hub.biz
+o181564779811694|Cedar Bluff Community Church|37.0643|-81.7587|nondenom|517 Honeyrock Rd|Cedar Bluff|VA|24609|(276) 963-9797|http://www.cbccministries.org/
+o182230984096501|Redemption Church|37.7966|-81.1843||3679 Robert C Byrd Dr|Beckley|WV|25801|(304) 207-3003|https://www.redemptionchurchwv.com/
+o182399325973445|Cornerstone Apostolic Church|37.3672|-81.0759|pentecostal|702 Thorn St|Princeton|WV|24740|(304) 207-3984
+o183718813186503|Abundant Life International Ministries|37.1442|-81.5791||286 Gamebird Ave|North Tazewell|VA|24630|(276) 988-4194
+o183854111910002|Speedway Community Church|37.4682|-81.0104|nondenom||Athens|WV
+o183934851744247|Freedom Worship Ministries|37.3320|-81.3019||539 Simmons River Rd|Bramwell|WV|24701||https://www.youtube.com/channel/UC7mmdXZzI4LLJixKEMRQCUw
+o185663746143355|Clifftop Missionary Baptist Church|37.7697|-81.1213|baptist|120 Clifftop Dr|Beaver|WV|25813|(304) 253-6826
+o185940168791697|Tazewell First Assembly|37.1332|-81.4966||3347 E Riverside Dr|North Tazewell|VA|24630|(276) 979-7379|https://taz1ag.com/
+o186640919442525|North Sand Branch Worship Center|37.8590|-81.2183||801 N Sandbranch Rd|Mt Hope|WV|25880|(304) 877-6350
+o186882991887465|Alexandria United Methodist Church|37.1988|-81.5535|methodist|165 Church House Hollow Rd|Bandy|VA|24602|(830) 879-2601
+o187250006032136|Wyoming United Methodist Church|37.5826|-81.6005|methodist|Rt 97|Wyoming|WV|24898
+o187327691890133|Glen Fork Baptist Temple|37.6953|-81.5356|baptist|3730 Poplar Gap Rd|Matheny|WV|25845|(304) 682-8107
+o188621021718560|Elkhorn - Northfork Church of God|37.4749|-81.4966|pentecostal|196 Valley View Ln|Northfork|WV|24831|(681) 251-1035
+o188932356271157|Central Church of Christ|37.1371|-81.5974|churchofchrist||North Tazewell|VA|24630|(276) 979-0303|http://www.church-of-christ.org
+o189033082566379|Calvary Baptist Chapel|37.1699|-81.4815|baptist|188 T R Barrett Rd|North Tazewell|VA|24630|(276) 988-9516|http://www.calvarybaptistchapel.com/
+o19175701907531|Covenant Reformed Baptist Church|37.2443|-81.3139|baptist|269 Brandon Dr|Bluefield|VA|24605|(276) 322-1671|http://www.crbcbluefield.net
+o193363399295998|True Heart Ministries|37.2896|-81.2572||260 Armory Rd|Bluefield|WV|24701|(304) 409-5348
+o193515058932330|Cornerstone Church|37.0959|-81.8049||201 Fairfax Ave|Richlands|VA|24641|(276) 963-7575|http://www.cornerstonechurchgrafton.org
+o193828766042506|Living Waters Babtist|37.7788|-81.1754||121 Jennings St|Beckley|WV|25801||http://www.livingwaterbaptistchurch.net/About-Us.html
+o194859851310232|Brushfork|37.2805|-81.2922||1147 Brushfork Rd|Bluefield|WV|24701|(304) 589-7058|https://brushfork.church/
+o195026069209277|Bailey United Methodist Bluefield|37.2244|-81.3865|methodist|1462 Bailey Switch Rd|North Tazewell|VA|24605
+o196398179074736|Refuge Of The Soul Holiness Ministries|37.0959|-81.8302|pentecostal|201 Miami St|Richlands|VA|24641|(276) 971-7668|https://refuge-of-the-soul-holiness-ministries.business.site
+o196617597446470|Pentecost Chapel of Praise|37.3739|-81.0754|pentecostal|632 N Wickham Ave|Princeton|WV|24740|(304) 887-5898
+o196852238017292|Mossy Living Word Church|37.9801|-81.2720||790 Okey L Patteson Rd|Scarbro|WV|25917|(304) 228-9423|http://www.churchfinder.com/churches/wv/scarbro/mossy-living-word
+o197531268312557|Sophia United Methodist Church|37.7082|-81.2554|methodist|506 Scout St|Sophia|WV|25921|(304) 923-2698|http://umc.org
+o197928667043924|Gordon Missionary Baptist Church|37.9764|-81.7006|baptist|1765 Chap Rd|Gordon|WV|25130|(304) 245-8111
+o198860413610734|Hilltop Baptist Church|37.7736|-81.1923|baptist|320 1st Ave|Beckley|WV|25801|(304) 683-3080
+o199801878604037|Community Heights Church|37.0103|-81.7928||160 Steelsburg Hwy|Cedar Bluff|VA|24609|(276) 963-8385|http://www.ch.church/
+o201842984701694|Adria Community Church|37.1638|-81.5420|nondenom|120 Cecil Dr|North Tazewell|VA|24630
+o202465840621587|Maple Gap Church|37.0769|-81.8733||9418 Swords Creek Rd|Swords Creek|VA|24649
+o202958313800942|Full Gospel House of Prayer|37.0303|-81.9698|pentecostal|624 Drill Rd|Honaker|VA|24260|(276) 873-6888
+o2038172237512|The Rock Church (IPHC)|37.3720|-81.0867||109 Highland Ave|Princeton|WV|24740|(304) 487-1955|https://therockiphc.churchtrac.com/
+o204042602639679|First Baptist Church|37.3052|-81.2592|baptist|189 Co Hwy 52/19|Bluefield|WV|24701|(304) 589-6194
+o206291886133340|Calvary Baptist Church|37.3032|-81.6919|baptist|169 Calvary St|War|WV|24892|(304) 308-9269
+o207020760835857|Church of God of Prophecy|37.8449|-81.9834|pentecostal|88 Pine St|Logan|WV|25601|(304) 752-9564|http://www.cogop.org
+o207209819079658|Swords Creek Community Baptist Church|37.0356|-81.9125|baptist|3305 Kents Ridge Rd|Swords Creek|VA|24649|(276) 991-0264|https://www.sbc.net/
+o207318947667355|Soul Seeker Ministries|37.8683|-81.1929||6193 Robert C Byrd Dr|Mt Hope|WV|25880||https://soulseekerministries.org/
+o207792199719104|Break'n Chains Ministries|37.2952|-81.3033|pentecostal|5192 Falls Mills Rd|Bluefield|WV|24701|(276) 329-8292|http://www.breaknchainsministries.church
+o208317300208836|Church of God Family Worship|37.8099|-81.1898|pentecostal|224 Pinewood Dr|Beckley|WV|25801|(304) 252-8474|http://www.cogfwc.org/live
+o210084693601057|Brenton Church of God|37.5948|-81.6361|pentecostal|85 Brenton Bottom Rd|Brenton|WV|24818|(304) 732-7635|http://www.brentoncog.org/
+o210479584378240|Havco Temple Missionary Baptist Church|37.2642|-81.2475|baptist||Bluefield|WV
+o21055583525490|Sunset Hills Missionary Church|37.6923|-81.2151|baptist|1100 Independence Rd|Slab Fork|WV|25823|(304) 683-9522|https://www.mapquest.com/.../sunset-hills-missionary-church-352085227
+o210572312141857|Mountain View Church of Christ|37.1919|-81.4084|churchofchrist|644 Ireson Rd|North Tazewell|VA|24630|(304) 887-4303
+o211271931863716|Fellowship Memorial Baptist|37.9851|-81.1335|baptist|13 Terry Ave|Oak Hill|WV|25901|(304) 465-0434
+o211983226639872|Outreach For Christ Christian|37.7667|-81.1725||416 G St|Beckley|WV|25801|(304) 253-2797|https://outreach-for-christ-christian-center.hub.biz
+o213072158699654|Cool Ridge Missionary Baptist|37.6687|-81.1216|baptist|127 Hummingbird Ln|Cool Ridge|WV|25825|(304) 787-5825
+o213095155219113|Trinity Episcopal Church|37.0951|-81.8234|episcopal|107 Hill Creek Rd|Richlands|VA|24641|(276) 963-9600|http://www.episcopalchurch.org
+o214763402107790|Daystar Worship Center|37.8879|-81.1813||511 Kilsyth Rd|Mount Hope|WV|25880|(304) 663-3025
+o21616645537641|Athens church of Christ|37.4289|-81.0203|churchofchrist|327 N State St|Athens|WV|24712|(304) 952-5081
+o217145355346883|Hotchkiss Church of God|37.5208|-81.4037|pentecostal|Hotchkiss Rd|Hotchkiss|WV
+o217566611268845|Price Hill Freewill Baptist Church|37.8820|-81.1860|baptist|136 Secondary Rd|Mt Hope|WV|25880
+o218761108178639|Mc Connell Tabernacle|37.8245|-81.9682||1486 Hanging Rock Hwy|Logan|WV|25646|(304) 752-2812
+o219390768975347|Old Path Ministries|37.6643|-81.5972||9161 Appalachian Hwy|Oceana|WV|24870
+o219669915483019|Boissevain PH Church|37.2834|-81.3807||716 Boissevain Rd|Bluefield|VA|24605|(276) 945-2020
+o220302442625919|Oak Hill Church of the Nazarene|37.9996|-81.1317|nazarene|3221 Main St E|Oak Hill|WV|25901|(304) 469-9204|http://www.oakhillnaz.com/
+o220861731636467|Pikeview Christian Church|37.7961|-81.2156||173 Neptune Dr|Beckley|WV|25801|(304) 255-4323|http://myplace.frontier.com/~drhlkinzer/pikeviewchristianchurch/index.html
+o220932970303845|Richlands Church of God|37.0936|-81.7759|pentecostal|405 Jones Chapel Rd|Richlands|VA|24641|(276) 963-0353|https://richlandschurchofgod.wixsite.com/virginia
+o221180288813514|Walnut Grove Freewill Baptist Church|37.7653|-81.9868|baptist|175 Chauncey Rd|Chauncey|WV|25612|(304) 946-4998
+o221352794509451|Charity Full Gospel Assembly|37.0953|-81.8309|pentecostal|135 Tampa St|Richlands|VA|24641
+o221611050377392|Blackey Baptist Church|37.3848|-81.9971|baptist|1027 Knox Creek Dr|Hurley|VA|24620|(276) 566-7254|http://www.blackeybaptistchurch.org/
+o222674098434123|Conklintown Church of God|37.3111|-81.4332|pentecostal||Anawalt|WV|||https://ccog-fm.faithlifesites.com/
+o223108197129743|Carlisle First Church of God|37.9744|-81.2860|pentecostal||Scarbro|WV|||https://www.nonprofitfacts.com/WV/Church-Of-God-Carlisle.html
+o223484454347292|Indian Creek Baptist Church|37.5560|-81.6473|baptist|26 Thorn Branch Rd|Brenton|WV|24818
+o223774356131851|Faith Baptist Church|37.6644|-81.5983|baptist|RR 10|Matheny|WV|24860|(304) 682-8736
+o22380933184399|Sky Baptist Church|37.7687|-81.1804|baptist|815 S Fayette St|Beckley|WV|25801|(304) 255-1899
+o224236639364873|Davin Baptist Church|37.7338|-81.8168|baptist||Davin|WV|25635|(304) 583-2491
+o224662575394784|Delbert Church|37.8109|-81.5011||1413 Drews Crk|Naoma|WV|25140||http://www.delbertchurch.tk/
+o224822989313342|LifeSpring Church|37.8003|-81.1777||136 Derek Ln|Beckley|WV|25825|(304) 787-4740|http://www.lifespringwv.com/
+o225019394025363|Cumberland Road Church of God|37.2593|-81.1955|pentecostal|3401 E Cumberland Rd|Bluefield|WV|24701|(304) 325-3987|http://cumberlandroad.org/
+o227031903237322|The Church By Christ Jesus.|37.3179|-81.3544||1038 Shop Hollow Rd|Pocahontas|VA|24635|(276) 945-9372
+o227206445448178|Claypool Hill Bible Church|37.0532|-81.7713|nondenom|3546 Steelsburg Hwy|Cedar Bluff|VA|24609|(276) 964-6169|http://claypoolhillbiblechurch.org/
+o227310622894665|Welch Church of God Maitland Circle, Welch WV|37.4244|-81.5485|pentecostal||Welch|WV
+o227761602497409|Piney View Bible Church|37.8354|-81.1351|nondenom|2034 Stanaford Rd|Beckley|WV|25906|(304) 860-1747|http://www.pineyviewbible.church/
+o228968670537645|Mt Chapel Missionary Baptist Church|37.4139|-81.4311|baptist|601 Broadway St|Northfork|WV|24868|(304) 862-4710
+o229649834222872|A New Beginning|37.3026|-81.6805||13896 Rocket Boys Dr. Route|War|WV|24892|(304) 308-4026
+o230473635852510|Stanaford New Beginnings|37.8175|-81.1519||1151 Stanaford Rd|Beckley|WV|25801|(304) 253-8015|https://www.facebook.com/share/1AHarGvqJp/
+o230941669617358|Christ the King Anglican Church|37.7700|-81.1655|episcopal|2014 S Kanawha St|Beckley|WV|25801|(304) 362-9952|https://linktr.ee/ctkbeckley
+o231834323855681|Calvary Temple|37.0830|-81.7985||200 Henry St|Richlands|VA|24641|(276) 964-6133
+o231904431720548|Montcalm Church of God|37.3540|-81.2497|pentecostal|279 Rock Rd|Bluefield|WV|24701|(304) 589-6164|https://www.churchofgod.org/
+o233041596071235|Beckley Seventh-day Adventist Church|37.8166|-81.2192|adventist|116 Willowood Rd|Beckley|WV|25801|(304) 860-1440|https://www.adventistdirectory.org
+o233055746709145|St. Elizabeth Roman Catholic Church|37.3071|-81.3366|catholic|160 Merrick Ln|Pocahontas|VA|24635|(276) 988-4626
+o2354078332667|First Church of God|37.2996|-81.1849|pentecostal|2140 Airport Rd|Bluefield|WV|24701|(304) 324-8262
+o235709618417064|Harborlight Southern Baptist Church|37.6920|-81.6268|baptist|923 Cook Pkwy|Oceana|WV|24870|(304) 682-0650
+o236303949460756|North Beckley Church of Christ|37.7979|-81.1849|churchofchrist|3721 Robert C Byrd Dr #2962|Beckley|WV|25801|(304) 253-0446|http://www.nbeckley.org/
+o236415643234846|Church of the Word|37.4736|-81.0077||4280 Hinton Rd|Athens|WV|24712|(304) 384-4198
+o236834119062295|King's Vineyard Ministries|37.0904|-81.8077|nondenom|414 Kents Ridge Rd|Richlands|VA|24641
+o236912807703570|Maynor Worship Center|37.8662|-81.2679||2701 Sweeneysburg Rd|Beckley|WV|25801|(304) 731-5657
+o237366354125577|Mullens Family Worship Center|37.5898|-81.3748||812 Maple Ave|Mullens|WV|25882|(304) 294-6999
+o237445227398159|Virginia Street Baptist Church|37.9780|-81.1475|baptist|301 Summerlee Ave|Oak Hill|WV|25901|(304) 465-3611|https://virginiastreetbaptistchurch.com/
+o237606537042969|Emmanuel Baptist Church|37.3039|-81.6780|baptist|18 Emmanuel St|War|WV|24892|(304) 875-2264
+o238349859639072|Marys Presbyterian Church|37.1235|-81.4805|presbyterian|468 Gratton Rd|Tazewell|VA|24651|(276) 988-4047
+o238658216606314|Crossroads Apostolic Church|37.8653|-81.1857|pentecostal|143 Apostolic Rd|Mt Hope|WV|25818|(304) 877-2290
+o238913861481741|Gilbert Church|37.6166|-81.8652|presbyterian|4th Ave|Gilbert|WV|25621|(304) 664-3818|http://www.gpcwv.com/
+o239037349879499|Havaco Temple Baptist Church|37.4105|-81.5777|baptist|609 Havaco Dr|Welch|WV|24801|(304) 436-3941
+o239129216248970|Kegley Praise & Worship Center|37.3992|-81.1272||440 Kegley Trestle Rd|Princeton|WV|24740|(304) 425-5855
+o240361828328376|Journey at the Place|37.8043|-81.1890|methodist|201 Templeview Dr|Beckley|WV|25801|(304) 929-3436|http://umtemple.com/UMT
+o240924898063002|Honaker Church of God|37.0153|-81.9820|pentecostal|817 S Railroad Ave|Honaker|VA|24260|(276) 873-5060|http://honakercog.org/
+o241048495511673|Grace and Truth Ministries|37.7011|-81.2141||1316 Coal City Rd|Slab Fork|WV|25823|(304) 683-5530|https://www.gt-ministry.com
+o241136004144193|Harvest Time Tabernacle|37.0410|-81.9295||780 Call Valley Rd|Swords Creek|VA|24649|(276) 880-1005
+o242544580150675|Mount Hope First Assembly of God|37.8968|-81.1602|pentecostal|302 S Virginia Ave|Mt Hope|WV|25880|(304) 877-3099|http://www.ag.org
+o243351139825271|Ghent Missionary Baptist Church|37.6161|-81.1164|baptist|139 Odd Rd|Ghent|WV|25843|(304) 787-9535
+o244134631489091|New Day Family Worship CE|37.8118|-81.9952||8 Chapel Ln|Logan|WV|25601|(304) 688-9905|http://www.newdaywv.org/
+o244421119300534|Church of God of Prophecy|37.9697|-81.1259|pentecostal|1 Patrick St|Oak Hill|WV|25901
+o24512521354494|Eccles First Baptist Church|37.7855|-81.2639|baptist|301 5 Mine Rd|Eccles|WV|25801|(304) 256-0183|https://www.mapquest.com/.../eccles-first-baptist-church-364870455
+o245241110074746|Liberty Baptist Church|37.3436|-81.1510|baptist|260 Windy Hill Dr|Princeton|WV|24739|(304) 487-1051|http://libertybaptist-church.com
+o24563618734376|Six Mile Church|37.9892|-81.8444|||Danville|WV
+o245834083884002|Brushfork Baptist Church|37.2827|-81.2558|baptist|2510 Old Bramwell Rd|Bluefield|WV|24701|(304) 325-6735|http://www.brushforkbc.com/
+o246066140412790|Faith Temple Deliverance|37.7698|-81.1731|pentecostal|119 Deegans St|Beckley|WV|25801|(304) 252-9470
+o247562710536484|Calvary Lighthouse|37.0161|-81.9750||417 S Railroad Ave|Honaker|VA|24260|(276) 991-8015
+o247829814282684|Gospel Lighthouse Church|37.7962|-81.2449||181 Circleview Dr|Beckley|WV|25801|(304) 252-2659
+o248041420091779|Legacy Church|37.7773|-81.1977||1009 Neville St|Beckley|WV|25801|(304) 254-0636|http://www.legacychurchwv.com/
+o248611830621326|Heart Of Worship Church|37.7963|-81.2440||177 Circleview Dr|Beckley|WV|25801|(304) 663-7485
+o248953888046348|Bastian Church of God|37.1507|-81.1522|pentecostal|4265 Railroad Trail Box 38|Bastian|VA|24314|(276) 688-4320|https://www.netministries.org/churches/BCOG
+o249819648293164|Hesed International Ministries|37.2566|-81.2247||500 North St|Bluefield|WV|24701|(304) 960-5987|https://hesedim.churchtrac.com/
+o25062205000730|Restoration Center Church|37.3122|-81.1396||422 Blue Prince Rd|Bluefield|WV|24701
+o251421352828463|Christian Resource Center|37.7802|-81.1882||300 N Kanawha St #100|Beckley|WV|25801|(304) 252-9494
+o251906037394907|Cross Point Church|37.7885|-81.2108||110 Crescent Rd|Beckley|WV|25801|(304) 252-6684|http://www.beckleycrosspoint.org/
+o253173023486647|Lester Church of Christ|37.7323|-81.3013|churchofchrist|1790 Lester Hwy|Lester|WV|25865|(304) 934-7006
+o254298527936549|Rocky Gap United Methodist Church|37.2407|-81.1035|methodist|12560 N Scenic Hwy|Rocky Gap|VA|24366|(276) 928-1550|http://www.bland.org
+o255036356322747|Arnett Chapel Community Church|37.8357|-81.4296|nondenom|4472 Coal River Rd|Arnett|WV|25007|(304) 934-5365
+o255580758912333|Richlands Church of Christ|37.0944|-81.7994|churchofchrist|Richlands|Richlands|VA|24641|(276) 964-4041|http://www.hurstscottfuneralhomes.com
+o256153279839641|R Church|37.3433|-81.7812|||Raysal|WV
+o257334887350340|Honaker United Methodist Church|37.0185|-81.9533|methodist|255 Swords Creek Rd|Honaker|VA|24260|(276) 873-5478|http://honakerumc.org
+o257404392125791|Pisgah United Methodist Church|37.1226|-81.5747|methodist|State Rte 632|Tazewell|VA|24651|(800) 862-4246
+o257806242742954|Living Water Fellowship|37.2627|-81.2550||417 Old Bramwell Rd|Bluefield|WV|24701|(304) 324-8708
+o258115379963012|Crab Orchard Baptist Church|37.7432|-81.2278|baptist|1501 Robert C Byrd Dr|Crab Orchard|WV|25827|(304) 252-2610|http://cobc.church/
+o258428009023431|United Apostolic Faith Church|37.7733|-81.1768|pentecostal|1010 S Kanawha St|Beckley|WV|25801|(304) 256-8232|http://www.kingsgate.org.za
+o258708499397038|New Vision United Holy Church Of America, Inc.|37.4147|-81.4352||52 E Main St|Northfork|WV|24868|(304) 862-3701
+o260538726121456|Lorton Lick Baptist Church|37.3398|-81.2475|baptist|2548 Lorton Lick Rd|Bluefield|WV|24701|(304) 589-7049
+o262320814254187|Valley View SDA Church|37.3115|-81.1305|adventist|460 Green Valley Rd|Bluefield|WV|24701|(304) 325-8700|http://valleyview23.adventistchurchconnect.org/
+o263116365955135|Pounding Mill Christian Church|37.0791|-81.7108||637 Limestone Rd|Pounding Mill|VA|24637|(276) 596-9595|http://www.disciples.org/congregation/listing/pounding-mill-christian-church/claim
+o263577145873628|Faith Community Church|37.7807|-81.1558|nondenom|299 Grey Flats Rd|Beckley|WV|25801|(304) 860-1940|http://www.fccwv.org/
+o26398404054495|Victory Worship Center|37.8439|-81.4811||226 Drews Creek Rd|Naoma|WV|25140|(304) 854-0299
+o264988935478898|Manila Church Of Christ|37.9893|-81.9315|churchofchrist|214 Dog Fork Rd|Chapmanville|WV|25508|(304) 855-3522
+o265910467943839|New Testament Baptist Church|37.9212|-81.9740|baptist|5876 Old Logan Rd|Logan|WV|25601
+o265959166911176|Innovated Worship Center|37.0940|-81.7998||1541 Front St|Richlands|VA|24641|(276) 220-7327|https://iwcenter.churchcenter.com/people/forms/1336168
+o266151772396896|Trinity Baptist Church|37.6981|-81.0835|baptist|591 Hinton Rd|Shady Spring|WV|25918|(304) 763-4910
+o267691072788890|Hill Creek Baptist Church|37.0976|-81.8042|baptist|Hill Creek Rd # 799|Richlands|VA|24641|(276) 963-4919|http://hillcreekchristian.org
+o26803160345690|Pleasant Valley Baptist Church, Carlise|37.9608|-81.1729|baptist|7064 Okey L Patteson Rd|Scarbro|WV|25917|(304) 731-8955
+o268656958275664|Mercy Baptist Church|37.1957|-81.9595|baptist|7710 Riverside Dr|Oakwood|VA|24631
+o268803478900388|Total Deliverance Ministries|37.3711|-81.1057|pentecostal|106 High St|Princeton|WV|24740
+o269352223475201|Bluewell Church of God|37.3157|-81.2653|pentecostal|136 Cutoff Rd|Bluefield|WV|24701|(304) 589-7250|http://www.netministries.org/churches.aspx/
+o269790751000761|Glen View Independent Baptist Church|37.7382|-81.2640|baptist|1250 Glenview Rd|Crab Orchard|WV|25827|(304) 253-2980
+o270625491351312|Covenant Presbyterian Church|37.0681|-81.7649|presbyterian|235 Mall Church Rd|Cedar Bluff|VA|24609|(276) 963-0028|https://covpreschurch.com/
+o272075584475915|Church of God in the Name of Christ Jesus|37.9922|-81.9878|pentecostal|Trace Fork Rd|Chapmanville|WV|25508|(304) 855-7048|http://onegodchurch1974.wix.com/coginthenameofchrist
+o272461721058469|Bigson FWB Church|37.9899|-81.7239|baptist||Madison|WV
+o27353576120888|Pisgah Holiness Church|37.1200|-81.5886|pentecostal|Woodall St|Tazewell|VA|24651|(276) 459-4554
+o275586686257924|Daniels Missionary Baptist Church|37.7423|-81.1234|baptist|122 County Rte 19/13|Daniels|WV|25832|(304) 253-2833|http://www.dmbcwv.org
+o276029730358599|Sprague Freewill Baptist Church|37.7871|-81.1928|baptist|810 Ewart Ave|Beckley|WV|25801|(304) 252-9983|https://sprague-freewill-baptist-church-wv-1.hub.biz/
+o276306641597148|New Beginning United Missionary Baptist Church|37.7664|-81.8407|baptist|33 Bronze Rd|Man|WV|25606|(304) 583-1137|http://bit.ly/NBUMBCWV
+o278174194204543|Community Baptist Church of Coal City|37.6676|-81.2023|baptist|612 Whitby Rd|Coal City|WV|25823
+o278409126572771|Rhodell Church of God|37.6074|-81.3061|pentecostal|7287 Coal City Rd|Rhodell|WV|25915|(304) 683-2100|https://www.churchofgod.org/
+o27868910743247|Full Gospel Temple Ministries|37.1011|-81.7808|pentecostal|333 Miracle Valley Rd|Richlands|VA|24641|(276) 964-6320
+o27884816711440|Pocahontas Baptist Church|37.3055|-81.3386|baptist|193 E Water St|Pocahontas|VA|24635|(304) 887-6779
+o279032932852824|Daniels Bible Church|37.7426|-81.1213|nondenom|1351 Ritter Dr|Daniels|WV|25832|(304) 252-0950|http://www.danielsbiblechurch.com/
+o279563117710279|Peaceful Valley Church|37.4275|-81.0711||362 Cornbread Ridge Rd|Princeton|WV|24740|(304) 952-3387
+o280670153497180|Dailey's Chapel Church|37.1384|-81.5927||6073 Baptist Valley Rd|North Tazewell|VA|24630|(276) 988-5847|http://www.daileyschapel.com/
+o280696905349185|Claypool Hill Church of Christ|37.0561|-81.7543|churchofchrist|144 Forbes St|Cedar Bluff|VA|24637|(276) 964-5530|http://www.claypoolhillchurchofchrist.com/
+o281285135748497|Greater Tabernacle of Faith Apostolic Church Inc.|37.2603|-81.2199|pentecostal|1401 Bland St|Bluefield|WV|24701|(304) 800-0812|http://greatertabernacleo.wixsite.com/mysite-2
+o281329073987670|Rocky Gap Pentecostal Holiness|37.2418|-81.1058|pentecostal|12773 N Scenic Hwy|Rocky Gap|VA|24366|(276) 928-1124
+o28435443238655|Daystar Worship Center|37.9809|-81.1391||511 Kilsyth Rd|Mt Hope|WV|25880|(304) 663-3025
+o28896271963256|Princeton Free Methodist Church|37.3678|-81.1142|methodist|Elmer St|Princeton|WV|24740
+o30259204707589|Princeton First Assembly Of God|37.3517|-81.1481|pentecostal|270 Assembly Ln|Princeton|WV|24740|(304) 425-5715|http://www.ag.org
+o30651175155997|Bland Baptist Church|37.0890|-81.1380|baptist|58 Pleasant View Ln|Bland|VA|24315|(276) 688-3273|https://blandbaptist.church/
+o31224868175202|United Methodist Church|37.5815|-81.3824|methodist|118 Guyandotte Ave|Mullens|WV|25882|(304) 294-6608|http://www.umc.org
+o32352707902896|West Fork Presbyterian Church|37.1101|-81.7888|presbyterian|175 W Fork Rd|Richlands|VA|24641|(276) 963-3528
+o34762234485201|New Life Independent Baptist Church|37.6926|-81.0719|baptist|935 Hinton Rd|White Oak|WV|25989|(304) 763-9707|https://baptist-ministries.org
+o36175423888320|Princewick Missionary Baptist Church|37.6591|-81.2220|baptist|138 Lytton Ln|Coal City|WV|25908|(304) 683-9001
+o37292145079077|Pine Grove Church of Christ, Lorton Lick Road|37.3635|-81.0514|churchofchrist||Princeton|WV|||https://pine-grove-church-of-christ.hub.biz/
+o38194573053938|Richlands Tabernacle|37.0961|-81.8083||2500 3rd St|Richlands|VA|24641|(276) 964-2444|http://www.Richlandstabernacle.com/
+o38716924308626|Montcalm Pentecostal Holiness Church|37.3540|-81.2523|pentecostal|125 Rock Rd|Rock|WV|24747|(304) 589-7046
+o39382137340852|First Southern Baptist Church of Grandview|37.7897|-81.0591|baptist|2924 Grandview Rd|Beaver|WV|25813|(304) 763-4020|https://us06web.zoom.us/j/87313777374
+o40237197392922|Judah Praise Outreach Ministries|37.8149|-81.2121||1613 Maxwell Hill Rd|Beckley|WV|25801
+o40285952663346|Bethany Bible Church|37.3509|-81.9864|nondenom|Paw Paw Rd|Hurley|VA|24620|(276) 566-8167
+o41296408581285|Montcalm Church Of Christ|37.3539|-81.2498|churchofchrist|304 Main St|Bluefield|WV|24701|(304) 952-4669
+o41980852190009|Grace Baptist Church|37.8041|-81.1560|baptist|281 Union Hall Rd|Beckley|WV|25801|(304) 252-3074
+o43581957500989|Lillyhaven Baptist Church|37.6852|-81.6617|baptist||Wyoming County|WV
+o43964658897133|Stumpy Bottom Church|37.3648|-81.0806||505 Rogers St|Princeton|WV|24740
+o44696816029489|Star of Bethlehem FWB Church|37.9252|-81.6216||15382 Chap Rd|Twilight|WV|25204|(304) 245-5757
+o45136947954745|Lundale Fwb Church|37.7969|-81.7153||8968 Buffalo Creek Rd|Lorado|WV|25630|(304) 583-8703|https://www.youtube.com/channel/UCbO9NyTFI1GPtL2t_zbJv_A/videos
+o45389674302786|The Refuge Apostolic Church|37.0957|-81.8645|pentecostal|317 Redwood Dr|Raven|VA|24639||https://youtube.com/@therefugeapostolicchurch
+o45989257545699|Refuge In Christ Church|37.3432|-81.7810||9662 Marshall Highway|Raysal|WV|24879|(304) 967-5440
+o46387640415441|Bluefield Apostolic Church|37.2698|-81.1732|pentecostal|4735 E Cumberland Rd|Bluefield|WV|24701|(304) 887-1886
+o47297107538474|New Hope Assembly|37.0586|-81.7658||137 Gospel St|Cedar Bluff|VA|24609|(276) 964-6290
+o47313334522870|New Covenant Fellowship|37.8493|-81.9908||300 Kanada St|Logan|WV|25601|(304) 752-5880|http://newcovenantfellowship.com
+o48206004920370|Edgemont Baptist Church|37.2502|-81.2114|baptist|2507 Jefferson Dr|Bluefield|WV|24701|(304) 325-7115
+o48603775221443|Dial Rock Church of God|37.1383|-81.4802|pentecostal|211 Texas St|North Tazewell|VA|24630|(276) 988-0578
+o49013111943793|Thompson Valley Church Of God|37.0717|-81.5503|pentecostal|8432 Thompson Valley Rd|Tazewell|VA|24651||http://thompsonvalleychurch.placeweb.site/
+o49157076993452|Manna House Ministries|37.7665|-81.1767||700 F St|Beckley|WV|25801
+o49170481779828|Blue Jay United Methodist Church|37.7381|-81.1355|methodist|861 Blue Jay Dr|Beaver|WV|25813|(304) 252-5176
+o49501496867541|Bradshaw Church of God|37.3480|-81.8047|pentecostal|10406 Marshall Hwy|Bradshaw|WV|24817|(304) 967-7494
+o50213674492815|Mt. Zion Baptist Church|37.7640|-81.1750|baptist|142 Mool Ave|Beckley|WV|25801|(304) 252-8334|http://www.facebook.com/mzbc49
+o50481970083118|Shawnee Baptist Church|37.3992|-81.1388|baptist|Beckley Rd|Princeton|WV|24747|(304) 431-9943|http://www.shawneebaptistwv.org/
+o50502276998290|Cranberry Baptist Church|37.8213|-81.1949|baptist|201 Cranberry Dr|Beckley|WV|25801|(304) 252-9631|http://CranberryBaptistChurch.com/
+o50553337988230|Boissevain Full Gospel Church|37.2829|-81.3815|pentecostal|646 Boissevain Rd|Bluefield|VA|24605|(304) 320-0198
+o50978011594430|Neibert Missionary Baptist Church|37.7881|-81.9419|baptist||Lyburn|WV
+o51263480549512|New Vision Pentecostal Holiness Church|37.3278|-81.1438|pentecostal|120 Redsky Rd|Princeton|WV|24739|(540) 624-0138
+o51486727462665|Covenant Baptist Church|37.3907|-81.0485|baptist|145 Wyndale Dr|Princeton|WV|24739|(304) 431-3583|https://www.covenantbaptistwv.com/
+o53884224494302|The Solid Rock Worship Center|37.5983|-81.3821||208 Trace St|Mullens|WV|25882
+o54080670776480|Hotchkiss Church of God|37.6068|-81.3745|pentecostal|Hotchkiss Rd|Hotchkiss|WV
+o54509328513008|Tazewell Baptist Church|37.1216|-81.5161|baptist|483 E Tower St|Tazewell|VA|24651|(276) 988-3127
+o54736357556202|Riverside Community Church|37.1290|-81.5477|nondenom|711 Riverside Dr|Tazewell|VA|24651|(276) 385-7341
+o54838233247159|Living Hope Baptist Church|37.4341|-81.5853|baptist||Welch|WV||(304) 617-7142|http://www.hope4welch.com/
+o55892823109769|Bland United Methodist Church|37.0978|-81.1146|methodist|75 Church Hill Lane|Bland|VA|24315|(276) 688-4521
+o56439812377647|The New Beginning Church of God|37.9256|-81.1550|pentecostal|214 Co Rte 25/9|Glen Jean|WV|25846|(304) 465-6180
+o5759004763342|Victory Baptist Church|37.7637|-81.1194|baptist|264 Scott Ridge Rd|Beaver|WV|25813|(304) 255-4535|http://victorybaptistwv.com/
+o57834197806715|Church of God State Executive Office|37.7828|-81.1878|pentecostal|412 N Kanawha St|Beckley|WV|25801|(304) 252-0622|http://www.wvcog.com/
+o58921955527328|Fairview Christian Community Church|37.3844|-81.1227|nondenom|120 Black Oak Rd|Princeton|WV|24740|(304) 425-2029|http://www.fairviewccc.com/
+o58957840183892|Ashworth Baptist Church|37.3886|-81.0504|baptist|2224 Athens Rd|Princeton|WV|24739
+o60216148877001|New Horizons Nazarene Church|37.4286|-81.0190|nazarene|304 N State St|Athens|WV|24712|(304) 922-4467
+o6043324083146|Bradley Freewill Baptist Church|37.8665|-81.1936|baptist|6132 Robert C Byrd Dr|Mt Hope|WV|25880|(304) 877-5115|http://www.bradleyfwb.org
+o60892305521256|Perkins Chapel|37.0610|-81.9286||171 Lynn Springs Rd|Swords Creek|VA|24649|(276) 991-1434
+o62055265783244|Bolt Church of God|37.7622|-81.4067|pentecostal|2073 Bolt Rd|Fairdale|WV|25817|(304) 934-6772
+o62438449825767|Glade Community Church|37.7274|-81.0957|nondenom||Daniels|WV|25832|(214) 793-1968|http://www.gladecc.com/
+o62845115729571|Colcord Presbyterian Church|37.9531|-81.4441|presbyterian|255 Home School Village|Colcord|WV|25048|(304) 854-2078|https://wvpresbytery.org/
+o6320272542890|CrossPoint Ministries|37.1230|-81.4977||822 E E Fincastle Tpke|Tazewell|VA|24651|(276) 385-3054
+o64299871117186|LifeBridge Assembly of God|37.9892|-81.1347|pentecostal|1513 Main St E|Oak Hill|WV|25901|(304) 469-2646|http://www.lifebridgewv.com/
+o65038480858365|Accelerant Faith Ministries|37.1372|-81.5129||535 E Riverside Dr|Tazewell|VA|24630
+o65294234637332|Gary Pentecostal Holiness Church|37.3625|-81.5346|pentecostal|134 Venus Rd|Gary|WV|24801
+o66740237350716|Shady Spring Pentecostal Holiness Church|37.7063|-81.0988|pentecostal|2952 Ritter Dr|Shady Spring|WV|25918
+o67272233267009|North Tazewell Community Church|37.1335|-81.5265|nondenom|1469 Riverside Drive|Tazewell|VA|24630|(276) 988-9772
+o67656548623203|Church of New Beginnings|37.0971|-81.7589||738 Middle Creek Rd|Cedar Bluff|VA|24609
+o68018272524955|Bible Baptist Church|37.7583|-81.2135|baptist|2071 Robert C Byrd Dr|Beckley|WV|25801|(304) 250-0312|http://www.bbcwv.com/
+o69178362120680|Promise Christian Fellowship|37.6025|-81.8721||276 Little Huff Crk|Gilbert|WV|25621|(304) 601-9007
+o70094477610463|A House of Prayer|37.4216|-81.0159||212 S State St|Athens|WV|24712
+o7039461187637|Bland Bible Methodist Church|37.1333|-81.0064|methodist|6688 E Blue Grass Trl|Bland|VA|24315|(276) 688-4868|https://www.biblemethodist.org
+o71256243590604|Good Samaritans Ministry|37.9759|-81.5298||39055 Coal River Rd|Whitesville|WV|25209|(304) 854-7910
+o71922766486746|Wesleyan Chapel|37.7799|-81.1702|methodist|830 Johnstown Rd|Beckley|WV|25801|(304) 252-4421|http://www.wesleyanchapel.com
+o72199627229455|Church of Brethren|37.7438|-81.2310|mennonite|142 Brethren Rd|Crab Orchard|WV|25827|(304) 253-5667|http://www.brethren.org/church/42190-Crab-Orcha.html
+o72397097648187|Maple Meadow Chapel|37.7715|-81.3722||126 Hollendale Ave|Lester|WV|25865|(304) 934-5900
+o73223156350572|Mountain View Church of God|37.9376|-81.1559|pentecostal|176 Mount View Rd|Oak Hill|WV|25855|(304) 465-5511|http://www.mountainviewcog.com/
+o74105557273699|Toler Baptist Church|37.7252|-81.7170|baptist|77 Paynters Bridge|Cyclone|WV|24827|(304) 583-9944
+o74128374209765|Crossroads Church|37.2715|-81.1630||740 Panorama Rd|Bluefield|WV|24701|(276) 451-5878
+o75441607463250|Heart of God Ministries|37.7713|-81.1701||1703 S Kanawha St|Beckley|WV|25801|(304) 253-3944|https://www.heartofgodministries-wv.org/
+o76143539336147|Grapefield Church of God|37.1493|-81.2769|pentecostal|3120 Grapefield Rd|Bastian|VA|24314|(276) 688-0013|https://g.co/kgs/Z2CwKqC
+o77080591447111|Greater Vision Holiness Church|37.0915|-81.8359|pentecostal|5836 Gov George C. Peery Hwy|Doran|VA|24612|(276) 701-9998|https://youtube.com/@greatervisionholinesschurch
+o77463417866438|Laurel Fork Baptist Church|37.2425|-81.1088|baptist|P.O. Box 289|Rocky Gap|VA|24366|(304) 913-4220
+o77922562681669|Calvary Tabernacle|37.3396|-81.1452||Glenwood Park Rd|Princeton|WV|24739|(304) 888-5091
+o78096264928228|The Upper Room Ministries|37.9176|-81.9737||5637 Old Logan Rd|Logan|WV|25601|(304) 855-5434
+o79272828160338|Vision Freewill Baptist Church|37.6537|-81.1875|baptist|137 Roark Dr|Coal City|WV|25823|(304) 683-4200
+o80374180378049|Crow Baptist Church|37.7613|-81.0787|baptist|142 Crow Baptist Ln|Beaver|WV|25813|(304) 763-4905|http://crowbaptistchurch.org/
+o80387694388147|Mt Jackson Baptist Church|37.4247|-81.0170|baptist|115 N State St|Athens|WV|24712|(304) 384-7638|http://www.mjbcathens.com/
+o81378284759394|I Heart Church|37.7933|-81.1828||119 Rural Acres Dr|Beckley|WV|25801|(681) 238-5265|http://www.iheartchurchwv.org
+o82187253998589|Midway First Church of God|37.7173|-81.2370|pentecostal||Midway|WV||(304) 253-1710
+o8359713456353|Life Sanctuary|37.1009|-81.7947||200 Holmes Cir|Richlands|VA|24641|(276) 964-5553|http://www.lifesanctuaryrichlands.org/
+o84814066470326|Fincastle Lane First Church of God|37.2343|-81.2735|pentecostal|303 Fincastle Ln|Bluefield|VA|24605|(304) 887-3393
+o85236303032704|Prosperity Church of Christ|37.8329|-81.2038|churchofchrist|114 Dearing Dr|Mt Hope|WV|25880|(304) 253-8449|http://www.church-of-christ.org
+o8543217481050|Mountaineer Baptist Church|37.5551|-81.3151|baptist|4550 Barkers Ridge Sand Gap Rd|Stephenson|WV|25928
+o85861850188499|Beckley Church of God|37.7691|-81.1634|pentecostal|2213 S Kanawha St|Beckley|WV|25801|(304) 252-1679|http://beckleychurchofgod.org/
+o8716538353589|Khalil Adeeb M Rev|37.5741|-81.3922||960 Guyandotte Ave|Mullens|WV|25882|(304) 294-7030
+o8864786350666|Landmark First Church of God|37.3431|-81.1060|pentecostal|290 Sackett Rd|Princeton|WV|24739|(304) 425-7100|https://www.landmarkfcog.org
+o9072544262654|Emmanuel Baptist Church|37.0630|-81.7363|baptist|130 Overlook Dr|Pounding Mill|VA|24637|(276) 963-3023|http://www.ebcva.com/
+o91124125385011|Holy Family Parish|37.1211|-81.5167|catholic|312 Tazewell Ave|Tazewell|VA|24651|(276) 988-4626|http://www.holyfamilyparishva.org
+o91304082590404|Lester Baptist Church|37.7288|-81.3148|baptist|2190 Lester Hwy|Lester|WV|25865|(304) 934-6994|http://lesterbaptist.com/
+o91475268774570|Open Door Church|37.7080|-81.0981||2875 Ritter Dr|Shady Spring|WV|25918|(304) 763-4585|https://www.opendoorchurchwv.com
+o92392471692919|Rock Creek Community Church|37.8502|-81.4228|nondenom|1012 Co Rte 3/8|Rock Creek|WV|25007|(304) 854-2592
+o93630765476922|City On A Hill|37.1088|-81.6241||7606 Pounding Mill Branch Rd|Pounding Mill|VA|24651||https://twitter.com/barry_absher
+o93895211856440|Cornerstone Freewill Baptist|37.7478|-81.2358|baptist|Brethren Church Rd |Beckley|WV|25827|(304) 252-8038|http://www.cornerstonefwbc.com/
+o95797494980996|Divine Hope Ministry|37.3370|-81.1500||1661 Glenwood Park Rd|Princeton|WV|24739
+o96668841203142|Reach Out Community Church|37.6124|-81.8680|nondenom|869 Larry Joe Harless Dr|Gilbert|WV|25621|(304) 664-5300
+o97467233536048|First Baptist Church-McConnell|37.8239|-81.9665|baptist|872 Mc Connell Rd|Logan|WV|25646|(304) 752-7774
+o98003195782916|Trinity Freewill Baptist Church|37.9007|-81.9912|baptist|48 Trinity Ave|Logan|WV|25547|(304) 601-3154
+o98924973122645|Bluefield Church of Christ|37.2481|-81.2987|churchofchrist|1957 Virginia Ave|Bluefield|VA|24605|(276) 322-3815|http://church-of-christ.org
+o99565305801250|Victory Christian Fellowship|37.0616|-81.7644||247 Champion St|Cedar Bluff|VA|24609|(276) 963-1133|http://www.victorytn.org
+o99927590288546|First Presbyterian Church|37.5844|-81.3814|presbyterian|1024 Howard Ave|Mullens|WV|25882|(304) 294-5786|http://www.fpcjackson.org
+o99941827913056|First Baptist Church of Scarbro|37.9540|-81.1667|baptist|Bluejay Rd|Scarbro|WV|25917
 r18463573|Trinity Church|37.0624|-81.1874|methodist|14459 West Blue Grass Trail|Bland|VA|24315
 w1024404236|Sacred Heart Catholic Church|37.2708|-81.2172|catholic|1003 Wyoming Street|Bluefield|WV|24701|(304) 327-5623|http://www.sacredheartblfd.org/
 w1024411871|Saints Peter And Paul Catholic Church|37.9857|-81.1433|catholic|129 Elmore Street|Oak Hill|WV|25901|(304) 465-5445|http://www.stsppcatholic.org/
 w1025397134|Saint Francis De Sales Catholic Church|37.7698|-81.1974|catholic|614 South Oakwood Avenue|Beckley|WV|25801|(304) 253-3695|http://www.stfrancis-wv.org/
-w1025929804|Saint Francis of Assisi Catholic Church|37.8452|-81.9865|catholic|561 Main Street|Logan|WV|25601|(304) 752-3017
+w1025929804|Saint Francis of Assisi Catholic Church|37.8452|-81.9865|catholic|561 Main Street|Logan|WV|25601|(304) 752-3017|http://logancatholic.myfreesites.net
 w1059306607|Anderson Memorial Presbyterian Chapel|37.4399|-81.5759|presbyterian|615 Stewart Street|Welch|WV|24801
 w1085419393|Willows Chapel|37.1693|-81.4807|||Tazewell|VA
 w1085424795|Wrights Valley Church|37.2391|-81.3259|||Bluefield|VA
-w1088668539|Cedar Bluff United Methodist Church|37.0885|-81.7612|methodist||Cedar Bluff|VA
+w1088668539|Cedar Bluff United Methodist Church|37.0885|-81.7612|methodist|236 Old Kentucky Turnpike|Cedar Bluff|VA|24609|(276) 963-7065
 w1130623253|War United Methodist Church|37.3013|-81.6846|methodist||War|WV
 w1133615090|Rock Presbyterian Church|37.3694|-81.2186|presbyterian||Montcalm|WV
 w1155949817|Workman Creek Church|37.9023|-81.3487|||Pax|WV
@@ -462,27 +826,27 @@ w1174222453|Welch Church of Christ|37.4410|-81.5731|churchofchrist||Welch|WV
 w1174222457|Trinity Temple Pentecostal HOliness Church|37.4413|-81.5713|pentecostal|736 Stewart Street|Welch|WV|24801
 w1186597341|Sixmile Creek Church|37.9905|-81.8498|||Madison|WV
 w1198146819|Mount Hermon Church|37.3100|-81.2864|||Bluewell|WV
-w1198628368|Scott Street Baptist Church|37.2684|-81.2208|baptist|564 Scott Street|Bluefield|WV|24701|||Su 09:00
-w1212892743|Coalwood Community Church|37.3881|-81.6517|nondenom||Welch|WV
-w1249034596|Mount Horeb United Methodist Church|37.3347|-81.0720|methodist||Princeton|WV
+w1198628368|Scott Street Baptist Church|37.2684|-81.2208|baptist|564 Scott Street|Bluefield|WV|24701|(304) 327-8441|http://scottst.org/|Su 09:00
+w1212892743|Coalwood Community Church|37.3881|-81.6517|nondenom||Welch|WV|24828||https://www.facebook.com/southforkba
+w1249034596|Mount Horeb United Methodist Church|37.3347|-81.0720|methodist||Princeton|WV|24739|(304) 589-7330
 w1250117748|Bethel Freewill Baptist Church|37.7539|-81.2192|baptist||MacArthur|WV||(304) 253-1842
-w1317913200|Greater Mt Zion Pentecostal Church|37.2682|-81.2321|pentecostal|104 Park Street|Bluefield|WV
-w1317913201|First African Methodist Episcopal Zion Church|37.2691|-81.2285|methodist||Bluefield|WV
+w1317913200|Greater Mt Zion Pentecostal Church|37.2682|-81.2321|pentecostal|104 Park Street|Bluefield|WV|24701|(304) 327-5908
+w1317913201|First African Methodist Episcopal Zion Church|37.2691|-81.2285|methodist|216 Pulaski St|Bluefield|WV|24701|(304) 325-9618|http://www.amecdaii.org
 w1317913202|North Side United Holiness Church|37.2698|-81.2299|pentecostal|214 Church Street|Bluefield|WV
-w1317913203|Mount Zion Baptist Church|37.2703|-81.2279|baptist|114 Bedford Street|Bluefield|WV|24701
+w1317913203|Mount Zion Baptist Church|37.2703|-81.2279|baptist|114 Bedford Street|Bluefield|WV|24701|(304) 327-5249|https://zionwv.com
 w1317913204|Saint Mathews Holy Church|37.2736|-81.2167||1037 Wayne Street|Bluefield|WV
-w1317915953|Maple View Church of Christ|37.2981|-81.1651|churchofchrist|194 Robins Rest Road|Bluefield|WV
+w1317915953|Maple View Church of Christ|37.2981|-81.1651|churchofchrist|194 Robins Rest Road|Bluefield|WV|24701|(304) 325-8520|http://mapleviewchurch.org/
 w1332128059|Brushfork Church of Christ|37.2837|-81.2521|churchofchrist|3621 Brushfork Road|Bluefield|WV|24701
 w1339173646|Red Oak Church|37.0376|-81.2937|||Bluefield|VA
 w1341025512|Grassy Spur Church|37.1968|-81.5635||246 Cemetery Road|Bandy|VA|24602
-w1346207444|Bastian Union Church|37.1527|-81.1501||29 Bears Trail|Bastian|VA|24314
+w1346207444|Bastian Union Church|37.1527|-81.1501||29 Bears Trail|Bastian|VA|24314|(276) 688-4941|http://www.bastianunionchurch.com/site/page.asp
 w1346208307|Green Hill Church|37.0565|-81.1418||3903 Waddletown Road|Bland|VA|24315
 w1346209946|Stony Fork Church|37.0212|-81.2039||470 Gullion Fork Road|Wytheville|VA|24382
-w1373177780|Mabscott United Methodist Church|37.7721|-81.2092|methodist||Mabscott|WV
+w1373177780|Mabscott United Methodist Church|37.7721|-81.2092|methodist|412 Whitestick St|Mabscott|WV|25871|(304) 252-4207|http://www.umc.org
 w1392344929|First Baptist Church|37.0960|-81.8047|baptist||Richlands|VA
-w1411342938|Morning Star Baptist Church|37.8101|-81.1874|baptist||Beckley|WV
+w1411342938|Morning Star Baptist Church|37.8101|-81.1874|baptist|Old Rte 19|Beckley|WV|25801|(617) 298-0278
 w1411353751|Skelton Freewill Baptist Church|37.8086|-81.1884|baptist||Beckley|WV
-w1411353795|Saint Luke Lutheran Church|37.8045|-81.1914|lutheran||Beckley|WV
+w1411353795|Saint Luke Lutheran Church|37.8045|-81.1914|lutheran|700 Maxwell Hill Rd|Beckley|WV|25801|(304) 252-4865|http://www.stlukelutheranwv.com/
 w1415077369|Church of God|37.3029|-81.6800|pentecostal||War|WV
 w1415416440|Keystone Baptist Church|37.4154|-81.4471|baptist||Keystone|WV
 w1473721439|Mount Carmel Church|37.3736|-81.7623|||Raysal|WV
@@ -491,80 +855,80 @@ w1477877532|Camp Creek Primitive Baptist Church|37.5913|-81.1041|baptist||Beckle
 w1514946311|Sandlick Church|37.6873|-81.8743||2 Jasmine Road|Bruno|WV|25611
 w1531101876|Kistler Freewill Baptist Church|37.7582|-81.8547|baptist|119 Olive Branch Way|Kistler|WV|25628
 w1552510213|Short Ridge Church|37.3730|-81.7768|||Bradshaw|WV
-w1555100461|Wheatley Branch Church|37.9724|-81.9955|||Chapmanville|WV
-w1557449103|Peck's Mill United Methodist Church|37.9299|-81.9799|methodist||Mitchell Heights|WV
+w1555100461|Wheatley Branch Church|37.9724|-81.9955||86 Wheatley Branch Rd|Chapmanville|WV|25508
+w1557449103|Peck's Mill United Methodist Church|37.9299|-81.9799|methodist|40 White Castle Rd|Mitchell Heights|WV|25547|(304) 688-2843
 w1557694304|Victory Freewill Baptist Chruch|37.9352|-81.9563|baptist||Mitchell Heights|WV
 w1571096448|Jordan Christian Fellowship|37.7078|-81.2519|||Sophia|WV
 w215665747|Painters Chapel|37.4667|-81.0117|||Athens|WV
-w215823134|Athens Baptist Church|37.4222|-81.0156|baptist||Athens|WV
-w215823139|Concord United Methodist Church|37.4237|-81.0152|methodist|109 Vermillion Street|Athens|WV|24712
+w215823134|Athens Baptist Church|37.4222|-81.0156|baptist|102 State St|Athens|WV|24712|(304) 384-9838|http://www.athensbaptist.com/
+w215823139|Concord United Methodist Church|37.4237|-81.0152|methodist|109 Vermillion Street|Athens|WV|24712|(304) 384-7922|http://concordathens.org/
 w215845969|Bethel Church|37.4202|-81.0642|||Athens|WV
-w288405825|Terry Independent Christian Church|37.8613|-81.0973|||Piney View|WV
-w293735385|Church of Christ|37.7776|-81.1978|churchofchrist||Beckley|WV
-w321852959|Beaver United Methodist Church|37.7475|-81.1452|methodist||Beaver|WV
+w288405825|Terry Independent Christian Church|37.8613|-81.0973|||Piney View|WV|25864|(304) 252-4700
+w293735385|Church of Christ|37.7776|-81.1978|churchofchrist||Beckley|WV||(304) 252-8108|http://beckleychurch.com/
+w321852959|Beaver United Methodist Church|37.7475|-81.1452|methodist|317 3rd St|Beaver|WV|25813|(304) 253-3601
 w323064134|Calloway Heights Baptist Church|37.7926|-81.1829|baptist|132 Rural Acres Drive|Beckley|WV|25801|(304) 253-4415|http://www.callowayheightsbaptist.com/
-w326315950|Beckley Community United Methodist Church|37.7760|-81.1889|methodist|217 South Heber Street|Beckley|WV|25801|||Su 11:00
-w326316001|Saint Nicholas Orthodox Church|37.7762|-81.1890|orthodox|211 South Heber Street|Beckley|WV||(304) 252-5821|https://www.orthodoxbeckley.org/|Sa 18:00-18:45; Su 10:30-12:15
-w343578525|First Baptist Church|37.7755|-81.1914|baptist||Beckley|WV
+w326315950|Beckley Community United Methodist Church|37.7760|-81.1889|methodist|217 South Heber Street|Beckley|WV|25801|(304) 252-3435|http://www.beckleycommunityumc.org/|Su 11:00
+w326316001|Saint Nicholas Orthodox Church|37.7762|-81.1890|orthodox|211 South Heber Street|Beckley|WV|25801|(304) 252-5821|https://www.orthodoxbeckley.org/|Sa 18:00-18:45; Su 10:30-12:15
+w343578525|First Baptist Church|37.7755|-81.1914|baptist|422 Neville St|Beckley|WV|25801|(304) 253-4252|http://beckleyfirstbaptist.org/
 w344761360|Beckley Dream Center|37.8110|-81.1893|||Beckley|WV
 w392205912|First Church of Christ|37.3704|-81.0937|churchofchrist||Princeton|WV
-w392205953|The Bridge|37.3677|-81.0983|||Princeton|WV
-w392380887|Beckley Presbyterian Church|37.7773|-81.1871|presbyterian||Beckley|WV
-w392888312|Abundant Life Worship Center|37.8433|-81.9789|||Logan|WV
+w392205953|The Bridge|37.3677|-81.0983||1171 Mercer St|Princeton|WV|24740|(304) 467-8435|http://www.eddieday.org/
+w392380887|Beckley Presbyterian Church|37.7773|-81.1871|presbyterian|203 S Kanawha St|Beckley|WV|25801|(304) 252-6289
+w392888312|Abundant Life Worship Center|37.8433|-81.9789||741 Stratton St|Logan|WV|25601|(304) 752-1160|http://alwctoday.org/
 w393922964|United Methodist Church|37.5844|-81.5388|methodist||Pineville|WV
-w394243157|Pineville Baptist Church|37.5864|-81.5322|baptist||Pineville|WV
-w401147963|First Baptist Church|37.4332|-81.5844|baptist|120 Wyoming Street|Welch|WV
-w401148020|First Presbyterian Church|37.4320|-81.5825|presbyterian||Welch|WV
-w401148137|Saint Peter Catholic Church|37.4317|-81.5829|catholic|111 Virginia Avenue|Welch|WV|24801|(304) 436-2014
-w401148187|First Methodist Church|37.4317|-81.5827|methodist||Welch|WV
-w409573854|Hilltop Baptist Church|37.7163|-81.2420|baptist|320 1st Avenue|Midway|WV|25878||https://www.hilltopbaptistchurch.com||w
-w468755059|Lashmeet Community Freewill Baptist Church|37.4206|-81.1955|baptist||Lashmeet|WV
+w394243157|Pineville Baptist Church|37.5864|-81.5322|baptist|366 Appalachian Hwy|Pineville|WV|24874|(304) 732-8048|http://www.cookmemorialbaptist.com/
+w401147963|First Baptist Church|37.4332|-81.5844|baptist|120 Wyoming Street|Welch|WV|24801|(304) 436-3336|http://www.abc-usa.org
+w401148020|First Presbyterian Church|37.4320|-81.5825|presbyterian|151 Virginia Ave|Welch|WV|24801|(304) 436-3690|http://www.fpcjackson.org
+w401148137|Saint Peter Catholic Church|37.4317|-81.5829|catholic|111 Virginia Avenue|Welch|WV|24801|(304) 436-2014|https://stpeterwelch.org/
+w401148187|First Methodist Church|37.4317|-81.5827|methodist|88 Howard St|Welch|WV|24801|(304) 436-4330|http://www.umc.org
+w409573854|Hilltop Baptist Church|37.7163|-81.2420|baptist|320 1st Avenue|Midway|WV|25878|(304) 683-3080|https://www.hilltopbaptistchurch.com||w
+w468755059|Lashmeet Community Freewill Baptist Church|37.4206|-81.1955|baptist||Lashmeet|WV||(304) 467-8940
 w468921040|Bible Baptist Church|37.4189|-81.1928|baptist||Lashmeet|WV
 w472359766|The Church of the Timber|37.7329|-81.8134|||Mallory|WV
 w480600161|Guyandotte Baptist Church|37.6688|-81.5744|baptist||Matheny|WV
 w504185643|Mountain Top Holiness Church|37.1368|-81.1328|pentecostal||Bland|VA
-w551538051|Stinson United Methodist Church|37.3626|-81.0560|methodist||Princeton|WV
-w551538053|Maranatha Baptist Church|37.3643|-81.0682|baptist||Princeton|WV
-w551538054|First Church of the Nazarene|37.3652|-81.0675|nazarene||Princeton|WV
-w551538055|Princeton Church of God|37.3643|-81.0703|pentecostal||Princeton|WV
+w551538051|Stinson United Methodist Church|37.3626|-81.0560|methodist|800 Oakvale Rd|Princeton|WV|24740|(304) 487-2364|http://www.stinsonumc.org/
+w551538053|Maranatha Baptist Church|37.3643|-81.0682|baptist|314 Oakvale Rd|Princeton|WV|24740|(304) 425-8554|http://www.mbcwva.com/
+w551538054|First Church of the Nazarene|37.3652|-81.0675|nazarene|309 Oakvale Rd|Princeton|WV|24740|(304) 425-2607|http://www.nazarene.org/
+w551538055|Princeton Church of God|37.3643|-81.0703|pentecostal|250 Oakvale Rd|Princeton|WV|24740|(304) 425-6505|http://www.golifelinechurch.com/
 w551538057|Burke Memorial Baptist Church|37.3677|-81.0754|baptist|100 Oliver Avenue|Princeton|WV|24740
-w551538058|Princeton Praise & Worship Center|37.3687|-81.0778||501 Thorn Street|Princeton|WV|24740
-w551538059|Advent Christian Church|37.3691|-81.0742||706 Prince Street|Princeton|WV|24740
-w551538060|Kee Street United Methodist Church|37.3705|-81.0792|methodist|311 Kee Street|Princeton|WV|24740
-w551538061|Princeton Apostolic Church|37.3702|-81.0829|pentecostal|106 Thorn Street|Princeton|WV|24740
+w551538058|Princeton Praise & Worship Center|37.3687|-81.0778||501 Thorn Street|Princeton|WV|24740|(304) 425-9927
+w551538059|Advent Christian Church|37.3691|-81.0742||706 Prince Street|Princeton|WV|24740|(304) 425-2955|http://www.princetonwv.com
+w551538060|Kee Street United Methodist Church|37.3705|-81.0792|methodist|311 Kee Street|Princeton|WV|24740|(304) 425-2441|http://keestreetumc.org/
+w551538061|Princeton Apostolic Church|37.3702|-81.0829|pentecostal|106 Thorn Street|Princeton|WV|24740|(304) 425-7222|https://www.pacwv.org
 w551538062|Rogers Street Community Church|37.3650|-81.0807|nondenom|505 Rogers Street|Princeton|WV|24740
-w551538063|Full Gospel Fellowship Church|37.3635|-81.0787|pentecostal||Princeton|WV
-w551538064|Cornerstone Family Church|37.3658|-81.0889||119 Brick Street|Princeton|WV|24740
-w551538065|Church of Christ|37.3646|-81.0986|churchofchrist||Princeton|WV
+w551538063|Full Gospel Fellowship Church|37.3635|-81.0787|pentecostal|611 Fayette St|Princeton|WV|24740
+w551538064|Cornerstone Family Church|37.3658|-81.0889||119 Brick Street|Princeton|WV|24740|(304) 487-6351|http://www.cfcprinceton.com/
+w551538065|Church of Christ|37.3646|-81.0986|churchofchrist|1301 E Main St|Princeton|WV|24740|(304) 425-3235
 w551538066|Cornerstone Independent Baptist Church|37.3630|-81.1210|baptist|Kelly Street|Princeton|WV|24740
-w551538067|Immanuel Baptist Church|37.3629|-81.1240|baptist|264 New Hope Road|Princeton|WV|24740
-w551538068|First Baptist Church|37.3679|-81.0992|baptist|1116 Mercer Street|Princeton|WV|24740
-w551538069|Episcopal Church of the Heavenly Rest|37.3670|-81.0990|episcopal|1207 Mercer Street|Princeton|WV|24740
-w551538071|First United Methodist Church|37.3700|-81.0970|methodist|100 Center Street|Princeton|WV|24740
+w551538067|Immanuel Baptist Church|37.3629|-81.1240|baptist|264 New Hope Road|Princeton|WV|24740|(304) 425-0651|http://www.immanuelbaptistwv.com/
+w551538068|First Baptist Church|37.3679|-81.0992|baptist|1116 Mercer Street|Princeton|WV|24740|(304) 425-8174|http://www.fbcprincetonwv.com/
+w551538069|Episcopal Church of the Heavenly Rest|37.3670|-81.0990|episcopal|1207 Mercer Street|Princeton|WV|24740|(304) 809-1342|https://www.wvdiocese.org/
+w551538071|First United Methodist Church|37.3700|-81.0970|methodist|100 Center Street|Princeton|WV|24740|(304) 425-2283|https://princetonfumc.org/
 w551538073|Sacred Heart Catholic Church|37.3687|-81.0909|catholic|507 Harrison Street|Princeton|WV|24740|(304) 425-3664|http://www.sacredheartprinceton.org/
 w551538074|First Pentecostal Church|37.3719|-81.0867|pentecostal||Princeton|WV
-w551778439|Princeton Presbyterian Church|37.3666|-81.1070|presbyterian|1809 West Main Street|Princeton|WV|24740
-w551814027|Silver Springs Baptist Church|37.3790|-81.0919|baptist|306 Thornton Avenue|Princeton|WV|24740
-w559522538|Lilly Grove Baptist Church|37.3867|-81.0952|baptist||Princeton|WV
-w583529850|Oak Hill Baptist Church|37.9702|-81.1491|baptist||Oak Hill|WV
-w604083103|Pisgah Church|37.3822|-81.0362|||Princeton|WV
+w551778439|Princeton Presbyterian Church|37.3666|-81.1070|presbyterian|1809 West Main Street|Princeton|WV|24740|(304) 425-2269|http://www.ppcepc.org/
+w551814027|Silver Springs Baptist Church|37.3790|-81.0919|baptist|306 Thornton Avenue|Princeton|WV|24740|(304) 425-8650
+w559522538|Lilly Grove Baptist Church|37.3867|-81.0952|baptist|1012 Oakwood Ave|Princeton|WV|24740|(304) 487-2409|https://www.lillygrovebaptist.org/
+w583529850|Oak Hill Baptist Church|37.9702|-81.1491|baptist|613 Lundale Dr|Oak Hill|WV|25901|(304) 469-3455
+w604083103|Pisgah Church|37.3822|-81.0362|nondenom|1217 Pisgah Rd|Princeton|WV|24739|(304) 487-1623|http://mtpisgahchurch.net
 w605416163|Salvation Army Services & Worship|37.3684|-81.0877|salvation||Princeton|WV
 w605416170|Free Pentecostal Church of God|37.3693|-81.0879|pentecostal||Princeton|WV
-w605678639|Shiloh Church|37.3756|-81.1062|||Princeton|WV
-w605761869|Mount Calvary Baptist Church|37.3716|-81.1067|baptist||Princeton|WV
+w605678639|Shiloh Church|37.3756|-81.1062||180 Church St|Princeton|WV|24740|(304) 425-3500
+w605761869|Mount Calvary Baptist Church|37.3716|-81.1067|baptist|111 High St|Princeton|WV|24740|(304) 425-0289
 w607120202|Grace Temple Fellowship Hall|37.3816|-81.0961|||Princeton|WV
-w607120218|Grace Temple|37.3810|-81.0962||Bowling Street|Princeton|WV
+w607120218|Grace Temple|37.3810|-81.0962||Bowling Street|Princeton|WV|24740|(304) 467-7506
 w607440531|Gospel Tabernacle|37.3674|-81.0941|||Princeton|WV
-w607446883|Fellowship Baptist Church|37.3508|-81.1216|baptist||Princeton|WV
-w610645012|Bruce McDonald Memorial United Methodist Church|37.7398|-81.8774|methodist|102 East McDonald Avenue|Man|WV|25635
-w610645013|First Baptist Church|37.7392|-81.8775|baptist|109 East McDonald Avenue|Man|WV|25635
+w607446883|Fellowship Baptist Church|37.3508|-81.1216|baptist||Princeton|WV||(304) 431-3338|http://fellowshipbaptistchurch.us/
+w610645012|Bruce McDonald Memorial United Methodist Church|37.7398|-81.8774|methodist|102 East McDonald Avenue|Man|WV|25635|(304) 583-5196|http://www.bmmumc.org/
+w610645013|First Baptist Church|37.7392|-81.8775|baptist|109 East McDonald Avenue|Man|WV|25635|(304) 583-9195|http://www.firstb.org
 w610645014|Man Catholic Church|37.7396|-81.8785|catholic|106 South Bridge Street|Man|WV|25635
-w610645187|Man Church Of Nazerine|37.7451|-81.8721|nazarene||Man|WV
-w610645246|Man Church Of God|37.7474|-81.8688|pentecostal||Man|WV
+w610645187|Man Church Of Nazerine|37.7451|-81.8721|nazarene|400 Main St|Man|WV|25635|(304) 583-2020|http://nazarene.org
+w610645246|Man Church Of God|37.7474|-81.8688|pentecostal|637 Main St|Man|WV|25635|(304) 583-2146
 w611295836|Church of the Nazarene|37.3717|-81.0890|nazarene||Princeton|WV
 w611894158|South View Church|37.3277|-81.2036|||Bluefield|WV
-w617284041|Voice of Calvary Church|37.3539|-81.1188|||Princeton|WV
-w617512718|First Church of God|37.3695|-81.1085|pentecostal||Princeton|WV
+w617284041|Voice of Calvary Church|37.3539|-81.1188||185 Kirkwood Ave|Princeton|WV|24740|(304) 425-8170|http://www.voiceofcalvarychurch.com/
+w617512718|First Church of God|37.3695|-81.1085|pentecostal|301 Mahood Ave|Princeton|WV|24740|(304) 425-5652|http://www.godisgoodonmahood.com/
 w618332919|Bible Way Church|37.3759|-81.1153|||Princeton|WV
 w618332920|Higher Ground Church|37.3723|-81.1134|||Princeton|WV
 w618332921|Rock Assembly of God|37.4042|-81.1585|pentecostal||Lashmeet|WV
@@ -576,26 +940,26 @@ w618332928|Lake View Presbyterian Church|37.4067|-81.1538|presbyterian||Lashmeet
 w623585789|Beeson Chapel|37.4775|-81.1868|||Lashmeet|WV
 w623585793|Brushfork Church of God|37.2907|-81.2560|pentecostal||Brush Fork|WV
 w623900908|Willow Brook Church|37.3468|-81.1073|||Princeton|WV
-w623900909|Sweet Home Baptist Church|37.3468|-81.1064|baptist||Princeton|WV
-w623908445|Wesley Chapel|37.3946|-81.2082|||Lashmeet|WV
-w623908446|Wright Mountain Independent Baptist Church|37.3927|-81.2082|baptist||Lashmeet|WV
-w623908447|Thompson Chapel United Methodist Church|37.2770|-81.1481|methodist||Bluefield|WV
+w623900909|Sweet Home Baptist Church|37.3468|-81.1064|baptist|121 Willowbrook Rd|Princeton|WV|24739|(304) 425-5262|https://www.wvcsb.org/churches/willowbrook-baptist-church
+w623908445|Wesley Chapel|37.3946|-81.2082||2059 Wright Mountain Rd|Lashmeet|WV|24747|(304) 910-3093
+w623908446|Wright Mountain Independent Baptist Church|37.3927|-81.2082|baptist|1922 Wright Mountain Rd|Lashmeet|WV|24747|(304) 467-7712
+w623908447|Thompson Chapel United Methodist Church|37.2770|-81.1481|methodist|691 Thompson Chapel Rd|Bluefield|WV|24701
 w629602137|Calvary Chapel|37.3676|-81.1172|nondenom||Princeton|WV
-w631903202|First Church of the Nazarene|37.2535|-81.2365|nazarene||Bluefield|WV
+w631903202|First Church of the Nazarene|37.2535|-81.2365|nazarene|1400 Stadium Dr|Bluefield|WV|24701|(304) 325-6594|http://bluefieldnazarene.churchcenter.com/
 w633145321|Faith Center Church|37.2696|-81.2227|||Bluefield|WV
-w633506750|Christ Episcopal Church|37.2680|-81.2248|episcopal||Bluefield|WV
+w633506750|Christ Episcopal Church|37.2680|-81.2248|episcopal|200 Duhring St|Bluefield|WV|24701|(304) 327-6861|http://www.cecblf.org/
 w633506752|Spoken Word Temple|37.2678|-81.2261|||Bluefield|WV
-w633506753|Immanuel Lutheran Church|37.2681|-81.2262|lutheran||Bluefield|WV
-w633506755|First Prebyterian Church|37.2683|-81.2258|||Bluefield|WV
-w635087384|Grace United Methodist Church|37.2663|-81.2302|methodist||Bluefield|WV
-w660828113|Abundant Life Ministries|37.3711|-81.3663|||Crumpler|WV
+w633506753|Immanuel Lutheran Church|37.2681|-81.2262|lutheran|103 Duhring St|Bluefield|WV|24701|(304) 327-7037
+w633506755|First Prebyterian Church|37.2683|-81.2258|presbyterian|208 Tazewell Ave|Bluefield|WV|24701|(304) 327-9727|http://firstpresblfd.org/
+w635087384|Grace United Methodist Church|37.2663|-81.2302|methodist|Thomas St|Bluefield|WV|24701|(304) 325-6393|http://www.mygracefamily.org/
+w660828113|Abundant Life Ministries|37.3711|-81.3663||40256 Coal Heritage Rd|Crumpler|WV|24861|(304) 827-2198
 w660828116|Upland Baptist Church Annex|37.3704|-81.3665|baptist||Crumpler|WV
 w660828122|Maybeury Church of God|37.3691|-81.3675|pentecostal||Crumpler|WV
 w660834780|Mount Moriah Missionary Baptist Church|37.3730|-81.3668|baptist||Crumpler|WV
 w661052849|Crozer Baptist Church|37.3877|-81.4063|baptist||Northfork|WV
 w661052850|Saint Mary’s Greek Catholic Church|37.3881|-81.4043|catholic||Northfork|WV
 w661228210|Mercy Seat Missionary Baptist Church|37.4043|-81.4201|baptist||Northfork|WV
-w661228237|Sacred Heart Catholic Church|37.4007|-81.4203|catholic||Northfork|WV
+w661228237|Sacred Heart Catholic Church|37.4007|-81.4203|catholic|35508 Coal Heritage Rd|Northfork|WV|24868|(304) 862-3494|https://stpeterwelch.org/sacred-heart-powhatan/
 w661302382|Northfork United Methodist Church|37.4146|-81.4341|methodist||Northfork|WV
 w661302387|New Vision U.H. Church|37.4144|-81.4327|||Northfork|WV
 w661302577|Burke Baptist Church|37.4218|-81.4400|baptist||Northfork|WV
@@ -603,27 +967,27 @@ w661302579|Old Fashion Full Gospel Church|37.4141|-81.4287|pentecostal||Northfor
 w661316915|Midway Shiloh Temple|37.4178|-81.4446|||Keystone|WV
 w662974056|Dormition of the Mother of God Orthodox Church|37.2690|-81.1709|orthodox|187 Justin Lane|Bluefield|WV|24701|(570) 640-2517|https://stmarysbluefield.org/|Sa 18:00-18:45; Su 10:00-11:45
 w662976902|St. Leonard Orthodox Church|37.4118|-81.4533|orthodox|32254 Coal Heritage Road|Keystone|WV|24868|(681) 238-1658|http://mcdowellorthodox.org/
-w671606922|Mount Chapel Baptist Church|37.4151|-81.4436|baptist||Keystone|WV
+w671606922|Mount Chapel Baptist Church|37.4151|-81.4436|baptist|18 Suzanne Slaughter Ave|Keystone|WV|24868|(304) 862-4710
 w672757667|Reese Harmon Risge Church of God|37.4255|-81.1731|pentecostal||Lashmeet|WV
 w675560969|Rich Creek Church|37.4291|-81.2014|||Lashmeet|WV
-w675568144|Houston Methodist Church|37.4271|-81.5056|methodist||Kimball|WV
-w675568146|Miracle Mount Carmel Holiness Church of God|37.4252|-81.5072|pentecostal||Kimball|WV
+w675568144|Houston Methodist Church|37.4271|-81.5056|methodist|118 Main St|Kimball|WV|24801|(304) 585-7952
+w675568146|Miracle Mount Carmel Holiness Church of God|37.4252|-81.5072|pentecostal|27962 Coal Heritage Rd|Kimball|WV|24853
 w675568147|Spanishburg United Methodist Church|37.4530|-81.1060|methodist||Princeton|WV
-w675568149|Little Vine Baptist Church|37.4144|-81.5438|baptist||Welch|WV
+w675568149|Little Vine Baptist Church|37.4144|-81.5438|baptist|141 Little Vine Church Rd|Welch|WV|24801
 w675643579|Mary Lou Church|37.3492|-81.9120|||Bradshaw|VA
 w701941243|Central Church|37.0924|-81.3360||7645 Burkes Garden Road|Tazewell|VA|24651
-w725924006|Mount Hope Christian Church|37.8922|-81.1699|||Mount Hope|WV
-w757391058|Main Street United Methodist Church|37.1164|-81.5188|methodist|118 Main Street|Tazewell|VA|24651
+w725924006|Mount Hope Christian Church|37.8922|-81.1699|methodist|509 Main St|Mount Hope|WV|25880|(304) 877-6551|http://umc.org/
+w757391058|Main Street United Methodist Church|37.1164|-81.5188|methodist|118 Main Street|Tazewell|VA|24651|(276) 988-2519|http://mainstreettazewell.com/
 w828872842|Holy Cross Catholic Church|37.5889|-81.5349|catholic||Pineville|WV
 w842802833|Pine Grove Church|37.1770|-81.1410||6116 North Scenic Highway|Bastian|VA|24314||https://www.holston.org/church/2692934
 w864826334|Thurmond Union Church|37.9566|-81.0765|||Oak Hill|WV
 w897665503|Rebecca Chapel|37.8510|-81.4510||5768 Lower Rock Creek Road|Rock Creek|WV|25174
 w903556724|Coal Marsh Missionary Baptist|37.7829|-81.3462|baptist|274 Logan Turnpike|Beckley|WV||(304) 934-5455
-w903556806|Fairdale Freewill Baptist Church|37.7796|-81.3647|baptist|721 Bolt Road|Beckley|WV||(304) 934-7111|https://www.fairdalefwb.org/
+w903556806|Fairdale Freewill Baptist Church|37.7796|-81.3647|baptist|721 Bolt Road|Beckley|WV|25839|(304) 934-7111|https://www.fairdalefwb.org/
 w903557371|Glen Daniels Worship Center|37.7776|-81.3501||322 Bolt Road|Beckley|WV||(304) 934-7116
 w903906059|Pettus Baptist Church|37.9646|-81.5344|baptist|12014 Coal River Road|Whitesville|WV
 w903906060|New Life Assembly Church|37.9674|-81.5353|methodist||Whitesville|WV
 w903906069|Cross Roads Apostolic Church|37.9767|-81.5307|pentecostal|104 Howell Avenue|Whitesville|WV||(304) 854-1724
-w903906077|St Joseph's Catholic Church|37.9845|-81.5409|catholic|37292 Coal River Road|Whitesville|WV
-w904195855|Dry Creek Church|37.8613|-81.4629|presbyterian|151 Dry Creek Road|Beckley|WV
+w903906077|St Joseph's Catholic Church|37.9845|-81.5409|catholic|37292 Coal River Road|Whitesville|WV|25209
+w904195855|Dry Creek Church|37.8613|-81.4629|presbyterian|151 Dry Creek Road|Beckley|WV|25062|(304) 934-5069|http://www.MarshForkPresby.org/
 w921916169|First Baptist Church|37.9522|-81.0788|baptist||Oak Hill|WV

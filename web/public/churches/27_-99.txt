@@ -1,30 +1,77 @@
-n12864745968|First Baptist Church|27.3558|-98.1283|baptist||Premont|TX
-n12864745973|Saint Theresa of the Infant Jesus Parish|27.3563|-98.1265|||Premont|TX
-n12864746074|Heritage Church|27.3613|-98.1254|||Premont|TX
+n12864745968|First Baptist Church|27.3558|-98.1283|baptist|346 SW 5th St|Premont|TX|78375|(361) 348-3567|http://fbctyler.org/
+n12864745973|Saint Theresa of the Infant Jesus Parish|27.3563|-98.1265|catholic|235 SW 4th St|Premont|TX|78375|(361) 348-2202
+n12864746074|Heritage Church|27.3613|-98.1254||207 NW 1st St|Premont|TX|78375|(361) 348-2800|https://heritage-church-tx.hub.biz
 n356708644|Iglesia Adventista del Septimo Dia|27.2820|-98.2725|adventist||Falfurrias|TX||||||es
-n356708656|Immanuel Church|27.7634|-98.0642|||Alice|TX
+n356708656|Immanuel Church|27.7634|-98.0642|lutheran|1400 N Texas Blvd|Alice|TX|78332|(361) 664-6691|http://www.ilcfamily.org
 n356723464|San Jose Church|27.5885|-98.1891|||Ben Bolt|TX
 n356723635|Santa Pentecostes Church|27.3336|-98.2561|pentecostal||Falfurrias|TX
 n356726070|Trinity Church|27.7561|-98.0617|||Alice|TX
 n356834694|Episcopal Church of Advent|27.7670|-98.0553|episcopal||Alice|TX
 n356834699|Immanuel Lutheran Church|27.7636|-98.0644|lutheran||Alice|TX
 n356834710|Pentecostal Missionary Assembly Church|27.7342|-98.0708|pentecostal||Alice|TX
-n356834919|Cornerstone Baptist Church|27.7620|-98.0569|baptist||Alice|TX
-n356834922|First Mexican Baptist Church|27.7381|-98.0697|baptist||Alice|TX
-n356834925|Grace Baptist Church|27.7637|-98.0725|baptist||Alice|TX
-n356834931|Church of Christ|27.7650|-98.0489|churchofchrist||Alice|TX
+n356834919|Cornerstone Baptist Church|27.7620|-98.0569|baptist|1200 N Stadium Rd|Alice|TX|78332|(361) 668-6618|https://www.sbc.net/
+n356834922|First Mexican Baptist Church|27.7381|-98.0697|baptist|701 Hickey St|Alice|TX|78332|(361) 664-6007|https://get.theapp.co/bckt
+n356834925|Grace Baptist Church|27.7637|-98.0725|baptist|1007 N Adams St|Alice|TX|78332|(361) 664-1227
+n356834931|Church of Christ|27.7650|-98.0489|churchofchrist|1396 Morningside Dr|Alice|TX|78332|(361) 664-7672|http://www.morningsidedrivecofc.com
 n356835108|Hebbronville Assembly of God Church|27.2998|-98.6809|pentecostal||Hebbronville|TX
-n356835111|First Baptist Church|27.3134|-98.6788|baptist||Hebbronville|TX
-w1007185341|New Covenant Church|27.2378|-98.1378||110 East 14th Street|Falfurrias|TX|78355
+n356835111|First Baptist Church|27.3134|-98.6788|baptist|210 W Harald St|Hebbronville|TX|78361|(361) 527-3454
+o105204672485642|First Baptist Church|27.8717|-98.6129|baptist|515 E Laredo St|Freer|TX|78357|(361) 394-6005|http://www.fbcfreer.org
+o105592841976731|Open Door Community Church|27.7482|-98.0603|nondenom|1200 Sea Breeze St|Alice|TX|78332|(361) 664-9375
+o12432798871440|Iglesia Bautista El Buen Pastor|27.7362|-98.1009|baptist|291 FM 1554|Alice|TX|78332|(361) 756-5356|https://iglesia-bautista-el-buen-pastor-tx-2.hub.biz/|||es
+o131296172766126|St. Mary's Catholic Church|27.8688|-98.6140|catholic|1498 Duval Ave|Freer|TX|78357|(361) 394-6832
+o132571711511492|First United Methodist Church|27.3125|-98.6799|methodist|207 W Viggie St|Hebbronville|TX|78361|(361) 527-3058|http://www.umc.org
+o14561829567780|Our Lady of Guadalupe Catholic Church|27.7405|-98.0931|catholic|1010 Beam Station Rd|Alice|TX|78332|(361) 664-2953|http://olgalice.org/
+o150314907935785|St. Elizabeth of Hungary Catholic Church|27.7554|-98.0709|catholic|603 E 5th St|Alice|TX|78332|(361) 664-6481|http://www.stelizabethofhungaryalice.org
+o155365340551599|Victorious Front Line Church|27.7505|-98.0682||811 E Main St|Alice|TX|78332|(361) 701-1560
+o172997778034621|Church of the Overcomer|27.7692|-98.0376|||Alice|TX
+o173204084664857|Church Of The Overcomer|27.7509|-98.0657||1033 E Main St|Alice|TX|78332||https://www.churchoftheovercomeralice.com/
+o173688321019975|La Voz de Dios Comunidad Cristiana|27.7424|-98.0967||1623 Rosario St|Alice|TX|78332|(361) 756-8554|https://linktr.ee/Lavozdedioscc|||es
+o173820491597802|St Joseph Catholic Church|27.7425|-98.0736|catholic|801 S Reynolds St|Alice|TX|78332|(361) 664-7551|https://www.youtube.com/channel/UC0SZRbbGlJULWvOo8DQhKnw
+o176815718803519|The Park Community Church|27.3568|-98.1191|nondenom|335 SE 4th St|Premont|TX|78375|(361) 474-1096
+o179696936462205|First Baptist Church|27.7525|-98.0719|baptist|501 E 2nd St|Alice|TX|78332|(361) 664-7318|http://www.fbcalice.gutensite.net/
+o195777176845545|Righteous Church|27.7500|-98.0697|||Alice|TX
+o20141307343100|True Hope Church|27.3140|-98.6797||210 W Harald St|Hebbronville|TX|78361|(956) 378-1465
+o203874796966811|Love and Mercy Outreach|27.2219|-98.1470||215 W Adams St|Falfurrias|TX|78355
+o205280074365404|Primera Iglesia Bautista|27.7615|-98.2267|baptist|1022 E Gravis Ave|San Diego|TX|78384|(361) 279-3408||||es
+o205656802579267|Freer United Methodist Church|27.8748|-98.6091|methodist|901 E Huisache St|Freer|TX|78357|(361) 394-7116
+o207926544313958|Faithway Community Church|27.3133|-98.6921|nondenom|1205 W Viggie St|Hebbronville|TX|78361|(361) 527-3804
+o215161975528186|Santa Rosa De Lima Catholic Church|27.5963|-98.4125|catholic|203 Santa Rosa De Lima St|Benavides|TX|78341|(361) 256-3427
+o223623447900842|El Shaddai Church|27.3576|-98.1205||302 SE 3rd St|Premont|TX|78375
+o226415365151235|St Peter's Church|27.6476|-98.0836|catholic|221 Salazar Ave|Ben Bolt|TX|78342|(361) 664-1688
+o231871501622825|Templo De Liberacion|27.7403|-98.0764||104 Schley Ave|Alice|TX|78332|(361) 226-7917||||es
+o234052337135950|First Christian Church|27.7591|-98.0606|disciples|1325 Josephine Dr|Alice|TX|78332|(361) 664-4171|http://www.fccalice.org
+o244235742921169|First Presbyterian Church|27.7507|-98.0723|presbyterian|77 N Adams St|Alice|TX|78332|(361) 664-5409|http://fpcl.org
+o250856845458998|Kingdom Now Church|27.2275|-98.1390||213 N Lincoln St|Falfurrias|TX|78355||http://www.kingdomnow.net/
+o251238526488294|Blessed And Beyond Country Church|27.8855|-98.6144||306 N Sun Ave|Freer|TX|78357|(361) 701-3341
+o253553234669942|Alice Mennonite Church|27.7419|-98.0931|mennonite|901 Beam Station Rd|Alice|TX|78332
+o256618886503765|True Light Baptist Church|27.7461|-98.0773|baptist|415 Martin Luther King Rd|Alice|TX|78332||http://truelightbaptist.com
+o264311458569820|St. Francis de Paula|27.7605|-98.2376|catholic|401 S Victoria St|San Diego|TX|78384|(361) 279-3596|https://www.stfrancisdepaula.church/
+o273401657012814|Abundant Life Christian Center - Alice Texas|27.7729|-98.0651||2489 N Texas Blvd|Alice|TX|78332|(361) 396-4812|http://alccalice.org/
+o27816696844054|Faith on First|27.7516|-98.0726||111 N Adams St|Alice|TX|78332|(361) 664-3801|https://faithonfirstgmc.org/
+o31285395912047|Grace and Truth Fellowship|27.7626|-98.0722|pentecostal|944 N Adams St|Alice|TX|78332|(361) 664-0568|http://primeraad.org
+o3632558574055|BT Church - Alice Campus|27.7509|-98.0724||77 N Adams St|Alice|TX|78332|(361) 415-6066|http://www.bt.church/
+o53148314332724|House of Power and Prayer - Apostolic Assembly|27.3555|-98.1214|pentecostal|226 SE 5th St|Premont|TX|78375
+o56308999713963|West Main Baptist Church|27.7498|-98.0884|baptist|1001 W Main St|Alice|TX|78332|(361) 664-5351|https://www.westmainbaptistchurch.com
+o60009786858379|Faith Christian Center of Freer, TX|27.8843|-98.6073||1020 E Jeff Cowley St|Freer|TX|78357|(361) 394-1855|http://www.fccfreer.com/
+o63890619001939|New Life Christian Church|27.2270|-98.1495||104 S Center St|Falfurrias|TX|78355|(361) 325-2364
+o64232374772775|St. Theresa of the Infant Jesus - Premont, TX|27.3607|-98.1240|catholic|439 SW 4th St|Premont|TX|78375|(361) 348-2202|https://www.sttheresaij.org/
+o64483805060578|Alice Spanish Seventh Day Adventist Church|27.7360|-98.0697|adventist|1515 S Cameron St|Alice|TX|78332|(956) 800-7387|http://bit.ly/AliceChurchSP
+o67480736918052|Praise Fellowship Center Church|27.7486|-98.1313||3376 W Highway 44|Alice|TX|78332|(361) 668-4466|https://churcheslist.com
+o70432467196951|Alice Christian Fellowship|27.7561|-98.0619||500 N Woodlawn Dr|Alice|TX|78332|(361) 396-1030|http://alicechristianfellowship.com/
+o72918043720073|San Diego Worship Center - SDWC Church|27.7634|-98.2454||300 S Trevino St|San Diego|TX|78384|(361) 389-0387
+o86195805799332|Acts|27.7573|-98.0747||701 N Wright St|Alice|TX|78332|(361) 396-2312
+o90568284598013|Templo Monte del Olivar church|27.3630|-98.1204||311 NE 2nd St|Premont|TX|78375|||||es
+o91111134039778|The Victorious Frontline Church|27.7358|-98.0777||1626 S Hwy 281|Alice|TX|78332
+w1007185341|New Covenant Church|27.2378|-98.1378||110 East 14th Street|Falfurrias|TX|78355|(361) 325-5641|http://www.christianworldmedia.com/livesite/ncctx
 w1007194134|Falfurrias Church of Christ|27.2263|-98.1381|churchofchrist|617 East Rice Street|Falfurrias|TX|78355
 w1007849875|First United Methodist Church|27.2256|-98.1470|methodist|302 West Allen Street|Falfurrias|TX|78355
-w1007849876|Sacred Heart Catholic Church|27.2245|-98.1460|catholic|304 South Caldwell Street|Falfurrias|TX|78355
-w1007852656|First Baptist Church|27.2236|-98.1453|baptist|115 West Blucher Street|Falfurrias|TX|78355
+w1007849876|Sacred Heart Catholic Church|27.2245|-98.1460|catholic|304 South Caldwell Street|Falfurrias|TX|78355|(361) 325-3455|https://www.sacredheart-falfurrias.org/
+w1007852656|First Baptist Church|27.2236|-98.1453|baptist|115 West Blucher Street|Falfurrias|TX|78355|(361) 325-2616|http://www.fbcfalfurrias.com/
 w1007898977|Church of the Brethren|27.2579|-98.1362|mennonite|3362 North US Highway 281|Falfurrias|TX|78355
-w1531529653|Our Lady of Guadalupe Catholic Church|27.3087|-98.6734|catholic|504 East Santa Clara Street|Hebbronville|TX|78361|(361) 527-3865
+w1531529653|Our Lady of Guadalupe Catholic Church|27.3087|-98.6734|catholic|504 East Santa Clara Street|Hebbronville|TX|78361|(361) 527-3865|http://www.OLGHebbronville.com/
 w1531781613|Sacred Heart Catholic Church|27.4253|-98.8376|catholic|211 North Avenue G|Bruni|TX|78344|(361) 747-5322
-w1531813352|Immaculate Chapel|27.3031|-98.6799|catholic|202 West Draper Street|Hebbronville|TX|78361|(361) 527-3865
-w1532137959|Saint Bridget Catholic Church|27.4697|-98.9754|catholic|Welhousen Road|Oilton|TX|78371|(361) 527-3865
-w410570055|Stonegate Baptist Church|27.7372|-98.0636|baptist|1604 South Texas Boulevard|Alice|TX|78332
-w696470698|St. James Episcopal Church|27.3110|-98.6790|episcopal||Hebbronville|TX
-w935519711|Maranatha Assembly of God|27.2278|-98.1577|pentecostal|100 South Negri Street|Falfurrias|TX|78355
+w1531813352|Immaculate Chapel|27.3031|-98.6799|catholic|202 West Draper Street|Hebbronville|TX|78361|(361) 527-3865|http://www.OLGHebbronville.com/
+w1532137959|Saint Bridget Catholic Church|27.4697|-98.9754|catholic|Welhousen Road|Oilton|TX|78371|(361) 527-3865|http://www.OLGHebbronville.com/
+w410570055|Stonegate Baptist Church|27.7372|-98.0636|baptist|1604 South Texas Boulevard|Alice|TX|78332|(361) 668-4514|http://www.stonegatealice.com
+w696470698|St. James Episcopal Church|27.3110|-98.6790|episcopal|112 W North St|Hebbronville|TX|78361|(361) 527-3433|http://www.stjameshebbronville.com/home.html
+w935519711|Maranatha Assembly of God|27.2278|-98.1577|pentecostal|100 South Negri Street|Falfurrias|TX|78355|(361) 325-2893|http://www.ag.org/

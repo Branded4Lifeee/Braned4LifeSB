@@ -1,21 +1,45 @@
 n358930468|Blue Cliff Church|38.6347|-103.5405||||CO
 n358949914|Worship Center of Rocky Ford|38.0540|-103.7203|||Rocky Ford|CO
-n358949916|Full Gospel Church|38.0542|-103.7217|pentecostal||Rocky Ford|CO
-n358949919|First Church of God|38.0539|-103.7267|pentecostal||Rocky Ford|CO
-n358949921|First Christian Church|38.0514|-103.7219|disciples||Rocky Ford|CO
-n358949923|Community Presbyterian Church|38.0522|-103.7222|presbyterian||Rocky Ford|CO
-n358949926|First Baptist Church|38.0506|-103.7200|baptist||Rocky Ford|CO
-n358949928|Church of Christ|38.0494|-103.7217|churchofchrist||Rocky Ford|CO
+n358949916|Full Gospel Church|38.0542|-103.7217|pentecostal|807 Railroad Ave|Rocky Ford|CO|81067|(719) 254-3656
+n358949919|First Church of God|38.0539|-103.7267|pentecostal|305 S 5th St|Rocky Ford|CO|81067|(719) 254-7383
+n358949921|First Christian Church|38.0514|-103.7219|disciples|402 S 9th St|Rocky Ford|CO|81067|(719) 254-3519|http://fcclife.me
+n358949923|Community Presbyterian Church|38.0522|-103.7222|presbyterian|303 S 9th St|Rocky Ford|CO|81067|(719) 254-3831|http://www.firstprescos.org
+n358949926|First Baptist Church|38.0506|-103.7200|baptist|966 Maple Ave|Rocky Ford|CO|81067|(719) 254-6766|http://www.rf1bc.com/
+n358949928|Church of Christ|38.0494|-103.7217|churchofchrist|518 S Main St|Rocky Ford|CO|81067|(719) 469-4952|http://www.rfcoc.com/
 n358949930|First United Methodist Church|38.0444|-103.7319|methodist||Rocky Ford|CO
 n358952114|Church of the Brethren|38.0506|-103.7228|mennonite||Rocky Ford|CO
 n358952124|Immanuel Missionary Chapel|38.0490|-103.7234|||Rocky Ford|CO
 n358952127|Saint Peters Evangelical Lutheran Church|38.0550|-103.7236|lutheran||Rocky Ford|CO
 n7341835539|Cornerstone Country Church|38.0446|-103.7275|||Rocky Ford|CO
-n7532923123|Haswell United Methodist Church|38.4500|-103.1636|methodist|||CO
-w1228453477|First Baptist Church|38.0667|-103.2242|baptist|602 6th Street|Las Animas|CO|81054|||Su 10:30
-w1228453478|Las Animas Methodist Church|38.0667|-103.2237|methodist|546 6th Street|Las Animas|CO|81054|||Su 10:30
-w1396122914|First Presbyterian Church|38.0661|-103.2262|presbyterian||Las Animas|CO
-w256925060|East Holbrook Mennonite Church|38.1098|-103.4728|mennonite|32723 County Road 33|Otero County|CO||(719) 853-6377
-w682334242|Saint Mary Catholic Church|38.0652|-103.2223|catholic|650 Elm Avenue|Las Animas|CO|81054|(719) 456-1104
+n7532923123|Haswell United Methodist Church|38.4500|-103.1636|methodist|Main St||CO|81045|(719) 691-5455|https://www.mtnskyumc.org
+o102815641464397|First Church Of The Nazarene|38.0655|-103.2184|nazarene|654 Vigil Ave|Las Animas|CO|81054|(719) 456-0576|https://lasanimasfirst.churchfoyer.com
+o11205744128326|Olney Springs United Methodist Church|38.1679|-103.9468|methodist|210 N Lincoln Ave|Olney Springs|CO|81062|(719) 263-4914
+o116087235861535|Friends Church|38.0687|-103.2215|quaker|401 Carson Ave|Las Animas|CO|81054|(719) 456-2760
+o126786251838104|Ordway Assembly of God|38.2167|-103.7584|pentecostal|208 Colorado Ave|Ordway|CO|81063|(719) 267-5557|http://www.ag.org
+o138269199760310|River of Life Fellowship|38.2151|-103.7617||127 Arkansas Ave|Ordway|CO|81063|(719) 267-4837|http://www.riverlifefellowship.com
+o139286885755577|Faith Community Church|38.0126|-103.6271|nondenom|421 Powars Ave|Swink|CO|81077
+o139532517910328|Ordwayumc|38.2193|-103.7565||403 Main St|Ordway|CO|81063|(719) 267-4488|https://www.ordwayumc.org/
+o144598943975039|Cheraw Community Church|38.1060|-103.5108|nondenom|204 4th St|Cheraw|CO|81030|(719) 469-5588
+o168261901923500|First Christian Church|38.2192|-103.7592|disciples|401 Lincoln Ave|Ordway|CO|81063|(719) 267-3254|http://disciples.org/congregation/listing/first-christian-church-114/claim
+o169036739728579|Calvary Church Las Animas|38.0663|-103.2382||1625 W 6th St|Las Animas|CO|81054|(719) 285-9598|https://www.youtube.com/@CalvaryLasAnimasChurch
+o175587219522516|2 steps 4 Christ Ministry Manzanola Co.|38.1081|-103.8679||101 N Grand Ave|Manzanola|CO|81058
+o208752325979755|Seed & Supply Church|38.0641|-103.2305||746 Ash Ave|Las Animas|CO|81054|(719) 940-2389|http://www.thefeedstorechurch.com/
+o218216410845618|Valley Community Church|38.0301|-103.6611|nondenom|27435 County Rd 22.75|Rocky Ford|CO|81067|(719) 254-4055|https://youtube.com/@valleycommunitychurch4787
+o247481395577895|Freewill Church|38.0505|-103.7226||500 S 9th St|Rocky Ford|CO|81067
+o25121409054957|Sovereign Grace Bible Church|38.0446|-103.7274|nondenom|909 Washington Ave|Rocky Ford|CO|81067|(719) 394-3355|https://www.sovereigngracebiblechurch.org/
+o257230700427185|Community Baptist Church|38.1954|-103.8565|baptist|319 1st St|Crowley|CO|81033|(719) 267-3182|http://crowleychurch.com/
+o258554657489304|Las Animas Church of Christ|38.0705|-103.2177|churchofchrist|249 St Vrain Ave|Las Animas|CO|81054|(719) 406-6634
+o271138698676466|Cheraw Baptist Chapel SBC|38.1075|-103.5121|baptist|302 Grand Ave|Cheraw|CO|81030|(719) 853-6241
+o278920362598983|West Side Bible Church|38.0619|-103.7389|nondenom|18480 US Highway 50 W|Rocky Ford|CO|81067|(719) 254-7755|http://westsidebible.org/
+o33124416120655|Rocky Ford Church of the Nazarene|38.0465|-103.7192|nazarene|709 S 12th St|Rocky Ford|CO|81067|(719) 924-4005|http://www.facebook.com/RockyFordNazareneChurch
+o39264750525427|Karval Fellowship Church|38.7341|-103.5333|baptist|29083 County Rd S|Karval|CO|80823|(719) 892-0014|http://www.karval.com/
+o39862884692586|Central Bible Church|38.9689|-103.8680|nondenom||Matheson|CO|80830|(719) 541-2822|http://www.communitybible.com
+o69278578832606|Mennonite Church Rocky Ford|38.0439|-103.7022|mennonite|20480 County Road EE.25|Rocky Ford|CO|81067|(719) 254-3283
+o8917371822924|Family Worship Center|38.0491|-103.7201||504 S 10th St|Rocky Ford|CO|81067|(719) 469-4012
+w1228453477|First Baptist Church|38.0667|-103.2242|baptist|602 6th Street|Las Animas|CO|81054|(719) 456-0208|https://fbcla.life/|Su 10:30
+w1228453478|Las Animas Methodist Church|38.0667|-103.2237|methodist|546 6th Street|Las Animas|CO|81054|(719) 456-1131|http://www.umc.org|Su 10:30
+w1396122914|First Presbyterian Church|38.0661|-103.2262|presbyterian|6th St|Las Animas|CO|81054|(719) 456-0531|http://bit.ly/fpcla-giving
+w256925060|East Holbrook Mennonite Church|38.1098|-103.4728|mennonite|32723 County Road 33|Otero County|CO|81050|(719) 853-6377
+w682334242|Saint Mary Catholic Church|38.0652|-103.2223|catholic|650 Elm Avenue|Las Animas|CO|81054|(719) 456-1104|http://stmaryscatholicchurch.com
 w682335096|Saint Peter Catholic Church|38.0529|-103.7145|catholic|1209 East Swink Avenue|Rocky Ford|CO|81067|(719) 254-3565|http://www.arkvalleyparishes.org
 w684278260|Saint Peter Catholic Church|38.2259|-103.7563|catholic|905 Main Street|Ordway|CO|81063|(719) 267-3136

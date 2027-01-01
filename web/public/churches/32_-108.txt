@@ -1,46 +1,64 @@
-n14044390378|Holy Family Catholic Church|32.2625|-107.7594|catholic|615 South Copper Street|Deming|NM|88030
+n14044390378|Holy Family Catholic Church|32.2625|-107.7594|catholic|615 South Copper Street|Deming|NM|88030|(575) 546-9783|http://www.holyfamilychurchdeming.org
 n3315752283|First United Methodist Church|32.2582|-107.7665|methodist|1020 South Granite Street|Deming|NM|88030|(575) 546-2791|https://www.fumcdeming.org/
 n357572004|Church of God|32.8437|-107.3204|pentecostal||Hatch|NM
 n357575936|La Capilla de Don Silverio|32.6917|-107.2911|||Hatch|NM
 n357576169|Lewis Flats Church|32.2398|-107.5375|||Deming|NM
 n357579864|San Jose Church|32.6209|-107.8767||||NM
 n357579867|San Jose Church|32.8487|-107.3173|||Hatch|NM
-n357589546|Saint Augustine’s Anglican Church|32.2624|-107.7685|episcopal||Deming|NM|88031|(575) 546-6340|http://www.staugustineanglicandeming.org/
+n357589546|Saint Augustine’s Anglican Church|32.2624|-107.7685|episcopal|521 S 8th St|Deming|NM|88031|(575) 546-6340|http://www.staugustineanglicandeming.org/
 n357589575|Antioch Baptist Church|32.2728|-107.7655|baptist|513 West 1st Street|Deming|NM
 n357589802|Mimbres Valley Community Church|32.8560|-107.9798|nondenom||Bayard|NM
 n357589889|The Disciples of Jesus Christ Fellowship-Bible Training Center|32.2687|-107.7594|||Deming|NM|88030
 n357590117|Church of God of Prophecy;First United Mehtodist Church|32.2695|-107.7597|pentecostal||Deming|NM
-n357590207|Rio Mimbres Baptist Church|32.8561|-107.9797|baptist||Bayard|NM
+n357590207|Rio Mimbres Baptist Church|32.8561|-107.9797|baptist||Bayard|NM||(575) 536-9453
 n357590773|Arrey Community Church|32.8482|-107.3204|nondenom||Hatch|NM
 n357591000|Christ Light Community Church|32.2680|-107.7589|nondenom||Deming|NM
 n357591025|San Lorenzo Catholic Church|32.8562|-107.9798|catholic||Bayard|NM
 n357591047|Christ Episcopal Church|32.9197|-107.5667|episcopal|||NM
 n357608226|Deming Seventh-day Adventist Church|32.2403|-107.7521|adventist|45 Dona Ana Road Southwest|Deming|NM|88030|(575) 546-9302|https://deming22.adventistchurchconnect.org/
-n357608737|Salem Baptist Church|32.7076|-107.2131|baptist||Hatch|NM
+n357608737|Salem Baptist Church|32.7076|-107.2131|baptist||Hatch|NM||(575) 267-4237
 n357610712|The Baptist Tabernacle|32.2668|-107.7659|baptist||Deming|NM
 n357610735|First Methodist Episcopal Church|32.2661|-107.7606|methodist||Deming|NM
 n357611233|The Methodist Tabernacle|32.2654|-107.7606|methodist||Deming|NM
 n357614500|Union Community Church Historic Site|32.9195|-107.5677|nondenom|||NM
 n357614551|Saint Francis de Sales Church Historic Site|32.6567|-107.1358|||Hatch|NM
+o100226296534033|Mimbres United Methodist Church|32.8521|-107.9768|methodist|2622 NM Highway 35|Mimbres|NM|88049
+o114350450409534|New Life Apostolic Church|32.2640|-107.7472|pentecostal|606 S Grand Ave|Deming|NM|88030|(575) 544-5070|http://nlaconline.org
+o123084529709455|New Creation Ministries|32.8486|-107.3202||13710 NM-187|Arrey|NM|87930|(575) 650-7981
+o12369910653680|CitiLife Church|32.2463|-107.7445||1200 E Pear St|Deming|NM|88030|(575) 546-7479|http://citilifechurch.com
+o129368486854353|Windmill Cowboy Church|32.2162|-107.7201||3655 La Bonita Dr SE|Deming|NM|88030|(505) 691-7288
+o139828268498372|First Presbyterian Church|32.2673|-107.7625|presbyterian|120 S Zinc St|Deming|NM|88030|(575) 546-2357|https://demingfirstpres.org/
+o144611355211125|First Baptist Church|32.6689|-107.1535|baptist|421 N Franklin St|Hatch|NM|87937|(575) 267-4871|http://www.fbctyler.org
+o146480404019767|Deming Casa de Dios|32.2635|-107.7507||615 Ash St|Deming|NM|88030|(575) 694-1353|https://give.tithe.ly/|||es
+o158298452479908|Iglesia Adventista Del 7 Dia|32.2637|-107.7618|adventist|516 S Zinc St|Deming|NM|88030|(575) 544-3041|http://www.iglesiaadventistarp.org|||es
+o169122623317450|The Light of the World Church|32.2661|-107.7606||210 W Hemlock St|Deming|NM|88030|(575) 546-3550
+o208566900866436|Mt. Calvary Baptist Church|32.2965|-107.7264|baptist|2747 Hatch Hwy|Deming|NM|88030|(575) 545-5186|http://www.mtcalvarybcdeming.org/
+o212651107962661|San Lorenzo Catholic Church|32.8117|-107.9215|catholic|3 E S T|Hanover|NM|88041
+o220486501523419|Son-Shine Community Church|32.1576|-107.7504|nondenom|105 Manzanita Rd SE|Deming|NM|88030|(575) 936-5115|https://sonshinebc.churchtrac.com/
+o243401337310975|Victory Outreach Church Deming|32.2398|-107.7539||301 Dona Ana Rd SE|Deming|NM|88030|(575) 936-4065|https://www.chamberofcommerce.com/deming-nm/24525993-victory-outreach
+o254582654934120|House Of Prayer Community Church|32.2663|-107.7665|nondenom|718 1/2 W Spruce St|Deming|NM|88030|(575) 294-0957
+o264823716482143|First Church of the Nazarene|32.2398|-107.7550|nazarene|175 Dona Ana Rd SE|Deming|NM|88030|(575) 546-7334
+o54582368412122|Bethel Baptist Church|32.2607|-107.7689|baptist|700 S 8th St|Deming|NM|88030|(575) 546-3955|https://www.betheldeming.org/
+o56098191101769|Living Word Family Church|32.2684|-107.7588||104 S Gold Ave|Deming|NM|88030|(575) 544-3878|http://www.lwfcdeming.com/
 w1033106298|Holy Family Catholic Church Preschool & Day Care|32.2629|-107.7587|catholic|615 South Copper Street|Deming|NM|88030|(575) 546-9783
 w1033106816|Saint Ann Catholic Church|32.2659|-107.7534|catholic|400 South Ruby Street|Deming|NM|88030|(575) 546-3343|https://www.santaanademing.com/
 w1033108090|San Juan Mission|32.7613|-107.9055|catholic|2282 Hwy 61|San Juan|NM|88043|(575) 537-3691
 w1033580436|Our Lady of All Nations Mission|32.6711|-107.0687|catholic|1993 Rincon Road|Rincon|NM|87940|(575) 267-4983|https://www.hatchvalleycatholic.com/
-w1083919038|First Assembly of God Church|32.6652|-107.1528|pentecostal|124 Hall Street|Hatch|NM|87937
+w1083919038|First Assembly of God Church|32.6652|-107.1528|pentecostal|124 Hall Street|Hatch|NM|87937|(423) 339-8264
 w1084141709|La Iglesia De Dio|32.6654|-107.1502||340 Hall Street|Hatch|NM|87937|||||es
 w1084159691|Hatch First Church of God|32.6684|-107.1531|pentecostal|406 Franklin Street|Hatch|NM|87937
 w1084965938|Adams Street church of Christ|32.6681|-107.1577|churchofchrist|307 Adams Street|Hatch|NM|87937
 w1411684583|Calvary Chapel Deming|32.2625|-107.7728|nondenom|520 South 11th Street|Deming|NM|88030|(575) 546-0859|https://www.calvarychapeldeming.com/
-w1411684584|9th Street Church of Christ|32.2630|-107.7703|churchofchrist|500 South 9th Street|Deming|NM|88030
-w1411684585|United Pentecostal Church;First Baptist Church|32.2611|-107.7726|pentecostal|1200 West Ash Street|Deming|NM|88030
-w1411684587|Saint Luke's Episcopal Church|32.2673|-107.7633|episcopal|417 West Spruce Street|Deming|NM|88030||http://www.saintlukesdeming.org/
+w1411684584|9th Street Church of Christ|32.2630|-107.7703|churchofchrist|500 South 9th Street|Deming|NM|88030|(575) 546-2175
+w1411684585|United Pentecostal Church;First Baptist Church|32.2611|-107.7726|pentecostal|1200 West Ash Street|Deming|NM|88030|(575) 544-0654
+w1411684587|Saint Luke's Episcopal Church|32.2673|-107.7633|episcopal|417 West Spruce Street|Deming|NM|88030|(575) 546-8088|http://www.saintlukesdeming.org/
 w1411684617|Redeemer Lutheran Church|32.2539|-107.7643|lutheran|600 West Florida Street|Deming|NM|88030
-w1411696438|Deming First Assembly of God|32.2632|-107.7576|pentecostal|601 South Gold Avenue|Deming|NM|88030
+w1411696438|Deming First Assembly of God|32.2632|-107.7576|pentecostal|601 South Gold Avenue|Deming|NM|88030|(575) 546-9441|http://d1.church/
 w245732686|The Potter's House Christian Center|32.2685|-107.7531|||Deming|NM
-w245733619|First Christian Church|32.2657|-107.7593|disciples||Deming|NM
+w245733619|First Christian Church|32.2657|-107.7593|disciples|119 W Maple St|Deming|NM|88030|(575) 546-3377|http://fcc-online.org
 w319913529|Pentecostal Holiness Church|32.7585|-107.2646|pentecostal||Hatch|NM
 w320620952|San Isidro Catholic Church|32.7669|-107.2819|catholic|2003 Loma Parda Road|Garfield|NM|87936|(575) 267-5111
 w323566797|Arrey Community Church|32.8129|-107.3122|nondenom||Hatch|NM
 w503869217|Our Lord of Mercy Catholic Church|32.6663|-107.1599|catholic|117 Hartman Street|Hatch|NM|87937|(575) 267-4983|https://www.hatchvalleycatholic.com/
-w571481183|The Baptist Tabernacle|32.2681|-107.7606|baptist||Deming|NM
-w661089704|Caballo Community Church|32.9731|-107.3102|nondenom||Truth or Consequences|NM
+w571481183|The Baptist Tabernacle|32.2681|-107.7606|baptist|206 W Pine St|Deming|NM|88030|(575) 546-6509|http://www.fbcdeming.com/
+w661089704|Caballo Community Church|32.9731|-107.3102|nondenom|14664 NM-187|Truth or Consequences|NM|87931|(575) 267-4838|http://caballochurch.com/

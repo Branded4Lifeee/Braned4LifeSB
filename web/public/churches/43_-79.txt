@@ -1,71 +1,268 @@
-n2273297558|Trinity Lutheran Church|43.0065|-78.6978|lutheran||Harris Hill|NY
+n2273297558|Trinity Lutheran Church|43.0065|-78.6978|lutheran|8760 Transit Rd|Harris Hill|NY|14051|(716) 688-9245|http://trinityontransit.org/
 n357544239|Advent Church|43.3148|-78.7164|||Olcott|NY
 n357549434|Block Church|43.1114|-78.5684|||Rapids|NY
-n357552007|Calvary Church|43.1542|-78.6811|||South Lockport|NY
+n357552007|Calvary Church|43.1542|-78.6811|baptist|405 Lincoln Ave|South Lockport|NY|14094|(716) 434-2251|http://cbclockport.org/
 n357553391|Chapel of the Good Shepherd|43.2067|-78.6498|||Lockport|NY
-n357554008|Clarence Center Church|43.0098|-78.5581|||Clarence|NY
-n357554975|Concordia Church|43.2631|-78.7586|||Newfane|NY
+n357554008|Clarence Center Church|43.0098|-78.5581|mennonite|11500 Clarence Center Rd|Clarence|NY|14001|(716) 542-9927|http://www.ccamchurch.org/
+n357554975|Concordia Church|43.2631|-78.7586|lutheran|3121 Beebe Rd|Newfane|NY|14108|(716) 751-0310|https://www.lcms.org/
 n357557736|East Wilson Church|43.2417|-78.7823|||Lockport|NY
 n357559544|Filmore Chapel|43.2817|-78.9100|||Ransomville|NY
 n357563721|Hartland Church|43.2451|-78.5209|||Hartland|NY
 n357565432|Hope Church|43.1101|-78.9870|||Niagara Falls|NY
-n357566378|Island Church|43.0506|-78.9598|||Grand Island|NY
-n357572469|Mount Oliver Church|43.1823|-78.6528|||Lockport|NY
+n357566378|Island Church|43.0506|-78.9598|presbyterian|1822 Huth Rd|Grand Island|NY|14072|(716) 773-4849|https://www.pbywny.org/churches/island-united-presbyterian-church
+n357572469|Mount Oliver Church|43.1823|-78.6528|lutheran|6965 Chestnut Ridge Rd|Lockport|NY|14094|(716) 434-8500|http://www.mtolivelockport.org/
 n357575468|Orangeport Church|43.2064|-78.5956|||Gasport|NY
 n357581412|Quaker Road Church|43.2712|-78.5492|quaker||Hartland|NY
 n357582105|Ridge Road Church|43.2464|-78.6481|||Hartland|NY
-n357583656|Saint Andrews Church|43.3092|-78.7164|||Newfane|NY
-n357583858|Saint Augustines Church|43.0878|-78.6381|||Rapids|NY
+n357583656|Saint Andrews Church|43.3092|-78.7164|episcopal|2239 W Creek Rd|Newfane|NY|14028|(716) 778-7633|http://www.standrewsburt.com/
+n357583858|Saint Augustines Church|43.0878|-78.6381||8700 Goodrich Rd|Rapids|NY|14032|(716) 741-2258
 n357585134|Saint Johns Church|43.3073|-78.6809|||Newfane|NY
 n357585694|Saint Leos Church|43.1095|-78.9878|||Niagara Falls|NY
 n357586578|Saint Michaels Church|43.1128|-78.5172|||Rapids|NY
-n357586987|Saint Pauls Church|43.0589|-78.6378|||Rapids|NY
-n357586994|Saint Pauls Church|43.1226|-78.8323|||North Tonawanda|NY
+n357586987|Saint Pauls Church|43.0589|-78.6378|lutheran|7720 Goodrich Rd|Rapids|NY|14032|(716) 741-2500|https://ClarenceLutheranChurch.com/
+n357586994|Saint Pauls Church|43.1226|-78.8323|ucc|3921 Mapleton Rd|North Tonawanda|NY|14120|(716) 731-4756|http://church-of-christ.org
 n357587105|Saint Peters Church|43.2137|-78.8506|||Ransomville|NY
-n357587442|Saint Stephens Church|43.0831|-78.6759|||Rapids|NY
+n357587442|Saint Stephens Church|43.0831|-78.6759||8520 Tonawanda Creek Rd|Rapids|NY|14051|(716) 741-3481|http://www.ucc.org
 n357587570|Saint Timothys Church|43.0084|-78.9450|||Grand Island|NY
 n357593316|Transit Church|43.2751|-78.1150|||Albion|NY
 n357593407|Trinity Church|43.0134|-78.6975|||Harris Hill|NY
-n357593413|Trinity Church|43.1142|-78.5172|||Rapids|NY
-n357623791|Saint Andrews Church|43.1662|-78.8676|lutheran||Sanborn|NY||||Su 09:00
-n357629596|Saint Peters Church|43.1247|-78.9306|||Sanborn|NY
-n357632078|First Baptist Church|43.2447|-78.1949|baptist||Albion|NY
+n357593413|Trinity Church|43.1142|-78.5172|lutheran|6369 Wolcottsville Rd|Rapids|NY|14001|(585) 542-4444
+n357623791|Saint Andrews Church|43.1662|-78.8676|lutheran|3229 Upper Mountain Rd|Sanborn|NY|14132|(716) 731-5863|http://standrewsofsmithtown.org|Su 09:00
+n357629596|Saint Peters Church|43.1247|-78.9306|lutheran|6167 Walmore Rd|Sanborn|NY|14132|(716) 731-4433|http://www.stpetersanborn.com/
+n357632078|First Baptist Church|43.2447|-78.1949|baptist|30 W Park St|Albion|NY|14411|(585) 589-4556
 n357632136|Saint Mary's Polish Roman Catholic Church|43.2497|-78.1783|catholic||Albion|NY
-n357641934|Holy Cross Church|43.2046|-78.4745|||Middleport|NY
-n357641940|First Presbyterian Church|43.2198|-78.3872|presbyterian||Medina|NY
-n357641943|Saint John's Episcopal Church|43.2203|-78.3847|episcopal||Medina|NY
+n357641934|Holy Cross Church|43.2046|-78.4745|lutheran|133 Telegraph Rd|Middleport|NY|14105|(716) 735-7209|https://www.lcms.org/
+n357641940|First Presbyterian Church|43.2198|-78.3872|presbyterian|522 Main St|Medina|NY|14103|(585) 798-1264|http://firstpresbyterianmedina.org/
+n357641943|Saint John's Episcopal Church|43.2203|-78.3847|episcopal|200 E Center St|Medina|NY|14103|(585) 798-3219|https://stjohnsmedina.org/
 n357641953|First Methodist Church|43.2206|-78.3903|methodist||Medina|NY
-n357641959|Sacred Heart Roman Catholic Church|43.2239|-78.3956|catholic||Medina|NY
-n357641969|Trinity Evangelical Lutheran Church|43.2111|-78.3892|lutheran||Medina|NY
-n357641973|Saint Peter's Evangelical Lutheran Church|43.2078|-78.3889|lutheran||Medina|NY
+n357641959|Sacred Heart Roman Catholic Church|43.2239|-78.3956|catholic|208 Ann St|Medina|NY|14103|(585) 798-0356|http://sacredheartpinehurst.org/
+n357641969|Trinity Evangelical Lutheran Church|43.2111|-78.3892|lutheran|1212 West Ave|Medina|NY|14103|(585) 798-0525|http://trinitylutheranchurch.com
+n357641973|Saint Peter's Evangelical Lutheran Church|43.2078|-78.3889|lutheran|1355 West Ave|Medina|NY|14103|(585) 798-0953|http://www.orleanshfh.org
 n357642220|Saint Paul's Lutheran Church|43.0014|-78.1861|lutheran||Batavia|NY
-n357642222|Grace Baptist Church|43.0090|-78.1698|baptist|238 Vine Street|Batavia|NY|14020
-n357642251|Seventh Day Adventist Church|43.0061|-78.1928|adventist||Batavia|NY
+n357642222|Grace Baptist Church|43.0090|-78.1698|baptist|238 Vine Street|Batavia|NY|14020|(585) 343-0729|https://gracebatavia.churchcenter.com/registrations/events
+n357642251|Seventh Day Adventist Church|43.0061|-78.1928|adventist|101 Richmond Ave|Batavia|NY|14020|(585) 563-5331|https://bataviaadventistchurch.org/
 n357642421|Saint Josephs Roman Catholic Church|43.3183|-78.3867|catholic||Lyndonville|NY
-n357642424|Lyndonville United Methodist Church|43.3242|-78.3881|methodist||Lyndonville|NY
-n357642427|Lyndonville Presbyterian Church|43.3244|-78.3892|presbyterian||Lyndonville|NY
-n357648874|Saint Paul's Evangelical Lutheran Church|43.3083|-78.8286|lutheran||Wilson|NY
-n357648876|Our Lady of the Rosary Roman Catholic Church|43.3083|-78.8264|catholic||Wilson|NY
-n357648884|Saint John's Episcopal Church|43.3046|-78.8263|episcopal||Wilson|NY
-n357648887|First Baptist Church of Wilson|43.3100|-78.8275|baptist||Wilson|NY
-n357648890|Exley United Methodist Church|43.3086|-78.8256|methodist||Wilson|NY
+n357642424|Lyndonville United Methodist Church|43.3242|-78.3881|methodist|102 N Main St|Lyndonville|NY|14098|(585) 765-9313|http://www.yateslibrary.org/
+n357642427|Lyndonville Presbyterian Church|43.3244|-78.3892|presbyterian|107 N Main St|Lyndonville|NY|14098|(585) 765-2838|https://lyndonvillepresbyterian.org/
+n357648874|Saint Paul's Evangelical Lutheran Church|43.3083|-78.8286|lutheran|220 Young St|Wilson|NY|14172|(716) 751-9300|http://stpaulswilsonny.com/
+n357648876|Our Lady of the Rosary Roman Catholic Church|43.3083|-78.8264|catholic|345 Lake St|Wilson|NY|14172|(716) 751-6229
+n357648884|Saint John's Episcopal Church|43.3046|-78.8263|episcopal|431 Lake St|Wilson|NY|14172|(716) 751-6109|http://www.stjohnswilson.org/
+n357648887|First Baptist Church of Wilson|43.3100|-78.8275|baptist|265 Pettit St|Wilson|NY|14172|(716) 791-7576|http://wilsonfbc.com/
+n357648890|Exley United Methodist Church|43.3086|-78.8256|methodist|338 Lake St|Wilson|NY|14172|(716) 751-6057|https://exleychurch.org/
 n357649394|First Presbyterian Church|43.0683|-78.2733|presbyterian||Oakfield|NY
 n357649402|Saint Michael's Episcopal Church|43.0650|-78.2692|episcopal||Oakfield|NY
 n357649406|Oakfield United Methodist Church|43.0656|-78.2706|methodist||Oakfield|NY
 n357652959|First Presbyterian Church of Byron|43.0801|-78.0662|presbyterian|6293 West Main St.|Byron|NY|14422|||Su 09:45-10:45
-n357652998|Mogadore Chapel|43.0230|-78.3360|reformed||East Pembroke|NY|||http://www.MogadoreChapel.org|Su 10:30-12:30,15:00-17:00
-n357653001|Morganville United Church|43.0036|-78.0761|||Stafford|NY
-n357653073|Yates Baptist Church|43.3375|-78.3875|baptist||Lyndonville|NY
-n357653100|Gaines Congregational Church|43.2857|-78.2141|ucc||Gaines|NY
-n357653269|Elba United Methodist Church|43.0806|-78.1850|methodist||Elba|NY
-n4663982094|Akron Free Methodist Church|43.0162|-78.4770|methodist|Scotland Road|Akron|NY|14001
+n357652998|Mogadore Chapel|43.0230|-78.3360|reformed|8063 N Pembroke Rd|East Pembroke|NY|14020|(585) 815-0750|http://www.MogadoreChapel.org|Su 10:30-12:30,15:00-17:00
+n357653001|Morganville United Church|43.0036|-78.0761|ucc|8466 Morganville Rd|Stafford|NY|14143|(585) 813-7416
+n357653073|Yates Baptist Church|43.3375|-78.3875|baptist|11365 E Yates Center Rd|Lyndonville|NY|14098|(585) 765-2136|http://www.yatesbaptistchurch.org/
+n357653100|Gaines Congregational Church|43.2857|-78.2141|ucc|14023 Ridge Rd W|Gaines|NY|14411|(585) 451-3796|http://gainescongregationalchurch.com/
+n357653269|Elba United Methodist Church|43.0806|-78.1850|methodist|8 Chapel St|Elba|NY|14058|(585) 757-9313
+n4663982094|Akron Free Methodist Church|43.0162|-78.4770|methodist|Scotland Road|Akron|NY|14001|(716) 542-2644|http://www.akronfree.org
 n5242962455|Grace Baptist Church|43.2193|-78.3887|baptist||Medina|NY
 n5282667031|New Life in Christ Ministry|43.0176|-78.9600|||Grand Island|NY
 n5689498974|Calvary Tabernacle Church|43.2217|-78.3939|||Medina|NY
-n7161405543|Christ Community Church|43.1673|-78.6912|nondenom|140 Genesee Street|Lockport|NY|14094
-w1083675433|First United Methodist Church|43.0237|-78.8761|methodist|65 Main Street|North Tonawanda|NY|14120
-w1217693166|Trinity United Methodist Church of Grand Island|43.0198|-78.9699|methodist|2100 Whitehaven Road|Grand Island|NY|14072
-w122046946|St Jude the Apostle|43.0591|-78.8396|catholic|800 Niagara Falls Boulevard|North Tonawanda|NY|14120||http://stjudetheapostleparish.org/
+n7161405543|Christ Community Church|43.1673|-78.6912|nondenom|140 Genesee Street|Lockport|NY|14094|(716) 434-1783|http://christcommunitylockport.org/
+o100757571980478|Glad Tiding Baptist Church|43.2156|-78.3959|baptist|404 W Oak Orchard St|Medina|NY|14103|(585) 798-1590|http://www.villagemedina.org
+o101892513252225|Sunset Memorial Tabernacle|43.3676|-78.5576||8687 Lakeview Dr|Somerset|NY|14012
+o102507418591512|Greater Niagara Fls Chr Of God|43.1204|-78.9218|pentecostal|2334 Lockport Rd|Sanborn|NY|14132|(716) 731-4090|http://www.gnfcog.com
+o103427404242949|Gaines Carlton Community Church|43.2887|-78.1781|nondenom|14585 Ridge Rd|Albion|NY|14411|(585) 589-5778|http://www.abc-usa.org/
+o103644734347673|West Somerset Baptist Church|43.3269|-78.6053|baptist|1876 Hosmer Rd|Appleton|NY|14008|(716) 795-9929|http://www.westsomersetbaptist.org/
+o104404371123937|Grace Episcopal Church, Lockport NY|43.1675|-78.6932|episcopal|100 Genesee St|Lockport|NY|14094|(716) 433-2878|http://www.gracechurchlockport.com/
+o10461506929271|The Bridge Assembly of God|43.0971|-78.9506|pentecostal|9750 Niagara Falls Blvd|Niagara Falls|NY|14304|(716) 297-7794|http://thebridgeagNF.org/
+o105289705188168|Calvary Bible Church|43.0069|-78.8737|nondenom|445 Delaware St|Tonawanda|NY|14150|(716) 692-6450|http://www.cbcbuffalo.org
+o105382330996990|First Bible Baptist Church|43.1535|-78.6699|baptist|949 Lincoln Ave|Lockport|NY|14094|(716) 433-1611|http://firstbiblebaptist1611.com
+o109653058746629|Indian Falls Methodist Church|43.0300|-78.3972|methodist|7908 Alleghany Rd|Corfu|NY|14036|(585) 762-9105|http://www.indianfallsgmc.com/
+o109695977084305|Full Armor Of God Church|43.2155|-78.5993|||Hartland|NY
+o109963664449606|Blessed Hope Baptist Church|43.0334|-78.2484|baptist|3515 Galloway Rd|Batavia|NY|14020|(585) 344-1898|http://www.calvarybaptist.org/
+o110306421774727|Community Fellowship Church|43.2454|-78.5207||3144 Johnson Creek Rd|Hartland|NY|14105|(716) 735-3560
+o113450743974120|The Lord's House Church Inc.|43.3172|-78.2515||2038 Main St|Waterport|NY|14571|(585) 313-7778
+o11516524067045|Lockport Life Church|43.1578|-78.6799||200 Beattie Ave|Lockport|NY|14094|(716) 433-2900|http://LOCKPORTLIFE.ORG/
+o116329869252714|Rapids Bible Church|43.0953|-78.6368|nondenom|7209 Rapids Rd|Lockport|NY|14094||https://www.rapidsbiblechurch.com
+o116751988802614|Family of God Christian Center|43.2101|-78.4769||56 Main St|Middleport|NY|14105|(585) 455-5144
+o117420861398939|University Baptist Church|43.0246|-78.7629|baptist|790 Dodge Rd|Amherst|NY|14068|(716) 688-4090|http://www.universitybaptistchurchamherst.com
+o118418356904939|St Charles Borromeo Church|43.3377|-78.7158|catholic|5972 Main|Newfane|NY|14126|(716) 778-5780|http://stbrendanonthelake.org
+o118427273921238|Shalom Baptist Church|43.0528|-78.8858|baptist|64 E Felton St|North Tonawanda|NY|14120|(716) 694-5680|http://Shalombaptistchurchnt.com/
+o119128625502531|Oakfield Community Bible Church|43.0686|-78.2732|nondenom|80 N Main St|Oakfield|NY|14125|(585) 948-9568
+o120243956988654|Colonial Village Presbyterian|43.1320|-78.9652|presbyterian|4813 Kline Rd|Niagara Falls|NY|14304|(716) 297-1259
+o121577229825756|Millville Methodist Church|43.2081|-78.3239|methodist|12373 Maple Ridge Rd|Medina|NY|14103|(585) 798-1290|http://millvillemethodistchurch.org/
+o123603456422831|Bethel Baptist Church|43.0505|-78.0050|baptist|7484 W Bergen Rd|Bergen|NY|14416|(585) 494-1231|http://bethelbaptistbergen.org/
+o124552282872954|The River at Orleans County New York Church|43.2408|-78.3108||3622 Main St|Knowlesville|NY|14479|(585) 318-4046|https://www.riverchurchny.com/
+o124728704619547|Amherst Baptist Church|43.0131|-78.8182|baptist|100 Willow Ridge Dr|Amherst|NY|14228|(716) 691-9456|http://www.amherstbaptist.com/
+o125291801226601|Faith Bible Baptist Church of Medina|43.2656|-78.3936|baptist|3064 N Gravel Rd|Ridgeway|NY|14103|(410) 814-9708|https://fbbcmedinany.wixsite.com/church
+o125560510769191|God's Voice Ministries|43.1631|-78.6914||and 469 E State Street|Lockport|NY|14094|(716) 239-0996|http://www.godsvoiceministries.com/
+o125788653892948|Grace and Truth Church|43.0302|-78.7881||271 Bucyrus Dr|Amherst|NY|14228|(716) 691-3125|https://www.GraceAndTruthChurch.org/
+o129363848052964|Our Savior Lutheran Church|43.1104|-78.9867|lutheran|2759 Military Rd|Niagara Falls|NY|14304|(716) 297-3880|http://www.lutheransonline.com/olutheran
+o131204988182614|Family Worship Center|43.0874|-78.7274||5721 Tonawanda Creek Rd|Pendleton|NY|14094|(716) 438-8961
+o132025037766406|Trinity Lutheran Church|43.1670|-78.6953|lutheran|67 Saxton St|Lockport|NY|14094|(716) 434-3106|http://www.tlclockport.org/
+o134348532073539|Tuscarora Indian Mission|43.1686|-78.9456||4901-5173 Walmore Rd|Sanborn|NY|14132|(716) 940-3906
+o135975623309443|Bethesda Full Gospel Tabernacle|43.0191|-78.8752|pentecostal|6 Delaware St|Tonawanda|NY|14150|(716) 693-6990|http://www.bethesdafullgospel.org/
+o136007230511051|The Fair Havens Church|43.0691|-78.8868||7337 Ward Rd|North Tonawanda|NY|14120|(716) 693-9204|http://TheFairHavensChurch.org/
+o136589815964459|Payne Avenue Christian Church|43.0603|-78.8873||1459 Payne Ave|North Tonawanda|NY|14120|(716) 260-1217|http://www.payneavenue.org
+o13753664137488|St Paul's United Church of Christ|43.0702|-78.7712|ucc|7416 Campbell Blvd|Pendleton|NY|14120|(716) 692-1478|http://www.ucc.org
+o138441827160995|Friendship Baptist Church|43.1636|-78.7277|baptist|5652 Old Saunders Settlement Rd|Lockport|NY|14094|(716) 434-4954
+o139564099613614|New Apostolic Church|43.0943|-78.9529|pentecostal|9510 Marine Memorial Dr|Niagara Falls|NY|14304||http://www.nac-usa.org/
+o140271609672791|Nash Church|43.0491|-78.8658||958 Nash Rd|North Tonawanda|NY|14120|(716) 542-2644|https://nash.church/
+o143700868837146|St John's Lutheran Church|43.3465|-78.4627|lutheran|10213 Roosevelt Hwy|Lyndonville|NY|14098|(716) 799-5548
+o144074185789833|Iglesia De Jesucristo Monte Moriah|43.1726|-78.6996||211 Caledonia St|Lockport|NY|14094|(716) 201-1167|http://quinarie.com/Iglesia_Monte_Moriah|||es
+o146320536153678|Calvary Tabernacle Assembly|43.2066|-78.4100|pentecostal|11031 Maple Ridge Rd|Medina|NY|14103|(585) 798-3738|https://www.thevinewny.com/
+o150615411501880|UB Newman|43.0129|-78.7919|catholic|495 Skinnersville Rd|Amherst|NY|14228|(716) 636-7495
+o151604003718830|iHope Community Church|43.0305|-78.8681|nondenom|316 Thompson St|North Tonawanda|NY|14120|(716) 803-5433|http://ihopechurch.com/
+o15233431776306|First United Methodist Church|43.0757|-78.9698|methodist|8210 Buffalo Ave|Niagara Falls|NY|14304|(716) 283-3370|http://niagarafirst.church/
+o153845948545099|Ransomville United Methodist Church Parsonage|43.2298|-78.9091|methodist|3785 Ransomville Rd|Ransomville|NY|14131|(716) 791-4940
+o154110981098079|County Line Country Church|43.3467|-78.4664|methodist|1299 County Line Rd|Lyndonville|NY|14098|(585) 765-2956|http://umc.org
+o15592513393561|Light of Victory Church|43.2496|-78.1777||47 Brown St|Albion|NY|14411|(585) 283-4199|https://thecitychurch.com/
+o16172715385865|Ransomville Free Methodist Church|43.2237|-78.9117|methodist|3924 Ransomville Rd|Ransomville|NY|14131|(716) 791-3855|http://www.rfmconnect.net/
+o161882104598499|Living Water Community Church|43.2898|-78.7108|nondenom|2569 Main St|Newfane|NY|14108|(716) 778-5904
+o162706306573826|Newfane United Methodist Church|43.2840|-78.7088|methodist|2699 Main St|Newfane|NY|14108|(716) 778-7011|http://www.newfanemethodist.org/
+o163372255518687|One Church NY|43.0162|-78.4771||6 Scotland Rd|Akron|NY|14001|(716) 542-2644|https://onechurchny.com/visit/akron/
+o16693357352711|Raymond Community Church|43.1075|-78.6676|nondenom|6597 Rapids Rd|Lockport|NY|14094|(716) 434-3175|http://www.raymondcommunitychurch.org/
+o167288462939577|Friendship Bible Baptist Church|43.2243|-78.0246|baptist|19 Frisbee Ter|Holley|NY|14470|(585) 638-2025
+o16960482872902|Catholic Mens Fellowship|43.0001|-78.8618|catholic|39 Ohara Rd|Tonawanda|NY|14150|(716) 695-2600|http://www.cmfofwny.org/
+o174972013744772|Fig Tree Fellowship|43.1699|-78.6930||21 Main St Ste G-4|Lockport|NY|14094|(716) 804-1326|http://figtreefellowship.org/
+o175228175393920|Baptist Church of Ransomvil|43.2254|-78.9133|baptist|2470 Parker Rd|Ransomville|NY|14131|(716) 791-4258|http://www.ransomvillebaptistchurch.org
+o175996316644986|Fellowship Baptist Church|43.0584|-78.5575|baptist|11501 Rapids Rd|Newstead|NY|14001|(716) 507-6458|http://fellowshipbaptistsb.org
+o177326331622841|St. Mark's Episcopal Church|43.0254|-78.8677|episcopal|61 Payne Ave|North Tonawanda|NY|14120|(716) 692-3735|http://www.stmarksnt.net
+o177350430425605|Grove United Methodist Church|43.2217|-78.4135|methodist|11004 W Center Street Ext|Medina|NY|14103|(585) 798-2142|http://www.medinaunitedmethodist.org
+o179561829964981|East Shelby Community Bible Church|43.1567|-78.3256|nondenom|5278 E Shelby Rd|Shelby|NY|14103||http://www.eastshelbychurch.com
+o17994014717665|First Baptist Church|43.2845|-78.7080|baptist|6047 East Ave|Newfane|NY|14108|(716) 778-9216|https://firstnewfane.com/Contact-Us
+o181027350795452|St. Francis of Assisi Chapel|43.0188|-78.8812||71 Adam St|Tonawanda|NY|14150|(716) 693-6247
+o181073417152124|New Hope Presbyterian Church|43.0358|-78.6056|presbyterian|6969 Strickler Rd|Clarence|NY|14032|(716) 741-6107|http://www.nhope.org/
+o181127918351210|Holy Family Parish|43.1614|-78.9228||5180 Chew Rd|Lewiston|NY|14132|(716) 523-9114
+o181581915233124|In His Presence Church|43.0814|-78.9581||704 91st St|Niagara Falls|NY|14304|(716) 553-3794
+o182485551100789|Victory Full Gospel Church|43.0241|-78.4573|pentecostal|280 Akron Rd|Akron|NY|14001|(585) 542-6033|http://victorychurchag.org
+o183561613456553|St Martin-in-the-Fields Episcopal Church|43.0322|-78.9656|episcopal|2587 Baseline Rd|Grand Island|NY|14072|(716) 773-3335|https://onrealm.org/StMartinintheFi32698/-/form/give/now
+o183994230376414|Eagle Harbor United Methodist Church|43.2520|-78.2550|methodist|13407 Eagle Harbor-Knowlesville Rd|Gaines|NY|14411|(585) 589-5480|http://www.umc.org/
+o185295530486408|Calvary Baptist Church|43.0289|-78.5097|baptist|12752 Lewis Rd|Akron|NY|14001|(716) 542-6113|http://www.cbcakron.com/
+o185462771142745|Clinton St United Methodist Church|43.1798|-78.6841|methodist|50 N Adam St|Lockport|NY|14094|(716) 433-6227|http://www.umc.org
+o188178711591153|Church on the Rock|43.0855|-78.8952||2790 Church Rd|Wheatfield|NY|14120
+o190691158722768|Bethel Baptist Church|43.0237|-78.7559|baptist|995 Dodge Rd|Getzville|NY|14068|(716) 688-8668|http://www.bethelbaptistsouthgate.com
+o191502152589240|Latter Rain Cathedral At|43.1683|-78.7068||9 Bristol Ave|Lockport|NY|14094|(716) 433-5152
+o192109283937353|First Presbyterian Church|43.0829|-78.1863|presbyterian|23 N Main St #25|Elba|NY|14058|(585) 757-2728
+o195048806934156|Immanuel Lutheran Church|43.0146|-78.8746|lutheran|107 Scott St|Tonawanda|NY|14150|(716) 692-6200|http://www.ilctny.org/
+o195123314314130|Refuge Temple of Lockport|43.1691|-78.6938||15 Cottage St|Lockport|NY|14094|(716) 438-2108
+o196390287627477|Cornerstone Church|43.0261|-78.1568||8020 Bank Street Rd|Batavia|NY|14020|(585) 343-8020|https://www.cornerstonebatavia.org/give
+o196723058107005|Pendleton Center United Methodist Church|43.0932|-78.7728|methodist|6864 Campbell Blvd|North Tonawanda|NY|14120|(716) 625-8306|https://pcumc.org/
+o196958812993704|Church of Immaculate Mary|43.2205|-78.3876|catholic|108 W Center St|Medina|NY|14103
+o197736899179776|Olcott Bible Church|43.3343|-78.7298|nondenom|5601 W Lake Rd|Olcott|NY|14126|(716) 778-8217|http://www.olcottbible.org/
+o198323728928746|New Life Alliance Church|43.2103|-78.4297||4140 Shelby Basin Rd|Medina|NY|14103|(585) 798-1073|http://cmalliance.org
+o199465680915178|Barre Center Presbyterian Church|43.1853|-78.1945|presbyterian|4698 Oak Orchard Rd|Albion|NY|14411|(585) 589-9639|http://www.barrecenterpresbyterian.org/
+o200576863241510|St Paul Lutheran Church|43.0387|-78.6394|lutheran|7720 Goodrich Rd|Clarence|NY|14032|(716) 741-2500
+o201355099975271|Emmanuel Baptist Church|43.0142|-78.1916|baptist|190 Oak St|Batavia|NY|14020|(585) 343-4905|https://www.ebcbatavia.com/
+o202861814366988|Creekside Assembly of God|43.0678|-78.7528|pentecostal|2625 Tonawanda Creek Rd|Amherst|NY|14228|(716) 689-9944|https://creeksideassembly.wixsite.com/caog
+o203865806072901|Royalton Bible Church|43.1343|-78.5693|nondenom|8457 Bunker Hill Rd|Gasport|NY|14067|(716) 433-8030
+o206171958313683|Vanguard Church|43.0341|-78.8708||375 Payne Ave|North Tonawanda|NY|14120|(716) 694-7816|http://www.vanguard.church/
+o207533202638255|New Covenant Chapel|43.0894|-78.1836||6690 Oak Orchard Rd|Elba|NY|14058|(585) 757-6651
+o207674615099450|Our Lady of Fatima Church|43.0731|-78.1883|catholic|65 S Main St|Elba|NY|14058|(585) 757-6891
+o209252569054339|Faith Lutheran Church|43.2797|-78.6976|lutheran|2730 Transit Rd|Newfane|NY|14108|(716) 778-7981|https://www.faithlutherancr.org
+o212087744697528|Hartland Bible Church|43.1962|-78.5823|nondenom|8110 West Ave|Gasport|NY|14067|(716) 772-6115|https://www.hartlandbible.org/
+o212747225253702|Lockport Alliance Church|43.1630|-78.6656||555 Davison Rd|Lockport|NY|14094|(716) 433-3571|http://lockportalliance.org/
+o21506854157984|St Paul's Episcopal Church|43.2233|-78.0269|episcopal|2 Jackson St|Holley|NY|14470|(585) 638-5142|http://episcopalchurch.org
+o215852680633139|Amherst Church of Christ|43.0757|-78.6960|churchofchrist|8285 Transit Rd|East Amherst|NY|14051|(716) 688-2412|http://amherstchurchofchrist.org/
+o217194762964497|Church of the Apostles|43.0491|-78.8826||75 17th Ave|North Tonawanda|NY|14120|(716) 207-3679|http://www.churchoftheapostleslutheran.com/
+o218500372409383|Colonial Heights Free Methodist Church|43.1358|-78.9846|methodist|1310 Saunders Settlement Rd|Niagara Falls|NY|14305|(716) 297-5320|http://www.colonialheightsfmc.org/
+o219030958326293|theWELL|43.0238|-78.7556||995 Dodge Rd|Getzville|NY|14068|(716) 404-9355|https://linktr.ee/theWELLbuffalo
+o219064792147163|Niagara Presbyterian Church|43.1208|-78.9982|presbyterian|3712 Military Rd|Niagara Falls|NY|14305|(716) 297-3585|http://niagarapres.com/
+o220708467268566|North Presbyterian Church|43.0283|-78.8691|presbyterian|168 Payne Ave|North Tonawanda|NY|14120|(716) 693-7030|https://www.ntnorthchurch.org/
+o221444347519213|First Baptist Church|43.0783|-78.1875|baptist|32 S Main St|Elba|NY|14058|(585) 757-2722|http://www.firstb.org
+o224254695532321|Grace Lutheran Church|43.0822|-78.9614|lutheran|736 Cayuga Dr|Niagara Falls|NY|14304|(716) 283-1843|http://www.gracenf.org/
+o225576752582005|St. Peter Lutheran Church|43.2128|-78.8503|lutheran|4169 Church Rd|Lockport|NY|14094|(716) 433-9013|http://www.stpeternorthridge.org
+o225966511180289|Zion Lutheran Church|43.1977|-78.5741|lutheran|4447 Central Ave|Gasport|NY|14067|(716) 772-2277|http://ZIONLUTHERANGSPT.ORG/
+o229239401638457|Bacon Memorial Presbyterian Church|43.0786|-78.9971|presbyterian|166 59th St|Niagara Falls|NY|14304|(716) 283-5744|http://Www.baconmemorial.org/
+o229762966910951|First Baptist Church|43.2252|-78.0273|baptist|25 Geddes St|Holley|NY|14470|(585) 638-6005
+o232894829295757|SonRays Ministries|43.0219|-78.8064||327 N Ellicott Creek Rd|Amherst|NY|14228|(716) 695-9494
+o2329653815243|Friedens Church|43.0283|-78.8736||190 Vandervoort St|North Tonawanda|NY|14120||http://www.rchurch.com/Friedens-United-Church-Of-Christ-155070.html
+o233514700145932|Lockport Seventh-Day Adventist Church|43.1648|-78.6982|adventist|32 W High St|Lockport|NY|14094|(716) 433-2327|https://www.adventistdirectory.org
+o234488521731502|Salem United Church of Christ|43.0180|-78.8781|ucc|114 Morgan St|Tonawanda|NY|14150|(716) 692-3429|http://www.salemchurchucc.org/
+o234919409062477|Prayer Room Ministries COGIC|43.1770|-78.6990|pentecostal|440 Hawley St|Lockport|NY|14094|(716) 434-1215
+o23684413403341|First English Lutheran Church|43.1654|-78.6874|lutheran|185 Locust St|Lockport|NY|14094|(716) 433-6161|https://firstenglishlockport.org/author/scott4056/page/2
+o238108948751081|West Barre United Methodist Church|43.1521|-78.2533|methodist|5377 Eagle Harbor Rd|Barre|NY|14411|(585) 589-5388|http://www.westbarreumc.org/
+o238609552959364|St. Stephen's RC Church|43.2103|-78.4748||19 Vernon St|Middleport|NY|14105|(716) 735-9433|http://www.ststephenswny.com
+o240191559828454|Hartland United Methodist Church|43.2406|-78.5783|methodist|8017 Ridge Rd|Gasport|NY|14067|(716) 772-2376|https://hcmchurch.org/hartland-corners-methodist-church
+o241773040393395|Lockport Wesleyan Church|43.1776|-78.6238|methodist|7433 Chestnut Ridge Rd|Lockport|NY|14094|(716) 525-5316|http://www.hrwchurch.org/
+o243291689733490|Third Presbyterian Church|43.0504|-78.8875|presbyterian|110 Felton St|North Tonawanda|NY|14120|(716) 693-8080|http://thirdpresbyterianchurch10.placeweb.site
+o244159743438112|Troop 28 - United Methodist Church|43.2210|-78.4124|methodist|11004 W Center St Ext|Medina|NY|14103|(585) 590-1367
+o245241459011968|Grace Bible Church|43.2819|-78.7099|nondenom|6023 Dutton Pl|Newfane|NY|14108|(716) 778-9081|http://www.gbcnewfane.com/
+o249073384424353|CrossRiver Tabernacle|43.0410|-78.9817||2920 Grand Island Blvd|Grand Island|NY|14072|(716) 229-8000|http://www.crossrvr.org/
+o250844108086279|Quaker Rd United Methodist|43.2711|-78.5492|methodist|2800 Quaker Rd|Hartland|NY|14067|(716) 572-2338
+o251871093841734|Lumber City Church|43.0334|-78.8752||383 Vandervoort St|North Tonawanda|NY|14120|(716) 260-2757|http://www.LumberCityChurch.com/
+o251920289329049|Albion Faith fellowship Church|43.2554|-78.1909||3305 Oak Orchard Rd|Albion|NY|14411|(585) 589-7820|http://www.albionfaithfellowship.org/
+o252112603313264|Alabama Full Gospel Fellowship|43.1553|-78.3893|pentecostal|5329 S Gravel Rd|Shelby|NY|14103|(585) 798-4849|http://www.AlabamaFullGospel.com/
+o253334878665616|InSpirit Embassy|43.0382|-78.8657||525 Wheatfield St|North Tonawanda|NY|14120
+o255902298671249|Hope United Methodist Church|43.1676|-78.8867|methodist|2914 Upper Mountain Rd|Lewiston|NY|14132|(716) 731-9737|http://www.hopechurchniagara.org/
+o258287598776165|Biker Church|43.0118|-78.8757||207 Grove St|Tonawanda|NY|14150
+o260006737140821|Faith Covenant Fellowship|43.2259|-78.3517||11945 Million Dollar Hwy|Ridgeway|NY|14103|(585) 798-2382
+o261523215063737|Ransomville United Methodist Church|43.2383|-78.9078|methodist|Ransomville|Ransomville|NY|14131|(716) 791-4978|http://www.rfmconnect.org
+o262830980440728|Oakfield Alabama Baptist Church|43.0735|-78.3349|baptist|2210 Judge Rd|Oakfield|NY|14125|(585) 948-9401|https://oabchurch.com/
+o26425869041712|Harbor Lights Fellowship|43.0114|-78.9525||1821 Grand Island Blvd|Grand Island|NY|14072|(716) 773-7900
+o26514147813387|Cornerstone Church|43.0216|-78.9395|baptist|1290 Whitehaven Rd|Grand Island|NY|14072|(716) 773-1004|http://cornerstonechurch.life/
+o265804522845998|St. Mary's RC Church|43.2225|-78.3899||211 Eagle St|Medina|NY|14103|(585) 798-0112|http://www.holytrinityparish.info
+o267915195864330|Batavia First United Methodist Church|43.0163|-78.2146|methodist|8221 Lewiston Rd|Batavia|NY|14020|(585) 343-2372|http://bataviafirstumc.com/
+o26844395595068|Infant Jesus Shrine|43.0711|-78.8542|catholic|3452 Niagara Falls Blvd|North Tonawanda|NY|14120|(716) 694-4313|http://www.northtonawanda.sac.org.pl
+o268596868571842|Cornerstone Bible Baptist Church|43.1403|-78.8899|baptist|5810 Buffalo St|Sanborn|NY|14132|(716) 694-2905|http://www.CBBCNY.com/
+o268692029245362|Solid Rock Assembly Of God|43.1968|-78.5600|pentecostal|8590 Rochester Rd|Royalton|NY|14067|(716) 772-6059|http://www.solidrockaog.com/
+o271675775692463|St Peter's UCC NT|43.0537|-78.8889|ucc|1208 Oliver St|North Tonawanda|NY|14120|(716) 693-0749|https://sites.google.com/view/stpetersuccnt/
+o271771441169388|Olcott Beach Church|43.3378|-78.7143|methodist|5956 Main|Olcott|NY|14126|(716) 638-4390
+o272698470375114|Grove Street Christian Church|43.0153|-78.8768||85 Grove St|Tonawanda|NY|14150|(716) 695-2446|http://grovestreetchurch.wixsite.com/gscc
+o272781309519787|Akron First United Methodist Church|43.0208|-78.4982|methodist|7 Church St|Akron|NY|14001|(716) 542-2060|http://www.akronfirst-UMC.org/
+o273904189821411|First Presbyterian Church|43.2264|-78.0256|presbyterian|34 E Albion St|Holley|NY|14470|(585) 638-6770|https://www.synodne.org/
+o276177901214488|TFMC|43.0120|-78.8756||207 Grove St|Tonawanda|NY|14150|(716) 693-1199|http://www.tfmchurch.com/
+o276362262564816|Warrens Corners United Methodist Church|43.2166|-78.7537|methodist|5293 Stone Rd|Lockport|NY|14094|(716) 434-7385|http://www.umc.org
+o278301059325260|GODS VOICE Ministries|43.2473|-78.1788||469 E State St|Albion|NY|14411
+o279681121709974|Forestview Church of God|43.1347|-78.9876|pentecostal|1250 Saunders Settlement Rd|Niagara Falls|NY|14305|(716) 297-6584|http://www.forestviewbiblechurch.com/
+o280375437242190|Niagara Alliance Church|43.0818|-78.9005||7041 Witmer Rd|North Tonawanda|NY|14120|(716) 731-5689|http://www.niagaraalliance.com/
+o280658982784748|Faith United Methodist Church|43.3382|-78.5545|methodist|1449 Quaker Rd|Somerset|NY|14012|(716) 795-9945|http://faithtulsa.org/
+o28723392704091|Living Word Ministry|43.0343|-78.7934||849 N French Rd|Amherst|NY|14228|(716) 205-3442
+o29762084579611|Concordia Lutheran Church|43.3311|-78.0357|lutheran|1769 Kendall Rd|Kendall|NY|14476|(585) 659-2778|http://www.concordialutherankendallny.org/
+o32239149380933|Community Bible Church|43.2133|-78.8508|nondenom|4168 Church Rd|Lockport|NY|14094|(716) 434-7723|http://www.communitybiblewny.com
+o33228174874622|New Hope Community Church|43.2202|-78.3893|nondenom|203 W Center St|Medina|NY|14103
+o33896780854000|First Presbyterian Church|43.0180|-78.8808|presbyterian|149 Broad St|Tonawanda|NY|14150|(716) 692-1319|http://www.firstprestona.org/
+o34825294586343|Christian Faith Chapel|43.0874|-78.7258||5733 Tonawanda Creek Rd|Pendleton|NY|14094|(716) 625-8961|http://www.christianfaithchapel.com
+o34869221056363|Freedom Church - North|43.1716|-78.7063||339 W Ontario St|Lockport|NY|14094|(716) 434-5451|http://www.freedomny.church/
+o35234788928356|Tuscarora Baptist Church|43.1619|-78.9385|baptist|2088 Mt Hope Rd|Lewiston|NY|14132|(716) 297-6210|http://www.tuscarorabaptistchurch.com
+o35727202176564|Joshua Revolution|43.0409|-78.9820||2920 Grand Island Blvd|Grand Island|NY|14072|(888) 444-2920|http://www.joshuarevolution.org/
+o37100772606100|Northgate Free Methodist Church|43.0162|-78.1632|methodist|8160 Bank Street Rd|Batavia|NY|14020|(585) 343-4011|http://www.northgatefmc.com/
+o38259685799910|Second Presby Church|43.1788|-78.6845||71 Van Buren St|Lockport|NY|14094|(716) 434-2105
+o38958020826414|Victory Expressed Ministries|43.0815|-78.6966||8485 Transit Rd|Clarence|NY|14051|(716) 830-3733
+o41244479454455|The Salvation Army Worship and Service Center|43.1680|-78.6939|salvation|50 Cottage St|Lockport|NY|14094|(716) 434-1276
+o42770246411509|Oak Orchard Assembly of God|43.2729|-78.3392|pentecostal|12111 Ridge Rd|Medina|NY|14103|(585) 798-0775|https://youtube.com/@OakOrchardAG
+o43778043224150|Alabama & Basom United Methodist Church|43.0960|-78.3886|methodist|1392 Church St|Alabama|NY|14013|(585) 948-9564|http://www.umc.org
+o45341126901993|Redeemer Lutheran Church|43.0304|-78.8669|lutheran|265 Falconer St|North Tonawanda|NY|14120|(716) 692-5734|http://www.rlcnt.com/
+o46478580542821|Ridgewood Bible Church|43.2462|-78.6497|nondenom|7073 Ridge Rd|Newfane|NY|14094|(716) 434-5774|http://www.RidgewoodBible.org/
+o4654939133374|Niagara Falls Vineyard Church|43.0735|-78.9837|nondenom|7001 Buffalo Ave|Niagara Falls|NY|14304|(716) 510-3905
+o46941217586083|Ransomville Baptist Church|43.2377|-78.9077|baptist|2582 Youngstown Lockport Rd|Porter|NY|14131|(716) 297-3408|http://ransomvillebaptistchurch.weebly.com/
+o47176108903965|Niagara Community Church|43.0925|-78.9430|nondenom|10500 Cayuga Dr|Niagara Falls|NY|14304|(716) 297-3399|https://niagaracommunitychurchny.com/
+o49104034068351|Shiloh Judgement Free Church|43.2561|-78.1661||3286 Crandall Rd|Albion|NY|14411|(585) 589-4539|http://www.shilohchurchalbion.com/
+o52462473774341|Cornerstone Church|43.2527|-78.0665||3426 Hulberton Rd|Holley|NY|14470|(585) 967-6985|http://www.cornerstonechurchny.com/
+o52546907388312|Open Arms Community Church|43.0865|-78.8198|nondenom|4143 Beach Ridge Rd|North Tonawanda|NY|14120|(716) 692-3382|http://www.openarmsnt.com/
+o55620222835096|Abiding Savior Lutheran Church|43.0647|-78.8552|lutheran|1534 Ruie Rd|North Tonawanda|NY|14120|(716) 693-0180|http://abidingsaviornt-elca.com/
+o55762343984065|La Salle Church of Christ|43.0879|-78.9650|churchofchrist|1121 Military Rd|Niagara Falls|NY|14304|(716) 283-1214|http://www.lasallechurchofchrist.org
+o56732081152705|Sandy Creek SDA Church|43.2644|-78.0274|adventist|16858 Ridge Rd|Holley|NY|14470|(585) 206-5032|https://www.sandycreeksdac.org/amazing-facts-lessons
+o61081312452877|United Pentecostal Church|43.0126|-78.1919|pentecostal|180 Oak St|Batavia|NY|14020|(585) 345-0925|http://pogenesee.com/
+o6348658525678|St Martin Lutheran Church|43.0486|-78.8336|lutheran|322 Old Falls Blvd|North Tonawanda|NY|14120|(716) 693-4415|http://stmartinlutheran.org/
+o67593013884549|Sanborn Faith Community Church of the Nazarene|43.1430|-78.8523|nazarene|3520 Saunders Settlement Rd|Cambria|NY|14132|(716) 731-3780|http://nazarene.org
+o71522379617078|Asbury United Methodist Church|43.0247|-78.7611|methodist|850 Dodge Rd|Getzville|NY|14068|(716) 688-8677|http://www.asburyamherstumc.org/
+o72591824303231|First Baptist Church|43.0531|-78.8673|baptist|530 Meadow Dr|North Tonawanda|NY|14120|(716) 694-5250
+o73124878674908|Victory Christian Church|43.1182|-78.6977||6384 S Transit Rd|Lockport|NY|14094|(716) 438-7306|http://www.victoryalbany.com
+o74588546516332|Old Paths Bible Baptist Church|43.1821|-78.0036|baptist|4782 Hall Rd|Holley|NY|14470|(585) 723-6496|http://Opbbc.info/
+o76802617417489|Harvest Christian Fellowship|43.2412|-78.1745||560 East Ave|Albion|NY|14411|(585) 589-4992|https://shop.freedomexpressions.net/hcfstore/shop/home
+o77520464634806|Fillmore Chapel United Methodist Church|43.2814|-78.9100|methodist|2523 Youngstown Wilson Rd|Porter|NY|14131|(716) 791-3815|http://www.umc.org
+o78528624138986|New Life Baptist Church|43.0833|-78.9739|baptist|514 79th St|Niagara Falls|NY|14304|(716) 236-0139|http://www.newlifebaptistnf.org/
+o81741886861800|Riverside Presbyterian Church|43.0824|-78.9679|presbyterian|815 84th St|Niagara Falls|NY|14304|(716) 283-9752|http://www.riversidepc.org
+o87681354436788|St. Vincent de Paul Parish Center|43.1102|-78.9884|catholic|2748 Military Rd|Niagara|NY|14304|(716) 297-5010|http://www.nfrcfparish.org/
+o88659190476335|Tonawanda Church of Christ|43.0049|-78.8753|churchofchrist|35 Summit St|Tonawanda|NY|14150|(716) 260-2751|https://youtube.com/@tonawandachurchofchrist
+o89350800509629|Genesee Country Church|43.0655|-78.2610||3268 Drake Street Rd|Oakfield|NY|14125|(585) 948-9315|http://www.thecountrychurch.org/
+o91362862025865|Immanuel Lutheran Church|43.2505|-78.6477|lutheran|7147 Ridge Rd|Lockport|NY|14094|(716) 434-0521|http://www.immanuelnyc.org
+o91945523844197|Grace Chapel of Lockport|43.1404|-78.6861||5845 Locust St|Lockport|NY|14094|(716) 438-8559|http://www.gracechapellockport.com/
+o9361715733034|All Saints Roman Catholic Parish|43.1780|-78.6818|catholic|391 Market St|Lockport|NY|14094|(716) 433-3707|http://www.stjosephlockport.org
+o94225805451692|Carlton United Methodist Church|43.3566|-78.2004|methodist|1196 Archbald Rd|Waterport|NY|14571|(585) 682-3997|http://carltonumc.wordpress.com/
+o95183351240066|The Oak Church|43.0656|-78.2709||2 S Main St|Oakfield|NY|14125|(585) 948-5550|https://the-oak-church.square.site/
+o96811154579898|United Methodist Church|43.2108|-78.4752|methodist|9 Park Ave|Middleport|NY|14105|(716) 735-3680|http://www.umc.org
+o99080957409728|Covenant United Church of Christ|43.1974|-78.5754|ucc|4449 Main St|Gasport|NY|14067|(716) 772-7802|http://www.covenantny.org
+o99861788246363|Disciples United Methodist Church|43.2009|-78.0549|methodist|4410 Holley-Byron Rd|Holley|NY|14470|(585) 638-6383|https://www.disciplesfirst.com/
+w1083675433|First United Methodist Church|43.0237|-78.8761|methodist|65 Main Street|North Tonawanda|NY|14120|(716) 694-2456|http://firstchurchnt.com/
+w1217693166|Trinity United Methodist Church of Grand Island|43.0198|-78.9699|methodist|2100 Whitehaven Road|Grand Island|NY|14072|(716) 773-3322|https://www.trinitygrandisland.org/
+w122046946|St Jude the Apostle|43.0591|-78.8396|catholic|800 Niagara Falls Boulevard|North Tonawanda|NY|14120|(716) 694-0540|http://stjudetheapostleparish.org/
 w1245829604|Saint Teresa of Avila Catholic Church|43.0033|-78.5009|catholic|5775 Buell Street|Akron|NY|14001|(716) 688-9380|https://www.akronclarencercc.org/
 w1355432109|Epiphany UCC|43.0112|-78.6417|ucc|9365 Clarence Center Road|Clarence Center|NY|14032||https://www.epiphanyucc.com/
 w1361557969|Clarence Center United Methodist Church|43.0111|-78.6264|methodist|9750 Clarence Center Road|Clarence Center|NY|14032|(716) 741-2410|https://www.clarencecenterumc.com/
@@ -75,47 +272,47 @@ w1434524239|Saint Christopher Catholic Church|43.0269|-78.8235|catholic|2660 Nia
 w165358208|Saint Stephen Catholic Church|43.0182|-78.9670|catholic|2100 Baseline Road|Grand Island|NY|14072|(716) 773-7647|https://www.ststephenswny.com/
 w165358493|Saint Stephen's Old Chapel|43.0189|-78.9661|catholic||Grand Island|NY
 w178581595|Our Lady of the Lake Catholic Church|43.3261|-78.5551|catholic|1726 Quaker Road|Barker|NY|14012|(716) 433-8118|https://www.cncfwny.org/
-w195417427|St Mary and St Moses Coptic Orthodox Church|43.0373|-78.8722|orthodox|344 Wheatfield Street|North Tonawanda|NY|14120
-w198094400|Lighthouse Baptist Church|43.0371|-78.8706|baptist|383 Wheatfield Street|North Tonawanda|NY|14120
+w195417427|St Mary and St Moses Coptic Orthodox Church|43.0373|-78.8722|orthodox|344 Wheatfield Street|North Tonawanda|NY|14120|(716) 800-2535|http://stmarystmoses.com/
+w198094400|Lighthouse Baptist Church|43.0371|-78.8706|baptist|383 Wheatfield Street|North Tonawanda|NY|14120|(716) 693-8252|http://www.lighthousebaptistnt.com
 w198094402|Grace Lutheran Church|43.0340|-78.8709|lutheran|375 Payne Avenue|North Tonawanda|NY|14120
 w198095017|Amherst Church of the Nazarene|43.0343|-78.7934|nazarene|849 Hopkins Road|Buffalo|NY|14228||http://www.amherstnaz.org/
-w198096154|Amherst Alliance Church|43.0461|-78.7343||3885 Millersport Highway|Buffalo|NY|14228
-w198402553|Phoenix United Church of Christ|43.0352|-78.7777|ucc|1280 North French Road|Buffalo|NY|14228
+w198096154|Amherst Alliance Church|43.0461|-78.7343||3885 Millersport Highway|Buffalo|NY|14228|(716) 689-9832|https://www.youtube.com/@amherstalliancechurch1498
+w198402553|Phoenix United Church of Christ|43.0352|-78.7777|ucc|1280 North French Road|Buffalo|NY|14228|(716) 713-6370
 w202496965|Saint Pius X Catholic Church|43.0356|-78.7626|catholic|1700 North French Road|Getzville|NY|14068|(716) 688-5678|https://www.stpiusxgetzville.org/
-w204961649|Sisters of St. Francis|43.0099|-78.8524|catholic||Tonawanda|NY
-w217916296|Emmanuel United Methodist Church|43.1720|-78.6858|methodist|75 East Avenue|Lockport|NY|14094
+w204961649|Sisters of St. Francis|43.0099|-78.8524|catholic|530 Ellicott Creek Rd|Tonawanda|NY|14150|(716) 692-2660|http://www.saintchris.org
+w217916296|Emmanuel United Methodist Church|43.1720|-78.6858|methodist|75 East Avenue|Lockport|NY|14094|(716) 433-2838|http://www.lockportemmanuelumc.com/
 w220511736|Transport for Christ|43.0045|-78.4075|||Pembroke|NY
 w226786200|The Chapel - CrossPoint Campus|43.0459|-78.7441|nondenom|500 Crosspoint Parkway|Getzville|NY|14068|(716) 631-2636|https://thechapel.com/||w
-w227606991|Fellowship of God's Word|43.0188|-78.8797|catholic|116 Broad Street|Tonawanda|NY|14150
-w405954464|North Ridge United Methodist Church|43.2125|-78.8280|methodist|3934 North Ridge Road|Lockport|NY|14094|||Su 09:15,10:45
-w405958038|Cambria Congregational Church|43.1779|-78.8200|ucc|4045 Lower Mountain Road|Lockport|NY|14094||https://www.cambriacc.com/
+w227606991|Fellowship of God's Word|43.0188|-78.8797|catholic|116 Broad Street|Tonawanda|NY|14150|(716) 694-2709|http://thefellowshipofgodsword.org
+w405954464|North Ridge United Methodist Church|43.2125|-78.8280|methodist|3934 North Ridge Road|Lockport|NY|14094|(716) 433-4105|https://nridge-umc.org/|Su 09:15,10:45
+w405958038|Cambria Congregational Church|43.1779|-78.8200|ucc|4045 Lower Mountain Road|Lockport|NY|14094|(716) 434-4205|https://www.cambriacc.com/
 w405959414|Immaculate Conception Catholic Church|43.1871|-78.8845|catholic|4671 Townline Road|Ransomville|NY|14131|(716) 754-4118|https://www.niagarafrontiercatholic.org/
 w418408592|All Souls Catholic Church|43.1720|-78.6946|catholic|74 Church Street|Lockport|NY|14094|(716) 433-8118|https://www.cncfwny.org/
-w467675278|Christ Church|43.1828|-78.6407||7145 Fieldcrest Drive|Lockport|NY|14094
-w492396505|First Baptist Church of Akron|43.0204|-78.4974|baptist|122 Main Street|Akron|NY|14001|(716) 542-9528
+w467675278|Christ Church|43.1828|-78.6407|episcopal|7145 Fieldcrest Drive|Lockport|NY|14094|(716) 433-9229
+w492396505|First Baptist Church of Akron|43.0204|-78.4974|baptist|122 Main Street|Akron|NY|14001|(716) 542-9528|http://firstbaptistchurchofakronny.wordpress.com/
 w502988367|Saint John the Baptist Catholic Church|43.1737|-78.6838|catholic|168 Chestnut Street|Lockport|NY|14094|(716) 433-8118|https://www.cncfwny.org/
-w544809043|First Presbyterian Church|43.1708|-78.6956|presbyterian|21 Church Street|Lockport|NY|14094
-w577882116|Zion United Church of Christ|43.0007|-78.8357|ucc|15 Koenig Circle|Tonawanda|NY|14150
-w593858956|Lockport United Church of Christ|43.1715|-78.6851|ucc|98 East Avenue|Lockport|NY|14094
-w597584776|First Baptist Church|43.2201|-78.3894|baptist|203 West Center Street|Medina|NY|14103
+w544809043|First Presbyterian Church|43.1708|-78.6956|presbyterian|21 Church Street|Lockport|NY|14094|(716) 433-5905|http://www.1stpreslockport.org/
+w577882116|Zion United Church of Christ|43.0007|-78.8357|ucc|15 Koenig Circle|Tonawanda|NY|14150|(716) 836-6220|http://www.zionucc.com/
+w593858956|Lockport United Church of Christ|43.1715|-78.6851|ucc|98 East Avenue|Lockport|NY|14094|(716) 433-2545|http://lockportucc.com/
+w597584776|First Baptist Church|43.2201|-78.3894|baptist|203 West Center Street|Medina|NY|14103|(585) 798-3526
 w639156977|Saint Pauls Church|43.0069|-78.7802||129 Skinnerville Road|Buffalo|NY|14221
-w655122558|Zion Lutheran Church|43.0101|-78.6349|lutheran|9535 Clarence Center Road|Clarence Center|NY|14032
-w756048401|Christ Episcopal Church|43.2456|-78.1942|episcopal|26 South Main Street|Albion|NY|14411
-w756048402|First Presbyterian Church|43.2465|-78.1934|presbyterian|7 North Main Street|Albion|NY|14411
+w655122558|Zion Lutheran Church|43.0101|-78.6349|lutheran|9535 Clarence Center Road|Clarence Center|NY|14032|(716) 741-2656|http://zionclarencecenter.com/
+w756048401|Christ Episcopal Church|43.2456|-78.1942|episcopal|26 South Main Street|Albion|NY|14411|(585) 589-5314|http://www.christchurch-albion.org
+w756048402|First Presbyterian Church|43.2465|-78.1934|presbyterian|7 North Main Street|Albion|NY|14411|(585) 589-7220|http://albionpresbyterian.org/
 w830041548|Saint Cecilia Catholic Church|43.0666|-78.2773|catholic|56 Maple Avenue|Oakfield|NY|14125|(585) 343-5800|https://www.the12apostles.org/
 w830055489|First Wesleyan Church|43.0022|-78.1975|methodist|317 West Main Street|Batavia|NY|14020
 w830098830|Holy Family Catholic Church|43.2450|-78.1945|catholic|30 West Park Street|Albion|NY|14411|(585) 589-4243|https://www.onecatholic.org/
-w830113014|Victory Bible Baptist Church of Albion|43.2353|-78.1784|baptist|3713 Clarendon Road|Albion|NY|14411||https://vbcalbion.org/
+w830113014|Victory Bible Baptist Church of Albion|43.2353|-78.1784|baptist|3713 Clarendon Road|Albion|NY|14411|(585) 589-4346|https://vbcalbion.org/
 w830114032|Saint Mary Catholic Church|43.2258|-78.0272|catholic|9 South Main Street|Holley|NY|14470|(585) 589-4243|https://www.onecatholic.org/
 w830130383|Holy Trinity Catholic Church|43.2231|-78.3896|catholic|300 West Avenue|Medina|NY|14103|(585) 589-4243|https://www.onecatholic.org/
-w830134749|Free Methodist Church|43.2459|-78.1919|methodist|25 South Platt Street|Albion|NY|14411
-w830504987|Hess Road Wesleyan Church|43.2929|-78.6499|methodist|2514 Hess Road|Appleton|NY|14008
+w830134749|Free Methodist Church|43.2459|-78.1919|methodist|25 South Platt Street|Albion|NY|14411|(585) 589-9115|http://www.albionfreemethodist.org/
+w830504987|Hess Road Wesleyan Church|43.2929|-78.6499|methodist|2514 Hess Road|Appleton|NY|14008|(716) 778-5343|http://www.hrwchurch.org/
 w830568672|Saint Brendan on the Lake Catholic Church|43.2472|-78.7110|catholic|3455 Ewings Road|Lockport|NY|14094|(716) 433-8118|https://www.cncfwny.org/
 w830576022|Good Shepherd Catholic Church|43.0785|-78.7403|catholic|5441 Tonawanda Creek Road|North Tonawanda|NY|14120|(716) 625-8594|https://www.goodshepherdpendleton-campus.org/
-w830587752|St. James Lutheran Church|43.1034|-78.9144|lutheran|2437 Niagara Road|Niagara Falls|NY|14304
-w830588031|Holy Ghost Lutheran Church|43.1034|-78.9101|lutheran||North Tonawanda|NY|14304
-w830866837|The Chapel|43.1685|-78.6952||5 Saxton Street|Lockport|NY|14094
-w830877978|Freedom Church|43.1497|-78.6810||5676 Beattie Avenue|Lockport|NY|14094
+w830587752|St. James Lutheran Church|43.1034|-78.9144|lutheran|2437 Niagara Road|Niagara Falls|NY|14304|(716) 731-4057|http://www.saintjameslutheran-niagarafalls.org
+w830588031|Holy Ghost Lutheran Church|43.1034|-78.9101|lutheran|6630 Luther St|North Tonawanda|NY|14304|(716) 731-3030|http://holyghostlcms.org/
+w830866837|The Chapel|43.1685|-78.6952||5 Saxton Street|Lockport|NY|14094|(716) 631-2636|http://thechapel.com/lockport
+w830877978|Freedom Church|43.1497|-78.6810||5676 Beattie Avenue|Lockport|NY|14094|(716) 434-5451|http://www.freedomny.church/
 w830992748|Our Lady of Czestochowa Catholic Church|43.0391|-78.8802|catholic|630 Oliver Street|North Tonawanda|NY|14120|(716) 692-2660|https://www.rcct.faith/
 w832618872|Saint John de LaSalle Catholic Church|43.0758|-78.9655|catholic|8477 Buffalo Avenue|Niagara Falls|NY|14304|(716) 898-0919|https://www.nfrcfparish.org/
 w832618961|Prince of Peace Catholic Church|43.0867|-78.9641|catholic|1055 Military Road|Niagara Falls|NY|14304|(716) 898-0919|https://www.nfrcfparish.org/

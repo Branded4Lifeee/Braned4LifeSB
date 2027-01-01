@@ -1,6 +1,6 @@
 n10950887832|Chapel of our Lady of Talpa|36.3426|-105.5984||7146 NM 518|Talpa|NM
-n12082250338|El Pueblito United Methodist Church|36.4358|-105.5756|methodist||Taos|NM
-n12082250371|Mt. Zion Tabernacle Church|36.4481|-105.5855|||Taos|NM
+n12082250338|El Pueblito United Methodist Church|36.4358|-105.5756|methodist|1309 Paseo Del Pueblo Norte|Taos|NM|87529|(575) 758-3166|https://www.elpueblitoumc.org/
+n12082250371|Mt. Zion Tabernacle Church|36.4481|-105.5855||507 Paseo Del Pueblo Norte|Taos|NM|87529|(575) 758-9769
 n12082599046|Neustra Senora Dolores|36.3882|-105.5631|||Taos|NM
 n12187820158|The Presbyterian Church|36.1691|-105.6867|presbyterian||Picuris Pueblo|NM
 n12200486417|Nuestra Señora de Guadalupe Church|36.1495|-105.9890||12 1043|Alcalde|NM|87511
@@ -15,33 +15,34 @@ n357590808|Saint Anthony Catholic Church|36.1989|-105.8878|catholic|5 1114|Dixon
 n357590911|Saint Michael Church|36.1100|-105.7268|||Picuris Pueblo|NM
 n357591113|Saint Thomas Church|36.1225|-105.7834|||Picuris Pueblo|NM
 n357591138|Saint Edwins Catholic Church|36.7118|-105.4100|catholic||Red River|NM
-n357591144|Faith Mountain Fellowship Church|36.7053|-105.4030|nondenom|100 Copper King Trail|Red River|NM|87558
+n357591144|Faith Mountain Fellowship Church|36.7053|-105.4030|nondenom|100 Copper King Trail|Red River|NM|87558|(575) 754-6653|http://www.faithmountainfellowship.com/
 n357591146|Questa First Baptist Church|36.7225|-105.5961|baptist|2558 NM 522|Questa|NM|87556|(505) 586-0737|http://laplaza.org/~treed/QuestaBaptist/
-n357591150|Moreno Valley Church of Christ|36.5243|-105.2745|churchofchrist|US 64|Eagle Nest|NM
+n357591150|Moreno Valley Church of Christ|36.5243|-105.2745|churchofchrist|US 64|Eagle Nest|NM|87718|(505) 386-7525
 n357591153|The Idewild Community Church|36.5532|-105.3082|nondenom||Eagle Nest|NM
-n357591197|The First Baptist Church of Moreno Valley|36.5522|-105.2623|baptist|South Tom Boy Drive|Eagle Nest|NM
+n357591197|The First Baptist Church of Moreno Valley|36.5522|-105.2623|baptist|South Tom Boy Drive|Eagle Nest|NM|87718|(575) 779-2586|http://eaglenestbaptistchurch.com/
 n357591202|Truth Ministries Church|36.5539|-105.2675||NM 38|Eagle Nest|NM
 n357591205|Saint Mels Catholic Church|36.5560|-105.2646|catholic|Willow Creek Drive|Eagle Nest|NM
 n357591208|Saint Anthony Catholic Church|36.7062|-105.5939|catholic|10 Church Plaza|Questa|NM|87556|(575) 586-0470
-n357591305|San Jose de Gracia Catholic Church|36.1313|-105.7582|catholic|2426 NM 76|Las Trampas|NM|87521
+n357591305|San Jose de Gracia Catholic Church|36.1313|-105.7582|catholic|2426 NM 76|Las Trampas|NM|87521|(505) 351-4360|http://es.wikipedia.org/wiki/index.html
 n357591325|Saint Anthony Church|36.0073|-105.8610||7 1318|Cordova|NM|87523
 n357591335|Valley Bible Baptist Church|36.5172|-105.5686|baptist||Taos|NM
 n357592724|Capilla de Santa Rita|36.0067|-105.9723|||Española|NM
 n357595083|Iglesia de Santo Tomas|36.1299|-105.7952|||Picuris Pueblo|NM||||||es
-n357595806|Lady of Sorrows Church|36.5343|-105.6498|||Taos|NM
+n357595806|Lady of Sorrows Church|36.5343|-105.6498|catholic|15 Our Lady of Sorrows Rd|Taos|NM|87513|(575) 776-2273
 n357598539|Saint Anthony Church|36.1786|-105.7000|||Picuris Pueblo|NM
-n357598548|Saint Edwin Chapel|36.7127|-105.4095||220-221 Silver Bell Trail|Red River|NM|87558
-n357598564|Saint James Church|36.3817|-105.5836|||Taos|NM
+n357598548|Saint Edwin Chapel|36.7127|-105.4095|catholic|220-221 Silver Bell Trail|Red River|NM|87558|(575) 586-0470
+n357598564|Saint James Church|36.3817|-105.5836|episcopal|208 Camino de Santiago|Taos|NM|87571|(575) 758-2790|https://www.stjamestaos.com/food-pantry-ministries.html
 n357598690|San Antonio Church|36.3299|-105.2961|||Angel Fire|NM
 n357598740|San Lorenzo Church|36.2004|-105.7094||201B Pueblo View Road|Picuris Pueblo / P'įwweltha|NM|87553
 n357598886|Santo Niño Church|36.4610|-105.6036||12 Santo Nino Road|El Prado|NM|87529
 n357599941|United Emanuel Church|36.1679|-105.6850|||Picuris Pueblo|NM
+n357605580|El Buen Pastor Church|36.0000|-105.9312|||Española|NM|87522|(505) 351-2518
 n357606473|Smith Memorial Presbyterian Church|36.0429|-105.8087|presbyterian|54 County Road 75|Truchas|NM|87578||https://www.smithmemorialtruchas.org/
-n357606730|Christian Family Church|36.3773|-105.5654|||Taos|NM
-n357607224|Taos Indian Baptist Church|36.4151|-105.5689|baptist||Taos|NM
+n357606730|Christian Family Church|36.3773|-105.5654||551 Cruz Alta Rd|Taos|NM|87571|(575) 578-1692|https://www.nbtaos.org/contact
+n357607224|Taos Indian Baptist Church|36.4151|-105.5689|baptist|520 Paseo Del Pueblo Norte|Taos|NM|87571|(575) 631-8524|http://fibctaos.org/
 n357607327|First Assembly of God Church|36.7067|-105.5949|pentecostal|2453 NM 522|Questa|NM|87556
 n357607421|Questa Church of Christ|36.7370|-105.5951|churchofchrist||Questa|NM
-n357607493|Embudo Presbyterian Church|36.1974|-105.8883|presbyterian|203 NM 75|Dixon|NM|87527
+n357607493|Embudo Presbyterian Church|36.1974|-105.8883|presbyterian|203 NM 75|Dixon|NM|87527|(505) 579-4290
 n357607785|San Antonio de Padua Catholic Church|36.1785|-105.7001|catholic|14079 North Highway 75|Peñasco|NM|87553|(575) 587-2111|https://www.dixonpenascocc.org/
 n357610853|Bethel Deleverance Church|36.4318|-105.5764|||Taos|NM
 n357613063|Chapel of San Miguel del Valle Historic Site|36.3972|-105.5539|||Taos|NM
@@ -52,12 +53,39 @@ n7394522712|Nuestra Senora del Rosario|36.0431|-105.8103|catholic||Truchas|NM|87
 n7394522740|Holy Rosary Catholic Church|36.0464|-105.8126|catholic||Española|NM
 n7394522759|Truchas Baptist Church|36.0396|-105.7819|baptist||Truchas|NM
 n7607833638|Santa Teresa De Jesus Chapel|36.4290|-105.5752||1103-1107 Paseo del Pueblo Norte|El Prado|NM
+o122260743019368|Angel Fire Baptist Church|36.3835|-105.2870|baptist|63 S Angel Fire Rd|Angel Fire|NM|87710|(575) 377-3107|http://www.angelfirebaptistchurch.org/
+o135209514813197|Taos Valley Baptist Church|36.3999|-105.5917|baptist|320 Camino del Medio|Taos|NM|87571|(575) 758-1886|http://tvbaptistchurch.wixsite.com/taos-valley-baptist
+o138561752314778|Sangre De Cristo Lutheran Church|36.3660|-105.5961|lutheran|116 Dona Ana Dr|Taos|NM|87571|(575) 758-5944|http://www.taoslutheran.org|||es
+o142145935951112|Iglesia Lluvias De Gracia Taos NM|36.3845|-105.5959||1194 St Francis Ln|Taos|NM|87571|(575) 613-2740|http://www.facebok.com/iglesialluviasdegraciataos|||es
+o164321633686440|Church of Llano Quemado|36.3555|-105.6314||51 W Romero Rd|Ranchos de Taos|NM|87557|(575) 758-4980|https://twitter.com/LlanoQuemadoChu
+o169989550052802|Grace Community Church|36.5452|-105.6716|nondenom|157 Old Hwy 3|Arroyo Hondo|NM|87513|(575) 776-5271
+o190718277195026|Desert to Summit Church|36.3823|-105.5853||124 Camino de Santiago|Taos|NM|87571||http://Desert2summit.com/
+o212007768257505|Taos Assembly of God|36.4027|-105.5698|pentecostal|305 Burch St|Taos|NM|87571|(575) 758-2034|https://www.ag.org/
+o214875786267298|Iglesia Casa De Oracion|36.3685|-105.6412||24 Calle del Rey|Ranchos de Taos|NM|87557|(575) 770-6330||||es
+o231724783851241|Taos Church of Christ|36.4033|-105.5762|churchofchrist|115 Siler Rd|Taos|NM|87571|(575) 613-0542
+o239979470709786|Pentecostal Church of God|36.4011|-105.5811|pentecostal|415 Hatchery Rd|Taos|NM|87571|(575) 737-5114|http://www.pcg.org
+o241537647981594|Calvary Taos|36.3877|-105.6014||723 Camino del Medio|Taos|NM|87571|(575) 758-5087|http://calvarytaos.com
+o242111482534027|Moreno Valley Community Church|36.3971|-105.2894|nondenom|12 Crestview Drive Suites 1 & 2 West|Angel Fire|NM|87710|(505) 506-2890|http://mvccangelfire.com/
+o244559439713634|Christ Our Savior Lutheran Church|36.4043|-105.2927|lutheran|13 Elliott Barker Ln|Angel Fire|NM|87710|(575) 377-2814|http://angelfirelutheranchurch.org/
+o253464805000025|El Pueblito United Methodist Church|36.3773|-105.5907|methodist|1309 Paseo Del Pueblo Sur|Taos|NM|87571|(575) 758-3166|http://www.umc.org
+o254366661427451|Ranchos Presbyterian Church|36.3600|-105.6079|presbyterian|1 San Francisco Rd|Ranchos de Taos|NM|87557|(575) 224-2932|https://www.ranchospresbychurch.org/contact-us.html
+o269696969035573|Taos Foursquare Church|36.3887|-105.5898|pentecostal|223 Camino de la Merced|Taos|NM|87571|(575) 758-4131|http://www.foursquare.org/
+o32017086045120|Taos Community of Love|36.4013|-105.6259||69 Blueberry Hl Rd|Taos|NM|87571|(575) 751-1452|http://taoscommunityoflove.org/
+o50155124378863|Spanish Baptist Church|36.4053|-105.5823|baptist|212 Ribak Ln|Taos|NM|87571|(575) 758-9127
+o58083339908757|Living Word Ministries|36.7340|-105.5938||12 Llano Rd|Questa|NM|87556|(575) 741-0899|http://www.lwmsite.org
+o6037937405639|St. Francis De Asis, Taos New Mexico|36.4071|-105.5773|catholic||Taos|NM|||https://taos.org/.../spanish-culture/san-francisco-de-asis-mission-church
+o76851497972622|The Lighthouse Chimayo|36.0040|-105.9475|pentecostal|State Highway 76|Chimayo|NM|87522|(505) 351-4464|https://youtube.com/@thelighthousechimayonm
+o91809081230232|First Presbyterian Church|36.4099|-105.5707|presbyterian|215 Paseo Del Pueblo Norte|Taos|NM|87571|(575) 758-3124|http://firstpresbyteriantaos.com/
+o93058189379992|River Community Church|36.7028|-105.5858|nondenom|65 S Kiowa Rd|Questa|NM|87556|(281) 732-8263|https://rccquesta.org/
+o97336998484269|New Beginnings Taos|36.3772|-105.5650||551 Cruz Alta Rd|Taos|NM|87571|(505) 695-3697|http://nbtaos.org/
+o99268565142811|The Potter's House|36.3778|-105.5861||212 Paseo Del Cañon E|Taos|NM|87571|(575) 737-5266|https://app.securegive.com/pottershousecfc
+o99729389223796|United Church of Angel Fire|36.4097|-105.3001||40 W Ridge Rd|Angel Fire|NM|87710|(575) 377-1559|http://www.unitedchurchofangelfire.com/
 w1005981823|Presbyterian Church|36.1660|-105.7377|presbyterian||Picuris Pueblo|NM
 w1028189484|Cimarroncito Chapel|36.4981|-105.0648|nondenom||Cimarron|NM
 w1108937847|Santo Niño Church|36.9434|-105.4570|catholic|546 NM-196|Amalia|NM|87512
 w1118268167|Our Lady of Guadalupe Mission Chapel|36.7524|-105.6083|catholic|88 NM 378|Cerro|NM|87556
 w1118272343|Sagrado Corazon Catholic Chapel|36.9881|-105.5345|catholic|64 Garcia Road|Costilla|NM|87524
-w1160591350|San Geronimo Chapel|36.4384|-105.5461|||Taos Pueblo|NM
+w1160591350|San Geronimo Chapel|36.4384|-105.5461|catholic||Taos Pueblo|NM|||https://www.silentlandscapes.com/san-geronimo-chapel-taos-pueblo-church
 w1178707174|Nuestra Senora De San Juan De Los Lagos Chapel|36.3384|-105.5950|||Ranchos de Taos|NM
 w1221903153|La Immaculate Conceptione Church|36.6503|-105.9683||17 Escudero Road|Tres Piedras|NM
 w1316877805|Dixon Adventist Church|36.1893|-105.8533|adventist|92 NM 580|Dixon|NM|87527
@@ -66,9 +94,9 @@ w1316883880|Nuestras Senora de los Dolores Church|36.1914|-105.6698||1753 NM 75|
 w1318224701|Nueva Vida Spanish Assembly of God|36.1520|-105.6729|pentecostal||Picuris Pueblo|NM
 w1553108993|New Beginnings Church|36.0039|-105.9041||Route 76|Chimayo|NM
 w426943457|San Francisco De Asissi Church|36.3584|-105.6084|catholic|60 Saint Francis Plaza|Ranchos de Taos|NM|87557|(575) 758-2754|https://archdiosf.org
-w705563481|Our Lady of Guadalupe Parish|36.4082|-105.5759|catholic|205 Don Fernando Street|Taos|NM|87571
+w705563481|Our Lady of Guadalupe Parish|36.4082|-105.5759|catholic|205 Don Fernando Street|Taos|NM|87571|(575) 758-9208|https://ologtaos.com/
 w707537842|El Rito Presbyterian Church|36.1447|-105.3685|presbyterian||Taos|NM
 w808152800|The Lighthouse|36.0032|-105.9682|||Española|NM
-w814444973|First Baptist Church|36.4106|-105.5711|baptist|Paseo del Pueblo Norte|Taos|NM
+w814444973|First Baptist Church|36.4106|-105.5711|baptist|Paseo del Pueblo Norte|Taos|NM|87571|(575) 758-3354|http://www.taosfbc.org/
 w814450413|First Indian Baptist Church|36.4151|-105.5689|baptist||Taos|NM
 w931595097|Holy Trinity Catholic Church|36.5170|-105.5702|catholic|498 Holy Trinity Road|Arroyo Seco|NM|87514|(575) 776-2273|https://ologtaos.com

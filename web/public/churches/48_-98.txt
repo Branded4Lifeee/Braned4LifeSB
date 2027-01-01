@@ -5,23 +5,81 @@ n357755810|Hoff Church|48.3558|-97.9898|||Lankin|ND
 n357755834|Holiness Church|48.1942|-97.3929|pentecostal||Forest River|ND
 n357755961|Hvideso Church|48.5283|-97.7687|||Edinburg|ND
 n357757084|Middle Grove Church|48.0196|-97.2540|||Grand Forks|ND
-n357757319|Ness Church|48.0064|-97.3473|||Mekinock|ND
+n357757319|Ness Church|48.0064|-97.3473|lutheran|2424 23rd Ave NE|Mekinock|ND|58258|(412) 874-9878
 n357757557|North Trinity Church|48.4657|-97.5584|||Grafton|ND
 n357757683|Odalen Church|48.4952|-97.9900|||Edinburg|ND
 n357757908|Park Center Church|48.9775|-97.7340|||Kronsthal|ND
 n357757913|Park Center Church|48.4992|-97.7462|||Park River|ND
 n357757992|Peters Church|48.8075|-97.7948|||Akra Township|ND
-n357758293|Quale Church|48.2128|-97.9679|||Lankin|ND
+n357758293|Quale Church|48.2128|-97.9679|lutheran|5522 123rd Ave NE|Lankin|ND|58231
 n357759273|Saint Lukes Church|48.1975|-97.1670|||Oslo|ND
-n357759479|Saint Paul Church|48.0283|-97.4726|||Gilby|ND
+n357759479|Saint Paul Church|48.0283|-97.4726|lutheran|2447 30th St NE|Gilby|ND|58235|(701) 869-2835
 n357759539|Saint Peter Church|48.4347|-97.9498|||Edinburg|ND
 n357762148|South Trinity Church|48.3839|-97.5362|||Grafton|ND
 n357762733|Vidalin Church|48.7328|-97.7431|||Akra Township|ND
 n357763219|Zion Church|48.4453|-97.6070|||Park River|ND
-w1530219607|Gilby Presbyterian Church|48.0836|-97.4671|presbyterian|125 3rd Street|Gilby|ND|58235
+o101401276739438|Crystal United Methodist Church|48.5957|-97.6716|methodist|340 3rd St|Crystal|ND|58222|(701) 265-8853
+o103308369868643|Grace Free Lutheran Church|48.4926|-97.8714|lutheran|12861 Co Rd 9|Edinburg|ND|58227|(701) 993-8444|http://www.clcgracelutheranchurch.org
+o105651287731047|Federated Church United Methodist|48.4173|-97.4125|methodist|716 Griggs Ave|Grafton|ND|58237|(701) 352-2644|http://federatedchurchoflivingston.org
+o107149945716058|St Edward's Catholic Church|48.5640|-97.1774|catholic|102 E Wallace Ave|Drayton|ND|58225|(701) 454-6171|http://www.fargodiocese.org/
+o10820370913496|Vikur Lutheran Church at Mountain|48.6867|-97.8655|lutheran||Mountain|ND
+o124381582303896|Drayton United Methodist Church|48.5633|-97.1776|methodist|203 N Main St|Drayton|ND|58225|(701) 454-3880|http://www.umc.org/
+o125553818375001|Presbyterian Church|48.7930|-97.6237|presbyterian|107 Boundary Rd E|Cavalier|ND|58220|(701) 265-4505|http://www.pcusa.org/
+o127081316503933|Zion Lutheran Church, Rural Hoople|48.4705|-97.6044|lutheran|14074 County Road 9|Hoople|ND|58243|(701) 894-6188
+o135019216508341|United Lutheran Church|48.7941|-97.6322|lutheran|104 Bjornson Dr|Cavalier|ND|58220|(701) 265-8907|http://Cavalierunitedlutheran.org/
+o143671007253343|Sacred Heart Church|48.4267|-97.2949|catholic|7010 Co Rd 4|Grafton|ND|58237|(701) 352-1392|http://www.fargodiocese.org
+o146119066120289|St Boniface Catholic Church|48.9216|-97.9177|catholic|801 Central Ave|Walhalla|ND|58282|(701) 549-2729|http://stbonifacecatholicchurch2.placeweb.site
+o147649651405381|Bethany Lutheran Church|48.0262|-97.0208|lutheran|10321 MN-220|East Grand Forks|MN|56721|(218) 773-1501|http://facebook.com/bethany
+o157119450114670|Skjeberg Lutheran Church|48.5917|-97.1062|lutheran|1327 160th Ave|Drayton|MN|58225|(218) 455-6198
+o162343853116916|United Methodist Church|48.9658|-97.2458|methodist|152 W Ramsey St|Pembina|ND|58271|(701) 825-6318|http://www.umc.org
+o165199703965307|Trinity Lutheran Church|48.4921|-97.8662|lutheran|740 2nd St|Edinburg|ND|58227|(701) 993-8438|https://www.trinitylutheranchurch.com
+o166097340392588|St John's Nepomucene Catholic|48.3081|-97.7098|catholic|167 Newton Ave|Pisek|ND|58273|(701) 284-6060|http://www.plbnd.org/
+o169507857251633|St. Mary's Catholic Church|48.3985|-97.7368|catholic|505 Park St E|Park River|ND|58270|(701) 284-6165|https://www.saintsml.org/
+o169999305152185|St John's Catholic Church|48.4078|-97.4167|catholic|344 W 15th St|Grafton|ND|58237|(701) 352-1648|http://stjohnsgrafton.com/
+o174247526543254|Bethel Baptist Church|48.3950|-97.7450|baptist|201 4th St W|Park River|ND|58270|(701) 284-6348|http://www.bethelbaptistparkriver.com/
+o179671382596325|Trinity Methodist Church|48.7951|-97.6236|methodist|108 Elizabeth St W|Cavalier|ND|58220|(701) 265-4308|http://cavaliertrinitymethodist.org/
+o185262968927519|Zion English Lutheran Church|48.4133|-97.4109|lutheran|1100 Hill Ave|Grafton|ND|58237|(701) 352-2869
+o193234600649844|St Patrick's Church|48.5957|-97.6701||440 4th St|Crystal|ND|58222|(701) 657-2161|http://www.fargodiocese.org/view-parish.aspx
+o199151564960594|Hoff Lutheran Church|48.3905|-97.7510|lutheran|122nd Ave NE|Park River|ND|58210|(701) 593-6332
+o20484645145608|First Lutheran Church|48.5355|-97.6359|lutheran|3030 Glendale Ave|Hoople|ND|58243|(701) 894-6404
+o212218528921493|Cavalier House of Worship|48.7932|-97.6175|baptist|402 E 3rd Ave S|Cavalier|ND|58220|(701) 885-9197|http://cavhouseofworship.com/
+o212978368856740|Our Savior Lutheran Church - Cavalier, ND|48.8014|-97.6224|lutheran|508 Division Ave N|Cavalier|ND|58220|(701) 265-4408
+o214056583810032|Our Saviour's Lutheran Church|48.3970|-97.7464|lutheran|129 Harris Ave S|Park River|ND|58270|(701) 284-6197|http://oslcparkriver.com/
+o221692475078648|Sacred Heart & St. Stanislaus Catholic Churches|48.2898|-97.3733|catholic|621 3rd St|Minto|ND|58261|(701) 248-3589|http://www.sh-ss.org/
+o22343817276399|Dahlen Lutheran Church|48.1581|-97.9296|lutheran|206 Main St|Dahlen|ND|58224|(701) 345-8485
+o224152193535644|Bigwoods Lutheran Church|48.2964|-97.1088|lutheran|28993 State Highway 220 NW|Oslo|MN|56744|(218) 695-2501
+o228559417095004|Apostolic Faith Church|48.4192|-97.4145|pentecostal|525 Kittson Ave|Grafton|ND|58237|(701) 739-2884
+o233094944580210|St. Timothy's Catholic Church|48.0673|-97.1759|catholic|1207 Oldham Ave|Manvel|ND|58256|(701) 696-2219|http://STManvel.org/
+o237477494171424|Park River Federated Church|48.3950|-97.7449||203 4th St|Park River|ND|58270
+o248867338975062|Cavalier Evangelical Free Church|48.7927|-97.6383||1006 Main St W|Cavalier|ND|58220|(701) 265-4784|http://www.cavalierfree.com/
+o24924306623702|Alma Free Lutheran Argyle MN|48.3269|-97.0042|lutheran|20098 300th St NW|Argyle|MN|56713||http://www.almaaflc.org/
+o24958533498655|Victory Free Lutheran Church|48.3994|-97.7633|lutheran|113 Oak St|Park River|ND|58270|(701) 284-7411|https://tithe.ly/give
+o257296101308879|New Life Assembly of God|48.5557|-97.1821|pentecostal|400 Brown Ave|Drayton|ND|58225|(701) 454-3839|https://revleroy.wordpress.com/
+o274235411768386|Our Saviour's Lutheran Church|48.4190|-97.4145|lutheran|525 Kittson Ave|Grafton|ND|58237|(701) 352-1627|https://oursaviorslutheranchurch.net
+o279760589846633|Grafton Assembly of God|48.4069|-97.4130|pentecostal|1593 Griggs Ave|Grafton|ND|58237|(701) 352-0867|http://www.ag.org/
+o280719357190983|Pembina Evangelical Free Church|48.9723|-97.2529||271 7th St N|Pembina|ND|58271|(701) 825-6371|https://www.pembinaefreechurch.org/
+o37077885089118|St. Stanislaus Preservation Trust|48.2952|-97.2540|catholic|6100 County Road 4|Minto|ND|58261|(701) 248-3961|https://www.sh-ss.org/
+o53917110824976|Trinity Lutheran Church|48.0702|-97.1765|lutheran|1000 Oldham Ave|Manvel|ND|58256|(701) 696-8215
+o5399412152687|Assembly of God Church|48.9193|-97.9214|pentecostal|300 5TH St|Walhalla|ND|58282|(701) 549-3113|http://www.walhallandag.com
+o57180913874584|Fordville Lutheran Church|48.2171|-97.7909|lutheran|220 Main St N|Fordville|ND|58231|(701) 229-3266|https://sites.google.com/fordvillelutheran.church/flc/home
+o61448318275378|Alvarado Baptist Church|48.1932|-97.0011|baptist|180 Sands St|Alvarado|MN|56710|(218) 965-4684
+o6456028244315|St. Thomas United Methodist Church|48.6179|-97.4508|methodist|501 Heritage St|St Thomas|ND|58276
+o67091308298350|Forest River Community Church|48.2142|-97.4669|nondenom|202 Brennan Ave|Forest River|ND|58233|(701) 248-3767
+o69684329770448|Zion Lutheran Church|48.1953|-97.1272|lutheran|405 3rd Ave E|Oslo|MN|56744|(218) 695-2501|https://www.newbeginningsparish.com/our-churches
+o74105177051382|St. Peter's Episcopal Church|48.9206|-97.9225|episcopal|507 Delano Ave|Walhalla|ND|58282|(701) 370-2089|https://www.episcopalchurch.org/what-we-believe/
+o78744485997173|Bethel Free Lutheran Church|48.4074|-97.4111|lutheran|1566 Hill Ave|Grafton|ND|58237|(701) 352-0307|http://www.bethelfreelutherangrafton.org/
+o79551922791259|Assumption Catholic Church|48.9701|-97.2417|catholic|143 W Hayden St|Pembina|ND|58271|(701) 825-6266|https://catholicmasstime.org/church/assumption/10455
+o80110119704284|Walhalla Lutheran Church|48.9184|-97.9229|lutheran|416 Central Ave|Walhalla|ND|58282|(701) 549-2540|http://www.walhalland.org/
+o84166970403369|Grace Episcopal Church (Pembina, North Dakota)|48.9657|-97.2458|episcopal||Pembina|ND|||http://en.wikipedia.org/wiki/index.html
+o86925537994163|St Brigid's Catholic Church|48.7931|-97.6243|catholic|201 W 1st Ave S|Cavalier|ND|58220|(701) 265-8877|http://stbrigidscatholicchurch.placeweb.site
+o91205165338216|Drayton Lutheran Church|48.5596|-97.1774|lutheran|209 S Main St|Drayton|ND|58225|(701) 454-3999|http://draytonnd.com/our-city/churches/drayton-lutheran
+o9304196026609|St Luke's Parish Center|48.3253|-97.5569||14201 63rd St NE|Grafton|ND|58237|(701) 352-3287|https://www.chamberofcommerce.com/.../24937927-st-lukes-parish-center
+o93408453547837|Federated Church|48.3995|-97.7505||214 Hill Ave N|Park River|ND|58270|(701) 284-6499
+o94463105341405|Grafton Lutheran Church|48.4197|-97.4137|lutheran|143 W 5th St|Grafton|ND|58237|(701) 352-2638|http://www.graftonlutheran.com/
+w1530219607|Gilby Presbyterian Church|48.0836|-97.4671|presbyterian|125 3rd Street|Gilby|ND|58235|(701) 869-2493
 w252225633|Bathgate Presbyterian Church|48.8769|-97.4734|presbyterian||Cavalier|ND
 w364036884|Kongsvinger Lutheran Church|48.1069|-97.0626|lutheran|15950 470th Ave. NW|Oslo|MN|56744|(218) 773-2720|https://www.kongsvingerchurch.org
 w500564719|Pioneer Church|48.5861|-97.8834|||Edinburg|ND
 w500765538|Saint Johns Church|48.6152|-97.6226|||Crystal|ND
-w500765563|Saint Pauls Church|48.6811|-97.5347|||Cavalier|ND
-w602213364|Humboldt United Methodist Church|48.9215|-97.0951|methodist||Emerson|MN
+w500765563|Saint Pauls Church|48.6811|-97.5347|lutheran|8750 144th Ave NE|Cavalier|ND|58276|(701) 257-6747|http://stpaulannarbor.org
+w602213364|Humboldt United Methodist Church|48.9215|-97.0951|methodist|301 Main St|Emerson|MN|56731

@@ -3,9 +3,9 @@ n357588063|Santo Nino de Atocha Church|33.3681|-105.9744|||Ruidoso|NM
 n357589562|Seventh Day Adventist Church|33.3335|-105.5830|adventist||Ruidoso Downs|NM
 n357589569|Angus Church of the Nazarene|33.2837|-105.7069|nazarene||Ruidoso|NM
 n357589686|First Baptist Church|33.2837|-105.7069|baptist||Ruidoso|NM
-n357589690|First Baptist Church|33.3338|-105.5865|baptist||Ruidoso Downs|NM
+n357589690|First Baptist Church|33.3338|-105.5865|baptist|26367 US-70|Ruidoso Downs|NM|88346|(575) 378-4611|https://www.sbc.net/
 n357589694|First Baptist Church|33.3703|-105.2288|baptist|||NM
-n357589700|Trinity Southern Baptist Church|33.5290|-105.6027|baptist||Capitan|NM
+n357589700|Trinity Southern Baptist Church|33.5290|-105.6027|baptist|700 Mt Capitan Rd|Capitan|NM|88316|(575) 686-2425|http://www.trinitycapitan.org/
 n357589749|United Methodist Church Parish|33.5440|-105.5758|methodist||Capitan|NM
 n357589785|Community United Methodist Church|33.2818|-105.6730|methodist||Ruidoso|NM
 n357589788|Peace Chapel Universal Life Church|33.2837|-105.7069|||Ruidoso|NM
@@ -16,23 +16,47 @@ n357589982|First Presbyterian Church|33.2837|-105.7069|presbyterian||Ruidoso|NM
 n357590016|Ruidoso Word Ministries|33.3290|-105.5930|||Ruidoso Downs|NM
 n357590026|Saint Eleanors Catholic Church|33.2837|-105.7069|catholic||Ruidoso|NM
 n357590066|Episcopal Church of the Holy Mount|33.3484|-105.7069|episcopal||Ruidoso|NM
-n357590146|Sacred Heart Catholic Church|33.5435|-105.5758|catholic||Capitan|NM
+n357590146|Sacred Heart Catholic Church|33.5435|-105.5758|catholic|299 3rd St|Capitan|NM|88316|(575) 354-9102
 n357590295|Apache Indian Assembly of God Church|33.1577|-105.7744|pentecostal||Mescalero|NM
 n357590301|Spirit of Life Apostolic/Pentecostal Tabernacle|33.2837|-105.7069|pentecostal||Ruidoso|NM
-n357590845|Church of Christ|33.5420|-105.5733|churchofchrist||Capitan|NM
-n357590901|Mescalero Reformed Church|33.1576|-105.7743|reformed||Mescalero|NM
+n357590845|Church of Christ|33.5420|-105.5733|churchofchrist|420 Lincoln Ave|Capitan|NM|88316|(575) 354-9015|https://tithe.ly/give
+n357590901|Mescalero Reformed Church|33.1576|-105.7743|reformed|336 Wardlaw Dr|Mescalero|NM|88340|(575) 464-4471|https://www.rca.org/mescalero
 n357590960|Mountain Ministry Parish|33.9373|-105.7444||246 NM 462|Ancho|NM
 n357590993|Grown of Life Community Church|33.2837|-105.7069|nondenom||Ruidoso|NM
 n357591311|Gateway Church of Christ|33.3290|-105.6672|churchofchrist||Ruidoso|NM
 n357606283|Church of Christ|33.6409|-105.8797|churchofchrist||Carrizozo|NM
 n357606362|Saint Matthias Episcopal Church|33.6477|-105.8781|episcopal|510 E Avenue|Carrizozo|NM|88301
-n357606367|Santa Rita Catholic Church|33.6403|-105.8704|catholic|213 Birch Street|Carrizozo|NM
+n357606367|Santa Rita Catholic Church|33.6403|-105.8704|catholic|213 Birch Street|Carrizozo|NM|88301|(575) 648-2853|http://www.stritacatholicchurch.com
 n357608422|Gateway Assembly of God Church|33.3317|-105.6707|pentecostal||Ruidoso|NM
 n357608665|Mescalero Baptist Mission|33.1627|-105.7968|baptist|1016 Old Road|Mescalero|NM|88340|(575) 973-0560|https://apachebaptist.wordpress.com/
 n357608865|Saint Annes Chapel|33.4158|-105.4385|||Ruidoso|NM
-n4229400195|First Christian Church|33.3733|-105.6488|disciples|1211 Hull Road|Ruidoso|NM|88345
+n4229400195|First Christian Church|33.3733|-105.6488|disciples|1211 Hull Road|Ruidoso|NM|88345|(575) 258-4250|http://fccruidoso.com/
+o10323919166207|Episcopal Church in Lincoln County|33.3207|-105.6332|episcopal|121 Mescalero Trail|Ruidoso|NM|88345|(575) 257-2356|http://www.eclc.us/
+o1159048296450|Community Methodist Church of Ruidoso|33.3219|-105.6375|methodist|124|Ruidoso|NM|88345|(575) 257-4170|http://www.communitymethodist.church/
+o133825494716054|One Church Ruidoso Downs Campus|33.3297|-105.5932||409 Harris Ln|Ruidoso Downs|NM|88346|(575) 383-4673
+o137146251787754|One Church|33.3716|-105.6691||1231 Mechem Dr|Ruidoso|NM|88345|(575) 257-2324
+o143530563213130|Apache Assembly Of God|33.1610|-105.8056|pentecostal|218 Yucca Dr|Mescalero|NM|88340|(575) 464-4747
+o144771246997459|River Crossing Ministries and Event Center|33.3293|-105.6651||1950 Sudderth Dr|Ruidoso|NM|88345|(575) 686-8582|http://www.rivercrossingnm.com/
+o170546637980485|Centro Familiar Destino|33.3228|-105.6332||304 Sudderth Dr|Ruidoso|NM|88345|(575) 257-0447|http://tithe.ly/give
+o181054020482275|Carrizozo First Baptist Church, PO Box 829, Carrizozo, NM 88301|33.6447|-105.8770|baptist|314 10th St|Carrizozo|NM|88301|(575) 648-2968
+o19162269467196|First Baptist Church Ruidoso|33.3398|-105.6658|baptist|270 Country Club Dr|Ruidoso|NM|88345|(575) 257-2081|https://www.firstruidoso.com/
+o199072928358732|J Bar J Country Church|33.3092|-105.6428||25974 US Highway 70|Ruidoso|NM|88345|(575) 257-6899|http://www.jbarjchurch.com/
+o206724117697035|Angus Church|33.4451|-105.6622||103 Bonita Park Rd|Capitan|NM|88316|(575) 336-8032|http://www.nazarene.org/
+o241638406629368|Texico District Section 5|33.3712|-105.6701||1231 Mechem Dr|Ruidoso|NM|88345|(575) 257-0018|http://texicosection5.wordpress.com
+o245372690230256|Community United Methodist Church|33.3722|-105.6490|methodist|158 Willie Horton Dr|Ruidoso|NM|88345|(575) 258-3331|http://www.ruidosocumc.org
+o264770568042559|Gateway Church|33.3223|-105.6392||415 Sudderth Dr|Ruidoso|NM|88345|(575) 257-4381|https://www.gatewaynm.org
+o34462253075934|Mountain View Church of Christ|33.4040|-105.6743|churchofchrist|103 Fort Stanton Rd|Alto|NM|88312|(575) 336-7890|https://www.mtnviewchurchofchrist.com/
+o36406966930172|Ruidoso Baptist Church|33.3214|-105.6348|baptist|126 Church Dr|Ruidoso|NM|88345|(575) 378-4174|http://www.ruidosobaptistchurch.org/
+o57287413487367|Shepherd of the Hills Lutheran Church|33.3705|-105.6477|lutheran|1120 Hull Rd|Ruidoso|NM|88345|(575) 258-4191|http://shlcruidoso.org
+o58870722200351|Ancho Community Presbyterian Church|33.9373|-105.7445|presbyterian|246 Ancho Rd|Carrizozo|NM|88301|(575) 495-5593|http://www.pcusa.org/
+o59552114608984|First Presbyterian Church Ruidoso|33.3225|-105.6297|presbyterian|101 S Sutton Dr|Ruidoso|NM|88345|(575) 257-2220|https://www.fpcruidoso.org/
+o63370523622703|Carrizozo Assembly of God|33.6402|-105.8801|pentecostal|1010 13th St|Carrizozo|NM|88301|(575) 648-3025
+o70006335609065|Grace Harvest Church|33.3869|-105.6534||806 Gavilan Canyon Rd|Ruidoso|NM|88345|(575) 336-4213|http://graceharvestruidoso.com/
+o70441057638291|The Lighthouse Christian Fellowship|33.3546|-105.6689||1035 Mechem Dr|Ruidoso|NM|88345|(505) 258-2539
+o81166947893143|Calvary Chapel Ruidoso|33.3463|-105.6755|nondenom|707 Mechem Dr|Ruidoso|NM|88345|(575) 257-5915|http://www.calvaryruidoso.church/
+o90152520000976|Canaan Trail Baptist Church|33.4628|-105.6545|baptist|105 Canaan Trl|Capitan|NM|88316|(575) 336-1979|http://www.ctbc.church/
 w1033587916|Saint Eleanor Catholic Church|33.3212|-105.6356|catholic|140 Junction Road|Ruidoso|NM|88345|(575) 652-5950|https://www.steleanorparish.org/
-w1281212795|Nogal Community Church|33.5524|-105.7084|nondenom||Carrizozo|NM
+w1281212795|Nogal Community Church|33.5524|-105.7084|nondenom|103 Moore Ave POB 72|Carrizozo|NM|88341|(505) 563-0545
 w130615263|Carrizo Christian Fellowship|33.2681|-105.7227|||Ruidoso|NM
 w138522766|Saint Josephs Mission|33.1550|-105.7677|catholic|626 Mission Trail|Mescalero|NM|88340|(575) 464-4473|http://www.stjosephmission.org/
 w1447192454|Our Lady of Guadalupe Church|33.1592|-105.8538|catholic|23982 US-70|Bent|NM|88314|(575) 464-4473||Su

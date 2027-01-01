@@ -1,16 +1,31 @@
 n2651685983|Lighthouse Christian Fellowship|41.2851|-124.0713|||Orick|CA
-n358818254|Church of Christ|41.7604|-124.2034|churchofchrist||Crescent City|CA
-n358818257|Church of the Nazarene|41.7504|-124.1995|nazarene||Crescent City|CA
-n358818260|Crescent City United Methodist Church|41.7543|-124.2004|methodist||Crescent City|CA
-n358818273|Fort Dick Bible Church|41.8662|-124.1498|nondenom|6725 Lake Earl Drive|Fort Dick|CA|95531
-n358818275|Foursquare Gospel Church|41.7584|-124.2056|pentecostal||Crescent City|CA
+n358818254|Church of Christ|41.7604|-124.2034|churchofchrist||Crescent City|CA||(707) 464-6312|http://crescentcitychurchofchrist.org/
+n358818257|Church of the Nazarene|41.7504|-124.1995|nazarene|224 F St|Crescent City|CA|95531|(707) 464-4697|http://www.nazarene.org
+n358818260|Crescent City United Methodist Church|41.7543|-124.2004|methodist|664 H St|Crescent City|CA|95531|(707) 572-4336|https://www.cc-umc.com/home
+n358818273|Fort Dick Bible Church|41.8662|-124.1498|nondenom|6725 Lake Earl Drive|Fort Dick|CA|95531|(707) 487-7115|http://www.fortdickbible.org
+n358818275|Foursquare Gospel Church|41.7584|-124.2056|pentecostal|144 Butte St|Crescent City|CA|95531|(707) 464-9501|http://www.ccfoursquare.org/
 n358818277|Lighthouse Fellowship Church|41.7557|-124.1979|||Crescent City|CA
 n358818279|New Life Church of God|41.7607|-124.2084|pentecostal||Crescent City|CA
-n358818284|Saint Pauls Episcopal Church|41.7592|-124.2027|episcopal||Crescent City|CA
+n358818284|Saint Pauls Episcopal Church|41.7592|-124.2027|episcopal|220 E Macken Ave|Crescent City|CA|95531|(707) 464-2708|http://stpaulscrescentcity.org/
 n358818287|Smith River Baptist Church|41.9301|-124.1640|baptist||Smith River|CA
-w1202392914|Saint Joseph Roman Catholic Church|41.7511|-124.2004|catholic|319 E Street|Crescent City|CA|95531||https://www.sjccc.net/
-w1219824537|Faith Tabernacle Assembly of God Church|41.9272|-124.1491|pentecostal||Smith River|CA
-w1219824542|Smith River United Methodist Church|41.9271|-124.1506|methodist||Smith River|CA
-w1296327698|Smith River Baptist Church|41.9300|-124.1475|baptist|340 Highland Avenue|Smith River|CA|95567
+o149176581603257|Cornerstone Assembly of God|41.7688|-124.1959|pentecostal|1281 Douglas St|Crescent City|CA|95531|(707) 464-3133|http://www.rebuildingpeople.org
+o159864458979778|Lighthouse Community Church|41.7469|-124.1545|nondenom|2455 Oliver Ave|Crescent City|CA|95531|(707) 464-2825
+o161710398056920|Grace Lutheran Church|41.7603|-124.2034|lutheran|188 E Cooper Ave|Crescent City|CA|95531|(707) 464-4712|http://www.gracelutherancc.com
+o169091938190489|Pan de Vida|41.7976|-124.1492|pentecostal|2900 English Ln|Crescent City|CA|95531
+o170756008543497|The Refuge Christian Fellowship-Crescent City|41.7874|-124.1819||1230 Blackwell Ln|Crescent City|CA|95531|(707) 951-5072|http://therefugechristianfellowship.com/
+o179101671365585|Redwoods Family Worship Center|41.7974|-124.1490||2900 English Ln|Crescent City|CA|95531|(707) 465-4685|http://www.redwoodsfamilyworshipcenter.com/
+o181644180878489|All Tribes Foursquare Church|41.7838|-124.1686|pentecostal|2022 Parkway Dr|Crescent City|CA|95531|(707) 464-6929|http://alltribes.church
+o243254345153580|North Coast Bible Church|41.7541|-124.1994|nondenom|555 H St|Crescent City|CA|95531|(707) 951-4333
+o249211428662863|House of Deliverance|41.7468|-124.1545|pentecostal|2455 Oliver Ave|Crescent City|CA|95531|(707) 460-1142
+o26698609406592|Pacific Light Church|41.5738|-124.0474||Klamath Community Center|Klamath|CA|95548|(707) 372-1188
+o41652566925893|1910 Indian Shaker Church|41.9572|-124.2055||101 Indian Ct|Smith River|CA|95567
+o59245055111637|Westhaven Bible Chapel|41.0367|-124.1050||675 Railroad Ave|Trinidad|CA|95570|(707) 677-0280|http://westhavenbiblechapel.com
+o67978453885450|Calvary Chapel of the Redwoods|41.7505|-124.1988|nondenom|625 2nd St|Crescent City|CA|95531|(707) 487-2051|http://www.ccredwoods.com/
+o76280371609643|New Life Community Church|41.7498|-124.2007|nondenom|424 2nd St|Crescent City|CA|95531|(707) 465-1760|http://www.aboutnewlife.com
+o9487526521647|Pelican Bay Evangelical Free Church|41.7890|-124.1835||160 Blueberry Ln|Crescent City|CA|95531|(707) 464-9184|http://www.pbefchurch.com/
+w1202392914|Saint Joseph Roman Catholic Church|41.7511|-124.2004|catholic|319 E Street|Crescent City|CA|95531|(707) 465-1762|https://www.sjccc.net/
+w1219824537|Faith Tabernacle Assembly of God Church|41.9272|-124.1491|pentecostal|117 Brookings Ave|Smith River|CA|95567|(707) 487-6845|https://fccagsr.wixsite.com/faith
+w1219824542|Smith River United Methodist Church|41.9271|-124.1506|methodist|121 N Beckstead Ave|Smith River|CA|95567|(707) 487-3301|http://www.umc.org/
+w1296327698|Smith River Baptist Church|41.9300|-124.1475|baptist|340 Highland Avenue|Smith River|CA|95567|(707) 487-5275|http://www.smithriverbaptist.org/
 w1572333060|First Baptist Church|41.7579|-124.2043|baptist|1295 G Street|Crescent City|CA|95531
 w454607098|Holy Trinity Church|41.0591|-124.1440|||Trinidad|CA

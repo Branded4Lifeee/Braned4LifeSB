@@ -1,25 +1,72 @@
 n12847075678|La Pryor Baptist Church|28.9450|-99.8438|baptist||La Pryor|TX
 n356745311|Saint Mary Chapel|28.6564|-99.3286|||Dilley|TX
-n356823677|Apostolic Assembly Church|28.5239|-99.8642|pentecostal||Carrizo Springs|TX
-n356823680|First Baptist Church|28.5233|-99.8628|baptist||Carrizo Springs|TX
-n356823682|Gethsemani Baptist Mission Church|28.5283|-99.8614|baptist||Carrizo Springs|TX
+n356823677|Apostolic Assembly Church|28.5239|-99.8642|pentecostal|205 N 10th St|Carrizo Springs|TX|78834|(830) 333-0878
+n356823680|First Baptist Church|28.5233|-99.8628|baptist|706 W Houston St|Carrizo Springs|TX|78834|(830) 876-2160|http://www.firstbaptistcarrizo.org/
+n356823682|Gethsemani Baptist Mission Church|28.5283|-99.8614|baptist|800 N 9th St|Carrizo Springs|TX|78834|(830) 876-5366|http://www.cpmissions.net/id14
 n356823685|Church of Christ|28.5236|-99.8637|churchofchrist||Carrizo Springs|TX
-n356823687|Grace of God Community Church|28.5233|-99.8581|nondenom||Carrizo Springs|TX
+n356823687|Grace of God Community Church|28.5233|-99.8581|nondenom||Carrizo Springs|TX||(830) 876-3225
 n356825787|Pearsall Presbyterian Church|28.8889|-99.0928|presbyterian||Pearsall|TX
 n356825790|Presbyterian Church|28.8889|-99.0928|presbyterian||Pearsall|TX
-n356843696|Mount Olive Baptist Church|28.6819|-99.8273|baptist||Crystal City|TX
+n356843696|Mount Olive Baptist Church|28.6819|-99.8273|baptist|321 E Maverick St|Crystal City|TX|78839|(210) 544-9593
 n356843698|Church of Christ|28.6864|-99.8301|churchofchrist||Crystal City|TX
+o100244557696690|Lighthouse Church|28.6728|-99.1691||402 N Main St|Dilley|TX|78017|(830) 965-1181|https://lighthousechurchdilley.com/
+o107998130487824|Cotulla Church of Christ|28.4401|-99.2376|churchofchrist|306 Medina St|Cotulla|TX|78014|(830) 203-2019|http://www.church-of-christ.org/
+o109362481709666|Christian Faith Center|28.7099|-99.1607||13848 S|Dilley|TX|78017|(830) 965-1880|http://www.christianfaithcenter.church/
+o113139712930292|Lighthouse Church|28.4992|-99.8231||40 San Roque Dr|Carrizo Springs|TX|78834|(830) 275-7944|https://thelighthousechurch.com/
+o120718769869141|Centro de Milagros Y Ministerios Radial Impacto|28.7021|-99.8290||2700 US-83|Crystal City|TX|78839
+o121822105754083|Tabernacle of Faith|28.8878|-99.0888|||Pearsall|TX|78061|(830) 444-6039
+o122470447115754|Templo Monte De Sion|28.8954|-99.0988|||Pearsall|TX|78061|(210) 725-4881||||es
+o122666002452543|Youth Liberty Christian Ministries|28.4359|-99.2340||103 N Front St|Cotulla|TX|78014||https://www.nonprofitfacts.com/TX/Liberty-Christian-Ministry-Center.html
+o127054910974295|Mission de la Fe|28.7728|-99.1349||256 Co Rd 4402|Dilley|TX|78017
+o128842747908814|Iglesia Metodista Unida Swindall|28.6826|-99.8278||600-698 N 1st Ave|Crystal City|TX|78839|(830) 513-3734||||es
+o131449394331202|Home of Living Faith Inc.|28.6846|-99.8247||616 E Valverde St|Crystal City|TX|78839|(830) 448-9050
+o134448349024812|Encinal Community Church|28.0393|-99.3523|nondenom|102 Sunrise St|Encinal|TX|78019|(956) 236-2661
+o136072399297626|First Baptist Church|28.8903|-99.0931|baptist|204 S Walnut St|Pearsall|TX|78061|(830) 334-2363|http://fbcpearsall.org/
+o139300288723484|San Pablo United Methodist Church|28.8968|-99.0996|methodist|421 W Trinity St|Pearsall|TX|78061|(830) 334-3885|https://www.umc.org/find-a-church/church
+o153777290768649|Apostolic Missionary Church|28.6950|-99.8486|pentecostal|911 Cometa Rd|Crystal City|TX|78839|(830) 968-1031
+o155773627984688|First Baptist Church of Big Wells|28.5748|-99.5709|baptist|1711 Medina Ave|Big Wells|TX|78830|(830) 457-2350|http://firstbaptistnorthadams.org/
+o158758417690139|St. Micheals Catholic Church Big Wells Texas|28.5720|-99.5692|catholic||Big Wells|TX
+o161769553482958|Discipleship Community Church|28.0428|-99.3586|nondenom|400 Sunset Blvd|Encinal|TX|78019|(956) 635-4098
+o164538109549358|Iglesia Bautista Nueva Vida|28.8928|-99.1076|baptist|211 S Woodlawn St|Pearsall|TX|78061|(830) 334-2290||||es
+o170516504398201|Dilley First Methodist Church|28.6700|-99.1720|methodist|122 W Miller St PO Drawer Q|Dilley|TX|78017|(830) 965-1111
+o18061161331220|The Shepherd's Flock Christian Church|28.8891|-99.0924||308 S Pecan St|Pearsall|TX|78061|(830) 542-2325|http://www.shepherdsflock.com
+o188335614622417|First United Methodist Church|28.5240|-99.8610|methodist|602 W Nopal St|Carrizo Springs|TX|78834|(830) 876-2375|http://www.umc.org/
+o198056875518066|Primera Iglesia Bautista Crystal City|28.6795|-99.8263|baptist|N 2nd Ave|Crystal City|TX|78839|(830) 854-2211||||es
+o201690037314245|Bethania United Methodist Church|28.6708|-99.1666|methodist|307 N Meerscheidt St|Dilley|TX|78017|(830) 326-1985
+o205205952476848|Resurgent Life Church|28.4406|-99.2346||406 N Main St|Cotulla|TX|78014
+o205555016452010|Templo Calvario|28.8938|-99.0944||218 N Oak St|Pearsall|TX|78061|(830) 317-7212||||es
+o208949791471229|St Patrick's Catholic Church in Batesville|28.9501|-99.6181|catholic||Batesville|TX
+o209196494396422|Templo Lirio De Los Valles|28.8958|-99.1093||405 S Garcia St|Pearsall|TX|78061|(830) 334-4934||||es
+o209905527314476|Macedonia Baptist Mission|28.5236|-99.8581|baptist|412 N 3rd St|Carrizo Springs|TX|78834|(830) 876-8646
+o216458642357545|Holy Trinity Episcopal Church|28.5255|-99.8709|episcopal|1807 Pena St|Carrizo Springs|TX|78834||https://www.dwtx.org
+o216904553540406|Templo El Olivar|28.8996|-99.1064|pentecostal|203 N Tafolla St|Pearsall|TX|78061|(830) 334-2825||||es
+o224408919831637|First Assembly of God|28.5283|-99.8738|pentecostal|104 N 23rd St|Carrizo Springs|TX|78834|(210) 854-3777
+o231773316000754|Church of Christ|28.8898|-99.0864|churchofchrist|1106 E Colorado St|Pearsall|TX|78061|(830) 334-3922|http://www.church-of-christ.org
+o232713653085902|Primera Iglesia Bautista Belen|28.6707|-99.1723|baptist|201 W White St|Dilley|TX|78017|(830) 965-4030|http://bbcdilley.com|||es
+o233924024366765|Asherton Baptist Mission|28.4411|-99.7637|baptist|1002 Forest St|Asherton|TX|78827|(830) 322-8481|http://bpnews.net/
+o260409921580668|St. Timothy's Episcopal Church|28.4369|-99.2482|episcopal|305 Choctaw Ave|Cotulla|TX|78014|(830) 879-2239
+o261871800381645|The Tab on Main St.|28.6710|-99.1700||216 N Main St|Dilley|TX|78017|(830) 658-3150|http://www.tabernaclesa.org/dilley-location
+o30426435112263|Gilgal House of Prayer|28.6868|-99.8239||722 E Crockett St|Crystal City|TX|78839|(830) 448-5381|https://www.rccgcrystalcity.org/
+o3432007784132|First Assembly of God|28.8904|-99.0871|pentecostal|1015 E Colorado St|Pearsall|TX|78061|(830) 334-4931|http://www.ag.org/
+o37671933562826|Read the Red Prayer Ministry So Tx|28.8912|-99.1010||302 S Apple St|Pearsall|TX|78061
+o43303384129007|Church of God 7th Day Artesia Wells Texas|28.2803|-99.2853|pentecostal|149 N Magnolia St|Big Wells|TX|78830|(830) 876-8467|http://cog7.org/
+o46077723006703|Pearsall Methodist Church|28.8889|-99.0935|methodist|507 E San Antonio St|Pearsall|TX|78061|(830) 334-9494|http://www.p1mchurch.org/
+o50277967622697|Prevailing Word Church|28.4317|-99.2354||419 S Main St|Cotulla|TX|78014|(830) 879-4777|https://www.prevailingwordchurchcotulla.org
+o5743323884340|First Baptist Church|28.6687|-99.1731|baptist|201 W Hugo St|Dilley|TX|78017|(830) 965-1013|http://www.fbcdilley.com/
+o75706611502380|Living Faith Family Worship Church|28.4357|-99.2193||651 Guadalupe St|Cotulla|TX|78014|(830) 322-7277|http://www.lffwc.org/
+o90032720049836|Templo Emanuel|28.6783|-99.8322||301 W Uvalde St|Crystal City|TX|78839|(830) 374-2526||||es
+o9541268138843|Primera Iglesia Bautista|28.4291|-99.2300|baptist|104 SW Lane St|Cotulla|TX|78014|(830) 879-3119||||es
 r11509102|First United Methodist Church|28.4364|-99.2365|methodist|302 North Center Street|Cotulla|TX|78014
-w1012928026|Sacred Heart Catholic Church|28.4330|-99.2348|catholic|307 South Main Street|Cotulla|TX|78014|(830) 879-2658
-w1116400230|St Peter Lutheran Church|28.8919|-99.0887|lutheran|819 East Brazos Street|Pearsall|TX|78061||https://www.stpeterpearsall.org/
-w1531385525|Immaculate Conception Catholic Church|28.4485|-99.7629|catholic|579 Crocket Street|Asherton|TX|78827|(830) 468-3343
+w1012928026|Sacred Heart Catholic Church|28.4330|-99.2348|catholic|307 South Main Street|Cotulla|TX|78014|(830) 879-2658|http://dioceseoflaredo.org
+w1116400230|St Peter Lutheran Church|28.8919|-99.0887|lutheran|819 East Brazos Street|Pearsall|TX|78061|(830) 334-2336|https://www.stpeterpearsall.org/
+w1531385525|Immaculate Conception Catholic Church|28.4485|-99.7629|catholic|579 Crocket Street|Asherton|TX|78827|(830) 468-3343|https://discovermass.com/church/immaculate-conception-asherton-tx
 w1531387089|Our Lady of Guadalupe Catholic Church|28.5302|-99.8581|catholic|1003 North 6th Street|Carrizo Springs|TX|78834|(830) 876-2239
-w1531529119|Sacred Heart Catholic Church|28.6826|-99.8296|catholic|115 East Kinney Street|Crystal City|TX|78839|(830) 374-3148
+w1531529119|Sacred Heart Catholic Church|28.6826|-99.8296|catholic|115 East Kinney Street|Crystal City|TX|78839|(830) 374-3148|http://www.sacredheartowatonna.org
 w1531778527|Saint Patrick Catholic Church|28.9495|-99.6187|catholic|470 Old Lomavista Road|Batesville|TX|78829|(830) 365-4107
-w1531780148|Saint Michael Catholic Church|28.5709|-99.5694|catholic|250 Commerce Street|Big Wells|TX|78830|(830) 483-5207
+w1531780148|Saint Michael Catholic Church|28.5709|-99.5694|catholic|250 Commerce Street|Big Wells|TX|78830|(830) 483-5207|https://www.dioceseoflaredo.org
 w1531782594|Saint Henry Catholic Church|28.3432|-99.6144|catholic|19894 US 83|Catarina|TX|78836|(830) 468-3343
-w1532133339|Saint Joseph Catholic Church|28.9474|-99.8519|catholic|620 West Benson Street|La Pryor|TX|78872|(830) 365-4107
-w1555352669|Saint Joseph Catholic Church|28.6719|-99.1672|catholic|114 East Frio Street|Dilley|TX|78017|(830) 965-2080
-w755537253|First Baptist Church|28.4374|-99.2357|baptist|201 Frio Street|Cotulla|TX|78014
+w1532133339|Saint Joseph Catholic Church|28.9474|-99.8519|catholic|620 West Benson Street|La Pryor|TX|78872|(830) 365-4107|http://www.dioceseoflaredo.org/
+w1555352669|Saint Joseph Catholic Church|28.6719|-99.1672|catholic|114 East Frio Street|Dilley|TX|78017|(830) 965-2080|https://www.vatican.va/content/vatican/en.html
+w755537253|First Baptist Church|28.4374|-99.2357|baptist|201 Frio Street|Cotulla|TX|78014|(830) 879-3615|https://www.fbccotulla.org/
 w837439280|Immaculate Heart of Mary Catholic Church|28.0408|-99.3588|catholic|400 Santa Fe Street|Encinal|TX|78019|(956) 948-5328
 w839522289|Immaculate Heart of Mary Catholic Church|28.8948|-99.1007|catholic|422 West Brazos Street|Pearsall|TX|78061|(830) 505-7255|https://www.ihmptx.org/en

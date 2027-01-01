@@ -1,47 +1,81 @@
-n12357453395|Grace Bible Church|48.1112|-117.2500|nondenom|762 North Shore Diamond Lake Road|Newport|WA|99156
-n356541315|Spring Valley Church|48.0860|-117.0783|||Newport|WA
+n12357453395|Grace Bible Church|48.1112|-117.2500|nondenom|762 North Shore Diamond Lake Road|Newport|WA|99156|(509) 671-3436|http://www.povn.com/gbc
+n356541315|Spring Valley Church|48.0860|-117.0783|mennonite|4912 Spring Valley Rd|Newport|WA|99156|(509) 447-3588
+o106623629904116|Ione Seventh-Day Adventist Church|48.7417|-117.4270|adventist|707 Houghton St|Ione|WA|99139|(509) 442-4723|http://Ioneadventist.org/
+o113605570863970|Newport Southern Baptist Church|48.1623|-117.0837|baptist|52 Sitton Rd|Newport|WA|99156|(509) 550-5105|http://NewportSBC.org/
+o116354731983442|United Methodist Chruch|48.5358|-117.9030|methodist|930 S Elm St|Colville|WA|99114|(509) 684-4441
+o125133784614495|Metaline Falls Assembly Of God|48.8615|-117.3734|pentecostal|216 S Grandview Ave|Metaline Falls|WA|99153|(509) 446-2200|https://metaline-falls-assembly-of-god.hub.biz/
+o151103382251033|Chewelah Evangelical Free Church|48.2882|-117.7193||2211 Sand Canyon Rd|Chewelah|WA|99109|(509) 936-9162|https://chewelahefree.org/
+o151923826039570|Colville Church of Christ|48.5409|-117.8344|churchofchrist|368 Dominion View Rd|Colville|WA|99114|(509) 684-2300|https://www.church24.cc/company-church-christ-in-colville-wa-132226
+o168631365077545|Blessed Hope Baptist Church|48.1828|-117.0429|baptist|301 W Spruce St|Newport|WA|99156|(864) 378-7056|https://www.blessedhopebaptist.org
+o171408511934842|Newport Seventh-day Adventist Church|48.1871|-117.0483|adventist|100 Lilac Ln|Newport|WA|99156|(509) 447-4755|http://newportsda.com/
+o172281421554851|Deer Park Mennonite Church|48.0625|-117.6302|mennonite|3993 Colville Rd|Loon Lake|WA|99148|(509) 233-8029
+o176473800698793|Church of Faith|48.1809|-117.0490||101 S Scott Ave|Newport|WA|99156|(509) 447-5333
+o185063739688875|St Anthony Catholic Church|48.1812|-117.0479|catholic|612 W 1st St|Newport|WA|99156|(509) 747-5810|http://Www.pocoparishes.org/
+o185175686034059|Real Life Ministries Newport|48.1782|-117.0445||420 4th St|Newport|WA|99156|(509) 447-2164|http://www.reallifeselkirk.com/
+o186036525422873|Faith Tabernacle Church|48.5502|-117.9054||103 E 6th Ave|Colville|WA|99114
+o18761853112661|Summit Valley Community Church|48.3073|-117.9786|nondenom|2371 Summit Valley Rd|Addy|WA|99101|(509) 935-4300|http://www.summitvalleycommunitychurch.org
+o196199035234646|Northport Bible Church|48.9156|-117.7832|nondenom|124 5th St|Northport|WA|99157|(509) 732-6665|https://youtube.com/@temperancetaylor-x7z
+o197323972876840|Diamond Lake Seventh-day Adventist Church|48.1240|-117.1920|adventist|326002 Highway 2|Newport|WA|99156|(509) 447-4565|https://www.diamondlakesda.org/
+o209966320413533|Freedom Covenant Global Ministries|48.5463|-117.9055||846 Arden Hill Rd # A|Colville|WA|99114|(509) 684-8700|http://fcgm.org
+o218911483662588|Fusion Ministries|48.5371|-117.8845||851 S Miner St|Colville|WA|99114|(509) 684-5936|https://linktr.ee/colvillegracechurch
+o226085486245002|Lifeline Church|48.5410|-117.8961||760 E Columbia Ave|Colville|WA|99114
+o238615027848862|Iglesia Hispana Adventista de Chewelah|48.2995|-117.7307|adventist|2310 Sand Canyon Rd|Chewelah|WA|99109|(509) 935-6523||||es
+o244973164048967|Springdale Community Church|48.0593|-117.7404|nondenom|420 N Main St|Springdale|WA|99173|(509) 258-7333|http://www.springdalechurch.com
+o270221869408461|Colville Church of God|48.5412|-117.8962|pentecostal|760 E Columbia Ave|Colville|WA|99114|(509) 684-5551|http://ColvilleCOG.com/
+o274563261723568|Peaceful Valley Ministries|48.7413|-117.4191||224 Main St|Ione|WA|99139|(509) 442-3553|http://www.buzzsprout.com/18597
+o277870709693365|Holy Trinity Church|48.5361|-117.8749||2000 E Hawthorne Ave|Colville|WA|99114|(509) 675-7734|http://www.holytrinitykirk.com/
+o29551564877353|Threshold Church - The Church In-Between|48.1800|-117.0460|baptist|517 2nd St|Newport|WA|99156|(509) 447-3846|http://www.thethresholdchurch.com/
+o36375639699509|Vinyard Christian Fellowship|48.5493|-117.8773||184 Degrief Rd|Colville|WA|99114|(509) 685-9272|http://vcfcolville.org
+o44888533830392|Freedom Covenant Church|48.2801|-117.7242||503 N Kruger St|Chewelah|WA|99109|(509) 935-0346
+o58951172199270|Loon Lake Assembly of God|48.0629|-117.6323|pentecostal|4004 Colville Rd|Loon Lake|WA|99148|(509) 233-8915|http://www.loonlakeag.org
+o69094969176590|Parkside Church|48.1818|-117.0599||1428 1st St|Newport|WA|99156|(208) 263-2676|https://www.parksidechurch.org/
+o74631449460134|New Hearts 4 Christ|48.0791|-117.1063||6561 Spring Valley Rd|Newport|WA|99156|(360) 731-7078|http://www.newhearts4christ.com/
+o82748879673110|Chewelah U.C.C.|48.2784|-117.7151||10 E Webster Ave|Chewelah|WA|99109|(509) 935-8046|http://www.chewelahucc.org
+o93885280882721|Thompson Kathleen Rev|48.5154|-117.9008||203 Highway 395 S|Colville|WA|99114|(509) 685-0512
+o94564654405663|The New Testament Church of Newport|48.1473|-117.1251||56 Woodstock Dr|Newport|WA|99156|(509) 671-0704
+o94640396947643|New Life Christian Center|48.3451|-117.8340||1472 Highway 395 S|Addy|WA|99101|(509) 935-4369|https://www.nlccaddy.com
 w1090366000|Greater Grace|48.4615|-117.8821|||Colville|WA
-w1193264765|Pend Oreille Bible Church|48.3335|-117.2934|nondenom|402 River Rd|Cusick|WA|99119||||w
+w1193264765|Pend Oreille Bible Church|48.3335|-117.2934|nondenom|402 River Rd|Cusick|WA|99119|(509) 445-3123|https://www.vmchurches.org/c/pend-oreille-bible-church/||w
 w1227821287|Momentum Church|48.5369|-117.8995|pentecostal||Colville|WA
-w1228054001|Hope Vineyard|48.5492|-117.8773|nondenom||Colville|WA
-w241569219|Seventh-day Adventist Church|48.9135|-117.7869|adventist||Northport|WA
+w1228054001|Hope Vineyard|48.5492|-117.8773|nondenom|184 Degrief Rd|Colville|WA|99114|(509) 685-9272|http://www.hopevineyardcolville.org/
+w241569219|Seventh-day Adventist Church|48.9135|-117.7869|adventist|714 Center Ave|Northport|WA|99157|(509) 732-0254|http://www.northportsda.com/
 w241569220|Presbyterian Church|48.9157|-117.7834|presbyterian||Northport|WA
 w241569221|First Baptist Church-Northport|48.9117|-117.7862|baptist||Northport|WA
-w257151011|Ione Baptist Church|48.7411|-117.4168|baptist||Ione|WA
+w257151011|Ione Baptist Church|48.7411|-117.4168|baptist|124 Main St|Ione|WA|99139|(509) 442-3610|http://www.wachovia.com
 w257151019|First Congregational Church|48.7413|-117.4177|ucc||Ione|WA
 w257177338|St. John Episcopal Church|48.5360|-117.8749|episcopal||Colville|WA
-w257177345|Grace Evangelical Free Church|48.5372|-117.8844|||Colville|WA
-w257177882|First Baptist Church|48.5360|-117.8980|baptist||Colville|WA
-w257192882|Colville Community Church|48.5358|-117.9030|nondenom||Colville|WA
-w260877898|Chewelah Baptist Church|48.2765|-117.7188|baptist||Chewelah|WA
-w260877900|Faith Community Church|48.2788|-117.7200|nondenom||Chewelah|WA
-w260877901|Abundant Life Fellowship|48.2778|-117.7148|||Chewelah|WA
+w257177345|Grace Evangelical Free Church|48.5372|-117.8844|nondenom|851 S Miner St|Colville|WA|99114|(509) 684-5936|https://linktr.ee/colvillegracechurch
+w257177882|First Baptist Church|48.5360|-117.8980|baptist|915 S Cedar St|Colville|WA|99114|(509) 684-4394|http://youtube.com/@FirstBaptistColville/streams
+w257192882|Colville Community Church|48.5358|-117.9030|nondenom|930 S Elm St #2600|Colville|WA|99114|(509) 684-4441|http://www.buzzsprout.com/55743
+w260877898|Chewelah Baptist Church|48.2765|-117.7188|baptist|210 W Main Ave|Chewelah|WA|99109|(509) 935-8385|http://www.chewelahbaptist.org/
+w260877900|Faith Community Church|48.2788|-117.7200|nondenom|313 W Colville Ave|Chewelah|WA|99109|(509) 936-2732|https://chewelahfcc.weebly.com/
+w260877901|Abundant Life Fellowship|48.2778|-117.7148||203 N 2nd St E|Chewelah|WA|99109|(509) 935-8029|http://abundantlifefellowship.weebly.com
 w260877902|United Church of Christ|48.2784|-117.7150|ucc||Chewelah|WA
-w302685522|Arden Faith Baptist Church|48.4552|-117.8907|baptist||Colville|WA
-w302688757|Seventh-Day Adventist Church|48.5317|-117.8960|adventist||Colville|WA
-w302772001|St Josephs Catholic Church|48.8596|-117.3749|catholic||Metaline Falls|WA
-w304833291|First Congregational United Church of Christ|48.5457|-117.9019|ucc||Colville|WA
-w304854093|Church of the Nazarene|48.5431|-117.9018|nazarene||Colville|WA
-w304854094|St Paul Lutheran Church|48.5404|-117.9034|lutheran||Colville|WA
-w305072141|Dalkena Community Church|48.2481|-117.2389|nondenom||Cusick|WA
-w507709972|American Lutheran Church|48.1735|-117.0703|lutheran||Newport|WA
-w815743010|Immaculate Conception|48.5469|-117.9007|catholic||Colville|WA
-w863646018|Country Church of the Open Bible|48.0180|-117.2961|||Deer Park|WA
+w302685522|Arden Faith Baptist Church|48.4552|-117.8907|baptist|673 Arden Hill Rd|Colville|WA|99114||https://greatergracebaptistchurch.com/
+w302688757|Seventh-Day Adventist Church|48.5317|-117.8960|adventist|138 E Cedar Loop|Colville|WA|99114|(509) 684-5845|http://colvilleforchrist.com
+w302772001|St Josephs Catholic Church|48.8596|-117.3749|catholic|406 Park St|Metaline Falls|WA|99153|(509) 446-2651|https://www.pocoparishes.org
+w304833291|First Congregational United Church of Christ|48.5457|-117.9019|ucc|205 N Maple St|Colville|WA|99114|(509) 936-1756|https://www.ucc.org/church/first-congregational-ucc-23
+w304854093|Church of the Nazarene|48.5431|-117.9018|nazarene|368 E Astor Ave|Colville|WA|99114|(509) 684-3444|https://www.colvillenazarene.org/
+w304854094|St Paul Lutheran Church|48.5404|-117.9034|lutheran|295 E Dominion Ave|Colville|WA|99114|(509) 684-2432|http://www.stpaulcolville.org/
+w305072141|Dalkena Community Church|48.2481|-117.2389|nondenom|425961 State Rte 20|Cusick|WA|99180|(509) 447-3687|http://www.dalkena.com
+w507709972|American Lutheran Church|48.1735|-117.0703|lutheran|332801 US-2|Newport|WA|99156|(509) 447-4338|http://americanlutheranchurch.net/
+w815743010|Immaculate Conception|48.5469|-117.9007|catholic|320 N Maple St|Colville|WA|99114|(509) 684-6223|http://www.dioceseofspokane.org/parish_colville_ic.php
+w863646018|Country Church of the Open Bible|48.0180|-117.2961||40015 N Collins Rd|Deer Park|WA|99009|(509) 292-8770|http://www.ccob.life
 w877264161|Riverview Bible Camp|48.4734|-117.3040|||Cusick|WA
 w881082996|Holy Ghost Catholic Church|48.1754|-117.7239|catholic||Valley|WA
-w881083001|Valley Bible Church|48.1780|-117.7257|nondenom||Valley|WA
-w881154156|St Mary of the Rosary|48.2760|-117.7112|catholic||Chewelah|WA
-w881180956|St Paul Lutheran Church|48.2772|-117.7175|lutheran||Chewelah|WA
+w881083001|Valley Bible Church|48.1780|-117.7257|nondenom|3061 Pine St|Valley|WA|99181|(509) 937-4700|http://www.valleybiblelivingfaith.com
+w881154156|St Mary of the Rosary|48.2760|-117.7112|catholic|502 E Main Ave|Chewelah|WA|99109|(509) 935-8028|http://chewelahcatholic.org/
+w881180956|St Paul Lutheran Church|48.2772|-117.7175|lutheran|110 N 2nd St W|Chewelah|WA|99109|(509) 935-6311
 w881487963|New Beginnings Church|48.0630|-117.6325|||Springdale|WA
 w881709389|3 Angels Historic Church|48.0605|-117.6186|||Springdale|WA
-w881709438|Lakeside Church of the Nazarene|48.1068|-117.6147|nazarene||Springdale|WA
-w883690147|Crossroads Community Church|48.1567|-117.6932|nondenom||Valley|WA
+w881709438|Lakeside Church of the Nazarene|48.1068|-117.6147|nazarene|3754 N Deer Lake Rd|Springdale|WA|99148|(509) 233-9176|http://www.lakesidenaz.org/
+w883690147|Crossroads Community Church|48.1567|-117.6932|nondenom|3130 Church Rd|Valley|WA|99181|(509) 651-5698|http://www.crossroads-community.org/
 w883690150|Saint Joseph Catholic Church|48.1529|-117.6928|catholic||Valley|WA
-w900149671|Our Lady of Sorrows|48.3452|-117.2717|catholic||Cusick|WA
-w905611587|Peacefull Valley Church|48.0507|-117.3394|||Deer Park|WA
+w900149671|Our Lady of Sorrows|48.3452|-117.2717|catholic|1981 LeClerc Rd N|Cusick|WA|99119
+w905611587|Peacefull Valley Church|48.0507|-117.3394||201 Allen Rd|Deer Park|WA|99009|(509) 292-8584|https://www.peacefulvalley.church/
 w905636747|Foothills Mission Church|48.0146|-117.3382|||Deer Park|WA
 w922806891|Colville Free Methodist Church|48.5442|-117.9025|methodist|111 South Elm Street|Colville|WA
-w931108609|Colville Christian Church|48.5371|-117.8889||828 South Summit Street|Colville|WA
+w931108609|Colville Christian Church|48.5371|-117.8889|methodist|828 South Summit Street|Colville|WA|99114|(509) 684-4361|http://www.colvillefree.com/
 w931108611|Colville Valley Baptist Church|48.5369|-117.8901|baptist|1221 East Hawthorne|Colville|WA
-w955063658|House of the Lord|48.1715|-117.0308||754 Silver Birch Lane|Oldtown|ID
+w955063658|House of the Lord|48.1715|-117.0308||754 Silver Birch Lane|Oldtown|ID|83822|(208) 437-2032|http://hotl.church/
 w970183550|Metaline Falls Congregational United Church of Christ|48.8626|-117.3736|ucc|101 West 5th Avenue|Metaline Falls|WA

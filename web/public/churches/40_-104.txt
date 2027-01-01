@@ -1,28 +1,87 @@
-n3782907503|Brush United Methodist Church|40.2565|-103.6397|methodist||Brush|CO
-n3782907516|Trinity Baptist Church|40.2587|-103.6459|baptist||Brush|CO
-n3782927030|Church of Christ|40.2560|-103.6292|churchofchrist||Brush|CO
-n3782927035|Calvary Assembly of God|40.2570|-103.6320|pentecostal||Brush|CO
+n3782907503|Brush United Methodist Church|40.2565|-103.6397|methodist|1701 Edmunds St|Brush|CO|80723|(970) 842-2522|http://brushumc.org/
+n3782907516|Trinity Baptist Church|40.2587|-103.6459|baptist|345 Princeton St|Brush|CO|80723|(970) 842-2160|https://www.sbc.net/
+n3782927030|Church of Christ|40.2560|-103.6292|churchofchrist|810 Edmunds St|Brush|CO|80723|(970) 842-2655|http://www.church-of-christ.org/
+n3782927035|Calvary Assembly of God|40.2570|-103.6320|pentecostal|1012 Eaton St|Brush|CO|80723|(970) 842-4879|http://harvestagbrush.org/
 n3782927052|New Hope Community Church|40.2585|-103.6307|nondenom||Brush|CO
 n3784180193|Church of the Nazarene|40.2585|-103.6250|nazarene||Brush|CO
-n3784180194|Bethlehem Lutheran Church|40.2596|-103.6270|lutheran||Brush|CO
+n3784180194|Bethlehem Lutheran Church|40.2596|-103.6270|lutheran|603 Custer St|Brush|CO|80723|(970) 842-2246|https://www.youtube.com/@BethlehemLutheranBrush
 n3784229917|The Gathering Place|40.2552|-103.6196|||Brush|CO
-n3785782253|Rankin Presbyterian Church|40.2581|-103.6237|presbyterian||Brush|CO
-n3785787611|Immanuel Congregational Church|40.2596|-103.6207|ucc||Brush|CO
-n8244219263|Peetz Community Church|40.9635|-103.1140|methodist|529 Logan Street|Peetz|CO|80747|(970) 334-2312
+n3785782253|Rankin Presbyterian Church|40.2581|-103.6237|presbyterian|420 Clayton St|Brush|CO|80723|(970) 842-2349
+n3785787611|Immanuel Congregational Church|40.2596|-103.6207|ucc|209 Everett St|Brush|CO|80723|(970) 842-5904|https://www.eventseeker.com/venue/820117-german-evangelical-immanuel-congregational-church-brush
+n8244219263|Peetz Community Church|40.9635|-103.1140|methodist|529 Logan Street|Peetz|CO|80747|(970) 334-2312|http://faithstreet.com
+o101494807530919|Grace Without Measure|40.5951|-103.2268||18710 US-6|Sterling|CO|80751
+o101587263170668|Faith United Methodist Church|40.6422|-103.1956|methodist|230 Williams Pl|Sterling|CO|80751|(970) 522-0140|https://linktr.ee/faithcornerstonesterling
+o10527758187109|Young Disciples International|40.2502|-103.8067||300 Deuel St|Fort Morgan|CO|80701|(970) 236-1314|http://www.youngdisciples.org/
+o106163548905744|Prince of Peace Episcopal Church|40.6224|-103.2134|episcopal|201 Phelps St|Sterling|CO|80751|(970) 522-0539|http://www.princeofpeacesterling.org/
+o108542834324359|New Life Worship Center|40.2566|-103.8012|pentecostal|730 Main St|Fort Morgan|CO|80701||https://www.upci.org/home
+o112914047046628|Redeemer Community Church of Sterling|40.6217|-103.2145|nondenom|230 Lincoln St|Sterling|CO|80751|(970) 425-6025|http://www.redeemersterling.org/
+o114373183180108|Lutheran Church of Our Redeemer|40.2539|-103.8154|lutheran|1100 W Platte Ave|Fort Morgan|CO|80701|(970) 867-8432|http://www.lcorelca.org/
+o11458194464054|Sterling Church of the Nazarene|40.6446|-103.2019|nazarene|1600 Sidney Ave|Sterling|CO|80751|(970) 522-2601|https://www.sterlingnazarene.org/
+o117676745999761|Wildwood Bible Church|40.4852|-103.3539|nondenom|406 Colorado Ave|Merino|CO|80741|(720) 206-7013
+o127166784284080|First English Lutheran Church|40.6131|-103.2219|lutheran|701 Fairhurst St|Sterling|CO|80751|(970) 522-5142|http://www.firstenglish701.org/main/
+o127556529815914|Freedom Outreach Church IMN|40.6411|-103.2028||1309 Sidney Ave|Sterling|CO|80751|(970) 522-1368|https://www.timhinesministries.com/event/2018/6/freedom-outreach-sterling-co
+o136331961164215|Trinity Lutheran Church|40.2579|-103.7914|lutheran|800 Sherman St|Fort Morgan|CO|80701|(970) 867-5721|http://www.trinitylutheranfortmorgan.com
+o142682440172861|Akron United Methodist Church|40.1613|-103.2130|methodist|101 W 3rd St|Akron|CO|80720|(970) 345-2338|http://umc.org/
+o147011051207188|Last Chance Church, Colorado|40.2210|-103.3785||16500 US-34|Akron|CO|80720
+o148955498697644|First Christian Church|40.2528|-103.8040|disciples|225 W Bijou Ave|Fort Morgan|CO|80701|(970) 867-6994|http://fcclife.me/
+o155148495492625|Fort Morgan Adventist Bilingual Church|40.2556|-103.8040|adventist|700 Meeker St|Fort Morgan|CO|80701|(970) 867-8840|http://fortmorganco.adventistchurch.org/
+o160464906895668|Berean Bible Church|40.2515|-103.8032|nondenom|211 W Beaver Ave|Fort Morgan|CO|80701|(970) 380-6867|http://bereanbiblechurchfm.com/
+o162370155934692|United Presbyterian Church|40.2609|-103.7854|presbyterian|1300 E Riverview Ave|Fort Morgan|CO|80701|(970) 867-2914|http://www.upfmchurch.com/
+o16791445175445|Calvary Baptist Church|40.6281|-103.2222|baptist|302 N 8th Ave|Sterling|CO|80751|(970) 522-9982
+o169774986901538|Peace Evangelical Lutheran Church|40.1619|-103.2023|lutheran|322 Gum Ave|Akron|CO|80720|(970) 345-2372|https://peaceevangelicallutheranakron.churchfoyer.com
+o174468378336038|First Baptist Church|40.2550|-103.8011|baptist|618 Main St|Fort Morgan|CO|80701|(970) 867-7383|http://www.abc-usa.org
+o1760490193583|Akron Foursquare Church|40.1593|-103.2012|pentecostal|901 E 1st St|Akron|CO|80720|(970) 345-2783|http://www.akronfoursquarechurch.org/
+o17675815478963|Lighthouse Baptist Church|40.6407|-103.2020|baptist|480 Logan St|Sterling|CO|80751|(970) 522-7226|http://www.lighthousebaptiststerling.org/
+o177345918546097|The Rock Assembly of God|40.6173|-103.2173|pentecostal|415 Beattie St|Sterling|CO|80751|(970) 522-2205|https://www.therockag.org/
+o177997446337268|Peace Lutheran Church|40.6126|-103.2255|lutheran|1404 S 9th Ave|Sterling|CO|80751|(970) 522-3408|http://www.peacelutheran.net
+o183496012712408|Grace Bible Church|40.2596|-103.6210|nondenom|209 Everett St|Brush|CO|80723|(970) 768-0333|http://www.grace-bc.com/
+o183883541962425|The Body of Christ Fellowship|40.5950|-103.2270||18701 US-6|Sterling|CO|80751||https://theboc.church/
+o187931731404198|United Body of Christ|40.2566|-103.8012||730 Main St|Fort Morgan|CO|80701|(307) 399-7277|https://theuboc.church/
+o19585761007724|Calvary Baptist Church|40.2610|-103.8000|baptist|1120 State St|Fort Morgan|CO|80701|(970) 867-2616|https://calvarybaptistchurchoffortmorgancolorado.wordpress.com/
+o198669195368326|Christ's Church of Morgan County|40.2510|-103.8000||330 State St|Fort Morgan|CO|80701|(970) 380-3442|https://open.spotify.com/show/1buY2zWgWHtsqii4JVNSLY
+o210542653421420|Emmanuel Baptist Church|40.6284|-103.2391|baptist|300 Ball Park Rd|Sterling|CO|80751|(970) 522-1440|http://www.ebc-online.org/
+o218500105705004|First Baptist Church|40.1618|-103.2015|baptist|875 E 3rd St|Akron|CO|80720|(970) 345-2385|http://fbcakron.com/
+o22104120984670|Iglesia De Cristo Nuevo Amanecer|40.2542|-103.8712|pentecostal|14851 US Highway 34|Fort Morgan|CO|80701|(970) 768-2782||||es
+o229961044745848|Elevating Life Church|40.2304|-103.8107||16756 County Road 18|Fort Morgan|CO|80701|(970) 867-7383|http://www.elevatingLifechurch.com/
+o231585761932734|Trinity Lutheran Church|40.1603|-103.2098|lutheran|202 Birch Ave|Akron|CO|80720|(970) 345-2303|http://www.trinitylutheranchurch.com
+o232617882509982|All Saints Lutheran Church|40.2542|-103.6437|lutheran|122 Hospital Rd|Brush|CO|80723|(970) 842-2861|https://www.ebenezer-cares.org/index.php
+o234592569840401|Berean Church|40.6181|-103.2411||12527 County Road 37|Sterling|CO|80751|(970) 522-1471|http://sterlingberean.org/
+o235578635886382|First Christian Church|40.6347|-103.2006|disciples|100 Broadway St|Sterling|CO|80751|(970) 522-3353|http://fccsterling.com/
+o239183544068940|Sterling Foursquare Church|40.6296|-103.2085|pentecostal|427 N 5th St #3316|Sterling|CO|80751|(970) 522-1154|http://www.sterlingfoursquare.com/
+o253407771868399|Platte Valley Baptist Church|40.2522|-103.7217|baptist|22750 US-34|Fort Morgan|CO|80701|(970) 867-2736|http://www.plattevalleybaptistchurch.org/
+o255475976897329|First Presbyterian Church|40.1609|-103.2114|presbyterian|282 Ash Ave|Akron|CO|80720|(970) 345-6535|https://www.firstprescos.org
+o258480692104023|Shepherd of the Plains Lutheran|40.2551|-103.8032|lutheran|629 Ensign St|Fort Morgan|CO|80701|(970) 867-5500|https://www.shepherdoftheplainslutheranchurch.com/
+o258922634158615|Living Word Church|40.6318|-103.2215||605 N 7th Ave|Sterling|CO|80751|(970) 380-4039|http://www.livingwordsterling.com/
+o264270556282924|Santa Helena, Church|40.2618|-103.8021|catholic||Fort Morgan|CO
+o273458208932863|Trinity Lutheran Church and Early Education Center|40.6297|-103.2218|lutheran|732 Clark St|Sterling|CO|80751|(970) 522-5942|http://www.trinitylutheransterling.org/
+o275900949762103|Saint Charles Episcopal Church|40.2584|-103.7959|episcopal|505 E 8th Ave|Fort Morgan|CO|80701|(970) 867-6228|http://www.stcharlesthemartyr.org/
+o279974327496796|Life Fellowship|40.2580|-103.7735||17723 Co Rd 20|Fort Morgan|CO|80701|(970) 867-7367|http://www.lifefellowshipch.com/
+o29259417729257|Snyder Bible Church|40.3286|-103.5966|nondenom|22622 Fisher Ave|Snyder|CO|80750|(970) 842-2040|http://snyderbible.com/
+o30716124048892|Nueva Creacion Four Square Church|40.2472|-103.7868||929 E Burlington Ave|Fort Morgan|CO|80701|(970) 867-1089
+o35416903260464|Living Waters Ekklesia|40.2967|-103.9077||20405 County Road 13|Fort Morgan|CO|80701|(970) 405-8328|https://livwe.churchcenter.com/
+o45657468985416|Christ Congregational Church|40.2565|-103.8025|ucc|730 Ensign St|Fort Morgan|CO|80701|(970) 867-3992|http://www.ucc.org
+o4726629692220|New Life Apostolic Outreach|40.6311|-103.2017|pentecostal|232 King St|Sterling|CO|80751|(970) 522-3988
+o4868793453724|Brush Church of the Nazarene|40.2543|-103.6544|nazarene|26150 US-34|Brush|CO|80723|(970) 768-6709|http://www.nazarene.org/
+o54619298916717|First Baptist Church Sterling|40.6170|-103.2232|baptist|915 S 8th Ave|Sterling|CO|80751|(970) 522-9002|https://www.youtube.com/channel/UCD-h4y2GAkuojM2LbuBmgoA
+o69437092808347|The Colony Worship Center|40.2629|-103.8191||County Rd 17.6|Fort Morgan|CO|80701|(970) 867-7874
+o72201645930336|Immanuel Evangelical Church|40.2566|-103.8057||318 W 7th Ave|Fort Morgan|CO|80701|(970) 867-5937|http://www.iechurch.org/
+o75044587875346|Sterling Seventh Day Adventist Church|40.6219|-103.2148|adventist|230 Lincoln St|Sterling|CO|80751|(970) 466-1661|http://www.sterling23.adventistchurchconnect.org
+o86539171910478|Comunidad Cristiana Fe y RestauraciÃ³n|40.6305|-103.2032||630 N 3rd St|Sterling|CO|80751|(720) 435-3128
+o99430620354515|Zion Congregational Church|40.6275|-103.2095|ucc|432 Chestnut St|Sterling|CO|80751|(970) 522-0817|https://faithlife.com/zion-congregational-church/activity
 r15417119|St. Francis Catholic Church|40.3480|-103.9693|catholic|801 Warren Street|Weldona|CO|80653|(970) 867-2885|https://www.sthelenachurch.org/|Su 07:00
-w1092507860|Morgan Church of the Nazarene|40.2571|-103.8040|nazarene||Fort Morgan|CO
-w1134704129|St. Anthony Catholic Chuch|40.6211|-103.2109|catholic||Sterling|CO
+w1092507860|Morgan Church of the Nazarene|40.2571|-103.8040|nazarene|221 W 7th Ave|Fort Morgan|CO|80701|(970) 867-3305|http://MorNaz.org/
+w1134704129|St. Anthony Catholic Chuch|40.6211|-103.2109|catholic|326 S 3rd St|Sterling|CO|80751|(970) 522-6422|http://saintanthonyssterling.org/
 w1305494586|Saint Joseph Catholic Church|40.1645|-103.2190|catholic|551 West 6th Street|Akron|CO|80720|(970) 345-6996|https://www.stmarybrush.org/
 w1415824313|Saint John Catholic Church|40.6046|-103.6673|catholic|41629 Granite Avenue|Stoneham|CO|80754|(970) 842-2216|https://www.stmarybrush.org/
 w1415826281|Sacred Heart Catholic Church|40.9634|-103.1128|catholic|621 Logan Street|Peetz|CO|80747|(970) 522-6422|https://www.saintanthonyssterling.org/
 w1432687196|New Raymer Community Church|40.6114|-103.8439|nondenom|||CO
 w1573498382|The Sanctuary|40.2565|-103.8732||14587 US Highway 34|Fort Morgan|CO|||https://www.facebook.com/SanctuaryFollowers/
-w1594801380|Chapel of the Plains|40.6091|-103.6666||41921 Marble Avenue|Stoneham|CO|80754
+w1594801380|Chapel of the Plains|40.6091|-103.6666||41921 Marble Avenue|Stoneham|CO|80754|(970) 735-2331|http://www.chapeloftheplains.org/
 w233696604|Antelope Springs Church|40.4645|-103.6002|||Brush|CO|||||w
 w485381630|Merino Faith Tabernacle|40.4848|-103.3525|||Merino|CO
 w676765091|Adena Union Church|40.0304|-103.8853|||Fort Morgan|CO
 w681778985|Saint Mary Catholic Church|40.2589|-103.6492|catholic|340 Stanford Street|Brush|CO|80723|(970) 842-2216|https://www.stmarybrush.org/
-w682036895|Christ United Methodist Church|40.6244|-103.2105|methodist|104 South 4th Street|Sterling|CO|80751
-w682036907|First Presbyterian Church|40.6237|-103.2111|presbyterian|130 South 4th Street|Sterling|CO|80751
+w682036895|Christ United Methodist Church|40.6244|-103.2105|methodist|104 South 4th Street|Sterling|CO|80751|(970) 522-2910|http://christunitedmethodistchurch.org
+w682036907|First Presbyterian Church|40.6237|-103.2111|presbyterian|130 South 4th Street|Sterling|CO|80751|(970) 522-2708|http://www.firstpressterling.org
 w682266467|Saint Helena Catholic Church|40.2571|-103.8136|catholic|917 West 7th Avenue|Fort Morgan|CO|80701|(970) 867-2885|https://www.sthelenachurch.org/
 w755081391|Saint Catherine of Siena Catholic Church|40.7593|-103.0694|catholic|111 South 5th Street|Iliff|CO|80736|(970) 522-6422|https://www.saintanthonyssterling.org/

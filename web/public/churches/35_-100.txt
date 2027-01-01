@@ -15,7 +15,7 @@ n357399675|New Victory Church|35.3062|-99.7001|||Sayre|OK
 n357402235|Pleasant Valley Church|35.6525|-99.0668|||Butler|OK
 n357402616|Prairie View Church|35.5367|-99.2418|||Foss|OK
 n357402619|Prairie View Church|35.3878|-99.5057|||Elk City|OK
-n357402974|Red Star Church|35.8414|-99.4471|||Leedey|OK
+n357402974|Red Star Church|35.8414|-99.4471|mennonite|8097 N 1990 Rd|Leedey|OK|73654|(580) 488-3330
 n357405223|Spring Creek Church|35.1465|-99.5717|||Carter|OK
 n357407305|Vicksburg Church|35.7114|-99.0217|||Custer City|OK
 n357409248|Zion Church|35.2053|-99.4437|||Carter|OK
@@ -24,42 +24,101 @@ n357411268|United Pentecostal Church|35.8131|-99.8712|pentecostal||Reydon|OK
 n357413552|Colter Church|35.5587|-99.3056|||Hammon|OK
 n357457699|United Church|35.3926|-99.3804|||Elk City|OK
 n357457717|Faith Chapel|35.4123|-99.4606|||Elk City|OK
-n357457722|Grandview Church|35.4214|-99.4343|||Elk City|OK
+n357457722|Grandview Church|35.4214|-99.4343||1220 N Pioneer Rd|Elk City|OK|73644|(580) 225-7742|http://www.grandviewchurch.net
 n357458003|Seventh Day Adventist Church|35.3676|-99.4187|adventist||Elk City|OK
-n357460611|Baptist Church|35.6136|-99.6698|baptist||Cheyenne|OK
-n357464661|Christ Lutheran Church|35.4128|-99.4165|lutheran||Elk City|OK
-n357464666|Church of the Nazarene|35.4089|-99.4143|nazarene||Elk City|OK
+n357460611|Baptist Church|35.6136|-99.6698|baptist|608 E Broadway|Cheyenne|OK|73628|(580) 497-3456|http://www.fbccheyenne.com
+n357464661|Christ Lutheran Church|35.4128|-99.4165|lutheran|1023 W 2nd St|Elk City|OK|73644|(580) 757-9696|https://www.lcms.org/
+n357464666|Church of the Nazarene|35.4089|-99.4143|nazarene||Elk City|OK|73644|(580) 225-2026
 n357464671|Eastside Church of Christ|35.4164|-99.3990|churchofchrist||Elk City|OK
-n357464673|First Christian Church|35.4248|-99.4181|disciples||Elk City|OK
-n357465367|Church of Christ|35.0270|-99.0948|churchofchrist||Hobart|OK
-n357465370|First United Methodist Church|35.0270|-99.0954|methodist||Hobart|OK
-n357465372|First Baptist Church|35.0284|-99.0920|baptist||Hobart|OK
-n357465374|First Christian Church|35.0281|-99.1056|disciples||Hobart|OK
-n357465377|First Lutheran Church|35.0289|-99.0748|lutheran||Hobart|OK
-n357465379|Pentecostal Church of God|35.0228|-99.0959|pentecostal||Hobart|OK
+n357464673|First Christian Church|35.4248|-99.4181|disciples|1500 N Randall Ave|Elk City|OK|73644|(580) 225-7801|http://www.thefount.tv/
+n357465367|Church of Christ|35.0270|-99.0948|churchofchrist|202 S Washington St|Hobart|OK|73651|(580) 726-3434|http://www.church-of-christ.org/
+n357465370|First United Methodist Church|35.0270|-99.0954|methodist|201 S Washington St|Hobart|OK|73651|(580) 726-3678|http://www.hobartfumc.org/
+n357465372|First Baptist Church|35.0284|-99.0920|baptist|115 S Jefferson St|Hobart|OK|73651|(580) 726-6641|http://www.fbchobart.org
+n357465374|First Christian Church|35.0281|-99.1056|disciples|101 S Park Rd|Hobart|OK|73651|(580) 726-3456
+n357465377|First Lutheran Church|35.0289|-99.0748|lutheran|1725 E Iris St|Hobart|OK|73651|(580) 726-3860|http://www.flcpittsburgh.org
+n357465379|Pentecostal Church of God|35.0228|-99.0959|pentecostal|700 S Broadway|Hobart|OK|73651|(580) 726-2468|http://www.pcg.org
 n357465382|Pentecostal Temple|35.0242|-99.0773|pentecostal||Hobart|OK
-n357465979|Assembly of God Church|35.8658|-99.3426|pentecostal||Leedey|OK
-n357465982|First Baptist Church|35.8705|-99.3428|baptist||Leedey|OK
+n357465979|Assembly of God Church|35.8658|-99.3426|pentecostal|800 S Sampson Ave|Leedey|OK|73654|(580) 488-2974
+n357465982|First Baptist Church|35.8705|-99.3428|baptist|405 4th St|Leedey|OK|73654|(580) 488-3566|https://tinyurl.com/FBC-Leedey-Giving
 n357465984|First United Methodist Church|35.8693|-99.3445|methodist||Leedey|OK
 n357471150|Beckham Mills Baptist Association Church|35.3112|-99.6334|baptist||Sayre|OK
 n357471159|United Methodist Church|35.3059|-99.6404|methodist||Sayre|OK
-n357471161|First Christian Church|35.3087|-99.6409|disciples||Sayre|OK
-n357471165|First Baptist Church|35.2962|-99.6396|baptist||Sayre|OK
-n357471168|Church of Christ|35.2953|-99.6432|churchofchrist||Sayre|OK
-n357471212|Baptist Church|35.1569|-99.1690|baptist||Sentinel|OK
-n357471214|Church of Christ|35.1608|-99.1656|churchofchrist||Sentinel|OK
-n357471219|First Assembly of God|35.1580|-99.1742|pentecostal||Sentinel|OK
-n357471225|Methodist Church|35.1564|-99.1730|methodist||Sentinel|OK
-n9876979729|First Baptist Church|35.2114|-99.8664|baptist|400 South Sheb Wooley Avenue|Erick|OK|73645
+n357471161|First Christian Church|35.3087|-99.6409|disciples|1601 N 4th St|Sayre|OK|73662|(580) 928-3639|http://www.fcctulsa.org
+n357471165|First Baptist Church|35.2962|-99.6396|baptist|504 N 4th St|Sayre|OK|73662|(580) 928-5518|http://www.fbcsayre.org/
+n357471168|Church of Christ|35.2953|-99.6432|churchofchrist|502 N 6th St|Sayre|OK|73662|(580) 928-3427|http://sayrechurchofchrist.org/
+n357471212|Baptist Church|35.1569|-99.1690|baptist|219 S 8th St|Sentinel|OK|73664|(580) 393-2162
+n357471214|Church of Christ|35.1608|-99.1656|churchofchrist|1111 E North Boundary St|Sentinel|OK|73664|(580) 393-4898|http://www.church-of-christ.org
+n357471219|First Assembly of God|35.1580|-99.1742|pentecostal||Sentinel|OK|73664|(580) 393-4388|http://www.ag.org
+n357471225|Methodist Church|35.1564|-99.1730|methodist|503 East Washington|Sentinel|OK|73664|(580) 393-4484
+n9876979729|First Baptist Church|35.2114|-99.8664|baptist|400 South Sheb Wooley Avenue|Erick|OK|73645|(580) 526-3375
+o100384011266164|Antioch Christian Church|35.4214|-99.4440||3200 W Country Club Blvd|Elk City|OK|73644|(580) 243-5683|https://www.accok.net/
+o102554894021851|Reydon Community Church|35.6536|-99.9191|nondenom||Reydon|OK|73660|(580) 655-4620|http://www.albertaheltonministries.com/
+o105352955228900|Grace Temple Christ Holy Sanctified 4|35.3930|-99.4116|pentecostal|601 W 20th St|Elk City|OK|73644|(580) 339-2911|http://www.gracetemplechsc.com
+o115626422936095|One Church Elk City|35.4103|-99.4035||200 E Broadway Ave|Elk City|OK|73644|(580) 303-4305|http://onechurchelkcity.com/
+o116948690243516|The Way Church|35.4095|-99.4064||201 S Jefferson Ave|Elk City|OK|73644|(580) 339-8032|http://www.thewayelkcity.com/
+o117240571887163|Fairview Baptist Church|35.4081|-99.4219|baptist|312 S Lusk Ave|Elk City|OK|73644|(580) 225-0203|http://www.fairviewbc.org
+o124522140528676|Pioneer and Bell Church of Christ|35.4195|-99.4340|churchofchrist|900 N Pioneer Rd|Elk City|OK|73644|(580) 501-0175|http://www.thelordsway.com/pioneer/framedindex.asp
+o125322485605697|First Baptist Church Carter|35.2194|-99.5034|baptist|221 E Main St|Carter|OK|73627|(580) 486-3366|http://www.abc-usa.org/
+o130051357306373|Grace Point Ministry Center|35.6326|-99.3788||716 Main St|Hammon|OK|73650|(423) 479-3831
+o131549554665041|The Link Church|35.4094|-99.4048||200 S Main St|Elk City|OK|73644|(580) 821-6678|http://www.thelinkchurch.com/
+o142157953966237|First Baptist Church|35.4212|-99.4247|baptist|1600 W Country Club Blvd|Elk City|OK|73644|(580) 225-7951|http://fbcelk.com/
+o144044721389063|Living Waters Church Of Burns Flat Oklahoma|35.3496|-99.1722|pentecostal|109 Webb St|Burns Flat|OK|73647|(580) 515-4319
+o161612516488366|First Baptist Church|35.3538|-99.1707|baptist|214 OK-44|Burns Flat|OK|73624|(580) 562-3676|http://fbcburnsflat.org
+o164895951879978|Leedey Church of Christ|35.8712|-99.3458|churchofchrist|215 3rd St|Leedey|OK|73654|(580) 488-3584|http://www.church-of-christ.org/
+o172032917082895|Rocky United Methodist Church|35.1558|-99.0591|methodist|400 Madison St|Rocky|OK|73661|(580) 393-4484
+o187405830857238|Elk City Community Church|35.4099|-99.4174|nondenom|120 S Randall Ave|Elk City|OK|73644|(580) 225-1184|http://www.elkcitycommunitychurch.com/
+o199010391077615|Church of God|35.4140|-99.4100|pentecostal|501 W 1st St|Elk City|OK|73644|(580) 225-0227|http://eccogok.org/
+o205179111758032|First Baptist Church of Sweetwater Oklahoma|35.4108|-99.4394|baptist|11014 N Highway 30|Sweetwater|OK|73666|(580) 534-2312|http://www.theburningbush.net
+o207855155029656|Hobart Indian Mission PCG|35.0182|-99.0901||828 S Monroe St|Hobart|OK|73651
+o208814435302594|Saint Peter & Paul Catholic Church|35.0251|-99.0985|catholic|324 S Randlett St|Hobart|OK|73651|(580) 726-3486
+o215849966214908|Parsonage Methodist|35.0363|-99.0977|methodist|627 N Hill St|Hobart|OK|73651|(580) 726-2339
+o219111556740140|Calvary Baptist Church|35.4155|-99.4168|baptist|1018 W B Ave|Elk City|OK|73644|(580) 225-5344|http://www.cbcelkcity.com/
+o220006527288025|Queen Of All Saints Church|35.2714|-99.6399||131 Killian Ln|Sayre|OK|73662|(580) 928-2385
+o220915834182569|Harvest Fellowship Church|35.8569|-99.3508||1800 S. Hobson Ave|Leedey|OK|73654|(580) 821-1791|https://harvestfc.churchcenter.com/home
+o228781308301473|Foss Baptist Church Foss Ok|35.4548|-99.1713|baptist|401 Washington St|Foss|OK|73647|(580) 799-3902
+o238583952651290|Mt Carmal Baptist Church|35.4148|-99.4263|baptist|1801 W A Ave|Elk City|OK|73644|(580) 225-2061
+o241208301072018|Iglesia Cristo es la peña|35.3984|-99.4111||600 W Main St|Elk City|OK|73644|(580) 799-2954||||es
+o242655075702238|New Liberty Church|35.3634|-99.7165||18304 E 1140 Rd|Sayre|OK|73662|(580) 729-2779
+o244307087310500|First United Methodist Church|35.2995|-99.6398|methodist|802 N 4th St|Sayre|OK|73662|(580) 928-2146|http://www.umc.org
+o247071936805058|Presbyterian Church|35.0273|-99.0949|presbyterian|223 W 2nd St|Hobart|OK|73651|(580) 726-2657|http://www.pcusa.org
+o249321138411951|Rhea Baptist Church|35.8417|-99.2346|baptist|81047 N 2110 Rd|Leedey|OK|73654||http://www.theburningbush.net/
+o252141897349129|Trinity Fellowship|35.2991|-99.6323||452 Oklahoma St|Sayre|OK|73662|(580) 928-2345|http://www.justasyouare.com
+o252593270339627|Hearts Of Hope|35.4103|-99.4018||100 S Monroe Ave|Elk City|OK|73644|(580) 339-8045
+o254904373173623|First Methodist, Cheyenne, OK|35.6025|-99.6732|methodist|404 E Moad Ave|Cheyenne|OK|73628|(580) 497-2148
+o25694850313168|Prophetic Voice Ministries|35.4170|-99.3981||616 N Locust Ave|Elk City|OK|73644|(580) 799-3482
+o257221532083061|United Methodist Church|35.4213|-99.4129|methodist|720 W Country Club Blvd|Elk City|OK|73644|(580) 225-0262|http://www.elkcityumc.com/
+o26130719818057|Lighthouse Assembly of God|35.0185|-99.0887|pentecostal|820 S Lincoln St|Hobart|OK|73651|(580) 726-5841
+o271609703151593|Retrop Baptist Church|35.2697|-99.3827|baptist||Carter|OK
+o27509608546917|Cumberland Presbyterian Church|35.3563|-99.1701|presbyterian|205 OK-44|Burns Flat|OK|73624|(580) 562-4706|http://www.cumberlandpresbyterianchurch.com/
+o278223218064383|11th Street Church of Christ|35.1493|-99.1667|churchofchrist|E1290 & N2140 Rd|Sentinel|OK|73664||http://www.christianlandmark.com/
+o279016031403846|First American Baptist Church Hobart|35.0190|-99.0885|baptist|800 S Lincoln St|Hobart|OK|73651||https://www.abc-usa.org/
+o279404989207194|Washington Street Baptist Church|35.0168|-99.0944|baptist|928 S Washington St|Hobart|OK|73651|(580) 726-3572
+o31193602708476|Erick Assembly of God|35.2118|-99.8675|pentecostal|115 W 5th St|Erick|OK|73645
+o34029201399423|Butler First Baptist Church|35.6390|-99.1848|baptist|308 Ames Ave|Butler|OK|73625|(580) 664-5971|http://www.abc-usa.org
+o40979966144672|Elk City Seventh-day Adventist Church|35.3675|-99.4355|adventist|11375 N 1990 Rd|Elk City|OK|73644|(580) 448-0140|https://gmail.com/
+o41519851342582|Calvary Life Assembly of God|35.0444|-99.1002|pentecostal|21775 E 1360 Rd|Hobart|OK|73651|(580) 726-5809|http://www.ag.org
+o41989411688813|Red River Cowboy Church of Hobart|35.0444|-99.1002||21775 E 1360 Rd|Hobart|OK|73651|(580) 782-2500
+o49788735015610|Burns Flat church of Christ|35.3421|-99.1708|churchofchrist|510 OK-44|Foss|OK|73647|(580) 264-9166|https://burnsflatcoc.org/
+o5172460556701|First Baptist Church|35.6546|-99.9220|baptist|108 Wheeler St|Reydon|OK|73660|(580) 655-4684|http://www.firstb.org/
+o53916188583960|First Baptist Church|35.2750|-99.1289|baptist|815 Roach St|Dill City|OK|73641|(580) 674-3303|http://www.gracebaptist.com
+o57620113132308|Red Moon Baptist Church, Hammon, Ok|35.5423|-99.5215|baptist||Hammon|OK||(580) 340-1672
+o66458959464525|Peace Fellowship Church|35.3716|-99.3964||320 Industrial Pkwy|Elk City|OK|73644|(580) 799-0134
+o66666950572176|Territory Cowboy Church|35.0147|-99.0928||100 E 11th St|Hobart|OK|73651|(580) 726-2909|http://Territorycowboychurch.com/
+o72176783224111|Elk City Indian Baptist Church|35.4072|-99.4152|baptist|916 W 7th St|Elk City|OK|73644
+o76655720710322|Lake Creek Baptist Church|35.0298|-99.4127|baptist|37014 E County Rd 1370|Granite|OK|73547|(580) 706-0295
+o7883486527457|2nd & Adams Church of Christ|35.4125|-99.4073|churchofchrist|216 N Adams Ave|Elk City|OK|73644|(580) 225-0718|http://2acoc.org/
+o80432341401280|Emmanuel Calvary Missionary Baptist Church|35.0239|-99.0816|baptist|412 S Garfield St|Hobart|OK|73651|(580) 726-3452
+o86909603151904|Texola Baptist Church|35.1837|-99.6160|baptist|203 W 5th St|Texola|OK|73668|(580) 374-1865
+o97857795102046|Erick Church of Christ|35.2126|-99.8694|churchofchrist|301 S Magnolia Ave|Erick|OK|73645|(580) 526-3397|https://www.erickchurchofchrist.org/
 w1000651954|Church of First Born|35.1899|-99.0260|||Rocky|OK
 w1089964281|German Church|35.7550|-99.2345|||Butler|OK
 w1089974698|Elk Creek Church|35.2919|-99.3069|||Elk City|OK
 w1090317601|Deer Creek Church|35.0161|-99.7303|||Erick|OK
 w1121048925|Queen of All Saints Catholic Church|35.3010|-99.6411|catholic|914 North 5th Street|Sayre|OK|73662|(580) 225-0066
-w1233500113|Eastside Baptist Church|35.4143|-99.3977|baptist||Elk City|OK
-w1274554633|First Presbyterian Church|35.4125|-99.4088|presbyterian||Elk City|OK
+w1233500113|Eastside Baptist Church|35.4143|-99.3977|baptist|421 N Booth Ave|Elk City|OK|73644|(580) 225-0742|https://www.ebcelk.com/
+w1274554633|First Presbyterian Church|35.4125|-99.4088|presbyterian|217 N Washington Ave|Elk City|OK|73644|(580) 225-3130|http://www.ecfpc.org/
 w451480793|Cowboy Church|35.6137|-99.6736|||Cheyenne|OK
-w469940222|Gateway Church|35.4124|-99.4630|||Elk City|OK
-w657444854|Saint Matthew Catholic Church|35.4224|-99.3672|catholic|3001 East US Historic 66|Elk City|OK|73644|(580) 225-0066
+w469940222|Gateway Church|35.4124|-99.4630||4227 W 3rd St|Elk City|OK|73644|(580) 225-4646
+w657444854|Saint Matthew Catholic Church|35.4224|-99.3672|catholic|3001 East US Historic 66|Elk City|OK|73644|(580) 225-0066|http://stmatthewselkcity.com/
 w681181783|Spanish Baptist Mission|35.0298|-99.0950|baptist||Hobart|OK
 w718984511|Texola First Baptist Church|35.2195|-99.9929|baptist||Erick|OK
